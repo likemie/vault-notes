@@ -10,7 +10,7 @@ aliases:
 summary: "高等与基础教育语境中挑战传统国民身份的受教育者身份与品质能力分析框架。在理性主义脉络下，它表现为包含数字、文化、社会沟通及环境素养的跨界就业能力组合；在批判与革命主义视角中，它被视为缺乏精确性的“漂浮能指”，一方面为超国家组织的数据远处治理与新自由主义经济教义（如全球竞争力）背书，另一方面也构成了再西方化地缘话语的一部分。"
 type: concept
 domain: "higher-education"
-related_count: 36
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Re-Westernisation]]"
   - "[[Neoliberalism]]"
   - "[[Revolutionism]]"
+  - "[[Internationalism]]"
   - "[[Competitiveness]]"
   - "[[Geopolitics]]"
   - "[[International Baccalaureate]]"
@@ -63,11 +64,12 @@ related_arguments:
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Wong_2022_HERD]]"
   - "[[Argument_Wu_2022_SFE]]"
+  - "[[Argument_Chiu_2012_JCST]]"
   - "[[Argument_Beech_2009_CE]]"
 confidence: medium
 status: active
 created: 2026-05-26
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -123,7 +125,7 @@ updated: 2026-12-13
 > **批判与去神话视角** 这一命题关注全球公民概念在跨国流通中如何被超国家组织塑造成一种中立客观的普世[[Discourse|话语]]，但实质上充当了全球[[Neoliberalism|新自由主义]]经济教义的“受教育者身份”掩护。
 
 > [!claim] [[Eleftherios Klerides\|Klerides, E.]]
-> **模糊性与[[Re-Westernisation\|再西方化]]载体** 从国际关系视角的[[Revolutionism\|革命主义]]传统指出，全球公民在理性主义话语中被视作挑战国民国家桎梏的国际主义概念，但由于缺乏精确性而成为掩盖霸权的“模糊概念”；在革命主义看来，它往往被新自由主义教义重新定义，与全球[[Competitiveness|竞争力]]、雇主利益深度绑定，并在实质上成为了推动西方新自由主义普世学校模型输出与再西方化（re-Westernisation）[[Geopolitics|地缘政治]]战略的隐性载体。([[Argument_Klerides_2023_CE\|Klerides, 2023, pp. 425–429]])
+> **模糊性与[[Re-Westernisation\|再西方化]]载体** 从国际关系视角的[[Revolutionism\|革命主义]]传统指出，全球公民在理性主义话语中被视作挑战国民国家桎梏的[[Internationalism|国际主义]]概念，但由于缺乏精确性而成为掩盖霸权的“模糊概念”；在革命主义看来，它往往被新自由主义教义重新定义，与全球[[Competitiveness|竞争力]]、雇主利益深度绑定，并在实质上成为了推动西方新自由主义普世学校模型输出与再西方化（re-Westernisation）[[Geopolitics|地缘政治]]战略的隐性载体。([[Argument_Klerides_2023_CE\|Klerides, 2023, pp. 425–429]])
 
 ---
 
@@ -169,6 +171,7 @@ updated: 2026-12-13
 > [!critique] 外部批评
 > - **伞状术语下的政治模糊性** 比较教育学者指出，全球公民由于概念缺乏精确性，沦为政治上高度模糊（vagueness）的表面修辞，缺乏实际可供监督和测量的微观行为指标。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]])
 > - **地缘[[Re-Westernisation\|再西方化]]战略的代理** [[Revolutionism\|革命主义]]传统学者指出，当前的全球公民[[Discourse|话语]]实际上被注入了大量全球[[Competitiveness|竞争力]]和企业家的商业增殖价值，构成了维系既有不平等世界体系、配合世界秩序再西方化（re-Westernisation）的象征工具。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 429]])
+> - **抽象化导致的道德动员力不足** 朱莉·马修斯（Julie Matthews）与拉温德·西杜（Ravinder Sidhu）批评“全球公民”往往因过于抽象、脱离实际而缺乏情感与道德动员力，转而提出“全球取向的公民”（globally oriented citizens），强调个体应对地球上的“全球他者”（global others）承担责任，以挑战损害全人类利益的狭隘国家本位政策。[[Argument_Chiu_2012_JCST|(Matthews & Sidhu, 2005；转引自邱惟明, 2012)]]
 
 > [!warning] 适用局限
 > 概念在实证操作时，容易面临高影响力体验（如国际外展、非官方组织志愿服务）在“一切时间服从文章科研”这一[[Scientific Hegemony|学术霸权]]文化面前的系统性边缘化。([[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 97]])

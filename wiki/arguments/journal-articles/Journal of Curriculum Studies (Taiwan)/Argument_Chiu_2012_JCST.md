@@ -21,12 +21,12 @@ tags:
 related_concepts:
   - "[[International Education]]"
   - "[[Hidden Curriculum]]"
-  - "[[Champ]]"
   - "[[Education Internationalization]]"
   - "[[Nationalism]]"
   - "[[Internationalism]]"
   - "[[Globalism]]"
   - "[[Cosmopolitanism]]"
+  - "[[Champ]]"
   - "[[International Schools]]"
   - "[[Transnational Education]]"
   - "[[Student Attitude]]"
@@ -42,22 +42,16 @@ related_concepts:
   - "[[International Branch Campus]]"
   - "[[School Effectiveness]]"
   - "[[Paradigm]]"
-  - "[[Social Economy]]"
   - "[[Document]]"
   - "[[Competitiveness]]"
   - "[[Educational Soft Power]]"
   - "[[Internationalization of Higher Education]]"
-  - "[[Theory of Knowledge]]"
-  - "[[Pragmatic Paradigm]]"
   - "[[Third Culture Kids]]"
-  - "[[Grand Challenges]]"
   - "[[Employability]]"
   - "[[School Vouchers]]"
   - "[[University-Industry Collaboration]]"
   - "[[Knowledge-Based Economy]]"
-  - "[[Philosophical Aesthetics]]"
   - "[[Global Citizenship]]"
-  - "[[The Sublime]]"
   - "[[Diversity Courses]]"
   - "[[Necessary and Sufficient Conditions]]"
 related_theories:
@@ -107,9 +101,9 @@ title: "Argument_Chiu_2012_JCST"
 argument_key: "Argument_Chiu_2012_JCST"
 argument_display_title: "全球化时代国际教育中的意识形态"
 argument_kind: "journal-article"
-argument_related_count: 70
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 64
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Journal of Curriculum Studies (Taiwan)"
 book_title: ""
@@ -124,7 +118,7 @@ issuing_organization: ""
 > 全球化时代的[[International Education|国际教育]]论述隐含哪些特定意识形态？这些复杂、隐蔽且不断演变的意识形态如何通过正式课程、[[Hidden Curriculum|潜在课程]]与国家政策主导各国国际教育实践，又在两次全球化浪潮中呈现怎样的交错与冲突？面对向中小学和高等教育全面延伸的国际教育趋势，教育者如何借助系统性分析工具辨识表面中立的国际教育素材背后隐藏的权力意图？
 
 > [!claim] 核心主张
-> 国际教育带有鲜明的意识形态立场，在全球化进程中已成为政治与经济力量角逐的[[Champ|场域]]。将中性的教育国际化（[[Education Internationalization]]）过程与承载价值目的的国际教育分开后，批判研究指向[[Nationalism|民族主义]]、[[Internationalism|国际主义]]、[[Globalism|全球主义]]与[[Cosmopolitanism|世界主义]]四种主导意识形态；四者在国家中心主义—非国家中心主义与差异—趋同双轴上形成四个象限，并沿传统国际关系场域向全球化时代的三层同心圆连续演变，构成可供教育者观察、分析与反思的[[International Education Ideology Framework|国际教育意识形态坐标架构]]。
+> 国际教育带有鲜明的意识形态立场，在全球化进程中已成为政治与经济力量角逐的场域。将中性的教育国际化（[[Education Internationalization]]）过程与承载价值目的的国际教育分开后，批判研究指向[[Nationalism|民族主义]]、[[Internationalism|国际主义]]、[[Globalism|全球主义]]与[[Cosmopolitanism|世界主义]]四种主导意识形态；四者在国家中心主义—非国家中心主义与差异—趋同双轴上形成四个象限，并沿传统国际关系[[Champ|场域]]向全球化时代的三层同心圆连续演变，构成可供教育者观察、分析与反思的[[International Education Ideology Framework|国际教育意识形态坐标架构]]。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 全球化背景下以批判视角审视国际教育定义、课程实践、[[International Schools|国际学校]]演变、高等教育商品化与[[Transnational Education|跨国教育]]援助的学术研究及多国政策案例。
@@ -268,7 +262,7 @@ issuing_organization: ""
 > - **中间推论一：未经辨识即接纳他国国际教育会带来文化与经济从属风险**
 >   教育国际化处于基本教义主义与无视权力不平等的全球主义两极之间，其中的文化价值与权力利益冲突常被强国掩盖或被弱国忽视。各国国际教育背后都连着特有的国家传统、文化价值、社会制度与意识形态，贸然照搬既暴露对他国意图的无知，也反映对本国定位的茫然，有沦为经济或文化殖民从属国的风险。
 > - **中间推论二：话语的对抗本质使批判话语分析成为拆解隐性意识形态的突破口**
->   罗杰·福勒（Roger Fowler）指出，话语是特定价值、信仰与分类的具体化，即意识形态在沟通文本中的自然呈现（Fowler, 1991）；莎拉·米尔斯（Sara Mills）阐明，话语天生具有对抗本质，总是为对抗另一对立群体目标而存在（Mills, 1997）。依照[[Norman Fairclough|诺曼·费尔克拉夫]]（Norman Fairclough）从宏观社会脉络的大 D 话语（big discourse）出发追问为何如此表述、将话语视为参与[[Social Economy|社会经济]]秩序运作的实践（discourse-as-practice），即可通过分析对立话语揭露霸权与宰制并释放改变与赋权力量（Fairclough, 2003; Blommaert & Bulcaen, 2000）。
+>   罗杰·福勒（Roger Fowler）指出，话语是特定价值、信仰与分类的具体化，即意识形态在沟通文本中的自然呈现（Fowler, 1991）；莎拉·米尔斯（Sara Mills）阐明，话语天生具有对抗本质，总是为对抗另一对立群体目标而存在（Mills, 1997）。依照[[Norman Fairclough|诺曼·费尔克拉夫]]（Norman Fairclough）从宏观社会脉络的大 D 话语（big discourse）出发追问为何如此表述、将话语视为参与社会经济秩序运作的实践（discourse-as-practice），即可通过分析对立话语揭露霸权与宰制并释放改变与赋权力量（Fairclough, 2003; Blommaert & Bulcaen, 2000）。
 > - **结论：拒绝沦为技术执行人员是阻断课程霸权复制的关键前提**
 >   [[Michael W. Apple|迈克尔·阿普尔]]（Michael W. Apple）援引安东尼奥·葛兰西（Antonio Gramsci）的霸权概念证明，意识形态通过潜在课程、正式课程与教学过程渗入日常生活，形成看似中立却服务特定经济与意识形态的价值框架（Apple, 2000）。教育者一旦习惯把价值问题当成纯技术问题，就会沦为既定课程的被动执行人员，在不知不觉中协助复制不平等的意义系统；除了关心怎么教，更须追问教什么及其社会后果。
 
@@ -337,7 +331,7 @@ issuing_organization: ""
 
 > [!case] 三项案例：国际学校与 IB 如何从理想走向实用
 > - **斯普林格罗夫学校（1866—1889 年）：首所国际学校的 23 年拉锯** 位于如今英国希斯罗机场附近，首年招收 80 名来自法、德、意、西、葡、美、印度、巴西、智利、尼加拉瓜十国富裕家庭的学生，不限国籍、宗教与种族。学校课程具备三项特色：借物理科学与数学训练推理习惯、强化语文教育、推动国际主义。这所学校运作 23 年后于 1889 年关闭，全程呈现国内教育体系传统目标与国际教育为学生进入全球社会做准备之间的持续拉锯（Sylvester, 2002）。
-> - **国际文凭（IB）的扩张与理想／实用两难** IBO 会员校自 1970 年 20 所增至 2012 年覆盖 143 国 3,459 所、学生达 1,044,000 人；总部位于瑞士日内瓦，并在英国巴斯、中国北京、卡迪夫、印度孟买、美国纽约、新加坡、澳洲悉尼、日本东京与加拿大温哥华设有分部（IBO, 2010）。IB 初创偏重意识形态型并沿用法国前教育部长埃德加·富尔（Edgar Faure）倡导的学会学习理念（Fox, 1998），如今却日趋实用化并常遭文化帝国主义批评。范奥德（Lodewijk Van Oord）从教育目标、课程内容与[[Theory of Knowledge|知识论]]三层面点出三重症结：①课程虽渐国际化，西方思想仍是知识论基石，实质偏向面向赴西方发展学生的西方自由课程；②真正促进国际了解的是国际学校多元环境，而非课程本身；③推动非西方知识向西方化转型（Van Oord, 2007）。IB 由此陷入[[Pragmatic Paradigm|实用主义]]（为获西方大学承认文凭须西方化）与理想主义（倡导多元文化）的结构两难（Taylor & Porath, 2006）。
+> - **国际文凭（IB）的扩张与理想／实用两难** IBO 会员校自 1970 年 20 所增至 2012 年覆盖 143 国 3,459 所、学生达 1,044,000 人；总部位于瑞士日内瓦，并在英国巴斯、中国北京、卡迪夫、印度孟买、美国纽约、新加坡、澳洲悉尼、日本东京与加拿大温哥华设有分部（IBO, 2010）。IB 初创偏重意识形态型并沿用法国前教育部长埃德加·富尔（Edgar Faure）倡导的学会学习理念（Fox, 1998），如今却日趋实用化并常遭文化帝国主义批评。范奥德（Lodewijk Van Oord）从教育目标、课程内容与知识论三层面点出三重症结：①课程虽渐国际化，西方思想仍是知识论基石，实质偏向面向赴西方发展学生的西方自由课程；②真正促进国际了解的是国际学校多元环境，而非课程本身；③推动非西方知识向西方化转型（Van Oord, 2007）。IB 由此陷入实用主义（为获西方大学承认文凭须西方化）与理想主义（倡导多元文化）的结构两难（Taylor & Porath, 2006）。
 > - **香港国际学校与全球新游民小社会** 高度全球化主义者（hyperglobalist）预言全球经济将分化出新赢家与新输家，接受优质国际教育者成为牧本（Makimoto）与曼纳斯（Manners）笔下新游牧时代的全球新游民（[[Third Culture Kids|global nomads]]）与第三文化孩童（third culture kids）（Anttila-Muilu, 2004; Langford, 1998）。大和（Yoko Yamato）研究香港国际学校发现，市场导向下中产阶层尤其专业阶层家庭持续涌入，借国际教育培育子女未来赴海外工作的能力，国际学校据此建立起满足流动人口需求的封闭小社会，标志国际教育由和平理想全面转向培养跨文化能力的工具理念（Yamato, 2003）。
 
 ---
@@ -346,7 +340,7 @@ issuing_organization: ""
 > 非国家中心主义一侧的两种意识形态将国际教育拉向相反方向：市场全球主义迫使国家退出福利供给并推动高教与中小学趋同竞争，世界主义则在倡导全球道德关怀的同时屡遭西方霸权质疑与本土抵制。
 
 > [!sub-claim] 1. 新自由主义迫使国家退居规则制定者，推动高教商品化与中小学趋同
-> 1970 年代第二次全球化带动的后工业移民使流动性成为全球化核心事实，跨国流动人口的子女教育衔接由此成为各国教育体系面临的[[Grand Challenges|重大挑战]]（Massey, 1999）。全球主义是为全球化进程赋予特定价值与意义的意识形态；Steger (2009) 区分出三类全球主义，而左右两翼的抵制浪潮反而从批判视角印证了市场全球主义在当代的主导地位。
+> 1970 年代第二次全球化带动的后工业移民使流动性成为全球化核心事实，跨国流动人口的子女教育衔接由此成为各国教育体系面临的重大挑战（Massey, 1999）。全球主义是为全球化进程赋予特定价值与意义的意识形态；Steger (2009) 区分出三类全球主义，而左右两翼的抵制浪潮反而从批判视角印证了市场全球主义在当代的主导地位。
 
 > [!feature] 三类全球主义与新自由主义理论拼图（Steger, 2009）
 > - **市场全球主义（Market Globalism）** 占主流主导地位，主张全球化遵循自由市场规范与[[Neoliberalism|新自由主义]]逻辑，高频话语包括国家主权式微、教育为经济服务、改革提升竞争力。
@@ -384,11 +378,11 @@ issuing_organization: ""
 
 > [!feature] 世界主义的哲学渊源、文化界定与公民概念修正
 > - **词源与近代哲学渊源** 世界主义者（cosmopolitan）源自古希腊 *kosmou polites*（世界公民）（Carter, 2001），所依托的乌托邦思想溯及希腊罗马时代与早期基督教前的现代性哲学，启发了[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）的恒久和平、[[Johann Wolfgang von Goethe|约翰·沃尔夫冈·冯·歌德]]（Johann Wolfgang von Goethe）对日耳曼军国主义的批评与[[Karl Marx|卡尔·马克思]]（Karl Marx）的国际社会主义构想（Turner, 2002）。
-> - **文化开放与[[Philosophical Aesthetics|美学]]态度** 泽尔津斯基（Bronislaw Szerszynski）与约翰·厄里（John Urry）将其界定为对不同文化尤其他地域经验抱持开放且兼具知识与[[Philosophical Aesthetics|美学]]的态度（Kaldor, 2004）。
+> - **文化开放与美学态度** 泽尔津斯基（Bronislaw Szerszynski）与约翰·厄里（John Urry）将其界定为对不同文化尤其他地域经验抱持开放且兼具知识与美学的态度（Kaldor, 2004）。
 > - **从[[Global Citizenship|全球公民]]转向全球取向的公民** 鉴于[[Global Citizenship|全球公民]]因过于抽象、脱离实际而缺乏情感与道德动员力，朱莉·马修斯（Julie Matthews）与拉温德·西杜（Ravinder Sidhu）转而提出全球取向的公民（globally oriented citizens），强调公民应对地球上其他人（global others）承担责任，以挑战损害全人类利益的狭隘国家本位政策（Matthews & Sidhu, 2005）。
 
 > [!tension] 世界主义的两面：道德制衡与西方霸权
-> - **伦理制衡与差异护卫面向** 市场全球主义以经济竞争为前提把国际教育推向趋同，世界主义则以道德责任为前提把国际教育拉向创造本土价值与尊重地域文化差异（Nicholson, 1999; Scholte, 2000）。在全球竞争白热化之际，世界主义如同联合国[[The Sublime|崇高]]理想仍作精神指标般发挥着为弱势发声的道德制衡功能；它虽与民族主义同样重视差异，但民族主义聚焦国家差异，世界主义聚焦地域经验与文化差异。
+> - **伦理制衡与差异护卫面向** 市场全球主义以经济竞争为前提把国际教育推向趋同，世界主义则以道德责任为前提把国际教育拉向创造本土价值与尊重地域文化差异（Nicholson, 1999; Scholte, 2000）。在全球竞争白热化之际，世界主义如同联合国崇高理想仍作精神指标般发挥着为弱势发声的道德制衡功能；它虽与民族主义同样重视差异，但民族主义聚焦国家差异，世界主义聚焦地域经验与文化差异。
 > - **精英殖民批评与国内民族主义抵制面向** 批评者指出世界主义带有男性色彩、个人主义与精英倾向，常沦为殖民主义与帝国主义统治策略的发声筒（Matthews & Sidhu, 2005），众多标榜世界主义的国际教育援助被指假援助之名、行侵略之实；同时世界主义的非国家中心理想进入国内政策时，也屡屡与民族主义正面冲突。
 
 > [!case] 三项案例：国际援助失衡与美国本土抵制
@@ -465,7 +459,7 @@ issuing_organization: ""
 ---
 
 > [!citation-card] 国际教育是各方力量角逐的战场
-> 国际教育在本质上并非中立的，它已经成为全球化过程中各种力量角逐的战场……教育工作者对于国际教育的正确认识是成功推动国际教育的[[Necessary and Sufficient Conditions|必要条件]]。
+> 国际教育在本质上并非中立的，它已经成为全球化过程中各种力量角逐的战场……教育工作者对于国际教育的正确认识是成功推动国际教育的必要条件。
 >
 > *International education is not neutral in nature; it has become a battlefield where diverse forces compete during globalization, making educators' sound understanding of it a necessary condition for its successful implementation.*
 

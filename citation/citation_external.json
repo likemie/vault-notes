@@ -13953,8 +13953,6 @@
     "James Gleick, 1987": "James Gleick, 1987",
     "James K. A. Smith (2017)": "James K. A. Smith, 2017",
     "James K. A. Smith, 2017": "James K. A. Smith, 2017",
-    "James M. Buchanan (1999)": "James M. Buchanan, 1999",
-    "James M. Buchanan, 1999": "James M. Buchanan, 1999",
     "James Mahoney & Kathleen Thelen (2009)": "James Mahoney & Kathleen Thelen, 2009",
     "James Mahoney & Kathleen Thelen (2010)": "James Mahoney & Kathleen Thelen, 2010",
     "James Mahoney & Kathleen Thelen, 2009": "James Mahoney & Kathleen Thelen, 2009",
@@ -22112,8 +22110,6 @@
     "Patricia Broadfoot, 1999": "Patricia Broadfoot, 1999",
     "Patrick (1973)": "Patrick, 1973",
     "Patrick (2013)": "Patrick, 2013",
-    "Patrick Dunleavy (1991)": "Patrick Dunleavy, 1991",
-    "Patrick Dunleavy, 1991": "Patrick Dunleavy, 1991",
     "Patrick Le Galès (2016)": "Patrick Le Galès, 2016",
     "Patrick Le Galès, 2016": "Patrick Le Galès, 2016",
     "Patrick O'Connor (2020)": "Patrick O'Connor, 2020",
@@ -29747,8 +29743,6 @@
     "Villiger (2019)": "Villiger, 2019",
     "Villiger, 2019": "Villiger, 2019",
     "Vincent (1981)": "Vincent, 1981",
-    "Vincent Ostrom (1993)": "Vincent Ostrom, 1993",
-    "Vincent Ostrom, 1993": "Vincent Ostrom, 1993",
     "Vincent Tinto (1993)": "Vincent Tinto, 1993",
     "Vincent Tinto, 1993": "Vincent Tinto, 1993",
     "Vincent Tucker (1999)": "Vincent Tucker, 1999",
@@ -91354,6 +91348,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md",
         "wiki/theories/political-economy-geopolitics/Tullock's Bureaucracy Theory.md"
       ],
       "title": "Democracy, bureaucracy and public choice: Economic explanations in political science"
@@ -114059,8 +114054,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
-        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
       ],
       "title": ""
     },
@@ -136128,21 +136122,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch17.md"
-      ],
-      "title": ""
-    },
-    "James M. Buchanan, 1999": {
-      "aliases": [
-        "James M. Buchanan, 1999",
-        "James M. Buchanan (1999)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "James M. Buchanan, 1999"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
       ],
       "title": ""
     },
@@ -187725,7 +187704,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
       ],
       "title": "The peculiar economics of bureaucracy"
     },
@@ -195847,21 +195827,6 @@
         "wiki/concepts/comparative-education/Learnology.md"
       ],
       "title": "Stones from other hills may serve to polish the jade of this one: Towards a neo-comparative 'learnology' of education"
-    },
-    "Patrick Dunleavy, 1991": {
-      "aliases": [
-        "Patrick Dunleavy, 1991",
-        "Patrick Dunleavy (1991)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Patrick Dunleavy, 1991"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
-      ],
-      "title": ""
     },
     "Patrick Le Galès, 2016": {
       "aliases": [
@@ -252003,21 +251968,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effectiveness of an Extracurricular Program for Struggling Readers  A Comparative Study With Parent Tutors and Volunteer Tutors"
-    },
-    "Vincent Ostrom, 1993": {
-      "aliases": [
-        "Vincent Ostrom, 1993",
-        "Vincent Ostrom (1993)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Vincent Ostrom, 1993"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
-      ],
-      "title": ""
     },
     "Vincent Tinto, 1993": {
       "aliases": [
