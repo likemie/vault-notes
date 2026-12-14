@@ -17878,6 +17878,16 @@
     ]
   },
   {
+    "title": "Sovereign Wealth Funds",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Sovereign Wealth Funds.md",
+    "aliases": [
+      "主权财富基金",
+      "SWF",
+      "SWFs"
+    ]
+  },
+  {
     "title": "Soviet Statism",
     "type": "concept",
     "path": "wiki/concepts/political-economy-geopolitics/Soviet Statism.md",
@@ -25322,6 +25332,16 @@
     ]
   },
   {
+    "title": "Assumptions-Perceptions Model",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/Assumptions-Perceptions Model.md",
+    "aliases": [
+      "假设—感知模型",
+      "假设与感知模型",
+      "Assumptions–Perceptions Model"
+    ]
+  },
+  {
     "title": "Beech's Model of Discourse Circulation",
     "type": "theory",
     "path": "wiki/theories/comparative-education/Beech's Model of Discourse Circulation.md",
@@ -25610,6 +25630,16 @@
       "经合组织四种治理模式",
       "OECD Global Governance Modes",
       "Woodward's OECD Modes of Governance"
+    ]
+  },
+  {
+    "title": "One Field Two-Sectors Model",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/One Field Two-Sectors Model.md",
+    "aliases": [
+      "单一场域双部门模型",
+      "一场域双部门模型",
+      "One Field, Two-Sectors Model"
     ]
   },
   {
@@ -44983,6 +45013,16 @@
     "subtype": "policy"
   },
   {
+    "title": "Non-State Education Promotion Law",
+    "type": "fact",
+    "path": "wiki/facts/china/Non-State Education Promotion Law.md",
+    "aliases": [
+      "中华人民共和国民办教育促进法",
+      "民办教育促进法"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Open Competition Mechanism",
     "type": "fact",
     "path": "wiki/facts/china/Open Competition Mechanism.md",
@@ -50797,6 +50837,16 @@
       "Segundo Estudio Regional Comparativo y Explicativo"
     ],
     "subtype": "program"
+  },
+  {
+    "title": "Malaysia Education Blueprint",
+    "type": "fact",
+    "path": "wiki/facts/malaysia/Malaysia Education Blueprint.md",
+    "aliases": [
+      "马来西亚教育蓝图",
+      "Malaysia Education Blueprint 2013-2025"
+    ],
+    "subtype": "policy"
   },
   {
     "title": "Teaching and Learning of Science and Mathematics in English",
@@ -59149,6 +59199,11 @@
     "title": "Argument_Bunnell_2019_Emerald_Ch01",
     "type": "argument",
     "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+  },
+  {
+    "title": "Argument_Bunnell_2019_Emerald_Ch02",
+    "type": "argument",
+    "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
   },
   {
     "title": "Argument_Cheng_2026_KeJiChuangXin",

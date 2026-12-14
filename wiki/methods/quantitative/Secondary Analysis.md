@@ -151,6 +151,6 @@ updated: 2026-12-15
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch12]] — 以英国全国儿童发展研究（NCDS）等大型队列数据为例，说明二手分析如何通过新路径挖掘原始研究未涵盖的发现。
 > - [[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009)]] — 针对西班牙国家[[Evaluation Research|评估研究]]所与教育部官方统计展开二手分析，提取初中 33% 失败率与高校 95% 近亲繁殖数据，系统揭露均质综合学制与博洛尼亚对标的制度病理。
 > - [[Argument_Zapp_2017_IJED|Zapp (2017)]] — 对[[World Bank|世界银行]]年度研究汇编（1973–2009）与 [[EdStats]] 数据库展开二手分析，实证解构世行教育[[Epistemic Governance|认知治理]]的演变（pp. 3–6）。
-- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 对 ISC Research 2000 至 2027 年全球化英语授课学校（GEMIS）纵向与预测数据集展开二手分析，揭示学校规模、学费收入与英美课程主导的转型特征（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 21–30]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 对 ISC Research、IBO 及 ExpatFinder.com 数据集展开二手分析，揭示 GEMIS 规模扩张、去 IB 化、分层与 GIAC 极化特征（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 21–30]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 57–70]]）。
 
 ---

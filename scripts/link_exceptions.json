@@ -3175,6 +3175,10 @@
     {
       "sentence": "要求学生批判性欣赏与反思人类共性、差异与多元联系，学习结果指向包容尊重、共情接纳、反思性包容与有原则的行动（International Baccalaureate, 2013, p.",
       "target": "wiki/concepts/research-methodology/Reflexivity.md"
+    },
+    {
+      "sentence": "**贡献** 将美国 IB 公立化系统归因于四条联邦教育政策主线，整合威斯康辛大学、美国教育统计中心（National Center for Education Statistics，NCES）与斯坦福研究基金会（Stanford Research Institute，SRI Education）的纵向数据检验其质量与公平效应，并为中国国际教育政策提供开放本土化的比较参照。",
+      "target": "wiki/facts/global/EdStats.md"
     }
   ],
   "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md": [
@@ -3185,6 +3189,14 @@
     {
       "sentence": "**非高端双语融合与学前 K-GEMIS** 分布于成都等二线城市，将中国国家课程与 IB 或 A-Level 混合，面向本地中产；学前阶段因监管宽松而在中国迅速涌现 5 岁以下儿童入读的英语授课幼儿园。",
       "target": "wiki/concepts/educational-philosophy/Emergence.md"
+    },
+    {
+      "sentence": "全部或部分英语媒介教学（English Medium of Instruction, EMI）；提供非东道国课程或双语融合课程",
+      "target": "wiki/theories/sociology-of-education/Effectively Maintained Inequality.md"
+    },
+    {
+      "sentence": "**贡献** 构建 GEMIS、全球化非英语授课学校（Globalised Non-English Medium of Instruction Schools, GNEMIS）与本国公立教育国际化（Internationalised Schooling and National Education, ISNE）三分域分类框架，提炼 2014 年 3 至 4 月新纪元诞生的历史坐标，提出整合需求侧与供给侧资本积累预期的双重保障模型，并确立布迪厄场域、惯习与多维资本分析纲领。",
+      "target": "wiki/facts/hong-kong/National Education.md"
     }
   ]
 }

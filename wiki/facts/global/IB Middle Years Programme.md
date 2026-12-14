@@ -50,7 +50,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-13
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -71,13 +71,15 @@ updated: 2026-12-14
 > [!policy-design] 方案设计
 > - **课程逻辑** 采用跨学科探究取向，不规定具体学科内容大纲，重点规范教师的教学与评价标准，赋予学校和教师较大课程自主权。
 > - **评估方式** 不参与外部统一考试，要求学生完成独立或探究性的个人设计项目（Personal Project）。
-> - **体系定位** 在 IBO 的区别对待策略中，MYP 被定位为“有益但非必需”的衔接阶段课程，既拓展了[[International Education|国际教育]]提供者的差[[Alienation|异化]]优势，又不影响 DP 作为独立大学预科学术项目的声誉。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 74–75)]]
+> - **国际情怀议题** 围绕平等、正义与责任等全球及地方议题组织教学，引导青少年在理解跨国关联的基础上开展负责任行动。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]
+> - **体系定位** 在 IBO 的区别对待策略中，MYP 被定位为“有益但非必需”的衔接阶段课程，既拓展了[[International Education|国际教育]]提供者的差异化优势，又不影响 DP 作为独立大学预科学术项目的声誉。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 74–75)]]
 
 ---
 
 > [!dev-timeline] 项目推进历程
 > - **1994 年 — 正式引入** IBO 在中学阶段推出 MYP，率先在 DP 之外开辟不受大学入学标准制约的跨学科全人[[Educational Space|教育空间]]。
 > - **1997–2012 年 — 形成完整 K-12 衔接链** 随着 1997 年小学项目与 2012 年职业相关课程先后落地，学生在完成 MYP 后可依据学术或职业取向分别进入 DP 或职业相关课程，缓解了 DP 单一学术标准的压力。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 74–76)]]
+> - **2006 年 — 美国联邦专项资助支持 MYP 至 DP 衔接** [[United States Department of Education|美国联邦教育部]]向[[International Baccalaureate North America|国际文凭组织北美地区办公室]]（International Baccalaureate North America，IBNA）提供为期三年、每年 108 万美元的先修课程倡议资助，支持为 50 所拟加入 IB 的 [[Title I of the Elementary and Secondary Education Act|Title I]] 公立学校开发支架式材料、领导力活动、教师与协调员培训模式以及从 MYP 到 IBDP 的衔接课程，帮助非 MYP 背景学生顺利升入 DP（International Baccalaureate, 2008, p. 115）。[[Argument_Zhang_2021_SFE|(转引自张玉娴等, 2021)]]
 
 ---
 
@@ -104,3 +106,4 @@ updated: 2026-12-14
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 剖析 MYP 于 1994 年推出的制度动因、个人设计项目评估及与 DP、PYP、CP 之间的学段分流与衔接张力（pp. 65, 74–77）。
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 报告完整 IB 连续体学校从未超过 5%（美国 7 所私校、英格兰 3 所），并记录 2008 年 10 月 MYP 首堂全球贫困主题“全球课程”与面向雇主的宣传[[Discourse|话语]]（pp. 352, 354–355, 358）。
+> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 记录 2006 年美国联邦教育部资助 IBNA 为低收入公立校开发 MYP 至 IBDP 衔接课程与支架材料的实践，并概述 MYP 聚焦平等、正义与责任的国际情怀议题。

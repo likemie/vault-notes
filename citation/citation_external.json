@@ -4662,6 +4662,7 @@
     "Cambourne, 1988": "Cambourne, 1988",
     "Cambridge & Thompson (2004)": "Cambridge & Thompson, 2004",
     "Cambridge & Thompson, 2004": "Cambridge & Thompson, 2004",
+    "Cambridge (2017)": "Cambridge, 2017",
     "Cambridge Assessment (2001)": "Cambridge Assessment, 2001",
     "Cambridge Assessment (2003)": "Cambridge Assessment, 2003",
     "Cambridge Assessment (2008)": "Cambridge Assessment, 2008",
@@ -4674,6 +4675,7 @@
     "Cambridge Assessment, 2008": "Cambridge Assessment, 2008",
     "Cambridge University Press (2017)": "Cambridge University Press, 2017",
     "Cambridge University Press, 2017": "Cambridge University Press, 2017",
+    "Cambridge, 2017": "Cambridge, 2017",
     "Cameron et al. (2015)": "Cameron et al., 2015",
     "Cameron et al., 2015": "Cameron et al., 2015",
     "Camilli et al. (2003)": "Camilli et al., 2003",
@@ -4906,6 +4908,8 @@
     "Carolyn Steedman, 2001": "Carolyn Steedman, 2001",
     "Carotenuto & Luongo (2005)": "Carotenuto & Luongo, 2005",
     "Carotenuto & Luongo, 2005": "Carotenuto & Luongo, 2005",
+    "Carpantier & Vermeulen (2018)": "Carpantier & Vermeulen, 2018",
+    "Carpantier & Vermeulen, 2018": "Carpantier & Vermeulen, 2018",
     "Carpenter (2007)": "Carpenter, 2007",
     "Carpenter et al. (2024)": "Carpenter et al., 2024",
     "Carpenter et al., 2024": "Carpenter et al., 2024",
@@ -6769,6 +6773,8 @@
     "Dai et al., 2024": "Dai et al., 2024a",
     "Dai et al., 2024a": "Dai et al., 2024b",
     "Dai et al., 2024b": "Dai et al., 2024b",
+    "Daily Telegraph (2016)": "Daily Telegraph, 2016",
+    "Daily Telegraph, 2016": "Daily Telegraph, 2016",
     "Dakowska (2020)": "Dakowska, 2020",
     "Dakowska, 2020": "Dakowska, 2020",
     "Dalby (2013)": "Dalby, 2013",
@@ -7498,6 +7504,8 @@
     "Dickler et al., 2021": "Dickler et al., 2021",
     "Dickler, 2018": "Dickler, 2018",
     "Dickler, 2019": "Dickler, 2019",
+    "Dickson et al. (2017)": "Dickson et al., 2017",
+    "Dickson et al., 2017": "Dickson et al., 2017",
     "Dickson-Swift et al. (2006)": "Dickson-Swift et al., 2006",
     "Dickson-Swift et al., 2006": "Dickson-Swift et al., 2006",
     "Didau (2014)": "Didau, 2014",
@@ -8552,6 +8560,8 @@
     "Emaikwu, 2021": "Emaikwu, 2021",
     "Emanuele & Minoretti (2024)": "Emanuele & Minoretti, 2024",
     "Emanuele & Minoretti, 2024": "Emanuele & Minoretti, 2024",
+    "Emenike & Plowright (2017)": "Emenike & Plowright, 2017",
+    "Emenike & Plowright, 2017": "Emenike & Plowright, 2017",
     "Emerson (2014)": "Emerson, 2014",
     "Emerson et al. (2011)": "Emerson et al., 2011",
     "Emerson et al., 2011": "Emerson et al., 2011",
@@ -9326,6 +9336,8 @@
     "Filmer, 2020": "Filmer, 2020",
     "Filonov (1994)": "Filonov, 1994",
     "Filonov, 1994": "Filonov, 1994",
+    "Fimyar (2018)": "Fimyar, 2018",
+    "Fimyar, 2018": "Fimyar, 2018",
     "Finau (2018)": "Finau, 2018",
     "Finau, 2018": "Finau, 2018",
     "Finch (1985)": "Finch, 1985",
@@ -10316,7 +10328,9 @@
     "Gardner, 1998": "Gardner, 1998",
     "Gardner, 2003": "Gardner, 2003",
     "Gardner, 2013": "Gardner, 2013",
+    "Gardner-McTaggart (2016)": "Gardner-McTaggart, 2016",
     "Gardner-McTaggart (2018)": "Gardner-McTaggart, 2018",
+    "Gardner-McTaggart, 2016": "Gardner-McTaggart, 2016",
     "Gardner-McTaggart, 2018": "Gardner-McTaggart, 2018",
     "Garfield & Sher (1963)": "Garfield & Sher, 1963",
     "Garfield & Sher, 1963": "Garfield & Sher, 1963",
@@ -11914,6 +11928,8 @@
     "Halldén, 1997": "Halldén, 1997",
     "Haller et al. (1988)": "Haller et al., 1988",
     "Haller et al., 1988": "Haller et al., 1988",
+    "Hallgarten et al. (2015)": "Hallgarten et al., 2015",
+    "Hallgarten et al., 2015": "Hallgarten et al., 2015",
     "Halliburton-Beatty & Simms (2013)": "Halliburton-Beatty & Simms, 2013",
     "Halliburton-Beatty & Simms, 2013": "Halliburton-Beatty & Simms, 2013",
     "Hallinger & Heck (2011)": "Hallinger & Heck, 2011",
@@ -11976,6 +11992,8 @@
     "Hamilton, 1995": "Hamilton, 1995",
     "Hamlin (2013)": "Hamlin, 2013",
     "Hamlin, 2013": "Hamlin, 2013",
+    "Hammad & Shah (2018)": "Hammad & Shah, 2018",
+    "Hammad & Shah, 2018": "Hammad & Shah, 2018",
     "Hammer & Elby (2002)": "Hammer & Elby, 2002",
     "Hammer & Elby, 2002": "Hammer & Elby, 2002",
     "Hammer (1994)": "Hammer, 1994",
@@ -13385,6 +13403,8 @@
     "Hoyle, 1986": "Hoyle, 1986",
     "Hraste (2018)": "Hraste, 2018",
     "Hraste, 2018": "Hraste, 2018",
+    "Hrycak (2015)": "Hrycak, 2015",
+    "Hrycak, 2015": "Hrycak, 2015",
     "Hsieh & Tseng (2002)": "Hsieh & Tseng, 2002",
     "Hsieh & Tseng, 2002": "Hsieh & Tseng, 2002",
     "Hsieh (2021)": "Hsieh, 2021",
@@ -14230,6 +14250,8 @@
     "Jaspers, 1988": "Jaspers, 1988",
     "Jauss (1970)": "Jauss, 1970",
     "Jauss, 1970": "Jauss, 1970",
+    "Javadi et al. (2017)": "Javadi et al., 2017",
+    "Javadi et al., 2017": "Javadi et al., 2017",
     "Jay (2017)": "Jay, 2017",
     "Jay, 2017": "Jay, 2017",
     "Jayanthi (2021)": "Jayanthi, 2021",
@@ -17611,6 +17633,8 @@
     "Ligozat & Leutenegger, 2012": "Ligozat & Leutenegger, 2012",
     "Ligozat et al. (2015)": "Ligozat et al., 2015",
     "Ligozat et al., 2015": "Ligozat et al., 2015",
+    "Lijadi & Van Schalkwyk (2018)": "Lijadi & Van Schalkwyk, 2018",
+    "Lijadi & Van Schalkwyk, 2018": "Lijadi & Van Schalkwyk, 2018",
     "Lijphart (1968)": "Lijphart, 1968",
     "Lijphart, 1968": "Lijphart, 1968",
     "Likert (1932)": "Likert, 1932",
@@ -18834,11 +18858,14 @@
     "Marsh (1992)": "Marsh, 1992",
     "Marsh (2011)": "Marsh, 2011",
     "Marsh (2016)": "Marsh, 2016",
+    "Marsh (2017)": "Marsh, 2017",
     "Marsh et al. (2021)": "Marsh et al., 2021",
     "Marsh et al., 2021": "Marsh et al., 2021",
     "Marsh, 1992": "Marsh, 1992",
     "Marsh, 2011": "Marsh, 2011",
     "Marsh, 2016": "Marsh, 2016",
+    "Marsh, 2017": "Marsh, 2017",
+    "Marsh, 2017a": "Marsh, 2017",
     "Marshak (2011)": "Marshak, 2011",
     "Marshak, 2011": "Marshak, 2011",
     "Marshall & Rossman (1995)": "Marshall & Rossman, 1995",
@@ -20484,6 +20511,8 @@
     "Moyles, 2002": "Moyles, 2002",
     "Mubarok (2017)": "Mubarok, 2017",
     "Mubarok, 2017": "Mubarok, 2017",
+    "Mueller & Tatarski (2014)": "Mueller & Tatarski, 2014",
+    "Mueller & Tatarski, 2014": "Mueller & Tatarski, 2014",
     "Mueller (1976)": "Mueller, 1976",
     "Mueller, 1976": "Mueller, 1976",
     "Mufwene (2002)": "Mufwene, 2002",
@@ -25496,6 +25525,8 @@
     "Savage, 2020": "Savage, 2020",
     "Savelsbergh et al. (2016)": "Savelsbergh et al., 2016",
     "Savelsbergh et al., 2016": "Savelsbergh et al., 2016",
+    "Savva & Stansfield (2018)": "Savva & Stansfield, 2018",
+    "Savva & Stansfield, 2018": "Savva & Stansfield, 2018",
     "Savvides & Faas (2016)": "Savvides & Faas, 2016",
     "Savvides & Faas, 2016": "Savvides & Faas, 2016",
     "Sawada (2019)": "Sawada, 2019",
@@ -28338,6 +28369,8 @@
     "Taffertshofer, 2007": "Taffertshofer, 2007",
     "Taghani (2021)": "Taghani, 2021",
     "Taghani, 2021": "Taghani, 2021",
+    "Tago (2014)": "Tago, 2014",
+    "Tago, 2014": "Tago, 2014",
     "Tahu MoU (2001)": "Tahu MoU, 2001",
     "Tahu MoU, 2001": "Tahu MoU, 2001",
     "Tai et al. (2018)": "Tai et al., 2018",
@@ -30792,6 +30825,8 @@
     "Westera, 1995": "Westera, 1995",
     "Wetherell et al. (2001)": "Wetherell et al., 2001",
     "Wetherell et al., 2001": "Wetherell et al., 2001",
+    "Wettewa (2016)": "Wettewa, 2016",
+    "Wettewa, 2016": "Wettewa, 2016",
     "Wettstein et al. (2014)": "Wettstein et al., 2014",
     "Wettstein et al., 2014": "Wettstein et al., 2014",
     "Weßling (2011)": "Weßling, 2011",
@@ -31575,6 +31610,8 @@
     "Xie, 2020": "Xie, 2020",
     "Ximenes (2024)": "Ximenes, 2024",
     "Ximenes, 2024": "Ximenes, 2024",
+    "Ximeng (2017)": "Ximeng, 2017",
+    "Ximeng, 2017": "Ximeng, 2017",
     "Xin & Jitendra (1999)": "Xin & Jitendra, 1999",
     "Xin & Jitendra, 1999": "Xin & Jitendra, 1999",
     "Xin (1999)": "Xin, 1999",
@@ -68030,6 +68067,21 @@
       ],
       "title": ""
     },
+    "Cambridge, 2017": {
+      "aliases": [
+        "Cambridge, 2017",
+        "Cambridge (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cambridge, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
+    },
     "Cameron et al., 2015": {
       "aliases": [
         "Cameron et al., 2015",
@@ -69796,6 +69848,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch12.md"
+      ],
+      "title": ""
+    },
+    "Carpantier & Vermeulen, 2018": {
+      "aliases": [
+        "Carpantier & Vermeulen, 2018",
+        "Carpantier & Vermeulen (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Carpantier & Vermeulen, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/political-economy-geopolitics/Sovereign Wealth Funds.md"
       ],
       "title": ""
     },
@@ -83361,6 +83429,21 @@
       "seen_in": [],
       "title": "Effects of artificial intelligence-powered virtual agents on learning outcomes in computer-based simulations: A meta-analysis."
     },
+    "Daily Telegraph, 2016": {
+      "aliases": [
+        "Daily Telegraph, 2016",
+        "Daily Telegraph (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Daily Telegraph, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
+    },
     "Dakowska, 2020": {
       "aliases": [
         "Dakowska, 2020",
@@ -88792,6 +88875,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/us/Inq-ITS.md"
+      ],
+      "title": ""
+    },
+    "Dickson et al., 2017": {
+      "aliases": [
+        "Dickson et al., 2017",
+        "Dickson et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dickson et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
       "title": ""
     },
@@ -96507,6 +96605,22 @@
       ],
       "title": ""
     },
+    "Emenike & Plowright, 2017": {
+      "aliases": [
+        "Emenike & Plowright, 2017",
+        "Emenike & Plowright (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Emenike & Plowright, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/Third Culture Kids.md"
+      ],
+      "title": ""
+    },
     "Emerson et al., 2011": {
       "aliases": [
         "Emerson et al., 2011",
@@ -102263,6 +102377,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/russia/Anton Makarenko.md"
+      ],
+      "title": ""
+    },
+    "Fimyar, 2018": {
+      "aliases": [
+        "Fimyar, 2018",
+        "Fimyar (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fimyar, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
       "title": ""
     },
@@ -109475,6 +109604,21 @@
         "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
       ],
       "title": "Intelligenzen"
+    },
+    "Gardner-McTaggart, 2016": {
+      "aliases": [
+        "Gardner-McTaggart, 2016",
+        "Gardner-McTaggart (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gardner-McTaggart, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
     },
     "Gardner-McTaggart, 2018": {
       "aliases": [
@@ -121340,6 +121484,21 @@
       "seen_in": [],
       "title": "Can comprehension be taught? A quantitative synthesis of \"metacognitive\" studies"
     },
+    "Hallgarten et al., 2015": {
+      "aliases": [
+        "Hallgarten et al., 2015",
+        "Hallgarten et al. (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hallgarten et al., 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
+    },
     "Halliburton-Beatty & Simms, 2013": {
       "aliases": [
         "Halliburton-Beatty & Simms, 2013",
@@ -121805,6 +121964,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The Practice and Effects of a School District's Retention Policies"
+    },
+    "Hammad & Shah, 2018": {
+      "aliases": [
+        "Hammad & Shah, 2018",
+        "Hammad & Shah (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hammad & Shah, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
     },
     "Hammer & Elby, 2002": {
       "aliases": [
@@ -125649,7 +125823,9 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/Third Culture Kids.md"
       ],
       "title": "International education at the University of Bath: The story so far"
     },
@@ -132474,6 +132650,21 @@
       "seen_in": [],
       "title": "When mathematics meets physical activity in the school-aged child  The effect of an integrated motor and cognitive approach to learning geometry"
     },
+    "Hrycak, 2015": {
+      "aliases": [
+        "Hrycak, 2015",
+        "Hrycak (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hrycak, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
+    },
     "Hsieh & Tseng, 2002": {
       "aliases": [
         "Hsieh & Tseng, 2002",
@@ -136094,7 +136285,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/facts/global/IB Middle Years Programme.md"
       ],
       "title": "Towards a Continuum of International Education"
     },
@@ -138623,6 +138815,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md"
+      ],
+      "title": ""
+    },
+    "Javadi et al., 2017": {
+      "aliases": [
+        "Javadi et al., 2017",
+        "Javadi et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Javadi et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/facts/malaysia/Malaysia Education Blueprint.md"
       ],
       "title": ""
     },
@@ -163167,6 +163375,21 @@
       ],
       "title": "Beyond subject specific approaches of teaching and learning: Comparative didactics"
     },
+    "Lijadi & Van Schalkwyk, 2018": {
+      "aliases": [
+        "Lijadi & Van Schalkwyk, 2018",
+        "Lijadi & Van Schalkwyk (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lijadi & Van Schalkwyk, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
+    },
     "Lijphart, 1968": {
       "aliases": [
         "Lijphart, 1968",
@@ -172157,6 +172380,21 @@
       "seen_in": [],
       "title": "Long-term positive effects of repeating a year in school  Six-year longitudinal study of self-beliefs, anxiety, social relations, school grades, and test scores."
     },
+    "Marsh, 2017": {
+      "aliases": [
+        "Marsh, 2017",
+        "Marsh (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Marsh, 2017a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
+    },
     "Marshak, 2011": {
       "aliases": [
         "Marshak, 2011",
@@ -174449,7 +174687,9 @@
         "Maxwell, 2015"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
       "title": "Oracy Curriculum, Culture and Assessment Toolkit  Evaluation report and Executive summary"
     },
     "May et al., 2003": {
@@ -184268,6 +184508,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Cooperative Integrated Reading and Composition (CIRC) and Reading Motivation  Examining The Effect on Students’ Reading Ability"
+    },
+    "Mueller & Tatarski, 2014": {
+      "aliases": [
+        "Mueller & Tatarski, 2014",
+        "Mueller & Tatarski (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mueller & Tatarski, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
     },
     "Mueller, 1976": {
       "aliases": [
@@ -221415,6 +221670,21 @@
       "seen_in": [],
       "title": "Effects of innovative science and mathematics teaching on student attitudes and achievement: A meta-analytic study."
     },
+    "Savva & Stansfield, 2018": {
+      "aliases": [
+        "Savva & Stansfield, 2018",
+        "Savva & Stansfield (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Savva & Stansfield, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
+    },
     "Savvides & Faas, 2016": {
       "aliases": [
         "Savvides & Faas, 2016",
@@ -242284,6 +242554,21 @@
       "seen_in": [],
       "title": "The effect of metacognitive skills training of study strategies on academic self-efficacy and academic engagement and performance of female students in Taybad"
     },
+    "Tago, 2014": {
+      "aliases": [
+        "Tago, 2014",
+        "Tago (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tago, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
+    },
     "Tahu MoU, 2001": {
       "aliases": [
         "Tahu MoU, 2001",
@@ -243191,7 +243476,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
       "title": "Elite international schools in the Global South: Transnational space, class relationalities and the ‘middling’ international schoolteacher"
     },
@@ -260153,6 +260439,21 @@
       ],
       "title": ""
     },
+    "Wettewa, 2016": {
+      "aliases": [
+        "Wettewa, 2016",
+        "Wettewa (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wettewa, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
+    },
     "Wettstein et al., 2014": {
       "aliases": [
         "Wettstein et al., 2014",
@@ -265882,6 +266183,21 @@
       ],
       "title": "Higher Education in Timor-Leste"
     },
+    "Ximeng, 2017": {
+      "aliases": [
+        "Ximeng, 2017",
+        "Ximeng (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ximeng, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": ""
+    },
     "Xin & Jitendra, 1999": {
       "aliases": [
         "Xin & Jitendra, 1999",
@@ -268012,6 +268328,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/arguments/journal-articles/Journal of Educational Computing Research/Argument_Unal_2026_JECR.md",
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_Erdem_2026_SHE.md"
       ],

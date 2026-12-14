@@ -3762,6 +3762,12 @@
         "wiki/facts/europe/Bologna Process.md"
       ]
     },
+    "Ministry of Education Malaysia": {
+      "seen_in": [
+        "wiki/facts/malaysia/Malaysia Education Blueprint.md",
+        "wiki/facts/malaysia/Teaching and Learning of Science and Mathematics in English.md"
+      ]
+    },
     "Parliament of Finland": {
       "seen_in": [
         "wiki/facts/finland/Government Bill 191-2021.md",
@@ -4122,11 +4128,6 @@
         "wiki/facts/russia/Project 5-100.md"
       ]
     },
-    "Ministry of Education Malaysia": {
-      "seen_in": [
-        "wiki/facts/malaysia/Teaching and Learning of Science and Mathematics in English.md"
-      ]
-    },
     "Ministry of Education of the Republic of China": {
       "seen_in": [
         "wiki/facts/china/1922 Educational System Reform.md"
@@ -4160,6 +4161,11 @@
     "National Diet of Japan / Ministry of Education, Culture, Sports, Science and Technology (MEXT) / Ministry of Economy, Trade and Industry (METI)": {
       "seen_in": [
         "wiki/facts/japan/Act on the Promotion of Technology Transfer from Universities to Private Business Operators.md"
+      ]
+    },
+    "National People's Congress of the People's Republic of China": {
+      "seen_in": [
+        "wiki/facts/china/Non-State Education Promotion Law.md"
       ]
     },
     "Natural History Museum, London": {

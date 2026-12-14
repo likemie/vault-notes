@@ -105,4 +105,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 提出双重保障模型以解释 GEMIS 供需双侧的资本积累预期，并依据道格拉斯风险理论指出其概念与地缘政治脆弱性（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 提出双重保障模型解释 GEMIS 供需预期，并揭示概念弱化、主权基金介入及东道国监管突变带来的脆弱性（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 51–74]]）。
