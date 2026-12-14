@@ -15659,6 +15659,15 @@
     ]
   },
   {
+    "title": "Anti-Federalism",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Anti-Federalism.md",
+    "aliases": [
+      "反联邦主义",
+      "反联邦主义者"
+    ]
+  },
+  {
     "title": "ASEAN Way",
     "type": "concept",
     "path": "wiki/concepts/political-economy-geopolitics/ASEAN Way.md",
@@ -15999,6 +16008,15 @@
     "path": "wiki/concepts/political-economy-geopolitics/Culturalisation of Politics.md",
     "aliases": [
       "政治的文化化"
+    ]
+  },
+  {
+    "title": "Culture War",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Culture War.md",
+    "aliases": [
+      "文化战争",
+      "美国文化战争"
     ]
   },
   {
@@ -17032,6 +17050,15 @@
       "民族主义",
       "民族主义意识形态",
       "国族主义"
+    ]
+  },
+  {
+    "title": "Natural Order",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Natural Order.md",
+    "aliases": [
+      "自然秩序",
+      "自然法则"
     ]
   },
   {

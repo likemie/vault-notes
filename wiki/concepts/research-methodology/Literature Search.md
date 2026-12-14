@@ -135,7 +135,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -212,6 +212,8 @@ updated: 2026-12-13
 > | [EBSCO](https://research.ebsco.com/c/bebykj/search/advanced) | 综合性学术数据库与高级检索平台，350+ 专业子库；机构订阅，含 British Education Index |
 > | [EBSCO 电子书](https://research.ebsco.com/c/ecno37/search?defaultdb=nlebk&auth-callid=6b65a620-85a1-4c6b-a07e-adcc2ecc345f) | EBSCO 专著与学术电子书库（eBook Collection），支持专著检索与全文借阅；机构订阅 |
 > | [爱学术（iResearch）](https://www.iresearchbook.cn/f) | 外文原版学术电子书平台（中国教育图书进出口），集成数百家国际出版机构专著与教材全文；机构订阅 |
+> | [ProQuest Ebook Central](https://ebookcentral.proquest.com/lib/ecnu/home.action) | 科睿唯安（Clarivate）旗下外文学术电子书平台，汇集全球数千家出版机构与大学出版社专著全文；机构订阅 |
+> | [畅想之星（CXSTAR）](https://www.cxstar.com/) | 北京畅想之星研发的中文正版数字图书平台，涵盖国内数百家主流出版社学术专著与教材；机构订阅 |
 > | [ScienceDirect](https://www.sciencedirect.com/) | Elsevier 旗下同行评审全文数据库，涵盖社科、教育、工程与医学高水平期刊与专著；机构订阅 |
 > | [Scopus](https://www.scopus.com) | 同行评审文献摘要与引文数据库；机构订阅，支持引文追踪 |
 > | [DOAJ](https://doaj.org) | 开放获取期刊目录，700 万篇文章全免费；无需订阅 |

@@ -6,6 +6,10 @@ aliases:
 summary: "保守传统阵营与自由进步阵营围绕宗教道德、国家身份、种族历史叙事与公共教育课程控制权展开的持续性意识形态对抗；在美国公立教育场域，文化战争把原本围绕财政成本与学业分层的跨国课程争议迅速政治化，并外溢为州级课程立法攻防。"
 type: concept
 domain: "political-economy-geopolitics"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - region/us
   - theme/politics-of-education

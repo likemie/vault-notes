@@ -6,6 +6,10 @@ aliases:
 summary: "美国宪政与教育政治中的地方分权取向，主张各州为自治政治单位并依据《美国联邦宪法修正案》拥有课程开发与教育标准制定权，警惕联邦政府借教育拨款与全国标准构建干预地方的“无缝之网”，是早期美国抵制国际文凭课程的重要意识形态战线。"
 type: concept
 domain: "political-economy-geopolitics"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - region/us
   - theme/politics-of-education
@@ -30,7 +34,7 @@ updated: 2026-12-15
 > 反联邦主义（Anti-Federalism）是美国本土政治传统与[[Paleoconservatism|古典保守主义]]的核心支柱之一，主张将联邦内的每个州视为自治的政治单位，拒绝接受联邦政府凌驾于州权之上的中央集权治理。在公共教育领域，反联邦主义依据《美国联邦宪法修正案》坚持开发设置课程、创建学校、建立教育标准以及学生招生毕业均属于州与地方权限，坚决抵制联邦政府以教育拨款或全国统一标准介入地方学校事务。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 101)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 以宪法分权与地方自治为尺度，防范中央政府借标准化与财政杠杆侵蚀州和学区的教育主权。
+> - **含义** 以宪法分权与地方自治为尺度，防范中央政府借标准化与财政拨款侵蚀州和学区的教育主权。
 > - **用途** 解释美国早期反[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）运动为何将源于欧洲的跨国课程定性为“违宪的”联邦全国课程前兆，并理解后续针对《[[Common Core State Standards|共同核心州立标准]]》（Common Core State Standards，CCSS）的反弹。
 > - **边界** 侧重宪政分权与中央—地方管辖权冲突，区别于立足神学道德秩序的[[Christian Conservatism|基督保守主义]]和侧重国际地位排他性的[[American Exceptionalism|美国例外论]]。
 

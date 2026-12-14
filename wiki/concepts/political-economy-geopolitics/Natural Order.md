@@ -6,6 +6,10 @@ aliases:
 summary: "在美国基督保守主义与古典保守主义话语中指上帝按等级秩序创造宇宙万物、使某些群体或文化天然比其他更具价值的等级预设；该观念在教育文化战争中由神学领地外溢至国际关系与种族议题，成为美国例外论与白人文化优越论的共同意识形态前提。"
 type: concept
 domain: "political-economy-geopolitics"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - region/us
   - theme/politics-of-education
