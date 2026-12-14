@@ -47,6 +47,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Educational Soft Power]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[International-mindedness]]"
   - "[[Third Culture Kids]]"
   - "[[Employability]]"
   - "[[School Vouchers]]"
@@ -67,10 +68,13 @@ related_methods:
   - "[[Case Study]]"
 related_instruments: []
 related_persons:
+  - "[[Julie Chiu]]"
   - "[[Michael W. Apple]]"
   - "[[Norman Fairclough]]"
   - "[[Michael Crossley]]"
   - "[[Patricia Broadfoot]]"
+  - "[[Robert G. Hanvey]]"
+  - "[[Manfred B. Steger]]"
   - "[[Johann Heinrich Pestalozzi]]"
   - "[[Ian Hill]]"
   - "[[Immanuel Kant]]"
@@ -106,9 +110,9 @@ title: "Argument_Chiu_2012_JCST"
 argument_key: "Argument_Chiu_2012_JCST"
 argument_display_title: "全球化时代国际教育中的意识形态"
 argument_kind: "journal-article"
-argument_related_count: 69
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 73
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Journal of Curriculum Studies (Taiwan)"
 book_title: ""
@@ -128,7 +132,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 全球化背景下以批判视角审视国际教育定义、课程实践、[[International Schools|国际学校]]演变、高等教育商品化与[[Transnational Education|跨国教育]]援助的学术研究及多国政策案例。
 > - **张力** 各国国际教育活动在表面上共同指向提升国际素养与发展国际[[Student Attitude|态度]]，实践背后却同时交织着国家安全与外交[[Soft Power|软实力]]、跨国和平理解、[[Neoliberalism|新自由主义]]市场竞争以及全球伦理责任等彼此冲突的动力。
-> - **贡献** 厘清国际教育、教育国际化与全球教育（[[Global Education]]）的概念边界，将卡维塔·潘迪特（Kavita Pandit）的教育国际化四象限扩展至兼顾高等教育与中小学（Pandit, 2009），并构建整合双轴象限、三层同心圆演变、特征[[Discourse|话语]]指标与调色盘隐喻的国际教育意识形态坐标架构。
+> - **贡献** [[Julie Chiu|邱玉蟾]]（Julie Chiu）厘清国际教育、教育国际化与全球教育（[[Global Education]]）的概念边界，将卡维塔·潘迪特（Kavita Pandit）的教育国际化四象限扩展至兼顾高等教育与中小学（Pandit, 2009），并构建整合双轴象限、三层同心圆演变、特征[[Discourse|话语]]指标与调色盘隐喻的国际教育意识形态坐标架构。
 
 ---
 
@@ -185,7 +189,7 @@ issuing_organization: ""
 > [!feature] 学校实务中的国际教育四类用法（Marshall, 2006）
 > - **[[Development Education|发展教育]]** 学校开展国际教育时将重心放在发展议题上所采用的称谓。
 > - **比较教育** 实务界常与国际教育混用。[[Michael Crossley|迈克尔·克罗斯利]]（Michael Crossley）与[[Patricia Broadfoot|帕特丽夏·布罗德富特]]（Patricia Broadfoot）区分了比较（将对象并置以寻找异同）与单国教育实践的描述、分析及建议；美国[[Comparative and International Education Society|比较与国际教育学会]]在会名中加入国际一词，正是为了凸显这一特质。欧文·爱泼斯坦（Erwin H. Epstein）、亚当斯（Adams）与泰森（Theisen）同样强调国际教育指各国教育的实际运作（杨深坑, 2009）。
-> - **全球教育** 将国际思维融入国内教育体制，源于对资源短缺、军备竞赛、移民、失业、通货膨胀与人口过剩等世界性议题的回应（Alger & Harf, 1984）。罗伯特·汉维（Robert G. Hanvey）界定其旨在学习跨国界问题以及生态、文化、经济、政治与科技跨系统互联关系，培养包含全球化意识、全球现况认知、跨文化认知、全球动态认识与人类抉择认知五向度的[[Global Perspectives|全球视野]]（Hanvey, 1976）。
+> - **全球教育** 将国际思维融入国内教育体制，源于对资源短缺、军备竞赛、移民、失业、通货膨胀与人口过剩等世界性议题的回应（Alger & Harf, 1984）。[[Robert G. Hanvey|罗伯特·汉维]]（Robert G. Hanvey）界定其旨在学习跨国界问题以及生态、文化、经济、政治与科技跨系统互联关系，培养包含全球化意识、全球现况认知、跨文化认知、全球动态认识与人类抉择认知五向度的[[Global Perspectives|全球视野]]（Hanvey, 1976）。
 > - **[[Cosmopolitanism|世界主义]]** 指康拉德·冈内施（Konrad Gunesch）界定的个人文化认同形态，以及乌尔夫·汉纳茨（Ulf Hannerz）所指的对外部文化的理解力。
 
 > [!contrast-table] 国际教育、全球教育与教育国际化的区别
@@ -259,7 +263,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 意识形态借正式与潜在课程渗透校园，教育者不能沦为被动执行者
 
 > [!term] 意识形态的核心界定（Steger, 2009）
-> 曼弗雷德·斯蒂格（Manfred B. Steger）将意识形态界定为一套由广泛认定的想法和特定信仰构成的强势系统，它为社会重要群体深信并接受，把人类极其复杂的经验简化为若干诉求以引导社会政治活动（Steger, 2009）。
+> [[Manfred B. Steger|曼弗雷德·斯蒂格]]（Manfred B. Steger）将意识形态界定为一套由广泛认定的想法和特定信仰构成的强势系统，它为社会重要群体深信并接受，把人类极其复杂的经验简化为若干诉求以引导社会政治活动（Steger, 2009）。
 
 > [!chain-link] 为什么教育者必须看穿国际教育背后的权力关系
 > - **前提：国际互动必然生成并固化不平等结构**
@@ -314,7 +318,7 @@ issuing_organization: ""
 >
 > - **规模剧增与概念外延扩大期（1964—2000 年代）**
 >
->   受全球经济改善、跨国工作人力移动、母国侨民回流与提升国际竞争力思维四重因素推动（Yamato, 2003），全球国际学校从 1964 年预估 50 所激增至 1989 年约 1,000 所、学生达 500,000 人（Jonietz & Harris, 1991）。面对学校形态高度分化，迈克尔·马修斯（Michael Matthews）超越早期实务分类（Leach, 1969; Terwilliger, 1972; Sanderson, 1981），将国际学校视为伞架词并建立意识形态型—市场型连续谱（Matthews, 1989）。[[Ian Hill|伊恩·希尔]]（Ian Hills）进一步将国际主义教育范围从狭义的国际学校扩大为四类具国际心灵的学校（internationally-minded schools）：国家海外学校配母国国家课程、母国国内学校配国际课程、国际学校配国际课程、国际学校配多国国家课程（Hills, 2000），促使国际组织与各国体制内学校普遍投入广义国际教育（Cambridge & Thompson, 2004）。
+>   受全球经济改善、跨国工作人力移动、母国侨民回流与提升国际竞争力思维四重因素推动（Yamato, 2003），全球国际学校从 1964 年预估 50 所激增至 1989 年约 1,000 所、学生达 500,000 人（Jonietz & Harris, 1991）。面对学校形态高度分化，迈克尔·马修斯（Michael Matthews）超越早期实务分类（Leach, 1969; Terwilliger, 1972; Sanderson, 1981），将国际学校视为伞架词并建立意识形态型—市场型连续谱（Matthews, 1989）。[[Ian Hill|伊恩·希尔]]（Ian Hills）进一步将国际主义教育范围从狭义的国际学校扩大为四类[[International-mindedness|具国际心灵的学校]]（internationally-minded schools）：国家海外学校配母国国家课程、母国国内学校配国际课程、国际学校配国际课程、国际学校配多国国家课程（Hills, 2000），促使国际组织与各国体制内学校普遍投入广义国际教育（Cambridge & Thompson, 2004）。
 >
 > - **全球化务实化与工具抽取期（当代）**
 >

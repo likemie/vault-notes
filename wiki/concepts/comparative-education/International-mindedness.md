@@ -3,10 +3,12 @@ title: International-mindedness
 aliases:
   - 国际情怀
   - international mindedness
+  - 具国际心灵的学校
+  - Internationally-Minded Schools
 summary: "国际文凭组织在21世纪提出的教育理念与培养目标，围绕多语言学习、跨文化理解和参与全球事务建构学习者品质"
 type: concept
 domain: "comparative-education"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -46,6 +48,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Peng_2023_TJE]]"
+  - "[[Argument_Chiu_2012_JCST]]"
 confidence: medium
 status: draft
 created: 2026-12-13
@@ -105,7 +108,7 @@ updated: 2026-12-14
 
 > [!dev-timeline] 概念演变
 > - **1968–1990s — 国际理解与世界公民过渡** 国际文凭组织早期以国际理解作为官方使命，但对国家教育系统采取战略模糊；20 世纪 90 年代一度转向世界公民与跨文化理解。
-> - **2000 年 — 概念提出** Ian Hill 提出建设有国际情怀的学校，将国际教育重新定位为所有学校均可践行的理念。
+> - **2000 年 — 概念提出** Ian Hill 提出建设具国际心灵的学校（internationally-minded schools），将国际主义教育从名义上的[[International Schools|国际学校]]扩展至四类学校形态：国家海外学校配母国国家课程、母国国内学校配国际课程、国际学校配国际课程，以及国际学校配多国国家课程，促使各国体制内学校普遍投入广义国际教育。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012, p. 13)]]
 > - **2006 年 — 学习者品质绑定与去政治化转向** 在支持《[[Earth Charter|地球宪章]]》引发美国保守派激烈抨击后，国际文凭组织一方面与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）保持距离，另一方面发布学习者培养目标，以相对中立的国际情怀概念关联十项[[Ideal Learner|理想学习者]]品质。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]] [[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > - **2013 年 — 三大支柱界定** 国际文凭组织报告将多语言学习、跨文化理解与参与全球事务确立为国际情怀的三大支柱，并融合全球公民的行动导向。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
@@ -120,3 +123,4 @@ updated: 2026-12-14
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理国际情怀从国际理解到三大支柱的演变脉络，分析其去政治化与新自由主义工具化特征。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 剖析国际情怀三大核心主题及《地球宪章》争议后的去政治化转向，揭示其理想主义取向与民族国家新自由主义逻辑的张力。
+> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 将具国际心灵的学校四类形态纳入国际主义与全球化趋同场域分析，说明国际教育如何从狭义国际学校扩展至体制内国内学校。

@@ -1591,7 +1591,9 @@
     "path": "wiki/concepts/comparative-education/International-mindedness.md",
     "aliases": [
       "国际情怀",
-      "international mindedness"
+      "international mindedness",
+      "具国际心灵的学校",
+      "Internationally-Minded Schools"
     ]
   },
   {
@@ -36947,6 +36949,17 @@
     ]
   },
   {
+    "title": "Manfred B. Steger",
+    "type": "person",
+    "path": "wiki/persons/global/Manfred B. Steger.md",
+    "aliases": [
+      "曼弗雷德·斯蒂格",
+      "曼弗雷德·B·斯蒂格",
+      "Steger, M. B.",
+      "M. B. Steger"
+    ]
+  },
+  {
     "title": "Pankaj Mishra",
     "type": "person",
     "path": "wiki/persons/global/Pankaj Mishra.md",
@@ -38041,6 +38054,16 @@
       "Tsai, C.-C.",
       "C. C. Tsai",
       "C.-C. Tsai"
+    ]
+  },
+  {
+    "title": "Julie Chiu",
+    "type": "person",
+    "path": "wiki/persons/taiwan/Julie Chiu.md",
+    "aliases": [
+      "邱玉蟾",
+      "Chiu, J.",
+      "Chiu, Julie"
     ]
   },
   {
@@ -42439,6 +42462,17 @@
       "Robert H. Ennis",
       "罗伯特·恩尼斯",
       "恩尼斯"
+    ]
+  },
+  {
+    "title": "Robert G. Hanvey",
+    "type": "person",
+    "path": "wiki/persons/us/Robert G. Hanvey.md",
+    "aliases": [
+      "罗伯特·汉维",
+      "罗伯特·G·汉维",
+      "Hanvey, R. G.",
+      "R. G. Hanvey"
     ]
   },
   {

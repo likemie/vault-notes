@@ -53,7 +53,7 @@ updated: 2026-12-14
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 米尔顿·贝内特（Milton Bennett）于 1993 年在 *Principles of Training and Development* 发表论文 *Intercultural Sensitivity*（第 25 卷第 21 期，第 185–206 页），系统提出该发展模型（据[[Primary and Secondary Documents|二手文献]]转引）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> - **提出者与原始文本** 米尔顿·贝内特（Milton Bennett）于 1993 年在 *Principles of Training and Development* 发表 *Intercultural Sensitivity* 一文（第 25 卷第 21 期，第 185–206 页），系统提出该发展模型（据[[Primary and Secondary Documents|二手文献]]转引）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > - **原初问题** 辨析跨文化培训与教育情境中学习者面对文化差异时的心理发展阶梯，区分排斥性单一文化心态与[[Open-Mindedness|开放性]]跨文化能力。
 > - **形成路径** 将跨文化认知划分为民族中心主义与种族相对主义两大取向，并在其间确立六个连续阶段，以刻画个体信念之网在接触异文化时的重组过程。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
