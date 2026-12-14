@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 18
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 21
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1934"
 died: "2024"
 lifespan: "1934–2024"
@@ -29,8 +29,11 @@ related_concepts:
   - "[[Educational Reductionism]]"
   - "[[School Leadership]]"
   - "[[Academic Freedom]]"
+  - "[[Social Class]]"
+  - "[[Social Economy]]"
   - "[[Champ]]"
   - "[[Technical Rationality]]"
+  - "[[Evidence-Based Teaching]]"
 related_theories: []
 related_methods:
   - "[[Quantitative Research]]"
@@ -49,7 +52,7 @@ related_arguments:
 confidence: medium
 status: completed
 created: '2026-05-07'
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 ---
@@ -87,10 +90,10 @@ updated: 2026-11-15
 ---
 
 > [!claim] 核心思想
-> 大学及其学者在自由民主社会中承担独立的权力制衡职能，必须基于公正客观的研究向执政权力和意识形态说真话；坚决捍卫[[Academic Freedom|学术自由]]以抵御[[New Managerialism|新管理主义]]与财政原教旨主义的侵蚀，强调真正的社会良知必须直面社会阶级、贫困与结构性不平等，反对将复杂的教育成就差距化约为纯粹校内教学技巧的还原主义倾向。
+> 大学及其学者在自由民主社会中承担独立的权力制衡职能，必须基于公正客观的研究向执政权力和意识形态说真话；坚决捍卫[[Academic Freedom|学术自由]]以抵御[[New Managerialism|新管理主义]]与财政原教旨主义的侵蚀，强调真正的社会良知必须直面[[Social Class|社会阶级]]、贫困与结构性不平等，反对将复杂的教育成就差距化约为纯粹校内教学技巧的还原主义倾向。
 
 > [!citation-card] 学科技术批评与社会良知的规范界分
-> 学术领域内部的批评者关注学科内部研究质量、方法与前提假设，其工作局限于教育系统内部；[[Critic and Conscience of Society|社会的批评者与良知]]必须把社会阶级、物质贫困、家庭资源与社区生活机会等非学校因素置于分析核心，因为这些因素才代表着社会的实体存在。排除非学校因素客观上为政策制定者回避深层社会经济不平等的治理责任提供了便利工具。[[Argument_Grace_2010_NZJES|(Grace, 2010, pp. 90–91)]]
+> 学术领域内部的批评者关注学科内部研究质量、方法与前提假设，其工作局限于教育系统内部；[[Critic and Conscience of Society|社会的批评者与良知]]必须把社会阶级、物质贫困、家庭资源与社区生活机会等非学校因素置于分析核心，因为这些因素才代表着社会的实体存在。排除非学校因素客观上为政策制定者回避深层[[Social Economy|社会经济]]不平等的治理责任提供了便利工具。[[Argument_Grace_2010_NZJES|(Grace, 2010, pp. 90–91)]]
 >
 > *...to be a critic within an academic [[Champ|field]] is a necessary and standard function... to be a critic and conscience of society is a different role... the 'non-school factors' are society... omitting them provides an alibi for politicians to avoid addressing social and economic inequalities. [[Argument_Grace_2010_NZJES|(Grace, 2010, pp. 90–91)]]*
 
@@ -99,7 +102,7 @@ updated: 2026-11-15
 > [!influence-path] 影响路径
 > - **理论路径** 倡导批判性政策奖学金（Policy Scholarship），打破传统教育管理学过分偏向[[Technical Rationality|技术理性]]与效率指标的局限，为理解教育领导、道德伦理与公共使命提供理论框架。
 > - **法制与政策路径** 首创并将“[[Critic and Conscience of Society|社会的批评者与良知]]”写入新西兰成文法，成为全球[[Higher Education Act of 1965|高等教育法]]制中以成文法条确立大学防范国家干预、履行公共真理核查职能的典范案例。
-> - **学术批判路径** 在 2010 年新西兰大论战中树立规范标尺，指明去语境化的循证教学论在政治经济学层面的保守后果，推动学界反思实证[[Quantitative Research|量化研究]]与社会结构正义的深层关联。
+> - **学术批判路径** 在 2010 年新西兰大论战中树立规范标尺，指明去语境化的[[Evidence-Based Teaching|循证教学论]]在政治经济学层面的保守后果，推动学界反思实证[[Quantitative Research|量化研究]]与社会结构正义的深层关联。
 
 ---
 

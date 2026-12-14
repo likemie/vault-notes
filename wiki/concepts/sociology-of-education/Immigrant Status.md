@@ -9,7 +9,7 @@ aliases:
 summary: "学生及其家庭因跨国迁徙而在迁入国教育系统中所具有的人口学与社会学归属特征，通常划分为第一代与第二代移民；在教育实证中是解释学业成就鸿沟、早期学制分选偏差与阶层隔离的核心变量。"
 type: concept
 domain: "sociology-of-education"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Interaction Effect]]"
   - "[[Student Engagement]]"
   - "[[The Sublime]]"
+  - "[[Multiculturalism]]"
   - "[[Dependent Variable]]"
 related_theories: []
 related_methods:
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-21
+updated: 2026-12-14
 ---
 
 ---
@@ -155,7 +156,7 @@ updated: 2026-11-21
 > > - **制度性再生产立场** [[Alexander Oettl|厄特尔]]与鲍默特等实证学者指出，在缺乏延缓分流与全日制配套的硬性分轨学制下，[[The Sublime|崇高]]抱负难以抵御十岁早期分选的制度性歧视，移民身份在实践中直接沦为底层分流标签。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 620–621)]]
 
 > [!warning|limits] 适用局限
-> 移民身份的影响高度取决于迁入国的移民融入政策（多元文化整合 vs 同化模式）与学制结构（综合学制 vs 早期分轨）；在全面[[Gesamtschule|综合中学]]普及且提供密集双语沉浸的系统中，移民身份的负面效应可被大幅削减甚至消除。
+> 移民身份的影响高度取决于迁入国的移民融入政策（[[Multiculturalism|多元文化]]整合 vs 同化模式）与学制结构（综合学制 vs 早期分轨）；在全面[[Gesamtschule|综合中学]]普及且提供密集双语沉浸的系统中，移民身份的负面效应可被大幅削减甚至消除。
 
 ---
 

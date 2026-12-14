@@ -13,10 +13,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 48
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 50
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "1939"
 died: ""
 lifespan: "1939–至今"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Joint Practice Development]]"
   - "[[Paradigm]]"
   - "[[Typification]]"
+  - "[[Social Class]]"
   - "[[Tracking]]"
   - "[[Counter-School Culture]]"
   - "[[Knowledge Production]]"
@@ -41,6 +42,7 @@ related_concepts:
   - "[[Communities of Practice]]"
   - "[[Knowledge Transfer]]"
   - "[[Professional Judgment]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Mutual Learning]]"
   - "[[Cumulative Innovation]]"
   - "[[Operationalization]]"
@@ -84,7 +86,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-08
-updated: 2026-11-21
+updated: 2026-12-14
 ---
 
 ---
@@ -117,7 +119,7 @@ updated: 2026-11-21
 ---
 
 > [!thought-timeline] 思想发展
-> - **1960s–1970s — 微观互动社会学与课堂分层机制** 将考察焦点从宏观社会阶级结构转向微观课堂人际互动，运用[[Symbolic Interactionism|符号互动论]]与越轨社会学剖析师生标签机制。
+> - **1960s–1970s — 微观互动社会学与课堂分层机制** 将考察焦点从宏观[[Social Class|社会阶级]]结构转向微观课堂人际互动，运用[[Symbolic Interactionism|符号互动论]]与越轨社会学剖析师生标签机制。
 >   - **代表著作** *Social Relations in a Secondary School* (1967); *Deviance in Classrooms* (1975, with Hester & Mellor).
 >   - **关键概念／方法** 能力流轨（[[Tracking|Streaming]]）、[[Counter-School Culture|反学校亚文化]]（Anti-school Subculture）、[[Typification|类型化]]、参与式观察、[[Ethnography|民族志]]。
 >   - **阶段转向** 打破[[Structural Functionalism|结构功能主义]]对学校社会化功能的静态假定，证实能力分流通过剥夺底层学生的学术声誉，迫使其在同侪群体中构建抵触权威的[[Counter-School Culture|反学校文化]]。
@@ -142,7 +144,7 @@ updated: 2026-11-21
 > [!citation-card] 教学作为研究本位专业：医学类比的政策起点
 > 戴维·哈格里夫斯在 1996 年伦敦演说中指出，当代教育研究耗费大量公共资源却未能为课堂实践提供累积、可靠且具行动指导力的证据支持；教学应效仿临床医学的演进路径，建立由严谨经验研究系统支撑的专业知识库，推动专业实践从个体经验手艺走向实证科学基础。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR|(Hagevold et al., 2026, p. 2)]]
 >
-> *Hargreaves argued that educational research failed to provide a cumulative and reliable body of evidence to inform practice, advocating that teaching transform into a research-based profession akin to evidence-based medicine.*
+> *Hargreaves argued that educational research failed to provide a cumulative and reliable body of evidence to inform practice, advocating that teaching transform into a research-based profession akin to [[Evidence-Based Medicine|evidence-based medicine]].*
 
 > [!citation-card] 联合实践发展：超越单向知识转移
 > 知识在教育专业人员之间的流动体现为多元主体在相互观摩、研讨与共同探究中对隐性实践智慧的联合再造。联合实践发展（JPD）的核心在于促成实践者对专业行规的共建与反思，超越单向静态的技术处方传递。[[Argument_Brown_Greany_2018_LPS|(Brown & Greany, 2018, p. 214)]]

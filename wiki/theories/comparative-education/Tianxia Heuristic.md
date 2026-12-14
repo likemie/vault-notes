@@ -11,10 +11,10 @@ aliases:
 summary: "源自中国古典天下观并由马金森、杨锐等学者转译至比较与高等教育领域的理论启发式框架，构想无边界、关系性互联的全球知识空间，旨在容纳和而不同以及等级与平等的辩证共生，为超越西方民族国家中心主义二元对立提供非西方认识论与空间治理本体论。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 37
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 41
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/comparative-education
   - higher-education
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Transnational Education]]"
   - "[[Knowledge Production]]"
+  - "[[Internationalism]]"
   - "[[Paradigm]]"
   - "[[Epistemology]]"
   - "[[Ontology]]"
@@ -31,15 +32,18 @@ related_concepts:
   - "[[Knowledge Power]]"
   - "[[Developmentalism]]"
   - "[[Knowledge Diplomacy]]"
+  - "[[Educational Space]]"
   - "[[Operationalization]]"
   - "[[Normalization through Knowledge Cooperation]]"
   - "[[Open-Mindedness]]"
   - "[[International Education]]"
   - "[[Technology Transfer]]"
+  - "[[Regionness]]"
   - "[[Discourse]]"
   - "[[Research Question]]"
   - "[[Scientific Mobility]]"
   - "[[Heterogeneity]]"
+  - "[[Multiculturalism]]"
   - "[[Network Governance]]"
   - "[[Academic Freedom]]"
   - "[[Variable]]"
@@ -68,14 +72,14 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-20
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
 
 > [!theory-position] 理论定位
 > - **解释对象** 后西方时代[[Transnational Education|跨国高等教育]]秩序、全球[[Knowledge Production|知识生产]]格局以及多元多边大学联盟治理模式。
-> - **理论问题** 解释战后北美自由国际主义二元对立[[Paradigm|范式]]（地缘权力博弈 vs 利他发展合作）无法合理解释的复杂多边教育实践，回应国际学术交流中层级差异与对等共赢如何并存的制度谜题。
+> - **理论问题** 解释战后北美自由[[Internationalism|国际主义]]二元对立[[Paradigm|范式]]（地缘权力博弈 vs 利他发展合作）无法合理解释的复杂多边教育实践，回应国际学术交流中层级差异与对等共赢如何并存的制度谜题。
 > - **理论类型** 非西方[[Epistemology|认识论]]启发式框架（Heuristic Framework）与空间治理[[Ontology|本体论]]。
 > - **知识位置** 处于比较教育学、高等教育政治经济学与非西方[[Wight's Three Traditions of International Theory|国际关系理论]]的交叉前沿。
 
@@ -88,7 +92,7 @@ updated: 2026-11-11
 > - **提出者与原始文本** 思想源头来自中国古典先秦天下秩序观；哲学家[[Zhao Tingyang|赵汀阳]]（Zhao Tingyang, 2006, 2016）在《天下体系：世界制度哲学导论》中将其重构为超越西方威斯特伐利亚民族国家主权体系的世界制度哲学；西蒙·马金森（Simon Marginson, 2022）与[[Rui Yang|杨锐]]（Rui Yang）等学者（Yang et al., 2022）进而将其转译为高等教育学界的天下启发式[[Analytic Framework|分析框架]]（Tianxia Heuristic）。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1704)]]
 > - **原初问题** 既有国际关系[[Geopolitics|地缘政治视角]]习惯将跨国高教倡议判定为谋求霸权的[[Knowledge Power|知识权力]]工具，而[[Developmentalism|发展主义叙事]]则将其简化为利他援助的[[Knowledge Diplomacy|知识外交]]平台，导致分析工具陷入非此即彼的二元僵局。
 > - **理论资源与材料** 汲取先秦儒家天下一家与和而不同的哲学命题，对话当代全球知识网络拓扑结构与中国高校牵头组建[[Belt and Road Initiative|一带一路]]多边大学联盟的实证案例。
-> - **形成路径** 从哲学[[Ontology|本体论]]层面的以世界为尺度构想，下沉至高等教育空间治理的[[Operationalization|操作化]]启发框架，提炼网络关系、层级平衡与自愿认同等分析维度。
+> - **形成路径** 从哲学[[Ontology|本体论]]层面的以世界为尺度构想，下沉至高等[[Educational Space|教育空间]]治理的[[Operationalization|操作化]]启发框架，提炼网络关系、层级平衡与自愿认同等分析维度。
 
 > [!dev-timeline] 理论版本与贡献
 > - **2006–2016 赵汀阳《天下体系》奠定哲学[[Paradigm|范式]]** 提出天下作为世界公共制度的本体构想，主张以世界性思考超越民族国家私利，但也因带有将传统朝贡体制与中心同化理想化的倾向而引发学术争论。[[Argument_Bulag_2024_CE|(Bulag, 2024, pp. 106–107)]]
@@ -111,7 +115,7 @@ updated: 2026-11-11
 ---
 
 > [!theory-proposition] 命题一｜全球高等教育是无边界且相互依存的单一网络化集体主体
-> 该命题确立了天下启发式框架的基础[[Ontology|本体论]]。区别于将[[International Education|国际教育]]视为离散主权国家间竞争或单向[[Technology Transfer|技术转移]]的传统[[Paradigm|范式]]，天下视角主张从全球整体尺度思考知识秩序，认为任何区域性或国家层面的学术实力发展都是全球知识网络生态演化的一部分。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1704)]]
+> 该命题确立了天下启发式框架的基础[[Ontology|本体论]]。区别于将[[International Education|国际教育]]视为离散主权国家间竞争或单向[[Technology Transfer|技术转移]]的传统[[Paradigm|范式]]，天下视角主张从全球整体尺度思考知识秩序，认为任何[[Regionness|区域性]]或国家层面的学术实力发展都是全球知识网络生态演化的一部分。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1704)]]
 
 > [!example|notitle]
 > 在考察跨国高等教育区域化进程时，天下视角促使研究者聚焦区域校际网络如何共同提升应对气候变化与水资源安全等全球性挑战的协同行动能力。
@@ -141,7 +145,7 @@ updated: 2026-11-11
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---------|:---------------|:-----------------|:-----------------|
 > | 命题一：以天下观天下 | **整体性与边界开放度** 联盟如何界定合作地理范围与网络[[Open-Mindedness\|开放性]]？ | 组织章程宗旨宣言、会员国别与洲际分布、准入门槛条款。 | 广泛接纳不同区域与类型高校支持整体性阐释；严格封闭排他则显示特定地缘圈层导向。 |
-> | 命题二：和而不同 | **制度多样性与自主权** 多边网络能否包容[[Heterogeneity\|异质性]]办学类型与多元学术规程？ | 专业学科子网设置、子项目牵头校分布、多元文化活动机制。 | 允许成员高校自主设立专业议程支持和而不同；强推单一评价标准则违背该原则。 |
+> | 命题二：和而不同 | **制度多样性与自主权** 多边网络能否包容[[Heterogeneity\|异质性]]办学类型与多元学术规程？ | 专业学科子网设置、子项目牵头校分布、[[Multiculturalism\|多元文化]]活动机制。 | 允许成员高校自主设立专业议程支持和而不同；强推单一评价标准则违背该原则。 |
 > | 命题二：等级与平等共生 | **权力结构与资助分布** 决策权集中度与资源获取的普惠性如何配置？ | 理事会构成比例、闭门举荐规程、科研基金竞争门槛与额度。 | 精英定向高额资助表征纵向引领，广泛小额青年流动表征横向互惠，二者共存印证辩证共生。 |
 > | 命题三：以世界为中心 | **网络交叠与去中心化** 组织是构建封闭势力范围还是织密多边交叠网络？ | 成员与外部国际组织（IAU/APRU 等）重叠度、跨网联合研发课题。 | 鼓励跨网交叠表征去中心化[[Network Governance\|网络治理]]，强制排他性联盟协议则表征霸权势力划分。 |
 

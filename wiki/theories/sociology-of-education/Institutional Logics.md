@@ -8,7 +8,7 @@ aliases:
 summary: "组织社会学分析视角，将制度逻辑界定为塑造行动者物质实践、预设、价值与意义建构的历史性社会模式，用于解释高校内多重逻辑竞争如何驱动组织转型与学术知识发展"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 17
+theory_related_count: 18
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -19,6 +19,7 @@ tags:
   - theme/institutional-change
 related_concepts:
   - "[[Primary and Secondary Documents]]"
+  - "[[Multiculturalism]]"
   - "[[Document]]"
   - "[[Operationalization]]"
   - "[[Professional Support Staff]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-26
-updated: 2026-12-03
+updated: 2026-12-14
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-12-03
 
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 帕特里夏·桑顿与威廉·奥卡西奥于 1999 年在《美国社会学期刊》（*American Journal of Sociology*）提出制度逻辑界定（Thornton & Ocasio, 1999, p. 804），随后与迈克尔·朗斯伯里在 2012 年专著《制度逻辑视角》（*The Institutional Logics Perspective*）中将其系统化为文化、结构与过程分析框架（原始文本尚未入库，相关介绍均据[[Primary and Secondary Documents|二手文献]]整理）。
-> - **原初问题** 解释高管更替与行业权力结构变迁为何随历史时期呈现不同规则，揭示单一理性效率假设无法覆盖的多元文化与制度根源。
+> - **原初问题** 解释高管更替与行业权力结构变迁为何随历史时期呈现不同规则，揭示单一理性效率假设无法覆盖的[[Multiculturalism|多元文化]]与制度根源。
 > - **理论资源与材料** 最初依托对美国高等教育出版业（1958–1990 年）高管更替的经验考察，将宏观社会制度秩序与组织内部权力更替及实践规则相连接（据二手[[Document|文献]]引述）。
 > - **形成路径** 将宏观社会制度拆解为可塑造个体思考与行动的物质实践及符号信念模式，进而在 2012 年提炼出市场、专业与国家等相互竞争的核心制度逻辑类型，确立竞争性逻辑触发制度转型的因果路径。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1055–1056)]]
 

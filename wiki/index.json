@@ -1819,6 +1819,17 @@
     ]
   },
   {
+    "title": "Multiculturalism",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Multiculturalism.md",
+    "aliases": [
+      "多元文化主义",
+      "多元文化",
+      "多元文化教育",
+      "Multicultural Education"
+    ]
+  },
+  {
     "title": "Multilateral Development Bank",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Multilateral Development Bank.md",
@@ -15607,6 +15618,16 @@
     ]
   },
   {
+    "title": "American Exceptionalism",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/American Exceptionalism.md",
+    "aliases": [
+      "美国例外论",
+      "美国例外",
+      "美国优越论"
+    ]
+  },
+  {
     "title": "Anaconda in the Chandelier",
     "type": "concept",
     "path": "wiki/concepts/political-economy-geopolitics/Anaconda in the Chandelier.md",
@@ -16681,6 +16702,16 @@
       "知识资本",
       "精神资本",
       "mental capital"
+    ]
+  },
+  {
+    "title": "Intellectual Colonization",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Intellectual Colonization.md",
+    "aliases": [
+      "智识殖民",
+      "知识殖民",
+      "Intellectual Colonialism"
     ]
   },
   {
@@ -23122,12 +23153,28 @@
     ]
   },
   {
+    "title": "Social Class",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Social Class.md",
+    "aliases": [
+      "社会阶级"
+    ]
+  },
+  {
     "title": "Social Episodes",
     "type": "concept",
     "path": "wiki/concepts/sociology-of-education/Social Episodes.md",
     "aliases": [
       "社会片段",
       "social episode"
+    ]
+  },
+  {
+    "title": "Social Reproduction",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Social Reproduction.md",
+    "aliases": [
+      "社会再生产"
     ]
   },
   {
@@ -38901,6 +38948,16 @@
     ]
   },
   {
+    "title": "Leslie Sklair",
+    "type": "person",
+    "path": "wiki/persons/uk/Leslie Sklair.md",
+    "aliases": [
+      "莱斯利·斯克莱尔",
+      "斯克莱尔",
+      "Sklair, L."
+    ]
+  },
+  {
     "title": "Louis Cohen",
     "type": "person",
     "path": "wiki/persons/uk/Louis Cohen.md",
@@ -39507,6 +39564,18 @@
     "aliases": [
       "特蕾西·伯恩斯",
       "Burns, T."
+    ]
+  },
+  {
+    "title": "Tristan Bunnell",
+    "type": "person",
+    "path": "wiki/persons/uk/Tristan Bunnell.md",
+    "aliases": [
+      "特里斯坦·邦内尔",
+      "特里斯坦·本奈尔",
+      "邦内尔",
+      "本奈尔",
+      "Bunnell, T."
     ]
   },
   {
@@ -48129,6 +48198,15 @@
     "subtype": "organization"
   },
   {
+    "title": "Aga Khan Academies",
+    "type": "fact",
+    "path": "wiki/facts/global/Aga Khan Academies.md",
+    "aliases": [
+      "阿迦汗学院"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "ASEAN",
     "type": "fact",
     "path": "wiki/facts/global/ASEAN.md",
@@ -49380,7 +49458,9 @@
       "Career-related Programme",
       "Career-related Program",
       "CP",
-      "IB CP"
+      "IB CP",
+      "IBCC",
+      "IB Career Related Certificate"
     ],
     "subtype": "program"
   },
@@ -58831,6 +58911,11 @@
     "title": "Argument_BrunoJofre_Schriewer_2012_Routledge",
     "type": "argument",
     "path": "wiki/arguments/books/BrunoJofre_Schriewer_2012_Routledge/Argument_BrunoJofre_Schriewer_2012_Routledge.md"
+  },
+  {
+    "title": "Argument_Bunnell_2019_Emerald",
+    "type": "argument",
+    "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald.md"
   },
   {
     "title": "Argument_Cheng_2026_KeJiChuangXin",

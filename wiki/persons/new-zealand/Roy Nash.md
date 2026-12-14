@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 31
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1944"
 died: "2006"
 lifespan: 1944–2006
@@ -24,6 +24,7 @@ tags:
   - social-class
   - school-effectiveness
 related_concepts:
+  - "[[Social Class]]"
   - "[[Critic and Conscience of Society]]"
   - "[[Determinism]]"
   - "[[International Education]]"
@@ -37,6 +38,7 @@ related_concepts:
   - "[[Critical Pedagogy]]"
   - "[[Neoliberalism]]"
   - "[[School Effectiveness]]"
+  - "[[Social Economy]]"
   - "[[Operationalization]]"
   - "[[Causality]]"
   - "[[Academic Achievement]]"
@@ -62,14 +64,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-17
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 英国裔新西兰批判教育社会学家、教育学讲席教授，生前长期执教于新西兰梅西大学（Massey University）教育政策与社会科学系。
-> - **核心角色** [[Critical Realism|批判实在论]]在教育社会学中的关键倡导者；新西兰社会阶级与学业不平等实证研究的奠基学者；大学履行“[[Critic and Conscience of Society|社会的批评者与良知]]”法定职能的典范人物。
+> - **核心角色** [[Critical Realism|批判实在论]]在教育社会学中的关键倡导者；新西兰[[Social Class|社会阶级]]与学业不平等实证研究的奠基学者；大学履行“[[Critic and Conscience of Society|社会的批评者与良知]]”法定职能的典范人物。
 > - **代表贡献** 创立教育不平等的认知与阶级再生产整合解释模型；实证揭示 70% 至 80% 的学业方差根植于家庭阶级背景，驳斥智商[[Determinism|决定论]]；深刻警示去语境化的量化统计极易沦为推行争议政策的宣传工具。
 
 > [!citation-card] 纳什论[[Quantitative Research|量化研究]]沦为宣传工具的危险性
@@ -125,7 +127,7 @@ updated: 2026-11-19
 > > [!axis] 社会阶级结构制约 vs [[School Effectiveness|学校效能]]独立论
 > > 围绕学校教育能否独立抹平阶级差距与学业不平等，纳什的阶级实在论与学校效能运动展开长期交锋。
 > >
-> > - **Roy Nash (2003)** 坚持方差分解实证结果，指出 70% 至 80% 的学业差异深植于家庭阶级背景与校外资源，缺乏外部社会经济改革的学校干预无法消除结构性不平等。[[Argument_Grace_2010_NZJES|(Grace, 2010, p. 91)]]
+> > - **Roy Nash (2003)** 坚持方差分解实证结果，指出 70% 至 80% 的学业差异深植于家庭阶级背景与校外资源，缺乏外部[[Social Economy|社会经济]]改革的学校干预无法消除结构性不平等。[[Argument_Grace_2010_NZJES|(Grace, 2010, p. 91)]]
 > > - **学校效能论者与新自由主义改革者** 主张学校和教师能够克服家庭背景缺陷，将教育改革焦点集中于校内教学技术和教师绩效问责。
 
 > [!warning] 未解问题与边界

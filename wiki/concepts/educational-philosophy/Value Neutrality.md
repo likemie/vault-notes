@@ -10,7 +10,7 @@ aliases:
 summary: "主张科学研究应排除研究者主观价值偏见并保持程序中立的认识论规范；在启蒙发轫期曾服从于道德改良，在韦伯与20世纪实证学派中被法典化为科学基石，在批判理论中被解构为维护统治的意识形态，并在当代公共与科技竞争中凸显为区分描述性经验事实与规范性道德评价的认知脱钩求真能力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 101
+related_count: 102
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Discursive Field]]"
   - "[[Evidence-Based Education]]"
   - "[[Professional Judgment]]"
+  - "[[Social Class]]"
   - "[[Cognitive Decoupling]]"
   - "[[Epoché]]"
   - "[[Technical Rationality]]"
@@ -131,7 +132,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -235,7 +236,7 @@ updated: 2026-12-09
 > **循证科学修辞与新自由主义审计治理合谋** 该维度深入当代教育政策反思，解构[[Evidence-Based Education|循证教育]]运动如何利用“价值中立数据”瓦解教师[[Professional Judgment|专业判断]]并推行去政治化的量化问责。
 
 > [!claim] [[Terry Wrigley|Wrigley, T.]]
-> **循证教育的中立修辞与新自由主义审计治理** 循证教育（EBE）狂热标榜“客观、中立、去价值”的 [[Randomised Controlled Trials|RCT]] [[Effect Size|效应量]]与统计均值，本质上是新自由主义审计文化的修辞策略；它刻意绕开关于教育根本目的（如教化 [[Bildung]]、民主解放与社会阶级平等）的民主辩论，将高度复杂的政治与道德抉择窄化为去情境的数学效率计算，极大地剥夺了教师基于微观教学情境的[[Professional Judgment|专业判断力]]。[[Argument_Wrigley_2018_BERJ|Wrigley (2018, pp. 4, 16)]]
+> **循证教育的中立修辞与新自由主义审计治理** 循证教育（EBE）狂热标榜“客观、中立、去价值”的 [[Randomised Controlled Trials|RCT]] [[Effect Size|效应量]]与统计均值，本质上是新自由主义审计文化的修辞策略；它刻意绕开关于教育根本目的（如教化 [[Bildung]]、民主解放与[[Social Class|社会阶级]]平等）的民主辩论，将高度复杂的政治与道德抉择窄化为去情境的数学效率计算，极大地剥夺了教师基于微观教学情境的[[Professional Judgment|专业判断力]]。[[Argument_Wrigley_2018_BERJ|Wrigley (2018, pp. 4, 16)]]
 
 > [!claim] [[Gert Biesta|Biesta, G.]]
 > **“什么有效”的价值盲视与民主赤字** “什么有效”（What Works）的判定必然受制于规范价值框架，因为“有效性”始终内嵌着“对什么目标有效”与“对谁有效”的价值取向；如果放弃对教育三个维度（资格化、社会化与主体化）的价值审议，盲从所谓中立实证数据，教育学便会彻底沦为技术主义附庸。[[Argument_Biesta_2010_SPE|Biesta (2010)]]

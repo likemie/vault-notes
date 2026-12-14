@@ -7,7 +7,7 @@ aliases:
 summary: "一种将课程与教学视为文化政治斗争场域的批判教育哲学，主张以学生的活经验为起点，通过对话式提问、批判意识觉醒与可能性的语言，解构传统储蓄式教育与当代数智异化中的权力压迫，旨在培育具有自主性与社会解放潜能的批判求知者。"
 type: concept
 domain: "educational-philosophy"
-related_count: 62
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -51,17 +51,22 @@ related_concepts:
   - "[[Structural Adjustment Programs]]"
   - "[[Hidden Curriculum]]"
   - "[[Paradigm]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[South-South Cooperation]]"
   - "[[Geopolitics of Knowledge]]"
   - "[[Forced Knowledge Transfer]]"
   - "[[Policy Borrowing]]"
   - "[[Posthumanism]]"
+  - "[[Dialogue in Education]]"
+  - "[[Educational Privatisation]]"
+  - "[[Curriculum Ideologies]]"
   - "[[Central Phenomenon]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Post-colonial Theory]]"
   - "[[Formative Epistemic Injustice]]"
   - "[[Modernization Theory]]"
+  - "[[Epistemic Injustice]]"
 related_methods:
   - "[[Discourse Analysis]]"
 related_instruments: []
@@ -89,7 +94,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-17
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
@@ -198,7 +203,7 @@ updated: 2026-12-07
 > **教育即政治与超越西方资本主义现代性** 伊拉·肖尔与[[Paulo Freire|保罗·弗莱雷]]（Shor & Freire, 1987）深刻指出，教育在本质上蕴含着鲜明的政治属性，根本不存在脱离政治意识形态的中立教育。[[Val D. Rust|瓦尔·拉斯特]]等人（[[Argument_Rust_2009_Reflections|Rust et al., 2009]]）进一步结合[[Henry Giroux|吉鲁]]（Henry Giroux）的再生产理论，批判主流比较教育学长期将追求西方工业现代性作为定义教育的潜意识基准，实质上合谋了资本主义跨国扩张；核心国家通过附带苛刻前置条件的跨国援助与[[Structural Adjustment Programs|结构调整方案]]，向发展中国家强制移植私有化体制与依附性[[Hidden Curriculum|隐蔽课程]]。[[UNESCO|联合国教科文组织]]《[[Education for All|全民教育]]》（EFA）在亚非拉的推进历程表明，被迫照搬外部市场化模式的国家普遍受挫，而坚持主权自决与社会主义人道主义国家动员的古巴则取得了突出的教育成就。比较教育学必须彻底扬弃技术官僚干涉，转向以主权自决与社会正义为核心的解放实践（praxis of liberation）。[[Argument_Rust_2009_Reflections|Rust et al. (2009, pp. 133–135)]]
 
 > [!claim] Stone, D., Porto de Oliveira, O., & Pal, L. A.
-> **[[Representational Knowledge|代表性知识]]反向流动打破北方中心[[Paradigm|范式]]垄断** 黛安·斯通等学者（[[Argument_Stone_2020_PolSoc|Stone et al., 2020]]）指出，批判教育学在发轫之初即深深植根于全球南方的生存体验与底层道义团结（Freire, 1970）。20 世纪 70 年代，弗莱雷在流亡期间通过世界基督教协进会以及与坦桑尼亚总统朱利叶斯·尼雷尔（Julius Nyerere）等南方领袖的实践合作，推动以意识化与批判性对话为核心的代表性知识反向流动至日内瓦、欧洲和北美学术界，打破了全球北方对教育知识流动的单向技术垄断，在跨国政策空间确立了具有南方向北方扩散特征的解放范式。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 6–7)]]
+> **[[Representational Knowledge|代表性知识]]反向流动打破北方中心[[Paradigm|范式]]垄断** 黛安·斯通等学者（[[Argument_Stone_2020_PolSoc|Stone et al., 2020]]）指出，批判教育学在发轫之初即深深植根于全球南方的生存体验与底层道义团结（Freire, 1970）。20 世纪 70 年代，弗莱雷在流亡期间通过世界基督教协进会以及与坦桑尼亚总统朱利叶斯·尼雷尔（Julius Nyerere）等南方领袖的实践合作，推动以意识化与批判性对话为核心的代表性知识反向流动至日内瓦、欧洲和北[[Philosophical Aesthetics|美学]]术界，打破了全球北方对教育知识流动的单向技术垄断，在跨国政策空间确立了具有南方向北方扩散特征的解放范式。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 6–7)]]
 
 ---
 
@@ -252,16 +257,16 @@ updated: 2026-12-07
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Banking Model of Education]] | 概念 | 批判教育学所批判的传统灌输式教育模式。 |
-> | [[Problem-Posing Education]] | 概念 | 弗莱雷提出的解放性对话教学范式。 |
+> | [[Problem-Posing Education]] | 概念 | 弗莱雷提出的解放性[[Dialogue in Education\|对话教学]]范式。 |
 > | [[Praxis]] | 概念 | 批判意识觉醒过程中行动与反思的辩证统一。 |
 > | [[Conscientization]] | 概念 | 学习者洞悉结构性压迫并采取解放行动的意识觉醒过程。 |
 > | [[Epistemic Agency]] | 概念 | 批判教育学在数智时代致力于捍卫的学生认识主体性。 |
 > | [[Alien Intelligence]] | 概念 | 生成式大模型在批判教育学视阈下的定位。 |
 > | [[Cognitive Deskilling]] | 概念 | 全盘外包思考于算法导致的内生认知能力退化。 |
 > | [[Hidden Curriculum]] | 概念 | 掩盖在显性课程之下、再生产阶级与资本主义秩序的潜规则。 |
-> | [[Structural Adjustment Programs]] | 概念 | 跨国资本迫使发展中国家推行教育私有化与紧缩政策的工具。 |
+> | [[Structural Adjustment Programs]] | 概念 | 跨国资本迫使发展中国家推行[[Educational Privatisation\|教育私有化]]与紧缩政策的工具。 |
 > | [[Representational Knowledge]] | 概念 | 植根于全球南方经验并在跨国流动中抗衡北方垄断的代表性知识。 |
-> | [[Formative Epistemic Injustice]] | 理论 | 算法代劳剥夺认知锻炼机会所构成的成长性认识不正义。 |
+> | [[Formative Epistemic Injustice]] | 理论 | 算法代劳剥夺认知锻炼机会所构成的成长性[[Epistemic Injustice\|认识不正义]]。 |
 > | [[Critical Theory]] | 理论 | 批判教育学的法兰克福学派哲学渊源。 |
 > | [[Post-colonial Theory]] | 理论 | 批判教育学解构跨国教育殖民与北方中心主义的理论资源。 |
 > | [[Modernization Theory]] | 理论 | 批判教育学所解构的西方工业资本主义普世叙事。 |
@@ -269,7 +274,7 @@ updated: 2026-12-07
 > | [[Paulo Freire]] | 人物 | 巴西批判教育学家，《被压迫者教育学》主要代表。 |
 > | [[Henry Giroux]] | 人物 | 将批判理论与抵制理论引入北美课程研究的核心代表。 |
 > | [[Val D. Rust]] | 人物 | 运用批判教育学剖析全球化跨国教育干预与再生产的学者。 |
-> | [[Michael W. Apple]] | 人物 | 批判课程意识形态与教育政治经济学分析的代表学者。 |
+> | [[Michael W. Apple]] | 人物 | 批判[[Curriculum Ideologies\|课程意识形态]]与教育政治经济学分析的代表学者。 |
 > | [[Jürgen Habermas]] | 人物 | 提出解放兴趣与沟通行动理论的批判理论代表人物。 |
 > | [[Education for All]] | 事实 | 联合国教科文组织发起的全球教育倡议，其实施在南方受制于结构调整。 |
 > | [[UNESCO]] | 事实 | 联合国教育、科学及文化组织，跨国教育政策话语的交锋场域。 |

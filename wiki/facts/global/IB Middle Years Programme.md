@@ -12,7 +12,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 12
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -35,15 +35,18 @@ related_concepts:
   - "[[International Education]]"
   - "[[Alienation]]"
   - "[[Educational Space]]"
+  - "[[Discourse]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Tristan Bunnell]]"
 related_facts:
   - "[[IB Primary Years Programme]]"
   - "[[IB Career-related Programme]]"
 related_arguments:
   - "[[Argument_Wu_2022_SFE]]"
+  - "[[Argument_Bunnell_2010_Discourse]]"
 confidence: medium
 status: active
 created: 2026-12-13
@@ -84,7 +87,7 @@ updated: 2026-12-14
 > > MYP 与 DP 遵循不同的设计逻辑，在日常办学中带来跨学段衔接张力。
 > >
 > > - **教师端的衔接顾虑** 部分教师抱怨 MYP 与小学项目偏重进步主义探究、缺乏外部统考，难以为更重视学科知识与高利害学术标准的 DP 做好充分准备。
-> > - **实践中的并行与分离** 尽管 IBO 不愿 MYP 被视作与 DP 毫无关联的试验项目，但现实中同时开设小学项目、MYP 与 DP 三个项目的学校仅占少数。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 75)]] 邦内尔（[[Argument_Bunnell_2010_Discourse|Bunnell, 2010]]）亦指出，虽然首批全程接受 IB 连续体教育的学生于 2008 年开始出现，但提供完整连续体的学校从未超过 IB 世界的 5%（如美国仅 7 所私校、英格兰仅 3 所），多数学校仍以单一项目运行。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, pp. 352, 354)]]
+> > - **实践中的并行与分离** 尽管 IBO 不愿 MYP 被视作与 DP 毫无关联的试验项目，但现实中同时开设小学项目、MYP 与 DP 三个项目的学校仅占少数。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 75)]] [[Tristan Bunnell|邦内尔]]（[[Argument_Bunnell_2010_Discourse|Bunnell, 2010]]）亦指出，虽然首批全程接受 IB 连续体教育的学生于 2008 年开始出现，但提供完整连续体的学校从未超过 IB 世界的 5%（如美国仅 7 所私校、英格兰仅 3 所），多数学校仍以单一项目运行。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, pp. 352, 354)]]
 
 ---
 
@@ -100,4 +103,4 @@ updated: 2026-12-14
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 剖析 MYP 于 1994 年推出的制度动因、个人设计项目评估及与 DP、PYP、CP 之间的学段分流与衔接张力（pp. 65, 74–77）。
-> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 报告完整 IB 连续体学校从未超过 5%（美国 7 所私校、英格兰 3 所），并记录 2008 年 10 月 MYP 首堂全球贫困主题“全球课程”与面向雇主的宣传话语（pp. 352, 354–355, 358）。
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 报告完整 IB 连续体学校从未超过 5%（美国 7 所私校、英格兰 3 所），并记录 2008 年 10 月 MYP 首堂全球贫困主题“全球课程”与面向雇主的宣传[[Discourse|话语]]（pp. 352, 354–355, 358）。

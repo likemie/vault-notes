@@ -10,7 +10,7 @@ aliases:
 summary: "比较教育政治经济学视阈下的国家理论，批判自由主义民主国家假定，指出殖民国家因其天然非代表性与暴力胁迫本质而极少承担政治合法化职能，其教育供给完全服务于资本掠夺与最低限度治安行政能力，并提出后殖民教育扩张由全球积累嵌入时机、殖民制度遗产与本土社会结构三重历史条件共同决定"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 20
+theory_related_count: 23
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -21,12 +21,14 @@ tags:
   - postcolonial
   - political-economy
 related_concepts:
+  - "[[Social Class]]"
   - "[[Determinism]]"
   - "[[Research Question]]"
   - "[[Credential Inflation]]"
   - "[[Popular Education]]"
   - "[[Developmentalism]]"
   - "[[Geopolitics]]"
+  - "[[Typicality]]"
   - "[[Theoretical Standpoint]]"
   - "[[Global Citizenship]]"
   - "[[Dual School System]]"
@@ -42,6 +44,7 @@ related_methods:
 related_persons:
   - "[[Liliana Esther Olmos]]"
   - "[[Martin Carnoy]]"
+  - "[[Karl Marx]]"
   - "[[Joel Samoff]]"
 related_facts: []
 related_arguments:
@@ -49,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -61,14 +64,14 @@ updated: 2026-11-11
 > - **知识位置** 隶属于比较教育政治经济学与后殖民批判研究传统，与[[Dependency Theory|依附理论]]及[[Conditioned State Theory|受限国家理论]]构成紧密理论互补。
 
 > [!claim] 核心判断
-> [[Liliana Esther Olmos|奥尔莫斯]]与托雷斯（[[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009]]）明确指出，自由主义民主国家的“资本积累与政治合法化双重功能模型”根本无法套用于殖民国家。殖民国家本质上是外来强加的、非代表性与纯粹暴力胁迫的政权，它无须通过提供普惠教育福利来争取被统治大众的政治认同；其教育政策仅受制于资本掠夺需要及建立最低限度行政-强制官僚机构的工具诉求。战后非殖民化以来的教育大扩张，在本质上是由外围社会嵌入全球资本积累的模式、殖民历史制度遗产以及本土社会阶级结构三重历史条件共同决定的。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 75–76)]]
+> [[Liliana Esther Olmos|奥尔莫斯]]与托雷斯（[[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009]]）明确指出，自由主义民主国家的“资本积累与政治合法化双重功能模型”根本无法套用于殖民国家。殖民国家本质上是外来强加的、非代表性与纯粹暴力胁迫的政权，它无须通过提供普惠教育福利来争取被统治大众的政治认同；其教育政策仅受制于资本掠夺需要及建立最低限度行政-强制官僚机构的工具诉求。战后非殖民化以来的教育大扩张，在本质上是由外围社会嵌入全球资本积累的模式、殖民历史制度遗产以及本土[[Social Class|社会阶级]]结构三重历史条件共同决定的。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 75–76)]]
 
 ---
 
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** [[Liliana Esther Olmos|奥尔莫斯]]与托雷斯在《比较教育学国际手册》（2009）第 6 章《国家理论、教育扩张、发展与全球化》中系统阐发。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 75–76)]]
 > - **原初问题** 主流宏观社会学（如功能主义与[[World-Systems Theory|世界体系理论]]）将 1945 年后的全球教育扩张描绘成一场突如其来的全球“大爆炸”（Big Bang），将二战前的殖民教育统制历史一笔勾销，无法解释为何全球南方的学校系统普遍呈现极度的阶级断层与工具化特征。
-> - **理论资源与材料** 汲取[[Martin Carnoy|马丁·卡诺伊]]（Carnoy, 1974）《教育作为文化帝国主义》、哈姆扎·阿拉维（Hamza Alavi）后殖民国家“过度发达国家机器”论，以及拉美新马克思主义关于资本原始积累与国家相对自主性的论述。
+> - **理论资源与材料** 汲取[[Martin Carnoy|马丁·卡诺伊]]（Carnoy, 1974）《教育作为文化帝国主义》、哈姆扎·阿拉维（Hamza Alavi）后殖民国家“过度发达国家机器”论，以及拉美新[[Karl Marx|马克思]]主义关于资本原始积累与国家相对自主性的论述。
 > - **形成路径** 从历史政治经济学出发，对比西方民主国家与殖民国家的统治基础差异，抽离出“合法化功能缺失”与“三重历史决定机制”两大理论核心。
 
 > [!dev-timeline] 理论演变脉络
@@ -125,7 +128,7 @@ updated: 2026-11-11
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 拥有清晰殖民统治历史、在二战后通过民族解放或政权更迭获得独立的外围资本主义社会。
 > - **成立条件** 必须具备详实的殖民期制度档案与宏观经济嵌入历程数据，不能空洞套用[[Dependency Theory|依附论]]标签。
-> - **解释不足** 对部分东亚原殖民地在战后通过强有力土地改革与国家自主[[Developmentalism|发展主义]]迅速实现初等教育普惠的特例，该理论需要结合[[Geopolitics|地缘政治]]与外资援助的特殊性予以补充修正。
+> - **解释不足** 对部分东亚原殖民地在战后通过强有力土地改革与国家自主[[Developmentalism|发展主义]]迅速实现初等教育普惠的特例，该理论需要结合[[Geopolitics|地缘政治]]与外资援助的[[Typicality|特殊性]]予以补充修正。
 > - **不能直接推出** 理论无法单凭殖民历史直接断定当代教育改革必然失败，忽视本土教育工作者的批判性解放能动性。
 
 ---

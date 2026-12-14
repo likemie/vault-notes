@@ -6,7 +6,7 @@ aliases:
 summary: "批判话语分析的核心宏观概念，由诺曼·费尔克拉夫在继承福柯思想基础上系统化。指特定社会领域或制度机构中所有话语实践（包括体裁、话语类型与风格）的总和及其结构化配置方式；表征了特定历史时期权力关系在语言符号领域的相对稳定化分布，其内部边界的松动、渗透与重组是透视制度变迁与意识形态霸权消长的重要依据。"
 type: concept
 domain: "research-methodology"
-related_count: 20
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,13 +24,17 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Paradigm]]"
   - "[[Heterogeneity]]"
+  - "[[Social Class]]"
   - "[[Geopolitics]]"
   - "[[Education Going Global]]"
   - "[[Operationalization]]"
+  - "[[Genre Chain]]"
   - "[[Transnational Education]]"
   - "[[Policy Network]]"
   - "[[Analytical Stance]]"
+  - "[[Instrumental Rationality]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Social Economy]]"
 related_theories: []
 related_methods:
   - "[[Discourse Analysis]]"
@@ -46,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -115,7 +119,7 @@ updated: 2026-11-11
 > **霸权斗争与[[Discourse|话语]]秩序凝聚** [[Critical Discourse Analysis|批判话语分析]]将话语秩序视为政治与经济力量在象征领域达成暂时妥协的符号制度化产物。
 
 > [!claim] [[Norman Fairclough|Fairclough, N.]]
-> **话语秩序作为意识形态霸权的符号制度化形态** 费尔克拉夫指出，占统治地位的社会阶级通过确立特定的话语秩序，使自身的价值主张转化为被全社会普遍接受的“常识”。话语秩序的维系体现了权力的连续性，而对话语秩序主导规范的挑战则直接构成了意识形态霸权争夺的核心阵地。
+> **话语秩序作为意识形态霸权的符号制度化形态** 费尔克拉夫指出，占统治地位的[[Social Class|社会阶级]]通过确立特定的话语秩序，使自身的价值主张转化为被全社会普遍接受的“常识”。话语秩序的维系体现了权力的连续性，而对话语秩序主导规范的挑战则直接构成了意识形态霸权争夺的核心阵地。
 
 ---
 
@@ -138,7 +142,7 @@ updated: 2026-11-11
 > [!dev-timeline] 概念演变
 > - **1970年 — 哲学起源** 福柯发表《[[Discourse|话语]]的秩序》，从权力考古学视角剖析社会通过排斥、划界与稀疏化原则对话语生产实施的规训控制。
 > - **1992年 — 社会语言学与[[Critical Discourse Analysis|CDA]][[Operationalization|操作化]]** 费尔克拉夫出版《话语与社会变迁》，将话语秩序确立为连接微观语言分析与宏观社会理论的操作性桥梁。
-> - **2003年 — 文本细化与体裁链研究** 费尔克拉夫在《分析话语》中细化了体裁网络、话语类型与风格层级的三维剖析方法。
+> - **2003年 — 文本细化与[[Genre Chain|体裁链]]研究** 费尔克拉夫在《分析话语》中细化了体裁网络、话语类型与风格层级的三维剖析方法。
 > - **2023年 — [[Transnational Education|跨国教育]]政策实践应用** 伍国雄将话语秩序运用于分析中国高等教育跨国扩张[[Policy Network|政策网络]]，系统阐释跨部门多边文本如何重构当代中国的高教对外开放话语秩序。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 684–687)]]
 
 ---
@@ -154,8 +158,8 @@ updated: 2026-11-11
 > > [!axis] 外来话语渗透的单向规训与多元对话判定
 > > 针对管理主义与国家战略话语对教育学术话语秩序的侵入，学者们持有不同价值评价。
 > >
-> > - **批判学者** 将这一过程判定为工具理性对话语生态的污染与学术自主性的丧失。
-> > - **[[Pragmatic Paradigm|实用主义]]治理学者** 认为外来话语的进入有助于打破象牙塔的封闭状态，提升教育应对宏观社会经济危机的敏捷性与现实响应力。
+> > - **批判学者** 将这一过程判定为[[Instrumental Rationality|工具理性]]对话语生态的污染与学术自主性的丧失。
+> > - **[[Pragmatic Paradigm|实用主义]]治理学者** 认为外来话语的进入有助于打破象牙塔的封闭状态，提升教育应对宏观[[Social Economy|社会经济]]危机的敏捷性与现实响应力。
 
 ---
 

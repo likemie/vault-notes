@@ -11,9 +11,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 28
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "2010–至今"
 initiator_organization: "World Bank"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Apprenticeship]]"
   - "[[Construct]]"
   - "[[Cross-cultural Validity]]"
+  - "[[Multiculturalism]]"
   - "[[Epistemic Inequality]]"
   - "[[Construct Validity]]"
   - "[[Workforce Development]]"
@@ -45,6 +46,7 @@ related_facts:
   - "[[Systems Approach for Better Education Results]]"
   - "[[Open Knowledge Repository]]"
   - "[[EdStats]]"
+  - "[[Prueba de Selección Universitaria]]"
   - "[[Programme for the International Assessment of Adult Competencies]]"
   - "[[OECD]]"
 related_arguments:
@@ -61,7 +63,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-10-30
+updated: 2026-12-14
 ---
 
 # Skills Toward Employment and Productivity
@@ -118,7 +120,7 @@ updated: 2026-10-30
 > - **受试与受益样本** 城乡社区抽样选取的 15–64 岁劳动适龄人口，以及各类正式与非正式企业的所有者和人事主管。
 
 > [!pathways] 实施路径与管理
-> - **多阶段分层[[Cluster Sampling|整群抽样]]** 第一阶段依据国家人口普查资料抽取初级抽样单元（PSU），第二阶段在单元内随机入户并甄选特定家庭成员，确保对国家城乡劳动力总体的高度代表性。
+> - **多阶段分层[[Cluster Sampling|整群抽样]]** 第一阶段依据国家人口普查资料抽取初级抽样单元（[[Prueba de Selección Universitaria|PSU]]），第二阶段在单元内随机入户并甄选特定家庭成员，确保对国家城乡劳动力总体的高度代表性。
 > - **严格的试题保密与[[Back Translation|回译]]规程** 遵循国际大型调查标准，实施严格的多语种双向回译与[[Differential Item Functioning|题目功能差异]]（DIF）检验，剔除具有文化偏倚的试题。
 > - **政策干预反哺机制** 将实证调查中暴露的技能缺口直接输入世界银行国别合作战略（Country Partnership Framework），推动受援国重组公共职业培训补贴。
 
@@ -148,7 +150,7 @@ updated: 2026-10-30
 > [!debates] 核心争议
 >
 > > [!axis] 西方心理学特质模型的[[Cross-cultural Validity|跨文化效度]]争议
-> > 关于起源于西方工业社会的大五人格与自陈式[[Questionnaire|问卷]]是否适用于全球南方多元文化情境的争鸣。
+> > 关于起源于西方工业社会的大五人格与自陈式[[Questionnaire|问卷]]是否适用于全球南方[[Multiculturalism|多元文化]]情境的争鸣。
 > >
 > > - **批评学者** 指责自陈量表极易受文化规范、社会赞许性偏差与参考群体效应干扰；在非正规经济占主导的乡村社区，将西方标准化的“尽责性”或“外向性”视作普适生产力特质带有[[Epistemic Inequality|认识论霸权]]色彩。
 > > - **[[World Bank|世行]]项目专家** 强调通过大样本统计验证与结构方程模型，社会情感技能在跨国样本中展现出了稳健的[[Construct Validity|构念效度]]与跨文化预测力，为弥合弱势劳动力能力短板提供了客观分析工具与干预依据。

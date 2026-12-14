@@ -9,9 +9,9 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 67
-person_related_level: 6
-person_related_stars: "💎💎"
+person_related_count: 70
+person_related_level: 7
+person_related_stars: "💎💎⭐"
 person_related_color: "#fef3c7"
 born: "1938"
 died: ""
@@ -48,12 +48,14 @@ related_concepts:
   - "[[Policy Mobility]]"
   - "[[Topological Spatialisation]]"
   - "[[Problematisation]]"
+  - "[[Multiculturalism]]"
   - "[[Positivism]]"
   - "[[Epistemology]]"
   - "[[Policy Borrowing]]"
   - "[[Policy Science in Comparative Education]]"
   - "[[Assemblage]]"
   - "[[Open-Mindedness]]"
+  - "[[Visible Learning]]"
   - "[[Neoliberalism]]"
   - "[[Champ]]"
   - "[[Educational Space]]"
@@ -95,10 +97,11 @@ related_arguments:
   - "[[Argument_Amos_2022_Springer]]"
   - "[[Argument_Zhou_2024_CE]]"
   - "[[Argument_Hardy_2023_CE]]"
+  - "[[Argument_Wu_2026_ICE]]"
 confidence: high
 status: draft
 created: 2026-05-08
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -159,7 +162,7 @@ updated: 2026-12-13
 > 考恩指出，20 世纪五六十年代比较教育学极度匮乏实质理论思考，所谓的理论化往往只是强硬方法论话语与流派的建构，文化议题被迫屈从于实证[[Scientific Method|科学方法]]讨论而未得到政治维度的[[Problematisation|问题化]]。这种智识与政治上的自信催生了“贷方行善、借方无害”的迷思，为国际组织及高校咨询部门的跨国扩张铺平了道路。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 344–345)]]
 >
 > > [!thesis-quote] 比奇转述《比较教育与世界体系》（1994）
-> > 1950 年代与 1960 年代是比较教育学极度匮乏理论思考的时期：“换言之，当时被当作理论化的东西，实际上是强硬方法论[[Discourse|话语]]与方法论流派的建构”。除多元文化问题外，文化未在政治视野中被[[Problematisation|问题化]]，却屈从于关于科学实证方法的讨论。这一时期的比较教育研究被一种智识与政治上的盲目自信所主导——确信“作为贷方是一种善行，只要有资金和优质的咨询建议，作为借方就并不危险”。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 344–345)]]
+> > 1950 年代与 1960 年代是比较教育学极度匮乏理论思考的时期：“换言之，当时被当作理论化的东西，实际上是强硬方法论[[Discourse|话语]]与方法论流派的建构”。除[[Multiculturalism|多元文化]]问题外，文化未在政治视野中被[[Problematisation|问题化]]，却屈从于关于科学实证方法的讨论。这一时期的比较教育研究被一种智识与政治上的盲目自信所主导——确信“作为贷方是一种善行，只要有资金和优质的咨询建议，作为借方就并不危险”。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 344–345)]]
 > >
 > > *...a period in which little theorising occurred: 'That is, what passed as theorizing was the construction of a strong methodological discourse, and methodological schools'... culture was not problematized in terms of the political universe... dominated by an 'intellectual and political confidence that being a lender was a benign act, and that being a borrower was not too dangerous if money and good consultancy advice was available'.*
 
@@ -198,7 +201,7 @@ updated: 2026-12-13
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 承继并拓展考恩关于应用比较教育、学术重商主义咨询输出与战后方法论崇拜的批判洞见（pp. 341–345）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 承接其“移动即变形”命题解释政策拓扑流形弯曲，并以其 2023 年“重大沉默”之问驱动比较教育向超越人类空间性延伸（pp. 187, 196）。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Cowen（2020）关于全球南方、亚洲作为方法及去殖民批判视野的观点，论证跨国教育叙事如何冲破单一西方标准化数据想象（p. 15）。
-> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 将考恩“移动即变形”命题与现代主义时空观批判运用于可见的学习跨国迁移分析，揭示其形态重构背后的科学合法性拓扑不变性。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 将考恩“移动即变形”命题与现代主义时空观批判运用于[[Visible Learning|可见的学习]]跨国迁移分析，揭示其形态重构背后的科学合法性拓扑不变性。
 
 ---
 

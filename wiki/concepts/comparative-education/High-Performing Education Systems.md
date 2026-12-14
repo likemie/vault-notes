@@ -10,7 +10,7 @@ aliases:
 summary: "国际大规模学业评估中名列前茅的教育系统总称。新自由主义全球治理常将其构建为可供跨国政策借用的最佳实践典范，通过将成功归因于教师资质与问责机制等去情境化输入要素，掩盖了深层制度传统与本土课堂教学规程的复杂性。"
 type: concept
 domain: "comparative-education"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Emergence]]"
   - "[[Global Universities Rankings]]"
+  - "[[Multiculturalism]]"
   - "[[Reference Society]]"
   - "[[Geopolitics]]"
   - "[[Continuing Professional Development]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-17
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
@@ -73,7 +74,7 @@ updated: 2026-12-07
 
 > [!boundary]- 概念边界
 > - 不等于 Educational System：教育系统是客观存在的制度组织总体，HPES则是基于特定量化测试排位筛选出的标杆性话语范畴。
-> - 不适用于 评估非量化、非认知领域的教育成效，如社会公平感、多元文化宽容度与公民责任感。
+> - 不适用于 评估非量化、非认知领域的教育成效，如社会公平感、[[Multiculturalism|多元文化]]宽容度与公民责任感。
 
 ---
 

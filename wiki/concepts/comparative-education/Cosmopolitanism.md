@@ -9,7 +9,7 @@ aliases:
 summary: "主张个体首要伦理忠诚应归于全人类共同体而非特定民族国家的规范哲学与教育思潮。在比较教育中主张超越狭隘爱国主义培育世界公民；在政治哲学与战略治理中则引发深层张力——批评者指出抽象世界主义常制造公共道德真空，弱化民主政体的防卫意志与制度凝聚力；安德森在民族主义研究中揭示其对爱国政治之爱的病理化误判，并展示启蒙普遍主义如何使早期美洲独立实践被体验为自明的全人类真理。"
 type: concept
 domain: "comparative-education"
-related_count: 50
+related_count: 51
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Hard Power]]"
   - "[[The Sublime]]"
   - "[[Dunbar's Number]]"
+  - "[[Multiculturalism]]"
   - "[[Alienation]]"
   - "[[Pluriverse]]"
   - "[[International Education]]"
@@ -116,7 +117,7 @@ updated: 2026-12-14
 > [!feature] 核心要素
 > - **道德普遍主义** 主张所有人无论其出生地、种族或国籍，都享有同等内在道德价值与人权尊严。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 198)]]
 > - **跨国界道德责任** 认为个体的义务不仅限于地理熟人圈（超越[[Dunbar's Number|邓巴数]]与本地社群），必须延伸至远方陌生人与全人类。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 190–191)]]
-> - **世界公民教育构想** 在课程与教学中强调多元文化理解、批判性理性反思以及克服本位狭隘偏见。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Nussbaum, 1994; Karp & Zamiska, 2025, p. 198)]]
+> - **世界公民教育构想** 在课程与教学中强调[[Multiculturalism|多元文化]]理解、批判性理性反思以及克服本位狭隘偏见。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Nussbaum, 1994; Karp & Zamiska, 2025, p. 198)]]
 
 > [!logic-map]- 世界主义的伦理推进与潜在危机模型
 > ```mermaid

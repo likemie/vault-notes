@@ -36,17 +36,21 @@ related_concepts:
   - "[[IB Learner Profile]]"
   - "[[Geopolitics]]"
   - "[[International Schools]]"
+  - "[[Internationalism]]"
   - "[[Advanced Placement Program]]"
   - "[[Neoliberalism]]"
   - "[[Magnet Schools]]"
   - "[[School Choice]]"
+  - "[[Multiculturalism]]"
   - "[[Competitiveness]]"
   - "[[Global Citizenship]]"
   - "[[STEM Education]]"
+  - "[[Intellectual Colonization]]"
   - "[[Theory of Knowledge]]"
   - "[[Extended Essay]]"
   - "[[Critical Thinking]]"
   - "[[IB Diploma Programme]]"
+  - "[[Global Perspectives]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Academic Achievement]]"
   - "[[Artefact]]"
@@ -88,16 +92,16 @@ sources:
 part_of:
 status: draft
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Wu_2022_SFE"
 argument_key: "Argument_Wu_2022_SFE"
 argument_display_title: "IB如何成长为最著名国际教育品牌：一种历史的考察"
 argument_kind: "journal-article"
-argument_related_count: 58
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 62
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Studies in Foreign Education"
 book_title: ""
@@ -168,7 +172,7 @@ issuing_organization: ""
 
 > [!warrant] 为什么早期的战略模糊能帮 IB 站稳脚跟
 > - **制度源起** 成立于 1924 年的[[International School of Geneva|日内瓦国际学校]]最初在高中最后一年按各国大学入学考试分流，与其跨文化合作理念相冲突。20 世纪 60 年代初教师们开发国际视角课程大纲，1962 年[[International Schools Association|国际学校协会]]（[[International Schools]] Association，ISA）世界历史会议探讨联合社会科考试，1964 年设立国际学校考试联合会（[[International Schools Examination Syndicate]]，ISES），并于 1968 年正式更名为 IBO。
-> - **地缘政治约束** 尽管冷战时期西方阵营借美国 1966 年《国际教育法》、联合国 1968 年国际教育年与福特基金会资助支持国际主义，但国民教育仍是国家主权的核心（Heater, 2004, pp. 130–136；Tarc, 2009b, pp. 235–261）。首任总干事亚历克斯·皮特森（[[Alec Peterson]]）因此将 IB 定位为扎根现实的项目与实验，区分于[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）的哲学式理想主义（Peterson, 1977, pp. 55–57）。
+> - **地缘政治约束** 尽管冷战时期西方阵营借美国 1966 年《国际教育法》、联合国 1968 年国际教育年与福特基金会资助支持[[Internationalism|国际主义]]，但国民教育仍是国家主权的核心（Heater, 2004, pp. 130–136；Tarc, 2009b, pp. 235–261）。首任总干事亚历克斯·皮特森（[[Alec Peterson]]）因此将 IB 定位为扎根现实的项目与实验，区分于[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）的哲学式理想主义（Peterson, 1977, pp. 55–57）。
 > - **三条模糊策略** IBO 在年报中保持[[International Understanding|国际理解]]的抽象性，强调先提升民族认同再包容他者（Peterson, 2011, pp. 113–115）；对外宣传 IB 是为海外国民子女返国升学服务的国家系统补充；面对迈尔（A. P. Mayer）所指出的盎格鲁-撒克逊私立学校独立于国家、抵触政府监督的倾向，保持低调兼容（Mayer, 2008, pp. 202–235；Peterson, 2011, pp. 24–27, 67–69）。
 
 > [!sub-claim] 2. 七八十年代依靠北美公立校渡过财政危机，同时承认国际性始于国家认同
@@ -181,7 +185,7 @@ issuing_organization: ""
 > [!sub-claim] 3. 九十年代冷战结束后，IB 顺势改谈培养世界公民与跨文化理解
 
 > [!factors] 九十年代话语转向的三个推手
-> - **国家边界消解与跨文化转向** 柏林墙倒塌与苏联解体后，跨国公司与贸易协议限制了国家自主性，国家内部差异凸显使文化取代国家成为主要边界，IB 更多使用跨文化理解代替国际理解（Cambridge & Thompson, 2004, pp. 161–175；Hill, 2003, pp. 12–24）。如安迪·格林（Andy Green）所言，多元文化社会中政府在教育上的野心降低，唯有国家经济目标维持核心地位（Green, 1997, pp. 130–186）。
+> - **国家边界消解与跨文化转向** 柏林墙倒塌与苏联解体后，跨国公司与贸易协议限制了国家自主性，国家内部差异凸显使文化取代国家成为主要边界，IB 更多使用跨文化理解代替国际理解（Cambridge & Thompson, 2004, pp. 161–175；Hill, 2003, pp. 12–24）。如安迪·格林（Andy Green）所言，[[Multiculturalism|多元文化]]社会中政府在教育上的野心降低，唯有国家经济目标维持核心地位（Green, 1997, pp. 130–186）。
 > - **世界公民立场的迅速反转** 1988 年皮尔曾明确否认培养世界公民，但仅三年后 IBO 基金会主席托马斯·海格特（Thomas Hagoort）便主张把个体培养成社区、国家与世界的公民，将世界公民界定为带给世界和平与幸福的全球领导者，消除国家分离主义疑虑（Hill, 2007, pp. 25–37）。
 > - **实用主义商品化** 国际理解在理想主义层面趋于空乏的同时，在实用主义层面转化为全球劳动力市场中职业准备与晋升的稀缺商品（[[Competitiveness|竞争力]]）。
 
@@ -189,7 +193,7 @@ issuing_organization: ""
 
 > [!tension] 国际情怀是培养全球能力还是再生产精英特权
 > - **去政治化建构（蓝方）** 9·11 事件后新保守主义抬头促使 IB 转向多元术语。2000 年[[Ian Hill|伊恩·希尔]]（Ian Hill）提出建设有国际情怀的学校（Hill, 2000, pp. 24–37），2006 年[[IB Learner Profile|学习者培养目标]]将[[International-mindedness|国际情怀]]与积极探究、知识渊博、勤于思考、善于交流、坚持原则、胸襟开阔、懂得关怀、勇于尝试、全面发展、及时反思十项学习者品质绑定。2013 年报告进一步将多语言学习、跨文化理解与参与全球事务确立为三大支柱（Singh & Qi, 2013, pp. 12–24），前任总干事[[George Walker|乔治·沃克]]（George Walker）则将[[Global Citizenship|全球公民]]划分为国际意识（关注食物、节日、服饰、名人和民俗）、全球意识与全球公民（基本人权与行动责任）三阶段，核心学科重心也从历史、外语转向科学、技术、工程和数学（Science, Technology, Engineering, and Mathematics，[[STEM Education|STEM]]）与商科。这种去政治化框架使美、英、日、澳等国将 IB 纳入国家教育竞争力工具。
-> - **[[Cultural Hierarchy|文化等级]]与阶层固着（红方）** 尽管有根的世界主义试图解释流动家庭的文化归属，但网络流行文化使年轻一代趋向全球游牧民（global nomads）与[[Third Culture Kids|第三文化孩子]]（third cultural kids）的漂流状态。达努·塔努（Danau Tanu）指出，教育国际化隐含将西方、白人与英语置于优越地位的文化等级，对非西方文化构成智识殖民（Tanu, 2017, pp. 1–3；Coetzee, 2000, pp. 109–111）。新[[Karl Marx|马克思]]主义研究则指出，国际情怀通过伯恩斯坦所言的表意性秩序规范道德举止，同时以工具性秩序赋予跨国统治阶层或全球中产阶级劳动力市场红利（Sklair, 2001, pp. 144–157；Bunnell et al., 2020a, pp. 712–728），主要惠及社会经济特权人群。
+> - **[[Cultural Hierarchy|文化等级]]与阶层固着（红方）** 尽管有根的世界主义试图解释流动家庭的文化归属，但网络流行文化使年轻一代趋向全球游牧民（global nomads）与[[Third Culture Kids|第三文化孩子]]（third cultural kids）的漂流状态。达努·塔努（Danau Tanu）指出，教育国际化隐含将西方、白人与英语置于优越地位的文化等级，对非西方文化构成[[Intellectual Colonization|智识殖民]]（Tanu, 2017, pp. 1–3；Coetzee, 2000, pp. 109–111）。新[[Karl Marx|马克思]]主义研究则指出，国际情怀通过伯恩斯坦所言的表意性秩序规范道德举止，同时以工具性秩序赋予跨国统治阶层或全球中产阶级劳动力市场红利（Sklair, 2001, pp. 144–157；Bunnell et al., 2020a, pp. 712–728），主要惠及社会经济特权人群。
 
 ---
 
@@ -206,7 +210,7 @@ issuing_organization: ""
 
 > [!proc] 从修补高中课程到新设小学和中学项目
 > - **80 年代市场化挤压与全球议题引入** 新自由主义择校竞争使政策制定者与家长更重学术标准。1988 年调查显示学生对 TOK 与 CAS 评价很低且未将国际理解视为必要结果，过度评估使教师更关注考试（IBO, 1988, pp. 8, 11）。面对 AP 与英国 A-level 向国际学校的竞争，IB 依赖高标准考试维持市场份额（IBO, 1986, p. 15），同时由皮尔推动将环境污染、核扩散、全球资源分配不均与新技术社会影响等全球议题及跨学科方法引入课堂（IBO, 1986, p. 13），并于 1988 年设立监督和审查委员会重塑 TOK、CAS 与 EE。
-> - **1996 年学术事务委员会改革及其限度** 皮尔在 1996 年坦言国际文凭大学预科项目（[[IB Diploma Programme|International Baccalaureate Diploma Programme]]，IBDP；简称 DP）存在四项持续弱点：全球视野有限、标准水平课程缺乏想象力、表演艺术认可不足以及内容讲授负担沉重（IBO, 1996, p. 19）。同年成立的学术事务委员会将艺术设为独立大科，并推出文本与表演（语言 A1/艺术）、生态系统与社会（个人与社会/实验科学）、世界文化（个人与社会/艺术）三门跨学科标准水平课程（IBO, 1997, p. 21），但受限于小校师资与大学录取导向，实际收效有限。
+> - **1996 年学术事务委员会改革及其限度** 皮尔在 1996 年坦言国际文凭大学预科项目（[[IB Diploma Programme|International Baccalaureate Diploma Programme]]，IBDP；简称 DP）存在四项持续弱点：[[Global Perspectives|全球视野]]有限、标准水平课程缺乏想象力、表演艺术认可不足以及内容讲授负担沉重（IBO, 1996, p. 19）。同年成立的学术事务委员会将艺术设为独立大科，并推出文本与表演（语言 A1/艺术）、生态系统与社会（个人与社会/实验科学）、世界文化（个人与社会/艺术）三门跨学科标准水平课程（IBO, 1997, p. 21），但受限于小校师资与大学录取导向，实际收效有限。
 > - **1994 年与 1997 年推出中学项目与小学项目** IBO 在 1994 年引入中学项目（[[IB Middle Years Programme|Middle Years Programme]]，MYP）、1997 年引入小学项目（[[IB Primary Years Programme|Primary Years Programme]]，PYP），不规定固定内容大纲亦无外部统考，分别要求学生完成合作性成果展示与个人设计项目。尽管存在幼小初高衔接抱怨，IB 采取区别对待策略（定位 PYP 与 MYP 为有益但非必需，DP 保持独立学术地位），且极少有学校同时开设三项目，但学段分离仍为全人理想开辟了不受大学入学标准束缚的试验空间。
 
 > [!sub-claim] 3. 二十一世纪靠高升学率稳住声誉，并用刊物与标语引导师生认同

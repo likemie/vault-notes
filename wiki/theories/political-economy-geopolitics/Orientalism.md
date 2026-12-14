@@ -7,10 +7,10 @@ aliases:
 summary: "萨义德开创的后殖民批判理论，揭示西方通过知识生产与话语建构将东方表征为异域、落后与依附的文化他者以论证支配合法性，广泛用于解构跨文化教育刻板印象、高等教育知识依附及跨国测评的种族焦虑。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 49
-theory_related_level: 4
-theory_related_stars: "💎⭐"
-theory_related_color: "#fce7f3"
+theory_related_count: 50
+theory_related_level: 5
+theory_related_stars: "💎⭐⭐"
+theory_related_color: "#ffedd5"
 tags:
   - orientalism
   - postcolonial-theory
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Doxa]]"
   - "[[Western Learner]]"
   - "[[Critical Thinking]]"
+  - "[[Multiculturalism]]"
   - "[[Study Abroad]]"
   - "[[Reflexivity]]"
   - "[[International Schools]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-11
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-11-15
 > 英国殖民统治印度时期建立的高等教育机构，其课程体系与教育准则优先服务于培养熟悉英国法律与语言、忠于帝国行政体系的本土买办精英，通过知识供给排斥了本土传统教育哲学。
 
 > [!theory-proposition] 命题二｜跨文化教育中的缺陷型分类是以偏离西方规范为基准的东方主义再生产
-> 东方主义在当代教育领域表现为将非西方受教育群体构造为偏离西方标准的缺陷型客体。跨文化教学论常将非[[Western Learner|西方学习者]]（如中国学习者）标签化为缺乏[[Critical Thinking|批判性思维]]、习惯机械顺从或死记硬背的被动受体，其实质是以西方的个体主义与言语表现为唯一正常尺度，掩盖了多元文化背景下的深层理解机制与认知适应策略。[[Argument_Ryan_2010_ChineseLearner|(Ryan, 2010, pp. 39–40)]]
+> 东方主义在当代教育领域表现为将非西方受教育群体构造为偏离西方标准的缺陷型客体。跨文化教学论常将非[[Western Learner|西方学习者]]（如中国学习者）标签化为缺乏[[Critical Thinking|批判性思维]]、习惯机械顺从或死记硬背的被动受体，其实质是以西方的个体主义与言语表现为唯一正常尺度，掩盖了[[Multiculturalism|多元文化]]背景下的深层理解机制与认知适应策略。[[Argument_Ryan_2010_ChineseLearner|(Ryan, 2010, pp. 39–40)]]
 
 > [!example|notitle]
 > 欧美大学教师在面对中国[[Study Abroad|留学]]生课堂发言较少的现象时，往往将其直接定性为缺乏独立思考能力或被动消极，而忽视了儒家文化中深思熟虑、重视同伴和谐与[[Reflexivity|反思性]]内省的学习传统。

@@ -2,7 +2,7 @@
 summary: "以阶级意识、跨国资本家阶级与社会阶级心理经济为理论框架，剖析国际文凭自 1999 年以来的品牌整合、学习者特征话语与数字社群如何克服空间分散而为 IB 学习者搭建从自在阶级迈向自为阶级的潜在框架，并推演其在全球和平议程、全球商业议程与商业社会责任第三条道路间的分化可能。"
 type: argument
 authors:
-  - "Bunnell, T."
+  - "[[Tristan Bunnell|Bunnell, T.]]"
 source_language: en
 citation: "Bunnell, T. (2010). The International Baccalaureate and a framework for class consciousness: The potential outcomes of a ‘class-for-itself’. Discourse: Studies in the Cultural Politics of Education, 31(3), 351–362. https://doi.org/10.1080/01596301003786969"
 year: 2010
@@ -23,31 +23,27 @@ related_concepts:
   - "[[Class Consciousness]]"
   - "[[IB Learner Profile]]"
   - "[[Discourse]]"
-  - "[[Pragmatic Paradigm]]"
   - "[[Transnational Education]]"
   - "[[International Education]]"
   - "[[Global Citizenship]]"
   - "[[Transnational Capitalist Class]]"
   - "[[Global Perspectives]]"
+  - "[[Social Class]]"
   - "[[Internationalism]]"
   - "[[Document]]"
   - "[[Area Studies]]"
   - "[[IB Diploma Programme]]"
   - "[[International Branch Campus]]"
-  - "[[Migrant Children]]"
+  - "[[Pragmatic Paradigm]]"
   - "[[Cultural Capital]]"
+  - "[[Social Reproduction]]"
   - "[[Third Culture Kids]]"
-  - "[[Sensus Communis]]"
   - "[[Learning Organization]]"
   - "[[Theory of Knowledge]]"
   - "[[International-mindedness]]"
   - "[[Outcomes-based Education]]"
-  - "[[Emergence]]"
   - "[[Critical Thinking]]"
   - "[[Neoliberalism]]"
-  - "[[Student Attitude]]"
-  - "[[Necessary and Sufficient Conditions]]"
-  - "[[Cumulative Innovation]]"
 related_theories: []
 related_methods:
   - "[[Analytic Framework]]"
@@ -55,17 +51,21 @@ related_methods:
   - "[[Qualitative Observation]]"
 related_instruments: []
 related_persons:
+  - "[[Leslie Sklair]]"
   - "[[Diane Reay]]"
   - "[[George Walker]]"
   - "[[Ian Hill]]"
   - "[[Kurt Hahn]]"
   - "[[Alec Peterson]]"
+  - "[[Tristan Bunnell]]"
 related_facts:
   - "[[GEMS Education]]"
+  - "[[Aga Khan Academies]]"
   - "[[International School of Geneva]]"
   - "[[IB Primary Years Programme]]"
   - "[[IB Middle Years Programme]]"
   - "[[International Schools Association]]"
+  - "[[IB Career-related Programme]]"
 related_arguments: []
 sources:
   - "[[sources/Bunnell_2010_Discourse|Bunnell_2010_Discourse]]"
@@ -79,7 +79,7 @@ title: "Argument_Bunnell_2010_Discourse"
 argument_key: "Argument_Bunnell_2010_Discourse"
 argument_display_title: "The International Baccalaureate and a framework for class consciousness: The potential outcomes of a ‘class-for-itself’"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -96,7 +96,7 @@ issuing_organization: ""
 > 在[[International Schools|国际学校]]商业化连锁扩张与超全球化背景下，[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）自 1999 年以来的形象统一、产品标准化与技术联结，是否正在为原本高度分散的 IB 学习者搭建起孕育[[Class Consciousness|阶级意识]]（Class Consciousness）的制度框架？一旦这个原本分散的自在阶级（class-in-itself）转化为具有自我认同与集体行动意愿的自为阶级（class-for-itself），其社会取向将在全球和平理想、资本商业需求与折中路径之间如何分化？
 
 > [!claim] 核心主张
-> 1999 年以来特别是 2006 年后的战略重组，正通过统一 IB 世界品牌、在日常教学中全面推行学习者特征（[[IB Learner Profile]]）[[Discourse|话语]]，以及联动全球社区主题、在线学习社群与筹建中的 IB 协会，为 IB 学习者创造出由自在阶级转化为自为阶级的潜在条件；原本意在扩大准入的改革由此意外强化了内部排他认同。在[[Pragmatic Paradigm|实用主义]]全球商业议程与理想主义全球和平议程的互补妥协下，最有可能出现且符合 IB 折中传统的，是一种兼具商业导向与社会责任感的第三条道路自为阶级。
+> 1999 年以来特别是 2006 年后的战略重组，正通过统一 IB 世界品牌、在日常教学中全面推行学习者特征（[[IB Learner Profile]]）[[Discourse|话语]]，以及联动全球社区主题、在线学习社群与筹建中的 IB 协会，为 IB 学习者创造出由自在阶级转化为自为阶级的潜在条件；原本意在扩大准入的改革由此意外强化了内部排他认同。在实用主义全球商业议程与理想主义全球和平议程的互补妥协下，最有可能出现且符合 IB 折中传统的，是一种兼具商业导向与社会责任感的第三条道路自为阶级。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 全球 2,800 所 IB 世界学校及 778,000 名 IB 学习者构成的[[Transnational Education|跨国教育]]网络，重点考察 1999 至 2010 年间的战略规划、品牌重塑、数字社群建设与精英私校授权动态。
@@ -108,9 +108,9 @@ issuing_organization: ""
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |----------|----------|
-> | **[[Class Consciousness\|阶级意识]]与自在／自为阶级**<br>Class Consciousness (Katznelson, 1986; Sklair, 2000) | 艾拉·卡茨内尔森（Ira Katznelson）将阶级拆解为结构、生活方式、性情倾向与集体行动四个历史与理论层次；莱斯利·斯克莱尔（Leslie Sklair）指出经济利益全球联结触发阶级意识，使分散行动的自在阶级转化为全球自为阶级。用于判定 IB 学习者迈向集体行动的社会学条件。 |
+> | **[[Class Consciousness\|阶级意识]]与自在／自为阶级**<br>Class Consciousness (Katznelson, 1986; Sklair, 2000) | 艾拉·卡茨内尔森（Ira Katznelson）将阶级拆解为结构、生活方式、性情倾向与集体行动四个历史与理论层次；[[Leslie Sklair\|莱斯利·斯克莱尔]]（Leslie Sklair）指出经济利益全球联结触发阶级意识，使分散行动的自在阶级转化为全球自为阶级。用于判定 IB 学习者迈向集体行动的社会学条件。 |
 > | **[[Transnational Capitalist Class\|跨国资本家阶级]]**<br>Transnational Capitalist Class (Sklair, 2000) | 刻画持有外向型[[Global Perspectives\|全球视野]]、共享高等教育模式与高端服务消费并自塑为世界公民的跨国精英阶层，用于界定国际学校与 IB 课程所服务的核心自在阶级群体。 |
-> | **社会阶级的心理经济与儿童阶级意识**<br>Psychic Economy of Social Class (Reay, 2005; Connell, 1970) | [[Diane Reay\|黛安·雷]]（Diane Reay）指出阶级意识包含情感与心理回应（Reay, 2005, p. 911），赫布森（Hebson, 2009）强调文化与认同在阶级实践中的作用，康奈尔（Connell, 1970）证实儿童同样能够产生阶级意识。据此区分逐利与行善两种阶级意识形态。 |
+> | **[[Social Class\|社会阶级]]的心理经济与儿童阶级意识**<br>Psychic Economy of Social Class (Reay, 2005; Connell, 1970) | [[Diane Reay\|黛安·雷]]（Diane Reay）指出阶级意识包含情感与心理回应（Reay, 2005, p. 911），赫布森（Hebson, 2009）强调文化与认同在阶级实践中的作用，康奈尔（Connell, 1970）证实儿童同样能够产生阶级意识。据此区分逐利与行善两种阶级意识形态。 |
 > | **双主之役与双议程妥协**<br>Serving Two Masters / Dichotomy of Agendas (Cambridge & Thompson, 2004; Simandiraki, 2005) | 国际教育同时服务于[[Internationalism\|国际主义]]与全球化两位主人（Simandiraki, 2005, p. 40），兼具实用主义与理想主义双重路径（Cambridge & Thompson, 2004）。将二者界定为互补妥协的双重议程，用于推演和平、商业与第三条道路三种结果。 |
 > | **组织催化、话语认同与群体极化**<br>Social Organization & Group Polarization (Fantasia, 1995; Haugh, 2008; Sunstein, 2009) | 范塔西亚（Fantasia, 1995）指出阶级意识可经由社会组织产生；豪（Haugh, 2008）揭示国际学生身份可由话语塑造；桑斯坦（Sunstein, 2009）论证内部共享话语易促成群体极化。三者共同解释 IB 品牌、学习者特征与在线平台如何催化集体意识。 |
 
@@ -129,7 +129,7 @@ issuing_organization: ""
 > | 样本层面 | 构成 |
 > |----------|------|
 > | **官方战略与演讲[[Document\|文献]]** | IBO 1999 年五年战略规划、2004 年十年战略规划（IBO, 2004）、2006 年准入战略文件（IBO, 2006）、2008 年北美政策行动包（IBO, 2008）；总干事杰弗里·比尔德（Jeffrey Beard；Beard, 2006）、理事会主席莫妮克·西弗里德（Monique Seefried；Seefried, 2007, 2008）、前总干事[[George Walker\|乔治·沃克]]（Walker, 2000）与前副总干事[[Ian Hill\|伊恩·希尔]]（I. Hill, 2002, 2005, 2007）论述；《IB World》杂志与官网文本。 |
-> | **学校与跨国网络案例** | 德威公学（泰国普吉岛）、雷普顿迪拜学校、布莱顿公学、[[GEMS Education\|环球教育管理系统]]（Global Education Management Systems，GEMS）旗下迪拜威灵顿国际学校、黎巴嫩贝鲁特德国学校、南非豪特湾国际学校、阿迦汗学院（肯尼亚蒙巴萨等 19 校规划）、印度阿米提国际学校、苏格兰费蒂斯公学及卡塔尔领导力学院。 |
+> | **学校与跨国网络案例** | 德威公学（泰国普吉岛）、雷普顿迪拜学校、布莱顿公学、[[GEMS Education\|环球教育管理系统]]（Global Education Management Systems，GEMS）旗下迪拜威灵顿国际学校、黎巴嫩贝鲁特德国学校、南非豪特湾国际学校、[[Aga Khan Academies\|阿迦汗学院]]（肯尼亚蒙巴萨等 19 校规划）、印度阿米提国际学校、苏格兰费蒂斯公学及卡塔尔领导力学院。 |
 > | **二手统计与[[Area Studies\|地区研究]]** | 国际学校研究机构（ISCResearch.com）2010 年 3 月全球统计、2009 年《新闻周刊》美国最佳公立学校榜单；加拿大与澳大利亚研究（Bagnall, 1994）、美国高校 92 名[[IB Diploma Programme\|国际文凭大学预科项目]]（International Baccalaureate Diploma Programme，IBDP）毕业生追踪（Duevel, 1999）、卡塔尔 270 名学生调查（Kanan & Baker, 2006）、荷兰学校个案（Weenink, 2009）及澳大利亚市场研究（Doherty, 2009）。 |
 
 ---
@@ -155,7 +155,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 英国私校[[International Branch Campus|海外分校]]与商业集团把 IB 变成全球畅销产品
 
 > [!info] 国际学校的双重路径与超全球化背景
-> 国际学校教育长期包含两种根本路径：实用主义层面面向跨国[[Migrant Children|流动儿童]]与各国新兴中产阶层，意识形态层面旨在培养全球公民（Cambridge & Thompson, 2004）。近年来学界愈发强调国际学校的社会变革潜能，埃尔伍德指出国际学校正逐渐意识到自身影响变革的能力（Ellwood, 2006, p. 5），邓恩亦主张将国际学校重新界定为社会变革行动者（Dunne, 2008），2010 年 7 月 7 至 9 日于墨尔本召开的国际教育联盟会议更专门将社会意识与行动列为议题。在这一背景下，自 1962 年筹建、1960 年代末正式面世并于 2008 年 10 月庆祝日内瓦注册 40 周年的 IB 考试体系，已成为服务跨国界学生的主要课程（Thomas, 1988），并被卷入超全球化（Held et al., 1999）所带动的共同形象、品牌与生活方式扩散浪潮。
+> 国际学校教育长期包含两种根本路径：[[Pragmatic Paradigm|实用主义]]层面面向跨国流动儿童与各国新兴中产阶层，意识形态层面旨在培养全球公民（Cambridge & Thompson, 2004）。近年来学界愈发强调国际学校的社会变革潜能，埃尔伍德指出国际学校正逐渐意识到自身影响变革的能力（Ellwood, 2006, p. 5），邓恩亦主张将国际学校重新界定为社会变革行动者（Dunne, 2008），2010 年 7 月 7 至 9 日于墨尔本召开的国际教育联盟会议更专门将社会意识与行动列为议题。在这一背景下，自 1962 年筹建、1960 年代末正式面世并于 2008 年 10 月庆祝日内瓦注册 40 周年的 IB 考试体系，已成为服务跨国界学生的主要课程（Thomas, 1988），并被卷入超全球化（Held et al., 1999）所带动的共同形象、品牌与生活方式扩散浪潮。
 
 > [!case] 英国精英私校海外复制与 GEMS 跨国私立网络的 IB 布局
 > 一个长期被忽视的动向是，IB 正与主打品牌化、可复制办学模式的商业国际学校网络深度结合，直接关联戴夫·希尔（D. Hill, 2006）所称的教育中的资本主义计划以及教育商品化与私有化趋势（Hatcher, 2001）。
@@ -170,7 +170,7 @@ issuing_organization: ""
 > [!case] 公立普及与全球精英再生产并存的双重图景
 > - **公立学校渗透与地区活跃点** IB 吸引了多元生源并在美国公立学校取得显著进展，美国 92% 的 IB 学校属于公立学校，其中许多服务于贫困内城社区（Connor, 2008）；加拿大魁北克、新斯科舍、南澳大利亚（尤其是阿德莱德）与厄瓜多尔亦是 IB 活跃地区。
 > - **顶尖学术与社会精英聚集** 2009 年《新闻周刊》美国最佳公立学校百强榜单中有 34 所学校开设 IBDP；分布于 11 个国家的高度择优 G20 精英学校联盟中有 6 所为 IB 世界学校；英格兰传统精英名校伊顿集团中三分之一的成员学校同样属于 IB 世界学校。
-> - **多国实证指向阶层再生产策略** 针对加拿大与澳大利亚的研究（Bagnall, 1994）指出，众多学校看重 IB 赋予的身份光环（symbolic imposition），使其成为全球[[Cultural Capital|文化资本]]的供给者；荷兰学校[[Case Study|个案研究]]（Weenink, 2009）认为 IB 扩张反映了学校适应特权阶层社会再生产策略的现实需求；澳大利亚研究（Doherty, 2009）同样将 IB 的兴起界定为中产阶层面向流动未来的整体选择策略。
+> - **多国实证指向阶层再生产策略** 针对加拿大与澳大利亚的研究（Bagnall, 1994）指出，众多学校看重 IB 赋予的身份光环（symbolic imposition），使其成为全球[[Cultural Capital|文化资本]]的供给者；荷兰学校[[Case Study|个案研究]]（Weenink, 2009）认为 IB 扩张反映了学校适应特权阶层[[Social Reproduction|社会再生产]]策略的现实需求；澳大利亚研究（Doherty, 2009）同样将 IB 的兴起界定为中产阶层面向流动未来的整体选择策略。
 
 > [!sub-claim] 3. 阶级意识不只为赚钱，也能为了改变世界而联合
 
@@ -190,7 +190,7 @@ issuing_organization: ""
 > [!factors] 阻滞 IB 学习者形成阶级意识的五项现实因素
 > - **组织与生源高度异质** IB 世界在对外宣传中像一个统一整体，在组织层面却极其松散多元，甚至延伸到各国海外侨民学校体系（例如黎巴嫩贝鲁特德国学校自 2004 年起开设 IBDP）；尽管存在统一结果目标，IB 学习者仍处于复杂多样的情感与文化环境之中。
 > - **全学段连续体覆盖极低** IB 于 1994 年采纳小学项目（[[IB Primary Years Programme|Primary Years Programme]]，PYP）、1997 年加入中学项目（[[IB Middle Years Programme|Middle Years Programme]]，MYP）与 IBDP 组成连续体，使 2008 年首次出现全程接受 IB 教育的学生；但开设完整连续体的学校从未超过 IB 世界的 5%（如美国仅 7 所私校、英格兰仅 3 所），绝大多数学校（83%）仅开设单一项目（主要为 IBDP），学生全程接受 IB 教育的机会极为稀少。
-> - **地理空间孤立与双考试季分化** 截至 2010 年 3 月，IB 虽覆盖 138 国，但其中 80 国的学校数少于 5 所，许多学校在当地处于孤立垄断状态。尽管美国中大西洋地区以弗吉尼亚州为中心集聚了近 130 所学校，非洲最大经济体尼日利亚与南非却各有仅 2 所，整个中东地区亦不足 60 所。同时，IBDP 分设 11 月（南半球学校）与 5 月（近 75% 学校参加）两个考试季，进一步冲淡了全球统一考试的[[Sensus Communis|共同感]]。
+> - **地理空间孤立与双考试季分化** 截至 2010 年 3 月，IB 虽覆盖 138 国，但其中 80 国的学校数少于 5 所，许多学校在当地处于孤立垄断状态。尽管美国中大西洋地区以弗吉尼亚州为中心集聚了近 130 所学校，非洲最大经济体尼日利亚与南非却各有仅 2 所，整个中东地区亦不足 60 所。同时，IBDP 分设 11 月（南半球学校）与 5 月（近 75% 学校参加）两个考试季，进一步冲淡了全球统一考试的共同感。
 > - **缺乏正式商业广告** IB 长期高度依赖口碑传播，从未开展正式广告投放，这在视觉传播与心理认知层面限制了青少年群体形成清晰的共同身份意识。
 > - **区域分块的组织架构** IB 世界在组织层面名实不符：长期以来，IB 随自然扩张形成了四大区域、11 个办事处的授权与推广格局；2008 年 6 月虽宣布整合为美洲（2009 年 1 月在纽约启幕，2010 年 6 月迁至马里兰）、新加坡与海牙三大相互竞争的全球中心，保留日内瓦基地并拟迁移卡迪夫考试中心，但区域割裂的组织底色仍十分显著。
 
@@ -213,7 +213,7 @@ issuing_organization: ""
 > 1. **品牌与话语标准化** 统一 IB 视觉标识、全校通行的学习者特征十项词汇与全球社区主题，为分散于各国的学生提供共同的日常叙事与身份标签。
 > 2. **技术与校友网络贯通** 在线文凭课程、ePals 分布式学习平台、Facebook 粉丝页与全球校友 IB 协会打破校际与国别隔离，拓展学生的跨国社会网络。
 > 3. **跨国自我识别与共识强化** 共享话语与跨境同伴互动使 IB 学习者不再将自身视为孤立个体，转而认同自己属于一个庞大的全球整体，并可能借由内部话语强化群体边界。
-> 4. **自在阶级迈向自为阶级** 具备共同背景、特质、经历与利益的 IB 学习者获得集体行动的组织依托，正如社会学所确认的阶级意识可经由社会组织[[Emergence|涌现]]（Fantasia, 1995），这一前景甚至令人联想到空降达沃斯论坛或隐秘聚会于彼尔德伯格俱乐部的全球精英图景。
+> 4. **自在阶级迈向自为阶级** 具备共同背景、特质、经历与利益的 IB 学习者获得集体行动的组织依托，正如社会学所确认的阶级意识可经由社会组织涌现（Fantasia, 1995），这一前景甚至令人联想到空降达沃斯论坛或隐秘聚会于彼尔德伯格俱乐部的全球精英图景。
 
 > [!warrant]- 有意设计与意外效应的双重催化
 > 上述联结包含刻意设计与意外效应两类动力。筹建全球校友论坛 IB 协会是有意强化校友凝聚与筹资基础的组织安排；在线 IBDP 课程与分布式学习平台则可能带来意料之外的效应，让不同国家的青少年直接建立日常往来，自发增强全球共同体意识。两者共同将 IB 运营边界的拓展转化为社会网络的扩张。
@@ -239,18 +239,18 @@ issuing_organization: ""
 
 > [!case] 全球和平议程的领袖愿景、合作网络与社会工程争议
 > - **领导力教育与光明学院传统** 前 IBO 总干事乔治·沃克明确提出领导力教育主张，认为或许需要为注定成为未来世界领袖的学生提供特殊教育（Walker, 2000, p. 201）；墨菲在书评中呼吁由 IB 塑造一支和平主义全球公民阶层（Murphy, 2002, p. 66）；首届皮特森讲座更援引夸美纽斯（John Amos Comenius）的光明学院（Collegium Lucis）普世学园理想（Goormaghtigh, 1989）。
-> - **进步主义伙伴网络与灵魂塑造** IB 积极与持有相似和平与社会进步价值的组织结盟（I. Hill, 2005）。阿迦汗学院计划在非洲与亚洲兴建 19 所完全按学业择优录取且全部开设 IB 连续体的学校（首校 2003 年在肯尼亚蒙巴萨开学），该校网络将学生的价值取向界定为“具备自我意识与社会意识”。印度领先教育集团阿米提运营 7 所国际学校（含开设 IB 的阿米提国际学校），其企业官网宣称致力于培养兼具专业素养与价值观及桑斯卡拉（sanskars，被视为人类灵魂与尘世功绩的精神印记）的领袖。这种从塑造头脑延伸至塑造灵魂的取向，已使 IB 踏入敏感地带，并招致美国极端保守派对“推行社会变革的社会工程”的强烈指控（Bunnell, 2009）。
+> - **进步主义伙伴网络与灵魂塑造** IB 积极与持有相似和平与社会进步价值的组织结盟（I. Hill, 2005）。[[Aga Khan Academies|阿迦汗学院]]计划在非洲与亚洲兴建 19 所完全按学业择优录取且全部开设 IB 连续体的学校（首校 2003 年在肯尼亚蒙巴萨开学），该校网络将学生的价值取向界定为“具备自我意识与社会意识”。印度领先教育集团阿米提运营 7 所国际学校（含开设 IB 的阿米提国际学校），其企业官网宣称致力于培养兼具专业素养与价值观及桑斯卡拉（sanskars，被视为人类灵魂与尘世功绩的精神印记）的领袖。这种从塑造头脑延伸至塑造灵魂的取向，已使 IB 踏入敏感地带；[[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）关于美国文化战争的研究已记录美国极端保守派对“推行社会变革的社会工程”的强烈指控（Bunnell, 2009）。
 
 > [!case] 全球商业议程中的资本再生产与 21 世纪职场修辞
 > - **为资本而设的教育计划** 激进教育学者戴夫·希尔指出，[[Neoliberalism|新自由主义]]教育议程在思想源头上可追溯至 1930 年代，但在现实层面直到 1960 年代末资本遭遇危机后才全面铺开，资本由此建立重申权力与再生产经济优势的制度体系（D. Hill, 2006）。首次试考始于 1967 年的 IB 恰处于这一历史进程的前沿。
 > - **官方高层对复杂职场能力的强调** 2003 至 2009 年担任 IB 理事会主席的莫妮克·西弗里德指出，IB 正在帮助儿童应对充满复杂性的 21 世纪，赋予他们检索与评估信息、辩论议题、作公开展示以及团队协作的能力（Seefried, 2008），这正契合现代资本对善于信息评估与关键决策的未来劳动力的核心要求。
-> - **面向未来雇主的官方宣传话语** IB 官网宣称 MYP 旨在帮助学生发展在变化世界中积极负责参与所需的知识、理解、[[Student Attitude|态度]]与技能；2008 年北美政策行动包更收录赞誉之辞，强调 IB 既为学生在高等教育阶段取得成功作准备，也为生活与职场世界做好准备（IBO, 2008），构成精准吸引未来雇主的实用话语。
+> - **面向未来雇主的官方宣传话语** IB 官网宣称 MYP 旨在帮助学生发展在变化世界中积极负责参与所需的知识、理解、态度与技能；2008 年北美政策行动包更收录赞誉之辞，强调 IB 既为学生在高等教育阶段取得成功作准备，也为生活与职场世界做好准备（IBO, 2008），构成精准吸引未来雇主的实用话语。
 
 > [!sub-claim] 3. 两条路线都走精英路子，也都要学生觉醒为自觉群体
 
 > [!assumptions] 双议程共享的两项底层前提
 > - **共同的精英主义底色** 尽管和平议程与商业议程导向截然不同的行动目标，两者均植根于长期伴随 IB 的精英主义属性：早期观察者利奇即指出许多国际学校属于精英序列（Leach, 1969），IB 早期先驱皮特森本人也曾公开追问 IB 是否是一项精英计划（Peterson, 1972）。
-> - **共同的社会意识觉醒前提** 两者均以 IB 学习者发展出某种社会意识为[[Necessary and Sufficient Conditions|必要条件]]，即摆脱分散孤立状态、意识到彼此联结并在未来以自为阶级的姿态采取行动。
+> - **共同的社会意识觉醒前提** 两者均以 IB 学习者发展出某种社会意识为必要条件，即摆脱分散孤立状态、意识到彼此联结并在未来以自为阶级的姿态采取行动。
 
 ---
 
@@ -277,7 +277,7 @@ issuing_organization: ""
 > 《公共财政》（*Public Finance*，2006 年 12 月 8 日）曾报道英格兰某学院院长将 IB 贬为“像世界语一样，是个好主意却完全无关紧要”。这一轻视忽略了一个根本事实：IB 正加速打入全球顶尖精英学校。英国前首相托尼·布莱尔的母校苏格兰费蒂斯公学于 2007 年 6 月正式成为 IB 学校，卡塔尔领导力学院亦于此前三个月获授权。对 IB 而言，进入此类顶尖名校提供了实现理想主义使命的绝佳舞台；对全球精英消费者而言，这也提供了借助 IB 质量保障全球品牌建立联盟与网络的高端通道。家长与消费者花钱买单的正是这种品牌声望与人脉联结；这或许谈不上社会正义，在商业账目上却合情合理，并反过来让和平理想有了落地的财力与声势。
 
 > [!implication]- 扩大准入的排他性悖论与五项未来实证议程
-> 2006 年以来 IB 为扩大准入与影响而推行的一系列改革，反而埋下了更紧密整合与更强烈内部认同的种子，客观上使 IB 趋于更加排他。面对历经四十年却依然匮乏的实证基础，[[Cumulative Innovation|后续研究]]亟须沿五个方向展开检验：追踪国际学校与 IB 毕业生的职场进入轨迹（Fail, 1996）；将阿迦汗学院作为重点[[Qualitative Observation|田野观察]]样本；检验学习者特征作为日常教学话语是否会诱发群体极化效应（Sunstein, 2009）；深入探究 IB 学习者的阶级心理情感体验（Reay, 2005），考察他们是否自觉归属并乐于认同某个自为阶级；以及重点追踪已开始出现、接受长达 14 年完整 IB 连续体教育的新一代学生群体。
+> 2006 年以来 IB 为扩大准入与影响而推行的一系列改革，反而埋下了更紧密整合与更强烈内部认同的种子，客观上使 IB 趋于更加排他。面对历经四十年却依然匮乏的实证基础，后续研究亟须沿五个方向展开检验：追踪国际学校与 IB 毕业生的职场进入轨迹（Fail, 1996）；将阿迦汗学院作为重点[[Qualitative Observation|田野观察]]样本；检验学习者特征作为日常教学话语是否会诱发群体极化效应（Sunstein, 2009）；深入探究 IB 学习者的阶级心理情感体验（Reay, 2005），考察他们是否自觉归属并乐于认同某个自为阶级；以及重点追踪已开始出现、接受长达 14 年完整 IB 连续体教育的新一代学生群体。
 
 ---
 
@@ -312,7 +312,7 @@ issuing_organization: ""
 ---
 
 > [!warning] 自述局限
-> - **改革仍处试点且组织面临分化风险** 在线文凭项目试点持续至 2012 年，IB 协会尚未正式成立；持续试点至 2011 年的职业导向国际文凭职业相关证书（IB Career Related Certificate，IBCC）可能进一步稀释统一的 IB 世界概念并加剧内部分层；2009 年 1 月设立的 IB 美洲甚至可能预示着统一 IB 世界的瓦解。
+> - **改革仍处试点且组织面临分化风险** 在线文凭项目试点持续至 2012 年，IB 协会尚未正式成立；持续试点至 2011 年的职业导向国际文凭职业相关证书（[[IB Career-related Programme|IB Career Related Certificate]]，IBCC）可能进一步稀释统一的 IB 世界概念并加剧内部分层；2009 年 1 月设立的 IB 美洲甚至可能预示着统一 IB 世界的瓦解。
 > - **绝大多数学生接触 IB 时长有限** 绝大多数学生仅在两至五年间接触 IB 课程，IB 经历在其整个学校教育历程中所占比例或许不足三分之一，从而限制了深层群体意识的养成。
 > - **缺乏直接经验证据支撑** 经过四十年发展，学界尚无实证证据证明 IB 学生之间已经形成群体团结，对国际学校毕业生去向与职场进入的研究同样匮乏（Fail, 1996）；有关阿迦汗学院、学习者特征话语效应、学生阶级心理情感与 14 年完整连续体毕业生的实证考察均处于起步阶段。
 

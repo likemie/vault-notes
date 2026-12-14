@@ -8,7 +8,7 @@ aliases:
 summary: "高等教育国际化的两大核心支柱之一。由本格特·尼尔森（Bengt Nilsson, 2003）首创、比伦与琼斯（Jos Beelen & Elspeth Jones, 2015）界定，指在本土学习环境中为全体学生有目的地将国际与跨文化维度系统整合进正规与非正规课程体系中。强调打破以出境流动为主的精英化排他性，通过双语课程、引进外版原版教材、中外合作办学联合学院及本土国际教育枢纽建设，实现世界一流教育资源的普惠共享与生源在地消费回流。"
 type: concept
 domain: "higher-education"
-related_count: 23
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -20,11 +20,13 @@ tags:
 related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Sino-Foreign Cooperation in Running Schools]]"
+  - "[[Deglobalization]]"
   - "[[Study Abroad]]"
   - "[[Transnational Education]]"
   - "[[Flow]]"
   - "[[Document]]"
   - "[[Hidden Curriculum]]"
+  - "[[Multiculturalism]]"
   - "[[International Education Hubs]]"
   - "[[Student Mobility]]"
   - "[[International Education]]"
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-14
 ---
 
 ---
@@ -60,7 +62,7 @@ updated: 2026-11-10
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向本土高校在不依赖物理跨国位移的前提下，通过课程重构、双语授课、国际化师资与中外合作办学网络，在校园内部生成跨文化与全球化教育生态的机制。
-> - **用途** 帮助研究者透视后疫情时代与逆全球化背景下高等教育国际化的结构转型，破除“国际化即[[Study Abroad|出国留学]]”的狭隘认知，评估本土院校如何通过制度创新留住优质生源并实现教育公共品普惠。
+> - **用途** 帮助研究者透视后疫情时代与[[Deglobalization|逆全球化]]背景下高等教育国际化的结构转型，破除“国际化即[[Study Abroad|出国留学]]”的狭隘认知，评估本土院校如何通过制度创新留住优质生源并实现教育公共品普惠。
 > - **边界** 不等于单纯增设几门全英文选修课或招收少量留学生的浅层点缀；亦不等于完全由外方单一主导的离岸分校移植；必须具备面向全体本土学生的体系化课程融合与本土情境适配。
 
 > [!citation-card|notitle] 比伦与琼斯论在地国际化的核心界定
@@ -87,7 +89,7 @@ updated: 2026-11-10
 
 > [!feature] 核心要素
 > - **正规课程国际化** 课程目标、教学大纲、专业[[Document|文献]]及考核方式接轨国际通行质量标准，引进权威原版英文教材与国际认证体系。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 3)]]
-> - **非正规与[[Hidden Curriculum|隐性课程]]浸润** 依托住宿制书院、跨文化学术论坛、国际联合工作坊与多元文化学生活动，营造日常跨文化互动生态。
+> - **非正规与[[Hidden Curriculum|隐性课程]]浸润** 依托住宿制书院、跨文化学术论坛、国际联合工作坊与[[Multiculturalism|多元文化]]学生活动，营造日常跨文化互动生态。
 > - **全纳与普惠价值导向** 旨在消除基于家庭经济地位的国际化体验鸿沟，使绝大多数不出国的本土学生同样享有均等的高质量全球化教育机会。
 > - **实体办学载体协同** 依托中外合作办学联合学院、联合研究生院与[[International Education Hubs|国际教育枢纽]]等制度化平台，形成世界级名师汇聚与科研深度协同。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 3, 4)]]
 

@@ -11,10 +11,10 @@ aliases:
 summary: "赋予全球化互动过程以特定价值与意义的意识形态体系，涵盖主流市场全球主义以及与之对抗的正义全球主义和圣战全球主义；在国际教育领域表现为新自由主义驱动的高等教育商品化、国家角色市场化转型与中小学标准化改革趋同。"
 type: concept
 domain: "comparative-education"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 33
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/comparative-education
   - theme/globalization
@@ -33,18 +33,23 @@ related_concepts:
   - "[[Internationalism]]"
   - "[[International Schools]]"
   - "[[Global Citizenship]]"
+  - "[[Multiculturalism]]"
   - "[[University-Industry Collaboration]]"
   - "[[Paradigm]]"
   - "[[Student Attitude]]"
   - "[[Education Export]]"
   - "[[Transnational Education]]"
+  - "[[International Baccalaureate]]"
+  - "[[American Exceptionalism]]"
+  - "[[Paleoconservatism]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Public Choice Theory]]"
   - "[[International Education Ideology Framework]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Manfred B. Steger]]"
 related_facts:
   - "[[Department for Education]]"
   - "[[Putting the World into World-Class Education]]"
@@ -55,6 +60,7 @@ related_facts:
   - "[[Singapore Education Hub Policy]]"
 related_arguments:
   - "[[Argument_Chiu_2012_JCST]]"
+  - "[[Argument_Peng_2023_TJE]]"
 confidence: medium
 status: draft
 created: 2026-12-14
@@ -64,7 +70,7 @@ updated: 2026-12-14
 ---
 
 > [!def] Globalism
-> **全球主义（Globalism）** 是赋予全球化互动过程以特定价值、方向与意义的意识形态。与作为客观跨国互动与流动过程的全球化不同，全球主义代表行动者对全球化应当如何发展的规范主张。在当代格局中，曼弗雷德·斯蒂格（Manfred B. Steger）将其划分为以自由市场和[[Neoliberalism|新自由主义]]为核心的**市场全球主义（Market Globalism）**、代表左派平等与团结诉求的**正义全球主义（Justice Globalism）**，以及代表右派宗教护卫诉求的**圣战全球主义（Jihadist Globalism）**（Steger, 2009）。在[[International Education|国际教育]]领域，占主导地位的市场全球主义持有非国家中心主义与趋同取向，常以国家主权式微、教育为经济服务和改革提升[[Competitiveness|竞争力]]为核心[[Discourse|话语]]。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **全球主义（Globalism）** 是赋予全球化互动过程以特定价值、方向与意义的意识形态。与作为客观跨国互动与流动过程的全球化不同，全球主义代表行动者对全球化应当如何发展的规范主张。在当代格局中，[[Manfred B. Steger|曼弗雷德·斯蒂格]]（Manfred B. Steger）将其划分为以自由市场和[[Neoliberalism|新自由主义]]为核心的**市场全球主义（Market Globalism）**、代表左派平等与团结诉求的**正义全球主义（Justice Globalism）**，以及代表右派宗教护卫诉求的**圣战全球主义（Jihadist Globalism）**（Steger, 2009）。在[[International Education|国际教育]]领域，占主导地位的市场全球主义持有非国家中心主义与趋同取向，常以国家主权式微、教育为经济服务和改革提升[[Competitiveness|竞争力]]为核心[[Discourse|话语]]。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向将全球化进程意识形态化的价值体系，在教育实践中尤以市场全球主义将教育重塑为私有消费品和国际竞争工具为典型形态。
@@ -84,7 +90,7 @@ updated: 2026-12-14
 > | **行动主体取向** | 非国家中心主义 | 非国家中心主义 | 国家中心主义 |
 > | **文化结果取向** | 趋同（文化与制度一体化） | 差异（尊重地域经验与文化多元） | 趋同（制度与[[International Schools\|国际学校]]趋向市场务实） |
 > | **核心驱动前提** | 自由市场竞争与经济效率 | 跨国道德责任与[[Global Citizenship\|全球公民]]伦理 | 国家间理解、世界秩序与和平福祉 |
-> | **典型教育表现** | 高等教育商品化、中小学标准化趋同改革 | 关注生态与全球他者的伦理教育 | 国际学校、多元文化与外语交流课程 |
+> | **典型教育表现** | 高等教育商品化、中小学标准化趋同改革 | 关注生态与全球他者的伦理教育 | 国际学校、[[Multiculturalism\|多元文化]]与外语交流课程 |
 
 ---
 
@@ -131,7 +137,7 @@ updated: 2026-12-14
 > > 围绕跨国教育项目与全球公民取向是否侵蚀民族国家主权与本土传统，欧美公共舆论与教育政策领域形成了持久的文化政治对立。
 > >
 > > - **自由派与全球主义支持立场（Shenandoah, 2004）** 将国际课程视为应对全球化、培养跨文化理解与全球竞争力的必要路径。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 100)]]
-> > - **美国老保守主义与反全球化立场（[[Argument_Peng_2023_TJE|彭正梅等, 2023]]）** 将[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）等跨国课程界定为联合国或多边精英推动全球治理与削弱美国例外论的意识形态工具，依托为自由国家而教育组织（Education for a Free Nation，Edwatch）与茶党运动（Taxed Enough Already，TEA）在地方学区和州议会发起系统抵制，使课程议题演变为保守传统派与自由全球主义者之间的文化战争（pp. 100, 102–103）。
+> > - **美国老保守主义与反全球化立场（[[Argument_Peng_2023_TJE|彭正梅等, 2023]]）** 将[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）等跨国课程界定为联合国或多边精英推动全球治理与削弱[[American Exceptionalism|美国例外论]]的意识形态工具，依托为自由国家而教育组织（Education for a Free Nation，Edwatch）与茶党运动（Taxed Enough Already，TEA）在地方学区和州议会发起系统抵制，使课程议题演变为保守传统派与自由全球主义者之间的文化战争（pp. 100, 102–103）。
 
 ---
 

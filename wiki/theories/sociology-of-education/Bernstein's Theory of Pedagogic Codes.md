@@ -11,10 +11,10 @@ aliases:
 summary: "英国社会学家巴兹尔·伯恩斯坦（Basil Bernstein）提出的结构社会学分析理论，以权力划界形成的分类与控制分配构成的框架为双重视角，阐明学校课程形态与教学互动如何作为中介代码，将宏观权力结构转化为行动者的微观意识、知识取向与等级身份。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 37
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 40
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/bernstein
   - theme/sociology-of-education
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Alienation]]"
   - "[[New Sociology of Education]]"
+  - "[[Social Class]]"
   - "[[Pedagogic Identity]]"
   - "[[Code-Switching]]"
   - "[[Discourse]]"
@@ -36,10 +37,12 @@ related_concepts:
   - "[[Instrumental Rationality]]"
   - "[[Curricular Form]]"
   - "[[Epistemology]]"
+  - "[[Verschulung]]"
   - "[[Community of Inquiry]]"
   - "[[The Sublime]]"
   - "[[Research Question]]"
   - "[[Homework]]"
+  - "[[Student Attitude]]"
   - "[[Determinism]]"
   - "[[Critical Pedagogy]]"
   - "[[Educational Meritocracy]]"
@@ -67,7 +70,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-18
-updated: 2026-11-20
+updated: 2026-12-14
 ---
 
 ---
@@ -79,7 +82,7 @@ updated: 2026-11-20
 > - **知识位置** 承继埃米尔·涂尔干（Émile Durkheim）知识社会学与结构语言学传统，开创英国[[New Sociology of Education|新教育社会学]]的符号控制与知识结构分支。
 
 > [!claim] 核心判断
-> 教学代码（Pedagogic Codes）是内隐习得的调节原则，通过知识边界的分类与教学控制的框架组合，规范特定情境中合法意义的选择、组织与实现，将社会阶级权力关系转化为学生差异化的意识结构与[[Pedagogic Identity|教学身份]]。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 476–477)]]
+> 教学代码（Pedagogic Codes）是内隐习得的调节原则，通过知识边界的分类与教学控制的框架组合，规范特定情境中合法意义的选择、组织与实现，将[[Social Class|社会阶级]]权力关系转化为学生差异化的意识结构与[[Pedagogic Identity|教学身份]]。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 476–477)]]
 
 ---
 
@@ -122,7 +125,7 @@ updated: 2026-11-20
 > 框架指涉教学情境内部的控制关系，具体体现在教学内容的选择（Selection）、时序（Sequence）、步调（Pacing）与评价准则（Criteria）四个维度。强框架（$F^+$）体现教师对教学过程保持显性主导，评价标准明确清晰且外在于学生；弱框架（$F^-$）赋予学生更多关于讨论议题、探究节奏的自决权，评价准则高度内隐，依托学生反思与领悟加以掌握。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 477–478)]]
 
 > [!example|notitle]
-> 主流学校化学课中教师要求学生严格按照 $AB+CD \to AD+CB$ 的既定化学方程式公式完成盐溶液反应归纳，教师全权掌控步调与标准答案（强框架）；精英学校科学哲学课允许学生自主偏离预设讲义，围绕波普尔伪证论与神创论展开开放式论辩（弱框架）。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 480–483)]]
+> 主流[[Verschulung|学校化]]学课中教师要求学生严格按照 $AB+CD \to AD+CB$ 的既定化学方程式公式完成盐溶液反应归纳，教师全权掌控步调与标准答案（强框架）；精英学校科学哲学课允许学生自主偏离预设讲义，围绕波普尔伪证论与神创论展开开放式论辩（弱框架）。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 480–483)]]
 
 > [!theory-proposition] 命题三｜分类与框架的组合形态决定主导性教学代码的社会学取向
 > 分类与框架呈现多种组合可能，四种象限模式催生各异的教学代码。强分类与弱框架（$C^+/F^-$）构建出以学科纯粹性为依托、同时赋予学习者高度智力自由的精英教养模式；弱分类与强框架（$C^-/F^+$）在开放学科表象下实施严密的行为控制，常见于针对平民阶层的职业技能培训或标准化任务训练。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 474, 484)]]
@@ -156,7 +159,7 @@ updated: 2026-11-20
 >
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---------|:---------------|:-----------------|:-----------------|
-> | 知识分类原则（$C$） | 学科内容之间绝缘程度如何？内容是否呈现为独立纯粹的学术领域？ | 课程表设置、教材编排是单科分立还是跨科融合，教师对跨界知识的态度。 | 边界清晰且自成系统支持强分类判读；跨学科拼贴或生活化渗入支持弱分类判读。 |
+> | 知识分类原则（$C$） | 学科内容之间绝缘程度如何？内容是否呈现为独立纯粹的学术领域？ | 课程表设置、教材编排是单科分立还是跨科融合，教师对跨界知识的[[Student Attitude\|态度]]。 | 边界清晰且自成系统支持强分类判读；跨学科拼贴或生活化渗入支持弱分类判读。 |
 > | 选择控制（$F_{sel}$） | 教学议题与知识内容由谁决定？学生能否自主引入新议题？ | 课堂实录中师生发言发起权，学生提问是否被接纳或被重定向回既定主题。 | 教师严守预设教案为强框架；学生主导议题拓展甚至偏离原教案为弱框架。 |
 > | 进度控制（$F_{pace}$） | 教学推进节奏与时间分配由谁掌控？是否允许随堂深思停顿？ | 课件幻灯片播放节奏、教师对学生探讨耗时的容忍度。 | 严格受制于下课铃声与进度表为强框架；随学生探究兴趣自然延展为弱框架。 |
 > | 准则控制（$F_{crit}$） | 评价标准是外显预设还是内隐反思？评判标准指向行为达标还是思维品质？ | 评分细则（Rubrics）形态、标准答案唯一性、同行评估互动。 | 唯一标准答案且机械核验为强框架；需要语境化解释并侧重自我内化为弱框架。 |

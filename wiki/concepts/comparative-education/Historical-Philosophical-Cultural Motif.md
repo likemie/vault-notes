@@ -10,7 +10,7 @@ aliases:
 summary: "19世纪末至20世纪中叶主导比较教育学的核心认识论母题，将学科界定为探究历史因果与文化精神的广义人文科学，以民族国家与国民性为解释单元，服务于历史改良主义与自由民主价值"
 type: concept
 domain: "comparative-education"
-related_count: 54
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Paideia]]"
   - "[[Determinism]]"
+  - "[[Social Class]]"
   - "[[Working Hypothesis]]"
   - "[[Typicality]]"
   - "[[Hypothesis]]"
@@ -84,7 +85,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -180,7 +181,7 @@ updated: 2026-12-09
 > **国家意志决定学校性质** 坎德尔在学科史上首次将国家确立为关键解释[[Variable\|变量]]，指出什么样的国家就有什么样的学校，比较教育专家必须掌握各种政治理论。他系统建立民主国家（以个人自由与地方分权为特征）与极权国家（以思想统制与集中专制为特征）的理想类型对立，阐明政体差异如何根本性决定学校教育的性质。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 47–48)]]
 
 > [!claim] [[Nicholas Hans\|Hans, N.]]
-> **英美自由与苏联平等政体的共同局限** 汉斯同样高度关注国家政体，但他突破了坎德尔的简单二元对立，将英美的政治自由民主与苏联的社会主义民主进行客观对比。汉斯论证指出，英美模式偏重政治自由但未能消除社会阶级特权，苏联模式偏重社会平等但剥夺了文化发展自由，二者在现实中均未达成真正的教育机会均等，展示出国家形态对教育机会分配的结构性制约。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 50–51)]]
+> **英美自由与苏联平等政体的共同局限** 汉斯同样高度关注国家政体，但他突破了坎德尔的简单二元对立，将英美的政治自由民主与苏联的社会主义民主进行客观对比。汉斯论证指出，英美模式偏重政治自由但未能消除[[Social Class|社会阶级]]特权，苏联模式偏重社会平等但剥夺了文化发展自由，二者在现实中均未达成真正的教育机会均等，展示出国家形态对教育机会分配的结构性制约。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 50–51)]]
 
 ---
 

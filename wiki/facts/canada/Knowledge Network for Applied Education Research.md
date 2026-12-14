@@ -10,7 +10,7 @@ subtype: policy
 region: canada
 fact_region: "canada"
 fact_kind: "policy"
-fact_related_count: 15
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -21,6 +21,7 @@ tags:
   - theme/evidence-informed-practice
   - theme/research-practice-partnership
 related_concepts:
+  - "[[Inclusive Education]]"
   - "[[Epistemic Infrastructure]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Document]]"
@@ -28,6 +29,7 @@ related_concepts:
   - "[[Research-Practice Partnership]]"
   - "[[Seed Funding]]"
   - "[[Research Literacy]]"
+  - "[[Multiculturalism]]"
   - "[[Practice-Based Evidence]]"
   - "[[Paradigm]]"
   - "[[Heterogeneity]]"
@@ -44,7 +46,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-02
-updated: 2026-10-30
+updated: 2026-12-14
 ---
 
 ---
@@ -52,7 +54,7 @@ updated: 2026-10-30
 > [!policy-context] 政策与组织背景
 > - **建立时间 / 发起主体** 2010 年由加拿大安大略省教育部（Ontario Ministry of Education）提供全额专项资助，由多伦多大学安大略教育研究院（OISE, University of Toronto）与西安大略大学（Western University）联合主持建立。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 130)]]
 > - **覆盖范围与对象** 覆盖安大略省全境 72 个公立英语与法语教育局（School Boards）、数十所大学教育学院、教师专业协会、教师工会及全省数十万中小学师生。
-> - **问题背景** 长期以来，安省高校产出的大量高水平教育科研成果沉睡在学术期刊中，而中小学教师在推进数学与全纳教育改革时缺乏经过转译的接地气证据，双方处于严重脱节的“两个孤立世界”。
+> - **问题背景** 长期以来，安省高校产出的大量高水平教育科研成果沉睡在学术期刊中，而中小学教师在推进数学与[[Inclusive Education|全纳教育]]改革时缺乏经过转译的接地气证据，双方处于严重脱节的“两个孤立世界”。
 > - **制度定位** 安大略省实施全系统教育改革的核心[[Epistemic Infrastructure|知识基础设施]]与旗舰平台，被公认为国际全系统[[Knowledge Mobilisation\|知识动员]]（Knowledge Mobilisation, KMb）的典范范例。
 
 ---
@@ -70,7 +72,7 @@ updated: 2026-10-30
 > [!timeline] 发展历程
 > - **2010** 安大略省教育部正式立项资助 KNAER 第一期（Phase 1），启动全省教育[[Knowledge Mobilisation\|知识动员]]网络建设。
 > - **2010–2015** 资助并孵化 40 余个跨学区实证探究与转译合作项目，探索[[Boundary Spanner\|知识经纪人]]机制。
-> - **2016–2020** 启动 KNAER 第二期（Phase 2），战略聚焦于四大省级专题知识网络：数学教学（Math Network）、心理健康（Mental Health）、多元文化与全纳教育（Equity/Inclusion）以及原住民教育。
+> - **2016–2020** 启动 KNAER 第二期（Phase 2），战略聚焦于四大省级专题知识网络：数学教学（Math Network）、心理健康（Mental Health）、[[Multiculturalism|多元文化]]与全纳教育（Equity/Inclusion）以及原住民教育。
 > - **2017** Campbell et al. 在《Educational Research》特刊发表深度[[Case Study\|案例研究]]，向国际学界系统总结 KNAER 全系统动员模式。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, pp. 130–131)]]
 
 ---

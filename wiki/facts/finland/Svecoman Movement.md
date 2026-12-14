@@ -11,7 +11,7 @@ subtype: event
 region: finland
 fact_region: "finland"
 fact_kind: "event"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Socioeconomic Status]]"
   - "[[Educational Level]]"
+  - "[[Multiculturalism]]"
   - "[[Cultural Capital]]"
 related_theories: []
 related_methods:
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-06
-updated: 2026-11-14
+updated: 2026-12-14
 ---
 
 ---
@@ -117,7 +118,7 @@ updated: 2026-11-14
 > [!debates] 史学评价与当代争议
 >
 > > [!axis] 文化权利捍卫 vs 精英特权守成
-> > 少数族裔史学将斯韦科曼运动视作保护语言人权与斯堪的纳维亚多元文化遗产的正当防卫；民族主义与批判史学则指出，其实质是旧瑞典贵族官僚阶层维护历史政治经济垄断地位的保守策略。
+> > 少数族裔史学将斯韦科曼运动视作保护语言人权与斯堪的纳维亚[[Multiculturalism|多元文化]]遗产的正当防卫；民族主义与批判史学则指出，其实质是旧瑞典贵族官僚阶层维护历史政治经济垄断地位的保守策略。
 > >
 > > - **文化自决视角** 强调运动成功通过宪政与法律框架确立了少数族裔母语受教育权，成为欧洲语言平权的制度典范。
 > > - **特权防御视角** 认为运动长期推延了芬兰语在司法和大学中的法定平权，加剧了早期的社会分层隔阂。

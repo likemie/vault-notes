@@ -45,7 +45,6 @@ related_concepts:
   - "[[Source Evaluation]]"
   - "[[Absolutist]]"
   - "[[Cognitive Offloading]]"
-  - "[[Multiplist]]"
   - "[[Epistemic Scaffolding]]"
   - "[[Scientific Explanation]]"
   - "[[Epistemic Provocateur]]"
@@ -55,6 +54,7 @@ related_concepts:
   - "[[Theory of Knowledge]]"
   - "[[Metacognition]]"
   - "[[Epistemic Cognition]]"
+  - "[[Multiculturalism]]"
   - "[[Problem Solving]]"
   - "[[Collaborative Learning]]"
   - "[[Epistemic Ideals]]"
@@ -100,7 +100,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-10
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -209,7 +209,7 @@ updated: 2026-11-19
 > [!claim] Wu et al.
 > **人机共享认识能动性与认识立场调节机制** 认识主体性并不追求脱离外部智能工具的孤立纯洁性。在生成式人工智能嵌入的学习环境中，人类学习者与大语言模型构成共享认识能动性（Shared Epistemic Agency）的共生伙伴关系：
 > - **[[Absolutist\|绝对主义立场]]下的主体性让渡** 持绝对主义立场的学习者将模型输出视为确定无误的标准答案，导致认识控制权全盘让渡给技术中介，滑向表面顺从与消极[[Cognitive Offloading\|认知卸载]]。
-> - **[[Multiplist\|相对主义立场]]下的主体性解构** 持相对主义立场的学习者将模型生成视同无序的主观意见，陷入虚无主义或抗拒交互，无法在技术协同中形成高阶认识收益。
+> - **相对主义立场下的主体性解构** 持相对主义立场的学习者将模型生成视同无序的主观意见，陷入虚无主义或抗拒交互，无法在技术协同中形成高阶认识收益。
 > - **评价主义立场下的主体性自持与协同** 持评价主义立场的学习者将大模型定位为具有认知局限与幻觉风险的共生思考伙伴，主动行使质疑、多源证据交叉检验与[[Reflexivity\|反思性]]审问权，在维持核心认知裁决权的同时实现人机智力互补增益。[[Argument_Wu_2025_ER\|(Wu et al., 2025, pp. 358–360)]]
 
 > [!claim] Wu et al. & Du & Yuan
@@ -236,7 +236,7 @@ updated: 2026-11-19
 > |---|---|---|---|
 > | **教学机制命题** | 认识能动性依赖元[[Epistemology\|认识论]]审议与标准协商，反对教条式规则灌输 | 基于模型的科学探究教学、论辩对话课堂 | [[Argument_Duncan_2025_CI\|Duncan and Chinn (2025, pp. 222–223)]] |
 > | **概念内化命题** | 认识能动性是指导式探究区别于直接教学的本质特征，驱动深层长效图式重组；需防范无支架的虚假放权 | 理科实验设计、复杂科学概念转变教学、[[Epistemic Cognition\|认识论认知]]干预 | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, pp. 2–3)]]; [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021, pp. 485–486)]]; Chinn and Duncan (2018) |
-> | **社会正义命题** | 认识能动性重构课堂知识生产权力格局，抵御认识边缘化与不正义 | 多元文化背景学校、弱势生源科学课堂 | [[Argument_Duncan_2025_CI\|Duncan and Chinn (2025, pp. 223–224)]] |
+> | **社会正义命题** | 认识能动性重构课堂知识生产权力格局，抵御认识边缘化与不正义 | [[Multiculturalism\|多元文化]]背景学校、弱势生源科学课堂 | [[Argument_Duncan_2025_CI\|Duncan and Chinn (2025, pp. 223–224)]] |
 > | **人机共生与关系性命题** | 认识主体性在人机交互中具共享与关系性特征，依赖适应性认识立场、双轨支架与异己智能防御以维系实质裁决权 | 生成式人工智能介入的探究、写作、代码生成与[[Problem Solving\|问题解决]]情境 | [[Argument_Wu_2025_ER\|Wu et al. (2025)]]; [[Argument_Du_Yuan_2026_AIS\|Du and Yuan (2026)]]; [[Argument_Han_Gutierez_2026_IJSE\|Han and Gutierez (2026)]]; [[Argument_Smith_2026_SPE\|Smith (2026)]] |
 > | **结构突现与协同重塑** | 阐明学习者通过反思性共同结构化重塑探究方向与弹性小组的能动机制 | 长期科学探究、[[Knowledge Building Theory\|协作知识建构]]与开放学习环境 | [[Argument_Zhang_2022_SE\|Zhang et al. (2022)]] |
 

@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch07"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch07"
 argument_display_title: "A balloon cut loose"
 argument_kind: "book-chapter"
-argument_related_count: 45
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -54,7 +54,9 @@ related_concepts:
   - "[[Diversity Courses]]"
   - "[[Value Neutrality]]"
   - "[[Cultural Relativism]]"
+  - "[[Multiculturalism]]"
   - "[[Neoliberalism]]"
+  - "[[Student Attitude]]"
   - "[[Technological Republic]]"
   - "[[Epoché]]"
 related_persons:
@@ -64,6 +66,7 @@ related_persons:
   - "[[Edward Said]]"
   - "[[Nate Silver]]"
   - "[[Niall Ferguson]]"
+  - "[[Edmund Burke]]"
   - "[[Winston Churchill]]"
   - "[[Pankaj Mishra]]"
   - "[[Vannevar Bush]]"
@@ -89,7 +92,7 @@ related_arguments: []
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 ---
 
@@ -107,7 +110,7 @@ updated: 2026-11-19
 >
 > - **斯坦福等名校正典必修全面解体：失去历史根基的美国认同沦为断线气球**
 >
->   详述1968年斯坦福大学十人委员会裁定西方文明必修课已死或垂死并于次年废除的历史转折，结合越战春季攻势与政治暗杀潮分析制度动荡；援引伯克利哲学系图斯曼论选目武断性与1890年代历史学会评审意见，提出失去文明锚定的断线气球命题（pp. 86–88）。
+>   详述1968年斯坦福大学十人委员会裁定西方文明必修课已死或垂死并于次年废除的历史转折，结合越战春季攻势与政治暗杀潮分析制度动荡；援引[[Edmund Burke|伯克]]利哲学系图斯曼论选目武断性与1890年代历史学会评审意见，提出失去文明锚定的断线气球命题（pp. 86–88）。
 >
 > - **后殖民研究建制化与身份政治泛滥：言说者身份凌驾于客观真实之上**
 >
@@ -168,7 +171,7 @@ updated: 2026-11-19
 > - **1976年12月 — 历史学会年会正式宣告旧[[Paradigm|范式]]终结** 切耶特发表标志性演说，西方正典大纲被广泛拆解，全美高校转向自由选修与[[Diversity Courses|多元文化课程]]模式（pp. 83, 86–87）。
 
 > [!case] 图斯曼质疑选目武断性与编辑特权
-> 在课程拆解过程中，批评者往往聚焦于大纲选目的武断性。例如加州大学伯克利分校哲学系主任[[Joseph Tussman|约瑟夫·图斯曼]]（[[Joseph Tussman]]）在1968年发问：既然选了柏拉图，为何不选[[Aristotle|亚里士多德]]？为何没有更多欧里庇得斯？选了《失乐园》，为何不选但丁？选了密尔，为何不选马克思？（p. 88）。然而，这种技术性的篇目编辑争议掩盖了更为本质的文明断裂。
+> 在课程拆解过程中，批评者往往聚焦于大纲选目的武断性。例如加州大学[[Edmund Burke|伯克]]利分校哲学系主任[[Joseph Tussman|约瑟夫·图斯曼]]（[[Joseph Tussman]]）在1968年发问：既然选了柏拉图，为何不选[[Aristotle|亚里士多德]]？为何没有更多欧里庇得斯？选了《失乐园》，为何不选但丁？选了密尔，为何不选马克思？（p. 88）。然而，这种技术性的篇目编辑争议掩盖了更为本质的文明断裂。
 
 > [!warrant]- 失去文明锚定导致国家历史沦为断线气球
 > 美国历史学会早在1890年代的审查委员会报告中就曾指出，美国历史如果脱离了欧洲历史与西方传统的滋养，就像一只在半空中漂浮的气球（a balloon sailing in mid-heaven）。然而随着大学体制全线放弃正典通识教育，这只维系国家历史深度与共同公民信仰的气球被彻底切断了绳索，在虚无中随风漂走（A balloon cut loose）（p. 88）。
@@ -198,7 +201,7 @@ updated: 2026-11-19
 ### 论证步骤四　事实描述与道德评价严重混淆：认知脱钩能力退化导致战略理性丧失
 
 > [!claim] 抵制[[Cultural Relativism|文化相对主义]]面临被取消的学术困境
-> 在激进[[Pluralism|多元主义]]与后现代解构的笼罩下，任何试图在经验层面陈述西方制度与经济优势的学者都面临被边缘化甚至取消的风险。麦克尼尔在1997年撰文坚决抵制以多元文化名义推行的道德相对主义，指出所有文化传统一律等同是公然违背历史事实的虚假断言；但在当代学术气候下，这类主张几乎必然遭遇取消（p. 93）。
+> 在激进[[Pluralism|多元主义]]与后现代解构的笼罩下，任何试图在经验层面陈述西方制度与经济优势的学者都面临被边缘化甚至取消的风险。麦克尼尔在1997年撰文坚决抵制以[[Multiculturalism|多元文化]]名义推行的道德相对主义，指出所有文化传统一律等同是公然违背历史事实的虚假断言；但在当代学术气候下，这类主张几乎必然遭遇取消（p. 93）。
 
 > [!stat-cards]- 西方帝国全球份额与经济主导历史实证
 > - **74%** 英国历史学家[[Niall Ferguson|尼尔·弗格森]]（[[Niall Ferguson]]）考证16世纪崛起的西方主要帝国在1910年代控制的全球经济总产出份额。（pp. 93–94）
@@ -228,7 +231,7 @@ updated: 2026-11-19
 > | **精神纽带** | 拥有一套关于国家事业过去、现在与未来的连贯历史叙事与伦理抱负 | 仅包含对他人权利的消极尊重与对[[Neoliberalism\|新自由主义]]自由市场规则的遵循 |
 > | **社会黏合剂** | 深刻理解参与民主共和国建设这一宏大历史实验的崇高公共意义 | 依赖分享通用语言以及娱乐、体育、时尚与消费品等松散流行文化 |
 > | **公民责任** | 愿意为国家安全、公共利益与宪政制度承担正面防卫与奉献义务 | 奉行政治冷漠、避险主义，对政府行为保持疏离并视其为外在负担 |
-> | **科技精英态度** | 将尖端工程创新与国家战略使命深度绑定，重铸[[Technological Republic\|技术共和国]] | 退缩为纯粹面向个人消费者的代码建造者，深陷[[Technological Agnosticism\|技术不可知论]] |
+> | **科技精英[[Student Attitude\|态度]]** | 将尖端工程创新与国家战略使命深度绑定，重铸[[Technological Republic\|技术共和国]] | 退缩为纯粹面向个人消费者的代码建造者，深陷[[Technological Agnosticism\|技术不可知论]] |
 
 > [!logic-map]- 正典解构到技术不可知论的演进逻辑
 > ```mermaid

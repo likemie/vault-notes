@@ -12,7 +12,7 @@ subtype: policy
 region: spain
 fact_region: "spain"
 fact_kind: "policy"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Evaluation Research]]"
   - "[[State Educational Sovereignty]]"
+  - "[[Educational Space]]"
   - "[[Discourse]]"
   - "[[Curriculum Alignment]]"
   - "[[Commensuration]]"
@@ -45,7 +46,7 @@ related_persons:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-11-21
+updated: 2026-12-14
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-11-21
 
 > [!actor-grid] 权力—利益矩阵
 > - **高权力 · 高利益 — 关键行动者** 萨帕特罗政府与工人社会党，通过在教育法中向自治区让权换取少数派政府的议会执政联盟稳定。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, p. 328)]]
-> - **高权力 · 低利益 — 潜在否决者或盟友** 人民党（坚决反对派），抨击 LOE 让渡[[State Educational Sovereignty|国家教育主权]]，指责法案割裂国家教育空间并导致学术水准滑坡。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 327–328)]]
+> - **高权力 · 低利益 — 潜在否决者或盟友** 人民党（坚决反对派），抨击 LOE 让渡[[State Educational Sovereignty|国家教育主权]]，指责法案割裂国家[[Educational Space|教育空间]]并导致学术水准滑坡。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 327–328)]]
 > - **低权力 · 高利益 — 受影响群体** 自治区民族主义政党，借由 LOE 获得构建自身独立教育体系与推行区域意识形态塑造的法定权力。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 328–329)]]
 > - **低权力 · 低利益 — 边缘行动者** 跨区域流动的家庭与学生，在 17 个互不统一的课程体系与语言要求面前面临衔接困难。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, p. 329)]]
 

@@ -8,7 +8,7 @@ aliases:
 summary: "Martin Wight 国际关系三大传统之一（对应 Kant 思想），将政治的终极现实视为普遍人类共同体而非国家间关系，以“武力”为推翻旧秩序的必要手段。在比较教育中，它塑造了以揭露不平等和开辟解放可能性为使命的道德事业形态，涵盖 1970 年代的新马克思主义依附论以及当代的后殖民与去殖民批判。"
 type: concept
 domain: "comparative-education"
-related_count: 23
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,9 +25,11 @@ tags:
   - region/global
 related_concepts:
   - "[[Cosmopolitanism]]"
+  - "[[Internationalism]]"
   - "[[International Understanding]]"
   - "[[Realism in International Relations]]"
   - "[[Rationalism in International Relations]]"
+  - "[[Social Class]]"
   - "[[Praxis]]"
   - "[[Epistemological Break]]"
   - "[[Pluriverse]]"
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -71,7 +73,7 @@ updated: 2026-12-13
 > [!citation-card] 关键表述
 > > 康德传统中最深层的元素是消除苦难的道德激情。 (Hedley Bull, 引自 [[Argument_Klerides_2023_CE\|Klerides, 2023, p. 418]])
 >
-> > 革命主义将世界划分为两种人：忠于世界国家愿景者（Faithful）和阻碍该愿景者（Stand in its way）。忠实者是“[[Cosmopolitanism|世界主义]]者”（Cosmopolitan）而非中立的“国际主义者”，他们承担着“压倒一切的、具有传教士性质的义务”（missionary character）去促成世界国家愿景。 (Martin Wight, 引自 [[Argument_Klerides_2023_CE\|Klerides, 2023, pp. 418–419]])
+> > 革命主义将世界划分为两种人：忠于世界国家愿景者（Faithful）和阻碍该愿景者（Stand in its way）。忠实者是“[[Cosmopolitanism|世界主义]]者”（Cosmopolitan）而非中立的“[[Internationalism|国际主义]]者”，他们承担着“压倒一切的、具有传教士性质的义务”（missionary character）去促成世界国家愿景。 (Martin Wight, 引自 [[Argument_Klerides_2023_CE\|Klerides, 2023, pp. 418–419]])
 
 > [!boundary]- 概念边界
 > 不适用于 — 描述国家通过谈判达成妥协、遵循国际规范、或在保留主权边界的前提下开展[[International Understanding|国际理解]]教育（这属于理性主义的范畴）。
@@ -81,7 +83,7 @@ updated: 2026-12-13
 > [!contrast-table] 关键理论构件对照表
 > | 维度 | Revolutionism (革命主义) | [[Realism in International Relations\|Realism (现实主义)]] | [[Rationalism in International Relations\|Rationalism (理性主义)]] |
 > |------|------------------------|------------------|---------------------|
-> | **行动主体** | 个体与跨国社会阶级（如中心/边缘）。 | 主权国家实体。 | 国家与超国家组织（如 [[OECD]]）。 |
+> | **行动主体** | 个体与跨国[[Social Class\|社会阶级]]（如中心/边缘）。 | 主权国家实体。 | 国家与超国家组织（如 [[OECD]]）。 |
 > | **核心概念** | 武力（Force/革命变革力量）。 | 权力（Power/国家实力与利益）。 | 权威（Authority/道德与合法规则）。 |
 > | **道德倾向** | 目标与终极博爱统一的道德。 | 怀疑主义与国家生存至上。 | 规则导向与“好社会成员”的国际道德。 |
 > | **变迁逻辑** | 彻底颠覆、脱钩与秩序重建。 | 权力冲突下的地缘均势与循环。 | 制度约束下的渐进合作与技术改良。 |

@@ -11,7 +11,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02"
 argument_display_title: "Research Methods in Education · Ch02"
 argument_kind: "book-chapter"
-argument_related_count: 84
+argument_related_count: 87
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Scientism]]"
   - "[[Critical Pedagogy]]"
+  - "[[Multiculturalism]]"
   - "[[Discourse]]"
   - "[[Metascience]]"
   - "[[Pragmatic Paradigm]]"
@@ -65,6 +66,7 @@ related_concepts:
   - "[[Research Translation]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Heterogeneity]]"
+  - "[[Social Class]]"
   - "[[Nominalism]]"
   - "[[Purpose Statement]]"
   - "[[External Validity]]"
@@ -79,6 +81,7 @@ related_theories:
   - "[[Behaviorism]]"
   - "[[Post-colonial Theory]]"
   - "[[Queer Theory]]"
+  - "[[Critical Race Theory]]"
   - "[[Postmodernism]]"
   - "[[Orientalism]]"
   - "[[Critical Realism]]"
@@ -121,7 +124,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-06-16
-updated: 2026-11-21
+updated: 2026-12-14
 ---
 > [!logic-map]- 第2章总体论证结构
 > ```mermaid
@@ -364,7 +367,7 @@ Tyler（1949）的课程四问原理如下：
 > | **解放兴趣** | 课程作为文化政治：暴露课程中运作的意识形态利益，使教师和学生能够为集体平等利益掌控自己的生活。 | [[Critical Pedagogy\|批判教育学]]、社区相关课程、可能性的语言替代支配性文化叙事。 |
 
 > [!case] 应用案例：英格兰和威尔士国家课程的批判分析
-> 可以论证英格兰和威尔士的国家课程在技术兴趣和诠释兴趣上分量重，但在解放兴趣上非常轻（Morrison, 1995a），这意味着该课程**有意或无意地支持、甚至促成了社会不平等的再生产**。作为对比，课程理论家（Grundy, 1987; Apple, 1990; UNESCO, 1996）论证了如何在课程设计中纳入解放兴趣：让学生在课程决策中有发言权、让课程内容反映多元文化和社会正义议题、让教学法本身成为民主实践而非权威传递。正如 Bernstein（1971, p. 47）的经典论断：**一个社会如何选择、分类、分配、传递和评估它认为是公共的教育知识，反映的既是权力的分配也是社会控制的原则。（p.143）**
+> 可以论证英格兰和威尔士的国家课程在技术兴趣和诠释兴趣上分量重，但在解放兴趣上非常轻（Morrison, 1995a），这意味着该课程**有意或无意地支持、甚至促成了社会不平等的再生产**。作为对比，课程理论家（Grundy, 1987; Apple, 1990; UNESCO, 1996）论证了如何在课程设计中纳入解放兴趣：让学生在课程决策中有发言权、让课程内容反映[[Multiculturalism|多元文化]]和社会正义议题、让教学法本身成为民主实践而非权威传递。正如 Bernstein（1971, p. 47）的经典论断：**一个社会如何选择、分类、分配、传递和评估它认为是公共的教育知识，反映的既是权力的分配也是社会控制的原则。（p.143）**
 
 > [!abstract] [[Critical Pedagogy\|批判教育学]]的核心主张
 > 教育者必须与学生带入教学遭遇的**活经验**一起工作，而非强加一个再生产社会不平等的支配性课程。学生日常经历的压迫、被沉默、文化和声音被排除在课程之外的体验，这些需要被审视，以发现其中包含的意识形态信息（pp.145–148）。
@@ -522,13 +525,13 @@ Webb et al.（2004）将女性主义原则应用于研究方法论的教学情�
 ### 步骤 8：后殖民理论与酷儿理论：批判理论伞下的其他取向
 
 > [!note] 本章的定位说明
-> 本章明确承认[[Post-colonial Theory\|后殖民理论]]、[[Queer Theory\|酷儿理论]]和批判种族理论也可以被纳入批判理论的伞下，但并未展开它们，只将其列为教育研究者可能希望探索的路径（p.19）。以下为本章提供的简要注记。
+> 本章明确承认[[Post-colonial Theory\|后殖民理论]]、[[Queer Theory\|酷儿理论]]和[[Critical Race Theory|批判种族理论]]也可以被纳入批判理论的伞下，但并未展开它们，只将其列为教育研究者可能希望探索的路径（p.19）。以下为本章提供的简要注记。
 
 > [!info] [[Post-colonial Theory\|后殖民理论]]（POST-colonial Theory）
 > 与[[Postmodernism\|后现代主义]]有亲缘性，处理后殖民社会的经验（通常通过电影、文学、文化研究、政治和社会科学）和殖民主义的文化遗产。审视帝国主义、支配和压制的意识形态与话语的后效，包括西方价值观的支配和非西方价值观的去合法化，及其对参与者日常生活经验的实质性影响（materiality）。Said（1978）关于[[Orientalism\|东方主义]]的奠基性著作揭示了非西方群体如何被塑造为他者。后殖民理论还讨论后殖民社会中**多元声音和[[Heterogeneity\|异质性]]的价值化（Babha, 1994, p. 113）**、对这些社会中群体边缘化的抵抗（p.113）、以及后殖民世界中**身份的建构（pp.412–413）**。
 
 > [!info] [[Queer Theory\|酷儿理论]]（Queer Theory）
-> 建立在但也超越女性主义理论和同性恋研究，探讨身份的社会建构、性行为的特权化或否认、越轨行为以及涉及这些建构的分类与意识形态。Halperin（1997, p. 62）的定义：酷儿理论从它与规范的**对立关系**中获取意义。酷儿按定义就是**凡是与正常、合法、支配者不合的**。酷儿并不必然指向任何特定东西。它是一种**没有本质的身份**。酷儿界定的不是一种实在性，而是相对于规范的一种**位置性（positionality）**。酷儿理论拒绝将个人简单归类，主张尊重其个体性和独特性。它还探讨性别和性取向如何被其他特征或压迫形式所中介，如社会阶级、族裔、肤色、残障（p.414）。
+> 建立在但也超越女性主义理论和同性恋研究，探讨身份的社会建构、性行为的特权化或否认、越轨行为以及涉及这些建构的分类与意识形态。Halperin（1997, p. 62）的定义：酷儿理论从它与规范的**对立关系**中获取意义。酷儿按定义就是**凡是与正常、合法、支配者不合的**。酷儿并不必然指向任何特定东西。它是一种**没有本质的身份**。酷儿界定的不是一种实在性，而是相对于规范的一种**位置性（positionality）**。酷儿理论拒绝将个人简单归类，主张尊重其个体性和独特性。它还探讨性别和性取向如何被其他特征或压迫形式所中介，如[[Social Class|社会阶级]]、族裔、肤色、残障（p.414）。
 
 ---
 

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 26
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Intangible Spiritual Forces]]"
   - "[[Auslandspadagogik]]"
   - "[[Document]]"
+  - "[[Social Class]]"
   - "[[Educational Meliorism]]"
 related_theories: []
 related_methods: []
@@ -49,6 +50,7 @@ related_persons:
   - "[[Robert Ulich]]"
   - "[[Victor Cousin]]"
 related_facts:
+  - "[[Gymnasium]]"
   - "[[National Education]]"
   - "[[Achieve]]"
 related_arguments:
@@ -58,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-07
-updated: 2026-11-14
+updated: 2026-12-14
 ---
 
 ---
@@ -66,7 +68,7 @@ updated: 2026-11-14
 > [!person-profile] 人物档案
 > - **身份位置** 英国维多利亚时代皇家学校督学（HMI, 1851–1886）、牛津大学诗歌教授（1857–1867）、文化批评家与教育思想家。
 > - **核心角色** 比较教育学“[[Historical-Philosophical-Cultural Motif|历史-哲学-文化母题]]”与 19 世纪“督学行政考察与政策改良进路”（[[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 88–89]]）的关键代表，[[Michael Sadler|萨德勒]]（Michael Sadler）思想的直接引路人；在大学建制缺失的 19 世纪，以国家公职督学身份推动[[Transnational Education|跨国教育]]研究从浅层机械借用转向深层制度与文化解释。
-> - **代表贡献** 提出国家作为“全民族代表性行动力量”承担公民文化教化的政治哲学原理，奠定公立中等教育合法性；开启以法国图卢兹公学和普鲁士文理中学为实证案例的跨国中等教育制度比较研究；奠基西方现代人文主义全人培育理论（[[Bildung]] / *Culture*）以抵御自由放任市侩主义。
+> - **代表贡献** 提出国家作为“全民族代表性行动力量”承担公民文化教化的政治哲学原理，奠定公立中等教育合法性；开启以法国图卢兹公学和普鲁士[[Gymnasium|文理中学]]为实证案例的跨国中等教育制度比较研究；奠基西方现代人文主义全人培育理论（[[Bildung]] / *Culture*）以抵御自由放任市侩主义。
 
 > [!citation-card] 卡扎米亚斯论阿诺德在比较教育发轫期的先驱地位
 > 阿诺德是 19 世纪中后期推动比较教育走出机械行政借用泥潭的关键人物。他的研究彻底摆脱了单纯校舍设施与行政条例的白描罗列，开创了将教育观察系统嵌入主权国家政治、阶级与文化结构中的准历史、自由人文主义与文化比较分析[[Paradigm\|范式]]。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 38–39)]]
@@ -166,7 +168,7 @@ updated: 2026-11-14
 > > - **Arnold, M.（1869）** 坚信真正的“文化”追求的是全人整全完美（甘美与光明），必须通过国家公立中等教育向全体大众普遍开放。特权阶级的傲慢装饰，是他拒绝的文化形象。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 38–39)]]
 
 > [!warning] 时代局限
-> 阿诺德的比较分析主要依托敏锐的个人智识观察与宏观文化直觉，缺乏系统经验史料的定量统计工具与跨国对照控制设计；在社会阶级剖析上带有维多利亚文人知识分子的温和改良色彩。
+> 阿诺德的比较分析主要依托敏锐的个人智识观察与宏观文化直觉，缺乏系统经验史料的定量统计工具与跨国对照控制设计；在[[Social Class|社会阶级]]剖析上带有维多利亚文人知识分子的温和改良色彩。
 
 ---
 

@@ -7,7 +7,7 @@ aliases:
 summary: "由 Justin Parkhurst（2017）提出的公共政策与教育治理理论，主张超越技术理性对证据‘何者有效’的工具主义迷思，确立证据利用在程序正当性、透明度、多元代表性与可争辩性维度的治理规范，使科学证据与民主价值审议达成有效平衡。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 31
+theory_related_count: 33
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -29,12 +29,14 @@ related_concepts:
   - "[[Value Neutrality]]"
   - "[[Discourse]]"
   - "[[Formative Assessment]]"
+  - "[[Multiculturalism]]"
   - "[[Epistemic Stances]]"
   - "[[Ontology]]"
   - "[[Epistemology]]"
   - "[[Operationalization]]"
   - "[[Teacher Professional Agency]]"
   - "[[Educational Evidence Clearinghouses]]"
+  - "[[Instructional Design]]"
   - "[[Research Literacy]]"
 related_theories:
   - "[[Research Utilization Models]]"
@@ -57,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 ---
@@ -138,7 +140,7 @@ updated: 2026-11-15
 > ```
 
 > [!exegesis]- 教育研究例子
-> 在评估某项全国性“基于证据的早期阅读教学法”推广政策时，传统技术理性模式仅依据外部[[Randomised Controlled Trials\|随机对照试验]]的平均[[Effect Size\|效应量]]强制各校统一执行，导致部分多元文化背景学校出现教学排斥与教师抵触；若依照证据良好治理理论，教育行政部门须建立公开审议委员会，既审查[[Experimental Research\|实验研究]]的方法学效度，又吸纳一线教师关于本土学情与语言背景的实践证据，并设立可争辩性质询通道，根据一线适应性反馈实施分类指导与动态调整。
+> 在评估某项全国性“基于证据的早期阅读教学法”推广政策时，传统技术理性模式仅依据外部[[Randomised Controlled Trials\|随机对照试验]]的平均[[Effect Size\|效应量]]强制各校统一执行，导致部分[[Multiculturalism|多元文化]]背景学校出现教学排斥与教师抵触；若依照证据良好治理理论，教育行政部门须建立公开审议委员会，既审查[[Experimental Research\|实验研究]]的方法学效度，又吸纳一线教师关于本土学情与语言背景的实践证据，并设立可争辩性质询通道，根据一线适应性反馈实施分类指导与动态调整。
 
 ---
 
@@ -168,7 +170,7 @@ updated: 2026-11-15
 > [!theory-boundary] 适用边界
 > - **适合解释** 国家或区域级教育政策制定、中央[[Educational Evidence Clearinghouses\|证据清算中心]]与智库运作、学校系统层面的问责与科研采纳机制。
 > - **谨慎使用** 纯粹属于班级微观层面的即时教学机智或高度个体化的心理认知辅导场景。
-> - **不适合解释** 纯粹的基础学科概念教学设计或与公共决策无涉的实验室心理学规律测定。
+> - **不适合解释** 纯粹的基础学科概念[[Instructional Design|教学设计]]或与公共决策无涉的实验室心理学规律测定。
 > - **常见误用** 误将该理论当成否定科学研究价值的虚无主义借口，或误以为程序完备就必然自动带来卓越的教育成效。
 
 ---

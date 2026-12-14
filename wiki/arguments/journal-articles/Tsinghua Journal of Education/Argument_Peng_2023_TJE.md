@@ -25,11 +25,14 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[International Education]]"
   - "[[Paleoconservatism]]"
+  - "[[American Exceptionalism]]"
   - "[[Critical Thinking]]"
   - "[[International-mindedness]]"
+  - "[[Multiculturalism]]"
   - "[[Discourse]]"
   - "[[Competitiveness]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Intellectual Colonization]]"
   - "[[Positional Good]]"
   - "[[Ideal Learner]]"
   - "[[Cosmopolitanism]]"
@@ -65,6 +68,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Tristan Bunnell]]"
   - "[[Charles Taylor]]"
   - "[[Martin Luther]]"
   - "[[Peter Facione]]"
@@ -85,7 +89,6 @@ related_facts:
   - "[[National Governors Association]]"
   - "[[Council of Chief State School Officers]]"
   - "[[National Education]]"
-  - "[[ASEAN Credit Transfer System]]"
 related_arguments:
   - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Zhang_2021_SFE]]"
@@ -102,7 +105,7 @@ title: "Argument_Peng_2023_TJE"
 argument_key: "Argument_Peng_2023_TJE"
 argument_display_title: "世界精神的马背：为什么国际文凭课程会在美国引发争议"
 argument_kind: "journal-article"
-argument_related_count: 63
+argument_related_count: 66
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -119,11 +122,11 @@ issuing_organization: ""
 > 起源于瑞士的[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）课程进入 21 世纪后在美国公立教育系统高速扩张，从 1999 年底的 268 所增至 2009 年 4 月的 1,000 所（[[Argument_Bunnell_2010_Discourse|Bunnell, 2010]]），到 2022 年 6 月达 1,938 所，占全球 IB 学校总量的 35%（IBO, 2022），并凭借科学学业优势与 21 世纪能力培养赢得学术界和主流媒体赞誉（Poelzer & Feldhusen, 1996, 1997; Wallis & Steptoe, 2006; [[Argument_Zhang_2021_SFE|张玉娴等, 2021]]）。这一[[Transnational Education|跨国教育]]项目为何在美国屡遭反美和违宪指控？抵制背后的现实动因与意识形态逻辑是什么，面对全球性危机，民族国家教育又应如何安放[[International Education|国际教育]]所承载的跨国价值？
 
 > [!claim] 核心主张
-> 美国对 IB 课程的抵制起于郊区中产阶层对公共财政分配与教育分层的现实焦虑，随后在[[Paleoconservatism|古典保守主义]]（Paleoconservatism）的政治动员中演变为集反联邦主义、基督保守主义、反全球化与反批判种族主义于一体的文化战争。深层根源在于古典保守主义秉持自然秩序和美国例外预设，与 IB 倡导的[[Critical Thinking|批判性思维]]、[[International-mindedness|国际情怀]]和多元文化正面冲突。面对世界和平与生态危机，IB 凭借国际性、独立性、研究基础与广泛认可，可化用格奥尔格·威廉·弗里德里希·[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）的隐喻充当驮负世界精神的马背，与地方文化和民族国家教育良性互动，推动国民教育世界维度的发展。
+> 美国对 IB 课程的抵制起于郊区中产阶层对公共财政分配与教育分层的现实焦虑，随后在[[Paleoconservatism|古典保守主义]]（Paleoconservatism）的政治动员中演变为集反联邦主义、基督保守主义、反全球化与反批判种族主义于一体的文化战争。深层根源在于古典保守主义秉持自然秩序和[[American Exceptionalism|美国例外]]预设，与 IB 倡导的[[Critical Thinking|批判性思维]]、[[International-mindedness|国际情怀]]和[[Multiculturalism|多元文化]]正面冲突。面对世界和平与生态危机，IB 凭借国际性、独立性、研究基础与广泛认可，可化用格奥尔格·威廉·弗里德里希·[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）的隐喻充当驮负世界精神的马背，与地方文化和民族国家教育良性互动，推动国民教育世界维度的发展。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2001 至 2022 年间美国公立学区围绕 IB 课程爆发的家长抗议、司法诉讼、反 IB 网站、州议会禁限议案与保守派政治[[Discourse|话语]]，以及 IB 课程指南和非西方学界的后殖民批评。
-> - **张力** 民族国家追求全球[[Competitiveness|竞争力]]人才的[[Pragmatic Paradigm|实用主义]]逻辑与 IB 理想主义世界关怀之间的矛盾；美国保守派反美指控与非西方学界智识殖民批评之间的双向夹击。
+> - **张力** 民族国家追求全球[[Competitiveness|竞争力]]人才的[[Pragmatic Paradigm|实用主义]]逻辑与 IB 理想主义世界关怀之间的矛盾；美国保守派反美指控与非西方学界[[Intellectual Colonization|智识殖民]]批评之间的双向夹击。
 > - **贡献** 将零散的美国地方反 IB 冲突梳理为中产地位焦虑、古典保守主义四条战线与三大课程特质冲突的解释链条，超越文化本质主义视角提出国际教育与本土传统（如儒家修齐治平理想）对话互益的路径。
 
 ---
@@ -132,7 +135,7 @@ issuing_organization: ""
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **古典保守主义与自然秩序**<br>[[Paleoconservatism]] | 界定美国本土右翼集反联邦主义、基督保守主义、反全球化与反批判种族主义于一体的松散政治思潮，揭示其以等级秩序预设为美国例外和白人文化优越论辩护的意识形态根基。 |
-> | **位置性商品与中产焦虑**<br>[[Positional Good]] | 借特里斯坦·邦内尔（Tristan Bunnell）的分析说明 IB 的稀有性与高成本如何使其沦为常春藤军备竞赛中的学校中的学校，解释美国家长对 IB 态度两极分化的社会根源（Bunnell, 2012）。 |
+> | **位置性商品与中产焦虑**<br>[[Positional Good]] | 借[[Tristan Bunnell\|特里斯坦·邦内尔]]（Tristan Bunnell）的分析说明 IB 的稀有性与高成本如何使其沦为常春藤军备竞赛中的学校中的学校，解释美国家长对 IB 态度两极分化的社会根源（Bunnell, 2012）。 |
 > | **跨文化敏感性发展模型**<br>[[Developmental Model of Intercultural Sensitivity]] | 运用米尔顿·贝内特（Milton Bennett）从民族中心主义向种族相对主义递进的六阶段序列，对照定位美国保守派的否认与防守心态以及 IB [[Ideal Learner\|理想学习者]]的适应与融合取向（Bennett, 1993）。 |
 > | **批判种族理论**<br>[[Critical Race Theory]] | 批判种族理论（Critical Race Theory，CRT）阐明制度性种族不平等叙事如何挑战白人中心历史观，解释 2020 年弗洛伊德事件后美国 26 个州反批判种族主义立法浪潮将 IB 学校列为重点目标的政治机制（Schwartz, 2021; Aseem & 龚思量, 2021）。 |
 > | **世界精神与生态正义视野**<br>[[Cosmopolitanism]] | 化用黑格尔的世界精神马背隐喻并结合[[UNESCO\|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）生态正义转向，论证跨国课程与地方文化对话的规范意义（彭正梅等, 2021）。 |
@@ -351,7 +354,7 @@ issuing_organization: ""
 > [!citation-card] 批判性思维的认识论剃刀与美国例外论
 > 尽管 IB 强调跨文化理解、跨文化尊重，强调尊重本土文化和教育的民族国家特性，但其培养批判性思维和探讨“人是如何知道的”这一认识论特性，如同一把剃刀，总会危及总是具有“偏见”“落后”和“阴暗”等特点的民族文化或本土文化。在这些保守人士看来，美国可以批判全世界，但不可以以批判的视角看待美国自身……美国是例外，是不可批判的例外。
 >
-> *Although the IB emphasizes intercultural understanding, intercultural respect, and respect for local culture and national characteristics of education, its epistemological commitment to critical thinking and investigating "how we know" [[ASEAN Credit Transfer System|acts]] like a razor that inevitably challenges national or local cultures marked by bias, backwardness, and dark sides. In the eyes of these conservatives, the United States may criticize the whole world, yet must not view itself critically—America is an exception, an uncriticizable exception.*
+> *Although the IB emphasizes intercultural understanding, intercultural respect, and respect for local culture and national characteristics of education, its epistemological commitment to critical thinking and investigating "how we know" acts like a razor that inevitably challenges national or local cultures marked by bias, backwardness, and dark sides. In the eyes of these conservatives, the United States may criticize the whole world, yet must not view itself critically—America is an exception, an uncriticizable exception.*
 
 > [!citation-card] 国际教育与本土传统的双向警示
 > 可惜，美国社会认可了 IB 在培养全球竞争力人才方面的实用价值（这也是 IB 在美国繁荣滋长的原因），但其保守主义者却拒绝 IB 作为“世界精神”马背的良心，骄横且封闭地声称美国例外。而有些社会却“把洗澡水和孩子一起倒了”，缘木求鱼地寻求如何培养具有全球竞争力的人才。

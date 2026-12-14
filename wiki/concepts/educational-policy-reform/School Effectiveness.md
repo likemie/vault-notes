@@ -8,7 +8,7 @@ aliases:
 summary: "以学校内部组织与教学差异解释学业成就的研究取向，在政策治理中将学校重塑为可量化干预的技术对象，并在全球教育转移中被学术重商主义包装为跨国咨询商品。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 60
+related_count: 62
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -31,7 +31,9 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Cultural Capital]]"
   - "[[Professional Judgment]]"
+  - "[[Social Economy]]"
   - "[[Socioeconomic Status]]"
+  - "[[Social Class]]"
   - "[[Neoliberalism]]"
   - "[[Naming and Shaming in Education Governance]]"
   - "[[Policy Translation]]"
@@ -90,7 +92,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
@@ -139,7 +141,7 @@ updated: 2026-12-07
 
 > [!tension] 第一类效能研究（校内微观教学） vs 第二类效能研究（校际社会克服）
 > - **第一类研究（校内微观教学）** 探讨在给定学生社会背景的既定前提下，学校内部如何调适教学与管理以实现相对增益。将社会结构视为外生控制[[Variable|变量]]，关注教师教学法、反馈与期望管理（校内差异解释力约占 20%–30%）。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97–98)]]
-> - **第二类研究（校际社会克服）** 探讨学校系统能否从根本上克服校外社会经济不平等（[[Socioeconomic Status|SES]]）。实证证实学生家庭背景与生源构成解释了 70%–80% 的学业总方差，校际净效能差异仅占约 8%–10%，学校根本无法单枪匹马消除宏观贫困差距。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97–99)]]
+> - **第二类研究（校际社会克服）** 探讨学校系统能否从根本上克服校外[[Social Economy|社会经济]]不平等（[[Socioeconomic Status|SES]]）。实证证实学生家庭背景与生源构成解释了 70%–80% 的学业总方差，校际净效能差异仅占约 8%–10%，学校根本无法单枪匹马消除宏观贫困差距。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97–99)]]
 
 ---
 
@@ -149,14 +151,14 @@ updated: 2026-12-07
 > [!claim] [[Stephen Ball|Ball, S.]]
 > **结构性矛盾校内缩约** [[Stephen Ball|斯蒂芬·鲍尔]]（Stephen Ball）指出，学校效能研究的关键问题意识（在学生来源相近的情况下，为何不同学校会产生不同成绩）形成了一种独特的政策目光：它将学业失败的解释重心从阶级、族裔、家庭与宏观社会经济语境，系统性地转移到学校内部的组织、风气、教学质量与领导力之上。这种方法论设定使得“学校造成的差异”成为政策干预的绝对核心，本质上将深层结构性不平等管理在学校围墙之内。[[Argument_Ball_2008_SR|(Ball, 2008, pp. 663–664)]]
 
-> [!citation-card] Ball论学校效能研究对社会阶级语境的抽离与归因位移
+> [!citation-card] Ball论学校效能研究对[[Social Class|社会阶级]]语境的抽离与归因位移
 > 学校效能的关键问题是：在学生来源相近的情况下，为什么不同学校会产生不同成绩？这一问题把解释重心从阶级、族裔、家庭和社会经济语境转移到学校内部的组织、风气、教学质量和领导上，使“学校造成的差异”成为政策关注中心。[[Argument_Ball_2008_SR|(Ball, 2008, pp. 663–664)]]
 >
 > *The crucial question of school effectiveness research... shifted the explanatory focus away from class, ethnicity, family, and socio-economic context onto internal school organization, ethos, teaching quality, and leadership, making 'school-level difference' the epicentre of policy concern.*
 
 ---
 
-> [!concept-proposition] 命题二｜学校效能话语作为常模化治理术将学校重塑为可检查、可排名与可干预的规训客体
+> [!concept-proposition] 命题二｜学校效能话语作为常模化[[Governmentality|治理术]]将学校重塑为可检查、可排名与可干预的规训客体
 > **治理对象化与常模监控** 学校效能语言构成了现代[[Neoliberalism|新自由主义]]国家将学校塑造为可检查、可比较、可干预之常模化治理对象的[[Governmentality|治理术]]。
 
 > [!claim] [[Stephen Ball|Ball, S.]]
@@ -198,7 +200,7 @@ updated: 2026-12-07
 > [!concept-proposition] 命题五｜混淆校内相对效能与校际社会效能导致[[Category Mistake|范畴谬误]]与责任转嫁
 > **效能[[Paradigm|范式]]的[[Category Mistake|范畴谬误]]与政治卸责** 揭示实证效能研究中混淆微观“校内教学改进（第一类研究）”与宏观“克服社会阶层不平等（第二类研究）”所引发的归因断裂，以及量化数据被政客[[Alienation|异化]]为规训公立学校的机制。
 
-> [!claim] [[Ivan Snook|Snook et al.]]
+> [!claim] Snook et al.
 > **两类效能研究的范畴谬误与结构性责任隐匿** [[Ivan Snook|斯努克]]等人指出，正统学校效能研究与[[John Hattie|约翰·哈蒂]]（John Hattie）在证据解读中犯下了严重的范畴谬误（Category Mistake）：它们将第一类效能研究（探讨在学生背景同质的前提下，校内教师如何改进教学）的发现，非法外推至第二类效能研究（探讨学校能否克服社会不平等）。英国与新西兰的大规模实证研究（Gray et al., 1986; Harker, 1995）证实，学生家庭社会经济背景对学业总方差具有压倒性解释力，而校际净效能差异所占比重极为有限。哈蒂与新自由主义政策制定者借“校内教师差异大于校际差异”为由，宣称学校和教师能够单凭教学效能克服贫困，本质上是在用微观教学参数掩盖宏观社会不平等的决定性影响，为政府削减教育经费、推卸社会再分配责任提供了实证借口。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97–99)]]
 
 > [!citation-card] Snook et al. 论学校效能研究的两类范式与范畴谬误

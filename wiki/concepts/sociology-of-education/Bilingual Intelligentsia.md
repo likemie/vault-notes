@@ -9,10 +9,10 @@ aliases:
 summary: "安德森在《想象的共同体》中界定的先锋阶层，指20世纪殖民地因缺乏本土工商业大资产阶级而在现代学校扩张中崛起的双语知识青年；他们凭借欧洲宗主国语言的双语读写能力掌握西方民族蓝图，成为领导现代反殖民民族主义运动的核心主力。"
 type: concept
 domain: "sociology-of-education"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/nationalism
   - theme/sociology-of-education
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Truth-Language]]"
   - "[[Print-Language]]"
   - "[[Discourse]]"
+  - "[[Social Class]]"
   - "[[Enlightenment]]"
   - "[[Barmecide Feast]]"
   - "[[The Sublime]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-14
+updated: 2026-12-14
 ---
 
 ---
@@ -84,7 +85,7 @@ updated: 2026-11-14
 > [!contrast-table|notitle] 殖民地双语知识分子与欧美民族主义先驱对比
 > | 比较维度 | 18世纪美洲土生白人先驱 | 19世纪欧洲通俗语文学家 | 20世纪殖民地双语知识分子 |
 > |---|---|---|---|
-> | **社会阶级基础** | 种植园主、商人与基层受薪官僚 | 城市资产阶级、学者与印刷出版商 | 殖民学校学生、低级文员与教师 |
+> | **[[Social Class\|社会阶级]]基础** | 种植园主、商人与基层受薪官僚 | 城市资产阶级、学者与印刷出版商 | 殖民学校学生、低级文员与教师 |
 > | **核心语言机制** | 共享宗主国单语（西语/葡语/英语） | 发掘与编纂本土通俗民俗母语 | 掌握宗主国欧洲官方语言的双语能力 |
 > | **理论模型来源** | [[Enlightenment\|启蒙运动]]自由哲学与主权共和自发建构 | 浪漫主义民族精神与语文学考据 | 拿来主义式综合借用三大历史现成模型 |
 > | **动员群体** | 土生白人社群与地方自治力量 | 跨阶层的母语读者与通俗文学受众 | 跨越百种方言与群岛岛屿的殖民地大众 |

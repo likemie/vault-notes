@@ -10,7 +10,7 @@ aliases:
 summary: "历史学中以当代价值、标准或进步结果逆向剪裁历史演化过程的史学倾向；在比较教育学中特指混淆实然因果阐释与应然民主改良，或以当代实证量化尺度评判历史先驱的时代倒错。"
 type: concept
 domain: "comparative-education"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Geisteswissenschaften]]"
   - "[[Bildung]]"
   - "[[National Character]]"
+  - "[[Social Class]]"
   - "[[Educational Meliorism]]"
   - "[[Falsification]]"
   - "[[Scientific Method]]"
@@ -63,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-07
-updated: 2026-12-08
+updated: 2026-12-14
 ---
 
 ---
@@ -155,7 +156,7 @@ updated: 2026-12-08
 ---
 
 > [!concept-proposition] 命题三｜本质主义[[National Character|国民性格]][[Construct|构念]]作为辉格解释工具消解了制度演进的历史情境偶发性与多元博弈
-> **文化本质主义与因果循环替代** 本类命题探讨辉格史学如何借助假想的民族心理实体填补复杂的历史因果断裂，从而掩盖真正的社会阶级矛盾与制度变迁动力。
+> **文化本质主义与因果循环替代** 本类命题探讨辉格史学如何借助假想的民族心理实体填补复杂的历史因果断裂，从而掩盖真正的[[Social Class|社会阶级]]矛盾与制度变迁动力。
 
 > [!claim] Kazamias, A. M.
 > **将偶然历史博弈归结为[[National Character\|国民性格]]本质主义的先验解释** 历史学者在面对制度演化路径分歧时，往往诉诸未经经验证实的“国民性格”特质作为终极解释避难所（如将英国教育的分权解释为英国人天生反感理论规划，将法国集权解释为法国人对纯粹理性的狂热）；这种辉格解释以预设的民族心理形态抹平了历史上具体的阶级冲突、教派博弈与政治妥协，陷入互为因果的循环论证。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 54–55)]]

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 21
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -25,7 +25,9 @@ tags:
   - theme/sociology
 related_concepts:
   - "[[Value Neutrality]]"
+  - "[[Social Class]]"
   - "[[Bureaucracy]]"
+  - "[[Institutional Maintenance]]"
   - "[[Feedback]]"
   - "[[Veto Possibilities]]"
   - "[[Rule Ambiguity]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -76,13 +78,13 @@ updated: 2026-11-11
 
 ### 找回国家运动确立了国家自主性与制度的结构性地位
 
-在20世纪70至80年代[[Behaviorism|行为主义]]与[[Pluralism|多元主义]]盛行的社会科学界，斯考切波与同仁发起著名的“找回国家”运动，主张将国家视为具有自身利益诉求、组织能力与自主行动空间的宏观实体，而非单纯被动反映社会阶级或利益集团博弈的竞技场。这一转向深刻重塑了政治学与历史社会学，促使学者将目光聚焦于国家的[[Bureaucracy|科层制]]度、财税体系以及正式法规对政治社会行动者的塑造力，奠定了[[Historical Institutionalism|历史制度主义]]的宏观分析根基。
+在20世纪70至80年代[[Behaviorism|行为主义]]与[[Pluralism|多元主义]]盛行的社会科学界，斯考切波与同仁发起著名的“找回国家”运动，主张将国家视为具有自身利益诉求、组织能力与自主行动空间的宏观实体，而非单纯被动反映[[Social Class|社会阶级]]或利益集团博弈的竞技场。这一转向深刻重塑了政治学与历史社会学，促使学者将目光聚焦于国家的[[Bureaucracy|科层制]]度、财税体系以及正式法规对政治社会行动者的塑造力，奠定了[[Historical Institutionalism|历史制度主义]]的宏观分析根基。
 
 ### 制度权力分配论击碎了制度作为中性均衡工具的功能主义假定
 
 斯考切波在《保护士兵与母亲》（1992）等经典研究中系统阐明，制度绝非为了消除交易成本或实现技术效率而由行动者自发协商构建的中性容器；制度本身就是权力的凝结，是政治胜出者将自身利益法典化、制度化的产物。制度不可避免地具有强烈的分配性后果：
 - **不对称赋权** 每一项正式制度与规则都在结构上向特定行动者倾斜赋权，同时系统性地剥夺另一部分群体的资源通道。
-- **权力强化与再分配斗争** 制度受惠者依托制度维持自身统治优势，而处于劣势地位的行动者则在规则缝隙中持续进行资源再分配的政治抵抗与规避。
+- **权力强化与再分配斗争** 制度受惠者依托[[Institutional Maintenance|制度维持]]自身统治优势，而处于劣势地位的行动者则在规则缝隙中持续进行资源再分配的政治抵抗与规避。
 
 ### 政策反馈机制揭示了既有制度对未来政治博弈的塑造路径
 

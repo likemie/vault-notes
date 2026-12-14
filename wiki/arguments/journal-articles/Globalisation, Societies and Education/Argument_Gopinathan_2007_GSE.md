@@ -34,9 +34,11 @@ related_concepts:
   - "[[Workforce Development]]"
   - "[[Determinism]]"
   - "[[Paradigm]]"
+  - "[[Student Attitude]]"
   - "[[Competitiveness]]"
   - "[[Academic Attrition]]"
   - "[[Learner Autonomy]]"
+  - "[[Multiculturalism]]"
   - "[[Educational Meritocracy]]"
   - "[[Quasi-market]]"
   - "[[Religious Schools]]"
@@ -46,6 +48,7 @@ related_concepts:
   - "[[Further Education]]"
   - "[[Ability-Driven Education]]"
   - "[[Higher-Order Thinking Skills]]"
+  - "[[Learning Organization]]"
   - "[[Technology Infusion]]"
   - "[[Class Size]]"
   - "[[Seed Funding]]"
@@ -99,16 +102,16 @@ sources:
 part_of:
 status: draft
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Gopinathan_2007_GSE"
 argument_key: "Argument_Gopinathan_2007_GSE"
 argument_display_title: "Globalisation, the Singapore developmental state and education policy: a thesis revisited"
 argument_kind: "journal-article"
-argument_related_count: 68
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 71
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Globalisation, Societies and Education"
 book_title: ""
@@ -233,7 +236,7 @@ issuing_organization: ""
 > | 比较维度 | 经典依附理论（Dependency Theory） | 东亚发展型国家理论（Developmental State Theory） |
 > |:---|:---|:---|
 > | **全球分工定位** | 外围国家永久依附中心宗主国，深陷原材料供应与低端装配陷阱 | 后发国家通过国家战略规划实现产业升级与外向型自主发展 |
-> | **国家机器职能** | 买办政权充当跨国资本代理人，对外部剥削采取消极妥协态度 | 强国家机器保持自主性，主动制定产业政策并规制跨国资本流向 |
+> | **国家机器职能** | 买办政权充当跨国资本代理人，对外部剥削采取消极妥协[[Student Attitude\|态度]] | 强国家机器保持自主性，主动制定产业政策并规制跨国资本流向 |
 > | **资本与技术路径** | 资本外流严重，关键技术受跨国垄断资本永久卡死与外部控制 | 借力外商直接投资获取先进技术，培育本土研发与高阶资本积累 |
 > | **教育与技能功能** | 塑造缺乏技术[[Competitiveness\|竞争力]]的廉价依附劳工与认同宗主国的买办精英 | 紧跟产业阶段严密布局技能阶梯，熔铸国家凝聚力与战略[[Human Capital Theory\|人力资本]] |
 
@@ -264,7 +267,7 @@ issuing_organization: ""
 > [!sub-claim] 3. 英语求生存、母语保认同的双语制稳固了城邦国家的族群团结
 
 > [!feature] 新加坡立国意识形态三脚架与双语制度规程
-> - **多元文化主义** 立足马来—穆斯林邻邦包围的脆弱地缘环境，坚持多族群文化地位平等，拒绝单一族群霸权，维护城邦生存空间。
+> - **[[Multiculturalism|多元文化主义]]** 立足马来—穆斯林邻邦包围的脆弱地缘环境，坚持多族群文化地位平等，拒绝单一族群霸权，维护城邦生存空间。
 > - **双语教育规程** 将英语定为跨族群沟通与接轨国际贸易的通用工作语言，强制必修母语（华语、马来语或泰米尔语）以构筑抵御文化虚无主义的精神堤坝（Gopinathan, 1974; Gopinathan, 1995）。
 > - **[[Educational Meritocracy|唯才是用]]制度** 确立唯才是用（meritocracy）作为资源分配与选拔晋升的最高准则，以能力考核取代血缘族群偏向，换取民众对东方治理范式的政治认同（Green, 1997）。
 
@@ -311,7 +314,7 @@ issuing_organization: ""
 > - **批判与创造性思维** 削减各科统编大纲10%–20%内容，在各学科全面推行思维技能显性教授与课堂浸润式探究。
 > - **教育信息技术应用** 投入巨额专项国库预算，确保软硬件全面进校，将计算机辅助教学考核纳入教师职前必修。
 > - **强化国家国民教育** 应对全球化带来的公民归属感淡化风险，通过课堂内外历史国情体验强化新加坡作为共同家园的认同。
-> - **行政管理追求卓越** 推行[[School Excellence Model|学校卓越成就模型]]（SEM），重塑校长领导力研修，将学校建设为具备自我造血功能的学习型组织。
+> - **行政管理追求卓越** 推行[[School Excellence Model|学校卓越成就模型]]（SEM），重塑校长领导力研修，将学校建设为具备自我造血功能的[[Learning Organization|学习型组织]]。
 
 > [!pathways] TSLN 愿景的三大制度保障与资源供给
 > 1. **教育信息技术总蓝图注资** 斥资二十亿新元实施[[First Masterplan for ICT in Education|第一代教育资讯科技总蓝图]]（mp1），将生机比由五比一优化至二比一，要求信息[[Technology Infusion|技术整合]]占教学时间的三成（Ministry of Education, 1998）。

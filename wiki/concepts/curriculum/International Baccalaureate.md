@@ -9,9 +9,9 @@ aliases:
 summary: "从国际学校共同资格发展而来的跨国课程与质量保障体系，通过课程核心、考试评价、区域支持和公共治理协调共同标准与地方实施。"
 type: concept
 domain: "curriculum"
-related_count: 86
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 90
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - subject/curriculum
@@ -41,8 +41,11 @@ related_concepts:
   - "[[Student Motivation]]"
   - "[[Epistemology]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Multiculturalism]]"
   - "[[Nationalism]]"
+  - "[[Intellectual Colonization]]"
   - "[[Paleoconservatism]]"
+  - "[[American Exceptionalism]]"
   - "[[Neoliberalism]]"
   - "[[Cultural Capital]]"
   - "[[Discourse]]"
@@ -72,6 +75,7 @@ related_persons:
   - "[[Alec Peterson]]"
   - "[[Fazal Rizvi]]"
   - "[[Ian Hill]]"
+  - "[[Tristan Bunnell]]"
   - "[[Michael S. Brown]]"
 related_facts:
   - "[[IB Primary Years Programme]]"
@@ -326,11 +330,11 @@ updated: 2026-12-14
 > >
 > > - **IBO 官方立场** 主张意识形态中立，致力于培养超越国界的跨文化理解。
 > > - **Drake (2004) / [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]]** 要求以英语为主要载体，且大量课程设计预设了西方[[Epistemology|认识论]]模式，这种自上而下的引入本身就是一种带有意识形态色彩的西方化过程。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, p. 29)]]
-> > - **Van Oord (2007) / Taylor and Porath (2006)** 指出西方思想仍是课程的知识论基石，使其陷入迎合西方大学承认的[[Pragmatic Paradigm|实用主义]]与倡导多元文化的理想主义两难，并受内外部批评为过度单一化与西方化的非国家[[Nationalism|民族主义]]渗透。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> > - **Van Oord (2007) / Taylor and Porath (2006)** 指出西方思想仍是课程的知识论基石，使其陷入迎合西方大学承认的[[Pragmatic Paradigm|实用主义]]与倡导[[Multiculturalism|多元文化]]的理想主义两难，并受内外部批评为过度单一化与西方化的非国家[[Nationalism|民族主义]]渗透。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 >
-> > [!axis] 美国保守主义抵制与非西方智识殖民批评的双重张力
+> > [!axis] 美国保守主义抵制与非西方[[Intellectual Colonization|智识殖民]]批评的双重张力
 > >
-> > - **美国[[Paleoconservatism|古典保守主义]]阵营** 从反联邦主义、基督保守主义、反全球化与反批判种族主义四重议程出发，指控 IB 破坏地方教育主权、挑战基督教自然秩序与美国例外论，将其定性为违宪和反美课程。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **美国[[Paleoconservatism|古典保守主义]]阵营** 从反联邦主义、基督保守主义、反全球化与反批判种族主义四重议程出发，指控 IB 破坏地方教育主权、挑战基督教自然秩序与[[American Exceptionalism|美国例外论]]，将其定性为违宪和反美课程。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > > - **后殖民与[[Neoliberalism|新自由主义]]批评者** [[Fazal Rizvi|法扎尔·里兹维]]（Fazal Rizvi）、van Oord 等指出，IB 依托新自由主义市场逻辑与西方教育哲学（如阿诺德、布鲁纳、加德纳、霍夫斯泰德理论）扩张，边缘化非西方知识形态并构成智识殖民。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > > - **跨文化对话立场** [[Ian Hill|伊恩·希尔]]（Ian Hill）与彭正梅等指出，上述两种相反批评均带有文化本质主义倾向；IB 学习者培养目标与儒家“仁”“义”等传统存在交集，可在坚持理性检验标准的同时与地方文化形成互动。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 >
@@ -338,7 +342,7 @@ updated: 2026-12-14
 > > 围绕 IB 究竟服务于全球和平理想，还是服务于跨国精英的社会再生产与资本需求展开讨论。
 > >
 > > - **资本再生产与精英化批评** 巴格纳尔（Bagnall, 1994）、韦宁克（Weenink, 2009）与多尔蒂（Doherty, 2009）认为 IB 提供全球[[Cultural Capital|文化资本]]并服务于特权与中产阶层的社会再生产策略；戴夫·希尔（D. Hill, 2006）更将其与新自由主义“资本的教育计划”相联系。
-> > - **双议程妥协与第三条道路** 特里斯坦·邦内尔（Tristan Bunnell）指出，IB 的理想主义“全球和平议程”与实用主义“全球商业议程”构成互补妥协关系；随着 1999 年后的品牌统一、学习者特征[[Discourse|话语]]与数字社群建设，IB 学习者可能发展出[[Class Consciousness|阶级意识]]，并最有可能形成兼具商业导向与社会责任感的“第三条道路”自为阶级。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> > - **双议程妥协与第三条道路** [[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）指出，IB 的理想主义“全球和平议程”与实用主义“全球商业议程”构成互补妥协关系；随着 1999 年后的品牌统一、学习者特征[[Discourse|话语]]与数字社群建设，IB 学习者可能发展出[[Class Consciousness|阶级意识]]，并最有可能形成兼具商业导向与社会责任感的“第三条道路”自为阶级。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 > [!tension] 升学资格与[[Whole Person Education|全人教育]]的课程取向
 > - **大学选拔的压力** 学术专门化向高中课程下移，学校容易把高阶学术训练当作主要目标，辅助课程则为混班便利而沿用高级课程用途。

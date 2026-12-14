@@ -43,6 +43,7 @@ related_concepts:
   - "[[Normal School]]"
   - "[[Progressive Education]]"
   - "[[Critical Pedagogy]]"
+  - "[[Multiculturalism]]"
   - "[[Politics of Knowledge]]"
   - "[[Neoliberalism]]"
 related_theories:
@@ -95,14 +96,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-19
-updated: 2026-12-09
+updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Silova_2009_EE"
 argument_key: "Argument_Silova_2009_EE"
 argument_display_title: "The changing frontiers of comparative education: A forty-year retrospective on European Education"
 argument_kind: "journal-article"
-argument_related_count: 65
+argument_related_count: 66
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -304,7 +305,7 @@ issuing_organization: ""
 > - **[[William W. Brickman|威廉·W·布里克曼]]（William W. Brickman, 1970s–1980s）｜单篇导言考证与历史主义深度挖掘**
 >   作为 CIES 创会会长，布里克曼接任主编后革新了编辑体例。他改变了仅撰写一篇综合导言的做法，针对刊发的每一篇国别文献单独撰写精深的前置学术导言，深入追溯该国教育体制的古典历史渊源，辨析外语原始史料的翻译陷阱（Brickman, 1981）。
 > - **[[Susanne Shafer|苏珊娜·谢弗]]（Susanne Shafer, 1980s–1990s）｜女性视野开拓与欧洲当代社会政策聚焦**
->   作为 CIES 首位女性会长，沙弗担任主编期间大幅拓宽了期刊的议题范围，系统引入女性受教育权、职业技术教育变迁、青年失业与多元文化融合等当代紧迫政策议题，使期刊从传统史学与课程比较深化为对欧洲福利社会转型的全景透视。
+>   作为 CIES 首位女性会长，沙弗担任主编期间大幅拓宽了期刊的议题范围，系统引入女性受教育权、职业技术教育变迁、青年失业与[[Multiculturalism|多元文化]]融合等当代紧迫政策议题，使期刊从传统史学与课程比较深化为对欧洲福利社会转型的全景透视。
 > - **[[Nicholas Hans|汉斯]]·林根斯（Hans Lingens, 1997–2004）｜由翻译刊物转型为原创同行评审综合学术期刊**
 >   林根斯主持完成了期刊历史上最关键的建制转型。他打破了创刊三十年来纯粹依赖翻译现有外语文献的出版模式，确立了双轨出版制度，同时刊载经同行评审的原创实证研究与重要外语成果英译。这一转型使期刊正式并入国际顶尖学术规范体系。
 > - **[[Iveta Silova|伊薇塔·西洛娃]]（Iveta Silova, 2008–2014）｜后冷战地理扩张与批判地缘理论前沿重构**

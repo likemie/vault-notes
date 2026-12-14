@@ -6,6 +6,8 @@ aliases:
   - Career-related Program
   - CP
   - IB CP
+  - IBCC
+  - IB Career Related Certificate
 summary: "国际文凭组织于 2012 年面向 16–19 岁高中生推出的非学术职业发展路径，以反思项目、服务学习、个人与专业技能及语言发展为核心，免受大学入学标准限制以缓解 DP 学术压力"
 type: fact
 subtype: program
@@ -31,20 +33,23 @@ related_concepts:
   - "[[Service Learning]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Employability]]"
-  - "[[IB Diploma Programme]]"
   - "[[Whole Person Education]]"
+  - "[[Homophily]]"
+  - "[[IB Diploma Programme]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Tristan Bunnell]]"
 related_facts:
   - "[[IB Middle Years Programme]]"
 related_arguments:
   - "[[Argument_Wu_2022_SFE]]"
+  - "[[Argument_Bunnell_2010_Discourse]]"
 confidence: medium
 status: active
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -53,7 +58,7 @@ updated: 2026-12-13
 > [[International Baccalaureate|国际文凭]]职业相关课程（International Baccalaureate Career-related Programme，CP）是国际文凭组织（International Baccalaureate Organization，IBO）于 2012 年推出的高中阶段职业教育路径，面向 16–19 岁有明确职业方向或暂无法胜任 DP 的学生，旨在结合职业技能与[[International-mindedness|国际情怀]]，在免受大学入学标准限制的前提下缓解高中学段的单一学术压力。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 65, 76)]]
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 2012 年正式推出，常态化实施至今。
+> - **立项时间 / 周期** 2012 年正式推出并常态化实施至今；此前曾以“国际文凭职业相关证书（IB Career Related Certificate，IBCC）”名义开展试点至 2011 年。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 65, 76)]]; [[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, p. 359)]]
 > - **发起方** 国际文凭组织（IBO）。
 > - **覆盖范围与对象** 面向 16–19 岁高中生，特别是已有明确职业规划或暂不适合高强度学术型 DP 课程的学习者，使完成中学项目（[[IB Middle Years Programme|MYP]]）的学生在高中阶段拥有多元分流路径。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 76)]]
 
@@ -79,6 +84,16 @@ updated: 2026-12-13
 
 ---
 
+> [!debates] 核心争议
+>
+> > [!axis] 扩大准入分流 vs IB 内部再分层
+> > 围绕增设职业导向高中学段项目究竟拓展了[[Whole Person Education|全人教育]]受众，还是削弱了 IB 品牌的[[Homophily|同质性]]并加剧内部分层。
+> >
+> > - **缓解学术压力与多元分流视角** 设立免受大学入学标准束缚的 CP 缓解了 DP 单一学术路径压力，拓展了高中生受众，且多数美国毕业生依然顺利升入大学。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 76)]]
+> > - **品牌稀释与内部分层警示（[[Argument_Bunnell_2010_Discourse|Bunnell, 2010]]）** [[Tristan Bunnell|邦内尔]]在项目试点期即警示，引入职业导向的 IBCC 可能进一步稀释统一的“IB 世界”品牌定位，在 IB 体系内部制造更明显的阶层与项目分层。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, p. 359)]]
+
+---
+
 > [!entry-map] 相关条目网络
 >
 > | 条目 | 类型 | 关系 |
@@ -91,3 +106,4 @@ updated: 2026-12-13
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理 CP 于 2012 年创立的制度背景、四项核心课程结构、缓解 DP 学术压力的定位及美国 87% 大学入学率追踪证据（pp. 65, 76）。
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 记录其试点至 2011 年的前身项目 IBCC，并警示职业导向项目的引入可能稀释统一的“IB 世界”定位并加剧内部分层（p. 359）。

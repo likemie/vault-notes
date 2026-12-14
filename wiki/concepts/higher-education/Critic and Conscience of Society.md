@@ -5,7 +5,7 @@ aliases:
 summary: "新西兰《教育法》确立的大学法定本质特征，由 Gerald Grace 于 1988 年提出并载入立法，要求大学基于严谨学术与实证研究向执政权力讲真话、发挥权力制衡功能，并将深层社会经济不平等与非学校因素纳入分析核心。"
 type: concept
 domain: "higher-education"
-related_count: 30
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -19,11 +19,14 @@ related_concepts:
   - "[[Educational Reductionism]]"
   - "[[Academic Freedom]]"
   - "[[Champ]]"
+  - "[[Social Economy]]"
   - "[[Cultural Capital]]"
+  - "[[Student Attitude]]"
   - "[[Variable]]"
   - "[[Research Scope]]"
   - "[[Academic Achievement]]"
   - "[[Visible Learning]]"
+  - "[[Social Class]]"
   - "[[Paradigm]]"
   - "[[Classroom Debate]]"
   - "[[Evidence-Based Education]]"
@@ -52,7 +55,7 @@ related_arguments:
 confidence: medium
 status: completed
 created: '2026-05-07'
-updated: 2026-11-03
+updated: 2026-12-14
 ---
 
 ---
@@ -79,10 +82,10 @@ updated: 2026-11-03
 > [!contrast-table] 批评角色与知识分子形态辨析
 > | 维度 | 本概念（社会的批评者与良知） | 学术领域批评者（Critic in an Academic [[Champ\|Field]]） | 公共知识分子（Public Intellectual） |
 > |---|---|---|---|
-> | **分析对象** | 公共权力、社会经济结构与政策议程 | 学科内部假设、研究设计、教学与评估质量 | 广泛的公共文化、政治生活与社会思潮 |
+> | **分析对象** | 公共权力、[[Social Economy\|社会经济]]结构与政策议程 | 学科内部假设、研究设计、教学与评估质量 | 广泛的公共文化、政治生活与社会思潮 |
 > | **核心机制** | 基于学术实证向权力说真话、制衡意识形态 | 学术同行争鸣、方法学与测量技术审查 | 大众媒介传播、道德呼吁与公共论辩 |
 > | **制度基础** | 法定大学特征、[[Academic Freedom\|学术自由]]制度保障 | 学科共同体、常规教授技术性学术职责 | 宪法言论自由、[[Cultural Capital\|文化资本]]与社会声望 |
-> | **非学校因素态度** | 强制要求将非学校社会经济[[Variable\|变量]]纳入核心 | 允许依[[Research Scope\|研究范围]]自由排除或控制非学校变量 | 视具体论题而定，无特定法定学科规范约束 |
+> | **非学校因素[[Student Attitude\|态度]]** | 强制要求将非学校社会经济[[Variable\|变量]]纳入核心 | 允许依[[Research Scope\|研究范围]]自由排除或控制非学校变量 | 视具体论题而定，无特定法定学科规范约束 |
 
 ---
 
@@ -119,7 +122,7 @@ updated: 2026-11-03
 > **拒绝为维持现状提供掩护的便利还原主义** 格雷斯指出，教育学者在履行社会的批评者与良知角色时，有义务在所有[[Academic Achievement|学业成就]]分析中充分纳入非学校因素。排除非学校因素（如[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》中所作的选择）导致政客与公众误以为仅靠学校内部教学改革即可消除教育不平等；这种浅陋的[[Educational Reductionism|教育还原主义]]高度契合政策制定者推卸治理贫困与经济不平等责任的诉求。社会良知学者必须揭示这种政治便利性。[[Argument_Grace_2010_NZJES|(Grace, 2010, pp. 90–91)]]
 
 > [!claim] [[Basil Bernstein|Bernstein, B.]]; Nash, R.
-> **典范学者的结构性反思示范** 巴西尔·伯恩斯坦（Basil Bernstein）在《学校无法弥补社会》（1970）中向政界与公众指明，教学改革能力存在客观上限，缺乏外部结构与经济改革时学校无法独自创造教育机会均等；[[Roy Nash|罗伊·纳什]]（Roy Nash, 2003）在新西兰社会阶级与学业差距分析中始终贯穿非学校因素。两位学者树立了真正履行社会的批评者与良知角色的规范典范。[[Argument_Grace_2010_NZJES|(Grace, 2010, p. 91)]]
+> **典范学者的结构性反思示范** 巴西尔·伯恩斯坦（Basil Bernstein）在《学校无法弥补社会》（1970）中向政界与公众指明，教学改革能力存在客观上限，缺乏外部结构与经济改革时学校无法独自创造教育机会均等；[[Roy Nash|罗伊·纳什]]（Roy Nash, 2003）在新西兰[[Social Class|社会阶级]]与学业差距分析中始终贯穿非学校因素。两位学者树立了真正履行社会的批评者与良知角色的规范典范。[[Argument_Grace_2010_NZJES|(Grace, 2010, p. 91)]]
 
 ---
 

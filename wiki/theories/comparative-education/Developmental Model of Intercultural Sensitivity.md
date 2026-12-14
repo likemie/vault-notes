@@ -6,7 +6,7 @@ aliases:
 summary: "米尔顿·贝内特提出的跨文化发展阶段理论，刻画个体从民族中心主义迈向种族相对主义的六个连续阶段，用于解释面对文化差异时的抗拒与接纳行为"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 12
+theory_related_count: 13
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -15,6 +15,7 @@ tags:
   - theme/multiculturalism
   - theory/intercultural-communication
 related_concepts:
+  - "[[Multiculturalism]]"
   - "[[Intercultural Education]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Open-Mindedness]]"
@@ -43,7 +44,7 @@ updated: 2026-12-14
 
 > [!theory-position] 理论定位
 > - **解释对象** 个体与群体在面对文化差异时的认知取向、情感反应与行为模式演变。
-> - **理论问题** 解释为何部分群体对多元文化和异质价值观产生强烈排斥与敌意，而另一些学习者能够接纳并融入多元视角。
+> - **理论问题** 解释为何部分群体对[[Multiculturalism|多元文化]]和异质价值观产生强烈排斥与敌意，而另一些学习者能够接纳并融入多元视角。
 > - **理论类型** 阶段性发展模型与解释框架。
 > - **知识位置** 属于跨文化交际与[[Intercultural Education|跨文化教育]]研究传统，常用于分析国际课程实施中的文化适应与文化抗拒现象。
 

@@ -11,7 +11,7 @@ aliases:
 summary: "在校学生在完成既定学业或获得法定文凭证书之前非自愿或自愿脱离学校教育系统的现象，由制度性惩戒排斥、高利害问责推挤、学业挫败及社会经济压力等多维机制引发，是教育公平、学校治理与辍学预防的核心议题"
 type: concept
 domain: "educational-policy-reform"
-related_count: 43
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Test-Based Accountability]]"
   - "[[Home Environment]]"
   - "[[Socioeconomic Status]]"
+  - "[[Multiculturalism]]"
   - "[[Paradigm]]"
   - "[[Theoretical Perspective]]"
 related_theories:
@@ -75,7 +76,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-12-06
+updated: 2026-12-14
 ---
 
 ---
@@ -215,7 +216,7 @@ updated: 2026-12-06
 > > 探讨学业流失究竟源于个体智力、[[Home Environment|家庭环境]]的微观缺陷，还是学校纪律规制与问责体制的结构性推挤。
 > >
 > > - **个人缺陷归因论** 传统观点多从微观心理与家庭角度解释学业流失，将学生离校归咎于个体智力不足、缺乏学业抱负、家庭低[[Socioeconomic Status|社会经济地位]]或家教缺位。
-> > - **机构推挤与结构性正义批判论** [[Russell J. Skiba|斯基巴]]（Skiba）、塞佩尔（Serpell）及当代教育社会学家尖锐批判了这种将结构问题个人化的倾向，指出绝大多数所谓的“辍学”实质上是学校的“制度性推挤”（Pushout）。排斥性纪律、高利害应试分流以及对多元文化的制度漠视，构成了驱赶边缘群体的结构性暴力；政策焦点必须由“改造学生”转向“重构学校治理[[Paradigm|范式]]”，以发展型支持与恢复性司法彻底替代规制型惩戒。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, p. 45)]]
+> > - **机构推挤与结构性正义批判论** [[Russell J. Skiba|斯基巴]]（Skiba）、塞佩尔（Serpell）及当代教育社会学家尖锐批判了这种将结构问题个人化的倾向，指出绝大多数所谓的“辍学”实质上是学校的“制度性推挤”（Pushout）。排斥性纪律、高利害应试分流以及对[[Multiculturalism|多元文化]]的制度漠视，构成了驱赶边缘群体的结构性暴力；政策焦点必须由“改造学生”转向“重构学校治理[[Paradigm|范式]]”，以发展型支持与恢复性司法彻底替代规制型惩戒。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, p. 45)]]
 
 > [!warning|limits] 适用局限
 > - **义务教育与非义务教育学段分化** 在基础教育义务教育阶段，学业流失受到国家义务教育法令的强制规制，往往表现为隐性流失（长期旷课、休学挂籍、转入替代性矫治项目）；在高等教育阶段，学业流失则多表现为显性的主动退学或未注册停学，经济负担与专业认同成为核心诱因。

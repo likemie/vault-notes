@@ -7,7 +7,7 @@ aliases:
 summary: "吉塔·施泰纳-哈姆西（Steiner-Khamsi, 2006）提出的概念，指二战后去殖民化与冷战博弈背景下，比较教育的资助、研究重心与方法系统性转向第三世界教育的过程。该转向重构了学科的政治经济属性，造成传统西欧研究边缘化，并在后冷战时期演化为基于国际指标的新自由主义远处治理。"
 type: concept
 domain: "comparative-education"
-related_count: 34
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -30,10 +30,12 @@ related_concepts:
   - "[[Mutual Learning]]"
   - "[[Neoliberalism]]"
   - "[[Methodological Statism]]"
+  - "[[Area Studies]]"
   - "[[Regionness]]"
   - "[[Scientism]]"
   - "[[Competitiveness]]"
   - "[[Post-Fordism]]"
+  - "[[Intellectual Colonization]]"
   - "[[Evidence-Based Education]]"
   - "[[Unit of Analysis]]"
 related_theories:
@@ -46,19 +48,21 @@ related_facts:
   - "[[World Bank]]"
   - "[[OECD]]"
   - "[[PISA]]"
+  - "[[European Education]]"
   - "[[Comparative Education Center at Chicago 1958]]"
   - "[[Mediterranean Regional Project]]"
   - "[[Sputnik Shock 1957]]"
   - "[[Economics of Education Movement]]"
   - "[[National Defense Education Act of 1958]]"
   - "[[International Institute for Educational Planning]]"
+  - "[[Organisations of the World of Work]]"
 related_arguments:
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Silova_2009_EE]]"
 confidence: medium
 status: active
 created: 2026-06-08
-updated: 2026-11-20
+updated: 2026-12-14
 ---
 
 ---
@@ -94,9 +98,9 @@ updated: 2026-11-20
 > [!feature] 核心要素
 > - **[[Geopolitics|地缘政治]]对抗驱动** 领土帝国的解体使美苏大国为争夺第三世界控制权展开博弈，教育因被视为赢得新独立国家忠诚与正当化西方干预的战略工具而被政治化。
 > - **“技术顾问”身份确立** 比较教育学者从传统的“观察者”转变为新政府的“国别专家”和技术援助顾问，[[Disciplinary Institutionalization|学科建制]]全面融入国家对外援助与发展政策体系。
-> - **[[Methodological Statism|方法论国家主义]]内化** 单一国家/区域研究取代了多国互惠比较，其底层逻辑在于默认发展中国家的教育属于“滞后”范畴，因而无法与发达国家进行平等的横向对比。
+> - **[[Methodological Statism|方法论国家主义]]内化** 单一国家/[[Area Studies|区域研究]]取代了多国互惠比较，其底层逻辑在于默认发展中国家的教育属于“滞后”范畴，因而无法与发达国家进行平等的横向对比。
 > - **学术系所与学会重组** 传统的殖民教育研究部门纷纷更名为“[[Development Education|发展中国家教育]]”，美国学会等机构在名称中加入“国际（International）”一词，反映学科对多边援助[[Discourse|话语]]的全面收编。[[Argument_Klerides_2023_CE|(Klerides, 2023, p. 422)]]
-> - **传统西欧研究腹地抽空** 联邦与基金会资助全方位倾斜于苏联研究与第三世界，导致西欧教育研究陷入严重资金匮乏与学术边缘化危机（1956 年学会年会中苏联主题占半数，1958 年《比较教育评论》中苏联研究占三分之一），促使学者创设《西欧教育》等[[Regionness|区域性]]专业刊物以填补知识空白。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–21)]]
+> - **传统西欧研究腹地抽空** 联邦与基金会资助全方位倾斜于苏联研究与第三世界，导致[[European Education|西欧教育]]研究陷入严重资金匮乏与学术边缘化危机（1956 年学会年会中苏联主题占半数，1958 年《比较教育评论》中苏联研究占三分之一），促使学者创设《西欧教育》等[[Regionness|区域性]]专业刊物以填补知识空白。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–21)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -153,7 +157,7 @@ updated: 2026-11-20
 
 > [!debates] 学术争议
 >
-> > [!axis] 去政治化的客观援助 vs 知识殖民与资本规训
+> > [!axis] 去政治化的客观援助 vs [[Intellectual Colonization|知识殖民]]与资本规训
 > > 争论发展转向带来的技术援助与规划指标究竟是促进教育现代化的中立工具，还是大国推行地缘规训的意识形态产物。
 > >
 > > - **去政治化客观援助倡导者** 认为发展转向带来了规范化的计划管理和[[Evidence-Based Education|循证教育]]政策，为缺乏资源的国家提供了基于客观数据和科学模型的“最佳实践”，有助于提升教育质量与经济发展水平。
@@ -164,7 +168,7 @@ updated: 2026-11-20
 > - **[[Methodological Statism|方法论国家主义]]的内化** 默认以领土主权国家为核心[[Unit of Analysis|分析单位]]，遮蔽了跨国多行动者网络（如跨国公司、非政府组织、慈善资本）在第三世界教育流动中的实际支配作用。
 
 > [!warning|limits] 适用局限
-> 发展转向主要适用于分析官方发展援助（ODA）、超国家组织（如[[World Bank|世界银行]]、[[OECD]]）主导下的政策转移与[[Disciplinary Institutionalization|学科制度化]]历史，难以直接解释去中心化的、非对称的民间教育交流和草根教育革新运动。
+> 发展转向主要适用于分析官方发展援助（[[Organisations of the World of Work|ODA]]）、超国家组织（如[[World Bank|世界银行]]、[[OECD]]）主导下的政策转移与[[Disciplinary Institutionalization|学科制度化]]历史，难以直接解释去中心化的、非对称的民间教育交流和草根教育革新运动。
 
 ---
 

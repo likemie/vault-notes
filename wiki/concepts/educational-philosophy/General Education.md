@@ -6,7 +6,7 @@ aliases:
 summary: "一种以多种思维方式及其迁移能力界定教育广度的课程理念，强调通过性质各异学科的跨领域分布与科内范例深究实现通识，协调知识范围、学科学习深度与共同教育经验。"
 type: concept
 domain: "educational-philosophy"
-related_count: 30
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -17,6 +17,7 @@ tags:
   - concept
 related_concepts:
   - "[[International Baccalaureate]]"
+  - "[[Judgment of Taste]]"
   - "[[Evidence Standards]]"
   - "[[Epistemology]]"
   - "[[Whole Person Education]]"
@@ -26,8 +27,10 @@ related_concepts:
   - "[[Terminal Courses]]"
   - "[[Rote Learning]]"
   - "[[Assessment Backwash]]"
+  - "[[Multiculturalism]]"
   - "[[Document]]"
   - "[[Language Skills]]"
+  - "[[Student Attitude]]"
   - "[[Theory of Knowledge]]"
   - "[[Knowledge Production]]"
   - "[[Variable]]"
@@ -45,7 +48,8 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Alec Peterson]]"
-related_facts: []
+related_facts:
+  - "[[Integrated Programme]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch03]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch08]]"
@@ -55,13 +59,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
 
 > [!def] General Education
-> **通识教育（General Education）** 是一种使学生掌握多种思想工具并愿意将其用于新情境的教育理念。[[Alec Peterson|亚历克·皮特森]]（Alec Peterson）参与的[[International Baccalaureate|国际文凭]]课程改革将通识性重心从事实知识的广泛覆盖转向认知探究与思维过程。学生仍需掌握必要的事实、概念与背景材料，但教育成效的核心判准在于能否熟练运用语言、数学、历史、实验科学、道德与审美判断等不同思维方式去理解经验世界。[[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 38–44)]]
+> **通识教育（General Education）** 是一种使学生掌握多种思想工具并愿意将其用于新情境的教育理念。[[Alec Peterson|亚历克·皮特森]]（Alec Peterson）参与的[[International Baccalaureate|国际文凭]]课程改革将通识性重心从事实知识的广泛覆盖转向认知探究与思维过程。学生仍需掌握必要的事实、概念与背景材料，但教育成效的核心判准在于能否熟练运用语言、数学、历史、实验科学、道德与[[Judgment of Taste|审美判断]]等不同思维方式去理解经验世界。[[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 38–44)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 教育广度源于学生能够进入多少种性质不同的思维活动，以及能否精准分辨各自的[[Evidence Standards|证据标准]]、判断规则与[[Epistemology|认识论]]限度。
@@ -136,7 +140,7 @@ updated: 2026-11-11
 ---
 
 > [!concept-proposition] 命题四｜国际多元情境将共同知识内容难题转化为思维方式培育
-> **国际共同性与文化选择** 探讨多元文化与跨国背景下共同课程内容选择的困境，揭示向认识论思维工具转型的必然逻辑。
+> **国际共同性与文化选择** 探讨[[Multiculturalism|多元文化]]与跨国背景下共同课程内容选择的困境，揭示向认识论思维工具转型的必然逻辑。
 
 > [!claim] Peterson, A. D. C.
 > **共同性从事实清单转向思想工具** 面对来自不同国家背景的学习者，任何试图囊括所有文明历史事件的课程清单必然走向无限膨胀。课程设计的理性出路在于选择具有代表性的范例史料，引导学生学习如何审查[[Document|文献]]、辨析因果与重建历史语境，将共同性由“所有人掌握相同的事实清单”重塑为“所有人都获得分析异质历史经验的思想工具”。[[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 41–44)]]
@@ -166,8 +170,8 @@ updated: 2026-11-11
 > | **跨科分布与科内深究** | 通识广度依托性质不同领域的结构分布，而深度依托单科内的范例探究 | 高中后期资格课程改革、文理分科平衡与单科深度选择 | Peterson; Bell; Capelle |
 > | **制度保障与资格反拨** | 补充性通识课程若未计入统考与资格文凭，易被高利害升学科目边缘化 | 升学考试反拨效应、国际文凭制度设计与学时保障 | Peterson |
 > | **国际共同性与思想工具** | 国际课程面对不可穷尽的文化内容清单，必须转向跨情境思维方式的培育 | 跨国与国际文凭课程开发、全球历史文化课程选择 | Peterson |
-> | **情感态度与理解他者** | 通识教育包含同情、道德反思与审美体验，超越工具性信息占有 | 跨文化理解、公民教育与全人人格发展 | Peterson |
-> | **终结性广度与长期用途** | 非专业领域的广度科目应具备独立于升学准备的终结性目的与持续兴趣培养 | 辅助层级学科设计、现实问题跨学科综合课程 | Peterson |
+> | **情感[[Student Attitude\|态度]]与理解他者** | 通识教育包含同情、道德反思与审美体验，超越工具性信息占有 | 跨文化理解、公民教育与全人人格发展 | Peterson |
+> | **终结性广度与长期用途** | 非专业领域的广度科目应具备独立于升学准备的终结性目的与持续兴趣培养 | 辅助层级学科设计、现实问题跨学科[[Integrated Programme\|综合课程]] | Peterson |
 
 ---
 

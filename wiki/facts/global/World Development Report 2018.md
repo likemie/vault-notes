@@ -12,9 +12,9 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[World Bank]]"
 tags:
@@ -27,8 +27,10 @@ tags:
 related_concepts:
   - "[[Learning Crisis]]"
   - "[[Foundational Literacy and Numeracy]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Discourse]]"
   - "[[Epistemology]]"
+  - "[[Multiculturalism]]"
   - "[[Developmentalism]]"
   - "[[Crisis Epistemology]]"
   - "[[White Saviour Mentality]]"
@@ -53,7 +55,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -72,7 +74,7 @@ updated: 2026-11-11
 > [!policy-design] 政策设计
 > - **政策目标** 消除全球基础教育层面的学习贫困，确保所有适龄儿童掌握足以参与现代经济生活的[[Foundational Literacy and Numeracy|基础读写算能力]]。
 > - **适用对象** 发展中国家的各级公立学校、基层教师、教育行政官僚以及外部多边与双边援助主体。
-> - **政策工具** 国家级学习评估系统、早读测评（EGRA）、循证教学标准化干预包、短期教师培训工作坊以及绩效捆绑式教育贷款。
+> - **政策工具** 国家级学习评估系统、早读测评（EGRA）、[[Evidence-Based Teaching|循证教学]]标准化干预包、短期教师培训工作坊以及绩效捆绑式教育贷款。
 > - **约束机制** 将借款国参与学习测度与落实实证干预的进度，同世界银行后续项目审批和政策性贷款拨付直接挂钩。
 
 > [!citation-card] 学习危机的制度诊断
@@ -112,7 +114,7 @@ updated: 2026-11-11
 
 > [!finding-cards] 效果与评价
 > - **议程设定的成功** 成功将全球教育发展的关注焦点从硬件设施与毛入学率，转向实质性的教学质量与学业习得。
-> - **[[Epistemology|认识论]]窄化风险** 把繁复生动的育人过程裁剪为小学低年级基础读写算的量化及格线，遮蔽了地方情境与多元文化认知。[[Argument_Santos_Silova_2026_Discourse|(Santos & Silova, 2026, p. 671)]]
+> - **[[Epistemology|认识论]]窄化风险** 把繁复生动的育人过程裁剪为小学低年级基础读写算的量化及格线，遮蔽了地方情境与[[Multiculturalism|多元文化]]认知。[[Argument_Santos_Silova_2026_Discourse|(Santos & Silova, 2026, p. 671)]]
 > - **系统性支撑悬空** 倾向于推行一至两周的速成管理培训与技术方案，回避了长期稳定培养专业教师和改善国家公共财政根基的结构性挑战。[[Argument_Santos_Silova_2026_Discourse|(Santos & Silova, 2026, p. 676)]]
 
 ---

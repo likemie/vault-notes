@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1917"
 died: "2016"
 lifespan: "1917–2016"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[General Education]]"
   - "[[Geopolitics]]"
   - "[[Cultural Relativism]]"
+  - "[[Multiculturalism]]"
 related_theories:
   - "[[Pluralism]]"
 related_methods: []
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-10-22
+updated: 2026-12-14
 ---
 
 ---
@@ -80,4 +81,4 @@ updated: 2026-10-22
 
 > [!critique] 思想立场与当代反思
 > - **[[General Education|通识教育]]的公民凝聚功能** 麦克尼尔强调，正典通识教育不仅仅是传授历史事实，更是维系多元异质社会政治凝聚力、塑造共同公民身份不可或缺的精神器皿。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Karp & Zamiska, 2025, pp. 84–85)]]
-> - **抵御道德相对主义的智识坚守** 面对战后解构思潮与多元文化主义的冲击，他坚持区分经验事实与规范评价，指出忽视文明制度治理差异的“所有文化传统一律等同”论断脱离了历史实际。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Karp & Zamiska, 2025, p. 93)]]
+> - **抵御道德相对主义的智识坚守** 面对战后解构思潮与[[Multiculturalism|多元文化主义]]的冲击，他坚持区分经验事实与规范评价，指出忽视文明制度治理差异的“所有文化传统一律等同”论断脱离了历史实际。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Karp & Zamiska, 2025, p. 93)]]

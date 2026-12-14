@@ -10,7 +10,7 @@ aliases:
 summary: "近代世俗民族国家在打破宗教神权与宗族私权中确立的最高教育管辖权与视察责任，主张教育属神圣国家公共资源。20世纪末以来，国家教育主权面临超国家测评治理、WTO/GATS经贸协定、影子国家外包与认识论基础设施微观数据互操作性的多重重塑，并在多层网络治理中转型为跨国软法测评、元标准互联与国内改革合法化共同维系的权力共享行使机制。"
 type: concept
 domain: "comparative-education"
-related_count: 81
+related_count: 82
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Developmentalism]]"
   - "[[White Saviour Mentality]]"
   - "[[Dual School System]]"
+  - "[[Multiculturalism]]"
   - "[[Social Economy]]"
   - "[[Data Infrastructure]]"
   - "[[Academic Freedom]]"
@@ -112,7 +113,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 
 ---
@@ -292,7 +293,7 @@ updated: 2026-12-12
 >
 > > [!axis] 国家教育主权独占 vs 超国家量化治理规训与欧洲维度
 > > - **国家主权护持视角** 强调公共教育是维护宪法民主、国家安全与本土文化认同的排他主权领域，抵制跨国技术官僚以去情境化的经济效率指标干预本国学制自主权。
-> > - **超国家与跨文化视角（[[Argument_Mitter_2009_Europe|Mitter, 2009]]）** 指出在欧洲一体化与全球化语境下，以单一国家为主权容器的教育模型已无法适应跨国流动与多民族共存现实，国家教育权必须在超国家标准、国家调控与多元文化社群之间重构多层治理权能。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 96–98)]]
+> > - **超国家与跨文化视角（[[Argument_Mitter_2009_Europe|Mitter, 2009]]）** 指出在欧洲一体化与全球化语境下，以单一国家为主权容器的教育模型已无法适应跨国流动与多民族共存现实，国家教育权必须在超国家标准、国家调控与[[Multiculturalism|多元文化]]社群之间重构多层治理权能。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 96–98)]]
 >
 > > [!axis] 绝对主权独占 vs 跨国经贸穿透与[[Shadow State|影子国家]]外包
 > > - **新自由主义外包与自由贸易倡导方** 认为由市场竞争（[[World Trade Organization|WTO]]）和非政府组织（NGO）提供公共教育能克服国家官僚的腐败低效，提高资源配置灵活性。

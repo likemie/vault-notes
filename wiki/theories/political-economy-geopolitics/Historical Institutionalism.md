@@ -7,7 +7,7 @@ aliases:
 summary: "当代政治学与社会学核心制度分析范式；主张制度是承载权力分配后果的持久组织安排，强调历史时间性、路径依赖与关键节点；早期侧重外生危机冲击下的间断均衡，后经施特雷克、马奥尼与希伦发展，将制度重构为包含第三方强制力与执行缝隙的社会规制，全面转向常态历史时期的内生渐进演变分析。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 56
+theory_related_count: 58
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -17,6 +17,7 @@ tags:
   - theme/comparative-politics
   - theme/political-economy
 related_concepts:
+  - "[[Social Class]]"
   - "[[Paradigm]]"
   - "[[Heterogeneity]]"
   - "[[Veto Possibilities]]"
@@ -42,6 +43,7 @@ related_concepts:
   - "[[Opportunists]]"
   - "[[Causality]]"
   - "[[Institutional Complementarity]]"
+  - "[[Institutional Maintenance]]"
   - "[[National Large-Scale Assessments]]"
   - "[[Discourse]]"
   - "[[Pedagogical Hybridity]]"
@@ -82,14 +84,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-11
-updated: 2026-11-21
+updated: 2026-12-14
 ---
 
 ---
 
 > [!theory-position] 理论定位
 > - **解释对象** 现代国家政治体制、经济政策、福利构型与法律规则的长时段形成、维系及其跨国多样性演化，聚焦宏观与中观制度结构如何塑造政治权能与资源分配格局。
-> - **理论问题** 批判[[Behaviorism|行为主义]]政治学将政治还原为个人微观心理与表露偏好，反思[[Pluralism|多元主义]]与机械结构主义将国家制度视为社会阶级利益的被动反射镜，探究正式组织与制度结构本身的独立自主性与因果塑造力。
+> - **理论问题** 批判[[Behaviorism|行为主义]]政治学将政治还原为个人微观心理与表露偏好，反思[[Pluralism|多元主义]]与机械结构主义将国家制度视为[[Social Class|社会阶级]]利益的被动反射镜，探究正式组织与制度结构本身的独立自主性与因果塑造力。
 > - **理论类型** 中观与宏观比较历史解释[[Paradigm|范式]]与跨学科分析纲领。
 > - **知识位置** 与理性选择制度主义及社会学制度主义共同构成新制度主义三大学派；学派内部经历了从早期强调外生危机与刚性稳态的结构[[Path Dependence|路径依赖]]阶段，向强调权力博弈、社会规制与规则缝隙的内生渐变演化阶段的深层转型。
 
@@ -192,7 +194,7 @@ updated: 2026-11-21
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Streeck_Thelen_2005_OUP|Streeck and Thelen (2005)]] — 历史制度主义内生演化转向开创之作，系统批判间断均衡与连续性偏误，建构五大渐进变迁形态学。（pp. 18–34）
 > - [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney and Thelen (2009)]] — 历史制度主义内生演变转向里程碑著作，系统建构[[Theory of Gradual Institutional Change|渐进制度变迁理论]]与微观博弈矩阵。（pp. 1–37）
-> - [[Argument_Thelen_2007_RegGov|Thelen (2007)]] — 运用历史制度主义视阈分析德国职业培训体制长时段演进，论证双元技能形成体系在面对成本攀升与服务业转型时，如何通过校企权责再平衡与模块化选修实现内生制度维系与自适应演进。（pp. 248–250, 260–261）
+> - [[Argument_Thelen_2007_RegGov|Thelen (2007)]] — 运用历史制度主义视阈分析德国职业培训体制长时段演进，论证双元技能形成体系在面对成本攀升与服务业转型时，如何通过校企权责再平衡与模块化选修实现内生[[Institutional Maintenance|制度维系]]与自适应演进。（pp. 248–250, 260–261）
 > - [[Argument_VanDerHeijden_2011_Politics|Van der Heijden (2011)]] — 评述历史制度主义[[Institutional Layering|制度分层]]概念在当代公共政策中的经验演化与理论反思。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 将历史制度主义渐进变迁机制（制度分层、[[Institutional Conversion|制度转换]]与[[Institutional Drift|制度漂移]]）应用于全球教育治理与国家大尺度测评（[[National Large-Scale Assessments|NLSA]]）扩散研究，解释全球测评问责[[Discourse|话语]]如何与不同国家行政传统发生折射。（pp. 250–252, 262–263）
 > - [[Argument_Murray_Moxon-Browne_2013_JCMS|Murray and Moxon-Browne (2013)]] — 结合历史制度主义比较战后欧洲主权危机与东南亚后殖民建国历程，阐释区域组织对不同历史路径的制度依赖与规范锁闭（pp. 524–527）。

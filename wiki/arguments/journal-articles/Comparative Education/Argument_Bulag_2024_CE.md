@@ -23,6 +23,7 @@ related_concepts:
   - "[[Dialogue in Education]]"
   - "[[Document]]"
   - "[[Nationalism]]"
+  - "[[Multiculturalism]]"
   - "[[Second-generation Ethnic Policy]]"
   - "[[Champ]]"
   - "[[Parteilichkeit]]"
@@ -54,14 +55,14 @@ sources:
 part_of:
 status: draft
 created: 2026-05-25
-updated: 2026-12-13
+updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Bulag_2024_CE"
 argument_key: "Argument_Bulag_2024_CE"
 argument_display_title: "The wheel of history and minorities' 'self-sacrifice' for the Chinese nation"
 argument_kind: "journal-article"
-argument_related_count: 33
+argument_related_count: 34
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -183,7 +184,7 @@ citation_aliases:
 > - **链节一：西方建构论对“民族识别”的解构**
 >   1990 年代起，杜磊（Dru Gladney）与墨磊宁（Thomas Mullaney）等西方人类学家受后殖民主义与现代化建构论影响，深入研究并论证中共 1950 年代的民族识别是一场人为分类与治理的人口控制工程(Gladney, 1991; Mullaney, 2010)。
 > - **链节二：从“民族”到“族群”的学术去政治化**
->   西方学界推动以人类学词汇族群（ethnicity/zuqun）取代宪法意义上的民族（nationality/minzu），旨在借鉴西方多元文化主义解构共产党的阶级与大叙事，但这实质上在学术界剥夺了 minzu 作为自治主体的宪法合法性。
+>   西方学界推动以人类学词汇族群（ethnicity/zuqun）取代宪法意义上的民族（nationality/minzu），旨在借鉴西方[[Multiculturalism|多元文化主义]]解构共产党的阶级与大叙事，但这实质上在学术界剥夺了 minzu 作为自治主体的宪法合法性。
 > - **链节三：中国政策学者对建构论逻辑的反向挪用**
 >   中国学者（如[[Ma Rong\|马戎]]、胡鞍钢等）挪用该建构论，反向论证既然民族是国家建构出来的虚假实体，那么就可以通过国家政策予以拆除。胡鞍钢等由此提出[[Second-generation Ethnic Policy\|第二代民族政策]]，主张借鉴美国同化少数族裔的熔炉模式，废除区域自治。
 > - **链节四：国族建构的官方制度化转向**

@@ -10,7 +10,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 32
+fact_related_count: 37
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -29,9 +29,11 @@ related_concepts:
   - "[[Sino-Foreign Cooperation in Running Schools]]"
   - "[[Soft Power]]"
   - "[[Language Skills]]"
+  - "[[Multiculturalism]]"
   - "[[Research Universities]]"
   - "[[Alienation]]"
   - "[[Study Abroad]]"
+  - "[[Normal School]]"
   - "[[Academic Freedom]]"
   - "[[Grandes Ecoles]]"
   - "[[Cultural Diplomacy]]"
@@ -40,6 +42,8 @@ related_concepts:
   - "[[Hard Power]]"
   - "[[China Competence]]"
   - "[[De-risking]]"
+  - "[[Paradigm]]"
+  - "[[Total War]]"
   - "[[Document]]"
   - "[[Geopolitics]]"
 related_theories: []
@@ -50,6 +54,7 @@ related_persons:
   - "[[Confucius]]"
   - "[[Johann Wolfgang von Goethe]]"
 related_facts:
+  - "[[Zhejiang Normal University]]"
   - "[[Belt and Road Initiative]]"
   - "[[American Spaces]]"
   - "[[German Academic Exchange Service]]"
@@ -66,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-20
+updated: 2026-12-14
 ---
 
 ---
@@ -92,7 +97,7 @@ updated: 2026-11-20
 > - **实施控制** 依托汉考国际组织跨国[[Language Skills|语言能力]]认证，配套设立国际中文教师奖学金，选拔优秀海外青年赴华攻读国际中文教育及相关学位。
 
 > [!citation-card] [[Confucius|孔子]]学院章程宗旨
-> 孔子学院致力于适应世界各国（地区）人民对汉语学习的需要，增进世界各国（地区）人民对中国语言文化的了解，加强中国与世界各国教育文化交流合作，发展中国与各国的友好关系，促进世界多元文化发展，构建和谐世界。
+> 孔子学院致力于适应世界各国（地区）人民对汉语学习的需要，增进世界各国（地区）人民对中国语言文化的了解，加强中国与世界各国教育文化交流合作，发展中国与各国的友好关系，促进世界[[Multiculturalism|多元文化]]发展，构建和谐世界。
 >
 > *Confucius Institutes are devoted to adapting to the needs of people across the world learning Chinese, deepening mutual understanding of Chinese language and culture, and advancing educational cooperation to build a harmonious world.*
 
@@ -100,7 +105,7 @@ updated: 2026-11-20
 
 > [!dev-timeline] 项目推进历程
 > - **2004–2009年 — 战略启航与全球网络快速铺展期**
->   以标准化模式在全球五大洲高水平[[Research Universities|研究型大学]]落地，形成了由国家汉办自上而下集中统筹的快速扩张态势。非洲首批孔子学院在此阶段相继设立，例如喀麦隆雅温得第二大学孔子学院（前身为1996年浙江师范大学与喀麦隆国际关系研究所共建的汉语培训中心）于2007年正式挂牌，随后在杜阿拉、马鲁阿与布埃亚建立分中心。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 102–103)]]
+>   以标准化模式在全球五大洲高水平[[Research Universities|研究型大学]]落地，形成了由国家汉办自上而下集中统筹的快速扩张态势。非洲首批孔子学院在此阶段相继设立，例如喀麦隆雅温得第二大学孔子学院（前身为1996年[[Zhejiang Normal University|浙江师范大学]]与喀麦隆国际关系研究所共建的汉语培训中心）于2007年正式挂牌，随后在杜阿拉、马鲁阿与布埃亚建立分中心。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 102–103)]]
 > - **2010–2018年 — 质量提升与综合职能深化期**
 >   从单一语言授课向涵盖学术交流、商务汉语与特色专业教育（如中医孔院、农业孔院）的综合性文化交流平台拓展；深度融入“[[Belt and Road Initiative|一带一路]]”沿线人文交流。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 680, 685)]]
 > - **2015–2021年 — 南亚与中亚深度布局与差[[Alienation|异化]]应对**
@@ -142,7 +147,7 @@ updated: 2026-11-20
 > - **153** （所） 截至2019年在54个“[[Belt and Road Initiative|一带一路]]”沿线国家建立并运营的孔子学院总数。[[Argument_King_2020_ECNUROE|(King, 2020, p. 232)]]
 > - **65** （个） 截至2021年中国在南亚与中亚13国布设的孔子机构总数（含28所孔子学院与37所孔子课堂），占区域外国文化中心总数的 30%（仅次于美国的 42%）。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 24)]]
 > - **31** （所） 截至 2021 年中国在东南亚地区设立并运营的孔子学院总数，深度嵌入在地大学建制。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 85)]]
-> - **3000+** （人） 截至 2009 年底喀麦隆雅温得第二大学孔子学院本部及杜阿拉、高等师范学校等分中心网络注册在册的学员总数。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, p. 102)]]
+> - **3000+** （人） 截至 2009 年底喀麦隆雅温得第二大学孔子学院本部及杜阿拉、高等[[Normal School|师范学校]]等分中心网络注册在册的学员总数。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, p. 102)]]
 
 ---
 
@@ -177,10 +182,10 @@ updated: 2026-11-20
 > | [[Internationalization of Higher Education]] | Concept | [[Confucius\|孔子]]学院是中国早期[[Outward-Oriented Internationalization\|外向型高等教育国际化]]与文化走出去的标志性实践载体。 |
 > | [[Hard Power]] | Concept | 剖析文化[[Soft Power\|软实力]]传播机制与国家硬实力支撑之间相互依存的理论透镜。 |
 > | [[China Competence]] | Concept | 德国政界与学界为摆脱对孔子学院依赖而推动构建的自主独立涉华专业能力。 |
-> | [[De-risking]] | Concept | 推动欧洲及德国高校审查、解约或重构孔子学院合作协议的核心宏观政策范式。 |
+> | [[De-risking]] | Concept | 推动欧洲及德国高校审查、解约或重构孔子学院合作协议的核心宏观政策[[Paradigm\|范式]]。 |
 > | [[Belt and Road Initiative]] | Fact (Program) | 孔子学院自 2016 年起深度嵌入一带一路沿线人文交流与语言互通布局。 |
 > | [[German Academic Exchange Service]] | Fact (Organization) | 出台对华合作行动指南、指导高校合规评估校内涉华文化与学术机构的德国中介组织。 |
-> | [[China Strategy of the Federal Government]] | Fact (Policy) | 明确要求保护学术自由、防范境外意识形态与政治干预的国家总体战略纲领。 |
+> | [[China Strategy of the Federal Government]] | Fact (Policy) | 明确要求保护学术自由、防范境外意识形态与政治干预的国家[[Total War\|总体战]]略纲领。 |
 
 ---
 

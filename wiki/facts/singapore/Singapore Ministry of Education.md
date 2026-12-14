@@ -10,10 +10,10 @@ subtype: organization
 region: singapore
 fact_region: "singapore"
 fact_kind: "organization"
-fact_related_count: 49
-fact_related_level: 4
-fact_related_stars: "💎⭐"
-fact_related_color: "#dcfce7"
+fact_related_count: 50
+fact_related_level: 5
+fact_related_stars: "💎⭐⭐"
+fact_related_color: "#fecdd3"
 org_type: government-agency
 headquarters: "波那维斯达（新加坡）"
 established: "1955"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Learner Autonomy]]"
   - "[[Academic Achievement]]"
   - "[[High-Performing Education Systems]]"
+  - "[[Multiculturalism]]"
   - "[[Educational Meritocracy]]"
   - "[[Direct Instruction]]"
   - "[[Zero-Sum Competition]]"
@@ -81,7 +82,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
@@ -168,7 +169,7 @@ updated: 2026-12-07
 > [!finding-cards] 治理成效与辐射影响
 > - **[[High-Performing Education Systems|高绩效教育系统]]典范** 确立了课程大纲、师资培训与统考测评三位一体的高度咬合机制，被国际学术界视为高绩效教育系统的典型样本。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 451–453)]]
 > - **发展型国家的人力基石** 灵活配合经济从劳动密集型、资本密集型向知识密集型的结构升级，为国家经济增长提供高素质劳动力蓄水池。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 54–57)]]
-> - **社会整合与共同语际确立** 成功推行以英语为通用语的多族群整合政策，在维护多元文化和谐的同时建立国家整体向心力。[[Argument_Chua_2011_CILP|(Chua, 2011, pp. 98–101)]]
+> - **社会整合与共同语际确立** 成功推行以英语为通用语的多族群整合政策，在维护[[Multiculturalism|多元文化]]和谐的同时建立国家整体向心力。[[Argument_Chua_2011_CILP|(Chua, 2011, pp. 98–101)]]
 
 ---
 

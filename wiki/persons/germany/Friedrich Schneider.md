@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 30
+person_related_count: 31
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Intercultural Education]]"
   - "[[Policy Borrowing]]"
   - "[[Policy Science in Comparative Education]]"
+  - "[[Social Class]]"
   - "[[Historical-Philosophical-Cultural Motif]]"
   - "[[Scientific Paradigm]]"
 related_theories:
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -166,7 +167,7 @@ updated: 2026-12-09
 > > - **战后实证主义学者（1960s）** 批评驱动力[[Paradigm|范式]]带有过多的思辨哲学与形而上学色彩，缺乏可量化操作与经验检验的因果模型，难以直接服务于现代国家急迫的教育政策规划。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 92–94)]]
 
 > [!warning] 未解问题与适用边界
-> 施奈德的理论框架深受传统罗马天主教[[Cosmopolitanism|普世主义]]与欧洲共同精神遗产信念的深刻熏陶。这种对“欧洲统一性”的执着探寻，虽然极具人文关怀，但在面对战后第三世界非西方民族国家的去殖民化阵痛、剧烈的社会阶级斗争以及日益多元分化的现代世俗社会时，其普世解释效力面临情境适应性与包容性的理论挑战。
+> 施奈德的理论框架深受传统罗马天主教[[Cosmopolitanism|普世主义]]与欧洲共同精神遗产信念的深刻熏陶。这种对“欧洲统一性”的执着探寻，虽然极具人文关怀，但在面对战后第三世界非西方民族国家的去殖民化阵痛、剧烈的[[Social Class|社会阶级]]斗争以及日益多元分化的现代世俗社会时，其普世解释效力面临情境适应性与包容性的理论挑战。
 
 ---
 

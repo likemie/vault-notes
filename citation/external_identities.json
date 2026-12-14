@@ -7703,7 +7703,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
-        "wiki/concepts/curriculum/International Baccalaureate.md"
+        "wiki/concepts/curriculum/International Baccalaureate.md",
+        "wiki/concepts/sociology-of-education/Social Class.md",
+        "wiki/concepts/sociology-of-education/Social Reproduction.md"
       ],
       "title": "The International Baccalaureate in Australia and Canada: 1980–1993"
     },
@@ -11740,7 +11742,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/comparative-education/Multiculturalism.md"
       ],
       "title": "Intercultural sensitivity"
     },
@@ -16900,7 +16903,7 @@
         "wiki/facts/france/Guizot Law of 1833.md",
         "wiki/facts/france/Report on the State of Public Instruction in Prussia.md",
         "wiki/facts/germany/Prussian Draft Education Law of 1819.md",
-        "wiki/persons/france/François Guizot.md",
+        "wiki/persons/france/François Guizot.md",
         "wiki/persons/france/Victor Cousin.md",
         "wiki/persons/germany/Johann Wilhelm Süvern.md"
       ],
@@ -18635,7 +18638,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/persons/uk/Tristan Bunnell.md"
       ],
       "title": "The Institutionalisation of Schools and the Implications for Identity of Experienced Teachers: The Case of International Baccalaureate World Schools"
     },
@@ -18643,7 +18647,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md",
+        "wiki/persons/uk/Tristan Bunnell.md"
       ],
       "title": "International Mindedness as a Platform for Class Solidarity"
     },
@@ -26632,7 +26637,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
-        "wiki/concepts/sociology-of-education/Class Consciousness.md"
+        "wiki/concepts/sociology-of-education/Class Consciousness.md",
+        "wiki/concepts/sociology-of-education/Social Class.md"
       ],
       "title": "Class consciousness in childhood"
     },
@@ -29315,7 +29321,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
-        "wiki/concepts/curriculum/International Baccalaureate.md"
+        "wiki/concepts/curriculum/International Baccalaureate.md",
+        "wiki/concepts/sociology-of-education/Social Class.md",
+        "wiki/concepts/sociology-of-education/Social Reproduction.md"
       ],
       "title": "Class, capital and education in this neo-liberal/neo-conservative period"
     },
@@ -33469,7 +33477,9 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
-        "wiki/concepts/curriculum/International Baccalaureate.md"
+        "wiki/concepts/curriculum/International Baccalaureate.md",
+        "wiki/concepts/sociology-of-education/Social Class.md",
+        "wiki/concepts/sociology-of-education/Social Reproduction.md"
       ],
       "title": "The appeal of the International Baccalaureate in Australia’s educational market: A curriculum of choice for mobile futures"
     },
@@ -34286,7 +34296,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/political-economy-geopolitics/American Exceptionalism.md"
       ],
       "title": "EdWatch: A final letter"
     },
@@ -39893,6 +39904,14 @@
       ],
       "title": ""
     },
+    "Fazal Rizvi, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/political-economy-geopolitics/Intellectual Colonization.md"
+      ],
+      "title": ""
+    },
     "Fazal, 1996": {
       "datasets": [
         "metax:S1800"
@@ -42687,7 +42706,7 @@
         "wiki/concepts/educational-psychology/Faculty Psychology.md",
         "wiki/concepts/teacher-education/Normal School.md",
         "wiki/facts/france/Esquisse d'un ouvrage sur l'éducation comparée.md",
-        "wiki/facts/france/Revue encyclopédique.md",
+        "wiki/facts/france/Revue encyclopédique.md",
         "wiki/persons/france/Marc-Antoine Jullien.md",
         "wiki/persons/switzerland/Johann Heinrich Pestalozzi.md"
       ],
@@ -51540,7 +51559,7 @@
         "wiki/concepts/educational-philosophy/Value Neutrality.md",
         "wiki/methods/qualitative/Ideology Critique.md",
         "wiki/persons/france/Auguste Comte.md",
-        "wiki/persons/germany/Jürgen Habermas.md",
+        "wiki/persons/germany/Jürgen Habermas.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
       "title": "Knowledge and Human Interests"
@@ -52180,7 +52199,7 @@
         "wiki/concepts/educational-philosophy/Culture Générale.md",
         "wiki/concepts/educational-psychology/Faculty Psychology.md",
         "wiki/facts/france/Guizot Law of 1833.md",
-        "wiki/persons/france/François Guizot.md",
+        "wiki/persons/france/François Guizot.md",
         "wiki/persons/france/Victor Cousin.md"
       ],
       "title": ""
@@ -55036,7 +55055,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
-        "wiki/concepts/sociology-of-education/Class Consciousness.md"
+        "wiki/concepts/sociology-of-education/Class Consciousness.md",
+        "wiki/concepts/sociology-of-education/Social Class.md"
       ],
       "title": "Renewing class analysis in studies of the workplace: A comparison of working-class and middle-class women’s aspirations and identities"
     },
@@ -56703,7 +56723,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/comparative-education/Multiculturalism.md",
         "wiki/concepts/learning-science-cognitive-science/Ideal Learner.md",
+        "wiki/concepts/political-economy-geopolitics/Intellectual Colonization.md",
         "wiki/persons/australia/Ian Hill.md"
       ],
       "title": "The history and development of international mindedness"
@@ -60045,7 +60067,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
+        "wiki/facts/global/Aga Khan Academies.md"
       ],
       "title": "IBO partnerships: Influencing the quality of international education"
     },
@@ -60077,7 +60100,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/comparative-education/Multiculturalism.md"
       ],
       "title": "History guide (Diploma Programme)"
     },
@@ -60085,7 +60109,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/comparative-education/Multiculturalism.md"
       ],
       "title": "Towards a continuum of international education; Making the PYP happen: A curriculum framework for international primary education"
     },
@@ -60093,7 +60118,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/comparative-education/Multiculturalism.md"
       ],
       "title": "Intercultural understanding: Exploring Muslim contexts to extend learning. Sample PYP and MYP planners"
     },
@@ -60452,7 +60478,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/curriculum/IB Learner Profile.md"
+        "wiki/concepts/comparative-education/Multiculturalism.md",
+        "wiki/concepts/curriculum/IB Learner Profile.md",
+        "wiki/concepts/political-economy-geopolitics/Intellectual Colonization.md"
       ],
       "title": ""
     },
@@ -66215,7 +66243,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
-        "wiki/concepts/sociology-of-education/Class Consciousness.md"
+        "wiki/concepts/sociology-of-education/Class Consciousness.md",
+        "wiki/concepts/sociology-of-education/Social Class.md"
       ],
       "title": "Working class formations: Constructing cases and comparisons"
     },
@@ -67222,7 +67251,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/persons/germany/Jürgen Habermas.md"
+        "wiki/persons/germany/Jürgen Habermas.md"
       ],
       "title": ""
     },
@@ -69640,7 +69669,7 @@
         "wiki/facts/france/Report on the State of Public Instruction in Prussia.md",
         "wiki/facts/germany/Prussian Draft Education Law of 1819.md",
         "wiki/facts/us/Report on Elementary Public Instruction in Europe.md",
-        "wiki/persons/france/François Guizot.md",
+        "wiki/persons/france/François Guizot.md",
         "wiki/persons/france/Victor Cousin.md",
         "wiki/persons/us/Calvin Stowe.md"
       ],
@@ -72994,7 +73023,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/political-economy-geopolitics/American Exceptionalism.md"
       ],
       "title": "UN influence in US schools"
     },
@@ -78273,6 +78303,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Beyond cold technology: A systematic review and meta-analysis on emotions in technology-based learning environments."
+    },
+    "Lodewijk van Oord, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/political-economy-geopolitics/Intellectual Colonization.md"
+      ],
+      "title": ""
     },
     "Lodico et al., 2010": {
       "doi": "",
@@ -87339,6 +87377,14 @@
       ],
       "title": ""
     },
+    "Milton Bennett, 1993": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/Multiculturalism.md"
+      ],
+      "title": ""
+    },
     "Milwain et al., 1999": {
       "doi": "",
       "isbn": "",
@@ -95539,6 +95585,14 @@
       ],
       "title": "The Past"
     },
+    "Oord, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/political-economy-geopolitics/Intellectual Colonization.md"
+      ],
+      "title": ""
+    },
     "Oostdam, 2014": {
       "datasets": [
         "eef:one-to-one-tuition"
@@ -96677,7 +96731,7 @@
         "wiki/concepts/educational-philosophy/Value Neutrality.md",
         "wiki/concepts/educational-psychology/Faculty Psychology.md",
         "wiki/facts/france/Esquisse d'un ouvrage sur l'éducation comparée.md",
-        "wiki/facts/france/Revue encyclopédique.md",
+        "wiki/facts/france/Revue encyclopédique.md",
         "wiki/persons/france/Marc-Antoine Jullien.md",
         "wiki/persons/france/Victor Cousin.md",
         "wiki/persons/switzerland/Johann Heinrich Pestalozzi.md"
@@ -97987,6 +98041,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/educational-policy-reform/Six-Stage Model of Policymaking.md"
+      ],
+      "title": ""
+    },
+    "Paul Tarc, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/political-economy-geopolitics/Intellectual Colonization.md"
       ],
       "title": ""
     },
@@ -104218,7 +104280,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
-        "wiki/concepts/sociology-of-education/Class Consciousness.md"
+        "wiki/concepts/sociology-of-education/Class Consciousness.md",
+        "wiki/concepts/sociology-of-education/Social Class.md"
       ],
       "title": "Beyond consciousness? The psychic landscape of social class"
     },
@@ -106099,7 +106162,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/comparative-education/Multiculturalism.md",
+        "wiki/concepts/political-economy-geopolitics/Intellectual Colonization.md"
       ],
       "title": "Internationalization of curriculum: A critical perspective"
     },
@@ -124513,7 +124578,9 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/comparative-education/Multiculturalism.md",
+        "wiki/concepts/political-economy-geopolitics/Intellectual Colonization.md"
       ],
       "title": "Global dreams, enduring tensions: International Baccalaureate in a changing world"
     },
@@ -133968,7 +134035,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
-        "wiki/concepts/curriculum/International Baccalaureate.md"
+        "wiki/concepts/curriculum/International Baccalaureate.md",
+        "wiki/concepts/sociology-of-education/Social Class.md",
+        "wiki/concepts/sociology-of-education/Social Reproduction.md"
       ],
       "title": "Creating a niche in the education market: The rise of internationalised secondary education in the Netherlands"
     },
@@ -142074,7 +142143,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/comparative-education/Multiculturalism.md"
       ],
       "title": "我们是谁：美国国家特性面临的挑战"
     },
@@ -143708,7 +143778,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/comparative-education/Multiculturalism.md"
       ],
       "title": "美国的分裂"
     },

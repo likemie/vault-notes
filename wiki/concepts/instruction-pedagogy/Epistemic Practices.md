@@ -6,7 +6,7 @@ aliases:
 summary: "某一共同体成员在社会互动中提出、沟通、评估与合法化知识主张的组织化行动方式，强调认识论主体由笛卡尔孤立个体向微观社会协商群体的转向，具有交互生成、情境嵌入、历史互文与制度后果四大特征。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 50
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -45,10 +45,13 @@ related_concepts:
   - "[[STEM Education]]"
   - "[[Lesson Study]]"
   - "[[Formal Epistemology]]"
+  - "[[Multiculturalism]]"
   - "[[Learning Progression]]"
   - "[[Funds of Knowledge]]"
   - "[[Retrodiction]]"
   - "[[Alienation]]"
+  - "[[Student Attitude]]"
+  - "[[Instructional Design]]"
   - "[[Mimesis]]"
   - "[[Dialogue in Education]]"
   - "[[Epistemic Scaffolding]]"
@@ -67,7 +70,8 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[René Descartes]]"
-related_facts: []
+related_facts:
+  - "[[Next Generation Science Standards]]"
 related_arguments:
   - "[[Argument_Kelly_Licona_2018_EpistemicPractices]]"
   - "[[Argument_Han_Gutierez_2026_IJSE]]"
@@ -75,13 +79,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
 
 > [!def] Epistemic Practices
-> 认识论实践是社会群体成员在协同活动中提出（propose）、沟通（communicate）、评估（evaluate）与合法化（legitimize）知识主张的组织化行动方式。在科学与[[Engineering Education|工程教育]]视阈下，认识论实践将知者（epistemic subject）从传统[[René Descartes\|笛卡尔]]式的孤立个体转变为微观社会共同体，强调意义协商是通过情境化的[[Discourse|话语]]互动与符号中介逐步确立的，具有交互生成性、多尺度情境性、历史互文性与制度后果性四大本体特征。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 140, 144)]]
+> [[Epistemology|认识论]]实践是社会群体成员在协同活动中提出（propose）、沟通（communicate）、评估（evaluate）与合法化（legitimize）知识主张的组织化行动方式。在科学与[[Engineering Education|工程教育]]视阈下，认识论实践将知者（epistemic subject）从传统[[René Descartes\|笛卡尔]]式的孤立个体转变为微观社会共同体，强调意义协商是通过情境化的[[Discourse|话语]]互动与符号中介逐步确立的，具有交互生成性、多尺度情境性、历史互文性与制度后果性四大本体特征。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 140, 144)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向群体成员共同参与、受社会规范约束、旨在确立何者算作知识与正当理由的模式化话语与具身行动。
@@ -181,7 +185,7 @@ updated: 2026-12-09
 > **实践转化与素养生成机制** 探讨课堂动手操作如何升华为面向公共生活的审议理性，确立教师显性指导的关键价值。
 
 > [!claim] [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]]
-> **元[[Discourse|话语]]引导与公民审议能力** 单纯让学生动手操作无法自发形成深层的[[Nature of Science\|科学本质]]理解与[[Scientific Literacy\|科学素养]]。教师必须运用显性元话语（meta-discourse），引导学生反思为何接受该项证据、如何排查竞争性解释，从而将微观操作提炼为对公共审查、理性说服与[[Open-Mindedness|思想开放]]等崇高价值的认同，培育现代公民参与民主决策的认识论能动性。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 146–148, 161)]]
+> **元[[Discourse|话语]]引导与公民审议能力** 单纯让学生动手操作无法自发形成深层的[[Nature of Science\|科学本质]]理解与[[Scientific Literacy\|科学素养]]。教师必须运用显性元话语（meta-discourse），引导学生反思为何接受该项证据、如何排查竞争性解释，从而将微观操作提炼为对公共审查、理性说服与[[Open-Mindedness|思想开放]]等[[The Sublime|崇高]]价值的认同，培育现代公民参与民主决策的认识论能动性。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 146–148, 161)]]
 
 ---
 
@@ -208,7 +212,7 @@ updated: 2026-12-09
 > - **1980s–1990s — 科学实践研究兴起** 科学社会学、人类学与微观[[Ethnography\|人种志]]（如 Latour, 1987; Bazerman, 1988; Knorr Cetina, 1999）开启对行动中的科学（science-in-the-making）的实证考察，揭示实验室[[Discourse|话语]]协商、文本修改与仪器中介的[[Knowledge Building Theory|知识建构]]机制。
 > - **1990s–2000s — 认识论转向进入科学教育** 科学教育学者（如 Duschl, 2008; [[Argument_Sandoval_2005_SE\|Sandoval, 2005]]）批判传统教学只教概念结论的弊病，将科学实践概念引入[[Lesson Study\|课堂研究]]，开始区分[[Formal Epistemology\|形式认识论]]与探究行动中的[[Practical Epistemology\|实践认识论]]。
 > - **2010s — 四维行动模型与学科比较矩阵确立** [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]] 等学者系统整合微观[[Interactional Ethnography|交互人种志]]、[[Discourse Analysis\|话语分析]]与社会认识论，确立提出、沟通、评估与合法化四维模型，编制探究科学、[[Engineering Education|工程教育]]与[[Socioscientific Issues\|社会科学议题]]跨领域实践矩阵。
-> - **2020s 至今 — 融入[[Man-Computer Symbiosis|人机协同]]审议与多元文化认知资源** 认识论实践研究进一步拓展至[[Learning Progression\|学习进阶]]、跨学科迁移、多元文化背景学生的知晓方式（[[Funds of Knowledge]]），以及在[[Generative Artificial Intelligence|生成式人工智能]]环境下以多模态数字制品为中介的人机协同认识论实践（[[Argument_Han_Gutierez_2026_IJSE\|Han & Gutierez, 2026]]）。
+> - **2020s 至今 — 融入[[Man-Computer Symbiosis|人机协同]]审议与[[Multiculturalism|多元文化]]认知资源** 认识论实践研究进一步拓展至[[Learning Progression\|学习进阶]]、跨学科迁移、多元文化背景学生的知晓方式（[[Funds of Knowledge]]），以及在[[Generative Artificial Intelligence|生成式人工智能]]环境下以多模态数字制品为中介的人机协同认识论实践（[[Argument_Han_Gutierez_2026_IJSE\|Han & Gutierez, 2026]]）。
 
 ---
 
@@ -225,10 +229,10 @@ updated: 2026-12-09
 > > - **通用技能论** 强调提出主张、寻找证据与检验推理在所有科学领域具有结构共通性，主张通过通用探究框架促进能力迁移。
 
 > [!critique] 刻板化清单对实践活态性的技术[[Alienation|异化]]
-> 部分课程政策（如对 NGSS 八项科学与工程实践的教条化套用）容易将认识论实践重新退化为孤立打勾的过程技能训练，违背了认识论实践强调微观[[Discourse|话语]]协商与文化情境嵌入的原初宗旨。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 144–145)]]
+> 部分课程政策（如对 [[Next Generation Science Standards|NGSS]] 八项科学与工程实践的教条化套用）容易将认识论实践重新退化为孤立打勾的过程技能训练，违背了认识论实践强调微观[[Discourse|话语]]协商与文化情境嵌入的原初宗旨。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 144–145)]]
 
 > [!warning] 适用局限
-> 1. **职业科学实践不能直接生搬硬套到学校** 职业科研中存在利益竞争与人际博弈，直接复制可能损害学生的合作态度；教学设计必须以育人目标为前提（[[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly & Licona, 2018, pp. 148–149]]）；
+> 1. **职业科学实践不能直接生搬硬套到学校** 职业科研中存在利益竞争与人际博弈，直接复制可能损害学生的合作[[Student Attitude|态度]]；[[Instructional Design|教学设计]]必须以育人目标为前提（[[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly & Licona, 2018, pp. 148–149]]）；
 > 2. **概念知识与实践进阶的协同机制有待深入** 认识论实践高度依赖具体学科的概念基础，缺乏概念支撑的实践容易沦为形式操作（[[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly & Licona, 2018, pp. 159–160]]）；
 > 3. **跨领域实践能力的迁移范围尚缺乏充分实证** 学生在某一学科获得的证据评估能力能否有效迁移到其他领域，目前实证证据仍较有限（[[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly & Licona, 2018, p. 160]]）。
 

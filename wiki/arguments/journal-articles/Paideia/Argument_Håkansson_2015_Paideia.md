@@ -5,11 +5,11 @@ summary: "追踪 Hattie 在瑞典引发的教学转向，论证系统改进正�
 type: argument
 subtype: journal-article
 publication_type: journal-article
-title: "Argument_Håkansson_2015_Paideia"
-argument_key: "Argument_Håkansson_2015_Paideia"
+title: "Argument_Håkansson_2015_Paideia"
+argument_key: "Argument_Håkansson_2015_Paideia"
 argument_display_title: "Vad hände efter Hattierevolutionen? Undervisningsrenässansen i det svenska skolutvecklingsarbetet"
 argument_kind: "journal-article"
-argument_related_count: 10
+argument_related_count: 11
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Research Question]]"
   - "[[Visible Learning]]"
+  - "[[Teacher Effects]]"
   - "[[Source of Knowledge]]"
   - "[[Effective Teaching]]"
   - "[[Teacher Collaboration]]"
@@ -38,11 +39,11 @@ related_persons: []
 related_facts: []
 related_arguments: []
 sources:
-  - "[[sources/Håkansson_2015_Paideia|Håkansson_2015_Paideia]]"
+  - "[[sources/Håkansson_2015_Paideia]]"
 part_of: ''
 status: draft
 created: '2026-05-20'
-updated: 2026-10-30
+updated: 2026-12-14
 year: 2015
 doi: ""
 citation_aliases:
@@ -53,7 +54,7 @@ citation_aliases:
 > 文章追问的不是 Hattie 对不对，而是他在瑞典到底带来了什么后果。具体说，[[Visible Learning]] 引发的高关注度怎样改变了瑞典学校改进工作的重心，这种变化与瑞典法律对“科学基础与经验证据”的要求、以及其他教学研究综述之间是什么关系。
 
 > [!abstract] 理论框架
-> - [[Visible Learning]] — 文章把 Hattie 视为推动瑞典重新聚焦课堂教学与教师影响力的关键催化剂，但不是唯一[[Source of Knowledge\|知识来源]]；Håkansson 特别强调，Hattie 的[[Meta-meta-analysis\|元-元分析]]应放回更广泛的教学研究综述传统中理解。
+> - [[Visible Learning]] — 文章把 Hattie 视为推动瑞典重新聚焦课堂教学与[[Teacher Effects|教师影响]]力的关键催化剂，但不是唯一[[Source of Knowledge\|知识来源]]；Håkansson 特别强调，Hattie 的[[Meta-meta-analysis\|元-元分析]]应放回更广泛的教学研究综述传统中理解。
 > - [[Effective Teaching]] — 文中真正关心的是“什么样的教学更可能改善学生成绩”这一有效教学问题，并把课堂近端策略、清晰目标、反馈、课堂领导和[[Teacher Collaboration|教师协作]]都纳入这一框架。
 
 > [!info] 研究方法
@@ -111,4 +112,4 @@ citation_aliases:
 
 ## 来源
 
-- [[sources/Håkansson_2015_Paideia|Håkansson_2015_Paideia]]
+- [[sources/Håkansson_2015_Paideia]]

@@ -12,9 +12,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 7
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 12
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "1997–至今"
 initiator_organization: "International Baccalaureate Organization"
@@ -29,16 +29,21 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Whole Person Education]]"
   - "[[IB Diploma Programme]]"
+  - "[[Internationalism]]"
+  - "[[International-mindedness]]"
   - "[[International Education]]"
   - "[[Inquiry-Based Learning]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Tristan Bunnell]]"
 related_facts:
   - "[[IB Middle Years Programme]]"
 related_arguments:
   - "[[Argument_Wu_2022_SFE]]"
+  - "[[Argument_Peng_2023_TJE]]"
+  - "[[Argument_Bunnell_2010_Discourse]]"
 confidence: medium
 status: active
 created: 2026-12-13
@@ -58,7 +63,7 @@ updated: 2026-12-14
 ---
 
 > [!claim] 核心机制假说
-> 通过取消固定知识大纲与外部高利害统考，改由 IBO 规定教学与评价标准并辅以合作性成果展示，可以在不削弱 DP 大学预科学术声誉的前提下，为全人教育与国际主义理想提供独立的实践空间并降低低龄学段学术门槛。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 74–75, 77)]]
+> 通过取消固定知识大纲与外部高利害统考，改由 IBO 规定教学与评价标准并辅以合作性成果展示，可以在不削弱 DP 大学预科学术声誉的前提下，为全人教育与[[Internationalism|国际主义]]理想提供独立的实践空间并降低低龄学段学术门槛。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 74–75, 77)]]
 
 > [!policy-design] 方案设计
 > - **课程逻辑** 采用跨学科探究取向，不规定具体学科内容大纲，转而规定教师开展教学与评价的标准，赋予学校与教师更大的课程自主权。
@@ -80,7 +85,7 @@ updated: 2026-12-14
 > > 学段分离虽然保护了小学阶段的进步主义探究空间，但也引发了衔接张力。
 > >
 > > - **一线教师的衔接抱怨** 部分教师反映 PYP 与中学项目偏向进步主义探究、缺乏外部统考，难以充分帮助学生为更重视学科知识与学术标准的 DP 课程做好准备。
-> > - **IBO 的区别对待与现实格局** IBO 一方面不愿 PYP 被视为与 DP 毫无关联的试验项目，另一方面明确其“有益但非必需”的辅助地位；在学校实践中，同时开设 PYP、中学项目与 DP 的学校占少数。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 75)]] 据邦内尔（[[Argument_Bunnell_2010_Discourse|Bunnell, 2010]]）统计，尽管首批全程接受 IB 连续体教育的学生于 2008 年开始出现，但同时开设完整三学段连续体的学校从未超过 IB 全球学校总数的 5%（如美国仅 7 所私校、英格兰仅 3 所），绝大多数 IB 学校仍只开设单一项目。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, pp. 352, 354)]]
+> > - **IBO 的区别对待与现实格局** IBO 一方面不愿 PYP 被视为与 DP 毫无关联的试验项目，另一方面明确其“有益但非必需”的辅助地位；在学校实践中，同时开设 PYP、中学项目与 DP 的学校占少数。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 75)]] 据[[Tristan Bunnell|邦内尔]]（[[Argument_Bunnell_2010_Discourse|Bunnell, 2010]]）统计，尽管首批全程接受 IB 连续体教育的学生于 2008 年开始出现，但同时开设完整三学段连续体的学校从未超过 IB 全球学校总数的 5%（如美国仅 7 所私校、英格兰仅 3 所），绝大多数 IB 学校仍只开设单一项目。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, pp. 352, 354)]]
 
 ---
 

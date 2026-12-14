@@ -6,7 +6,7 @@ aliases:
 summary: "弗莱雷批判教育学中的存在论概念，指压迫制度将人类由创造历史的能动主体扭曲物化为被动的客体或东西的历史异化现象。"
 type: concept
 domain: "educational-philosophy"
-related_count: 10
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -17,12 +17,14 @@ tags:
   - ontology
 related_concepts:
   - "[[Alienation]]"
+  - "[[Social Class]]"
   - "[[Dialogue in Education]]"
   - "[[Problem-Posing Education]]"
   - "[[Praxis]]"
   - "[[Banking Model of Education]]"
   - "[[Culture of Silence]]"
   - "[[Critical Pedagogy]]"
+  - "[[Social Economy]]"
   - "[[Politicity of Education]]"
 related_theories: []
 related_methods: []
@@ -35,7 +37,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-02
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 ---
@@ -46,7 +48,7 @@ updated: 2026-11-15
 > [!concept-lens] 概念透镜
 > - **含义** 指向人类由创造历史的能动主体被物化降格为被动东西的存在论畸变。
 > - **用途** 帮助研究者揭示压迫制度对受压迫者及压迫者双方人性的破坏性。
-> - **边界** 不等于抽象的道德失范；必须紧密结合具体的社会阶级剥削与制度控制关系。
+> - **边界** 不等于抽象的道德失范；必须紧密结合具体的[[Social Class|社会阶级]]剥削与制度控制关系。
 
 > [!citation-card] 关键表述
 > 对于压迫者而言，“人类”仅指他们自己；其他人则全都是“东西”。打破这一非人性化不公是解放教育的最高使命。[[Argument_Darwish_2009_Queens\|(Darwish, 2009, p. 61 注脚72)]]
@@ -106,7 +108,7 @@ updated: 2026-11-15
 ---
 
 > [!warning] 适用局限
-> 避免将“非人性化”泛化为抽象的道德谴责，必须紧密结合具体的社会经济结构与统治关系进行实证解构。
+> 避免将“非人性化”泛化为抽象的道德谴责，必须紧密结合具体的[[Social Economy|社会经济]]结构与统治关系进行实证解构。
 
 ---
 

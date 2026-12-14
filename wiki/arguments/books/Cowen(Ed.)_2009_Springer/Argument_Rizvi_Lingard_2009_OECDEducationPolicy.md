@@ -7,7 +7,7 @@ title: "Argument_Rizvi_Lingard_2009_OECDEducationPolicy"
 argument_key: "Argument_Rizvi_Lingard_2009_OECDEducationPolicy"
 argument_display_title: "The OECD and global shifts in education policy"
 argument_kind: "book-chapter"
-argument_related_count: 82
+argument_related_count: 87
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -58,6 +58,8 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Creativity]]"
   - "[[Epistemology]]"
+  - "[[Multiculturalism]]"
+  - "[[Immigrant Status]]"
   - "[[Teacher Expertise]]"
   - "[[Research Scope]]"
   - "[[Technical Rationality]]"
@@ -79,6 +81,7 @@ related_concepts:
   - "[[Global Universities Rankings]]"
   - "[[PISA Shock]]"
   - "[[Socioeconomic Status]]"
+  - "[[Inclusive Education]]"
   - "[[Positional Good]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Champ]]"
@@ -87,6 +90,7 @@ related_concepts:
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[New Growth Theory]]"
+  - "[[Multi-Level Governance]]"
   - "[[Hegemony]]"
   - "[[Social Capital Theory]]"
 related_methods:
@@ -105,6 +109,7 @@ related_persons:
   - "[[Pierre Bourdieu]]"
   - "[[Charles Taylor]]"
   - "[[Phillip Brown]]"
+  - "[[David Berliner]]"
 related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
@@ -125,7 +130,7 @@ sources:
 part_of: "[[books/Cowen(Ed.)_2009_Springer/Cowen(Ed.)_2009_Springer|Cowen(Ed.)_2009_Springer]]"
 status: completed
 created: 2026-04-13
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 ---
 
@@ -228,7 +233,7 @@ updated: 2026-11-19
 >     - **3. 教育劣势补救（Educational Disadvantage）** 关注阶层劣势群体的教育补救与社会补偿政策。
 >     - **4. 处境不利与高危青年（Youth at Risk）** 针对面临失业与社会排斥风险的边缘青年保护。
 >     - **5. 女童教育与性别平等（Education of Girls）** 改善女童受教育条件与学业发展机会。
->     - **6. 多元文化教育（Multicultural Education）** 应对多元文化与移民背景学生的跨文化融合。
+>     - **6. [[Multiculturalism|多元文化教育]]（Multicultural Education）** 应对多元文化与[[Immigrant Status|移民背景]]学生的跨文化融合。
 >     - **7. 语言多样性支持（Linguistic Diversity）** 探讨多语种教学与少数族裔母语教育保护。
 >     - **8. 残障人士特殊教育（People with Disabilities）** 推动特殊教育与无障碍教学支持体系。
 > - **全生命周期与替代办学形态**
@@ -305,7 +310,7 @@ updated: 2026-11-19
 > | **[[Peer Pressure\|同行压力]]性质** | 柔性建议与经验交流，尊重成员国制度差异 | 依托[[Multilateral Surveillance\|多边监督]]与刚性问责，要求各国自我批评并被迫调整政策 |
 > | **主导权力结构** | 由成员国代表组成的教育委员会占据主导 | 掌握统计与测评技术的常任秘书处官僚占据主导 |
 
-> [!sub-claim] 2. 设立非成员经济体合作处并推进[[World Education Indicators|世界教育指标]]，以多层治理网络将政策触角延伸至中印等转型大国
+> [!sub-claim] 2. 设立非成员经济体合作处并推进[[World Education Indicators|世界教育指标]]，以[[Multi-Level Governance|多层治理]]网络将政策触角延伸至中印等转型大国
 
 为了在经济全球化时代维护成员国的竞争优势，经合组织认识到仅在30个发达成员国范围内讨论政策已远远不够，必须系统性监控正在快速崛起的转型经济体所带来的竞争压力。（pp. 442–443）
 
@@ -396,7 +401,7 @@ updated: 2026-11-19
 PISA除了测试核心认知能力外，还通过庞大的[[Questionnaire|问卷]]收集学生的家庭经济背景、学习习惯以及学校规模、经费与课程组织等丰富信息。这虽然使研究者能够分析[[Socioeconomic Status|社会经济地位]]（Socio-Economic Status, SES）与学生成绩之间的相关性，但其底层的分析范式存在严重缺陷。（p. 448）
 
 > [!critique] 伯利纳对技术主义公平观的深刻批判
-> - **形式入学机会对教育正义的替换** 大卫·伯利纳（David Berliner, 2007）指出，经合组织对教育公平的理解极其狭隘，仅仅局限于个体在法律和形式上是否拥有进入学校的门槛准入（formal access）。（p. 448）
+> - **形式入学机会对教育正义的替换** [[David Berliner|大卫·伯利纳]]（David Berliner, 2007）指出，经合组织对教育公平的理解极其狭隘，仅仅局限于个体在法律和形式上是否拥有进入学校的门槛准入（formal access）。（p. 448）
 > - **逃避宏观结构性正义** 这种技术性研究回避了国家内部与国际之间更深刻的阶级压迫、资源掠夺与[[Hegemony|文化霸权]]等根本性的教育正义（educational justice）问题，把追求社会平等降格为只要人人都去上学就万事大吉的表面公平。（p. 449）
 
 > [!def] [[Economic Fundamentalism|经济基要主义]]（Economic Fundamentalism）
@@ -413,7 +418,7 @@ PISA除了测试核心认知能力外，还通过庞大的[[Questionnaire|问卷
 > - **弹性劳动对性别等级的固化与加剧** 这些部门充斥着弹性用工（flexible conditions）、无保障合同与狭窄的职业晋升空间，女性虽然形式上获得了劳动准入，但性别从属与剥削结构反而被进一步加深。
 
 > [!pathways] 性别教育正义的实质反思路径
-> 真正追求性别正义的教育改革，绝不能止步于形式上的入学包容，而必须彻底反思被纳入的制度性条件（terms of inclusion），对课程内容、教学方法以及背后的宏观劳动力社会关系进行根本性的结构重组。（p. 450）
+> 真正追求性别正义的教育改革，绝不能止步于形式上的入学包容，而必须彻底反思被纳入的制度性条件（terms of [[Inclusive Education|inclusion]]），对课程内容、教学方法以及背后的宏观劳动力社会关系进行根本性的结构重组。（p. 450）
 
 > [!sub-claim] 3. 社会资本被剩余化为管理边缘化的维稳工具，将系统性排斥归咎于个体技能缺陷
 

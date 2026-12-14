@@ -7,7 +7,7 @@ title: "Argument_Arnove_2009_WorldSystems"
 argument_key: "Argument_Arnove_2009_WorldSystems"
 argument_display_title: "World-systems analysis and comparative education in the age of globalization"
 argument_kind: "book-chapter"
-argument_related_count: 61
+argument_related_count: 63
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -40,10 +40,10 @@ related_concepts:
   - "[[State Educational Sovereignty]]"
   - "[[Neoliberalism]]"
   - "[[Enlightenment]]"
+  - "[[Shadow State]]"
   - "[[Document]]"
   - "[[Rich and Thick Description]]"
   - "[[Paradigm]]"
-  - "[[Shadow State]]"
   - "[[Liberalization]]"
   - "[[School Vouchers]]"
   - "[[School Choice]]"
@@ -58,9 +58,11 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Alienation]]"
   - "[[Analytical Stance]]"
+  - "[[Social Economy]]"
   - "[[Class Size]]"
   - "[[Falsification]]"
   - "[[Popular Education]]"
+  - "[[Multiculturalism]]"
   - "[[Epistemology]]"
 related_theories:
   - "[[World-Systems Theory]]"
@@ -105,7 +107,7 @@ sources:
 part_of: "[[books/Cowen(Ed.)_2009_Springer/Cowen(Ed.)_2009_Springer|Cowen(Ed.)_2009_Springer]]"
 status: draft
 created: 2026-09-29
-updated: 2026-11-20
+updated: 2026-12-14
 ---
 ---
 
@@ -132,7 +134,7 @@ updated: 2026-11-20
 > | **[[Globally Structured Agenda for Education\|全球结构化教育议程]]**<br>[[Roger Dale\|罗杰·戴尔]]（Roger Dale） | 批判新制度主义的普世文化趋同神话，主张全球教育政策趋同源于世界资本主义体系的内在矛盾，通过借用、强加与附带条件等多元机制自上而下结构化塑造。（p.110） |
 
 > [!warrant]- 理论如何支撑论证
-> 作者首先通过对质新制度主义与政治现实主义两大流派，确立了世界体系分析在解释全球教育扩张与不平等分层上的互补价值；接着引入全球化[[Time-Space Compression|时空压缩]]机制，说明新自由主义经贸规则与多标度治理如何削弱传统国家的教育主权；随后运用多国微观案例展示全球压力在本土的变通与抵抗，并引入影子国家概念反思非政府组织的制度处境；最后以自下而上的全球化框架指明草根社会运动争取教育正义的现实路径。（pp.101–114）
+> 作者首先通过对质新制度主义与政治现实主义两大流派，确立了世界体系分析在解释全球教育扩张与不平等分层上的互补价值；接着引入全球化[[Time-Space Compression|时空压缩]]机制，说明新自由主义经贸规则与多标度治理如何削弱传统国家的教育主权；随后运用多国微观案例展示全球压力在本土的变通与抵抗，并引入[[Shadow State|影子国家]]概念反思非政府组织的制度处境；最后以[[Globalization from Below|自下而上的全球化]]框架指明草根社会运动争取教育正义的现实路径。（pp.101–114）
 
 ---
 
@@ -244,7 +246,7 @@ updated: 2026-11-20
 > [!critique-method] 非政府组织承接公共服务外包的制度困境（Sutton & Arnove, 2004; Kamat, 2004; pp.111–112）
 > - **国家公共主体地位的削弱** 国际援助方认为受援国政府官僚腐败低效，普遍绕过国家部门，直接出资委托非政府组织提供基础教育；这种做法使国家丧失了统筹公共教育与颁发文凭的核心权威，导致[[National Education|国民教育]]体系支离破碎。
 > - **民间组织独立性与道德权威的流失** 当非政府组织变成政府和援助方的合同承包商时，其工作必须严格迎合出资方的考核指标；这种公共利益的私有化使民间组织丧失了植根基层的[[Analytical Stance\|批判立场]]，甚至演变成滋生裙带关系与官僚作风的影子国家。
-> - **巴勒斯坦幼儿教育实证印证** 克里斯蒂娜（Christina, 2001, 2006）在约旦河西岸的[[Cohort Study\|追踪研究]]证实，模范非政府组织深陷于西方捐助者的儿童中心指标、自治政府的政治控制与本土社区的伊斯兰文化诉求之间，展现出第三部门在多重权力撕扯下的被动处境。
+> - **巴勒斯坦幼儿教育实证印证** 克里斯蒂娜（Christina, 2001, 2006）在约旦河西岸的[[Cohort Study\|追踪研究]]证实，模范非政府组织深陷于西方捐助者的儿童中心指标、自治政府的政治控制与本土社区的伊斯兰文化诉求之间，展现出[[Social Economy|第三部门]]在多重权力撕扯下的被动处境。
 
 ---
 
@@ -276,7 +278,7 @@ updated: 2026-11-20
 > | 发起与推进方位（垂直轴） | 经济目标取向（水平轴左侧） | 政治与文化正义取向（水平轴右侧） |
 > |---|---|---|
 > | **自上而下（Top-down）<br>官方主导的全球化** | **主流新自由主义议程** 私有化、教育券、权力下放与高利害标准化测验，旨在生产适应全球资本积累的劳动力。（p.113） | **国家整合与秩序维护** 官方主导的国家认同仪式、统一公民教育与法律规约，维系统治秩序的政治合法性。（pp.108, 113） |
-> | **自下而上（Bottom-up）<br>草根推动的全球化** | **基层社区合作互助** 社区自主组织的非正规技能互助、[[Popular Education\|民众教育]]网络以及抵御外部资本掠夺的合作社生计培训。（pp.106, 113） | **跨国社会正义与权利运动** 原住民教育主权捍卫、女性主义网络、难民受教育权保障、反歧视多元文化教学法及全球民主倡议。（pp.113–114） |
+> | **自下而上（Bottom-up）<br>草根推动的全球化** | **基层社区合作互助** 社区自主组织的非正规技能互助、[[Popular Education\|民众教育]]网络以及抵御外部资本掠夺的合作社生计培训。（pp.106, 113） | **跨国社会正义与权利运动** 原住民教育主权捍卫、女性主义网络、难民受教育权保障、反歧视[[Multiculturalism\|多元文化]]教学法及全球民主倡议。（pp.113–114） |
 
 > [!chain-link] 自下而上全球化社会运动的形成机制
 > - **前提：跨国资本转移激化生产危机** 跨国公司追逐廉价劳动力导致传统劳工失业与工会受挫，沃勒斯坦诊断为资本主义历史体系的终极危机。（pp.113–114）

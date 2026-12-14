@@ -11,15 +11,15 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: 教育部
 confidence: medium
 status: draft
 created: '2026-05-17'
-updated: 2026-11-19
+updated: 2026-12-14
 tags:
   - region/china
   - level/k12
@@ -29,12 +29,14 @@ related_concepts:
   - "[[Student-Teacher Relationship]]"
   - "[[Examination-Oriented Education]]"
   - "[[Learner Autonomy]]"
+  - "[[Student Attitude]]"
   - "[[Official Knowledge]]"
   - "[[Praxis]]"
   - "[[Paradigm]]"
   - "[[Chinese Learner]]"
   - "[[Rote Learning]]"
   - "[[Cultural Hierarchy]]"
+  - "[[Multiculturalism]]"
   - "[[Cultural Disembedding]]"
   - "[[Alienation]]"
 related_theories:
@@ -64,7 +66,7 @@ related_arguments:
 > 《基础教育课程改革纲要（试行）》宣告了全国基础教育从“双基”知识传授向“[[Quality Education\|素质教育]]”与学生中心教学的根本转向，旨在构建开放、积极、互动的学习环境与更平等的[[Student-Teacher Relationship\|师生关系]][[Argument_Ryan_2010_ChineseLearner\|(Ryan, 2010, pp. 54–55)]]。
 
 > [!policy-design] 政策设计
-> - **目标** 摆脱[[Examination-Oriented Education\|应试教育]]取向，培育学生的创新精神、实践能力与[[Learner Autonomy\|自主学习]]态度，实现从知识灌输到综合素质发展的跨越[[Argument_Ryan_2010_ChineseLearner\|(Ryan, 2010, p. 54)]]。
+> - **目标** 摆脱[[Examination-Oriented Education\|应试教育]]取向，培育学生的创新精神、实践能力与[[Learner Autonomy\|自主学习]][[Student Attitude|态度]]，实现从知识灌输到综合素质发展的跨越[[Argument_Ryan_2010_ChineseLearner\|(Ryan, 2010, p. 54)]]。
 > - **对象** 覆盖全国中小学校、教师、学生及教科书编写出版体系[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 65)]]。
 > - **工具** 国家课程标准、分层与国家/地方/学校三级课程管理、教科书审定制度、多元评价与教师专业发展培训。
 > - **约束方式** 采取中央顶层设计、大城市先行试点、偏远地区跟进推行以及跨国合作交流等混合推进机制[[Argument_Ryan_2010_ChineseLearner\|(Ryan, 2010, pp. 53–55)]]。
@@ -134,7 +136,7 @@ related_arguments:
 > > - **提倡传统复兴立场（如 Yip, 2006）** 认为应从《论语》等传统智慧中汲取力量推进教育复兴[[Argument_Ryan_2010_ChineseLearner\|(Ryan, 2010, p. 56)]]。
 > > - **激进批判传统立场（如 Yip, 2006）** 主张否定与清除传统儒学中的封建糟粕[[Argument_Ryan_2010_ChineseLearner\|(Ryan, 2010, p. 56)]]。
 >
-> > [!axis] 争议二｜[[Official Knowledge\|官方知识]]垄断 vs 多元文化现实
+> > [!axis] 争议二｜[[Official Knowledge\|官方知识]]垄断 vs [[Multiculturalism|多元文化]]现实
 > > 讨论 2001 纲要指导下的教科书编写是否陷入了汉族中心主义与单一文化灌输。
 > >
 > > - **[[Argument_Yu_2024_CE\|Yu and Zhao (2024, p. 71)]]** 揭示基于 2001 纲要出台的必修教材将儒学塑造成正统“[[Official Knowledge\|官方知识]]”，反而在少数民族与信教学生中引发了[[Cultural Disembedding\|文化脱嵌]]与[[Alienation|异化]]。

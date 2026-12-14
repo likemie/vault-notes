@@ -42,11 +42,13 @@ related_concepts:
   - "[[Structural Adjustment Programs]]"
   - "[[Champ]]"
   - "[[Rich and Thick Description]]"
+  - "[[Social Class]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Reflexivity]]"
   - "[[Objectivism]]"
   - "[[Positivism]]"
   - "[[Instrumental Rationality]]"
+  - "[[Multiculturalism]]"
   - "[[Variable]]"
 related_theories:
   - "[[Situative Perspective]]"
@@ -68,6 +70,7 @@ related_persons:
   - "[[Patricia Broadfoot]]"
   - "[[Ruth Hayhoe]]"
   - "[[Verna Masemann]]"
+  - "[[Michael Rutter]]"
   - "[[Joel Samoff]]"
   - "[[Val D. Rust]]"
   - "[[Alexandre de Rhodes]]"
@@ -86,14 +89,14 @@ part_of:
   - "[[wiki/methods/qualitative/Vertical Case Study|Vertical Case Study]]"
 status: draft
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Vavrus_2006_CICE"
 argument_key: "Argument_Vavrus_2006_CICE"
 argument_display_title: "Comparatively knowing: Making a case for the vertical case study"
 argument_kind: "journal-article"
-argument_related_count: 55
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -218,12 +221,12 @@ issuing_organization: ""
 
 > [!tension] 跨国成人扫盲：宏观普适效应宣示 vs 微观情境特异实践
 > - **宏观普适效应宣示** 联合国教科文组织《全民教育全球监测报告》（UNESCO, 2006, 第 5 章）与乐施会教育报告（K. Watkins, 2001, 第 1 章）广泛宣称女性掌握识字能力能直接降低婴儿死亡率、改善母婴健康并提高政治参与；然而各国对识字的定义与测度标准差异巨大（UNESCO, 2006, 第 6 章），单纯依赖宏观量化指标开展跨国比较容易使用缺乏真实可比性的数据。
-> - **微观情境特异实践** 布赖恩·斯特里特（Brian Street）提出[[Ideological Model of Literacy|识字的意识形态模型]]（Ideological Model），指出识字始终嵌入在特定的文化、制度与权力关系之中，其赋能潜力受到地方社会阶级与父权亲属结构的实质制约（Street, 1984）。
+> - **微观情境特异实践** 布赖恩·斯特里特（Brian Street）提出[[Ideological Model of Literacy|识字的意识形态模型]]（Ideological Model），指出识字始终嵌入在特定的文化、制度与权力关系之中，其赋能潜力受到地方[[Social Class|社会阶级]]与父权亲属结构的实质制约（Street, 1984）。
 
 > [!evidence-grid] 成人扫盲的微观人类学实证证据
 > - **尼泊尔朱尼高村的情书书写与女性能动性** 劳拉·阿亨（Laura Ahearn）的研究表明，识字技能伴随着情书书写实践的兴起，改变了年轻女性关于恋爱与婚姻选择的能动性观念，但这种转变同时受到当地父权亲属制度与阶级结构的严密约束（Ahearn, 2001）。
 > - **巴布亚新几内亚加庞村的本土宗教受纳** 唐·库利克与克里斯托弗·斯特劳德（Don Kulick & Christopher Stroud）的研究证实，村民将传教士传入的文字技能整合进传统的祈祷、忏悔与神圣话语系统，赋予识字独特的本土宗教功能，有别于西方预设的世俗启蒙（Kulick & Stroud, 1993）。
-> - **印度古吉拉特邦游牧民的防身眼镜隐喻** 卡罗琳·戴尔与阿奇纳·乔克西（Caroline Dyer & Archana Choksi）对拉巴里游牧民的考察表明，游牧民将识字比喻为防身眼镜，其动机在于防止定居商人和政府官员的经济欺诈，保护传统生计，不同于国家倡导的人力资本增值目标（Dyer & Choksi, 1998）。
+> - **印度古吉[[Michael Rutter|拉特]]邦游牧民的防身眼镜隐喻** 卡罗琳·戴尔与阿奇纳·乔克西（Caroline Dyer & Archana Choksi）对拉巴里游牧民的考察表明，游牧民将识字比喻为防身眼镜，其动机在于防止定居商人和政府官员的经济欺诈，保护传统生计，不同于国家倡导的人力资本增值目标（Dyer & Choksi, 1998）。
 > - **巴西里约热内卢的社会关系重塑** 艾伦·卢克（Allan Luke）与莱斯利·巴特利特（Lesley Bartlett）在巴西里约热内卢的识字班研究显示，边缘群体参与成人识字的核心诉求在于建立有尊严的人际连结，突破了正统经济学单一界定的人力资本工具视角（Bartlett, 2006, 2007; Luke, 1996）。
 
 > [!sub-claim] 3. 对照官方宣示与民间经验，直接揭露政策落地的断层
@@ -270,7 +273,7 @@ issuing_organization: ""
 > |---|---|---|---|
 > | **阿尔伯特·莫蒂万斯**<br>UNESCO 统计研究所 | 揭示机构统计文化弊端 | 反思客观[[Positivism\|实证主义]] | 承认还原主义统计偏好构成了重视复杂情境的根本障碍 |
 > | **伊丽莎白·金**<br>世界银行教育经济学家 | 折衷吸纳区域研究 | 经济学[[Instrumental Rationality\|工具理性]] | 将情境降格为经济决策的外部文化背景，未触及深层认识论 |
-> | **[[Ruth Hayhoe\|许美德]]**<br>CIES 前会长 / 香港教育学院 | 坚定捍卫区域研究价值 | 多元文化诠释论 | 视向非西方文明学习为革新当代教育理论的核心动力 |
+> | **[[Ruth Hayhoe\|许美德]]**<br>CIES 前会长 / 香港教育学院 | 坚定捍卫区域研究价值 | [[Multiculturalism\|多元文化]]诠释论 | 视向非西方文明学习为革新当代教育理论的核心动力 |
 > | **罗伯特·布鲁斯坦**<br>比较政治学者 / 匹兹堡大学 | 坚持学科普适推广准则 | 普遍主义实证论 | 批评区域研究过于沉溺丰富情境，无法产出能推广的通则知识 |
 
 > [!sub-claim] 2. 研究生训练须结合本土语言历史与多元方法，扎根社区现场

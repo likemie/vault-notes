@@ -11,7 +11,7 @@ title: "Argument_McPhail_2023_JCS"
 argument_key: "Argument_McPhail_2023_JCS"
 argument_display_title: "Knowledge and the New Zealand curriculum refresh"
 argument_kind: "journal-article"
-argument_related_count: 36
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -23,6 +23,7 @@ tags:
   - theory/social-realism
   - critique/curriculum
 related_concepts:
+  - "[[Instructional Design]]"
   - "[[Surface and Deep Learning]]"
   - "[[Epistemology]]"
   - "[[Recontextualization]]"
@@ -34,6 +35,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Neoliberalism]]"
   - "[[Postpositivism]]"
+  - "[[Instrumental Rationality]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Constructed Knowledge]]"
   - "[[Ways of Knowing]]"
@@ -45,6 +47,7 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Document]]"
   - "[[Big Ideas]]"
+  - "[[Multiculturalism]]"
   - "[[Artefact]]"
   - "[[Epistemic Ascent]]"
   - "[[Community of Inquiry]]"
@@ -69,7 +72,7 @@ sources:
 part_of: ''
 status: draft
 created: 2026-06-06
-updated: 2026-11-19
+updated: 2026-12-14
 year: 2023
 doi: ""
 citation_aliases:
@@ -87,7 +90,7 @@ citation_aliases:
 > - 新西兰历史课程引入了新的结构和指导原则，成为当前课程改革的原型和推动力
 > - 改革从 2021 年开始，计划于 2026 年完成，教育部人员领导由教师、学者、行业团体和毛利及太平洋岛民代表组成的专家组，采用高度公众协商的方式
 >
-> **核心问题** 在新西兰当前的课程改革中，学科知识的转向程度如何？新的理解-知道-做（UKD）结构是否有潜力促进连贯的教学设计和[[Surface and Deep Learning\|深层学习]]？
+> **核心问题** 在新西兰当前的课程改革中，学科知识的转向程度如何？新的理解-知道-做（UKD）结构是否有潜力促进连贯的[[Instructional Design|教学设计]]和[[Surface and Deep Learning\|深层学习]]？
 
 ---
 
@@ -149,7 +152,7 @@ citation_aliases:
 
 **「严格折衷主义」的传统**
 - Clark (2004) 在 2007 年课程发布前就对教育部的方法提出担忧，认为其缺乏「基本的总体中心哲学」
-- Kelly 称之为「严格折衷主义」（rigorous eclecticism）（引自 Clark, 2004, p.130）：课程借鉴了认识论差异很大的多种方法（[[Postpositivism|后实证主义]]实在论、工具理性主义、[[Postmodernism|后现代主义]]、进步主义、建构主义），这些方法之间存在潜在矛盾
+- Kelly 称之为「严格折衷主义」（rigorous eclecticism）（引自 Clark, 2004, p.130）：课程借鉴了认识论差异很大的多种方法（[[Postpositivism|后实证主义]]实在论、[[Instrumental Rationality|工具理性]]主义、[[Postmodernism|后现代主义]]、进步主义、建构主义），这些方法之间存在潜在矛盾
 - 二十年后，课程改革仍在延续这种折衷方法
 
 **新自由主义和建构主义对知识理解的改变(Lourie, 2020)**
@@ -229,7 +232,7 @@ citation_aliases:
 > - 学生可以通过将这些概念应用于具体事例来达成理解
 >
 > **数学学科**。大概念倾向于用数学知识的社会文化概念来表达，往往是在论证学习数学和统计的价值，而非指明应学习什么具体内容。例如：
-> - 「数学和统计有持续演变的历史，跨越全球数千年建构，我们在数量、数值表征、测量、维度和模式的探索中不断推进。它们继续从多种文化的思想中建构。在新西兰，我们在太平洋中的位置——及其多元文化、[[Artefact\|器物]]和知识——为数学和统计做出贡献」（Ministry of Education, May 2023b, p.5）
+> - 「数学和统计有持续演变的历史，跨越全球数千年建构，我们在数量、数值表征、测量、维度和模式的探索中不断推进。它们继续从多种文化的思想中建构。在新西兰，我们在太平洋中的位置——及其[[Multiculturalism|多元文化]]、[[Artefact\|器物]]和知识——为数学和统计做出贡献」（Ministry of Education, May 2023b, p.5）
 > - 这个大概念提到了测量和数量等核心概念，但这些概念的出现似乎只是为了说明数学知识本身的历史演变，而非为了指明课堂上应教授的具体概念和内容
 > - 更关键的是，「知道」部分的语境虽然提到了不同的文化方法，但并不包含关于数学和统计历史发展的内容——大概念与用来阐释它的内容之间存在脱节
 > - 这样的大概念几乎没有告诉教师应该教授哪些[[Knowledge-that and Know-how-to\|知其然]]，教师需要自己完成从大概念到「知道」部分应教概念的连接工作

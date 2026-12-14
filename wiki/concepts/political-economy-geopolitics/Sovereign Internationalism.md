@@ -5,7 +5,7 @@ aliases:
 summary: "Sakwa 提出的概念，指以主权平等、不干涉和制度多样性为基础的国际秩序理解。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -13,9 +13,12 @@ tags:
 - region/global
 - theme/geopolitics
 related_concepts:
+  - "[[Internationalism]]"
+  - "[[Principle of Non-Interference]]"
   - "[[Central Phenomenon]]"
   - "[[Radical Liberal Internationalism]]"
   - "[[Cosmopolitanism]]"
+  - "[[American Exceptionalism]]"
   - "[[Geopolitics]]"
   - "[[Geopolitics of Knowledge]]"
   - "[[Geopolitics of Higher Education]]"
@@ -34,11 +37,11 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-12'
-updated: 2026-10-22
+updated: 2026-12-14
 ---
 
 > [!info] 定义
-> 主权国际主义（sovereign internationalism）是 Sakwa（2023）提出的概念，指 1945 年《联合国宪章》建立的"宪章国际体系"（Charter International System）的核心理念：世界是一个多元空间，容忍文明差异和多元政治制度，尊重各国的内部政治事务不干涉原则，条件是各国遵守共同的宪章价值（如联合国公约）。这是二战结束后美国主导建立的国际秩序的最初设计理念([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 14]])。
+> 主权[[Internationalism|国际主义]]（sovereign internationalism）是 Sakwa（2023）提出的概念，指 1945 年《联合国宪章》建立的"宪章国际体系"（Charter International System）的核心理念：世界是一个多元空间，容忍文明差异和多元政治制度，尊重各国的内部政治事务[[Principle of Non-Interference|不干涉原则]]，条件是各国遵守共同的宪章价值（如联合国公约）。这是二战结束后美国主导建立的国际秩序的最初设计理念([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 14]])。
 
 > [!quote|notitle]
 > "The [[Central Phenomenon\|central idea]] of the 'Charter International System' was 'sovereign internationalism,' whereby the world was a plural space, tolerant of civilizational differences and diverse political systems."([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 14]])
@@ -60,7 +63,7 @@ updated: 2026-10-22
 ---
 
 > [!note] 概念演变
-> 随着时间推移，美国的主权国际主义在很大程度上被一种基于美国例外论的自由反多元立场取代。Sakwa（2023）将这一转变追溯为：1945 年宪章国际体系（主权国际主义）→ 冷战后"[[Radical Liberal Internationalism\|激进自由国际主义]]"（radical liberal internationalism）→ 2000 年代后英美"基于规则的秩序"（rules-based order）。Marginson 指出，这一演变反映的是美国从多元[[Cosmopolitanism|世界主义]]向单极霸权主义的[[Geopolitics|地缘政治]]立场转变([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 14]])。
+> 随着时间推移，美国的主权国际主义在很大程度上被一种基于[[American Exceptionalism|美国例外论]]的自由反多元立场取代。Sakwa（2023）将这一转变追溯为：1945 年宪章国际体系（主权国际主义）→ 冷战后"[[Radical Liberal Internationalism\|激进自由国际主义]]"（radical liberal internationalism）→ 2000 年代后英美"基于规则的秩序"（rules-based order）。Marginson 指出，这一演变反映的是美国从多元[[Cosmopolitanism|世界主义]]向单极霸权主义的[[Geopolitics|地缘政治]]立场转变([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 14]])。
 
 ---
 

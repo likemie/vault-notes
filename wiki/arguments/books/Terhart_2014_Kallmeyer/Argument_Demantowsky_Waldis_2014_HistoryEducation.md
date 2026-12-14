@@ -7,7 +7,7 @@ title: "Argument_Demantowsky_Waldis_2014_HistoryEducation"
 argument_key: "Argument_Demantowsky_Waldis_2014_HistoryEducation"
 argument_display_title: "Wirksamer Fachunterricht: Visible Learning in geschichtsdidaktischer Perspektive"
 argument_kind: "book-chapter"
-argument_related_count: 53
+argument_related_count: 54
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Paradigm]]"
   - "[[Empirische Unterrichtsforschung]]"
+  - "[[Multiculturalism]]"
   - "[[Cooperative Learning]]"
   - "[[Advance Organizers]]"
   - "[[Concept Mapping]]"
@@ -96,7 +97,7 @@ related_arguments:
 related_theories: []
 status: draft
 created: "2026-11-28"
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -222,7 +223,7 @@ updated: 2026-12-09
 > - **高水平非英语教育体系代表不足** 国际公认的十个高水平教育体系涵盖亚洲国家与荷兰等非盎格鲁-撒克逊体系（Beywl & Zierer, 2013, pp. XIV–XV; Helmke, 2013）；由于隶属教师效能[[Paradigm|范式]]的[[Empirische Unterrichtsforschung|实证教学研究]]在英语世界起步远早于其他地区，这些高水平体系在既有元分析中明显代表不足，其对效应量数值的实际影响目前因缺乏实证证据尚难定论。
 > - **单一社会内部的学制与校型差异** [[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Andreas Helmke）指出，即使在同一社会内部，不同学校体制与学校类型的运行机制也存在显著差异（Helmke, 2013）。以测定跨校、跨学制通用效应量为目标的综合研究，无法直接回答特定文化语境下的作用机制，必须衔接后续本土实证研究。
 
-> [!warrant]- 哈蒂对多元文化替代性解释的理论接口（p. 105）
+> [!warrant]- 哈蒂对[[Multiculturalism|多元文化]]替代性解释的理论接口（p. 105）
 > 哈蒂本人承认兼顾文化差异合乎教育研究对象的本性，并明确将书中的可见教学与可见学习叙事定位为“使模型契合数据、使数据契合模型的一组合理假设”，主动欢迎从多元文化视角提出替代性合理假设（Hattie, 2009, p. 248）。
 
 ---

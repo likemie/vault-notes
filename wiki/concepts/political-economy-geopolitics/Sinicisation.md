@@ -7,7 +7,7 @@ aliases:
 summary: "以汉文化传统为核心重新定义’中国性’的文化同化过程，通过语言替换、课程标准化和历史叙事重构将非汉群体纳入汉文化中心框架"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 15
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,8 +21,10 @@ related_concepts:
   - "[[Construct]]"
   - "[[Nationalism]]"
   - "[[Zhonghua Minzu]]"
+  - "[[Mimesis]]"
   - "[[Mutual Learning]]"
   - "[[Discourse]]"
+  - "[[Multiculturalism]]"
   - "[[Boarding Schools]]"
   - "[[Bilingual Education Policy]]"
 related_theories:
@@ -41,7 +43,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-21
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 > [!info] 定义
@@ -92,7 +94,7 @@ updated: 2026-11-11
 >
 > **第三步：以汉化程度评价非汉政权。** 香港教科书明确宣称清朝比元朝统治更久，因为清朝"远为更加汉化"、"[理解]汉文化的优越性"并"将汉文化融入治理"（Hong Kong-1, 14）。汉化程度成为评价非汉政权合法性的标准——越汉化越成功，越不汉化越失败。
 >
-> **第四步：将汉文化等同于"先进"。** 两套教科书（大陆和香港）均反复强调非汉精英"学习汉人方式"——包括建立国家结构、制定文官和军事政策、发展经济、创造文字——都是对汉制度的模仿。大陆教科书在叙述[[Mutual Learning|相互学习]]时，强调非汉学了重要的东西（如汉语），而汉人只学了琐碎的东西（如民族音乐和食物），且策略性地将非汉学习的叙述前置([[Argument_Xu_2024_CE\|Xu, 2024, pp.584–585]])。
+> **第四步：将汉文化等同于"先进"。** 两套教科书（大陆和香港）均反复强调非汉精英"学习汉人方式"——包括建立国家结构、制定文官和军事政策、发展经济、创造文字——都是对汉制度的[[Mimesis|模仿]]。大陆教科书在叙述[[Mutual Learning|相互学习]]时，强调非汉学了重要的东西（如汉语），而汉人只学了琐碎的东西（如民族音乐和食物），且策略性地将非汉学习的叙述前置([[Argument_Xu_2024_CE\|Xu, 2024, pp.584–585]])。
 >
 > 与大陆教科书相比，香港教科书中的汉化叙事更直接、更频繁地正面使用"同化""汉化"等术语——大陆教科书更谨慎地避免直接宣扬汉文化优越性，但通过叙述内容的权重分配（强调非汉学习汉、淡化汉学习非汉）传递了同样的等级信息。
 
@@ -110,7 +112,7 @@ updated: 2026-11-11
 > [!warning|notitle]
 > 西方话语与中共的非意图合谋
 >
-> [[Argument_Bulag_2024_CE\|Bulag (2024, p.112)]]进一步指出了一个悖论性的趋同：西方学者以"包容性多元文化主义"为名将民族（minzu）降格为族群（zuqun），虽然出发点是反殖民批评，但实质上与中共拆除中国多民族宪法框架的努力产生了合谋效应。[[Settler Colonialism\|定居殖民主义]]／土著性（Settler Colonialism／indigeneity）框架虽然有力地批判了中国的主权政治，却并不呼吁少数民族的自决权，这实际上呼应了阿尔伯茨（Alberts, 2015）所说的"土著自决被重新概念化为国家内部的自治"的逻辑([[Argument_Bulag_2024_CE\|Bulag, 2024, p.100]])。
+> [[Argument_Bulag_2024_CE\|Bulag (2024, p.112)]]进一步指出了一个悖论性的趋同：西方学者以"包容性[[Multiculturalism|多元文化主义]]"为名将民族（minzu）降格为族群（zuqun），虽然出发点是反殖民批评，但实质上与中共拆除中国多民族宪法框架的努力产生了合谋效应。[[Settler Colonialism\|定居殖民主义]]／土著性（Settler Colonialism／indigeneity）框架虽然有力地批判了中国的主权政治，却并不呼吁少数民族的自决权，这实际上呼应了阿尔伯茨（Alberts, 2015）所说的"土著自决被重新概念化为国家内部的自治"的逻辑([[Argument_Bulag_2024_CE\|Bulag, 2024, p.100]])。
 
 > [!example] 相关案例
 > - 新疆"再教育营"中强制学习儒家经典和普通话([[Argument_Yu_2024_CE\|Yu & Zhao, 2024, p.64]])

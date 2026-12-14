@@ -10,7 +10,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 23
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Grandes Ecoles]]"
   - "[[International Education]]"
   - "[[Academicity]]"
+  - "[[Multiculturalism]]"
   - "[[Study Abroad]]"
   - "[[Internationalization of Higher Education]]"
   - "[[International Branch Campus]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-25
+updated: 2026-12-14
 ---
 
 ---
@@ -98,7 +99,7 @@ updated: 2026-11-25
 > - **最高决策机构（分校理事会）** 由厦门[[Grandes Ecoles|大学校]]方领导、马来西亚在地政商界贤达与[[International Education|国际教育]]专家共同组成，负责审定重大发展战略、财务预算与学科布局。
 > - **执行管理团队（校长与行政团队）** 由厦门大学选派资深学者出任分校校长与管理骨干，协同本土专业行政团队，负责日常教学运行与法务合规。
 > - **学术委员会与质量保证机构** 设立独立的学术委员会，对接马来西亚[[Academicity|学术资格]]鉴定机构（Malaysian Qualifications Agency, MQA）与中国教育部学位认证中心双重标准。
-> - **多元文化师生社群** 汇聚来自中国本土的公派骨干师资、国际全球招聘学者与多国[[Study Abroad|留学]]生，构建跨文化包容共生的大学社区。
+> - **[[Multiculturalism|多元文化]]师生社群** 汇聚来自中国本土的公派骨干师资、国际全球招聘学者与多国[[Study Abroad|留学]]生，构建跨文化包容共生的大学社区。
 
 > [!pathways] 业务运行机制
 > - **全英文国际化课程体系与双重互认** 所有专业课程均采用全英文授课，教学大纲严格对接国际专业认证标准，毕业证书与学位由厦门大学本部统一颁授并获国际通认。

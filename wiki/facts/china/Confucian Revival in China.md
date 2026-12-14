@@ -10,7 +10,7 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -18,7 +18,7 @@ issuing_organization: ''
 confidence: high
 status: active
 created: '2026-05-21'
-updated: 2026-12-13
+updated: 2026-12-14
 tags:
   - region/china
   - theme/confucianism
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Cultural Disembedding]]"
   - "[[Official Knowledge]]"
   - "[[Reflexivity]]"
+  - "[[Multiculturalism]]"
   - "[[Cosmopolitanism]]"
   - "[[Sinicisation]]"
 related_theories: []
@@ -113,7 +114,7 @@ related_arguments:
 > [!stat-cards]- 核心数据
 > - **1980s** （1980 年代末） 儒家复兴萌芽。
 > - **217** （册） 写入儒家正统叙事的基础教育必修教材[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024)]]。
-> - **86%** 的受访少数民族学生将儒家视为多元文化之一而非唯一核心[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024)]]。
+> - **86%** 的受访少数民族学生将儒家视为[[Multiculturalism|多元文化]]之一而非唯一核心[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024)]]。
 
 ---
 

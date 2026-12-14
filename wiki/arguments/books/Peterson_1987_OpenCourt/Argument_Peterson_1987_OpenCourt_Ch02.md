@@ -10,10 +10,10 @@ title: "Argument_Peterson_1987_OpenCourt_Ch02"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch02"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch02"
 argument_kind: "book-chapter"
-argument_related_count: 40
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 51
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges"
 publication_place: "La Salle, IL"
 publisher: "Open Court Publishing Company"
@@ -31,11 +31,13 @@ tags:
 related_concepts:
   - "[[International Baccalaureate]]"
   - "[[International Schools]]"
+  - "[[Internationalism]]"
   - "[[Research Problem]]"
   - "[[Theory of Knowledge]]"
   - "[[Praxis]]"
   - "[[General Education]]"
   - "[[Student Mobility]]"
+  - "[[Social Economy]]"
   - "[[Transnational Education]]"
   - "[[Advanced Placement Program]]"
   - "[[International Education]]"
@@ -43,10 +45,14 @@ related_concepts:
   - "[[Source of Knowledge]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Grandes Ecoles]]"
+  - "[[Higher Education Access]]"
+  - "[[Student Attitude]]"
   - "[[Areas of Knowledge]]"
   - "[[Scientific Method]]"
   - "[[Epistemology]]"
+  - "[[Judgment of Taste]]"
   - "[[Rationalism in International Relations]]"
+  - "[[Curricular Form]]"
   - "[[Knowledge Questions]]"
   - "[[Open-Mindedness]]"
   - "[[Predictive Validity]]"
@@ -59,19 +65,24 @@ related_methods:
   - "[[Fieldwork]]"
 related_instruments: []
 related_persons:
+  - "[[Johann Wolfgang von Goethe]]"
   - "[[Bob Leach]]"
   - "[[John Goormaghtigh]]"
   - "[[Alec Peterson]]"
+  - "[[Edmund Burke]]"
   - "[[Max Planck]]"
+  - "[[Ralph W. Tyler]]"
   - "[[Gerard Renaud]]"
 related_facts:
   - "[[International Schools Examination Syndicate]]"
   - "[[International School of Geneva]]"
   - "[[International Schools Association]]"
+  - "[[European Education]]"
   - "[[UNESCO]]"
   - "[[EU]]"
-  - "[[Global Campaign for Education]]"
+  - "[[Council of Europe]]"
   - "[[Oxford Council of Europe Studies in Curriculum and Examinations]]"
+  - "[[Gymnasium]]"
   - "[[OECD]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt]]"
@@ -80,12 +91,12 @@ sources:
 part_of: "[[Argument_Peterson_1987_OpenCourt]]"
 status: draft
 created: 2026-08-17
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 ---
 
 > [!claim] 核心主旨
-> [[International Baccalaureate\|国际文凭]]（International Baccalaureate，IB）的创立是一项分布式制度创新，经过了战后[[International Schools\|国际学校]]需求、日内瓦教师合作、独立考试组织、跨国课程设计、学校与家庭试验及大学有限承认等环节。课程、考试、组织、资金、学校参与和大学承认共同把国际主义理想转化为制度事实（pp. 15–31）。
+> [[International Baccalaureate\|国际文凭]]（International Baccalaureate，IB）的创立是一项分布式制度创新，经过了战后[[International Schools\|国际学校]]需求、日内瓦教师合作、独立考试组织、跨国课程设计、学校与家庭试验及大学有限承认等环节。课程、考试、组织、资金、学校参与和大学承认共同把[[Internationalism|国际主义]]理想转化为制度事实（pp. 15–31）。
 
 > [!phase] 本章讲述的故事
 > 故事从 1925 年一份没有得到回应的国际毕业会考[[Questionnaire\|问卷]]开始。战后国际学校扩张和大学入学竞争，使旧设想成为实际需要；1960 年代初，日内瓦教师从历史和社会[[Research Problem|研究难题]]发动课程合作，随后建立[[International Schools Examination Syndicate\|国际学校考试辛迪加]]（International Schools Examination Syndicate，ISES）、取得基金资助并扩大跨国治理。课程改革者在各国传统之间形成六学科、双语和[[Theory of Knowledge|知识论]]（[[Theory of Knowledge]]，TOK）方案，九所学校愿意承担试验风险。1967 年塞夫尔会议再把课程方案、考试原则、学校批准和大学有限承认组合成六年试验，最终使 29 名学生在 1970 年用正式 IB 成绩申请大学（pp. 15–31）。
@@ -138,7 +149,7 @@ updated: 2026-11-11
 > - **董事会推动资格问题进入正式讨论** 建校不到一年，董事会便指示校长 Paul Meyhoffer 调查建立国际毕业会考的可能性。资格设想因此与现代国际学校几乎同时出现（p. 15）。
 
 > [!case] 1925 年[[Questionnaire\|问卷]]已经提出课程原则，却没有形成行动网络
-> - **方案名称与征询范围** Paul Meyhoffer 把拟议资格称为国际成熟证书（maturité internationale），并向 17 位欧洲教育改革运动领袖发出[[Questionnaire\|问卷]]。收件人包括法国的阿尔贝·托马（Albert Thomas）、瑞士的爱德华·克拉帕雷德（Édouard Claparède）和英国贝德尔斯学校的约翰·H·巴德利（J. H. Badley），名单没有欧洲以外的参与者。
+> - **方案名称与征询范围** Paul Meyhoffer 把拟议资格称为国际成熟证书（maturité internationale），并向 17 位[[European Education|欧洲教育]]改革运动领袖发出[[Questionnaire\|问卷]]。收件人包括法国的阿尔贝·托马（Albert Thomas）、瑞士的爱德华·克拉帕雷德（Édouard Claparède）和英国贝德尔斯学校的约翰·H·巴德利（J. H. Badley），名单没有欧洲以外的参与者。
 > - **问题已经触及后来课程设计的核心** 问卷询问通识教育与专门教育的关系。四十年后设计 IB 课程时，学科广度、大学专业准备和学生选科之间的平衡仍是主要问题。
 > - **回应和后续执行均未留下记录** 原书没有发现收件人的回复，也没有记录委员会、试验学校、大学协商或持续经费。设想很可能激发过战后理想主义者的想象，却没有形成能够继续工作的组织链条（p. 15）。
 
@@ -146,7 +157,7 @@ updated: 2026-11-11
 > - **法国通道** 法国侨民及法语家庭主要进入海外法国中学，按照法国课程参加法国中学毕业会考，并沿既定渠道升入法国大学。这些学校具有清晰的国家属性。
 > - **英国通道** 英国殖民地和南美等地的英语家庭可以使用英国学校及剑桥海外普通教育证书考试。英国海外学校获得的政府支持少于法国体系，却仍能提供本国考试通道。
 > - **美国通道** 美国学生在高中毕业文凭之外，需要时使用美国大学入学考试委员会的测验。美国国务院对海外学校的支持以提供美国教育为条件，制度目标并未指向国际共同课程。
-> - **德国与意大利通道** 数量较少的歌德学院或莱奥纳多学院服务德国与意大利侨民。跨国家庭由此被分别纳入母国学校，共同资格还没有形成稳定的使用群体（pp. 15–16）。
+> - **德国与意大利通道** 数量较少的[[Johann Wolfgang von Goethe|歌德]]学院或莱奥纳多学院服务德国与意大利侨民。跨国家庭由此被分别纳入母国学校，共同资格还没有形成稳定的使用群体（pp. 15–16）。
 
 > [!contrast-table] 同一设想在 1925 年缺少条件，战后却逐渐成为实际需要
 >
@@ -154,7 +165,7 @@ updated: 2026-11-11
 > |---|---|---|
 > | **学校基础** | 真正的国际学校极少，Ecolint 属于孤立先例。 | 国际组织与跨国流动家庭增加，国际学校在世界多地出现，并逐步增设高中最后阶段。 |
 > | **[[Student Mobility\|学生流动]]** | 跨国升学人数有限，多数侨民家庭可继续使用母国教育通道。 | 学生国籍和预期升学国家更加分散，单一母国通道无法覆盖同一学校的全部学生。 |
-> | **大学准入** | 大学录取的学术选择性较低，家庭支付学费的能力更具决定性；多数侨民家庭能够承担费用。 | 政府补贴把大学机会扩大到更广社会经济群体，申请竞争加剧，毕业或入学考试成绩成为主要筛选依据。 |
+> | **大学准入** | 大学录取的学术选择性较低，家庭支付学费的能力更具决定性；多数侨民家庭能够承担费用。 | 政府补贴把大学机会扩大到更广[[Social Economy\|社会经济]]群体，申请竞争加剧，毕业或入学考试成绩成为主要筛选依据。 |
 > | **课程要求** | 一般教育加母国学校渠道通常足以支持升学。 | 学生若要在竞争性考试中成功，必须准确学习目标国家规定的课程大纲，一所学校因此可能同时承担多套国家课程。 |
 > | **行动联盟** | 没有足够的学校、家庭、大学或跨国组织共同承担开发成本。 | 多所国际学校开始反复遭遇相同问题，学校协会、教师网络和大学承认协商才可能形成（pp. 15–17）。 |
 
@@ -176,7 +187,7 @@ updated: 2026-11-11
 > - **1962：社会研究会议首次明确使用 [[International Baccalaureate]] 名称** Bob Leach 领导 Ecolint 社会研究教师召开小型会议，把国际学校的具体课程问题写进以国际毕业会考为目标的工作议程。理念由此进入有主题、经费、工作论文和外部观察者的课程开发阶段（pp. 17–18）。
 
 > [!case] 日内瓦国际学校物理课的四轨分班使共同资格成为实际需要
-> - **一门学科被拆成四套课程** 高级物理学生分别准备瑞士联邦成熟证书、英国普通教育证书高级程度考试（General Certificate of Education Advanced Level，[[Global Campaign for Education|GCE]] A-level）、法国 baccalauréat 和美国大学理事会[[Advanced Placement Program\|大学先修课程]]（[[Advanced Placement Program\|Advanced Placement]]，AP）。四个小组学习不同大纲，却都由同一所学校提供教学。
+> - **一门学科被拆成四套课程** 高级物理学生分别准备瑞士联邦成熟证书、英国普通教育证书高级程度考试（General Certificate of Education Advanced Level，GCE A-level）、法国 baccalauréat 和美国大学理事会[[Advanced Placement Program\|大学先修课程]]（[[Advanced Placement Program\|Advanced Placement]]，AP）。四个小组学习不同大纲，却都由同一所学校提供教学。
 > - **资源浪费转化为共同课程压力** 小班重复占用教师和课时。若其他学科采用同样办法，国际学校越扩展高中课程，重复配置的成本越高。
 > - **国家分轨削弱学校的国际性质** 学生被预期升学国家重新分组，人数较少、无法形成独立课程轨道的国籍群体只能自行适应。语言课程还面临翻译问题，社会研究则带有国家叙事偏向。
 > - **资格问题进入日常教学** 共同考试的意义已经超出国际主义象征。它需要减少课程重复、避免国籍分隔，并让没有强大母国教育通道的学生获得公平的大学准备（pp. 16–17）。
@@ -259,7 +270,7 @@ updated: 2026-11-11
 > [!event-context] 牛津大学进入项目以前已经积累课程改革与比较研究能力
 > - **英国高中课程改革提供共同问题** [[Alec Peterson\|亚历克·皮特森]]（Alec Peterson）除参与大西洋学院外，还领导牛津大学教育系研究英国高中最后阶段。1960 年报告 *Arts and Science Sides in the Sixth Form* 批评英国课程过度专门化和文理分裂，销量超过 3,000 册。
 > - **国内讨论规模大却长期无果** 1960 年 10 月至 1961 年 4 月，牛津举行三次会议，汇集 300 多名中学与大学教师讨论改革。原书回顾，这些会议开启了此后约二十五年仍未取得成果的全国讨论。国际项目因规模较小，反而可能提供实际试验空间。
-> - **欧洲比较研究提供课程与考试资料** 牛津与欧洲委员会合作开展[[Oxford Council of Europe Studies in Curriculum and Examinations\|牛津—欧洲委员会课程与考试研究]]（Oxford Council of Europe Studies in Curriculum and Examinations，OCESCE），由威廉·霍尔斯（W. D. Halls）负责比较成员国高中课程和考试。Halls 随后成为 ISES／IBO 的主要顾问。
+> - **欧洲比较研究提供课程与考试资料** 牛津与[[Council of Europe|欧洲委员会]]合作开展[[Oxford Council of Europe Studies in Curriculum and Examinations\|牛津—欧洲委员会课程与考试研究]]（Oxford Council of Europe Studies in Curriculum and Examinations，OCESCE），由威廉·霍尔斯（W. D. Halls）负责比较成员国高中课程和考试。Halls 随后成为 ISES／IBO 的主要顾问。
 > - **1964 年访问确认了共同资格的现实需求** 二十世纪基金资助落实后，Alec Peterson 在秋季首次到日内瓦参与更系统的可行性调查。他看到 Ecolint 没有统一教学语言，高中生即使学习物理也被分成四套国家课程。牛津的课程改革与比较教育研究由此获得明确的国际应用场景（pp. 21–22）。
 
 > [!case] 福特基金对联合国国际学校的投入打开了跨大西洋联盟
@@ -276,7 +287,7 @@ updated: 2026-11-11
 
 > [!case] 凌晨谈话把组织失灵转化为全职领导安排
 > - **一次行政会议暴露兼职治理上限** 一场令人挫折的会议结束后，Desmond Cole、Harlan Hanson and Alec Peterson 于凌晨一点在日内瓦 Café de Remor 外继续讨论。三人判断，项目若没有人全职承担，就无法真正启动。
-> - **现成的学术休假仍受教学承诺限制** Alec Peterson 即将获得学术休假，愿意承担项目，却已经答应前往加州大学伯克利分校教学。Harlan Hanson 随即与伯克利教育学院重新协调，把教学压缩到 1967 年夏季一个学期。
+> - **现成的学术休假仍受教学承诺限制** Alec Peterson 即将获得学术休假，愿意承担项目，却已经答应前往加州大学[[Edmund Burke|伯克]]利分校教学。Harlan Hanson 随即与伯克利教育学院重新协调，把教学压缩到 1967 年夏季一个学期。
 > - **时间重排创造近一年执行窗口** Alec Peterson 在牛津剩余的全职任务只有 1966 年 10 月至 12 月初的八周学期。新的安排使他能够获得接近一年的时间启动 IB，先兼职担任负责人，随后进入全职阶段。
 > - **牛津介入存在两种叙事** Martin Mayer 把 1966 年的变化描述为牛津接管项目；Alec Peterson 的回忆强调合作救援。两种表述共同指向同一组织事实：执行中心开始从日内瓦兼职委员会转向拥有大学行政支持的全职领导（p. 23）。
 
@@ -318,9 +329,9 @@ updated: 2026-11-11
 > - **赫尔穆特·贝克尔（Hellmut Becker）连接联邦德国改革网络** Hellmut Becker 时任[[Max Planck|马克斯·普朗克]]研究所主任，后来出任德国教育委员会主席，是联邦德国课程改革的重要领导者。
 > - **共同动机超出流动学生服务** Alec Peterson、Jean Capelle and Hellmut Becker 在巴黎讨论时确认，三人都希望借 IB 实际检验本国推进缓慢的改革建议。设计一套小规模新课程，再以运行结果证明价值，比直接改变庞大国家课程更有行动空间（p. 25）。
 
-> [!case] 基金会顾问为改革路线补入高等教育准入与课程评价视角
+> [!case] 基金会顾问为改革路线补入[[Higher Education Access|高等教育准入]]与课程评价视角
 > - **弗兰克·鲍尔斯（Frank Bowles）提供大学准入研究经验** Frank Bowles 刚为 UNESCO 主持一项大规模高等教育准入研究，能够检验改革课程是否可能被大学理解和接受。
-> - **拉尔夫·泰勒（Ralph Tyler）强化实地试验取向** Ralph Tyler and Frank Bowles 受福特基金委任为顾问，支持把尚未证实的课程方案放入有边界的实际试验，以实施和升学结果判断可行性。
+> - **[[Ralph W. Tyler|拉尔夫·泰勒]]（Ralph Tyler）强化实地试验取向** Ralph Tyler and Frank Bowles 受福特基金委任为顾问，支持把尚未证实的课程方案放入有边界的实际试验，以实施和升学结果判断可行性。
 > - **改革路线仍受资格功能约束** 顾问支持课程创新，也要求方案能够形成入学资格。IB 无法只展示新颖教学理念，还要建立考试、学校参与和大学承认之间的可验证联系（pp. 25–26）。
 
 > [!index-table] 1966–1967 年理事会扩员形成更广泛的改革与承认网络
@@ -329,7 +340,7 @@ updated: 2026-11-11
 > |---|---|---|
 > | **安德伦博士（Dr Andren）** | 斯德哥尔摩大学校长 | 瑞典大学体系 |
 > | **穆罕默德·法西（Mohammed El Fasi）** | 摩洛哥各大学校长 | 北非高等教育体系 |
-> | **海因茨·菲舍尔-沃尔珀特（Heinz Fischer-Wollpert）** | 法兰克福歌德文理中学校长 | 联邦德国中学网络 |
+> | **海因茨·菲舍尔-沃尔珀特（Heinz Fischer-Wollpert）** | 法兰克福歌德[[Gymnasium\|文理中学]]校长 | 联邦德国中学网络 |
 > | **汉基勋爵（Lord Hankey）** | 英国前驻[[OECD\|经济合作与发展组织]]大使 | 英国外交与国际组织网络 |
 > | **森特扎·卡朱比（Senteza Kajubi）** | 马凯雷雷大学教育研究所主任 | 东非教师教育与大学网络 |
 > | **查尔斯·萨阿德（Charles Sa'd）** | 贝鲁特舒埃法特国民学院校长 | 中东学校网络 |
@@ -346,7 +357,7 @@ updated: 2026-11-11
 ### 首批试验学校网络形成（1966–1967）
 
 > [!claim] 首批试验网络依靠校长承诺，把尚未获普遍承认的课程带入真实学校
-> 1967 年塞夫尔会议需要看到一组地理分散、愿意教授新课程并让学生参加试验考试的学校。潜在学校名单本身不足以证明可行性，每所学校还要协调改革型教师、持怀疑态度的同事、熟悉国家考试的家长和承担最终责任的校长。Alec Peterson 通过跨洲巡访把九所学校组织成首批试验网络；它们共同提供不同语言、课程传统、地区和升学方向下的实施环境（pp. 26–27）。
+> 1967 年塞夫尔会议需要看到一组地理分散、愿意教授新课程并让学生参加试验考试的学校。潜在学校名单本身不足以证明可行性，每所学校还要协调改革型教师、持怀疑[[Student Attitude|态度]]的同事、熟悉国家考试的家长和承担最终责任的校长。Alec Peterson 通过跨洲巡访把九所学校组织成首批试验网络；它们共同提供不同语言、课程传统、地区和升学方向下的实施环境（pp. 26–27）。
 
 > [!timeline] 从候选名单到可以提交会议的九校网络
 > - **前期调查：Martin Mayer 标出潜在学校** 二十世纪基金可行性研究已经通过学校访问识别可能参与者，为后续招募提供初步名单。
@@ -498,7 +509,7 @@ updated: 2026-11-11
 > 4. **人文科学的构成** 通过一个例子分析人文科学如何建立研究对象和解释。
 > 5. **历史知识** 考察史料、解释、视角与历史主张的根据。
 > 6. **道德与政治判断的性质和基础** 区分事实陈述、价值判断及其论证根据。
-> 7. **审美判断的性质和基础** 探索审美经验是否以及如何获得公共讨论的理由。
+> 7. **[[Judgment of Taste|审美判断]]的性质和基础** 探索审美经验是否以及如何获得公共讨论的理由。
 > 8. **意见、信仰、知识与真理** 比较不同信念状态、正当化方式和真理主张。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 3, p. 48)]]
 
 > [!boundary]- 最早期课程框架的证据边界
@@ -521,7 +532,7 @@ updated: 2026-11-11
 > | 在适合课程主题时讨论当前问题。 | 把课时变成彼此无关的时事即兴辩论（Appendix 1, pp. 221–222）。 |
 
 > [!case] 教师负责把学生提问组织成连续的探究
-> 学生应主动提出关于知识的问题，教师则承担结构设计和过程引导的主要责任，并以较广泛的阅读为基础，示范课程希望学生形成的批判性反思。教师需要具备哲学取向，无须拥有哲学学位；附录建议任教后继续参与哲学学习。课程可以由多位教师共同承担，各自贡献必须整合为一个连贯整体，并由一人对总体协调和课程形态负最终责任。另有教师指南提供课程设计建议。课程至少安排 100 个教学小时，每小时按 60 分钟计算，通常贯穿两年的文凭课程准备期（Appendix 1, p. 222）。
+> 学生应主动提出关于知识的问题，教师则承担结构设计和过程引导的主要责任，并以较广泛的阅读为基础，示范课程希望学生形成的批判性反思。教师需要具备哲学取向，无须拥有哲学学位；附录建议任教后继续参与哲学学习。课程可以由多位教师共同承担，各自贡献必须整合为一个连贯整体，并由一人对总体协调和[[Curricular Form|课程形态]]负最终责任。另有教师指南提供课程设计建议。课程至少安排 100 个教学小时，每小时按 60 分钟计算，通常贯穿两年的文凭课程准备期（Appendix 1, p. 222）。
 
 > [!index-table] 四项目标与五项表现标准
 >

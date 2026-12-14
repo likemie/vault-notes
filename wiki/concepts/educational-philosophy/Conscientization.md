@@ -8,7 +8,7 @@ aliases:
 summary: "由保罗·弗莱雷提出的解放教育学核心构念，指受压迫者在提问式对话中觉察自身处境与权力支配结构，并将批判性反思与改造现实的行动融汇为反思实践的认识论深化过程。"
 type: concept
 domain: "educational-philosophy"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -26,7 +26,9 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Representational Knowledge]]"
   - "[[Verbalism]]"
+  - "[[Social Economy]]"
   - "[[Reflective Thinking]]"
+  - "[[Social Class]]"
   - "[[Banking Model of Education]]"
   - "[[Decodification]]"
   - "[[Generative Themes]]"
@@ -67,7 +69,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-07-25
-updated: 2026-11-14
+updated: 2026-12-14
 ---
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-11-14
 > *One central theme of Freire’s pedagogy is what he calls conscientização or critical consciousness. Conscientização is not only the act of becoming aware of one’s position in the oppressed society, but it is also the means to praxis...*
 
 > [!boundary]- 概念边界
-> - 不等于 一般的心理学自我意识（Self-Awareness） 心理学自我意识聚焦个体情绪、偏好与人格特质的内省；意识化聚焦个体与群体在宏观社会经济阶级结构、权力网络与[[Hegemony|文化霸权]]中的政治定位。
+> - 不等于 一般的心理学自我意识（Self-Awareness） 心理学自我意识聚焦个体情绪、偏好与人格特质的内省；意识化聚焦个体与群体在宏观[[Social Economy|社会经济]]阶级结构、权力网络与[[Hegemony|文化霸权]]中的政治定位。
 > - 不等于 [[John Dewey|杜威]]的[[Reflective Thinking|反思性思维]]（Reflective Thinking） 杜威的探究旨在通过理性重组经验以促进个体有机生长，预设了平等的民主沟通环境；意识化直面存在压迫与沉默文化的权力现实，明确要求将反思转化为打破阶级压迫与制度不公的激进政治实践。
 > - 不等于 资产阶级国家的技术性识字扫盲 传统的功利主义扫盲旨在将劳工驯化为适应工业分工的顺从技术单元；意识化教育以“识字即读懂世界”为准则，将掌握语言文字作为掌握自我赋权与民主抵抗的武器。
 
@@ -95,7 +97,7 @@ updated: 2026-11-14
 > [!contrast-table] 概念辨析
 > | 维度 | 批判意识觉醒（Conscientization） | 杜威反思性思维（Reflective Thinking） | 自由主义国家“教化主权者”（Educating the Sovereign） |
 > |---|---|---|---|
-> | **核心指向** | 觉察社会阶级压迫结构并触发改造现实的反思实践 | 针对情境困惑展开理性反思与经验重组 | 国家自上而下灌输公民服从与工业劳动力技能 |
+> | **核心指向** | 觉察[[Social Class\|社会阶级]]压迫结构并触发改造现实的反思实践 | 针对情境困惑展开理性反思与经验重组 | 国家自上而下灌输公民服从与工业劳动力技能 |
 > | **前提预设** | 现实充满非对称权力压迫与[[Culture of Silence\|沉默文化]] | 假定社会成员能够在平等条件下开展民主协商与沟通 | 假定国家处于中立仲裁地位，教育是国家的恩庇赐予 |
 > | **知行关系** | 反思与行动不可分割，以实质改变现实为实践判准 | 偏重理智层面的概念明晰与经验连续性重建 | 强调接受既定知识存量与规训标准的被动内化 |
 > | **社会功能** | 确立工农大众历史主体性，发起反压迫解放斗争 | 促进个体在既有民主体制内的和谐生长与社会适应 | 巩固资产阶级统治合法性，平抑潜在阶级冲突 |

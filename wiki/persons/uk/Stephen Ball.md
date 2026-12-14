@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 61
+person_related_count: 63
 person_related_level: 6
 person_related_stars: "💎💎"
 person_related_color: "#fef3c7"
@@ -38,7 +38,9 @@ related_concepts:
   - "[[School Choice]]"
   - "[[Alienation]]"
   - "[[Soft Privatisation]]"
+  - "[[Global Education]]"
   - "[[Philanthrocapitalism]]"
+  - "[[Social Class]]"
   - "[[Recontextualization]]"
   - "[[Policy Mobility]]"
   - "[[Document]]"
@@ -95,7 +97,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-06
+updated: 2026-12-14
 ---
 
 ---
@@ -113,13 +115,13 @@ updated: 2026-12-06
 > - **2000 年代初** 加盟伦敦大学教育学院（IOE），任教育政策卡尔·曼海姆讲座教授；系统考察新工党政府的教育市场化与公私伙伴网络。
 > - **2003 年** 发表开创性专论 *The teacher's soul and the terrors of [[Performativity]]*，提出[[Performativity|表演性]]概念，奠定批判量化问责对教师主体性[[Alienation|异化]]研究的理论基石。
 > - **2008 年** 与德博拉·尤德尔（Deborah Youdell）合作发布全球报告《公共教育中的[[Soft Privatisation|隐性私有化]]》，正式确立内生与[[Exogenous Privatisation|外生私有化]]的双轨分析[[Paradigm|范式]]；同年发表 *Some sociologies of education*，反思教育社会学史上的治理目光转向。
-> - **2012 年** 出版 *Global Education Inc.*，系统绘制全球教育商业化、[[Philanthrocapitalism|慈善资本主义]]与跨国[[Policy Network|政策网络]]图景。
+> - **2012 年** 出版 *[[Global Education]] Inc.*，系统绘制全球教育商业化、[[Philanthrocapitalism|慈善资本主义]]与跨国[[Policy Network|政策网络]]图景。
 
 ---
 
 > [!work-line] 主要著作
 > - **1990 — *Politics and Policy Making in Education: Explorations in Policy Sociology*** 奠定批判性政策社会学分析架构，确立考察政策驱动力（Drivers）、推进工具（Instruments）与政治价值取向（Values）的三维分析视角。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 684–687)]]
-> - **1993 — *Education Markets, Choice and Social Class: The Market as a Class Strategy in the UK and the USA*** 奠定市场化批判范式，指出以市场逻辑替代国家保障是统治阶层削减公共开支并锁定优势的阶级策略。[[Argument_Olmos_Torres_2009_StateTheories|(Ball, 1993, cited in Olmos & Torres, 2009, pp. 79–80)]]
+> - **1993 — *Education Markets, Choice and [[Social Class]]: The Market as a Class Strategy in the UK and the USA*** 奠定市场化批判范式，指出以市场逻辑替代国家保障是统治阶层削减公共开支并锁定优势的阶级策略。[[Argument_Olmos_Torres_2009_StateTheories|(Ball, 1993, cited in Olmos & Torres, 2009, pp. 79–80)]]
 > - **1994 — *Education Reform: A Critical and Post-structural Approach*** 奠定政策社会学的批判框架，系统阐明政策文本在多重语境中的协商、抵抗与[[Recontextualization|再脉络化]]。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 1–2)]]
 > - **1998 — *Big policies/small world: An introduction to international perspectives in education policy*** 开拓全球教育[[Policy Mobility|政策流动]]视角，指出跨国机构提炼的宏观政策话语因其高度简约性对渴望速效改革的民族国家产生巨大吸引力。[[Argument_Beech_2009_GlobalGarden|(Ball, 1998, cited in Beech, 2009b, p. 352)]]
 > - **2000 — *What is policy? Texts, trajectories and toolboxes*** 提出政策文本（Text）与政策执行（Enactment）的经典张力，阐明去情境化的普遍政策模板无法直接推导出各国的微观实践结果。[[Argument_Beech_2009_GlobalGarden|(Ball, 2000, cited in Beech, 2009b, p. 352)]]

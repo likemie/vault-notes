@@ -7,9 +7,9 @@ aliases:
 summary: "大学教师与学生在追求学术真理、传播思想、开展科研以及自主决定教学与学业评价方式上享有的不受非学术干预的法定与制度化自主权。既是知识生产开放渗透性的基石，也是产学合作知识产权博弈、国家高教政策转译以及发展型国家战略导向的核心制度交汇点。"
 type: concept
 domain: "higher-education"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 102
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/academic-freedom
@@ -56,16 +56,18 @@ related_concepts:
   - "[[Little Science]]"
   - "[[Technology Transfer]]"
   - "[[Educational Diplomacy]]"
+  - "[[De-risking]]"
+  - "[[Research Security]]"
   - "[[Return on Investment]]"
   - "[[Performance Indicators]]"
   - "[[Cosmopolitanism]]"
   - "[[Value Neutrality]]"
+  - "[[Social Class]]"
   - "[[Alienation]]"
   - "[[Research Universities]]"
   - "[[Champ]]"
   - "[[Scientific Creativity]]"
   - "[[Neoliberalism]]"
-  - "[[Research Security]]"
   - "[[Dual Appointment]]"
   - "[[China Competence]]"
   - "[[Big Science]]"
@@ -101,6 +103,7 @@ related_facts:
   - "[[Basic Research and National Goals 1965]]"
   - "[[Bayh-Dole Act of 1980]]"
   - "[[Engineering Research Centers]]"
+  - "[[Federal Office for Economic Affairs and Export Control]]"
   - "[[ASEAN Economic Community]]"
   - "[[National Institutes of Health]]"
 related_arguments:
@@ -126,7 +129,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-26
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
@@ -257,7 +260,7 @@ updated: 2026-12-07
 > - **2022 年 — 东南亚孔子学院学术自由争议外溢与战略防范制约** [[Argument_Velasco_2022_CSJ|Velasco (2022)]] 考察中国对东南亚[[Educational Diplomacy|教育外交]]，揭示大学使命与国家战略协同的治理模式如何引发学术自由争端，并在东南亚本土高等教育系统中遭遇防范性制约。
 > - **2023 年 — 发展型国家高教治理对自由主义学术自由[[Paradigm|范式]]的制度性超越** [[Argument_Woo_2023_HEP|Woo (2023)]] 揭示，中国在跨国高教治理中打破了西方将学术自由与大学自治绝对化的治理哲学，确立了学术活动服从国家战略发展与社会稳定的替代性实践路径。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 689–690)]]
 > - **2026 年 — 结构性规训与学术自由收缩的系统批判** [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] 揭示当代学术体系中聘用零工化、门阀依附与唯量化指标对青年学者选题自由与探究时空的体制性剥夺，倡导基线财政托底与去中心化平权治理以捍卫学术自由。
-> - **2026 年 — 地缘去风险与科研安全审查对跨国学术自由的体制性挤压** [[Argument_Luo_2026_IFDCK|Luo (2026)]] 揭示德国在由深化合作转向去风险过程中，自上而下的安全审查、出口管制法规（BAFA）与穿透式法务尽调深入渗透大学日常治理，引发大学自治与国家安全防卫的深层冲突，迫使基层学者因担忧问责而产生主动回避涉外合作的“学术避险”效应。
+> - **2026 年 — 地缘[[De-risking|去风险]]与[[Research Security|科研安全]]审查对跨国学术自由的体制性挤压** [[Argument_Luo_2026_IFDCK|Luo (2026)]] 揭示德国在由深化合作转向去风险过程中，自上而下的安全审查、出口管制法规（[[Federal Office for Economic Affairs and Export Control|BAFA]]）与穿透式法务尽调深入渗透大学日常治理，引发大学自治与国家安全防卫的深层冲突，迫使基层学者因担忧问责而产生主动回避涉外合作的“学术避险”效应。
 
 ---
 
@@ -292,7 +295,7 @@ updated: 2026-12-07
 > > 争论学者应当固守狭义学科技术边界保持[[Value Neutrality|价值中立]]，还是依托客观实证面向公权力讲真话。
 > >
 > > - **学科技术中立审慎立场** 主张学者应严守学科专业边界，聚焦校内可控因素与教学参数优化，保持客观技术中立，避免卷入意识形态与宏观政治纷争。
-> > - **面向权力的社会良知立场（[[Argument_Grace_2010_NZJES|Grace, 2010]]）** 坚持将社会阶级与不平等结构置于分析核心，基于严谨实证面向执政权力讲真话，承担对公共政策与执政党派的独立民主制衡责任。
+> > - **面向权力的社会良知立场（[[Argument_Grace_2010_NZJES|Grace, 2010]]）** 坚持将[[Social Class|社会阶级]]与不平等结构置于分析核心，基于严谨实证面向执政权力讲真话，承担对公共政策与执政党派的独立民主制衡责任。
 
 > [!critique|notitle] 外部批评
 > - **资助竞争内卷[[Alienation|异化]]反噬** 阿特金森与布兰皮德（[[Argument_Atkinson_2008_TIS|Atkinson & Blanpied, 2008, p. 45]]）尖锐指出，当高校科研资助率极度走低、学者面临严苛长聘生存考核时，同行评议制度演变为避险筛选机制；学者为求生存主动退守稳妥渐进的安全项目，实质学术自由在微观实践中被异化为学术避险与文献平庸化生产。

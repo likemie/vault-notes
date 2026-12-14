@@ -5,7 +5,7 @@ aliases:
 summary: "Chen (2023) 提出的概念，政权以文化、历史和传统话语包装政治控制，替代公开的政治意识形态论证"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,14 +20,15 @@ related_concepts:
   - "[[Zhonghua Minzu]]"
   - "[[Nationalism]]"
   - "[[Sinicisation]]"
+  - "[[Multiculturalism]]"
   - "[[Filial Piety]]"
   - "[[Patriotic Education]]"
   - "[[Avatar]]"
-  - "[[Pride in Learning]]"
 related_theories:
   - "[[Governmentality]]"
 related_methods: []
-related_persons: []
+related_persons:
+  - "[[Karl Marx]]"
 related_facts:
   - "[[Citizenship and Social Development]]"
 related_arguments:
@@ -36,7 +37,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-25'
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -50,7 +51,7 @@ updated: 2026-11-11
 > - **概念边界** 政治的文化化不同于普遍的传统文化传承，其特征在于强烈的去政治化防线建构和消解政治能动性的稳压功能（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.154]]）。
 
 > [!citation-card] 关键学术表述
-> 习近平时代的中国合法性话语出现重大转型，从过去的马克思列宁主义阶级斗争话语，转向以[[Zhonghua Minzu\|中华民族]]伟大复兴和中华优秀传统文化为核心的文化-种族[[Nationalism|国族主义]]（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.139]]）。
+> 习近平时代的中国合法性话语出现重大转型，从过去的[[Karl Marx|马克思]]列宁主义阶级斗争话语，转向以[[Zhonghua Minzu\|中华民族]]伟大复兴和中华优秀传统文化为核心的文化-种族[[Nationalism|国族主义]]（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.139]]）。
 >
 > *“...signalled a decisive shift away from Marxist-Leninist class struggle towards a form of cultural-racial nationalism centered on the 'great rejuvenation of the Chinese nation' and the promotion of 'traditional Chinese culture'.”*
 
@@ -61,7 +62,7 @@ updated: 2026-11-11
 ---
 
 > [!contrast-table] 政治文化化与相关政策导向对比
-> | 比较维度 | 政治的文化化 | 显性政治意识形态教育 | 多元文化主义（通识科时代） |
+> | 比较维度 | 政治的文化化 | 显性政治意识形态教育 | [[Multiculturalism\|多元文化主义]]（通识科时代） |
 > |---|---|---|---|
 > | **课程表现形式** | 灌输儒家八德（[[Filial Piety\|孝]]、仁）、强调传统文化服务国家软实力（[[Argument_Vickers_2024_CE\|Vickers, 2024, pp.150–151]]）。 | 直接宣讲宪法主权、国家安全红线、守法义务（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.149]]）。 | 承认流变的多重身份、探讨移民社会的多元文化共生（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.150]]）。 |
 > | **核心治理逻辑** | 将顺从包装为天经地义的文化伦理，以文化归属掩盖制度性不满。 | 诉诸国家的行政与法治强制力，划定不容逾越的法律红线。 | 鼓励理性批判、多角度探究，培养参与式公民。 |
@@ -124,7 +125,7 @@ updated: 2026-11-11
 > > [!axis] 文[[Avatar\|化身]]份认同构建 vs. 政治控制的去政治化包装
 > > 争论焦点在于弘扬优秀传统文化是促进国族归属的良性教育，还是威权体制抹除政治反思的控制手段。
 > > - **[[Argument_Vickers_2024_CE\|Vickers（2024）]]** 政治的文化化是一种将政治服从伪装为文化本能的欺骗性治理，旨在消除理性公民对权力的问责能力（p.154）。
-> > - **教育局及建制评论人（2021）** 宣称[[Citizenship and Social Development\|公社科]]强调中华优秀传统文化有利于纠正通识科时期的极端个人主义，帮助学生建立健康的道德底蕴与文化[[Pride in Learning\|自豪]]感。
+> > - **教育局及建制评论人（2021）** 宣称[[Citizenship and Social Development\|公社科]]强调中华优秀传统文化有利于纠正通识科时期的极端个人主义，帮助学生建立健康的道德底蕴与文化自豪感。
 > 
 > > [!axis] 文化叙事的包容性 vs. 本质化排他性
 > > 争议聚焦于将“炎黄子孙”和“不承认香港曾为殖民地”写入必修教材是否侵蚀了香港的流变多元特质。

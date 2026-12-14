@@ -48,6 +48,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Mentorship]]"
   - "[[Geopolitics]]"
+  - "[[Multiculturalism]]"
   - "[[Global Regionalisms]]"
   - "[[Praxis]]"
   - "[[Tri Hita Karana]]"
@@ -84,14 +85,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-19
-updated: 2026-12-13
+updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Indrarajah_2026_NJCIE"
 argument_key: "Argument_Indrarajah_2026_NJCIE"
 argument_display_title: "Challenging neocoloniality in Southeast Asian higher education: Charting the ASEAN way of regionalization through a decolonial lens"
 argument_kind: "journal-article"
-argument_related_count: 54
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -294,7 +295,7 @@ issuing_organization: ""
 > [!stat-cards]- 核心数据
 > - **10%** 东南亚跨国留学生中仅有一成选择在区域内国家间流动，高教资源与人才严重外流。
 > - **30** AUN 长期局限于区域排名前三十所的高校封闭范围，难以惠及广大非精英高校。
-> - **680M** 东南亚总人口规模（人），蕴含巨大的高教内生潜能与多元文化资产。
+> - **680M** 东南亚总人口规模（人），蕴含巨大的高教内生潜能与[[Multiculturalism|多元文化]]资产。
 > - **$3T** 东南亚总体国内生产总值（Gross Domestic Product, GDP）规模（美元，全球第五大经济体），具备支撑区域独立科研与教育循环的经济底盘。
 
 ---

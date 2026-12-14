@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch17"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch17"
 argument_display_title: "“The next thousand years”"
 argument_kind: "book-chapter"
-argument_related_count: 43
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -50,6 +50,8 @@ related_concepts:
   - "[[Civic Religion]]"
   - "[[The Sublime]]"
   - "[[Competitiveness]]"
+  - "[[Multiculturalism]]"
+  - "[[Student Attitude]]"
   - "[[National Character]]"
   - "[[Grand Theory]]"
   - "[[Determinism]]"
@@ -58,6 +60,7 @@ related_concepts:
   - "[[Nationalism]]"
   - "[[Geopolitics]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[Immigrant Status]]"
 related_theories:
   - "[[Great Man Theory]]"
   - "[[Imagined Community]]"
@@ -78,6 +81,7 @@ related_persons:
   - "[[Ignatz Bubis]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
+  - "[[Karl Marx]]"
 related_facts:
   - "[[Speak Mandarin Campaign]]"
   - "[[Walser-Bubis Debate]]"
@@ -88,7 +92,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 ---
 
@@ -167,7 +171,7 @@ updated: 2026-12-07
 在过去半个世纪中，美欧等西方社会的知识精英与政治建制以多元包容为名，系统性地消解了国家文化与共同认同的正当性。
 
 > [!case] 马克龙否定法国文化与耶戈市长《费加罗报》论辩
-> 2017 年，法国总统埃马纽埃尔·马克龙（Emmanuel Macron）在公开讲话中宣称不存在单一的法国文化，法国存在着多元文化（Bastié, 2023）。这一言论在法国引发了激烈讨论。法兰西岛大区蒙特罗市市长伊夫·耶戈（Yves Jégo）随即在《费加罗报》撰文《埃马纽埃尔·马克龙与对法国文化的背弃》（Jégo, 2017），严厉批评总统的立场违背了共和国精神。
+> 2017 年，法国总统埃马纽埃尔·马克龙（Emmanuel Macron）在公开讲话中宣称不存在单一的法国文化，法国存在着[[Multiculturalism|多元文化]]（Bastié, 2023）。这一言论在法国引发了激烈讨论。法兰西岛大区蒙特罗市市长伊夫·耶戈（Yves Jégo）随即在《费加罗报》撰文《埃马纽埃尔·马克龙与对法国文化的背弃》（Jégo, 2017），严厉批评总统的立场违背了共和国精神。
 > 耶戈指出，捍卫某种共同的文化既不意味着主张某种文化的优越性，也不否认所有文化都在持续演变；放弃维护民族与共享文化的希望，其真正恶果是将整个社会迷失于唯物主义之中（p. 192）。
 
 西方左翼精英在文化维度的撤退，直接导致了经济与公共治理上的严重失序。
@@ -182,7 +186,7 @@ updated: 2026-12-07
 > | **国家防卫意愿** | 激发公民为保卫共和国自由与未来甘愿承担牺牲 | 滋生安全搭便车心理，削弱国家抵御外部威胁的意志 |
 
 > [!critique] 批判当代左翼忽视国家文化导致的商业[[Alienation|异化]]
-> 当代左翼最大的战略失误在于：他们一方面声称致力于遏制资本市场的贪婪与不平等，另一方面却对捍卫国家文化或民族认同持排斥态度；当国家从提供[[The Sublime|崇高]]公民意义的阵地上撤退时，所留下的巨大精神真空绝不会被理性的博爱所填补，而是立刻被商业消费主义所占领。人们的身份、地位与归属感退化为购买力水平，从而使社会按照财富多寡被彻底分层与固化（[[Argument_Karp_Zamiska_2025_Technological_Republic|Karp & Zamiska, 2025, pp. 192–194]]）。
+> 当代左翼最大的战略失误在于：他们一方面声称致力于遏制资本市场的贪婪与不平等，另一方面却对捍卫国家文化或民族认同持排斥[[Student Attitude|态度]]；当国家从提供[[The Sublime|崇高]]公民意义的阵地上撤退时，所留下的巨大精神真空绝不会被理性的博爱所填补，而是立刻被商业消费主义所占领。人们的身份、地位与归属感退化为购买力水平，从而使社会按照财富多寡被彻底分层与固化（[[Argument_Karp_Zamiska_2025_Technological_Republic|Karp & Zamiska, 2025, pp. 192–194]]）。
 
 国家认同的消解直接深刻影响了学术教育，并迫使大众的归属感向世俗体育部落发生转移。
 
@@ -227,7 +231,7 @@ updated: 2026-12-07
 > [!contrast-table] 历史动力理论对比：[[Great Man Theory|英雄史观]] vs 结构[[Determinism|决定论]] vs 后现代解构论
 > | 比较维度 | [[Great Man Theory\|伟人理论 / 英雄史观]] | 唯物史观 / 结构决定论 | 后现代解构主义 / 去中心论 |
 > |---|---|---|---|
-> | **代表学者** | [[Thomas Carlyle\|卡莱尔]]、[[Henry Kissinger\|基辛格]]、[[Alexander Karp\|卡普]]与[[Nicholas Zamiska\|扎米斯卡]] | 马克思、年鉴学派长时段理论 | [[Richard Sennett\|桑内特]]、[[Martha Nussbaum\|努斯鲍姆]]、福柯 |
+> | **代表学者** | [[Thomas Carlyle\|卡莱尔]]、[[Henry Kissinger\|基辛格]]、[[Alexander Karp\|卡普]]与[[Nicholas Zamiska\|扎米斯卡]] | [[Karl Marx\|马克思]]、年鉴学派长时段理论 | [[Richard Sennett\|桑内特]]、[[Martha Nussbaum\|努斯鲍姆]]、福柯 |
 > | **核心历史动力** | 极少数具备非凡意志与道德勇气的领袖与实干[[Genius\|天才]] | 宏观经济生产力、阶级斗争与地理人口结构 | 权力[[Discourse\|话语]]网络、碎片化偶然性与微观反抗 |
 > | **对领袖的定性** | 点燃时代燃料的不可或缺之闪电 | 历史必然趋势推至前台的代表 | 必须被警惕与解构的霸权象征 |
 > | **对英雄主义态度** | 尊崇卓越、气魄与实战担当 | 视为集体群众力量的派生表象 | 斥为排他性、偏狭与道德危险 |
@@ -320,7 +324,7 @@ updated: 2026-12-07
 > *I am calculating in terms of the next generation, in terms of the next hundred years, in terms of eternity. And believe you me, for the next thousand years, we will be here. It is people who calculate and think in those terms that deserve to survive.*
 
 > [!citation-card] [[Goh Report|吴庆瑞报告]]论共同价值观与国家凝聚力
-> 用外语进行世俗教育的危险之一，是面临丧失本民族传统价值观并习得西方更为虚浮风尚的风险……一个缺乏道德价值观引导的社会，在面临压力时很难指望能保持凝聚力。正是对一套共同价值观的承诺，将决定来自近代移民背景的人民在多大程度上愿意并能够捍卫他们的集体利益。（pp. 195–196）
+> 用外语进行世俗教育的危险之一，是面临丧失本民族传统价值观并习得西方更为虚浮风尚的风险……一个缺乏道德价值观引导的社会，在面临压力时很难指望能保持凝聚力。正是对一套共同价值观的承诺，将决定来自近代[[Immigrant Status|移民背景]]的人民在多大程度上愿意并能够捍卫他们的集体利益。（pp. 195–196）
 >
 > *One of the dangers of secular education in a foreign tongue is the risk of losing the traditional values of one’s own people and the acquisition of the more spurious fashions of the west... A society unguided by moral values can hardly be expected to remain cohesive under stress. It is a commitment to a common set of values that will determine the degree to which people of recent migrant origin will be willing and able to defend their collective interest.*
 

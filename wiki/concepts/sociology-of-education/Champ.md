@@ -6,10 +6,10 @@ aliases:
 summary: "Pierre Bourdieu 的核心概念，指具有相对自主性、客观位置关系网络和资本分布结构的社会空间，行动者在此依据内隐规则争夺特定资源与象征资本；亦被拓展用于分析超国家机构通过数据基础设施与可比指标建构的跨国政策场域。"
 type: concept
 domain: "sociology-of-education"
-related_count: 46
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 53
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - field-theory
   - bourdieu
@@ -22,20 +22,25 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Habitus]]"
   - "[[Grandes Ecoles]]"
+  - "[[Social Class]]"
   - "[[Cultural Capital]]"
   - "[[Tacit Knowledge]]"
   - "[[New Public Management]]"
   - "[[School Leadership]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
+  - "[[Employability]]"
+  - "[[Performance Capital]]"
+  - "[[Heterogeneity]]"
+  - "[[Cultural Barrier]]"
   - "[[Cultural Disembedding]]"
-  - "[[Habitus Divided Against Itself]]"
   - "[[Cultural Disorientation]]"
   - "[[Performance Indicators]]"
   - "[[Alienation]]"
   - "[[Visible Learning]]"
   - "[[Phronesis]]"
   - "[[European Education Space]]"
+  - "[[Educational Space]]"
   - "[[Paradigm]]"
   - "[[Determinism]]"
   - "[[Operationalization]]"
@@ -45,6 +50,7 @@ related_concepts:
   - "[[Normal School]]"
   - "[[Discourse]]"
 related_theories:
+  - "[[Institutional Isomorphism]]"
   - "[[Rational Action Theory]]"
 related_methods:
   - "[[Ethnography]]"
@@ -53,13 +59,14 @@ related_methods:
   - "[[Comparative Case Study]]"
 related_persons:
   - "[[Pierre Bourdieu]]"
+  - "[[Yajun Zheng]]"
   - "[[Sotiria Grek]]"
 related_facts:
   - "[[EU]]"
   - "[[OECD]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[PISA]]"
   - "[[European Commission]]"
-  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[International Indicators of Education Systems]]"
 related_arguments:
   - "[[Argument_Eacott_2011_JEAH]]"
@@ -72,7 +79,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-08
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -93,7 +100,7 @@ updated: 2026-12-13
 > [!boundary]- 概念边界
 > - 不等于 物理空间（Physical Space） — 场域是由资本占有状况决定的社会位置拓扑网络，物理共处（如同一所[[Grandes Ecoles|大学校]]园）不代表行动者处于相同的场域位置。
 > - 不等于 功能主义系统（Functionalist System） — 系统理论预设各部分协调维系系统均衡与既定功能；场域则强调持续的权力斗争、规则重塑与未完成的边界协商。
-> - 不等于 阶级整体（Social Class as a Whole） — 阶级描述宏观社会空间的资本分层；场域是具有局部特定游戏逻辑的相对自主子空间，特定场域中的统治者在宏观阶级结构中可能处于被支配地位（如学术场域中[[Cultural Capital|文化资本]]富足但经济资本匮乏的知识分子）。
+> - 不等于 阶级整体（[[Social Class]] as a Whole） — 阶级描述宏观社会空间的资本分层；场域是具有局部特定游戏逻辑的相对自主子空间，特定场域中的统治者在宏观阶级结构中可能处于被支配地位（如学术场域中[[Cultural Capital|文化资本]]富足但经济资本匮乏的知识分子）。
 > - 不适用于 缺乏自主性边界与特异性资本的纯粹行政指令领域。
 
 ---
@@ -143,10 +150,10 @@ updated: 2026-12-13
 > **精英大学场域中文化资本与习性对竞争轨迹的分层机制** 精英大学构成一个具有多重出路（出国、读研、就业）的复杂场域。不同阶层出身的学生进入该场域时，在隐性游戏规则的掌握与资本存量上存在系统性落差。优势阶层学生凭借与场域高度匹配的文化资本，采取[[Goal-Controlled Mode|目标掌控模式]]，能够精准识别高价值筹码并高效兑换优质出路；弱势阶层学生由于缺乏家庭层面的文化引导，容易陷入[[Intuition-Dependent Mode|直觉依赖模式]]，在迷宫式的场域规则中摸索试错，揭示出场域客观竞争对阶层再生产的隐性强化机制。[[Argument_Zheng_2023_ShanghaiSanlian|(郑雅君, 2023, pp. 31–38, 280–285)]]
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|Zheng, Y.]]
-> **大学场域内双重子竞技场的规则分化与精力配置博弈** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）进一步解构大学场域内部的双重子竞技场规则：学业子场域作为初赛门槛，设定了保研与求职的绝对准入底线；课外社会性涉入子场域则作为终局博弈赛场，决定了相对就业力与表现性资本的排位。目标掌控者洞悉双重场域的规则异质性，主动管控学业子场域的边际精力，向课外高回报竞技场倾斜80%的能量；直觉依赖者受限于单一规则认知，偏重学业场域的防守性投入，在社会性场域中遭遇资本兑换阻滞与规则排斥。
+> **大学场域内双重子竞技场的规则分化与精力配置博弈** [[Yajun Zheng|郑雅君]]（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）进一步解构大学场域内部的双重子竞技场规则：学业子场域作为初赛门槛，设定了[[Recommendation-Based Graduate Admission System|保研]]与求职的绝对准入底线；课外社会性涉入子场域则作为终局博弈赛场，决定了相对[[Employability|就业力]]与[[Performance Capital|表现性资本]]的排位。目标掌控者洞悉双重场域的规则[[Heterogeneity|异质性]]，主动管控学业子场域的边际精力，向课外高回报竞技场倾斜80%的能量；直觉依赖者受限于单一规则认知，偏重学业场域的防守性投入，在社会性场域中遭遇资本兑换阻滞与规则排斥。
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch06|Zheng, Y.]]
-> **场域剧烈转换引发的二重文化障碍与习性裂化** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch06|2023, 第六章, pp. 361–366]]）结合名校生活史进一步指出，从底层原生环境进入顶尖大学构成了激烈的跨场域转换。弱势学子面临二重文化障碍：表层表现为对大都市生活与大学非正式规则的[[Cultural Disembedding|文化脱嵌]]；深层体现为原初习性与名校精英规范碰撞引发的[[Habitus Divided Against Itself|习性裂化]]与[[Cultural Disorientation|文化迷失]]。这种场域转换带来的认同撕裂直接削弱了行动者调配文化工具组织长程发展策略的能动性。
+> **场域剧烈转换引发的二重[[Cultural Barrier|文化障碍]]与习性裂化** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch06|2023, 第六章, pp. 361–366]]）结合名校生活史进一步指出，从底层原生环境进入顶尖大学构成了激烈的跨场域转换。弱势学子面临二重文化障碍：表层表现为对大都市生活与大学非正式规则的[[Cultural Disembedding|文化脱嵌]]；深层体现为原初习性与名校精英规范碰撞引发的习性裂化与[[Cultural Disorientation|文化迷失]]。这种场域转换带来的认同撕裂直接削弱了行动者调配文化工具组织长程发展策略的能动性。
 
 ---
 
@@ -162,7 +169,7 @@ updated: 2026-12-13
 > **超国家空间建构与象征资本竞争** 探讨超国家实体如何在缺乏法定集权的前提下，依托[[Data Infrastructure|数据基础设施]]建构起具备[[Commensuration|通约]]性与排位博弈特征的政策场域。
 
 > [!claim] Nóvoa and Lawn (2002) / [[Argument_Grek_2009_JEdPolicy|Grek (2009)]]
-> **[[European Education Space|欧洲教育空间]]作为超国家政策场域的建构** 诺沃亚与劳恩（Nóvoa & Lawn, 2002）以及索蒂里亚·格雷克（[[Sotiria Grek]]）指出，[[Pierre Bourdieu|布迪厄]]的场域概念可延伸至超国家教育治理。超国家机构通过数据基础设施、跨国专家流动与可比性指标（如 [[PISA]]），在缺乏统一宪制立法权的前提下，共同建构具有通约性与可规制性的“欧洲教育空间”（[[European Education Space]]）。在这一新型超国家政策场域内部，跨国数据排名与评估指标转化为最高形式的象征资本，[[OECD|经合组织]]与[[European Commission|欧盟委员会]]等机构依据互补资源展开结盟与博弈，重构了民族国家在教育治理中的客观位置。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 24–25, 34–35)]]
+> **[[European Education Space|欧洲教育空间]]作为超国家政策场域的建构** 诺沃亚与劳恩（Nóvoa & Lawn, 2002）以及索蒂里亚·格雷克（[[Sotiria Grek]]）指出，[[Pierre Bourdieu|布迪厄]]的场域概念可延伸至超国家教育治理。超国家机构通过数据基础设施、跨国专家流动与可比性指标（如 [[PISA]]），在缺乏统一宪制立法权的前提下，共同建构具有通约性与可规制性的“欧洲[[Educational Space|教育空间]]”（[[European Education Space]]）。在这一新型超国家政策场域内部，跨国数据排名与评估指标转化为最高形式的象征资本，[[OECD|经合组织]]与[[European Commission|欧盟委员会]]等机构依据互补资源展开结盟与博弈，重构了民族国家在教育治理中的客观位置。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 24–25, 34–35)]]
 
 ---
 
@@ -182,7 +189,7 @@ updated: 2026-12-13
 > - **1987 — 《言说之道》（*Choses dites*）公式化成熟** 布迪厄明确宣布结构主义建构论（structuralisme constructiviste）立场，提出实践理论的核心公式：$[(\text{习性})(\text{资本})] + \text{场域} = \text{实践}$，标志着场域理论的成熟。
 > - **1992 — 《艺术的法则》（*Les Règles de l'art*）自主性历史发生学** 深入分析 19 世纪法国文学场域如何摆脱经济赞助人与政治权威的控制，系统阐释了场域相对自主性的制度生成过程与 illusio 的维系机制。
 > - **2002–2009 — 超国家教育治理与政策场域拓展** Nóvoa & Lawn (2002) 与 [[Argument_Grek_2009_JEdPolicy|Grek (2009, pp. 24–25)]] 将场域分析拓展至超国家层面，揭示超国家机构如何通过跨国流动、[[Data Infrastructure|数据基础设施]]与跨国可比指标，共同建构具有通约性与象征资本博弈特征的欧洲教育空间。
-> - **2014 — 跨国政策场域中认知精英与经济精英对国家教育场域的符号权力规制** [[Argument_Munch_2014_TCR|Münch (2014)]] 运用布迪厄符号权力理论，揭示超国家政策场域中跨国知识专家与经济精英如何将 PISA 心理测量标准确立为正当性唯一的象征资本，并通过制度同构规制国家教育场域，导致本土制度功能失调。
+> - **2014 — 跨国政策场域中认知精英与经济精英对国家教育场域的符号权力规制** [[Argument_Munch_2014_TCR|Münch (2014)]] 运用布迪厄符号权力理论，揭示超国家政策场域中跨国知识专家与经济精英如何将 PISA 心理测量标准确立为正当性唯一的象征资本，并通过[[Institutional Isomorphism|制度同构]]规制国家教育场域，导致本土制度功能失调。
 > - **2010s–2020s — 教育治理与高等教育分流研究中的当代转向** 场域理论被广泛拓展至当代教育研究，一方面用于诊断全球绩效问责与[[New Public Management|新公共管理]]对教育行政场域自主性的侵蚀（[[Argument_Eacott_2011_JEAH|Eacott, 2011]]; [[Argument_Larsen_2019_EducSci|Larsen, 2019]]），另一方面用于解构大学场域中阶层习性与学业出路的微观博弈（[[Argument_Zheng_2023_ShanghaiSanlian|郑雅君, 2023]]）。
 
 ---

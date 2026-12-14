@@ -7,7 +7,7 @@ aliases:
 summary: "以相对风险规避为核心机制解释不同阶层教育选择差异的中层社会学理论，主张教育决策是个体在阶级约束条件下对成本、风险和收益的理性权衡。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 40
+theory_related_count: 42
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -18,9 +18,11 @@ tags:
   - region/uk
   - level/higher-ed
 related_concepts:
+  - "[[Social Class]]"
   - "[[Determinism]]"
   - "[[Cultural Capital]]"
   - "[[Paradigm]]"
+  - "[[Instrumental Rationality]]"
   - "[[Academic Achievement]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Habitus]]"
@@ -67,13 +69,13 @@ related_instruments: []
 confidence: medium
 status: draft
 created: 2026-05-08
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** 不同社会阶级在教育获得与升学轨迹上的持续分化，特别是家庭背景在控制学业能力后，为何依然系统性地左右教育选择。
+> - **解释对象** 不同[[Social Class|社会阶级]]在教育获得与升学轨迹上的持续分化，特别是家庭背景在控制学业能力后，为何依然系统性地左右教育选择。
 > - **理论问题** 教育决策究竟是阶级文化的被动复制，还是阶级约束条件下的主动理性权衡？在战后初中等教育普及与高等教育大扩张背景下，为何所有阶层的绝对受教育机会均有上升，而阶层间相对差距却惊人稳固？
 > - **理论类型** 中层解释理论（Middle-Range Theory），以“相对风险规避”（Relative Risk Aversion, RRA）为核心微观机制，连接宏观阶层分层结构与微观教育分流决策。
 > - **知识位置** 属于现代社会分层研究中的理性选择学派传统。与[[Karl Marx|马克思]]主义的结构[[Determinism|决定论]]、功能主义的现代化[[Human Capital Theory|人力资本]]假说、以及[[Pierre Bourdieu|布迪厄]]的[[Cultural Capital|文化资本]]再生产理论构成当代教育不平等领域的四重主要对话[[Paradigm|范式]]（[[Argument_Zheng_2023_ShanghaiSanlian|郑雅君，2023]]；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|Cohen et al., 2011, pp. 82–87]]）。
@@ -86,7 +88,7 @@ updated: 2026-11-19
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** [[Raymond Boudon|雷蒙·布东]]（Raymond Boudon, 1974）在《教育、机会与社会不平等》（*Education, Opportunity, and Social Inequality*）中首创首属效应与次属效应的理论分野；理查德·布林与约翰·戈德索普（Richard Breen & John H. Goldthorpe, 1997）在《解释教育分层：理性行动模型》（*Explaining Educational Differentials: Towards a Formal Rational Action Theory*）中正式确立微观理性行动的形式化数理模型。
 > - **原初问题** 欧洲战后教育扩张的大规模经验数据显示，尽管各阶层初中等升学率均有绝对增长，但高等教育精英通道的阶级相对差距几乎未变。既有结构[[Determinism|决定论]]将个体视为受外部阶级力量摆布的傀儡，而文化再生产论则将弱势群体的放弃归咎于文化价值内化，两者均无法解释为何在能力相同的情况下个体仍存在系统性选择分歧。
-> - **理论资源与材料** 吸收[[Max Weber|马克斯·韦伯]]的手段-目的理性、经典微观经济学的期望效用理论，反思[[Pierre Bourdieu|布迪厄]]的[[Cultural Capital|文化资本]]论；经验依据主要依托英国全国儿童发展研究（NCDS）等大型出生队列调查（[[Cohort Study]]）与长期社会流动统计。
+> - **理论资源与材料** 吸收[[Max Weber|马克斯·韦伯]]的手段-[[Instrumental Rationality|目的理性]]、经典微观经济学的期望效用理论，反思[[Pierre Bourdieu|布迪厄]]的[[Cultural Capital|文化资本]]论；经验依据主要依托英国全国儿童发展研究（NCDS）等大型出生队列调查（[[Cohort Study]]）与长期社会流动统计。
 > - **形成路径** 从布东的次属效应出发，布林与戈德索普剔除对行动者价值偏好的外在假设，预设所有阶层均有维持家庭地位的原初动机，将决策差异还原为行动者面对客观阶层位置差异时的理性计算，从而构建起以相对风险规避为枢纽的形式化理性行动理论（Rational Action Theory）。
 
 > [!dev-timeline] 理论版本与贡献

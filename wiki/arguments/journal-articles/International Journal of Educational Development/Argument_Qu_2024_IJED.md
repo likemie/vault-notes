@@ -44,6 +44,7 @@ related_concepts:
   - "[[Innovation Park]]"
   - "[[Tokyo Bay Area]]"
   - "[[San Francisco Bay Area]]"
+  - "[[Multiculturalism]]"
   - "[[Heterogeneity]]"
   - "[[Normal School]]"
   - "[[Pilot Scale Platform]]"
@@ -78,14 +79,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-10
-updated: 2026-11-19
+updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Qu_2024_IJED"
 argument_key: "Argument_Qu_2024_IJED"
 argument_display_title: "Education hubs in a globalized world: The emergence of China"
 argument_kind: "journal-article"
-argument_related_count: 48
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -277,7 +278,7 @@ issuing_organization: ""
 > - **广州 · 高教与科研中心** 依托高水平综合性大学与科研院所集聚优势，承接港澳优质高教资源延伸办学，发挥基础科研与拔尖人才培养中枢功能。
 > - **深圳 · 产业与技术创新中心** 依托高新技术产业集群与创投资本生态，吸引港校设立高水平分校与研发机构，主打应用技术研发与产学研测试床。
 > - **香港 · 国际金融与规则联通中心** 依托全球排名前列的国际化研究型大学网络、普通法体系与自由港资质，发挥全球高端人才引育与国际学术联通枢纽功能。
-> - **澳门 · 文旅与对葡语国家纽带** 依托多元文化特色与对葡语系国家合作平台，联合珠海横琴开展特色高水平合作办学与产学研跨区域布局。
+> - **澳门 · 文旅与对葡语国家纽带** 依托[[Multiculturalism|多元文化]]特色与对葡语系国家合作平台，联合珠海横琴开展特色高水平合作办学与产学研跨区域布局。
 
 > [!feature] 粤港澳大湾区港澳高校在粤合作办学代表性项目
 > - **香港中文大学（深圳）**

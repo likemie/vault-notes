@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 28
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 31
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1944"
 died: ""
 lifespan: "1944–至今"
@@ -26,7 +26,9 @@ related_concepts:
   - "[[Theoretical Standpoint]]"
   - "[[Reflexivity]]"
   - "[[Construct]]"
+  - "[[Cultural Code]]"
   - "[[Determinism]]"
+  - "[[Multiculturalism]]"
   - "[[Discourse]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
@@ -43,6 +45,7 @@ related_methods:
   - "[[Qualitative Research]]"
   - "[[Analytic Framework]]"
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Talcott Parsons]]"
   - "[[Yajun Zheng]]"
   - "[[Max Weber]]"
@@ -58,13 +61,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: "2026-05-08"
-updated: 2026-11-17
+updated: 2026-12-14
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国当代文化社会学家，加州大学伯克利分校社会学系荣休教授，美国文理科学院院士。
+> - **身份位置** 美国当代文化社会学家，加州大学[[Edmund Burke|伯克]]利分校社会学系荣休教授，美国文理科学院院士。
 > - **核心角色** 提出[[Culture as Toolkit|文化工具箱]]理论（Culture as Toolkit），打破韦伯与[[Talcott Parsons|帕森斯]]价值观驱动[[Paradigm|范式]]的垄断，将文化从抽象终极目的重新定位为实践层面的策略工具库；为教育社会学理解学生的能动策略、资本调用与情境化生活组织提供核心[[Theoretical Standpoint|理论透镜]]。
 > - **代表贡献** 创立文化工具箱理论、提出稳定与不稳定生活状态下的文化运作二分模型、深化[[Reflexivity|反思性]]文化行动策略研究。
 
@@ -87,7 +90,7 @@ updated: 2026-11-17
 
 > [!work-line] 主要著作
 > - **1986 — *Culture in Action: Symbols and Strategies*** 奠定文化工具箱范式，提出行动策略概念与稳定/不稳定生活模型。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(引 Swidler, 1986；引自 郑雅君, 2023, pp. 43–44)]]
-> - **2001 — *Talk of Love: How Culture Matters*** 基于中产阶级婚恋访谈，经验展示人们如何在浪漫主义与现实主义相互矛盾的文化代码之间自如切换。
+> - **2001 — *Talk of Love: How Culture Matters*** 基于中产阶级婚恋访谈，经验展示人们如何在浪漫主义与现实主义相互矛盾的[[Cultural Code|文化代码]]之间自如切换。
 
 ---
 
@@ -111,7 +114,7 @@ updated: 2026-11-17
 
 > [!influence-path] 影响路径
 > - **理论路径** 深刻启发了当代文化社会学与微观实践研究，成为超越结构决定论与理性选择论的第三条路径；启发了 Vaisey（2009）的[[Dual-Process Model of Culture in Action|文化行动双过程模型]]。
-> - **方法路径** 推动了以深度访谈[[Discourse Analysis|话语分析]]为核心的[[Qualitative Research|质性研究]]，倡导研究者关注受访者在面对矛盾处境时调用多元文化代码的[[Discourse|话语]]技能。
+> - **方法路径** 推动了以深度访谈[[Discourse Analysis|话语分析]]为核心的[[Qualitative Research|质性研究]]，倡导研究者关注受访者在面对矛盾处境时调用[[Multiculturalism|多元文化]]代码的[[Discourse|话语]]技能。
 > - **教育研究应用** [[Yajun Zheng|郑雅君]]将工具箱理论引入中国顶尖高校学生出路分化研究，在《金榜题名之后》中将文化工具可及性与熟练程度作为区分[[Goal-Controlled Mode|目标掌控模式]]与[[Intuition-Dependent Mode|直觉依赖模式]]的支柱，在第四章实证检验不稳定生活状态下学生重组工具箱实现出路突围的微观机制，并在第五章将工具箱策略能力与价值信念驱动力交叉构建为毕业出路分化的四分类模型。
 
 > [!evidence-grid-a|notitle] 相关研究索引

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 7
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Cultural Capital]]"
   - "[[Luxury Belief]]"
+  - "[[Social Class]]"
   - "[[Paradigm]]"
   - "[[Technological Republic]]"
 related_theories: []
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-10-22
+updated: 2026-12-14
 ---
 
 ---
@@ -46,7 +47,7 @@ updated: 2026-10-22
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代社会学者、专栏作家、心理学研究者，剑桥大学实验心理学博士，耶鲁大学学士，曾服役于美国空军。
 > - **核心角色** 当代西方阶层分化与[[Cultural Capital|文化资本]]批判的重要新锐学者，以提出“[[Luxury Belief|炫耀性信念]]”（Luxury Beliefs）理论框架享誉学界与公共舆论场。
-> - **代表贡献** 2019 年在《纽约邮报》等媒体正式提出“炫耀性信念”概念；2024 年出版自传体社会学著作《困顿：寄养、家庭与社会阶层的回忆录》（*Troubled: A Memoir of Foster Care, Family, and Social Class*），系统阐述精英阶层如何通过持有脱离实际的激进观念凸显社会特权。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, pp. 177–178)]]
+> - **代表贡献** 2019 年在《纽约邮报》等媒体正式提出“炫耀性信念”概念；2024 年出版自传体社会学著作《困顿：寄养、家庭与社会阶层的回忆录》（*Troubled: A Memoir of Foster Care, Family, and [[Social Class]]*），系统阐述精英阶层如何通过持有脱离实际的激进观念凸显社会特权。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, pp. 177–178)]]
 
 ---
 

@@ -29,6 +29,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Early-Career Researchers]]"
   - "[[Mutual Learning]]"
+  - "[[Multiculturalism]]"
   - "[[Technology Transfer]]"
   - "[[Study Abroad]]"
   - "[[Student Mobility]]"
@@ -60,14 +61,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-20
-updated: 2026-12-08
+updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_King_2020_ECNUROE"
 argument_key: "Argument_King_2020_ECNUROE"
 argument_display_title: "China–Africa education cooperation: From FOCAC to Belt and Road"
 argument_kind: "journal-article"
-argument_related_count: 27
+argument_related_count: 28
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -208,7 +209,7 @@ issuing_organization: ""
 > - **[[People-to-People Connectivity|民心相通]]维度（People-to-People Dimension）**
 >   将人文交流摆在优先位置，通过大规模青年互访、学者研修与智库协同，为长周期跨国重大经济投资筑牢民意根基。
 > - **[[Mutual Learning|互学互鉴]]维度（Mutual Learning Dimension）**
->   尊重不同文明传统与发展道路选择，提倡在多元文化交往中以互鉴消除隔阂，促进优秀文化成果双向传播。
+>   尊重不同文明传统与发展道路选择，提倡在[[Multiculturalism|多元文化]]交往中以互鉴消除隔阂，促进优秀文化成果双向传播。
 > - **立足民生维度（Livelihood Dimension）**
 >   教育合作紧密贴近共建国家普通民众就业与生活需求，优先在公共卫生、农业减贫与基础技术培训领域投放公益性资源。
 > - **社会协同维度（Societal Synergy Dimension）**

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 26
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Ontology]]"
   - "[[Paradigm]]"
+  - "[[Multiculturalism]]"
   - "[[Dialogue in Education]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Disciplina and Doctrina]]"
@@ -51,6 +52,7 @@ related_persons:
   - "[[Max Planck]]"
   - "[[Theodor Adorno]]"
   - "[[Max Horkheimer]]"
+  - "[[Nancy Frey]]"
   - "[[Klaus Nielsen]]"
 related_facts: []
 related_arguments:
@@ -58,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-11-26
+updated: 2026-12-14
 ---
 
 （阿克塞尔·霍耐特）
@@ -83,7 +85,7 @@ updated: 2026-11-26
 > - **1982** 在柏林自由大学完成[[Doctoral Dissertation|博士论文]]，受[[Jürgen Habermas|尤尔根·哈贝马斯]]（[[Jürgen Habermas]]）邀请赴[[Max Planck|马克斯·普朗克]]研究所担任助理研究员，正式[[Infusion Approach|融入法]]兰克福学派正统谱系。
 > - **1992** 发表德文代表作《承认的斗争》（*Kampf um Anerkennung*），英译本于 1996 年出版，震动西方哲学与政治学界，被公认为法兰克福学派第三代崛起的代表标志。
 > - **2001** 接任法兰克福社会研究所（IfS）所长，执掌[[Theodor Adorno|阿多诺]]与[[Max Horkheimer|霍克海默]]开创的批判理论重镇长达 17 年。
-> - **2003** 与美国批判女权主义哲学家南希·弗雷泽（Nancy Fraser）展开载入当代政治哲学史的“再分配还是承认”世纪大论战，出版合著《再分配还是承认？一个政治-哲学交换》（*Redistribution or Recognition?*）。
+> - **2003** 与美国批判女权主义哲学家[[Nancy Frey|南希·弗雷]]泽（Nancy Fraser）展开载入当代政治哲学史的“再分配还是承认”世纪大论战，出版合著《再分配还是承认？一个政治-哲学交换》（*Redistribution or Recognition?*）。
 > - **2008** 出版《物化：[[Recognition Theory|承认理论]]的重构》（*Reification: A New Look at an Old Idea*），将存在论层面的原初承认确立为社会交往的第一基石。
 > - **2011** 出版法哲学巨著《自由的权利》（*Das Recht der Freiheit*），系统论证现代民主社会三大领域的社会自由实现。
 > - **2021** 丹麦学者尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）将霍耐特的承认理论与舍恩[[Technical Rationality|技术理性]]批判相结合，对可见学习底层实证数据开展[[Document|文献]]学质检，引发全球[[Evidence-Based Education|循证教育]]界对[[Intentionality|主体意向性]]消解的深刻反思。
@@ -110,7 +112,7 @@ updated: 2026-11-26
 
 > [!influence-path] 影响路径
 > - **[[Critical Theory|批判理论]][[Paradigm|范式]]转型** 霍耐特成功完成了批判理论从[[Jürgen Habermas|哈贝马斯]]偏重抽象语言交往理性向关注微观情感体验、道德伤害与心理承认的“承认转向”（Recognition Turn）。
-> - **当代政治哲学与多元文化论** [[Recognition Theory|承认理论]]深刻重塑了国际上关于身份认同政治、性别平等、种族平权与少数族裔正义的学术范式。
+> - **当代政治哲学与[[Multiculturalism|多元文化]]论** [[Recognition Theory|承认理论]]深刻重塑了国际上关于身份认同政治、性别平等、种族平权与少数族裔正义的学术范式。
 > - **教育哲学与[[Critical Pedagogy|批判教育学]]应用** 尼尔森（[[Klaus Nielsen]]）等学者将承认理论引入教育社会[[Ontology|本体论]]，指出真正的[[Dialogue in Education|教育对话]]建立在相互承认基础之上；该理论为批判[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》将学生物化为刺激—反应控制终端提供了最深层的哲学批判武器。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 14–15)]]
 
 ---

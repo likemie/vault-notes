@@ -7,20 +7,22 @@ aliases:
 summary: "由 Louise Archer 等学者基于布迪厄资本理论拓展提出的社会学构念，指个体所积累的与科学相关的知识、态度、日常实践、社会网络以及家庭科学资源的集合，直接决定其科学认同与职业抱负"
 type: concept
 domain: "sociology-of-education"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/sociology-of-education
   - theme/stem-education
   - theory/bourdieusian-sociology
 related_concepts:
+  - "[[Student Attitude]]"
   - "[[Cultural Capital]]"
   - "[[STEM Education]]"
   - "[[Scientific Literacy]]"
   - "[[Scientific Attitude]]"
   - "[[Socioeconomic Status]]"
+  - "[[Multiculturalism]]"
 related_arguments:
   - "[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01]]"
   - "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
@@ -32,13 +34,13 @@ related_methods: []
 confidence: high
 status: draft
 created: 2026-08-22
-updated: 2026-11-03
+updated: 2026-12-14
 ---
 
 ---
 
 > [!def] Science Capital
-> 科学资本是指个体所具备的所有与科学相关的知识、经验、态度、日常消费偏好、社会关系网络以及家庭拥有的科学资源总和。它作为一种特定形态的[[Cultural Capital\|文化资本]]与社会资本，深刻影响着青少年是否将科学视作“适合自己”（for me）的可行发展路径及其长远职业抱负。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, p. 32)]]
+> 科学资本是指个体所具备的所有与科学相关的知识、经验、[[Student Attitude|态度]]、日常消费偏好、社会关系网络以及家庭拥有的科学资源总和。它作为一种特定形态的[[Cultural Capital\|文化资本]]与社会资本，深刻影响着青少年是否将科学视作“适合自己”（for me）的可行发展路径及其长远职业抱负。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, p. 32)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 揭示为何在智力与考试成绩相当的情况下，不同阶层、性别与族裔背景的青少年在科学选择与抱负上存在巨大鸿沟。
@@ -64,7 +66,7 @@ updated: 2026-11-03
 ---
 
 > [!concept-proposition] 命题二｜科学资本教学法（Science Capital Teaching Approach）能够有效赋权弱势群体
-> **教学法赋能介入** 通过将科学教学与学生多元文化背景、日常生活经验及社区问题相联结，能显著拓宽学生对“谁能从事科学”的认知。
+> **教学法赋能介入** 通过将科学教学与学生[[Multiculturalism|多元文化]]背景、日常生活经验及社区问题相联结，能显著拓宽学生对“谁能从事科学”的认知。
 
 > [!claim] 普惠探究与认同构建
 > 依托 [[CREST Awards]]、IRIS 等真实科研课题与课外拓展，为缺乏家庭科学资源的弱势学生提供实践平台，能有效打破学科刻板印象并激发内在科学抱负。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, pp. 32–33)]]

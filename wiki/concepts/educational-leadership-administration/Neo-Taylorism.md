@@ -7,7 +7,7 @@ aliases:
 summary: "Taylor 科学管理原理在教育行政与学校治理中的当代复兴，指运用唯一最佳方法预设、效应量排名、碎片化操作单元与全景监控规训教学与专业劳动的管理思潮。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 72
+related_count: 73
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -19,6 +19,7 @@ tags:
 related_concepts:
   - "[[Positivism]]"
   - "[[Champ]]"
+  - "[[Social Class]]"
   - "[[Intentionality]]"
   - "[[Technical Rationality]]"
   - "[[Reflexivity]]"
@@ -98,14 +99,14 @@ related_instruments:
 confidence: high
 status: draft
 created: 2026-05-03
-updated: 2026-12-08
+updated: 2026-12-14
 ---
 
 > [!def] Neo-Taylorism
 > **新[[Charles Taylor|泰勒]]主义（Neo-Taylorism in Educational Administration）** 指弗雷德里克·温斯洛·泰勒（Frederick W. Taylor, 1911）的科学管理原理在当代教育治理与学校行政中的复兴。它以“寻找唯一最佳方法”（One Best Way）与“最大化投入回报”为核心驱动，借助[[Positivism|实证主义]]量化指标、[[Meta-analysis|元分析]][[Effect Size|效应量]]排行榜以及数字化监控工具，将充满情境复杂性与伦理交往的教育实践拆解为离散、可测算、可标准化的技术操作单元，对一线教师的专业劳动实施自上而下的绩效监控与规训控制。[[Argument_Eacott_2017_SLM|(Eacott, 2017, pp. 418–422)]]; [[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 14–15)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 指向一种将工厂装配线流水逻辑平移至学校[[Champ|场域]]的管理主义意识形态，预设教学效能可以脱离社会阶级、学校文化与师生[[Intentionality|主体意向性]]，还原为孤立技术干预的算力优化。
+> - **含义** 指向一种将工厂装配线流水逻辑平移至学校[[Champ|场域]]的管理主义意识形态，预设教学效能可以脱离[[Social Class|社会阶级]]、学校文化与师生[[Intentionality|主体意向性]]，还原为孤立技术干预的算力优化。
 > - **用途** 用于透视教育官僚与商业咨询机构如何以“科学客观”、“数据驱动”为修辞工具，重构对教师劳动的科层监控，以及教育领导力领域对单一“学术大师”的盲目崇拜机制。
 > - **边界** 新泰勒主义不等于合理的教学质量评估与常规统计管理；其特质在于排他性地以[[Technical Rationality|技术理性]]取代专业裁量，以标准化操作清单取代[[Reflexivity|反思性]]实践，并强制推行去情境的量化问责。
 

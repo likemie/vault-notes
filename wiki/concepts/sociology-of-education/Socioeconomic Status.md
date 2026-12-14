@@ -10,7 +10,7 @@ aliases:
 summary: "个体或家庭在社会结构中所处层级位置与资源占有状况的综合度量指标，在教育实证中是学业表现最强的解释变量，其在元分析中被剔除为调节变量引发了阶级盲教学思维批判"
 type: concept
 domain: "sociology-of-education"
-related_count: 54
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -22,18 +22,20 @@ tags:
   - social-class
   - metax
 related_concepts:
+  - "[[Social Economy]]"
   - "[[Educational Level]]"
   - "[[Operationalization]]"
   - "[[Academic Achievement]]"
   - "[[Visible Learning]]"
   - "[[Variable]]"
   - "[[Home Environment]]"
+  - "[[Student Attitude]]"
   - "[[Student Motivation]]"
+  - "[[Social Class]]"
   - "[[Cultural Capital]]"
   - "[[Construct]]"
   - "[[Habitus]]"
   - "[[Educational Expectations]]"
-  - "[[Student Attitude]]"
   - "[[School Effectiveness]]"
   - "[[Neoliberalism]]"
   - "[[Technical Rationality]]"
@@ -73,23 +75,26 @@ related_facts:
   - "[[PISA]]"
   - "[[Integrated Programme]]"
   - "[[Independent Schools Initiative]]"
+  - "[[Gymnasium]]"
+  - "[[PIRLS]]"
 related_arguments:
   - "[[Argument_Nielsen_2021_NordPsych]]"
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Bergeron_2017_MJE]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch03]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Rolff_2014_SchoolStructure]]"
-  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 > [!def] Socioeconomic Status
-> **社会经济地位（Socioeconomic Status, SES）** 指个体或家庭在社会分层结构中所占据的相对位置与综合资源占有状况，通常通过父母[[Educational Level|受教育水平]]、职业声望以及家庭收入或物质资产等多维指标进行[[Operationalization|操作化]]测度。在教育实证研究中，社会经济地位被普遍证实为解释学生认知发展、[[Academic Achievement|学业成就]]与受教育机会变异的最强因果决定因素。然而，在以《[[Visible Learning|可见的学习]]》为代表的部分量化[[Meta-analysis|元分析]]综合中，研究者刻意将 SES 排除在课堂教学干预的调节[[Variable|变量]]之外，引发了关于“阶级盲教学思维（class-blind pedagogical thinking）”的学术批评。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 6–7)]]; [[Argument_Snook_2009_NZJES|(Snook et al., 2009, p. 94)]]
+> **[[Social Economy|社会经济]]地位（Socioeconomic Status, SES）** 指个体或家庭在社会分层结构中所占据的相对位置与综合资源占有状况，通常通过父母[[Educational Level|受教育水平]]、职业声望以及家庭收入或物质资产等多维指标进行[[Operationalization|操作化]]测度。在教育实证研究中，社会经济地位被普遍证实为解释学生认知发展、[[Academic Achievement|学业成就]]与受教育机会变异的最强因果决定因素。然而，在以《[[Visible Learning|可见的学习]]》为代表的部分量化[[Meta-analysis|元分析]]综合中，研究者刻意将 SES 排除在课堂教学干预的调节[[Variable|变量]]之外，引发了关于“阶级盲教学思维（class-blind pedagogical thinking）”的学术批评。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 6–7)]]; [[Argument_Snook_2009_NZJES|(Snook et al., 2009, p. 94)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向社会阶层结构在家庭微观层面的资源投影，系统决定着学生课外物质投入、文化熏陶与[[Home Environment|家庭环境]]质量。
@@ -97,7 +102,7 @@ updated: 2026-12-13
 > - **边界** SES 属于宏观制度与社会结构的既成变量，无法被还原为教师在教室内通过短期心理学技巧随手改变的操作性教学手段；同时不能将其误解为断定学生智识上限的生物遗传宿命论。
 
 > [!citation-card] 社会经济地位对学业成就的根本决定力
-> 在解释学生学业技能、态度与[[Student Motivation|学习动机]]的所有方差变异源中，家庭与社会阶级背景构成了最关键、最持久的决定性来源。[[Argument_Nielsen_2021_NordPsych|(OECD, 2005; 引自 Nielsen & Klitmøller, 2021a, p. 6)]]
+> 在解释学生学业技能、[[Student Attitude|态度]]与[[Student Motivation|学习动机]]的所有方差变异源中，家庭与[[Social Class|社会阶级]]背景构成了最关键、最持久的决定性来源。[[Argument_Nielsen_2021_NordPsych|(OECD, 2005; 引自 Nielsen & Klitmøller, 2021a, p. 6)]]
 >
 > *In all sources of variation explaining student skills, attitudes, and motivation, family and social background constitutes the most decisive and persistent source.*
 
@@ -280,8 +285,8 @@ updated: 2026-12-13
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 批判[[John Hattie|哈蒂]]拒绝将 SES 纳入调节[[Variable|变量]]的孤立归因偏误，提出“阶级盲教学思维”概念（pp. 6–7）。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 援引[[OECD|经合组织]]数据确证家庭背景占据学业方差的绝对主导地位，反思新自由主义“学校抹平一切”的神话。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 结合新加坡[[Integrated Programme|直通车计划]]与顶尖[[Independent Schools Initiative|独立学校]]分析，揭示高社会经济地位家庭如何凭借校外补习与文化资本优势捕获拔尖教育资源，侵蚀[[Educational Meritocracy|唯才是用]]神话的合法性（pp. 63–65）。
-> - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 基于 PISA 2000 德国国家报告次级分析，确证最高与最低 SES 四分位数学生阅读差距高居 OECD 首位，且高管阶层子女升入文法中学的几率是非技术劳工子女的 5 倍，实证揭示中等教育三轨分流中社会选择性对学术选拔的系统性压倒（pp. 620–621）。
-> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 结合 PISA 2000/2009 与 IGLU 2004/2011 证实德国多轨制强化 SES 与学业关联，且在同 SES 同认知能力下两轨仍差 49 分（pp. 70–72）。
+> - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 基于 PISA 2000 德国国家报告次级分析，确证最高与最低 SES 四分位数学生阅读差距高居 OECD 首位，且高管阶层子女升入[[Gymnasium|文法中学]]的几率是非技术劳工子女的 5 倍，实证揭示中等教育三轨分流中社会选择性对学术选拔的系统性压倒（pp. 620–621）。
+> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 结合 PISA 2000/2009 与 [[PIRLS|IGLU]] 2004/2011 证实德国多轨制强化 SES 与学业关联，且在同 SES 同认知能力下两轨仍差 49 分（pp. 70–72）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 回应 [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 等对忽视校外家庭变量的批评，辩护称可见的学习重心置于校内可控因素旨在改善不同家庭背景学生的在校体验并防止将 SES 用作低成长借口（p. 20）。
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 总结家庭社会经济地位（$d = 0.56$）经父母投资、家庭压力与语言符码传导的三重机制，并指出学校层面效应（$d = 0.73$）高于个体层面（$d = 0.55$）。
 

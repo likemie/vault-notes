@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Academisation]]"
   - "[[Policy Network]]"
   - "[[Deprofessionalisation]]"
+  - "[[Multiculturalism]]"
   - "[[Research Translation]]"
   - "[[Teacher Quality]]"
   - "[[Research Utilization]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-17
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-07
 
 > [!dev-timeline] 组织发展历程
 > - **1948–1970 — [[Normal School\|师范教育]]学术转型与全国认证确立** 推动传统独立[[Normal School\|师范学校]]全面转型并入综合性大学教育学院，主导发起设立全美[[Committee for the Accreditation of Teacher Education\|教师教育认证委员会]]（NCATE），确立了全美统一的师资培养专业认证体系。
-> - **1971–2000 — 多元文化教育与专业标准升级** 率先将多元文化教育标准列为教育学院认证的硬性指标；出版旗舰学刊《教师教育杂志》（*Journal of Teacher Education*, JTE），建立全国教师教育实证研究知识基座。
+> - **1971–2000 — [[Multiculturalism|多元文化教育]]与专业标准升级** 率先将多元文化教育标准列为教育学院认证的硬性指标；出版旗舰学刊《教师教育杂志》（*Journal of Teacher Education*, JTE），建立全国教师教育实证研究知识基座。
 > - **2001–至今 — 应对高利害问责与联邦政策深度博弈** 面对《不让一个孩子掉队法》（[[No Child Left Behind Act 2001\|NCLB]]）与《[[Every Student Succeeds Act\|每个学生成功法]]》（ESSA）对“高素质教师（HQTs）”的法定问责，以及另类认证路径（如“为美国而教”）的冲击，AACTE 与[[House Committee on Education and the Workforce\|众议院教育与劳动力委员会]]建立常态化沟通机制，通过发布国家级教师短缺与保留实证数据，捍卫大学临床实践培养标准。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 45)]]
 
 ---

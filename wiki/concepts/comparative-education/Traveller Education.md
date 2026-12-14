@@ -8,7 +8,7 @@ aliases:
 summary: "旅行者教育是指面向大篷车居民、旅行者以及罗姆/吉普赛族群儿童的专门教育政策与教学干预实践；该领域聚焦于具有漫游传统的少数群体所承受的社会污名、正规学校内部高度结构化的空间区隔引发的文化与身体失调，以及多元文化政策在追求社会融入与尊重社群空间自主性之间的内在张力。"
 type: concept
 domain: "comparative-education"
-related_count: 10
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,12 +18,14 @@ tags:
   - theme/spatial-turn
   - theme/minority-education
 related_concepts:
+  - "[[Multiculturalism]]"
   - "[[Discourse]]"
   - "[[Nomadic Education]]"
   - "[[Sedentarism]]"
   - "[[Migrant Children]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Habitus]]"
+  - "[[Inclusive Education]]"
   - "[[Heterogeneity]]"
   - "[[Intercultural Education]]"
 related_theories: []
@@ -37,13 +39,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-10
-updated: 2026-11-03
+updated: 2026-12-14
 ---
 
 ---
 
 > [!def] Traveller Education
-> 旅行者教育（Traveller Education）是指面向大篷车巡回居民、爱尔兰旅行者（Irish Travellers）以及罗姆（Roma）/吉普赛（Gypsy）少数族群儿童所展开的专门化教育安置、学业支持与包容性政策实践。该概念聚焦于具有流动生活史的社群在主流定居教育体系中所遭遇的制度性排斥，核心探讨正规学校内部高度结构化的空间与时间区隔如何造成边缘学生的文化与身体失调，以及多元文化政策在试图推动主流社会融入与尊重社群半隔离自主性之间的内在悖论。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 366)]]
+> 旅行者教育（Traveller Education）是指面向大篷车巡回居民、爱尔兰旅行者（Irish Travellers）以及罗姆（Roma）/吉普赛（Gypsy）少数族群儿童所展开的专门化教育安置、学业支持与包容性政策实践。该概念聚焦于具有流动生活史的社群在主流定居教育体系中所遭遇的制度性排斥，核心探讨正规学校内部高度结构化的空间与时间区隔如何造成边缘学生的文化与身体失调，以及[[Multiculturalism|多元文化]]政策在试图推动主流社会融入与尊重社群半隔离自主性之间的内在悖论。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 366)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向生活在大篷车营地或具有巡回背景的流动族群儿童在公立学校体系中的制度遭遇与学业轨迹。
@@ -102,7 +104,7 @@ updated: 2026-11-03
 > **中学阶段的文化认同与学业断裂** 吉普赛与旅行者青少年在升入中等教育后，面临愈发严峻的文化同化压力与族群认同危机；家长担忧中学的同龄人文化与封闭的环境会瓦解社群伦理，往往在中段选择让子女离校回归大篷车家族经济，导致政策层面的中等教育普及目标与社群自我保护诉求发生激烈正面碰撞。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 366)]]
 
 > [!claim] Bhopal, K. et al.
-> **全纳教育[[Discourse|话语]]与体制性障碍的距离** 英国全纳教育实践尽管积极提倡在课堂中展现旅行者群体的文化正当性，但在师资专业准备、家校信任建立以及应对同伴种族歧视方面仍存在严重脱节，使全纳政策往往停留在修辞层面，难以根本逆转旅行者儿童极高的转学率与边缘化处境。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 366)]]
+> **[[Inclusive Education|全纳教育]][[Discourse|话语]]与体制性障碍的距离** 英国全纳教育实践尽管积极提倡在课堂中展现旅行者群体的文化正当性，但在师资专业准备、家校信任建立以及应对同伴种族歧视方面仍存在严重脱节，使全纳政策往往停留在修辞层面，难以根本逆转旅行者儿童极高的转学率与边缘化处境。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 366)]]
 
 ---
 

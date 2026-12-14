@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 42
+person_related_count: 43
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Recontextualization]]"
   - "[[Symbolic Boundary]]"
   - "[[Cultural Hierarchy]]"
+  - "[[Multiculturalism]]"
   - "[[Educational Diplomacy]]"
 related_theories:
   - "[[Confucian Learning Tradition]]"
@@ -75,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 ---
@@ -173,7 +174,7 @@ updated: 2026-11-15
 > - [[Argument_Custer_2021_AidData|Custer et al. (2021)]] — 揭示以孔子命名的语言文化中心在中亚与南亚面临美俄文化机构的存量竞逐，且在印度等国地缘对峙升级后遭受国家安全审查与政治反弹（pp. 30–33）。
 
 > [!warning] 未解问题与边界
-> 在当代多元文化社会与全球教育治理中，如何在继承孔子启发式对话与好学传统的同时，突破尊师权威所带来的权力共享边界，并解构其被国家主义收编所带来的单一民族中心同化风险，以及化解在跨文明传播中因古代圣贤名号引发的宗教文化敏感性，是儒家传统在当代面临的深层挑战。[[Argument_Yu_2024_CE|(Yu & Zhao, 2024, p. 71)]]; [[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 32 注40)]]
+> 在当代[[Multiculturalism|多元文化]]社会与全球教育治理中，如何在继承孔子启发式对话与好学传统的同时，突破尊师权威所带来的权力共享边界，并解构其被国家主义收编所带来的单一民族中心同化风险，以及化解在跨文明传播中因古代圣贤名号引发的宗教文化敏感性，是儒家传统在当代面临的深层挑战。[[Argument_Yu_2024_CE|(Yu & Zhao, 2024, p. 71)]]; [[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 32 注40)]]
 
 ---
 

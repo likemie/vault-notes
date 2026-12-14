@@ -7,7 +7,7 @@ aliases:
 summary: "比较教育政策社会学与新制度主义世界社会理论视阈下的宏观分析构念，指二战后在理性主义世界文化扩散下形成的将大规模标准化能力测验视为主权国家现代性与教育质量合法性先验标尺的跨国规范秩序。该文化以实证主义与方法论个体主义为本体论假定，崇尚学术技能竞争与新自由主义绩效问责；通过将参与跨国测评建构为国家现代化的仪式性义务，反向确立了 PISA 等跨国工具的规训合法性，并诱发了国家宏观政策修辞与学校日常实践之间深刻的制度脱节（Decoupling）。"
 type: concept
 domain: "comparative-education"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Learning Knowledge and Policy Knowledge]]"
+  - "[[Social Class]]"
   - "[[Global Educational Policy Field]]"
   - "[[PISA Effect]]"
   - "[[Policy Borrowing]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-27
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -136,7 +137,7 @@ updated: 2026-11-19
 > 全球考试文化将复杂的文化传承降解为排他性的技能分数，通过构建跨国“等价空间”，掩盖了全球资本主义不平等并为新自由主义市场化改革持续开辟合法性道路。
 
 > [!claim] [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] 论特洛伊木马与意识形态自然化
-> 全球考试文化所包装的中立科学测评，实质上是新自由主义潜入各国公共教育系统的特洛伊木马。它通过将教育产出单向绑定为[[Human Capital Theory|人力资本]]与国内生产总值（GDP）增长，诱导各国政策制定者将教育危机归处于个体教师与薄弱学校的问责不足，而非社会阶级与公共资源分配不均，在深层巩固了由跨国经济组织主导的[[Global Educational Policy Field|全球教育政策场域]]（[[Global Educational Policy Field]]）。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 61, 73–74)]]
+> 全球考试文化所包装的中立科学测评，实质上是新自由主义潜入各国公共教育系统的特洛伊木马。它通过将教育产出单向绑定为[[Human Capital Theory|人力资本]]与国内生产总值（GDP）增长，诱导各国政策制定者将教育危机归处于个体教师与薄弱学校的问责不足，而非[[Social Class|社会阶级]]与公共资源分配不均，在深层巩固了由跨国经济组织主导的[[Global Educational Policy Field|全球教育政策场域]]（[[Global Educational Policy Field]]）。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 61, 73–74)]]
 
 ---
 

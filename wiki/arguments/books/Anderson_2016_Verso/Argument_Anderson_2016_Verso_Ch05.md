@@ -10,7 +10,7 @@ title: "Argument_Anderson_2016_Verso_Ch05"
 argument_key: "Argument_Anderson_2016_Verso_Ch05"
 argument_display_title: "Imagined Communities: Reflections on the Origin and Spread of Nationalism · Ch05"
 argument_kind: "book-chapter"
-argument_related_count: 53
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Print-Capitalism]]"
   - "[[Bureaucracy]]"
   - "[[Mimesis]]"
+  - "[[Student Attitude]]"
   - "[[Paradigm]]"
   - "[[Homogeneous, Empty Time]]"
   - "[[Bildung]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[Establishing One's Will]]"
   - "[[Study Abroad]]"
   - "[[Bourgeois Reading Solidarity]]"
+  - "[[Social Class]]"
   - "[[Instrumental Rationality]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Administrative Pilgrimage]]"
@@ -90,7 +92,7 @@ sources:
 part_of: "[[Argument_Anderson_2016_Verso]]"
 status: draft
 created: 2026-11-12
-updated: 2026-11-20
+updated: 2026-12-14
 ---
 
 ---
@@ -146,7 +148,7 @@ updated: 2026-11-20
 
 > [!case] 17世纪末法国古今之争与现代文化自主合法性的确立
 > - **论战爆发与现代性确立** 1689年，59岁的[[Charles Perrault|夏尔·佩罗]]（Charles Perrault）发表长诗《路易大帝的世纪》（*Siècle de Louis le Grand*），主张文学与科学在当代法国已达顶峰，拉开法国学术界古今之争的序幕（p. 70, n. 3）。
-> - **历史透视深度** 埃里克·奥尔巴赫（Erich Auerbach, 1953）在《[[Mimesis|摹仿]]论》（*Mimesis*）中论证，人文主义创造了一种前所未有的“深度的历史透视感”（historical perspective in depth）。学者开始察觉古典历史、神话与圣经事件与当下现实之间隔着完全不同的生存形态。在中世纪幽暗过渡期的衬托下，古代成为具有独特历史纵深的实体，瓦解了12至13世纪的历史天真态度与重温古代自足生活的幻想（p. 70, n. 2）。
+> - **历史透视深度** 埃里克·奥尔巴赫（Erich Auerbach, 1953）在《[[Mimesis|摹仿]]论》（*Mimesis*）中论证，人文主义创造了一种前所未有的“深度的历史透视感”（historical perspective in depth）。学者开始察觉古典历史、神话与圣经事件与当下现实之间隔着完全不同的生存形态。在中世纪幽暗过渡期的衬托下，古代成为具有独特历史纵深的实体，瓦解了12至13世纪的历史天真[[Student Attitude|态度]]与重温古代自足生活的幻想（p. 70, n. 2）。
 > - **文化自主典范向欧洲扩散** 奥尔巴赫进一步指出，路易十四治下的法国知识界树立起强烈的文化自主意识，把自身文明确立为足以比肩古典古代的有效典范，并推动这一现代性观念向全欧扩散（pp. 70–71, n. 4）。
 > - **概念边界辨析** 奥尔巴赫在此特别强调其指涉的是“文化”（culture）而非后来的“语言”（language）；同时需警惕将19世纪的“民族性”倒推强加给17世纪的法国社会（p. 71, n. 4）。学者由此摆脱了将古代奉为不可逾越[[Paradigm|范式]]的桎梏，确立了世俗现代文化立足当下的自主合法性（p. 71）。
 
@@ -248,7 +250,7 @@ updated: 2026-11-20
 > [!sub-claim] 1. 旧贵族依靠血缘联姻维系纽带，资产阶级只能依托印刷语言构建想象团结
 
 > [!warrant]- 资产阶级的共鸣机制与印刷语言识读边界
-> 前现代封建贵族的统治纽带并不依赖印刷语言。贵族通过血亲联姻、家族封荫与人身臣服维系等级秩序，即使是不识字的贵族也能有效履行政权职能。资产阶级在历史上却通过无数个互不相识的个体复制形式而存在。分布在各地的工厂主既无联姻也无家族继承纽带，只有通过统一的日常印刷语言，才能在头脑中感知数以万计同等阶层成员的共同存在。资产阶级在世界历史上是首个在纯粹想象基础上实现团结的社会阶级，确立了独特的[[Bourgeois Reading Solidarity|资产阶级印刷阅读连带]]，其横向凝聚的范围严格受制于特定白话印刷语言的传播边界（pp. 78–79）。
+> 前现代封建贵族的统治纽带并不依赖印刷语言。贵族通过血亲联姻、家族封荫与人身臣服维系等级秩序，即使是不识字的贵族也能有效履行政权职能。资产阶级在历史上却通过无数个互不相识的个体复制形式而存在。分布在各地的工厂主既无联姻也无家族继承纽带，只有通过统一的日常印刷语言，才能在头脑中感知数以万计同等阶层成员的共同存在。资产阶级在世界历史上是首个在纯粹想象基础上实现团结的[[Social Class|社会阶级]]，确立了独特的[[Bourgeois Reading Solidarity|资产阶级印刷阅读连带]]，其横向凝聚的范围严格受制于特定白话印刷语言的传播边界（pp. 78–79）。
 
 > [!tension] 跨国贵族实体血亲纽带 vs 现代资产阶级印刷想象团结
 > - **跨国贵族阶级（肉身结合与人身效忠）** 统治纽带独立于印刷语言。传统贵族规模狭小、领地固定，通过血亲联姻、宗族分封与人身依附维系等级统治；暹罗国王纳莱纳拉伊纳马来贵妇为妾，英格兰君主迎娶西班牙公主，语言不通不妨碍政治联姻；百年战争中法国封建贵族可依领地利益协助英格兰军队讨伐法兰西王室；即使是不识字的文盲贵族也能有效履行政权职能。（pp. 78–79）

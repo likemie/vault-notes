@@ -7,7 +7,7 @@ aliases:
 summary: "源自拉丁语更好之意且以改善社会与人类境况为根本导向的探究旨趣，是贯穿19世纪比较与国际教育发端的统治性认识论母题"
 type: concept
 domain: "comparative-education"
-related_count: 82
+related_count: 84
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -43,10 +43,12 @@ related_concepts:
   - "[[Variable]]"
   - "[[Geisteswissenschaften]]"
   - "[[Nationalism]]"
+  - "[[Internationalism]]"
   - "[[Whiggism]]"
   - "[[Scientific Paradigm]]"
   - "[[Navigation Metaphor in Comparative Education]]"
   - "[[Intercultural Education]]"
+  - "[[Multiculturalism]]"
   - "[[Determinism]]"
   - "[[Historical Amnesia]]"
   - "[[School Autonomy]]"
@@ -108,7 +110,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ## 定义
@@ -260,7 +262,7 @@ updated: 2026-12-09
 > **通过理解外国教育精神进入本土传统** 萨德勒在吉尔福德演讲中指出，研究外国教育系统的实践价值，是使我们能够更好地研究、理解本国教育，并进入我们自身国家教育的精神与传统之中，促进关于国家教育最明智发展路线的广泛共识，有别于为了直接照搬外国具体做法。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 44–45)]]
 
 > [!claim] Kandel, I. L.
-> **发展哲学态度以超越狭隘[[Nationalism|民族主义]]** 坎德尔论证指出，妥善开展的比较教育探究能处理基本原则并促成“哲学态度的获得”，使教育者更好地体悟本国教育体系的精神与传统；同时，通过对其他国家真实历史与文化传统的同情性理解，培育基于理智而非盲目激情的国际主义，抵御极权主义威胁。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 46–49)]]
+> **发展哲学态度以超越狭隘[[Nationalism|民族主义]]** 坎德尔论证指出，妥善开展的比较教育探究能处理基本原则并促成“哲学态度的获得”，使教育者更好地体悟本国教育体系的精神与传统；同时，通过对其他国家真实历史与文化传统的同情性理解，培育基于理智而非盲目激情的[[Internationalism|国际主义]]，抵御极权主义威胁。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 46–49)]]
 
 > [!claim] Kazamias, A. M.
 > **历史改良主义的内在张力与[[Whiggism|辉格史观]]风险** 卡扎米亚斯总结指出，萨德勒、坎德尔、汉斯与[[Robert Ulich|乌利希]]等学者属于“历史改良主义者（historical-meliorists）”。他们虽致力于探究决定教育形态的历史-文化力量（解释“实然”），但同时怀揣着强烈的规范改良抱负（诉求“应然”）。坎德尔坚信理解教育制度差异的原因将自然昭示“何者是合意的且应当付诸实践”。对此，卡扎米亚斯援引赫伯特·巴特菲尔德（Herbert Butterfield）对“辉格史观（Whig interpretation of history）”的经典批判指出：将历史研究过度从属于改良主义目的，极易导致以当下价值裁剪过去、将历史人物两极化为进步与反动阵营的编年史谬误。历史改良主义虽然成功抵御了表面化、去情境化的跨国政策照搬，但在历史阐释客观求真与道德改良愿景之间始终存在着深刻的认识论张力，必须保持清醒的警惕与审慎。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 40, 54–55)]]
@@ -285,7 +287,7 @@ updated: 2026-12-09
 > **政策咨询谱系中适度改良功能的专业坚守** 米特深入梳理欧洲比较教育政策咨询立场光谱指出，在[[Niklas Luhmann|卢曼]]系统论的绝对冷漠疏离与罗宾逊起草全面改革法案的激进直接干预之间，绝大多数欧洲主流学者坚守中间温和立场：他们“明确承认并接受学科的改良主义功能（melioristic function）”，乐于通过提供备选解决方案并预测其可能后果为政策考量提供信息；但同时严格恪守劳威斯倡导的航海隐喻，拒绝对现实决策施加直接霸权式干预。[[Argument_Mitter_2009_Europe\|(Mitter, 2009, pp. 95–96)]]
 
 > [!claim] [[Wolfgang Mitter\|Mitter, W.]]
-> **跨文化教育微观实践的一线教学改良诉求** 米特进一步揭示，世纪之交多元文化社会的移民与多民族现实催生了跨文化教育的蓬勃兴起。与传统宏观民族制度比较不同，跨文化教育致力于通过教科书编写、课程革新与班级跨文化交往直接介入微观族群整合与偏见消除，展现出极其强烈的政策导向与一线教学改良主义（pedagogical meliorism）诉求，推动了比较教育向教育现场微观实践的范式合流。[[Argument_Mitter_2009_Europe\|(Mitter, 2009, pp. 97–98)]]
+> **跨文化教育微观实践的一线教学改良诉求** 米特进一步揭示，世纪之交[[Multiculturalism|多元文化]]社会的移民与多民族现实催生了跨文化教育的蓬勃兴起。与传统宏观民族制度比较不同，跨文化教育致力于通过教科书编写、课程革新与班级跨文化交往直接介入微观族群整合与偏见消除，展现出极其强烈的政策导向与一线教学改良主义（pedagogical meliorism）诉求，推动了比较教育向教育现场微观实践的范式合流。[[Argument_Mitter_2009_Europe\|(Mitter, 2009, pp. 97–98)]]
 
 ---
 
@@ -334,11 +336,11 @@ updated: 2026-12-09
 > [!dev-timeline] 概念演变
 > - **1817 — 准科学人道主义道德改良萌芽阶段** 朱利安发表《计划》，将教育改良主义与居维叶比较解剖学分类、全人道德教化与世界和平共同体蓝图深度交织，奠定学科最初的[[Epistemology|认识论]][[Paradigm|范式]]。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, pp. 11–14, 21–24)]]
 > - **1830–1850 — 民族国家建制与行政-政治改良双轨分化阶段** [[Victor Cousin|库森]]以国家公共资源法哲学主笔 1833 年[[Guizot Law of 1833|基佐法案]]，开创欧陆实定法直接转置范式；[[Horace Mann|霍勒斯·曼]]发表《[[Seventh Annual Report of the Massachusetts Board of Education|第七次年度报告]]》，开创北美动用外部实绩作为国内改革政治合法化依据的范式。（pp. 24–34）
-> - **1900–1950 — 历史改良主义与哲学涵养阶段** [[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]与[[Robert Ulich|乌利希]]开创[[Historical-Philosophical-Cultural Motif|历史-哲学-文化母题]]，将改良主义由直接行政借用转向探寻[[Intangible Spiritual Forces|校外无形精神力量]]，主张通过比较理解涵养哲学[[Student Attitude|态度]]以服务民主自省与国际主义。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 40, 44–46)]]
+> - **1900–1950 — 历史改良主义与哲学涵养阶段** [[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]与[[Robert Ulich|乌利希]]开创[[Historical-Philosophical-Cultural Motif|历史-哲学-文化母题]]，将改良主义由直接行政借用转向探寻[[Intangible Spiritual Forces|校外无形精神力量]]，主张通过比较理解涵养哲学[[Student Attitude|态度]]以服务民主自省与[[Internationalism|国际主义]]。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 40, 44–46)]]
 > - **1960年代 — 行为[[Positivism|实证主义]]批判与“技术改良主义”[[Social Science as Legitimation Alibi|合法化借口]]阶段** 贝雷迪、诺亚、埃克斯坦与霍姆斯等学者指责历史学派充斥主观愿望与道德说教；但实证[[Scientific Paradigm|科学范式]]并未放弃改良，是将改良主义重构为服务国家五年计划、[[Human Capital Theory|人力资本]]预测与外援工程的“技术改良主义（Technocratic Meliorism）”，沦为技术官僚推卸决策责任的行政治理合法化借口。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 60–64)]]；[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 144–151)]]
 > - **1970s–1990s — 批判冲突范式与“批判解放型改良主义”兴起** 新[[Karl Marx|马克思]]主义、[[World-Systems Theory|世界体系分析]]与依赖理论学者（卡诺伊、[[Robert Arnove|阿诺夫]]、[[Rolland Paulston|保尔斯顿]]）打破国家中立假象，揭示学校作为阶级矛盾博弈竞技场，将改良主义升华为解构资本主义再生产不平等与赋权第三世界草根社会变革的“批判解放型改良主义”。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 152–155)]]
 > - **1970s–1990s — 欧洲政策咨询光谱中的适度改良功能** 面对两德分裂与冷战现实，欧洲主流比较教育学者（如米特、安维勒）在[[Niklas Luhmann|卢曼]]激进[[Alienation|疏离]]与罗宾逊激进干预之间确立温和立场，明确接受比较教育的“适度改良功能（melioristic function）”，以[[Navigation Metaphor in Comparative Education|航海隐喻]]提供方案预测而非操纵决策。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 95–96)]]
-> - **2000年代至今 — [[Historical Amnesia|历史健忘症]]反思与跨文化一线微观改良合流** 卡扎米亚斯诊断出学科在多元范式扩张表象下的“历史健忘症”，呼吁重构历史学与社会科学的综合纲领以守护改良主义的人文批判灵魂；同时，[[Intercultural Education|跨文化教育]]的崛起将改良主义引向教科书、课程与多元文化族群整合的一线教学论微观实践。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 155–156)]]; [[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]
+> - **2000年代至今 — [[Historical Amnesia|历史健忘症]]反思与跨文化一线微观改良合流** 卡扎米亚斯诊断出学科在多元范式扩张表象下的“历史健忘症”，呼吁重构历史学与社会科学的综合纲领以守护改良主义的人文批判灵魂；同时，[[Intercultural Education|跨文化教育]]的崛起将改良主义引向教科书、课程与[[Multiculturalism|多元文化]]族群整合的一线教学论微观实践。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 155–156)]]; [[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]
 > - **2009 — [[Discourse|话语]]流通视阈下的制度性改良主义与去情境化诊断** [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] 提出话语流通五位置模型，揭示跨国机构（位置2）在改良主义与紧迫[[Pragmatic Paradigm|实用主义]]驱使下，将学术理论过度简化为五大支柱去情境化处方的制度性机制，深化了改良主义在跨国政策空间中的批判诊断。
 
 ---
@@ -418,7 +420,7 @@ updated: 2026-12-09
 > - [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009)]] — 考证教育改良主义在 19 世纪大西洋两岸比较教育发端期的统领地位，系统揭示其实定法直接转置与本土政治合法化论证的双重演进机制，批判战[[Postpositivism|后实证主义]]对早期改良探究的贬抑神话。
 > - [[Argument_Kazamias_2009_ForgottenThemes|Kazamias (2009b)]] — 梳理[[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]与[[Robert Ulich|乌利希]]等历史学派学者的历史改良主义进路，探讨外国探究涵养本土哲学[[Student Attitude|态度]]与民主自省的机制，同时反思改良诉求与历史客观性之间的张力及[[Whiggism|辉格史观]]风险。
 > - [[Argument_Mattheou_2009_ScientificParadigm|Mattheou (2009)]] — 揭示古典历史比较学派将改良主义与唯心主义、[[Intangible Spiritual Forces|无形精神力量]]相绑定的思想前提，剖析战后实证[[Scientific Paradigm|科学范式]]对历史道德说教的清算，以及自身向服务国家五年计划与技术官僚效能控制的技术改良主义（Technocratic Meliorism）的深层转变。
-> - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 欧洲两百年比较教育学科史考察，系统厘清了比较教育政策咨询立场光谱中坚守“适度改良功能”（melioristic function）的[[Navigation Metaphor in Comparative Education|航海隐喻]]定位，并剖析了世纪之交[[Intercultural Education|跨文化教育]]兴起所带来的一线教学与多元文化整合改良进路。
+> - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 欧洲两百年比较教育学科史考察，系统厘清了比较教育政策咨询立场光谱中坚守“适度改良功能”（melioristic function）的[[Navigation Metaphor in Comparative Education|航海隐喻]]定位，并剖析了世纪之交[[Intercultural Education|跨文化教育]]兴起所带来的一线教学与[[Multiculturalism|多元文化]]整合改良进路。
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 梳理比较教育学科方法论争鸣，将卡扎米亚斯（Kazamias, 1961）提出的“改良主义、意识形态抑或严格[[Value Neutrality|价值中立]]”界定为贯穿学科发展的三大核心取向之一。
 > - [[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a)]] — 卡扎米亚斯系统阐明改良主义从启蒙道德改良、历史哲学、战后行政治理“[[Social Science as Legitimation Alibi|合法化借口]]”到批判冲突[[Paradigm|范式]]下“批判解放型改良主义”的四重代际演进，并以文献计量数据诊断历史维度流失导致的[[Historical Amnesia|学科历史健忘症]]危机（pp. 139–156）。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 提出[[Discourse|话语]]流通模型，揭示国际组织在制度性改良主义与紧迫[[Pragmatic Paradigm|实用主义]]驱使下将复杂理论过度简化为去情境化全球处方的机制。

@@ -5,7 +5,7 @@ aliases:
 summary: "现代教育通过培养忠诚、归属和共同体边界来创造成员身份的基础功能，同时界定谁属于我们以及谁被排除在外"
 type: concept
 domain: "sociology-of-education"
-related_count: 8
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -16,6 +16,7 @@ tags:
 - citizenship
 - boundaries
 related_concepts:
+  - "[[Social Class]]"
   - "[[Document]]"
   - "[[Geopolitics]]"
   - "[[Self-Directed Learning]]"
@@ -32,13 +33,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-08'
-updated: 2026-10-30
+updated: 2026-12-14
 ---
 
 > [!info] 定义
 > 教育的成员身份创造功能（Membership-Creating Function of Education）是 Ramirez and Boli (1987) 在大众教育政治建构分析中揭示的核心机制：现代国家之所以建立公立学校系统，根本原因在于教育是**创造"我们是谁"的共同意识**的最有效工具——它建立忠诚与归属的纽带，同时也划定"谁是外人"的边界。
 >
-> [[Argument_Amos_2022_Springer\|Amos (2022, p.55)]] 将这个机制概括为一个双向运作：教育既"创造成员身份"（membership is created），也"划定边界"（boundaries are drawn）。公立教育的"普遍性"——宣称对所有儿童开放、不分性别、宗教和社会阶级——实际上只延伸到国界之内。
+> [[Argument_Amos_2022_Springer\|Amos (2022, p.55)]] 将这个机制概括为一个双向运作：教育既"创造成员身份"（membership is created），也"划定边界"（boundaries are drawn）。公立教育的"普遍性"——宣称对所有儿童开放、不分性别、宗教和[[Social Class|社会阶级]]——实际上只延伸到国界之内。
 >
 > > 例：想象 18 世纪末的普鲁士。领土上住着说不同方言、信不同宗教的人群。官员需要的不是一群各自为政的村庄，而是一批认同"我是普鲁士人"、愿意缴税和参军的公民。解决方案是建立公立学校——所有孩子学同一套课程、同一段历史、同一种"我们"的叙事。这就是 membership-creating 的历史起源([[Argument_Amos_2022_Springer\|Amos, 2022, pp.54–55]])。
 >

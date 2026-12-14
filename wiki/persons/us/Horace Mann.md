@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 37
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Inclusive Education]]"
   - "[[Postpositivism]]"
   - "[[Influences Across Cultures]]"
+  - "[[Multiculturalism]]"
   - "[[Protean Episteme]]"
   - "[[Knowledge Production]]"
 related_theories:
@@ -67,7 +68,7 @@ related_facts:
 confidence: high
 status: completed
 created: '2026-09-06'
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 > [!person-profile] 人物档案
@@ -195,7 +196,7 @@ updated: 2026-12-09
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 驳斥战[[Postpositivism|后实证主义]]派将 19 世纪曼等人的跨大西洋考察贬为粗糙游记的断裂叙事，确立其作为[[Policy Borrowing|政策借用]]与[[Influences Across Cultures|跨文化影响]]实证史学源流的地位（pp. 124–126）。
 
 > [!warning] 未解问题与边界
-> - **新教文化偏向与多元文化张力** 曼构想的“超宗派基督教共同道德”植根于新英格兰自由派新教语境；随着 19 世纪中后期天主教移民涌入，这一理念遭到天主教会的抗议，最终推动美国公立教育走向更严格的政教分离。
+> - **新教文化偏向与[[Multiculturalism|多元文化]]张力** 曼构想的“超宗派基督教共同道德”植根于新英格兰自由派新教语境；随着 19 世纪中后期天主教移民涌入，这一理念遭到天主教会的抗议，最终推动美国公立教育走向更严格的政教分离。
 > - **地方自治与州级集权的张力** 曼推动的州级教委视导与标准化师范规程，在新英格兰市镇自治传统中长期面临“行政集权侵蚀地方民主”的争议。
 
 ---

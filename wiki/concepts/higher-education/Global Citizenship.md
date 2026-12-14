@@ -10,10 +10,10 @@ aliases:
 summary: "高等与基础教育语境中挑战传统国民身份的受教育者身份与品质能力分析框架。在理性主义脉络下，它表现为包含数字、文化、社会沟通及环境素养的跨界就业能力组合；在批判与革命主义视角中，它被视为缺乏精确性的“漂浮能指”，一方面为超国家组织的数据远处治理与新自由主义经济教义（如全球竞争力）背书，另一方面也构成了再西方化地缘话语的一部分。"
 type: concept
 domain: "higher-education"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 46
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 theory_related_count: 5
 theory_related_level: 1
 theory_related_stars: "⭐"
@@ -23,6 +23,7 @@ tags:
   - theme/educated-identity
   - theme/higher-education-internationalization
 related_concepts:
+  - "[[Multiculturalism]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Methodological Statism]]"
   - "[[Methodological Nationalism]]"
@@ -30,6 +31,7 @@ related_concepts:
   - "[[Graduate Attributes]]"
   - "[[Discourse]]"
   - "[[Methodological Educationism]]"
+  - "[[Global Perspectives]]"
   - "[[Reflexivity]]"
   - "[[Language Skills]]"
   - "[[Knowledge-Based Economy]]"
@@ -40,7 +42,11 @@ related_concepts:
   - "[[Internationalism]]"
   - "[[Competitiveness]]"
   - "[[Geopolitics]]"
+  - "[[International Schools]]"
+  - "[[Champ]]"
+  - "[[Transnational Capitalist Class]]"
   - "[[International Baccalaureate]]"
+  - "[[International Education]]"
   - "[[STEM Education]]"
   - "[[Student Attitude]]"
   - "[[Scientific Hegemony]]"
@@ -56,12 +62,14 @@ related_methods:
   - "[[Content Analysis]]"
 related_persons:
   - "[[Eleftherios Klerides]]"
+  - "[[Ian Hill]]"
   - "[[George Walker]]"
 related_facts:
   - "[[National Education]]"
 related_arguments:
   - "[[Argument_SpronkenSmith_2024_AEHE]]"
   - "[[Argument_Klerides_2023_CE]]"
+  - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Wong_2022_HERD]]"
   - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Chiu_2012_JCST]]"
@@ -75,7 +83,7 @@ updated: 2026-12-14
 ---
 
 > [!def] Global Citizenship
-> 全球公民（Global Citizenship，在教育研究中常延伸为全球公民教育 GCED）在教育语境中是一个关于能力、品质与责任维度的[[Analytic Framework\|分析框架]]，有别于一个法定的主权身份概念。它界定了使个体在全球互联的世界中有效行动、理解多元文化、践行社会正义并关注全球共同议题（如生态可持续性）的一组[[21st Century Skills and Competencies Discourse\|核心素养]]。这一概念挑战了基于[[Methodological Statism\|方法论国家主义]]（[[Methodological Nationalism]]）的传统国民身份认同。 (引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 87]] 与 [[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]])
+> 全球公民（Global Citizenship，在教育研究中常延伸为全球公民教育 GCED）在教育语境中是一个关于能力、品质与责任维度的[[Analytic Framework\|分析框架]]，有别于一个法定的主权身份概念。它界定了使个体在全球互联的世界中有效行动、理解[[Multiculturalism|多元文化]]、践行社会正义并关注全球共同议题（如生态可持续性）的一组[[21st Century Skills and Competencies Discourse\|核心素养]]。这一概念挑战了基于[[Methodological Statism\|方法论国家主义]]（[[Methodological Nationalism]]）的传统国民身份认同。 (引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 87]] 与 [[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]])
 
 > [!concept-lens] 概念透镜
 > - **含义** 这个概念指向一种超越主权国家边界的、跨文化的、生态关怀的受教育者身份（[[Educated Identity]]）重构。
@@ -86,7 +94,7 @@ updated: 2026-12-14
 > 全球公民、人权与生态身份挑战了基于[[Methodological Statism\|方法论国家主义]]、国家集权 (statism) 及[[Methodological Educationism\|教育主义]]的传统国民身份。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]])
 
 > [!boundary]- 概念边界
-> - 不等于 [[Graduate Attributes\|毕业生特质]] — 毕业生特质是涵盖学术技能、团队协作和专业研究等在内的总集，全球公民仅是其中一个涉及全球视野与责任伦理的特定功能子域。
+> - 不等于 [[Graduate Attributes\|毕业生特质]] — 毕业生特质是涵盖学术技能、团队协作和专业研究等在内的总集，全球公民仅是其中一个涉及[[Global Perspectives|全球视野]]与责任伦理的特定功能子域。
 > - 不适用于 — 完全排斥国际交流、以纯粹本土民族认同与狭隘意识形态输出为唯一职能的刚性封闭[[National Education|国民教育]]。
 
 ---
@@ -128,7 +136,7 @@ updated: 2026-12-14
 > **模糊性与[[Re-Westernisation\|再西方化]]载体** 从国际关系视角的[[Revolutionism\|革命主义]]传统指出，全球公民在理性主义话语中被视作挑战国民国家桎梏的[[Internationalism|国际主义]]概念，但由于缺乏精确性而成为掩盖霸权的“模糊概念”；在革命主义看来，它往往被新自由主义教义重新定义，与全球[[Competitiveness|竞争力]]、雇主利益深度绑定，并在实质上成为了推动西方新自由主义普世学校模型输出与再西方化（re-Westernisation）[[Geopolitics|地缘政治]]战略的隐性载体。([[Argument_Klerides_2023_CE\|Klerides, 2023, pp. 425–429]])
 
 > [!claim] [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]]
-> **跨国精英身份投射与三层次折中定位** 在国际学校场域中，[[Transnational Capitalist Class|跨国资本家阶级]]倾向于将自身塑造成世界公民以积累符号资本（Sklair, 2000），而理想主义话语则呼吁经由[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）塑造和平主义全球公民阶层（Murphy, 2002）；前国际文凭组织副总干事伊恩·希尔（Ian Hill）将世界公民划分为实用层、教学层以及意识到共同人性的同情心思考者三层次（I. Hill, 2002），折射出国际教育在商业导向与社会责任之间的折中平衡。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> **跨国精英身份投射与三层次折中定位** 在[[International Schools|国际学校]][[Champ|场域]]中，[[Transnational Capitalist Class|跨国资本家阶级]]倾向于将自身塑造成世界公民以积累符号资本（Sklair, 2000），而理想主义话语则呼吁经由[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）塑造和平主义全球公民阶层（Murphy, 2002）；前国际文凭组织副总干事[[Ian Hill|伊恩·希尔]]（Ian Hill）将世界公民划分为实用层、教学层以及意识到共同人性的同情心思考者三层次（I. Hill, 2002），折射出[[International Education|国际教育]]在商业导向与社会责任之间的折中平衡。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---
 

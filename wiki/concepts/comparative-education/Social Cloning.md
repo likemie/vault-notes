@@ -6,7 +6,7 @@ aliases:
 summary: "比较教育政策借鉴中的一种技术统治主义幻想，指通过开发无缝的嵌入几何学，完全打破和消解接受国本土的情境抗性与免疫机制，实现跨国教育体制或评估模式的精准复制"
 type: concept
 domain: "comparative-education"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Global Universities Rankings]]"
   - "[[Performance Indicators]]"
   - "[[Educational Immunology]]"
+  - "[[Intellectual Colonization]]"
   - "[[Shape-Shifting]]"
   - "[[Quasi-markets in Higher Education]]"
   - "[[New Public Management]]"
@@ -37,7 +38,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-07-03
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -58,7 +59,7 @@ updated: 2026-11-19
 > - **[[Geometries of Insertion\|嵌入几何学]]的工具开发**
 >   社会克隆依赖一套“嵌入几何学”（Geometries of Insertion）。通过[[Global Universities Rankings\|全球大学排名]]、标准化[[Performance Indicators\|绩效指标]]和质量问责准则，这些数字技术能无视地缘文化差异，精准穿透接受国的行政系统，强制本国体制向克隆模板靠拢。
 > - **文化自主权与多样性的抹杀**
->   社会克隆在伦理上极具破坏性。为了让克隆的体制顺利落地，地方系统的抗拒（本土[[Educational Immunology\|免疫反应]]）必须被暴力清除。这一机制不仅消灭了不同的地方性知识，也导致全球大学和教育生态向单一的新自由主义公司化模型退化，构成严重的智识殖民（[[Argument_Cowen_2009_CE\|Cowen, 2009b, p. 324]]）。
+>   社会克隆在伦理上极具破坏性。为了让克隆的体制顺利落地，地方系统的抗拒（本土[[Educational Immunology\|免疫反应]]）必须被暴力清除。这一机制不仅消灭了不同的地方性知识，也导致全球大学和教育生态向单一的新自由主义公司化模型退化，构成严重的[[Intellectual Colonization|智识殖民]]（[[Argument_Cowen_2009_CE\|Cowen, 2009b, p. 324]]）。
 
 ---
 

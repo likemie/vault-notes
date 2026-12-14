@@ -11,10 +11,10 @@ aliases:
 summary: "Damon and Hart 提出的主我（I-Self）三个构成维度，李瑾以此解释文化学习模型在全球化与移民代际传承中为何通过身份认同保持持久性。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 4
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 14
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/learning-science-cognitive-science
   - theme/identity
@@ -22,25 +22,35 @@ tags:
   - theme/self-development
 related_concepts:
   - "[[Learning Virtues]]"
+  - "[[Alienation]]"
+  - "[[Surface and Deep Learning]]"
+  - "[[Learned Helplessness]]"
+  - "[[Multiculturalism]]"
+  - "[[Ontology]]"
+  - "[[Student Motivation]]"
+  - "[[Construct]]"
+  - "[[Paradigm]]"
   - "[[Pride in Learning]]"
+  - "[[Academic Achievement]]"
 related_theories:
   - "[[Cultural Models]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Jin Li]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
 confidence: high
 status: draft
 created: 2026-05-25
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
 
 > [!def] Self-Continuity, Self-Distinctness, and Self-Agency
-> 自我连续性（Self-Continuity）、自我独特性（Self-Distinctness）与自我能动性（Self-Agency）是心理学家威廉·戴蒙与丹尼尔·哈特（William Damon & Daniel Hart, 1988/1997）提出的主我（I-Self）三个构成维度。这三个维度构成了人类自我认同的核心心理基石，描述了个体在理解“我是谁、我因何独特、我能产生何种效能”时的基本心理需求。李瑾（[[Argument_Li_2012_Cambridge|Li, 2012, pp. 337–340]]）将该框架引入文化心理学与学习科学，用以阐释文化学习模型与学习美德在全球化迁徙背景下为何能够通过嵌入身份认同而展现出持久的代际传承力。
+> 自我连续性（Self-Continuity）、自我独特性（Self-Distinctness）与自我能动性（Self-Agency）是心理学家威廉·戴蒙与丹尼尔·哈特（William Damon & Daniel Hart, 1988/1997）提出的主我（I-Self）三个构成维度。这三个维度构成了人类自我认同的核心心理基石，描述了个体在理解“我是谁、我因何独特、我能产生何种效能”时的基本心理需求。[[Jin Li|李瑾]]（[[Argument_Li_2012_Cambridge|Li, 2012, pp. 337–340]]）将该框架引入文化心理学与学习科学，用以阐释文化学习模型与[[Learning Virtues|学习美德]]在全球化迁徙背景下为何能够通过嵌入身份认同而展现出持久的代际传承力。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 刻画主我认知中时间跨度上的同一感（连续性）、群体边界上的差异感（独特性）以及因果归因上的效能感（能动性）。
@@ -61,15 +71,15 @@ updated: 2026-12-07
 > [!contrast-table|notitle] 主我三维度的功能分野
 > | 维度 | 核心心理需求 | 文化嵌入通道 | 危机表现 |
 > |---|---|---|---|
-> | **自我连续性（Self-Continuity）** | 跨越时间变迁维持同一自我的知觉，将过去、现在与未来整合为连贯生命史 | 母文化价值观的代际口传心授，防止因激进涵化导致身份断裂 | 历史记忆丧失、存在主义虚无、文化疏离 |
-> | **自我独特性（Self-Distinctness）** | 感知自身拥有区别于他人的特质，确立清晰的群体归属边界 | 语言习俗、艺术仪式以及深层学习美德等文化标识 | 群体盲从、文化认同消融、边缘无依 |
-> | **自我能动性（Self-Agency）** | 感知自身是思想、行动、效能与成就的原发原因 | 在文化所重视的卓越领域（如数理或技艺）进行系统性技能培养 | 习得性无助、效能感低下、被动顺应 |
+> | **自我连续性（Self-Continuity）** | 跨越时间变迁维持同一自我的知觉，将过去、现在与未来整合为连贯生命史 | 母文化价值观的代际口传心授，防止因激进涵化导致身份断裂 | 历史记忆丧失、存在主义虚无、文化[[Alienation\|疏离]] |
+> | **自我独特性（Self-Distinctness）** | 感知自身拥有区别于他人的特质，确立清晰的群体归属边界 | 语言习俗、艺术仪式以及[[Surface and Deep Learning\|深层学习]]美德等文化标识 | 群体盲从、文化认同消融、边缘无依 |
+> | **自我能动性（Self-Agency）** | 感知自身是思想、行动、效能与成就的原发原因 | 在文化所重视的卓越领域（如数理或技艺）进行系统性技能培养 | [[Learned Helplessness\|习得性无助]]、效能感低下、被动顺应 |
 
 ---
 
 > [!feature] 核心要素
 > - **时间连续的叙事整合** 个体即使经历环境剧变，仍能通过自我连续性将过去的童年经验与当下的生活境遇组织进连贯的自传叙事中。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 337–338)]]
-> - **文化标识的边界维系** 自我独特性依赖于母文化符号系统的滋养，为处于多元文化接触中的个体提供自尊与归属锚点。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 338–339)]]
+> - **文化标识的边界维系** 自我独特性依赖于母文化符号系统的滋养，为处于[[Multiculturalism|多元文化]]接触中的个体提供自尊与归属锚点。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 338–339)]]
 > - **优势领域的因果赋权** 自我能动性要求文化社群向儿童反馈特定的技能实践，使个体在完成挑战时确认自身的行动者因果力量。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 339)]]
 
 ---
@@ -78,11 +88,11 @@ updated: 2026-12-07
 > **文化传承与身份嵌入机制** 探讨文化信念在多代移民群体中为何不易被主流涵化完全抹平。
 
 > [!claim] Li, J.
-> **移民社群中文化信念的持久性** 李瑾（[[Argument_Li_2012_Cambridge|Li, 2012, pp. 335–340]]）指出，实证研究反复表明，多代移民即使在日常生活社交语言上高度涵化，依然在更深层次上维系着母文化的核心价值观。第三代与第四代日裔美国人仍强烈认同勤奋、刻苦等[[Learning Virtues|学习美德]]（Schneider et al., 1994）。这种文化持久性的机制在于：学习信念通过自我连续性、自我独特性与自我能动性，直接构成个体界定“我是谁、我来自何处、我因何而努力”的本体论答案。
+> **移民社群中文化信念的持久性** 李瑾（[[Argument_Li_2012_Cambridge|Li, 2012, pp. 335–340]]）指出，实证研究反复表明，多代移民即使在日常生活社交语言上高度涵化，依然在更深层次上维系着母文化的核心价值观。第三代与第四代日裔美国人仍强烈认同勤奋、刻苦等[[Learning Virtues|学习美德]]（Schneider et al., 1994）。这种文化持久性的机制在于：学习信念通过自我连续性、自我独特性与自我能动性，直接构成个体界定“我是谁、我来自何处、我因何而努力”的[[Ontology|本体论]]答案。
 
 ---
 
-> [!concept-proposition] 命题二｜远离母本土的迁徙情境强化了依赖文化模型维系自我认同的需求
+> [!concept-proposition] 命题二｜远离母本土的迁徙情境强化了依赖[[Cultural Models|文化模型]]维系自我认同的需求
 > **海外群体文化守正机制** 解释海外移民在特定观念层面呈现出比母国同胞更为传统的文化滞留现象。
 
 > [!claim] Li, J.
@@ -93,7 +103,7 @@ updated: 2026-12-07
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 经验情境 | 代表学者 |
 > |---|---|---|---|
-> | **文化持久性命题** | 文化价值观通过嵌入主我三维度转化为持久稳定的身份认同 | 多代移民家庭、少数族裔学习动机与学业发展 | [[Argument_Li_2012_Cambridge\|Li (2012)]]; Damon and Hart (1988) |
+> | **文化持久性命题** | 文化价值观通过嵌入主我三维度转化为持久稳定的身份认同 | 多代移民家庭、少数族裔[[Student Motivation\|学习动机]]与学业发展 | [[Argument_Li_2012_Cambridge\|Li (2012)]]; Damon and Hart (1988) |
 > | **文化锚定命题** | 迁徙异乡激发出依托原初文化模型维系边界的心理守正需求 | 跨国移民社群、双文化个体的涵化适应 | [[Argument_Li_2012_Cambridge\|Li (2012)]] |
 
 ---
@@ -108,7 +118,7 @@ updated: 2026-12-07
 > [!debates|notitle] 学术争议
 >
 > > [!axis] 西方个体主义自我模型 vs 关系性自我图式
-> > 争论源自西方心理学的主我三维度构念能否有效跨文化迁移至重视互依与人际网状联系的东亚文化社群。
+> > 争论源自西方心理学的主我三维度[[Construct|构念]]能否有效跨文化迁移至重视互依与人际网状联系的东亚文化社群。
 > >
 > > - **普遍发展架构派（Damon & Hart, 1988）** 认为自我连续性与能动性属于人类心智健全发展的跨文化普遍基石。
 > > - **文化关系论学派（Markus & Kitayama, 1991）** 提示东亚文化中的自我在很大程度上以关系和情境义务为导向，三维度内涵可能需要做出关系性重构。
@@ -124,9 +134,9 @@ updated: 2026-12-07
 >
 > | 条目 | 类型 | 关系 |
 > |:---|:---|:---|
-> | [[Cultural Models]] | 理论 | 文化模型为主我三维度的健康建构提供具体的认知范式与价值内容。 |
+> | [[Cultural Models]] | 理论 | 文化模型为主我三维度的健康建构提供具体的认知[[Paradigm\|范式]]与价值内容。 |
 > | [[Learning Virtues]] | 概念 | 学习美德通过嵌入主我三维度成为移民群体代际坚守的身份标记。 |
-> | [[Pride in Learning]] | 概念 | 三个维度协同作用激发了个体对文化群体的归属感与学业成就自豪感。 |
+> | [[Pride in Learning]] | 概念 | 三个维度协同作用激发了个体对文化群体的归属感与[[Academic Achievement\|学业成就]]自豪感。 |
 
 ---
 

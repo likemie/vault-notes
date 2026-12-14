@@ -7,7 +7,7 @@ aliases:
 summary: "游牧教育是指面向游牧及半游牧畜牧群体的教育政策与教学供给模式；它处于国家推行定居化同化规训与游牧社群维护生计自主权的双重张力之中，既被现代国家用作终结流动性并纳入行政管辖的中心工具，又被游牧家庭策略性地用作防范生计风险、积累社会资本并摆脱外部剥削依赖的家庭保障机制。"
 type: concept
 domain: "comparative-education"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Traveller Education]]"
   - "[[Boarding Schools]]"
   - "[[Disciplina and Doctrina]]"
+  - "[[Multiculturalism]]"
   - "[[Paradigm]]"
   - "[[Discourse]]"
   - "[[Champ]]"
@@ -38,6 +39,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Gita Steiner-Khamsi]]"
+  - "[[Michael Rutter]]"
   - "[[Noah Sobe]]"
 related_facts:
   - "[[Education for All]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-10
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -76,7 +78,7 @@ updated: 2026-11-11
 > |------|-------------------------------|---------------------------------------------|----------------------------------------|
 > | 生产基础 | 依赖广袤草场的季节性迁徙畜牧业 | 依赖城市边缘修配、手工业、零工与商贸的大篷车巡回 | 依赖固定耕地、工商业与稳定社区的定居生产 |
 > | 空间特征 | 随水草周期远距离、大范围流转 | 沿公路网络、临时营地与城市边缘区隔流动 | 固定学区边界、永久校舍与就近划片入学 |
-> | 核心政策张力 | 国家定居化同化[[Disciplina and Doctrina\|规训]] vs 游牧民多元生计抗风险 | 边缘化社会漫游污名 vs 多元文化学校空间适应 | 标准化班级教学规训 vs 升学绩效与[[Human Capital Theory\|人力资本]]分流 |
+> | 核心政策张力 | 国家定居化同化[[Disciplina and Doctrina\|规训]] vs 游牧民多元生计抗风险 | 边缘化社会漫游污名 vs [[Multiculturalism\|多元文化]]学校空间适应 | 标准化班级教学规训 vs 升学绩效与[[Human Capital Theory\|人力资本]]分流 |
 
 ---
 
@@ -119,7 +121,7 @@ updated: 2026-11-11
 > **边缘群体反向赋权与保险机制维度** 考察处于权力边缘的游牧民如何在面对国家政策与经济现代化冲击时，通过主动借用教育资源维护家庭长远生存。
 
 > [!claim] Dyer, C.
-> **家庭保险与去依附能动性** 印度西部古吉拉特邦的拉巴里（Rabari）游牧民并未盲目顺从国家的定居化改造，亦未彻底拒绝现代教育；面对开发建设对传统放牧走廊的蚕食，游牧家庭展现出高度精明的能动性，将受教育视为获取社会资本的工具。他们有意识地抽调一名男孩进入学校，以此建立非农经济后备保障，并通过掌握读写算能力摆脱长期受制于外部定居文盲经纪人的屈从地位。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 367)]]
+> **家庭保险与去依附能动性** 印度西部古吉[[Michael Rutter|拉特]]邦的拉巴里（Rabari）游牧民并未盲目顺从国家的定居化改造，亦未彻底拒绝现代教育；面对开发建设对传统放牧走廊的蚕食，游牧家庭展现出高度精明的能动性，将受教育视为获取社会资本的工具。他们有意识地抽调一名男孩进入学校，以此建立非农经济后备保障，并通过掌握读写算能力摆脱长期受制于外部定居文盲经纪人的屈从地位。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 367)]]
 
 ---
 

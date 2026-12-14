@@ -7,9 +7,9 @@ title: "Argument_Sobe_Fischer_2009_MobilityMigration"
 argument_key: "Argument_Sobe_Fischer_2009_MobilityMigration"
 argument_display_title: "Mobility, migration and minorities in education"
 argument_kind: "book-chapter"
-argument_related_count: 58
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 64
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 authors:
   - "[[Sobe, N. W.]]"
@@ -45,9 +45,11 @@ related_concepts:
   - "[[Traveller Education]]"
   - "[[Nomadic Education]]"
   - "[[Temporalization of Space]]"
+  - "[[Post-histoire]]"
   - "[[Transnational Education]]"
   - "[[Developmentalism]]"
   - "[[European Education Space]]"
+  - "[[Student Attitude]]"
   - "[[The Sublime]]"
   - "[[Study Population and Sample]]"
   - "[[Lifelong Learning]]"
@@ -60,10 +62,13 @@ related_concepts:
   - "[[Language Skills]]"
   - "[[Heterogeneity]]"
   - "[[Champ]]"
+  - "[[Multiculturalism]]"
   - "[[Boarding Schools]]"
   - "[[Paradigm]]"
   - "[[International Education]]"
   - "[[Knowledge Questions]]"
+  - "[[Methexis]]"
+  - "[[Inclusive Education]]"
   - "[[Research Scope]]"
   - "[[Document]]"
 related_theories:
@@ -84,6 +89,7 @@ related_persons:
   - "[[Nikolas Rose]]"
   - "[[António Nóvoa]]"
   - "[[Ben Levin]]"
+  - "[[Michael Rutter]]"
   - "[[Noah Sobe]]"
 related_facts:
   - "[[EU]]"
@@ -101,7 +107,7 @@ sources:
 part_of: "[[books/Cowen(Ed.)_2009_Springer/Cowen(Ed.)_2009_Springer|Cowen(Ed.)_2009_Springer]]"
 status: completed
 created: 2026-10-10
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 ---
 
@@ -174,7 +180,7 @@ updated: 2026-11-15
 
 > [!critique] 启蒙时间进化论对地理空间的殖民与贬抑
 > - **[[Temporalization of Space|空间的时间化]]机制（Temporalization of Space）** 欧洲殖民者在美洲与大洋洲原住民的生产生活方式中，自负地寻找古希腊人、古罗马人乃至史前野蛮人的影子（Sayre, 1997），把原始（Primitive）确立为具有正统学术外衣的分类范畴。（p. 360）
-> - **文明等级论的殖民辩护** 将非西方空间贬抑为落后历史阶段，为欧洲帝国主义的殖民扩张与自称的开化使命提供了理所当然的借口。
+> - **文明等级论的殖民辩护** 将非西方空间贬抑为落[[Post-histoire|后历史]]阶段，为欧洲帝国主义的殖民扩张与自称的开化使命提供了理所当然的借口。
 > - **当代教育政策中的残留** [[Thomas S. Popkewitz|托马斯·S·波普科维茨]]（Popkewitz, 1998）指出，这种将少数群体固定在欠缺文明习惯、急需外部改造观念中的思维惯性，依然潜藏在当代西方教育的同化与补偿政策之中。
 
 > [!sub-claim] 2. 领地划界、统计制图与空间模型共同赋予学校圈禁人群与筛选资格的双重功能
@@ -208,7 +214,7 @@ updated: 2026-11-15
 
 ### 步骤二　欧美政策话语对学生流动施加了两极对立的阶层道德评价
 
-> [!claim] 核心判断：政策话语对待流动的态度取决于主体的社会阶层，跨国精英与底层弱势群体遭受截然不同的价值评判
+> [!claim] 核心判断：政策话语对待流动的[[Student Attitude|态度]]取决于主体的社会阶层，跨国精英与底层弱势群体遭受截然不同的价值评判
 > [[EU|欧洲联盟]]将大学生的跨境求学颂扬为培育共同欧洲认同与现代职场[[Competitiveness|竞争力]]的制度资产，而美国基础教育问责制则将中小学中途转校贬斥为表征家庭贫困、学校失职与学业落后的病态漂泊。（pp. 361–364）
 
 > [!sub-claim] 1. 欧洲一体化将跨国高校学生流动建构为高尚的公民美德与灵活就业资本
@@ -294,7 +300,7 @@ updated: 2026-11-15
 
 > [!sub-claim] 5. 印度游牧部族在国家强制定居化教育政策下，主动利用识字资本防范外部生存风险
 
-在发展中国家，[[Nomadic Education|游牧教育]]（Nomadic Education）面临着国家[[Sedentarism|定居主义]]（Sedentarism）同化与部族生存自保的深刻冲突。印度西部古吉拉特邦的拉巴里（Rabari）游牧部族是当地最为边缘化的群体之一，其季节性放牧生活正受到工业开发项目的严重挤压。（pp. 366–367）
+在发展中国家，[[Nomadic Education|游牧教育]]（Nomadic Education）面临着国家[[Sedentarism|定居主义]]（Sedentarism）同化与部族生存自保的深刻冲突。印度西部古吉[[Michael Rutter|拉特]]邦的拉巴里（Rabari）游牧部族是当地最为边缘化的群体之一，其季节性放牧生活正受到工业开发项目的严重挤压。（pp. 366–367）
 
 > [!case] 印度古吉拉特邦拉巴里游牧民的识字策略与定居博弈
 > - **国家自上而下的强制定居化倾向** 对游牧部族而言，现代公立学校常常被国家用作推动定居化（Sedentarization）的行政工具，试图通过把孩子集中在学校来逐步消除传统游牧习俗（Dyer, 2001）。（pp. 366–367）
@@ -306,7 +312,7 @@ updated: 2026-11-15
 > |---|---|---|---|---|---|
 > | **中国** | 约 2000 万农村进城务工随迁儿童；向东部沿海特大城市集聚。 | 城乡二元劳动力内部流动；城市面临人口承载与公共服务排斥。 | 严格依据[[Hukou System\|户口登记制度]]；门槛从显性身份转向积分制。 | 公立名额短缺；打工子弟学校在 2006 年北京遭遇集中强制取缔。 | 农民工自筹自办非正规打工子弟学校，填补制度空白。（p. 365） |
 > | **美国** | 跨国与跨州季节性农业无证农工子女（Children of the Road）。 | 跨国入境与农业带跨州季节性穿梭；乡村与农田边缘集聚。 | 1982 年《[[Plyler v. Doe 1982\|普莱勒诉多伊案]]》裁定公立学校不得核查移民身份。 | 语言障碍导致的班级隔离；迁徙导致课程脱节；教师缺乏培训。（pp. 365–366） | 依托流动教育协作网络与家校组织争取平权和升学资助。 |
-> | **西班牙** | 摩洛哥、拉美与东欧移民后代；外籍人口急增至 9%。 | 由传统移民输出国历史性逆转为大规模多源头移民接收国。 | 推进跨文化教育取向（Enfoque Intercultural）；学籍门槛相对包容。 | 班级生源高度异质化；西语薄弱；流动客与定居移民边界模糊。 | 移民社群在社区与学校积极争取双语过渡与多元文化承认。（p. 366） |
+> | **西班牙** | 摩洛哥、拉美与东欧移民后代；外籍人口急增至 9%。 | 由传统移民输出国历史性逆转为大规模多源头移民接收国。 | 推进跨文化教育取向（Enfoque Intercultural）；学籍门槛相对包容。 | 班级生源高度异质化；西语薄弱；流动客与定居移民边界模糊。 | 移民社群在社区与学校积极争取双语过渡与[[Multiculturalism\|多元文化]]承认。（p. 366） |
 > | **英国** | 大篷车游民与东欧罗姆儿童；[[Traveller Education\|旅行者教育]]实践。 | 境内传统大篷车漫游穿梭叠加后冷战跨国东欧罗姆难民迁入。 | 地方教育当局推行多元文化融入政策；面临流浪者社会污名。 | 学校高度结构化的物理建筑空间（桌椅、走廊）与自由游居生活节奏产生严重文化失调。 | 游民家庭坚持文化边界，在学校内部争取弹性考勤与文化保留。（pp. 366–367） |
 > | **印度** | 西部古吉拉特邦拉巴里游牧部族；[[Nomadic Education\|游牧教育]]实践。 | 传统游牧迁徙路线遭受国家工业化与水利开发项目割裂蚕食。 | 国家将公立[[Boarding Schools\|寄宿学校]]作为强制推行部族定居化（Sedentarization）的核心工具。 | 外部正规课程内容与传统畜牧生态知识严重脱节且贬低游牧传统。 | 家庭战略性将一个儿子送入学校作为家庭生存保险，换取读写资本。（p. 367） |
 
@@ -374,9 +380,9 @@ updated: 2026-11-15
 > *In the United States, since the 1982 Plyler v. Doe Supreme Court decision, the equal protection clause of the constitution has been held to grant to the children of illegal aliens the right to a free, public education. Though not all migrant students in the US are of 'undocumented status,' this decision was pivotal in regularizing the provision of education to migrant students.*
 
 > [!citation-card] 整合知识系统与参与公平的[[Two Problematics of Educational Inclusion and Exclusion|双重问题式]]
-> [[Thomas S. Popkewitz|波普科维茨]]和林德布拉德建议我们从[[Knowledge Questions|知识问题]]式与公平-参与问题式双重视角切入教育包容与排斥。后者关注个体与群体在教育与社会实践中的准入与代表性，强调国家作为利益驱动的主体；前者则聚焦于判定何为得体与失范、美德与缺陷的文化推理与实践系统。将这两种问题式结合起来是一项艰巨挑战；然而，考察学校赖以运作的空间实践，正是推进这一议程极富成果的路径。（pp. 367–368）
+> [[Thomas S. Popkewitz|波普科维茨]]和林德布拉德建议我们从[[Knowledge Questions|知识问题]]式与公平-[[Methexis|参与问题]]式双重视角切入教育包容与排斥。后者关注个体与群体在教育与社会实践中的准入与代表性，强调国家作为利益驱动的主体；前者则聚焦于判定何为得体与失范、美德与缺陷的文化推理与实践系统。将这两种问题式结合起来是一项艰巨挑战；然而，考察学校赖以运作的空间实践，正是推进这一议程极富成果的路径。（pp. 367–368）
 >
-> *Popkewitz and Lindblad (2000) recommend that we approach the issue of educational inclusion and exclusion as involving both a problematic of knowledge and an equity-participation problematic... To join these two problematics is a formidable analytic challenge; however, we propose that looking at the spatial practices within which and by which schools operate is one productive way to undertake such a project.*
+> *Popkewitz and Lindblad (2000) recommend that we approach the issue of educational [[Inclusive Education|inclusion]] and exclusion as involving both a problematic of knowledge and an equity-participation problematic... To join these two problematics is a formidable analytic challenge; however, we propose that looking at the spatial practices within which and by which schools operate is one productive way to undertake such a project.*
 
 ---
 

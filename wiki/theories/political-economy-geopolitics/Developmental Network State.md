@@ -10,7 +10,7 @@ aliases:
 summary: "Fred Block（2008）与 Christopher Ansell（2000）提出的科技创新政治经济学理论，指区别于东亚集权科层发展型国家与英美放任规制国家的全新国家形态，强调国家通过分布式、去中心化的联邦机构网络与产学研多方协同促进颠覆性创新。Fuchs（2010）在此基础上提出批判性修正，证明国家公共代理人超越消极中介撮合，通过嵌入型网络治理主动引导国家战略技术轨道。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 56
+theory_related_count: 57
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Heterogeneity]]"
   - "[[Alienation]]"
+  - "[[American Exceptionalism]]"
 related_theories:
   - "[[Developmental State]]"
   - "[[Systems of Innovation]]"
@@ -86,7 +87,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-12-08
+updated: 2026-12-14
 ---
 
 ---
@@ -247,7 +248,7 @@ updated: 2026-12-08
 > > - **劳工技能与制造业基础遭漠视** 新自由主义“低技能劳动力路径”导致高科技生产线工人技能脱节、薪资停滞与工会弱化，削弱了尖端技术在本土规模化制造的根基。[[Argument_Block_2008_PS|(Block, 2008, pp. 199–200)]]
 >
 > > [!axis] 美国模式的独特性 vs 发展型网络国家的可移植性
-> > - **美国例外论** 认为 DNS 依赖美国超强的顶尖[[Research Universities|研究型大学]]群、充沛的风投资本与庞大的国防采购内需，其他国家难以复制。
+> > - **[[American Exceptionalism|美国例外论]]** 认为 DNS 依赖美国超强的顶尖[[Research Universities|研究型大学]]群、充沛的风投资本与庞大的国防采购内需，其他国家难以复制。
 > > - **制度扩散论** 欧洲创新理事会（EIC）、英国先进研究与发明局（ARIA）以及日本 Moonshot 计划的设立表明，DNS 模式正成为全球应对颠覆性技术创新的主流借鉴范本。
 
 ---

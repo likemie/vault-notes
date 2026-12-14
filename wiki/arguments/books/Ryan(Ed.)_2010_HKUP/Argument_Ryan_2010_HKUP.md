@@ -10,7 +10,7 @@ title: "Argument_Ryan_2010_HKUP"
 argument_key: "Argument_Ryan_2010_HKUP"
 argument_display_title: "International Education and the Chinese Learner"
 argument_kind: "book"
-argument_related_count: 16
+argument_related_count: 18
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#ede9fe"
@@ -30,10 +30,12 @@ tags:
 related_concepts:
   - "[[International Education]]"
   - "[[Chinese Learner]]"
+  - "[[Social Economy]]"
   - "[[Paradigm]]"
   - "[[Fourth Culture]]"
   - "[[International Schools]]"
   - "[[Transnational Education]]"
+  - "[[Multiculturalism]]"
   - "[[Champ]]"
   - "[[Democratic Education]]"
 related_theories: []
@@ -54,7 +56,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-16
-updated: 2026-11-11
+updated: 2026-12-14
 year: 2010
 doi: ""
 citation_aliases:
@@ -69,7 +71,7 @@ citation_aliases:
 
 > [!abstract] 理论框架
 > 全书未采用单一理论框架，但以下理论资源在各章中不同程度地被调用：
-> - **[[Paul Morris]] 的教育四象限（学术理性主义、社会经济效率、儿童中心、社会重建）**— Schmidt（第 5 章）用于论证价值观为本课程的理论定位(pp. 6–7)
+> - **[[Paul Morris]] 的教育四象限（学术理性主义、[[Social Economy|社会经济]]效率、儿童中心、社会重建）**— Schmidt（第 5 章）用于论证价值观为本课程的理论定位(pp. 6–7)
 > - **[[Pierre Bourdieu]] 的认同与语言理论** — Miller（第 7 章）用于分析中国职前教师在澳大利亚的认同与语言问题(p.9]])
 > - **后现代文化[[Paradigm\|范式]]** — Wang（第 8 章）引用，认为文化与认同是流动的，一种文化声称优于另一种即为"帝国主义"(p.11]])
 > - **Deveney 的 "[[Fourth Culture\|第四文化]]"概念** — Jabal（第 4 章）用于分析在香港[[International Schools\|国际学校]]中就读的[[Chinese Learner\|中国学习者]]的特殊文化空间(p.5]])
@@ -84,7 +86,7 @@ citation_aliases:
 
 > **第 1 层（第 1–2 章）：奠定基础，打破刻板印象。** Slethaug 描绘[[International Education\|国际教育]]的增长全景图、确立[[Chinese Learner\|中国学习者]]的核心地位；Ryan 系统审视关于中国学习者的缺陷型和优势型刻板印象，提出去本质化的[[Analytic Framework\|分析框架]]。
 
-> **第 2 层（第 3–5 章）：聚焦香港[[International Schools\|国际学校]]中的中国学习者。** Forse 从结构层面分析 [[English Schools Foundation Hong Kong\|ESF]] 系统转型；Jabal 从社会学视角考察学生的多元文化体验；Schmidt 探讨价值观为本课程与社会良知的培育。
+> **第 2 层（第 3–5 章）：聚焦香港[[International Schools\|国际学校]]中的中国学习者。** Forse 从结构层面分析 [[English Schools Foundation Hong Kong\|ESF]] 系统转型；Jabal 从社会学视角考察学生的[[Multiculturalism|多元文化]]体验；Schmidt 探讨价值观为本课程与社会良知的培育。
 
 > **第 3 层（第 6–9 章）：考察跨国高等教育中的教学互动。** Vinther 讨论丹麦语境；Miller 分析在澳中国职前教师的认同问题；Wang and Zhu 分别从美方和中方视角审视在中国的跨文化教学实践。
 

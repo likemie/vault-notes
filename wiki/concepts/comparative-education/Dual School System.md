@@ -12,7 +12,7 @@ aliases:
 summary: "19世纪在欧洲大陆确立的阶级分选式教育制度，由面向平民大众的初等终点性轨道与面向大资产阶级和统治精英的中等文理学术轨道构成，形成阶层固化与教育特权再生产的二元学制格局"
 type: concept
 domain: "comparative-education"
-related_count: 42
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[Foundational Literacy and Numeracy]]"
   - "[[Culture Générale]]"
+  - "[[Social Class]]"
   - "[[Tracking]]"
   - "[[Conatus]]"
   - "[[Competitiveness]]"
@@ -60,6 +61,7 @@ related_persons:
   - "[[Pierre Bourdieu]]"
   - "[[François Guizot]]"
 related_facts:
+  - "[[Gymnasium]]"
   - "[[Gesamtschule]]"
   - "[[Common School Movement]]"
   - "[[Guizot Law of 1833]]"
@@ -75,7 +77,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-11-21
+updated: 2026-12-14
 ---
 
 ---
@@ -85,10 +87,10 @@ updated: 2026-11-21
 双轨学制（Dual School System），又称双轨制学制或阶级分选学制（Selective [[Classroom Assessment Scoring System|CLASS System]] of Schools），是指 19 世纪在西欧与中欧（以法国、普鲁士及英国为典型）形成的自上而下相互平行、互不沟通的二元教育组织架构。
 
 > [!def] Dual School System
-> 双轨学制是近代欧洲民族国家在资产阶级革命与工业化进程中确立的阶级再生产制度机器。该体制将适龄人口在法理与组织上划分为两条性质截然对立的轨道：一轨是面向广大劳动平民的初等教育系统（初级小学与高级初小），传授[[Foundational Literacy and Numeracy|基础读写算]]与职业技术，以劳动技能培训和道德驯化为轴心，具有不可升学的终点性质；另一轨是面向大资产阶级与贵族子弟的中等教育系统（文理中学预备班 ➔ 文理中学 ➔ 大学），传授文理融通的古典“[[Culture Générale\|普通文化]]”，垄断文凭会考与国家统治精英的晋升渠道。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 28–30)]]
+> 双轨学制是近代欧洲民族国家在资产阶级革命与工业化进程中确立的阶级再生产制度机器。该体制将适龄人口在法理与组织上划分为两条性质截然对立的轨道：一轨是面向广大劳动平民的初等教育系统（初级小学与高级初小），传授[[Foundational Literacy and Numeracy|基础读写算]]与职业技术，以劳动技能培训和道德驯化为轴心，具有不可升学的终点性质；另一轨是面向大资产阶级与贵族子弟的中等教育系统（[[Gymnasium|文理中学]]预备班 ➔ 文理中学 ➔ 大学），传授文理融通的古典“[[Culture Générale\|普通文化]]”，垄断文凭会考与国家统治精英的晋升渠道。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 28–30)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 指称近代欧洲国家通过国家立法直接将社会阶级分层法典化、制度化固化的宏观教育结构形态。
+> - **含义** 指称近代欧洲国家通过国家立法直接将[[Social Class|社会阶级]]分层法典化、制度化固化的宏观教育结构形态。
 > - **用途** 揭示 19 世纪立宪君主制与大资产阶级政权如何在推行全民初等普及义务的同时，通过阻断升学接口防范平民阶层向上流动，维系统治阶级的政治垄断地位。
 > - **边界** 严格区别于现代[[Gesamtschule|综合中学]]内部按能力测验进行的微观分轨（[[Tracking]]）；双轨学制是**学校体系之间（between-school）与教育秩序之间（between-orders）的法定阶级隔离**，平民子弟在进入初等学校的那一刻起，便在制度上被排斥在通往中等学术中学的通道之外。
 
@@ -124,7 +126,7 @@ updated: 2026-11-21
 
 > [!feature] 核心要素
 > - **终点性平民初等轨道（Primary Terminal Order / Volksschule）** 面向工农平民与城市贫民；初级小学传授读写算（3Rs）、母语法语或德语通用语、度量衡以及立德固本的宗教道德教化；在超 6,000 人工商业城镇增设高级初等小学（*écoles primaires supérieures* / *Bürgerschulen*），传授商业簿记、制图与实用数理；全轨道以培养勤勉守法的产业劳动力与安抚社会戾气为首要功能，严格封堵升入大学的通道。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 28–29)]]
-> - **排他性精英中等学术轨道（Secondary Academic Order / Gymnasium / Lycée）** 面向贵族、大金融资本家与高级官僚；自设专属的中学附属收费初等预备班（避免与平民子弟混同）；课程以拉丁文、希腊古典文学、严密几何与哲学修辞的“[[Culture Générale\|普通文化]]（*culture générale*）”为核心；全权垄断大学入学会考（Baccalauréat / Abitur）与大学准入，为国家再生产官僚、法官、学者与政治统治精英。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 29–30)]]
+> - **排他性精英中等学术轨道（Secondary Academic Order / [[Gymnasium]] / Lycée）** 面向贵族、大金融资本家与高级官僚；自设专属的中学附属收费初等预备班（避免与平民子弟混同）；课程以拉丁文、希腊古典文学、严密几何与哲学修辞的“[[Culture Générale\|普通文化]]（*culture générale*）”为核心；全权垄断大学入学会考（Baccalauréat / Abitur）与大学准入，为国家再生产官僚、法官、学者与政治统治精英。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 29–30)]]
 > - **师资培养体系的二元断裂（Bifurcated Teacher Pipelines）** 初等小学教师来自独立设置的中等[[Normal School\|师范学校]]（Normal School），学生大多出身平民阶层，仅受过实用教学技能操练；而文理中学教师必须出自综合大学文理学院或巴黎高等师范学校，拥有深厚学术声望与独立知识分子地位；两支师资在薪资待遇、知识素养与社会阶层上互不往来。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 27–28)]]
 > - **学费门槛与制度性准入壁垒（Financial and Latin Gatekeeping）** 精英中等学校收取昂贵学费，且入学考试硬性要求掌握古典语言语法；大众初等学校毕业生由于从未被讲授过拉丁文与高级数学，即便学业拔尖也无法跨越这道制度性鸿沟。
 
@@ -167,7 +169,7 @@ updated: 2026-11-21
 > **大资产阶级立宪秩序的法理辩护机制** 沃尔特·布鲁尔与罗伯茨深刻剖析了以法国1833 年[[Guizot Law of 1833\|基佐法案]]为代表的双轨制立法实质：七月王朝的立宪大资产阶级是构筑了一套精密的阶级辩护体系，有别于真正追求教育民主与阶层流动；他们通过初级公学向大众分配基础识字以维持社会安宁并适应工业工场纪律，通过高级初小向中产阶层提供技术出路，而将最核心的国家治理文凭与学术教养死死封锁在中等中学内，以国家强制力完成了统治阶级的代际封闭再生产。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 28–29)]]；引自 Brewer (1971:58); Roberts (1996:406)
 
 > [!claim] [[Victor Cousin\|Cousin, V.]]
-> **学校层级与社会阶级分工的宿命论契合** 维克多·库森在论证中指出，社会必然存在着不同等级的现实分工，教育学制度的设计必须与这一客观现实相称。初等小学是普及性的道德启蒙，而文理中学所磨砺的心智训练（[[Culture Générale\|普通文化]]）专属于承担国家公共理性职责的高级阶层；如果打破双轨界限诱导大众普遍追求学术中等教育，只会制造心怀不满的失意文人阶层，引发社会政治动乱。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 29–30)]]
+> **学校层级与[[Social Class|社会阶级]]分工的宿命论契合** 维克多·库森在论证中指出，社会必然存在着不同等级的现实分工，教育学制度的设计必须与这一客观现实相称。初等小学是普及性的道德启蒙，而文理中学所磨砺的心智训练（[[Culture Générale\|普通文化]]）专属于承担国家公共理性职责的高级阶层；如果打破双轨界限诱导大众普遍追求学术中等教育，只会制造心怀不满的失意文人阶层，引发社会政治动乱。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 29–30)]]
 
 ---
 
@@ -252,7 +254,7 @@ updated: 2026-11-21
 > | [[Tracking]] | 概念 | 记录法定双轨学制终结后，学校分流机制向现代综合中学内部学力分轨的历史演进。 |
 > | [[Normal School]] | 概念 | 专为双轨学制中的初等平民轨道批量生产专职小学教师的专门师范机器。 |
 > | [[General Education]] | 概念 | 双轨学制中精英中等学术轨道所垄断的核心文理融通课程理想（[[Culture Générale\|普通文化]]）。 |
-> | [[Bildung]] | 概念 | 德意志文理中学在双轨学制中用以标榜精英心智全面陶冶的教化哲学。 |
+> | [[Bildung]] | 概念 | 德意志[[Gymnasium\|文理中学]]在双轨学制中用以标榜精英心智全面陶冶的教化哲学。 |
 > | [[Conditioned State Theory]] | 理论 | 阐明受限国家在外围依附性资本积累中，如何通过教育扩张维系合法性并形成结构性双轨教育。 |
 > | [[Compensatory Legitimation]] | 理论 | 解释受限国家在财政危机与经济脆弱中，利用双轨教育扩张向社会各阶层提供边际文凭作为政治补偿。 |
 > | [[Guizot Law of 1833]] | 政策事实 | 法国七月王朝奠定初等初级、初等高级与文理中学阶级双轨学制的基石性法案。 |

@@ -9,7 +9,7 @@ aliases:
 summary: "20世纪前中期主导欧洲比较教育学术研究的人文主义古典范式，由弗里德里希·施奈德与尼古拉斯·汉斯奠立；该理论主张在民族国家教育体系的多样性表象背后，探寻由民族性格、地理环境、经济生产、宗教信仰与文化哲学构成的深层驱动力（Triebkräfte），揭示国家教育形态的历史发生学机制与内在趋同性。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 25
+theory_related_count: 26
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Rich and Thick Description]]"
   - "[[Determinism]]"
   - "[[Big Ideas]]"
+  - "[[Multiculturalism]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Critical Theory]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-29
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -135,7 +136,7 @@ updated: 2026-12-09
 > [!debates] 理论局限与当代批判
 >
 > > [!axis] [[Determinism|决定论]]倾向与动态变迁解释力不足
-> > - **静态本质主义风险** 批判学者指出，驱动力理论过分倚重“[[National Character|国民性格]]”等宏[[Big Ideas|大概念]]，容易陷入文化本质主义与刻板印象，难以有效解释战后全球化、移民潮与多元文化社会的微观动态重构。
+> > - **静态本质主义风险** 批判学者指出，驱动力理论过分倚重“[[National Character|国民性格]]”等宏[[Big Ideas|大概念]]，容易陷入文化本质主义与刻板印象，难以有效解释战后全球化、移民潮与[[Multiculturalism|多元文化]]社会的微观动态重构。
 > > - **方法论主观性** 因素分类在很大程度上依赖研究者个人的历史洞察与直觉领悟，缺乏现代经验社会科学所需的测量效度与可复现性检验标准。
 
 ---

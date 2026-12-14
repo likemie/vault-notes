@@ -9,7 +9,7 @@ subtype: organization
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 17
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -26,6 +26,8 @@ related_concepts:
   - "[[New Public Management]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Epistemology]]"
+  - "[[Multiculturalism]]"
+  - "[[Regionness]]"
 related_theories: []
 related_methods:
   - "[[Questionnaire]]"
@@ -49,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -120,7 +122,7 @@ updated: 2026-11-11
 > > [!axis] 西方量化测量与毛利本土[[Epistemology|认识论]]整合
 > > 争论聚焦于标准化测评工具如何有效兼顾毛利文化传统与双语教育情境。
 > > 
-> > - **多元文化主张** 强调开发以毛利哲学为基础的本土评价框架。
+> > - **[[Multiculturalism|多元文化]]主张** 强调开发以毛利哲学为基础的本土评价框架。
 > > - **国家测评立场** 致力于构建兼具心理测量信效度与文化适应性的双轨测评体系。
 
 ---
@@ -133,4 +135,4 @@ updated: 2026-11-11
 > | [[Teaching and Learning Research Initiative]] | 事实 (项目) | NZCER 受托担任管理中枢的国家级教学科研基金。 |
 > | [[Best Evidence Synthesis]] | 事实 (项目) | 与新西兰教育部[[Research Synthesis\|证据综合]]项目协同，为国家教育提供实证依据。 |
 > | [[Education Review Office]] | 事实 (组织) | 同为新西兰教育质量保障生态的法定机构，分别承担独立科研与外部视导职能。 |
-> | [[Australian Council for Educational Research]] | 事实 (组织) | 大洋洲区域性质相同的国家级教育研究与测评法定智库。 |
+> | [[Australian Council for Educational Research]] | 事实 (组织) | 大洋洲[[Regionness\|区域性]]质相同的国家级教育研究与测评法定智库。 |

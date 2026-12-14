@@ -7,7 +7,7 @@ aliases:
 summary: "批判性分析框架，主张种族歧视与白人特权深植于现代社会制度与法律结构之中，在美国基础教育课程与文化战争中引发广泛立法争议"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 7
+theory_related_count: 8
 theory_related_level: 0
 theory_related_stars: "☆"
 theory_related_color: "#e5e7eb"
@@ -18,6 +18,7 @@ tags:
 related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Research Question]]"
+  - "[[Multiculturalism]]"
   - "[[Champ]]"
   - "[[Discourse]]"
   - "[[Patriotic Education]]"
@@ -81,7 +82,7 @@ updated: 2026-12-14
 ---
 
 > [!theory-boundary] 局限性与适用边界
-> - **适合分析** 历史课程争议、教育公平政策与多元文化教育中的结构性种族议题。
+> - **适合分析** 历史课程争议、教育公平政策与[[Multiculturalism|多元文化教育]]中的结构性种族议题。
 > - **不能直接推出** 在公共政治[[Champ|场域]]中，CRT 常被贴上泛化的意识形态标签用于攻击所有带有多元文化色彩的课程（如 IB），实证分析需区分学校是否实际教授 CRT 与政治[[Discourse|话语]]中的标签化指控。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 ---

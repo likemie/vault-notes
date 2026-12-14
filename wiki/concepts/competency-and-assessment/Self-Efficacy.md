@@ -9,7 +9,7 @@ aliases:
 summary: "阿尔伯特·班杜拉提出的社会认知动机核心构念，指个体对自身在特定任务情境中组织并执行必要行动以达成特定目标的胜任信念；通过预期、努力持久度与目标设定调节学习与教学，并在支架式探究与认识论实践中作为亲历掌握经验塑造的学科胜任信念与科学知者身份认同关键成果。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 55
+related_count: 56
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Inquiry-Based Learning]]"
   - "[[Nature of Science]]"
   - "[[Epistemic Agency]]"
+  - "[[Multiculturalism]]"
   - "[[Lifelong Learning]]"
   - "[[Differentiated Instruction]]"
   - "[[Learner Autonomy]]"
@@ -84,7 +85,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-23
-updated: 2026-12-08
+updated: 2026-12-14
 ---
 
 ---
@@ -173,7 +174,7 @@ updated: 2026-12-08
 > **探究体验对科学自我效能感与认识论动因的独特培育** 在科学教育与教学法争论中，教学成效的衡量不能窄化为孤立的概念性事实测验。实证研究明确表明，[[Inquiry-Based Learning\|探究式学习]]在激发学生的[[Nature of Science\|科学本质]]（Nature of Science, NOS）认知、探究实践素养、科学学习兴趣以及自我效能感等非认知与认识论维度上具有直接讲授无法替代的独特育人价值；依照[[Albert Bandura\|班杜拉]]的社会认知理论，亲历掌握经验（Mastery Experiences）是自我效能感最稳固的信息来源，在支架式探究中，学生通过自主提出假设、[[Design-Based Research\|设计实验]]并解决真实认知阻碍，亲身获得了作为“知识发现者与检验者”的具身掌握体验，从而显著强化了面对复杂科学挑战时的胜任信念与认识论动因（[[Epistemic Agency]]）。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 10)]]
 
 > [!claim] [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]]
-> **教师元话语与[[Epistemic Practices\|认识论实践]]对学生科学效能感与身份认同的建构** 在多元文化与包容性科学课堂中，学生的学科自我效能感在微观认识论实践中通过[[Legitimate Peripheral Participation|合法的边缘性参与]]逐步生成。实证[[Discourse Analysis\|话语分析]]表明，当教师运用显性元话语（meta-discourse，如引导学生“像科学家一样依据实测数据进行论辩与检验”）对探究过程进行支架式中介时，原本在课堂互动中处于边缘地位或缺乏自信的学生得以调用先前记录的数据参与知识主张的提出与评估。这种真实的认知参与赋予了学生强烈的知者地位，使其在意义协商中体验到自身言论对共同体知识建构的实际影响力，从而从根本上重塑其作为科学探究者的自我效能感与学术身份认同。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 146–147, 159 引用 Reveles et al., 2004)]]
+> **教师元话语与[[Epistemic Practices\|认识论实践]]对学生科学效能感与身份认同的建构** 在[[Multiculturalism|多元文化]]与包容性科学课堂中，学生的学科自我效能感在微观认识论实践中通过[[Legitimate Peripheral Participation|合法的边缘性参与]]逐步生成。实证[[Discourse Analysis\|话语分析]]表明，当教师运用显性元话语（meta-discourse，如引导学生“像科学家一样依据实测数据进行论辩与检验”）对探究过程进行支架式中介时，原本在课堂互动中处于边缘地位或缺乏自信的学生得以调用先前记录的数据参与知识主张的提出与评估。这种真实的认知参与赋予了学生强烈的知者地位，使其在意义协商中体验到自身言论对共同体知识建构的实际影响力，从而从根本上重塑其作为科学探究者的自我效能感与学术身份认同。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 146–147, 159 引用 Reveles et al., 2004)]]
 
 ---
 

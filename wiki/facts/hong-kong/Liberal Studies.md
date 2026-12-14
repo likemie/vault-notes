@@ -8,9 +8,9 @@ subtype: policy
 region: hong-kong
 fact_region: "hong-kong"
 fact_kind: "policy"
-fact_related_count: 28
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 31
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
 tags:
   - liberal-studies-hong-kong
@@ -25,8 +25,11 @@ related_concepts:
   - "[[General Education]]"
   - "[[Inquisitive Mode of Governance]]"
   - "[[Critical Thinking]]"
+  - "[[Student Attitude]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Shared Book Approach]]"
   - "[[Multiplicity]]"
+  - "[[Multiculturalism]]"
   - "[[Zhonghua Minzu]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Soft Power]]"
@@ -54,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-10-30
+updated: 2026-12-14
 ---
 
 ---
@@ -71,10 +74,10 @@ updated: 2026-10-30
 > [[General Education\|通识教育]]科（LS）是香港高中必修的核心科目，课程采用跨学科议题本位[[Inquisitive Mode of Governance|探究模式]]，不设官方统编教科书，通过独立专题探究（[[Institute of Education Sciences\|IES]]）及分级外部考评，旨在培养学生的[[Critical Thinking\|批判性思维]]、多角度分析能力和责任市民素养（[[Argument_Yan_2025_JCS\|Yan & Morris, 2025, p. 485]]）。
 
 > [!policy-design] 政策设计
-> - **设计目标** 克服灌输式应试教学，引导学生从多角度分析争议性社会议题，培养理性沟通、尊重证据、包容不同价值观的开放态度（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.150]]）。
+> - **设计目标** 克服灌输式应试教学，引导学生从多角度分析争议性社会议题，培养理性沟通、尊重证据、包容不同价值观的开放[[Student Attitude|态度]]（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.150]]）。
 > - **学习领域** 包含个人成长与人际关系、今日香港、现代中国、全球化、公共卫生、能源科技与环境六大关联的探究领域。
-> - **核心工具** 实行议题为本的[[Constructivist Paradigm\|建构主义]]教学法，采用包含独立专题探究（IES）的校本评估（SBA），鼓励使用即时社会新闻等非常规辅助教材，豁免教育局教科书前置评审（[[Argument_Yan_2025_JCS\|Yan & Morris, 2025, p. 483]]）。
-> - **知识构建** 倡导知识是情境化的、跨学科的以及由个人和社会共同建构的，强调认同的[[Multiplicity\|多重性]]与多元文化共存的协商价值（[[Argument_Vickers_2024_CE\|Vickers, 2024, pp.148, 150]]）。
+> - **核心工具** 实行议题为本的[[Constructivist Paradigm\|建构主义]]教学法，采用包含独立专题探究（IES）的校本评估（[[Shared Book Approach|SBA]]），鼓励使用即时社会新闻等非常规辅助教材，豁免教育局教科书前置评审（[[Argument_Yan_2025_JCS\|Yan & Morris, 2025, p. 483]]）。
+> - **知识构建** 倡导知识是情境化的、跨学科的以及由个人和社会共同建构的，强调认同的[[Multiplicity\|多重性]]与[[Multiculturalism|多元文化]]共存的协商价值（[[Argument_Vickers_2024_CE\|Vickers, 2024, pp.148, 150]]）。
 
 > [!citation-card] 关键条文
 > 通识教育科旨在让学生认识底层多元的社会价值取向，学会清晰陈述观点并展示对证据的尊重，以及对其他人的价值观保持开放和包容的姿态。

@@ -7,7 +7,7 @@ aliases:
 summary: "在学校日常规则、权力关系与社会互动中隐蔽传递的价值观、权威秩序和行为规范，揭示正式学科内容之外的社会学习。"
 type: concept
 domain: "curriculum"
-related_count: 11
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,10 @@ tags:
 related_concepts:
   - "[[Null Curriculum]]"
   - "[[Knowledge Questions]]"
+  - "[[International Education]]"
+  - "[[Global Citizenship]]"
+  - "[[Social Class]]"
+  - "[[Diversity Courses]]"
   - "[[Variable]]"
   - "[[Curriculum Ideologies]]"
 related_methods:
@@ -27,9 +31,14 @@ related_persons:
   - "[[Louis Cohen]]"
   - "[[Lawrence Manion]]"
   - "[[Keith Morrison]]"
+  - "[[Michael W. Apple]]"
+  - "[[Georg Friedrich Meier]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31]]"
   - "[[Argument_Forestier_2017_Compare]]"
+  - "[[Argument_Chiu_2012_JCST]]"
+related_theories:
+  - "[[Hegemony]]"
 confidence: medium
 status: draft
 created: 2026-10-07
@@ -72,7 +81,7 @@ updated: 2026-12-14
 > **课程霸权与双层批判检视** 探讨意识形态如何借学校日常生活规律渗透进师生观念，以及国际与全球教育中的偏狭视野如何在隐性课程中被进一步放大。
 
 > [!claim] Apple (2000); Nieto (2000, 2002); Myers (2010); [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
-> **霸权渗透与微宏观双层检视路径** [[Michael W. Apple|迈克尔·阿普尔]]（Michael W. Apple）援引安东尼奥·葛兰西（Antonio Gramsci）的[[Hegemony|霸权]]概念分析指出，意识形态通过学校日常生活规律（隐性课程）、正式课程知识与教学过程渗入生活经验与观念，形成表面中立却服务特定经济与意识形态的价值规范框架；教育者若将价值问题视作纯技术议题，便会沦为既定课程的被动执行人员，在不知不觉中协助控制和复制不平等的意义系统（Apple, 2000）。在全球化与[[International Education|国际教育]]情境中，约翰·迈尔斯（John P. Myers）检视美国宾夕法尼亚州历史科发现，即便社会科课程标准已纳入全球化议题，整体全球观仍偏狭且脱离培养全球公民的目标，且这一问题在隐性课程中尤为突出（Myers, 2010）。索尼亚·涅托（Sonia Nieto）据此主张从微观与宏观两个层面全面检视学校隐性课程及单文化教育对学生造成的局限：微观层面考察学生的文化、语言、经验与家庭如何被纳入学校政策与实践决策；宏观层面审视制造不平等的种族、社会阶级与性别结构，以及学校如何分配或否决学习资源，借此引导学习者寻找多元资源、挑战既有假设并形成批判世界观（Nieto, 2000, 2002）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **霸权渗透与微宏观双层检视路径** [[Michael W. Apple|迈克尔·阿普尔]]（Michael W. Apple）援引安东尼奥·葛兰西（Antonio Gramsci）的霸权概念分析指出，意识形态通过学校日常生活规律（隐性课程）、正式课程知识与教学过程渗入生活经验与观念，形成表面中立却服务特定经济与意识形态的价值规范框架；教育者若将价值问题视作纯技术议题，便会沦为既定课程的被动执行人员，在不知不觉中协助控制和复制不平等的意义系统（Apple, 2000）。在全球化与[[International Education|国际教育]]情境中，约翰·[[Georg Friedrich Meier|迈尔]]斯（John P. Myers）检视美国宾夕法尼亚州历史科发现，即便社会科课程标准已纳入全球化议题，整体全球观仍偏狭且脱离培养[[Global Citizenship|全球公民]]的目标，且这一问题在隐性课程中尤为突出（Myers, 2010）。索尼亚·涅托（Sonia Nieto）据此主张从微观与宏观两个层面全面检视学校隐性课程及单文化教育对学生造成的局限：微观层面考察学生的文化、语言、经验与家庭如何被纳入学校政策与实践决策；宏观层面审视制造不平等的种族、[[Social Class|社会阶级]]与性别结构，以及学校如何分配或否决学习资源，借此引导学习者寻找多元资源、挑战既有假设并形成批判世界观（Nieto, 2000, 2002）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
 
@@ -80,7 +89,7 @@ updated: 2026-12-14
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **互动规则与权威传递** | 课堂发言分配、评价权与议程控制可在学科教学同时传递权威关系 | 幼儿及中小学课堂会话逐字稿与师生互动分析 | [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31\|Cohen et al. (2011)]] |
-> | **意识形态霸权与双层检视** | 学校日常规训复制表面中立的意识形态与单文化不平等，须从微宏观双层批判检视 | 课程社会学霸权分析、国际教育与多元文化课程改革 | Apple (2000); Nieto (2000, 2002); Myers (2010); [[Argument_Chiu_2012_JCST\|邱玉蟾 (2012)]] |
+> | **意识形态霸权与双层检视** | 学校日常规训复制表面中立的意识形态与单文化不平等，须从微宏观双层批判检视 | 课程社会学霸权分析、国际教育与[[Diversity Courses\|多元文化课程]]改革 | Apple (2000); Nieto (2000, 2002); Myers (2010); [[Argument_Chiu_2012_JCST\|邱玉蟾 (2012)]] |
 
 ---
 

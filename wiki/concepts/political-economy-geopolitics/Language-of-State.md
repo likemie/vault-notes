@@ -9,7 +9,7 @@ aliases:
 summary: "国家机器、科层公文网络、法律司法程序与公立学校系统制度化选定并通行的标准化行政工作语言。本尼迪克特·安德森运用该概念区隔于个人的原生母语与地方通俗方言，阐明施政语言本质上是近代官僚理性化与官方民族主义的制度产物；其超部族中立性与科层可替代性，使亚非新兴国家能够在缺乏同质原生母语的条件下，直接继承并重塑该语言以完成现代主权国家的政治建构。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Pragmatic Paradigm]]"
   - "[[Assemblage]]"
   - "[[Horizontal Comradeship]]"
+  - "[[Multiculturalism]]"
   - "[[Market Shaping and Creating]]"
   - "[[Bureaucracy]]"
   - "[[Modular Nationalism]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-20
+updated: 2026-12-14
 ---
 
 ---
@@ -164,7 +165,7 @@ updated: 2026-11-20
 > [!dev-timeline] 概念演变
 > - **16–18世纪 — 实用官库语言萌生** 西欧集权君主国与殖民特许公司（如荷兰东印度公司）因日常税收与文书需要，确立行政工作通用方言。[[Argument_Anderson_2016_Verso_Ch07|(Anderson, 2016, p. 110)]]
 > - **19世纪中后期 — 官方民族主义武器化** 帝国统治者将施政语言升格为国家排他性意识形态，强行在大众初等教育中推行单一语言同化。[[Argument_Anderson_2016_Verso_Ch07|(Anderson, 2016, pp. 104–108)]]
-> - **20世纪中叶至今 — 亚非主权建构与跨语平权宪制** 新兴国家继承殖民公文语言并重构为国语，瑞士与多元文化国家确立多语种施政语言并存的现代宪治原则。[[Argument_Anderson_2016_Verso_Ch07|(Anderson, 2016, pp. 134–141)]]
+> - **20世纪中叶至今 — 亚非主权建构与跨语平权宪制** 新兴国家继承殖民公文语言并重构为国语，瑞士与[[Multiculturalism|多元文化]]国家确立多语种施政语言并存的现代宪治原则。[[Argument_Anderson_2016_Verso_Ch07|(Anderson, 2016, pp. 134–141)]]
 
 ---
 

@@ -10,7 +10,7 @@ title: "Argument_Wrigley_2019_ERE"
 argument_key: "Argument_Wrigley_2019_ERE"
 argument_display_title: "Evidence-based teaching: a simple view of 'science'"
 argument_kind: "journal-article"
-argument_related_count: 80
+argument_related_count: 83
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -60,8 +60,10 @@ related_concepts:
   - "[[Selection Bias]]"
   - "[[Extracurricular Activities]]"
   - "[[Student Attitude]]"
+  - "[[Competition State]]"
   - "[[Problem Solving]]"
   - "[[Success Criteria]]"
+  - "[[Multiculturalism]]"
   - "[[Bildung]]"
   - "[[Research Literacy]]"
   - "[[Primary and Secondary Documents]]"
@@ -81,6 +83,7 @@ related_methods:
   - "[[Case Study]]"
   - "[[Critical Review]]"
   - "[[Experimental Research]]"
+  - "[[Blinding]]"
   - "[[Random Assignment]]"
   - "[[Hierarchical Linear Model]]"
   - "[[Qualitative Observation]]"
@@ -93,8 +96,8 @@ related_persons:
   - "[[Gert Biesta]]"
   - "[[Gary Thomas]]"
   - "[[Andrew Sayer]]"
-  - "[[Steven M. Ross]]"
   - "[[Steven Rose]]"
+  - "[[Charles Taylor]]"
   - "[[B. F. Skinner]]"
   - "[[Lev Vygotsky]]"
   - "[[Stephen Gorard]]"
@@ -118,7 +121,7 @@ sources:
 part_of: ""
 status: draft
 created: '2026-05-01'
-updated: 2026-12-13
+updated: 2026-12-14
 year: 2019
 doi: "10.1080/13803611.2019.1617992"
 citation_aliases:
@@ -195,13 +198,13 @@ isbn: ""
 
 > [!levels] 实在层级与涌现递进（Sayer, 2010; Rose, 2005; Bhaskar, 1979）
 > - **物理与化学层级** 牛顿力学适用于人体重量与重力，物理化学操作也作用于农业耕作、灌溉、施肥与除草（Sayer, 2010, p. 18），但低层级规律无法解释生命过程与社会意义；[[Andrew Sayer|安德鲁·塞耶]]（Andrew Sayer）指出，以低层级方法解释高层级现象属于根本性的不科学（Sayer, 2010, p. 5）。
-> - **生物与有机体层级** 生命过程包含生长发育、有机体与环境互动及演化变迁。[[Steven M. Ross|史蒂文·罗斯]]（[[Steven Rose]]）警示，实验室人为控制至多提供简化的乃至虚假的模型，试管反应与活细胞及其环境中的真实过程可能截然相反（Rose, 2005, pp. 28, 79）；将战争或人类思维还原为动物攻击性或计算机的[[Biologism|生物主义]]，在现实中引发了利他林滥用、[[Behaviorism|行为主义]]惩罚制度与固定基因智力观（Rose & Rose, 1976, pp. 96–111）。
+> - **生物与有机体层级** 生命过程包含生长发育、有机体与环境互动及演化变迁。史蒂文·罗斯（[[Steven Rose]]）警示，实验室人为控制至多提供简化的乃至虚假的模型，试管反应与活细胞及其环境中的真实过程可能截然相反（Rose, 2005, pp. 28, 79）；将战争或人类思维还原为动物攻击性或计算机的[[Biologism|生物主义]]，在现实中引发了利他林滥用、[[Behaviorism|行为主义]]惩罚制度与固定基因智力观（Rose & Rose, 1976, pp. 96–111）。
 > - **社会与教育层级** 人类是具备语义理解、反思能力与社会重构能力的行动者；社会结构具有无法还原为个体行动总和的涌现力量（“军队不只是士兵的复数”），且总是已经预先形成，加上人的意志、习惯、意义解释与互动，使社会成为多重因果力交织的开放系统（Bhaskar, 1979, pp. 34, 42）。真实学校环境中可持续的认知、伦理与审美发展远超受控实验边界，每门科学的程序都取决于研究对象的独特形态与质地（Thomas, 2012, p. 28）。
 
 > [!sub-claim] 3. 将教学简化为刺激反应与代理分数，会压缩教师的[[Professional Judgment|专业判断]]空间
 
-> [!feature] [[Educational Reductionism|还原论]]在教育实践中的后果
-> - **[[Alienation|异化]]学习与控制技术** 忽视能动性、[[Intentionality|意向性]]与反思会重演[[Neo-Taylorism|泰勒制]]科学管理（通过时间动作研究设定量化指标并将工序拆解为重复动作以压制工人创造力，Umney, 2018, p. 66），以及巴甫洛夫与[[B. F. Skinner|斯金纳]][[Behaviorism|行为主义]]把圈养动物学习等同于自由人类、以机械奖惩替代[[Lev Vygotsky|维果茨基]]式语言与文化工具中介的路径，最终生产出[[Alienation|异化]]学习。
+> [!feature] 还原论在教育实践中的后果
+> - **[[Alienation|异化]]学习与控制技术** 忽视能动性、[[Intentionality|意向性]]与反思会重演[[Charles Taylor|泰勒]]制科学管理（通过时间动作研究设定量化指标并将工序拆解为重复动作以压制工人创造力，Umney, 2018, p. 66），以及巴甫洛夫与[[B. F. Skinner|斯金纳]][[Behaviorism|行为主义]]把圈养动物学习等同于自由人类、以机械奖惩替代[[Lev Vygotsky|维果茨基]]式语言与文化工具中介的路径，最终生产出[[Alienation|异化]]学习。
 > - **学生被简化为代理指标** 教学互动的动态过程被切分为离散的干预措施，学生成为平均学习接收者；[[Academic Achievement|学业成就]]不同于物理体积，进步也不同于长度或加速度，只能经由代理指标进入计算，引发[[Construct Validity|构念效度]]缺陷与可重复性困境，限定了研究能够提出的问题范围。
 > - **削弱教师的理论反思** 排斥理论需求的单维研究模式使科学研究话语具有强迫性，抑制教师结合特定学生处境与教育理论反思阻滞学习进步的因素。
 
@@ -296,7 +299,7 @@ isbn: ""
 
 > [!tension] 教育多重目的与量化问责之间的张力
 > - **多重目的与质性探究传统** 教育同时承担事实知识、技能表现、[[Problem Solving|问题解决]]、长期认知发展、审美与伦理品质以及社会化等多重目的；研究综述应依循理论与主题相关性筛选文献（例如 EEF 艺术参与条目引用的 See & Kokotsaki, 2015 讨论部分即优于单纯平均数），以“正在发生什么”（Rømer, 2014, p. 112）替代狭隘的“什么有效”，并让教师全面参与聚焦观察、提出假说、批判反思数据与澄清教育目的的完整科学探究。
-> - **单维指标与反启蒙的封闭** 药物试验的[[Success Criteria|成功标准]]（止痛、治愈、存活）相对单维，而教育中强行以数值效应量充当证据，会诱导决策偏向易于测量的浅层知识习得，排挤世界公民、多元文化、启蒙、民主、团结、品格与教化（[[Bildung]]）等核心价值（Rømer, 2014, p. 115）。EEF 与 ResearchED 虽宣称通过[[Research Literacy|研究素养]]赋权教师，实则以单维处方诱使一线寻求通用速成方案，与政治保守主义及传递式教学观合谋，在高风险问责体制下制造反启蒙的封闭（Black, 2018）。
+> - **单维指标与反启蒙的封闭** 药物试验的[[Success Criteria|成功标准]]（止痛、治愈、存活）相对单维，而教育中强行以数值效应量充当证据，会诱导决策偏向易于测量的浅层知识习得，排挤世界公民、[[Multiculturalism|多元文化]]、启蒙、民主、团结、品格与教化（[[Bildung]]）等核心价值（Rømer, 2014, p. 115）。EEF 与 ResearchED 虽宣称通过[[Research Literacy|研究素养]]赋权教师，实则以单维处方诱使一线寻求通用速成方案，与政治保守主义及传递式教学观合谋，在高风险问责体制下制造反启蒙的封闭（Black, 2018）。
 
 ---
 

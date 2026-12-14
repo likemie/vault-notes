@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 54
+person_related_count: 55
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Discourse]]"
   - "[[Linguistic Turn]]"
+  - "[[Multiculturalism]]"
   - "[[Scientific Method]]"
   - "[[Creativity]]"
   - "[[Double Hermeneutic]]"
@@ -92,7 +93,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -130,7 +131,7 @@ updated: 2026-12-13
 >   - **代表著作** 《晚期资本主义的合法化问题》（1973）、《现代性——一项未完成的工程》（1980）、《交往行动理论》（1981）、《现代性的哲学[[Discourse|话语]]》（1985）。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, p. 25)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 8–9)]]
 >   - **关键概念／方法** 合法化危机（Legitimation Crisis）、系统与生活世界（System and Lifeworld）、生活世界的殖民化、交往理性（Communicative Rationality）、[[Ideal Speech Situation|理想言说情境]]、未完成的现代性。
 >   - **阶段转向** 完成[[Critical Theory|批判理论]]的[[Linguistic Turn|语言学转向]]；以主体间性（Intersubjectivity）取代孤立先验主体；坚决捍卫现代性工程的理性潜能，指出民主国家合法性不仅依赖程序，更依赖持续向社会交付安全与发展红利的实际效能。
-> - **1990s 至今 — 商谈民主、宪政爱国主义与后民族构想阶段** 致力于全球化与多元文化条件下的民主法治重构。
+> - **1990s 至今 — 商谈民主、宪政爱国主义与后民族构想阶段** 致力于全球化与[[Multiculturalism|多元文化]]条件下的民主法治重构。
 >   - **代表著作** 《在事实与规范之间》（1992）、《包容他者》（1996）。
 >   - **关键概念／方法** 商谈伦理学（Discourse Ethics）、商谈民主、宪政爱国主义（Constitutional Patriotism）。
 >   - **阶段转向** 将交往行动原则法典化为宪政民主程序，为后民族时代跨国公共领域的民主审议提供制度化路径。

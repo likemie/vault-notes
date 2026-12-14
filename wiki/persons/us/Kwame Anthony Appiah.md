@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 11
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Avatar]]"
   - "[[Emergence]]"
   - "[[Nationalism]]"
+  - "[[Multiculturalism]]"
   - "[[International Education]]"
   - "[[Third Culture Kids]]"
   - "[[Grand Theory]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -80,7 +81,7 @@ updated: 2026-12-13
 ---
 
 > [!person-thesis] 主张一｜世界主义伦理应将普遍尊重与地方归属结合起来
-> 阿皮亚提出“有根的世界主义”，认为全球流动群体在秉持对多元文化的开放与尊重时，仍需保有对特定家乡与文化社群的地方认同。这一框架在 21 世纪[[International Education|国际教育]]研究中被用于解释流动家庭子女的文化归属，并对照出全球化网络文化下“[[Third Culture Kids|全球游牧民]]”或“第三文化孩子”的身份漂流风险。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+> 阿皮亚提出“有根的世界主义”，认为全球流动群体在秉持对[[Multiculturalism|多元文化]]的开放与尊重时，仍需保有对特定家乡与文化社群的地方认同。这一框架在 21 世纪[[International Education|国际教育]]研究中被用于解释流动家庭子女的文化归属，并对照出全球化网络文化下“[[Third Culture Kids|全球游牧民]]”或“第三文化孩子”的身份漂流风险。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 > [!person-thesis] 主张二｜“西方文明”大叙事与本质主义身份分类是近代意识形态建构
 > 阿皮亚认为将西方文化描绘为从雅典民主到科学革命一脉相承、天然具备自由与理性本质的叙事，是 19 世纪末帝国主义语境下的后设建构，忽视了历史记录中的断裂与反证；宗教、国家与文化等身份标签同样不应被视为固定不变的本质。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Karp & Zamiska, 2025, pp. 85, 89)]]

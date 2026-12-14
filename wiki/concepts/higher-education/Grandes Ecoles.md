@@ -9,7 +9,7 @@ aliases:
 summary: "法国高等教育特有的精英专业学院系统；以预科班严苛选拔与职业定向著称，与大众化综合大学及专职科研的 CNRS 形成著名的三元分立格局；在比较教育史中作为主权国家间双边制度移植的经典历史原型（如巴西对大学校模式的模仿），并在当代成为反思精英阶层再生产与跨国政策转移演进的核心参照。"
 type: concept
 domain: "higher-education"
-related_count: 38
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Cultural Capital]]"
   - "[[Academisation]]"
+  - "[[Social Class]]"
   - "[[Habitus]]"
   - "[[Champ]]"
   - "[[Disciplina and Doctrina]]"
@@ -66,7 +67,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -134,7 +135,7 @@ updated: 2026-12-13
 > **择优主义修辞下的阶级封闭与符号暴力** 探讨高度形式平等的预科统考如何掩盖优势阶层对特权通道的垄断，使大学校成为生产统治阶级合法性的制度机器。
 
 > [!claim] Bourdieu
-> **国家贵族的[[Academisation|学术化]]再生产与符号暴力** 皮埃尔·布尔迪厄（[[Pierre Bourdieu]], 1989）在《国家贵族》（*La Noblesse d'État*）中系统论证，法国大学校预备班与竞试选拔制度是统治阶层实现社会阶级再生产的特权通道。优势家庭通过代际传递的高阶[[Cultural Capital|文化资本]]与[[Habitus|惯习]]（[[Habitus]]），使子女在早期教育中形成高度契合预科高压竞试的思维模式与语言风度；统考分数将既有的阶级优势转化为合法的学术“功绩”，从而在教育[[Champ|场域]]中以学术优秀的名义完成国家技术官僚与商业寡头阶层的合法化封闭。
+> **国家贵族的[[Academisation|学术化]]再生产与符号暴力** 皮埃尔·布尔迪厄（[[Pierre Bourdieu]], 1989）在《国家贵族》（*La Noblesse d'État*）中系统论证，法国大学校预备班与竞试选拔制度是统治阶层实现[[Social Class|社会阶级]]再生产的特权通道。优势家庭通过代际传递的高阶[[Cultural Capital|文化资本]]与[[Habitus|惯习]]（[[Habitus]]），使子女在早期教育中形成高度契合预科高压竞试的思维模式与语言风度；统考分数将既有的阶级优势转化为合法的学术“功绩”，从而在教育[[Champ|场域]]中以学术优秀的名义完成国家技术官僚与商业寡头阶层的合法化封闭。
 
 ---
 

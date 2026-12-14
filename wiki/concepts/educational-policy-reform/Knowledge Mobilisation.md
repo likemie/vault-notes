@@ -12,7 +12,7 @@ aliases:
 summary: "教育研究利用领域的全系统构念，指研究知识通过沟通传播、能力建设、伙伴关系与系统化方法进入政策与实践的社会交互与多方共创过程，旨在克服证据供需脱节与双向能力赤字。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 73
+related_count: 74
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Dialogue in Education]]"
   - "[[Formative Assessment]]"
   - "[[Professional Learning Community]]"
+  - "[[Multiculturalism]]"
   - "[[Research Translation]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Epistemology]]"
@@ -105,7 +106,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-05-21"
-updated: 2026-12-08
+updated: 2026-12-14
 ---
 
 ---
@@ -224,7 +225,7 @@ updated: 2026-12-08
 > - **双轨动员通道协同（Formal vs Informal Channels）** 校内知识动员依赖正式制度（全员专业发展与包容性教研共同体）与非正式信任网络（日常同伴交流）的深度互补；若缺乏正式分享论坛的有力支撑，[[Professional Learning Community\|专业学习共同体]]（PLCs）极易退化为少数骨干的孤立“任务小组”（isolated task forces），无法撬动全校层面的深度知识动员。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 124–125)]]
 
 > [!exegesis]- 实践理解与应用示例
-> 1. **加拿大安大略 [[Knowledge Network for Applied Education Research\|KNAER]] 全系统网络** 安大略省应用教育研究知识网络（KNAER）由政府教育部、多伦多大学 OISE 与西安大略大学联合发起，吸纳学区与教师工会参与；通过多年协同攻关，针对数学教学与多元文化教育研发专门转译工具包，并派遣[[Boundary Spanner\|跨界中介者]]入校支持，将全省规模的学术[[Research Translation\|研究转化]]为一线教师日常备课活动。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, pp. 130–131)]]
+> 1. **加拿大安大略 [[Knowledge Network for Applied Education Research\|KNAER]] 全系统网络** 安大略省应用教育研究知识网络（KNAER）由政府教育部、多伦多大学 OISE 与西安大略大学联合发起，吸纳学区与教师工会参与；通过多年协同攻关，针对数学教学与[[Multiculturalism|多元文化教育]]研发专门转译工具包，并派遣[[Boundary Spanner\|跨界中介者]]入校支持，将全省规模的学术[[Research Translation\|研究转化]]为一线教师日常备课活动。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, pp. 130–131)]]
 > 2. **滑铁卢大学 [[Schlegel-UW Research Institute for Aging\|RIA]] 产学研动员生态** 在加拿大滑铁卢大学 Schlegel-UW 老龄化研究所（RIA）案例中，研究团队将实验室开发的脑血管健康检测技术直接嵌入 Schlegel Villages 退休社区网络的常规临床评估中，通过物理空间共同选址与护理人员联合培训，实现了研究成果从实验室到终端用户的无缝动员。[[Argument_Dean_2025_UICollaborationSupport\|(Dean et al., 2025, pp. 245–253)]]
 > 3. **英国 [[Teaching and Learning Research Programme\|TLRP]] 协同中介示范** 英国教与学研究计划（TLRP）作为全系统动员典范，通过用户全程参与、长效校际伙伴关系、团队联合生产与跨界能力建设四大支柱，探索突破单向线性分发，使循证原则深度嵌入一线教学改进与国家课程政策。[[Argument_Revai_2022_ChangingLandscape\|(Révai, 2022, pp. 20–21)]]
 > 4. **[[OECD|经合组织]]（OECD, 2025）“爵士乐队”即兴协同隐喻与全球 288 家中介调研** 经合组织基于全球 288 家[[Educational Brokerage Agency|知识中介机构]]的调研，将知识动员比喻为“爵士乐队”，强调多元异质主体在动态复杂情境中通过即兴协作、倾听互补与自适应协调达成协同，打破了研究与政策两相隔绝的静态轨道；但坎贝尔等（[[Argument_Campbell_2026_JPCC|Campbell et al., 2026]]）揭示，这一浪漫化修辞掩盖了中介机构缺乏长效公共财政资助的生存困境与超国家证据层级的[[Epistemology|认识论]]规训。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 344, 346–348)]]

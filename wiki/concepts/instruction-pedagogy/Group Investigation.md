@@ -7,7 +7,7 @@ aliases:
 summary: "由 Shlomo Sharan 与 Yael Sharan（1992）基于杜威实用主义与社会建构理论开发的民主探究型合作学习模式。通过全班确定总主题、小组自主分工规划、资料搜集探究、报告综合形成、全班展示与多维评价六步规程，实现高阶思维与深度学科素养的协同发展。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 22
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Academic Achievement]]"
   - "[[Rote Learning]]"
+  - "[[Multiculturalism]]"
   - "[[STEM Education]]"
   - "[[Problem Finding]]"
   - "[[Heterogeneity]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -115,7 +116,7 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 小组[[Survey Research\|调查法]]的发展演进
-> - **1970s — 理论萌芽与初步实验** Shlomo Sharan 与共事者在特拉维夫大学基于[[John Dewey\|杜威]]教育思想设计出初步的小组探究流程，用于促进多元文化背景学生的学术与社会融入。
+> - **1970s — 理论萌芽与初步实验** Shlomo Sharan 与共事者在特拉维夫大学基于[[John Dewey\|杜威]]教育思想设计出初步的小组探究流程，用于促进[[Multiculturalism|多元文化]]背景学生的学术与社会融入。
 > - **1992 — 《合作扩展学习：小组调查法》著作出版** Sharan & Sharan 正式确立六阶段标准规程，确立其作为[[Cooperative Learning\|合作学习]]中最具自主性与探究深度的代表性模式。
 > - **2000s 至今 — [[STEM Education\|STEM]] 整合与跨国实证应用** 广泛应用于科学、物理、地理与社会问题探究课程中，[[Meta-meta-analysis\|二阶元分析]]证实其综合效应高达 $ES = 1.08$。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026)]]
 

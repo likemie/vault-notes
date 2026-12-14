@@ -9,7 +9,7 @@ aliases:
 summary: "源自全球南方去殖民哲学与原住民宇宙观的本体论范式，主张“一个容纳诸多世界的天下”（a world where many worlds fit），破除西方普遍主义预设的单一世界神话；在高等教育研究中，作为批判透镜用于打破欧洲中心主义单向标杆，确认多元知识系统的共时合法性与制度多样性"
 type: concept
 domain: "educational-philosophy"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Ways of Knowing]]"
   - "[[Neoliberalism]]"
   - "[[Praxis]]"
+  - "[[Multiculturalism]]"
   - "[[Cultural Relativism]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Paradigm]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-11-19
 > *In the Southeast Asian context, the work of epistemic decolonization in higher education has the potential of guiding research away from established Eurocentric norms that are not authentic and true to the culture of the region, and toward pluriversal understandings of knowing and being (Mignolo & Walsh, 2018; Moosavi & Alatas, 2024). The introduction of pluriversal possibilities of knowledge also allows for the critical examination of colonial difference and reasserts simultaneity in being, knowing, and belonging for all, regardless of value to the global neocolonial and neoliberal agenda (Alcoff, 2007)... Therefore, to counter this trend, this work pushes for a decolonial [[Praxis|praxis]], with an emphasis on creating pluriversal outcomes to combat and resist imbalance in the global higher educational hierarchy...*
 
 > [!boundary]- 概念边界
-> - 不等于[[Pluralism|文化多元主义]]（Multiculturalism） 自由主义文化多元主义预设了以西方资本主义宪制和现代性体系为单一普遍底板，仅在表层容纳被边缘化的民俗文化；多元世界直指根本[[Ontology|本体论]]层面，认定存在着多种本质平等的现代性与生活形态。
+> - 不等于[[Pluralism|文化多元主义]]（[[Multiculturalism]]） 自由主义文化多元主义预设了以西方资本主义宪制和现代性体系为单一普遍底板，仅在表层容纳被边缘化的民俗文化；多元世界直指根本[[Ontology|本体论]]层面，认定存在着多种本质平等的现代性与生活形态。
 > - 不等于虚无主义或绝对[[Cultural Relativism|文化相对主义]] 多元世界强调多方世界在相互承认殖民伤痛、破除知识等级特权的前提下展开深层平等对话，追求跨文化互通而非隔绝封闭。
 > - 不等于机械的南北地理二元论 重点聚焦于全球权力矩阵中实际运行的剥削性治理结构与历史受害者关系，避免简单依据“全球南方与全球北方”作形式化地理切分。
 

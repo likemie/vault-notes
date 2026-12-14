@@ -7,7 +7,7 @@ aliases:
 summary: "全球化社会学概念，指具有外向型全球视野、趋同的高等教育与高端服务消费模式并自塑为世界公民的跨国精英阶层，在教育研究中用于分析国际学校与跨国文凭的阶层再生产机制。"
 type: concept
 domain: "sociology-of-education"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -32,7 +32,9 @@ related_concepts:
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Leslie Sklair]]"
+  - "[[Tristan Bunnell]]"
 related_facts:
   - "[[GEMS Education]]"
 related_arguments:
@@ -46,7 +48,7 @@ updated: 2026-12-14
 ---
 
 > [!def] Transnational Capitalist Class
-> 跨国资本家阶级（Transnational Capitalist Class，TCC）由莱斯利·斯克莱尔（Leslie Sklair）提出，指在全球化进程中形成、具有外向型[[Global Perspectives|全球视野]]与共同生活方式的跨国精英阶层。该群体在高等教育选择以及奢侈商品与高端服务（包括[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）等[[International Education|国际教育]]产品）的消费模式上高度趋同，并着力将自身呈现为世界公民；当其成员的经济利益在全球范围内日益联结时，这一群体可能从分散行动的[[Class Consciousness|自在阶级]]转化为具有共同意识的全球自为阶级（Sklair, 2000）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> 跨国资本家阶级（Transnational Capitalist Class，TCC）由[[Leslie Sklair|莱斯利·斯克莱尔]]（Leslie Sklair）提出，指在全球化进程中形成、具有外向型[[Global Perspectives|全球视野]]与共同生活方式的跨国精英阶层。该群体在高等教育选择以及奢侈商品与高端服务（包括[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）等[[International Education|国际教育]]产品）的消费模式上高度趋同，并着力将自身呈现为世界公民；当其成员的经济利益在全球范围内日益联结时，这一群体可能从分散行动的[[Class Consciousness|自在阶级]]转化为具有共同意识的全球自为阶级（Sklair, 2000）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 该概念界定依托全球资本流动与跨国生活方式形成的新型精英阶层，强调其视野取向、教育消费与身份建构的跨国[[Homophily|同质性]]。
@@ -70,7 +72,7 @@ updated: 2026-12-14
 > [!concept-proposition] 命题一｜跨国资本家阶级的教育消费与商业化国际学校网络共同推动全球精英再生产
 > **阶层消费与国际教育扩张** 国际教育市场中的高端文凭与连锁私立学校满足了跨国精英与新兴中产阶层的社会再生产策略，并在全球品牌联结中为群体认同提供基础。
 
-> [!claim] Bunnell, T.
+> [!claim] [[Tristan Bunnell|Bunnell, T.]]
 > **国际文凭作为跨国资本家阶级的高端教育消费品与联结载体** 国际学校长期服务于具有共同背景的自在阶级群体，涵盖跨国资本家阶级、第三文化孩子与各国新兴中产阶层。在教育商品化与私有化扩张背景下，[[International Baccalaureate|国际文凭]]依托英国精英私校海外复制网络与[[GEMS Education|环球教育管理系统]]（[[Global Education]] Management Systems，GEMS）等跨国私立集团进入全球市场，既为特权阶层提供全球[[Cultural Capital|文化资本]]与优势地位，又借助统一品牌与在线校友网络为该群体发展跨国阶级意识创造条件。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---

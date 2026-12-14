@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31"
 argument_display_title: "Research Methods in Education · Ch31"
 argument_kind: "book-chapter"
-argument_related_count: 23
+argument_related_count: 24
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Boarding Schools]]"
   - "[[Homework]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Social Class]]"
 related_theories:
   - "[[Thomas Theorem]]"
 related_methods:
@@ -58,7 +59,7 @@ sources:
   - "[[books/Cohen_Manion_Morrison_2011_Routledge/Cohen_Manion_Morrison_2011_Routledge|Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-10-07
-updated: 2026-10-22
+updated: 2026-12-14
 ---
 完整文本保留谈话的先后顺序、故事的情境与个人经历的变化，为分段编码之外的质性分析提供路径。[[Discourse Analysis|话语分析]]依据具体语言证据解释社会行动与权力关系，同时要求审视文本选择与解释者自身的影响。（§§31.1–31.5）
 
@@ -582,7 +583,7 @@ updated: 2026-10-22
 
 感受变化主要围绕教师自己的期望展开，学生大多在妨碍这些期望时出现。这使自我描述与学生描述形成明显差别，但同一材料也容许教师确实遭遇不良对待的解释。（§31.4）
 
-文本可以被读为寻求控制的个人难以适应现实，也可以被读为一位努力教师遭遇恶劣对待。教师教育与期待落差、工作压力与支持缺失、社会阶级与学校分化，都能成为其他阅读层次。未知的性别、年龄、家庭、性格、阶级和政治背景限制了对叙述者的判断。（§31.4）
+文本可以被读为寻求控制的个人难以适应现实，也可以被读为一位努力教师遭遇恶劣对待。教师教育与期待落差、工作压力与支持缺失、[[Social Class|社会阶级]]与学校分化，都能成为其他阅读层次。未知的性别、年龄、家庭、性格、阶级和政治背景限制了对叙述者的判断。（§31.4）
 
 > [!row-contrast]- 同一自传可以支持不同解释，各有证据限制
 > | 读法 | 支持它的文本线索 | 尚不能据此确定的判断 |

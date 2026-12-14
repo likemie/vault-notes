@@ -10,7 +10,7 @@ subtype: organization
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[School Choice]]"
   - "[[Learning Outcomes]]"
   - "[[Socioeconomic Status]]"
+  - "[[Multiculturalism]]"
   - "[[Construct]]"
   - "[[Evidence-Based Education]]"
   - "[[Positivism]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 
 ---
@@ -121,7 +122,7 @@ updated: 2026-12-05
 > > [!axis] 通用评估指标与本土文化敏感性
 > > 争论聚焦于国家统一的质性评价指标是否能够充分契合毛利沉浸式学校（Kura Kaupapa Māori）的本土文化哲学与社区愿景。
 > > 
-> > - **多元文化诉求** 原住民社群主张引入更具文化嵌入性的评估框架与毛利本位评价指标。
+> > - **[[Multiculturalism|多元文化]]诉求** 原住民社群主张引入更具文化嵌入性的评估框架与毛利本位评价指标。
 > > - **国家整合考量** 督导部门致力于开发融合多元文化维度的双语双轨审查机制。
 
 ---

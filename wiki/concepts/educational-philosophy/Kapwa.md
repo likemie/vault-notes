@@ -8,7 +8,7 @@ aliases:
 summary: "源自菲律宾本土心理学与原住民传统的互依关系哲学，核心指涉将他人视为与自我休戚与共的“共享内在自我”；在教育与区域治理中，主张通过扁平化、开放协商与共识构建对话化解新殖民等级制与内化自卑，确立包容互惠的社群合作伦理"
 type: concept
 domain: "educational-philosophy"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -31,9 +31,11 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Papuan Social Ecology]]"
   - "[[Alienation]]"
+  - "[[Multiculturalism]]"
   - "[[Dialogue in Education]]"
   - "[[Operationalization]]"
   - "[[ASEAN Way]]"
+  - "[[Regionness]]"
   - "[[Buen Vivir]]"
   - "[[Neoliberalism]]"
   - "[[Epistemic Coloniality]]"
@@ -50,7 +52,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -87,7 +89,7 @@ updated: 2026-11-19
 > [!feature] 核心要素
 > - **共享内在自我（Shared Inner Self）** 确立自他一体的深度同理心，瓦解统治者与被统治者、权威知识者与被动受知者的二元身份对立。它超越了菲律宾社会传统中“外人”（*Ibang-Tao*）与“自己人”（*Hindi-Ibang-Tao*）的排他性界线，将全体社群成员包容于休戚与共的交互主体性之中。
 > - **扁平化协商共识（Consensus-Building Conversations）** 在教学与治理场景中搭建无威权压制的平权研讨空间（*Talakayan*），依托深层文化同理与彼此关照（*Pakikiramdam*），保障边缘群体平等表达独特经验与诉求。
-> - **跨异质性社群团结（Relational Solidarity across Differences）** 尊重参与主体的多元文化背景与发展阶梯，在承认差异的基础之上凝聚集体行动合力。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 11–12)]]
+> - **跨异质性社群团结（Relational Solidarity across Differences）** 尊重参与主体的[[Multiculturalism|多元文化]]背景与发展阶梯，在承认差异的基础之上凝聚集体行动合力。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 11–12)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -130,7 +132,7 @@ updated: 2026-11-19
 > [!dev-timeline] 概念演变
 > - **1970年代 — 菲律宾本土心理学确立** 恩里克兹（Virgilio Enriquez）等学者系统阐发 Kapwa，标志着菲律宾社会科学摆脱西方个体主义心理学范式殖民的开端。
 > - **2014–2024 — 价值观教育与跨文化深化** 菲律宾教育学者将 Kapwa [[Operationalization|操作化]]为品德教育与越轨调解的核心伦理指标，推动其在学校人际交往中的实践应用。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 11–12)]]
-> - **2026 — 区域高等教育去殖民重构** 该构念跨出单一国别范畴，被阐发为重构[[ASEAN Way|东盟方式]]协商机制与推进高教资源均等化再分配的区域性哲学工具。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 11–13)]]
+> - **2026 — 区域高等教育去殖民重构** 该构念跨出单一国别范畴，被阐发为重构[[ASEAN Way|东盟方式]]协商机制与推进高教资源均等化再分配的[[Regionness|区域性]]哲学工具。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 11–13)]]
 
 ---
 

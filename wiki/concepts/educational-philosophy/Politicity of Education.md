@@ -9,10 +9,10 @@ aliases:
 summary: "批判教育学揭示的教育本质属性，拒绝技术官僚主义的价值中立虚构，主张教育在认识论、分析与伦理维度上天然内嵌于权力关系、国家意志与意识形态对抗之中，学校教育本质上是多元社会政治经济方案博弈的争鸣场域"
 type: concept
 domain: "educational-philosophy"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 43
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/educational-philosophy
   - critical-pedagogy
@@ -28,8 +28,10 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Discourse]]"
   - "[[Parteilichkeit]]"
+  - "[[Social Class]]"
   - "[[Conscientization]]"
   - "[[Subjectivism]]"
+  - "[[Student Attitude]]"
   - "[[Official Knowledge]]"
   - "[[Cultural Capital]]"
   - "[[Banking Model of Education]]"
@@ -46,6 +48,7 @@ related_theories:
   - "[[Hegemony]]"
   - "[[Human Capital Theory]]"
   - "[[Conditioned State Theory]]"
+  - "[[Institutional Logics]]"
   - "[[Post-structuralism]]"
 related_methods:
   - "[[Participatory Action Research]]"
@@ -59,6 +62,7 @@ related_persons:
   - "[[Martin Carnoy]]"
   - "[[Liliana Esther Olmos]]"
   - "[[Henry Giroux]]"
+  - "[[Paul Willis]]"
 related_facts:
   - "[[World Bank]]"
   - "[[OECD]]"
@@ -68,7 +72,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -87,7 +91,7 @@ updated: 2026-11-19
 > *Despite what those advocating "technocratic" or "technicist" views of educational research, curriculum, and educational policy would like to believe education is neither politically neutral nor technically "objective." As Paulo Freire has consistently claimed in his work, there is an inherent "politicity" of education that has epistemological, analytical, and ethical implications. This politicity relates foremost to the explicit but also the subtle linkages between education and power. At the same time, it is related to the political nature of the state and public education as contested arenas and sites for exchanges of goods and services and competition involving political-economic projects.*
 
 > [!boundary]- 概念边界
-> - **不等于教条式意识形态灌输** 政治性强调的是认识到教育无法超脱社会阶级矛盾的自觉，而批判教育学的真正目标是通过对话培育自主反思的批判意识（[[Conscientization]]），恰恰反对自上而下的教条灌输。
+> - **不等于教条式意识形态灌输** 政治性强调的是认识到教育无法超脱[[Social Class|社会阶级]]矛盾的自觉，而批判教育学的真正目标是通过对话培育自主反思的批判意识（[[Conscientization]]），恰恰反对自上而下的教条灌输。
 > - **不等于否定教育研究的专业标准** 承认政治性是要求学者对自身研究赖以立足的国家理论与伦理前提保持自省（Self-reflective），从而建立更为坚实的学术严谨性，有别于滑向[[Subjectivism|主观主义]]。
 
 ---
@@ -97,7 +101,7 @@ updated: 2026-11-19
 > |---|---|---|
 > | **教育本质定性** | 阶级、国家与[[Hegemony\|文化霸权]]博弈的争鸣[[Champ\|场域]] | 培养[[Human Capital Theory\|人力资本]]、传授中立技能的生产工具 |
 > | **政策研究导向** | 质询“谁的知识”、“服务于谁的利益”与结构不平等 | 寻求“成本效益最优”、“可复制投入产出率” |
-> | **价值伦理态度** | 明确承认立场的政治性，致力于赋权与解放 | 标榜[[Value Neutrality\|价值中立]]（Value Neutrality）与纯技术客观 |
+> | **价值伦理[[Student Attitude\|态度]]** | 明确承认立场的政治性，致力于赋权与解放 | 标榜[[Value Neutrality\|价值中立]]（Value Neutrality）与纯技术客观 |
 > | **国家角色定位** | 阶级支配同盟或[[Conditioned State Theory\|受限国家]]，政策充满张力与妥协 | 超越利益冲突的中立仲裁者与公共福利提供者 |
 
 ---
@@ -138,7 +142,7 @@ updated: 2026-11-19
 > **[[Value Neutrality|价值中立]]的意识形态解构与伦理责任** 论证在阶级剥削与压迫现实面前，回避政治立场即是选择站在压迫者一边，批判研究必须确立明确的政治意图。
 
 > [!claim] [[Paulo Freire|Freire, P.]]
-> **在压迫秩序中保持中立即是支持压迫** 弗莱雷断言，洗手不介入被压迫者与压迫者的斗争，并是支持压迫者，有别于保持中立。教育要么作为一种使年轻一代融入并顺从既有制度逻辑的工具，要么成为“自由的实践”——使人们能够批判性地参与现实，发现如何参与世界的改造。[[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009, p. 77)]]
+> **在压迫秩序中保持中立即是支持压迫** 弗莱雷断言，洗手不介入被压迫者与压迫者的斗争，并是支持压迫者，有别于保持中立。教育要么作为一种使年轻一代融入并顺从既有[[Institutional Logics|制度逻辑]]的工具，要么成为“自由的实践”——使人们能够批判性地参与现实，发现如何参与世界的改造。[[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009, p. 77)]]
 
 > [!claim] [[Carlos Alberto Torres|Torres, C. A.]]
 > **[[Participatory Action Research|参与式行动研究]]必须具备明确的政治与伦理承诺** 托雷斯指出，教育研究要摆脱技术官僚的同谋地位，必须通过参与式[[Action Research|行动研究]]（PAR）明确其社会和政治意图，将自身与被边缘化群体紧密联合，将[[Knowledge Production|知识生产]]直接转化为推动社会公正转型的解放性实践。
@@ -168,7 +172,7 @@ updated: 2026-11-19
 > > [[Positivism|实证主义]]与技术官僚学者批评[[Critical Pedagogy|批判教育学]]将教育政治化，认为这会导致教学与学术研究沦为特定党派或意识形态的宣教工具；批判教育学者反驳指出，指出政治性是为了打破虚伪的中立幻象，促使研究者对自身阶级立场保持高度自省，而非盲目推行政治灌输。
 >
 > > [!axis] 宏观国家[[Determinism|决定论]] vs 微观学校实践的主体抗争能动性
-> > 结构再生产论者强调国家与资本积累对教育系统政治属性的绝对决定力；而[[Post-structuralism|后结构主义]]与抵抗理论学者（如威利斯、[[Henry Giroux|吉鲁]]）则指出，学校并不完全单向服从的意识形态工厂，微观[[Champ|场域]]中始终存在着师生主体性的协商、讽刺与反叛空间。
+> > 结构再生产论者强调国家与资本积累对教育系统政治属性的绝对决定力；而[[Post-structuralism|后结构主义]]与抵抗理论学者（如[[Paul Willis|威利斯]]、[[Henry Giroux|吉鲁]]）则指出，学校并不完全单向服从的意识形态工厂，微观[[Champ|场域]]中始终存在着师生主体性的协商、讽刺与反叛空间。
 
 > [!warning] 适用边界
 > 教育的政治性并不意味着抹杀教育学术研究与实证数据的科学严谨性，亦非主张用政治口号取代严谨的经验证据分析；它所划定的是对任何自称“绝对超越意识形态与阶级利益”的技术主义方案保持批判警惕的方法论边界。

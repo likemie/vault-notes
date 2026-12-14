@@ -8,7 +8,7 @@ aliases:
 summary: "20世纪末在欧洲兴起的教育研究与实践范式，以多元文化社会中异质文化族群间的交互对话、相互学习与包容共生为核心；打破传统比较教育以民族国家为单一分析单元的局限，转向文化配置、移民融入、教材去偏见与课堂反思性互动。"
 type: concept
 domain: "comparative-education"
-related_count: 32
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -19,6 +19,7 @@ tags:
   - theme/curriculum
   - region/europe
 related_concepts:
+  - "[[Multiculturalism]]"
   - "[[Policy Borrowing]]"
   - "[[Unit of Analysis]]"
   - "[[Familiarization]]"
@@ -34,6 +35,7 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Language Skills]]"
   - "[[Cultural Relativism]]"
+  - "[[Dialogue in Education]]"
   - "[[Theoretical Standpoint]]"
   - "[[Migrant Children]]"
 related_theories:
@@ -60,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -74,7 +76,7 @@ updated: 2026-12-09
 > - **边界** 它不等于传统的外国教育比较，后者以主权国家行政体系为主要边界；也不等于两种国家文化的课程并列。当学生的生活经历跨越多国时，双文化框架可能过窄。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 190–191)]]
 
 > [!boundary]- 概念边界
-> - **不等于多元文化教育（Multicultural Education）** — 多元文化教育更侧重承认不同族群既定身份的合法性与平权补偿，倾向于静态并置；跨文化教育侧重群体间的双向交互、持续对话与主体间反思重构。
+> - **不等于[[Multiculturalism|多元文化教育]]（Multicultural Education）** — 多元文化教育更侧重承认不同族群既定身份的合法性与平权补偿，倾向于静态并置；跨文化教育侧重群体间的双向交互、持续对话与主体间反思重构。
 > - **不等于双文化教育（Bicultural Education）** — 双文化教育通常依托两个主权国家的二元语言文化框架（如法英双语班），难以容纳跨越多国迁徙或具有多源背景的复杂流动人口。
 > - **不适用于完全封闭的同质化国家教育** — 必须以社会存在跨国流动、异质移民或多文化配置为前提。
 
@@ -179,7 +181,7 @@ updated: 2026-12-09
 > > [!axis] 文化本真性保护与社会结构性不平等批判
 > > 争论聚焦于跨文化教育究竟应侧重文化尊重与生活方式体验，还是深入剖析阶级、种族与制度性资本造成的实质压迫。
 > >
-> > - **[[Cultural Relativism|文化相对主义]]与交往对话论** 强调课堂对话与文化多样性体验，认为文化误解源于偏见，消除教科书与观念壁垒即可达成和谐共处。
+> > - **[[Cultural Relativism|文化相对主义]]与交往对话论** 强调[[Dialogue in Education|课堂对话]]与文化多样性体验，认为文化误解源于偏见，消除教科书与观念壁垒即可达成和谐共处。
 > > - **批判政治经济学与结构论** 批评单纯的文化倡导容易沦为浪漫化的民俗展示（Folklore），掩盖移民群体在劳动力市场、居住隔离与学校分流轨道上遭受的深层结构性歧视。
 
 > [!warning] 适用边界

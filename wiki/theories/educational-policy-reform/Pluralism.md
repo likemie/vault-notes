@@ -17,7 +17,7 @@ aliases:
 summary: "跨越政治学、文化哲学、科学知识社会学与比较教育学的核心理论。在政治与学科层面主张权力分散博弈与健康多范式共存；在比较教育中主张文化多元以抗衡普遍主义规训；在科层循证治理中揭示行政权威对科学多元主义的制度性压制。卡普与扎米斯卡结合麦金太尔与李光耀实践，进一步批判多元主义滑向文化相对主义、空洞程序中立与“包容一切即支持虚无”的淹没性陷阱，论证多元社会必须依托共同语言、实质美德与道德共同体维系长程凝聚力。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 67
+theory_related_count: 68
 theory_related_level: 6
 theory_related_stars: "💎💎"
 theory_related_color: "#fef3c7"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Discourse]]"
   - "[[Ontology]]"
+  - "[[Multiculturalism]]"
   - "[[Grandes Ecoles]]"
   - "[[Scientific Paradigm]]"
   - "[[Transnational Education]]"
@@ -105,7 +106,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-24
-updated: 2026-11-21
+updated: 2026-12-14
 ---
 
 ---
@@ -168,7 +169,7 @@ updated: 2026-11-21
 > 在美国联邦《[[Reading Excellence Act|卓越阅读法案]]》（REA）立法中，数百名一线阅读教师提交的亲笔请愿信被议员斥为“缺乏科研资质的感性抱怨”，而商业出版商与实证神经科学家却垄断了听证会发言席位。
 
 > [!theory-proposition] 命题三｜地方文化多元性构成抗衡全球同质化指标规训的[[Ontology|本体论]]防线
-> 比较教育与全球治理视域下的文化多元主义主张，教育体系深植于不可化约的地方文化、语言、宗教、族群与社会历史环境之中。任何试图以单一跨国[[Performance Indicators|绩效指标]]（如[[PISA|国际学生评估项目]]（PISA））或同质化发展模型整合全球教育的努力，都会遭遇本土文化生态的抗阻；教育政策必须包容多元文化的内生价值。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 94, 98–99)]]
+> 比较教育与全球治理视域下的文化多元主义主张，教育体系深植于不可化约的地方文化、语言、宗教、族群与社会历史环境之中。任何试图以单一跨国[[Performance Indicators|绩效指标]]（如[[PISA|国际学生评估项目]]（PISA））或同质化发展模型整合全球教育的努力，都会遭遇本土文化生态的抗阻；教育政策必须包容[[Multiculturalism|多元文化]]的内生价值。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 94, 98–99)]]
 
 > [!example|notitle]
 > 欧洲各国在推进[[Bologna Process|博洛尼亚进程]]（Bologna Process）中，德国、法国与北欧国家持续保留了各具特色的[[German Dual Education System|双元制]]职业教育、[[Grandes Ecoles|大学校]]（Grandes Écoles）及全人[[Gesamtschule|综合学校]]传统，抵御单一量化指标的抹平。

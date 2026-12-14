@@ -10,7 +10,7 @@ title: "Argument_Teng_2025_CE"
 argument_key: "Argument_Teng_2025_CE"
 argument_display_title: "Migration for school choice: urbanisation and rural social stratification in China"
 argument_kind: "journal-article"
-argument_related_count: 37
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Charter Schools]]"
   - "[[School Vouchers]]"
+  - "[[Social Class]]"
   - "[[Document]]"
   - "[[Causality]]"
   - "[[Value Neutrality]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
   - "[[Reliability]]"
+  - "[[Student Attitude]]"
   - "[[Quality Education]]"
   - "[[Academic Achievement]]"
   - "[[Class Size]]"
@@ -74,7 +76,7 @@ sources:
 part_of:
 status: draft
 created: 2026-05-26
-updated: 2026-11-19
+updated: 2026-12-14
 year: 2025
 doi: "10.1080/03050068.2024.2398342"
 citation_aliases:
@@ -93,7 +95,7 @@ source_language: en
 
 > [!concept-lens] 阅读透镜
 > - **探讨对象** 湖北省G县 12 所小学的农村家庭（包括县城陪读、乡镇陪读及非陪读）及当地教职工、官员的实证材料。
-> - **核心张力** 中国小城市的择校并非[[Neoliberalism|新自由主义]]的市场化竞争（例如[[Charter Schools|特许学校]]（[[Partnership Schools Kura Hourua]]）或[[School Vouchers|教育券]]）驱动，而是由地方政府借助学校撤并与城镇教育集中来实现教育城镇化人口吸纳的政策推拉；政府期望此举能缩小教育差距，但在实际运作中以资本与社会阶级筛选置换了身份壁垒。
+> - **核心张力** 中国小城市的择校并非[[Neoliberalism|新自由主义]]的市场化竞争（例如[[Charter Schools|特许学校]]（[[Partnership Schools Kura Hourua]]）或[[School Vouchers|教育券]]）驱动，而是由地方政府借助学校撤并与城镇教育集中来实现教育城镇化人口吸纳的政策推拉；政府期望此举能缩小教育差距，但在实际运作中以资本与[[Social Class|社会阶级]]筛选置换了身份壁垒。
 > - **理论贡献** 修正了西方主流[[Document|文献]]（[[Document]]）中择校等同于教育市场化的[[Causality\|因果关系]]（Causality）设定，阐明了城镇化政策逻辑下同样能产生极强的择校分层机制；展现了农村社会的阶层分化与资本博弈；并剖析了市场与阶级等非制度因素对行政管辖等制度壁垒的人口筛选替代过程。
 
 ---
@@ -336,7 +338,7 @@ source_language: en
 > > 因此，常数项的系数反映了该基准家庭在没有任何额外家庭资本支持且就近入学极度便利下的“默认陪读倾向”。以 Model 1 为例：
 > > - 论文报告的 $\beta_0 = -0.643$，其基准发生比为 $\text{Odds}_0 = e^{-0.643} \approx 0.526$，折算为基准陪读概率为 $P_0 = \frac{0.526}{1 + 0.526} \approx 34.5\%$。
 > > - 若以报告的 $\text{Exp}(B) = 0.214$ （反推 $\beta_0 = -1.542$）计算，其基准陪读概率为 $P_0 = \frac{0.214}{1 + 0.214} \approx 17.6\%$。
-> > 常数项显著为负，说明在资本匮乏、无物理推力（离村校近）时，农村底层家庭默认对高成本随迁陪读有极强的排斥和防御态度，更倾向于就近入学。
+> > 常数项显著为负，说明在资本匮乏、无物理推力（离村校近）时，农村底层家庭默认对高成本随迁陪读有极强的排斥和防御[[Student Attitude|态度]]，更倾向于就近入学。
 > >
 > >
 > > **核心解释变量的实证社会学解读**

@@ -7,7 +7,7 @@ aliases:
 summary: "本尼迪克特·安德森剖析的美洲克里奥尔精英建构的民族认同与文化意识形态。操着欧洲殖民语言的土生白人统治阶层通过反向腹语术，代表被其殖民先辈消灭的前哥伦布印第安古代文明发声，将灭绝土著重塑为现代民族国家的远古源头，借以弥补缺乏独立语言谱系带来的时间深度匮乏。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Paradigm]]"
   - "[[National Biography]]"
+  - "[[Multiculturalism]]"
   - "[[Creole Nationalism]]"
   - "[[Official Nationalism]]"
 related_theories:
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-14
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 ---
@@ -119,7 +120,7 @@ updated: 2026-11-15
 > - **16–18世纪 — 殖民征服与肉体排斥** 欧洲殖民定居者在美洲推行军事征服与奴役，将活态印第安人界定为异教野蛮人并剥夺其政治权利。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, pp. 197, 203)]]
 > - **19世纪初 — 反向腹语与象征复活** 拉美独立战争后，克里奥尔精英转向近代历史学，开始操西班牙语为已灭绝的印第安远古帝国代言，国家土著主义萌芽。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, pp. 202–203)]]
 > - **20世纪初中叶 — 官方建制化与文化运动** 墨西哥革命后，土著主义演变为官方国家意识形态，通过国家[[Ethnography|人类学研究]]所、公共壁画与教科书体系全面重塑国民认同。
-> - **20世纪末至今 — 原住民批判与反思** 活态印第安运动崛起，批判官方土著主义“只要死去的印第安图腾、不要活着的印第安公民”的虚伪本质，要求真正的政治自决与双语多元文化教育。
+> - **20世纪末至今 — 原住民批判与反思** 活态印第安运动崛起，批判官方土著主义“只要死去的印第安图腾、不要活着的印第安公民”的虚伪本质，要求真正的政治自决与双语[[Multiculturalism|多元文化教育]]。
 
 ---
 

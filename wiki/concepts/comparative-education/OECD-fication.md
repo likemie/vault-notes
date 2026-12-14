@@ -9,7 +9,7 @@ aliases:
 summary: "经合组织在缺乏法定强制力与财政制裁的情形下，依托跨国大规模量化测评、人力资本话语与软法规制，将原本属于民族国家主权专属管辖的公共教育转变为服务于知识经济与经济竞争力的国际基准议程，驱动全球教育政策向其评价标尺与治理范式实质趋同的宏观历史演进过程"
 type: concept
 domain: "comparative-education"
-related_count: 60
+related_count: 62
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -26,6 +26,8 @@ related_concepts:
   - "[[Policy Conditionalities]]"
   - "[[International Education]]"
   - "[[Governing by Numbers]]"
+  - "[[Global Education]]"
+  - "[[Multiculturalism]]"
   - "[[Neoliberalism]]"
   - "[[Policy Borrowing]]"
   - "[[Reference Society]]"
@@ -89,7 +91,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 
 ---
@@ -105,10 +107,10 @@ updated: 2026-12-12
 > [!citation-card] 全球教育政策的经合组织化
 > 经合组织通过以硬事实施展软治理的手段影响国家教育政策；通过将自身战略转向教育政策领域的比较量化测评，该组织增强了对主权国家的影响力。此类治理策略可能成为其他国际组织的示范模式，特别是其凭借数字进行治理的技术。经合组织已成为[[International Education|国际教育]]政治网络的核心节点，展现出全球教育政策的经合组织化。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, p. 269)]]
 >
-> *In our contribution, we argue that the OECD influences [[National Education|national education]] policies by means of soft governance through hard facts; that is, by changing its own strategy toward comparative quantifiable assessments in education policy, it augments its leverage over states. Such governance strategies could possibly become a role model for other IOs, particularly the OECD’s [[Governing by Numbers|governance by numbers]] technique... In other words, the OECD has become a central node in the network of international education politics, allowing us to now speak of an OECD-fication of global education policy.*
+> *In our contribution, we argue that the OECD influences [[National Education|national education]] policies by means of soft governance through hard facts; that is, by changing its own strategy toward comparative quantifiable assessments in education policy, it augments its leverage over states. Such governance strategies could possibly become a role model for other IOs, particularly the OECD’s [[Governing by Numbers|governance by numbers]] technique... In other words, the OECD has become a central node in the network of international education politics, allowing us to now speak of an OECD-fication of [[Global Education|global education]] policy.*
 
 > [!boundary]- 概念边界
-> - 不等于 **教育全球化（Educational Globalization）** 教育全球化涵盖跨国人员流动、多元文化交流、教育援助与思想传播等多向度历史进程；经合组织化专指以 OECD 测量标准与人力资本理念为轴心的技术官僚治理范式趋同。
+> - 不等于 **教育全球化（Educational Globalization）** 教育全球化涵盖跨国人员流动、[[Multiculturalism|多元文化]]交流、教育援助与思想传播等多向度历史进程；经合组织化专指以 OECD 测量标准与人力资本理念为轴心的技术官僚治理范式趋同。
 > - 不等于 **[[Neoliberalism|新自由主义]]教育改革（Neoliberal Education Reform）** 新自由主义是宏观意识形态思潮；经合组织化是该思潮在当代国际关系与比较教育领域依托测量技术、指标网络与[[Peer Debriefing|同行审议]]具体落地的制度化组织形态。
 
 ---

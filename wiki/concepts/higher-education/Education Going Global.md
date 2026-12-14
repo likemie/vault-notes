@@ -12,7 +12,7 @@ aliases:
 summary: "中国高等教育与职业教育系统性向海外延伸办学与输出制度经验的战略实践，涵盖境外办学、多边高校联盟、定向奖学金与产教协同标准输出"
 type: concept
 domain: "higher-education"
-related_count: 45
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -36,18 +36,22 @@ related_concepts:
   - "[[International Education]]"
   - "[[Discourse]]"
   - "[[People-to-People Connectivity]]"
+  - "[[Multiculturalism]]"
   - "[[Dialogue in Education]]"
   - "[[South-South Cooperation]]"
   - "[[The Sublime]]"
   - "[[Policy Framing]]"
   - "[[Community of Shared Future for Mankind]]"
   - "[[Public Diplomacy]]"
+  - "[[Horizontal Coordination]]"
   - "[[Hard Power]]"
   - "[[Sino-Foreign Cooperation in Running Schools]]"
   - "[[Paradigm]]"
   - "[[Variable]]"
+  - "[[Regionness]]"
 related_theories:
   - "[[Hegemony]]"
+  - "[[Developmental State]]"
   - "[[Cultural Political Economy]]"
 related_methods:
   - "[[Critical Discourse Analysis]]"
@@ -77,7 +81,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-14
+updated: 2026-12-14
 ---
 
 ---
@@ -107,7 +111,7 @@ updated: 2026-11-14
 > | **主导驱动力** | 国家对外战略规划与国家利益统筹 | 高校学术声誉、学科建设与人才培养 | 商业高校获取高额全额留学生学费与创收 |
 > | **核心推进机制** | 政府间双边备忘录、[[International Branch Campus\|海外分校]]与多边联盟 | 学者互访、双语课程建设与学术交流 | 设立国际招生办公室与商业代理网络 |
 > | **伴随形态** | 紧密伴随跨国基建工程与工业产能转移 | 依托国际同行评议与跨国科研合作 | 依托国际教育展会与学生个人学费自费承受力 |
-> | **[[Geopolitics\|地缘政治]]功能** | 投射发展经验、争夺国际[[Discourse\|话语]]权与[[People-to-People Connectivity\|民心相通]] | 促进多元文化交流与世界公民素养 | 巩固英语核心圈的[[Hegemony\|文化霸权]]与经济收益 |
+> | **[[Geopolitics\|地缘政治]]功能** | 投射发展经验、争夺国际[[Discourse\|话语]]权与[[People-to-People Connectivity\|民心相通]] | 促进[[Multiculturalism\|多元文化]]交流与世界公民素养 | 巩固英语核心圈的[[Hegemony\|文化霸权]]与经济收益 |
 
 ---
 
@@ -150,7 +154,7 @@ updated: 2026-11-14
 > **职教出海与重大工程技术标准输出的互惠咬合** 萨曼莎·库斯特等（Samantha Custer et al.）针对南亚与中亚区域[[Public Diplomacy|公共外交]]与教育合作的实证研究表明，高职教育出海（以[[Luban Workshop|鲁班工坊]]为核心载体）在产教协同中发挥了双向解套功能：一方面促使海外专业技术劳动力熟悉中国工业与工程技术标准体系，为中国高新技术装备与职业教育出海培育了持续的海外市场需求；另一方面，通过就地定向培训本土工程师与运维技术人员，有效化解了东道国公众对中资重大工程“过度依赖外派中国劳工、挤压本土就业”的负面认知，将教育出海转化为向当地社区释放可感知就业红利的实质纽带。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 22, 28)]]
 
 > [!claim] [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]]
-> **职教出海向系统化制度政策与产教生态圈的纵深升级** 王屹等（[[Argument_Wang_Liang_Chen_2025_CES|Wang et al., 2025]]）考察中国面向[[ASEAN|东盟]]的职业教育出海实践，指出既有职教出海面临政策失序、断裂与错位，以及过度依赖单校点状资源和区域资历框架缺失等瓶颈；高质量职教出海必须超越狭隘的本国中心主义，通过纵向贯通与横向协同的系统化政策治理，依托“点—线—面”推进高品质合作平台，并协同培育具备跨文化交流与前沿数字技术能力的新质技能人才，构建跨区域互利共赢的产教合作生态圈。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 294–301)]]
+> **职教出海向系统化制度政策与产教生态圈的纵深升级** 王屹等（[[Argument_Wang_Liang_Chen_2025_CES|Wang et al., 2025]]）考察中国面向[[ASEAN|东盟]]的职业教育出海实践，指出既有职教出海面临政策失序、断裂与错位，以及过度依赖单校点状资源和区域资历框架缺失等瓶颈；高质量职教出海必须超越狭隘的本国中心主义，通过纵向贯通与[[Horizontal Coordination|横向协同]]的系统化政策治理，依托“点—线—面”推进高品质合作平台，并协同培育具备跨文化交流与前沿数字技术能力的新质技能人才，构建跨区域互利共赢的产教合作生态圈。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 294–301)]]
 
 ---
 
@@ -193,7 +197,7 @@ updated: 2026-11-14
 > - **忽视在地市民社会诉求** 自上而下的政府间高层签约往往绕过合作国本土民主审议与工会学生组织，极易引发关于透明度、债务主权与公共资源被挤占的草根抗议。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 693–694)]]
 
 > [!warning] 适用局限
-> 该概念高度植根于中国特色社会主义新型举国体制与发展型国家跨国合作[[Paradigm|范式]]，在解释缺乏强国家资助意愿、纯粹遵循自由市场与大学自治传统的西方跨国高教办学现象时解释力受限。
+> 该概念高度植根于中国特色社会主义新型举国体制与[[Developmental State|发展型国家]]跨国合作[[Paradigm|范式]]，在解释缺乏强国家资助意愿、纯粹遵循自由市场与大学自治传统的西方跨国高教办学现象时解释力受限。
 
 ---
 
@@ -207,7 +211,7 @@ updated: 2026-11-14
 > | [[Argument_Custer_2021_AidData\|Custer et al. (2021)]] | 南亚与中亚 13 国教育交流与高教出海网络（2000–2021 年） | 跨国[[Mixed Methods Research\|混合方法]]评估与项目追踪 | 跨境学位合作授课语言、文化网络规模与职教基地建设 | 设立 65 所[[Confucius\|孔子]]机构；南亚高校合作学位项目中 66.4% 采用全英文授课；推动鲁班工坊技术实训落地以替代外派劳工 | — | 聚焦南亚与中亚地缘走廊，反映产教融合与主权补贴导向的高教出海特征 |
 > | [[Argument_Wang_Liang_Chen_2025_CES\|Wang et al. (2025)]] | 现存中国—东盟教育出海合作平台（Zhongchang & Jia, 2023） | 全景式平台统计与分类诊断 | 合作平台总量、区域分布与专业结构 | 现存 254 个合作平台；高度集聚于沿海与沿边开放省份，中西部匮乏；财经商贸类平台扎堆增长，水利与资源环境关键工科大类空白 | — | 实证揭示了以单校为主导的离散出海模式在区域与专业布局上的结构性失衡（p. 294） |
 > | [[Argument_Wang_Liang_Chen_2025_CES\|Wang et al. (2025)]] | [[China-ASEAN Federation for Vocational Education\|中国—东盟职业教育联合会]]（2018–2022双百计划） | 多边联盟案例与机构构成统计 | 跨国联合会参与机构总数与中外构成比例 | 汇聚 175 家机构，包含中方单位 98 家、东盟十国机构 77 家，涵盖职业院校、科研院所与企业 | — | 展示了从双边点状协议向多边网络化组织协同进阶的平台探索（p. 294） |
-> | [[Argument_Wang_Liang_Chen_2025_CES\|Wang et al. (2025)]] | 广西部区共建面向东盟职教高质量发展试验区 | 部区协同创新案例与项目追踪 | 区域性职教出海高能级平台载体立项数 | 截至 2024 年立项建设约 10 个中国—东盟技术创新学院与[[Chinese-ASEAN Modern Craftsmanship Institute\|现代工匠学院]]集群 | — | 验证了政府搭台、部区协同与龙头企业集群出海的高能级实践可行性（p. 294） |
+> | [[Argument_Wang_Liang_Chen_2025_CES\|Wang et al. (2025)]] | 广西部区共建面向东盟职教高质量发展试验区 | 部区协同创新案例与项目追踪 | [[Regionness\|区域性]]职教出海高能级平台载体立项数 | 截至 2024 年立项建设约 10 个中国—东盟技术创新学院与[[Chinese-ASEAN Modern Craftsmanship Institute\|现代工匠学院]]集群 | — | 验证了政府搭台、部区协同与龙头企业集群出海的高能级实践可行性（p. 294） |
 
 ---
 

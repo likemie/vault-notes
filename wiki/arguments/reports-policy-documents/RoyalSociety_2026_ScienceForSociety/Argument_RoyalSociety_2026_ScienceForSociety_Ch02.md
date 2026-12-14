@@ -10,7 +10,7 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety_Ch02"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety_Ch02"
 argument_display_title: "Chapter two: Informal engagement with science"
 argument_kind: "book-chapter"
-argument_related_count: 51
+argument_related_count: 52
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Socioeconomic Status]]"
   - "[[Creativity]]"
   - "[[Epistemology]]"
+  - "[[Multiculturalism]]"
   - "[[Rich and Thick Description]]"
   - "[[Public Engagement with Science]]"
   - "[[Praxis]]"
@@ -91,7 +92,7 @@ sources:
 part_of: "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
 status: draft
 created: 2026-08-23
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 ---
 
@@ -235,7 +236,7 @@ updated: 2026-12-05
 
 > [!case] 案例研究三：[[Dippy on Tour\|迪皮恐龙巡展]]：国家级馆藏下沉与地方文旅带动
 > - **项目初衷与打破首都垄断格局** 伦敦自然历史博物馆（Natural History Museum, NHM）标志性的梁龙化石骨架（Diplodocus carnegii）长达 26 米、高 4.17 米，由 292 块骨骼精细复原而成。为了打破国家级顶尖科技文化资产长期过度集聚于伦敦首都圈的地理不平等，NHM 联合 Garfield Weston 基金会于 2018–2021 年启动全英巡回大展。（pp. 50–51）
-> - **深入 8 大非首都与边缘区域多元文化场馆** 巡展深度进驻多塞特郡多切斯特县立博物馆、北爱尔兰贝尔法斯特阿尔斯特博物馆、苏格兰格拉斯哥凯文葛罗夫艺术博物馆、英格兰东北纽卡斯尔大北方博物馆、威尔士加的夫国家博物馆、英格兰西北罗奇代尔五月花大厅市政厅、英格兰东部诺维奇大教堂等 8 个非首都区域文化枢纽。
+> - **深入 8 大非首都与边缘区域[[Multiculturalism|多元文化]]场馆** 巡展深度进驻多塞特郡多切斯特县立博物馆、北爱尔兰贝尔法斯特阿尔斯特博物馆、苏格兰格拉斯哥凯文葛罗夫艺术博物馆、英格兰东北纽卡斯尔大北方博物馆、威尔士加的夫国家博物馆、英格兰西北罗奇代尔五月花大厅市政厅、英格兰东部诺维奇大教堂等 8 个非首都区域文化枢纽。
 > - **公众触达极值与阶层排斥破局** 累计吸引超过 **200 万人次（2,014,354）** 现场参观，创下全部 8 个巡展场馆的历史客流量最高极值；尤为关键的是，在罗奇代尔等深陷去工业化与经济衰退的欠发达地区，高达 **84%** 的访客表示自己是生平第一次踏进博物馆或科学场馆，成功击碎了高科学资本家庭的自选特权壁垒，实现了国家级科学资本向工薪与边缘社区的普惠注入。（p. 51）
 > - **文旅拉动与区域社会乘数效应** 权威独立评估表明，该巡展为 8 个地方区域累计创造了超过 **3600 万英镑**的文旅消费综合拉动效益，显著惠及地方交通、酒店与餐饮业；同时带动了地方中小学校本古生物研学课程开发与数千名社区志愿者队伍建设，生动证明国家顶级科研文化重资产的去中心化下沉不仅是促进教育公平的核心抓手，更是激活区域经济均衡发展的强大引擎。
 

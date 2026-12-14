@@ -13,7 +13,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 23
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ tags:
 related_concepts:
   - "[[Cooperative Learning]]"
   - "[[School Desegregation]]"
+  - "[[Multiculturalism]]"
   - "[[Learned Helplessness]]"
   - "[[Heterogeneity]]"
   - "[[Open-Mindedness]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-12-08
+updated: 2026-12-14
 ---
 
 ---
@@ -71,7 +72,7 @@ updated: 2026-12-08
 > [!program-context] 项目背景
 > - **立项时间与理论源起** 20 世纪 80 年代发源于美国斯坦福大学，基于社会学“期望状态理论”（Expectation States Theory）与地位特征理论构建，重点解决[[School Desegregation|学校种族融合]]与学业异质班级中弱势学童遭孤立边缘化的问题。
 > - **跨国引进与本土化改造** 21 世纪初由匈牙利赫约凯赖斯图尔小学校长埃梅谢·K·纳吉（Emese K. Nagy）团队引入中东欧，联合米什科尔茨大学等高校研究团队，针对罗姆人（Roma）少数族裔聚集的高贫困乡村学校展开系统二次创新。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 214–215)]]
-> - **覆盖范围与规模** 在北美被广泛应用于双语与多元文化公立学校；在匈牙利本土化后辐射推广至全国近 200 所中小学校，成为国家公共教育系统认可的优质创新教学方案。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, p. 214)]]
+> - **覆盖范围与规模** 在北美被广泛应用于双语与[[Multiculturalism|多元文化]]公立学校；在匈牙利本土化后辐射推广至全国近 200 所中小学校，成为国家公共教育系统认可的优质创新教学方案。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, p. 214)]]
 > - **核心问题导向** 破解传统合作学习流于形式、高地位优等生独占发言权并主导成果、低地位弱势生陷入[[Learned Helplessness\|习得性无助]]并被同伴边缘化的结构性顽疾。
 
 ---

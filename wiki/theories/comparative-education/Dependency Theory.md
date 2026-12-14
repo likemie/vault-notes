@@ -8,9 +8,9 @@ aliases:
 summary: "兴起于拉丁美洲并拓展至比较教育的新马克思主义批判路径。拒绝现代化理论将欠发展归结为内部缺失的技术主义假设，主张从全球资本主义世界体系的中心-边缘结构性支配、跨国垄断资本掠夺、受限国家阶级联盟、金融-智识复合体规训及影子国家外包机制出发，解释第三世界国家教育不平等、双轨分流及学术依附；构成战后第四代际批判冲突与跨国宏观范式的核心基石。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 77
-theory_related_level: 7
-theory_related_stars: "💎💎⭐"
+theory_related_count: 80
+theory_related_level: 8
+theory_related_stars: "💎💎⭐⭐"
 theory_related_color: "#fef3c7"
 tags:
   - theory/dependency
@@ -28,12 +28,14 @@ related_concepts:
   - "[[Champ]]"
   - "[[Transnational Education]]"
   - "[[Import Substitution Industrialisation]]"
+  - "[[Social Class]]"
   - "[[Critical Pedagogy]]"
   - "[[Neoliberalism]]"
   - "[[Financial-Intellectual Complex]]"
   - "[[Dual School System]]"
   - "[[Historical Amnesia]]"
   - "[[Geopolitics]]"
+  - "[[Scientific Hegemony]]"
   - "[[Policy Borrowing]]"
   - "[[Value Neutrality]]"
   - "[[Global Universities Rankings]]"
@@ -51,6 +53,7 @@ related_concepts:
   - "[[Study Abroad]]"
   - "[[Variable]]"
   - "[[Determinism]]"
+  - "[[Institutional Hybridity]]"
   - "[[Epistemology]]"
   - "[[Grand Theory]]"
   - "[[Praxis]]"
@@ -105,7 +108,7 @@ related_instruments: []
 confidence: high
 status: completed
 created: 2026-06-08
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -126,7 +129,7 @@ updated: 2026-11-19
 
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 20 世纪 60 年代拉美社会科学家（Raúl Prebisch, Celso Furtado, Andre Gunder Frank, Theotônio dos Santos, Fernando Henrique Cardoso）反思[[Import Substitution Industrialisation|进口替代工业化]]受阻与外债危机提出依附论；卡诺伊（Carnoy, 1974）出版《作为文化帝国主义的教育》（*Education as Cultural Imperialism*），首次将依附论系统引入比较教育。
-> - **原初问题** 为什么第三世界国家在二战后获得政治独立且经历大规模教育扩张后，不仅未能实现欧美式普遍繁荣，反而深陷严重的社会阶级极化、外债危机与对西方宗主国的技术依附？
+> - **原初问题** 为什么第三世界国家在二战后获得政治独立且经历大规模教育扩张后，不仅未能实现欧美式普遍繁荣，反而深陷严重的[[Social Class|社会阶级]]极化、外债危机与对西方宗主国的技术依附？
 > - **理论资源与材料** 马克思列宁主义帝国主义论、拉加经委会（CEPAL）不等价交换理论、葛兰西[[Hegemony|文化霸权]]学说，以及对亚非拉殖民教育遗产的实地历史考察。
 > - **形成路径** 从最初批判宗主国与殖民地的“文化帝国主义”与“心灵奴役”，逐步深化至剖析外围依附性国家机器的运作机制，揭示跨国资本如何通过国际金融组织（如[[World Bank|世界银行]]）对受援国实施结构性规训与政策渗透。
 
@@ -138,7 +141,7 @@ updated: 2026-11-19
 > - **2000s — [[Neoliberalism|新自由主义]]多标度规训与[[Shadow State|影子国家]]** 阿诺夫与萨顿（Sutton & Arnove, 2004）及卡马特（Kamat, 2004）揭示依附机制的新形态：跨国经贸规制（[[World Trade Organization|WTO]]/[[GATS and Trade in Education Services|GATS]]）与[[Pluri-Scalar Governance|多标度治理]]穿透民族国家主权，国际援助方绕过政府直接资助非政府组织提供教育，使 NGO 异化为去政治化的影子国家并剥夺国家公共责任。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–112)]]
 > - **2009 — [[Conditioned State Theory|受限国家理论]]与[[Financial-Intellectual Complex|金融-智识复合体]]** [[Liliana Esther Olmos|奥尔莫斯]]与托雷斯（[[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009]]）提出“受限国家”概念，系统剖析第三世界教育扩张畸变、[[Dual School System|双轨学制]]固化及世界银行[[Financial-Intellectual Complex|金融-智识复合体]]的去主权化规训。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 74–75, 81–85)]]
 > - **2009 — 学术史代际定性与[[Historical Amnesia|历史健忘症]]悖论** 卡扎米亚斯（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）在总结学科史四重论述代际时，高度肯定依附论打破实证功能主义与[[Human Capital Theory|人力资本理论]]的神话，但同时也深刻诊断出其宏观政治经济学偏向在客观上伴随着对历史研究方法的放逐，使学科陷入“历史健忘症（Historical Amnesia）”。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 152–156)]]
-> - **2020s — 高教[[Geopolitics|地缘政治]]与学术新殖民主义** 余婧然与谢爱磊（2025）等学者运用中心-边缘与学术资本透镜，批判全球大学排行榜与西方学术霸权对全球南方学术主权的侵害。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 4–5)]]
+> - **2020s — 高教[[Geopolitics|地缘政治]]与学术新殖民主义** 余婧然与谢爱磊（2025）等学者运用中心-边缘与学术资本透镜，批判全球大学排行榜与西方[[Scientific Hegemony|学术霸权]]对全球南方学术主权的侵害。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 4–5)]]
 
 ---
 
@@ -220,7 +223,7 @@ updated: 2026-11-19
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 处于全球资本主义世界体系边缘或半边缘的发展中国家；遭受外部债务危机与结构调整冲击的教育体系；跨国教育援助与学术新殖民主义现象；非政府组织公共服务异化。
 > - **成立条件** 存在明显的不对称跨国权力关系与资本依附纽带；国家机器具有鲜明的买办性或受制性特征。
-> - **解释不足与[[Historical Amnesia|历史健忘症]]反思** 传统依附论过于偏重宏观资本结构[[Determinism|决定论]]，在解释边缘国家本土学校师生的微观抗争能动性、本土制度杂糅与东亚后发国家通过强势国家干预实现教育跨越式发展的经验时存在理论盲区。更深刻的是，卡扎米亚斯（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）指出，第四代际学者在高度关注跨国政治经济学结构的同时，严重边缘化了历史研究方法，导致比较教育研究深陷当下主义与历史健忘症。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–110)]]; [[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 154–156)]]
+> - **解释不足与[[Historical Amnesia|历史健忘症]]反思** 传统依附论过于偏重宏观资本结构[[Determinism|决定论]]，在解释边缘国家本土学校师生的微观抗争能动性、本土[[Institutional Hybridity|制度杂糅]]与东亚后发国家通过强势国家干预实现教育跨越式发展的经验时存在理论盲区。更深刻的是，卡扎米亚斯（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）指出，第四代际学者在高度关注跨国政治经济学结构的同时，严重边缘化了历史研究方法，导致比较教育研究深陷当下主义与历史健忘症。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–110)]]; [[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 154–156)]]
 > - **不能直接推出** 不能将所有发展中国家面临的教育管理低效或财政困境均简单归咎为外部帝国主义阴谋；必须结合本土历史文化制度与阶级结构开展具体分析。
 
 ---

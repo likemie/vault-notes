@@ -11,10 +11,10 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch12"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch12"
 argument_display_title: "Research Methods in Education · Ch12"
 argument_kind: "book-chapter"
-argument_related_count: 43
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: "Research Methods in Education"
 publisher: "Routledge"
 year: 2011
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Phronesis]]"
   - "[[Visual Data]]"
+  - "[[Student Attitude]]"
   - "[[Artefact]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Virtual Documents]]"
@@ -47,10 +48,13 @@ related_concepts:
   - "[[Boarding Schools]]"
   - "[[Typification]]"
   - "[[Selectivity]]"
+  - "[[Typicality]]"
   - "[[External Validity]]"
   - "[[Theoretical Perspective]]"
   - "[[Positivism]]"
+  - "[[Philosophical Hermeneutics]]"
   - "[[Linguistic Turn]]"
+  - "[[Multiculturalism]]"
   - "[[Interpretive Paradigm]]"
   - "[[Alienation]]"
   - "[[Doxa]]"
@@ -74,12 +78,15 @@ part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 related_theories:
   - "[[Pluralism]]"
 related_facts:
+  - "[[National Institute of Education]]"
   - "[[Schulen im Team]]"
+  - "[[AIMS Programme]]"
 related_persons:
   - "[[Alexandre de Rhodes]]"
+  - "[[Karl Marx]]"
 status: draft
 created: 2026-06-24
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 ---
 
@@ -146,7 +153,7 @@ updated: 2026-11-15
 > - **公共或官方记录（public/official records）**
 >   由各级政府和大小组织生产。包括委员会会议记录、报告、备忘录等制度文本，以及出生证明、结婚证明、死亡证明、驾驶证和银行对账单等正式凭证（Scott, 1990）。这类文献的优势在于规范性和可追溯性，但承载着生产机构的意识形态立场和权力预设。
 > - **媒体文献（media documents）**
->   包括印刷媒体（报纸、杂志）和[[Visual Data\|视觉媒体]]（电视），处于私人与公共的交叉界面：它们面向公众传播，但受制于特定的编辑方针和商业逻辑，同时记录着两类领域的事件和态度。
+>   包括印刷媒体（报纸、杂志）和[[Visual Data\|视觉媒体]]（电视），处于私人与公共的交叉界面：它们面向公众传播，但受制于特定的编辑方针和商业逻辑，同时记录着两类领域的事件和[[Student Attitude|态度]]。
 
 > [!feature] 第二轴 按媒介形式（medium）划分
 > - **手写或印刷文本（written/printed texts）**
@@ -304,7 +311,7 @@ updated: 2026-11-15
 > - **地方记录办公室（local record offices）**
 >   保存各地方的相应材料，在许多国家这些材料被小心地和系统化地保存以存储集体记忆。它们的建立时间从19世纪或更早不等，往往反映特定的国家和社会特征（Joyce, 1999; Tyacke, 2001）。
 > - **高校机构的档案收藏**
->   通常保存在高等教育机构中，维护被捐赠给它们的个人和机构文献。例如英国华威大学的现代记录中心（Modern Records Centre）和伦敦大学教育学院（Institute of Education, University of London）的档案收藏。
+>   通常保存在高等教育机构中，维护被捐赠给它们的个人和机构文献。例如英国华威大学的现代记录中心（Modern Records Centre）和伦敦大学教育学院（[[National Institute of Education|Institute of Education]], University of London）的档案收藏。
 > - **个人或机构自留档案**
 >   没有进入有组织仓储机构的档案，由相关个人或机构自己保留。这类档案最难定位，可能已经被忽视且不易直接研究，但一旦被研究者发现，往往收获最丰富。18世纪英国教育者Jane Johnson的档案被放在一个鞋盒里，于1986年在美国[[Alexandre de Rhodes|罗德]]岛的一个橱柜中被发现（Heath, 1997）。在此之前，这些材料在历史上完全不可见；发现之后，它们改变了学界对18世纪英国女性教育实践的理解。
 
@@ -342,7 +349,7 @@ updated: 2026-11-15
 > 1. **验证真实性（authenticity）**
 >    确认文献的作者、生产地点和日期。在某些情况下，文献可能是伪造的，或者作者身份存疑。真实性是所有后续分析的前提。对一份伪造文献进行可靠性评估或意义阐释毫无意义。这一环节要求研究者具备来源批评（source criticism）的基本素养，包括对作者身份线索的敏感性、对手稿/印刷实物特征的识别能力，以及在必要时的外部验证。
 > 2. **评估可靠性（reliability）**
->    考察文献中关于事件的描述是否可靠。这包括评估作者的偏见（bias）：作者对事件有什么既得利益或既定立场？作者对事件的接触程度：作者是目击者还是二手传播者？观察者的解释立场：作者如何理解和框定其所见所闻？更进一步，文献的**不同幸存率（differential survival rate）** 造成了系统性的可靠性问题：今天尚存的文献在多大程度上具有代表性、典型性和[[External Validity\|可推广性]]（Scott, 1990, p. 7）？
+>    考察文献中关于事件的描述是否可靠。这包括评估作者的偏见（bias）：作者对事件有什么既得利益或既定立场？作者对事件的接触程度：作者是目击者还是二手传播者？观察者的解释立场：作者如何理解和框定其所见所闻？更进一步，文献的**不同幸存率（differential survival rate）** 造成了系统性的可靠性问题：今天尚存的文献在多大程度上具有代表性、[[Typicality|典型性]]和[[External Validity\|可推广性]]（Scott, 1990, p. 7）？
 > 3. **确定意义（meaning）**
 >    理解文献传达的信息、作者的潜在价值和预设，以及所展开的论证。这一任务要求研究者同时关注两个层面：文本层面（文字究竟说了什么？用了什么语言和修辞策略？）和语境层面（这些文字在当时的语境中意味着什么？作者的预设有哪些是默认知识而不曾被明确言说？）。
 > 4. **考察语境（context）**
@@ -357,7 +364,7 @@ updated: 2026-11-15
 
 #### 文本分析的深化：解释学与语言学转向
 
-近年来，文献分析在文本层面经历了重要的方法论深化。受解释学（hermeneutics）原则的影响并受到文学批评的启发（Reinfandt, 2009），研究者转向探究文献的语言和形式如何**建构**其所呈现的**事实**和**论证**，不再满足于从文献中**提取**信息。
+近年来，文献分析在文本层面经历了重要的方法论深化。受解释学（[[Philosophical Hermeneutics|hermeneutics]]）原则的影响并受到文学批评的启发（Reinfandt, 2009），研究者转向探究文献的语言和形式如何**建构**其所呈现的**事实**和**论证**，不再满足于从文献中**提取**信息。
 
 > [!def] [[Linguistic Turn\|语言学转向]]在文献分析中的核心议题
 > 一些教育史学者开始创造性地运用语言学转向（linguistic turn），将文献理解为一个符号学场域。Sol Cohen（1999, p. 81）提出了一个系统的分析议程：文献应被理解为与以下问题相关：文本生产的符号学（意义如何在文本中被制造）、读者如何从文本中获取意义、作者意图相对于读者解释的地位（作者的意图能在多大程度上控制读者的理解？）、话语共同体（community of discourse）在文本接受中的角色（同一个文本在不同的话语共同体中可能被以完全不同的方式理解和利用）。
@@ -372,11 +379,11 @@ Jupp and Norris（1993）将文献分析的多元理论路径归纳为三种一�
 
 > [!dimension] 文献分析的三种理论传统
 > - **实证主义传统（positivist approach）**
->   主张客观、系统、理性和可量化的研究。这种传统将文献视为数据容器：如果按正确的方法处理，文献将产出关于事实的可验证信息。Halstead（1988）关于英国校长 Ray Honeyford 与多元文化教育争论的研究是这一传统的代表性案例：他通过对一千多篇地方和全国性报纸、杂志和期刊文章进行详尽和系统的研究，构建了一个关于争议各方立场的经验地图。然而，该研究的局限在于它没有发展出涉及不同立场之间权力差异或话语策略的分析。实证主义传统的优势在于其系统性和可复制性；其局限在于倾向于忽视文献的语言结构、权力关系和意识形态维度。
+>   主张客观、系统、理性和可量化的研究。这种传统将文献视为数据容器：如果按正确的方法处理，文献将产出关于事实的可验证信息。Halstead（1988）关于英国校长 Ray Honeyford 与[[Multiculturalism|多元文化教育]]争论的研究是这一传统的代表性案例：他通过对一千多篇地方和全国性报纸、杂志和期刊文章进行详尽和系统的研究，构建了一个关于争议各方立场的经验地图。然而，该研究的局限在于它没有发展出涉及不同立场之间权力差异或话语策略的分析。实证主义传统的优势在于其系统性和可复制性；其局限在于倾向于忽视文献的语言结构、权力关系和意识形态维度。
 > - **解释性传统（[[Interpretive Paradigm\|interpretive approach]]）**
 >   认为包括文献在内的社会现象并非客观给定，而是经由社会互动和意义赋予过程**建构**而成。在这一取向下，分析者的任务不是判断文献准确与否，而是理解其生产者和读者赋予了它什么样的意义，以及这些意义是如何在特定的社会情境中形成的。解释性传统特别适合于研究不同行动者对同一政策文本的差[[Alienation|异化]]解读。为什么同一个课程改革文件在不同学校被理解成截然不同的东西。
 > - **批判传统（critical approach）**
->   以马克思主义、女性主义或批判性话语理论（[[Critical Discourse Analysis]]）为代表，将文献视为社会冲突、权力关系和控制机制的场域。这一传统的两个代表性案例展示了批判性文献分析的不同进路：
+>   以[[Karl Marx|马克思]]主义、女性主义或批判性话语理论（[[Critical Discourse Analysis]]）为代表，将文献视为社会冲突、权力关系和控制机制的场域。这一传统的两个代表性案例展示了批判性文献分析的不同进路：
 >
 >   **Codd（1988）** 对教育政策文献的分析融合了解释性和批判性元素：他主张运用将语言使用与权力运作相关联的话语理论来解构政策文献，追问其概念选择如何将特定利益自然化、如何排除替代方案、如何建构常识以消弭异议，而非将其视为[[Doxa\|不言自明]]的行动指南。教育政策文献的官方话语中隐含着系统性的话语策略，研究者需要揭示这些策略如何服务于特定的治理目标和权力配置。
 >
@@ -469,7 +476,7 @@ Jupp and Norris（1993）将文献分析的多元理论路径归纳为三种一�
 > [!citation-card] 论档案作为活生生的知识
 > 肯尼亚国家档案馆是"历史与人种学知识的蓄水池和活生生的实例"，提供的不止是"布满灰尘的文献"，而是"在其空间和结构中、在其使用者的目标和理念中、以及在其围墙内进行的各种形式的流行和专业实践中体现的历史"。（Carotenuto & Luongo, 2005, pp. 445–446，转引自第12章，p.15）
 >
-> *A reservoir and living example of historical and ethnographic knowledge ... history in its very space and structure, in the aims and ideas of its users, and in the various forms of popular and professional practice carried out within its walls.*
+> *A reservoir and living example of historical and ethnographic knowledge ... history in its very space and structure, in the [[AIMS Programme|aims]] and ideas of its users, and in the various forms of popular and professional practice carried out within its walls.*
 
 ---
 

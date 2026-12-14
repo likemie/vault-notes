@@ -6,7 +6,7 @@ aliases:
 summary: "围绕学校方向设定、人员发展、组织改进与信任建立展开的教育实践，在证据知情视域下依托榜样示范与制度化排程促成高质量研究使用与学校变革。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 76
+related_count: 77
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Evidence-Informed Practice]]"
   - "[[Alienation]]"
   - "[[New Public Management]]"
+  - "[[Multiculturalism]]"
   - "[[Institutional Maintenance]]"
   - "[[Teacher Trust]]"
   - "[[Poor Research Use]]"
@@ -101,7 +102,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-05-02
-updated: 2026-12-08
+updated: 2026-12-14
 ---
 
 > [!def] School Leadership
@@ -113,7 +114,7 @@ updated: 2026-12-08
 > - **适用边界** 坚决反对将学校领导力降格为去情境化的个人英雄主义叙事或[[New Public Management\|新公共管理]]的技术官僚控制工具；强调其深受宏观制度问责与社会正义权力的结构性塑造。
 
 > [!citation-card] Møller 论情境特异性
-> 领导力最好在具体情境中理解。在多元文化与处境不利学校中设定方向，与在同质化优势学校中具有截然不同的实践内涵。（Ärlestig et al., 2016，引自 [[Argument_Møller_2017_EERJ\|Møller, 2017, p. 376]]）
+> 领导力最好在具体情境中理解。在[[Multiculturalism|多元文化]]与处境不利学校中设定方向，与在同质化优势学校中具有截然不同的实践内涵。（Ärlestig et al., 2016，引自 [[Argument_Møller_2017_EERJ\|Møller, 2017, p. 376]]）
 >
 > *Leadership is best understood in context.*
 

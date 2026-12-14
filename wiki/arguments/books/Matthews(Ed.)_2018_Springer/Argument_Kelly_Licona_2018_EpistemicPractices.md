@@ -7,10 +7,10 @@ title: "Argument_Kelly_Licona_2018_EpistemicPractices"
 argument_key: "Argument_Kelly_Licona_2018_EpistemicPractices"
 argument_display_title: "Epistemic practices and science education"
 argument_kind: "book-chapter"
-argument_related_count: 47
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 53
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: "History, Philosophy and Science Teaching: New Perspectives"
 publication_place: "Cham"
 publisher: "Springer"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Scientific Literacy]]"
   - "[[Praxis]]"
   - "[[Dialogue in Education]]"
+  - "[[Multiculturalism]]"
   - "[[Communities of Practice]]"
   - "[[Paradigm]]"
   - "[[Knowledge Production]]"
@@ -53,6 +54,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Mimesis]]"
   - "[[Self-Efficacy]]"
+  - "[[Alienation]]"
   - "[[Epistemic Aims]]"
   - "[[Informal Reasoning]]"
   - "[[Heterogeneity]]"
@@ -65,9 +67,12 @@ related_concepts:
   - "[[STEM Education]]"
   - "[[Funds of Knowledge]]"
   - "[[Enlightenment]]"
+  - "[[Champ]]"
   - "[[Ways of Knowing]]"
   - "[[Open-Mindedness]]"
   - "[[Scientific Explanation]]"
+  - "[[Student Attitude]]"
+  - "[[Instructional Design]]"
 related_theories:
   - "[[Family Resemblance Approach]]"
   - "[[Knowledge Building Theory]]"
@@ -85,13 +90,14 @@ related_instruments:
   - "[[Views of Nature of Science Questionnaire]]"
 related_persons:
   - "[[René Descartes]]"
-related_facts: []
+related_facts:
+  - "[[Next Generation Science Standards]]"
 related_arguments: []
 sources:
   - "[[books/Matthews(Ed.)_2018_Springer/Ch05_Kelly_Licona_2018|Ch05_Kelly_Licona_2018]]"
 status: draft
 created: 2026-09-21
-updated: 2026-12-01
+updated: 2026-12-14
 ---
 ---
 
@@ -134,7 +140,7 @@ updated: 2026-12-01
 > | **物理实验小组**<br>(Kelly et al., 2001) | 高中物理：弹簧振子简谐振动实验 | 微观录像[[Transcription in Qualitative Research\|转录]]、微机传感器实时位移与速度波形图、学生具身模仿手势、小组[[Dialogue in Education\|对话]]序列（pp. 144–145） |
 > | **技术工程团队**<br>(Kelly & Brown, 2003) | 小学三年级：设计可实际运作的太阳能集热与烹饪装置 | 小组讨论记录、工程草图、原型测试数据、全班展示与面向科学小记者的辩护话语（pp. 145–146） |
 > | **专业地质写作**<br>(Takao & Kelly, 2003) | 大学本科地质学：撰写板块构造证据论证报告 | 学生学期写作文本、全球地质测量数据图表、[[Epistemology\|认识论]]层级（Epistemic Level, EL）编码（p. 146） |
-> | **科学身份塑造**<br>(Reveles et al., 2004) | 小学三年级多元文化课堂：物质状态与自然现象探究 | 教师 Cordova 课堂录像转录、师生互动话语、对对话进行反思的元话语（meta-discourse）（pp. 146–147） |
+> | **科学身份塑造**<br>(Reveles et al., 2004) | 小学三年级[[Multiculturalism\|多元文化]]课堂：物质状态与自然现象探究 | 教师 Cordova 课堂录像转录、师生互动话语、对对话进行反思的元话语（meta-discourse）（pp. 146–147） |
 > | **重力与地球观念**<br>(Lidar et al., 2010) | 小学阶段：地球形状与重力作用机制探究 | 小组对话录音、操作天球仪与地图的互动过程、[[Practical Epistemology\|实践认识论]]分析（PEA）编码（p. 150） |
 > | **科学模型评价准则**<br>(Pluta et al., 2011) | 初中科学：科学模型质量评判与论证 | 学生对竞争性模型的评价标准草案、认识论准则编码（解释功能、实证数据契合、细节完整性）（p. 153） |
 
@@ -269,7 +275,7 @@ updated: 2026-12-01
 
 > [!sub-claim] 1. 探究科学、工程设计与社会科学议题在三大学习目标上呈现显著分化
 
-理查德·杜施尔（Richard Duschl, 2008）提出的三维学习目标（概念、认识论、社会）在不同教学取向中呈现出差异化的侧重点：
+理查德·杜施尔（Richard Duschl, 2008）提出的三维学习目标（概念、认识论、社会）在不同教学取向中呈现出差[[Alienation|异化]]的侧重点：
 
 > [!row-contrast] 表 5.1 三种科学教学取向在三大学习目标上的侧重差异（p. 143）
 > | 学科取向（Disciplinary Approach） | 概念目标（Conceptual） | [[Epistemic Aims\|认识论目标]]（Epistemic） | 社会实践目标（Social） |
@@ -380,9 +386,9 @@ updated: 2026-12-01
 > *Epistemic practices are the socially organized and interactionally accomplished ways that members of a group propose, communicate, evaluate, and legitimize knowledge claims. Drawing from studies of science and education, this chapter argues that epistemic practices are interactional (constructed among people through concerted activity), contextual (situated in social practices and cultural norms), intertextual (communicated through a history of coherent discourses, signs and symbols), and consequential (legitimized knowledge instantiates power and culture). Through application of these epistemic practices, communities justify knowledge claims.*
 
 > [!citation-card] 论解构刻板的[[Scientific Method\|科学方法]]与面向证据审议的[[Scientific Literacy\|科学素养]]
-> 由于认识论实践依赖于特定领域与时代变迁（因知识生产所面临的挑战而不断改变），封闭固定的科学实践清单并不成立。这与教育实践中常常将科学方法机械阐释为一套线性步骤的做法形成了鲜明对比；在人类理解经验的多元方式中，存在着各具特色的学科性（以及非学科性！）知晓方式。这里的重心在于识别人们如何形成认识，并体会以系统化方式理解世界、使证据向公共审查与评价开放的重要价值，而无需教条规定固定的八项实践（如 NGSS 所列）或机械推行科学方法的五个步骤。（pp. 144–145）
+> 由于认识论实践依赖于特定领域与时代变迁（因知识生产所面临的挑战而不断改变），封闭固定的科学实践清单并不成立。这与教育实践中常常将科学方法机械阐释为一套线性步骤的做法形成了鲜明对比；在人类理解经验的多元方式中，存在着各具特色的学科性（以及非学科性！）知晓方式。这里的重心在于识别人们如何形成认识，并体会以系统化方式理解世界、使证据向公共审查与评价开放的重要价值，而无需教条规定固定的八项实践（如 [[Next Generation Science Standards|NGSS]] 所列）或机械推行科学方法的五个步骤。（pp. 144–145）
 >
-> *Since epistemic practices are field- and time-dependent (changing due to the challenges of knowledge production), there is not a limited set of “science practices.” This contrasts with how “the scientific method” is often interpreted in education as a set of linear steps. Rather, there are disciplinary (and other!) [[Ways of Knowing]] that vary across the multiple ways that humans make sense of their experience. The point is not to define a given set of eight practices (NGSS Lead States 2013), or the five steps of the scientific method. Rather, the idea is to identify the ways people come to know and recognize the value of making sense in systematic ways that render evidence open for public scrutiny and evaluation.*
+> *Since epistemic practices are [[Champ|field]]- and time-dependent (changing due to the challenges of knowledge production), there is not a limited set of “science practices.” This contrasts with how “the scientific method” is often interpreted in education as a set of linear steps. Rather, there are disciplinary (and other!) [[Ways of Knowing]] that vary across the multiple ways that humans make sense of their experience. The point is not to define a given set of eight practices (NGSS Lead States 2013), or the five steps of the scientific method. Rather, the idea is to identify the ways people come to know and recognize the value of making sense in systematic ways that render evidence open for public scrutiny and evaluation.*
 
 > [!citation-card] 论科学教育的民主价值与公共审议理性
 > 参与认识论实践乃是稳健科学教育不可或缺的基石。参与认识论实践的必要性，在很大程度上源于汲取知识生产共同体的重要价值：说服优于强制的价值、[[Open-Mindedness|思想开放]]优于教条盲从的价值，以及审慎考量备选解决方案的价值等等。[[Scientific Explanation\|科学解释]]与论证超越了纯粹的技术程序，缺乏能够轻易被直接平移到科学教学法中的机械公式。通过将此类实践参与和精心设计的教学法深度交织，学生方能积聚充沛的认识论能力，在公共领域中作为有见识、有教养的现代公民积极发声。（p. 161）
@@ -393,7 +399,7 @@ updated: 2026-12-01
 
 > [!warning] 自述局限
 > 理论与实施边界包括：
-> 1. **职业科学实践不能直接生搬硬套到学校** 职业科研中存在激烈的利益竞争与人际博弈，这些行为如果直接复制到中小学课堂，可能对学生的心理健康与合作态度产生负面影响。教学设计必须以育人目标为前提，不能盲目追求表面上的原真性（pp. 148–149）；
+> 1. **职业科学实践不能直接生搬硬套到学校** 职业科研中存在激烈的利益竞争与人际博弈，这些行为如果直接复制到中小学课堂，可能对学生的心理健康与合作[[Student Attitude|态度]]产生负面影响。[[Instructional Design|教学设计]]必须以育人目标为前提，不能盲目追求表面上的原真性（pp. 148–149）；
 > 2. **概念知识与实践进阶的关系仍需深入研究** [[Epistemic Practices\|认识论实践]]高度依赖具体学科的概念基础，缺乏知识支撑的实践容易变成无意义的机械操作；但两者在不同年级和主题下究竟如何相互促进，仍需更多实证证据（pp. 159–160）；
 > 3. **跨学科实践能力的迁移范围有待检验** 学生在某一领域（如流行病学异常数据识别）形成的[[Epistemology\|认识论]]经验，能在多大程度上迁移到其他学科（如气象学或工程设计），目前尚缺乏充分的实证结论（p. 160）；
 > 4. **教师实践观念与教材权威惯性的冲突** 教学中教师往往习惯依赖教材给出的标准步骤，容易在言语中使用过于绝对的论断，如何在师资培训中帮助教师建立[[Reflexivity\|反思性]][[Discourse|话语]]意识仍是一大挑战（pp. 153–154）。

@@ -9,10 +9,10 @@ aliases:
 summary: "以学生全天候在校寄宿与全域生活管理为组织特征的学校形态；既是现代国家通过物理隔离推行定居主义与文化同化的空间圈禁工具，又是维系精英阶层社会资本再生产与当代跨国文凭跳板的特权机构。"
 type: concept
 domain: "sociology-of-education"
-related_count: 25
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - region/global
   - level/k12
@@ -29,7 +29,11 @@ related_concepts:
   - "[[Champ]]"
   - "[[Study Abroad]]"
   - "[[Document]]"
+  - "[[Educational Space]]"
+  - "[[Higher Education Access]]"
+  - "[[Multiculturalism]]"
   - "[[Intercultural Education]]"
+  - "[[Global Perspectives]]"
   - "[[Geopolitics]]"
   - "[[Variable]]"
   - "[[Falsification]]"
@@ -46,6 +50,7 @@ related_methods:
   - "[[Fieldwork]]"
 related_persons:
   - "[[Erving Goffman]]"
+  - "[[Michael Rutter]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
@@ -53,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-17'
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -104,7 +109,7 @@ updated: 2026-11-11
 > **空间圈禁与定居政治** 现代民族国家的合法性建立在清晰划界的领土与可统计的人口之上；任何拒绝定居在固定空间的游动群体，都被国家[[Governmentality|治理术]]视为对社会秩序的潜在威胁。
 
 > [!claim] [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] & Dyer (2001)
-> **国家推行定居化的教育空间装置** 索贝与菲舍尔（Noah W. Sobe & Trevor Fischer, 2009, pp. 366–367）援引卡罗琳·戴尔（Caroline Dyer, 2001）针对印度古吉拉特邦拉巴里（Rabari）游牧部族的实证考证指出，公立寄宿学校被国家明确用作推进定居化（Sedentarization）的核心工具。学校通过将游牧儿童全封闭固定在特定建筑与地理空间内，企图自幼消除部族的放牧习俗与流动性；正规寄宿学校不仅在空间上切断了儿童跟随父辈游牧学艺的物质条件，其课程体系更单向传播定居社会的文化价值观，构成国家空间[[Governmentality|治理术]]对流动人口的规训重塑。
+> **国家推行定居化的[[Educational Space|教育空间]]装置** 索贝与菲舍尔（Noah W. Sobe & Trevor Fischer, 2009, pp. 366–367）援引卡罗琳·戴尔（Caroline Dyer, 2001）针对印度古吉[[Michael Rutter|拉特]]邦拉巴里（Rabari）游牧部族的实证考证指出，公立寄宿学校被国家明确用作推进定居化（Sedentarization）的核心工具。学校通过将游牧儿童全封闭固定在特定建筑与地理空间内，企图自幼消除部族的放牧习俗与流动性；正规寄宿学校不仅在空间上切断了儿童跟随父辈游牧学艺的物质条件，其课程体系更单向传播定居社会的文化价值观，构成国家空间[[Governmentality|治理术]]对流动人口的规训重塑。
 
 ---
 
@@ -129,7 +134,7 @@ updated: 2026-11-11
 > |---|---|---|---|
 > | **[[Sedentarism\|定居主义]]与空间圈禁** | 寄宿学校是国家强制消解部族流动性、强推定居化的空间规训装置 | 物理封闭切断传统游牧生态，以国家正规课程替代本土经验知识 | [[Argument_Sobe_Fischer_2009_MobilityMigration\|Sobe and Fischer (2009)]]; Dyer (2001) |
 > | **底层生计保险博弈** | 边缘家庭策略性分派子女入读寄宿学校以获取读写资本对冲外部盘剥 | 反驳纯粹被动受害假定，揭示游牧主体在国家同化缝隙中的避险能动性 | 同上（拉巴里部族识字保险博弈） |
-> | **精英再生产与生源依赖** | 西方寄宿学校依托跨国文凭跳板定位，借由吸纳亚洲富裕生源维持财政预算 | 揭示全球高等教育准入竞争下，私立寄宿教育的商品化与文化同化底色 | [[Argument_Slethaug_2010_InternationalEducation\|Slethaug (2010)]] |
+> | **精英再生产与生源依赖** | 西方寄宿学校依托跨国文凭跳板定位，借由吸纳亚洲富裕生源维持财政预算 | 揭示全球[[Higher Education Access\|高等教育准入]]竞争下，私立寄宿教育的商品化与文化同化底色 | [[Argument_Slethaug_2010_InternationalEducation\|Slethaug (2010)]] |
 
 ---
 
@@ -140,9 +145,9 @@ updated: 2026-11-11
 > > - **国家定居化与现代化论调** 宣称寄宿学校提供了均等的正规教育资源与现代生活环境，能够帮助边缘游牧后代摆脱贫困隔绝并融入国家经济。
 > > - **社会人类学与空间批判视角** 揭示强制定居破坏了脆弱的生态畜牧平衡；北美印第安寄宿学校与加拿大 Residential Schools 的历史创伤更证实，物理剥离造成了代际家庭亲情断裂、母语丧失与严重的文化创伤。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 366–367)]]
 >
-> > [!axis] 争议二：多元文化表象 vs 单一主流文化同化本质
+> > [!axis] 争议二：[[Multiculturalism|多元文化]]表象 vs 单一主流文化同化本质
 > > 当代西方寄宿学校宣称吸纳全球多元学生，是否真正实现了[[Intercultural Education|跨文化教育]]？
-> > - **官方市场宣传** 强调校园国际生源高度多元化，致力于培育具有全球视野的国际公民。
+> > - **官方市场宣传** 强调校园国际生源高度多元化，致力于培育具有[[Global Perspectives|全球视野]]的国际公民。
 > > - **批判学者评估** [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] 针锋相对地指出，尽管国际学生比例激增，寄宿学校的根本运作轴心仍然是用学校母国的规范、英语发音、社交礼仪与宗教传统去规训学生，多元文化不过是掩盖单一欧洲中心主义同化与商业创收的修辞包装。
 >
 > > [!axis] 争议三：财政预算安全 vs 对单一新兴生源国的脆弱依赖

@@ -10,7 +10,7 @@ subtype: organization
 region: eu
 fact_region: "eu"
 fact_kind: "organization"
-fact_related_count: 32
+fact_related_count: 34
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -34,8 +34,10 @@ related_concepts:
   - "[[Performance Indicators]]"
   - "[[Document]]"
   - "[[International Education]]"
+  - "[[Educational Space]]"
   - "[[Epistemic Infrastructure]]"
   - "[[Subsidiarity Principle]]"
+  - "[[Multiculturalism]]"
   - "[[Governing by Numbers]]"
   - "[[Theoretical Standpoint]]"
 related_theories: []
@@ -66,7 +68,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 
 ---
@@ -135,8 +137,8 @@ updated: 2026-12-05
 > - **制度化抗衡机制** 在布鲁塞尔技术官僚倾向采信单一量化指标直接干预政策的倾向面前，坚守情境化制度阐释的学术底线。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 34)]]
 
 > [!finding-cards] 关键体制影响
-> - **构筑超国家教育空间的[[Epistemic Infrastructure|知识基础设施]]** 在缺乏集中教育立法权的宪制约束下，Eurydice 提供的比较事实使各成员国在遵循[[Subsidiarity Principle|辅助性原则]]的同时，能够以客观证据对标邻国改革经验。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 32–34)]]
-> - **抵制单一数字排名的治理窄化** 当欧盟委员会官员倾向将复杂教育政策压缩为早期辍学率或 [[PISA]] 读写薄弱率等少数硬性干预指标时，Eurydice 专家坚持多维定性分析，维护了欧洲教育体系的多元文化价值。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 34)]]
+> - **构筑超国家[[Educational Space|教育空间]]的[[Epistemic Infrastructure|知识基础设施]]** 在缺乏集中教育立法权的宪制约束下，Eurydice 提供的比较事实使各成员国在遵循[[Subsidiarity Principle|辅助性原则]]的同时，能够以客观证据对标邻国改革经验。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 32–34)]]
+> - **抵制单一数字排名的治理窄化** 当欧盟委员会官员倾向将复杂教育政策压缩为早期辍学率或 [[PISA]] 读写薄弱率等少数硬性干预指标时，Eurydice 专家坚持多维定性分析，维护了欧洲教育体系的[[Multiculturalism|多元文化]]价值。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 34)]]
 
 ---
 

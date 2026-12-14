@@ -10,7 +10,7 @@ title: "Argument_Skourdoumbis_2024_AER"
 argument_key: "Argument_Skourdoumbis_2024_AER"
 argument_display_title: "A critique of 'Strong Beginnings' initial teacher education reforms: mandating neuroscience as core curriculum within the 'what works' movement"
 argument_kind: "journal-article"
-argument_related_count: 61
+argument_related_count: 62
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Inquiry-Based Learning]]"
   - "[[Educational Neuroscience]]"
   - "[[Classroom Management]]"
+  - "[[Social Class]]"
   - "[[Socioeconomic Status]]"
   - "[[Social Science as Legitimation Alibi]]"
   - "[[Educational Brokerage Agency]]"
@@ -96,7 +97,7 @@ part_of: ''
 related_instruments: []
 status: draft
 created: 2026-06-06
-updated: 2026-12-07
+updated: 2026-12-14
 year: 2024
 doi: ""
 citation_aliases:
@@ -212,7 +213,7 @@ citation_aliases:
 >   - **Choudhury and Wannyn (2022)** 指出，许多脑科学教育倡导者缺乏专业训练，将其作为赚取利润的“打包解决方案”进行营销。
 
 > [!warrant]- 推理桥梁
-> 脑科学之所以被政策网络捧为圣经，是因为它所承诺的生理和机械决定论（如刺激-反应、大脑工作机制），提供了一种“技术治理解药”。在这种视角下，复杂的[[Classroom Management\|课堂管理]]和学生的学习差异被约化为简单的认知规律和大脑反应。这种看似科学、剥离了意识形态和政治诉求的“无偏见科学”，能够轻松绕过关于教育公平、社会阶级和文化再生产的政治辩论，将教学实践压缩为单一的顺从性技术操作。
+> 脑科学之所以被政策网络捧为圣经，是因为它所承诺的生理和机械决定论（如刺激-反应、大脑工作机制），提供了一种“技术治理解药”。在这种视角下，复杂的[[Classroom Management\|课堂管理]]和学生的学习差异被约化为简单的认知规律和大脑反应。这种看似科学、剥离了意识形态和政治诉求的“无偏见科学”，能够轻松绕过关于教育公平、[[Social Class|社会阶级]]和文化再生产的政治辩论，将教学实践压缩为单一的顺从性技术操作。
 
 ---
 

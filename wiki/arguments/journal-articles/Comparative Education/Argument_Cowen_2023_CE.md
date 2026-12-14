@@ -9,7 +9,7 @@ title: "Argument_Cowen_2023_CE"
 argument_key: "Argument_Cowen_2023_CE"
 argument_display_title: "Comparative education: and now? Comparative Education, 59(3), 326–340"
 argument_kind: "journal-article"
-argument_related_count: 75
+argument_related_count: 76
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Variable]]"
   - "[[Four Sins of Comparative Education]]"
+  - "[[Multiculturalism]]"
   - "[[Discipline-Based Theory]]"
   - "[[Posthumanism]]"
   - "[[Nationalism]]"
@@ -103,7 +104,7 @@ related_arguments:
   - "[[Argument_Cowen_2019_ERE]]"
 status: draft
 created: 2026-06-06
-updated: 2026-12-10
+updated: 2026-12-14
 year: 2023
 doi: "https://doi.org/10.1080/03050068.2023.2240207"
 citation_aliases:
@@ -193,7 +194,7 @@ sources:
 > [!feature] [[Four Sins of Comparative Education|比较教育的四种罪过]]
 > - **进步假设** 以 Noah and Eckstein (1969) 的目的论学科史为代表，认定比较教育经历早期失误后必然成熟并皈依比较社会科学。
 > - **地方主义** 默认大西洋中部（Mid-Atlantic）轴心天然定义着全球比较教育的政治议题、学术视角与研究方向。
-> - **借用大概念成瘾** 不加审视地移植全球化（甚至省去经济、政治或文化限定词）、模式[[Variable|变量]]、第三世界、多元文化社会或儒家学说等宏大词汇，借快速引用来逃避真实情境的复杂性。
+> - **借用大概念成瘾** 不加审视地移植全球化（甚至省去经济、政治或文化限定词）、模式[[Variable|变量]]、第三世界、[[Multiculturalism|多元文化]]社会或儒家学说等宏大词汇，借快速引用来逃避真实情境的复杂性。
 > - **科学概念混乱** 将科学当成不言自明的前提，实则混杂了四种互不相容的含义：(1) 拥抱计量经济学模型与概念（Noah, 1973）；(2) 如物理学般精准预测（Holmes, 1984）；(3) 如 [[Francis Bacon]] 式的知其所以然；(4) 当下流行的掌握海量硬数据。
 
 ---

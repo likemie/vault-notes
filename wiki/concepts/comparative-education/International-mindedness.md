@@ -8,7 +8,7 @@ aliases:
 summary: "国际文凭组织在21世纪提出的教育理念与培养目标，围绕多语言学习、跨文化理解和参与全球事务建构学习者品质"
 type: concept
 domain: "comparative-education"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Cultural Hierarchy]]"
   - "[[Internationalism]]"
   - "[[Ideal Learner]]"
+  - "[[Intellectual Colonization]]"
   - "[[Hidden Curriculum]]"
   - "[[Critical Pedagogy]]"
   - "[[Social Economy]]"
@@ -119,7 +120,7 @@ updated: 2026-12-14
 ---
 
 > [!critique|notitle] 外部批评
-> - **文化等级与智识殖民** 达努·塔努（Danau Tanu）指出，以国际情怀为核心的教育国际化蕴含着再生产文化等级的[[Hidden Curriculum|隐性课程]]，将西方、白人和英语置于更优越的位置，对非西方文化形成智识殖民（intellectual colonization）。
+> - **文化等级与[[Intellectual Colonization|智识殖民]]** 达努·塔努（Danau Tanu）指出，以国际情怀为核心的教育国际化蕴含着再生产文化等级的[[Hidden Curriculum|隐性课程]]，将西方、白人和英语置于更优越的位置，对非西方文化形成智识殖民（intellectual colonization）。
 > - **工具主义与特权群体的阶层固着** 新[[Karl Marx|马克思]]主义与[[Critical Pedagogy|批判教育学]]者指出，回避教育政治层面使国际情怀在实际运作中偏向工具主义，主要服务于[[Social Economy|社会经济]]特权阶层的付费客户，倾向于再生产文化和阶层的不平等。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 ---

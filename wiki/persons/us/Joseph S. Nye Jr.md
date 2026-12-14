@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 31
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1937"
 died: ""
 lifespan: "1937–至今"
@@ -42,7 +42,9 @@ related_concepts:
   - "[[Educational Diplomacy]]"
   - "[[Operationalization]]"
   - "[[Discourse]]"
+  - "[[Multiculturalism]]"
   - "[[Reliability]]"
+  - "[[Deglobalization]]"
   - "[[Champ]]"
 related_theories:
   - "[[Wight's Three Traditions of International Theory]]"
@@ -61,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -151,7 +153,7 @@ updated: 2026-11-11
 > > - **[[Argument_Custer_2021_AidData|Custer et al. (2021)]]** 基于南亚与中亚政策精英民调实证指出，青年学习外语与赴华留学的核心动力是“收入溢价”与经贸就业机会等物质功利预期，而非内在文化价值观认同；当大国外交政策与本土利益发生冲突时，教育交流带来的实用收益难以转化为深层战略信任。
 >
 > > [!axis] 西方自由吸引力范式 vs 国家主导的战略工具化
-> > 围绕软实力是源于公民社会与多元文化的自发吸引，还是可由国家机器直接主导并工具化运作展开理论辩论。
+> > 围绕软实力是源于公民社会与[[Multiculturalism|多元文化]]的自发吸引，还是可由国家机器直接主导并工具化运作展开理论辩论。
 > >
 > > - **奈氏传统范式** 强调软实力高度依托公民社会、大众文化与自由价值观的自发吸引力，国家直接干预往往削弱其可[[Reliability|信度]]与外部认同。（Nye, 2004）
 > > - **[[Argument_Velasco_2022_CSJ|Velasco (2022)]]** 呈现非西方大国对该理论的结构性重塑，指出中国将软实力重构为由执政党与政府自上而下集中动员的战略工具，依托境外独立校区、留学生定向招收与文化机构网络服务国家大战略（pp. 74–76, 83–85）。
@@ -162,7 +164,7 @@ updated: 2026-11-11
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022)]] — 批评奈氏传统范式带有守成霸权国的西方中心预设，忽视非西方国家在护卫文化主权与主动拓展地缘利益时的制度建构，并实证指出教育公共外交投入难以化解周边国家因领土争端而产生的深层安全疑虑（pp. 74–75, 85–86）。
 
 > [!warning] 未解问题与边界
-> 在数字地缘政治与逆全球化浪潮中，软实力的测量长期面临“资源投入与受众行为结果脱节”的方法论难题；如何有效区分基于经贸利益的实用算计与真正的价值认同同化，并解释文化教育软实力在遭遇地缘军事危机时的脆弱性与快速贬值，构成了软实力理论亟待深化的核心边界。
+> 在数字地缘政治与[[Deglobalization|逆全球化]]浪潮中，软实力的测量长期面临“资源投入与受众行为结果脱节”的方法论难题；如何有效区分基于经贸利益的实用算计与真正的价值认同同化，并解释文化教育软实力在遭遇地缘军事危机时的脆弱性与快速贬值，构成了软实力理论亟待深化的核心边界。
 
 ---
 

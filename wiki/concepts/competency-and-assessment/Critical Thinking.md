@@ -6,7 +6,7 @@ aliases:
 summary: "以理由权衡、有目的的反思判断和自我调节为核心，整合认知技能、思维倾向、领域知识与情境标准；在教育研究中用于设计教学、界定学习结果并检验课程与评估的构念效度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 135
+related_count: 136
 related_level: 13
 related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -93,6 +93,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Scoring Rubrics]]"
   - "[[Formative Assessment]]"
+  - "[[American Exceptionalism]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Explicit Critical Thinking Instruction]]"
@@ -536,5 +537,5 @@ updated: 2026-12-14
 > - **[[Knowledge-Based Economy|知识经济]]规范与民主批判遮蔽** [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, p. 446)]] 揭示新自由主义知识经济[[Social Imaginary|社会想象]]如何将教育还原为[[Human Capital Theory|人力资本]]投资，将批判性思维降格为市场工具并遮蔽公民民主反思。
 > - **[[Critical Thinking Assessment|批判性思维测评]]与测量方法学** 参见专门概念条目 [[Critical Thinking Assessment|批判性思维测评]]，该条目系统整合了从心理测量学客观测试（[[Watson-Glaser Critical Thinking Appraisal|WGCTA]]/[[California Critical Thinking Skills Test|CCTST]]）、自陈倾向[[Questionnaire|问卷]]（[[California Critical Thinking Disposition Inventory|CCTDI]]/[[Critical Thinking Strategies Scale|CTSS]]）到校本真实性[[Scoring Rubrics|评分量规]]（VALUE/[[CALOHEE Project|CALOHEE]]）的工具谱系、共同方法变异机制及形成性[[Formative Assessment|促学评价]]生态。
 > - **初等教育微观[[Classroom Observation|课堂观察]]与批判性思维[[Operationalization|操作化]]** [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] 在中低收入国家课堂观察工具 Teach 中将批判性思维操作化为开放式追问、实质性思维任务与学生主动提问三大微观行为，建立了区分[[Rote Learning|死记硬背]]与深层[[Content Analysis|内容分析]]的学科教学锚点。
-> - **批判反思与保守传统冲突** [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] 剖析 IB 通过知识论培养跨学科批判性思维，因动摇宗教权威与美国例外心态而遭美国保守派抵制。
+> - **批判反思与保守传统冲突** [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] 剖析 IB 通过知识论培养跨学科批判性思维，因动摇宗教权威与[[American Exceptionalism|美国例外]]心态而遭美国保守派抵制。
 

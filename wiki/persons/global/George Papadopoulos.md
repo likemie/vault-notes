@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: global
 person_region: "global"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 20
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1926"
 died: ""
 lifespan: "1926–至今"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Comprehensive Education]]"
   - "[[Neoliberalism]]"
   - "[[State Educational Sovereignty]]"
+  - "[[Multiculturalism]]"
   - "[[New Public Management]]"
   - "[[Public Value]]"
 related_theories:
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -110,7 +111,7 @@ updated: 2026-11-19
 > [!influence-path] 影响路径
 > - **理论路径** 其著作《1960–1990年的教育：[[OECD|经合组织]]视角》为全球教育治理与比较教育学提供了不可或缺的历史基准档案，深刻揭示了战后国际组织如何在经济功利与社会伦理之间维持动态平衡。
 > - **方法路径** 开创并奠定了以国别政策审查（National Reviews）和跨国专题研究（Thematic Reviews）为基础的自愿[[Peer Debriefing|同行审议]]（Peer Review）定性方法，开创了重在政策阐释与反思的组织学习模式。
-> - **政策路径** 主导创立[[Centre for Educational Research and Innovation|CERI]]，推动经合组织在残障儿童教育、多元文化教育、女性受教育权、师资培养及弱势群体补偿等广泛社会公平议题上开展长达二十余年的开拓性项目。
+> - **政策路径** 主导创立[[Centre for Educational Research and Innovation|CERI]]，推动经合组织在残障儿童教育、[[Multiculturalism|多元文化教育]]、女性受教育权、师资培养及弱势群体补偿等广泛社会公平议题上开展长达二十余年的开拓性项目。
 
 ---
 

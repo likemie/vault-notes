@@ -10,9 +10,9 @@ title: "Argument_Yu_2024_CE"
 argument_key: "Argument_Yu_2024_CE"
 argument_display_title: "Confucianism in multicultural China: 'official knowledge' vs marginalised views"
 argument_kind: "journal-article"
-argument_related_count: 29
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 31
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: Comparative Education
 citation: "Yu, T. & Zhao, Z. (2024). Confucianism in multicultural China: 'official knowledge' vs marginalised views. Comparative Education, 60(1), 59–76."
@@ -30,7 +30,9 @@ related_concepts:
   - "[[Official Knowledge]]"
   - "[[Discourse]]"
   - "[[Cultural Hierarchy]]"
+  - "[[Multiculturalism]]"
   - "[[Cultural Disembedding]]"
+  - "[[Alienation]]"
   - "[[Value Neutrality]]"
   - "[[Sinicisation]]"
   - "[[Reflexivity]]"
@@ -42,7 +44,6 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Self-Cultivation]]"
   - "[[Epistemic Resources]]"
-  - "[[Alienation]]"
   - "[[Academic Freedom]]"
   - "[[Paradigm]]"
   - "[[Research Practicability]]"
@@ -58,6 +59,7 @@ related_persons:
   - "[[Confucius]]"
   - "[[Mencius]]"
   - "[[Zhu Xi]]"
+  - "[[Karl Marx]]"
 related_facts:
   - "[[China Basic Education Curriculum Reform]]"
 related_arguments: []
@@ -66,7 +68,7 @@ sources:
 part_of: ''
 status: draft
 created: 2026-05-21
-updated: 2026-11-15
+updated: 2026-12-14
 year: 2024
 doi: "10.1080/03050068.2023.2273641"
 citation_aliases:
@@ -81,12 +83,12 @@ citation_aliases:
 > 经验谜题在于：自1980年代末以来，儒家复兴与党国主导的“中华优秀传统文化”宣传已持续三十余年，中小学生在学校大量接受儒家内容教育。然而，那些文化与信仰身份游离于“汉儒圈”之外的边缘学生——例如在清真寺礼拜的回族与东乡族学生、在转经筒旁长大的藏族学生或西北地区的基督教学生——究竟如何接收、转译乃至抵制这些被教科书塑造成“中华文化唯一核心”的内容？这一长期被主导[[Discourse|话语]]遮蔽的经验盲区，正是本研究追问的起点。
 
 > [!claim] 核心主张
-> 官方教科书将儒家传统塑造为“中华性”（Chinese-ness）的唯一缩影与文化等价物，并通过“非汉政权向汉儒学习”的文明化叙事强化了汉文化中心与少数民族边缘之间的[[Cultural Hierarchy\|文化等级]]；然而，处于边缘位置的学生并未单向内化该霸权话语，而是将其降格为中国多元文化与世界观中的一种，并从自身民族与灵性信仰出发对儒学的人类中心主义、男权等级性与终极关怀匮乏发起了跨文化反思。
+> 官方教科书将儒家传统塑造为“中华性”（Chinese-ness）的唯一缩影与文化等价物，并通过“非汉政权向汉儒学习”的文明化叙事强化了汉文化中心与少数民族边缘之间的[[Cultural Hierarchy\|文化等级]]；然而，处于边缘位置的学生并未单向内化该霸权话语，而是将其降格为中国[[Multiculturalism|多元文化]]与世界观中的一种，并从自身民族与灵性信仰出发对儒学的人类中心主义、男权等级性与终极关怀匮乏发起了跨文化反思。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 中小学六门必修科目217册国家审查教科书中的官方儒家叙事，以及37名少数民族与宗教背景大学生的[[In-depth Interview\|深度访谈]]经验。
 > - **张力** 教科书“一元论/同化主义”的[[Official Knowledge\|官方知识]]建构，与边缘学生“[[Pluralism|多元主义]]/跨文化反思”的主观认知之间的深层断裂。
-> - **贡献** 突破了既有研究默认“儒家即全体中国人普遍哲学”的汉人中心偏见，首次从文化边缘视角揭示了单向度同化教育在多元民族社会中引发[[Cultural Disembedding\|文化脱嵌]]与疏离的反讽后果。
+> - **贡献** 突破了既有研究默认“儒家即全体中国人普遍哲学”的汉人中心偏见，首次从文化边缘视角揭示了单向度同化教育在多元民族社会中引发[[Cultural Disembedding\|文化脱嵌]]与[[Alienation|疏离]]的反讽后果。
 
 ---
 
@@ -277,7 +279,7 @@ citation_aliases:
 ---
 
 > [!warning] 政治环境恶化与[[Fieldwork\|田野研究]]收窄
-> - **国家政策走向逆多元化** 自2017年田野调查完成以来，中国的政治与教育轨迹显现出更强烈的国家主义、同化主义与汉人中心倾向 (Leibold & Dorjee 2023; Yan & Vickers 2023)。马克思主义正统的重新强化与对[[Academic Freedom\|学术自由]]的收紧，使教育向多元包容[[Paradigm\|范式]]转型的希望极其渺茫。
+> - **国家政策走向逆多元化** 自2017年田野调查完成以来，中国的政治与教育轨迹显现出更强烈的国家主义、同化主义与汉人中心倾向 (Leibold & Dorjee 2023; Yan & Vickers 2023)。[[Karl Marx|马克思]]主义正统的重新强化与对[[Academic Freedom\|学术自由]]的收紧，使教育向多元包容[[Paradigm\|范式]]转型的希望极其渺茫。
 > - **田野[[Research Practicability\|研究可行性]]极其严峻** 大陆日趋严密的社会监控与政治控制，为未来在少数民族与宗教敏感领域的[[Fieldwork\|田野工作]]投下了阴影，使得开展此类批判性实证研究面临空前的客观困难。
 
 ---

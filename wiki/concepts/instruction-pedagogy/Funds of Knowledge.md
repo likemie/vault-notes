@@ -2,10 +2,10 @@
 summary: "知识资金（Funds of Knowledge, FoK）是指深植于家庭、社区与日常文化实践中，历史上积累、代际传递且对个体生存与福祉至关重要的战略性知识、技能与文化资源网络。该取向彻底批判并将教育实践从“文化亏空”假设中解放出来，主张教师深入社区挖掘学生的家庭文化资本与地方性知晓方式，将其转化为课堂学科探究的合法认识论资产与认知支架。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 title: Funds of Knowledge
 aliases:
   - FoK
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Deficit Model of Science Communication]]"
   - "[[Scaffolding]]"
   - "[[Epistemology]]"
+  - "[[Multiculturalism]]"
   - "[[Epistemic Resources]]"
   - "[[Epistemic Practices]]"
   - "[[Ways of Knowing]]"
@@ -30,6 +31,7 @@ related_concepts:
   - "[[Phronesis]]"
   - "[[Habitus]]"
   - "[[Problem Solving]]"
+  - "[[Code-Switching]]"
   - "[[Knowledge Production]]"
   - "[[Humility]]"
   - "[[Third Space Discourse]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-22
-updated: 2026-11-03
+updated: 2026-12-14
 ---
 
 ---
@@ -60,7 +62,7 @@ updated: 2026-11-03
 > - **用途** 帮助教师超越单一主流文化视角的教学盲区，搭建连接学生日常生活经验与正规学科知识的[[Epistemology\|认识论]]桥梁。
 > - **边界** 不同于去情境化的学术学科命题体系，亦不等于简单的“通俗兴趣引入”；这一取向要求对社区文化实践进行严肃的质性人类学考察与学科重构。
 
-> [!citation-card] 论多元文化背景下知识资金向课堂[[Epistemic Resources\|认识论资源]]的转化
+> [!citation-card] 论[[Multiculturalism|多元文化]]背景下知识资金向课堂[[Epistemic Resources\|认识论资源]]的转化
 > 科学教育[[Epistemic Practices\|认识论实践]]的一个重要拓展方向，在于考察不同语言和文化背景的学生如何将日常生活中的经验与知晓方式（funds of knowledge）转化为课堂科学学习的有力资源。多元文化课堂中的师生互动表明，吸纳学生的社区文化经验不仅能增强学习意义感，更能为概念建构提供丰富多元的直觉模型与反思视角。（p. 160）
 >
 > *An important direction for research on epistemic practices is to examine how students from culturally and linguistically diverse backgrounds draw on their everyday experiences and [[Ways of Knowing]]—their funds of knowledge—as resources for learning science in school settings.*
@@ -83,7 +85,7 @@ updated: 2026-11-03
 > - **社区互助网络与社会资本** 
 >   基于血缘与邻里关系的互惠性资源调配网络，承载着集体[[Problem Solving\|问题解决]]经验与生存智慧。
 > - **双语与多模态沟通实践** 
->   在家庭与多元文化社区中穿梭使用的多语言代码转换能力、叙事传统与口头沟通技艺。
+>   在家庭与多元文化社区中穿梭使用的多语言[[Code-Switching|代码转换]]能力、叙事传统与口头沟通技艺。
 > - **地方性知晓方式与[[Epistemology\|认识论]]直觉** 
 >   对自然气候、动植物习性及物理环境的长期观察直觉与本土化解释框架。
 

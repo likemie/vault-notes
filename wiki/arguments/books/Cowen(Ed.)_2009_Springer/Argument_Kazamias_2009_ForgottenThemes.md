@@ -7,7 +7,7 @@ title: "Argument_Kazamias_2009_ForgottenThemes"
 argument_key: "Argument_Kazamias_2009_ForgottenThemes"
 argument_display_title: "Forgotten men, forgotten themes: The historical-philosophical-cultural and liberal humanist motif in comparative education"
 argument_kind: "book-chapter"
-argument_related_count: 105
+argument_related_count: 107
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -71,6 +71,7 @@ related_concepts:
   - "[[International Understanding]]"
   - "[[Cultural Nationalism vs. Political Nationalism]]"
   - "[[Nationalism]]"
+  - "[[Multiculturalism]]"
   - "[[Alienation]]"
   - "[[Factorial Interpretive Framework]]"
   - "[[Educational Decentralization]]"
@@ -83,6 +84,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Bureaucracy]]"
   - "[[Bildung]]"
+  - "[[Class Consciousness]]"
   - "[[Instrumental Rationality]]"
   - "[[Epoché]]"
   - "[[Operationalization]]"
@@ -145,7 +147,7 @@ related_theories:
   - "[[Behaviorism]]"
 status: draft
 created: 2026-09-06
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 ---
 
@@ -334,7 +336,7 @@ updated: 2026-12-13
 在政治改良诉求上，坎德尔推崇国家对社会政策的有限介入，倡导依托学校培育[[International Understanding|国际理解]]，以此构筑[[Cultural Nationalism vs. Political Nationalism|文化民族主义与政治民族主义]]的二元价值防线：（Herzog, 1960; Kazamias, 1963: 385; 2009: 47–49）
 
 > [!tension] 坎德尔论[[Cultural Nationalism vs. Political Nationalism\|文化民族主义与政治民族主义]]的二元价值分野
-> - **文化[[Nationalism|民族主义]]（Cultural Nationalism）** 倡导多元文化传承、精神自主与思想包容，坚信依托学校教育培育公民批判理智与国际理解（International understanding），筑牢和平共处的人道主义底线。（Kandel, 1933; Kazamias, 1963: 385）
+> - **文化[[Nationalism|民族主义]]（Cultural Nationalism）** 倡导[[Multiculturalism|多元文化]]传承、精神自主与思想包容，坚信依托学校教育培育公民批判理智与国际理解（International understanding），筑牢和平共处的人道主义底线。（Kandel, 1933; Kazamias, 1963: 385）
 > - **政治民族主义（Political Nationalism）** 沦为军国主义扩张与极权国家崇拜的政治工具，推行同质化灌输与狂热盲从，将教育系统彻底[[Alienation|异化]]为排他性霸权扩张与对外征服的动员机器。（Herzog, 1960; pp.48–49）
 
 然而，卡扎米亚斯结合自身青年时期的学术批判（Kazamias, 1961, 1963），深刻指出坎德尔的政治国家[[Analytic Framework|分析框架]]存在三大内在缺陷：
@@ -405,7 +407,7 @@ updated: 2026-12-13
 >
 > - **工业科学技术时期的大众教育与人性异化危机（Science and Technology）**
 >
->   工业化大生产、机器技术与都市化进程彻底粉碎了古典文雅教育对社会生活的垄断，推动自然科学、实用技术与大众中等教育走向历史舞台中心。乌利希在此阶段详尽考察了英、法、德、俄等国应对现代性冲击的国别形态：英国在自由自治与精英公学传统中缓慢妥协推进中等教育普及；法国依托拿破仑集权[[Bureaucracy|官僚制]]维系国立中学的高深学术理性；德国在洪堡新人文主义全人教化（*[[Bildung]]*）理想与军国主义威权集权之间爆发悲剧性分裂；俄国与苏联则从沙皇专制断裂走向无产阶级意识形态垄断的统一劳动学校。乌利希深刻指出，科技与工业主义造成了严重的[[Instrumental Rationality|工具理性]]膨胀与人的异化危险，教育面临被降格为生产流水线机械工具的灭顶之灾；这一文明演进逻辑为战后亚非拉新兴国家（New Nations）应对工业化与文化认同冲突提供了至关重要的历史镜鉴。（Ulich, 1961; Kazamias, 1963: 387）
+>   工业化大生产、机器技术与都市化进程彻底粉碎了古典文雅教育对社会生活的垄断，推动自然科学、实用技术与大众中等教育走向历史舞台中心。乌利希在此阶段详尽考察了英、法、德、俄等国应对现代性冲击的国别形态：英国在自由自治与精英公学传统中缓慢妥协推进中等教育普及；法国依托拿破仑集权[[Bureaucracy|官僚制]]维系国立中学的高深学术理性；德国在洪堡新人文主义全人教化（*[[Bildung]]*）理想与军国主义威权集权之间爆发悲剧性分裂；俄国与苏联则从沙皇专制断裂走向无产[[Class Consciousness|阶级意识]]形态垄断的统一劳动学校。乌利希深刻指出，科技与工业主义造成了严重的[[Instrumental Rationality|工具理性]]膨胀与人的异化危险，教育面临被降格为生产流水线机械工具的灭顶之灾；这一文明演进逻辑为战后亚非拉新兴国家（New Nations）应对工业化与文化认同冲突提供了至关重要的历史镜鉴。（Ulich, 1961; Kazamias, 1963: 387）
 卡扎米亚斯高度肯定乌利希宏阔深邃的史学洞见，但同时从比较方法学角度客观指出了其文明史进路的内在局限：（pp.51–52）
 
 > [!critique-method] 卡扎米亚斯对乌利希文明史比较方法的方法论审视

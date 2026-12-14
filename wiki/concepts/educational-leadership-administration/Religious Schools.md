@@ -9,7 +9,7 @@ aliases:
 summary: "依托特定宗教信仰团体、教区或教派传统创办并管理的教育机构；在历史演进中历经传统经院学徒制向近现代科层化学校系统的转型，通过整合宗教伦理、严密社群网络与学术大纲提供有别于世俗公学的教育模式。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Educational Expectations]]"
   - "[[Socioeconomic Status]]"
   - "[[Apprenticeship]]"
+  - "[[Educational Space]]"
   - "[[School Effectiveness]]"
   - "[[Mentorship]]"
   - "[[Boarding Schools]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: medium
 status: completed
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-14
 ---
 
 ---
@@ -113,7 +114,7 @@ updated: 2026-12-06
 ---
 
 > [!concept-proposition] 命题二｜传统宗教学校的人身化导师[[Apprenticeship|学徒制]]在现代化浪潮中被标准化科层进阶系统所重构
-> **组织理性化与认知坐标整合** 揭示现代国家教育体制如何通过年龄分级大纲重整传统宗教教育空间。
+> **组织理性化与认知坐标整合** 揭示现代国家教育体制如何通过年龄分级大纲重整传统宗教[[Educational Space|教育空间]]。
 >
 > > [!claim] Anderson, B.
 > > **年龄进阶制度打破传统宗教漫游形态** 安德森在考察荷属东印度教育变迁时指出，传统伊斯兰宗教学校属于一种无序的、人身化的知识获取网络，求学者不受年龄上限约束在不同经师驻地之间自由流转。现代殖民国家建立的层级化学校系统通过引入严格的年龄分级、标准学制与全境统编教科书，彻底重组了知识流通的秩序。这一制度变革迫使青年群体告别传统宗派的散漫依附，在整齐划一的时空进阶中建立起现代统一的认知坐标。[[Argument_Anderson_2016_Verso_Ch07|(Anderson, 2016, pp. 123–124)]]

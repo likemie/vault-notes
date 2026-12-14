@@ -11,7 +11,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 13
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -23,6 +23,7 @@ tags:
   - history/20th-century
   - nation-building
 related_concepts:
+  - "[[Social Class]]"
   - "[[Class Size]]"
   - "[[Kansankynttilä]]"
   - "[[Grade Retention]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-12-13
 > 1921 年法案正式在芬兰确立了 6 年制义务初等教育体制，强制规定父母与地方市镇共同承担保障全体适龄儿童接受[[National Education|国民教育]]的法定义务，奠定了芬兰后发现代化普及教育的基础骨架。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 20–21)]]
 
 > [!policy-design] 政策设计
-> - **政策目标** 消除乡村与边远地区教育空白，普及基本读写算术能力，通过国民教育统一国家认同并平复 1918 年[[1918 Finnish Civil War|芬兰内战]]带来的深刻社会阶级裂痕。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 20–21)]]
+> - **政策目标** 消除乡村与边远地区教育空白，普及基本读写算术能力，通过国民教育统一国家认同并平复 1918 年[[1918 Finnish Civil War|芬兰内战]]带来的深刻[[Social Class|社会阶级]]裂痕。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 20–21)]]
 > - **适用对象** 芬兰境内全体 7 至 13 岁儿童及其监护人；各地方自治市镇。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 20)]]
 > - **政策工具** 设立市镇办学最低距离与[[Class Size|班额]]标准、国家对贫困市镇提供专项校舍建设与教师薪酬财政补贴、对未按期送子女入学的家庭处以罚金。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 20–21)]]
 > - **约束机制** 强化地方政府与学校董事会对适龄儿童学籍的登记与强制清查，确保每个适龄儿童均有学可上。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 20)]]

@@ -46,8 +46,9 @@ related_concepts:
   - "[[Document]]"
   - "[[Competitiveness]]"
   - "[[Educational Soft Power]]"
-  - "[[Internationalization of Higher Education]]"
   - "[[Japanese New Nationalism]]"
+  - "[[Internationalization of Higher Education]]"
+  - "[[Multiculturalism]]"
   - "[[International-mindedness]]"
   - "[[Third Culture Kids]]"
   - "[[Employability]]"
@@ -58,8 +59,8 @@ related_concepts:
   - "[[Diversity Courses]]"
 related_theories:
   - "[[International Education Ideology Framework]]"
-  - "[[Hegemony]]"
   - "[[Four Quadrants of Educational Internationalization]]"
+  - "[[Hegemony]]"
   - "[[Network Society]]"
   - "[[Human Capital Theory]]"
   - "[[Public Choice Theory]]"
@@ -112,7 +113,7 @@ title: "Argument_Chiu_2012_JCST"
 argument_key: "Argument_Chiu_2012_JCST"
 argument_display_title: "全球化时代国际教育中的意识形态"
 argument_kind: "journal-article"
-argument_related_count: 75
+argument_related_count: 76
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -134,7 +135,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 全球化背景下以批判视角审视国际教育定义、课程实践、[[International Schools|国际学校]]演变、高等教育商品化与[[Transnational Education|跨国教育]]援助的学术研究及多国政策案例。
 > - **张力** 各国国际教育活动在表面上共同指向提升国际素养与发展国际[[Student Attitude|态度]]，实践背后却同时交织着国家安全与外交[[Soft Power|软实力]]、跨国和平理解、[[Neoliberalism|新自由主义]]市场竞争以及全球伦理责任等彼此冲突的动力。
-> - **贡献** [[Julie Chiu|邱玉蟾]]（Julie Chiu）厘清国际教育、教育国际化与全球教育（[[Global Education]]）的概念边界，将卡维塔·潘迪特（Kavita Pandit）的教育国际化四象限扩展至兼顾高等教育与中小学（Pandit, 2009），并构建整合双轴象限、三层同心圆演变、特征[[Discourse|话语]]指标与调色盘隐喻的国际教育意识形态坐标架构。
+> - **贡献** [[Julie Chiu|邱玉蟾]]（Julie Chiu）厘清国际教育、教育国际化与全球教育（[[Global Education]]）的概念边界，将卡维塔·潘迪特（Kavita Pandit）的[[Four Quadrants of Educational Internationalization|教育国际化四象限]]扩展至兼顾高等教育与中小学（Pandit, 2009），并构建整合双轴象限、三层同心圆演变、特征[[Discourse|话语]]指标与调色盘隐喻的国际教育意识形态坐标架构。
 
 ---
 
@@ -294,7 +295,7 @@ issuing_organization: ""
 > |---|---|---|---|
 > | **美国** | 2000 年克林顿《国际教育政策》、[[Fulbright Program\|富布赖特计划]]；2008 年奥巴马 Start Talk 外语计划与[[Race to the Top\|《迈向巅峰》]] | 国家安全双层计划（维护经济[[Competitiveness\|竞争力]]＋强化军事语言文化战备）；外交政策最宝贵资产 | NAFSA (2000); US Department of Education (2009); Parker (2008) |
 > | **加拿大** | 联邦政府海外发展援助与国际文化关系两大领域 | 高等教育国际化作为外交政策工具，塑造加拿大外交[[Educational Soft Power\|软实力]] | Trilokekar (2010) |
-> | **日本** | 1980—1990 年代课程改革论述 | 有组织推动新民族主义三策：国际化必先日本化、日语国际流通、凸显日本文化影响力 | Qi and Zhang (2008) |
+> | **日本** | 1980—1990 年代课程改革论述 | 有组织推动[[Japanese New Nationalism\|新民族主义]]三策：国际化必先日本化、日语国际流通、凸显日本文化影响力 | Qi and Zhang (2008) |
 > | **新加坡** | 民族主义传统教育形式、多语支持与经济规划整合 | 维系海内外公民对国家与经济体系的忠诚，同时向跨国公司展示安全经济活动天堂 | Spring (2004) |
 > | **非国家组织（IBO）** | [[International Baccalaureate\|国际文凭]]（International Baccalaureate, IB）课程体系 | 虽宣称促进国际了解与文化欣赏，内外部批评其过度单一化与西方化，展现无须国家帽子的民族主义渗透 | Taylor and Porath (2006) |
 
@@ -303,7 +304,7 @@ issuing_organization: ""
 > - **加拿大：[[Internationalization of Higher Education|高等教育国际化]]的外交软实力转化** 加拿大联邦政府在海外发展援助与国际文化关系两大领域成功运用高等教育国际化达成外交目的，使国际教育成为加拿大外交软实力（Trilokekar, 2010）。
 > - **日本：1980—1990 年代课程改革中的[[Japanese New Nationalism|新民族主义]]三策** 戚与张（Qi & Zhang）借助米歇尔·福柯（Michel Foucault）权力概念检视日本课改论述，发现其有组织地推动新民族主义，落实在三项政策上：国际化必须先日本化；语言政策强调日语应成为国际流通语言；突出日本文化的重要性（Qi & Zhang, 2008）。这种新民族主义作为对全球化的反作用，表面标榜贡献世界社会，实质意在向外传播日本文化以扩大影响力。
 > - **新加坡：国家忠诚、英语枢纽与经济规划的三重整合** 乔尔·斯普林（Joel Spring）从三方面剖析新加坡如何借教育强化国家忠诚：第一，坚持民族主义传统教育形式，使新加坡人无论身处何地都维系对国家与经济体系的认同与忠诚；第二，政府通过多元语言文化支持化解多族群张力，同时凸显英语作为全球语言的重要地位；第三，将经济规划直接融入教育规划，调整课程对接经济需求，引导学生在观念上把工作等同于报效国家经济，同时向跨国公司领导者传递新加坡是安全经济活动天堂的信号（Spring, 2004）。
-> - **国际文凭组织（IBO）：非国家行动体中的隐性民族主义渗透** 若以为跨国企业或国际学校等有条件忠诚社会代表因不效忠特定国家便无民族主义意识形态，则脱离现实；盛行全球的国际文凭（IB）虽宣称培养国际了解与多元文化欣赏，内外部对其过度单一化、西方化的批评从未间断，印证民族主义即便没有国家头衔同样能够运作（Taylor & Porath, 2006）。
+> - **国际文凭组织（IBO）：非国家行动体中的隐性民族主义渗透** 若以为跨国企业或国际学校等有条件忠诚社会代表因不效忠特定国家便无民族主义意识形态，则脱离现实；盛行全球的国际文凭（IB）虽宣称培养国际了解与[[Multiculturalism|多元文化]]欣赏，内外部对其过度单一化、西方化的批评从未间断，印证民族主义即便没有国家头衔同样能够运作（Taylor & Porath, 2006）。
 
 > [!sub-claim] 2. 国际学校与国际文凭正从和平理想转向市场竞争与升学工具
 

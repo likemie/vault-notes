@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 54
+person_related_count: 56
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -32,10 +32,12 @@ related_concepts:
   - "[[Normal School]]"
   - "[[Variable]]"
   - "[[Democratic Education]]"
+  - "[[Internationalism]]"
   - "[[Nationalism]]"
   - "[[National Character]]"
   - "[[Independent Variable]]"
   - "[[Intangible Spiritual Forces]]"
+  - "[[Multiculturalism]]"
   - "[[Cultural Nationalism vs. Political Nationalism]]"
   - "[[Technical Rationality]]"
   - "[[Liberal Education]]"
@@ -86,12 +88,12 @@ related_facts:
 confidence: high
 status: completed
 created: '2026-06-06'
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美籍英裔比较教育学家、教育史学家与哲学家，哥伦比亚大学[[Normal School|师范学院]]（Teachers College, Columbia University）教育学教授（1923–1946），曼彻斯特大学首任美国研究教授，《教育年鉴》（*Educational Yearbook*, 1924–1944）创办主编。
-> - **核心角色** 20 世纪上半叶比较教育学代表学者，将[[Michael Sadler|迈克尔·萨德勒]]（Michael Sadler）的历史主义推进为以政治国家为核心解释[[Variable|变量]]的理论体系；[[George Bereday|乔治·贝雷迪]]（George Bereday）赞誉其为博雅大学人文学者一代的灯塔；在两次世界大战与冷战前夕以人文主义立场捍卫[[Democratic Education|民主教育]]与国际主义。
+> - **核心角色** 20 世纪上半叶比较教育学代表学者，将[[Michael Sadler|迈克尔·萨德勒]]（Michael Sadler）的历史主义推进为以政治国家为核心解释[[Variable|变量]]的理论体系；[[George Bereday|乔治·贝雷迪]]（George Bereday）赞誉其为博雅大学人文学者一代的灯塔；在两次世界大战与冷战前夕以人文主义立场捍卫[[Democratic Education|民主教育]]与[[Internationalism|国际主义]]。
 > - **代表贡献** 《比较教育》（*Comparative Education*, 1933）确立以国家意志、[[Nationalism|民族主义]]与[[National Character|民族性格]]为轴心的分析体系；提出教育制度因果探究三阶段程序；独立主持《教育年鉴》21 卷；出版战后代表作《教育的新时代》（*The New Era in Education*, 1955）。
 
 > [!citation-card] 贝雷迪与卡扎米亚斯论坎德尔作为博雅人文学者与国家变量开创者
@@ -110,7 +112,7 @@ updated: 2026-12-13
 > - **1923** **参与创立哥大国际研究所** 受聘为比较教育学教授，开创现代跨国比较教育研究生培养体系。
 > - **1924–1944** **主持编纂 21 卷《教育年鉴》** 独立创办并主编《教育年鉴》（*Educational Yearbook*），记录两次大战间数十个国家的制度变迁、法案改革与课程演进（[[Argument_Cowen_2009_HistoryCreation|Cowen, 2009a, pp. 7–8]]）。
 > - **1933** **出版《比较教育》确立国家解释[[Variable|变量]]** 首次将国家（The State）确立为统领全局的核心情境解释变量，并提出因果探究三阶段流程（[[Argument_Kazamias_2009_ForgottenThemes|Kazamias, 2009b, pp. 45, 47–48]]）。
-> - **1934–1941** **直面极权主义扩张** 出版《纳粹的塑造》（1934）、《相互冲突的教育理论》（1938）与《一个时代的终结》（1941），揭露法西斯极权政权利用学校进行政治灌输，主张以尊重多元文化的[[Cultural Nationalism vs. Political Nationalism|文化民族主义]]抵御侵略性政治民族主义（[[Argument_Kazamias_2009_ForgottenThemes|Kazamias, 2009b, pp. 48–49]]，引 Kazamias, 1963, p. 385）。
+> - **1934–1941** **直面极权主义扩张** 出版《纳粹的塑造》（1934）、《相互冲突的教育理论》（1938）与《一个时代的终结》（1941），揭露法西斯极权政权利用学校进行政治灌输，主张以尊重[[Multiculturalism|多元文化]]的[[Cultural Nationalism vs. Political Nationalism|文化民族主义]]抵御侵略性政治民族主义（[[Argument_Kazamias_2009_ForgottenThemes|Kazamias, 2009b, pp. 48–49]]，引 Kazamias, 1963, p. 385）。
 > - **1937** **大洋洲巡回讲学** 受[[Australian Council for Educational Research|澳大利亚教育研究委员会]]（ACER）与新西兰政府邀请考察并发表演讲，探讨兼顾地方自主与教育机会均等的公共教育方案。
 > - **1946–1953** **重返曼彻斯特大学与主编《学校与社会》** 1947–1950 年任曼彻斯特大学首任美国研究教授并担任[[UNESCO|联合国教科文组织]]咨询专家；1946–1953 年主编《学校与社会》（*School and Society*），在麦卡锡主义与[[Technical Rationality|技术理性]]思潮下捍卫[[Liberal Education|博雅教育]]与[[Academic Freedom|学术自由]]。
 > - **1955** **出版《教育的新时代》** 系统反思战后西方福利国家民主化转型下个性自由与国家权力的平衡。

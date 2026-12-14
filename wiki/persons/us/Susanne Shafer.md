@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 7
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 12
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1924"
 died: "1997"
 lifespan: "1924–1997"
@@ -24,6 +24,10 @@ tags:
   - gender-studies
   - region/us
 related_concepts:
+  - "[[Multiculturalism]]"
+  - "[[Area Studies]]"
+  - "[[Research Problem]]"
+  - "[[Geopolitics]]"
   - "[[Disciplinary Institutionalization]]"
 related_theories: []
 related_methods: []
@@ -34,21 +38,22 @@ related_persons:
   - "[[Iveta Silova]]"
 related_facts:
   - "[[Comparative and International Education Society]]"
+  - "[[European Education]]"
   - "[[M.E. Sharpe]]"
 related_arguments:
   - "[[Argument_Silova_2009_EE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美籍比较教育学者，亚利桑那州立大学（Arizona State University）教育学教授，比较与国际教育学会（CIES）首位女性会长。
-> - **核心角色** 比较教育学会早期女性学术领袖，长期主持《西欧教育》编辑工作，推动期刊从战后结构性课程比较向当代福利国家紧迫社会政策议题转型。
-> - **代表贡献** 1976 年当选为 CIES 首任女性会长；1980 年代至 1990 年代长期主编《西欧教育》，系统开拓欧洲女性受教育权、职业转轨、青年失业与多元文化融合的比较研究。
+> - **身份位置** 美籍比较教育学者，亚利桑那州立大学（Arizona State University）教育学教授，[[Comparative and International Education Society|比较与国际教育学会]]（CIES）首位女性会长。
+> - **核心角色** 比较教育学会早期女性学术领袖，长期主持《[[European Education|西欧教育]]》编辑工作，推动期刊从战后结构性课程比较向当代福利国家紧迫社会政策议题转型。
+> - **代表贡献** 1976 年当选为 CIES 首任女性会长；1980 年代至 1990 年代长期主编《西欧教育》，系统开拓欧洲女性受教育权、职业转轨、青年失业与[[Multiculturalism|多元文化]]融合的比较研究。
 
 > [!citation-card] 西洛娃论谢弗的学术主编定位
 > 苏珊娜·沙弗在 1980 年代至 1990 年代初担任《西欧教育》主编。作为学会历史上首位女性会长（1976 年当选），她将比较教育研究视野从早期的历史主义与课程结构比较，大幅拓展至当代欧洲社会政策与妇女受教育权等急迫现实问题。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 27–28)]]
@@ -84,17 +89,17 @@ updated: 2026-12-07
 
 > [!influence-path] 影响路径
 > - **学会治理路径** 成为 CIES 首位女性会长，提升了女性研究者在国际比较教育学会建制中的代表性与领导力。
-> - **议题拓展路径** 将性别研究、青年转轨与多元文化政策系统引入欧洲比较教育主流议程，拓展了区域研究的社会学视野。
+> - **议题拓展路径** 将性别研究、青年转轨与多元文化政策系统引入欧洲比较教育主流议程，拓展了[[Area Studies|区域研究]]的社会学视野。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Silova_2009_EE|Silova (2009)]] — 考证谢弗作为 CIES 首位女性会长及《西欧教育》主编，推动期刊研究议题向欧洲当代社会政策与女性教育转型的学术史贡献。
+> - [[Argument_Silova_2009_EE|Silova (2009)]] — 考证谢弗作为 CIES 首位女性会长及《西欧教育》主编，推动期刊[[Research Problem|研究议题]]向欧洲当代社会政策与女性教育转型的学术史贡献。
 
 ---
 
 > [!person-network] 关系网络
 > - **期刊前驱** [[Ursula Springer]] — 期刊创办者，共同奠定《西欧教育》跨大西洋学术交流基础。
 > - **前任主编** [[William W. Brickman]] — 期刊前任主编，谢弗接替其编辑工作并实现由古典历史向当代社会政策的重心转变。
-> - **后继主编** [[Iveta Silova]] — 期刊后续主编，承接并深化了对地缘政治与多元社会的批判性关照。
+> - **后继主编** [[Iveta Silova]] — 期刊后续主编，承接并深化了对[[Geopolitics|地缘政治]]与多元社会的批判性关照。
 
 ---
 

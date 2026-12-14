@@ -10,7 +10,7 @@ aliases:
 summary: "评价抽象构念的界定、操作化与所得证据是否共同支持预期解释；涵盖测量工具、实验操纵、质性范畴、课程评估以及宏观政策认证体系（MTMM聚合与判别效度），防范构念不足呈现与无关方差污染。"
 type: concept
 domain: "research-methodology"
-related_count: 85
+related_count: 86
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -52,6 +52,7 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Transnational Education]]"
   - "[[Space of Equivalence]]"
+  - "[[Multiculturalism]]"
   - "[[Governing by Numbers]]"
   - "[[Document]]"
   - "[[Research Translation]]"
@@ -117,7 +118,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 
 ---
@@ -220,7 +221,7 @@ updated: 2026-12-12
 ---
 
 > [!concept-proposition] 命题五｜（跨国治理与宏观测评政治学层）　跨国量化测评为追求统计[[Reliability|信度]]与等值[[Commensuration|通约]]系统性牺牲构念效度
-> **跨国治理与宏观测评政治学维度** 揭示[[Transnational Education|跨国教育]]治理中大规模量化测评（如 [[PISA]]）的方法论代价：为建构跨国可[[Commensuration|通约]]的“[[Space of Equivalence|等值空间]]”而优先追求统计[[Reliability|信度]]，系统性牺牲了对本土教育实质与多元文化脉络的构念效度，实施了激进的[[Ontology|本体论]][[Epoché|悬置]]。
+> **跨国治理与宏观测评政治学维度** 揭示[[Transnational Education|跨国教育]]治理中大规模量化测评（如 [[PISA]]）的方法论代价：为建构跨国可[[Commensuration|通约]]的“[[Space of Equivalence|等值空间]]”而优先追求统计[[Reliability|信度]]，系统性牺牲了对本土教育实质与[[Multiculturalism|多元文化]]脉络的构念效度，实施了激进的[[Ontology|本体论]][[Epoché|悬置]]。
 
 > [!claim] [[Fazal Rizvi|Rizvi, F.]] & [[Bob Lingard|Lingard, B.]]
 > **跨国等值空间中的信度优先与构念效度悬置** [[Fazal Rizvi|法扎尔·里兹维]]（Fazal Rizvi）与[[Bob Lingard|鲍勃·林加德]]（Bob Lingard）揭示，以[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD，简称经合组织）的[[PISA|国际学生评估项目]]（PISA）为代表的跨国大规模量化测评，通过构建跨国可[[Commensuration|通约]]的“等值空间（Space of Equivalence）”，替代了对各国真实课程实际的被动反映。在统计技术操作中，组织者将跨国统计[[Reliability|信度]]与标准化排位置于绝对优先地位，因而系统性牺牲了对真实教育情境、多元育人目标与复杂地方性脉络的构念效度（Construct Validity）。这种测评工具在方法论上激进地[[Epoché|悬置]]了教育的[[Ontology|本体论]]多样性，通过[[Governing by Numbers|数字治理]]的技术中立表象掩蔽了深层的政治决断。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448)]]

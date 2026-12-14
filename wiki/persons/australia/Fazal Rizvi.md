@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 56
+person_related_count: 58
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Doxa]]"
   - "[[National Competitive Advantage]]"
   - "[[Competitiveness]]"
+  - "[[Multiculturalism]]"
   - "[[Rich and Thick Description]]"
   - "[[Student Mobility]]"
   - "[[Neoliberalism]]"
@@ -64,6 +65,7 @@ related_concepts:
 related_theories:
   - "[[Critical Geopolitics]]"
   - "[[Human Capital Theory]]"
+  - "[[Appadurai's Global Cultural Flows]]"
   - "[[New Growth Theory]]"
   - "[[Social Capital Theory]]"
   - "[[Critical Theory]]"
@@ -89,7 +91,7 @@ related_arguments:
 confidence: high
 status: completed
 created: '2026-05-11'
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -108,9 +110,9 @@ updated: 2026-11-19
 
 > [!timeline] 生平与职涯
 > - **1950** 出生，早年在英国伦敦大学攻读教育哲学，获博士学位，奠定其深厚的后殖民文化理论与批判哲学根基。
-> - **1980s–1990s** 先后任教于澳大利亚迪肯大学、蒙纳士大学及皇家墨尔本理工大学，聚焦多元文化主义、后殖民主义与教育政策社会学；与 Miriam Henry、Sandra Taylor 以及 [[Bob Lingard]] 结成长期研究合作。
+> - **1980s–1990s** 先后任教于澳大利亚迪肯大学、蒙纳士大学及皇家墨尔本理工大学，聚焦[[Multiculturalism|多元文化主义]]、后殖民主义与教育政策社会学；与 Miriam Henry、Sandra Taylor 以及 [[Bob Lingard]] 结成长期研究合作。
 > - **2001** 与研究团队合作出版里程碑专著《[[OECD|经合组织]]、全球化与教育政策》（*The OECD, Globalisation and Education Policy*），开创将超国家组织作为独立政策行动者进行社会学[[Rich and Thick Description|深描]]的经典研究传统。
-> - **2001–2010** 赴美执教于伊利诺伊大学厄巴纳-香槟分校（UIUC），历任教育政策研究系教授、全球研究中心主任，系统拓展全球文化流动、国际[[Student Mobility|学生流动]]与教育想象研究。
+> - **2001–2010** 赴美执教于伊利诺伊大学厄巴纳-香槟分校（UIUC），历任教育政策研究系教授、全球研究中心主任，系统拓展[[Appadurai's Global Cultural Flows|全球文化流动]]、国际[[Student Mobility|学生流动]]与教育想象研究。
 > - **2009–2010** 与 Lingard 为《比较教育国际手册》撰写经典章节《经合组织与全球教育政策转向》；出版理论专著《全球化教育政策》（*Globalizing Education Policy*），全面确立批判性全球教育政策分析的[[Social Imaginary|社会想象]]框架。
 > - **2010–至今** 返回澳大利亚墨尔本大学教育研究生院担任全球研究教授，现为墨尔本大学荣誉教授；将[[Critical Geopolitics|批判地缘政治学]]系统引入亚洲崛起、国际学生流动与跨国科研合作研究。
 

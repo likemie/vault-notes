@@ -6,7 +6,7 @@ aliases:
 summary: "探讨中国在历史文明传统、当代治理经验与大国崛起轨迹上自具独特性的政治与学术构想，涵盖基于天下体系的文明优越论与融合现代科学技术、发展模式与善意关照的实用主义例外论，兼具大国认同构建功能与地缘战略张力"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 24
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,8 @@ related_concepts:
   - "[[Public Diplomacy]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Benevolence]]"
+  - "[[American Exceptionalism]]"
+  - "[[Typicality]]"
   - "[[Developmentalism]]"
   - "[[Study Abroad]]"
   - "[[Academic Freedom]]"
@@ -49,7 +51,7 @@ related_persons:
 confidence: medium
 status: draft
 created: 2026-10-20
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 ---
@@ -68,7 +70,7 @@ updated: 2026-11-15
 > *Universities serve as a showcase for greatness and goodness of a more pragmatic Chinese exceptionalism, in which traditional Chinese worldview has been incorporated with scientific outward-looking Western ideals.*
 
 > [!boundary]- 概念边界
-> - 不等于 美国例外论 — 后者通常以普世性天命昭彰、自由民主制度的唯一真理性和向外移植救世热情为核心；中国例外论则侧重自身历史文明连续性、道路特殊性以及基于关系网络与和而不同的差序认同。
+> - 不等于 [[American Exceptionalism|美国例外论]] — 后者通常以普世性天命昭彰、自由民主制度的唯一真理性和向外移植救世热情为核心；中国例外论则侧重自身历史文明连续性、道路[[Typicality|特殊性]]以及基于关系网络与和而不同的差序认同。
 > - 不等于 [[Developmentalism|发展主义]] — 发展主义聚焦纯粹经济增长指标与产业技术升级；中国例外论进一步将经济成就升华为制度合法性、文明范式更新与仁善形象的道德展示。
 
 ---

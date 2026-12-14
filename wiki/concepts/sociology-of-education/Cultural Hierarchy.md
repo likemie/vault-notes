@@ -7,14 +7,14 @@ aliases:
 summary: "支配群体将其文化视角合法化为社会正统标准，将边缘或少数群体文化降至从属地位的符号支配与教育再生产机制"
 type: concept
 domain: "sociology-of-education"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 23
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 confidence: high
 status: active
 created: '2026-07-23'
-updated: 2026-12-13
+updated: 2026-12-14
 tags:
   - cultural-hierarchy
   - official-knowledge
@@ -24,16 +24,20 @@ tags:
 related_concepts:
   - "[[Champ]]"
   - "[[Official Knowledge]]"
+  - "[[Alienation]]"
   - "[[Discourse]]"
+  - "[[Multiculturalism]]"
   - "[[Symbolic Boundary]]"
+  - "[[International Education]]"
   - "[[Zhonghua Minzu]]"
+  - "[[International Baccalaureate]]"
+  - "[[Intellectual Colonization]]"
   - "[[Paradigm]]"
   - "[[Sinicisation]]"
   - "[[Knowledge Production]]"
   - "[[Cultural Capital]]"
   - "[[Value Neutrality]]"
   - "[[Cultural Disembedding]]"
-  - "[[Alienation]]"
   - "[[Reflexivity]]"
 related_theories:
   - "[[Hegemony]]"
@@ -45,6 +49,7 @@ related_facts:
   - "[[China Basic Education Curriculum Reform]]"
 related_arguments:
   - "[[Argument_Yu_2024_CE]]"
+  - "[[Argument_Wu_2022_SFE]]"
 ---
 
 ---
@@ -54,7 +59,7 @@ related_arguments:
 
 > [!concept-lens] 概念透镜
 > - **含义** 指主导文化对边缘文化施加的不平等地位分配与价值排序体系。
-> - **用途** 帮助研究者分析国家课程如何通过选材与表达策略自然化文化支配、为什么单一民族/文化中心主义的教科书会引发边缘群体的符号剥夺与文化疏离[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, pp. 60, 67)]]。
+> - **用途** 帮助研究者分析国家课程如何通过选材与表达策略自然化文化支配、为什么单一民族/文化中心主义的教科书会引发边缘群体的符号剥夺与文化[[Alienation|疏离]][[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, pp. 60, 67)]]。
 > - **边界** 不同于基于生物学建构的“种族等级”（Race Hierarchy），文化等级侧重于文化符号、历史叙事、宗教传统与语言语码的不平等价值赋予。
 
 > [!citation-card] 关键表述
@@ -63,7 +68,7 @@ related_arguments:
 > *“The interpretation of the Confucian tradition is a monopolising and dominant discourse that reinforces the cultural hierarchy between different cultural groups.”*
 
 > [!boundary]- 概念边界
-> - **不等于 多元文化主义（Multiculturalism）** — 多元文化主义主张承认并平等对待所有族群与文化传统，而文化等级则暗中确立了单一文化（如汉儒文化）的至高垄断地位[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 60)]]。
+> - **不等于 [[Multiculturalism|多元文化主义]]（Multiculturalism）** — 多元文化主义主张承认并平等对待所有族群与文化传统，而文化等级则暗中确立了单一文化（如汉儒文化）的至高垄断地位[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 60)]]。
 > - **不等于 客观的文化差异（Cultural Differences）** — 群体间存在文化差异是中性的客观事实，唯有当这种差异被赋予道德优劣判断与不平等的权力顺位时，才构成了文化等级[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 67)]]。
 
 ---
@@ -94,14 +99,14 @@ related_arguments:
 
 ---
 
-> [!concept-proposition] 命题一｜国家课程与国际教育通过确立垄断性[[Official Knowledge|官方知识]]构建文化等级
+> [!concept-proposition] 命题一｜国家课程与[[International Education|国际教育]]通过确立垄断性[[Official Knowledge|官方知识]]构建文化等级
 > **[[Official Knowledge\|官方知识]]与文化分层** 探讨国家学校课程与跨国课程如何通过选择性呈现主导文化，将课程转化为再生产文化等级的制度载体。
 
 > [!claim] [[Argument_Yu_2024_CE\|Yu and Zhao (2024)]]
 > **官方教科书中的汉儒文化垄断** [[Argument_Yu_2024_CE\|Yu and Zhao (2024)]] 抽样分析了 217 册必修教材，发现历史、语文、政治等学科普遍将儒家思想塑造为“[[Zhonghua Minzu\|中华民族]]传统文化”的唯一缩影，建立了“中国文化 = 儒家文化 = 汉文化”的等式。这一[[Official Knowledge\|官方知识]]构建合法化了汉文化的统治地位，将 55 个少数民族与非儒家宗教传统排斥在核心文化边界之外，强化了中心与边缘之间的文化等级[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, pp. 65–67)]]。
 
 > [!claim] Tanu (2017); [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]]
-> **国际教育中的西方与英语文化等级** 文化等级不仅存在于单一民族国家课程，也嵌入跨国[[International Education|国际教育]]体系。以国际文凭课程为例，88% 的授权学校采用英语教材与英文授课，历史课程中 62% 的学生选修美洲史而选修非洲史不足 0.7%，客观上形成了将西方、白人与英语置于优越地位的隐性文化等级，对非西方文化构成智识殖民。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+> **国际教育中的西方与英语文化等级** 文化等级不仅存在于单一民族国家课程，也嵌入跨国[[International Education|国际教育]]体系。以[[International Baccalaureate|国际文凭]]课程为例，88% 的授权学校采用英语教材与英文授课，历史课程中 62% 的学生选修美洲史而选修非洲史不足 0.7%，客观上形成了将西方、白人与英语置于优越地位的隐性文化等级，对非西方文化构成[[Intellectual Colonization|智识殖民]]。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 ---
 

@@ -10,7 +10,7 @@ aliases:
 summary: "双语或多语者在单一交际情境中交替使用两种及以上语言变体的社会语言实践与认知协调过程，反映学习者的元语言协商能力及复杂的社会文化身份认同。"
 type: concept
 domain: "sociology-of-education"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Language-of-State]]"
   - "[[Scaffolding]]"
   - "[[Effective Teaching]]"
+  - "[[Multiculturalism]]"
   - "[[Counter-School Culture]]"
   - "[[English-Knowing Bilingualism]]"
   - "[[Singlish]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -108,7 +109,7 @@ updated: 2026-11-19
 > **社会认同建构** 这类命题聚焦语码转换在宏观权力博弈与微观身份界定中的象征价值，探讨个体如何通过偏离单一官方标准语来表达社群归属与情感纽带。
 
 > [!claim] Ng, S. H.
-> **多维身份标记** 在多元文化交融社会中，混合语码的调用打破了单一语言代表单一民族的静态假定，使用者通过在交谈中穿插特定族群词汇或语气助词，向谈话对方传递亲近感与非正式的群体认同。[[Argument_Chua_2011_CILP|(Ng & He, 2004; Chua, 2011, p. 138)]]
+> **多维身份标记** 在[[Multiculturalism|多元文化]]交融社会中，混合语码的调用打破了单一语言代表单一民族的静态假定，使用者通过在交谈中穿插特定族群词汇或语气助词，向谈话对方传递亲近感与非正式的群体认同。[[Argument_Chua_2011_CILP|(Ng & He, 2004; Chua, 2011, p. 138)]]
 
 > [!claim] Lim, L.
 > **制度规制与民间反弹** 官方政策若试图将语码纯洁性强加于日常交往，往往会激发民间社群通过更加高频的语码转换与本土变体使用来对抗同质化压力，使语码转换成为[[Counter-School Culture|抵制文化]]单质化的社会实践。[[Argument_Chua_2011_CILP|(Lim, 2009; Chua, 2011, p. 139)]]

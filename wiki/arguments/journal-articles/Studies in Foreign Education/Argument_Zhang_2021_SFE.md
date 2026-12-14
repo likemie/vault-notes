@@ -22,7 +22,6 @@ tags:
   - source/journal-article
 related_concepts:
   - "[[International Baccalaureate]]"
-  - "[[Migrant Children]]"
   - "[[Teacher Quality]]"
   - "[[Competitiveness]]"
   - "[[Neoliberalism]]"
@@ -47,6 +46,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Social-Emotional Learning]]"
   - "[[Language Skills]]"
+  - "[[Multiculturalism]]"
   - "[[International Understanding]]"
   - "[[Ideal Learner]]"
   - "[[Student Motivation]]"
@@ -77,7 +77,8 @@ related_methods:
   - "[[Documentary Analysis]]"
   - "[[Secondary Analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Tristan Bunnell]]"
 related_facts:
   - "[[EdStats]]"
   - "[[International Educational Policy]]"
@@ -113,7 +114,7 @@ title: "Argument_Zhang_2021_SFE"
 argument_key: "Argument_Zhang_2021_SFE"
 argument_display_title: "勇于开放：IB为何会在美国公立学校中获得快速发展"
 argument_kind: "journal-article"
-argument_related_count: 74
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -127,7 +128,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> [[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）项目由国际文凭组织（International Baccalaureate Organization，IBO）于 1968 年在瑞士日内瓦创立，最初面向外交官子女等国际[[Migrant Children|流动儿童]]提供大学入学资格证书。1991 年引入中国后，IB 主要集中于私立机构且伴随公办国际班禁令与义务教育境外课程收紧；与之形成鲜明对照，1971 年进入美国的 IB 却在公立学校体系中实现大规模扩张，呈现出从精英走向大众的独特路径。究竟哪些联邦教育政策因素推动了 IB 在美国公立学校的快速发展？大规模公立化实施对美国教育质量、教育公平、学校国际化与[[Teacher Quality|教师质量]]产生了何种实证影响？美国社会围绕 IB 的本土争议又在多大程度上影响了其发展轨迹？
+> [[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）项目由国际文凭组织（International Baccalaureate Organization，IBO）于 1968 年在瑞士日内瓦创立，最初面向外交官子女等国际流动儿童提供大学入学资格证书。1991 年引入中国后，IB 主要集中于私立机构且伴随公办国际班禁令与义务教育境外课程收紧；与之形成鲜明对照，1971 年进入美国的 IB 却在公立学校体系中实现大规模扩张，呈现出从精英走向大众的独特路径。究竟哪些联邦教育政策因素推动了 IB 在美国公立学校的快速发展？大规模公立化实施对美国教育质量、教育公平、学校国际化与[[Teacher Quality|教师质量]]产生了何种实证影响？美国社会围绕 IB 的本土争议又在多大程度上影响了其发展轨迹？
 
 > [!claim] 核心主张
 > IB 能在美国公立学校快速发展，主要得益于美国联邦政府在提质促公平、问责标准化、提升全球[[Competitiveness|竞争力]]与推进教育国际化四条政策主线上的长期支持。借由地方分权留出的空间与联邦直接拨款，IB 在公立学校大规模落地后，不仅维持了高于全美平均的大学入学、保留与毕业水平，还明显改善了低收入与少数族裔学生的升学机会，带动学校走向国际化并促进教师专业成长。尽管本土传统派、中产家长与地方保守派发起了文化战争式的抵制，但在[[Neoliberalism|新自由主义]]与[[Pragmatic Paradigm|实用主义]]主导的政策共识下，这些异议始终停留在主流之外，IB 仍在争议中持续扩展。
@@ -152,7 +153,7 @@ issuing_organization: ""
 > |---|---|
 > | **[[Neoliberalism\|新自由主义]]与实用主义政策视角**<br>Neoliberalism & Pragmatism | 解释美国联邦政府与主流民众对源于欧洲的跨国课程保持资助与缄默支持的深层逻辑：只要 IB 能提升学术标准、增强[[Human Capital Theory\|人力资本]]与技术创新能力，本土意识形态异议便难以改变政策立场。 |
 > | **[[International-mindedness\|国际情怀]]框架**<br>International Mindedness | 拆解 IB 推动美国公立学校走向国际化的课程哲学，涵盖多元语言、跨文化理解与全球参与三项要素，用以对照美国本土标准对[[Global Perspectives\|全球视野]]与[[Foreign Languages\|外语学习]]的忽视。 |
-> | **文化战争视角**<br>Culture War | 借特里斯坦·本奈尔（Tristan Bunnell）的分析界定美国本土传统主义者、中产父母、地方保守主义者与极端右派对 IB 的抵制类型，说明其为何难以动摇联邦政策主轴。 |
+> | **文化战争视角**<br>Culture War | 借[[Tristan Bunnell\|特里斯坦·本奈尔]]（Tristan Bunnell）的分析界定美国本土传统主义者、中产父母、地方保守主义者与极端右派对 IB 的抵制类型，说明其为何难以动摇联邦政策主轴。 |
 
 > [!warrant]- 理论如何支撑论证
 > 三组视角分别说明美国公立学校接纳 IB 的动力、机制与边界：新自由主义与实用主义解释公共财政为何向外来课程开放；国际情怀框架揭示公立学校采纳 IB 后课程与师资的具体变化；文化战争视角则把多方抵制放回国家竞争力[[Discourse|话语]]之中，说明争议为何长期存在却未能阻断扩张。
@@ -235,7 +236,7 @@ issuing_organization: ""
 > - 1988 年与 1998 年 随着全球经济一体化加速，《为全球胜任力而教》与《为全球胜任力而教：美国未来的通行证》等报告出台，强调培养创新能力、批判性思维与处理国际事务的能力。
 > - 2001 年后 9·11 事件促使美国社会认识到须让每个学生理解不同国家与文化群体的想法，并与不同语言、习俗及政治社会价值观者有效合作，推动加强国家国际教育战略（Hunter, 2003）。
 > - 2012 年 11 月 [[United States Department of Education|美国联邦教育部]]颁布《[[U.S. Department of Education International Strategy|美国教育部国际战略]] 2012–2016》，确立加强美国教育发展与提高美国教育世界排名两大目标；时任教育部长邓肯（Duncan）强调，美国欲在世界经济领域保持领先，必须推进[[International Education|国际教育]]改革，借鉴他国优质课程评价经验以培养国际化人才（马毅飞和谭可, 2015, pp. 62–66；U.S. Department of Education, 2014）。
-> - 2018 年 联邦教育部修订《国际教育战略》，将目标进一步强化为提升美国教育与推进美国教育的国际优先地位，提出提升所有美国学生的全球和文化素养（global and cultural competencies），包含多语言掌握、批判性思维、[[Creativity|创造力]]、沟通与合作、[[Social-Emotional Learning|社会情感能力]]、区域知识和[[Language Skills|语言能力]]，以及理解欣赏多元文化宗教观点并从多角度专业化解决问题的能力（U.S. Department of Education, 2018）。
+> - 2018 年 联邦教育部修订《国际教育战略》，将目标进一步强化为提升美国教育与推进美国教育的国际优先地位，提出提升所有美国学生的全球和文化素养（global and cultural competencies），包含多语言掌握、批判性思维、[[Creativity|创造力]]、沟通与合作、[[Social-Emotional Learning|社会情感能力]]、区域知识和[[Language Skills|语言能力]]，以及理解欣赏[[Multiculturalism|多元文化]]宗教观点并从多角度专业化解决问题的能力（U.S. Department of Education, 2018）。
 
 > [!warrant]- 国际教育战略与 IB 为何形成双向催化
 > IB 为美国落实国际教育战略提供了三项关键支撑：一是 IB 以[[International Understanding|促进国际理解]]和国际情怀为核心理念，弥补了美国传统教育的短板；二是 IB 培养的[[Ideal Learner|理想学习者]]与 2018 年新版战略的全球和文化素养高度重叠，其课程设计与教学方法提供了现成可行路径；三是美国借助 IB 这一标志性品牌重新定义国际教育并影响国际教育话语。与此同时，美国的大力推广也使 IB 在某种程度上呈现美国化特征，具体表现为 IB 在全球分布不均衡、英语在出版物、课程与考试语言中占绝对主导地位，以及超过 30% 的 IB 教师培训和研讨会在美国举行。

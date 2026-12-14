@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 13
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,9 +26,11 @@ tags:
 related_concepts:
   - "[[Civic Religion]]"
   - "[[Habitus]]"
+  - "[[Student Attitude]]"
   - "[[Neoliberalism]]"
   - "[[Technological Republic]]"
   - "[[Soft Belief]]"
+  - "[[Multiculturalism]]"
   - "[[Nationalism]]"
   - "[[Hard Belief]]"
   - "[[National Character]]"
@@ -36,6 +38,7 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Talcott Parsons]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
@@ -46,18 +49,18 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国著名宗教社会学家，加州大学伯克利分校福特社会学教授（Elliott Professor of Sociology emeritus），美国国家人文奖章获得者。
+> - **身份位置** 美国著名宗教社会学家，加州大学[[Edmund Burke|伯克]]利分校福特社会学教授（Elliott Professor of Sociology emeritus），美国国家人文奖章获得者。
 > - **核心角色** 当代[[Civic Religion|公民宗教]]（Civil Religion）理论与社群主义文化批判的核心奠基人。
 > - **代表贡献** 创立美国[[Civic Religion|公民宗教]]概念，揭示支撑民主宪政共同体的非排他性世俗信仰体系；主笔经典社会学著作《心灵的[[Habitus|习性]]》（*Habits of the Heart*）。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 200–201)]]
 
 > [!citation-card] 人物定位的关键来源
-> 正如罗伯特·贝拉（Robert Bellah）在 1967 年所写，美国确实“在教会体制之外且与教会截然不同地存在着一套精致且高度制度化的公民宗教”。他提出论点认为，“这种宗教——或者更准确地说，这种宗教维度——具有其自身的严肃性与完整性，并且需要像对待任何宗教一样给予同样的关怀与理解”。一套松散的“圣经原型”，包括来自出埃及记、牺牲以及复活的故事，或许是一个起点，但当代精英文化甚至对公共生活中的这些微小参照也日益持怀疑和轻蔑态度。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 200–201)]]
+> 正如罗伯特·贝拉（Robert Bellah）在 1967 年所写，美国确实“在教会体制之外且与教会截然不同地存在着一套精致且高度制度化的公民宗教”。他提出论点认为，“这种宗教——或者更准确地说，这种宗教维度——具有其自身的严肃性与完整性，并且需要像对待任何宗教一样给予同样的关怀与理解”。一套松散的“圣经原型”，包括来自出埃及记、牺牲以及复活的故事，或许是一个起点，但当代精英文化甚至对公共生活中的这些微小参照也日益持怀疑和轻蔑[[Student Attitude|态度]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 200–201)]]
 >
 > *It is true, as Robert N. Bellah wrote in 1967, that there “exists alongside of and rather clearly differentiated from the churches an elaborate and well-institutionalized civil religion in America.” He made the argument that “this religion—or perhaps better, this religious dimension—has its own seriousness and integrity and requires the same care and understanding that any religion does.”*
 
@@ -109,7 +112,7 @@ updated: 2026-11-19
 > > 公民宗教倡导的共同政治信仰符号是否会实质上特权化特定历史传统（如犹太-基督教传统），进而排斥非西方宗教与世俗主义公民。
 > >
 > > - **Bellah（1967）** 强调公民宗教是非排他性的普遍公民道德维度，旨在提供超越党派自利的批判性道德标准。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 200–201)]]
-> > - **激进世俗主义与多元文化批评者** 指责公民宗教往往演变为国家[[Nationalism|民族主义]]的自我神圣化与意识形态霸权工具。
+> > - **激进世俗主义与[[Multiculturalism|多元文化]]批评者** 指责公民宗教往往演变为国家[[Nationalism|民族主义]]的自我神圣化与意识形态霸权工具。
 
 ---
 

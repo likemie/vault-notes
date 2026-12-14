@@ -5,7 +5,7 @@ aliases:
 summary: "中国学者马戎于 2004 年提出的一种理论主张，建议将宪法地位的政治民族（nationality）概念降格为文化层面的族群（ethnicity）概念，以消除少数民族的政治自决与自治诉求"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 6
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,6 +15,7 @@ tags:
 related_concepts:
   - "[[Discourse]]"
   - "[[Second-generation Ethnic Policy]]"
+  - "[[Multiculturalism]]"
   - "[[Zhonghua Minzu]]"
 related_theories: []
 related_methods: []
@@ -27,7 +28,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-26
-updated: 2026-11-03
+updated: 2026-12-14
 ---
 
 ---
@@ -52,7 +53,7 @@ updated: 2026-11-03
 ---
 
 > [!feature] 核心要素
-> - **“民族”与“族群”的名词替换** 极力主张使用“族群”（zuqun）而非“民族”（minzu），用以同西方多元文化主义中去政治的 ethnic groups 接轨，解除其政治权利包袱。([[Argument_Bulag_2024_CE\|Bulag, 2024, p. 101]])
+> - **“民族”与“族群”的名词替换** 极力主张使用“族群”（zuqun）而非“民族”（minzu），用以同西方[[Multiculturalism|多元文化主义]]中去政治的 ethnic groups 接轨，解除其政治权利包袱。([[Argument_Bulag_2024_CE\|Bulag, 2024, p. 101]])
 > - **社会建构论的政策化挪用** 学者通过反向挪用西方解构中国民族识别（Ethnic Classification）的建构论观点，论证民族既然是国家在 1950 年代“发明的”，那么国家在今日便完全有权通过新政予以“去发明”或“解构”。([[Argument_Bulag_2024_CE\|Bulag, 2024, p. 103]])
 > - **去安全化与反苏联教训** 认为中国过去因过度强化少数民族的政治边界，导致了如同苏联和南斯拉夫般的“分裂隐患”。因此必须去政治化，才能保证国家绝对领土安全。([[Argument_Bulag_2024_CE\|Bulag, 2024, p. 102]])
 

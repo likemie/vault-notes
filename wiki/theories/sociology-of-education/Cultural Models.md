@@ -10,10 +10,10 @@ aliases:
 summary: "由历史文化过程积淀并持续演进的共享概念框架，在微观层面指文化成员用以解释、预测与指导学习及社会行动的原型图式（如东西方学习模型），在宏观跨国层面指世界社会理论所论述的普世化制度脚本（如国民经济发展、公民资产与国家可改进性信念）。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 42
-theory_related_level: 4
-theory_related_stars: "💎⭐"
-theory_related_color: "#fce7f3"
+theory_related_count: 54
+theory_related_level: 5
+theory_related_stars: "💎⭐⭐"
+theory_related_color: "#ffedd5"
 tags:
   - theory/sociology-of-education
   - theory/cultural-psychology
@@ -26,16 +26,22 @@ related_concepts:
   - "[[Document]]"
   - "[[Ideal Learner]]"
   - "[[Heterogeneity]]"
+  - "[[Institutional Hybridity]]"
   - "[[Dual School System]]"
+  - "[[Falsification]]"
   - "[[Scaffolding]]"
   - "[[Confucian Heritage Cultures]]"
   - "[[Enlightenment]]"
+  - "[[Foundational Literacy and Numeracy]]"
   - "[[Research Question]]"
   - "[[Discourse]]"
   - "[[Institutional Mimesis]]"
   - "[[Self-Cultivation]]"
   - "[[Lifelong Learning]]"
   - "[[International Education]]"
+  - "[[Social Class]]"
+  - "[[Mimesis]]"
+  - "[[New Public Management]]"
   - "[[Paradigm]]"
 related_theories:
   - "[[World Society Theory]]"
@@ -46,6 +52,7 @@ related_theories:
   - "[[World-Systems Theory]]"
 related_methods:
   - "[[Ethnography]]"
+  - "[[External Auditor]]"
   - "[[In-depth Interview]]"
   - "[[Qualitative Observation]]"
   - "[[Prototype Methods]]"
@@ -59,9 +66,14 @@ related_persons:
   - "[[Socrates]]"
   - "[[Aaron Benavot]]"
   - "[[Yajun Zheng]]"
+  - "[[Richard Münch]]"
 related_facts:
+  - "[[OECD]]"
+  - "[[PISA]]"
   - "[[UNESCO]]"
   - "[[World Bank]]"
+  - "[[Gymnasium]]"
+  - "[[Hauptschule]]"
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
@@ -71,7 +83,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-22
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
@@ -85,7 +97,7 @@ updated: 2026-12-07
 > [!claim] 核心判断
 > 文化模型是经由历史文化过程建立、并随实践演进而持续修订的共享概念框架。在微观层面，它通过语言词汇与理想原型引导（但不绝对决定）成员的思维、情感与行动；在宏观跨国层面，它构成了全球治理中被普世化的制度脚本，塑造主权国家关于发展、公民与教育进步的普遍信念，但其实际落地始终伴随着阶级再生产与地方性文化抗争。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 88–89)]]; [[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 74–76)]]; [[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 101–104)]]
 
-> [!citation-card] 李瑾对文化模型的界定
+> [!citation-card] [[Jin Li|李瑾]]对文化模型的界定
 > 文化模型由文化的历史过程建立，并随文化进一步演进而持续修订。它们是塑造成员体验的概念框架——提供群体共享的解释、预测和理解人们思想、情感和行为的方式。这些框架也引导人们形成目标并激励他们追求目标。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 88–89)]]
 >
 > *Cultural models are established through cultural historical processes and are subject to continuous revision as culture further evolves. They are conceptual frameworks that shape the experiences of their members—providing group-shared ways to interpret, predict, and understand people's thoughts, feelings, and actions. These frameworks also guide people in forming goals and motivate them to pursue those goals.*
@@ -104,7 +116,7 @@ updated: 2026-12-07
 > - **2009 — 批判政治经济学解构与本土折射** [[Liliana Esther Olmos|奥尔莫斯]]与托雷斯批判性检视了世界文化模型中的四项核心信念；阿诺夫（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009]]）系统揭示普世文化模型掩盖核心-边缘不平等的阶级属性，并引入微观民族志说明地方行动者对全球模型的变通与抵制。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 74–76)]]; [[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 104–109)]]
 > - **2011 — 劣势环境决策中的文化[[Heterogeneity|异质性]]** 大卫·哈丁（David Harding, 2011）拓展文化模型理论，指出弱势群体置身于多元且相互冲突的文化模型之中，个体的阶层背景与微观处境深刻塑造了对不同文化模型的识别与激活倾向。
 > - **2012 — 学习文化模型实证体系成型** 李瑾系统构建了西方“心智倾向”（Mind Orientation）与东亚“美德倾向”（Virtue Orientation）学习文化模型的实证对偶框架。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 87–105)]]
-> - **2014 — 跨国测评载体与制度混杂体生成** [[Argument_Munch_2014_TCR|理查德·明希（Richard Münch, 2014）]]引入新制度主义世界文化模型视角，剖析经合组织 PISA 测评如何兼具世界文化模型扩散的结果与载体双重属性；实证揭示跨国专家网络推行的通用素养世界模型在强行植入德国三轨分流与深度分科历史旧体制时，并未实现预期的现代均质化，反而催生出功能失调的制度混杂体。[[Argument_Munch_2014_TCR|(Münch, 2014)]]
+> - **2014 — 跨国测评载体与[[Institutional Hybridity|制度混杂]]体生成** [[Argument_Munch_2014_TCR|理查德·明希（Richard Münch, 2014）]]引入新制度主义世界文化模型视角，剖析[[OECD|经合组织]] [[PISA]] 测评如何兼具世界文化模型扩散的结果与载体双重属性；实证揭示跨国专家网络推行的通用素养世界模型在强行植入德国三轨分流与深度分科历史旧体制时，并未实现预期的现代均质化，反而催生出功能失调的制度混杂体。[[Argument_Munch_2014_TCR|(Münch, 2014)]]
 > - **2023 — 大学生工作意义建构的三角图式模型** [[Yajun Zheng|郑雅君]]（[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|2023, 第五章]]）进一步实证揭示名校生面临地位保障、家国理想与个人趣味三大文化图式模型的拉扯，优势生源倾向激活自我趣味模型，而弱势生源更深嵌入家庭责任与反哺模型（pp. 274–279）。
 
 ---
@@ -119,7 +131,7 @@ updated: 2026-12-07
 > | 课程范畴世界模型 | 机制 | 世界文化模型在国家中小学课时与科目设置（如加码数理、科学）上驱动形式趋同的具体载体。 |
 > | 跨国测评载体与规制网络 | 机制 | 经合组织 PISA 等标准化测试作为世界文化模型的制度载体，以量化心理测量指标向主权国家单向渗透。[[Argument_Munch_2014_TCR\|(Münch, 2014)]] |
 > | 制度混杂体（Institutional Hybrid） | 概念 | 当外来的世界文化模型与未根本触动的本土历史分流旧结构强行嫁接时，所诱发的功能失调与双重落空状态。[[Argument_Munch_2014_TCR\|(Münch, 2014)]] |
-> | [[Dual School System\|双轨学制]] | 分类 / 框架 | 外围依附国家在普世文化修辞下掩盖阶级矛盾形成的精英与大众双轨现实，证伪均质模型的普适性。 |
+> | [[Dual School System\|双轨学制]] | 分类 / 框架 | 外围依附国家在普世文化修辞下掩盖阶级矛盾形成的精英与大众双轨现实，[[Falsification\|证伪]]均质模型的普适性。 |
 
 ---
 
@@ -130,10 +142,10 @@ updated: 2026-12-07
 > > 在东亚文化情境中，在[[Confucian Heritage Cultures|儒家文化圈]]成长的人能够清晰识别“苦读成才”、“知耻后勇”的学习模型原型；即使具体某个现代学生出现厌学或反叛行为，该文化模型作为评价与反思的参照系始终具有规范引导力。
 
 > [!theory-proposition] 命题二｜世界社会通过普世文化模型向主权国家扩散关于发展、公民与科学课程的同质脚本
-> [[Stanford School|斯坦福学派]]的[[World Society Theory|世界社会理论]]主张，战后跨国教育扩张本质上是源自西方[[Enlightenment|启蒙运动]]理性的全球文化模型的同质化扩散。该共享模型包含共享国家经济增长、公民资产、国家可改进性与资本主义成功的四大信念，并通过标准化教科书与课程范畴直接塑形主权国家的知识体系。迈耶等人通过“孤岛思想实验”指出，新发现的孤立社会自发建立宪法、人权、正规学校以及增长导向的经济体制，源于世界文化强大的理性说服力与合法性定义。理查德·明希指出，经合组织的 PISA 测评既是这一世界文化模型扩张的结果，也是将其单向推向各主权国家并垄断教育合法性定义的核心制度载体。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 74–76)]]; [[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 103–104, 108)]]; [[Argument_Munch_2014_TCR|(Münch, 2014)]]
+> [[Stanford School|斯坦福学派]]的[[World Society Theory|世界社会理论]]主张，战后跨国教育扩张本质上是源自西方[[Enlightenment|启蒙运动]]理性的全球文化模型的同质化扩散。该共享模型包含共享国家经济增长、公民资产、国家可改进性与资本主义成功的四大信念，并通过标准化教科书与课程范畴直接塑形主权国家的知识体系。迈耶等人通过“孤岛思想实验”指出，新发现的孤立社会自发建立宪法、人权、正规学校以及增长导向的经济体制，源于世界文化强大的理性说服力与合法性定义。[[Richard Münch|理查德·明希]]指出，经合组织的 PISA 测评既是这一世界文化模型扩张的结果，也是将其单向推向各主权国家并垄断教育合法性定义的核心制度载体。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 74–76)]]; [[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 103–104, 108)]]; [[Argument_Munch_2014_TCR|(Münch, 2014)]]
 >
 > > [!example|notitle]
-> > 非洲新独立国家与拉美后革命国家在战后普遍将普及义务教育写入宪法，并在小学课程改革中按照世界模型大幅提高科学与数学课时；经合组织则依托 PISA 测试将通用基础素养模型设定为衡量全球教育成效的通用标尺，主导各成员国教育大纲调整。
+> > 非洲新独立国家与拉美后革命国家在战后普遍将普及义务教育写入宪法，并在小学课程改革中按照世界模型大幅提高科学与数学课时；经合组织则依托 PISA 测试将通用[[Foundational Literacy and Numeracy|基础素养]]模型设定为衡量全球教育成效的通用标尺，主导各成员国教育大纲调整。
 
 > [!theory-proposition] 命题三｜普世文化模型遮蔽了全球资本主义积累不平等与外围依附的历史现实
 > 批判政治经济学与世界体系学者指出，世界社会理论将全球文化模型假定为中立理性的普世规范，忽视了其深嵌于殖民历史与不平等资本积累中的阶级属性。外围国家并没有与西方发达国家共享均质的社会与文化生态；在依附性资本积累下，外围国家被迫将教育扩张集中于吸纳精英的中高等学段，维持底层高文盲率与初等教育辍学率，形成了阶级分立的[[Dual School System|双轨教育体系]]，普世文化模型充当了遮蔽这种历史不平等的意识形态工具。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 74–76, 81–82)]]; [[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 104–106)]]
@@ -142,10 +154,10 @@ updated: 2026-12-07
 > > 拉美国家在名义上完全接受[[UNESCO|联合国教科文组织]]与[[World Bank|世界银行]]关于普及初等教育的全球文化模型，但在实际预算分配中长期偏向城市私立与中高阶层中学，导致大众初等教育资源匮乏，形成名义普世趋同与实质依附双轨的鲜明撕裂。
 
 > [!theory-proposition] 命题四｜世界文化模型在微观落地中遭遇本土文化的持续折射、情境性抵制与制度混杂
-> 世界文化模型虽然推动了跨国官方课程大纲与政策文本的形式趋同，但无法抹平微观学校与社区的实践[[Heterogeneity|异质性]]。地方教师与学生受制于本土资源匮乏、制度传统与生计考量，在课堂教学中对全球通用规范进行变通、改造甚至公开拒斥。当追求通用素养与外部审计的世界文化模型被强行植入深具历史根基的本土分流旧体制时，往往导致既有学科教养传统被瓦解，同时未能实现现代公平目标，从而形成功能失调的制度混杂体。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–109)]]; [[Argument_Munch_2014_TCR|(Münch, 2014)]]
+> 世界文化模型虽然推动了跨国官方课程大纲与政策文本的形式趋同，但无法抹平微观学校与社区的实践[[Heterogeneity|异质性]]。地方教师与学生受制于本土资源匮乏、制度传统与生计考量，在课堂教学中对全球通用规范进行变通、改造甚至公开拒斥。当追求通用素养与[[External Auditor|外部审计]]的世界文化模型被强行植入深具历史根基的本土分流旧体制时，往往导致既有学科教养传统被瓦解，同时未能实现现代公平目标，从而形成功能失调的制度混杂体。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–109)]]; [[Argument_Munch_2014_TCR|(Münch, 2014)]]
 >
 > > [!example|notitle]
-> > 安德森-莱维特（Anderson-Levitt, 2003）发现几内亚与法美教师根据本国国情重塑国际阅读教学模型；在德国巴伐利亚州，为了迎合 PISA 测评的快节奏产出要求，官方推行文法中学八年制（G8）学制压缩改革，结果引发了师生心理过度负荷与家长抗议，同时主要中学（Hauptschule）的大批弱势生源被进一步推向底层隔离，形成了未能达成现代效能却摧毁了传统学养底蕴的制度混杂体（[[Argument_Munch_2014_TCR|Münch, 2014]]）。
+> > 安德森-莱维特（Anderson-Levitt, 2003）发现几内亚与法美教师根据本国国情重塑国际阅读教学模型；在德国巴伐利亚州，为了迎合 PISA 测评的快节奏产出要求，官方推行[[Gymnasium|文法中学]]八年制（G8）学制压缩改革，结果引发了师生心理过度负荷与家长抗议，同时[[Hauptschule|主要中学]]（Hauptschule）的大批弱势生源被进一步推向底层隔离，形成了未能达成现代效能却摧毁了传统学养底蕴的制度混杂体（[[Argument_Munch_2014_TCR|Münch, 2014]]）。
 
 ---
 
@@ -169,7 +181,7 @@ updated: 2026-12-07
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 跨文化长时段的稳定观念框架、[[International Education|国际教育]]制度文本的表层[[Discourse|话语]]趋同、跨国课程改革的形式演化与外来规制引发的制度混杂病理。
 > - **成立条件** 微观分析需依托丰富的本土语言与原型材料；宏观分析需区分官方政策修辞与实际行政资源配置，并结合微观[[Qualitative Observation|田野观察]]与制度史考察。
-> - **解释不足** 容易将复杂的社会阶级冲突简化为统一的文化共享，忽视文化内部弱势阶层对统治文化模型的批判与抵抗。
+> - **解释不足** 容易将复杂的[[Social Class|社会阶级]]冲突简化为统一的文化共享，忽视文化内部弱势阶层对统治文化模型的批判与抵抗。
 > - **不能直接推出** 不能根据存在共享的文化模型直接推断每个个体的实际行动，亦不能根据国家签署了普世文化公约直接推断其建立了公平健全的教育体系。
 
 ---
@@ -185,7 +197,7 @@ updated: 2026-12-07
 > > [!axis] 普世理性文化模型 vs 依附性资本积累与双轨分选
 > > 争论世界范围内的教育扩张是普世文化理性的胜利，还是跨国资本积累在全球南方维系统治的工具。
 > >
-> > - **[[Stanford School|斯坦福学派]] (Meyer et al., 1997)** 坚持认为现代大众教育是世界社会去中心化文化模型模仿的必然结果，孤岛实验证明了其普世吸引力。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 103–104)]]
+> > - **[[Stanford School|斯坦福学派]] (Meyer et al., 1997)** 坚持认为现代大众教育是世界社会去中心化文化模型[[Mimesis|模仿]]的必然结果，孤岛实验证明了其普世吸引力。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 103–104)]]
 > > - **批判政治经济学者 ([[Argument_Olmos_Torres_2009_StateTheories\|Olmos & Torres, 2009]]; Wallerstein, 1974)** 尖锐指出该假说是一种非历史的抽象神话，掩盖了核心国家对边缘国家的剩余剥削、实际辍学率以及依附性[[Dual School System|双轨学制]]。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 104–106)]]
 >
 > > [!axis] 全球文化模型普世趋同 vs 本土微观抗争与制度混杂失灵
@@ -193,7 +205,7 @@ updated: 2026-12-07
 > >
 > > - **斯坦福新制度主义** 强调官方课程门类与课时分配在世界模型压力下的跨国趋同。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 108)]]
 > > - **比较教育[[Ethnography|民族志]]学者 (Anderson-Levitt, 2003; Demerath, 1999)** 证实自上而下的模型在各地产生截然不同的教学常模，边缘社群更会主动拒斥资本主义功利逻辑。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–109)]]
-> > - **制度混杂体批判学者（[[Argument_Munch_2014_TCR|Münch, 2014]]）** 强调将跨国世界文化模型（通用素养与新公共管理）强行嫁接于德国三轨分流与深度分科历史体制之上，既未能实现预期的教育均等化与效能提升，反而催生了破坏学术深度、加剧底层隔离的功能失调制度混杂体。
+> > - **制度混杂体批判学者（[[Argument_Munch_2014_TCR|Münch, 2014]]）** 强调将跨国世界文化模型（通用素养与[[New Public Management|新公共管理]]）强行嫁接于德国三轨分流与深度分科历史体制之上，既未能实现预期的教育均等化与效能提升，反而催生了破坏学术深度、加剧底层隔离的功能失调制度混杂体。
 
 > [!critique] 批评索引
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 揭示以 PISA 为载体的世界文化模型在缺乏客观功能优越性支持下被跨国网络强行推行，在与本土历史分科结构碰撞中催生功能失调的制度混杂体。

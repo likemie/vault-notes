@@ -9,7 +9,7 @@ aliases:
 summary: "社会学核心概念，指处于相似社会地位与利益处境的群体由分散的自在阶级转化为具有共同认同与集体行动意愿的自为阶级的过程，涵盖经济逐利与情感心理双重维度，在教育研究中用于分析跨国精英学校与共享课程话语如何催化群体认同。"
 type: concept
 domain: "sociology-of-education"
-related_count: 15
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Socioeconomic Status]]"
   - "[[Champ]]"
+  - "[[Social Class]]"
   - "[[International Education]]"
   - "[[Creativity, Action, Service]]"
   - "[[International Baccalaureate]]"
@@ -37,6 +38,8 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Diane Reay]]"
+  - "[[Leslie Sklair]]"
+  - "[[Tristan Bunnell]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Bunnell_2010_Discourse]]"
@@ -59,22 +62,22 @@ updated: 2026-12-14
 > [!boundary]- 概念边界
 > - 有别于 **客观社会地位（自在阶级）** 共享相似社会位置、教育路径或消费习惯仅构成自在阶级；只有当群体意识到共同处境并具备联合行动倾向时，才进入自为阶级阶段。
 > - 不限于 **成年人群体** 阶级意识同样可以在儿童与青少年群体中形成（Connell, 1970），教育[[Champ|场域]]中的课程话语与同伴网络可能早期塑造这一认同。
-> - 不等同于 **纯粹理性的经济逐利** 阶级实践包含显著的文化与情感维度，涉及黛安·雷（[[Diane Reay]]）所称的社会阶级的心理经济（psychic economy of social class）（Reay, 2005），因此可能指向经济优势，也可能指向社会进步愿景。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> - 不等同于 **纯粹理性的经济逐利** 阶级实践包含显著的文化与情感维度，涉及黛安·雷（[[Diane Reay]]）所称的[[Social Class|社会阶级]]的心理经济（psychic economy of social class）（Reay, 2005），因此可能指向经济优势，也可能指向社会进步愿景。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---
 
 > [!feature] 核心要素
 > - **阶级的四层[[Analytic Framework|分析框架]]** 艾拉·卡茨内尔森（Ira Katznelson）将阶级拆解为相互关联的四个历史与理论层次，包括结构、生活方式、性情倾向以及集体行动；自为阶级的形成集中体现在群体开始发挥集体行动潜能（Katznelson, 1986）。
-> - **自在阶级与自为阶级的转化** 莱斯利·斯克莱尔（Leslie Sklair）指出，当群体成员的经济利益在全球层面日益联结时，原先各自行动的自在阶级会意识到联合行动更有利于维护共同利益，从而触发阶级意识并走向全球自为阶级（Sklair, 2000）。
+> - **自在阶级与自为阶级的转化** [[Leslie Sklair|莱斯利·斯克莱尔]]（Leslie Sklair）指出，当群体成员的经济利益在全球层面日益联结时，原先各自行动的自在阶级会意识到联合行动更有利于维护共同利益，从而触发阶级意识并走向全球自为阶级（Sklair, 2000）。
 > - **经济与情感的双重取向** 阶级意识具有两种理论形态，既可以是追逐经济优势与社会流动的逐利过程，也可以是回应文化认同、情感归属与社会进步愿景的行善过程（Hebson, 2009; Reay, 2005）。
-> - **社会组织与话语催化** 社会学研究确认阶级意识可通过社会组织加以培育（Fantasia, 1995）；在[[International Education|国际教育]]场域中，日常共享的话语体系与互动网络同样是身份形成的重要媒介，并可能经由卡斯·桑斯坦（Cass Sunstein）所论的群体极化（Group Polarization）机制强化内部共识（Haugh, 2008; Sunstein, 2009）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> - **社会组织与话语催化** 社会学研究确认阶级意识可通过社会组织加以培育（Fantasia, 1995）；在[[International Education|国际教育]]场域中，日常共享的话语体系与互动网络同样是身份形成的重要媒介，并可能经由卡斯·桑斯坦（[[Creativity, Action, Service|Cass]] Sunstein）所论的群体极化（Group Polarization）机制强化内部共识（Haugh, 2008; Sunstein, 2009）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---
 
 > [!concept-proposition] 命题一｜社会组织与共享话语为自在阶级向自为阶级转化提供制度基础
 > **组织联结与话语认同** 处于相似教育通道中的跨国精英学生原本在地理与机构层面高度分散；统一的视觉品牌、日常教学话语、在线社群及全球校友组织能够打破孤立状态，为集体身份意识的萌生提供框架。
 
-> [!claim] Bunnell, T.
+> [!claim] [[Tristan Bunnell|Bunnell, T.]]
 > **品牌整合、数字互联与学习者话语共同搭建意识框架** 尽管[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）学校在全球分布不均且多数学校仅开设单一项目，IB 自 1999 年以来的战略规划推动了视觉标识统一、在线课程与虚拟社群建设、全球社区主题联动以及校友协会筹建。与此同时，学习者特征（[[IB Learner Profile]]）以十项人文特质构成日常教学与评价的共享话语，使分散于各国的 IB 学习者逐渐意识到彼此共享的背景、特质与全球归属，从而具备从自在阶级迈向自为阶级的潜在制度条件。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---

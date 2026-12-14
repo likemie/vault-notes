@@ -9,7 +9,7 @@ aliases:
 summary: "日本比较教育学者黑田一雄提出的跨国高等教育区域整合概念，用于概括非西方多元异质区域在推进跨国高等教育衔接时所采取的包容性合作范式；该模式与欧洲高等教育区消除体制分歧的“熔炉式协调”形成鲜明对照：马赛克式协调保留成员国的本土学制和教育主权，允许各国维持既有教育结构；各国通过自愿对标的转换接口、学分互认网络与资历元框架，逐步寻找教育体系的共同之处与衔接方式，形如形态色彩各异但拼合有序的马赛克整体图景。"
 type: concept
 domain: "comparative-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Regionness]]"
   - "[[The Strength of Weak Ties]]"
   - "[[ASEAN Way]]"
+  - "[[Principle of Non-Interference]]"
   - "[[Normative Power Europe]]"
 related_theories:
   - "[[Discursive Institutionalism]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-19
-updated: 2026-11-20
+updated: 2026-12-14
 ---
 
 ---
@@ -154,7 +155,7 @@ updated: 2026-11-20
 > | [[Regionness]] | 概念 | 马赛克式协调是推动东盟由自在区域向自为区域跨越的关键策略。 |
 > | [[State Educational Sovereignty]] | 概念 | 马赛克式协调赖以成立的核心前提与保护对象。 |
 > | [[The Strength of Weak Ties]] | 概念 | 维系马赛克式多元协商与接口转换的网络结构支撑。 |
-> | [[ASEAN Way]] | 概念 | 孕育马赛克协调中协商一致与不干涉原则的区域规范母体。 |
+> | [[ASEAN Way]] | 概念 | 孕育马赛克协调中协商一致与[[Principle of Non-Interference\|不干涉原则]]的区域规范母体。 |
 > | [[Normative Power Europe]] | 概念 | 马赛克协调所坚决抵制的熔炉式单向规制输出力量。 |
 > | [[Bologna Process]] | 政策事实 | 熔炉式趋同的典型代表与东盟马赛克模式的参照系。 |
 > | [[SEAMEO RIHED]] | 组织事实 | 率先引介协调概念并组织高教马赛克接口研发的区域专门机构。 |

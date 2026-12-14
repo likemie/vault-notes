@@ -7,7 +7,7 @@ aliases:
 summary: "大学生理解工作意义的三角图式结构，由地位保障与家庭责任、家国理想与社会价值、自我表达与个人兴趣三种文化逻辑及其竞争性张力构成。"
 type: concept
 domain: "sociology-of-education"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[Champ]]"
   - "[[Discourse]]"
+  - "[[Multiculturalism]]"
   - "[[Continuous Doctoral Training]]"
   - "[[Symbolic Boundary]]"
   - "[[Success Criteria]]"
@@ -30,6 +31,7 @@ related_concepts:
   - "[[Value Conformist Mode]]"
   - "[[Lost Mode]]"
   - "[[Opportunist Mode]]"
+  - "[[Instrumental Rationality]]"
 related_theories:
   - "[[Culture as Toolkit]]"
   - "[[Rational Action Theory]]"
@@ -46,7 +48,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-09
-updated: 2026-11-17
+updated: 2026-12-14
 ---
 
 ---
@@ -122,7 +124,7 @@ updated: 2026-11-17
 
 ---
 
-> [!concept-proposition] 命题一｜名校大学生的工作意义建构由家庭、高校与市场平行生产的多元文化图式竞争塑造
+> [!concept-proposition] 命题一｜名校大学生的工作意义建构由家庭、高校与市场平行生产的[[Multiculturalism|多元文化]]图式竞争塑造
 > **制度场域与文化图式多元性** 探讨不同制度主体如何向同一群体注入异质价值逻辑，确立现代青年工作观念的复合性与内在张力。
 
 > [!claim] Zheng, Y.
@@ -189,7 +191,7 @@ updated: 2026-11-17
 > | [[Self-Driven Mode]] | 概念 | 自主驱动模式，高策略能力与强价值信念结合，以前瞻性方向导引方式调用三角图式。 |
 > | [[Value Conformist Mode]] | 概念 | 价值归顺模式，笃信学校德育话语，将家国理想与家庭保障图式深度融合以追求体制内稳定。 |
 > | [[Lost Mode]] | 概念 | 迷失无从模式，受多重图式相互抵消与匮乏工具箱困扰，多借由结果合理化寻求心理自洽。 |
-> | [[Opportunist Mode]] | 概念 | 机会主义模式，侧重市场高薪与工具理性，暂缓或工具化处理终极意义图式。 |
+> | [[Opportunist Mode]] | 概念 | 机会主义模式，侧重市场高薪与[[Instrumental Rationality\|工具理性]]，暂缓或工具化处理终极意义图式。 |
 > | [[First-Generation College Student]] | 概念 | 第一代大学生，图式调用受家庭生存资源制约，主要沿地位保障与家国奉献主轴展开。 |
 > | [[Axial Coding]] | 方法 | 轴心编码，郑雅君归纳提取 216 处编码参考点以确立三大文化图式的质性分析方法。 |
 

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 15
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Positivism]]"
   - "[[Engineering Mindset]]"
+  - "[[American Exceptionalism]]"
   - "[[Social Deafness]]"
   - "[[Technological Republic]]"
   - "[[Document]]"
@@ -34,6 +35,7 @@ related_theories:
   - "[[Organizational Culture]]"
 related_persons:
   - "[[Stanley Milgram]]"
+  - "[[Christian Wolff]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
 related_facts:
@@ -46,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-02
+updated: 2026-12-14
 ---
 
 ---
@@ -106,7 +108,7 @@ updated: 2026-11-02
 > > [!axis] 从众的跨文化普遍性 vs 民主文化例外论
 > > 探讨在群体压力下盲从究竟是深植人类基因的普遍弱点，还是特定专制文化的产物。
 > >
-> > - **美国例外论预设** 二战后西方曾普遍认为美国个体主义文化能够天然免疫于极权从众。
+> > - **[[American Exceptionalism|美国例外论]]预设** 二战后西方曾普遍认为美国个体主义文化能够天然免疫于极权从众。
 > > - **阿施与格鲁伯的实证结论** 哥伦比亚大学心理学家霍华德·格鲁伯指出，阿施实验无可辩驳地证实“从众是跨国界与跨文化的普遍弱点”，美国社会同样脆弱。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch12|(Karp & Zamiska, 2025, pp. 136–137)]]
 >
 > > [!axis] 部落从众适应性 vs 现代前沿创新颠覆性
@@ -118,7 +120,7 @@ updated: 2026-11-02
 ---
 
 > [!actor-grid] 学术传承与关联网络
-> - **师承与渊源** 马克斯·韦特海默（Max Wertheimer）、沃尔夫冈·寇勒（Wolfgang Köhler）等格式塔心理学先驱。
+> - **师承与渊源** 马克斯·韦特海默（Max Wertheimer）、[[Christian Wolff|沃尔夫]]冈·寇勒（Wolfgang Köhler）等格式塔心理学先驱。
 > - **学生与学派** 斯坦利·[[Stanley Milgram|米尔格拉姆]]（[[Stanley Milgram]]）、霍华德·格鲁伯（Howard Gruber）。
 > - **理论对话与应用** [[Alexander Karp|亚历山大·卡普]]（Alexander Karp）与[[Nicholas Zamiska|尼古拉斯·扎米斯卡]]（Nicholas Zamiska）在《[[Technological Republic|技术共和国]]》中将阿施实验对群体压力的剖析转化为科技初创企业反从众文化与[[Social Deafness|社交失聪]]的微观理论支柱。
 

@@ -11,9 +11,9 @@ subtype: program
 region: eu
 fact_region: "eu"
 fact_kind: "program"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 31
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "1990–2013"
 initiator_organization: "欧洲联盟委员会（European Commission）"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Social Imaginary]]"
   - "[[Mutual Learning]]"
   - "[[Student Mobility]]"
+  - "[[Multiculturalism]]"
   - "[[Lifelong Learning]]"
   - "[[Commensuration]]"
   - "[[Transnational Education]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Further Education]]"
   - "[[Geopolitics]]"
   - "[[European Education Space]]"
+  - "[[Educational Space]]"
   - "[[Teacher Mobility]]"
   - "[[Discourse]]"
 related_theories:
@@ -64,7 +66,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-10
-updated: 2026-12-01
+updated: 2026-12-14
 ---
 
 ---
@@ -91,7 +93,7 @@ updated: 2026-12-01
 > - **[[University-Industry Collaboration|产学合作]]与[[Employability|就业能力]]挂钩** 推动伙伴国大学与当地企业、行业协会合作，改革脱离生产实际的传统专业，增强毕业生面对市场经济的就业胜任力。
 
 > [!citation-card] [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] 论 TEMPUS 项目中的空间治理与[[Social Imaginary|社会想象]]
-> 天普计划专门面向欧盟与东欧、西巴尔干、中东及北非伙伴国之间的高等教育机动性，拓展了这种跨国现代化与[[Mutual Learning|相互学习]]工程，有效巩固了将“流动性”（Mobility）与围绕参与式网络构筑的“欧洲社会想象”（European Social Imaginary）深度绑定的制度联系。当前在欧洲作为教育政策核心问题的“[[Student Mobility|学生流动]]”，与身份认同建构紧密缠绕在一起，它将个体的物理位移、灵活性以及多元文化素养，规范化为享有完全权利公民的法定资质。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 362–363)]]
+> 天普计划专门面向欧盟与东欧、西巴尔干、中东及北非伙伴国之间的高等教育机动性，拓展了这种跨国现代化与[[Mutual Learning|相互学习]]工程，有效巩固了将“流动性”（Mobility）与围绕参与式网络构筑的“欧洲社会想象”（European Social Imaginary）深度绑定的制度联系。当前在欧洲作为教育政策核心问题的“[[Student Mobility|学生流动]]”，与身份认同建构紧密缠绕在一起，它将个体的物理位移、灵活性以及[[Multiculturalism|多元文化]]素养，规范化为享有完全权利公民的法定资质。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 362–363)]]
 >
 > *Tempus, explicitly directed at higher education mobility between the EU and partner countries in eastern Europe, the western Balkans, the Middle East and north Africa, extended this modernization/mutual-learning project... consolidating the institutional link between 'mobility' and a 'European social imaginary' conceived around participatory networks... It is simply to note how student mobility as a contemporary educational policy concern in Europe is entangled with identity building that makes physical movement, flexibility and multicultural literacy the prerequisites of enfranchised citizenship.*
 
@@ -157,7 +159,7 @@ updated: 2026-12-01
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[European Education Space]] | 概念 | TEMPUS 是欧盟向非成员国辐射构建欧洲教育空间与社会想象的核心政策工具。 |
+> | [[European Education Space]] | 概念 | TEMPUS 是欧盟向非成员国辐射构建欧洲[[Educational Space\|教育空间]]与社会想象的核心政策工具。 |
 > | [[Student Mobility]] | 概念 | TEMPUS 将精英大学生的跨国流动塑造为欧洲公民资本与就业能力的典范。 |
 > | [[Teacher Mobility]] | 概念 | 伙伴国高校骨干师资赴西欧大学进修与联合教研的机制载体。 |
 > | [[Spatial Governmentality]] | 理论 | 透视 TEMPUS 如何通过空间划界、流动调控与外围排斥对人口实施[[Governing at a Distance\|远距治理]]的分析理论。 |

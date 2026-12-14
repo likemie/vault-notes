@@ -9,9 +9,9 @@ aliases:
 summary: "20世纪末兴起于英美澳等国的公共治理与教育改革运动，主张以因果推断量化证据识别有效干预，依托法定知识中介组织转化证据，重塑公共财政配置与专业实践。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 67
-related_level: 6
-related_stars: "💎💎"
+related_count: 72
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/educational-policy-reform
@@ -21,6 +21,7 @@ tags:
   - policy-borrowing
 related_concepts:
   - "[[Evidence-Based Reform]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Causality]]"
   - "[[Paradigm]]"
   - "[[Educational Brokerage Agency]]"
@@ -38,22 +39,20 @@ related_concepts:
   - "[[Return on Investment]]"
   - "[[Research-Practice Gap]]"
   - "[[Publication Bias]]"
-  - "[[Output-Oriented Governance]]"
-  - "[[Internal Validity]]"
-  - "[[Formative Assessment]]"
-  - "[[Disciplina and Doctrina]]"
-  - "[[Interaction Effect]]"
+  - "[[Social Class]]"
   - "[[Public Value]]"
+  - "[[Output-Oriented Governance]]"
+  - "[[Interaction Effect]]"
   - "[[New Public Management]]"
   - "[[Evidence Standards]]"
   - "[[Heterogeneity]]"
   - "[[Cognitive Deskilling]]"
   - "[[Visible Learning]]"
   - "[[Direct Instruction]]"
+  - "[[Variable]]"
   - "[[Operationalization]]"
-  - "[[Realism in International Relations]]"
-  - "[[Teacher Professional Agency]]"
   - "[[Whole-School Improvement]]"
+  - "[[Teacher Professional Agency]]"
 related_theories:
   - "[[Realist Evaluation]]"
   - "[[Growth Mindset]]"
@@ -66,7 +65,10 @@ related_methods:
   - "[[Research Synthesis]]"
   - "[[Meta-meta-analysis]]"
   - "[[Multi-Arm Trial]]"
+  - "[[Ethnography]]"
   - "[[Factorial Design]]"
+  - "[[Random Assignment]]"
+  - "[[Black Box RCTs]]"
   - "[[Moderator Analysis]]"
 related_instruments:
   - "[[EEF Padlock Security Rating]]"
@@ -80,9 +82,10 @@ related_facts:
   - "[[Research Schools Network]]"
   - "[[What Works Network]]"
   - "[[No Child Left Behind Act 2001]]"
-  - "[[National Pupil Database]]"
   - "[[Every Student Succeeds Act]]"
+  - "[[Comprehensive School Reform Program]]"
   - "[[Education Sciences Reform Act 2002]]"
+  - "[[United States Department of Education]]"
   - "[[Department for Education]]"
 related_persons:
   - "[[Gert Biesta]]"
@@ -90,19 +93,21 @@ related_persons:
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Skourdoumbis_2024_AER]]"
+  - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
-  - "[[Argument_Wadhwa_2024_RER]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
+  - "[[Argument_Berliner_2002_ER]]"
+  - "[[Argument_Wadhwa_2024_RER]]"
 confidence: high
 status: active
 created: 2026-06-06
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
 
 > [!def] What Works Movement
-> **“什么有效”运动（What Works Movement）**，亦称**循证改革运动（[[Evidence-Based Reform]] Movement）**，发轫于 1990 年代末英美公共管理改革浪潮，是指主张将循证医学的[[Causality\|因果推断]]原则与实验[[Paradigm\|范式]]引入社会和教育政策领域，以[[Randomised Controlled Trials\|随机对照试验]]（RCT）和高质量[[Quasi-Experimental Designs\|准实验设计]]为黄金评估准则，系统识别并推广“已被科学实证证明真正有效”的干预方案，同时依托法定设立的[[Educational Brokerage Agency\|知识中介机构]]推动研究证据向政策问责、财政采购与教学实践转化的跨国治理运动（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 47–48]]；[[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, pp. 1–4]]）。
+> **“什么有效”运动（What Works Movement）**，亦称**循证改革运动（[[Evidence-Based Reform]] Movement）**，发轫于 1990 年代末英美公共管理改革浪潮，是指主张将[[Evidence-Based Medicine|循证医学]]的[[Causality\|因果推断]]原则与实验[[Paradigm\|范式]]引入社会和教育政策领域，以[[Randomised Controlled Trials\|随机对照试验]]（RCT）和高质量[[Quasi-Experimental Designs\|准实验设计]]为黄金评估准则，系统识别并推广“已被科学实证证明真正有效”的干预方案，同时依托法定设立的[[Educational Brokerage Agency\|知识中介机构]]推动研究证据向政策问责、财政采购与教学实践转化的跨国治理运动（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 47–48]]；[[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, pp. 1–4]]）。
 
 > [!concept-lens|notitle] 治理与[[Epistemology|认识论]]透镜
 > - **制度含义** 重塑公共教育财政的拨款与采购逻辑，要求干预方案必须具备[[Counterfactual|反事实]]因果证据支持，消除盲目跟风与意识形态游说。
@@ -162,7 +167,7 @@ updated: 2026-12-07
 > **政策正当性与[[Causality\|因果推断]]** 循证运动主张，公共教育开支不应依附于政治偏好或未经检验的商业炒作，[[Counterfactual\|反事实]]因果设计是评估干预成效与保障[[Return on Investment\|投资回报]]的伦理基石。
 
 > [!claim] [[Argument_Slavin_2002_ER|Slavin (2002)]]; [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]]
-> **循证标准的法定化、独立共识面板与非零和科研资助** 早在 1998 至 2002 年美国联邦政策转向初期，[[Argument_Slavin_2002_ER|Slavin (2002)]] 即指出，尽管联邦经费开始与实效证据挂钩，但循证政策运动的前景并不确定，反对者常借正常学术分歧渲染专家意见不一；为此必须常设多元视角的独立共识审查委员会（如国家阅读专家小组）将证据转化为公共共识，同时应用实验赢得的政策信誉将触发科研资助的上升螺旋，使相关、描述与民族志等基础研究共同受益（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 15, 19–20]]）。此后，将严密科学研究证据写入《不让一个孩子掉队法》（[[No Child Left Behind Act 2001|NCLB]]）及《每一个学生成功法》（[[Every Student Succeeds Act|ESSA]]），使高安全等级因果证据与最高阶联邦资金直接挂钩，推动教育研发转向扎实实证迭代（[[Argument_Slavin_2019_EducPsychol|Slavin, 2019, pp. 175–178]]）。
+> **循证标准的法定化、独立共识面板与非零和科研资助** 早在 1998 至 2002 年美国联邦政策转向初期，[[Argument_Slavin_2002_ER|Slavin (2002)]] 即指出，尽管联邦经费开始与实效证据挂钩，但循证政策运动的前景并不确定，反对者常借正常学术分歧渲染专家意见不一；为此必须常设多元视角的独立共识审查委员会（如国家阅读专家小组）将证据转化为公共共识，同时应用实验赢得的政策信誉将触发科研资助的上升螺旋，使相关、描述与[[Ethnography|民族志]]等基础研究共同受益（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 15, 19–20]]）。此后，将严密科学研究证据写入《不让一个孩子掉队法》（[[No Child Left Behind Act 2001|NCLB]]）及《[[Every Student Succeeds Act|每一个学生成功法]]》（[[Every Student Succeeds Act|ESSA]]），使高安全等级因果证据与最高阶联邦资金直接挂钩，推动教育研发转向扎实实证迭代（[[Argument_Slavin_2019_EducPsychol|Slavin, 2019, pp. 175–178]]）。
 
 ---
 
@@ -186,7 +191,7 @@ updated: 2026-12-07
 > **批判视角与专业生态** 批评者指出，将循证运动推向极致可能导致医学隐喻的过度简化，并为大型私人慈善资本与咨询公司提供控制学校的合法性遮羞布。
 
 > [!claim] [[Argument_Skourdoumbis_2024_AER\|Skourdoumbis and Rowe (2024)]]
-> **权力重构与专业自主权削弱** 循证中介机构（如澳大利亚 [[Australian Education Research Organisation\|AERO]]、美国商业清算所）往往与特定慈善资本或智库深度绑定，以客观科学为幌子推行高度规训的教学法配方（如窄化的显性教学）。这种自上而下的证据治理忽视了学校的复杂社会阶级情境，将教学窄化为可标准化的流水线行为，系统剥夺了一线教师依据具体学生动态行使[[Professional Judgment\|专业判断]]的合法性（[[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, pp. 1–6]]）。
+> **权力重构与专业自主权削弱** 循证中介机构（如澳大利亚 [[Australian Education Research Organisation\|AERO]]、美国商业清算所）往往与特定慈善资本或智库深度绑定，以客观科学为幌子推行高度规训的教学法配方（如窄化的显性教学）。这种自上而下的证据治理忽视了学校的复杂[[Social Class|社会阶级]]情境，将教学窄化为可标准化的流水线行为，系统剥夺了一线教师依据具体学生动态行使[[Professional Judgment\|专业判断]]的合法性（[[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, pp. 1–6]]）。
 
 ---
 
@@ -195,8 +200,8 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **政策正当性与非零和资助命题** | 公共拨款须以因果证据为依归，配套独立共识审查并带动全领域科研资助扩张 | 联邦教育立法、科研资助分配与公共采购治理 | [[Argument_Slavin_2002_ER\|Slavin (2002)]]; [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] |
 > | **中介独立性与双向转化命题** | 知识中介机构通过切断利益关联与通俗转译平衡科学严谨性与基层实用性 | 国家级教育中介组织设计、三方评估协议与工具包建设 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
-> | **证明无效的公共价值命题** | 识别流行干预在常态教学高基线下的微弱净效应，遏制公共财政盲目消耗 | 大规模学校现场试验、常态教学基线重估与财政节约 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
-> | **技术理性与专业自主权张力命题** | 批判去情境化循证规训与私人资本合谋对教师专业判断力的结构性削弱 | 教师专业发展、国家督导标准与循证治理批判分析 | [[Argument_Skourdoumbis_2024_AER\|Skourdoumbis and Rowe (2024)]] |
+> | **证明无效的[[Public Value\|公共价值]]命题** | 识别流行干预在常态教学高基线下的微弱净效应，遏制公共财政盲目消耗 | 大规模学校现场试验、常态教学基线重估与财政节约 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
+> | **技术理性与专业自主权张力命题** | 批判去情境化循证规训与私人资本合谋对教师专业判断力的结构性削弱 | 教师专业发展、国家督导标准与[[Output-Oriented Governance\|循证治理]]批判分析 | [[Argument_Skourdoumbis_2024_AER\|Skourdoumbis and Rowe (2024)]] |
 
 ---
 
@@ -212,8 +217,8 @@ updated: 2026-12-07
 
 > [!dev-timeline] 概念演变
 > - **1990 年代末 — [[New Public Management|新公共管理]]与布莱尔政权倡议** 英美兴起新公共管理思潮，英国工党政府提出“重要在于何者有效”（What matters is what works），倡导基于实证的现代化决策。
-> - **1998 年 — 美国综合学校改革项目（CSR）首次将联邦经费与证据挂钩** 国会拨款 1.5 亿美元（至 2001 年增至 3.1 亿美元）资助学校采用经证实的综合改革模型，开启联邦教育拨款绑定实证证据的先河（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 15]]）。
-> - **2001–2002 年 — 美国联邦法律制度化突破** 美国通过《不让一个孩子掉队法》（NCLB 2001）与《[[Education Sciences Reform Act 2002|教育科学改革法]]案》（ESRA 2002），创设[[Institute of Education Sciences|教育科学研究院]]（IES）与有效干预清算中心（[[What Works Clearinghouse|WWC]]）；美国教育部 2002–2007 年战略规划提出到 2004 年将 75% 因果研究转为随机分配（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 16]]）。
+> - **1998 年 — 美国[[Comprehensive School Reform Program|综合学校改革项目]]（CSR）首次将联邦经费与证据挂钩** 国会拨款 1.5 亿美元（至 2001 年增至 3.1 亿美元）资助学校采用经证实的综合改革模型，开启联邦教育拨款绑定实证证据的先河（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 15]]）。
+> - **2001–2002 年 — 美国联邦法律制度化突破** 美国通过《不让一个孩子掉队法》（NCLB 2001）与《[[Education Sciences Reform Act 2002|教育科学改革法]]案》（ESRA 2002），创设[[Institute of Education Sciences|教育科学研究院]]（IES）与有效干预清算中心（[[What Works Clearinghouse|WWC]]）；[[United States Department of Education|美国教育部]] 2002–2007 年战略规划提出到 2004 年将 75% 因果研究转为[[Random Assignment|随机分配]]（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 16]]）。
 > - **2011 年 — 英国[[Education Endowment Foundation|教育捐赠基金会]]（EEF）创立** [[Department for Education|英国教育部]]拨款 1.25 亿英镑注资设立 EEF，开启国家尺度的大规模学校[[Randomised Controlled Trials|随机对照试验]]资助时代。
 > - **2013 年 — 英国 [[What Works Network]] 国家网络成立** 英国将循证中介扩展至医疗、警务、老龄化及地方经济等领域，建立覆盖 2,500 亿英镑公共支出的国家中介网络（White, 2019）。
 > - **2015 年 — 美国 [[Every Student Succeeds Act|ESSA]] 法案确立四级证据层级** 《每一个学生成功法》（ESSA）以法律条文明确了由强到弱的四级[[Evidence Standards|证据标准]]，将联邦基金划拨与循证等级刚性挂钩。
@@ -236,7 +241,7 @@ updated: 2026-12-07
 > [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Slavin_2002_ER\|Slavin (2002, p. 15)]] | 1998–2002 年美国联邦 CSR 计划 2,665 项拨款（覆盖逾 2,600 所学校） | 政策拨款与证据评级交叉统计 | 按证据等级划分的联邦拨款流向占比 | 仅 20.8% 流向强证据模型，16.0% 流向有前景或边缘效果模型，63.2% 流向混合、无研究或自创模型 | — | 揭示早期联邦循证政策在州级评审自由裁量下的显著落实落差 |
 > | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021, pp. 47–56)]] | 英国 [[Education Endowment Foundation\|EEF]] 十年资助逾 200 项现场试验（动员全英 50% 以上中小学，逾 160 万名学生） | 国家级独立试验项目库统计与结果汇总 | 商业干预中位效应量与安全评级达标率 | 商业干预中位效应量仅 $d = 0.06$；85% 试验获 3 把及以上安全挂锁；覆盖公共支出逾 2,500 亿英镑的英国 [[What Works Network]] | — | 反映常态教学高基线下大规模干预的微弱净增收益，凸显公开无效报告的财政价值 |
@@ -254,7 +259,7 @@ updated: 2026-12-07
 > | [[Evidence Standards]] | 概念 | 证据标准为中介机构筛选、评级与推广干预提供了[[Operationalization\|操作化]]尺规。 |
 > | [[Evaluator Independence]] | 概念 | 评估者独立性是该运动破除研发者自利、捍卫公信力的核心制度安全阀。 |
 > | [[Visible Learning]] | 概念 | 将“什么有效”推向 $d=0.40$“什么最有效”门槛的二阶元分析标志性框架，暴露未加权汇总与跳过异质性检验的算法脆弱性。 |
-> | [[Realist Evaluation]] | 理论 | 现实主义评估为运动打破粗放黑箱试验、迈向作用机制分析提供了方法论出口。 |
+> | [[Realist Evaluation]] | 理论 | 现实主义评估为运动打破粗放[[Black Box RCTs\|黑箱试验]]、迈向作用机制分析提供了方法论出口。 |
 > | [[Randomised Controlled Trials]] | 方法 | RCT 作为[[Causality\|因果推断]]能力最高的设计，构成了该运动确立证据等级的技术基石。 |
 > | [[Moderator Analysis]] | 方法 | 区分严格 RCT 疗效证明与多情境探索性综合，界定“什么有效”推进至“什么最有效”时的调节分析条件（[[Argument_Pant_2014_VisibleEvidence\|Pant, 2014]]）。 |
 

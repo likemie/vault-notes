@@ -5,7 +5,7 @@ summary: "分析叙述者兼为中心人物的第一人称生命故事，以时�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 4
+method_related_count: 6
 method_related_level: 0
 method_related_stars: "☆"
 method_related_color: "#dbeafe"
@@ -13,7 +13,9 @@ cssclasses:
   - method-manual
 tags: [method/qualitative, narrative, life-history, data-analysis]
 related_concepts:
+  - "[[Personal Myth]]"
   - "[[Unit of Analysis]]"
+  - "[[Social Class]]"
   - "[[Boarding Schools]]"
 related_methods:
   - "[[Narrative Analysis]]"
@@ -22,14 +24,14 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-07
-updated: 2026-10-29
+updated: 2026-12-14
 ---
 
 > [!def] Autobiographical Analysis
 > 自传分析（Autobiographical Analysis）以叙述者同时为故事中心人物的第一人称叙事为对象，分析事件选择、时间组织、个人意义与语言表达。自传兼具主观与客观、回顾与反身的性质；它可以在个人、文化、人际、意识形态和语言层面被解读。这里将其作为 [[Narrative Analysis|叙事分析]] 的具体进路。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31|(Cohen et al., 2011, §31.4)]]
 
 > [!method-scope] 方法范围
-> - **研究对象** 第一人称自传、职业经历与生命故事。
+> - **研究对象** 第一人称自传、职业经历与[[Personal Myth|生命故事]]。
 > - **问题类型** 叙述者怎样赋予事件意义、呈现自己和他人，以及个人经历怎样与制度情境相联系。
 > - **[[Unit of Analysis|分析单位]]** 完整自传、关键事件、转折点及具有前后联系的语言线索。
 > - **输出形式** 有文本依据的主题与叙事结构解释，并呈现替代读法。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31|(Cohen et al., 2011, §31.4)]]
@@ -53,7 +55,7 @@ updated: 2026-10-29
 > 2. **追踪主题** 检视希望、成就、失落、控制和自我实现等主题如何随事件变化。
 > 3. **分析语言** 查看主动与被动语态、情绪状态动词、代词、评价词和隐喻的有无。
 > 4. **检查立场** 判断自我呈现与他人呈现是否不对称，辨认谁的声音或经验被省略。
-> 5. **并列读法** 比较个人控制、工作困境、教师教育、支持制度和社会阶级等读法，说明哪些背景未知。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31|(Cohen et al., 2011, §31.4)]]
+> 5. **并列读法** 比较个人控制、工作困境、教师教育、支持制度和[[Social Class|社会阶级]]等读法，说明哪些背景未知。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31|(Cohen et al., 2011, §31.4)]]
 
 ---
 

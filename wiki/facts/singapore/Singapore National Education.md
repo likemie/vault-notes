@@ -12,9 +12,9 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 22
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[Singapore Ministry of Education]]"
 tags:
@@ -26,8 +26,11 @@ tags:
   - theme/educational-governance
 related_concepts:
   - "[[International Schools]]"
+  - "[[Multiculturalism]]"
   - "[[Creativity]]"
+  - "[[Global Perspectives]]"
   - "[[Bilingual Education Policy]]"
+  - "[[Brain Drain]]"
   - "[[Service Learning]]"
   - "[[Critical Thinking]]"
   - "[[Epistemology]]"
@@ -53,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -61,7 +64,7 @@ updated: 2026-11-19
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 1997 年 5 月 17 日由时任副总理李显龙（Lee Hsien Loong）在教师公会演讲中正式宣布启动，由[[Singapore Ministry of Education|新加坡教育部]]（Ministry of Education, [[Ministry of Education of the People's Republic of China|MOE]]）负责统筹实施。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 60–61)]]
 > - **适用地区 / 对象** 新加坡全国公立中小学、初级学院、[[Independent Schools Initiative|独立学校]]、专科特色学校以及获准在本土办学的私立中学和[[International Schools|国际学校]]，全员覆盖小学至高中各学段学生。
-> - **问题背景** 1990 年代起全球化与互联网普及加速了新加坡人与全球劳动力市场的接轨，年轻一代普遍展现出熟练的英语技能与高度的国际流动意愿，导致对本土历史记忆淡薄、国家归属感弱化；与此同时东南亚区域内宗教与族群极端张力上升，多元文化小国的生存与社会凝聚面临严峻考验。
+> - **问题背景** 1990 年代起全球化与互联网普及加速了新加坡人与全球劳动力市场的接轨，年轻一代普遍展现出熟练的英语技能与高度的国际流动意愿，导致对本土历史记忆淡薄、国家归属感弱化；与此同时东南亚区域内宗教与族群极端张力上升，[[Multiculturalism|多元文化]]小国的生存与社会凝聚面临严峻考验。
 > - **制度位置** 与批判性[[Creativity|创造性思维]]、教育资讯科技总蓝图及行政卓越并列，共同构成 1997 年“[[Thinking Schools, Learning Nation|思考型学校，学习型国家]]”（TSLN）宏观纲领的四大核心战略支柱。
 
 ---
@@ -70,13 +73,13 @@ updated: 2026-11-19
 > 政策通过将国家生存脆弱性、多元族群和谐及国家建设奋斗史系统嵌入学校正规课程与课外浸润活动，引导年轻一代深刻理解新加坡独特的国情现实与发展限制，树立对国家的忠诚与集体归属感。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 58–61)]]
 
 > [!policy-design] 政策设计
-> - **政策目标** 塑造兼具全球视野与深厚本土根基的新加坡公民，将新加坡建设为青年心目中无可替代的“最美好家园”（Best Home），筑牢应对外部经济地缘危机的社会防线。
+> - **政策目标** 塑造兼具[[Global Perspectives|全球视野]]与深厚本土根基的新加坡公民，将新加坡建设为青年心目中无可替代的“最美好家园”（Best Home），筑牢应对外部经济地缘危机的社会防线。
 > - **适用对象** 全体在校青少年学童及负责育人实践的中小学各学科教师。
 > - **政策工具** 设立全岛四大[[National Education|国民教育]]纪念日（全面防卫日、国际友谊日、种族和谐日、国庆日）；推行跨学科学术课程渗透（将国家历史与公民常识融入社会研究、历史、母语及文学课程）；实行强制性社区参与计划（Community Involvement Programme, [[Complex Instruction Programme|CIP]]）；组织高年级国民教育营与历史遗迹研学。
 > - **约束机制** 无论学校属于公办、独立还是私立性质，均必须无条件推行国民教育课程与[[Bilingual Education Policy|双语政策]]，新加坡籍学生占比不得低于 50%，以此维系公民培育的制度底线。
 
 > [!citation-card] 全球化冲击下的公民认同保卫战
-> [[Saravanan Gopinathan|高平纳坦]]深入指出，从某些层面看，国民教育延续了自 1960 年代中期以来对年轻一代进行社会化塑造的持续努力，其主要目标是强化国家认同。但在此次改革中尤为引人瞩目的是，政策制定者敏锐认识到全球化以及变革中的经济机遇正在削弱年轻一代新加坡人的忠诚与情感依附。年轻一代日益意识到全球学习与就业机会的广阔，新加坡的经济战略也在推动本地企业向区域拓展；良好的英语基础和勤奋声誉使新加坡人成为备受欢迎的学生与雇员。面对这种人才流失风险，国家的回应是通过国民教育推行课内与课外浸润活动，使年轻人对新加坡的国家需求、生存关切与发展潜能保持敏感，使新加坡成为他们心中的最美好家园。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, p. 61)]]
+> [[Saravanan Gopinathan|高平纳坦]]深入指出，从某些层面看，国民教育延续了自 1960 年代中期以来对年轻一代进行社会化塑造的持续努力，其主要目标是强化国家认同。但在此次改革中尤为引人瞩目的是，政策制定者敏锐认识到全球化以及变革中的经济机遇正在削弱年轻一代新加坡人的忠诚与情感依附。年轻一代日益意识到全球学习与就业机会的广阔，新加坡的经济战略也在推动本地企业向区域拓展；良好的英语基础和勤奋声誉使新加坡人成为备受欢迎的学生与雇员。面对这种[[Brain Drain|人才流失]]风险，国家的回应是通过国民教育推行课内与课外浸润活动，使年轻人对新加坡的国家需求、生存关切与发展潜能保持敏感，使新加坡成为他们心中的最美好家园。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, p. 61)]]
 >
 > *National education is in some ways a continuation of efforts since the mid 1960s to socialise the younger generation of Singaporeans and its main goal is to strengthen identification with the nation. What is striking in the present effort is the recognition that globalisation and the opportunities provided in a changing economy will strain the loyalties and attachments of young Singaporeans. The younger generation is increasingly aware of growing global learning and employment opportunities... The response via national education is the introduction of activities, both curricular and non-curricular, to sensitise young Singaporeans to Singapore's national needs, concerns and possibilities, to make Singapore their 'best home'.*
 

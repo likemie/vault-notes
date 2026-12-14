@@ -5,9 +5,9 @@ aliases:
 summary: "跨越单一国家教育边界组织人员、共同生活、课程、评价与资格承认的教育实践和制度。既包含以跨文化理解为目的的教育计划，也包含全球化推动的流动市场扩张，以及当代发展型国家依托地缘战略资助推进南南合作的新型治理形态。"
 type: concept
 domain: "higher-education"
-related_count: 85
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 90
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - concept/higher-education
@@ -37,6 +37,8 @@ related_concepts:
   - "[[General Education]]"
   - "[[Theory of Knowledge]]"
   - "[[Reliability]]"
+  - "[[Pragmatic Paradigm]]"
+  - "[[Class Consciousness]]"
   - "[[Educational Multilateralism]]"
   - "[[Neoliberalism]]"
   - "[[Structural Adjustment Programs]]"
@@ -54,11 +56,12 @@ related_concepts:
   - "[[Quick and Dirty Evaluation]]"
   - "[[Quasi-market]]"
   - "[[Competitiveness]]"
+  - "[[American Exceptionalism]]"
+  - "[[Multiculturalism]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Education Internationalization]]"
   - "[[Global Education]]"
   - "[[Alienation]]"
-  - "[[Pragmatic Paradigm]]"
 related_theories:
   - "[[Developmental State]]"
   - "[[International Education Ideology Framework]]"
@@ -73,6 +76,7 @@ related_persons:
 related_facts:
   - "[[Founding of the International Baccalaureate]]"
   - "[[PISA]]"
+  - "[[International Schools Association]]"
   - "[[UNESCO]]"
   - "[[World Bank]]"
   - "[[World Trade Organization]]"
@@ -96,6 +100,7 @@ related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch03]]"
   - "[[Argument_Peterson_1987_OpenCourt]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch08]]"
+  - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
   - "[[Argument_Qu_2024_IJED]]"
   - "[[Argument_Liu_2025_IndHE]]"
@@ -198,7 +203,7 @@ updated: 2026-12-14
 > **去国家化不等于文化中立** IB 所强调的开放心态和多角度思考仍可能预设西方教学方式，英语要求也会产生权力差异；反过来，西方课程框架可能忽视中国教育中知识学习与道德发展的结合。跨越国家边界因此不消除文化预设，只是使其在新的制度中重新组合。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 25–29)]]
 
 > [!claim] [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]]
-> **双主之役与双议程妥协** 国际教育同时面临实用主义经济诉求与理想主义和平使命的双重张力（Cambridge & Thompson, 2004; Simandiraki, 2005）。1998 年国际文凭组织与国际学校协会发起的和平导向国际教育体系项目仅吸引 15 国 22 所学校参与，说明纯粹理想主义难以形成规模；国际教育的大规模扩张依赖实用主义与理想主义的互补妥协，并可能在品牌统一与数字社群作用下催生跨国精英的[[Class Consciousness|阶级意识]]。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> **双主之役与双议程妥协** 国际教育同时面临[[Pragmatic Paradigm|实用主义]]经济诉求与理想主义和平使命的双重张力（Cambridge & Thompson, 2004; Simandiraki, 2005）。1998 年国际文凭组织与[[International Schools Association|国际学校协会]]发起的和平导向国际教育体系项目仅吸引 15 国 22 所学校参与，说明纯粹理想主义难以形成规模；国际教育的大规模扩张依赖实用主义与理想主义的互补妥协，并可能在品牌统一与数字社群作用下催生跨国精英的[[Class Consciousness|阶级意识]]。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---
 
@@ -266,7 +271,7 @@ updated: 2026-12-14
 > > - **发展型国家地缘战略资助论（[[Argument_Woo_2023_HEP|Woo, 2023]]）** 将国际教育视作推动南南合作、输出治理经验与培育技术友好的战略工具，但面临经济补贴不可持续与合作国基层社会反弹的制度风险。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 689–694)]]
 >
 > > [!axis] 民族国家竞争工具 vs 世界精神与跨文化对话载体
-> > - **民族国家实用竞争与本土排斥** 美国等民族国家主要出于新自由主义经济[[Competitiveness|竞争力]]与安全考量发展国际教育，同时本土保守势力以反美、违宪和美国例外为由抵制其世界公民与多元文化价值。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **民族国家实用竞争与本土排斥** 美国等民族国家主要出于新自由主义经济[[Competitiveness|竞争力]]与安全考量发展国际教育，同时本土保守势力以反美、违宪和[[American Exceptionalism|美国例外]]为由抵制其世界公民与[[Multiculturalism|多元文化]]价值。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > > - **世界精神对话与在地更新立场** 面对全球和平与生态危机，以 IB 为代表的国际教育可充当驮负世界精神的马背，与儒家传统及国家课程形成在地互动，推动国民教育更新出世界维度。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 > [!warning|limits] 适用局限

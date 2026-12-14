@@ -8,7 +8,7 @@ aliases:
 summary: "批判性教育政策社会学核心理论框架，由史蒂芬·鲍尔与桑德拉·泰勒等学者提出，批判将政策视为孤立封闭法规文本的传统实证主义产品观，主张将政策理解为在报告、协商、非正式熟人网络、文官默会经验与权力妥协中持续演化的动态互动流。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 25
+theory_related_count: 28
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Policy Network]]"
   - "[[Recontextualization]]"
+  - "[[Social Class]]"
   - "[[Policy Science in Comparative Education]]"
   - "[[Champ]]"
   - "[[Tacit Knowledge]]"
@@ -43,7 +44,9 @@ related_methods:
   - "[[Expert Interview]]"
 related_persons:
   - "[[Stephen Ball]]"
+  - "[[Charles Taylor]]"
   - "[[Pierre Bourdieu]]"
+  - "[[Karl Marx]]"
 related_facts:
   - "[[Danish Public School Reform]]"
 related_arguments:
@@ -51,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-09
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -68,9 +71,9 @@ updated: 2026-11-11
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 史蒂芬·鲍尔（[[Stephen Ball]]）在 1993 年发表《什么是政策？文本、轨迹与语意学》（*What is Policy? Texts, Trajectories and Toolboxes*）及 2017 年《教育政策与社会阶级》中系统建构；桑德拉·泰勒（Sandra Taylor）等人在 1997 年《教育政策与政治学》（*Educational Policy and the Politics of Change*）中深化发展。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 532–533)]]
+> - **提出者与原始文本** 史蒂芬·鲍尔（[[Stephen Ball]]）在 1993 年发表《什么是政策？文本、轨迹与语意学》（*What is Policy? Texts, Trajectories and Toolboxes*）及 2017 年《教育政策与[[Social Class|社会阶级]]》中系统建构；桑德拉·[[Charles Taylor|泰勒]]（Sandra Taylor）等人在 1997 年《教育政策与政治学》（*Educational Policy and the Politics of Change*）中深化发展。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 532–533)]]
 > - **原初问题** 传统主流[[Policy Science in Comparative Education|政策科学]]过度关注内阁法案的条款内容与实施合规率，将政策制定简化为从输入到输出的技术理性因果工程，无法解释政策准备黑箱中的权力摩擦与符号再生产。
-> - **理论资源与材料** 吸收福柯话语权力论、[[Pierre Bourdieu|布迪厄]][[Champ|场域]]理论以及新马克思主义批判国家理论，结合英国基础教育改革的深度[[Ethnography|民族志]]与政策档案追踪。
+> - **理论资源与材料** 吸收福柯话语权力论、[[Pierre Bourdieu|布迪厄]][[Champ|场域]]理论以及新[[Karl Marx|马克思]]主义批判国家理论，结合英国基础教育改革的深度[[Ethnography|民族志]]与政策档案追踪。
 > - **形成路径** 从将政策界定为具有强制效力的“文本”（Text），推进到揭示政策作为在实践中被持续表演、协商与阐释的“过程”（Process）与“实践”（Enactment）。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 532–533)]]
 
 ---

@@ -9,9 +9,9 @@ title: "Argument_Slethaug_2010_InternationalEducation"
 argument_key: "Argument_Slethaug_2010_InternationalEducation"
 argument_display_title: "Something happened while nobody was looking: The growth of international education and the Chinese learner"
 argument_kind: "book"
-argument_related_count: 18
-argument_related_level: 1
-argument_related_stars: "⭐"
+argument_related_count: 20
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
 book_title: International Education and the Chinese Learner
 citation: "Slethaug, G. (2010). Something happened while nobody was looking: The growth of international education and the Chinese learner. In J. Ryan & G. Slethaug (Eds.), International education and the Chinese learner (pp. 15–36). Hong Kong University Press."
@@ -33,7 +33,9 @@ related_concepts:
   - "[[International Schools]]"
   - "[[Scientific Literacy]]"
   - "[[Global Universities Rankings]]"
+  - "[[Multiculturalism]]"
   - "[[Rote Learning]]"
+  - "[[Intellectual Colonization]]"
   - "[[Operationalization]]"
 related_theories: []
 related_methods: []
@@ -51,7 +53,7 @@ sources:
 part_of: '[[Argument_Ryan_2010_HKUP]]'
 status: draft
 created: '2026-05-17'
-updated: 2026-12-12
+updated: 2026-12-14
 year: 2010
 doi: ""
 citation_aliases:
@@ -160,7 +162,7 @@ IB 的吸引力在于它声称**意识形态中立**——不绑定任何国家�
 
 > 例：英国/欧洲——巴斯大学国际教育中心、牛津布鲁克斯 OICEM、剑桥大学国际考试（国际教师证书）；美国——密歇根州立大学、恩迪科特学院、乔治梅森大学、佛蒙特国际培训学校。**就这么多**。对于一个服务 200 万+ 学生的产业来说，这个师资培养体系的规模微不足道。(pp.32–33)
 
-这意味着什么？Slethaug 的隐含结论是：**大多数国际学校的教师并未受过专门的国际教育训练**。他们带着自己国家的教学假设走进多元文化的课堂——旧的关于"[[Chinese Learner|中国学习者]]"（[[Rote Learning|死记硬背]]、被动、缺乏想象力）的刻板印象因此得以延续，"智识殖民主义"持续运作(p.33)。
+这意味着什么？Slethaug 的隐含结论是：**大多数国际学校的教师并未受过专门的国际教育训练**。他们带着自己国家的教学假设走进[[Multiculturalism|多元文化]]的课堂——旧的关于"[[Chinese Learner|中国学习者]]"（[[Rote Learning|死记硬背]]、被动、缺乏想象力）的刻板印象因此得以延续，"[[Intellectual Colonization|智识殖民]]主义"持续运作(p.33)。
 
 **这一步的逻辑功能** 这是论证的"所以呢"——整个国际教育大厦已经建起来了，但地基（师资）是空的。这直接导向全书的立意。
 

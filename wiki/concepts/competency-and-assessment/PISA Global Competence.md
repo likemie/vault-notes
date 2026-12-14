@@ -9,7 +9,7 @@ aliases:
 summary: "经合组织（OECD）在 PISA 2018 测评周期中确立的多维跨学科综合素养框架，评估青少年审视地方、全球和跨文化议题，理解与欣赏不同视角与世界观，与不同文化背景者进行开放、得体和有效互动，以及为了集体福祉与可持续发展采取行动的综合能力；由包含情境化认知任务的直接认知测验与学生背景问卷两部分组成，展现出从工具性劳动力技能向跨文化公民素养与全球社会责任的范式拓展，但也引发了学界关于西方价值观预设与量化治理的激烈争论。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,6 +24,7 @@ tags:
   - theme/global-citizenship
   - theme/intercultural-education
 related_concepts:
+  - "[[Multiculturalism]]"
   - "[[Transnational Education]]"
   - "[[Global Citizenship]]"
   - "[[International Understanding]]"
@@ -61,13 +62,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
 
 > [!concept-lens] 概念透镜
-> - **含义** 评估个体在相互依存的全球化世界中分析全球议题、理解多元文化视角、进行有效跨文化互动并采取负责任行动的多维综合能力框架。
+> - **含义** 评估个体在相互依存的全球化世界中分析全球议题、理解[[Multiculturalism|多元文化]]视角、进行有效跨文化互动并采取负责任行动的多维综合能力框架。
 > - **用途** 用于指导大规模[[Transnational Education|跨国教育]]评价从工具性学科技能向[[Global Citizenship|全球公民]]素养拓展，指导中小学跨学科课程研发与[[International Understanding|国际理解]]教育实践。
 > - **边界** 属于教育评价中的综合素养框架，不直接等同于单一[[Language Skills|语言能力]]或单纯的道德道德说教。
 

@@ -9,7 +9,7 @@ aliases:
 summary: "主流西方政治学与正统教育政策分析的基石国家范式，假定国家是超越生产关系与社会阶级结构的自主政治实体与中立裁判者，将公立教育界定为国家提供给全体公民的均质公共品，遭到马克思主义与批判教育政治社会学关于阶级霸权与资本积累矛盾的根本性解构"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 14
+theory_related_count: 15
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -34,6 +34,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Harry S. Truman]]"
+  - "[[Karl Marx]]"
   - "[[Paulo Freire]]"
 related_facts:
   - "[[OECD]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-11-11
 > > 争论聚焦于国家是否具备超越生产关系的独立性。
 > >
 > > - **自由[[Pluralism|多元主义]]学派（Dahl 等）** 坚称国家自主于经济基础，是多元精英互动的平台。
-> > - **批判政治经济学与马克思主义学派（Carnoy, 1992; Torres, 2007; [[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009]]）** 尖锐指出，自由多元主义假定彻底遮蔽了国家必须履行的“资本积累”与“政治合法化”双重矛盾职能；在外围资本主义社会中，所谓中立国家更是虚妄神话，国家不可避免地沦为地主买办阶级的掠夺性同盟（[[Conditioned State Theory|受限国家]]）。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 74, 78, 83)]]
+> > - **批判政治经济学与[[Karl Marx|马克思]]主义学派（Carnoy, 1992; Torres, 2007; [[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009]]）** 尖锐指出，自由多元主义假定彻底遮蔽了国家必须履行的“资本积累”与“政治合法化”双重矛盾职能；在外围资本主义社会中，所谓中立国家更是虚妄神话，国家不可避免地沦为地主买办阶级的掠夺性同盟（[[Conditioned State Theory|受限国家]]）。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 74, 78, 83)]]
 
 ---
 

@@ -46,6 +46,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Dual Frontier]]"
   - "[[Insider-Outsider Perspective in Comparative Education]]"
+  - "[[Multiculturalism]]"
   - "[[Educational Meliorism]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Policy Borrowing]]"
@@ -134,14 +135,14 @@ sources:
 part_of: "[[Cowen(Ed.)_2009_Springer]]"
 status: draft
 created: 2026-09-28
-updated: 2026-12-09
+updated: 2026-12-14
 subtype: book-chapter
 publication_type: book-chapter
 title: "Argument_Mitter_2009_Europe"
 argument_key: "Argument_Mitter_2009_Europe"
 argument_display_title: "Comparative Education in Europe"
 argument_kind: "book-chapter"
-argument_related_count: 106
+argument_related_count: 107
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -354,7 +355,7 @@ publisher: "Springer"
 > 聚焦民族国家边界、法定学制、国家课程标准与宏观教育立法，视国家为相对稳固的教育制度容器。（pp.87, 97）
 
 > [!line-b] 新兴跨文化教育实践进路
-> 聚焦多民族与移民社会的微观文化互动，致力于通过课程、教科书与教学改革改善多元文化社群的社会整合，兼具高度的政策导向与一线教学[[Educational Meliorism|改良主义]]诉求；德语区在经历 1980 年代两大学派的分道扬镳后，最终在世纪之交实现了比较教育学者与跨文化教育学者的重新合流。（pp.97–98）
+> 聚焦多民族与移民社会的微观文化互动，致力于通过课程、教科书与教学改革改善[[Multiculturalism|多元文化]]社群的社会整合，兼具高度的政策导向与一线教学[[Educational Meliorism|改良主义]]诉求；德语区在经历 1980 年代两大学派的分道扬镳后，最终在世纪之交实现了比较教育学者与跨文化教育学者的重新合流。（pp.97–98）
 
 在[[Disciplinary Institutionalization|学科制度化]]路径上，欧洲长期存在的德英双轨传统在当代全球跨学科网络中正走向历史性消解：（pp.97–98）
 

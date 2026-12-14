@@ -5,10 +5,10 @@ aliases:
 summary: "建立在并超越女性主义与同性恋研究的批判理论视角；将身份界定为相对于主导规范的反对性位置性而非先验本质，通过解构正常与越轨的权力分类体系，直接质询制度化规范并关注阶级、族裔与残障交织的差异政治。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 19
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 20
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 domain: "educational-philosophy"
 related_count: 5
 related_level: 0
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Performativity]]"
   - "[[Analytical Stance]]"
   - "[[Construct]]"
+  - "[[Social Class]]"
   - "[[Research Question]]"
   - "[[Unit of Analysis]]"
   - "[[School Bullying]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -84,7 +85,7 @@ updated: 2026-11-11
 > | **位置性（Positionality）** | 核心[[Construct\|构念]] | 将身份界定为相对于主导规范的反对立场，超越内在固有的生理或心理本质。 |
 > | **异性恋正统性（Heteronormativity）** | 分析重点 | 将男女二元对应与异性恋模式自然化、正统化并贬抑其他存在的隐性制度规范。 |
 > | **越轨与分类意识形态** | 权力机制 | 统治阶级通过设立“正常 vs 异常”的二元分类标签，实现对群体行为的社会规训与区隔。 |
-> | **交织性中介（Intersectionality）** | 分析维度 | 揭示性别与性取向压迫必然与社会阶级、族裔背景、肤色及残障等不平等相互渗透交织。 |
+> | **交织性中介（Intersectionality）** | 分析维度 | 揭示性别与性取向压迫必然与[[Social Class\|社会阶级]]、族裔背景、肤色及残障等不平等相互渗透交织。 |
 
 ---
 

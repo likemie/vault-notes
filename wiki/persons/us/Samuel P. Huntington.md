@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 8
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1927"
 died: "2008"
 lifespan: "1927–2008"
@@ -26,7 +26,10 @@ tags:
   - theme/political-order
 related_concepts:
   - "[[Geopolitics]]"
+  - "[[Multiculturalism]]"
   - "[[Paradigm]]"
+  - "[[Discourse]]"
+  - "[[International Baccalaureate]]"
   - "[[Determinism]]"
 related_theories:
   - "[[Clash of Civilizations]]"
@@ -37,7 +40,6 @@ related_facts:
   - "[[Huntington-Wallace Line]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07]]"
-  - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Peng_2023_TJE]]"
 confidence: high
 status: draft
@@ -49,7 +51,7 @@ updated: 2026-12-14
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国政治学家、哈佛大学阿尔伯特·J·韦瑟黑德三世大学讲席教授，曾任哈佛国际与地区事务研究所所长、美国政治学会主席。
-> - **核心角色** 提出冷战后全球[[Geopolitics|地缘政治]]重构的[[Clash of Civilizations|文明冲突论]]，并在晚年剖析美国盎格鲁新教核心认同遭遇多元文化与全球化冲击的危机。
+> - **核心角色** 提出冷战后全球[[Geopolitics|地缘政治]]重构的[[Clash of Civilizations|文明冲突论]]，并在晚年剖析美国盎格鲁新教核心认同遭遇[[Multiculturalism|多元文化]]与全球化冲击的危机。
 > - **代表贡献** 提出[[Clash of Civilizations|文明冲突论]]与[[Huntington-Wallace Line|亨廷顿-华莱士线]]，著有《变化社会中的政治秩序》（1968）、《第三波》（1991）、《文明的冲突与世界秩序的重建》（1996）与《我们是谁：美国国家特性面临的挑战》（2004）。
 
 ---
@@ -89,7 +91,7 @@ updated: 2026-12-14
 
 > [!influence-path] 影响路径
 > - **理论路径** 开创文化[[Geopolitics|地缘政治]]视角，将文明与宗教认同重新纳入国际关系与国家发展分析议程。
-> - **政策与公共话语路径** 其关于美国盎格鲁新教身份受多元文化主义侵蚀的警示，成为剖析当代美国保守派文化焦虑及抵制跨国课程（如国际文凭课程）心态的重要思想参照。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 108)]]
+> - **政策与公共[[Discourse|话语]]路径** 其关于美国盎格鲁新教身份受多元文化主义侵蚀的警示，成为剖析当代美国保守派文化焦虑及抵制跨国课程（如[[International Baccalaureate|国际文凭]]课程）心态的重要思想参照。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 108)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp & Zamiska (2025, Ch. 7)]] — 援引亨廷顿文明冲突论与文明断层线，评析学界集体排斥其观点后导致文化规范作用讨论长期被边缘化的现象（pp. 85–86）。

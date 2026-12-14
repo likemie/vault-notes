@@ -9,7 +9,7 @@ aliases:
 summary: "阿尔君·阿帕杜莱提出的全球化文化分析框架，通过人群、媒体、技术、金融与意识形态五类流动景观及其集体想象机制，揭示全球文化经济的非规则流动特征，为比较教育剖析跨国数据景观与政策扩散提供分析工具。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 25
+theory_related_count: 26
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Kiasuism]]"
   - "[[Datafication of Education]]"
+  - "[[Multiculturalism]]"
   - "[[Social Imaginary]]"
   - "[[Champ]]"
   - "[[Discourse]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-10
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-12-12
 > | 媒体景观（Mediascapes） | 概念 | 指图像与大众媒介的信息流动，放大特定教育事件与考试排名的社会能见度。 |
 > | 技术景观（Technoscapes） | 概念 | 指技术创新、算法系统与数字基础设施的跨界扩散，为实时数据采集与预测提供手段。 |
 > | 金融景观（Financescapes） | 概念 | 指全球与地方资本的流动网络，揭示商业补习、备考出版与数据挖掘企业如何从[[Datafication of Education\|教育数据化]]中获利。 |
-> | 人群景观（Ethnoscapes） | 概念 | 指跨国流动的学者、国际学生与教育从业者群体，构成多元文化交汇的行动主体。 |
+> | 人群景观（Ethnoscapes） | 概念 | 指跨国流动的学者、国际学生与教育从业者群体，构成[[Multiculturalism\|多元文化]]交汇的行动主体。 |
 > | 集体想象（Imaginaire） | 机制 | 解释多重景观如何合成一种看似重要且不可替代、实则带有虚幻成分却产生切身情感与制度后果的[[Social Imaginary\|社会想象]]。 |
 > | [[Datascape\|数据景观]] | 概念 | 比较教育领域对五大景观的延伸构件，用以概括数字化时代教育数据流的复合空间形态。 |
 

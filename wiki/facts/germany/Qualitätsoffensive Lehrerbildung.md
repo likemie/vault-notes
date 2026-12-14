@@ -10,7 +10,7 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 31
+fact_related_count: 32
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Research-Practice Gap]]"
   - "[[Inclusive Education]]"
   - "[[Heterogeneity]]"
+  - "[[Multiculturalism]]"
   - "[[Instructional Design]]"
   - "[[Dynamic Assessment]]"
   - "[[Paradigm]]"
@@ -63,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-12-08
+updated: 2026-12-14
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-12-08
 > - **三大核心干预领域**
 >   1. **教学论与学科专业交叉重构** 设立由学科科学家与教学论专家联合主讲的跨学科课程，将学术论文转化为真实课堂情境案例；
 >   2. **实证证据中介与数字转化专项** 重点扶持基于[[Meta-analysis\|元分析]]的证据二次提炼平台与数字化教学实验室（如 TUM [[Clearing House Unterricht\|CHU]] 研发的 Kurzreviews 与 CHU-Academy）；
->   3. **全纳教育与[[Heterogeneity\|异质性]]学生教学指导** 强化职前教师面对多元文化背景、特殊教育需求班级的分层[[Instructional Design|教学设计]]能力。
+>   3. **全纳教育与[[Heterogeneity\|异质性]]学生教学指导** 强化职前教师面对[[Multiculturalism|多元文化]]背景、特殊教育需求班级的分层[[Instructional Design|教学设计]]能力。
 > - **实施质控与[[Dynamic Assessment|动态评估]]** 引入中期绩效审查制度（Zwischenevaluation），实行两阶段考核淘汰机制，确保立项项目严格按照方案交付成效。
 
 ---

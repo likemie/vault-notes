@@ -7,7 +7,7 @@ aliases:
 summary: "分析教育哲学核心概念，由理查德·斯坦利·彼得斯提出，主张教育本质上是将学习者引接入人类共享的公共文化传统、客观知识体系与价值探究生活。"
 type: concept
 domain: "educational-philosophy"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Pure Evaluation]]"
   - "[[Liberal Education]]"
   - "[[Performance Indicators]]"
+  - "[[Multiculturalism]]"
   - "[[Procedural Skill]]"
   - "[[Visible Learning]]"
   - "[[Bildung]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-10-18'
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 ---
@@ -135,7 +136,7 @@ updated: 2026-11-15
 > [!debates] 学术争议
 >
 > > [!axis] 文化传承的普适性与文化排他性质疑
-> > 围绕经典公共文化传统的引介是否暗含精英主义倾向，以及如何包容异质多元文化。
+> > 围绕经典公共文化传统的引介是否暗含精英主义倾向，以及如何包容异质[[Multiculturalism|多元文化]]。
 > >
 > > - **多元文化主义与[[Critical Theory|批判理论]]学者** 质疑经典引介概念所依循的“公共传统”往往带有西方中心主义与特定阶层的文化特权，可能抑制弱势群体的多元发声。
 > > - **Richard Stanley Peters（1966）** 辩护称引介的实质是授予学习者公共理性质疑的标准与反思工具，正是凭借这种理性能力，个体方能对传统展开有效的批判与拓展。

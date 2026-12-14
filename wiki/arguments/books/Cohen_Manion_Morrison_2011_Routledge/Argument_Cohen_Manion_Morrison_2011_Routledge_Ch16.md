@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16"
 argument_display_title: "Research Methods in Education · Ch16"
 argument_kind: "book-chapter"
-argument_related_count: 94
+argument_related_count: 97
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Fundamental Problem of Causal Inference]]"
   - "[[Hawthorne Effect]]"
   - "[[Necessary and Sufficient Conditions]]"
+  - "[[Selection Bias]]"
   - "[[Counterfactual]]"
   - "[[Threats to Internal Validity]]"
   - "[[Interaction Effect]]"
@@ -57,11 +58,13 @@ related_concepts:
   - "[[Flipped Classrooms]]"
   - "[[Internal Validity]]"
   - "[[Diversity Courses]]"
+  - "[[Student Attitude]]"
   - "[[School Climate Effects]]"
   - "[[Reliability]]"
   - "[[Definition of Terms]]"
   - "[[Construct]]"
   - "[[Internal and External Generalizability]]"
+  - "[[Regression to the Mean]]"
   - "[[Threats to External Validity]]"
   - "[[External Validity]]"
   - "[[Study Population and Sample]]"
@@ -138,7 +141,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-07-12
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 > [!knowledge-map] 第16章 [[Concept Mapping\|概念地图]]
 > ![](https://img.mylikemie.icu/books/Cohen_Manion_Morrison_2011_Routledge/figures/Chapter_16_Concept_Map.jpg)
@@ -334,7 +337,7 @@ $$\text{因果效应} = (O_2 - RO_1) - (O_4 - RO_3)$$
 若结果为负，则为负向因果效应。
 
 > [!warrant]- 为什么需要前测和随机分配？
-> **前测（O₁ 和 O₃）** 确保两组在干预前基线等价——如果随机化成功，O₁ 和 O₃ 的均值应接近。**随机分配（R）** 使两组在所有已知和未知变量上等价，排除选择偏差。**控制组**提供"如果不干预会怎样"的[[Counterfactual\|反事实]]参照——O₄−O₃ 是自然变化（成熟、历史等），O₂−O₁ 是干预+自然变化，两者相减即得**纯净的干预效应**。这就是该设计能控制所有[[Threats to Internal Validity\|内部效度威胁]]的根本原因。
+> **前测（O₁ 和 O₃）** 确保两组在干预前基线等价——如果随机化成功，O₁ 和 O₃ 的均值应接近。**随机分配（R）** 使两组在所有已知和未知变量上等价，排除[[Selection Bias|选择偏差]]。**控制组**提供"如果不干预会怎样"的[[Counterfactual\|反事实]]参照——O₄−O₃ 是自然变化（成熟、历史等），O₂−O₁ 是干预+自然变化，两者相减即得**纯净的干预效应**。这就是该设计能控制所有[[Threats to Internal Validity\|内部效度威胁]]的根本原因。
 
 > [!claim] 该设计的效力
 > Campbell and Stanley (1963) 认为，[[Pretest-Posttest Control Group Design\|前后测控制组设计]]强大到足以控制第10章中识别的**所有[[Threats to Internal Validity\|内部效度威胁]]**。
@@ -579,7 +582,7 @@ Campbell and Stanley (1963) 将单组前后测设计描述为展示混淆变量�
 > [!critique-method] 教育实验 vs 物理实验的控制鸿沟
 > 一位物理学家对金属棒加热，可以自信地将观察到的膨胀归因于温度升高，因为在实验室的范围内，她已**排除（即控制）了所有其他外部变异来源（Pilliner, 1973）**。
 >
-> 同样的控制程度在教育实验中**永远无法达到**。以一项为期十周的[[Diversity Courses|多元文化课程]]项目为例——即使后测显示对少数族裔的态度比前测更宽容，可能的影响因素绝不限于课程本身：学生特征、教师特征、[[School Climate Effects|学校氛围]]、课堂组织方式、课程材料的呈现方式、态度测量的方式，以及学期内校内外发生的上千件其他事件，都可能对观察到的态度差异产生影响（p. 327）。
+> 同样的控制程度在教育实验中**永远无法达到**。以一项为期十周的[[Diversity Courses|多元文化课程]]项目为例——即使后测显示对少数族裔的[[Student Attitude|态度]]比前测更宽容，可能的影响因素绝不限于课程本身：学生特征、教师特征、[[School Climate Effects|学校氛围]]、课堂组织方式、课程材料的呈现方式、态度测量的方式，以及学期内校内外发生的上千件其他事件，都可能对观察到的态度差异产生影响（p. 327）。
 
 ---
 
@@ -762,7 +765,7 @@ Dietz (1977) 在特殊教育班级中使用 ABAB 设计，研究教师对一名*
 > [!factors] 内部效度威胁（Internal Validity Threats）
 > - **历史（History）** 实验期间发生的外部事件，如学校政策变更、重大新闻事件，可能而非干预导致结果变化。
 > - **成熟（Maturation）** 参与者随时间自然发展，如儿童随年龄增长阅读能力自然提高，与干预无关。
-> - **统计回归（Statistical Regression）** 极端分数向均值回归，前测极低分的学生即使没有干预也可能改善。
+> - **[[Regression to the Mean|统计回归]]（Statistical Regression）** 极端分数向均值回归，前测极低分的学生即使没有干预也可能改善。
 > - **测验（Testing）** 前测本身影响后测表现，参与者可能因为做过一次测试而表现得更好。
 > - **工具化（Instrumentation）** 测量工具或评分标准在前后测间发生变化，如评分者变得更严格或更宽松。
 > - **选择（Selection）** 组间初始差异而非干预导致结果差异，这是非随机设计中最大的威胁。

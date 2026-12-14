@@ -8,10 +8,10 @@ aliases:
 summary: "指发端于20世纪人类学、主张所有文化模式与生活形态同等有效且免受外部规范审查的理论范式；在当代被批评为一种不敢声称真理、美与美好生活的集体心理防御，泛化后不仅将审美品味贬低为单纯的地位争夺，更导致社会丧失辨别卓越与平庸的本能，构成战后通识正典瓦解与技术不可知论的哲学根源。"
 type: concept
 domain: "educational-philosophy"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/educational-philosophy
   - theme/technological-republic
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Technological Agnosticism]]"
   - "[[Epistemology]]"
   - "[[Western Civilization Course]]"
+  - "[[Multiculturalism]]"
   - "[[Cosmopolitanism]]"
   - "[[Grand Theory]]"
   - "[[The Sublime]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-09
-updated: 2026-11-14
+updated: 2026-12-14
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-11-14
 > *In 1934, Ruth Benedict published Patterns of Culture... describing “the co-existing and equally valid patterns of life which mankind has created for itself from the raw materials of existence.” It was her reference to “equally valid” cultures that would prompt a century of discussion and debate. For several generations of anthropologists, the study of preindustrial societies became a means of elevating them, but also by extension unwittingly exempting them from the realm of moral scrutiny.*
 
 > [!boundary]- 概念边界
-> - 不等于 多元文化尊重（Multicultural Respect） — 多元尊重倡导在共同法治与普遍人权框架下理解不同文化背景；文化相对主义则走向极端，否定任何跨文化的客观伦理与审美判准。
+> - 不等于 [[Multiculturalism|多元文化]]尊重（Multicultural Respect） — 多元尊重倡导在共同法治与普遍人权框架下理解不同文化背景；文化相对主义则走向极端，否定任何跨文化的客观伦理与审美判准。
 > - 不等于 启蒙[[Cosmopolitanism|普世主义]] — 启蒙范式坚信人类理性能够探寻普遍真理与推动文明向前进军；文化相对主义则解构一切[[Grand Theory|宏大叙事]]，将文明进军贬低为排他性神话。
 
 ---

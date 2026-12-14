@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 30
+person_related_count: 32
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -30,7 +30,9 @@ related_concepts:
   - "[[The Sublime]]"
   - "[[Normative Paradigm]]"
   - "[[Critical Pedagogy]]"
+  - "[[Social Class]]"
   - "[[Philosophical Hermeneutics]]"
+  - "[[Class Consciousness]]"
   - "[[Culture Industry]]"
   - "[[Kunstformen]]"
   - "[[Sensual Cognition]]"
@@ -62,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -118,9 +120,9 @@ updated: 2026-12-09
 ---
 
 > [!person-network] 关系网络
-> - **哲学师承与对质** [[Georg Wilhelm Friedrich Hegel|黑格尔]] — 颠倒黑格尔唯心主义辩证法，将辩证运动确立在物质生产与社会阶级关系的坚实基础上。
+> - **哲学师承与对质** [[Georg Wilhelm Friedrich Hegel|黑格尔]] — 颠倒黑格尔唯心主义辩证法，将辩证运动确立在物质生产与[[Social Class|社会阶级]]关系的坚实基础上。
 > - **理论呼应** [[Hans-Georg Gadamer|伽达默尔]] — 马克思关于希腊艺术持久魅力的观察，与伽达默尔[[Philosophical Hermeneutics|哲学解释学]]关于“艺术本质的同时性”形成深刻共鸣。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
-> - **学派发展与后继** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Theodor Adorno|西奥多·阿多诺]] — 卢卡奇在《历史与阶级意识》中重振马克思物化理论，阿多诺与[[Max Horkheimer|霍克海默]]则将其转化为商品拜物教与[[Culture Industry|文化工业]]批判。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
+> - **学派发展与后继** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Theodor Adorno|西奥多·阿多诺]] — 卢卡奇在《历史与[[Class Consciousness|阶级意识]]》中重振马克思物化理论，阿多诺与[[Max Horkheimer|霍克海默]]则将其转化为商品拜物教与[[Culture Industry|文化工业]]批判。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
 
 ---
 

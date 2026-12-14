@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 42
+person_related_count: 44
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[State Educational Sovereignty]]"
   - "[[Performance Indicators]]"
+  - "[[Multiculturalism]]"
   - "[[Reflexivity]]"
   - "[[Scientific Paradigm]]"
 related_theories:
@@ -48,6 +49,7 @@ related_instruments: []
 related_persons:
   - "[[Joseph Lauwerys]]"
   - "[[Robert Cowen]]"
+  - "[[Christian Wolff]]"
   - "[[Oskar Anweiler]]"
   - "[[Brian Holmes]]"
   - "[[Edmund King]]"
@@ -72,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-21
+updated: 2026-12-14
 ---
 
 ---
@@ -135,7 +137,7 @@ updated: 2026-11-21
 > - **学科史编纂[[Paradigm|范式]]** 建立了一套结合制度地理学、专业学会社会学与理论范式演进的多维学科史[[Analytic Framework|分析框架]]，超越了单纯的思想人物传记与单一学派演进叙事。
 > - **冷战与转型教育史标杆** 与安维勒共同确立了西方对苏联东欧社会主义教育实证[[Documentary Analysis|文献分析]]的严谨标准，两德统一与剧变后被中东欧学者奉为客观学术参照。
 > - **跨国学会制度化运作** 在 [[Comparative Education Society in Europe|CESE]] 与 [[World Council of Comparative Education Societies|WCCES]] 长期维系跨国个人会员制与超政治中立原则，使专业学术学会免受冷战阵营对抗与国家行政权力的工具化操弄。
-> - **[[Intercultural Education|跨文化教育]]与比较教育融通** 推动德国教育学界在 1980 年代消解比较教育（宏观体制）与跨文化教育（微观族群互动）的人为割裂，开创了多元文化融合分析新取向。
+> - **[[Intercultural Education|跨文化教育]]与比较教育融通** 推动德国教育学界在 1980 年代消解比较教育（宏观体制）与跨文化教育（微观族群互动）的人为割裂，开创了[[Multiculturalism|多元文化]]融合分析新取向。
 
 ---
 
@@ -144,7 +146,7 @@ updated: 2026-11-21
 后世学者高度赞誉米特在维持欧洲学术共同体自主性与构建理性政策伦理上的宗师地位。
 
 > [!citation-card] 考恩论米特作为[[Comparative Education Society in Europe|欧洲比较教育学会]]的理性灯塔
-> [[Robert Cowen|罗伯特·考恩]]（[[Robert Cowen]]）指出，沃尔夫冈·米特在冷战白热化与剧变转型期主政 CESE 与 [[World Council of Comparative Education Societies|WCCES]]，体现了欧洲比较教育学人罕有的政治定力与学术良知。他始终将比较教育视作[[Reflexivity|反思性]]的欧洲文化对话工具，抵御了学术沦为冷战宣传工具与技术官僚工程学的危险。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 328–329)]]
+> [[Robert Cowen|罗伯特·考恩]]（[[Robert Cowen]]）指出，[[Christian Wolff|沃尔夫]]冈·米特在冷战白热化与剧变转型期主政 CESE 与 [[World Council of Comparative Education Societies|WCCES]]，体现了欧洲比较教育学人罕有的政治定力与学术良知。他始终将比较教育视作[[Reflexivity|反思性]]的欧洲文化对话工具，抵御了学术沦为冷战宣传工具与技术官僚工程学的危险。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 328–329)]]
 >
 > *Wolfgang Mitter embodied the profound historical conscience of European comparative education, steering CESE through geopolitical fractures while maintaining intellectual autonomy against bureaucratic and ideological capture.*
 

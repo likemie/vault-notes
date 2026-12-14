@@ -10,7 +10,7 @@ title: "Argument_Zheng_2023_ShanghaiSanlian_Ch02"
 argument_key: "Argument_Zheng_2023_ShanghaiSanlian_Ch02"
 argument_display_title: "金榜题名之后：大学生出路分化之谜"
 argument_kind: "book-chapter"
-argument_related_count: 80
+argument_related_count: 83
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -52,6 +52,7 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Symbolic Boundary]]"
   - "[[Professional Interest]]"
+  - "[[Multiculturalism]]"
   - "[[Language Skills]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Academic Engagement]]"
@@ -64,10 +65,12 @@ related_concepts:
   - "[[Homophily]]"
   - "[[Heterogeneity]]"
   - "[[Study Abroad]]"
+  - "[[Middle Management in Schools]]"
   - "[[Continuous Doctoral Training]]"
   - "[[Cultural Knowledge]]"
   - "[[Decodification]]"
   - "[[The Shock of the Elite]]"
+  - "[[Student Attitude]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
   - "[[Self-Authorship]]"
@@ -119,7 +122,7 @@ related_facts:
   - "[[Gaokao]]"
 status: draft
 created: 2026-11-17
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
@@ -186,7 +189,7 @@ updated: 2026-12-07
 
 > [!feature] 过程视角的核心考察维度
 > - **同辈文化与社会交往** 考察学生在寝室、社团与课外组织中的人际互动网络，分析微观社会化对个人行为模式与[[Professional Interest|志趣]]视野的重塑（Stevens et al., 2008）。
-> - **象征边界与自我认同** 观察学生在多元文化碰撞中确立的价值位阶与好恶标准，透视阶层背景如何转化为深层心理感知与认同定位。
+> - **象征边界与自我认同** 观察学生在[[Multiculturalism|多元文化]]碰撞中确立的价值位阶与好恶标准，透视阶层背景如何转化为深层心理感知与认同定位。
 > - **课内外日常实践组织** 聚焦大学生如何分配闲暇时间、规划实习求职与协调学业规范，从微观行动策略中透视不平等的生成脉络（pp. 38–39）。
 
 ---
@@ -376,7 +379,7 @@ updated: 2026-12-07
 > | B6 | 庆西 | 城市 · 父亲私企工程师／母亲中学教师 · 非一代 · 东部 | 自然科学 | 某知名通信科技公司 |
 > | B7 | 宇航 | 城市 · 父亲医生／母亲小学教师 · 一代 · 中部 | 社会科学 | 出国读博 |
 > | B8 | 彦超 | 城市 · 父亲大学教授／母亲医生 · 非一代 · 东部 | 工程科学 | 某知名建筑设计院 |
-> | B9 | 梓翔 | 城市 · 父母私企中层管理者 · 非一代 · 东部 | 工程科学 | 某知名通信科技公司 |
+> | B9 | 梓翔 | 城市 · 父母私企[[Middle Management in Schools\|中层管理]]者 · 非一代 · 东部 | 工程科学 | 某知名通信科技公司 |
 > | B10 | 旺才 | 城市 · 父亲警察／母亲小学老师 · 一代 · 中部 | 社会科学 | 某外资律所 |
 > | B11 | 吴猛 | 城市 · 父母国企工程师 · 非一代 · 东部 | 工程科学 | 某大型国有金融企业 |
 > | B12 | 友斌 | 城市 · 父亲国企工程师 · 非一代 · 东部 | 工程科学 | 本校[[Continuous Doctoral Training\|直博]] |
@@ -525,7 +528,7 @@ updated: 2026-12-07
 > - **第二阶段：大学就读体验** 微观场域实践与资本转换测度
 >   - *名校准入与专业抉择（Q1–Q2）* 录取始末与考取难易度感知；专业选择原由、信息完备度与真实志趣。考取难易度折射与精英大学的心理距离，专业填报检验是长程生涯筹划还是盲目跟风。
 >   - *期望现实落差与适应融入（Q3–Q4）* 初入名校的心理落差与适应困难；主动融入组织与校园活动的能动性，直接探测习性脱嵌与[[The Shock of the Elite|精英休克]]。
->   - *校园文化认同与同侪评价（Q5–Q7）* 对北方大学“又红又专”与南方大学“自由而无用”官方价值的感知与态度；教师同侪形象与培养目标认同。直面两校主导价值观的号召与分歧，检验不同阶层学子在微观场域内的互动厚度，以及与高校文化专断环境的契合程度。
+>   - *校园文化认同与同侪评价（Q5–Q7）* 对北方大学“又红又专”与南方大学“自由而无用”官方价值的感知与[[Student Attitude|态度]]；教师同侪形象与培养目标认同。直面两校主导价值观的号召与分歧，检验不同阶层学子在微观场域内的互动厚度，以及与高校文化专断环境的契合程度。
 > - **第三阶段：人生价值与工作** 出路分化确立与深层象征边界建构
 >   - *工作本体论与理想设定（Q1–Q2）* 剖析工作本质意义（生存手段抑或自我实现的生命构成）；排除现实约束设定理想工作，判断实践模式分野。
 >   - *策略准备与抉择节点（Q3）* 追问为实现理想工作所做出的具体准备行动、职业路径确立的关键时间点，分析其行动的策略性与前瞻性；直接判定行动者属于提早布局的[[Goal-Controlled Mode|目标掌控]]者抑或后知后觉的[[Intuition-Dependent Mode|直觉依赖]]者。

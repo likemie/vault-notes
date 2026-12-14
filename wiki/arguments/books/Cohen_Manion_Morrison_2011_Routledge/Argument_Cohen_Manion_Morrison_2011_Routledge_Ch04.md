@@ -11,7 +11,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04"
 argument_display_title: "Research Methods in Education · Ch04"
 argument_kind: "book-chapter"
-argument_related_count: 55
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -59,6 +59,8 @@ related_concepts:
   - "[[Fundamental Problem of Causal Inference]]"
   - "[[Further Education]]"
   - "[[Cultural Capital]]"
+  - "[[Social Class]]"
+  - "[[Student Attitude]]"
   - "[[Alternative Hypothesis]]"
 related_theories:
   - "[[Complexity Theory]]"
@@ -92,7 +94,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-06-17
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 > [!logic-map]- 全章论证结构
 > ```mermaid
@@ -704,14 +706,14 @@ Goldthorpe 首先提出了四种候选理论（pp.83–84）：
 > **文化理论**被拒绝的原因：Boudon（1973）区分了两类阶级效应。**初级效果（primary effects）** 指阶级出身影响儿童在早期学校阶段的初始成就水平——工薪阶层家庭的孩子因[[Cultural Capital\|文化资本]]差异在小学阶段成绩偏低，文化理论可以部分解释这个。但**次级效果（secondary effects）** 指在分叉点（小学升中学、中学升大学）进入的效应——即使成绩相同，较不利背景的子女更可能选择离开学校或选较低资格的课程，而且越往后越强。文化理论无法解释为什么成绩一样的孩子，阶级出身不同会做出系统性不同的教育选择。后者才是[[Rational Action Theory\|理性选择理论]]（成本-风险-收益计算）的解释领域。
 
 > [!warrant]- 为什么选择理性选择理论
-> Goldthorpe（2007, p. 31）的关键概念是**抱负的相对性**——抱负相对于阶级位置而言，而非绝对的。不同社会阶级有不同水平和类型的抱负，受理性行动理论所提示的约束条件以及决策中感知的成本和收益影响。相对而非绝对地看待抱负，使得可以解释教育扩张背景下阶级差异的持续存在（p.84）。
+> Goldthorpe（2007, p. 31）的关键概念是**抱负的相对性**——抱负相对于阶级位置而言，而非绝对的。不同[[Social Class|社会阶级]]有不同水平和类型的抱负，受理性行动理论所提示的约束条件以及决策中感知的成本和收益影响。相对而非绝对地看待抱负，使得可以解释教育扩张背景下阶级差异的持续存在（p.84）。
 
 ---
 
 **阶段四至五：提出因果假设并阐明假设**
 
 > [!claim] Goldthorpe 的核心因果假设
-> 来自较不利背景的儿童和家庭对更有雄心的教育选项持更加谨慎的态度，因为这类选项涉及更大的失败风险（risk of failure）、更大的成本（cost）和相对更少的收益（relatively less benefit）。阶级出身影响风险评估、成本评估和收益评估，这些全部被纳入[[Rational Action Theory\|理性行动理论]]中，决定了儿童和家长的教育选择（p.85）。
+> 来自较不利背景的儿童和家庭对更有雄心的教育选项持更加谨慎的[[Student Attitude|态度]]，因为这类选项涉及更大的失败风险（risk of failure）、更大的成本（cost）和相对更少的收益（relatively less benefit）。阶级出身影响风险评估、成本评估和收益评估，这些全部被纳入[[Rational Action Theory\|理性行动理论]]中，决定了儿童和家长的教育选择（p.85）。
 
 Goldthorpe（2007, p. 34）的核心假设是：阶级差异在教育获得中持续存在，因为尽管教育扩张和改革使整体成本降低、整体收益提高，但在阶级间具体的成本-收益平衡的相对关系（relativities between class-specific balances）中几乎没有同步变化，不同阶级对成本、风险和收益的感知系统性不同（p.85）。
 

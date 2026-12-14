@@ -6,9 +6,9 @@ aliases:
 summary: "班级学生人数这一关键教育组织变量，其对教学互动与学业成果的影响取决于人数变化、教师质量、物质资源、教学方式调整以及跨情境测量精度的系统协同。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 100
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - class-size
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Self-reported Grades]]"
   - "[[Global Education Reform Movement]]"
   - "[[Zone of Desired Effects]]"
+  - "[[Social Class]]"
   - "[[Discourse]]"
   - "[[Performance Pay]]"
   - "[[Alienation]]"
@@ -127,7 +128,7 @@ related_arguments:
 confidence: high
 status: completed
 created: '2026-05-03'
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 
 > [!def] Class Size
@@ -260,7 +261,7 @@ updated: 2026-12-12
 > | **对偶反向：大班 vs 小班** | $d = -0.20$ | 严格落入 $d < 0$ 区域，归入“逆向有害效应区” | 大班教学属于主动损害学生学业的危险实践，必须紧急整改干预 | 揭示单向基准依赖性，相同的数理事实因参照系选择导出完全相悖的价值判定 |
 
 > [!claim] [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]]; [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]]
-> **剔除社会阶级调节变量建构[[Socioeconomic Status|阶级盲教学思维]]** 尼尔森与克利特默勒指出，哈蒂虽然单独报告了社会经济地位（SES）的孤立效应量（$d=0.57$），却公开宣布不将 SES 作为调节变量纳入对教学干预与班额效应的模型中。伯杰龙与里瓦尔强调，对贫困与弱势学生而言，社会资本匮乏构成的是 $-0.57$ 的结构劣势。哈蒂将学生假设为同质无差别的技术受体，断言存在超越阶级而普适有效的技术教学法，客观上建构了一种阶级盲教学思维（class-blind pedagogical thinking），以技术中立[[Discourse|话语]]掩盖了社会不平等对学校教育的冲击。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 6–7)]]
+> **剔除[[Social Class|社会阶级]]调节变量建构[[Socioeconomic Status|阶级盲教学思维]]** 尼尔森与克利特默勒指出，哈蒂虽然单独报告了社会经济地位（SES）的孤立效应量（$d=0.57$），却公开宣布不将 SES 作为调节变量纳入对教学干预与班额效应的模型中。伯杰龙与里瓦尔强调，对贫困与弱势学生而言，社会资本匮乏构成的是 $-0.57$ 的结构劣势。哈蒂将学生假设为同质无差别的技术受体，断言存在超越阶级而普适有效的技术教学法，客观上建构了一种阶级盲教学思维（class-blind pedagogical thinking），以技术中立[[Discourse|话语]]掩盖了社会不平等对学校教育的冲击。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 6–7)]]
 
 > [!claim] [[Argument_Snook_2009_NZJES|Snook et al. (2009)]]; [[Argument_ONeill_2012_NZJES|O'Neill (2012)]]
 > **政客片面征用元分析平均值作为抗拒缩班的政策盾牌** 新西兰教育部长安妮·托利与财政部简报直接援引哈蒂《可见的学习》中班级规模的低效应量（$d=0.21$），公开主张“证据表明缩减班级规模无效”，并以此为由拒绝工会关于缩小班额的诉求、转而推行教师[[Performance Pay|绩效工资]]。斯努克与奥尼尔指出，托利的修辞犯下了严重的科学误导：部长刻意抽离教学方式这个决定性前提，将复杂的学术权衡粗暴简化为单向紧缩工具，将元分析结论[[Alienation|异化]]为免除政府改善办学条件责任的政治护盾。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 100–104)]]; [[Argument_ONeill_2012_NZJES|(O'Neill, 2012, pp. 153–159)]]

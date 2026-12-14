@@ -8,10 +8,10 @@ aliases:
 summary: "芬兰文化中特有的心理资本与坚毅品格构念，指个体或群体在面对极度逆境与匮乏时展现出的内在坚韧、决断力与百折不挠的持续奋斗精神；在教育社会学与心理学中被界定为解释芬兰后发追赶期全民高求学动力与耐受严谨教学规训的核心非认知资本。"
 type: concept
 domain: "educational-psychology"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/educational-psychology
   - educational-psychology
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Direct Instruction]]"
   - "[[National Character]]"
   - "[[Variable]]"
+  - "[[Multiculturalism]]"
   - "[[Operationalization]]"
   - "[[Academic Achievement]]"
   - "[[Inverted U-Curve Hypothesis of Educational Achievement]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-07
-updated: 2026-11-21
+updated: 2026-12-14
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-11-21
 > > - **制度理性视角** 认为标准化公立系统、优质师范选拔与均等化公共投入才是推动学业产出的决定性制度引擎。
 
 > [!warning|limits] 适用局限
-> 该概念属于特定民族历史演进生成的本土文化构念，难以在缺乏相同历史创伤与生存危机的其他多元文化社会中直接[[Operationalization|操作化]]或批量复制。
+> 该概念属于特定民族历史演进生成的本土文化构念，难以在缺乏相同历史创伤与生存危机的其他[[Multiculturalism|多元文化]]社会中直接[[Operationalization|操作化]]或批量复制。
 
 ---
 

@@ -9,10 +9,10 @@ aliases:
 summary: "源自古希腊城邦文明的整全公民培育与灵魂转向哲学，整合智性沉思、伦理德性与审美和谐，是西方全人教育与比较教育以人为本（anthropos）思想史传统的始源母题。"
 type: concept
 domain: "educational-philosophy"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/paideia
   - theme/humanism
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Disciplinary Institutionalization]]"
   - "[[Educational Meliorism]]"
   - "[[Neoliberalism]]"
+  - "[[Multiculturalism]]"
   - "[[Faculty Psychology]]"
   - "[[Historical-Philosophical-Cultural Motif]]"
   - "[[Epistemic Value]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-07
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -203,7 +204,7 @@ updated: 2026-12-09
 > > - **制度反思派（[[Argument_Cowen_2023_CE\|Cowen, 2023]]）** 指出不能以浪漫化古典主义否定战后半个世纪的经验测评与制度分析成就。
 
 > [!warning] 适用局限
-> 古希腊 Paideia 诞生于高度同质化、规模有限且实行直接民主的城邦共同体。在人口数以千万计、充斥着多元文化冲突与专业化劳动分工的现代大型工业与数字社会中，直接套用古代城邦式的身心统整与哲学修辞教化，面临着巨大的尺度不兼容与制度实施障碍。
+> 古希腊 Paideia 诞生于高度同质化、规模有限且实行直接民主的城邦共同体。在人口数以千万计、充斥着[[Multiculturalism|多元文化]]冲突与专业化劳动分工的现代大型工业与数字社会中，直接套用古代城邦式的身心统整与哲学修辞教化，面临着巨大的尺度不兼容与制度实施障碍。
 
 ---
 

@@ -8,7 +8,7 @@ aliases:
 summary: "Martin Wight 国际关系三大传统之一（对应 Grotius 思想），视国际社会为通过多边合作与规则缓和无政府冲突的“存在制度缺陷的社会”，以“权威”为核心概念。在比较教育中，它将学科塑造成促进国际理解与远处治理规范趋同的“理性事业”。"
 type: concept
 domain: "comparative-education"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Revolutionism]]"
   - "[[Realism in International Relations]]"
+  - "[[Social Class]]"
   - "[[International Mind]]"
   - "[[International Understanding]]"
   - "[[Policy Mobility]]"
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-09
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-12-13
 > [!contrast-table] 关键理论构件对照表
 > | 维度 | Rationalism (理性主义) | [[Realism in International Relations\|Realism (现实主义)]] | [[Revolutionism\|Revolutionism (革命主义)]] |
 > |------|----------------------|--------------------------------|------------------------|
-> | **行动主体** | 国家与超国家组织（如 [[OECD]]）。 | 主权国家实体。 | 个体与跨国社会阶级（如中心/边缘）。 |
+> | **行动主体** | 国家与超国家组织（如 [[OECD]]）。 | 主权国家实体。 | 个体与跨国[[Social Class\|社会阶级]]（如中心/边缘）。 |
 > | **核心概念** | 权威（Authority/道德与合法规则）。 | 权力（Power/国家实力与利益）。 | 武力（Force/革命变革力量）。 |
 > | **道德倾向** | 规则导向与“好社会成员”的国际道德。 | 怀疑主义与国家生存至上。 | 目标与终极博爱统一的道德。 |
 > | **变迁逻辑** | 制度约束下的渐进合作与技术改良。 | 权力冲突下的地缘均势与循环。 | 彻底颠覆、脱钩与秩序重建。 |

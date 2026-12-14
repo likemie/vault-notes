@@ -10,7 +10,7 @@ aliases:
 summary: "国际组织在学习危机话语中界定的儿童在初小学阶段必须掌握的初级阅读、书写与基础算术技能。虽作为保障基本受教育权的操作化底线，但在全球治理规制中常被作为普世量化通约指标，挤压了艺术、批判思维、社会情感学习与本土语言文化传统的合法空间，将复杂的教育生态窄化为技术官僚的短期干预指标（Schweisfurth, 2022; Santos & Silova, 2026）。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 31
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,13 +29,16 @@ related_concepts:
   - "[[Whole Person Education]]"
   - "[[Social-Emotional Learning]]"
   - "[[Basic Learning Needs]]"
+  - "[[Student Attitude]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Problem Solving]]"
+  - "[[Multiculturalism]]"
   - "[[Discourse]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Policy Borrowing]]"
   - "[[Metacognition]]"
+  - "[[Pragmatic Paradigm]]"
   - "[[Neoliberalism]]"
   - "[[Alienation]]"
   - "[[Quality Education]]"
@@ -54,13 +57,16 @@ related_facts:
   - "[[Education for All]]"
   - "[[UNESCO]]"
   - "[[Global Education Monitoring Report]]"
+  - "[[OECD]]"
+  - "[[PISA]]"
+  - "[[Gymnasium]]"
 related_arguments:
   - "[[Argument_Santos_Silova_2026_Discourse]]"
   - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -79,9 +85,9 @@ updated: 2026-12-13
 > *Schweisfurth (2022) highlights international organisations' narrow focus on foundational learning, digitalisation, and teaching data, which prioritises literacy and numeracy over critical areas like the arts, social-emotional learning, and contextual needs...*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Basic Learning Needs|基本学习需求]] — 1990 年[[World Declaration on Education for All|宗滴恩宣言]]确立的基本学习需求涵盖个体在特定家庭、社区与职业环境中生存发展所需的全部基本知识、态度与价值观，而 FLN 是其在 2010 年代被多边机构技术官僚化极简收缩后的狭义测验指标。
+> - 不等于 [[Basic Learning Needs|基本学习需求]] — 1990 年[[World Declaration on Education for All|宗滴恩宣言]]确立的基本学习需求涵盖个体在特定家庭、社区与职业环境中生存发展所需的全部基本知识、[[Student Attitude|态度]]与价值观，而 FLN 是其在 2010 年代被多边机构技术官僚化极简收缩后的狭义测验指标。
 > - 不等于 21 世纪技能与[[21st Century Skills and Competencies Discourse|核心素养]] — 21 世纪技能聚焦批判思维、数字素养与高阶[[Problem Solving|问题解决能力]]，多应用于中高收入国家与后工业社会课程改革，FLN 则被多边机构作为专门针对全球南方国家兜底考核的赤字度量工具。
-> - 不适用于衡量涵盖口述史学、传统生态智慧与群际协作的多元文化教学评价。
+> - 不适用于衡量涵盖口述史学、传统生态智慧与群际协作的[[Multiculturalism|多元文化]]教学评价。
 
 ---
 
@@ -130,7 +136,7 @@ updated: 2026-12-13
 > [!dev-timeline] 概念演变
 > - **1990 — 宗滴恩大会奠定广义基础** 《世界全民教育宣言》确立基本学习需求，涵盖阅读、书写、口头表达、计算与问题解决等多元生活技能。
 > - **2010 年代初 — 学习危机发酵与指标收缩** 伴随就学普及后学业质量低下的暴露，[[UNESCO|教科文组织]] [[Global Education Monitoring Report|GEMR]] 与世界银行[[Progressive Focussing|逐步聚焦]]“小学毕业未达基础阅读能力”。
-> - **2014 — 通用基础素养规制在发达国家的认识论冲突** [[Richard Münch|理查德·明希]]（Richard Münch）批判经合组织 PISA 推行的通用基础素养（Basic Competences）规制，揭示英美实用主义日常生活算术与说明书提取技能如何排挤德国文法中学欧几里得几何、经典文学与深度分科教学传统（[[Argument_Munch_2014_TCR|Münch, 2014, pp. 4–7]]）。
+> - **2014 — 通用基础素养规制在发达国家的认识论冲突** [[Richard Münch|理查德·明希]]（Richard Münch）批判[[OECD|经合组织]] [[PISA]] 推行的通用基础素养（Basic Competences）规制，揭示英美[[Pragmatic Paradigm|实用主义]]日常生活算术与说明书提取技能如何排挤[[Gymnasium|德国文法中学]]欧几里得几何、经典文学与深度分科教学传统（[[Argument_Munch_2014_TCR|Münch, 2014, pp. 4–7]]）。
 > - **2019 — 学习贫困指标出台与 FLN 机制固化** 世界银行与教科文组织联合推出“学习贫困”指标，将 10 岁能否阅读简短文本确立为国际发展资助的核心考核硬门槛。
 > - **2026 — 去殖民视阈下的批判性反思** 比较教育学界深入反思 FLN 指标的技术官僚属性，批判其诱发教学应试化与文化排斥的意外后果，主张回归情境化与多元认识论共创。
 

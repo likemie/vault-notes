@@ -6,7 +6,7 @@ aliases:
 summary: "英国教育社会学早期传统，以可测量数据把教育机会、阶级流动和人口管理连接起来，并为战后福利国家政策提供知识基础。"
 type: concept
 domain: "sociology-of-education"
-related_count: 6
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,6 +17,7 @@ tags:
   - method/quantitative
 related_concepts:
   - "[[Educational Meliorism]]"
+  - "[[Social Class]]"
   - "[[Variable]]"
   - "[[New Sociology of Education]]"
   - "[[School Effectiveness]]"
@@ -30,7 +31,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-23
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 > [!info] 定义
@@ -42,7 +43,7 @@ updated: 2026-11-11
 > [!abstract] 核心要素
 > - 可测量性：用数量资料描述教育机会、社会流动和阶级结构，并把这些资料转化为政策可使用的证据([[Argument_Ball_2008_SR\|Ball, 2008, pp.654-656]])。
 > - 政策[[Educational Meliorism\|改良主义]]：把教育扩张与平等、繁荣和社会效率连接起来，假定外在的经济和物质匮乏若被减轻，阶级与教育成就之间的紧密联系就可能被削弱([[Argument_Ball_2008_SR\|Ball, 2008, p.656]])。
-> - 阶级解释：把社会阶级确立为教育社会学的中心[[Variable\|变量]]；早期研究并不只是把工人阶级家庭病理化，也同时注意学校、家庭、物质条件和选拔制度之间相互叠加的动态关系([[Argument_Ball_2008_SR\|Ball, 2008, pp.656-657]])。
+> - 阶级解释：把[[Social Class|社会阶级]]确立为教育社会学的中心[[Variable\|变量]]；早期研究并不只是把工人阶级家庭病理化，也同时注意学校、家庭、物质条件和选拔制度之间相互叠加的动态关系([[Argument_Ball_2008_SR\|Ball, 2008, pp.656-657]])。
 
 > [!warning] 知识与人口管理
 > 政治算术与优生学共享“人口是国家问题”的前提，但二者治理方式不同。优生学倾向于直接作用于身体和生育实践；政治算术则通过教育制度、教师专业知识和福利干预来管理人口能力。因此，它既是反优生学的社会学传统，也是把家庭、阶级和教育机会转化为政策对象的 治理 知识技术([[Argument_Ball_2008_SR\|Ball, 2008, pp.654-655]])。

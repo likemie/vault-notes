@@ -6,7 +6,7 @@ aliases:
 summary: "20 世纪战后国际教育与国际文凭创立初期的核心规范概念，融合自由人文主义与世界主义愿景；在民族国家主权制约与全球化变迁中经历从战略模糊、结合国家认同到被世界公民与去政治化国际情怀取代的语义演变。"
 type: concept
 domain: "comparative-education"
-related_count: 20
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,7 +21,9 @@ related_concepts:
   - "[[Cosmopolitanism]]"
   - "[[International-mindedness]]"
   - "[[Discourse]]"
+  - "[[Multiculturalism]]"
   - "[[Global Citizenship]]"
+  - "[[Internationalism]]"
   - "[[Nationalism]]"
   - "[[STEM Education]]"
   - "[[Country Ownership]]"
@@ -45,7 +47,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -56,10 +58,10 @@ updated: 2026-12-13
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以跨文化尊重与国际合作为目标的教育价值取向，早期依托历史、外语与社会科等学科间接培育，而非直接灌输政治教条。
 > - **用途** 揭示国际教育组织如何在民族国家主导[[National Education|国民教育]]的制度格局下，通过[[Discourse|话语]]调适与去敏感化策略平衡跨国使命与本土政治合法性。
-> - **边界** 概念内涵偏重跨国关系与国家间理解；当全球化削弱国家边界并凸显国内多元文化差异后，其分析与动员力逐渐让位于“跨文化理解”、“[[Global Citizenship|全球公民]]”与“[[International-mindedness|国际情怀]]”。
+> - **边界** 概念内涵偏重跨国关系与国家间理解；当全球化削弱国家边界并凸显国内[[Multiculturalism|多元文化]]差异后，其分析与动员力逐渐让位于“跨文化理解”、“[[Global Citizenship|全球公民]]”与“[[International-mindedness|国际情怀]]”。
 
 > [!boundary]- 概念边界
-> - 区别于 **[[International-mindedness|国际情怀]]（International-mindedness）** — 国际理解保留了国际主义与跨国和平的规范意涵，易被[[Nationalism|民族主义]]者视为对国家主权的潜在挑战；2000 年后兴起的国际情怀则将理念锚定在十项学习者品质与多语言、跨文化理解、参与全球事务等可操作能力上，呈现出明显的去政治化与非历史倾向。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 70)]]
+> - 区别于 **[[International-mindedness|国际情怀]]（International-mindedness）** — 国际理解保留了[[Internationalism|国际主义]]与跨国和平的规范意涵，易被[[Nationalism|民族主义]]者视为对国家主权的潜在挑战；2000 年后兴起的国际情怀则将理念锚定在十项学习者品质与多语言、跨文化理解、参与全球事务等可操作能力上，呈现出明显的去政治化与非历史倾向。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 70)]]
 > - 区别于 **[[Global Citizenship|全球公民]]（Global Citizenship）** — 国际理解侧重认知层面的跨国理解与历史外语素养；全球公民（尤其是 21 世纪的“参与与行动”维度）更强调全球相互依存、基本人权与跨越差异的行动责任，核心学科重心亦转向科学、技术、工程和数学（[[STEM Education|STEM]]）与商科。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 70–71)]]
 
 ---

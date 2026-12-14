@@ -7,7 +7,7 @@ aliases:
 summary: "国际文凭组织提出的一组核心育人目标（如探究者、反思者），将组织的全球公民使命操作化为10项具体特质，旨在通过各学科与核心组件的协同培养具有国际情怀和跨学科思维的终身学习者。"
 type: concept
 domain: "curriculum"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -44,6 +44,7 @@ related_methods:
   - "[[Questionnaire]]"
 related_instruments: []
 related_persons:
+  - "[[Tristan Bunnell]]"
   - "[[Ian Hill]]"
 related_facts:
   - "[[Chinese Academy of Sciences]]"
@@ -136,7 +137,7 @@ updated: 2026-12-14
 > [!claim] [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]]
 > **学习者培养目标的去政治化与[[Governmentality|治理术]]功能** 2006 年国际文凭组织发布学习者培养目标，将[[International-mindedness|国际情怀]]与十项个人品质绑定，推动教育使命从政治性的[[International Understanding|国际理解]]转向去政治化的个人能力清单；在学校实践中，印有学习者培养目标的海报、标志与宣传语构成福柯式治理术的符号工具，引导师生自主认同国际文凭理念。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
-> [!claim] Bunnell, T.
+> [!claim] [[Tristan Bunnell|Bunnell, T.]]
 > **日常教学[[Discourse|话语]]、双议程融合与[[Class Consciousness|阶级意识]]催化** 2007 年正式推行的学习者特征以十项结果导向的人文特质形成 IB 内部共享词汇与日常教学评价话语。前理事会主席莫妮克·西弗里德（Monique Seefried）将其概括为“商学院头脑”（探究者、知识渊博、思考者、交流者）与“社工心灵”（有原则、胸襟开阔、懂得关爱、全面发展）的结合（Seefried, 2007）。结合国际学生身份可经由话语建构（Haugh, 2008）以及内部共享话语易促成群体极化（Sunstein, 2009）的机制，学习者特征成为推动全球 IB 学习者形成集体认同与[[Class Consciousness|阶级意识]]的关键媒介。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 > [!claim] [[Ian Hill|Hill, I.]]; 彭正梅等

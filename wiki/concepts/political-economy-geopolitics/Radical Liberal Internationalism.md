@@ -6,16 +6,18 @@ aliases:
 summary: "Sakwa 提出的概念，指以自由主义普遍主义和反多元立场为基础、支持干预主义和政权更迭的国际主义取向。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
 - region/global
 - theme/geopolitics
 - region/us
 related_concepts:
+  - "[[Internationalism]]"
   - "[[Sovereign Internationalism]]"
+  - "[[American Exceptionalism]]"
   - "[[Classical Geopolitics]]"
   - "[[Geopolitics]]"
   - "[[Hard Power]]"
@@ -32,11 +34,11 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-12'
-updated: 2026-10-22
+updated: 2026-12-14
 ---
 
 > [!info] 定义
-> 激进自由国际主义（radical liberal internationalism）是 Sakwa（2023）提出的概念，指冷战后在美国取代 [[Sovereign Internationalism\|主权国际主义]] 的自由反多元立场。它基于美国例外论，不宽容非自由政权（尽管对美国盟友较为宽松），并以英美"基于规则的秩序"（rules-based order）的形态运作。这一秩序的拥护者假定自身在所有方面均具有优越性，以西方规范评估所有社会，并支持基于人道主义目标和政权更迭的干预策略([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 14]])。
+> 激进自由[[Internationalism|国际主义]]（radical liberal internationalism）是 Sakwa（2023）提出的概念，指冷战后在美国取代 [[Sovereign Internationalism\|主权国际主义]] 的自由反多元立场。它基于[[American Exceptionalism|美国例外论]]，不宽容非自由政权（尽管对美国盟友较为宽松），并以英美"基于规则的秩序"（rules-based order）的形态运作。这一秩序的拥护者假定自身在所有方面均具有优越性，以西方规范评估所有社会，并支持基于人道主义目标和政权更迭的干预策略([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 14]])。
 
 > [!quote|notitle]
 > "That was never an agreed-upon global standard. It was the creed of a hegemonic bloc whose proponents assumed they were superior in all respects."([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 14]])

@@ -4,9 +4,9 @@ title: "Argument_Darwish_2009_Queens"
 argument_key: "Argument_Darwish_2009_Queens"
 argument_display_title: "Education as a political act: Dewey, Freire and the (International Baccalaureate) Theory of Knowledge curriculum (Master's thesis)"
 argument_kind: "books"
-argument_related_count: 67
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 70
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "[[Bob Darwish|Darwish, B.]]"
@@ -42,7 +42,7 @@ tags:
   - school-reform
   - constructivism
 created: 2026-07-28
-updated: 2026-11-19
+updated: 2026-12-14
 sources:
   - "[[books/Darwish_2009_Queens/Darwish_2009_Queens|Darwish_2009_Queens]]"
 related_concepts:
@@ -66,6 +66,7 @@ related_concepts:
   - "[[Conscientization]]"
   - "[[Praxis]]"
   - "[[Knowledge Questions]]"
+  - "[[Instructional Design]]"
   - "[[Source of Knowledge]]"
   - "[[Reliability]]"
   - "[[Ways of Knowing]]"
@@ -84,6 +85,7 @@ related_concepts:
   - "[[Epoché]]"
   - "[[Critical Thinking]]"
   - "[[Hypothesis]]"
+  - "[[Student Attitude]]"
   - "[[Reflexivity]]"
   - "[[Culture of Silence]]"
   - "[[Narration Sickness]]"
@@ -103,6 +105,7 @@ related_concepts:
   - "[[Curriculum as Process]]"
   - "[[Curriculum as Praxis]]"
   - "[[Classroom Debate]]"
+  - "[[Multiculturalism]]"
   - "[[Dehumanization]]"
 related_theories:
   - "[[Inquiry Cycle]]"
@@ -167,7 +170,7 @@ related_persons:
 ##### 主题四：IB 知识论（TOK）课程的案例引入与理论疑局
 
 > [!case] 课例1.1：IB TOK 课程中的[[Knowledge Questions\|知识问题]]探究与评估异化
-> - **教学设计意图** [[Theory of Knowledge\|TOK]] 课程旨在促使学生质疑[[Source of Knowledge\|知识的来源]]与[[Reliability\|可靠性]]，通过探究“[[Ways of Knowing\|认知方式]]”（WOK）与“[[Areas of Knowledge\|知识领域]]”（AOK）开展主动探究 (pp. 12–13)。
+> - **[[Instructional Design|教学设计]]意图** [[Theory of Knowledge\|TOK]] 课程旨在促使学生质疑[[Source of Knowledge\|知识的来源]]与[[Reliability\|可靠性]]，通过探究“[[Ways of Knowing\|认知方式]]”（WOK）与“[[Areas of Knowledge\|知识领域]]”（AOK）开展主动探究 (pp. 12–13)。
 > - **实践中的异化困境** 由于 [[International Baccalaureate|IBO]] 采用了高度标准化的外部评估（论文与演示文稿），教师与学生在实际操作中倾向于套用固定的解题公式与应试模板，导致本应具备解放性的批判性探究重新退化为一种新型的储蓄式应试技巧 (pp. 14–16)。
 > - **内容筛选的理论依据** 在审视 TOK 课程内容筛选标准时，[[Hilda Taba]]（1962）的知识层次理论成为"事实与主旨有效链接"的理论依据：课程不可停留在具体事实的[[Rote Learning\|机械记忆]]，而须通过结构化设计将事实上升为抽象主旨与思维技能 (p. 21)。
 
@@ -313,7 +316,7 @@ related_persons:
 >   杜威揭示，由于未成年儿童本能上并不具备对纯粹抽象探究的本能 (Dewey, 1943, p. 44)，强迫心智专注于死板教材必然引发注意力的自然游离。教师不得不将绝大部分课堂时间用于压抑学生的身体活动 (Dewey, 1961, p. 141; p. 35)。
 > 
 > - **机械化姿态与探究本能的掐灭**
->   强迫学生操纵符号进行背诵或套用特定标准公式，使探究态度退化为机械习惯而非思考 (Dewey, 1929, p. 178; p. 34)。
+>   强迫学生操纵符号进行背诵或套用特定标准公式，使探究[[Student Attitude|态度]]退化为机械习惯而非思考 (Dewey, 1929, p. 178; p. 34)。
 > 
 > - **恶性循环**
 >   自上而下的获取原则无法在学生心中引发真正的理智难题 (Skilbeck, 1970, p. 26; p. 35)。生理与心理的焦虑转化为躁动，镇压身体因而成为传统课堂维持秩序的唯一手段。
@@ -596,7 +599,7 @@ related_persons:
 >   TOK 课程指南将认识者（单数与复数）置于课程的核心图解中央，四周由各种知识领域（Areas of Knowledge / AOK）与认知方式（Ways of Knowing / WOK）所环绕。这一架构明确拒绝了“空白知者”假设，承认学生作为认识主体的切身经验价值 (p. 72; IBO, 2007, p. 4)。
 > 
 > - **与杜威在做中学与反思探究的深度契合**
->   TOK 课程强调[[Reflexivity\|反思性]]质询（Reflective Questioning）与开放讨论，鼓励学生追问我们如何知道我们所宣称知道的，在[[Classroom Debate\|课堂辩论]]中践行[[Learning by Doing\|在做中学]]，培育民主社会所需的批判思维与多元文化包容度 (pp. 74–76)。
+>   TOK 课程强调[[Reflexivity\|反思性]]质询（Reflective Questioning）与开放讨论，鼓励学生追问我们如何知道我们所宣称知道的，在[[Classroom Debate\|课堂辩论]]中践行[[Learning by Doing\|在做中学]]，培育民主社会所需的批判思维与[[Multiculturalism|多元文化]]包容度 (pp. 74–76)。
 > 
 > - **与弗莱雷对话理念的横向契合**
 >   TOK 课程打破了传统教师单向宣讲的[[Narration Sickness\|叙事病]]，要求教师扮演质询者与促进者角色，引导学生倾听不同文化背景同伴的声音，审查自身的隐蔽偏见与意识形态教条 (pp. 76–78)。

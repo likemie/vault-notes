@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 43
+person_related_count: 46
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Didaktik]]"
   - "[[Liberal Education]]"
+  - "[[Student Attitude]]"
   - "[[Creativity Training]]"
   - "[[Doctoral Dissertation]]"
   - "[[Heart and Mind for Wanting to Learn]]"
@@ -51,6 +52,7 @@ related_concepts:
   - "[[Deficiencies Model for an Introduction]]"
   - "[[Paradigm]]"
   - "[[Democratic Education]]"
+  - "[[Multiculturalism]]"
 related_theories:
   - "[[Cultural Models]]"
   - "[[Confucian Learning Tradition]]"
@@ -60,6 +62,7 @@ related_methods:
   - "[[Ethnography]]"
   - "[[Autoethnography]]"
 related_persons:
+  - "[[Johann Wolfgang von Goethe]]"
   - "[[Friedrich Schiller]]"
   - "[[Kurt Fischer]]"
   - "[[Socrates]]"
@@ -74,7 +77,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-21
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 > [!person-profile] 人物档案
@@ -86,9 +89,9 @@ updated: 2026-11-15
 > - 中国成长，大学阶段学习德语文学([[Argument_Li_2012_Cambridge\|Li, 2012, p.xiii]])
 > - 1977 年通过文革后首届[[Gaokao\|高考]]，录取率约 4.7%（5,700,000 人报考, 27,000 人录取），被第二志愿——一所以外语著称的高校——录取([[Argument_Li_2012_Cambridge\|Li, 2012, pp.2–3]])
 > - 大学四年主要由西德外教授课，课程设置贴近德国[[Didaktik\|教学理论]]，实质接受了具有德国色彩的[[Liberal Education\|博雅教育]]([[Argument_Li_2012_Cambridge\|Li, 2012, p.3]])
-> - 大学期间学习德语语言、文学与西方艺术史，阅读歌德、[[Friedrich Schiller|席勒]]、海涅、卡夫卡、布莱希特等大量德语作家，同时接触莫扎特、贝多芬等西方音乐([[Argument_Li_2012_Cambridge\|Li, 2012, p.4]])
+> - 大学期间学习德语语言、文学与西方艺术史，阅读[[Johann Wolfgang von Goethe|歌德]]、[[Friedrich Schiller|席勒]]、海涅、卡夫卡、布莱希特等大量德语作家，同时接触莫扎特、贝多芬等西方音乐([[Argument_Li_2012_Cambridge\|Li, 2012, p.4]])
 > - 大学毕业后留校教授德语数年，随后因婚姻移民美国([[Argument_Li_2012_Cambridge\|Li, 2012, pp.5–6]])
-> - 初到美国时英语很差，在佛蒙特州高中担任代课教师（本应教德语却被安排了英语课），对美国学生对学习的冷漠态度感到震惊——这段经历后来成为研究议程的重要触发点([[Argument_Li_2012_Cambridge\|Li, 2012, pp.6–7]])
+> - 初到美国时英语很差，在佛蒙特州高中担任代课教师（本应教德语却被安排了英语课），对美国学生对学习的冷漠[[Student Attitude|态度]]感到震惊——这段经历后来成为研究议程的重要触发点([[Argument_Li_2012_Cambridge\|Li, 2012, pp.6–7]])
 > - 在匹兹堡大学学习儿童[[Creativity Training\|创造力培养]]([[Argument_Li_2012_Cambridge\|Li, 2012, p.xiii, p.8]])
 > - 阅读 Howard Gardner 的《Frames of Mind》后决定申请哈佛大学教育学院，随后被录取，师从 Howard Gardner 与 [[Kurt Fischer]] 攻读人类发展与心理学博士([[Argument_Li_2012_Cambridge\|Li, 2012, p.8]])
 > - 1990 年代末完成[[Doctoral Dissertation|博士论文]]，以[[Heart and Mind for Wanting to Learn\|好學心]]为核心研究概念([[Argument_Li_2012_Cambridge\|Li, 2012, p.ix]])
@@ -200,6 +203,6 @@ Li 强调这些是**文化层面**的模型（culture-level models），而非�
 > [!warning] 争议与批评
 > - Li 的研究以自传体[[Ethnography\|民族志]]（[[Autoethnography]]）为重要方法来源，第 1 章的个人经历构成了全书论证的经验基础。这种方法的优势在于深度与亲历性，但将个人体验直接上升为[[Cultural Models\|文化模型]]，存在从"我"到"我们"的归纳跳跃（Li 本人在前言中承认研究聚焦"一般文化取向"的局限，见 Li, 2012, p.xi）
 > - 六主题框架的提炼过程未在第 1 章中被方法论化——Li 没有说明她是如何从几百条童年回忆中筛选出恰好六个主题的，筛选标准不够透明
-> - "学习偏惠高能力者"作为西方学习传统第五主题，可能过于简化了西方教育内部对平等主义的长期追求——从[[John Dewey\|杜威]]的[[Democratic Education\|民主教育]]到当代多元文化教育运动，西方传统内部也存在大量反例
+> - "学习偏惠高能力者"作为西方学习传统第五主题，可能过于简化了西方教育内部对平等主义的长期追求——从[[John Dewey\|杜威]]的[[Democratic Education\|民主教育]]到当代[[Multiculturalism|多元文化教育]]运动，西方传统内部也存在大量反例
 
 ---

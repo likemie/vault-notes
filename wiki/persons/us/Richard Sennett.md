@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 13
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Alienation]]"
   - "[[Nationalism]]"
+  - "[[Multiculturalism]]"
   - "[[Geopolitics]]"
   - "[[Technological Republic]]"
   - "[[Post-Nationalism]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 ---
@@ -88,7 +89,7 @@ updated: 2026-11-15
 
 > [!influence-path] 影响路径
 > - **城市社会学与公共空间研究** 深刻影响了全球关于城市包容性、公共领域衰退与日常社会交往的理论探索。
-> - **多元文化主义与后国家协作** 为批判同质化民族主义、倡导多元异质群体的非暴力共存提供了社会学[[Analytic Framework|分析框架]]。
+> - **[[Multiculturalism|多元文化主义]]与后国家协作** 为批判同质化民族主义、倡导多元异质群体的非暴力共存提供了社会学[[Analytic Framework|分析框架]]。
 > - **[[Geopolitics|地缘政治]]反思与批评** 卡普与扎米斯卡（[[Argument_Karp_Zamiska_2025_Technological_Republic|Karp & Zamiska, 2025]]）在《[[Technological Republic|技术共和国]]》中指出，桑内特将国家认同等同于“恶”的后国家左翼立场，直接导致现代西方缺乏捍卫公共善与自由政体的精神动员纽带。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 198)]]
 
 > [!evidence-grid-a] 相关研究索引

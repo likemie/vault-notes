@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 51
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "1924"
 died: "2000"
 lifespan: "1924–2000"
@@ -25,19 +25,66 @@ tags:
   - theme/pedagogic-discourse
   - region/uk
 related_arguments:
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02]]"
   - "[[Argument_Ball_2008_SR]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Grace_2010_NZJES]]"
+  - "[[Argument_Cowen_2023_CE]]"
   - "[[Argument_McPhail_2023_JCS]]"
   - "[[Argument_Segerholm_Lindgren_Novak_2022_SJER]]"
   - "[[Argument_Lim_2013_APJE]]"
   - "[[Argument_Lim_2015_CurricInq]]"
-  - "[[Argument_Cowen_2023_CE]]"
+related_concepts:
+  - "[[International Education]]"
+  - "[[Positivism]]"
+  - "[[Interpretivism]]"
+  - "[[Regulative and Instructional Discourse]]"
+  - "[[Recontextualization]]"
+  - "[[Horizontal Knowledge Structure]]"
+  - "[[Totally Pedagogised Society]]"
+  - "[[Social Class]]"
+  - "[[New Sociology of Education]]"
+  - "[[Discourse]]"
+  - "[[Grand Theory]]"
+  - "[[Areas of Knowledge]]"
+  - "[[Champ]]"
+  - "[[Value Neutrality]]"
+  - "[[Commensuration]]"
+  - "[[Theoretical Perspective]]"
+  - "[[Epistemology]]"
+  - "[[Output-Oriented Governance]]"
+  - "[[Critical Pedagogy]]"
+  - "[[Didaktik]]"
+  - "[[Sacred and Profane Knowledge]]"
+  - "[[Cultural Capital]]"
+  - "[[Habitus]]"
+  - "[[Determinism]]"
+  - "[[Cumulative Innovation]]"
+  - "[[Curricular Form]]"
+related_theories:
+  - "[[Bernstein's Theory of Pedagogic Codes]]"
+  - "[[Phenomenology]]"
+  - "[[Thomas Theorem]]"
+  - "[[Social Realism]]"
+  - "[[Curriculum Design Coherence Model]]"
+  - "[[Radical Constructivism]]"
+  - "[[Critical Theory]]"
+related_methods:
+  - "[[Discourse Analysis]]"
+  - "[[Analytic Framework]]"
+  - "[[Critical Discourse Analysis]]"
+related_persons:
+  - "[[Robert Cowen]]"
+  - "[[Pierre Bourdieu]]"
+  - "[[Stephen Ball]]"
+  - "[[Michael Young]]"
+related_facts:
+  - "[[NZ Curriculum Refresh 2021-2026]]"
+  - "[[Swedish Schools Inspectorate]]"
 confidence: high
 status: completed
 created: '2026-06-06'
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 > [!person-profile] 人物档案
@@ -68,7 +115,7 @@ updated: 2026-12-09
 > - **1958–1971 — 语言代码与阶级再生产阶段** 着力解释工人阶级子弟在主流学校教育中遭遇普遍失败的机制，探讨语言交往模式在社会不平等再生产中的中介角色。
 >   - **代表著作** *Class, Codes and Control, Vol. 1* (1971); *Education Cannot Compensate for Society* (1970)（[[Argument_Grace_2010_NZJES|Grace, 2010, p. 91]]）。
 >   - **关键概念／方法** 限制代码（restricted code）、精致代码（elaborated code）、社会阶层。
->   - **阶段转向** 从经验社会语言学观察升华为分析宏观社会阶级结构如何内化为微观沟通代码的社会学理论。
+>   - **阶段转向** 从经验社会语言学观察升华为分析宏观[[Social Class|社会阶级]]结构如何内化为微观沟通代码的社会学理论。
 > - **1971–1985 — 教育知识分类、框架与传递阶段** 深入学校课程结构、教学组织形式与评估机制的内部运作规律。
 >   - **代表著作** *Class, Codes and Control, Vol. 3: Towards a Theory of Educational Transmissions* (1975/1977)。
 >   - **关键概念／方法** 分类（classification）、框架（framing）、聚集型代码与整合型代码。
@@ -107,20 +154,20 @@ updated: 2026-12-09
 > [!influence-path] 影响路径
 > - **理论路径** 启发国际[[Critical Pedagogy|批判教育学]]与课程社会学，其晚期弟子将这一脉络发展为[[Social Realism|社会实在论]]（Social Realism）与合法化代码理论（Legitimation Code Theory, LCT）。
 > - **方法路径** 为课程文本分析与课堂[[Discourse Analysis|话语分析]]提供操作矩阵（分类与框架指数、再脉络化规则、[[Curriculum Design Coherence Model|CDCM]] 课程设计连贯性模型），使宏观意识形态分析落实为微观测量。
-> - **政策与治理批判** “代码差异非文化赤字”论断冲击了 1970 年代英国补偿教育政策；当代研究则援引其再脉络化与弱语法理论评估新西兰课程改革及[[Swedish Schools Inspectorate|瑞典学校督察局]]循证标准困境（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]; [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022, p. 653]]）。
+> - **政策与治理批判** “代码差异非文化赤字”论断冲击了 1970 年代英国补偿教育政策；当代研究则援引其再脉络化与弱语法理论评估[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]及[[Swedish Schools Inspectorate|瑞典学校督察局]]循证标准困境（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]; [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022, p. 653]]）。
 > - **比较教育前沿** [[Robert Cowen|罗伯特·考恩]]评价伯恩斯坦 2001 年的[[Totally Pedagogised Society|全盘教育化社会]]构想，认为其以涂尔干式思维把监控资本主义与人工智能教学时代传统学校之外的教育关系转化为严谨的社会学概念（[[Argument_Cowen_2023_CE|Cowen, 2023, pp. 335–336]]）。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 运用伯恩斯坦[[Regulative and Instructional Discourse|规约性话语与教学性话语]]理论评估新西兰国家课程改革中概念知识遭排挤的[[Epistemology|认识论]]危机（p. 111）。
 > - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 借助伯恩斯坦全盘教育化社会概念剖析 21 世纪数字监控与资本主义教学关系向全社会的无界蔓延（pp. 335–336）。
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 运用伯恩斯坦隐性[[Didaktik|教学理论]]批判新加坡小学均等化改革，揭示探究教学对工薪家庭施加的隐性门槛。
-> - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 将伯恩斯坦教学代码、分类与框架以及[[Sacred and Profane Knowledge|神圣与世俗知识]]理论作为分析框架，实证剖析新加坡中等教育思维课程与精英阶级再生产。
+> - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 将伯恩斯坦教学代码、分类与框架以及神圣与[[Sacred and Profane Knowledge|世俗知识]]理论作为[[Analytic Framework|分析框架]]，实证剖析新加坡中等教育思维课程与精英阶级再生产。
 
 ---
 
 > [!person-network] 关系网络
 > - **师承与思想渊源** 埃米尔·涂尔干（提供有机团结、集体意识与分类控制的社会学基石）、米歇尔·福柯（话语规则与微观权力运作）。
-> - **学术盟友与理论互鉴** [[Michael Young|迈克尔·扬]]（1970 年代共同开辟知识社会学转向，晚年共同促成社会实在论复兴）、[[Pierre Bourdieu|皮埃尔·布迪厄]]（布迪厄偏重外部[[Cultural Capital|文化资本]]与[[Champ|场域]][[Habitus|惯习]]，伯恩斯坦剖析教育知识内部传递的代码与分类语法）、[[Stephen Ball|斯蒂芬·鲍尔]]（运用伯恩斯坦横向知识结构重构英国教育社会学史）。
+> - **学术盟友与理论互鉴** 迈克尔·扬（1970 年代共同开辟知识社会学转向，晚年共同促成社会实在论复兴）、[[Pierre Bourdieu|皮埃尔·布迪厄]]（布迪厄偏重外部[[Cultural Capital|文化资本]]与[[Champ|场域]][[Habitus|惯习]]，伯恩斯坦剖析教育知识内部传递的代码与分类语法）、[[Stephen Ball|斯蒂芬·鲍尔]]（运用伯恩斯坦横向知识结构重构英国教育社会学史）。
 > - **论敌与方法论对立** 微观现象学派、常人方法学派与主观互动论者；保守派语言赤字论者。
 
 ---
@@ -143,7 +190,7 @@ updated: 2026-12-09
 > - [[Argument_Ball_2008_SR|Ball (2008)]] — 指出伯恩斯坦过于精密且高度抽象的形式化概念体系虽具生产力，但也筑起了较高的学术理解门槛，在一定程度上加剧了教育社会学内部语言壁垒的割裂。
 
 > [!warning] 未解问题与边界
-> 伯恩斯坦的结构代码模型在解释宏观权力与制度分类方面解释力强，但在解释行动者微观日常能动性与意外创造时偶显[[Determinism|决定论]]色彩；在移动互联、人工智能与社交媒体普及的当代，代码控制如何在传统课堂之外的虚拟空间重组，仍待后续研究拓展。
+> 伯恩斯坦的结构代码模型在解释宏观权力与制度分类方面解释力强，但在解释行动者微观日常能动性与意外创造时偶显[[Determinism|决定论]]色彩；在移动互联、人工智能与社交媒体普及的当代，代码控制如何在传统课堂之外的虚拟空间重组，仍待[[Cumulative Innovation|后续研究]]拓展。
 
 ---
 

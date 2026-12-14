@@ -11,7 +11,7 @@ subtype: organization
 region: hong-kong
 fact_region: "hong-kong"
 fact_kind: "organization"
-fact_related_count: 13
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -25,6 +25,8 @@ tags:
   - theme/international-schools
 related_concepts:
   - "[[International Baccalaureate]]"
+  - "[[Global Perspectives]]"
+  - "[[Multiculturalism]]"
   - "[[Champ]]"
   - "[[Fourth Culture]]"
   - "[[Scaling Up]]"
@@ -45,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-16'
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -57,7 +59,7 @@ updated: 2026-12-13
 > - **成立时间 / 创设背景** 1967 年由香港政府制定专有条例设立，初衷是为在港英国公务员、商人与专业人士子女提供能衔接英国本土教育体系的公立标准英语教育，早期严格规定本地华人学生比例不得超过总学额的 10%。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, p. 4)]]
 > - **总部地点 / 业务辐射** 设于中国香港，办学网络覆盖全港主要区域，涵盖 22 所幼儿园、小学、中学及一贯制学校。
 > - **法人属性与经费基础** 法定非营利教育信托实体；历史上曾长期接受香港政府经常性财政资助（Subvention），后逐步转向自负盈亏与学费资助独立运作模式。
-> - **核心宗旨** 提供全面英语教学环境与[[International Baccalaureate|国际文凭]]（IB）等跨国通用课程，培养具备双语能力与全球视野的多元文化学习者。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 4–5)]]
+> - **核心宗旨** 提供全面英语教学环境与[[International Baccalaureate|国际文凭]]（IB）等跨国通用课程，培养具备双语能力与[[Global Perspectives|全球视野]]的[[Multiculturalism|多元文化]]学习者。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 4–5)]]
 
 ---
 

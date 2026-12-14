@@ -8,7 +8,7 @@ aliases:
 summary: "英国殖民当局在英属印度确立的自上而下文化同化与精英教育政策，旨在通过英语教育培养血统为印度人但思想道德智识全盘英国化的中介买办阶层以巩固殖民统治。本尼迪克特·安德森将其界定为大英帝国官方民族主义的核心范式，并揭示其导致同化精英成为本土异乡人且晋升仕途遭永久封锁的内在矛盾。"
 type: concept
 domain: "comparative-education"
-related_count: 24
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Naturalization]]"
   - "[[Intercultural Education]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Multiculturalism]]"
   - "[[Epistemic Value]]"
   - "[[Bureaucracy]]"
   - "[[Champ]]"
@@ -30,6 +31,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Barmecide Feast]]"
   - "[[Alienation]]"
+  - "[[Captive Mind]]"
   - "[[Construct]]"
   - "[[Administrative Pilgrimage]]"
 related_theories:
@@ -52,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-12
-updated: 2026-11-15
+updated: 2026-12-14
 ---
 
 ---
@@ -72,7 +74,7 @@ updated: 2026-11-15
 
 > [!boundary]- 概念边界
 > - 区别于早期西班牙殖民归化：早期西班牙帝国在美洲与菲律宾推行的同化以天主教宗教改宗为核心，行动源于前现代日常[[Pragmatic Paradigm|实用主义]]；麦考利主义则出自维多利亚时代高度自觉的理性科层设计，依托标准化现代学校推行纯粹世俗层面的文化与心智改造。
-> - 区别于多元文化教育：麦考利主义建立在欧洲中心主义的文化绝对优越论之上，公开贬低本土文明典籍的[[Epistemic Value|认识价值]]，以单向强制替代双向文化互鉴。
+> - 区别于[[Multiculturalism|多元文化教育]]：麦考利主义建立在欧洲中心主义的文化绝对优越论之上，公开贬低本土文明典籍的[[Epistemic Value|认识价值]]，以单向强制替代双向文化互鉴。
 
 ---
 
@@ -143,7 +145,7 @@ updated: 2026-11-15
 
 > [!debates|notitle] 学术争议
 >
-> > [!axis] 文明启蒙传播 vs 殖民心智规训
+> > [!axis] 文明启蒙传播 vs [[Captive Mind|殖民心智]]规训
 > > 争论麦考利英语教育政策究竟是向东方输入近代科学理性的文明化使命，还是旨在消解本土主体性的精神殖民技术。
 > >
 > > - **自由主义帝国史观** 强调英语教育引进了现代科学、议会民主与法治观念，客观推动了印度社会世俗化与近代转型。[[Argument_Anderson_2016_Verso_Ch06|(Anderson, 2016, p. 93)]]

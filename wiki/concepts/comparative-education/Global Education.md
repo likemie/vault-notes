@@ -5,7 +5,7 @@ aliases:
 summary: "将国际思维融入国内教育体制、引导学习者理解跨国界世界性议题及多系统互联关系的教育形态；以非国家中心视角培养包含五个维度的全球视野，与以国家间交流为重心的传统国际教育形成区分。"
 type: concept
 domain: "comparative-education"
-related_count: 12
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -15,11 +15,13 @@ tags:
   - theme/globalization
   - theme/curriculum
 related_concepts:
+  - "[[Global Perspectives]]"
   - "[[International Education]]"
   - "[[Unit of Analysis]]"
   - "[[Development Education]]"
   - "[[Champ]]"
   - "[[International Schools]]"
+  - "[[Multiculturalism]]"
   - "[[Hidden Curriculum]]"
   - "[[Discourse]]"
   - "[[Global Citizenship]]"
@@ -42,7 +44,7 @@ updated: 2026-12-14
 ---
 
 > [!def] Global Education
-> **全球教育（Global Education）** 是将国际思维融入国内教育体制，引导学习者认识跨国界全球议题及生态、文化、经济、政治与科技跨系统相互联结关系的教育形态（Marshall, 2006; Hanvey, 1976）。它起源于对资源短缺、军备竞赛、移民、失业、通货膨胀与人口过剩等世界性问题的回应（Alger & Harf, 1984），核心目标在于培养学习者的全球视野。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **全球教育（Global Education）** 是将国际思维融入国内教育体制，引导学习者认识跨国界全球议题及生态、文化、经济、政治与科技跨系统相互联结关系的教育形态（Marshall, 2006; Hanvey, 1976）。它起源于对资源短缺、军备竞赛、移民、失业、通货膨胀与人口过剩等世界性问题的回应（Alger & Harf, 1984），核心目标在于培养学习者的[[Global Perspectives|全球视野]]。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以跨系统、跨国界的全球性议题和全人类共同处境为教学内容，打破单一民族国家的[[Analytic Framework|分析框架]]。
@@ -67,7 +69,7 @@ updated: 2026-12-14
 > [!feature] 全球视野五向度（Hanvey, 1976）
 > - **全球化意识** 觉察自身世界观受文化脉络塑造，理解他人可能持有截然不同的视角。
 > - **全球现况认知** 掌握人口成长、资源配置、经济变迁与生态状况等当下世界发展的整体态势。
-> - **跨文化认知** 理解全球多元文化观念与实践的异同，反思自身文化在人类文化谱系中的位置。
+> - **跨文化认知** 理解全球[[Multiculturalism|多元文化]]观念与实践的异同，反思自身文化在人类文化谱系中的位置。
 > - **全球动态认识** 理解经济、政治、科技与生态等跨国系统之间相互连动与牵制的运作机制。
 > - **人类抉择认知** 认识个人、群体与国家在全球问题面前所面临的行动选择及其长远后果。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 

@@ -6,17 +6,37 @@ aliases:
 summary: "Cowen（2023）对比较教育学术史中不断重演的四类理论与方法论偏差的诊断，包括进步假设、地方主义、借用成瘾与科学混乱"
 type: concept
 domain: "comparative-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 17
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/comparative-education
   - theory/critical-theory
+related_concepts:
+  - "[[Cognitive Bias]]"
+  - "[[Epistemology]]"
+  - "[[Geopolitics]]"
+  - "[[Document]]"
+  - "[[Four Forms of Understanding of Comparative Education]]"
+  - "[[Paradigm]]"
+  - "[[Scientific Method]]"
+  - "[[Variable]]"
+  - "[[Multiculturalism]]"
+  - "[[Doxa]]"
+  - "[[Causality]]"
+  - "[[Big Ideas]]"
+  - "[[Theoretical Perspective]]"
+  - "[[Discipline-Based Theory]]"
+related_persons:
+  - "[[Robert Cowen]]"
+  - "[[Francis Bacon]]"
+related_arguments:
+  - "[[Argument_Cowen_2023_CE]]"
 confidence: medium
 status: draft
 created: 2026-07-04
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -31,15 +51,15 @@ updated: 2026-12-09
 
 > [!boundary]- 概念边界
 > - 不等于具体研究方法失误 — 四种罪过聚焦学科共同体反复沿用的宏观认识论与政治假设，区别于抽样、测量或统计检验的技术错误。
-> - 不等于 [[Four Forms of Understanding of Comparative Education|比较教育的四种理解形式]] — 四种理解形式分析学院内并存的研究范式及其政治结盟，四种罪过诊断跨代学者的常见自我误判。
+> - 不等于 [[Four Forms of Understanding of Comparative Education|比较教育的四种理解形式]] — 四种理解形式分析学院内并存的[[Paradigm|研究范式]]及其政治结盟，四种罪过诊断跨代学者的常见自我误判。
 
 ---
 
 > [!feature] 核心要素
 > - **进步假设** 默认学科发展遵循目的论轨迹，认定经历早期失误后必然成熟并皈依实证[[Scientific Method|科学方法]]的比较社会科学（如 Noah and Eckstein, 1969 的学科史叙事）。
 > - **地方主义** 默认大西洋中部（Mid-Atlantic）轴心天然定义着全球比较教育的政治议题、学术视角与研究方向，忽略非西方语境的复杂性。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 328–329)]]
-> - **借用成瘾** 不加批判地移植宏大词汇（如省去经济、政治或文化限定词的全球化）或模式[[Variable|变量]]、第三世界、多元文化社会、儒家学说等标签，借快速引用逃避地方情境分析。
-> - **科学混乱** 将科学视作不言自明的前提，实则混杂了计量经济学模型（Noah, 1973）、物理学式精确预测（Holmes, 1984）、[[Francis Bacon|培根]]式探寻[[Causality|因果关系]]以及拥有海量硬数据四种互不相容的含义。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 328)]]
+> - **借用成瘾** 不加批判地移植宏大词汇（如省去经济、政治或文化限定词的全球化）或模式[[Variable|变量]]、第三世界、[[Multiculturalism|多元文化]]社会、儒家学说等标签，借快速引用逃避地方情境分析。
+> - **科学混乱** 将科学视作[[Doxa|不言自明]]的前提，实则混杂了计量经济学模型（Noah, 1973）、物理学式精确预测（Holmes, 1984）、[[Francis Bacon|培根]]式探寻[[Causality|因果关系]]以及拥有海量硬数据四种互不相容的含义。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 328)]]
 
 ---
 
@@ -47,7 +67,7 @@ updated: 2026-12-09
 > **代际误判与学术自负** 这类命题围绕学科为何反复陷入看似创新、实则僵化的自我合法化循环展开。
 
 > [!claim] [[Robert Cowen|Cowen, R.]]
-> **以进步叙事与大概念移植掩盖概念停滞** 每一代比较教育学者都会犯错并视之为胜利，例如以变量名取代国别名的主张（Noah, 1973, p. 114）虽打破传统，却也带来思想僵化风险。只要学科仍把目的论进步史观、美英中心视角、宏大概念移植与混乱的科学口号当作现成依据，便无法在重大地缘政治危机前建立连贯的理论视角。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 328–329)]]
+> **以进步叙事与[[Big Ideas|大概念]]移植掩盖概念停滞** 每一代比较教育学者都会犯错并视之为胜利，例如以变量名取代国别名的主张（Noah, 1973, p. 114）虽打破传统，却也带来思想僵化风险。只要学科仍把目的论进步史观、美英中心视角、宏大概念移植与混乱的科学口号当作现成依据，便无法在重大地缘政治危机前建立连贯的[[Theoretical Perspective|理论视角]]。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 328–329)]]
 
 ---
 
@@ -85,4 +105,4 @@ updated: 2026-12-09
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 提出比较教育的四种罪过，诊断进步假设、地方主义、借用成瘾与科学混乱对学科理论建设的制约（pp. 328–329）。
+> - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 提出比较教育的四种罪过，诊断进步假设、地方主义、借用成瘾与科学混乱对[[Discipline-Based Theory|学科理论]]建设的制约（pp. 328–329）。

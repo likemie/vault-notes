@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 216
+fact_related_count: 217
 fact_related_level: 21
 fact_related_stars: "💎💎💎💎💎💎💎"
 fact_related_color: "#fecdd3"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Foundational Literacy and Numeracy]]"
   - "[[Scientific Literacy]]"
   - "[[Scientific Explanation]]"
+  - "[[Multiculturalism]]"
   - "[[Learner Autonomy]]"
   - "[[Algorithmic Bias]]"
   - "[[Lifelong Learning]]"
@@ -249,7 +250,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 
 ---
@@ -297,7 +298,7 @@ updated: 2026-12-12
 > - **2006 — [[Scientific Literacy|科学素养]]首测** 科学确立为主测领域，系统评估解释科学现象、设计评价科学探究及[[Scientific Explanation|科学解释]]数据证据的能力，完成三大基础领域的完整轮换。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, p. 31)]]
 > - **2012 — 计算机交互式问题解决与财经素养首测** 数学第二轮主测中首度引入基于计算机的动态交互式问题解决，要求学生通过探索未完全透露的系统规则解决黑箱问题；同步首度设立个人金融与理财风险认知选测。
 > - **2015 — 协作问题解决与全面计算机化测评首测** 科学第二轮主测中彻底告别纸笔测试全面推行计算机化测评（CBA）；首次推出“协作问题解决”模块，通过人机拟真对话代理人评估多方协商与共同解决复杂难题的社会交互能力。
-> - **2018 — 全球胜任力首测** 阅读第二轮主测中设立全球胜任力评估模块，测度学生审视本土与全球多元议题、理解多元文化视角、进行开放得体跨文化互动以及采取集体福祉行动的综合素养。
+> - **2018 — 全球胜任力首测** 阅读第二轮主测中设立全球胜任力评估模块，测度学生审视本土与全球多元议题、理解[[Multiculturalism|多元文化]]视角、进行开放得体跨文化互动以及采取集体福祉行动的综合素养。
 > - **2022 — 创造性思维首测** 数学第三轮主测中设立创造性思维评估模块，评估学生提出多样化想法、提出新颖原创方案以及评估并改善他人构想的日常创造力能力。
 > - **2025 — 不确定世界中的科学探究与数字化[[Learner Autonomy|自主学习]]首测** 科学第三轮主测全新聚焦于在信息爆炸与算法不确定性环境中评估证据真实性、防范[[Algorithmic Bias|算法偏差]]与科学探究决策能力，并首度引入数字化环境自律学习（LDW）模块。
 

@@ -10,7 +10,7 @@ subtype: policy
 region: hong-kong
 fact_region: "hong-kong"
 fact_kind: "policy"
-fact_related_count: 23
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
   - level/k12
 related_concepts:
   - "[[General Education]]"
+  - "[[Alienation]]"
   - "[[Analytical Stance]]"
   - "[[Zhonghua Minzu]]"
   - "[[Critical Thinking]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-10-30
+updated: 2026-12-14
 ---
 
 ---
@@ -60,7 +61,7 @@ updated: 2026-10-30
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 2021年由香港特别行政区政府教育局正式发布并于同年9月推行。
 > - **适用对象 / 范围** 香港特别行政区所有高中的中四至中六学生。
-> - **问题背景** 2019年[[2019 Hong Kong Protests\|反修例运动]]爆发后，港府及北京认为[[General Education\|通识教育]]科（LS）是导致青年人产生疏离感和参与抗争的根本原因，指责其课程缺乏正确的国家认知和立场定位（pp.141, 148）。
+> - **问题背景** 2019年[[2019 Hong Kong Protests\|反修例运动]]爆发后，港府及北京认为[[General Education\|通识教育]]科（LS）是导致青年人产生[[Alienation|疏离]]感和参与抗争的根本原因，指责其课程缺乏正确的国家认知和立场定位（pp.141, 148）。
 > - **制度位置** 作为高中四大核心必修科目之一，彻底取代了实施12年的通识教育科，成为国安法落地后重构青年国族身份认同的核心课程载体（p.141）。
 
 ---

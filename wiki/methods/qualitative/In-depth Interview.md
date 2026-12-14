@@ -7,9 +7,9 @@ summary: "质性访谈中最核心的变体，通过与受访者进行持续深�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 77
-method_related_level: 7
-method_related_stars: "💎💎⭐"
+method_related_count: 80
+method_related_level: 8
+method_related_stars: "💎💎⭐⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Habitus]]"
   - "[[Theory of Knowledge]]"
   - "[[Space Production]]"
+  - "[[Multiculturalism]]"
   - "[[Peidu]]"
   - "[[School Choice]]"
   - "[[Learner-Centred Education]]"
@@ -61,6 +62,7 @@ related_methods:
   - "[[Interview Protocol]]"
   - "[[Transcription in Qualitative Research]]"
   - "[[Coding in Qualitative Research]]"
+  - "[[Thematic Analysis]]"
   - "[[Narrative Analysis]]"
   - "[[Progressive Focussing]]"
   - "[[Member Checking]]"
@@ -80,6 +82,7 @@ related_facts:
   - "[[Fabricating Quality in European Education]]"
   - "[[European Commission]]"
   - "[[Eurydice]]"
+  - "[[ASEAN]]"
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
@@ -104,7 +107,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-22
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -134,7 +137,7 @@ updated: 2026-11-19
 > [!method-stack] 方法层级
 > - **研究设计** [[Qualitative Research|质性研究]]，常嵌入[[Case Study|案例研究]]、[[Ethnography|民族志]]或[[Grounded Theory|扎根理论]]。
 > - **数据收集** 半结构化一对一访谈、[[Interview Protocol|访谈协议]]、录音与[[Transcription in Qualitative Research|转录]]。
-> - **分析方法** [[Coding in Qualitative Research|质性编码]]、主题分析、[[Phenomenology|现象学]]分析、[[Narrative Analysis|叙事分析]]。
+> - **分析方法** [[Coding in Qualitative Research|质性编码]]、[[Thematic Analysis|主题分析]]、[[Phenomenology|现象学]]分析、[[Narrative Analysis|叙事分析]]。
 > - **辅助技术** [[Progressive Focussing|渐进式聚焦]]法（[[Progressive Focussing|progressive focusing]]，Arksey & Knight, 1999）、追问策略、人员校验（[[Member Checking|member check]]）、[[Reflexivity|反身性]]备忘录。
 
 ---
@@ -196,7 +199,7 @@ updated: 2026-11-19
 > - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 抓住春节返乡与农忙两大战术性时间窗口，对中部县域 22 个重点家庭开展集中深入入户访谈与长期追踪回访，详尽记录求学账本与主观抉择。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 针对澳大利亚新南威尔士州（New South Wales, NSW）四所学校[[Theory of Knowledge|知识论]]（Theory of Knowledge, TOK）课程实施开展研究，对 22 名教师进行深度访谈并组织 8 组学生[[Focus Group|焦点小组]]。
 > - [[Argument_Cai_Gao_Liu_2025_HE|Cai et al. (2025)]] — 考察[[Guangdong-Hong Kong-Macau Greater Bay Area|粤港澳大湾区]][[Space Production|高等教育空间生产]]，深入访谈 39 名跨界高校教师（其中 30 名为关键制度节点人物）。
-> - [[Argument_Yu_2024_CE|Yu and Zhao (2024)]] — 多元文化视角下的儒家教育传统研究，对 37 名涵盖 15 个少数民族的大学生开展深度对话。
+> - [[Argument_Yu_2024_CE|Yu and Zhao (2024)]] — [[Multiculturalism|多元文化]]视角下的儒家教育传统研究，对 37 名涵盖 15 个少数民族的大学生开展深度对话。
 > - [[Argument_Teng_2025_CE|Teng and Wang (2025)]] — 农村[[Peidu|陪读]][[School Choice|择校]]微观动力学研究，深度访谈 128 名家长、教师与基层教育官员，并完成追踪回访。
 > - [[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]] — 中国学校[[Learner-Centred Education|以学习者为中心的教育]]（Learner-Centred Education, LCE）本土化研究，深入访谈 4 位校长与 9 位骨干教师。
 > - [[Argument_Rickinson_2022_UsingResearchWell|Rickinson, Walsh, et al. (2022, pp. 182–199)]] — 对澳大利亚 29 名教师与[[School Leadership|学校领导]]者做 27 场[[Semi-structured Interview|半结构化访谈]]，以 [[Qualitative Codebook|codebook]] 主题分析提炼[[Quality Use of Research Evidence Framework|高质量研究使用]]与[[Poor Research Use|劣质研究使用]]的六大特征。
@@ -207,4 +210,4 @@ updated: 2026-11-19
 > - [[Argument_Heinze_2009_RP|Heinze et al. (2009)]] — 对欧美 20 个重大科学突破团队的课题组长、科研人员与机构管理者开展 68 场深度半结构化访谈，结合档案资料深度重建突破性成果的微观孕育过程与组织环境约束。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 针对丹麦、芬兰与挪威 15 位参与学校改革起草的关键政策官员与委员会专家开展 60 至 90 分钟半结构化深度访谈，完整转录文本，深入挖掘政策起草中对行政[[Tacit Knowledge|默会知识]]与非正式学术网络的隐蔽依赖（pp. 535–538）。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 对曾在三大国际组织任职的 23 位芬兰教育专家开展 60 至 90 分钟半结构化深度访谈，挖掘跨国机构文官面对[[Learning Crisis|全球学习危机]][[Discourse|话语]]时的反思性与制度默会认知。
-> - [[Argument_Dang_2017_ORE|Dang (2017)]] — 对东盟秘书处高官、成员国教育部官员及专家开展 30 余场半结构化深度访谈，深入挖掘跨国高教治理背后的动机权衡与观念调适（pp. 3–4）。
+> - [[Argument_Dang_2017_ORE|Dang (2017)]] — 对[[ASEAN|东盟]]秘书处高官、成员国教育部官员及专家开展 30 余场半结构化深度访谈，深入挖掘跨国高教治理背后的动机权衡与观念调适（pp. 3–4）。

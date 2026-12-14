@@ -8,7 +8,7 @@ summary: "质性数据与内容分析中将离散分析单元与微观编码归�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 36
+method_related_count: 37
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Reflexivity]]"
   - "[[Emergence]]"
+  - "[[Inclusive Education]]"
   - "[[Feedback]]"
   - "[[Paradigm]]"
 related_theories:
@@ -63,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-06-24"
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -116,7 +117,7 @@ updated: 2026-11-11
 
 > [!proc] 质性分析程序（以斯普拉德利九大通用语义关系与包容层级归并为例）
 > 1. **九大语义关系矩阵扫描**
->    - 严格包含（Strict inclusion）：$X$ 是 $Y$ 的一种（如巡回讲评是教师[[Classroom Observation|课堂观察]]的一种形式）。
+>    - 严格包含（Strict [[Inclusive Education|inclusion]]）：$X$ 是 $Y$ 的一种（如巡回讲评是教师[[Classroom Observation|课堂观察]]的一种形式）。
 >    - 空间关系（Spatial）：$X$ 是 $Y$ 的一部分 / 场所（如教研室是教师非正式互动的空间）。
 >    - 因果关系（Cause-effect）：$X$ 是 $Y$ 的原因 / 结果（如管理问责失当是产生职业倦怠的原因）。
 >    - 理由关系（Rationale）：$X$ 是行动者做 $Y$ 的理由（如维护纪律是分组惩戒的解释理由）。
