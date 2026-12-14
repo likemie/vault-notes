@@ -77,7 +77,7 @@ updated: 2026-12-14
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 由美国哲学学会（American Philosophical Association，APA）于 1988–1989 年发起，[[Peter Facione|彼得·法西昂]]（Peter A. Facione）担任首席研究员，于 1990 年发布《德尔菲批判性思维共识报告》（Facione, 1990；据 [[Argument_Abrami_2015_RER|Abrami et al., 2015, pp. 277–278]] 转引）。
+> - **提出者与原始文本** 由美国哲学学会（American Philosophical Association，APA）于 1988–1989 年发起，[[Peter Facione|彼得·法西昂]]（Peter A. Facione）担任首席研究员，于 1990 年发布《德尔菲批判性思维共识报告》（Facione, 1990，转引自后述综合研究）。
 > - **原初问题** 20 世纪 80 年代末批判性思维的理论定义与测评工具高度分散，教学干预与测量构念脱节，难以开展跨研究定量综合。
 > - **理论资源与材料** 汇集来自哲学、教育学、心理学与物理学等领域的 46 位国际学者，涵盖 [[Robert Ennis|罗伯特·恩尼斯]]（Robert Ennis）、[[Matthew Lipman|马修·李普曼]]（Matthew Lipman）、理查德·保罗（Richard Paul）、哈维·西格尔（Harvey Siegel）与约翰·麦克佩克（John McPeck）等代表人物。
 > - **形成路径** 通过多轮[[Delphi Technique|德尔菲法]]历时两年反复征询、整合与投票（95% 专家赞成将技能与情意倾向并列），将批判性思维操作化为六大认知技能与七大情意倾向的双元架构。[[Argument_Abrami_2015_RER|(Abrami et al., 2015, pp. 277–278)]]
