@@ -13747,6 +13747,8 @@
     "Ian D. Graham et al., 2006": "Ian D. Graham et al., 2006",
     "Ian Hacking (1999)": "Ian Hacking, 1999",
     "Ian Hacking, 1999": "Ian Hacking, 1999",
+    "Ian Hill (2015)": "Ian Hill, 2015",
+    "Ian Hill, 2015": "Ian Hill, 2015",
     "Ian Manners (2002)": "Ian Manners, 2002",
     "Ian Manners, 2002": "Ian Manners, 2002",
     "Ianni (1996)": "Ianni, 1996",
@@ -22626,16 +22628,14 @@
     "Peterson & Meissel (2015)": "Peterson & Meissel, 2015",
     "Peterson & Meissel, 2015": "Peterson & Meissel, 2015",
     "Peterson (1970)": "Peterson, 1970",
-    "Peterson (1972a)": "Peterson, 1972a",
-    "Peterson (1972b)": "Peterson, 1972b",
+    "Peterson (1972)": "Peterson, 1972",
     "Peterson (1977)": "Peterson, 1977",
     "Peterson (1979)": "Peterson, 1979",
     "Peterson (1980)": "Peterson, 1980",
     "Peterson (1992)": "Peterson, 1992",
     "Peterson (2011)": "Peterson, 2011",
     "Peterson, 1970": "Peterson, 1970",
-    "Peterson, 1972a": "Peterson, 1972a",
-    "Peterson, 1972b": "Peterson, 1972b",
+    "Peterson, 1972": "Peterson, 1972",
     "Peterson, 1977": "Peterson, 1977",
     "Peterson, 1979": "Peterson, 1979",
     "Peterson, 1980": "Peterson, 1980",
@@ -128582,7 +128582,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/learning-science-cognitive-science/Ideal Learner.md"
       ],
       "title": "The history and development of international mindedness"
     },
@@ -134918,6 +134919,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Bulag_2024_CE.md"
+      ],
+      "title": ""
+    },
+    "Ian Hill, 2015": {
+      "aliases": [
+        "Ian Hill, 2015",
+        "Ian Hill (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ian Hill, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/curriculum/IB Learner Profile.md"
       ],
       "title": ""
     },
@@ -199996,29 +200012,14 @@
       "seen_in": [],
       "title": "Development and evaluation of an individualized learning unit in science for the junior high school"
     },
-    "Peterson, 1972a": {
+    "Peterson, 1972": {
       "aliases": [
-        "Peterson, 1972a",
-        "Peterson (1972a)"
+        "Peterson, 1972",
+        "Peterson (1972)"
       ],
       "doi": "",
       "identity_keys": [
-        "Peterson, 1972a"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md"
-      ],
-      "title": ""
-    },
-    "Peterson, 1972b": {
-      "aliases": [
-        "Peterson, 1972b",
-        "Peterson (1972b)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Peterson, 1972b"
+        "Peterson, 1972"
       ],
       "isbn": "",
       "seen_in": [

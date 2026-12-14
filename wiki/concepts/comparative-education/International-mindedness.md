@@ -8,10 +8,10 @@ aliases:
 summary: "国际文凭组织在21世纪提出的教育理念与培养目标，围绕多语言学习、跨文化理解和参与全球事务建构学习者品质"
 type: concept
 domain: "comparative-education"
-related_count: 26
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/international-education
   - theme/curriculum

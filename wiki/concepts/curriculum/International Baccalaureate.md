@@ -9,7 +9,7 @@ aliases:
 summary: "从国际学校共同资格发展而来的跨国课程与质量保障体系，通过课程核心、考试评价、区域支持和公共治理协调共同标准与地方实施。"
 type: concept
 domain: "curriculum"
-related_count: 80
+related_count: 86
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -337,7 +337,7 @@ updated: 2026-12-14
 > > [!axis] 精英再生产与双议程妥协
 > > 围绕 IB 究竟服务于全球和平理想，还是服务于跨国精英的社会再生产与资本需求展开讨论。
 > >
-> > - **资本再生产与精英化批评** 巴格纳尔（Bagnall, 1994）、韦宁克（Weenink, 2009）与多尔蒂（Doherty, 2009）认为 IB 提供全球[[Cultural Capital|文化资本]]并服务于特权与中产阶层的社会再生产策略；戴夫·希尔（D. Hill, 2006）更将其与新自由主义“资本的教育计划”相联系。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> > - **资本再生产与精英化批评** 巴格纳尔（Bagnall, 1994）、韦宁克（Weenink, 2009）与多尔蒂（Doherty, 2009）认为 IB 提供全球[[Cultural Capital|文化资本]]并服务于特权与中产阶层的社会再生产策略；戴夫·希尔（D. Hill, 2006）更将其与新自由主义“资本的教育计划”相联系。
 > > - **双议程妥协与第三条道路** 特里斯坦·邦内尔（Tristan Bunnell）指出，IB 的理想主义“全球和平议程”与实用主义“全球商业议程”构成互补妥协关系；随着 1999 年后的品牌统一、学习者特征[[Discourse|话语]]与数字社群建设，IB 学习者可能发展出[[Class Consciousness|阶级意识]]，并最有可能形成兼具商业导向与社会责任感的“第三条道路”自为阶级。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 > [!tension] 升学资格与[[Whole Person Education|全人教育]]的课程取向

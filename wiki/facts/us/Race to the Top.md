@@ -12,9 +12,9 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 33
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "2009–2015"
 initiator_organization: "U.S. Department of Education"
@@ -67,7 +67,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-26
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -162,7 +162,7 @@ updated: 2026-11-19
 > > - **政策支持者与商界联盟** 坚称统考数据是评估教育产出与保障公帑效益不可或缺的依据。
 
 > [!lessons] 经验教训与启示
-> - **财政激励对制度正当性的反噬** RTTT 的强力财政介入虽然高效促成了 [[Common Core State Standards|CCSS]] 的闪电采纳，但其浓厚的“联邦政府买单”色彩彻底破坏了倡导者原本悉心维系的“地方自愿、去政治化”中立形象，直接沦为后续茶党运动与政治极化攻击国家标准的头号借口。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 16–18)]]
+> - **财政激励对制度正当性的削弱** RTTT 的强力财政介入虽然高效促成了 [[Common Core State Standards|CCSS]] 的闪电采纳，但其浓厚的“联邦政府买单”色彩彻底破坏了倡导者原本悉心维系的“地方自愿、去政治化”中立形象，直接沦为后续茶党运动与政治极化攻击国家标准的头号借口。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 16–18)]]
 > - **形式采纳不等于实践落地** 依靠外部财政刺激强推的政策过关，常常导致各州在缺乏教学准备、未更新教材与教师普遍抵触的情境下仓促上马，最终引发广泛的政策回潮与执行失真。
 
 ---

@@ -99,10 +99,10 @@ title: "Argument_Zhang_2021_SFE"
 argument_key: "Argument_Zhang_2021_SFE"
 argument_display_title: "勇于开放：IB为何会在美国公立学校中获得快速发展"
 argument_kind: "journal-article"
-argument_related_count: 0
-argument_related_level: 0
-argument_related_stars: "☆"
-argument_related_color: "#dbeafe"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
+argument_related_color: "#fecdd3"
 journal: "Studies in Foreign Education"
 book_title: ""
 publication_place: ""

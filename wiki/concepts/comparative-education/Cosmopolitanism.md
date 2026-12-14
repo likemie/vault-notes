@@ -191,6 +191,7 @@ updated: 2026-12-14
 > >
 > > - **全球取向公民立场（Matthews & Sidhu, 2005）** 鉴于抽象全球公民缺乏行动与情感动力，改提全球取向的公民（globally oriented citizens），主张对地球上其他人承担道德责任，以此制衡[[Globalism|市场全球主义]]的同质化与狭隘国家本位。
 > > - **后殖民与援助[[Analytical Stance|批判立场]]（Avoseh, 2001; Spring, 2004; Lee & Friedrich, 2011）** 批评世界主义常带男性中心、个人主义与精英倾向，诸如[[UNESCO|联合国教科文组织]]推行的[[Education for All|全民教育]]的西方典范二元设计、[[World Bank|世界银行]]借 EdInvest 等教育贷款推动受援国向新自由主义转型，令发展中国家被迫接受结构调整而强国体系反获巩固；在国内政策中，世界主义的非国家中心全球公民理念也常与民族主义公开对峙（如美国犹他州围绕[[International Baccalaureate|国际文凭]]公立学校补助的争议，Parker, 2008）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> > - **生态正义与复数世界精神对话立场** 面对世界和平与生态危机，[[UNESCO|联合国教科文组织]] 2050 教育宣言与 2021 年报告将生态正义提升为全球教育共同目标；化用黑格尔隐喻，国际文凭等项目可作为驮负世界精神的马背与儒家修齐治平等本土传统互动，同时世界精神具有复数可能，各国均可提出自身的世界关怀路径。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 > [!warning|limits] 适用局限
 > 世界主义[[Construct|构念]]长于规范性伦理思辨与反思狭隘沙文主义，在缺乏可信制度防卫与公共认同支撑的情境下，难以单独解释大规模政治实体的治理维系与主权防卫动员。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 198–204)]]
@@ -220,3 +221,4 @@ updated: 2026-12-14
 > - [[Argument_Anderson_2016_Verso|Anderson (2016)]] — 反思欧洲世界主义知识分子对民族政治之爱的病理化偏见（第8章，[[Argument_Anderson_2016_Verso_Ch08]]），并揭示美国革命中自明普遍真理的跨国移植（第11章，[[Argument_Anderson_2016_Verso_Ch11]]）。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 结合有根的世界主义，剖析[[International Baccalaureate|国际文凭]]课程如何调和[[International Understanding|国际理解]]与国家认同张力及其[[Cultural Hierarchy|文化等级]]后果。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 将世界主义纳入国际教育意识形态坐标架构，剖析其作为全球伦理制衡力量与西方援助霸权话语的双刃特性。
+> - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 结合生态正义转向与黑格尔世界精神隐喻，分析美国保守派对世界主义的抵制及国际教育与本土传统对话的可能。
