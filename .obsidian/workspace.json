@@ -53,7 +53,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -270,8 +270,11 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "75b60ac3cd404892",
+  "active": "890fce0eb60e6027",
   "lastOpenFiles": [
+    "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md",
+    "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+    "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
     "wiki/facts/us/Florida International Baccalaureate Schools.md",
     "wiki/facts/spain/2010 Spanish Decree on International Baccalaureate University Admission.md",
     "sources/Peng_2023_TJE/figures/Peng_2023_TJE_Fig1_Self_World_Expansion_PYP.jpg",
@@ -280,11 +283,9 @@
     "wiki/persons/us/Robert G. Hanvey.md",
     "wiki/persons/global/Manfred B. Steger.md",
     "wiki/persons/taiwan/Julie Chiu.md",
-    "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
     "output/论文修改/张玉娴 知识论作为元课程：AI时代课程重构的一种设想（修改稿）.md",
     "wiki/theories/comparative-education/Four Quadrants of Educational Internationalization.md",
     "wiki/concepts/comparative-education/Global Perspectives.md",
-    "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
     "wiki/facts/us/International Educational Policy.md",
     "wiki/facts/east-asia/Taiwan Higher Education Export Action Plan.md",
     "wiki/facts/east-asia/Taiwan White Paper on International Education for Primary and Secondary Schools.md",
@@ -308,7 +309,6 @@
     "output/related-updates/Argument_Chiu_2012_JCST-185b1651/batch-012/result.json",
     "output/related-updates/Argument_Chiu_2012_JCST-185b1651/batch-011/result.json",
     "output/related-updates/Argument_Resnik_2019_CSE-3ea7a36d/batch-006/prompt.md",
-    "output/related-updates/Argument_Resnik_2019_CSE-3ea7a36d/batch-005/prompt.md",
     "sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig4_International_Education_Ideology_Framework.jpg",
     "sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig3_Four_Ideologies_and_International_Education.jpg",
     "sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig2_Education_Internationalization_Coordinate_Chart.jpg",
