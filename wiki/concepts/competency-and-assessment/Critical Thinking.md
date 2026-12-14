@@ -377,6 +377,12 @@ updated: 2026-12-05
 > >
 > > - **[[Knowledge-Based Economy|知识经济]]与新人力资本视角（[[OECD|经合组织]]）** 将批判性思维界定为适应全球灵活经济的劳动力高阶解题技能与创新竞争力资源。
 > > - **批判教育社会学与[[Public Value|公共价值]]捍卫者（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]; Kenway et al., 2006）** 抨击知识经济[[Social Imaginary|社会想象]]对批判思维的功利性剥离，呼吁恢复其对市场前提、意识形态霸权与社会正义的民主反思力量。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 446)]]
+>
+> > [!axis] 跨文化批判反思 vs 宗教信条与民族例外传统
+> > 争论集中于批判性思维对认知方式与文化预设的普遍检验是否会动摇宗教权威与本土历史叙事。
+> >
+> > - **进步主义与跨文化反思立场** 主张借由知识论等课程培养反思性与可证伪意识，消除教条主义、刻板印象与威权教育模式。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **美国保守主义防御立场** 批评将宗教信仰视为可能引发偏见的认知方式冲击犹太-基督教自然秩序，拒绝以批判视角审视美国自身的资源消耗与历史问题。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 > [!critique-method] 分类与测量风险
 > - **清单化还原** 将程序性且细腻的思维过程压缩为行动词，容易忽略倾向、视角、领域标准和任务语境。同一命令词的出现不能单独证明批判性思维已经发生。[[Argument_Hughes_2014_JRIE|(Hughes, 2014, pp. 34–35)]]
@@ -526,4 +532,5 @@ updated: 2026-12-05
 > - **[[Knowledge-Based Economy|知识经济]]规范与民主批判遮蔽** [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, p. 446)]] 揭示新自由主义知识经济[[Social Imaginary|社会想象]]如何将教育还原为[[Human Capital Theory|人力资本]]投资，将批判性思维降格为市场工具并遮蔽公民民主反思。
 > - **[[Critical Thinking Assessment|批判性思维测评]]与测量方法学** 参见专门概念条目 [[Critical Thinking Assessment|批判性思维测评]]，该条目系统整合了从心理测量学客观测试（[[Watson-Glaser Critical Thinking Appraisal|WGCTA]]/[[California Critical Thinking Skills Test|CCTST]]）、自陈倾向[[Questionnaire|问卷]]（[[California Critical Thinking Disposition Inventory|CCTDI]]/[[Critical Thinking Strategies Scale|CTSS]]）到校本真实性[[Scoring Rubrics|评分量规]]（VALUE/[[CALOHEE Project|CALOHEE]]）的工具谱系、共同方法变异机制及形成性[[Formative Assessment|促学评价]]生态。
 > - **初等教育微观[[Classroom Observation|课堂观察]]与批判性思维[[Operationalization|操作化]]** [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] 在中低收入国家课堂观察工具 Teach 中将批判性思维操作化为开放式追问、实质性思维任务与学生主动提问三大微观行为，建立了区分[[Rote Learning|死记硬背]]与深层[[Content Analysis|内容分析]]的学科教学锚点。
+> - **批判反思与保守传统冲突** [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] 剖析 IB 通过知识论培养跨学科批判性思维，因动摇宗教权威与美国例外心态而遭美国保守派抵制。
 
