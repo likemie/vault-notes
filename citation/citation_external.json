@@ -18280,8 +18280,6 @@
     "MOE, 2016": "MOE, 2016",
     "MOFA (2003)": "MOFA, 2003",
     "MOFA, 2003": "MOFA, 2003",
-    "MYP (1994)": "MYP, 1994",
-    "MYP, 1994": "MYP, 1994",
     "Ma & Kishor (1997)": "Ma & Kishor, 1997",
     "Ma & Kishor, 1997": "Ma & Kishor, 1997",
     "Ma & Lu (2019)": "Ma & Lu, 2019",
@@ -21968,8 +21966,6 @@
     "PISA. ... As Rose, 1999": "PISA. ... As Rose, 1999",
     "POST (2016)": "POST, 2016",
     "POST, 2016": "POST, 2016",
-    "PYP (1997)": "PYP, 1997",
-    "PYP, 1997": "PYP, 1997",
     "Paas et al. (2003)": "Paas et al., 2003",
     "Paas et al., 2003": "Paas et al., 2003",
     "Packalen & Bhattacharya (2019)": "Packalen & Bhattacharya, 2019",
@@ -167954,21 +167950,6 @@
       ],
       "title": "China and Cameroon"
     },
-    "MYP, 1994": {
-      "aliases": [
-        "MYP, 1994",
-        "MYP (1994)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "MYP, 1994"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/curriculum/IB Diploma Programme.md"
-      ],
-      "title": ""
-    },
     "Ma & Kishor, 1997": {
       "aliases": [
         "Ma & Kishor, 1997",
@@ -195118,21 +195099,6 @@
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Selective Education.md",
         "wiki/facts/uk/Eleven-plus Exam.md"
-      ],
-      "title": ""
-    },
-    "PYP, 1997": {
-      "aliases": [
-        "PYP, 1997",
-        "PYP (1997)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "PYP, 1997"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/curriculum/IB Diploma Programme.md"
       ],
       "title": ""
     },
