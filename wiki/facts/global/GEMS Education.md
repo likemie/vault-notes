@@ -48,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-16
-updated: 2026-11-11
+updated: 2026-12-14
 ---
 
 ---
@@ -78,6 +78,7 @@ updated: 2026-11-11
 >
 >   - **2000 年代中叶** 集团在 7 个主权国家成套运营 65 所高端[[International Schools|国际学校]]，在读学生规模突破数万人。
 >   - **2005** 设立全球政策咨询部门，直接向中东及非洲多国政府教育部出售系统性教育改革咨询方案。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 344)]]
+>   - **2005–2009** 提出到 2020 年在全球运营 5,000 所学校的扩张目标（Woodward, 2005）；旗下迪拜威灵顿国际学校（GEMS Wellington International School）于 2009 年初获得[[IB Diploma Programme|国际文凭大学预科项目]]（International Baccalaureate Diploma Programme，IBDP）授权，体现营利性跨国学校集团与 IB 品牌的深度结合。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, p. 352)]]
 >
 > - **2010s–至今** **教育财阀化与全球基金会网络联动**
 >
@@ -129,3 +130,4 @@ updated: 2026-11-11
 > | 研究 | 视角 / 核心发现 |
 > |:---|:---|
 > | [[Argument_Beech_2009_GlobalGarden\|Beech (2009b)]] | 考察 GEMS 横跨 7 国运营 65 所[[International Schools\|国际学校]]并向政府输出咨询的跨国运作，以此论证全球多标度网络对传统国家借用垄断的彻底解构。 |
+> | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 将 GEMS 的 5,000 校全球扩张目标及迪拜威灵顿国际学校 2009 年初获 IBDP 授权作为营利性跨国学校网络与 IB 融合、服务[[Transnational Capitalist Class\|跨国资产阶级]]再生产的代表案例（p. 352）。 |

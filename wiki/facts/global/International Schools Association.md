@@ -38,7 +38,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-22
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -59,6 +59,7 @@ updated: 2026-12-13
 > - **1962 年　社会研究项目形成跨校合作入口** 借调至 ISA 的[[Bob Leach\|鲍勃·利奇]]（Bob Leach）以国际历史与社会研究课程为切入点，从联合国教育、科学及文化组织取得 2,500 美元资助。小型会议由 Ecolint 教师准备会议讨论材料，[[UNESCO\|联合国教科文组织]]和欧洲学校派观察者参加。[[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2, pp. 17–18)]]
 > - **1962–1964 年　小额合同扩展课程讨论** 联合国教科文组织继续与 ISA 签订研究其他课程领域的小额合同，四笔资助合计 10,000 美元。更多教师得以短期会面，项目仍无法维持办公室、秘书、正式会议文件和持续跟进。[[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2, pp. 18–19)]]
 > - **1964 年　会员重点错位推动项目分离** ISA 多数会员更关注小学和初中，对高中毕业资格兴趣有限。协会年会决定另设组织继续 IB 项目，随后形成[[International Schools Examination Syndicate\|国际学校考试辛迪加]]（International Schools Examination Syndicate，ISES）。[[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2, p. 19)]]
+> - **1998 年　与 IBO 联合发起国际教育体系项目（IESP）** ISA 与国际文凭组织（International Baccalaureate Organization，IBO）合作推出国际教育体系项目（International Education Systems Project，IESP），尝试检验建立以和平教育为基石的国际教育体系的可行性；该项目最终仅吸引 15 个国家的 22 所学校参与（其中美国仅 3 所），显示脱离主流升学与实用需求的纯粹理想主义路径在规模扩展上仍处于边缘位置。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, pp. 356–357)]]
 
 ---
 
@@ -95,3 +96,9 @@ updated: 2026-12-13
 > | [[International Schools Examination Syndicate]] | 组织 | ISES 从 ISA 无法持续承担的高中资格项目中分离出来。 |
 > | [[International Education]] | 概念 | ISA 将跨国学校合作从价值倡议转化为课程项目和组织联系。 |
 > | [[Founding of the International Baccalaureate]] | 事件 | ISA 位于教师动员与独立考试机构形成之间的过渡阶段。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Peterson_1987_OpenCourt_Ch02|Peterson (1987, Ch. 2)]] — 详述 ISA 1951 年成立后承接国际毕业会考呼吁、争取联合国教科文组织小额资助及 1964 年推动 ISES 独立的历史过程（pp. 15–20）。
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 记录 1998 年 ISA 与 IBO 联合发起国际教育体系项目（IESP）仅吸引 15 国 22 校参与的事实，用以论证纯粹和平理想主义路线的规模边界（pp. 356–357）。
