@@ -3077,6 +3077,10 @@
     {
       "sentence": "*International education is not neutral in nature; it has become a battlefield where diverse forces compete during globalization, making educators' sound understanding of it a necessary condition for its successful implementation.*",
       "target": "wiki/concepts/educational-philosophy/Necessary and Sufficient Conditions.md"
+    },
+    {
+      "sentence": "跨国个案研究进一步显示出鲜明不对称：世界强国的国家教育体系并未走向分权化，反而更紧密地服务于本国经济社会目的；发展中国家却被迫接受结构性调整，削弱本国政府对国民教育的影响力（Matthews & Sidhu, 2005）。",
+      "target": "wiki/facts/hong-kong/National Education.md"
     }
   ],
   "wiki/concepts/comparative-education/Global Education.md": [
