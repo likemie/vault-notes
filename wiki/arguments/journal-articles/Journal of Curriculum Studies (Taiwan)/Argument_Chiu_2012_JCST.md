@@ -47,6 +47,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Educational Soft Power]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[Japanese New Nationalism]]"
   - "[[International-mindedness]]"
   - "[[Third Culture Kids]]"
   - "[[Employability]]"
@@ -96,6 +97,7 @@ related_facts:
   - "[[Race to the Top]]"
   - "[[The Spring Grove School]]"
   - "[[Putting the World into World-Class Education]]"
+  - "[[EdInvest]]"
   - "[[Taiwan Higher Education Export Action Plan]]"
 related_arguments: []
 sources:
@@ -110,7 +112,7 @@ title: "Argument_Chiu_2012_JCST"
 argument_key: "Argument_Chiu_2012_JCST"
 argument_display_title: "全球化时代国际教育中的意识形态"
 argument_kind: "journal-article"
-argument_related_count: 73
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -299,7 +301,7 @@ issuing_organization: ""
 > [!case] 五项案例：民族主义如何借国际教育发力
 > - **美国：从外交资产到经济—军事双重国家安全计划** 2000 年美国总统比尔·克林顿（Bill Clinton）发布《国际教育政策》，推出鼓励外籍生赴美、倡议美生出国留学、扩大富布赖特计划以及支持州与地方推进外语和文化学习四项举措。时任国务卿马德琳·奥尔布赖特（Madeleine Albright）直言：“美国外交政策的目标因国际教育而获益无穷，即外交政策透过至国外留学的美国人民，以及曾经访问美国而对美国文化及政府体系有深一层了解的各国领袖来推动。我见证这些计划都是美国最宝贵的资产”（NAFSA, 2000）。2008 年贝拉克·奥巴马（Barack Hussein Obama II）上任后基于国家安全导入 Start Talk 等外语计划，联邦与各州投入巨资推动《迈向巅峰》方案带动全美外语潮（US Department of Education, 2009）。沃尔特·帕克（Walter Parker）据此将美国国际教育定性为民族主义主导的国家安全计划，兼备两层意涵：经济上确保维持或重获国家[[Competitiveness|竞争力]]，军事上因沟通是军事要务、了解敌人语言文化为致胜关键，借此强化战备力量（Parker, 2008）。
 > - **加拿大：[[Internationalization of Higher Education|高等教育国际化]]的外交软实力转化** 加拿大联邦政府在海外发展援助与国际文化关系两大领域成功运用高等教育国际化达成外交目的，使国际教育成为加拿大外交软实力（Trilokekar, 2010）。
-> - **日本：1980—1990 年代课程改革中的新民族主义三策** 戚与张（Qi & Zhang）借助米歇尔·福柯（Michel Foucault）权力概念检视日本课改论述，发现其有组织地推动新民族主义，落实在三项政策上：国际化必须先日本化；语言政策强调日语应成为国际流通语言；突出日本文化的重要性（Qi & Zhang, 2008）。这种新民族主义作为对全球化的反作用，表面标榜贡献世界社会，实质意在向外传播日本文化以扩大影响力。
+> - **日本：1980—1990 年代课程改革中的[[Japanese New Nationalism|新民族主义]]三策** 戚与张（Qi & Zhang）借助米歇尔·福柯（Michel Foucault）权力概念检视日本课改论述，发现其有组织地推动新民族主义，落实在三项政策上：国际化必须先日本化；语言政策强调日语应成为国际流通语言；突出日本文化的重要性（Qi & Zhang, 2008）。这种新民族主义作为对全球化的反作用，表面标榜贡献世界社会，实质意在向外传播日本文化以扩大影响力。
 > - **新加坡：国家忠诚、英语枢纽与经济规划的三重整合** 乔尔·斯普林（Joel Spring）从三方面剖析新加坡如何借教育强化国家忠诚：第一，坚持民族主义传统教育形式，使新加坡人无论身处何地都维系对国家与经济体系的认同与忠诚；第二，政府通过多元语言文化支持化解多族群张力，同时凸显英语作为全球语言的重要地位；第三，将经济规划直接融入教育规划，调整课程对接经济需求，引导学生在观念上把工作等同于报效国家经济，同时向跨国公司领导者传递新加坡是安全经济活动天堂的信号（Spring, 2004）。
 > - **国际文凭组织（IBO）：非国家行动体中的隐性民族主义渗透** 若以为跨国企业或国际学校等有条件忠诚社会代表因不效忠特定国家便无民族主义意识形态，则脱离现实；盛行全球的国际文凭（IB）虽宣称培养国际了解与多元文化欣赏，内外部对其过度单一化、西方化的批评从未间断，印证民族主义即便没有国家头衔同样能够运作（Taylor & Porath, 2006）。
 
@@ -396,7 +398,7 @@ issuing_organization: ""
 
 > [!case] 三项案例：国际援助失衡与美国本土抵制
 > - **UNESCO [[Education for All|全民教育]]（Education for All, EFA）二元设计与非洲传统世界观的冲突** 李（Moosung Lee）与汤姆·弗里德里希（Tom Friedrich）剖析 UNESCO 推行的全民教育（EFA）政策指出，其二元论设计实质要求南方跟随西方，将西方政府与经济视作唯一典范（Lee & Friedrich, 2011）。阿沃塞（Mejai B. M. Avoseh）对照指出，许多非洲南方国家的世界观植根于精神世界与人类关系的深层关联性，认为人人皆负有教与学的责任，尤其应当照顾弱者以协调个人与社会利益；这与强调权利、财富、自我追求及强权即公理的西方主流价值格格不入（Avoseh, 2001）。
-> - **世界银行 EdInvest 计划与强弱国结构调整的不对称** [[World Bank|世界银行]]是全球最强大的外部教育资助者，其教育贷款大多流向 19 或 20 世纪的前殖民地国家，旨在经由贷款持续强化西方教育结构与方法。世行名为 EdInvest 的教育援助计划试图将民族国家改造为新自由主义国家，直接助推全球消费社会一致化（Spring, 2004）。跨国[[Case Study|个案研究]]进一步显示出鲜明不对称：世界强国的国家教育体系并未走向分权化，反而更紧密地服务于本国经济社会目的；发展中国家却被迫接受结构性调整，削弱本国政府对国民教育的影响力（Matthews & Sidhu, 2005）。
+> - **世界银行 [[EdInvest]] 计划与强弱国结构调整的不对称** [[World Bank|世界银行]]是全球最强大的外部教育资助者，其教育贷款大多流向 19 或 20 世纪的前殖民地国家，旨在经由贷款持续强化西方教育结构与方法。世行名为 EdInvest 的教育援助计划试图将民族国家改造为新自由主义国家，直接助推全球消费社会一致化（Spring, 2004）。跨国[[Case Study|个案研究]]进一步显示出鲜明不对称：世界强国的国家教育体系并未走向分权化，反而更紧密地服务于本国经济社会目的；发展中国家却被迫接受结构性调整，削弱本国政府对国民教育的影响力（Matthews & Sidhu, 2005）。
 > - **美国犹他州公立学校 IB 课程补助争议** 当美国犹他州投票拟增加财政补助以支持更多公立学校开设 IB 课程时，州参议员玛格丽特·戴顿（Margaret Dayton）公开反对并直陈：“我们要的是一个知道在全球竞争中该如何作的美国公民，而不是要一个全球公民”（Parker, 2008），鲜明呈现出世界主义的非国家中心理想在国内政治场域遭遇民族主义强势反弹的现实。
 
 ---

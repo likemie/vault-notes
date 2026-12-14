@@ -1617,6 +1617,16 @@
     ]
   },
   {
+    "title": "Japanese New Nationalism",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Japanese New Nationalism.md",
+    "aliases": [
+      "日本新民族主义",
+      "新民族主义",
+      "New Nationalism in Japan"
+    ]
+  },
+  {
     "title": "Knowledge Bank",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Knowledge Bank.md",
@@ -49196,6 +49206,16 @@
       "Dimensions database",
       "Dimensions 科学科研数据库",
       "Dimensions 平台"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "EdInvest",
+    "type": "fact",
+    "path": "wiki/facts/global/EdInvest.md",
+    "aliases": [
+      "世界银行 EdInvest 计划",
+      "World Bank EdInvest"
     ],
     "subtype": "program"
   },
