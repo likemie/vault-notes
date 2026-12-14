@@ -5,6 +5,14 @@
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md"
     },
     {
+      "basename": "Argument_Resnik_2019_CSE",
+      "path": "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+    },
+    {
+      "basename": "Global Comparative Approach",
+      "path": "wiki/methods/qualitative/Global Comparative Approach.md"
+    },
+    {
       "basename": "Argument_Peng_2023_TJE",
       "path": "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
     },
@@ -23,10 +31,6 @@
     {
       "basename": "Argument_Wu_2022_SFE",
       "path": "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
-    },
-    {
-      "basename": "Argument_Resnik_2019_CSE",
-      "path": "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
     },
     {
       "basename": "知识论作为元课程（详细版本）",
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_OConnor_2020_AJLL",
       "path": "wiki/arguments/journal-articles/Australian Journal of Language and Literacy/Argument_OConnor_2020_AJLL.md"
-    },
-    {
-      "basename": "Argument_Rømer_2018_EPT",
-      "path": "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md"
     }
   ],
   "omittedPaths": [],

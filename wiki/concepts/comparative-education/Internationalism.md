@@ -54,7 +54,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -129,3 +129,4 @@ updated: 2026-12-14
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 剖析国际文凭在国际主义和平议程与全球化商业议程间的互补妥协，指出纯粹国际主义难以单独支撑全球扩张。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 梳理国际主义自 19 世纪反民族主义兴起、依托国际学校制度化，至全球化时代转向市场实用取向的完整脉络。
+- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 对比冷战时期国际主义理想模式与 2006 年后由商业资本与本地中产主导的后理想主义模式，揭示和平使命在 GEMIS 扩张中的萎缩（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 35–40]]）。

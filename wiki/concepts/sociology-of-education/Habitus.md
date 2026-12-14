@@ -77,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -220,6 +220,7 @@ updated: 2026-12-07
 > - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 借助生存心态视角解构中国农村底层教育观念，揭示宏观机会结构如何转化为分层[[Educational Expectations|教育期望]]与实践理性防御。
 > - [[Argument_Eacott_2011_JEAH|Eacott (2011)]] — 追踪澳大利亚公立学校校长在教育价值守正与绩效考核问责之间的领导惯习分裂。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 探讨地方教育行动者如何在既有制度常识与实践惯性中[[Recontextualization|再情境化]]跨国政策[[Paradigm|范式]]。
+- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 将全球化英语授课学校（GEMIS）内部多元文化交织的日常常规与行为准则界定为场域惯习，用以解释行动者关系、身份认同与地位分化（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, p. 49]]）。
 
 ---
 

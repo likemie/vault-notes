@@ -57,7 +57,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-13
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -130,3 +130,4 @@ updated: 2026-12-14
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 剖析国际情怀三大核心主题及《地球宪章》争议后的去政治化转向，揭示其理想主义取向与民族国家新自由主义逻辑的张力。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 将具国际心灵的学校四类形态纳入国际主义与全球化趋同[[Champ|场域]]分析，说明国际教育如何从狭义国际学校扩展至体制内国内学校。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 剖析国际情怀的多元语言、跨文化理解与全球参与要素如何弥补美国本土标准对外语与[[Global Perspectives|全球视野]]的忽视，推动美国公立学校走向国际化。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 将以促进国际情怀为制度性首要任务的 IB 精英学校归入 GEMIS 谱系中的萎缩子集，指出其正被商业化英语输出校边缘化（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 10–11]]）。

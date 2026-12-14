@@ -43,7 +43,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-13
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -70,3 +70,4 @@ updated: 2026-12-14
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 援引 Useem and Downie (1976) 将第三文化孩子与全球游牧民、跨国资本家阶级并列为国际学校服务的自在阶级群体，作为分析[[Class Consciousness|阶级意识]]的起点。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 借助“全球游牧民”与“第三文化孩子”对照阿皮亚“有根的世界主义”，并引述 Tanu (2017) 揭示教育国际化中的文化等级与智识殖民问题（p. 71）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出第三文化孩子虽是旧纪元国际学校的主要生源，但在本地中产主导的后理想主义 GEMIS 阶段占比已大幅萎缩（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 33–34, 38]]）。

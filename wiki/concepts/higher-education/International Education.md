@@ -114,7 +114,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-16
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -348,3 +348,4 @@ updated: 2026-12-14
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 考察国际文凭课程五十余年如何调和国家认同、学术标准与精英普及三重张力，揭示国际教育向国家战略嵌入与去政治化工具主义的转向。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 区分中性教育国际化与国际教育目的，综整民族、国际、全球与世界主义并构建国际教育意识形态坐标架构。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 以美国反 IB 争议为例，剖析国际教育在民族国家[[Pragmatic Paradigm|实用主义]]竞争逻辑与世界精神对话使命之间的张力。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 将中小学国际学校教育从高等教育国际化中剥离，在 EIGC 版图下划分出 ISNE、GNEMIS 与 GEMIS 三类形态，并预测 2017 至 2027 年的商业化翻倍扩张（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 8–22]]）。
