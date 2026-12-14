@@ -41,8 +41,8 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Critical Thinking]]"
-  - "[[STEM Education]]"
   - "[[College and Career Readiness]]"
+  - "[[STEM Education]]"
   - "[[International Education]]"
   - "[[Creativity]]"
   - "[[Social-Emotional Learning]]"
@@ -53,11 +53,10 @@ related_concepts:
   - "[[Theory of Knowledge]]"
   - "[[Extended Essay]]"
   - "[[Adjustment to College]]"
-  - "[[Inquiry-Based Learning]]"
   - "[[Global Citizenship]]"
   - "[[Reflexivity]]"
-  - "[[Avatar]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Study Abroad]]"
   - "[[Curricular Form]]"
   - "[[Transnational Education]]"
   - "[[Differentiated Instruction]]"
@@ -68,6 +67,7 @@ related_concepts:
   - "[[Individualised Instruction]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Instructional Design]]"
+  - "[[Inquiry-Based Learning]]"
   - "[[Cosmopolitanism]]"
   - "[[Open-Mindedness]]"
   - "[[Ways of Knowing]]"
@@ -93,12 +93,10 @@ related_facts:
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[UNESCO]]"
   - "[[Adequate Yearly Progress]]"
-  - "[[National Assessment of Educational Progress]]"
   - "[[United States Department of Education]]"
   - "[[International Baccalaureate North America]]"
   - "[[IB Middle Years Programme]]"
   - "[[Race to the Top]]"
-  - "[[Research in Schools Evaluation]]"
   - "[[Common Core State Standards]]"
   - "[[IB Primary Years Programme]]"
 related_arguments:
@@ -115,7 +113,7 @@ title: "Argument_Zhang_2021_SFE"
 argument_key: "Argument_Zhang_2021_SFE"
 argument_display_title: "勇于开放：IB为何会在美国公立学校中获得快速发展"
 argument_kind: "journal-article"
-argument_related_count: 76
+argument_related_count: 74
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -135,11 +133,11 @@ issuing_organization: ""
 > IB 能在美国公立学校快速发展，主要得益于美国联邦政府在提质促公平、问责标准化、提升全球[[Competitiveness|竞争力]]与推进教育国际化四条政策主线上的长期支持。借由地方分权留出的空间与联邦直接拨款，IB 在公立学校大规模落地后，不仅维持了高于全美平均的大学入学、保留与毕业水平，还明显改善了低收入与少数族裔学生的升学机会，带动学校走向国际化并促进教师专业成长。尽管本土传统派、中产家长与地方保守派发起了文化战争式的抵制，但在[[Neoliberalism|新自由主义]]与[[Pragmatic Paradigm|实用主义]]主导的政策共识下，这些异议始终停留在主流之外，IB 仍在争议中持续扩展。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 1971 年至 2020 年底 IB 项目，重点为[[IB Diploma Programme|国际文凭大学预科项目]]（International Baccalaureate Diploma Programme，IBDP）在美国公立学校体系中的政策成因、追踪成效与社会争议。
+> - **对象** 1971 年至 2020 年底 IB 项目，重点为国际文凭大学预科项目（[[IB Diploma Programme|International Baccalaureate Diploma Programme]]，IBDP）在美国公立学校体系中的政策成因、追踪成效与社会争议。
 > - **张力** 跨国精英课程与大众公立教育之间的生源转型、联邦质量与竞争力诉求与地方保守主义文化抵制之间的冲突、低收入群体受教育机会扩大与阶层内部学业差距延续之间的并存。
 > - **贡献** 将美国 IB 公立化系统归因于四条联邦教育政策主线，整合威斯康辛大学、美国教育统计中心（National Center for [[EdStats|Education Statistics]]，NCES）与斯坦福研究基金会（Stanford Research Institute，SRI Education）的纵向数据检验其质量与公平效应，并为中国[[International Educational Policy|国际教育政策]]提供开放本土化的比较参照。
 
-> [!row-contrast] 中美两国 IB 发展格局与政策取向对照（截至 2020 年底）
+> [!contrast-table] 中美两国 IB 发展格局与政策取向对照（截至 2020 年底）
 > | 比较维度 | 中国情境 | 美国情境 |
 > |---|---|---|
 > | **引入时间与起点** | 1991 年引入中国，后续增长主要发生在私立教育机构 | 1971 年纽约成立美国首所私立 IB 高中联合国[[International Schools\|国际学校]]，此后迅速转向公立系统 |
@@ -216,7 +214,7 @@ issuing_organization: ""
 
 > [!case] 联邦教育部直接资助 IB 落地的两项典型项目
 > - **2003 年三州初中对口学校改造项目** [[United States Department of Education|美国联邦教育部]]直接拨款 117 万美元，将亚利桑那州、马萨诸塞州和纽约州的 6 所初中改造为对口学校，使其毕业生能够直接升入低收入高中开设的 IBDP 项目，打通弱势社区初中与高中预科的衔接通道（Bunnell, 2009, pp. 61–72）。
-> - **2006 年北美地区办公室先修课程倡议专项资助** 联邦教育部向[[International Baccalaureate North America|国际文凭组织北美地区办公室]]（International Baccalaureate North America，IBNA）提供为期三年、每年 108 万美元的先修课程倡议（Advanced Placement Initiative）资助，支持 IBNA 拓宽入学机会并为 50 所拟加入 IB 的 Title I 学校提供服务。依托该资金，IB 开发并优化了新架构与服务模式，使来自非[[IB Middle Years Programme|初中项目]]（Middle Years Programme，MYP）的学生能顺利衔接 IBDP，具体措施包括开发支架式材料、开展领导力发展活动、创立覆盖教师、咨询人员与协调员的新培训模式以及开发从 MYP 到 IBDP 的衔接课程（International Baccalaureate, 2008, p. 115）。
+> - **2006 年北美地区办公室先修课程倡议专项资助** 联邦教育部向国际文凭组织北美地区办公室（[[International Baccalaureate North America]]，IBNA）提供为期三年、每年 108 万美元的先修课程倡议（Advanced Placement Initiative）资助，支持 IBNA 拓宽入学机会并为 50 所拟加入 IB 的 Title I 学校提供服务。依托该资金，IB 开发并优化了新架构与服务模式，使来自非初中项目（[[IB Middle Years Programme|Middle Years Programme]]，MYP）的学生能顺利衔接 IBDP，具体措施包括开发支架式材料、开展领导力发展活动、创立覆盖教师、咨询人员与协调员的新培训模式以及开发从 MYP 到 IBDP 的衔接课程（International Baccalaureate, 2008, p. 115）。
 
 > [!sub-claim] 3. 国家竞争力法案把 IB 当作培养理工和拔尖人才的投资工具
 
@@ -249,7 +247,10 @@ issuing_organization: ""
 
 > [!sub-claim] 1. 美国 IB 毕业生上大学、留得住、毕得了业的比例都明显高于全国平均
 
-威斯康辛大学 2015 年发布的《美国高中 IB 预科学生的高等教育程度报告》追踪了 2008 年参加 IB 考试的 15,680 名美国 IBDP 学生（涉及 830 所高中，其中 727 所公立校占 88%）。2008 年 5 月至 2014 年 5 月，92% 的 IBDP 毕业生进入美国高等教育机构（含公私立两年制与四年制院校），78% 在 2009 年 1 月 31 日前立即入学，高于 2008 年全美高中生 69% 的直接入学率（Halic, 2013）。在立即入学者中，94% 选择更重学术发展的四年制大学，显著高于 2008 年 60% 的全美平均水平（Cataldi & KewalRamani, 2009, p. 84）。
+> [!evidence-grid] 2008 届 IBDP 毕业生大学入学表现（威斯康辛大学 2015 年报告）
+> - **追踪样本与公立占比** 报告追踪 2008 年参加 IB 考试的 15,680 名美国 IBDP 学生，覆盖 830 所高中，其中 727 所（占 88%）为获得国家财政资助的公立学校。
+> - **总体入学与立即入学率** 2008 年 5 月至 2014 年 5 月，92% 的 IBDP 毕业生进入美国高等教育机构（含公私立两年制与四年制院校），78% 在 2009 年 1 月 31 日前立即入学，高于 2008 年全美高中生 69% 的直接入学率（Halic, 2013）。
+> - **四年制大学学术取向** 在立即入学的 IBDP 毕业生中，94% 选择更重学术发展的四年制大学，显著高于 2008 年 60% 的全美平均水平（Cataldi & KewalRamani, 2009, p. 84）。
 
 > [!ref-table] 表 1　2008 年 IBDP 毕业生在高等教育机构的总体入学率和立即入学率
 > | 指标 | 所有 IBDP 学生（人数） | 所有 IBDP 学生（占比） | 取得文凭（人数） | 取得文凭（占比） | 未取得文凭（人数） | 未取得文凭（占比） | 女（人数） | 女（占比） | 男（人数） | 男（占比） |
@@ -271,7 +272,10 @@ issuing_organization: ""
 >
 > 资料来源：Cataldi and KewalRamani (2009)。
 
-在大学坚持与学业完成维度，IBDP 毕业生同样表现突出：第一年保留率（大一升大二）高达 98%，两年保留率（大一升大三）在取得文凭学生中为 96%、未取得文凭学生中为 95%，几乎不受是否获颁文凭影响，远高于 2010 年全美 77% 的两年保留率（NCHEMS, 2010）。在毕业率方面，所有进入大学的 IBDP 毕业生 4 年毕业率为 79%、6 年毕业率为 83%；私立院校（4 年 84%、6 年 86%）仅略高于公立院校（4 年 76%、6 年 81%）；取得文凭者（4 年 84%、6 年 87%）明显高于未取得文凭者（4 年 66%、6 年 72%），而两类群体的 6 年毕业率均大幅超过 2009 年全美 56% 的平均水平。录取去向追踪显示，录取 IBDP 毕业生人数最多的 25 所四年制大学中有 19 所位列全美大学排名前 100，包含宾夕法尼亚大学与康奈尔大学两所常春藤院校，反映出高质量高校对 IB 学术标准的高度认可。
+> [!evidence-grid] 大学保留率、毕业率与名校录取表现
+> - **大学保留率** IBDP 毕业生第一年保留率（大一升大二）达 98%，两年保留率（大一升大三）在取得文凭学生中为 96%、未取得文凭学生中为 95%，几乎不受是否获颁文凭影响，远高于 2010 年全美 77% 的两年保留率（NCHEMS, 2010）。
+> - **四年与六年毕业率** 所有入学 IBDP 毕业生 4 年毕业率为 79%、6 年毕业率为 83%；私立院校（4 年 84%、6 年 86%）仅略高于公立院校（4 年 76%、6 年 81%）；取得文凭者（4 年 84%、6 年 87%）明显高于未取得文凭者（4 年 66%、6 年 72%），而两类群体的 6 年毕业率均大幅超过 2009 年全美 56% 的平均水平。
+> - **名校录取认可度** 录取 IBDP 毕业生人数最多的 25 所四年制大学中有 19 所位列全美排名前 100，包含宾夕法尼亚大学与康奈尔大学两所常春藤院校，显示高质量高校对 IB 学术标准的认可。
 
 > [!ref-table] 表 3　2008 年 IBDP 毕业生在大学的保留率
 > | 机构类型 | 1 年保留率（所有 IBDP 学生） | 1 年保留率（取得文凭） | 1 年保留率（未取得文凭） | 2 年保留率（所有 IBDP 学生） | 2 年保留率（取得文凭） | 2 年保留率（未取得文凭） |
@@ -303,29 +307,37 @@ issuing_organization: ""
 
 > [!sub-claim] 3. 七年追踪表明贫困生扩招没拉低均分，但数理基础和毕业率仍落后
 
-斯坦福研究基金会（SRI Education）追踪了 2008–2014 年美国公立学校 IB 考生的发展变化，从参与规模、学业表现与大学准备三个层面检验低收入群体的实际获益（IBO et al., 2021）。
-
-在参与机会方面，2008–2014 年提供 IBDP 的美国公立学校从 467 所增至 679 所，增幅达 43%；低收入 IB 学生从 2,527 人增至 6,155 人（占比由 18% 升至 26%），低收入 IBDP 学生从 2,173 人增至 6,155 人（占比由 15% 升至 23%）。尽管绝对人数差距仍存，但低收入学生与高收入学生的人数比从 2008 年的 1/5 缩小至 2014 年的 1/3。
+> [!case] 参与机会扩大：低收入学生规模与占比七年走势（SRI Education）
+> - **公立校数量与低收入人数双增** 斯坦福研究基金会（SRI Education）对 2008–2014 年美国公立学校 IB 考生的追踪显示，提供 IBDP 的公立校从 467 所增至 679 所，增幅达 43%；低收入 IB 学生从 2,527 人增至 6,155 人（占比由 18% 升至 26%），低收入 IBDP 学生从 2,173 人增至 6,155 人（占比由 15% 升至 23%）（IBO et al., 2021）。
+> - **高低收入参与差距逐步缩小** 尽管低收入与较高收入家庭学生仍有显著绝对差距，但两者人数之比从 2008 年的 1/5 缩小至 2014 年的 1/3。
 
 > [!figure]- 图1：IBDP项目学生人数增长图
 > ![](https://img.mylikemie.icu/sources/Zhang_2021_SFE/figures/Zhang_2021_SFE_Fig1_IBDP_Student_Growth.jpg)
 
-在学业表现方面，尽管低收入学生参与 IBDP 的平均占比从 18% 升至 27%，全体学生考试平均分（每科满分 7 分）仅从 4.46 微降至 4.42，文凭获得率从 70% 略降至 68%，说明低收入参与率上升并未明显降低 IB 教学质量。分学科来看，低收入 IBDP 学生在语言习得、语言与文学上表现良好，在科学、数学、个人和社会、艺术四科存在短板（数学、个人和社会、艺术均分略低于 4，科学低于 3.5），原因在于这些学科依赖长期知识积累，低收入学生入读 IBDP 前基础较为薄弱。与之相对，大部分低收入学生在[[Theory of Knowledge|知识论]]（Theory of Knowledge，TOK）和[[Extended Essay|拓展论文]]（Extended Essay，EE）上获得较好评分；由于两门课程与高等教育学习形态高度契合，无论是否取得文凭，低收入学生均能从中获得学术研究锻炼。
+> [!evidence-grid] 学业质量保持与学科表现分化
+> - **整体均分与文凭率保持稳定** 尽管低收入学生参与 IBDP 的平均占比从 18% 升至 27%，全体学生考试平均分（每科满分 7 分）仅从 4.46 微降至 4.42，文凭获得率从 70% 略降至 68%，说明低收入参与率上升并未明显降低 IB 教学质量。
+> - **基础累积型学科存在短板** 低收入 IBDP 学生在数学、个人和社会、艺术三科均分略低于 4 分，科学甚至低于 3.5 分，原因在于这些课程依赖长期知识积累，低收入学生入读 IBDP 前基础较为薄弱。
+> - **语言与研究型核心课程表现较好** 低收入学生在语言习得、语言与文学，以及[[Theory of Knowledge|知识论]]（Theory of Knowledge，TOK）和[[Extended Essay|拓展论文]]（Extended Essay，EE）上获得较好评分；由于 TOK 与 EE 与高等教育学习形态高度契合，无论是否取得文凭，低收入学生均能从中获得学术研究锻炼。
 
 > [!figure]- 图2：低收入IBDP学生各学科考试平均分
 > ![](https://img.mylikemie.icu/sources/Zhang_2021_SFE/figures/Zhang_2021_SFE_Fig2_Low_Income_Subject_Scores.jpg)
 
-在大学升学准备方面，2013 年全美高中生总体立即升学率为 66%（其中 24% 进入两年制院校、44% 进入四年制院校），全美低收入家庭学生总体升学率仅为 46%（Snyder et al., 2016, p. 29）。相较之下，2008–2013 年低收入 IBDP 学生进入四年制高校的立即升学率从 71% 升至 76%，高收入 IBDP 学生从 79% 升至 82%，两者差距趋于缩小。是否取得文凭并未削弱高校认可度：2013 年 2,065 名未达 24 分文凭线的低收入 IBDP 学生中，仍有 71% 当年进入四年制高校；同期低收入 IBDP 学生进入两年制高等职业院校的比例从 3% 翻倍至 6%，为学业表现一般的低收入学生拓展了职业发展通道。
+> [!evidence-grid] 低收入学生的四年制与两年制高校升学准备
+> - **四年制立即升学率逼近高收入群体** 2013 年全美高中生总体立即升学率为 66%（24% 进两年制、44% 进四年制），全美低收入家庭学生总体升学率仅为 46%（Snyder et al., 2016, p. 29）。相较之下，2008–2013 年低收入 IBDP 学生进入四年制高校的立即升学率从 71% 升至 76%，高收入 IBDP 学生从 79% 升至 82%，差距趋于缩小。
+> - **未获文凭者仍获高校高度认可** 2013 年 2,065 名未达 24 分文凭线的低收入 IBDP 学生中，仍有 71% 当年进入四年制高校，显示美国高校对 IBDP 学术训练的认可。
+> - **两年制高职升学比例翻倍** 2008–2013 年，低收入 IBDP 学生进入两年制高等职业院校的比例从 3% 翻倍至 6%，为学业表现一般的低收入学生拓展了职业发展通道。
 
 > [!figure]- 图3：IBDP学生2年制与4年制高等教育机构入学率
 > ![](https://img.mylikemie.icu/sources/Zhang_2021_SFE/figures/Zhang_2021_SFE_Fig3_College_Enrollment_Rates.jpg)
 
-在大学保留率方面，2008 届低收入 IBDP 学生在四年制高校中有 90% 完成第一年学习、82% 坚持完成第二年学习，接近高收入同龄人水平，并远高于全美四年制大学 79% 的平均一年保留率（Snyder et al., 2016, p. 488），印证其经过 IB 学术训练后具备更强的[[Adjustment to College|大学适应]]能力。
+> [!info] 大学保留率：低收入 IBDP 学生的[[Adjustment to College|大学适应]]力
+> 2008 届低收入 IBDP 学生在四年制高校中有 90% 完成第一年学习、82% 坚持完成第二年学习，接近高收入同龄人水平，并远高于全美四年制大学 79% 的平均一年保留率（Snyder et al., 2016, p. 488），印证其经过 IB 学术训练后具备更强的[[Adjustment to College|大学适应]]能力。
 
 > [!figure]- 图4：2008年IBDP学生在4年制高等教育机构中的保留率
 > ![](https://img.mylikemie.icu/sources/Zhang_2021_SFE/figures/Zhang_2021_SFE_Fig4_Retention_Rates.jpg)
 
-在大学毕业率方面，2008 届低收入 IBDP 学生在四年制高校的 4 年毕业率为 51%、6 年毕业率为 72%，远高于 2006 年全美高中毕业生 39%（4 年）与 59%（6 年）的均值（Snyder et al., 2016, p. 488），但仍显著落后于高收入 IBDP 学生的 66%（4 年）与 82%（6 年）。综合各项指标可见，IBDP 在扩大低收入群体受教育机会方面成效显著，却尚未弥合项目内部不同收入阶层之间的全面落差。
+> [!warning] 大学毕业率：领先全国均值但阶层差距犹存
+> 2008 届低收入 IBDP 学生在四年制高校的 4 年毕业率为 51%、6 年毕业率为 72%，远高于 2006 年全美高中毕业生 39%（4 年）与 59%（6 年）的均值（Snyder et al., 2016, p. 488），但仍显著落后于高收入 IBDP 学生的 66%（4 年）与 82%（6 年）。综合各项指标可见，IBDP 在扩大低收入群体受教育机会方面成效显著，却尚未弥合项目内部不同收入阶层之间的全面落差。
 
 > [!figure]- 图5：2008年IBDP学生在4年制高等教育机构中的毕业率
 > ![](https://img.mylikemie.icu/sources/Zhang_2021_SFE/figures/Zhang_2021_SFE_Fig5_Graduation_Rates.jpg)
@@ -343,11 +355,11 @@ issuing_organization: ""
 > - **跨文化理解**
 >   要求学生批判性欣赏与反思人类共性、差异与多元联系，学习结果指向包容尊重、共情接纳、[[Reflexivity|反思性]]包容与有原则的行动（International Baccalaureate, 2013, p. 27；Singh & Qi, 2013, pp. 16–22）。IB 建议学校采取三项策略：减少教室、学校和社区中的偏见与歧视，并将这一行动推及社会、国家与世界；在课程中强调文化的多面性并在不同情境中体验反思；引导学生反思视角差异并理解自身的文化身份。这一立场契合美国多元种族文化主流话语，既体现在全球史视野（突破传统仅讲授欧美史的局限）与校园定期多元文化活动中，也经实证证实能增强学生走出熟悉文化圈与接纳新事物的意愿（Beckwitt et al., 2015, pp. 62–63）。
 > - **全球参与**
->   作为国际情怀的核心，指向探索并参与环境、气候、发展、冲突、权利、合作与治理等跨国议题，贯穿各学段：[[IB Primary Years Programme|小学项目]]（Primary Years Programme，PYP）从全球与地方视角探讨个人与国家、文明的关联及资源分享权责；MYP 引导青少年关注平等、正义与责任议题及负责任行动；IBDP 几乎每科均嵌入全球议题，如生物探讨全球流行病与食品安全，政治从地方与全球视角分析权力、平等、自由与民主。部分公立学校教师因此将 IB 视为 CCSS 的升级版，借跨学科与[[Constructivist Paradigm|建构主义]]学习培养应对复杂情境的通用学科素养（Mathews & Mathew, 2012, pp. 44–51）。
+>   作为国际情怀的核心，指向探索并参与环境、气候、发展、冲突、权利、合作与治理等跨国议题，贯穿各学段：小学项目（[[IB Primary Years Programme|Primary Years Programme]]，PYP）从全球与地方视角探讨个人与国家、文明的关联及资源分享权责；MYP 引导青少年关注平等、正义与责任议题及负责任行动；IBDP 几乎每科均嵌入全球议题，如生物探讨全球流行病与食品安全，政治从地方与全球视角分析权力、平等、自由与民主。部分公立学校教师因此将 IB 视为 CCSS 的升级版，借跨学科与[[Constructivist Paradigm|建构主义]]学习培养应对复杂情境的通用学科素养（Mathews & Mathew, 2012, pp. 44–51）。
 
 > [!sub-claim] 2. 认证仪式和全球学校网络把美国公立校接进了跨国升学通道
 
-> [!feature] 国际社区认同与学生双向留学通道
+> [!feature] 国际社区认同与学生双向[[Study Abroad|留学]]通道
 > - **国际性社会运动与仪式化认同** IB 曾以“五十万的用户在同一使命的号召下联合起来”（Half A Million Users United By One Mission）为口号（Tarc, 2009, p. 122），如今用户已超百万，早已超越单纯[[Curricular Form|课程形态]]，形成不断壮大的国际社区。学校须经复杂认证程序、学生与家长须共同签名并接受严格学术训练，这类仪式化过程塑造出强烈自豪感与身份认同，并通过 IB 世界平台促成各国 IB 学校互动交流与结成友好学校。
 > - **双向[[Transnational Education|跨国高等教育]]流动** 依托全球卓越大学对 IBDP 成绩的广泛认可，美国公立学校学生（尤其是有意出国深造的少数族裔学生）得以凭借 IB 成绩申请欧洲、亚洲、南美等地区大学；另一方面，其他国家学生也将美国公立 IB 学校视为进入美国高水平大学的阶梯，形成双向跨国流动。
 
@@ -357,7 +369,7 @@ issuing_organization: ""
 > - **探究取向与多样化课堂策略** IB 教师常用[[Differentiated Instruction|差异化教学]]、[[Scaffolding|脚手架]]、体验式学习、基于探究的教学、[[Cooperative Learning|合作学习]]、以学生为中心的教学及[[Constructivist Instruction|建构主义教学法]]；与美国传统中学教师相比，IB 教师[[Classroom Management|课堂管理]]更有效多样，更注重[[Individualised Instruction|个性化教学]]、有效沟通、学生指导与高阶思维培养（Culross & Tarver, 2011, pp. 231–243）。
 > - **多元课堂评估与支持性[[Student-Teacher Relationship|师生关系]]** 课堂评估环节采用小组讨论、学生主导演示、大声朗读、课堂演讲以及动手设计和制作作品等多元方式；同时，IB 教师在课堂中表现出更多关怀、鼓励与尊重，更易与学生建立支持性关系（Hutchings, 2010, pp. 7–10）。
 > - **制度化力量重塑教育者身份** 沉浸在 IB 的工作方式中会改变教师理解与解释教育现象及教学法的方式，各类制度化力量实质性塑造出独特的教育信念、价值观与 IB 教育者身份认同（Bunnell et al., 2019, pp. 241–260）。
-> - **课程自主权激发教学创造力** IB 给予教师充分的自主空间，要求在课程与[[Instructional Design|教学设计]]中融入全球意识、批判性思维与探究学习，促使教师发挥高度教学创造力；当教师充当学习促进者时，学生更加活跃，师生共同成为学习的共同创造者（Turner, 2013, pp. 23–40；Pendergast et al., 2014, pp. 16–25）。
+> - **课程自主权激发教学创造力** IB 给予教师充分的自主空间，要求在课程与[[Instructional Design|教学设计]]中融入全球意识、批判性思维与[[Inquiry-Based Learning|探究学习]]，促使教师发挥高度教学创造力；当教师充当学习促进者时，学生更加活跃，师生共同成为学习的共同创造者（Turner, 2013, pp. 23–40；Pendergast et al., 2014, pp. 16–25）。
 
 ---
 

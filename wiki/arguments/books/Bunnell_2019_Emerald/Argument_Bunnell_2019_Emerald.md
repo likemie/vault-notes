@@ -1,0 +1,57 @@
+---
+title: "Argument_Bunnell_2019_Emerald"
+authors:
+  - "Bunnell, T."
+source_language: en
+summary: "特里斯坦·邦内尔以英语授课且面向全球的学校为对象，借助布迪厄的场域与资本概念，解释家庭对教育和社会机会的预期与投资者对收益的预期如何共同推动学校扩张。2017 至 2027 年的增长幅度属于出版时的预测。"
+type: argument
+subtype: monograph
+publication_type: book
+book_title: "International Schooling and Education in the ‘New Era’: Emerging Issues"
+publication_place: "Bingley"
+publisher: "Emerald Publishing"
+year: 2019
+isbn: "978-1-78769-544-3"
+citation: "Bunnell, T. (2019). International schooling and education in the ‘new era’: Emerging issues. Emerald Publishing."
+citation_aliases:
+  - "Bunnell, 2019"
+  - "Bunnell (2019)"
+tags:
+  - theme/international-schooling
+sources: []
+status: draft
+created: 2026-12-14
+updated: 2026-12-14
+---
+
+## 全书定位
+
+> [!monograph-profile] 研究对象
+> 特里斯坦·邦内尔（Tristan Bunnell）把一类具有全球视野的学校称为全球化英语授课学校（Globalised English Medium of Instruction Schools, GEMIS）。这类学校主要位于非英语国家，提供东道国课程以外的课程，至少部分采用英语授课。（pp.8–10）
+
+## 研究问题与核心主张
+
+> [!question] 全书问题
+> 哪些需求与供给条件可能推动这类学校持续扩张？扩张又带来了哪些争议？（pp.44–48）
+
+> [!monograph-thesis] 全书核心主张
+> 家庭购买国际化教育，期待子女获得升学机会和社会区分。投资者则预期办学能够带来相对稳定的收益。邦内尔认为，两方面对回报的预期有助于解释学校为何扩张，并在 2019 年预测学校、学生、教职员工数量和学费收入在 2017 至 2027 年间可能翻倍。（pp.44–47）
+
+## 章节推进
+
+页码以当前 PDF 页面上显示的数字为准。每章 TXT 标出同一套页码。
+
+> [!textbook-overview] 章节导航
+> | 章节 | 阅读线索 | 本地文件 |
+> |---|---|---|
+> | 第 1 章 · A Projected Decade of Unprecedented Growth（pp.8–50） | 界定研究对象，说明 2017 至 2027 年的增长预测及其依据。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch01_GrowthProjections.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch01_GrowthProjections.txt) |
+> | 第 2 章 · The Characteristics of the Emerging ‘New Era’（pp.51–74） | 讨论学校分类、地理分布和围绕学校正当性的争议。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch02_Characteristics.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch02_Characteristics.txt) |
+> | 第 3 章 · The Demand-side Factors Driving Growth（pp.75–94） | 考察家庭择校如何与升学、身份区分和资本积累相连。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch03_Demand.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch03_Demand.txt) |
+> | 第 4 章 · The Supply-side Factors Driving Growth（pp.95–113） | 考察学校运营商如何借助私募股权等资金扩大办学规模。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch04_Supply.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch04_Supply.txt) |
+> | 第 5 章 · The Emerging Issues of the ‘New Era’（pp.114–142） | 讨论投资透明度等争议，并提出有关教师和家庭的后续研究问题。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch05_EmergingIssues.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch05_EmergingIssues.txt) |
+
+全书参考文献（pp.143–153） · [PDF](../../../../books/Bunnell_2019_Emerald/References.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/References.txt)
+
+## 来源
+
+- [[books/Bunnell_2019_Emerald/Bunnell_2019_Emerald|Bunnell_2019_Emerald]]
