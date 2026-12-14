@@ -88,11 +88,14 @@ related_facts:
   - "[[Earth Charter]]"
   - "[[IB Primary Years Programme]]"
   - "[[IB Middle Years Programme]]"
+  - "[[TruthAboutIB]]"
   - "[[Common Core State Standards]]"
   - "[[Tea Party Movement]]"
+  - "[[1776 Commission]]"
   - "[[National Governors Association]]"
   - "[[Council of Chief State School Officers]]"
   - "[[Edwatch]]"
+  - "[[1619 Project]]"
   - "[[National Education]]"
 related_arguments:
   - "[[Argument_Bunnell_2010_Discourse]]"
@@ -110,7 +113,7 @@ title: "Argument_Peng_2023_TJE"
 argument_key: "Argument_Peng_2023_TJE"
 argument_display_title: "世界精神的马背：为什么国际文凭课程会在美国引发争议"
 argument_kind: "journal-article"
-argument_related_count: 71
+argument_related_count: 74
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"

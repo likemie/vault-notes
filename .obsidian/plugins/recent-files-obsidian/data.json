@@ -9,6 +9,14 @@
       "path": "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
     },
     {
+      "basename": "Argument_Bunnell_2010_Discourse",
+      "path": "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md"
+    },
+    {
+      "basename": "Argument_Bunnell_2019_Emerald",
+      "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald.md"
+    },
+    {
       "basename": "张玉娴 知识论作为元课程：AI时代课程重构的一种设想（修改稿）",
       "path": "output/论文修改/张玉娴 知识论作为元课程：AI时代课程重构的一种设想（修改稿）.md"
     },
@@ -191,14 +199,6 @@
     {
       "basename": "Argument_Rømer_2018_EPT",
       "path": "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md"
-    },
-    {
-      "basename": "Argument_Simpson_2019_ERE",
-      "path": "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Simpson_2019_ERE.md"
-    },
-    {
-      "basename": "Argument_Berk_2011_EvalRev",
-      "path": "wiki/arguments/journal-articles/Evaluation Review/Argument_Berk_2011_EvalRev.md"
     }
   ],
   "omittedPaths": [],

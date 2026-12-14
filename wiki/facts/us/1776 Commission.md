@@ -9,7 +9,7 @@ subtype: organization
 region: "us"
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 0
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -21,13 +21,22 @@ tags:
   - theme/politics-of-education
   - theme/curriculum
   - theme/patriotic-education
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Patriotic Education]]"
+  - "[[Multiculturalism]]"
+  - "[[American Exceptionalism]]"
+  - "[[International Baccalaureate]]"
+related_theories:
+  - "[[Critical Race Theory]]"
+  - "[[Critical Theory]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Martin Luther]]"
+related_facts:
+  - "[[1619 Project]]"
+related_arguments:
+  - "[[Argument_Peng_2023_TJE]]"
 confidence: medium
 status: draft
 created: 2026-12-14
