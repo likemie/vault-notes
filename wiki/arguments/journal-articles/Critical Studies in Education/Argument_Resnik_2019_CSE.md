@@ -153,8 +153,9 @@ issuing_organization: ""
 > 3. **建设虚拟认证枢纽** 在 IBO 官网主页增设大学入学专栏，面向学生与高校招生官展示承认 DP 的大学档案、政策制定指南及课程更新动态。
 
 > [!voice] 区域发展专员谈 IBO 与学校协会关系的转型
-> 过去 IBO 多少把学校协会当成竞争对手……但现在双方已经正式确立了合作关系。
-> —— IB 区域发展专员
+> 过去 IBO 多少把学校协会当成竞争对手……但现在双方已经正式确立了合作关系。（IB 区域发展专员，p. 346）
+>
+> *“IBO saw them as competing with them in a way [...] but today we have now formalized the relationship.”*
 
 > [!sub-claim] 2. 全球研究部用留存率和 GPA 数据说服大学降本增效
 
@@ -180,11 +181,13 @@ issuing_organization: ""
 > - **地方反击策略** 以私立学校校长为主的智利 IB 学校协会持续向教育当局施压，并邀请 IBO 高层官员访问智利，同时计划开展 PSU 与 DP 的实证对比调查，试图以数据说服政府与大学当局。
 
 > [!voice] 智利与阿根廷田野中的认证阻力一线叙述
-> 在拉丁美洲，推行 DP 认证会遇到很多政治阻力。反对者拿“机会均等”当挡箭牌，一口咬定不能承认 IB，主张人人都必须在完全相同的条件下考大学。
-> —— IBO 美洲区 DP 协调员
+> 在拉丁美洲，推行 DP 认证会遇到很多政治阻力。反对者拿“机会均等”当挡箭牌，一口咬定不能承认 IB，主张人人都必须在完全相同的条件下考大学。（IBO 美洲区 DP 协调员，p. 347）
 >
-> PSU 考试背后牵扯着巨大的经济利益，他们绝不肯让别的招生标准取而代之……但我们没有放弃，必须用事实证明 DP 的优势。我们打算做一项关于 PSU 与 DP 差异的调查，把实实在在的数据摆到政府和大学领导面前。
-> —— 布宜诺斯艾利斯区域办公室主任
+> *“In Latin America, there are many political problems for the recognition of the DP: they used the equality of opportunity slogan to refuse, and claim that it is impossible to recognize the IB, they speak about equality for everyone, that everyone has to access the university under the same conditions.”*
+>
+> PSU 考试背后牵扯着巨大的经济利益，他们绝不肯让别的招生标准取而代之……但我们没有放弃，必须用事实证明 DP 的优势。我们打算做一项关于 PSU 与 DP 差异的调查，把实实在在的数据摆到政府和大学领导面前。（布宜诺斯艾利斯区域办公室主任，p. 347）
+>
+> *“Big money is involved in the PSU, and they refuse to replace it by any different admission criteria [...] We did not give up, we need to show them facts on the advantages of the DP. We are going to carry out an investigation on the difference between the PSU and the DP, to show the data to the government and universities’ authorities.”*
 
 > [!sub-claim] 2. 西班牙虽名义放行 DP，但分数换算吃亏迫使学生继续考 PAU
 

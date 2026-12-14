@@ -27658,3 +27658,146 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   &, & *, & *::before, & *::after { animation: none !important; transition: none !important; }
  }
 }
+
+/* --- 18.6 升级 voice：v4.1 Editorial Field-Voice 引述与原文对照卡 --- */
+html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="voice"] {
+ --vc-accent: #a65464; --vc-ink: #7d3645;
+ --vc-soft: color-mix(in srgb, var(--vc-accent) 24%, var(--background-modifier-border));
+ --vc-wash: color-mix(in srgb, var(--vc-accent) 6.5%, transparent);
+ --vc-ease: cubic-bezier(.22,.68,.25,1);
+ --callout-color: 166,84,100 !important;
+ --ac-accent: var(--vc-accent) !important; --ac-ink: var(--vc-ink) !important;
+ container-type: inline-size; position: relative !important; overflow: hidden !important;
+ padding: 1rem 1.3rem 1.1rem !important;
+ background:
+  radial-gradient(50% 140px at 100% 0%, color-mix(in srgb, var(--vc-accent) 7.5%, transparent), transparent 72%),
+  var(--ac-paper) !important;
+ border: 1px solid var(--vc-soft) !important; border-left: 1px solid var(--vc-soft) !important;
+ border-radius: 10px !important; box-shadow: none !important; transform: none !important;
+ transition: border-color 260ms var(--vc-ease) !important;
+
+ &:where(.theme-dark *) {
+  --vc-accent: #d48392; --vc-ink: #eab4be;
+  --vc-wash: color-mix(in srgb, var(--vc-accent) 8.5%, transparent);
+  --callout-color: 212,131,146 !important;
+ }
+ &::before, &::after { display: none !important; }
+
+ /* Header */
+ & > .callout-title {
+  position: relative !important; width: 100% !important; box-sizing: border-box;
+  display: flex !important; align-items: flex-start !important; gap: .6rem !important;
+  padding: 0 0 .72rem !important; margin: 0 0 .9rem !important;
+  border: 0 !important; background: none !important; box-shadow: none !important;
+ }
+ & > .callout-title .callout-icon { display: none !important; }
+ & > .callout-title .callout-title-inner {
+  display: block !important; position: relative !important; flex: 1 1 0% !important;
+  width: auto !important; max-width: none !important; min-width: 0 !important;
+  padding: 0 64px 0 0 !important; box-sizing: border-box;
+  font-family: var(--ac-serif) !important; font-size: 1.08rem !important; font-weight: 500 !important;
+  line-height: 1.45 !important; letter-spacing: .015em !important; color: var(--text-normal) !important;
+ }
+ & > .callout-title .callout-title-inner::before {
+  content: "VOICE" !important; display: block !important; width: max-content; height: auto !important;
+  margin: 0 0 .35rem !important; padding: 0 0 0 22px !important;
+  font: 600 10.5px/1.5 var(--ac-sans) !important; letter-spacing: .12em !important; text-transform: none !important;
+  background: linear-gradient(var(--vc-accent), var(--vc-accent)) left center / 12px 2px no-repeat !important;
+  border: 0 !important; border-radius: 0 !important; box-shadow: none !important; color: var(--vc-ink) !important;
+  animation: none !important; transition: background-size 280ms var(--vc-ease) !important;
+ }
+ /* Motif: minimalist speech-wave & quotation marks */
+ & > .callout-title .callout-title-inner::after {
+  content: "" !important; display: block !important; position: absolute; right: 0; top: 1px;
+  width: 52px; height: 36px; pointer-events: none;
+  background: var(--vc-accent) !important; opacity: .5;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 36' fill='none' stroke='black' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 15c0-4 2.5-7 6-8M10 15h5v6h-5zM21 15c0-4 2.5-7 6-8M21 15h5v6h-5z'/%3E%3Cpath d='M34 12v12M39 8v20M44 13v10' opacity='.75'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 36' fill='none' stroke='black' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 15c0-4 2.5-7 6-8M10 15h5v6h-5zM21 15c0-4 2.5-7 6-8M21 15h5v6h-5z'/%3E%3Cpath d='M34 12v12M39 8v20M44 13v10' opacity='.75'/%3E%3C/svg%3E") center / contain no-repeat;
+  border: 0 !important; box-shadow: none !important; margin: 0 !important; padding: 0 !important;
+  transition: transform 420ms var(--vc-ease), opacity 220ms ease !important;
+ }
+ & > .callout-title::after {
+  content: "" !important; display: block !important; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: linear-gradient(90deg, var(--vc-accent), color-mix(in srgb, var(--vc-accent) 18%, transparent) 68%, transparent);
+  opacity: .55; pointer-events: none;
+ }
+ & > .callout-title .callout-fold {
+  flex: 0 0 auto; align-self: center; display: grid !important; place-items: center;
+  width: 26px; height: 26px; padding: 0 !important; margin: 0 !important; border-radius: 50%;
+  border: 1px solid var(--vc-soft); color: var(--vc-ink) !important;
+  transition: background-color 220ms ease, border-color 220ms ease !important;
+ }
+ & > .callout-title .callout-fold svg { width: 14px; height: 14px; }
+
+ /* Body */
+ & > .callout-content {
+  padding: 0 !important; margin: 0 !important; background: none !important;
+  font-family: var(--ac-sans) !important; font-size: .95em !important; line-height: 1.85 !important;
+  color: var(--text-normal) !important; overflow-wrap: anywhere;
+ }
+ & > .callout-content > :first-child { margin-top: 0 !important; }
+ & > .callout-content > :last-child { margin-bottom: 0 !important; }
+
+ /* Primary translated quote / voice statement */
+ & > .callout-content > p:not(:has(> em:only-child)) {
+  position: relative !important;
+  margin: .75rem 0 0 !important; padding: .12rem 0 .12rem 1rem !important;
+  border: 0 !important; border-left: 2px solid color-mix(in srgb, var(--vc-accent) 62%, transparent) !important;
+  background: none !important;
+  font-family: var(--ac-serif) !important; font-size: 1.02em !important; line-height: 1.88 !important;
+  color: var(--text-normal) !important;
+ }
+ & > .callout-content > p:first-child:not(:has(> em:only-child)) { margin-top: 0 !important; }
+ /* Multi-voice separator when a new quote follows an original transcript block */
+ & > .callout-content > p:has(> em:only-child) + p:not(:has(> em:only-child)),
+ & > .callout-content > blockquote + p:not(:has(> em:only-child)) {
+  margin-top: 1.15rem !important;
+ }
+
+ /* Paired verbatim original transcript block (*Original text.* or blockquote) */
+ & > .callout-content > p:has(> em:only-child),
+ & > .callout-content > blockquote {
+  position: relative !important;
+  margin: .62rem 0 0 !important; padding: .66rem .95rem .72rem 1rem !important;
+  border: 1px solid color-mix(in srgb, var(--vc-accent) 18%, var(--background-modifier-border)) !important;
+  border-left: 2px solid color-mix(in srgb, var(--vc-accent) 45%, transparent) !important;
+  border-radius: 6px !important;
+  background: var(--vc-wash) !important; box-shadow: none !important;
+  font-family: var(--ac-serif) !important; font-size: .91em !important; line-height: 1.78 !important;
+  color: color-mix(in srgb, var(--text-normal) 80%, transparent) !important;
+  letter-spacing: 0 !important; overflow-wrap: anywhere;
+ }
+ & > .callout-content > p:has(> em:only-child)::before,
+ & > .callout-content > blockquote::before {
+  content: "ORIGINAL" !important; display: block !important;
+  margin: 0 0 .28rem !important; padding: 0 !important;
+  font: 600 9.5px/1.25 var(--ac-mono) !important; letter-spacing: .12em !important;
+  color: var(--vc-accent) !important; opacity: .9;
+ }
+ & > .callout-content > p:has(> em:only-child) > em {
+  font-family: inherit !important; font-size: 1em !important; line-height: inherit !important;
+  font-style: italic !important; color: inherit !important;
+ }
+ & > .callout-content > blockquote > p { margin: 0 !important; color: inherit !important; }
+
+ /* Optional speaker attribution line if written as **Speaker** */
+ & > .callout-content > p > strong:first-of-type { color: var(--vc-ink) !important; font-weight: 650 !important; }
+ & > .callout-content a.internal-link { color: var(--vc-ink) !important; text-underline-offset: .22em; }
+
+ &.is-collapsed > .callout-title { margin-bottom: 0 !important; padding-bottom: 0 !important; }
+ &.is-collapsed > .callout-title::after { display: none !important; }
+ &[data-callout-metadata~="notitle"]:not(.is-collapsible) > .callout-title { display: none !important; }
+
+ @media (hover: hover) {
+  &:hover { border-color: color-mix(in srgb, var(--vc-accent) 52%, transparent) !important; }
+  &:hover > .callout-title .callout-title-inner::before { background-size: 16px 2px !important; }
+  &:hover > .callout-title .callout-title-inner::after { transform: translateX(2px); opacity: .88; }
+ }
+ @container (max-width: 400px) {
+  & > .callout-title .callout-title-inner { padding-right: 0 !important; }
+  & > .callout-title .callout-title-inner::after { display: none !important; }
+ }
+ @media (prefers-reduced-motion: reduce) {
+  &, & *, & *::before, & *::after { animation: none !important; transition: none !important; }
+ }
+}

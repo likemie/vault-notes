@@ -105,7 +105,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-06-30
-updated: 2026-11-14
+updated: 2026-12-14
 ---
 
 ---
@@ -489,6 +489,7 @@ TOK 早期允许学校自行设计课程，并可因地方文化条件省略不�
 > [!critique] 学习者与实践的批评
 > - **[[Empty Knower\|空无知者]]预设** 课程可能把学生当作等待理性框架塑造的[[Empty Knower\|空无知者]]，使哲学术语和应试规范压缩情感、[[Conatus\|欲力]]与创造空间。[[Argument_Cole_2005_JRIE\|(Cole, 2005, pp. 212, 220)]]
 > - **实践承诺不足** TOK 能够摆脱部分[[Banking Model of Education\|储蓄式教育]]特征，但一次论文与一次口头任务构成的终结性评估难以推动学生把反思转化为回应社会压迫的实践。[[Argument_Darwish_2009_Queens\|(Darwish, 2009, pp. 23–24)]]
+> - **宗教保守主义的认识论抵制** 在美国文化战争中，基督保守主义者抨击 TOK 将宗教信仰仅视为众多认知方式之一且带有偏见风险，指责其借助后现代主义视角与弗莱雷式批判教育学挑战传统等级秩序与宗教信条；与此同时，TOK 仍坚持以跨文化的理性标准检验不同文化知识。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 ---
 
@@ -529,3 +530,4 @@ TOK 早期允许学校自行设计课程，并可因地方文化条件省略不�
 > - **评估与科学教育议程** 分析 TOK 评估、教科书和科学教育议程之间的结构性冲突。[[Argument_Zemplen_2007_SciEduc\|Zemplén (2007)]]
 > - **[[Teacher Beliefs\|教师信念]]与实施挑战** 以混合方法考察 TOK 课程如何重塑教师信念，以及在评估与[[Time Management|时间管理]]上面临的系统性阻力。[[Argument_Bergeron_2019_JRIE\|Bergeron and Rogers (2019)]]
 > - **核心课程的[[Concurrency of Learning\|并发学习]]策略** 以混合方法探讨 TOK 与创造、行动与服务（[[Creativity, Action, Service]]，[[Chinese Academy of Sciences|CAS]]）、[[Extended Essay\|拓展论文]]（Extended Essay，EE）之间的跨组件连贯性及实践挑战。[[Argument_Metli_2022_IJEdReform\|Metli & Akış (2022)]]
+> - **美国文化战争中的认识论争议** 分析 TOK 以跨学科批判反思检验宗教与传统信条，引发美国基督保守主义抵制的深层张力。[[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
