@@ -176,10 +176,10 @@ updated: 2026-12-14
 ---
 
 > [!concept-proposition] 命题三｜全球化冲击促使民族主义借助[[International Education|国际教育]]政策与非国家组织获得强化
-> **国际教育与全球化反作用维度** 面对非国家行动体兴起与“有条件忠诚”社会对国家中心认同的挑战，主权国家反而借助国际教育政策与跨国课程机制强化国家安全、经济[[Competitiveness|竞争力]]与文化影响力。
+> **国际教育与全球化反作用维度** 面对非国家行动体兴起与有条件忠诚社会对国家中心认同的挑战，主权国家反而借助国际教育政策与跨国课程机制强化国家安全、经济[[Competitiveness|竞争力]]与文化影响力。
 
 > [!claim] [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
-> **国际教育中的民族主义反动与跨国渗透** 综合 Parker (2008)、Trilokekar (2010)、Qi and Zhang (2008)、Spring (2004) 与 Taylor and Porath (2006) 的研究指出，民族主义在[[International Education|国际教育]]中以国家安全、爱国情操、国家利益与外交[[Soft Power|软实力]]为典型[[Discourse|话语]]：美国将[[Foreign Languages|外语学习]]、[[Fulbright Program|富布赖特计划]]与迈向巅峰方案服务于经济竞争与军事战备；加拿大以高教国际化作为海外发展援助与国际文化关系的外交软实力；日本在 1980—1990 年代课程改革中推行“先日本化再国际化”的新民族主义；新加坡将国家忠诚与多语经济规划整合进教育体制。即便在宣称超国家的非国家机构（如[[International Baccalaureate|国际文凭组织]]）中，亦因课程西方化与单一化而渗入特定国家导向的民族主义影响。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **国际教育中的民族主义反动与跨国渗透** 综合 Parker (2008)、Trilokekar (2010)、Qi and Zhang (2008)、Spring (2004) 与 Taylor and Porath (2006) 的研究指出，民族主义在[[International Education|国际教育]]中以国家安全、爱国情操、国家利益与外交[[Soft Power|软实力]]为典型[[Discourse|话语]]：美国将[[Foreign Languages|外语学习]]、[[Fulbright Program|富布赖特计划]]与迈向巅峰方案服务于经济竞争与军事战备；加拿大以高教国际化作为海外发展援助与国际文化关系的外交软实力；日本在 1980—1990 年代课程改革中推行先日本化再国际化的新民族主义；新加坡将国家忠诚与多语经济规划整合进教育体制。即便在宣称超国家的非国家机构（如[[International Baccalaureate|国际文凭组织]]）中，亦因课程西方化与单一化而渗入特定国家导向的民族主义影响。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
 
@@ -256,7 +256,7 @@ updated: 2026-12-14
 > | [[Reassurance of Fratricide]] | 概念 | 国家教育体系将古代残酷宗教屠杀收编为家庭同胞相残的抚慰性遗忘技术。 |
 > | [[Reversed Ventriloquism]] | 概念 | 知识分子与史学家以生者姿态为沉默古人代拟意图并开创土著主义的代言修辞。 |
 > | [[Imagined Community]] | 理论 | 本尼迪克特·安德森系统解构现代民族主义生成机制的核心理论模型。 |
-> | [[International Education Ideology Framework]] | 理论 | 将民族主义锚定在“国家中心主义×差异”象限并分析其全球化激化路径的坐标框架。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
+> | [[International Education Ideology Framework]] | 理论 | 将民族主义锚定在国家中心主义×差异象限并分析其全球化激化路径的坐标框架。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
 > | [[Benedict Anderson]] | 人物 | 著有《想象的共同体》，从文化人造物角度重构民族主义人类学定义。 |
 > | [[Ernest Gellner]] | 人物 | 现代主义学派代表学者，从工业社会功能需求提出发明民族命题。 |
 > | [[Eric Hobsbawm]] | 人物 | 马克思主义史学家，提出传统的发明与社会主义政权民族化铁律。 |

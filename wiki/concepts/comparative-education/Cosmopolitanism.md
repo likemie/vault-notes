@@ -39,9 +39,9 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Globalism]]"
   - "[[Analytical Stance]]"
+  - "[[International Baccalaureate]]"
   - "[[Construct]]"
   - "[[Internationalism]]"
-  - "[[International Baccalaureate]]"
   - "[[International Understanding]]"
   - "[[Cultural Hierarchy]]"
 related_theories:
@@ -189,8 +189,8 @@ updated: 2026-12-14
 > > [!axis] 全球伦理关怀 vs 国际教育援助中的西方霸权与国内民族主义抵制
 > > 围绕世界主义在国际教育中是代表尊重文化差异与生态责任的道德规范，还是在实践中被强国用作输出西方模式与[[Neoliberalism|新自由主义]]秩序的话语工具展开争议。
 > >
-> > - **全球取向公民立场（Matthews & Sidhu, 2005）** 鉴于抽象全球公民缺乏行动与情感动力，改提“全球取向的公民”（globally oriented citizens），主张对地球上其他人承担道德责任，以此制衡[[Globalism|市场全球主义]]的同质化与狭隘国家本位。
-> > - **后殖民与援助[[Analytical Stance|批判立场]]（Avoseh, 2001; Spring, 2004; Lee & Friedrich, 2011）** 批评世界主义常带男性中心、个人主义与精英倾向，诸如 [[UNESCO]] [[Education for All|全民教育]]（EFA）的西方典范二元设计、[[World Bank|世界银行]]借 EdInvest 等教育贷款推动受援国向新自由主义转型，令发展中国家被迫接受结构调整而强国体系反获巩固；在国内政策中，世界主义的非国家中心全球公民理念也常与民族主义公开对峙（如美国犹他州围绕 IB 公立学校补助的争议，Parker, 2008）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> > - **全球取向公民立场（Matthews & Sidhu, 2005）** 鉴于抽象全球公民缺乏行动与情感动力，改提全球取向的公民（globally oriented citizens），主张对地球上其他人承担道德责任，以此制衡[[Globalism|市场全球主义]]的同质化与狭隘国家本位。
+> > - **后殖民与援助[[Analytical Stance|批判立场]]（Avoseh, 2001; Spring, 2004; Lee & Friedrich, 2011）** 批评世界主义常带男性中心、个人主义与精英倾向，诸如[[UNESCO|联合国教科文组织]]推行的[[Education for All|全民教育]]的西方典范二元设计、[[World Bank|世界银行]]借 EdInvest 等教育贷款推动受援国向新自由主义转型，令发展中国家被迫接受结构调整而强国体系反获巩固；在国内政策中，世界主义的非国家中心全球公民理念也常与民族主义公开对峙（如美国犹他州围绕[[International Baccalaureate|国际文凭]]公立学校补助的争议，Parker, 2008）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!warning|limits] 适用局限
 > 世界主义[[Construct|构念]]长于规范性伦理思辨与反思狭隘沙文主义，在缺乏可信制度防卫与公共认同支撑的情境下，难以单独解释大规模政治实体的治理维系与主权防卫动员。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 198–204)]]
@@ -208,7 +208,7 @@ updated: 2026-12-14
 > | [[Globalism]] | 概念 | 同属非国家中心取向、以经济竞争推动文化趋同的对照意识形态。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
 > | [[Internationalism]] | 概念 | 同具和平理想但仍受民族国家分类视角制约的相邻意识形态。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
 > | [[Pluralism]] | 理论 | 强调政治实体内部多元群体共存，与全人类普遍伦理形成互补与张力。 |
-> | [[International Education Ideology Framework]] | 理论 | 将世界主义定位在“非国家中心主义×差异”象限并剖析其双刃效应的分析框架。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
+> | [[International Education Ideology Framework]] | 理论 | 将世界主义定位在非国家中心主义×差异象限并剖析其双刃效应的分析框架。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
 > | [[Martha Nussbaum]] | 人物 | 当代主张将首要忠诚归于全人类共同体的世界公民教育代表学者。 |
 > | [[Alexander Karp]] | 人物 | 从现实主义与国家安全视角批判后国家世界主义道德真空的企业家与思想家。 |
 > | [[Benedict Anderson]] | 人物 | 批判欧洲世界主义知识分子将爱国情怀病理化，并揭示早期独立运动中的启蒙普遍主义。 |

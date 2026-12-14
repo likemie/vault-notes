@@ -5,7 +5,7 @@ aliases:
 summary: "将国际思维融入国内教育体制、引导学习者理解跨国界世界性议题及多系统互联关系的教育形态；以非国家中心视角培养包含五个维度的全球视野，与以国家间交流为重心的传统国际教育形成区分。"
 type: concept
 domain: "comparative-education"
-related_count: 13
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,8 +29,7 @@ related_theories: []
 related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
-related_persons:
-  - "[[Georg Friedrich Meier]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Chiu_2012_JCST]]"
@@ -43,7 +42,7 @@ updated: 2026-12-14
 ---
 
 > [!def] Global Education
-> **全球教育（Global Education）** 是将国际思维融入国内教育体制，引导学习者认识跨国界全球议题及生态、文化、经济、政治与科技跨系统相互联结关系的教育形态（Marshall, 2006; Hanvey, 1976）。它起源于对资源短缺、军备竞赛、移民、失业、通货膨胀与人口过剩等世界性问题的回应（Alger & Harf, 1984），核心目标在于培养学习者的全球视野（global perspectives）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **全球教育（Global Education）** 是将国际思维融入国内教育体制，引导学习者认识跨国界全球议题及生态、文化、经济、政治与科技跨系统相互联结关系的教育形态（Marshall, 2006; Hanvey, 1976）。它起源于对资源短缺、军备竞赛、移民、失业、通货膨胀与人口过剩等世界性问题的回应（Alger & Harf, 1984），核心目标在于培养学习者的全球视野。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以跨系统、跨国界的全球性议题和全人类共同处境为教学内容，打破单一民族国家的[[Analytic Framework|分析框架]]。
@@ -57,8 +56,8 @@ updated: 2026-12-14
 ---
 
 > [!contrast-table|notitle] 概念辨析
-> | 维度 | 全球教育（Global Education） | [[International Education\|国际教育]] |
-> |------|------------------------------|--------------------------------------|
+> | 维度 | 全球教育 | [[International Education\|国际教育]] |
+> |------|----------|--------------------------------------|
 > | **核心行动单位** | 超越单一国家，关注跨国界系统与全球共同体 | 以民族国家为中心，聚焦国与国关系 |
 > | **核心关注议题** | 资源短缺、军备竞赛、移民、生态与全球相互依赖 | 学生、教师、学校跨境交流与国际了解 |
 > | **主要实施[[Champ\|场域]]** | 将全球思维融入国内正规教育体制与学科课程 | 涵盖[[International Schools\|国际学校]]、跨境交流及国内国际课程 |
@@ -75,7 +74,7 @@ updated: 2026-12-14
 ---
 
 > [!concept-proposition] 命题一｜全球教育需借批判视角与多元量尺破除国内课程中的偏狭全球观
-> **批判全球视野维度** 单纯在国内社会科课程标准中增列“全球化”议题，若缺乏对[[Hidden Curriculum|潜在课程]]与主流[[Discourse|话语]]权力的批判检视，仍难以培育真正的[[Global Citizenship|全球公民]]意识。
+> **批判全球视野维度** 单纯在国内社会科课程标准中增列全球化议题，若缺乏对[[Hidden Curriculum|潜在课程]]与主流[[Discourse|话语]]权力的批判检视，仍难以培育真正的[[Global Citizenship|全球公民]]意识。
 
 > [!claim] Myers (2010)；Kenreich (2010)；[[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
 > **课程标准纳入全球议题仍易陷入偏狭** 约翰·迈尔斯（John P. Myers）检视美国宾夕法尼亚州历史科课程发现，尽管社会科标准已将全球化纳入议题，但整体全球观仍偏狭且脱离培养全球公民的目标，并在[[Hidden Curriculum|潜在课程]]中更为突出（Myers, 2010）；托德·肯赖希（Todd W. Kenreich）指出主流论述常由官员与媒体界定地理量尺，学生唯有运用涵盖个人、社区、区域、国家与世界的批判地理量尺和批判全球视角，才能对世界争议议题形成更高质量的解决方案（Kenreich, 2010）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
