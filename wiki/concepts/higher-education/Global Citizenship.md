@@ -128,7 +128,7 @@ updated: 2026-12-14
 > **模糊性与[[Re-Westernisation\|再西方化]]载体** 从国际关系视角的[[Revolutionism\|革命主义]]传统指出，全球公民在理性主义话语中被视作挑战国民国家桎梏的[[Internationalism|国际主义]]概念，但由于缺乏精确性而成为掩盖霸权的“模糊概念”；在革命主义看来，它往往被新自由主义教义重新定义，与全球[[Competitiveness|竞争力]]、雇主利益深度绑定，并在实质上成为了推动西方新自由主义普世学校模型输出与再西方化（re-Westernisation）[[Geopolitics|地缘政治]]战略的隐性载体。([[Argument_Klerides_2023_CE\|Klerides, 2023, pp. 425–429]])
 
 > [!claim] [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]]
-> **跨国精英身份投射与三层次折中定位** 在国际学校场域中，[[Transnational Capitalist Class|跨国资本家阶级]]倾向于将自身塑造成世界公民以积累符号资本（Sklair, 2000），而理想主义话语则呼吁经由 IB 塑造和平主义全球公民阶层（Murphy, 2002）；前国际文凭组织副总干事伊恩·希尔将世界公民划分为实用层、教学层以及意识到共同人性的同情心思考者三层次（I. Hill, 2002），折射出国际教育在商业导向与社会责任之间的折中平衡。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> **跨国精英身份投射与三层次折中定位** 在国际学校场域中，[[Transnational Capitalist Class|跨国资本家阶级]]倾向于将自身塑造成世界公民以积累符号资本（Sklair, 2000），而理想主义话语则呼吁经由[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）塑造和平主义全球公民阶层（Murphy, 2002）；前国际文凭组织副总干事伊恩·希尔（Ian Hill）将世界公民划分为实用层、教学层以及意识到共同人性的同情心思考者三层次（I. Hill, 2002），折射出国际教育在商业导向与社会责任之间的折中平衡。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---
 
