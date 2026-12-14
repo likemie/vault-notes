@@ -8,10 +8,10 @@ aliases:
 summary: "家长为子女选择就读学校的实践与政策逻辑，受家庭经济、社会与文化资本的系统筛选；在不同体制下分化为以新自由主义竞争为导向的市场化择校与以行政分流为导向的城镇化择校；多层实证数据显示学校间方差仅占 5–10%，择校难以替代微观教师教学质量。"
 type: concept
 domain: "sociology-of-education"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 66
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/school-choice
   - theme/social-stratification
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Migrant Children]]"
   - "[[Peidu]]"
+  - "[[The Strength of Weak Ties]]"
   - "[[Cultural Capital]]"
   - "[[Champ]]"
   - "[[Quasi-market]]"
@@ -31,6 +32,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Social Science as Legitimation Alibi]]"
   - "[[High-Stakes Testing]]"
+  - "[[Alienation]]"
   - "[[Charter Schools]]"
   - "[[School Vouchers]]"
   - "[[New Public Management]]"
@@ -49,7 +51,9 @@ related_concepts:
   - "[[Magnet Schools]]"
   - "[[Student Suspension and Expulsion]]"
   - "[[Counterfactual]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
 related_theories:
+  - "[[Institutional Logics]]"
   - "[[Path Dependence]]"
   - "[[Neo-Weberian State]]"
   - "[[World-Systems Theory]]"
@@ -83,16 +87,19 @@ related_arguments:
   - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] School Choice
-> 择校（School Choice），指学龄儿童的家长依据自身教育偏好与资本存量，主动为其选择特定的就读学校，突破政府常规就近划片分配限制的教育实践与制度逻辑。[[Argument_Teng_2025_CE|Teng and Wang (2025, p. 302)]]
+> 择校（School Choice），指学龄儿童的家长依据自身教育偏好与资本存量，主动为其选择特定的就读学校，突破政府常规就近划片分配限制的教育实践与[[Institutional Logics|制度逻辑]]。[[Argument_Teng_2025_CE|Teng and Wang (2025, p. 302)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向家庭阶级[[Habitus|习性]]、资源存量同公私立学校资源空间分配之间的博弈与变现机制。
@@ -121,7 +128,7 @@ updated: 2026-12-13
 
 > [!feature] 核心要素
 > - **经济资本** 决定择校的可行性门槛，在城市表现为购买高价学区房，在县域表现为支付随迁[[Peidu|陪读]]的生活租房费用及脱产损失。[[Argument_Teng_2025_CE|Teng and Wang (2025, p. 308)]]
-> - **社会资本** 在非正式机制下作为拦截学位的核心工具，家庭通过强弱关系网络和裙带转介干预学校招生结果。[[Argument_Teng_2025_CE|Teng and Wang (2025, p. 309)]]
+> - **社会资本** 在非正式机制下作为拦截学位的核心工具，家庭通过强[[The Strength of Weak Ties|弱关系]]网络和裙带转介干预学校招生结果。[[Argument_Teng_2025_CE|Teng and Wang (2025, p. 309)]]
 > - **[[Cultural Capital|文化资本]]** 指导家庭的教育品味并提供择校甄别力，但在注重人情和关系的县域[[Champ|场域]]中面临局部折旧。[[Argument_Teng_2025_CE|Teng and Wang (2025, p. 310)]]
 > - **校际与校内变异比率** 实证研究中衡量择校政策有效性的关键结构参数，即学校间方差（5–10%）与校内教师间方差（30%）的相对比值。[[Argument_Hattie_2005_ACER|Hattie (2005, pp. 13–14)]]
 > - **政策推进方位与目标取向** 在宏观政策矩阵中，择校属于典型的“自上而下发起”且以“经济效率为导向”的改革组合（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009, p. 113]]），其根本目标是将市场竞争逻辑引入公共教育部门。
@@ -141,7 +148,7 @@ updated: 2026-12-13
 ---
 
 > [!concept-proposition] 命题一｜择校竞争受到阶层化家庭资本存量的系统筛选并再生产社会分层
-> **阶层化资本筛选与再生产机制** 探讨各阶层拥有的差异化资本如何决定择校竞争的成败，指出选择自由最终演化为阶级再生产的制度化管道。
+> **阶层化资本筛选与再生产机制** 探讨各阶层拥有的差[[Alienation|异化]]资本如何决定择校竞争的成败，指出选择自由最终演化为阶级再生产的制度化管道。
 
 > [!claim] [[Argument_Teng_2025_CE|Teng and Wang (2025)]]
 > **县域择校中的资本折算** 在行政与关系合谋的小城镇教育市场中，经济资本构成准入门槛，社会资本（强关系网络）作为裙带拦截的主导机制，其作用远超[[Cultural Capital|文化资本]]，成为决定择校成功的关键力量。[[Argument_Teng_2025_CE|Teng and Wang (2025, pp. 308–310)]]
@@ -287,3 +294,4 @@ updated: 2026-12-13
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, p. 442)]] — 揭示[[OECD|经合组织]]教育理事会如何将择校与质量、公平、成本分担并列为核心议程，将择校[[Operationalization|操作化]]为以[[Performance Indicators|绩效指标]]衡量的准市场效率机制。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 阐释英格兰政策精英如何利用 PISA 2000 的优异排位为本土市场化择校竞争与高利害问责模式确立合法性，并借此掩盖严重的教育阶层差距（pp. 30–31）。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 基于全球 158 篇文献系统综述，系统剖析新公共管理市场化体制如何利用基于测验的问责制（TBA）驱动家长择校与生源竞争，并揭示不同行政传统对择校政策的分化折射效应。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析本地中产与小资产阶级主动选择 [[Globalised English Medium of Instruction Schools|GEMIS]] 追求西方名校通道、符号区分及香港债券买位与迪拜比价择校（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 23–26]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 52–55, 61–62]]）。

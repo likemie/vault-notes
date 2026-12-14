@@ -10,7 +10,7 @@ title: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch01"
 argument_kind: "book-chapter"
-argument_related_count: 63
+argument_related_count: 66
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -49,26 +49,27 @@ related_concepts:
   - "[[Cosmopolitanism]]"
   - "[[Creativity]]"
   - "[[Artefact]]"
-  - "[[Emergence]]"
   - "[[Neoliberalism]]"
   - "[[Liberalization]]"
-  - "[[International Branch Campus]]"
   - "[[School Choice]]"
   - "[[Brain Drain]]"
   - "[[IB Diploma Programme]]"
   - "[[Praxis]]"
   - "[[Third Culture Kids]]"
+  - "[[International Branch Campus]]"
   - "[[Discourse]]"
   - "[[Globalism]]"
+  - "[[Post-ideal Mode]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[Sovereign Wealth Funds]]"
   - "[[Transnational Education]]"
   - "[[Cultural Capital]]"
   - "[[Multiculturalism]]"
   - "[[International Understanding]]"
 related_theories:
   - "[[Dual-Guarantees Thesis]]"
-  - "[[Effectively Maintained Inequality]]"
   - "[[Organizational Culture]]"
+  - "[[Effectively Maintained Inequality]]"
   - "[[World Society Theory]]"
   - "[[Human Capital Theory]]"
 related_methods:
@@ -85,11 +86,13 @@ related_persons:
   - "[[Plato]]"
   - "[[John W. Meyer]]"
 related_facts:
-  - "[[National Education]]"
+  - "[[ISC Research]]"
   - "[[GATS and Trade in Education Services]]"
   - "[[Nord Anglia Education]]"
   - "[[GEMS Education]]"
+  - "[[National Education]]"
   - "[[PISA]]"
+  - "[[Dulwich College International]]"
   - "[[International Schools Association]]"
   - "[[United World Colleges]]"
   - "[[World Trade Organization]]"
@@ -112,7 +115,7 @@ updated: 2026-12-15
 > [!concept-lens] 阅读透镜
 > - **对象** 非英语国家提供非东道国课程、至少部分采用英语授课的全球化学校谱系，及其在国际与全球化背景下的教育（Education in an International and Global Context, EIGC）版图中的位置。（pp. 8–10, 16–22）
 > - **张力** 商业市场统计所呈现的 2000–2027 年高速增长繁荣，与学术理论匮乏、传统[[Internationalism|国际主义]]理想消退以及东道国政府监管收紧之间的结构性张力。（pp. 31–35, 42–48）
-> - **贡献** 构建 GEMIS、全球化非英语授课学校（Globalised Non-English Medium of Instruction Schools, GNEMIS）与本国公立教育国际化（Internationalised Schooling and [[National Education]], ISNE）三分域分类框架，提炼 2014 年 3 至 4 月新纪元诞生的历史坐标，提出整合需求侧与供给侧资本积累预期的双重保障模型，并确立[[Pierre Bourdieu|布迪厄]]场域、[[Habitus|惯习]]与多维资本分析纲领。（pp. 17–22, 40–50）
+> - **贡献** 构建 GEMIS、全球化非英语授课学校（Globalised Non-English Medium of Instruction Schools, GNEMIS）与本国公立教育国际化（Internationalised Schooling and National Education, ISNE）三分域分类框架，提炼 2014 年 3 至 4 月新纪元诞生的历史坐标，提出整合需求侧与供给侧资本积累预期的双重保障模型，并确立[[Pierre Bourdieu|布迪厄]]场域、[[Habitus|惯习]]与多维资本分析纲领。（pp. 17–22, 40–50）
 
 ---
 
@@ -126,7 +129,7 @@ updated: 2026-12-15
 > | **风险文化理论** | 借英国人类学家玛丽·道格拉斯（Mary Douglas）的观点警示：依赖主观预期维系的社会组织比经济政治机构更难预测，面临承诺落空风险。（p. 47） |
 
 > [!warrant]- 理论如何支撑论证
-> 通过先用 GEMIS 修正传统国际学校的概念滑移，分析得以将英国市场情报机构 ISC Research 统计的近万所商业与融合学校纳入统一视野；继而借助理想与后理想模式的历史对照揭示 2014 年结构断裂；最后以双重保障模型与布迪厄的多维资本框架将需求侧的阶层焦虑与供给侧的私募股权扩张整合为资本积累博弈，并以风险文化理论标出其脆弱边界。（pp. 21–22, 37–50）
+> 通过先用 GEMIS 修正传统国际学校的概念滑移，分析得以将英国市场情报机构 [[ISC Research]] 统计的近万所商业与融合学校纳入统一视野；继而借助理想与后理想模式的历史对照揭示 2014 年结构断裂；最后以双重保障模型与布迪厄的多维资本框架将需求侧的阶层焦虑与供给侧的私募股权扩张整合为资本积累博弈，并以风险文化理论标出其脆弱边界。（pp. 21–22, 37–50）
 
 ---
 
@@ -178,9 +181,9 @@ updated: 2026-12-15
 > [!contrast-table] 国际与全球化背景下的教育（EIGC）三分域对照
 > | 领域名称 | 核心界定与代表形态 | 语言与课程特征 | 学术关注与扩张态势 |
 > |---|---|---|---|
-> | **ISNE**<br>本国公立教育国际化 | 芝加哥、厄瓜多尔、日本及英格兰公立校引入国际项目（pp. 17–18） | 东道国母语或双语；保留国民教育体系并嵌入 IB、国际小学课程（International Primary Curriculum, IPC）等项目 | 呈内向型本地化扩散，各国动向分化明显，学界研究仍显不足 |
+> | **ISNE**<br>本国公立教育国际化 | 芝加哥、厄瓜多尔、日本及英格兰公立校引入国际项目（pp. 17–18） | 东道国母语或双语；保留[[National Education\|国民教育]]体系并嵌入 IB、国际小学课程（International Primary Curriculum, IPC）等项目 | 呈内向型本地化扩散，各国动向分化明显，学界研究仍显不足 |
 > | **GNEMIS**<br>全球化非英语授课学校 | 法国海外教育署（Agence pour l'enseignement français à l'étranger, AEFE）、德国海外学校、日本海外学校、欧洲学校及低学费侨民学校（pp. 18–20） | 法语、德语、日语、印地语等非英语；输出母国国家课程 | 长期存在但增速较缓；部分获母国财政补贴，劳工侨民校缺乏质量保障 |
-> | **GEMIS**<br>全球化英语授课学校 | 国际情怀精英校、国际化英国/美/加/澳/新加坡校、二线城市双语融合校及学前阶段全球化英语授课学校（Kindergarten GEMIS, K-GEMIS）（pp. 10–12, 16, 20–22） | 全部或部分英语媒介教学（English Medium of Instruction, [[Effectively Maintained Inequality\|EMI]]）；提供非东道国课程或双语融合课程 | 增速极快且构成新纪元核心；ISC Research 2018 年工作定义与 GEMIS 高度吻合 |
+> | **GEMIS**<br>全球化英语授课学校 | 国际情怀精英校、国际化英国/美/加/澳/新加坡校、二线城市双语融合校及学前阶段全球化英语授课学校（Kindergarten GEMIS, K-GEMIS）（pp. 10–12, 16, 20–22） | 全部或部分英语媒介教学（English Medium of Instruction, EMI）；提供非东道国课程或双语融合课程 | 增速极快且构成新纪元核心；ISC Research 2018 年工作定义与 GEMIS 高度吻合 |
 
 > [!row-contrast] ISNE 与 GNEMIS 全球多案例对比
 > | 地区或体系 | 所属类型 | 规模与实证动向 | 核心特征与研究状况 |
@@ -195,13 +198,13 @@ updated: 2026-12-15
 
 > [!feature] GEMIS 内部五类典型子形态
 > - **国际情怀精英学校** 1960–1970 年代开拓者，依托日内瓦注册的 IB 课程推进国际情怀实践（Barratt Hacking et al., 2017, 2018; Hill, 2014），践行人权逻辑（Parish, 2018），但[[Creativity|创造力]]作为全球素养的国际化亦受到批判审视（Jules & Sundberg, 2018）。这类学校凭借仪式、符号、礼仪、英雄故事与[[Artefact|器物]]塑造独特[[Organizational Culture|组织文化]]（Hill, 2018, p. 12），毕业生高度集中于英美加名校（如巴斯大学、埃克塞特大学、萨塞克斯大学、伦敦国王学院及加拿大不列颠哥伦比亚大学），但在全领域中占比日趋萎缩。（pp. 10–11）
-> - **国际化英国学校与全球胜任力学校** 2018 年 11 月占全部 GEMIS 的 45%（超 3,700 所，Wright, 2018, p. 25），以 2003 年成立、2016 年进驻缅甸的德威公学海外部（Dulwich College International）为领军，借助英国传统商业溢价（Jones, 2018）与英国性（Britishness）再生产（Crawford, 2015），通过语言和礼仪训练培养服务跨国贸易与跨国资本的全球胜任力。（pp. 11–14）
-> - **美、加、澳及新加坡输出型学校** 美国式校普遍实施共同核心课程框架（Mahfouz, Sausner, & Kornhaber, 2018）；加拿大在华海外校尤为突出，香港上市的枫叶教育（1995–2018）在中国 19 城建成 78 所学校，另有 37 所不列颠哥伦比亚省海外校、14 所阿尔伯塔省认证海外校（聘 350 名认证教师）及 19 所安大略省高中毕业文凭（Ontario Secondary School Diploma, OSSD）授权校（含中国 8 所，Wang, 2017, p. 523）；澳大利亚[[International Schools Association|国际学校协会]]（2012 年吉隆坡成立）2018 年拥有 10 所成员校；越南出现 7 所新加坡式国际学校，显示非西方 EMI 模式的吸引力。
+> - **国际化英国学校与全球胜任力学校** 2018 年 11 月占全部 GEMIS 的 45%（超 3,700 所，Wright, 2018, p. 25），以 2003 年成立、2016 年进驻缅甸的[[Dulwich College International|德威公学海外部]]（Dulwich College International）为领军，借助英国传统商业溢价（Jones, 2018）与英国性（Britishness）再生产（Crawford, 2015），通过语言和礼仪训练培养服务跨国贸易与跨国资本的全球胜任力。（pp. 11–14）
+> - **美、加、澳及新加坡输出型学校** 美国式校普遍实施共同核心课程框架（Mahfouz, Sausner, & Kornhaber, 2018）；加拿大在华海外校尤为突出，香港上市的枫叶教育（1995–2018）在中国 19 城建成 78 所学校，另有 37 所不列颠哥伦比亚省海外校、14 所阿尔伯塔省认证海外校（聘 350 名认证教师）及 19 所安大略省高中毕业文凭（Ontario Secondary School Diploma, OSSD）授权校（含中国 8 所，Wang, 2017, p. 523）；澳大利亚[[International Schools Association|国际学校协会]]（2012 年吉隆坡成立）2018 年拥有 10 所成员校；越南出现 7 所新加坡式国际学校，显示非西方 [[Effectively Maintained Inequality|EMI]] 模式的吸引力。
 > - **[[United World Colleges|联合世界书院]]（United World Colleges, UWC）** 秉持全球和平运动宗旨持续扩张（2018 年达 17 所），丰富了非英语国家 EMI 学校谱系。（p. 12）
-> - **非高端双语融合与学前 K-GEMIS** 分布于成都等二线城市，将中国国家课程与 IB 或 A-Level 混合，面向本地中产；学前阶段因监管宽松而在中国迅速[[Emergence|涌现]] 5 岁以下儿童入读的英语授课幼儿园。（pp. 12, 16）
+> - **非高端双语融合与学前 K-GEMIS** 分布于成都等二线城市，将中国国家课程与 IB 或 A-Level 混合，面向本地中产；学前阶段因监管宽松而在中国迅速涌现 5 岁以下儿童入读的英语授课幼儿园。（pp. 12, 16）
 
 > [!policy-context] 1995 年 GATS、PISA 测评扩展与[[Neoliberalism|新自由主义]]法规松绑
-> - **服务贸易[[Liberalization|自由化]]与跨国品牌复制** 1995 年[[World Trade Organization|世界贸易组织]]（World Trade Organization, WTO）乌拉圭回合谈判确立的 GATS 推动了教育品牌与服务的跨境商品化（Robertson, 2017），跨国生活方式需求随之上升（Doherty, 2018）。1996 年德威公学在泰国普吉岛开设首家英国精英私校[[International Branch Campus|海外分校]]（2005 年退出后，曼谷哈罗公学成为运营满 20 年的最老牌校）。（p. 13）
+> - **服务贸易[[Liberalization|自由化]]与跨国品牌复制** 1995 年[[World Trade Organization|世界贸易组织]]（World Trade Organization, WTO）乌拉圭回合谈判确立的 GATS 推动了教育品牌与服务的跨境商品化（Robertson, 2017），跨国生活方式需求随之上升（Doherty, 2018）。1996 年德威公学在泰国普吉岛开设首家英国精英私校海外分校（2005 年退出后，曼谷哈罗公学成为运营满 20 年的最老牌校）。（p. 13）
 > - **区域贸易通用语与文化区隔溢价** 英语作为区域贸易通用语（Low & Ao, 2018）在 2017 年[[ASEAN|东南亚国家联盟]]（Association of South East Asian Nations, ASEAN）关税同盟成立后地位进一步巩固，同时在缅甸、马来西亚等后殖民语境中引发语言张力（Milligan & Tikly, 2016）；英国品牌借英语优势售卖中产阶级英国性（middle-class Englishness）的社会区隔（Gardner-McTaggart, 2018, p. 109）。（pp. 13–14）
 > - **PISA 测评扩展与家长[[School Choice|择校]]导向** [[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）的 [[PISA]] 测评（Beech & Rizvi, 2017）于 2018 年增设全球胜任力测试（英、美拒绝让 15 岁学生参加，Coughlan, 2018）并拟于 2021 年纳入创造性思维（Ward, 2017）。排名已成为部分国家家长择校的基石（Angus, 2015），而 GEMIS 倡导体验式学习（Murphy & Brookes, 2017）与批判思维恰好契合这一趋势（Tarc & Mishra Tarc, 2015, p. 34）。（p. 14）
 > - **新自由主义法规松绑与亚洲爆发** 越南于 2018 年 8 月颁布第 68 号法令取代 2012 年第 73 号法令，将 GEMIS 招收本地学生的上限从 20% 提高至 50%，以吸引外资并遏制[[Brain Drain|人才外流]]（[[Brain Drain]]），印证了 Machin (2017, p. 135) 全球化创造需求、新自由主义政策提供监管框架与意识形态合法性的双重机制。受此推动，ISC Research 在 2017 年 4 月至 2018 年 4 月新增的 704 所学校中，76% 位于亚洲（含中东），亚洲总量已超 5,000 所（Machin, 2017, p. 31）；中国预计 2022 年 GEMIS 学生将从 47.5 万增至 88.1 万，学费收入从 60 亿美元增至逾 90 亿美元。（pp. 15–16）
@@ -270,7 +273,7 @@ updated: 2026-12-15
 > [!case] 耀中双校长制与英国私校卫星学院模式的研究空白
 > - **实践导向的既有研究局限** 既有国际学校研究多停留在教学目标（如国际情怀）、课程、教师专业发展、[[Third Culture Kids|第三文化孩子]]（Third Culture Kids, TCKs）与领导力等实践议题上，缺乏理论根基（Budrow & Tarc, 2018, p. 865）。（pp. 33–34）
 > - **耀中模式** 2004 年杜塞尔多夫国际教育联盟大会主旨演讲披露了中国耀中独具特色的双校长制与双师制架构，兼具理想主义与实用主义，但自 2008 年及 Bunnell (2015b) 两篇研究之外鲜有后续学术探讨。（p. 34）
-> - **卫星学院模式** 1990 年代末由德威、哈罗、什鲁斯伯里公学在泰国开创的英国精英私校海外复制与特许经营模式（其本土世界主义主体塑造虽已获讨论，Maxwell & Aggleton, 2016），至 2018 年已扩展至近 80 所海外分校，但自 2009 年首篇研究后仍几乎处于学术空白；这印证了 Waters (2018, p. 412) 的论断，即精英学校依托隐秘性、符号与[[Discourse|话语]]在幕后静默运作以规避学术审视。（pp. 34–35）
+> - **卫星学院模式** 1990 年代末由德威、哈罗、什鲁斯伯里公学在泰国开创的英国精英私校海外复制与特许经营模式（其本土世界主义主体塑造虽已获讨论，Maxwell & Aggleton, 2016），至 2018 年已扩展至近 80 所[[International Branch Campus|海外分校]]，但自 2009 年首篇研究后仍几乎处于学术空白；这印证了 Waters (2018, p. 412) 的论断，即精英学校依托隐秘性、符号与[[Discourse|话语]]在幕后静默运作以规避学术审视。（pp. 34–35）
 
 > [!sub-claim] 2. 2006 年以来，非认证营利连锁校取代了家长合作非营利校（Table 9）
 
@@ -281,7 +284,7 @@ updated: 2026-12-15
 >
 > - **从二分法到连续谱的理论失效**
 >
->   旧纪元文献常借涂尔干与斐迪南·滕尼斯（Ferdinand Tönnies）共同体与社会的二分法（Kemper, 2016），将国际主义与[[Globalism|全球主义]]两极简化为方法连续谱（Bunnell, 2014, pp. 40–42）；随着 2013 年 4 月 KKR 收购含旗舰南岸国际学校在内的 Cognita 集团，延续至 2006 年全面成型的后理想主义模式（Bunnell, 2014, pp. 23–25, 144）在匍匐的新自由主义（Ball, 2016）驱动下彻底打破既有连续谱平衡，与[[Internationalization of Higher Education|高等教育国际化]]领域同时期理想时代终结的哀叹相呼应（Brandenburg & De Wit, 2011）。（pp. 37–38）
+>   旧纪元文献常借涂尔干与斐迪南·滕尼斯（Ferdinand Tönnies）共同体与社会的二分法（Kemper, 2016），将国际主义与[[Globalism|全球主义]]两极简化为方法连续谱（Bunnell, 2014, pp. 40–42）；随着 2013 年 4 月 KKR 收购含旗舰南岸国际学校在内的 Cognita 集团，延续至 2006 年全面成型的[[Post-ideal Mode|后理想主义模式]]（Bunnell, 2014, pp. 23–25, 144）在匍匐的新自由主义（Ball, 2016）驱动下彻底打破既有连续谱平衡，与[[Internationalization of Higher Education|高等教育国际化]]领域同时期理想时代终结的哀叹相呼应（Brandenburg & De Wit, 2011）。（pp. 37–38）
 >
 > - **全球趋势与意识形态的终结**
 >
@@ -299,7 +302,7 @@ updated: 2026-12-15
 > | **课程体系** | 主要采用 IB 课程项目 | 主要采用英国基础课程体系 |
 > | **生源构成** | 多元国际生源，含大量 TCKs | 以本地学生为主，TCKs 比例极低 |
 > | **组织网络** | 隶属成熟的互助支持网络 | 隶属本地化学校网络或营利性连锁集团 |
-> | **营利与资本** | 非营利与独立办学为主 | 营利与商业驱动（如 GEMS、诺德安达、Cognita），日益由私募股权与主权财富基金持股 |
+> | **营利与资本** | 非营利与独立办学为主 | 营利与商业驱动（如 GEMS、诺德安达、Cognita），日益由私募股权与[[Sovereign Wealth Funds\|主权财富基金]]持股 |
 > | **文化取向** | 美国式校风，服务全球流动的外籍侨民与外交官群体 | 英国式校风，服务新兴 GMC |
 > | **标杆形态** | 拥有大西洋书院、日内瓦国际学校等精神领袖，无单一校垄断 | 由输出型英国精英私校海外分校（如德威国际）主导 |
 

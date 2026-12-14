@@ -2193,6 +2193,17 @@
     ]
   },
   {
+    "title": "Post-ideal Mode",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Post-ideal Mode.md",
+    "aliases": [
+      "后理想主义模式",
+      "Post-ideal",
+      "Post-ideal International Schooling",
+      "后理想主义国际学校"
+    ]
+  },
+  {
     "title": "Pragmatism in China",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Pragmatism in China.md",
@@ -48559,6 +48570,17 @@
     "subtype": "organization"
   },
   {
+    "title": "Dulwich College International",
+    "type": "fact",
+    "path": "wiki/facts/global/Dulwich College International.md",
+    "aliases": [
+      "德威公学海外部",
+      "德威国际教育集团",
+      "DCI"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Early Childhood Development Action Network",
     "type": "fact",
     "path": "wiki/facts/global/Early Childhood Development Action Network.md",
@@ -48770,6 +48792,16 @@
     "aliases": [
       "国际学习科学学会",
       "ISLS"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "ISC Research",
+    "type": "fact",
+    "path": "wiki/facts/global/ISC Research.md",
+    "aliases": [
+      "国际学校研究机构",
+      "ISCResearch.com"
     ],
     "subtype": "organization"
   },

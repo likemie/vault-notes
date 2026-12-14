@@ -7,7 +7,7 @@ aliases:
 summary: "特里斯坦·邦内尔在 2019 年提出的国际学校市场分层模型，用高端部门与非高端部门的垂直等级分化，替代传统仅关注实用主义与理想主义横向光谱的旧纪元分类。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 13
+theory_related_count: 14
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -31,6 +31,7 @@ related_persons:
 related_facts:
   - "[[SPECTRUM]]"
   - "[[GEMS Education]]"
+  - "[[ISC Research]]"
 related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
@@ -56,7 +57,7 @@ updated: 2026-12-15
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 英国学者[[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）在 2019 年专著 *International Schooling and Education in the ‘New Era’: Emerging Issues* 第二章正式提出“单一场域双部门模型”（One Field, Two-Sectors Model）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 60, 65)]]
 > - **原初问题** 随着菲律宾（约三分之二学校属非高端部门）、柬埔寨（121 所中仅 14 所属高端部门）和印度等新兴市场中低学费营利校激增，学界与业界开始广泛使用“一级学校”（Tier-1）和“一级城市”（Tier-1 city）等非正式标签，亟需系统性的理论界定。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 60–65)]]
-> - **理论资源与材料** 借鉴英国哲学家赫伯特·斯宾塞（Herbert Spencer）关于社会结构在拥挤市场中通过分化求存的演化观点，结合 [[GEMS Education|GEMS]] 教育在迪拜首创的“航空/酒店分层定价模型”（high-end/budget 分级），以及 ISC Research 对菲律宾、柬埔寨、印度、越南、香港和迪拜的市场统计数据。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 59–65)]]
+> - **理论资源与材料** 借鉴英国哲学家赫伯特·斯宾塞（Herbert Spencer）关于社会结构在拥挤市场中通过分化求存的演化观点，结合 [[GEMS Education|GEMS]] 教育在迪拜首创的“航空/酒店分层定价模型”（high-end/budget 分级），以及 [[ISC Research]] 对菲律宾、柬埔寨、印度、越南、香港和迪拜的市场统计数据。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 59–65)]]
 
 ---
 

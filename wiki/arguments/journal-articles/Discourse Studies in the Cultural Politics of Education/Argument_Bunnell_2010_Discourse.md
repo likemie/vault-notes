@@ -43,6 +43,7 @@ related_concepts:
   - "[[International-mindedness]]"
   - "[[Outcomes-based Education]]"
   - "[[Critical Thinking]]"
+  - "[[Culture War]]"
   - "[[Neoliberalism]]"
 related_theories: []
 related_methods:
@@ -79,7 +80,7 @@ title: "Argument_Bunnell_2010_Discourse"
 argument_key: "Argument_Bunnell_2010_Discourse"
 argument_display_title: "The International Baccalaureate and a framework for class consciousness: The potential outcomes of a ‘class-for-itself’"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -239,7 +240,7 @@ issuing_organization: ""
 
 > [!case] 全球和平议程的领袖愿景、合作网络与社会工程争议
 > - **领导力教育与光明学院传统** 前 IBO 总干事乔治·沃克明确提出领导力教育主张，认为或许需要为注定成为未来世界领袖的学生提供特殊教育（Walker, 2000, p. 201）；墨菲在书评中呼吁由 IB 塑造一支和平主义全球公民阶层（Murphy, 2002, p. 66）；首届皮特森讲座更援引夸美纽斯（John Amos Comenius）的光明学院（Collegium Lucis）普世学园理想（Goormaghtigh, 1989）。
-> - **进步主义伙伴网络与灵魂塑造** IB 积极与持有相似和平与社会进步价值的组织结盟（I. Hill, 2005）。[[Aga Khan Academies|阿迦汗学院]]计划在非洲与亚洲兴建 19 所完全按学业择优录取且全部开设 IB 连续体的学校（首校 2003 年在肯尼亚蒙巴萨开学），该校网络将学生的价值取向界定为“具备自我意识与社会意识”。印度领先教育集团阿米提运营 7 所国际学校（含开设 IB 的阿米提国际学校），其企业官网宣称致力于培养兼具专业素养与价值观及桑斯卡拉（sanskars，被视为人类灵魂与尘世功绩的精神印记）的领袖。这种从塑造头脑延伸至塑造灵魂的取向，已使 IB 踏入敏感地带；[[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）关于美国文化战争的研究已记录美国极端保守派对“推行社会变革的社会工程”的强烈指控（Bunnell, 2009）。
+> - **进步主义伙伴网络与灵魂塑造** IB 积极与持有相似和平与社会进步价值的组织结盟（I. Hill, 2005）。[[Aga Khan Academies|阿迦汗学院]]计划在非洲与亚洲兴建 19 所完全按学业择优录取且全部开设 IB 连续体的学校（首校 2003 年在肯尼亚蒙巴萨开学），该校网络将学生的价值取向界定为“具备自我意识与社会意识”。印度领先教育集团阿米提运营 7 所国际学校（含开设 IB 的阿米提国际学校），其企业官网宣称致力于培养兼具专业素养与价值观及桑斯卡拉（sanskars，被视为人类灵魂与尘世功绩的精神印记）的领袖。这种从塑造头脑延伸至塑造灵魂的取向，已使 IB 踏入敏感地带；[[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）关于[[Culture War|美国文化战争]]的研究已记录美国极端保守派对“推行社会变革的社会工程”的强烈指控（Bunnell, 2009）。
 
 > [!case] 全球商业议程中的资本再生产与 21 世纪职场修辞
 > - **为资本而设的教育计划** 激进教育学者戴夫·希尔指出，[[Neoliberalism|新自由主义]]教育议程在思想源头上可追溯至 1930 年代，但在现实层面直到 1960 年代末资本遭遇危机后才全面铺开，资本由此建立重申权力与再生产经济优势的制度体系（D. Hill, 2006）。首次试考始于 1967 年的 IB 恰处于这一历史进程的前沿。

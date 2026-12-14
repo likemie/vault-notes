@@ -8,9 +8,9 @@ summary: "对已有数据集或官方行政与跨国评估数据库进行的进�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 37
-method_related_level: 3
-method_related_stars: "💎"
+method_related_count: 45
+method_related_level: 4
+method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -34,8 +34,11 @@ related_concepts:
   - "[[Variable]]"
   - "[[Response Bias]]"
   - "[[Research Question]]"
+  - "[[Teacher Expectations]]"
   - "[[Document]]"
   - "[[Epistemic Governance]]"
+  - "[[International Baccalaureate]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
 related_theories: []
 related_methods:
   - "[[Trend Study]]"
@@ -55,13 +58,18 @@ related_facts:
   - "[[EU]]"
   - "[[Eurydice]]"
   - "[[TIMSS]]"
+  - "[[Council of Europe]]"
   - "[[Bologna Process]]"
   - "[[World Bank]]"
   - "[[EdStats]]"
+  - "[[ISC Research]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch12]]"
   - "[[Argument_Garcia_Garrido_2009_SpainEU]]"
   - "[[Argument_Zapp_2017_IJED]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
 confidence: high
 status: completed
 created: 2026-07-09
@@ -87,7 +95,7 @@ updated: 2026-12-15
 
 > [!citation-card|notitle]
 > **[[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009)]] 论官方统计与评估数据的二次批判分析**
-> 比较教育研究者通过对西班牙国家[[Evaluation Research|评估研究]]所（INCE/INECSE）官方报告、欧洲委员会 Eurydice 数据集以及大学理事会人事统计展开系统二手分析，挖掘出隐藏在官方亲欧繁荣叙事之下的结构性危机：实证揭示出 14 岁失败率 25%、16 岁义务教育终点失败率 33% 且卓越表现低于 4% 的冰冷现实，并利用高校人事普查证实高达 95% 教师留校任教的近亲繁殖，从而有力[[Falsification|证伪]]了均质综合制促进教育平等与[[Bologna Process|博洛尼亚进程]]带来国际[[Competitiveness|竞争力]]的[[Rationalized Myth|制度神话]]。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 330–333)]]
+> 比较教育研究者通过对西班牙国家[[Evaluation Research|评估研究]]所（INCE/INECSE）官方报告、[[Council of Europe|欧洲委员会]] Eurydice 数据集以及大学理事会人事统计展开系统二手分析，挖掘出隐藏在官方亲欧繁荣叙事之下的结构性危机：实证揭示出 14 岁失败率 25%、16 岁义务教育终点失败率 33% 且卓越表现低于 4% 的冰冷现实，并利用高校人事普查证实高达 95% 教师留校任教的近亲繁殖，从而有力[[Falsification|证伪]]了均质综合制促进教育平等与[[Bologna Process|博洛尼亚进程]]带来国际[[Competitiveness|竞争力]]的[[Rationalized Myth|制度神话]]。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 330–333)]]
 >
 > *A failure rate of 33% at 16 years of age... fewer than 4% with excellent results... At least 95% of teachers of tertiary education develop their activity in the same university in which they studied... Official data and evaluations clearly reveal the pathology.*
 
@@ -129,7 +137,7 @@ updated: 2026-12-15
 ---
 
 > [!method-limits] 方法局限
-> - **偏误的继受性** 原始数据采集中的抽样偏误、测量误差与社会期望效应会无损传递至二手分析中，且研究者难以对其进行事后物理校正。
+> - **偏误的继受性** 原始数据采集中的抽样偏误、测量误差与社会[[Teacher Expectations|期望效应]]会无损传递至二手分析中，且研究者难以对其进行事后物理校正。
 > - **[[Operationalization|操作化]]受制于人** 研究者必须在既有[[Variable|变量]]中妥协，无法增设最理想的核心测量工具，可能出现概念滑移。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch12|(p. 12)]]
 > - **误用风险** 在不理解变量原始构建逻辑与复杂抽样设计（如 [[PISA]] 的学生权重与复本权重）的情况下进行简单汇总推断，导致[[Statistical Significance|统计显著性]]虚假膨胀。
 > - **补救方式** 研读原始数据技术手册与编码本；结合官方定性政策文本与质性案例展开多源互证；透明报告测量局限与解释边界。
@@ -151,6 +159,6 @@ updated: 2026-12-15
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch12]] — 以英国全国儿童发展研究（NCDS）等大型队列数据为例，说明二手分析如何通过新路径挖掘原始研究未涵盖的发现。
 > - [[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009)]] — 针对西班牙国家[[Evaluation Research|评估研究]]所与教育部官方统计展开二手分析，提取初中 33% 失败率与高校 95% 近亲繁殖数据，系统揭露均质综合学制与博洛尼亚对标的制度病理。
 > - [[Argument_Zapp_2017_IJED|Zapp (2017)]] — 对[[World Bank|世界银行]]年度研究汇编（1973–2009）与 [[EdStats]] 数据库展开二手分析，实证解构世行教育[[Epistemic Governance|认知治理]]的演变（pp. 3–6）。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 对 ISC Research、IBO 及 ExpatFinder.com 数据集展开二手分析，揭示 GEMIS 规模扩张、去 IB 化、分层与 GIAC 极化特征（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 21–30]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 57–70]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 对 [[ISC Research]]、[[International Baccalaureate|IBO]] 及 ExpatFinder.com 数据集展开二手分析，揭示 [[Globalised English Medium of Instruction Schools|GEMIS]] 规模扩张、去 IB 化、分层与 GIAC 极化特征（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 21–30]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 57–70]]）。
 
 ---

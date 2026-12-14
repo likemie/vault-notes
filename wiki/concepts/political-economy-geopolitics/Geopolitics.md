@@ -11,7 +11,7 @@ aliases:
 summary: "探讨地理空间、权力运作与国际秩序构建相互关系的政治学与政治地理学核心概念及分析视角，涵盖物质—实践端的古典领土博弈范式、观念—科学端的新地缘与批判地缘范式，并在当代跨国高等教育、科技竞争与冷战后学科资助偏向中体现为制度性知识权力与全球空间秩序的争夺。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 90
+related_count: 96
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -45,12 +45,14 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Epistemic Infrastructure]]"
   - "[[Strategic Autonomy]]"
+  - "[[Globalism]]"
   - "[[Soft Power]]"
   - "[[Educational Diplomacy]]"
   - "[[International Branch Campus]]"
   - "[[Epistemology]]"
   - "[[Knowledge-Based Economization]]"
   - "[[National Innovation System]]"
+  - "[[Area Studies]]"
   - "[[Developmentalism]]"
   - "[[Securitization of Technology]]"
   - "[[Deglobalization]]"
@@ -73,6 +75,7 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Geopolitics of Knowledge]]"
   - "[[Global Regionalisms]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
 related_theories:
   - "[[Critical Geopolitics]]"
   - "[[Governmentality]]"
@@ -118,6 +121,9 @@ related_arguments:
   - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Yang_2017_MUE]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
 confidence: high
 status: active
 created: 2026-05-18
@@ -202,7 +208,7 @@ updated: 2026-12-15
 > **跨国流动与再国家化安全边界** 探讨全球科学共同体的普世互联理想与民族国家维护技术安全、划分战略边界之间的持续对立，以及地缘博弈对学术研究地理重心的直接塑造。
 
 > [!claim] [[Argument_Marginson_2025_ECNUROE|Marginson (2025)]]; [[Argument_Rizvi_2022_Springer|Rizvi (2022)]]
-> **科学全球主义与国家安全壁垒的张力** 现代高等教育与科学研究具有全球网络化的内在动力，依托水平协同、开放出版与跨国人才流动生产全球公共产品。地缘政治竞争的加剧引发了民族国家的“再国家化”与“再边界化”进程。国家安全审查、敏感技术出口管制、关键科研领域合规排查等政策工具，将跨国学术流动转化为安全化管理对象，导致开放的跨国学术交往与排他的地缘安全防卫之间产生深刻的制度性冲突。[[Argument_Marginson_2025_ECNUROE|(Marginson, 2025, pp. 10–13)]]; [[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 28–30)]]
+> **科学[[Globalism|全球主义]]与国家安全壁垒的张力** 现代高等教育与科学研究具有全球网络化的内在动力，依托水平协同、开放出版与跨国人才流动生产全球公共产品。地缘政治竞争的加剧引发了民族国家的“再国家化”与“再边界化”进程。国家安全审查、敏感技术出口管制、关键科研领域合规排查等政策工具，将跨国学术流动转化为安全化管理对象，导致开放的跨国学术交往与排他的地缘安全防卫之间产生深刻的制度性冲突。[[Argument_Marginson_2025_ECNUROE|(Marginson, 2025, pp. 10–13)]]; [[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 28–30)]]
 
 > [!claim] [[Argument_Custer_2021_AidData|Custer et al. (2021)]]
 > **地缘边界安全对抗对教育与文化交流制度网络的阻断与逆转** 萨曼莎·库斯特等（Samantha Custer et al.）以中印加勒万河谷边境冲突为典型案例，实证展示了古典地缘安全对抗如何直接引爆跨国教育与文化合作网络的制度性解体。2020 年边境冲突爆发后，印度安全与外交部门迅速启动对涉华教育合作的全面国家安全审查，不仅将 7 所[[Confucius Institute|孔子学院]]与[[Confucius|孔子]]课堂以及 54 项中印高校校际合作备忘录置于严格的安全合规排查之下，更在当年颁布的《国家教育政策2020》外语选修科目推荐名单中直接剔除中文，同时在民间与高校引发大规模抗议与抵制。这表明当传统主权安全与领土争议升温时，具有[[Soft Power|软实力]]沟通功能的教育与学术网络首当其冲遭遇“安全化”阻断。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 31, 34)]]
@@ -226,7 +232,7 @@ updated: 2026-12-15
 
 > [!dev-timeline] 概念演变
 > - **1899–1940s — 古典地缘政治创立与帝国领土争霸** 契伦创设“地缘政治”概念，拉策尔奠定国家有机体说，麦金德“陆权论”与马汉“海权论”确立以地理控制、航道要塞与领土扩张为轴心的理论范式，服务于列强殖民划分与战略均势。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 3–4)]]
-> - **1945–1980s — 冷战两极对峙、科技争霸与大学资助周期** 阵营对抗取代多国热战，地理争夺向制度与意识形态竞争蔓延。高等教育被纳入国家安全战略体系，[[Fulbright Program|富布莱特计划]]使学术项目从属于两极外事实践；1957 年苏联人造卫星发射促成美国出台 1958 年《[[National Defense Education Act of 1958|国防教育法]]》，以专项防务资金重塑大学区域研究中心与学科地理分布（偏向苏联与第三世界研究），使科学自由探索高度依附于冷战地缘博弈周期。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 4)]]; [[Argument_Yang_2017_MUE|(杨九斌, 2017, pp. 35–39)]]; [[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–22)]]
+> - **1945–1980s — 冷战两极对峙、科技争霸与大学资助周期** 阵营对抗取代多国热战，地理争夺向制度与意识形态竞争蔓延。高等教育被纳入国家安全战略体系，[[Fulbright Program|富布莱特计划]]使学术项目从属于两极外事实践；1957 年苏联人造卫星发射促成美国出台 1958 年《[[National Defense Education Act of 1958|国防教育法]]》，以专项防务资金重塑大学[[Area Studies|区域研究]]中心与学科地理分布（偏向苏联与第三世界研究），使科学自由探索高度依附于冷战地缘博弈周期。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 4)]]; [[Argument_Yang_2017_MUE|(杨九斌, 2017, pp. 35–39)]]; [[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–22)]]
 > - **1990s–2010s — 批判地缘政治兴起与全球化非自觉阶段** 伴随冷战结束与建构主义思潮，奥图阿瑟（Gearóid Ó Tuathail）与阿格纽等学者发起批判地缘政治转向，解构地缘政治修辞中的空间霸权。高等教育研究广泛借用中心—外围理论分析南北差距，但多归于[[Developmentalism|发展主义]]与国际化话语，对地缘权力的理论自觉相对有限。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 4–5)]]
 > - **2009 年 — 知识经济转型与超国家地缘政治前途** 帕西亚斯与鲁萨基斯解构欧盟里斯本战略话语，揭示无形资产投资与科研教育培训如何被定义为决定欧洲未来全球地缘政治前途的核心支柱。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, p. 486)]]
 > - **2016–至今 — 大国竞争回归、[[Securitization of Technology|科技安全化]]与理论自觉** [[Deglobalization|逆全球化]]浪潮、技术脱钩与地缘冲突重塑国际秩序，地缘政治研究走向自觉。空间生产理论与关系性空间视角全面引入高教与知识研究，学术界关注知识生产、科技安全、跨境网络与多边治理中的复合地缘政治博弈。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 5–6, 12–13)]]; [[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1696–1698)]]
@@ -314,4 +320,4 @@ updated: 2026-12-15
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 论证欧洲质量保障认识论基础设施如何促使大学成为服务于全球欧洲与[[European Education Area|欧洲教育区]]的地缘政治灯塔。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 从后殖民城邦的地缘生存脆弱性出发，揭示新加坡强[[Developmental State|发展型国家]]如何将双语教育、[[National Education|国民教育]]与技能形成深度嵌入地缘防卫与国家认同维系之中。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 考证冷战美苏地缘博弈与 1958 年《国防教育法》资助如何深度引导比较教育学科重心从欧洲转向苏联与第三世界（pp. 19–22）。
-- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出全球化英语授课学校扩张高度集中于阿联酋、缅甸与中国等政治稳定性存疑地区，构成了 2027 年后增长平台的结构性风险（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 15–16, 48–49]]）。
+- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示 [[Globalised English Medium of Instruction Schools|GEMIS]] 高度集聚于 GIAC 地带，主权基金入股与卡塔尔断交、沙特关校及中国修法带来双重地缘脆弱性（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 15–16, 48–49]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 51–52, 66–71]]）。

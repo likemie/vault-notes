@@ -9,9 +9,9 @@ aliases:
 summary: "从国际学校共同资格发展而来的跨国课程与质量保障体系，通过课程核心、考试评价、区域支持和公共治理协调共同标准与地方实施。"
 type: concept
 domain: "curriculum"
-related_count: 90
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 101
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/curriculum
@@ -45,14 +45,20 @@ related_concepts:
   - "[[Nationalism]]"
   - "[[Intellectual Colonization]]"
   - "[[Paleoconservatism]]"
+  - "[[Anti-Federalism]]"
+  - "[[Christian Conservatism]]"
+  - "[[Natural Order]]"
   - "[[American Exceptionalism]]"
   - "[[Neoliberalism]]"
+  - "[[Cultural Essentialism]]"
+  - "[[Social Reproduction]]"
   - "[[Cultural Capital]]"
   - "[[Discourse]]"
   - "[[Class Consciousness]]"
   - "[[Aesthetic Education]]"
   - "[[Knowledge Questions]]"
   - "[[Open-Mindedness]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
   - "[[Variable]]"
   - "[[Document]]"
   - "[[International Education]]"
@@ -74,6 +80,8 @@ related_instruments:
 related_persons:
   - "[[Alec Peterson]]"
   - "[[Fazal Rizvi]]"
+  - "[[Jerome Bruner]]"
+  - "[[Howard Gardner]]"
   - "[[Ian Hill]]"
   - "[[Tristan Bunnell]]"
   - "[[Michael S. Brown]]"
@@ -113,6 +121,9 @@ related_arguments:
   - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Resnik_2019_CSE]]"
   - "[[Argument_Zhang_2021_SFE]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
 confidence: high
 status: active
 created: 2026-05-17
@@ -334,12 +345,12 @@ updated: 2026-12-15
 >
 > > [!axis] 美国保守主义抵制与非西方[[Intellectual Colonization|智识殖民]]批评的双重张力
 > >
-> > - **美国[[Paleoconservatism|古典保守主义]]阵营** 从反联邦主义、基督保守主义、反全球化与反批判种族主义四重议程出发，指控 IB 破坏地方教育主权、挑战基督教自然秩序与[[American Exceptionalism|美国例外论]]，将其定性为违宪和反美课程。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
-> > - **后殖民与[[Neoliberalism|新自由主义]]批评者** [[Fazal Rizvi|法扎尔·里兹维]]（Fazal Rizvi）、van Oord 等指出，IB 依托新自由主义市场逻辑与西方教育哲学（如阿诺德、布鲁纳、加德纳、霍夫斯泰德理论）扩张，边缘化非西方知识形态并构成智识殖民。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
-> > - **跨文化对话立场** [[Ian Hill|伊恩·希尔]]（Ian Hill）与彭正梅等指出，上述两种相反批评均带有文化本质主义倾向；IB 学习者培养目标与儒家“仁”“义”等传统存在交集，可在坚持理性检验标准的同时与地方文化形成互动。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **美国[[Paleoconservatism|古典保守主义]]阵营** 从[[Anti-Federalism|反联邦主义]]、[[Christian Conservatism|基督保守主义]]、反全球化与反批判种族主义四重议程出发，指控 IB 破坏地方教育主权、挑战基督教[[Natural Order|自然秩序]]与[[American Exceptionalism|美国例外论]]，将其定性为违宪和反美课程。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **后殖民与[[Neoliberalism|新自由主义]]批评者** [[Fazal Rizvi|法扎尔·里兹维]]（Fazal Rizvi）、van Oord 等指出，IB 依托新自由主义市场逻辑与西方教育哲学（如阿诺德、[[Jerome Bruner|布鲁纳]]、[[Howard Gardner|加德纳]]、霍夫斯泰德理论）扩张，边缘化非西方知识形态并构成智识殖民。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **跨文化对话立场** [[Ian Hill|伊恩·希尔]]（Ian Hill）与彭正梅等指出，上述两种相反批评均带有[[Cultural Essentialism|文化本质主义]]倾向；IB 学习者培养目标与儒家“仁”“义”等传统存在交集，可在坚持理性检验标准的同时与地方文化形成互动。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 >
 > > [!axis] 精英再生产与双议程妥协
-> > 围绕 IB 究竟服务于全球和平理想，还是服务于跨国精英的社会再生产与资本需求展开讨论。
+> > 围绕 IB 究竟服务于全球和平理想，还是服务于跨国精英的[[Social Reproduction|社会再生产]]与资本需求展开讨论。
 > >
 > > - **资本再生产与精英化批评** 巴格纳尔（Bagnall, 1994）、韦宁克（Weenink, 2009）与多尔蒂（Doherty, 2009）认为 IB 提供全球[[Cultural Capital|文化资本]]并服务于特权与中产阶层的社会再生产策略；戴夫·希尔（D. Hill, 2006）更将其与新自由主义“资本的教育计划”相联系。
 > > - **双议程妥协与第三条道路** [[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）指出，IB 的理想主义“全球和平议程”与实用主义“全球商业议程”构成互补妥协关系；随着 1999 年后的品牌统一、学习者特征[[Discourse|话语]]与数字社群建设，IB 学习者可能发展出[[Class Consciousness|阶级意识]]，并最有可能形成兼具商业导向与社会责任感的“第三条道路”自为阶级。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
@@ -375,7 +386,8 @@ updated: 2026-12-15
 > | [[Argument_Resnik_2019_CSE\|Resnik (2019)]] | 1985–2016 年全球学校与大学承认规模 | 全球与五国 IB 学校数、项目增速及大学承认数 | 全球 IB 学校由 1985 年 164 所增至 2016 年 4,527 所（146 国），2009–2016 年项目增长 46.40%；2016 年美国 1,745 所、加拿大 367 所、西班牙 97 所、阿根廷 57 所、智利 27 所；2014 年全球 2,014 所大学公开发布 IB 政策（美洲 1,249 所） | 描述性官方统计与跨国对比，反映大学承认与体制分权对学校扩张的关联，不能单独确立因果 |
 > | [[Argument_Peng_2023_TJE\|彭正梅等 (2023)]] | 1999–2022 年美国与全球规模 | 美国及全球 IB 学校总数与占比 | 美国 IB 学校由 1999 年底 268 所增至 2009 年 4 月 1,000 所、2022 年 6 月 1,938 所（占全球 35%，同期加拿大 381 所）；截至 2022 年 7 月全球共 5,642 所 | 描述性官方统计，反映美国市场的扩张速度与高占比，不能单独说明教学成效或意识形态接受度 |
 > | [[Argument_Zhang_2021_SFE\|张玉娴等 (2021)]] | 1980–2020 年中美及北美扩张规模 | 项目数、公立占比、公共资助率与培训分布 | 1980–1985 年北美 IB 学校扩至原先的 300%，1999 年美国达 268 所，2000–2011 年美国 IBDP 增近 3 倍（月均新开 4 校）；2009–2010 年美国 91% 的 IB 学校获公共资助；2012–2013 年少数族裔占 59%（西班牙裔 24%、非洲裔 25%）；截至 2020 年底美国共设 2,401 个 IB 项目（公立 2,128 个，占 88.6%），中国 196 所 IB 学校（公立 27 所、私立 169 所）；超 30% 的 IB 教师培训与研讨会在美国举行 | 描述性官方统计与政策汇总，呈现美国公立化与本土化特征，不能单独分离单一联邦政策的净效应 |
-> | [[Argument_Bunnell_2019_Emerald_Ch01\|Bunnell (2019, Ch. 1, pp. 17–18, 25)]] | 2017–2018 年全球 GEMIS 与部分国家公立 IB 校规模 | 课程学校数与公立 IB 校数 | 2017 年 12 月 GEMIS 中 IBDP 1,513 所、IBPYP 847 所、IBMYP 577 所，低于英国课程（3,553 所）与美国课程（1,983 所）；2018 年公立 IB 校芝加哥 56 所、厄瓜多尔 204 所，英格兰公立 IBDP 由 2010 年约 150 所降至 30 所 | 商业情报与国别报告汇总，凸显国家输出课程反超 IB 及公立采用分化 |
+> | [[Argument_Bunnell_2019_Emerald_Ch01\|Bunnell (2019, Ch. 1, pp. 17–18, 25)]] | 2017–2018 年全球 [[Globalised English Medium of Instruction Schools\|GEMIS]] 与部分国家公立 IB 校规模 | 课程学校数与公立 IB 校数 | 2017 年 12 月 GEMIS 中 IBDP 1,513 所、IBPYP 847 所、IBMYP 577 所，低于英国课程（3,553 所）与美国课程（1,983 所）；2018 年公立 IB 校芝加哥 56 所、厄瓜多尔 204 所，英格兰公立 IBDP 由 2010 年约 150 所降至 30 所 | 商业情报与国别报告汇总，凸显国家输出课程反超 IB 及公立采用分化 |
+| [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2, pp. 57–58)]] | 2018–2019 年 GEMIS 与 IB 体系重叠度 | 重叠学校数、新建校占比与在读比例 | 2018 年 7 月全球 5,200 所 IB 世界学校与 9,400 所 GEMIS 重叠仅 300–400 所（含 50–100 所一贯制校）；2019 年计划新开 104 所 GEMIS 中仅 11% 开设 IB；IB 学生就读传统国际学校比例由 2003 年 18% 预计降至 2020 年 5% | 反映商业化国际学校去 IB 化与 IB 体系向公立系统扩张的双向分化 |
 
 > [!ref-table]- 核心组件效益的其他实证结果
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
@@ -413,4 +425,4 @@ updated: 2026-12-15
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 剖析 IB 从[[Internationalism|国际主义]]理想走向实用主义与市场化的两难，以及非国家机构中隐蔽的西方化与民族主义渗透。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 分析美国中产焦虑与[[Paleoconservatism|古典保守主义]]对 IB 的四重抵制，指出批判性思维、国际情怀与多元文化特质构成核心张力。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 考察美国四项联邦教育政策议程如何推动 IB 在公立学校由精英走向大众，并综合升学、公平、国际化与[[Teacher Quality|教师质量]]数据评估其影响与争议。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示 2017 年全球英语授课学校中英美输出课程已全面反超 IB，并记录芝加哥、厄瓜多尔与英格兰公立 IB 校的分化态势（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 17–18, 25]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示商业学校脱离 IB 体系且两者重叠仅约 300–400 所，但 IB 严格授权仍为少数学校提供合法性规制支柱（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 17–18, 25]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 57–59]]）。

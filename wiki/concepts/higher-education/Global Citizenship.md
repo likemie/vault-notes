@@ -10,10 +10,10 @@ aliases:
 summary: "高等与基础教育语境中挑战传统国民身份的受教育者身份与品质能力分析框架。在理性主义脉络下，它表现为包含数字、文化、社会沟通及环境素养的跨界就业能力组合；在批判与革命主义视角中，它被视为缺乏精确性的“漂浮能指”，一方面为超国家组织的数据远处治理与新自由主义经济教义（如全球竞争力）背书，另一方面也构成了再西方化地缘话语的一部分。"
 type: concept
 domain: "higher-education"
-related_count: 46
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 51
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 theory_related_count: 5
 theory_related_level: 1
 theory_related_stars: "⭐"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Language Skills]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Employability]]"
+  - "[[Ecological Justice]]"
   - "[[Re-Westernisation]]"
   - "[[Neoliberalism]]"
   - "[[Revolutionism]]"
@@ -49,6 +50,8 @@ related_concepts:
   - "[[International Education]]"
   - "[[STEM Education]]"
   - "[[Student Attitude]]"
+  - "[[Nationalism]]"
+  - "[[International-mindedness]]"
   - "[[Scientific Hegemony]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
@@ -73,11 +76,13 @@ related_arguments:
   - "[[Argument_Wong_2022_HERD]]"
   - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Chiu_2012_JCST]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
   - "[[Argument_Beech_2009_CE]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
 confidence: medium
 status: active
 created: 2026-05-26
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -114,7 +119,7 @@ updated: 2026-12-14
 > - **文化素养（Cultural Literacy）** 对自我文化假设保持高度[[Reflexivity\|反思性]]（Reflexivity），以同理心接近差异，并在多元视角交汇处保持开放的姿态。
 > - **社会沟通素养（Socio-communicative Literacy）** 跨越多元文化立场与规范差异进行建设性协商和价值共识达成的能力。
 > - **环境素养（Environmental Literacy）** 对全球生态可持续性和气候正义的意识与深度理解。
-> - **倡导与社会正义取向（Advocacy & Social Justice Orientation）** 将权力关系和不平等结构作为分析视角，主动为边缘人群与生态正义发声和行动的倾向。([[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 98]])
+> - **倡导与社会正义取向（Advocacy & Social Justice Orientation）** 将权力关系和不平等结构作为分析视角，主动为边缘人群与[[Ecological Justice|生态正义]]发声和行动的倾向。([[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 98]])
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -183,6 +188,7 @@ updated: 2026-12-14
 > - **伞状术语下的政治模糊性** 比较教育学者指出，全球公民由于概念缺乏精确性，沦为政治上高度模糊（vagueness）的表面修辞，缺乏实际可供监督和测量的微观行为指标。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]])
 > - **地缘[[Re-Westernisation\|再西方化]]战略的代理** [[Revolutionism\|革命主义]]传统学者指出，当前的全球公民[[Discourse|话语]]实际上被注入了大量全球[[Competitiveness|竞争力]]和企业家的商业增殖价值，构成了维系既有不平等世界体系、配合世界秩序再西方化（re-Westernisation）的象征工具。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 429]])
 > - **抽象化导致的道德动员力不足** 朱莉·马修斯（Julie Matthews）与拉温德·西杜（Ravinder Sidhu）批评“全球公民”往往因过于抽象、脱离实际而缺乏情感与道德动员力，转而提出“全球取向的公民”（globally oriented citizens），强调个体应对地球上的“全球他者”（global others）承担责任，以挑战损害全人类利益的狭隘国家本位政策。[[Argument_Chiu_2012_JCST|(Matthews & Sidhu, 2005；转引自邱惟明, 2012)]]
+> - **“无乡之民”的[[Nationalism|民族主义]]政治攻击** 在民粹与民族主义语境中，全球公民常被等同于脱离普通民众的“国际精英”（Gardner-McTaggart, 2016）；英国首相特蕾莎·梅（Theresa May）于 2016 年保守党年会以“无乡之民”（citizen of nowhere）抨击世界公民理念，直接冲击了国际学校[[International-mindedness|国际情怀]]的道德正当性（Cambridge, 2017）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 72–74)]]
 
 > [!warning] 适用局限
 > 概念在实证操作时，容易面临高影响力体验（如国际外展、非官方组织志愿服务）在“一切时间服从文章科研”这一[[Scientific Hegemony|学术霸权]]文化面前的系统性边缘化。([[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 97]])
@@ -216,3 +222,4 @@ updated: 2026-12-14
 > - [[Argument_Beech_2009_CE\|Beech (2009a)]] — 提到了多边组织将跨国非政府组织（NGO）视为新兴“全球公民社会”的代表以谋求合法性的宏观政策逻辑。
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 结合跨国资本家阶级的世界公民形象投射与伊恩·希尔的世界公民三层次框架，分析国际文凭全球公民培养在和平理想与商业导向间的折中。
 > - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 梳理国际文凭从世界公民转向三阶段全球公民框架的演变，揭示其新自由主义技能化与阶层再生产倾向。
+> - [[Argument_Bunnell_2019_Emerald\|Bunnell (2019)]] — 分析“全球公民”被污名为“国际精英”及“无乡之民”的政治话语如何冲击国际学校核心理念（[[Argument_Bunnell_2019_Emerald_Ch02\|Ch. 2, pp. 72–74]]）。
