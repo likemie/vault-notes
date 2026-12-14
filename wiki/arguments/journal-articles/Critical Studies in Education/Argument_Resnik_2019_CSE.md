@@ -114,7 +114,7 @@ issuing_organization: ""
 >     A["高教大众化与高辍学率<br>(大学面临成本与留存压力)"] --> B["IBO 全球认证动员<br>(重组学校协会与全球研究部)"]
 >     B --> C{"国家政治与高教体制"}
 >     C -->|"集权制与强阻力网络<br>(阿根廷/智利/西班牙)"| D["转译受阻或悬置<br>(平等主义话语/PSU/PAU 阻隔)"]
->     C -->|"分权制与成本敏感型大学<br>(加拿大/美国)"| E["成功转译与结盟<br>(留存率证据+游说立法)"]
+>     C -->|"分权制与重视留存率的大学<br>(加拿大/美国)"| E["成功转译与结盟<br>(留存率证据+游说立法)"]
 >     D --> F["IB 扩张受限或学生双轨应考"]
 >     E --> G["IB 学校数量激增与网络赋权"]
 > ```
@@ -153,11 +153,13 @@ issuing_organization: ""
 > 3. **建设虚拟认证枢纽** 在 IBO 官网主页增设大学入学专栏，面向学生与高校招生官展示承认 DP 的大学档案、政策制定指南及课程更新动态。
 
 > [!voice] 区域发展专员谈 IBO 与学校协会关系的转型
-> 过去 IBO 多少把学校协会当成竞争对手……但现在双方已经正式确立了合作关系。（IB 区域发展专员，p. 346）
+> 过去 IBO 多少把学校协会当成竞争对手……但现在双方已经正式确立了合作关系。
 >
 > *“IBO saw them as competing with them in a way [...] but today we have now formalized the relationship.”*
+>
+> **IB 区域发展专员**
 
-> [!sub-claim] 2. 全球研究部用留存率和 GPA 数据说服大学降本增效
+> [!sub-claim] 2. 全球研究部用留存率和 GPA 数据说服大学减少辍学损失
 
 > [!warrant]
 > - **联合高校生产实证** IBO 全球研究部联合大学及独立研究机构开展学生表现研究，追踪 DP 毕业生的大学留存率、平均绩点（Grade Point Average, GPA）与按期毕业率（如加利福尼亚大学系统的表现摘要报告，IB Global Policy & Research Department, 2010）。
@@ -181,13 +183,17 @@ issuing_organization: ""
 > - **地方反击策略** 以私立学校校长为主的智利 IB 学校协会持续向教育当局施压，并邀请 IBO 高层官员访问智利，同时计划开展 PSU 与 DP 的实证对比调查，试图以数据说服政府与大学当局。
 
 > [!voice] 智利与阿根廷田野中的认证阻力一线叙述
-> 在拉丁美洲，推行 DP 认证会遇到很多政治阻力。反对者拿“机会均等”当挡箭牌，一口咬定不能承认 IB，主张人人都必须在完全相同的条件下考大学。（IBO 美洲区 DP 协调员，p. 347）
+> 在拉丁美洲，推行 DP 认证会遇到很多政治阻力。反对者拿“机会均等”当挡箭牌，一口咬定不能承认 IB，主张人人都必须在完全相同的条件下考大学。
 >
 > *“In Latin America, there are many political problems for the recognition of the DP: they used the equality of opportunity slogan to refuse, and claim that it is impossible to recognize the IB, they speak about equality for everyone, that everyone has to access the university under the same conditions.”*
 >
-> PSU 考试背后牵扯着巨大的经济利益，他们绝不肯让别的招生标准取而代之……但我们没有放弃，必须用事实证明 DP 的优势。我们打算做一项关于 PSU 与 DP 差异的调查，把实实在在的数据摆到政府和大学领导面前。（布宜诺斯艾利斯区域办公室主任，p. 347）
+> **IBO 美洲区 DP 协调员**
+>
+> PSU 考试背后牵扯着巨大的经济利益，他们绝不肯让别的招生标准取而代之……但我们没有放弃，必须用事实证明 DP 的优势。我们打算做一项关于 PSU 与 DP 差异的调查，把实实在在的数据摆到政府和大学领导面前。
 >
 > *“Big money is involved in the PSU, and they refuse to replace it by any different admission criteria [...] We did not give up, we need to show them facts on the advantages of the DP. We are going to carry out an investigation on the difference between the PSU and the DP, to show the data to the government and universities’ authorities.”*
+>
+> **布宜诺斯艾利斯区域办公室主任**
 
 > [!sub-claim] 2. 西班牙虽名义放行 DP，但分数换算吃亏迫使学生继续考 PAU
 
@@ -251,7 +257,7 @@ issuing_organization: ""
 
 ---
 
-> [!citation-card] 留存率数据是游说高校最有力的“武器”
+> [!citation-card] 留存率数据是游说高校最有力的武器
 > 如今许多国家的高等教育都在讲求成本效益和绩效问责，关于 IB 学生大学留存率的实证数据，就成了说服大学管理者最有力的“武器”。在总部层面，IBO 通过全球研究部资助有利于 DP 的研究，并专门招募学者来做这类课题。
 >
 > *In an era of accountability in which cost/effectiveness objectives pervade HE in many countries (Robertson, 2010), scientific data on the IB students’ retention rate at universities are very effective ‘weapon’ to convince administrators. At the global level, the IBO, through its IB Global Research Department, encourages research in favor of the DP and recruits scholars for this purpose.*
