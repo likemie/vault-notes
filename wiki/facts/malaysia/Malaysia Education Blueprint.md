@@ -27,7 +27,7 @@ updated: 2026-12-15
 ---
 
 > [!policy-context] 政策背景
-> - **发布时间 / 发布主体** 由马来西亚教育部（Malaysian Education Ministry）制定，实施周期为 2013–2025 年。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 64)]]
+> - **发布时间 / 发布主体** 由马来西亚教育部（Malaysian Education Ministry）制定，实施周期为 2013–2025 年。
 > - **适用地区 / 对象** 马来西亚全国教育体系及面向外资开放的国际教育枢纽（如班达尔、依斯干达教育城 EduCity）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 64)]]
 > - **问题背景** 新兴经济体在吸引敏感于政治突变的外国直接投资时，需要展示长期、稳定的政策承诺，同时借助国际品牌学校提升本地教育标准与区域枢纽吸引力。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]
 
