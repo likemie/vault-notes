@@ -1449,6 +1449,14 @@
         "Finnish National Agency for Education"
       ]
     },
+    "Florida International Baccalaureate Schools": {
+      "path": "wiki/facts/us/Florida International Baccalaureate Schools.md",
+      "names": [
+        "Florida International Baccalaureate Schools",
+        "佛罗里达国际文凭学校协会",
+        "FLIBS"
+      ]
+    },
     "Forschungsmonitor Schule": {
       "path": "wiki/facts/germany/Forschungsmonitor Schule.md",
       "names": [
@@ -4214,6 +4222,11 @@
     "Singapore Ministry of Trade and Industry": {
       "seen_in": [
         "wiki/facts/singapore/Economic Review Committee 2002.md"
+      ]
+    },
+    "Spanish Ministry of Education": {
+      "seen_in": [
+        "wiki/facts/spain/2010 Spanish Decree on International Baccalaureate University Admission.md"
       ]
     },
     "Students & Intellectuals (Beijing University / Student Unions)": {
