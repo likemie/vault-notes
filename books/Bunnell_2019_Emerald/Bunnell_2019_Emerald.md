@@ -2,6 +2,7 @@
 citation: "Bunnell, T. (2019). International schooling and education in the ‘new era’: Emerging issues. Emerald Publishing."
 extracted_to:
   - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
 processed_date: 2026-12-14
 ---
 

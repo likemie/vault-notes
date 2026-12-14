@@ -79,7 +79,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-08
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -248,4 +248,5 @@ updated: 2026-12-14
 > - [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] — 将精英大学概念化为布迪厄式的竞技场域，并在[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|第四章]]实证剖析学业门槛与课外社会性博弈双重子场域中的规则认知差异与精力配置博弈（N=63）；在[[Argument_Zheng_2023_ShanghaiSanlian_Ch06|第六章]]系统论述跨场域转换诱发的二重文化障碍与习性裂化机制（pp. 361–366）。
 > - [[Argument_Eacott_2011_JEAH|Eacott (2011)]] — 运用布迪厄场域与习性框架，系统分析澳大利亚教育管理场域中外部政治-经济逻辑对[[School Leadership|学校领导]]专业自主性的侵蚀机制。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 批判可见学习[[Paradigm|范式]]，揭示制度化问责场域如何将教师规训为追逐达标测验数据的参赛者，造成对具身教育过程的盲视。
+- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 将全球化英语授课学校（GEMIS）界定为布迪厄意义上的社会竞技场域，替代“运动”或“社群”等去冲突化表述，分析教师、家长与投资者围绕资本积累展开的规则博弈（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 33, 49–50]]）。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 依托 Nóvoa & Lawn (2002) 的场域理论，揭示超国家机构如何利用数据基础设施与可比指标将欧洲教育空间建构为兼具象征与功能属性的跨国政策场域。

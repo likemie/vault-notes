@@ -121,7 +121,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-18
-updated: 2026-11-20
+updated: 2026-12-15
 ---
 
 ---
@@ -314,3 +314,4 @@ updated: 2026-11-20
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 论证欧洲质量保障认识论基础设施如何促使大学成为服务于全球欧洲与[[European Education Area|欧洲教育区]]的地缘政治灯塔。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 从后殖民城邦的地缘生存脆弱性出发，揭示新加坡强[[Developmental State|发展型国家]]如何将双语教育、[[National Education|国民教育]]与技能形成深度嵌入地缘防卫与国家认同维系之中。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 考证冷战美苏地缘博弈与 1958 年《国防教育法》资助如何深度引导比较教育学科重心从欧洲转向苏联与第三世界（pp. 19–22）。
+- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出全球化英语授课学校扩张高度集中于阿联酋、缅甸与中国等政治稳定性存疑地区，构成了 2027 年后增长平台的结构性风险（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 15–16, 48–49]]）。

@@ -1095,8 +1095,10 @@
     "Angrist, 2019": "Angrist, 2019",
     "Angus (1973)": "Angus, 1973",
     "Angus (1993)": "Angus, 1993",
+    "Angus (2015)": "Angus, 2015",
     "Angus, 1973": "Angus, 1973",
     "Angus, 1993": "Angus, 1993",
+    "Angus, 2015": "Angus, 2015",
     "Anil & Batdi (2015)": "Anil & Batdi, 2015",
     "Anil & Batdi, 2015": "Anil & Batdi, 2015",
     "Ankrah & Al-Tabbaa (2015)": "Ankrah & Al-Tabbaa, 2015",
@@ -2169,6 +2171,8 @@
     "Barr Greenfield (1975)": "Barr Greenfield, 1975",
     "Barr Greenfield, 1975": "Barr Greenfield, 1975",
     "Barratt (1971)": "Barratt, 1971",
+    "Barratt Hacking et al. (2017)": "Barratt Hacking et al., 2017",
+    "Barratt Hacking et al., 2017": "Barratt Hacking et al., 2017",
     "Barratt, 1971": "Barratt, 1971",
     "Barre et al. (2011)": "Barre et al., 2011",
     "Barre et al., 2011": "Barre et al., 2011",
@@ -4216,6 +4220,8 @@
     "Budde, 2013": "Budde, 2013",
     "Buddeberg & Hornberg (2017)": "Buddeberg & Hornberg, 2017",
     "Buddeberg & Hornberg, 2017": "Buddeberg & Hornberg, 2017",
+    "Budrow & Tarc (2018)": "Budrow & Tarc, 2018",
+    "Budrow & Tarc, 2018": "Budrow & Tarc, 2018",
     "Buehl & Beck (2015)": "Buehl & Beck, 2015",
     "Buehl & Beck, 2015": "Buehl & Beck, 2015",
     "Buehner (2017)": "Buehner, 2017",
@@ -4242,9 +4248,15 @@
     "Bunge, 1985": "Bunge, 1985",
     "Bunketorp (2015)": "Bunketorp, 2015",
     "Bunketorp, 2015": "Bunketorp, 2015",
+    "Bunnell & Fertig (2016)": "Bunnell & Fertig, 2016",
+    "Bunnell & Fertig, 2016": "Bunnell & Fertig, 2016",
     "Bunnell (2009)": "Bunnell, 2009",
     "Bunnell (2012)": "Bunnell, 2012",
     "Bunnell (2014)": "Bunnell, 2014",
+    "Bunnell (2015a)": "Bunnell, 2015a",
+    "Bunnell (2015b)": "Bunnell, 2015b",
+    "Bunnell (2016)": "Bunnell, 2016",
+    "Bunnell (2017)": "Bunnell, 2017",
     "Bunnell et al. (2019)": "Bunnell et al., 2019",
     "Bunnell et al. (2020a)": "Bunnell et al., 2020a",
     "Bunnell et al. (2020b)": "Bunnell et al., 2020b",
@@ -4254,6 +4266,13 @@
     "Bunnell, 2009": "Bunnell, 2009",
     "Bunnell, 2012": "Bunnell, 2012",
     "Bunnell, 2014": "Bunnell, 2014",
+    "Bunnell, 2015a": "Bunnell, 2015b",
+    "Bunnell, 2015b": "Bunnell, 2015b",
+    "Bunnell, 2015d": "Bunnell, 2015a",
+    "Bunnell, 2016": "Bunnell, 2016",
+    "Bunnell, 2016a": "Bunnell, 2016",
+    "Bunnell, 2017": "Bunnell, 2017",
+    "Bunnell, 2017a": "Bunnell, 2017",
     "Burawoy (1998)": "Burawoy, 1998",
     "Burawoy et al. (2000)": "Burawoy et al., 2000",
     "Burawoy et al., 2000": "Burawoy et al., 2000",
@@ -6453,10 +6472,12 @@
     "Crawford (2001)": "Crawford, 2001",
     "Crawford (2011)": "Crawford, 2011",
     "Crawford (2014)": "Crawford, 2014",
+    "Crawford (2015)": "Crawford, 2015",
     "Crawford, 1992": "Crawford, 1992",
     "Crawford, 2001": "Crawford, 2001",
     "Crawford, 2011": "Crawford, 2011",
     "Crawford, 2014": "Crawford, 2014",
+    "Crawford, 2015": "Crawford, 2015",
     "Crede & Niehorster (2012)": "Crede & Niehorster, 2012",
     "Crede & Niehorster, 2012": "Crede & Niehorster, 2012",
     "Crede & Phillips (2011)": "Crede & Phillips, 2011",
@@ -7644,7 +7665,9 @@
     "Dogan et al., 2021": "Dogan et al., 2021",
     "Dogan et al., 2023": "Dogan et al., 2023",
     "Doherty (2009)": "Doherty, 2009",
+    "Doherty (2018)": "Doherty, 2018",
     "Doherty, 2009": "Doherty, 2009",
+    "Doherty, 2018": "Doherty, 2018",
     "Dohn (2007)": "Dohn, 2007",
     "Dohn, 2007": "Dohn, 2007",
     "Doidge (2007)": "Doidge, 2007",
@@ -10293,6 +10316,8 @@
     "Gardner, 1998": "Gardner, 1998",
     "Gardner, 2003": "Gardner, 2003",
     "Gardner, 2013": "Gardner, 2013",
+    "Gardner-McTaggart (2018)": "Gardner-McTaggart, 2018",
+    "Gardner-McTaggart, 2018": "Gardner-McTaggart, 2018",
     "Garfield & Sher (1963)": "Garfield & Sher, 1963",
     "Garfield & Sher, 1963": "Garfield & Sher, 1963",
     "Garfield (1955)": "Garfield, 1955",
@@ -12897,6 +12922,7 @@
     "Hill (2011a)": "Hill, 2011a",
     "Hill (2011b)": "Hill, 2011b",
     "Hill (2012)": "Hill, 2012",
+    "Hill (2014)": "Hill, 2014",
     "Hill (2015)": "Hill, 2015",
     "Hill (2018)": "Hill, 2018",
     "Hill et al. (2008)": "Hill et al., 2008",
@@ -12913,6 +12939,7 @@
     "Hill, 2011a": "Hill, 2011b",
     "Hill, 2011b": "Hill, 2011b",
     "Hill, 2012": "Hill, 2012",
+    "Hill, 2014": "Hill, 2014",
     "Hill, 2015": "Hill, 2015",
     "Hill, 2018": "Hill, 2018",
     "Hillman (2014)": "Hillman, 2014",
@@ -14070,6 +14097,8 @@
     "Jahng et al., 2007": "Jahng et al., 2007",
     "Jahnke & Meyerhöfer (2006)": "Jahnke & Meyerhöfer, 2006",
     "Jahnke & Meyerhöfer, 2006": "Jahnke & Meyerhöfer, 2006",
+    "Jakarta Post (2014)": "Jakarta Post, 2014",
+    "Jakarta Post, 2014": "Jakarta Post, 2014",
     "Jakobi (2009)": "Jakobi, 2009",
     "Jakobi, 2009": "Jakobi, 2009",
     "Jaksic (2020)": "Jaksic, 2020",
@@ -14168,6 +14197,8 @@
     "Jansen et al., 2022": "Jansen et al., 2022",
     "Janssen et al. (2007)": "Janssen et al., 2007",
     "Janssen et al., 2007": "Janssen et al., 2007",
+    "Jansson (2016)": "Jansson, 2016",
+    "Jansson, 2016": "Jansson, 2016",
     "Janus (2016)": "Janus, 2016",
     "Janus, 2016": "Janus, 2016",
     "Janzen (2003)": "Janzen, 2003",
@@ -14644,6 +14675,7 @@
     "Jones (2015)": "Jones, 2015",
     "Jones (2016)": "Jones, 2016",
     "Jones (2017)": "Jones, 2017",
+    "Jones (2018)": "Jones, 2018",
     "Jones (2020a)": "Jones, 2020a",
     "Jones (2020b)": "Jones, 2020b",
     "Jones et al. (2008)": "Jones et al., 2008",
@@ -14670,6 +14702,7 @@
     "Jones, 2015": "Jones, 2015",
     "Jones, 2016": "Jones, 2016",
     "Jones, 2017": "Jones, 2017",
+    "Jones, 2018": "Jones, 2018",
     "Jones, 2020": "Jones, 2020a",
     "Jones, 2020a": "Jones, 2020b",
     "Jones, 2020b": "Jones, 2020b",
@@ -14689,6 +14722,8 @@
     "Joo, 2019": "Joo, 2019",
     "Joon Mahn Lee et al. (2016)": "Joon Mahn Lee et al., 2016",
     "Joon Mahn Lee et al., 2016": "Joon Mahn Lee et al., 2016",
+    "Joradan (2014)": "Joradan, 2014",
+    "Joradan, 2014": "Joradan, 2014",
     "Jordan & Brownlee (1981)": "Jordan & Brownlee, 1981",
     "Jordan & Brownlee, 1981": "Jordan & Brownlee, 1981",
     "Jordan (2000)": "Jordan, 2000",
@@ -14743,6 +14778,8 @@
     "Juel, 1996": "Juel, 1996",
     "Juergensmeyer (1993)": "Juergensmeyer, 1993",
     "Juergensmeyer, 1993": "Juergensmeyer, 1993",
+    "Jules & Sundberg (2018)": "Jules & Sundberg, 2018",
+    "Jules & Sundberg, 2018": "Jules & Sundberg, 2018",
     "Jules et al. (2021)": "Jules et al., 2021",
     "Jules et al., 2021": "Jules et al., 2021",
     "Julia Kwong (2004)": "Julia Kwong, 2004",
@@ -15244,9 +15281,6 @@
     "Keehn, 2008": "Keehn, 2008",
     "Keeley (1996)": "Keeley, 1996",
     "Keeley, 1996": "Keeley, 1996",
-    "Keeling (2015)": "Keeling, 2015",
-    "Keeling, 2015": "Keeling, 2015",
-    "Keeling, 2015a": "Keeling, 2015",
     "Keenan & Grady (2014)": "Keenan & Grady, 2014",
     "Keenan & Grady, 2014": "Keenan & Grady, 2014",
     "Keenan (1977)": "Keenan, 1977",
@@ -15352,6 +15386,8 @@
     "Kemmis, 2014": "Kemmis, 2014",
     "Kemp (1991)": "Kemp, 1991",
     "Kemp, 1991": "Kemp, 1991",
+    "Kemper (2016)": "Kemper, 2016",
+    "Kemper, 2016": "Kemper, 2016",
     "Ken Goodman (1999)": "Ken Goodman, 1999",
     "Ken Goodman, 1999": "Ken Goodman, 1999",
     "Kendall (2010)": "Kendall, 2010",
@@ -16640,6 +16676,8 @@
     "Laird et al., 2017": "Laird et al., 2017",
     "Lakatos (1970)": "Lakatos, 1970",
     "Lakatos, 1970": "Lakatos, 1970",
+    "Lakes & Donovan (2018)": "Lakes & Donovan, 2018",
+    "Lakes & Donovan, 2018": "Lakes & Donovan, 2018",
     "Lakoff & Johnson (1980)": "Lakoff & Johnson, 1980",
     "Lakoff & Johnson (2003)": "Lakoff & Johnson, 2003",
     "Lakoff & Johnson, 1980": "Lakoff & Johnson, 1980",
@@ -17565,6 +17603,8 @@
     "Light & Smith, 1971": "Light & Smith, 1971",
     "Light (1995)": "Light, 1995",
     "Light, 1995": "Light, 1995",
+    "Lightman (2018)": "Lightman, 2018",
+    "Lightman, 2018": "Lightman, 2018",
     "Lightner (2010)": "Lightner, 2010",
     "Lightner, 2010": "Lightner, 2010",
     "Ligozat & Leutenegger (2012)": "Ligozat & Leutenegger, 2012",
@@ -17850,6 +17890,8 @@
     "Lo et al., 2017": "Lo et al., 2017",
     "Lo et al., 2023": "Lo et al., 2023",
     "Lo et al., 2024": "Lo et al., 2024",
+    "Loader (2018)": "Loader, 2018",
+    "Loader, 2018": "Loader, 2018",
     "Lobato (2003)": "Lobato, 2003",
     "Lobato, 2003": "Lobato, 2003",
     "Lochman (2012)": "Lochman, 2012",
@@ -18028,6 +18070,8 @@
     "Lovett, 1996": "Lovett, 1996",
     "Lovett, 2012": "Lovett, 2012",
     "Lovett, 2017": "Lovett, 2017",
+    "Low & Ao (2018)": "Low & Ao, 2018",
+    "Low & Ao, 2018": "Low & Ao, 2018",
     "Low & Brown (2003)": "Low & Brown, 2003",
     "Low & Brown, 2003": "Low & Brown, 2003",
     "Low (2019)": "Low, 2019",
@@ -18626,6 +18670,8 @@
     "Manz et al., 2010": "Manz et al., 2010",
     "Manz, 2014": "Manz, 2014",
     "Manz, 2015": "Manz, 2015",
+    "Manzitti (2017)": "Manzitti, 2017",
+    "Manzitti, 2017": "Manzitti, 2017",
     "Manzon (2011)": "Manzon, 2011",
     "Manzon, 2011": "Manzon, 2011",
     "Mao et al. (2021a)": "Mao et al., 2021a",
@@ -19910,6 +19956,8 @@
     "Miller, 2024": "Miller, 2024",
     "Miller-Cotto & Byrnes (2016)": "Miller-Cotto & Byrnes, 2016",
     "Miller-Cotto & Byrnes, 2016": "Miller-Cotto & Byrnes, 2016",
+    "Milligan & Tikly (2016)": "Milligan & Tikly, 2016",
+    "Milligan & Tikly, 2016": "Milligan & Tikly, 2016",
     "Millman & Greene (1993)": "Millman & Greene, 1993",
     "Millman & Greene, 1993": "Millman & Greene, 1993",
     "Millman & Tomko (1985)": "Millman & Tomko, 1985",
@@ -20562,6 +20610,8 @@
     "Murnane & Levy, 1996": "Murnane & Levy, 1996",
     "Murphy & Alexander (2006)": "Murphy & Alexander, 2006",
     "Murphy & Alexander, 2006": "Murphy & Alexander, 2006",
+    "Murphy & Brookes (2017)": "Murphy & Brookes, 2017",
+    "Murphy & Brookes, 2017": "Murphy & Brookes, 2017",
     "Murphy & Hallinger (1988)": "Murphy & Hallinger, 1988",
     "Murphy & Hallinger, 1988": "Murphy & Hallinger, 1988",
     "Murphy (1991)": "Murphy, 1991",
@@ -20595,7 +20645,9 @@
     "Murthy et al. (2012)": "Murthy et al., 2012",
     "Murthy et al., 2012": "Murthy et al., 2012",
     "Musgrave (1988)": "Musgrave, 1988",
+    "Musgrave (2017)": "Musgrave, 2017",
     "Musgrave, 1988": "Musgrave, 1988",
+    "Musgrave, 2017": "Musgrave, 2017",
     "Musselin (2009)": "Musselin, 2009",
     "Musselin (2013)": "Musselin, 2013",
     "Musselin, 2009": "Musselin, 2009",
@@ -21915,6 +21967,8 @@
     "Ouellette, 2008": "Ouellette, 2008",
     "Ouma & Nam (2015)": "Ouma & Nam, 2015",
     "Ouma & Nam, 2015": "Ouma & Nam, 2015",
+    "Outhwaite & Ferri (2017)": "Outhwaite & Ferri, 2017",
+    "Outhwaite & Ferri, 2017": "Outhwaite & Ferri, 2017",
     "Ouyang et al. (1993)": "Ouyang et al., 1993",
     "Ouyang et al., 1993": "Ouyang et al., 1993",
     "Ovadia (2004)": "Ovadia, 2004",
@@ -22052,10 +22106,12 @@
     "Palmer (1949)": "Palmer, 1949",
     "Palmer (1993)": "Palmer, 1993",
     "Palmer (1995)": "Palmer, 1995",
+    "Palmer (2018)": "Palmer, 2018",
     "Palmer (2025)": "Palmer, 2025",
     "Palmer, 1949": "Palmer, 1949",
     "Palmer, 1993": "Palmer, 1993",
     "Palmer, 1995": "Palmer, 1995",
+    "Palmer, 2018": "Palmer, 2018",
     "Palmer, 2025": "Palmer, 2025",
     "Palmeter (1991)": "Palmeter, 1991",
     "Palmeter, 1991": "Palmeter, 1991",
@@ -24354,6 +24410,7 @@
     "Robertson (2010)": "Robertson, 2010",
     "Robertson (2012)": "Robertson, 2012",
     "Robertson (2014)": "Robertson, 2014",
+    "Robertson (2017)": "Robertson, 2017",
     "Robertson (2023)": "Robertson, 2023",
     "Robertson et al. (2002)": "Robertson et al., 2002",
     "Robertson et al. (2016)": "Robertson et al., 2016",
@@ -24363,6 +24420,7 @@
     "Robertson, 2010": "Robertson, 2010",
     "Robertson, 2012": "Robertson, 2012",
     "Robertson, 2014": "Robertson, 2014",
+    "Robertson, 2017": "Robertson, 2017",
     "Robertson, 2023": "Robertson, 2023",
     "Robin (2006)": "Robin, 2006",
     "Robin Peddie (2003)": "Robin Peddie, 2003",
@@ -28186,7 +28244,9 @@
     "Swidler (1986)": "Swidler, 1986",
     "Swidler, 1986": "Swidler, 1986",
     "Swift (2003)": "Swift, 2003",
+    "Swift (2017)": "Swift, 2017",
     "Swift, 2003": "Swift, 2003",
+    "Swift, 2017": "Swift, 2017",
     "Swing (2016)": "Swing, 2016",
     "Swing, 2016": "Swing, 2016",
     "Sykes (2024)": "Sykes, 2024",
@@ -28404,6 +28464,8 @@
     "Tao et al., 2022": "Tao et al., 2022",
     "Tarabini et al. (2017)": "Tarabini et al., 2017",
     "Tarabini et al., 2017": "Tarabini et al., 2017",
+    "Tarc & Mishra Tarc (2015)": "Tarc & Mishra Tarc, 2015",
+    "Tarc & Mishra Tarc, 2015": "Tarc & Mishra Tarc, 2015",
     "Tarc (2009a)": "Tarc, 2009a",
     "Tarc (2009b)": "Tarc, 2009b",
     "Tarc (2012)": "Tarc, 2012",
@@ -31678,6 +31740,10 @@
     "Yeh et al. (2018)": "Yeh et al., 2018",
     "Yeh et al., 2018": "Yeh et al., 2018",
     "Yeh, 2013": "Yeh, 2013",
+    "Yemini & Fulop (2015)": "Yemini & Fulop, 2015",
+    "Yemini & Fulop, 2015": "Yemini & Fulop, 2015",
+    "Yemini (2014)": "Yemini, 2014",
+    "Yemini, 2014": "Yemini, 2014",
     "Yeniad et al. (2013)": "Yeniad et al., 2013",
     "Yeniad et al., 2013": "Yeniad et al., 2013",
     "Yeo (2010)": "Yeo, 2010",
@@ -32754,8 +32820,6 @@
     "德国 (2015)": "德国, 2015",
     "德国, 2001": "德国, 2001",
     "德国, 2015": "德国, 2015",
-    "德威公学 (2016)": "德威公学, 2016",
-    "德威公学, 2016": "德威公学, 2016",
     "德容等 (2023)": "德容等, 2023",
     "德容等, 2023": "德容等, 2023",
     "德里瓦斯等 (2017)": "德里瓦斯等, 2017",
@@ -41254,6 +41318,21 @@
       ],
       "title": ""
     },
+    "Angus, 2015": {
+      "aliases": [
+        "Angus, 2015",
+        "Angus (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Angus, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "School choice: Neoliberal education policy and imagined futures"
+    },
     "Anil & Batdi, 2015": {
       "aliases": [
         "Anil & Batdi, 2015",
@@ -47297,7 +47376,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/concepts/sociology-of-education/Global Middle Class.md"
       ],
-      "title": ""
+      "title": "The global middle class and school choice: A cosmopolitan sociology"
     },
     "Ball & Youdell, 2007": {
       "aliases": [
@@ -47628,6 +47707,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Hartong_2018_GSE.md",
         "wiki/concepts/educational-policy-reform/Co-affiliation.md",
@@ -49253,6 +49333,21 @@
         "wiki/theories/sociology-of-education/Burrell and Morgan Four Assumptions Framework.md"
       ],
       "title": ""
+    },
+    "Barratt Hacking et al., 2017": {
+      "aliases": [
+        "Barratt Hacking et al., 2017",
+        "Barratt Hacking et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Barratt Hacking et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "The international-mindedness journey: School practices for developing and assessing international-mindedness across the IB continuum"
     },
     "Barratt, 1971": {
       "aliases": [
@@ -51752,9 +51847,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md"
       ],
-      "title": ""
+      "title": "Revisiting Jullien in an era of globalization"
     },
     "Beech, 1994": {
       "aliases": [
@@ -56202,7 +56298,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "Negotiating the tensions: A critical study of international schools’ mission statements"
     },
     "Bittinger, 1968": {
       "aliases": [
@@ -60956,7 +61052,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "The end of internationalization"
     },
     "Brandon Ferlito & Michiel De Proost, 2023": {
       "aliases": [
@@ -63290,10 +63386,11 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Revai(Ed.)_2022_OECD/Argument_Revai_2022_ChangingLandscape.md",
         "wiki/concepts/educational-policy-reform/Research-Practice Partnership.md"
       ],
-      "title": ""
+      "title": "Knowledge, education, and cultural change: Papers in the sociology of education"
     },
     "Browne, 2005": {
       "aliases": [
@@ -64569,6 +64666,21 @@
       ],
       "title": "Schooling in Times of Acceleration"
     },
+    "Budrow & Tarc, 2018": {
+      "aliases": [
+        "Budrow & Tarc, 2018",
+        "Budrow & Tarc (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Budrow & Tarc, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "What teacher capacities do international school recruiters look for?"
+    },
     "Buehl & Beck, 2015": {
       "aliases": [
         "Buehl & Beck, 2015",
@@ -64761,6 +64873,21 @@
       "seen_in": [],
       "title": "Effects of a curricular physical activity intervention on children's school performance, wellness, and brain development"
     },
+    "Bunnell & Fertig, 2016": {
+      "aliases": [
+        "Bunnell & Fertig, 2016",
+        "Bunnell & Fertig (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell & Fertig, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "International schools as ‘institutions’ and the issue of legitimacy"
+    },
     "Bunnell et al., 2019": {
       "aliases": [
         "Bunnell et al., 2019",
@@ -64856,7 +64983,67 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "The changing landscape of international schooling: Implications for theory and practice"
+    },
+    "Bunnell, 2015a": {
+      "aliases": [
+        "Bunnell, 2015a",
+        "Bunnell (2015a)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell, 2015d"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Teachers in international schools: A global educational ‘precariat’"
+    },
+    "Bunnell, 2015b": {
+      "aliases": [
+        "Bunnell, 2015b",
+        "Bunnell (2015b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell, 2015a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "The rise and decline of the IBDP in the United Kingdom"
+    },
+    "Bunnell, 2016": {
+      "aliases": [
+        "Bunnell, 2016",
+        "Bunnell (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell, 2016a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "The institutional primary task of an international school"
+    },
+    "Bunnell, 2017": {
+      "aliases": [
+        "Bunnell, 2017",
+        "Bunnell (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell, 2017a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "International education and the ‘Global South’: An International Baccalaureate perspective"
     },
     "Burawoy et al., 2000": {
       "aliases": [
@@ -70955,7 +71142,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "Number of international private schools surges again, up 6% over last year"
     },
     "Cavanaugh et al., 2000": {
       "aliases": [
@@ -71873,7 +72060,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "The new thing in Hong Kong’s public schools: White students"
     },
     "Chan, 2020": {
       "aliases": [
@@ -80964,6 +81151,21 @@
       "seen_in": [],
       "title": "LIT Programme  Evaluation report and executive summary"
     },
+    "Crawford, 2015": {
+      "aliases": [
+        "Crawford, 2015",
+        "Crawford (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Crawford, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Perpetuating Britishness"
+    },
     "Crede & Niehorster, 2012": {
       "aliases": [
         "Crede & Niehorster, 2012",
@@ -82469,7 +82671,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "The rise and rise of the international high school market"
     },
     "Cutler & Hay, 2000": {
       "aliases": [
@@ -89784,6 +89986,21 @@
         "wiki/concepts/sociology-of-education/Social Reproduction.md"
       ],
       "title": "The appeal of the International Baccalaureate in Australia’s educational market: A curriculum of choice for mobile futures"
+    },
+    "Doherty, 2018": {
+      "aliases": [
+        "Doherty, 2018",
+        "Doherty (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Doherty, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Keeping doors open: Transnational families and curricular nationalism"
     },
     "Dohn, 2007": {
       "aliases": [
@@ -109259,6 +109476,21 @@
       ],
       "title": "Intelligenzen"
     },
+    "Gardner-McTaggart, 2018": {
+      "aliases": [
+        "Gardner-McTaggart, 2018",
+        "Gardner-McTaggart (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gardner-McTaggart, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "The promise of advantage: Englishness in IB international schools"
+    },
     "Garfield & Sher, 1963": {
       "aliases": [
         "Garfield & Sher, 1963",
@@ -109575,7 +109807,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "The global expansion of international schools"
     },
     "Gassler, 1992": {
       "aliases": [
@@ -125419,7 +125651,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "International education at the University of Bath: The story so far"
     },
     "Hayden, 2006": {
       "aliases": [
@@ -126498,7 +126730,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "Plato and Aristotle’s ethics"
     },
     "Heindl, 2019": {
       "aliases": [
@@ -128868,6 +129100,21 @@
       ],
       "title": "Evolution of education for international mindedness"
     },
+    "Hill, 2014": {
+      "aliases": [
+        "Hill, 2014",
+        "Hill (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hill, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Internationally-minded schools as cultural artefacts: Implications for school leadership"
+    },
     "Hill, 2015": {
       "aliases": [
         "Hill, 2015",
@@ -128893,7 +129140,7 @@
         "Hill, 2018",
         "Hill (2018)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/0161956X.2018.1515827",
       "identity_keys": [
         "Hill, 2018"
       ],
@@ -137394,6 +137641,21 @@
       ],
       "title": "PISA & Co. Kritik eines Programms"
     },
+    "Jakarta Post, 2014": {
+      "aliases": [
+        "Jakarta Post, 2014",
+        "Jakarta Post (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jakarta Post, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "International Schools must comply with new ministerial decree"
+    },
     "Jakobi, 2009": {
       "aliases": [
         "Jakobi, 2009",
@@ -137912,7 +138174,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/concepts/comparative-education/Transnational Education.md"
       ],
       "title": ""
@@ -138126,6 +138387,21 @@
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md"
       ],
       "title": "Visualization of participation: Does it contribute to successful computer-supported collaborative learning?"
+    },
+    "Jansson, 2016": {
+      "aliases": [
+        "Jansson, 2016",
+        "Jansson (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jansson, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "How to become an ‘elite cosmopolitan’: The mediatized trajectories of United Nations expatriates"
     },
     "Janus, 2016": {
       "aliases": [
@@ -141691,6 +141967,21 @@
       ],
       "title": ""
     },
+    "Jones, 2018": {
+      "aliases": [
+        "Jones, 2018",
+        "Jones (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jones, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Why this expat business is moving back to Britain"
+    },
     "Jones, 2020a": {
       "aliases": [
         "Jones, 2020a",
@@ -141832,6 +142123,21 @@
         "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch18.md"
       ],
       "title": ""
+    },
+    "Joradan, 2014": {
+      "aliases": [
+        "Joradan, 2014",
+        "Joradan (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Joradan, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Is English a threat to ASEAN languages?"
     },
     "Jordan & Brownlee, 1981": {
       "aliases": [
@@ -142228,6 +142534,21 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": "The new cold war? Religious nationalism confronts the secular state"
+    },
+    "Jules & Sundberg, 2018": {
+      "aliases": [
+        "Jules & Sundberg, 2018",
+        "Jules & Sundberg (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jules & Sundberg, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "The internationalization of creativity as a learning competence"
     },
     "Jules et al., 2021": {
       "aliases": [
@@ -145893,21 +146214,6 @@
       ],
       "title": ""
     },
-    "Keeling, 2015": {
-      "aliases": [
-        "Keeling, 2015",
-        "Keeling (2015)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Keeling, 2015a"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
-      ],
-      "title": ""
-    },
     "Keenan & Grady, 2014": {
       "aliases": [
         "Keenan & Grady, 2014",
@@ -146684,6 +146990,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effects of instruction in forming generalizations on high school students’ critical thinking in world history"
+    },
+    "Kemper, 2016": {
+      "aliases": [
+        "Kemper, 2016",
+        "Kemper (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kemper, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Status, power and ritual interaction: A relational reading of Durkheim, Goffman and Collins"
     },
     "Ken Goodman, 1999": {
       "aliases": [
@@ -150706,9 +151027,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/concepts/comparative-education/Transnational Education.md"
       ],
-      "title": ""
+      "title": "Updating the definition of ‘internationalization’"
     },
     "Knight, 2018": {
       "aliases": [
@@ -156025,6 +156347,21 @@
       ],
       "title": ""
     },
+    "Lakes & Donovan, 2018": {
+      "aliases": [
+        "Lakes & Donovan, 2018",
+        "Lakes & Donovan (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lakes & Donovan, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "The International Baccalaureate career programme: A case study of college and career readiness policy goals"
+    },
     "Lakoff & Johnson, 1980": {
       "aliases": [
         "Lakoff & Johnson, 1980",
@@ -161242,7 +161579,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "International education is becoming a gold mine"
     },
     "Lewandowsky et al., 2017": {
       "aliases": [
@@ -162770,6 +163107,21 @@
         "wiki/concepts/science-policy/Problem of Many Hands.md"
       ],
       "title": ""
+    },
+    "Lightman, 2018": {
+      "aliases": [
+        "Lightman, 2018",
+        "Lightman (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lightman, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Situating secondary schooling in the transnational social field: contestation and conflict in Greater Toronto Area classrooms"
     },
     "Lightner, 2010": {
       "aliases": [
@@ -164875,6 +165227,21 @@
       ],
       "title": ""
     },
+    "Loader, 2018": {
+      "aliases": [
+        "Loader, 2018",
+        "Loader (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Loader, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Karl Mannheim’s sociology as political education"
+    },
     "Lobato, 2003": {
       "aliases": [
         "Lobato, 2003",
@@ -166188,6 +166555,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Early intervention for children at risk for reading disabilities  The impact of grade at intervention and individual differences on intervention outcomes."
+    },
+    "Low & Ao, 2018": {
+      "aliases": [
+        "Low & Ao, 2018",
+        "Low & Ao (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Low & Ao, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "The spread of English in ASEAN: Policies and issues"
     },
     "Low & Brown, 2003": {
       "aliases": [
@@ -168759,7 +169141,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "The great Asian international school gold rush: An economic analysis"
     },
     "Machtmes & Asher, 2000": {
       "aliases": [
@@ -170547,6 +170929,21 @@
         "wiki/concepts/instruction-pedagogy/Authentic Science Practices.md"
       ],
       "title": ""
+    },
+    "Manzitti, 2017": {
+      "aliases": [
+        "Manzitti, 2017",
+        "Manzitti (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Manzitti, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "A tribute to ISA – ‘The international schools association’ – On its 65th anniversary"
     },
     "Manzon, 2011": {
       "aliases": [
@@ -173916,7 +174313,7 @@
         "Maxwell & Yemini, 2018",
         "Maxwell & Yemini (2018)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/01425692.2018.1454299",
       "identity_keys": [
         "Maxwell & Yemini, 2018"
       ],
@@ -173925,7 +174322,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/concepts/sociology-of-education/Global Middle Class.md"
       ],
-      "title": ""
+      "title": "De-coupling and re-coupling with the nationhood – Identities and parenting of the Israeli ‘global middle class’ in London"
     },
     "Maxwell et al., 2019": {
       "aliases": [
@@ -179954,6 +180351,21 @@
       "seen_in": [],
       "title": "Ethnic/racial identity and academic achievement: A meta-analytic review"
     },
+    "Milligan & Tikly, 2016": {
+      "aliases": [
+        "Milligan & Tikly, 2016",
+        "Milligan & Tikly (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Milligan & Tikly, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "English as a medium of instruction in postcolonial contexts: Moving the debate forward"
+    },
     "Millman & Greene, 1993": {
       "aliases": [
         "Millman & Greene, 1993",
@@ -184770,6 +185182,21 @@
       "seen_in": [],
       "title": "Understanding how students learn: A guide for instructional leaders"
     },
+    "Murphy & Brookes, 2017": {
+      "aliases": [
+        "Murphy & Brookes, 2017",
+        "Murphy & Brookes (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Murphy & Brookes, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Can experiential learning contribute to the acquisition of global competence"
+    },
     "Murphy & Hallinger, 1988": {
       "aliases": [
         "Murphy & Hallinger, 1988",
@@ -185020,6 +185447,21 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": "Socialising Contexts: The Subject in Society"
+    },
+    "Musgrave, 2017": {
+      "aliases": [
+        "Musgrave, 2017",
+        "Musgrave (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Musgrave, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "The sociology of education"
     },
     "Musselin, 2009": {
       "aliases": [
@@ -194823,6 +195265,21 @@
       "seen_in": [],
       "title": "A meta-analysis of gender gap in student achievement in African countries."
     },
+    "Outhwaite & Ferri, 2017": {
+      "aliases": [
+        "Outhwaite & Ferri, 2017",
+        "Outhwaite & Ferri (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Outhwaite & Ferri, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Critical reflections on modern elite formation and social differentiation in the International Baccalaureate Diploma Programme in England"
+    },
     "Ouyang et al., 1993": {
       "aliases": [
         "Ouyang et al., 1993",
@@ -195850,6 +196307,21 @@
       ],
       "title": "Toward an economics of comparative political organization: Examining ministerial responsibility"
     },
+    "Palmer, 2018": {
+      "aliases": [
+        "Palmer, 2018",
+        "Palmer (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Palmer, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Emergent constellations: Global citizenship education and outrospective fluency"
+    },
     "Palmer, 2025": {
       "aliases": [
         "Palmer, 2025",
@@ -196575,7 +197047,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "Logic hybridity within the International Baccalaureate: The case of a state school in Poland"
     },
     "Park & Kim, 2021": {
       "aliases": [
@@ -212957,6 +213429,21 @@
       "seen_in": [],
       "title": "An evaluation of a school-based summer Literacy program"
     },
+    "Robertson, 2017": {
+      "aliases": [
+        "Robertson, 2017",
+        "Robertson (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robertson, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Making education markets through global trade agreements"
+    },
     "Robertson, 2023": {
       "aliases": [
         "Robertson, 2023",
@@ -219770,7 +220257,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "German schools abroad: Hotspots of elite multilingualism?"
     },
     "Sander et al., 2012": {
       "aliases": [
@@ -219830,7 +220317,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "Expanding the International Baccalaureate diploma programme in Japan: The role of University admissions reforms"
     },
     "Sanders & Nevill, 2019": {
       "aliases": [
@@ -220941,7 +221428,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "Does Europe matter? A comparative study of young people’s identifications with Europe within a state school and a European school in England"
     },
     "Sawada, 2019": {
       "aliases": [
@@ -241110,6 +241597,21 @@
       ],
       "title": "How Not to Be a Hypocrite: School Choice for the morally Perplexed Parent"
     },
+    "Swift, 2017": {
+      "aliases": [
+        "Swift, 2017",
+        "Swift (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Swift, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "The sociology of education: Introductory analytical perspectives"
+    },
     "Swing, 2016": {
       "aliases": [
         "Swing, 2016",
@@ -242677,6 +243179,21 @@
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Rambla_2022_Springer.md"
       ],
       "title": ""
+    },
+    "Tarc & Mishra Tarc, 2015": {
+      "aliases": [
+        "Tarc & Mishra Tarc, 2015",
+        "Tarc & Mishra Tarc (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tarc & Mishra Tarc, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Elite international schools in the Global South: Transnational space, class relationalities and the ‘middling’ international schoolteacher"
     },
     "Tarc, 2009a": {
       "aliases": [
@@ -257042,7 +257559,7 @@
         "wiki/facts/china/ECNU Declaration on Evidence-Based Research.md",
         "wiki/facts/us/FairTest.md"
       ],
-      "title": ""
+      "title": "Fetal citizens? Birthright citizenship, reproductive futurism, and the panic over Chinese birth tourism in southern California"
     },
     "Wang, 2019": {
       "aliases": [
@@ -257291,7 +257808,7 @@
         "wiki/arguments/journal-articles/Beiträge zur Schulentwicklung/Argument_Manitius_vanHolt_2019_BzS.md",
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md"
       ],
-      "title": ""
+      "title": "Pisa developing ‘creativity’ tests for pupils"
     },
     "Warfa, 2016a": {
       "aliases": [
@@ -257650,7 +258167,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
-      "title": ""
+      "title": "Elites"
     },
     "Watkins & Biggs, 1996": {
       "aliases": [
@@ -264565,6 +265082,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": "Why Offer the International Baccalaureate Middle Years Programme? A Comparison Between Schools In Asia-Pacific and Other Regions"
@@ -266497,6 +267015,36 @@
       ],
       "title": ""
     },
+    "Yemini & Fulop, 2015": {
+      "aliases": [
+        "Yemini & Fulop, 2015",
+        "Yemini & Fulop (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Yemini & Fulop, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "The international, global and intercultural dimensions in schools: An analysis of four ‘internationalised’ Israeli schools"
+    },
+    "Yemini, 2014": {
+      "aliases": [
+        "Yemini, 2014",
+        "Yemini (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Yemini, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+      ],
+      "title": "Internationalization discourse: What remains to be said?"
+    },
     "Yeniad et al., 2013": {
       "aliases": [
         "Yeniad et al., 2013",
@@ -267463,10 +268011,11 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/journal-articles/Journal of Educational Computing Research/Argument_Unal_2026_JECR.md",
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_Erdem_2026_SHE.md"
       ],
-      "title": ""
+      "title": "Departing from the beaten path: International schools in China as a response to discrimination and academic failure in the Chinese educational system"
     },
     "Young, 2018a": {
       "aliases": [
@@ -274213,21 +274762,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/uk/Science Media Centre.md"
-      ],
-      "title": ""
-    },
-    "德威公学, 2016": {
-      "aliases": [
-        "德威公学, 2016",
-        "德威公学 (2016)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "德威公学, 2016"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
       "title": ""
     },
