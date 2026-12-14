@@ -7,7 +7,7 @@ aliases:
 summary: "批判比较与国际教育中的核心概念，指跨国课程与全球教育话语依托新自由主义市场逻辑与西方单一教育哲学，在表面标榜多元文化的同时将西方知识标准、学习形态与雇员品质塑造成普世常识，持续边缘化并西化非西方学习传统的文化霸权过程。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 25
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Ideal Learner]]"
   - "[[Cosmopolitanism]]"
   - "[[Student Attitude]]"
+  - "[[World Spirit]]"
   - "[[Surface and Deep Learning]]"
   - "[[Pluriverse]]"
   - "[[IB Learner Profile]]"
@@ -42,6 +43,8 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Matthew Arnold]]"
+  - "[[Jerome Bruner]]"
+  - "[[Howard Gardner]]"
   - "[[Geert Hofstede]]"
   - "[[Fazal Rizvi]]"
   - "[[Ian Hill]]"
@@ -75,13 +78,13 @@ updated: 2026-12-15
 > |---|---|---|---|
 > | **运行机制** | 新自由主义市场竞争与西方常识霸权 | 殖民宗主国或外部强权的行政强制 | 承认差异基础上的平等互鉴与理性检验 |
 > | **主体[[Student Attitude\|态度]]** | 非西方家庭与机构在竞争压力下主动内化 | 受支配群体被迫接受外部指令 | 本土文化自信与开放世界视野并重 |
-> | **对非西方知识的影响** | 边缘化本土道德、审美与记诵传统 | 直接取缔或压制本土教育机构 | 通过在地化互动丰富世界精神内涵 |
+> | **对非西方知识的影响** | 边缘化本土道德、审美与记诵传统 | 直接取缔或压制本土教育机构 | 通过在地化互动丰富[[World Spirit\|世界精神]]内涵 |
 
 ---
 
 > [!feature] 核心要素
 > - **新自由主义常识霸权** 全球市场竞争话语预设学习者必须掌握特定技能与文化素养才能避免被淘汰，而何种知识与素养更具价值仍由西方话语与跨国商业雇主主导，使学习者无意识地被单一标准塑造（Rizvi, 2007）。
-> - **单一西方教育哲学根基** 尽管国际课程表层宣称多元文化，其[[Surface and Deep Learning|深层学习]]观与课程假设源自[[Matthew Arnold|马修·阿诺德]]（Matthew Arnold）的文化教育、杰罗姆·布鲁纳（Jerome Bruner）的结构主义、霍华德·加德纳（Howard Gardner）的多元智能与[[Geert Hofstede|吉尔特·霍夫斯泰德]]（Geert Hofstede）的文化维度论等西方理论谱系（Tarc, 2009, pp. 129–135）。
+> - **单一西方教育哲学根基** 尽管国际课程表层宣称多元文化，其[[Surface and Deep Learning|深层学习]]观与课程假设源自[[Matthew Arnold|马修·阿诺德]]（Matthew Arnold）的文化教育、[[Jerome Bruner|杰罗姆·布鲁纳]]（Jerome Bruner）的结构主义、[[Howard Gardner|霍华德·加德纳]]（Howard Gardner）的多元智能与[[Geert Hofstede|吉尔特·霍夫斯泰德]]（Geert Hofstede）的文化维度论等西方理论谱系（Tarc, 2009, pp. 129–135）。
 > - **学习形态的非对称替代** 西方理论主导的课程偏重思维技能、概念思考与学会学习，与东亚传统重视道德审美知识、知识记诵和先知后行的学习取向形成鲜明反差，客观上边缘化非西方学习传统（Tarc, 2009；van Oord, 2007）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 108)]]
 
 ---

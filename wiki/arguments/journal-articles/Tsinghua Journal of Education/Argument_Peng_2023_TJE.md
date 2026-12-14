@@ -25,11 +25,15 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[International Education]]"
   - "[[Paleoconservatism]]"
+  - "[[Anti-Federalism]]"
   - "[[Christian Conservatism]]"
+  - "[[Culture War]]"
+  - "[[Natural Order]]"
   - "[[American Exceptionalism]]"
   - "[[Critical Thinking]]"
   - "[[International-mindedness]]"
   - "[[Multiculturalism]]"
+  - "[[World Spirit]]"
   - "[[Discourse]]"
   - "[[Competitiveness]]"
   - "[[Pragmatic Paradigm]]"
@@ -39,7 +43,9 @@ related_concepts:
   - "[[Ideal Learner]]"
   - "[[Cosmopolitanism]]"
   - "[[Diversity Courses]]"
+  - "[[Ecological Justice]]"
   - "[[IB Learner Profile]]"
+  - "[[Homeschooling]]"
   - "[[Neoliberalism]]"
   - "[[Advanced Placement Program]]"
   - "[[Socioeconomic Status]]"
@@ -54,6 +60,7 @@ related_concepts:
   - "[[Epistemic Stances]]"
   - "[[International Understanding]]"
   - "[[Planetary Education]]"
+  - "[[Intellectual Equality]]"
   - "[[Language Skills]]"
   - "[[Student Attitude]]"
   - "[[Filial Piety]]"
@@ -72,6 +79,7 @@ related_instruments: []
 related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Tristan Bunnell]]"
+  - "[[Milton Bennett]]"
   - "[[Charles Taylor]]"
   - "[[Martin Luther]]"
   - "[[Peter Facione]]"
@@ -80,6 +88,8 @@ related_persons:
   - "[[Fazal Rizvi]]"
   - "[[Ian Hill]]"
   - "[[Matthew Arnold]]"
+  - "[[Jerome Bruner]]"
+  - "[[Howard Gardner]]"
   - "[[Geert Hofstede]]"
   - "[[Samuel P. Huntington]]"
 related_facts:
@@ -96,6 +106,7 @@ related_facts:
   - "[[Council of Chief State School Officers]]"
   - "[[Edwatch]]"
   - "[[1619 Project]]"
+  - "[[Reimagining Our Futures Together]]"
   - "[[National Education]]"
 related_arguments:
   - "[[Argument_Bunnell_2010_Discourse]]"
@@ -113,9 +124,9 @@ title: "Argument_Peng_2023_TJE"
 argument_key: "Argument_Peng_2023_TJE"
 argument_display_title: "世界精神的马背：为什么国际文凭课程会在美国引发争议"
 argument_kind: "journal-article"
-argument_related_count: 74
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 84
+argument_related_level: 8
+argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 journal: "Tsinghua Journal of Education"
 book_title: ""
@@ -130,7 +141,7 @@ issuing_organization: ""
 > 起源于瑞士的[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）课程进入 21 世纪后在美国公立教育系统高速扩张，从 1999 年底的 268 所增至 2009 年 4 月的 1,000 所（[[Argument_Bunnell_2010_Discourse|Bunnell, 2010]]），到 2022 年 6 月达 1,938 所，占全球 IB 学校总量的 35%（IBO, 2022），并凭借科学学业优势与 21 世纪能力培养赢得学术界和主流媒体赞誉（Poelzer & Feldhusen, 1996, 1997; Wallis & Steptoe, 2006; [[Argument_Zhang_2021_SFE|张玉娴等, 2021]]）。这一[[Transnational Education|跨国教育]]项目为何在美国屡遭反美和违宪指控？抵制背后的现实动因与意识形态逻辑是什么，面对全球性危机，民族国家教育又应如何安放[[International Education|国际教育]]所承载的跨国价值？
 
 > [!claim] 核心主张
-> 美国对 IB 课程的抵制起于郊区中产阶层对公共财政分配与教育分层的现实焦虑，随后在[[Paleoconservatism|古典保守主义]]（Paleoconservatism）的政治动员中演变为集反联邦主义、[[Christian Conservatism|基督保守主义]]、反全球化与反批判种族主义于一体的文化战争。深层根源在于古典保守主义秉持自然秩序和[[American Exceptionalism|美国例外]]预设，与 IB 倡导的[[Critical Thinking|批判性思维]]、[[International-mindedness|国际情怀]]和[[Multiculturalism|多元文化]]正面冲突。面对世界和平与生态危机，IB 凭借国际性、独立性、研究基础与广泛认可，可化用格奥尔格·威廉·弗里德里希·[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）的隐喻充当驮负世界精神的马背，与地方文化和民族国家教育良性互动，推动国民教育世界维度的发展。
+> 美国对 IB 课程的抵制起于郊区中产阶层对公共财政分配与教育分层的现实焦虑，随后在[[Paleoconservatism|古典保守主义]]（Paleoconservatism）的政治动员中演变为集[[Anti-Federalism|反联邦主义]]、[[Christian Conservatism|基督保守主义]]、反全球化与反批判种族主义于一体的[[Culture War|文化战争]]。深层根源在于古典保守主义秉持[[Natural Order|自然秩序]]和[[American Exceptionalism|美国例外]]预设，与 IB 倡导的[[Critical Thinking|批判性思维]]、[[International-mindedness|国际情怀]]和[[Multiculturalism|多元文化]]正面冲突。面对世界和平与生态危机，IB 凭借国际性、独立性、研究基础与广泛认可，可化用格奥尔格·威廉·弗里德里希·[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）的隐喻充当驮负[[World Spirit|世界精神]]的马背，与地方文化和民族国家教育良性互动，推动国民教育世界维度的发展。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2001 至 2022 年间美国公立学区围绕 IB 课程爆发的家长抗议、司法诉讼、反 IB 网站、州议会禁限议案与保守派政治[[Discourse|话语]]，以及 IB 课程指南和非西方学界的后殖民批评。
@@ -144,12 +155,12 @@ issuing_organization: ""
 > |----------|----------|
 > | **古典保守主义与自然秩序**<br>[[Paleoconservatism]] | 界定美国本土右翼集反联邦主义、基督保守主义、反全球化与反批判种族主义于一体的松散政治思潮，揭示其以等级秩序预设为美国例外和白人文化优越论辩护的意识形态根基。 |
 > | **位置性商品与中产焦虑**<br>[[Positional Good]] | 借[[Tristan Bunnell\|特里斯坦·邦内尔]]（Tristan Bunnell）的分析说明 IB 的稀有性与高成本如何使其沦为常春藤军备竞赛中的学校中的学校，解释美国家长对 IB 态度两极分化的社会根源（Bunnell, 2012）。 |
-> | **跨文化敏感性发展模型**<br>[[Developmental Model of Intercultural Sensitivity]] | 运用米尔顿·贝内特（Milton Bennett）从民族中心主义向种族相对主义递进的六阶段序列，对照定位美国保守派的否认与防守心态以及 IB [[Ideal Learner\|理想学习者]]的适应与融合取向（Bennett, 1993）。 |
+> | **跨文化敏感性发展模型**<br>[[Developmental Model of Intercultural Sensitivity]] | 运用[[Milton Bennett\|米尔顿·贝内特]]（Milton Bennett）从民族中心主义向种族相对主义递进的六阶段序列，对照定位美国保守派的否认与防守心态以及 IB [[Ideal Learner\|理想学习者]]的适应与融合取向（Bennett, 1993）。 |
 > | **批判种族理论**<br>[[Critical Race Theory]] | 批判种族理论（Critical Race Theory，CRT）阐明制度性种族不平等叙事如何挑战白人中心历史观，解释 2020 年弗洛伊德事件后美国 26 个州反批判种族主义立法浪潮将 IB 学校列为重点目标的政治机制（Schwartz, 2021; Aseem & 龚思量, 2021）。 |
 > | **世界精神与生态正义视野**<br>[[Cosmopolitanism]] | 化用黑格尔的世界精神马背隐喻并结合[[UNESCO\|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）生态正义转向，论证跨国课程与地方文化对话的规范意义（彭正梅等, 2021）。 |
 
 > [!warrant]- 理论如何支撑论证
-> 五项工具层层递进：先以位置性商品概念说明中产阶层为何既追捧又怨恨 IB；再以古典保守主义和 CRT 拆解意识形态攻击的四条战线及其共享的自然秩序预设；继而以跨文化敏感性发展模型揭示[[Diversity Courses|多元文化课程]]触动个体信念之网的心理机制；最后借黑格尔的世界精神与生态正义视野回应美国例外论与非西方文化本质主义的双重封闭。
+> 五项工具层层递进：先以位置性商品概念说明中产阶层为何既追捧又怨恨 IB；再以古典保守主义和 CRT 拆解意识形态攻击的四条战线及其共享的自然秩序预设；继而以跨文化敏感性发展模型揭示[[Diversity Courses|多元文化课程]]触动个体信念之网的心理机制；最后借黑格尔的世界精神与[[Ecological Justice|生态正义]]视野回应美国例外论与非西方文化本质主义的双重封闭。
 
 ---
 
@@ -188,7 +199,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 中产家长既追捧 IB 的升学优势又怨恨其制造教育分层
 
 > [!evidence-grid] 家长反对 IB 的四条现实理由
-> - **制造内部敌人与昂贵无用指控** 最早的抨击来自郊区中产阶级父母。2001 年阿肯色州一位让孩子在家上学的家长发文抨击 DP 正在美国制造“内部敌人”；弗吉尼亚州另一位家长在地方报纸斥责 IB 是“昂贵而无用之物”，呼吁停止让学生在失败项目中充当试验品。
+> - **制造内部敌人与昂贵无用指控** 最早的抨击来自郊区中产阶级父母。2001 年阿肯色州一位让孩子[[Homeschooling|在家上学]]的家长发文抨击 DP 正在美国制造“内部敌人”；弗吉尼亚州另一位家长在地方报纸斥责 IB 是“昂贵而无用之物”，呼吁停止让学生在失败项目中充当试验品。
 > - **公共财政分配与 AP 替代论** 在[[Neoliberalism|新自由主义]]整体削减教育预算的背景下，部分州和学区仍持续增设 IB 学校，明尼通卡等地的家长指责将大量公共财政投入昂贵的非美国项目损害纳税人权益、加剧校际经费竞争，并认为美国本土[[Advanced Placement Program|大学先修课程]]（Advanced Placement，AP）足以满足资优生需求，引进 IB 纯属浪费。
 > - **反 IB 舆论枢纽的形成** 纽约州被称为长岛夫人的丽莎·麦克劳林（Lisa McLoughlin）担任 IB 维基百科页面主要编辑，在反对长岛蝗虫谷学区采纳 DP 的投票落败后，创办最具影响力的反 IB 网站[[TruthAboutIB|关于国际文凭的真相]]并持续运营。
 > - **强制全员修读与身心健康风险** 近年出现的新攻击线索指责部分公立学校强迫全体学生（包括患有学习障碍的特殊教育学生）修读 IB 课程，未按学业水平提供个性化安排（如纽约罗克维尔中心学区与长岛南区高中争议），并指控沉重学业负担损害学生身心健康，甚至引发抑郁和自杀行为。
@@ -276,7 +287,7 @@ issuing_organization: ""
 > | **生态与环境** | 主张环保主义与可持续发展 | 严格的环保立法将导致美国就业岗位流失与经济利益受损 |
 
 > [!feature] 国际情怀的三大核心主题
-> - **承认共同的人性** 贯穿 IB 各学段：PYP 首个超学科主题我们是谁从探索自我本质逐层扩展至外部世界；MYP 与 DP 个人与社会课程要求学生欣赏人类与环境的共性和差异（IB, 2015, p. 7），批判审视国籍、种族、语言、性别与阶级观念背后的偏见，从极端观点与传统敌意中解放出来，追求智识平等主义（intellectual equality）并反对优越论与歧视。
+> - **承认共同的人性** 贯穿 IB 各学段：PYP 首个超学科主题我们是谁从探索自我本质逐层扩展至外部世界；MYP 与 DP 个人与社会课程要求学生欣赏人类与环境的共性和差异（IB, 2015, p. 7），批判审视国籍、种族、语言、性别与阶级观念背后的偏见，从极端观点与传统敌意中解放出来，追求[[Intellectual Equality|智识平等主义]]（intellectual equality）并反对优越论与歧视。
 > - **共享地球（地球教育）** 又称地球教育或为地球学习，既是 PYP 六大超学科主题之一，也渗透于 MYP 与 DP 的语言文学、语言习得、历史地理、全球政治与环境系统等学科群。它围绕气候变迁、能源危机与生物多样性倡导将世界视为整体作出承诺，因为人、资本、商业、媒体形象和文化等全球化流动均发生在同一星球之上，追求环境、社会与道德三重可持续性。
 > - **为世界和平与发展作贡献** 英国大西洋书院在 20 世纪 70 年代初便将其转化为和平与冲突研究校本选修课并沿用至今；IB 使命宣言隐含掌握他者知识、发展理解与尊重、进而引发共情及慈善志愿利他行动的育人路径，并衍生出后殖民主义、消除国内外不平等及关注后发国家与弱势群体发展权等全球道德议题。
 
@@ -303,7 +314,7 @@ issuing_organization: ""
 
 > [!tension] 美国反美指责与非西方西化批评的双向夹击
 > - **美国保守派的单一文化抗拒（蓝方）** 保守主义者尤其是白人至上主义者将 IB 多元文化承诺视为对美国主流白人文化的冒犯，主张少数族裔应被同化而消除落后文化。依据贝内特的[[Developmental Model of Intercultural Sensitivity|跨文化敏感性发展模型]]（Developmental Model of Intercultural Sensitivity，DMIS），个体从民族中心主义（单一文化思维）走向种族相对主义（跨文化思维）须经历否认、防守、最小化、接受、适应与融合六阶段（Bennett, 1993）。保守主义者多停留在否认或防守阶段，拒绝承认文化差异或对异文化抱持敌意；相比之下，IB 理想学习者位于模型另一端，认识到自身文化只是众多同等复杂世界观之一，并愿意调整行为与态度融入他者文化。跨越文化边界既能拓展人的能力，也会带来阵痛，因为它迫使人打开视界、动摇原有的信念之网。
-> - **非西方学界的智识殖民批评（红方）** 在美国以外地区，IB 遭到方向完全相反的批判，被视作西方中心主义与对非西方文化的智识殖民（intellectual colonization）。Rizvi (2007) 指出，IB 借助新自由主义霸权逻辑全球扩张，将何种知识、技能与文化更有价值的西方话语塑造成未经拷问的常识，契合跨国商业世界对同质化雇员的偏好。保罗·塔克（Paul Tarc）指出，IB 教育哲学源于[[Matthew Arnold|马修·阿诺德]]（Matthew Arnold）的文化教育、杰罗姆·布鲁纳（Jerome Bruner）的结构主义、霍华德·加德纳（Howard Gardner）的多元智能与[[Geert Hofstede|吉尔特·霍夫斯泰德]]（Geert Hofstede）的文化维度论等西方理论，偏重思维技能、概念思考与学会学习，与东亚传统重视道德审美知识、知识记诵和先知后行的取向形成反差（Tarc, 2009, pp. 129–135）。洛德韦克·范·奥尔德（Lodewijk van Oord）更批评 IB 如同麦当劳与好莱坞一样延续西方文化帝国主义，边缘化非西方知识并西化非西方青年（van Oord, 2007）。
+> - **非西方学界的智识殖民批评（红方）** 在美国以外地区，IB 遭到方向完全相反的批判，被视作西方中心主义与对非西方文化的智识殖民（intellectual colonization）。Rizvi (2007) 指出，IB 借助新自由主义霸权逻辑全球扩张，将何种知识、技能与文化更有价值的西方话语塑造成未经拷问的常识，契合跨国商业世界对同质化雇员的偏好。保罗·塔克（Paul Tarc）指出，IB 教育哲学源于[[Matthew Arnold|马修·阿诺德]]（Matthew Arnold）的文化教育、[[Jerome Bruner|杰罗姆·布鲁纳]]（Jerome Bruner）的结构主义、[[Howard Gardner|霍华德·加德纳]]（Howard Gardner）的多元智能与[[Geert Hofstede|吉尔特·霍夫斯泰德]]（Geert Hofstede）的文化维度论等西方理论，偏重思维技能、概念思考与学会学习，与东亚传统重视道德审美知识、知识记诵和先知后行的取向形成反差（Tarc, 2009, pp. 129–135）。洛德韦克·范·奥尔德（Lodewijk van Oord）更批评 IB 如同麦当劳与好莱坞一样延续西方文化帝国主义，边缘化非西方知识并西化非西方青年（van Oord, 2007）。
 
 > [!warrant]- 两种相反批评都夸大了文化鸿沟
 > 美国本土反美攻击与非西方智识殖民批评虽截然相反，却共同受文化本质主义思维支配，过度夸大了不同文化的绝对差异。正如 Hill (2015) 所指出，IB 学习者培养目标与中国、穆斯林及古希腊对理想学习者品质的界定存在显著重叠，例如懂得关爱、坚持原则与中国儒家传统的仁、义一脉相通；尽管儒家忠、[[Filial Piety|孝]]、礼等独特价值尚未融入 IB，那些共同追求足以构成跨文化理解与对话的基础。同时，TOK 的认识论立场表明，IB 在尊重多元文化的前提下仍坚持以智力和理性标准检验不同文化的知识，力图建构具有世界意义的教育。
@@ -333,7 +344,7 @@ issuing_organization: ""
 
 > [!chain-link] 全球危机为何呼唤国际教育与本土传统对话
 > - **全球危机催生思维转型** 当代人类面临的世界和平与生态危机迫切要求超越单一民族与文化的集体主义或世界主义思考方式，培育[[Community of Shared Future for Mankind|人类命运共同体]]感与全人类共同价值。
-> - **生态正义成为国际教育共识** UNESCO 2050 教育宣言《学会与世界共生：为了未来生存的教育》呼吁教育[[Paradigm|范式]]转向生态正义，2021 年底《一起重新构想我们的未来：为教育打造新的社会契约》进一步将生态正义提升到与社会正义、经济正义并列的全球教育共同目标（彭正梅等, 2021）；美国保守派抵制 IB 三大特质，实质上否认人类共享共同人性的可能。
+> - **生态正义成为国际教育共识** UNESCO 2050 教育宣言《学会与世界共生：为了未来生存的教育》呼吁教育[[Paradigm|范式]]转向生态正义，2021 年底《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》进一步将生态正义提升到与社会正义、经济正义并列的全球教育共同目标（彭正梅等, 2021）；美国保守派抵制 IB 三大特质，实质上否认人类共享共同人性的可能。
 > - **IB 充当驮负世界精神的马背** 化用黑格尔的表述，IB 凭借认可度远大于非议的现实表现，成为驮负当代所需世界精神的马背，并在全球扩张中与地方文化和民族国家教育互动，催生带地方特征的世界关怀以充实自身内涵；同时这种世界精神具有复数可能，中国、印度、巴西等同样可提出自身的世界精神与国际教育项目。
 > - **跨文化世界文学与在地融合可能** 正如《共产党宣言》所言民族精神产品汇成世界文学，PYP 六大超学科主题由自我逐层扩展至全球的结构，与儒家修齐治平理想高度契合且存在有益张力；澳大利亚国家课程与 IB 之间融合与独立并存的经验（马青和黄志成, 2018）亦表明民族国家教育可借在地互动更新出世界维度。
 > - **警惕实用主义封闭与全盘拒斥两种误区** 民族国家借国际教育更新自身的前提在于接纳其批判精神与世界精神：美国社会享受了 IB 培养全球竞争力人才的实用红利，其保守势力却骄横封闭地拒绝 IB 作为世界精神马背的良心；与之相对，部分社会若全盘排斥国际课程，则会陷入“把洗澡水和孩子一起倒了”的缘木求鱼困境。

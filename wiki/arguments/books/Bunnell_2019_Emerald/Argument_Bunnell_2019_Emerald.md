@@ -36,7 +36,7 @@ related_persons:
   - "[[Tristan Bunnell]]"
 status: draft
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ## 全书定位
@@ -57,9 +57,10 @@ updated: 2026-12-14
 页码以当前 PDF 页面上显示的数字为准。每章 TXT 标出同一套页码。
 
 > [!textbook-overview] 章节导航
-> | 章节 | 阅读线索 | 本地文件 |
+> | 章节 | 内容概要 | 主要关联条目 |
 > |---|---|---|
-> | 第 1 章 · A Projected Decade of Unprecedented Growth（pp.8–50） | 界定研究对象，说明 2017 至 2027 年的增长预测及其依据。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch01_GrowthProjections.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch01_GrowthProjections.txt) |
+> | 章节 | 阅读线索 | 本地文件 |
+> | [[Argument_Bunnell_2019_Emerald_Ch01\|第 1 章 · A Projected Decade of Unprecedented Growth（pp.8–50）]] | 界定 [[Globalised English Medium of Instruction Schools\|GEMIS]] 与 [[Global Middle Class\|GMC]]，梳理 2000–2027 年增长预测、后理想主义转向及 [[Dual-Guarantees Thesis\|双重保障论题]]。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch01_GrowthProjections.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch01_GrowthProjections.txt) |
 > | 第 2 章 · The Characteristics of the Emerging ‘New Era’（pp.51–74） | 讨论学校分类、地理分布和围绕学校正当性的争议。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch02_Characteristics.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch02_Characteristics.txt) |
 > | 第 3 章 · The Demand-side Factors Driving Growth（pp.75–94） | 考察家庭[[School Choice\|择校]]如何与升学、身份区分和资本积累相连。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch03_Demand.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch03_Demand.txt) |
 > | 第 4 章 · The Supply-side Factors Driving Growth（pp.95–113） | 考察学校运营商如何借助私募股权等资金扩大办学规模。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch04_Supply.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch04_Supply.txt) |

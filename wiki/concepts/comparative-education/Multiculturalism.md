@@ -8,7 +8,7 @@ aliases:
 summary: "承认并尊重不同族群、语言与文化群体平等价值与独特性的社会理念与教育取向；在国际课程实践中通过多语言政策与跨文明历史设计落地，但在美国引发保守派同化论抵制，在非西方语境则面临西方单一哲学根基的智识殖民质疑。"
 type: concept
 domain: "comparative-education"
-related_count: 27
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Homophily]]"
   - "[[Student Attitude]]"
   - "[[Pluriverse]]"
+  - "[[Culture War]]"
   - "[[Incommensurability]]"
   - "[[Cultural Essentialism]]"
   - "[[Intercultural Education]]"
@@ -43,6 +44,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Milton Bennett]]"
   - "[[Samuel P. Huntington]]"
   - "[[Ian Hill]]"
 related_facts:
@@ -64,7 +66,7 @@ updated: 2026-12-15
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 立足文化平等与尊重差异，推动学习者跨越单一文化边界，以开放[[Student Attitude|态度]]理解并接纳[[Pluriverse|多元世界]]观。
-> - **用途** 帮助研究者分析跨国课程的语言与历史设计，并诊断国内文化战争中同化论与多元论、以及全球格局中西方中心论与非西方本土诉求之间的双重张力。
+> - **用途** 帮助研究者分析跨国课程的语言与历史设计，并诊断国内[[Culture War|文化战争]]中同化论与多元论、以及全球格局中西方中心论与非西方本土诉求之间的双重张力。
 > - **边界** 区别于强制消除差异的同化主义，也不同于夸大文化隔绝与[[Incommensurability|不可通约性]]的[[Cultural Essentialism|文化本质主义]]。
 
 > [!boundary]- 概念边界
@@ -94,7 +96,7 @@ updated: 2026-12-15
 > **心理阶段与政治动员的叠加** 当学校课程倡导多元文化与种族平等并挑战单一主流历史叙事时，处于民族中心主义阶段或怀有身份衰落焦虑的群体容易将其视为对国家凝聚力的威胁。
 
 > [!claim] [[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
-> **跨文化敏感性分化与美国新保守派身份焦虑** 依据米尔顿·贝内特（Milton Bennett）提出的[[Developmental Model of Intercultural Sensitivity|跨文化敏感性发展模型]]（Developmental Model of Intercultural Sensitivity，DMIS）（Bennett, 1993），美国保守主义者尤其是白人至上主义者多停留在否认或防守阶段，拒绝承认文化差异并对异文化抱持敌意，主张少数族裔应被同化。在思想脉络上，20 世纪 80 年代以来的美国新保守主义持续警惕多元文化主义：阿瑟·施勒辛格（Arthur Schlesinger Jr.）在《美国的分裂》（1991/1994）中指责狂热的多元文化主义制造偏见与群体对抗，主张公共教育应强化与固化民族身份；[[Samuel P. Huntington|塞缪尔·亨廷顿]]（Samuel P. Huntington）在《我们是谁》（2004/2005）中警告多元文化主义与双语主义正侵蚀盎格鲁新教核心文化。此类身份焦虑在 2020 年后进一步演变为针对[[Critical Race Theory|批判种族理论]]（Critical Race Theory，CRT）和[[Diversity Courses|多元文化课程]]的 26 州立法禁限浪潮。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 104, 107, 109)]]
+> **跨文化敏感性分化与美国新保守派身份焦虑** 依据[[Milton Bennett|米尔顿·贝内特]]（Milton Bennett）提出的[[Developmental Model of Intercultural Sensitivity|跨文化敏感性发展模型]]（Developmental Model of Intercultural Sensitivity，DMIS）（Bennett, 1993），美国保守主义者尤其是白人至上主义者多停留在否认或防守阶段，拒绝承认文化差异并对异文化抱持敌意，主张少数族裔应被同化。在思想脉络上，20 世纪 80 年代以来的美国新保守主义持续警惕多元文化主义：阿瑟·施勒辛格（Arthur Schlesinger Jr.）在《美国的分裂》（1991/1994）中指责狂热的多元文化主义制造偏见与群体对抗，主张公共教育应强化与固化民族身份；[[Samuel P. Huntington|塞缪尔·亨廷顿]]（Samuel P. Huntington）在《我们是谁》（2004/2005）中警告多元文化主义与双语主义正侵蚀盎格鲁新教核心文化。此类身份焦虑在 2020 年后进一步演变为针对[[Critical Race Theory|批判种族理论]]（Critical Race Theory，CRT）和[[Diversity Courses|多元文化课程]]的 26 州立法禁限浪潮。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 104, 107, 109)]]
 
 ---
 

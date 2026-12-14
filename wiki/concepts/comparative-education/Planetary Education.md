@@ -9,7 +9,7 @@ aliases:
 summary: "以将地球视为休戚与共的整体为前提的国际教育理念与课程主题，强调所有人类全球化流动均发生在同一星球之上，通过跨学科课程应对气候变迁、能源危机与生物多样性丧失，追求环境、社会与道德三重可持续性及生态正义。"
 type: concept
 domain: "comparative-education"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -20,6 +20,7 @@ tags:
   - theme/global-citizenship
 related_concepts:
   - "[[International-mindedness]]"
+  - "[[Ecological Justice]]"
   - "[[Paradigm]]"
   - "[[Nationalism]]"
   - "[[Sustainability Education]]"
@@ -43,6 +44,7 @@ related_facts:
   - "[[UNESCO]]"
   - "[[IB Primary Years Programme]]"
   - "[[IB Middle Years Programme]]"
+  - "[[Reimagining Our Futures Together]]"
   - "[[Earth Charter]]"
 related_arguments:
   - "[[Argument_Peng_2023_TJE]]"
@@ -59,7 +61,7 @@ updated: 2026-12-15
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以人类共居单一星球的生态依存关系为起点，将生态危机转化为超越民族国家边界的共同伦理承诺与行动能力。
-> - **用途** 构成[[International-mindedness|国际情怀]]课程设计的关键主题，并支撑[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）推动全球教育向生态正义[[Paradigm|范式]]转型。
+> - **用途** 构成[[International-mindedness|国际情怀]]课程设计的关键主题，并支撑[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）推动全球教育向[[Ecological Justice|生态正义]][[Paradigm|范式]]转型。
 > - **边界** 区别于仅关注绿色技能供给与碳减排技术的工具性环保训练，同时在民族国家语境中易与经济[[Nationalism|民族主义]]及反环保主义立场发生摩擦。
 
 > [!boundary]- 概念边界
@@ -88,7 +90,7 @@ updated: 2026-12-15
 > **超越人类中心与国家边界** 当全球生态危机与和平危机交织时，单靠民族国家内部视野难以回应跨国气候与生物多样性挑战，亟需以星球整体意识重构教育目标。
 
 > [!claim] [[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
-> **从 IB 共享地球到 UNESCO 生态正义共识** 在 IB 2013 年界定的国际情怀框架中，“共享地球”与“承认共同的人性”“为世界和平与发展作贡献”并列为三大核心主题（Singh & Qi, 2013）。在更宏大的全球教育政策层面，UNESCO 2050 教育宣言《学会与世界共生：为了未来生存的教育》大力呼吁教育范式的生态正义转向，并于 2021 年底在《一起重新构想我们的未来：为教育打造新的社会契约》中将生态正义提升到与社会正义、经济正义并列的全球教育共同目标。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 106, 109)]]
+> **从 IB 共享地球到 UNESCO 生态正义共识** 在 IB 2013 年界定的国际情怀框架中，“共享地球”与“承认共同的人性”“为世界和平与发展作贡献”并列为三大核心主题（Singh & Qi, 2013）。在更宏大的全球教育政策层面，UNESCO 2050 教育宣言《学会与世界共生：为了未来生存的教育》大力呼吁教育范式的生态正义转向，并于 2021 年底在《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》中将生态正义提升到与社会正义、经济正义并列的全球教育共同目标。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 106, 109)]]
 
 ---
 

@@ -80,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -193,6 +193,7 @@ updated: 2026-12-14
 > - **1964–2005 年 — 规模扩张与生源本土化** 全球国际学校从 1964 年约 50 所增至 2005 年 3,000 余所（学生超 200 万人）；创始国侨民学生占比由 70% 降至 30%，大量本地富裕家庭将国际学校视作通往西方名校的通道。面对高度多样化，迈克尔·马修斯（Michael Matthews）提出以意识形态型—市场型连续谱定位国际学校，分别以 UWC 及欧洲国际学校联合会议（European Council of International Schools, ECIS）、剑桥大学国际考试委员会（Cambridge International Examinations, CIE）为代表（Matthews, 1989）；[[Ian Hill|伊恩·希尔]]（Ian Hills）将范围扩展为四类[[International-mindedness|具国际心灵的学校]]（internationally-minded schools）（Hills, 2000），香港中产专业阶层的涌入也反映出国际学校向实用化小社会的转型（Yamato, 2003）。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 22–25)]]; [[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 > - **2000 年代中叶 — 跨国财团连锁化与全球精英再生产** [[GEMS Education|GEMS]]、[[Nord Anglia Education|诺德安达]]等[[Transnational Education|跨国教育]]公司推动连锁化扩张，国际学校演化为兼具商业营利与国家政策咨询功能的跨国节点。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 343–344)]]
 > - **2000 年代至今 — [[Developmental State|发展型国家]]规制与公私混合治理** 新加坡等国通过 50% 公民配额、强制双语教育与[[National Education|国民教育]]大纲，开创了国家调控型特许国际学校治理[[Paradigm|范式]]。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 67–68)]]
+- **2006–2019 年 — 后理想主义模式、2014 年新纪元分水岭与 GEMIS 重构** 2006 年以来非认证、营利性及面向本地生源的商业办学成为主流；2014 年诺德安达纽交所上市、巴林主权财富基金参股 GEMS 与印尼第 31/2014 号法令强制更名标志着“新纪元”确立，促使学者以[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（GEMIS）取代边界模糊的“国际学校”统称。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 9, 37–43)]]
 
 ---
 
@@ -231,6 +232,7 @@ updated: 2026-12-14
 > | [[Argument_Slethaug_2010_InternationalEducation\|Slethaug (2010, pp. 24–25)]] | 香港[[English Schools Foundation Hong Kong\|英基学校协会]]（ESF） | 本地华人学生占比 | 40%–50% | 反映大型外籍办学体系中本土生源的渗透 |
 > | [[Argument_Beech_2009_GlobalGarden\|Beech (2009b, p. 344)]] | 2000 年代中叶跨国集团运营 | [[GEMS Education\|GEMS]] 集团办学网络 | 在 7 个国家（阿联酋、英国、印度、卡塔尔、德国、利比亚、约旦）运营逾 65 所学校 | 展现跨国商业资本连锁办学与政府咨询中介双重功能 |
 > | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 2010 年 3 月全球国际学校规模 | 学校总数、覆盖国家与学生体量 | 全球 236 个国家和地区共 5,600 所国际学校、服务 260 万名儿童；预计 2020 年增至 15,000 所；GEMS 目标 2020 年达 5,000 所 | 引用 ISC Research 与媒体预测数据，反映商业化扩张趋势与跨国连锁野心 |
+| [[Argument_Bunnell_2019_Emerald_Ch01\|Bunnell (2019, Ch. 1, pp. 23–26)]] | 2000–2027 年全球 GEMIS 规模与预测（ISC Research） | 学校、学生、师资、学费、区域与课程分布 | 2000–2017 年学校增 245%、学生增 385%、学费增 778%；2017 年 12 月 9,215 所中亚洲占 5,344 所，英国课程 3,553 所超 IBDP（1,513 所）；预测 2027 年达 16,600 所、1,040 万人、92.9 万员工、820 亿美元学费 | 商业机构口径覆盖非高端及国家输出课程校；2022–2027 年为预测值 |
 
 ---
 
@@ -243,8 +245,11 @@ updated: 2026-12-14
 > | [[Policy Brokerage\|政策中介]] | 概念 | 跨国教育财团依托智囊团向主权政府提供咨询并介入政策借用的角色。 |
 > | [[State Educational Sovereignty\|国家教育主权]] | 概念 | 发展型国家通过公民配额与国民教育规范对国际学校施加的规制边界。 |
 > | [[Internationalism\|国际主义]] | 概念 | 驱动早期国际学校设立、并在全球化下从意识形态型向市场型位移的思想渊源。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
+> | [[Globalised English Medium of Instruction Schools\|全球化英语授课学校]] | 概念 | 邦内尔用以替代界限模糊的传统国际学校称谓、涵盖后理想主义英语授课学校谱系的上位概念。 |
+> | [[Global Middle Class\|全球中产阶级]] | 概念 | 构成“新纪元”国际学校八成以上本地生源、追求社会区分与资本积累的新兴消费阶层。 |
 > | [[Developmental State\|发展型国家]] | 理论 | 解释新加坡等东亚国家将国际学校纳入国家人才战略的宏观治理理论。 |
 > | [[Institutional Logics\|制度逻辑]] | 理论 | 解释国际学校在商业营利、跨国理解与国家认同之间的多重制度张力。 |
+> | [[Dual-Guarantees Thesis\|双重保障论题]] | 理论 | 从供需两侧资本积累“保障”预期解释 2017 至 2027 年国际学校翻倍扩张的理论模型。 |
 > | [[Alec Peterson\|亚历克斯·皮特森]] | 人物 | [[Founding of the International Baccalaureate\|国际文凭创立]]者，记录日内瓦国际学校向共同资格转型的关键实践者。 |
 > | [[Jason Beech\|杰森·比奇]] | 人物 | 揭示跨国教育财团商业扩张与政策咨询中介角色的比较教育学者。 |
 > | [[International School of Geneva\|日内瓦国际学校]] | 事实 | 1924 年创立的先锋多国国际学校，国际文凭课程的直接孵化基地。 |
@@ -263,3 +268,4 @@ updated: 2026-12-14
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 阐述新加坡双语教育规划与英语[[Language-of-State|国家语言]]地位对国际涉外人才吸引及本土学校涉外延伸的宏观支撑。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 追溯国际文凭在日内瓦国际学校孵化及早期盎格鲁-撒克逊私立国际学校抵制政府监督的历史背景。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 梳理国际学校自 1866 年以来的国际主义渊源，并以意识形态型—市场型连续谱及具国际心灵的学校刻画其全球化转型。
+- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 提出 GEMIS 概念与后理想主义模式，借双重保障论题解释 2017 至 2027 年翻倍扩张预期及新纪元正当性危机（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]）。

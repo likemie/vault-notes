@@ -280,7 +280,7 @@ updated: 2026-12-15
 > | [Elsevier](https://www.elsevier.com) | 科学、技术、医学文献，含 ScienceDirect 全文平台 |
 > | [Wiley](https://onlinelibrary.wiley.com) | 多学科期刊与在线图书，含 Cochrane Library |
 > | [JSTOR](https://www.jstor.org) | 人文社科回溯期刊全文库，含艺术、历史、教育等领域 |
-> | [Sage](https://sage.cnpereading.com/) | 社会科学与教育学期刊，研究方法丛书 |
+> | [Sage](https://sage.cnpereading.com/) | 社会科学与教育学期刊，研究方法丛书；[中文版（易阅通）](https://www.cnpereading.com/) |
 > | [Taylor & Francis](https://taylorfrancis.com) | 教育、社科等人文领域期刊平台 |
 > | [Emerald](https://www.emeraldinsight.com) | 管理学、教育、图书馆学等期刊 |
 

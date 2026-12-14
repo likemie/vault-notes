@@ -1028,6 +1028,16 @@
     ]
   },
   {
+    "title": "Ecological Justice",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Ecological Justice.md",
+    "aliases": [
+      "生态正义",
+      "环境正义",
+      "Environmental Justice"
+    ]
+  },
+  {
     "title": "Educated Identity",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Educated Identity.md",
@@ -1368,6 +1378,16 @@
     "aliases": [
       "全球/地方二元对立",
       "global/local binary"
+    ]
+  },
+  {
+    "title": "Globalised English Medium of Instruction Schools",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Globalised English Medium of Instruction Schools.md",
+    "aliases": [
+      "GEMIS",
+      "全球化英语授课学校",
+      "全球英语授课学校"
     ]
   },
   {
@@ -6557,6 +6577,16 @@
     ]
   },
   {
+    "title": "Intellectual Equality",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Intellectual Equality.md",
+    "aliases": [
+      "智识平等主义",
+      "智识平等",
+      "智力平等"
+    ]
+  },
+  {
     "title": "Intellectual Intuition",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Intellectual Intuition.md",
@@ -7823,6 +7853,16 @@
     ]
   },
   {
+    "title": "World Spirit",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/World Spirit.md",
+    "aliases": [
+      "世界精神",
+      "Weltgeist",
+      "World-soul"
+    ]
+  },
+  {
     "title": "21st Century Skills and Competencies Discourse",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/21st Century Skills and Competencies Discourse.md",
@@ -8631,6 +8671,16 @@
       "high stakes assessment",
       "高风险评估",
       "高利害评估"
+    ]
+  },
+  {
+    "title": "Homeschooling",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Homeschooling.md",
+    "aliases": [
+      "在家上学",
+      "家庭学校教育",
+      "家庭教育替代模式"
     ]
   },
   {
@@ -22601,6 +22651,17 @@
     ]
   },
   {
+    "title": "Global Middle Class",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Global Middle Class.md",
+    "aliases": [
+      "GMC",
+      "全球中产阶级",
+      "全球化中产阶级",
+      "Globalised Middle Class"
+    ]
+  },
+  {
     "title": "Goal-Controlled Mode",
     "type": "concept",
     "path": "wiki/concepts/sociology-of-education/Goal-Controlled Mode.md",
@@ -25368,6 +25429,16 @@
       "全球与地方辩证法",
       "全球化与本土实践的辩证法",
       "Dialectic of the Global and Local"
+    ]
+  },
+  {
+    "title": "Dual-Guarantees Thesis",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/Dual-Guarantees Thesis.md",
+    "aliases": [
+      "双重保障论题",
+      "双重保障模型",
+      "Dual-Guarantees Model"
     ]
   },
   {
@@ -41283,6 +41354,18 @@
     ]
   },
   {
+    "title": "Howard Gardner",
+    "type": "person",
+    "path": "wiki/persons/us/Howard Gardner.md",
+    "aliases": [
+      "霍华德·加德纳",
+      "霍华德·厄尔·加德纳",
+      "加德纳",
+      "Howard Earl Gardner",
+      "Gardner, H."
+    ]
+  },
+  {
     "title": "Hsu Cho-Yun",
     "type": "person",
     "path": "wiki/persons/us/Hsu Cho-Yun.md",
@@ -41550,6 +41633,18 @@
       "珍妮·M·斯图伯",
       "Jenny M. Stuber",
       "J. M. Stuber"
+    ]
+  },
+  {
+    "title": "Jerome Bruner",
+    "type": "person",
+    "path": "wiki/persons/us/Jerome Bruner.md",
+    "aliases": [
+      "杰罗姆·布鲁纳",
+      "杰罗姆·西摩·布鲁纳",
+      "布鲁纳",
+      "Jerome Seymour Bruner",
+      "Bruner, J."
     ]
   },
   {
@@ -42160,6 +42255,17 @@
       "迈克尔·W·阿普尔",
       "阿普尔",
       "Apple, M. W."
+    ]
+  },
+  {
+    "title": "Milton Bennett",
+    "type": "person",
+    "path": "wiki/persons/us/Milton Bennett.md",
+    "aliases": [
+      "米尔顿·贝内特",
+      "米尔顿·J·贝内特",
+      "Milton J. Bennett",
+      "Bennett, M."
     ]
   },
   {
@@ -49144,6 +49250,18 @@
       "减贫战略规划",
       "PRSPs",
       "PRSP"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Reimagining Our Futures Together",
+    "type": "fact",
+    "path": "wiki/facts/global/Reimagining Our Futures Together.md",
+    "aliases": [
+      "一起重新构想我们的未来：为教育打造新的社会契约",
+      "一起重新构想我们的未来",
+      "Reimagining our futures together: A new social contract for education",
+      "UNESCO 2021 未来教育报告"
     ],
     "subtype": "policy"
   },
@@ -59026,6 +59144,11 @@
     "title": "Argument_Bunnell_2019_Emerald",
     "type": "argument",
     "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald.md"
+  },
+  {
+    "title": "Argument_Bunnell_2019_Emerald_Ch01",
+    "type": "argument",
+    "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
   },
   {
     "title": "Argument_Cheng_2026_KeJiChuangXin",
