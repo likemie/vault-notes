@@ -44130,6 +44130,17 @@
     "subtype": "program"
   },
   {
+    "title": "Prueba de Selección Universitaria",
+    "type": "fact",
+    "path": "wiki/facts/chile/Prueba de Selección Universitaria.md",
+    "aliases": [
+      "PSU",
+      "智利大学入学选拔考试",
+      "Prueba de Seleccion Universitaria"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "SIMCE",
     "type": "fact",
     "path": "wiki/facts/chile/SIMCE.md",
@@ -52451,6 +52462,17 @@
       "Prueba de Conocimientos y Destrezas Indispensables",
       "Madrid CDI Test",
       "Prueba CDI Madrid"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Pruebas de Acceso a la Universidad",
+    "type": "fact",
+    "path": "wiki/facts/spain/Pruebas de Acceso a la Universidad.md",
+    "aliases": [
+      "PAU",
+      "西班牙大学入学考试",
+      "Pruebas de acceso a la universidad Española"
     ],
     "subtype": "program"
   },

@@ -176,7 +176,7 @@ issuing_organization: ""
 > - **工会与协会博弈** 传统上属于政治左翼、长期抵制 1980–1990 年代[[Neoliberalism|新自由主义]]教育政策的教师工会（Fischer-Bollin, 2009）联合公立学校教师（如布宜诺斯艾利斯第 19 校）反对 DP 认证，认为这会优待本已享有特权的家庭；而新近活跃的拉普拉塔河国际文凭学校协会（Asociación de Colegios del Bachillerato Internacional del Río de la Plata, ACBIRP）主要代表精英私立学校，与民粹主义政府的平等主义意识形态形成正面冲突，缺乏强有力的新自由主义政策网络支持使认证最终落空。
 
 > [!case] 案例二　智利：市场化体制下 PSU 大学联盟的既得利益阻隔
-> - **招生机制** 智利公立资助大学依据两项指标录取学生：全国学业[[Achievement and Aptitude Tests|成就测验]]（Prueba de Selección Universitaria, PSU，占权重 70% 至 90%）和高中成绩（占 10% 至 30%）（Beech & Barrenechea, 2011），DP 未获承认。
+> - **招生机制** 智利公立资助大学依据两项指标录取学生：全国[[Achievement and Aptitude Tests|成就测验]]，即[[Prueba de Selección Universitaria|智利大学入学选拔考试（Prueba de Selección Universitaria, PSU）]]（占权重 70% 至 90%）和高中成绩（占 10% 至 30%）（Beech & Barrenechea, 2011），DP 未获承认。
 > - **统考商业联盟** 尽管智利自 1980 年代推行教育凭单制（Verger et al., 2016）使得反新自由主义政治阻力较弱，但编制与管理 PSU 考试的大学联盟同时运营利润丰厚的 PSU 备考培训课程，因巨大经济利益而拒绝以其他招生标准替代现有考试。
 > - **地方反击策略** 以私立学校校长为主的智利 IB 学校协会持续向教育当局施压，并邀请 IBO 高层官员访问智利，同时计划开展 PSU 与 DP 的实证对比调查，试图以数据说服政府与大学当局。
 
@@ -198,7 +198,7 @@ issuing_organization: ""
 > [!case] 案例三　西班牙：多层级推诿、营利性学校网络推动与 PAU 分数换算困境
 > - **混合体制背景** 1983 年西班牙将大学资助与管理权下放至自治区，但高等教育入学政策仍由中央大学委员会统一协调（Mora, 1996）；当地大学本科辍学率高达约 40%（Lassibille & Navarro Gómez, 2008）。
 > - **谈判推诿与联盟拓展** 西班牙 IB 学校协会（Spanish Association of IB schools, ACBIE）起初与中央教育部谈判，部委官员以无暇处理国际协议为由，将校长们推向各自治区教育秘书处；IB 网络在马德里自治区取得部分成功，促使地方政府资助公立学校的 IB 额外开支；同时，一家在西班牙和拉美运营国际 IB 高中的私营跨国教育集团总裁也在省区和国家层面积极推动。
-> - **2010 年法令后的实质困境** 2010 年 5 月中央政府终于颁布[[2010 Spanish Decree on International Baccalaureate University Admission|2010 年 5 月法令（BOE-A-2010-7253）]]允许学生仅凭 DP 申请大学；然而，由于大学招生办公室对 IB 成绩与西班牙国家分数的换算标准被认为对 IB 学生不利，绝大多数西班牙 IB 学生仍被学校建议同时修读两套课程并参加西班牙大学入学考试（Pruebas de Acceso a la Universidad, PAU），以保障进入竞争激烈的心仪专业，中央与高校层面的分数换算谈判仍在持续（马德里第 23 公立学校 IB 协调员）。
+> - **2010 年法令后的实质困境** 2010 年 5 月中央政府终于颁布[[2010 Spanish Decree on International Baccalaureate University Admission|2010 年 5 月法令（BOE-A-2010-7253）]]允许学生仅凭 DP 申请大学；然而，由于大学招生办公室对 IB 成绩与西班牙国家分数的换算标准被认为对 IB 学生不利，绝大多数西班牙 IB 学生仍被学校建议同时修读两套课程并参加[[Pruebas de Acceso a la Universidad|西班牙大学入学考试（Pruebas de Acceso a la Universidad, PAU）]]，以保障进入竞争激烈的心仪专业，中央与高校层面的分数换算谈判仍在持续（马德里第 23 公立学校 IB 协调员）。
 
 ---
 

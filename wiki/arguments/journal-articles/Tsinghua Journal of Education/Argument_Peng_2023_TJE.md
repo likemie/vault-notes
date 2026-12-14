@@ -1,6 +1,4 @@
 ---
-title: Argument_Peng_2023_TJE
-argument_display_title: "世界精神的马背：为什么国际文凭课程会在美国引发争议"
 summary: "考察国际文凭课程在美国公立教育高速扩张中屡遭反美与违宪指控的成因，从政治意识形态与课程哲学双重视角剖析中产地位焦虑、古典保守主义四重攻势与批判性思维、国际情怀及多元文化特质之间的冲突，主张以国际教育作为驮负世界精神的载体与民族国家教育形成建设性互动"
 type: argument
 authors:
@@ -101,6 +99,14 @@ created: 2026-12-14
 updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
+title: "Argument_Peng_2023_TJE"
+argument_key: "Argument_Peng_2023_TJE"
+argument_display_title: "世界精神的马背：为什么国际文凭课程会在美国引发争议"
+argument_kind: "journal-article"
+argument_related_count: 64
+argument_related_level: 6
+argument_related_stars: "💎💎"
+argument_related_color: "#fecdd3"
 journal: "Tsinghua Journal of Education"
 book_title: ""
 publication_place: ""

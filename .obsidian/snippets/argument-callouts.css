@@ -19053,11 +19053,17 @@ body .callout.callout.callout[data-callout="interdependence"]:not(:has(> .callou
 }
 
 body .callout.callout.callout:is([data-callout="proc"], [data-callout="chain-link"], [data-callout="phase"]) > .callout-content > :is(ol, ul) { position: relative; padding: .2rem 0 0 !important; margin: 0 !important; list-style: none !important; }
+body .callout.callout.callout[data-callout="proc"] > .callout-content > :is(ol, ul) { counter-reset: proc-n; }
+body .callout.callout.callout[data-callout="chain-link"] > .callout-content > :is(ol, ul) { counter-reset: chain-n; }
+body .callout.callout.callout[data-callout="phase"] > .callout-content > :is(ol, ul) { counter-reset: phase-item; }
 body .callout.callout.callout:is([data-callout="proc"], [data-callout="chain-link"], [data-callout="phase"]) > .callout-content > :is(ol, ul)::before { display: none !important; }
 body .callout.callout.callout:is([data-callout="proc"], [data-callout="chain-link"], [data-callout="phase"]) > .callout-content > :is(ol, ul) > li {
   position: relative !important; list-style: none !important;
   margin: 0 !important; padding: 0 0 1.35rem 2.75rem !important; min-height: 2.2rem;
 }
+body .callout.callout.callout[data-callout="proc"] > .callout-content > :is(ol, ul) > li { counter-increment: proc-n; }
+body .callout.callout.callout[data-callout="chain-link"] > .callout-content > :is(ol, ul) > li { counter-increment: chain-n; }
+body .callout.callout.callout[data-callout="phase"] > .callout-content > :is(ol, ul) > li { counter-increment: phase-item; }
 body .callout.callout.callout:is([data-callout="proc"], [data-callout="chain-link"], [data-callout="phase"]) > .callout-content > :is(ol, ul) > li:last-child { padding-bottom: .1rem !important; }
 body .callout.callout.callout:is([data-callout="proc"], [data-callout="chain-link"], [data-callout="phase"]) > .callout-content > :is(ol, ul) > li::marker { content: none; }
 body .callout.callout.callout:is([data-callout="proc"], [data-callout="chain-link"], [data-callout="phase"]) > .callout-content > :is(ol, ul) > li > .list-bullet { display: none !important; }
@@ -19071,6 +19077,8 @@ body .callout.callout.callout:is([data-callout="proc"], [data-callout="chain-lin
   font-family: var(--ac-mono); font-size: .74rem !important; font-weight: 700 !important; line-height: 1 !important;
   z-index: 2;
 }
+body .callout.callout.callout[data-callout="proc"] > .callout-content > :is(ol, ul) > li::before { content: counter(proc-n) !important; }
+body .callout.callout.callout[data-callout="chain-link"] > .callout-content > :is(ol, ul) > li::before { content: counter(chain-n) !important; }
 /* 连接线 + 向下箭头（最后一步没有） */
 body .callout.callout.callout:is([data-callout="proc"], [data-callout="chain-link"], [data-callout="phase"]) > .callout-content > :is(ol, ul) > li::after {
   content: "" !important; display: block !important; position: absolute !important;
@@ -23780,8 +23788,8 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   background:color-mix(in srgb,var(--pa-accent) 13%,var(--ac-paper)) !important;
   font:650 .9em/1.6 var(--ac-sans) !important;
 }
-html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="lessons"] > .callout-content > ul { counter-reset:policy-lesson; }
-:is(html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="lessons"], html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="pathways"]) > .callout-content > ul > li {
+html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="lessons"] > .callout-content > :is(ul, ol) { counter-reset:policy-lesson; }
+:is(html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="lessons"], html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="pathways"]) > .callout-content > :is(ul, ol) > li {
   padding-inline-start:2.65rem !important;
 
   &::before {
@@ -23798,11 +23806,11 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
     transform:none !important;
   }
 }
-html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="lessons"] > .callout-content > ul > li {
+html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="lessons"] > .callout-content > :is(ul, ol) > li {
   counter-increment:policy-lesson;
   &::before { content:counter(policy-lesson, decimal-leading-zero) !important; }
 }
-html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="pathways"] > .callout-content > ul > li::before { content:"↗" !important; }
+html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="pathways"] > .callout-content > :is(ul, ol) > li::before { content:"↗" !important; }
 html body .callout.callout.callout.callout.callout.callout.callout.callout:is([data-callout="framework"], [data-callout="lessons"], [data-callout="policy-design"], [data-callout="pathways"]) > .callout-content > ol {
   & > li {
     display:list-item !important;
