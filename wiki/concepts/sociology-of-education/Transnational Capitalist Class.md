@@ -46,7 +46,7 @@ updated: 2026-12-14
 ---
 
 > [!def] Transnational Capitalist Class
-> 跨国资本家阶级（Transnational Capitalist Class，TCC）由莱斯利·斯克莱尔（Leslie Sklair）提出，指在全球化进程中形成、具有外向型[[Global Perspectives|全球视野]]与共同生活方式的跨国精英阶层。该群体在高等教育选择以及奢侈商品与高端服务（包括[[International Baccalaureate|国际文凭]]等[[International Education|国际教育]]产品）的消费模式上高度趋同，并着力将自身呈现为“世界公民”；当其成员的经济利益在全球范围内日益联结时，这一群体可能从分散行动的[[Class Consciousness|自在阶级]]转化为具有共同意识的全球自为阶级（Sklair, 2000）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> 跨国资本家阶级（Transnational Capitalist Class，TCC）由莱斯利·斯克莱尔（Leslie Sklair）提出，指在全球化进程中形成、具有外向型[[Global Perspectives|全球视野]]与共同生活方式的跨国精英阶层。该群体在高等教育选择以及奢侈商品与高端服务（包括[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）等[[International Education|国际教育]]产品）的消费模式上高度趋同，并着力将自身呈现为世界公民；当其成员的经济利益在全球范围内日益联结时，这一群体可能从分散行动的[[Class Consciousness|自在阶级]]转化为具有共同意识的全球自为阶级（Sklair, 2000）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 该概念界定依托全球资本流动与跨国生活方式形成的新型精英阶层，强调其视野取向、教育消费与身份建构的跨国[[Homophily|同质性]]。
@@ -54,7 +54,7 @@ updated: 2026-12-14
 > - **边界** 跨国资本家阶级聚焦经济利益、生活方式与全球精英阶层位置，有别于侧重跨文化成长与情感发展特征的[[Third Culture Kids|第三文化孩子]]（Third Culture Kids，TCKs）。
 
 > [!boundary]- 概念边界
-> - 有别于 **[[Third Culture Kids|第三文化孩子]]** 第三文化孩子或“全球游牧民”侧重跨国[[Migrant Children|流动儿童]]的共同背景与情感发展特征；跨国资本家阶级则从政治经济学与阶层消费视角界定全球精英群体。
+> - 有别于 **[[Third Culture Kids|第三文化孩子]]** 第三文化孩子或全球游牧民侧重跨国[[Migrant Children|流动儿童]]的共同背景与情感发展特征；跨国资本家阶级则从政治经济学与阶层消费视角界定全球精英群体。
 > - 有别于 **本土定向阶层** 该群体以面向全球的外向型视野替代面向地方的内向型视角，其教育投资与升学通道跨越单一民族国家边界。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---
@@ -62,7 +62,7 @@ updated: 2026-12-14
 > [!feature] 核心要素
 > - **外向型全球视野** 成员普遍持有面向全球的跨国视角，区别于局限于单一本土社会的内向型定位（Sklair, 2000）。
 > - **趋同的高端消费与教育路径** 成员共享相似的生活方式，尤其体现在高等教育路径选择以及对奢侈商品和高端服务的消费上，国际文凭等国际课程即构成其中一类标志性服务（Sklair, 2000）。
-> - **世界公民形象建构** 成员积极对外投射[[Global Citizenship|全球公民]]或“世界公民”的自我形象，将跨国流动性与[[Cosmopolitanism|世界主义]]修辞纳入身份资本（Sklair, 2000）。
+> - **世界公民形象建构** 成员积极对外投射[[Global Citizenship|全球公民]]或世界公民的自我形象，将跨国流动性与[[Cosmopolitanism|世界主义]]修辞纳入身份资本（Sklair, 2000）。
 > - **全球经济联结与意识触发** 随着成员的经济利益在全球层面深度交织，群体不再满足于分散行动，进而具备发展出[[Class Consciousness|阶级意识]]并整合成全球自为阶级的动力（Sklair, 2000）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---
