@@ -5,7 +5,7 @@ aliases:
 summary: "跨越单一国家教育边界组织人员、共同生活、课程、评价与资格承认的教育实践和制度。既包含以跨文化理解为目的的教育计划，也包含全球化推动的流动市场扩张，以及当代发展型国家依托地缘战略资助推进南南合作的新型治理形态。"
 type: concept
 domain: "higher-education"
-related_count: 81
+related_count: 85
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -53,10 +53,12 @@ related_concepts:
   - "[[Education Export]]"
   - "[[Quick and Dirty Evaluation]]"
   - "[[Quasi-market]]"
+  - "[[Competitiveness]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Education Internationalization]]"
   - "[[Global Education]]"
   - "[[Alienation]]"
+  - "[[Pragmatic Paradigm]]"
 related_theories:
   - "[[Developmental State]]"
   - "[[International Education Ideology Framework]]"
@@ -65,6 +67,7 @@ related_theories:
 related_methods: []
 related_persons:
   - "[[Robert Arnove]]"
+  - "[[Julie Chiu]]"
   - "[[Alec Peterson]]"
   - "[[Iveta Silova]]"
 related_facts:
@@ -101,6 +104,7 @@ related_arguments:
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Rust_2009_Reflections]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Peng_2023_TJE]]"
   - "[[Argument_Wu_2022_SFE]]"
 confidence: high
 status: active
@@ -215,7 +219,7 @@ updated: 2026-12-14
 > **批判课程与意识形态分析维度** 剥离作为中性手段的教育国际化活动与背后的深层价值目的，揭示国际教育成为多元权力与意识形态角逐的[[Champ|场域]]。
 
 > [!claim] [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
-> **四大意识形态的坐标分野与调色盘组合** 邱玉蟾综整批判视角的国际教育研究，区分作为中性过程的教育国际化与承载目的的国际教育，提出[[International Education Ideology Framework|国际教育意识形态坐标架构]]。在国家中心主义—非国家中心主义与差异—趋同双轴下，国际教育同时受[[Nationalism|民族主义]]（强化国家意识与利益）、[[Internationalism|国际主义]]（促进世界秩序与和平福祉，但正由理想转向市场务实）、[[Globalism|全球主义]]（服务经济竞争与市场化趋同）和[[Cosmopolitanism|世界主义]]（尊重文化差异与全球伦理）支配；不同政府、机构与教育者在不同情境下会调配出各异的意识形态组合。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **四大意识形态的坐标分野与调色盘组合** [[Julie Chiu|邱玉蟾]]综整批判视角的国际教育研究，区分作为中性过程的教育国际化与承载目的的国际教育，提出[[International Education Ideology Framework|国际教育意识形态坐标架构]]。在国家中心主义—非国家中心主义与差异—趋同双轴下，国际教育同时受[[Nationalism|民族主义]]（强化国家意识与利益）、[[Internationalism|国际主义]]（促进世界秩序与和平福祉，但正由理想转向市场务实）、[[Globalism|全球主义]]（服务经济竞争与市场化趋同）和[[Cosmopolitanism|世界主义]]（尊重文化差异与全球伦理）支配；不同政府、机构与教育者在不同情境下会调配出各异的意识形态组合。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
 
@@ -259,7 +263,7 @@ updated: 2026-12-14
 > > - **发展型国家地缘战略资助论（[[Argument_Woo_2023_HEP|Woo, 2023]]）** 将国际教育视作推动南南合作、输出治理经验与培育技术友好的战略工具，但面临经济补贴不可持续与合作国基层社会反弹的制度风险。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 689–694)]]
 >
 > > [!axis] 民族国家竞争工具 vs 世界精神与跨文化对话载体
-> > - **民族国家实用竞争与本土排斥** 美国等民族国家主要出于新自由主义经济竞争力与安全考量发展国际教育，同时本土保守势力以反美、违宪和美国例外为由抵制其世界公民与多元文化价值。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **民族国家实用竞争与本土排斥** 美国等民族国家主要出于新自由主义经济[[Competitiveness|竞争力]]与安全考量发展国际教育，同时本土保守势力以反美、违宪和美国例外为由抵制其世界公民与多元文化价值。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > > - **世界精神对话与在地更新立场** 面对全球和平与生态危机，以 IB 为代表的国际教育可充当驮负世界精神的马背，与儒家传统及国家课程形成在地互动，推动国民教育更新出世界维度。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 > [!warning|limits] 适用局限
@@ -334,4 +338,4 @@ updated: 2026-12-14
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合 CIES 建制口述史《[[Comparatively Speaking|相对而言]]》，揭示比较教育与国际教育在理论研究与发展援助咨询实务间的建制分裂，警示短期咨询中快餐式评估再生产不平等权力格局的风险（pp. 95–97, 100–101）。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 考察国际文凭课程五十余年如何调和国家认同、学术标准与精英普及三重张力，揭示国际教育向国家战略嵌入与去政治化工具主义的转向。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 区分中性教育国际化与国际教育目的，综整民族、国际、全球与世界主义并构建国际教育意识形态坐标架构。
-> - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 以美国反 IB 争议为例，剖析国际教育在民族国家实用主义竞争逻辑与世界精神对话使命之间的张力。
+> - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 以美国反 IB 争议为例，剖析国际教育在民族国家[[Pragmatic Paradigm|实用主义]]竞争逻辑与世界精神对话使命之间的张力。

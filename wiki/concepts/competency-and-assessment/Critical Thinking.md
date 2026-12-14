@@ -6,7 +6,7 @@ aliases:
 summary: "以理由权衡、有目的的反思判断和自我调节为核心，整合认知技能、思维倾向、领域知识与情境标准；在教育研究中用于设计教学、界定学习结果并检验课程与评估的构念效度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 131
+related_count: 135
 related_level: 13
 related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -70,6 +70,9 @@ related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[Competitiveness]]"
   - "[[Public Value]]"
+  - "[[Ways of Knowing]]"
+  - "[[Theory of Knowledge]]"
+  - "[[Falsification]]"
   - "[[Variable]]"
   - "[[Dependent Variable]]"
   - "[[Domain Specificity]]"
@@ -142,6 +145,7 @@ related_arguments:
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
   - "[[Argument_Lim_2015_CurricInq]]"
   - "[[Argument_Haubrock_2026_NHB]]"
+  - "[[Argument_Peng_2023_TJE]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Erdem_2026_SHE]]"
 related_instruments:
@@ -156,7 +160,7 @@ related_instruments:
 confidence: medium
 status: stable
 created: 2026-06-30
-updated: 2026-12-05
+updated: 2026-12-14
 ---
 
 > [!def] Critical Thinking
@@ -379,9 +383,9 @@ updated: 2026-12-05
 > > - **批判教育社会学与[[Public Value|公共价值]]捍卫者（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]; Kenway et al., 2006）** 抨击知识经济[[Social Imaginary|社会想象]]对批判思维的功利性剥离，呼吁恢复其对市场前提、意识形态霸权与社会正义的民主反思力量。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 446)]]
 >
 > > [!axis] 跨文化批判反思 vs 宗教信条与民族例外传统
-> > 争论集中于批判性思维对认知方式与文化预设的普遍检验是否会动摇宗教权威与本土历史叙事。
+> > 争论集中于批判性思维对[[Ways of Knowing|认知方式]]与文化预设的普遍检验是否会动摇宗教权威与本土历史叙事。
 > >
-> > - **进步主义与跨文化反思立场** 主张借由知识论等课程培养反思性与可证伪意识，消除教条主义、刻板印象与威权教育模式。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **进步主义与跨文化反思立场** 主张借由[[Theory of Knowledge|知识论]]等课程培养反思性与可[[Falsification|证伪]]意识，消除教条主义、刻板印象与威权教育模式。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > > - **美国保守主义防御立场** 批评将宗教信仰视为可能引发偏见的认知方式冲击犹太-基督教自然秩序，拒绝以批判视角审视美国自身的资源消耗与历史问题。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 > [!critique-method] 分类与测量风险

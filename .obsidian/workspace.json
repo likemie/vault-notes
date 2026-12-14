@@ -51,8 +51,19 @@
               "icon": "lucide-file",
               "title": "Argument_Resnik_2019_CSE"
             }
+          },
+          {
+            "id": "ae1c20e377d23f2d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -269,8 +280,9 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "84530f8744b308a7",
+  "active": "890fce0eb60e6027",
   "lastOpenFiles": [
+    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md",
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-001/result.json",
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-017/prompt.md",
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-017/batch-result.schema.json",
@@ -291,7 +303,6 @@
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-009/prompt.md",
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-009/batch-result.schema.json",
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-008/prompt.md",
-    "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-008/batch-result.schema.json",
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-007/prompt.md",
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-006/prompt.md",
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-005/prompt.md",
