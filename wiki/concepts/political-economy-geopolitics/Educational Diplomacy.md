@@ -85,7 +85,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -247,10 +247,10 @@ updated: 2026-12-13
 > | [[Educational Assistance Modalities]] | 概念 | 双边教育外交落地过程中组合采用的多维功能供给与项目交付形态。 |
 > | [[South-South Cooperation]] | 概念 | 新兴大国依托教育外交重塑全球南方规范认同与战略伙伴关系。 |
 > | [[Alumnus Effect]] | 概念 | 留学生归国后所产生的积极情感体验及其转化为准外交中介的传导机制。 |
+> | [[China Competence]] | 概念 | 德国依托高校中国中心与涉华交流构建的国别涉外能力载体，展现从教育外交向地缘防卫的演进。 |
 > | [[Forum on China-Africa Cooperation]] | 事实 | 推动中非双边教育外交机制化与三年期奖学金规划落地的核心多边平台。 |
 > | [[Confucius Institute]] | 事实 | 深度嵌入受纳国大学建制、行使语言培训与文化传播复合功能的涉外机构。 |
 > | [[Luban Workshop]] | 事实 | 伴随跨国产能合作出海、构建技能培训型教育外交支点的实体实训项目。 |
-| [[China Competence]] | 概念 | 德国依托高校中国中心与涉华交流构建的国别涉外能力载体，展现从教育外交向地缘防卫的演进。 |
 
 ---
 
@@ -262,3 +262,4 @@ updated: 2026-12-13
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 运用[[Critical Discourse Analysis|批判话语分析]]解构[[Belt and Road Education Action Plan|“一带一路”教育行动]]，揭示教育对外开放与奖学金输出背后的国家复兴战略意图与经济[[Hard Power|硬实力]]依附特征（pp. 679–694）。
 > - [[Argument_Yu_Xie_2025_JHE|余婧然和谢爱磊 (2025)]] — 梳理跨境高等教育中的地缘政治工具化现象，反思以国家利益为导向的[[Educational Soft Power|教育软实力]]竞赛，提倡超越国家中心主义的[[Knowledge Diplomacy|知识外交]]范式（pp. 10–12）。
 > - [[Argument_Luo_2026_IFDCK|Luo (2026)]] — 系统追踪德国十年涉华科教能力建设，揭示教育外交从早期的双边合作与认知培育向以科研安全、法律合规与去风险为主导的战略防卫属性转变。
+> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 考察加拿大联邦政府借助高等教育国际化在海外发展援助与国际文化关系中发挥外交软实力的实践，将其归入国际教育中的民族主义取向。

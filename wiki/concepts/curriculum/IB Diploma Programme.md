@@ -62,7 +62,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-01
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -145,3 +145,4 @@ Zemplén 进一步指出，TOK 的评估设计本身制造了三个相互嵌套�
 > - [[Argument_Cole_2015_AJE\|Cole et al. (2015)]] — 通过三阶段收敛式[[Mixed Methods Research\|混合方法研究]]，检验澳大利亚 DP 中 ToK 课程与[[Critical Thinking\|批判性思维]]技能发展的关系。
 > - [[Argument_Zemplen_2007_SciEduc\|Zemplén (2007)]] — 以 [[Theory of Knowledge\|TOK]] 课程为案例，揭示 DP 中批判性思维议程与科学教育议程之间的结构性冲突，指出 TOK 评估框架可能制造术语表演而非真正的批判性思维。
 > - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 梳理 DP 面对大学入学标准挤压的 1996 年跨学科改革、后续学术表现证据及 MYP/PYP/[[IB Career-related Programme|CP]] 的分流作用。
+> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 比较五国大学承认 DP 作为独立入学资格的谈判机制，说明集权体制考试壁垒与分权体制留存率转译对项目扩张的影响。

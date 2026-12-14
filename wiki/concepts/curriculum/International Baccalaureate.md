@@ -94,7 +94,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -308,6 +308,7 @@ updated: 2026-12-13
 > >
 > > - **IBO 官方立场** 主张意识形态中立，致力于培养超越国界的跨文化理解。
 > > - **Drake (2004) / [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]]** 要求以英语为主要载体，且大量课程设计预设了西方[[Epistemology|认识论]]模式，这种自上而下的引入本身就是一种带有意识形态色彩的西方化过程。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, p. 29)]]
+> > - **Van Oord (2007) / Taylor and Porath (2006)** 指出西方思想仍是课程的知识论基石，使其陷入迎合西方大学承认的实用主义与倡导多元文化的理想主义两难，并受内外部批评为过度单一化与西方化的非国家民族主义渗透。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!tension] 升学资格与[[Whole Person Education|全人教育]]的课程取向
 > - **大学选拔的压力** 学术专门化向高中课程下移，学校容易把高阶学术训练当作主要目标，辅助课程则为混班便利而沿用高级课程用途。
@@ -368,3 +369,4 @@ updated: 2026-12-13
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 提供了澳大利亚 IB 毕业生在[[Critical Thinking|批判性思维]]和学术成就上的大规模量化实证数据。
 > - [[Argument_Metli_2022_IJEdReform|Metli & Akış (2022)]] — 聚焦 [[IB Diploma Programme|IBDP]] 核心组件，说明[[Concurrency of Learning|并发学习]]如何把学科与 [[Theory of Knowledge|TOK]]、EE、[[Chinese Academy of Sciences|CAS]] 连接为整体学习经验。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 考察 IB 五十余年通过战略模糊、[[International-mindedness|国际情怀]]、分层项目与多元筹资应对三大张力的品牌化历程。
+> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 剖析 IB 从国际主义理想走向实用主义与市场化的两难，以及非国家机构中隐蔽的西方化与民族主义渗透。

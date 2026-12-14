@@ -87,7 +87,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-06-07
-updated: 2026-12-12
+updated: 2026-12-14
 ---
 
 ---
@@ -265,3 +265,4 @@ updated: 2026-12-12
 > - [[Argument_Beech_2015_GSE\|Beech and Artopoulos (2015)]] — 运用装配与 [[Actor-Network Theory\|ANT]] 分析阿根廷 [[Conectar Igualdad\|PCI]] 数字教育项目，证明跨国技术资本权力如何绕过国家宏观法律直接部署在课堂微观装配中。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 比较北欧三国基础教育改革，将比较教育中的大写背景（Context）理论化为政策行动者、知识证据网络与跨国流动话语相互装配与纠缠生成的动态构型（pp. 531, 542–544）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 肯定政策即装配视角在追踪社会-技术政策生产与流动中的贡献，同时批评其过度偏重人造技术中继器而忽视自然物质界独立能动性的局限（pp. 188–189）。
+> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 比较五国 DP–高等教育入学装配，揭示大学留存率数据、全国统考与州级游说者等异质行动者如何促成或阻滞跨国文凭的本地认证。

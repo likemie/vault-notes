@@ -29828,6 +29828,16 @@
     ]
   },
   {
+    "title": "Global Comparative Approach",
+    "type": "method",
+    "path": "wiki/methods/qualitative/Global Comparative Approach.md",
+    "aliases": [
+      "全球比较取向",
+      "全球比较方法",
+      "global comparative ANT"
+    ]
+  },
+  {
     "title": "Grounded Theory",
     "type": "method",
     "path": "wiki/methods/qualitative/Grounded Theory.md",
@@ -59678,6 +59688,11 @@
     "title": "Argument_Johnson_2023_CritEduc",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md"
+  },
+  {
+    "title": "Argument_Resnik_2019_CSE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
   },
   {
     "title": "Argument_Vavrus_2006_CICE",

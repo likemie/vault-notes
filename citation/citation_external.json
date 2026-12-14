@@ -1018,9 +1018,11 @@
     "Andrabi, 2022": "Andrabi, 2022",
     "Andrade & Cizek (2010)": "Andrade & Cizek, 2010",
     "Andrade & Cizek, 2010": "Andrade & Cizek, 2010",
+    "Andrade (2006)": "Andrade, 2006",
     "Andrade (2008)": "Andrade, 2008",
     "Andrade et al. (2019)": "Andrade et al., 2019",
     "Andrade et al., 2019": "Andrade et al., 2019",
+    "Andrade, 2006": "Andrade, 2006",
     "Andrade, 2008": "Andrade, 2008",
     "Andrea Mennicken (2019)": "Andrea Mennicken, 2019",
     "Andrea Mennicken, 2019": "Andrea Mennicken, 2019",
@@ -5770,6 +5772,8 @@
     "Coady (1992)": "Coady, 1992",
     "Coady, 1992": "Coady, 1992",
     "Coates (2020)": "Coates, 2020",
+    "Coates et al. (2007)": "Coates et al., 2007",
+    "Coates et al., 2007": "Coates et al., 2007",
     "Coates, 2020": "Coates, 2020",
     "Cobb (2001)": "Cobb, 2001",
     "Cobb et al. (2003)": "Cobb et al., 2003",
@@ -5780,7 +5784,9 @@
     "Coburn et al. (2009)": "Coburn et al., 2009",
     "Coburn et al., 2009": "Coburn et al., 2009",
     "Coca et al. (2011)": "Coca et al., 2011",
+    "Coca et al. (2012)": "Coca et al., 2012",
     "Coca et al., 2011": "Coca et al., 2011",
+    "Coca et al., 2012": "Coca et al., 2012",
     "Coccia (2009)": "Coccia, 2009",
     "Coccia, 2009": "Coccia, 2009",
     "Cochran (1954)": "Cochran, 1954",
@@ -9093,8 +9099,10 @@
     "Feniger & Lefstein, 2014": "Feniger & Lefstein, 2014",
     "Fenwick & Edwards (2010)": "Fenwick & Edwards, 2010",
     "Fenwick & Edwards, 2010": "Fenwick & Edwards, 2010",
+    "Fenwick (2011)": "Fenwick, 2011",
     "Fenwick et al. (2014)": "Fenwick et al., 2014",
     "Fenwick et al., 2014": "Fenwick et al., 2014",
+    "Fenwick, 2011": "Fenwick, 2011",
     "Ferguson (2015)": "Ferguson, 2015",
     "Ferguson et al. (2013)": "Ferguson et al., 2013",
     "Ferguson et al., 2013": "Ferguson et al., 2013",
@@ -9295,6 +9303,8 @@
     "Fischer, 1989": "Fischer, 1989",
     "Fischer, 1990": "Fischer, 1990",
     "Fischer, 2003": "Fischer, 2003",
+    "Fischer-Bollin (2009)": "Fischer-Bollin, 2009",
+    "Fischer-Bollin, 2009": "Fischer-Bollin, 2009",
     "Fish (1980)": "Fish, 1980",
     "Fish, 1980": "Fish, 1980",
     "Fisher (1932)": "Fisher, 1932",
@@ -16496,6 +16506,8 @@
     "Lambert & Barley (2001)": "Lambert & Barley, 2001",
     "Lambert & Barley, 2001": "Lambert & Barley, 2001",
     "Lambert (1975)": "Lambert, 1975",
+    "Lambert et al. (2004)": "Lambert et al., 2004",
+    "Lambert et al., 2004": "Lambert et al., 2004",
     "Lambert, 1975": "Lambert, 1975",
     "Lamont & Lareau (1988)": "Lamont & Lareau, 1988",
     "Lamont & Lareau, 1988": "Lamont & Lareau, 1988",
@@ -16627,6 +16639,8 @@
     "Lascoumes & Le Gales, 2007": "Lascoumes & Le Gales, 2007",
     "Lascoumes & Le Galès (2007)": "Lascoumes & Le Galès, 2007",
     "Lascoumes & Le Galès, 2007": "Lascoumes & Le Galès, 2007",
+    "Lassibille & Navarro Gómez (2008)": "Lassibille & Navarro Gómez, 2008",
+    "Lassibille & Navarro Gómez, 2008": "Lassibille & Navarro Gómez, 2008",
     "Lasswell (1936)": "Lasswell, 1936",
     "Lasswell, 1936": "Lasswell, 1936",
     "Lastrapes & Mooney (2021)": "Lastrapes & Mooney, 2021",
@@ -16835,11 +16849,13 @@
     "Leach (1969)": "Leach, 1969",
     "Leach (1990)": "Leach, 1990",
     "Leach (2008)": "Leach, 2008",
+    "Leach (2013)": "Leach, 2013",
     "Leach et al. (2000)": "Leach et al., 2000",
     "Leach et al., 2000": "Leach et al., 2000",
     "Leach, 1969": "Leach, 1969",
     "Leach, 1990": "Leach, 1990",
     "Leach, 2008": "Leach, 2008",
+    "Leach, 2013": "Leach, 2013",
     "Leak et al. (2010)": "Leak et al., 2010",
     "Leak et al., 2010": "Leak et al., 2010",
     "Leandro (2018)": "Leandro, 2018",
@@ -19152,6 +19168,8 @@
     "McKenna, 2005": "McKenna, 2005",
     "McKenzie & Gulson (2023)": "McKenzie & Gulson, 2023",
     "McKenzie & Gulson, 2023": "McKenzie & Gulson, 2023",
+    "McKenzie & Schweitzer (2001)": "McKenzie & Schweitzer, 2001",
+    "McKenzie & Schweitzer, 2001": "McKenzie & Schweitzer, 2001",
     "McKeown (2009)": "McKeown, 2009",
     "McKeown (2014)": "McKeown, 2014",
     "McKeown (2019)": "McKeown, 2019",
@@ -20010,6 +20028,8 @@
     "Moorhouse, 1964": "Moorhouse, 1964",
     "Moosavi & Alatas (2024)": "Moosavi & Alatas, 2024",
     "Moosavi & Alatas, 2024": "Moosavi & Alatas, 2024",
+    "Mora (1996)": "Mora, 1996",
+    "Mora, 1996": "Mora, 1996",
     "Morales (2011)": "Morales, 2011",
     "Morales, 2011": "Morales, 2011",
     "Morales-Gómez & Torres (1990)": "Morales-Gómez & Torres, 1990",
@@ -21568,8 +21588,10 @@
     "Olulowo, 2020": "Olulowo, 2020",
     "Onarheim & Friis-Olivarius (2013)": "Onarheim & Friis-Olivarius, 2013",
     "Onarheim & Friis-Olivarius, 2013": "Onarheim & Friis-Olivarius, 2013",
+    "Ong (2004)": "Ong, 2004",
     "Ong (2006)": "Ong, 2006",
     "Ong (2007)": "Ong, 2007",
+    "Ong, 2004": "Ong, 2004",
     "Ong, 2006": "Ong, 2006",
     "Ong, 2007": "Ong, 2007",
     "Onuoha (2014)": "Onuoha, 2014",
@@ -23722,7 +23744,9 @@
     "Resnick, 1987": "Resnick, 1987",
     "Resnick, 1989": "Resnick, 1989",
     "Resnik (2006)": "Resnik, 2006",
+    "Resnik (2012)": "Resnik, 2012",
     "Resnik, 2006": "Resnik, 2006",
+    "Resnik, 2012": "Resnik, 2012",
     "Rethlefsen et al. (2015)": "Rethlefsen et al., 2015",
     "Rethlefsen et al. (2021)": "Rethlefsen et al., 2021",
     "Rethlefsen et al., 2015": "Rethlefsen et al., 2015",
@@ -38822,6 +38846,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md",
         "wiki/concepts/comparative-education/Education Internationalization.md"
@@ -40377,6 +40402,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/curriculum/Scientific Explanation.md"
+      ],
+      "title": ""
+    },
+    "Andrade, 2006": {
+      "aliases": [
+        "Andrade, 2006",
+        "Andrade (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Andrade, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
       "title": ""
     },
@@ -51238,6 +51278,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Beech_2015_GSE.md"
       ],
       "title": ""
@@ -75563,6 +75604,21 @@
       ],
       "title": ""
     },
+    "Coates et al., 2007": {
+      "aliases": [
+        "Coates et al., 2007",
+        "Coates et al. (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Coates et al., 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": ""
+    },
     "Coates, 2020": {
       "aliases": [
         "Coates, 2020",
@@ -75652,6 +75708,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Cole_2015_AJE.md"
+      ],
+      "title": ""
+    },
+    "Coca et al., 2012": {
+      "aliases": [
+        "Coca et al., 2012",
+        "Coca et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Coca et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
       "title": ""
     },
@@ -100150,6 +100221,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Beech_2015_GSE.md",
         "wiki/concepts/comparative-education/Assemblage.md"
       ],
@@ -100168,6 +100240,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Steiner-Khamsi_2024_CE.md",
         "wiki/concepts/sociology-of-education/Datafication of Learning.md"
+      ],
+      "title": ""
+    },
+    "Fenwick, 2011": {
+      "aliases": [
+        "Fenwick, 2011",
+        "Fenwick (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fenwick, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
       "title": ""
     },
@@ -101614,6 +101701,21 @@
         "wiki/persons/us/Deborah Stone.md"
       ],
       "title": "Reframing Public Policy: Discursive Politics and Deliberative Practices"
+    },
+    "Fischer-Bollin, 2009": {
+      "aliases": [
+        "Fischer-Bollin, 2009",
+        "Fischer-Bollin (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fischer-Bollin, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": ""
     },
     "Fish, 1980": {
       "aliases": [
@@ -154560,6 +154662,21 @@
       ],
       "title": ""
     },
+    "Lambert et al., 2004": {
+      "aliases": [
+        "Lambert et al., 2004",
+        "Lambert et al. (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lambert et al., 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": ""
+    },
     "Lambert, 1975": {
       "aliases": [
         "Lambert, 1975",
@@ -155555,6 +155672,21 @@
       ],
       "title": ""
     },
+    "Lassibille & Navarro Gómez, 2008": {
+      "aliases": [
+        "Lassibille & Navarro Gómez, 2008",
+        "Lassibille & Navarro Gómez (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lassibille & Navarro Gómez, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": ""
+    },
     "Lasswell, 1936": {
       "aliases": [
         "Lasswell, 1936",
@@ -155735,6 +155867,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Matthews(Ed.)_2018_Springer/Argument_Kelly_Licona_2018_EpistemicPractices.md",
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Gorur_2014_Discourse.md",
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Hartong_2018_GSE.md",
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md",
@@ -156336,6 +156469,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/International Journal of Educational Research/Argument_Rowe_2022_IJER.md",
         "wiki/concepts/comparative-education/Assemblage.md",
         "wiki/concepts/comparative-education/Relational Space.md",
@@ -157168,6 +157302,21 @@
         "wiki/arguments/journal-articles/Tertiary Education and Management/Argument_Ryttberg_Geschwind_2021_TEM.md"
       ],
       "title": "Shared governance in higher education: Structural and cultural responses to a changing national climate"
+    },
+    "Leach, 2013": {
+      "aliases": [
+        "Leach, 2013",
+        "Leach (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Leach, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": ""
     },
     "Leak et al., 2010": {
       "aliases": [
@@ -170122,6 +170271,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
+        "wiki/concepts/comparative-education/Development Education.md",
         "wiki/concepts/comparative-education/Global Education.md"
       ],
       "title": "The global education terminology debate: Exploring some of the issues"
@@ -173979,6 +174129,21 @@
         "wiki/theories/comparative-education/Beyond-Human Spatialities.md"
       ],
       "title": "The Incommensurability of Digital and Climate Change Priorities in Schooling: An Infrastructural Analysis and Implications for Education Governance"
+    },
+    "McKenzie & Schweitzer, 2001": {
+      "aliases": [
+        "McKenzie & Schweitzer, 2001",
+        "McKenzie & Schweitzer (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "McKenzie & Schweitzer, 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": ""
     },
     "McKeown, 2009": {
       "aliases": [
@@ -180269,6 +180434,21 @@
         "wiki/persons/singapore/Syed Farid Alatas.md"
       ],
       "title": "The intellectual biography of Syed Farid Alatas: Hegemonic orientations, epistemic decolonisation and the School of Autonomous Knowledge"
+    },
+    "Mora, 1996": {
+      "aliases": [
+        "Mora, 1996",
+        "Mora (1996)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mora, 1996"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": ""
     },
     "Morales, 2011": {
       "aliases": [
@@ -191858,6 +192038,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Guo_2025_TSC.md",
         "wiki/instruments/tests/Alternate Uses Test.md"
+      ],
+      "title": ""
+    },
+    "Ong, 2004": {
+      "aliases": [
+        "Ong, 2004",
+        "Ong (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ong, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
       "title": ""
     },
@@ -207809,6 +208004,21 @@
       ],
       "title": ""
     },
+    "Resnik, 2012": {
+      "aliases": [
+        "Resnik, 2012",
+        "Resnik (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Resnik, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": ""
+    },
     "Rethlefsen et al., 2015": {
       "aliases": [
         "Rethlefsen et al., 2015",
@@ -210782,6 +210992,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Parreira do Amaral_2022_Springer.md",
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Nordic Journal of Comparative and International Education/Argument_Indrarajah_2026_NJCIE.md",
         "wiki/concepts/political-economy-geopolitics/Regulatory Regionalism.md"
       ],
@@ -240629,6 +240840,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Internationalism.md",
+        "wiki/concepts/curriculum/International Baccalaureate.md",
         "wiki/concepts/political-economy-geopolitics/Nationalism.md"
       ],
       "title": "Reflections on the international baccalaureate program: Graduates' perspectives"
@@ -250272,7 +250484,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/concepts/comparative-education/Internationalism.md"
+        "wiki/concepts/comparative-education/Internationalism.md",
+        "wiki/concepts/curriculum/International Baccalaureate.md"
       ],
       "title": "To westernize the nations? An analysis of the International Baccalaureate's philosophy of education"
     },
@@ -251283,6 +251496,7 @@
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Parreira do Amaral_2022_Springer.md",
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Parreira do Amaral_2022_geopolitics-knowledge.md",
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/concepts/political-economy-geopolitics/Global Education Industry.md"
       ],
       "title": ""

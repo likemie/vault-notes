@@ -87,7 +87,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -244,4 +244,5 @@ updated: 2026-12-09
 > - [[Argument_Klerides_2023_CE\|Klerides (2023)]] — 追溯理性主义比较教育传统中引入 ANT，以分析全球教育治理中流动[[Discourse|话语]]、政策图景与数据[[Governing at a Distance\|远处治理]]的隐秘运作。
 > - [[Argument_DeJong_2024_SHE\|de Jong & del Junco (2024)]] — 提出结合行动者网络理论与[[Cycle of Credit|信用循环]]，田野追踪具体研究项目穿过[[Professional Support Staff|高校专业支持人员]]与学者网络时的多义转译与修改机制（p. 1058）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 梳理比较教育中 ANT 与政策装配研究（Gorur, 2011; Piattoeva, 2018）的进展，并指出其向新物质主义与[[Beyond-Human Spatialities|超越人类的空间性]]拓展的必要性（pp. 188–189）。
+> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 将 ANT 拓展至宏观全球比较，追踪国际文凭组织如何以留存率研究与学校协会游说构建跨国大学入学装配并受制于集权或分权体制。
 
