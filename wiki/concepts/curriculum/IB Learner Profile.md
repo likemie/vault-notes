@@ -50,7 +50,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-11
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -129,6 +129,9 @@ updated: 2026-12-13
 > [!claim] [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]]
 > **学习者培养目标的去政治化与[[Governmentality|治理术]]功能** 2006 年国际文凭组织发布学习者培养目标，将[[International-mindedness|国际情怀]]与十项个人品质绑定，推动教育使命从政治性的[[International Understanding|国际理解]]转向去政治化的个人能力清单；在学校实践中，印有学习者培养目标的海报、标志与宣传语构成福柯式治理术的符号工具，引导师生自主认同国际文凭理念。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
+> [!claim] Bunnell, T.
+> **日常教学话语、双议程融合与阶级意识催化** 2007 年正式推行的学习者特征以十项结果导向的人文特质形成 IB 内部共享词汇与日常教学评价话语。前理事会主席莫妮克·西弗里德（Monique Seefried）将其概括为“商学院头脑”（探究者、知识渊博、思考者、交流者）与“社工心灵”（有原则、胸襟开阔、懂得关爱、全面发展）的结合（Seefried, 2007）。结合国际学生身份可经由话语建构（Haugh, 2008）以及内部共享话语易促成群体极化（Sunstein, 2009）的机制，学习者特征成为推动全球 IB 学习者形成集体认同与[[Class Consciousness|阶级意识]]的关键媒介。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
@@ -149,6 +152,7 @@ updated: 2026-12-13
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 指出学习者特征作为日常教学话语与“商学院头脑—社工心灵”双议程载体，构成培育全球 IB 学习者[[Class Consciousness|阶级意识]]的关键工具。
 > - [[Argument_Metli_2022_IJEdReform\|Metli & Akış (2022)]] — 探讨了 IB Learner Profile 中的具体特质（如探究、反思）在实现核心组件（Core）连贯性和[[Concurrency of Learning\|并发学习]]过程中的核心黏合剂作用。
 > - [[Argument_Bergeron_2015_TeachingTOK\|Bergeron and Rogers (2015)]] — 证实了[[Theory of Knowledge\|知识论]]（TOK）课程能够极大地激活学生的“反思”与“胸襟开阔”特质，并揭示了教师在示范这些特质时，其自身的教学哲学也会发生深层转变。
 > - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 指出 2006 年学习者培养目标将国际情怀绑定十项品质，承担去政治化与福柯式治理术功能。

@@ -38,6 +38,7 @@ related_concepts:
   - "[[Areas of Knowledge]]"
   - "[[Mimesis]]"
   - "[[Academic Achievement]]"
+  - "[[Global Perspectives]]"
   - "[[Whole Person Education]]"
 related_theories: []
 related_methods:
@@ -52,13 +53,16 @@ related_facts:
   - "[[Chinese Academy of Sciences]]"
   - "[[IB Primary Years Programme]]"
   - "[[IB Middle Years Programme]]"
+  - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[IB Career-related Programme]]"
 related_arguments:
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
   - "[[Argument_Lakhani_2012_AKUIED]]"
   - "[[Argument_Zemplen_2007_SciEduc]]"
   - "[[Argument_Cole_2015_AJE]]"
+  - "[[Argument_Zhang_2021_SFE]]"
   - "[[Argument_Wu_2022_SFE]]"
+  - "[[Argument_Resnik_2019_CSE]]"
 confidence: medium
 status: draft
 created: 2026-07-01
@@ -140,7 +144,7 @@ Zemplén 进一步指出，TOK 的评估设计本身制造了三个相互嵌套�
 面对大学入学标准与应试倾向的挤压，DP 在 1990 年代通过增设跨学科课程与学段分流进行调适，并在 21 世纪凭借升学与[[Academic Achievement|学业表现]]维持了品牌信誉（[[Argument_Wu_2022_SFE|伍绍杨等, 2022, pp. 74–75]]）。
 
 > [!proc] 1996 年学术事务委员会改革与学段分流
-> - **四项持续弱点（1996 年）** 时任总干事[[Roger Peel|罗杰·皮尔]]（Roger Peel）指出 DP 存在四项弱点：学生全球视野有限、标准水平课程缺乏想象力、表演艺术认可不足以及内容讲授负担沉重（IBO, 1996, p. 19）。
+> - **四项持续弱点（1996 年）** 时任总干事[[Roger Peel|罗杰·皮尔]]（Roger Peel）指出 DP 存在四项弱点：学生[[Global Perspectives|全球视野]]有限、标准水平课程缺乏想象力、表演艺术认可不足以及内容讲授负担沉重（IBO, 1996, p. 19）。
 > - **跨学科改革与现实限度** 1996 年成立的学术事务委员会（Academic Affairs Board）将艺术设为独立大科，并推出文本与表演、生态系统与社会、世界文化三门跨学科标准水平课程（IBO, 1997, p. 21）；但由于小校师资受限且中学受大学录取标准制约，这些改革收效有限。
 > - **低龄项目分流** 随着 1994 年中学项目（[[IB Middle Years Programme|Middle Years Programme]], MYP）与 1997 年小学项目（[[IB Primary Years Programme|Primary Years Programme]], PYP）推出，[[International Baccalaureate|IBO]] 将 MYP 与 PYP 定位为有益但非必需的铺垫，保持 DP 在大学预科阶段的独立学术地位，从而在学段上隔离了大学统考对低龄[[Whole Person Education|全人教育]]试验的挤压（[[Argument_Wu_2022_SFE|伍绍杨等, 2022, p. 74]]）。
 
@@ -155,4 +159,4 @@ Zemplén 进一步指出，TOK 的评估设计本身制造了三个相互嵌套�
 > - [[Argument_Zemplen_2007_SciEduc\|Zemplén (2007)]] — 以 [[Theory of Knowledge\|TOK]] 课程为案例，揭示 DP 中批判性思维议程与科学教育议程之间的结构性冲突，指出 TOK 评估框架可能制造术语表演而非真正的批判性思维。
 > - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 梳理 DP 面对大学入学标准挤压的 1996 年跨学科改革、后续学术表现证据及 MYP/PYP/[[IB Career-related Programme|CP]] 的分流作用。
 > - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 比较五国大学承认 DP 作为独立入学资格的谈判机制，说明集权体制考试壁垒与分权体制留存率转译对项目扩张的影响。
-> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 整合威斯康辛大学、NCES 与 SRI Education 数据，评估美国公立学校尤其是 Title I 学校中 IBDP 毕业生的大学入学、保留、毕业率及低收入群体表现。
+> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 整合威斯康辛大学、NCES 与 SRI Education 数据，评估美国公立学校尤其是 [[Title I of the Elementary and Secondary Education Act|Title I]] 学校中 IBDP 毕业生的大学入学、保留、毕业率及低收入群体表现。

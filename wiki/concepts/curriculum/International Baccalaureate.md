@@ -44,6 +44,9 @@ related_concepts:
   - "[[Nationalism]]"
   - "[[Paleoconservatism]]"
   - "[[Neoliberalism]]"
+  - "[[Cultural Capital]]"
+  - "[[Discourse]]"
+  - "[[Class Consciousness]]"
   - "[[Aesthetic Education]]"
   - "[[Knowledge Questions]]"
   - "[[Open-Mindedness]]"
@@ -52,6 +55,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[International-mindedness]]"
   - "[[Internationalism]]"
+  - "[[Teacher Quality]]"
 related_theories:
   - "[[Theory of Mind]]"
   - "[[Knowledge Building Theory]]"
@@ -102,7 +106,9 @@ related_arguments:
   - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Chiu_2012_JCST]]"
   - "[[Argument_Peng_2023_TJE]]"
+  - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Resnik_2019_CSE]]"
+  - "[[Argument_Zhang_2021_SFE]]"
 confidence: high
 status: active
 created: 2026-05-17
@@ -327,6 +333,12 @@ updated: 2026-12-14
 > > - **美国[[Paleoconservatism|古典保守主义]]阵营** 从反联邦主义、基督保守主义、反全球化与反批判种族主义四重议程出发，指控 IB 破坏地方教育主权、挑战基督教自然秩序与美国例外论，将其定性为违宪和反美课程。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > > - **后殖民与[[Neoliberalism|新自由主义]]批评者** [[Fazal Rizvi|法扎尔·里兹维]]（Fazal Rizvi）、van Oord 等指出，IB 依托新自由主义市场逻辑与西方教育哲学（如阿诺德、布鲁纳、加德纳、霍夫斯泰德理论）扩张，边缘化非西方知识形态并构成智识殖民。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > > - **跨文化对话立场** [[Ian Hill|伊恩·希尔]]（Ian Hill）与彭正梅等指出，上述两种相反批评均带有文化本质主义倾向；IB 学习者培养目标与儒家“仁”“义”等传统存在交集，可在坚持理性检验标准的同时与地方文化形成互动。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+>
+> > [!axis] 精英再生产与双议程妥协
+> > 围绕 IB 究竟服务于全球和平理想，还是服务于跨国精英的社会再生产与资本需求展开讨论。
+> >
+> > - **资本再生产与精英化批评** 巴格纳尔（Bagnall, 1994）、韦宁克（Weenink, 2009）与多尔蒂（Doherty, 2009）认为 IB 提供全球[[Cultural Capital|文化资本]]并服务于特权与中产阶层的社会再生产策略；戴夫·希尔（D. Hill, 2006）更将其与新自由主义“资本的教育计划”相联系。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> > - **双议程妥协与第三条道路** 特里斯坦·邦内尔（Tristan Bunnell）指出，IB 的理想主义“全球和平议程”与实用主义“全球商业议程”构成互补妥协关系；随着 1999 年后的品牌统一、学习者特征[[Discourse|话语]]与数字社群建设，IB 学习者可能发展出[[Class Consciousness|阶级意识]]，并最有可能形成兼具商业导向与社会责任感的“第三条道路”自为阶级。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 > [!tension] 升学资格与[[Whole Person Education|全人教育]]的课程取向
 > - **大学选拔的压力** 学术专门化向高中课程下移，学校容易把高阶学术训练当作主要目标，辅助课程则为混班便利而沿用高级课程用途。
@@ -353,6 +365,7 @@ updated: 2026-12-14
 > | [[Argument_Peterson_1987_OpenCourt_Ch04\|Peterson (1987, Ch. 4, pp. 91–92)]] | 1977 年语言考试 | 第一语言与第二语言覆盖 | 24 种第一语言、29 种第二语言 | 开考规模不等于所有学校均有对应教师，也不表示各语种考生分布均衡 |
 > | [[Argument_Peterson_1987_OpenCourt_Ch07\|Peterson (1987, Ch. 7, pp. 166–168, 188–190)]] | 第二个十年考试工作及 1985 年收入 | 工作语言与政府出资比例 | 约九成学校以英语工作；政府贡献略高于总收入 10%，原先设想约三分之一 | 工作语言分布不等于母语分布；政府代表权不自动带来相应财政投入 |
 > | [[Argument_Peterson_1987_OpenCourt_Ch08\|Peterson (1987, pp. 205–206)]] | 营养科学推广与后续课程试点 | 资助额、培训与预期覆盖 | [[UNESCO]] 营养科学资助 2,000 美元；后续[[Science Technology and Social Change Curriculum Pilot\|科学、技术与社会变迁]]试点安排三周在职培训，撰写者预计可能进入 6–10 所学校 | 后者是条件性预计，所读文本明确成功尚不确定，不能列为实际覆盖数 |
+> | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 2010 年 3 月全球规模与项目结构 | 授权学校、学生数、项目分布与美国公立占比 | 全球 138 国共 2,800 所 IB 世界学校、逾 3,000 个项目、778,000 名学生；83% 的学校仅开设单一项目（主要为 IBDP），不足 5% 开设全学段连续课程，80 个国家学校数少于 5 所；美国 92% 为公立学校，2009 年《新闻周刊》百强公立高中占 34 所 | 描述性机构与媒体统计，凸显全球分布不均与单一项目主导，尚未直接提供学生群体认同的实证测量 |
 > | [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] | 2018 年财务构成及 2021 年 2 月全球规模 | 收入比例与全球学校、项目、学生数 | 2018 年考试费占 50%、学校年费占 24%、培训与会议占 20%；2021 年 2 月覆盖 158 个国家和地区、5,400 余所学校、7,300 余个项目及 100 万余名学生 | 描述性官方统计，反映机构扩张与创收结构，不直接证明教学效能 |
 > | [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] | 截至 2021 年 6 月主要国家 IB 学校性质 | 学校总数、公立学校数、公立占比与每百万人口学校数 | 美国 1,930 所（公立 1,714 所，88.8%）、加拿大 378 所（79.4%）、厄瓜多尔 236 所（68.6%）、中国大陆 224 所（28 所，12.5%）、印度 193 所（1 所，0.5%） | 反映公立财政支持与国家普及度的关联，各国内部地区差异未展开 |
 > | [[Argument_Resnik_2019_CSE\|Resnik (2019)]] | 1985–2016 年全球学校与大学承认规模 | 全球与五国 IB 学校数、项目增速及大学承认数 | 全球 IB 学校由 1985 年 164 所增至 2016 年 4,527 所（146 国），2009–2016 年项目增长 46.40%；2016 年美国 1,745 所、加拿大 367 所、西班牙 97 所、阿根廷 57 所、智利 27 所；2014 年全球 2,014 所大学公开发布 IB 政策（美洲 1,249 所） | 描述性官方统计与跨国对比，反映大学承认与体制分权对学校扩张的关联，不能单独确立因果 |
@@ -387,10 +400,11 @@ updated: 2026-12-14
 > - [[Argument_Peterson_1987_OpenCourt|Peterson (1987)]] — 系统记录 IB 的创生与制度化历程：六年试验把课程、考试、行政与资格承认整合为常设国际资格（Ch. 4），沃特福德加入 [[United World Colleges|UWC]] 推动十一月考试季（Ch. 5），地方课程自主与教师培训使 IB 成为北美公立高中的改革工具（Ch. 6），政府参与、功能分权和核心课程评价又支撑第二个十年的成熟运行（Ch. 7）。
 > - [[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 199–217)]] — 分析课程复审、终结性学习、创新实施、平衡扩张与公共援助；区分已采用课程、仍在试验的方案及无法由网络规模证明的宏观和平效果。
 > - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 分析了 IB 在[[International Education|国际教育]]中的扩张，并讨论了其质量保障机制及被引入非西方语境时的文化张力。
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 分析 1999 年后 IB 的品牌统一、学习者特征话语与数字社群建设如何搭建[[Class Consciousness|阶级意识]]框架，并区分全球和平、全球商业与折中三条路径。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 提供了澳大利亚 IB 毕业生在[[Critical Thinking|批判性思维]]和学术成就上的大规模量化实证数据。
 > - [[Argument_Metli_2022_IJEdReform|Metli & Akış (2022)]] — 聚焦 [[IB Diploma Programme|IBDP]] 核心组件，说明[[Concurrency of Learning|并发学习]]如何把学科与 [[Theory of Knowledge|TOK]]、EE、[[Chinese Academy of Sciences|CAS]] 连接为整体学习经验。
 > - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 运用[[Actor-Network Theory|行动者网络理论]]与[[Global Comparative Approach|全球比较取向]]比较五国大学承认 DP 的装配过程，揭示集权体制阻滞与分权体制游说机制如何塑造 IB 全球扩张。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 考察 IB 五十余年通过战略模糊、[[International-mindedness|国际情怀]]、分层项目与多元筹资应对三大张力的品牌化历程。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 剖析 IB 从[[Internationalism|国际主义]]理想走向实用主义与市场化的两难，以及非国家机构中隐蔽的西方化与民族主义渗透。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 分析美国中产焦虑与[[Paleoconservatism|古典保守主义]]对 IB 的四重抵制，指出批判性思维、国际情怀与多元文化特质构成核心张力。
-> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 考察美国四项联邦教育政策议程如何推动 IB 在公立学校由精英走向大众，并综合升学、公平、国际化与教师质量数据评估其影响与争议。
+> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 考察美国四项联邦教育政策议程如何推动 IB 在公立学校由精英走向大众，并综合升学、公平、国际化与[[Teacher Quality|教师质量]]数据评估其影响与争议。

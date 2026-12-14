@@ -1,6 +1,7 @@
 ---
 citation: "张玉娴, 伍绍杨, 彭正梅. (2021). 勇于开放：IB为何会在美国公立学校中获得快速发展. 外国教育研究, 48(6), 93–112."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Zhang_2021_SFE]]"
 processed_date: 2026-12-14
 ---
 

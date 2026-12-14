@@ -20,14 +20,75 @@ tags:
   - region/us
   - level/k12
   - source/journal-article
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[International Baccalaureate]]"
+  - "[[Teacher Quality]]"
+  - "[[Competitiveness]]"
+  - "[[Neoliberalism]]"
+  - "[[Pragmatic Paradigm]]"
+  - "[[Discourse]]"
+  - "[[IB Diploma Programme]]"
+  - "[[International-mindedness]]"
+  - "[[Magnet Schools]]"
+  - "[[Advanced Placement Program]]"
+  - "[[Academic Achievement]]"
+  - "[[Higher-Order Thinking Skills]]"
+  - "[[Critical Thinking]]"
+  - "[[Summer Vacation Length]]"
+  - "[[STEM Education]]"
+  - "[[International Education]]"
+  - "[[Creativity]]"
+  - "[[Social-Emotional Learning]]"
+  - "[[International Understanding]]"
+  - "[[Ideal Learner]]"
+  - "[[Adjustment to College]]"
+  - "[[Theory of Knowledge]]"
+  - "[[Extended Essay]]"
+  - "[[Inquiry-Based Learning]]"
+  - "[[Global Citizenship]]"
+  - "[[Global Perspectives]]"
+  - "[[Constructivist Paradigm]]"
+  - "[[Differentiated Instruction]]"
+  - "[[Scaffolding]]"
+  - "[[Cooperative Learning]]"
+  - "[[Constructivist Instruction]]"
+  - "[[Classroom Management]]"
+  - "[[Student-Teacher Relationship]]"
+  - "[[Instructional Design]]"
+  - "[[Open-Mindedness]]"
+  - "[[Ways of Knowing]]"
+related_theories:
+  - "[[Human Capital Theory]]"
+related_methods:
+  - "[[Documentary Analysis]]"
+  - "[[Secondary Analysis]]"
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
-sources: []
+related_facts:
+  - "[[EdStats]]"
+  - "[[International Educational Policy]]"
+  - "[[Elementary and Secondary Education Act of 1965]]"
+  - "[[No Child Left Behind Act 2001]]"
+  - "[[Every Student Succeeds Act]]"
+  - "[[America COMPETES Act]]"
+  - "[[American Recovery and Reinvestment Act of 2009]]"
+  - "[[U.S. Department of Education International Strategy]]"
+  - "[[Title I of the Elementary and Secondary Education Act]]"
+  - "[[National Academy of Sciences]]"
+  - "[[Rising Above the Gathering Storm 2007]]"
+  - "[[UNESCO]]"
+  - "[[Adequate Yearly Progress]]"
+  - "[[International Baccalaureate North America]]"
+  - "[[IB Middle Years Programme]]"
+  - "[[Research in Schools Evaluation]]"
+  - "[[Race to the Top]]"
+  - "[[United States Department of Education]]"
+  - "[[Common Core State Standards]]"
+  - "[[IB Primary Years Programme]]"
+related_arguments:
+  - "[[Argument_Peterson_1987_OpenCourt]]"
+sources:
+  - "[[sources/Zhang_2021_SFE/Zhang_2021_SFE|Zhang_2021_SFE]]"
 part_of:
 status: draft
 created: 2026-12-14
@@ -52,22 +113,22 @@ issuing_organization: ""
 ---
 
 > [!question]
-> [[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）项目最初面向跨国流动的精英群体，自 1971 年进入美国后却在公立学校体系中实现大规模扩张，呈现出从精英走向大众的独特路径。究竟哪些美国联邦政策因素推动了 IB 在公立学校的迅速发展？IB 在公立学校的大规模实施对美国教育质量、教育公平、学校国际化与教师质量产生了何种影响？围绕 IB 的本土争议又在多大程度上制约了其发展？
+> [[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）项目最初面向跨国流动的精英群体，自 1971 年进入美国后却在公立学校体系中实现大规模扩张，呈现出从精英走向大众的独特路径。究竟哪些美国联邦政策因素推动了 IB 在公立学校的迅速发展？IB 在公立学校的大规模实施对美国教育质量、教育公平、学校国际化与[[Teacher Quality|教师质量]]产生了何种影响？围绕 IB 的本土争议又在多大程度上制约了其发展？
 
 > [!claim] 核心主张
-> IB 在美国公立学校获得快速发展，主要得益于美国联邦政府在提高薄弱学校教育质量与扩大公平、推动教育标准化与问责、增强国际竞争力以及推进教育国际化四项政策议程上的直接与间接财政支持；大规模公立化实施提升了美国公立高中的升学与毕业表现、改善了低收入与少数族裔学生的受教育机会并推动学校国际化与教师专业发展；尽管引发文化战争与地方主权争议，但在[[Neoliberalism|新自由主义]]与实用主义主导的政策话语下，这些异议停留在主流之外，IB 仍在争议中持续扩展。
+> IB 在美国公立学校获得快速发展，主要得益于美国联邦政府在提高薄弱学校教育质量与扩大公平、推动教育标准化与问责、增强国际[[Competitiveness|竞争力]]以及推进教育国际化四项政策议程上的直接与间接财政支持；大规模公立化实施提升了美国公立高中的升学与毕业表现、改善了低收入与少数族裔学生的受教育机会并推动学校国际化与教师专业发展；尽管引发文化战争与地方主权争议，但在[[Neoliberalism|新自由主义]]与[[Pragmatic Paradigm|实用主义]]主导的政策[[Discourse|话语]]下，这些异议停留在主流之外，IB 仍在争议中持续扩展。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 1971 年至 2020 年底 IB 项目（尤其是[[IB Diploma Programme|国际文凭大学预科项目]]，International Baccalaureate Diploma Programme，IBDP）在美国公立学校中的政策支持、实证成效与社会争议。
+> - **对象** 1971 年至 2020 年底 IB 项目（尤其是国际文凭大学预科项目，[[IB Diploma Programme|International Baccalaureate Diploma Programme]]，IBDP）在美国公立学校中的政策支持、实证成效与社会争议。
 > - **张力** 跨国精英课程与大众公立教育之间的结构转换、联邦质量与竞争力诉求与地方保守主义文化抵制之间的冲突、低收入群体受教育机会扩大与阶层内部学业差距延续之间的并存。
-> - **贡献** 将美国 IB 公立化扩张系统归因于四大联邦政策议程，结合威斯康辛大学、美国教育统计中心（National Center for Education Statistics，NCES）与斯坦福研究基金会（Stanford Research Institute，SRI Education）的追踪数据评估其质量与公平效应，并为中国国际教育政策提供开放本土化的对照视角。
+> - **贡献** 将美国 IB 公立化扩张系统归因于四大联邦政策议程，结合威斯康辛大学、美国教育统计中心（National Center for [[EdStats|Education Statistics]]，NCES）与斯坦福研究基金会（Stanford Research Institute，SRI Education）的追踪数据评估其质量与公平效应，并为中国[[International Educational Policy|国际教育政策]]提供开放本土化的对照视角。
 
 ---
 
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |---|---|
-> | **[[Neoliberalism\|新自由主义]]与实用主义政策视角**<br>Neoliberalism & Pragmatism | 解释美国联邦政府与主流社会为何对源于欧洲的跨国课程保持默许、资助与缄默支持：只要 IB 能够增强人力资本、提升学术标准与国家技术创新能力，本土意识形态争议便难以改变联邦政策立场。 |
+> | **[[Neoliberalism\|新自由主义]]与实用主义政策视角**<br>Neoliberalism & Pragmatism | 解释美国联邦政府与主流社会为何对源于欧洲的跨国课程保持默许、资助与缄默支持：只要 IB 能够增强[[Human Capital Theory\|人力资本]]、提升学术标准与国家技术创新能力，本土意识形态争议便难以改变联邦政策立场。 |
 > | **[[International-mindedness\|国际情怀]]框架**<br>International Mindedness | 拆解 IB 推动美国公立学校走向国际化的核心课程机制，涵盖多元语言、跨文化理解与全球参与三项关键要素，并与美国本土标准形成对照。 |
 > | **“文化战争”视角**<br>Culture War | 概括特里斯坦·本奈尔（Tristan Bunnell）对美国本土传统主义者、中产阶级父母、地方保守主义者与极端右派抵制 IB 现象的分析，界定争议的政治文化来源与边界。 |
 
@@ -85,7 +146,7 @@ issuing_organization: ""
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |----------|------|
-> | **政策与官方文本** | 1965–2018 年美国联邦教育法案、资助使用指南、美国国家科学院（National Academy of Sciences）2005 年《迎接风暴》报告、2012 年与 2018 年美国教育部国际战略文件及 IBO 纲领文件。 |
+> | **政策与官方文本** | 1965–2018 年美国联邦教育法案、资助使用指南、[[National Academy of Sciences\|美国国家科学院]]（National Academy of Sciences）2005 年《[[Rising Above the Gathering Storm 2007\|迎接风暴]]》报告、2012 年与 2018 年美国教育部国际战略文件及 IBO 纲领文件。 |
 > | **追踪与统计样本** | 2008 年参加 IB 考试的 15,680 名美国 IBDP 学生（覆盖 830 所高中，其中 727 所公立校占 88%）；2008–2014 年美国公立学校 IB 考生群体（提供 IBDP 的公立校由 467 所增至 679 所）；2012–2013 年 NCES Title I 公立 IB 学校数据；截至 2020 年底中美 IB 项目分布统计。 |
 
 ---
@@ -112,8 +173,8 @@ issuing_organization: ""
 
 > [!policy-context] ESEA 与 Title I 间接支撑 IB 早期扩张
 > - **IBO 早期财政困境** 福特基金会（the Ford Foundation）与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）的资助在 20 世纪 70 年代枯竭与破裂，IBO 尝试向学校和学生收费；1980–1985 年，北美地区 IB 学校数量扩张至原先的 300%，其中最大增量来自美国，迅速帮助 IBO 走出财政危机（Tarc, 2009；Peterson, 1987）。
-> - **Title I 资助与地方自主权** 1965 年林登·约翰逊（Lyndon Johnson）政府推动通过的《[[Elementary and Secondary Education Act of 1965|中小学教育法]]》（ESEA）第一款（[[Title I of the Elementary and Secondary Education Act|Title I]]）依据低收入儿童数量向学校项目拨款，但仅要求资金用于提升教育质量，未硬性限定具体项目（Bailey & Mosher, 1968）。地方学校由此获得了使用联邦资助引入 IB 项目的自主空间。
-> - **质量焦虑与市场定位需求** 20 世纪 80 年代公众对北美高中卓越标准下降不满，加上“国家处于危机中”的话语，促使学校采纳学术严谨的 IBDP 作为替代方案（[[Argument_Peterson_1987_OpenCourt|Peterson, 1987]]）。90 年代越来越多薄弱城区学校、寻求市场定位的[[Magnet Schools|磁石学校]]（Magnet School）以及对[[Advanced Placement Program|美国大学先修课程]]（Advanced Placement，AP）不满的学校纷纷引入 IBDP，使美国 IB 学校在 1999 年达到 268 所（Hill, 2006）。
+> - **Title I 资助与地方自主权** 1965 年林登·约翰逊（Lyndon Johnson）政府推动通过的《中小学教育法》（ESEA）第一款（[[Title I of the Elementary and Secondary Education Act|Title I]]）依据低收入儿童数量向学校项目拨款，但仅要求资金用于提升教育质量，未硬性限定具体项目（Bailey & Mosher, 1968）。地方学校由此获得了使用联邦资助引入 IB 项目的自主空间。
+> - **质量焦虑与市场定位需求** 20 世纪 80 年代公众对北美高中卓越标准下降不满，加上“国家处于危机中”的话语，促使学校采纳学术严谨的 IBDP 作为替代方案（[[Argument_Peterson_1987_OpenCourt|Peterson, 1987]]）。90 年代越来越多薄弱城区学校、寻求市场定位的[[Magnet Schools|磁石学校]]（Magnet School）以及对美国[[Advanced Placement Program|大学先修课程]]（Advanced Placement，AP）不满的学校纷纷引入 IBDP，使美国 IB 学校在 1999 年达到 268 所（Hill, 2006）。
 
 > [!sub-claim] 2. NCLB 与 ESSA 的问责压力及多元资助渠道大幅加速 IB 进入公立学校
 
@@ -121,23 +182,23 @@ issuing_organization: ""
 >
 > - **2001–2011 年：NCLB 问责制与联邦直接拨款**
 >
->   小布什政府颁布的《[[No Child Left Behind Act 2001|不让一个孩子掉队法]]》（NCLB）确立以“适当年度进步率”（Adequate Yearly Progress，AYP）与 3–8 年级年度标准化测试为核心的问责体系，连续五年不达标学校将面临接管、重组或关闭（U.S. Department of Education, 2001）。在大量常规干预项目未能证明可提升学业成就的背景下（Dynarski, 2016），Title I 使用指南明确推荐 AP 与 IB 等先修项目（ESEA, 2021），推动 2000–2011 年美国 IBDP 数量增长近 3 倍，平均每月新开 4 所学校（Bunnell, 2012）。同期联邦教育部开始直接拨款：2003 年拨款 117 万美元将 3 州 6 所初中改造成低收入高中的 IBDP 对口学校（Bunnell, 2009）；2006 年向[[International Baccalaureate North America|国际文凭组织北美地区办公室]]（the IB North America，IBNA）提供三年、每年 108 万美元的先修课程倡议资助，为 50 所 Title I 学校开发支架材料、培训及非[[IB Middle Years Programme|中学项目]]（Middle Years Program，MYP）向 IBDP 的衔接课程（IB, 2008）。
+>   小布什政府颁布的《不让一个孩子掉队法》（NCLB）确立以“适当年度进步率”（[[Adequate Yearly Progress]]，AYP）与 3–8 年级年度标准化测试为核心的问责体系，连续五年不达标学校将面临接管、重组或关闭（U.S. Department of Education, 2001）。在大量常规干预项目未能证明可提升[[Academic Achievement|学业成就]]的背景下（Dynarski, 2016），Title I 使用指南明确推荐 AP 与 IB 等先修项目（ESEA, 2021），推动 2000–2011 年美国 IBDP 数量增长近 3 倍，平均每月新开 4 所学校（Bunnell, 2012）。同期联邦教育部开始直接拨款：2003 年拨款 117 万美元将 3 州 6 所初中改造成低收入高中的 IBDP 对口学校（Bunnell, 2009）；2006 年向国际文凭组织北美地区办公室（the [[International Baccalaureate North America|IB North America]]，IBNA）提供三年、每年 108 万美元的先修课程倡议资助，为 50 所 Title I 学校开发支架材料、培训及非中学项目（[[IB Middle Years Programme|Middle Years Program]]，MYP）向 IBDP 的衔接课程（IB, 2008）。
 >
-> - **2015 年起：ESSA 高阶思维评价与三类整合资助**
+> - **2015 年起：ESSA [[Higher-Order Thinking Skills|高阶思维]]评价与三类整合资助**
 >
->   奥巴马政府颁布的《[[Every Student Succeeds Act|每个学生成功法]]》（ESSA）作为 ESEA 第七次重新授权，要求各州在考试成绩之外评估批判性思维、解决问题与写作等高阶思维技能，与 IB 培养目标高度契合。ESSA 同时为 IB 拓展了三类联邦资助方式：一是低收入学生占比达 40% 及以上学校可申请的 Title I“全校项目”（Schoolwide Program），IB 位列推荐名单；二是允许各州保留 3% Title I 拨款的“直接学生服务”（Direct Student Services），可资助学生修读本校未设课程或支付 IB 考试费；三是按公式分配给学区的“学生支持和学术充实补助金”（Student Support and Academic Enrichment Grants），可用于扩大学生参与 AP 与 IB 的机会及报销低收入学生考试费。
+>   奥巴马政府颁布的《[[Every Student Succeeds Act|每个学生成功法]]》（ESSA）作为 ESEA 第七次重新授权，要求各州在考试成绩之外评估[[Critical Thinking|批判性思维]]、解决问题与写作等高阶思维技能，与 IB 培养目标高度契合。ESSA 同时为 IB 拓展了三类联邦资助方式：一是低收入学生占比达 40% 及以上学校可申请的 Title I“全校项目”（Schoolwide Program），IB 位列推荐名单；二是允许各州保留 3% Title I 拨款的“直接学生服务”（Direct Student Services），可资助学生修读本校未设课程或支付 IB 考试费；三是按公式分配给学区的“学生支持和学术充实补助金”（Student Support and Academic Enrichment Grants），可用于扩大学生参与 AP 与 IB 的机会及报销低收入学生考试费。
 
 > [!sub-claim] 3. 《美国竞争法》与《美国复苏与再投资法》将 IB 纳入国家全球竞争力与人才开发战略
 
 > [!evidence-grid] 竞争力导向法案对 IB 的专项支持
-> - **《迎接风暴》与《[[America COMPETES Act|美国竞争法]]》** 美国国家科学院 2005 年报告《迎接风暴》（Rise Above the Gathering Storm）将竞争力下滑归因于基础教育质量低劣引发的人才危机，建议扩大 AP 与 IB 受众面并提出三项倡议：每年提供四年奖学金吸引至少 1 万名优秀大学毕业生任教数学与科学；通过暑期研修班每年培训 25 万名教师；拓宽学生参与 AP 或 IB 科学课程的通道（Augustine, 2007）。2007 年布什签署《美国竞争法》，以立法形式批准相关项目与预算（Office U.S., 2013）。这类资助侧重国家竞争力、选拔功能与资优学生在科学、技术、工程和数学（STEM）方面的发展。
+> - **《迎接风暴》与《[[America COMPETES Act|美国竞争法]]》** 美国国家科学院 2005 年报告《迎接风暴》（[[Research in Schools Evaluation|Rise]] Above the Gathering Storm）将竞争力下滑归因于基础教育质量低劣引发的人才危机，建议扩大 AP 与 IB 受众面并提出三项倡议：每年提供四年奖学金吸引至少 1 万名优秀大学毕业生任教数学与科学；通过[[Summer Vacation Length|暑期]]研修班每年培训 25 万名教师；拓宽学生参与 AP 或 IB 科学课程的通道（Augustine, 2007）。2007 年布什签署《美国竞争法》，以立法形式批准相关项目与预算（Office U.S., 2013）。这类资助侧重国家竞争力、选拔功能与资优学生在科学、技术、工程和数学（[[STEM Education|STEM]]）方面的发展。
 > - **《[[American Recovery and Reinvestment Act of 2009|美国复苏与再投资法]]》（ARRA）** 2009 年奥巴马出台的经济振兴法案对教育投资 1,150 亿美元（占总投入 1/7），申请指南明确推荐学校开设 AP 或 IB 课程，并允许拨款用于支持低成就学生参与、资助低收入学生考试以及培训预科教师（王志强, 2010）。
-> - **[[Race to the Top|力争上游激励金]]（Race to the Top Fund，RTTF）** 2012 年联邦教育部基于 ARRA 设立总预算 44.5 亿美元的 RTTF（Fund, 2012）。西雅图兰顿学区通过开设 IBDP 转变学校文化，使参与 IB 考试的非洲裔学生数增长 165%、西班牙裔学生数增长 237%，因此获得 4,000 万美元 RTTF 奖励（IBO, 2015）。
+> - **[[Race to the Top|力争上游]]激励金（Race to the Top Fund，RTTF）** 2012 年联邦教育部基于 ARRA 设立总预算 44.5 亿美元的 RTTF（Fund, 2012）。西雅图兰顿学区通过开设 IBDP 转变学校文化，使参与 IB 考试的非洲裔学生数增长 165%、西班牙裔学生数增长 237%，因此获得 4,000 万美元 RTTF 奖励（IBO, 2015）。
 
 > [!sub-claim] 4. 美国国际教育战略与 IB 理念重叠并催化其本土扩张与“美国化”
 
 > [!warrant] 国际教育战略如何与 IB 形成双向促进
-> 20 世纪 80 年代末以来，美国相继发布 1988 年《为全球胜任力而教》与 1998 年《为全球胜任力而教：美国未来的通行证》，9·11 事件进一步凸显跨文化合作需求（William & Hunter, 2003）。2012 年 11 月[[United States Department of Education|美国联邦教育部]]颁布《[[U.S. Department of Education International Strategy|美国教育部国际战略]] 2012–2016》，确立加强美国教育发展与提高世界排名两大目标，时任教育部长邓肯（Duncan）强调国际教育改革对保持世界经济领先地位的必要性（马毅飞和谭可, 2015；U.S. Department of Education, 2014）。2018 年修订版将目标强化为提升美国教育与推进美国教育的国际优先地位，提出培养所有学生的“全球和文化素养”（global and cultural competencies），包含多语言掌握、批判性思维、创造力、沟通与合作、社会情感能力、区域知识及跨文化理解与专业解决问题的能力（U.S. Department of Education, 2018）。IB 通过三方面契合这一战略：以国际理解和国际情怀弥补美国传统教育短板；以理想学习者与课程设计直接对接全球和文化素养目标；帮助美国借助 IB 品牌重新定义国际教育话语。伴随美国大力推广，IB 也呈现一定程度的“美国化”，英语在出版物、课程和考试语言中占主导，超过 30% 的 IB 教师培训和研讨会在美国举行。
+> 20 世纪 80 年代末以来，美国相继发布 1988 年《为全球胜任力而教》与 1998 年《为全球胜任力而教：美国未来的通行证》，9·11 事件进一步凸显跨文化合作需求（William & Hunter, 2003）。2012 年 11 月[[United States Department of Education|美国联邦教育部]]颁布《[[U.S. Department of Education International Strategy|美国教育部国际战略]] 2012–2016》，确立加强美国教育发展与提高世界排名两大目标，时任教育部长邓肯（Duncan）强调[[International Education|国际教育]]改革对保持世界经济领先地位的必要性（马毅飞和谭可, 2015；U.S. Department of Education, 2014）。2018 年修订版将目标强化为提升美国教育与推进美国教育的国际优先地位，提出培养所有学生的“全球和文化素养”（global and cultural competencies），包含多语言掌握、批判性思维、[[Creativity|创造力]]、沟通与合作、[[Social-Emotional Learning|社会情感能力]]、区域知识及跨文化理解与专业解决问题的能力（U.S. Department of Education, 2018）。IB 通过三方面契合这一战略：以[[International Understanding|国际理解]]和国际情怀弥补美国传统教育短板；以[[Ideal Learner|理想学习者]]与课程设计直接对接全球和文化素养目标；帮助美国借助 IB 品牌重新定义国际教育话语。伴随美国大力推广，IB 也呈现一定程度的“美国化”，英语在出版物、课程和考试语言中占主导，超过 30% 的 IB 教师培训和研讨会在美国举行。
 
 ---
 
@@ -168,7 +229,7 @@ issuing_organization: ""
 >
 > 资料来源：Cataldi and KewalRamani (2009)。
 
-追踪结果还显示，IBDP 毕业生在大学适应与学业完成方面优势持续显现：第一年保留率达 98%，两年保留率在取得文凭学生中为 96%、未取得文凭学生中为 95%，远高于 2010 年全美 77% 的两年保留率（NCHEMS, 2010）。在毕业率方面，所有入学 IBDP 毕业生 4 年毕业率为 79%、6 年毕业率为 83%；取得文凭者（4 年 84%、6 年 87%）高于未取得文凭者（4 年 66%、6 年 72%），但两者 6 年毕业率均高于 2009 年全美平均 56%。录取人数最多的 25 所四年制大学中有 19 所位列全美排名前 100，包含宾夕法尼亚大学与康奈尔大学两所常春藤院校，表明即便高中阶段未获 IB 文凭的学生也能从 IBDP 课程训练中获得长期大学发展收益。
+追踪结果还显示，IBDP 毕业生在[[Adjustment to College|大学适应]]与学业完成方面优势持续显现：第一年保留率达 98%，两年保留率在取得文凭学生中为 96%、未取得文凭学生中为 95%，远高于 2010 年全美 77% 的两年保留率（NCHEMS, 2010）。在毕业率方面，所有入学 IBDP 毕业生 4 年毕业率为 79%、6 年毕业率为 83%；取得文凭者（4 年 84%、6 年 87%）高于未取得文凭者（4 年 66%、6 年 72%），但两者 6 年毕业率均高于 2009 年全美平均 56%。录取人数最多的 25 所四年制大学中有 19 所位列全美排名前 100，包含宾夕法尼亚大学与康奈尔大学两所常春藤院校，表明即便高中阶段未获 IB 文凭的学生也能从 IBDP 课程训练中获得长期大学发展收益。
 
 > [!ref-table] 2008 年 IBDP 毕业生在大学的保留率
 > | 机构类型 | 1 年保留率（所有 IBDP 学生） | 1 年保留率（取得文凭） | 1 年保留率（未取得文凭） | 2 年保留率（所有 IBDP 学生） | 2 年保留率（取得文凭） | 2 年保留率（未取得文凭） |
@@ -212,23 +273,23 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤三　IB 通过国际情怀课程、跨国社区联结与探究式教学推动美国公立学校国际化并提升教师专业质量
-> 虽然联邦政府拨款的根本重心在于教育质量与公平，培养全球公民更多是扩大学生参与 IB 的副产品，但公立学校大规模采用 IB 仍在课程视野、国际网络、跨国流动与教师实践四个层面促成了实质性转型。
+> [!claim|step] 论证步骤三　IB 通过国际情怀课程、跨国社区联结与[[Inquiry-Based Learning|探究式教学]]推动美国公立学校国际化并提升教师专业质量
+> 虽然联邦政府拨款的根本重心在于教育质量与公平，培养[[Global Citizenship|全球公民]]更多是扩大学生参与 IB 的副产品，但公立学校大规模采用 IB 仍在课程视野、国际网络、跨国流动与教师实践四个层面促成了实质性转型。
 
 > [!sub-claim] 1. IB 以国际情怀课程、国际社区网络与双向跨国流动推动美国公立学校走向国际化
 
 > [!feature] 美国公立学校借 IB 实现国际化的三条路径
-> - **以国际情怀重构课程与教学** 相较于缺乏外语要求与全球视野的[[Common Core State Standards|州立共同核心标准]]（Common Core State Standards，CCSS）与 AP，IB 以[[International-mindedness|国际情怀]]统领课程，涵盖三大要素（Abrioux & Rutherford, 2013）：一是多元语言（Multilingualism），强制要求英语之外至少掌握一门外语，促使公立学校增设语言课程；二是跨文化理解，通过减少偏见歧视、反思文化多面性与视角差异及全球史视野（打破传统仅关注欧美史的局限）培养包容与反思行动（IB, 2013；Singh & Qi, 2013；Beckwitt et al., 2015）；三是全球参与，贯穿[[IB Primary Years Programme|小学项目]]（Primary Years Programme，PYP）、MYP 与 IBDP 各学科（如生物探讨全球流行病与食品安全，政治从地方与全球视角探讨权力与民主）。部分公立学校教师因此将 IB 视为 CCSS 的升级版，强调跨学科、建构主义学习与通用学科素养（Mathews & Mathew, 2012）。
+> - **以国际情怀重构课程与教学** 相较于缺乏外语要求与[[Global Perspectives|全球视野]]的州立[[Common Core State Standards|共同核心标准]]（Common Core State Standards，CCSS）与 AP，IB 以[[International-mindedness|国际情怀]]统领课程，涵盖三大要素（Abrioux & Rutherford, 2013）：一是多元语言（Multilingualism），强制要求英语之外至少掌握一门外语，促使公立学校增设语言课程；二是跨文化理解，通过减少偏见歧视、反思文化多面性与视角差异及全球史视野（打破传统仅关注欧美史的局限）培养包容与反思行动（IB, 2013；Singh & Qi, 2013；Beckwitt et al., 2015）；三是全球参与，贯穿小学项目（[[IB Primary Years Programme|Primary Years Programme]]，PYP）、MYP 与 IBDP 各学科（如生物探讨全球流行病与食品安全，政治从地方与全球视角探讨权力与民主）。部分公立学校教师因此将 IB 视为 CCSS 的升级版，强调跨学科、[[Constructivist Paradigm|建构主义]]学习与通用学科素养（Mathews & Mathew, 2012）。
 > - **拓展与“IB 世界”国际社区的联结** IB 用户已超过百万，超越单纯课程成为具有使命号召力的国际性社会运动（Tarc, 2009）。学校经历严格认证、学生与家长签署协议并接受学术训练的仪式化过程，塑造了强烈的身份认同，并通过“IB 世界”（IB World）平台与他国学校建立友好学校联系与跨文化互动。
 > - **增强学生双向跨国流动** IBDP 成绩获全球多国卓越大学认可，既为美国公立学校学生（尤其是少数族裔学生）开辟进入欧洲、亚洲与南美大学的深造通道，也使美国公立 IB 学校成为他国学生进入美国高水平大学的阶梯。
 
 > [!sub-claim] 2. 沉浸于 IB 教学体系提升了美国公立学校教师的教学策略、身份认同与教学创造力
 
 > [!feature] IB 对美国教师专业发展的四重积极作用
-> - **丰富且有效的课堂教学策略** 与传统美国中学教师相比，IB 教师更频繁实施差异化教学、脚手架、体验式学习、基于探究的教学、合作学习、以学生为中心的教学与建构主义教学法，课堂管理更有效且注重个性化指导与高阶思维培养（Culross & Tarver, 2011）。
-> - **多元评估与支持性师生关系** 课堂评估采用小组讨论、学生主导演示、朗读、演讲与动手制作作品等方式，教师在课堂中表现出更多关怀、鼓励与尊重，更易建立支持性师生关系（Hutchings, 2010）。
+> - **丰富且有效的课堂教学策略** 与传统美国中学教师相比，IB 教师更频繁实施[[Differentiated Instruction|差异化教学]]、[[Scaffolding|脚手架]]、体验式学习、基于探究的教学、[[Cooperative Learning|合作学习]]、以学生为中心的教学与[[Constructivist Instruction|建构主义教学法]]，[[Classroom Management|课堂管理]]更有效且注重个性化指导与高阶思维培养（Culross & Tarver, 2011）。
+> - **多元评估与支持性[[Student-Teacher Relationship|师生关系]]** 课堂评估采用小组讨论、学生主导演示、朗读、演讲与动手制作作品等方式，教师在课堂中表现出更多关怀、鼓励与尊重，更易建立支持性师生关系（Hutchings, 2010）。
 > - **深层的教育者身份重构** 沉浸在“IB 的工作方式”中的制度化力量实质性改变了教师理解教育现象与教学法的方式，塑造了独特的教育信念、价值观与 IB 教育者身份认同（Bunnell et al., 2019）。
-> - **激发教师教学创造力** IB 赋予教师较大的课程与教学设计自主空间，要求在教学中融合全球意识、批判性思维与探究学习，使教师作为学习促进者与学生成为学习的共同创造者（Turner, 2013；Pendergast et al., 2014）。
+> - **激发教师教学创造力** IB 赋予教师较大的课程与[[Instructional Design|教学设计]]自主空间，要求在教学中融合全球意识、批判性思维与探究学习，使教师作为学习促进者与学生成为学习的共同创造者（Turner, 2013；Pendergast et al., 2014）。
 
 ---
 
@@ -254,7 +315,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 新自由主义与实用主义哲学使主流社会对 IB 保持缄默支持
 
 > [!warrant] 为何本土争议未能改变美国联邦政府的政策立场
-> 美国教育政策的主导意识形态仍是[[Neoliberalism|新自由主义]]。出于维持国际竞争力与提升国家创新力的经济动机，联邦政策高度聚焦提高学业标准与完善评估体系，而 IB 恰好提供了具备严格学术标准、全面内外评估及大学与职场准备导向的成熟模板。与本土 AP 相比，IB 更具现代化理念，其学习者形象契合美国 21 世纪技能与全球和文化素养框架。在实用主义与新自由主义逻辑下，只要 IB 能够增强美国的人力资本与技术创新能力，大多数民众便对其保持缄默支持。由此可见，任何国际教育项目进入特定国家均会经历本土化过程，保持思想开放与文化自信方能将其转化为以我为主、为我所用的优质资源。
+> 美国教育政策的主导意识形态仍是[[Neoliberalism|新自由主义]]。出于维持国际竞争力与提升国家创新力的经济动机，联邦政策高度聚焦提高学业标准与完善评估体系，而 IB 恰好提供了具备严格学术标准、全面内外评估及大学与职场准备导向的成熟模板。与本土 AP 相比，IB 更具现代化理念，其学习者形象契合美国 21 世纪技能与全球和文化素养框架。在实用主义与新自由主义逻辑下，只要 IB 能够增强美国的人力资本与技术创新能力，大多数民众便对其保持缄默支持。由此可见，任何国际教育项目进入特定国家均会经历本土化过程，保持[[Open-Mindedness|思想开放]]与文化自信方能将其转化为以我为主、为我所用的优质资源。
 
 ---
 
@@ -280,7 +341,7 @@ issuing_organization: ""
 > 世界一流的教育系统建立在能使学生为大学和职业做好准备（College-ready and Career-ready）的标准、基于高标准的丰富且有吸引力的课程，以及与标准相匹配的高质量评估之上。一种很有前景的策略是让更多学生参与到预科课程（比如 AP 或 IB）中。ARRA 拨款可以用于支持低成就学生成功地参与预科课程、资助低收入学生参加 AP 或 IB 考试，或者培训教授预科课程的教师（王志强, 2010）。
 
 > [!citation-card] 国际文凭组织论跨文化理解目标
-> 学生要学会批判地评估不同的信念、价值、经验和认知方式，从而理解这个世界丰富的文化遗产（IB, 2013, p. 27）。
+> 学生要学会批判地评估不同的信念、价值、经验和[[Ways of Knowing|认知方式]]，从而理解这个世界丰富的文化遗产（IB, 2013, p. 27）。
 
 ---
 

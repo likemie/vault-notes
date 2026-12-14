@@ -222,6 +222,7 @@ updated: 2026-12-14
 > | [[Argument_Slethaug_2010_InternationalEducation\|Slethaug (2010, p. 26)]] | 香港国际学校日常运营 | 年学费支出 | 10,000–20,000 美元区间 | 当期文献记录价格，凸显高昂的阶层经济准入门槛 |
 > | [[Argument_Slethaug_2010_InternationalEducation\|Slethaug (2010, pp. 24–25)]] | 香港[[English Schools Foundation Hong Kong\|英基学校协会]]（ESF） | 本地华人学生占比 | 40%–50% | 反映大型外籍办学体系中本土生源的渗透 |
 > | [[Argument_Beech_2009_GlobalGarden\|Beech (2009b, p. 344)]] | 2000 年代中叶跨国集团运营 | [[GEMS Education\|GEMS]] 集团办学网络 | 在 7 个国家（阿联酋、英国、印度、卡塔尔、德国、利比亚、约旦）运营逾 65 所学校 | 展现跨国商业资本连锁办学与政府咨询中介双重功能 |
+> | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 2010 年 3 月全球国际学校规模 | 学校总数、覆盖国家与学生体量 | 全球 236 个国家和地区共 5,600 所国际学校、服务 260 万名儿童；预计 2020 年增至 15,000 所；GEMS 目标 2020 年达 5,000 所 | 引用 ISC Research 与媒体预测数据，反映商业化扩张趋势与跨国连锁野心 |
 
 ---
 
@@ -248,6 +249,7 @@ updated: 2026-12-14
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Peterson_1987_OpenCourt|Peterson (1987)]] — 系统分析国际学校的国家课程并行与共同资格创制（[[Argument_Peterson_1987_OpenCourt_Ch02|Ch. 2]]），以及地方社会联系、创新课程实施与 UWC 多样化实践（[[Argument_Peterson_1987_OpenCourt_Ch08|Ch. 8]]）。
 > - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 梳理国际学校全球规模增长、生源从侨民向本地精英的转变，以及第四文化认同与师资短缺问题。
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 剖析国际学校在实用主义与理想主义双重路径下的商业连锁扩张，并提出 IB 世界学校可能促成跨国精英形成[[Class Consciousness|阶级意识]]。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 论述 GEMS 等跨国教育财团的连锁扩张，揭示国际学校作为全球精英再生产与政府政策咨询中介的深层机制。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 剖析新加坡强发展型国家在特许名校创办国际学校时，运用 50% 公民配额、强制双语与国民教育大纲实施国家规制的[[Institutional Logics|制度逻辑]]。
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 阐述新加坡双语教育规划与英语[[Language-of-State|国家语言]]地位对国际涉外人才吸引及本土学校涉外延伸的宏观支撑。

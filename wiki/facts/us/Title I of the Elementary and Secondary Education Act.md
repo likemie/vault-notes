@@ -29,14 +29,15 @@ tags:
   - region/us
   - level/k12
 related_concepts:
+  - "[[Language Experience Approach]]"
   - "[[Academic Achievement]]"
   - "[[Categorical Funding]]"
   - "[[Evidence Standards]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Whole-School Improvement]]"
+  - "[[Summer Vacation Length]]"
   - "[[Document]]"
   - "[[Evidence-Based Education]]"
-  - "[[Paradigm]]"
 related_methods:
   - "[[Experimental Research]]"
   - "[[Correlational Research]]"
@@ -54,6 +55,7 @@ related_arguments:
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
   - "[[Argument_Gorard_2020_ROE]]"
+  - "[[Argument_Zhang_2021_SFE]]"
 confidence: high
 status: active
 created: 2026-09-17
@@ -64,8 +66,8 @@ updated: 2026-12-07
 
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 1965 年由林登·约翰逊（Lyndon B. Johnson）总统签署《[[Elementary and Secondary Education Act of 1965\|初等与中等教育法]]（Elementary and Secondary Education Act of 1965, ESEA）》设立，后续历经 2001 年《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]（No Child Left Behind Act, NCLB）》与 2015 年《[[Every Student Succeeds Act\|每一个学生成功法]]（Every Student Succeeds Act, ESSA）》再授权，由[[United States Department of Education|美国联邦教育部]]（U.S. Department of Education）主导实施。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, p. 162)]]
-> - **适用地区 / 对象** 全美各州教育厅（State Educational Agency, SEA）、地方教育机构（Local Educational Agency, LEA）及贫困生比例较高的公立中小学校与低收入家庭学龄儿童。
-> - **问题背景** 作为向贫困宣战（War on Poverty）的核心教育支柱，政策旨在通过联邦补充性转移支付，打破贫困与低[[Academic Achievement|学业成就]]之间的代际循环，弥合处境不利儿童与同龄人之间的教育机会与学业鸿沟。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 164–165)]]
+> - **适用地区 / 对象** 全美各州教育厅（State Educational Agency, SEA）、地方教育机构（Local Educational Agency, [[Language Experience Approach|LEA]]）及贫困生比例较高的公立中小学校与低收入家庭学龄儿童。
+> - **问题背景** 作为向贫困宣战（War on Poverty）的[[CORE Education|核心教育]]支柱，政策旨在通过联邦补充性转移支付，打破贫困与低[[Academic Achievement|学业成就]]之间的代际循环，弥合处境不利儿童与同龄人之间的教育机会与学业鸿沟。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 164–165)]]
 > - **制度位置** Title I 是美国联邦基础教育中规模最大的专项拨款（[[Categorical Funding]]）。全国支出从 2010 年的 145 亿美元增至 2019 年的 159 亿美元，2021 财年拨款为 165 亿美元。ESSA 强调将 Title I 资金用于有证据支持的教育活动。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 162–164)]]
 
 ---
@@ -90,7 +92,7 @@ updated: 2026-12-07
 > - 1965 年 约翰逊总统签署《[[Elementary and Secondary Education Act of 1965\|初等与中等教育法]]》，正式设立 Title I 专项补偿拨款。
 > - 2001 年 布什总统签署《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》（NCLB），强化以标准化测验与[[Adequate Yearly Progress|适度年度进展]]（Adequate Yearly Progress, AYP）为导向的惩罚性行政问责。
 > - 2015 年 奥巴马总统签署《[[Every Student Succeeds Act\|每一个学生成功法]]》（ESSA），废除惩罚性问责，首次确立四级法定[[Evidence Standards\|证据标准]]（Tier 1–4），并将 Title I 学校改进专项拨款与循证实践采纳刚性绑定。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, p. 162)]]
-> - 2017 年 2017–2018 学年全美学区开始正式执行 ESSA 证据要求。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 175)]]
+> - 2017 年 2017–2018 学年全[[Philosophical Aesthetics|美学]]区开始正式执行 ESSA 证据要求。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 175)]]
 
 ---
 
@@ -101,7 +103,7 @@ updated: 2026-12-07
 > - **政策工具** 联邦项目资金直拨、校级[[Whole-School Improvement|全校改进]]项目自主权、外购商业教学软件与专业发展合同。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 167–170)]]
 
 > [!pathways] 实施路径
-> - **中央到地方分配机制** 联邦资金按人口普查贫困数据下拨至各州，各州转拨至学区；大型学区通常将约三分之二资金按校内贫困生规模下达给各公立学校用于全校项目（采购师资编制、辅导服务、软件教材），约三分之一保留在学区中心办公室用于跨校通识培训、暑期项目及教学辅导支持。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, p. 167)]]
+> - **中央到地方分配机制** 联邦资金按人口普查贫困数据下拨至各州，各州转拨至学区；大型学区通常将约三分之二资金按校内贫困生规模下达给各公立学校用于全校项目（采购师资编制、辅导服务、软件教材），约三分之一保留在学区中心办公室用于跨校通识培训、[[Summer Vacation Length|暑期]]项目及教学辅导支持。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, p. 167)]]
 > - **合规与实质有效性断裂** 实证审计显示，在大型城市学区中，超过 95% 的 Title I 支出能够满足 ESSA 的单项合格研究宽松门槛；然而当采用跨数据库全量证据评价时，仅有不到 60%（49%–58%）的资金投向了在广泛研究中获得稳定积极效应的实践。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 174–177)]]
 > - **法律实施前后无显著转变** ESSA 法定证据要求在 2017–2018 学年正式落地后，学区投向循证实践的资金占比在三年跟踪期间保持基本平稳，并未产生实质性转向。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 175–177)]]
 

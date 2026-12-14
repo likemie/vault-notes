@@ -37,6 +37,7 @@ related_concepts:
   - "[[Interpretive Paradigm]]"
   - "[[Philosophical Hermeneutics]]"
   - "[[Market Fundamentalism]]"
+  - "[[Student Attitude]]"
   - "[[Champ]]"
   - "[[Policy Translation]]"
   - "[[Creativity]]"
@@ -53,6 +54,7 @@ related_concepts:
   - "[[Evidence-Based Policy-Making]]"
   - "[[Hard Policy Transfer]]"
   - "[[Study Abroad]]"
+  - "[[Academisation]]"
   - "[[Epistemic Governance]]"
   - "[[Soft Power]]"
   - "[[Educational Diplomacy]]"
@@ -60,6 +62,10 @@ related_concepts:
   - "[[Education Export]]"
   - "[[Nation Branding]]"
   - "[[Bilingual Education Policy]]"
+  - "[[Social Economy]]"
+  - "[[Primary and Secondary Documents]]"
+  - "[[Professional Support Staff]]"
+  - "[[International Baccalaureate]]"
 related_methods:
   - "[[Discourse Analysis]]"
   - "[[Case Study]]"
@@ -98,6 +104,8 @@ related_arguments:
   - "[[Argument_Yang_2023_ICE]]"
   - "[[Argument_Chua_2011_CILP]]"
   - "[[Argument_Natario_2025_IndHE]]"
+  - "[[Argument_Resnik_2019_CSE]]"
+  - "[[Argument_Zhang_2021_SFE]]"
 related_facts:
   - "[[DARPA]]"
   - "[[National Institutes of Health]]"
@@ -121,12 +129,13 @@ related_facts:
   - "[[MOFCOM Scholarship]]"
   - "[[World Bank]]"
   - "[[ASEAN]]"
+  - "[[U.S. Department of Education International Strategy]]"
 related_theories:
+  - "[[Institutional Work]]"
   - "[[Institutional Logics]]"
   - "[[Beech's Model of Discourse Circulation]]"
   - "[[Developmental Network State]]"
   - "[[Integrated Marketing Communications Theory]]"
-  - "[[Institutional Work]]"
 related_persons:
   - "[[Karl Marx]]"
   - "[[Fred Block]]"
@@ -188,7 +197,7 @@ updated: 2026-12-14
 > 1. **文本搜集与谱系建构** 系统搜集国家母法、部委规章、中央与地方课程指南或国际组织白皮书，建立自上而下的政策指令链条并完成法案编目。
 > 2. **编码与制度功能解构** 提取法定赋权条款、关键概念定义与指标规定（如专利下放、反垄断豁免、[[Cooperative Research and Development Agreement|CRADA]] 授权），解构政策方案中的工具配置与微观干预机制。
 > 3. **意识形态与[[Discourse|话语]]反思** 细致比对文本表层的现代化修辞（如“市场化改革”、“跨学科综合”、“[[Country Ownership|国家自主拥有]]”）与其深层知识架构和排他性预设，识别两党政治妥协或外部规训机制。
-> 4. **多源材料[[Triangulation|三角互证]]与校准** 将政策法规文献与纵向实证数据（如资金流向、项目成果转移）、商业衍生出版物或[[Qualitative Interview|质性访谈]]进行交叉比对，检验文本承诺与实践落地的真实距离，避免落入将政策文字误当作教育现实的文献实证主义陷阱；在组织制度分析中，还可通过对比培训大纲、专业协会会议摘要、岗位招聘启事以及追踪战略政策从初稿到定稿的连续修订文本，识别日常制度工作与[[Institutional Logics|制度逻辑]]的变迁痕迹。[[Argument_Block_2008_PS|(Block, 2008, pp. 176–188)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 348–355)]]; [[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1056–1057)]]
+> 4. **多源材料[[Triangulation|三角互证]]与校准** 将政策法规文献与纵向实证数据（如资金流向、项目成果转移）、商业衍生出版物或[[Qualitative Interview|质性访谈]]进行交叉比对，检验文本承诺与实践落地的真实距离，避免落入将政策文字误当作教育现实的文献实证主义陷阱；在组织制度分析中，还可通过对比培训大纲、专业协会会议摘要、岗位招聘启事以及追踪战略政策从初稿到定稿的连续修订文本，识别日常[[Institutional Work|制度工作]]与[[Institutional Logics|制度逻辑]]的变迁痕迹。[[Argument_Block_2008_PS|(Block, 2008, pp. 176–188)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 348–355)]]; [[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1056–1057)]]
 
 > [!dimension] 文献分析的三种理论传统（Jupp & Norris, 1993）
 > - **实证主义传统（positivist approach）** 主张客观、系统、理性和量化的研究，寻求文本中的客观事实与频率证据（如 Halstead, 1988 对媒体文献的量化考察）。
@@ -198,7 +207,7 @@ updated: 2026-12-14
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 追溯教育政策的历史演变；研究课程、教科书和教学理念的长时段变迁；分析教育机构或制度的起源与发展；揭示政策制定过程中的幕后博弈和意识形态预设；审视特定时代的教育价值观与社会态度；解构国家教育法案、课程大纲与商业教辅文本之间的制度张力与实践脱节（如 Beech, 2009b）。
+> - **适合使用** 追溯教育政策的历史演变；研究课程、教科书和教学理念的长时段变迁；分析教育机构或制度的起源与发展；揭示政策制定过程中的幕后博弈和意识形态预设；审视特定时代的教育价值观与社会[[Student Attitude|态度]]；解构国家教育法案、课程大纲与商业教辅文本之间的制度张力与实践脱节（如 Beech, 2009b）。
 > - **谨慎使用** 单独依赖官方档案（容易偏向自上而下的视角，忽视工人阶级、女性和少数族裔的声音）；研究涉及课堂教学和师生互动等微观实践时需辅以其他方法；文献幸存率不均，需要明示材料缺失可能造成的偏误。
 > - **不适合使用** 需要测量因果效应或进行统计推断的问题；需要实时观察行为或互动的问题；涉及无文献记录的群体或事件时（文献分析无法创造不存在的记录）。
 
@@ -243,14 +252,14 @@ updated: 2026-12-14
 > - [[Argument_Legrand_2012_PolStud|Legrand (2012)]] — 结合政府白皮书、财政部与内阁府政策规程（《[[The Green Book|绿皮书]]》《紫红皮书》）以及议会特别委员会调研报告等官方政策文献，系统考察英国新工党[[Evidence-Based Policy-Making|循证决策]]治理制度对跨国政策借鉴与评估技术[[Hard Policy Transfer|硬转移]]的驱动机制。
 > - [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025, pp. 1047–1048)]] — 综合梳理[[Ministry of Education of the People's Republic of China|中国教育部]]与[[MOFCOM Scholarship|商务部奖学金]]政策指南、中柬高校合作谅解备忘录（MOU）、官方来华[[Study Abroad|留学]]生统计年鉴、受援国发展合作报告以及高教 ICT 研修班日程记录等一手政策文献与机构数据，对对外高教合作机制开展三角核实。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009, pp. 24, 28–32)]] — 结合经合组织官方白皮书、各国教育部政策报告与大众媒体报道篇幅统计（如德国 687 个版面 vs 芬兰 8 个版面），运用政策与媒体文献分析揭示跨国测评数据的媒介化传播与国内政策合法化辩护机制。
-> - [[Argument_Zapp_2017_IJED|Zapp (2017)]] — 对[[World Bank|世界银行]]历届教育部门政策战略与《世界发展报告》展开文献引文分析，揭示多边机构从行政声明向学术化[[Epistemic Governance|认知治理]]的演变（pp. 7–8）。
+> - [[Argument_Zapp_2017_IJED|Zapp (2017)]] — 对[[World Bank|世界银行]]历届教育部门政策战略与《世界发展报告》展开文献引文分析，揭示多边机构从行政声明向[[Academisation|学术化]][[Epistemic Governance|认知治理]]的演变（pp. 7–8）。
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022, pp. 79–86)]] — 结合中国高教改革法规、留学生统计年鉴与智库[[Soft Power|软实力]]指数开展政策文献与统计综合分析，解构[[Educational Diplomacy|教育外交]]的三大支柱与[[Geopolitics|地缘政治]]转化制约。
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 结合区域自贸协定、中国—[[ASEAN|东盟]]战略伙伴关系愿景、国家全会决议及部区共建纪要等官方政策文献，系统梳理跨国职业教育开放的政策脉络与制度演进（pp. 286–288, 292–293）。
 > - [[Argument_Yang_2017_MUE|杨九斌 (2017)]] — 运用政策文献与历史档案分析，梳理二战后至卫星危机前后美国联邦大学科研资助政策演进，解析[[Harry S. Truman|杜鲁门]]国防计划性资助与后卫星时代以基金会为代表的自由基础研究转向。
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 汇编芬兰 2010–2020 年间关于[[Education Export|教育出口]]的 16 份关键政策文献（含 5 份核心实践文本与 11 份支撑政策），运用 Atlas.ti 对改革措施与指标展开系统节点编码（p. 5）。
 > - [[Argument_Yang_2023_ICE|杨明全和邓丽 (2023)]] — 系统梳理芬兰[[Nation Branding|国家品牌]]代表团报告、教育出口战略与海外媒体文本，运用[[Integrated Marketing Communications Theory|整合营销传播]]分析框架解构国家教育品牌形象建构与传播策略（pp. 3–9）。
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 综合运用政策文本分析、课程大纲与官方统计数据，系统解构新加坡自上而下的语言教育规划体系，揭示懂英语[[Bilingual Education Policy|双语政策]]的运行机制与成效局限（pp. 125–142）。
-> - [[Argument_Natario_2025_IndHE|Natário and Oliveira (2025)]] — 依托政府、创新署及高校官方平台与社会经济组织一手文献，结合学术数据库定向检索，系统分析葡萄牙理工学院四个区域创新与共创案例。
-> - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 提出通过对比职业协会大纲、会议摘要与岗位招聘启事识别制度逻辑变迁，并追踪专业支持人员撰写的战略政策连续修订草案以捕捉日常[[Institutional Work|制度工作]]（pp. 1056–1057）。
-> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 分析 IBO 在线政策文件、全球研究部学生表现简报、西班牙国家官方公报法令与年度报告统计，并与五国访谈三角互证 DP 大学入学认证进程。
-> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 结合美国联邦教育法案、教育部资助指南与国际教育战略文本，以及威斯康辛大学、NCES 与 SRI Education 的二手统计报告，分析 IB 在美国公立学校快速扩张的政策成因与多维影响。
+> - [[Argument_Natario_2025_IndHE|Natário and Oliveira (2025)]] — 依托政府、创新署及高校官方平台与[[Social Economy|社会经济]]组织[[Primary and Secondary Documents|一手文献]]，结合学术数据库定向检索，系统分析葡萄牙理工学院四个区域创新与共创案例。
+> - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 提出通过对比职业协会大纲、会议摘要与岗位招聘启事识别制度逻辑变迁，并追踪[[Professional Support Staff|专业支持人员]]撰写的战略政策连续修订草案以捕捉日常[[Institutional Work|制度工作]]（pp. 1056–1057）。
+> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 分析 [[International Baccalaureate|IBO]] 在线政策文件、全球研究部学生表现简报、西班牙国家官方公报法令与年度报告统计，并与五国访谈三角互证 DP 大学入学认证进程。
+> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 结合美国联邦教育法案、教育部资助指南与[[U.S. Department of Education International Strategy|国际教育战略]]文本，以及威斯康辛大学、NCES 与 SRI Education 的二手统计报告，分析 IB 在美国公立学校快速扩张的政策成因与多维影响。

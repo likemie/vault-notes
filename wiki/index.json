@@ -22063,6 +22063,18 @@
     ]
   },
   {
+    "title": "Class Consciousness",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Class Consciousness.md",
+    "aliases": [
+      "阶级意识",
+      "class-in-itself",
+      "class-for-itself",
+      "自在阶级",
+      "自为阶级"
+    ]
+  },
+  {
     "title": "Class-Differentiated Help-Seeking",
     "type": "concept",
     "path": "wiki/concepts/sociology-of-education/Class-Differentiated Help-Seeking.md",
@@ -23299,6 +23311,16 @@
       "学生非正常流动",
       "transiency in education",
       "school transiency"
+    ]
+  },
+  {
+    "title": "Transnational Capitalist Class",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Transnational Capitalist Class.md",
+    "aliases": [
+      "跨国资本家阶级",
+      "跨国资产阶级",
+      "TCC"
     ]
   },
   {
@@ -59958,6 +59980,11 @@
     "title": "Argument_Lim_2015_CurricInq",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Curriculum Inquiry/Argument_Lim_2015_CurricInq.md"
+  },
+  {
+    "title": "Argument_Bunnell_2010_Discourse",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md"
   },
   {
     "title": "Argument_Gorur_2014_Discourse",

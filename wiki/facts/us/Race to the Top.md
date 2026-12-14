@@ -28,6 +28,7 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[College and Career Readiness]]"
   - "[[Charter Schools]]"
+  - "[[Student Attitude]]"
   - "[[Counterpart Funds]]"
   - "[[Test-Based Accountability]]"
   - "[[Philosophical Aesthetics]]"
@@ -38,12 +39,14 @@ related_concepts:
   - "[[Catalytic Philanthropy]]"
   - "[[Gatekeepers]]"
   - "[[Document]]"
+  - "[[IB Diploma Programme]]"
 related_theories: []
 related_methods:
   - "[[Value-Added Model]]"
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[American Recovery and Reinvestment Act of 2009]]"
   - "[[United States Department of Education]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Common Core State Standards]]"
@@ -60,6 +63,7 @@ related_arguments:
   - "[[Argument_McDonnell_2013_AmJE]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Verger_2019_Discourse]]"
+  - "[[Argument_Zhang_2021_SFE]]"
 confidence: high
 status: completed
 created: 2026-09-26
@@ -72,7 +76,7 @@ updated: 2026-11-19
 > 力争上游计划（Race to the Top, RTTT）是美国联邦政府在 2009 年经济大衰退背景下，由总统贝拉克·奥巴马（Barack Obama）与教育部长阿恩·邓肯（Arne Duncan）主导设立的总额达 43.5 亿美元的国家级竞争性教育资助工程。该计划打破了联邦向各州按人口公式划拨教育经费的历史传统，运用巨额竞争性财政奖励诱导各州启动系统性教育治理与学术标准变革。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 6, 16–17)]]
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 2009 年由《美国复苏与再投资法案》（American Recovery and Reinvestment Act, ARRA）正式授权立项，2010 年开展第一轮与第二轮全美州级评选，随后扩展至早期学习挑战（Early Learning Challenge）与学区级竞赛，主要资助周期持续至 2015 年。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 50)]]
+> - **立项时间 / 周期** 2009 年由《[[American Recovery and Reinvestment Act of 2009|美国复苏与再投资法案]]》（American Recovery and Reinvestment Act, ARRA）正式授权立项，2010 年开展第一轮与第二轮全美州级评选，随后扩展至早期学习挑战（Early Learning Challenge）与学区级竞赛，主要资助周期持续至 2015 年。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 50)]]
 > - **发起方与资助机制** 由[[United States Department of Education|美国联邦教育部]]直接设立和监管，全额由联邦特别财政基金划拨，采用自愿申请、同行独立盲审打分、分轮择优差额资助的市场化竞赛模式。
 > - **覆盖范围与对象** 全美 50 个州及哥伦比亚特区均有资格由州长牵头申报；最终共有 18 个州及华盛顿特区在各轮州级竞赛中胜出，覆盖了全美数千个公立学区与上千万名中小学生。
 > - **核心问题导向** 应对美国长期以来各州学术标准割裂严重、中小学生在国际测评中表现平庸、各州为应付《不让一个孩子掉队法》（[[No Child Left Behind Act 2001|NCLB]]）考核竞相调低及格切分点（Race to the bottom）的体制危机，旨在为国家[[Knowledge-Based Economy|知识经济]]重塑高标准与问责生态。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 8–10)]]
@@ -108,7 +112,7 @@ updated: 2026-11-19
 > [!actor-grid] 实施协同矩阵
 > - **联邦资助与裁决机构** 美国教育部设立专门的评审监督办公室，组织外部跨学科专家实施独立双盲评审，依据打分矩阵裁定拨款分配，并行使年度履约审计权。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 50)]]
 > - **州级领导与协调主体** 各州州长、州教育委员会（SBE）与州教育厅（SDE）充当法定申请主体，负责协调州议会修改法律、清理[[Charter Schools|特许学校]]数量上限，并推动标准落地。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 17)]]
-> - **地方学区与教师工会** 基层学区负责编制具体实施计划，教师工会参与签署合作谅解备忘录，但其对绩效挂钩条款的保留态度构成了持续的政治博弈点。
+> - **地方学区与教师工会** 基层学区负责编制具体实施计划，教师工会参与签署合作谅解备忘录，但其对绩效挂钩条款的保留[[Student Attitude|态度]]构成了持续的政治博弈点。
 > - **慈善资本与中介智库** [[Bill & Melinda Gates Foundation|比尔与梅琳达·盖茨基金会]]提供数千万美元的[[Counterpart Funds|配套资金]]，资助 [[Achieve]] 智库与独立顾问团队进驻各州协助编制申请文本与撰写对标报告。
 
 > [!pathways] 实施路径与管理
@@ -181,4 +185,4 @@ updated: 2026-11-19
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 深入剖析 RTTT 43.5 亿美元资金如何作为外生制度动能将各州采纳窗口急剧压缩至数月的核心[[Document|文献]]。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 考证 RTTT 推动增值模型绑定教师解聘考核及其引发的中产阶级[[Opt-Out Movement|退考运动]]的实证研究。
-> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 指出 IB 是力争上游激励金的重要受益者，以西雅图兰顿学区借 IBDP 提升少数族裔参与并获 4,000 万美元资助为例说明联邦竞争性拨款对 IB 扩张的推动。
+> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 指出 IB 是力争上游激励金的重要受益者，以西雅图兰顿学区借 [[IB Diploma Programme|IBDP]] 提升少数族裔参与并获 4,000 万美元资助为例说明联邦竞争性拨款对 IB 扩张的推动。
