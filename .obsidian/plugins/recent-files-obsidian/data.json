@@ -5,6 +5,10 @@
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md"
     },
     {
+      "basename": "05 黑格尔",
+      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/05 黑格尔.md"
+    },
+    {
       "basename": "Argument_Resnik_2019_CSE",
       "path": "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_ONeill_2016_Report",
       "path": "wiki/arguments/reports-policy-documents/Argument_ONeill_2016_Report.md"
-    },
-    {
-      "basename": "Argument_OConnor_2020_AJLL",
-      "path": "wiki/arguments/journal-articles/Australian Journal of Language and Literacy/Argument_OConnor_2020_AJLL.md"
     }
   ],
   "omittedPaths": [],

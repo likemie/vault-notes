@@ -9,7 +9,7 @@ subtype: policy
 region: "china"
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 0
+fact_related_count: 7
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -18,6 +18,17 @@ tags:
   - region/china
   - policy/education-law
   - theme/international-schooling
+related_concepts:
+  - "[[International Education]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[International Schools]]"
+related_theories:
+  - "[[Dual-Guarantees Thesis]]"
+related_facts:
+  - "[[Education International]]"
+related_arguments:
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
 confidence: medium
 status: active
 created: 2026-12-15
@@ -44,8 +55,8 @@ updated: 2026-12-15
 ---
 
 > [!finding-cards] 市场反应与研究意义
-> - **资本市场即时震荡** 修订草案公布后，在香港证券交易所上市、主营中国内地教育投资的 9 家公司（如睿见教育 Wisdom Education International）股价随即下跌 20%–40%。
-> - **新纪元政治脆弱性实证** 该事件表明中国教育监管政策可在缺乏预警的情况下骤然收紧，投资环境对政策变动的敏感度极高，打破了国际教育投资“稳固低风险”的预期。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 71)]]
+> - **资本市场即时震荡** 修订草案公布后，在香港证券交易所上市、主营中国内地教育投资的 9 家公司（如睿见教育 Wisdom [[Education International]]）股价随即下跌 20%–40%。
+> - **新纪元政治脆弱性实证** 该事件表明中国教育监管政策可在缺乏预警的情况下骤然收紧，投资环境对政策变动的敏感度极高，打破了[[International Education|国际教育]]投资“稳固低风险”的预期。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 71)]]
 
 ---
 
@@ -58,4 +69,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以 2018 年 8 月《民办教育促进法》修订草案及 9 家港股教育公司股价下跌 20%–40% 为核心案例，论证国际学校投资在新纪元的极端政治脆弱性（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, p. 71]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以 2018 年 8 月《民办教育促进法》修订草案及 9 家港股教育公司股价下跌 20%–40% 为核心案例，论证[[International Schools|国际学校]]投资在新纪元的极端政治脆弱性（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, p. 71]]）。

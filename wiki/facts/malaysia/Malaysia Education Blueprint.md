@@ -9,7 +9,7 @@ subtype: policy
 region: "malaysia"
 fact_region: "malaysia"
 fact_kind: "policy"
-fact_related_count: 0
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -18,6 +18,15 @@ tags:
   - region/malaysia
   - policy/national-strategy
   - theme/international-schooling
+related_concepts:
+  - "[[International Education Hubs]]"
+  - "[[International Schools]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
+related_theories:
+  - "[[One Field Two-Sectors Model]]"
+related_arguments:
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
 confidence: medium
 status: active
 created: 2026-12-15
@@ -28,13 +37,13 @@ updated: 2026-12-15
 
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 由马来西亚教育部（Malaysian Education Ministry）制定，实施周期为 2013–2025 年。
-> - **适用地区 / 对象** 马来西亚全国教育体系及面向外资开放的国际教育枢纽（如班达尔、依斯干达教育城 EduCity）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 64)]]
+> - **适用地区 / 对象** 马来西亚全国教育体系及面向外资开放的[[International Education Hubs|国际教育枢纽]]（如班达尔、依斯干达教育城 EduCity）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 64)]]
 > - **问题背景** 新兴经济体在吸引敏感于政治突变的外国直接投资时，需要展示长期、稳定的政策承诺，同时借助国际品牌学校提升本地教育标准与区域枢纽吸引力。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]
 
 ---
 
 > [!claim] 政策核心
-> 《马来西亚教育蓝图（2013–2025）》作为一项长达 12 年的国家规划，将提升教育标准与吸引外国投资相结合，通过明确的长期政策预期为国际学校品牌入驻新市镇及教育枢纽提供制度保障。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]
+> 《马来西亚教育蓝图（2013–2025）》作为一项长达 12 年的国家规划，将提升教育标准与吸引外国投资相结合，通过明确的长期政策预期为[[International Schools|国际学校]]品牌入驻新市镇及教育枢纽提供制度保障。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 提升全国教育标准，并借助长期政策稳定性吸引对政治变动高度敏感的外国资本投资马来西亚。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]

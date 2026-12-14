@@ -2172,7 +2172,9 @@
     "Barr Greenfield, 1975": "Barr Greenfield, 1975",
     "Barratt (1971)": "Barratt, 1971",
     "Barratt Hacking et al. (2017)": "Barratt Hacking et al., 2017",
+    "Barratt Hacking et al. (2018)": "Barratt Hacking et al., 2018",
     "Barratt Hacking et al., 2017": "Barratt Hacking et al., 2017",
+    "Barratt Hacking et al., 2018": "Barratt Hacking et al., 2018",
     "Barratt, 1971": "Barratt, 1971",
     "Barre et al. (2011)": "Barre et al., 2011",
     "Barre et al., 2011": "Barre et al., 2011",
@@ -4255,24 +4257,32 @@
     "Bunnell (2014)": "Bunnell, 2014",
     "Bunnell (2015a)": "Bunnell, 2015a",
     "Bunnell (2015b)": "Bunnell, 2015b",
+    "Bunnell (2015c)": "Bunnell, 2015c",
     "Bunnell (2016)": "Bunnell, 2016",
-    "Bunnell (2017)": "Bunnell, 2017",
+    "Bunnell (2017a)": "Bunnell, 2017a",
+    "Bunnell (2017b)": "Bunnell, 2017b",
+    "Bunnell (2018)": "Bunnell, 2018",
+    "Bunnell et al. (2017)": "Bunnell et al., 2017",
     "Bunnell et al. (2019)": "Bunnell et al., 2019",
     "Bunnell et al. (2020a)": "Bunnell et al., 2020a",
     "Bunnell et al. (2020b)": "Bunnell et al., 2020b",
+    "Bunnell et al., 2017": "Bunnell et al., 2017",
     "Bunnell et al., 2019": "Bunnell et al., 2019",
     "Bunnell et al., 2020a": "Bunnell et al., 2020a",
     "Bunnell et al., 2020b": "Bunnell et al., 2020b",
     "Bunnell, 2009": "Bunnell, 2009",
     "Bunnell, 2012": "Bunnell, 2012",
     "Bunnell, 2014": "Bunnell, 2014",
-    "Bunnell, 2015a": "Bunnell, 2015b",
+    "Bunnell, 2015a": "Bunnell, 2015c",
     "Bunnell, 2015b": "Bunnell, 2015b",
-    "Bunnell, 2015d": "Bunnell, 2015a",
+    "Bunnell, 2015c": "Bunnell, 2015a",
+    "Bunnell, 2015d": "Bunnell, 2015b",
     "Bunnell, 2016": "Bunnell, 2016",
     "Bunnell, 2016a": "Bunnell, 2016",
-    "Bunnell, 2017": "Bunnell, 2017",
-    "Bunnell, 2017a": "Bunnell, 2017",
+    "Bunnell, 2017": "Bunnell, 2017b",
+    "Bunnell, 2017a": "Bunnell, 2017a",
+    "Bunnell, 2017b": "Bunnell, 2017b",
+    "Bunnell, 2018": "Bunnell, 2018",
     "Burawoy (1998)": "Burawoy, 1998",
     "Burawoy et al. (2000)": "Burawoy et al., 2000",
     "Burawoy et al., 2000": "Burawoy et al., 2000",
@@ -10371,9 +10381,11 @@
     "Garzon et al. (2019)": "Garzon et al., 2019",
     "Garzon et al., 2019": "Garzon et al., 2019",
     "Gaskell (2016)": "Gaskell, 2016",
+    "Gaskell (2017)": "Gaskell, 2017",
     "Gaskell et al. (1994)": "Gaskell et al., 1994",
     "Gaskell et al., 1994": "Gaskell et al., 1994",
     "Gaskell, 2016": "Gaskell, 2016",
+    "Gaskell, 2017": "Gaskell, 2017",
     "Gassler (1992)": "Gassler, 1992",
     "Gassler, 1992": "Gassler, 1992",
     "Gast & Ledford (2014)": "Gast & Ledford, 2014",
@@ -10754,6 +10766,8 @@
     "Gladney-Campbell (2024)": "Gladney-Campbell, 2024",
     "Gladney-Campbell, 2024": "Gladney-Campbell, 2024",
     "Glaeser (1998)": "Glaeser, 1998",
+    "Glaeser et al. (2017)": "Glaeser et al., 2017",
+    "Glaeser et al., 2017": "Glaeser et al., 2017",
     "Glaeser, 1998": "Glaeser, 1998",
     "Glas (2016)": "Glas, 2016",
     "Glas, 2016": "Glas, 2016",
@@ -11894,6 +11908,8 @@
     "Halffman & Radder, 2015": "Halffman & Radder, 2015",
     "Halic (2013)": "Halic, 2013",
     "Halic, 2013": "Halic, 2013",
+    "Halicioglu (2015)": "Halicioglu, 2015",
+    "Halicioglu, 2015": "Halicioglu, 2015",
     "Halina (2021)": "Halina, 2021",
     "Halina, 2021": "Halina, 2021",
     "Hall & Burns (2018)": "Hall & Burns, 2018",
@@ -11980,6 +11996,8 @@
     "Hamblin, 1970": "Hamblin, 1970",
     "Hambur et al. (2002)": "Hambur et al., 2002",
     "Hambur et al., 2002": "Hambur et al., 2002",
+    "Hamdan (2018)": "Hamdan, 2018",
+    "Hamdan, 2018": "Hamdan, 2018",
     "Hamers (1998)": "Hamers, 1998",
     "Hamers, 1998": "Hamers, 1998",
     "Hamid (2010)": "Hamid, 2010",
@@ -15303,6 +15321,11 @@
     "Keehn, 2008": "Keehn, 2008",
     "Keeley (1996)": "Keeley, 1996",
     "Keeley, 1996": "Keeley, 1996",
+    "Keeling (2016)": "Keeling, 2016",
+    "Keeling (2017)": "Keeling, 2017",
+    "Keeling, 2016": "Keeling, 2016",
+    "Keeling, 2017": "Keeling, 2017",
+    "Keeling, 2017a": "Keeling, 2017",
     "Keenan & Grady (2014)": "Keenan & Grady, 2014",
     "Keenan & Grady, 2014": "Keenan & Grady, 2014",
     "Keenan (1977)": "Keenan, 1977",
@@ -15374,6 +15397,7 @@
     "Kelly (2014a)": "Kelly, 2014a",
     "Kelly (2014b)": "Kelly, 2014b",
     "Kelly (2016)": "Kelly, 2016",
+    "Kelly (2017)": "Kelly, 2017",
     "Kelly et al. (2001)": "Kelly et al., 2001",
     "Kelly et al., 2001": "Kelly et al., 2001",
     "Kelly, 1955": "Kelly, 1955",
@@ -15388,6 +15412,7 @@
     "Kelly, 2014a": "Kelly, 2014a",
     "Kelly, 2014b": "Kelly, 2014b",
     "Kelly, 2016": "Kelly, 2016",
+    "Kelly, 2017": "Kelly, 2017",
     "Kelman (1967)": "Kelman, 1967",
     "Kelman, 1967": "Kelman, 1967",
     "Kemal (1986)": "Kemal, 1986",
@@ -20277,7 +20302,9 @@
     "Mora (1996)": "Mora, 1996",
     "Mora, 1996": "Mora, 1996",
     "Morales (2011)": "Morales, 2011",
+    "Morales (2015)": "Morales, 2015",
     "Morales, 2011": "Morales, 2011",
+    "Morales, 2015": "Morales, 2015",
     "Morales-Gómez & Torres (1990)": "Morales-Gómez & Torres, 1990",
     "Morales-Gómez & Torres, 1990": "Morales-Gómez & Torres, 1990",
     "Moran et al. (2008)": "Moran et al., 2008",
@@ -22865,6 +22892,7 @@
     "Phillips (2012)": "Phillips, 2012",
     "Phillips (2014)": "Phillips, 2014",
     "Phillips (2016)": "Phillips, 2016",
+    "Phillips (2017)": "Phillips, 2017",
     "Phillips (2019)": "Phillips, 2019",
     "Phillips (2020)": "Phillips, 2020",
     "Phillips (2021)": "Phillips, 2021",
@@ -22887,6 +22915,7 @@
     "Phillips, 2012": "Phillips, 2012",
     "Phillips, 2014": "Phillips, 2014",
     "Phillips, 2016": "Phillips, 2016",
+    "Phillips, 2017": "Phillips, 2017",
     "Phillips, 2019": "Phillips, 2019",
     "Phillips, 2020": "Phillips, 2020",
     "Phillips, 2021": "Phillips, 2021",
@@ -25525,8 +25554,8 @@
     "Savage, 2020": "Savage, 2020",
     "Savelsbergh et al. (2016)": "Savelsbergh et al., 2016",
     "Savelsbergh et al., 2016": "Savelsbergh et al., 2016",
-    "Savva & Stansfield (2018)": "Savva & Stansfield, 2018",
-    "Savva & Stansfield, 2018": "Savva & Stansfield, 2018",
+    "Savva & Stanfield (2018)": "Savva & Stanfield, 2018",
+    "Savva & Stanfield, 2018": "Savva & Stanfield, 2018",
     "Savvides & Faas (2016)": "Savvides & Faas, 2016",
     "Savvides & Faas, 2016": "Savvides & Faas, 2016",
     "Sawada (2019)": "Sawada, 2019",
@@ -27071,7 +27100,8 @@
     "Smith (2014)": "Smith, 2014",
     "Smith (2015)": "Smith, 2015",
     "Smith (2016)": "Smith, 2016",
-    "Smith (2017)": "Smith, 2017",
+    "Smith (2017a)": "Smith, 2017a",
+    "Smith (2017b)": "Smith, 2017b",
     "Smith et al. (2000)": "Smith et al., 2000",
     "Smith et al. (2001)": "Smith et al., 2001",
     "Smith et al. (2011)": "Smith et al., 2011",
@@ -27120,7 +27150,9 @@
     "Smith, 2014": "Smith, 2014",
     "Smith, 2015": "Smith, 2015",
     "Smith, 2016": "Smith, 2016",
-    "Smith, 2017": "Smith, 2017",
+    "Smith, 2017": "Smith, 2017a",
+    "Smith, 2017a": "Smith, 2017b",
+    "Smith, 2017b": "Smith, 2017b",
     "Smithers (1997)": "Smithers, 1997",
     "Smithers et al. (2018)": "Smithers et al., 2018",
     "Smithers et al., 2018": "Smithers et al., 2018",
@@ -31495,6 +31527,8 @@
     "Wray, 2013": "Wray, 2013",
     "Wright & Lam (2002)": "Wright & Lam, 2002",
     "Wright & Lam, 2002": "Wright & Lam, 2002",
+    "Wright & Lee (2014)": "Wright & Lee, 2014",
+    "Wright & Lee, 2014": "Wright & Lee, 2014",
     "Wright & Powell (2006)": "Wright & Powell, 2006",
     "Wright & Powell, 2006": "Wright & Powell, 2006",
     "Wright (1985)": "Wright, 1985",
@@ -49386,6 +49420,21 @@
       ],
       "title": "The international-mindedness journey: School practices for developing and assessing international-mindedness across the IB continuum"
     },
+    "Barratt Hacking et al., 2018": {
+      "aliases": [
+        "Barratt Hacking et al., 2018",
+        "Barratt Hacking et al. (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Barratt Hacking et al., 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "International mindedness in practice: The evidence from International Baccalaureate schools"
+    },
     "Barratt, 1971": {
       "aliases": [
         "Barratt, 1971",
@@ -64921,9 +64970,25 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
       "title": "International schools as ‘institutions’ and the issue of legitimacy"
+    },
+    "Bunnell et al., 2017": {
+      "aliases": [
+        "Bunnell et al., 2017",
+        "Bunnell et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Establishing the legitimacy of a school’s claim to be ‘International’: The provision of an international curriculum as the institutional primary task"
     },
     "Bunnell et al., 2019": {
       "aliases": [
@@ -65029,6 +65094,21 @@
       ],
       "doi": "",
       "identity_keys": [
+        "Bunnell, 2015c"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "International schools and international curricula: A changing relationship"
+    },
+    "Bunnell, 2015b": {
+      "aliases": [
+        "Bunnell, 2015b",
+        "Bunnell (2015b)"
+      ],
+      "doi": "",
+      "identity_keys": [
         "Bunnell, 2015d"
       ],
       "isbn": "",
@@ -65037,10 +65117,10 @@
       ],
       "title": "Teachers in international schools: A global educational ‘precariat’"
     },
-    "Bunnell, 2015b": {
+    "Bunnell, 2015c": {
       "aliases": [
-        "Bunnell, 2015b",
-        "Bunnell (2015b)"
+        "Bunnell, 2015c",
+        "Bunnell (2015c)"
       ],
       "doi": "",
       "identity_keys": [
@@ -65067,10 +65147,10 @@
       ],
       "title": "The institutional primary task of an international school"
     },
-    "Bunnell, 2017": {
+    "Bunnell, 2017a": {
       "aliases": [
-        "Bunnell, 2017",
-        "Bunnell (2017)"
+        "Bunnell, 2017a",
+        "Bunnell (2017a)"
       ],
       "doi": "",
       "identity_keys": [
@@ -65081,6 +65161,36 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
       "title": "International education and the ‘Global South’: An International Baccalaureate perspective"
+    },
+    "Bunnell, 2017b": {
+      "aliases": [
+        "Bunnell, 2017b",
+        "Bunnell (2017b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Teachers in international schools: A neglected ‘middling actor’ in expatriation"
+    },
+    "Bunnell, 2018": {
+      "aliases": [
+        "Bunnell, 2018",
+        "Bunnell (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Social media comment on leaders in international schools: The causes of negative comments and the implications for leadership practices"
     },
     "Burawoy et al., 2000": {
       "aliases": [
@@ -68080,7 +68190,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "Producing citizens of the world – Or of nowhere? Prospects for international schools and international education in a post-Brexit polity"
     },
     "Cameron et al., 2015": {
       "aliases": [
@@ -69865,7 +69975,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/concepts/political-economy-geopolitics/Sovereign Wealth Funds.md"
       ],
-      "title": ""
+      "title": "Emergence of sovereign wealth funds"
     },
     "Carpenter et al., 2024": {
       "aliases": [
@@ -71208,7 +71318,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
       "title": "Number of international private schools surges again, up 6% over last year"
     },
@@ -82737,7 +82848,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
       "title": "The rise and rise of the international high school market"
     },
@@ -83442,7 +83554,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "Theresa May’s conference speech in full"
     },
     "Dakowska, 2020": {
       "aliases": [
@@ -88891,7 +89003,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "How accessible is IB schooling? Evidence from Australia"
     },
     "Dickson-Swift et al., 2006": {
       "aliases": [
@@ -96619,7 +96731,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/concepts/comparative-education/Third Culture Kids.md"
       ],
-      "title": ""
+      "title": "Third culture indigenous kids: Neo-colonialism and student identities in Nigerian international schools"
     },
     "Emerson et al., 2011": {
       "aliases": [
@@ -102393,7 +102505,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "‘We have a window seat’: A Bakhtinian analysis of international teachers’ identity in Nazarbayev intellectual schools in Kazakhstan"
     },
     "Finau, 2018": {
       "aliases": [
@@ -109618,7 +109730,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "International elite, or global citizens? Equity, distinction and power: The International Baccalaureate and the rise of the South"
     },
     "Gardner-McTaggart, 2018": {
       "aliases": [
@@ -109952,6 +110064,21 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
       ],
       "title": "The global expansion of international schools"
+    },
+    "Gaskell, 2017": {
+      "aliases": [
+        "Gaskell, 2017",
+        "Gaskell (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gaskell, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Clear the hurdles"
     },
     "Gassler, 1992": {
       "aliases": [
@@ -112788,6 +112915,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A meta-analysis of culturally sustaining instructional effects on African American students' academic and behavioral outcomes"
+    },
+    "Glaeser et al., 2017": {
+      "aliases": [
+        "Glaeser et al., 2017",
+        "Glaeser et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Glaeser et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "A real estate boom with Chinese characteristics"
     },
     "Glaeser, 1998": {
       "aliases": [
@@ -121236,6 +121378,21 @@
       ],
       "title": "Postsecondary Educational Attainment of IB Diploma Programme Candidates from US High Schools"
     },
+    "Halicioglu, 2015": {
+      "aliases": [
+        "Halicioglu, 2015",
+        "Halicioglu (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Halicioglu, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Challenges facing teachers new to working in schools overseas"
+    },
     "Halina, 2021": {
       "aliases": [
         "Halina, 2021",
@@ -121497,7 +121654,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "Third culture schools: International schools as creative catalysts for a new global education system"
     },
     "Halliburton-Beatty & Simms, 2013": {
       "aliases": [
@@ -121881,6 +122038,21 @@
       ],
       "title": ""
     },
+    "Hamdan, 2018": {
+      "aliases": [
+        "Hamdan, 2018",
+        "Hamdan (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hamdan, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Dubai education market moving away from high-premium schools says CEO"
+    },
     "Hamers, 1998": {
       "aliases": [
         "Hamers, 1998",
@@ -121978,7 +122150,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "Dissonance between the ‘international’ and the conservative ‘national’: Challenges facing school leaders in international schools in Saudi Arabia"
     },
     "Hammer & Elby, 2002": {
       "aliases": [
@@ -132663,7 +132835,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "Home and away: An inquiry into home-based and overseas teacher perceptions regarding ‘international schools’"
     },
     "Hsieh & Tseng, 2002": {
       "aliases": [
@@ -138832,7 +139004,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/facts/malaysia/Malaysia Education Blueprint.md"
       ],
-      "title": ""
+      "title": "Middle leadership in international schools: Evidence from Malaysia"
     },
     "Jay, 2017": {
       "aliases": [
@@ -146422,6 +146594,36 @@
       ],
       "title": ""
     },
+    "Keeling, 2016": {
+      "aliases": [
+        "Keeling, 2016",
+        "Keeling (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Keeling, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Still the pearl of the Orient?"
+    },
+    "Keeling, 2017": {
+      "aliases": [
+        "Keeling, 2017",
+        "Keeling (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Keeling, 2017a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "India international"
+    },
     "Keenan & Grady, 2014": {
       "aliases": [
         "Keenan & Grady, 2014",
@@ -147037,6 +147239,21 @@
         "wiki/arguments/books/Matthews(Ed.)_2018_Springer/Argument_Kelly_Licona_2018_EpistemicPractices.md"
       ],
       "title": ""
+    },
+    "Kelly, 2017": {
+      "aliases": [
+        "Kelly, 2017",
+        "Kelly (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kelly, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "International schools as emotional arenas: Facing the leadership challenges in a German context"
     },
     "Kelman, 1967": {
       "aliases": [
@@ -163388,7 +163605,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "‘The international schools are not so international after all’: The educational experiences of third culture kids"
     },
     "Lijphart, 1968": {
       "aliases": [
@@ -169362,7 +169579,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
       "title": "The great Asian international school gold rush: An economic analysis"
     },
@@ -172393,7 +172611,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "India’s international school enrolments surge 70%"
     },
     "Marshak, 2011": {
       "aliases": [
@@ -182751,6 +182969,21 @@
       "seen_in": [],
       "title": "Physical activity, perceptual-motor performance, and academic learning in 9-to-16-years-old school children"
     },
+    "Morales, 2015": {
+      "aliases": [
+        "Morales, 2015",
+        "Morales (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Morales, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Factors affecting third culture kids (TCKs) transition"
+    },
     "Morales-Gómez & Torres, 1990": {
       "aliases": [
         "Morales-Gómez & Torres, 1990",
@@ -184522,7 +184755,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "Business of international schools in Vietnam"
     },
     "Mueller, 1976": {
       "aliases": [
@@ -202091,6 +202324,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Literate language intervention with high-need prekindergarten children  A randomized trial"
+    },
+    "Phillips, 2017": {
+      "aliases": [
+        "Phillips, 2017",
+        "Phillips (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Phillips, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Westminster school to set up branches in China to teach Chinese curriculum"
     },
     "Phillips, 2019": {
       "aliases": [
@@ -221670,20 +221918,20 @@
       "seen_in": [],
       "title": "Effects of innovative science and mathematics teaching on student attitudes and achievement: A meta-analytic study."
     },
-    "Savva & Stansfield, 2018": {
+    "Savva & Stanfield, 2018": {
       "aliases": [
-        "Savva & Stansfield, 2018",
-        "Savva & Stansfield (2018)"
+        "Savva & Stanfield, 2018",
+        "Savva & Stanfield (2018)"
       ],
       "doi": "",
       "identity_keys": [
-        "Savva & Stansfield, 2018"
+        "Savva & Stanfield, 2018"
       ],
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "International-mindedness: Deviations, incongruities and other challenges facing the concept"
     },
     "Savvides & Faas, 2016": {
       "aliases": [
@@ -233396,10 +233644,10 @@
       ],
       "title": "The Long-Term Effects of Florida's Third Grade Retention Policy."
     },
-    "Smith, 2017": {
+    "Smith, 2017a": {
       "aliases": [
-        "Smith, 2017",
-        "Smith (2017)"
+        "Smith, 2017a",
+        "Smith (2017a)"
       ],
       "doi": "",
       "identity_keys": [
@@ -233410,6 +233658,21 @@
         "wiki/concepts/educational-philosophy/Civic Religion.md"
       ],
       "title": ""
+    },
+    "Smith, 2017b": {
+      "aliases": [
+        "Smith, 2017b",
+        "Smith (2017b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Smith, 2017a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Nord Anglia to be taken private in $4.3bn deal"
     },
     "Smithers et al., 2018": {
       "aliases": [
@@ -242567,7 +242830,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "17 international schools shut"
     },
     "Tahu MoU, 2001": {
       "aliases": [
@@ -258451,7 +258714,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
       "title": "Elites"
     },
@@ -260452,7 +260716,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "Postcolonial emotionalism in shaping education: An analysis of international school choice in Sri Lanka"
     },
     "Wettstein et al., 2014": {
       "aliases": [
@@ -265357,6 +265621,21 @@
       ],
       "title": ""
     },
+    "Wright & Lee, 2014": {
+      "aliases": [
+        "Wright & Lee, 2014",
+        "Wright & Lee (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wright & Lee, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+      ],
+      "title": "Developing skills for youth in the 21st century: The role of elite International Baccalaureate Diploma Programme schools in China"
+    },
     "Wright & Powell, 2006": {
       "aliases": [
         "Wright & Powell, 2006",
@@ -266196,7 +266475,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "Stakeholders in China’s education sector ponder the future of and competition surrounding international schools in Bejing"
     },
     "Xin & Jitendra, 1999": {
       "aliases": [
