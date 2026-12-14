@@ -197,6 +197,9 @@ updated: 2026-12-14
 > [!claim] [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]]
 > **去国家化不等于文化中立** IB 所强调的开放心态和多角度思考仍可能预设西方教学方式，英语要求也会产生权力差异；反过来，西方课程框架可能忽视中国教育中知识学习与道德发展的结合。跨越国家边界因此不消除文化预设，只是使其在新的制度中重新组合。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 25–29)]]
 
+> [!claim] [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]]
+> **双主之役与双议程妥协** 国际教育同时面临实用主义经济诉求与理想主义和平使命的双重张力（Cambridge & Thompson, 2004; Simandiraki, 2005）。1998 年国际文凭组织与国际学校协会发起的和平导向国际教育体系项目仅吸引 15 国 22 所学校参与，说明纯粹理想主义难以形成规模；国际教育的大规模扩张依赖实用主义与理想主义的互补妥协，并可能在品牌统一与数字社群作用下催生跨国精英的[[Class Consciousness|阶级意识]]。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+
 ---
 
 > [!concept-proposition] 命题四｜[[Educational Multilateralism|国际教育多边主义]]的主导机构与经贸规则深刻重塑了公共教育政策空间
@@ -330,6 +333,7 @@ updated: 2026-12-14
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 考察中国高等教育国际化与地缘战略的交织，揭示发展型国家如何突破西方教育出口准市场模式，通过战略奖学金与基建配套开展南南国际教育合作（pp. 688–694）。
 > - [[Argument_Peterson_1987_OpenCourt|Peterson (1987)]] — 从大西洋学院共同生活追踪到教师倡议、独立组织、课程与考试设计，阐明国际教育目标如何转化为常设制度（Chs. 1–4, 8）。
 > - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 描述国际教育从国家绑定走向大众流动、全球比较、市场化和去国家化，并深入探讨文化预设与师资缺口。
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 以双议程妥协分析国际教育在和平理想与商业精英需求间的张力，提出 IB 品牌与数字社群可能催生跨国[[Class Consciousness|阶级意识]]。
 > - [[Argument_Arnove_2009_WorldSystems|Arnove (2009)]] — 考察国际教育多边主义从战后有限再分配向新自由主义规训与 WTO/GATS 跨国服务贸易的制度转变（pp. 109–111）。
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 结合 [[Comparative and International Education Society|CIES]] 学会建制史，批判国际教育合作在资本主义全球化中沦为依附性强制再生产工具的[[Alienation|异化]]风险，重申主权自决与人道主义解放初心（pp. 126–135）。
 > - [[Argument_Liu_2025_IndHE|Liu et al. (2025)]] — 实证检验中国高校参与一带一路的产学研合作项目，揭示政府、企业、高校与学生四方协同如何实现长期经济理性与技术自主能力共生（pp. 190–195）。

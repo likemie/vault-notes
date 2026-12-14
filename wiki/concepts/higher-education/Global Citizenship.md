@@ -127,6 +127,9 @@ updated: 2026-12-14
 > [!claim] [[Eleftherios Klerides\|Klerides, E.]]
 > **模糊性与[[Re-Westernisation\|再西方化]]载体** 从国际关系视角的[[Revolutionism\|革命主义]]传统指出，全球公民在理性主义话语中被视作挑战国民国家桎梏的[[Internationalism|国际主义]]概念，但由于缺乏精确性而成为掩盖霸权的“模糊概念”；在革命主义看来，它往往被新自由主义教义重新定义，与全球[[Competitiveness|竞争力]]、雇主利益深度绑定，并在实质上成为了推动西方新自由主义普世学校模型输出与再西方化（re-Westernisation）[[Geopolitics|地缘政治]]战略的隐性载体。([[Argument_Klerides_2023_CE\|Klerides, 2023, pp. 425–429]])
 
+> [!claim] [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]]
+> **跨国精英身份投射与三层次折中定位** 在国际学校场域中，[[Transnational Capitalist Class|跨国资本家阶级]]倾向于将自身塑造成世界公民以积累符号资本（Sklair, 2000），而理想主义话语则呼吁经由 IB 塑造和平主义全球公民阶层（Murphy, 2002）；前国际文凭组织副总干事伊恩·希尔将世界公民划分为实用层、教学层以及意识到共同人性的同情心思考者三层次（I. Hill, 2002），折射出国际教育在商业导向与社会责任之间的折中平衡。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+
 ---
 
 > [!concept-proposition] 命题二｜全球公民特质在本科及博士培养中面临“低发展与低应用”的系统性困境
@@ -203,4 +206,5 @@ updated: 2026-12-14
 > - [[Argument_Wong_2022_HERD\|Wong et al. (2022)]] — 检视了英国高校本科毕业生特质[[Discourse|话语]]，指出了全球公民话语的极高纸面覆盖度与其极低的环境、外语应用度之间的张力。
 > - [[Argument_Klerides_2023_CE\|Klerides (2023)]] — 从 Wight 的三个传统理论深度剖析了该概念，指出了其在理性主义中的国际社会强化逻辑与在[[Revolutionism\|革命主义]]中的[[Geopolitics|地缘政治]][[Re-Westernisation\|再西方化]]实质。
 > - [[Argument_Beech_2009_CE\|Beech (2009a)]] — 提到了多边组织将跨国非政府组织（NGO）视为新兴“全球公民社会”的代表以谋求合法性的宏观政策逻辑。
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 结合跨国资本家阶级的世界公民形象投射与伊恩·希尔的世界公民三层次框架，分析国际文凭全球公民培养在和平理想与商业导向间的折中。
 > - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 梳理国际文凭从世界公民转向三阶段全球公民框架的演变，揭示其新自由主义技能化与阶层再生产倾向。
