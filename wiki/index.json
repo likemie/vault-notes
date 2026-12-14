@@ -17135,6 +17135,16 @@
     ]
   },
   {
+    "title": "Paleoconservatism",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Paleoconservatism.md",
+    "aliases": [
+      "古典保守主义",
+      "美国古典保守主义",
+      "paleo-conservative"
+    ]
+  },
+  {
     "title": "Para-Diplomatic Roles",
     "type": "concept",
     "path": "wiki/concepts/political-economy-geopolitics/Para-Diplomatic Roles.md",
@@ -25193,6 +25203,15 @@
     ]
   },
   {
+    "title": "Developmental Model of Intercultural Sensitivity",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/Developmental Model of Intercultural Sensitivity.md",
+    "aliases": [
+      "跨文化敏感性发展模型",
+      "DMIS"
+    ]
+  },
+  {
     "title": "Dialectic of the Global and the Local",
     "type": "theory",
     "path": "wiki/theories/comparative-education/Dialectic of the Global and the Local.md",
@@ -28432,6 +28451,16 @@
       "大学过程模型",
       "大学过程",
       "College Process Framework"
+    ]
+  },
+  {
+    "title": "Critical Race Theory",
+    "type": "theory",
+    "path": "wiki/theories/sociology-of-education/Critical Race Theory.md",
+    "aliases": [
+      "批判种族理论",
+      "批判性种族理论",
+      "CRT"
     ]
   },
   {
@@ -48713,6 +48742,16 @@
     "subtype": "policy"
   },
   {
+    "title": "Earth Charter",
+    "type": "fact",
+    "path": "wiki/facts/global/Earth Charter.md",
+    "aliases": [
+      "地球宪章",
+      "The Earth Charter"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Education for All",
     "type": "fact",
     "path": "wiki/facts/global/Education for All.md",
@@ -55148,6 +55187,17 @@
     "subtype": "event"
   },
   {
+    "title": "Upper St. Clair IB Controversy",
+    "type": "fact",
+    "path": "wiki/facts/us/Upper St. Clair IB Controversy.md",
+    "aliases": [
+      "匹兹堡事件",
+      "班达诉圣·克莱尔高中案",
+      "Benda et al. v. Upper St. Clair School District"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "What Ivan Knows That Johnny Doesn't 1961",
     "type": "fact",
     "path": "wiki/facts/us/What Ivan Knows That Johnny Doesn't 1961.md",
@@ -60883,6 +60933,11 @@
     "title": "Argument_Park_2026_TSC",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Park_2026_TSC.md"
+  },
+  {
+    "title": "Argument_Peng_2023_TJE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
   },
   {
     "title": "Argument_Besa_2024_UW",

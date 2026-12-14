@@ -8,6 +8,12 @@ summary: "2006年美国匹兹堡圣·克莱尔高中董事会投票终止国际�
 type: fact
 subtype: event
 region: "us"
+fact_region: "us"
+fact_kind: "event"
+fact_related_count: 0
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#fef3c7"
 tags:
   - region/us
   - theme/international-education

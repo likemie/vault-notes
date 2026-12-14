@@ -7,6 +7,12 @@ summary: "与联合国教科文组织相关的全球伦理宣言，倡导国际�
 type: fact
 subtype: policy
 region: "global"
+fact_region: "global"
+fact_kind: "policy"
+fact_related_count: 0
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dbeafe"
 issuing_organization: "[[UNESCO]]"
 tags:
   - region/global

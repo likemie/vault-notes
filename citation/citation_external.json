@@ -1403,6 +1403,8 @@
     "Arthur Danto, 1992": "Arthur Danto, 1992",
     "Arthur Herman (2006)": "Arthur Herman, 2006",
     "Arthur Herman, 2006": "Arthur Herman, 2006",
+    "Arthur Schlesinger (1991)": "Arthur Schlesinger, 1991",
+    "Arthur Schlesinger, 1991": "Arthur Schlesinger, 1991",
     "Arthur, 1989": "Arthur, 1989",
     "Arthur, 2009": "Arthur, 2009",
     "Artopoulos (2015)": "Artopoulos, 2015",
@@ -2671,6 +2673,7 @@
     "Bennett (1976)": "Bennett, 1976",
     "Bennett (1982)": "Bennett, 1982",
     "Bennett (1987)": "Bennett, 1987",
+    "Bennett (1993)": "Bennett, 1993",
     "Bennett (2013)": "Bennett, 2013",
     "Bennett (2015)": "Bennett, 2015",
     "Bennett et al. (2018)": "Bennett et al., 2018",
@@ -2678,6 +2681,7 @@
     "Bennett, 1976": "Bennett, 1976",
     "Bennett, 1982": "Bennett, 1982",
     "Bennett, 1987": "Bennett, 1987",
+    "Bennett, 1993": "Bennett, 1993",
     "Bennett, 2013": "Bennett, 2013",
     "Bennett, 2015": "Bennett, 2015",
     "Benneworth (2018)": "Benneworth, 2018",
@@ -4218,10 +4222,12 @@
     "Bunge, 1985": "Bunge, 1985",
     "Bunketorp (2015)": "Bunketorp, 2015",
     "Bunketorp, 2015": "Bunketorp, 2015",
+    "Bunnell (2012)": "Bunnell, 2012",
     "Bunnell et al. (2020a)": "Bunnell et al., 2020a",
     "Bunnell et al. (2020b)": "Bunnell et al., 2020b",
     "Bunnell et al., 2020a": "Bunnell et al., 2020a",
     "Bunnell et al., 2020b": "Bunnell et al., 2020b",
+    "Bunnell, 2012": "Bunnell, 2012",
     "Burawoy (1998)": "Burawoy, 1998",
     "Burawoy et al. (2000)": "Burawoy et al., 2000",
     "Burawoy et al., 2000": "Burawoy et al., 2000",
@@ -12801,6 +12807,8 @@
     "Hill (2007)": "Hill, 2007",
     "Hill (2011a)": "Hill, 2011a",
     "Hill (2011b)": "Hill, 2011b",
+    "Hill (2012)": "Hill, 2012",
+    "Hill (2015)": "Hill, 2015",
     "Hill (2018)": "Hill, 2018",
     "Hill et al. (2008)": "Hill et al., 2008",
     "Hill et al. (2016)": "Hill et al., 2016",
@@ -12814,6 +12822,8 @@
     "Hill, 2011": "Hill, 2011a",
     "Hill, 2011a": "Hill, 2011b",
     "Hill, 2011b": "Hill, 2011b",
+    "Hill, 2012": "Hill, 2012",
+    "Hill, 2015": "Hill, 2015",
     "Hill, 2018": "Hill, 2018",
     "Hillman (2014)": "Hillman, 2014",
     "Hillman, 2014": "Hillman, 2014",
@@ -17709,6 +17719,8 @@
     "Lockton et al., 2022": "Lockton et al., 2022",
     "Loderer et al. (2020)": "Loderer et al., 2020",
     "Loderer et al., 2020": "Loderer et al., 2020",
+    "Lodewijk van Oord (2007)": "Lodewijk van Oord, 2007",
+    "Lodewijk van Oord, 2007": "Lodewijk van Oord, 2007",
     "Lodico et al. (2010)": "Lodico et al., 2010",
     "Lodico et al., 2010": "Lodico et al., 2010",
     "Loeb & Plank (2008)": "Loeb & Plank, 2008",
@@ -19620,6 +19632,8 @@
     "Michael Sadler, 1900": "Michael Sadler, 1900",
     "Michael Scriven (1967)": "Michael Scriven, 1967",
     "Michael Scriven, 1967": "Michael Scriven, 1967",
+    "Michael Singh & Jing Qi (2013)": "Michael Singh & Jing Qi, 2013",
+    "Michael Singh & Jing Qi, 2013": "Michael Singh & Jing Qi, 2013",
     "Michael Spence (1973)": "Michael Spence, 1973",
     "Michael Spence, 1973": "Michael Spence, 1973",
     "Michael W. Apple (1982)": "Michael W. Apple, 1982",
@@ -22180,6 +22194,8 @@
     "Paul Rosenstein-Rodan, 1943": "Paul Rosenstein-Rodan, 1943",
     "Paul Sabatier (1991)": "Paul Sabatier, 1991",
     "Paul Sabatier, 1991": "Paul Sabatier, 1991",
+    "Paul Tarc (2009)": "Paul Tarc, 2009",
+    "Paul Tarc, 2009": "Paul Tarc, 2009",
     "Paul et al. (1997)": "Paul et al., 1997",
     "Paul et al., 1997": "Paul et al., 1997",
     "Paul, 1993": "Paul, 1993",
@@ -24011,7 +24027,9 @@
     "Rizvi & Lingard (2010)": "Rizvi & Lingard, 2010",
     "Rizvi & Lingard, 2010": "Rizvi & Lingard, 2010",
     "Rizvi (2004)": "Rizvi, 2004",
+    "Rizvi (2007)": "Rizvi, 2007",
     "Rizvi, 2004": "Rizvi, 2004",
+    "Rizvi, 2007": "Rizvi, 2007",
     "Robak (2021)": "Robak, 2021",
     "Robak, 2021": "Robak, 2021",
     "Robbins & Kegley (2010)": "Robbins & Kegley, 2010",
@@ -25048,6 +25066,8 @@
     "Samson et al., 1987": "Samson et al., 1987",
     "Samson, 1985": "Samson, 1985",
     "Samuel (2026)": "Samuel, 2026",
+    "Samuel Huntington (2004)": "Samuel Huntington, 2004",
+    "Samuel Huntington, 2004": "Samuel Huntington, 2004",
     "Samuel J. Smith (2026)": "Samuel J. Smith, 2026",
     "Samuel J. Smith, 2026": "Samuel J. Smith, 2026",
     "Samuel Messick (1989)": "Samuel Messick, 1989",
@@ -30048,7 +30068,9 @@
     "Walter Kickert (2007)": "Walter Kickert, 2007",
     "Walter Kickert, 2007": "Walter Kickert, 2007",
     "Walter Parker (2003)": "Walter Parker, 2003",
+    "Walter Parker (2011)": "Walter Parker, 2011",
     "Walter Parker, 2003": "Walter Parker, 2003",
+    "Walter Parker, 2011": "Walter Parker, 2011",
     "Walter W. Powell (1990)": "Walter W. Powell, 1990",
     "Walter W. Powell, 1990": "Walter W. Powell, 1990",
     "Waltman (2012)": "Waltman, 2012",
@@ -32469,6 +32491,8 @@
     "张娟与赵祥辉, 2026": "张娟与赵祥辉, 2026",
     "张景焕等 (2012)": "张景焕等, 2012",
     "张景焕等, 2012": "张景焕等, 2012",
+    "张玉娴等 (2021)": "张玉娴等, 2021",
+    "张玉娴等, 2021": "张玉娴等, 2021",
     "张玉婷 (2016)": "张玉婷, 2016",
     "张玉婷, 2016": "张玉婷, 2016",
     "强世功 (2010)": "强世功, 2010",
@@ -32479,11 +32503,13 @@
     "彭正梅, 2023": "彭正梅, 2023",
     "彭正梅等 (2019)": "彭正梅等, 2019",
     "彭正梅等 (2020)": "彭正梅等, 2020",
+    "彭正梅等 (2021)": "彭正梅等, 2021",
     "彭正梅等 (2022)": "彭正梅等, 2022",
     "彭正梅等 (2024)": "彭正梅等, 2024",
     "彭正梅等 (2026)": "彭正梅等, 2026",
     "彭正梅等, 2019": "彭正梅等, 2019",
     "彭正梅等, 2020": "彭正梅等, 2020",
+    "彭正梅等, 2021": "彭正梅等, 2021",
     "彭正梅等, 2022": "彭正梅等, 2022",
     "彭正梅等, 2024": "彭正梅等, 2024",
     "彭正梅等, 2026": "彭正梅等, 2026",
@@ -32976,6 +33002,8 @@
     "韦尔奇, 2012": "韦尔奇, 2012",
     "马奥尼与希伦 (2009)": "马奥尼与希伦, 2009",
     "马奥尼与希伦, 2009": "马奥尼与希伦, 2009",
+    "马青和黄志成 (2018)": "马青和黄志成, 2018",
+    "马青和黄志成, 2018": "马青和黄志成, 2018",
     "高谢 (2000)": "高谢, 2000",
     "高谢, 2000": "高谢, 2000",
     "鲁登道夫 (1935)": "鲁登道夫, 1935",
@@ -43243,6 +43271,21 @@
       ],
       "title": ""
     },
+    "Arthur Schlesinger, 1991": {
+      "aliases": [
+        "Arthur Schlesinger, 1991",
+        "Arthur Schlesinger (1991)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Arthur Schlesinger, 1991"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Arthur, 1989": {
       "aliases": [
         "Arthur, 1989",
@@ -52718,6 +52761,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The search for the effective primary school teachers"
+    },
+    "Bennett, 1993": {
+      "aliases": [
+        "Bennett, 1993",
+        "Bennett (1993)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bennett, 1993"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
     },
     "Bennett, 2013": {
       "aliases": [
@@ -64327,6 +64385,21 @@
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": "The Institutionalisation of Schools and the Implications for Identity of Experienced Teachers: The Case of International Baccalaureate World Schools"
+    },
+    "Bunnell, 2012": {
+      "aliases": [
+        "Bunnell, 2012",
+        "Bunnell (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
     },
     "Burawoy et al., 2000": {
       "aliases": [
@@ -127813,6 +127886,36 @@
       "seen_in": [],
       "title": "Do our children add up? A meta-analysis of the longitudinal effects of kindergarten schedule and mathematic achievement."
     },
+    "Hill, 2012": {
+      "aliases": [
+        "Hill, 2012",
+        "Hill (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hill, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
+    "Hill, 2015": {
+      "aliases": [
+        "Hill, 2015",
+        "Hill (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hill, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Hill, 2018": {
       "aliases": [
         "Hill, 2018",
@@ -163478,6 +163581,21 @@
       "seen_in": [],
       "title": "Beyond cold technology: A systematic review and meta-analysis on emotions in technology-based learning environments."
     },
+    "Lodewijk van Oord, 2007": {
+      "aliases": [
+        "Lodewijk van Oord, 2007",
+        "Lodewijk van Oord (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lodewijk van Oord, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Lodico et al., 2010": {
       "aliases": [
         "Lodico et al., 2010",
@@ -177443,6 +177561,21 @@
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": "The methodology of evaluation"
+    },
+    "Michael Singh & Jing Qi, 2013": {
+      "aliases": [
+        "Michael Singh & Jing Qi, 2013",
+        "Michael Singh & Jing Qi (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Michael Singh & Jing Qi, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
     },
     "Michael Spence, 1973": {
       "aliases": [
@@ -196399,6 +196532,21 @@
       ],
       "title": ""
     },
+    "Paul Tarc, 2009": {
+      "aliases": [
+        "Paul Tarc, 2009",
+        "Paul Tarc (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Paul Tarc, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Paul et al., 1997": {
       "aliases": [
         "Paul et al., 1997",
@@ -209978,6 +210126,21 @@
       ],
       "title": ""
     },
+    "Rizvi, 2007": {
+      "aliases": [
+        "Rizvi, 2007",
+        "Rizvi (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rizvi, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Robak, 2021": {
       "aliases": [
         "Robak, 2021",
@@ -217671,6 +217834,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effects of Training in Test-Taking Skills on Achievement Test Performance: A Quantitative Synthesis"
+    },
+    "Samuel Huntington, 2004": {
+      "aliases": [
+        "Samuel Huntington, 2004",
+        "Samuel Huntington (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Samuel Huntington, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
     },
     "Samuel J. Smith, 2026": {
       "aliases": [
@@ -254267,6 +254445,21 @@
       ],
       "title": ""
     },
+    "Walter Parker, 2011": {
+      "aliases": [
+        "Walter Parker, 2011",
+        "Walter Parker (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Walter Parker, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Walter W. Powell, 1990": {
       "aliases": [
         "Walter W. Powell, 1990",
@@ -271695,6 +271888,21 @@
       ],
       "title": ""
     },
+    "张玉娴等, 2021": {
+      "aliases": [
+        "张玉娴等, 2021",
+        "张玉娴等 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "张玉娴等, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "张玉婷, 2016": {
       "aliases": [
         "张玉婷, 2016",
@@ -271785,6 +271993,21 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "如何提升课堂的思维品质:迈向论证式教学"
+    },
+    "彭正梅等, 2021": {
+      "aliases": [
+        "彭正梅等, 2021",
+        "彭正梅等 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "彭正梅等, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
     },
     "彭正梅等, 2022": {
       "aliases": [
@@ -275491,6 +275714,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/James Mahoney.md"
+      ],
+      "title": ""
+    },
+    "马青和黄志成, 2018": {
+      "aliases": [
+        "马青和黄志成, 2018",
+        "马青和黄志成 (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "马青和黄志成, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
       "title": ""
     },

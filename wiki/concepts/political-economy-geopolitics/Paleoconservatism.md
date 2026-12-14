@@ -6,6 +6,11 @@ aliases:
   - paleo-conservative
 summary: "美国特有的政治哲学思潮，强调传统、有限政府、反联邦主义与宗教、地方、民族国家及白人身份认同，是抵制国际文凭课程等跨国教育项目的主要意识形态力量"
 type: concept
+domain: "political-economy-geopolitics"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - region/us
   - theme/politics-of-education

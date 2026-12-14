@@ -5,6 +5,11 @@ aliases:
   - DMIS
 summary: "米尔顿·贝内特提出的跨文化发展阶段理论，刻画个体从民族中心主义迈向种族相对主义的六个连续阶段，用于解释面对文化差异时的抗拒与接纳行为"
 type: theory
+theory_field: "comparative-education"
+theory_related_count: 0
+theory_related_level: 0
+theory_related_stars: "☆"
+theory_related_color: "#e5e7eb"
 tags:
   - theme/international-education
   - theme/multiculturalism

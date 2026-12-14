@@ -6,6 +6,11 @@ aliases:
   - CRT
 summary: "批判性分析框架，主张种族歧视与白人特权深植于现代社会制度与法律结构之中，在美国基础教育课程与文化战争中引发广泛立法争议"
 type: theory
+theory_field: "sociology-of-education"
+theory_related_count: 0
+theory_related_level: 0
+theory_related_stars: "☆"
+theory_related_color: "#e5e7eb"
 tags:
   - region/us
   - theme/politics-of-education
