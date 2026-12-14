@@ -34625,7 +34625,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
+        "wiki/concepts/curriculum/IB Diploma Programme.md"
       ],
       "title": "The International Baccalaureate experience: University perseverance, attainment, and perspectives on the process"
     },
@@ -80224,6 +80225,14 @@
       ],
       "title": "China and Cameroon"
     },
+    "MYP, 1994": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/curriculum/IB Diploma Programme.md"
+      ],
+      "title": ""
+    },
     "Ma & Kishor, 1997": {
       "datasets": [
         "metax:S0112"
@@ -96432,6 +96441,14 @@
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Selective Education.md",
         "wiki/facts/uk/Eleven-plus Exam.md"
+      ],
+      "title": ""
+    },
+    "PYP, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/curriculum/IB Diploma Programme.md"
       ],
       "title": ""
     },
@@ -114332,6 +114349,14 @@
       ],
       "title": ""
     },
+    "Seldon et al., 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+      ],
+      "title": ""
+    },
     "Selem et al., 2025": {
       "doi": "",
       "isbn": "",
@@ -116654,6 +116679,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
+        "wiki/concepts/comparative-education/Internationalism.md",
         "wiki/concepts/higher-education/International Education.md"
       ],
       "title": "Of onions and ruins: Knowing cultures through their heritage"
@@ -143603,6 +143629,14 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": "中小学国际教育白皮书"
+    },
+    "教育部, 2019a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+      ],
+      "title": ""
     },
     "教育部与官方政策话语, 2016": {
       "doi": "",

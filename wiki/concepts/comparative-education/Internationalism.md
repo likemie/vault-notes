@@ -91,6 +91,9 @@ updated: 2026-12-14
 > [!claim] [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
 > **国际主义的技术化抽取与[[International Baccalaureate|国际文凭]]两难** 综合 Jones (1998)、Yamato (2003)、Taylor and Porath (2006) 与 Van Oord (2007) 的研究指出，在全球化时代，国家行动体倡导的国际主义从对本土忠诚的绝对主义转向兼顾人类的相对主义，国际学校与跨国课程则明显从意识形态型向市场型倾斜。以[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）为例，其虽然宣称以埃德加·富尔（Edgar Faure）倡导的学会学习为核心理念并追求多元文化理解，但在[[Theory of Knowledge|知识论]]根基上仍以西方思想为主轴，陷入迎合西方大学录取的[[Pragmatic Paradigm|实用主义]]与推广多元文化的理想主义的两难；香港中产与专业阶层家庭亦多将国际学校视作子女获取跨国[[Employability|就业能力]]的工具，形成脱离原始和平理想的实用化小社会。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
+> [!claim] [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]]
+> **双主之役中的互补妥协与和平议程** 国际文凭同时服务于国际主义与全球化两位主人（Simandiraki, 2005）；1998 年国际文凭组织与国际学校协会发起的和平导向国际教育体系项目仅吸引 15 国 22 所学校参与，表明纯粹国际主义路线难以摆脱小众边缘化。因此，IB 依托商业与精英需求换取广泛共识，形成全球和平议程与全球商业议程并存的互补妥协，并可能经由品牌整合与数字社群催化兼具商业导向与社会责任感的跨国自为阶级。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+
 ---
 
 > [!dev-timeline] 概念演变
@@ -118,4 +121,5 @@ updated: 2026-12-14
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 剖析国际文凭在国际主义和平议程与全球化商业议程间的互补妥协，指出纯粹国际主义难以单独支撑全球扩张。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 梳理国际主义自 19 世纪反民族主义兴起、依托国际学校制度化，至全球化时代转向市场实用取向的完整脉络。

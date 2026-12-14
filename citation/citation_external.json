@@ -18280,6 +18280,8 @@
     "MOE, 2016": "MOE, 2016",
     "MOFA (2003)": "MOFA, 2003",
     "MOFA, 2003": "MOFA, 2003",
+    "MYP (1994)": "MYP, 1994",
+    "MYP, 1994": "MYP, 1994",
     "Ma & Kishor (1997)": "Ma & Kishor, 1997",
     "Ma & Kishor, 1997": "Ma & Kishor, 1997",
     "Ma & Lu (2019)": "Ma & Lu, 2019",
@@ -21966,6 +21968,8 @@
     "PISA. ... As Rose, 1999": "PISA. ... As Rose, 1999",
     "POST (2016)": "POST, 2016",
     "POST, 2016": "POST, 2016",
+    "PYP (1997)": "PYP, 1997",
+    "PYP, 1997": "PYP, 1997",
     "Paas et al. (2003)": "Paas et al., 2003",
     "Paas et al., 2003": "Paas et al., 2003",
     "Packalen & Bhattacharya (2019)": "Packalen & Bhattacharya, 2019",
@@ -26052,6 +26056,8 @@
     "Seitzer et al., 2023": "Seitzer et al., 2023",
     "Sekhon (2011)": "Sekhon, 2011",
     "Sekhon, 2011": "Sekhon, 2011",
+    "Seldon et al. (2011)": "Seldon et al., 2011",
+    "Seldon et al., 2011": "Seldon et al., 2011",
     "Selem et al. (2025)": "Selem et al., 2025",
     "Selem et al., 2025": "Selem et al., 2025",
     "Selemon (2013)": "Selemon, 2013",
@@ -32782,7 +32788,10 @@
     "教育局及建制评论人 (2021)": "教育局及建制评论人, 2021",
     "教育局及建制评论人, 2021": "教育局及建制评论人, 2021",
     "教育部 (2011)": "教育部, 2011",
+    "教育部 (2019)": "教育部, 2019",
     "教育部, 2011": "教育部, 2011",
+    "教育部, 2019": "教育部, 2019",
+    "教育部, 2019a": "教育部, 2019",
     "教育部与官方政策话语 (2016)": "教育部与官方政策话语, 2016",
     "教育部与官方政策话语, 2016": "教育部与官方政策话语, 2016",
     "数据 (2011)": "数据, 2011",
@@ -91554,7 +91563,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
+        "wiki/concepts/curriculum/IB Diploma Programme.md"
       ],
       "title": "The International Baccalaureate experience: University perseverance, attainment, and perspectives on the process"
     },
@@ -167944,6 +167954,21 @@
       ],
       "title": "China and Cameroon"
     },
+    "MYP, 1994": {
+      "aliases": [
+        "MYP, 1994",
+        "MYP (1994)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "MYP, 1994"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/curriculum/IB Diploma Programme.md"
+      ],
+      "title": ""
+    },
     "Ma & Kishor, 1997": {
       "aliases": [
         "Ma & Kishor, 1997",
@@ -195093,6 +195118,21 @@
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Selective Education.md",
         "wiki/facts/uk/Eleven-plus Exam.md"
+      ],
+      "title": ""
+    },
+    "PYP, 1997": {
+      "aliases": [
+        "PYP, 1997",
+        "PYP (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "PYP, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/curriculum/IB Diploma Programme.md"
       ],
       "title": ""
     },
@@ -225414,6 +225454,21 @@
       ],
       "title": ""
     },
+    "Seldon et al., 2011": {
+      "aliases": [
+        "Seldon et al., 2011",
+        "Seldon et al. (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Seldon et al., 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+      ],
+      "title": ""
+    },
     "Selem et al., 2025": {
       "aliases": [
         "Selem et al., 2025",
@@ -229261,6 +229316,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
+        "wiki/concepts/comparative-education/Internationalism.md",
         "wiki/concepts/higher-education/International Education.md"
       ],
       "title": "Of onions and ruins: Knowing cultures through their heritage"
@@ -274309,6 +274365,21 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": "中小学国际教育白皮书"
+    },
+    "教育部, 2019": {
+      "aliases": [
+        "教育部, 2019",
+        "教育部 (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "教育部, 2019a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+      ],
+      "title": ""
     },
     "教育部与官方政策话语, 2016": {
       "aliases": [

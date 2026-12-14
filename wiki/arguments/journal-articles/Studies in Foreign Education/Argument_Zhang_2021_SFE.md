@@ -1,5 +1,4 @@
 ---
-title: "Argument_Zhang_2021_SFE"
 summary: "以政策文献与美国全国追踪统计剖析国际文凭项目在美国公立学校从精英走向大众的扩张机制，阐明提质促公平、问责标准化、全球竞争力与国际教育战略四条联邦政策主线提供制度与财政支撑，揭示公立化实施在升学毕业、低收入机会、学校国际化与教师专业发展上的实证成效及新自由主义实用共识下本土争议未能阻断其发展的逻辑"
 type: argument
 authors:
@@ -10,10 +9,10 @@ source_language: zh
 citation: "张玉娴, 伍绍杨, 彭正梅. (2021). 勇于开放：IB为何会在美国公立学校中获得快速发展. 外国教育研究, 48(6), 93–112."
 year: 2021
 doi: ""
-isbn: ""
 citation_aliases:
   - "张玉娴等, 2021"
   - "张玉娴等 (2021)"
+isbn: ""
 tags:
   - theme/international-education
   - theme/curriculum
@@ -112,7 +111,14 @@ created: 2026-12-14
 updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
+title: "Argument_Zhang_2021_SFE"
+argument_key: "Argument_Zhang_2021_SFE"
 argument_display_title: "勇于开放：IB为何会在美国公立学校中获得快速发展"
+argument_kind: "journal-article"
+argument_related_count: 76
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
+argument_related_color: "#fecdd3"
 journal: "Studies in Foreign Education"
 book_title: ""
 publication_place: ""
