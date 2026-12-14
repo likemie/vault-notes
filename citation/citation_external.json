@@ -10061,8 +10061,6 @@
     "Fulton, 1970": "Fulton, 1970",
     "Funa & Prudente (2021)": "Funa & Prudente, 2021",
     "Funa & Prudente, 2021": "Funa & Prudente, 2021",
-    "Fund (2012)": "Fund, 2012",
-    "Fund, 2012": "Fund, 2012",
     "Fung & Liang (2018)": "Fung & Liang, 2018",
     "Fung & Liang, 2018": "Fung & Liang, 2018",
     "Fung & Su (2016)": "Fung & Su, 2016",
@@ -13555,10 +13553,12 @@
     "Hunt, 2013": "Hunt, 2013",
     "Hunter & Browne (2000)": "Hunter & Browne, 2000",
     "Hunter & Browne, 2000": "Hunter & Browne, 2000",
+    "Hunter (2003)": "Hunter, 2003",
     "Hunter (2009)": "Hunter, 2009",
     "Hunter (2012)": "Hunter, 2012",
     "Hunter et al. (1982)": "Hunter et al., 1982",
     "Hunter et al., 1982": "Hunter et al., 1982",
+    "Hunter, 2003": "Hunter, 2003",
     "Hunter, 2009": "Hunter, 2009",
     "Hunter, 2012": "Hunter, 2012",
     "Huntington (1996)": "Huntington, 1996",
@@ -13839,6 +13839,10 @@
     "Insight Assessment, 2000": "Insight Assessment, 2000",
     "IntHout et al. (2014)": "IntHout et al., 2014",
     "IntHout et al., 2014": "IntHout et al., 2014",
+    "International Baccalaureate (2008)": "International Baccalaureate, 2008",
+    "International Baccalaureate (2013)": "International Baccalaureate, 2013",
+    "International Baccalaureate, 2008": "International Baccalaureate, 2008",
+    "International Baccalaureate, 2013": "International Baccalaureate, 2013",
     "International Organization for Standardization (2018)": "International Organization for Standardization, 2018",
     "International Organization for Standardization, 2018": "International Organization for Standardization, 2018",
     "Intersil (1967)": "Intersil, 1967",
@@ -21605,8 +21609,6 @@
     "Ofcom, 2025": "Ofcom, 2025",
     "Offenberg (2004)": "Offenberg, 2004",
     "Offenberg, 2004": "Offenberg, 2004",
-    "Office U.S. (2013)": "Office U.S., 2013",
-    "Office U.S., 2013": "Office U.S., 2013",
     "Office of Scientific & Weapons Research (1986)": "Office of Scientific & Weapons Research, 1986",
     "Office of Scientific & Weapons Research, 1986": "Office of Scientific & Weapons Research, 1986",
     "Ofsted (2009)": "Ofsted, 2009",
@@ -29395,6 +29397,7 @@
     "U.S. Department of Education (2002a)": "U.S. Department of Education, 2002a",
     "U.S. Department of Education (2002b)": "U.S. Department of Education, 2002b",
     "U.S. Department of Education (2002c)": "U.S. Department of Education, 2002c",
+    "U.S. Department of Education (2012)": "U.S. Department of Education, 2012",
     "U.S. Department of Education (2014)": "U.S. Department of Education, 2014",
     "U.S. Department of Education (2018)": "U.S. Department of Education, 2018",
     "U.S. Department of Education, 1999": "U.S. Department of Education, 1999",
@@ -29402,10 +29405,13 @@
     "U.S. Department of Education, 2002a": "U.S. Department of Education, 2002a",
     "U.S. Department of Education, 2002b": "U.S. Department of Education, 2002c",
     "U.S. Department of Education, 2002c": "U.S. Department of Education, 2002b",
+    "U.S. Department of Education, 2012": "U.S. Department of Education, 2012",
     "U.S. Department of Education, 2014": "U.S. Department of Education, 2014",
     "U.S. Department of Education, 2018": "U.S. Department of Education, 2018",
     "U.S. Department of Education’s (2016)": "U.S. Department of Education’s, 2016",
     "U.S. Department of Education’s, 2016": "U.S. Department of Education’s, 2016",
+    "U.S. Government Accountability Office (2013)": "U.S. Government Accountability Office, 2013",
+    "U.S. Government Accountability Office, 2013": "U.S. Government Accountability Office, 2013",
     "U.S. National Center for Education Statistics (2018)": "U.S. National Center for Education Statistics, 2018",
     "U.S. National Center for Education Statistics, 2018": "U.S. National Center for Education Statistics, 2018",
     "UC Santa Cruz (2010)": "UC Santa Cruz, 2010",
@@ -30947,8 +30953,6 @@
     "Willett et al., 1983": "Willett et al., 1983",
     "Willi Oelmüller (1969)": "Willi Oelmüller, 1969",
     "Willi Oelmüller, 1969": "Willi Oelmüller, 1969",
-    "William & Hunter (2003)": "William & Hunter, 2003",
-    "William & Hunter, 2003": "William & Hunter, 2003",
     "William (2004)": "William, 2004",
     "William Callahan (2012)": "William Callahan, 2012",
     "William Callahan, 2012": "William Callahan, 2012",
@@ -34641,7 +34645,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Introducing the IB Diploma Programme"
     },
     "Abu-Alhaija, 2006": {
       "aliases": [
@@ -44324,7 +44328,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Rising above the Gathering Storm: Energizing and Employing America for a Brighter Economic Future"
     },
     "Auld & Morris, 2014": {
       "aliases": [
@@ -46477,7 +46481,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "ESEA: The Office of Education Administers a Law"
     },
     "Bailey et al., 2017": {
       "aliases": [
@@ -51543,7 +51547,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "International Baccalaureate Implementation Study: Examination of District-wide Implementation in the US"
     },
     "Bedard & Dhuey, 2006": {
       "aliases": [
@@ -64675,7 +64679,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "The Institutionalisation of Schools and the Implications for Identity of Experienced Teachers: The Case of International Baccalaureate World Schools"
     },
     "Bunnell et al., 2020a": {
       "aliases": [
@@ -67431,7 +67435,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Advanced Placement and International Baccalaureate Programs for Talented Students in American High Schools: A Focus on Science and Mathematics"
     },
     "Callahan, 2015": {
       "aliases": [
@@ -70677,7 +70681,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "High School Dropout and Completion Rates in the United States: 2007 Compendium Report"
     },
     "Catalini et al., 2015": {
       "aliases": [
@@ -82048,7 +82052,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "A Summary of Research on the International Baccalaureate Diploma Programme: Perspectives of Students, Teachers, and University Admissions Offices in the USA"
     },
     "Cummings & Kiesler, 2005": {
       "aliases": [
@@ -92733,7 +92737,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Requiring School Districts to Spend Comparable Amounts on Title I Schools is Pushing on a String"
     },
     "Dyson, 2011": {
       "aliases": [
@@ -93288,7 +93292,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Spending Handbook for Title I"
     },
     "ESRA, 2002": {
       "aliases": [
@@ -107516,21 +107520,6 @@
       "seen_in": [],
       "title": "Effectiveness of problem-based learning on secondary students' achievement in science: A meta-analysis."
     },
-    "Fund, 2012": {
-      "aliases": [
-        "Fund, 2012",
-        "Fund (2012)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Fund, 2012"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
-      ],
-      "title": ""
-    },
     "Fung & Liang, 2018": {
       "aliases": [
         "Fung & Liang, 2018",
@@ -114883,9 +114872,7 @@
         "Gordon et al., 2015"
       ],
       "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
-      ],
+      "seen_in": [],
       "title": "Does music training enhance literacy skills? A meta-analysis."
     },
     "Gordon et al., 2015b": {
@@ -114899,7 +114886,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md",
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
       "title": "International Baccalaureate Programmes in Title I Schools in the United States: Accessibility, Participation and University Enrollment"
     },
@@ -120683,7 +120671,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Postsecondary Educational Attainment of IB Diploma Programme Candidates from US High Schools"
     },
     "Halina, 2021": {
       "aliases": [
@@ -128602,7 +128590,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Supertest: How the International Baccalaureate Can Strengthen Our Schools"
     },
     "Hill, 2007": {
       "aliases": [
@@ -133557,6 +133545,21 @@
       ],
       "title": ""
     },
+    "Hunter, 2003": {
+      "aliases": [
+        "Hunter, 2003",
+        "Hunter (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hunter, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+      ],
+      "title": "Got Global Competent"
+    },
     "Hunter, 2009": {
       "aliases": [
         "Hunter, 2009",
@@ -133771,7 +133774,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Effective Teaching Practices and Teacher Efficacy Beliefs of International Baccalaureate Middle Years Programme Teachers"
     },
     "Hutchinson & Whitehouse, 1986": {
       "aliases": [
@@ -134314,7 +134317,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
       "title": "History guide (Diploma Programme)"
@@ -134375,7 +134377,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
       "title": "Education for a better world"
@@ -134438,7 +134439,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "International Baccalaureate National Trends for Low-income Students 2008–2014"
     },
     "IBO, 1982": {
       "aliases": [
@@ -134697,7 +134698,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "U.S. Department of Education Recognizes Seattle-area IB Schools for Equity and Rigor"
     },
     "IBO, 2018": {
       "aliases": [
@@ -134742,7 +134743,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Facts and Figures"
     },
     "IBO, 2022": {
       "aliases": [
@@ -135602,6 +135603,36 @@
         "wiki/methods/quantitative/Meta-analysis.md"
       ],
       "title": ""
+    },
+    "International Baccalaureate, 2008": {
+      "aliases": [
+        "International Baccalaureate, 2008",
+        "International Baccalaureate (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "International Baccalaureate, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+      ],
+      "title": "Towards a Continuum of International Education"
+    },
+    "International Baccalaureate, 2013": {
+      "aliases": [
+        "International Baccalaureate, 2013",
+        "International Baccalaureate (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "International Baccalaureate, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+      ],
+      "title": "What Is an IB Education?"
     },
     "International Organization for Standardization, 2018": {
       "aliases": [
@@ -140631,7 +140662,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "The State of the Union Message to Congress, 8 January 1964"
     },
     "Johnson, 1974": {
       "aliases": [
@@ -173057,7 +173088,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Going Global, for Rich and Poor"
     },
     "Mathies & Slaughter, 2013": {
       "aliases": [
@@ -174558,7 +174589,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "In the Presence of Our Enemies: A History of the Malignant Effects in American Schools of the UN's UNESCO and Its Transformation of American Society from the Lips of Those Who Did It"
     },
     "McClelland, 2014": {
       "aliases": [
@@ -185342,7 +185373,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Retention Rates First-Time College Freshmen Returning Their Second Year"
     },
     "NCLB, 2001": {
       "aliases": [
@@ -186374,7 +186405,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "The Condition of Education"
     },
     "National Education Association, 2012": {
       "aliases": [
@@ -192494,21 +192525,6 @@
         "wiki/concepts/sociology-of-education/Transiency.md",
         "wiki/facts/us/Adequate Yearly Progress.md",
         "wiki/facts/us/No Child Left Behind Act 2001.md"
-      ],
-      "title": ""
-    },
-    "Office U.S., 2013": {
-      "aliases": [
-        "Office U.S., 2013",
-        "Office U.S. (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Office U.S., 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
       "title": ""
     },
@@ -198712,7 +198728,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Teacher Dependent Discourse Patterns: Variations in Student Discourse Roles in an International Baccalaureate School: A Mathematics Focus"
     },
     "Penfield et al., 2014": {
       "aliases": [
@@ -225400,7 +225416,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "The Platinum Standard"
     },
     "Selem et al., 2025": {
       "aliases": [
@@ -232540,7 +232556,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Digest of Education Statistics 2014"
     },
     "Snyder et al., 2019": {
       "aliases": [
@@ -249322,7 +249338,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Teachers' and Pupils' Perceptions of Creativity Across Different Key Stages"
     },
     "Turnpenny et al., 2009": {
       "aliases": [
@@ -249808,7 +249824,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "A Guide to Education and No Child Left Behind"
     },
     "U.S. Department of Education, 2002a": {
       "aliases": [
@@ -249856,6 +249872,21 @@
       ],
       "title": "Strategic plan, 2002–2007"
     },
+    "U.S. Department of Education, 2012": {
+      "aliases": [
+        "U.S. Department of Education, 2012",
+        "U.S. Department of Education (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "U.S. Department of Education, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+      ],
+      "title": "States' Applications for Phase 2—Race to the Top Fund"
+    },
     "U.S. Department of Education, 2014": {
       "aliases": [
         "U.S. Department of Education, 2014",
@@ -249869,7 +249900,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "U.S. Department of Education International Strategy 2012–16"
     },
     "U.S. Department of Education, 2018": {
       "aliases": [
@@ -249884,7 +249915,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "Succeeding Globally Through International Education and Engagement 2018"
     },
     "U.S. Department of Education’s, 2016": {
       "aliases": [
@@ -249901,6 +249932,21 @@
         "wiki/facts/us/Every Student Succeeds Act.md"
       ],
       "title": ""
+    },
+    "U.S. Government Accountability Office, 2013": {
+      "aliases": [
+        "U.S. Government Accountability Office, 2013",
+        "U.S. Government Accountability Office (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "U.S. Government Accountability Office, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+      ],
+      "title": "America COMPETES Acts: Overall Appropriations Have Increased and Have Mainly Funded Existing Federal Research Entities"
     },
     "U.S. National Center for Education Statistics, 2018": {
       "aliases": [
@@ -261102,21 +261148,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch05.md"
-      ],
-      "title": ""
-    },
-    "William & Hunter, 2003": {
-      "aliases": [
-        "William & Hunter, 2003",
-        "William & Hunter (2003)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "William & Hunter, 2003"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
       "title": ""
     },
@@ -274314,7 +274345,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "关于做好2019年普通中小学招生入学工作的通知"
     },
     "教育部与官方政策话语, 2016": {
       "aliases": [
@@ -275708,7 +275739,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "《2009美国复苏与再投资法案》教育项目解读"
     },
     "班斯立场, 2020": {
       "aliases": [
@@ -277452,7 +277483,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
-      "title": ""
+      "title": "美国国际教育政策的战略走向——基于《美国教育部2012-2016国际战略》的分析"
     },
     "马青和黄志成, 2018": {
       "aliases": [
