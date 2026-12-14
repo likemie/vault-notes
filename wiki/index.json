@@ -860,6 +860,14 @@
     ]
   },
   {
+    "title": "Cultural Essentialism",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Cultural Essentialism.md",
+    "aliases": [
+      "文化本质主义"
+    ]
+  },
+  {
     "title": "Cultural Nationalism vs. Political Nationalism",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Cultural Nationalism vs. Political Nationalism.md",
@@ -2077,6 +2085,18 @@
       "诉苦式比较",
       "怨叹式比较",
       "Comparación quejumbrosa"
+    ]
+  },
+  {
+    "title": "Planetary Education",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Planetary Education.md",
+    "aliases": [
+      "地球教育",
+      "为地球学习",
+      "Learn for Our Planet",
+      "Sharing the Planet",
+      "共享地球"
     ]
   },
   {
@@ -15811,6 +15831,17 @@
     "aliases": [
       "中国例外论",
       "儒家例外论"
+    ]
+  },
+  {
+    "title": "Christian Conservatism",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Christian Conservatism.md",
+    "aliases": [
+      "基督保守主义",
+      "基督教保守主义",
+      "宗教保守主义",
+      "Religious Conservatism"
     ]
   },
   {
@@ -55328,6 +55359,17 @@
     "subtype": "event"
   },
   {
+    "title": "Tea Party Movement",
+    "type": "fact",
+    "path": "wiki/facts/us/Tea Party Movement.md",
+    "aliases": [
+      "茶党运动",
+      "茶党",
+      "Taxed Enough Already"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Tech Square at Georgia Tech",
     "type": "fact",
     "path": "wiki/facts/us/Tech Square at Georgia Tech.md",
@@ -55458,6 +55500,16 @@
       "伊万懂的约翰尼不懂"
     ],
     "subtype": "event"
+  },
+  {
+    "title": "1776 Commission",
+    "type": "fact",
+    "path": "wiki/facts/us/1776 Commission.md",
+    "aliases": [
+      "1776 委员会",
+      "President's Advisory 1776 Commission"
+    ],
+    "subtype": "organization"
   },
   {
     "title": "Achieve",
@@ -55894,6 +55946,16 @@
       "ETS",
       "美国教育考试服务中心",
       "教育考试服务中心"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Edwatch",
+    "type": "fact",
+    "path": "wiki/facts/us/Edwatch.md",
+    "aliases": [
+      "为自由国家而教育",
+      "Education for a Free Nation"
     ],
     "subtype": "organization"
   },
@@ -56691,6 +56753,17 @@
       "福特汉姆研究所",
       "Thomas B. Fordham Foundation",
       "Fordham Institute"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "TruthAboutIB",
+    "type": "fact",
+    "path": "wiki/facts/us/TruthAboutIB.md",
+    "aliases": [
+      "关于国际文凭的真相",
+      "Truth About IB",
+      "TruthAboutIB2"
     ],
     "subtype": "organization"
   },
@@ -57509,6 +57582,16 @@
       "WWC SCD标准"
     ],
     "subtype": "policy"
+  },
+  {
+    "title": "1619 Project",
+    "type": "fact",
+    "path": "wiki/facts/us/1619 Project.md",
+    "aliases": [
+      "1619 项目",
+      "The 1619 Project"
+    ],
+    "subtype": "program"
   },
   {
     "title": "Accelerating Medicines Partnership",

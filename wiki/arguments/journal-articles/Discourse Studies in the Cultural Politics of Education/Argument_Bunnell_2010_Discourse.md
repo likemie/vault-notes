@@ -72,14 +72,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Bunnell_2010_Discourse"
 argument_key: "Argument_Bunnell_2010_Discourse"
 argument_display_title: "The International Baccalaureate and a framework for class consciousness: The potential outcomes of a ‘class-for-itself’"
 argument_kind: "journal-article"
-argument_related_count: 41
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"

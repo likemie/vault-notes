@@ -7,6 +7,14 @@
   },
   "invalid_variants": [],
   "organizations": {
+    "1776 Commission": {
+      "path": "wiki/facts/us/1776 Commission.md",
+      "names": [
+        "1776 Commission",
+        "1776 委员会",
+        "President's Advisory 1776 Commission"
+      ]
+    },
     "Achieve": {
       "path": "wiki/facts/us/Achieve.md",
       "names": [
@@ -1222,6 +1230,14 @@
         "ETS",
         "美国教育考试服务中心",
         "教育考试服务中心"
+      ]
+    },
+    "Edwatch": {
+      "path": "wiki/facts/us/Edwatch.md",
+      "names": [
+        "Edwatch",
+        "为自由国家而教育",
+        "Education for a Free Nation"
       ]
     },
     "EngineeringUK": {
@@ -3333,6 +3349,15 @@
         "OAJ",
         "Opetusalan Ammattijärjestö",
         "Trade Union of Education"
+      ]
+    },
+    "TruthAboutIB": {
+      "path": "wiki/facts/us/TruthAboutIB.md",
+      "names": [
+        "TruthAboutIB",
+        "关于国际文凭的真相",
+        "Truth About IB",
+        "TruthAboutIB2"
       ]
     },
     "UK Centre for Evidence-based Policy": {

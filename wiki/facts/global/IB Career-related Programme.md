@@ -14,9 +14,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 12
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "2012–至今"
 initiator_organization: "International Baccalaureate Organization"
@@ -49,7 +49,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-13
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---

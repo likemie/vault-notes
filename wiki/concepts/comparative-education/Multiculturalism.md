@@ -8,7 +8,7 @@ aliases:
 summary: "承认并尊重不同族群、语言与文化群体平等价值与独特性的社会理念与教育取向；在国际课程实践中通过多语言政策与跨文明历史设计落地，但在美国引发保守派同化论抵制，在非西方语境则面临西方单一哲学根基的智识殖民质疑。"
 type: concept
 domain: "comparative-education"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Pluriverse]]"
   - "[[Incommensurability]]"
+  - "[[Cultural Essentialism]]"
   - "[[Intercultural Education]]"
   - "[[Commensuration]]"
   - "[[International Baccalaureate]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -64,7 +65,7 @@ updated: 2026-12-14
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 立足文化平等与尊重差异，推动学习者跨越单一文化边界，以开放[[Student Attitude|态度]]理解并接纳[[Pluriverse|多元世界]]观。
 > - **用途** 帮助研究者分析跨国课程的语言与历史设计，并诊断国内文化战争中同化论与多元论、以及全球格局中西方中心论与非西方本土诉求之间的双重张力。
-> - **边界** 区别于强制消除差异的同化主义，也不同于夸大文化隔绝与[[Incommensurability|不可通约性]]的文化本质主义。
+> - **边界** 区别于强制消除差异的同化主义，也不同于夸大文化隔绝与[[Incommensurability|不可通约性]]的[[Cultural Essentialism|文化本质主义]]。
 
 > [!boundary]- 概念边界
 > - 不等于 文化同化主义 — 同化主义要求少数族裔放弃原有文化并融入主流白人或单一民族文化；多元文化主义则将文化多样性视为平等存在的资源，而非需要消除的落后形态。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 107)]]
@@ -83,8 +84,8 @@ updated: 2026-12-14
 ---
 
 > [!feature] 国际课程中的多元文化制度要素
-> - **多语言与母语政策** [[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）将英语、法语、西班牙语和中文列为官方工作语言，在小学项目（[[IB Primary Years Programme|Primary Years Programme]]，PYP）与中学项目（[[IB Middle Years Programme|Middle Years Programme]]，MYP）增设俄语、土耳其语、阿拉伯语与印度尼西亚语并增加母语课时，在大学预科项目（Diploma Programme，DP）语言习得组提供 80 多种语言（含古希腊语、拉丁语），将多[[Language Skills|语言能力]]视作培养[[International-mindedness|国际情怀]]的核心资源（IB, 2009）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 107)]]
-> - **非语言学科的多文明视角** PYP 社会科以减少偏见、理解他人有所不同也可能正确为重点（IB, 2009）；MYP 历史科要求考察欧洲之外非洲、中东与亚洲民族国家的历史演进（IB, 2010）；DP 历史科在欧洲与伊斯兰历史、20 世纪世界史必修之外，开设非洲、美洲、亚洲和大洋洲、欧洲和中东四门区域史选修（IB, 2008）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 107)]]
+> - **多语言与母语政策** [[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）将英语、法语、西班牙语和中文列为官方工作语言，在小学项目（[[IB Primary Years Programme|Primary Years Programme]]，PYP）与中学项目（[[IB Middle Years Programme|Middle Years Programme]]，MYP）增设俄语、土耳其语、阿拉伯语与印度尼西亚语并增加母语课时，在大学预科项目（Diploma Programme，DP）语言习得组提供 80 多种语言（含古希腊语、拉丁语），将多[[Language Skills|语言能力]]视作培养[[International-mindedness|国际情怀]]的核心资源（IB, 2009）。
+> - **非语言学科的多文明视角** PYP 社会科以减少偏见、理解他人有所不同也可能正确为重点（IB, 2009）；MYP 历史科要求考察欧洲之外非洲、中东与亚洲民族国家的历史演进（IB, 2010）；DP 历史科在欧洲与伊斯兰历史、20 世纪世界史必修之外，开设非洲、美洲、亚洲和大洋洲、欧洲和中东四门区域史选修（IB, 2008）。
 > - **跨越文化边界的心理转化** 跨越文化边界要求个体在接触异文化时动摇原有信念之网，从民族中心主义走向种族相对主义；这一过程既拓展跨文化能力，也伴随直面未知与重构自我认知的心理阵痛。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 107–108)]]
 
 ---
@@ -93,7 +94,7 @@ updated: 2026-12-14
 > **心理阶段与政治动员的叠加** 当学校课程倡导多元文化与种族平等并挑战单一主流历史叙事时，处于民族中心主义阶段或怀有身份衰落焦虑的群体容易将其视为对国家凝聚力的威胁。
 
 > [!claim] [[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
-> **跨文化敏感性分化与美国新保守派身份焦虑** 依据米尔顿·贝内特（Milton Bennett, 1993）的[[Developmental Model of Intercultural Sensitivity|跨文化敏感性发展模型]]（Developmental Model of Intercultural Sensitivity，DMIS），美国保守主义者尤其是白人至上主义者多停留在否认或防守阶段，拒绝承认文化差异并对异文化抱持敌意，主张少数族裔应被同化。在思想脉络上，20 世纪 80 年代以来的美国新保守主义持续警惕多元文化主义：阿瑟·施勒辛格（Arthur Schlesinger Jr.）在《美国的分裂》（1991/1994）中指责狂热的多元文化主义制造偏见与群体对抗，主张公共教育应强化与固化民族身份；[[Samuel P. Huntington|塞缪尔·亨廷顿]]（Samuel P. Huntington）在《我们是谁》（2004/2005）中警告多元文化主义与双语主义正侵蚀盎格鲁新教核心文化。此类身份焦虑在 2020 年后进一步演变为针对[[Critical Race Theory|批判种族理论]]（Critical Race Theory，CRT）和[[Diversity Courses|多元文化课程]]的 26 州立法禁限浪潮。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 104, 107, 109)]]
+> **跨文化敏感性分化与美国新保守派身份焦虑** 依据米尔顿·贝内特（Milton Bennett）提出的[[Developmental Model of Intercultural Sensitivity|跨文化敏感性发展模型]]（Developmental Model of Intercultural Sensitivity，DMIS）（Bennett, 1993），美国保守主义者尤其是白人至上主义者多停留在否认或防守阶段，拒绝承认文化差异并对异文化抱持敌意，主张少数族裔应被同化。在思想脉络上，20 世纪 80 年代以来的美国新保守主义持续警惕多元文化主义：阿瑟·施勒辛格（Arthur Schlesinger Jr.）在《美国的分裂》（1991/1994）中指责狂热的多元文化主义制造偏见与群体对抗，主张公共教育应强化与固化民族身份；[[Samuel P. Huntington|塞缪尔·亨廷顿]]（Samuel P. Huntington）在《我们是谁》（2004/2005）中警告多元文化主义与双语主义正侵蚀盎格鲁新教核心文化。此类身份焦虑在 2020 年后进一步演变为针对[[Critical Race Theory|批判种族理论]]（Critical Race Theory，CRT）和[[Diversity Courses|多元文化课程]]的 26 州立法禁限浪潮。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 104, 107, 109)]]
 
 ---
 
@@ -101,7 +102,7 @@ updated: 2026-12-14
 > **双向批评的共同盲点** 欧美保守派对多元文化课程的反美指控与非西方学界对同一课程的[[Intellectual Colonization|智识殖民]]批评虽方向截然相反，却共同夸大了不同文化之间的绝对差异。
 
 > [!claim] Hill (2015)；[[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
-> **跨文明德性重叠与普遍理性检验** [[Ian Hill|伊恩·希尔]]（Ian Hill, 2015）指出，IB 的[[IB Learner Profile|学习者培养目标]]与中国儒家、穆斯林及古希腊传统对[[Ideal Learner|理想学习者]]的界定存在显著交集，例如懂得关爱、坚持原则与儒家的仁、义相通；即便忠、[[Filial Piety|孝]]、礼等独特价值尚未纳入 IB，这些共同追求已足以构成跨文化理解与对话的基础。与此同时，[[Theory of Knowledge|知识论]]（Theory of Knowledge，TOK）在尊重多元文化的前提下仍坚持以智力和理性标准检验不同文化的知识主张，显示出多元文化主义可以在承认差异与建构世界意义之间寻求平衡。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 108)]]
+> **跨文明德性重叠与普遍理性检验** [[Ian Hill|伊恩·希尔]]（Ian Hill）指出，IB 的[[IB Learner Profile|学习者培养目标]]与中国儒家、穆斯林及古希腊传统对[[Ideal Learner|理想学习者]]的界定存在显著交集，例如懂得关爱、坚持原则与儒家的仁、义相通；即便忠、[[Filial Piety|孝]]、礼等独特价值尚未纳入 IB，这些共同追求已足以构成跨文化理解与对话的基础。与此同时，[[Theory of Knowledge|知识论]]（Theory of Knowledge，TOK）在尊重多元文化的前提下仍坚持以智力和理性标准检验不同文化的知识主张，显示出多元文化主义可以在承认差异与建构世界意义之间寻求平衡。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 108)]]
 
 ---
 
@@ -134,10 +135,10 @@ updated: 2026-12-14
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Intercultural Education]] | 概念 | 与多元文化主义紧密相关的跨文化互动教育取向。 |
-> | [[Developmental Model of Intercultural Sensitivity]] | 理论 | 解释个体面对多元文化时从民族中心主义走向种族相对主义的六阶段模型。 |
 > | [[Intellectual Colonization]] | 概念 | 非西方学界针对国际课程表层多元文化下隐藏西方单一哲学根基的批判概念。 |
-> | [[Critical Race Theory]] | 理论 | 在美国教育文化战争中与多元文化教育一同成为保守派立法禁限靶标的批判框架。 |
 > | [[International Baccalaureate]] | 概念 | 通过多语言政策与多文明历史课程践行多元文化承诺并遭遇双向批评的国际课程。 |
+> | [[Developmental Model of Intercultural Sensitivity]] | 理论 | 解释个体面对多元文化时从民族中心主义走向种族相对主义的六阶段模型。 |
+> | [[Critical Race Theory]] | 理论 | 在美国教育文化战争中与多元文化教育一同成为保守派立法禁限靶标的批判框架。 |
 > | [[Samuel P. Huntington]] | 人物 | 在《我们是谁》中警示多元文化主义与双语主义侵蚀美国核心认同的政治学者。 |
 
 ---

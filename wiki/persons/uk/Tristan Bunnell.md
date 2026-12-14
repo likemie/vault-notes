@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 16
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 22
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "c. 1966"
 died: ""
 lifespan: "c. 1966–至今"
@@ -31,8 +31,12 @@ related_concepts:
   - "[[International Schools]]"
   - "[[Discourse]]"
   - "[[International-mindedness]]"
+  - "[[Global Education]]"
+  - "[[Positional Good]]"
+  - "[[Champ]]"
   - "[[Teacher Beliefs]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Socioeconomic Status]]"
   - "[[Transnational Capitalist Class]]"
   - "[[Cultural Hierarchy]]"
   - "[[IB Learner Profile]]"
@@ -40,17 +44,19 @@ related_theories: []
 related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
-related_persons: []
-related_facts:
-  - "[[No Child Left Behind Act 2001]]"
+related_persons:
+  - "[[Pierre Bourdieu]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Zhang_2021_SFE]]"
+  - "[[Argument_Peng_2023_TJE]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Wu_2022_SFE]]"
 confidence: high
 status: active
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -65,7 +71,8 @@ updated: 2026-12-14
 > [!work-line] 主要著作
 > - **2009 — *The International Baccalaureate in the United States and the emerging ‘culture war’*** 剖析美国本土传统主义者、未受益中产家长与地方保守派抵制公立学校引入 IB 的政治与文化动因。[[Argument_Zhang_2021_SFE|(Bunnell, 2009; 转引自张玉娴等, 2021)]]
 > - **2010 — *The International Baccalaureate and a framework for class consciousness: The potential outcomes of a ‘class-for-itself’*** 系统考察 IB 自 1999 年以来的品牌统一、学习者特征话语与数字社群改革如何搭建跨国精英阶级意识的生成框架，并推演和平议程、商业议程与第三条道路三种分化前景。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, pp. 351–362)]]
-> - **2012 — *The International Baccalaureate in the United States: From relative inactivity to imbalance*** 追踪《不让一个孩子掉队法》（[[No Child Left Behind Act 2001|No Child Left Behind Act]]，NCLB）问责压力下美国 IB 大学预科项目的高速扩张及伴随的文化冲突。[[Argument_Zhang_2021_SFE|(Bunnell, 2012; 转引自张玉娴等, 2021)]]
+> - **2010–2012 — 美国 IB 失衡扩张与《遭受攻击的全球教育》（*[[Global Education]] under Attack*）** 在 *The Educational Forum*（2010）与专著 *Global Education under Attack: International Baccalaureate in America*（2012）中追踪美国 IB 学校自 1999 年 268 所增至 2009 年 1,000 所的失衡扩张，揭示欧洲构想转为北美现实后诱发的中产阶级[[Positional Good|位置性商品]]焦虑与茶党政治化抵制。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 98–100, 102)]]
+> - **2019 — *International Schooling and Education in the ‘New Era’: Emerging Issues*** 界定全球化英语授课学校（Globalised English Medium of Instruction Schools，GEMIS），借[[Pierre Bourdieu|布迪厄]][[Champ|场域]]与资本框架分析家庭回报预期与私募资本供给如何共同驱动 2017 至 2027 年的扩张预测及正当性争议。[[Argument_Bunnell_2019_Emerald|(Bunnell, 2019, pp. 8–10, 44–48)]]
 > - **2019–2020 — 关于 IB 教育者身份认同与国际情怀双重秩序的系列研究** 探讨 IB 制度化力量如何重塑[[Teacher Beliefs|教师教育信念]]与身份认同（Bunnell et al., 2019），并指出国际情怀借表意性秩序规范道德举止、借工具性秩序为跨国精英赋予劳动力市场红利（Bunnell et al., 2020a）。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]; [[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 ---
@@ -81,8 +88,8 @@ updated: 2026-12-14
 > [!person-thesis] 主张二｜国际文凭在和平与商业双议程间达成妥协，最可能催生兼顾商业与社会责任的第三条道路
 > 邦内尔将[[International Education|国际教育]]中[[Pragmatic Paradigm|实用主义]]与理想主义的长期张力重塑为并行互补的“双议程”妥协：纯粹和平理想路线（如 1998 年国际教育体系项目）仅能形成边缘小众，IB 唯有借商业与精英群体的需求支撑才能维持全球规模。在纯商业逐利与纯和平理想两极之间，结合毕业生职业与公益兼顾的线索及官方“商学院头脑配社工心灵”的定位，IB 学习者最可能演化为懂商业又讲社会责任的折中群体。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, pp. 356–359)]]
 
-> [!person-thesis] 主张三｜国际文凭深入民族国家公立体系会激起本土文化战争与阶层红利分配争议
-> 在美国公立学校大规模引入 IB 的进程中，邦内尔揭示本土传统主义者担忧世界公民使命削弱国家认同，未受益中产家长则不满公共财政向特定公立校倾斜，由此形成针对 IB 的“文化战争”。在更深层的课程社会学层面，国际情怀通过表意性秩序规范道德行为，同时经由工具性秩序向跨国统治阶层或全球中产阶级输送劳动力市场优势。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]; [[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+> [!person-thesis] 主张三｜国际文凭深入民族国家公立体系会激起中产地位焦虑、本土文化战争与阶层红利分配争议
+> 在美国公立学校大规模引入 IB 的进程中，邦内尔揭示郊区中产家长对 IB 沦为稀有昂贵“身份性商品”的怨恨，折射出他们对自身[[Socioeconomic Status|社会经济地位]]受威胁与美国梦消逝的焦虑、沮丧与恐惧，同时本土传统主义者担忧世界公民使命削弱国家认同，而茶党等右翼势力更将 IB 卷入更广泛的政治斗争之中（Bunnell, 2012）。在更深层的课程社会学层面，国际情怀通过表意性秩序规范道德行为，同时经由工具性秩序向跨国统治阶层或全球中产阶级输送劳动力市场优势。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 100, 102)]]; [[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]; [[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 ---
 
@@ -91,6 +98,7 @@ updated: 2026-12-14
 > - **政策与争议路径** 其关于美国 IB“文化战争”与制度化教育者身份的分析，为比较教育学者解释国际课程嵌入主权国家公立体系时的政治阻力与教师认同变迁提供了关键框架。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 援引邦内尔关于美国 IB 扩张失衡、中产阶级身份性商品焦虑及茶党政治斗争介入的论断（[[Argument_Bunnell_2010_Discourse|Bunnell, 2010]], 2012），作为剖析美国反 IB 争议社会起点与政治化演变的核心依据（pp. 98–100, 102）。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 援引邦内尔关于美国 IB 文化战争、公立学校扩张数据及 IB 教育者身份认同的研究，分析美国本土抵制类型及其边界。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 引述邦内尔等关于国际情怀借表意性秩序与工具性秩序服务跨国特权阶层的研究，呈现对 IB [[Cultural Hierarchy|文化等级]]与阶层固着的批判。
 

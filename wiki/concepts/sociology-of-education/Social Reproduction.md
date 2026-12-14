@@ -5,10 +5,10 @@ aliases:
 summary: "教育社会学核心构念，指既有的社会阶级结构、经济优势与权力分工经由学校课程分配、文化资本传递、家庭择校策略及教育政策机制实现代际延续与合法化的结构过程。"
 type: concept
 domain: "sociology-of-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - sociology-of-education
   - theme/social-class

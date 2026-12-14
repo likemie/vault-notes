@@ -25,6 +25,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[International Education]]"
   - "[[Paleoconservatism]]"
+  - "[[Christian Conservatism]]"
   - "[[American Exceptionalism]]"
   - "[[Critical Thinking]]"
   - "[[International-mindedness]]"
@@ -33,6 +34,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Intellectual Colonization]]"
+  - "[[Cultural Essentialism]]"
   - "[[Positional Good]]"
   - "[[Ideal Learner]]"
   - "[[Cosmopolitanism]]"
@@ -51,6 +53,7 @@ related_concepts:
   - "[[Areas of Knowledge]]"
   - "[[Epistemic Stances]]"
   - "[[International Understanding]]"
+  - "[[Planetary Education]]"
   - "[[Language Skills]]"
   - "[[Student Attitude]]"
   - "[[Filial Piety]]"
@@ -86,8 +89,10 @@ related_facts:
   - "[[IB Primary Years Programme]]"
   - "[[IB Middle Years Programme]]"
   - "[[Common Core State Standards]]"
+  - "[[Tea Party Movement]]"
   - "[[National Governors Association]]"
   - "[[Council of Chief State School Officers]]"
+  - "[[Edwatch]]"
   - "[[National Education]]"
 related_arguments:
   - "[[Argument_Bunnell_2010_Discourse]]"
@@ -98,16 +103,16 @@ sources:
 part_of:
 status: draft
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Peng_2023_TJE"
 argument_key: "Argument_Peng_2023_TJE"
 argument_display_title: "世界精神的马背：为什么国际文凭课程会在美国引发争议"
 argument_kind: "journal-article"
-argument_related_count: 66
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 71
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Tsinghua Journal of Education"
 book_title: ""
@@ -122,12 +127,12 @@ issuing_organization: ""
 > 起源于瑞士的[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）课程进入 21 世纪后在美国公立教育系统高速扩张，从 1999 年底的 268 所增至 2009 年 4 月的 1,000 所（[[Argument_Bunnell_2010_Discourse|Bunnell, 2010]]），到 2022 年 6 月达 1,938 所，占全球 IB 学校总量的 35%（IBO, 2022），并凭借科学学业优势与 21 世纪能力培养赢得学术界和主流媒体赞誉（Poelzer & Feldhusen, 1996, 1997; Wallis & Steptoe, 2006; [[Argument_Zhang_2021_SFE|张玉娴等, 2021]]）。这一[[Transnational Education|跨国教育]]项目为何在美国屡遭反美和违宪指控？抵制背后的现实动因与意识形态逻辑是什么，面对全球性危机，民族国家教育又应如何安放[[International Education|国际教育]]所承载的跨国价值？
 
 > [!claim] 核心主张
-> 美国对 IB 课程的抵制起于郊区中产阶层对公共财政分配与教育分层的现实焦虑，随后在[[Paleoconservatism|古典保守主义]]（Paleoconservatism）的政治动员中演变为集反联邦主义、基督保守主义、反全球化与反批判种族主义于一体的文化战争。深层根源在于古典保守主义秉持自然秩序和[[American Exceptionalism|美国例外]]预设，与 IB 倡导的[[Critical Thinking|批判性思维]]、[[International-mindedness|国际情怀]]和[[Multiculturalism|多元文化]]正面冲突。面对世界和平与生态危机，IB 凭借国际性、独立性、研究基础与广泛认可，可化用格奥尔格·威廉·弗里德里希·[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）的隐喻充当驮负世界精神的马背，与地方文化和民族国家教育良性互动，推动国民教育世界维度的发展。
+> 美国对 IB 课程的抵制起于郊区中产阶层对公共财政分配与教育分层的现实焦虑，随后在[[Paleoconservatism|古典保守主义]]（Paleoconservatism）的政治动员中演变为集反联邦主义、[[Christian Conservatism|基督保守主义]]、反全球化与反批判种族主义于一体的文化战争。深层根源在于古典保守主义秉持自然秩序和[[American Exceptionalism|美国例外]]预设，与 IB 倡导的[[Critical Thinking|批判性思维]]、[[International-mindedness|国际情怀]]和[[Multiculturalism|多元文化]]正面冲突。面对世界和平与生态危机，IB 凭借国际性、独立性、研究基础与广泛认可，可化用格奥尔格·威廉·弗里德里希·[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）的隐喻充当驮负世界精神的马背，与地方文化和民族国家教育良性互动，推动国民教育世界维度的发展。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2001 至 2022 年间美国公立学区围绕 IB 课程爆发的家长抗议、司法诉讼、反 IB 网站、州议会禁限议案与保守派政治[[Discourse|话语]]，以及 IB 课程指南和非西方学界的后殖民批评。
 > - **张力** 民族国家追求全球[[Competitiveness|竞争力]]人才的[[Pragmatic Paradigm|实用主义]]逻辑与 IB 理想主义世界关怀之间的矛盾；美国保守派反美指控与非西方学界[[Intellectual Colonization|智识殖民]]批评之间的双向夹击。
-> - **贡献** 将零散的美国地方反 IB 冲突梳理为中产地位焦虑、古典保守主义四条战线与三大课程特质冲突的解释链条，超越文化本质主义视角提出国际教育与本土传统（如儒家修齐治平理想）对话互益的路径。
+> - **贡献** 将零散的美国地方反 IB 冲突梳理为中产地位焦虑、古典保守主义四条战线与三大课程特质冲突的解释链条，超越[[Cultural Essentialism|文化本质主义]]视角提出国际教育与本土传统（如儒家修齐治平理想）对话互益的路径。
 
 ---
 
@@ -182,7 +187,7 @@ issuing_organization: ""
 > [!evidence-grid] 家长反对 IB 的四条现实理由
 > - **制造内部敌人与昂贵无用指控** 最早的抨击来自郊区中产阶级父母。2001 年阿肯色州一位让孩子在家上学的家长发文抨击 DP 正在美国制造“内部敌人”；弗吉尼亚州另一位家长在地方报纸斥责 IB 是“昂贵而无用之物”，呼吁停止让学生在失败项目中充当试验品。
 > - **公共财政分配与 AP 替代论** 在[[Neoliberalism|新自由主义]]整体削减教育预算的背景下，部分州和学区仍持续增设 IB 学校，明尼通卡等地的家长指责将大量公共财政投入昂贵的非美国项目损害纳税人权益、加剧校际经费竞争，并认为美国本土[[Advanced Placement Program|大学先修课程]]（Advanced Placement，AP）足以满足资优生需求，引进 IB 纯属浪费。
-> - **反 IB 舆论枢纽的形成** 纽约州被称为长岛夫人的丽莎·麦克劳林（Lisa McLoughlin）担任 IB 维基百科页面主要编辑，在反对长岛蝗虫谷学区采纳 DP 的投票落败后，创办最具影响力的反 IB 网站关于国际文凭的真相并持续运营。
+> - **反 IB 舆论枢纽的形成** 纽约州被称为长岛夫人的丽莎·麦克劳林（Lisa McLoughlin）担任 IB 维基百科页面主要编辑，在反对长岛蝗虫谷学区采纳 DP 的投票落败后，创办最具影响力的反 IB 网站[[TruthAboutIB|关于国际文凭的真相]]并持续运营。
 > - **强制全员修读与身心健康风险** 近年出现的新攻击线索指责部分公立学校强迫全体学生（包括患有学习障碍的特殊教育学生）修读 IB 课程，未按学业水平提供个性化安排（如纽约罗克维尔中心学区与长岛南区高中争议），并指控沉重学业负担损害学生身心健康，甚至引发抑郁和自杀行为。
 
 > [!case] 匹兹堡事件：家长抗议与胜诉保住 IB 项目
@@ -205,8 +210,8 @@ issuing_organization: ""
 > |---|---|---|---|
 > | **反联邦主义** | 地方保守主义者；艾伦·奎斯特（Allen Quist） | 依据《美国联邦宪法修正案》主张课程与标准属于州权，反对联邦政府通过教育拨款构建干预地方的无缝之网（seamless web），指控 IB 为联邦秘密推行全国课程的违宪前兆（Quist, 2002） | 2010 年《[[Common Core State Standards\|共同核心州立标准]]》（Common Core State Standards，CCSS）获联邦支持后，推翻 IB 为联邦秘密阴谋之说，但 IB 与 CCSS 随后被捆绑斥为文化入侵与洗脑工具 |
 > | **基督保守主义** | 20 世纪 60 年代末结盟的新教基要派、福音派右翼与天主教联盟（Jacoby, 2018）；帕特·布坎南（Pat Buchanan） | 恪守一神论与犹太-基督教道德根基，援引上帝造物的自然秩序等级观，指责 IB 推行无神论多元文化、世俗人文主义与文化平等主义，属于不自然的思维改造（Buchanan, 2011） | [[Theory of Knowledge\|知识论]]（Theory of Knowledge，TOK）因将宗教仅视为认知方式之一并要求以后现代视角审视学习领域，成为基督保守派最猛烈的抨击靶标 |
-> | **反全球化** | 明尼苏达州为自由国家而教育组织（Education for a Free Nation，Edwatch，2004–2010，主席蕾妮·道尔 Renee Doyle）；茶党运动（Taxed Enough Already，TEA，2009 年兴起）；H. Lamb；凯西·泰勒（Cathy Tyler） | 建立在美国例外与美国优先心态之上，视多边平等主义破坏国际自然秩序，散布深层国家（deep state）建立世界政府的阴谋论，罔顾 IB 早在 70 年代中期已脱离 UNESCO 的事实（Doyle, 2010; 陈沁涵, 2020） | 2012 年新罕布什尔州众议院禁止外国实体控制教育项目议案以 209∶102 被驳回（Robelen, 2012）；2013 年犹他州参议院限制 IB 奖学金议案先以 21∶7 通过，经深入调查后反转搁置（Clark, 2013） |
-> | **反批判种族主义** | 特朗普政府 1776 委员会；州级保守派立法者；白人至上主义者 | 持种族文化层面的自然秩序优越论，维护白人主导的历史叙事，斥责 CRT 与多元文化教育为制造分裂的意识形态毒药 | 德州蒙哥马利郡两所 IB 学校被指教授 CRT 与嘻哈文化；部分 IB 学校被指使用 1619 项目材料；截至 2021 年 7 月已有 26 个州出台措施限制 CRT 教学（Schwartz, 2021） |
+> | **反全球化** | 明尼苏达州为自由国家而教育组织（Education for a Free Nation，Edwatch，2004–2010，主席蕾妮·道尔 Renee Doyle）；[[Tea Party Movement\|茶党运动]]（Taxed Enough Already，TEA，2009 年兴起）；H. Lamb；凯西·泰勒（Cathy Tyler） | 建立在美国例外与美国优先心态之上，视多边平等主义破坏国际自然秩序，散布深层国家（deep state）建立世界政府的阴谋论，罔顾 IB 早在 70 年代中期已脱离 UNESCO 的事实（Doyle, 2010; 陈沁涵, 2020） | 2012 年新罕布什尔州众议院禁止外国实体控制教育项目议案以 209∶102 被驳回（Robelen, 2012）；2013 年犹他州参议院限制 IB 奖学金议案先以 21∶7 通过，经深入调查后反转搁置（Clark, 2013） |
+> | **反批判种族主义** | 特朗普政府 [[1776 Commission\|1776 委员会]]；州级保守派立法者；白人至上主义者 | 持种族文化层面的自然秩序优越论，维护白人主导的历史叙事，斥责 CRT 与多元文化教育为制造分裂的意识形态毒药 | 德州蒙哥马利郡两所 IB 学校被指教授 CRT 与嘻哈文化；部分 IB 学校被指使用 1619 项目材料；截至 2021 年 7 月已有 26 个州出台措施限制 CRT 教学（Schwartz, 2021） |
 
 > [!case] 反联邦主义悖论与《共同核心州立标准》的讽刺反转
 > - **无缝之网引发州权警觉** 约翰·霍伊尔与蒂莫西·库特卡（John Hoyle & Timothy Kutka）曾建议结合 IB 与 AP 构建促进平等主义的无缝之网（Hoyle & Kutka, 2008），这一愿景直接触动地方保守主义者对州自治丧失的深层恐惧。
@@ -215,12 +220,12 @@ issuing_organization: ""
 > - **CCSS 带来的讽刺反转** 2010 年由[[National Governors Association|全美州长协会]]（National Governors Association，NGA）与[[Council of Chief State School Officers|州首席教育官理事会]]（Council of Chief State School Officers，CCSSO）联合发布并获联邦支持的 CCSS，既印证了反联邦主义者对联邦统一的忧虑，又直接推翻了 IB 是联邦秘密阴谋的说法，但批评者随后将二者捆绑批判，斥 CCSS 为洗脑工具、IB 为文化入侵。
 
 > [!case] 茶党州级立法受挫与反全球化阴谋论
-> - **宗教联盟与美国例外根基** 基督保守主义自 20 世纪 60 年代末由新教基要派、福音派右翼与天主教结盟复兴，深刻影响教育、反堕胎与反同性恋议题（Jacoby, 2018, p. 32）；帕特·布坎南警告美国正站在保守传统与自由破坏的十字路口，白人基督教国家面临瓦解（Buchanan, 2011, p. 10）。与之呼应，明尼苏达州 Edwatch 主席蕾妮·道尔宣称美国例外论是自由国度的根基（Doyle, 2010）。
+> - **宗教联盟与美国例外根基** 基督保守主义自 20 世纪 60 年代末由新教基要派、福音派右翼与天主教结盟复兴，深刻影响教育、反堕胎与反同性恋议题（Jacoby, 2018, p. 32）；帕特·布坎南警告美国正站在保守传统与自由破坏的十字路口，白人基督教国家面临瓦解（Buchanan, 2011, p. 10）。与之呼应，明尼苏达州 [[Edwatch]] 主席蕾妮·道尔宣称美国例外论是自由国度的根基（Doyle, 2010）。
 > - **茶党推动州议会反 IB 立法** 2009 年兴起的 TEA 将反 IB 纳入小政府降税与反深层国家威权世界政府的议程（Bunnell, 2012, p. 113; 陈沁涵, 2020）：2012 年新罕布什尔州众议院提出禁止学区采用受外国实体或组织控制的教育项目的议案，最终以 209∶102 被驳回（Robelen, 2012）；2013 年犹他州参议院以 21∶7 初审通过削减和限制 IB 学生奖学金的议案，指责 IB 是联合国社会主义阴谋，但部分参议员深入调查后改变立场，议案经激烈辩论最终搁置（Clark, 2013）。
 > - **脱离事实的两种反全球化话语** 尽管 IB 早在 20 世纪 70 年代中期便谋求独立并与 UNESCO 断绝关系（[[Argument_Wu_2022_SFE|伍绍杨等, 2022]]），攻击仍分化为两条路线：一是将 IB 斥为削弱爱国主义的标准化批发商，如 Lamb (2004) 抱怨学生不再学习联邦共和国结构与资本主义优势，转而被教导“美国人口不到世界 5%，却使用世界 25% 的资源并制造 25% 的污染”；二是将 IB 视为推动联合国《21 世纪议程》的超级全球化载体，如凯西·[[Charles Taylor|泰勒]]指责 IB 以集体主义、社会正义和环境正义取代机会平等与个人责任。
 
 > [!case] 德州 IB 学校风波与 26 州禁限批判种族理论
-> - **亲美课程动员与学校指控** 2020 年弗洛伊德事件后，特朗普政府高调倡导[[Patriotic Education|爱国主义教育]]并成立 1776 委员会恢复亲美课程，指责批判种族主义和多元文化教育是“意识形态毒药”。德克萨斯州蒙哥马利郡两所 IB 学校随即被指控教授 CRT 和宣扬非白人嘻哈文化，部分 IB 学校被指采用《纽约时报》1619 项目材料动摇以白人为主体的传统历史叙事。
+> - **亲美课程动员与学校指控** 2020 年弗洛伊德事件后，特朗普政府高调倡导[[Patriotic Education|爱国主义教育]]并成立 1776 委员会恢复亲美课程，指责批判种族主义和多元文化教育是“意识形态毒药”。德克萨斯州蒙哥马利郡两所 IB 学校随即被指控教授 CRT 和宣扬非白人嘻哈文化，部分 IB 学校被指采用《纽约时报》[[1619 Project|1619 项目]]材料动摇以白人为主体的传统历史叙事。
 > - **州级禁限立法浪潮** 德克萨斯州自 2020 年起在参议院通过至少三个法案，除禁止教授 CRT 外，还禁授土著美国人历史、[[Martin Luther|马丁·路德]]·金等民权领袖著作、奇卡诺运动、女权运动历史档案及白人至上主义历史；截至 2021 年 7 月，全美已有 26 个州出台措施限制课堂教授 CRT 或讨论种族主义与性别歧视（Schwartz, 2021）。
 > - **白人种族焦虑的焦点靶标** 传统叙事将种族主义归结为少数恶人偏见而拒绝结构性变革，CRT 则直指制度性种族歧视与白人特权（Aseem & 龚思量, 2021）。IB 鼓励学生推动社会变革，且校内少数族裔学生比例与大学升学率均高于美国平均水平（[[Argument_Zhang_2021_SFE|张玉娴等, 2021]]），因而成为白人种族焦虑的重点靶标。
 
@@ -257,7 +262,7 @@ issuing_organization: ""
 >
 > - **2013 年　确立三大能力维度与三大核心主题**
 >
->   迈克尔·辛格与齐晶（Michael Singh & Jing Qi）的 IB 研究报告将国际情怀界定为让学习者为全球化世界做好准备的技能组，涵盖多语言、跨文化理解和全球参与三大能力维度，以及承认共同的人性、共享地球、为世界和平与发展作贡献三大核心主题（Singh & Qi, 2013）。
+>   迈克尔·辛格与齐晶（Michael Singh & Jing Qi）的 IB 研究报告将国际情怀界定为让学习者为全球化世界做好准备的技能组，涵盖多语言、跨文化理解和全球参与三大能力维度，以及承认共同的人性、[[Planetary Education|共享地球]]、为世界和平与发展作贡献三大核心主题（Singh & Qi, 2013）。
 
 > [!contrast-table] 《地球宪章》为何引爆保守派四重反击
 > | 争议维度 | 《地球宪章》核心主张 | 美国保守派反击逻辑 |
