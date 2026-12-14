@@ -77,7 +77,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-12
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -268,4 +268,5 @@ updated: 2026-12-09
 > - [[Argument_Klerides_2023_CE|Klerides (2023)]] — 运用该概念批判历史和比较教育研究中的“方法论民族主义、国家主义、[[Methodological Educationism|教育主义]]叠加”现象，阐释其对跨国教育网络研究的遮蔽。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 批判 [[PISA]] 研究中将民族国家预设为唯一容器的方法论民族主义，系统解构戴尔与罗伯逊的四大假设，论证向多标度空间治理[[Paradigm|范式]]转型的必要性。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 结合 Trauger and Fluri (2021) 的“积累地带—剥夺空间”概念突破方法论民族主义，剖析跨国低收费私立学校链条中的资本积累与后殖民认识不公（p. 196）。
+> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 借鉴对方法论民族主义的批判提出全球比较取向，将五国地方政府、学校协会与跨国区域办公室置于同一 IB 全球网络中追踪比较。
 

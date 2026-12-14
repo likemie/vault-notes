@@ -337,6 +337,7 @@ updated: 2026-12-14
 > | [[Argument_Peterson_1987_OpenCourt_Ch08\|Peterson (1987, pp. 205–206)]] | 营养科学推广与后续课程试点 | 资助额、培训与预期覆盖 | [[UNESCO]] 营养科学资助 2,000 美元；后续[[Science Technology and Social Change Curriculum Pilot\|科学、技术与社会变迁]]试点安排三周在职培训，撰写者预计可能进入 6–10 所学校 | 后者是条件性预计，所读文本明确成功尚不确定，不能列为实际覆盖数 |
 > | [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] | 2018 年财务构成及 2021 年 2 月全球规模 | 收入比例与全球学校、项目、学生数 | 2018 年考试费占 50%、学校年费占 24%、培训与会议占 20%；2021 年 2 月覆盖 158 个国家和地区、5,400 余所学校、7,300 余个项目及 100 万余名学生 | 描述性官方统计，反映机构扩张与创收结构，不直接证明教学效能 |
 > | [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] | 截至 2021 年 6 月主要国家 IB 学校性质 | 学校总数、公立学校数、公立占比与每百万人口学校数 | 美国 1,930 所（公立 1,714 所，88.8%）、加拿大 378 所（79.4%）、厄瓜多尔 236 所（68.6%）、中国大陆 224 所（28 所，12.5%）、印度 193 所（1 所，0.5%） | 反映公立财政支持与国家普及度的关联，各国内部地区差异未展开 |
+> | [[Argument_Resnik_2019_CSE\|Resnik (2019)]] | 1985–2016 年全球学校与大学承认规模 | 全球与五国 IB 学校数、项目增速及大学承认数 | 全球 IB 学校由 1985 年 164 所增至 2016 年 4,527 所（146 国），2009–2016 年项目增长 46.40%；2016 年美国 1,745 所、加拿大 367 所、西班牙 97 所、阿根廷 57 所、智利 27 所；2014 年全球 2,014 所大学公开发布 IB 政策（美洲 1,249 所） | 描述性官方统计与跨国对比，反映大学承认与体制分权对学校扩张的关联，不能单独确立因果 |
 
 > [!ref-table]- 核心组件效益的其他实证结果
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
@@ -368,5 +369,6 @@ updated: 2026-12-14
 > - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 分析了 IB 在[[International Education|国际教育]]中的扩张，并讨论了其质量保障机制及被引入非西方语境时的文化张力。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 提供了澳大利亚 IB 毕业生在[[Critical Thinking|批判性思维]]和学术成就上的大规模量化实证数据。
 > - [[Argument_Metli_2022_IJEdReform|Metli & Akış (2022)]] — 聚焦 [[IB Diploma Programme|IBDP]] 核心组件，说明[[Concurrency of Learning|并发学习]]如何把学科与 [[Theory of Knowledge|TOK]]、EE、[[Chinese Academy of Sciences|CAS]] 连接为整体学习经验。
+> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 运用行动者网络理论与全球比较取向比较五国大学承认 DP 的装配过程，揭示集权体制阻滞与分权体制游说机制如何塑造 IB 全球扩张。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 考察 IB 五十余年通过战略模糊、[[International-mindedness|国际情怀]]、分层项目与多元筹资应对三大张力的品牌化历程。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 剖析 IB 从国际主义理想走向实用主义与市场化的两难，以及非国家机构中隐蔽的西方化与民族主义渗透。
