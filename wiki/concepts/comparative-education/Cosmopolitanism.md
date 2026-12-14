@@ -9,10 +9,10 @@ aliases:
 summary: "主张个体首要伦理忠诚应归于全人类共同体而非特定民族国家的规范哲学与教育思潮。在比较教育中主张超越狭隘爱国主义培育世界公民；在政治哲学与战略治理中则引发深层张力——批评者指出抽象世界主义常制造公共道德真空，弱化民主政体的防卫意志与制度凝聚力；安德森在民族主义研究中揭示其对爱国政治之爱的病理化误判，并展示启蒙普遍主义如何使早期美洲独立实践被体验为自明的全人类真理。"
 type: concept
 domain: "comparative-education"
-related_count: 46
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/political-philosophy
   - theme/comparative-education
@@ -20,6 +20,7 @@ tags:
   - theme/national-identity
   - theme/moral-philosophy
 related_concepts:
+  - "[[Global Perspectives]]"
   - "[[Nationalism]]"
   - "[[Post-Nationalism]]"
   - "[[Paradigm]]"
@@ -60,10 +61,12 @@ related_persons:
   - "[[Martha Nussbaum]]"
   - "[[Immanuel Kant]]"
   - "[[Benedict Anderson]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts:
   - "[[UNESCO]]"
   - "[[Education for All]]"
   - "[[World Bank]]"
+  - "[[EdInvest]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17]]"
   - "[[Argument_Anderson_2016_Verso_Ch08]]"
@@ -71,6 +74,7 @@ related_arguments:
   - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Anderson_2016_Verso_Ch11]]"
   - "[[Argument_Chiu_2012_JCST]]"
+  - "[[Argument_Peng_2023_TJE]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
 confidence: high
 status: active
@@ -81,7 +85,7 @@ updated: 2026-12-14
 ---
 
 > [!def] Cosmopolitanism
-> **世界主义（Cosmopolitanism）** 是一种主张所有人类在道德上均属于单一普遍共同体的规范政治与伦理哲学。它认为个体的最高道德责任应当跨越种族、地域与国界，将普世人权、人类尊严与全球正义置于对特定民族国家的政治忠诚之上。在教育研究中，它延伸为旨在培养学生全球视野与跨文化同理心的世界公民教育；在当代国家建构与地缘安全研究中，它构成了批判狭隘[[Nationalism|民族主义]]的理论支柱，同时也因可能消解本土共同体纽带、掏空公共认同与防卫意志而面临重大反思。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 198–201)]]
+> **世界主义（Cosmopolitanism）** 是一种主张所有人类在道德上均属于单一普遍共同体的规范政治与伦理哲学。它认为个体的最高道德责任应当跨越种族、地域与国界，将普世人权、人类尊严与全球正义置于对特定民族国家的政治忠诚之上。在教育研究中，它延伸为旨在培养学生[[Global Perspectives|全球视野]]与跨文化同理心的世界公民教育；在当代国家建构与地缘安全研究中，它构成了批判狭隘[[Nationalism|民族主义]]的理论支柱，同时也因可能消解本土共同体纽带、掏空公共认同与防卫意志而面临重大反思。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 198–201)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向超越特定政体边界的普遍人类道德连带机制，主张将道德义务扩展至全人类尺度。
@@ -190,8 +194,8 @@ updated: 2026-12-14
 > > 围绕世界主义在国际教育中是代表尊重文化差异与生态责任的道德规范，还是在实践中被强国用作输出西方模式与[[Neoliberalism|新自由主义]]秩序的话语工具展开争议。
 > >
 > > - **全球取向公民立场（Matthews & Sidhu, 2005）** 鉴于抽象全球公民缺乏行动与情感动力，改提全球取向的公民（globally oriented citizens），主张对地球上其他人承担道德责任，以此制衡[[Globalism|市场全球主义]]的同质化与狭隘国家本位。
-> > - **后殖民与援助[[Analytical Stance|批判立场]]（Avoseh, 2001; Spring, 2004; Lee & Friedrich, 2011）** 批评世界主义常带男性中心、个人主义与精英倾向，诸如[[UNESCO|联合国教科文组织]]推行的[[Education for All|全民教育]]的西方典范二元设计、[[World Bank|世界银行]]借 EdInvest 等教育贷款推动受援国向新自由主义转型，令发展中国家被迫接受结构调整而强国体系反获巩固；在国内政策中，世界主义的非国家中心全球公民理念也常与民族主义公开对峙（如美国犹他州围绕[[International Baccalaureate|国际文凭]]公立学校补助的争议，Parker, 2008）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
-> > - **生态正义与复数世界精神对话立场** 面对世界和平与生态危机，[[UNESCO|联合国教科文组织]] 2050 教育宣言与 2021 年报告将生态正义提升为全球教育共同目标；化用黑格尔隐喻，国际文凭等项目可作为驮负世界精神的马背与儒家修齐治平等本土传统互动，同时世界精神具有复数可能，各国均可提出自身的世界关怀路径。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **后殖民与援助[[Analytical Stance|批判立场]]（Avoseh, 2001; Spring, 2004; Lee & Friedrich, 2011）** 批评世界主义常带男性中心、个人主义与精英倾向，诸如[[UNESCO|联合国教科文组织]]推行的[[Education for All|全民教育]]的西方典范二元设计、[[World Bank|世界银行]]借 [[EdInvest]] 等教育贷款推动受援国向新自由主义转型，令发展中国家被迫接受结构调整而强国体系反获巩固；在国内政策中，世界主义的非国家中心全球公民理念也常与民族主义公开对峙（如美国犹他州围绕[[International Baccalaureate|国际文凭]]公立学校补助的争议，Parker, 2008）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> > - **生态正义与复数世界精神对话立场** 面对世界和平与生态危机，[[UNESCO|联合国教科文组织]] 2050 教育宣言与 2021 年报告将生态正义提升为全球教育共同目标；化用[[Georg Wilhelm Friedrich Hegel|黑格尔]]隐喻，国际文凭等项目可作为驮负世界精神的马背与儒家修齐治平等本土传统互动，同时世界精神具有复数可能，各国均可提出自身的世界关怀路径。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 > [!warning|limits] 适用局限
 > 世界主义[[Construct|构念]]长于规范性伦理思辨与反思狭隘沙文主义，在缺乏可信制度防卫与公共认同支撑的情境下，难以单独解释大规模政治实体的治理维系与主权防卫动员。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 198–204)]]

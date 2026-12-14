@@ -6,7 +6,7 @@ aliases:
 summary: "跨越单一国家教育体系、服务跨国流动家庭或本地国际课程需求的学校类型。从早期侨民通道发展出跨国资格协调、市场化连锁与国家调控规制形态。"
 type: concept
 domain: "comparative-education"
-related_count: 50
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -32,10 +32,13 @@ related_concepts:
   - "[[Soft Policy Transfer]]"
   - "[[State Educational Sovereignty]]"
   - "[[Internationalism]]"
+  - "[[International-mindedness]]"
   - "[[Paradigm]]"
   - "[[Fourth Culture]]"
   - "[[Document]]"
   - "[[Policy Brokerage]]"
+  - "[[Pragmatic Paradigm]]"
+  - "[[Class Consciousness]]"
   - "[[Language-of-State]]"
 related_theories:
   - "[[Developmental State]]"
@@ -71,6 +74,7 @@ related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch08]]"
   - "[[Argument_Chua_2011_CILP]]"
   - "[[Argument_Chiu_2012_JCST]]"
+  - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Peterson_1987_OpenCourt]]"
 confidence: high
 status: active
@@ -182,7 +186,7 @@ updated: 2026-12-14
 > - **1866–1921 年 — 早期[[Internationalism|国际主义]]先驱学校探索** 1866 年英国设立西方首所国际学校[[The Spring Grove School|斯普林格罗夫学校]]（The Spring Grove School，运作至 1889 年），招收多国学生并呈现传统国内教育目标与全球社会准备之间的拉锯；随后 1910 年美国波士顿国际和平学校、1921 年印度桑蒂尼克坦国际学校与丹麦国际民众高等学校相继设立，均带有浓厚[[Internationalism|国际主义]]色彩（Sylvester, 2002）。
 > - **两战之间 — 侨民升学通道的初步建立** 英、法、德等国海外中学分别服务本国侨民，1924 年[[International School of Geneva|日内瓦国际学校]]创立，成为极少数面向多国共同体的先锋实践。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 > - **二战后至 1960 年代 — 国家前哨站与共同资格探索** 海外学校多为本国公务员与商人子弟服务；高等教育扩张引发多轨国家课程并行的严重内耗，[[International Schools Association|国际学校协会]]（ISA）推动共同[[International Baccalaureate|国际文凭]]（IB）创制。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–22)]]
-> - **1964–2005 年 — 规模扩张与生源本土化** 全球国际学校从 1964 年约 50 所增至 2005 年 3,000 余所（学生超 200 万人）；创始国侨民学生占比由 70% 降至 30%，大量本地富裕家庭将国际学校视作通往西方名校的通道。面对高度多样化，迈克尔·马修斯（Michael Matthews）提出以意识形态型—市场型连续谱定位国际学校，分别以 UWC 及欧洲国际学校联合会议（European Council of International Schools, ECIS）、剑桥大学国际考试委员会（Cambridge International Examinations, CIE）为代表（Matthews, 1989）；[[Ian Hill|伊恩·希尔]]（Ian Hills）将范围扩展为四类具国际心灵的学校（internationally-minded schools）（Hills, 2000），香港中产专业阶层的涌入也反映出国际学校向实用化小社会的转型（Yamato, 2003）。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 22–25)]]; [[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> - **1964–2005 年 — 规模扩张与生源本土化** 全球国际学校从 1964 年约 50 所增至 2005 年 3,000 余所（学生超 200 万人）；创始国侨民学生占比由 70% 降至 30%，大量本地富裕家庭将国际学校视作通往西方名校的通道。面对高度多样化，迈克尔·马修斯（Michael Matthews）提出以意识形态型—市场型连续谱定位国际学校，分别以 UWC 及欧洲国际学校联合会议（European Council of International Schools, ECIS）、剑桥大学国际考试委员会（Cambridge International Examinations, CIE）为代表（Matthews, 1989）；[[Ian Hill|伊恩·希尔]]（Ian Hills）将范围扩展为四类[[International-mindedness|具国际心灵的学校]]（internationally-minded schools）（Hills, 2000），香港中产专业阶层的涌入也反映出国际学校向实用化小社会的转型（Yamato, 2003）。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 22–25)]]; [[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 > - **2000 年代中叶 — 跨国财团连锁化与全球精英再生产** [[GEMS Education|GEMS]]、[[Nord Anglia Education|诺德安达]]等[[Transnational Education|跨国教育]]公司推动连锁化扩张，国际学校演化为兼具商业营利与国家政策咨询功能的跨国节点。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 343–344)]]
 > - **2000 年代至今 — [[Developmental State|发展型国家]]规制与公私混合治理** 新加坡等国通过 50% 公民配额、强制双语教育与[[National Education|国民教育]]大纲，开创了国家调控型特许国际学校治理[[Paradigm|范式]]。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 67–68)]]
 
@@ -249,7 +253,7 @@ updated: 2026-12-14
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Peterson_1987_OpenCourt|Peterson (1987)]] — 系统分析国际学校的国家课程并行与共同资格创制（[[Argument_Peterson_1987_OpenCourt_Ch02|Ch. 2]]），以及地方社会联系、创新课程实施与 UWC 多样化实践（[[Argument_Peterson_1987_OpenCourt_Ch08|Ch. 8]]）。
 > - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 梳理国际学校全球规模增长、生源从侨民向本地精英的转变，以及第四文化认同与师资短缺问题。
-> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 剖析国际学校在实用主义与理想主义双重路径下的商业连锁扩张，并提出 IB 世界学校可能促成跨国精英形成[[Class Consciousness|阶级意识]]。
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 剖析国际学校在[[Pragmatic Paradigm|实用主义]]与理想主义双重路径下的商业连锁扩张，并提出 IB 世界学校可能促成跨国精英形成[[Class Consciousness|阶级意识]]。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 论述 GEMS 等跨国教育财团的连锁扩张，揭示国际学校作为全球精英再生产与政府政策咨询中介的深层机制。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 剖析新加坡强发展型国家在特许名校创办国际学校时，运用 50% 公民配额、强制双语与国民教育大纲实施国家规制的[[Institutional Logics|制度逻辑]]。
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 阐述新加坡双语教育规划与英语[[Language-of-State|国家语言]]地位对国际涉外人才吸引及本土学校涉外延伸的宏观支撑。
