@@ -134,7 +134,7 @@ related_persons:
 confidence: medium
 status: draft
 created: 2026-06-24
-updated: 2026-11-26
+updated: 2026-12-14
 ---
 
 ---
@@ -252,3 +252,4 @@ updated: 2026-11-26
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 综合运用政策文本分析、课程大纲与官方统计数据，系统解构新加坡自上而下的语言教育规划体系，揭示懂英语[[Bilingual Education Policy|双语政策]]的运行机制与成效局限（pp. 125–142）。
 > - [[Argument_Natario_2025_IndHE|Natário and Oliveira (2025)]] — 依托政府、创新署及高校官方平台与社会经济组织一手文献，结合学术数据库定向检索，系统分析葡萄牙理工学院四个区域创新与共创案例。
 > - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 提出通过对比职业协会大纲、会议摘要与岗位招聘启事识别制度逻辑变迁，并追踪专业支持人员撰写的战略政策连续修订草案以捕捉日常[[Institutional Work|制度工作]]（pp. 1056–1057）。
+> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 分析 IBO 在线政策文件、全球研究部学生表现简报、西班牙国家官方公报法令与年度报告统计，并与五国访谈三角互证 DP 大学入学认证进程。
