@@ -40,9 +40,9 @@ related_facts: []
 related_arguments:
   - "[[Argument_Xie_2017_PKUER]]"
 confidence: high
-status: draft
+status: active
 created: 2026-11-19
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
 ---
@@ -51,11 +51,6 @@ updated: 2026-12-07
 > - **身份位置** 英国教育社会学家，剑桥大学教育学院教育学荣休教授，伦敦政治经济学院社会学系客座教授，出身工人阶级家庭，具备长期伦敦内城小学教师的职业任教背景。
 > - **核心角色** 当代西方批判教育社会学与布迪厄阶级再生产理论的关键推进者，开辟了关注阶级情感、心理代价与日常微观实践的教育研究进路。
 > - **代表贡献** 发展了布迪厄的[[Habitus|生存心态]]与[[Cultural Capital|文化资本]]构念，揭示中产阶级母亲参与教育的隐性优势、弱势群体在精英高校的文化排斥体验，以及结构约束下工人阶级教育期望的生成逻辑。
-
-> [!citation-card] 雷伊论工人阶级高等教育体验与心理代价
-> 工人阶级学生进入精英高等教育绝非简单的地位向上流动，而是一场伴随着文化疏离、身份撕裂与深刻心理内耗的艰难跋涉。当他们踏入由优势阶层惯习主导的大学场域时，往往体会到自身原生资本的贬值，不得不持续承受‘如履薄冰’的不安全感。[[Argument_Xie_2017_PKUER|(Reay et al., 2009; 引自 谢爱磊, 2017, p. 95)]]
->
-> *Working-class students in elite universities often experience academic success as a form of exile, carrying heavy psychic burdens and persistent feelings of being an imposter in an alien class habitus.* (Reay, 2001, p. 334)
 
 ---
 
@@ -76,8 +71,21 @@ updated: 2026-12-07
 
 ---
 
+> [!person-thesis] 主张一｜精英高等教育中的阶层流动伴随文化疏离与持续的心理代价
+> 雷伊将[[Pierre Bourdieu|布迪厄]]的场域、[[Cultural Capital|文化资本]]与[[Habitus|生存心态]]引入当代英国教育不平等研究，揭示社会阶级不仅体现为外在资源与制度机会的差异，也具身化为情感体验与心理负担。当工人阶级学生踏入由优势阶层惯习主导的精英大学场域时，往往体会到原生资本贬值、文化疏离与身份撕裂，在学业向上流动的同时持续承受如履薄冰的不安全感。[[Argument_Xie_2017_PKUER|(Reay et al., 2009; 引自 谢爱磊, 2017, p. 95)]]
+>
+> > [!thesis-quote] 雷伊论工人阶级高等教育体验（Reay, 2001）
+> > 工人阶级学生在精英大学中常将学业成功体验为一种文化流放，背负沉重的心理负担，并在异质阶级惯习中持续产生局外人般的不安全感。[[Argument_Xie_2017_PKUER|(Reay et al., 2009; 引自 谢爱磊, 2017, p. 95)]]
+> >
+> > *Working-class students in elite universities often experience academic success as a form of exile, carrying heavy psychic burdens and persistent feelings of being an imposter in an alien class habitus.* (Reay, 2001, p. 334)
+
+> [!person-thesis] 主张二｜生存心态兼具结构约束与情境反思性，塑造底层家庭的实践理性
+> 雷伊主张[[Habitus|生存心态]]是行动者在具体阶级境遇与多重场域碰撞中动态形成的实践理性与情感倾向，具有反思性与调适空间。底层与工人阶级家庭面对制度排斥和现实资源约束时主动调低[[Educational Expectations|教育期望]]，体现出扎根日常生活的实践理性；而在家庭教育端，中产阶级母亲的日常教养与学校参与实践则持续维系文化资本的代际传递。[[Argument_Xie_2017_PKUER|(谢爱磊, 2017, p. 95)]]
+
+---
+
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 借鉴雷伊关于生存心态、实践理性及工人阶级教育期望形成的分析框架，阐明中国农村底层家长调低学业期望并非盲目退守，而是基于家庭生存约束的理性调适。
+> - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 借鉴雷伊关于生存心态、实践理性及工人阶级教育期望形成的分析框架，阐明中国农村底层家长调低学业期望是基于家庭生存约束的理性调适。
 
 ---
 
@@ -92,7 +100,7 @@ updated: 2026-12-07
 > > [!axis] 生存心态的决定论与能动反思之争
 > > 围绕布迪厄的生存心态概念是否过于僵硬决定论、能否容纳行动者的主观反思与理性变迁，社会学界展开了持续争论。
 > >
-> > - **戴安·雷伊（Reay, 2004）** 坚持生存心态并非僵死刻板的宿命结构，而是行动者在具体情境中动态形成的实践理性倾向；个体能够在多重场域碰撞中展现反思性与调适能力。
+> > - **戴安·雷伊（Reay, 2004）** 主张生存心态是行动者在具体情境中动态形成的实践理性倾向，超越僵死刻板的宿命论预设，允许个体在多重场域碰撞中展现反思性与调适能力。
 > > - **结构主义批评者** 质疑给生存心态过度注入情感反思与能动色彩，可能消解其原本作为客观结构内化机制的理论解释力。
 
 ---

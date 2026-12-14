@@ -62,8 +62,7 @@
               "title": "新标签页"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -280,8 +279,12 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "890fce0eb60e6027",
+  "active": "84530f8744b308a7",
   "lastOpenFiles": [
+    "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-008/result.json",
+    "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-007/result.json",
+    "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+    "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-007/result.json",
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-006/result.json",
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-005/result.json",
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-004/result.json",
@@ -293,11 +296,8 @@
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-009/prompt.md",
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-009/batch-result.schema.json",
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-008/prompt.md",
-    "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-008/batch-result.schema.json",
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-007/prompt.md",
-    "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-007/batch-result.schema.json",
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-006/prompt.md",
-    "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-006/batch-result.schema.json",
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-005/prompt.md",
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-004/prompt.md",
     "output/related-updates/Argument_Bunnell_2010_Discourse-ee1facac/batch-003/prompt.md",
@@ -322,7 +322,6 @@
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-011/prompt.md",
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-010/prompt.md",
     "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-009/prompt.md",
-    "output/related-updates/Argument_Peng_2023_TJE-cc5b3f70/batch-008/prompt.md",
     "sources/Peng_2023_TJE/figures/Peng_2023_TJE_Fig1_Self_World_Expansion_PYP.jpg",
     "sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig4_International_Education_Ideology_Framework.jpg",
     "sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig3_Four_Ideologies_and_International_Education.jpg",
