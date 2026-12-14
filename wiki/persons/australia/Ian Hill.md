@@ -54,8 +54,9 @@ updated: 2026-12-14
 
 > [!timeline] 生平与职涯
 > - **1947** 出生于澳大利亚塔斯马尼亚州霍巴特。
-> - **2000** 时任 IBO 副主任，发表论著率先提出建设“有国际情怀的学校”（Hill, 2000, pp. 24–37）。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 70)]]
+> - **2000–2002** 时任 IBO 副主任，2000 年发表论著率先提出建设“有国际情怀的学校”（Hill, 2000, pp. 24–37）；同期以顾问委员会成员身份参与联合国教科文组织（United Nations Educational, Scientific and Cultural Organization，UNESCO）《[[Earth Charter|地球宪章]]》起草工作，并在 2002 年后公开表态支持将该宪章纳入 IB 课程计划，此举在美引发保守派的集中抨击。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 70)]]; [[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 104)]]
 > - **2003** 撰文探讨后冷战全球化语境下国际教育与跨文化理解的演进（Hill, 2003, pp. 12–24）。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 69)]]
+> - **2015** 从跨文化比较视角论证 [[IB Learner Profile|IB 学习者培养目标]]与中国儒家、穆斯林及古希腊理想学习者传统存在显著德性重叠，以此回应非西方学界关于 IB 属于西方文化殖民的批评（Hill, 2015）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 107)]]
 
 ---
 
@@ -81,7 +82,10 @@ updated: 2026-12-14
 > | [[International-mindedness]] | Concept | 2000 年提出“有国际情怀的学校”，奠定该元概念的组织推广起点。 |
 > | [[International Understanding]] | Concept | 分析其在后冷战时期被跨文化理解与国际情怀替代的演变脉络。 |
 > | [[International Schools]] | Concept | 主张将国际教育使命从传统国际学校延伸至所有普通学校。 |
+> | [[IB Learner Profile]] | Concept | 论证该培养目标与儒家、穆斯林及古希腊理想学习者传统存在德性重叠。[[Argument_Peng_2023_TJE\|(彭正梅等, 2023, p. 107)]] |
+> | [[Earth Charter]] | Fact | 担任起草顾问委员会成员并推动其早期融入 IB 课程。[[Argument_Peng_2023_TJE\|(彭正梅等, 2023, p. 104)]] |
 > | [[George Walker]] | Person | 同僚，共同主导 2000 年代初 IB 使命话语重塑。 |
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 记录希尔 2000 年提出“有国际情怀的学校”及 2003 年关于跨文化理解的论述，阐明其在 IB 使命去政治化转型中的作用（pp. 69–70）。
+> - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 记录希尔参与《地球宪章》起草并推动其进入 IB 引发美国保守派攻击的经过，以及其关于 IB 学习者目标与多文明传统德性交集的论述（pp. 104, 107）。
