@@ -161,6 +161,9 @@ updated: 2026-12-14
 > [!claim] [[Jason Beech|Beech, J.]] & Lauder, H.
 > **跨国教育集团的商业扩张与政府顾问角色** 跨国商业资本纵向穿透民族国家的教育主权，将私立市场的治理逻辑与[[Human Capital Theory|人力资本]][[Discourse|话语]]反向输入国家公共教育决策。[[GEMS Education|环球教育管理系统]]（GEMS）在 7 个国家运营逾 65 所学校，直接充当多国政府的政策顾问，推动全球[[Policy Borrowing|教育借用]]的商业化重构；此外，[[Georg Friedrich Meier|迈尔]]（A. P. Mayer, 2008）亦指出早期向 IB 靠拢的盎格鲁-撒克逊私立国际学校普遍珍视独立于国家的地位，倾向仅接受最低限度的政府监督。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 343–344)]]；[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
+> [!claim] Bunnell, T.
+> **英国精英私校海外复制与跨国阶级意识潜能** 伴随超全球化推进，德威公学（1996 年泰国普吉岛）、雷普顿迪拜学校与布莱顿公学等英国精英私校开启海外复制浪潮，与 GEMS 等营利集团共同采用 IB 课程并输出品牌化产品；在此背景下，原本分散的跨国精英生源借助统一品牌、学习者特征话语与线上社群，具备从自在阶级迈向自为阶级并形成[[Class Consciousness|阶级意识]]的潜在条件。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+
 ---
 
 > [!concept-proposition] 命题五｜强发展型国家通过配额准入与国民教育规范构建国家调控型国际学校
