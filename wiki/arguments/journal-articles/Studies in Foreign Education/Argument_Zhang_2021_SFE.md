@@ -1,5 +1,4 @@
 ---
-title: "Argument_Zhang_2021_SFE"
 summary: "从美国联邦教育政策与二手追踪统计视角考察国际文凭项目在美国公立学校的快速发展，阐明四项联邦政策议程推动其由精英走向大众并在教育质量、公平、国际化与教师发展方面带来积极影响，同时指出新自由主义与实用主义主导使本土争议未阻断其扩张"
 type: argument
 authors:
@@ -10,8 +9,10 @@ source_language: zh
 citation: "张玉娴, 伍绍杨, 彭正梅. (2021). 勇于开放：IB为何会在美国公立学校中获得快速发展. 外国教育研究, 48(6), 93–112."
 year: 2021
 doi: ""
+citation_aliases:
+  - "张玉娴等, 2021"
+  - "张玉娴等 (2021)"
 isbn: ""
-citation_aliases: []
 tags:
   - theme/international-education
   - theme/curriculum
@@ -33,7 +34,14 @@ created: 2026-12-14
 updated: 2026-12-14
 subtype: journal-article
 publication_type: journal-article
+title: "Argument_Zhang_2021_SFE"
+argument_key: "Argument_Zhang_2021_SFE"
 argument_display_title: "勇于开放：IB为何会在美国公立学校中获得快速发展"
+argument_kind: "journal-article"
+argument_related_count: 0
+argument_related_level: 0
+argument_related_stars: "☆"
+argument_related_color: "#dbeafe"
 journal: "Studies in Foreign Education"
 book_title: ""
 publication_place: ""
@@ -105,7 +113,7 @@ issuing_organization: ""
 > [!policy-context] ESEA 与 Title I 间接支撑 IB 早期扩张
 > - **IBO 早期财政困境** 福特基金会（the Ford Foundation）与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）的资助在 20 世纪 70 年代枯竭与破裂，IBO 尝试向学校和学生收费；1980–1985 年，北美地区 IB 学校数量扩张至原先的 300%，其中最大增量来自美国，迅速帮助 IBO 走出财政危机（Tarc, 2009；Peterson, 1987）。
 > - **Title I 资助与地方自主权** 1965 年林登·约翰逊（Lyndon Johnson）政府推动通过的《[[Elementary and Secondary Education Act of 1965|中小学教育法]]》（ESEA）第一款（[[Title I of the Elementary and Secondary Education Act|Title I]]）依据低收入儿童数量向学校项目拨款，但仅要求资金用于提升教育质量，未硬性限定具体项目（Bailey & Mosher, 1968）。地方学校由此获得了使用联邦资助引入 IB 项目的自主空间。
-> - **质量焦虑与市场定位需求** 20 世纪 80 年代公众对北美高中卓越标准下降不满，加上“国家处于危机中”的话语，促使学校采纳学术严谨的 IBDP 作为替代方案（Peterson, 1987）。90 年代越来越多薄弱城区学校、寻求市场定位的[[Magnet Schools|磁石学校]]（Magnet School）以及对[[Advanced Placement Program|美国大学先修课程]]（Advanced Placement，AP）不满的学校纷纷引入 IBDP，使美国 IB 学校在 1999 年达到 268 所（Hill, 2006）。
+> - **质量焦虑与市场定位需求** 20 世纪 80 年代公众对北美高中卓越标准下降不满，加上“国家处于危机中”的话语，促使学校采纳学术严谨的 IBDP 作为替代方案（[[Argument_Peterson_1987_OpenCourt|Peterson, 1987]]）。90 年代越来越多薄弱城区学校、寻求市场定位的[[Magnet Schools|磁石学校]]（Magnet School）以及对[[Advanced Placement Program|美国大学先修课程]]（Advanced Placement，AP）不满的学校纷纷引入 IBDP，使美国 IB 学校在 1999 年达到 268 所（Hill, 2006）。
 
 > [!sub-claim] 2. NCLB 与 ESSA 的问责压力及多元资助渠道大幅加速 IB 进入公立学校
 
