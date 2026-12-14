@@ -181,3 +181,4 @@ updated: 2026-11-19
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 深入剖析 RTTT 43.5 亿美元资金如何作为外生制度动能将各州采纳窗口急剧压缩至数月的核心[[Document|文献]]。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 考证 RTTT 推动增值模型绑定教师解聘考核及其引发的中产阶级[[Opt-Out Movement|退考运动]]的实证研究。
+> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 指出 IB 是力争上游激励金的重要受益者，以西雅图兰顿学区借 IBDP 提升少数族裔参与并获 4,000 万美元资助为例说明联邦竞争性拨款对 IB 扩张的推动。

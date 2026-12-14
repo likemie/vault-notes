@@ -10,6 +10,12 @@ summary: "2009年奥巴马政府为应对金融危机出台的经济振兴法案
 type: fact
 subtype: policy
 region: us
+fact_region: "us"
+fact_kind: "policy"
+fact_related_count: 0
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dbeafe"
 issuing_organization: "美国联邦政府（U.S. Congress & White House）"
 tags:
   - region/us

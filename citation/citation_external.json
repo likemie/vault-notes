@@ -13602,9 +13602,9 @@
     "IB, 2008": "IB, 2008",
     "IB, 2009": "IB, 2009",
     "IB, 2010": "IB, 2010",
-    "IB, 2013": "IB, 2013a",
+    "IB, 2013": "IB, 2013b",
     "IB, 2013a": "IB, 2013a",
-    "IB, 2013b": "IB, 2013b",
+    "IB, 2013b": "IB, 2013a",
     "IB, 2015": "IB, 2015",
     "IBE (1925)": "IBE, 1925",
     "IBE, 1925": "IBE, 1925",
@@ -20554,6 +20554,8 @@
     "NCEE, 2015": "NCEE, 2015",
     "NCEE, 2021": "NCEE, 2021",
     "NCES (2007)": "NCES, 2007",
+    "NCES 与 Gordon et al. (2015)": "NCES 与 Gordon et al., 2015",
+    "NCES 与 Gordon et al., 2015": "NCES 与 Gordon et al., 2015",
     "NCES, 2007": "NCES, 2007",
     "NCLB (2001)": "NCLB, 2001",
     "NCLB, 2001": "NCLB, 2001",
@@ -47868,7 +47870,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Upper St. Clair school board kills International Baccalaureate program"
     },
     "Banks, 2007": {
       "aliases": [
@@ -52824,7 +52826,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Intercultural sensitivity"
     },
     "Bennett, 2013": {
       "aliases": [
@@ -64063,7 +64065,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Suicide of a superpower: Will America survive to 2025?"
     },
     "Buchmann & Hannum, 2001": {
       "aliases": [
@@ -64463,7 +64465,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "The International Baccalaureate in the United States: From relative inactivity to imbalance"
     },
     "Bunnell, 2012": {
       "aliases": [
@@ -64478,7 +64480,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Global education under attack: International Baccalaureate in America"
     },
     "Burawoy et al., 2000": {
       "aliases": [
@@ -90605,7 +90607,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "EdWatch: A final letter"
     },
     "Drabenstott, 2008": {
       "aliases": [
@@ -98917,7 +98919,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "The International Baccalaureate: 50 years of education for a better world"
     },
     "Fabiano et al., 2021": {
       "aliases": [
@@ -98986,7 +98988,7 @@
         "wiki/theories/curriculum/APA Delphi Consensus on Critical Thinking.md",
         "wiki/theories/curriculum/Explicit Critical Thinking Instruction.md"
       ],
-      "title": ""
+      "title": "Critical thinking: A statement of expert consensus for purposes of educational assessment and instruction"
     },
     "Facione, 1992": {
       "aliases": [
@@ -103182,7 +103184,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "The story of American freedom"
     },
     "Fong et al., 2017a": {
       "aliases": [
@@ -128027,7 +128029,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Evolution of education for international mindedness"
     },
     "Hill, 2015": {
       "aliases": [
@@ -128042,7 +128044,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "The history and development of international mindedness"
     },
     "Hill, 2018": {
       "aliases": [
@@ -131365,7 +131367,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Maintaining America's egalitarian edge in the 21st century: Unifying K-12 and postsecondary education for the success of all students"
     },
     "Hoyle, 1986": {
       "aliases": [
@@ -133636,7 +133638,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "History guide (Diploma Programme)"
     },
     "IB, 2009": {
       "aliases": [
@@ -133651,7 +133653,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Towards a continuum of international education; Making the PYP happen: A curriculum framework for international primary education"
     },
     "IB, 2010": {
       "aliases": [
@@ -133666,27 +133668,12 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Intercultural understanding: Exploring Muslim contexts to extend learning. Sample PYP and MYP planners"
     },
     "IB, 2013a": {
       "aliases": [
         "IB, 2013a",
         "IB (2013a)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "IB, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
-      ],
-      "title": ""
-    },
-    "IB, 2013b": {
-      "aliases": [
-        "IB, 2013b",
-        "IB (2013b)"
       ],
       "doi": "",
       "identity_keys": [
@@ -133697,6 +133684,21 @@
         "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Hughes_2014_JRIE.md"
       ],
       "title": ""
+    },
+    "IB, 2013b": {
+      "aliases": [
+        "IB, 2013b",
+        "IB (2013b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IB, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": "Education for a better world"
     },
     "IB, 2015": {
       "aliases": [
@@ -133711,7 +133713,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Individuals and societies guide"
     },
     "IBE, 1925": {
       "aliases": [
@@ -133999,7 +134001,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Facts and figures"
     },
     "ICEF, 2016": {
       "aliases": [
@@ -136280,7 +136282,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "The age of American unreason in a culture of lies"
     },
     "Jacqueline Edmondson, 2005": {
       "aliases": [
@@ -153590,7 +153592,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "USC panel backs International Baccalaureate as \"vigorous, worthy\""
     },
     "Kurzweil, 2001": {
       "aliases": [
@@ -155098,7 +155100,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "UN influence in US schools"
     },
     "Lambert & Barley, 2001": {
       "aliases": [
@@ -184431,6 +184433,21 @@
       ],
       "title": ""
     },
+    "NCES 与 Gordon et al., 2015": {
+      "aliases": [
+        "NCES 与 Gordon et al., 2015",
+        "NCES 与 Gordon et al. (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "NCES 与 Gordon et al., 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/curriculum/IB Diploma Programme.md"
+      ],
+      "title": ""
+    },
     "NCES, 2007": {
       "aliases": [
         "NCES, 2007",
@@ -195556,7 +195573,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "\"International education\" in US public schools"
     },
     "Parker, 2014": {
       "aliases": [
@@ -197679,7 +197696,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Embracing the concept of international mindedness"
     },
     "Pelz, 1978": {
       "aliases": [
@@ -201604,7 +201621,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "An empirical study of the achievement of International Baccalaureate students in biology, chemistry, and physics—in Alberta"
     },
     "Poirier, 1989": {
       "aliases": [
@@ -205183,7 +205200,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "FedEd: The new federal curriculum and how it's enforced"
     },
     "Quílez-Robres et al., 2021": {
       "aliases": [
@@ -208127,7 +208144,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Benda et al. v. Upper St. Clair School District et al."
     },
     "Reiter, 2019": {
       "aliases": [
@@ -210451,7 +210468,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Internationalization of curriculum: A critical perspective"
     },
     "Robak, 2021": {
       "aliases": [
@@ -210522,7 +210539,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "N.H. bill to ban International Baccalaureate program is defeated"
     },
     "Robert Arnove, 1980": {
       "aliases": [
@@ -222897,7 +222914,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Map: Where Critical Race Theory is under attack"
     },
     "Schwarz & Reips, 2001": {
       "aliases": [
@@ -226364,7 +226381,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "Traditionalists vs. globalists: The war is on"
     },
     "Shenderovich et al., 2016": {
       "aliases": [
@@ -254629,7 +254646,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "How to bring our schools out of the 20th century"
     },
     "Walser, 1998": {
       "aliases": [
@@ -259738,7 +259755,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "The Pestalozzi influence on international education"
     },
     "Wilkinson et al., 2016": {
       "aliases": [
@@ -270188,7 +270205,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "我们是谁：美国国家特性面临的挑战"
     },
     "以卡拉汉, 1962": {
       "aliases": [
@@ -270248,7 +270265,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "高中如何培养批判性思维"
     },
     "伍绍杨等, 2023": {
       "aliases": [
@@ -272291,7 +272308,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "勇于开放：IB为何会在美国公立学校中获得快速发展"
     },
     "张玉婷, 2016": {
       "aliases": [
@@ -272397,7 +272414,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "迈向“生态正义”的新人文教育：论后疫情时代教育的范式转型"
     },
     "彭正梅等, 2022": {
       "aliases": [
@@ -273194,7 +273211,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "美国的分裂"
     },
     "施奈德, 1947": {
       "aliases": [
@@ -276030,7 +276047,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "福音派基督徒：茶党未死，仍在发出保守右翼的愤怒"
     },
     "雷云和文香兰, 2025": {
       "aliases": [
@@ -276150,7 +276167,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
-      "title": ""
+      "title": "融合与独立：国际文凭课程与澳大利亚国家课程改革的比较研究"
     },
     "高谢, 2000": {
       "aliases": [

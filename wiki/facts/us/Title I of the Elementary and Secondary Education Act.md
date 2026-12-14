@@ -173,3 +173,4 @@ updated: 2026-12-07
 > - **[[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024)]]** 首项量化评估学区 Title I 联邦教育资金投资于循证实践比例的实证研究，解构 [[Every Student Succeeds Act\|ESSA]] 单项研究门槛与全量证据评价之间的巨大鸿沟。
 > - **[[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]]** 论述 ESSA 四级法定[[Evidence Standards\|证据标准]]对 Title I 学校改进资助的重构，探讨 [[Evidence for ESSA]] 平台如何推动循证采购。
 > - **[[Argument_Gorard_2020_ROE\|Gorard et al. (2020)]]** 探讨[[Evidence-Based Education\|循证教育]]资助机制与政策干预中单兵研究去中心化的重要性。
+> - **[[Argument_Zhang_2021_SFE\|张玉娴等 (2021)]]** 阐明 Title I 的地方自主拨款、全校项目与直接学生服务如何资助美国薄弱公立学校开设 IB 课程，并报告 Title I 学校低收入学生 79% 的大学升学率。

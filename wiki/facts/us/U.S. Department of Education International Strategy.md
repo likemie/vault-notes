@@ -10,6 +10,12 @@ summary: "美国联邦教育部于2012年颁布并于2018年修订的国家国�
 type: fact
 subtype: policy
 region: us
+fact_region: "us"
+fact_kind: "policy"
+fact_related_count: 0
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dbeafe"
 issuing_organization: "[[United States Department of Education|美国联邦教育部（U.S. Department of Education）]]"
 tags:
   - region/us

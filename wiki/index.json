@@ -56760,6 +56760,19 @@
     "subtype": "policy"
   },
   {
+    "title": "American Recovery and Reinvestment Act of 2009",
+    "type": "fact",
+    "path": "wiki/facts/us/American Recovery and Reinvestment Act of 2009.md",
+    "aliases": [
+      "美国复苏与再投资法",
+      "2009年美国复苏与再投资法案",
+      "美国复苏与再投资法案",
+      "ARRA",
+      "American Recovery and Reinvestment Act"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Basic Research and National Goals 1965",
     "type": "fact",
     "path": "wiki/facts/us/Basic Research and National Goals 1965.md",
@@ -57331,6 +57344,19 @@
       "联邦第一条款",
       "初等与中等教育法第一条款",
       "Title 1"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "U.S. Department of Education International Strategy",
+    "type": "fact",
+    "path": "wiki/facts/us/U.S. Department of Education International Strategy.md",
+    "aliases": [
+      "美国教育部国际战略",
+      "美国教育部国际战略2012-2016",
+      "U.S. Department of Education International Strategy 2012-2016",
+      "Succeeding Globally Through International Education and Engagement",
+      "国际教育战略"
     ],
     "subtype": "policy"
   },

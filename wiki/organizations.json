@@ -3784,6 +3784,12 @@
         "wiki/facts/us/Strengthening American Science 1958.md"
       ]
     },
+    "美国联邦政府（U.S. Congress & White House）": {
+      "seen_in": [
+        "wiki/facts/us/American Recovery and Reinvestment Act of 2009.md",
+        "wiki/facts/us/Every Student Succeeds Act.md"
+      ]
+    },
     "Aarhus University": {
       "seen_in": [
         "wiki/facts/denmark/Danish Clearinghouse for Educational Research.md"
@@ -4552,11 +4558,6 @@
     "美国政府 / 美洲国家组织（OAS / OEA）": {
       "seen_in": [
         "wiki/facts/latin-america/Alliance for Progress.md"
-      ]
-    },
-    "美国联邦政府（U.S. Congress & White House）": {
-      "seen_in": [
-        "wiki/facts/us/Every Student Succeeds Act.md"
       ]
     },
     "美国联邦政府（U.S. Department of Education & U.S. Congress）": {
