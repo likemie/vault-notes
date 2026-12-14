@@ -52,6 +52,7 @@ updated: 2026-12-13
 
 > [!boundary]- 概念边界
 > - 区别于 **有根的世界主义（[[Cosmopolitanism]]）** — [[Kwame Anthony Appiah|阿皮亚]]倡导的有根的世界主义强调个体在尊重多元文化的同时忠诚于一个或多个视为家乡的地方社会；而“第三文化孩子”与“全球游牧民”则揭示在社交网络与西方主导流行文化影响下，流动青年的“根”往往趋向漂流或被杂糅同化。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 71)]]
+> - 区别于 **[[Transnational Capitalist Class|跨国资本家阶级]]** — 第三文化孩子（Useem & Downie, 1976）侧重跨国流动儿童的共同背景与情感发展特征，跨国资本家阶级则侧重全球精英的经济利益与高端消费定位；两者均被视作国际学校所服务的自在阶级群体。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---
 
@@ -61,4 +62,5 @@ updated: 2026-12-13
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 援引 Useem and Downie (1976) 将第三文化孩子与全球游牧民、跨国资本家阶级并列为国际学校服务的自在阶级群体，作为分析[[Class Consciousness|阶级意识]]的起点。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 借助“全球游牧民”与“第三文化孩子”对照阿皮亚“有根的世界主义”，并引述 Tanu (2017) 揭示教育国际化中的文化等级与智识殖民问题（p. 71）。
