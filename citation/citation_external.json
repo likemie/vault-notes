@@ -719,6 +719,8 @@
     "Allen (2018)": "Allen, 2018",
     "Allen Edwards (1957)": "Allen Edwards, 1957",
     "Allen Edwards, 1957": "Allen Edwards, 1957",
+    "Allen Quist (2002)": "Allen Quist, 2002",
+    "Allen Quist, 2002": "Allen Quist, 2002",
     "Allen et al. (1999)": "Allen et al., 1999",
     "Allen et al. (2002)": "Allen et al., 2002",
     "Allen et al. (2004)": "Allen et al., 2004",
@@ -2673,7 +2675,6 @@
     "Bennett (1976)": "Bennett, 1976",
     "Bennett (1982)": "Bennett, 1982",
     "Bennett (1987)": "Bennett, 1987",
-    "Bennett (1993)": "Bennett, 1993",
     "Bennett (2013)": "Bennett, 2013",
     "Bennett (2015)": "Bennett, 2015",
     "Bennett et al. (2018)": "Bennett et al., 2018",
@@ -2681,7 +2682,6 @@
     "Bennett, 1976": "Bennett, 1976",
     "Bennett, 1982": "Bennett, 1982",
     "Bennett, 1987": "Bennett, 1987",
-    "Bennett, 1993": "Bennett, 1993",
     "Bennett, 2013": "Bennett, 2013",
     "Bennett, 2015": "Bennett, 2015",
     "Benneworth (2018)": "Benneworth, 2018",
@@ -8595,6 +8595,8 @@
     "Ergen & Kanadli, 2017": "Ergen & Kanadli, 2017",
     "Eribon (2009)": "Eribon, 2009",
     "Eribon, 2009": "Eribon, 2009",
+    "Eric Foner (1999)": "Eric Foner, 1999",
+    "Eric Foner, 1999": "Eric Foner, 1999",
     "Eric Hanushek (2005)": "Eric Hanushek, 2005",
     "Eric Hanushek et al. (2014)": "Eric Hanushek et al., 2014",
     "Eric Hanushek et al., 2014": "Eric Hanushek et al., 2014",
@@ -8903,7 +8905,9 @@
     "Fabian Holyk (2011)": "Fabian Holyk, 2011",
     "Fabian Holyk, 2011": "Fabian Holyk, 2011",
     "Fabian et al. (2016)": "Fabian et al., 2016",
+    "Fabian et al. (2018)": "Fabian et al., 2018",
     "Fabian et al., 2016": "Fabian et al., 2016",
+    "Fabian et al., 2018": "Fabian et al., 2018",
     "Fabiano et al. (2021)": "Fabiano et al., 2021",
     "Fabiano et al., 2021": "Fabiano et al., 2021",
     "Facer & Selwyn (2021)": "Facer & Selwyn, 2021",
@@ -9049,6 +9053,8 @@
     "Fazal (1996)": "Fazal, 1996",
     "Fazal Rizvi & Bob Lingard (2009)": "Fazal Rizvi & Bob Lingard, 2009",
     "Fazal Rizvi & Bob Lingard, 2009": "Fazal Rizvi & Bob Lingard, 2009",
+    "Fazal Rizvi (2007)": "Fazal Rizvi, 2007",
+    "Fazal Rizvi, 2007": "Fazal Rizvi, 2007",
     "Fazal, 1996": "Fazal, 1996",
     "Fazekas & Burns (2012)": "Fazekas & Burns, 2012",
     "Fazekas & Burns, 2012": "Fazekas & Burns, 2012",
@@ -11648,6 +11654,8 @@
     "H. A. (2014)": "H. A., 2014",
     "H. A., 1983": "H. A., 1983",
     "H. A., 2014": "H. A., 2014",
+    "H. Lamb (2004)": "H. Lamb, 2004",
+    "H. Lamb, 2004": "H. Lamb, 2004",
     "H. M. (1969)": "H. M., 1969",
     "H. M. (1985)": "H. M., 1985",
     "H. M. (1991)": "H. M., 1991",
@@ -13581,9 +13589,19 @@
     "I. L., 1933": "I. L., 1933",
     "IAPMEI (2023)": "IAPMEI, 2023",
     "IAPMEI, 2023": "IAPMEI, 2023",
-    "IB (2013)": "IB, 2013",
-    "IB, 2013": "IB, 2013",
-    "IB, 2013b": "IB, 2013",
+    "IB (2008)": "IB, 2008",
+    "IB (2009)": "IB, 2009",
+    "IB (2010)": "IB, 2010",
+    "IB (2013a)": "IB, 2013a",
+    "IB (2013b)": "IB, 2013b",
+    "IB (2015)": "IB, 2015",
+    "IB, 2008": "IB, 2008",
+    "IB, 2009": "IB, 2009",
+    "IB, 2010": "IB, 2010",
+    "IB, 2013": "IB, 2013a",
+    "IB, 2013a": "IB, 2013a",
+    "IB, 2013b": "IB, 2013b",
+    "IB, 2015": "IB, 2015",
     "IBE (1925)": "IBE, 1925",
     "IBE, 1925": "IBE, 1925",
     "IBM NORC (1955)": "IBM NORC, 1955",
@@ -14364,6 +14382,8 @@
     "John Hatties Meta-Metaanalyse Visible Learning, 2009": "John Hatties Meta-Metaanalyse Visible Learning, 2009",
     "John Hobson (2007)": "John Hobson, 2007",
     "John Hobson, 2007": "John Hobson, 2007",
+    "John Hoyle & Timothy Kutka (2008)": "John Hoyle & Timothy Kutka, 2008",
+    "John Hoyle & Timothy Kutka, 2008": "John Hoyle & Timothy Kutka, 2008",
     "John Kenneth Galbraith (1973)": "John Kenneth Galbraith, 1973",
     "John Kenneth Galbraith, 1973": "John Kenneth Galbraith, 1973",
     "John Kingdon (1984)": "John Kingdon, 1984",
@@ -19783,6 +19803,8 @@
     "Miloslavic, 2011": "Miloslavic, 2011",
     "Miltiades (2008)": "Miltiades, 2008",
     "Miltiades, 2008": "Miltiades, 2008",
+    "Milton Bennett (1993)": "Milton Bennett, 1993",
+    "Milton Bennett, 1993": "Milton Bennett, 1993",
     "Milwain (1998)": "Milwain, 1998",
     "Milwain et al. (1999)": "Milwain et al., 1999",
     "Milwain et al., 1999": "Milwain et al., 1999",
@@ -22308,6 +22330,8 @@
     "Pellegrino & Hilton, 2012": "Pellegrino & Hilton, 2012",
     "Pelletier (2015)": "Pelletier, 2015",
     "Pelletier, 2015": "Pelletier, 2015",
+    "Pelonis (2014)": "Pelonis, 2014",
+    "Pelonis, 2014": "Pelonis, 2014",
     "Pelz (1978)": "Pelz, 1978",
     "Pelz, 1978": "Pelz, 1978",
     "Pempel (2010)": "Pempel, 2010",
@@ -22444,6 +22468,8 @@
     "Peter Evans' (1995)": "Peter Evans', 1995",
     "Peter Evans', 1995": "Peter Evans', 1995",
     "Peter Evans, 1995": "Peter Evans, 1995",
+    "Peter Facione (1990)": "Peter Facione, 1990",
+    "Peter Facione, 1990": "Peter Facione, 1990",
     "Peter Haas (1992)": "Peter Haas, 1992",
     "Peter Haas, 1992": "Peter Haas, 1992",
     "Peter Howitt (2000)": "Peter Howitt, 2000",
@@ -22836,6 +22862,8 @@
     "Podsakoff et al., 2003": "Podsakoff et al., 2003",
     "Podsakoff et al., 2007": "Podsakoff et al., 2007",
     "Podsakoff et al., 2023": "Podsakoff et al., 2023",
+    "Poelzer & Feldhusen (1996)": "Poelzer & Feldhusen, 1996",
+    "Poelzer & Feldhusen, 1996": "Poelzer & Feldhusen, 1996",
     "Poirier (1989)": "Poirier, 1989",
     "Poirier (2013)": "Poirier, 2013",
     "Poirier, 1989": "Poirier, 1989",
@@ -26163,6 +26191,8 @@
     "Shen et al., 2016": "Shen et al., 2016",
     "Shen et al., 2020": "Shen et al., 2020",
     "Shen, 2022": "Shen, 2022",
+    "Shenandoah (2004)": "Shenandoah, 2004",
+    "Shenandoah, 2004": "Shenandoah, 2004",
     "Shenderovich et al. (2016)": "Shenderovich et al., 2016",
     "Shenderovich et al., 2016": "Shenderovich et al., 2016",
     "Shepard (2000)": "Shepard, 2000",
@@ -29014,6 +29044,8 @@
     "Tripp, 1985": "Tripp, 1985",
     "Tripp, 1993": "Tripp, 1993",
     "Tripp, 2003": "Tripp, 2003",
+    "Tristan Bunnell (2012)": "Tristan Bunnell, 2012",
+    "Tristan Bunnell, 2012": "Tristan Bunnell, 2012",
     "Trohler (2015)": "Trohler, 2015",
     "Trohler, 2015": "Trohler, 2015",
     "Troltsch (2005)": "Troltsch, 2005",
@@ -30047,6 +30079,8 @@
     "Wallerstein, 1974": "Wallerstein, 1974",
     "Wallerstein, 1997": "Wallerstein, 1997",
     "Wallerstein, 2000": "Wallerstein, 2000",
+    "Wallis & Steptoe (2006)": "Wallis & Steptoe, 2006",
+    "Wallis & Steptoe, 2006": "Wallis & Steptoe, 2006",
     "Walser (1998)": "Walser, 1998",
     "Walser, 1998": "Walser, 1998",
     "Walsh (2009)": "Walsh, 2009",
@@ -30751,6 +30785,8 @@
     "Wilkins, 2012": "Wilkins, 2012a",
     "Wilkins, 2012a": "Wilkins, 2012b",
     "Wilkins, 2012b": "Wilkins, 2012b",
+    "Wilkinson & Wilkinson (2013)": "Wilkinson & Wilkinson, 2013",
+    "Wilkinson & Wilkinson, 2013": "Wilkinson & Wilkinson, 2013",
     "Wilkinson (1980)": "Wilkinson, 1980",
     "Wilkinson (1991)": "Wilkinson, 1991",
     "Wilkinson (2000)": "Wilkinson, 2000",
@@ -32225,6 +32261,8 @@
     "以默里和斯特恩, 2007": "以默里和斯特恩, 2007",
     "伍兹 (1979)": "伍兹, 1979",
     "伍兹, 1979": "伍兹, 1979",
+    "伍绍杨 (2018)": "伍绍杨, 2018",
+    "伍绍杨, 2018": "伍绍杨, 2018",
     "伍绍杨等 (2023)": "伍绍杨等, 2023",
     "伍绍杨等, 2023": "伍绍杨等, 2023",
     "会长 (1997)": "会长, 1997",
@@ -32655,6 +32693,8 @@
     "朱丽, 2021": "朱丽, 2021",
     "朱永新 (2008)": "朱永新, 2008",
     "朱永新, 2008": "朱永新, 2008",
+    "杂志报道 (2006)": "杂志报道, 2006",
+    "杂志报道, 2006": "杂志报道, 2006",
     "李军 (2018)": "李军, 2018",
     "李军, 2018": "李军, 2018",
     "李涛和邬志辉 (2015)": "李涛和邬志辉, 2015",
@@ -32900,6 +32940,8 @@
     "蔡今中及其合作者, 2025": "蔡今中及其合作者, 2025",
     "蔺亚琼与李紫玲 (2021)": "蔺亚琼与李紫玲, 2021",
     "蔺亚琼与李紫玲, 2021": "蔺亚琼与李紫玲, 2021",
+    "融入报告 (2002)": "融入报告, 2002",
+    "融入报告, 2002": "融入报告, 2002",
     "行为经济 (2024)": "行为经济, 2024",
     "行为经济, 2024": "行为经济, 2024",
     "行政院 (2012)": "行政院, 2012",
@@ -38166,6 +38208,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Self-report Bias.md"
+      ],
+      "title": ""
+    },
+    "Allen Quist, 2002": {
+      "aliases": [
+        "Allen Quist, 2002",
+        "Allen Quist (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Allen Quist, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
       "title": ""
     },
@@ -52761,21 +52818,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "The search for the effective primary school teachers"
-    },
-    "Bennett, 1993": {
-      "aliases": [
-        "Bennett, 1993",
-        "Bennett (1993)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Bennett, 1993"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
-      ],
-      "title": ""
     },
     "Bennett, 2013": {
       "aliases": [
@@ -96509,6 +96551,21 @@
       ],
       "title": "Retour à Reims"
     },
+    "Eric Foner, 1999": {
+      "aliases": [
+        "Eric Foner, 1999",
+        "Eric Foner (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Eric Foner, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Eric Hanushek et al., 2014": {
       "aliases": [
         "Eric Hanushek et al., 2014",
@@ -98808,6 +98865,21 @@
       "seen_in": [],
       "title": "Mobile technology and mathematics: effects on students' attitudes, engagement, and achievement"
     },
+    "Fabian et al., 2018": {
+      "aliases": [
+        "Fabian et al., 2018",
+        "Fabian et al. (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fabian et al., 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Fabiano et al., 2021": {
       "aliases": [
         "Fabiano et al., 2021",
@@ -99883,6 +99955,21 @@
       "seen_in": [
         "wiki/concepts/political-economy-geopolitics/Epistemic Community.md",
         "wiki/concepts/sociology-of-education/Positional Good.md"
+      ],
+      "title": ""
+    },
+    "Fazal Rizvi, 2007": {
+      "aliases": [
+        "Fazal Rizvi, 2007",
+        "Fazal Rizvi (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fazal Rizvi, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
       "title": ""
     },
@@ -119008,6 +119095,21 @@
       ],
       "title": ""
     },
+    "H. Lamb, 2004": {
+      "aliases": [
+        "H. Lamb, 2004",
+        "H. Lamb (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "H. Lamb, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "H. M., 1969": {
       "aliases": [
         "H. M., 1969",
@@ -133481,10 +133583,70 @@
       ],
       "title": "European enterprise promotion awards"
     },
-    "IB, 2013": {
+    "IB, 2008": {
       "aliases": [
-        "IB, 2013",
-        "IB (2013)"
+        "IB, 2008",
+        "IB (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IB, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
+    "IB, 2009": {
+      "aliases": [
+        "IB, 2009",
+        "IB (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IB, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
+    "IB, 2010": {
+      "aliases": [
+        "IB, 2010",
+        "IB (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IB, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
+    "IB, 2013a": {
+      "aliases": [
+        "IB, 2013a",
+        "IB (2013a)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IB, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
+    "IB, 2013b": {
+      "aliases": [
+        "IB, 2013b",
+        "IB (2013b)"
       ],
       "doi": "",
       "identity_keys": [
@@ -133493,6 +133655,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Hughes_2014_JRIE.md"
+      ],
+      "title": ""
+    },
+    "IB, 2015": {
+      "aliases": [
+        "IB, 2015",
+        "IB (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IB, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
       "title": ""
     },
@@ -139132,6 +139309,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/comparative-education/Critical Development Theory.md"
+      ],
+      "title": ""
+    },
+    "John Hoyle & Timothy Kutka, 2008": {
+      "aliases": [
+        "John Hoyle & Timothy Kutka, 2008",
+        "John Hoyle & Timothy Kutka (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "John Hoyle & Timothy Kutka, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
       "title": ""
     },
@@ -178693,6 +178885,21 @@
       ],
       "title": ""
     },
+    "Milton Bennett, 1993": {
+      "aliases": [
+        "Milton Bennett, 1993",
+        "Milton Bennett (1993)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Milton Bennett, 1993"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Milwain et al., 1999": {
       "aliases": [
         "Milwain et al., 1999",
@@ -197417,6 +197624,21 @@
       ],
       "title": "Use of Simulation Expands in Medical Education"
     },
+    "Pelonis, 2014": {
+      "aliases": [
+        "Pelonis, 2014",
+        "Pelonis (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pelonis, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Pelz, 1978": {
       "aliases": [
         "Pelz, 1978",
@@ -198431,6 +198653,21 @@
         "wiki/concepts/political-economy-geopolitics/Embedded Network Governance.md",
         "wiki/concepts/science-policy/Embedded Autonomy.md",
         "wiki/theories/political-economy-geopolitics/Developmental Network State.md"
+      ],
+      "title": ""
+    },
+    "Peter Facione, 1990": {
+      "aliases": [
+        "Peter Facione, 1990",
+        "Peter Facione (1990)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Peter Facione, 1990"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
       "title": ""
     },
@@ -201324,6 +201561,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Bulletin of National Natural Science Foundation of China/Argument_Mo_2026_BNSFC.md",
         "wiki/theories/higher-education/Challenge-Hindrance Stressor Framework.md"
+      ],
+      "title": ""
+    },
+    "Poelzer & Feldhusen, 1996": {
+      "aliases": [
+        "Poelzer & Feldhusen, 1996",
+        "Poelzer & Feldhusen (1996)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Poelzer & Feldhusen, 1996"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
       "title": ""
     },
@@ -226027,6 +226279,21 @@
       "seen_in": [],
       "title": "Are class size and teacher characteristics associated with cognitive outcomes in early grades?"
     },
+    "Shenandoah, 2004": {
+      "aliases": [
+        "Shenandoah, 2004",
+        "Shenandoah (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Shenandoah, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Shenderovich et al., 2016": {
       "aliases": [
         "Shenderovich et al., 2016",
@@ -228504,7 +228771,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md",
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
       ],
       "title": "21st Century International Mindedness: An Exploratory Study of Its Conceptualisation and Assessment"
     },
@@ -246757,6 +247025,21 @@
       ],
       "title": "Action Inquiry"
     },
+    "Tristan Bunnell, 2012": {
+      "aliases": [
+        "Tristan Bunnell, 2012",
+        "Tristan Bunnell (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tristan Bunnell, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Trohler, 2015": {
       "aliases": [
         "Trohler, 2015",
@@ -254274,6 +254557,21 @@
       ],
       "title": ""
     },
+    "Wallis & Steptoe, 2006": {
+      "aliases": [
+        "Wallis & Steptoe, 2006",
+        "Wallis & Steptoe (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wallis & Steptoe, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "Walser, 1998": {
       "aliases": [
         "Walser, 1998",
@@ -259382,6 +259680,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Does a summer reading program based on lexiles affect reading comprehension? Final Report. NCEE 2012-4006."
+    },
+    "Wilkinson & Wilkinson, 2013": {
+      "aliases": [
+        "Wilkinson & Wilkinson, 2013",
+        "Wilkinson & Wilkinson (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wilkinson & Wilkinson, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
     },
     "Wilkinson et al., 2016": {
       "aliases": [
@@ -269863,6 +270176,21 @@
       ],
       "title": ""
     },
+    "伍绍杨, 2018": {
+      "aliases": [
+        "伍绍杨, 2018",
+        "伍绍杨 (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "伍绍杨, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "伍绍杨等, 2023": {
       "aliases": [
         "伍绍杨等, 2023",
@@ -273110,6 +273438,21 @@
       ],
       "title": "“读书无用”与“读无用书”——观“新读书无用论”的背后"
     },
+    "杂志报道, 2006": {
+      "aliases": [
+        "杂志报道, 2006",
+        "杂志报道 (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "杂志报道, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
+    },
     "李军, 2018": {
       "aliases": [
         "李军, 2018",
@@ -274947,6 +275290,21 @@
         "wiki/concepts/higher-education/Continuous Doctoral Training.md"
       ],
       "title": "直博生的就读体验与学业适应研究"
+    },
+    "融入报告, 2002": {
+      "aliases": [
+        "融入报告, 2002",
+        "融入报告 (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "融入报告, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+      ],
+      "title": ""
     },
     "行为经济, 2024": {
       "aliases": [
