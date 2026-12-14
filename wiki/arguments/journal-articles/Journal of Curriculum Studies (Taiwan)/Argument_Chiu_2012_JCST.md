@@ -38,6 +38,7 @@ related_concepts:
   - "[[Educational Diplomacy]]"
   - "[[Development Education]]"
   - "[[Study Abroad]]"
+  - "[[International Baccalaureate]]"
   - "[[International Branch Campus]]"
   - "[[School Effectiveness]]"
   - "[[Paradigm]]"
@@ -45,7 +46,6 @@ related_concepts:
   - "[[Document]]"
   - "[[Competitiveness]]"
   - "[[Educational Soft Power]]"
-  - "[[International Baccalaureate]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Theory of Knowledge]]"
   - "[[Pragmatic Paradigm]]"
@@ -93,7 +93,6 @@ related_facts:
   - "[[International School of Geneva]]"
   - "[[Fulbright Program]]"
   - "[[Race to the Top]]"
-  - "[[Singapore Education Hub Policy]]"
   - "[[National Education]]"
 related_arguments: []
 sources:
@@ -108,7 +107,7 @@ title: "Argument_Chiu_2012_JCST"
 argument_key: "Argument_Chiu_2012_JCST"
 argument_display_title: "全球化时代国际教育中的意识形态"
 argument_kind: "journal-article"
-argument_related_count: 71
+argument_related_count: 70
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -187,7 +186,7 @@ issuing_organization: ""
 > [!feature] 学校实务中的国际教育四类用法（Marshall, 2006）
 > - **[[Development Education|发展教育]]** 学校开展国际教育时将重心放在发展议题上所采用的称谓。
 > - **比较教育** 实务界常与国际教育混用。[[Michael Crossley|迈克尔·克罗斯利]]（Michael Crossley）与[[Patricia Broadfoot|帕特丽夏·布罗德富特]]（Patricia Broadfoot）区分了比较（将对象并置以寻找异同）与单国教育实践的描述、分析及建议；美国[[Comparative and International Education Society|比较与国际教育学会]]在会名中加入国际一词，正是为了凸显这一特质。欧文·爱泼斯坦（Erwin H. Epstein）、亚当斯（Adams）与泰森（Theisen）同样强调国际教育指各国教育的实际运作（杨深坑, 2009）。
-> - **[[Global Education|全球教育]]** 将国际思维融入国内教育体制，源于对资源短缺、军备竞赛、移民、失业、通货膨胀与人口过剩等世界性议题的回应（Alger & Harf, 1984）。罗伯特·汉维（Robert G. Hanvey）界定其旨在学习跨国界问题以及生态、文化、经济、政治与科技跨系统互联关系，培养包含全球化意识、全球现况认知、跨文化认知、全球动态认识与人类抉择认知五向度的全球视野（Hanvey, 1976）。
+> - **全球教育** 将国际思维融入国内教育体制，源于对资源短缺、军备竞赛、移民、失业、通货膨胀与人口过剩等世界性议题的回应（Alger & Harf, 1984）。罗伯特·汉维（Robert G. Hanvey）界定其旨在学习跨国界问题以及生态、文化、经济、政治与科技跨系统互联关系，培养包含全球化意识、全球现况认知、跨文化认知、全球动态认识与人类抉择认知五向度的全球视野（Hanvey, 1976）。
 > - **[[Cosmopolitanism|世界主义]]** 指康拉德·冈内施（Konrad Gunesch）界定的个人文化认同形态，以及乌尔夫·汉纳茨（Ulf Hannerz）所指的对外部文化的理解力。
 
 > [!contrast-table] 国际教育、全球教育与教育国际化的区别
@@ -200,7 +199,7 @@ issuing_organization: ""
 > [!def] 国际教育的界定、思想根基与广狭两义
 > - **核心目的界定** 从推行目的来看，国际教育最常见的定义出自 Epstein (1994)：“一种提倡国际面向的知识与态度，以促进国家间学生、教师、学校相互交流，增进彼此了解与学习”。
 > - **国际主义根基与早期实例** Crossley and Watson (2003) 以及洛（Lowe）进一步指出，以促进国际了解和人类福祉为宗旨的[[Internationalism|国际主义]]意识形态是各类国际教育定义的共同基础（Cambridge & Thompson, 2004）；早期实例包括 1866 年设于英国米德尔塞克斯艾尔沃斯的国际学校，以及 1924 年设于日内瓦、服务国际联盟工作人员子女的[[International School of Geneva|日内瓦国际学校]]。
-> - **学校层面的狭义与广义两重含义** 玛丽·海登（Mary Hayden）指出，学校层面的国际教育既可以是狭义上 IBO 或 CIE 提供的正式课程，也可以是广义上国内学校和国际学校通过多种方式培养学生国际态度的实践，正式课程仅占其中一部分（Hayden, 2006）。
+> - **学校层面的狭义与广义两重含义** 玛丽·海登（Mary Hayden）指出，学校层面的国际教育既可以是狭义上 [[International Baccalaureate|IBO]] 或 CIE 提供的正式课程，也可以是广义上国内学校和国际学校通过多种方式培养学生国际态度的实践，正式课程仅占其中一部分（Hayden, 2006）。
 
 > [!sub-claim] 2. 教育国际化覆盖高教与中小学四类活动，不能被窄化为招生或课程
 
@@ -379,14 +378,14 @@ issuing_organization: ""
 
 > [!case] 两项案例：英新两国的教育市场战略
 > - **英国教育与技能部（DfES）：教育霸权与双层伙伴关系策略** 英国教育与技能部在学校国际教育政策文件《把世界纳入世界一流教育》及其 2007 更新案中将自身定位为教育霸权，与教育弱国的国际教育视野形成鲜明反差（DfES, 2004, 2007）。其所谓伙伴关系暗含双层算计：对欧盟伙伴采取联合策略，旨在凝聚强有力教育势力与美国抗衡；对发展中国家采取世界体系策略，意在建立核心国家生产教育、边缘国家购买教育的国际市场分工，全面印证市场全球主义逻辑。
-> - **新加坡[[Singapore Education Hub Policy|全球校舍计划]]** 为在新[[Knowledge-Based Economy|知识经济]]竞争中占据先机，新加坡推出全球校舍计划，核心目标在于推动该国跃居知识经济大国与亚洲大学教育中枢，大规模吸引国际学生就读（Sidhu & Matthews, 2005）。
+> - **新加坡全球校舍计划** 为在新[[Knowledge-Based Economy|知识经济]]竞争中占据先机，新加坡推出全球校舍计划，核心目标在于推动该国跃居知识经济大国与亚洲大学教育中枢，大规模吸引国际学生就读（Sidhu & Matthews, 2005）。
 
 > [!sub-claim] 2. 世界主义既制衡市场趋同，也在教育援助与国内政治中屡遭霸权质疑
 
 > [!feature] 世界主义的哲学渊源、文化界定与公民概念修正
 > - **词源与近代哲学渊源** 世界主义者（cosmopolitan）源自古希腊 *kosmou polites*（世界公民）（Carter, 2001），所依托的乌托邦思想溯及希腊罗马时代与早期基督教前的现代性哲学，启发了[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）的恒久和平、[[Johann Wolfgang von Goethe|约翰·沃尔夫冈·冯·歌德]]（Johann Wolfgang von Goethe）对日耳曼军国主义的批评与[[Karl Marx|卡尔·马克思]]（Karl Marx）的国际社会主义构想（Turner, 2002）。
-> - **文化开放与美学态度** 泽尔津斯基（Bronislaw Szerszynski）与约翰·厄里（John Urry）将其界定为对不同文化尤其他地域经验抱持开放且兼具知识与[[Philosophical Aesthetics|美学]]的态度（Kaldor, 2004）。
-> - **从全球公民转向全球取向的公民** 鉴于[[Global Citizenship|全球公民]]因过于抽象、脱离实际而缺乏情感与道德动员力，朱莉·马修斯（Julie Matthews）与拉温德·西杜（Ravinder Sidhu）转而提出全球取向的公民（globally oriented citizens），强调公民应对地球上其他人（global others）承担责任，以挑战损害全人类利益的狭隘国家本位政策（Matthews & Sidhu, 2005）。
+> - **文化开放与[[Philosophical Aesthetics|美学]]态度** 泽尔津斯基（Bronislaw Szerszynski）与约翰·厄里（John Urry）将其界定为对不同文化尤其他地域经验抱持开放且兼具知识与[[Philosophical Aesthetics|美学]]的态度（Kaldor, 2004）。
+> - **从[[Global Citizenship|全球公民]]转向全球取向的公民** 鉴于[[Global Citizenship|全球公民]]因过于抽象、脱离实际而缺乏情感与道德动员力，朱莉·马修斯（Julie Matthews）与拉温德·西杜（Ravinder Sidhu）转而提出全球取向的公民（globally oriented citizens），强调公民应对地球上其他人（global others）承担责任，以挑战损害全人类利益的狭隘国家本位政策（Matthews & Sidhu, 2005）。
 
 > [!tension] 世界主义的两面：道德制衡与西方霸权
 > - **伦理制衡与差异护卫面向** 市场全球主义以经济竞争为前提把国际教育推向趋同，世界主义则以道德责任为前提把国际教育拉向创造本土价值与尊重地域文化差异（Nicholson, 1999; Scholte, 2000）。在全球竞争白热化之际，世界主义如同联合国[[The Sublime|崇高]]理想仍作精神指标般发挥着为弱势发声的道德制衡功能；它虽与民族主义同样重视差异，但民族主义聚焦国家差异，世界主义聚焦地域经验与文化差异。
