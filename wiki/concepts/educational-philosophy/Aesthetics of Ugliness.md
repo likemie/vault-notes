@@ -7,10 +7,10 @@ aliases:
 summary: "以黑格尔学派为核心发展起来的哲学美学分支，探讨丑作为美的匮乏与否定性存在，如何在艺术形态、伦理缺陷与喜剧转化中构成总体性不可或缺的环节。"
 type: concept
 domain: "educational-philosophy"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
@@ -23,9 +23,11 @@ related_concepts:
   - "[[The Sublime]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
+  - "[[Neoplatonic Aesthetics]]"
   - "[[Nietzsche's Aesthetics]]"
 related_persons:
   - "[[Friedrich Schlegel]]"
+  - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Karl Rosenkranz]]"
   - "[[Christian Hermann Weisse]]"
@@ -35,12 +37,13 @@ related_persons:
   - "[[Plotinus]]"
   - "[[Friedrich Nietzsche]]"
 related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 confidence: high
-status: draft
+status: active
 created: "2026-11-15"
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -86,7 +89,8 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 概念演变
-> - **古代至 18 世纪 — 古典起源与“有趣之物”** [[Aristotle|亚里士多德]]（《诗学》1448b）指出对丑陋对象的成功再现能带来快感；[[Plotinus|普罗提诺]]将丑归因于灵魂沉入肉体；18 世纪[[Poetics|诗学]]将丑视为美的反面与“有趣之物”（interesting）；1795 年弗里德里希·施莱格尔《论希腊诗的研究》成为德国唯心论语境下丑学的开山文本之一。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 105)]]
+> - **古代至 18 世纪 — 古典起源与“有趣之物”** [[Aristotle|亚里士多德]]（《诗学》1448b）指出对丑陋对象的成功再现能带来快感；[[Plotinus|普罗提诺]]将丑归因于灵魂沉入肉体；18 世纪[[Philosophical Poetics|诗学]]将丑视为美的反面与“有趣之物”（interesting）；1795 年弗里德里希·施莱格尔《论希腊诗的研究》成为德国唯心论语境下丑学的开山文本之一。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 105)]]
+> - **1802–1805 — 谢林的新柏拉图主义“丑之匮乏论”** [[Friedrich Wilhelm Joseph Schelling|谢林]]在《艺术哲学》中承接[[Neoplatonic Aesthetics|新柏拉图主义美学]]传统，主张一切永恒理念必然既真且美，因此经验对象的丑陋不能归咎于丑陋理念，而源于纯粹从时间流逝视角看待事物时理念光辉（*splendor dei*）几乎荡然无存的匮乏状态（mode of privation）。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 81)]]
 > - **1830 — 黑格尔派体系化开端** 克里斯蒂安·赫尔曼·魏塞（Christian Hermann Weisse）在《美学体系》中论证美是[[The Sublime|崇高]]（美向真善过渡）与丑（美因恶而扭曲）的共同根基，而丑标志着崇高向滑稽的过渡。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 106)]]
 > - **1853 — 罗森克兰茨《丑的美学》高峰** 罗森克兰茨建立复杂严谨的丑的形态学体系，系统剖析丑与美、伦理及喜剧的关系，并在论证总体性依赖丑时确立了独立丑学体系。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 106–108)]]
 > - **1872–1889 — [[Friedrich Nietzsche|尼采]]的过渡与生理学重释** 尼采在《悲剧的诞生》（§24）将音乐不和谐音收编进和谐总体，尚未超越罗森克兰茨；晚期则脱离黑格尔派否定性框架，把丑直接界定为生命能量衰竭与颓废。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 142, 145–146)]]
@@ -99,13 +103,15 @@ updated: 2026-12-13
 > | 条目 | 类型 | 贡献 |
 > |---|---|---|
 > | [[Mimesis]] | 概念 | 罗森克兰茨将错误再现界定为丑的第二种基本形态，与黑格尔对摹仿的拒斥形成对照。 |
+> | [[Neoplatonic Aesthetics]] | 理论 | 将丑界定为理念光辉几乎荡然无存的时间性匮乏状态。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 81)]] |
 > | [[Hegel's Aesthetics]] | 理论 | 丑的美学主要源于黑格尔学派对正统古典主义排除丑的理论回应与增补。 |
 > | [[Nietzsche's Aesthetics]] | 理论 | 早期仍将不和谐音收编入和谐总体，晚期将丑生理学化为颓废与能量衰竭。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 142, 145–146)]] |
+> | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 在《艺术哲学》中以新柏拉图主义匮乏论解释经验世界中的丑。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 81)]] |
 > | [[Georg Wilhelm Friedrich Hegel]] | 人物 | 界定丑为匮乏现象并仅在时间性诗歌中有限容许丑的哲学家。 |
 > | [[Karl Rosenkranz]] | 人物 | 撰写《丑的美学》（1853），构建最完整的黑格尔派丑学形态学体系。 |
 > | [[Friedrich Nietzsche]] | 人物 | 在早期吸纳不和谐音后，于晚期以生命力衰竭界定丑。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 142, 145–146)]] |
 
 ---
 
-> [!evidence-grid] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — 第 5 章追踪黑格尔至罗森克兰茨与阿多诺的丑学演进；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采早期不和谐音与晚期颓废生理学（pp. 142, 145–146）。
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论谢林丑之匮乏论（p. 81）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]追踪黑格尔、罗森克兰茨与阿多诺丑学；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采不和谐音与颓废生理学。

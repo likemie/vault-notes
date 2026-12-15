@@ -3545,7 +3545,7 @@ _JOURNAL_LOCATOR_TOKEN_RE = re.compile(
     r"|figs?\.\s*\d+[A-Za-z]?"
     r"|fn\.?\s*\d+"
     r"|footnotes?\s*\d+"
-    r"|脚注\s*\d+"
+    r"|脚注(?:\s*\d+)?"
     r"|图表\s*\d+"
     r"|表\s*\d+"
     r"|图\s*\d+)",
@@ -3619,6 +3619,67 @@ def check_journal_self_pages(path: Path, text: str, data: Optional[Dict[str, Any
             f"期刊论证不记本篇页码或图表脚注定位 {m.group(0)!r}；删除该括注",
             line=line_of_pos(body, m.start(), body_start_line),
             code="JOURNAL_SELF_PAGE",
+        ))
+
+
+_ARG_WIKILINK_RE = re.compile(r"\[\[Argument_[^\[\]\n]+?\\?\|[^\[\]\n]*?\]\]")
+_CITATION_FOOTNOTE_IN_LINK_RE = re.compile(r"[,，、\s]*脚注(?:\s*\d+)?(?=[,，;；、\s)）\]]|$)")
+_PAREN_ONLY_FOOTNOTE_RE = re.compile(r"^[（(]\s*脚注(?:\s*\d+)?\s*[）)]$")
+_PAREN_LOCATOR_FOOTNOTE_RE = re.compile(r"(?<=[\d])[,，、\s]*脚注(?:\s*\d+)?(?=[,，;；、\s)）]|$)")
+
+
+def strip_citation_footnote_from_wikilink(link: str) -> Optional[str]:
+    """Remove Chinese '脚注' annotations from an Argument wikilink display text."""
+    if "脚注" not in link or not _CITATION_FOOTNOTE_IN_LINK_RE.search(link):
+        return None
+    return _CITATION_FOOTNOTE_IN_LINK_RE.sub("", link)
+
+
+def strip_citation_footnote_from_paren(group: str) -> Optional[str]:
+    """Remove Chinese '脚注' locator annotations from a parenthetical, keeping page numbers."""
+    if "脚注" not in group:
+        return None
+    if _PAREN_ONLY_FOOTNOTE_RE.fullmatch(group):
+        return ""
+    if _PAREN_LOCATOR_FOOTNOTE_RE.search(group):
+        return _PAREN_LOCATOR_FOOTNOTE_RE.sub("", group)
+    return None
+
+
+def check_citation_footnote_labels(path: Path, text: str, data: Optional[Dict[str, Any]], issues: List[Issue]) -> None:
+    if not is_wiki_entry_path(path):
+        return
+    if TEMPLATES_DIR in path.parents or is_schema_or_workflow_doc(path):
+        return
+    fm, body, body_start_line = split_frontmatter(text)
+    if fm is None or "脚注" not in body:
+        return
+    journal = is_journal_argument(path, data)
+    masked_body = mask_markdown_code(mask_h2_sections_preserve(body, ["来源", "Sources", "Source"]))
+    for m in _ARG_WIKILINK_RE.finditer(masked_body):
+        fixed = strip_citation_footnote_from_wikilink(m.group(0))
+        if fixed is None:
+            continue
+        issues.append(Issue(
+            "WARN", rel(path),
+            f"引用定位不需要标注“脚注” {m.group(0)!r}；改为 {fixed!r}",
+            line=line_of_pos(body, m.start(), body_start_line),
+            code="CITATION_FOOTNOTE_LABEL",
+        ))
+    scan = strip_existing_wikilinks(masked_body)
+    for m in PAREN_GROUP_RE.finditer(scan):
+        group = m.group(0)
+        if journal and is_journal_self_page_group(group):
+            continue
+        fixed = strip_citation_footnote_from_paren(group)
+        if fixed is None:
+            continue
+        advice = f"改为 {fixed!r}" if fixed else "删除该括注"
+        issues.append(Issue(
+            "WARN", rel(path),
+            f"引用定位不需要标注“脚注” {group!r}；{advice}",
+            line=line_of_pos(body, m.start(), body_start_line),
+            code="CITATION_FOOTNOTE_LABEL",
         ))
 
 
@@ -4019,6 +4080,7 @@ def lint_file(path: Path, by_title: Dict[str, Dict[str, Any]], path_to_title: Di
     check_citation_links(path, text, data, argument_citations, issues)
     check_argument_raw_self_alias(path, text, data, argument_citations, issues)
     check_journal_self_pages(path, text, data, issues)
+    check_citation_footnote_labels(path, text, data, issues)
     check_duplicate_citations(path, text, data, issues)
     check_related_research_duplicate_books(path, text, by_title, issues)
     check_related_research_entry_length(path, text, issues)
@@ -4452,6 +4514,34 @@ def fix_journal_self_pages(path: Path, text: str) -> Tuple[str, int]:
     return text[: len(text) - len(body)] + new_head + tail, count
 
 
+def fix_citation_footnote_labels(path: Path, text: str) -> Tuple[str, int]:
+    """Strip Chinese '脚注' annotations from citation wikilinks and parenthetical locators."""
+    if not is_wiki_entry_path(path):
+        return text, 0
+    fm, body, _ = split_frontmatter(text)
+    if fm is None or "脚注" not in body:
+        return text, 0
+    head, tail = _split_body_before_sources(body)
+    count = 0
+    # 1. Argument wikilinks
+    scan_wl = mask_markdown_code(head)
+    wl_edits: List[Tuple[int, int, str]] = []
+    for m in _ARG_WIKILINK_RE.finditer(scan_wl):
+        fixed = strip_citation_footnote_from_wikilink(m.group(0))
+        if fixed is not None:
+            wl_edits.append((m.start(), m.end(), fixed))
+    if wl_edits:
+        for start, end, repl in sorted(wl_edits, key=lambda item: item[0], reverse=True):
+            head = head[:start] + repl + head[end:]
+        count += len(wl_edits)
+    # 2. Non-wikilink parentheticals
+    head, n_paren = _replace_parentheticals(head, strip_citation_footnote_from_paren)
+    count += n_paren
+    if not count:
+        return text, 0
+    return text[: len(text) - len(body)] + head + tail, count
+
+
 def apply_fixes(files: List[Path], argument_citations: Dict[str, Dict[str, Any]]) -> Tuple[int, int]:
     changed_files = 0
     total = 0
@@ -4483,7 +4573,8 @@ def apply_fixes(files: List[Path], argument_citations: Dict[str, Dict[str, Any]]
             new_text, n7 = fix_duplicate_parenthetical_links(new_text)
             new_text, n8 = fix_argument_raw_self_aliases(path, new_text, argument_citations)
             new_text, n9 = fix_journal_self_pages(path, new_text)
-            n6 += n7 + n8 + n9
+            new_text, n10 = fix_citation_footnote_labels(path, new_text)
+            n6 += n7 + n8 + n9 + n10
         if new_text != text:
             path.write_text(new_text, encoding="utf-8")
             changed_files += 1

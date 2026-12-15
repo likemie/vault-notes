@@ -5497,6 +5497,16 @@
     ]
   },
   {
+    "title": "Aesthetic Representation",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Aesthetic Representation.md",
+    "aliases": [
+      "美学再现",
+      "再现（法律代理原意）",
+      "Representation (Legal Mediation)"
+    ]
+  },
+  {
     "title": "Aesthetic Semblance",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Aesthetic Semblance.md",
@@ -5543,6 +5553,8 @@
     "aliases": [
       "哲学的审美化",
       "哲学审美化",
+      "认识论的审美化",
+      "Aestheticization of Epistemology",
       "自我的审美化",
       "生活的审美化",
       "Aestheticization of the Self"
@@ -7164,6 +7176,16 @@
     ]
   },
   {
+    "title": "Perfect Moment",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Perfect Moment.md",
+    "aliases": [
+      "完善瞬间",
+      "完满瞬间",
+      "完美瞬间"
+    ]
+  },
+  {
     "title": "Performative Contradiction",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Performative Contradiction.md",
@@ -7733,6 +7755,17 @@
       "技术官僚理性",
       "Technocratic Rationalism",
       "Technocratic Rationality"
+    ]
+  },
+  {
+    "title": "The Absolute",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/The Absolute.md",
+    "aliases": [
+      "绝对者",
+      "das Absolute",
+      "das Unbedingte",
+      "无条件者"
     ]
   },
   {
@@ -11650,6 +11683,7 @@
     "path": "wiki/concepts/epistemology/Aesthetic Truth.md",
     "aliases": [
       "审美真理",
+      "艺术真理",
       "感性真理",
       "veritas aesthetica"
     ]
@@ -26244,6 +26278,16 @@
       "马尔库塞美学",
       "马尔库塞的美学理论",
       "critical aesthetics of Marcuse"
+    ]
+  },
+  {
+    "title": "Neoplatonic Aesthetics",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Neoplatonic Aesthetics.md",
+    "aliases": [
+      "新柏拉图主义美学",
+      "Neoplatonism",
+      "新柏拉图主义"
     ]
   },
   {
@@ -47383,6 +47427,16 @@
     "subtype": "event"
   },
   {
+    "title": "On the Relation of the Visual Arts to Nature",
+    "type": "fact",
+    "path": "wiki/facts/germany/On the Relation of the Visual Arts to Nature.md",
+    "aliases": [
+      "Über das Verhältnis der bildenden Künste zu der Natur",
+      "论造型艺术与自然的关系"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Philosophy of Art",
     "type": "fact",
     "path": "wiki/facts/germany/Philosophy of Art.md",
@@ -49052,6 +49106,17 @@
     "aliases": [
       "国际文凭政府常设会议",
       "Standing Conference of Governments"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "The Avenues World School",
+    "type": "fact",
+    "path": "wiki/facts/global/The Avenues World School.md",
+    "aliases": [
+      "The Avenues: World School",
+      "Avenues 世界学校",
+      "Avenues"
     ],
     "subtype": "organization"
   },
@@ -53460,6 +53525,17 @@
       "英国特许教师学院",
       "CCT",
       "CCOT"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Clarendon Schools",
+    "type": "fact",
+    "path": "wiki/facts/uk/Clarendon Schools.md",
+    "aliases": [
+      "克拉伦登公学",
+      "克拉伦登委员会学校",
+      "Nine Great Schools"
     ],
     "subtype": "organization"
   },

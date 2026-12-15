@@ -98,7 +98,7 @@ updated: 2026-12-15
 > [!framework-table] 理论工具箱
 > | 理论工具 | 来源与代表学者 | 在论证中的功能 |
 > |---|---|---|
-> | **资本积累与区隔框架** | [[Pierre Bourdieu\|皮埃尔·布迪厄]]（Pierre Bourdieu）；Basaran 与 Olsson | 将国际学校需求拆解为[[Symbolic Capital\|符号资本]]、社会资本与[[Cultural Capital\|文化资本]]的协同积累，揭示“国际”标签作为社会区分徽章的机制。（pp. 75, 78, 88–92） |
+> | **资本积累与区隔框架** | [[Pierre Bourdieu\|皮埃尔·布迪厄]]（Pierre Bourdieu）；Basaran 与 Olsson | 将国际学校需求拆解为[[Symbolic Capital\|符号资本]]、[[Social Capital Theory\|社会资本]]与[[Cultural Capital\|文化资本]]的协同积累，揭示“国际”标签作为社会区分徽章的机制。（pp. 75, 78, 88–92） |
 > | **风险规避与保障感知** | 乌尔里希·贝克（Ulrich Beck, 1944–2015）；[[Tristan Bunnell\|邦内尔]] | 解释中产家庭选择 [[Globalised English Medium of Instruction Schools\|GEMIS]] 的理性避险动机，即降低全球化劳动力市场与[[Credential Inflation\|学历贬值]]带来的不确定性风险。（pp. 76, 92–93） |
 > | **凡勃仑商品理论** | Machin | 阐释亚洲部分高收费[[International Schools\|国际学校]]为何呈现出学费越涨、需求越快增长的反常价格弹性与炫耀性消费特征。（p. 88） |
 > | **[[Human Capital Theory\|人力资本理论]]（HCT）** | 教育经济学传统；Lee | 揭示国家层面高等教育大众化导致“好学历等于好工作”链条断裂后，家庭转而向一级 GEMIS 寻找替代性收益保障。（pp. 92–93） |
@@ -115,7 +115,7 @@ updated: 2026-12-15
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **[[Secondary Analysis\|二手数据分析]]** | 汇总 [[ISC Research]] 中印校数与生源统计、瑞信（Credit Suisse）2015 年全球财富数据包、麦肯锡（McKinsey）与经济学人智库（Economist Intelligence Unit, EIU）中国中产预测、中国教育部归国留学生数据及名校毕业生去向统计。（pp. 76–83, 90–91） |
-> | **[[Case Study\|个案研究]]** | 深度剖析巴西圣保罗 Avenues 世界学校（The Avenues: World School）枢纽—辐条跨国网络，并综合 Frangie (2017) 卡塔尔教育券案例与 Young (2017) 北京某校新富家长田野个案。（pp. 75–76, 85–87, 93–94） |
+> | **[[Case Study\|个案研究]]** | 深度剖析巴西圣保罗 [[The Avenues World School\|Avenues 世界学校]]（The Avenues: World School）枢纽—辐条跨国网络，并综合 Frangie (2017) 卡塔尔教育券案例与 Young (2017) 北京某校新富家长田野个案。（pp. 75–76, 85–87, 93–94） |
 > | **多国政策与媒体档案追踪** | 梳理英国文化协会 55 国 EMI 调查、马来西亚外籍与本地生配额取消（2008–2012）、印度孟买市政公署批设 35 所新校及中国教育十三五规划等政策与新闻[[Document\|文献]]。（pp. 77, 81–85） |
 
 > [!sample-panel]- 数据源与关键时间窗口快照
@@ -176,7 +176,7 @@ updated: 2026-12-15
 > [!factors] [[English as a Medium of Instruction|英语媒介教学]]（[[Effectively Maintained Inequality|EMI]]）与英国公学品牌的需求拉动因素
 > - **EMI 的政策扩张与师资隐患** 牛津大学学者朱莉·迪尔登（Julie Dearden）在英国文化协会 55 国调查报告中将 EMI 界定为在多数人口第一语言（L1）非英语的地区用英语教授学术科目（Dearden, 2015, p. 2），同时警示该模式普遍由政策制定者自上而下强推、缺乏与关键利益相关方的充分协商，且面临语言合格教师短缺；越南研究亦证实学生将想象中的未来身份绑定于英语与全球流动（Nguyen & Nguyen, 2017, p. 24），推动英语授课国际学校市场持续扩大（Marsh, 2017b）。（pp. 81–82）
 > - **[[ASEAN Economic Community|东盟经济共同体]]的语言乘数** 2015 年 11 月吉隆坡宣言正式成立 10 国东盟共同体（全球第七大经济体、6.22 亿人口），将英语确立为商业与区域流通的通用语（Herman, 2015），推动该区域当年 800 所 GEMIS（30 万名学生）持续扩容（Maxwell, 2015, 2016）。（p. 82）
-> - **英国克拉伦登公学与[[Soft Power|软实力]]扩张** 英国九所克拉伦登公学（Clarendon Schools）中，威斯敏斯特公学拟自 2020 年起在成都等地开设 6 所讲授中国国家课程的分校以输出软实力（Phillips, 2017），拉格比公学于 2018 年进驻泰国，目前仅余 Charterhouse、Eton、St. Paul's 与 Merchant Taylor's 四校尚未涉足[[International Branch Campus|海外分校]]；Reeves et al. (2017) 证实克拉伦登公学校友跻身英国精英阶层的概率为其他学校校友的 94 倍，且即使不经过牛津剑桥或私人俱乐部亦能保持显著的精英准入优势。此外，在中国富裕中产渴求西式教育并具备支付能力的推动下（Morrison, 2017b），莫尔文公学（2018 年初宣布开设中国第三家分校、海外第六家）与赖盖特[[Grammar School|文法学校]]（2020 年南京、2023 年上海等 5 所中国分校，获中国国家开发银行支持）亦加速布局。（pp. 82–84）
+> - **英国克拉伦登公学与[[Soft Power|软实力]]扩张** 英国九所[[Clarendon Schools|克拉伦登公学]]（Clarendon Schools）中，威斯敏斯特公学拟自 2020 年起在成都等地开设 6 所讲授中国国家课程的分校以输出软实力（Phillips, 2017），拉格比公学于 2018 年进驻泰国，目前仅余 Charterhouse、Eton、St. Paul's 与 Merchant Taylor's 四校尚未涉足[[International Branch Campus|海外分校]]；Reeves et al. (2017) 证实克拉伦登公学校友跻身英国精英阶层的概率为其他学校校友的 94 倍，且即使不经过牛津剑桥或私人俱乐部亦能保持显著的精英准入优势。此外，在中国富裕中产渴求西式教育并具备支付能力的推动下（Morrison, 2017b），莫尔文公学（2018 年初宣布开设中国第三家分校、海外第六家）与赖盖特[[Grammar School|文法学校]]（2020 年南京、2023 年上海等 5 所中国分校，获中国国家开发银行支持）亦加速布局。（pp. 82–84）
 > - **英美输出课程主导市场格局** [[Ofqual|英国资格与考试监管办公室]]（Office of Qualifications and Examinations Regulation, [[Ofqual]]）遏制长达 26 年的成绩膨胀后，高级程度证书（Advanced Level, A-Level）与英格兰及威尔士国家课程声望回升（Swift, 2015），而英格兰本土国际文凭大学预科项目（[[IB Diploma Programme|International Baccalaureate Diploma Programme]], IBDP）同步萎缩（Bunnell, 2015a）。目前全球 45% 的 GEMIS 采用英国课程，例如 2018 年 2 月数据显示巴林 59 校与阿曼均有一半采用英国课程，埃及 198 校中近三分之二、沙特 257 校中 57% 则采用美国课程（Nagraj, 2018）。（pp. 83–84）
 
 > [!sub-claim] 2. 许多家庭读国际学校是为了逃离本国公立衰退或[[Gaokao|高考]]重压
@@ -209,7 +209,7 @@ updated: 2026-12-15
 ---
 
 > [!claim|step] 论证步骤四　家庭借国际学校同步囤积三类资本，Avenues 世界学校把这一逻辑推向极致
-> 家庭购买 GEMIS 的核心逻辑超越单纯的学术知识传授，转而同步投向[[Symbolic Capital|符号资本]]、社会资本与文化资本的复合回报，并在巴西圣保罗的“世界学校”蓝图中达到资本整合的极致。（pp. 88–94）
+> 家庭购买 GEMIS 的核心逻辑超越单纯的学术知识传授，转而同步投向[[Symbolic Capital|符号资本]]、[[Social Capital Theory|社会资本]]与文化资本的复合回报，并在巴西圣保罗的“世界学校”蓝图中达到资本整合的极致。（pp. 88–94）
 
 > [!sub-claim] 1. 学费越涨越多人买，因为国际标签本身就是身份炫耀
 
@@ -234,7 +234,7 @@ updated: 2026-12-15
 
 > [!sub-claim] 4. 圣保罗 Avenues 世界学校用全球校区网络满足富裕家庭两代人的资本诉求
 
-> [!case] 巴西圣保罗 Avenues 世界学校（The Avenues: World School）枢纽—辐条蓝图
+> [!case] 巴西圣保罗 [[The Avenues World School|Avenues 世界学校]]（The Avenues: World School）枢纽—辐条蓝图
 > - **拉美区域背景** Keeling (2015a, p. 6) 报告拉丁美洲已有 7 个国家（阿根廷、巴西、智利、哥伦比亚、厄瓜多尔、墨西哥与秘鲁）拥有 25 所以上国际学校；哥伦比亚 2010–2015 年年均增长 6%，阿根廷同期由 17 所激增至 98 所，驱动力同样来自中产阶级扩张与原有西班牙语学校改制为英语媒介教学（EMI）。（pp. 93–94）
 > - **全球单一学校蓝图** 2012 年由 Chris Whittle 在纽约曼哈顿创立 Avenues 作为管理枢纽，统筹全球各校区的行政、教师入职、专业发展与升学指导，并规划在全球开设 20 至 30 个辐条分校（2018 年 7 月创始人受访称拟仅在中国开设 11 所），另规划了 7 个全球枢纽；学生在理论上可自动在各校区之间流动学习，教师亦然，从而打造真正的世界学校。
 > - **圣保罗分校生源与课程** 2018 年 8 月首个海外辐条在圣保罗开学，目标规模 2,000 名学生，其中 70% 为巴西本地学生；课程在学前阶段采用瑞吉欧（Reggio Emilia）模式，后续衔接自主研发的探究式课程（未采用 IB 体系）。

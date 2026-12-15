@@ -2,15 +2,16 @@
 title: Aesthetic Truth
 aliases:
   - 审美真理
+  - 艺术真理
   - 感性真理
   - veritas aesthetica
 summary: "鲍姆加登在形而上学与逻辑真理之外确立的第三种真理形态，以修辞学或然性和想象力丰富性为核心，保全逻辑抽象所丧失的具体经验。"
 type: concept
 domain: "epistemology"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/philosophy
   - theme/epistemology
@@ -22,15 +23,18 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
 related_persons:
   - "[[Alexander Gottlieb Baumgarten]]"
+  - "[[Friedrich Wilhelm Joseph Schelling]]"
+  - "[[Martin Heidegger]]"
   - "[[Theodor Adorno]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
 confidence: high
-status: draft
+status: active
 created: "2026-11-14"
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 
 ---
@@ -51,7 +55,7 @@ updated: 2026-11-21
 > [!boundary]- 概念边界
 > - 不等于 逻辑真理（Logical Truth）— 逻辑真理通过从具体实例抽离走向普遍概念（*abstractio*）以换取无矛盾的普遍确定性；审美真理拥抱具体质料的生动与繁复，拒绝将个别性消解为抽象符号。
 > - 不等于 形而上学真理（Metaphysical Truth）— 形而上学真理是上帝创世（*creatio Dei*）中万物固有的本体论秩序；审美真理则是受限于肉身感官的人类心智对该秩序的生动感性显现。
-> - 不适用于 形式逻辑演绎与实证因果演算 — 审美真理依托修辞学的生动可信性与情感共鸣，而非形式证明或可重复量化验证。
+> - 不适用于 形式逻辑演绎与实证因果演算 — 审美真理依托修辞学的生动可信性与情感共鸣，有别于形式证明或可重复量化验证。
 
 ---
 
@@ -99,6 +103,7 @@ updated: 2026-11-21
 ---
 
 > [!critique] 审美真理观念的理论回响与历史演进
+> - **谢林与早期浪漫派将艺术真理推为科学真理的先在根基** [[Friedrich Wilhelm Joseph Schelling|谢林]]在《先验唯心论体系》（1800）中确立的浪漫派范式，主张艺术揭示出一种先于并使科学真理成为可能的真理：若没有艺术揭示世界的活动（world-disclosing activity），任何具体的科学探究便无从开展；这一立场直接开启了[[Martin Heidegger|海德格尔]]“艺术作为真理之敞开”的存在论美学，以及阿多诺与霍克海默对工具理性的激进批判。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 85–86)]]
 > - **阿多诺对非同一性真理的重构** 20 世纪法兰克福学派阿多诺延续了鲍姆加登对抽象概念贫乏性的敏锐洞察，在否定辩证法中强调自律艺术作品通过拒绝概念同化，成为庇护被压抑的个别性与客观受苦史的真理器官。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194, 205)]]
 > - **康德范式对认知真理的悬置** 康德在《判断力批判》中彻底将审美判断从认知真理领域剥离出来，认为将审美界定为一种认知真理（哪怕是或然性真理）都会混淆审美趣味与概念思维，使美学退回到非认知的主观普遍有效性上。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22–24)]]
 
@@ -112,9 +117,10 @@ updated: 2026-11-21
 > | [[Philosophical Aesthetics]] | 概念 | 审美真理确立了哲学美学在认识论上的独立地位，使其摆脱逻辑学附庸地位。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 13)]] |
 > | [[The Nonidentical]] | 概念 | 阿多诺借鉴鲍姆加登对概念抽象损失的批判，在现代美学中重构的真理范畴。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 13)]] |
 > | [[Alexander Gottlieb Baumgarten]] | 人物 | 在《美学》（§§423, 483, 560, 564）中系统确立审美真理范畴的思想家。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 9–10)]] |
+> | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 在 1800 年《先验唯心论体系》中主张艺术真理先于并使科学真理成为可能，开启海德格尔与阿多诺脉络。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 85–86)]] |
 > | [[Theodor Adorno]] | 人物 | 继承反抽象质料观并将艺术确立为非同一性真理器官的批判理论家。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 194, 205)]] |
 
 ---
 
-> [!evidence-grid] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1 章深度剖析鲍姆加登如何在形而上学与逻辑真理之外确立审美真理及其反抽象倾向（pp. 9–13）。
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1 章]]析鲍姆加登审美真理；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]论康德悬置认知真理；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论谢林艺术真理先于科学真理；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]论阿多诺非同一性真理。
