@@ -67,7 +67,7 @@ updated: 2026-12-15
 > [!dev-timeline] 组织发展历程
 > - **1996 年 — 泰国普吉岛海外分校先行试水** 德威公学在泰国普吉岛开设首家英国精英私立学校海外分校，开启英国百年私校跨国品牌复制的先河（后于 2005 年退出该校址）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, p. 352)]]; [[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 13)]]
 > - **2003 年 — 正式成立德威公学海外部** 确立系统化海外分校拓展与品牌管理实体，成为 2000 年代以来国际化英国学校板块扩张的领军代表。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 11)]]
-> - **2016–2018 年 — 进驻缅甸并担任新市镇[[Anchor School|锚定学校]]** 2016 年进驻缅甸市场；2018 年在缅甸仰光星城（StarCity）设立仰光德威学院（Dulwich College Yangon），在东南亚大型地产开发与区域经济枢纽建设中扮演吸引外资与跨国人才的“锚定学校（Anchor School）”角色。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 39)]]; [[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]
+> - **2016–2018 年 — 进驻缅甸、[[Satellite College|卫星学院]]扩张与反哺母校慈善地位** 2016 年进驻缅甸市场；2017 年仰光 Pun Hlaing 校区与 Thanlyin 星城（StarCity）校区协同拓展（2018 年正式设立仰光德威学院），在东南亚大型地产开发与区域经济枢纽建设中扮演吸引外资与跨国人才的“[[Anchor School|锚定学校]]”角色。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 39)]]; [[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]; [[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 110)]] 公开财务数据显示，德威公学 2017 年从海外项目获得 1,422,578 英镑收入（几乎相当于其全部餐饮收入），相关法律与差旅成本仅 83,681 英镑，以此作为“[[Satellite College|卫星学院]]”反哺英国本土奖助学金并履行“慈善地位保护者”的制度性首要任务。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 111)]]
 
 ---
 
@@ -102,4 +102,5 @@ updated: 2026-12-15
 > |:---|:---|
 > | [[Argument_Bunnell_2019_Emerald_Ch01\|Bunnell (2019, Ch. 1)]] | 梳理德威 1996 年普吉岛试水、2003 年成立海外部及 2016 年进驻缅甸的历程，将其确立为后理想主义新纪元商业分校标杆并援引世界社会理论加以解释（pp. 11–14, 38–39）。 |
 > | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2)]] | 以 2018 年缅甸仰光星城德威学院为例，剖析英国精英私校分校在东南亚新市镇开发中的“锚定学校”功能（pp. 64–65）。 |
+> | [[Argument_Bunnell_2019_Emerald_Ch04\|Bunnell (2019, Ch. 4)]] | 披露 2017 年 142 万余英镑海外净收入及仅 8.3 万余英镑成本，揭示其反哺英国本土助学金与保护慈善免税地位的机制（pp. 107, 110–111）。 |
 > | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 记录德威公学 1996 年在泰国普吉岛率先开启英国精英私校海外商业复制的早期历史（p. 352）。 |

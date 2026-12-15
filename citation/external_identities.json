@@ -18801,6 +18801,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/concepts/comparative-education/Post-ideal Mode.md"
       ],
       "title": "The changing landscape of international schooling: Implications for theory and practice"
@@ -25301,6 +25302,14 @@
       ],
       "title": "Examining the effects of the flipped model of instruction on student engagement and performance in the secondary mathematics classroom: An action research study"
     },
+    "Clark, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
+    },
     "Clark, 2025": {
       "doi": "",
       "isbn": "",
@@ -29427,6 +29436,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/concepts/comparative-education/Anchor School.md",
         "wiki/facts/global/ISC Research.md"
       ],
@@ -53883,6 +53893,14 @@
       ],
       "title": ""
     },
+    "Harper, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/uk/GREAT Britain Campaign.md"
+      ],
+      "title": ""
+    },
     "Harper, 2016": {
       "datasets": [
         "eef:small-group-tuition"
@@ -55298,6 +55316,14 @@
       ],
       "title": ""
     },
+    "Hazell, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
+    },
     "He & Thompson, 2022": {
       "datasets": [
         "metax:S0462"
@@ -55748,6 +55774,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-philosophy/Epoché.md"
+      ],
+      "title": ""
+    },
+    "Heidegger, 1967": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md"
       ],
       "title": ""
     },
@@ -57127,6 +57161,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
         "wiki/concepts/curriculum/Advanced Placement Program.md"
       ],
@@ -81231,6 +81266,8 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
+        "wiki/concepts/political-economy-geopolitics/Private Equity.md",
         "wiki/facts/global/Dulwich College International.md"
       ],
       "title": "The great Asian international school gold rush: An economic analysis"
@@ -85927,6 +85964,14 @@
         "wiki/methods/qualitative/Emancipatory Action Research.md"
       ],
       "title": "Issues for participatory action researchers"
+    },
+    "McVeigh, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
     },
     "McWayne et al., 2013": {
       "datasets": [
@@ -91683,7 +91728,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
       "title": "International schools in the UAE made over $4.7bn in fees last year – Report"
     },
@@ -97927,6 +97973,14 @@
       "seen_in": [],
       "title": "Do children spend too much time in schools? Evidence from a longer school year in Indonesia☆"
     },
+    "Paris, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md"
+      ],
+      "title": ""
+    },
     "Paris, 2004": {
       "datasets": [
         "eef:summer-schools"
@@ -98821,6 +98875,14 @@
       ],
       "title": ""
     },
+    "Paul Tarc, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md"
+      ],
+      "title": ""
+    },
     "Paul et al., 1997": {
       "doi": "",
       "isbn": "",
@@ -99342,6 +99404,14 @@
       ],
       "title": "Use of Simulation Expands in Medical Education"
     },
+    "Pells, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
+    },
     "Pelonis, 2014": {
       "doi": "",
       "isbn": "",
@@ -99516,6 +99586,14 @@
         "wiki/theories/educational-philosophy/Penrose's Four-Quadrant Framework.md"
       ],
       "title": "The emperor's new mind: Concerning computers, minds, and the laws of physics"
+    },
+    "Penty & Flanagan, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
     },
     "Penuel et al., 2002": {
       "datasets": [
@@ -100765,6 +100843,8 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
+        "wiki/concepts/comparative-education/Satellite College.md",
         "wiki/facts/uk/Clarendon Schools.md"
       ],
       "title": "Westminster school to set up branches in China to teach Chinese curriculum"
@@ -107503,8 +107583,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Nelson_2017_EducRes.md",
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
+        "wiki/concepts/comparative-education/Satellite College.md",
         "wiki/concepts/educational-policy-reform/Research-Engaged School.md"
       ],
       "title": ""
@@ -111928,6 +112010,15 @@
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Sobe_Fischer_2009_MobilityMigration.md",
         "wiki/concepts/comparative-education/Intercultural Education.md"
+      ],
+      "title": ""
+    },
+    "Santry, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
+        "wiki/concepts/comparative-education/Satellite College.md"
       ],
       "title": ""
     },
@@ -121025,6 +121116,14 @@
       "seen_in": [],
       "title": "Meta-Analysis of STEM Education Influencing Learning Achievement and Thinking in Thailand from 2016 to 2020."
     },
+    "Sriprakash et al., 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md"
+      ],
+      "title": ""
+    },
     "Srivastava, 2016": {
       "doi": "",
       "isbn": "",
@@ -124525,7 +124624,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
       "title": "A British brand abroad: The developing ‘international school’ market"
     },
@@ -125498,6 +125598,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
         "wiki/concepts/comparative-education/Cultural Essentialism.md",
@@ -130684,6 +130785,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "A systematic review of the effectiveness and efficiency of networked ICT in education"
+    },
+    "Ungku, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
     },
     "Union Carbide Electronics, 1964": {
       "doi": "",
@@ -143505,6 +143614,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/uk/David Carless.md"
+      ],
+      "title": ""
+    },
+    "卡塔尔, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
       "title": ""
     },

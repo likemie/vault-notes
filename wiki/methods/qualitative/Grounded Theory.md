@@ -92,7 +92,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-05-30
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -245,3 +245,4 @@ updated: 2026-11-11
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 阐释扎根理论聚焦社会互动过程的[[Research Question|研究问题]]设计逻辑，系统论述基于[[Theoretical Sampling|理论抽样]]与多阶段编码生成实质性解释理论的完整研究规程（Ch. 1, 7, 9）。
 > - [[Argument_Fuchs_2010_RP|Fuchs (2010)]] — 以扎根理论方法对 [[DARPA]] MTO 16 年的半导体材料资助案例做编码与持续比较，提炼 5 项非正式治理机制，建构[[Embedded Network Governance|嵌入型网络治理]]理论。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 遵循扎根理论三级编码程序对 43 篇低中收入国家[[System-Wide Improvement|教育系统改进]]文献进行归纳提炼，构建涵盖战略连贯、教师资本、治理桥接与资源倾斜的四大核心[[Theories of the Driving Forces|驱动力理论]]框架（pp. 3–5）。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 运用扎根理论编码、理论抽样与持续比较方法分析两所 IB 学校的反思日志与访谈数据，生成存在、归属与生成的六要素分析框架。

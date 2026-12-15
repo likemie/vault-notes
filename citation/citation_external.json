@@ -5739,6 +5739,7 @@
     "Clark (2009)": "Clark, 2009",
     "Clark (2010)": "Clark, 2010",
     "Clark (2013)": "Clark, 2013",
+    "Clark (2014)": "Clark, 2014",
     "Clark (2025)": "Clark, 2025",
     "Clark Kerr (1963)": "Clark Kerr, 1963",
     "Clark Kerr (2001)": "Clark Kerr, 2001",
@@ -5758,6 +5759,7 @@
     "Clark, 2009": "Clark, 2009",
     "Clark, 2010": "Clark, 2010",
     "Clark, 2013": "Clark, 2013",
+    "Clark, 2014": "Clark, 2014",
     "Clark, 2025": "Clark, 2025",
     "Clarke & Dawson (1999)": "Clarke & Dawson, 1999",
     "Clarke & Dawson, 1999": "Clarke & Dawson, 1999",
@@ -12262,9 +12264,11 @@
     "Harold Noah (1973)": "Harold Noah, 1973",
     "Harold Noah, 1973": "Harold Noah, 1973",
     "Harper (2000)": "Harper, 2000",
+    "Harper (2013)": "Harper, 2013",
     "Harper (2016)": "Harper, 2016",
     "Harper (2018)": "Harper, 2018",
     "Harper, 2000": "Harper, 2000",
+    "Harper, 2013": "Harper, 2013",
     "Harper, 2016": "Harper, 2016",
     "Harper, 2018": "Harper, 2018",
     "Harrell (1983)": "Harrell, 1983",
@@ -12560,6 +12564,8 @@
     "Hazelkorn, 2017": "Hazelkorn, 2017",
     "Hazelkorn, 2018": "Hazelkorn, 2018",
     "Hazelkorn, 2019": "Hazelkorn, 2019",
+    "Hazell (2018)": "Hazell, 2018",
+    "Hazell, 2018": "Hazell, 2018",
     "He & Thompson (2022)": "He & Thompson, 2022",
     "He & Thompson, 2022": "He & Thompson, 2022",
     "He (2001)": "He, 2001",
@@ -12663,8 +12669,10 @@
     "Heid (2003)": "Heid, 2003",
     "Heid, 2003": "Heid, 2003",
     "Heidegger (1927)": "Heidegger, 1927",
+    "Heidegger (1967)": "Heidegger, 1967",
     "Heidegger (1996)": "Heidegger, 1996",
     "Heidegger, 1927": "Heidegger, 1927",
+    "Heidegger, 1967": "Heidegger, 1967",
     "Heidegger, 1996": "Heidegger, 1996",
     "Heidlage et al. (2020)": "Heidlage et al., 2020",
     "Heidlage et al., 2020": "Heidlage et al., 2020",
@@ -19588,6 +19596,8 @@
     "McTaggart (1996)": "McTaggart, 1996",
     "McTaggart, 1989": "McTaggart, 1989",
     "McTaggart, 1996": "McTaggart, 1996",
+    "McVeigh (2018)": "McVeigh, 2018",
+    "McVeigh, 2018": "McVeigh, 2018",
     "McWayne et al. (2013)": "McWayne et al., 2013",
     "McWayne et al., 2013": "McWayne et al., 2013",
     "McWilliam (2007)": "McWilliam, 2007",
@@ -22304,7 +22314,9 @@
     "Parham, 1993": "Parham, 1993",
     "Parinduri (2014)": "Parinduri, 2014",
     "Parinduri, 2014": "Parinduri, 2014",
+    "Paris (2003)": "Paris, 2003",
     "Paris (2004)": "Paris, 2004",
+    "Paris, 2003": "Paris, 2003",
     "Paris, 2004": "Paris, 2004",
     "Parise et al. (2017)": "Parise et al., 2017",
     "Parise et al., 2017": "Parise et al., 2017",
@@ -22513,6 +22525,8 @@
     "Paul Rosenstein-Rodan, 1943": "Paul Rosenstein-Rodan, 1943",
     "Paul Sabatier (1991)": "Paul Sabatier, 1991",
     "Paul Sabatier, 1991": "Paul Sabatier, 1991",
+    "Paul Tarc (2009)": "Paul Tarc, 2009",
+    "Paul Tarc, 2009": "Paul Tarc, 2009",
     "Paul et al. (1997)": "Paul et al., 1997",
     "Paul et al., 1997": "Paul et al., 1997",
     "Paul, 1993": "Paul, 1993",
@@ -22627,6 +22641,8 @@
     "Pellegrino & Hilton, 2012": "Pellegrino & Hilton, 2012",
     "Pelletier (2015)": "Pelletier, 2015",
     "Pelletier, 2015": "Pelletier, 2015",
+    "Pells (2018)": "Pells, 2018",
+    "Pells, 2018": "Pells, 2018",
     "Pelonis (2014)": "Pelonis, 2014",
     "Pelonis, 2014": "Pelonis, 2014",
     "Pelz (1978)": "Pelz, 1978",
@@ -22667,6 +22683,8 @@
     "Penny Freppon, 1994": "Penny Freppon, 1994",
     "Penrose (1989)": "Penrose, 1989",
     "Penrose, 1989": "Penrose, 1989",
+    "Penty & Flanagan (2017)": "Penty & Flanagan, 2017",
+    "Penty & Flanagan, 2017": "Penty & Flanagan, 2017",
     "Penuel et al. (2002)": "Penuel et al., 2002",
     "Penuel et al., 2002": "Penuel et al., 2002",
     "People's Daily (2019)": "People's Daily, 2019",
@@ -25508,6 +25526,8 @@
     "Santos et al., 2023": "Santos et al., 2023",
     "Santos et al., 2024": "Santos et al., 2024",
     "Santos, 1999": "Santos, 1999",
+    "Santry (2018)": "Santry, 2018",
+    "Santry, 2018": "Santry, 2018",
     "Sanz & Tena (2023)": "Sanz & Tena, 2023",
     "Sanz & Tena, 2023": "Sanz & Tena, 2023",
     "Sanz (2009)": "Sanz, 2009",
@@ -27571,6 +27591,8 @@
     "Spörer, 2014": "Spörer, 2014",
     "Srikoon et al. (2023)": "Srikoon et al., 2023",
     "Srikoon et al., 2023": "Srikoon et al., 2023",
+    "Sriprakash et al. (2014)": "Sriprakash et al., 2014",
+    "Sriprakash et al., 2014": "Sriprakash et al., 2014",
     "Srivastava (2016)": "Srivastava, 2016",
     "Srivastava, 2016": "Srivastava, 2016",
     "St Pierre (1995)": "St Pierre, 1995",
@@ -29780,6 +29802,8 @@
     "Unger et al., 2020": "Unger et al., 2020",
     "Ungerleider & Burns (2003)": "Ungerleider & Burns, 2003",
     "Ungerleider & Burns, 2003": "Ungerleider & Burns, 2003",
+    "Ungku (2017)": "Ungku, 2017",
+    "Ungku, 2017": "Ungku, 2017",
     "Union Carbide Electronics (1964)": "Union Carbide Electronics, 1964",
     "Union Carbide Electronics, 1964": "Union Carbide Electronics, 1964",
     "United States Public Law 85-864 (1958)": "United States Public Law 85-864, 1958",
@@ -32737,6 +32761,8 @@
     "博纳尔与戴尔, 2002": "博纳尔与戴尔, 2002",
     "卡勒斯 (2019)": "卡勒斯, 2019",
     "卡勒斯, 2019": "卡勒斯, 2019",
+    "卡塔尔 (2012)": "卡塔尔, 2012",
+    "卡塔尔, 2012": "卡塔尔, 2012",
     "卡斯滕森与施密特 (2016)": "卡斯滕森与施密特, 2016",
     "卡斯滕森与施密特, 2016": "卡斯滕森与施密特, 2016",
     "卡斯特罗 (2009)": "卡斯特罗, 2009",
@@ -65204,6 +65230,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/concepts/comparative-education/Post-ideal Mode.md"
       ],
       "title": "The changing landscape of international schooling: Implications for theory and practice"
@@ -76053,6 +76080,21 @@
       ],
       "title": "Examining the effects of the flipped model of instruction on student engagement and performance in the secondary mathematics classroom: An action research study"
     },
+    "Clark, 2014": {
+      "aliases": [
+        "Clark, 2014",
+        "Clark (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Clark, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
+    },
     "Clark, 2025": {
       "aliases": [
         "Clark, 2025",
@@ -82993,6 +83035,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/concepts/comparative-education/Anchor School.md",
         "wiki/facts/global/ISC Research.md"
       ],
@@ -124198,6 +124241,21 @@
       ],
       "title": ""
     },
+    "Harper, 2013": {
+      "aliases": [
+        "Harper, 2013",
+        "Harper (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Harper, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/uk/GREAT Britain Campaign.md"
+      ],
+      "title": ""
+    },
     "Harper, 2016": {
       "aliases": [
         "Harper, 2016",
@@ -126502,6 +126560,21 @@
       ],
       "title": ""
     },
+    "Hazell, 2018": {
+      "aliases": [
+        "Hazell, 2018",
+        "Hazell (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hazell, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
+    },
     "He & Thompson, 2022": {
       "aliases": [
         "He & Thompson, 2022",
@@ -127279,6 +127352,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-philosophy/Epoché.md"
+      ],
+      "title": ""
+    },
+    "Heidegger, 1967": {
+      "aliases": [
+        "Heidegger, 1967",
+        "Heidegger (1967)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Heidegger, 1967"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md"
       ],
       "title": ""
     },
@@ -129648,6 +129736,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
         "wiki/concepts/curriculum/Advanced Placement Program.md"
       ],
@@ -169926,6 +170015,8 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
+        "wiki/concepts/political-economy-geopolitics/Private Equity.md",
         "wiki/facts/global/Dulwich College International.md"
       ],
       "title": "The great Asian international school gold rush: An economic analysis"
@@ -177818,6 +177909,21 @@
         "wiki/methods/qualitative/Emancipatory Action Research.md"
       ],
       "title": "Issues for participatory action researchers"
+    },
+    "McVeigh, 2018": {
+      "aliases": [
+        "McVeigh, 2018",
+        "McVeigh (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "McVeigh, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
     },
     "McWayne et al., 2013": {
       "aliases": [
@@ -187450,7 +187556,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
       "title": "International schools in the UAE made over $4.7bn in fees last year – Report"
     },
@@ -197931,6 +198038,21 @@
       "seen_in": [],
       "title": "Do children spend too much time in schools? Evidence from a longer school year in Indonesia☆"
     },
+    "Paris, 2003": {
+      "aliases": [
+        "Paris, 2003",
+        "Paris (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Paris, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md"
+      ],
+      "title": ""
+    },
     "Paris, 2004": {
       "aliases": [
         "Paris, 2004",
@@ -199467,6 +199589,21 @@
       ],
       "title": ""
     },
+    "Paul Tarc, 2009": {
+      "aliases": [
+        "Paul Tarc, 2009",
+        "Paul Tarc (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Paul Tarc, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md"
+      ],
+      "title": ""
+    },
     "Paul et al., 1997": {
       "aliases": [
         "Paul et al., 1997",
@@ -200348,6 +200485,21 @@
       ],
       "title": "Use of Simulation Expands in Medical Education"
     },
+    "Pells, 2018": {
+      "aliases": [
+        "Pells, 2018",
+        "Pells (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pells, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
+    },
     "Pelonis, 2014": {
       "aliases": [
         "Pelonis, 2014",
@@ -200638,6 +200790,21 @@
         "wiki/theories/educational-philosophy/Penrose's Four-Quadrant Framework.md"
       ],
       "title": "The emperor's new mind: Concerning computers, minds, and the laws of physics"
+    },
+    "Penty & Flanagan, 2017": {
+      "aliases": [
+        "Penty & Flanagan, 2017",
+        "Penty & Flanagan (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Penty & Flanagan, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
     },
     "Penuel et al., 2002": {
       "aliases": [
@@ -202776,6 +202943,8 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
+        "wiki/concepts/comparative-education/Satellite College.md",
         "wiki/facts/uk/Clarendon Schools.md"
       ],
       "title": "Westminster school to set up branches in China to teach Chinese curriculum"
@@ -214205,8 +214374,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Nelson_2017_EducRes.md",
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
+        "wiki/concepts/comparative-education/Satellite College.md",
         "wiki/concepts/educational-policy-reform/Research-Engaged School.md"
       ],
       "title": ""
@@ -221709,6 +221880,22 @@
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Sobe_Fischer_2009_MobilityMigration.md",
         "wiki/concepts/comparative-education/Intercultural Education.md"
+      ],
+      "title": ""
+    },
+    "Santry, 2018": {
+      "aliases": [
+        "Santry, 2018",
+        "Santry (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Santry, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
+        "wiki/concepts/comparative-education/Satellite College.md"
       ],
       "title": ""
     },
@@ -236849,6 +237036,21 @@
       "seen_in": [],
       "title": "Meta-Analysis of STEM Education Influencing Learning Achievement and Thinking in Thailand from 2016 to 2020."
     },
+    "Sriprakash et al., 2014": {
+      "aliases": [
+        "Sriprakash et al., 2014",
+        "Sriprakash et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sriprakash et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md"
+      ],
+      "title": ""
+    },
     "Srivastava, 2016": {
       "aliases": [
         "Srivastava, 2016",
@@ -242676,7 +242878,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
       "title": "A British brand abroad: The developing ‘international school’ market"
     },
@@ -244308,6 +244511,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
@@ -253037,6 +253241,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A systematic review of the effectiveness and efficiency of networked ICT in education"
+    },
+    "Ungku, 2017": {
+      "aliases": [
+        "Ungku, 2017",
+        "Ungku (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ungku, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
     },
     "Union Carbide Electronics, 1964": {
       "aliases": [
@@ -274297,6 +274516,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/uk/David Carless.md"
+      ],
+      "title": ""
+    },
+    "卡塔尔, 2012": {
+      "aliases": [
+        "卡塔尔, 2012",
+        "卡塔尔 (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "卡塔尔, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
       "title": ""
     },

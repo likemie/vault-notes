@@ -184,4 +184,4 @@ updated: 2026-12-15
 > - [[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]] — 比较西方研究生精英奖学金引致的人才留存与中国本科全奖支持本土基层技术骨干的制度差异。
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 分析地缘研发资源悬殊与学术劳动力市场预备期危机驱动青年科研人才流失的结构机制。
 > - [[Argument_Dezhina_2022_ECO|Dezhina and Egerev (2022)]] — 揭示高端流出与低端流入并存的非对称人才循环对科学系统[[Competitiveness|竞争力]]的负向侵蚀。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以越南第 68 号法令将外籍学校本地生源上限提至 50% 为例，说明新兴国家通过“进口”国际学校遏制本土优质生源外流（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, p. 15]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以越南第 73 号法令放宽外籍学校本地生源上限、中国借 [[Globalised English Medium of Instruction Schools|GEMIS]] 吸引“海归”为例，说明“地理性人力资本外逃”向“人才循环”转化的政策逻辑（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, p. 15]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 99, 106–107]]）。

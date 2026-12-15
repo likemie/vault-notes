@@ -123,6 +123,7 @@ updated: 2026-12-15
 > - **文化等级与[[Intellectual Colonization|智识殖民]]** 达努·塔努（Danau Tanu）指出，以国际情怀为核心的教育国际化蕴含着再生产文化等级的[[Hidden Curriculum|隐性课程]]，将西方、白人和英语置于更优越的位置，对非西方文化形成智识殖民（intellectual colonization）。
 > - **工具主义与特权群体的阶层固着** 新[[Karl Marx|马克思]]主义与[[Critical Pedagogy|批判教育学]]者指出，回避教育政治层面使国际情怀在实际运作中偏向工具主义，主要服务于[[Social Economy|社会经济]]特权阶层的付费客户，倾向于再生产文化和阶层的不平等。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 > - **民粹民族主义对跨国理念的政治攻击** 在英国脱欧等民粹政治语境下，“世界公民即无乡之民”的修辞直接冲击国际情怀的道德正当性（Cambridge, 2017），可能削弱商业化国际学校的社会认可度。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 72–74)]]
+> - **西方中心主义与非西方学习传统的冲突** 国际文凭课程以西方人文主义与批判性思维为核心取向，常被非西方学生体验为“西方情怀”（Western-mindedness）；韩国学生在课堂上感受到自身文化被视为异质“他者”，而在后殖民岛国学校中，国际情怀亦容易与白人身份及欧美中心知识绑定。[[Argument_Poonoosamy_2018_JRIE|(Poonoosamy, 2018)]]
 
 ---
 
@@ -132,3 +133,4 @@ updated: 2026-12-15
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 将具国际心灵的学校四类形态纳入国际主义与全球化趋同[[Champ|场域]]分析，说明国际教育如何从狭义国际学校扩展至体制内国内学校。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 剖析国际情怀的多元语言、跨文化理解与全球参与要素如何弥补美国本土标准对外语与[[Global Perspectives|全球视野]]的忽视，推动美国公立学校走向国际化。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出 IB 国际情怀构成了少数学校抵御合法性质疑的规制护盾，但“无乡之民”政治话语正冲击其正当性（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 10–11]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 58–59, 72–74]]）。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 通过两名 IBDP 学生的个案对比，揭示国际情怀在实践中常滑向西方情怀并受东道国后殖民文化制约。

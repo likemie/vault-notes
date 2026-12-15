@@ -869,6 +869,16 @@
     ]
   },
   {
+    "title": "Cultural Dissonance",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Cultural Dissonance.md",
+    "aliases": [
+      "文化失调",
+      "文化不协调",
+      "文化碰撞失调"
+    ]
+  },
+  {
     "title": "Cultural Essentialism",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Cultural Essentialism.md",
@@ -2175,6 +2185,16 @@
     ]
   },
   {
+    "title": "Plus-National Schooling and Education",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Plus-National Schooling and Education.md",
+    "aliases": [
+      "超国家学校教育",
+      "加国家学校教育",
+      "Plus-National Schooling"
+    ]
+  },
+  {
     "title": "Policy Ambassador",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Policy Ambassador.md",
@@ -2453,6 +2473,17 @@
       "植物采撷隐喻",
       "Sadler's Metaphor",
       "Strolling Through The Global Garden"
+    ]
+  },
+  {
+    "title": "Satellite College",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Satellite College.md",
+    "aliases": [
+      "卫星学院",
+      "海外卫星分校",
+      "Satellite Colleges",
+      "Satellite College Model"
     ]
   },
   {
@@ -17655,6 +17686,16 @@
     ]
   },
   {
+    "title": "Private Equity",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Private Equity.md",
+    "aliases": [
+      "私募股权",
+      "私募股权投资",
+      "PE"
+    ]
+  },
+  {
     "title": "Procedural Piety",
     "type": "concept",
     "path": "wiki/concepts/political-economy-geopolitics/Procedural Piety.md",
@@ -27187,6 +27228,16 @@
       "社会学习理论",
       "Bandura's social learning theory",
       "Rotter's social learning theory"
+    ]
+  },
+  {
+    "title": "Sociocultural Theory",
+    "type": "theory",
+    "path": "wiki/theories/educational-psychology/Sociocultural Theory.md",
+    "aliases": [
+      "社会文化理论",
+      "社会文化视角",
+      "Socio-cultural Theory"
     ]
   },
   {
@@ -48693,6 +48744,16 @@
     "subtype": "organization"
   },
   {
+    "title": "Cognita",
+    "type": "fact",
+    "path": "wiki/facts/global/Cognita.md",
+    "aliases": [
+      "科尼塔教育集团",
+      "Cognita Schools"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Committee of Permanent Representatives to ASEAN",
     "type": "fact",
     "path": "wiki/facts/global/Committee of Permanent Representatives to ASEAN.md",
@@ -54660,6 +54721,17 @@
     "subtype": "program"
   },
   {
+    "title": "GREAT Britain Campaign",
+    "type": "fact",
+    "path": "wiki/facts/uk/GREAT Britain Campaign.md",
+    "aliases": [
+      "非凡英国倡议",
+      "非凡英国营销活动",
+      "GREAT Britain"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "HEFCE Learning Gain Project",
     "type": "fact",
     "path": "wiki/facts/uk/HEFCE Learning Gain Project.md",
@@ -59480,6 +59552,11 @@
     "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
   },
   {
+    "title": "Argument_Bunnell_2019_Emerald_Ch04",
+    "type": "argument",
+    "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+  },
+  {
     "title": "Argument_Cheng_2026_KeJiChuangXin",
     "type": "argument",
     "path": "wiki/arguments/books/Cheng_2026_KeJiChuangXin/Argument_Cheng_2026_KeJiChuangXin.md"
@@ -61303,6 +61380,11 @@
     "title": "Argument_Hughes_2014_JRIE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Hughes_2014_JRIE.md"
+  },
+  {
+    "title": "Argument_Poonoosamy_2018_JRIE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md"
   },
   {
     "title": "Argument_Hofinghoff_Oliveira_2026_JRMA",

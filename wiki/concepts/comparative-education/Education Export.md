@@ -76,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-08
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 ---
@@ -167,7 +167,7 @@ updated: 2026-12-12
 > [!dev-timeline] 概念演变
 > - **2001–2009 — 测评引爆与自发外宣响应** 首届 PISA 测试放榜后芬兰名列前茅，引发全球考察热潮，官方与学者主要通过被动接待外宾与学术研讨会传播经验，教育出口处于自发萌芽期。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 8)]]
 > - **2010 — 国家战略确立与立法破冰** 芬兰教育与文化部正式颁布《芬兰教育出口战略：战略方针与举措概要》，确立教育是可向国际市场输出的高附加值服务产品，规划六大产品序列，开启公立大学收取学费的试点与立法松绑。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, p. 382)]]; [[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
-> - **2017 至今 — 品牌集群构建与全渠道输出深化** 芬兰出台《[[Action Plan for Global Education Brand Finland|全球教育品牌芬兰行动计划]]》，组建官方出口集群 [[Education Finland]]，联动新媒体门户与多边国际组织，将教育出口深度融入[[Nation Branding|国家品牌]]战略与全球教育治理。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, pp. 7–8)]]
+> - **2017 至今 — 品牌集群构建与全渠道输出深化** 芬兰出台《[[Action Plan for Global Education Brand Finland|全球教育品牌芬兰行动计划]]》，组建官方出口集群 [[Education Finland]]，联动新媒体门户与多边国际组织，将教育出口深度融入[[Nation Branding|国家品牌]]战略与全球教育治理。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, pp. 7–8)]] 英国则自 2012 年伦敦奥运会后借 [[GREAT Britain Campaign|“非凡英国”倡议]] 推动精英私校海外[[Satellite College|卫星学院]]扩张（2014–2018 年数量翻倍至 47–57 所，2018 年首相访华进一步签署 5 亿英镑贸易协议），将海外办学转化为服务后脱欧经济的稳定出口创收渠道。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 109–112)]]
 > - **2018 — 新兴经济体境外分校教育出口与硬实力依附** [[Argument_He_2018_HEP|He and Wilkins (2018)]] 结合老挝、马来西亚与泰国的实体分校实证，指出新兴国家开展跨境高等教育出口直接依托东道国既有文化软实力存量，生源吸附以母国经贸硬实力和投资创造的高薪就业为根本支撑。[[Argument_He_2018_HEP|(He & Wilkins, 2018, pp. 326, 333–335)]]
 > - **2023 — 英国学历证书出口规模与疫情算法治理冲突** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 援引 Barcham (2021) 指出[[Ofqual|英国资格监管办公室]]（Office of Qualifications，Ofqual）常年监管全球庞大的学历证书出口市场（2020 年颁发 489 万份），揭示高校招生商业中介（如[[Quacquarelli Symonds|夸夸雷利·西蒙兹]]、英国教育咨询服务）与疫情预测算法在经济收益、软实力与公共利益之间的伦理冲突。
 > - **2024 — 跨境教育枢纽中的教育服务出口定位** 屈丽娟与代玉文（[[Argument_Qu_2024_IJED|Qu & Dai, 2024, p. 2]]）梳理跨境高等教育演进，阐明教育服务出口构成了第一类学生枢纽（Student Hub）的核心导向，并随着枢纽演进而向技能人才储备与知识创新研发深化。
@@ -222,3 +222,4 @@ updated: 2026-12-12
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 运用后结构主义政策分析与 WPR 框架，解剖芬兰政府教育出口计划如何将公立教育表征为受制于法律和缺乏商业技能的问题，进而建构国家竞争导向的治理理性（pp. 377–393）。
 > - [[Argument_Yang_2023_ICE|杨明全和邓丽 (2023)]] — 结合 2010 年《芬兰教育出口战略》解构六大教育产品化序列与品牌集群网络，批判性反思营销话语神话与他者贬抑局限（pp. 3–9）。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 结合 Barcham (2021) 数据（2020 年英国颁发 489 万份全球学历证书），剖析高校商业招生网络与 Ofqual 预测算法间的利益张力。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析英国借“非凡英国”倡议与首相访华协议刻意输出精英私校海外卫星学院，将其作为后脱欧时期经济资本积累的出口工具（[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 109–112]]）。
