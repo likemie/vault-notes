@@ -144,5 +144,5 @@ updated: 2026-12-15
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 剖析国际情怀三大核心主题及《地球宪章》争议后的去政治化转向，揭示其理想主义取向与民族国家新自由主义逻辑的张力。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 将具国际心灵的学校四类形态纳入国际主义与全球化趋同[[Champ|场域]]分析，说明国际教育如何从狭义国际学校扩展至体制内国内学校。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 剖析国际情怀的多元语言、跨文化理解与全球参与要素如何弥补美国本土标准对外语与[[Global Perspectives|全球视野]]的忽视，推动美国公立学校走向国际化。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出 IB 国际情怀构成了规制护盾，但“无乡之民”话语正冲击其正当性，而 PISA 测评转向或再次推升其供给价值（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, p. 112]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出 IB 国际情怀构成了规制护盾，但在新纪元常沦为掩盖逐利本质的生存叙事，而 PISA 测评转向或推升其供给价值（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]–[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, p. 127]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 通过两名 [[IB Diploma Programme|IBDP]] 学生的个案对比，揭示国际情怀在实践中常滑向西方情怀并受东道国后殖民文化制约。

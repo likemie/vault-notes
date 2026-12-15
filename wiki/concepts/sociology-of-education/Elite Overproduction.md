@@ -45,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ---
@@ -110,7 +110,8 @@ updated: 2026-11-15
 ---
 
 > [!dev-timeline] 概念演变
-> - **2000s–2010s — 历史动态学理论奠基** [[Peter Turchin|彼得·图尔钦]]（[[Peter Turchin]]）在研究古罗马、明代中国及近代欧美周期性崩溃时提出结构人口学模型，将精英生产过剩确立为预测国家动荡的核心指标。
+> - **2000s–2010s — 历史动态学理论提出** [[Peter Turchin|彼得·图尔钦]]（[[Peter Turchin]]）在研究古罗马、明代中国及近代欧美周期性崩溃时提出结构人口学模型，将精英生产过剩确立为预测国家动荡的核心指标。
+> - **2019 — 引入国际学校扩张与名校升学瓶颈分析** 特里斯坦·邦内尔（Tristan Bunnell）援引 Turchin (2016) 的精英过剩警告，指出全球化英语授课学校（GEMIS）十年翻倍预期将撞上巴斯大学等西方目标高校的扩招放缓，可能瓦解中产家庭的教育流动预期。[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, pp. 128–129)]]
 > - **2023 — 《末日时代》与当代欧美社会诊断** 图尔钦出版《末日时代》（*End Times*），将该概念全面应用于分析当代美国名校扩张、文凭阶层膨胀与政治极化。
 > - **2025 — 引入技术哲学与硅谷产业批判** 卡普与扎米斯卡在《[[Technological Republic|技术共和国]]》中将该概念引入对[[Consumer Internet|消费互联网]]与[[Lifestyle Technology|生活方式科技]]的批判，解释工程师阶层的精神空洞与野心收缩。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09|(Karp & Zamiska, 2025, pp. 107–108)]]
 
@@ -128,3 +129,4 @@ updated: 2026-11-15
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09|Karp & Zamiska (2025)]] — 援引[[Peter Turchin|图尔钦]]的精英生产过剩论与[[Talcott Parsons|帕森斯]]的怨恨心理学，深刻揭示硅谷年轻一代工程师为何沉溺于[[Lifestyle Technology|生活方式科技]]与消费软件研发，从而系统削弱了国家的宏大工程创新能力。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 援引 Turchin (2016) 论证国际学校生源翻倍预期与西方名校招生上限相撞可能引发精英过剩与流动预期破灭（[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, pp. 128–129]]）。

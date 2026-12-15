@@ -87,7 +87,7 @@ updated: 2026-12-15
 ---
 
 > [!warning|limits] 概念适用局限与风险
-> - **稀缺性稀释风险** 当高收费国际学校与分校持续扩张并吸纳更广泛的消费群体时，单纯依靠高价与“国际”标签所维系的炫耀性吸引力可能被削弱，从而动摇其符号资本的保值能力。[[Argument_Bunnell_2019_Emerald_Ch03|(Bunnell, 2019, Ch. 3, p. 88)]]
+> - **稀缺性稀释风险** 当高收费国际学校与分校持续扩张并吸纳更广泛的消费群体时，单纯依靠高价与“国际”标签所维系的炫耀性吸引力可能被削弱，从而动摇其符号资本的保值能力。[[Argument_Bunnell_2019_Emerald_Ch03|(Bunnell, 2019, Ch. 3, p. 88)]] 另一方面，高端毕业生高度集中流向巴斯大学等少数西方目标高校，当名校本科扩招放缓遇上生源翻倍预期，符号资本的兑现通道亦面临瓶颈。[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, pp. 128–129)]]
 
 ---
 
@@ -103,4 +103,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 运用布迪厄符号资本与区隔框架，解释新兴[[Global Middle Class|全球中产阶级]]为何将 GEMIS 视为炫耀性商品并借此展示身份地位（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 78, 88–89]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 运用布迪厄符号资本与区隔框架，解释新兴[[Global Middle Class|全球中产阶级]]消费 GEMIS 的炫耀性动机及西方名校瓶颈对符号兑现的冲击（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]；[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, pp. 128, 133]]）。

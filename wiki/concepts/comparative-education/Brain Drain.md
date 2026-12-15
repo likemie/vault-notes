@@ -170,6 +170,7 @@ updated: 2026-12-15
 > |---|---|---|---|---|---|---|
 > | [[Argument_Nordtveit_2011_IJED\|Nordtveit (2011)]] | 喀麦隆赴华与赴欧留学生、奖学金委员会官员及驻喀外交官（31场[[In-depth Interview\|深度访谈]]） | 单国多点嵌入式质性[[Case Study\|案例研究]] | 奖学金申请人数、名额规模及资助层级 | 2008–2009 年喀麦隆申报赴华奖学金人数从早期的 40–50 人激增至 350 人；2009 年中国提供 40 个本科全奖名额跃居第一大供援国；受访官员指出该项目未发生法国研究生项目所致的成熟精英留驻现象 | — | 质性深度访谈与官方统计交叉互证了奖学金层级对人才回流的调控效应，但不涵盖学生离校后长周期的微观职业追踪数据 |
 | [[Argument_Bunnell_2019_Emerald_Ch04\|Bunnell (2019, Ch. 4, pp. 106–107)]] | 越南与[[Globalised English Medium of Instruction Schools\|全球化英语授课学校]]引入政策（2011–2016 年） | 二手政策与官方统计分析 | 出国留学人数与毕业不归比例 | 2014 年越南出国留学达 11 万人；2011 年越南教育与培训部公布高达 70% 留学生毕业后不归；2011–2016 年越南 GEMIS 由 84 所增至 109 所（+30%） | — | 反映新兴经济体通过放宽外资学校准入将人才外流转化为人才循环的政策动因 |
+| [[Argument_Bunnell_2019_Emerald_Ch05\|Bunnell (2019, Ch. 5, p. 124)]] | 英国教师赴海外国际学校任教外流（引用 Richardson, 2016） | 二手行业与媒体统计 | 年度外流教师数与新培养教师数 | 每年约 18,000 名教师离开英国赴海外执教，超过当年新培养教师人数（17,000 人） | — | 揭示东道国留才政策在供给端反过来引发输出国永久性师资外流的制度悖论 |
 
 ---
 
@@ -190,4 +191,4 @@ updated: 2026-12-15
 > - [[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]] — 比较西方研究生精英奖学金引致的人才留存与中国本科全奖支持本土基层技术骨干的制度差异。
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 分析地缘研发资源悬殊与学术劳动力市场预备期危机驱动青年科研人才流失的结构机制。
 > - [[Argument_Dezhina_2022_ECO|Dezhina and Egerev (2022)]] — 揭示高端流出与低端流入并存的非对称人才循环对科学系统[[Competitiveness|竞争力]]的负向侵蚀。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以越南第 73 号法令放宽外籍学校本地生源上限、中国借 [[Globalised English Medium of Instruction Schools|GEMIS]] 吸引“海归”为例，说明“地理性人力资本外逃”向“人才循环”转化的政策逻辑（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, p. 15]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 99, 106–107]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以越南与中国的 GEMIS 政策说明学生人才循环逻辑，并在终章揭示其同步引发英国教师每年 1.8 万人外流的悖论（[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4]]；[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, p. 124]]）。

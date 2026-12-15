@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 214
+fact_related_count: 216
 fact_related_level: 21
 fact_related_stars: "💎💎💎💎💎💎💎"
 fact_related_color: "#fecdd3"
@@ -127,6 +127,7 @@ related_concepts:
   - "[[Output-Oriented Governance]]"
   - "[[Promissory Legitimacy]]"
   - "[[Topological Spatialisation]]"
+  - "[[International Schools]]"
 related_theories:
   - "[[Governing at a Distance]]"
   - "[[Human Capital Theory]]"
@@ -248,6 +249,7 @@ related_arguments:
   - "[[Argument_Beech_2025_CE]]"
   - "[[Argument_Cowen_2023_CE]]"
   - "[[Argument_Seddon_2023_CE]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
 confidence: high
 status: active
 created: 2026-10-14
@@ -563,3 +565,4 @@ updated: 2026-12-15
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 援引 Robertson and Beech (2023) 揭示 OECD 借情景建模构造虚构预期以获取[[Promissory Legitimacy|承诺合法性]]，并梳理学校版 PISA 绕过国家的[[Topological Spatialisation|拓扑治理]]（pp. 194–195）。
 > - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 评述 Maren Elfert (2023) 对 OECD 与 UNESCO 历史承诺演变的研究，指出两大国际机构背离学术比较教育传统上的人文主义与民主承诺，亟需比较教育学者的批判性分析与评估（p. 334）。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 结合 [[World Yearbook of Education|WYB]] 2006 与 2002 年哈萨克斯坦现场考察，揭示 OECD 通过指标与预期故事推进的[[Soft Power|软权力]]治理（pp. 444–447）。
+> - [[Argument_Bunnell_2019_Emerald_Ch04|Bunnell (2019, Ch. 4)]] — 指出 OECD 将 PISA 测评重心拓展至全球胜任力（2018）与创造性思维（2021）提升了国际课程的示范价值，进而催化发展中国家设立公立[[International Schools|国际学校]]（pp. 112–113）。

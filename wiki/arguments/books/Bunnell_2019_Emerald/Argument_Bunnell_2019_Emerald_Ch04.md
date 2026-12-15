@@ -10,7 +10,7 @@ title: "Argument_Bunnell_2019_Emerald_Ch04"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch04"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch04"
 argument_kind: "book-chapter"
-argument_related_count: 49
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -60,7 +60,6 @@ related_concepts:
   - "[[Multiculturalism]]"
   - "[[IB Diploma Programme]]"
   - "[[Advanced Placement Program]]"
-  - "[[Flow]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
@@ -75,9 +74,7 @@ related_facts:
   - "[[GEMS Education]]"
   - "[[Nord Anglia Education]]"
   - "[[Cognita]]"
-  - "[[International Schools Association]]"
   - "[[Dulwich College International]]"
-  - "[[Research in Schools Evaluation]]"
   - "[[ASEAN]]"
   - "[[EU]]"
   - "[[Grammar School]]"
@@ -111,7 +108,7 @@ updated: 2026-12-15
 > | **供给侧金融化与[[Private Equity\|私募股权]]周期** | Machin (2017); EduReach; Custer (2016) | 解释 2006–2008 年金融危机后资本如何因预收学费正向现金流、高利润率与抗衰退叙事而打破准入壁垒并建立三至四年短期退出模式。（pp. 96–97, 103–104） |
 > | **[[Plus-National Schooling and Education\|超国家学校教育]]与后伦理框架** | [[Tristan Bunnell\|特里斯坦·邦内尔]]（Tristan Bunnell） | 剖析巴林、新加坡等国[[Sovereign Wealth Funds\|主权财富基金]]参股或竞购跨国学校集团如何使一国发展政策直接介入他国教育供给，并引发人权与言论自由层面的后伦理（Post-ethical）张力。（pp. 102–103） |
 > | **制度化理论与制度性首要任务** | 制度化理论视角；Phillips (2017) | 将英国精英私校海外[[Satellite College\|卫星学院]]界定为慈善地位保护者（Charity-Status Protectors），揭示收益回流资助本土助学金的制度生存逻辑与社会学中间行动者盲区。（pp. 111–112） |
-> | **替代性供应链（Alternative Supply Chain）** | Bunnell (2014) | 说明以必益教育（British Education Ltd., BE Education）及本土企业家为代表的中介力量如何绕开传统区域[[International Schools Association\|国际学校协会]]直接促成海外建校。（p. 105） |
+> | **替代性供应链（Alternative Supply Chain）** | Bunnell (2014) | 说明以必益教育（British Education Ltd., BE Education）及本土企业家为代表的中介力量如何绕开传统区域国际学校协会直接促成海外建校。（p. 105） |
 > | **地理性[[Human Capital Theory\|人力资本]]外流与人才循环** | 政策经济学分析；Pells (2018) | 重构[[Brain Drain\|人才流失]]话语，阐明越南、中国等国如何借引入 GEMIS 推动人才循环与海归回流。（pp. 99, 106–107） |
 
 > [!warrant]- 理论如何支撑论证
@@ -193,7 +190,7 @@ updated: 2026-12-15
 > - **上市搁置与监管脆弱性** 2017 年 4 月 GEMS 筹集 2.5 亿美元三年期贷款用于在海湾建校，同年 5 月传出拟于 2018 或 2019 年在伦敦证券交易所进行 45 亿至 55 亿美元首次公开募股（若成行将成为伦敦当年最大规模上市）。然而 2018 年 7 月该计划宣布搁置，部分原因在于迪拜监管机构冻结学费直接冲击财务预测，揭示了即便扎根本地的龙头企业亦难以规避政策不确定性。（pp. 100–101）
 
 > [!case] [[Nord Anglia Education|诺德安达]]与 [[Cognita]] 的并购重整（pp. 101–102）
-> - **诺德安达回流伦敦与都柏林新校** 原 1972 年创立于伦敦、2012 年总部迁至香港的诺德安达计划在 2020 年前迁回伦敦以利资本市场上市。2017 年 4 月由 CPPIB 与霸菱亚洲私募股权基金主导的 Bach Finance 财团同意以 43 亿美元收购诺德安达（Smith, 2017b）。2018 年该集团在都柏林微软前总部开设爱尔兰学费最昂贵的学校，提供[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）三大项目，由软件企业家 Barry O'Callaghan 的 [[Research in Schools Evaluation|Rise]] [[Global Education]] 支持，旨在承接英国脱欧后从伦敦外迁的跨国企业家庭。（p. 101）
+> - **诺德安达回流伦敦与都柏林新校** 原 1972 年创立于伦敦、2012 年总部迁至香港的诺德安达计划在 2020 年前迁回伦敦以利资本市场上市。2017 年 4 月由 CPPIB 与霸菱亚洲私募股权基金主导的 Bach Finance 财团同意以 43 亿美元收购诺德安达（Smith, 2017b）。2018 年该集团在都柏林微软前总部开设爱尔兰学费最昂贵的学校，提供[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）三大项目，由软件企业家 Barry O'Callaghan 的 Rise [[Global Education]] 支持，旨在承接英国脱欧后从伦敦外迁的跨国企业家庭。（p. 101）
 > - **Cognita 拍卖与瑞士资本** 2004 年创立的英国 Cognita 于 2018 年拍卖估值达 28 亿英镑，据称诺德安达投资方与 GEMS 均有竞购意向；最终于 2018 年 8 月由财富源于咖啡与可可制造业的瑞士私募股权机构 Jacobs Holdings 以 20 亿英镑购得。（p. 102）
 
 > [!evidence-grid] 三至四年短周期私募股权退出实证（pp. 103–104）
@@ -212,7 +209,7 @@ updated: 2026-12-15
 
 > [!case] 商业中介开辟替代性供应链（必益教育与本土企业家）
 > - **必益教育（BE Education）** 2003 年由伊顿公学校友 William Venbergen 创立，自称中国领先国际教育服务商，曾酝酿以 3 亿英镑估值赴伦敦上市（Bow, 2017）；2016 年协助威雅公学落地常州并计划在华开设至少 6 所品牌校及 2 所牛津国际学院背景学校，同时充当通往英国顶级私校的升学咨询桥梁。
-> - **本土家长兼投资者** 家长兼投资者吕建军在儿子就读苏格兰 Merchiston Castle 后，协助该校在深圳开设男女合校寄宿分校（Denholm, 2017）。此类中介力量巩固了绕开传统区域[[International Schools Association|国际学校协会]]的替代性供应链（Bunnell, 2014, pp. 13–14），进一步消解了市场准入壁垒。（p. 105）
+> - **本土家长兼投资者** 家长兼投资者吕建军在儿子就读苏格兰 Merchiston Castle 后，协助该校在深圳开设男女合校寄宿分校（Denholm, 2017）。此类中介力量巩固了绕开传统区域国际学校协会的替代性供应链（Bunnell, 2014, pp. 13–14），进一步消解了市场准入壁垒。（p. 105）
 
 ---
 
@@ -294,7 +291,7 @@ updated: 2026-12-15
 > [!citation-card] [[International Schools|国际学校]]投资的商业叙事与利润率（EduReach Education）
 > 学校能够产生正向现金流，因为它们预先收取学费，且通常在运营三年内即可实现盈利。利润率因学校规模而异，但一所运营良好的 1,800 名学生规模 K-12 学校，其利润率应可达 20% 至 40%。（p. 97）
 >
-> *Schools generate positive cash-[[Flow|flow]] because they collect fees in advance and are often profitable within three years of operation. Profit margins vary depending on the size of school but a good, 1800-pupil, K-12 school should generate profit margins of between 20 to 40%.*
+> *Schools generate positive cash-flow because they collect fees in advance and are often profitable within three years of operation. Profit margins vary depending on the size of school but a good, 1800-pupil, K-12 school should generate profit margins of between 20 to 40%.*
 
 > [!citation-card] 英国海外[[Satellite College|卫星学院]]的“慈善地位保护”功能与社会学盲区
 > 基于制度化理论，我们可以将其识别为“制度性首要任务”，也就是说，作为机构，它们可以较为直白地被描述为“慈善地位保护者”……教育社会学研究往往偏向两个极端，即专注研究英格兰[[Clarendon Schools|克拉伦登委员会学校]]，或研究“薄弱学校”。海外“卫星学院”群体在社会学空间中或许可以被视为“中间行动者”。（pp. 111–112）
