@@ -4289,7 +4289,6 @@
     "Bunnell (2016)": "Bunnell, 2016",
     "Bunnell (2017a)": "Bunnell, 2017a",
     "Bunnell (2017b)": "Bunnell, 2017b",
-    "Bunnell (2017c)": "Bunnell, 2017c",
     "Bunnell (2018)": "Bunnell, 2018",
     "Bunnell et al. (2017)": "Bunnell et al., 2017",
     "Bunnell et al. (2019)": "Bunnell et al., 2019",
@@ -4308,10 +4307,9 @@
     "Bunnell, 2015d": "Bunnell, 2015b",
     "Bunnell, 2016": "Bunnell, 2016",
     "Bunnell, 2016a": "Bunnell, 2016",
-    "Bunnell, 2017": "Bunnell, 2017c",
-    "Bunnell, 2017a": "Bunnell, 2017b",
-    "Bunnell, 2017b": "Bunnell, 2017a",
-    "Bunnell, 2017c": "Bunnell, 2017c",
+    "Bunnell, 2017": "Bunnell, 2017b",
+    "Bunnell, 2017a": "Bunnell, 2017a",
+    "Bunnell, 2017b": "Bunnell, 2017b",
     "Bunnell, 2018": "Bunnell, 2018",
     "Burawoy (1998)": "Burawoy, 1998",
     "Burawoy et al. (2000)": "Burawoy et al., 2000",
@@ -16167,6 +16165,8 @@
     "Kogan & Laursen, 2014": "Kogan & Laursen, 2014",
     "Kogan (1986)": "Kogan, 1986",
     "Kogan, 1986": "Kogan, 1986",
+    "Koh & Wissink (2018)": "Koh & Wissink, 2018",
+    "Koh & Wissink, 2018": "Koh & Wissink, 2018",
     "Koh (2002)": "Koh, 2002",
     "Koh (2003)": "Koh, 2003",
     "Koh (2006)": "Koh, 2006",
@@ -47035,7 +47035,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "The experiences of host country nationals in international schools: A case-study from Malaysia"
     },
     "Bailin, 2002": {
       "aliases": [
@@ -49260,7 +49260,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "Teachers ‘sick of the system’ set their sights abroad"
     },
     "Barker, 2017": {
       "aliases": [
@@ -65519,6 +65519,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/concepts/comparative-education/Post-ideal Mode.md"
       ],
       "title": "The changing landscape of international schooling: Implications for theory and practice"
@@ -65592,21 +65593,6 @@
       ],
       "doi": "",
       "identity_keys": [
-        "Bunnell, 2017b"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
-      ],
-      "title": ""
-    },
-    "Bunnell, 2017b": {
-      "aliases": [
-        "Bunnell, 2017b",
-        "Bunnell (2017b)"
-      ],
-      "doi": "",
-      "identity_keys": [
         "Bunnell, 2017a"
       ],
       "isbn": "",
@@ -65615,18 +65601,20 @@
       ],
       "title": "International education and the ‘Global South’: An International Baccalaureate perspective"
     },
-    "Bunnell, 2017c": {
+    "Bunnell, 2017b": {
       "aliases": [
-        "Bunnell, 2017c",
-        "Bunnell (2017c)"
+        "Bunnell, 2017b",
+        "Bunnell (2017b)"
       ],
       "doi": "",
       "identity_keys": [
-        "Bunnell, 2017"
+        "Bunnell, 2017",
+        "Bunnell, 2017b"
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": "Teachers in international schools: A neglected ‘middling actor’ in expatriation"
     },
@@ -67917,7 +67905,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/concepts/comparative-education/Global Equity Schooling.md"
       ],
-      "title": ""
+      "title": "Fragmentation in international schools: A micropolitical discourse of management, culture and postmodern society"
     },
     "Cafri et al., 2010": {
       "aliases": [
@@ -70387,7 +70375,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "Casting a critical eye on the positioning of the Western expatriate teacher"
     },
     "Carolan et al., 2014": {
       "aliases": [
@@ -85949,7 +85937,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "Mid-career scheme for would-be teachers at international schools launched"
     },
     "Davies & Bansel, 2010": {
       "aliases": [
@@ -91661,7 +91649,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "Inequalities in higher education: Applying the sociology of Basil Bernstein"
     },
     "Donnelly, 2019": {
       "aliases": [
@@ -91733,7 +91721,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "‘We don’t recruit, we educate’: High school program marketing and International Baccalaureate programmes"
     },
     "Donovan & Radosevich, 1998": {
       "aliases": [
@@ -102425,7 +102413,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "‘I will never return to teach in England’: The UK teachers finding refuge abroad"
     },
     "Ferlie et al., 2009": {
       "aliases": [
@@ -102685,7 +102673,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/concepts/comparative-education/Global Equity Schooling.md"
       ],
-      "title": ""
+      "title": "The leadership and management of international schools: Very complex matters"
     },
     "Festas, 2015": {
       "aliases": [
@@ -111220,7 +111208,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/theories/comparative-education/Dual-Guarantees Thesis.md"
       ],
-      "title": ""
+      "title": "Over-education in China"
     },
     "Ge et al., 2020": {
       "aliases": [
@@ -119480,7 +119468,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "Negotiating global citizenship, protecting privilege: Western expatriates choosing local schools in Hong Kong"
     },
     "Groves, 2023": {
       "aliases": [
@@ -148102,7 +148090,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/concepts/comparative-education/Global Equity Schooling.md"
       ],
-      "title": ""
+      "title": "Leadership of international schools: Understanding and managing dualities"
     },
     "Kelley & Camilli, 2007": {
       "aliases": [
@@ -153124,6 +153112,21 @@
         "wiki/concepts/educational-policy-reform/Test-Based Accountability.md"
       ],
       "title": ""
+    },
+    "Koh & Wissink, 2018": {
+      "aliases": [
+        "Koh & Wissink, 2018",
+        "Koh & Wissink (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Koh & Wissink, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
+      ],
+      "title": "Enabling, structuring and creating elite transnational lifestyles: Intermediaries of the super-rich and the elite mobilities industry"
     },
     "Koh, 2002": {
       "aliases": [
@@ -167960,7 +167963,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "Bernstein revisited: The re-contextualisation of equity in contemporary Australian school education"
     },
     "Louie, 2005": {
       "aliases": [
@@ -183518,7 +183521,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/theories/comparative-education/Dual-Guarantees Thesis.md"
       ],
-      "title": ""
+      "title": "Massification of higher education, graduate employment and social mobility in the Greater China region"
     },
     "Mok, 2022": {
       "aliases": [
@@ -202531,7 +202534,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "Ages of discord: A structural-demographic analysis of American history"
     },
     "Peters & Waterman, 1984": {
       "aliases": [
@@ -213268,7 +213271,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "Warning over England’s ‘teacher brain-drain’"
     },
     "Richter et al., 2016": {
       "aliases": [
@@ -216106,7 +216109,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "Career capital development of self-initiated expatriates in Qatar: Cosmopolitan globetrotters, experts and outsiders"
     },
     "Rodriguez-Hernandez et al., 2020": {
       "aliases": [
@@ -241243,7 +241246,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/concepts/comparative-education/Global Equity Schooling.md"
       ],
-      "title": ""
+      "title": "The promotion of international education in formal institutions: The potential for conflict?"
     },
     "Stowe, 1930": {
       "aliases": [

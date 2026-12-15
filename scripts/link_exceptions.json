@@ -3335,6 +3335,10 @@
     {
       "sentence": "*Schools generate positive cash-flow because they collect fees in advance and are often profitable within three years of operation.",
       "target": "wiki/concepts/learning-science-cognitive-science/Flow.md"
+    },
+    {
+      "sentence": "2018 年该集团在都柏林微软前总部开设爱尔兰学费最昂贵的学校，提供国际文凭（International Baccalaureate, IB）三大项目，由软件企业家 Barry O'Callaghan 的 Rise Global Education 支持，旨在承接英国脱欧后从伦敦外迁的跨国企业家庭。",
+      "target": "wiki/facts/uk/Research in Schools Evaluation.md"
     }
   ]
 }

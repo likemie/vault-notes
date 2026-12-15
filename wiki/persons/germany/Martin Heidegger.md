@@ -97,7 +97,7 @@ updated: 2026-12-15
 > >
 > > *Das Sich-ins-Werk-Setzen der Wahrheit des Seienden. . . . In the work, when being is here opened up into the what and how of its existence, an event of truth is at work.*
 
-> [!person-thesis] 主张二｜艺术在世界与大地的争执中奠基历史共同体，科学命题的正确性派生于此原初真理
+> [!person-thesis] 主张二｜艺术在世界与大地的争执中开创历史共同体，科学命题的正确性派生于此原初真理
 > 艺术通过“世界”敞开语言储存的历史生活视域，同时通过“大地”的本质自我遮蔽抵御单一技术概念化，从而在失物时代担当事物的存在论守护者。科学是在一个已经敞开的真理领域内对正确性的论证与拓展，其有效性派生于艺术等原初真理事件。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 179–187)]]
 >
 > > [!thesis-quote] 《艺术作品的本源》（1935/1950）
