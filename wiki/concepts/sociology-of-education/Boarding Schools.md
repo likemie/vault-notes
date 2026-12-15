@@ -9,7 +9,7 @@ aliases:
 summary: "以学生全天候在校寄宿与全域生活管理为组织特征的学校形态；既是现代国家通过物理隔离推行定居主义与文化同化的空间圈禁工具，又是维系精英阶层社会资本再生产与当代跨国文凭跳板的特权机构。"
 type: concept
 domain: "sociology-of-education"
-related_count: 30
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Nomadic Education]]"
   - "[[Paradigm]]"
   - "[[Disciplina and Doctrina]]"
+  - "[[Cultural Dissonance]]"
 related_theories:
   - "[[Governmentality]]"
   - "[[Social Capital Theory]]"
@@ -55,6 +56,7 @@ related_facts: []
 related_arguments:
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
   - "[[Argument_Sobe_Fischer_2009_MobilityMigration]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 confidence: high
 status: draft
 created: '2026-05-17'
@@ -183,4 +185,4 @@ updated: 2026-12-15
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] — 深入剖析印度游牧民拉巴里部族在寄宿学校定居化进程中开展生计保险博弈的经典比较教育文献。
 > - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 全景勾勒英澳加寄宿学校历史演变及其转型为国际留学生顶尖大学文凭跳板的实证文献。
-> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 考察赴澳入读精英寄宿女校的韩国女生与曾在瑞士寄宿的流动女生在跨国求学中的思乡焦虑、归属建构与文化失调体验。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 考察赴澳入读精英寄宿女校的韩国女生与曾在瑞士寄宿的流动女生在跨国求学中的思乡焦虑、归属建构与[[Cultural Dissonance|文化失调]]体验。

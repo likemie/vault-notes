@@ -1381,6 +1381,17 @@
     ]
   },
   {
+    "title": "Global Equity Schooling",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Global Equity Schooling.md",
+    "aliases": [
+      "全球股权学校教育",
+      "全球股权学校",
+      "Global Equity Schools",
+      "Global Equity Schooling and Education"
+    ]
+  },
+  {
     "title": "Global Evidence-Based Educational Governance",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Global Evidence-Based Educational Governance.md",
@@ -59555,6 +59566,11 @@
     "title": "Argument_Bunnell_2019_Emerald_Ch04",
     "type": "argument",
     "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+  },
+  {
+    "title": "Argument_Bunnell_2019_Emerald_Ch05",
+    "type": "argument",
+    "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
   },
   {
     "title": "Argument_Cheng_2026_KeJiChuangXin",

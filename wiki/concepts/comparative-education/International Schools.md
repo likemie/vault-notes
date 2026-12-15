@@ -6,7 +6,7 @@ aliases:
 summary: "跨越单一国家教育体系、服务跨国流动家庭或本地国际课程需求的学校类型。从早期侨民通道发展出跨国资格协调、市场化连锁与国家调控规制形态。"
 type: concept
 domain: "comparative-education"
-related_count: 70
+related_count: 75
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -42,12 +42,13 @@ related_concepts:
   - "[[Fourth Culture]]"
   - "[[Document]]"
   - "[[IB Diploma Programme]]"
-  - "[[Policy Brokerage]]"
   - "[[English as a Medium of Instruction]]"
+  - "[[Policy Brokerage]]"
   - "[[Global Middle Class]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Language-of-State]]"
-  - "[[Champ]]"
+  - "[[Third Culture Kids]]"
+  - "[[Cultural Dissonance]]"
 related_theories:
   - "[[Developmental State]]"
   - "[[Human Capital Theory]]"
@@ -77,6 +78,8 @@ related_facts:
   - "[[International Schools Association]]"
   - "[[English Schools Foundation Hong Kong]]"
   - "[[ISC Research]]"
+  - "[[ASEAN]]"
+  - "[[The Avenues World School]]"
   - "[[Founding of the International Baccalaureate]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch02]]"
@@ -90,8 +93,10 @@ related_arguments:
   - "[[Argument_Chiu_2012_JCST]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
   - "[[Argument_Peterson_1987_OpenCourt]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 confidence: high
 status: active
 created: 2026-05-17
@@ -249,7 +254,7 @@ updated: 2026-12-15
 > | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 2010 年 3 月全球国际学校规模 | 学校总数、覆盖国家与学生体量 | 全球 236 个国家和地区共 5,600 所国际学校、服务 260 万名儿童；预计 2020 年增至 15,000 所；GEMS 目标 2020 年达 5,000 所 | 引用 [[ISC Research]] 与媒体预测数据，反映商业化扩张趋势与跨国连锁野心 |
 | [[Argument_Bunnell_2019_Emerald_Ch01\|Bunnell (2019, Ch. 1, pp. 23–26)]] | 2000–2027 年全球 GEMIS 规模与预测（ISC Research） | 学校、学生、师资、学费、区域与课程分布 | 2000–2017 年学校增 245%、学生增 385%、学费增 778%；2017 年 12 月 9,215 所中亚洲占 5,344 所，英国课程 3,553 所超 [[IB Diploma Programme\|IBDP]]（1,513 所）；预测 2027 年达 16,600 所、1,040 万人、92.9 万员工、820 亿美元学费 | 商业机构口径覆盖非高端及国家输出课程校；2022–2027 年为预测值 |
 | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2, pp. 57–67)]] | 2017–2019 年去 IB 化、部门分层与学费 | IB 重叠规模、一级/二级占比与学费涨幅 | 2018 年 7 月 9,400 所 GEMIS 与 5,200 所 IB 世界学校仅重叠 300–400 所；全球仅 10%–15% 属一级校，菲律宾 2/3、柬埔寨 107/121 所为非高端；2018 年 27 国 688 校学费均涨 19% | 揭示商业化国际学校与传统 IB 体系分离，并按收费与认证呈垂直分化 |
-| [[Argument_Bunnell_2019_Emerald_Ch03\|Bunnell (2019, Ch. 3, pp. 76, 79, 82–84, 90–91, 93–94)]] | 2012–2018 年中印、东盟与高校聚群 | 校数增幅、英美课程占比与大学录取 | 中国 807 所 / 31.2 万生，印度 470 所（生源增 75%），东盟 800 所 / 30 万生；全球 45% 校用英国课程；UBC 学生 70% 来自国际学校；圣保罗 Avenues 目标 2,000 人（70% 本地生） | 反映本地中产向英语授课与英美品牌迁移，并在海外名校形成毕业生聚群 |
+| [[Argument_Bunnell_2019_Emerald_Ch03\|Bunnell (2019, Ch. 3, pp. 76, 79, 82–84, 90–91, 93–94)]] | 2012–2018 年中印、[[ASEAN\|东盟]]与高校聚群 | 校数增幅、英美课程占比与大学录取 | 中国 807 所 / 31.2 万生，印度 470 所（生源增 75%），东盟 800 所 / 30 万生；全球 45% 校用英国课程；UBC 学生 70% 来自国际学校；圣保罗 [[The Avenues World School\|Avenues]] 目标 2,000 人（70% 本地生） | 反映本地中产向[[English as a Medium of Instruction\|英语授课]]与英美品牌迁移，并在海外名校形成毕业生聚群 |
 
 ---
 
@@ -288,4 +293,4 @@ updated: 2026-12-15
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 追溯国际文凭在日内瓦国际学校孵化及早期盎格鲁-撒克逊私立国际学校抵制政府监督的历史背景。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 梳理国际学校自 1866 年以来的国际主义渊源，并以意识形态型—市场型连续谱及具国际心灵的学校刻画其全球化转型。
 - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 提出 GEMIS 与双部门模型，剖析去 IB 化分层及中产多维资本需求（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
-> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校中的第三文化孩子个案，揭示校园主导文化与后殖民分层引发的文化失调。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校中的[[Third Culture Kids|第三文化孩子]]个案，揭示校园主导文化与后殖民分层引发的[[Cultural Dissonance|文化失调]]。

@@ -1475,6 +1475,8 @@
     "Astin (1993)": "Astin, 1993",
     "Astin, 1984": "Astin, 1984",
     "Astin, 1993": "Astin, 1993",
+    "Atack (2018)": "Atack, 2018",
+    "Atack, 2018": "Atack, 2018",
     "Atash & Dawson (1986)": "Atash & Dawson, 1986",
     "Atash & Dawson, 1986": "Atash & Dawson, 1986",
     "Ates & Ünal (2021)": "Ates & Ünal, 2021",
@@ -1813,6 +1815,7 @@
     "Bailey (1994)": "Bailey, 1994",
     "Bailey (2006)": "Bailey, 2006",
     "Bailey (2007)": "Bailey, 2007",
+    "Bailey (2015)": "Bailey, 2015",
     "Bailey et al. (2017)": "Bailey et al., 2017",
     "Bailey et al. (2020)": "Bailey et al., 2020",
     "Bailey et al., 2017": "Bailey et al., 2017",
@@ -1821,6 +1824,7 @@
     "Bailey, 1994": "Bailey, 1994",
     "Bailey, 2006": "Bailey, 2006",
     "Bailey, 2007": "Bailey, 2007",
+    "Bailey, 2015": "Bailey, 2015",
     "Bailin (2002)": "Bailin, 2002",
     "Bailin, 2002": "Bailin, 2002",
     "Baiow (1963)": "Baiow, 1963",
@@ -2116,7 +2120,9 @@
     "Barhava‐Mònteith, 1999": "Barhava‐Mònteith, 1999",
     "Barkan (2012)": "Barkan, 2012",
     "Barkan, 2012": "Barkan, 2012",
+    "Barker (2016)": "Barker, 2016",
     "Barker (2017)": "Barker, 2017",
+    "Barker, 2016": "Barker, 2016",
     "Barker, 2017": "Barker, 2017",
     "Barkley (2000)": "Barkley, 2000",
     "Barkley, 2000": "Barkley, 2000",
@@ -4279,6 +4285,7 @@
     "Bunnell (2016)": "Bunnell, 2016",
     "Bunnell (2017a)": "Bunnell, 2017a",
     "Bunnell (2017b)": "Bunnell, 2017b",
+    "Bunnell (2017c)": "Bunnell, 2017c",
     "Bunnell (2018)": "Bunnell, 2018",
     "Bunnell et al. (2017)": "Bunnell et al., 2017",
     "Bunnell et al. (2019)": "Bunnell et al., 2019",
@@ -4297,9 +4304,10 @@
     "Bunnell, 2015d": "Bunnell, 2015b",
     "Bunnell, 2016": "Bunnell, 2016",
     "Bunnell, 2016a": "Bunnell, 2016",
-    "Bunnell, 2017": "Bunnell, 2017b",
-    "Bunnell, 2017a": "Bunnell, 2017a",
-    "Bunnell, 2017b": "Bunnell, 2017b",
+    "Bunnell, 2017": "Bunnell, 2017c",
+    "Bunnell, 2017a": "Bunnell, 2017b",
+    "Bunnell, 2017b": "Bunnell, 2017a",
+    "Bunnell, 2017c": "Bunnell, 2017c",
     "Bunnell, 2018": "Bunnell, 2018",
     "Burawoy (1998)": "Burawoy, 1998",
     "Burawoy et al. (2000)": "Burawoy et al., 2000",
@@ -4604,6 +4612,8 @@
     "Caccamise, 2007": "Caccamise, 2007",
     "Cadieux (2005)": "Cadieux, 2005",
     "Cadieux, 2005": "Cadieux, 2005",
+    "Caffyn (2015)": "Caffyn, 2015",
+    "Caffyn, 2015": "Caffyn, 2015",
     "Cafri et al. (2010)": "Cafri et al., 2010",
     "Cafri et al., 2010": "Cafri et al., 2010",
     "Caglak (2017)": "Caglak, 2017",
@@ -4928,6 +4938,8 @@
     "Carol H. Weiss, 1979": "Carol H. Weiss, 1979",
     "Carol Weiss (1979)": "Carol Weiss, 1979",
     "Carol Weiss, 1979": "Carol Weiss, 1979",
+    "Carol-Ann Burke (2017)": "Carol-Ann Burke, 2017",
+    "Carol-Ann Burke, 2017": "Carol-Ann Burke, 2017",
     "Carolan et al. (2014)": "Carolan et al., 2014",
     "Carolan et al., 2014": "Carolan et al., 2014",
     "Carole Torgerson et al. (2013)": "Carole Torgerson et al., 2013",
@@ -7053,7 +7065,9 @@
     "Davidson, 2009": "Davidson, 2009",
     "Davidson, 2013": "Davidson, 2013",
     "Davie (1972)": "Davie, 1972",
+    "Davie (2018)": "Davie, 2018",
     "Davie, 1972": "Davie, 1972",
+    "Davie, 2018": "Davie, 2018",
     "Davies & Bansel (2010)": "Davies & Bansel, 2010",
     "Davies & Bansel, 2010": "Davies & Bansel, 2010",
     "Davies (1997)": "Davies, 1997",
@@ -9271,9 +9285,11 @@
     "Fenwick et al., 2014": "Fenwick et al., 2014",
     "Fenwick, 2011": "Fenwick, 2011",
     "Ferguson (2015)": "Ferguson, 2015",
+    "Ferguson (2018)": "Ferguson, 2018",
     "Ferguson et al. (2013)": "Ferguson et al., 2013",
     "Ferguson et al., 2013": "Ferguson et al., 2013",
     "Ferguson, 2015": "Ferguson, 2015",
+    "Ferguson, 2018": "Ferguson, 2018",
     "Ferlie et al. (2009)": "Ferlie et al., 2009",
     "Ferlie et al., 2009": "Ferlie et al., 2009",
     "Ferlito & De Proost (2023)": "Ferlito & De Proost, 2023",
@@ -9308,6 +9324,8 @@
     "Ferreira, 2018": "Ferreira, 2018",
     "Ferrero et al. (2017)": "Ferrero et al., 2017",
     "Ferrero et al., 2017": "Ferrero et al., 2017",
+    "Fertig & James (2016)": "Fertig & James, 2016",
+    "Fertig & James, 2016": "Fertig & James, 2016",
     "Festas (2015)": "Festas, 2015",
     "Festas, 2015": "Festas, 2015",
     "Festinger & Katz (1966)": "Festinger & Katz, 1966",
@@ -10476,7 +10494,9 @@
     "Gayo, 2014": "Gayo, 2014",
     "Gaztambide-Fernández (2009)": "Gaztambide-Fernández, 2009",
     "Gaztambide-Fernández, 2009": "Gaztambide-Fernández, 2009",
+    "Ge et al. (2017)": "Ge et al., 2017",
     "Ge et al. (2020)": "Ge et al., 2020",
+    "Ge et al., 2017": "Ge et al., 2017",
     "Ge et al., 2020": "Ge et al., 2020",
     "Geary & Berch (2016)": "Geary & Berch, 2016",
     "Geary & Berch, 2016": "Geary & Berch, 2016",
@@ -11586,6 +11606,8 @@
     "Grover J. Whitehurst, 2009": "Grover J. Whitehurst, 2009",
     "Grover Whitehurst (2002)": "Grover Whitehurst, 2002",
     "Grover Whitehurst, 2002": "Grover Whitehurst, 2002",
+    "Groves & O’Connor (2018)": "Groves & O’Connor, 2018",
+    "Groves & O’Connor, 2018": "Groves & O’Connor, 2018",
     "Groves (2023)": "Groves, 2023",
     "Groves, 2023": "Groves, 2023",
     "Grubb & Lazerson (2004)": "Grubb & Lazerson, 2004",
@@ -15398,12 +15420,13 @@
     "Keeling (2015a)": "Keeling, 2015a",
     "Keeling (2015b)": "Keeling, 2015b",
     "Keeling (2016)": "Keeling, 2016",
-    "Keeling (2017)": "Keeling, 2017",
+    "Keeling (2017a)": "Keeling, 2017a",
+    "Keeling (2017b)": "Keeling, 2017b",
     "Keeling, 2015a": "Keeling, 2015a",
     "Keeling, 2015b": "Keeling, 2015b",
     "Keeling, 2016": "Keeling, 2016",
-    "Keeling, 2017": "Keeling, 2017",
-    "Keeling, 2017a": "Keeling, 2017",
+    "Keeling, 2017a": "Keeling, 2017b",
+    "Keeling, 2017b": "Keeling, 2017a",
     "Keenan & Grady (2014)": "Keenan & Grady, 2014",
     "Keenan & Grady, 2014": "Keenan & Grady, 2014",
     "Keenan (1977)": "Keenan, 1977",
@@ -15452,8 +15475,10 @@
     "Kelleher & Ulrichsen, 2022": "Kelleher & Ulrichsen, 2022",
     "Kelleher (2023)": "Kelleher, 2023",
     "Kelleher, 2023": "Kelleher, 2023",
+    "Keller (2015)": "Keller, 2015",
     "Keller et al. (2020)": "Keller et al., 2020",
     "Keller et al., 2020": "Keller et al., 2020",
+    "Keller, 2015": "Keller, 2015",
     "Kelley & Camilli (2007)": "Kelley & Camilli, 2007",
     "Kelley & Camilli, 2007": "Kelley & Camilli, 2007",
     "Kelley (1981)": "Kelley, 1981",
@@ -16130,6 +16155,8 @@
     "Kogan & Laursen, 2014": "Kogan & Laursen, 2014",
     "Kogan (1986)": "Kogan, 1986",
     "Kogan, 1986": "Kogan, 1986",
+    "Koh & Wissink (2018)": "Koh & Wissink, 2018",
+    "Koh & Wissink, 2018": "Koh & Wissink, 2018",
     "Koh (2002)": "Koh, 2002",
     "Koh (2003)": "Koh, 2003",
     "Koh (2006)": "Koh, 2006",
@@ -20290,10 +20317,12 @@
     "Mok & Tan, 2004": "Mok & Tan, 2004",
     "Mok & Yu (2011)": "Mok & Yu, 2011",
     "Mok & Yu, 2011": "Mok & Yu, 2011",
+    "Mok (2016)": "Mok, 2016",
     "Mok (2022)": "Mok, 2022",
     "Mok (2023)": "Mok, 2023",
     "Mok et al. (2024)": "Mok et al., 2024",
     "Mok et al., 2024": "Mok et al., 2024",
+    "Mok, 2016": "Mok, 2016",
     "Mok, 2022": "Mok, 2022",
     "Mok, 2023": "Mok, 2023",
     "Mokrova (2015)": "Mokrova, 2015",
@@ -22851,6 +22880,8 @@
     "Peter Singer, 1975": "Peter Singer, 1975",
     "Peter Thiel (2011)": "Peter Thiel, 2011",
     "Peter Thiel, 2011": "Peter Thiel, 2011",
+    "Peter Turchin (2016)": "Peter Turchin, 2016",
+    "Peter Turchin, 2016": "Peter Turchin, 2016",
     "Peters & Waterman (1984)": "Peters & Waterman, 1984",
     "Peters & Waterman, 1984": "Peters & Waterman, 1984",
     "Peters (1964)": "Peters, 1964",
@@ -24297,8 +24328,10 @@
     "Richard Van Noorden, 2014": "Richard Van Noorden, 2014",
     "Richards (2002)": "Richards, 2002",
     "Richards, 2002": "Richards, 2002",
+    "Richardson (2016)": "Richardson, 2016",
     "Richardson et al. (2012)": "Richardson et al., 2012",
     "Richardson et al., 2012": "Richardson et al., 2012",
+    "Richardson, 2016": "Richardson, 2016",
     "Richter (2019)": "Richter, 2019",
     "Richter et al. (2016)": "Richter et al., 2016",
     "Richter et al. (2022)": "Richter et al., 2022",
@@ -24681,6 +24714,8 @@
     "Roderick, 2005": "Roderick, 2005",
     "Rodgers & Pustejovsky (2021)": "Rodgers & Pustejovsky, 2021",
     "Rodgers & Pustejovsky, 2021": "Rodgers & Pustejovsky, 2021",
+    "Rodriguez & Scurry (2014)": "Rodriguez & Scurry, 2014",
+    "Rodriguez & Scurry, 2014": "Rodriguez & Scurry, 2014",
     "Rodriguez-Hernandez et al. (2020)": "Rodriguez-Hernandez et al., 2020",
     "Rodriguez-Hernandez et al., 2020": "Rodriguez-Hernandez et al., 2020",
     "Rodrik (2004)": "Rodrik, 2004",
@@ -27230,6 +27265,7 @@
     "Smith (2016)": "Smith, 2016",
     "Smith (2017a)": "Smith, 2017a",
     "Smith (2017b)": "Smith, 2017b",
+    "Smith (2017c)": "Smith, 2017c",
     "Smith et al. (2000)": "Smith et al., 2000",
     "Smith et al. (2001)": "Smith et al., 2001",
     "Smith et al. (2011)": "Smith et al., 2011",
@@ -27279,8 +27315,9 @@
     "Smith, 2015": "Smith, 2015",
     "Smith, 2016": "Smith, 2016",
     "Smith, 2017": "Smith, 2017a",
-    "Smith, 2017a": "Smith, 2017b",
+    "Smith, 2017a": "Smith, 2017c",
     "Smith, 2017b": "Smith, 2017b",
+    "Smith, 2017c": "Smith, 2017c",
     "Smithers (1997)": "Smithers, 1997",
     "Smithers et al. (2018)": "Smithers et al., 2018",
     "Smithers et al., 2018": "Smithers et al., 2018",
@@ -28085,6 +28122,8 @@
     "Storme et al., 2021": "Storme et al., 2021",
     "Storper & Harrison (1991)": "Storper & Harrison, 1991",
     "Storper & Harrison, 1991": "Storper & Harrison, 1991",
+    "Stout (2015)": "Stout, 2015",
+    "Stout, 2015": "Stout, 2015",
     "Stowe (1930)": "Stowe, 1930",
     "Stowe, 1930": "Stowe, 1930",
     "Strand-Cary & Klahr (2008)": "Strand-Cary & Klahr, 2008",
@@ -29604,7 +29643,9 @@
     "Tupesis, 1972": "Tupesis, 1972",
     "Turan (2021)": "Turan, 2021",
     "Turan, 2021": "Turan, 2021",
+    "Turchin (2016)": "Turchin, 2016",
     "Turchin (2023)": "Turchin, 2023",
+    "Turchin, 2016": "Turchin, 2016",
     "Turchin, 2023": "Turchin, 2023",
     "Turcsanyi & Kachlikova (2020)": "Turcsanyi & Kachlikova, 2020",
     "Turcsanyi & Kachlikova, 2020": "Turcsanyi & Kachlikova, 2020",
@@ -44371,6 +44412,21 @@
       ],
       "title": "What Matters in College: Four Critical Years Revisited"
     },
+    "Atack, 2018": {
+      "aliases": [
+        "Atack, 2018",
+        "Atack (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Atack, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
+    },
     "Atash & Dawson, 1986": {
       "aliases": [
         "Atash & Dawson, 1986",
@@ -46954,6 +47010,21 @@
       ],
       "title": ""
     },
+    "Bailey, 2015": {
+      "aliases": [
+        "Bailey, 2015",
+        "Bailey (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bailey, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
+      ],
+      "title": ""
+    },
     "Bailin, 2002": {
       "aliases": [
         "Bailin, 2002",
@@ -47619,6 +47690,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/concepts/sociology-of-education/Global Middle Class.md"
       ],
       "title": "The global middle class and school choice: A cosmopolitan sociology"
@@ -49160,6 +49232,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/us/Thomas B. Fordham Institute.md"
+      ],
+      "title": ""
+    },
+    "Barker, 2016": {
+      "aliases": [
+        "Barker, 2016",
+        "Barker (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Barker, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": ""
     },
@@ -65419,7 +65506,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": "Teachers in international schools: A global educational ‘precariat’"
     },
@@ -65461,6 +65549,21 @@
       ],
       "doi": "",
       "identity_keys": [
+        "Bunnell, 2017b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
+      ],
+      "title": ""
+    },
+    "Bunnell, 2017b": {
+      "aliases": [
+        "Bunnell, 2017b",
+        "Bunnell (2017b)"
+      ],
+      "doi": "",
+      "identity_keys": [
         "Bunnell, 2017a"
       ],
       "isbn": "",
@@ -65469,10 +65572,10 @@
       ],
       "title": "International education and the ‘Global South’: An International Baccalaureate perspective"
     },
-    "Bunnell, 2017b": {
+    "Bunnell, 2017c": {
       "aliases": [
-        "Bunnell, 2017b",
-        "Bunnell (2017b)"
+        "Bunnell, 2017c",
+        "Bunnell (2017c)"
       ],
       "doi": "",
       "identity_keys": [
@@ -67755,6 +67858,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effects of a parent-child paired reading program on reading abilities, phonological awareness and self-concept of at-risk pupils"
+    },
+    "Caffyn, 2015": {
+      "aliases": [
+        "Caffyn, 2015",
+        "Caffyn (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Caffyn, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
+        "wiki/concepts/comparative-education/Global Equity Schooling.md"
+      ],
+      "title": ""
     },
     "Cafri et al., 2010": {
       "aliases": [
@@ -70208,6 +70327,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/educational-policy-reform/Two-Communities Theory.md"
+      ],
+      "title": ""
+    },
+    "Carol-Ann Burke, 2017": {
+      "aliases": [
+        "Carol-Ann Burke, 2017",
+        "Carol-Ann Burke (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Carol-Ann Burke, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": ""
     },
@@ -76279,7 +76413,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": ""
     },
@@ -85753,6 +85888,21 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13.md",
         "wiki/methods/quantitative/Cohort Study.md"
+      ],
+      "title": ""
+    },
+    "Davie, 2018": {
+      "aliases": [
+        "Davie, 2018",
+        "Davie (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Davie, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": ""
     },
@@ -102172,6 +102322,21 @@
       ],
       "title": "Do Angry Birds Make Angry Children? A Meta-Analysis of Video Game Influences on Children's and Adolescents' Aggression, Mental Health, Prosocial Behavior, and Academic Performance"
     },
+    "Ferguson, 2018": {
+      "aliases": [
+        "Ferguson, 2018",
+        "Ferguson (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ferguson, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
+      ],
+      "title": ""
+    },
     "Ferlie et al., 2009": {
       "aliases": [
         "Ferlie et al., 2009",
@@ -102415,6 +102580,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "Is Crossed Literality Associated with Academic Achievement and Intelligence? A Systematic Review and Meta-Analysis"
+    },
+    "Fertig & James, 2016": {
+      "aliases": [
+        "Fertig & James, 2016",
+        "Fertig & James (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fertig & James, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
+        "wiki/concepts/comparative-education/Global Equity Schooling.md"
+      ],
+      "title": ""
     },
     "Festas, 2015": {
       "aliases": [
@@ -105718,7 +105899,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": "China’s demand for pricey international schools ‘insatiable’"
     },
@@ -110933,6 +111115,22 @@
         "wiki/arguments/journal-articles/Curriculum Inquiry/Argument_Lim_2015_CurricInq.md"
       ],
       "title": "The Best of the Best: Becoming Elite at an American Boarding School"
+    },
+    "Ge et al., 2017": {
+      "aliases": [
+        "Ge et al., 2017",
+        "Ge et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ge et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
+        "wiki/theories/comparative-education/Dual-Guarantees Thesis.md"
+      ],
+      "title": ""
     },
     "Ge et al., 2020": {
       "aliases": [
@@ -119177,6 +119375,21 @@
         "wiki/persons/us/Grover Whitehurst.md"
       ],
       "title": "Charting a new course for the U.S. Office of Educational Research and Improvement"
+    },
+    "Groves & O’Connor, 2018": {
+      "aliases": [
+        "Groves & O’Connor, 2018",
+        "Groves & O’Connor (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Groves & O’Connor, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
+      ],
+      "title": ""
     },
     "Groves, 2023": {
       "aliases": [
@@ -147398,10 +147611,25 @@
       ],
       "title": "Still the pearl of the Orient?"
     },
-    "Keeling, 2017": {
+    "Keeling, 2017a": {
       "aliases": [
-        "Keeling, 2017",
-        "Keeling (2017)"
+        "Keeling, 2017a",
+        "Keeling (2017a)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Keeling, 2017b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
+    },
+    "Keeling, 2017b": {
+      "aliases": [
+        "Keeling, 2017b",
+        "Keeling (2017b)"
       ],
       "doi": "",
       "identity_keys": [
@@ -147768,6 +147996,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "Top-Performing Math Students in 82 Countries: A Meta-Analysis of Gender Differences in Achievement, Achievement Profiles, and Achievement Motivation."
+    },
+    "Keller, 2015": {
+      "aliases": [
+        "Keller, 2015",
+        "Keller (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Keller, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
+        "wiki/concepts/comparative-education/Global Equity Schooling.md"
+      ],
+      "title": ""
     },
     "Kelley & Camilli, 2007": {
       "aliases": [
@@ -152772,6 +153016,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Test-Based Accountability.md"
+      ],
+      "title": ""
+    },
+    "Koh & Wissink, 2018": {
+      "aliases": [
+        "Koh & Wissink, 2018",
+        "Koh & Wissink (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Koh & Wissink, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": ""
     },
@@ -170405,6 +170664,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/concepts/political-economy-geopolitics/Private Equity.md",
         "wiki/facts/global/Dulwich College International.md"
       ],
@@ -183134,6 +183394,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md",
         "wiki/concepts/political-economy-geopolitics/Infrastructures of Immobility.md"
+      ],
+      "title": ""
+    },
+    "Mok, 2016": {
+      "aliases": [
+        "Mok, 2016",
+        "Mok (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mok, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
+        "wiki/theories/comparative-education/Dual-Guarantees Thesis.md"
       ],
       "title": ""
     },
@@ -202135,6 +202411,21 @@
       ],
       "title": ""
     },
+    "Peter Turchin, 2016": {
+      "aliases": [
+        "Peter Turchin, 2016",
+        "Peter Turchin (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Peter Turchin, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
+      ],
+      "title": ""
+    },
     "Peters & Waterman, 1984": {
       "aliases": [
         "Peters & Waterman, 1984",
@@ -212857,6 +213148,21 @@
       "seen_in": [],
       "title": "Psychological Correlates of University Students' Academic Performance: A Systematic Review and Meta-Analysis"
     },
+    "Richardson, 2016": {
+      "aliases": [
+        "Richardson, 2016",
+        "Richardson (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Richardson, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
+      ],
+      "title": ""
+    },
     "Richter et al., 2016": {
       "aliases": [
         "Richter et al., 2016",
@@ -214838,7 +215144,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Nelson_2017_EducRes.md",
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
         "wiki/concepts/comparative-education/Satellite College.md",
@@ -215678,6 +215983,21 @@
         "wiki/methods/quantitative/Meta-meta-analysis.md",
         "wiki/methods/quantitative/Multilevel Egger's Test.md",
         "wiki/methods/quantitative/Small Study Effects.md"
+      ],
+      "title": ""
+    },
+    "Rodriguez & Scurry, 2014": {
+      "aliases": [
+        "Rodriguez & Scurry, 2014",
+        "Rodriguez & Scurry (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rodriguez & Scurry, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": ""
     },
@@ -234850,6 +235170,21 @@
       ],
       "doi": "",
       "identity_keys": [
+        "Smith, 2017b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": ""
+    },
+    "Smith, 2017c": {
+      "aliases": [
+        "Smith, 2017c",
+        "Smith (2017c)"
+      ],
+      "doi": "",
+      "identity_keys": [
         "Smith, 2017a"
       ],
       "isbn": "",
@@ -240785,6 +241120,22 @@
       ],
       "title": ""
     },
+    "Stout, 2015": {
+      "aliases": [
+        "Stout, 2015",
+        "Stout (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Stout, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
+        "wiki/concepts/comparative-education/Global Equity Schooling.md"
+      ],
+      "title": ""
+    },
     "Stowe, 1930": {
       "aliases": [
         "Stowe, 1930",
@@ -244990,7 +245341,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": "Elite international schools in the Global South: Transnational space, class relationalities and the ‘middling’ international schoolteacher"
     },
@@ -251838,6 +252190,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Evaluating Whether Flipped Classrooms Improve Student Learning in Science Education: A Systematic Review and Meta-Analysis."
+    },
+    "Turchin, 2016": {
+      "aliases": [
+        "Turchin, 2016",
+        "Turchin (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Turchin, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/comparative-education/Dual-Guarantees Thesis.md"
+      ],
+      "title": ""
     },
     "Turchin, 2023": {
       "aliases": [
@@ -269989,6 +270356,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/arguments/journal-articles/Journal of Educational Computing Research/Argument_Unal_2026_JECR.md",
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_Erdem_2026_SHE.md",
         "wiki/concepts/sociology-of-education/Global Middle Class.md"

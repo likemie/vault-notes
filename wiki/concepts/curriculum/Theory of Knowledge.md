@@ -8,7 +8,7 @@ aliases:
 summary: "IB 文凭项目的跨学科核心必修课程，通过比较知识形成方式、证据标准与认识边界，连接学科学习、个人经验和批判性反思。"
 type: concept
 domain: "curriculum"
-related_count: 83
+related_count: 87
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -65,6 +65,8 @@ related_concepts:
   - "[[Falsification]]"
   - "[[Paradigm]]"
   - "[[Scientific Method]]"
+  - "[[Christian Conservatism]]"
+  - "[[Culture War]]"
   - "[[Teacher Professional Agency]]"
   - "[[Praxis]]"
   - "[[Time Management]]"
@@ -83,6 +85,7 @@ related_methods:
 related_persons:
   - "[[Alec Peterson]]"
   - "[[Gerard Renaud]]"
+  - "[[Jerome Bruner]]"
   - "[[Baruch Spinoza]]"
   - "[[John Dewey]]"
   - "[[Paulo Freire]]"
@@ -106,6 +109,7 @@ related_arguments:
   - "[[Argument_Peng_2023_TJE]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
   - "[[Argument_Metli_2022_IJEdReform]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 related_instruments: []
 confidence: high
 status: active
@@ -164,7 +168,7 @@ updated: 2026-12-15
 > - **迁移到新问题** 学科原则在学习者头脑中变得明确以后，才更可能用于新的政治、商业、社会或个人情境。[[Argument_Peterson_1987_OpenCourt_Ch03\|Peterson (1987, Ch. 3, pp. 46–48)]]
 
 > [!warrant]- 学科结构为什么必须进入显性反思
-> 杰罗姆·布鲁纳（Jerome Bruner）从三个方面说明统整课程的必要性。孤立教授题目和技能，会使学生难以把学习推广到后来遇到的情境；没有掌握一般原则的知识也较少产生智识兴趣，因为它无法在最初课堂之外继续用于思考；缺少结构联系的事实还会迅速遗忘。TOK 因而在保[[Study Abroad|留学]]科学习的基础上，帮助学生从已经获得的学科经验中辨认一般原则、比较适用范围，并形成能够带往新情境的知识结构。[[Argument_Peterson_1987_OpenCourt_Ch03\|Peterson (1987, Ch. 3, pp. 47–48)]]
+> [[Jerome Bruner|杰罗姆·布鲁纳]]（Jerome Bruner）从三个方面说明统整课程的必要性。孤立教授题目和技能，会使学生难以把学习推广到后来遇到的情境；没有掌握一般原则的知识也较少产生智识兴趣，因为它无法在最初课堂之外继续用于思考；缺少结构联系的事实还会迅速遗忘。TOK 因而在保[[Study Abroad|留学]]科学习的基础上，帮助学生从已经获得的学科经验中辨认一般原则、比较适用范围，并形成能够带往新情境的知识结构。[[Argument_Peterson_1987_OpenCourt_Ch03\|Peterson (1987, Ch. 3, pp. 47–48)]]
 
 > [!actor-grid] 初始[[Curricular Form|课程形态]]中的角色分工
 > - **Alec Peterson 与牛津团队** 把通识教育解释为学习多种思考方式，并提供统整学科经验的课程草图。
@@ -494,7 +498,7 @@ TOK 早期允许学校自行设计课程，并可因地方文化条件省略不�
 > [!critique] 学习者与实践的批评
 > - **[[Empty Knower\|空无知者]]预设** 课程可能把学生当作等待理性框架塑造的[[Empty Knower\|空无知者]]，使哲学术语和应试规范压缩情感、[[Conatus\|欲力]]与创造空间。[[Argument_Cole_2005_JRIE\|(Cole, 2005, pp. 212, 220)]]
 > - **实践承诺不足** TOK 能够摆脱部分[[Banking Model of Education\|储蓄式教育]]特征，但一次论文与一次口头任务构成的终结性评估难以推动学生把反思转化为回应社会压迫的实践。[[Argument_Darwish_2009_Queens\|(Darwish, 2009, pp. 23–24)]]
-> - **宗教保守主义的认识论抵制** 在美国文化战争中，基督保守主义者抨击 TOK 将宗教信仰仅视为众多认知方式之一且带有偏见风险，指责其借助[[Postmodernism|后现代主义]]视角与[[Paulo Freire|弗莱雷]]式[[Critical Pedagogy|批判教育学]]挑战传统等级秩序与宗教信条；与此同时，TOK 仍坚持以跨文化的理性标准检验不同文化知识。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> - **[[Christian Conservatism|宗教保守主义]]的认识论抵制** 在[[Culture War|美国文化战争]]中，基督保守主义者抨击 TOK 将宗教信仰仅视为众多认知方式之一且带有偏见风险，指责其借助[[Postmodernism|后现代主义]]视角与[[Paulo Freire|弗莱雷]]式[[Critical Pedagogy|批判教育学]]挑战传统等级秩序与宗教信条；与此同时，TOK 仍坚持以跨文化的理性标准检验不同文化知识。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 ---
 
@@ -535,5 +539,5 @@ TOK 早期允许学校自行设计课程，并可因地方文化条件省略不�
 > - **评估与科学教育议程** 分析 TOK 评估、教科书和科学教育议程之间的结构性冲突。[[Argument_Zemplen_2007_SciEduc\|Zemplén (2007)]]
 > - **[[Teacher Beliefs\|教师信念]]与实施挑战** 以混合方法考察 TOK 课程如何重塑教师信念，以及在评估与[[Time Management|时间管理]]上面临的系统性阻力。[[Argument_Bergeron_2019_JRIE\|Bergeron and Rogers (2019)]]
 > - **核心课程的[[Concurrency of Learning\|并发学习]]策略** 以混合方法探讨 TOK 与创造、行动与服务（[[Creativity, Action, Service]]，[[Chinese Academy of Sciences|CAS]]）、[[Extended Essay\|拓展论文]]（Extended Essay，EE）之间的跨组件连贯性及实践挑战。[[Argument_Metli_2022_IJEdReform\|Metli & Akış (2022)]]
-> - **美国文化战争中的认识论争议** 分析 TOK 以跨学科批判反思检验宗教与传统信条，引发美国基督保守主义抵制的深层张力。[[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
+> - **[[Culture War|美国文化战争]]中的认识论争议** 分析 TOK 以跨学科批判反思检验宗教与传统信条，引发美国[[Christian Conservatism|基督保守主义]]抵制的深层张力。[[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
 > - **非西方学生的他者化与欧美中心案例** 揭示韩国学生在 TOK 课堂上对西方理性普世预设的困惑与他者化处境，以及印度洋岛国与瑞士学校 TOK 讨论偏向欧美议题的问题。[[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]]

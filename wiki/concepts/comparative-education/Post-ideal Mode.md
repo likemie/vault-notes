@@ -120,6 +120,7 @@ updated: 2026-12-15
 > - **2013 年 4 月 — 私募资本并购标志性节点** 私募股权机构 KKR 收购含旗舰南岸国际学校在内的英国 Cognita 集团，宣告“理想主义”传统支柱被资本逻辑全面吸纳。
 > - **2014 年 3–10 月 — “新纪元”正式确立** 3 月诺德安达纽交所上市估值 17 亿美元、4 月印尼颁布第 31/2014 号部长令强制学校更名、10 月巴林主权财富基金入股 GEMS，三大事件共同标志着后理想主义新纪元的全面确立。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 41–43)]]
 > - **2018 年 — 认证比例跌破四分之一** ISC Research 报告显示全球仅约 21% 的 GEMIS 拥有国际认证，非高端、双语融合与无认证学校成为全球扩张主力。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 37)]]
+- **2019 年 — 向“后伦理”与“非理想”活动滑移** 邦内尔在全书总结中指出，随著可可制造商控制集团收购 Cognita、巴林主权基金入股 GEMS 及低调私募资本扩张，场域正从“后理想主义”进一步滑向忽视供给侧伦理审查的“后伦理（Post-ethical）”甚至“非理想（Non-ideal）”模式，呈现价值赤字（values-deficit）与涂尔干意义上的失范（anomie）风险。[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, pp. 135–137)]]
 
 ---
 
@@ -137,4 +138,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 界定后理想主义模式、2006 年起点与 2014 年新纪元标志事件（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 37–43]]），并剖析东道国信任破裂与“去 TCK/IB 化”转型（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 51–58]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 界定后理想主义模式及 2014 年新纪元标志（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]），剖析“去 TCK/IB 化”（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]）及终章“后伦理”价值赤字（[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5]]）。
