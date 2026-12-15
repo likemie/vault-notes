@@ -7,7 +7,7 @@ title: "Argument_Rizvi_Lingard_2009_OECDEducationPolicy"
 argument_key: "Argument_Rizvi_Lingard_2009_OECDEducationPolicy"
 argument_display_title: "The OECD and global shifts in education policy"
 argument_kind: "book-chapter"
-argument_related_count: 87
+argument_related_count: 89
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -64,6 +64,7 @@ related_concepts:
   - "[[Research Scope]]"
   - "[[Technical Rationality]]"
   - "[[Liberalization]]"
+  - "[[Natural Order]]"
   - "[[Bureaucracy]]"
   - "[[School Choice]]"
   - "[[Epistemic Community]]"
@@ -87,6 +88,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[The Sublime]]"
   - "[[Problem Solving]]"
+  - "[[Global Competence]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[New Growth Theory]]"
@@ -130,7 +132,7 @@ sources:
 part_of: "[[books/Cowen(Ed.)_2009_Springer/Cowen(Ed.)_2009_Springer|Cowen(Ed.)_2009_Springer]]"
 status: completed
 created: 2026-04-13
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 ---
 
@@ -272,7 +274,7 @@ updated: 2026-12-14
 > - **对文化与社会转型的单向度缩减** 托尼·斯基拉托（Tony Schirato）与珍·韦伯（Jen Webb, 2003）指出，全球化实际上确立了一套霸权性的权力关系与话语技术，它赋予市场关系绝对的优先地位，完全无视技术变革对人类文化与社会结构的深层冲击。（p. 441）
 
 > [!implication]- 全球化去政治化修辞的政策后果
-> 当经合组织将全球化表述为外在于人类意志的客观自然法则时，实际上在话语层面剥夺了各成员国探索社会民主福利等替代性道路的合法性，迫使民族国家将全部教育资源单向度地服从于国际资本竞争的严苛法则。（pp. 440–441）
+> 当经合组织将全球化表述为外在于人类意志的客观[[Natural Order|自然法则]]时，实际上在话语层面剥夺了各成员国探索社会民主福利等替代性道路的合法性，迫使民族国家将全部教育资源单向度地服从于国际资本竞争的严苛法则。（pp. 440–441）
 
 > [!sub-claim] 2. 新公共管理改革指责福利国家迟缓僵化，推动独立教育司设立与教育绩效转向
 
@@ -508,7 +510,7 @@ PISA除了测试核心认知能力外，还通过庞大的[[Questionnaire|问卷
 > [!warning] 自述局限
 > 1. **经验材料对欧洲与西方发达成员国历史[[Discourse|话语]]的依赖性** 本章关于1960–1990年历史妥协的分析深度依赖于[[George Papadopoulos|乔治·帕帕多普洛斯]]（[[George Papadopoulos]]）1994年的内部回顾档案，主要呈现了英美及西欧核心工业国之间的互动经验，对于较晚加入[[OECD|经合组织]]的亚太及拉美边缘成员国的历史参与细节刻画相对有限。（pp. 437–440）
 > 2. **侧重话语解构而较少展现各国内部的抵制性实践** 本章的核心理论任务在于揭示经合组织官方话语与[[PISA]]量化技术在宏观层面的霸权建构，主要分析经合组织的官方文件与全球反响（如德国与芬兰），较少深入展现发展中国家与一线学校教育工作者如何在微观实践中对这套新自由主义指标进行抵制、变通或反向挪用。（pp. 446–448）
-> 3. **早期PISA项目学科范围的局限性** 论及PISA测评时，经验材料主要基于2000年与2003年最初两轮测试（涵盖阅读、数学、科学及2003年初步尝试的解决问题能力），尚未涉及随后周期中新加入的财经素养、协作[[Problem Solving|问题解决]]及全球胜任力等新型维度的测试实效。（pp. 447–448）
+> 3. **早期PISA项目学科范围的局限性** 论及PISA测评时，经验材料主要基于2000年与2003年最初两轮测试（涵盖阅读、数学、科学及2003年初步尝试的解决问题能力），尚未涉及随后周期中新加入的财经素养、协作[[Problem Solving|问题解决]]及[[Global Competence|全球胜任力]]等新型维度的测试实效。（pp. 447–448）
 
 ---
 

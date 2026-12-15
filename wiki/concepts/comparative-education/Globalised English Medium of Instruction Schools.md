@@ -7,7 +7,7 @@ aliases:
 summary: "位于非英语国家、具有全球视野并至少部分采用英语讲授非东道国课程的学校统称。该概念用以取代界限日益模糊的传统国际学校标签，涵盖理想主义国际学校、海外复制英美澳加学校及营利性双语融合学校等多元谱系。"
 type: concept
 domain: "comparative-education"
-related_count: 40
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[Global Competence]]"
   - "[[Internationalism]]"
+  - "[[Private Equity]]"
   - "[[Duality of Precarity]]"
   - "[[GIAC Zone]]"
   - "[[Global Citizenship]]"
@@ -60,6 +61,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
 confidence: high
 status: active
@@ -117,7 +119,7 @@ updated: 2026-12-15
 ---
 
 > [!concept-proposition] 命题二｜“后理想主义”模式与 2014 年新纪元使传统国际学校概念面临正当性危机
-> **从理想模式到后理想模式** 2006 年以来，非认证、营利性、由私募股权与主权财富基金支持的连锁办学模式逐步取代社区合作模式；2014 年 3–4 月[[Nord Anglia Education|诺德安达]]（Nord Anglia Education）在纽交所上市与印度尼西亚政府颁布《教育与文化部第 31/2014 号法令》强制“国际学校”更名，标志着“新纪元”的全面确立。
+> **从理想模式到后理想模式** 2006 年以来，非认证、营利性、由[[Private Equity|私募股权]]与主权财富基金支持的连锁办学模式逐步取代社区合作模式；2014 年 3–4 月[[Nord Anglia Education|诺德安达]]（Nord Anglia Education）在纽交所上市与印度尼西亚政府颁布《教育与文化部第 31/2014 号法令》强制“国际学校”更名，标志着“新纪元”的全面确立。
 >
 > > [!claim] Bunnell, T.
 > > **制度性首要任务缺失引发分类与政治困境** 许多新兴学校仅具备英语授课或外籍教师标签，缺乏国际课程与促进全球和平的制度性首要任务，其“国际学校”正当性在学术与政治层面均受到质疑；当本地生源比例激增且缺乏外部认证时，东道国政府（如印度尼西亚）开始采取直接的行政更名与规制干预。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 10, 37–43)]]

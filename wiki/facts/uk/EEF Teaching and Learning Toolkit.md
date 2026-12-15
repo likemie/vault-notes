@@ -10,9 +10,9 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 81
-fact_related_level: 8
-fact_related_stars: "💎💎⭐⭐"
+fact_related_count: 91
+fact_related_level: 9
+fact_related_stars: "💎💎💎"
 fact_related_color: "#fecdd3"
 issuing_organization: "[[Education Endowment Foundation]]"
 tags:
@@ -34,6 +34,12 @@ related_concepts:
   - "[[Extending School Time]]"
   - "[[Tracking]]"
   - "[[Self-control]]"
+  - "[[Epistemology]]"
+  - "[[Counterfactual]]"
+  - "[[Professional Judgment]]"
+  - "[[Cooperative Learning]]"
+  - "[[Performance Pay]]"
+  - "[[Class Size]]"
   - "[[Causality]]"
   - "[[Months of Progress]]"
   - "[[Output-Oriented Governance]]"
@@ -46,7 +52,6 @@ related_concepts:
   - "[[Social-Emotional Learning]]"
   - "[[Creativity]]"
   - "[[Grade Retention]]"
-  - "[[Professional Judgment]]"
   - "[[New Public Management]]"
   - "[[Moral Sidestep]]"
   - "[[Attrition]]"
@@ -67,6 +72,7 @@ related_methods:
   - "[[Effect Size]]"
   - "[[Umbrella Review]]"
   - "[[Meta-meta-analysis]]"
+  - "[[Comparative Meta-synthesis]]"
   - "[[Experimental Research]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Systematic Review]]"
@@ -76,6 +82,7 @@ related_methods:
   - "[[Pre-test and Post-test]]"
 related_instruments: []
 related_persons:
+  - "[[Gert Biesta]]"
   - "[[John Hattie]]"
   - "[[Robert Marzano]]"
   - "[[Ben Levin]]"
@@ -87,6 +94,7 @@ related_facts:
   - "[[Department for Education]]"
   - "[[Research Schools Network]]"
   - "[[OECD]]"
+  - "[[Early Years Toolkit]]"
   - "[[What Works Network]]"
   - "[[Ofsted]]"
   - "[[Institute for Effective Education]]"
@@ -104,6 +112,8 @@ related_arguments:
   - "[[Argument_Gough_2022_EvidenceOnEIPP]]"
   - "[[Argument_Pellegrini_2021_ECNUROE]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
+  - "[[Argument_Biesta_2010_SPE]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
   - "[[Argument_Burns_Schuller_2022_BrokerageAgencies]]"
   - "[[Argument_Gorard_2020_ROE]]"
   - "[[Argument_Cowen_2019_ERE]]"
@@ -114,7 +124,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 ---
@@ -135,8 +145,8 @@ updated: 2026-12-08
 >   1. **教学策略（Pedagogical approaches）** 如[[Metacognition\|元认知]]与自我调节、同伴辅导、反馈策略、拼读教学；
 >   2. **组织与制度策略（Institutional approaches）** 如[[Extending School Time|延长在校时间]]、小班化教学、[[Tracking\|能力分组]]设置；
 >   3. **人际与关系策略（Relational approaches）** 如家长参与、行为干预策略、导师指导计划。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, p. 111)]]
-> - **学段与非学业指标横向扩充（2014 年拓展）** EEF 后续将工具包范畴系统延伸至学前早期教育阶段，开发独立的“早期教育工具包”（Early Years Toolkit）；同时突破单一统考成绩（attainment）限制，将[[Self-control\|自我控制]]、身心韧性与社会情感发展等非学业产出纳入综合评价视野。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 54)]] 截至 2016 年，工具包已涵盖 34 项学校学业提升主题，配套早期教育工具包覆盖 12 项主题，并以“25 人标准班级年度额外支出”（含无新增物资时的教师培训成本）为口径估算从 £（不高于 2,000 英镑）至 £££££（超过 30,000 英镑）的五级成本，结合投资持续期（如小班化仅在资助期内有效、技术设备持续 3 至 5 年、教师专业发展效应更持久）支持学校权衡成本效益。
-> - **认识论定位与近端/远端效应格局** 工具包以“有效过什么（what has worked）”界定比较性元分析的证据性质，强调累计结果反映的是过去约 30 年相对于当时常规教学[[Counterfactual\|反事实]]（counterfactual）的历史表现，为学校识别一致正向的“高胜算选项（good bets）”与平均成效较低的“低胜算选项（long odds）”，服务于专业判断与校本探究，从而回应[[Gert Biesta\|格特·比斯塔]]（Gert Biesta）在认识论、实践与民主参与层面的质疑（Biesta, 2007; [[Argument_Biesta_2010_SPE\|Biesta, 2010]]）。跨主题汇总同时显示，直接作用于教与学互动的近端干预（如反馈、元认知与自我调节、同伴辅导、一对一辅导与合作学习）平均效应量集中在 0.4 至 0.6 区间，而绩效工资、班级规模、能力分组与校服等远端结构因素平均效应明显偏低。[[Argument_Higgins_2016_IJRME\|(Higgins & Katsipataki, 2016)]]
+> - **学段与非学业指标横向扩充（2014 年拓展）** EEF 后续将工具包范畴系统延伸至学前早期教育阶段，开发独立的“[[Early Years Toolkit|早期教育工具包]]”（Early Years Toolkit）；同时突破单一统考成绩（attainment）限制，将[[Self-control\|自我控制]]、身心韧性与社会情感发展等非学业产出纳入综合评价视野。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 54)]] 截至 2016 年，工具包已涵盖 34 项学校学业提升主题，配套早期教育工具包覆盖 12 项主题，并以“25 人标准班级年度额外支出”（含无新增物资时的教师培训成本）为口径估算从 £（不高于 2,000 英镑）至 £££££（超过 30,000 英镑）的五级成本，结合投资持续期（如小班化仅在资助期内有效、技术设备持续 3 至 5 年、教师专业发展效应更持久）支持学校权衡成本效益。
+> - **[[Epistemology|认识论]]定位与近端/远端效应格局** 工具包以“有效过什么（what has worked）”界定[[Comparative Meta-synthesis|比较性元分析]]的证据性质，强调累计结果反映的是过去约 30 年相对于当时常规教学[[Counterfactual\|反事实]]（counterfactual）的历史表现，为学校识别一致正向的“高胜算选项（good bets）”与平均成效较低的“低胜算选项（long odds）”，服务于[[Professional Judgment|专业判断]]与校本探究，从而回应[[Gert Biesta\|格特·比斯塔]]（Gert Biesta）在认识论、实践与民主参与层面的质疑（Biesta, 2007; [[Argument_Biesta_2010_SPE\|Biesta, 2010]]）。跨主题汇总同时显示，直接作用于教与学互动的近端干预（如反馈、元认知与自我调节、同伴辅导、一对一辅导与[[Cooperative Learning|合作学习]]）平均效应量集中在 0.4 至 0.6 区间，而[[Performance Pay|绩效工资]]、[[Class Size|班级规模]]、能力分组与校服等远端结构因素平均效应明显偏低。[[Argument_Higgins_2016_IJRME\|(Higgins & Katsipataki, 2016)]]
 > - **三大设计灵感来源** 承袭[[John Hattie\|约翰·哈蒂]]（[[John Hattie]], 2008）的做法将多元异质发现置于统一量表横向比较；借鉴 Sipe and Curlette (1996) 优先采纳具有清晰[[Causality\|因果推断]]基础的实验与准[[Experimental Research\|实验研究]]；汲取[[Robert Marzano\|罗伯特·马扎诺]]（[[Robert Marzano]], 1998）的实践导向提供直接指导课堂行动的常识化表述。[[Argument_Higgins_2016_ROE\|(Higgins, 2016, p. 47)]]
 
 > [!dimension] 六维信息结构与三层解析框架（[[Argument_Higgins_2016_ROE\|Higgins, 2016]]; [[Argument_Torres_2022_BarriersMechanisms\|Torres, 2022a]]）

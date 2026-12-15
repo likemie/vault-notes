@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 18
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -44,10 +44,12 @@ related_arguments:
   - "[[Argument_Runco_2026_CRJ]]"
 related_instruments:
   - "[[Runco Ideational Behavior Scale]]"
+related_theories:
+  - "[[Sociocultural Theory]]"
 confidence: medium
 status: draft
 created: 2026-08-23
-updated: 2026-10-22
+updated: 2026-12-15
 ---
 
 ---
@@ -91,7 +93,7 @@ updated: 2026-10-22
 > [!work-line] 主要著作
 > - **1991 — *[[Divergent Thinking]]*** 奠定发散思维作为[[Creativity\|创造潜能]]核心[[Operationalization\|操作化]][[Construct\|构念]]的理论与实证基础。
 > - **1999 — *Encyclopedia of Creativity***（与 S. R. Pritzker 合编） 汇聚当代创造力理论与跨学科研究的大型工具书。
-> - **2007/2014 — *Creativity: Theories and Themes: Research, Development, and Practice*** 系统梳理创造力发展的认知、人格、生物与社会文化视角。
+> - **2007/2014 — *Creativity: Theories and Themes: Research, Development, and Practice*** 系统梳理创造力发展的认知、人格、生物与[[Sociocultural Theory|社会文化视角]]。
 > - **2024 — *Handbook of [[Creativity Assessment]]***（与 S. Acar 合编） 确立现代创造潜能与创造性表现的评估标准。
 > - **2026 — *[[Meta-meta-analysis\|Second-Order Meta-Analysis]] of the Creativity Research*** 通过二阶[[Meta-analysis\|元分析]]整合半个世纪的创造力定量证据。[[Argument_Runco_2026_CRJ\|(Runco et al., 2026)]]
 

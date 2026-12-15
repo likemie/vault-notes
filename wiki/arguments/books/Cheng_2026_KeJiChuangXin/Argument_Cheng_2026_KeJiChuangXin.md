@@ -12,9 +12,9 @@ title: "Argument_Cheng_2026_KeJiChuangXin"
 argument_key: "Argument_Cheng_2026_KeJiChuangXin"
 argument_display_title: "科技创新和产业创新融合：中国的发展路径与对策研究报告"
 argument_kind: "book"
-argument_related_count: 57
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 61
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 book_title: 科技创新和产业创新融合：中国的发展路径与对策研究报告
 publication_place: 北京
@@ -44,11 +44,14 @@ related_concepts:
   - "[[Apprenticeship]]"
   - "[[Clinical Trial]]"
   - "[[Areas of Knowledge]]"
+  - "[[Open Innovation]]"
   - "[[Innovation Ecosystem]]"
+  - "[[Mimesis]]"
   - "[[University-Industry Collaboration]]"
   - "[[Original Innovation Capability]]"
   - "[[Megascience Installations]]"
   - "[[Center of Calculation]]"
+  - "[[Horizontal Coordination]]"
   - "[[Industry Affiliate Program]]"
 related_theories: []
 related_methods:
@@ -57,6 +60,7 @@ related_methods:
 related_persons:
   - "[[Max Planck]]"
   - "[[Gottfried Wilhelm Leibniz]]"
+  - "[[Michael Rutter]]"
 related_facts:
   - "[[German Dual Education System]]"
   - "[[China S&T Innovation Policy Evolution]]"
@@ -92,7 +96,7 @@ sources:
 part_of:
 status: draft
 created: 2026-06-03
-updated: 2026-11-14
+updated: 2026-12-15
 year: 2026
 doi: ""
 citation_aliases:
@@ -358,7 +362,7 @@ citation_aliases:
 > 中小企业占比99%，聚焦利基市场：80余家无人机企业集聚形成”无人机谷”；20余家机床企业掌握从主轴到整机的核心技术，威力铭-马科黛尔公司将洛桑联邦理工的并联机器人技术应用于机床，开发出面向精密表芯加工的701 S加工中心；维氏刀具普通产品工序超200道，”瑞士冠军”型号超过450道(pp.42–43)。
 
 > [!info] 转化催化剂：场景、高校与园区
-> 应用场景方面，沙夫豪森州设立”测试实验场”将自动驾驶汽车整合到公共交通系统；施梅拉特机场设立试验区，Daedalean在此测试基于视觉技术的AI无人机飞控系统，成功展示动态障碍物检测与自主决策能力。医疗领域，EBAMed将质子治疗与AI超声跟踪结合开发非侵入式心律失常治疗方案，Akina研发的AI康复软件能实时捕捉分析患者关节运动数据(pp.42–43)。
+> 应用场景方面，沙夫豪森州设立”测试实验场”将自动驾驶汽车整合到公共交通系统；施梅[[Michael Rutter|拉特]]机场设立试验区，Daedalean在此测试基于视觉技术的AI无人机飞控系统，成功展示动态障碍物检测与自主决策能力。医疗领域，EBAMed将质子治疗与AI超声跟踪结合开发非侵入式心律失常治疗方案，Akina研发的AI康复软件能实时捕捉分析患者关节运动数据(pp.42–43)。
 >
 > 高校方面，苏黎世联邦理工”先锋学者计划”提供15万瑞郎种子资金及18个月辅导，已支持61个团队、孵化34家初创企业；2017年与Balgrist医院共建Balgrist Campus（超3000万瑞郎），聚焦肌肉骨骼疾病诊疗与康复研究。创新园比尔园区设立医疗技术中心等四大研究中心，构建多方利益共享机制(pp.43–44)。
 
@@ -381,7 +385,7 @@ citation_aliases:
 > 2016年提出"社会5.0"愿景，定义为继狩猎、农耕、工业、信息之后的"超级智能社会"阶段。2021年颁布第六期基本计划，明确人工智能、生物技术、量子技术、材料技术为重点方向。政府设立10万亿日元大学基金支持基础技术研究，实施税收减免政策将企业研发税收抵免从12%提升至20%-30%。自20世纪80年代起，日本开发银行设立"产业技术开发促进机构"投入80亿日元为企业联合研发提供90%经费支持(pp.48–49)。
 
 > [!info] 产学研机制：联合研发平台与技术城市
-> 政策层面，1998年颁布《[[Act on the Promotion of Technology Transfer from Universities to Private Business Operators|大学技术转让促进法]]》，借鉴斯坦福模式成立技术许可组织（TLO）。2015年成立日本开放创新协议会，2017年提出"开放创新2.0"概念，从"一对一"合作转向构建[[Innovation Ecosystem\|创新生态系统]]。[[Ministry of Education, Culture, Sports, Science and Technology|文部科学省]]每年发布《日本科技白皮书》持续深化对开放创新的认识(pp.49–50)。
+> 政策层面，1998年颁布《[[Act on the Promotion of Technology Transfer from Universities to Private Business Operators|大学技术转让促进法]]》，借鉴斯坦福模式成立技术许可组织（TLO）。2015年成立日本[[Open Innovation|开放创新]]协议会，2017年提出"开放创新2.0"概念，从"一对一"合作转向构建[[Innovation Ecosystem\|创新生态系统]]。[[Ministry of Education, Culture, Sports, Science and Technology|文部科学省]]每年发布《日本科技白皮书》持续深化对开放创新的认识(pp.49–50)。
 >
 > 企业层面，丰田联合15家大型企业共同出资赞助东京大学学术研究；"三菱系""丰田系"等企业集团充分利用内部资源开展创新；夏普、日立医疗、奥林巴斯等与东京大学在纳米量子信息电子学、先进医疗技术等领域建立紧密合作(p.50)。
 >
@@ -403,7 +407,7 @@ citation_aliases:
 
 ### 第八章 韩国：围绕重点行业发展，发挥企业主导作用
 
-韩国如何从模仿创新转型为自主创新，在半导体和显示技术等重点领域取得成功？
+韩国如何从[[Mimesis|模仿]]创新转型为自主创新，在半导体和显示技术等重点领域取得成功？
 
 作者从政策引导、企业主导、产学研机制、人才培育四个层面论证韩国的创新体系，并以显示技术作为大企业主导模式的典型验证。
 
@@ -622,7 +626,7 @@ citation_aliases:
 作者从科技供给、企业主体、成果转化三个维度论证苏州的创新模式，以生物医药产业作为典型案例验证。2024年全市研发投入1055亿元，高新技术企业超1.57万家，科创板上市55家，技术合同成交额突破1000亿元。
 
 > [!info] 科技供给：政策创新与人才引进
-> 出台"科贷通""苏科贷"等专属科技信贷产品，设立科技信贷风险补偿资金池。2023年累计减免企业所得税约4101.02亿元（同比增长13.67%）。建立跨部门协调机制，市科技局、财政局、税务局等定期召开联席会议。实施"姑苏创新创业领军人才计划"为入选人才提供全方位资金支持和生活保障(pp.95–96)。
+> 出台"科贷通""苏科贷"等专属科技信贷产品，设立科技信贷风险补偿资金池。2023年累计减免企业所得税约4101.02亿元（同比增长13.67%）。建立[[Horizontal Coordination|跨部门协调]]机制，市科技局、财政局、税务局等定期召开联席会议。实施"姑苏创新创业领军人才计划"为入选人才提供全方位资金支持和生活保障(pp.95–96)。
 >
 > 人才培养方面：深化校企合作，职业院校与智能制造企业联合开设"工业机器人操作与维护"等专业。政府鼓励企业开展员工培训并给予补贴，公共培训平台开设AI、大数据等课程(p.96)。
 

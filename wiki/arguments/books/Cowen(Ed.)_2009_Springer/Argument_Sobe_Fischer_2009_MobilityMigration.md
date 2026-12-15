@@ -7,7 +7,7 @@ title: "Argument_Sobe_Fischer_2009_MobilityMigration"
 argument_key: "Argument_Sobe_Fischer_2009_MobilityMigration"
 argument_display_title: "Mobility, migration and minorities in education"
 argument_kind: "book-chapter"
-argument_related_count: 64
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Transiency]]"
   - "[[Intercultural Education]]"
   - "[[Traveller Education]]"
+  - "[[Cultural Dissonance]]"
   - "[[Nomadic Education]]"
   - "[[Temporalization of Space]]"
   - "[[Post-histoire]]"
@@ -107,7 +108,7 @@ sources:
 part_of: "[[books/Cowen(Ed.)_2009_Springer/Cowen(Ed.)_2009_Springer|Cowen(Ed.)_2009_Springer]]"
 status: completed
 created: 2026-10-10
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 ---
 
@@ -152,7 +153,7 @@ updated: 2026-12-14
 > | **中国城乡随迁** | 约 2000 万农村进城务工随迁学龄儿童；[[Hukou System\|户籍制度]]（户口登记条例）、打工子弟学校政策。 | 城乡二元户口壁垒将流动儿童排斥在城市公立学校之外；民间自办[[Schools for Migrant Children\|打工子弟学校]]在 2006 年北京遭遇集中强制关停。（p. 365） |
 > | **美国流动农工** | 跨国与跨州季节性农业流动农工学童（Children of the Road）；1982 年《[[Plyler v. Doe 1982\|普莱勒诉多伊案]]》裁决。 | 宪法第十四修正案确立无证学童受教育平权；联邦设立流动教育办公室，但面临语言隔绝与师资缺乏培训困境。（pp. 365–366） |
 > | **西班牙移民** | 摩洛哥、拉美与东欧移民（占人口 9%）；[[Intercultural Education\|跨文化教育]]指南（Enfoque Intercultural）。 | 由劳力输出国向输入国急剧逆转，班级高度异质化引发在维护文化特性与促进语言融入间的政策摇摆。（p. 366） |
-> | **英国大篷车游民** | 传统大篷车儿童（Travellers）与东欧罗姆儿童（Romani）；[[Traveller Education\|旅行者教育]]与学校空间环境[[Ethnography\|民族志研究]]。 | 学校建筑高度结构化的物理空间使用（固定课桌与走廊）与游民自由生活节奏产生深层空间文化失调。 |
+> | **英国大篷车游民** | 传统大篷车儿童（Travellers）与东欧罗姆儿童（Romani）；[[Traveller Education\|旅行者教育]]与学校空间环境[[Ethnography\|民族志研究]]。 | 学校建筑高度结构化的物理空间使用（固定课桌与走廊）与游民自由生活节奏产生深层空间[[Cultural Dissonance\|文化失调]]。 |
 > | **印度西部牧区** | 古吉拉特邦拉巴里（Rabari）游牧部族；[[Nomadic Education\|游牧教育]]中的定居化运动与基础读写教育[[Fieldwork\|田野调查]]。 | 国家将正规学校作为强制推进定居化（Sedentarization）的[[Disciplina and Doctrina\|规训]]工具；部族家庭主动让子嗣入学作为获取读写资本与分散生存风险的保险。（pp. 366–367） |
 
 ---

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 17
+person_related_count: 18
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ tags:
 related_concepts:
   - "[[Transnational Education]]"
   - "[[Neoliberalism]]"
+  - "[[Social Reproduction]]"
   - "[[Value Neutrality]]"
   - "[[Paradigm]]"
   - "[[Total Factor Productivity]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-11-19
 ---
 
 > [!claim] 核心思想
-> 主流新古典宏观经济学长期假定经济主体是同质、理性且免于照料负担的“经济人”，完全无视以女性为主体所承担的生育、抚育与照料等无偿社会再生产劳动。宏观财政与教育政策必须打破这一“性别盲视”假定，将再生产领域与生产领域同等视作国家经济运转的物质基底；唯有将无偿劳动予以量化核算并提供制度化公共补偿，才能实现实质性社会公平。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 448–450)]]
+> 主流新古典宏观经济学长期假定经济主体是同质、理性且免于照料负担的“经济人”，完全无视以女性为主体所承担的生育、抚育与照料等无偿[[Social Reproduction|社会再生产]]劳动。宏观财政与教育政策必须打破这一“性别盲视”假定，将再生产领域与生产领域同等视作国家经济运转的物质基底；唯有将无偿劳动予以量化核算并提供制度化公共补偿，才能实现实质性社会公平。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 448–450)]]
 
 > [!citation-card] 女性主义宏观经济学批判与性别预算定位
 > 国家公共财政预算绝非[[Value Neutrality|价值中立]]的会计账目，而是国家经济优先项与权力分配的集中体现。如果不显性考察预算分配对男性与女性在无偿照料负担与市场准入上的不同后果，任何声称中立的紧缩政策与教育财政改革都将在事实上巩固并加剧既有的性别从属关系。

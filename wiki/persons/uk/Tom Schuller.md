@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 21
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "c. 1950"
 died: ""
 lifespan: "c. 1950–至今"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Cumulative Knowledge Base]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Knowledge Mediation]]"
   - "[[Performance Indicators]]"
 related_theories: []
@@ -42,6 +43,7 @@ related_facts:
   - "[[Centre for Educational Research and Innovation]]"
   - "[[What Works Clearinghouse]]"
   - "[[EPPI-Centre]]"
+  - "[[European Education]]"
   - "[[EU]]"
   - "[[EU Evidence-Informed Education Policy Initiatives]]"
   - "[[Canadian Council on Learning]]"
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-09-13'
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ---
@@ -65,7 +67,7 @@ updated: 2026-11-15
 > [!timeline] 生平与职涯
 > - **长期** 在英国学术与政策研究界深耕[[Lifelong Learning\|终身学习]]、成人教育与社会资本领域，曾任多所大学研究职位及政策咨询角色，成为英国社会科学院（Academy of Social Sciences）院士。
 > - **2007** 与 [[Tracey Burns]] 合编 [[Centre for Educational Research and Innovation\|OECD CERI]] 报告《教育中的证据：连接研究与政策》（*Evidence in Education: Linking Research and Policy*），主持对全球 6 家标杆[[Educational Brokerage Agency\|教育中介机构]]的首次系统性国际比较研究，确立中介机构类型学的早期[[Analytic Framework\|分析框架]]。
-> - **2022** 与 Burns 合著[[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]]，对 2007 年报告进行 15 年系统追踪，考察中介机构演进的三重[[Paradigm\|范式]]变迁，以循证医学危机镜鉴诊断证据商业化风险，并提出超越单体孤岛、推进"中介的中介"的系统行动路径。
+> - **2022** 与 Burns 合著[[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]]，对 2007 年报告进行 15 年系统追踪，考察中介机构演进的三重[[Paradigm\|范式]]变迁，以[[Evidence-Based Medicine|循证医学]]危机镜鉴诊断证据商业化风险，并提出超越单体孤岛、推进"中介的中介"的系统行动路径。
 
 ---
 
@@ -87,7 +89,7 @@ updated: 2026-11-15
 
 > [!influence-path] 影响路径
 > - **理论路径** 将[[Lifelong Learning\|终身学习]]的广谱视野与中介机构的机构生态学分析相结合，使教育[[Epistemic Governance\|知识治理]]的讨论超越单一学段与单一国别局限，推动跨生命周期、跨制度语境的比较研究框架。
-> - **政策路径** 通过 [[Centre for Educational Research and Innovation\|OECD CERI]] 报告与学术出版，为英国及欧洲教育政策界在"后真相时代"重新审视中介机构的制度定位与资助机制提供了重要理论依据。
+> - **政策路径** 通过 [[Centre for Educational Research and Innovation\|OECD CERI]] 报告与学术出版，为英国及[[European Education|欧洲教育]]政策界在"后真相时代"重新审视中介机构的制度定位与资助机制提供了重要理论依据。
 > - **跨国传播** 2007 年首次系统性梳理全球[[Educational Brokerage Agency\|教育中介机构]]的研究，直接影响了 2010 年代[[EU|欧盟]] EIPEE/[[EU Evidence-Informed Education Policy Initiatives\|EIPPEE]] 跨国网络的建立以及多国政府对中介机构治理模式的反思。
 
 ---

@@ -10,7 +10,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 20
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -21,6 +21,7 @@ tags:
   - theme/educational-equity
   - theme/evidence-informed-practice
 related_concepts:
+  - "[[Social Economy]]"
   - "[[Free School Meals]]"
   - "[[Academic Achievement]]"
   - "[[Evidence-Based Policy-Making]]"
@@ -30,6 +31,7 @@ related_concepts:
   - "[[Gatekeepers]]"
   - "[[School Autonomy]]"
   - "[[Alienation]]"
+  - "[[Student Attitude]]"
   - "[[Phronesis]]"
   - "[[Teaching Assistant]]"
   - "[[Professional Capital]]"
@@ -50,14 +52,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ---
 
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 2017 年由苏格兰政府（Scottish Government）正式设立并推行，作为苏格兰学业达标挑战（Scottish Attainment Challenge）的关键财政支柱。
-> - **适用地区 / 对象** 苏格兰全境所有招收社会经济弱势背景学童（特别是符合[[Free School Meals|免费校餐]]条件的儿童）的公立初等与中等学校。
+> - **适用地区 / 对象** 苏格兰全境所有招收[[Social Economy|社会经济]]弱势背景学童（特别是符合[[Free School Meals|免费校餐]]条件的儿童）的公立初等与中等学校。
 > - **问题背景** 苏格兰教育体系长期面临显著的贫困相关[[Academic Achievement\|学业成就]]差距（poverty-related attainment gap），[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）在 2015 年发布的评估报告进一步促使苏格兰政府强化以数据和实证证据驱动学校改进的紧迫感。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, p. 3)]]
 > - **制度位置** 标志着苏格兰教育拨款机制的重大结构性转向，系苏格兰政府首次绕过传统中观行政中介地方当局（local authorities），将大额专项资金直接下拨至各中小学校长账户。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, p. 14)]]
 
@@ -103,7 +105,7 @@ updated: 2026-11-15
 > [!finding-cards] 政策成效与专业体验
 > - **[[School Autonomy|学校自主]]裁量权的拓展** 赋予[[School Leadership\|学校领导]]者根据社区具体需求开展差[[Alienation|异化]]干预的自由度，学校不再完全受制于单一的行政指令。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, p. 15)]]
 > - **外部商业与慈善机构渗透** 资金直拨吸引了大量第三方服务机构直接向学校推销所谓循证方案，改变了苏格兰学校传统的公共服务采购格局。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, p. 14)]]
-> - **对通用工具包的警惕与质疑** 苏格兰校长普遍对直接平移自英格兰的 [[Education Endowment Foundation\|EEF]] 工具包持审慎怀疑态度，批评其证据结论政治化且过于脱离微观教学实际。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, pp. 20–21)]]
+> - **对通用工具包的警惕与质疑** 苏格兰校长普遍对直接平移自英格兰的 [[Education Endowment Foundation\|EEF]] 工具包持审慎怀疑[[Student Attitude|态度]]，批评其证据结论政治化且过于脱离微观教学实际。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, pp. 20–21)]]
 
 ---
 

@@ -6,9 +6,9 @@ aliases:
 summary: "一种将研究证据定位为多元决策资源之一的实践取向，主张以专业判断为核心枢纽，情境化整合研究证据、系统数据与课堂数据，并依托榜样领导、专有排程与全系统知识动员推进高质量证据使用与教育改进"
 type: concept
 domain: "educational-policy-reform"
-related_count: 102
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 112
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - evidence-informed-practice
@@ -67,15 +67,21 @@ related_concepts:
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Reliability]]"
   - "[[Normal School]]"
+  - "[[Latour's Metrology]]"
+  - "[[Home Environment]]"
+  - "[[Academic Achievement]]"
+  - "[[Value-Based Education]]"
   - "[[Technical Rationality]]"
   - "[[Knowledge Mediation]]"
   - "[[Evidence Standards]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Knowledge Transfer]]"
   - "[[Research-Practice Gap]]"
   - "[[Absorptive Capacity]]"
   - "[[Typicality]]"
-  - "[[Academic Achievement]]"
+  - "[[Teacher Identity]]"
   - "[[Causality]]"
+  - "[[Ontology]]"
   - "[[Knowledge Management]]"
   - "[[Evidence Ecosystem]]"
 related_theories:
@@ -97,11 +103,14 @@ related_methods:
   - "[[In-depth Interview]]"
   - "[[Semi-structured Interview]]"
   - "[[Likert Scale]]"
+  - "[[Analytic Framework]]"
 related_persons:
   - "[[Toby Greany]]"
+  - "[[Gert Biesta]]"
   - "[[Roy Nash]]"
 related_facts:
   - "[[Clearing House Unterricht]]"
+  - "[[Web of Science]]"
   - "[[Teaching and Learning Research Programme]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[ResearchED]]"
@@ -124,12 +133,13 @@ related_arguments:
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Knogler_2025_BB]]"
+  - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Pellegrini_2021_ECNUROE]]"
   - "[[Argument_Burns_Schuller_2022_BrokerageAgencies]]"
 confidence: high
 status: draft
 created: "2026-05-01"
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -313,10 +323,10 @@ updated: 2026-12-07
 > **实践论与规范论界限** 剖析即便从强硬的“证据本位”退让为温和的“证据知情”，教育实践者在使用研究证据时依然面临的现实改造代价与伦理价值优先性。
 
 > [!claim] [[Gert Biesta|Biesta, G.]]
-> **应用缺陷与意识形态隐形化** 依托[[Latour's Metrology|拉图尔计量学]]，[[Gert Biesta|格特·比斯塔]]（Gert Biesta）指出，将科学对社会的影响刻画为“知识应用”，构成了证据本位与证据知情实践的共同前提，却存在深刻的**应用缺陷（application deficit）**。这种表述掩盖了使实验室知识得以在外部发挥作用所需的庞大现实改造工作，并可能发挥意识形态功能，令社会实践被纳入特定技术科学网络的过程隐形化，不断压缩人们另作思考与行动的替代空间。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 497–498)]]
+> **应用缺陷与意识形态隐形化** 依托[[Latour's Metrology|拉图尔计量学]]，[[Gert Biesta|格特·比斯塔]]（Gert Biesta）指出，将科学对社会的影响刻画为“知识应用”，构成了证据本位与证据知情实践的共同前提，却存在深刻的**应用缺陷（application deficit）**。这种表述掩盖了使实验室知识得以在外部发挥作用所需的庞大现实改造工作，并可能发挥意识形态功能，令社会实践被纳入特定技术[[Web of Science|科学网]]络的过程隐形化，不断压缩人们另作思考与行动的替代空间。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 497–498)]]
 
 > [!claim] Biesta, G.
-> **手段与目的的双重价值判断不可替代** 在规范维度上，比斯塔论证即使温和的证据知情实践也不改变这一根本处境：每当实践者考虑运用关于行动与后果可能关系的知识时，都必须先判断是否愿意采用该知识，这一决策本质上属于价值判断，且包含两道不可替代的关卡。其一为**一般价值判断**，即权衡有效手段的潜在收益与潜在伤害（例如社会不会仅因家庭环境显著影响学业成就便轻易将儿童带离父母身边）；其二为**教育价值判断**，由于教育是受 *telos*（目的）框定的目的性实践，手段本身就在向学生传递价值，因而即使某项手段有效且一般利大于弊，仍可能因自带负面教育意涵（如体罚或部分奖惩机制）而被否决。这要求教育研究与实践从循证转向[[Value-Based Education|价值本位教育]]。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 498–501)]]
+> **手段与目的的双重价值判断不可替代** 在规范维度上，比斯塔论证即使温和的证据知情实践也不改变这一根本处境：每当实践者考虑运用关于行动与后果可能关系的知识时，都必须先判断是否愿意采用该知识，这一决策本质上属于价值判断，且包含两道不可替代的关卡。其一为**一般价值判断**，即权衡有效手段的潜在收益与潜在伤害（例如社会不会仅因[[Home Environment|家庭环境]]显著影响[[Academic Achievement|学业成就]]便轻易将儿童带离父母身边）；其二为**教育价值判断**，由于教育是受 *telos*（目的）框定的目的性实践，手段本身就在向学生传递价值，因而即使某项手段有效且一般利大于弊，仍可能因自带负面教育意涵（如体罚或部分奖惩机制）而被否决。这要求教育研究与实践从循证转向[[Value-Based Education|价值本位教育]]。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 498–501)]]
 
 ---
 
@@ -339,7 +349,7 @@ updated: 2026-12-07
 > - **1979 — [[Research Utilization\|研究利用]]多元模式提出** Weiss (1979) 提出研究利用的多元模式（工具性、概念性、象征性等），打破研究直接指导决策的[[Technical Rationality\|技术理性]]设想，为 EIP 奠定[[Epistemology\|认识论]]基石。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 127)]]
 > - **1996 — 教学作为研究本位专业** Hargreaves (1996) 发表演讲，倡导重塑教学为由研究支撑的专业，引发英美等国关于教育证据角色的大规模政策论争。
 > - **2000s–2010s — 制度化推进与因果问责** 英国实施 [[Teaching and Learning Research Programme\|TLRP]] 研究计划，美国出台 [[No Child Left Behind Act 2001\|NCLB]] 强化因果实验标准与 What Works 运动，加拿大安大略省推进教育研究与评估战略。
-> - **2010 — 哲学批判与[[Value-Based Education|价值本位教育]]转向** [[Gert Biesta|比斯塔]]（[[Argument_Biesta_2010_SPE|Biesta, 2010]]）系统剖析循证实践与证据知情实践背后的知识缺陷、效力缺陷与应用缺陷，论证任何证据采纳均须先经由一般伦理与教育目的双重价值判断，主张向价值本位教育转型（pp. 497–501）。
+> - **2010 — 哲学批判与[[Value-Based Education|价值本位教育]]转向** 比斯塔（[[Argument_Biesta_2010_SPE|Biesta, 2010]]）系统剖析循证实践与证据知情实践背后的知识缺陷、效力缺陷与应用缺陷，论证任何证据采纳均须先经由一般伦理与教育目的双重价值判断，主张向价值本位教育转型（pp. 497–501）。
 > - **2013–2015 — 草根转向与翻转系统** 英国一线教师发起 [[ResearchED]] 草根运动，[[Chartered College of Teaching\|特许教学学院]]成立；Evers and Kneyber (2015) 编著《Flip the System》，倡导教师[[Professional Judgment\|专业判断]]引领变革、抗衡自上而下行政问责。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 128)]]
 > - **2017 — 定义、应用与测量的三轴整合** [[Argument_Nelson_2017_EducRes\|Nelson and Campbell (2017)]] 编辑特刊，将 EIP 系统化组织为定义（四源整合）、应用（[[Knowledge Mobilisation\|知识动员]]四策略与肥沃土壤）与测量（双重缺口与成果分层）三大主题。
 > - **2017 — [[Operationalization\|操作化]]整合模型（[[School Enquiry Cycle\|ESTI]]）与两界融通** [[Argument_Brown_2017_EducRes\|Brown et al. (2017)]] 针对 EIP 在实践中分裂为 [[Data-Based Decision Making\|DBDM]] 与 [[Research-Informed Teaching Practice\|RITP]] 的双轨割裂现状，提出整合内部[[Data Team Intervention\|数据团队]]与外部[[Research Learning Communities\|研究学习共同体]]的 ESTI 八步[[Inquiry Cycle\|探究循环]]，为 EIP 奠定了微观操作化理论基石。
@@ -347,7 +357,7 @@ updated: 2026-12-07
 > - **2021 — 欧洲政策语言与非处方化协调** 在[[EU|欧盟]]语境中，EIP 被重新概念化为适应成员国教育主权、培育评价文化与[[Knowledge Mediation\|知识中介]]的非处方化政策语言。[[Argument_Pellegrini_2021_ECNUROE\|(Pellegrini & Vivanet, 2021, pp. 28–31)]]
 > - **2021 — [[Local Knowledge in Evidence-Based Policy\|地方知识]]与多维决策信息的显影** [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] 结合 [[Every Student Succeeds Act\|ESSA]] [[Evidence Standards\|证据标准]]与巴尔的摩 [[Students and Teachers Accessing Tomorrow\|STAT]] 项目，论证实施语境、成本与地方知识对证据使用的塑造作用。
 > - **2022 — 系统论转向与政策调查国际映射** [[Argument_Revai_2022_ChangingLandscape\|Révai (2022)]] 依托[[OECD\|经合组织]]（OECD）项目将 EIP 拓展至 29 个国家的 37 个教育系统，从复杂系统论和行动者生态视角，揭示政策制定者与实践者在证据知情过程中面临的结构性壁垒与共创瓶颈。
-> - **2022 — 实践倾斜反思、商业异化与循证医学镜鉴** [[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]] 考证 EIP 重心由政策端向实践端的历史转移（如 [[Education Endowment Foundation\|EEF]] 与 [[EU Evidence-Informed Education Policy Initiatives\|EIPPEE]] 的兴起），警告过度偏向课堂易诱发政策层自我脱责；揭示证据知情标签存在被商业资本与自利操纵者绑架的异化风险，并援引循证医学危机阐明僵化指南对专业判断的潜在侵蚀。
+> - **2022 — 实践倾斜反思、商业异化与[[Evidence-Based Medicine|循证医学]]镜鉴** [[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]] 考证 EIP 重心由政策端向实践端的历史转移（如 [[Education Endowment Foundation\|EEF]] 与 [[EU Evidence-Informed Education Policy Initiatives\|EIPPEE]] 的兴起），警告过度偏向课堂易诱发政策层自我脱责；揭示证据知情标签存在被商业资本与自利操纵者绑架的异化风险，并援引循证医学危机阐明僵化指南对专业判断的潜在侵蚀。
 > - **2022 — 从证据质量向使用质量的[[Paradigm\|范式]]提升** [[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al. (2022)]] 结合澳大利亚 4 州 906 名教育者实证调查，将 EIP 由单纯讨论证据生产转向深耕使用质量，凝练出高质量使用六大特征并确立榜样领导与工时排程的刚性使能地位。
 > - **2025 — 专长社会学与治理体制对 EIP 的塑造与异化** [[Argument_Kelly_2025_ROE\|Kelly et al. (2025)]] 引入专长社会学（[[Contributory Expertise\|贡献型专长]]与[[Interactional Expertise\|交互型专长]]），通过英格兰、苏格兰与德国汉堡的三地比较，揭示高利害市场化问责体制导致 EIP 异化为迎合外部督导与自我辩护的[[Performativity|表演性]]仪式，而低利害探究生态则支持教师[[Reflexivity\|反思性]]专业研判。
 > - **2025 — 欧陆本土中介范式与骨干深化** [[Argument_Knogler_2025_BB\|Knogler et al. (2025)]] 总结德语区首个清算中心 [[Clearing House Unterricht\|CHU]] 近十年实践，确立以[[Meta-analysis\|元分析]]为证据源头、经通俗二次加工向高校[[Normal School\|师范教育]]者骨干群体辐射的[[Knowledge Transfer\|知识转移]]模式，论证适配受众需求的精炼产品、师资培训枢纽与双向反馈机制是破解[[Research-Practice Gap\|转移困境]]的制度化保障。
@@ -395,7 +405,7 @@ updated: 2026-12-07
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Brown_2017_EducRes\|Brown et al. (2017, pp. 158, 161)]] | 荷兰与瑞典 80 余所中小学（[[Data Team Intervention\|数据团队]]干预）及英格兰 43 所小学（[[Research Learning Communities\|RLC]] 专业网络） | [[Randomised Controlled Trials\|随机对照试验]]（RCT）、跟踪评估与[[Network Analysis\|社会网络分析]]（SNA） | [[Data-Based Decision Making\|DBDM]] 与 [[Research-Informed Teaching Practice\|RITP]] 两大微观干预对教师素养、教研文化与[[Academic Achievement\|学业成绩]]的影响 | 数据团队显著提升[[Data Literacy\|数据素养]]并带动部分学校数学与阅读成绩增长，但教师普遍苦于无法独立研制干预措施；RLC 显著提升[[Research Translation\|研究转译]]与协作文化，但缺乏数据诊断时易陷入追逐热门话题偏差 | RCT 与 SNA 检验具有显著积极成效 | 实证印证了两大[[Paradigm\|范式]]各自具有实证效能但存在互补盲区，支持通过 [[School Enquiry Cycle\|ESTI]] 整合为统一的证据知情循环 |
-> | [[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al. (2022)]] | 澳大利亚 4 个州（NSW、VIC、QLD、SA）中小学 906 名教育者（Survey 1 为 492 人，Survey 2 为 414 人）及 29 名访谈受访者 | 两轮标准化[[Questionnaire\|问卷调查]]（SPSS 重编码与 Fisher 精确检验）与半结构化[[In-depth Interview\|深度访谈]]（主题分析） | [[Research Utilization\|证据使用]]行为、使能条件与阻碍因素（领导示范、[[Professional Learning Community\|PLCs]]、时间赤字、质量信心） | 76% 报告在校严重缺乏接触研究时间；61% 认为耗时过长致使用不划算；59% 课后加班、69% 周末研读；84% 管理者与 73% 教师认同领导言行一致示范；44% 缺乏质量判断信心；PLCs 显著提升常规使用概率 | Fisher 精确检验 $p < .05$ | 基于澳大利亚基础教育教师与管理者的经验自陈，课堂直接教学行为客观测量仍待跨国拓展 |
+> | [[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al. (2022)]] | 澳大利亚 4 个州（NSW、VIC、QLD、SA）中小学 906 名教育者（Survey 1 为 492 人，Survey 2 为 414 人）及 29 名访谈受访者 | 两轮标准化[[Questionnaire\|问卷调查]]（SPSS 重编码与 Fisher 精确检验）与半结构化[[In-depth Interview\|深度访谈]]（主题分析） | [[Research Utilization\|证据使用]]行为、使能条件与阻碍因素（领导示范、[[Professional Learning Community\|PLCs]]、时间赤字、质量信心） | 76% 报告在校严重缺乏接触研究时间；61% 认为耗时过长致使用不划算；59% 课后加班、69% 周末研读；84% 管理者与 73% [[Teacher Identity\|教师认同]]领导言行一致示范；44% 缺乏质量判断信心；PLCs 显著提升常规使用概率 | Fisher 精确检验 $p < .05$ | 基于澳大利亚基础教育教师与管理者的经验自陈，课堂直接教学行为客观测量仍待跨国拓展 |
 > | [[Argument_Nelson_2017_EducRes\|Nelson and Campbell (2017, p. 130)]] 转述 Cooper et al. | 教师群体，课堂评估实践信息搜寻行为 | 调查与深度访谈 | 教师获取信息的最首要渠道 | 教师主要从其他一线教师（同行网络）获取评估实践信息 | — | 证实一线人际网络在教育证据流动中的支配性地位 |
 > | [[Argument_Revai_2022_ChangingLandscape\|Révai (2022, pp. 25–27)]] | 29 个国家的 37 个教育系统教育部高层决策者与政策团队 | 跨国政策调查与[[Semi-structured Interview\|半结构化访谈]] | 循证政策与实践推进机制及系统性阻碍 | 绝大多数系统缺乏对多样化中介机制的统筹协调，政策与实践环境割裂严重，学术激励错位与及时性不足是核心瓶颈 | — | 代表中央与地方教育部官员主观认知与制度自陈，各系统对政策制定者边界定义存在口径差异 |
 > | [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018, pp. 129–132)]] | 英格兰 79 所小学的 696 名教师与[[School Leadership\|学校领导]]者（60 所 RLC 学校与 19 所可计算应答率的对照学校） | 横断面基线[[Questionnaire\|问卷]]（四因素 14 题，五级[[Likert Scale\|李克特量表]]，经 Survey Monkey 在线施测） | EIP 学校层面落地的四类关键因素：能力、文化规范、有效学习环境、结构系统与资源 | 76% 认为研究信息对教学实践有重要作用、86% 认为其在课堂应用新方法时有用，但仅 67% 确认学校有正式评价流程（13% 不同意）;51% 对无研究支撑的全校性变革为不确定或不同意（该比例在正文中记为 61%，与表内分布不一致）;仅 55% 表示学校经常讨论影响关键决策的潜在假设;82% 曾与同事讨论研究发现，但仅 61% 确认学校设有正式分享论坛 | — | 干预前基线数据且对照与干预学校合并呈现，仅描述准备状态，不支持[[Causality\|因果推断]];样本全部为小学且具有自选倾向 |
@@ -414,7 +424,7 @@ updated: 2026-12-07
 > | [[Knowledge Mobilisation]] | 概念 | 支撑证据知情实践落地的双向中介转化机制与系统策略。 |
 > | [[Practice-Based Evidence]] | 概念 | 教师在日常教学现场生成的形成性知识，与外部实验证据构成互补。 |
 > | [[School Enquiry Cycle]] | 概念 | 将校内数据诊断与外部研究干预咬合的八步实践操作框架。 |
-> | [[Gert Biesta]] | 人物 | 从认识论、本体论与拉图尔实践论批判证据知情实践仍须服从双重价值判断。 |
+> | [[Gert Biesta]] | 人物 | 从认识论、[[Ontology\|本体论]]与拉图尔实践论批判证据知情实践仍须服从双重价值判断。 |
 
 ---
 
@@ -425,7 +435,7 @@ updated: 2026-12-07
 > - [[Argument_Brown_2017_EducRes\|Brown et al. (2017)]] — 诊断 EIP 在微观实践中的 [[Data-Based Decision Making\|DBDM]] 与 [[Research-Informed Teaching Practice\|RITP]] 双轨割裂困境，提出八步 [[School Enquiry Cycle\|ESTI]] [[Inquiry Cycle\|探究循环]]与三大微观支撑机制，为两界整合与 EIP 微观[[Operationalization\|操作化]]奠定理论与实证基石。
 > - [[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al. (2022)]] — 莫[[Roy Nash|纳什]]大学 Q 项目旗舰成果，结合全澳 906 名教育者两轮调查与[[In-depth Interview\|深度访谈]]，系统揭示从证据质量向使用质量转向的实践机制，确立六大特征并量化检验榜样领导力与时间赤字的决定性影响。
 > - [[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]] — 追溯 15 年来循证运动从政策端向实践端的演进历程，反思证据知情标签的商业公关化风险，并借助循证医学反思捍卫教师[[Professional Judgment\|专业判断]]与[[Knowledge Mediation\|知识中介]]的独立性。
-> - [[Argument_Revai_2022_ChangingLandscape\|Révai (2022)]] — 梳理 EIP [[Epistemology\|认识论]]变迁与 20 年[[Knowledge Management|知识管理]]脉络，将实践知情与政策决策整合进复杂[[Evidence Ecosystem\|证据生态系统]]，并构建 29 国跨国政策调查分析框架。
+> - [[Argument_Revai_2022_ChangingLandscape\|Révai (2022)]] — 梳理 EIP [[Epistemology\|认识论]]变迁与 20 年[[Knowledge Management|知识管理]]脉络，将实践知情与政策决策整合进复杂[[Evidence Ecosystem\|证据生态系统]]，并构建 29 国跨国政策调查[[Analytic Framework|分析框架]]。
 > - [[Argument_Nelson_2017_EducRes\|Nelson and Campbell (2017)]] — 系统构建 EIP 的三维理论框架，阐述四源整合机制、[[Knowledge Mobilisation\|知识动员]]策略与成果测量类型学。
 > - [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] — 通过马里兰州 [[Students and Teachers Accessing Tomorrow\|STAT]] 技术改革项目，检验 [[Every Student Succeeds Act\|ESSA]] [[Evidence Standards\|证据标准]]在学区采购与复杂改革中的局限性，论证[[Local Knowledge in Evidence-Based Policy\|地方知识]]与实施成本对[[Evidence-Informed Decision-Making\|证据知情决策]]的塑造作用。
 > - [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]] — 梳理[[EU|欧盟]]证据知情教育政策与中介机构网络，提出适应成员国教育主权、非处方式推进评价文化与证据支持的跨国治理路径。

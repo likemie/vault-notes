@@ -10,7 +10,7 @@ aliases:
 summary: "由 Martin (2018) 初创、Nikolaidis (2021) 扩展并由 Smith (2026) 操作化推进的教育哲学与社会认识论理论，揭示教育制度安排或技术代劳对未成年人在求知者形成期的认知发展权造成的根本侵害，核心涵盖知识传递阻断、技能实践剥夺与信度认知失真三重检验维度。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 38
+theory_related_count: 39
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Cognitive Deskilling]]"
   - "[[Unit of Analysis]]"
   - "[[Self-Efficacy]]"
+  - "[[Student Self-Assessment]]"
   - "[[Teacher Questioning]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Algorithmic Bias]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-23
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 ---
@@ -160,7 +161,7 @@ updated: 2026-12-12
 > [!theory-use] 框架入口
 > - **[[Research Question|研究问题]]** 该理论适合回答教学活动方案、课程标准设计或智能技术采纳是否对学习者的心智成长权构成了侵犯，诊断教育实践中的[[Cognitive Deskilling|认知去技能化]]、知识传递受阻与能力发育阻滞风险。
 > - **分析对象与单位** 分析学校课程标准、课堂教学活动方案、智能助教或[[Homework|作业]]批改系统的人机交互界面，以及学生人机交互过程与思维日志（以教学任务、互动会话或作业工序为[[Unit of Analysis|分析单位]]）。
-> - **需要的材料** 教学大纲与任务指导书、AI 工具交互日志、草稿演化版本记录、学生思维出声报告、[[Self-Efficacy|自我效能]]与[[Reliability|信度]]自我评价量表、深度[[Qualitative Interview|质性访谈]]。
+> - **需要的材料** 教学大纲与任务指导书、AI 工具交互日志、草稿演化版本记录、学生思维出声报告、[[Self-Efficacy|自我效能]]与[[Reliability|信度]][[Student Self-Assessment|自我评价]]量表、深度[[Qualitative Interview|质性访谈]]。
 > - **解释目标** 准确识别教学或技术应用落入了“计算器式的认知增强”还是“私厨式的认知剥夺”；判别三大维度的受损严重程度，为教学干预划定规范性伦理防火墙。
 
 > [!theory-framework] 命题如何转化为分析维度

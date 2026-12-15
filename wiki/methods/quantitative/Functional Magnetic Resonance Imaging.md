@@ -8,9 +8,9 @@ summary: "功能性磁共振成像（fMRI）通过测量特定脑区血流成分
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 4
-method_related_level: 0
-method_related_stars: "☆"
+method_related_count: 10
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -21,9 +21,15 @@ tags:
   - paradigm/positivist
 related_concepts:
   - "[[Prefrontal Cortex]]"
+  - "[[Executive Function]]"
+  - "[[Unit of Analysis]]"
+  - "[[Epistemology]]"
+  - "[[Paradigm]]"
   - "[[Research Utilization]]"
-related_theories: []
+related_theories:
+  - "[[Punctuated Equilibrium Theory]]"
 related_methods:
+  - "[[Experimental Research]]"
   - "[[Electroencephalography]]"
 related_instruments: []
 related_persons: []
@@ -33,7 +39,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-04'
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 ---
@@ -42,24 +48,24 @@ updated: 2026-12-08
 > 功能性磁共振成像（Functional Magnetic Resonance Imaging, fMRI）是一种功能神经影像方法，在受试者完成特定认知任务或活动期间，通过测量解剖学定义脑区的血液成分变化来间接记录脑活动。其基本原理在于活跃脑区需要更多血流以供应氧气和葡萄糖，因此血流变化可作为神经活动的间接指标；在分辨率特征上，fMRI 确定空间信息的能力优于时间信息（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
 
 > [!method-scope] 方法范围
-> - **研究对象** 特定解剖脑区（如[[Prefrontal Cortex|前额叶皮层]]，Prefrontal Cortex, PFC）在认知与执行功能任务期间的血流激活模式及跨年龄发育差异。
+> - **研究对象** 特定解剖脑区（如[[Prefrontal Cortex|前额叶皮层]]，Prefrontal Cortex, PFC）在认知与[[Executive Function|执行功能]]任务期间的血流激活模式及跨年龄发育差异。
 > - **问题类型** 适合回答脑区定位、认知功能与神经激活的关联分析以及儿童期至青春期脑发育追踪问题（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, pp. 2, 8]]）。
-> - **分析单位** 受试者个体脑区激活信号与任务表现对照数据。
+> - **[[Unit of Analysis|分析单位]]** 受试者个体脑区激活信号与任务表现对照数据。
 > - **输出形式** 特定脑区激活图谱及不同年龄组（如成人与儿童）在相同任务中的脑区激活差异比较。
 
 ---
 
-> [!method-position] 认识论与方法定位
+> [!method-position] [[Epistemology|认识论]]与方法定位
 > - **知识观** 以神经生理测量为依据，将血流动力学变化视作脑区神经活动的间接可观测表征。
-> - **研究者角色** 实验室影像采集与任务范式设计者，通过设定标准认知任务对照特定脑区的激活反应。
+> - **研究者角色** 实验室影像采集与任务[[Paradigm|范式]]设计者，通过设定标准认知任务对照特定脑区的激活反应。
 > - **有效性标准** 空间定位精度以及任务激活与认知功能表现的对应一致性。
 > - **不声称回答的问题** fMRI 在确定时间信息方面弱于空间信息，且在现有技术条件下无法直接观测单个神经元放电或课堂自然学习过程（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
 
 > [!method-stack] 方法层级
-> - **研究设计** 任务态神经影像实验设计、跨年龄发育比较设计（如儿童与成人同任务对照）。
+> - **研究设计** 任务态神经影像[[Experimental Research|实验设计]]、跨年龄发育比较设计（如儿童与成人同任务对照）。
 > - **数据收集** 磁共振扫描仪在受试者执行认知任务期间同步采集脑区血流成分变化信号。
 > - **分析方法** 将任务期脑区激活定位至解剖学脑区，并与认知测验表现进行关联比较。
-> - **辅助技术** 可单独使用，或与[[Electroencephalography|脑电图]]（EEG）及正电子发射断层扫描（Positron Emission Tomography, PET）联合使用（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
+> - **辅助技术** 可单独使用，或与[[Electroencephalography|脑电图]]（EEG）及正电子发射断层扫描（Positron Emission Tomography, [[Punctuated Equilibrium Theory|PET]]）联合使用（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
 
 ---
 

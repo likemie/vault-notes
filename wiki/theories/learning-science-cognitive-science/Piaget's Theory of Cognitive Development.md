@@ -9,7 +9,7 @@ aliases:
 summary: "皮亚杰开创的发生认识论与认知发展四阶段建构主义理论体系，揭示感觉运动、前运算、具体运算与形式运算的层级质变机制，现代脑科学研究进一步确立了前额叶皮层发育及执行功能成熟与其高度平行的生物-认知机制。"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 40
+theory_related_count: 42
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Cognitive Shifting]]"
   - "[[Working Memory]]"
+  - "[[Instructional Design]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[AI Agent in Education]]"
   - "[[Synaptogenesis]]"
@@ -47,6 +48,7 @@ related_concepts:
 related_theories:
   - "[[Neo-Piagetian Theories]]"
   - "[[Cognitive Constructivism]]"
+  - "[[Sociocultural Theory]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
@@ -67,7 +69,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-04
-updated: 2026-10-22
+updated: 2026-12-15
 ---
 
 ---
@@ -107,7 +109,7 @@ updated: 2026-10-22
 > [!proposition-chain] 核心命题一｜主客体互动建构机制与同化-顺应平衡化动力学
 > - **前提一** 知识既非外在现实的简单镜像，亦非先天脑结构的单向展开，而是主客体双向相互作用的产物（Piaget, 1952）。
 > - **前提二** 儿童面对外界扰动时产生认知冲突（Cognitive Disequilibrium），通过同化吸纳已知、顺应重塑未知。
-> - **推导** 认知发展具有内在动力，教学设计必须创设适度的认知失衡情境以激发儿童的主动探究。
+> - **推导** 认知发展具有内在动力，[[Instructional Design|教学设计]]必须创设适度的认知失衡情境以激发儿童的主动探究。
 
 > [!proposition-chain] 核心命题二｜不可逆转的四阶段质性跃迁与认知转化临界点
 > - **前提一** 儿童心智发展必须依次跨越四个质性不同的阶段：感觉运动阶段（0–2 岁）、前运算阶段（2–7 岁）、具体运算阶段（7–11 岁）与形式运算阶段（11–16 岁及以上）。
@@ -198,7 +200,7 @@ updated: 2026-10-22
 > [!theory-boundary] 适用边界
 > - **适合解释** 逻辑数学思维演进、物理世界守恒概念形成、空间推理及认知结构的阶段性质变。
 > - **谨慎使用** 跨文化情境下的非西方社会群体，不同文化生态环境会显著改变守恒任务达成的顺序与年龄（Dasen, 1975）。
-> - **不适合解释** 语言与社会文化意义的分布式共建（需结合[[Lev Vygotsky\|维果茨基]]社会文化理论）、情感无意识动机及潜意识直觉。
+> - **不适合解释** 语言与社会文化意义的分布式共建（需结合[[Lev Vygotsky\|维果茨基]][[Sociocultural Theory|社会文化理论]]）、情感无意识动机及潜意识直觉。
 > - **常见误用** 将年龄界限绝对化、僵化绑定；混淆任务对[[Working Memory\|工作记忆]]的瞬时负荷与真实的逻辑能力（Bryant & Trabasso, 1971）；将某一领域的具体运算水平机械推定为全领域通用的整体能力（忽视水平差异现象）。
 
 ---

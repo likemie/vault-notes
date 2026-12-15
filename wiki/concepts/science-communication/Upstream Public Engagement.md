@@ -8,7 +8,7 @@ aliases:
 summary: "指在科学研究与技术开发的早期构思、议程设定、优先序确立以及基金申请阶段，将非专业公众、患者群体及相关社群系统化引入科研全生命周期的前瞻性参与范式，通过平权对话与平权共创共同塑造科技发展轨迹。"
 type: concept
 domain: "science-communication"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Deficit Model of Science Communication]]"
+  - "[[Private Equity]]"
   - "[[Dialogue in Education]]"
   - "[[Scientific Literacy]]"
   - "[[Variable]]"
@@ -47,7 +48,7 @@ related_methods:
 confidence: high
 status: draft
 created: 2026-09-04
-updated: 2026-11-03
+updated: 2026-12-15
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-11-03
 ---
 
 > [!contrast-table] 上游参与、下游科普与传统赤字传播辨析
-> | 维度 | 上游公众参与（Upstream PE） | 下游科学普及（Downstream PE） | 传统赤字灌输（[[Deficit Model of Science Communication\|deficit model]]） |
+> | 维度 | 上游公众参与（Upstream [[Private Equity\|PE]]） | 下游科学普及（Downstream PE） | 传统赤字灌输（[[Deficit Model of Science Communication\|deficit model]]） |
 > |---|---|---|---|
 > | **时间节点** | 选题构思、议程设定、基金申请阶段 | 文章发表、专利获得、成果定型阶段 | 政策或技术遭遇公众反对后的危机公关阶段 |
 > | **互动形态** | 平权双向[[Dialogue in Education\|对话]]、平权共创、圆桌协商 | 双向交流、科学节互动、科普讲座 | 单向线性知识传输、自上而下释疑 |

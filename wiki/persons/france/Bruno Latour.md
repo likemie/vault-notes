@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 34
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 40
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1947"
 died: "2022"
 lifespan: 1947–2022
@@ -33,11 +33,16 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Variable]]"
   - "[[Independent Variable]]"
+  - "[[Champ]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Topological Spatialisation]]"
   - "[[Discourse]]"
+  - "[[Professional Support Staff]]"
+  - "[[Knowledge Production]]"
   - "[[Policy Network]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Latour's Metrology]]"
+  - "[[Scientific Credit]]"
 related_theories:
   - "[[Actor-Network Theory]]"
   - "[[Governing at a Distance]]"
@@ -56,16 +61,17 @@ related_facts:
   - "[[Vergleichsarbeiten]]"
   - "[[Australian Education Research Organisation]]"
 related_arguments:
+  - "[[Argument_Beech_2025_CE]]"
   - "[[Argument_Beech_2015_GSE]]"
   - "[[Argument_Hartong_2018_GSE]]"
   - "[[Argument_Rowe_2022_IJER]]"
   - "[[Argument_Klerides_2023_CE]]"
+  - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_DeJong_2026_SHE]]"
-  - "[[Argument_Beech_2025_CE]]"
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 
 ---
@@ -73,7 +79,7 @@ updated: 2026-12-09
 > [!person-profile] 人物档案
 > - **身份位置** 布鲁诺·拉图尔（Bruno Latour, 1947–2022），法国哲学家、人类学家与科学社会学家，科学技术学（[[Science and Technology Studies|STS]]）领军人物，先后任教于巴黎矿业学院创新社会学中心（CSI）与巴黎政治学院（Sciences Po）。
 > - **核心角色** [[Actor-Network Theory|行动者网络理论]]（ANT）的核心创立者与唯物主义后人类转向的倡导者。他打破自然与社会、主体与客体的二元区隔，提出广义对称性与[[Center of Calculation|计算中心]]理论，并在晚年提出“新地理-社会问题”，直面气候变化、资源开采与无物质极限经济逻辑的生态后果。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 190–191)]]
-> - **代表贡献** 创立[[Actor-Network Theory|行动者网络理论]]、提出装配与广义对称性[[Ontology|本体论]]、界定[[Center of Calculation|计算中心]]与不变移动物（Immutable Mobiles）机制，为比较教育政策拓扑学、[[Data Infrastructure|数据基础设施]]与[[Beyond-Human Spatialities|超越人类空间性]]研究提供核心分析工具。
+> - **代表贡献** 创立[[Actor-Network Theory|行动者网络理论]]、提出装配与广义对称性[[Ontology|本体论]]、界定[[Center of Calculation|计算中心]]与不变移动物（Immutable Mobiles）机制，为比较教育政策拓扑学、[[Data Infrastructure|数据基础设施]]与超越人类空间性研究提供核心分析工具。
 
 > [!citation-card] 拉图尔论非人类行动者的对称能动性
 > 没有非人类客体的参与，人类甚至无法维持一分钟的社会秩序；客体的抗拒、固化与传导是社会权力效果能够持久稳定的物理基础。（Latour, 2004, 引自 [[Argument_Beech_2015_GSE|Beech & Artopoulos, 2015, p. 8]]）
@@ -123,7 +129,7 @@ updated: 2026-12-09
 > > *By acting at a distance on unfamiliar events, places and people, centers of calculation gather inscriptions, combine them and make them legible, enabling a few to dominate the many.* (Latour, 1987)
 
 > [!person-thesis] 主张二｜社会学任务在于追踪正在重新组装社会的异质联结痕迹，并在生态危机中正视新地理-社会实在
-> 拉图尔拒绝以先验的“社会”实体去解释一切，主张社会学的任务是追踪行动者在特定媒介场域之间不断重新[[Assemblage|组装]]社会的痕迹。针对全球气候危机，他进一步指出气候变化独立于人类凝视在现实中发生，提出直面煤炭石油开采对地球、工人与原住民冲击的“新地理-社会问题”，批判依托殖民网络延展的无物质极限经济逻辑——这一逻辑也已渗透至教育技术扩张诉求之中。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 190–191)]]
+> 拉图尔拒绝以先验的“社会”实体去解释一切，主张社会学的任务是追踪行动者在特定媒介[[Champ|场域]]之间不断重新[[Assemblage|组装]]社会的痕迹。针对全球气候危机，他进一步指出气候变化独立于人类凝视在现实中发生，提出直面煤炭石油开采对地球、工人与原住民冲击的“新地理-社会问题”，批判依托殖民网络延展的无物质极限经济逻辑——这一逻辑也已渗透至教育技术扩张诉求之中。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 190–191)]]
 >
 > > [!thesis-quote] 《重新组装社会》（2005）
 > > 社会是由异质的行动者通过联结所产生的效果。社会学的任务是去追踪那些正在重新组装社会的痕迹，有别于用一个叫作“社会”的神秘力量去解释一切。（Latour, 2005, pp. 1–11）
@@ -133,19 +139,19 @@ updated: 2026-12-09
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 重塑了科学技术学（[[Science and Technology Studies|STS]]）、[[Posthumanism|后人类主义]]哲学与地理学，其[[Assemblage|装配理论]]、广义对称性原则与新地理-社会问题成为当代批判社会理论与[[Beyond-Human Spatialities|超越人类空间性]]研究的重要理论资源。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 190–191)]]
+> - **理论路径** 重塑了科学技术学（[[Science and Technology Studies|STS]]）、[[Posthumanism|后人类主义]]哲学与地理学，其[[Assemblage|装配理论]]、广义对称性原则与新地理-社会问题成为当代批判社会理论与超越人类空间性研究的重要理论资源。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 190–191)]]
 > - **方法路径** 开创了追踪异质网络、跟随行动者（Follow the Actors）以及解构技术黑箱（Black-boxing）的[[Qualitative Research|质性研究]]与[[Network Ethnography|网络民族志]]传统。
 > - **教育政策与比较教育路径** 学者借用其“[[Center of Calculation|计算中心]]”与“不变移动物”解构国际组织测评（[[PISA]]）与国家数据监测（[[Vergleichsarbeiten|VERA]]）的[[Governing at a Distance|远处治理]]（[[Argument_Hartong_2018_GSE|Hartong, 2018]]；[[Argument_Klerides_2023_CE|Klerides, 2023]]）；借用其“互客体性”与耐用材料装配解构国家[[Educational Brokerage Agency|证据中介机构]]（[[Argument_Rowe_2022_IJER|Rowe, 2022]]）与数字课堂硬件规制（[[Argument_Beech_2015_GSE|Beech & Artopoulos, 2015]]）。
 > - **跨国／跨领域传播** 思想广泛辐射至建筑学、生态学、法学、人类学与管理学，并在全球学术界引发对非人类能动性的广泛探讨。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 援引拉图尔《行动中的科学》与《法国的巴斯德化》中的[[Latour's Metrology|计量学]]，揭示实验室事实外移依赖外部环境改造与网络纳入，解构循证实践的“应用缺陷”（pp. 497–498）。
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 援引拉图尔《行动中的科学》与《法国的巴斯德化》中的计量学，揭示实验室事实外移依赖外部环境改造与网络纳入，解构循证实践的“应用缺陷”（pp. 497–498）。
 > - [[Argument_Hartong_2018_GSE|Hartong (2018)]] — 结合拉图尔的计算中心与[[Topological Spatialisation|拓扑空间]]理论，分析德国教育质量监测[[Data Infrastructure|数据基础设施]]如何实现跨尺度的远处治理。
 > - [[Argument_Rowe_2022_IJER|Rowe (2022)]] — 借用拉图尔互客体性与耐用材料装配理论，解构澳大利亚国家证据中介（[[Australian Education Research Organisation|AERO]]）背后的非公立权力渗透。
 > - [[Argument_Beech_2015_GSE|Beech and Artopoulos (2015)]] — 运用拉图尔 [[Actor-Network Theory|ANT]] 与非人类能动性概念，剖析阿根廷国家数字化项目中微观硬件对课堂教学秩序的直接建构。
 > - [[Argument_Klerides_2023_CE|Klerides (2023)]] — 追溯比较教育学引入拉图尔 ANT 以解构全球治理中流动[[Discourse|话语]]与远处治理黑箱。
-> - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 运用并拓展拉图尔与伍尔加的[[Cycle of Credit|信用循环]]至大学组织层级，揭示专业支持人员通过资源管理参与知识生产。
-> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 援引拉图尔的广义对称性原则与 2018 年新地理-社会问题，论证比较教育拓展[[Beyond-Human Spatialities|超越人类空间性]]与批判教育技术无物质极限逻辑的必要性（pp. 190–191）。
+> - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 运用并拓展拉图尔与伍尔加的[[Cycle of Credit|信用循环]]至大学组织层级，揭示[[Professional Support Staff|专业支持人员]]通过资源管理参与[[Knowledge Production|知识生产]]。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 援引拉图尔的广义对称性原则与 2018 年新地理-社会问题，论证比较教育拓展超越人类空间性与批判教育技术无物质极限逻辑的必要性（pp. 190–191）。
 
 ---
 
@@ -186,5 +192,5 @@ updated: 2026-12-09
 > | [[Data Infrastructure]] | 概念 | 为数据基础设施的社会-技术装配属性提供核心[[Ontology\|本体论]]工具。 |
 > | [[Actor-Network Theory]] | 理论 | 核心创始人，提出广义对称性与转译社会学。 |
 > | [[Governing at a Distance]] | 理论 | 为远处治理提供不变移动物与计算中心等关键物质技术机制支撑。 |
-> | [[Cycle of Credit]] | 理论 | 与史蒂夫·伍尔加共同提出信用循环模型，刻画科学声誉与物质资源的连续转化机制。 |
+> | [[Cycle of Credit]] | 理论 | 与史蒂夫·伍尔加共同提出信用循环模型，刻画[[Scientific Credit\|科学声誉]]与物质资源的连续转化机制。 |
 > | [[Beyond-Human Spatialities\|超越人类空间性]] | 理论 | 其广义对称性原则与 2018 年新地理-社会问题构成比较教育转向超越人类空间分析的重要理论支柱（[[Argument_Beech_2025_CE\|Beech et al., 2025, pp. 190–191]]）。 |

@@ -11,7 +11,7 @@ subtype: organization
 region: europe
 fact_region: "europe"
 fact_kind: "organization"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Center of Calculation]]"
   - "[[General Purpose Technology]]"
+  - "[[Social Economy]]"
   - "[[New Public Management]]"
   - "[[Early-Career Researchers]]"
   - "[[Public Dynamic Capabilities]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -130,7 +131,7 @@ updated: 2026-11-11
 
 > [!indicators] 影响力维度与指标
 > - **基础前沿突破与大科学极值** 证实标准模型预言的希格斯玻色子；催生 5,154 名物理学家联合署名论著，在《物理评论快报》33 页篇幅中占去 24 页署名与机构名录，刷新人类单篇成果署名人数纪录。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 124–125)]]
-> - **民用[[General Purpose Technology|通用技术]]催化与社会经济外溢** 1989 年诞生于日内瓦园区的万维网彻底重构人类社会信息传播与全球数字经济形态；高精度超导磁体与粒子束控制技术有力支撑全球医学放疗设备制造。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, p. 797)]]
+> - **民用[[General Purpose Technology|通用技术]]催化与[[Social Economy|社会经济]]外溢** 1989 年诞生于日内瓦园区的万维网彻底重构人类社会信息传播与全球数字经济形态；高精度超导磁体与粒子束控制技术有力支撑全球医学放疗设备制造。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, p. 797)]]
 > - **供应链企业能力跨代升级** 计量研究表明，获得 CERN 高技术采购合同的工业企业在研发强度、专利申请率与商业销售额上均获得持续显著增益。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, p. 797)]]
 
 > [!contrast-table] CERN 大科学采购模式与常规政府商业采购对比

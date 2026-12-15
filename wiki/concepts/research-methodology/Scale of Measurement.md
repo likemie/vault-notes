@@ -8,10 +8,10 @@ aliases:
 summary: "量化研究中将理论构念转化为可分析数据的赋值法则与度量层级，涵盖分类量表（名义、顺序）与连续量表（等距、比率），其心理计量属性与量程灵敏度直接决定了统计模型推断效度与因果评价公信力。"
 type: concept
 domain: "research-methodology"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 27
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - subject/research-methodology
   - paradigm/positivist
@@ -23,14 +23,23 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Developer-Made Measures]]"
   - "[[Floor and Ceiling Effects]]"
+  - "[[Dependent Variable]]"
+  - "[[Independent Variable]]"
+  - "[[Causality]]"
+  - "[[Student Attitude]]"
   - "[[Construct Validity]]"
   - "[[Predictive Validity]]"
+  - "[[Academic Achievement]]"
+  - "[[External Validity]]"
 related_theories: []
 related_methods:
   - "[[Quantitative Research]]"
   - "[[Effect Size]]"
   - "[[Chi-Squared Test]]"
   - "[[Analysis of Variance]]"
+  - "[[Likert Scale]]"
+  - "[[Item Response Theory]]"
+  - "[[Randomised Controlled Trials]]"
 related_instruments: []
 related_persons:
   - "[[John W. Creswell]]"
@@ -45,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -100,11 +109,11 @@ updated: 2026-12-07
 > **尺度层级与参数/非参数检验的对应法则** 测量尺度在数学上拥有的信息量决定了数据分析的统计合法性边界。
 
 > [!claim] [[John W. Creswell|Creswell, J. W.]] & [[J. David Creswell|Creswell, J. D.]]
-> **统计模型与尺度匹配原则** 量化研究者在选择假设检验方法时必须严格受制于因变量与自变量的测量尺度属性。名义尺度与顺序尺度数据由于缺乏相等的测量间距，原则上采用非参数统计方法（如[[Chi-Squared Test|卡方检验]]、秩和检验）；等距尺度与比率尺度数据具有相等的度量间距，在满足分布假定下支持均值、标准差计算及参数检验（如 $t$ 检验、[[Analysis of Variance|方差分析]]、多元线性回归）。量表类型的混淆与误判将直接破坏统计推论的有效性。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, p. 56)]]
+> **统计模型与尺度匹配原则** 量化研究者在选择假设检验方法时必须严格受制于[[Dependent Variable|因变量]]与[[Independent Variable|自变量]]的测量尺度属性。名义尺度与顺序尺度数据由于缺乏相等的测量间距，原则上采用非参数统计方法（如[[Chi-Squared Test|卡方检验]]、秩和检验）；等距尺度与比率尺度数据具有相等的度量间距，在满足分布假定下支持均值、标准差计算及参数检验（如 $t$ 检验、[[Analysis of Variance|方差分析]]、多元线性回归）。量表类型的混淆与误判将直接破坏统计推论的有效性。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, p. 56)]]
 
 ---
 
-> [!concept-proposition] 命题二｜终结性测量尺度的独立性与常模代表性决定了实验因果推断的外部推广效度
+> [!concept-proposition] 命题二｜终结性测量尺度的独立性与常模代表性决定了实验[[Causality|因果推断]]的外部推广效度
 > **开发者自编特异性与国家普查常模标尺的张力** 测量尺度是干预开发者量身定制还是依托国家常模，直接决定了效应量的真实含金量。
 
 > [!claim] Edovald, T. & Nevill, C.
@@ -138,13 +147,13 @@ updated: 2026-12-07
 
 > [!debates|notitle] 学术争议
 >
-> > [!axis] 李克特量表的顺序性 vs 等距连续性假定
-> > 争论聚焦于心理与态度测量中广泛使用的五点或七点李克特量表，究竟应严格按顺序尺度处理，还是可直接按等距连续尺度处理。
+> > [!axis] [[Likert Scale|李克特量表]]的顺序性 vs 等距连续性假定
+> > 争论聚焦于心理与[[Student Attitude|态度]]测量中广泛使用的五点或七点李克特量表，究竟应严格按顺序尺度处理，还是可直接按等距连续尺度处理。
 > > - **严格顺序派** 强调受试者主观感知的等级跨度属于非均等物理间距，缺乏严格等距性，强行求均值或应用线性回归破坏了统计数学假定。
 > > - **实用连续派** 实证模拟表明，当多题项合成总分且数据接近正态分布时，将其作为连续等距变量处理带来的统计推断误差极小，具有极高的实操便利性。
 
 > [!warning|limits] 适用局限
-> 测量尺度属性取决于潜在心理构念的理论假定与题项赋分法则；若将本质上属于非等距的李克特顺序选项机械视为完美等距连续变量，在缺乏测验常模校准或项目反应理论验证的情形下强套高阶线性计量模型，可能导致效应量估计偏误。
+> 测量尺度属性取决于潜在心理构念的理论假定与题项赋分法则；若将本质上属于非等距的李克特顺序选项机械视为完美等距连续变量，在缺乏测验常模校准或[[Item Response Theory|项目反应理论]]验证的情形下强套高阶线性计量模型，可能导致效应量估计偏误。
 
 ---
 
@@ -155,12 +164,12 @@ updated: 2026-12-07
 > | [[Variable]] | 概念 | 变量必须依托具体的测量尺度才能完成数值赋予与统计运算。 |
 > | [[Construct]] | 概念 | 测量尺度旨在准确量化和呈现的潜在理论实体。 |
 > | [[Construct Validity]] | 概念 | 评估测量尺度是否真正测量了目标理论构念的核心效度维度。 |
-> | [[Predictive Validity]] | 概念 | 检验测量尺度能否准确预测个体未来长期学业表现的关键效度指标。 |
+> | [[Predictive Validity]] | 概念 | 检验测量尺度能否准确预测个体未来长期[[Academic Achievement\|学业表现]]的关键效度指标。 |
 > | [[Floor and Ceiling Effects]] | 概念 | 测量尺度有效量程受限时导致因果推断失真的典型心理计量现象。 |
 > | [[Operationalization]] | 方法 | 将抽象理论构念映射到特定测量尺度的具体方法学步骤。 |
 > | [[Quantitative Research]] | 方法 | 测量尺度作为量化数据生成与统计分析的基石技术载体。 |
 > | [[Education Endowment Foundation]] | 事实 | 制定测验选用指南、强制测量尺度锚定国家统考的循证中介机构。 |
-> | [[National Pupil Database]] | 事实 | 为教育试验提供高外部效度、连续客观测量尺度的国家普查数据库。 |
+> | [[National Pupil Database]] | 事实 | 为教育试验提供高[[External Validity\|外部效度]]、连续客观测量尺度的国家普查数据库。 |
 > | [[SPECTRUM]] | 事实 | EEF 建立的评估与准入非认知测量尺度标准化的国家级工具库。 |
 > | [[John W. Creswell]] | 人物 | 系统阐述四类测量尺度及其对统计模型约束的方法学者。 |
 
@@ -168,4 +177,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022, p. 56)]] — 系统阐述名义、顺序、等距与比率四类测量尺度的定义、反应选项设计及其对统计分析模型选择的约束。
-> - [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021, p. 54)]] — 详述终结性测量尺度的心理计量属性对 RCT 因果效度的决定性影响，系统批判自编测验虚高与商业测验量程截断。
+> - [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021, p. 54)]] — 详述终结性测量尺度的心理计量属性对 [[Randomised Controlled Trials|RCT]] 因果效度的决定性影响，系统批判自编测验虚高与商业测验量程截断。

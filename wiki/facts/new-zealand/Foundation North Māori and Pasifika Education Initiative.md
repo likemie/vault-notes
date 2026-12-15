@@ -12,7 +12,7 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 17
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Return on Investment]]"
   - "[[Academic Achievement]]"
   - "[[Policy Network]]"
+  - "[[Cultural Dissonance]]"
   - "[[Performance Indicators]]"
   - "[[Alienation]]"
   - "[[Paradigm]]"
@@ -43,6 +44,7 @@ related_methods: []
 related_persons: []
 related_facts:
   - "[[Foundation North]]"
+  - "[[Gymnasium]]"
   - "[[Achieve]]"
   - "[[Tomorrow's Schools Reforms]]"
 related_arguments:
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ---
@@ -70,7 +72,7 @@ updated: 2026-11-15
 > 该倡议预设了一套典型的风险投资逻辑假说：通过将大额长期资本（2,000 万新西兰元）集中投放于少数精选项目，深度派驻外部管理咨询团队开展能力建设，并强制建立基于严密因果逻辑的“[[Theory of Change|变革理论]]”（Theory of Change）量规与阶梯式里程碑考核，即可有效破解弱势教育瓶颈并实现高额的社会效益回报。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 61–64)]]
 
 > [!policy-design] 方案设计
-> - **项目目标** 显著提升毛利与太平洋岛民青少年的读写算术基准达标率、高级中学国家证书（NCEA）通过率及大学入学率，培育可持续运作的社区教育创新模式。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. xiii)]]
+> - **项目目标** 显著提升毛利与太平洋岛民青少年的读写算术基准达标率、[[Gymnasium|高级中学]]国家证书（NCEA）通过率及大学入学率，培育可持续运作的社区教育创新模式。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. xiii)]]
 > - **两阶段项目遴选机制** 
 >   - **第一阶段（社区提案驱动）** 面向社会公开发起提案竞争，从收到的 82 份社区初步意向书中严格筛选出 7 个重点支持项目（包括 Manaiakalani 数字化学习网络、Starpath 大学升学路径倡议等）。
 >   - **第二阶段（信托网络定向识别）** 由基金会高层直接动用自身社会与[[Policy Network|政策网络]]，绕过公开招募，定向识别并追加资助另外 4 个既有成熟项目。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. xiii)]]
@@ -88,7 +90,7 @@ updated: 2026-11-15
 > - **2006–2008 — 战略酝酿与模式转型期** 北部基金会高层确立从传统被动救济向主动战略投资转型，引入华尔街与伦敦金融城的风险投资治理规则，研制 2,000 万新西兰元专项教育基金投放纲要。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. xii)]]
 > - **2009–2010 — 第一阶段自下而上招募与试点启动** 面向奥克兰与北地发布招标公告，收到 82 份社区提案；经外部专家与信托委员会多轮尽职调查与严苛答辩，最终选定 7 个先导项目启动第一轮资助。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. xiii)]]
 > - **2011–2013 — 第二阶段网络指定与高介入管控加剧** 基金会通过既有精英网络定向吸纳 4 个成熟教育项目；在此期间，基金会强化自上而下的量规审计，强制推行[[Theory of Change|变革理论模型]]，外部咨询团队深度进驻一线，引发社区学校普遍的抵触与文化排异。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 62–64)]]
-> - **2014–2015 — 终期收官、组织衍生与治理反思** 2014 年设立新西兰社会影响力中心；2015 年评选出最后一个面向毛利年轻女性的领导力发展资助项目；学术界与审计机构展开独立复盘，揭示出外部强加量规导致的文化失调与公益资本沉淀问题。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. xiii, 76–80)]]
+> - **2014–2015 — 终期收官、组织衍生与治理反思** 2014 年设立新西兰社会影响力中心；2015 年评选出最后一个面向毛利年轻女性的领导力发展资助项目；学术界与审计机构展开独立复盘，揭示出外部强加量规导致的[[Cultural Dissonance|文化失调]]与公益资本沉淀问题。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. xiii, 76–80)]]
 
 ---
 

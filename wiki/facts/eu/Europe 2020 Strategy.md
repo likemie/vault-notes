@@ -11,7 +11,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 23
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Social Impact Investing]]"
   - "[[Selectivity]]"
 related_theories:
+  - "[[Multi-Level Governance]]"
   - "[[Theory of Change]]"
 related_methods: []
 related_persons: []
@@ -54,7 +55,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-13
-updated: 2026-10-26
+updated: 2026-12-15
 ---
 
 > [!info] 背景
@@ -96,7 +97,7 @@ Europe 2020 的核心治理机制是 [[Performance Indicators]]。EUROSTAT 通�
 > - 2020 年：十年战略到期
 
 > [!example] 实施情况
-> Europe 2020 的实施通过多层治理架构运作([[Argument_Rambla_2022_Springer\|Rambla, 2022, p.168–172]])：
+> Europe 2020 的实施通过[[Multi-Level Governance|多层治理架构]]运作([[Argument_Rambla_2022_Springer\|Rambla, 2022, p.168–172]])：
 >
 > - **顶层设计** [[EU|欧盟]]委员会和欧盟理事会发布建议书和战略通讯，设定总体目标和基准
 > - **监测与排名** EUROSTAT 通过 NUTS2 区域指标体系监测各成员国和区域的进展，发布可比较的排名

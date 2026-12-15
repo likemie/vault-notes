@@ -7,9 +7,9 @@ summary: "以单个或少数个案为分析单位深入追踪过程、情境和�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 129
-method_related_level: 12
-method_related_stars: "💎💎💎💎"
+method_related_count: 136
+method_related_level: 13
+method_related_stars: "💎💎💎💎⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -61,6 +61,8 @@ related_concepts:
   - "[[Scientific Creativity]]"
   - "[[Social Innovation Ecosystem]]"
   - "[[Paradigm]]"
+  - "[[Satellite College]]"
+  - "[[Third Culture Kids]]"
 related_theories:
   - "[[Phenomenology]]"
   - "[[Knowledge Building Theory]]"
@@ -137,6 +139,9 @@ related_arguments:
   - "[[Argument_Handley_2021_JFDL]]"
   - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 related_facts:
   - "[[Soochow University in Laos]]"
   - "[[Xiamen University Malaysia]]"
@@ -152,6 +157,8 @@ related_facts:
   - "[[Asian Universities Alliance]]"
   - "[[Swedish Schools Inspectorate]]"
   - "[[European Education]]"
+  - "[[The Avenues World School]]"
+  - "[[GEMS Education]]"
 related_instruments: []
 confidence: high
 status: draft
@@ -282,5 +289,5 @@ updated: 2026-12-15
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 确立扎根具体情境的累积性个案研究是检验大样本统计概率假说的终极试金石，打破个案研究仅作为宏观科学研究前置预备阶段的从属地位（p. 46）。
 > - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 回溯以[[John Hattie|哈蒂]]四项学校可控领域为编码框架开展特许中学质性单案例研究（Hasting & Handley, 2019）的设计迭代与研究者角色反思。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 以 EEF 工具包“体育参与”条目为案例，从顶层进步月数逆向追踪至技术附录、三篇[[Meta-analysis|元分析]]及原始报告以核查证据失真（pp. 120–122）。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以巴西圣保罗 Avenues 世界学校、[[GEMS Education|GEMS 教育]]与英国海外[[Satellite College|卫星学院]]等为多案例，剖析需求端资本积累与供给侧金融化扩张（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 93–94]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 100–112]]）。
-> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 选取澳大利亚与印度洋岛国两所 IB 学校开展双个案质性研究，结合问卷、反思日志与访谈对比两位第三文化孩子的认同建构。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以巴西圣保罗 [[The Avenues World School|Avenues 世界学校]]、[[GEMS Education|GEMS]] 教育与英国海外[[Satellite College|卫星学院]]等为多案例，剖析需求端资本积累与供给侧金融化扩张（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 93–94]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 100–112]]）。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 选取澳大利亚与印度洋岛国两所 IB 学校开展双个案质性研究，结合问卷、反思日志与访谈对比两位[[Third Culture Kids|第三文化孩子]]的认同建构。

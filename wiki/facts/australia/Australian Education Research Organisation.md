@@ -9,10 +9,10 @@ subtype: organization
 region: australia
 fact_region: "australia"
 fact_kind: "organization"
-fact_related_count: 48
-fact_related_level: 4
-fact_related_stars: "💎⭐"
-fact_related_color: "#dcfce7"
+fact_related_count: 50
+fact_related_level: 5
+fact_related_stars: "💎⭐⭐"
+fact_related_color: "#fecdd3"
 issuing_organization: "Australian Education Research Organisation"
 org_type: "国家教育证据中介机构 / 担保有限公司"
 headquarters: "墨尔本，澳大利亚"
@@ -56,6 +56,8 @@ related_persons:
   - "[[Sir Kevan Collins]]"
 related_facts:
   - "[[Social Ventures Australia]]"
+  - "[[Independent Schools Initiative]]"
+  - "[[McKinsey & Company]]"
   - "[[Education Endowment Foundation]]"
   - "[[Evidence for Learning]]"
   - "[[EEF Teaching and Learning Toolkit]]"
@@ -81,7 +83,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -91,14 +93,14 @@ updated: 2026-11-11
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2021年依据联邦法律正式注册成立，旨在响应跨国什么是有效（what works）循证改革诉求，其实质创生是[[Venture Philanthropy\|风险慈善]]机构[[Social Ventures Australia\|澳大利亚社会创投]]（SVA）历经十年[[Policy Network\|政策网络]]游说的落地产物。([[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 2–5]])
-> - **总部地点 / 业务辐射** 总部位于澳大利亚墨尔本，业务覆盖全澳六个州与两个领地的公立学校系统、天主教学校系统、独立学校部门及早期幼儿教育领域。
+> - **总部地点 / 业务辐射** 总部位于澳大利亚墨尔本，业务覆盖全澳六个州与两个领地的公立学校系统、天主教学校系统、[[Independent Schools Initiative|独立学校]]部门及早期幼儿教育领域。
 > - **法人属性与经费基础** 依据《2001年公司法》注册为担保有限公司（company limited by guarantee）；联邦政府与各州/领地政府依据《全国学校改革协议》联合注资 5000 万澳元初始预算（联邦出资 2500 万，各州与领地共同出资 2500 万）。([[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 3, 5]])
 > - **核心宗旨与法定职责** 宣称致力于生产、传播高质量证据并加速其在课堂与政策中的应用；依据《2020年公共治理、绩效与问责规则》修正案，其法定职责被明确确立为通过“与政府、学校、早期教育部门、高教科研部门及慈善组织开展合作”来制定国家研究议程。([[Argument_Rowe_2022_IJER\|Rowe, 2022, p. 5]])
 
 ---
 
 > [!dev-timeline] 组织发展历程
-> - **2002–2013 — [[Venture Philanthropy\|创投慈善]]萌芽与企业慈善立法期** 麦肯锡公司合伙人发起设立[[Social Ventures Australia\|澳大利亚社会创投]]（SVA），在企业慈善税收激励与公司法改革支持下将风投资本纪律引入社会公益领域。([[Argument_Rowe_2022_IJER\|Rowe, 2022, p. 3]])
+> - **2002–2013 — [[Venture Philanthropy\|创投慈善]]萌芽与企业慈善立法期** [[McKinsey & Company|麦肯锡公司]]合伙人发起设立[[Social Ventures Australia\|澳大利亚社会创投]]（SVA），在企业慈善税收激励与公司法改革支持下将风投资本纪律引入社会公益领域。([[Argument_Rowe_2022_IJER\|Rowe, 2022, p. 3]])
 > - **2014–2016 — 试验原型探索与政府调查游说期** SVA 联合英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）及澳大利亚联邦银行设立[[Evidence for Learning\|证据学习中心]]（Evidence for Learning, E4L），本土化《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》；2016 年 SVA 董事 Richard Spencer 出任生产力委员会专员，促使委员会官方报告正式建议效仿英国 EEF 设立国家级独立证据机构。([[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 6–7]])
 > - **2017–2020 — [[Gonski 2.0]] 审查与行政法特许合作期** SVA 子公司前董事长[[David Gonski\|戴维·冈斯基]]（David Gonski）牵头《卓越学校教育审查》，其第 23 条建议正式提出设立国家独立证据机构；《全国学校改革协议》承诺联合出资 5000 万澳元；2020 年联邦政府修订规则，以行政立法特许 AERO 与慈善组织开展深度合作。([[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 5, 8]])
 > - **2021–至今 — 公司法注册设立与高利害问责扩张期** 2021 年正式注册为担保有限公司；SVA 十年游说达成“终局”目标；委托[[Centre for Evidence and Implementation\|证据与实施中心]]（CEI）开展全国学校证据采纳桌面审查；2023 年首席执行官 Jenny Donovan 成为教师教育专家小组（Teacher Education Expert Panel, TEEP）成员，推动 AERO 起草的未发表[[Research Synthesis|证据综合]]报告成为全国[[Initial Teacher Training\|初始教师教育]]（Initial Teacher Education, ITE）核心课程大纲与惩罚性问责的直接依据。([[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, p. 64]]; [[Argument_Rowe_2022_IJER\|Rowe, 2022, p. 9]]; [[Argument_Rowe_2023_ECNUROE\|Rowe, 2023, p. 530]]; [[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 8]])

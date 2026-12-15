@@ -10,7 +10,7 @@ title: "Argument_Skourdoumbis_2024_AER"
 argument_key: "Argument_Skourdoumbis_2024_AER"
 argument_display_title: "A critique of 'Strong Beginnings' initial teacher education reforms: mandating neuroscience as core curriculum within the 'what works' movement"
 argument_kind: "journal-article"
-argument_related_count: 62
+argument_related_count: 63
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -62,6 +62,7 @@ related_concepts:
   - "[[Tacit Knowledge]]"
 related_theories:
   - "[[Bacchi's WPR Approach]]"
+  - "[[Sociocultural Theory]]"
   - "[[Cognitive Load Theory]]"
 related_methods:
   - "[[Analytic Framework]]"
@@ -97,7 +98,7 @@ part_of: ''
 related_instruments: []
 status: draft
 created: 2026-06-06
-updated: 2026-12-14
+updated: 2026-12-15
 year: 2024
 doi: ""
 citation_aliases:
@@ -205,7 +206,7 @@ citation_aliases:
 > 优先改革1强制将“大脑与学习”（脑科学）列为核心课程，预设该学说是客观、[[Value Neutrality\|价值中立]]且能解决教育痛点的“银弹”。然而，这种脑[[Scientific Reasoning|科学推理]]不仅完全排斥了社会文化与情境维度的教学法，而且极度简化了学习过程，直接违背了国际政策组织（如[[OECD\|经济合作与发展组织]]，Organisation for Economic Co-operation and Development, OECD）对脑科学过度科学化及被滥用风险的历史警示。
 
 > [!critique-logic] 生物学[[Determinism\|决定论]]与国际组织预警的冲突
-> - **教育的社会性丧失** 脑科学将复杂的、情境化的学习活动约化为脑部神经元的信息处理过程，完全忽视了 [[Lev Vygotsky\|维果茨基]] 社会文化理论所强调的关系和情境维度。Rose and Rose (1976) 批判指出，脑科学不能被用来消解社会学，两者应当是辩证的互动。
+> - **教育的社会性丧失** 脑科学将复杂的、情境化的学习活动约化为脑部神经元的信息处理过程，完全忽视了 [[Lev Vygotsky\|维果茨基]] [[Sociocultural Theory|社会文化理论]]所强调的关系和情境维度。Rose and Rose (1976) 批判指出，脑科学不能被用来消解社会学，两者应当是辩证的互动。
 > - **排他性教学法指引** 附录D强制要求掌握新手/专家脑差异、生物初级/次级知识特征，并明确反对[[Learner Autonomy\|自主学习]]与[[Inquiry-Based Learning\|探究式学习]]，导致教学法走向单一化。
 > - **背离 OECD 预警历史**
 >   - **OECD (2002)** 指出，神经科学存在“创建一个过度科学化和高度顺从的教育体系的风险”。

@@ -7,7 +7,7 @@ title: "Argument_Creswell_2022_SAGE"
 argument_key: "Argument_Creswell_2022_SAGE"
 argument_display_title: "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches"
 argument_kind: "book"
-argument_related_count: 205
+argument_related_count: 206
 argument_related_level: 20
 argument_related_stars: "💎💎💎💎💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -134,6 +134,7 @@ related_theories:
   - "[[Attribution Theory]]"
   - "[[Social Learning Theory]]"
   - "[[Queer Theory]]"
+  - "[[Sociocultural Theory]]"
 related_methods:
   - "[[Mixed Methods Research]]"
   - "[[Qualitative Research]]"
@@ -235,7 +236,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-30
-updated: 2026-12-10
+updated: 2026-12-15
 year: 2022
 doi: ""
 citation_aliases:
@@ -661,7 +662,7 @@ citation_aliases:
 - **种族化[[Discourse|话语]]（Racialized discourses）** 提出谁控制[[Knowledge Production|知识生产]]的问题，尤其关注有色人种群体(Ladson-Billings, 2000)
 - **批判理论视角（Critical theory perspectives）** 赋权人类超越种族、阶级和性别约束(Fay, 1987)
 - **[[Queer Theory|酷儿理论]]（Queer theory）** 聚焦 LGBTQ2A+ 个体身份，反对客体化(Gamson, 2000)
-- **残障探究（Disability inquiry）** 从社会文化视角理解残障人群(Mertens, 2009)
+- **残障探究（Disability inquiry）** 从[[Sociocultural Theory|社会文化视角]]理解残障人群(Mertens, 2009)
 
 Rossman and Rallis (2012) 将批判和后现代视角概括为四个相互关联的主张：研究本质上涉及权力问题；研究报告由具有种族、性别、阶级和政治取向的个体所撰写；种族、阶级和性别（以及性取向、身体状况、第一语言等）对理解经验至关重要；传统研究历史上压制了受压迫和边缘化群体的声音(p.91)。
 

@@ -7,7 +7,7 @@ aliases:
 summary: "知识的创造、建构与合法化过程。在宏观治理与地缘场域揭示资本偏向、跨国指标自指性、国家教育督导对单一范式知识的行政建构与清洗，以及大国脱钩对知识策源地地位的冲击；在微观教学场域指向学习者在协商共同体中依托证据协调自主生成新知并内化审议价值。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 180
+related_count: 183
 related_level: 18
 related_stars: "💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -110,6 +110,8 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Neoliberalism]]"
+  - "[[Global Evidence-Based Educational Governance]]"
+  - "[[Local Knowledge in Evidence-Based Policy]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Pool of Knowledge]]"
@@ -208,10 +210,11 @@ related_arguments:
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Hao_2026_Nature]]"
   - "[[Argument_Dang_2017_ORE]]"
+  - "[[Argument_Wu_2026_ICE]]"
 confidence: high
 status: active
 created: 2026-05-10
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -571,4 +574,4 @@ updated: 2026-12-13
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 普查全球 103 国 654 个研究利用平台，揭示传统国际援助偏向北方短期项目对南方本土知识生产的割裂，阐明全球集中生产与本土规划实施之间双重反馈回路断裂的制度根源（pp. 14, 27, 46）。
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — [[Systematic Review|系统综述]] 54 篇实证文献并整合制度理论与信用循环，探讨高校专业支持人员如何间接塑形科研条件与直接促成知识趋同。
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 揭示大学专业支持人员通过调控资源转化并嵌入信用循环机制，在四个维度上直接推动学术知识生产与跨学科整合（pp. 1244–1250）。
-> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 剖析全球循证教育治理中技术化证据生产对地方知识的边缘化，以及跨国出版企业主导教育知识商品化的交换逻辑。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 剖析[[Global Evidence-Based Educational Governance|全球循证教育治理]]中技术化证据生产对[[Local Knowledge in Evidence-Based Policy|地方知识]]的边缘化，以及跨国出版企业主导教育知识商品化的交换逻辑。

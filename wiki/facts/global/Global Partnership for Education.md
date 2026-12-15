@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Knowledge Production]]"
   - "[[Paradigm]]"
+  - "[[Social Economy]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-02
+updated: 2026-12-15
 ---
 
 ---
@@ -113,7 +114,7 @@ updated: 2026-11-02
 > - **政策与制度渗透** 通过地方教育集团（LEG）与年度联合部门审查（JSR），深度介入发展中国家国家教育部门规划（ESP）的起草与财政预算分配。
 
 > [!finding-cards] 关键成效与辐射影响
-> - **确立区域化同侪经验汲取新[[Paradigm|范式]]** 与[[OECD|经合组织]]偏好外向型跨国比照、[[World Bank|世界银行]]偏好自指性最佳实践库截然不同，GPE 依托 KIX 枢纽探索出一条在相似社会经济发展水平国家间开展“区域同侪互学”（Regional Peer Exchange）的[[Policy Brokerage|政策中介]]新模式。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
+> - **确立区域化同侪经验汲取新[[Paradigm|范式]]** 与[[OECD|经合组织]]偏好外向型跨国比照、[[World Bank|世界银行]]偏好自指性最佳实践库截然不同，GPE 依托 KIX 枢纽探索出一条在相似[[Social Economy|社会经济]]发展水平国家间开展“区域同侪互学”（Regional Peer Exchange）的[[Policy Brokerage|政策中介]]新模式。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
 > - **深度重构全球南方国家教育行政生态** 通过地方教育集团（LEG）与联合部门审查（JSR），GPE 将中介触角直接嵌入到数十个[[Development Education|发展中国家教育]]部的日常行政流程中，实质性主导了借款国国家教育战略的编制与资源配置。
 > - **填补脆弱情境教育公共财政缺口** 在撒哈拉以南非洲与南亚等极端缺乏财政资源的地区，GPE 赠款成为维系公立小学运转与师资薪酬底线的重要生命线。
 

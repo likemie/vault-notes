@@ -9,7 +9,7 @@ aliases:
 summary: "由维果茨基提出的心智发展与教学核心构念，指个体独立解决问题的实际水平与在他人指导或协作下的潜在水平之间的动态差距。现代教育理论已将其从儿童认知与自适应智能体脚手架，进一步拓展至基于课堂观察诊断的教师专业发展与循证辅导。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 57
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -59,6 +59,7 @@ related_concepts:
 related_theories:
   - "[[Cognitive Load Theory]]"
   - "[[Piaget's Theory of Cognitive Development]]"
+  - "[[Sociocultural Theory]]"
 related_methods:
   - "[[Classroom Observation]]"
   - "[[Meta-analysis]]"
@@ -86,7 +87,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-25
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 ## 定义
@@ -315,7 +316,7 @@ ZPD [[Construct|构念]]不仅支配儿童认知成长，同样统治着成年�
 > - [[Argument_Liu_2026_CHBR|Liu et al. (2026)]] — 将 AI [[AI Agent in Education|智能体]][[Operationalization|操作化]]为基础教育学生的外部[[Scaffolding|认知脚手架]]，论证其在最近发展区内自适应微提示对[[Procedural Skill|程序技能]]与[[Higher-Order Thinking Skills|高阶思维]]的赋能机制（pp. 2, 9–10）。
 > - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — 全球[[Classroom Observation|课堂观察]]手册 Teach，依托微观行为协议为在职教师绘制实践画像，通过配套 Coach 规程在教师最近发展区内实施一对一针对性辅导。
 > - [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] — 阐述导师在[[Apprenticeship|学徒制]]与认知脚手架中如何在最近发展区内示范专家思维、提供反思线索以促进[[Critical Thinking|批判性思维]]（pp. 287–288）。
-> - [[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]] — 梳理[[Lev Vygotsky|维果茨基]]社会文化理论在中西教育比较中的发展，阐述 ZPD 与社会互动育人机制（p. 590）。
+> - [[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]] — 梳理[[Lev Vygotsky|维果茨基]][[Sociocultural Theory|社会文化理论]]在中西教育比较中的发展，阐述 ZPD 与社会互动育人机制（p. 590）。
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 探讨文化信念与社会化中照料者在儿童 ZPD 中提供的认知引导与心智塑造（p. 198）。
 > - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 运用维果茨基科学概念与自发概念理论及 ZPD 阐述强[[Powerful Knowledge|有力知识]]的课程转化（p. 4）。
 

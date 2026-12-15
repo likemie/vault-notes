@@ -10,7 +10,7 @@ title: "Argument_Pellegrini_2021_ECNUROE"
 argument_key: "Argument_Pellegrini_2021_ECNUROE"
 argument_display_title: "Evidence-based policies in education: Initiatives and challenges in Europe"
 argument_kind: "journal-article"
-argument_related_count: 41
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Knowledge Mediation]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Reusability Paradox]]"
+  - "[[Student Attitude]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Discourse]]"
   - "[[External Validity]]"
@@ -49,9 +50,11 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
 related_persons: []
 related_facts:
+  - "[[European Education]]"
   - "[[EU Evidence-Informed Education Policy Initiatives]]"
   - "[[Every Student Succeeds Act]]"
   - "[[EU]]"
+  - "[[Council of Europe]]"
   - "[[Eurydice]]"
   - "[[Azione LIM]]"
   - "[[Education and Training 2020]]"
@@ -75,7 +78,7 @@ sources:
 part_of: ''
 status: draft
 created: 2026-05-23
-updated: 2026-10-30
+updated: 2026-12-15
 year: 2021
 doi: ""
 citation_aliases:
@@ -83,7 +86,7 @@ citation_aliases:
   - "Pellegrini and Vivanet (2021)"
 ---
 > [!info] [[Research Question\|研究问题]]
-> 欧洲教育政策中，[[Research Utilization\|证据使用]]已经被 [[EU Evidence-Informed Education Policy Initiatives\|欧盟证据知情教育政策倡议]] 持续鼓励，但这种鼓励到底发展到什么程度？哪些 证据中介组织 承担证据生产和传播功能？为什么在美国 [[Every Student Succeeds Act\|ESSA]] 式[[Evidence Standards\|证据标准]] 已经制度化之后，欧洲仍难以形成系统的 [[Evidence-Based Reform\|证据本位改革]]？
+> [[European Education|欧洲教育]]政策中，[[Research Utilization\|证据使用]]已经被 [[EU Evidence-Informed Education Policy Initiatives\|欧盟证据知情教育政策倡议]] 持续鼓励，但这种鼓励到底发展到什么程度？哪些 证据中介组织 承担证据生产和传播功能？为什么在美国 [[Every Student Succeeds Act\|ESSA]] 式[[Evidence Standards\|证据标准]] 已经制度化之后，欧洲仍难以形成系统的 [[Evidence-Based Reform\|证据本位改革]]？
 
 这篇文章要解释的核心张力是：[[EU|欧盟]]政策倡议 已经把证据知情政策和实践列为教育治理方向，但欧洲教育系统的多国、多语言、多课程结构，使“有证据的项目”很难直接变成可复制、可采购、可评估的欧洲共同方案。
 
@@ -94,7 +97,7 @@ citation_aliases:
 
 > [!info] 研究方法
 > - 方法：政策文件分析与[[Literature Review\|文献综述]]。
-> - 数据来源：欧洲委员会、[[Eurydice]] et al.官方文件，以及[[Evidence-Based Education\|证据本位教育]]领域关于政策、实践和[[Evidence Culture|证据文化]]的[[Document|文献]]。
+> - 数据来源：[[Council of Europe|欧洲委员会]]、[[Eurydice]] et al.官方文件，以及[[Evidence-Based Education\|证据本位教育]]领域关于政策、实践和[[Evidence Culture|证据文化]]的[[Document|文献]]。
 > - 分析对象：[[EU|欧盟]]和 Eurydice 网络成员国中促进[[Research Utilization\|证据使用]]的政策措施、证据生产与传播组织，以及欧洲发展证据知情教育政策面临的主要挑战。
 
 > [!example] 核心论证
@@ -133,7 +136,7 @@ citation_aliases:
 
 ### 第五步：关键能力改革放大了证据本位政策的难度
 
-12. 欧洲课程从 2000 年代初逐步转向能力本位模式。[[EU Key Competences for Lifelong Learning]] 把能力定义为知识、技能和态度的动态组合，并列出八项[[21st Century Skills and Competencies Discourse|关键能力]]。
+12. 欧洲课程从 2000 年代初逐步转向能力本位模式。[[EU Key Competences for Lifelong Learning]] 把能力定义为知识、技能和[[Student Attitude|态度]]的动态组合，并列出八项[[21st Century Skills and Competencies Discourse|关键能力]]。
 13. 基础读写知识和技能已有较成熟的评估和项目证据，但“积极的读写态度”“批判性和建设性对话倾向”“语言的社会责任使用”等多维能力更难设计干预和评估效果。
 14. 因此，[[Evidence-Based Reform|证据本位改革]] 若要进入欧洲能力本位课程，就必须同时解决课程目标重写、目标指标化、有效评价工具、教师培训和多语言资源共享问题。
 

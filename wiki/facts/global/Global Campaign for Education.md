@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 21
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -25,6 +25,7 @@ tags:
   - theme/civil-society
 related_concepts:
   - "[[International Education]]"
+  - "[[Global Education]]"
   - "[[Quality Education]]"
   - "[[Structural Adjustment Programs]]"
 related_theories: []
@@ -41,6 +42,7 @@ related_facts:
   - "[[Education for All]]"
   - "[[UN Sustainable Development Goals]]"
   - "[[Achieve]]"
+  - "[[AIMS Programme]]"
   - "[[International Monetary Fund]]"
   - "[[UNESCO Institute for Statistics]]"
   - "[[INEE]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-23
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -74,7 +76,7 @@ updated: 2026-11-19
 > [!citation-card] GCE 倡导公民生成数据与透明度监督
 > GCE 是发源于达喀尔世界教育论坛的民间社会运动，最初旨在协调民间组织与全球教育议程的对接，努力实现人人享有优质教育的基本权利。在最新的战略规划中，GCE 深刻认识到收集数据和传播信息对于影响教育政策辩论的关键重要性。作为民间社会组织的代表，GCE 强调民间社会的政策倡导必须与全球教育政策转向紧密契合，确保受教育权并实现公民生成研究与数据分发。在敦促政府提升数据采集与信息公开透明度的同时，GCE 致力于通过民间社会收集的实证数据对官方数据进行有效补充。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, p. 74)]]
 >
-> *GCE is a civil society movement stemming from the World Education Forum in Dakar. It originally intended to coordinate civil society organizations in relation to the global education agenda and strives to [[Achieve|achieve]] the fundamental right to [[Quality Education|quality education]] for all. In its most recent strategic plan, GCE recognizes the importance of gathering data and disseminating information to influence debates on education policy. Representing civil society organizations, GCE emphasizes the need for civil society advocacy to align with shifts in global education policy to ensure the right to education and achieve citizen-led research and dissemination of data. While GCE calls for greater transparency in governments’ data collection and disclosure, it aims to complement it with data collected by civil society.*
+> *GCE is a civil society movement stemming from the World Education Forum in Dakar. It originally intended to coordinate civil society organizations in relation to the [[Global Education|global education]] agenda and strives to [[Achieve|achieve]] the fundamental right to [[Quality Education|quality education]] for all. In its most recent strategic plan, GCE recognizes the importance of gathering data and disseminating information to influence debates on education policy. Representing civil society organizations, GCE emphasizes the need for civil society advocacy to align with shifts in global education policy to ensure the right to education and achieve citizen-led research and dissemination of data. While GCE calls for greater transparency in governments’ data collection and disclosure, it [[AIMS Programme|aims]] to complement it with data collected by civil society.*
 
 ---
 

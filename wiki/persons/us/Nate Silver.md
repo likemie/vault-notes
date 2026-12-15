@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 5
+person_related_count: 6
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Cognitive Decoupling]]"
   - "[[Epoché]]"
   - "[[Epistemic Value]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-10-30
+updated: 2026-12-15
 ---
 
 ---
@@ -71,4 +72,4 @@ updated: 2026-10-30
 ---
 
 > [!critique] [[Epistemic Value|认识论价值]]与当代反思
-> - **抵御身份政治对科学理性的侵蚀** 银提出的[[Cognitive Decoupling|认知脱钩]]概念，直指当代文化界过度关注言说者身份而丧失对经验事实独立检验能力的认知弊病，倡导一种冷静、客观、就事论事的科学求真态度。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Karp & Zamiska, 2025, pp. 94–95)]]
+> - **抵御身份政治对科学理性的侵蚀** 银提出的[[Cognitive Decoupling|认知脱钩]]概念，直指当代文化界过度关注言说者身份而丧失对经验事实独立检验能力的认知弊病，倡导一种冷静、客观、就事论事的科学求真[[Student Attitude|态度]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Karp & Zamiska, 2025, pp. 94–95)]]

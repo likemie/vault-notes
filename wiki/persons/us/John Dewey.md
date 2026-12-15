@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 83
+person_related_count: 84
 person_related_level: 8
 person_related_stars: "💎💎⭐⭐"
 person_related_color: "#fef3c7"
@@ -60,6 +60,7 @@ related_concepts:
   - "[[Quality Education]]"
   - "[[Examination-Oriented Education]]"
   - "[[Neoliberalism]]"
+  - "[[Class Consciousness]]"
   - "[[Reform Pedagogy]]"
   - "[[Representational Epistemology]]"
   - "[[Critical Pedagogy]]"
@@ -116,7 +117,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -239,7 +240,7 @@ updated: 2026-12-13
 
 > [!phase] 苏联跨国传播与范式断裂（1920s–1930s）
 > - **1920年代（翻译与吸收）** *The School and Society* 被译为俄文，肖像收录于苏联教育百科全书；1928年访苏与 [[Stanislav Shatskii]] 等[[Progressive Education|进步教育]]家会面，成为美苏[[Cultural Diplomacy|文化外交]]的焦点。（[[Argument_Ryabyy_2024_Maneto|Ryabyy, 2024, pp.102–109]]）
-> - **1930年代（意识形态全面摒弃）** 苏联因其自下而上的民主成长观与阶级意识形态教育发生深刻冲突，全面清退杜威思想。（[[Argument_Ryabyy_2024_Maneto|Ryabyy, 2024, pp.103–104]]）
+> - **1930年代（意识形态全面摒弃）** 苏联因其自下而上的民主成长观与[[Class Consciousness|阶级意识]]形态教育发生深刻冲突，全面清退杜威思想。（[[Argument_Ryabyy_2024_Maneto|Ryabyy, 2024, pp.103–104]]）
 
 > [!phase] 北欧与丹麦[[Reform Pedagogy|改革教育学]]（1970s–1980s）
 > - **抗击官僚威权与倡导主动探究** 1970 年代丹麦教育学界引入“学习（læring）”概念以打破传统自上而下的国家威权注入式教学（indlæring）；学者重读杜威与克拉夫基，倡导以问题导向、跨学科小组合作与个性化探究为特征的“改革教育学”（Reform Pädagogik），在国家资助实验校中开展广泛的民主探究实践。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 8)]]

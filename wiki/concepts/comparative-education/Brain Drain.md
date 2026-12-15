@@ -11,7 +11,7 @@ aliases:
 summary: "国际教育、比较教育与发展经济学中的跨国人口流动概念；指发展中国家或边缘地区培育的高素质专业人才与技术骨干，受母国体制制约及外部吸引力驱动，系统性单向迁居并服务于高收入发达国家；该流动导致受援国公共教育投资回报外溢并加剧关键岗位人才断层，固化了全球知识与经贸分工的中心—依附体系。"
 type: concept
 domain: "comparative-education"
-related_count: 31
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Educational Assistance Modalities]]"
   - "[[South-South Cooperation]]"
   - "[[Competitiveness]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Systems of Innovation]]"
@@ -52,13 +53,17 @@ related_methods:
   - "[[In-depth Interview]]"
   - "[[Case Study]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Bjørn H. Nordtveit]]"
 related_facts:
   - "[[The Royal Society]]"
 related_arguments:
   - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Dezhina_2022_ECO]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
 confidence: high
 status: active
 created: 2026-11-20
@@ -118,7 +123,7 @@ updated: 2026-12-15
 > **资助层级选择与人才留存机制** 考察跨国教育奖学金的学位门槛设定如何系统性影响[[Study Abroad|留学]]生的归国意向与东道国留才效率。
 
 > [!claim] [[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]]
-> **研究生资助门槛与人才定向筛选** 比约恩·哈拉尔德·诺德维特（Bjorn Harald Nordtveit）通过考察喀麦隆高教奖学金实践指出，法国与西方传统供援国将资助严格限定在研究生与高深科研阶段，这一机制能够精准考察成熟留学生的学术潜力并将拔尖者长期留驻在宗主国，形成了“留住最优者、遣返其余者”的智力抽取体系；中国直接资助本科学士学位与基层技术短训，留学生毕业后返国服务或在当地中资路桥与商贸企业就职的比例极高，在客观上规避了传统西方援助的人才流失陷阱。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 106–107)]]
+> **研究生资助门槛与人才定向筛选** [[Bjørn H. Nordtveit|比约恩·哈拉尔德·诺德维特]]（Bjorn Harald Nordtveit）通过考察喀麦隆高教奖学金实践指出，法国与西方传统供援国将资助严格限定在研究生与高深科研阶段，这一机制能够精准考察成熟留学生的学术潜力并将拔尖者长期留驻在宗主国，形成了“留住最优者、遣返其余者”的智力抽取体系；中国直接资助本科学士学位与基层技术短训，留学生毕业后返国服务或在当地中资路桥与商贸企业就职的比例极高，在客观上规避了传统西方援助的人才流失陷阱。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 106–107)]]
 
 ---
 

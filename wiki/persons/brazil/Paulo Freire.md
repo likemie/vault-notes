@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: brazil
 person_region: "brazil"
-person_related_count: 52
+person_related_count: 54
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -43,15 +43,16 @@ related_concepts:
   - "[[Culture of Silence]]"
   - "[[Problematisation]]"
   - "[[Received Knowledge]]"
+  - "[[Epistemic Agency]]"
   - "[[Politicity of Education]]"
   - "[[Alien Intelligence]]"
-  - "[[Epistemic Agency]]"
   - "[[Compensatory Legitimation]]"
   - "[[Ontology]]"
   - "[[Forced Knowledge Transfer]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Cognitive Deskilling]]"
   - "[[Technical Rationality]]"
+  - "[[Geopolitics]]"
   - "[[Knowledge Transfer]]"
   - "[[Central Phenomenon]]"
   - "[[Learned Helplessness]]"
@@ -64,13 +65,14 @@ related_theories:
   - "[[Epistemic Injustice]]"
 related_methods:
   - "[[Participatory Action Research]]"
+  - "[[Action Research]]"
 related_instruments: []
 related_persons:
   - "[[Henry Giroux]]"
   - "[[Michael W. Apple]]"
-  - "[[Carlos Alberto Torres]]"
   - "[[Liliana Esther Olmos]]"
   - "[[Val D. Rust]]"
+  - "[[Carlos Alberto Torres]]"
   - "[[Remi Adekoya]]"
 related_facts:
   - "[[UNESCO]]"
@@ -86,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-10'
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -130,7 +132,7 @@ updated: 2026-12-07
 > >
 > > *Knowledge is a gift bestowed by those who consider themselves knowledgeable upon those whom they consider to know nothing. Projecting an absolute ignorance onto others... characteristics of the ideology of oppression.*
 
-> [!person-thesis] 主张二｜教育具有固有的政治性，师生须在平等对话中重夺认识主体性
+> [!person-thesis] 主张二｜教育具有固有的政治性，师生须在平等对话中重夺[[Epistemic Agency|认识主体性]]
 > 弗莱雷强调教育天然具备内在的政治性（[[Politicity of Education]]），贯穿于认识论（谁的知识被界定为真理）、分析性（揭示权力支配与阶级利益）与伦理维度；课程设置与技术评估始终承载着特定阶级维系统治与资本积累的政治意图。进入人工智能时代，这一去权威化对话传统被当代学者重新激活，用于抵御把大语言模型误设为全知导师的“数字储蓄式教育”，主张将其界定为[[Alien Intelligence|异己智能]]并在对抗性审问中捍卫学生的[[Epistemic Agency|认识主体性]]。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 77–78)]]；[[Argument_Smith_2026_SPE|(Smith, 2026, pp. 10–11)]]
 >
 > > [!thesis-quote] [[Argument_Darwish_2009_Queens|Darwish (2009)]]转述提问式对话的师生重构
@@ -146,16 +148,16 @@ updated: 2026-12-07
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 开创[[Critical Pedagogy|批判教育学]]学派，深刻启发[[Henry Giroux|亨利·吉鲁]]（Henry Giroux）、[[Michael W. Apple|迈克尔·阿普尔]]（Michael Apple）与彼得·麦克拉伦（Peter McLaren）等当代课程论学者；其教育争夺场域与[[Politicity of Education|教育政治性]]论断亦为[[Carlos Alberto Torres|托雷斯]]（Torres）与[[Liliana Esther Olmos|奥尔莫斯]]（Olmos）的比较教育国家理论（[[Dependency Theory|依附理论]]、[[State Corporatism|国家法团主义]]与[[Compensatory Legitimation|补偿性合法化]]）提供批判[[Ontology|本体论]]。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 77–78)]]
-> - **方法路径** 在拉美语境中直接启发[[Carlos Alberto Torres|托雷斯]]（Torres, 1992）将意识提升、大众参与与明确政治立场系统化为[[Participatory Action Research|参与式行动研究]]（PAR）五项原则；其储蓄式教育模型亦用于剖析殖民[[Forced Knowledge Transfer|强制知识转移]]与[[Generative Artificial Intelligence|生成式人工智能]]引发的[[Formative Epistemic Injustice|成长性认识不正义]]及[[Cognitive Deskilling|认知去技能化]]。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, p. 349)]]；[[Argument_Partaken_2022_Springer|(Partaken, 2022, pp. 75–76)]]；[[Argument_Smith_2026_SPE|(Smith, 2026, pp. 10–11)]]
+> - **理论路径** 开创[[Critical Pedagogy|批判教育学]]学派，深刻启发[[Henry Giroux|亨利·吉鲁]]（Henry Giroux）、[[Michael W. Apple|迈克尔·阿普尔]]（Michael Apple）与彼得·麦克拉伦（Peter McLaren）等当代课程论学者；其教育争夺场域与[[Politicity of Education|教育政治性]]论断亦为托雷斯（Torres）与[[Liliana Esther Olmos|奥尔莫斯]]（Olmos）的比较教育国家理论（[[Dependency Theory|依附理论]]、[[State Corporatism|国家法团主义]]与[[Compensatory Legitimation|补偿性合法化]]）提供批判[[Ontology|本体论]]。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 77–78)]]
+> - **方法路径** 在拉美语境中直接启发托雷斯（Torres, 1992）将意识提升、大众参与与明确政治立场系统化为[[Participatory Action Research|参与式行动研究]]（PAR）五项原则；其储蓄式教育模型亦用于剖析殖民[[Forced Knowledge Transfer|强制知识转移]]与[[Generative Artificial Intelligence|生成式人工智能]]引发的[[Formative Epistemic Injustice|成长性认识不正义]]及[[Cognitive Deskilling|认知去技能化]]。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, p. 349)]]；[[Argument_Partaken_2022_Springer|(Partaken, 2022, pp. 75–76)]]；[[Argument_Smith_2026_SPE|(Smith, 2026, pp. 10–11)]]
 > - **跨国／跨领域传播** [[Argument_Stone_2020_PolSoc|Stone et al. (2020)]] 将弗莱雷确立为全球南方[[Representational Knowledge|代表性知识]]典范，其底层实践经验打破全球北方[[Technical Rationality|技术理性]]官僚的知识垄断并反向回流欧美社区教育；[[Val D. Rust|瓦尔·拉斯特]]等（[[Argument_Rust_2009_Reflections|Rust et al., 2009]]）将其反思实践引入比较教育学科史反思。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Partaken_2022_Springer|Partaken (2022)]] — 将储蓄式教育概念拓展为知识地缘政治分析工具，解构殖民教育中的强制[[Knowledge Transfer|知识转移]]机制。
+> - [[Argument_Partaken_2022_Springer|Partaken (2022)]] — 将储蓄式教育概念拓展为知识[[Geopolitics|地缘政治分析]]工具，解构殖民教育中的强制[[Knowledge Transfer|知识转移]]机制。
 > - [[Argument_Darwish_2009_Queens|Darwish (2009)]] — 系统提炼提问式教育、批判意识觉醒与反思实践[[Central Phenomenon|核心范畴]]。
 > - [[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009)]] — 继承教育政治性与争夺场域洞见，剖析外围[[Conditioned State Theory|受限国家]]教育扩张的阶级矛盾。
 > - [[Argument_Stone_2020_PolSoc|Stone et al. (2020)]] — 将弗莱雷批判思想界定为代表性知识典范，阐释激进南方理念对西方科层体制的反向重构。
-> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|Cohen et al. (2011, Ch. 18, p. 349)]] — 说明弗莱雷与托雷斯如何为拉美参与式行动研究确立阶级立场、大众参与与意识提升原则。
+> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|Cohen et al. (2011, Ch. 18, p. 349)]] — 说明弗莱雷与托雷斯如何为拉美参与式[[Action Research|行动研究]]确立阶级立场、大众参与与意识提升原则。
 
 ---
 

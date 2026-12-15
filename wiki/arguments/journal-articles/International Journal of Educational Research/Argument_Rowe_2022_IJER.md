@@ -33,6 +33,7 @@ related_concepts:
   - "[[Policy Mobility]]"
   - "[[Bureaucracy]]"
   - "[[Evidence-Based Policy-Making]]"
+  - "[[Private Equity]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Paradigm]]"
   - "[[The Sublime]]"
@@ -56,6 +57,7 @@ related_persons:
   - "[[Michael Traill]]"
 related_facts:
   - "[[Australian Education Research Organisation]]"
+  - "[[McKinsey & Company]]"
   - "[[Social Ventures Australia]]"
   - "[[Australian Philanthropic Services]]"
   - "[[Gonski 2.0]]"
@@ -77,14 +79,14 @@ sources:
 part_of:
 status: completed
 created: 2026-09-18
-updated: 2026-11-14
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Rowe_2022_IJER"
 argument_key: "Argument_Rowe_2022_IJER"
 argument_display_title: "The assemblage of inanimate objects in educational research: Mapping venture philanthropy, policy networks and evidence brokers"
 argument_kind: "journal-article"
-argument_related_count: 47
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -100,7 +102,7 @@ issuing_organization: ""
 > 在当代全球教育治理与循证改革浪潮中，各国政府日益热衷于设立超党派、客观中立的独立国家[[Educational Brokerage Agency\|证据中介机构]]（[[Boundary Spanner|evidence broker]]）。此类机构宣称通过[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trial, RCT）与标准化量规剔除政治意识形态干扰，加速科研成果向课堂实践转化。然而，此类机构真实的制度创生脉络、权力网络与资本基础究竟为何？本文旨在深入探究澳大利亚国家级教育科研实体[[Australian Education Research Organisation\|澳大利亚教育研究组织]]（Australian Education Research Organisation, AERO）如何被构想、游说并装配为制度实体，揭示在其公共中立表象之下，由跨国[[Venture Philanthropy\|风险慈善]]（Venture Philanthropy）资本、企业管理咨询寡头与国家立法机器深度协同的[[Policy Network\|政策网络]]。
 
 > [!claim] 核心主张
-> 国家级教育证据经纪人并非脱离政治纷争的[[Value Neutrality\|价值中立]]科学实体，而是由特定政策网络策略性构筑的无生命客体装配体；其客观中立与科学严谨的外观犹如纵贯荒原的防野狗围栏，在欧几里得物理空间与关系功能空间中将企业法注册、法案修改条款、公司章程、因果实验与证据量规固化为耐用材料，实质上掩蔽了麦肯锡系风险慈善枢纽[[Social Ventures Australia\|澳大利亚社会创投]]（Social Ventures Australia, SVA）长达十年的政策游说，确立了国家教育科研向私有资本与营利咨询分包的合法通道，深层重塑了公共教育的资本流动与权力生态。
+> 国家级教育证据经纪人并非脱离政治纷争的[[Value Neutrality\|价值中立]]科学实体，而是由特定政策网络策略性构筑的无生命客体装配体；其客观中立与科学严谨的外观犹如纵贯荒原的防野狗围栏，在欧几里得物理空间与关系功能空间中将企业法注册、法案修改条款、公司章程、因果实验与证据量规固化为耐用材料，实质上掩蔽了[[McKinsey & Company|麦肯锡]]系风险慈善枢纽[[Social Ventures Australia\|澳大利亚社会创投]]（Social Ventures Australia, SVA）长达十年的政策游说，确立了国家教育科研向私有资本与营利咨询分包的合法通道，深层重塑了公共教育的资本流动与权力生态。
 
 > [!concept-lens] 阅读透镜
 > - **研究对象** 澳大利亚教育研究组织（AERO）长达十年的创生历程、公司注册历史档案、相关立法修正案及底层政策网络拓扑。
@@ -182,7 +184,7 @@ issuing_organization: ""
 
 ---
 
-> [!claim] 步骤二　AERO 是麦肯锡系风险慈善枢纽与跨国金融资本长期游说的制度化产物
+> [!claim] 步骤二　AERO 是[[McKinsey & Company|麦肯锡]]系风险慈善枢纽与跨国金融资本长期游说的制度化产物
 > AERO 绝非仅仅诞生于《[[Gonski 2.0]]》的单点政策建议，而是[[Social Ventures Australia\|澳大利亚社会创投]]（SVA）自 2002 年创立以来，依托麦肯锡咨询背景，以及英国[[Education Endowment Foundation\|教育捐赠基金会]]（Education Endowment Foundation, EEF）、[[Sutton Trust\|萨顿信托]]与跨国投行等跨国[[Venture Philanthropy\|风险慈善]]网络长达十年精心组织游说的产物。
 
 #### 1. 澳大利亚社会创投的十年游说轨迹与原型试验
@@ -207,7 +209,7 @@ SVA 作为全澳最大的社会创投机构，管理着 1.5 亿澳元基金，�
 > [!example] 图2：萨顿信托（The Sutton Trust）的跨国企业与金融资助者网络
 > ![](https://img.mylikemie.icu/sources/Rowe_2022_IJER/figures/Rowe_2022_IJER_Fig2_Sutton_Trust_Funders.jpg)
 
-> [!example] 图3：[[Impetus\|动力基金会]]（Impetus）的跨国金融与私募股权资助网络
+> [!example] 图3：[[Impetus\|动力基金会]]（Impetus）的跨国金融与[[Private Equity|私募股权]]资助网络
 > ![](https://img.mylikemie.icu/sources/Rowe_2022_IJER/figures/Rowe_2022_IJER_Fig3_Impetus_Funders.jpg)
 
 英国 EEF 资助母体[[Sutton Trust|萨顿信托]]（The Sutton Trust）与[[Impetus|动力基金会]]（Impetus）汇聚了美洲银行（Bank of America）、高盛集团（Goldman Sachs）、摩根大通（JP Morgan）、普华永道（PwC）等跨国投行、算法交易公司与商业律所资本；这些跨国金融资本流动至英国成立 EEF，EEF 再与必和必拓基金会（BHP Foundation）联合注资澳大利亚 SVA 与 [[Evidence for Learning|E4L]]，最终在澳大利亚国家政权内部装配出全新的国家机构。

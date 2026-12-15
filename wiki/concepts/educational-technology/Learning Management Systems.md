@@ -8,7 +8,7 @@ aliases:
 summary: "集中存储学生数字信息并支持在线课程分发、作业提交、行为追踪与学业评估的数字平台系统（如 Moodle 与 Google Classrooms）；既为学习分析平台与教育数据化提供微观数据原料，也在整合生成式人工智能辅助工具时引发规范同质化与认识不正义风险。"
 type: concept
 domain: "educational-technology"
-related_count: 14
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,15 +18,19 @@ tags:
   - theme/datafication
   - theme/educational-governance
 related_concepts:
+  - "[[Homework]]"
   - "[[Platformisation of Education]]"
-  - "[[Datafication of Education]]"
   - "[[Learning Analytics]]"
-  - "[[Massive Open Online Courses]]"
-  - "[[Data Infrastructure]]"
-  - "[[Epistemic Injustice]]"
-  - "[[Formative Epistemic Injustice]]"
+  - "[[Topological Spatialisation]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[Massive Open Online Courses]]"
+  - "[[Anticipatory Governance]]"
+  - "[[Scaling Up]]"
+  - "[[Datafication of Education]]"
+  - "[[Educational Space]]"
 related_theories:
+  - "[[Formative Epistemic Injustice]]"
+  - "[[Epistemic Injustice]]"
   - "[[Social Topology]]"
   - "[[Spatial-Temporalities]]"
 related_methods: []
@@ -38,18 +42,19 @@ related_facts: []
 related_arguments:
   - "[[Argument_Beech_2025_CE]]"
   - "[[Argument_Du_Yuan_2026_AIS]]"
+  - "[[Argument_Smith_2026_SPE]]"
 confidence: medium
 status: draft
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] Learning Management Systems
-> 学习管理系统（Learning Management Systems，LMSs）是指用于在学校与高等教育机构中集中存储学生数字信息，并支持在线教学、课程内容分发、作业提交、行为记录与学业评估的数字平台系统，典型代表包括 Moodle 与 Google Classrooms（[[Argument_Beech_2025_CE|Beech et al., 2025, pp. 191–192]]）。
+> 学习管理系统（Learning Management Systems，LMSs）是指用于在学校与高等教育机构中集中存储学生数字信息，并支持在线教学、课程内容分发、[[Homework|作业]]提交、行为记录与学业评估的数字平台系统，典型代表包括 Moodle 与 Google Classrooms（[[Argument_Beech_2025_CE|Beech et al., 2025, pp. 191–192]]）。
 >
-> 在教育[[Platformisation of Education|平台化]]、数字化与[[Datafication of Education|数据化]]（PDD）过程中，LMSs 大规模收集、计算并比较学生的人口统计信息、成绩与日常行为记录，一方面支撑[[Learning Analytics|学习分析]]平台（Learning Analytic Platforms, LAPs）实现跨空间实时追踪与拓扑治理（Siemens & Gašević, 2012），另一方面在高校统一嵌入商业化[[Generative Artificial Intelligence|生成式人工智能]]辅助套件时，可能演变为强制规范学生写作表达、诱发[[Formative Epistemic Injustice|成长性认识不正义]]的制度接口（[[Argument_Du_Yuan_2026_AIS|Du & Yuan, 2026, pp. 6–8]]）。
+> 在[[Platformisation of Education|教育平台化]]、数字化与数据化（PDD）过程中，LMSs 大规模收集、计算并比较学生的人口统计信息、成绩与日常行为记录，一方面支撑[[Learning Analytics|学习分析]]平台（Learning Analytic Platforms, LAPs）实现跨空间实时追踪与[[Topological Spatialisation|拓扑治理]]（Siemens & Gašević, 2012），另一方面在高校统一嵌入商业化[[Generative Artificial Intelligence|生成式人工智能]]辅助套件时，可能演变为强制规范学生写作表达、诱发[[Formative Epistemic Injustice|成长性认识不正义]]的制度接口（[[Argument_Du_Yuan_2026_AIS|Du & Yuan, 2026, pp. 6–8]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向连接日常课堂教学与后台数据治理的核心数字平台基础设施，既承担教学管理功能，也充当微观数据采集入口。
@@ -67,24 +72,24 @@ updated: 2026-12-09
 > |------|----------------------|----------------------------------------|----------------------------------------|
 > | 核心功能 | 存储学生信息、组织课程、作业提交与成绩记录 | 采集分析学习者与情境数据、预测结果与生成可视化 | 面向大规模校外学习者提供开放课程 |
 > | 数据角色 | 微观行为、人口统计与成绩数据的前端采集入口 | 数据加工、实时流通与决策呈现的分析层 | 在线课程消费与互动数据来源之一 |
-> | 典型空间效应 | 打破物理教室与公私时空边界，支持跨时区同时在场 | 压缩过去、现在与未来，推动实时预期治理 | 跨国传播课程与教学形态 |
+> | 典型空间效应 | 打破物理教室与公私时空边界，支持跨时区同时在场 | 压缩过去、现在与未来，推动实时[[Anticipatory Governance\|预期治理]] | 跨国传播课程与教学形态 |
 
 ---
 
 > [!feature] 核心要素
-> - **微观数据规模化采集** 持续收集、计算并比较学生人口统计特征、课程成绩与日常学习行为记录，使师生在地方、国家与全球层面接受测量。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 192)]]
+> - **微观数据[[Scaling Up|规模化]]采集** 持续收集、计算并比较学生人口统计特征、课程成绩与日常学习行为记录，使师生在地方、国家与全球层面接受测量。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 192)]]
 > - **时空边界重构** 借助联网终端与在线平台（如 Moodle、Google Classrooms），使不同物理地点与时区的学习者同时在场，消解课堂时间与家庭休闲时间、公共空间与私人空间的传统界限。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 191)]]
 > - **默认规则与规范嵌入** 当高校将商业 AI 写作润色或自动评分工具设为 LMS 作业提交的默认前置通道时，系统参数与语料偏好会直接转化为强制性的学术表达门槛。[[Argument_Du_Yuan_2026_AIS|(Du & Yuan, 2026, pp. 6–8)]]
 
 ---
 
-> [!concept-proposition] 命题一｜学习管理系统是教育数据化与拓扑治理的前端数据采集入口
+> [!concept-proposition] 命题一｜学习管理系统是[[Datafication of Education|教育数据化]]与拓扑治理的前端数据采集入口
 > **从教学工具到治理接口** 表面上作为教学便利工具的 LMSs，实质上将学生、教师与教学改进过程转译为可跨空间流通的数字数据，为后续分析与治理提供基础。
 >
 > > [!claim] Siemens & Gašević (2012); Lewis, Holloway, & Lingard (2022)
 > > **支撑学习分析与数据治理** LMSs 大规模收集、计算并比较学生的人口统计信息、成绩与行为记录；依托 LMSs 数据发展起来的 LAPs 得以几乎即时地在空间中生成与流转分析结果，使更多教育实践被编码为可排序、分类与比较的数字数据，从而既提供认知学生的途径，也开辟了拓扑治理学生的通道。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 192)]]
 
-> [!concept-proposition] 命题二｜高校统一在学习管理系统中集成商业 AI 工具，可能引发制度化的认识不正义
+> [!concept-proposition] 命题二｜高校统一在学习管理系统中集成商业 AI 工具，可能引发制度化的[[Epistemic Injustice|认识不正义]]
 > **语料同质化与责任转移** 当高校在全校 LMS 中强制嵌入以主流英语学术语料训练的 AI 润色门槛时，平台接口会压制非主流文化叙事并转嫁学术风险。
 >
 > > [!claim] [[Argument_Du_Yuan_2026_AIS|Du and Yuan (2026)]]; [[Argument_Smith_2026_SPE|Smith (2026)]]
@@ -108,7 +113,7 @@ updated: 2026-12-09
 > | [[Learning Analytics\|学习分析]] | 概念 | 依托 LMSs 汇集的学习者与情境数据开展实时分析与预测。 |
 > | [[Massive Open Online Courses\|大规模开放在线课程]] | 概念 | 与 LMSs 共同推动 2020 年后在线学习平台的指数级扩张。 |
 > | [[Formative Epistemic Injustice\|成长性认识不正义]] | 概念 | 高校 LMS 默认集成带有西方语料偏见的 AI 润色门槛时可能诱发的制度性不公。[[Argument_Du_Yuan_2026_AIS\|(Du & Yuan, 2026, pp. 6–8)]] |
-> | [[Social Topology\|社会拓扑]] | 理论 | 解释 LMSs 如何打破此时此地与物理边界、以数据连接重构教育空间。 |
+> | [[Social Topology\|社会拓扑]] | 理论 | 解释 LMSs 如何打破此时此地与物理边界、以数据连接重构[[Educational Space\|教育空间]]。 |
 > | [[Spatial-Temporalities\|时空性]] | 理论 | 剖析在线学习平台如何模糊课程时间、家庭时间与社交时间的界限。 |
 > | [[Steven Lewis\|史蒂文·刘易斯]] | 人物 | 揭示平台化与数据化将人、机构与过程转化为数据并服务治理的机制。 |
 > | [[Mathias Decuypere\|马蒂亚斯·德库佩尔]] | 人物 | 剖析在线平台对此时此地、远近距离与教育实践内外边界的挑战。 |

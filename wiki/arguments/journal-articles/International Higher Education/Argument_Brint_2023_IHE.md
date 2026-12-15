@@ -32,6 +32,7 @@ related_concepts:
 related_theories:
   - "[[Critical Geopolitics]]"
   - "[[Three Generations of Mission-Oriented Policy]]"
+  - "[[Institutional Logics]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -52,14 +53,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-05
-updated: 2026-11-19
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Brint_2023_IHE"
 argument_key: "Argument_Brint_2023_IHE"
 argument_display_title: "The US “CHIPS and Science” Act launches industrial policy as counter to China"
 argument_kind: "journal-article"
-argument_related_count: 20
+argument_related_count: 21
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -174,7 +175,7 @@ issuing_organization: ""
 > - **政府角色** 只充当规则制定者，撮合企业、高校与政府合作
 > - **资助方式** 严格回避由政府挑选赢家，避免干预市场竞争
 > - **支持重点** 偏向没有特定商业用途的基础理论研究
-> - **制度逻辑** 认为市场自发配置资源效率最高，不设立国家指定的技术清单
+> - **[[Institutional Logics|制度逻辑]]** 认为市场自发配置资源效率最高，不设立国家指定的技术清单
 >
 > ---
 >

@@ -8,7 +8,7 @@ aliases:
 summary: "基于因果分析解释一整套干预措施为何及如何达成特定变化的循证理论框架，通过识别底层假设、活动投入、因果链条与中介行为改变要素，为项目评价与知识中介提供可检验的机制说明"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 50
+theory_related_count: 51
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Knowledge Mediation]]"
   - "[[Logic Model]]"
   - "[[Knowledge Co-production]]"
+  - "[[Student Self-Assessment]]"
   - "[[Hypothesis]]"
   - "[[Document]]"
   - "[[Academic Achievement]]"
@@ -78,7 +79,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-09-13
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 ---
@@ -109,7 +110,7 @@ updated: 2026-12-08
 > - **1970s–1980s — 理论驱动型评估兴起** Chen and Rossi 与 Weiss 批判黑箱评估局限，提出以项目理论指导评价设计。
 > - **1990s — [[Logic Model|逻辑模型]]普及与变革理论成型** Weiss (1995) 正式系统化 Theory of Change，将重心由图表框线转向深挖底层假设与因果链条。
 > - **2000s — 跨领域制度化** 变革理论进入国际发展合作（DFID、[[World Bank|世界银行]]）与美国[[Gesamtschule|综合学校]]改革（Comprehensive School Reform, CSR）项目评估。
-> - **2010s–2020s — 行为科学、复杂系统与[[Knowledge Mediation|知识中介]]自我循证融合** 与 [[COM-B Model|COM-B]] 模型及[[Knowledge Co-production|协同生产]]结合，成为英国[[What Works Network|有效性网络]]（What Works Network, WWN）等中介机构的方案设计与自我评价准则[[Argument_Gough_2022_EvidenceOnEIPP|(Gough et al., 2022, pp. 152–153)]]。
+> - **2010s–2020s — 行为科学、复杂系统与[[Knowledge Mediation|知识中介]]自我循证融合** 与 [[COM-B Model|COM-B]] 模型及[[Knowledge Co-production|协同生产]]结合，成为英国[[What Works Network|有效性网络]]（What Works Network, WWN）等中介机构的方案设计与[[Student Self-Assessment|自我评价]]准则[[Argument_Gough_2022_EvidenceOnEIPP|(Gough et al., 2022, pp. 152–153)]]。
 > - **2014–2021 — [[TIDieR]] 活性成分规范与 [[Implementation and Process Evaluation|IPE]] 联合校验** 英国[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation, EEF）将 [[TIDieR]]（Hoffmann et al., 2014）与[[Mixed Methods Research|混合方法]]实施过程评估（IPE，Craig et al., 2008）制度化嵌入 ToC，构建从理论假设到因果实证的完整校验链条[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, pp. 53–55)]]。
 
 ---

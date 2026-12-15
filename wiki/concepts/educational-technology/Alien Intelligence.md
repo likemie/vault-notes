@@ -8,7 +8,7 @@ aliases:
 summary: "由 Braun & Meacham (2024) 提出并由 Smith (2026) 引入教育哲学的非拟人化技术本体论概念，指具备强大模式识别与符号输出能力但缺乏人类具身生活经验、情感共鸣与伦理关怀的非人类认知实体；在读写教学中作为打破算法权威、防范成长性认识不正义并引导批判性反思审问的核心教学防御防线。"
 type: concept
 domain: "educational-technology"
-related_count: 16
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Scaffolding]]"
+  - "[[Alienation]]"
 related_theories:
   - "[[Formative Epistemic Injustice]]"
 related_methods:
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-23
-updated: 2026-11-03
+updated: 2026-12-15
 ---
 
 ---
@@ -133,7 +134,7 @@ updated: 2026-11-03
 
 > [!debates] 学术争议
 >
-> > [!axis] 人机交互中的“拟人化关怀”与“异己疏离感”之争
+> > [!axis] 人机交互中的“拟人化关怀”与“异己[[Alienation|疏离]]感”之争
 > > 教育技术设计者与哲学批判者围绕 AI 界面是否应当采用温暖的拟人化语态展开激烈分歧。
 > >
 > > - **情感计算与拟人支持派** 认为具有温度、耐心且拟人化的反馈能够缓解学习焦虑，提高弱势学生的互动黏性与学业坚持度。Isotalus et al. (2025)

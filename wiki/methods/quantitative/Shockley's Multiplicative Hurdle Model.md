@@ -13,7 +13,7 @@ summary: "由 William Shockley (1957) 提出的科学生产力数学测度与概
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 22
+method_related_count: 23
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Construct Validity]]"
   - "[[Emergence]]"
   - "[[Paradigm]]"
+  - "[[Research Administrator]]"
   - "[[Variable]]"
   - "[[Perfectionism]]"
   - "[[Grit]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-29
-updated: 2026-10-30
+updated: 2026-12-15
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-10-30
 > [!method-stack] 方法层级
 > - **上位方法** [[Bibliometric Analysis]]。
 > - **理论对话** 与 [[Alfred J. Lotka|洛特卡]]反平方幂律 形成“宏观统计经验分布”与“微观概率连乘机制”的理论对照；启发了后续[[Derek de Solla Price|普赖斯]]提出 [[Price's Law|普赖斯平方根定律]]。
-> - **后续应用** 为大学科研管理人员识别青年学术队伍中的产出阻滞环节提供诊断清单。
+> - **后续应用** 为[[Research Administrator|大学科研管理人员]]识别青年学术队伍中的产出阻滞环节提供诊断清单。
 
 > [!dev-timeline] 方法演变
 > - **1957 — 原始模型提出** 肖克利在《美国物理学杂志》发表[[Bell Labs|贝尔实验室]]与国家实验室实证统计，确立八重关卡划分、概率连乘公式与对数正态分布。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 11, 13)]]

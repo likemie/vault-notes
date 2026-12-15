@@ -8,7 +8,7 @@ aliases:
 summary: "将社会理解为由自创生沟通构成的功能分化系统，严格区分社会系统与个体心理系统，以操作封闭、系统结构联结与盲点机制揭示观察界限与自适应生态演化。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 33
+theory_related_count: 38
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -27,16 +27,19 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Heterogeneity]]"
   - "[[Epistemic Governance]]"
+  - "[[Complexity Reduction]]"
   - "[[Blind Spot in Observation]]"
   - "[[Evidence Ecosystem]]"
   - "[[Policy Network]]"
   - "[[Emergence]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Professional Judgment]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Discourse]]"
   - "[[Research Question]]"
   - "[[Technical Rationality]]"
   - "[[Evidence-Based Education]]"
+  - "[[Interpretation Community]]"
 related_theories:
   - "[[Autopoiesis]]"
   - "[[Radical Constructivism]]"
@@ -49,16 +52,18 @@ related_persons:
 related_arguments:
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Torres_2022_KMModels]]"
+  - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Zierer_2015_KAS]]"
 related_methods:
   - "[[Effect Size]]"
 related_facts:
   - "[[Chinese Academy of Sciences]]"
+  - "[[Hauptschule]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 （[[Niklas Luhmann|卢曼]]系统理论）
@@ -140,7 +145,7 @@ updated: 2026-12-07
 > [[Autopoiesis|自创生]]系统缺乏外部因果输入端，外部世界发生的变化无法直接注入系统内部。环境事件只能作为一种外部扰动（perturbation）激发系统响应，系统依据自身的内部结构与特有二元代码自主决定是否感知以及如何吸收该扰动。教学行为与学习结果之间是典型的结构耦合关联，排除了直接的因果传输机制。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 5)]]
 
 > [!example|notitle]
-> 在循证教学改革中，外部科研团队发布的量化[[Effect Size|效应量]]数据无法直接决定课堂教学产出；外部证据作为外部扰动被输入学校后，必须经过教师[[Professional Judgment|专业判断]]与学校教研文化的内部转译方能转化为教学实践调整。
+> 在[[Evidence-Based Teaching|循证教学]]改革中，外部科研团队发布的量化[[Effect Size|效应量]]数据无法直接决定课堂教学产出；外部证据作为外部扰动被输入学校后，必须经过教师[[Professional Judgment|专业判断]]与学校教研文化的内部转译方能转化为教学实践调整。
 
 > [!theory-proposition] 命题三｜任何观察运作均受制于无法同时自见的先验盲点
 > 观察的本质是确立一项区分并指出区分的其中一侧。观察者在运用该区分进行视见的瞬间，必然无法在同一时刻观察到该区分本身的局限；看到某物的先决条件正是确立何者为“不可见”。一阶观察将观察结果等同于客观现实；二阶观察能够识别一阶观察的盲点，但自身在划定新区分时必然伴随属于自己的二阶盲点。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 10)]]
@@ -152,7 +157,7 @@ updated: 2026-12-07
 > 现代社会的高度功能分化确立了子系统之间的平行关系：科学系统依据“真/假”代码运转，政治系统依据“权力/合法性”代码运转，教育系统依据“可教/不可教”代码运转，没有任何单个子系统能够单向度指挥其他子系统。整体教育生态的行为源于各行动者在多层级反馈回路中的自发[[Emergence|涌现]]，超越了机械的自上而下工程操纵。[[Argument_Torres_2022_KMModels|(Torres, 2022b, pp. 35–37)]]
 
 > [!example|notitle]
-> 教育管理部门直接下达的“证据采纳”行政指令往往在基层学校遭遇形式主义应付；唯有当政策倡议被转译为符合学校教育系统自身改进逻辑与专业[[Discourse|话语]]时，自适应变革才能在生态网络中自发涌现。在跨系统接口层面，[[Argument_Zierer_2015_KAS|Zierer (2015, pp. 29–30)]] 援引卢曼子系统二元代码张力（政治追求权力、经济追求利润、宗教追求信仰、学校追求教化）解释教育系统的“功能适配”困境，指出德国主要中学虽在教学质量与校园氛围上表现良好，却因经济系统的雇主招聘偏好而失去向劳动力市场输送毕业生的接口基础。
+> 教育管理部门直接下达的“证据采纳”行政指令往往在基层学校遭遇形式主义应付；唯有当政策倡议被转译为符合学校教育系统自身改进逻辑与专业[[Discourse|话语]]时，自适应变革才能在生态网络中自发涌现。在跨系统接口层面，[[Argument_Zierer_2015_KAS|Zierer (2015, pp. 29–30)]] 援引卢曼子系统二元代码张力（政治追求权力、经济追求利润、宗教追求信仰、学校追求教化）解释教育系统的“功能适配”困境，指出德国[[Hauptschule|主要中学]]虽在教学质量与校园氛围上表现良好，却因经济系统的雇主招聘偏好而失去向劳动力市场输送毕业生的接口基础。
 
 ---
 
@@ -206,6 +211,6 @@ updated: 2026-12-07
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 借鉴社会系统理论将教育界定为开放、递归与符号系统，揭示循证实践“效力缺陷”的本体论根源，并阐明学校如何依托[[Complexity Reduction|复杂性化简]]营造秩序（pp. 495–497）。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 运用盲点（[[Blind Spot in Observation|Blinder Fleck]]）与社会-心理系统[[Incommensurability|不可通约性]]，对可见学习[[Paradigm|范式]]进行深刻的[[Epistemology|认识论]]哲学批判。
-> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 运用[[Structural Coupling|结构耦合]]与解释社群概念为[[Evidence-Based Education|循证教育]]辩护，论证外部实证数据如何通过教师[[Professional Judgment|专业判断]]转化为实践扰动。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 运用[[Structural Coupling|结构耦合]]与[[Interpretation Community|解释社群]]概念为[[Evidence-Based Education|循证教育]]辩护，论证外部实证数据如何通过教师[[Professional Judgment|专业判断]]转化为实践扰动。
 > - [[Argument_Torres_2022_KMModels|Torres (2022b)]] — 将系统论与复杂自适应系统并置，作为第三代自组织[[Evidence Ecosystem|证据生态系统]]的元理论分析支柱。
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 借助卢曼子系统二元代码张力解释“功能适配”，说明德国主要中学因劳动力市场接口失配而丧失存续根基（pp. 29–30）。

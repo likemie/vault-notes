@@ -6,7 +6,7 @@ aliases:
 summary: "教师在复杂、非线性的教学情境中整合研究证据、伦理标准、教育学原则与实践经验做出决策的核心专业能力，是 EIP 多源整合的枢纽与抵御技术官僚主义去专业化的关键防线。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 130
+related_count: 135
 related_level: 13
 related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -85,6 +85,9 @@ related_concepts:
   - "[[Research Literacy]]"
   - "[[Output-Oriented Governance]]"
   - "[[Clinical Trial]]"
+  - "[[Visible Learning Model]]"
+  - "[[Evaluative Thinking]]"
+  - "[[Adaptive Expertise]]"
 related_theories:
   - "[[Quality Use of Research Evidence Framework]]"
   - "[[Embodied, Inscribed and Enacted Knowledge]]"
@@ -149,6 +152,8 @@ related_arguments:
   - "[[Argument_Hardy_2023_CE]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Ertl_2006_ORE]]"
+  - "[[Argument_Wu_2026_ICE]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 related_instruments:
   - "[[Teach Classroom Observation Tool]]"
   - "[[Assessment Tools for Teaching and Learning]]"
@@ -156,7 +161,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-05-03
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -471,4 +476,4 @@ updated: 2026-12-13
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 论证工具包比较性元分析仅提供过去有效的概率指南，须依托教师专业判断与校本主动探究检验落地成效，回应民主参与质疑。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 基于英格兰、孟加拉国、澳大利亚与新加坡的自传式民族志，揭示复合[[Datascape|数据景观]]与“影子专业人员”（Lewis & Hartong, 2021）如何掏空教育者评价学生学习的专业能力，并提出以故事化叙事抗衡简化分数裁量（pp. 13–14）。
 > - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 比较德、丹、北欧在引入可见的学习时关于标准化指令与教师专业判断的争论，梳理证据与专业判断结合的综合调适路径。
-> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 阐明可见的学习模型如何依托心智框架、评估性思维与研究—实践双循环，将效应量证据转化为教师专业判断并推动其走向适应性专家。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 阐明[[Visible Learning Model|可见的学习模型]]如何依托心智框架、[[Evaluative Thinking|评估性思维]]与研究—实践双循环，将效应量证据转化为教师专业判断并推动其走向[[Adaptive Expertise|适应性专家]]。

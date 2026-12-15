@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "australia"
 person_region: "australia"
-person_related_count: 23
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Social Impact Investing]]"
   - "[[Boundary Spanner]]"
   - "[[Venture Philanthropy]]"
+  - "[[Private Equity]]"
   - "[[Deductible Gift Recipient]]"
   - "[[Evidence-Based Education]]"
   - "[[Return on Investment]]"
@@ -47,6 +48,7 @@ related_persons:
 related_facts:
   - "[[Social Ventures Australia]]"
   - "[[Australian Schools Plus]]"
+  - "[[McKinsey & Company]]"
   - "[[Evidence for Learning]]"
   - "[[Australian Education Research Organisation]]"
   - "[[CORE Education]]"
@@ -55,14 +57,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-20
-updated: 2026-10-30
+updated: 2026-12-15
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 澳大利亚风险投资家、[[Policy Entrepreneur\|政策企业家]]、商业银行家；[[Social Ventures Australia\|澳大利亚社会创投]]（Social Ventures Australia, SVA）创会首席执行官（2002–2014）；[[Australian Schools Plus\|澳大利亚学校加计划]]（[[Australian Schools Plus]]）首任董事长（2013–2018）；澳大利亚联邦总理与内阁部[[Social Impact Investing\|社会影响力投资]]工作组（Social Impact Investing Taskforce）主席（2019–2021）。
-> - **核心角色** 连接跨国金融资本、顶级咨询公司、联邦政府高层与公立教育系统的核心中介行动者（[[Boundary Spanner]]）；主导将美国与英国的[[Venture Philanthropy\|风险慈善]]及私募股权纪律系统引入澳大利亚公共治理。
+> - **核心角色** 连接跨国金融资本、顶级咨询公司、联邦政府高层与公立教育系统的核心中介行动者（[[Boundary Spanner]]）；主导将美国与英国的[[Venture Philanthropy\|风险慈善]]及[[Private Equity|私募股权]]纪律系统引入澳大利亚公共治理。
 > - **代表贡献** 创立全澳最大的风险慈善与影响力投资平台 SVA，推动建立首个面向弱势公立学校的免税募资法定慈善机构 Schools Plus，撰写回忆录《跳船》（*Jumping Ship*, 2016a）系统阐释商业纪律重塑社会公益的逻辑。[[Argument_Rowe_2023_ECNUROE\|(Rowe, 2023, pp. 520, 524, 526, 530)]]
 
 > [!citation-card] 将风投纪律植入社会与教育公益
@@ -74,7 +76,7 @@ updated: 2026-10-30
 
 > [!timeline] 生平与职涯
 > - **1986–2002** 任职于麦格理银行（Macquarie Bank），晋升为执行董事并联合创立麦格理直接投资部门（Macquarie Direct Investment），主导多项私募股权与风险资本运作。[[Argument_Rowe_2023_ECNUROE\|(Rowe, 2023, p. 520)]]
-> - **2002** 与麦肯锡公司（McKinsey & Company）荣休董事罗伯特·麦[[Diana Crane|克莱恩]]（Robert McLean）等人共同发起设立[[Social Ventures Australia\|澳大利亚社会创投]]（SVA），出任首任首席执行官，将商业银行纪律引入非营利领域。[[Argument_Rowe_2023_ECNUROE\|(Rowe, 2023, pp. 520, 524)]]
+> - **2002** 与[[McKinsey & Company|麦肯锡公司]]（McKinsey & Company）荣休董事罗伯特·麦[[Diana Crane|克莱恩]]（Robert McLean）等人共同发起设立[[Social Ventures Australia\|澳大利亚社会创投]]（SVA），出任首任首席执行官，将商业银行纪律引入非营利领域。[[Argument_Rowe_2023_ECNUROE\|(Rowe, 2023, pp. 520, 524)]]
 > - **2010** 因在[[Social Impact Investing\|社会投资]]与非营利治理领域的活动获颁澳大利亚员佐勋章（Member of the Order of Australia, AM）。
 > - **2013–2018** 在首期 Gonski 审查报告建议推动下，主导创立[[Australian Schools Plus\|澳大利亚学校加计划]]（Schools Plus）并出任首任董事长，推动联邦议会通过专项税法修正案赋予其覆盖全澳的[[Deductible Gift Recipient\|第一类可扣税赠款人]]（Deductible Gift Recipient Item 1, DGR1）特许资质。[[Argument_Rowe_2023_ECNUROE\|(Rowe, 2023, pp. 525, 530)]]
 > - **2014** 从 SVA 首席执行官职位卸任，随后代表机构在联邦议会发表政策演讲，持续以政策游说者身份推动国家[[Evidence-Based Education\|循证教育]]中介设立。[[Argument_Rowe_2023_ECNUROE\|(Rowe, 2023, p. 526)]]

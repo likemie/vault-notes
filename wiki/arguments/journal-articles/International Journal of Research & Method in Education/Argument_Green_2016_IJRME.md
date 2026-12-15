@@ -38,6 +38,7 @@ related_concepts:
   - "[[Problem Finding]]"
   - "[[Theories of Policy Change]]"
   - "[[Academic Achievement]]"
+  - "[[Global Middle Class]]"
   - "[[Heterogeneity]]"
   - "[[Literature Search]]"
   - "[[Publication Bias]]"
@@ -83,14 +84,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Green_2016_IJRME"
 argument_key: "Argument_Green_2016_IJRME"
 argument_display_title: "Beyond synthesis: Augmenting systematic review procedures with practical principles to optimise impact and uptake in educational policy and practice"
 argument_kind: "journal-article"
-argument_related_count: 51
+argument_related_count: 52
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -251,7 +252,7 @@ issuing_organization: ""
 > - **Wong et al. (2010) 实在论综合的突破** 该综述以医学教育为对象，遵循 Pawson (2006) 的实在论路线，追问“何种网络教育对谁在何种条件下有效”，并旨在为课程设计者提供优化指南、为学习者提供选课评估依据。团队将候选解释理论置于纳入文献中加以检验，识别出提升网络课程参与度与互动性的情境条件（如学习者需求与课程背景）。尽管研究团队坦承未能检验全部候选理论，其研究结论仍显著拓宽了一线教育者做决策与采取行动的空间。
 
 > [!case] 案例二：研究者自发元分析引发监管机构数据公开（Woolf et al., 2011）
-> - **研究触发与制度响应** Woolf et al. (2011) 开展了一项关于医学生与医生族裔对[[Academic Achievement|学业表现]]影响的元分析，这项由研究者自发开展的研究直接促使英国医学总会（General Medical Council, GMC）着手分析并公开国家受训医生调查中的族裔数据。
+> - **研究触发与制度响应** Woolf et al. (2011) 开展了一项关于医学生与医生族裔对[[Academic Achievement|学业表现]]影响的元分析，这项由研究者自发开展的研究直接促使英国医学总会（General Medical Council, [[Global Middle Class|GMC]]）着手分析并公开国家受训医生调查中的族裔数据。
 > - **作用边界与启示** 该综述并未直接告诉教育者如何消除族裔成绩差距，但明确建议未来研究阐明表现差距的成因并检验改进干预措施，印证了即便未能直接给出操作方案，清晰界定制度性问题同样能够撬动监管层面的实质行动。
 
 > [!contrast-table] 网络健康教育两项代表性综述的问题框定与实践效用比较

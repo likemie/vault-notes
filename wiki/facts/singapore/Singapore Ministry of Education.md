@@ -10,7 +10,7 @@ subtype: organization
 region: singapore
 fact_region: "singapore"
 fact_kind: "organization"
-fact_related_count: 50
+fact_related_count: 51
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -23,6 +23,7 @@ tags:
   - theme/educational-governance
   - theme/educational-policy
 related_concepts:
+  - "[[Multilingualism]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Quality Education]]"
   - "[[School Autonomy]]"
@@ -82,7 +83,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -101,7 +102,7 @@ updated: 2026-12-14
 > [!org-evolution] 组织发展历程
 > - **1955–1978** **生存导向与国家建构期**
 >
->   整合多元语言源流学校，确立统一的[[National Education|国民教育]]管理架构与通用英语双语制度。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 55–56)]]
+>   整合[[Multilingualism|多元语言]]源流学校，确立统一的[[National Education|国民教育]]管理架构与通用英语双语制度。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 55–56)]]
 >
 >   - **1956** 采纳《[[All-Party Report on Chinese Education|各党派华文教育报告书]]》，确立以双语并重为核心的教育整合政策方向。
 >   - **1965** 独立后成立首届内阁教育部，全面收紧民办与族群学校办学权，确立国家统管模式。

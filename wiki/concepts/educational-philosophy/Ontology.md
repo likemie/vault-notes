@@ -10,7 +10,7 @@ aliases:
 summary: "关于实在本质的哲学假设，决定研究者如何看待社会现象的存在方式；在教育心理学中，也指代个体对知识属性进行分类的心智认知系统。"
 type: concept
 domain: "educational-philosophy"
-related_count: 58
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Co-invention]]"
   - "[[Externalization]]"
   - "[[Knowledge Power]]"
+  - "[[Natural Order]]"
   - "[[Assemblage]]"
   - "[[Network Governance]]"
   - "[[Philosophical Aesthetics]]"
@@ -85,7 +86,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -214,7 +215,7 @@ updated: 2026-12-07
 > > [!axis] 客观实在论 vs 唯名论与社会建构
 > > 争论社会现实是外在硬性的客观规律，还是主体意义赋予与语言符号的发明物。
 > >
-> > - **客观实在论阵营（Burrell & Morgan, 1979）** 坚信客体具有独立于知觉者的客观存在；社会结构与组织如同自然法则般支配人类行动，应通过受控测量探求运行通则。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
+> > - **客观实在论阵营（Burrell & Morgan, 1979）** 坚信客体具有独立于知觉者的客观存在；社会结构与组织如同[[Natural Order|自然法则]]般支配人类行动，应通过受控测量探求运行通则。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
 > > - **唯名论与建构论阵营（Greenfield, 1975）** 坚信概念是人类发明的指称标签，不存在独立于知觉者的实体，社会现实完全是主体意义赋予与情境建构的产物。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 185)]]
 >
 > > [!axis] 静态物理容器背景观 vs 关系性装配大写背景观

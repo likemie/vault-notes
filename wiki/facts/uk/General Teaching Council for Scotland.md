@@ -10,7 +10,7 @@ subtype: organization
 region: "uk"
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[Knowledge Co-production]]"
   - "[[Initial Teacher Training]]"
+  - "[[Teacher Qualifications]]"
   - "[[Document]]"
   - "[[School Leadership]]"
   - "[[Literature Search]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-11-02
+updated: 2026-12-15
 ---
 
 ---
@@ -57,7 +58,7 @@ updated: 2026-11-02
 > - **成立时间 / 创设背景** 依据 1965 年《苏格兰教学委员会法案》（*Teaching Council (Scotland) Act 1965*）正式创设，旨在响应苏格兰教育界对教师专业化地位与自我监管的长期诉求。2011 年通过《公共服务改革法案》（*Public Services Reform (Scotland) Order 2011*），于 2012 年 4 月正式脱离政府直接行政架构，改制为完全独立的法定专业慈善实体。
 > - **总部地点 / 业务辐射** 总部设于苏格兰首府爱丁堡（Edinburgh），监管业务覆盖苏格兰全境所有公立与私立初等、中等学校、特殊教育学校及[[Initial Teacher Training\|初始教师教育]]（ITE）机构。
 > - **法人属性与经费基础** 独立的法定专业监管法人（Statutory Regulatory Body / Registered Charity）；运行经费主要来源于全体注册教师缴纳的年度专业注册费（Registration Fees），保持了高度的财政与政治独立性。
-> - **核心宗旨与法定职责** 确保苏格兰教育工作者具备高标准的专业素养；负责教师资格审查与注册登记、初始师训课程认证、制定与推行教师专业标准、监督教师专业更新（Professional Update, PU）体系以及处理严重不端行为纪律审查。
+> - **核心宗旨与法定职责** 确保苏格兰教育工作者具备高标准的专业素养；负责[[Teacher Qualifications|教师资格]]审查与注册登记、初始师训课程认证、制定与推行教师专业标准、监督教师专业更新（Professional Update, PU）体系以及处理严重不端行为纪律审查。
 
 ---
 

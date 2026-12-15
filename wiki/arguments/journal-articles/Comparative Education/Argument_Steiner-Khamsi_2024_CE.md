@@ -74,6 +74,7 @@ related_concepts:
   - "[[Normal School]]"
   - "[[Differentiated Instruction]]"
   - "[[Soft Power]]"
+  - "[[Global Education]]"
   - "[[Research Question]]"
   - "[[Unit of Analysis]]"
   - "[[Institutional Mimesis]]"
@@ -151,16 +152,16 @@ part_of:
   - "[[Comparative Education]]"
 status: draft
 created: 2026-09-11
-updated: 2026-12-13
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Steiner-Khamsi_2024_CE"
 argument_key: "Argument_Steiner-Khamsi_2024_CE"
 argument_display_title: "Governance by numbers 2.0: policy brokerage as an instrument of global governance in the era of information overload"
 argument_kind: "journal-article"
-argument_related_count: 119
-argument_related_level: 11
-argument_related_stars: "💎💎💎⭐⭐"
+argument_related_count: 120
+argument_related_level: 12
+argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
 journal: Comparative Education
 book_title: ""
@@ -449,7 +450,7 @@ issuing_organization: ""
 > [!citation-card] [[Global Education Governing Complex\|全球教育治理复合体]]的武器化知识
 > 目前，教育领域的五大巨头（[[Global Partnership for Education\|全球教育伙伴关系]]、[[OECD\|经合组织]]、[[UNESCO\|联合国教科文组织]]、[[UNICEF\|联合国儿童基金会]]、[[World Bank\|世界银行]]）都在[[Soft Power by Hard Facts\|以硬事实施展软权力]]。五大组织连同其资助者（成员国、跨国企业、私人基金会）共同构成了全球教育治理复合体；该复合体将特定类型的知识——即可量化、可比较且可标准化的知识——武器化，用以迫使各国政府为达成各项国际目标与指标承担问责责任。
 >
-> *By now, all Big Five in the education sector (Global Partnership for Education, OECD, UNESCO, UNICEF, World Bank) exert '[[Soft Power]] by hard facts' (Niemann and Martens 2018). Combined, the Big Five and their funders (member states, businesses, private foundations) constitute a 'global education governing complex' (Ydesen 2019) that weaponises a particular kind of knowledge – quantifiable, comparable, and standardizable – in order to hold governments accountable for the achievement of international goals and targets.*
+> *By now, all Big Five in the education sector (Global Partnership for Education, OECD, UNESCO, UNICEF, World Bank) exert '[[Soft Power]] by hard facts' (Niemann and Martens 2018). Combined, the Big Five and their funders (member states, businesses, private foundations) constitute a '[[Global Education|global education]] governing complex' (Ydesen 2019) that weaponises a particular kind of knowledge – quantifiable, comparable, and standardizable – in order to hold governments accountable for the achievement of international goals and targets.*
 
 > [!citation-card] 信息过载与理性决策假象的破灭
 > 认为更多知识能够消除歧义并促进[[Evidence-Based Policy-Making|循证决策]]是一种误解，事实恰恰相反。当今的信息过载，恰恰为那些能够选择性吸纳研究成果、将科研发现精炼转化为政策证据并进行定向转译的机构与个人提供了滋生的土壤。在充满歧义的决策情境中，核心问题演变为：政策中介机构如何让决策者确信，自己已经穷尽了得出结论与政策建议的各种思考方式？

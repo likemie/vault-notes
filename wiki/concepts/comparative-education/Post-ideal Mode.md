@@ -8,7 +8,7 @@ aliases:
 summary: "特里斯坦·邦内尔提出的国际学校发展阶段概念，指 2006 年成型并于 2014 年主导全球市场的非认证、商业驱动、营利性、教授非国际课程且主要面向本土生源的办学模式，在匍匐的新自由主义驱动下打破了旧纪元理想主义与全球主义的传统连续谱平衡。"
 type: concept
 domain: "comparative-education"
-related_count: 30
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Internationalism]]"
   - "[[Intercultural Understanding]]"
+  - "[[Private Equity]]"
   - "[[International-mindedness]]"
   - "[[Sovereign Wealth Funds]]"
   - "[[Global Middle Class]]"
@@ -50,6 +51,7 @@ related_facts:
   - "[[Nord Anglia Education]]"
   - "[[GEMS Education]]"
   - "[[ISC Research]]"
+  - "[[Cognita]]"
 related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
@@ -76,7 +78,7 @@ updated: 2026-12-15
 > *I had characterised the ‘Post-ideal’ mode in the main by the growing scene of non-accredited networks of commercially driven schooling delivering for-profit a non-international curriculum aimed primarily at ‘locals’. This model, a form of ‘slouching beast neoliberalism’ (Ball, 2016) is driving the current and projected growth of GEMIS.*
 
 > [!boundary]- 概念边界
-> - 区别于 **理想主义模式（Ideal Mode）** — 理想主义模式盛行于 20 世纪后半叶，多为非营利[[Independent Schools Initiative|独立学校]]，依托家长合作社或使馆资助，服务跨国流动外籍子女，以全球和平与跨文化理解为使命；后理想主义模式则以商业营利、私募股权持股与服务本国中产阶层为核心特征。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 35–39)]]
+> - 区别于 **理想主义模式（Ideal Mode）** — 理想主义模式盛行于 20 世纪后半叶，多为非营利[[Independent Schools Initiative|独立学校]]，依托家长合作社或使馆资助，服务跨国流动外籍子女，以全球和平与跨文化理解为使命；后理想主义模式则以商业营利、[[Private Equity|私募股权]]持股与服务本国中产阶层为核心特征。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 35–39)]]
 > - 区别于 **[[Globalised English Medium of Instruction Schools|GEMIS]]** — GEMIS 是涵盖所有非英语国家英语媒介学校的中性分类总称（既包括旧纪元[[International-mindedness|国际情怀]]精英校，也包括商业双语融合校）；后理想主义模式则是其中推动 2006 年以来高速增长的特定商业化运作模式。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 8–10, 37–38)]]
 
 ---
@@ -103,7 +105,7 @@ updated: 2026-12-15
 > **理论模型重构维度** 解释为何 2014 年以来的国际学校扩张使早期社会学二分框架失效。
 >
 > > [!claim] Bunnell, T.
-> > **连续谱重心向市场务实端剧烈偏移** 旧纪元[[Document|文献]]常借涂尔干与滕尼斯的二分法，将[[Internationalism|国际主义]]与[[Globalism|全球主义]]简化为“方法连续谱”（Bunnell, 2014, pp. 40–42）。2013 年 4 月 KKR 收购含南岸国际学校在内的 Cognita 集团，标志延续至 2006 年全面成型的后理想主义模式彻底打破原有平衡，将整个学校[[Champ|场域]]重心大幅推向市场主导的务实“全球主义”一端，与[[Internationalization of Higher Education|高等教育国际化]]领域同时期“理想时代终结”的转向相呼应（Brandenburg & De Wit, 2011）。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 37–38)]]
+> > **连续谱重心向市场务实端剧烈偏移** 旧纪元[[Document|文献]]常借涂尔干与滕尼斯的二分法，将[[Internationalism|国际主义]]与[[Globalism|全球主义]]简化为“方法连续谱”（Bunnell, 2014, pp. 40–42）。2013 年 4 月 KKR 收购含南岸国际学校在内的 [[Cognita]] 集团，标志延续至 2006 年全面成型的后理想主义模式彻底打破原有平衡，将整个学校[[Champ|场域]]重心大幅推向市场主导的务实“全球主义”一端，与[[Internationalization of Higher Education|高等教育国际化]]领域同时期“理想时代终结”的转向相呼应（Brandenburg & De Wit, 2011）。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 37–38)]]
 
 > [!concept-proposition] 命题二｜后理想主义扩张在剥离国际认证的同时制造了概念正当性与[[Geopolitics|地缘政治]]脆弱性
 > **制度合法性危机维度** 揭示商业化快速扩张为何反而动摇了东道国与消费者的信任基础。

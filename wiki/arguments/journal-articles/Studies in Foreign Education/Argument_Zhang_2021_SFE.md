@@ -22,13 +22,13 @@ tags:
   - source/journal-article
 related_concepts:
   - "[[International Baccalaureate]]"
+  - "[[International Schools]]"
   - "[[Teacher Quality]]"
   - "[[Competitiveness]]"
   - "[[Culture War]]"
   - "[[Neoliberalism]]"
   - "[[Pragmatic Paradigm]]"
   - "[[IB Diploma Programme]]"
-  - "[[International Schools]]"
   - "[[International-mindedness]]"
   - "[[Global Perspectives]]"
   - "[[Foreign Languages]]"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[College and Career Readiness]]"
   - "[[STEM Education]]"
   - "[[Summer Vacation Length]]"
+  - "[[Global Competence]]"
   - "[[International Education]]"
   - "[[Creativity]]"
   - "[[Social-Emotional Learning]]"
@@ -50,10 +51,14 @@ related_concepts:
   - "[[International Understanding]]"
   - "[[Ideal Learner]]"
   - "[[Student Motivation]]"
+  - "[[College Retention]]"
   - "[[Theory of Knowledge]]"
   - "[[Extended Essay]]"
   - "[[Adjustment to College]]"
   - "[[Global Citizenship]]"
+  - "[[Multilingualism]]"
+  - "[[Intercultural Understanding]]"
+  - "[[Global Engagement]]"
   - "[[Constructivist Paradigm]]"
   - "[[Study Abroad]]"
   - "[[Curricular Form]]"
@@ -79,6 +84,9 @@ related_instruments: []
 related_persons:
   - "[[Tristan Bunnell]]"
 related_facts:
+  - "[[United Nations International School]]"
+  - "[[National Center for Education Statistics]]"
+  - "[[EdStats]]"
   - "[[Elementary and Secondary Education Act of 1965]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Every Student Succeeds Act]]"
@@ -89,6 +97,7 @@ related_facts:
   - "[[National Academy of Sciences]]"
   - "[[Rising Above the Gathering Storm 2007]]"
   - "[[Ministry of Education of the People's Republic of China]]"
+  - "[[Ford Foundation]]"
   - "[[UNESCO]]"
   - "[[Adequate Yearly Progress]]"
   - "[[United States Department of Education]]"
@@ -111,9 +120,9 @@ title: "Argument_Zhang_2021_SFE"
 argument_key: "Argument_Zhang_2021_SFE"
 argument_display_title: "勇于开放：IB为何会在美国公立学校中获得快速发展"
 argument_kind: "journal-article"
-argument_related_count: 72
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 81
+argument_related_level: 8
+argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 journal: "Studies in Foreign Education"
 book_title: ""
@@ -125,7 +134,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> [[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）项目由国际文凭组织（International Baccalaureate Organization，IBO）于 1968 年在瑞士日内瓦创立，最初面向外交官子女等国际流动儿童提供大学入学资格证书。1991 年引入中国后，IB 主要集中于私立机构且伴随公办国际班禁令与义务教育境外课程收紧；与之形成鲜明对照，1971 年美国第一所私立 IB 高中[[United Nations International School|联合国国际学校]]（United Nations International School，UNIS）在纽约成立后，IB 却在美国公立学校体系中实现大规模扩张，呈现出从精英走向大众的独特路径。究竟哪些联邦教育政策因素推动了 IB 在美国公立学校的快速发展？大规模公立化实施对美国教育质量、教育公平、学校国际化与[[Teacher Quality|教师质量]]产生了何种实证影响？美国社会围绕 IB 的本土争议又在多大程度上影响了其发展轨迹？
+> [[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）项目由国际文凭组织（International Baccalaureate Organization，IBO）于 1968 年在瑞士日内瓦创立，最初面向外交官子女等国际流动儿童提供大学入学资格证书。1991 年引入中国后，IB 主要集中于私立机构且伴随公办国际班禁令与义务教育境外课程收紧；与之形成鲜明对照，1971 年美国第一所私立 IB 高中[[United Nations International School|联合国国际学校]]（United Nations [[International Schools|International School]]，UNIS）在纽约成立后，IB 却在美国公立学校体系中实现大规模扩张，呈现出从精英走向大众的独特路径。究竟哪些联邦教育政策因素推动了 IB 在美国公立学校的快速发展？大规模公立化实施对美国教育质量、教育公平、学校国际化与[[Teacher Quality|教师质量]]产生了何种实证影响？美国社会围绕 IB 的本土争议又在多大程度上影响了其发展轨迹？
 
 > [!claim] 核心主张
 > IB 能在美国公立学校快速发展，主要得益于美国联邦政府在提质促公平、问责标准化、提升全球[[Competitiveness|竞争力]]与推进教育国际化四条政策主线上的长期支持。借由地方分权留出的空间与联邦直接拨款，IB 在公立学校大规模落地后，不仅维持了高于全美平均的大学入学、保留与毕业水平，还明显改善了低收入与少数族裔学生的升学机会，带动学校走向国际化并促进教师专业成长。尽管本土传统派、中产家长与地方保守派发起了[[Culture War|文化战争]]式的抵制，但在[[Neoliberalism|新自由主义]]与[[Pragmatic Paradigm|实用主义]]主导的政策共识下，这些异议始终停留在主流之外，IB 仍在争议中持续扩展。
@@ -133,7 +142,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 1971 年至 2020 年底 IB 项目，重点为国际文凭大学预科项目（[[IB Diploma Programme|International Baccalaureate Diploma Programme]]，IBDP）在美国公立学校体系中的政策成因、追踪成效与社会争议。
 > - **张力** 跨国精英课程与大众公立教育之间的生源转型、联邦质量与竞争力诉求与地方保守主义文化抵制之间的冲突、低收入群体受教育机会扩大与阶层内部学业差距延续之间的并存。
-> - **贡献** 将美国 IB 公立化系统归因于四条联邦教育政策主线，整合威斯康辛大学、[[National Center for Education Statistics|美国教育统计中心]]（National Center for Education Statistics，NCES）与斯坦福研究基金会（Stanford Research Institute，SRI Education）的纵向数据检验其质量与公平效应，并为中国国际教育政策提供开放本土化的比较参照。
+> - **贡献** 将美国 IB 公立化系统归因于四条联邦教育政策主线，整合威斯康辛大学、[[National Center for Education Statistics|美国教育统计中心]]（National Center for [[EdStats|Education Statistics]]，NCES）与斯坦福研究基金会（Stanford Research Institute，SRI Education）的纵向数据检验其质量与公平效应，并为中国国际教育政策提供开放本土化的比较参照。
 
 > [!contrast-table] 中美两国 IB 发展格局与政策取向对照（截至 2020 年底）
 > | 比较维度 | 中国情境 | 美国情境 |
@@ -230,7 +239,7 @@ issuing_organization: ""
 > [!sub-claim] 4. 美国国际教育战略借重 IB 理念，反过来也带出了 IB 的美国化
 
 > [!timeline] 1988–2018 年美国国际教育战略的变化
-> - 1988 年与 1998 年 随着全球经济一体化加速，《为全球胜任力而教》与《为全球胜任力而教：美国未来的通行证》等报告出台，强调培养创新能力、批判性思维与处理国际事务的能力。
+> - 1988 年与 1998 年 随着全球经济一体化加速，《为[[Global Competence|全球胜任力]]而教》与《为全球胜任力而教：美国未来的通行证》等报告出台，强调培养创新能力、批判性思维与处理国际事务的能力。
 > - 2001 年后 9·11 事件促使美国社会认识到须让每个学生理解不同国家与文化群体的想法，并与不同语言、习俗及政治社会价值观者有效合作，推动加强国家国际教育战略（Hunter, 2003）。
 > - 2012 年 11 月 [[United States Department of Education|美国联邦教育部]]颁布《[[U.S. Department of Education International Strategy|美国教育部国际战略]] 2012–2016》，确立加强美国教育发展与提高美国教育世界排名两大目标；时任教育部长邓肯（Duncan）强调，美国欲在世界经济领域保持领先，必须推进[[International Education|国际教育]]改革，借鉴他国优质课程评价经验以培养国际化人才（马毅飞和谭可, 2015, pp. 62–66；U.S. Department of Education, 2014）。
 > - 2018 年 联邦教育部修订《国际教育战略》，将目标进一步强化为提升美国教育与推进美国教育的国际优先地位，提出提升所有美国学生的[[Global Competence|全球和文化素养]]（global and cultural competencies），包含多语言掌握、批判性思维、[[Creativity|创造力]]、沟通与合作、[[Social-Emotional Learning|社会情感能力]]、区域知识和[[Language Skills|语言能力]]，以及理解欣赏[[Multiculturalism|多元文化]]宗教观点并从多角度专业化解决问题的能力（U.S. Department of Education, 2018）。
@@ -270,7 +279,7 @@ issuing_organization: ""
 >
 > 资料来源：Cataldi and KewalRamani (2009)。
 
-> [!evidence-grid] 大学保留率、毕业率与名校录取表现
+> [!evidence-grid] [[College Retention|大学保留率]]、毕业率与名校录取表现
 > - **[[College Retention|大学保留率]]** IBDP 毕业生第一年保留率（大一升大二）达 98%，两年保留率（大一升大三）在取得文凭学生中为 96%、未取得文凭学生中为 95%，几乎不受是否获颁文凭影响，远高于 2010 年全美 77% 的两年保留率（NCHEMS, 2010）。
 > - **四年与六年毕业率** 所有入学 IBDP 毕业生 4 年毕业率为 79%、6 年毕业率为 83%；私立院校（4 年 84%、6 年 86%）仅略高于公立院校（4 年 76%、6 年 81%）；取得文凭者（4 年 84%、6 年 87%）明显高于未取得文凭者（4 年 66%、6 年 72%），而两类群体的 6 年毕业率均大幅超过 2009 年全美 56% 的平均水平。
 > - **名校录取认可度** 录取 IBDP 毕业生人数最多的 25 所四年制大学中有 19 所位列全美排名前 100，包含宾夕法尼亚大学与康奈尔大学两所常春藤院校，显示高质量高校对 IB 学术标准的认可。
@@ -366,7 +375,7 @@ issuing_organization: ""
 > [!feature] IB 怎样带动美国教师专业成长
 > - **探究取向与多样化课堂策略** IB 教师常用[[Differentiated Instruction|差异化教学]]、[[Scaffolding|脚手架]]、体验式学习、基于探究的教学、[[Cooperative Learning|合作学习]]、以学生为中心的教学及[[Constructivist Instruction|建构主义教学法]]；与美国传统中学教师相比，IB 教师[[Classroom Management|课堂管理]]更有效多样，更注重[[Individualised Instruction|个性化教学]]、有效沟通、学生指导与高阶思维培养（Culross & Tarver, 2011, pp. 231–243）。
 > - **多元课堂评估与支持性[[Student-Teacher Relationship|师生关系]]** 课堂评估环节采用小组讨论、学生主导演示、大声朗读、课堂演讲以及动手设计和制作作品等多元方式；同时，IB 教师在课堂中表现出更多关怀、鼓励与尊重，更易与学生建立支持性关系（Hutchings, 2010, pp. 7–10）。
-> - **制度化力量重塑教育者身份** 沉浸在 IB 的工作方式中会改变教师理解与解释教育现象及教学法的方式，各类制度化力量实质性塑造出独特的教育信念、价值观与 IB [[Teacher Identity|教育者身份认同]]（Bunnell et al., 2019, pp. 241–260）。
+> - **制度化力量重塑教育者身份** 沉浸在 IB 的工作方式中会改变教师理解与解释教育现象及教学法的方式，各类制度化力量实质性塑造出独特的教育信念、价值观与 IB 教育者身份认同（Bunnell et al., 2019, pp. 241–260）。
 > - **课程自主权激发教学创造力** IB 给予教师充分的自主空间，要求在课程与[[Instructional Design|教学设计]]中融入全球意识、批判性思维与[[Inquiry-Based Learning|探究学习]]，促使教师发挥高度教学创造力；当教师充当学习促进者时，学生更加活跃，师生共同成为学习的共同创造者（Turner, 2013, pp. 23–40；Pendergast et al., 2014, pp. 16–25）。
 
 ---

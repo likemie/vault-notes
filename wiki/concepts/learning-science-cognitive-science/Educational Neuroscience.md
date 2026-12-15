@@ -11,7 +11,7 @@ aliases:
 summary: "将神经科学发现应用于教育实践的跨学科领域，主张以大脑学习机制为依据解释并约束教学设计；在发展中面临跨层次转化的垂直问题，并因生物简化主义、历史优生学阴影与商业捕获风险而受到教育社会学批判。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -41,6 +41,7 @@ related_concepts:
 related_theories:
   - "[[Punctuated Equilibrium Theory]]"
   - "[[Layered Abstraction Framework]]"
+  - "[[Sociocultural Theory]]"
 related_methods:
   - "[[Functional Magnetic Resonance Imaging]]"
   - "[[Electroencephalography]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-12-12
 ---
 
 > [!critique] 生物简化主义的政治风险与权力机制
-> - **生物简化主义对社会学视角的抹杀** 脑[[Scientific Method|科学方法]]将发生在人际互动与具体情境中的复杂学习窄化为单一脑生理反应，挑战[[Lev Vygotsky|维果茨基]]社会文化理论；正如 Rose and Rose（1976）指出，脑科学绝不能用来消解社会学，生物学与社会学之间应当存在辩证互动（p. 121）。
+> - **生物简化主义对社会学视角的抹杀** 脑[[Scientific Method|科学方法]]将发生在人际互动与具体情境中的复杂学习窄化为单一脑生理反应，挑战[[Lev Vygotsky|维果茨基]][[Sociocultural Theory|社会文化理论]]；正如 Rose and Rose（1976）指出，脑科学绝不能用来消解社会学，生物学与社会学之间应当存在辩证互动（p. 121）。
 > - **优生学历史阴影与神经推理滥用** 神经推理曾作为压迫性技术的科学外衣，例如澳大利亚强制同化原住民儿童的“被偷走的一代”政策与纳粹德国的强制绝育及种族卫生政策均曾援引脑生理学论证（Zeidman, 2020）。
 > - **隐性种族主义与缺陷思维固化** 将人类体验简化为大脑工作记忆容量的赤字思维，容易演变为针对低[[Socioeconomic Status|社会经济地位]]（SES）或弱势学生的隐性种族主义（Gillborn, 2016），将资源匮乏导致的结果解释为大脑生理或化学缺陷，从而合理化分流与排斥（Rose & Rose, 1976, p. 121）。
 > - **新监管网络与商业捕获** 强制性大纲认证易建立对师生的严密监视与训诫网络（Rose & Rose, 1976）；部分政策游说中介组织缺乏神经科学正式训练，倾向于代表商业利益推销脑力培训方案（Choudhury & Wannyn, 2022）。

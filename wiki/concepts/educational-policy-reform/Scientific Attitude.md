@@ -10,7 +10,7 @@ aliases:
 summary: "指个体与公众在面对自然现象、实证证据与公共决策时所秉持的理性探究倾向与价值取向，涵盖实证怀疑、拥抱不确定性、开放反思等认识论心智，并在历史教育改革（如1920年代民国新教育）与现代公众科学态度调查（如PAS 2025）中扮演核心话语功能。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 47
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,6 +24,7 @@ tags:
   - period/republican-china
   - educational-policy-reform
 related_concepts:
+  - "[[Student Attitude]]"
   - "[[Epistemology]]"
   - "[[Rote Learning]]"
   - "[[Critical Thinking]]"
@@ -80,13 +81,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] Scientific Attitude
-> 科学态度（Scientific Attitude / Disposition）指个体与社会公众在认识世界、评估证据与参与决策过程中所秉持的理性倾向、认知心智与价值规范。在教育[[Epistemology\|认识论]]层面，它要求尊重客观实证、批判性审视多源证据、理解科学知识的暂定性与不确定性；在教育改革与政策史层面，它是 1920 年代中国[[New Education Movement\|新教育运动]]以客观事实、实验渐进与精细研究取代激进空想的纲领原则；在当代科技治理与大众传播层面，它表现为公众对科学的信任、对建设性解决方案的信息渴求，以及科研共同体主动披露局限、恪守传播诚信的伦理自律。[[Argument_Zhou_2024_CE\|(Zhou & Westberg, 2024, pp. 619–620)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, p. 30)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch02\|(The Royal Society, 2026, p. 47)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch03\|(The Royal Society, 2026, p. 62)]]
+> 科学[[Student Attitude|态度]]（Scientific Attitude / Disposition）指个体与社会公众在认识世界、评估证据与参与决策过程中所秉持的理性倾向、认知心智与价值规范。在教育[[Epistemology\|认识论]]层面，它要求尊重客观实证、批判性审视多源证据、理解科学知识的暂定性与不确定性；在教育改革与政策史层面，它是 1920 年代中国[[New Education Movement\|新教育运动]]以客观事实、实验渐进与精细研究取代激进空想的纲领原则；在当代科技治理与大众传播层面，它表现为公众对科学的信任、对建设性解决方案的信息渴求，以及科研共同体主动披露局限、恪守传播诚信的伦理自律。[[Argument_Zhou_2024_CE\|(Zhou & Westberg, 2024, pp. 619–620)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, p. 30)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch02\|(The Royal Society, 2026, p. 47)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch03\|(The Royal Society, 2026, p. 62)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 科学态度不仅指向个体心理层面的探究好奇心与证据怀疑论，更是联结科学共同体、媒体生态与大众民主协商的社会文化规范。

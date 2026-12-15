@@ -8,7 +8,7 @@ aliases:
 summary: "关于知识本质、形式与获取方式的哲学假设，在研究哲学中决定不同范式的有效知识判准；在教育心理学与学习科学中，表现为个体心智协调主观与客观维度的认识论理解演进。"
 type: concept
 domain: "educational-philosophy"
-related_count: 180
+related_count: 183
 related_level: 18
 related_stars: "💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -112,6 +112,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Evidence-Based Education]]"
+  - "[[Determinism]]"
 related_theories:
   - "[[World-Systems Theory]]"
   - "[[Tianxia Heuristic]]"
@@ -200,14 +201,16 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
   - "[[Argument_Zierer_2015_KAS]]"
   - "[[Argument_Volmari_2025_CE]]"
+  - "[[Argument_Seddon_2023_CE]]"
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 related_instruments: []
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -475,5 +478,5 @@ updated: 2026-12-13
 > - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 对照表象认识论与杜威交易认识论，揭示实验方法与旁观者知识观的内在矛盾及[[Evidence-Based Education|循证教育]]的结构性知识缺陷（pp. 494–496）。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 区分真理的认识论沟通属性与本体论实体预设，论证统计概率透镜与现象学透镜在共同效度准则下实现互补。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 批判科学比较教育对实证测量的独占，主张转向融合科学、人文与传播的三重行星认识论以回应人类世（pp. 452–453）。
-> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 提出以贝叶斯概率性认识论为有效性知识体系辩护，将效应量界定为随调节变量与新证据动态更新的条件性概率估计，回应线性决定论批评。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 提出以贝叶斯概率性认识论为有效性知识体系辩护，将效应量界定为随调节变量与新证据动态更新的条件性概率估计，回应线性[[Determinism|决定论]]批评。
 

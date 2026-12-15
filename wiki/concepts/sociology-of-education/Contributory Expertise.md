@@ -8,7 +8,7 @@ aliases:
 summary: "实践者在特定物理与社会情境中通过长期实践积累的、兼具默会性与具身性的实践智慧与手艺知识，能够应对现场偶发挑战并促成实际成效的专门知识类型。"
 type: concept
 domain: "sociology-of-education"
-related_count: 25
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -38,13 +38,16 @@ related_concepts:
   - "[[Performativity]]"
   - "[[Epistemology]]"
   - "[[Learning Crisis]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Evidence-Informed Practice]]"
-related_theories: []
+related_theories:
+  - "[[Sociocultural Theory]]"
 related_methods:
   - "[[Accounts]]"
   - "[[Practitioner Enquiry]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Randall Collins]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Kelly_2025_ROE]]"
@@ -52,13 +55,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] Contributory Expertise
-> **贡献型专长（Contributory Expertise，亦称贡献专门知识、贡献专长）** 是专长社会学与[[Praxis|实践哲学]]中的基石概念，源于柯林斯（Harry Collins）与埃文斯（Robert Evans）的专长理论，后经埃亚尔（Gil Eyal）深化并引入公共政策与教育治理分析。该概念指行动者在具体实践[[Champ\|场域]]中，通过长期的经验浸润与受训反思所获得的[[Tacit Knowledge|默会知识]]、具身手艺（craft knowledge）与[[Phronesis\|实践智慧]]（实践智慧，phronesis）。具有贡献型专长的行动者能够直接克服现场的偶发性挑战与不确定性，“把事情做成”（get things done），其专业合法性直接根植于实践效能与情境化解决力。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, pp. 7–8)]]
+> **贡献型专长（Contributory Expertise，亦称贡献专门知识、贡献专长）** 是专长社会学与[[Praxis|实践哲学]]中的基石概念，源于[[Randall Collins|柯林斯]]（Harry Collins）与埃文斯（Robert Evans）的专长理论，后经埃亚尔（Gil Eyal）深化并引入公共政策与教育治理分析。该概念指行动者在具体实践[[Champ\|场域]]中，通过长期的经验浸润与受训反思所获得的[[Tacit Knowledge|默会知识]]、具身手艺（craft knowledge）与[[Phronesis\|实践智慧]]（实践智慧，phronesis）。具有贡献型专长的行动者能够直接克服现场的偶发性挑战与不确定性，“把事情做成”（get things done），其专业合法性直接根植于实践效能与情境化解决力。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, pp. 7–8)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向行动者身体与现场历史中积累的默会、情境依附性实践能力，与脱离现场的纯语言性[[Interactional Expertise\|交互型专长]]相对立。
@@ -66,7 +69,7 @@ updated: 2026-11-11
 > - **边界** 不等于脱离理论反思的狭隘[[Empiricism\|经验主义]]，亦不排斥吸收外在研究知识，但强调外在知识必须经由贡献专长的情境重构方能生效。
 
 > [!citation-card] 贡献型专长的具身手艺与受训判断力
-> 现场行动者与一线决策者的受训判断力构成了贡献型专家。他们能够轻松化解具体偶发环境下的重重挑战以促成实践。这类行动更适宜用社会文化视角来描摹，该视角承认实践能力的嵌入性与具身性特征；这种实践能力高度依托于在特定语境与环境中经多年经验习得的默会与本土理解。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, pp. 7–8)]]
+> 现场行动者与一线决策者的受训判断力构成了贡献型专家。他们能够轻松化解具体偶发环境下的重重挑战以促成实践。这类行动更适宜用[[Sociocultural Theory|社会文化视角]]来描摹，该视角承认实践能力的嵌入性与具身性特征；这种实践能力高度依托于在特定语境与环境中经多年经验习得的默会与本土理解。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, pp. 7–8)]]
 >
 > *These contributory experts readily overcome challenges within specific contingencies to get things done. Their activities are better captured by sociocultural [[Accounts]] that acknowledge the embedded and embodied nature of practical competence; one which draws heavily on tacit and local understandings learnt through many years of experience and particular to the contexts and circumstances in which they were acquired.*
 
@@ -149,7 +152,7 @@ updated: 2026-11-11
 
 > [!warning] 适用局限
 > - **[[Tacit Knowledge|默会知识]]的编码与跨情境迁移壁垒** 贡献型专长高度依附于特定学校与师生情境，难以直接脱水提炼为全国通用的标准化教案或政策清单。
-> - **过度防御可能演变为经验主义停滞** 当一线专业人员将贡献型专长作为拒绝一切外部实证检验的挡箭牌时，易导致学校丧失吸收前沿循证教学法的反思动力。
+> - **过度防御可能演变为经验主义停滞** 当一线专业人员将贡献型专长作为拒绝一切外部实证检验的挡箭牌时，易导致学校丧失吸收前沿[[Evidence-Based Teaching|循证教学]]法的反思动力。
 
 ---
 

@@ -7,9 +7,9 @@ aliases:
 summary: "由英国警务有效性中心推行的五维证据评价与质评量规矩阵，涵盖效应（Effect）、机制（Mechanism）、调节变量（Moderator）、实施（Implementation）与经济学评价（Economics）五个维度，各维度配备0–4级质评评分锚点，推动证据标准从单一效应量等级向多维因果机制与情境适切性量规演进。"
 type: instrument
 instrument_type: rubric
-instrument_related_count: 38
-instrument_related_level: 3
-instrument_related_stars: "💎"
+instrument_related_count: 40
+instrument_related_level: 4
+instrument_related_stars: "💎⭐"
 instrument_related_color: "#ffedd5"
 part_of: ""
 developers:
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Interaction Effect]]"
   - "[[Realism in International Relations]]"
   - "[[Going Native]]"
+  - "[[Implementation Science]]"
   - "[[Policy Brokerage]]"
   - "[[Paradigm]]"
 related_theories: []
@@ -65,6 +66,7 @@ related_methods:
   - "[[Mixed Methods Research]]"
   - "[[Mechanism Experiments]]"
   - "[[Meta-regression]]"
+  - "[[Cost-Effectiveness Analysis]]"
   - "[[Cost-Benefit Analysis]]"
 related_instruments: []
 related_persons:
@@ -77,7 +79,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-10-22
+updated: 2026-12-15
 ---
 
 ---
@@ -159,7 +161,7 @@ updated: 2026-10-22
 > | **1 级** | 基础流程概述 | 仅提供了干预活动的概要描述，未记录实施阻碍、剂量或依从度 | 宽泛的项目流程说明 |
 > | **2 级** | 明确操作要素 | 详细列出干预核心组件、操作手册与培训要求，但缺乏[[Implementation Fidelity\|实施保真度]]的量化监控 | 具有标准化手册但无系统保真度监测 |
 > | **3 级** | 保真度系统监控 | 运用量表或观察清单持续测量实施保真度、到达率与剂量，并记录[[Going Native\|本土化]]调试过程 | 规范的实施与过程评估（IPE） |
-> | **4 级** | 实施决定因素全景 | 系统识别了促进因素与系统性障碍，明晰维持高保真度的组织能力门槛与剂量反应关系 | 综合运用实施科学框架的纵向过程评估 |
+> | **4 级** | 实施决定因素全景 | 系统识别了促进因素与系统性障碍，明晰维持高保真度的组织能力门槛与剂量反应关系 | 综合运用[[Implementation Science\|实施科学]]框架的纵向过程评估 |
 
 > [!ref-table]- 维度 E：经济学评价评分标准
 > <span class="instrument-item-table-marker" aria-hidden="true"></span>
@@ -169,7 +171,7 @@ updated: 2026-10-22
 > |---|---|---|---|
 > | **0 级** | 无经济学信息 | 完全未提及干预的资金成本、资源消耗或经济收益 | 无成本数据报告 |
 > | **1 级** | 基础财务成本 | 仅报告了项目直接预算或单次购买价格，未核算间接成本与实施维持投入 | 单纯直接支出清单 |
-> | **2 级** | 成本效果分析 | 计算了获得单位产出改善的平均成本（Cost-Effectiveness Analysis, CEA），未做货币化收益转化 | 规范的成本效果比核算 |
+> | **2 级** | [[Cost-Effectiveness Analysis\|成本效果分析]] | 计算了获得单位产出改善的平均成本（Cost-Effectiveness Analysis, CEA），未做货币化收益转化 | 规范的成本效果比核算 |
 > | **3 级** | 规范成本效益核算 | 开展正规的[[Cost-Benefit Analysis\|成本效益分析]]（Cost-Benefit Analysis, CBA）或成本效用分析，折现计算净现值（NPV） | 具备贴现与货币化收益的 CBA |
 > | **4 级** | 全面社会效益评价 | 纳入多部门社会溢出效应与长期沉没成本，完成严格的蒙特卡洛敏感性分析与边际分析 | 跨部门综合经济学评价与敏感性检验 |
 

@@ -9,7 +9,7 @@ aliases:
 summary: "美国社会学家卢卡斯（Lucas）提出的教育分层理论，指出当某一教育阶段的数量普及使优势阶层接近饱和时，不平等将由数量获得差距转向学校声望与学科专业的定性质量分化，从而有效维持阶层优势。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 23
+theory_related_count: 24
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Study Abroad]]"
   - "[[Research Question]]"
   - "[[Socioeconomic Status]]"
+  - "[[Cultural Dissonance]]"
   - "[[Professional Interest]]"
   - "[[Economy of Experience]]"
 related_theories:
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -124,7 +125,7 @@ updated: 2026-11-19
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 处于教育规模高速扩张、总入学率显著提高但劳动力市场阶层流动固化的现代转型社会。
 > - **成立条件** 假定教育体系内部存在被广泛公认的院校声望层级（如常春藤盟校、罗素集团、双一流大学）与学科专业回报阶梯。
-> - **解释不足** 理论偏向宏观结构性与统计分流模式描述，难以细致刻画身处其中的微观个体如何主观体验文化失调、组织大学生活并调适行动策略。
+> - **解释不足** 理论偏向宏观结构性与统计分流模式描述，难以细致刻画身处其中的微观个体如何主观体验[[Cultural Dissonance|文化失调]]、组织大学生活并调适行动策略。
 > - **不能直接推出** 不能将所有专业选择差异均机械归咎于阶层规训，需排除真实的个体[[Professional Interest|学术志趣]]与文化价值信念驱动。
 
 ---

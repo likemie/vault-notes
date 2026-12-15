@@ -11,7 +11,7 @@ subtype: policy
 region: "global"
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 52
+fact_related_count: 58
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Development Turn in Comparative Education]]"
   - "[[Multilateral Development Bank]]"
   - "[[Performance Pay]]"
+  - "[[Inclusive Education]]"
   - "[[Neoliberalism]]"
   - "[[Disbursement-Driven Evaluation]]"
   - "[[Learning Crisis]]"
@@ -41,13 +42,14 @@ related_concepts:
   - "[[Development Education]]"
   - "[[Engineering Education]]"
   - "[[Heterogeneity]]"
-  - "[[Governing by Numbers]]"
   - "[[Discourse]]"
+  - "[[Governing by Numbers]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Critical Theory]]"
   - "[[Systems of Innovation]]"
   - "[[Typology of Educational Responses to Globalization]]"
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Fieldwork]]"
 related_instruments: []
@@ -55,6 +57,8 @@ related_persons:
   - "[[Chris Freeman]]"
   - "[[Claudio de Moura Castro]]"
   - "[[Kenneth King]]"
+  - "[[Frances Vavrus]]"
+  - "[[Lesley Bartlett]]"
   - "[[Val D. Rust]]"
 related_facts:
   - "[[UNESCO]]"
@@ -69,6 +73,7 @@ related_facts:
   - "[[UNESCO Institute for Statistics]]"
   - "[[Poverty Reduction Strategy Papers]]"
   - "[[Global Campaign for Education]]"
+  - "[[Organisations of the World of Work]]"
   - "[[International Monetary Fund]]"
   - "[[CORE Education]]"
   - "[[OECD]]"
@@ -82,10 +87,11 @@ related_arguments:
   - "[[Argument_Santos_Silova_2026_Discourse]]"
   - "[[Argument_King_2007_CE]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Chiu_2012_JCST]]"
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -127,7 +133,7 @@ updated: 2026-12-14
 > [!actor-grid] 实施角色分工
 > - **多边协调与统计监测方** [[UNESCO|联合国教科文组织]]（UNESCO）掌握全球议程倡导权，下属统计研究所（[[UNESCO Institute for Statistics|UIS]]）统一制定跨国比较指标并发布《[[Global Education Monitoring Report|全球教育监测报告]]》（GEMR）。
 > - **财政筹资与条件规制方** [[World Bank|世界银行]]（World Bank）依托[[Poverty Reduction Strategy Papers|减贫战略文件]]（PRSPs）与结构调整项目，将全民教育目标转化为放贷前置约束，牢牢掌控资金流向。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]
-> - **实地弱势干预方** [[UNICEF|联合国儿童基金会]]（UNICEF）聚焦边缘化女童、战乱冲突与难民营地，在一线实地推动全纳教育方案。
+> - **实地弱势干预方** [[UNICEF|联合国儿童基金会]]（UNICEF）聚焦边缘化女童、战乱冲突与难民营地，在一线实地推动[[Inclusive Education|全纳教育]]方案。
 > - **国家履约与民间监督主体** 受援国教育部与财政部编制 EFA 国家行动计划；同时本土民间社会网络（如全民教育非政府组织网络）承担独立核查责任，密切监督学校建设等外援项目的资金落地与分配透明度。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, p. 107)]]
 
 > [!pathways] 实施路径
@@ -152,7 +158,7 @@ updated: 2026-12-14
 ---
 
 > [!indicators] 评价指标
-> - **投入指标** 全球双边与多边教育官方发展援助（ODA）从 1990 年代年均不足 50 亿美元增长至 2010 年代逾 130 亿美元。
+> - **投入指标** 全球双边与多边教育官方发展援助（[[Organisations of the World of Work|ODA]]）从 1990 年代年均不足 50 亿美元增长至 2010 年代逾 130 亿美元。
 > - **过程指标** 全球百余个发展中国家颁布免费初等义务教育法令，废止公立小学学费。
 > - **产出与成效指标** 全球失学儿童数量从 1990 年的超 1 亿人骤降至 2015 年的 5,700 万人；全球初等教育净入学率达到 91%；初等教育男女入学性别鸿沟在绝大多数国家基本抹平。
 
@@ -213,11 +219,11 @@ updated: 2026-12-14
 > > [!axis] 宏观扫盲指标跨国可比性预设 vs 本土文化实践中识字内涵的[[Heterogeneity|异质性]]
 > > 围绕全民教育全球监测报告中的宏观统计指标是否具备实质跨国可比性的争论。
 > >
-> > - **批判与微观人类学视角（瓦夫鲁斯与巴特利特）** 指出《全民教育全球监测报告》（UNESCO, 2006）广泛宣称女性识字具有降低婴儿死亡率等普遍因果效应，但各国对“识字”的统计口径与测度标准差异巨大，单纯依赖宏观指标开展跨国比较容易使用缺乏真实可比性的数据；微观[[Fieldwork|田野研究]]表明识字是深嵌于地方文化脉络的异质实践，无法被还原为单一的标准化读写技能。[[Argument_Vavrus_2006_CICE|(UNESCO, 2006; Vavrus & Bartlett, 2006, pp. 95–96, 99)]]
+> > - **批判与微观人类学视角（[[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]）** 指出《全民教育全球监测报告》（UNESCO, 2006）广泛宣称女性识字具有降低婴儿死亡率等普遍因果效应，但各国对“识字”的统计口径与测度标准差异巨大，单纯依赖宏观指标开展跨国比较容易使用缺乏真实可比性的数据；微观[[Fieldwork|田野研究]]表明识字是深嵌于地方文化脉络的异质实践，无法被还原为单一的标准化读写技能。[[Argument_Vavrus_2006_CICE|(UNESCO, 2006; Vavrus & Bartlett, 2006, pp. 95–96, 99)]]
 > > - **多边监测与统计规划立场** 强调建立全球统一的扫盲与入学基准是评估发展中国家履约进展、动员国际官方发展援助（ODA）并向主权政府施加同侪问责压力的必要管理工具。
 >
 > > [!axis] 西方典范二元预设 vs 南方关联性传统世界观
-> > 围绕全民教育话语是否隐含西方中心主义的价值预设展开讨论。
+> > 围绕全民教育[[Discourse|话语]]是否隐含西方中心主义的价值预设展开讨论。
 > >
 > > - **[[UNESCO|教科文组织]]全民教育主流设计** 以西方政府体制、经济模式与个体权利框架作为隐含参照典范，要求全球南方国家向既定现代性指标看齐（Lee & Friedrich, 2011）。
 > > - **非洲传统世界观批判视角（Avoseh, 2001; Lee & Friedrich, 2011）** 指出许多非洲南方社会的世界观植根于精神世界与人类关系的深层关联性，强调人人皆负有教与学的责任、照顾弱者并协调个人与社会利益，与西方强调个人权利、财富积累与竞争的二元预设存在根本张力。[[Argument_Chiu_2012_JCST|(Lee & Friedrich, 2011; Avoseh, 2001；转引自邱玉蟾, 2012)]]
@@ -253,7 +259,7 @@ updated: 2026-12-14
 > - [[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]] — 记录中国使馆参与联合国教科文组织驻喀麦隆全民教育行业协调会，揭示受援国民间社会（全民教育非政府组织网络）对校舍援建透明度与防范政治寻租的诉求。
 > - [[Argument_King_2007_CE|King (2007)]] — 系统考证全民教育倡议从宗滴恩广义基础教育向[[OECD|经合组织]] [[Development Assistance Committee|DAC]] 与千年目标初等指标的两次窄化过程，揭示多边官僚在指标转译中的[[Discourse|话语]]主导与对南方国家真实需求的脱节（pp. 377–389）。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 确立全民教育（EFA）作为全球南方国家接受国际组织量化治理规制体系之历史起点的学术定性，揭示联合国基准与[[World Bank|世行]]强制执行的共谋机制。
-> - [[Argument_Castro_2009_MultilateralBanks|Castro (2009)]] — 从圈内高阶官员实务视角，披露 1990 年宗迪恩大会由世界银行强势主导、[[UNESCO|教科文组织]]理念领导权终结的历史内幕，并以“信贷约束迫使政策落地”和“[[Disbursement-Driven Evaluation|放贷驱动评估]]造成在校无学”揭示全民教育推进中的多边制度逻辑（pp. 466, 470–474）。
+> - [[Argument_Castro_2009_MultilateralBanks|Castro (2009)]] — 从圈内高阶官员实务视角，披露 1990 年宗迪恩大会由世界银行强势主导、[[UNESCO|教科文组织]]理念领导权终结的历史内幕，并以“信贷约束迫使政策落地”和“[[Disbursement-Driven Evaluation|放贷驱动评估]]造成在校无学”揭示全民教育推进中的多边[[Institutional Logics|制度逻辑]]（pp. 466, 470–474）。
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 援引[[UNESCO|联合国教科文组织]] 2006 年《[[Global Education Monitoring Report|全民教育全球监测报告]]》，反思全球化外援依附对受援国达标的消极后果，以古巴国家动员为例论证主权自决对于保障全民受教育权的核心机制（p. 134）。
 > - [[Argument_Freeman_1995_CJE|Freeman (1995)]] — 从历史与[[National Innovation System|国家创新系统]]视角，对比韩国与巴西在基础教育普及与工科人才储备上的悬殊反差，论证教育链条对后发国家技术[[Absorptive Capacity|吸收能力]]与经济韧性的决定性作用（pp. 13–15）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合教科文组织《全民教育全球监测报告》（UNESCO, 2006）成人扫盲指标，揭示跨国宏观可比性预设与各国扫盲测度标准异质性之间的脱节，批判还原主义指标忽视地方文化情境的局限。

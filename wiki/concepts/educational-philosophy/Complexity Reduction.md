@@ -6,10 +6,10 @@ aliases:
 summary: "通过减少系统中的可用选项数量使社会情境变得更可预测的过程，常用于分析权力如何组织选择空间。"
 type: concept
 domain: "educational-philosophy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - complexity-reduction
   - social-systems
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Atomisation of Knowledge and Skills]]"
   - "[[Evidence-Based Education]]"
   - "[[Academic Achievement]]"
+  - "[[Natural Order]]"
   - "[[Latour's Metrology]]"
   - "[[Ontology]]"
   - "[[Tracking]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题二｜任何缩减行动选项的制度安排都属于权力行使与政治行为
-> **规范与权力维度** 该命题破除把学校秩序视作自然法则的假象，揭示选项缩减背后蕴含的价值偏好与权力不对称。
+> **规范与权力维度** 该命题破除把学校秩序视作[[Natural Order|自然法则]]的假象，揭示选项缩减背后蕴含的价值偏好与权力不对称。
 
 > [!claim] Biesta, G. J. J.
 > **社会建构与政治属性** 通过复杂性化简营造出的输入-输出规律属于社会建构，有别于自然发生的客观法则。这种建构在部分情形下有益，在另一些情形下则构成束缚；但凡试图缩减系统内行动者可用选项的举措都关乎权力的行使，核心在于谁有权为谁缩减选择。例如教育主管部门规定全国统一教科书时，缩减的既有教师的教学选项，也包括学生接触多元知识的机会，化简者与被化简者之间的权力不对称由此凸显。[[Argument_Biesta_2010_SPE|(Biesta, 2010, p. 498)]]

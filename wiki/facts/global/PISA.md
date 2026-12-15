@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 217
+fact_related_count: 218
 fact_related_level: 21
 fact_related_stars: "💎💎💎💎💎💎💎"
 fact_related_color: "#fecdd3"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[PISA Literacy]]"
   - "[[Problem Solving]]"
+  - "[[Global Competence]]"
   - "[[Creativity]]"
   - "[[Construct]]"
   - "[[Paradigm]]"
@@ -250,7 +251,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -274,7 +275,7 @@ updated: 2026-12-14
 > [!policy-design] 方案设计
 > - **项目目标** 测度 15 岁学生在完成义务教育阶段时面向未来成人社会生活与劳动力市场应用阅读、数学与科学知识的关键素养；通过去背景化、通约化与政策导向三大技术机制构建跨国等价空间，为全球人力资本监控与[[Evidence-Based Education|循证教育]]决策提供共同指标语言。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]; [[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 58–60)]]
 > - **覆盖对象** 全球 90 多个参测国家与经济体中即将完成义务教育的 15 岁在校学生代表性样本；后续产品线延伸至单校诊断（[[PISA for Schools]]）、中低收入发展中国家（[[PISA for Development|PISA-D]]）、5 岁幼儿早期学习（[[Baby PISA]]）及 16–65 岁成人劳动力技能（[[Programme for the International Assessment of Adult Competencies|PIAAC]]）。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 26)]]
-> - **干预措施** 实施三年一轮的标准化跨国统测与轮换主测体系（阅读、数学、科学循环主测，详见 [[PISA Reading Literacy]]、[[PISA Mathematical Literacy]] 与 [[PISA Scientific Literacy]]，转译[[Discourse|话语]]另见 [[PISA Literacy]]）；配套研发[[Problem Solving|复杂问题解决]]、财经素养、协作问题解决、全球胜任力与[[Creativity|创造性思维]]等前沿交叉模块；发布全球学力排位、国别专题报告、政策简讯与微观[[Questionnaire|问卷]]数据库。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, p. 31)]]
+> - **干预措施** 实施三年一轮的标准化跨国统测与轮换主测体系（阅读、数学、科学循环主测，详见 [[PISA Reading Literacy]]、[[PISA Mathematical Literacy]] 与 [[PISA Scientific Literacy]]，转译[[Discourse|话语]]另见 [[PISA Literacy]]）；配套研发[[Problem Solving|复杂问题解决]]、财经素养、协作问题解决、[[Global Competence|全球胜任力]]与[[Creativity|创造性思维]]等前沿交叉模块；发布全球学力排位、国别专题报告、政策简讯与微观[[Questionnaire|问卷]]数据库。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, p. 31)]]
 > - **实施控制** 采用分层两阶段[[Random Sampling|概率抽样]]设计，利用[[Matrix Sampling|矩阵抽样]]平衡全域[[Construct|构念]]覆盖与答题负担；通过严密的多语种双向[[Back Translation|回译]]与[[Differential Item Functioning|题目功能差异]]检验清洗跨语言和跨文化偏倚；依托[[Item Response Theory|项目反应理论]]（IRT）与[[Plausible Values|似真值]]多重插补消除个体测量误差，确立跨国尺度的统计等值性。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 58–59)]]; [[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, pp. 268–271)]]
 
 > [!citation-card] 核心方案条文／立项纲要

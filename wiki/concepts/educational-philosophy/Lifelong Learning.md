@@ -7,7 +7,7 @@ aliases:
 summary: "指贯穿个体全生命周期的持续性、适应性与累积性学习过程。在人本主义视阈下涵盖支撑健康、理性协商与社会文化基础设施的全人发展生态；在经合组织等主导的知识经济与学习型经济中，则被重塑为应对知识快速折旧、以掌握实践诀窍（knowing how）为核心的生产力生存命令与可测倾向。"
 type: concept
 domain: "educational-philosophy"
-related_count: 101
+related_count: 108
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -62,10 +62,12 @@ related_concepts:
   - "[[Knowledge-that and Know-how-to]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Learner Autonomy]]"
+  - "[[Further Education]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Construct]]"
   - "[[Socioeconomic Status]]"
   - "[[Variable]]"
+  - "[[Educational Space]]"
   - "[[Foundational Literacy and Numeracy]]"
   - "[[International Education]]"
 related_theories:
@@ -80,6 +82,7 @@ related_theories:
   - "[[Path Dependence]]"
 related_methods:
   - "[[Cohort Study]]"
+  - "[[Memory Work]]"
   - "[[Effect Size]]"
   - "[[Questionnaire]]"
   - "[[Case Study]]"
@@ -109,8 +112,11 @@ related_facts:
   - "[[EU Key Competences for Lifelong Learning]]"
   - "[[Leonardo da Vinci Programme]]"
   - "[[The Royal Society]]"
+  - "[[World Yearbook of Education]]"
+  - "[[Bologna Process]]"
   - "[[Public Attitudes to Science]]"
   - "[[UK Science Education Tracker]]"
+  - "[[European Education]]"
 related_arguments:
   - "[[Argument_Yan_2025_JCS]]"
   - "[[Argument_RoyalSociety_2026_ScienceForSociety_Ch02]]"
@@ -124,11 +130,12 @@ related_arguments:
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Alexiadou_Rambla_2023_EERJ]]"
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
+  - "[[Argument_Seddon_2023_CE]]"
   - "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 
 > [!def] Lifelong Learning
@@ -263,10 +270,10 @@ updated: 2026-12-09
 > - **2007 年 欧盟“终身学习计划”（Lifelong Learning Programme, LLP）确立跨国流动支柱** 欧盟正式启动 2007–2013 综合性“终身学习计划”（LLP），将[[Erasmus Programme|伊拉斯谟计划]]（ERASMUS）、夸美纽斯计划（COMENIUS）、[[Leonardo da Vinci Programme|达芬奇计划]]（LEONARDO DA VINCI）及格伦特维计划（GRUNDTVIG）全面整合；将学生跨国流动（[[Student Mobility|学生流动性]]）确立为获取终身学习素养与提升个体就业胜任力的核心制度载体。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 362–363)]]
 > - **2009 年 — PISA 测评将终身学习前置并嵌入义务教育治理** 索蒂里亚·格雷克（[[Argument_Grek_2009_JEdPolicy|Grek, 2009]]）论证指出，经合组织通过 PISA 测评将终身学习机制前置至 15 岁义务教育阶段；测评不仅脱离了具体国家课程，更系统测查学生的学习动机、[[Self-Efficacy|自我效能感]]与自我规制策略，将青年学生提前塑造为必须终身自负其责、持续自我规制的知识经济主体（pp. 26–27, 35）。
 > - **2009 年 — 全景敞视式软法监控批判解构** 帕西亚斯与鲁萨基斯运用福柯规训理论解构欧盟终身学习话语，揭示知识易耗品化与开放协调法如何将终身学习重塑为全景敞视式软法监控建筑。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 483, 492–493)]]
-> - **2017 年 — 瑞士《联邦继续教育法》（WeBiG）确立用人单位与国家终身培训协同责任** 瑞士全面实施《联邦继续教育法》（WeBiG），法定界定国家创设终身学习前提之义务与用人单位促进员工再培训之责任，并通过数字公约工程（digitalinform.swiss）实现继续培训创新成果跨行业迁移。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022)]]
+> - **2017 年 — 瑞士《联邦[[Further Education|继续教育]]法》（WeBiG）确立用人单位与国家终身培训协同责任** 瑞士全面实施《联邦继续教育法》（WeBiG），法定界定国家创设终身学习前提之义务与用人单位促进员工再培训之责任，并通过数字公约工程（digitalinform.swiss）实现继续培训创新成果跨行业迁移。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022)]]
 > - **2020 年代中 数字化、绿色化转型与社会文化基础设施演进** 面对[[Generative Artificial Intelligence|生成式人工智能]]（Artificial Intelligence, AI）颠覆与气候变化危机，[[The Royal Society|英国皇家学会]]（Royal Society, 2026）重塑终身学习[[Construct|构念]]，提出涵盖[[Data Literacy|数据素养]]、批判性 AI 素养与可持续发展素养的交叉素养框架，并将科技馆、探索中心及[[Citizen Science|公民科学]]确立为保障全民终身学习的社会与文化基础设施。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, pp. 31–32)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch02|(The Royal Society, 2026, p. 48)]]
 > - **2021–2023 年 — 波尔图非正式峰会与欧洲教育区终身学习核心地位捍卫** [[Argument_Alexiadou_Rambla_2023_EERJ|Alexiadou and Rambla (2023)]] 揭示欧盟委员会起草精英试图在《欧洲教育区 2030 通讯》中以“包容”置换终身学习并将其降格，但遭遇欧盟理事会与成员国抵制；波尔图社会峰会与理事会决议强力捍卫了终身学习连通教育与就业的制度基石地位。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 853–854, 866–867)]]
-> - **2023 年 — 欧洲化终身学习政策对职场尊严与性别秩序的冲击** [[Argument_Seddon_2023_CE|Seddon (2023)]] 结合 2009 年丹麦罗斯基勒研讨会记忆工作与《世界教育年鉴》2013 年卷，揭示终身学习与[[Bologna Process|博洛尼亚进程]]在实践中引发专业教育中断、人类服务工作尊严受损以及合同制学术劳动中的性别双重标准（pp. 446–448）。
+> - **2023 年 — 欧洲化终身学习政策对职场尊严与性别秩序的冲击** [[Argument_Seddon_2023_CE|Seddon (2023)]] 结合 2009 年丹麦罗斯基勒研讨会[[Memory Work|记忆工作]]与《[[World Yearbook of Education|世界教育年鉴]]》2013 年卷，揭示终身学习与[[Bologna Process|博洛尼亚进程]]在实践中引发专业教育中断、人类服务工作尊严受损以及合同制学术劳动中的性别双重标准（pp. 446–448）。
 
 ---
 
@@ -317,7 +324,7 @@ updated: 2026-12-09
 > | [[Public Attitudes to Science\|PAS 2025 调查 (The Royal Society, 2026, p. 47)]] | 英国代表性成年公众样本 | 全国抽样[[Questionnaire\|问卷调查]] | 信息渴求度、决策参与感、场馆访问率 | 62% 渴求更多科学信息；12% 认为公众充分参与科技决策；动植物园年访问率 42%、科技馆 33%、科学探索中心 24% | — | 揭示出公众终身参与意愿高涨与制度化参与渠道匮乏的结构性落差 |
 > | [[UK Science Education Tracker\|SET 2016–2023 追踪 (The Royal Society, 2026, p. 33)]] | 英格兰 14–16 岁青少年样本 | 7 年三期纵向追踪 | 课堂动手实验参与频率 | 双周动手实验率自 44% 下降至 26% | — | 聚焦英格兰青少年，实证探究萎缩对终身科学探究信心的影响 |
 > | PwC 绿色技能缺口模型 [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, p. 32)]] | 英国劳动力市场预测 | 计量经济劳动力模型 | 绿色转型岗位技能缺口 | 英国低碳转型面临约 20 万名绿色技能专业人才缺口 | — | 宏观劳动力模型预测，反映成年劳动力终身技能重构的迫切性 |
-> | [[Argument_Grek_2009_JEdPolicy\|Grek (2009, pp. 26–27, 35)]] | 欧洲教育治理体系与 OECD PISA 测评实践（英国、德国与芬兰） | 政策社会学比较[[Case Study\|个案研究]]（专家[[In-depth Interview\|深度访谈]]与多边政策文本分析） | 终身学习测评指标（学习动机、自我效能感与自主规制策略）及治理机制 | 揭示 OECD 将终身学习前置至 15 岁义务教育阶段，通过跨国标准化等值标尺将非认知心理特质转化为可比的终身学习胜任力指标，重构国家教育政策议程 | — | 质性政策社会学分析，揭示国际组织指标建构背后的治理术演进 |
+> | [[Argument_Grek_2009_JEdPolicy\|Grek (2009, pp. 26–27, 35)]] | [[European Education\|欧洲教育]]治理体系与 OECD PISA 测评实践（英国、德国与芬兰） | 政策社会学比较[[Case Study\|个案研究]]（专家[[In-depth Interview\|深度访谈]]与多边政策文本分析） | 终身学习测评指标（学习动机、自我效能感与自主规制策略）及治理机制 | 揭示 OECD 将终身学习前置至 15 岁义务教育阶段，通过跨国标准化等值标尺将非认知心理特质转化为可比的终身学习胜任力指标，重构国家教育政策议程 | — | 质性政策社会学分析，揭示国际组织指标建构背后的治理术演进 |
 
 ---
 
@@ -326,7 +333,7 @@ updated: 2026-12-09
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Human Capital Theory]] | 理论 | 人力资本理论将终身学习视作应对知识折旧与维系生产力的持续投资机制。 |
-> | [[Spatial Governmentality]] | 理论 | 空间治理术揭示超国家教育空间如何将跨国流动编码为个体终身就业胜任力。 |
+> | [[Spatial Governmentality]] | 理论 | 空间治理术揭示超国家[[Educational Space\|教育空间]]如何将跨国流动编码为个体终身就业胜任力。 |
 > | [[Discursive Institutionalism]] | 理论 | 话语制度主义用于剖析终身学习作为成熟宏观理念抵御激进认知重构的制度韧性。 |
 > | [[Knowledge-Based Economy]] | 概念 | 知识经济构成了当代终身学习由福利权利向生产力生存命令重塑的宏观背景。 |
 > | [[Employability]] | 概念 | 就业能力是新自由主义政策话语中将终身学习工具化的核心衡量维度。 |

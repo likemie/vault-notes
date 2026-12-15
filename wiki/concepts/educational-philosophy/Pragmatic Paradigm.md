@@ -8,9 +8,9 @@ aliases:
 summary: "先完整论述古典哲学层面（杜威等的经验、探究与行动后果），再阐述延伸出的研究方法论层次（混合方法研究的问题驱动与方法自由），并剖析跨国治理中将教育窄化为绩效精算的实用主义范式与紧迫实用主义认知盲区。"
 type: concept
 domain: "educational-philosophy"
-related_count: 77
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 87
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - research-philosophy
@@ -34,10 +34,12 @@ related_concepts:
   - "[[Praxis]]"
   - "[[Pragmatism in China]]"
   - "[[Recontextualization]]"
+  - "[[Student Attitude]]"
   - "[[Constructivist Paradigm]]"
   - "[[Ontology]]"
   - "[[Communities of Practice]]"
   - "[[Open-Mindedness]]"
+  - "[[Representational Epistemology]]"
   - "[[Operationalization]]"
   - "[[Paradigm Wars]]"
   - "[[Scientific Attitude]]"
@@ -50,16 +52,22 @@ related_concepts:
   - "[[Global Educational Discourse]]"
   - "[[Educational Meliorism]]"
   - "[[Discursive Field]]"
+  - "[[Typicality]]"
+  - "[[Foundational Literacy and Numeracy]]"
   - "[[Bildung]]"
+  - "[[McDonaldization of Curriculum]]"
+  - "[[Institutional Hybridity]]"
   - "[[Document]]"
   - "[[Commensuration]]"
+  - "[[Instrumental Rationality]]"
+  - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Discipline-Based Theory]]"
   - "[[Research Ethics]]"
   - "[[Technological Republic]]"
   - "[[Transnational Education]]"
   - "[[Economic Fundamentalism]]"
   - "[[Alienation]]"
 related_theories:
-  - "[[Transactional Epistemology]]"
   - "[[Pluralism]]"
   - "[[Structural Functionalism]]"
   - "[[Human Capital Theory]]"
@@ -80,12 +88,14 @@ related_persons:
   - "[[Fazal Rizvi]]"
   - "[[Bob Lingard]]"
   - "[[Jason Beech]]"
+  - "[[Richard Münch]]"
   - "[[Herbert Hoover]]"
   - "[[Alexander Karp]]"
 related_facts:
   - "[[OECD]]"
   - "[[World Bank]]"
   - "[[UNESCO]]"
+  - "[[PISA]]"
   - "[[Operation Paperclip]]"
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
@@ -104,7 +114,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -142,7 +152,7 @@ updated: 2026-12-13
 > | **代表人物** | C. S. Peirce, William James, [[John Dewey\|杜威]] | Cherryholmes, Morgan, Denscombe, [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]] |
 > | **核心关切** | 经验的连续性、[[Reflexivity\|反思性]]探究、民主与社会更新 | [[Research Question\|研究问题]]解答、研究设计、方法选择自由 |
 > | **真理观** | 情境行动中经受检验的“担保性断言” | 能否有效回答研究问题与交付有用后果 |
-> | **范式态度** | 批判绝对形而上学与二元对立 | 超越[[Positivism\|实证]]与[[Constructivist Paradigm\|建构主义]]的教条对立，主张[[Fitness for Purpose\|适合目的]] |
+> | **范式[[Student Attitude\|态度]]** | 批判绝对形而上学与二元对立 | 超越[[Positivism\|实证]]与[[Constructivist Paradigm\|建构主义]]的教条对立，主张[[Fitness for Purpose\|适合目的]] |
 > | **应用领域** | 哲学、政治哲学、教育哲学、社会学 | [[Mixed Methods Research\|混合方法研究]]、评估研究、教育研究设计 |
 
 > [!contrast-table|notitle] 实用主义范式与其他研究范式的对比
@@ -201,7 +211,7 @@ updated: 2026-12-13
 > **实证证据是明智探究的假设而非行动规则** [[Ivan Snook|斯努克]]等人援引[[John Dewey|杜威]]（Dewey, 1929, *The Sources of a Science of Education*）指出，在实用主义[[Epistemology|认识论]]中，“没有任何经验发现可以直接转化为教育行动的规则；证据所能提供的，仅仅是供教育者进行明智问题求解、审视教育目的之假设”。当当代量化实证研究（如[[John Hattie|哈蒂]]的[[Meta-analysis|元分析]][[Effect Size|效应量]]排名与国家标准政策）试图跳过哲学反思、将实证数据直接转化为自上而下的政策铁律与技术治理规训时，恰恰背叛了古典实用主义对情境性反思与探究[[Open-Mindedness|开放性]]的根本承诺。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 93, 104)]]
 
 > [!claim] [[Argument_Biesta_2010_SPE|Biesta (2010)]]
-> **实验介入与杜威实用主义交易认识论的辩护** 比斯塔依据[[John Dewey|杜威]]（Dewey, 1929）的实用主义指出，表象认识论把知识看作对独立静态现实的旁观描摹，从而将实验介入视为对现实的扭曲；唯有承认人类是演化宇宙中的参与者，转向关注行动与后果关系的[[Transactional Epistemology|交易认识论]]，才能自洽地容纳实验方法。由此产生的实验知识严格限定于过去，只能提供使当下问题解决更明智的假设，无法产出未来行动规则（知识缺陷）。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–496)]]
+> **实验介入与杜威实用主义交易认识论的辩护** 比斯塔依据[[John Dewey|杜威]]（Dewey, 1929）的实用主义指出，[[Representational Epistemology|表象认识论]]把知识看作对独立静态现实的旁观描摹，从而将实验介入视为对现实的扭曲；唯有承认人类是演化宇宙中的参与者，转向关注行动与后果关系的交易认识论，才能自洽地容纳实验方法。由此产生的实验知识严格限定于过去，只能提供使当下问题解决更明智的假设，无法产出未来行动规则（知识缺陷）。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–496)]]
 
 ---
 
@@ -256,7 +266,7 @@ updated: 2026-12-13
 > **紧迫实用主义驱动的过度简化与话语盲区** 杰森·比奇（Jason Beech）深入剖析跨国多边机构在生成[[Global Educational Discourse|全球教育话语]]时的认知机制，指出以[[World Bank|世界银行]]、经合组织与[[UNESCO|联合国教科文组织]]为代表的国际组织，其政策干预受制于强烈的“紧迫实用主义（urgent pragmatism）”与[[Educational Meliorism|改良主义]]行动逻辑。面对在短周期内交付“见效且具实操性”政策处方的行政压力，国际机构将原本复杂的全球学术理论深度删剪与过度简化为标准化的五大支柱模型。更为关键的是，这种对紧迫实用主义的执着使国际机构陷入集体认知盲区，使其无法审视自身实践所依托的潜意识假设、熟悉概念与未经反思的思维方式，最终在自限[[Discursive Field|话语空间]]的同时，将全球教育改革锁死在排他性的技术官僚脚本之内。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 350–352)]]
 
 > [!claim] Münch, R.
-> **英美实用主义基本技能取向对大陆教化传统的规制冲突** 理查德·明希（Richard Münch）揭示经合组织 PISA 测评内嵌的实用主义范式具有鲜明的英美文化特殊性：它将考核重点窄化为日常生活情境中的基础读写算与即时应用技能，完全脱离了德国重视学科独立体系、理论推导深度与文学人文熏陶的洪堡式教化（[[Bildung]]）大纲。明希实证指出，跨国排位高低仅反映了考题与特定国别课程大纲的贴近度，而非系统长远学术后劲；超国家机构将英美实用主义技能范式强行塑造成全球唯一通用的“现代教育标准”，在大陆教育体系中催生出课程麦当劳化与深层制度混杂。[[Argument_Munch_2014_TCR|(Münch, 2014, pp. 10–13, 21–22)]]
+> **英美实用主义基本技能取向对大陆教化传统的规制冲突** [[Richard Münch|理查德·明希]]（Richard Münch）揭示经合组织 [[PISA]] 测评内嵌的实用主义范式具有鲜明的英美文化[[Typicality|特殊性]]：它将考核重点窄化为日常生活情境中的[[Foundational Literacy and Numeracy|基础读写算]]与即时应用技能，完全脱离了德国重视学科独立体系、理论推导深度与文学人文熏陶的洪堡式教化（[[Bildung]]）大纲。明希实证指出，跨国排位高低仅反映了考题与特定国别课程大纲的贴近度，而非系统长远学术后劲；超国家机构将英美实用主义技能范式强行塑造成全球唯一通用的“现代教育标准”，在大陆教育体系中催生出[[McDonaldization of Curriculum|课程麦当劳化]]与深层[[Institutional Hybridity|制度混杂]]。[[Argument_Munch_2014_TCR|(Münch, 2014, pp. 10–13, 21–22)]]
 
 > [!citation-card] 比奇论国际组织的紧迫实用主义与话语自限
 > 国际机构对紧迫实用主义问题的关注，使其无法看清自身的实践究竟建立在何种假设、熟悉观念以及确立已久且未经检视的思维方式之上。通过这种方式，国际机构限制了自身的话语空间。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 350)]]
@@ -302,16 +312,16 @@ updated: 2026-12-13
 > > - **Cherryholmes (1992)** 提出批判实用主义（Critical Pragmatism），主张包含后现代转折与[[Social Justice Theory|社会正义理论]]透镜。
 >
 > > [!axis] 实用主义解题理性 vs 批判性规范价值审视
-> > 围绕全球政策治理中以实用主义工具理性为导向的指标管理，究竟是务实解决教育效能问题，还是在技术中立外衣下消解了教育的民主与伦理本质。
+> > 围绕全球政策治理中以实用主义[[Instrumental Rationality|工具理性]]为导向的指标管理，究竟是务实解决教育效能问题，还是在技术中立外衣下消解了教育的民主与伦理本质。
 > >
 > > - **技术官僚治理取向** 强调依托量化指标与实用技能干预，以“行之有效（What works）”解决劳动力市场匹配与公共治理问责问题。
 > > - **批判政策社会学取向（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）** 指责这种实用主义范式遮蔽了关于教育公共善与社会平等的深层政治决断，将教育降格为服务资本竞争的技术工具。
 >
 > > [!axis] 英美实用主义基本技能范式 vs 大陆深度教化（Bildung）传统
-> > 围绕跨国测评所锚定的实用主义生活技能取向，究竟是面向未来的通用核心素养，还是对理论深度与学科体系的功利主义矮化展开交锋。
+> > 围绕跨国测评所锚定的实用主义生活技能取向，究竟是面向未来的通用[[21st Century Skills and Competencies Discourse|核心素养]]，还是对理论深度与学科体系的功利主义矮化展开交锋。
 > >
 > > - **跨国实用主义素养取向（OECD / PISA 立场）** 主张教育必须面向真实生活与工作情境，将考核重点置于实用读写算与跨情境问题解决能力。
-> > - **大陆人文主义与教化哲学取向（[[Argument_Munch_2014_TCR|Münch, 2014]]）** 指出英美实用主义将教育窄化为浅层即用工具，侵蚀了注重系统学科理论、哲学反思与文学陶冶的长期教化根基，使跨国排位沦为考题与英美实用课纲贴近度的片面测量。
+> > - **大陆人文主义与教化哲学取向（[[Argument_Munch_2014_TCR|Münch, 2014]]）** 指出英美实用主义将教育窄化为浅层即用工具，侵蚀了注重系统[[Discipline-Based Theory|学科理论]]、哲学反思与文学陶冶的长期教化根基，使跨国排位沦为考题与英美实用课纲贴近度的片面测量。
 
 > [!warning|limits] 适用局限
 > 实用主义有别于无原则的“怎么都行”（Anything Goes）；它不能替代研究者对价值立场、[[Research Ethics|研究伦理]]与权力关系的审视，亦无法消除方法实施本身的质量缺陷。（Denscombe, 2008；[[Argument_Zhou_2024_CE|Zhou & Westberg, 2024, p. 622]]）

@@ -9,7 +9,7 @@ aliases:
 summary: "质性研究中将特定理论作为整体导向透镜运用于研究全过程的认识论方式，围绕边缘群体赋权与社会正义塑造问题提出、资料收集与分析，兼具分析框架与明确的价值倡导功能。"
 type: concept
 domain: "research-methodology"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -42,6 +42,7 @@ related_concepts:
 related_theories:
   - "[[Critical Theory]]"
   - "[[Queer Theory]]"
+  - "[[Sociocultural Theory]]"
   - "[[Critical Realism]]"
 related_methods:
   - "[[Qualitative Research]]"
@@ -62,7 +63,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-11-26
+updated: 2026-12-15
 ---
 
 ---
@@ -102,7 +103,7 @@ updated: 2026-11-26
 > - **种族化话语透镜（Racialized Discourses）** 质疑由主导群体垄断的[[Knowledge Production|知识生产]]体制，将有色人种与少数族裔社群的文化经验置于认识论中心（Ladson-Billings, 2000）。
 > - **[[Critical Theory|批判理论]]透镜（[[Critical Theory]] Perspectives）** 聚焦阶级、权力与社会结构的隐蔽规训，致力于赋权社会行动者突破既有意识形态束缚（Fay, 1987）。
 > - **[[Queer Theory|酷儿理论]]视角（[[Queer Theory]]）** 聚焦性少数群体（LGBTQ2A+）的身份认同与文化政治，解构异性恋正统主义的二元霸权，彰显边缘个体的生存声音（Gamson, 2000）。
-> - **残障探究视角（Disability Inquiry）** 倡导从社会文化视角重新审视身心障碍，反对将其医学病理化，赋权残障社群掌握自我生活的主导权（Mertens, 2009）。
+> - **残障探究视角（Disability Inquiry）** 倡导从[[Sociocultural Theory|社会文化视角]]重新审视身心障碍，反对将其医学病理化，赋权残障社群掌握自我生活的主导权（Mertens, 2009）。
 > - **[[Critical Realism|批判实在论]]与能动性生态透镜（Critical Realism & Ecological Lens）** 在[[Systematic Review|系统综述]]与配置分析中，研究团队依托批判实在论[[Epistemic Stances|认识论立场]]，将分析焦点从表面频次统计转向深层生成性机制与专业能动性社会生态结构的识别（[[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al., 2026, p. 5]]）。
 
 > [!logic-map]- 理论立场在质性研究全流程中的渗透机制

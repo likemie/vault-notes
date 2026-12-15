@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: netherlands
 person_region: "netherlands"
-person_related_count: 50
+person_related_count: 54
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -47,17 +47,21 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Evidence-Based Medicine]]"
   - "[[Deprofessionalisation]]"
+  - "[[Visible Learning]]"
   - "[[Critical Pedagogy]]"
   - "[[Champ]]"
+  - "[[Open-Mindedness]]"
+  - "[[Counterfactual]]"
   - "[[Epoché]]"
   - "[[Alienation]]"
   - "[[Scientism]]"
-  - "[[Visible Learning]]"
 related_theories:
   - "[[Transactional Epistemology]]"
   - "[[Actor-Network Theory]]"
 related_methods:
   - "[[Analytic Framework]]"
+  - "[[Comparative Meta-synthesis]]"
+  - "[[Meta-analysis]]"
 related_persons:
   - "[[John Dewey]]"
   - "[[John Hattie]]"
@@ -84,7 +88,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -154,7 +158,7 @@ updated: 2026-12-14
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引比斯塔关于教育属于“开放、递归、符号系统”的本体论论断，批判循证教育将社会情境生物学化的方法论错误。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 借用比斯塔的“学习化”概念，批判北欧教育改革将教师降格为学习促进者的[[Deprofessionalisation|去专业化]]趋势。
 > - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 在分析英国议会选择性教育政策辩论时，运用比斯塔的哲学框架揭示政策证据借用中的“道德侧步”机制。
-> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在对《可见的学习》的规范目的批判维度中，援引比斯塔（Biesta, 2024）对“系统性教育遗忘”的诊断，指出教育学者只追问什么有效而使目的选择权让渡给政策制定者、跨国组织与市场逻辑（p. 103）。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在对《[[Visible Learning|可见的学习]]》的规范目的批判维度中，援引比斯塔（Biesta, 2024）对“系统性教育遗忘”的诊断，指出教育学者只追问什么有效而使目的选择权让渡给政策制定者、跨国组织与市场逻辑（p. 103）。
 
 ---
 
@@ -178,10 +182,10 @@ updated: 2026-12-14
 > > 比斯塔将教育目的归结为公共民主协商，但面对当代社会日益撕裂的政治认同、文化多元性与阶层利益冲突，当不同共同体对“培养何种人”（主体化方向）产生不可调和的根本分歧时，理论缺乏具有约束力的程序性解决机制。
 >
 > > [!axis] 循证工具包对“什么有效”批判的务实回应
-> > 面对比斯塔（2007, 2010）针对循证教育提出的认识论、实践与民主参与质疑，比较性元分析倡导者尝试在概率指南框架下作出回应。
+> > 面对比斯塔（2007, 2010）针对循证教育提出的认识论、实践与民主参与质疑，[[Comparative Meta-synthesis|比较性元分析]]倡导者尝试在概率指南框架下作出回应。
 > >
-> > - **[[Argument_Biesta_2010_SPE|Biesta (2010)]]** 指出“什么有效”范式忽视教育系统的开放性与价值规范维度，并挤压教育决策中的民主参与空间（pp. 492–500）。
-> > - **[[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]]** 以《[[EEF Teaching and Learning Toolkit|教学与学习工具包]]》为例，将跨元分析综合界定为历史反事实对照下“过去有效过什么”的概率指南（区分高胜算与低胜算选项），主张由学校结合影响、成本与证据强度自主作出[[Professional Judgment|专业判断]]并开展校本检验，借此回应认识论、实践与民主参与批评（pp. 243–244, 249–251）。
+> > - **[[Argument_Biesta_2010_SPE|Biesta (2010)]]** 指出“什么有效”范式忽视教育系统的[[Open-Mindedness|开放性]]与价值规范维度，并挤压教育决策中的民主参与空间（pp. 492–500）。
+> > - **[[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]]** 以《[[EEF Teaching and Learning Toolkit|教学与学习工具包]]》为例，将跨[[Meta-analysis|元分析]]综合界定为历史[[Counterfactual|反事实对照]]下“过去有效过什么”的概率指南（区分高胜算与低胜算选项），主张由学校结合影响、成本与证据强度自主作出[[Professional Judgment|专业判断]]并开展校本检验，借此回应认识论、实践与民主参与批评（pp. 243–244, 249–251）。
 
 > [!warning] 未解问题与边界
 > 在全球数字化治理与大规模数据捕获（Big Data Analytics）日益主导学校日常运行的现实下，比斯塔关于“中断、[[Epoché|悬置]]与美丽风险”的存在论呼吁，如何在算法绩效系统内部开辟实际制度缝隙，仍是当代教育哲学悬而未决的难题。

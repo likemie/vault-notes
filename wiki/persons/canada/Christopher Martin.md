@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: canada
 person_region: "canada"
-person_related_count: 11
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[Epistemology]]"
   - "[[Champ]]"
+  - "[[Inclusive Education]]"
   - "[[Democratic Education]]"
   - "[[Epistemic Malformation]]"
   - "[[Generative Artificial Intelligence]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-24
-updated: 2026-10-22
+updated: 2026-12-15
 ---
 
 ---
@@ -61,7 +62,7 @@ updated: 2026-10-22
 
 > [!timeline] 生平与职涯
 > - **2010 年代初** 获英国伦敦大学教育学院（IOE）教育哲学博士学位，受政治哲学与自由主义教育理论深度熏陶。
-> - **2018 年** 在《Democracy & Education》发表重磅论文《Should Deliberative Democratic Inclusion Be Extended to Children?》，首次正式界定“[[Formative Epistemic Injustice|成长性认识不正义]]”，指出传统[[Epistemic Injustice|认识不正义]]理论忽视了未成年人学习者的交往权利发展。
+> - **2018 年** 在《Democracy & Education》发表重磅论文《Should Deliberative Democratic [[Inclusive Education|Inclusion]] Be Extended to Children?》，首次正式界定“[[Formative Epistemic Injustice|成长性认识不正义]]”，指出传统[[Epistemic Injustice|认识不正义]]理论忽视了未成年人学习者的交往权利发展。
 > - **2022 年** 由牛津大学出版社出版专著《The Right to Higher Education: A Political Theory》，系统建构从基本教育权到高等教育自主权利的政治哲学框架。
 > - **2020 年代至今** 任教于加拿大不列颠哥伦比亚大学教育学院，持续引领教育公平、[[Democratic Education|民主教育]]与教育社会[[Epistemology|认识论]]的跨学科对话。
 

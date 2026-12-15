@@ -9,7 +9,7 @@ aliases:
 summary: "测验结果对受试者、教师或学校产生重大后果的评估情境，风险程度与不伦理行为发生率正相关，表现为从回冲效应到直接泄题的准备方式连续体；在读写教育中诱发套路化公式写作并驱逐主观阐释，与生成式人工智能合谋加剧成长性认识不正义。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 44
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Open-Mindedness]]"
   - "[[Variable]]"
+  - "[[Teacher Identity]]"
 related_theories:
   - "[[Formative Epistemic Injustice]]"
   - "[[Path Dependence]]"
@@ -57,6 +58,7 @@ related_arguments:
   - "[[Argument_Yang_2023_ICE]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
 related_methods:
   - "[[Knowledge Extent]]"
   - "[[Effect Size]]"
@@ -72,7 +74,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-07-25
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 ---
@@ -194,7 +196,7 @@ updated: 2026-12-08
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] | 新加坡全国 39 所中学 918 位教师（执教中三英语、数学、科学与母语） | 代表性[[Questionnaire\|问卷调查]]（5 点量表）与[[Classroom Observation\|课堂观察]] | 教师统考信念与课堂时间分配 | 81.3% 教师认同剑桥 O 水准统考限制了其实施进步主义教学的能力；78.4% 认同统考决定了大纲实施；仅 21.6% 教师感知到充分的教学自主权；课堂观察显示 70%–80% 时间被讲授掌控，IRE 提问占 85% 以上 | 描述性比例统计 | 实证揭示高利害升学考试对微观课堂教学规程、时间分配与专业自主感的刚性规锁效应（pp. 95–97） |
+> | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] | 新加坡全国 39 所中学 918 位教师（执教中三英语、数学、科学与母语） | 代表性[[Questionnaire\|问卷调查]]（5 点量表）与[[Classroom Observation\|课堂观察]] | 教师统考信念与课堂时间分配 | 81.3% [[Teacher Identity\|教师认同]]剑桥 O 水准统考限制了其实施进步主义教学的能力；78.4% 认同统考决定了大纲实施；仅 21.6% 教师感知到充分的教学自主权；课堂观察显示 70%–80% 时间被讲授掌控，IRE 提问占 85% 以上 | 描述性比例统计 | 实证揭示高利害升学考试对微观课堂教学规程、时间分配与专业自主感的刚性规锁效应（pp. 95–97） |
 > | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] | 新加坡全国 39 所中学 101 个中三班级 | 课堂知觉问卷调查与结构方程[[Causal Modeling\|因果建模]] | 四类教学策略实施频次均值 | 传统讲授（英语 $M = 3.65$，数学 $M = 3.69$）与直接教学（英语 $M = 3.47$，数学 $M = 3.60$）均分显著高于理解教学（$2.45/2.66$）与共同调节（$1.95/1.83$） | 配对检验差异极显著 ($p < .001$) | 证实高利害考试驱动微观教学形成以讲授操练为基底、探究自主边缘化的层级固化格局（pp. 91–94） |
 
 ---

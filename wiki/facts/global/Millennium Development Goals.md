@@ -11,7 +11,7 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 24
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -26,10 +26,11 @@ related_concepts:
   - "[[Development Education]]"
   - "[[Bureaucracy]]"
   - "[[Performance Indicators]]"
+  - "[[South-South Cooperation]]"
+  - "[[Discourse]]"
   - "[[Lifelong Learning]]"
   - "[[Country Ownership]]"
   - "[[Learning Crisis]]"
-  - "[[Discourse]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -40,6 +41,7 @@ related_facts:
   - "[[World Bank]]"
   - "[[International Monetary Fund]]"
   - "[[OECD]]"
+  - "[[Organisations of the World of Work]]"
   - "[[Development Assistance Committee]]"
   - "[[International Development Targets]]"
   - "[[Education for All]]"
@@ -49,6 +51,7 @@ related_facts:
   - "[[Dakar Framework for Action]]"
   - "[[UNESCO]]"
   - "[[Global Education Monitoring Report]]"
+  - "[[Forum on China-Africa Cooperation]]"
 related_arguments:
   - "[[Argument_King_2007_CE]]"
   - "[[Argument_Nordtveit_2011_IJED]]"
@@ -56,14 +59,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-05
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
 
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 2000 年 9 月联合国（United Nations, UN）在纽约召开千年峰会，149 位国家元首与政府首脑共同通过《联合国千年宣言》（*United Nations Millennium Declaration*）；随后由联合国秘书处会同[[World Bank|世界银行]]（World Bank）、[[International Monetary Fund|国际货币基金组织]]（International Monetary Fund, IMF）以及[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）等多边官僚机构于会后具体拟定 8 项千年发展目标（Millennium Development Goals, MDGs）、18 项具体目标与 48 项监测指标。[[Argument_King_2007_CE|(King, 2007, pp. 377, 386)]]
-> - **适用地区 / 对象** 覆盖联合国全体成员国，重点针对撒哈拉以南非洲、南亚等依赖外部官方发展援助（Official Development Assistance, ODA）的发展中国家。[[Argument_King_2007_CE|(King, 2007, pp. 378, 387)]]
+> - **适用地区 / 对象** 覆盖联合国全体成员国，重点针对撒哈拉以南非洲、南亚等依赖外部官方发展援助（Official Development Assistance, [[Organisations of the World of Work|ODA]]）的发展中国家。[[Argument_King_2007_CE|(King, 2007, pp. 378, 387)]]
 > - **问题背景** 1990 年代历经冷战终结以及一系列联合国全球专门首脑会议（涵盖儿童、环境、人权、人口、社会发展与妇女议题），国际社会亟需整合分散的国际议程；[[Development Assistance Committee|经合组织发展援助委员会]]（Development Assistance Committee, DAC）1996 年发布的《塑造21世纪：发展合作的贡献》（*Shaping the 21st Century: The Contribution of Development Cooperation*）率先提出 6 项[[International Development Targets|国际开发目标]]（International Development Targets, IDTs），确立了以时间表为特征的量化指标模式。[[Argument_King_2007_CE|(King, 2007, pp. 378–382)]]
 > - **制度位置** 承接 1990 年[[Education for All|全民教育]]（Education for All, EFA）[[World Declaration on Education for All|宗滴恩宣言]]与 1996 年 DAC 国际开发目标，并构成 2015 年《[[UN Sustainable Development Goals|2030年可持续发展议程]]》（[[UN Sustainable Development Goals|SDGs]]）的直接制度前身；在教育领域将全球目标集中于实现普遍初等教育（Universal Primary Education, UPE）与消除性别差距。[[Argument_King_2007_CE|(King, 2007, pp. 384–386)]]
 
@@ -91,7 +94,7 @@ updated: 2026-11-19
 > - **2000 年 9 月** 联合国千年峰会通过《联合国千年宣言》；联合国秘书处随后联合世界银行、IMF 与 OECD 将《宣言》内容提取为 8 项千年发展目标（MDGs）。[[Argument_King_2007_CE|(King, 2007, pp. 386–387)]]
 > - **2002** 联合国启动由杰弗里·萨克斯（Jeffrey Sachs）领衔的“联合国千年项目”（UN Millennium Project），设立专项工作组推进战略投资规划；联合国教科文组织设立独立的《[[Global Education Monitoring Report|全民教育全球监测报告]]》（EFA GMR）监督达喀尔与 MDG [[Performance Indicators|教育指标]]进展。[[Argument_King_2007_CE|(King, 2007, pp. 378, 387–388)]]
 > - **2005** 联合国千年峰会五周年审查会议召开，萨克斯发布《投资于发展：实现千年发展目标的实际行动计划》，强调打破孤立指标并引入大规模生产性与基础设施投资。[[Argument_King_2007_CE|(King, 2007, pp. 378, 387–389)]]
-> - **2009** 中非合作论坛第四届部长级会议通过《沙姆沙伊赫行动计划》，明确承诺支持非洲国家实现联合国千年发展目标，确保达标进程不发生倒退，展现出新兴南南合作出资方在政治话语上向主流国际多边目标的主动对齐。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 100, 107)]]
+> - **2009** [[Forum on China-Africa Cooperation|中非合作论坛]]第四届部长级会议通过《沙姆沙伊赫行动计划》，明确承诺支持非洲国家实现联合国千年发展目标，确保达标进程不发生倒退，展现出新兴[[South-South Cooperation|南南合作]]出资方在政治[[Discourse|话语]]上向主流国际多边目标的主动对齐。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 100, 107)]]
 > - **2015** 千年发展目标达标期限届满，联合国大会正式通过涵盖 17 项新目标的《2030年可持续发展议程》（SDGs），将单纯初等指标扩展为[[Lifelong Learning|终身学习]]与公平优质教育。[[Argument_King_2007_CE|(King, 2007, pp. 385–388)]]
 
 ---

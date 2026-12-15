@@ -106,7 +106,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-22
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -215,7 +215,7 @@ updated: 2026-12-07
 >   - 解析跨区域、[[Transnational Education|跨国教育]][[Policy Brokerage|政策中介]]机构（如 [[EU Evidence-Informed Education Policy Initiatives|EIPPEE]]）之间的合作与资源共享拓扑；
 >   - 识别教育改革推进中的关键[[Boundary Spanner|知识经纪人]]（Boundary Spanners）与孤立学校；
 >   - 绘制教育政策社会学中的公私跨界[[Policy Network|政策网络]]，解构政客、对冲基金、商业智库与[[Policy Entrepreneur|政策企业家]]构成的连锁董事治理拓扑与全球商标特许网络。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 65–75)]]
->   - 结合调查与 LinkedIn 数据绘制高校[[Professional Support Staff|专业支持人员]]连接校领导、学者与外部机构的结构洞关系网，并与日常互动观察及连续政策草案修订分析结合以追踪制度逻辑扩散。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1056–1057)]]
+>   - 结合调查与 LinkedIn 数据绘制高校[[Professional Support Staff|专业支持人员]]连接校领导、学者与外部机构的结构洞关系网，并与日常互动观察及连续政策草案修订分析结合以追踪[[Institutional Logics|制度逻辑]]扩散。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1056–1057)]]
 > - **谨慎使用** 参与者流动频繁的临时项目网络；网络边界模糊且难以界定纳入排除标准的社会群体。
 > - **不适合使用** 纯粹关注个体心理认知属性而脱离人际互动的实验心理学研究；样本规模极小（小于 5 人）难以形成拓扑结构的情境。
 
@@ -258,4 +258,4 @@ updated: 2026-12-07
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 运用跨界[[Policy Network|政策网络]]与连锁董事分析，绘制新西兰公立[[Educational Privatisation|教育私有化]]中的学术特许网络与政商学同盟拓扑。
 > - [[Argument_Custer_2021_AidData|Custer et al. (2021)]] — 抓取南亚与中亚 12 国 1,864 名政商学界精英与 115 个中国官方媒体及外交官的 Twitter 互动网络，运用 Louvain 社区发现算法、度中心度与中介中心度分析跨国社交信息扩散，揭示官方媒体作为前沿推送方与外交官作为守门人的结构特征。
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 综合运用超图知识网络与跨学科合著网络分析，揭示生物医药实体关联局限于近邻节点的拓扑[[Path Dependence|路径依赖]]，并通过网络随机游走演化模型精准复现新兴学科合作巨连通分支相变与生产力分布。（pp. 2–3）
-> - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 提出结合调查与 LinkedIn 数据测绘高校专业支持人员跨界[[Structural Holes|结构洞]]及高阶关联网络，并联合日常互动观察与连续政策草案追踪制度逻辑扩散（pp. 1056–1057）。
+> - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 提出结合调查与 LinkedIn 数据测绘高校专业支持人员跨界[[Structural Holes|结构洞]]及高阶关联网络，并联合日常互动观察与连续政策草案追踪制度逻辑扩散（pp. 1056–1057）。

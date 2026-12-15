@@ -6,7 +6,7 @@ aliases:
 summary: "某一共同体成员在社会互动中提出、沟通、评估与合法化知识主张的组织化行动方式，强调认识论主体由笛卡尔孤立个体向微观社会协商群体的转向，具有交互生成、情境嵌入、历史互文与制度后果四大特征。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 54
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Epistemic Scaffolding]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
+  - "[[Sociocultural Theory]]"
 related_methods:
   - "[[Questionnaire]]"
   - "[[Discourse Analysis]]"
@@ -79,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -259,7 +260,7 @@ updated: 2026-12-14
 > | [[Scientific Literacy]] | 概念 | 显性元话语引导下的认识论实践所指向的公共公民审议素养目标 |
 > | [[Generative Artificial Intelligence]] | 概念 | 介入科学课堂后重构四维行动回路并促成多模态协商的新型技术环境（[[Argument_Han_Gutierez_2026_IJSE\|Han & Gutierez, 2026]]） |
 > | [[Man-Computer Symbiosis]] | 概念 | 人机协同科学解释共建中发挥认识论支架功能的交互模式（[[Argument_Han_Gutierez_2026_IJSE\|Han & Gutierez, 2026]]） |
-> | [[Knowledge Building Theory]] | 理论 | 与认识论实践在“交流作为知识建构核心中介”上高度呼应的社会文化理论 |
+> | [[Knowledge Building Theory]] | 理论 | 与认识论实践在“交流作为知识建构核心中介”上高度呼应的[[Sociocultural Theory\|社会文化理论]] |
 > | [[Discourse Analysis]] | 方法 | 考察群体在互动中如何提出、评估与合法化知识主张的微观分析方法 |
 > | [[Multimodal Discourse Analysis]] | 方法 | 剖析人机协同课堂中文本、图像与口头对话协同展开认识论实践的分析方法（[[Argument_Han_Gutierez_2026_IJSE\|Han & Gutierez, 2026]]） |
 > | [[Ethnography]] | 方法 | 依托微观交互人种志记录课堂具身动作与仪器的认识论实践序列 |

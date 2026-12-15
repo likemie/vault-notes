@@ -28,6 +28,7 @@ related_concepts:
   - "[[Clinical Trial]]"
   - "[[Reliability]]"
   - "[[Paradigm]]"
+  - "[[Summer Vacation Length]]"
   - "[[Technology Transfer Office]]"
   - "[[Heterogeneity]]"
   - "[[San Francisco Bay Area]]"
@@ -55,6 +56,7 @@ related_facts:
   - "[[MIT Radiation Laboratory]]"
   - "[[Science, The Endless Frontier 1945]]"
   - "[[Bayh-Dole Act of 1980]]"
+  - "[[The Avenues World School]]"
 related_arguments: []
 sources:
   - "[[books/Hall_Boccanfuso_2025_Springer/Ch1_Boccanfuso_Hall_2025|Ch1_Boccanfuso_Hall_2025]]"
@@ -63,14 +65,14 @@ related_instruments:
   - "[[Heilmeier Catechism]]"
 status: draft
 created: 2026-05-26
-updated: 2026-11-11
+updated: 2026-12-15
 subtype: book-chapter
 publication_type: book
 title: "Argument_Boccanfuso_Hall_2025_Alignment"
 argument_key: "Argument_Boccanfuso_Hall_2025_Alignment"
 argument_display_title: "Alignment, engagement, and public benefits"
 argument_kind: "book"
-argument_related_count: 40
+argument_related_count: 42
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -182,7 +184,7 @@ citation_aliases:
 大学重视学术自由（academic freedom）：教师和学生有追求个人学术兴趣的高度自主权，几乎不受限制地分享工作成果。这使得大学在信息、人员和创意上"具有渗透性"（porous）——这些东西可以自由地流入和流出。企业则恰恰相反：必须限制有价值的知识产权——发明、数据、软件、出版物和媒体的流动(p.8–9)。
 
 > [!example|notitle]
-> 一个形象的对比：大学教授可以在学术会议上自由地展示未发表的数据和初步发现，甚至把博士生暑期派到合作企业去实习；但企业的研究人员通常需要经过法务部门批准才能在外部会议发言，而且可能被禁止讨论某些技术细节。这两种行为逻辑的冲突，正是产学协议谈判中大量摩擦的根源。
+> 一个形象的对比：大学教授可以在学术会议上自由地展示未发表的数据和初步发现，甚至把博士生[[Summer Vacation Length|暑期]]派到合作企业去实习；但企业的研究人员通常需要经过法务部门批准才能在外部会议发言，而且可能被禁止讨论某些技术细节。这两种行为逻辑的冲突，正是产学协议谈判中大量摩擦的根源。
 
 这一差异的本质是"提升声誉的工作相对于提升商业化的工作的相对重要性"不同(p.9)。
 
@@ -281,7 +283,7 @@ UIDP 的项目过程也值得注意：采用"[[Heilmeier Catechism]]"格式的�
 全书的最后部分(pp.20–21)将 17 章组织为三层结构：
 
 - **基础（Foundations, Chaps. 1–5）** 产学合作的演化、组织模型、动机与成功指标、国际比较，以及普林斯顿大学和 IBM 的案例
-- **路径（Avenues, Chaps. 6–13）** 战略联盟与联合体、[[Innovation Hub|创新中心]]与经济发展、创业、高管教育、学术医疗系统与临床试验，以及如何在企业和大学内部争取支持
+- **路径（[[The Avenues World School|Avenues]], Chaps. 6–13）** 战略联盟与联合体、[[Innovation Hub|创新中心]]与经济发展、创业、高管教育、学术医疗系统与临床试验，以及如何在企业和大学内部争取支持
 - **机制（Mechanics, Chaps. 14–17）** 伦理与法律框架、知识产权管理、研究数据管理、国际关系
 
 这三层结构对应着从"为什么做"到"在哪些领域做"再到"怎么做"的逻辑递进。全书的主题是"对齐"（alignment）——理解并连接合作组织的目标，使之朝向共同目的。从对齐出发，才有"在产学界面上创新"的伙伴关系力量(p.21)。

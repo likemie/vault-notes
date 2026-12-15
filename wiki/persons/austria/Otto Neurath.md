@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: austria
 person_region: "austria"
-person_related_count: 15
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Positivism]]"
   - "[[Falsification]]"
+  - "[[Student Attitude]]"
   - "[[Empiricism]]"
   - "[[Value Neutrality]]"
   - "[[Postpositivism]]"
@@ -37,6 +38,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[W. V. O. Quine]]"
+  - "[[Michael Rutter]]"
   - "[[René Descartes]]"
   - "[[Karl Popper]]"
 related_facts: []
@@ -45,18 +47,18 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-04
-updated: 2026-10-22
+updated: 2026-12-15
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 奥地利哲学家、社会学家和经济学家（1882–1945），维也纳学派（Vienna Circle）核心成员，活跃于两次世界大战之间的欧洲学术和政治舞台。
-> - **核心角色** 迪昂（Pierre Duhem）与蒯因（[[W. V. O. Quine]]）之间的桥梁人物——纽拉特原则（Neurath-principle）被视为迪昂整体论（Duhemian holism）的延伸和蒯因[[Epistemology\|认识论]]整体论的先驱。他持一种反基础主义的（anti-foundationalist）和政治上介入的[[Positivism\|实证主义]]立场，与波普尔的[[Falsification\|证伪主义]]形成鲜明对比。[[Argument_Zemplen_2007_SciEduc\|(Zemplén, 2007, p. 183)]]
+> - **核心角色** 迪昂（Pierre Duhem）与蒯因（[[W. V. O. Quine]]）之间的桥梁人物——纽[[Michael Rutter|拉特]]原则（Neurath-principle）被视为迪昂整体论（Duhemian holism）的延伸和蒯因[[Epistemology\|认识论]]整体论的先驱。他持一种反基础主义的（anti-foundationalist）和政治上介入的[[Positivism\|实证主义]]立场，与波普尔的[[Falsification\|证伪主义]]形成鲜明对比。[[Argument_Zemplen_2007_SciEduc\|(Zemplén, 2007, p. 183)]]
 > - **代表贡献** [[Duhem-Quine Thesis\|不完全决定性论题]]发展史中的关键链接；反基础主义的实证主义科学哲学；ISOTYPE（国际图画语言）视觉教育系统的发明。
 
 > [!citation-card] 人物定位的关键来源
-> 纽拉特现在被认可为迪昂和蒯因之间的连接人物，其纽拉特原则是迪昂整体论的延伸。纽拉特反对他所谓的伪理性主义（pseudo-rationalism）——一种赋予科学大厦不应得的认识论地位（伪基础）的态度。同时，他明确主张一种政治上介入的科学哲学——尽管他是一位彻底的实证主义哲学家。[[Argument_Zemplen_2007_SciEduc\|(Zemplén, 2007, pp. 183–184)]]
+> 纽拉特现在被认可为迪昂和蒯因之间的连接人物，其纽拉特原则是迪昂整体论的延伸。纽拉特反对他所谓的伪理性主义（pseudo-rationalism）——一种赋予科学大厦不应得的认识论地位（伪基础）的[[Student Attitude|态度]]。同时，他明确主张一种政治上介入的科学哲学——尽管他是一位彻底的实证主义哲学家。[[Argument_Zemplen_2007_SciEduc\|(Zemplén, 2007, pp. 183–184)]]
 >
 > *Neurath is now acknowledged as a linking figure between Duhem and Quine, and his Neurath-principle as an extension of Duhemian holism. Neurath raised strong objections against what he called pseudo-rationalism (at its core a problem of dogmatism), the attitude that granted the edifice of science an undeserved epistemic status: pseudo-foundations. At the same time he explicitly argued for a politically engaged philosophy of science – while being a positivist philosopher to the bone.*
 

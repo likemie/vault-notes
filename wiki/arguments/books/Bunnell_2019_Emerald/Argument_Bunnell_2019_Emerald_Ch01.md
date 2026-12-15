@@ -10,7 +10,7 @@ title: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch01"
 argument_kind: "book-chapter"
-argument_related_count: 70
+argument_related_count: 73
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Habitus]]"
   - "[[Global Perspectives]]"
   - "[[International Baccalaureate]]"
+  - "[[Private Equity]]"
   - "[[Document]]"
   - "[[Research Scope]]"
   - "[[Global Citizenship]]"
@@ -57,6 +58,7 @@ related_concepts:
   - "[[Brain Drain]]"
   - "[[IB Diploma Programme]]"
   - "[[Praxis]]"
+  - "[[Satellite College]]"
   - "[[Third Culture Kids]]"
   - "[[International Branch Campus]]"
   - "[[Discourse]]"
@@ -103,6 +105,7 @@ related_facts:
   - "[[OECD]]"
   - "[[International School of Geneva]]"
   - "[[United Nations International School]]"
+  - "[[Cognita]]"
 status: draft
 created: 2026-12-15
 updated: 2026-12-15
@@ -133,7 +136,7 @@ updated: 2026-12-15
 > | **风险文化理论** | 借英国人类学家玛丽·道格拉斯（Mary Douglas）的观点警示：依赖主观预期维系的社会组织比经济政治机构更难预测，面临承诺落空风险。（p. 47） |
 
 > [!warrant]- 理论如何支撑论证
-> 通过先用 GEMIS 修正传统国际学校的概念滑移，分析得以将英国市场情报机构 [[ISC Research]] 统计的近万所商业与融合学校纳入统一视野；继而借助理想与后理想模式的历史对照揭示 2014 年结构断裂；最后以双重保障模型与布迪厄的多维资本框架将需求侧的阶层焦虑与供给侧的私募股权扩张整合为资本积累博弈，并以风险文化理论标出其脆弱边界。（pp. 21–22, 37–50）
+> 通过先用 GEMIS 修正传统国际学校的概念滑移，分析得以将英国市场情报机构 [[ISC Research]] 统计的近万所商业与融合学校纳入统一视野；继而借助理想与后理想模式的历史对照揭示 2014 年结构断裂；最后以双重保障模型与布迪厄的多维资本框架将需求侧的阶层焦虑与供给侧的[[Private Equity|私募股权]]扩张整合为资本积累博弈，并以风险文化理论标出其脆弱边界。（pp. 21–22, 37–50）
 
 ---
 
@@ -274,7 +277,7 @@ updated: 2026-12-15
 > - **保护性机构的非决策权力** 冷战高峰期成立于全球北方的保护性机构，如美国海外学校办公室（US Office of Overseas Schools）、欧洲国际学校理事会（European Council of International Schools, ECIS）、英国海外学校理事会（Council of British International Schools, COBIS）与国际文凭组织（International Baccalaureate Organization, IBO），行使史蒂文·卢克斯（Steven Lukes）界定的非决策权力（non-decisional power），通过会议议程将讨论限定于实践层面，阻止对商业化与新殖民化展开批判性反思（[[Praxis|praxis]]）。（p. 32）
 > - **经典社会学缺席与补足路径** 由此导致埃米尔·涂尔干（Émile Durkheim，如失范 anomie）、[[Max Weber|马克斯·韦伯]]（Max Weber）与[[Karl Marx|马克思]]等经典思想家长期缺席；正如卡尔·曼海姆（Karl Mannheim）所主张的，社会学应直面真实生活议题（Loader, 2018），[[Auguste Comte|奥古斯特·孔德]]（Auguste Comte）的利他主义、[[Hannah Arendt|汉娜·阿伦特]]（Hannah Arendt）的积极生活（*vita activa*）、米歇尔·福柯（Michel Foucault）的权力-知识、批判教育社会学文献（Ballantine, Hammack, & Stuber, 2017; Musgrave, 2017; Swift, 2017; Brown, 2018）以及巴斯大学教育系近 25 年的研究传统（Hayden & Thompson, 2017）亟待引入这一场域。（pp. 32–33）
 
-> [!case] 耀中双校长制与英国私校卫星学院模式的研究空白
+> [!case] 耀中双校长制与英国私校[[Satellite College|卫星学院]]模式的研究空白
 > - **实践导向的既有研究局限** 既有国际学校研究多停留在教学目标（如国际情怀）、课程、教师专业发展、[[Third Culture Kids|第三文化孩子]]（Third Culture Kids, TCKs）与领导力等实践议题上，缺乏理论根基（Budrow & Tarc, 2018, p. 865）。（pp. 33–34）
 > - **耀中模式** 2004 年杜塞尔多夫国际教育联盟大会主旨演讲披露了中国耀中独具特色的双校长制与双师制架构，兼具理想主义与实用主义，但自 2008 年及 Bunnell (2015b) 两篇研究之外鲜有后续学术探讨。（p. 34）
 > - **卫星学院模式** 1990 年代末由德威、哈罗、什鲁斯伯里公学在泰国开创的英国精英私校海外复制与特许经营模式（其本土世界主义主体塑造虽已获讨论，Maxwell & Aggleton, 2016），至 2018 年已扩展至近 80 所[[International Branch Campus|海外分校]]，但自 2009 年首篇研究后仍几乎处于学术空白；这印证了 Waters (2018, p. 412) 的论断，即精英学校依托隐秘性、符号与[[Discourse|话语]]在幕后静默运作以规避学术审视。（pp. 34–35）
@@ -288,7 +291,7 @@ updated: 2026-12-15
 >
 > - **从二分法到连续谱的理论失效**
 >
->   旧纪元文献常借涂尔干与斐迪南·滕尼斯（Ferdinand Tönnies）共同体与社会的二分法（Kemper, 2016），将国际主义与[[Globalism|全球主义]]两极简化为方法连续谱（Bunnell, 2014, pp. 40–42）；随着 2013 年 4 月 KKR 收购含旗舰南岸国际学校在内的 Cognita 集团，延续至 2006 年全面成型的[[Post-ideal Mode|后理想主义模式]]（Bunnell, 2014, pp. 23–25, 144）在匍匐的新自由主义（Ball, 2016）驱动下彻底打破既有连续谱平衡，与[[Internationalization of Higher Education|高等教育国际化]]领域同时期理想时代终结的哀叹相呼应（Brandenburg & De Wit, 2011）。（pp. 37–38）
+>   旧纪元文献常借涂尔干与斐迪南·滕尼斯（Ferdinand Tönnies）共同体与社会的二分法（Kemper, 2016），将国际主义与[[Globalism|全球主义]]两极简化为方法连续谱（Bunnell, 2014, pp. 40–42）；随着 2013 年 4 月 KKR 收购含旗舰南岸国际学校在内的 [[Cognita]] 集团，延续至 2006 年全面成型的[[Post-ideal Mode|后理想主义模式]]（Bunnell, 2014, pp. 23–25, 144）在匍匐的新自由主义（Ball, 2016）驱动下彻底打破既有连续谱平衡，与[[Internationalization of Higher Education|高等教育国际化]]领域同时期理想时代终结的哀叹相呼应（Brandenburg & De Wit, 2011）。（pp. 37–38）
 >
 > - **全球趋势与意识形态的终结**
 >

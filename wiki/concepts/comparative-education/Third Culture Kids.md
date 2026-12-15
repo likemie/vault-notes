@@ -9,7 +9,7 @@ aliases:
 summary: "指在跨国流动家庭与网络流行文化环境中成长、在文化认同与归属上呈现跨界杂糅与漂流状态的新世代儿童与青少年；在国际教育批判研究中常与有根的世界主义及文化等级再生产并置考察。"
 type: concept
 domain: "comparative-education"
-related_count: 22
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Third Culture Indigenous Kids]]"
   - "[[School Choice]]"
   - "[[Intellectual Colonization]]"
+  - "[[Critical Thinking]]"
   - "[[Globalised English Medium of Instruction Schools]]"
 related_theories: []
 related_methods: []
@@ -45,6 +46,8 @@ related_arguments:
   - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
 confidence: medium
@@ -74,12 +77,12 @@ updated: 2026-12-15
 > **流动认同的权力维度** 国际教育研究一度以“有根的世界主义”概括流动家庭跨国受教育的体验；然而随着互联网与社交网络普及，年轻一代移植或生长的“根”难以回避西方及杂糅流行文化的渗透，形成“全球游牧民”与“第三文化孩子”的漂流状态。达努·塔努（Danau Tanu）进一步指出，此类“教育国际化”往往隐含将西方、白人与英语置于优越地位的[[Cultural Hierarchy|文化等级]]，对非西方文化构成“[[Intellectual Colonization|智识殖民]]”。[[Argument_Wu_2022_SFE|(Tanu, 2017, pp. 1–3；转引自伍绍杨等, 2022, p. 71)]]
 
 > [!claim] Poonoosamy
-> **家庭价值、校园氛围与后殖民语境的分化塑造** 第三文化孩子在存在（being）、归属（belonging）与生成（becoming）上的体验因家庭文化背景与学校所处社会历史条件而显著分化。在澳大利亚精英 IB 学校就读的韩国寄宿生，因面对盎格鲁-澳大利亚主导文化与批判性思维规范而经历强烈的身份冲突与边缘化；而在后殖民印度洋岛国就读的多国籍白人学生，虽具备跨文化适应力并持有当地护照，却因肤色与语言分层难以融入本土社群。[[Argument_Poonoosamy_2018_JRIE|(Poonoosamy, 2018)]]
+> **家庭价值、校园氛围与后殖民语境的分化塑造** 第三文化孩子在存在（being）、归属（belonging）与生成（becoming）上的体验因家庭文化背景与学校所处社会历史条件而显著分化。在澳大利亚精英 IB 学校就读的韩国寄宿生，因面对盎格鲁-澳大利亚主导文化与[[Critical Thinking|批判性思维]]规范而经历强烈的身份冲突与边缘化；而在后殖民印度洋岛国就读的多国籍白人学生，虽具备跨文化适应力并持有当地护照，却因肤色与语言分层难以融入本土社群。[[Argument_Poonoosamy_2018_JRIE|(Poonoosamy, 2018)]]
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 援引 Useem and Downie (1976) 将第三文化孩子与全球游牧民、跨国资本家阶级并列为国际学校服务的自在阶级群体，作为分析[[Class Consciousness|阶级意识]]的起点。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 借助“全球游牧民”与“第三文化孩子”对照阿皮亚“有根的世界主义”，并引述 Tanu (2017) 揭示教育国际化中的文化等级与智识殖民问题（p. 71）。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析 TCK 在 GEMIS 中占比萎缩及“出生公民”对护照身份的复杂化，述评全球定位孩子等新界定（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析 TCK 在 [[Globalised English Medium of Instruction Schools|GEMIS]] 中占比萎缩及“出生公民”对护照身份的复杂化，述评全球定位孩子等新界定（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 比较澳大利亚与印度洋岛国两所 IB 学校中两位 TCK 的认同协商，揭示东道国文化与后殖民结构对归属感的塑造。

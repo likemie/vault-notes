@@ -9,9 +9,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 0
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 12
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
 org_type: "跨国营利性教育企业 / 国际学校运营集团"
 headquarters: "英国（UK）"
@@ -23,13 +23,25 @@ tags:
   - theme/international-schooling
   - theme/education-marketisation
   - theme/private-education
-related_concepts: []
+related_concepts:
+  - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[English as a Medium of Instruction]]"
+  - "[[Private Equity]]"
+  - "[[International Schools]]"
+  - "[[Sovereign Wealth Funds]]"
+  - "[[Plus-National Schooling and Education]]"
+  - "[[Transnational Education]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Tristan Bunnell]]"
+related_facts:
+  - "[[GEMS Education]]"
+  - "[[Nord Anglia Education]]"
+related_arguments:
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
 confidence: medium
 status: active
 created: 2026-12-15
@@ -39,7 +51,7 @@ updated: 2026-12-15
 ---
 
 > [!claim] 核心定位
-> **科尼塔（Cognita）** 是总部位于英国的跨国营利性私立学校运营集团，与 [[GEMS Education|GEMS 教育]] 和 [[Nord Anglia Education|诺德安达教育]] 并称为自 2006 年以来主导[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools, GEMIS）商业供给侧的“三大巨头（Big Three）”。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 100–102)]]
+> **科尼塔（Cognita）** 是总部位于英国的跨国营利性私立学校运营集团，与 [[GEMS Education|GEMS]] 教育 和 [[Nord Anglia Education|诺德安达教育]] 并称为自 2006 年以来主导[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools, GEMIS）商业供给侧的“三大巨头（Big Three）”。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 100–102)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2004 年在英国创立，面向跨国流动家庭及东道国富裕阶层运营多语种与英语媒介私立学校。
@@ -51,7 +63,7 @@ updated: 2026-12-15
 > [!org-evolution] 组织发展历程
 > - **2004–2017** **跨国规模扩张与三大巨头地位确立**
 >
->   与 GEMS 教育和诺德安达共同形成全球营利性国际学校市场的三强鼎立格局，在欧洲、亚洲与拉丁美洲建立学校网络。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 100–102)]]
+>   与 GEMS 教育和诺德安达共同形成全球营利性[[International Schools|国际学校]]市场的三强鼎立格局，在欧洲、亚洲与拉丁美洲建立学校网络。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 100–102)]]
 >
 > - **2018** **28 亿英镑估值拍卖与瑞士私募股权收购**
 >
@@ -70,7 +82,7 @@ updated: 2026-12-15
 > |---|---|---|
 > | [[Private Equity\|私募股权]] | 概念 | 2018 年由瑞士私募股权机构 Jacobs Holdings 收购 Cognita 所体现的资本驱动机制。 |
 > | [[Sovereign Wealth Funds\|主权财富基金]] | 概念 | 2018 年拍卖中新加坡淡马锡与 GIC 联合竞购 Cognita 所代表的跨国主权资本动向。 |
-> | [[Plus-National Schooling and Education\|超国家学校教育]] | 概念 | 邦内尔用以概括新加坡主权基金竞购 Cognita 等跨国教育资产现象的分析概念。 |
+> | [[Plus-National Schooling and Education\|超国家学校教育]] | 概念 | [[Tristan Bunnell\|邦内尔]]用以概括新加坡主权基金竞购 Cognita 等[[Transnational Education\|跨国教育]]资产现象的分析概念。 |
 > | [[GEMS Education\|GEMS 教育]] | 事实 | 与 Cognita 同列国际学校营利巨头并在 2018 年传出有意竞购的竞争对手。 |
 > | [[Nord Anglia Education\|诺德安达教育]] | 事实 | 同为三大营利性国际学校巨头之一，其背后投资方亦参与了 Cognita 竞购角逐。 |
 > | [[Tristan Bunnell\|特里斯坦·邦内尔]] | 人物 | 将 Cognita 2018 年拍卖与主权基金竞购纳入国际学校供给侧分析的学者。 |

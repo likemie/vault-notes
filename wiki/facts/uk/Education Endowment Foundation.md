@@ -9,9 +9,9 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 139
-fact_related_level: 13
-fact_related_stars: "💎💎💎💎⭐"
+fact_related_count: 142
+fact_related_level: 14
+fact_related_stars: "💎💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
 org_type: "foundation"
 headquarters: "London, UK"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Evidence Ecosystem]]"
   - "[[Paradigm]]"
   - "[[Free School Meals]]"
+  - "[[Private Equity]]"
   - "[[Academic Achievement]]"
   - "[[Months of Progress]]"
   - "[[Preregistration]]"
@@ -134,6 +135,7 @@ related_facts:
   - "[[Ofsted]]"
   - "[[ISRCTN]]"
   - "[[Evidence for Education Network]]"
+  - "[[Early Years Toolkit]]"
   - "[[SPECTRUM]]"
   - "[[Maths Champions]]"
   - "[[Every Student Succeeds Act]]"
@@ -167,12 +169,13 @@ related_arguments:
   - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Wrigley_2018_BERJ]]"
   - "[[Argument_Wrigley_2019_ERE]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
   - "[[Argument_Cowen_2015_CHESS]]"
   - "[[Argument_Wiliam_2019_ERE]]"
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 
 ---
@@ -183,7 +186,7 @@ updated: 2026-12-09
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2010 年末，时任英国教育大臣[[Michael Gove\|迈克尔·戈夫]]（Michael Gove）在前[[McKinsey & Company|麦肯锡公司]]（McKinsey & Company）全球总裁[[Michael Barber\|迈克尔·巴伯]]（Michael Barber）理念影响下，依据[[The Importance of Teaching\|《教学的重要性》]]白皮书规划宣布设立独立基金会；其 1.25 亿英镑法定启动资金直接源于英国政府决定不扩大免费学生校餐（[[Free School Meals]]）计划的预算结余；2011 年萨顿信托在公开竞标中胜出，联合 Impetus 共同创立 EEF，设定了 15 年法定运营期并撬动社会配比资金（[[Argument_Helgetun_2022_JEdPolicy\|Helgetun & Menter, 2022, pp. 90–91]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 3, 6]]）。
 > - **法定定位与清算中心职能** 2013 年 3 月，EEF 与萨顿信托被英国政府正式指定为英国教育领域的有效机构（What Works Centre for Education），纳入覆盖超过 2,500 亿英镑公共开支的国家证据中介网络。
-> - **法人属性与资本网络** 依据英国慈善法注册为独立慈善组织（Charity No. 1142111），受托人理事会（Board of Trustees）由[[Peter Lampl\|彼得·兰普尔爵士]]（Sir Peter Lampl）担任主席；背后母体萨顿信托与 Impetus 深度汇聚了美洲银行（Bank of America）、高盛集团（Goldman Sachs）、摩根大通（JP Morgan）、普华永道（PwC）等跨国投资银行、商业律所与跨国私募股权财团资本（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 47]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 6–8]]）。
+> - **法人属性与资本网络** 依据英国慈善法注册为独立慈善组织（Charity No. 1142111），受托人理事会（Board of Trustees）由[[Peter Lampl\|彼得·兰普尔爵士]]（Sir Peter Lampl）担任主席；背后母体萨顿信托与 Impetus 深度汇聚了美洲银行（Bank of America）、高盛集团（Goldman Sachs）、摩根大通（JP Morgan）、普华永道（PwC）等跨国投资银行、商业律所与跨国[[Private Equity|私募股权]]财团资本（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 47]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 6–8]]）。
 > - **核心宗旨与法定职责** 破除家庭收入与[[Academic Achievement\|学业成就]]之间的制度性关联，重点提升 3 至 18 岁处境不利儿童青少年的学业水平与生活技能，指导学校科学分配[[Pupil Premium\|学生津贴]]（Pupil Premium）公共专项资金（[[Argument_Higgins_2016_ROE\|Higgins, 2016, p. 46]]；[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 48]]）。
 
 ---
@@ -302,7 +305,7 @@ updated: 2026-12-09
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
-> - **[[Evidence-Based Policy-Making|循证决策]]工具包矩阵（Toolkits）** 研发国际公认的旗舰《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》与《学前教育工具包》，综合 5,500 余项实证研究，以额外学习月数（[[Months of Progress]]）、实施成本与挂锁安全级别动态呈现 30 余类教学干预有效性。([[Argument_Higgins_2016_ROE\|Higgins, 2016, pp. 46–47]]; [[Argument_Torres_2022_BarriersMechanisms\|Torres, 2022a, pp. 110–111]])
+> - **[[Evidence-Based Policy-Making|循证决策]]工具包矩阵（Toolkits）** 研发国际公认的旗舰《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》与《[[Early Years Toolkit|学前教育工具包]]》，综合 5,500 余项实证研究，以额外学习月数（[[Months of Progress]]）、实施成本与挂锁安全级别动态呈现 30 余类教学干预有效性。([[Argument_Higgins_2016_ROE\|Higgins, 2016, pp. 46–47]]; [[Argument_Torres_2022_BarriersMechanisms\|Torres, 2022a, pp. 110–111]])
 > - **权威结局度量工具库与实证数据库（Databases）** 为从源头上提升干预评估的心理计量质量，构建由三大国家级度量数据库（[[SPECTRUM]] 非认知测量库、[[Academic Achievement\|学业成就]]测量库 [Attainment Measures](https://educationendowmentfoundation.org.uk/projects-and-evaluation/evaluation/eef-outcome-measures-and-databases/attainment-measures-database/am-database) 与学前早期测量库 [Early Years Measures](https://educationendowmentfoundation.org.uk/projects-and-evaluation/evaluation/eef-outcome-measures-and-databases/early-years-measures-database-2/early-years-measures-database)）以及深度编码上万项研究的全球教育活数据库（EEF Education Database）构成的量化基础设施。
 > - **前沿实践指导报告体系（Guidance Reports）** 针对[[Metacognition\|元认知]]、中小学读写、数学、[[Social-Emotional Learning\|社会情感学习]]（SEL）与助教配置等高优先级教学领域发布操作细化的循证行动指南，成为指导全英逾 85% 校长分配[[Pupil Premium\|学生津贴]]的核心准则。
 > - **大规模现场 [[Randomised Controlled Trials\|RCT]] 知识库与国家数据归档（Trials & NPD Archive）** 累计资助开展逾 200 项大规模学校现场 [[Randomised Controlled Trials\|RCT]]（85% 达 3 把挂锁以上），并依托英格兰[[National Pupil Database\|国家学生数据库]]（NPD）建立全球首个试验微观数据开放归档库，实现全样本长期因果追踪。

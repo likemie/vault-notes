@@ -9,7 +9,7 @@ subtype: organization
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 7
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ tags:
   - theme/child-poverty
   - theme/privatisation
 related_concepts:
+  - "[[Private Equity]]"
   - "[[Exogenous Privatisation]]"
   - "[[Public-Private Partnership]]"
 related_theories: []
@@ -41,7 +42,7 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
 status: active
 created: '2026-10-16'
-updated: 2026-10-22
+updated: 2026-12-15
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-10-22
 > [!actor-grid] 核心治理主体与角色网络
 > KidsCan 治理架构深度结合了金融私募资本、演艺传媒名流与专业营销团队。
 >
-> - **信托董事会（Trustee Board）** 由著名律师、私募股权投资公司 Birnie Capital 董事长比尔·伯尼（Bill Birnie，曾任新西兰体育局副主席、新西兰电影委员会副主席）出任董事会主席；董事多为商界精英与法律财务专业人士。
+> - **信托董事会（Trustee Board）** 由著名律师、[[Private Equity|私募股权投资]]公司 Birnie Capital 董事长比尔·伯尼（Bill Birnie，曾任新西兰体育局副主席、新西兰电影委员会副主席）出任董事会主席；董事多为商界精英与法律财务专业人士。
 > - **专业执行管理层** 创始人朱莉·查普曼长期担任首席执行官（CEO），下设专业公关营销团队、仓储物流调度专员与大额赞助拓展部门。
 > - **传媒与明星大使网络（Ambassadors）** 深度绑定知名新闻主播（如 Mike McRoberts）、影视演员与极地探险家，常年利用主流商业媒体开展公益形象宣传与募捐活动。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 111–112)]]
 

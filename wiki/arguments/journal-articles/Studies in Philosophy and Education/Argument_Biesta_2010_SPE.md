@@ -22,17 +22,17 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Ontology]]"
   - "[[Evidence-Based Education]]"
+  - "[[Complexity Reduction]]"
   - "[[Value-Based Education]]"
   - "[[Discourse]]"
   - "[[Knowledge Production]]"
+  - "[[Representational Epistemology]]"
   - "[[Latour's Metrology]]"
-  - "[[Complexity Reduction]]"
   - "[[Determinism]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Document]]"
   - "[[Home Environment]]"
   - "[[Professional Judgment]]"
-  - "[[Study Population and Sample]]"
   - "[[Evidence-Based Medicine]]"
   - "[[Chain of Evidence]]"
   - "[[Necessary and Sufficient Conditions]]"
@@ -68,7 +68,7 @@ sources:
 part_of: ""
 status: active
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Biesta_2010_SPE"
@@ -92,11 +92,11 @@ issuing_organization: ""
 > 专业实践（尤其是教育）应当建立在科学研究证据之上或受其指导的设想在何种意义上可行？循证实践围绕“什么有效”所依赖的[[Epistemology|认识论]]、[[Ontology|本体论]]与实践论假设分别存在哪些结构性缺陷？当这些缺陷凸显出规范性、权力与价值问题后，何种替代框架应当重新界定证据在教育实践中的位置？
 
 > [!claim] 核心主张
-> [[Evidence-Based Education|证据本位教育]]在认识论、本体论与实践论三个维度上分别面临结构性的知识缺陷、效力缺陷与应用缺陷，表明干预在社会领域得以起效依赖复杂性化简与技术科学纳入等权力运作；鉴于教育是由目的（telos）框定的实践且手段与目的具有内在联系，价值构成教育实践得以存在的条件，应当以[[Value-Based Education|价值本位教育]]替代证据本位教育，使证据始终从属于关于教育目的与手段正当性的价值判断。
+> [[Evidence-Based Education|证据本位教育]]在认识论、本体论与实践论三个维度上分别面临结构性的知识缺陷、效力缺陷与应用缺陷，表明干预在社会领域得以起效依赖[[Complexity Reduction|复杂性化简]]与技术科学纳入等权力运作；鉴于教育是由目的（telos）框定的实践且手段与目的具有内在联系，价值构成教育实践得以存在的条件，应当以[[Value-Based Education|价值本位教育]]替代证据本位教育，使证据始终从属于关于教育目的与手段正当性的价值判断。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 全球范围内向多专业领域扩散的循证实践与[[Evidence-Based Education|证据本位教育]][[Discourse|话语]]，重点回应政策制定者对“什么有效”及[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）的过度期待与不当干预。
-> - **张力** 实验介入的[[Knowledge Production|知识生成]]方式与表象认识论的确定性诉求之间的冲突、封闭机械因果假设与教育开放递归符号系统之间的冲突，以及知识应用叙事与技术科学体系改造现实之间的冲突。
+> - **张力** 实验介入的[[Knowledge Production|知识生成]]方式与[[Representational Epistemology|表象认识论]]的确定性诉求之间的冲突、封闭机械因果假设与教育开放递归符号系统之间的冲突，以及知识应用叙事与技术科学体系改造现实之间的冲突。
 > - **贡献** 在既有民主缺陷批判基础上，系统建构认识论、本体论与实践论三重缺陷[[Analytic Framework|分析框架]]，以复杂性化简与[[Latour's Metrology|拉图尔计量学]]拆解有效背后的政治机制，并论证[[Value-Based Education|价值本位教育]]的双重价值过滤结构。
 
 ---
@@ -150,7 +150,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 证据本用来支持判断，范围远大于科学真知
 
 > [!info] 专业实践与证据的直觉联结
-> 专业工作有别于一般职业，在于从业者宣称掌握“对人类生活有价值的专门知识与技能”（Freidson, 1994, p. 167），且工作[[Study Population and Sample|目标总体]]上指向增进人类福祉。这一特征使专业行动应以可得的最佳证据为基础在直觉上极具吸引力，也难以想象完全反对接触证据的立场。
+> 专业工作有别于一般职业，在于从业者宣称掌握“对人类生活有价值的专门知识与技能”（Freidson, 1994, p. 167），且工作目标总体上指向增进人类福祉。这一特征使专业行动应以可得的最佳证据为基础在直觉上极具吸引力，也难以想象完全反对接触证据的立场。
 
 > [!example] 案例一：循证实践从医学向教育等九类专业期刊的扩散
 > 循证实践理念于 20 世纪 90 年代初在医学领域率先兴起（Guyatt et al., 1992），此后迅速扩展至全球多国与众多专业领域（Wiseman, 2010）。仅从专门期刊名称即可窥见其跨领域渗透广度：从医疗健康类的 *The Journal of [[Evidence-Based Medicine]]*、*The Journal of Evidence-Based Healthcare*、*The Journal of Evidence-based Dental practice* 与 *Evidence Based Nursing*，延伸至社会工作与管理类的 *The Journal of Evidence-Based Social Work* 及 *Journal of Evidence Based Health Policy and Management*，再拓展至辅导指导类的 *The International Journal of Evidence Based Coaching and Mentoring*、图书情报类的 *The Journal of Evidence Based Library and Information Practice*，直至直接面向学校教育的 *The Journal of Evidence-Based Practices for Schools*。

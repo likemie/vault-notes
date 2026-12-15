@@ -12,10 +12,10 @@ subtype: organization
 region: eu
 fact_region: "eu"
 fact_kind: "organization"
-fact_related_count: 46
-fact_related_level: 4
-fact_related_stars: "💎⭐"
-fact_related_color: "#dcfce7"
+fact_related_count: 61
+fact_related_level: 6
+fact_related_stars: "💎💎"
+fact_related_color: "#fecdd3"
 org_type: supranational
 headquarters: "布鲁塞尔（比利时）"
 established: 1993
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Subsidiarity Principle]]"
   - "[[Student Mobility]]"
   - "[[Open Method of Coordination]]"
+  - "[[Competitiveness]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Lifelong Learning]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -39,15 +40,22 @@ related_concepts:
   - "[[Academic Attrition]]"
   - "[[Peer Pressure]]"
   - "[[Policy Network]]"
+  - "[[Knowledge Production]]"
   - "[[Neoliberalism]]"
+  - "[[Mutual Learning]]"
+  - "[[Paradigm]]"
   - "[[European Education Space]]"
+  - "[[Educational Space]]"
   - "[[Champ]]"
+  - "[[Brain Drain]]"
   - "[[Document]]"
   - "[[Knowledge Mediation]]"
+  - "[[Societalisation]]"
 related_theories:
   - "[[Panopticism]]"
   - "[[Pluri-Scalar Governance]]"
-related_methods: []
+related_methods:
+  - "[[Memory Work]]"
 related_persons:
   - "[[António Nóvoa]]"
   - "[[Jason Beech]]"
@@ -57,18 +65,24 @@ related_facts:
   - "[[Eurydice]]"
   - "[[Erasmus Programme]]"
   - "[[Lisbon Strategy]]"
+  - "[[European Education]]"
   - "[[European Education Area]]"
   - "[[EU Skills Agenda]]"
   - "[[European Semester]]"
+  - "[[English Schools Foundation Hong Kong]]"
   - "[[Coreper]]"
   - "[[OECD]]"
   - "[[European Qualifications Framework]]"
   - "[[European Standards and Guidelines]]"
   - "[[EU Evidence-Informed Education Policy Initiatives]]"
   - "[[Evidence Network]]"
+  - "[[Horizon Europe]]"
   - "[[National Education]]"
+  - "[[SHARE Programme]]"
+  - "[[ASEAN]]"
   - "[[Marie Skłodowska-Curie Actions]]"
   - "[[Education and Training 2020]]"
+  - "[[Asia-Europe Meeting]]"
 related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
@@ -80,10 +94,11 @@ related_arguments:
   - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Sobe_Fischer_2009_MobilityMigration]]"
+  - "[[Argument_Seddon_2023_CE]]"
 confidence: high
 status: active
 created: 2026-10-16
-updated: 2026-12-10
+updated: 2026-12-15
 ---
 
 ---
@@ -116,10 +131,10 @@ updated: 2026-12-10
 >
 > - **2000–2010** **[[Lisbon Strategy|里斯本战略]]、[[Open Method of Coordination|开放协调法]]（OMC）与东扩地缘重构**
 >
->   欧盟确立将欧洲建构为全球高竞争力[[Knowledge-Based Economy|知识经济]]体的战略目标，推行开放协调法（Open Method of Coordination, OMC），将量化指标、基准线与同行评议引入各成员国教育监测；伴随 2004 年与 2007 年中东欧及波罗的海国家的大规模入盟东扩，超国家教育治理与学术视界全面向后社会主义转型空间延伸。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 24, 32–35)]]
+>   欧盟确立将欧洲建构为全球高[[Competitiveness|竞争力]][[Knowledge-Based Economy|知识经济]]体的战略目标，推行开放协调法（Open Method of Coordination, OMC），将量化指标、基准线与同行评议引入各成员国教育监测；伴随 2004 年与 2007 年中东欧及波罗的海国家的大规模入盟东扩，超国家教育治理与学术视界全面向后社会主义转型空间延伸。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 24, 32–35)]]
 >
 >   - **2000** 发布《里斯本战略》，正式引入开放协调法（OMC）。
->   - **2002** 确立由凝视技术（常设指标工作组）、绩效技术（基准线比对与记分牌）与治理技术（同行评审与自评）构成的欧洲教育[[Panopticism|全景敞视]]网络，将国家改革纳入超国家量化监控体系。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480–481, 488–493)]]
+>   - **2002** 确立由凝视技术（常设指标工作组）、绩效技术（基准线比对与记分牌）与治理技术（同行评审与自评）构成的[[European Education|欧洲教育]][[Panopticism|全景敞视]]网络，将国家改革纳入超国家量化监控体系。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480–481, 488–493)]]
 >   - **2004** 欧盟完成历史上最大规模东扩（接纳波兰、匈牙利、捷克、斯洛伐克、爱沙尼亚、拉脱维亚、立陶宛等 10 国），推动欧洲教育治理向中东欧后社会主义国家深度渗透，重塑了泛欧比较教育的知识版图与前沿议程。[[Argument_Silova_2009_EE|(Silova, 2009, p. 28)]]
 >   - **2006** 欧洲议会与理事会发布《[[Lifelong Learning|终身学习]][[21st Century Skills and Competencies Discourse|核心素养]]建议书》，确立八项跨国通用关键素养。[[Argument_Pellegrini_2021_ECNUROE|(Pellegrini & Vivanet, 2021, p. 39)]]
 >
@@ -127,7 +142,7 @@ updated: 2026-12-10
 >
 >   出台《欧洲 2020 战略》与《[[EU Skills Agenda|欧洲技能议程]]》，将教育政策紧密捆绑绿色与数字化双转型，设立 2025 年建成欧洲教育区（European Education Area）的顶层目标。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 164–175)]]
 >
->   - **2021** 欧盟理事会通过《欧洲教育区 2030 战略框架决议》（2021/C 66/01），重申条约第 165 条的辅助性原则与成员国对教育体系的完全专属权；各成员国行使共识否决权，排除了设立超国家集中管理委员会的提议，并将[[Performance Indicators|教育指标]]挂钩[[European Semester|欧洲学期]]国别建议与欧洲社会基金（European Social Fund, ESF+）。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 855–857, 860–862)]]
+>   - **2021** 欧盟理事会通过《欧洲教育区 2030 战略框架决议》（2021/C 66/01），重申条约第 165 条的辅助性原则与成员国对教育体系的完全专属权；各成员国行使共识否决权，排除了设立超国家集中管理委员会的提议，并将[[Performance Indicators|教育指标]]挂钩[[European Semester|欧洲学期]]国别建议与欧洲社会基金（European Social Fund, [[English Schools Foundation Hong Kong|ESF]]+）。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 855–857, 860–862)]]
 
 ---
 
@@ -158,8 +173,8 @@ updated: 2026-12-10
 ---
 
 > [!indicators] 影响力维度与指标
-> - **资源与网络规模** 覆盖 27 个成员国及欧洲经济区多国体系；“伊拉斯谟+”与“地平线欧洲”等项目预算达数百亿欧元，构建起连接全欧数千所高等院校与上千万师生的超国家流动网络。
-> - **学术与知识生产** 运营 Eurydice 跨国学制比较数据库与 Eurostat 统计网络，协同资助建立 EIPPEE 证据网络，通过采购与联合资助主导了经合组织在欧洲逾半数的教育指标监测项目。
+> - **资源与网络规模** 覆盖 27 个成员国及欧洲经济区多国体系；“伊拉斯谟+”与“[[Horizon Europe|地平线欧洲]]”等项目预算达数百亿欧元，构建起连接全欧数千所高等院校与上千万师生的超国家流动网络。
+> - **学术与[[Knowledge Production|知识生产]]** 运营 Eurydice 跨国学制比较数据库与 Eurostat 统计网络，协同资助建立 EIPPEE 证据网络，通过采购与联合资助主导了经合组织在欧洲逾半数的教育指标监测项目。
 > - **政策与制度渗透** 通过开放协调法（OMC）与欧洲学期机制，将学业达标率、高等教育普及率等超国家基准捆绑欧盟结构基金分配，促使成员国将欧盟指标转化为国内教育法与课程改革导向。
 
 > [!finding-cards] 关键成效与辐射影响
@@ -180,11 +195,11 @@ updated: 2026-12-10
 > > [!axis] [[Neoliberalism|新自由主义]]功能主义与民主赤字批评
 > > 批评者指出，欧盟教育议程过度受制于单一市场竞争与[[Knowledge-Based Economy|知识经济]]资本积累逻辑，将复杂的[[National Education|国民教育]]降格为服务于区域经济增长的技能供应链，架空了各成员国地方议会关于教育本质的民主审议。
 >
-> > [!axis] 博洛尼亚模式单向外溢 vs 跨区域双向互学互鉴
+> > [!axis] 博洛尼亚模式单向外溢 vs 跨区域双向[[Mutual Learning|互学互鉴]]
 > > 围绕欧盟是否通过资助计划将博洛尼亚模式向非西方区域单向输出展开讨论。
 > >
-> > - **模式输出论与外部干预疑虑** 批评视角指出，欧盟在东南亚等区域资助实施 SHARE 项目等高教合作时，常试图复制欧洲资历框架（EQF）与质保准则，引发对跨区干预与欧洲中心主义模式输出的警惕。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
-> > - **双向互学与范式反思** 辩护与建构视角表明，东盟等受援区域积极坚守本土多样性，促使欧洲专家借道跨区对话反思自身资历框架的适用局限，推动单向模式移植转向对等协商的双向互学互鉴。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 12–13)]]
+> > - **模式输出论与外部干预疑虑** 批评视角指出，欧盟在东南亚等区域资助实施 [[SHARE Programme|SHARE 项目]]等高教合作时，常试图复制欧洲资历框架（EQF）与质保准则，引发对跨区干预与欧洲中心主义模式输出的警惕。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
+> > - **双向互学与[[Paradigm|范式]]反思** 辩护与建构视角表明，[[ASEAN|东盟]]等受援区域积极坚守本土多样性，促使欧洲专家借道跨区对话反思自身资历框架的适用局限，推动单向模式移植转向对等协商的双向互学互鉴。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 12–13)]]
 
 ---
 
@@ -194,16 +209,16 @@ updated: 2026-12-10
 > |:---|:---|:---|
 > | [[European Education Space]] | Concept | 欧盟教育软治理旨在构筑的核心制度与符号空间。 |
 > | [[Pluri-Scalar Governance]] | Concept | 刻画欧盟作为超国家尺度与国家、区域尺度相互嵌套博弈的多标度治理概念。 |
-> | [[Performance Indicators]] | Concept | 欧盟[[Open Method of Coordination|开放协调法]]用于替代硬性法律调控的核心政策工具。 |
+> | [[Performance Indicators]] | Concept | 欧盟[[Open Method of Coordination\|开放协调法]]用于替代硬性法律调控的核心政策工具。 |
 > | [[OECD]] | Fact (Organization) | 跨机构共生同盟，欧盟深度资助并采信经合组织测评数据推进软性治理。 |
 > | [[Bologna Process]] | Fact (Program) | 欧盟联手欧洲各国发起的划时代高教一体化进程，构建欧洲高等教育区。 |
-> | [[António Nóvoa]] | Person | 葡萄牙比较教育学者，深入解构欧盟最佳实践修辞、指标基准与教育空间建构的权威学者。 |
-> | [[Jason Beech]] | Person | 比较教育学者，在五位置[[Champ|场域]]模型中将欧盟指认为深刻重构跨国教育空间的超国家行动者。 |
+> | [[António Nóvoa]] | Person | 葡萄牙比较教育学者，深入解构欧盟最佳实践修辞、指标基准与[[Educational Space\|教育空间]]建构的权威学者。 |
+> | [[Jason Beech]] | Person | 比较教育学者，在五位置[[Champ\|场域]]模型中将欧盟指认为深刻重构跨国教育空间的超国家行动者。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 援引 2025 年欧盟[[Marie Skłodowska-Curie Actions|玛丽·斯克沃多夫斯卡-居里行动计划]]（MSCA）博士后奖学金仅 9.6% 获批率的案例，实证批判超国家资助体系中预算硬约束引发的学术精力空转与青年人才流失。
+> - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 援引 2025 年欧盟[[Marie Skłodowska-Curie Actions|玛丽·斯克沃多夫斯卡-居里行动计划]]（MSCA）博士后奖学金仅 9.6% 获批率的案例，实证批判超国家资助体系中预算硬约束引发的学术精力空转与青年[[Brain Drain|人才流失]]。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 剖析欧盟委员会如何与经合组织制度共生、依托指标采购与软法技术制作欧洲教育空间的实证[[Document|文献]]。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 剖析欧盟如何在[[Subsidiarity Principle|辅助性原则]]约束下通过三重机制渗透国家教育政策的核心论证文献。
 > - [[Argument_Rambla_2022_Springer|Rambla (2022)]] — 剖析[[EU Skills Agenda|欧盟技能议程]]与创新联盟如何通过绩效指标建构区域治理想象的实证文献。
@@ -211,6 +226,6 @@ updated: 2026-12-10
 > - [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] — 探讨欧洲教育空间中空间实践与学生流动的历史演变。
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 运用福柯理论解构欧盟开放协调法，揭示软法协调如何借助指标与基准构建欧洲教育全景敞视监控体系。
 > - [[Argument_Alexiadou_Rambla_2023_EERJ|Alexiadou and Rambla (2023)]] — 剖析欧洲教育区（EEA 2030）战略中欧盟辅助性原则硬约束、理事会与欧委会博弈及开放协调法指标锁定的文献。
-> - [[Argument_Dang_2017_ORE|Dang (2017)]] — 考察欧盟与东盟在亚欧会议及 SHARE 项目中的跨区域高等教育互动，揭示外部模式单向移植如何转向双向互学互鉴（pp. 11–13）。
+> - [[Argument_Dang_2017_ORE|Dang (2017)]] — 考察欧盟与东盟在[[Asia-Europe Meeting|亚欧会议]]及 SHARE 项目中的跨区域高等教育互动，揭示外部模式单向移植如何转向双向互学互鉴（pp. 11–13）。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 阐释柏林墙倒塌与欧盟东扩地缘变局如何推动《欧洲教育》重构学术边界，将中东欧与后社会主义转型国家纳入跨国研究前沿视野（p. 28）。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 以[[Societalisation|社会化建构]]与[[Memory Work|记忆工作法]]重读欧洲化政策史，揭示欧盟软治理如何先以现代性愿景吸引地方、再以指标束缚自主空间（pp. 444–448）。

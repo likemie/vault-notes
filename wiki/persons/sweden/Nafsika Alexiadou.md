@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: sweden
 person_region: "sweden"
-person_related_count: 27
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -50,6 +50,7 @@ related_instruments: []
 related_persons:
   - "[[Alexandre de Rhodes]]"
 related_facts:
+  - "[[European Education]]"
   - "[[EU]]"
   - "[[European Education Area]]"
   - "[[European Semester]]"
@@ -60,13 +61,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-28
-updated: 2026-11-18
+updated: 2026-12-15
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 瑞典比较教育与欧洲教育政策学者，瑞典于默奥大学（Umeå University）应用教育学系教育工作学教授、教育政策与政治研究中心（Perspectives on Education Policy and Politics, PEPP）主任。牛津大学哲学博士（DPhil, 1999 年），早年曾任职于英国基尔大学（Keele University）与希腊马其顿大学。
+> - **身份位置** 瑞典比较教育与[[European Education|欧洲教育]]政策学者，瑞典于默奥大学（Umeå University）应用教育学系教育工作学教授、教育政策与政治研究中心（Perspectives on Education Policy and Politics, PEPP）主任。牛津大学哲学博士（DPhil, 1999 年），早年曾任职于英国基尔大学（Keele University）与希腊马其顿大学。
 > - **核心角色** 当代欧洲超国家教育治理、[[Open Method of Coordination|开放协调法]]（Open Method of Coordination, OMC）软法规制与比较教育政策领域的权威研究者。她将政治社会学、制度理论与[[Discursive Institutionalism|话语制度主义]]引入[[European Education Space|欧洲教育空间]]研究，系统剖析跨国政策转移中的权力运作与科层互动。
 > - **代表贡献** 奠定[[EU|欧盟]]教育领域开放协调法的跨国政策[[Learning Analytics|学习分析]]模型；提出教育政策[[Qualitative Interview|质性访谈]]的制度情境分析规程；运用[[Ideational Power|理念权力]]视角解构[[European Education Area|欧洲教育区]]议程建构中的历史制度惯性与主权防线博弈。
 

@@ -9,7 +9,7 @@ summary: "科学计量学与知识图谱分析中测度学术成果在语义向�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 15
+method_related_count: 16
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -40,13 +40,14 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[James A. Evans]]"
+  - "[[Giambattista Vico]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hao_2026_Nature]]"
 confidence: high
 status: draft
 created: 2026-11-08
-updated: 2026-11-09
+updated: 2026-12-15
 ---
 
 > [!def] Knowledge Entropy
@@ -79,7 +80,7 @@ updated: 2026-11-09
 
 > [!dev-timeline] 方法演变
 > - **1948 — 理论渊源** 克劳德·香农（Claude E. Shannon）提出信息熵概念，奠定了离散概率分布不确定性与多样性测度的数学基础。
-> - **2026 — 语义嵌入空间应用** 郝钱跃（Qianyue Hao）与[[James A. Evans|詹姆斯·埃文斯]]（James A. Evans）等将信息熵引入 768 维科学文献表征空间，实证揭示自然科学各门类人工智能研究的知识熵系统性低于常规研究（中位数约 5.8 对比 6.1，$p < .001$），证实算法驱动的科学探索呈现高度的主题集聚与内耗。[[Argument_Hao_2026_Nature|(Hao et al., 2026, p. 1241)]]
+> - **2026 — 语义嵌入空间应用** 郝钱跃（Qianyue Hao）与[[James A. Evans|詹姆斯·埃文斯]]（James A. Evans）等将信息熵引入 768 [[Giambattista Vico|维科]]学文献表征空间，实证揭示自然科学各门类人工智能研究的知识熵系统性低于常规研究（中位数约 5.8 对比 6.1，$p < .001$），证实算法驱动的科学探索呈现高度的主题集聚与内耗。[[Argument_Hao_2026_Nature|(Hao et al., 2026, p. 1241)]]
 
 ---
 

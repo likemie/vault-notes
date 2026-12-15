@@ -9,7 +9,7 @@ aliases:
 summary: "源于中国青年网络亚文化并被教育社会学广泛讨论的本土经验构念，特指缺乏优势家庭资本、依靠应试技能考入顶尖名校，但在大学综合博弈与都市职场筛选中遭遇文化失调与资本折损的青年学生群体。"
 type: concept
 domain: "sociology-of-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,7 @@ tags:
   - region/china
 related_concepts:
   - "[[Economy of Experience]]"
+  - "[[Cultural Dissonance]]"
   - "[[Construct]]"
   - "[[Discourse]]"
   - "[[Champ]]"
@@ -56,7 +57,7 @@ updated: 2026-12-15
 ---
 
 > [!def] Xiaozhen Zuotijia
-> 小镇做题家指出身缺乏优势文化与经济资本的县城、乡镇及农村，依靠卓越做题与应试技能通过[[Gaokao|高考]]考入重点大学，但在面对精英大学内部[[Economy of Experience|履历经济学]]、都市生活消费与职场隐性规则时遭遇文化失调与资本折损的青年群体。该[[Construct|构念]]源于网络自嘲[[Discourse|话语]]，后经教育社会学界学理化，成为透视中国高等教育扩招后阶层流动代价与文凭兑现困境的核心经验范畴。[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|(郑雅君, 2023, pp. 25–26)]]
+> 小镇做题家指出身缺乏优势文化与经济资本的县城、乡镇及农村，依靠卓越做题与应试技能通过[[Gaokao|高考]]考入重点大学，但在面对精英大学内部[[Economy of Experience|履历经济学]]、都市生活消费与职场隐性规则时遭遇[[Cultural Dissonance|文化失调]]与资本折损的青年群体。该[[Construct|构念]]源于网络自嘲[[Discourse|话语]]，后经教育社会学界学理化，成为透视中国高等教育扩招后阶层流动代价与文凭兑现困境的核心经验范畴。[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|(郑雅君, 2023, pp. 25–26)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指代通过单一应试路径实现形式向上流动、但在精英文化[[Champ|场域]]遭遇深度[[Cultural Disembedding|文化脱嵌]]与[[Habitus|惯习]]危机的青年学子。

@@ -8,7 +8,7 @@ aliases:
 summary: "Pierre Bourdieu 的核心概念，指个体通过家庭社会化与教育获得并在特定场域中具有交换价值的文化资源（具身化、客体化和制度化）。在大规模教育实证研究中常操作化为家庭藏书量等资源，实证表明其既直接提升学业表现，又通过培育批判性认识论信念间接促进高阶成就。"
 type: concept
 domain: "sociology-of-education"
-related_count: 61
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Socioeconomic Status]]"
   - "[[Language Skills]]"
+  - "[[Cultural Dissonance]]"
   - "[[Cultural Barrier]]"
   - "[[Extracurricular Activities]]"
   - "[[Employability]]"
@@ -51,6 +52,8 @@ related_concepts:
   - "[[Epoché]]"
   - "[[Task Structure]]"
   - "[[Educational Level]]"
+  - "[[English as a Medium of Instruction]]"
+  - "[[International Schools]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Social Capital Theory]]"
@@ -88,6 +91,8 @@ related_arguments:
   - "[[Argument_Grace_2010_NZJES]]"
   - "[[Argument_Eacott_2011_JEAH]]"
   - "[[Argument_King_2007_CE]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
 confidence: medium
 status: active
 created: 2026-05-08
@@ -167,7 +172,7 @@ updated: 2026-12-15
 > **学术选拔的隐性前提** 教育系统倾向于把有教养阶级传递的语言风格、[[Knowledge Extent|知识广度]]与审美模式作为默认前提，使得缺乏这些资本的弱势家庭子女在学业选拔中面临系统性不利，从而合法化了社会出身的特权差距。[[Argument_Zheng_2023_ShanghaiSanlian\|郑雅君 (2023, Ch. 2)]]（引自 Bourdieu & Passeron, 1979）
 
 > [!claim] [[Pierre Bourdieu\|Bourdieu, P.]]
-> **高等教育场域的文化专断与排斥** 学校教育系统秘而不宣地要求每个学生拥有学校并不曾给予的[[Language Skills|语言能力]]、文化感知力与对主导文化的熟稔，而这些素养唯有优势阶层在家庭教育中才能获得；当弱势背景学生进入精英大学时，往往因缺乏此类主导文化积累而遭遇文化失调与边缘化。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02\|(郑雅君, 2023, pp. 41–43)]]（引自 Bourdieu, 1977, p. 494）
+> **高等教育场域的文化专断与排斥** 学校教育系统秘而不宣地要求每个学生拥有学校并不曾给予的[[Language Skills|语言能力]]、文化感知力与对主导文化的熟稔，而这些素养唯有优势阶层在家庭教育中才能获得；当弱势背景学生进入精英大学时，往往因缺乏此类主导文化积累而遭遇[[Cultural Dissonance|文化失调]]与边缘化。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02\|(郑雅君, 2023, pp. 41–43)]]（引自 Bourdieu, 1977, p. 494）
 
 > [!claim] [[Yajun Zheng\|郑雅君]]
 > **大学[[Champ\|场域]]中的[[Cultural Barrier\|文化障碍]]** 弱势阶层大学生在精英高校中面临的核心困境，集中表现为大学场域中被默认掌握的隐性文化技能缺失，如对推荐信文化、[[Recommendation-Based Graduate Admission System\|推免]]规则的生疏，以及在社交面试场合中的身体化局促感。[[Argument_Zheng_2023_ShanghaiSanlian\|郑雅君 (2023, Ch. 6)]]
@@ -311,4 +316,4 @@ updated: 2026-12-15
 > - [[Argument_Eacott_2011_JEAH\|Eacott (2011)]] — 探讨了[[School Leadership\|学校领导力]]研究中，什么算作合法文化资本的定义权是如何在经济和政治场域中被争夺的（pp. 48–50）。
 > - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 揭示县域优势家庭如何将文化资本转化为直接学业辅导与高期望，而底层家庭因文化资本匮乏调低升学预期（pp. 71–72）。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 揭示标准化技能规制如何迫使公立学校削减文化熏陶，导致深层文化资本退守至私立精英学校并加剧阶层隔离。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析新兴中产与全球定位孩子借英语授课国际学校积累跨国文化资本，以换取海外名校适应力与就业优势（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 76, 91–93]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析新兴中产与全球定位孩子借[[English as a Medium of Instruction|英语授课]][[International Schools|国际学校]]积累跨国文化资本，以换取海外名校适应力与就业优势（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 76, 91–93]]）。

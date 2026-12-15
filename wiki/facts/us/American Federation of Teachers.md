@@ -11,9 +11,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: teacher-union
 headquarters: "Washington, D.C."
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Academic Freedom]]"
   - "[[Teacher Qualifications]]"
   - "[[Neoliberalism]]"
+  - "[[Instructional Design]]"
   - "[[Professional Judgment]]"
   - "[[Abstract]]"
   - "[[Learning Progression]]"
@@ -36,6 +37,7 @@ related_concepts:
   - "[[Test-Based Accountability]]"
   - "[[Gatekeepers]]"
   - "[[Document]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -52,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-26
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -90,7 +92,7 @@ updated: 2026-11-19
 
 > [!finding-cards] 核心产品与业务矩阵
 > - **专业学术期刊《美国教育家》（*American Educator*）** 面向公立中小学教职员工的权威季度期刊，高频刊登顶尖认知心理学、阅读科学与学科教学法专家的前沿研究，致力于架设学术证据与日常课堂的桥梁。
-> - **开源教学资源网络平台（Share My Lesson）** 全美最大的教师自主共享协作平台，由 AFT 投资维护，收录数百万份严格对标国家与各州标准的教学设计方案、测评工具与课堂活动资源。
+> - **开源教学资源网络平台（Share My Lesson）** 全美最大的教师自主共享协作平台，由 AFT 投资维护，收录数百万份严格对标国家与各州标准的[[Instructional Design|教学设计]]方案、测评工具与课堂活动资源。
 > - **国家课程标准审读备忘录与修正案** 在 [[Common Core State Standards|CCSS]] 研制中出具多份极具分量的审读报告，迫使编写组删除脱离公立学校现实的纯学术行话，并优化年级进阶衔接。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 15, 22–23)]]
 
 > [!citation-card] AFT 关于[[Professional Judgment|专业判断]]与标准的立会原则
@@ -156,4 +158,4 @@ updated: 2026-11-19
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 详实记录全美教师联盟（AFT）组织骨干教师多轮闭门审读草案并以“纸条贴墙”推敲进阶可行性的核心实证[[Document|文献]]。（pp. 15–23）
-> - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 揭示美国主要教师工会（AFT 与 NEA）面对 NCLB 测试问责制时的政治审慎态度，分析教育公平话语框架与公众信任赤字如何制约工会的统一抗争。（p. 260）
+> - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 揭示美国主要教师工会（AFT 与 NEA）面对 NCLB 测试问责制时的政治审慎[[Student Attitude|态度]]，分析教育公平话语框架与公众信任赤字如何制约工会的统一抗争。（p. 260）

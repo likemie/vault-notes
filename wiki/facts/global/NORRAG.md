@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 23
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -37,12 +37,14 @@ related_concepts:
   - "[[Knowledge Mediation]]"
   - "[[Early-Career Researchers]]"
   - "[[Research Utilization]]"
+  - "[[Selection Bias]]"
 related_theories: []
 related_methods:
   - "[[Internet-based Survey]]"
   - "[[Questionnaire]]"
 related_instruments: []
 related_persons:
+  - "[[Mark Bray]]"
   - "[[Gita Steiner-Khamsi]]"
 related_facts:
   - "[[International Development Research Centre]]"
@@ -58,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -77,7 +79,7 @@ updated: 2026-11-19
 
 > [!org-evolution] 组织发展历程
 > - **1986–2000** **批判性国际援助监测与网络奠基**
->   主要跟踪分析[[World Bank|世界银行]]等布雷顿森林体系机构在发展中国家推行的结构调整与基础教育贷款政策，出版《NORRAG 新闻》（NORRAG News）。
+>   主要跟踪分析[[World Bank|世界银行]]等[[Mark Bray|布雷]]顿森林体系机构在发展中国家推行的结构调整与基础教育贷款政策，出版《NORRAG 新闻》（NORRAG News）。
 > - **2001–2016** **学术建制化与议题多元拓展**
 >   正式建制于日内瓦高级国际关系及发展学院，将关注议题从传统初等教育援助拓展至职业技术教育与培训（TVET）、私营部门参与以及多边伙伴关系治理。
 > - **2017–至今** **全球教育循证中介与战略智库枢纽**
@@ -94,11 +96,11 @@ updated: 2026-11-19
 
 > [!debates] 学术规范与方法论严谨性
 >
-> > [!axis] [[Internet-based Survey|网络调查]]中的自选择偏差控制
+> > [!axis] [[Internet-based Survey|网络调查]]中的[[Selection Bias|自选择偏差]]控制
 > > 在 Steiner-Khamsi et al.（2024）开展的全球证据利用调查中，NORRAG 自身的邮件列表是核心[[Questionnaire|问卷]]分发渠道之一（覆盖 4,613 名联络人）。
 > >
 > > - **潜在偏差** 初步数据分析显示，受访者由于受到问卷发起渠道的心理暗示，将 NORRAG 提名为高频度中心度核心证据源。
-> > - **严谨修正规程** 课题研究团队在正式分析与最终排行榜（表 3.2 与表 3.3）中**将 NORRAG 剔除**，避免将自身分发网络的技术优势误判为全球证据生态的客观中心度，确立了严肃的国际政策研究方法自律范例。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, p. 22 脚注 23)]]
+> > - **严谨修正规程** 课题研究团队在正式分析与最终排行榜（表 3.2 与表 3.3）中**将 NORRAG 剔除**，避免将自身分发网络的技术优势误判为全球证据生态的客观中心度，确立了严肃的国际政策研究方法自律范例。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, p. 22)]]
 
 ---
 

@@ -8,9 +8,9 @@ summary: "脑电图（EEG）通过在头皮放置电极测量相邻神经元群�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 4
-method_related_level: 0
-method_related_stars: "☆"
+method_related_count: 10
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -20,9 +20,15 @@ tags:
   - neuroscience
   - paradigm/positivist
 related_concepts:
+  - "[[Executive Function]]"
   - "[[Prefrontal Cortex]]"
+  - "[[Unit of Analysis]]"
+  - "[[Epistemology]]"
+  - "[[Hypothesis]]"
+  - "[[Inhibitory Control]]"
   - "[[Research Utilization]]"
-related_theories: []
+related_theories:
+  - "[[Punctuated Equilibrium Theory]]"
 related_methods:
   - "[[Functional Magnetic Resonance Imaging]]"
 related_instruments: []
@@ -33,7 +39,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-04'
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 ---
@@ -42,18 +48,18 @@ updated: 2026-12-08
 > 脑电图（Electroencephalography, EEG）是一种功能神经影像方法，通过在头皮表面放置电极，测量相邻神经元群落同步激活所产生的电位变化以记录脑活动。多通道脑电图（Multichannel EEG）能够同时从多个头皮位置捕获毫秒级增量的脑活动，因此在确定时间信息方面优于空间信息（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
 
 > [!method-scope] 方法范围
-> - **研究对象** 相邻神经元群落的同步电活动与毫秒级电位波动，尤其是执行功能任务期间[[Prefrontal Cortex|前额叶皮层]]（PFC）的神经激活。
+> - **研究对象** 相邻神经元群落的同步电活动与毫秒级电位波动，尤其是[[Executive Function|执行功能]]任务期间[[Prefrontal Cortex|前额叶皮层]]（PFC）的神经激活。
 > - **问题类型** 适合回答认知任务中的毫秒级神经反应时序问题，以及年幼儿童早期脑发育假设检验问题（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, pp. 2, 9]]）。
-> - **分析单位** 个体头皮电极通道的毫秒级电位变化序列及任务表现对照数据。
+> - **[[Unit of Analysis|分析单位]]** 个体头皮电极通道的毫秒级电位变化序列及任务表现对照数据。
 > - **输出形式** 跨时间窗口的脑电激活记录，用于关联认知任务（如 A-not-B 任务、物体检索任务、Go/No-Go 抑制任务）表现。
 
 ---
 
-> [!method-position] 认识论与方法定位
+> [!method-position] [[Epistemology|认识论]]与方法定位
 > - **知识观** 将头皮电极捕获的神经元群落同步电位变化视作大脑即时认知加工的可测信号。
 > - **研究者角色** 实验室或便携场景下的神经电生理采集与任务设计者，负责电极布设、信号放大记录及任务行为关联。
 > - **有效性标准** 毫秒级时间分辨精度以及头皮电位变化与特定认知任务表现的一致性。
-> - **不声称回答的问题** 空间定位精度弱于[[Functional Magnetic Resonance Imaging|功能性磁共振成像]]（fMRI）和正电子发射断层扫描（PET），不能单独提供高精度的深部脑区解剖定位（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
+> - **不声称回答的问题** 空间定位精度弱于[[Functional Magnetic Resonance Imaging|功能性磁共振成像]]（fMRI）和正电子发射断层扫描（[[Punctuated Equilibrium Theory|PET]]），不能单独提供高精度的深部脑区解剖定位（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
 
 > [!method-stack] 方法层级
 > - **研究设计** 实验室任务态神经电生理实验、便携式儿童自然场景脑发育测验。
@@ -64,7 +70,7 @@ updated: 2026-12-08
 ---
 
 > [!proc] 通用程序
-> 1. **选定认知任务与布设电极** 依据研究假设选择执行功能任务（如抑制控制 Go/No-Go 任务或婴儿 A-not-B 任务），在受试者头皮预设位置放置单通道或多通道电极。
+> 1. **选定认知任务与布设电极** 依据[[Hypothesis|研究假设]]选择执行功能任务（如[[Inhibitory Control|抑制控制]] Go/No-Go 任务或婴儿 A-not-B 任务），在受试者头皮预设位置放置单通道或多通道电极。
 > 2. **同步放大并记录脑电信号** 在受试者执行任务期间，实时捕获并放大相邻神经元群落激活产生的微弱电位变化，记录毫秒级时间动态。
 > 3. **关联任务表现与神经激活** 将脑电激活模式与认知任务行为表现对接，检验特定年龄或任务条件下的 PFC 激活假设（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, pp. 2, 9, 12]]）。
 

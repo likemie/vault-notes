@@ -6,7 +6,7 @@ aliases:
 summary: "大学与产业、政府及广泛社会之间通过多元双向机制进行知识流动的交互过程。涵盖合同研究、人员流动、联合研发、设施共享及隐性知识外溢，超越了传统单向线性的技术转移范式；在产业政策与创新地理视角下，知识交流高度依赖高密度专业劳动力池与实体集聚外部性。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 37
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -49,6 +49,7 @@ related_theories:
   - "[[Systems of Innovation]]"
 related_methods:
   - "[[Analytic Framework]]"
+  - "[[Systematic Review]]"
 related_persons: []
 related_facts:
   - "[[SPECTRUM]]"
@@ -59,10 +60,11 @@ related_arguments:
   - "[[Argument_Ulrichsen_2025_UIR_Evolution]]"
   - "[[Argument_Bown_2024_JEconPersp]]"
   - "[[Argument_DeJong_2026_SHE]]"
+  - "[[Argument_Green_2016_IJRME]]"
 confidence: high
 status: active
 created: 2026-05-27
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 ---
@@ -200,4 +202,4 @@ updated: 2026-12-08
 > - [[Argument_Ulrichsen_2025_UIR_Evolution|Ulrichsen (2025)]] — 系统回顾英国及国际高等教育知识交流政策演进，论证公式化长期稳定拨款对构建广谱协同基础设施的支撑作用（pp. 41–46）。
 > - [[Argument_Bown_2024_JEconPersp|Bown and Wang (2024)]] — 从半导体产业集聚外部性与干中学机制切入，分析地缘安全分散建厂政策对隐性知识交流网络的稀释效应（pp. 82–83, 98–103）。
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 揭示研究型大学专业支持人员如何通过媒体推介、企业搭桥与专利价值筛选推动广义公共产出转化（pp. 1241, 1245–1250）。
-> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 将知识交流引入教育系统综述，论证研究者与使用者贯穿全流程的持续双向交流是提升综述采纳与评估影响的核心机制。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 将知识交流引入教育[[Systematic Review|系统综述]]，论证研究者与使用者贯穿全流程的持续双向交流是提升综述采纳与评估影响的核心机制。

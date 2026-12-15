@@ -5,10 +5,10 @@ aliases:
 summary: "把民族国家视为现代社会自然单位与唯一分析容器的认识论立场，容易遮蔽跨国网络、非国家主体漫步全球花园对国家边界的横切，以及跨尺度流动空间与地方空间交互关系的复杂性"
 type: concept
 domain: "comparative-education"
-related_count: 53
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - region/global
   - theme/geopolitics
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Methodological Transnationalism]]"
   - "[[Transfer Space]]"
+  - "[[Educational Space]]"
   - "[[Global Education Governing Complex]]"
   - "[[Policy Brokerage]]"
   - "[[Champ]]"
@@ -45,14 +46,18 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Variable]]"
   - "[[Falsification]]"
+  - "[[Knowledge Mediation]]"
   - "[[Gatekeepers]]"
   - "[[Paradigm]]"
 related_theories:
   - "[[Pluri-Scalar Governance]]"
+  - "[[Epistemic Injustice]]"
+  - "[[Social Topology]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Network Analysis]]"
   - "[[Effect Size]]"
+  - "[[Global Comparative Approach]]"
 related_persons:
   - "[[Jason Beech]]"
   - "[[Doreen Massey]]"
@@ -74,10 +79,12 @@ related_arguments:
   - "[[Argument_Beech_2015_GSE]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
+  - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Resnik_2019_CSE]]"
 confidence: high
 status: draft
 created: 2026-05-12
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -170,7 +177,7 @@ updated: 2026-12-14
 
 ---
 
-> [!concept-proposition] 命题四｜全球花园中多元非国家主体跨切国家疆界并依托五位置网络重塑跨国教育空间
+> [!concept-proposition] 命题四｜全球花园中多元非国家主体跨切国家疆界并依托五位置网络重塑跨国[[Educational Space|教育空间]]
 > **空间扩展与多元行动者横切机制** 阐明全球化下教育转移如何超越传统的国家间双边借用模式，由跨国流动空间中的多元非国家主体横切国家分界，构建多位置环流网络。
 
 > [!claim] [[Jason Beech|Beech, J.]]
@@ -204,7 +211,7 @@ updated: 2026-12-14
 > - **2024 — [[Methodological Transnationalism|方法论跨国主义]]的系统应对**
 >   [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] 提出不仅要警惕方法论民族主义，亦需防范将全球/国家关系扁平化为线性霸权统治的误区，倡导基于[[Methodological Transnationalism|方法论跨国主义]]解构国家政府尺度与职能。
 > - **2025 — 积累地带—剥夺空间与后殖民跨国剥夺分析**
->   [[Argument_Beech_2025_CE|Beech et al. (2025, p. 196)]] 结合 Trauger and Fluri (2021) 提出的“积累地带”（zones of accumulation）与“剥夺空间”（spaces of dispossession）概念突破方法论民族主义，剖析营利企业、慈善组织与国际机构向全球最贫困人群推广低收费私立学校链条（Srivastava, 2016）如何跨越国界对接贫困需求与资本逐利逻辑，延续后殖民不平等与认识不公。
+>   [[Argument_Beech_2025_CE|Beech et al. (2025, p. 196)]] 结合 Trauger and Fluri (2021) 提出的“积累地带”（zones of accumulation）与“剥夺空间”（spaces of dispossession）概念突破方法论民族主义，剖析营利企业、慈善组织与国际机构向全球最贫困人群推广低收费私立学校链条（Srivastava, 2016）如何跨越国界对接贫困需求与资本逐利逻辑，延续后殖民不平等与[[Epistemic Injustice|认识不公]]。
 
 ---
 
@@ -249,7 +256,7 @@ updated: 2026-12-14
 > | [[Space of Flows]] | 概念 | 卡斯特空间概念，用以刻画跨越国家边界流通的全球教育话语与知识网络（[[Argument_Beech_2009_CE\|Beech, 2009a]]） |
 > | [[Space of Places]] | 概念 | 与流动空间相对照的地方空间范畴，揭示全球流动与本土制度场所之间的转译张力 |
 > | [[Policy Brokerage]] | 概念 | 揭示国家决策如何依托跨国国际组织中介重构内部合法性，证伪封闭国家容器预设（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
-> | [[Transfer Space]] | 概念 | 国家政策制定与跨国知识中介交汇过滤的关系场域 |
+> | [[Transfer Space]] | 概念 | 国家政策制定与跨国[[Knowledge Mediation\|知识中介]]交汇过滤的关系场域 |
 > | [[Social Topology]] | 理论 | 通过流形形变与跨尺度拓扑连通进一步消解“地方—国家—全球”固定嵌套层级（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[Epistemic Injustice]] | 理论 | 与积累地带—剥夺空间概念共同揭示跨国知识与资本单向剥夺的后殖民机制（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[OECD]] | 事实 | 深度介入主权国家教育标准制定与国内改革合法化的跨国经济组织（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
@@ -268,5 +275,5 @@ updated: 2026-12-14
 > - [[Argument_Klerides_2023_CE|Klerides (2023)]] — 运用该概念批判历史和比较教育研究中的“方法论民族主义、国家主义、[[Methodological Educationism|教育主义]]叠加”现象，阐释其对跨国教育网络研究的遮蔽。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 批判 [[PISA]] 研究中将民族国家预设为唯一容器的方法论民族主义，系统解构戴尔与罗伯逊的四大假设，论证向多标度空间治理[[Paradigm|范式]]转型的必要性。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 结合 Trauger and Fluri (2021) 的“积累地带—剥夺空间”概念突破方法论民族主义，剖析跨国低收费私立学校链条中的资本积累与后殖民认识不公（p. 196）。
-> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 借鉴对方法论民族主义的批判提出全球比较取向，将五国地方政府、学校协会与跨国区域办公室置于同一 IB 全球网络中追踪比较。
+> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 借鉴对方法论民族主义的批判提出[[Global Comparative Approach|全球比较取向]]，将五国地方政府、学校协会与跨国区域办公室置于同一 IB 全球网络中追踪比较。
 

@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 41
+fact_related_count: 43
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Incubation]]"
   - "[[Counterfactual]]"
   - "[[Document]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Evidence-Based Education]]"
   - "[[Positivism]]"
   - "[[Critical Pedagogy]]"
@@ -66,6 +67,7 @@ related_facts:
   - "[[EEF Teaching and Learning Toolkit]]"
   - "[[SUMMA]]"
   - "[[Australian Education Research Organisation]]"
+  - "[[Early Years Toolkit]]"
   - "[[Netherlands Initiative for Education Research]]"
   - "[[Kennisrotonde]]"
 related_arguments:
@@ -75,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 > [!claim] 核心定位
@@ -116,9 +118,9 @@ updated: 2026-11-19
 > |:---|:---|:---|:---|:---|
 > | **[[Education Endowment Foundation\|教育捐赠基金会]]**<br>Education Endowment Foundation (EEF) | 英国（英格兰） | **全球网络秘书处与统筹协调中枢**<br>负责标准质控、底层证据模型开发与全球峰会召集 | 英语；《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》知识产权与二阶元分析数据库 | [EEF 官网](https://educationendowmentfoundation.org.uk)<br>[EEN 全球门户](https://evidence.education) |
 > | **[[SUMMA]]**<br>Laboratorio de Investigación e Innovación en Educación para América Latina y el Caribe | 智利（辐射拉美及加勒比） | **拉丁美洲及加勒比大区中枢**<br>常态化协同辐射拉美 21 国教育部与国家教育评价机构 | 西班牙语、葡萄牙语；《有效教育实践平台》（西葡双语工具包）、EDU-LAC 影响力基金 | [SUMMA 官网](https://summaedu.org)<br>[有效教育实践平台](https://practicasefectivas.summaedu.org) |
-> | **[[Evidence for Learning\|证据学习中心]]**<br>Evidence for Learning (E4L) / [[Social Ventures Australia\|SVA]] | 澳大利亚 | **大洋洲创始中介中枢**<br>推动工具包在澳本土化试验，直接催化联邦与各州共建 [[Australian Education Research Organisation\|AERO]] | 英语；澳洲版《教学与学习工具包》、早期教育工具包、学校实践指南 | [E4L 官网](https://evidenceforlearning.org.au)<br>[AERO 官网](https://www.edresearch.edu.au) |
+> | **[[Evidence for Learning\|证据学习中心]]**<br>Evidence for Learning (E4L) / [[Social Ventures Australia\|SVA]] | 澳大利亚 | **大洋洲创始中介中枢**<br>推动工具包在澳本土化试验，直接催化联邦与各州共建 [[Australian Education Research Organisation\|AERO]] | 英语；澳洲版《教学与学习工具包》、[[Early Years Toolkit\|早期教育工具包]]、学校实践指南 | [E4L 官网](https://evidenceforlearning.org.au)<br>[AERO 官网](https://www.edresearch.edu.au) |
 > | **“la Caixa”基金会**<br>Fundación ”la Caixa” (EduCaixa) | 西班牙 | **伊比利亚半岛核心中枢**<br>依托 EduCaixa 计划向伊比利亚半岛及欧洲普及循证教育方法 | 西班牙语、加泰罗尼亚语；西语及加泰罗尼亚语版工具包、教师实证领导力培育 | [Fundación ”la Caixa”](https://fundacionlacaixa.org)<br>[EduCaixa 平台](https://educaixa.org) |
-> | **Leerpunt**<br>Kenniscentrum voor Onderwijs Leerpunt | 比利时（弗拉芒大区） | **西欧荷兰语区循证中枢**<br>对接弗拉芒大区教育系统，为中小学校长与教师提供教学因果实证支持 | 荷兰语；荷兰语版教学与学习工具包、循证教学实务手册 | [Leerpunt 官网](https://leerpunt.be) |
+> | **Leerpunt**<br>Kenniscentrum voor Onderwijs Leerpunt | 比利时（弗拉芒大区） | **西欧荷兰语区循证中枢**<br>对接弗拉芒大区教育系统，为中小学校长与教师提供教学因果实证支持 | 荷兰语；荷兰语版教学与学习工具包、[[Evidence-Based Teaching\|循证教学]]实务手册 | [Leerpunt 官网](https://leerpunt.be) |
 > | **[[Netherlands Initiative for Education Research\|荷兰国家教育研究倡议]]**<br>Nationaal Regieorgaan Onderwijsonderzoek (NRO) | 荷兰 | **国家级教育科研与知识中介机构**<br>隶属荷兰科研组织（NWO），协调全国教育实证综合与循证问答系统 | 荷兰语、英语；《教育实践知识问答枢纽》（[[Kennisrotonde]]）、国家循证政策评价 | [NRO 官网](https://www.nro.nl)<br>[Kennisrotonde](https://www.kennisrotonde.nl) |
 > | **拉尼娅王后基金会**<br>Queen Rania Foundation (QRF / QRTA) | 约旦（中东与北非） | **中东与北非（MENA）大区中枢**<br>联合拉尼娅王后教师学院（QRTA）推动阿拉伯语国家教学证据动员 | 阿拉伯语；阿拉伯语版工具包、约旦“儿童流利阅读”（Let's Read Fluently!）[[Randomised Controlled Trials\|RCT]] 试点 | [QRF 官网](https://www.qrf.org)<br>[QRTA 学院](https://qrta.edu.jo) |
 > | **eBASE Africa**<br>Effective Basic Services Africa | 喀麦隆（中非与西非） | **撒哈拉以南非洲中介中枢**<br>辐射乍得湖流域，创新结合非洲本土口头传统叙事与因果试验动员 | 法语、英语、本土语言；法语版工具包、女童月经健康干预对就学影响试验 | [eBASE Africa 官网](https://ebaseafrica.org) |

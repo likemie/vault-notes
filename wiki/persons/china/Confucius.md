@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 43
+person_related_count: 44
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Educational Diplomacy]]"
 related_theories:
   - "[[Confucian Learning Tradition]]"
+  - "[[Sociocultural Theory]]"
   - "[[Cultural Models]]"
 related_methods: []
 related_instruments: []
@@ -76,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -133,7 +134,7 @@ updated: 2026-12-14
 > - **理论路径** 奠定[[Confucian Learning Tradition|儒家学习传统]]与东亚学习模型，塑造了集“[[Self-Cultivation|修身]]-好学-好德”于一体的人性论与学习哲学。[[Argument_Li_2012_Cambridge|(Li, 2012)]]
 > - **方法路径** 倡导“不愤不启，不悱不发”的启发式[[Dialogue in Education|对话教学]]（dialogic teaching），强调高阶思考与社会互动的契合。[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, p. 596)]]
 > - **政策与课程路径** [[Civil Service Examination|科举]]制与现代[[Gaokao|高考]]传承其选贤举能思想；当代中国教科书将孔子定位为“[[Zhonghua Minzu|中华民族]]传统文化”的代表，选入英语教材“英雄画廊”，并将《论语》塑造为正统[[Official Knowledge|官方知识]]与对外[[Soft Power|软实力]]符号。[[Argument_Yu_2024_CE|(Yu & Zhao, 2024, pp. 63, 67)]]
-> - **跨国／跨领域传播** 在跨国[[Policy Borrowing|政策借用]]中与西方心理学产生[[Selective Affinity|选择性亲和]]（如与[[Lev Vygotsky|维果茨基]]社会文化理论在 [[Learner-Centred Education|LCE]] 改革中的互惠共振）[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, pp. 596, 602)]]；在[[Public Diplomacy|公共外交]]中作为全球孔子学院与中小学孔子课堂的文化旗舰品牌，但在特定伊斯兰文化背景（如马尔代夫）中因古代圣贤命名的宗教敏感性而促使官方采取设立“普通[[Discourse|话语]]言学习中心”等去符号化变通策略。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 32 注40)]]
+> - **跨国／跨领域传播** 在跨国[[Policy Borrowing|政策借用]]中与西方心理学产生[[Selective Affinity|选择性亲和]]（如与[[Lev Vygotsky|维果茨基]][[Sociocultural Theory|社会文化理论]]在 [[Learner-Centred Education|LCE]] 改革中的互惠共振）[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, pp. 596, 602)]]；在[[Public Diplomacy|公共外交]]中作为全球孔子学院与中小学孔子课堂的文化旗舰品牌，但在特定伊斯兰文化背景（如马尔代夫）中因古代圣贤命名的宗教敏感性而促使官方采取设立“普通[[Discourse|话语]]言学习中心”等去符号化变通策略。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 32 注40)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 系统追踪孔子的[[Primary and Secondary Documents|原始文献]]，建构东亚与西方文化学习模型的对比框架。

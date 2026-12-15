@@ -53,6 +53,7 @@ related_concepts:
   - "[[Quasi-market]]"
   - "[[Mimesis]]"
   - "[[Reflective Thinking]]"
+  - "[[Student Attitude]]"
   - "[[Knowledge Co-production]]"
   - "[[Teaching Assistant]]"
   - "[[Reflexivity]]"
@@ -70,11 +71,13 @@ related_methods:
   - "[[Practitioner Enquiry]]"
 related_instruments: []
 related_persons:
+  - "[[Andy Hargreaves]]"
   - "[[John Hattie]]"
   - "[[Dylan Wiliam]]"
   - "[[Michael Fullan]]"
 related_facts:
   - "[[OECD]]"
+  - "[[European Education]]"
   - "[[Education Endowment Foundation]]"
   - "[[UNESCO]]"
   - "[[Monash Q Project]]"
@@ -89,16 +92,16 @@ sources:
 part_of:
 status: draft
 created: 2026-09-18
-updated: 2026-11-19
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kelly_2025_ROE"
 argument_key: "Argument_Kelly_2025_ROE"
 argument_display_title: "Comparing school leaders' experiences of research use in England, Scotland and Germany"
 argument_kind: "journal-article"
-argument_related_count: 57
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Review of Education"
 book_title: ""
@@ -108,7 +111,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 尽管[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）等国际组织与各国政府极力倡导一线教育者践行[[Evidence-Informed Practice\|证据知情实践]]（Evidence-Informed Practice, EIP），但在真实学校[[Champ\|场域]]中，将外部[[Research Translation\|研究转化]]为[[Academic Achievement\|学业成就]]提升的努力普遍陷入困境。本研究旨在回答：在英格兰、苏格兰与德国这三个政策传统与治理体制截然不同的欧洲教育体系中，国家治理机制与[[Knowledge Mediation\|知识中介]]生态如何塑造[[School Leadership\|学校领导]]者的证据接触经验？学校领导者在何种制度约束下接触、筛选、吸收或排斥研究证据？
+> 尽管[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）等国际组织与各国政府极力倡导一线教育者践行[[Evidence-Informed Practice\|证据知情实践]]（Evidence-Informed Practice, EIP），但在真实学校[[Champ\|场域]]中，将外部[[Research Translation\|研究转化]]为[[Academic Achievement\|学业成就]]提升的努力普遍陷入困境。本研究旨在回答：在英格兰、苏格兰与德国这三个政策传统与治理体制截然不同的[[European Education|欧洲教育]]体系中，国家治理机制与[[Knowledge Mediation\|知识中介]]生态如何塑造[[School Leadership\|学校领导]]者的证据接触经验？学校领导者在何种制度约束下接触、筛选、吸收或排斥研究证据？
 
 > [!claim] 核心主张
 > 学校领导者的[[Research Utilization\|研究使用]]经验主要受制于宏观政治语境与教育治理机制，超越了个体信息获取能力或[[Research Literacy\|研究素养]]的单一范畴。英格兰的高度市场化与高利害问责催生了过剩的知识中介与[[Performativity|表演性]]依从，使研究[[Alienation|异化]]为向督导证明专业合法性的防御工具；而在具备地方缓冲与低利害传统的苏格兰和德国，根植于日常教学的[[Contributory Expertise\|贡献型专长]]为抵制抽象证据教条与开展合作探究保留了关键的专业空间。
@@ -232,7 +235,7 @@ issuing_organization: ""
 > - **跟风引入与同侪[[Mimesis|模仿]]** 校长高度依赖熟人网络推荐与区域大会交流，跟风采购构建学习力（Building Learning Power, BLP）、Thrive 行为干预、Ark 课程方案及跨越鸿沟挑战（Challenge the Gap）等项目。
 
 > [!line-b] 苏格兰：地方当局行政缓冲与专业裁量探索
-> - **地方行政过滤与知名学者研训** 地方当局承担了主要证据筛选职能，通过 Tapestry Partnership 邀请 Andy Hargreaves、[[John Hattie]]、[[Dylan Wiliam]] 与 [[Michael Fullan]] 等学者作报告并开展研训。
+> - **地方行政过滤与知名学者研训** 地方当局承担了主要证据筛选职能，通过 Tapestry Partnership 邀请 [[Andy Hargreaves]]、[[John Hattie]]、[[Dylan Wiliam]] 与 [[Michael Fullan]] 等学者作报告并开展研训。
 > - **指令性项目与自主采购平衡** 地方当局对特定项目设定硬性指标（如 Leader G 反映高退学率学校必须执行促进替代思维策略（Promoting Alternative Thinking Strategies, PATHS）），但校长可运用 PEF 资金自主采购康奈尔大学危机治疗干预（Therapeutic Crisis Intervention, TCI）项目。
 > - **官方平台资源与行业媒体跟踪** [[General Teaching Council for Scotland\|苏格兰通用教学总署]]（General Teaching Council for Scotland, GTCS）提供 Education Source 数据库，苏格兰教育署（Education Scotland）提供《公平干预库》（*Interventions for Equity*），EEF 仅作末尾参考，实践者常通过泰晤士报教育增刊（Times Educational Supplement, TES）追踪前沿讨论。
 
@@ -257,7 +260,7 @@ issuing_organization: ""
 > |---|---|---|
 > | **核心驱动力** | 督导问责合规、家长市场信任与晋升声誉区隔 | 校本实际问题诊断、弱势学童关照与教学手艺提升 |
 > | **证据吸收逻辑** | 机械采纳现成商业工具包，以证据之名压制校内反思 | 将文献作为[[Dialogue in Education\|对话]]起点，通过实践者探究开展情境化校准 |
-> | **对冲突证据的态度** | 顺从官方中介结论（如借 EEF 结论为削减助教岗位辩护） | 依凭贡献专长坚决反驳（痛斥官方助教无用论脱离实际） |
+> | **对冲突证据的[[Student Attitude\|态度]]** | 顺从官方中介结论（如借 EEF 结论为削减助教岗位辩护） | 依凭贡献专长坚决反驳（痛斥官方助教无用论脱离实际） |
 > | **教师与领导角色** | 外部验证方案的被动执行者与消费者 | 协同改进的探究者、提问者与专业[[Knowledge Co-production\|知识共创]]者 |
 
 > [!sub-claim] 2. 一线实践手艺抵制脱离情境的官方证据教条

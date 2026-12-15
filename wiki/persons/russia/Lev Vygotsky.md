@@ -11,14 +11,14 @@ cssclasses:
   - person-page
 nationality: russia
 person_region: "russia"
-person_related_count: 27
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
 confidence: high
 status: draft
 created: 2026-06-06
-updated: 2026-12-07
+updated: 2026-12-15
 born: "1896"
 died: "1934"
 lifespan: "1896–1934"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Pragmatic Paradigm]]"
   - "[[Recontextualization]]"
 related_theories:
+  - "[[Sociocultural Theory]]"
   - "[[Third Generation Activity Theory]]"
   - "[[Social Realism]]"
   - "[[Curriculum Design Coherence Model]]"
@@ -66,7 +67,7 @@ related_arguments:
 
 > [!person-profile] 人物档案
 > - **身份位置** 苏联心理学家、教育心理学家，文化-历史心理学（Cultural-Historical Psychology）创立者，前帝俄与早期苏联心理学革新者。
-> - **核心角色** 20 世纪社会文化理论（Sociocultural Theory）与第一代文化-历史[[Third Generation Activity Theory\|活动理论]]（CHAT）创始人；在心理学与教育学交汇处构建了中介符号、概念分化与社会认知发展的理论框架。
+> - **核心角色** 20 世纪[[Sociocultural Theory|社会文化理论]]（Sociocultural Theory）与第一代文化-历史[[Third Generation Activity Theory\|活动理论]]（CHAT）创始人；在心理学与教育学交汇处构建了中介符号、概念分化与社会认知发展的理论框架。
 > - **代表贡献** 提出心理中介三角（第一代活动理论）；提出科学概念与自发概念的[[Epistemology\|认识论]]区分；提出[[Zone of Proximal Development\|最近发展区]]（ZPD）与[[Scaffolding\|认知支架]]（Cognitive Scaffolding）理论。[[Argument_McPhail_2023_JCS\|(McPhail et al., 2023, p. 4)]]; [[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 590, 596)]]
 
 > [!citation-card] 人物定位的关键来源

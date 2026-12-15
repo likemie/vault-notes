@@ -10,7 +10,7 @@ subtype: organization
 region: switzerland
 fact_region: "switzerland"
 fact_kind: "organization"
-fact_related_count: 5
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -32,18 +32,19 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[Swiss Vocational and Professional Education and Training Act]]"
+  - "[[German Dual Education System]]"
 related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 
 ---
 
 > [!claim] 核心定位
-> 工作界组织是瑞士《联邦职业教育与培训法》（VPETA / BBG）确立的三大法定治理支柱之一，集合全瑞士各行业分支协会、专业组织与社会伙伴，享有主导起草职业教育条例（BiVo）与制定教育计划的法定专属权限。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 621, 624, 627)]]
+> 工作界组织是瑞士《联邦职业教育与培训法》（[[Swiss Vocational and Professional Education and Training Act|VPETA]] / BBG）确立的三大法定治理支柱之一，集合全瑞士各行业分支协会、专业组织与社会伙伴，享有主导起草职业教育条例（BiVo）与制定教育计划的法定专属权限。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 621, 624, 627)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2004 年随新版《瑞士联邦职业教育与培训法》生效而全面制度化，旨在将零散的行业公会整合为法定的治理合作支柱。
@@ -101,7 +102,7 @@ updated: 2026-11-21
 > [!indicators] 影响力维度与指标
 > - **法定垄断性** 拥有瑞士全国所有职业培训条例起草与更新的法定独占发起权。
 > - **制度敏捷度** 在条例更新速度上显著快于德国四方法定协商机制，能迅速接纳模块化与行业新技能。
-> - **公共与私人资源整合** 成功撬动广大私营雇主持续承担双元制约三分之二的实际培训成本。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 627, 631, 633)]]
+> - **公共与私人资源整合** 成功撬动广大私营雇主持续承担[[German Dual Education System|双元制]]约三分之二的实际培训成本。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 627, 631, 633)]]
 
 ---
 

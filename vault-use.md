@@ -91,6 +91,7 @@ output/
 5. **成品与知识条目分离。** 用户要求修改正式 Concept、Theory、Fact、Method、Instrument、Person 或 Argument 时，仍按 `vault-schema.md` 执行；不得把 `output/` 草稿直接移动到 `wiki/` 代替正式入库流程。
 6. **避免操作台污染知识网络。** `output/` 不纳入普通 wiki 自动补链和关系同步；其中可以使用 vault wikilink 帮助定位材料，但这些链接只服务于工作过程。
 7. **任务结束保留可复查路径。** 最终成品应能够通过 Evidence Map 或正文引用追溯到实际使用的 Argument 和 Source，使以后修改 PPT、论文或报告时能够重新核验。
+8. **产出文档须经表达检查。** 在 `output/` 中产出草稿或最终文档（如 `draft.md`、`final.md` 或其他交付文档）后，必须运行 `python3 scripts/vault_lint.py --writing <目标文件路径>` 检查学术表达，逐项核查并优先改写命中项后再交付。
 
 
 ---
@@ -473,6 +474,14 @@ Concept / Theory / Fact / Method / Instrument / Person
 - 是否存在删除后不影响信息的转折、强调、形容词或套话？
 - 结论的强度是否超过证据能够支持的范围？
 - 是否交代了重要的条件、例外、反例或局限？
+
+成文并写入产出文档（如 `output/<project>/draft.md`、`final.md` 或其他交付 Markdown 文件）后，必须对该文件执行表达检查：
+
+```bash
+python3 scripts/vault_lint.py --writing <目标文件路径>
+```
+
+也可一次传入多个文件或目录路径（如 `python3 scripts/vault_lint.py --writing output/<project>/final.md`）。检查覆盖 `ACADEMIC_BUZZWORD`、`ACADEMIC_NEGATIVE_CONTRAST` 与 `ACADEMIC_SELF_REFERENCE` 三类表达审查项。对每一处命中，优先改写为准确、具体、直接的学术表达后重新运行直至通过；若个别表达在当前学术语境下确有必要保留，**不得**向 `scripts/writing_exceptions.json` 写入 `output/` 路径（该文件仅用于 `wiki/` 正式条目），而应在交付回复中逐项说明保留理由。
 
 一个简洁的内部记录格式可以是：
 

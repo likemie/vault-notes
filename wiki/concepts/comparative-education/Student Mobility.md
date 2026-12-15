@@ -8,7 +8,7 @@ aliases:
 summary: "比较教育与教育政策中指向学生跨校、跨区或跨国空间位移的核心构念；在欧美政策话语中呈现对立的治理逻辑，既被欧洲一体化塑造成培育公民认同与灵活就业能力的制度资产，又在美国绩效问责制下被问题化为表征贫困、学业阻滞与学校失范的流动漂泊；在发展型大国南南合作中则体现为国家奖学金驱动的双向话语与单向供给张力，并推动合作载体由单纯留学生流动迈向产教融合实体共建。"
 type: concept
 domain: "comparative-education"
-related_count: 86
+related_count: 88
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Lifelong Learning]]"
   - "[[Competitiveness]]"
+  - "[[Cultural Dissonance]]"
   - "[[Falsification]]"
   - "[[Geopolitics]]"
   - "[[Educational Diplomacy]]"
@@ -110,12 +111,13 @@ related_arguments:
 related_persons:
   - "[[Noah Sobe]]"
   - "[[Nikolas Rose]]"
+  - "[[Michael Rutter]]"
   - "[[Rui Yang]]"
   - "[[Kenneth King]]"
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -192,7 +194,7 @@ updated: 2026-12-13
 > **结构约束与底层能动性** 考察从农村留守与打工子弟、跨国游民到游牧部族，受教育过程如何成为国家强制推进定居化与边缘族群自主谋求社会资本的博弈战场。
 
 > [!claim] Sobe, N. W. & Fischer, M. G.
-> **定居规训与能动博弈** 国家往往试图借由正规公立教育推行强制定居化（Sedentarization），压缩边缘族群的移动自主权（如英国学校高度结构化的物理空间对大篷车[[Migrant Children|流动儿童]]造成的文化失调，以及中国通过[[Hukou System|户籍制度]]排斥进城务工随迁子女）；然而，流动群体亦展现出利用教育的微观能动性，例如印度古吉拉特邦拉巴里（Rabari）游牧部族将子女入学接受读写教育视作构建社会资本与抵御生存风险的自主保险策略。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 365–367)]]
+> **定居规训与能动博弈** 国家往往试图借由正规公立教育推行强制定居化（Sedentarization），压缩边缘族群的移动自主权（如英国学校高度结构化的物理空间对大篷车[[Migrant Children|流动儿童]]造成的[[Cultural Dissonance|文化失调]]，以及中国通过[[Hukou System|户籍制度]]排斥进城务工随迁子女）；然而，流动群体亦展现出利用教育的微观能动性，例如印度古吉[[Michael Rutter|拉特]]邦拉巴里（Rabari）游牧部族将子女入学接受读写教育视作构建社会资本与抵御生存风险的自主保险策略。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 365–367)]]
 
 ---
 

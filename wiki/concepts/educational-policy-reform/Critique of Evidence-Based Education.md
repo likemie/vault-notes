@@ -6,9 +6,9 @@ aliases:
 summary: "围绕证据本位教育（EBE）的认识论前提、方法论基础、实施效果和政治后果形成的多维度批评体系，涵盖民主缺陷、三重缺陷框架、方法论批评、制度政治批评及综合批判框架"
 type: concept
 domain: "educational-policy-reform"
-related_count: 106
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 110
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - evidence-based-education
@@ -66,6 +66,8 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Heterogeneity]]"
   - "[[Policy Science in Comparative Education]]"
+  - "[[Hard-to-Do Science]]"
+  - "[[Praxis]]"
 related_theories:
   - "[[Critical Realism]]"
   - "[[Stability vs. Variability Dilemma]]"
@@ -95,6 +97,7 @@ related_persons:
   - "[[Adrian Simpson]]"
   - "[[Alvin Goldman]]"
   - "[[Roy Bhaskar]]"
+  - "[[David Berliner]]"
 related_facts:
   - "[[EEF Teaching and Learning Toolkit]]"
   - "[[Education Endowment Foundation]]"
@@ -127,10 +130,11 @@ related_arguments:
   - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_Zapp_2022_Springer]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
+  - "[[Argument_Peng_2015_RED]]"
 confidence: medium
 status: draft
 created: 2026-07-14
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -396,4 +400,4 @@ updated: 2026-12-13
 > - [[Argument_Zapp_2022_Springer|Zapp (2022)]] — 将 EBE 置于全球知识治理兴起与[[Policy Science in Comparative Education|政策科学]]化的宏观脉络中进行定位。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 提出元分析作为观察透镜的认识论反思。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 开展教育学史上首个对《可见的学习》全库元科学审计，揭示宏观循证知识库底层仅 0.66% 数据可复现、44% 查无实据，为解构 EBE 的经验基础提供了实证定性。
-> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 综合三层抽象距离批判、伯林纳“最难做的科学”论证与利特实践哲学警示，论证教育实证研究必须与人文批判保持辩证平衡。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 综合三层抽象距离批判、[[David Berliner|伯林纳]]“[[Hard-to-Do Science|最难做的科学]]”论证与利特[[Praxis|实践哲学]]警示，论证教育实证研究必须与人文批判保持辩证平衡。

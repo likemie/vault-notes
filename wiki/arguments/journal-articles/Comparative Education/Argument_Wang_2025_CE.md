@@ -10,9 +10,9 @@ title: "Argument_Wang_2025_CE"
 argument_key: "Argument_Wang_2025_CE"
 argument_display_title: "Promoting learner-centred education amid the culture of test-based accountability: insights from a cross-cultural teacher education programme"
 argument_kind: "journal-article"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 41
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: Comparative Education
 citation: "Wang, T. & McLaughlin, C. (2025). Promoting learner-centred education amid the culture of test-based accountability: insights from a cross-cultural teacher education programme. Comparative Education, 61(4), 586–605."
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Recontextualization]]"
   - "[[Lecturing]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Student Attitude]]"
   - "[[Dialogue in Education]]"
   - "[[Document]]"
   - "[[Rote Learning]]"
@@ -48,6 +49,7 @@ related_concepts:
   - "[[External Validity]]"
 related_theories:
   - "[[Third Generation Activity Theory]]"
+  - "[[Sociocultural Theory]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Qualitative Interview]]"
@@ -67,6 +69,7 @@ related_persons:
 related_facts:
   - "[[Civil Service Examination]]"
   - "[[Gaokao]]"
+  - "[[Zhongkao]]"
   - "[[Achieve]]"
 related_arguments: []
 sources:
@@ -74,7 +77,7 @@ sources:
 part_of: ''
 status: active
 created: 2026-05-26
-updated: 2026-10-29
+updated: 2026-12-15
 year: 2025
 doi: "10.1080/03050068.2024.2423445"
 citation_aliases:
@@ -86,7 +89,7 @@ citation_aliases:
 > [!question]
 > 在全球教育治理研究中，[[Test-Based Accountability\|考试问责]]（Test-Based Accountability）与以学生为中心教育（[[Learner-Centred Education]], LCE）常被简化为二元对立：前者依赖标准化考试、绩效管理与行政监管，后者强调[[Inquiry-Based Learning\|探究学习]]、学生自主与民主课堂。许多学者认为高利害考试必然扼杀进步主义教学改革（Ball, 2003; Schweisfurth, 2015）。然而，在东亚高压应试文化下，学校能否打破应试与改革的二元排他假象，实现考试优异与教学法创新的并行？
 >
-> 中国拥有上千年的[[Civil Service Examination\|科举]]考试（Keju）传统，现代[[Gaokao\|高考]]与中考依然主导着学生的升学与社会流动。自 1990 年代起，中国全面推行[[Quality Education\|素质教育]]，并积极引入以学生为中心的教学理念。本研究基于一项由英国大学团队（剑桥大学与谢菲尔德大学团队）在华北某区域（济南高新区）主持的跨国[[Teacher Professional Development Programs|教师专业发展项目]]（包含 15 所学校、4 轮为期两周的研讨会），深入追踪其中 4 所典型案例学校，追问两个核心问题：
+> 中国拥有上千年的[[Civil Service Examination\|科举]]考试（Keju）传统，现代[[Gaokao\|高考]]与[[Zhongkao|中考]]依然主导着学生的升学与社会流动。自 1990 年代起，中国全面推行[[Quality Education\|素质教育]]，并积极引入以学生为中心的教学理念。本研究基于一项由英国大学团队（剑桥大学与谢菲尔德大学团队）在华北某区域（济南高新区）主持的跨国[[Teacher Professional Development Programs|教师专业发展项目]]（包含 15 所学校、4 轮为期两周的研讨会），深入追踪其中 4 所典型案例学校，追问两个核心问题：
 > 1. 在引入国外教学经验后，[[Test-Based Accountability\|考试问责]]机制与 [[Learner-Centred Education\|LCE]] 改革系统在案例学校中各自如何被情境化？
 > 2. 这两个活动系统是否发生互动？若发生互动，如何通过内部与系统间矛盾的调解，影响教学改革的本土化转译、扩展性改造与落地边界？
 
@@ -112,7 +115,7 @@ citation_aliases:
 > | **客体（Object）** | 活动系统指向的意图与目标 | 提高统考/[[Gaokao\|高考]]成绩，保障学生升学与学校生存 | 推行以学生为中心教学，促进学生自主与探究 |
 > | **中介工具（Mediating Tools）** | 主体达致客体所使用的中介手段 | 教师主导式[[Lecturing\|讲授法]]、统考后精细化数据诊断 | 英国真实课堂案例、[[Constructivist Paradigm\|建构主义]]/社会文化理论、研讨会 |
 > | **规则（Rules）** | 规范与约束系统运行的显隐性制度 | 自上而下目标责任制，年度绩效与升学率挂钩 | 初始缺乏鼓励课改的激励或容错机制 |
-> | **共同体（Community）** | 主体所嵌入的社会关系网络 | 高度关注分数的家长、地方教育局与社会公众 | 态度模糊或抵触的家长、跨国项目专家团队 |
+> | **共同体（Community）** | 主体所嵌入的社会关系网络 | 高度关注分数的家长、地方教育局与社会公众 | [[Student Attitude\|态度]]模糊或抵触的家长、跨国项目专家团队 |
 > | **劳动分工（Division of Labor）** | 任务分配、权力结构与风险担当 | 自上而下：教育局/校长下达指标，教师单打独斗提分 | 倡导“共享领导”，但教师缺乏校长制度性背书 |
 
 > [!warrant]- 理论如何支撑论证
@@ -251,7 +254,7 @@ citation_aliases:
 > 在农村二校的实践中，校长与教师展现出将西方心理学与中国传统教育哲学相融通的智慧。农村二校校长指出：*“提高学生的考试成绩与 LCE 并不冲突，它们应当是互惠互利的。此外，维果茨基（Vygotsky）关于社会互动促进认知发展的见解，恰好呼应了[[Confucius\|孔子]]关于对话式教学有助于深度思考的古老信念。”* 这种文化共振使得中国教师在心理上解除了对外来教学法的异己感，将其视作对本土教育哲学的现代复兴。
 
 > [!exegesis]- 与国际研究及中国文献的学术对话
-> - **与 Sakata et al. (2023, 加纳案例) 的对比** 加纳等低/中收入国家推行 LCE 主要依赖外部政策引介与后殖民话语；而中国教师将 LCE 与孔子启发式对话、维果茨基社会文化理论产生选择性亲和（Selective Affinity），化外部经验为本土主体性。
+> - **与 Sakata et al. (2023, 加纳案例) 的对比** 加纳等低/中收入国家推行 LCE 主要依赖外部政策引介与后殖民话语；而中国教师将 LCE 与孔子启发式对话、维果茨基[[Sociocultural Theory|社会文化理论]]产生选择性亲和（Selective Affinity），化外部经验为本土主体性。
 > - **与 You (2019) 的对比** You 认为仅有经济条件优越的学校才能平衡 LCE 与应试。本研究反驳了这一单向[[Determinism\|决定论]]——经济落后且成绩垫底的农村二校（Rural 2）因强烈的翻盘诉求，反而展现出最坚决的扩展性改造决心。
 > - **权力共享维度的结构硬边界** 城市二校教师坦言：*“学生不可能参与决定他们想学什么或考什么。在中国，课程标准和考试大纲是统一且刚性的，教师的任务是在这个框架内引导学生达成优秀。”* 统一大纲与高考决定了“学什么、怎么考”由国家和教师掌控，LCE 被严格限定在“怎么学、怎么思”的认知与效率层面。
 

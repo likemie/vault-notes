@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -26,6 +26,7 @@ tags:
   - theme/sdg-4
   - theme/evidence-informed-policy
 related_concepts:
+  - "[[Global Education]]"
   - "[[Learning Crisis]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Knowledge Mediation]]"
@@ -55,13 +56,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
 
 > [!claim] 核心定位
-> [[UN Sustainable Development Goals|可持续发展目标]]4高级别指导委员会（SDG 4 High-Level Steering Committee, HLSC）是[[UNESCO|联合国教科文组织]]（UNESCO）主导的[[Global Education Cooperation Mechanism|全球教育合作机制]]（Global Education Cooperation Mechanism, GCM）的核心政治治理实体，承担统筹、督促与协同落实联合国2030年教育议程（Education 2030 Agenda）的最高全球指导职责。
+> [[UN Sustainable Development Goals|可持续发展目标]]4高级别指导委员会（SDG 4 High-Level Steering Committee, HLSC）是[[UNESCO|联合国教科文组织]]（UNESCO）主导的[[Global Education Cooperation Mechanism|全球教育合作机制]]（[[Global Education]] Cooperation Mechanism, GCM）的核心政治治理实体，承担统筹、督促与协同落实联合国2030年教育议程（Education 2030 Agenda）的最高全球指导职责。
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2021年7月13日，2021年全球教育会议（Global Education Meeting, GEM）部长级会议正式通过重组全球教育治理架构的决议，确立设立高级别指导委员会以增强对可持续发展目标4（Sustainable Development Goal 4, SDG 4）的统筹指引。

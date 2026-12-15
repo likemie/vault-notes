@@ -12,7 +12,7 @@ summary: "追踪具有共同特征的特定群体随时间变化的纵向研究�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 42
+method_related_count: 45
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -39,7 +39,9 @@ related_concepts:
   - "[[Pre-test Sensitisation]]"
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
+  - "[[College Retention]]"
   - "[[Learning Progression]]"
+  - "[[Student Attitude]]"
   - "[[Areas of Knowledge]]"
   - "[[Heterogeneity]]"
   - "[[Interaction Effect]]"
@@ -50,6 +52,7 @@ related_methods:
   - "[[Questionnaire]]"
   - "[[Semi-structured Interview]]"
   - "[[Fixed-Effect Model]]"
+  - "[[Thematic Analysis]]"
   - "[[Trend Study]]"
   - "[[Cross-sectional Study]]"
   - "[[Hierarchical Linear Model]]"
@@ -76,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-09
-updated: 2026-11-24
+updated: 2026-12-15
 ---
 
 ---
@@ -106,7 +109,7 @@ updated: 2026-11-24
 > [!method-stack] 方法层级
 > - **研究设计** 前瞻性队列设计（Prospective Cohort）、回顾性队列设计（Retrospective Cohort）、组织与项目历时追踪设计（Institutional/Program Cohort）。
 > - **数据收集** 多轮次追踪[[Questionnaire|问卷]]、标准化[[Achievement and Aptitude Tests|成就测验]]、深度[[Semi-structured Interview|半结构化访谈]]、现场观察、行政数据与档案追踪。
-> - **分析方法** 潜[[Variable|变量]]生长曲线模型（LGCM）、交叉滞后回归模型、生存分析、[[Fixed-Effect Model|固定效应模型]]与质性历时主题分析。
+> - **分析方法** 潜[[Variable|变量]]生长曲线模型（LGCM）、交叉滞后回归模型、生存分析、[[Fixed-Effect Model|固定效应模型]]与质性历时[[Thematic Analysis|主题分析]]。
 > - **辅助技术** [[Attrition|样本流失]]诊断、倾向值加权调整、追踪回访维护协议与失联补查技术。
 
 > [!contrast-table] 队列研究 vs 面板研究 vs [[Trend Study|趋势研究]] vs [[Cross-sectional Study|横截面研究]]
@@ -138,7 +141,7 @@ updated: 2026-11-24
 > - **推荐软件** R、Mplus、Stata、Python。
 > - **核心包或命令** R（`lavaan`、`lme4`、`mice`、`plm`）、Mplus（`TYPE=COMPLEX TWOLEVEL`、`GROWTH`）、Stata（`xtreg`、`mixed`、`sem`）、Python（`statsmodels`、`semopy`）。
 > - **实现流程** 将宽数据转换为纵向分析长格式；先拟合无条件线性与非线性生长曲线以估计初始水平（截距）与变化速率（斜率）；随后纳入时变与非时变协变量评估预测效应；最后实施敏感性分析与缺失值校正。
-> - **报告标准** 完整报告各轮次样本保留率与流失特征分析、潜变量截距与斜率的均值与方差估计、[[Model Fit Indices in SEM and CFA|模型拟合指数]]（CFI、TLI、RMSEA、SRMR）、[[Standard Error|标准误]]及[[Confidence Interval|置信区间]]。
+> - **报告标准** 完整报告各轮次样本[[College Retention|保留率]]与流失特征分析、潜变量截距与斜率的均值与方差估计、[[Model Fit Indices in SEM and CFA|模型拟合指数]]（CFI、TLI、RMSEA、SRMR）、[[Standard Error|标准误]]及[[Confidence Interval|置信区间]]。
 
 ---
 
@@ -149,7 +152,7 @@ updated: 2026-11-24
 >   - 追踪学生在不同效能教师执教下的长期[[Learning Progression|学业进阶]]轨迹，评估教师效能的持续分流效应与滞后残余影响。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 18)]]
 >   - 追踪社会组织、教育机构在复杂跨国政策变迁中的多阶段博弈与策略调试（如巴勒斯坦幼教非政府组织的长期追踪）。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 112)]]
 > - **相对于横截面设计的优势（Douglas, 1976; [[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al., 2011, pp. 271]], 273）**
->   - **信息时效性** 态度与潜在能力评估在当时收集最为准确，避免事后回忆失真。
+>   - **信息时效性** [[Student Attitude|态度]]与潜在能力评估在当时收集最为准确，避免事后回忆失真。
 >   - **无信息重复收集** 基础背景数据只需收集一次，节约后续访谈与调查成本。
 >   - **[[Variable|变量]]遗漏的可补救性** 后续访谈中可动态补充新发现的关键变量，具有容错与迭代弹性。
 >   - **变量持续积累** 允许跨越更广泛的[[Areas of Knowledge|知识领域]]积累多维度信息，在适当时机获取深入数据。

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 27
+person_related_count: 29
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -48,8 +48,10 @@ related_methods:
   - "[[Process Tracing]]"
 related_instruments: []
 related_persons:
+  - "[[Charles Taylor]]"
   - "[[James Mahoney]]"
   - "[[Wolfgang Streeck]]"
+  - "[[Karl Marx]]"
   - "[[Kathleen Thelen]]"
   - "[[George Tsebelis]]"
 related_facts:
@@ -60,14 +62,14 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 加拿大与美国比较政治学家，哈佛大学（Harvard University）克虏伯欧洲研究讲席教授（Krupp Foundation Professor of European Studies），加拿大[[Institute for Advanced Study|高等研究院]]（CIFAR）成功社会项目联合主任，当代[[Historical Institutionalism|历史制度主义]]与比较政治经济学奠基人之一。
-> - **核心角色** 在当代制度主义理论体系与比较政治经济学网络中担任思想枢纽；与罗斯玛丽·泰勒（Rosemary C. R. Taylor）于 1996 年提炼“新制度主义三大学派”，确立历史制度主义、理性选择制度主义与社会学制度主义的学科认知坐标；与戴维·索斯基斯（David Soskice）共同奠定“[[Varieties of Capitalism|资本主义多样性]]”（Varieties of Capitalism, VoC）分析传统；在制度变迁领域率先将制度界定为具有权力分配后果的工具，并为[[James Mahoney|马奥尼]]与希伦的《解释制度变迁》（2009）撰写总结章，系统反思并倡导历史制度主义与[[Rational Action Theory|理性选择理论]]的分析融合。
+> - **核心角色** 在当代制度主义理论体系与比较政治经济学网络中担任思想枢纽；与罗斯玛丽·[[Charles Taylor|泰勒]]（Rosemary C. R. Taylor）于 1996 年提炼“新制度主义三大学派”，确立历史制度主义、理性选择制度主义与社会学制度主义的学科认知坐标；与戴维·索斯基斯（David Soskice）共同奠定“[[Varieties of Capitalism|资本主义多样性]]”（Varieties of Capitalism, VoC）分析传统；在制度变迁领域率先将制度界定为具有权力分配后果的工具，并为[[James Mahoney|马奥尼]]与希伦的《解释制度变迁》（2009）撰写总结章，系统反思并倡导历史制度主义与[[Rational Action Theory|理性选择理论]]的分析融合。
 > - **代表贡献** 出版奠基性专著《治理经济：英国与法国的国家干预政治》（*Governing the Economy*，1986），确立国家与制度在经济政策变迁中的自主地位；发表学科经典论文《政治学与新制度主义三大学派》（*Political Science and the Three New Institutionalisms*，1996）；与索斯基斯合编出版《资本主义多样性》（*Varieties of Capitalism*，2001）。
 
 > [!citation-card] 制度作为承载权力意涵的资源分配工具
@@ -93,7 +95,7 @@ updated: 2026-11-11
 ---
 
 > [!thought-timeline] 思想发展
-> - **1980年代 — [[Country Ownership|国家自主性]]、制度结构与经济治理** 反思[[Pluralism|多元主义]]与早期马克思主义将国家视为社会利益被动反射的倾向，将中观制度结构确立为因果分析核心。
+> - **1980年代 — [[Country Ownership|国家自主性]]、制度结构与经济治理** 反思[[Pluralism|多元主义]]与早期[[Karl Marx|马克思]]主义将国家视为社会利益被动反射的倾向，将中观制度结构确立为因果分析核心。
 >   - **代表著作** *Governing the Economy: The Politics of State Intervention in Britain and France* (1986)。
 >   - **关键概念／方法** 国家自主性、组织结构偏向、制度权力分配、[[Historical Institutionalism|历史制度主义]]。
 >   - **阶段转向** 证明英法两国宏观经济政策分歧并非仅源于阶级力量对比，而是受制于国家官僚体制、金融中介与[[Industry Affiliate Program|产业联盟]]长期沉淀的组织结构路径。

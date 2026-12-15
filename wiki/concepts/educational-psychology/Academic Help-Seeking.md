@@ -8,7 +8,7 @@ aliases:
 summary: "学习者在面临学业困难或知识盲区时，主动识别障碍、调动外部社会或技术资源以维持学习进程的自我调节学习与认识论策略，涵盖工具性求助、执行性求助与人机交互低威胁求助"
 type: concept
 domain: "educational-psychology"
-related_count: 31
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -39,6 +39,8 @@ related_concepts:
   - "[[Nerd]]"
   - "[[Self-Cultivation]]"
   - "[[Learning Virtues]]"
+  - "[[Academic Anxiety]]"
+  - "[[Learning Strategies]]"
   - "[[Learner Autonomy]]"
   - "[[High-Stakes Testing]]"
   - "[[Intercultural Education]]"
@@ -58,7 +60,7 @@ related_arguments:
   - "[[Argument_Chen_Cheung_2025_ERR]]"
   - "[[Argument_Li_2012_Cambridge]]"
 created: 2026-09-22
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -144,14 +146,14 @@ updated: 2026-11-11
 > **技术中介对求助心理壁垒的破除与认识赋能** 探讨生成式大模型的匿名、即时与非判断性交互界面如何重塑求助动力学。
 
 > [!claim] Chen & Cheung; Wu et al.
-> **去权威化交互界面对求助焦虑的瓦解与立场转向** 大语言模型具备高度流畅的拟人化对话界面且不带有任何现实社会评价偏见，极大地降低了求助的心理防御门槛。在高权力距离或高评价焦虑情境中，学生能够在完全安全的环境中向 AI 提出最基础甚至看似幼稚的概念疑问；结合情感支持与持续对话反馈，学生得以保持持久的探究坚持性，并在显性反思支架引导下从最初的解题求助逐步演进为高阶的评价论多源审问。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 10–13)]]; [[Argument_Wu_2025_ER\|(Wu et al., 2025, pp. 361–362, 366)]]
+> **去权威化交互界面对求助焦虑的瓦解与立场转向** 大语言模型具备高度流畅的拟人化对话界面且不带有任何现实社会评价偏见，极大地降低了求助的心理防御门槛。在高权力距离或高[[Academic Anxiety|评价焦虑]]情境中，学生能够在完全安全的环境中向 AI 提出最基础甚至看似幼稚的概念疑问；结合情感支持与持续对话反馈，学生得以保持持久的探究坚持性，并在显性反思支架引导下从最初的解题求助逐步演进为高阶的评价论多源审问。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 10–13)]]; [[Argument_Wu_2025_ER\|(Wu et al., 2025, pp. 361–362, 366)]]
 
 ---
 
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **自我调节属性** | 适应性求助是元认知调控与资源管理的高阶认知策略。 | 复杂学业[[Problem Solving\|问题解决]]、[[Learner Autonomy\|自主学习]]与元认知发展 | Zimmerman; Pintrich; Karabenick |
+> | **自我调节属性** | 适应性求助是元认知调控与资源管理的高阶[[Learning Strategies\|认知策略]]。 | 复杂学业[[Problem Solving\|问题解决]]、[[Learner Autonomy\|自主学习]]与元认知发展 | Zimmerman; Pintrich; Karabenick |
 > | **求助恐惧阻碍** | 害怕暴露愚蠢与负面社会评价诱发求助回避，阻碍认知发展。 | 传统班级课堂、[[High-Stakes Testing\|高利害评估]]与师生互动 | Bornschlegl et al.; Ryan & Pintrich |
 > | **文化信念调节** | 东方视求助为谦逊美德（无羞感），西方易将求助视为能力缺陷。 | [[Intercultural Education\|跨文化教育]]心理学、同伴互动与比较教育 | [[Argument_Li_2012_Cambridge\|Li (2012)]] |
 > | **技术去威胁赋能** | 生成式 AI 消除社会评价风险与权力壁垒，释放提问动能并驱动立场转向。 | 人工智能教育应用、[[Man-Computer Symbiosis\|人机协同]]探究与统计推论学习 | [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]]; [[Argument_Wu_2025_ER\|Wu et al. (2025)]] |

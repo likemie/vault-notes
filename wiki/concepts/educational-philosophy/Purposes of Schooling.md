@@ -9,7 +9,7 @@ aliases:
 summary: "探讨学校制度在社会中所承担的多重规范性使命与功能维度的概念框架，涵盖经济与职业资格化、文化与规范社会化以及个体主体性发展，揭示以单一经济或测试指标窄化学校职能的还原论局限"
 type: concept
 domain: "educational-philosophy"
-related_count: 20
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,6 +21,7 @@ tags:
   - paradigm/normative
 related_concepts:
   - "[[Competitiveness]]"
+  - "[[Instrumental Rationality]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Incommensurability]]"
   - "[[Knowledge Framework]]"
@@ -33,6 +34,8 @@ related_concepts:
   - "[[Technical Rationality]]"
 related_persons:
   - "[[Gert Biesta]]"
+  - "[[Zongyi Deng]]"
+  - "[[Saravanan Gopinathan]]"
   - "[[John Dewey]]"
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
@@ -48,7 +51,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-15
 ---
 
 ---
@@ -58,7 +61,7 @@ updated: 2026-11-18
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向学校制度究竟应当“为了什么”而存在与运作的规范性价值共识与功能结构。
-> - **用途** 帮助研究者超越单纯“何者有效”的技术主义工具理性，检视教育政策背后的价值偏向与目的失衡。
+> - **用途** 帮助研究者超越单纯“何者有效”的技术主义[[Instrumental Rationality|工具理性]]，检视教育政策背后的价值偏向与目的失衡。
 > - **边界** 聚焦宏观与中观教育制度的规范性价值诉求，不直接等同于微观具体教学课堂的行为目标或即时测验指标。
 
 > [!citation-card|notitle] 国际测验对学校教育目的的窄化批判
@@ -108,7 +111,7 @@ updated: 2026-11-18
 > [!concept-proposition] 命题二｜全球测验治理对经济资格化的单维窄化遮蔽了立国与育人的深层价值
 > **目的窄化与政策经济化** 国际横向比拼将纸笔测验分数确立为质量标尺，推动教育政策全面经济化，严重遮蔽了主权国家依托学校构建社会凝聚与民主公民的立国基石。
 >
-> > [!claim] Deng, Z., & Gopinathan, S.
+> > [!claim] [[Zongyi Deng|Deng, Z.]], & [[Saravanan Gopinathan|Gopinathan, S.]]
 > > **PISA 标尺的去情境化与目的剥离** 跨国评估机构将 15 岁学生在数理与阅读测试中的表现作为评价教育成败的唯一通衢，将学校教育目标窄化为经济增长与人力资本储备；这种还原论抹杀了新加坡等国依靠学校推行双语和解、塑造公民道德与培育共同体认同的立国立校使命，造成了教育深层价值的系统性贬损。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 464–465)]]
 
 ---

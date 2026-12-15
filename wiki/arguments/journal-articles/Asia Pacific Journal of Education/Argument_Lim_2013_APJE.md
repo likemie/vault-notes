@@ -31,10 +31,12 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Ability-Driven Education]]"
   - "[[Alienation]]"
+  - "[[Global Perspectives]]"
   - "[[Homework]]"
   - "[[Quality Education]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Cultural Code]]"
+  - "[[Instructional Design]]"
   - "[[Scaffolding]]"
 related_theories:
   - "[[Bernstein's Theory of Pedagogic Codes]]"
@@ -65,14 +67,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-18
-updated: 2026-12-07
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lim_2013_APJE"
 argument_key: "Argument_Lim_2013_APJE"
 argument_display_title: "Meritocracy, elitism, and egalitarianism: A preliminary and provisional assessment of Singapore’s primary education review"
 argument_kind: "journal-article"
-argument_related_count: 34
+argument_related_count: 36
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -191,7 +193,7 @@ issuing_organization: ""
 > | **教育储蓄计划（Edusave）与机会基金** | 为家庭经济困难学童提供课外辅导与校本提升活动专项资助，防范阶层掉队。 | 补贴额度相对有限，无法抗衡富裕中产家庭长期在校外商业高价补习机构的持续投入。 |
 > | **取消初中统一[[Genius\|天才]]班（GEP）** | 取消初中阶段中央统一管辖的天才班分轨，促进资优生与普通学生融合。 | 资优生毕业后直接全员流入顶尖直通车名校（IP），各名校转而建立校本天才课程，特权网络更加封闭。 |
 > | **直接学校招生计划（[[Direct School Admission\|DSA]]）** | 允许中学与初级学院自主招收具备体育、艺术、领导力等非学术特长的学生。 | 招生名额大多集中于历史名校，且申请者仍需达到接近常规学术录取分数线的门槛，未惠及弱势学生。 |
-> | **[[Singapore National Education\|国民教育大纲（National Education）]]** | 构建跨阶层跨族群的国家凝聚力，培育国民对共同命运的认同。 | 课程针对不同学轨的学生设计差异化目标：潜在领导精英培养创新思维与全球视野，普通学生侧重服从与岗位奉献。 |
+> | **[[Singapore National Education\|国民教育大纲（National Education）]]** | 构建跨阶层跨族群的国家凝聚力，培育国民对共同命运的认同。 | 课程针对不同学轨的学生设计差异化目标：潜在领导精英培养创新思维与[[Global Perspectives\|全球视野]]，普通学生侧重服从与岗位奉献。 |
 
 ---
 
@@ -250,7 +252,7 @@ issuing_organization: ""
 > [!sub-claim] 2. [[Inquiry-Based Learning|探究式教学]]暗含中产家庭辅导门槛，使工薪阶层家长更感被排斥
 
 > [!theory-position] 隐性教学模式下的中产[[Cultural Code|文化语码]]与家校隔离
-> - **教学传递理论的阶层偏向** 倡导学生中心的生动探究教学与过程性评价，其教学设计高度依赖现代儿童发展心理学理论，构成伯恩斯坦（Bernstein, 1977, 1990）界定的隐性教学（invisible pedagogy），淡化课本标准答案的直接传授，转而考查开放情境下的自主探索。
+> - **教学传递理论的阶层偏向** 倡导学生中心的生动探究教学与过程性评价，其[[Instructional Design|教学设计]]高度依赖现代儿童发展心理学理论，构成伯恩斯坦（Bernstein, 1977, 1990）界定的隐性教学（invisible pedagogy），淡化课本标准答案的直接传授，转而考查开放情境下的自主探索。
 > - **家校协同中的再社会化壁垒** 中产父母熟悉这套认知逻辑并在家庭中提供启发式协同；忙于生计的工薪家长既搞不懂新型大纲也抽不出辅导时间，其传统严加管教被学校判定为过时干扰，若想参与协作就必须接受深层再社会化，否则便被隔离于家校协同网络之外。
 
 > [!contrast-table] 教学法与评价模式转型中的阶层文化语码差异

@@ -5,18 +5,21 @@ aliases:
 summary: "家庭为儿童提供的认知刺激、沟通支持、读写与数学学习资源及生活秩序等校外成长生态；在《可见的学习》中归属家庭领域（德语版附录“家庭刺激水平” d = 0.57，MetaX 8 项元分析汇总 d = 0.33），属于对学业成就影响显著但难以由学校单方面控制的外部背景因素。"
 type: concept
 domain: "sociology-of-education"
-related_count: 6
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - metax
 related_concepts:
   - "[[Visible Learning]]"
   - "[[Academic Achievement]]"
+  - "[[Socioeconomic Status]]"
+  - "[[Self-spectator]]"
   - "[[Prior Achievement]]"
 related_theories: []
 related_methods:
+  - "[[Effect Size]]"
   - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
@@ -24,24 +27,25 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Zierer_2015_KAS]]"
+  - "[[Argument_Biesta_2010_SPE]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] Home Environment
-> **家庭环境（Home Environment，德译作 *Häusliches Anregungsniveau*，即家庭刺激水平）** 指家庭日常生活为儿童学习与成长提供的智力刺激、沟通支持、读写与数学活动条件以及生活秩序的综合质量。在[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》六大影响领域中，家庭领域占效应量占比的 14%，德语版 138 项因素表报告家庭刺激水平效应量为 $d = 0.57$；MetaX 数据库汇总 8 项[[Meta-analysis|元分析]]（227 项研究、126,243 名被试）报告综合效应量 $d = 0.33$，涵盖家庭读写环境、家庭沟通支持、家庭数学环境与减少家庭混乱等维度。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 17, 33)]]
+> **家庭环境（Home Environment，德译作 *Häusliches Anregungsniveau*，即家庭刺激水平）** 指家庭日常生活为儿童学习与成长提供的智力刺激、沟通支持、读写与数学活动条件以及生活秩序的综合质量。在[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》六大影响领域中，家庭领域占[[Effect Size|效应量]]占比的 14%，德语版 138 项因素表报告家庭刺激水平效应量为 $d = 0.57$；MetaX 数据库汇总 8 项[[Meta-analysis|元分析]]（227 项研究、126,243 名被试）报告综合效应量 $d = 0.33$，涵盖家庭读写环境、家庭沟通支持、家庭数学环境与减少家庭混乱等维度。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 17, 33)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 聚焦家庭内部促进儿童认知与语言发展的互动质量、学习资源与稳定秩序，强调家庭在儿童成长中的首要育人角色。
 > - **用途** 解释校外背景差异对学生[[Academic Achievement|学业成就]]的持续影响，并为家校协同划定职责边界（如德国《基本法》确立父母承担首要教育责任，学校须与家庭合作而无法完全替代家庭）。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 17–18, 25)]]
-> - **边界** 归属《可见的学习》中难以由学校直接改动的红色领域，侧重家庭日常刺激与互动质量，区别于单纯的家庭经济收入或静态社会经济地位指标。
+> - **边界** 归属《可见的学习》中难以由学校直接改动的红色领域，侧重家庭日常刺激与互动质量，区别于单纯的家庭经济收入或静态[[Socioeconomic Status|社会经济地位]]指标。
 
 > [!warning|limits] 适用局限
-> 如下方 MetaX 收录的 8 项一阶元分析所示，家庭环境各细分维度的效应跨度较大，其中早期综合家庭学习环境（Iverson & Walberg, 1982, $d = 0.80$）与家庭读写环境（Dong & Chow, 2022, $d = 0.68$）效应较高，而移民家庭的父母期望（Kaya & Selvitopu, 2023, $d = 0.06$）效应较弱；由于家庭因素主要源自观察性与相关研究，解释时须区分背景相关与学校可直接干预的因果效应。此外，即使关于家庭环境影响学业成就的证据十分充分，是否采取干预措施（如在极端情形下将儿童带离父母）仍取决于伦理与整体福祉的一般价值判断，不受“什么有效”的效率知识直接支配（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 500–501]]）。
+> 如下方 MetaX 收录的 8 项一阶元分析所示，家庭环境各细分维度的效应跨度较大，其中早期综合家庭学习环境（Iverson & Walberg, 1982, $d = 0.80$）与家庭读写环境（Dong & Chow, 2022, $d = 0.68$）效应较高，而移民家庭的父母期望（Kaya & Selvitopu, 2023, $d = 0.06$）效应较弱；由于家庭因素主要源[[Self-spectator|自观]]察性与相关研究，解释时须区分背景相关与学校可直接干预的因果效应。此外，即使关于家庭环境影响学业成就的证据十分充分，是否采取干预措施（如在极端情形下将儿童带离父母）仍取决于伦理与整体福祉的一般价值判断，不受“什么有效”的效率知识直接支配（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 500–501]]）。
 
 ---
 

@@ -11,7 +11,7 @@ subtype: organization
 region: canada
 fact_region: "canada"
 fact_kind: "organization"
-fact_related_count: 14
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -42,6 +42,7 @@ related_facts:
   - "[[Global Partnership for Education]]"
   - "[[Knowledge and Innovation Exchange]]"
   - "[[UNESCO]]"
+  - "[[Organisations of the World of Work]]"
   - "[[SUMMA]]"
   - "[[NORRAG]]"
   - "[[Better Early Learning and Development at Scale]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-11-11
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1970 年依据加拿大《国际发展研究中心法》创立，确立了“由发展中国家学者自主界定科研议题并主导研究实施”的去中心化资助原则。
 > - **总部地点 / 全球网络** 总部设于加拿大渥太华，在肯尼亚内罗毕（东非及南非）、塞内加尔达喀尔（西非及中非）、约旦安曼（中东及北非）、印度新德里（南亚及东南亚）以及乌拉圭蒙得维的亚（拉美及加勒比）设有常设区域办事处。
-> - **法人属性与经费基础** 加拿大联邦国有公法人，经费主要源自加拿大议会官方发展援助（ODA）法定拨款，并协同多边组织及全球慈善基金会设立联合资助信托池。
+> - **法人属性与经费基础** 加拿大联邦国有公法人，经费主要源自加拿大议会官方发展援助（[[Organisations of the World of Work|ODA]]）法定拨款，并协同多边组织及全球慈善基金会设立联合资助信托池。
 > - **核心宗旨与法定职责** 增强发展中国家本土研究能力，促进严谨科学证据在卫生、教育、粮食安全与气候适应等重大国家公共政策中的实际转化。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 16, 74)]]
 > - **官方平台与在线门户** 官方门户为 [International Development Research Centre (IDRC)](https://idrc-crdi.ca/)，提供核心业务信息与公开资源检索。
 

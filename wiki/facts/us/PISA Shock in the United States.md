@@ -13,7 +13,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 31
+fact_related_count: 32
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#fef3c7"
@@ -50,6 +50,7 @@ related_facts:
   - "[[Council of Chief State School Officers]]"
   - "[[Bill & Melinda Gates Foundation]]"
   - "[[OECD]]"
+  - "[[Tea Party Movement]]"
   - "[[Every Student Succeeds Act]]"
   - "[[Achieve]]"
   - "[[National Education Association]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-12-06
+updated: 2026-12-15
 ---
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-12-06
 >   - 在短短两年间，全美 45 个州和哥伦比亚特区迅速通过州议会与教委决议，正式完成对《[[Common Core State Standards|共同核心州立标准]]》（CCSS）的法定采纳。
 >   - 联邦拨款 3.3 亿美元支持建立两个跨州测试联盟（PARCC 与 Smarter Balanced），全面推行计算机化统测。
 > - **2014 至今 — 政治极化反弹与联邦治理退潮**
->   - 随着统测推行与学生不及格率攀升，以茶党为代表的保守派草根力量发起激烈抗议，谴责共同核心标准是联邦越权设立的“国家大纲”（Government Overreach）；同时教师工会抗议高利害统考绑架日常教学。
+>   - 随着统测推行与学生不及格率攀升，以[[Tea Party Movement|茶党]]为代表的保守派草根力量发起激烈抗议，谴责共同核心标准是联邦越权设立的“国家大纲”（Government Overreach）；同时教师工会抗议高利害统考绑架日常教学。
 >   - 2015 年国会两党通过《每个学生都成功法》（[[Every Student Succeeds Act|ESSA]]），明确禁止联邦政府干预或强制各州使用特定学术标准，标志着借 PISA 危机推行全国中央集权教育治理运动的暂告一段落。
 
 ---

@@ -1,6 +1,7 @@
 ---
 citation: "Poonoosamy, M. (2018). Third culture kids’ sense of international mindedness: Case studies of students in two International Baccalaureate schools. Journal of Research in International Education, 17(3), 207–227. https://doi.org/10.1177/1475240918806090"
-extracted_to: []
+extracted_to:
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 processed_date: 2026-12-15
 ---
 

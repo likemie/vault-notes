@@ -10,7 +10,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 25
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -29,11 +29,14 @@ tags:
 related_concepts:
   - "[[Metascience]]"
   - "[[Data Infrastructure]]"
+  - "[[Social Economy]]"
   - "[[Champ]]"
   - "[[Typicality]]"
   - "[[Patent Citation]]"
   - "[[Clinical Trial]]"
+  - "[[Horizontal Coordination]]"
   - "[[Document]]"
+  - "[[Area Studies]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Construct]]"
   - "[[Paradigm]]"
@@ -60,7 +63,7 @@ related_arguments:
   - "[[Argument_Lin_2023_SciData]]"
 confidence: high
 status: active
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -80,7 +83,7 @@ updated: 2026-11-19
 > 通过建立统一规范的开放数据湖架构，将繁杂的原始图谱清洗与核心测度指标预计算收拢为公共产品，能够直接降低科研准入门槛、提升科学学实证结论的可复现性与稳健性。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 
 > [!policy-design] 方案设计
-> - **项目目标** 建立高覆盖、高保真、贯通上下游社会经济脉络的综合开放科研数据库。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
+> - **项目目标** 建立高覆盖、高保真、贯通上下游[[Social Economy|社会经济]]脉络的综合开放科研数据库。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 > - **覆盖对象** 全球范围内的学术期刊论著、学术专著、会议录、学位成果及其对应的科研基金、专利与公众舆论。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 > - **干预措施** 公布 22 张规范化数据表（制表符分隔值，Tab-Separated Values, TSV），提供清洗脚本与模糊匹配算法，免费开放近 5000 万篇论著的指标预计算成果。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 > - **实施控制** 建立针对 [[Dimensions]] 等主流商业数据库的基准交叉检验，执行严格的时间窗约束与多指标一致性核验。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
@@ -113,7 +116,7 @@ updated: 2026-11-19
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 从原始海量学术文本中抽离主论著，再向下游辐射扩展至[[Patent Citation|专利引文]]、[[Clinical Trial|临床试验]]与社交媒体讨论。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
-> - **横向跨部门协同** 串接自然科学基金资助、医疗试验准入与专利审查等多维公共管理系统的制度数据。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
+> - **横向[[Horizontal Coordination|跨部门协同]]** 串接自然科学基金资助、医疗试验准入与专利审查等多维公共管理系统的制度数据。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 > - **动态反馈与调整** 在发现预印本与正式发表版本共存导致引文虚高时，引入成果家族聚拢与施引-被引范围重算机制校正统计失真。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 
 ---
@@ -142,7 +145,7 @@ updated: 2026-11-19
 > > 针对数据湖外部数据源偏向美欧英语体系的学术审视。
 > >
 > > - **批评观点** 资助数据目前集中于美国 NSF 与 NIH，专利引文主要来自 USPTO 与欧洲专利局（European Patent Office, [[Education Policy Outlook|EPO]]），对非英语国家与新兴经济体的科学资助及本土专利覆盖存在结构性盲区。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
-> > - **回应辩护** 项目以开放架构发布，公布了全套记录对齐算法与数据接口，呼吁全球各地区研究团队协同接入本国科研资助与专利数据库进行增量扩展。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
+> > - **回应辩护** 项目以开放架构发布，公布了全套记录对齐算法与数据接口，呼吁全球各[[Area Studies|地区研究]]团队协同接入本国科研资助与专利数据库进行增量扩展。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 >
 > > [!axis] 开源基础设施可持续维护挑战
 > > 针对微软学术图谱停更后开源数据湖长期活力的讨论。

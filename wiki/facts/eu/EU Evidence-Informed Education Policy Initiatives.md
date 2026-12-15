@@ -11,7 +11,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 52
+fact_related_count: 54
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -60,7 +60,9 @@ related_facts:
   - "[[EU]]"
   - "[[European Commission]]"
   - "[[European Education Area]]"
+  - "[[European Education]]"
   - "[[Eurydice]]"
+  - "[[Council of Europe]]"
   - "[[Education and Training 2020]]"
   - "[[EPPI-Centre]]"
   - "[[Education Endowment Foundation]]"
@@ -82,7 +84,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-23
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -96,11 +98,11 @@ updated: 2026-11-11
 ---
 
 > [!claim] 政策核心
-> [[EU|欧盟]]证据知情教育政策倡议是一套自 2006 年以来逐步成型的软法战略框架，通过培育全欧评价文化、资助欧洲教育证据知情政策与实践网络（EIPPEE）以及依托[[Eurydice|欧洲教育信息网]]（Eurydice）监测机制，倡导在承认多元[[Paradigm\|研究范式]]与国家制度[[Heterogeneity\|异质性]]的前提下，推进[[Transnational Education|跨国教育]]证据的共建、转译与深度使用([[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, pp. 58, 67–68]]; [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini & Vivanet, 2021, pp. 26–31]])。
+> [[EU|欧盟]]证据知情教育政策倡议是一套自 2006 年以来逐步成型的软法战略框架，通过培育全欧评价文化、资助[[European Education|欧洲教育]]证据知情政策与实践网络（EIPPEE）以及依托[[Eurydice|欧洲教育信息网]]（Eurydice）监测机制，倡导在承认多元[[Paradigm\|研究范式]]与国家制度[[Heterogeneity\|异质性]]的前提下，推进[[Transnational Education|跨国教育]]证据的共建、转译与深度使用([[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, pp. 58, 67–68]]; [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini & Vivanet, 2021, pp. 26–31]])。
 
 > [!policy-design] 政策设计与核心三维框架
 > - **证据术语的范式定位（Evidence-Informed vs Evidence-Based）** 欧洲官方[[Discourse|话语]]严谨区分“证据知情教育”（Evidence-Informed Education）与英美盛行的“[[Evidence-Based Education\|证据本位教育]]”（Evidence-Based Education）；在研究层面，包容[[Qualitative Research\|定性研究]]（Qualitative Research）与[[Mixed Methods Research\|混合方法]]（Mixed Methods Research），拒绝单一 [[Randomised Controlled Trials\|RCT]] 垄断；在政策层面，强调研究证据是复杂决策的参考资源之一，而非机械处方([[Argument_Pellegrini_2021_ECNUROE\|Pellegrini & Vivanet, 2021, p. 26]])。
-> - **2007 委员会核心三维模型** 欧洲委员会将知识知情政策生态拆解为三大支柱：
+> - **2007 委员会核心三维模型** [[Council of Europe|欧洲委员会]]将知识知情政策生态拆解为三大支柱：
 >   1. **知识创造（Knowledge Creation）** 高质量实证因果与质性解释研究的规范化生产；
 >   2. **知识应用（Knowledge Application）** 决策者与学校实践者在日常治理中对证据的主动吸纳；
 >   3. **[[Knowledge Mediation\|知识中介]]（Knowledge Brokerage / Mediation）** 将高深学术成果转化为决策者和实践者可及、易懂与可操作形态的转译与沟通机制([[Argument_Pellegrini_2021_ECNUROE\|Pellegrini & Vivanet, 2021, p. 29]])。

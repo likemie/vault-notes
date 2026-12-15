@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Creativity]]"
   - "[[Hot Streak]]"
+  - "[[Regression to the Mean]]"
   - "[[Career Collective Impact]]"
   - "[[Null Hypothesis]]"
   - "[[Matthew Effect in Academia]]"
@@ -36,6 +37,7 @@ related_concepts:
   - "[[Citation Prediction Envelope]]"
   - "[[Big Science]]"
   - "[[Early-Career Researchers]]"
+  - "[[Learning Strategies]]"
   - "[[Sleeping Beauty in Science]]"
 related_theories:
   - "[[Random Impact Rule]]"
@@ -63,15 +65,15 @@ title: "Argument_Liu_2018_Nature"
 argument_key: "Argument_Liu_2018_Nature"
 argument_display_title: "Hot streaks in artistic, cultural, and scientific careers"
 argument_kind: "journal-article"
-argument_related_count: 29
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 31
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: "Nature"
 sources:
   - "[[sources/Liu_2018_Nature/Liu_2018_Nature|Liu_2018_Nature]]"
 created: 2026-11-03
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -84,7 +86,7 @@ updated: 2026-12-07
 
 > [!concept-lens] 阅读透镜
 > - **对象** 涵盖 3,480 位艺术家的拍卖成交数据集（Dataset 1, D1，跨越 1460 年至当代）、6,233 位电影导演的[[Internet Movie Database|互联网电影资料库]]（Internet Movie Database, IMDb）评分数据集（Dataset 2, D2，跨越 1890 年至当代），以及 20,040 位跨学科科学家的十年引文追踪数据集（Dataset 3, D3）。
-> - **张力** 马太效应认为早期成功会带来声誉累积并催生后续成功，预测巅峰表现会集中出现；[[Random Impact Rule|随机影响法则]]则认为重大突破在生涯中随机均匀分布，遵循均值回归。实证分析需要在整体随机性与局部时间聚集之间建立统一解释。
+> - **张力** 马太效应认为早期成功会带来声誉累积并催生后续成功，预测巅峰表现会集中出现；[[Random Impact Rule|随机影响法则]]则认为重大突破在生涯中随机均匀分布，遵循[[Regression to the Mean|均值回归]]。实证分析需要在整体随机性与局部时间聚集之间建立统一解释。
 > - **贡献** 实证确立了跨学科、跨领域的爆发期现象；构建参数化双状态爆发期模型（[[Hot-Streak Model]]），消解了局部时间关联与整体随机性之间的表象矛盾；推导出[[Career Collective Impact|生涯累积影响力]]的解析解，为人才评价与科研资助政策提供了理论支持。
 
 ---
@@ -338,7 +340,7 @@ updated: 2026-12-07
 
 > [!warning] 自述局限
 > - **样本筛选与生存效应** 分析建立在拥有足够长职业生涯年限与作品积累的个体样本之上，无法直接外推至过早离开行业的早期从业者。
-> - **统计唯象模型的因果边界** 双状态阶跃模型成功刻画了作品影响力的局部激发现象，但其数理结构属于唯象统计描述，未直接测量和解释诱发爆发期状态转换的具体微观机制（如合作网络演变、重大技术工具引入或认知策略切换）。
+> - **统计唯象模型的因果边界** 双状态阶跃模型成功刻画了作品影响力的局部激发现象，但其数理结构属于唯象统计描述，未直接测量和解释诱发爆发期状态转换的具体微观机制（如合作网络演变、重大技术工具引入或[[Learning Strategies|认知策略]]切换）。
 > - **引文与商业指标的代理局限** 采用十年引文（$C_{10}$）、拍卖落槌价与 IMDb 用户评分作为成果质量的量化代理指标，无法完全捕捉具有超长[[Sleeping Beauty in Science|延迟认可]]周期的冷门突破成果。
 
 ---

@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17"
 argument_display_title: "Research Methods in Education · Ch17"
 argument_kind: "book-chapter"
-argument_related_count: 72
+argument_related_count: 74
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Critique of Evidence-Based Education]]"
   - "[[Variable]]"
   - "[[Document]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Tacit Knowledge]]"
   - "[[Fitness for Purpose]]"
   - "[[External Validity]]"
@@ -90,6 +91,7 @@ related_methods:
   - "[[Intercoder Agreement]]"
   - "[[Inter-Rater Reliability]]"
   - "[[Ethnography]]"
+  - "[[Thematic Analysis]]"
   - "[[Grounded Theory]]"
   - "[[Content Analysis]]"
   - "[[Case Study]]"
@@ -113,7 +115,7 @@ related_theories:
   - "[[Realist Evaluation]]"
 status: draft
 created: 2026-07-13
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 > [!knowledge-map] 第17章 [[Concept Mapping\|概念地图]]
 > ![](https://img.mylikemie.icu/books/Cohen_Manion_Morrison_2011_Routledge/figures/Chapter_17_Concept_Map.jpg)
@@ -163,7 +165,7 @@ updated: 2026-11-11
 ---
 
 > [!dev-timeline] 从 Cochrane 到 Campbell：循证实践的制度扩散
-> - **1972 — Cochrane 的奠基** Archie Cochrane 出版 *Effectiveness and Efficiency*，倡导随机对照试验及其系统综述和[[Document|文献]]记录，推动了 Cochrane 协作网的建立（Maynard & Chalmers, 1997）。Cochrane 协作网后来成为全球性的循证医学制度基础设施（pp. 336–337）。
+> - **1972 — Cochrane 的奠基** Archie Cochrane 出版 *Effectiveness and Efficiency*，倡导随机对照试验及其系统综述和[[Document|文献]]记录，推动了 Cochrane 协作网的建立（Maynard & Chalmers, 1997）。Cochrane 协作网后来成为全球性的[[Evidence-Based Medicine|循证医学]]制度基础设施（pp. 336–337）。
 > - **1990s 后期 — 进入社会政策与教育** 循证实践进入社会政策、社会工作（MacDonald, 1997）和教育（Fitz-Gibbon, 1997）。在教育研究前沿的是伦敦大学 EPPI-Centre 和杜伦大学 CEM 中心，Fitz-Gibbon and Tymms 展示了指标系统如何与实验方法结合，为"我们如何知道什么有效？"提供因果推断证据（Fitz-Gibbon, 1999, p. 33）（pp. 337–338）。
 > - **2000 — Campbell 协作网成立** SPECTR 注册库转移至 Campbell 协作网，成为 Cochrane 在教育和社会科学领域的平行机构（p. 330）。
 
@@ -503,7 +505,7 @@ Thomas and Pring（2004, pp. 54–55）从研究设计层面补充了元分析�
 > | **投票计数综述** | 计数有多少结果在一个方向上有统计显著性，多少无效应 | Davies, 2000, p. 367 |
 > | **[[Best Evidence Synthesis\|最佳证据综合]]** | 基于明确标准和方法论选择研究 | Slavin, 1986 |
 > | **元[[Ethnography\|民族志]]** | 总结和综合来自民族志和解释性质性研究的证据 | — |
-> | **主题分析** | 基于主题的综合 | — |
+> | **[[Thematic Analysis\|主题分析]]** | 基于主题的综合 | — |
 > | **[[Grounded Theory\|扎根理论]]** | 使用扎根理论方法综合 | — |
 > | **元研究** | 对研究的研究进行综合 | — |
 > | **[[Realist Evaluation\|实在论综合]]** | 关注干预"为什么有效、对谁有效、在什么条件下有效" | — |

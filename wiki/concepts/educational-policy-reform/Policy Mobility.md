@@ -10,7 +10,7 @@ aliases:
 summary: "指涉政策观念、治理技术与制度模型在跨国、跨区域及公私异质网络中被解构、转译、变异和再情境化的动态过程；强调政策在流动中伴随社会-技术中介、权力拓扑与资本纽带的流动性装配，有别于真空或纯粹地理空间中的静态线性转移。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 70
+related_count: 75
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -31,7 +31,6 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Ontology]]"
   - "[[Topological Spatialisation]]"
-  - "[[Going Native]]"
   - "[[Space of Flows]]"
   - "[[Co-affiliation]]"
   - "[[Assemblage]]"
@@ -57,6 +56,7 @@ related_concepts:
   - "[[External Validity]]"
   - "[[Positivism]]"
   - "[[Academic Achievement]]"
+  - "[[Shape-Shifting]]"
   - "[[Neoliberalism]]"
   - "[[Innovation Hub]]"
   - "[[Evidence-Based Policy-Making]]"
@@ -65,6 +65,7 @@ related_theories:
   - "[[Institutional Isomorphism]]"
   - "[[Van Leeuwen's Legitimation Theory]]"
   - "[[Actor-Network Theory]]"
+  - "[[Social Topology]]"
   - "[[Historical Institutionalism]]"
   - "[[Post-structuralism]]"
 related_methods:
@@ -72,6 +73,7 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Discourse Analysis]]"
   - "[[Randomised Controlled Trials]]"
+  - "[[Ethnography]]"
   - "[[Random Assignment]]"
 related_instruments: []
 related_persons:
@@ -80,6 +82,7 @@ related_persons:
   - "[[David Gonski]]"
 related_facts:
   - "[[Research in Schools Evaluation]]"
+  - "[[McKinsey & Company]]"
   - "[[Education Endowment Foundation]]"
   - "[[Social Ventures Australia]]"
   - "[[Evidence for Learning]]"
@@ -93,12 +96,14 @@ related_arguments:
   - "[[Argument_Rowe_2022_IJER]]"
   - "[[Argument_Rowe_2023_ECNUROE]]"
   - "[[Argument_Stone_2020_PolSoc]]"
+  - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Cowen_2009_CE]]"
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Keddie_2020_IJLE]]"
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 
 ---
@@ -142,7 +147,7 @@ updated: 2026-12-09
 > [!feature] 核心要素
 > - **突变与转译（Mutation and Translation）** 政策在跨界穿梭中始终伴随形式突变与功能再编码；在不断遭遇地方摩擦、政治阻力与利益再分配时，进入新[[Champ\|场域]]的政策演变为杂糅跨国模板与地方权宜考量的衍生装配体。[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 2, 5]]
 > - **关系拓扑与跨尺度流动（Relational Topologies and Trans-scalar Mobility）** [[Space of Flows\|流动空间]]由行动者之间的制度联结、重叠董事任职（[[Co-affiliation\|Co-affiliations]]）与资助网络界定，而非传统的物理距离；远隔重洋的跨国私市股权基金、华尔街投行与地方公立学校，在[[Topological Spatialisation\|拓扑空间]]中通过紧密的中介枢纽直接相连。[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 6, 8]]
-> - **快速政策与中介经纪（Fast Policy and Intermediary Brokerage）** 政策由麦肯锡（McKinsey & Company）等跨国咨询巨头、[[Venture Philanthropy\|风险慈善]]基金会与智库打包为去情境化、即插即用的因果证据与商业评估量规，以超常规的行政速度在跨国体系间高速流通，剥夺公众民主审议时间。[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 3–4]]
+> - **快速政策与中介经纪（Fast Policy and Intermediary Brokerage）** 政策由[[McKinsey & Company|麦肯锡]]（McKinsey & Company）等跨国咨询巨头、[[Venture Philanthropy\|风险慈善]]基金会与智库打包为去情境化、即插即用的因果证据与商业评估量规，以超常规的行政速度在跨国体系间高速流通，剥夺公众民主审议时间。[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 3–4]]
 > - **物质耐用性与无生命装配（Inanimate [[Assemblage]] and Durable Materials）** 观念层面的政策流动必须具身化（embodied）并固定在公司法注册资格、法案修改条款、标准化随机试验量规等耐用材料中，方能在异地获得长期的合法性与制度刚性。[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 2, 5, 10]]
 > - **金融资本的黏合与通道作用（Financial Capital as Relational Glue）** 政策流动不仅是观念或技术的传播，其根本动力完全由穿透边境的资本纽带所驱动；大型商业银行、主权基金与资源寡头的资金流向慈善信托与中介智库，直接催生出顺应资本增殖逻辑的[[Educational Privatisation\|教育私有化]]改革方案。[[Argument_Rowe_2022_IJER\|Rowe, 2022, p. 6]]
 > - **国家催化与税法特许装配（State Catalysation and Tax-Concession Assemblage）** 政策流动中的国家主动充当[[Network Governance\|网络治理]]的“催化平台”与“市场缔造者”；国家通过授予[[Deductible Gift Recipient\|第一类可扣税赠款人]]（Deductible Gift Recipient Item 1, DGR1）特许免税资质与制定定向政策建议，将英美风险慈善与[[Social Impact Investing\|影响力投资]]模型系统装配至公共教育体系，并借助四层控股法人网络完成商业资本与国家权力的制度咬合。[[Argument_Rowe_2023_ECNUROE\|Rowe, 2023, pp. 522–526]]
@@ -239,7 +244,7 @@ updated: 2026-12-09
 > - **2020 — 发展合作视阈下多标量跨国政策循环框架的确立** [[Argument_Stone_2020_PolSoc|Stone et al. (2020)]] 引入国际发展合作透镜反思政策流动研究的西方中心主义，提出政策大使与代表性知识[[Construct|构念]]，揭示全球南方在参与式治理与减贫领域的制度创新如何反向外溢并重塑跨国政策循环生态。（pp. 1–6）
 > - **2021–2022 — 物质性转向与[[Venture Philanthropy\|风险慈善]]金融化综合** 埃玛·罗威（Emma Rowe）将[[Actor-Network Theory\|行动者网络理论]]的耐用材料与无生命客体概念融入教育政策流动研究，揭示跨国政策流动如何通过企业法注册与公私特许立法在国家内部固化为看似客观中立的证据经纪实体。[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 1–4]]
 > - **2023 — 国家催化平台与风险慈善异层网络装配** [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]] 进一步揭示政策流动中民族国家作为“催化平台”与“市场缔造者”的双重角色；展示跨国政策流动如何通过 [[Deductible Gift Recipient\|DGR1]] 免税特许管道与 [[Social Ventures Australia\|SVA]] 四层控股公司架构，将英美风险慈善与私营商业中介深度装配至公共教育体系，并导致财政资源逆向流动与[[School Autonomy\|学校自主权]]受制。
-> - **2025 — [[Social Topology|社会拓扑学]]流形与教育形式存续** [[Argument_Beech_2025_CE|Beech et al. (2025, p. 186)]] 梳理社会拓扑学对比较教育政策流动研究的拓展，承接[[Robert Cowen|考恩]]（[[Argument_Cowen_2009_CE|Cowen, 2009b, p. 315]]）“移动即变形”判断阐明政策在跨场地移动中维持核心特征并重塑空间的双重过程，同时提出明确界定“形式”核心属性及其保留机制的方法论要求。
+> - **2025 — [[Social Topology|社会拓扑学]]流形与教育形式存续** [[Argument_Beech_2025_CE|Beech et al. (2025, p. 186)]] 梳理社会拓扑学对比较教育政策流动研究的拓展，承接考恩（[[Argument_Cowen_2009_CE|Cowen, 2009b, p. 315]]）“移动即变形”判断阐明政策在跨场地移动中维持核心特征并重塑空间的双重过程，同时提出明确界定“形式”核心属性及其保留机制的方法论要求。
 
 ---
 
@@ -259,7 +264,7 @@ updated: 2026-12-09
 
 > [!critique] 外部批评
 > - **过度泛化与概念通胀** 部分批评指出，若将一切政策出台都归因于模糊的“流动”与“网络装配”，极易消解公共政策制定过程中各政党议员、一线教师工会与选民所付出的具体民主博弈努力，导致政治行动的能动性被结构性流动[[Discourse|话语]]所稀释。
-> - **拓扑政策流动研究对“形式”属性界定不足** [[Argument_Beech_2025_CE|Beech et al. (2025, p. 186)]] 指出，运用[[Social Topology|社会拓扑学]]研究政策流动的学者，仍有必要更明确地界定所考察教育“形式”的核心属性，以及这些属性如何在跨空间转化与形变中得以保留。
+> - **拓扑政策流动研究对“形式”属性界定不足** [[Argument_Beech_2025_CE|Beech et al. (2025, p. 186)]] 指出，运用[[Social Topology|社会拓扑学]]研究政策流动的学者，仍有必要更明确地界定所考察教育“形式”的核心属性，以及这些属性如何在跨空间转化与[[Shape-Shifting|形变]]中得以保留。
 
 > [!warning] 适用局限
 > 政策流动分析框架高度适用于具有明显跨国借鉴背景、公私混合资助、咨询公司深度介入及证据中介参与的[[Neoliberalism|新自由主义]]教育改革议题；当分析对象属于完全内生、高度受制于封闭传统宗教习俗或缺乏外部资本介入的微观地方教学规范变迁时，该框架的解释力较为有限。
@@ -294,7 +299,7 @@ updated: 2026-12-09
 > | [[Recontextualization]] | 概念 | 流动政策进入目标场域后遭遇地方政治阻力与文化框架时的转译重塑机制 |
 > | [[Social Topology]] | 理论 | 阐释政策在跨场地移动中如何守住核心属性同时发生形态变化并改写地方空间（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[Actor-Network Theory]] | 理论 | 为政策流动提供耐用无生命材料与远距离控制分析工具（[[Argument_Rowe_2022_IJER\|Rowe, 2022]]） |
-> | [[Network Ethnography]] | 方法 | 结合民族志追踪与社交网络测绘揭示政策流动中资本、人事与文本流向的核心方法 |
+> | [[Network Ethnography]] | 方法 | 结合[[Ethnography\|民族志]]追踪与社交网络测绘揭示政策流动中资本、人事与文本流向的核心方法 |
 > | [[Education Endowment Foundation]] | 事实 | 作为英美循证教育中介母版向澳大利亚等地跨国流动的核心机构（[[Argument_Rowe_2022_IJER\|Rowe, 2022]]） |
 > | [[Social Ventures Australia]] | 事实 | 澳大利亚风险慈善枢纽，依托四层控股网络装配证据经纪与政策流动（[[Argument_Rowe_2023_ECNUROE\|Rowe, 2023]]） |
 > | [[Stephen Ball]] | 人物 | 将批判政策流动与网络民族志系统引入全球教育治理研究的代表学者 |

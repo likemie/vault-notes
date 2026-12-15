@@ -12,7 +12,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 33
+fact_related_count: 35
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -56,6 +56,8 @@ related_facts:
   - "[[European Education Area]]"
   - "[[English Schools Foundation Hong Kong]]"
   - "[[European Semester]]"
+  - "[[Pact for Skills]]"
+  - "[[European Alliance for Apprenticeships]]"
   - "[[Europe 2020 Strategy]]"
   - "[[Youth Guarantee Scheme]]"
   - "[[Innovation Union]]"
@@ -67,7 +69,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-13
-updated: 2026-11-02
+updated: 2026-12-15
 ---
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-11-02
 > [!policy-design] 政策设计
 > - **政策目标** 消除欧洲技能错配与数字鸿沟，保障低技能成年人与失业人群的基本读写、计算与数字能力提升，建立跨国资格互认与微证书体系，提升欧洲产业整体竞争力。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 170–171)]]
 > - **适用对象** 成员国就业部门、职业教育与培训机构、大中小企业、工会与行业协会、非营利社会组织及成年劳动者。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 172–173)]]
-> - **政策工具** 技能提升保障路径（Upskilling Pathways）、欧洲技能公约（Pact for Skills）、技能情报平台（Skills Intelligence）、欧洲学徒联盟（EAfA）、微证书框架、欧洲社会基金（ESF+）以及欧洲学期国别建议（CSRs）。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 171–172)]]; [[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, p. 865)]]
+> - **政策工具** 技能提升保障路径（Upskilling Pathways）、[[Pact for Skills|欧洲技能公约]]（Pact for Skills）、技能情报平台（Skills Intelligence）、欧洲学徒联盟（[[European Alliance for Apprenticeships|EAfA]]）、微证书框架、欧洲社会基金（ESF+）以及欧洲学期国别建议（CSRs）。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 171–172)]]; [[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, p. 865)]]
 > - **约束机制** 借助欧盟条约第 148 条的就业监督权，将技能指标直接接入欧洲学期财政支出审查，并以 ESF+ 基金拨付条件构成物质激励与约束，形成超越传统教育软法的治理穿透力。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 858–859, 864–865)]]
 
 > [!citation-card] 欧盟理事会界定成人学习与[[Academic Attrition|早期离校]]目标

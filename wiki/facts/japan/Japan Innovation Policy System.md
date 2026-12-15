@@ -10,9 +10,9 @@ subtype: policy
 region: japan
 fact_region: "japan"
 fact_kind: "policy"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 12
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "日本内阁府 / [[Ministry of Education, Culture, Sports, Science and Technology|文部科学省]]"
 tags:
@@ -20,7 +20,10 @@ tags:
   - policy/innovation
   - theme/university-industry-collaboration
 related_concepts:
+  - "[[Mimesis]]"
   - "[[Areas of Knowledge]]"
+  - "[[Horizontal Coordination]]"
+  - "[[Open Innovation]]"
   - "[[Technology Transfer]]"
   - "[[Technology Transfer Office]]"
   - "[[Innovation Ecosystem]]"
@@ -37,18 +40,18 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-06-05
-updated: 2026-10-26
+updated: 2026-12-15
 ---
 
 > [!info] 背景
-> 20世纪80年代之前，日本科研发展主要采取技术模仿策略。随着创新能力提升，特别是美国实施对日技术出口限制后，日本加速推进自主创新体系建设。1998年国会通过《科学技术基本法》，正式将国家战略从"技术立国"调整为"科技创新立国"。
+> 20世纪80年代之前，日本科研发展主要采取技术[[Mimesis|模仿]]策略。随着创新能力提升，特别是美国实施对日技术出口限制后，日本加速推进自主创新体系建设。1998年国会通过《科学技术基本法》，正式将国家战略从"技术立国"调整为"科技创新立国"。
 
 ---
 
 > [!abstract] 科学技术基本计划
 > 基本计划以《科学技术基本法》为法律依据，采用"10年愿景、5年规划"制订模式。自1996年推出第一期以来，截至2023年已连续实施六期。2020年更名为《科学技术创新基本法》，将政策框架从自然科学扩展至人文社科与自然科学融合的综合[[Areas of Knowledge\|知识领域]]。
 >
-> 2024年"综合科学技术创新会议"成为日本最重要的科技政策审议机构，由首相亲自主持，每月召开一次，选聘7位社会人士担任委员，通过横向整合强化部门间协调，避免资源重复投入。
+> 2024年"综合科学技术创新会议"成为日本最重要的科技政策审议机构，由首相亲自主持，每月召开一次，选聘7位社会人士担任委员，通过[[Horizontal Coordination|横向整合]]强化部门间协调，避免资源重复投入。
 
 ---
 
@@ -60,7 +63,7 @@ updated: 2026-10-26
 ---
 
 > [!info] 税收与金融支持
-> - **税收减免** 2017年将企业研发税收抵免从12%提升至20%或30%，鼓励企业开展开放式创新研发
+> - **税收减免** 2017年将企业研发税收抵免从12%提升至20%或30%，鼓励企业开展[[Open Innovation|开放式创新]]研发
 > - **专项贷款** 日本开发银行设立"产业技术开发促进机构"，投入80亿日元为企业联合研发提供90%经费支持
 > - **无息贷款** 多家银行向从事尖端技术研究的科研人员提供有条件无息贷款
 > - **国家主导项目** 对于重大高风险项目，政府纳入国家主导项目提供资金和资源支持

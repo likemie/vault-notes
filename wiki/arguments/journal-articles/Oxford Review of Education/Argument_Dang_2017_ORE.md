@@ -26,6 +26,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Constructivist Paradigm]]"
   - "[[Networked Regionalism]]"
+  - "[[Area Studies]]"
   - "[[The Strength of Weak Ties]]"
   - "[[Mosaic Harmonisation]]"
   - "[[Normative Power Europe]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Grandes Ecoles]]"
   - "[[Lifelong Learning]]"
   - "[[Student Mobility]]"
+  - "[[Educational Space]]"
   - "[[State Educational Sovereignty]]"
   - "[[Network Governance]]"
   - "[[Virtual University]]"
@@ -47,6 +49,7 @@ related_theories:
   - "[[Comparative Regionalism]]"
   - "[[Network Society]]"
   - "[[Human Capital Theory]]"
+  - "[[Actor-Centred Institutionalism]]"
 related_methods:
   - "[[In-depth Interview]]"
   - "[[Process Tracing]]"
@@ -72,6 +75,7 @@ related_facts:
   - "[[European Qualifications Framework]]"
   - "[[1997 Asian Financial Crisis]]"
   - "[[Bologna Process]]"
+  - "[[European Education]]"
   - "[[European University Association]]"
 related_arguments: []
 sources:
@@ -79,17 +83,17 @@ sources:
 part_of:
 status: completed
 created: 2026-11-19
-updated: 2026-11-20
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Dang_2017_ORE"
 argument_key: "Argument_Dang_2017_ORE"
 argument_display_title: "Regionalising higher education for repositioning Southeast Asia"
 argument_kind: "journal-article"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 53
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Oxford Review of Education"
 book_title: ""
 publication_place: ""
@@ -115,7 +119,7 @@ issuing_organization: ""
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |----------|----------|
-> | **[[Comparative Regionalism\|比较区域主义]]**<br>[[Comparative Regionalism]] | 突破欧洲中心主义的超国家整合模板，比较欧洲硬性规制趋同与东南亚柔性网络模式的治理哲学差异，确立非西方区域研究的自主性（Acharya, 2012a; Yeo, 2010）。 |
+> | **[[Comparative Regionalism\|比较区域主义]]**<br>[[Comparative Regionalism]] | 突破欧洲中心主义的超国家整合模板，比较欧洲硬性规制趋同与东南亚柔性网络模式的治理哲学差异，确立非西方[[Area Studies\|区域研究]]的自主性（Acharya, 2012a; Yeo, 2010）。 |
 > | **[[Regionness\|区域度]]**<br>[[Regionness]] | 赫特内与瑟德鲍姆提出的五级区域度演进模型，阐释东南亚如何从被动承受外部经贸冲击的“自在区域”转变为拥有战略自觉与自决主体性的“自为区域”（Hettne & Söderbaum, 2000; Hettne, 2005）。 |
 > | **[[The Strength of Weak Ties\|弱连接优势]]**<br>[[The Strength of Weak Ties]] | 格兰诺维特在[[Network Society\|网络社会]]学中提出的命题，解释多元异质的非西方区域如何在缺乏常设超国家行政总署的情境下依托横向松散网络降低主权防备、培育战略互信（Granovetter, 1973; Yeo, 2010）。 |
 > | **[[Mosaic Harmonisation\|马赛克式协调]]**<br>[[Mosaic Harmonisation]] | 黑田一雄提出的比较高教一体化概念，与欧洲熔炉式趋同对照，阐明东盟如何在保护成员国教育主权的前提下依托转换接口实现求同存异与交响协奏（Kuroda, 2009）。 |
@@ -171,7 +175,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　东盟靠自愿协商建成了包容多样性的内部高教合作空间
-> 东南亚各国依托非正式常态化协商，将协调界定为包容多样性的自愿合作。在缺乏超国家行政实体的客观条件下，东盟通过多轨松散的组织网络推进务实对接，成功构建起允许多样体制共存的内部高等教育空间（Acharya, 2001; Yeo, 2010）。
+> 东南亚各国依托非正式常态化协商，将协调界定为包容多样性的自愿合作。在缺乏超国家行政实体的客观条件下，东盟通过多轨松散的组织网络推进务实对接，成功构建起允许多样体制共存的内部高等[[Educational Space|教育空间]]（Acharya, 2001; Yeo, 2010）。
 
 > [!sub-claim] 1. 东南亚将协调理解为和而不同的乐团合奏，强调尊重各国体制差异
 
@@ -208,7 +212,7 @@ issuing_organization: ""
 > [!feature] 自愿协调机制的务实技术工程支撑
 > - **学生流动网络（[[AIMS Programme|AIMS]]）** 在自愿互惠基础上连接 7 个成员国的 60 余所骨干大学，推行灵活学分转移，规避了刚性学制限制。
 > - **本土质量保障（AQAN）** 协同东盟大学联盟质量保障网络（ASEAN University Network-Quality Assurance, AUN-QA）制定切合本土实情的质保指南，以同行评审代替超国家行政督导。
-> - **学术评价自主（ACI）** 创设东盟引文索引，填补东南亚本土科研成果长期被国际商业核心数据库边缘化的空白，建立区域学术评价话语权。
+> - **学术评价自主（[[Actor-Centred Institutionalism|ACI]]）** 创设东盟引文索引，填补东南亚本土科研成果长期被国际商业核心数据库边缘化的空白，建立区域学术评价话语权。
 
 > [!sub-claim] 3. 成员国发展差距过大导致协商缓慢，落后国与领先国在会场双双沉默
 
@@ -288,7 +292,7 @@ issuing_organization: ""
 > “启动 SHARE 项目时，欧洲伙伴必须认真倾听我们的声音。我们绝不盲目照搬博洛尼亚模式，我们只吸收符合本土需要的实践……分享绝不能是单方面的，必须建立双向机制让欧盟也能向东盟学习，东盟在许多领域完全有值得欧洲借鉴的好做法。”（东盟秘书处官员论 1000 万欧元欧盟支持东盟高等教育项目）
 
 > [!case] 欧洲专家的制度反思与涉嫌越界插手的争议
-> 欧洲教育专家在跨大洲研讨中坦率反思了欧洲自身政策工具的现实境遇：在欧洲本土，普通学生和雇主在求职招聘中很少把 EQF 当作过硬凭证。因此，欧洲专家渴望借道 [[ASEAN Qualifications Reference Framework|AQRF]] 的比对协作，以发展中地区的试验田来反观欧洲本土工具的实效。与此同时，由于东盟框架本由澳大利亚与新西兰出资协助开发，欧洲 SHARE 项目的贸然插手引来了欧洲人插手他人势力范围的争议与质疑，迫使欧洲在亚洲同行面前放下优越心态，转入平等的务实技术对齐（Gilson, 2005）。
+> [[European Education|欧洲教育]]专家在跨大洲研讨中坦率反思了欧洲自身政策工具的现实境遇：在欧洲本土，普通学生和雇主在求职招聘中很少把 EQF 当作过硬凭证。因此，欧洲专家渴望借道 [[ASEAN Qualifications Reference Framework|AQRF]] 的比对协作，以发展中地区的试验田来反观欧洲本土工具的实效。与此同时，由于东盟框架本由澳大利亚与新西兰出资协助开发，欧洲 SHARE 项目的贸然插手引来了欧洲人插手他人势力范围的争议与质疑，迫使欧洲在亚洲同行面前放下优越心态，转入平等的务实技术对齐（Gilson, 2005）。
 
 > [!quad-grid] 亚欧教育区（ASEM Education Area）四大常设优先支柱
 > - **质量保障与资历认证**

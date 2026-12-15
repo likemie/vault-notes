@@ -9,10 +9,10 @@ aliases:
 summary: "指父母双方均未接受过高等教育的大学生群体，在高等教育社会分层中常作为家庭文化资本匮乏与制度熟悉度断裂的核心操作化指标，在精英大学中面临多维弱势累积。"
 type: concept
 domain: "higher-education"
-related_count: 46
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 52
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - higher-education
   - social-stratification
@@ -24,15 +24,20 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Operationalization]]"
   - "[[Extracurricular Activities]]"
+  - "[[Cultural Dissonance]]"
   - "[[Adjustment to College]]"
   - "[[Xiaozhen Zuotijia]]"
   - "[[Goal-Controlled Mode]]"
+  - "[[Alienation]]"
   - "[[Cultural Disembedding]]"
   - "[[Enculturation]]"
   - "[[Intuition-Dependent Mode]]"
   - "[[The Sublime]]"
   - "[[Study Abroad]]"
   - "[[Habitus]]"
+  - "[[Cultural Mismatch]]"
+  - "[[Cultural Barrier]]"
+  - "[[Cultural Disorientation]]"
   - "[[Academic Achievement]]"
   - "[[Deficit Model of Science Communication]]"
   - "[[Reflexivity]]"
@@ -45,6 +50,7 @@ related_concepts:
   - "[[Student Engagement]]"
   - "[[Lost Mode]]"
   - "[[Value Conformist Mode]]"
+  - "[[Discourse]]"
 related_theories:
   - "[[Cumulative Inequality Theory]]"
   - "[[Path Dependence]]"
@@ -74,13 +80,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: "2026-11-17"
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] First-Generation College Student
-> 第一代大学生（First-Generation College Student）指父母双方均未接受过高等教育而成为家庭中首位考入大学的学生群体。在高等教育社会学与分层研究中，这一[[Construct|构念]]常被作为衡量学生家庭[[Cultural Capital|文化资本]]存量与制度熟悉度的核心[[Operationalization|操作化]]指标。第一代大学生进入高等学府后，往往在学术规范适应、师生网络互动、[[Extracurricular Activities|课外活动]]参与以及毕业出路选择中面临更为隐蔽的阶层障碍与文化失调。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(郑雅君, 2023, pp. 49–51)]]
+> 第一代大学生（First-Generation College Student）指父母双方均未接受过高等教育而成为家庭中首位考入大学的学生群体。在高等教育社会学与分层研究中，这一[[Construct|构念]]常被作为衡量学生家庭[[Cultural Capital|文化资本]]存量与制度熟悉度的核心[[Operationalization|操作化]]指标。第一代大学生进入高等学府后，往往在学术规范适应、师生网络互动、[[Extracurricular Activities|课外活动]]参与以及毕业出路选择中面临更为隐蔽的阶层障碍与[[Cultural Dissonance|文化失调]]。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(郑雅君, 2023, pp. 49–51)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指代家庭中第一代接受正规高等教育的青年群体，表征家庭教育背景与制度化文化资本的代际传递断裂。
@@ -111,7 +117,7 @@ updated: 2026-12-07
 > [!feature] 核心要素
 > - **双亲学历基准** 界定标准严格锚定于父母双方均无大专或大学本科以上学历。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(郑雅君, 2023, p. 50)]]
 > - **多维劣势交叠** 常与农村户籍、中西部欠发达地区以及家庭低收入特征呈现马太效应式的复合交织。
-> - **师生互动疏离** 在校期间课外主动寻求教师指导的频率偏低，对大学学术共同体缺乏自然的归属感。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(郑雅君, 2023, p. 41)]]
+> - **师生互动[[Alienation|疏离]]** 在校期间课外主动寻求教师指导的频率偏低，对大学学术共同体缺乏自然的归属感。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(郑雅君, 2023, p. 41)]]
 > - **信息传递脱节** 在考研[[Recommendation-Based Graduate Admission System|保研]]流程、名企招聘渠道和海外深造申报方面高度依赖校园公开信息，缺乏非正式经验传递。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(郑雅君, 2023, pp. 49–51)]]
 
 > [!logic-map]- 第一代大学生的多维劣势累积机制
@@ -169,11 +175,11 @@ updated: 2026-12-07
 
 ---
 
-> [!concept-proposition] 命题四｜文化错配与二重文化障碍阻隔第一代大学生的长程生涯发展
+> [!concept-proposition] 命题四｜[[Cultural Mismatch|文化错配]]与二重[[Cultural Barrier|文化障碍]]阻隔第一代大学生的长程生涯发展
 > **文化错配与二重文化障碍** 探讨第一代大学生原生家庭的互依型文化与大学倡导的独立型规范的制度性冲突，以及由此引发的表层脱嵌与深层迷失。
 
 > [!claim] Stephens et al.; [[Argument_Zheng_2023_ShanghaiSanlian_Ch06|Zheng, Y.]]
-> **独立型规范错配与二重文化障碍生成** 斯蒂芬斯等（Stephens et al., 2012）指出，顶尖大学普遍推崇独立探索、自主质疑与追求个人表达的“独立型规范”，这与第一代大学生自幼内化的重视家庭反哺、群体协作与遵守指令的“互依型规范”产生剧烈碰撞，构成文化错配。郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch06|2023, 第六章, pp. 361–366]]）进一步拓展指出，这种文化错配在一流名校中具象化为二重文化障碍：表层表现为大都市生活常识盲区与社交语码故障的“文化脱嵌”；深层体现为新旧自我认同撕裂、发展目标失焦与自保性勤奋的“文化迷失”，最终导致弱势第一代学子在长程生涯竞争中陷入被动。
+> **独立型规范错配与二重文化障碍生成** 斯蒂芬斯等（Stephens et al., 2012）指出，顶尖大学普遍推崇独立探索、自主质疑与追求个人表达的“独立型规范”，这与第一代大学生自幼内化的重视家庭反哺、群体协作与遵守指令的“互依型规范”产生剧烈碰撞，构成文化错配。郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch06|2023, 第六章, pp. 361–366]]）进一步拓展指出，这种文化错配在一流名校中具象化为二重文化障碍：表层表现为大都市生活常识盲区与社交语码故障的“文化脱嵌”；深层体现为新旧自我认同撕裂、发展目标失焦与自保性勤奋的“[[Cultural Disorientation|文化迷失]]”，最终导致弱势第一代学子在长程生涯竞争中陷入被动。
 
 ---
 
@@ -236,7 +242,7 @@ updated: 2026-12-07
 > | [[Student Engagement]] | 概念 | 第一代大学生的投入常局限于单一课本学业，缺乏明确的生涯方向性组织。 |
 > | [[Xiaozhen Zuotijia]] | 概念 | 第一代大学生中来自县域熟人社会、受制于高压应试模式的典型亚群体。 |
 > | [[Lost Mode]] | 概念 | 迷失无从模式，第一代大学生因文化工具匮乏与多重图式抵消所致的被动出路类型。 |
-> | [[Value Conformist Mode]] | 概念 | 价值归顺模式，第一代大学生通过内化学校德育话语、借助体制赞助实现向上流动的出路类型。 |
+> | [[Value Conformist Mode]] | 概念 | 价值归顺模式，第一代大学生通过内化学校德育[[Discourse\|话语]]、借助体制赞助实现向上流动的出路类型。 |
 > | [[College Process Model]] | 理论 | 第一代大学生身份是大学过程[[Analytic Framework\|分析框架]]中界定背景劣势与检验模式分化的核心指标。 |
 > | [[Yajun Zheng]] | 人物 | 在中国顶尖高校中深入追踪第一代大学生求学经历与出路分化机制的学者。 |
 

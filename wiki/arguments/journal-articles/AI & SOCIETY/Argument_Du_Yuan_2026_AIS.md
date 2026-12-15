@@ -42,6 +42,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Epistemic Stances]]"
   - "[[Reflexivity]]"
+  - "[[Student Self-Assessment]]"
   - "[[Reliability]]"
   - "[[Brainstorming]]"
   - "[[Primary and Secondary Documents]]"
@@ -107,14 +108,14 @@ sources:
 part_of:
 status: draft
 created: 2026-09-21
-updated: 2026-12-12
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Du_Yuan_2026_AIS"
 argument_key: "Argument_Du_Yuan_2026_AIS"
 argument_display_title: "Epistemic dependence in AI-mediated learning"
 argument_kind: "journal-article"
-argument_related_count: 77
+argument_related_count: 78
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -180,7 +181,7 @@ issuing_organization: ""
 > | **能动性与协同主体性**<br>([[Argument_Wu_2025_ER\|Wu et al., 2025]]; Yan et al., 2025; Samuel, 2026) | 适应性[[Epistemic Stances\|认识立场]]、认识主体性的实证模式，以及[[Reflexivity\|反思性]]人机协同主体性或认识主权 | 明确提炼六维诊断标准与发展性检验指标，判定跨任务与跨制度情境下的关系性参与是否得以完整保留 |
 > | **过度依赖与系统脆弱性**<br>(Zhai et al., 2024; Rustambekov et al., 2025) | 对对话系统过度依赖带来的认知后果，以及整合人工智能教育系统中的认识脆弱性 | 严格区分使用频率与认识依赖，平衡审视潜在危害与生产性依赖，审慎检验跨领域迁移证据 |
 > | **规范性门槛理论**<br>(Pietarinen & Shi, 2026) | 可质疑性、发展完整性与价值保留作为防范人工智能操纵与欺骗的规范约束 | 将规范阈值紧密锚定至由机制到后果的社会技术路径、可恢复性、迁移能力与分布式机构责任 |
-> | **成长性认识不正义**<br>([[Argument_Smith_2026_SPE\|Smith, 2026]]) | 生成式人工智能限制知识、实践或学生准确自我评价时引发的独特教育侵害 | 将成长性侵害与知识多样性、学习者身份建构以及供应商、高校与教师间的责任分配深度整合 |
+> | **成长性认识不正义**<br>([[Argument_Smith_2026_SPE\|Smith, 2026]]) | 生成式人工智能限制知识、实践或学生准确[[Student Self-Assessment\|自我评价]]时引发的独特教育侵害 | 将成长性侵害与知识多样性、学习者身份建构以及供应商、高校与教师间的责任分配深度整合 |
 > | **本研究批判整合性综述**<br>（本研究综述） | 人工智能中介学习作为认识论关系的批判整合综述 | 系统贡献生产性依赖与有害依赖的划界标准、四条社会技术路径模型，以及涵盖正义与责任的关系性认识主体性框架 |
 
 ---

@@ -30,32 +30,29 @@ related_concepts:
   - "[[Proximal and Distal Effects]]"
   - "[[Heterogeneity]]"
   - "[[Educational Evidence Clearinghouses]]"
-  - "[[Document]]"
   - "[[Publication Bias]]"
+  - "[[Document]]"
   - "[[Research Question]]"
   - "[[Variable]]"
-  - "[[Alienation]]"
   - "[[Whole Language]]"
   - "[[Unit of Analysis]]"
   - "[[Academic Achievement]]"
   - "[[Metacognition]]"
   - "[[Individualised Instruction]]"
-  - "[[Learning Strategies]]"
   - "[[Zone of Desired Effects]]"
   - "[[Internal Validity]]"
   - "[[Scaling Up]]"
   - "[[Homework]]"
-  - "[[Sage]]"
   - "[[Reliability]]"
   - "[[Evidence Standards]]"
   - "[[Ecological Validity]]"
   - "[[Aspiration Interventions]]"
+  - "[[Super-realisation Bias]]"
+  - "[[Regression to the Mean]]"
   - "[[Scale of Measurement]]"
   - "[[Achievement and Aptitude Tests]]"
-  - "[[Super-realisation Bias]]"
   - "[[Fade-out Effect]]"
   - "[[Developer-Made Measures]]"
-  - "[[Regression to the Mean]]"
   - "[[Self-Regulated Learning]]"
   - "[[Oral Language Interventions]]"
   - "[[Cooperative Learning]]"
@@ -65,7 +62,6 @@ related_concepts:
   - "[[Small Group Tuition]]"
   - "[[Summer School]]"
   - "[[Implementation Fidelity]]"
-  - "[[Champ]]"
   - "[[Self-Efficacy]]"
   - "[[Student Attitude]]"
 related_theories: []
@@ -76,7 +72,6 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Meta-meta-analysis]]"
-  - "[[Thematic Synthesis]]"
   - "[[Sample Size Determination]]"
   - "[[Statistical Significance]]"
   - "[[Cost-Effectiveness Analysis]]"
@@ -106,11 +101,9 @@ related_facts:
   - "[[What Works Clearinghouse]]"
   - "[[Pupil Premium]]"
   - "[[Early Years Toolkit]]"
-  - "[[Best Evidence Synthesis]]"
   - "[[American Educational Research Association]]"
   - "[[Education Resources Information Center]]"
   - "[[Google Scholar]]"
-  - "[[Achieve]]"
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Slavin_2002_ER]]"
@@ -118,16 +111,16 @@ sources:
   - "[[sources/Higgins_2016_IJRME/Higgins_2016_IJRME|Higgins_2016_IJRME]]"
 status: active
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Higgins_2016_IJRME"
 argument_key: "Argument_Higgins_2016_IJRME"
 argument_display_title: "Communicating comparative findings from meta-analysis in educational research: Some examples and suggestions"
 argument_kind: "journal-article"
-argument_related_count: 86
-argument_related_level: 8
-argument_related_stars: "💎💎⭐⭐"
+argument_related_count: 79
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "International Journal of Research & Method in Education"
 book_title: ""
@@ -154,11 +147,11 @@ issuing_organization: ""
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |----------|----------|
-> | **比较性元分析与伞状综述**<br>[[Meta-meta-analysis]] / [[Umbrella Review]] | 在共同人群与结果测量基准下横向比较多个元分析，区分元分析过程研究与实[[Thematic Synthesis\|质性主题综合]]，为缺乏直接头对头试验的策略提供相对成效基准。 |
+> | **比较性元分析与伞状综述**<br>[[Meta-meta-analysis]] / [[Umbrella Review]] | 在共同人群与结果测量基准下横向比较多个元分析，区分元分析过程研究与实质性主题综合，为缺乏直接头对头试验的策略提供相对成效基准。 |
 > | **反事实与外部效度视角**<br>[[Counterfactual]] / [[External Validity]] | 强调历史效应量取决于干预相较于当时常规教学的对照基线及特定实例化条件，把综合结论界定为概率性的有效过什么经验，回应比斯塔的认识论与实践质疑。 |
 > | **效应量与月度进步折算**<br>[[Effect Size]] / [[Months of Progress]] | 以标准化均值差（Standardized Mean Difference，SMD）摆脱[[Sample Size Determination\|样本量]]对[[Statistical Significance\|显著性检验]]的干扰，并基于低龄学习者保守基准换算为学年额外学习月数以降低沟通门槛。 |
-> | **[[Proximal and Distal Effects|近端与远端教学效应]]框架**<br>Proximal and Distal Effects | 参照[[Tina Seidel\|蒂娜·赛德尔]]（Tina Seidel）与[[Richard J. Shavelson\|理查德·沙维尔森]]（Richard J. Shavelson）对教学有效性研究的区分，解释直接改善师生互动的近端策略为何持续高于结构性远端策略。 |
-> | **[[Cost-Effectiveness Analysis|成本效益]]与投资持续期分析**<br>Cost-Effectiveness & Duration | 按 25 人标准班级的年度额外支出与投资存续年限综合评估，说明廉价易行的低效应策略在真实预算约束下可能优于高昂投入。 |
+> | **[[Proximal and Distal Effects\|近端与远端教学效应]]框架**<br>Proximal and Distal Effects | 参照[[Tina Seidel\|蒂娜·赛德尔]]（Tina Seidel）与[[Richard J. Shavelson\|理查德·沙维尔森]]（Richard J. Shavelson）对教学有效性研究的区分，解释直接改善师生互动的近端策略为何持续高于结构性远端策略。 |
+> | **[[Cost-Effectiveness Analysis\|成本效益]]与投资持续期分析**<br>Cost-Effectiveness & Duration | 按 25 人标准班级的年度额外支出与投资存续年限综合评估，说明廉价易行的低效应策略在真实预算约束下可能优于高昂投入。 |
 
 > [!warrant]- 理论如何支撑论证
 > 论证先确立一阶元分析合并小样本研究、揭示[[Heterogeneity|异质性]]的累积价值及四重方法边界，再借助伞状综述与反事实视角界定跨元分析比较的证据地位。随后以工具包的检索加权、五级挂锁、保守月度折算、近端与远端效应格局及 25 人班成本估算为依托，说明比较性综合如何在易懂性、准确性与适用性之间取得平衡，最终落脚于教师专业判断与校本评估责任。
@@ -175,7 +168,7 @@ issuing_organization: ""
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |----------|------|
-> | **工具包演进规模** | 2011 年初版学生津贴（[[Pupil Premium]]）工具包含 7 类策略；截至 2016 年扩展至 34 项学校学业提升主题，配套[[Early Years Toolkit|早期教育工具包]]（Early Years Toolkit）覆盖 12 项主题。 |
+> | **工具包演进规模** | 2011 年初版学生津贴（[[Pupil Premium]]）工具包含 7 类策略；截至 2016 年扩展至 34 项学校学业提升主题，配套[[Early Years Toolkit\|早期教育工具包]]（Early Years Toolkit）覆盖 12 项主题。 |
 > | **检索渠道与数据库** | 覆盖 Web of Knowledge、FirstSearch、JSTOR、教育资源信息中心（Education Resources Information Center，ERIC）、Google Scholar 与 ProQuest Dissertations；手工检索 *Review of Educational Research* 与 *Education Research Review*；全文检索 Elsevier、Sage、Wiley-Blackwell 平台；回溯既有二阶综合的参考文献（Sipe & Curlette, 1997; Marzano, 1998; Hattie, 2008）。 |
 > | **实证采纳与回填试验** | 英国国家审计署（National Audit Office，NAO）统计英格兰 64% 的学校查阅工具包（NAO, 2015）；2011 至 2015 年间 EEF 在英格兰委托开展 115 项新实验试验，涉及超过 75 万名学生，用于回填工具包检验预测效力（EEF, 2014）。 |
 
@@ -195,13 +188,13 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　元分析能汇总小样本证据，但四类偏差限制了直接推论
-> 教育研究规模庞大且高度多样，综合方法涵盖叙述综述、[[Systematic Review|系统综述]]、[[Best Evidence Synthesis|最佳证据综合]]与实在论路径。元分析由[[Gene Glass|吉恩·格拉斯]]（Gene V. Glass）在[[American Educational Research Association|美国教育研究学会]]年会正式提出（Glass, 1976），经近 40 年发展已在心理学与医学界打下稳固基础，截至 2015 年 3 月仅 [[Education Resources Information Center|ERIC]] 数据库自 1996 年起使用或讨论元分析的[[Document|文献]]便超过 4,000 篇（Gough et al., 2012）。它的核心价值在于合并相似研究估计量、克服小样本局限并探索调节因素，但概念边界、实施过程、[[Publication Bias|发表偏倚]]与聚类嵌套四重限制决定了综合结果必须审慎解读。
+> 教育研究规模庞大且高度多样，综合方法涵盖叙述综述、[[Systematic Review|系统综述]]、最佳证据综合与实在论路径。元分析由[[Gene Glass|吉恩·格拉斯]]（Gene V. Glass）在[[American Educational Research Association|美国教育研究学会]]年会正式提出（Glass, 1976），经近 40 年发展已在心理学与医学界打下稳固基础，截至 2015 年 3 月仅 [[Education Resources Information Center|ERIC]] 数据库自 1996 年起使用或讨论元分析的文献便超过 4,000 篇（Gough et al., 2012）。它的核心价值在于合并相似研究估计量、克服小样本局限并探索调节因素，但概念边界、实施过程、[[Publication Bias|发表偏倚]]与聚类嵌套四重限制决定了综合结果必须审慎解读。
 
 > [!sub-claim] 1. 合并小样本效应可避免只数显著结果的误判
 
 > [!strength] 元分析相较于传统综述的三项核心优势
 > - **跨研究合并估计量** 将相似研究合并为总体合并效应估计量（pooled estimate of effect）（Borenstein et al., 2009），既适用于相关研究汇总（如 Voyer & Voyer, 2014 对学业成绩性别差异的综合），也适用于干预成效评估（如 Torgerson et al., 2006 对自然拼读促进阅读的综合）。
-> - **透明可重复的统计规则与调节分析** 传统综述容易被海量文献淹没，元分析则提供了一套透明、可重复的统计规则（Chan & Arvey, 2012; Aguinis et al., 2011），能识别研究间变异是否超出抽样预期，并通过调节分析检验学习时长、教师培训支持或特定资源对具体效应的影响。
+> - **透明可重复的统计规则与调节分析** 传统综述容易被海量[[Document|文献]]淹没，元分析则提供了一套透明、可重复的统计规则（Chan & Arvey, 2012; Aguinis et al., 2011），能识别研究间变异是否超出抽样预期，并通过调节分析检验学习时长、教师培训支持或特定资源对具体效应的影响。
 > - **摆脱小样本[[Vote Counting|显著性计票]]误导** 教育研究普遍面临大样本抽样困难，单靠统计显著研究的数量来下判断会严重扭曲领域认知，合并估计量则能呈现整体模式（Gorard, 2014）。
 
 > [!case] 志愿辅导元分析案例：小样本显著性计票为何会误判领域证据（Ritter et al., 2009）
@@ -213,7 +206,7 @@ issuing_organization: ""
 
 > [!feature] 一阶元分析的四项核心方法学局限
 > - **概念与问题等值性前提** 跨研究合并默认不同评估对干预的定义与操作具有等值性，核心难点在于概念一致性（Lipsey & Wilson, 1993）。比较性元分析须在早期即清晰界定[[Research Question|研究问题]]与纳入标准，事前逐一审查各研究的方法、研究问题与术语，以提升数据均一性与可比性。
-> - **平均效应遮蔽实施与校际变异** 过度凸显平均效应容易模糊引起成效波动的关键[[Variable|变量]]。项目从创建到交付各阶段的实施过程会直接左右结果（Lendrum & Humphrey, 2012），深入剖析实施环节方能理解并复制背后的因果机制（Cartwright & Hardie, 2012）；同时须关注学校层面效应对学生产出的差[[Alienation|异化]]影响（Sellström & Bremberg, 2006）。
+> - **平均效应遮蔽实施与校际变异** 过度凸显平均效应容易模糊引起成效波动的关键[[Variable|变量]]。项目从创建到交付各阶段的实施过程会直接左右结果（Lendrum & Humphrey, 2012），深入剖析实施环节方能理解并复制背后的因果机制（Cartwright & Hardie, 2012）；同时须关注学校层面效应对学生产出的差异化影响（Sellström & Bremberg, 2006）。
 > - **发表偏倚与文件抽屉问题** 研究能否发表若取决于结果是否统计显著，或学界普遍偏好正向发现，零效应与负效应研究就会被系统搁置（Scargle, 1999），导致元分析高估真实效应。Polanin et al. (2016) 估计教育与心理学元分析中已发表与未发表研究间的典型发表偏倚高达 0.18（95% 置信区间 0.10–0.25）。
 > - **学校嵌套与聚类结构忽略** 学生自然嵌套于班级与学校之中，班级与学校环境均会影响干预成效（Raudenbush, 1997; Campbell et al., 2012; Sellström & Bremberg, 2006）；若统计模型未纳入聚类变异，干预效应将被系统性高估（Hedges & Olkin, 2014）。
 
@@ -243,7 +236,7 @@ issuing_organization: ""
 > [!case] 工具包的分析粒度与跨主题基准案例
 > - **宽泛策略 vs 单一软件方案** 针对数字技术对学龄儿童[[Academic Achievement|学业成绩]]的影响，工具包汇总多篇高质量数字技术元分析，比较其结果并计算总体效应，关注宽泛教育策略在测验学业成绩上的整体表现，不去评价特定商业软件（如 Nunnery et al., 2006 评估的阅读软件 Accelerated Reader）。
 > - **化解叙述综述的选型僵局** 若一位一线教师同时面对两篇叙述综述，一篇主张家长参与有效、另一篇主张数字技术有效，且两者均援引了提升阅读理解的统计显著研究，缺少统一基准便无从抉择何者潜在收益更大。
-> - **跨领域与跨学科的一致性模式** 若[[Metacognition|元认知]]干预系列元分析的效应量普遍落在 0.6 至 0.8，而[[Individualised Instruction|个别化教学]]系列元分析普遍落在 −0.1 至 0.2，即便缺乏直接对照研究，这一显著落差仍具说服力地提示学校优先探索元[[Learning Strategies|认知策略]]。在研究设计、学龄样本、校内干预与标准化／课程测验足够相似的前提下，跨学科比较还能识别在阅读理解与科学学习中均表现优异的策略（如交互式提问，Dignath & Büttner, 2008）以及在两领域均收效甚微的策略（如个别化教学，Bangert et al., 1983; Willett et al., 1983）。
+> - **跨领域与跨学科的一致性模式** 若[[Metacognition|元认知]]干预系列元分析的效应量普遍落在 0.6 至 0.8，而[[Individualised Instruction|个别化教学]]系列元分析普遍落在 −0.1 至 0.2，即便缺乏直接对照研究，这一显著落差仍具说服力地提示学校优先探索元认知策略。在研究设计、学龄样本、校内干预与标准化／课程测验足够相似的前提下，跨学科比较还能识别在阅读理解与科学学习中均表现优异的策略（如交互式提问，Dignath & Büttner, 2008）以及在两领域均收效甚微的策略（如个别化教学，Bangert et al., 1983; Willett et al., 1983）。
 
 > [!sub-claim] 2. 历史证据只反映过去有效，落地须对照本校常规做法
 
@@ -299,7 +292,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 统一筛选加权并标明挂锁等级，比直接剔除弱证据更有参考价值
 
 > [!proc] 工具包主题综合的四步标准化操作规程
-> 1. **多网关与手工系统检索** 在既有 ESRC 元分析数据库基础上，围绕各主题反复检索含定量数据的系统综述（报告效应量但未合并）与元分析（合并估计总体效应），覆盖 Web of Knowledge、FirstSearch、JSTOR、ERIC、[[Google Scholar]] 与 ProQuest Dissertations，手工翻检 *Review of Educational Research* 与 *Education Research Review*，在 Elsevier、[[Sage]]、Wiley-Blackwell 平台全文检索，并追踪既有二阶综合的参考文献（Sipe & Curlette, 1997; Marzano, 1998; Hattie, 2008）；全程留存各主题检索策略与命中记录，同时参阅检索中发现的其他文献补充情境信息。
+> 1. **多网关与手工系统检索** 在既有 ESRC 元分析数据库基础上，围绕各主题反复检索含定量数据的系统综述（报告效应量但未合并）与元分析（合并估计总体效应），覆盖 Web of Knowledge、FirstSearch、JSTOR、ERIC、[[Google Scholar]] 与 ProQuest Dissertations，手工翻检 *Review of Educational Research* 与 *Education Research Review*，在 Elsevier、Sage、Wiley-Blackwell 平台全文检索，并追踪既有二阶综合的参考文献（Sipe & Curlette, 1997; Marzano, 1998; Hattie, 2008）；全程留存各主题检索策略与命中记录，同时参阅检索中发现的其他文献补充情境信息。
 > 2. **六维标准化纳入筛选** 依据统一筛选框架核查六个维度：研究类型（定量元分析优先，次之单项[[Randomised Controlled Trials|随机对照试验]]与相关研究）、结果类型（学业与学校成绩，重点关注阅读与数学）、研究设计（实验、准实验、[[Regression Discontinuity Design|断点回归]]）、样本（4–18 岁学龄儿童）、数据条件（具备可计算或已报告效应量并能汇总平均效应量、换算月度进展及成本等级）以及具体项目筛选标准。
 > 3. **数据提取与标准误平方倒数加权** 提取各纳入研究的合并效应量、标准误、效应量类型（Hedges' $g$、Cohen's $d$ 或 Glass' $\Delta$）、置信区间、纳入研究数、调节分析及发表偏倚探讨；数据齐备且适宜时按各元分析方差倒数（即标准误平方的倒数）计算加权均值（Borenstein et al., 2009）；数据不足时基于现有均值、中位数并结合最适用估计（如对弱势学生的影响或最严谨元分析）作出综合判断。
 > 4. **证据缺口降级估计与五级挂锁评级** 若某主题缺乏教育干预元分析，依次依据相关研究、大规模研究或单项研究给出宽泛效应估计，并借助 1 至 5 把挂锁清晰标示该主题的证据广度、方法质量与[[Reliability|可靠性]]（[[EEF Padlock Security Rating]]）。
@@ -316,7 +309,7 @@ issuing_organization: ""
 > | **4 把锁** | Extensive（广泛） | 3 项及以上主要在学校开展的控制良好实验的元分析，采用学生学业成绩数据并对已识别异质性原因有所探讨。 |
 > | **5 把锁** | Very Extensive（极广泛） | 来自至少 5 项稳健且较新的高质量元分析的一致证据，多数纳入研究具备良好[[Ecological Validity\|生态效度]]，结果测量包含课程测量或学校学科标准化测验。 |
 
-> [!case] 志向干预案例与美英证据呈现策略对照：为何不应因缺乏随机对照试验而保持沉默
+> [!case] [[Aspiration Interventions|志向干预]]案例与美英证据呈现策略对照：为何不应因缺乏随机对照试验而保持沉默
 > - **[[Aspiration Interventions|志向干预]]的双面图景** 工具包中志向干预目前显示对学业成绩几乎没有影响，但这仅呈现了事实的一半，两项约瑟夫·朗特里基金会（Joseph Rowntree Foundation）高质量综述指出该领域证据基础极为薄弱，尚无任何系统综述或元分析可用（Cummings et al., 2012; Gorard et al., 2012）。挂锁评级提醒决策者切忌草率定论，而应同步审视效应大小与证据厚度。
 > - **对照美国 WWC 的排除盲区** WWC 仅报告达到其严格纳入标准的项目结果，在证据充沛且旨在判定单一项目是否有效时确有价值；但直接剔除缺乏严谨试验的领域会导致教师与学校高度关切的议题落入盲区。
 > - **非实验研究的启发价值** 尽管低严谨度研究的可信度较低，其仍能提供有益的指示性线索；相关与描述性研究往往是建构新理念与新理论、进而交由实验检验或探索无法开展实验领域的关键前提（[[Argument_Slavin_2002_ER|Slavin, 2002]]）。因此，基于现有全部信息同步报告效应估计与挂锁等级，比等到证据完全成熟再发声更能为实践者提供完整视野。
@@ -324,7 +317,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四　按保守标准把[[Effect Size Conversion|效应量换算]]成进步月数更易懂，但仍须防范四类统计失真
-> 标准化均值差将评估焦点从二元的是否有效推进至跨情境的效果有多好，并避免了统计显著性与样本量的混杂；工具包将其保守折算为 0–12 个月额外学习进展以服务非学术受众，同时系统揭示年龄衰减、超实现偏倚、标准差口径、测验类型与回归均值等关键干扰，主张通过可比元分析与大规模新试验持续校准。
+> 标准化均值差将评估焦点从二元的是否有效推进至跨情境的效果有多好，并避免了统计显著性与样本量的混杂；工具包将其保守折算为 0–12 个月额外学习进展以服务非学术受众，同时系统揭示年龄衰减、[[Super-realisation Bias|超实现偏倚]]、标准差口径、测验类型与[[Regression to the Mean|回归均值]]等关键干扰，主张通过可比元分析与大规模新试验持续校准。
 
 > [!sub-claim] 1. 按低龄学生标准保守折算月数，用于抵消研究高估与自然成长
 
@@ -441,7 +434,7 @@ issuing_organization: ""
 > [!citation-card] 比较性元分析的过去有效定位
 > 比较性元分析在教育研究中发挥着重要作用，其提供的信息并非关于“什么有效”，而是对“有效过什么”的总结。这项区分至关重要：相关证据历经约三十年积累，源自多元情境且大量取材于美国研究，反映的是干预相较于当时常规教学（即“反事实”）的有效程度。
 >
-> *We suggest that comparative meta-analysis has an important role to play in educational research; providing information to inform the [[Champ|field]], not about ‘what works’ but as a summary of ‘what has worked’. This is an important distinction. The evidence has accumulated over 30 years or so, and derives from a range of contexts, often drawing heavily on research conducted in the United States, and represents what has been effective compared with what was usual practice at the time (the ‘counterfactual’).*
+> *We suggest that comparative meta-analysis has an important role to play in educational research; providing information to inform the field, not about ‘what works’ but as a summary of ‘what has worked’. This is an important distinction. The evidence has accumulated over 30 years or so, and derives from a range of contexts, often drawing heavily on research conducted in the United States, and represents what has been effective compared with what was usual practice at the time (the ‘counterfactual’).*
 
 > [!citation-card] 累积元分析中的高胜算与低胜算
 > 在累积元分析里，对照组常规做法与干预做法都被平均到了一起，借此挑出持续见效的高胜算领域，以及平均成效偏低的低胜算领域。这种判断也在一定程度上反映出各领域成效的起伏：绝大多数策略都有成功也有失败，只是容易被总体平均值盖过去。
@@ -451,7 +444,7 @@ issuing_organization: ""
 > [!citation-card] 工具包与专业判断及校本主动探究
 > 教育研究本身差异很大，再加上汇总平均的处理方式，这些信息放到新学校里只代表成功概率，无法保证必然奏效。汇总结果突出的是平均效果，很难呈现波动幅度和背后原因。要把这些发现用好，实践者必须主动探究、边用边评，既要凭专业判断认真对待证据，也要敢于解读、质疑和检验具体结论，确认它真能帮上忙。
 >
-> *The variation in findings in education and aggregation process means that applicability of this information to a new context is going to be a probability rather than a certainty. It emphasizes the average effects, rather than the range and what might cause variation. We think interpretation and application is always likely to need active enquiry and evaluation to ensure it can [[Achieve|achieve]] the desired effects in a new context. This requires professional judgement and commitment to engaging with evidence, but also a disposition to interpret, challenge and test particular findings to ensure they are helpful.*
+> *The variation in findings in education and aggregation process means that applicability of this information to a new context is going to be a probability rather than a certainty. It emphasizes the average effects, rather than the range and what might cause variation. We think interpretation and application is always likely to need active enquiry and evaluation to ensure it can achieve the desired effects in a new context. This requires professional judgement and commitment to engaging with evidence, but also a disposition to interpret, challenge and test particular findings to ensure they are helpful.*
 
 ---
 

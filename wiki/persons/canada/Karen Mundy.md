@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: canada
 person_region: "canada"
-person_related_count: 26
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -44,6 +44,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Robert Arnove]]"
+  - "[[Mark Bray]]"
 related_facts:
   - "[[Global Partnership for Education]]"
   - "[[Comparative and International Education Society]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-11-19
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 奠定了全球教育多边治理的政治经济学批判框架，深刻影响了国际比较教育学界对联合国机构和布雷顿森林机构的跨国分析。
+> - **理论路径** 奠定了全球教育多边治理的政治经济学批判框架，深刻影响了国际比较教育学界对联合国机构和[[Mark Bray|布雷]]顿森林机构的跨国分析。
 > - **政策路径** 作为 [[Global Partnership for Education|GPE]] 首席技术官，直接参与重塑了当代全球基础教育发展援助的资金筹措、效果监测与受援国教育部门计划审查准则。
 > - **社会倡导路径** 长期指导全球教师联合会（[[Education International]]）与[[Global Campaign for Education|全球教育运动]]（GCE）等民间网络开展政策问责。
 

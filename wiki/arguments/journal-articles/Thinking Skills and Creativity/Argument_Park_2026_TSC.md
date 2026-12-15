@@ -49,6 +49,7 @@ related_concepts:
   - "[[Self-Efficacy]]"
   - "[[Computational Thinking]]"
   - "[[Scientific Creativity]]"
+  - "[[Student Attitude]]"
   - "[[Cognitive Flexibility]]"
   - "[[Literature Search]]"
   - "[[Reliability]]"
@@ -59,6 +60,7 @@ related_concepts:
   - "[[Open-Mindedness]]"
 related_theories:
   - "[[Creative Problem Solving]]"
+  - "[[Effectively Maintained Inequality]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Confidence Interval]]"
@@ -103,14 +105,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-08-25
-updated: 2026-11-11
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Park_2026_TSC"
 argument_key: "Argument_Park_2026_TSC"
 argument_display_title: "Exploring the intersection of creativity and critical thinking among students: A meta-analysis"
 argument_kind: "journal-article"
-argument_related_count: 72
+argument_related_count: 74
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -235,7 +237,7 @@ issuing_organization: ""
 > | Guan et al. (2024) | 20.29 | College | East Asia | [[Runco Ideational Behavior Scale]]（主观） | Creative Self-Efficacy Scale（主观） |
 > | Khatami et al. (2023) | 22.5 | College | Middle East | Critical Thinking Questionnaire（主观） | TTCT（客观） |
 > | Kocak et al. (2021) | 21.82 | College | Middle East | [[Computational Thinking Scale]] – Critical Thinking subdimension（主观） | [[Computational Thinking]] Scale - Creativity subdimension（主观） |
-> | Komsu (2021) | 24.5 | Postgraduate | Middle East | UF/EMI Critical Thinking Disposition Scale（主观） | Kaufman Domains of Creativity Scale - Academic Creativity sub-dimension (Investigative Creativity)（主观） |
+> | Komsu (2021) | 24.5 | Postgraduate | Middle East | UF/[[Effectively Maintained Inequality\|EMI]] Critical Thinking Disposition Scale（主观） | Kaufman Domains of Creativity Scale - Academic Creativity sub-dimension (Investigative Creativity)（主观） |
 > | Komsu (2021) | 24.5 | Postgraduate | Middle East | UF/EMI Critical Thinking Disposition Scale（主观） | Kaufman Domains of Creativity Scale - Academic Creativity sub-dimension (Analytical Creativity)（主观） |
 > | Li et al. (2022) | NA | College | East Asia | 4C Skills – Critical Thinking Domain（主观） | 4C Skills - Creativity Domain（主观） |
 > | Ling and Loh (2020) | 17.5 | Middle/High school | East Asia | [[Cornell Critical Thinking Test\|CCTT]] (modified)（客观） | Creativity Selected Elements Questionnaire (modified)（主观） |
@@ -312,7 +314,7 @@ issuing_organization: ""
 
 > [!chain-link] 证据到判断
 > - **创造力定义** 自 Guilford 1950 年 APA 主席演讲后，学界共识为特定领域中既新颖又有用的观念或产品（Amabile, 2019; Kaufman & Beghetto, 2009; Stein, 1953; Sternberg & Lubart, 1998）。
-> - **批判性思维定义** 从哲学、教育扩展到心理学的科学构念，涵盖态度、知识、技能与倾向及质疑、分析、解释、评价、判断与辨识能力，并以自我调节为本质（Dwyer, 2017; Glaser, 1941）。
+> - **批判性思维定义** 从哲学、教育扩展到心理学的科学构念，涵盖[[Student Attitude|态度]]、知识、技能与倾向及质疑、分析、解释、评价、判断与辨识能力，并以自我调节为本质（Dwyer, 2017; Glaser, 1941）。
 > - **[[Domain Specificity\|领域特殊性]]与表面对立** 两个构念均具[[Domain Specificity\|领域特殊性]]，心理与护理各有特定界定（Lawson, 1999, 2015; Alfaro-LeFevre, 1999），发散生成对收敛评价的对立构成两者共存的挑战（Ennis, 1987; Sternberg & Halpern, 2020）。
 
 > [!tension] 创造力与批判性思维的概念对立

@@ -11,7 +11,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 26
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -26,6 +26,7 @@ tags:
   - theme/private-equity
   - theme/policy-network
 related_concepts:
+  - "[[Private Equity]]"
   - "[[Venture Philanthropy]]"
   - "[[Return on Investment]]"
   - "[[Evidence-Based Education]]"
@@ -51,6 +52,7 @@ related_facts:
   - "[[Pupil Equity Funding]]"
   - "[[Department for Education]]"
   - "[[Social Ventures Australia]]"
+  - "[[McKinsey & Company]]"
   - "[[National Pupil Database]]"
   - "[[EEF Teaching and Learning Toolkit]]"
   - "[[BHP Foundation]]"
@@ -61,13 +63,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ---
 
 > [!claim] 核心定位
-> 动力基金会（Impetus，前身为动力信托与私募股权基金会联合体 Impetus - The Private Equity Foundation）是 2002 年在英国伦敦成立的标杆性[[Venture Philanthropy\|风险慈善]]组织与跨国私募资本慈善联合体。该机构开创性地将私募股权（Private Equity，PE）的尽职调查、战略咨询、多年期核心资本与[[Return on Investment\|投资回报]]率纪律引入公共社会领域；作为关键母体节点，它于 2011 年联合[[Sutton Trust\|萨顿信托]]成功竞标并共同发起设立了英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF），成为全球[[Evidence-Based Education\|循证教育]]运动底层重要的资本推动者（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 47]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 3, 6, 8–9]]）。
+> 动力基金会（Impetus，前身为动力信托与[[Private Equity|私募股权]]基金会联合体 Impetus - The Private Equity Foundation）是 2002 年在英国伦敦成立的标杆性[[Venture Philanthropy\|风险慈善]]组织与跨国私募资本慈善联合体。该机构开创性地将私募股权（Private Equity，PE）的尽职调查、战略咨询、多年期核心资本与[[Return on Investment\|投资回报]]率纪律引入公共社会领域；作为关键母体节点，它于 2011 年联合[[Sutton Trust\|萨顿信托]]成功竞标并共同发起设立了英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF），成为全球[[Evidence-Based Education\|循证教育]]运动底层重要的资本推动者（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 47]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 3, 6, 8–9]]）。
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2002 年由英国风险慈善先驱斯蒂芬·道森（Stephen Dawson）等人创办动力信托（Impetus Trust）；2013 年与英国私募股权行业慈善基金会（The Private Equity Foundation，由贝恩资本、KKR 等跨国高管于 2006 年创立）正式合并，汇聚了伦敦金融城与华尔街最顶尖的私募股权网络。
@@ -92,7 +94,7 @@ updated: 2026-11-15
 
 > [!pathways] 业务运行与“投资组合”管理机制
 > - **严格的商业尽职调查** 采用严苛的财务分析与管理能力评估，从全英数千家非营利教育机构中筛选出极具扩张潜力的“高成长组合机构”（Portfolio Partners）。
-> - **资金＋管理重度赋能** 不仅提供持续 3 至 5 年的非限定性核心运营资金，更派出专业投资总监进入被投机构理事会，并组织贝恩、麦肯锡等前顾问提供无偿专业咨询。
+> - **资金＋管理重度赋能** 不仅提供持续 3 至 5 年的非限定性核心运营资金，更派出专业投资总监进入被投机构理事会，并组织贝恩、[[McKinsey & Company|麦肯锡]]等前顾问提供无偿专业咨询。
 > - **因果影响力量化审计** 强制要求被投机构建立与[[National Pupil Database\|国家学生数据库]]（NPD）或第三方因果评估接轨的追踪量表，达不到预定学业与就业改进指标的机构将面临资金熔断。
 
 ---

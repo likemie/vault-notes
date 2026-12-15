@@ -10,7 +10,7 @@ aliases:
 summary: "由阿奇舒勒创立的算法化发明问题解决理论体系，主张技术与心智系统的演化遵循客观规律，通过识别并消除系统内在矛盾（技术与物理矛盾）、应用 40 条通用发明原理与理想最终解（IFR）启发式，系统克服思维定势并实现高阶创新。"
 type: theory
 theory_field: "instruction-pedagogy"
-theory_related_count: 24
+theory_related_count: 25
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Creativity Training]]"
   - "[[Problem Solving]]"
   - "[[SCAMPER]]"
+  - "[[Champ]]"
   - "[[Nature of Innovation]]"
   - "[[Engineering Mindset]]"
   - "[[Side Effects]]"
@@ -53,7 +54,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-03
-updated: 2026-12-01
+updated: 2026-12-15
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-12-01
 > | **40 个发明原理（40 Inventive Principles）** | 启发式工具 | 从海量高水平专利中提炼出的跨学科通用矛盾解决算子（如分割、抽取、局部质量、不对称、动态化等）。 |
 > | **[[Genrich Altshuller\|阿奇舒勒]]矛盾矩阵（Contradiction Matrix）** | 工具 | 由 39 个通用工程参数构建的二维交叉检索表，指导特定技术矛盾对应检索最可能的发明原理。 |
 > | **理想最终解（Ideal Final Result, IFR）** | 机制 | 系统演化的终极理想状态——“系统本身不存在，但其功能完全实现”，作为逆向解题的终极认知航标。 |
-> | **物-场分析（Substance-field Analysis, Su-Field）** | 方法 | 建立包含两种物质（$S_1, S_2$）与一种能量场（$F$）的极简模型，结合 76 个标准解消除有害或不足效应。 |
+> | **物-场分析（Substance-[[Champ\|field]] Analysis, Su-Field）** | 方法 | 建立包含两种物质（$S_1, S_2$）与一种能量场（$F$）的极简模型，结合 76 个标准解消除有害或不足效应。 |
 > | **发明[[Problem Solving\|问题解决]]算法（ARIZ）** | 流程 | 将现实中复杂、模糊的不良结构问题逐步转化为清晰物理矛盾的严格结构化解题程序。 |
 
 ---

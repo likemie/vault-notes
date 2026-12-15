@@ -9,7 +9,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 28
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -49,6 +49,7 @@ related_facts:
   - "[[Every Student Succeeds Act]]"
   - "[[Common Core State Standards]]"
   - "[[Bill & Melinda Gates Foundation]]"
+  - "[[Ford Foundation]]"
   - "[[Achieve]]"
   - "[[Thomas B. Fordham Institute]]"
   - "[[American Diploma Project]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-17
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 > [!claim] 核心定位
@@ -71,7 +72,7 @@ updated: 2026-11-19
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1990 年代初最初作为美国高等教育学会（American Association for Higher Education, AAHE）的一个倡导合作项目启动，旨在弥合中小学教育与大学升学之间的体制割裂；1996 年在著名教育改革倡导者卡蒂·海科克（Kati Haycock）主导下正式独立注册为全美非营利法人实体。
 > - **总部地点 / 业务辐射** 总部设于美国华盛顿特区（毗邻国会山[[Policy Network|政策网络]]），并在加利福尼亚州、纽约州、得克萨斯州、路易斯安那州、田纳西州等关键州设立常设办公室，辐射全美各级学区与州议会。
-> - **法人属性与经费基础** 独立无党派非营利研究与倡导组织；运营经费依托全国性大型独立慈善基金会（如比尔及梅琳达·[[Bill & Melinda Gates Foundation|盖茨基金会]]、福特基金会、休利特基金会、鲁米那基金会等）的资助与社会公益捐赠。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 22)]]
+> - **法人属性与经费基础** 独立无党派非营利研究与倡导组织；运营经费依托全国性大型独立慈善基金会（如比尔及梅琳达·[[Bill & Melinda Gates Foundation|盖茨基金会]]、[[Ford Foundation|福特基金会]]、休利特基金会、鲁米那基金会等）的资助与社会公益捐赠。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 22)]]
 > - **核心宗旨与法定职责** 坚守让每一所学校与大学都为弱势群体学生提供高水准学术准备的使命，通过数据驱动的政策分析、[[Legislative Policy Brief|立法政策简报]]草拟、民权联盟动员与公共舆论倡导，推动制度性教育公平改革。
 
 ---

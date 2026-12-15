@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: norway
 person_region: "norway"
-person_related_count: 23
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Evidence-Based Education]]"
   - "[[Epistemology]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Side Effects]]"
   - "[[Semi-Permeable Culture]]"
   - "[[Document]]"
@@ -55,14 +56,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-07
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 挪威教育哲学家，奥斯陆大学教育学系教授，[[International Education|国际教育]]哲学学会（INPE）资深成员。
-> - **核心角色** [[Evidence-Based Education|循证教育]][[Epistemology|认识论]]与因果哲学批判的代表性学者，为反思循证教学的技术主义倾向提供了深厚的科学哲学底蕴。
+> - **核心角色** [[Evidence-Based Education|循证教育]][[Epistemology|认识论]]与因果哲学批判的代表性学者，为反思[[Evidence-Based Teaching|循证教学]]的技术主义倾向提供了深厚的科学哲学底蕴。
 > - **代表贡献** 阐明教育作为开放复杂系统的因果机制，提出内部系统与外部系统的二[[Meta-analysis|元分析]]透镜，开创了关于干预[[Side Effects|副作用]]与组织[[Semi-Permeable Culture|半透性文化]]的哲学论述。
 
 > [!citation-card] 开放系统与证据复杂性

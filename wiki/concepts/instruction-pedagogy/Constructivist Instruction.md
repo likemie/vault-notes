@@ -9,7 +9,7 @@ aliases:
 summary: "以学习者主动建构意义为核心的教学系统，主张通过创设真实情境、激活先备经验、嵌入认知支架与促进社会协作达成概念转变与深层理解。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 72
+related_count: 74
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -70,6 +70,7 @@ related_concepts:
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Cognitive Constructivism]]"
+  - "[[Sociocultural Theory]]"
   - "[[Radical Constructivism]]"
   - "[[Cognitive Load Theory]]"
   - "[[Social Realism]]"
@@ -94,13 +95,14 @@ related_persons:
   - "[[Lev Vygotsky]]"
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
+  - "[[Jerome Bruner]]"
 related_instruments:
   - "[[Framework for Teaching]]"
 related_facts:
   - "[[German Translation of Visible Learning]]"
 confidence: high
 created: 2026-09-21
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 > [!def] Constructivist Instruction
@@ -134,7 +136,7 @@ updated: 2026-12-13
 >   - *理论渊源* [[Jean Piaget\|皮亚杰]]（Jean Piaget）认知发展阶段论与图式理论。
 >   - *实践机制* 诊断学生的前科学概念，刻意创设反例经验以引发认知失衡，促发个体对心理表征的顺应与概念转变。
 > - **社会建构主义教学进路（Social Constructivist Approach）**
->   - *理论渊源* [[Lev Vygotsky\|维果茨基]]（Lev Vygotsky）社会文化理论与[[Zone of Proximal Development\|最近发展区]]（ZPD）。
+>   - *理论渊源* [[Lev Vygotsky\|维果茨基]]（Lev Vygotsky）[[Sociocultural Theory|社会文化理论]]与[[Zone of Proximal Development\|最近发展区]]（ZPD）。
 >   - *实践机制* 强调课堂作为学习共同体，通过小组异质协作、观点反驳、对话协商与意义共建，将社会互动内化为个体的高阶心理机能。
 > - **支架式建构主义教学进路（Scaffolded Constructivist Approach）**
 >   - *理论渊源* 认知心理学与学习科学现代整合（Bruner, Chinn, Linn）。
@@ -183,7 +185,7 @@ updated: 2026-12-13
 
 > [!dev-timeline] [[Constructivist Paradigm\|建构主义]]教学概念演进脉络
 > - **20 世纪早期至中期 — 理论萌芽与基石确立** [[Jean Piaget\|皮亚杰]]的认知发展阶段论与[[Lev Vygotsky\|维果茨基]]的社会文化历史理论分别确立了认知建构与社会互动的心理学基础。
-> - **1960–1970 年代 — [[Discovery Learning\|发现学习]]与螺旋课程** 布鲁纳（Jerome Bruner）倡导通过发现学习让学生掌握学科基本结构，但早期缺乏指导的发现实践在课堂中引发关于认知负荷过载的广泛担忧。
+> - **1960–1970 年代 — [[Discovery Learning\|发现学习]]与螺旋课程** [[Jerome Bruner|布鲁纳]]（Jerome Bruner）倡导通过发现学习让学生掌握学科基本结构，但早期缺乏指导的发现实践在课堂中引发关于认知负荷过载的广泛担忧。
 > - **1980–1990 年代 — 建构主义教学浪潮全面兴起** [[Anchored Instruction\|抛锚式教学]]（Anchored Instruction）、[[Cognitive Apprenticeship\|认知学徒制]]与情境学习相继提出，建构主义成为欧美新一轮科学与数学课程改革的主导[[Discourse|话语]]。
 > - **1999 年 — [[Constructive Alignment\|建构性对齐]]的系统化课程设计** [[Argument_Biggs_1999_HERD\|Biggs (1999)]] 提出建构性对齐理论，为建构主义由抽象教学理念转变为严密可操作的大学课程系统提供了标准蓝图。
 > - **2006–2007 年 — 无指导建构主义大论辩** 认知负荷学派（Kirschner, Sweller, & Clark, 2006）发表论文激烈抨击建构主义教学是“未提供足够指导的无效教学”；Hmelo-Silver, Duncan and Chinn (2007) 迅速撰文反驳，通过大量课堂证据澄清现代建构主义教学（如[[Inquiry-Based Learning\|指导式探究]]与 PBL）本质上包含密集而有力的[[Scaffolding\|认知支架]]。

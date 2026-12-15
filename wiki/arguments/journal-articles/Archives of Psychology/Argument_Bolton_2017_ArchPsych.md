@@ -10,9 +10,9 @@ title: "Argument_Bolton_2017_ArchPsych"
 argument_key: "Argument_Bolton_2017_ArchPsych"
 argument_display_title: "Cognitive and brain development: Executive function, Piaget, and the prefrontal cortex"
 argument_kind: "journal-article"
-argument_related_count: 28
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 30
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: Archives of Psychology
 citation: "Bolton, S., & Hattie, J. (2017). Cognitive and brain development: Executive function, Piaget, and the prefrontal cortex. Archives of Psychology, 1(3)."
@@ -38,7 +38,9 @@ related_concepts:
   - "[[Working Memory]]"
   - "[[Attentional Inertia]]"
   - "[[Synaptic Pruning]]"
+  - "[[Inclusive Education]]"
   - "[[Cognitive Flexibility]]"
+  - "[[Zone of Desired Effects]]"
   - "[[Variable]]"
   - "[[Socioeconomic Status]]"
 related_theories:
@@ -62,7 +64,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-04'
-updated: 2026-12-04
+updated: 2026-12-15
 year: 2017
 doi: ""
 citation_aliases:
@@ -166,7 +168,7 @@ citation_aliases:
 
 ### 步骤三：具体运算阶段（7-11岁）—— frontostriatal 环路形成与 EF 走向成熟
 
-在 7–11 岁，儿童掌握了守恒原理 (Conservation) 与类包含任务 (Class Inclusion Task)，思维变得更加灵活，能同时组合多维视角。这一[[Cognitive Flexibility|认知灵活性]]在 10 岁左右达到一个临界点 (Tipping Point)（大多可达成人水平），这在生理上对应着 PFC 灰质体积达峰与额纹状体 (Frontostriatal) 神经环路的迅速成熟。
+在 7–11 岁，儿童掌握了守恒原理 (Conservation) 与类包含任务 (Class [[Inclusive Education|Inclusion]] Task)，思维变得更加灵活，能同时组合多维视角。这一[[Cognitive Flexibility|认知灵活性]]在 10 岁左右达到一个临界点 (Tipping Point)（大多可达成人水平），这在生理上对应着 PFC 灰质体积达峰与额纹状体 (Frontostriatal) 神经环路的迅速成熟。
 
 > [!line-a] 行为表征与实验案例
 > - **抑制与转换的线性飞跃** 抑制和认知转换在 7–11 岁表现出平稳的线性提升，并在 11 岁时基本成熟。例如 Go/No-Go任务 (Go/No-Go Task) 中，8岁儿童极易因无法克制而按下 No-Go 键，而 10–12 岁儿童的抑制能力已接近成人。
@@ -198,7 +200,7 @@ citation_aliases:
 ---
 
 > [!finding-cards] 核心发现
-> 1. **阶段划分的时间共振 (Hinge Point)** [[Jean Piaget\|皮亚杰]]认知发展四阶段的时间节点与 [[Prefrontal Cortex\|PFC]] 生理发育的三个 Hinge Point（0-2岁突触暴发、3-5岁灰质达峰及抑制与转换突破、11-12岁灰质体积逆U形顶点）完全吻合，说明心理阶段的划分具有神经生物学基础的支持。
+> 1. **阶段划分的时间共振 ([[Zone of Desired Effects|Hinge Point]])** [[Jean Piaget\|皮亚杰]]认知发展四阶段的时间节点与 [[Prefrontal Cortex\|PFC]] 生理发育的三个 Hinge Point（0-2岁突触暴发、3-5岁灰质达峰及抑制与转换突破、11-12岁灰质体积逆U形顶点）完全吻合，说明心理阶段的划分具有神经生物学基础的支持。
 > 2. **[[Executive Function\|执行功能]] (EF) 作为阶段过渡的机制[[Variable\|变量]]** 经典四阶段过渡本质上是执行功能（特别是抑制、转换、更新）随大脑成熟发育的函数。抑制最早在3-5岁突破，转换在11岁左右，而更新则在15-16岁登顶。
 > 3. **脑解剖与环路化 (Frontostriatal) 决定认知控制** 脑发育通过双向运作（Progressive-突触增殖与[[Myelination\|髓鞘化]]；Regressive-[[Synaptic Pruning\|突触修剪]]与皮层变薄）优化网络。具体运算阶段依赖 frontostriatal 环路的建立，形式运算阶段则与 dlPFC 锥体细胞成熟及皮层选择性变薄紧密关联。
 

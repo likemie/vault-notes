@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 58
+fact_related_count: 59
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -68,6 +68,7 @@ related_persons:
 related_facts:
   - "[[OECD]]"
   - "[[Sputnik Shock 1957]]"
+  - "[[Ford Foundation]]"
   - "[[Programme on Educational Building]]"
   - "[[Institutional Management in Higher Education]]"
   - "[[International Indicators of Education Systems]]"
@@ -94,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-11
-updated: 2026-12-03
+updated: 2026-12-15
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-12-03
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1968 年正式设立。其直接历史契机为 1957 年[[Sputnik Shock 1957|斯普特尼克冲击]]后西方世界对冷战科技人力储备与教育创新的普遍焦虑，以及 1960 年代末欧洲社会对传统僵化学校体制与大学治理危机的反思。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 540–541)]]
 > - **总部地点 / 业务辐射** 总部设于法国巴黎 OECD 秘书处园区内；业务辐射覆盖全体 OECD 成员国及参与其前沿研发项目的全球伙伴经济体。
-> - **法人属性与经费基础** 隶属于 OECD 治理框架下的半自主机构，享有独立的领导架构与规划权；创设初期直接依托美国福特基金会与壳牌集团的专项赠款资助，后续转入由成员国自愿出资方案（Part II 预算）与联合项目资金维持的稳定模式。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]
+> - **法人属性与经费基础** 隶属于 OECD 治理框架下的半自主机构，享有独立的领导架构与规划权；创设初期直接依托美国[[Ford Foundation|福特基金会]]与壳牌集团的专项赠款资助，后续转入由成员国自愿出资方案（Part II 预算）与联合项目资金维持的稳定模式。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]
 > - **核心宗旨与法定职责** 鼓励并支持成员国开展教育研发与制度创新，探索未来教育发展的前沿形态，开展跨国比较试验，为经合组织主流政策建制提供高风险的创新概念储备与方法论先导。
 
 ---

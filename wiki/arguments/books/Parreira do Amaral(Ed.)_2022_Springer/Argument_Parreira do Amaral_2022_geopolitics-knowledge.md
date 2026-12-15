@@ -9,7 +9,7 @@ title: "Argument_Parreira do Amaral_2022_geopolitics-knowledge"
 argument_key: "Argument_Parreira do Amaral_2022_geopolitics-knowledge"
 argument_display_title: "Imagining and transforming higher education. Knowledge production in the new geopolitics of knowledge"
 argument_kind: "book"
-argument_related_count: 35
+argument_related_count: 36
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Techno-Utopianism]]"
   - "[[Student Mobility]]"
   - "[[Document]]"
+  - "[[Pluriverse]]"
   - "[[Ontology]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -71,7 +72,7 @@ sources:
 part_of: '[[Argument_Parreira do Amaral_2022_Springer]]'
 status: draft
 created: '2026-05-07'
-updated: 2026-10-30
+updated: 2026-12-15
 year: 2022
 doi: ""
 citation_aliases:
@@ -152,7 +153,7 @@ Dussel (1993) 批评后现代性对现代性的批判"必要但不充分"，指�
 
 > [!warning] 局限性与批评
 - 本章为概念性/理论性章节，未包含实证研究方法——所举案例（IEHs、Minerva）作为例证而非系统实证分析使用，其代表性和推广性有待独立检验
-- 后殖民/去殖民脉络主要以 1990–2000 年代的经典[[Document|文献]](Dussel, 1993; Mignolo, 2002)为基础，未充分纳入近年"南方[[Epistemology|认识论]]"(Connell, 2007, 2019)和"多元世界"建构(Escobar, 2018; Reiter, 2019)领域的最新发展
+- 后殖民/去殖民脉络主要以 1990–2000 年代的经典[[Document|文献]](Dussel, 1993; Mignolo, 2002)为基础，未充分纳入近年"南方[[Epistemology|认识论]]"(Connell, 2007, 2019)和"[[Pluriverse|多元世界]]"建构(Escobar, 2018; Reiter, 2019)领域的最新发展
 - 两大传统的综合仍处于初步阶段——前者以空间配置和政治想象为中心，后者以认识论暴力和殖民性为中心，两者在[[Ontology|本体论]]和认识论前提上的张力尚未被充分理论化
 - [[Global Education Industry|GEI]] 的分析主要建立在 Verger et al. (2016) 和 Parreira do Amaral et al. (2019) 的基础上，对 GEI 内部非西方行动者和非英语文献的覆盖有限
 

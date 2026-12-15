@@ -22,6 +22,7 @@ Usage:
   python3 scripts/vault_lint.py --strict
   python3 scripts/vault_lint.py --json
   python3 scripts/vault_lint.py --path wiki/concepts
+  python3 scripts/vault_lint.py --writing output/<project>/final.md
   python3 scripts/vault_lint.py --full          # full-vault lint
 """
 
@@ -3752,11 +3753,14 @@ WRITING_REMINDERS = {
 WRITING_REVIEW_ACTION = "必须修改表达，或在 scripts/writing_exceptions.json 的本条目路径下添加经审查批准的 ID；未处理会阻断检查。"
 
 
-def writing_review_legend(codes: Iterable[str]) -> List[str]:
+def writing_review_legend(codes: Iterable[str], include_exceptions_action: bool = True) -> List[str]:
     present = set(codes)
     lines = [f"  [{code}] {WRITING_REMINDERS[code]}" for code in WRITING_REMINDERS if code in present]
     if lines:
-        lines.append(f"  每个待审查项：{WRITING_REVIEW_ACTION}")
+        if include_exceptions_action:
+            lines.append(f"  每个待审查项：{WRITING_REVIEW_ACTION}")
+        else:
+            lines.append("  每个待审查项：优先改写为准确、直接的学术表达；非 wiki/ 产出文档不写入 scripts/writing_exceptions.json，确有学术必要保留时须说明理由。")
     return lines
 
 
@@ -3949,18 +3953,21 @@ def _get_academic_scanner():
     return _ACADEMIC_SCANNER
 
 
-def check_academic_language(path: Path, text: str, data: Optional[Dict[str, Any]], issues: List[Issue]) -> None:
+def check_academic_language(path: Path, text: str, data: Optional[Dict[str, Any]], issues: List[Issue], allow_any_markdown: bool = False) -> None:
     """Require edits or a context-bound approved exception for each new match."""
-    if not is_wiki_entry_path(path) or not data or data.get("type") not in VALID_TYPES - {"source"}:
+    is_formal_wiki = is_wiki_entry_path(path) and bool(data) and data.get("type") in VALID_TYPES - {"source"}
+    if not is_formal_wiki and not allow_any_markdown:
         return
     fm, body, first_line = split_frontmatter(text)
     review_line = None
-    if "writing_reviews" in data or "writing_exceptions" in data:
+    if is_formal_wiki and data and ("writing_reviews" in data or "writing_exceptions" in data):
         issues.append(Issue("ERROR", rel(path), "写作审查记录不得写入条目 YAML；请移至 scripts/writing_exceptions.json。", code="ACADEMIC_REVIEW_INVALID"))
-    try:
-        reviews = load_writing_exceptions().get(unicodedata.normalize("NFC", rel(path)), [])
-    except (OSError, ValueError):
-        reviews = []  # The vault-level registry check reports malformed JSON.
+    reviews: List[Any] = []
+    if is_formal_wiki:
+        try:
+            reviews = load_writing_exceptions().get(unicodedata.normalize("NFC", rel(path)), [])
+        except (OSError, ValueError):
+            reviews = []  # The vault-level registry check reports malformed JSON.
     valid_reviews = set()
     for review_id in reviews:
         valid = isinstance(review_id, str) and bool(re.fullmatch(r"[0-9a-f]{16}", review_id))
@@ -3975,7 +3982,7 @@ def check_academic_language(path: Path, text: str, data: Optional[Dict[str, Any]
             valid_reviews.add(review_id)
 
     segments = [(body, first_line, "正文")]
-    if fm is not None and isinstance(data.get("summary"), str):
+    if fm is not None and data and isinstance(data.get("summary"), str):
         segments.append((data["summary"], frontmatter_line_number(fm, "summary") or 2, "summary"))
     active_ids = set()
     rs_scanner = _get_academic_scanner()
@@ -4814,6 +4821,36 @@ def lint_vault(paths: List[Path], strict: bool = False, full: bool = False, fix:
     return issues
 
 
+def lint_writing_only(paths: List[Path]) -> List[Issue]:
+    """Run only academic writing/expression checks on specific file(s) or directories."""
+    issues: List[Issue] = []
+    md_files: List[Path] = []
+    for p in paths:
+        if not p.exists():
+            issues.append(Issue("ERROR", rel(p), "path does not exist", code="PATH_MISSING"))
+            continue
+        if p.is_file():
+            md_files.append(p)
+        else:
+            md_files.extend(iter_md_files(p))
+    seen = set()
+    unique_files: List[Path] = []
+    for p in md_files:
+        rp = p.resolve()
+        if rp not in seen:
+            seen.add(rp)
+            unique_files.append(p)
+    for path in unique_files:
+        try:
+            text = read_text(path)
+        except Exception as exc:
+            issues.append(Issue("ERROR", rel(path), f"cannot read file: {exc}", code="READ_ERROR"))
+            continue
+        data = entry_metadata(path)
+        check_academic_language(path, text, data, issues, allow_any_markdown=True)
+    return issues
+
+
 # -----------------------------
 # CLI
 # -----------------------------
@@ -4824,6 +4861,7 @@ def main() -> int:
     parser.add_argument("--strict", action="store_true", help="treat warnings as failures")
     parser.add_argument("--json", action="store_true", help="output JSON")
     parser.add_argument("--path", action="append", default=[], help="limit lint to path. Can be repeated. Overrides default git-incremental mode.")
+    parser.add_argument("--writing", nargs="*", metavar="PATH", help="run only academic writing/expression checks on specified file(s) or directories (works outside wiki/, e.g. output/)")
     parser.add_argument("--full", action="store_true", help="lint the full vault instead of only git-changed Markdown files")
     parser.add_argument("--quiet", action="store_true", help="only print errors and summary")
     parser.add_argument("--show-info", action="store_true", help="include INFO items in text output")
@@ -4831,25 +4869,34 @@ def main() -> int:
     parser.add_argument("--no-gate", action="store_true", help="skip the commit-gate checks (journal registry and index freshness)")
     parser.add_argument("--fix", action="store_true", help="auto-fix mechanical issues (including malformed sibling [!axis] separators) before linting")
     args = parser.parse_args()
-    if args.base is not None:
-        if args.fix:
-            parser.error("--base is read-only and cannot be combined with --fix")
-        if not args.base:
-            parser.error("--base must name a commit")
-        if set(args.base) != {"0"}:
-            result = subprocess.run(["git", "rev-parse", "--verify", "--end-of-options", f"{args.base}^{{commit}}"], cwd=ROOT, capture_output=True)
-            if result.returncode:
-                parser.error("--base does not resolve to a commit")
-            args.base = result.stdout.decode("ascii").strip()
-        os.environ["VAULT_LINT_BASE"] = args.base
-        os.environ["VAULT_JOURNAL_BASE"] = args.base
-        _git_changed_md_files_cached.cache_clear()
-        git_head_paths.cache_clear()
+    if args.writing is not None:
+        if args.base is not None or args.full or args.fix:
+            parser.error("--writing cannot be combined with --base, --full, or --fix")
+        raw_targets = [*args.writing, *args.path]
+        if not raw_targets:
+            parser.error("--writing requires at least one file or directory path (e.g. --writing output/<project>/final.md)")
+        paths = [(ROOT / p).resolve() if not Path(p).is_absolute() else Path(p).resolve() for p in raw_targets]
+        issues = lint_writing_only(paths)
+    else:
+        if args.base is not None:
+            if args.fix:
+                parser.error("--base is read-only and cannot be combined with --fix")
+            if not args.base:
+                parser.error("--base must name a commit")
+            if set(args.base) != {"0"}:
+                result = subprocess.run(["git", "rev-parse", "--verify", "--end-of-options", f"{args.base}^{{commit}}"], cwd=ROOT, capture_output=True)
+                if result.returncode:
+                    parser.error("--base does not resolve to a commit")
+                args.base = result.stdout.decode("ascii").strip()
+            os.environ["VAULT_LINT_BASE"] = args.base
+            os.environ["VAULT_JOURNAL_BASE"] = args.base
+            _git_changed_md_files_cached.cache_clear()
+            git_head_paths.cache_clear()
 
-    paths = [(ROOT / p).resolve() if not Path(p).is_absolute() else Path(p).resolve() for p in args.path]
-    issues = lint_vault(paths, strict=args.strict, full=args.full, fix=args.fix,
-                        gate=not args.no_gate,
-                        all_warnings=args.all_warnings)
+        paths = [(ROOT / p).resolve() if not Path(p).is_absolute() else Path(p).resolve() for p in args.path]
+        issues = lint_vault(paths, strict=args.strict, full=args.full, fix=args.fix,
+                            gate=not args.no_gate,
+                            all_warnings=args.all_warnings)
 
     errors = [i for i in issues if i.severity == "ERROR"]
     warns = [i for i in issues if i.severity == "WARN"]
@@ -4868,9 +4915,15 @@ def main() -> int:
         print()
         print(f"Summary: {len(errors)} error(s), {len(warns)} warning(s), {len(infos)} info item(s).")
         if pending_writing:
-            print(f"Writing review required: {len(pending_writing)} item(s). 修改表达或在 scripts/writing_exceptions.json 添加经审查批准的 ID 后再运行 lint。")
-            for line in writing_review_legend(i.code for i in pending_writing):
-                print(line)
+            has_wiki_pending = any(i.path.startswith("wiki/") for i in pending_writing)
+            if args.writing is not None and not has_wiki_pending:
+                print(f"Writing review required: {len(pending_writing)} item(s). 请逐项核查并优先改写；非 wiki/ 产出文档不写入 scripts/writing_exceptions.json，确有学术必要保留的表达需说明理由。")
+                for line in writing_review_legend((i.code for i in pending_writing), include_exceptions_action=False):
+                    print(line)
+            else:
+                print(f"Writing review required: {len(pending_writing)} item(s). 修改表达或在 scripts/writing_exceptions.json 添加经审查批准的 ID 后再运行 lint。")
+                for line in writing_review_legend(i.code for i in pending_writing):
+                    print(line)
         if HIDDEN_PREEXISTING_WRITING:
             print(f"(--base: {HIDDEN_PREEXISTING_WRITING} writing review item(s) already present at the base commit are not gated; run lint locally to review them.)")
         if HIDDEN_PREEXISTING_WARNINGS:

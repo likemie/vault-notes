@@ -9,7 +9,7 @@ aliases:
 summary: "学习者为了达成学业目标，主动对自身的认知过程、动机体验和行为策略进行规划、监控、评价与反思性调整的循环性心理与行为系统"
 type: concept
 domain: "competency-and-assessment"
-related_count: 33
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -22,6 +22,7 @@ tags:
   - eef
 related_concepts:
   - "[[Metacognition]]"
+  - "[[Learning Strategies]]"
   - "[[Scaffolding]]"
   - "[[Cognitive Offloading]]"
   - "[[Man-Computer Symbiosis]]"
@@ -55,17 +56,18 @@ related_instruments:
 related_arguments:
   - "[[Argument_Li_2026_CEAI]]"
   - "[[Argument_Zhao_2025_JIntell]]"
+  - "[[Argument_Wu_2021_OER]]"
 related_persons:
   - "[[Wang Yangming]]"
   - "[[Yong Zhao]]"
 confidence: high
 status: active
 created: 2026-08-31
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 > [!def] Self-Regulated Learning
-> 自我调节学习（Self-Regulated Learning, SRL）是指学习者在[[Metacognition\|元认知]]、动机和行为层面上主动参与自身学习过程的动态循环系统。学习者通过设定明确的学业目标、选择并实施适切的认知策略、持续监控任务进展与理解状态，并依据反馈对心智操作和外部行为做出适应性调整。在人工智能介入的学习环境中，自我调节学习是发挥“风险中和”功能、决定学生能够将技术作为[[Scaffolding\|认知脚手架]]批判性审视其输出，还是滑向被动顺从与[[Cognitive Offloading\|认知外包]]的核心调节机制。[[Argument_Li_2026_CEAI\|(Li et al., 2026, pp. 2–3, 7)]]；[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, pp. 11–12, 16)]]
+> 自我调节学习（Self-Regulated Learning, SRL）是指学习者在[[Metacognition\|元认知]]、动机和行为层面上主动参与自身学习过程的动态循环系统。学习者通过设定明确的学业目标、选择并实施适切的[[Learning Strategies|认知策略]]、持续监控任务进展与理解状态，并依据反馈对心智操作和外部行为做出适应性调整。在人工智能介入的学习环境中，自我调节学习是发挥“风险中和”功能、决定学生能够将技术作为[[Scaffolding\|认知脚手架]]批判性审视其输出，还是滑向被动顺从与[[Cognitive Offloading\|认知外包]]的核心调节机制。[[Argument_Li_2026_CEAI\|(Li et al., 2026, pp. 2–3, 7)]]；[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, pp. 11–12, 16)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 学习者对自身认知加工、情绪动机与行为环境实施自主监控、前瞻性调控与风险中和的心理机能。

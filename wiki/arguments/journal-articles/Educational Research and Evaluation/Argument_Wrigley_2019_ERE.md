@@ -10,7 +10,7 @@ title: "Argument_Wrigley_2019_ERE"
 argument_key: "Argument_Wrigley_2019_ERE"
 argument_display_title: "Evidence-based teaching: a simple view of 'science'"
 argument_kind: "journal-article"
-argument_related_count: 83
+argument_related_count: 82
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -97,7 +97,6 @@ related_persons:
   - "[[Gary Thomas]]"
   - "[[Andrew Sayer]]"
   - "[[Steven Rose]]"
-  - "[[Charles Taylor]]"
   - "[[B. F. Skinner]]"
   - "[[Lev Vygotsky]]"
   - "[[Stephen Gorard]]"
@@ -121,7 +120,7 @@ sources:
 part_of: ""
 status: draft
 created: '2026-05-01'
-updated: 2026-12-14
+updated: 2026-12-15
 year: 2019
 doi: "10.1080/13803611.2019.1617992"
 citation_aliases:
@@ -204,7 +203,7 @@ isbn: ""
 > [!sub-claim] 3. 将教学简化为刺激反应与代理分数，会压缩教师的[[Professional Judgment|专业判断]]空间
 
 > [!feature] 还原论在教育实践中的后果
-> - **[[Alienation|异化]]学习与控制技术** 忽视能动性、[[Intentionality|意向性]]与反思会重演[[Charles Taylor|泰勒]]制科学管理（通过时间动作研究设定量化指标并将工序拆解为重复动作以压制工人创造力，Umney, 2018, p. 66），以及巴甫洛夫与[[B. F. Skinner|斯金纳]][[Behaviorism|行为主义]]把圈养动物学习等同于自由人类、以机械奖惩替代[[Lev Vygotsky|维果茨基]]式语言与文化工具中介的路径，最终生产出[[Alienation|异化]]学习。
+> - **[[Alienation|异化]]学习与控制技术** 忽视能动性、[[Intentionality|意向性]]与反思会重演泰勒制科学管理（通过时间动作研究设定量化指标并将工序拆解为重复动作以压制工人创造力，Umney, 2018, p. 66），以及巴甫洛夫与[[B. F. Skinner|斯金纳]][[Behaviorism|行为主义]]把圈养动物学习等同于自由人类、以机械奖惩替代[[Lev Vygotsky|维果茨基]]式语言与文化工具中介的路径，最终生产出[[Alienation|异化]]学习。
 > - **学生被简化为代理指标** 教学互动的动态过程被切分为离散的干预措施，学生成为平均学习接收者；[[Academic Achievement|学业成就]]不同于物理体积，进步也不同于长度或加速度，只能经由代理指标进入计算，引发[[Construct Validity|构念效度]]缺陷与可重复性困境，限定了研究能够提出的问题范围。
 > - **削弱教师的理论反思** 排斥理论需求的单维研究模式使科学研究话语具有强迫性，抑制教师结合特定学生处境与教育理论反思阻滞学习进步的因素。
 

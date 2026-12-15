@@ -10,7 +10,7 @@ title: "Argument_Zheng_2023_ShanghaiSanlian_Ch02"
 argument_key: "Argument_Zheng_2023_ShanghaiSanlian_Ch02"
 argument_display_title: "金榜题名之后：大学生出路分化之谜"
 argument_kind: "book-chapter"
-argument_related_count: 83
+argument_related_count: 84
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -54,6 +54,7 @@ related_concepts:
   - "[[Professional Interest]]"
   - "[[Multiculturalism]]"
   - "[[Language Skills]]"
+  - "[[Cultural Dissonance]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Academic Engagement]]"
   - "[[Social Engagement]]"
@@ -122,7 +123,7 @@ related_facts:
   - "[[Gaokao]]"
 status: draft
 created: 2026-11-17
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -214,7 +215,7 @@ updated: 2026-12-14
 > [!factors] 校园生活参与的资本制约条件
 > - **经济资本的直接约束** 贫困学子受限于经济拮据，不得不耗费大量时间兼职打工以维持基本生计，错失自费海外游学、高端学术会议以及高门槛无薪实习机会（Armstrong & Hamilton, 2013；Mullen, 2010；pp. 41–42）。
 > - **社会资本的渠道壁垒** 优势家庭能直接调动校友网络与行业人脉，协助子女获取关键求职与科研信息；弱势学生在师生互动与高端圈层拓展中缺乏导师或熟人指引（Lareau & Cox, 2011）。
-> - **文化资本的专断排斥** 精英大学潜移默化地推崇城市中产阶级的言谈品味、社交礼仪与国际化视野；弱势学生因缺乏主导文化积累易产生文化失调与边缘感，在综合测评与精英社团中处于劣势（Lehmann, 2007, 2014；Yee, 2016；王伟宜和刘秀娟, 2016；pp. 42–43）。
+> - **文化资本的专断排斥** 精英大学潜移默化地推崇城市中产阶级的言谈品味、社交礼仪与国际化视野；弱势学生因缺乏主导文化积累易产生[[Cultural Dissonance|文化失调]]与边缘感，在综合测评与精英社团中处于劣势（Lehmann, 2007, 2014；Yee, 2016；王伟宜和刘秀娟, 2016；pp. 42–43）。
 
 > [!sub-claim] 3. 毕业选择既取决于深层价值信念，也依赖调用文化策略工具的能力
 

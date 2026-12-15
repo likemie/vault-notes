@@ -10,10 +10,10 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety_Ch04"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety_Ch04"
 argument_display_title: "Chapter four: Industry and business sector"
 argument_kind: "book-chapter"
-argument_related_count: 44
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 issuing_organization: "[[The Royal Society]]"
 year: 2026
 isbn: 978-1-78252-829-6
@@ -41,13 +41,16 @@ related_concepts:
   - "[[University Spin-Out]]"
   - "[[Deficit Model of Science Communication]]"
   - "[[Citizen Science]]"
+  - "[[Student Attitude]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Algorithmic Bias]]"
+  - "[[Alienation]]"
   - "[[Paradigm]]"
   - "[[Competitiveness]]"
   - "[[Informed Consent]]"
   - "[[Clinical Trial]]"
   - "[[Patient and Public Involvement]]"
+  - "[[Social Economy]]"
   - "[[Theories of Policy Change]]"
   - "[[Metascience]]"
   - "[[Document]]"
@@ -67,6 +70,7 @@ related_methods:
   - "[[Focus Group]]"
   - "[[Delphi Technique]]"
   - "[[Observation Protocol]]"
+  - "[[Accounts]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -77,13 +81,15 @@ related_facts:
   - "[[Association for Science and Discovery Centres]]"
   - "[[Sciencewise]]"
   - "[[UK Research and Innovation]]"
+  - "[[Advanced Manufacturing Research Centre]]"
   - "[[Association of Medical Research Charities]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[Big Butterfly Count]]"
   - "[[The Royal Society]]"
   - "[[Gatsby Benchmarks]]"
 status: draft
 created: 2026-09-04
-updated: 2026-12-01
+updated: 2026-12-15
 ---
 ---
 
@@ -206,7 +212,7 @@ updated: 2026-12-01
 
 > [!sub-claim] 主题二：全英产业研发信任度与公众认知的四重核心数据（PAS 2025; CaSE, 2025）
 
-英国公众对科学的态度调查（Public Attitudes to Science, PAS, 2025）与权威追踪揭示出全英产业研发的信任两极分化与中立争取潜能：
+英国公众对科学的[[Student Attitude|态度]]调查（Public Attitudes to Science, PAS, 2025）与权威追踪揭示出全英产业研发的信任两极分化与中立争取潜能：
 
 > [!stat-cards]- 英国产业研发与公众认知的四重核心指标（ONS, 2026; PAS, 2025; CaSE, 2025）
 > - **> 67%** 商业企业承担全英超三分之二研发创新支出，但在公众生活成本与医疗等最高优先痛点上感知严重脱节（ONS, 2026, p. 68）。
@@ -240,7 +246,7 @@ updated: 2026-12-01
 
 ### 论证步骤三：重点工业领域的参与范式创新与前沿新兴技术（AI）的审议危机（pp. 71–73）
 
-不同行业在应对公众关切中摸索出了差异化的参与路径，其中新兴数据赋能技术的民主审议尤为紧迫。（pp. 71–73）
+不同行业在应对公众关切中摸索出了差[[Alienation|异化]]的参与路径，其中新兴数据赋能技术的民主审议尤为紧迫。（pp. 71–73）
 
 > [!claim|lead] 步骤三核心主张
 > 传统核能、交通基建与生命科学已逐步探索出透明协商、社区大使及以患者为中心（Patient Centricity）的全生命周期参与[[Paradigm\|范式]]；然而，在关系国家未来[[Competitiveness|竞争力]]的数据与人工智能（AI）前沿领域，公众利益认可度极低（仅 33% 认同利大于弊），商业 AI 实验室的公众参与多停留在碎片化、临时性的公关试验层面，亟需构建全流程的常态化民主审议机制。（pp. 71–73）
@@ -316,10 +322,10 @@ updated: 2026-12-01
 
 ### 论证步骤四：第三部门的使命驱动型参与模式与大规模社会动员（pp. 74–75）
 
-第三部门（Third Sector）涵盖非政府、非商业的各类慈善组织、志愿与社区社群、社会企业、合作社以及非政府组织（Non-Governmental Organizations, NGOs）。（pp. 74–75）
+[[Social Economy|第三部门]]（Third Sector）涵盖非政府、非商业的各类慈善组织、志愿与社区社群、社会企业、合作社以及非政府组织（Non-Governmental Organizations, NGOs）。（pp. 74–75）
 
 > [!claim|lead] 步骤四核心主张
-> 第三部门以公益使命为根本驱动，拥有全社会最深厚的信任纽带与全流程参与专业经验；医学研究慈善联合会（[[Association of Medical Research Charities\|AMRC]]）将患者真实生活体验机制化融入 16 亿英镑研发生态，自然保护与土地管理机构依托数百万大众会员动员大规模[[Citizen Science\|公民科学]]，为整个科学界重构公众信任提供了示范性的实操范本。（pp. 74–75）
+> 第三部门以公益使命为根本驱动，拥有全社会最深厚的信任纽带与全流程参与专业经验；医学研究慈善联合会（[[Advanced Manufacturing Research Centre|AMRC]]）将患者真实生活体验机制化融入 16 亿英镑研发生态，自然保护与土地管理机构依托数百万大众会员动员大规模[[Citizen Science\|公民科学]]，为整个科学界重构公众信任提供了示范性的实操范本。（pp. 74–75）
 
 > [!sub-claim] 主题一：医学研究慈善机构（AMRC）与患者生活经验深度嵌入研发生态
 
@@ -331,7 +337,7 @@ updated: 2026-12-01
 > - **真实生活体验（Lived Experience）准则** 确立制度准则：医学研究必须超越冰冷生化指标，将患病者与照护者在起居、照料、尊严与心理承受力的真实体验深度融入立项与转化全周期。
 
 > [!case] 案例研究六：英国癌症研究中心（Cancer Research UK）：重症患者与照护者“真实生活体验”全流程嵌入实践（p. 74）
-> - **组织使命与机制设立** 英国癌症研究中心（Cancer Research UK, CRUK）作为全球最大的独立癌症研究慈善机构，每年资助超 4 亿英镑科研项目。为确保研发真正造福病患，CRUK 设立了制度化的“患者与公众参与网络”（PPI Network）。
+> - **组织使命与机制设立** 英国癌症研究中心（Cancer Research UK, CRUK）作为全球最大的独立癌症研究慈善机构，每年资助超 4 亿英镑科研项目。为确[[Recommendation-Based Graduate Admission System|保研]]发真正造福病患，CRUK 设立了制度化的“患者与公众参与网络”（PPI Network）。
 > - **全流程平权嵌入路径**
 >   1. *课题申请书盲审与投票权* 任何申请 CRUK 资助的科研课题，除接受严格的国际同行专家学术评议外，必须提交专门撰写的通俗概要（Lay Summary），由具有癌症经历的患者与照护者独立审阅并拥有一票否决或关键加权打分权；
 >   2. *临床试验指导委员会常设席位* 在每一项由 CRUK 资助的重症临床试验指导委员会中，硬性要求配备至少 2 名患者代表，全程监督试验伦理与受试者心理关怀；
@@ -434,14 +440,14 @@ updated: 2026-12-01
 > - **53%** 超过半数英国公众对以盈利为目的的私人资助研发持中立态度（CaSE, 2025, p. 70）。
 > - **33%** 仅三分之一公众认同前沿人工智能带来的社会利益大于潜在弊端（PAS 2025, p. 73）。
 > - **10%** 英国中央政府采购重大商业合同评审中《社会价值模型》强制最低权重（PPN 002/2025, p. 69）。
-> - **£1.6B** [[Association of Medical Research Charities\|英国医学研究慈善联合会]]（[[Association of Medical Research Charities\|AMRC]]）148 家成员机构年均非商业医学研发总投资（AMRC, 2025, p. 74）。
+> - **£1.6B** [[Association of Medical Research Charities\|英国医学研究慈善联合会]]（AMRC）148 家成员机构年均非商业医学研发总投资（AMRC, 2025, p. 74）。
 
 ---
 
 > [!citation-card] 研发执行的隐形巨人与公众认知脱节
 > 商业部门承担了全英三分之二以上的研究与试验发展支出，商业界科学家在数量上构成了英国科技队伍的绝大多数。然而，当公众思考关系切身福祉的优先议题时，几乎完全无法将产业界研发与这些痛点的解决联系起来。商业研发体量庞大，却对公众处于隐形状态。（pp. 68–69）
 >
-> *The business sector accounts for over two-thirds of total UK R&D expenditure, and scientists in business make up the majority of the UK's scientific workforce. However, when the public consider high-priority societal issues affecting their daily lives, they rarely connect business R&D with addressing these challenges. Business R&D is massive in scale, yet largely invisible to the public.*
+> *The business sector [[Accounts|accounts]] for over two-thirds of total UK R&D expenditure, and scientists in business make up the majority of the UK's scientific workforce. However, when the public consider high-priority societal issues affecting their daily lives, they rarely connect business R&D with addressing these challenges. Business R&D is massive in scale, yet largely invisible to the public.*
 
 > [!citation-card] 资本利润动机与公众信任的脆弱性
 > 历史上的负面案例，尤其是烟草行业系统性压制健康危害证据的行为，在公众心目中深植了一种普遍怀疑：只要利润动机占据主导，科学证据与公众福祉就会退居次席。这种历史创伤极易溢出至其他科技行业。获取与维系[[Social License to Operate\|社会许可]]，要求企业展现无懈可击的科研诚信与坦诚的双向沟通。（p. 70）

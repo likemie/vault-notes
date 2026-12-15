@@ -7,7 +7,7 @@ aliases:
 summary: "戴安娜·斯通（Diane Stone）于 2000 年提出的概念，指世界银行在 1990 年代詹姆斯·沃尔芬森任内从传统基建项目放贷机构向以知识生产、研究分发与政策咨询为核心业务的全球智识中枢转型的制度性演变。该模式将教育研究、指标评估与政策处方深度绑定，构成了其推行自指性政策中介的制度基础；然而圈内实务分析表明，纯粹依靠政策咨询收费的设想在现实中难以成立，知识建议的实质约束力与推行效能根本上依赖于巨额主权信贷的资金撬动与约束，且其倡导的政策信条呈现出长达数十年的成熟时滞与周期性摇摆。"
 type: concept
 domain: "comparative-education"
-related_count: 61
+related_count: 62
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -65,6 +65,7 @@ related_persons:
 related_facts:
   - "[[World Bank]]"
   - "[[UNESCO]]"
+  - "[[McKinsey & Company]]"
   - "[[OECD]]"
   - "[[PISA]]"
   - "[[Systems Approach for Better Education Results]]"
@@ -89,7 +90,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-03
+updated: 2026-12-15
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-12-03
 
 > [!boundary]- 概念边界
 > - **不等于 联合国教科文组织（[[UNESCO]]）等传统规范咨询机构** 教科文组织常年向各成员国免费分发教育政策研究与倡议，但因缺乏硬性财政约束手段而常被借款国教育部置于次要地位；知识银行的核心在于将政策建议与巨额信贷捆绑，促使借款国必须认真审视其改革处方。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, p. 472)]]
-> - **不等于 营利性管理咨询智库（如麦肯锡或波士顿咨询）** 商业咨询公司接受政府付费委托并对委托人负责；知识银行作为超国家主权债权人，其研究与诊断方案具有鲜明的普遍主义处方色彩与高度自我引证的特征，借款国通常无法自由筛选其理论[[Paradigm|范式]]。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 544–545)]]
+> - **不等于 营利性管理咨询智库（如[[McKinsey & Company|麦肯锡]]或波士顿咨询）** 商业咨询公司接受政府付费委托并对委托人负责；知识银行作为超国家主权债权人，其研究与诊断方案具有鲜明的普遍主义处方色彩与高度自我引证的特征，借款国通常无法自由筛选其理论[[Paradigm|范式]]。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 544–545)]]
 
 ---
 

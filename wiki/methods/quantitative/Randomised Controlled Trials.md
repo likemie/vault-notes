@@ -10,7 +10,7 @@ summary: "通过随机分配和变量控制建立因果关系的实验设计，�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 195
+method_related_count: 196
 method_related_level: 19
 method_related_stars: "💎💎💎💎💎💎⭐"
 method_related_color: "#dcfce7"
@@ -99,6 +99,7 @@ related_concepts:
   - "[[Tracking]]"
 related_theories:
   - "[[Critical Realism]]"
+  - "[[Critical Race Theory]]"
   - "[[Complexity Theory]]"
   - "[[Cognitive Load Theory]]"
   - "[[Three Generations of Mission-Oriented Policy]]"
@@ -225,7 +226,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 ---
@@ -338,7 +339,7 @@ updated: 2026-12-12
 >
 > **结果怎么读** 值为正表明干预产生正向提升效应，值为负表明对照组表现更优。按照教育实证基准（[[Argument_Kraft_2023_ER\|Kraft, 2023]]）：$g < 0.05$ 为较小效应，$0.05 \le g < 0.20$ 为中等效应，$g \ge 0.20$ 为显著较大效应。
 >
-> **注意事项** 该公式假设方差齐性与正态分布；若存在集群随机化（CRT），必须对标准差和[[Standard Error\|标准误]]进行组内相关系数（ICC）膨胀因子校正，否则会导致[[Type I and Type II Errors\|第一类错误]]率剧烈膨胀。
+> **注意事项** 该公式假设方差齐性与正态分布；若存在集群随机化（[[Critical Race Theory|CRT]]），必须对标准差和[[Standard Error\|标准误]]进行组内相关系数（ICC）膨胀因子校正，否则会导致[[Type I and Type II Errors\|第一类错误]]率剧烈膨胀。
 
 > [!software-impl] 软件实现
 > - **数据处理** 协变量基线平衡性检验（`cobalt`）、样本流失与无应答分析、缺失值[[Inverse Probability of Treatment Weighting|逆概率加权]]与多重插补。

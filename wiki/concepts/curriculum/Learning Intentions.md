@@ -8,7 +8,7 @@ aliases:
 summary: "教师与学生在教学活动前共同明确的核心认知理解与概念迁移目标；但在新泰勒主义问责与循证政策规训下，原本指向深层认知建构的学习意图容易异化为形式主义的白板打卡与管理监控指标。"
 type: concept
 domain: "curriculum"
-related_count: 52
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -70,6 +70,7 @@ related_arguments:
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Lilley_2022_TeacherExpertise]]"
+  - "[[Argument_Wu_2021_OER]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
@@ -81,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 > [!def] Learning Intentions
@@ -195,7 +196,7 @@ updated: 2026-12-13
 > |---|---|---|---|
 > | **命题一：认知透明与概念深化** | 显性共享学习意图能打破学生对任务外在形式的盲目依赖，激活深层因果理解 | 单元教学初始设计、探究任务解构 | Clarke, Timperley, & Hattie (2003) |
 > | **命题二：形成性反馈基准坐标** | 学习意图为识别[[Learning Gap\|学习差距]]与制定下一步教学行动提供首要参照基准，须结合教学内容结构化补齐教学论根基 | [[Teacher Questioning\|课堂提问]]、备课目标分析与形成性反馈循环 | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]；[[Argument_VonOlberg_2014_GeneralDidactics\|von Olberg (2014)]]；[[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
-> | **命题三：管理主义清单异化** | 政策刚性推行将学习意图降格为课前白板打卡，滋生表演性合规与专业[[Cognitive Deskilling\|去技能化]] | 维州 HITS 落地、新泰勒主义巡课、教师专业自主权批判 | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]；[[Argument_Lilley_2022_TeacherExpertise\|Lilley (2022)]] |
+> | **命题三：管理主义清单异化** | 政策刚性推行将学习意图降格为课前白板打卡，滋生表演性合规与专业[[Cognitive Deskilling\|去技能化]] | 维州 HITS 落地、新[[Charles Taylor\|泰勒]]主义巡课、教师专业自主权批判 | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]；[[Argument_Lilley_2022_TeacherExpertise\|Lilley (2022)]] |
 > | **命题四：意向性置换与主体放逐** | 目标神圣化逻辑将学习窄化为机械控制，以心理学变量替换学生探索生活世界的主体意向 | 可见学习哲学批判、教育合法性危机反思 | [[Argument_Nielsen_2021_IRTP\|Nielsen and Klitmøller (2021b)]] |
 
 ---

@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 23
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 19
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1833"
 died: "1911"
 lifespan: "1833–1911"
@@ -26,25 +26,20 @@ tags:
 related_concepts:
   - "[[Geisteswissenschaften]]"
   - "[[Epistemology]]"
-  - "[[Positivism]]"
   - "[[Allgemeine Pädagogik]]"
-  - "[[Enlightenment]]"
-  - "[[Document]]"
+  - "[[Positivism]]"
   - "[[Rich and Thick Description]]"
-  - "[[Paradigm]]"
+  - "[[Document]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Wolfgang Mitter]]"
   - "[[Marc-Antoine Jullien]]"
-  - "[[Theodor Litt]]"
-  - "[[Auguste Comte]]"
   - "[[Michael Sadler]]"
-  - "[[Victor Cousin]]"
-  - "[[Matthew Arnold]]"
-  - "[[Friedrich Schneider]]"
   - "[[Nicholas Hans]]"
+  - "[[Theodor Litt]]"
+  - "[[Friedrich Schneider]]"
   - "[[Joseph Lauwerys]]"
   - "[[Robert Cowen]]"
   - "[[Edmund Husserl]]"
@@ -53,10 +48,11 @@ related_facts:
   - "[[SPECTRUM]]"
 related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -85,7 +81,7 @@ updated: 2026-12-14
 ---
 
 > [!work-line] 主要著作
-> - **1883 — *Einleitung in die Geisteswissenschaften*（《精神科学引论》）** 划分自然科学与精神科学的认识论分界，批判[[Auguste Comte|孔德]]与斯宾塞的机械[[Positivism|实证主义]]，以生命内在体验、表现与“理解”（Verstehen）确立精神科学的独立地位。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88–89)]]
+> - **1883 — *Einleitung in die Geisteswissenschaften*（《精神科学引论》）** 划分自然科学与精神科学的认识论分界，批判孔德与斯宾塞的机械[[Positivism|实证主义]]，以生命内在体验、表现与“理解”（Verstehen）确立精神科学的独立地位。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88–89)]]
 > - **1888 — *Über die Möglichkeit einer allgemeingültigen pädagogischen Wissenschaft*（《论一种普遍有效教育科学的可能性》）** 反思赫尔巴特学派脱离时空的普遍有效教育学假设，论证教育理想与实践结构深嵌于特定历史时代与民族精神之中。
 > - **1910 — *Der Aufbau der geschichtlichen Welt in den Geisteswissenschaften*（《精神科学中历史世界的建构》）** 系统阐发“解释学循环”，指出个体意义与整体历史脉络相互阐明，为质性比较研究提供哲学根基。
 
@@ -100,23 +96,23 @@ updated: 2026-12-14
 > > *Wilhelm Dilthey’s philosophical approach resulted from his reflections on the use of comparing education systems on the base of historical studies and the application of hermeneutic-interpretive methodology.*
 
 > [!person-thesis] 主张二｜教育制度须置于民族历史文化脉络中比较，不存在脱离时空的普遍教育学
-> 批判赫尔巴特式抽象普遍主义，狄尔泰论证人类教育体系是特定历史文化共同体与民族精神的有机创造，超越了先验理性的单线演化假设。比较教育不能满足于[[Marc-Antoine Jullien|朱利安]]式的标准化统计网格，而必须在具体历史语境中通过解释学与[[Rich and Thick Description|深描]]理解制度背后的价值与动力机制。在欧洲比较教育史上，狄尔泰进路与朱利安的[[Enlightenment|启蒙]]实证网格进路构成张力两极，而[[Michael Sadler|萨德勒]]、库赞与阿诺德等人则成为综合事实[[Document|文献]]与文化理解的折中实践者。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88–89)]]
+> 批判赫尔巴特式抽象普遍主义，狄尔泰论证人类教育体系是特定历史文化共同体与民族精神的有机创造，超越了先验理性的单线演化假设。比较教育不能满足于朱利安式的标准化统计网格，而必须在具体历史语境中通过解释学与[[Rich and Thick Description|深描]]理解制度背后的价值与动力机制。在欧洲比较教育史上，狄尔泰进路与朱利安的启蒙实证网格进路构成张力两极，而[[Michael Sadler|萨德勒]]、库赞与阿诺德等人则成为综合事实[[Document|文献]]与文化理解的折中实践者。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88–89)]]
 >
 > > [!thesis-quote] 19 世纪欧洲比较教育双元光谱（[[Argument_Mitter_2009_Europe|Mitter, 2009]] 转述）
-> > 在[[SPECTRUM|比较教育光谱]]中，朱利安代表了基于理性主义与标准化数据搜集的实证网格进路，而狄尔泰则在光谱另一端开辟了立足历史研究与解释学阐释的人文精神科学流派。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88–89)]]
+> > 在比较教育光谱中，朱利安代表了基于理性主义与标准化数据搜集的实证网格进路，而狄尔泰则在光谱另一端开辟了立足历史研究与解释学阐释的人文精神科学流派。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88–89)]]
 > >
 > > *Dilthey, on the other side of the spectrum, paved the way for the humanistic (geisteswissenschaftlich) stream of the discipline.*
 
 ---
 
-> [!citation-card] [[Wolfgang Mitter|米特]]论狄尔泰在比较教育史上的理论厚度
+> [!citation-card] 米特论狄尔泰在比较教育史上的理论厚度
 > 狄尔泰确立的精神科学进路使欧洲比较教育始终保持与历史学、哲学和文化学的紧密血缘，为学界抵御将教育简化为纯粹外在量化数据的倾向提供了长期的思想防线。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88–89)]]
 
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 直接孕育了德国[[Geisteswissenschaften|精神科学]]教育学派（诺尔 Herman Nohl、斯普朗格 Eduard Spranger、[[Theodor Litt|李特]]），长期主导德国[[Allgemeine Pädagogik|普通教育学]]与师资培育传统。
-> - **方法路径** 经由历史—解释学与“驱动力”分析传统（[[Friedrich Schneider|施奈德]]、[[Nicholas Hans|汉斯]]），奠定了欧洲比较教育长达一个世纪的“文化主义”主流。
+> - **理论路径** 直接孕育了德国[[Geisteswissenschaften|精神科学]]教育学派（诺尔 Herman Nohl、斯普朗格 Eduard Spranger、李特），长期主导德国[[Allgemeine Pädagogik|普通教育学]]与师资培育传统。
+> - **方法路径** 经由历史—解释学与“驱动力”分析传统（施奈德、[[Nicholas Hans|汉斯]]），奠定了欧洲比较教育长达一个世纪的“文化主义”主流。
 > - **当代转型与争议** 二战后在德国占据主流的精神科学传统因缺乏可供批判性检验的实证命题，在 20 世纪 60 年代面对现实主义转向与实证教育科学的挑战而经历艰难转型。[[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 99)]]
 
 > [!evidence-grid-a] 相关研究索引

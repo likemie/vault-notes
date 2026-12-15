@@ -7,7 +7,7 @@ title: "Argument_Steiner-Khamsi_2024_UNESCO"
 argument_key: "Argument_Steiner-Khamsi_2024_UNESCO"
 argument_display_title: "Strategic review: Improving the use of evidence for education policy, planning and implementation"
 argument_kind: "report"
-argument_related_count: 126
+argument_related_count: 127
 argument_related_level: 12
 argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Surplus of Evidence]]"
   - "[[Two Broken Feedback Loops]]"
   - "[[Regionness]]"
+  - "[[Global Education]]"
   - "[[Document]]"
   - "[[Technical Rationality]]"
   - "[[Epistemic Governance]]"
@@ -174,7 +175,7 @@ related_facts:
   - "[[Lemann Foundation]]"
 status: draft
 created: 2026-10-22
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 > [!question]
@@ -184,7 +185,7 @@ updated: 2026-12-08
 > [[Global Educational Policy Field|全球教育政策领域]]的核心障碍在于海量[[Surplus of Evidence|证据过剩]]背景下出现的[[Two Broken Feedback Loops|双重反馈回路断裂]]：其一是学术研究生产端与政策决策使用端之间的沟通断裂，其二是全球集中生产与本土情境需求之间的空间脱节。克服这两重断裂要求全球治理主体放弃单一自上而下的线性证据推送，转向兼顾适切产品、协同关系与制度激励的三维证据利用路径，并依托已具公信力的[[Regionness|区域性]]组织搭建连接全球资源与国家需求的区域支持枢纽。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 聚焦[[Global Education Cooperation Mechanism|全球教育合作机制]]（Global Education Cooperation Mechanism, GCM）及其最高治理机构[[SDG 4 High-Level Steering Committee|可持续发展目标4高级别指导委员会]]（SDG 4 High-Level Steering Committee, HLSC）管辖下的跨领域职能领域一（Functional Area 1, FA1），基于全球 103 个国家 898 名政策利益相关者的[[Questionnaire|问卷]]反馈与 33 位[[Elite Interview|关键知情人访谈]]，系统梳理全球 654 个证据机构与平台，并与公共卫生领域展开[[Document|文献]]计量与治理架构跨界比对。
+> - **对象** 聚焦[[Global Education Cooperation Mechanism|全球教育合作机制]]（[[Global Education]] Cooperation Mechanism, GCM）及其最高治理机构[[SDG 4 High-Level Steering Committee|可持续发展目标4高级别指导委员会]]（SDG 4 High-Level Steering Committee, HLSC）管辖下的跨领域职能领域一（Functional Area 1, FA1），基于全球 103 个国家 898 名政策利益相关者的[[Questionnaire|问卷]]反馈与 33 位[[Elite Interview|关键知情人访谈]]，系统梳理全球 654 个证据机构与平台，并与公共卫生领域展开[[Document|文献]]计量与治理架构跨界比对。
 > - **张力** 全球北方学术生产与智库平台供给的普遍性实证结论，与全球南方国家在政策规划及学校实施中面对的本土复杂情境产生严重错位；国际组织偏好投资线性证据汇总产品，但国家决策者与执行者最匮乏的是长期信任关系与系统性使能制度。
 > - **贡献** 突破了将证据使用等同于信息传播的[[Technical Rationality|技术理性]]偏见，确立了[[Epistemic Governance|知识治理]]的[[Fast and Slow Lanes Model|快慢车道模型]]，将证据利用拓展为产品型、关系型与系统型三维路径，并为全球教育合作机制规划了从全球共识向区域枢纽下沉的分阶段实施路线图。
 

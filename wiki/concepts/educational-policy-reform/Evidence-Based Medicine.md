@@ -7,10 +7,10 @@ aliases:
 summary: "以随机对照试验与系统证据规范临床干预和医疗指南的实践与政策范式，常被视作循证教育与循证政策的跨领域参照，同时也面临研究议程捕获、方法偏倚与认识论排他性等争议。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 22
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - evidence-based-medicine
   - evidence-based-policy
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Positivism]]"
   - "[[Research Utilization]]"
+  - "[[Latour's Metrology]]"
 related_theories:
   - "[[Critical Theory]]"
 related_methods:
@@ -36,15 +37,18 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Robert Slavin]]"
+  - "[[Gert Biesta]]"
+  - "[[Bruno Latour]]"
 related_facts:
   - "[[National Institute for Health and Care Excellence]]"
 related_arguments:
   - "[[Argument_Cowen_2015_CHESS]]"
   - "[[Argument_Slavin_2002_ER]]"
+  - "[[Argument_Biesta_2010_SPE]]"
 confidence: medium
 status: draft
 created: 2026-12-07
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -110,7 +114,7 @@ updated: 2026-12-13
 > **非科学信息与伦理底线** 库克森（R. Cookson）主张良好的循证决策必须吸纳利益相关者意见、观察数据与建模等非科学信息；在缺乏明确证据时决策者仍可依据先验信念推进干预，且结果证据不能凌驾伦理原则，例如即便能略微缩小寿命不平等，医疗体系也不应允许年龄歧视。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 4–5)]]
 
 > [!claim] [[Argument_Biesta_2010_SPE|Biesta (2010)]]
-> **医院“半途之家”与医疗-制药复合体的条件纳入** 格特·比斯塔（[[Gert Biesta]]）援引布鲁诺·拉图尔（[[Bruno Latour]]）的[[Latour's Metrology|计量学]]指出，医学知识与技术得以起效，依靠通过患者个体遵嘱（如服药禁酒或避免驾车）以及医院这一“半途之家”营造接近实验室的受控条件；医院、照护机构与全科医生共同嵌于庞大的医疗-制药复合体，这一网络在带来益处的同时也压缩了“替代医学”的思考与实践空间（pp. 499–500）。
+> **医院“半途之家”与医疗-制药复合体的条件纳入** [[Gert Biesta|格特·比斯塔]]（[[Gert Biesta]]）援引[[Bruno Latour|布鲁诺·拉图尔]]（[[Bruno Latour]]）的计量学指出，医学知识与技术得以起效，依靠通过患者个体遵嘱（如服药禁酒或避免驾车）以及医院这一“半途之家”营造接近实验室的受控条件；医院、照护机构与全科医生共同嵌于庞大的医疗-制药复合体，这一网络在带来益处的同时也压缩了“替代医学”的思考与实践空间（pp. 499–500）。
 
 ---
 
@@ -163,4 +167,4 @@ updated: 2026-12-13
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 以无菌手术接纳史、随机临床试验驱动的渐进改良、基础医学资助反哺与医院双轨问责类比，将循证医学确立为教育循证改革的跨领域参照。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 梳理循证医学在跨领域参照中的方法偏倚、利益捕获、批判理论与解释主义质疑及审慎辩护，借此厘清循证教育落地的知识边界。
-> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 援引拉图尔计量学剖析医院“半途之家”与医疗-制药复合体的条件纳入机制，反驳将医学进步简化为科学知识直接应用的教育类比（pp. 498–500）。
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 援引[[Latour's Metrology|拉图尔计量学]]剖析医院“半途之家”与医疗-制药复合体的条件纳入机制，反驳将医学进步简化为科学知识直接应用的教育类比（pp. 498–500）。

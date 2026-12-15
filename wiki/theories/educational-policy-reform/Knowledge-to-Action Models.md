@@ -9,7 +9,7 @@ aliases:
 summary: "Allan Best 与 Bob J. Holmes (2010) 提出的知识利用理论分析框架，将研究与政策行动的联结划分为线性推动模型（第一代）、关系型协同生产模型（第二代）与系统生态学模型（第三代），解释了国际组织与国家从单向证据推销转向区域枢纽与制度吸收容量建设的演进逻辑。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 37
+theory_related_count: 38
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Knowledge Production]]"
   - "[[Paradigm]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Research Translation]]"
   - "[[Policy Brokerage]]"
   - "[[Knowledge Co-production]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-12
-updated: 2026-10-26
+updated: 2026-12-15
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-10-26
 > - **解释对象** 科学研究证据与公共政策/实践行动（Knowledge-to-Action，KTA）之间的转化机制，以及学术研究如何跨越[[Knowledge Production\|知识生产]]与政策决断之间的鸿沟。
 > - **理论问题** 回应循证公共政策中长期存在的“供给过剩与有效需求不足”悖论，即为何智库与高校产出了海量研究报告，政策制定者在实际决断中却极少实质性采纳学术证据。
 > - **理论类型** [[Paradigm\|范式]]演化模型、机制分类体系与系统生态学[[Analytic Framework\|分析框架]]。
-> - **知识位置** 起源于循证医学与卫生政策中的知识转化（[[Research Translation\|knowledge translation]]）研究（Best & Holmes, 2010），随后被吉塔·施泰纳-哈姆西等学者引入比较教育学，作为解释国际组织[[Policy Brokerage\|政策中介]]工具形态演变的中层理论框架。
+> - **知识位置** 起源于[[Evidence-Based Medicine|循证医学]]与卫生政策中的知识转化（[[Research Translation\|knowledge translation]]）研究（Best & Holmes, 2010），随后被吉塔·施泰纳-哈姆西等学者引入比较教育学，作为解释国际组织[[Policy Brokerage\|政策中介]]工具形态演变的中层理论框架。
 
 > [!claim] 核心主张
 > 知识向行动转化的理论探讨经历了三个代际的范式跃升：第一代聚焦**线性推动（Linear / Push）**，侧重于研究报告的单向分发与清晰包装；第二代转向**关系型[[Knowledge Co-production\|协同生产]]（Relational / Co-production）**，强调研究者与政策使用者之间的双向协商与产品共创；第三代升华为**系统生态学模型（Systems / Procedural Eco-system）**，将[[Research Utilization\|研究使用]]解构为政策周期的动态流程，着重考察政策系统的制度[[Absorptive Capacity\|吸收能力]]以及支撑证据流通的长期基础设施（如数字化共享平台与区域知识[[Innovation Hub\|创新枢纽]]）。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 547)]]

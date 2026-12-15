@@ -10,16 +10,17 @@ aliases:
 summary: "科学传播与教育研究领域的早期核心范式，假定公众或教师对科学的疑虑源于知识匮乏（认知赤字），认为单向灌输事实即可消除分歧；因忽视价值认同、制度信任与教学现场情境逻辑而在公共领域与教育实践中普遍失效。"
 type: concept
 domain: "science-communication"
-related_count: 36
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - field/sociology-of-education
   - field/science-communication
   - theme/public-engagement
   - theme/research-practice-transfer
 related_concepts:
+  - "[[Student Attitude]]"
   - "[[Knowledge Transfer]]"
   - "[[Paradigm]]"
   - "[[Educational Science Communication]]"
@@ -35,9 +36,11 @@ related_concepts:
   - "[[Falsification]]"
   - "[[Refutational Evidence]]"
   - "[[Learning Styles]]"
+  - "[[Alienation]]"
   - "[[Heterogeneity]]"
   - "[[Didaktik]]"
   - "[[Scientific Explanation]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Knowledge Mediation]]"
   - "[[Reflexivity]]"
   - "[[Evidence-Based Education]]"
@@ -48,6 +51,7 @@ related_facts:
   - "[[The Royal Society]]"
   - "[[Bodmer Report 1985]]"
   - "[[Education Endowment Foundation]]"
+  - "[[National Foundation for Educational Research]]"
   - "[[Literacy Octopus]]"
 related_arguments:
   - "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
@@ -62,11 +66,11 @@ related_methods:
 confidence: high
 status: completed
 created: 2026-08-22
-updated: 2026-12-06
+updated: 2026-12-15
 ---
 
 > [!def] Deficit Model of Science Communication
-> 科学传播赤字模型（Deficit Model of Science Communication）是指一种将受众预设为知识被动接受者的单向线性传播取向。该模型假定公众或专业实践者（如中小学教师）之所以对特定科学结论产生疑虑、抵触或未采纳循证方案，根本原因在于其缺乏足够的科学事实、统计素养与前沿认知（即认知赤字）；因此，科学界只需单向传递或通俗化转译科学证据，即可消除认知盲区、扭转态度并建立对科学的信任（[[Argument_RoyalSociety_2026_ScienceForSociety\|The Royal Society, 2026, p. 10]]；[[Argument_Besa_2024_UW\|Besa, 2024, pp. 252–254]]）。
+> 科学传播赤字模型（Deficit Model of Science Communication）是指一种将受众预设为知识被动接受者的单向线性传播取向。该模型假定公众或专业实践者（如中小学教师）之所以对特定科学结论产生疑虑、抵触或未采纳循证方案，根本原因在于其缺乏足够的科学事实、统计素养与前沿认知（即认知赤字）；因此，科学界只需单向传递或通俗化转译科学证据，即可消除认知盲区、扭转[[Student Attitude|态度]]并建立对科学的信任（[[Argument_RoyalSociety_2026_ScienceForSociety\|The Royal Society, 2026, p. 10]]；[[Argument_Besa_2024_UW\|Besa, 2024, pp. 252–254]]）。
 
 > [!concept-lens] 概念透镜
 > - **含义** 揭示了传统科普与早期教育[[Knowledge Transfer\|知识转移]]中将受众视为无知客体的自上而下单向知识传递偏见。
@@ -135,7 +139,7 @@ updated: 2026-12-06
 > **公众信任危机源于治理透明度而非知识赤字** 英国皇家学会（[[Argument_RoyalSociety_2026_ScienceForSociety\|The Royal Society, 2026]]）回顾 40 年科学传播史指出，自 1985 年《[[Bodmer Report 1985\|博德默尔报告]]》（[[Bodmer Report 1985]]）以来，单纯通过媒体与讲座单向灌输科学事实的赤字模型在应对公众信任危机时被证实根本失效。公众对科技创新的疑虑往往源于对商业利益垄断、风险治理不透明及伦理关切的回应不足；唯有在科研全生命周期建立双向倾听与参与机制，才能构筑可持续的社会信任基石。[[Argument_RoyalSociety_2026_ScienceForSociety\|(The Royal Society, 2026, pp. 4–10)]]
 
 > [!claim] House of Lords Select Committee
-> **科学与社会关系的对话与参与转向** 英国上议院科技特别委员会（House of Lords, 2000）明确指出，将公众预设为知识被动受体的做法不仅无助于缓解公众恐慌，反而加剧了公众对专家权威的疏离感；科学传播必须从自上而下的普及转向制度化的对话与参与。
+> **科学与社会关系的对话与参与转向** 英国上议院科技特别委员会（House of Lords, 2000）明确指出，将公众预设为知识被动受体的做法不仅无助于缓解公众恐慌，反而加剧了公众对专家权威的[[Alienation|疏离]]感；科学传播必须从自上而下的普及转向制度化的对话与参与。
 
 ---
 
@@ -149,7 +153,7 @@ updated: 2026-12-06
 > **[[Refutational Evidence\|反驳性证据]]与教师直觉教学观念的冲突调解** 鲍尔和科拉尔（Bauer & Kollar, 2023）研究表明，教师对直觉性[[Didaktik\|教学理论]]（如[[Learning Styles|学习风格]]）持有深层的心理认同。单纯提供学术界证伪证据的单向策略无法实现知识采纳，反而容易引发反向防御，必须通过概念转变沟通引导教师在安全专业研讨中自我解构。
 
 > [!claim] Lord et al.
-> **大规模因果试验证实单纯信息推送彻底无效** 英国[[Education Endowment Foundation\|教育捐赠基金会]]（Education Endowment Foundation, EEF）资助、由英国全国教育研究基金会（National Foundation for Educational Research, NFER）独立评估的“[[Literacy Octopus\|识字八爪鱼试验]]”（覆盖全英格兰 800 余所小学、数千名教师与数万名学童）通过[[Multi-Arm Trial\|多臂随机对照试验]]（Randomised Controlled Trial, [[Randomised Controlled Trials\|RCT]]）证实：无论是精编纸质手册、数字化通讯还是专业杂志专栏，任何单一的信息推介样态在提升学生学业统考成绩上的[[Effect Size\|效应量]]均为零（$d = 0$）。这一高质量因果证据彻底否定了信息赤字假设，证实脱离组织支持与深度互动的单向信息供给无法跨越专业实践鸿沟。[[Argument_Gough_2022_EvidenceOnEIPP\|(Lord et al., 2017; Gough et al., 2022, p. 152)]]
+> **大规模因果试验证实单纯信息推送彻底无效** 英国[[Education Endowment Foundation\|教育捐赠基金会]]（Education Endowment Foundation, EEF）资助、由[[National Foundation for Educational Research|英国全国教育研究基金会]]（National Foundation for Educational Research, NFER）独立评估的“[[Literacy Octopus\|识字八爪鱼试验]]”（覆盖全英格兰 800 余所小学、数千名教师与数万名学童）通过[[Multi-Arm Trial\|多臂随机对照试验]]（Randomised Controlled Trial, [[Randomised Controlled Trials\|RCT]]）证实：无论是精编纸质手册、数字化通讯还是专业杂志专栏，任何单一的信息推介样态在提升学生学业统考成绩上的[[Effect Size\|效应量]]均为零（$d = 0$）。这一高质量因果证据彻底否定了信息赤字假设，证实脱离组织支持与深度互动的单向信息供给无法跨越专业实践鸿沟。[[Argument_Gough_2022_EvidenceOnEIPP\|(Lord et al., 2017; Gough et al., 2022, p. 152)]]
 
 ---
 
@@ -168,7 +172,7 @@ updated: 2026-12-06
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **公共信任危机命题** | 单向科普无法化解信任危机，信任取决于治理透明度与双向参与 | 科技风险争议、公共卫生事件与国家宏观科技治理 | [[Argument_RoyalSociety_2026_ScienceForSociety\|The Royal Society (2026)]]; House of Lords (2000) |
-> | **教育情境抵触与因果失效命题** | 单向推送因果效应为零，且因忽视教学情境逻辑而触发教师心理防御与专业疏离 | 教育科研成果转化、教师教育与循证教学改革、传播策略设计 | [[Argument_Besa_2024_UW\|Besa (2024)]]; Bauer and Kollar (2023); Lord et al. (2017); [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] |
+> | **教育情境抵触与因果失效命题** | 单向推送因果效应为零，且因忽视教学情境逻辑而触发教师心理防御与专业疏离 | 教育科研成果转化、教师教育与[[Evidence-Based Teaching\|循证教学]]改革、传播策略设计 | [[Argument_Besa_2024_UW\|Besa (2024)]]; Bauer and Kollar (2023); Lord et al. (2017); [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] |
 > | **概念转变沟通与对话共创命题** | 科学传播需转向双向递归对话与情境化概念转变沟通 | 教学迷思破除、二阶[[Knowledge Mediation\|知识中介]]服务与教师专业研修 | Götzfried et al. (2022); Reinmann and Brase (2022) |
 
 ---

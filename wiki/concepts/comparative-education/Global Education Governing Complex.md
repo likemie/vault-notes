@@ -6,7 +6,7 @@ aliases:
 summary: "Christian Ydesen (2019) 提出的概念，指由五大政府间组织、主权国家、跨国企业与私人慈善基金会构成的治理网络，通过标准化与可量化知识施展硬事实软权力。"
 type: concept
 domain: "comparative-education"
-related_count: 42
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -16,6 +16,7 @@ tags:
   - theme/international-organizations
   - theme/policy-brokerage
 related_concepts:
+  - "[[Global Education]]"
   - "[[Transnational Education]]"
   - "[[Network Governance]]"
   - "[[Policy Brokerage]]"
@@ -53,6 +54,7 @@ related_facts:
   - "[[UNICEF]]"
   - "[[Global Partnership for Education]]"
   - "[[Bill & Melinda Gates Foundation]]"
+  - "[[Pearson Inc]]"
   - "[[Building Evidence in Education]]"
   - "[[Learning Data Compact]]"
   - "[[PISA]]"
@@ -66,13 +68,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-11
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] Global Education Governing Complex
-> 全球教育治理复合体（Global Education Governing Complex）是指由五大核心国际组织——[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD，简称经合组织）、[[World Bank\|世界银行]]（World Bank）、联合国教育、科学及文化组织（[[UNESCO\|United Nations Educational, Scientific and Cultural Organization]]，UNESCO，简称联合国教科文组织）、[[UNICEF\|联合国儿童基金会]]（United Nations Children's Fund，UNICEF）与[[Global Partnership for Education\|全球教育伙伴关系]]（Global Partnership for Education，GPE）为中枢，深度整合了主权国家资本、[[Transnational Education|跨国教育]]商业企业与私人慈善基金会的多元跨国[[Network Governance\|网络治理]]形态。该复合体打破了传统民族国家对公共教育政策的专属垄断，将可量化、可比较与可标准化的知识深度工具化与武器化，依靠设定国际目标、基准测验、跨国排名与[[Policy Brokerage\|政策中介]]等“[[Soft Power by Hard Facts\|以硬事实施展软权力]]”的间接治理技术，在缺乏法律强制制裁权的前提下跨尺度重塑全球与国家教育改革议程并实施远距离绩效问责。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
+> 全球教育治理复合体（[[Global Education]] Governing Complex）是指由五大核心国际组织——[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD，简称经合组织）、[[World Bank\|世界银行]]（World Bank）、联合国教育、科学及文化组织（[[UNESCO\|United Nations Educational, Scientific and Cultural Organization]]，UNESCO，简称联合国教科文组织）、[[UNICEF\|联合国儿童基金会]]（United Nations Children's Fund，UNICEF）与[[Global Partnership for Education\|全球教育伙伴关系]]（Global Partnership for Education，GPE）为中枢，深度整合了主权国家资本、[[Transnational Education|跨国教育]]商业企业与私人慈善基金会的多元跨国[[Network Governance\|网络治理]]形态。该复合体打破了传统民族国家对公共教育政策的专属垄断，将可量化、可比较与可标准化的知识深度工具化与武器化，依靠设定国际目标、基准测验、跨国排名与[[Policy Brokerage\|政策中介]]等“[[Soft Power by Hard Facts\|以硬事实施展软权力]]”的间接治理技术，在缺乏法律强制制裁权的前提下跨尺度重塑全球与国家教育改革议程并实施远距离绩效问责。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 刻画冷战以来跨国公共机构与私营资本在教育领域形成的结构性共谋与网络拓扑。
@@ -103,7 +105,7 @@ updated: 2026-11-19
 > [!feature] 核心要素
 > - **五大组织核心网络（The Big Five）** 复合体的常设支柱包括[[OECD\|经合组织]]（OECD）、[[World Bank\|世界银行]]（World Bank）、[[UNESCO\|联合国教科文组织]]（UNESCO）、[[UNICEF\|联合国儿童基金会]]（UNICEF）与[[Global Partnership for Education\|全球教育伙伴关系]]（GPE），各方在治理资源、合法性来源与主导工具上存在结构性互补与竞合。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
 > - **非教育机构的跨界渗透** 经济协调与金融类国际组织（如经合组织、世界银行、区域开发银行）凭借资金实力与数据技术，以“教育促进经济增长”为合法性修辞深度介入教育议程，占据全部涉教育国际组织的三分之一。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
-> - **[[Public-Private Partnership|公私伙伴关系]]与慈善资本联结** 私人基金会（如[[Bill & Melinda Gates Foundation|盖茨基金会]]）与跨国教育企业（如培生集团）通过专项资助与联合项目嵌入治理中枢，重塑公共政策议程。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 548)]]
+> - **[[Public-Private Partnership|公私伙伴关系]]与慈善资本联结** 私人基金会（如[[Bill & Melinda Gates Foundation|盖茨基金会]]）与跨国教育企业（如[[Pearson Inc|培生集团]]）通过专项资助与联合项目嵌入治理中枢，重塑公共政策议程。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 548)]]
 > - **排他性联盟与利基竞争** 复合体内部有别于均质铁板一块，各组织在围绕全球规范制定与项目资金展开激烈竞争的同时，组建差[[Alienation|异化]]排他性联盟（如世界银行主导的[[Building Evidence in Education\|构建教育证据联盟]]（Building Evidence in Education，BE2）、联合国体系主导的[[Learning Data Compact\|学习数据协定]]）。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 546)]]
 
 > [!logic-map]- 全球教育治理复合体拓扑架构

@@ -7,7 +7,7 @@ summary: "通过概念区分、逻辑推理和哲学论证分析教育政策与�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 34
+method_related_count: 37
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -48,6 +48,7 @@ related_theories:
   - "[[Transactional Epistemology]]"
   - "[[Formative Epistemic Injustice]]"
   - "[[Epistemic Injustice]]"
+  - "[[Goldman's Discrimination Theory of Knowledge]]"
 related_methods:
   - "[[Theoretical Sampling]]"
   - "[[Effect Size]]"
@@ -58,11 +59,13 @@ related_arguments:
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_Schaffar_2024_CogentEdu]]"
   - "[[Argument_Smith_2026_SPE]]"
+  - "[[Argument_Wiliam_2019_ERE]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
 related_facts: []
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -153,5 +156,5 @@ updated: 2026-12-07
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 对可见学习开展概念与哲学审视，建立五线批评揭示评价理论、[[Constructivist Instruction|建构主义教学]]论与认识论化简的前提缺陷。
 > - [[Argument_Schaffar_2024_CogentEdu|Schaffar and Wolff (2024)]] — 通过概念史、[[Phenomenology|现象学]]与 [[Bildung]]/[[Didaktik]] 传统，澄清芬兰现象式教学的哲学根源。
 > - [[Argument_Smith_2026_SPE|Smith (2026)]] — 运用教育哲学概念分析，建构“[[Formative Epistemic Injustice|成长性认识不正义]]”的三重检验判据并推导防御性教学规程。
-> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 整合高曼知识区分理论、休谟归纳难题与效度推论观，解构循证教育“什么有效”预设并提出四项本地决策问题。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 整合高曼[[Goldman's Discrimination Theory of Knowledge|知识区分理论]]、休谟归纳难题与效度推论观，解构循证教育“什么有效”预设并提出四项本地决策问题。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 运用科学哲学与概念分析辨析自然科学本体论层级与教育开放系统差异，揭示经验主义因果归因的逻辑鸿沟（pp. 112–118）。

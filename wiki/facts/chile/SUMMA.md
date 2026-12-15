@@ -12,7 +12,7 @@ subtype: organization
 region: chile
 fact_region: "chile"
 fact_kind: "organization"
-fact_related_count: 44
+fact_related_count: 46
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ tags:
 related_concepts:
   - "[[Transnational Education]]"
   - "[[Evidence Ecosystem]]"
+  - "[[Regionness]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Evaluation Research]]"
   - "[[Document]]"
@@ -54,7 +55,8 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Effect Size]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Michael Rutter]]"
 related_facts:
   - "[[Inter-American Development Bank]]"
   - "[[BHP Foundation]]"
@@ -80,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -89,7 +91,7 @@ updated: 2026-11-19
 > 拉美和加勒比教育研究与创新实验室（Laboratorio de Investigación e Innovación en Educación para América Latina y el Caribe，SUMMA）是由美洲开发银行（[[Inter-American Development Bank]]，IDB）联合拉美多国教育部于 2016 年共同发起成立、后依法注册为独立非营利法人的[[Transnational Education|跨国教育]]实证中介与创新研发中枢。机构法定总部设于智利圣地亚哥，通过搭建跨国多中心[[Evidence Ecosystem|证据生态系统]]，致力于将严谨因果实证转化为可操作的政策与教学方案，推动拉美和加勒比地区教育公平与社会正义。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 49)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 2015 年巴拿马美洲峰会期间，拉美 7 国教育部部长联合提出设立区域性证据与创新实体的倡议；美洲开发银行依托区域公共产品倡议（Iniciativa Bienes Públicos Regionales）于 2016 年正式出资孵化设立 SUMMA，并于同年在华盛顿特区与智利圣地亚哥举行官方发布。
+> - **成立时间 / 创设背景** 2015 年巴拿马美洲峰会期间，拉美 7 国教育部部长联合提出设立[[Regionness|区域性]]证据与创新实体的倡议；美洲开发银行依托区域公共产品倡议（Iniciativa Bienes Públicos Regionales）于 2016 年正式出资孵化设立 SUMMA，并于同年在华盛顿特区与智利圣地亚哥举行官方发布。
 > - **总部地点 / 业务辐射** 法定总部与中央办公室设于智利圣地亚哥，在阿根廷、洪都拉斯与加拿大设有常设办事机构；实际常态业务协同网络覆盖拉美和加勒比地区 21 个国家的教育部与国家教育评价机构。
 > - **法人属性与经费基础** 2019 年 12 月完成法定独立注册，成立“SUMMA 基金会”（Fundación SUMMA）作为自主非营利组织。经费来源包含美洲开发银行专项资助、[[BHP Foundation|必和必拓基金会]]（BHP Foundation）战略资助、成员国政府项目委托以及国际多边机构（如[[Global Partnership for Education|全球教育伙伴关系]] GPE、[[International Development Research Centre|加拿大国际发展研究中心]] IDRC）的竞争性联合基金。
 > - **核心宗旨与法定职责** 确立教育为基本人权与社会正义支柱的价值定位；核心职责涵盖实证[[Research Synthesis|证据综合]]与多语种转译、一线教学创新方案实验测评、支持国家教育大纲及政策因果评价、以及为拉美各国教育部提供常态化[[Evidence-Based Policy-Making|循证决策]]咨询。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 49)]]
@@ -107,7 +109,7 @@ updated: 2026-11-19
 ---
 
 > [!actor-grid] 组织治理架构
-> - **董事会（Directorio）** 治理最高权力机构，由来自拉美 10 国的权威学者、前教育部长及国际组织高级专家组成。智利前教育部课程与评估主任克里斯蒂安·考克斯（Cristián Cox）担任主席；哈佛大学教授埃米利亚娜·维加斯（Emiliana Vegas，曾任[[World Bank|世界银行]]教育总监与美洲开发银行教育处长）、哥伦比亚安第斯大学教授恩里克·乔克斯（Enrique Chaux）、秘鲁 GRADE 主任圣地亚哥·奎托（Santiago Cueto）、厄瓜多尔前教育部长蒙塞拉特·克里默（Monserrat Creamer）、墨西哥前国家教育[[Evaluation Research|评估研究]]所（[[INEE]]）所长西尔维亚·施梅尔克斯（Sylvia Schmelkes）、巴西世界银行前教育高级总监克劳迪娅·科斯汀（Claudia Costin）、巴拿马前副外长尼维亚·卡斯特雷隆（Nivia Castrellón）及执行总监哈维尔·冈萨雷斯（Javier González）出任董事。
+> - **董事会（Directorio）** 治理最高权力机构，由来自拉美 10 国的权威学者、前教育部长及国际组织高级专家组成。智利前教育部课程与评估主任克里斯蒂安·考克斯（Cristián Cox）担任主席；哈佛大学教授埃米利亚娜·维加斯（Emiliana Vegas，曾任[[World Bank|世界银行]]教育总监与美洲开发银行教育处长）、哥伦比亚安第斯大学教授恩里克·乔克斯（Enrique Chaux）、秘鲁 GRADE 主任圣地亚哥·奎托（Santiago Cueto）、厄瓜多尔前教育部长蒙塞[[Michael Rutter|拉特]]·克里默（Monserrat Creamer）、墨西哥前国家教育[[Evaluation Research|评估研究]]所（[[INEE]]）所长西尔维亚·施梅尔克斯（Sylvia Schmelkes）、巴西世界银行前教育高级总监克劳迪娅·科斯汀（Claudia Costin）、巴拿马前副外长尼维亚·卡斯特雷隆（Nivia Castrellón）及执行总监哈维尔·冈萨雷斯（Javier González）出任董事。
 > - **教育政策咨询委员会（Consejo Asesor de Políticas Educativas, CAPE）** 由拉美 10 余个成员国教育部部长、副部长以及国家教育评价机构最高官员组成，专责审核 SUMMA 战略研发方向，保障研究议程与各主权国家教育优先政策的制度化咬合。
 > - **执行机构与跨学科研发团队** 执行总部设于圣地亚哥，由执行总监 Javier González 与副总监 Rafael Carrasco 领导，汇集经济学、社会学、教育学与数据科学领域的跨国跨学科研究团队（80% 以上拥有硕士学位，约三分之一获博士学位）。
 

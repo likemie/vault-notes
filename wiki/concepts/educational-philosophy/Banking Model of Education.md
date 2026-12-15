@@ -10,7 +10,7 @@ aliases:
 summary: "保罗·弗莱雷提出的经典批判概念，指将学生客体化为被动接受知识存款之空容器的驯化性教育模式；在当代进一步拓展为批判生成式人工智能全流程代劳导致的数字储蓄式教育异化。"
 type: concept
 domain: "educational-philosophy"
-related_count: 51
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -37,8 +37,10 @@ related_concepts:
   - "[[Culture of Silence]]"
   - "[[Conscientization]]"
   - "[[Cognitive Deskilling]]"
+  - "[[Student Attitude]]"
   - "[[Empty Knower]]"
   - "[[Narration Sickness]]"
+  - "[[Instrumental Rationality]]"
   - "[[Learned Helplessness]]"
   - "[[Hypothesis]]"
   - "[[Praxis]]"
@@ -81,7 +83,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-25
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ## 定义
@@ -113,7 +115,7 @@ updated: 2026-11-15
 > | **权力结构与角色** | 教师作为存款员单向灌输，学生作为储蓄罐被动接纳 | 确立师生平等对话，成为批判性共同探究者 | 教师提供[[Scaffolding\|脚手架]]支架，学生作为能动主体建构意义 | 大模型被误设为权威先知，学生退化为算法成品的享用者 |
 > | **知识与认知机制** | 静态现成事实的机械背诵，割裂生活真实处境 | 将现实处境“[[Problematisation\|问题化]]”，在反思与行动统一的实践中生成 | 做中学与[[Reflexivity\|反思性]][[Problem Solving\|问题解决]]，重视认知发现与经验重构 | 概率统计模式黑箱匹配，思维过程被代劳，推理理由被隐匿 |
 > | **核心育人后果** | 强化驯化与“[[Culture of Silence\|沉默文化]]”，消解反思好奇心 | 唤醒[[Conscientization\|批判意识觉醒]]，促进主体自由与解放 | 发展高阶探究技能，培育民主社会审议参与者 | 导致[[Cognitive Deskilling\|认知去技能化]]，诱发[[Formative Epistemic Injustice\|成长性认识不正义]] |
-> | **对技术/权威的态度** | 盲从既定教科书与教师权威，排斥批判质疑 | 师生共同审视权威前提，在对话中重塑权力关系 | 将工具作为心智延伸支架，保持主动调控 | 崇拜算法为权威私厨，丧失独立审问与自我评估能力 |
+> | **对技术/权威的[[Student Attitude\|态度]]** | 盲从既定教科书与教师权威，排斥批判质疑 | 师生共同审视权威前提，在对话中重塑权力关系 | 将工具作为心智延伸支架，保持主动调控 | 崇拜算法为权威私厨，丧失独立审问与自我评估能力 |
 
 ---
 
@@ -125,7 +127,7 @@ updated: 2026-11-15
 > - **客体化与空容器假设（Objectification & [[Empty Knower]]）** 将受教者视为缺乏自主建构能力的被动受体（Objects）而非创造历史的主体（Subjects），预设学生的心智是空白荒漠。[[Argument_Darwish_2009_Queens|(Darwish, 2009, p. 6)]]
 > - **断裂化事实灌输与[[Narration Sickness|叙事病]]（Narration Sickness & Fact Deposition）** 教学退化为背诵与生命现实彻底割裂的死板事实与孤立数据，制造[[Paulo Freire|弗莱雷]]所批判的“叙事病”，使知识失去改造世界的批判力量。
 > - **专断性权威垄断（Authoritarian Monopoly）** 教师或技术系统垄断真理定义权与评价尺度，通过单向知识赠予确立不平等的支配秩序。
-> - **[[Culture of Silence|沉默文化]]再生产（Reproduction of Culture of Silence）** 压抑求知者的发问本能与辩驳冲动，促使学生在工具理性驯化中对既有不公形成被动顺从与[[Learned Helplessness|习得性无助]]。[[Argument_Darwish_2009_Queens|(Darwish, 2009, pp. 7, 9)]]
+> - **[[Culture of Silence|沉默文化]]再生产（Reproduction of Culture of Silence）** 压抑求知者的发问本能与辩驳冲动，促使学生在[[Instrumental Rationality|工具理性]]驯化中对既有不公形成被动顺从与[[Learned Helplessness|习得性无助]]。[[Argument_Darwish_2009_Queens|(Darwish, 2009, pp. 7, 9)]]
 
 > [!case] 经典文学原型：狄更斯小说《艰难时世》中的葛特格雷（Thomas Gradgrind）
 > 查尔斯·狄更斯在《艰难时世》（*Hard Times*, 1996, p. 42）中塑造了著名的教育者形象葛特格雷（Thomas Gradgrind）。葛特格雷坚信学生只是等待被装满“加仑事实”（Imperial Gallons of Facts）、统计数据与死板资料的空容器，完全无视学生的情感、心灵需求与生活经验。[[Bob Darwish|鲍勃·达维什]]（Bob Darwish, 2009, pp. 5–6）强调，这种从否定个体能力与消极人性假设（[[Hypothesis]]）出发的教育正是储蓄式教育最传神的文学写照。[[Argument_Darwish_2009_Queens|(Darwish, 2009, pp. 5–6)]]

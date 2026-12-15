@@ -8,7 +8,7 @@ aliases:
 summary: "旅行者教育是指面向大篷车居民、旅行者以及罗姆/吉普赛族群儿童的专门教育政策与教学干预实践；该领域聚焦于具有漫游传统的少数群体所承受的社会污名、正规学校内部高度结构化的空间区隔引发的文化与身体失调，以及多元文化政策在追求社会融入与尊重社群空间自主性之间的内在张力。"
 type: concept
 domain: "comparative-education"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[Multiculturalism]]"
   - "[[Discourse]]"
+  - "[[Cultural Dissonance]]"
   - "[[Nomadic Education]]"
   - "[[Sedentarism]]"
   - "[[Migrant Children]]"
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-10
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -52,7 +53,7 @@ updated: 2026-12-14
 > - **用途** 揭示现代学校如何借助微观物理空间布局与日常身体规范，将非定居群体的生活习惯判定为不合规范的缺陷，剖析多元文化承认[[Discourse|话语]]背后的空间控制本质。
 > - **边界** 不等于通用跨国劳工移民子女教育；旅行者群体具有数百年本土巡回生存史，其受排斥的核心根源在于“流窜不定（Itinerant）”的污名，而非单纯的国籍或语言差异。
 
-> [!citation-card] 学校高度结构化空间利用引发的文化失调
+> [!citation-card] 学校高度结构化空间利用引发的[[Cultural Dissonance|文化失调]]
 > 在确实处于流动状态的受访群体中，实证研究发现学生在适应学校内部的空间使用方式时面临严重障碍，特别是‘高度结构化的空间使用’（第764页）产生了强烈的文化失调。这种错位削弱了政策目标的达成——即一方面使这些儿童做好参与更大社会的准备，另一方面又承认其本土文化并允许这些群体继续保持某种程度的独立与区隔。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 366)]]
 >
 > *Among sections of these populations that are in fact migrant, researchers Martin Levinson and Andrew Sparkes (2005) have found that students face problems adapting to the way that space is used within the school, specifically "the highly structured use of space" (p. 764) which generates a cultural dissonance. This mismatch undermines the policy objective of preparing these children for participation in the larger society at the same time as recognizing home culture(s) and enabling these populations to continue to remain somewhat apart.*

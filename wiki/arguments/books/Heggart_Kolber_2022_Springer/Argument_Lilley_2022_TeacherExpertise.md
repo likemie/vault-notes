@@ -7,7 +7,7 @@ title: "Argument_Lilley_2022_TeacherExpertise"
 argument_key: "Argument_Lilley_2022_TeacherExpertise"
 argument_display_title: "The demise of teacher expertise and agency by the “evidence-based discourse”"
 argument_kind: "book-chapter"
-argument_related_count: 68
+argument_related_count: 69
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Critique of Meta-meta-analysis]]"
+  - "[[Ecological Justice]]"
   - "[[Purposes of Schooling]]"
   - "[[Falsification]]"
   - "[[Critique of Meta-analysis]]"
@@ -110,7 +111,7 @@ sources:
 part_of: "[[Heggart_Kolber_2022_Springer]]"
 status: draft
 created: 2026-12-07
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -282,7 +283,7 @@ updated: 2026-12-13
 > [!pathways] 教师夺回专业话语权的四维行动路径
 > - **工会推动课程与教学法政策夺权** 代表约 50,000 名教师的 AEU 维多利亚州分会在 2019 年将教师能动性列为优先议程，组织会员起草课程政策文件并向州政府游说，反对把教师当作“划桨者而非掌舵者”（rowers not steerers）的管理主义（AEU, 2019, p. 1；pp. 50, 55）。工会应进一步推广针对简化策略的同行评议文献，并主导制定替代 HITS 与最有效策略的教学法政策文件（如借鉴同卷第 14 章露丝·史密斯与丽莎·斯塔默提出的教师优势导向路径）（p. 55）。
 > - **开设研究方法与[[Critique of Meta-meta-analysis|二阶元分析批判]]课程** AEU、新南威尔士州教师联合会（New South Wales Teachers Federation, NSWTF）及独立教育工会（Independent Education Union, IEU）等世界各地教师工会与协会应开设研究方法培训课程，专门剖析主导澳英教育界的二阶元分析技术及其同行评议缺陷，并引入如 WWC 等其他证据库以打破单一证据霸权（p. 56）。
-> - **加入与组建草根教师专业网络** 一线教师已搭建起多元外部发声平台，包括奥利·洛弗尔创办的教育研究阅读室（Education Research Reading Room, ERRR）播客（曾专访批判二阶元分析的学者迪伦·威廉与[[Adrian Simpson|阿德里安·辛普森]]）、史蒂文·科尔伯与基思·赫加特组织的 Teach Meet（《赋能教师与学校教育民主化》一书的缘起）及全球线上共读组 `#edureading`（每月在 FlipGrid 共读并讨论教育研究文献）、墨尔本教育者社会与环境正义行动组（Melbourne Educators for Social and Environmental Justice, MESEJ，曾举办“Teachers Talking Back to Hattie”论坛），以及澳大利亚教育者在线网络旗下的教师教育评论（Teacher Education Review, TER）播客（Malcher, 2018）（p. 56）。
+> - **加入与组建草根教师专业网络** 一线教师已搭建起多元外部发声平台，包括奥利·洛弗尔创办的教育研究阅读室（Education Research Reading Room, ERRR）播客（曾专访批判二阶元分析的学者迪伦·威廉与[[Adrian Simpson|阿德里安·辛普森]]）、史蒂文·科尔伯与基思·赫加特组织的 Teach Meet（《赋能教师与学校教育民主化》一书的缘起）及全球线上共读组 `#edureading`（每月在 FlipGrid 共读并讨论教育研究文献）、墨尔本教育者社会与[[Ecological Justice|环境正义]]行动组（Melbourne Educators for Social and Environmental Justice, MESEJ，曾举办“Teachers Talking Back to Hattie”论坛），以及澳大利亚教育者在线网络旗下的教师教育评论（Teacher Education Review, TER）播客（Malcher, 2018）（p. 56）。
 > - **回归多维育人目标与学术写作参与** 联合学者呼吁重审[[Purposes of Schooling|学校教育目的]]，将重心从单一的学业成绩拉回维州教育部自身界定的学业成就、课堂参与与身心福祉三项目标（Reid, 2019; Biesta, 2015; Sahlberg & Bower, 2015），以教学复杂性对抗清单问责（Ladwig, 2019）；同时鼓励教师向重视教师能动性的学术期刊投稿，例如《亚太教师教育杂志》（*Asia-Pacific Journal of Teacher Education*）新任编委团队已将重夺教师能动性与审视教学复杂性列为 8 项优先征稿议题（Biesta et al., 2020）（pp. 52, 56–57）。
 
 ---

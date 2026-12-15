@@ -9,7 +9,7 @@ aliases:
 summary: "由世界银行、埃及教育部及国际开发署联合研发的面向中东北非基础教育情境的标准化课堂观察工具，围绕主动学习、支持性课堂环境、促进学习的评估以及有效课堂管理四大领域构建，采用4级表现量规评估教师在国家专业教学标准下的实际课堂表现，为区域教师绩效评估与在职教研提供结构化数据支持。"
 type: instrument
 instrument_type: observation-tool
-instrument_related_count: 10
+instrument_related_count: 11
 instrument_related_level: 1
 instrument_related_stars: "⭐"
 instrument_related_color: "#cffafe"
@@ -31,6 +31,7 @@ tags:
   - theme/teaching-quality
   - region/mena
 related_concepts:
+  - "[[Regionness]]"
   - "[[Operationalization]]"
   - "[[Active Learning]]"
   - "[[Formative Assessment]]"
@@ -50,13 +51,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-15
-updated: 2026-10-22
+updated: 2026-12-15
 ---
 
 ---
 
 > [!instrument-profile] Standards-based [[Classroom Observation]] Protocol for Egypt (SCOPE)
-> - **工具类型** 区域性课堂外部[[Classroom Observation|教学观察]]与标准达成度量规（observation-tool）。
+> - **工具类型** [[Regionness|区域性]]课堂外部[[Classroom Observation|教学观察]]与标准达成度量规（observation-tool）。
 > - **开发者与年份** [[World Bank]] et al. (2009, 2012)（由世界银行中东与北非局、埃及教育部及美国国际开发署联合研制）。
 > - **测量目的** 专门评估埃及公立小学与初中教师是否切实落实国家专业教学标准，测量由传统“填鸭灌输式教学”向“以学生为中心的主动探究”转型的实际成效。
 > - **实施方式** 由受训教育督学或学校校长进入课堂现场进行全课时或 30 分钟片段观察，依据 4 级表现量规对各项标准指标独立评分。

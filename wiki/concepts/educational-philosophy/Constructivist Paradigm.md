@@ -10,7 +10,7 @@ aliases:
 summary: "跨越研究哲学、学习理论与社会理论的概念家族，强调意义、知识和规范在主体活动及社会历史互动中形成，并用于质性研究、课程设计与观念权力分析"
 type: concept
 domain: "educational-philosophy"
-related_count: 93
+related_count: 95
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -73,6 +73,7 @@ related_concepts:
   - "[[Mutual Learning]]"
 related_theories:
   - "[[Radical Constructivism]]"
+  - "[[Sociocultural Theory]]"
   - "[[Cultural Models]]"
   - "[[Phenomenography]]"
   - "[[Pragmatic Constructivism]]"
@@ -119,10 +120,11 @@ related_arguments:
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_OConnor_2020_AJLL]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
+  - "[[Argument_Peng_2015_RED]]"
 confidence: high
 status: active
 created: 2026-05-30
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -210,7 +212,7 @@ updated: 2026-12-13
 > **跨文化[[Recontextualization\|再脉络化]]** 理念的传播也是意义建构过程。接受者会借助熟悉的文化资源解释外来概念，并根据课程、考试和组织权力重新界定其用途。
 
 > [!claim] [[Argument_Wang_2025_CE\|Wang and McLaughlin (2025)]]
-> **文化亲和与制度筛选共同塑造借用结果**　进入中国学校的以学生为中心教育具有建构主义和[[Progressive Education\|进步主义教育]]背景。案例教师借助[[Confucius\|孔子]]的启发式对话传统和Vygotsky的社会文化理论理解外来理念，使其获得文化上的熟悉感。经过转译后，[[Teacher Questioning|课堂提问]]和互动被用于培养高阶思考、提高内容吸收效率，并服务于[[Gaokao\|高考]]环境下的教学目标。统一大纲和[[Test-Based Accountability\|考试问责]]仍限制学生参与课程内容与评价规则的决策。[[Selective Affinity\|选择性亲和]]解释了教学方法为何能够被采用，制度边界则解释了它为何只发生有限改变。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 591, 596, 601–602)]]
+> **文化亲和与制度筛选共同塑造借用结果**　进入中国学校的以学生为中心教育具有建构主义和[[Progressive Education\|进步主义教育]]背景。案例教师借助[[Confucius\|孔子]]的启发式对话传统和Vygotsky的[[Sociocultural Theory|社会文化理论]]理解外来理念，使其获得文化上的熟悉感。经过转译后，[[Teacher Questioning|课堂提问]]和互动被用于培养高阶思考、提高内容吸收效率，并服务于[[Gaokao\|高考]]环境下的教学目标。统一大纲和[[Test-Based Accountability\|考试问责]]仍限制学生参与课程内容与评价规则的决策。[[Selective Affinity\|选择性亲和]]解释了教学方法为何能够被采用，制度边界则解释了它为何只发生有限改变。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 591, 596, 601–602)]]
 
 ---
 

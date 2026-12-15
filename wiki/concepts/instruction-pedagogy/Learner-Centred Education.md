@@ -10,7 +10,7 @@ aliases:
 summary: "以学生为学习主体、强调学生自主性与对话探究的教学理念，在不同文化和高利害考试语境下被重构为具备不同功能与权力边界的教学实践"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 31
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Discovery Learning]]"
   - "[[Scaffolding]]"
   - "[[Test-Based Accountability]]"
+  - "[[Instructional Design]]"
   - "[[Decodification]]"
   - "[[Rote Learning]]"
   - "[[Selective Affinity]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Cultural Validity]]"
   - "[[Variable]]"
 related_theories:
+  - "[[Sociocultural Theory]]"
   - "[[Third Generation Activity Theory]]"
 related_methods:
   - "[[Field Notes]]"
@@ -54,7 +56,7 @@ related_facts:
 confidence: medium
 status: draft
 created: 2026-05-26
-updated: 2026-11-15
+updated: 2026-12-15
 tags:
   - metax
 ---
@@ -91,7 +93,7 @@ tags:
 ---
 
 > [!feature] 核心要素
-> - **内在动机激发** 教学设计旨在调动学生的内在学习兴趣与探究欲望，而非仅依赖外部奖惩与考分威逼。
+> - **内在动机激发** [[Instructional Design|教学设计]]旨在调动学生的内在学习兴趣与探究欲望，而非仅依赖外部奖惩与考分威逼。
 > - **经验与生活联结** 学习内容与学生的日常生活经验、先验知识和真实情境建立紧密联系。
 > - **课堂对话与合作** 课堂组织包含密集的师生对话、生生合作与小组讨论，形成社会化学习共同体。
 > - **尊重学生声音** 关注学生的表达权、学习感受与观点展示，在课堂对话中给予充分回应。
@@ -148,7 +150,7 @@ tags:
 > **跨文化再情境化与权力边界** 围绕西方理想型 LCE 在跨国[[Policy Borrowing\|政策借用]]（Policy Borrowing）与本土落地过程中的形态变化与边界展开，分析教育理念如何与本土文化传统相互[[Selective Affinity\|选择性亲和]]，以及制度结构如何设定改革边界。
 
 > [!claim] [[Argument_Wang_2025_CE\|Wang and McLaughlin (2025)]]
-> **儒家对话传统亲和与权力共享硬边界** 西方理想型 LCE 强调民主公民培养、个体解放与学生共决课程；而在中国案例学校中，LCE 被高度[[Pragmatic Paradigm\|实用主义]]地转译为聚焦认知深化与学习效率的工具。这一本土化转译在理念上与[[Lev Vygotsky\|维果茨基]]社会文化理论及[[Confucius\|孔子]]启发式对话教学思想产生选择性亲和（Selective Affinity），消解了教师对西方外来教学法的异己感。然而受制于统一课程标准与刚性高考大纲，学生无法参与决定“学什么”或“怎么考”，权力共享维度呈现出不可跨越的结构性硬边界。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 601–603)]]
+> **儒家对话传统亲和与权力共享硬边界** 西方理想型 LCE 强调民主公民培养、个体解放与学生共决课程；而在中国案例学校中，LCE 被高度[[Pragmatic Paradigm\|实用主义]]地转译为聚焦认知深化与学习效率的工具。这一本土化转译在理念上与[[Lev Vygotsky\|维果茨基]][[Sociocultural Theory|社会文化理论]]及[[Confucius\|孔子]]启发式对话教学思想产生选择性亲和（Selective Affinity），消解了教师对西方外来教学法的异己感。然而受制于统一课程标准与刚性高考大纲，学生无法参与决定“学什么”或“怎么考”，权力共享维度呈现出不可跨越的结构性硬边界。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 601–603)]]
 
 > [!claim] You (2019)
 > **[[Quality Education\|素质教育]]修辞与[[Examination-Oriented Education\|应试教育]]现实的双轨并行** 在中国教育改革中存在[[Quality Education\|素质教育]]“在修辞与形式中”推行 LCE、而[[Examination-Oriented Education\|应试教育]]“在现实与实质中”支配课堂的二元平行现象。若缺乏学校层面的系统性要素重组，LCE 容易停留在政策[[Discourse|话语]]和公开课表演层面。

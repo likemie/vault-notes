@@ -6,7 +6,7 @@ aliases:
 summary: "源自歌德与马克斯·韦伯的社会学概念，指两种不同的思想、信仰或制度要素在特定文化/社会条件下产生的互惠吸引、契合与相互强化机制，常用于解释跨文化政策借用与本土传统共振"
 type: concept
 domain: "comparative-education"
-related_count: 13
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,10 +24,12 @@ related_concepts:
   - "[[Praxis]]"
   - "[[Test-Based Accountability]]"
   - "[[Learner-Centred Education]]"
-related_theories: []
+related_theories:
+  - "[[Sociocultural Theory]]"
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Johann Wolfgang von Goethe]]"
   - "[[Max Weber]]"
   - "[[Lev Vygotsky]]"
   - "[[Confucius]]"
@@ -38,13 +40,13 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-07-22'
-updated: 2026-11-03
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] Selective Affinity
-> 选择性亲和（Selective Affinity / Wahlverwandtschaft）最初由歌德（Goethe）借用化学术语引入文学，后经[[Max Weber\|马克斯·韦伯]]（Max Weber）系统引入社会学。指两种原本独立的思想、信仰、制度要素或文化结构，在特定社会历史情境下，因内部逻辑与内在价值取向的高度契合而产生的“互惠吸引、自发结合与相互强化”机制。在比较教育与跨国[[Policy Borrowing\|政策借用]]研究中，该概念用于解释外来教育理念如何与本土文化传统产生深层共振，消解异己感并被成功[[Recontextualization\|再脉络化]]。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 596, 602)]]
+> 选择性亲和（Selective Affinity / Wahlverwandtschaft）最初由[[Johann Wolfgang von Goethe|歌德]]（Goethe）借用化学术语引入文学，后经[[Max Weber\|马克斯·韦伯]]（Max Weber）系统引入社会学。指两种原本独立的思想、信仰、制度要素或文化结构，在特定社会历史情境下，因内部逻辑与内在价值取向的高度契合而产生的“互惠吸引、自发结合与相互强化”机制。在比较教育与跨国[[Policy Borrowing\|政策借用]]研究中，该概念用于解释外来教育理念如何与本土文化传统产生深层共振，消解异己感并被成功[[Recontextualization\|再脉络化]]。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 596, 602)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 外来政策/理念与本土既有文化信念之间基于内在结构相似性与价值重合而发生的互惠结合与相互借力机制。
@@ -63,7 +65,7 @@ updated: 2026-11-03
 ---
 
 > [!feature] 核心要素
-> - **结构与逻辑相似性** — 外来中介工具与本土既有信念在核心逻辑上存在相互印证的基底（如[[Lev Vygotsky\|维果茨基]]社会文化理论与[[Confucius\|孔子]]启发式对话）。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, p. 596)]]
+> - **结构与逻辑相似性** — 外来中介工具与本土既有信念在核心逻辑上存在相互印证的基底（如[[Lev Vygotsky\|维果茨基]][[Sociocultural Theory|社会文化理论]]与[[Confucius\|孔子]]启发式对话）。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, p. 596)]]
 > - **互惠强化与解构异己感** — 借由本土传统为外来理念赋予合法性，同时借由外来理念实现本土传统的现代复兴。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, p. 602)]]
 > - **情境选择性** — 亲和是选择性地吸纳符合本土特定诉求（如攻克高阶考题与提升课堂效率）的构件，有别于全盘接受。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 601–602)]]
 

@@ -7,7 +7,7 @@ title: "Argument_Rowe_2023_ECNUROE"
 argument_key: "Argument_Rowe_2023_ECNUROE"
 argument_display_title: "Philanthrocapitalism and the state: Mapping the rise of venture philanthropy in public education in Australia"
 argument_kind: "journal-article"
-argument_related_count: 53
+argument_related_count: 54
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Bureaucracy]]"
   - "[[Consultocracy]]"
   - "[[Social Impact Investing]]"
+  - "[[Private Equity]]"
   - "[[Socioeconomic Status]]"
   - "[[Boundary Spanner]]"
   - "[[Knowledge Production]]"
@@ -70,7 +71,6 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Michael Traill]]"
-  - "[[Gary Rhoades]]"
   - "[[Bruno Latour]]"
   - "[[Diana Crane]]"
   - "[[David Gonski]]"
@@ -82,6 +82,7 @@ related_facts:
   - "[[Australian Schools Plus]]"
   - "[[Evidence for Learning]]"
   - "[[Australian Education Research Organisation]]"
+  - "[[McKinsey & Company]]"
   - "[[Bill & Melinda Gates Foundation]]"
   - "[[Accelerating Medicines Partnership]]"
   - "[[Education Endowment Foundation]]"
@@ -94,7 +95,7 @@ sources:
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-11-28
+updated: 2026-12-15
 ---
 ---
 
@@ -105,7 +106,7 @@ updated: 2026-11-28
 > 风险慈善并非单纯填补公立[[School Finances|学校经费]]缺口的利他善举，而是以商业投资逻辑和异层治理为特征的[[Philanthrocapitalism\|慈善资本主义]]运作；以[[Social Ventures Australia\|澳大利亚社会创投]]（Social Ventures Australia, SVA）为中枢的政策网络，通过系统性游说与制度装配，相继创设了[[Australian Schools Plus\|澳大利亚学校加计划]]（Australian Schools Plus）、[[Evidence for Learning\|证据学习中心]]（Evidence for Learning, E4L）及[[Australian Education Research Organisation\|澳大利亚教育研究组织]]（Australian Education Research Organisation, AERO）三大中介实体，促使国家从中心化科层分配者演变为积极扶持、资助并赋予私营资本特许免税地位的催化平台，从而将公共财富逆向导流至免税中介机构，迫使弱势公立学校竞逐项目赠款，并严重侵蚀了公共教育的民主透明度与制度问责。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 澳大利亚公立基础教育系统中的风险慈善政策网络，核心聚焦麦肯锡前高管发起的中枢机构 SVA 及其衍生培育的三大教育中介组织（Schools Plus、E4L、AERO）。
+> - **对象** 澳大利亚公立基础教育系统中的风险慈善政策网络，核心聚焦[[McKinsey & Company|麦肯锡]]前高管发起的中枢机构 SVA 及其衍生培育的三大教育中介组织（Schools Plus、E4L、AERO）。
 > - **张力** 传统公共教育科层治理的民主问责与公共财政公平分配，同跨国金融资本、顶级咨询顾问、保密政府补贴及非民选政策网络之间的深层结构性冲突。
 > - **贡献** 突破了既往政策网络研究中国家空心化与科层国家恒定主导的二元对立，实证揭示了异层国家实践（heterarchical state in practice）的具体机制，确证国家通过立法特许和定向财政补贴成为慈善资本主义的积极合谋者与制度担保人。
 
@@ -191,7 +192,7 @@ updated: 2026-11-28
 针对政策网络研究中关于国家治理空心化还是国家科层恒定主导的学术论争，澳大利亚的实证材料为超越二元对立提供了全新解释。
 
 > [!tension] 国家在政策网络中角色的学术[[Paradigm\|范式]]冲突
-> - **国家空心化范式（蓝方）** [[Gary Rhoades|罗兹]]（Rhodes, 1996）等学者主张无政府治理（governance without government），断言跨国咨询采购与政策网络已实质掏空民族国家的垂直主权与统治权威。
+> - **国家空心化范式（蓝方）** 罗兹（Rhodes, 1996）等学者主张无政府治理（governance without government），断言跨国咨询采购与政策网络已实质掏空民族国家的垂直主权与统治权威。
 > - **恒定科层国家范式（红方）** 传统国家学者（Han & Ye, 2017; Shiroma, 2014）坚持中央科层仍处于不可动摇的支配位置，政策网络仅是服从国家命令的工具性执行机制。
 
 澳大利亚的实证证据否定了单纯的国家空心化假说：国家并未退场，而是与[[Bureaucracy|科层制]]及市场机制相叠加，演化为鲍尔（Stephen J. Ball）所界定的异层治理（heterarchy）。
@@ -216,7 +217,7 @@ SVA 作为政策网络中枢，凭借严密的法人架构与跨国金融咨询�
 > - **成立时间 / 发起背景** 2002 年由麦肯锡公司（McKinsey & Company）荣休董事罗伯特·麦[[Diana Crane|克莱恩]]（Robert McLean）发起，前麦格理银行银行家[[Michael Traill\|迈克尔·特雷尔]]（Michael Traill）出任首任首席执行官。
 > - **发起盟友 / 资助网络** 联合安保集团（Australian Mutual Provident Society, [[Accelerating Medicines Partnership|AMP]]）、善心社（The Benevolent Society）及斯密斯家庭（The Smith Family）共同创设。
 > - **法人属性与资本规模** 依据《公司法》注册为担保有限公司，享有 [[Deductible Gift Recipient\|第一类可扣税赠款人]]（DGR1）免税资质，旗下管理逾 1.5 亿澳元的[[Social Impact Investing\|社会影响力投资]]基金，并下设 4 家全资子公司形成多层控股架构。
-> - **核心宗旨与运作方针** 将风险投资与私募股权纪律植入社会与教育公益，通过提供商业咨询、构建证据量规与孵化中介实体统摄治理权力。
+> - **核心宗旨与运作方针** 将风险投资与[[Private Equity|私募股权]]纪律植入社会与教育公益，通过提供商业咨询、构建证据量规与孵化中介实体统摄治理权力。
 
 在长达二十年的运作中，SVA 推动了一系列关键教育改革与法定中介机构创设。
 
