@@ -47,8 +47,8 @@ updated: 2026-12-15
 > **启发教育集团（Inspired Group）** 是 2012 年成立于英国伦敦、获 Oakley Capital Investments 资本支持的跨国营利性[[International Schools|国际学校]]集团。在[[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）对新纪元供给侧的分析中，该集团对老牌精英国际学校与欧洲家族办学集团的接盘整合，集中体现了[[Private Equity|私募股权]]约三至四年短期投资退出周期如何重塑传统国际学校的所有权结构。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 103)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 2012 年在英国伦敦创立，依托私募股权基金 Oakley Capital Investments 的资金支持开展全球并购。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 103)]]
-> - **总部地点 / 业务辐射** 总部设于英国伦敦；业务覆盖欧洲、非洲（肯尼亚）与中东（巴林）等地，2018 年运营 26 所学校、服务 26,000 名学生。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 103)]]
+> - **成立时间 / 创设背景** 2012 年在英国伦敦创立，依托私募股权基金 Oakley Capital Investments 的资金支持开展全球并购。
+> - **总部地点 / 业务辐射** 总部设于英国伦敦；业务覆盖欧洲、非洲（肯尼亚）与中东（巴林）等地，2018 年运营 26 所学校、服务 26,000 名学生。
 > - **法人属性与资本模式** 私募股权控股的跨国营利性教育集团，主要通过收购存量老牌国际学校网络实现规模扩张。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 103)]]
 
 ---
@@ -56,7 +56,7 @@ updated: 2026-12-15
 > [!org-evolution] 组织发展历程
 > - **2012–2015** **成立起步与跨国版图构建**
 >
->   在 Oakley Capital Investments 支持下于伦敦设立平台，陆续将非洲肯尼亚布鲁克豪斯学校（Brookhouse School）与中东巴林英国学校（British School of Bahrain）纳入资产组合。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 103)]]
+>   在 Oakley Capital Investments 支持下于伦敦设立平台，陆续将非洲肯尼亚布鲁克豪斯学校（Brookhouse School）与中东巴林英国学校（British School of Bahrain）纳入资产组合。
 >
 > - **2016–2018** **接盘欧洲老牌精英校与四年期私募轮转**
 >
@@ -65,8 +65,8 @@ updated: 2026-12-15
 ---
 
 > [!stat-cards]- 核心规模数据
-> - **26 / 26,000** 2018 年运营的学校总所数与在读学生总人数。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 103)]]
-> - **4 年** 旗下欧洲国际学校集团（ISE）从 2012 年被 HIG 收购到 2016 年转手之间的私募持股周期。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 103)]]
+> - **26 / 26,000** 2018 年运营的学校总所数与在读学生总人数。
+> - **4** （年）旗下欧洲国际学校集团（ISE）从 2012 年被 HIG 收购到 2016 年转手之间的私募持股周期。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 103)]]
 
 ---
 

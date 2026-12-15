@@ -1,6 +1,7 @@
 ---
 citation: "Windle, J., & Maire, Q. (2019). Beyond the global city: A comparative analysis of cosmopolitanism in middle-class educational strategies in Australia and Brazil. Discourse: Studies in the Cultural Politics of Education. https://doi.org/10.1080/01596306.2019.1573905"
-extracted_to: []
+extracted_to:
+  - "[[Argument_Windle_2019_Discourse]]"
 processed_date: 2026-12-15
 ---
 

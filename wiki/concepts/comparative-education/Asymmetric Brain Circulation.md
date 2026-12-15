@@ -9,21 +9,29 @@ aliases:
 summary: "人才国际循环网络中的不均衡流动状态，表现为高水平科研人才持续流向发达国家，而流入引智则主要依赖学术水平较低的地区，且本土化替代难以弥补流失质量。"
 type: concept
 domain: "comparative-education"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 18
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - "theme/science-policy"
   - "level/higher-education"
   - "region/global"
 related_concepts:
   - "[[Competitiveness]]"
+  - "[[Brain Drain]]"
+  - "[[International Education]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[English as a Medium of Instruction]]"
+  - "[[Study Abroad]]"
   - "[[Geopolitics]]"
+  - "[[Deglobalization]]"
+  - "[[Regionness]]"
   - "[[Variable]]"
   - "[[Research Universities]]"
   - "[[Scientific Mobility]]"
-related_theories: []
+related_theories:
+  - "[[Human Capital Theory]]"
 related_methods: []
 related_persons:
   - "[[Nikolas Rose]]"
@@ -32,10 +40,11 @@ related_facts:
   - "[[Community Innovation Survey]]"
 related_arguments:
   - "[[Argument_Dezhina_2022_ECO]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
 confidence: medium
 status: draft
 created: '2026-06-30'
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -46,7 +55,7 @@ updated: 2026-11-11
 > [!concept-lens] 概念透镜
 > - **含义** 指向科研人才国际流动网络中“高水平流出”与“低水平流入”的质量与结构非对称性。
 > - **用途** 帮助研究者诊断后发国家或转型期国家在实施“引智计划”时的实质成效，以及行政指标考核带来的注水现象。
-> - **边界** 区别于单纯的“人才流失（Brain Drain）”（仅关注流出） or “人才循环（Brain Circulation）”（默认双向等质循环），它强调的是**双向流动在学术水平上的不对等性和质量退化性**。([[Argument_Dezhina_2022_ECO\|Dezhina & Egerev, 2022, p. 41]])
+> - **边界** 区别于单纯的“[[Brain Drain|人才流失]]（Brain Drain）”（仅关注流出） or “人才循环（Brain Circulation）”（默认双向等质循环），它强调的是**双向流动在学术水平上的不对等性和质量退化性**。([[Argument_Dezhina_2022_ECO\|Dezhina & Egerev, 2022, p. 41]])
 
 ---
 
@@ -78,8 +87,8 @@ updated: 2026-11-11
 
 > [!dev-timeline] 概念演变
 > - **1960s–1980s — 单向人才流失（Brain Drain）** 学术界主要关注发展中国家单向流往发达国家的智力流失危机，视人才流动为零和博弈。
-> - **1990s–2000s — 开放式人才循环（Brain Circulation）** 经济全球化下，学界提出人才循环模型，认为学者在多国间的双向流动能促进技术扩散，形成多赢局面。
-> - **2010s 至今 — 地缘限制与非对称失衡** 随着[[Geopolitics|地缘政治]]逆全球化和部分国家学术环境收紧，学者发现人才循环有别于天然对等，非对称人才循环成为解释后发国家在面临外部限制与内部规制时，引智质量下滑和指标注水的核心分析透镜。([[Argument_Dezhina_2022_ECO\|Dezhina & Egerev, 2022, pp. 40–42]])
+> - **1990s–2000s — 开放式人才循环（Brain Circulation）** 经济全球化下，学界提出人才循环模型，认为学者在多国间的双向流动能促进技术扩散，形成多赢局面；在 K-12 [[International Education|国际教育]]领域，新兴经济体（如中国、越南与马来西亚）亦借推广[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools, GEMIS）抑制地理性[[Human Capital Theory|人力资本]]外流并激发“人才循环”效应，以吸引[[Study Abroad|海外留学]]群体（如中国“海归”）回流。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 99, 106–107)]]
+> - **2010s 至今 — 地缘限制与非对称失衡** 随着[[Geopolitics|地缘政治]][[Deglobalization|逆全球化]]和部分国家学术环境收紧，学者发现人才循环有别于天然对等，非对称人才循环成为解释后发国家在面临外部限制与内部规制时，引智质量下滑和指标注水的核心分析透镜。([[Argument_Dezhina_2022_ECO\|Dezhina & Egerev, 2022, pp. 40–42]])
 
 ---
 
@@ -89,7 +98,7 @@ updated: 2026-11-11
 > > 关于如何评价后发国家引智成效的学术分歧：
 > > 
 > > - **规模导向（官方政绩论）** 主张通过大幅增加外籍学者总量（即使主要来自独联体（CIS）国家或发展中国家）并提供极高的引智增长率，可以有效填补因历史和经济原因造成的高校科研人口缺口。([[Argument_Dezhina_2022_ECO\|Dezhina & Egerev, 2022, p. 41]])
-> > - **质量导向（学术生态论）** 指出在缺乏与顶尖科学强国高端学者对等交流的情况下，仅靠区域性学者流入和短期访问指标注水，不仅无法提升本土研究质量，反而由于缺乏实质性长期协作，浪费了大量学术卓越资金。([[Argument_Dezhina_2022_ECO\|Dezhina & Egerev, 2022, pp. 41–42]])
+> > - **质量导向（学术生态论）** 指出在缺乏与顶尖科学强国高端学者对等交流的情况下，仅靠[[Regionness|区域性]]学者流入和短期访问指标注水，不仅无法提升本土研究质量，反而由于缺乏实质性长期协作，浪费了大量学术卓越资金。([[Argument_Dezhina_2022_ECO\|Dezhina & Egerev, 2022, pp. 41–42]])
 
 ---
 
@@ -107,3 +116,4 @@ updated: 2026-11-11
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Dezhina_2022_ECO\|Dezhina and Egerev (2022)]] — 提出了俄罗斯在面临国际限制和卓越引智压力下所显现的非对称[[Scientific Mobility|学术流动]]模式，并展示了[[Project 5-100]]中的考核注水现象。
+> - [[Argument_Bunnell_2019_Emerald_Ch04|Bunnell (2019, Ch. 4)]] — 将“人才循环”拓展至 K-12 供给侧，揭示中越马等新兴经济体借引入 GEMIS 抑制人力资本外流并吸引海归回流的政策机制（pp. 99, 106–107）。

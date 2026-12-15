@@ -10,7 +10,7 @@ title: "Argument_Bunnell_2019_Emerald_Ch04"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch04"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch04"
 argument_kind: "book-chapter"
-argument_related_count: 50
+argument_related_count: 51
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -55,6 +55,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Variable]]"
   - "[[Quasi-market]]"
+  - "[[International Chinese Private Schools]]"
   - "[[Sino-Foreign Cooperation in Running Schools]]"
   - "[[Global Middle Class]]"
   - "[[Creativity]]"
@@ -236,7 +237,7 @@ updated: 2026-12-15
 
 > [!quad-grid] 中国 2017 年修法后分化出的四类国际化学校（p. 107）
 > - **外籍人员子女学校（SCFWs）** 全称 Schools for Children of Foreign Workers，仅限外籍或持外国护照的华人子女入读，受政策限制尚未向中国籍学生全面开放。
-> - **民办国际化学校（ICPSs）** 全称 International Chinese Private Schools，由中方控股且可招收中国籍学生（如德威、惠灵顿模式），15 岁起可采用国际课程，构成核心增长区。
+> - **[[International Chinese Private Schools|民办国际化学校]]（ICPSs）** 全称 International Chinese Private Schools，由中方控股且可招收中国籍学生（如德威、惠灵顿模式），15 岁起可采用国际课程，构成核心增长区。
 > - **[[Sino-Foreign Cooperation in Running Schools|中外合作办学]]项目** 依托中外双方办学主体合作设立的跨境课程与学校实体。
 > - **公立学校国际部** 设于国内公立高中体制内的国际课程班，承接本地升学与出国分流需求。
 

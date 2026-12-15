@@ -54,8 +54,8 @@ updated: 2026-12-15
 > **必益教育（British Education Ltd.，简称 BE Education）** 是 2003 年由伊顿公学校友威廉·文伯根（William Venbergen）创立的[[International Education|国际教育]]服务与跨国办学中介机构，自称为中国领先的国际教育服务商。在[[International Schools|国际学校]]供给侧研究中，[[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）将其视为新纪元新兴商业中间人（Middlemen）的典型代表，通过协助英国精英私立学校在华批量落地分校，巩固了绕开传统区域[[International Schools Association|国际学校协会]]的替代性供应链。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 105)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 2003 年由英国伊顿公学校友威廉·文伯根创立，最初面向中国家庭提供通往英国顶尖私立学校的升学咨询与安置服务。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 105)]]
-> - **业务辐射与资本动向** 深耕中国内地市场并连接英国私立学校网络；2017 年媒体报道其曾酝酿以 3 亿英镑估值在伦敦证券交易所上市（Bow, 2017）。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 105)]]
+> - **成立时间 / 创设背景** 2003 年由英国伊顿公学校友威廉·文伯根创立，最初面向中国家庭提供通往英国顶尖私立学校的升学咨询与安置服务。
+> - **业务辐射与资本动向** 深耕中国内地市场并连接英国私立学校网络；2017 年媒体报道其曾酝酿以 3 亿英镑估值在伦敦证券交易所上市（Bow, 2017）。
 > - **法人属性与定位** 营利性[[Transnational Education|跨国教育]]咨询与学校合作开发机构，兼具升学中介与海外[[Satellite College|卫星学院]]落地推手双重职能。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 105)]]
 
 ---
@@ -63,7 +63,7 @@ updated: 2026-12-15
 > [!org-evolution] 组织发展历程
 > - **2003–2015** **英国私校升学桥梁建构期**
 >
->   以“通往英国教育的桥梁”为定位，在中国市场开展英国顶尖私立中学[[Study Abroad|留学]]规划与入学安置咨询业务。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 105)]]
+>   以“通往英国教育的桥梁”为定位，在中国市场开展英国顶尖私立中学[[Study Abroad|留学]]规划与入学安置咨询业务。
 >
 > - **2016–2018** **在华品牌分校批量落地与上市筹划期**
 >

@@ -1672,6 +1672,16 @@
     ]
   },
   {
+    "title": "International Chinese Private Schools",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/International Chinese Private Schools.md",
+    "aliases": [
+      "民办国际化学校",
+      "中国化国际民办学校",
+      "ICPSs"
+    ]
+  },
+  {
     "title": "International Large-Scale Assessments",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/International Large-Scale Assessments.md",
@@ -22533,6 +22543,16 @@
       "合作式竞争",
       "cooperative-competitive",
       "Fülöp competition"
+    ]
+  },
+  {
+    "title": "Cosmopolitan Cultural Capital",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Cosmopolitan Cultural Capital.md",
+    "aliases": [
+      "世界主义文化资本",
+      "Cosmopolitan Capital",
+      "世界主义资本"
     ]
   },
   {
@@ -60805,6 +60825,11 @@
     "title": "Argument_Verger_2019_Discourse",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Verger_2019_Discourse.md"
+  },
+  {
+    "title": "Argument_Windle_2019_Discourse",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Windle_2019_Discourse.md"
   },
   {
     "title": "Argument_Cheung_2021_ECNUROE",
