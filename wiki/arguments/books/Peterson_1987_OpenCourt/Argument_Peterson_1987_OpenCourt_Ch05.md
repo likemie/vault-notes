@@ -10,7 +10,7 @@ title: "Argument_Peterson_1987_OpenCourt_Ch05"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch05"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch05"
 argument_kind: "book-chapter"
-argument_related_count: 42
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -48,9 +48,11 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Space of Places]]"
   - "[[Research Utilization]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Area Studies]]"
   - "[[Grandes Ecoles]]"
   - "[[Attrition]]"
+  - "[[Symbolic Capital]]"
   - "[[Student Attitude]]"
 related_persons:
   - "[[Louis Mountbatten]]"
@@ -63,6 +65,7 @@ related_persons:
   - "[[Rob Kitchin]]"
 related_facts:
   - "[[United World Colleges]]"
+  - "[[Ford Foundation]]"
   - "[[William T. Grant Foundation]]"
   - "[[Education Resources Information Center]]"
   - "[[Transformation of Singapore International School into United World College of South East Asia]]"
@@ -79,7 +82,7 @@ related_methods:
   - "[[Fieldwork]]"
 status: draft
 created: 2026-08-24
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 ---
 
@@ -240,7 +243,7 @@ updated: 2026-12-13
 > - **20 / £10K** 分别捐助超过这两个数额的英国工业公司数量（家）与单笔捐助额（英镑），早期尤以威尔士钢铁企业为主；英国以外来源极少。首校的资金结构因此难以直接支持同时在海外新建书院（p. 101）。
 
 
-基金会方面，达尔弗顿信托（Dulverton Trust）与伯纳德·桑利慈善基金会（Bernard Sunley Charitable Foundation）是两项主要来源，福特基金会（Ford Foundation）、[[William T. Grant Foundation|格兰特基金会]]（Grant Foundation）、利弗休姆信托（Leverhulme Trust）和后来的蒙巴顿纪念信托（Mountbatten Memorial Trust）也提供重要资助。
+基金会方面，达尔弗顿信托（Dulverton Trust）与伯纳德·桑利慈善基金会（Bernard Sunley Charitable Foundation）是两项主要来源，[[Ford Foundation|福特基金会]]（Ford Foundation）、[[William T. Grant Foundation|格兰特基金会]]（Grant Foundation）、利弗休姆信托（Leverhulme Trust）和后来的蒙巴顿纪念信托（Mountbatten Memorial Trust）也提供重要资助。
 
 ---
 
@@ -704,7 +707,7 @@ updated: 2026-12-13
 > - **时间／地点** 1974 年 6 月，杜伊诺城堡（Duino Castle）。
 > - **关键主体** 意大利创办联盟、UWC 国际办公室、来自奥地利、西德、匈牙利、意大利、马耳他、荷兰、瑞士、英国、美国和欧洲经济共同体的教育人员，以及大西洋学院师生。
 > - **制度背景** 锡斯蒂亚纳悬崖校址不够合适且未能落实，项目需要在课程、地方服务和实际空间之间重新建立联系。
-> - **触发／决定** 会议以 IB 为学术基础，确定英语授课、意大利语与斯洛文尼亚语学习、阿拉伯研究、成人教育以及地方探险与服务方向；城堡和村庄建筑也由会议场所转化为新的选址可能（pp. 117–118）。
+> - **触发／决定** 会议以 IB 为学术基础，确定[[English as a Medium of Instruction|英语授课]]、意大利语与斯洛文尼亚语学习、阿拉伯研究、成人教育以及地方探险与服务方向；城堡和村庄建筑也由会议场所转化为新的选址可能（pp. 117–118）。
 
 > [!ref-table]- 1974 年杜伊诺教育会议形成的课程与社区建议
 > | 主题 | 建议 | 地方依据 |
@@ -857,7 +860,7 @@ updated: 2026-12-13
 #### 永久中心设想：把合作、空间与共同收入结合
 
 > [!case] 蒙巴顿国际教育中心设想试图把合作写进共同空间
-> 1978 年，埃里克·韦斯午宴上的支持者小组讨论以伦敦永久中心纪念蒙巴顿八十岁生日。方案计划让 UWC 与国际文凭办公室共享建筑和技术设施，同时把其他合作国际组织的租金作为部分经常收入。中心既是纪念设施，也是解决办公室空间、技术共享和稳定财政的组织方案。蒙巴顿接受设想后，详细安排如何联系美国支持者，准备把生日纪念转化为新一轮筹款。计划没有在其生前完成，却延续了将象征资本转化为制度基础设施的工作方式（p. 129）。
+> 1978 年，埃里克·韦斯午宴上的支持者小组讨论以伦敦永久中心纪念蒙巴顿八十岁生日。方案计划让 UWC 与国际文凭办公室共享建筑和技术设施，同时把其他合作国际组织的租金作为部分经常收入。中心既是纪念设施，也是解决办公室空间、技术共享和稳定财政的组织方案。蒙巴顿接受设想后，详细安排如何联系美国支持者，准备把生日纪念转化为新一轮筹款。计划没有在其生前完成，却延续了将[[Symbolic Capital|象征资本]]转化为制度基础设施的工作方式（p. 129）。
 
 > [!framework-table] 永久中心设想中的多重功能
 > | 功能 | 具体安排 | 试图解决的问题 |

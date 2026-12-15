@@ -547,6 +547,15 @@
     ]
   },
   {
+    "title": "Anchor School",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Anchor School.md",
+    "aliases": [
+      "锚定学校",
+      "Anchor Schools"
+    ]
+  },
+  {
     "title": "Anthropocene Educational Space",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Anthropocene Educational Space.md",
@@ -1028,6 +1037,14 @@
     ]
   },
   {
+    "title": "Duality of Precarity",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Duality of Precarity.md",
+    "aliases": [
+      "双重脆弱性"
+    ]
+  },
+  {
     "title": "Ecological Justice",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Ecological Justice.md",
@@ -1150,6 +1167,18 @@
     "path": "wiki/concepts/comparative-education/Encyclopaedism.md",
     "aliases": [
       "百科全书主义"
+    ]
+  },
+  {
+    "title": "English as a Medium of Instruction",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/English as a Medium of Instruction.md",
+    "aliases": [
+      "英语媒介教学",
+      "英语授课",
+      "英语作为教学语言",
+      "EMI 教育",
+      "English Medium of Instruction"
     ]
   },
   {
@@ -1285,6 +1314,16 @@
     "aliases": [
       "嵌入几何学",
       "insertion geometries"
+    ]
+  },
+  {
+    "title": "GIAC Zone",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/GIAC Zone.md",
+    "aliases": [
+      "GIAC 地带",
+      "海湾、印度与东盟加中国增长带",
+      "The GIAC Zone"
     ]
   },
   {
@@ -2715,6 +2754,15 @@
       "比较教育中的民族国家单位",
       "Nation-State as the Unit of Analysis",
       "Nation-State as Unit of Comparison"
+    ]
+  },
+  {
+    "title": "Third Culture Indigenous Kids",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Third Culture Indigenous Kids.md",
+    "aliases": [
+      "第三文化本土孩子",
+      "TCIK"
     ]
   },
   {
@@ -23441,6 +23489,15 @@
     "aliases": [
       "象征边界",
       "符号边界"
+    ]
+  },
+  {
+    "title": "Symbolic Capital",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Symbolic Capital.md",
+    "aliases": [
+      "符号资本",
+      "象征资本"
     ]
   },
   {
@@ -50534,6 +50591,17 @@
     "subtype": "program"
   },
   {
+    "title": "2014 Indonesia International School Regulation",
+    "type": "fact",
+    "path": "wiki/facts/indonesia/2014 Indonesia International School Regulation.md",
+    "aliases": [
+      "2014 年印尼国际学校整顿事件",
+      "2014 年印度尼西亚国际学校整顿",
+      "雅加达国际学校更名事件"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Sumpah Pemuda",
     "type": "fact",
     "path": "wiki/facts/indonesia/Sumpah Pemuda.md",
@@ -59329,6 +59397,11 @@
     "title": "Argument_Bunnell_2019_Emerald_Ch02",
     "type": "argument",
     "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+  },
+  {
+    "title": "Argument_Bunnell_2019_Emerald_Ch03",
+    "type": "argument",
+    "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
   },
   {
     "title": "Argument_Cheng_2026_KeJiChuangXin",

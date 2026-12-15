@@ -8,10 +8,10 @@ aliases:
 summary: "非英语母语国家顶尖高等教育机构为了破除国际生源语言壁垒、提升全球学术影响力与国际化水平，在本科与研究生阶段以英语讲授学术专业课程并授予学位的课程教学机制。"
 type: concept
 domain: "higher-education"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/higher-education
   - theme/higher-education
@@ -23,22 +23,26 @@ related_arguments:
 related_concepts:
   - "[[Study Abroad]]"
   - "[[Scientific Mobility]]"
+  - "[[English as a Medium of Instruction]]"
+  - "[[Bilingual Education Policy]]"
   - "[[Heterogeneity]]"
   - "[[Competitiveness]]"
 related_facts:
   - "[[Bologna Process]]"
   - "[[Double First-Class Initiative]]"
   - "[[AidData]]"
+related_theories:
+  - "[[Effectively Maintained Inequality]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] English-Medium Instruction in Higher Education
-> 高等教育全英文授课（English-Medium Instruction in Higher Education, EMI），指在非英语作为母语或官方主导语言的国家的大学及科研院所中，直接采用英语作为课堂讲授、教材选用、学术考核和毕业学位成果撰写主要媒介语言的教学与课程组织机制，旨在快速破除跨国[[Study Abroad|留学]]生的民族语言壁垒，直接接入全球高等教育与[[Scientific Mobility|学术流动]]市场。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 23, 27–28)]]
+> 高等教育全英文授课（English-Medium Instruction in Higher Education, [[Effectively Maintained Inequality|EMI]]），指在非英语作为母语或官方主导语言的国家的大学及科研院所中，直接采用英语作为课堂讲授、教材选用、学术考核和毕业学位成果撰写主要媒介语言的教学与课程组织机制，旨在快速破除跨国[[Study Abroad|留学]]生的民族语言壁垒，直接接入全球高等教育与[[Scientific Mobility|学术流动]]市场。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 23, 27–28)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向非英语国家大学在教学语言层面的战略性制度借径，通过吸纳全球学术通用语（Lingua Franca）扩大国际办学辐射面。
@@ -46,13 +50,13 @@ updated: 2026-11-11
 > - **边界** 该概念特指将英语作为讲授非语言学专业（如临床医学、土木工程、计算机科学）的教学媒介，不涵盖以英语语言或文学本身为专门研究对象的单一外语专业教学。
 
 > [!citation-card] 制度借径与国际生源吸纳
-> 面对国际留学生的语言壁垒与地理距离，中国顶尖大学广泛推行了全英文授课机制，三分之二的高水平大学提供了英语授课的课程或学位项目，这构成了吸引广大发展中国家青年求学的重要吸纳渠道。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 28)]]
+> 面对国际留学生的语言壁垒与地理距离，中国顶尖大学广泛推行了全英文授课机制，三分之二的高水平大学提供了[[English as a Medium of Instruction|英语授课]]的课程或学位项目，这构成了吸引广大发展中国家青年求学的重要吸纳渠道。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 28)]]
 >
 > *Two-thirds of the top 351 HEIs in China teach courses or full programs of study in English, offering a powerful draw for international students seeking accessible, cost-effective education in a global lingua franca.*
 
 > [!boundary]- 概念边界
 > - 不等于 外语专业教育（Foreign Language Education）：外语专业教育以培养翻译、文学或语言学人才为目标，全英文授课将英语作为学习临床医学、工程技术或现代经济学专业知识的功能性工具。
-> - 不等于 双语教学（Bilingual Education）：双语教学通常要求本土语言与外语在课堂中按一定比例穿插使用，全英文授课要求核心课程教材、讲授与学术评估实现全英文覆盖。
+> - 不等于 双语教学（[[Bilingual Education Policy|Bilingual Education]]）：双语教学通常要求本土语言与外语在课堂中按一定比例穿插使用，全英文授课要求核心课程教材、讲授与学术评估实现全英文覆盖。
 
 ---
 

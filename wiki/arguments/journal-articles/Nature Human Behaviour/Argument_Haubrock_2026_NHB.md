@@ -62,6 +62,8 @@ related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Citizen Science]]"
   - "[[Discourse]]"
+  - "[[Symbolic Capital]]"
+  - "[[Brain Drain]]"
   - "[[Linguistic Injustice in Science]]"
   - "[[Slow Science]]"
   - "[[Block Grants]]"
@@ -96,17 +98,17 @@ sources:
 part_of:
 status: active
 created: 2026-11-03
-updated: 2026-11-11
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Haubrock_2026_NHB"
 argument_key: "Argument_Haubrock_2026_NHB"
 argument_display_title: "How contemporary academic structures constrain scientific creativity and hold back early-career researchers"
 argument_kind: "journal-article"
-argument_related_count: 48
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Nature Human Behaviour"
 publisher: "Nature Publishing Group"
 ---
@@ -252,7 +254,7 @@ publisher: "Nature Publishing Group"
 > [!mechanism] 发表通胀与选题平庸化的自适应循环
 > 为了争夺有限的版面与期刊关注度，学者被迫将精力投向叙事过度包装与热点追逐，以低风险、可快速见刊的小步迭代成果维持履历声望，直接导致学术成果的大规模劣质化与垃圾化（Junkification）。
 
-> [!tension] 评价导向张力｜期刊声望符号资本与成果实质科学价值的脱钩
+> [!tension] 评价导向张力｜期刊声望[[Symbolic Capital|符号资本]]与成果实质科学价值的脱钩
 > - **期刊声望符号资本** 高校与资助机构高度依赖[[Journal Impact Factor|期刊影响因子]]（Journal Impact Factor, JIF）与期刊引证报告（Journal Citation Reports, JCR）分区作为人才选拔的代理指标，诱发对顶刊标签的盲目崇拜。
 > - **成果实质科学价值** 实证计量证实期刊内部成果被引呈极端重尾偏斜（Seglen, 1997），顶端 15% 成果贡献了全刊一半以上被引，期刊影响因子无法推导单篇论著的实质学术质量；且慢热型突破与野外实地长周期研究在短期引文窗口内遭遇系统性低估。
 
@@ -271,7 +273,7 @@ publisher: "Nature Publishing Group"
 
 > [!implication] 全球科研资源失衡对认知多样性与人才生态的冲击
 > - **边缘地区探索范式边缘化** 高收入国家吸纳绝大多数研发资金，剥夺了全球南方低资源团队的试错机会，导致特定本土情境、野外实践与长周期[[Fieldwork|田野调查]]等范式遭到系统性漠视。
-> - **中心—依附格局与人才流失** 欠发达地区学者被迫流向核心资源中心，导致严重的[[Academic Brain Drain|学术智力外流]]（Academic Brain Drain），移居后面临签证身份与用工壁垒的双重规训，进一步固化了全球学术生产的中心—依附格局。
+> - **中心—依附格局与[[Brain Drain|人才流失]]** 欠发达地区学者被迫流向核心资源中心，导致严重的[[Academic Brain Drain|学术智力外流]]（Academic Brain Drain），移居后面临签证身份与用工壁垒的双重规训，进一步固化了全球学术生产的中心—依附格局。
 > - **非英语母语学者的语言税与表达壁垒** 全球学术交流对英语的绝对垄断构成了[[Linguistic Injustice in Science|科学出版语言不公]]（Clavero, 2010），非英语母语学者承担了沉重的语言转换与润色成本，审稿环节频遭基于语言流畅度而非学术质量的隐性偏见，进一步剥夺了全球南方与非英语区域学者的学术可见度。
 
 > [!sub-claim] 2. 巨额项目追求稳妥交账排挤了真正敢冒险的小团队

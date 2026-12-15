@@ -10,7 +10,7 @@ aliases:
 summary: "科研人员向学术领域贡献与传播知识单元的速率，通常以同行评审出版物数量度量；实证表明人均年均产出在百年尺度上保持约2篇的长期稳定，在个体层面呈现极度不均衡的对数正态长尾分布，且单纯生产力与长远学术影响存在实质性脱钩。"
 type: concept
 domain: "science-policy"
-related_count: 52
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Big Science]]"
   - "[[Social Regime]]"
+  - "[[Symbolic Capital]]"
   - "[[Hot Streak]]"
   - "[[Document]]"
   - "[[Coauthorship Network]]"
@@ -81,7 +82,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-10-29"
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -101,7 +102,7 @@ updated: 2026-12-07
 
 > [!boundary]- 概念边界
 > - 区别于 学术影响力（Scientific Impact）：生产力是成果产出的供给端速率指标；影响力取决于学术界同行的后续引用、检验与吸收深度。
-> - 区别于 学术声望（Scientific Eminence）：声望是学术共同体与[[Social Regime|社会体制]]赋予学者地位的符号资本；尽管高产学者往往享有较高声望，但极少数凭借个别划时代突破奠定历史地位的学者并不依赖高产维持声誉。
+> - 区别于 学术声望（Scientific Eminence）：声望是学术共同体与[[Social Regime|社会体制]]赋予学者地位的[[Symbolic Capital|符号资本]]；尽管高产学者往往享有较高声望，但极少数凭借个别划时代突破奠定历史地位的学者并不依赖高产维持声誉。
 > - 区别于 [[Hot Streak|学术爆发期]]：爆发期指学者单篇成果质量与影响力的局部跳升，在此期间年均发文生产力保持基线平稳。
 > - 区别于 教学与服务贡献：[[Document|文献]]计量视域下的生产力仅统计出版物，排除了指导研究生、同行评议、编委会服务与社会公共参与等深层学术职能。
 

@@ -9,7 +9,7 @@ aliases:
 summary: "源自涂尔干宗教社会学并由伯恩斯坦等学者引入教育知识社会学的核心二元分析构念。该构念依据知识与外在现实的关系，将教育知识划分为追求内在自足与他者性的‘神圣知识’，以及依附于市场交换与任务功利的‘世俗知识’，用以揭示学校课程形态如何分化学习者的理性取向与阶层身份认同。"
 type: concept
 domain: "curriculum"
-related_count: 21
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -20,14 +20,17 @@ tags:
   - paradigm/critical
 related_concepts:
   - "[[Construct]]"
+  - "[[Instrumental Rationality]]"
   - "[[Curricular Form]]"
   - "[[Champ]]"
   - "[[Critical Thinking]]"
+  - "[[Symbolic Capital]]"
   - "[[Technical Rationality]]"
   - "[[Habitus]]"
   - "[[Symbolic Boundary]]"
   - "[[Educational Meritocracy]]"
   - "[[Discourse]]"
+  - "[[Pedagogic Identity]]"
   - "[[Neoliberalism]]"
   - "[[Liberal Education]]"
   - "[[Bureaucracy]]"
@@ -43,19 +46,20 @@ related_instruments:
 related_persons:
   - "[[Basil Bernstein]]"
   - "[[Michael W. Apple]]"
+  - "[[Leonel Lim]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Lim_2015_CurricInq]]"
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] Sacred and Profane Knowledge
-> 神圣知识与世俗知识（Sacred and Profane Knowledge）是教育知识社会学用以阐释课程知识分化与符号控制的代码[[Construct|构念]]。该构念依据知识组织形式及其与外部现实的绝缘程度，将学校知识区分为两种对立形态：神圣知识强调知识自身的“他者性”（otherness），具有内在自足、自我封闭与自恋式认同特征，与世俗经济利害保持严格绝缘；世俗知识则立足于知识的“财产属性”（property aspect），依附于工具理性与具体任务，以换取外部市场价值和应对评价问责为导向。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 475, 483–487)]]
+> 神圣知识与世俗知识（Sacred and Profane Knowledge）是教育知识社会学用以阐释课程知识分化与符号控制的代码[[Construct|构念]]。该构念依据知识组织形式及其与外部现实的绝缘程度，将学校知识区分为两种对立形态：神圣知识强调知识自身的“他者性”（otherness），具有内在自足、自我封闭与自恋式认同特征，与世俗经济利害保持严格绝缘；世俗知识则立足于知识的“财产属性”（property aspect），依附于[[Instrumental Rationality|工具理性]]与具体任务，以换取外部市场价值和应对评价问责为导向。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 475, 483–487)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向知识在课程传递中被赋予的符号神圣性或世俗功利性，以及由此形塑的学生主体认知取向。
@@ -65,7 +69,7 @@ updated: 2026-11-19
 > [!citation-card|notitle] 知识的神圣自足与世俗消费属性
 > [[Basil Bernstein|伯恩斯坦]]在论述通过神圣与世俗知识范畴所建构的身份与社会关系时指出，前者源于对知识“他者性”的领会，后者则以知识的“财产属性”为基础。在工具理性主导下，曾被视为高地位知识的[[Critical Thinking|批判性思维]]在具体任务情境中被展现为一种实践，呈现出世俗的“可消费”特征，其价值仅体现在能否产生外在交换价值；反观精英学校，神圣知识与经济理性的世俗性保持绝缘，旨在涵育具有贵族担当意识的未来领袖。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 475, 486)]]
 >
-> *We explore these differences by drawing upon Bernstein’s discussion of the identities and social relations constructed through the categories of sacred and profane knowledge — the former driven by an appreciation of the “otherness” of knowledge, the latter predicated on its “property” aspect... Historically, elite educational institutions have founded their symbolic capital as “guardians of intrinsic educational values” on precisely the insulation between the “sacred” knowledge they consecrate and the “profanity” of economic rationalities.*
+> *We explore these differences by drawing upon Bernstein’s discussion of the identities and social relations constructed through the categories of sacred and profane knowledge — the former driven by an appreciation of the “otherness” of knowledge, the latter predicated on its “property” aspect... Historically, elite educational institutions have founded their [[Symbolic Capital|symbolic capital]] as “guardians of intrinsic educational values” on precisely the insulation between the “sacred” knowledge they consecrate and the “profanity” of economic rationalities.*
 
 > [!boundary]- 概念边界
 > - 不等于 [[Technical Rationality]] — 技术理性偏重于手段对预设目标的有效性计算；世俗知识涵盖技术理性，但神圣与世俗知识构念更进一步探究知识与精神认同、社会声望及阶级[[Habitus|惯习]]之间的符号区隔机制。
@@ -133,8 +137,8 @@ updated: 2026-11-19
 > [!dev-timeline] 概念演变
 > - **1915 — 宗教社会学奠基** 埃米尔·涂尔干（Émile Durkheim）在《宗教生活的基本形式》中提出神圣与世俗的二元划分，阐明社会秩序赖以建立的根本分类范畴。
 > - **1977, 2000 — 教育代码理论转换** 巴兹尔·伯恩斯坦（Basil Bernstein）将该范畴引入教育知识社会学，用以剖析学科分类、教学[[Discourse|话语]]的绝缘屏障及知识的他者性与财产属性。
-> - **2002 — 官方教学身份抗争** 约翰·贝克（John Beck）运用该框架考察[[Neoliberalism|新自由主义]]教育改革，揭示专业主义神圣知识抵御外在市场工具化介入的象征斗争。
-> - **2015 — 批判性思维实证检验** 莱昂·林（Leonel Lim）与迈克尔·阿普尔（Michael W. Apple）通过新加坡学校田野，论证神圣与世俗知识的课程形态区隔是唯才是用社会中维系阶层特权的核心机制。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 475, 485–487)]]
+> - **2002 — [[Pedagogic Identity|官方教学身份]]抗争** 约翰·贝克（John Beck）运用该框架考察[[Neoliberalism|新自由主义]]教育改革，揭示专业主义神圣知识抵御外在市场工具化介入的象征斗争。
+> - **2015 — 批判性思维实证检验** 莱昂·林（[[Leonel Lim]]）与迈克尔·阿普尔（Michael W. Apple）通过新加坡学校田野，论证神圣与世俗知识的课程形态区隔是唯才是用社会中维系阶层特权的核心机制。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 475, 485–487)]]
 
 ---
 

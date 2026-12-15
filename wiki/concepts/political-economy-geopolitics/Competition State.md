@@ -9,10 +9,10 @@ aliases:
 summary: "政治经济学与教育社会学核心理论概念，指国家核心治理理性从战后福利国家提供去商品化的社会公平保障，转向在经济全球化压力下动员公共资源与教育系统以服务于国家在全球知识经济中的竞争力"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/political-economy
   - theme/welfare-state
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Regimes of Truth]]"
   - "[[Exogenous Privatisation]]"
   - "[[Nation Branding]]"
+  - "[[Symbolic Capital]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Governmentality]]"
@@ -52,10 +53,11 @@ related_facts:
   - "[[GATS and Trade in Education Services]]"
 related_arguments:
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 ---
@@ -135,7 +137,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990 年代 — 政治经济学提出** 菲利普·瑟尼（Cerny, 1990, 1997）系统提出竞争国家概念，分析全球金融流动如何瓦解凯恩斯主义福利国家的经济基础，迫使国家转变为促进市场效率与企业竞争力的代理人。
+> - **1990 年代 — 政治经济学提出** 菲利普·瑟尼（Cerny, 1990, 1997）系统提出竞争国家概念，分析全球金融流动如何瓦解[[Tim Cain|凯恩]]斯主义福利国家的经济基础，迫使国家转变为促进市场效率与企业竞争力的代理人。
 > - **2000 年代 — 北欧教育社会学吸纳** 汉努·西莫拉（Simola, 2008）等学者将竞争国家框架引入北欧教育改革分析，追踪芬兰如何在坚持平等修辞的同时悄然推进教育绩效问责与质量治理。
 > - **2010 年代至今 — 服务贸易与微观治理延伸** 库尔蒂（[[Argument_Kuortti_2025_JEdPolicy|Kuortti, 2025]]）等学者进一步将竞争国家理论延伸至微观[[Governmentality|治理术]]与教育出口，论证国家如何通过微专业培训与[[Quasi-market|准市场]]生态将个体教师重构为全球竞争的微观承担者。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 378–380)]]
 
@@ -164,7 +166,7 @@ updated: 2026-12-08
 > | [[Educational Privatisation]] | 概念 | 竞争国家为了提升产业活力常采纳公私合营与[[Exogenous Privatisation\|外生性私有化]]手段。 |
 > | [[Education Export]] | 概念 | 教育出口是竞争国家动员公共资源参与全球知识市场交易的典型战略。 |
 > | [[Quasi-market]] | 概念 | 竞争国家在公共部门内部扶持准市场以测试和孵化商业产品。 |
-> | [[Nation Branding]] | 概念 | 竞争国家高度依赖国家品牌化将公共制度声誉转化为经济符号资本。 |
+> | [[Nation Branding]] | 概念 | 竞争国家高度依赖国家品牌化将公共制度声誉转化为经济[[Symbolic Capital\|符号资本]]。 |
 
 ---
 

@@ -53,11 +53,15 @@ related_concepts:
   - "[[Peer Assessment]]"
   - "[[Visible Learning]]"
   - "[[Epistemology]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Discourse]]"
   - "[[Reliability]]"
+  - "[[Instructional Design]]"
+  - "[[Student Attitude]]"
   - "[[Co-regulated Learning]]"
   - "[[Dialogue in Education]]"
   - "[[Learning Strategies]]"
+  - "[[Metacognition]]"
   - "[[Formative Assessment]]"
   - "[[International Education]]"
   - "[[Task Structure]]"
@@ -100,6 +104,7 @@ related_facts:
   - "[[National Institute of Education]]"
   - "[[Singapore-Cambridge GCE Ordinary Level]]"
   - "[[Primary School Leaving Examination]]"
+  - "[[Hauptschule]]"
   - "[[Singapore Ministry of Education]]"
 related_arguments: []
 sources:
@@ -107,16 +112,16 @@ sources:
 part_of: ""
 status: active
 created: 2026-11-18
-updated: 2026-12-01
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hogan_2013_ROE"
 argument_key: "Argument_Hogan_2013_ROE"
 argument_display_title: "Assessment and the logic of instructional practice in Secondary 3 English and mathematics classrooms in Singapore"
 argument_kind: "journal-article"
-argument_related_count: 68
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 73
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Review of Education"
 book_title: ""
@@ -183,7 +188,7 @@ issuing_organization: ""
 > | **教师调查**<br><small>Panel 2 Survey</small> | 样本班级授课教师及全岛公立中学教师群体 | **120** 名任课教师专业信念专项问卷<br><small>结合全岛 2000+ 名中学教师教学影响普查常模</small> |
 > | **课堂录像**<br><small>Panel 3 Video</small> | 样本学校子样本班级之中三常态课 | **624** 节中三常态课多机位实地录像（涵盖数学与英语）<br><small>由专业观察员完成细粒度[[Transcription in Qualitative Research\|转录]]与行为编码</small> |
 > | **课业制品**<br><small>Panel 5 Artifacts</small> | 样本班级课堂教材、配套练习册、学生作业本及校内阶段试卷 | **数百份**真实作业与统考模拟任务制品<br><small>基于真实智力成就（AIQ）标准评估任务认知复杂度</small> |
-> | **[[Qualitative Interview\|质性访谈]]**<br><small>Teacher Interviews</small> | 中三一线数学与英语授课教师 | **115** 名教师深度半结构化录音访谈转录材料<br><small>单人访谈时长 45–60 分钟</small> |
+> | **[[Qualitative Interview\|质性访谈]]**<br><small>Teacher Interviews</small> | 中三一线数学与[[English as a Medium of Instruction\|英语授课]]教师 | **115** 名教师深度半结构化录音访谈转录材料<br><small>单人访谈时长 45–60 分钟</small> |
 > | **制度场域**<br><small>Institutional Context</small> | 新加坡南洋理工大学[[National Institute of Education\|国立教育学院]]教育研究中心（[[Centre for Research in Pedagogy and Practice\|CRPP]]） | [[Core 2 Research Program\|核心教学研究计划二期（Core 2 Research Program）]]<br><small>处于“少教多学”改革与全国高利害统考博弈之真实情境</small> |
 
 ---
@@ -247,7 +252,7 @@ issuing_organization: ""
 
 > [!sub-claim] 2. 教师高强度主导示范讲解与阶段复习
 
-> [!result-reading] 直接教学实施均分与显性教学设计规程（Good & Brophy, 2003; Rosenshine & Stevens, 1986）
+> [!result-reading] 直接教学实施均分与显性[[Instructional Design|教学设计]]规程（Good & Brophy, 2003; Rosenshine & Stevens, 1986）
 > - **高位运行的教学均分** 直接教学模型检验表明，教师示范、复习检查与内容结构化构成了维持课堂节奏的核心规程。直接教学整体均分在两门学科中均达到 3.53–3.61 的高位，其中示范演练与教学时间最大化均分逼近 3.90。
 > - **严密的知识传授逻辑** 在直接教学构件内部，教师示范与复习直接预测了提问频率与练习频率，展现出由呈现、引导到独立操练的严密知识传授逻辑，符合经典显性教学设计规程。
 
@@ -291,7 +296,7 @@ issuing_organization: ""
 
 > [!mechanism] 传统讲授与直接教学的因果嵌套机制（Cohen, 1988）
 > - **紧密的潜变量共变关联** 传统讲授与直接教学的潜变量相关系数在数学中高达 .72，在英语中高达 .75，证实二者高度协同而非相互割裂。
-> - **练习素材的前置输入** 结构方程整合分析表明，传统教学中的教材与练习册使用并未阻碍直接教学，反而构成了直接教学示范与复习的前置输入。这种共生关系揭示出新加坡教师对教学法持有高度务实的态度，将教材操练与分步讲解拼接为应对教学进度的有效工具。
+> - **练习素材的前置输入** 结构方程整合分析表明，传统教学中的教材与练习册使用并未阻碍直接教学，反而构成了直接教学示范与复习的前置输入。这种共生关系揭示出新加坡教师对教学法持有高度务实的[[Student Attitude|态度]]，将教材操练与分步讲解拼接为应对教学进度的有效工具。
 
 > [!figure]- 图 5：数学学科传统教学与直接教学整合模型
 > ![](https://img.mylikemie.icu/sources/Hogan_2013_ROE/figures/Hogan_2013_ROE_Fig5_SEM_TI_DI_Math.jpg)
@@ -334,7 +339,7 @@ issuing_organization: ""
 > | **个人作业自评** | 2.92 | 0.907 | 3.20 | 0.782 | 0.33 |
 > | **同伴互助评议** | 2.80 | 0.945 | 3.23 | 0.802 | 0.49 |
 >
-> **表格解读** 共同调节学习策略 Alpha 信度在数学为 .918，英语为 .920。均分在所有策略中处于最低水平，表明学习者元认知调节权能尚未得到常态化让渡。
+> **表格解读** 共同调节学习策略 Alpha 信度在数学为 .918，英语为 .920。均分在所有策略中处于最低水平，表明学习者[[Metacognition|元认知调节]]权能尚未得到常态化让渡。
 
 > [!figure]- 图 7：数学学科理解性教学与共同调节学习整合模型
 > ![](https://img.mylikemie.icu/sources/Hogan_2013_ROE/figures/Hogan_2013_ROE_Fig7_SEM_TfU_CRLS_Math.jpg)
@@ -488,7 +493,7 @@ issuing_organization: ""
 > **生存理性妥协** 微观课堂教学、商业练习题集与高利害统考之间维持着紧密的结构对齐，而宏观探究大纲与统考评价指标之间发生深层断裂。面对这种双重课程对齐悖论，一线教师多选择搁置探究尝试，转而强化习题演练、词汇填空与样板背诵等基础操练。个案印证了 Cheah（1998）提出的应试型读写能力（examination-type literacy）机制：教师教学决策紧密服从于怎样做才能让最多学生通过统考的现实生存理性。
 
 > [!case] 质性田野追踪个案：英语教师 Elise 在考试压力下的教学规避与回退
-> **个案背景** Elise 是新加坡一所普通中学的资深英语教师，参与了[[Singapore Ministry of Education|新加坡教育部]] 2001 年英语课程大纲实施实验。新大纲要求打破填鸭教学，推行过程写作法与[[Critical Thinking|批判性思维]]探究。
+> **个案背景** Elise 是新加坡一所[[Hauptschule|普通中学]]的资深英语教师，参与了[[Singapore Ministry of Education|新加坡教育部]] 2001 年英语课程大纲实施实验。新大纲要求打破填鸭教学，推行过程写作法与[[Critical Thinking|批判性思维]]探究。
 > **教学困境** Elise 在日常备课中强烈感知到教学大纲与现实考卷之间的断裂：大纲强调[[Divergent Thinking|发散思维]]与真实交际，但剑桥 O 水准考试评价标准依然侧重语法精度、固定文体结构与标准化题型套路。
 > **策略应对** 经过初期微型尝试后，Elise 迅速退回到以应试为核心的基础回归防线，在课堂中反复强化习题集演练、词汇填空与样板作文背诵。
 > **机制提炼** 个案印证了 Cheah（1998）提出的应试型读写能力（examination-type literacy）机制：教师教学决策紧密服从于怎样做才能让最多学生通过统考的现实生存理性。

@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 17
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -30,10 +30,12 @@ related_concepts:
   - "[[Benefit of the Doubt in Peer Review]]"
   - "[[Early-Career Researchers]]"
   - "[[Epistemology]]"
+  - "[[Symbolic Capital]]"
   - "[[Halo Effect]]"
   - "[[Matthew Effect in Academia]]"
   - "[[Paradigm]]"
   - "[[Gender Inequality in Science]]"
+  - "[[Placement Power]]"
   - "[[Team Science]]"
 related_theories: []
 related_methods:
@@ -51,7 +53,7 @@ related_arguments:
 confidence: high
 status: completed
 created: "2026-10-29"
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-11-21
 ---
 
 > [!person-thesis] 主张一｜科学共同体是由学术声誉与制度化奖赏驱动的严密分层体系
-> 科学共同体不仅是追求客观知识的[[Epistemology|认识论]]体系，更是一个由学术声誉、象征资本与制度化奖赏所驱动的严密分层社会。外生赋予的顶级学术荣誉具有强烈的自我强化效能，既为精英阶层提供了持续的审阅宽容与资源倾斜，也造成了许多同等卓越者被永久阻隔于主流承认之外的结构性分化。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, p. 28)]]; [[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, p. 3)]]
+> 科学共同体不仅是追求客观知识的[[Epistemology|认识论]]体系，更是一个由学术声誉、[[Symbolic Capital|象征资本]]与制度化奖赏所驱动的严密分层社会。外生赋予的顶级学术荣誉具有强烈的自我强化效能，既为精英阶层提供了持续的审阅宽容与资源倾斜，也造成了许多同等卓越者被永久阻隔于主流承认之外的结构性分化。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, p. 28)]]; [[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, p. 3)]]
 >
 > > [!thesis-quote] 《科学精英：美国的诺贝尔奖获得者》（1977）
 > > 诺贝尔奖等最高学术荣誉的降临，不仅是对单项重大突破的确认，更在学者身上投射出持久的[[Halo Effect|光环效应]]。这种外生符号资本不仅重塑同行对其过去与未来全部工作的评价倾向，亦在整个科学界构筑起一道难以逾越的身份区隔。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 28, 35)]]
@@ -104,7 +106,7 @@ updated: 2026-11-21
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wang_Barabasi_2021_Cambridge|Wang and Barabási (2021)]] — 深入援引其诺奖得主访谈实证，确证知名学者享有同行评审疑罪从无特权，并援引其关于科学精英对团队合作具有内生偏好以获取竞争优势的实证发现。
-> - [[Argument_VonDerHeyden_Heinze_2025_PLOSONE|von der Heyden and Heinze (2025)]] — 将朱克曼关于科学评价普遍主义功绩制断言与诺贝尔奖提名人安置力落差进行实证检验，揭示霸权更迭下的学术自我再生产机制（pp. 3, 11–13）。
+> - [[Argument_VonDerHeyden_Heinze_2025_PLOSONE|von der Heyden and Heinze (2025)]] — 将朱克曼关于科学评价普遍主义功绩制断言与诺贝尔奖提名人[[Placement Power|安置力]]落差进行实证检验，揭示霸权更迭下的学术自我再生产机制（pp. 3, 11–13）。
 
 ---
 

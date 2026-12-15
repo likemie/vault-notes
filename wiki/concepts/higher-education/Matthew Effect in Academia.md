@@ -8,7 +8,7 @@ aliases:
 summary: "Merton (1968) 提出、经 Schulze-Cleven et al. (2017) 制度化并由 Wang and Barabási (2021) 拓展至科学计量与引文网络的概念，描述个体声望溢价、机构评估拨款循环及优先连接机制如何驱动学术资源与注意力持续向既有优势方集中。"
 type: concept
 domain: "higher-education"
-related_count: 50
+related_count: 51
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Quasi-markets in Higher Education]]"
   - "[[Performance Indicators]]"
   - "[[Non-monetary Competition]]"
+  - "[[Symbolic Capital]]"
   - "[[Document]]"
   - "[[Citation Distribution]]"
   - "[[New Public Management]]"
@@ -79,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-11-14
+updated: 2026-12-15
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-11-14
 
 > [!boundary]- 概念边界
 > - 不等于 [[Quasi-markets in Higher Education]] — 准市场是国家运用[[Performance Indicators|绩效指标]]与竞争机制配置教育资源的组织制度框架；学术马太效应则是准市场与声誉竞争协同运作所诱发的系统性极化后果。
-> - 不等于 [[Non-monetary Competition]] — 非货币竞争侧重于围绕声誉、地位与学术威望等符号资本展开的非价格竞争形态；学术马太效应则描述符号声望与货币资源相互转化并持续累积的动力学过程。
+> - 不等于 [[Non-monetary Competition]] — 非货币竞争侧重于围绕声誉、地位与学术威望等[[Symbolic Capital|符号资本]]展开的非价格竞争形态；学术马太效应则描述符号声望与货币资源相互转化并持续累积的动力学过程。
 > - 不等于 绝对学术宿命论 — 纯粹的优先连接与声望壁垒仅构成累积优势的初始驱动，长周期学术影响依然受到成果内生学术质量与学科范式变迁的实质制约。
 
 ---

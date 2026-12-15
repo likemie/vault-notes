@@ -10,7 +10,7 @@ aliases:
 summary: "描述学术丑闻、撤稿危机与制度危机发生时声望资本对学者产生非对称性反噬与失衡责任分担的社会学机制；实证表明知名学者因学术欺诈撤稿所遭受的历史既往代表作引文损失远高于不知名同行，而在诚实错误下惩罚差异消失；在合著撤稿中则呈现出资深学者全身而退、青年学者承担毁灭性职业责任的残酷转嫁不对称。"
 type: concept
 domain: "science-policy"
-related_count: 16
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Alienation]]"
   - "[[The Sublime]]"
+  - "[[Symbolic Capital]]"
   - "[[The 41st Chair]]"
 related_theories: []
 related_methods:
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-10-29"
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ---
@@ -103,7 +104,7 @@ updated: 2026-11-15
 ---
 
 > [!concept-proposition] 命题三｜合作团队署名科层导致撤稿惩罚向青年学者呈现残酷的单向转嫁
-> **团队权力结构与符号资本庇护机制** 揭示合著科研时代青年学者在声望分配与风险分担上所承受的双重结构性剥夺。
+> **团队权力结构与[[Symbolic Capital|符号资本]]庇护机制** 揭示合著科研时代青年学者在声望分配与风险分担上所承受的双重结构性剥夺。
 
 > [!claim] Jin et al. (2019)
 > **撤稿责任的非对称转嫁与团队内外惩罚悖论的消解** Jin et al. (2019) 针对资深科学家与初阶研究人员共同署名论著遭遇撤稿的经验计量分析揭示，撤稿惩罚的分担展现出残酷的不对称性。资深学者往往能够凭借雄厚的学术社会资本、广泛的学会网络与学术评议[[Discourse|话语]]权，将问题归咎于青年合作研究人员或学生实验操作不当，从而在自身声誉受损最小化的情况下全身而退；相反，处于职业起步阶段的青年学者缺乏自卫资本，被迫承担毁灭性的声誉惩戒与制度孤立，大多被迫永久退出科学界。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, p. 34)]]

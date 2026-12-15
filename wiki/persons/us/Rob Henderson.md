@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 8
+person_related_count: 9
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Luxury Belief]]"
   - "[[Social Class]]"
+  - "[[Symbolic Capital]]"
   - "[[Paradigm]]"
   - "[[Technological Republic]]"
 related_theories: []
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-12-14
 ---
 
 > [!thought-timeline] 思想发展
-> - **2019 至今 — [[Luxury Belief|炫耀性信念]]与新[[Cultural Capital|文化资本]]阶层论** 结合托斯丹·凡勃伦（Thorstein Veblen）《有闲阶级论》与当代阶层分化现实，论证在物质消费品日益丰裕普及的时代，高阶层转而利用代价不对称的意识形态观念作为划分社会等级的新型象征资本。
+> - **2019 至今 — [[Luxury Belief|炫耀性信念]]与新[[Cultural Capital|文化资本]]阶层论** 结合托斯丹·凡勃伦（Thorstein Veblen）《有闲阶级论》与当代阶层分化现实，论证在物质消费品日益丰裕普及的时代，高阶层转而利用代价不对称的意识形态观念作为划分社会等级的新型[[Symbolic Capital|象征资本]]。
 >   - **代表著作** " 'Luxury Beliefs' Are the Latest Status Symbol for Rich Americans" (2019); *Troubled: A Memoir of Foster Care, Family, and Social Class* (2024)。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 177)]]
 >   - **关键概念／方法** [[Luxury Belief|炫耀性信念]]、文化资本阶层化、不对称代价。
 

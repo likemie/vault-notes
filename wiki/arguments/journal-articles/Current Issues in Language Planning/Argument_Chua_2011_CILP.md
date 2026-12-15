@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[Singlish]]"
   - "[[English-Knowing Bilingualism]]"
+  - "[[Instrumental Rationality]]"
   - "[[Language-of-State]]"
   - "[[Operationalization]]"
   - "[[Language Skills]]"
@@ -32,8 +33,11 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Whole Language]]"
   - "[[Code-Switching]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Champ]]"
   - "[[Policy Translation]]"
+  - "[[Multilingualism]]"
+  - "[[Kiasuism]]"
   - "[[Competitiveness]]"
   - "[[Standard Language Ideology]]"
   - "[[Alienation]]"
@@ -63,14 +67,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-18
-updated: 2026-12-07
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Chua_2011_CILP"
 argument_key: "Argument_Chua_2011_CILP"
 argument_display_title: "Singapore’s E(Si)nglish-knowing bilingualism"
 argument_kind: "journal-article"
-argument_related_count: 34
+argument_related_count: 38
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -91,7 +95,7 @@ issuing_organization: ""
 
 > [!concept-lens] 阅读透镜
 > - **对象** 新加坡从 1819 年殖民建埠、1965 年建国至 2010 年间语言教育政策变迁、四次小学英语教学大纲调整、[[STELLAR Program|英文学习与阅读策略项目]]（Strategies for English Language Learning and Reading, STELLAR）规程、官方教育预算与[[Primary School Leaving Examination|小学离校考试]]（Primary School Leaving Examination, PSLE）统计。
-> - **张力** 国际标准英语的涉外经济工具理性与三大族群母语文化防御功能之间的结构失衡；官方对纯正标准英语的自上而下规范引导与民间青年群体对新加坡式英语自下而上情感依附之间的文化拉锯。
+> - **张力** 国际标准英语的涉外经济[[Instrumental Rationality|工具理性]]与三大族群母语文化防御功能之间的结构失衡；官方对纯正标准英语的自上而下规范引导与民间青年群体对新加坡式英语自下而上情感依附之间的文化拉锯。
 > - **贡献** 将罗伯特·卡普兰与理查德·鲍尔道夫（Kaplan & Baldauf, 1997）的八维[[Kaplan and Baldauf's Language-in-Education Planning Framework|语言教育规划框架]]运用于东南亚国家治理实证，将[[Anne Pakir|安妮·帕基尔]]（Anne Pakir）（Pakir, 1991）界定的懂英语双语主义深化拓展为懂新式英语双语主义，揭示了后殖民多语[[Language-of-State|国家语言]]工程的非预期后果与微观社会语言学反弹。
 
 ---
@@ -203,7 +207,7 @@ issuing_organization: ""
 > - **政策目标** 依据早期语言习得理论（Cenoz, 2003），在学前关键期为儿童建立近乎母语水平的英语感知与前阅读技能，无缝衔接小学全英语教学。
 > - **规制对象** 依据《教育法令》与《托儿所法令》，将全岛所有公私立托儿中心与幼儿园纳入全英语浸润规制范围。
 > - **政策工具** 由教育部统筹编制指导大纲，创设高频度沉浸式英语课堂环境，统一教学标准与日常互动要求。
-> - **约束方式** 将学前阶段英语熟练度与音位感知确立为幼小衔接考核前提，驱动公私立学前机构严格执行英语授课。
+> - **约束方式** 将学前阶段英语熟练度与音位感知确立为幼小衔接考核前提，驱动公私立学前机构严格执行[[English as a Medium of Instruction|英语授课]]。
 
 > [!figure]- 英语在新加坡正规教育体系中的学段分布
 > ![](https://img.mylikemie.icu/sources/Chua_2011_CILP/figures/Chua_2011_CILP_Fig2_English_In_Singapore_Education_System.jpg)
@@ -272,11 +276,11 @@ issuing_organization: ""
 > - **老一辈的应急交际工具** 早期非英语教育的老年工薪阶层为应对全英语公共管理而采用的妥协性拼贴策略。
 > - **新生代的本土认同标记** 现代年轻一代用于彰显本土文化独特性、抵御西方文化同质化并表达跨族群凝聚力的认同徽章。
 
-> [!figure]- 新加坡多元语言接触与演进交互网络
+> [!figure]- 新加坡[[Multilingualism|多元语言]]接触与演进交互网络
 > ![](https://img.mylikemie.icu/sources/Chua_2011_CILP/figures/Chua_2011_CILP_Fig5_Language_Interactions_Evolution.jpg)
 
 > [!feature] 新加坡式英语的核心语用与句法语义机制
-> - **多元语码交织** 与欧美移民家庭中简单的单一母语加英语[[Code-Switching|语码转换]]不同，新加坡日常语用是多语库的复合调用：融合了马来语助词、闽南语日常词汇（如 *kiasu* 怕输、*chope* 占位、*makan* 吃饭）以及粤语句式。
+> - **多元语码交织** 与欧美移民家庭中简单的单一母语加英语[[Code-Switching|语码转换]]不同，新加坡日常语用是多语库的复合调用：融合了马来语助词、闽南语日常词汇（如 *[[Kiasuism|kiasu]]* 怕输、*chope* 占位、*makan* 吃饭）以及粤语句式。
 > - **话题优先句法（Topic-Prominent Syntax）** 受汉语底层语序投射，普遍呈现省略主语和连接词的特征（例如用“This movie I watch already”替代标准英语的“I have already seen this movie”）。
 > - **细密的情感微调语气词系统** 句末嵌入源于汉语方言的语气助词（如 *lah* 强调确信或缓和语气、*leh* 表达疑问或试探、*lor* 表达无奈认同、*meh* 表达反诘），构成只有本土社群才能领会的精密人际关系调节器。
 

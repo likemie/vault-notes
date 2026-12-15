@@ -5,7 +5,7 @@ aliases:
 summary: "教育社会学核心构念，指既有的社会阶级结构、经济优势与权力分工经由学校课程分配、文化资本传递、家庭择校策略及教育政策机制实现代际延续与合法化的结构过程。"
 type: concept
 domain: "sociology-of-education"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Habitus]]"
   - "[[International Baccalaureate]]"
+  - "[[Symbolic Capital]]"
   - "[[International Schools]]"
   - "[[Curricular Form]]"
   - "[[Discourse]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -83,10 +84,10 @@ updated: 2026-12-14
 ---
 
 > [!feature] 核心要素
-> - **跨国精英课程与符号资本供给** [[International Schools|国际学校]]与[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）通过赋予“符号强加（symbolic imposition）”与全球[[Cultural Capital|文化资本]]（Bagnall, 1994），回应特权与中产阶层面向跨国流动未来的社会再生产策略（Weenink, 2009; Doherty, 2009）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, pp. 352–353)]]
+> - **跨国精英课程与[[Symbolic Capital|符号资本]]供给** [[International Schools|国际学校]]与[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）通过赋予“符号强加（symbolic imposition）”与全球[[Cultural Capital|文化资本]]（Bagnall, 1994），回应特权与中产阶层面向跨国流动未来的社会再生产策略（Weenink, 2009; Doherty, 2009）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, pp. 352–353)]]
 > - **[[Curricular Form|课程形态]]的阶层分化** 即便在同一官方课程改革[[Discourse|话语]]下，优势精英学校通过弱分类、弱框架的探究课程培育建构性与[[Reflexivity|反思性]]理性，普通公立学校则将其收编为强框架答题技术，由此使不平等的社会分工合法化。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 317–320)]]
 > - **阶级位置条件化教育决策** 不同[[Social Class|社会阶级]]位置深刻影响家庭对教育成本与预期收益的评估，此类受结构约束的理性决策在结果上强化社会再生产。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|(Cohen et al., 2011, Ch. 4)]]
-> - **均值导向政策对边缘群体的固着** 追求统计均值显著性的[[Pragmatic Paradigm|实用主义]]政策倾向于将分布两端的极端贫困或多重边缘学生视为离群值忽略，从而用公共资源强化主流群体优势并加剧弱势阶层的社会再生产。[[Argument_Bangs_2022_PerspectivesOnResearch|(Bangs, 2022, pp. 226–227)]]
+> - **均值导向政策对边缘群体的固着** 追求统计均值显著性的[[Pragmatic Paradigm|实用主义]]政策倾向于将分布两端的极端贫困或多重边缘学生视为离群值忽略，从而用公共资源强化主流群体优势并加剧弱势阶层的社会再生产。[[Argument_Bangs_2022_PerspectivesOnResearch|(Bangs et al., 2022, pp. 226–227)]]
 
 > [!logic-map]- 教育[[Champ|场域]]中的社会再生产传导机制
 > ```mermaid
@@ -111,8 +112,8 @@ updated: 2026-12-14
 > [!concept-proposition] 命题二｜微观课程组织差异与均值导向政策共同维系教育不平等的代际延续
 > **制度与政策再生产** 社会再生产不仅源于外部家庭资源差距，也经由学校内部差异化的知识传递形态与宏观政策评估标准得以固化。
 
-> [!claim] [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]]; [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs (2022)]]
-> **差异化思维课程与离群边缘化** 林与[[Michael W. Apple|阿普尔]]揭示，官方倡导的[[Critical Thinking|批判性思维]]改革在精英学校与工人阶级学校中分化为特权反思理性与应试规训技术，借课程控制维系不平等社会分工。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 317–320)]] 班斯进一步指出，执着于均值显著性的实用主义循证政策在统计上边缘化极端弱势群体，实质上以公共资金加剧边缘阶层的社会再生产。[[Argument_Bangs_2022_PerspectivesOnResearch|(Bangs, 2022, pp. 226–227)]]
+> [!claim] [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]]; [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs et al. (2022)]]
+> **差异化思维课程与离群边缘化** 林与[[Michael W. Apple|阿普尔]]揭示，官方倡导的[[Critical Thinking|批判性思维]]改革在精英学校与工人阶级学校中分化为特权反思理性与应试规训技术，借课程控制维系不平等社会分工。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 317–320)]] 班斯进一步指出，执着于均值显著性的实用主义循证政策在统计上边缘化极端弱势群体，实质上以公共资金加剧边缘阶层的社会再生产。[[Argument_Bangs_2022_PerspectivesOnResearch|(Bangs et al., 2022, pp. 226–227)]]
 
 ---
 
@@ -120,7 +121,7 @@ updated: 2026-12-14
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **跨国精英再生产命题** | 国际学校与 IB 扩张满足特权与中产阶层的全球文化资本再生产需求 | 国际教育市场、跨国流动精英研究 | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]]; Weenink (2009); Doherty (2009); D. Hill (2006) |
-> | **课程与政策固化命题** | 差异化课程框架与均值导向政策使不平等分工与边缘处境合法化并延续 | 课程社会学、[[Evidence-Based Education\|循证教育]]政策批判 | [[Argument_Lim_2015_CurricInq\|Lim and Apple (2015)]]; [[Argument_Bangs_2022_PerspectivesOnResearch\|Bangs (2022)]] |
+> | **课程与政策固化命题** | 差异化课程框架与均值导向政策使不平等分工与边缘处境合法化并延续 | 课程社会学、[[Evidence-Based Education\|循证教育]]政策批判 | [[Argument_Lim_2015_CurricInq\|Lim and Apple (2015)]]; [[Argument_Bangs_2022_PerspectivesOnResearch\|Bangs et al. (2022)]] |
 
 ---
 
@@ -154,4 +155,4 @@ updated: 2026-12-14
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 综合多国国际学校与 IB 研究，论证精英国际课程如何适应特权与中产阶层的跨国社会再生产策略（pp. 352–353, 357）。
 > - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 揭示批判性思维课程在不同阶层学校中的差异化形态如何使不平等社会分工合法化（pp. 317–320）。
-> - [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs (2022)]] — 批判以均值显著性为导向的循证政策忽略离群弱势群体，进而加剧边缘阶层的社会再生产（pp. 226–227）。
+> - [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs et al. (2022)]] — 批判以均值显著性为导向的循证政策忽略离群弱势群体，进而加剧边缘阶层的社会再生产（pp. 226–227）。

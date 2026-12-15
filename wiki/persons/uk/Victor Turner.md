@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 5
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: 1920
 died: 1983
 lifespan: "1920–1983"
@@ -25,10 +25,15 @@ tags:
   - theme/nationalism
 related_concepts:
   - "[[Administrative Pilgrimage]]"
+  - "[[Champ]]"
+  - "[[Symbolic Capital]]"
+  - "[[Paradigm]]"
   - "[[Creole Nationalism]]"
 related_theories:
   - "[[Imagined Community]]"
-related_methods: []
+related_methods:
+  - "[[Fieldwork]]"
+  - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
@@ -38,7 +43,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-11
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ---
@@ -57,11 +62,11 @@ updated: 2026-11-15
 
 > [!timeline] 生平与职涯
 > - **1920** 出生于苏格兰格拉斯哥。
-> - **1949–1955** 师从马克斯·格拉克曼（Max Gluckman），在罗得斯-利文斯通研究所（Rhodes-Livingstone Institute）支持下对北罗得西亚（现赞比亚）恩丹布人展开长期田野调查。
+> - **1949–1955** 师从马克斯·格拉克曼（Max Gluckman），在罗得斯-利文斯通研究所（Rhodes-Livingstone Institute）支持下对北罗得西亚（现赞比亚）恩丹布人展开长期[[Fieldwork|田野调查]]。
 > - **1955** 获曼彻斯特大学人类学博士学位，留校任教。
 > - **1964** 移居美国，先后受聘为康奈尔大学人类学教授与芝加哥大学思想委员会教授。
 > - **1967** 出版代表作《象征之林》（*The Forest of Symbols*），系统阐述仪式过程与阈限隐喻。
-> - **1974** 出版《戏剧、场域与隐喻》（*Dramas, Fields, and Metaphors*），深入探讨朝圣作为社会过程的象征机制。
+> - **1974** 出版《戏剧、[[Champ|场域]]与隐喻》（*Dramas, Fields, and Metaphors*），深入探讨朝圣作为社会过程的象征机制。
 > - **1983** 逝世于美国弗吉尼亚州夏洛茨维尔。
 
 ---
@@ -69,7 +74,7 @@ updated: 2026-11-15
 > [!work-line] 主要著作
 > - **1967 — *The Forest of Symbols: Aspects of Ndembu Ritual*** 剖析赞比亚恩丹布人的仪式象征与过渡礼仪中的阈限期，阐述仪式作为社会整合与冲突调解机制。[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, p. 55, n. 26)]]
 > - **1969 — *The Ritual Process: Structure and Anti-Structure*** 确立结构与反结构的理论对峙，提出共融（communitas）概念以揭示平等伙伴情谊的生成逻辑。
-> - **1974 — *Dramas, Fields, and Metaphors: Symbolic Action in Human Society*** 专章讨论“作为社会过程的朝圣”与边缘群体的象征资本，直接为安德森提供了分析政治空间位移的分析工具。[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, p. 55, n. 26)]]
+> - **1974 — *Dramas, Fields, and Metaphors: Symbolic Action in Human Society*** 专章讨论“作为社会过程的朝圣”与边缘群体的[[Symbolic Capital|象征资本]]，直接为安德森提供了分析政治空间位移的分析工具。[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, p. 55, n. 26)]]
 
 ---
 
@@ -79,14 +84,14 @@ updated: 2026-11-15
 ---
 
 > [!influence-path] 影响路径
-> - **人类学路径** 推动仪式研究从静态的功能主义结构分析，转向动态的过程、表演与象征解释范式。
+> - **人类学路径** 推动仪式研究从静态的功能主义结构分析，转向动态的过程、表演与象征解释[[Paradigm|范式]]。
 > - **政治学与历史学路径** 旅程与朝圣理论被历史学家与政治学者用于剖析近代官僚科层流动、学生政治巡游以及国家地理版图的情感建构。
 > - **安德森的理论承接** 本尼迪克特·安德森将特纳的朝圣模型扩展至世俗行政领域，确立了[[Administrative Pilgrimage|行政朝圣]]在民族国家起源中的关键解释功能。
 
 ---
 
 > [!person-network] 关系网络
-> - **理论启发对象** [[Benedict Anderson]] — 安德森在《[[Imagined Community|想象的共同体]]》第四章直接借用其朝圣社会过程理论，构建官僚巡游分析框架。
+> - **理论启发对象** [[Benedict Anderson]] — 安德森在《[[Imagined Community|想象的共同体]]》第四章直接借用其朝圣社会过程理论，构建官僚巡游[[Analytic Framework|分析框架]]。
 > - **导师** 马克斯·格拉克曼（Max Gluckman）— 曼彻斯特学派奠基人，引导特纳聚焦仪式中的社会冲突与过程分析。
 
 ---

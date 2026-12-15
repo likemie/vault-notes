@@ -7,7 +7,7 @@ aliases:
 summary: "由戴维·莫斯（David Mosse）提出并被政策流动与国际发展研究广泛引用的批判性构念，指代由国际组织官员、跨国顾问、发展技术官僚及非政府组织精英构成的封闭职业亚文化圈与跨国制度场域，具有将地方复杂政治实践去政治化为标准化技术工具的过滤机制。"
 type: concept
 domain: "comparative-education"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Homophily]]"
   - "[[Grandes Ecoles]]"
+  - "[[Symbolic Capital]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Neoliberalism]]"
   - "[[Paradigm]]"
@@ -35,7 +36,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-25
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -63,7 +64,7 @@ updated: 2026-11-19
 > | 维度 | 本概念（Aidland / 援助国度） | 国家官僚科层体制 | 纯学术科研社群 |
 > |---|---|---|---|
 > | **行动舞台** | 跨国发展机构、国际研讨会与多边工作坊 | 主权国家中央与地方政府部委行政机关 | [[Grandes Ecoles\|大学校]]园、学术期刊与专业科学学会 |
-> | **核心资本** | 跨国流动的象征资本、方案包装技巧与项目协调力 | 法定行政审批权、财政执法权与公共威权 | 同行评议权威、基础理论建构与学科承认 |
+> | **核心资本** | 跨国流动的[[Symbolic Capital\|象征资本]]、方案包装技巧与项目协调力 | 法定行政审批权、财政执法权与公共威权 | 同行评议权威、基础理论建构与学科承认 |
 > | **话语风格** | 强调可量化产出、善治指标与普适干预工具包 | 遵循法律规程、官方公文与自上而下行政指令 | 遵循学术求真、假设检验与方法论审视 |
 
 ---

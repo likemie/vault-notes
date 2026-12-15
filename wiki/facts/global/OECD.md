@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 210
+fact_related_count: 214
 fact_related_level: 21
 fact_related_stars: "💎💎💎💎💎💎💎"
 fact_related_color: "#fecdd3"
@@ -66,6 +66,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Policy Borrowing]]"
   - "[[Global Educational Policy Field]]"
+  - "[[Symbolic Capital]]"
   - "[[Scientific Literacy]]"
   - "[[School Leadership]]"
   - "[[Social-Emotional Learning]]"
@@ -214,6 +215,7 @@ related_facts:
   - "[[Pearson Inc]]"
   - "[[World Education Reform Database]]"
   - "[[European Commission]]"
+  - "[[World Yearbook of Education]]"
 related_arguments:
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
@@ -244,10 +246,12 @@ related_arguments:
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Cowen_2023_CE]]"
+  - "[[Argument_Seddon_2023_CE]]"
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-12-10
+updated: 2026-12-15
 ---
 
 > [!claim] 核心定位
@@ -331,7 +335,7 @@ updated: 2026-12-10
 > - **协商性政策转移与软法治理机制（Negotiated Policy Transfer）** 在跨国[[Policy Borrowing|政策借用]]连续谱中，经合组织扮演典型的协商性转移中介枢纽（[[Argument_Legrand_2012_PolStud|Legrand, 2012, p. 322]]）。区别于超国家金融机构的直接附带条件强制，经合组织主要依托不具法律约束力的软法建议（soft law）、国别同行审议（peer review）以及对标最佳实践（best practice），通过营造横向[[Peer Pressure|同侪压力]]推动主权国家在多边协商与自愿吸纳中开展制度调适与政策改革。
 > - **[[Inquisitive Mode of Governance|探究模式]]与[[Meditative Mode of Governance|调解模式]]协同（Inquiry and Mediation Modes）** 经合组织将治理运作分解为两大互补模式：探究模式（Inquiry Mode）负责加工复杂的原始数据并建立因果解释与问题定义；调解模式（Mediation Mode）则向各国游说并推介基于[[Human Capital Theory|人力资本理论]]的最佳实践。双模协同使经合组织在不具备行政强制力与司法管辖权的情况下，通过向国内行动者提供无可争议的实证论据，间接重构主权国家内部的政治博弈与权力格局。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, pp. 269–271, 277–278)]]
 > - **四种治理理想型与软治理整合** 经合组织公约未包含直接的教育条款，缺乏法律治理（Legal Governance）工具与强制性财政援助机制；但通过将认知治理（定义知识与因果模型）、规范治理（树立最佳实践与同侪规训）及姑息治理（为政策合法性焦虑的国家提供外部科学客观化诊断）深度整合，构建起强大的跨国政策规制威权。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 58–60)]]
-> - **[[Global Educational Policy Field|全球教育政策场域]]构建与仲裁权威** 经合组织凭借去背景化、通约性与政策导向三大技术机制构建跨国等价空间，积聚巨额的统计测量资本与象征资本，将自身塑造为相对自主的[[Global Educational Policy Field|全球教育政策场域]]中的跨国仲裁者。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 58–60, 71–72)]]
+> - **[[Global Educational Policy Field|全球教育政策场域]]构建与仲裁权威** 经合组织凭借去背景化、通约性与政策导向三大技术机制构建跨国等价空间，积聚巨额的统计测量资本与[[Symbolic Capital|象征资本]]，将自身塑造为相对自主的[[Global Educational Policy Field|全球教育政策场域]]中的跨国仲裁者。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 58–60, 71–72)]]
 > - **双轨发布与媒介定制策略** 数据发布采取技术中立的国别简报（Country Notes）与高度倡导性的[[Whole Earth Catalog|全球概览]]（[[PISA]] in Focus 及演示幻灯片）双轨分流：前者呈现统计指标，声明数据不直接推导具体政策处方；后者面向大众媒体定制口号化警句与图表分类，为国内行动者选择性剪裁留出缝隙。[[Argument_Grey_2018_CE|(Grey & Morris, 2018, pp. 114–116)]]
 
 ---
@@ -558,4 +562,4 @@ updated: 2026-12-10
 > - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 从新公共管理视角剖析经合组织借 PISA 与《教育概览》输出削减投入、扩班并校与绩效工资处方的政治经济逻辑，并警示其携手培生集团向单校、发展中国家与成人领域扩张的“全球教育部”化风险（pp. 114–115, 122–125）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 援引 Robertson and Beech (2023) 揭示 OECD 借情景建模构造虚构预期以获取[[Promissory Legitimacy|承诺合法性]]，并梳理学校版 PISA 绕过国家的[[Topological Spatialisation|拓扑治理]]（pp. 194–195）。
 > - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 评述 Maren Elfert (2023) 对 OECD 与 UNESCO 历史承诺演变的研究，指出两大国际机构背离学术比较教育传统上的人文主义与民主承诺，亟需比较教育学者的批判性分析与评估（p. 334）。
-> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 结合 WYB 2006 与 2002 年哈萨克斯坦现场考察，揭示 OECD 通过指标与预期故事推进的[[Soft Power|软权力]]治理（pp. 444–447）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 结合 [[World Yearbook of Education|WYB]] 2006 与 2002 年哈萨克斯坦现场考察，揭示 OECD 通过指标与预期故事推进的[[Soft Power|软权力]]治理（pp. 444–447）。

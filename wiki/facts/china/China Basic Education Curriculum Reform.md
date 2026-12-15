@@ -11,7 +11,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -19,7 +19,7 @@ issuing_organization: 教育部
 confidence: medium
 status: draft
 created: '2026-05-17'
-updated: 2026-12-14
+updated: 2026-12-15
 tags:
   - region/china
   - level/k12
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Official Knowledge]]"
   - "[[Praxis]]"
+  - "[[Symbolic Capital]]"
   - "[[Paradigm]]"
   - "[[Chinese Learner]]"
   - "[[Rote Learning]]"
@@ -106,7 +107,7 @@ related_arguments:
 > |:---|:---|:---|:---|:---|
 > | **教育部 (MOE)** | 国家行政权威 / 课程审查权 | 推行素质教育、提升国家人力资本与控制[[Official Knowledge\|官方知识]] | 支持 | 颁布纲要、审查教材、统筹试点 |
 > | **中小学教师** | 教学[[Praxis\|实践]]资源 / 专业知识 | 减轻应试压力、提升教学效能与专业成长 | 支持与适应 | 尝试学生中心教学、开展[[Action Research\|行动研究]]与反思 |
-> | **教科书出版社 (PEP等)** | 出版专营权 / 符号资本 | 占领教材市场、再生产国家正统意识形态 | 支持 | 按 2001 纲要编写并发行 217 册必修教材[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024)]] |
+> | **教科书出版社 (PEP等)** | 出版专营权 / [[Symbolic Capital\|符号资本]] | 占领教材市场、再生产国家正统意识形态 | 支持 | 按 2001 纲要编写并发行 217 册必修教材[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024)]] |
 > | **学生及家长** | 学习时间与精力投入 | 获得优质教育资源与通过[[Gaokao\|高考]]获得社会流动 | 分化 | 欢迎[[Quality Education\|素质教育]]，但担忧应试评价未变 |
 
 ---

@@ -11,7 +11,7 @@ aliases:
 summary: "探讨地理空间、权力运作与国际秩序构建相互关系的政治学与政治地理学核心概念及分析视角，涵盖物质—实践端的古典领土博弈范式、观念—科学端的新地缘与批判地缘范式，并在当代跨国高等教育、科技竞争与冷战后学科资助偏向中体现为制度性知识权力与全球空间秩序的争夺。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 96
+related_count: 97
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -76,6 +76,7 @@ related_concepts:
   - "[[Geopolitics of Knowledge]]"
   - "[[Global Regionalisms]]"
   - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[GIAC Zone]]"
 related_theories:
   - "[[Critical Geopolitics]]"
   - "[[Governmentality]]"
@@ -320,4 +321,4 @@ updated: 2026-12-15
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 论证欧洲质量保障认识论基础设施如何促使大学成为服务于全球欧洲与[[European Education Area|欧洲教育区]]的地缘政治灯塔。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 从后殖民城邦的地缘生存脆弱性出发，揭示新加坡强[[Developmental State|发展型国家]]如何将双语教育、[[National Education|国民教育]]与技能形成深度嵌入地缘防卫与国家认同维系之中。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 考证冷战美苏地缘博弈与 1958 年《国防教育法》资助如何深度引导比较教育学科重心从欧洲转向苏联与第三世界（pp. 19–22）。
-- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示 [[Globalised English Medium of Instruction Schools|GEMIS]] 高度集聚于 GIAC 地带，主权基金入股与卡塔尔断交、沙特关校及中国修法带来双重地缘脆弱性（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 15–16, 48–49]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 51–52, 66–71]]）。
+- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示 [[Globalised English Medium of Instruction Schools|GEMIS]] 高度集聚于 [[GIAC Zone|GIAC 地带]]，主权基金入股与卡塔尔断交、沙特关校及中国修法带来双重地缘脆弱性（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 15–16, 48–49]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 51–52, 66–71]]）。

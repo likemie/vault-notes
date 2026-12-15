@@ -8,10 +8,10 @@ aliases:
 summary: "指在颠覆性科学突破与国家重大战略工程中掌握不可编码隐性专有知识（自然知识资本）并享有崇高学术声望的极少数领军学者。该理论揭示了明星科学家在技术早期倾向于构建专有壁垒、需公共代理人网络撮合；在成熟期易形成注意力锁定与范式垄断；同时在国家战略史上构成了技术共和国政权与科学界深度结盟的核心中枢。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/university-industry-collaboration
   - theme/higher-education
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Activity Traps]]"
   - "[[Professional Judgment]]"
   - "[[Paradigm]]"
+  - "[[Symbolic Capital]]"
   - "[[Innovation Ecosystem]]"
   - "[[Tacit Knowledge]]"
   - "[[Knowledge-Based Economy]]"
@@ -78,7 +79,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-04
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 
 ---
@@ -122,7 +123,7 @@ updated: 2026-12-09
 > - **自然[[Intellectual Capital|知识资本]]（Naturally Occurring Intellectual Capital）** 突破性发现在极早期高度依赖科学家个人的实验直觉、独特工艺技巧与非标准化配方，无法被文字完全表述。
 > - **国家战略互信与公共动员中枢（State-Science Strategic Trust）** 明星科学家的[[Professional Judgment|专业判断]]享有国家最高行政与防务机构的高度尊重，能够直接促成如 [[National Aeronautics and Space Administration|NASA]] 创设、[[ARPANET|阿帕网]]立项等国家战略工程的快速决策。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 7–8)]]
 > - **排他性与守门行为（Gatekeeping & Excludability）** 明星科学家及其门生倾向于形成紧密封闭的合作网络，防止关键技术细节过早外泄给竞争学术团队，并在同行评议中对非主流[[Paradigm|范式]]施加守门过滤。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, pp. 1140–1141)]]
-> - **符号资本与资助马太效应（Symbolic Capital & Funding Concentration）** 其学者声誉构成了技术可行性的最强信誉背书，导致国家科研基金（如 [[National Institutes of Health|NIH]]、[[National Science Foundation|NSF]]）与大企业战略投资向明星科学家及其核心圈子过度集中。
+> - **[[Symbolic Capital|符号资本]]与资助马太效应（Symbolic Capital & Funding Concentration）** 其学者声誉构成了技术可行性的最强信誉背书，导致国家科研基金（如 [[National Institutes of Health|NIH]]、[[National Science Foundation|NSF]]）与大企业战略投资向明星科学家及其核心圈子过度集中。
 > - **学术代际依附（Intergenerational Dependency）** 青年学者和博士后往往在明星科学家的实验室中度过漫长的学徒期，青年 PI 首次获得独立项目资助的年龄大幅攀升（如 NIH 首次 R01 资助平均年龄达 42 岁），压制了青年阶段的独立探索空间。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 16)]]
 
 > [!logic-map]- 明星科学家在国家[[Innovation Ecosystem|创新生态]]中的双重动力机制

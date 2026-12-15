@@ -12,7 +12,7 @@ subtype: policy
 region: malaysia
 fact_region: "malaysia"
 fact_kind: "policy"
-fact_related_count: 15
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -26,10 +26,12 @@ tags:
 related_concepts:
   - "[[Competitiveness]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Evaluation Research]]"
   - "[[Informationalization]]"
   - "[[Code-Switching]]"
   - "[[Nationalism]]"
+  - "[[Instrumental Rationality]]"
   - "[[Language Skills]]"
   - "[[Bilingual Education Policy]]"
   - "[[Teacher Qualifications]]"
@@ -48,7 +50,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -67,7 +69,7 @@ updated: 2026-11-19
 > [!policy-design] 政策设计
 > - **政策目标** 扭转国民英语能力下滑趋势，直接获取国际前沿科技知识，增强国家在全球[[Knowledge-Based Economy|知识经济]]中的竞争力。[[Argument_Chua_2011_CILP|(Chua, 2011, p. 128)]]
 > - **适用对象** 全体入读小学一年级、初中一年级与大学先修班的学生，以及教授数学和科学的在职中小学教师。[[Argument_Chua_2011_CILP|(Ali et al., 2011; Chua, 2011, p. 128)]]
-> - **政策工具** 集中下拨专项财政补贴，为理科教师配备教学笔记本电脑与液晶投影仪，开发标准化多媒体教学软件（Courseware），并发放每月英语授课津贴与短期强化培训。[[Argument_Chua_2011_CILP|(Gill, 2007; Chua, 2011, p. 128)]]
+> - **政策工具** 集中下拨专项财政补贴，为理科教师配备教学笔记本电脑与液晶投影仪，开发标准化多媒体教学软件（Courseware），并发放每月[[English as a Medium of Instruction|英语授课]]津贴与短期强化培训。[[Argument_Chua_2011_CILP|(Gill, 2007; Chua, 2011, p. 128)]]
 > - **约束机制** 调整全国统一考试机制，在小学离校评估（UPSR）与初中评估考试（PMR）中推行双语乃至全英语数理试卷，促使各源流学校严格执行英语教学。[[Argument_Chua_2011_CILP|(Hashim, 2009; Chua, 2011, p. 128)]]
 
 > [!citation-card] 跨国比较视阈下的马来西亚跨学科英语教改评价
@@ -107,7 +109,7 @@ updated: 2026-11-19
 > | 利益框架 | 主张英语是获取前沿科技与全球资本竞争的不可替代工具，教育必须优先服务国家经济效率。 | 强调母语是文化生存与族群认同根基；儿童用非母语学习数理造成概念认知障碍，违背教育公平。 |
 > | 主要策略 | 强调国家衰退危机感、发放设备与教师津贴、行政问责 | 发起反 PPSMI 大游行、联合司法复核、在全国大选中施加政治选票惩罚 |
 >
-> **关键分歧** 经济工具理性优先还是母语认知与文化主权优先的根本价值冲突，以及教育改革是否具备充要师资条件的现实分歧。[[Argument_Chua_2011_CILP|(Gill, 2007; Hashim, 2009; Chua, 2011, pp. 128, 130)]]
+> **关键分歧** 经济[[Instrumental Rationality|工具理性]]优先还是母语认知与文化主权优先的根本价值冲突，以及教育改革是否具备充要师资条件的现实分歧。[[Argument_Chua_2011_CILP|(Gill, 2007; Hashim, 2009; Chua, 2011, pp. 128, 130)]]
 
 ---
 

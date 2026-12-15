@@ -8,7 +8,7 @@ aliases:
 summary: "语言政策与规划理论中的战略维度，通过制度赋权、经济激励与社会认同机制塑造特定语言的高社会声望与文化形象，自下而上驱动社会成员主动习得与日常语用转移。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 13
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,8 +21,10 @@ tags:
 related_concepts:
   - "[[Language-of-State]]"
   - "[[Competitiveness]]"
+  - "[[Symbolic Capital]]"
   - "[[Bilingual Education Policy]]"
   - "[[The Sublime]]"
+  - "[[Student Attitude]]"
   - "[[Success Criteria]]"
   - "[[Cultural Capital]]"
   - "[[Discourse]]"
@@ -41,7 +43,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -50,7 +52,7 @@ updated: 2026-11-19
 > 声望规划（Prestige Planning）是指在[[Language-of-State|国家语言]]政策与规划体系中，决策者通过制度性赋权、社会资本激励与意识形态引导，系统性提升特定语言变体在社会心理层面的声誉、威望与文化吸引力的战略维度。该概念由哈拉尔德·哈尔曼（Harald Haarmann, 1990）系统提出，并由科林·阿格（Colin Ager, 2005）及罗伯特·B·卡普兰与理查德·B·鲍尔道夫（Robert B. Kaplan & Richard B. Baldauf Jr., 1997）进一步深化。声望规划与侧重语言内部规范的本体规划（Corpus Planning）、侧重法律与官方职能分配的地位规划（Status Planning）以及侧重学校教育供给的习得规划（Acquisition Planning）相互配合，直接作用于社会成员的心理表征与价值排序，通过将目标语言与阶层向上流动、现代经济[[Competitiveness|竞争力]]及高品质生活形象深度绑定，促使家庭与个体在日常领域自发完成向目标语言的语用转移。[[Argument_Chua_2011_CILP|(Chua, 2011, pp. 126–127)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 指向语言规划体系中以社会心理认知、象征资本塑造与公共意象营建为核心的价值引导维度。
+> - **含义** 指向语言规划体系中以社会心理认知、[[Symbolic Capital|象征资本]]塑造与公共意象营建为核心的价值引导维度。
 > - **用途** 帮助研究者解释单纯依靠行政法令难以推动的语言变革何以在民间自发扩散，揭示经济特权与文化声望如何合力驱动家庭日常语言转移。
 > - **边界** 区别于具有法律约束力的地位规划（Status Planning）；地位规划关注宪法与教育法规对语言职能的硬性授权，声望规划关注民间社会心理对该语言实际价值与身份象征的接纳程度。
 
@@ -69,7 +71,7 @@ updated: 2026-11-19
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | 声望规划（Prestige Planning） | 地位规划（Status Planning） | 本体规划（Corpus Planning） |
 > |------|----------------------------|--------------------------|--------------------------|
-> | 作用对象 | 公众心理表征、情感依附与价值态度 | 语言在社会结构与体制中的法定职能 | 语言自身的正字法、语法、词汇与词典编纂 |
+> | 作用对象 | 公众心理表征、情感依附与价值[[Student Attitude\|态度]] | 语言在社会结构与体制中的法定职能 | 语言自身的正字法、语法、词汇与词典编纂 |
 > | 驱动机制 | 象征资本分配、经济回报与阶层流动暗示 | 宪法条款、行政命令与教育资格准入规制 | 语言学家的学术规范化与官方审定 |
 > | [[Success Criteria\|成功标准]] | 家庭用语自发转移、社会自费投入意愿高涨 | 官方文件、法庭与学校按法定义务使用 | 语言结构体系具备现代学科表达与出版能力 |
 

@@ -294,4 +294,4 @@ updated: 2026-12-15
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, p. 442)]] — 揭示[[OECD|经合组织]]教育理事会如何将择校与质量、公平、成本分担并列为核心议程，将择校[[Operationalization|操作化]]为以[[Performance Indicators|绩效指标]]衡量的准市场效率机制。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 阐释英格兰政策精英如何利用 PISA 2000 的优异排位为本土市场化择校竞争与高利害问责模式确立合法性，并借此掩盖严重的教育阶层差距（pp. 30–31）。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 基于全球 158 篇文献系统综述，系统剖析新公共管理市场化体制如何利用基于测验的问责制（TBA）驱动家长择校与生源竞争，并揭示不同行政传统对择校政策的分化折射效应。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析本地中产与小资产阶级主动选择 [[Globalised English Medium of Instruction Schools|GEMIS]] 追求西方名校通道、符号区分及香港债券买位与迪拜比价择校（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 23–26]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 52–55, 61–62]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析本地中产与新富家庭逃离本土应试体制、选择 [[Globalised English Medium of Instruction Schools|GEMIS]] 追求名校通道与多维资本的择校动机（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。

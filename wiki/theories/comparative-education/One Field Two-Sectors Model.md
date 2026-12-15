@@ -7,7 +7,7 @@ aliases:
 summary: "特里斯坦·邦内尔在 2019 年提出的国际学校市场分层模型，用高端部门与非高端部门的垂直等级分化，替代传统仅关注实用主义与理想主义横向光谱的旧纪元分类。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 14
+theory_related_count: 16
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -18,10 +18,12 @@ tags:
   - theory/sociology-of-education
 related_concepts:
   - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Pragmatic Paradigm]]"
   - "[[International Schools]]"
   - "[[Champ]]"
   - "[[International Baccalaureate]]"
+  - "[[Anchor School]]"
   - "[[IB Diploma Programme]]"
   - "[[Operationalization]]"
 related_theories:
@@ -44,7 +46,7 @@ updated: 2026-12-15
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** [[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised English Medium of Instruction Schools, GEMIS）在快速商业化扩张后出现的高端部门与非高端部门垂直分层现象。
+> - **解释对象** [[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools, GEMIS）在快速商业化扩张后出现的高端部门与非高端部门垂直分层现象。
 > - **理论问题** 旧纪元主导的“路径光谱模型”（[[SPECTRUM|spectrum]] of approach model）仅刻画了[[Pragmatic Paradigm|实用主义]]与理想主义取向的横向广度，未能反映新纪元学校在学费、认证、师资与城市区位上的垂直等级深度。
 > - **理论类型** 教育市场分层与组织分类模型。
 > - **知识位置** 隶属于比较教育学与教育市场社会学，在[[Tristan Bunnell|邦内尔]]的理论体系中与[[Assumptions-Perceptions Model|假设—感知模型]]共同解释新纪元的内部结构分化。
@@ -67,7 +69,7 @@ updated: 2026-12-15
 > |:-----|:-----|:--------------|
 > | 高端部门（Premium Sector） | 分类 | 对应“一级学校”，具备外部权威认证、非营利或高口碑品牌及高学费壁垒，主要服务富裕侨民与顶层本地精英。 |
 > | 非高端部门（Non-premium Sector） | 分类 | 对应“二级学校”及潜在三级、四级学校，学费中等、多为营利导向且缺少认证，主要吸纳寻求英语教育的本地中产家庭。 |
-> | 锚定学校（Anchor School） | 机制 | 一级名校分校入驻二线城市或经济枢纽，借助品牌效应吸引房地产投资与外籍人才。 |
+> | [[Anchor School\|锚定学校]]（Anchor School） | 机制 | 一级名校分校入驻二线城市或经济枢纽，借助品牌效应吸引房地产投资与外籍人才。 |
 > | 认证与授权支柱（Accreditation / Authorisation） | 边界条件 | 区分两个部门合法性与质量保障的核心制度屏障（如 CoIS、COBIS、IBO 授权）。 |
 
 ---

@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -22,6 +22,7 @@ tags:
   - theme/data-infrastructure
 related_concepts:
   - "[[International Schools]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Transnational Education]]"
   - "[[International Baccalaureate]]"
   - "[[Class Consciousness]]"
@@ -52,7 +53,7 @@ updated: 2026-12-15
 ---
 
 > [!claim] 核心定位
-> **ISC Research** 是总部位于英国牛津郡（并在泰国曼谷设有分支）的[[International Schools|国际学校]]领域商业市场情报机构，长期垄断性采集并发布全球英语授课国际学校的学校规模、在校生、师资、学费收入与课程分布数据；在比较教育研究中，其统计体系既构成了二手数据分析的核心实证基础，也因宽泛的商业界定而引发关于概念边界的学术争议。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 18–22)]]
+> **ISC Research** 是总部位于英国牛津郡（并在泰国曼谷设有分支）的[[International Schools|国际学校]]领域商业市场情报机构，长期垄断性采集并发布全球[[English as a Medium of Instruction|英语授课]]国际学校的学校规模、在校生、师资、学费收入与课程分布数据；在比较教育研究中，其统计体系既构成了二手数据分析的核心实证基础，也因宽泛的商业界定而引发关于概念边界的学术争议。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 18–22)]]
 
 > [!org-context] 机构背景
 > - **总部地点 / 业务辐射** 总部设于英国牛津郡（Oxfordshire），在泰国曼谷设有规模较小的分支机构，业务覆盖全球非英语国家英语授课国际学校市场（官网为 `www.iscresearch.com`）。

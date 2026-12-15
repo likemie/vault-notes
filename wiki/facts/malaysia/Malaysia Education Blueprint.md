@@ -9,7 +9,7 @@ subtype: policy
 region: "malaysia"
 fact_region: "malaysia"
 fact_kind: "policy"
-fact_related_count: 6
+fact_related_count: 7
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[International Education Hubs]]"
   - "[[International Schools]]"
+  - "[[Anchor School]]"
   - "[[Globalised English Medium of Instruction Schools]]"
 related_theories:
   - "[[One Field Two-Sectors Model]]"
@@ -47,7 +48,7 @@ updated: 2026-12-15
 
 > [!policy-design] 政策设计
 > - **政策目标** 提升全国教育标准，并借助长期政策稳定性吸引对政治变动高度敏感的外国资本投资马来西亚。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]
-> - **实施载体** 结合房地产开发与区域经济枢纽建设，引入知名英国私立学校品牌作为“锚定学校”（anchor school），如班达尔的爱普森学院（Epsom College in Bandar）与依斯干达教育城的马尔伯勒学院（Marlborough College in EduCity）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 64)]]
+> - **实施载体** 结合房地产开发与区域经济枢纽建设，引入知名英国私立学校品牌作为“[[Anchor School|锚定学校]]”（anchor school），如班达尔的爱普森学院（Epsom College in Bandar）与依斯干达教育城的马尔伯勒学院（Marlborough College in EduCity）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 64)]]
 
 ---
 

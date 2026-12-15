@@ -5,7 +5,7 @@ aliases:
 summary: "跨越单一国家教育边界组织人员、共同生活、课程、评价与资格承认的教育实践和制度。既包含以跨文化理解为目的的教育计划，也包含全球化推动的流动市场扩张，以及当代发展型国家依托地缘战略资助推进南南合作的新型治理形态。"
 type: concept
 domain: "higher-education"
-related_count: 90
+related_count: 97
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -16,6 +16,7 @@ tags:
   - level/k12
   - level/higher-ed
 related_concepts:
+  - "[[Intercultural Understanding]]"
   - "[[Teacher Mobility]]"
   - "[[International Schools]]"
   - "[[International Branch Campus]]"
@@ -55,13 +56,16 @@ related_concepts:
   - "[[Education Export]]"
   - "[[Quick and Dirty Evaluation]]"
   - "[[Quasi-market]]"
+  - "[[World Spirit]]"
   - "[[Competitiveness]]"
   - "[[American Exceptionalism]]"
   - "[[Multiculturalism]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Education Internationalization]]"
   - "[[Global Education]]"
   - "[[Alienation]]"
+  - "[[Duality of Precarity]]"
 related_theories:
   - "[[Developmental State]]"
   - "[[International Education Ideology Framework]]"
@@ -111,6 +115,9 @@ related_arguments:
   - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Peng_2023_TJE]]"
   - "[[Argument_Wu_2022_SFE]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
 confidence: high
 status: active
 created: 2026-05-16
@@ -120,7 +127,7 @@ updated: 2026-12-15
 ---
 
 > [!def] International Education
-> **国际教育（International Education）** 是跨越单一国家教育边界组织人员、共同生活、课程、教学、评价和资格承认的教育实践与制度。它既指以跨文化理解、共同责任和多元思维方式为目的的教育计划，也指全球化条件下学生与[[Teacher Mobility|教师流动]]、课程跨境采用、[[International Schools|国际学校]]、[[International Branch Campus|海外分校]]、跨国评价和教育市场形成的制度现象；当代进一步拓展出由[[Developmental State|发展型国家]]通过全额资助推动南南产能与地缘走廊建设的战略性治理形态。前者强调教育要改变怎样的人与关系，后者强调教育活动如何跨越国家管辖、进入全球网络与地缘战略协作。[[Argument_Peterson_1987_OpenCourt_Ch01|(Peterson, 1987, pp. 1–13)]]; [[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–31)]]; [[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 1–5, 19–31)]]; [[Argument_Woo_2023_HEP|(Woo, 2023, pp. 688–692)]]
+> **国际教育（International Education）** 是跨越单一国家教育边界组织人员、共同生活、课程、教学、评价和资格承认的教育实践与制度。它既指以[[Intercultural Understanding|跨文化理解]]、共同责任和多元思维方式为目的的教育计划，也指全球化条件下学生与[[Teacher Mobility|教师流动]]、课程跨境采用、[[International Schools|国际学校]]、[[International Branch Campus|海外分校]]、跨国评价和教育市场形成的制度现象；当代进一步拓展出由[[Developmental State|发展型国家]]通过全额资助推动南南产能与地缘走廊建设的战略性治理形态。前者强调教育要改变怎样的人与关系，后者强调教育活动如何跨越国家管辖、进入全球网络与地缘战略协作。[[Argument_Peterson_1987_OpenCourt_Ch01|(Peterson, 1987, pp. 1–13)]]; [[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–31)]]; [[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 1–5, 19–31)]]; [[Argument_Woo_2023_HEP|(Woo, 2023, pp. 688–692)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 国家边界不再独占学生归属、课程内容、评价标准和资格效力；人员与制度可在多个教育系统之间流动、组合或受国家地缘战略统筹调度。
@@ -270,12 +277,12 @@ updated: 2026-12-15
 > > - **新自由主义教育出口市场论** 将高等教育界定为高收益服务贸易门类，通过招收国际自费留学生弥补高校公共预算缺口并获取外汇收益。
 > > - **发展型国家地缘战略资助论（[[Argument_Woo_2023_HEP|Woo, 2023]]）** 将国际教育视作推动南南合作、输出治理经验与培育技术友好的战略工具，但面临经济补贴不可持续与合作国基层社会反弹的制度风险。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 689–694)]]
 >
-> > [!axis] 民族国家竞争工具 vs 世界精神与跨文化对话载体
+> > [!axis] 民族国家竞争工具 vs [[World Spirit|世界精神]]与跨文化对话载体
 > > - **民族国家实用竞争与本土排斥** 美国等民族国家主要出于新自由主义经济[[Competitiveness|竞争力]]与安全考量发展国际教育，同时本土保守势力以反美、违宪和[[American Exceptionalism|美国例外]]为由抵制其世界公民与[[Multiculturalism|多元文化]]价值。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > > - **世界精神对话与在地更新立场** 面对全球和平与生态危机，以 IB 为代表的国际教育可充当驮负世界精神的马背，与儒家传统及国家课程形成在地互动，推动国民教育更新出世界维度。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 > [!warning|limits] 适用局限
-> 国际教育不仅包含跨国流动，更涵盖课程设计、价值认同与资格承认体系；仅依据学生跨境流动规模或英语授课比例，无法推断学生是否真实获得了跨文化行动能力与全球理解素养。
+> 国际教育不仅包含跨国流动，更涵盖课程设计、价值认同与资格承认体系；仅依据学生跨境流动规模或[[English as a Medium of Instruction|英语授课]]比例，无法推断学生是否真实获得了跨文化行动能力与全球理解素养。
 
 ---
 
@@ -348,4 +355,4 @@ updated: 2026-12-15
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 考察国际文凭课程五十余年如何调和国家认同、学术标准与精英普及三重张力，揭示国际教育向国家战略嵌入与去政治化工具主义的转向。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 区分中性教育国际化与国际教育目的，综整民族、国际、全球与世界主义并构建国际教育意识形态坐标架构。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 以美国反 IB 争议为例，剖析国际教育在民族国家[[Pragmatic Paradigm|实用主义]]竞争逻辑与世界精神对话使命之间的张力。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 划分 EIGC 三类形态与双部门分层，剖析新纪元商业化扩张、去 IB 化及地缘与合法性双重脆弱性（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 8–22]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 51–74]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 划分 EIGC 三类形态与双部门分层，剖析新纪元商业化扩张、去 IB 化及地缘与合法性[[Duality of Precarity|双重脆弱性]]（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 8–22]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 51–74]]）。

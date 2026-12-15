@@ -2271,6 +2271,8 @@
     "Basalla & Debelius, 2008": "Basalla & Debelius, 2008",
     "Basar et al. (2016)": "Basar et al., 2016",
     "Basar et al., 2016": "Basar et al., 2016",
+    "Basaran & Olsson (2017)": "Basaran & Olsson, 2017",
+    "Basaran & Olsson, 2017": "Basaran & Olsson, 2017",
     "Basil Bernstein (1974)": "Basil Bernstein, 1974",
     "Basil Bernstein (2000)": "Basil Bernstein, 2000",
     "Basil Bernstein (2001)": "Basil Bernstein, 2001",
@@ -7062,6 +7064,7 @@
     "Davis (2009)": "Davis, 2009",
     "Davis (2010)": "Davis, 2010",
     "Davis (2012)": "Davis, 2012",
+    "Davis (2018)": "Davis, 2018",
     "Davis et al. (1995)": "Davis et al., 1995",
     "Davis et al. (2012)": "Davis et al., 2012",
     "Davis et al., 1995": "Davis et al., 1995",
@@ -7072,6 +7075,7 @@
     "Davis, 2009": "Davis, 2009",
     "Davis, 2010": "Davis, 2010",
     "Davis, 2012": "Davis, 2012",
+    "Davis, 2018": "Davis, 2018",
     "Davis-Beggs (2013)": "Davis-Beggs, 2013",
     "Davis-Beggs, 2013": "Davis-Beggs, 2013",
     "Davson-Galle (2004)": "Davson-Galle, 2004",
@@ -7171,6 +7175,8 @@
     "Deanna Kuhn, 1991": "Deanna Kuhn, 1991",
     "Deans for Impact (2015)": "Deans for Impact, 2015",
     "Deans for Impact, 2015": "Deans for Impact, 2015",
+    "Dearden (2015)": "Dearden, 2015",
+    "Dearden, 2015": "Dearden, 2015",
     "Deaton & Cartwright (2018)": "Deaton & Cartwright, 2018",
     "Deaton & Cartwright, 2018": "Deaton & Cartwright, 2018",
     "Deaton (2020)": "Deaton, 2020",
@@ -10810,6 +10816,7 @@
     "Glass (1977)": "Glass, 1977",
     "Glass (1987)": "Glass, 1987",
     "Glass (2000)": "Glass, 2000",
+    "Glass (2016)": "Glass, 2016",
     "Glass et al. (1981)": "Glass et al., 1981",
     "Glass et al. (1984)": "Glass et al., 1984",
     "Glass et al., 1981": "Glass et al., 1981",
@@ -10818,6 +10825,7 @@
     "Glass, 1977": "Glass, 1977",
     "Glass, 1987": "Glass, 1987",
     "Glass, 2000": "Glass, 2000",
+    "Glass, 2016": "Glass, 2016",
     "Glassman (1989)": "Glassman, 1989",
     "Glassman, 1989": "Glassman, 1989",
     "Glatter (2000)": "Glatter, 2000",
@@ -14832,6 +14840,8 @@
     "Julian Higgins & Simon Thompson, 2002": "Julian Higgins & Simon Thompson, 2002",
     "Julian Nida-Rümelin (2011)": "Julian Nida-Rümelin, 2011",
     "Julian Nida-Rümelin, 2011": "Julian Nida-Rümelin, 2011",
+    "Julie Dearden (2015)": "Julie Dearden, 2015",
+    "Julie Dearden, 2015": "Julie Dearden, 2015",
     "Julie Delpy (2004)": "Julie Delpy, 2004",
     "Julie Delpy, 2004": "Julie Delpy, 2004",
     "Julie E. Learned et al. (2020)": "Julie E. Learned et al., 2020",
@@ -15325,8 +15335,11 @@
     "Keehn, 2008": "Keehn, 2008",
     "Keeley (1996)": "Keeley, 1996",
     "Keeley, 1996": "Keeley, 1996",
+    "Keeling (2015)": "Keeling, 2015",
     "Keeling (2016)": "Keeling, 2016",
     "Keeling (2017)": "Keeling, 2017",
+    "Keeling, 2015": "Keeling, 2015",
+    "Keeling, 2015b": "Keeling, 2015",
     "Keeling, 2016": "Keeling, 2016",
     "Keeling, 2017": "Keeling, 2017",
     "Keeling, 2017a": "Keeling, 2017",
@@ -23947,6 +23960,8 @@
     "Reese et al., 2010": "Reese et al., 2010",
     "Reese, 2010": "Reese, 2010",
     "Reeves (2019)": "Reeves, 2019",
+    "Reeves et al. (2017)": "Reeves et al., 2017",
+    "Reeves et al., 2017": "Reeves et al., 2017",
     "Reeves, 2019": "Reeves, 2019",
     "Register (2004)": "Register, 2004",
     "Register, 2004": "Register, 2004",
@@ -23962,6 +23977,8 @@
     "Reichenbach, 1956": "Reichenbach, 1956",
     "Reichenberg (2021)": "Reichenberg, 2021",
     "Reichenberg, 2021": "Reichenberg, 2021",
+    "Reid & Ibrahim (2017)": "Reid & Ibrahim, 2017",
+    "Reid & Ibrahim, 2017": "Reid & Ibrahim, 2017",
     "Reid (1992)": "Reid, 1992",
     "Reid (2009)": "Reid, 2009",
     "Reid (2019)": "Reid, 2019",
@@ -25384,6 +25401,8 @@
     "Sanches, 2015": "Sanches, 2015",
     "Sanchez et al. (2017)": "Sanchez et al., 2017",
     "Sanchez et al., 2017": "Sanchez et al., 2017",
+    "Sancho (2016)": "Sancho, 2016",
+    "Sancho, 2016": "Sancho, 2016",
     "Sancilio (1992)": "Sancilio, 1992",
     "Sancilio, 1992": "Sancilio, 1992",
     "Sanday (1993)": "Sanday, 1993",
@@ -47455,6 +47474,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/concepts/sociology-of-education/Global Middle Class.md"
       ],
       "title": "The global middle class and school choice: A cosmopolitan sociology"
@@ -50148,6 +50168,21 @@
       "seen_in": [],
       "title": "The effect of mastery learning model on students academic achievement: A meta-analysis study"
     },
+    "Basaran & Olsson, 2017": {
+      "aliases": [
+        "Basaran & Olsson, 2017",
+        "Basaran & Olsson (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Basaran & Olsson, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Basil Bernstein, 1974": {
       "aliases": [
         "Basil Bernstein, 1974",
@@ -52314,6 +52349,7 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch04.md",
         "wiki/concepts/educational-philosophy/Romantic Irony.md",
+        "wiki/concepts/educational-philosophy/Socratic Irony.md",
         "wiki/persons/germany/Friedrich Schlegel.md"
       ],
       "title": "Die Theorie der romantischen Ironie"
@@ -74546,6 +74582,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Guo_2025_TSC.md"
       ],
       "title": ""
@@ -82899,6 +82936,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/Anchor School.md",
         "wiki/facts/global/ISC Research.md"
       ],
       "title": "The rise and rise of the international high school market"
@@ -85738,6 +85776,21 @@
       "seen_in": [],
       "title": "A Meta-Analysis of School-Based Problem-Solving Consultation Outcomes: A Review form 1986-2009"
     },
+    "Davis, 2018": {
+      "aliases": [
+        "Davis, 2018",
+        "Davis (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Davis, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Davis-Beggs, 2013": {
       "aliases": [
         "Davis-Beggs, 2013",
@@ -86463,6 +86516,21 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
       ],
       "title": "The science of learning"
+    },
+    "Dearden, 2015": {
+      "aliases": [
+        "Dearden, 2015",
+        "Dearden (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dearden, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/English as a Medium of Instruction.md"
+      ],
+      "title": ""
     },
     "Deaton & Cartwright, 2018": {
       "aliases": [
@@ -89051,7 +89119,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": "How accessible is IB schooling? Evidence from Australia"
     },
@@ -96779,6 +96848,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/GIAC Zone.md",
+        "wiki/concepts/comparative-education/Third Culture Indigenous Kids.md",
         "wiki/concepts/comparative-education/Third Culture Kids.md"
       ],
       "title": "Third culture indigenous kids: Neo-colonialism and student identities in Nigerian international schools"
@@ -113366,6 +113437,21 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md"
       ],
       "title": "Meta-Analysis at 25"
+    },
+    "Glass, 2016": {
+      "aliases": [
+        "Glass, 2016",
+        "Glass (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Glass, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
     },
     "Glassman, 1989": {
       "aliases": [
@@ -143046,6 +143132,21 @@
       ],
       "title": ""
     },
+    "Julie Dearden, 2015": {
+      "aliases": [
+        "Julie Dearden, 2015",
+        "Julie Dearden (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Julie Dearden, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Julie Delpy, 2004": {
       "aliases": [
         "Julie Delpy, 2004",
@@ -146647,6 +146748,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/ethics-of-technology/Moral Dualism.md"
+      ],
+      "title": ""
+    },
+    "Keeling, 2015": {
+      "aliases": [
+        "Keeling, 2015",
+        "Keeling (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Keeling, 2015b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": ""
     },
@@ -160569,7 +160685,9 @@
         "Lee, 2016"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
       "title": "Supporting language in schools  Evaluating an intervention for children with delayed language in the early school years"
     },
     "Lee, 2017": {
@@ -169638,6 +169756,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/facts/global/Dulwich College International.md"
       ],
       "title": "The great Asian international school gold rush: An economic analysis"
@@ -174965,7 +175084,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/GIAC Zone.md"
       ],
       "title": "Oracy Curriculum, Culture and Assessment Toolkit  Evaluation report and Executive summary"
     },
@@ -210039,6 +210159,21 @@
       "seen_in": [],
       "title": "Maternal elaborative reminiscing increases low-income children's narrative skills relative to dialogic reading"
     },
+    "Reeves et al., 2017": {
+      "aliases": [
+        "Reeves et al., 2017",
+        "Reeves et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Reeves et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Reeves, 2019": {
       "aliases": [
         "Reeves, 2019",
@@ -210151,6 +210286,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_Hagevold_Forsstrom_Keles_2026_ERR.md"
+      ],
+      "title": ""
+    },
+    "Reid & Ibrahim, 2017": {
+      "aliases": [
+        "Reid & Ibrahim, 2017",
+        "Reid & Ibrahim (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Reid & Ibrahim, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/concepts/sociology-of-education/Global Middle Class.md"
       ],
       "title": ""
     },
@@ -220696,6 +220847,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Self-grading and peer-grading for formative and summative assessments in 3rd through 12th grade classrooms: A meta-analysis."
+    },
+    "Sancho, 2016": {
+      "aliases": [
+        "Sancho, 2016",
+        "Sancho (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sancho, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
     },
     "Sancilio, 1992": {
       "aliases": [
@@ -242906,7 +243072,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/Duality of Precarity.md"
       ],
       "title": "17 international schools shut"
     },
@@ -258199,7 +258366,9 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Slavin_2021_ECNUROE.md",
+        "wiki/concepts/sociology-of-education/Global Middle Class.md",
         "wiki/facts/china/ECNU Declaration on Evidence-Based Research.md",
         "wiki/facts/us/FairTest.md"
       ],
@@ -268687,7 +268856,9 @@
         "Young, 2014"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
       "title": "Reading Together  A Successful Reading Fluency Intervention"
     },
     "Young, 2017": {
@@ -268703,8 +268874,10 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/arguments/journal-articles/Journal of Educational Computing Research/Argument_Unal_2026_JECR.md",
-        "wiki/arguments/journal-articles/Studies in Higher Education/Argument_Erdem_2026_SHE.md"
+        "wiki/arguments/journal-articles/Studies in Higher Education/Argument_Erdem_2026_SHE.md",
+        "wiki/concepts/sociology-of-education/Global Middle Class.md"
       ],
       "title": "Departing from the beaten path: International schools in China as a response to discrimination and academic failure in the Chinese educational system"
     },

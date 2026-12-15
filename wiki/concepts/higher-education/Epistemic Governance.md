@@ -8,7 +8,7 @@ aliases:
 summary: "以规范、认知与知识体系为基石的全球与跨国治理机制；剖析高等教育机构与国际组织如何通过观念建构、议程设置与专业网络确立知识权威，并在地缘博弈中充当认识论规则重塑与软实力投射的制度载体。"
 type: concept
 domain: "higher-education"
-related_count: 67
+related_count: 69
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -23,8 +23,10 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Hard Power]]"
   - "[[Techno-Utopianism]]"
+  - "[[Symbolic Capital]]"
   - "[[Paradigm]]"
   - "[[Epistemic Infrastructure]]"
+  - "[[Cognitive Infrastructures]]"
   - "[[Policy Science in Comparative Education]]"
   - "[[Scientization of Politics]]"
   - "[[Knowledge Production]]"
@@ -93,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-11
-updated: 2026-12-03
+updated: 2026-12-15
 ---
 
 ---
@@ -104,12 +106,12 @@ updated: 2026-12-03
 > [!concept-lens] 概念透镜
 > - **含义** 治理的实质不仅是行政规章的执行或物质利益的博弈，更是一套关于现实如何被分类、问题如何被界定以及真理如何被认证的认知符号系统。
 > - **用途** 帮助研究者透视国际组织与顶尖高校如何依托科学中立性修辞进行[[Governing at a Distance|远处治理]]，并为分析后西方多极化格局中新兴大国如何以多边学术网络重构全球知识秩序提供分析透镜。
-> - **边界** 知识治理与[[Geopolitics|地缘政治]]竞争、资本利益及国家制度深度层叠，避免将其简化为孤立于[[Hard Power|硬权力]]之外的纯[[Techno-Utopianism|技术乌托邦]]；在中心—外围格局中易演化为固化象征资本等级的制度装置。
+> - **边界** 知识治理与[[Geopolitics|地缘政治]]竞争、资本利益及国家制度深度层叠，避免将其简化为孤立于[[Hard Power|硬权力]]之外的纯[[Techno-Utopianism|技术乌托邦]]；在中心—外围格局中易演化为固化[[Symbolic Capital|象征资本]]等级的制度装置。
 
 > [!citation-card] 扎普论高等教育与全球治理的“知识转向”
 > 知识治理标志着从硬治理向软治理的[[Paradigm|范式]]转移，观念、规范与[[Cultural Models|文化模型]]本身构成了关键治理资源。在去中心化的世界社会中，大学通过科学知识供给、专家培养与组织议程对齐，为跨国政策制定提供了不可替代的[[Epistemic Infrastructure|认知基础设施]]与合法性源泉。[[Argument_Zapp_2022_Springer|(Zapp, 2022, pp. 145–149)]]
 >
-> *Epistemic governance represents a shift toward normative and cognitive mechanisms where ideas and knowledge become governance resources... Universities occupy a unique position of epistemic authority by providing the cognitive infrastructure for global agendas.*
+> *Epistemic governance represents a shift toward normative and cognitive mechanisms where ideas and knowledge become governance resources... Universities occupy a unique position of epistemic authority by providing the [[Cognitive Infrastructures|cognitive infrastructure]] for global agendas.*
 
 > [!boundary]- 概念边界
 > - **不等于[[Policy Science in Comparative Education|政策科学]]化（[[Scientization of Politics]]）** 政策科学化指决策系统吸纳科学证据的单向通道；知识治理则是制度化的双向网络架构，涵盖[[Knowledge Production|知识生产]]、中介扩散以及对治理基准与文化模型的结构性塑造。
@@ -134,7 +136,7 @@ updated: 2026-12-03
 
 > [!feature] 知识治理的三大运作维度
 > - **规范性议程设置（Normative Agenda Setting）** 国际多边机构与跨国学术网络通过制定全球发展目标（如[[UN Sustainable Development Goals|联合国可持续发展目标]] SDGs、[[Centre for Educational Research and Innovation|OECD CERI]] 证据生态议程），将特定的发展理想转化为具有普适正当性的认知规范，重构成员国的政策优先项。[[Argument_Zapp_2022_Springer|(Zapp, 2022, pp. 149–153)]]; [[Argument_Revai_2022_ChangingLandscape|(Révai, 2022, pp. 16–27)]]
-> - **度量与比较技术规训（[[Commensuration]] and Standardized Metrics）** 依托国际大型测评与大学排名（如 [[PISA]] for Schools、THE 影响力排名、[[Academic Ranking of World Universities|ARWU]]），构建去情境化的可比量化空间，促使基层学校与大学为争取象征资本而主动展开结构对齐与自我审查。[[Argument_Huang_2020_APJE|(Huang & Kan, 2020, pp. 422–424)]]; [[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 7–9)]]
+> - **度量与比较技术规训（[[Commensuration]] and Standardized Metrics）** 依托国际大型测评与大学排名（如 [[PISA]] for Schools、THE 影响力排名、[[Academic Ranking of World Universities|ARWU]]），构建去情境化的可比量化空间，促使基层学校与大学为争取[[Symbolic Capital|象征资本]]而主动展开结构对齐与自我审查。[[Argument_Huang_2020_APJE|(Huang & Kan, 2020, pp. 422–424)]]; [[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 7–9)]]
 > - **制度化多边网络动员（Multilateral Network Mobilization）** 新兴大国与跨国学术共同体依托多边大学联盟、联合科研计划与学术期刊平台，构建平行的制度性通道，动员生产性、[[Discourse|话语]]性与关系性权力，竞争全球高等教育与科技治理规则的制定权。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1700–1705)]]
 
 > [!logic-map]- 全球知识治理的层叠网络结构

@@ -6,7 +6,7 @@ aliases:
 summary: "Pierre Bourdieu 的核心概念，指具有相对自主性、客观位置关系网络和资本分布结构的社会空间，行动者在此依据内隐规则争夺特定资源与象征资本；亦被拓展用于分析超国家机构通过数据基础设施与可比指标建构的跨国政策场域。"
 type: concept
 domain: "sociology-of-education"
-related_count: 53
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -18,6 +18,7 @@ tags:
   - region/france
   - level/higher-ed
 related_concepts:
+  - "[[Symbolic Capital]]"
   - "[[Data Infrastructure]]"
   - "[[Commensuration]]"
   - "[[Habitus]]"
@@ -49,6 +50,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Normal School]]"
   - "[[Discourse]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
 related_theories:
   - "[[Institutional Isomorphism]]"
   - "[[Rational Action Theory]]"
@@ -76,6 +78,8 @@ related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
   - "[[Argument_Munch_2014_TCR]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
 confidence: high
 status: completed
 created: 2026-05-08
@@ -85,7 +89,7 @@ updated: 2026-12-15
 ---
 
 > [!def] Champ
-> **场域（Champ / Field）** 是[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）实践理论的核心概念，指由客观位置关系构成的相对自主的社会空间。在场域内部，行动者与机构依据特定的游戏规则（rules of the game），动用各自持有的经济、文化、社会及象征资本展开竞争与博弈，以争夺场域特有的权威、资源与规则界定权（Bourdieu, 1990; [[Argument_Eacott_2011_JEAH|Eacott, 2011, p. 48]]）。在教育社会学与比较教育中，场域概念被用于剖析学校管理、高等教育分流及绩效问责中的微观权力运作（[[Argument_Zheng_2023_ShanghaiSanlian|郑雅君, 2023]]; [[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 4–7]]），也被拓展用于解释超国家机构如何通过跨国流动、[[Data Infrastructure|数据基础设施]]与可比指标共同建构具有[[Commensuration|通约]]性的区域政策空间（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, pp. 24–25]]）。
+> **场域（Champ / Field）** 是[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）实践理论的核心概念，指由客观位置关系构成的相对自主的社会空间。在场域内部，行动者与机构依据特定的游戏规则（rules of the game），动用各自持有的经济、文化、社会及[[Symbolic Capital|象征资本]]展开竞争与博弈，以争夺场域特有的权威、资源与规则界定权（Bourdieu, 1990; [[Argument_Eacott_2011_JEAH|Eacott, 2011, p. 48]]）。在教育社会学与比较教育中，场域概念被用于剖析学校管理、高等教育分流及绩效问责中的微观权力运作（[[Argument_Zheng_2023_ShanghaiSanlian|郑雅君, 2023]]; [[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 4–7]]），也被拓展用于解释超国家机构如何通过跨国流动、[[Data Infrastructure|数据基础设施]]与可比指标共同建构具有[[Commensuration|通约]]性的区域政策空间（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, pp. 24–25]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 场域是一张由客观位置相互关联构成的社会拓扑网络，其核心特征在于关系性与博弈抗争，强调对社会子系统运作逻辑的动态考察。
@@ -248,5 +252,5 @@ updated: 2026-12-15
 > - [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] — 将精英大学概念化为布迪厄式的竞技场域，并在[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|第四章]]实证剖析学业门槛与课外社会性博弈双重子场域中的规则认知差异与精力配置博弈（N=63）；在[[Argument_Zheng_2023_ShanghaiSanlian_Ch06|第六章]]系统论述跨场域转换诱发的二重文化障碍与习性裂化机制（pp. 361–366）。
 > - [[Argument_Eacott_2011_JEAH|Eacott (2011)]] — 运用布迪厄场域与习性框架，系统分析澳大利亚教育管理场域中外部政治-经济逻辑对[[School Leadership|学校领导]]专业自主性的侵蚀机制。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 批判可见学习[[Paradigm|范式]]，揭示制度化问责场域如何将教师规训为追逐达标测验数据的参赛者，造成对具身教育过程的盲视。
-- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 将全球化英语授课学校（GEMIS）界定为布迪厄意义上的社会竞技场域，替代“运动”或“社群”等去冲突化表述，分析教师、家长与投资者围绕资本积累展开的规则博弈（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 33, 49–50]]）。
+- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 将[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（GEMIS）界定为布迪厄意义上的社会竞技场域，替代“运动”或“社群”等去冲突化表述，分析教师、家长与投资者围绕资本积累展开的规则博弈（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 33, 49–50]]）。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 依托 Nóvoa & Lawn (2002) 的场域理论，揭示超国家机构如何利用数据基础设施与可比指标将欧洲教育空间建构为兼具象征与功能属性的跨国政策场域。

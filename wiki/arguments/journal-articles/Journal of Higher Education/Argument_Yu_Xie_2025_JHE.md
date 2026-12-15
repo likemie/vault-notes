@@ -37,6 +37,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Cultural Diplomacy]]"
   - "[[Developmentalism]]"
+  - "[[Internationalism]]"
   - "[[Cosmopolitanism]]"
   - "[[Global Citizenship]]"
   - "[[Knowledge-Based Economy]]"
@@ -55,6 +56,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Innovation Hub]]"
   - "[[Soft Power]]"
+  - "[[Symbolic Capital]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[STEM Education]]"
   - "[[International Branch Campus]]"
@@ -115,16 +117,16 @@ sources:
 part_of:
 status: draft
 created: 2026-06-26
-updated: 2026-12-13
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Yu_Xie_2025_JHE"
 argument_key: "Argument_Yu_Xie_2025_JHE"
 argument_display_title: "空间、权力与高等教育：地缘政治视角下的高等教育研究"
 argument_kind: "journal-article"
-argument_related_count: 88
-argument_related_level: 8
-argument_related_stars: "💎💎⭐⭐"
+argument_related_count: 90
+argument_related_level: 9
+argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
 journal: "Journal of Higher Education"
 ---
@@ -231,7 +233,7 @@ journal: "Journal of Higher Education"
 >
 > - **冷战结束后至21世纪初（1990s–2010s）：非自觉的高等教育地缘政治研究**
 >
->   冷战结束后，苏联解体，二元阵营的意识形态对立逐渐让位于全球化。高等教育的外交和安全工具属性被中性色彩的[[Developmentalism|发展主义]]和现代化话语所掩盖。在相当长一段时期，人们被乐观的国际主义和全球化话语所鼓舞，相信地球是平的，发展、区域一体化、国际化逐渐替代了意识形态话语。国际援助、学者流动以及政策借鉴广受关注（Altbach, 1971; Arnove, 1980）。当时普遍认为历史已然终结（Fukuyama, 1992），高等教育终将被纳入一个统一的国际化体系中，高等教育国际化甚至一度被视为高校的第四职能。
+>   冷战结束后，苏联解体，二元阵营的意识形态对立逐渐让位于全球化。高等教育的外交和安全工具属性被中性色彩的[[Developmentalism|发展主义]]和现代化话语所掩盖。在相当长一段时期，人们被乐观的[[Internationalism|国际主义]]和全球化话语所鼓舞，相信地球是平的，发展、区域一体化、国际化逐渐替代了意识形态话语。国际援助、学者流动以及政策借鉴广受关注（Altbach, 1971; Arnove, 1980）。当时普遍认为历史已然终结（Fukuyama, 1992），高等教育终将被纳入一个统一的国际化体系中，高等教育国际化甚至一度被视为高校的第四职能。
 >
 >   然而体系本身可能存在着深刻的不平等：
 >   - [[Philip Altbach|阿特巴赫]]（P. Altbach）借用中心-边缘理论描述了全球高等教育秩序中的结构性不平等（Altbach, 2004; Altbach & Knight, 2007）
@@ -353,7 +355,7 @@ journal: "Journal of Higher Education"
 > - **大学排名体系** 全球性大学排名（[[Quacquarelli Symonds|QS]]、THE、[[Academic Ranking of World Universities\|ARWU]]等）大多依赖英文出版物数量、引用频次、国际合著比率等核心指标。这些技术性标准植根于欧美[[Research Universities|研究型大学]]的知识范式，默认以英语为权威媒介、以量化为绩效逻辑，系统地忽视全球南方国家的语言和本土议题。排名被称为高等教育地缘政治不可避免的结果和隐喻（Marginson, 2022）。排名从三个层面运作：
 >     - 促进一种关于竞争的地缘政治想象，将国家、地区、城市、[[Innovation Hub\|创新中心]]和学术机构置于全球尺度上进行比较（Robertson & Olds, 2023）
 >     - 将大学置入一个可比的全球象征结构中，以可视形式显示国家的[[Soft Power\|软实力]]及其排序，使大学之间、国家之间由此认识自身的相对位置（Shahjahan & Morgan, 2016）
->     - 通过等级划分确立知识的相对价值排序，将大学转化为国家争夺象征资本的竞技场（Cantwell, 2016）
+>     - 通过等级划分确立知识的相对价值排序，将大学转化为国家争夺[[Symbolic Capital|象征资本]]的竞技场（Cantwell, 2016）
 > - **科研资助网络与学术出版平台** 全球知识生产由一个相对较小的研究资助者群体和位于全球北方国家的大型学术出版商主导，编辑们通常来自数量相对较少的欧美研究密集型精英机构（Larivière et al., 2015）。主导的科学语言为英语进一步加剧了非西方国家知识的边缘化（Curry & Lillis, 2018）。虽然在大力推动下新兴学术出版机构和非英语期刊有所发展，来自全球南方国家的知识仍只能被商品化，并最终服务于全球北方国家的学术界（Collyer, 2018）。
 > - **学者自我规训** 在英文期刊上发表论文长期被当作科研绩效的核心指标，决定着研究人员的晋升、资源获取和职业稳定性，使得研究方向、方法选择与语言表达都深受影响（Chou, 2021）。研究者越来越倾向于围绕更易获得英文学界认可的议题开展研究，而不关注本土社会问题或在[[Local Knowledge in Evidence-Based Policy\|地方知识]]。排名由此成为一种新的治理艺术（new arts of governing）（Shahjahan & Morgan, 2016），促使研究者主动或被动地进行自我规训，让学术实践与国际主流话语保持一致。
 

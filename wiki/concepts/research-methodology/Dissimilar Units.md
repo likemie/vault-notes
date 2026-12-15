@@ -10,7 +10,7 @@ aliases:
 summary: "比较社会科学与比较教育学中的核心认识论与方法论困境，指出跨国比较的分析单位深嵌于异质的历史脉络与制度文化中，表面相同的教育指标具有截然不同的社会功能与价值意涵，决定了比较研究无法套用实验室控制干预，必须以自然情境观察与质性情境化为依托。"
 type: concept
 domain: "research-methodology"
-related_count: 25
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,8 @@ related_concepts:
   - "[[Scientific Reasoning]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
+  - "[[Social Reproduction]]"
+  - "[[Symbolic Capital]]"
   - "[[Paradigm]]"
   - "[[Mimesis]]"
   - "[[Rich and Thick Description]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-01
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 
 ---
@@ -89,7 +91,7 @@ updated: 2026-12-09
 
 > [!feature] 核心要素
 > - **制度情境的深嵌性（Institutional Embeddedness）** 教育体制是深嵌于母体社会的经济生产方式、政治权威结构与宗教文化传统之中，有别于孤立运转的技术系统。[[Argument_Rust_2009_Reflections|Rust et al. (2009, p. 128)]]
-> - **指标内涵的文化多义性（Cultural Multivocality）** 升学率、师资学历、课程大纲或纪律规程等表面通用的指标，在不同民族国家具有截然不同的社会再生产功能与阶层象征资本。
+> - **指标内涵的文化多义性（Cultural Multivocality）** 升学率、师资学历、课程大纲或纪律规程等表面通用的指标，在不同民族国家具有截然不同的[[Social Reproduction|社会再生产]]功能与阶层[[Symbolic Capital|象征资本]]。
 > - **自然[[Situative Perspective|情境观]]察依托（Natural Setting Reliance）** 由于研究者无法像自然科学家那样在人工控制环境下对主权国家或文化社群施加操纵性[[Variable|变量]]干预，比较研究必须以自然情境中发生的历史与现实变异为唯一事实来源。[[Argument_Rust_2009_Reflections|Rust et al. (2009, p. 129)]]
 
 > [!logic-map]- 要素关系

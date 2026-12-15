@@ -8301,6 +8301,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/concepts/sociology-of-education/Global Middle Class.md"
       ],
       "title": "The global middle class and school choice: A cosmopolitan sociology"
@@ -9895,6 +9896,14 @@
       "seen_in": [],
       "title": "The effect of mastery learning model on students academic achievement: A meta-analysis study"
     },
+    "Basaran & Olsson, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Basil Bernstein, 1974": {
       "doi": "",
       "isbn": "",
@@ -11183,6 +11192,7 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch04.md",
         "wiki/concepts/educational-philosophy/Romantic Irony.md",
+        "wiki/concepts/educational-philosophy/Socratic Irony.md",
         "wiki/persons/germany/Friedrich Schlegel.md"
       ],
       "title": "Die Theorie der romantischen Ironie"
@@ -24427,6 +24437,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Guo_2025_TSC.md"
       ],
       "title": ""
@@ -29403,6 +29414,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/Anchor School.md",
         "wiki/facts/global/ISC Research.md"
       ],
       "title": "The rise and rise of the international high school market"
@@ -31042,6 +31054,14 @@
       "seen_in": [],
       "title": "A Meta-Analysis of School-Based Problem-Solving Consultation Outcomes: A Review form 1986-2009"
     },
+    "Davis, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Davis-Beggs, 2013": {
       "datasets": [
         "metax:S0609"
@@ -31470,6 +31490,14 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
       ],
       "title": "The science of learning"
+    },
+    "Dearden, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/English as a Medium of Instruction.md"
+      ],
+      "title": ""
     },
     "Deaton & Cartwright, 2018": {
       "doi": "https://doi.org/10.1016/j.socscimed.2017.12.005",
@@ -33009,7 +33037,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": "How accessible is IB schooling? Evidence from Australia"
     },
@@ -37586,6 +37615,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/GIAC Zone.md",
+        "wiki/concepts/comparative-education/Third Culture Indigenous Kids.md",
         "wiki/concepts/comparative-education/Third Culture Kids.md"
       ],
       "title": "Third culture indigenous kids: Neo-colonialism and student identities in Nigerian international schools"
@@ -47452,6 +47483,14 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md"
       ],
       "title": "Meta-Analysis at 25"
+    },
+    "Glass, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
     },
     "Glassman, 1989": {
       "datasets": [
@@ -65069,6 +65108,14 @@
       ],
       "title": ""
     },
+    "Julie Dearden, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Julie Delpy, 2004": {
       "doi": "",
       "isbn": "",
@@ -67242,6 +67289,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/ethics-of-technology/Moral Dualism.md"
+      ],
+      "title": ""
+    },
+    "Keeling, 2015b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": ""
     },
@@ -75635,7 +75690,9 @@
       ],
       "doi": "https://doi.org/10.1177/0265659015590426",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
       "title": "Supporting language in schools  Evaluating an intervention for children with delayed language in the early school years"
     },
     "Lee, 2017": {
@@ -81097,6 +81154,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/facts/global/Dulwich College International.md"
       ],
       "title": "The great Asian international school gold rush: An economic analysis"
@@ -84267,7 +84325,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/GIAC Zone.md"
       ],
       "title": "Oracy Curriculum, Culture and Assessment Toolkit  Evaluation report and Executive summary"
     },
@@ -105102,6 +105161,14 @@
       "seen_in": [],
       "title": "Maternal elaborative reminiscing increases low-income children's narrative skills relative to dialogic reading"
     },
+    "Reeves et al., 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Reeves, 2019": {
       "datasets": [
         "eef:oral-language-interventions"
@@ -105170,6 +105237,15 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_Hagevold_Forsstrom_Keles_2026_ERR.md"
+      ],
+      "title": ""
+    },
+    "Reid & Ibrahim, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/concepts/sociology-of-education/Global Middle Class.md"
       ],
       "title": ""
     },
@@ -111381,6 +111457,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Self-grading and peer-grading for formative and summative assessments in 3rd through 12th grade classrooms: A meta-analysis."
+    },
+    "Sancho, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
     },
     "Sancilio, 1992": {
       "datasets": [
@@ -124699,7 +124783,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/Duality of Precarity.md"
       ],
       "title": "17 international schools shut"
     },
@@ -133869,7 +133954,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Slavin_2021_ECNUROE.md",
+        "wiki/concepts/sociology-of-education/Global Middle Class.md",
         "wiki/facts/china/ECNU Declaration on Evidence-Based Research.md",
         "wiki/facts/us/FairTest.md"
       ],
@@ -140167,7 +140254,9 @@
       ],
       "doi": "https://doi.org/10.1080/19388071.2014.976678",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
       "title": "Reading Together  A Successful Reading Fluency Intervention"
     },
     "Young, 2017": {
@@ -140176,8 +140265,10 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/arguments/journal-articles/Journal of Educational Computing Research/Argument_Unal_2026_JECR.md",
-        "wiki/arguments/journal-articles/Studies in Higher Education/Argument_Erdem_2026_SHE.md"
+        "wiki/arguments/journal-articles/Studies in Higher Education/Argument_Erdem_2026_SHE.md",
+        "wiki/concepts/sociology-of-education/Global Middle Class.md"
       ],
       "title": "Departing from the beaten path: International schools in China as a response to discrimination and academic failure in the Chinese educational system"
     },

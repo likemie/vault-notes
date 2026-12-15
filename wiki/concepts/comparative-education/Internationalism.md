@@ -6,7 +6,7 @@ aliases:
 summary: "起源于 19 世纪对狭隘民族主义反动的意识形态，主张以民主与责任功能主义促进国际了解、世界秩序与和平福祉；在国际教育中最早体现为国际学校的设立，并在全球化时代呈现从意识形态理想向市场实用取向的转型。"
 type: concept
 domain: "comparative-education"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -50,6 +50,7 @@ related_facts:
   - "[[International School of Geneva]]"
   - "[[United World Colleges]]"
   - "[[International Schools Association]]"
+  - "[[United Nations International School]]"
 related_arguments:
   - "[[Argument_Chiu_2012_JCST]]"
   - "[[Argument_Bunnell_2010_Discourse]]"
@@ -108,7 +109,7 @@ updated: 2026-12-15
 
 > [!dev-timeline] 概念演变
 > - **19 世纪中叶至 1920 年代 — 第一次全球化与国际主义学校萌芽** 在民族国家大众教育兴起的背景下，1866 年英国设立斯普林格罗夫学校（运作至 1889 年），随后 1910 年代至 1920 年代美、印、丹麦与日内瓦陆续设立具有鲜明和平主义色彩的国际学校（Sylvester, 2002）。
-> - **二战后与冷战时期 — 联合国倡议与 UWC 建立** 联合国推动和平运动催生纽约联合国国际学校，冷战期间 13 所国际学校共同创办 UWC，代表接近意识形态型的国际主义实践。
+> - **二战后与冷战时期 — 联合国倡议与 UWC 建立** 联合国推动和平运动催生[[United Nations International School|纽约联合国国际学校]]，冷战期间 13 所国际学校共同创办 UWC，代表接近意识形态型的国际主义实践。
 > - **1970 年代中期至今 — 第二次全球化下的规模扩张与市场化转型** 跨国人力流动与竞争意识推动全球国际学校与 IB 迅速扩张，国际主义教育范围从国际学校延伸至国内体制内学校，同时整体运行逻辑由理想化和平诉求转向实用化与市场化（Matthews, 1989; Hills, 2000; Cambridge & Thompson, 2004）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---

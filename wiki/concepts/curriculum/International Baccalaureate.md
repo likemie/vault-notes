@@ -9,7 +9,7 @@ aliases:
 summary: "从国际学校共同资格发展而来的跨国课程与质量保障体系，通过课程核心、考试评价、区域支持和公共治理协调共同标准与地方实施。"
 type: concept
 domain: "curriculum"
-related_count: 101
+related_count: 102
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Study Abroad]]"
   - "[[Teacher Support for Students]]"
   - "[[Student Motivation]]"
+  - "[[Intercultural Understanding]]"
   - "[[Epistemology]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Multiculturalism]]"
@@ -339,7 +340,7 @@ updated: 2026-12-15
 >
 > > [!axis] 文化普适性与西方中心性
 > >
-> > - **IBO 官方立场** 主张意识形态中立，致力于培养超越国界的跨文化理解。
+> > - **IBO 官方立场** 主张意识形态中立，致力于培养超越国界的[[Intercultural Understanding|跨文化理解]]。
 > > - **Drake (2004) / [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]]** 要求以英语为主要载体，且大量课程设计预设了西方[[Epistemology|认识论]]模式，这种自上而下的引入本身就是一种带有意识形态色彩的西方化过程。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, p. 29)]]
 > > - **Van Oord (2007) / Taylor and Porath (2006)** 指出西方思想仍是课程的知识论基石，使其陷入迎合西方大学承认的[[Pragmatic Paradigm|实用主义]]与倡导[[Multiculturalism|多元文化]]的理想主义两难，并受内外部批评为过度单一化与西方化的非国家[[Nationalism|民族主义]]渗透。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 >

@@ -10,9 +10,9 @@ title: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch01"
 argument_kind: "book-chapter"
-argument_related_count: 66
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 70
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 book_title: "International Schooling and Education in the ‘New Era’: Emerging Issues"
 publication_place: "Bingley"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[International Schools]]"
   - "[[Champ]]"
   - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Global Middle Class]]"
   - "[[Geopolitics]]"
   - "[[Internationalism]]"
@@ -48,6 +49,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Cosmopolitanism]]"
   - "[[Creativity]]"
+  - "[[Global Competence]]"
   - "[[Artefact]]"
   - "[[Neoliberalism]]"
   - "[[Liberalization]]"
@@ -61,6 +63,7 @@ related_concepts:
   - "[[Globalism]]"
   - "[[Post-ideal Mode]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[Intercultural Understanding]]"
   - "[[Sovereign Wealth Funds]]"
   - "[[Transnational Education]]"
   - "[[Cultural Capital]]"
@@ -99,6 +102,7 @@ related_facts:
   - "[[ASEAN]]"
   - "[[OECD]]"
   - "[[International School of Geneva]]"
+  - "[[United Nations International School]]"
 status: draft
 created: 2026-12-15
 updated: 2026-12-15
@@ -110,7 +114,7 @@ updated: 2026-12-15
 > 传统[[International Schools|国际学校]]概念在 2000 年以来剧烈商业化与本土化的现实面前日趋失效，如何重新界定这一快速扩张却长期缺乏理论化与实证审视的教育[[Champ|场域]]？2017 至 2027 年间学校、学生、师资与学费收入预期全面翻倍的背后，究竟存在怎样的供需动力机制、制度风险与社会学解释路径？
 
 > [!claim] 核心主张
-> 应当以[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised English Medium of Instruction Schools, GEMIS）取代边界模糊的传统国际学校标签；2006 至 2014 年间确立的后理想主义商业化新纪元预计将在 2017 至 2027 年迎来十年翻倍扩张，其深层动力源于需求侧本地[[Global Middle Class|全球中产阶级]]（Global Middle Class, GMC）寻求资本积累的快捷修复与供给侧金融资本及新兴民族国家追求快速回报之间的[[Dual-Guarantees Thesis|双重保障论题]]（Dual-Guarantees Thesis），但这一建立在主观感知上的扩张平台正面临概念正当性弱化与[[Geopolitics|地缘政治]]脆弱性的双重挑战。（pp. 8–10, 37–48）
+> 应当以[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools, GEMIS）取代边界模糊的传统国际学校标签；2006 至 2014 年间确立的后理想主义商业化新纪元预计将在 2017 至 2027 年迎来十年翻倍扩张，其深层动力源于需求侧本地[[Global Middle Class|全球中产阶级]]（Global Middle Class, GMC）寻求资本积累的快捷修复与供给侧金融资本及新兴民族国家追求快速回报之间的[[Dual-Guarantees Thesis|双重保障论题]]（Dual-Guarantees Thesis），但这一建立在主观感知上的扩张平台正面临概念正当性弱化与[[Geopolitics|地缘政治]]脆弱性的双重挑战。（pp. 8–10, 37–48）
 
 > [!concept-lens] 阅读透镜
 > - **对象** 非英语国家提供非东道国课程、至少部分采用英语授课的全球化学校谱系，及其在国际与全球化背景下的教育（Education in an International and Global Context, EIGC）版图中的位置。（pp. 8–10, 16–22）
@@ -197,7 +201,7 @@ updated: 2026-12-15
 > [!sub-claim] 3. GEMIS 内部以英国输出校和融合双语校为主，受自贸与松绑政策推动
 
 > [!feature] GEMIS 内部五类典型子形态
-> - **国际情怀精英学校** 1960–1970 年代开拓者，依托日内瓦注册的 IB 课程推进国际情怀实践（Barratt Hacking et al., 2017, 2018; Hill, 2014），践行人权逻辑（Parish, 2018），但[[Creativity|创造力]]作为全球素养的国际化亦受到批判审视（Jules & Sundberg, 2018）。这类学校凭借仪式、符号、礼仪、英雄故事与[[Artefact|器物]]塑造独特[[Organizational Culture|组织文化]]（Hill, 2018, p. 12），毕业生高度集中于英美加名校（如巴斯大学、埃克塞特大学、萨塞克斯大学、伦敦国王学院及加拿大不列颠哥伦比亚大学），但在全领域中占比日趋萎缩。（pp. 10–11）
+> - **国际情怀精英学校** 1960–1970 年代开拓者，依托日内瓦注册的 IB 课程推进国际情怀实践（Barratt Hacking et al., 2017, 2018; Hill, 2014），践行人权逻辑（Parish, 2018），但[[Creativity|创造力]]作为[[Global Competence|全球素养]]的国际化亦受到批判审视（Jules & Sundberg, 2018）。这类学校凭借仪式、符号、礼仪、英雄故事与[[Artefact|器物]]塑造独特[[Organizational Culture|组织文化]]（Hill, 2018, p. 12），毕业生高度集中于英美加名校（如巴斯大学、埃克塞特大学、萨塞克斯大学、伦敦国王学院及加拿大不列颠哥伦比亚大学），但在全领域中占比日趋萎缩。（pp. 10–11）
 > - **国际化英国学校与全球胜任力学校** 2018 年 11 月占全部 GEMIS 的 45%（超 3,700 所，Wright, 2018, p. 25），以 2003 年成立、2016 年进驻缅甸的[[Dulwich College International|德威公学海外部]]（Dulwich College International）为领军，借助英国传统商业溢价（Jones, 2018）与英国性（Britishness）再生产（Crawford, 2015），通过语言和礼仪训练培养服务跨国贸易与跨国资本的全球胜任力。（pp. 11–14）
 > - **美、加、澳及新加坡输出型学校** 美国式校普遍实施共同核心课程框架（Mahfouz, Sausner, & Kornhaber, 2018）；加拿大在华海外校尤为突出，香港上市的枫叶教育（1995–2018）在中国 19 城建成 78 所学校，另有 37 所不列颠哥伦比亚省海外校、14 所阿尔伯塔省认证海外校（聘 350 名认证教师）及 19 所安大略省高中毕业文凭（Ontario Secondary School Diploma, OSSD）授权校（含中国 8 所，Wang, 2017, p. 523）；澳大利亚[[International Schools Association|国际学校协会]]（2012 年吉隆坡成立）2018 年拥有 10 所成员校；越南出现 7 所新加坡式国际学校，显示非西方 [[Effectively Maintained Inequality|EMI]] 模式的吸引力。
 > - **[[United World Colleges|联合世界书院]]（United World Colleges, UWC）** 秉持全球和平运动宗旨持续扩张（2018 年达 17 所），丰富了非英语国家 EMI 学校谱系。（p. 12）
@@ -280,7 +284,7 @@ updated: 2026-12-15
 > [!phase] 从冷战理想主义到 2006 年后理想主义的演变弧线
 > - **冷战时期理想模式与社区合作生态**
 >
->   1924 年[[International School of Geneva|日内瓦国际学校]]、1947 年纽约联合国国际学校、1962 年威尔士大西洋书院与 1963 年哥本哈根国际学校（1968 年引入 IBDP）确立了早期原型，在意识形态上呼应[[Jean-Jacques Rousseau|卢梭]]《爱弥儿》（1762）与[[Plato|柏拉图]]《理想国》培育正义且负责任的理想公民传统（Heinaman, 2017），组织上由国际学校协会（International Schools Association, ISA; Manzitti, 2017）及圆方联盟（Round Square, Higham & Djohari, 2018）维系，多依赖家长合作社、使馆与跨国公司善意资助，呈高度志愿主义与低商业化特征（Bunnell, 2014, p. 19）。（pp. 35–36）
+>   1924 年[[International School of Geneva|日内瓦国际学校]]、1947 年[[United Nations International School|纽约联合国国际学校]]、1962 年威尔士大西洋书院与 1963 年哥本哈根国际学校（1968 年引入 IBDP）确立了早期原型，在意识形态上呼应[[Jean-Jacques Rousseau|卢梭]]《爱弥儿》（1762）与[[Plato|柏拉图]]《理想国》培育正义且负责任的理想公民传统（Heinaman, 2017），组织上由国际学校协会（International Schools Association, ISA; Manzitti, 2017）及圆方联盟（Round Square, Higham & Djohari, 2018）维系，多依赖家长合作社、使馆与跨国公司善意资助，呈高度志愿主义与低商业化特征（Bunnell, 2014, p. 19）。（pp. 35–36）
 >
 > - **从二分法到连续谱的理论失效**
 >
@@ -298,7 +302,7 @@ updated: 2026-12-15
 > | **师资构成** | 经验丰富的英美教师寻求短期海外任教 | 大量年轻、缺乏经验、寻求海外职业起步的教师 |
 > | **认证状况** | 主要受国际学校理事会（Council of International Schools, CoIS）或 ECIS 等机构规制与外部认证 | 绝大多数未获外部认证（2018 年 9 月仅约 21% 即 2,100 所获认证，p. 37） |
 > | **创新定位** | 实验性与创新性场域，扮演全球教育实验室 | 创新性减弱，学校主要作为商业品牌与营销利基 |
-> | **办学使命** | 致力于全球和平与跨文化理解 | 致力于服务全球资本与全球胜任力 |
+> | **办学使命** | 致力于全球和平与[[Intercultural Understanding\|跨文化理解]] | 致力于服务全球资本与全球胜任力 |
 > | **课程体系** | 主要采用 IB 课程项目 | 主要采用英国基础课程体系 |
 > | **生源构成** | 多元国际生源，含大量 TCKs | 以本地学生为主，TCKs 比例极低 |
 > | **组织网络** | 隶属成熟的互助支持网络 | 隶属本地化学校网络或营利性连锁集团 |

@@ -9,10 +9,10 @@ aliases:
 summary: "国际文凭为 16–19 岁学生设计的两年制大学预科课程，由六学科组加知识论、拓展论文与创造行动服务三项核心要素组成，在跨学科批判性思维教学、大学入学承认、公立校普及与在线交付改革间持续调适。"
 type: concept
 domain: "curriculum"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 45
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/curriculum
   - theme/critical-thinking
@@ -30,17 +30,19 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Nature of Science]]"
   - "[[Socioscientific Issues]]"
-  - "[[Variable]]"
-  - "[[School Effectiveness]]"
-  - "[[Academic Self-Concept]]"
-  - "[[Scientism]]"
   - "[[Ways of Knowing]]"
   - "[[Areas of Knowledge]]"
   - "[[Mimesis]]"
-  - "[[Academic Achievement]]"
   - "[[Global Perspectives]]"
   - "[[Whole Person Education]]"
-related_theories: []
+  - "[[Variable]]"
+  - "[[School Effectiveness]]"
+  - "[[Academic Self-Concept]]"
+  - "[[College Retention]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
+related_theories:
+  - "[[Explicit Critical Thinking Instruction]]"
 related_methods:
   - "[[Multiple-Choice Questions]]"
   - "[[Sample Size Determination]]"
@@ -53,16 +55,20 @@ related_facts:
   - "[[Chinese Academy of Sciences]]"
   - "[[IB Primary Years Programme]]"
   - "[[IB Middle Years Programme]]"
-  - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[IB Career-related Programme]]"
+  - "[[Title I of the Elementary and Secondary Education Act]]"
+  - "[[National Center for Education Statistics]]"
 related_arguments:
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
+  - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Lakhani_2012_AKUIED]]"
   - "[[Argument_Zemplen_2007_SciEduc]]"
+  - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Cole_2015_AJE]]"
   - "[[Argument_Zhang_2021_SFE]]"
-  - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Resnik_2019_CSE]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
 confidence: medium
 status: draft
 created: 2026-07-01
@@ -72,12 +78,12 @@ updated: 2026-12-15
 ---
 
 > [!def] IB Diploma Programme
-> [[International Baccalaureate|国际文凭]]大学预科项目（International Baccalaureate Diploma Programme，IBDP）是国际文凭（International Baccalaureate，IB）于 1962 年筹建、1967 年首次试考并为 16–19 岁学生设计的两年制大学预科课程。学生需完成六个学科组的课程以及三项核心要素，包括[[Theory of Knowledge|知识论]]（Theory of Knowledge，TOK）、[[Extended Essay|拓展论文]]（Extended Essay，EE）与创造—行动—服务（[[Creativity, Action, Service|Creativity, Activity, Service]]，CAS），并分设 11 月（南半球）与 5 月（占近 75% 学校）两个考试季。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 29–31)]]; [[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> [[International Baccalaureate|国际文凭]]大学预科项目（International Baccalaureate Diploma Programme，IBDP）是国际文凭（International Baccalaureate，IB）于 1962 年筹建、1967 年首次试考并为 16–19 岁学生设计的两年制大学预科课程。学生需完成六个学科组的课程以及三项核心要素，包括[[Theory of Knowledge|知识论]]（Theory of Knowledge，TOK）、[[Extended Essay|拓展论文]]（Extended Essay，EE）与创造—行动—服务（[[Creativity, Action, Service|Creativity, Activity, Service]]，[[Chinese Academy of Sciences|CAS]]），并分设 11 月（南半球）与 5 月（占近 75% 学校）两个考试季。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 29–31)]]; [[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** IBDP 的核心结构特征是学科学习与跨学科核心要素并行。TOK 要求学生反思知识本质，EE 要求完成 4,000 字独立研究，CAS 要求参与社区服务与创造活动。
 > - **用途** IBDP 以显性的[[Critical Thinking|批判性思维]]教学（尤其是 TOK 课程）作为区别于其他大学预科课程的关键特征；教师被鼓励在各学科中发展学生的批判性思维，促进 TOK 学习的跨学科迁移。
-> - **边界** IBDP 有别于 IB 整体（IB 还包括[[IB Primary Years Programme|小学项目]] PYP、[[IB Middle Years Programme|中学项目]] MYP 与[[IB Career-related Programme|职业相关课程]] CP）。DP 的批判性思维培养依赖 TOK 课程和全校实施方式的配合，课程框架本身不自动保证效果；IB [[IB Learner Profile|学习者培养目标]]将探究者、思考者、风险承担者、反思者和创造者等角色作为培养方向，在 TOK 课程中通过[[Epistemology|认识论]]训练具体实践，支撑[[Learner Autonomy|学习者自主性]]的发展。[[Argument_Lakhani_2012_AKUIED|(Lakhani, 2012, pp. 177–178)]]
+> - **边界** IBDP 有别于 IB 整体（IB 还包括小学项目 [[IB Primary Years Programme|PYP]]、中学项目 [[IB Middle Years Programme|MYP]] 与职业相关课程 [[IB Career-related Programme|CP]]）。DP 的批判性思维培养依赖 TOK 课程和全校实施方式的配合，课程框架本身不自动保证效果；IB [[IB Learner Profile|学习者培养目标]]将探究者、思考者、风险承担者、反思者和创造者等角色作为培养方向，在 TOK 课程中通过[[Epistemology|认识论]]训练具体实践，支撑[[Learner Autonomy|学习者自主性]]的发展。[[Argument_Lakhani_2012_AKUIED|(Lakhani, 2012, pp. 177–178)]]
 
 ---
 
@@ -132,10 +138,10 @@ updated: 2026-12-15
 >
 > | 研究 | 样本与情境 | 研究设计 | 指标 | 关键结果 | 对比基准 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Zhang_2021_SFE\|张玉娴等 (2021)]] | 2008 年美国 830 所高中（公立 727 所，占 88%）参加 IB 考试的 15,680 名 IBDP 学生（转引威斯康辛大学 2015 年报告） | 纵向追踪统计（2008–2014 年） | 大学入学率、4 年制选择率、保留率与毕业率 | 总体大学入学率 92%、立即入学率 78%、立即入学选 4 年制占 94%；1 年保留率 98%、2 年保留率 96%（取得文凭）与 95%（未取得文凭）；4 年毕业率 79%（取得文凭 84%、未取得 66%）、6 年毕业率 83%（取得文凭 87%、未取得 72%） | 2008 年全美高中生直接入学率 69%、选 4 年制 60%；2010 年全美 2 年保留率 77%；2009 年全美 6 年毕业率 56% | 描述性追踪比较，未完全控制学生自选择与家庭背景差异 |
+> | [[Argument_Zhang_2021_SFE\|张玉娴等 (2021)]] | 2008 年美国 830 所高中（公立 727 所，占 88%）参加 IB 考试的 15,680 名 IBDP 学生（转引威斯康辛大学 2015 年报告） | 纵向追踪统计（2008–2014 年） | 大学入学率、4 年制选择率、[[College Retention\|保留率]]与毕业率 | 总体大学入学率 92%、立即入学率 78%、立即入学选 4 年制占 94%；1 年保留率 98%、2 年保留率 96%（取得文凭）与 95%（未取得文凭）；4 年毕业率 79%（取得文凭 84%、未取得 66%）、6 年毕业率 83%（取得文凭 87%、未取得 72%） | 2008 年全美高中生直接入学率 69%、选 4 年制 60%；2010 年全美 2 年保留率 77%；2009 年全美 6 年毕业率 56% | 描述性追踪比较，未完全控制学生自选择与家庭背景差异 |
 > | [[Argument_Zhang_2021_SFE\|张玉娴等 (2021)]] | 2012–2013 年美国开设 IBDP 的 [[Title I of the Elementary and Secondary Education Act\|Title I]] 公立学校（转引自美国国家教育统计中心报告；Gordon et al., 2015） | 截面统计与回归分析 | 低收入及黑人学生大学入学率 | 低收入家庭学生大学入学率 79%，低收入黑人学生达 84%（与非低收入白人持平）；族裔影响不显著，非低收入学生入学可能性仍比低收入学生高 45% | 全美低收入学生升学率 46%、所有学生 66%、黑人学生 57% | 表明 IBDP 扩大了低收入群体机会，但未能彻底消除收入带来的升学差距 |
 > | [[Argument_Zhang_2021_SFE\|张玉娴等 (2021)]] | 2008–2014 年美国公立学校 IB 考生（提供 IBDP 的公立校由 467 所增至 679 所，转引 SRI Education） | 多年趋势追踪（2008–2014 年） | 低收入参与率、考试均分、文凭率、升学率与毕业率 | 低收入 IBDP 学生由 2,173 人增至 6,155 人（15%→23%），均分 4.46→4.42（满分 7 分），文凭率 70%→68%；低收入 4 年制立即升学率 71%→76%（2 年制 3%→6%），2008 届 1 年/2 年保留率 90%/82%，4 年/6 年毕业率 51%/72%（高收入 66%/82%） | 2013 年全美 4 年制立即升学率 44%、低收入总体 46%；全美 4 年制 1 年保留率 79%；2006 届全美 4 年/6 年毕业率 39%/59% | 低收入学生在科学（<3.5）、数学、个人与社会、艺术（略低于 4）存在短板，在 TOK 与 EE 表现较好，与高收入同龄人差距仍显著 |
-> | [[Argument_Wu_2022_SFE\|伍绍杨等 (2022, p. 75)]] | 芝加哥公立学校 1.5 万名学生（转引 Saavedra, 2014） | 队列追踪研究（控制先前学业能力、家庭收入、性别与种族） | 高中毕业率、ACT 成绩与两年制大学入学率 | 高中毕业率提高 20%，ACT 成绩提高 0.54 个标准差，两年制大学入学率提高 38% | 控制背景变量后的同城非 DP 公立校学生 | 准实验控制设计，主要反映美国大城市公立学区情境 |
+> | [[Argument_Wu_2022_SFE\|伍绍杨等 (2022, p. 75)]] | 芝加哥公立学校 1.5 万名学生（转引 Saavedra, 2014） | 队列[[Cohort Study\|追踪研究]]（控制先前学业能力、家庭收入、性别与种族） | 高中毕业率、ACT 成绩与两年制大学入学率 | 高中毕业率提高 20%，ACT 成绩提高 0.54 个标准差，两年制大学入学率提高 38% | 控制背景变量后的同城非 DP 公立校学生 | 准实验控制设计，主要反映美国大城市公立学区情境 |
 > | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 美国 12 所高校 92 名 IBDP 毕业生（转引 Duevel, 1999） | 毕业生去向追踪 | 职业领域分布与社区服务参与率 | 四分之三（约 75%）进入科学、技术或商业领域，几乎同等比例参与社区服务 | — | 职业分类较为粗略，未报告对照组对比数据 |
 
 ---
@@ -145,7 +151,7 @@ updated: 2026-12-15
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[International Baccalaureate]] | 概念 | IBDP 所属的跨国课程与质量保障总体系。 |
-> | [[Theory of Knowledge]] | 概念 | IBDP 的 100 小时必修认识论核心课程，承载显性批判性思维教学与评估张力。 |
+> | [[Theory of Knowledge]] | 概念 | IBDP 的 100 小时必修认识论核心课程，承载[[Explicit Critical Thinking Instruction\|显性批判性思维教学]]与评估张力。 |
 > | [[Extended Essay]] | 概念 | IBDP 核心要素之一，4,000 字独立学术研究写作。 |
 > | [[Creativity, Action, Service]] | 概念 | IBDP 核心要素之一，强调社区服务与创造性全人发展。 |
 > | [[IB Learner Profile]] | 概念 | 贯穿 IBDP 各学科与核心组件的十项学习者培养目标。 |
@@ -160,6 +166,6 @@ updated: 2026-12-15
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 记录 IBDP 单一项目主导格局、双考试季与 2006 年在线文凭试点，并援引美国高校毕业生追踪论证商业与公益并行的折中取向。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 通过三阶段收敛式[[Mixed Methods Research|混合方法研究]]，检验澳大利亚 DP 毕业生在 ATAR、学术自我概念与批判性思维上的组间差异。
 > - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 比较五国大学承认 DP 作为独立入学资格的谈判机制，说明集权体制考试壁垒与分权体制留存率转译对项目扩张的影响。
-> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 整合威斯康辛大学、NCES 与 SRI Education 数据，评估美国公立学校尤其是 Title I 学校中 IBDP 毕业生的大学入学、保留、毕业率及低收入群体表现。
-> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理 DP 面对大学入学标准挤压的 1996 年跨学科改革、后续英美学术表现证据及 MYP/PYP/CP 的分流作用。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 记录 2017 年全球英语授课学校中 IBDP（1,513 所）已被美英输出课程反超，并指出英格兰公立校 IBDP 由 2010 年约 150 所降至 2018 年 30 所（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 18, 25]]）。
+> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 整合威斯康辛大学、[[National Center for Education Statistics|NCES]] 与 SRI Education 数据，评估美国公立学校尤其是 Title I 学校中 IBDP 毕业生的大学入学、保留、毕业率及低收入群体表现。
+> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理 DP 面对大学入学标准挤压的 1996 年跨学科改革、后续英[[Philosophical Aesthetics|美学]]术表现证据及 MYP/PYP/CP 的分流作用。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 记录 2017 年[[Globalised English Medium of Instruction Schools|全球英语授课学校]]中 IBDP（1,513 所）已被美英输出课程反超，并指出英格兰公立校 IBDP 由 2010 年约 150 所降至 2018 年 30 所（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 18, 25]]）。

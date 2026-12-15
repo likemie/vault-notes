@@ -11,7 +11,7 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit01"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit01"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 70
+argument_related_count: 72
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Research Universities]]"
   - "[[Salami Publishing]]"
+  - "[[Student Attitude]]"
   - "[[Early-Career Researchers]]"
   - "[[Scientific Method]]"
   - "[[Benefit of the Doubt in Peer Review]]"
@@ -49,6 +50,7 @@ related_concepts:
   - "[[Research Topic]]"
   - "[[Prizewinner Retroactive Spillover Effect]]"
   - "[[Reverse Matthew Effect in Academia]]"
+  - "[[Symbolic Capital]]"
   - "[[The 41st Chair]]"
   - "[[Independent Knowing]]"
 related_theories:
@@ -110,7 +112,7 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-29"
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -283,7 +285,7 @@ updated: 2026-12-07
 > [!dev-timeline] h 指数的诞生历程与同行评价通信史
 > - **2003 年中 — 初次构想与手动核验** 希尔施首次构想出该指标，随后数周内手动测算了身边所认识的所有物理学家的 $h$ 指数，发现测算排序与同行在学术界形成的实际专业声誉高度契合。
 >
-> - **2005 年 6 月 — 内部征求意见遭冷遇** 希尔施撰写了一份简明的手稿草案，发送给系里的 4 位资深同事征求意见。然而反馈极其冷淡：一人大致浏览后表示赞同并提了小建议，一人对部分内容持保留态度，另外两人则完全没有回复。
+> - **2005 年 6 月 — 内部征求意见遭冷遇** 希尔施撰写了一份简明的手稿草案，发送给系里的 4 位资深同事征求意见。然而反馈极其冷淡：一人大致浏览后表示赞同并提了小建议，一人对部分内容持保留[[Student Attitude|态度]]，另外两人则完全没有回复。
 >
 > - **2005 年 7 月中 — 卡尔多纳来信坚定信心** 希尔施意外收到德国斯图加特[[Max Planck|马克斯·普朗克]]固体研究所著名物理学家马努埃尔·卡尔多纳（Manuel Cardona）的主动来信。卡尔多纳表示从弗吉尼亚理工大学的同行处辗转听说了这一全新评价指标并给予高度评价。这封信坚定了希尔施的信心，他迅速整理完手稿。
 >
@@ -412,7 +414,7 @@ updated: 2026-12-07
 
 > [!debates] 连环成功的因果归因之争
 > > [!axis] 马太效应假说：先发成功带来结构性资源累积
-> > 罗伯特·K·默顿（Merton, 1968）提出，已有声望为学者带来超额信誉承认与资源青睐，先发成功在结构层面为后续成功持续输送物质与符号资本。法兰西学术院受限于 40 把席位而将[[René Descartes|笛卡尔]]、莫里哀、[[Jean-Jacques Rousseau|卢梭]]与普鲁斯特等历史学者永久阻隔在[[The 41st Chair|第四十一把交椅]]之外，生动体现了同等才华却在体制声望上遭遇极端分野的结构性机制（pp. 35–36）。
+> > 罗伯特·K·默顿（Merton, 1968）提出，已有声望为学者带来超额信誉承认与资源青睐，先发成功在结构层面为后续成功持续输送物质与[[Symbolic Capital|符号资本]]。法兰西学术院受限于 40 把席位而将[[René Descartes|笛卡尔]]、莫里哀、[[Jean-Jacques Rousseau|卢梭]]与普鲁斯特等历史学者永久阻隔在[[The 41st Chair|第四十一把交椅]]之外，生动体现了同等才华却在体制声望上遭遇极端分野的结构性机制（pp. 35–36）。
 >
 > > [!axis] 天赋异禀假说：连环成功源于未观测的个体差异
 > > 另一种解释认为，连环成功反映的是个体未被观测的内在学术天赋在不同时期的持续显现——先发成功只是天赋的早期信号，声望机制本身缺乏独立的因果驱动力，无法解释成功的自我强化现象（pp. 35–36）。

@@ -8,7 +8,7 @@ aliases:
 summary: "Pierre Bourdieu 的核心概念，指个体通过家庭社会化与教育获得并在特定场域中具有交换价值的文化资源（具身化、客体化和制度化）。在大规模教育实证研究中常操作化为家庭藏书量等资源，实证表明其既直接提升学业表现，又通过培育批判性认识论信念间接促进高阶成就。"
 type: concept
 domain: "sociology-of-education"
-related_count: 60
+related_count: 61
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Habitus]]"
   - "[[School Choice]]"
   - "[[Familiarization]]"
+  - "[[Symbolic Capital]]"
   - "[[Critical Thinking]]"
   - "[[Paradigm]]"
   - "[[Socioeconomic Status]]"
@@ -90,7 +91,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-08
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -111,7 +112,7 @@ updated: 2026-12-14
 > [!boundary]- 概念边界
 > - **不等于人力资本（Human Capital）** 人力资本理论以个体理性经济人假设为基石，将教育视为获取市场生产力回报的有意识投资；文化资本则强调资本的阶层根源、传递的隐蔽性以及教育选拔对优势阶层生活方式的天然偏向。
 > - **不等于社会资本（[[Social Capital Theory\|social capital]]）** 社会资本是行动者嵌入人际社会网络中可动员的关系资源总和（如熟人关系、权力人脉）；文化资本则是内化于身心习惯或物化于文化产品中的精神性与知识性资源。
-> - **不等于符号资本（Symbolic Capital）** 符号资本是任何一种资本（经济、社会或文化资本）在被社会共同体感知、认可并赋予正当性尊严时的形式。制度化文化资本（如名校文凭）被普遍公认为卓越能力的客观证明时，即行使着符号资本的功能。
+> - **不等于[[Symbolic Capital|符号资本]]（Symbolic Capital）** 符号资本是任何一种资本（经济、社会或文化资本）在被社会共同体感知、认可并赋予正当性尊严时的形式。制度化文化资本（如名校文凭）被普遍公认为卓越能力的客观证明时，即行使着符号资本的功能。
 
 ---
 

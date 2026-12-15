@@ -7,10 +7,10 @@ aliases:
 summary: "文化社会学与批判话语分析的重要分析范畴，由罗伯特·伍斯诺系统阐发。指特定社会历史情境中塑造并制约人们思考、言说与意义建构的结构性话语空间；它为多元话语提供了竞争与被框架化的场所，从根本上确立了思考得以发生的基底性分类范畴，划定了何种问题能够被讨论与命名的合法边界。"
 type: concept
 domain: "research-methodology"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - research-methodology
   - theme/discourse-analysis
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Order of Discourse]]"
   - "[[Epistemology]]"
   - "[[Cultural Capital]]"
+  - "[[Symbolic Capital]]"
   - "[[Habitus]]"
   - "[[Policy Framing]]"
   - "[[Heterogeneity]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Geopolitics of Higher Education]]"
   - "[[Retroduction]]"
   - "[[Determinism]]"
+  - "[[Theoretical Standpoint]]"
 related_theories:
   - "[[Discursive Institutionalism]]"
   - "[[Critical Realism]]"
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-25
+updated: 2026-12-15
 ---
 
 ---
@@ -74,7 +76,7 @@ updated: 2026-11-25
 > *According to Wuthnow, a discursive field not only constitutes space within which discourses can be framed, but also provides 'the foundational categories of discussion in which thinking can take place' and 'establishes the limits of discussion and defines the problems that will be addressed' (Wuthnow, 1989, pp. 13, 555).*
 
 > [!boundary]- 概念边界
-> - 区别于[[Pierre Bourdieu|皮埃尔·布迪厄]]的 社会场域（Champ） — 布迪厄的场域理论侧重行动者围绕经济资本、[[Cultural Capital|文化资本]]与象征资本展开的客观位置竞争与阶级[[Habitus|惯习]]再生产；话语场域侧重文化分类系统与符号结构对“何为可思考与可言说”的认知边界划定。
+> - 区别于[[Pierre Bourdieu|皮埃尔·布迪厄]]的 社会场域（Champ） — 布迪厄的场域理论侧重行动者围绕经济资本、[[Cultural Capital|文化资本]]与[[Symbolic Capital|象征资本]]展开的客观位置竞争与阶级[[Habitus|惯习]]再生产；话语场域侧重文化分类系统与符号结构对“何为可思考与可言说”的认知边界划定。
 > - 区别于具体的 政策框架（[[Policy Framing]]） — 政策框架是行动者在特定策略意图下对事件的有意识选择性建构；话语场域是支撑并制约所有框架竞争的先验宏观文化条件。
 
 ---
@@ -172,7 +174,7 @@ updated: 2026-11-25
 > | [[Discourse]] | 概念 | 话语场域构成了微观具体话语实践得以竞争与被框架化的宏观意义空间。 |
 > | [[Champ]] | 概念 | 布迪厄的社会场域侧重资本争夺，话语场域侧重文化分类与合法思考边界的划定。 |
 > | [[Order of Discourse]] | 概念 | 话语秩序是机构内部话语实践的配置，话语场域提供更底层的宏观社会历史分类范畴。 |
-> | [[Discursive Institutionalism]] | 理论 | 为解析制度变迁中思想与话语的互动传播提供理论透镜。 |
+> | [[Discursive Institutionalism]] | 理论 | 为解析制度变迁中思想与话语的互动传播提供[[Theoretical Standpoint\|理论透镜]]。 |
 > | [[Critical Realism]] | 理论 | 批判实在论将话语场域作为逆推溯因社会历史实在因果机制的中介空间。 |
 > | [[Pierre Bourdieu]] | 人物 | 社会学场域理论开创者，其场域概念与话语场域形成互补性理论对话。 |
 

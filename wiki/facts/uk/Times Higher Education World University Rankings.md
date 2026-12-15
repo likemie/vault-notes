@@ -12,7 +12,7 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 41
+fact_related_count: 42
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Knowledge Transfer]]"
   - "[[Learning Outcomes]]"
   - "[[Learning Gain]]"
+  - "[[Symbolic Capital]]"
   - "[[Variable]]"
   - "[[Academic Inbreeding]]"
   - "[[Paradigm]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-19
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-12-12
 ---
 
 > [!actor-grid] 权力—立场矩阵
-> - **排名创制与商业推手** 《泰晤士高等教育》媒体集团及引文数据库提供商（Elsevier/Clarivate） — 依托声誉[[Questionnaire|问卷]]与大数据分析垄断全球大学卓越度评价定义权，将学术符号资本直接转化为商业咨询收益。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 801–802)]]
+> - **排名创制与商业推手** 《泰晤士高等教育》媒体集团及引文数据库提供商（Elsevier/Clarivate） — 依托声誉[[Questionnaire|问卷]]与大数据分析垄断全球大学卓越度评价定义权，将学术[[Symbolic Capital|符号资本]]直接转化为商业咨询收益。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 801–802)]]
 > - **跨国生源市场主导院校** 英美及澳大利亚高水平[[Research Universities|研究型大学]] — 借助高位排名构建全球品牌声誉，吸引高额学费的国际留学生以反哺科研支出，实现声誉与资源的相互强化与良性循环。
 > - **超国家治理介入者** [[OECD|经济合作与发展组织]]（OECD） — 批判 THE 等排行榜过度倚重输入[[Variable|变量]]与历史名望，积极推行[[OECD AHELO Project|高等教育学习成果评估]]（AHELO）以图取代商业排名的跨国治理[[Discourse|话语]]权。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, pp. 198–199)]]
 > - **南欧与外围高教体系** 西班牙等南欧国家高校 — 在 THE 与 [[Academic Ranking of World Universities|ARWU]] 榜单前列普遍落后，暴露出体系内严重的[[Academic Inbreeding|学术近亲繁殖]]与科研短板，但在[[EU|欧盟]]留[[Student Mobility|学生流动]]中却展现出与学术排名背离的地理文化吸引力。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]

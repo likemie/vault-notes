@@ -10,10 +10,10 @@ aliases:
 summary: "科学社会学与科学学的核心构念，指科学共同体向学者及其成果赋予的专业承认与声望资本，充当学术奖励系统的基础通货并支配职称晋升、终身教职、科研资助与顶尖大奖的评定。在合著成为主流的现代科学中，署名名单的信息不对称导致实际科研劳动投入与共同体感知贡献产生系统性脱节，受到学科署名序位惯例、马太效应与隐性偏见的结构性调节。"
 type: concept
 domain: "science-policy"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/science-policy
   - theme/sociology-of-science
@@ -24,15 +24,18 @@ related_concepts:
   - "[[The Sublime]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Document]]"
+  - "[[Symbolic Capital]]"
   - "[[Literature Search]]"
   - "[[Early-Career Researchers]]"
   - "[[Flow]]"
   - "[[Author Contribution Disclosures]]"
+  - "[[Scientific Hegemony]]"
+  - "[[Placement Power]]"
   - "[[Alphabetical Authorship]]"
   - "[[Construct]]"
   - "[[Variable]]"
   - "[[Matthew Effect in Academia]]"
-  - "[[Scientific Hegemony]]"
+  - "[[Study Abroad]]"
 related_theories:
   - "[[Cycle of Credit]]"
 related_methods:
@@ -40,6 +43,7 @@ related_methods:
   - "[[Systematic Review]]"
   - "[[Effect Size]]"
   - "[[Questionnaire]]"
+  - "[[Analytic Framework]]"
   - "[[Bibliometric Analysis]]"
 related_instruments: []
 related_persons:
@@ -57,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -84,7 +88,7 @@ updated: 2026-12-07
 > [!contrast-table] 科学信誉与关联概念辨析
 > | 维度 | 科学贡献认可（Scientific Credit） | [[Document\|文献]]被引频次（Citation Count） | 著者署名权（Authorship） |
 > |---|---|---|---|
-> | **载体性质** | 依附于学者个人的学术地位与符号资本 | 依附于单篇出版文献的计量指标 | 刊印于成果扉页的排他性署名名单 |
+> | **载体性质** | 依附于学者个人的学术地位与[[Symbolic Capital\|符号资本]] | 依附于单篇出版文献的计量指标 | 刊印于成果扉页的排他性署名名单 |
 > | **分配规律** | 遵循高度倾斜的马太效应与集体认知感知 | 遵循优先连接与幂律分布 | 遵循期刊编辑规范或学科传统协商顺序 |
 > | **兑现渠道** | 终身教职评聘、重大奖项、学术委员会席位 | 成果评估、[[Literature Search\|文献检索]]排序、期刊影响因子 | 成果归属声明、科研诚信与撤稿追责责任绑定 |
 
@@ -134,11 +138,11 @@ updated: 2026-12-07
 
 ---
 
-> [!concept-proposition] 命题四｜跨国最高学术承认的分配受国家科学霸权调节，但提名垄断未能直接掌控裁决
+> [!concept-proposition] 命题四｜跨国最高学术承认的分配受国家[[Scientific Hegemony|科学霸权]]调节，但提名垄断未能直接掌控裁决
 > **宏观学术霸权与顶阶荣誉分配** 探讨国际最高学术荣誉（诺贝尔奖）的承认分配究竟遵循功绩制普遍主义规范，还是受地缘强权与提名推荐权垄断的结构性操纵。
 
-> [!claim] [[Argument_VonDerHeyden_Heinze_2025_PLOSONE|von der Heyden, M. & Heinze, T. (2025)]]
-> **霸权溢价与提名安置力的非对称分离** 基于 1901 至 1969 年诺贝尔物理学与化学奖 8832 次提名记录的二元 Logistic 回归表明，霸权国身份能够为候选人带来显著正向的最终获奖边际增益（1933 年前德国 $AME = 0.10$；1934 年后美国 $AME = 0.05$），但来自霸权国的提名人推选成功率反而显著下降（德美提名人 $AME$ 均显著为负）。这实证揭示国际顶阶科学信誉的分配既吸纳了科研霸权国的声誉优势，又在评选终审机制中守住了制度自主，阻断了大国学者对终审授奖裁决的直接操纵。[[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, pp. 13–16)]]
+> [!claim] [[Argument_VonDerHeyden_Heinze_2025_PLOSONE|von der Heyden and Heinze (2025)]]
+> **霸权溢价与提名[[Placement Power|安置力]]的非对称分离** 基于 1901 至 1969 年诺贝尔物理学与化学奖 8832 次提名记录的二元 Logistic 回归表明，霸权国身份能够为候选人带来显著正向的最终获奖边际增益（1933 年前德国 $AME = 0.10$；1934 年后美国 $AME = 0.05$），但来自霸权国的提名人推选成功率反而显著下降（德美提名人 $AME$ 均显著为负）。这实证揭示国际顶阶科学信誉的分配既吸纳了科研霸权国的声誉优势，又在评选终审机制中守住了制度自主，阻断了大国学者对终审授奖裁决的直接操纵。[[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, pp. 13–16)]]
 
 ---
 
@@ -200,11 +204,11 @@ updated: 2026-12-07
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Matthew Effect in Academia]] | 概念 | 合著成果中资深学者不成比例截留学术声誉的社会学偏倚机制。 |
+> | [[Matthew Effect in Academia]] | 概念 | 合著成果中资深学者不成比例截[[Study Abroad\|留学]]术声誉的社会学偏倚机制。 |
 > | [[Scientific Hegemony]] | 概念 | 调节顶阶科学信誉分配与候选人获奖概率的宏观跨国结构。 |
 > | [[Alphabetical Authorship]] | 概念 | 人文社科等领域规避序位偏倚但在大团队中导致感知信誉模糊的署名传统。 |
 > | [[Author Contribution Disclosures]] | 概念 | 细粒度自述任务分工以缓解署名名单信息不对称的制度性工具。 |
-> | [[Cycle of Credit]] | 理论 | 拉图尔与伍尔加提出的声誉、资金、人员设备、数据、论据与出版物连续转化分析框架。 |
+> | [[Cycle of Credit]] | 理论 | 拉图尔与伍尔加提出的声誉、资金、人员设备、数据、论据与出版物连续转化[[Analytic Framework\|分析框架]]。 |
 > | [[Bibliometric Analysis]] | 方法 | 基于施引成果拓扑图谱构建共引矩阵、客观测算个体信誉份额的技术工具。 |
 
 ---

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "uk"
 person_region: "uk"
-person_related_count: 33
+person_related_count: 36
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Performance Pay]]"
   - "[[Neoliberalism]]"
   - "[[Mediatised Governance]]"
+  - "[[Academisation]]"
   - "[[Paradigm]]"
   - "[[Dramatic Tension]]"
   - "[[Media Logic]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Rote Learning]]"
   - "[[Policy Avoidance]]"
   - "[[Output-Oriented Governance]]"
+  - "[[Symbolic Capital]]"
   - "[[Scientific Autarky]]"
   - "[[Alienation]]"
 related_theories: []
@@ -55,6 +57,7 @@ related_facts:
   - "[[Sutton Trust]]"
   - "[[Impetus]]"
   - "[[Gaokao]]"
+  - "[[Zhongkao]]"
   - "[[Department for Education]]"
   - "[[PISA]]"
   - "[[Independent Schools Initiative]]"
@@ -67,7 +70,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -88,7 +91,7 @@ updated: 2026-11-19
 > - **1967** 出生于苏格兰阿伯丁，后就读于牛津大学玛格丽特夫人学堂，主修英语文学，曾任牛津辩论社（Oxford Union）主席。
 > - **1990s** 投身新闻媒体界，历任 BBC 记者、《泰晤士报》（The Times）专栏作家、资深特写编辑与助理编辑，积累了深厚的新闻运作经验与媒介资本。
 > - **2005** 代表萨里希思（Surrey Heath）选区当选英国保守党下议院议员，迅速成为卡梅伦“现代化保守主义”核心智囊班底。
-> - **2010–2014** 出任英国联合政府教育大臣。期间颁布纲领性白皮书[[The Importance of Teaching\|《教学的重要性》]]（The Importance of Teaching, DfE 2010），创设 1.25 亿英镑留本基金建立 [[Education Endowment Foundation\|EEF]]；全面落地面向弱势学童的“[[Pupil Premium\|学生津贴]]”；大刀阔斧推行《2010 年学院法案》（Academies Act 2010），大幅弱化地方教育局管辖权；强力推行国家课程修订、英格兰[[Gaokao\|高考]]与中考（A-Level / GCSE）传统学术化改革，以及 2013 年教师[[Performance Pay\|绩效工资]]制（PRP）。
+> - **2010–2014** 出任英国联合政府教育大臣。期间颁布纲领性白皮书[[The Importance of Teaching\|《教学的重要性》]]（The Importance of Teaching, DfE 2010），创设 1.25 亿英镑留本基金建立 [[Education Endowment Foundation\|EEF]]；全面落地面向弱势学童的“[[Pupil Premium\|学生津贴]]”；大刀阔斧推行《2010 年学院法案》（Academies Act 2010），大幅弱化地方教育局管辖权；强力推行国家课程修订、英格兰[[Gaokao\|高考]]与[[Zhongkao|中考]]（A-Level / GCSE）传统[[Academisation|学术化]]改革，以及 2013 年教师[[Performance Pay\|绩效工资]]制（PRP）。
 > - **2014–2024** 先后出任政府下议院领袖、司法大臣兼大法官、环境食品与农村事务大臣、内阁办公厅大臣以及地方平衡发展、住房与社区大臣（Levelling Up Secretary），主持多项重大国家法案。
 > - **2024** 宣布退出议会政治一线，重返媒体界接任英国知名政治思想刊物《旁观者》（The Spectator）主编。
 
@@ -133,7 +136,7 @@ updated: 2026-11-19
 > *“The establishment of the EEF as an independent charity with a 15-year endowment protected it from shifting political priorities, enabling long-term methodological investments that generated unprecedented public trust.”*
 
 > [!citation-card] Grey & Morris 论政治精英的媒介化危机修辞
-> 戈夫在教育大臣任内的实践展现了媒介化政治精英的高超技巧：他不仅是政策制定者，更是深谙媒体游戏规则的[[Discourse|话语]]制造者。他借用跨国评估的象征资本制造道德恐慌，将复杂的教育结构性问题缩减为善恶分明的戏剧对决，从而规避了学界对其政策真实实证效果的严肃审查。[[Argument_Grey_2018_CE\|(Grey & Morris, 2018, pp. 116–120, 125)]]
+> 戈夫在教育大臣任内的实践展现了媒介化政治精英的高超技巧：他不仅是政策制定者，更是深谙媒体游戏规则的[[Discourse|话语]]制造者。他借用跨国评估的[[Symbolic Capital|象征资本]]制造道德恐慌，将复杂的教育结构性问题缩减为善恶分明的戏剧对决，从而规避了学界对其政策真实实证效果的严肃审查。[[Argument_Grey_2018_CE\|(Grey & Morris, 2018, pp. 116–120, 125)]]
 >
 > *“Gove deployed his considerable media capital to set the terms of public debate, bypassing policy scrutiny by embedding controversial market mechanisms inside an unassailable narrative of national redemption.”*
 

@@ -7,7 +7,7 @@ summary: "以单个或少数个案为分析单位深入追踪过程、情境和�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 123
+method_related_count: 129
 method_related_level: 12
 method_related_stars: "💎💎💎💎"
 method_related_color: "#dbeafe"
@@ -96,9 +96,12 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Implementation and Process Evaluation]]"
   - "[[Expert Interview]]"
+  - "[[Thematic Analysis]]"
   - "[[Purposeful Sampling]]"
   - "[[Thematic Multiple Case-Study Comparison]]"
-related_persons: []
+  - "[[Meta-analysis]]"
+related_persons:
+  - "[[John Hattie]]"
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_QiMei_2015_EducationalResearchMethods]]"
@@ -131,6 +134,9 @@ related_arguments:
   - "[[Argument_Natario_2025_IndHE]]"
   - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Handley_2021_JFDL]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
 related_facts:
   - "[[Soochow University in Laos]]"
   - "[[Xiamen University Malaysia]]"
@@ -150,7 +156,7 @@ related_instruments: []
 confidence: high
 status: draft
 created: 2026-05-08
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -259,7 +265,7 @@ updated: 2026-12-07
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 欧洲两百年比较教育学科史考察，揭示学界大量产出的单一外国教育体制深度国别个案研究（in-depth country case studies）内部蕴含着强烈的比较视野，并在后殖民分化、冷战东西欧阵营对峙与跨国宏观社会学比较三大路径上突破了单一民族国家的分析单元容器。
 > - [[Argument_Schnee_1978_RP|Schnee (1978)]] — 以[[Comparative Case Study|比较案例研究]]对比 1950–1970 年代美国半导体与计算机产业，说明空间与国防项目如何经由研发资助、确定需求、新企业准入与人才流动推动产业增长。
 > - [[Argument_Fuchs_2010_RP|Fuchs (2010)]] — 以 [[DARPA]] MTO 1992–2008 年资助的 4 项半导体材料为分析单元，结合访谈、专利与观察，解析项目经理如何以[[Embedded Network Governance|嵌入型网络治理]]引导[[Technological Trajectories|技术轨道]]。
-> - [[Argument_Murphy_2026_JTS|Murphy Jr. et al. (2026)]] — 采用单机构案例研究设计，结合参与描述性统计与开放式问卷主题分析，深度追踪美国一所大型[[Research Universities|研究型大学]]面向《[[CHIPS and Science Act|芯片与科学法案]]》战略需求开展的系列学者发展工作坊演进过程与行动者参与体验。
+> - [[Argument_Murphy_2026_JTS|Murphy Jr. et al. (2026)]] — 采用单机构案例研究设计，结合参与描述性统计与开放式问卷[[Thematic Analysis|主题分析]]，深度追踪美国一所大型[[Research Universities|研究型大学]]面向《[[CHIPS and Science Act|芯片与科学法案]]》战略需求开展的系列学者发展工作坊演进过程与行动者参与体验。
 > - [[Argument_Logar_2014_Minerva|Logar et al. (2014)]] — 采用单机构嵌入式定性案例研究（Case Study）设计，结合半结构化访谈与机构历史档案分析，深入解构美国[[Semiconductor Research Corporation|半导体研究公司]]（SRC）作为会员制[[Precompetitive Research|前竞争研发]]联合体在连接产业需求、高校基础科研与联邦资助中的治理机制、人才管道建设与跨领域经验迁移边界。
 > - [[Argument_Kickert_1995_Governance|Kickert (1995)]] — 采用反思性实践者国别行政案例研究设计，深度追踪荷兰高教治理从层级指令向[[Steering at a Distance|远距离操纵]]演进的制度历程。
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 采用多案例制度与财务报表追踪设计，深度解构跨国出版商、[[Educational Management Organisation|教育管理组织]]与慈善基金会等六大机构的[[Soft Privatisation|隐性私有化]]机制。
@@ -274,5 +280,6 @@ updated: 2026-12-07
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 结合《[[European Education|欧洲教育]]》四十卷出版史，评析[[Thematic Multiple Case-Study Comparison|主题化多案例比较设计]]（multiple case-study comparison）在调和单国历史深描与跨国量化实证两极对立中的方法论桥梁作用（pp. 22–25）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 提出垂直案例研究（Vertical Case Study），将个案研究设计从封闭的单一边界系统拓展为贯通微观行动、国家政策与跨国治理的多尺度比较分析[[Paradigm|范式]]。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 确立扎根具体情境的累积性个案研究是检验大样本统计概率假说的终极试金石，打破个案研究仅作为宏观科学研究前置预备阶段的从属地位（p. 46）。
-> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 回溯以哈蒂四项学校可控领域为编码框架开展特许中学质性单案例研究（Hasting & Handley, 2019）的设计迭代与研究者角色反思。
-> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 以 EEF 工具包“体育参与”条目为案例，从顶层进步月数逆向追踪至技术附录、三篇元分析及原始报告以核查证据失真（pp. 120–122）。
+> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 回溯以[[John Hattie|哈蒂]]四项学校可控领域为编码框架开展特许中学质性单案例研究（Hasting & Handley, 2019）的设计迭代与研究者角色反思。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 以 EEF 工具包“体育参与”条目为案例，从顶层进步月数逆向追踪至技术附录、三篇[[Meta-analysis|元分析]]及原始报告以核查证据失真（pp. 120–122）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以巴西圣保罗 Avenues 世界学校“枢纽—辐条”模式为个案，剖析新兴富裕中产对三类资本的双向积累（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 93–94]]）。

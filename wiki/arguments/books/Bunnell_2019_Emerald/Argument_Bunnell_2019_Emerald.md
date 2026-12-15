@@ -10,9 +10,9 @@ title: "Argument_Bunnell_2019_Emerald"
 argument_key: "Argument_Bunnell_2019_Emerald"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues"
 argument_kind: "book"
-argument_related_count: 5
-argument_related_level: 0
-argument_related_stars: "☆"
+argument_related_count: 13
+argument_related_level: 1
+argument_related_stars: "⭐"
 argument_related_color: "#ede9fe"
 book_title: "International Schooling and Education in the ‘New Era’: Emerging Issues"
 publication_place: "Bingley"
@@ -29,11 +29,21 @@ sources:
   - "[[books/Bunnell_2019_Emerald/Bunnell_2019_Emerald|Bunnell_2019_Emerald]]"
 related_concepts:
   - "[[Global Perspectives]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[English as a Medium of Instruction]]"
+  - "[[Global Middle Class]]"
   - "[[School Choice]]"
   - "[[Cumulative Innovation]]"
   - "[[Document]]"
 related_persons:
   - "[[Tristan Bunnell]]"
+related_theories:
+  - "[[Dual-Guarantees Thesis]]"
+  - "[[Assumptions-Perceptions Model]]"
+  - "[[One Field Two-Sectors Model]]"
+related_arguments:
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
 status: draft
 created: 2026-12-14
 updated: 2026-12-15
@@ -42,7 +52,7 @@ updated: 2026-12-15
 ## 全书定位
 
 > [!monograph-profile] 研究对象
-> [[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）把一类具有[[Global Perspectives|全球视野]]的学校称为全球化英语授课学校（Globalised English Medium of Instruction Schools, GEMIS）。这类学校主要位于非英语国家，提供东道国课程以外的课程，至少部分采用英语授课。（pp.8–10）
+> [[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）把一类具有[[Global Perspectives|全球视野]]的学校称为[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools, GEMIS）。这类学校主要位于非英语国家，提供东道国课程以外的课程，至少部分采用英语授课。（pp.8–10）
 
 ## 研究问题与核心主张
 
@@ -62,7 +72,7 @@ updated: 2026-12-15
 > | 章节 | 阅读线索 | 本地文件 |
 > | [[Argument_Bunnell_2019_Emerald_Ch01\|第 1 章 · A Projected Decade of Unprecedented Growth（pp.8–50）]] | 界定 [[Globalised English Medium of Instruction Schools\|GEMIS]] 与 [[Global Middle Class\|GMC]]，梳理 2000–2027 年增长预测、后理想主义转向及 [[Dual-Guarantees Thesis\|双重保障论题]]。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch01_GrowthProjections.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch01_GrowthProjections.txt) |
 > | [[Argument_Bunnell_2019_Emerald_Ch02\|第 2 章 · The Characteristics of the Emerging ‘New Era’（pp.51–74）]] | 提出 [[Assumptions-Perceptions Model\|假设—感知模型]]与 [[One Field Two-Sectors Model\|单一场域双部门模型]]，剖析去 TCK 化、去 IB 化、GIAC 极化及主权基金与政局冲击下的合法性危机。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch02_Characteristics.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch02_Characteristics.txt) |
-> | 第 3 章 · The Demand-side Factors Driving Growth（pp.75–94） | 考察家庭[[School Choice\|择校]]如何与升学、身份区分和资本积累相连。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch03_Demand.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch03_Demand.txt) |
+> | [[Argument_Bunnell_2019_Emerald_Ch03\|第 3 章 · The Demand-side Factors Driving Growth（pp.75–94）]] | 以布迪厄三类资本、凡勃仑商品与国家人力资本失灵框架，剖析中印等国[[Global Middle Class\|GMC]]、“新富”家长、[[English as a Medium of Instruction\|EMI]] 需求与 [[Symbolic Capital\|符号资本]]驱动机制。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch03_Demand.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch03_Demand.txt) |
 > | 第 4 章 · The Supply-side Factors Driving Growth（pp.95–113） | 考察学校运营商如何借助私募股权等资金扩大办学规模。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch04_Supply.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch04_Supply.txt) |
 > | 第 5 章 · The Emerging Issues of the ‘New Era’（pp.114–142） | 讨论投资透明度等争议，并提出有关教师和家庭的[[Cumulative Innovation\|后续研究]]问题。 | [PDF](../../../../books/Bunnell_2019_Emerald/Ch05_EmergingIssues.pdf) · [TXT](../../../../output/Bunnell_2019_Emerald/Ch05_EmergingIssues.txt) |
 

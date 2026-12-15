@@ -7,19 +7,21 @@ aliases:
 summary: "位于非英语国家、具有全球视野并至少部分采用英语讲授非东道国课程的学校统称。该概念用以取代界限日益模糊的传统国际学校标签，涵盖理想主义国际学校、海外复制英美澳加学校及营利性双语融合学校等多元谱系。"
 type: concept
 domain: "comparative-education"
-related_count: 34
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - region/global
   - level/k12
   - theme/international-schooling
   - comparative-education
 related_concepts:
+  - "[[English as a Medium of Instruction]]"
   - "[[Global Perspectives]]"
   - "[[International Schools]]"
   - "[[International Branch Campus]]"
+  - "[[Intercultural Understanding]]"
   - "[[International Baccalaureate]]"
   - "[[Internationalization of Higher Education]]"
   - "[[International Understanding]]"
@@ -27,11 +29,15 @@ related_concepts:
   - "[[Sovereign Wealth Funds]]"
   - "[[International-mindedness]]"
   - "[[Critical Thinking]]"
+  - "[[Global Competence]]"
   - "[[Internationalism]]"
+  - "[[Duality of Precarity]]"
+  - "[[GIAC Zone]]"
   - "[[Global Citizenship]]"
   - "[[Discourse]]"
   - "[[Liberalization]]"
   - "[[IB Diploma Programme]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[Neoliberalism]]"
   - "[[Transnational Education]]"
   - "[[Geopolitics]]"
@@ -64,7 +70,7 @@ updated: 2026-12-15
 ---
 
 > [!def] Globalised English Medium of Instruction Schools
-> 全球化英语授课学校（Globalised English Medium of Instruction Schools, GEMIS）是指主要位于非英语国家、具有[[Global Perspectives|全球视野]]、提供非东道国课程并至少部分采用英语授课的学校统称。该概念在社会学与市场研究语境中用以替代内涵日益泛化的传统“[[International Schools|国际学校]]”（International Schools）标签，将1995年《[[GATS and Trade in Education Services|服务贸易总协定]]》（General Agreement on Trade in Services, GATS）生效以来快速扩张的跨国营利连锁学校、海外英国名校分校以及面向本地新兴中产阶级的双语融合学校纳入同一分析范畴。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 8–10, 13, 21–22)]]
+> 全球化[[English as a Medium of Instruction|英语授课]]学校（Globalised English Medium of Instruction Schools, GEMIS）是指主要位于非英语国家、具有[[Global Perspectives|全球视野]]、提供非东道国课程并至少部分采用英语授课的学校统称。该概念在社会学与市场研究语境中用以替代内涵日益泛化的传统“[[International Schools|国际学校]]”（International Schools）标签，将1995年《[[GATS and Trade in Education Services|服务贸易总协定]]》（General Agreement on Trade in Services, GATS）生效以来快速扩张的跨国营利连锁学校、海外英国名校分校以及面向本地新兴中产阶级的双语融合学校纳入同一分析范畴。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 8–10, 13, 21–22)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以“非东道国课程”与“英语作为教学语言”为核心操作界定，同时强调其“全球化”（globalised）的视野与市场取向，而非单纯的地理分布。
@@ -77,7 +83,7 @@ updated: 2026-12-15
 > *...schools with a global outlook located mainly outside an English-speaking country delivering a non-national curriculum at least partly in English... I deliberately use the term Globalised in ‘GEMIS’ to recognise that they are ‘global in outlook’, not merely global in location.*
 
 > [!boundary]- 概念边界
-> - 不等于 **传统[[International Schools|国际学校]]（[[International Schools]]）** 传统国际学校通常指秉持和平、跨文化理解与“制度性首要任务”（Institutional Primary Task）并开设[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）的非营利或社区合作学校；GEMIS 则涵盖大量以营利为导向、输出英美澳加本国课程且未获外部认证的新兴学校，传统国际学校仅构成 GEMIS 中占比不断缩小的子集。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 10–13, 37)]]
+> - 不等于 **传统[[International Schools|国际学校]]（[[International Schools]]）** 传统国际学校通常指秉持和平、[[Intercultural Understanding|跨文化理解]]与“制度性首要任务”（Institutional Primary Task）并开设[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）的非营利或社区合作学校；GEMIS 则涵盖大量以营利为导向、输出英美澳加本国课程且未获外部认证的新兴学校，传统国际学校仅构成 GEMIS 中占比不断缩小的子集。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 10–13, 37)]]
 > - 不等于 **全球化非英语授课学校（Globalised Non-English Medium of Instruction Schools, GNEMIS）** GNEMIS 指法国海外中学（AEFE）、德国海外学校与日本海外学校等由母国纳税人部分资助、以非英语教授母国课程的“超国家学校”（Extra-National Schooling），以及面向印度、巴基斯坦、菲律宾等外籍劳工群体的低学费侨民学校。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 18–20)]]
 > - 不等于 **本国公立教育国际化（Internationalised Schooling and [[National Education]], ISNE）** ISNE 指美国芝加哥、厄瓜多尔或日本等主权国家公立学校在保留国民教育体系的同时，引入 IB 项目、国际小学课程（IPC）或“超级全球高中”计划的内向型国际化进程。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 17–18)]]
 > - 不等于 **大学海外分校（Higher Education Institutions, HEIs）** [[Internationalization of Higher Education|高等教育国际化]]与中小学阶段的国际学校分属各自独立的研究领域，GEMIS 专指学前至高中的基础教育机构。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 8)]]
@@ -96,7 +102,7 @@ updated: 2026-12-15
 
 > [!feature] GEMIS 内部谱系与子类型
 > - **[[International-mindedness|国际情怀]]精英学校（Internationally Minded / Elite International Schools）** 兴起于 1960–1970 年代，以[[International School of Geneva|日内瓦国际学校]]与哥本哈根国际学校为原型，开设 IB 课程，致力于培养具备共情、[[Critical Thinking|批判性思维]]与全球责任感的“世界公民”，多分布于曼谷、巴黎、上海等一线城市高端市场。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 10–11)]]
-> - **国际化英国学校（Internationally British）与全球胜任力学校** 占比达全部 GEMIS 的 45%（2018 年超 3,700 所），以[[Dulwich College International|德威公学海外部]]（Dulwich College International）、哈罗公学与什鲁斯伯里公学为代表，在海外复制英国私立学校品牌与“中产阶级英国性”（middle-class Englishness），侧重语言、礼仪与服务跨国资本所需的全球胜任力。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 11–14)]]
+> - **国际化英国学校（Internationally British）与[[Global Competence|全球胜任力]]学校** 占比达全部 GEMIS 的 45%（2018 年超 3,700 所），以[[Dulwich College International|德威公学海外部]]（Dulwich College International）、哈罗公学与什鲁斯伯里公学为代表，在海外复制英国私立学校品牌与“中产阶级英国性”（middle-class Englishness），侧重语言、礼仪与服务跨国资本所需的全球胜任力。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 11–14)]]
 > - **其他国家输出型学校（美、加、澳、新加坡模式）** 包括采用美国“共同核心”课程（Common Core）的国际化美国学校、以枫叶教育（78 所分校）及不列颠哥伦比亚省和阿尔伯塔省认证海外学校为代表的加拿大海外学校、澳大利亚[[International Schools Association|国际学校协会]]成员，以及越南出现的 7 所新加坡式国际学校。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 12)]]
 > - **非高端双语融合学校（Non-Premium Fusion Schools）** 集中出现于成都等二线城市，将中国国家课程与 IB 或 A-Level 课程混合，并在监管较少的学前教育阶段催生出大量幼儿园形态的（K）GEMIS，主要面向本地中产阶级家庭。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 12, 16)]]
 
@@ -116,8 +122,8 @@ updated: 2026-12-15
 > > [!claim] Bunnell, T.
 > > **制度性首要任务缺失引发分类与政治困境** 许多新兴学校仅具备英语授课或外籍教师标签，缺乏国际课程与促进全球和平的制度性首要任务，其“国际学校”正当性在学术与政治层面均受到质疑；当本地生源比例激增且缺乏外部认证时，东道国政府（如印度尼西亚）开始采取直接的行政更名与规制干预。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 10, 37–43)]]
 
-> [!concept-proposition] 命题三｜“去 IB 化”、两极分化与政治介入构成新纪元的双重脆弱性
-> **核心课程、部门与地理重组** 在“新纪元”中，绝大多数 GEMIS 已脱离国际文凭（IB）体系而转向英美输出课程，同时在市场内部裂变为“高端”与“非高端”双部门（[[One Field Two-Sectors Model]]），并在地理上高度集聚于海湾、印度与[[ASEAN|东盟]]加中国组成的“GIAC 地带”（GIAC Zone）及二线城市经济枢纽。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 57–68)]]
+> [!concept-proposition] 命题三｜“去 IB 化”、两极分化与政治介入构成新纪元的[[Duality of Precarity|双重脆弱性]]
+> **核心课程、部门与地理重组** 在“新纪元”中，绝大多数 GEMIS 已脱离国际文凭（IB）体系而转向英美输出课程，同时在市场内部裂变为“高端”与“非高端”双部门（[[One Field Two-Sectors Model]]），并在地理上高度集聚于海湾、印度与[[ASEAN|东盟]]加中国组成的“[[GIAC Zone|GIAC 地带]]”（GIAC Zone）及二线城市经济枢纽。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 57–68)]]
 >
 > > [!claim] Bunnell, T.
 > > **合法性质疑、主权基金介入与政局波动风险** 缺乏外部认证的商业校激增催生了针对“名不副实国际学校”与“无根[[Global Citizenship|全球公民]]”的批判[[Discourse|话语]]；与此同时，阿布扎比、巴林、文莱与马来西亚等[[Sovereign Wealth Funds|主权财富基金]]（SWFs）入股及东道国突发监管干预（如 2014 年沙特关闭 17 所学校、2017 年缅甸更名风波与 2018 年中国修法禁令），使 GEMIS 面临显著的地理与政治双重脆弱性。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 66–73)]]
@@ -146,6 +152,7 @@ updated: 2026-12-15
 | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2, pp. 57–58)]] | 2018–2019 年课程与系统重叠 | 新建校课程占比与 IB 交叉 | 2019 年计划新开 104 所 GEMIS 中，英国课程占 42%、美国课程占 12.5%、IB 仅占 11%；2018 年 7 月全球 9,400 所 GEMIS 与 5,200 所 IB 世界学校重叠仅约 300–400 所 | 传统国际学校与 IB 体系高度分离，多数 GEMIS 不再开设国际课程 |
 | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2, pp. 60–65)]] | 2017–2018 年部门分层与学费 | 学费涨幅、市场份额与师资 | 27 国 688 所校 2018 年学费均涨 19%（中国年均 33,591 美元居首）；菲律宾约 2/3、柬埔寨 121 所中 107 所属非高端部门；中东 11.2 万名教师中 86% 为西方培养（高端校达 92%） | 全球仅约 10%–15% 的 GEMIS 属于高端“一级学校”；印度 75% 学生就读年费 4,000–10,000 美元的中端校 |
 | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2, pp. 66–67)]] | 2017 年 12 月 GIAC 极化分布 | 核心增长区与边缘区学校数 | 阿联酋 592 所（全球 6.5%）、沙特 241 所、中国（含港）744 所（8%）、印度 481 所（5%）；非洲仅 10 国超 15 所（埃及与尼日利亚超 100 所），前苏联 9 国不足 10 所 | 呈现“GIAC 地带”高度集聚与非洲/前苏联地区增长停滞的地理极化 |
+| [[Argument_Bunnell_2019_Emerald_Ch03\|Bunnell (2019, Ch. 3, pp. 76–77, 79, 82–83, 87, 93)]] | 2012–2018 年区域需求增长 | 中国、印度、东盟与拉[[Philosophical Aesthetics\|美学]]校及生源规模 | 中国 2017 年底达 807 所（2012 年起年复合增长 10.6%）、31.2 万生（年复合增长 12.7%），仅占私教支出 4%；印度 2013–2018 年增 45% 至 470 所、生源增 75% 至 26.8 万人；2015 年东盟 800 所 / 30 万生；缅甸 2012–2017 年由 25 所增至 51 所；阿根廷 2010–2015 年由 17 所增至 98 所 | 体现本地家庭从本土公私立学校向英语授课学校迁移的跨区域需求扩张 |
 
 ---
 
@@ -164,4 +171,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 界定 GEMIS 概念与谱系，分析 2000–2027 年扩张数据、去 IB 化分层及地缘政治脆弱性（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 界定 GEMIS 概念与谱系，分析 2000–2027 年扩张数据、去 IB 化分层、地缘脆弱性及中产多维资本需求（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。

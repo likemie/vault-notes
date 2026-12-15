@@ -37,6 +37,7 @@ related_concepts:
   - "[[Social Class]]"
   - "[[Homework]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Symbolic Capital]]"
   - "[[Tracking]]"
   - "[[Epistemology]]"
   - "[[Operationalization]]"
@@ -79,14 +80,14 @@ sources:
 part_of:
 status: completed
 created: 2026-11-18
-updated: 2026-12-14
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lim_2015_CurricInq"
 argument_key: "Argument_Lim_2015_CurricInq"
 argument_display_title: "Elite rationalities and curricular form: “Meritorious” class reproduction in the elite thinking curriculum in Singapore"
 argument_kind: "journal-article"
-argument_related_count: 47
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -176,7 +177,7 @@ issuing_organization: ""
 > | **学校法律地位与管辖归属** | 普通公立学校，日常教学与行政决策须向学区督导汇报并接受直接监督 (Tan, 2011)。 | 独立学校，由知名校友与社会要人组成的学校理事会自主治理 (Tan, 1993)。 |
 > | **师资调配与财务机制** | 教师由教育部人事部门集中统一调配，经费完全依赖国家常规拨款标准。 | 自主聘任专职教师与特色学科专家，享受高额校友捐赠、自主学费定价与独立基金支持。 |
 > | **校园环境与物质空间** | 标准化公办校舍，按常规功能区划分，缺乏额外高端文体设施。 | 占地开阔，配备奥林匹克标准游泳池、网球场、独立表演艺术中心与全空调教室；校训采用拉丁文。 |
-> | **历史传统与象征资本** | 扎根周边普通劳工社区，被师生公认为典型的社区邻里学校。 | 拥有深厚精英校友传统，校舍走廊与外墙遍布政界领袖、企业巨头及文化精英校友的人物壁画与传记。 |
+> | **历史传统与[[Symbolic Capital\|象征资本]]** | 扎根周边普通劳工社区，被师生公认为典型的社区邻里学校。 | 拥有深厚精英校友传统，校舍走廊与外墙遍布政界领袖、企业巨头及文化精英校友的人物壁画与传记。 |
 > | **[[Tracking\|学力分轨]]与招生机制** | 设置快捷、普通学术与普通技术三类学术分轨。 | 深度承接小学[[Gifted Education Programme\|天才教育计划]]（GEP）拔尖生源，实行全员拔尖学术考核，招生门槛极高，毕业生大量斩获国家全额奖学金并直升欧美顶级名校 (Ye & Nylander, 2015)。 |
 
 ---

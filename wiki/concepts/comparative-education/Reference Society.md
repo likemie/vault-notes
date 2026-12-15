@@ -8,7 +8,7 @@ aliases:
 summary: "在比较教育与政策借用研究中，指被特定国家用作自身教育体制改革、政策辩护或合法化重构的外部参照范例或制度模板。概念源自施瑞尔（Jürgen Schriewer）的“外化假说”与卢曼系统论，强调系统对外部参照点的内部建构以应对政策情境的偶然性与不确定性。在当代全球量化治理中，经合组织通过外向型同行比较建构参考社会，而世界银行则展现出以自身工具与项目为依归的自指性中介特征。"
 type: concept
 domain: "comparative-education"
-related_count: 41
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Cross-National Attraction]]"
   - "[[Policy Window]]"
   - "[[Recontextualization]]"
+  - "[[Symbolic Capital]]"
   - "[[Nordic Model of Education]]"
   - "[[Reflexivity]]"
   - "[[Policy Ambiguity]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-05
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 
 ---
@@ -117,7 +118,7 @@ updated: 2026-11-21
 
 > [!feature] 核心要素与运作机制
 > - **系统论视角下的外化与不确定性管理** 遵循施瑞尔（Schriewer, 1990）与卢曼（Luhmann, 1995）的系统论阐发，现代公共教育体制深陷未来不可知与多元利益博弈的泥潭。国内政策辩论越激烈，决策者越需要将论证支点“外化”至世界体系或特定参考社会，以此构筑超脱本土派系纠葛的客观中立性。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 540)]]
-> - **跨国评估排名作为量化筛选机器** PISA 等跨国大规模测试通过全球单一量表排布，为世界各国自动生成了一目了然的“模范社会排行榜”。高位国家自动获得象征资本与道义光环，成为中介组织推销现成政策方案的展示载体。[[Argument_Li_2025_HSSC|(Li et al., 2025)]]
+> - **跨国评估排名作为量化筛选机器** PISA 等跨国大规模测试通过全球单一量表排布，为世界各国自动生成了一目了然的“模范社会排行榜”。高位国家自动获得[[Symbolic Capital|象征资本]]与道义光环，成为中介组织推销现成政策方案的展示载体。[[Argument_Li_2025_HSSC|(Li et al., 2025)]]
 > - **文化亲近性与意识形态的偏向性参照** 参考社会的选择不仅取决于分数高低，更受到地缘、文化与政治制度的深刻筛选。西方政策界在面对东亚体系（如上海、新加坡）长期包揽 PISA 榜首时，往往以文化特异性与应试苦读为由排斥其作为制度模板，持续对文化亲近的[[Nordic Model of Education|北欧模式]]保持高度尊崇。[[Argument_Xie_Li_Huang_2021_GEO|（谢爱磊等, 2021）]]
 > - **双向话语建构与被参照国的主动合法化** 参考社会不仅是借用方的单向投射，也是被参照国（如芬兰）主动将国际排名转化为国内政策合法性的[[Reflexivity|反身性]]实践。被参照国借此将本国体制包装为国际标杆以压制国内改革异见，推动本国专家成为全球政策中介网络中的学术明星。
 > - **多边机构中介取向的分野：外向型同行参照与机构自指性** 依据全球教育改革数据库（WERD）的文本挖掘，经合组织将建构外部参考社会作为政策中介的核心；相反，世界银行在经验汲取中表现出鲜明的自指性，其政策处方主要指涉自身积累的 SABER 指标集和借贷项目，将自身塑造为终极参照体。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 545)]]

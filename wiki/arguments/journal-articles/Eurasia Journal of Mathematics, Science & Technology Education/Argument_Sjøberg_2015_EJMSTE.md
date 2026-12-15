@@ -33,6 +33,7 @@ related_concepts:
   - "[[School Finances]]"
   - "[[School Choice]]"
   - "[[Critical Thinking Disposition]]"
+  - "[[Duality of Precarity]]"
   - "[[Big Science]]"
   - "[[International Education]]"
 related_theories: []
@@ -71,16 +72,16 @@ sources:
 part_of:
 status: active
 created: 2026-12-06
-updated: 2026-12-07
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Sjøberg_2015_EJMSTE"
 argument_key: "Argument_Sjøberg_2015_EJMSTE"
 argument_display_title: "PISA and global educational governance: A critique of the project, its uses and implications"
 argument_kind: "journal-article"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Eurasia Journal of Mathematics, Science & Technology Education"
 book_title: ""
@@ -248,7 +249,7 @@ issuing_organization: ""
 
 > [!sub-claim] 2. 高分不能预测经济增长，调整统计参数即可大幅改变国家排名
 
-> [!critique-method] 经济预测前提与心理测量统计模型的双重脆弱性
+> [!critique-method] 经济预测前提与心理测量统计模型的[[Duality of Precarity|双重脆弱性]]
 > - **经济增长与创业精神的实证反证** 蒂恩肯 (Tienken, 2008) 利用 1960 年代初以来的 [[TIMSS]] 与 2000 年以来的 [[PISA]] 长期数据，比对发达国家多项经济竞争力与繁荣指标，未发现可靠正相关；麦格雷戈·坎贝尔 (Campbell, 2013) 在《新科学家》（*New Scientist*，2013 年 1 月 7 日）发表《西方与亚洲教育排名具有误导性》指出，发达国家测试排名预测繁荣的证据微乎其微，且对 23 国的分析发现 2009 年 [[PISA]] 成绩与全球创业观察（Global Entrepreneurship Monitor, GEM）感知创业能力排名呈显著负相关，直接动摇了 [[PISA]] 赖以推销的核心经济假设。
 > - **[[Big Science|大科学]]机器的统计黑箱与排位失稳** [[PISA]] 涉及约 70 国协调、多轮分包招标、近 50 万学生 2.5 小时作答与数千名特训阅卷员编码；为扩大题量采用题本旋转（rotation）机制，再经[[Item Response Theory|项目反应理论]]（Item Response Theory, IRT）与拉什测量（Rasch modeling）标准化为 [[OECD]] 均分 500、标准差 100。从原始作答到公开排表的路径冗长且高度不透明，连资深统计学家亦难以检视。哥本哈根大学生物医学统计教授斯文德·克莱纳（Svend Kreiner）论证，仅微调复杂统计模型中的部分参数，即可让丹麦的 [[PISA]] 排名在第 2 位与第 42 位之间大幅摆动，且官方仅以高度概括形式公开计算方法，阻碍了严谨的外部审计 (Kreiner & Christensen, 2013)。
 

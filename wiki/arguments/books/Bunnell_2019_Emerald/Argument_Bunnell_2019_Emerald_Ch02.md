@@ -10,9 +10,9 @@ title: "Argument_Bunnell_2019_Emerald_Ch02"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch02"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch02"
 argument_kind: "book-chapter"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 45
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
 book_title: "International Schooling and Education in the ‘New Era’: Emerging Issues"
 publication_place: "Bingley"
@@ -30,6 +30,7 @@ sources:
 part_of: "[[Argument_Bunnell_2019_Emerald]]"
 related_concepts:
   - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Geopolitics]]"
   - "[[International Schools]]"
   - "[[Third Culture Kids]]"
@@ -38,12 +39,18 @@ related_concepts:
   - "[[Sovereign Wealth Funds]]"
   - "[[Global Citizenship]]"
   - "[[Discourse]]"
+  - "[[GIAC Zone]]"
+  - "[[Anchor School]]"
+  - "[[Symbolic Capital]]"
   - "[[School Choice]]"
+  - "[[Duality of Precarity]]"
   - "[[Document]]"
   - "[[Emergence]]"
   - "[[School Leadership]]"
   - "[[Alienation]]"
+  - "[[Global Competence]]"
   - "[[International-mindedness]]"
+  - "[[Intercultural Understanding]]"
   - "[[Operationalization]]"
   - "[[Neoliberalism]]"
   - "[[Nationalism]]"
@@ -67,7 +74,6 @@ related_facts:
   - "[[International School of Geneva]]"
   - "[[ISC Research]]"
   - "[[Non-State Education Promotion Law]]"
-  - "[[National Education]]"
   - "[[Nord Anglia Education]]"
   - "[[PISA]]"
   - "[[GEMS Education]]"
@@ -78,7 +84,7 @@ updated: 2026-12-15
 ---
 
 > [!question]
-> 2014 年确立的[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised English Medium of Instruction Schools, GEMIS）新纪元呈现出哪些结构特征？旧纪元关于学生身份、家长动机、国际课程与政治中立的安全假定为何失效，并如何转化为概念正当性危机与[[Geopolitics|地缘政治]]脆弱性？（pp. 51–56）
+> 2014 年确立的[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools, GEMIS）新纪元呈现出哪些结构特征？旧纪元关于学生身份、家长动机、国际课程与政治中立的安全假定为何失效，并如何转化为概念正当性危机与[[Geopolitics|地缘政治]]脆弱性？（pp. 51–56）
 
 > [!claim] 核心主张
 > 2014 年印度尼西亚对[[International Schools|国际学校]]合法性的整顿标志着国际学校从依赖侨民共识与规范原型的旧纪元，全面转入由本地中产家庭升学与社会区分预期、投资者收益预期共同驱动的新纪元。随着[[Third Culture Kids|第三文化孩子]]（Third Culture Kids, TCKs）与[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）两大特征的弱化，[[Champ|场域]]垂直裂变为高端（一级）与非高端（二级）双部门，增长高度集中于海湾、印度与[[ASEAN|东南亚国家联盟]]（Association of South East Asian Nations, ASEAN）加中国组成的海湾、印度与东盟加中国（Gulf, India, ASEAN plus China, GIAC）地带及二线城市；而[[Sovereign Wealth Funds|主权财富基金]]（Sovereign Wealth Funds, SWFs）介入、东道国突发监管干预以及针对“冒牌国际学校”和无乡[[Global Citizenship|全球公民]]的批判[[Discourse|话语]]，共同构成了新纪元的地理、政治与规范脆弱性。（pp. 51–74）
@@ -86,7 +92,7 @@ updated: 2026-12-15
 > [!concept-lens] 阅读透镜
 > - **对象** 新纪元 GEMIS 的行动者动机转向、学生与课程结构重组、部门垂直分层、跨国地理集聚以及外部政治与公共话语冲击。（pp. 51–74）
 > - **张力** 一方面是中产阶级消费与商业资本驱动的快速扩张，另一方面是认证缺失、东道国监管突变与民粹政治话语带来的合法性侵蚀。（pp. 52, 66–73）
-> - **贡献** 提出[[Assumptions-Perceptions Model|假设—感知模型]]（表 12）与[[One Field Two-Sectors Model|单一场域双部门模型]]（表 13），界定 GIAC 地带与锚定学校（Anchor School）概念，并系统汇编 2014–2018 年多国监管冲击案例。（pp. 55, 64–73）
+> - **贡献** 提出[[Assumptions-Perceptions Model|假设—感知模型]]（表 12）与[[One Field Two-Sectors Model|单一场域双部门模型]]（表 13），界定 [[GIAC Zone|GIAC 地带]]与[[Anchor School|锚定学校]]（Anchor School）概念，并系统汇编 2014–2018 年多国监管冲击案例。（pp. 55, 64–73）
 
 ---
 
@@ -97,7 +103,7 @@ updated: 2026-12-15
 > |---|---|---|
 > | **[[Assumptions-Perceptions Model\|假设—感知模型]]** | [[Tristan Bunnell\|特里斯坦·邦内尔]]（Tristan Bunnell） | 对比旧纪元基于侨民与规范共识的“安全假定”，以及新纪元由升学、社会区分与资本收益“保障感知”驱动的行动逻辑。（pp. 52–56） |
 > | **[[One Field Two-Sectors Model\|单一场域双部门模型]]** | [[Tristan Bunnell\|邦内尔]]；赫伯特·斯宾塞（Herbert Spencer） | 借社会结构在拥挤市场中分化求存的观点，用高端与非高端部门的垂直等级替代旧纪元横向课程光谱。（pp. 59–65） |
-> | **符号资本与符号权力** | [[Pierre Bourdieu\|皮埃尔·布迪厄]]（Pierre Bourdieu）；[[Talcott Parsons\|塔尔科特·帕森斯]]（Talcott Parsons） | 以布迪厄的符号资本与区隔解释本地家庭[[School Choice\|择校]]动机，超越帕森斯基于使命与信仰的“认知资本”解释。（p. 54） |
+> | **[[Symbolic Capital\|符号资本]]与符号权力** | [[Pierre Bourdieu\|皮埃尔·布迪厄]]（Pierre Bourdieu）；[[Talcott Parsons\|塔尔科特·帕森斯]]（Talcott Parsons） | 以布迪厄的符号资本与区隔解释本地家庭[[School Choice\|择校]]动机，超越帕森斯基于使命与信仰的“认知资本”解释。（p. 54） |
 > | **普遍语用学与期望状态理论** | [[Jürgen Habermas\|尤尔根·哈贝马斯]]（Jürgen Habermas）；约瑟夫·伯格（Joseph Berger） | 分别解释旧纪元外籍家长返乡升学默契的瓦解，以及新纪元本地家长被视作低地位群体所引发的校园摩擦。（p. 53） |
 > | **结构人类学亲属模型与规制支柱** | [[Claude Lévi-Strauss\|克洛德·列维-斯特劳斯]]（Claude Lévi-Strauss）；制度理论 | 剖析以 1924 年[[International School of Geneva\|日内瓦国际学校]]为“父母原型”的推演失效，并阐明 IB 三年授权如何提供“规制支柱”。（pp. 54, 58–59） |
 
@@ -143,14 +149,14 @@ updated: 2026-12-15
 > [!sub-claim] 1. 印尼整顿学校标志着东道国不再放任外籍学校
 
 > [!warrant] 印尼当局的审查打破了东道国对国际学校意图与实践的默认信任
-> 自 1950 年代以来，许多 [[Globalised English Medium of Instruction Schools|GEMIS]] 一直被安全地归类为服务外籍子女、独立于东道国[[National Education|国民教育]]体系之外的机构。随着规模膨胀、本地生源剧增以及课程供给与国民身份融合矛盾凸显，印度尼西亚当局在 2014 年 4 月不再维持既有安全假定并介入彻查，发现后理想主义运作模式已然成型。这一事件同时揭露了[[Geopolitics|地缘政治]]运营的脆弱性：在快速增长的新兴民族国家中，政府部门可以不顾学校历史或品牌声誉而随时发布政令并采取政治行动。次年，泰国亦被指教育政策高度政治化且频遭审查、变更与大逆转（Maxwell, 2015）。将国际学校视为教育应急之举的国家，同样有能力要求学校朝令夕改，构成了新纪元的双重脆弱性（Duality of Precarity）。（pp. 51–52）
+> 自 1950 年代以来，许多 [[Globalised English Medium of Instruction Schools|GEMIS]] 一直被安全地归类为服务外籍子女、独立于东道国国民教育体系之外的机构。随着规模膨胀、本地生源剧增以及课程供给与国民身份融合矛盾凸显，[[2014 Indonesia International School Regulation|印度尼西亚当局在 2014 年 4 月]]不再维持既有安全假定并介入彻查，发现后理想主义运作模式已然成型。这一事件同时揭露了[[Geopolitics|地缘政治]]运营的脆弱性：在快速增长的新兴民族国家中，政府部门可以不顾学校历史或品牌声誉而随时发布政令并采取政治行动。次年，泰国亦被指教育政策高度政治化且频遭审查、变更与大逆转（Maxwell, 2015）。将国际学校视为教育应急之举的国家，同样有能力要求学校朝令夕改，构成了新纪元的[[Duality of Precarity|双重脆弱性]]（Duality of Precarity）。（pp. 51–52）
 
 > [!sub-claim] 2. 家长构成、升学目标与师资流动打破了原有假定
 
 > [!assumptions] 旧纪元四大安全假定的失效表现
 > - **生源阶层与游戏规则破裂** [[Document|文献]]仍普遍假定本地国际学校学生来自中上或精英阶层（Savva & Stanfield, 2018, p. 180），但 Young (2017) 证实中国市场已出现意图与诉求更为模糊的小资产阶级。过去外籍家长对子女返乡读大学持有[[Jürgen Habermas|哈贝马斯]]（Habermas）意义上的普遍语用学共识（Wright & Lee, 2014）；如今部分领域本地生源高达 80%（[[Nord Anglia Education|诺德安达]]集团数据约为 40%），家长主动[[School Choice|择校]]指向加拿大、澳大利亚、荷兰及英美五大名校，包括不列颠哥伦比亚大学（University of British Columbia, UBC）、多伦多大学、伦敦大学学院（University College London, UCL）、伦敦国王学院（King's College London, KCL）与纽约大学。依据伯格（Joseph Berger）的期望状态理论，本地家长在校园社群中可能被视为地位较低的群体，进而加剧家长间的摩擦与怨恨。（pp. 52–54）
 > - **人类学亲属模型与四标准过时** 旧纪元假定建立在[[Claude Lévi-Strauss|列维-斯特劳斯]]（Claude Lévi-Strauss, 1908–2009）的结构人类学亲属模型之上，视 1924 年创立的[[International School of Geneva|日内瓦国际学校]]为父母原型，其余学校为同源家庭成员。随着非同源商业学校[[Emergence|涌现]]，该模型失效；Hallgarten et al. (2015) 概括的多元国籍学生、国际学校教育协作会（Educational Collaborative for International Schools, ECIS）国际治理、国际师资与国际视角课程四项理想规范模型亦已过时。（pp. 54–55）
-> - **动机转向符号资本** 过去由使命与信念驱动、积累[[Talcott Parsons|帕森斯]]（Talcott Parsons, 1902–1979）所谓认知资本（cognitive capital）的逻辑，已不足以解释本地家庭通过高收费学校争夺[[Pierre Bourdieu|布迪厄]]（Bourdieu）符号资本与符号权力以及社会资本网络的现实。（p. 54）
+> - **动机转向[[Symbolic Capital|符号资本]]** 过去由使命与信念驱动、积累[[Talcott Parsons|帕森斯]]（Talcott Parsons, 1902–1979）所谓认知资本（cognitive capital）的逻辑，已不足以解释本地家庭通过高收费学校争夺[[Pierre Bourdieu|布迪厄]]（Bourdieu）符号资本与符号权力以及社会资本网络的现实。（p. 54）
 > - **教育者职业化与领导力承压** Hrycak (2015) 的研究表明，大多数英国本土教师已了解海外就业机会并将其视作常态化职业晋升市场；与此同时，海外学校不仅教学环境充满挑战（Bunnell, 2017; Halicioglu, 2015），[[School Leadership|学校领导]]者更频繁暴露在负面的社交媒体舆论审视之下（Bunnell, 2018）。
 
 > [!sub-claim] 3. [[Assumptions-Perceptions Model|假设与感知模型]]（表 12）划分出新旧两个时代
@@ -171,7 +177,7 @@ updated: 2026-12-15
 
 > [!tension] 学生身份界定：传统 TCK 弱势叙事 vs 新纪元主动定位叙事
 > - **旧纪元 TCK 叙事失效（蓝方）** 始于 1950 年代（Morales, 2015）的[[Third Culture Kids|第三文化孩子]]（TCKs）及全球游牧民概念刻画随父母被迫派驻海外、面临文化休克与归国[[Alienation|疏离]]感的学生（Leach, 1969 称其“偶然”入读），几乎被视为需要同情与照顾的弱势群体。Hayden and Thompson (2017, p. 3) 明确呼吁弃用已“过时且具误导性”的 TCK 术语；Lijadi and Van Schalkwyk (2018) 则指出，TCK 群体的萎缩已直接动摇部分学校作为国际学校的合法性。（pp. 53, 56–57）
-> - **新纪元本土优势建构（红方）** 面对主动留在本国入读 GEMIS 的本土学生，Emenike and Plowright (2017, pp. 6–7) 提出第三文化本土孩子（Third Culture Indigenous Kids），指发展中国家本地生在脱离本土社会现实的国际学校与原生社区间形成的第三文化摆渡。[[Tristan Bunnell|邦内尔]]进一步建议采用全球定位孩子（Globally Positioned Kids）、全球优势儿童（Globally Advantaged Children）或呼应 2018 年[[PISA|国际学生评估项目]]（Programme for International Student Assessment, [[PISA]]）测试的全球胜任力孩子（Globally Competent Kids），强调择校旨在主动抢占全球高教与劳动力市场优势。（p. 57）
+> - **新纪元本土优势建构（红方）** 面对主动留在本国入读 GEMIS 的本土学生，Emenike and Plowright (2017, pp. 6–7) 提出[[Third Culture Indigenous Kids|第三文化本土孩子]]（Third Culture Indigenous Kids），指发展中国家本地生在脱离本土社会现实的国际学校与原生社区间形成的第三文化摆渡。[[Tristan Bunnell|邦内尔]]进一步建议采用全球定位孩子（Globally Positioned Kids）、全球优势儿童（Globally Advantaged Children）或呼应 2018 年[[PISA|国际学生评估项目]]（Programme for International Student Assessment, [[PISA]]）测试的[[Global Competence|全球胜任力]]孩子（Globally Competent Kids），强调择校旨在主动抢占全球高教与劳动力市场优势。（p. 57）
 
 > [!sub-claim] 2. 多数学校不再开设 IB 课程，失去了统一的认证护盾
 
@@ -181,21 +187,21 @@ updated: 2026-12-15
 > - **25%** 2013 年 8 月 [[ISC Research]] 数据库中四分之一学校开设国际普通中等教育证书（International General Certificate of Secondary Education, IGCSE）课程，2012 年欧洲 22% 国际学校采用英格兰和威尔士国家课程。
 
 > [!warrant] IB 授权体系构成的规制支柱与合法性护盾
-> 开设 IB 课程的学校须经历长达三年的严格授权审查、实地考察与强制师资培训，由此建立起强大的规制支柱与[[Institutional Isomorphism|制度同形]]认同（Bunnell et al., 2017, 2018），使教师亦随之制度化为 IB 教育者。同时，IB 将社区服务、[[International-mindedness|国际情怀]]（Barratt Hacking et al., 2018）、跨文化理解与全球和平转化为可识别的制度性首要任务（Institutional Primary Task）（Bunnell, 2017, 2018; Bunnell & Fertig, 2016），使学校得以凭实质作为而非仅凭名称抵御印尼式的合法性攻击；绝大多数脱离 IB 的 GEMIS 则失去了这一护盾。（pp. 58–59）
+> 开设 IB 课程的学校须经历长达三年的严格授权审查、实地考察与强制师资培训，由此建立起强大的规制支柱与[[Institutional Isomorphism|制度同形]]认同（Bunnell et al., 2017, 2018），使教师亦随之制度化为 IB 教育者。同时，IB 将社区服务、[[International-mindedness|国际情怀]]（Barratt Hacking et al., 2018）、[[Intercultural Understanding|跨文化理解]]与全球和平转化为可识别的制度性首要任务（Institutional Primary Task）（Bunnell, 2017, 2018; Bunnell & Fertig, 2016），使学校得以凭实质作为而非仅凭名称抵御印尼式的合法性攻击；绝大多数脱离 IB 的 GEMIS 则失去了这一护盾。（pp. 58–59）
 
 > [!sub-claim] 3. 市场分化为高端与非高端两个层级，名校向二线城市下沉
 
 > [!row-contrast] 商业分层与市场演进的六国实证对比
 > | 国家/地区 | 部门比例与学费特征 | 核心运作机制与实证风险 |
 > |---|---|---|
-> | **菲律宾** | 2007 年 62 校 / 2.7 万生，2012 年起招生增 39%；42 校（三分之二）属非高端部门（Gaskell, 2017, p. 6） | 新增校多无认证、未加入权威协会，仅靠“国际”名称与英语授课吸引生源；Machin (2017, p. 140) 以“温水煮青蛙”警示年年涨价与监管收紧风险。（p. 60） |
+> | **菲律宾** | 2007 年 62 校 / 2.7 万生，2012 年起招生增 39%；42 校（三分之二）属非高端部门（Gaskell, 2017, p. 6） | 新增校多无认证、未加入权威协会，仅靠“国际”名称与[[English as a Medium of Instruction\|英语授课]]吸引生源；Machin (2017, p. 140) 以“温水煮青蛙”警示年年涨价与监管收紧风险。（p. 60） |
 > | **柬埔寨** | 2012–2017 年校数增 61%；121 所中仅 14 所高端；2.85 万生中仅 14% 读高端，本地生占 47%；平均学费 5,210 美元（Gaskell, 2017, p. 7） | 形成外籍读高端、本地读非高端的歧视性双层结构，叠加通学路途漫长、拥堵与交通安全隐患。（pp. 60–61, 63） |
 > | **香港** | 2000–2015 年由 92 所增至 170 所，仍严重供不应求（Keeling, 2016, pp. 6, 8） | 学位紧缺致外籍家庭拒聘；高端校普遍设候补名额池及个人或企业建校债券，富裕家长实质上可花钱买位。（p. 61） |
 > | **迪拜（阿联酋）** | [[GEMS Education\|GEMS 教育]]首创三级模式：平价校（Our Own English High School 年费仅 450 英镑）、A-Level 文法校、国际文凭大学预科项目（International Baccalaureate Diploma Programme, IBDP）卓越超高端校；[[Nord Anglia Education\|诺德安达]]则坚守高端 K–12 市场（Smith, 2017a） | 作为趋势风向标市场，2018 年随供给反超需求出现部分学费下调，消费者开始货比三家（Hamdan, 2018），进一步拉大高端与非高端部门运作差异。（pp. 61–62） |
 > | **印度** | 2012–2017 年校数增 70%（313 至 469 所）；75% 学生就读年费 4,000–10,000 美元的中端校（Keeling, 2017a; Marsh, 2017a） | 需求集中于中等收费的二级部门且以本地生为主，但一级城市获益最显著；商业化讨论对一级与二级分层仍缺乏严谨[[Operationalization\|操作化]]界定。（pp. 63, 65） |
 > | **中东与越南** | 中东教师 2011 年 7.5 万增至 2016 年逾 11.2 万（86% 西方培养，高端校达 92%，阿联酋约半数为英国培养）；2018 年 27 国 688 校学费均涨 19%（中国 33,591 美元居首，北京枫叶达 41,186 美元） | 全球仅 10%–15% 属一级校；越南部分逐利二级校不聘用受过正规培训的教师（Mueller & Tatarski, 2014），引发师资背景审查与公平待遇隐忧，2027 年前或现三级、四级校。（pp. 62–63） |
 
-> [!case] 二线城市外溢与经济枢纽锚定学校模式
+> [!case] 二线城市外溢与经济枢纽[[Anchor School|锚定学校]]模式
 > - **马尼拉中心城区瓶颈** 一级高端校传统上集中于马尼拉马卡蒂中央商务区（如马尼拉英国学校与马尼拉国际学校）或香港、上海、北京，但受限于中心城区地产与交通瓶颈，品牌分校已加速向二线城市扩张（中国二线城市背景参见 Glaeser et al., 2017）。
 > - **印度与中国的二线城市外溢** 2016 年英国汤顿国王学院在德里西北罗塔克开设 King's College India；2018 年三所苏格兰精英私校（Merchiston Castle、Mary Erskine、Stewart's Melville）宣布进驻珠三角大都市圈的深圳，长三角无锡新区亦成热点。
 > - **东南亚经济枢纽的锚定学校** 大型开发商与政府合作引入知名英校作为新市镇的锚定学校（Anchor School）以吸引外资与人才（Custer, 2016），例如《[[Malaysia Education Blueprint|马来西亚教育蓝图]]（2013–2025）》与《菲律宾发展规划（2017–2022）》引导下的班达尔爱普森学院（Epsom College）、依斯干达教育城马尔伯勒学院（Marlborough College）及 2018 年缅甸仰光星城德威学院（Dulwich College Yangon）。（pp. 63–65）
@@ -212,7 +218,7 @@ updated: 2026-12-15
 ---
 
 > [!claim|step] 论证步骤三　学校高度集中于高风险地区，主权基金与政局突变威胁办学稳定
-> 新纪元的增长高度集聚于监管与政治环境脆弱的 GIAC 地带及城市中心，加之[[Sovereign Wealth Funds|主权财富基金]]等敏感资本进入，使跨国办学随时面临断交封锁、法律骤变与被迫停办的风险。（pp. 66–71）
+> 新纪元的增长高度集聚于监管与政治环境脆弱的 [[GIAC Zone|GIAC 地带]]及城市中心，加之[[Sovereign Wealth Funds|主权财富基金]]等敏感资本进入，使跨国办学随时面临断交封锁、法律骤变与被迫停办的风险。（pp. 66–71）
 
 > [!sub-claim] 1. 增长集中于海湾、印度和[[ASEAN|东盟]]加中国，非洲与前苏联地区停滞
 
@@ -261,8 +267,8 @@ updated: 2026-12-15
 
 > [!finding-cards] 核心发现
 > - **认知驱动力转向** 新纪元[[International Schools|国际学校]]的运行逻辑已由旧纪元关于侨民家庭的安全假定，全面转向由本地中产家庭追求名校通道与社会区分、投资者追求收益的保障感知所驱动。（pp. 52–56）
-> - **去中心化与双部门分层** 全球仅约 10%–15% 的 [[Globalised English Medium of Instruction Schools|GEMIS]] 属于获 IB 授权或权威认证的一级高端校，绝大多数扩张发生在缺乏认证、采用英美课程或本土混合课程的二级非高端部门，并借助锚定学校向二线城市及经济枢纽延伸。（pp. 57–65）
-> - **地缘极化与政治敏感性** 增长高度集中于 GIAC 地带，[[Sovereign Wealth Funds|主权财富基金]]介入与卡塔尔断交、沙特关停、缅甸更名及中国修法等突发政治冲击，使投资者与教育者处于高度不稳定的双重脆弱性之中。（pp. 66–71）
+> - **去中心化与双部门分层** 全球仅约 10%–15% 的 [[Globalised English Medium of Instruction Schools|GEMIS]] 属于获 IB 授权或权威认证的一级高端校，绝大多数扩张发生在缺乏认证、采用英美课程或本土混合课程的二级非高端部门，并借助[[Anchor School|锚定学校]]向二线城市及经济枢纽延伸。（pp. 57–65）
+> - **地缘极化与政治敏感性** 增长高度集中于 [[GIAC Zone|GIAC 地带]]，[[Sovereign Wealth Funds|主权财富基金]]介入与卡塔尔断交、沙特关停、缅甸更名及中国修法等突发政治冲击，使投资者与教育者处于高度不稳定的[[Duality of Precarity|双重脆弱性]]之中。（pp. 66–71）
 > - **双重合法性危机** 非高端校的逐利乱象引发了冒牌国际学校的行业质疑，而世界公民即无乡之民的民粹政治[[Discourse|话语]]则在规范层面向[[International Education|国际教育]]的核心价值发起挑战。（pp. 71–74）
 
 ---
@@ -286,7 +292,7 @@ updated: 2026-12-15
 > [!warning] 研究局限与未决问题
 > - **非高端部门的实证黑箱** [[One Field Two-Sectors Model|单一场域双部门模型]]（表 13）仍属初步[[Analytic Framework|分析框架]]，关于非高端部门内部运作（例如教师是否经过无犯罪记录审查、教师是否获得公平待遇）的实证认知仍极为有限。（pp. 62, 65）
 > - **分层术语缺乏严谨界定** 商业化讨论中频繁出现的一级学校、高端部门及一级、二级城市概念仍严重缺乏理论化界定与[[Operationalization|操作化]]标准，随着扩张持续，未来甚至可能出现三级或四级学校。（pp. 62–63, 65）
-> - **新学生群体的经验研究缺口** 全球定位孩子或全球胜任力孩子（对应 2018 年 PISA 全球胜任力测试）等替代 TCK 的新概念仍待进一步的实证研究检验。（p. 57）
+> - **新学生群体的经验研究缺口** 全球定位孩子或[[Global Competence|全球胜任力]]孩子（对应 2018 年 PISA 全球胜任力测试）等替代 TCK 的新概念仍待进一步的实证研究检验。（p. 57）
 
 ---
 

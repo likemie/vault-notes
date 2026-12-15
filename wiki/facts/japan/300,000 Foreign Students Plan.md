@@ -12,9 +12,9 @@ subtype: policy
 region: japan
 fact_region: "japan"
 fact_kind: "policy"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "Ministry of Education, Culture, Sports, Science and Technology (MEXT) / Ministry of Foreign Affairs (MOFA) / Ministry of Justice (MOJ)"
 tags:
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Intellectual Capital]]"
   - "[[International Education]]"
   - "[[Competitiveness]]"
+  - "[[English as a Medium of Instruction]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -42,7 +43,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-03
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -82,7 +83,7 @@ updated: 2026-11-11
 > [!actor-grid] 实施角色分工
 > - **政策牵头制定方** 文部科学省（MEXT），负责课程改革、大学财政拨款与国际化评估。[[Argument_Zhang_2023_PHEI|(张寒旭等, 2023, 第4章)]]
 > - **涉外与签证协同方** 外务省（MOFA）与法务省入国管理局，负责放宽留学签证发放条件、发放快速入境电子签并延长求职在留期限。
-> - **一线高校承接地** 东京大学、筑波大学等[[Tokyo Bay Area|东京湾区]]知名大学，设立英语授课项目、国际学生宿舍与留学生求职支援中心。
+> - **一线高校承接地** 东京大学、筑波大学等[[Tokyo Bay Area|东京湾区]]知名大学，设立[[English as a Medium of Instruction|英语授课]]项目、国际学生宿舍与留学生求职支援中心。
 > - **产业就职接纳方** 东京湾区高科技跨国企业（丰田、佳能、松下、索尼等），为留学生提供定制化实习岗位与校招特别通道。
 
 ---

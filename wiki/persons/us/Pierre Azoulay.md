@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 36
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Goliath's Shadow]]"
   - "[[Age and High-Growth Entrepreneurship]]"
   - "[[Creativity]]"
+  - "[[Symbolic Capital]]"
   - "[[Variable]]"
   - "[[Peer Effects in Science]]"
   - "[[Reflection Problem]]"
@@ -53,6 +54,7 @@ related_methods:
   - "[[Regression Discontinuity Design]]"
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[David C. Mowery]]"
   - "[[Robert K. Merton]]"
   - "[[Benjamin F. Jones]]"
@@ -70,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-29"
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ---
@@ -90,7 +92,7 @@ updated: 2026-11-15
 > [!timeline] 生平与职涯
 > - **1970** 出生于法国。
 > - **1993** 毕业于巴黎高等商业学院（HEC Paris），获管理学硕士学位。
-> - **2001** 在加利福尼亚大学伯克利分校哈斯商学院获得博士学位，指导教师为技术经济学专家[[David C. Mowery|大卫·莫厄里]]（David Mowery）。
+> - **2001** 在加利福尼亚大学[[Edmund Burke|伯克]]利分校哈斯商学院获得博士学位，指导教师为技术经济学专家[[David C. Mowery|大卫·莫厄里]]（David Mowery）。
 > - **2001–2006** 任哥伦比亚大学商学院助理教授、副教授。
 > - **2006** 加入麻省理工学院斯隆管理学院，历任副教授、讲席正教授。
 > - **2010** 在《经济学季刊》（QJE）发表《超级巨星陨落》（*Superstar Extinction*），开创利用明星学者意外逝世外生冲击测度知识扩散与合作网络脆弱性的因果分析[[Paradigm|范式]]，实证证实学术合作同行质量调整产出率下降 5% 至 8%，为[[Invisible College|无形学院]]的客观存在确立因果证据。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 99–100)]]
@@ -114,7 +116,7 @@ updated: 2026-11-15
 ---
 
 > [!claim] 核心思想
-> 科研生产率与学术声誉的分化不能仅停留在相关性经验描述中，必须依托微观计量[[Causality|因果推断]]框架解析制度与符号资本的生成链条。通过构建与获奖学者实力相当但因名额限制未获入选的准自然对照组（第四十一把交椅），并把检验窗口严格锁定在获奖前已固化的既往成果上，得以剥离未观测天资与增量资助混杂[[Variable|变量]]，确立学术声望作为降低注意力搜寻成本的外生信号在科学评价体系中的因果效能。
+> 科研生产率与学术声誉的分化不能仅停留在相关性经验描述中，必须依托微观计量[[Causality|因果推断]]框架解析制度与[[Symbolic Capital|符号资本]]的生成链条。通过构建与获奖学者实力相当但因名额限制未获入选的准自然对照组（第四十一把交椅），并把检验窗口严格锁定在获奖前已固化的既往成果上，得以剥离未观测天资与增量资助混杂[[Variable|变量]]，确立学术声望作为降低注意力搜寻成本的外生信号在科学评价体系中的因果效能。
 
 > [!citation-card] 阿祖莱论同行评审中的注意力引导
 > 科学共同体中的注意力分配高度依赖外生声望信号。当成果的内在学术价值面临高度不确定性时，同行难以及时研判其真实水准，顶尖学术荣誉所携带的信誉背书达到最大效能，成为降低文献搜寻与甄别成本的替代工具。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, p. 37)]]

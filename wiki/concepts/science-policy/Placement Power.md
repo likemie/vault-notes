@@ -10,20 +10,24 @@ aliases:
 summary: "衡量学术机构或资深学者利用其声誉资本与网络层级，成功将门生或被推荐人安置于顶尖教职、学术层级或顶级学术荣誉（如诺贝尔奖）的能力。实证研究（Clauset et al., 2015; Wapman et al., 2022; von der Heyden & Heinze, 2025）表明，学术安置力在声誉网络中呈现极度不均；然而在科学霸权转移过程中，霸权国提名人的平均边际安置效应却显著为负，反映出提名行为的高度同质化分散与自我再生产并未带来对终审裁决的垄断。"
 type: concept
 domain: "science-policy"
-related_count: 6
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/science-policy
   - theme/sociology-of-science
   - theme/academic-stratification
   - theme/scientific-elite
 related_concepts:
+  - "[[Symbolic Capital]]"
   - "[[Scientific Hegemony]]"
+  - "[[Variable]]"
   - "[[Scientific Mobility]]"
-related_theories: []
+related_theories:
+  - "[[Hegemony]]"
 related_methods:
+  - "[[Effect Size]]"
   - "[[Binary Logistic Regression]]"
   - "[[Hyperlink-Induced Topic Search]]"
 related_instruments: []
@@ -35,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 
 ---
@@ -44,14 +48,14 @@ updated: 2026-11-21
 > 学术安置力（Placement Power）指科研机构、学术群体或资深学者利用其制度声誉、学术权威与网络层级，成功将其支持的候选人（如毕业生、门生或被推荐学者）推选至高阶学术职位、顶尖教职或高等级科学荣誉体系的能力。该概念源于对学术劳动力市场教职流动层级的研究（Clauset et al., 2015; Wapman et al., 2022），后被拓展至科学社会学中对跨国同行推荐与科学奖励遴选机制的计量分析。[[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, pp. 5, 13–15)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 标识推荐主体向评选终端转化其符号资本与社会资本的实质胜出概率。
+> - **含义** 标识推荐主体向评选终端转化其[[Symbolic Capital|符号资本]]与社会资本的实质胜出概率。
 > - **用途** 评估学术劳动力市场分层流动与科学奖励遴选中推荐主体权力的真实边界，区分声望规模扩张与实际推选控制力。
 > - **边界** 安置力受制于终审裁决机构的准入规则与外部制度约束，高提名频率或高声望积累并不必然转化为对选拔结果的单向支配。
 
-> [!citation-card|notitle] 学术安置力及其在科学霸权中的实证背离
+> [!citation-card|notitle] 学术安置力及其在[[Scientific Hegemony|科学霸权]]中的实证背离
 > 除了考察提名规模本身，本研究进一步检验提名人能否为其候选人确保成功胜出的结果，我们将其界定为“安置力”（Placement Power）。该概念源自克劳塞特（Aaron Clauset）等人与瓦普曼（K. Hunter Wapman）等人对学术界毕业生教职安置的研究。理论预期在特定科学霸权时期享有更高声望的国家（如处于霸权地位的德国与美国），其提名人推选成功候选人的倾向应当更强；然而实证结果表明，霸权国提名人的安置力并未展现出相称的优势，反而对推选成功呈现负向效应。[[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, pp. 5, 13–15)]]
 >
-> *In addition to examining nominations, we also investigate whether nominators are able to secure successful outcomes, which we term “placement power”. This concept is derived from studies of graduate placement in academia, as discussed by Clauset et al. and Wapman et al. It is anticipated that nations with a greater degree of prestige, such as Germany and the United States during their respective periods of scientific hegemony, will demonstrate a higher propensity of advancing successful candidates... However, nominators’ placement power shows a different pattern, indicating that nominators from Germany and the United States are less successful in placing their candidates compared to other countries.*
+> *In addition to examining nominations, we also investigate whether nominators are able to secure successful outcomes, which we term “placement power”. This concept is derived from studies of graduate placement in academia, as discussed by Clauset et al. and Wapman et al. It is anticipated that nations with a greater degree of prestige, such as Germany and the United States during their respective periods of scientific [[Hegemony|hegemony]], will demonstrate a higher propensity of advancing successful candidates... However, nominators’ placement power shows a different pattern, indicating that nominators from Germany and the United States are less successful in placing their candidates compared to other countries.*
 
 > [!boundary]- 概念边界
 > - 不等于候选人声誉溢价：候选人自身的胜出优势体现的是被评价者的学术声誉资本积累，而安置力衡量的是推荐主体将自身推荐转化为终审胜出的转化效率。
@@ -106,10 +110,10 @@ updated: 2026-11-21
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_VonDerHeyden_Heinze_2025_PLOSONE\|von der Heyden & Heinze (2025)]] | 1901–1969 年全样本（$N = 8110$） | 二元 Logistic 回归（控制候选人与提名人国别） | 德国提名人安置力（Placement Power） | 回归系数 $B = -0.39$，$AME = -0.04$ | $SE = 0.06$，$p < 0.001$，$95\%\text{ CI } [-0.06, -0.02]$ | 全时期内德国学者推举候选人的成功转化率显著低于对照国平均水平 |
 > | [[Argument_VonDerHeyden_Heinze_2025_PLOSONE\|von der Heyden & Heinze (2025)]] | 1901–1969 年全样本（$N = 8110$） | 二元 Logistic 回归（控制候选人与提名人国别） | 美国提名人安置力（Placement Power） | 回归系数 $B = -0.27$，$AME = -0.03$ | $SE = 0.10$，$p < 0.001$，$95\%\text{ CI } [-0.05, -0.01]$ | 全时期内美国学者推举候选人的成功转化率同样显著低于对照国平均水平 |

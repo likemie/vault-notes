@@ -8,10 +8,10 @@ aliases:
 summary: "刻画学术研究者在评估自身成果与同行外部成果时所展现出的系统性认知盲区。双盲对照实验显示学者在对比自身两篇论著时能理性挑选高引成果，但在自身成果与同行外部经典名作抉择时，压倒性地判定自身成果更重要且更具相关性，这一心理偏误确立了引文网络作为去中心化客观评价尺度的制度必要性（Radicchi et al., 2017; Wang & Barabási, 2021）。"
 type: concept
 domain: "science-policy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/science-of-science
   - theme/scientometrics
@@ -25,7 +25,9 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Status Bias in Peer Review]]"
   - "[[Champ]]"
+  - "[[Symbolic Capital]]"
   - "[[Citation Distribution]]"
+  - "[[Student Self-Assessment]]"
   - "[[Research Universities]]"
   - "[[Emergence]]"
   - "[[Variable]]"
@@ -46,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-31"
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 ---
@@ -75,7 +77,7 @@ updated: 2026-12-08
 > | 维度 | 本概念（[[My-Baby Bias]]） | 禀赋效应（Endowment Effect） | [[Status Bias in Peer Review]] |
 > |---|---|---|---|
 > | 发生[[Champ\|场域]] | 学术成果重要性与文献关联度同行评判 | 经济商品持有与财产交易估值 | 期刊审稿与基金项目立项评审 |
-> | 核心驱动 | 智力探索劳动投入引发的父母式情感投射 | 损失厌恶与物品所有权赋予的超额价值 | 知名学者学术声望与名牌机构象征资本 |
+> | 核心驱动 | 智力探索劳动投入引发的父母式情感投射 | 损失厌恶与物品所有权赋予的超额价值 | 知名学者学术声望与名牌机构[[Symbolic Capital\|象征资本]] |
 > | 评价对象 | 自身学术论著对比同行外部文献 | 属于自己的物理财物对比市场商品 | 知名学术精英成果对比初进学者成果 |
 > | 消除路径 | 依托去中心化同行独立引文网络校正 | 市场流动性与双向竞价清算机制 | 严格双盲同行评审与去标签评审程序 |
 
@@ -100,7 +102,7 @@ updated: 2026-12-08
 ---
 
 > [!concept-proposition] 命题一｜学者对自身学术成果存在类似父母看待子女的系统性认知偏爱
-> **学术自我评价的认知心理学机制** 检视学者在评定自身智力贡献与外部同行贡献时的认知分化，确立自我偏好在跨主体评价中的主导地位。
+> **学术[[Student Self-Assessment|自我评价]]的认知心理学机制** 检视学者在评定自身智力贡献与外部同行贡献时的认知分化，确立自我偏好在跨主体评价中的主导地位。
 
 > [!claim] [[Argument_Wang_Barabasi_2021_Cambridge_Unit07|Radicchi et al. (2017)]]
 > **双盲实验揭示的成果自恋偏误** [[Filippo Radicchi|菲利波·拉迪基]]（Filippo Radicchi）与马修·捷普利茨基（Misha Teplitskiy）等人对两所[[Research Universities|研究型大学]]近两千名学者的双盲实验证实，当学者需要在自身成果与同行文献之间抉择相对重要性时，展现出压倒性的自我偏好；即便同行文献在客观被引指标上高出数千次，学者依然认为自身成果更加关键，证明个体主观判断在评价外部工作时存在根本认知盲区。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Radicchi et al., 2017, via Wang & Barabási, 2021, pp. 181–182)]]

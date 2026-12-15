@@ -12,9 +12,9 @@ subtype: organization
 region: greece
 fact_region: "greece"
 fact_kind: "organization"
-fact_related_count: 6
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
 org_type: "revolutionary-society"
 headquarters: "Odessa"
@@ -26,9 +26,13 @@ tags:
   - theme/revolution
 related_concepts:
   - "[[Nationalism]]"
-  - "[[Print-Language]]"
   - "[[Print-Capitalism]]"
-related_theories: []
+  - "[[Reading Coalition]]"
+  - "[[Symbolic Capital]]"
+  - "[[Print-Language]]"
+  - "[[Discourse]]"
+related_theories:
+  - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -40,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -67,8 +71,8 @@ updated: 2026-12-07
 
 ---
 
-> [!citation-card] 安德森论海外黑海港口对希腊民族主义的孵化
-> 1784年首份现代希腊文报纸在维也纳出版发行；而直接引爆并领导了1821年反奥斯曼帝国大起义的核心秘密组织友谊社，则于1814年在俄国新兴的黑海粮食出口重镇敖德萨由商人创建。商业航道、印刷资本主义与流亡学者在此交汇出革命火种。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, p. 75, n. 12)]]
+> [!citation-card] 安德森论海外黑海港口对希腊[[Nationalism|民族主义]]的孵化
+> 1784年首份现代希腊文报纸在维也纳出版发行；而直接引爆并领导了1821年反奥斯曼帝国大起义的核心秘密组织友谊社，则于1814年在俄国新兴的黑海粮食出口重镇敖德萨由商人创建。商业航道、[[Print-Capitalism|印刷资本主义]]与流亡学者在此交汇出革命火种。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, p. 75, n. 12)]]
 >
 > *The first Greek newspapers appeared in 1784 in Vienna. Philike Hetairia, the secret society largely responsible for the 1821 anti-Ottoman uprising, was founded in the 'great new Russian grain port of Odessa' in 1814.*
 
@@ -83,7 +87,7 @@ updated: 2026-12-07
 
 > [!finding-cards] 关键历史后果
 > - **建立现代希腊主权民族国家** 直接促成1821年希腊独立起义，打破维也纳会议反动神圣同盟的正统原则，建立近现代欧洲第一个通过民族自决诞生的独立民族国家。
-> - **读者联盟与商业网络的实践验证** 证实了安德森关于“学者供给符号资本、商人供给财政渠道、方言报刊动员大众”这一读者阶层联盟（Reading Coalition）在现代民族主义创生中的巨大组织动员效能。
+> - **[[Reading Coalition|读者联盟]]与商业网络的实践验证** 证实了安德森关于“学者供给[[Symbolic Capital|符号资本]]、商人供给财政渠道、方言报刊动员大众”这一读者阶层联盟（Reading Coalition）在现代民族主义创生中的巨大组织动员效能。
 
 ---
 
@@ -94,5 +98,5 @@ updated: 2026-12-07
 > | [[Nationalism]] | 概念 | 将白话启蒙与古典历史记忆转化为武装夺权与民族建国的政治实践。 |
 > | [[Print-Language]] | 概念 | 依托维也纳与敖德萨希腊文报刊书籍网络，传播革命动员纲领。 |
 > | [[Print-Capitalism]] | 概念 | 现代远洋粮食航运资本与跨国印刷出版紧密嵌合的组织体现。 |
-> | [[Adamantios Koraes]] | 人物 | 现代希腊启蒙思想领袖，为友谊社的民族主义诉求奠定古典复兴话语基石。 |
-> | [[Benedict Anderson]] | 人物 | 在《想象的共同体》中将其作为分析巴尔干民族主义与商业印刷联盟的核心实证。 |
+> | [[Adamantios Koraes]] | 人物 | 现代希腊启蒙思想领袖，为友谊社的民族主义诉求奠定古典复兴[[Discourse\|话语]]基石。 |
+> | [[Benedict Anderson]] | 人物 | 在《[[Imagined Community\|想象的共同体]]》中将其作为分析巴尔干民族主义与商业印刷联盟的核心实证。 |

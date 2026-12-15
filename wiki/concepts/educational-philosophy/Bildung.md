@@ -7,7 +7,7 @@ aliases:
 summary: "源自古希腊教化与德国精神科学传统的品格陶成与自我形成概念，主张教育指向人（Anthropos）在开放未知未来的自主人格塑造，构成抵御狭隘工具化学校教育（Schooling）与数字化算法预测的本体防线。"
 type: concept
 domain: "educational-philosophy"
-related_count: 95
+related_count: 98
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -58,6 +58,7 @@ related_concepts:
   - "[[Institutional Hybridity]]"
   - "[[Paradigm]]"
   - "[[Achievement and Aptitude Tests]]"
+  - "[[Symbolic Capital]]"
   - "[[Positivism]]"
   - "[[The Sublime]]"
   - "[[Ontology]]"
@@ -119,10 +120,12 @@ related_arguments:
   - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
   - "[[Argument_Cowen_2023_CE]]"
   - "[[Argument_Wrigley_2019_ERE]]"
+  - "[[Argument_Peng_2015_RED]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -285,7 +288,7 @@ updated: 2026-12-13
 > [!debates|notitle] 学术争议
 >
 > > [!axis] 激进社会解放性 vs 精英保守区隔
-> > 批评者指出，Bildung 在德国和北欧的历史实践中常被用作精英阶层维持文化排他性与阶层区隔的符号资本。然而 Klafki et al. 论证，经典教化理论的核心主张在本质上具有激进的政治解放性，旨在促进人类的批判理性、平等尊严与共同社会责任。[[Argument_Schaffar_2024_CogentEdu\|(Schaffar & Wolff, 2024, p. 6)]]
+> > 批评者指出，Bildung 在德国和北欧的历史实践中常被用作精英阶层维持文化排他性与阶层区隔的[[Symbolic Capital|符号资本]]。然而 Klafki et al. 论证，经典教化理论的核心主张在本质上具有激进的政治解放性，旨在促进人类的批判理性、平等尊严与共同社会责任。[[Argument_Schaffar_2024_CogentEdu\|(Schaffar & Wolff, 2024, p. 6)]]
 > >
 > > - **批判社会学视角** 质疑教化概念在历史上曾掩盖社会特权再生产。
 > > - **[[Critical Pedagogy|批判教学论]]视角（Klafki）** 强调通过[[Epochal Key Problems\|时代关键问题]]唤醒民主反思与社会正义。

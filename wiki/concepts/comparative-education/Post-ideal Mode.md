@@ -8,10 +8,10 @@ aliases:
 summary: "特里斯坦·邦内尔提出的国际学校发展阶段概念，指 2006 年成型并于 2014 年主导全球市场的非认证、商业驱动、营利性、教授非国际课程且主要面向本土生源的办学模式，在匍匐的新自由主义驱动下打破了旧纪元理想主义与全球主义的传统连续谱平衡。"
 type: concept
 domain: "comparative-education"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/comparative-education
   - theme/international-education
@@ -21,8 +21,10 @@ related_concepts:
   - "[[International Schools]]"
   - "[[Neoliberalism]]"
   - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[International Baccalaureate]]"
   - "[[Internationalism]]"
+  - "[[Intercultural Understanding]]"
   - "[[International-mindedness]]"
   - "[[Sovereign Wealth Funds]]"
   - "[[Global Middle Class]]"
@@ -32,6 +34,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Geopolitics]]"
+  - "[[Duality of Precarity]]"
 related_theories:
   - "[[Dual-Guarantees Thesis]]"
   - "[[One Field Two-Sectors Model]]"
@@ -60,12 +63,12 @@ updated: 2026-12-15
 ---
 
 > [!def] Post-ideal Mode
-> **后理想主义模式（Post-ideal Mode）** 是英国教育学者[[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）用以刻画当代[[International Schools|国际学校]]领域结构性转型的核心概念，主要指由未经认证、商业驱动的营利性学校网络构成，面向东道国本地生源教授非国际课程的新兴办学形态。该模式发端于 2006 年，经 2013 年私募资本并购与 2014 年标志性上市、主权资本入股及监管整顿后成为“新纪元”的主导力量，在“匍匐的[[Neoliberalism|新自由主义]]（slouching beast neoliberalism）”（Ball, 2016）推动下重构了[[Globalised English Medium of Instruction Schools|全球英语授课学校]]（Globalised English Medium of Instruction Schools, GEMIS）的版图。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 37–43)]]
+> **后理想主义模式（Post-ideal Mode）** 是英国教育学者[[Tristan Bunnell|特里斯坦·邦内尔]]（Tristan Bunnell）用以刻画当代[[International Schools|国际学校]]领域结构性转型的核心概念，主要指由未经认证、商业驱动的营利性学校网络构成，面向东道国本地生源教授非国际课程的新兴办学形态。该模式发端于 2006 年，经 2013 年私募资本并购与 2014 年标志性上市、主权资本入股及监管整顿后成为“新纪元”的主导力量，在“匍匐的[[Neoliberalism|新自由主义]]（slouching beast neoliberalism）”（Ball, 2016）推动下重构了[[Globalised English Medium of Instruction Schools|全球英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools, GEMIS）的版图。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 37–43)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 标示国际学校从战后外交官子女服务与和平理想主义向营利性、本土生源主导与非认证商业网络转化的制度形态。
 > - **用途** 帮助研究者识别传统“国际学校”标签在当代商业化扩张中的概念失效，解释为何无[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）授权或无认证学校成为增长主力。
-> - **边界** 专指 2006 年以来在非英语国家兴起的商业化、本土导向办学模式；区别于以[[Internationalism|国际主义]]和跨文化理解为核心使命的旧纪元理想主义模式。
+> - **边界** 专指 2006 年以来在非英语国家兴起的商业化、本土导向办学模式；区别于以[[Internationalism|国际主义]]和[[Intercultural Understanding|跨文化理解]]为核心使命的旧纪元理想主义模式。
 
 > [!citation-card|notitle] 邦内尔论后理想主义模式的核心特征
 > 我此前将“后理想主义”模式主要界定为：由不断扩张的非认证商业驱动型学校网络构成，以营利为目的、主要面向“本地学生”教授非国际课程。这一模式堪称“匍匐的新自由主义”（Ball, 2016）的体现，正在推动当前及可预见的 GEMIS 增长。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 37)]]
@@ -106,7 +109,7 @@ updated: 2026-12-15
 > **制度合法性危机维度** 揭示商业化快速扩张为何反而动摇了东道国与消费者的信任基础。
 >
 > > [!claim] Bunnell, T.
-> > **“去认证化”与东道国监管反弹** 大量营利性、无认证且不教授国际课程的学校沿用“国际学校”名称，持续侵蚀该场域的概念正当性。2014 年 4 月印度尼西亚颁布第 31/2014 号部长令强制取消“国际学校”法定名称并要求更名，即暴露出东道国政府对后理想主义模式不再维持默认信任，使该场域同时面临概念弱化与地缘政治突变的“双重脆弱性”。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 51–52)]]
+> > **“去认证化”与东道国监管反弹** 大量营利性、无认证且不教授国际课程的学校沿用“国际学校”名称，持续侵蚀该场域的概念正当性。2014 年 4 月印度尼西亚颁布第 31/2014 号部长令强制取消“国际学校”法定名称并要求更名，即暴露出东道国政府对后理想主义模式不再维持默认信任，使该场域同时面临概念弱化与地缘政治突变的“[[Duality of Precarity|双重脆弱性]]”。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 51–52)]]
 
 ---
 

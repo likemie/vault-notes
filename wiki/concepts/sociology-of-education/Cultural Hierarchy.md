@@ -7,14 +7,14 @@ aliases:
 summary: "支配群体将其文化视角合法化为社会正统标准，将边缘或少数群体文化降至从属地位的符号支配与教育再生产机制"
 type: concept
 domain: "sociology-of-education"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
 confidence: high
 status: active
 created: '2026-07-23'
-updated: 2026-12-14
+updated: 2026-12-15
 tags:
   - cultural-hierarchy
   - official-knowledge
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Value Neutrality]]"
   - "[[Cultural Disembedding]]"
   - "[[Reflexivity]]"
+  - "[[English as a Medium of Instruction]]"
 related_theories:
   - "[[Hegemony]]"
 related_methods: []
@@ -151,7 +152,7 @@ related_arguments:
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Yu_2024_CE\|Yu and Zhao (2024)]] — 对中国 217 册必修教材中汉儒文化等级与少数民族学生[[Reflexivity\|反思性]]回应的实证研究。
-> - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 揭示国际文凭课程在英语授课比例与历史选修偏好中再生产西方中心文化等级的机制。
+> - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 揭示国际文凭课程在[[English as a Medium of Instruction|英语授课]]比例与历史选修偏好中再生产西方中心文化等级的机制。
 > - [[China Basic Education Curriculum Reform]] — 2001 年基础教育课程改革出台的教材作为文化等级再生产的文本载体。
 
 ---

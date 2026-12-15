@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 34
+person_related_count: 35
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Grandes Ecoles]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Policy Network]]"
+  - "[[Symbolic Capital]]"
   - "[[Venture Philanthropy]]"
   - "[[Deductible Gift Recipient]]"
   - "[[Social Economy]]"
@@ -67,7 +68,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-12-05
+updated: 2026-12-15
 ---
 
 ---
@@ -77,7 +78,7 @@ updated: 2026-12-05
 > - **核心角色** 在澳大利亚现代教育改革中扮演了“制度立法催化者与跨界核心节点”的双重功能；先后作为工党与自由党联盟两届联邦政府特聘的主席，领衔完成了重构全澳基础教育财政拨款格局的《冈斯基报告》（Gonski 1.0，2011）以及开创国家循证[[Educational Brokerage Agency|证据中介机构]]的《卓越学校教育审查》（Gonski 2.0，2018）。
 > - **代表贡献** 确立以学生弱势背景为导向的“需求本位学校拨款模型”（[[Gonski Reforms|冈斯基改革]]）；在 Gonski 1.0 报告中建议打通民间资本向公立学校捐资的政策机制，直接催生全澳首家面向公立学校的免税筹款中介机构[[Australian Schools Plus]]（[[Argument_Rowe_2023_ECNUROE|Rowe, 2023, pp. 525, 530]]）；在 [[Gonski 2.0]] 报告中提出著名的“第 23 条建议”，直接催生了拥有 5000 万澳元政府注资的国家级证据中介机构[[Australian Education Research Organisation|澳大利亚教育研究组织]]（AERO）；深度参与推动鼓励企业慈善立法的制度进程（[[Social Ventures Australia]]；[[Argument_Rowe_2022_IJER|Rowe, 2022, pp. 3, 5]]）。
 
-> [!citation-card] [[Policy Network|政策网络]]学者论戴维·冈斯基的公关象征资本
+> [!citation-card] [[Policy Network|政策网络]]学者论戴维·冈斯基的公关[[Symbolic Capital|象征资本]]
 > 罗威指出，AERO 将其合法性与 Gonski 2.0 报告的第 23 条建议紧密绑定；这份由商业律师、咨询顾问兼企业慈善长期游说者——同时也是 SVA 子公司澳大利亚慈善服务社（APS）董事的戴维·冈斯基（David Gonski）撰写的所谓“独立”政府报告，提供了获取公众支持与认可所需的全部象征性合法性支撑，却掩盖了背后的有力支撑架构与资本议程。[[Argument_Rowe_2022_IJER|(Rowe, 2022, p. 3)]]
 >
 > *The so-called 'independent' government report (Gonski 2.0), authored by a corporate lawyer/consultant, long-time political lobbyist of philanthropy (Gonski, 2015), and the Director of Australian Philanthropic Services (ASIC, 2021c), provided the leverage required to gain public support and approval. 'Gonski 2.0' was represented to the public as an independent report, whilst obfuscating powerful scaffolds and agendas.*

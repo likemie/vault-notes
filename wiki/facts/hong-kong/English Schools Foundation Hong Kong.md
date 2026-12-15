@@ -11,7 +11,7 @@ subtype: organization
 region: hong-kong
 fact_region: "hong-kong"
 fact_kind: "organization"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
   - level/k12
   - theme/international-schools
 related_concepts:
+  - "[[English as a Medium of Instruction]]"
   - "[[International Baccalaureate]]"
   - "[[Global Perspectives]]"
   - "[[Multiculturalism]]"
@@ -47,13 +48,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-16'
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
 
 > [!claim] 核心定位
-> 英基学校协会（English Schools Foundation, ESF，又称英基学校基金会）是香港历史最悠久、规模最大的英语授课办学团体。作为依据香港法例第 1117 章《英基学校协会条例》设立的法定非营利教育机构，ESF 为适龄青少年提供以英语为教学语言的高质量现代通识与国际化教育。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, p. 4)]]
+> 英基学校协会（English Schools Foundation, ESF，又称英基学校基金会）是香港历史最悠久、规模最大的[[English as a Medium of Instruction|英语授课]]办学团体。作为依据香港法例第 1117 章《英基学校协会条例》设立的法定非营利教育机构，ESF 为适龄青少年提供以英语为教学语言的高质量现代通识与国际化教育。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, p. 4)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1967 年由香港政府制定专有条例设立，初衷是为在港英国公务员、商人与专业人士子女提供能衔接英国本土教育体系的公立标准英语教育，早期严格规定本地华人学生比例不得超过总学额的 10%。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, p. 4)]]

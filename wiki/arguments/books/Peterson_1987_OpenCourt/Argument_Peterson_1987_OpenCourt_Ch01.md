@@ -10,9 +10,9 @@ title: "Argument_Peterson_1987_OpenCourt_Ch01"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch01"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch01"
 argument_kind: "book-chapter"
-argument_related_count: 28
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 32
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
 book_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges"
 publication_place: "La Salle, IL"
@@ -32,9 +32,11 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Intercultural Education]]"
   - "[[Student Attitude]]"
+  - "[[Internationalism]]"
   - "[[International Understanding]]"
   - "[[Homophily]]"
   - "[[Avatar]]"
+  - "[[Intercultural Understanding]]"
   - "[[Curricular Form]]"
   - "[[International Schools]]"
   - "[[Natural Beauty]]"
@@ -44,6 +46,7 @@ related_concepts:
   - "[[Normal School]]"
   - "[[Open-Mindedness]]"
   - "[[Summer Vacation Length]]"
+  - "[[English as a Medium of Instruction]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -57,6 +60,7 @@ related_persons:
 related_facts:
   - "[[Grammar School]]"
   - "[[United World Colleges]]"
+  - "[[Ford Foundation]]"
   - "[[Gymnasium]]"
   - "[[European Convention on the Equivalence of Diplomas Leading to Admission to Universities 1953]]"
   - "[[International School of Geneva]]"
@@ -67,7 +71,7 @@ sources:
 part_of: "[[Argument_Peterson_1987_OpenCourt]]"
 status: draft
 created: 2026-08-17
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 ---
 
@@ -83,7 +87,7 @@ updated: 2026-12-13
 > | **行动导向的教育**<br>[[Kurt Hahn\|库尔特·哈恩]] | 把民族偏见、冷漠和被动旁观理解为需要通过共同服务、技能训练、风险承担、团队领导与个人热情加以改变的行动倾向（pp. 2–3）。 |
 > | **课程的广义定义** | 课程覆盖学校用来影响[[Student Attitude\|学生态度]]与行为的社会、智识、审美和道德经验，因此救援、露营、共同生活与学术科目属于同一个教育设计（p. 8）。 |
 > | **影响扩散设想** | 创办者选择 16 至 19 岁、未来可能进入高等教育的学生，希望他们成年后在本国发挥社会影响，放大并扩散学校教育的效果（pp. 4–5）。 |
-> | **扎根的国际主义** | [[International Education\|国际教育]]让青年保持本国文化身份，同时学会理解、合作并建立跨国友谊，目标不包括培养脱离本国文化的世界公民（p. 5）。 |
+> | **扎根的[[Internationalism\|国际主义]]** | [[International Education\|国际教育]]让青年保持本国文化身份，同时学会理解、合作并建立跨国友谊，目标不包括培养脱离本国文化的世界公民（p. 5）。 |
 
 > [!assumptions] 支撑创校方案的关键前提
 > - **关系延续前提** 青少年时期形成的学校友谊能够持续到成年。
@@ -124,7 +128,7 @@ updated: 2026-12-13
 > 在新闻服务工作中，皮特森唯一直接承担的教育职责，是把森美兰苏丹的一座废弃宫殿改为训练学校，培养负责乡村流动电影队的田野人员。他到校参加结业仪式时，看见学员分别用中文、马来文和泰米尔文在校门上写了标语。由于三种文字都无法阅读，他首先担心这些标语会不会彼此冲突；一名学员告诉他，大家只是各用自己的语言写下同一句话：“所有人皆兄弟”。殖民治理和反叛乱仍是这一场景的制度背景；皮特森则从中提炼出持续影响其教育设想的结构：共同体可以容纳不同语言和文化形式，各群体也能在保存表达媒介的同时确认共同原则（p. 1）。
 
 > [!chain-link] 从马来亚到跨国学校设想
-> - **马来亚经验改变了问题的表述** 新闻服务试图在三个文化社群中发展统一国家认同，三语标语却提示皮特森，统一可以容纳语言和文化差异。教育的重点随之转向帮助不同文[[Avatar\|化身]]份的人形成共同原则，跨文化理解也从信息传播问题转变为差异共处问题。
+> - **马来亚经验改变了问题的表述** 新闻服务试图在三个文化社群中发展统一国家认同，三语标语却提示皮特森，统一可以容纳语言和文化差异。教育的重点随之转向帮助不同文[[Avatar\|化身]]份的人形成共同原则，[[Intercultural Understanding|跨文化理解]]也从信息传播问题转变为差异共处问题。
 > - **政治宣传经验被转化为教育问题** 流动电影能够把共同口号送到不同社群，却不能保证关系和行为随之改变。皮特森回到英国后判断，教育不能只让青年知道各国相互依存或口头赞同兄弟关系，还必须在其态度仍可塑造的阶段，让他们持续接触来自其他国家的人。跨文化理解的载体由一次性的传播活动，转向共同学习和共同生活的学校环境。
 > - **多佛学院提供第一次小规模试验** 皮特森出任多佛学院校长后，开设了小规模国际高中阶段项目。学校需要形成区别于竞争者的特色，他更主要的动机则是借教育拆除民族偏见的壁垒，使青年为相互依存的世界作准备。马来亚经验由此转化为具体学校安排。
 > - **1957 年布鲁日会议使问题意识获得行动框架** 多佛学院的试验使皮特森受邀参加北大西洋公约组织举办的布鲁日[[International Education\|国际教育]]会议，并在那里首次遇见[[Kurt Hahn\|库尔特·哈恩]]。皮特森带来不同文化怎样形成共同体的问题，哈恩则提供通过服务、风险、技能训练和共同责任改变行动的方案。两条线索的汇合，为后来大西洋学院把多国招生、共同生活与真实服务结合起来奠定了思想基础（p. 1）。
@@ -238,7 +242,7 @@ updated: 2026-12-13
 > - **英国工业构成资本主力** 主要资本捐赠来自英国企业，威尔士钢铁公司尤其重要。工业界资金把购买校址后的改造计划推进到能够开学的程度。
 > - **基金会提供后续建设支持** [[Pramoedya Ananta Toer|杜尔]]弗顿信托和伯纳德·桑利基金会等大型基金会加入；伯纳德·桑利基金会后来又为新宿舍提供五十万英镑。
 > - **政府支持范围有限** 英国和联邦德国是这一阶段提供资金的两个政府。联邦德国的参与也与首批德国学生选拔及其回国升学安排形成联系。
-> - **美国筹资预期只得到有限实现** Atlantic College 这一名称兼有海洋教育、残余北约联系、首批大西洋沿岸国家学生和吸引美国资金四层考虑。实际美国支持主要来自桑尼·马雷西（Sonny Maresi）的个人捐赠及福特基金会的一笔资助；马雷西后来还承担首批女生宿舍的建设费用（pp. 6–7）。
+> - **美国筹资预期只得到有限实现** Atlantic College 这一名称兼有海洋教育、残余北约联系、首批大西洋沿岸国家学生和吸引美国资金四层考虑。实际美国支持主要来自桑尼·马雷西（Sonny Maresi）的个人捐赠及[[Ford Foundation|福特基金会]]的一笔资助；马雷西后来还承担首批女生宿舍的建设费用（pp. 6–7）。
 
 > [!case] 1962 年开学与持续至 1964 年的财政风险
 > - **首届规模不足以实现收支平衡** 学校于 1962 年招收首批 56 名男生，主要来自英国、斯堪的纳维亚和联邦德国，也有少量其他欧洲及北[[Philosophical Aesthetics|美学]]生。小规模有利于试办，却无法分摊国际[[Boarding Schools|寄宿教育]]的固定成本。
@@ -315,7 +319,7 @@ updated: 2026-12-13
 
 > [!case] 为什么英国 GCE A-level 成为开学时唯一可立即采用的方案
 > - **各国分别备考会瓦解共同学校** 若为法国、德国、意大利和其他国家学生分别设置私人辅导，学校既要承担彼此差异很大的课程与考试成本，也会按国籍形成平行班级。学生很难共享课堂，英语也无法成为共同教学语言。
-> - **英国资格提供了现成的统一框架** 以英语授课并让所有学生参加 GCE A-level，使首届学生能够共享课程与教师，并至少拥有一项已经运行的大学入学资格。
+> - **英国资格提供了现成的统一框架** 以[[English as a Medium of Instruction|英语授课]]并让所有学生参加 GCE A-level，使首届学生能够共享课程与教师，并至少拥有一项已经运行的大学入学资格。
 > - **跨国可用性表面上已有法律支持** 1953 年[[European Convention on the Equivalence of Diplomas Leading to Admission to Universities 1953\|欧洲文凭等值公约]]允许持一成员国文凭者向另外 16 个成员国的大学提出申请。北美大学主要使用较早举行、且不依赖规定课程大纲的学能测验，英国成绩公布较晚所造成的困难也较小。以上条件使 A-level 在理论上显得可行（pp. 9–10）。
 
 > [!case] 欧洲等值公约在实际录取中留下四道关口

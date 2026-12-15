@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 15
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -26,6 +26,8 @@ related_concepts:
   - "[[International Branch Campus]]"
   - "[[Post-ideal Mode]]"
   - "[[Global Middle Class]]"
+  - "[[Anchor School]]"
+  - "[[Global Competence]]"
   - "[[Champ]]"
   - "[[Theoretical Perspective]]"
   - "[[International Schools]]"
@@ -65,12 +67,12 @@ updated: 2026-12-15
 > [!dev-timeline] 组织发展历程
 > - **1996 年 — 泰国普吉岛海外分校先行试水** 德威公学在泰国普吉岛开设首家英国精英私立学校海外分校，开启英国百年私校跨国品牌复制的先河（后于 2005 年退出该校址）。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, p. 352)]]; [[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 13)]]
 > - **2003 年 — 正式成立德威公学海外部** 确立系统化海外分校拓展与品牌管理实体，成为 2000 年代以来国际化英国学校板块扩张的领军代表。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 11)]]
-> - **2016–2018 年 — 进驻缅甸并担任新市镇锚定学校** 2016 年进驻缅甸市场；2018 年在缅甸仰光星城（StarCity）设立仰光德威学院（Dulwich College Yangon），在东南亚大型地产开发与区域经济枢纽建设中扮演吸引外资与跨国人才的“锚定学校（Anchor School）”角色。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 39)]]; [[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]
+> - **2016–2018 年 — 进驻缅甸并担任新市镇[[Anchor School|锚定学校]]** 2016 年进驻缅甸市场；2018 年在缅甸仰光星城（StarCity）设立仰光德威学院（Dulwich College Yangon），在东南亚大型地产开发与区域经济枢纽建设中扮演吸引外资与跨国人才的“锚定学校（Anchor School）”角色。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 39)]]; [[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]
 
 ---
 
 > [!finding-cards] 办学模式与市场功能
-> - **“英国性”商业溢价与社会区隔** 依托英国传统私校的品牌声誉，向非英语国家家庭售卖带有中产阶级“英国性（Britishness）”的语言、礼仪与升学通道，契合全球胜任力学校的市场逻辑。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 11–14)]]
+> - **“英国性”商业溢价与社会区隔** 依托英国传统私校的品牌声誉，向非英语国家家庭售卖带有中产阶级“英国性（Britishness）”的语言、礼仪与升学通道，契合[[Global Competence|全球胜任力]]学校的市场逻辑。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 11–14)]]
 > - **新兴市场开发区的“锚定学校”** 与开发商及东道国区域规划协同，通过引入知名英国私校分校提升新市镇与经济特区对跨国高管和本地高收入家庭的吸引力（如仰光星城案例）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 64–65)]]
 > - **新旧纪元演变的标杆对照** 在邦内尔建构的理想主义与后理想主义模式对照矩阵中，德威国际被列为“新纪元”商业化海外分校的标杆形态，直接对应“旧纪元”的大西洋书院与[[International School of Geneva|日内瓦国际学校]]。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 38)]]
 

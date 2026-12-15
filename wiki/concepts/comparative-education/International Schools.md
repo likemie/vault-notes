@@ -6,9 +6,9 @@ aliases:
 summary: "跨越单一国家教育体系、服务跨国流动家庭或本地国际课程需求的学校类型。从早期侨民通道发展出跨国资格协调、市场化连锁与国家调控规制形态。"
 type: concept
 domain: "comparative-education"
-related_count: 68
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - region/global
@@ -38,10 +38,12 @@ related_concepts:
   - "[[Post-ideal Mode]]"
   - "[[Globalised English Medium of Instruction Schools]]"
   - "[[Sovereign Wealth Funds]]"
+  - "[[Global Competence]]"
   - "[[Fourth Culture]]"
   - "[[Document]]"
   - "[[IB Diploma Programme]]"
   - "[[Policy Brokerage]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Global Middle Class]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Language-of-State]]"
@@ -212,7 +214,7 @@ updated: 2026-12-15
 
 > [!debates] 国际学校的关键学术争鸣
 >
-> > [!axis] 本地学生的文化认同张力 vs 全球素养培养
+> > [!axis] 本地学生的文化认同张力 vs [[Global Competence|全球素养]]培养
 > > 围绕本土学生在母国就读西化国际学校究竟拓宽了跨文化视野，还是加剧了文化疏离展开争论。
 > >
 > > - **全球素养倡导视角** 国际学校为本土学童提供了宽广的跨文化视野与卓越的英语流利度。
@@ -259,7 +261,7 @@ updated: 2026-12-15
 > | [[Policy Brokerage\|政策中介]] | 概念 | 跨国教育财团依托智囊团向主权政府提供咨询并介入政策借用的角色。 |
 > | [[State Educational Sovereignty\|国家教育主权]] | 概念 | 发展型国家通过公民配额与国民教育规范对国际学校施加的规制边界。 |
 > | [[Internationalism\|国际主义]] | 概念 | 驱动早期国际学校设立、并在全球化下从意识形态型向市场型位移的思想渊源。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
-> | [[Globalised English Medium of Instruction Schools\|全球化英语授课学校]] | 概念 | 邦内尔用以替代界限模糊的传统国际学校称谓、涵盖后理想主义英语授课学校谱系的上位概念。 |
+> | [[Globalised English Medium of Instruction Schools\|全球化英语授课学校]] | 概念 | 邦内尔用以替代界限模糊的传统国际学校称谓、涵盖后理想主义[[English as a Medium of Instruction\|英语授课]]学校谱系的上位概念。 |
 > | [[Global Middle Class\|全球中产阶级]] | 概念 | 构成“新纪元”国际学校八成以上本地生源、追求社会区分与资本积累的新兴消费阶层。 |
 > | [[Developmental State\|发展型国家]] | 理论 | 解释新加坡等东亚国家将国际学校纳入国家人才战略的宏观治理理论。 |
 > | [[Institutional Logics\|制度逻辑]] | 理论 | 解释国际学校在商业营利、跨国理解与国家认同之间的多重制度张力。 |

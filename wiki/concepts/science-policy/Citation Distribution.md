@@ -8,7 +8,7 @@ aliases:
 summary: "刻画学术出版物群体中随机抽取的一篇论著获得特定引用频次 $c$ 之概率的统计学分布 $P(c)$。由德里克·J·德索拉·普赖斯（Price, 1965）首创测算并确认为具有高方差的肥尾分布；边康尼-巴拉巴西模型（Bianconi & Barabási, 2001）进一步将成果内生适应度引入优先连接动力学，证明在正态适应度先验下宏观引文分布内生呈现对数正态形态（Wang & Barabási, 2021）。"
 type: concept
 domain: "science-policy"
-related_count: 42
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Research Impact]]"
   - "[[Initial Attractiveness]]"
   - "[[Construct]]"
+  - "[[Symbolic Capital]]"
 related_theories:
   - "[[Bianconi-Barabási Model]]"
   - "[[Universality of Citation Distributions]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-11-26
+updated: 2026-12-15
 ---
 
 ---
@@ -241,7 +242,7 @@ updated: 2026-11-26
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Citation Disparity]] | 概念 | 引文分布在社会学维度上的结构性结果，表现为学术注意力的极度不平等。 |
-> | [[Scientific Credit]] | 概念 | 引文分布所反映的学术承认与象征资本在知识共同体内的分配形态。 |
+> | [[Scientific Credit]] | 概念 | 引文分布所反映的学术承认与[[Symbolic Capital\|象征资本]]在知识共同体内的分配形态。 |
 > | [[Relative Citation Normalization]] | 方法 | 消除跨学科与跨年代基线差异、使各学科引文分布向对数正态坍缩的标准算法。 |
 > | [[Bianconi-Barabási Model]] | 理论 | 将成果内生适应度引入优先连接动力学，推导全域对数正态引文分布的物理模型。 |
 > | [[Derek de Solla Price]] | 人物 | 科学计量学开创者，首创绘制全量文献引文分布并拟合幂律函数。 |

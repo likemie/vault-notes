@@ -7,7 +7,7 @@ aliases:
 summary: "Pierre Bourdieu 实践理论的核心枢纽概念，指行动者在特定社会生存条件中具身化的持久行为倾向系统，用于解释客观结构、身体实践与阶层再生产。"
 type: concept
 domain: "sociology-of-education"
-related_count: 51
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -33,13 +33,17 @@ related_concepts:
   - "[[Personal Myth]]"
   - "[[New Public Management]]"
   - "[[Performance Indicators]]"
+  - "[[Alienation]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Tacit Knowledge]]"
   - "[[Intuition-Dependent Mode]]"
   - "[[Self-Authorship]]"
   - "[[Talent Assumption]]"
+  - "[[Opportunity Structure]]"
+  - "[[Educational Expectations]]"
   - "[[Mimesis]]"
   - "[[Cultural Code]]"
+  - "[[Verschulung]]"
   - "[[Discourse]]"
   - "[[Reliability]]"
   - "[[Mentorship]]"
@@ -49,9 +53,11 @@ related_concepts:
   - "[[Extracurricular Activities]]"
   - "[[Performance Capital]]"
   - "[[Cultural Capital]]"
-  - "[[Educational Expectations]]"
+  - "[[Phronesis]]"
   - "[[Recontextualization]]"
   - "[[Paradigm]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[Multiculturalism]]"
 related_theories:
   - "[[Culture as Toolkit]]"
   - "[[Rational Action Theory]]"
@@ -74,6 +80,8 @@ related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch05]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
 confidence: high
 status: active
 created: 2026-05-08
@@ -144,7 +152,7 @@ updated: 2026-12-15
 
 ---
 
-> [!concept-proposition] 命题二｜阶层特异性惯习形塑了学业与生涯发展中差异化的策略选择与分流路径
+> [!concept-proposition] 命题二｜阶层特异性惯习形塑了学业与生涯发展中差[[Alienation|异化]]的策略选择与分流路径
 > **文化常识与实践图式分化** 家庭社会化赋予个体的阶层惯习，直接规定了行动者在制度环境中识别机遇、动员资源与制定学业及生涯规划的认知框架。
 
 > [!claim] Zheng, Y.
@@ -154,7 +162,7 @@ updated: 2026-12-15
 > **自我主导能力背后的阶层惯习支撑** 将布迪厄惯习理论与马西亚·巴克斯特·马戈尔达（[[Marcia Baxter Magolda]]）的[[Self-Authorship|自我主导性]]理论结合，能够阐明“目标掌控”所依赖的高阶认知与认同能力实为优势阶层中等教育环境长期培育的具身化惯习成果，超越了单纯的[[Talent Assumption|天赋假设]]（[[Argument_Zheng_2023_ShanghaiSanlian|郑雅君，2023]]）。
 
 > [!claim] Xie, A.
-> **生存心态对客观机会结构与主观期望的中介转化** [[Argument_Xie_2017_PKUER|谢爱磊（2017）]] 将布迪厄惯习（生存心态）推进至中国转型期农村底层家庭研究，阐明生存心态具备实践反思特征：宏观教育扩张与城乡机会结构的阶层固化，经由日常生活实践内化为底层家长的实践图式；优势阶层将资本优势转化为持续的高学业期望，而底层家长在评估家庭资源匮乏与普通文凭就业困境后主动调低期望，证实生存心态在客观机会结构与分层教育期望之间充当关键的生成中介。[[Argument_Xie_2017_PKUER|(谢爱磊, 2017, pp. 95, 101–102)]]
+> **生存心态对客观[[Opportunity Structure|机会结构]]与主观期望的中介转化** [[Argument_Xie_2017_PKUER|谢爱磊（2017）]] 将布迪厄惯习（生存心态）推进至中国转型期农村底层家庭研究，阐明生存心态具备实践反思特征：宏观教育扩张与城乡机会结构的阶层固化，经由日常生活实践内化为底层家长的实践图式；优势阶层将资本优势转化为持续的高[[Educational Expectations|学业期望]]，而底层家长在评估家庭资源匮乏与普通文凭就业困境后主动调低期望，证实生存心态在客观机会结构与分层教育期望之间充当关键的生成中介。[[Argument_Xie_2017_PKUER|(谢爱磊, 2017, pp. 95, 101–102)]]
 
 ---
 
@@ -168,7 +176,7 @@ updated: 2026-12-15
 > **[[Culture as Toolkit|文化工具箱]]充实与时间成本补偿** 惯习转换伴随着行动者[[Culture as Toolkit|文化工具箱]]中策略性知识的扩充，使行动者习得主动规划的方法论；但转换过程往往伴随一至两年的认知时差代价，构成代际流动中的隐性门槛（[[Argument_Zheng_2023_ShanghaiSanlian|郑雅君，2023]]；[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）。
 
 > [!claim] Bourdieu (1967); [[Argument_Zheng_2023_ShanghaiSanlian_Ch05|郑雅君 (2023, 第五章)]]
-> **学校化惯习与制度规范认同** Bourdieu (1967) 阐明正规教育系统具有形塑受教育者思维体系的功能，使经历严格学术与德育选拔的胜出者共享深层思想规范。郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|2023, 第五章]]）进一步揭示，弱势背景学生在顶尖高校深造中深度内化学校倡导的德育[[Discourse|话语]]，具身化为遵从体制规范的学校化惯习；这套倾向虽然未赋予其市场求职策略优势，却在选调生遴选与重点科研院所考察中展现出高度的[[Reliability|可靠性]]与认同感，成为对接体制赞助通道的核心依托。[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|(Zheng, 2023, pp. 287–292)]]
+> **[[Verschulung|学校化]]惯习与制度规范认同** Bourdieu (1967) 阐明正规教育系统具有形塑受教育者思维体系的功能，使经历严格学术与德育选拔的胜出者共享深层思想规范。郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|2023, 第五章]]）进一步揭示，弱势背景学生在顶尖高校深造中深度内化学校倡导的德育[[Discourse|话语]]，具身化为遵从体制规范的学校化惯习；这套倾向虽然未赋予其市场求职策略优势，却在选调生遴选与重点科研院所考察中展现出高度的[[Reliability|可靠性]]与认同感，成为对接体制赞助通道的核心依托。[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|(Zheng, 2023, pp. 287–292)]]
 
 ---
 
@@ -217,10 +225,10 @@ updated: 2026-12-15
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] — 将阶层惯习操作化为目标掌控与直觉依赖模式（第三章），在[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|第四章]]论述再社会化重塑，在[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|第五章]]分析学校化惯习，并在[[Argument_Zheng_2023_ShanghaiSanlian_Ch06|第六章]]论述惯习裂化的叙事弥合路径。
-> - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 借助生存心态视角解构中国农村底层教育观念，揭示宏观机会结构如何转化为分层[[Educational Expectations|教育期望]]与实践理性防御。
+> - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 借助生存心态视角解构中国农村底层教育观念，揭示宏观机会结构如何转化为分层[[Educational Expectations|教育期望]]与[[Phronesis|实践理性]]防御。
 > - [[Argument_Eacott_2011_JEAH|Eacott (2011)]] — 追踪澳大利亚公立学校校长在教育价值守正与绩效考核问责之间的领导惯习分裂。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 探讨地方教育行动者如何在既有制度常识与实践惯性中[[Recontextualization|再情境化]]跨国政策[[Paradigm|范式]]。
-- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 将全球化英语授课学校（GEMIS）内部多元文化交织的日常常规与行为准则界定为场域惯习，用以解释行动者关系、身份认同与地位分化（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, p. 49]]）。
+- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 将[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（GEMIS）内部[[Multiculturalism|多元文化]]交织的日常常规与行为准则界定为场域惯习，用以解释行动者关系、身份认同与地位分化（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, p. 49]]）。
 
 ---
 

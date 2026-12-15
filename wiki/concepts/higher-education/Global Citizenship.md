@@ -10,7 +10,7 @@ aliases:
 summary: "高等与基础教育语境中挑战传统国民身份的受教育者身份与品质能力分析框架。在理性主义脉络下，它表现为包含数字、文化、社会沟通及环境素养的跨界就业能力组合；在批判与革命主义视角中，它被视为缺乏精确性的“漂浮能指”，一方面为超国家组织的数据远处治理与新自由主义经济教义（如全球竞争力）背书，另一方面也构成了再西方化地缘话语的一部分。"
 type: concept
 domain: "higher-education"
-related_count: 51
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Educated Identity]]"
   - "[[Graduate Attributes]]"
   - "[[Discourse]]"
+  - "[[Global Competence]]"
   - "[[Methodological Educationism]]"
   - "[[Global Perspectives]]"
   - "[[Reflexivity]]"
@@ -46,6 +47,7 @@ related_concepts:
   - "[[International Schools]]"
   - "[[Champ]]"
   - "[[Transnational Capitalist Class]]"
+  - "[[Symbolic Capital]]"
   - "[[International Baccalaureate]]"
   - "[[International Education]]"
   - "[[STEM Education]]"
@@ -93,7 +95,7 @@ updated: 2026-12-15
 > [!concept-lens] 概念透镜
 > - **含义** 这个概念指向一种超越主权国家边界的、跨文化的、生态关怀的受教育者身份（[[Educated Identity]]）重构。
 > - **用途** 用于评估高等教育及博士生特质（[[Graduate Attributes]]）在应对多元就业与国际化环境时的综合能力框架；在比较教育研究中，用于透视全球[[Discourse|话语]]政策流转中跨国非政府组织与超国家规训的合法化修辞。
-> - **边界** 不能与单纯用于跨国商业竞争的“全球胜任力”或局限于特定国家内部参与的“积极公民身份”等同，它更带有伦理关怀与去中心化认同。
+> - **边界** 不能与单纯用于跨国商业竞争的“[[Global Competence|全球胜任力]]”或局限于特定国家内部参与的“积极公民身份”等同，它更带有伦理关怀与去中心化认同。
 
 > [!citation-card] 关键表述
 > 全球公民、人权与生态身份挑战了基于[[Methodological Statism\|方法论国家主义]]、国家集权 (statism) 及[[Methodological Educationism\|教育主义]]的传统国民身份。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]])
@@ -141,7 +143,7 @@ updated: 2026-12-15
 > **模糊性与[[Re-Westernisation\|再西方化]]载体** 从国际关系视角的[[Revolutionism\|革命主义]]传统指出，全球公民在理性主义话语中被视作挑战国民国家桎梏的[[Internationalism|国际主义]]概念，但由于缺乏精确性而成为掩盖霸权的“模糊概念”；在革命主义看来，它往往被新自由主义教义重新定义，与全球[[Competitiveness|竞争力]]、雇主利益深度绑定，并在实质上成为了推动西方新自由主义普世学校模型输出与再西方化（re-Westernisation）[[Geopolitics|地缘政治]]战略的隐性载体。([[Argument_Klerides_2023_CE\|Klerides, 2023, pp. 425–429]])
 
 > [!claim] [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]]
-> **跨国精英身份投射与三层次折中定位** 在[[International Schools|国际学校]][[Champ|场域]]中，[[Transnational Capitalist Class|跨国资本家阶级]]倾向于将自身塑造成世界公民以积累符号资本（Sklair, 2000），而理想主义话语则呼吁经由[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）塑造和平主义全球公民阶层（Murphy, 2002）；前国际文凭组织副总干事[[Ian Hill|伊恩·希尔]]（Ian Hill）将世界公民划分为实用层、教学层以及意识到共同人性的同情心思考者三层次（I. Hill, 2002），折射出[[International Education|国际教育]]在商业导向与社会责任之间的折中平衡。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> **跨国精英身份投射与三层次折中定位** 在[[International Schools|国际学校]][[Champ|场域]]中，[[Transnational Capitalist Class|跨国资本家阶级]]倾向于将自身塑造成世界公民以积累[[Symbolic Capital|符号资本]]（Sklair, 2000），而理想主义话语则呼吁经由[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）塑造和平主义全球公民阶层（Murphy, 2002）；前国际文凭组织副总干事[[Ian Hill|伊恩·希尔]]（Ian Hill）将世界公民划分为实用层、教学层以及意识到共同人性的同情心思考者三层次（I. Hill, 2002），折射出[[International Education|国际教育]]在商业导向与社会责任之间的折中平衡。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---
 

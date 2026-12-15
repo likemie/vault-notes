@@ -6,10 +6,10 @@ aliases:
 summary: "被政治权力塑造成具有特定技能、行为取向和空间心态的人形集合，用于分析教育如何服务于国家竞争和地缘政治想象。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 32
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
 - geopolitical-subject
 - knowledge-based-economization
@@ -21,9 +21,12 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Discourse]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Entrepreneurial Ecosystem]]"
   - "[[Innovation Ecosystem]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Global Citizenship]]"
   - "[[Knowledge-Based Economization]]"
+  - "[[Global Perspectives]]"
   - "[[Graduate Attributes]]"
   - "[[Innovation Hub]]"
   - "[[Creativity]]"
@@ -35,6 +38,7 @@ related_concepts:
   - "[[Digital Optimum]]"
   - "[[Operationalization]]"
   - "[[Cumulative Innovation]]"
+  - "[[Educational Space]]"
   - "[[Hub and Flow Imaginaries]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -53,7 +57,7 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-07'
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 > [!info] 定义
@@ -102,11 +106,11 @@ Moisio 刻意使用 **human figures**（人形）而非 people（人）、indivi
 >
 > 具体来说，具有"正确"空间心态的地缘政治主体：
 > - 将**全球移动性**视为理所当然——"去硅谷工作两年"是职业规划中的正常选项，而非异常中断
-> - 对特定地方的**情感依附**被弱化——你的"家"是创业生态系统，而不是某个具体的城镇或社区
+> - 对特定地方的**情感依附**被弱化——你的"家"是[[Entrepreneurial Ecosystem|创业生态系统]]，而不是某个具体的城镇或社区
 > - 将**枢纽城市**（如伦敦、旧金山、上海、新加坡）想象为"属于你的"空间——你是全球枢纽的潜在居民，即使你从未在那里生活过
 > - 能够同时运作**两条空间逻辑** 在全球人才市场上自由流动（流动逻辑），同时在进入一个枢纽后积极贡献于该枢纽的"[[Innovation Ecosystem\|创新生态系统]]"建设（固着逻辑）
 >
-> 这种空间心态不是天生的，而是被生产出来的——这正是高等教育介入的关键点。交换项目、海外实习、全球校友网络、英语授课的学位项目、"[[Global Citizenship\|全球公民]]"的大学使命陈述——这些都不是中性的教育选择，而是塑造特定空间主体性的制度实践。
+> 这种空间心态不是天生的，而是被生产出来的——这正是高等教育介入的关键点。交换项目、海外实习、全球校友网络、[[English as a Medium of Instruction|英语授课]]的学位项目、"[[Global Citizenship\|全球公民]]"的大学使命陈述——这些都不是中性的教育选择，而是塑造特定空间主体性的制度实践。
 >
 
 ## 大学作为地缘政治主体的生产场所
@@ -116,7 +120,7 @@ Moisio 刻意使用 **human figures**（人形）而非 people（人）、indivi
 
 这一生产过程如何运作？Moisio 提出了[[Analytic Framework|分析框架]]但未充分展开，以下三个维度来自其章节的整合：
 
-1. **课程与教学法的重构** 当大学将"创业精神""跨文化能力""全球视野"嵌入毕业要求（参见 [[Graduate Attributes]]）时，它在做什么？不是在传授知识，而是在规定*理想的人应该是什么样子*。这些要求不是中性的技能清单，而是对主体性的规范性设计
+1. **课程与教学法的重构** 当大学将"创业精神""跨文化能力""[[Global Perspectives|全球视野]]"嵌入毕业要求（参见 [[Graduate Attributes]]）时，它在做什么？不是在传授知识，而是在规定*理想的人应该是什么样子*。这些要求不是中性的技能清单，而是对主体性的规范性设计
 
 2. **空间改造的主体效应** 当大学图书馆被改造为 makerspace、[[Innovation Hub|创新中心]]、co-working 空间（Thompson & Parreira do Amaral, 2022, pp.4–6），改变的不只是空间的物理布局，而是空间对使用者的隐含要求。传统的图书馆要求你安静阅读——它生产的是沉思型主体。Makerspace 要求你协作、创造、展示——它生产的是创业型主体。空间本身就是主体形塑的装置
 
@@ -153,7 +157,7 @@ Moisio 指出，这一主体形塑过程——"how this crafting of political su
 
 > [!warning] 争议与批评
 > - 该概念目前仅在 [[Argument_Moisio_2022_Springer|Moisio（2022）]]章节中提出，其经验适用性和[[Operationalization\|操作化]]路径尚待[[Cumulative Innovation|后续研究]]验证
-> - 高等教育空间中对[[Geopolitics|地缘政治]]主体的具体形塑过程究竟是*如何运作的*——"how this crafting of political subjectivity actually re-works the capacities and orientations of these new geopolitical subjects"——仍然是研究不足的领域([[Argument_Moisio_2022_Springer\|Moisio, 2022, p.29]])
+> - 高等[[Educational Space|教育空间]]中对[[Geopolitics|地缘政治]]主体的具体形塑过程究竟是*如何运作的*——"how this crafting of political subjectivity actually re-works the capacities and orientations of these new geopolitical subjects"——仍然是研究不足的领域([[Argument_Moisio_2022_Springer\|Moisio, 2022, p.29]])
 > - 该概念的分析存在不对称性：国家如何"装备"主体被描述得很强，但主体是否以及如何*抵抗*这种装备、如何在被塑造的过程中发展出非预期的主体性，讨论尚不充分
 >
 
