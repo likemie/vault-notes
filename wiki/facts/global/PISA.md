@@ -251,7 +251,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -502,3 +502,4 @@ updated: 2026-12-15
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 通过 2002 年哈萨克斯坦推介工作坊与 2021 年墨尔本疫情封控期澳洲教育部长对 2030 年排名的执念，剖析 PISA 作为软治理工程如何通过预期叙事制造等级秩序（pp. 446–449）。
 > - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 将 PISA 归入以教育效率测量为核心的“结果导向”比较教育理解形式，指出其抽空文化理解与学术复杂性，服务于新自由主义经济定义与特定世界秩序（pp. 332–333）。
 > - [[Argument_Bunnell_2019_Emerald_Ch04|Bunnell (2019, Ch. 4)]] — 指出 PISA 2018 纳入全球胜任力及 2021 年拟纳入创造性思维提升了国际课程的示范价值，催化发展中国家设立公立国际学校以回应跨国测评竞争（pp. 112–113）。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 将 PISA 与 IB 跨国认证对比，把 PISA（含 2018 年全球胜任力）定性为系统级象征性准跨国认证（pp. 595, 601–605）。
