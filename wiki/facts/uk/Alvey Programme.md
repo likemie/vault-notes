@@ -10,7 +10,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -28,7 +28,8 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[University-Industry Collaboration]]"
   - "[[Precompetitive Research]]"
-related_theories: []
+related_theories:
+  - "[[Maximally Maintained Inequality]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-04
-updated: 2026-10-22
+updated: 2026-12-15
 ---
 
 ---
@@ -64,7 +65,7 @@ updated: 2026-10-22
 > 假定通过“三方部委联合出资 + 产学联合体强制捆绑（每项课题必须包含至少两家独立企业与一所大学）+ 伞状行政统筹”的机制，能够快速整合全英碎片化的计算机学术力量，催生协同溢出效应。[[Argument_Grindley_1994_JPAM|(Grindley et al., 1994, pp. 726, 735)]]
 
 > [!policy-design] 方案设计
-> - **四大核心技术支柱** 划分为超大规模集成电路（[[VLSI Project|VLSI]]）、软件工程（Software Engineering）、智能知识库系统（IKBS / 人工智能）与人机交互（MMI）。
+> - **四大核心技术支柱** 划分为超大规模集成电路（[[VLSI Project|VLSI]]）、软件工程（Software Engineering）、智能知识库系统（IKBS / 人工智能）与人机交互（[[Maximally Maintained Inequality|MMI]]）。
 > - **大学基础科研全额资助** 科学与工程研究委员会（SERC）为高校学术团队提供 100% 全额经费支持，保障大学在算法、逻辑编程（Prolog/LISP）与形式化方法上的学术探索自由。
 > - **知识产权阶梯共享** 规定同一项目联合体内各参与方共享专利与源代码，项目外英国企业享有非独占许可优先权。
 

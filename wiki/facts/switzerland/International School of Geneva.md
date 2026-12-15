@@ -10,9 +10,9 @@ subtype: organization
 region: switzerland
 fact_region: "switzerland"
 fact_kind: "organization"
-fact_related_count: 16
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 23
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 tags:
   - region/switzerland
@@ -24,8 +24,10 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[International Baccalaureate]]"
   - "[[Student Mobility]]"
+  - "[[Internationalism]]"
   - "[[Advanced Placement Program]]"
   - "[[School Choice]]"
+  - "[[Study Abroad]]"
   - "[[International Education]]"
 related_theories: []
 related_methods:
@@ -36,12 +38,17 @@ related_persons:
   - "[[Bob Leach]]"
 related_facts:
   - "[[International Schools Examination Syndicate]]"
+  - "[[European Education]]"
   - "[[International Schools Association]]"
   - "[[International Baccalaureate Applied Chemistry Course]]"
+  - "[[Education Resources Information Center]]"
   - "[[Founding of the International Baccalaureate]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch02]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch08]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
 confidence: high
 status: active
 created: 2026-08-22
@@ -57,12 +64,12 @@ updated: 2026-12-15
 > - **成立时间 / 创设背景** 1924 年创办，为国际联盟工作人员家庭的跨国教育需要提供学校；[[Alec Peterson|亚历克·皮特森]]（Alec Peterson）认为，Ecolint 有充分理由被视为现存现代国际学校中历史最久者，也是延续过第二次世界大战的主要国际学校。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–17)]]
 > - **总部地点 / 业务辐射** 位于瑞士日内瓦（法语校名为 École internationale de Genève），服务多国学生；先后孕育 1925 年国际毕业会考设想、战后国际学校合作网络、1960 年代教师课程倡议、[[International Schools Examination Syndicate|国际学校考试辛迪加]]及最初的[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）办公室。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–22)]]
 > - **法人属性与经费基础** 1960 年代学校面临财政困难，英法两部合并失败也限制了项目推进（现有材料不足以说明其完整法人制度）。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 18–20)]]
-> - **核心宗旨与制度位置** 把日常办学难题与跨国资格建设持续连接：学校既提供教师、学生、会议、试验考试和办公空间，也把国家课程并行造成的资源浪费、学生分隔与大学资格风险集中呈现出来，使国际毕业会考由国际主义愿景转化为学校必须解决的运行难题。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–22, 27–31)]]
+> - **核心宗旨与制度位置** 把日常办学难题与跨国资格建设持续连接：学校既提供教师、学生、会议、试验考试和办公空间，也把国家课程并行造成的资源浪费、学生分隔与大学资格风险集中呈现出来，使国际毕业会考由[[Internationalism|国际主义]]愿景转化为学校必须解决的运行难题。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–22, 27–31)]]
 
 ---
 
 > [!dev-timeline] 组织发展历程
-> - **1924–1925 年 — 学校创办与首次资格倡议** 学校成立一年后，校长保罗·梅霍弗（Paul Meyhoffer）依董事会指示，向 17 位欧洲教育改革者发出国际成熟证书[[Questionnaire|问卷]]；因缺乏保存下来的答复，也缺乏足够国际学校与[[Student Mobility|学生流动]]支撑实施，计划随即沉寂。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, Ch. 2, p. 15)]]
+> - **1924–1925 年 — 学校创办与首次资格倡议** 学校成立一年后，校长保罗·梅霍弗（Paul Meyhoffer）依董事会指示，向 17 位[[European Education|欧洲教育]]改革者发出国际成熟证书[[Questionnaire|问卷]]；因缺乏保存下来的答复，也缺乏足够国际学校与[[Student Mobility|学生流动]]支撑实施，计划随即沉寂。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, Ch. 2, p. 15)]]
 > - **1948–1955 年 — 战后国际学校网络重新提出需求** 国际意识学校会议于 1948 年要求 Ecolint 恢复倡议；学校随后参与建立[[International Schools Association|国际学校协会]]（International Schools Association，ISA），范·豪特又在 1955 年向 ISA 呼吁建立国际毕业会考。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, Ch. 2, pp. 15–17)]]
 > - **1961–1962 年 — 教师把倡议转为课程合作** 德斯蒙德·科尔-贝克（Desmond Cole-Baker）出任英语部主任后组织教师和校外支持者；[[Bob Leach|鲍勃·利奇]]（Bob Leach）领导社会研究教师召开会议，正式把国际毕业会考写入课程开发议程。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, Ch. 2, pp. 17–18)]]
 > - **1964–1965 年 — 独立考试组织从校内网络分化** 因 Ecolint 财政困难、英法两部合并失败且 ISA 缺少持续推进高中资格项目的资源，学校继续提供发起支持，项目则转入具有独立法律身份的[[International Schools Examination Syndicate|国际学校考试辛迪加]]（International Schools Examination Syndicate，ISES）。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, Ch. 2, pp. 18–20)]]
@@ -93,7 +100,7 @@ updated: 2026-12-15
 > [!finding-cards] 核心产品与业务矩阵
 > - **跨国升学准备** 曾让[[International Baccalaureate|国际文凭]]与英国普通教育证书高级程度考试并行，以便家庭在新资格尚未稳固时保留升学选择，随后依据学生选择变化调整课程轨道。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 27–28)]]
 > - **跨校课程研发** 社会研究、语言与学科教师把本校课堂经验转为跨校议程，学校提供会议、试验考试和学生参与环境。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 17–22, 27–31)]]
-> - **校本应用课程开发（[[International Baccalaureate Applied Chemistry Course|国际文凭应用化学课程]]）** 化学教师埃里克·安东尼（Eric Antony）设计辅助层级应用化学选项，以基本原理为共同核心并提供八个应用领域，由[[School Choice|学校选择]]三个（例如重工业、农业与食品、化学与健康），既保留学科基础又联系社会用途；IBO 随后将其列为常规课程选项。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, p. 204)]]
+> - **校本应用课程开发（[[International Baccalaureate Applied Chemistry Course|国际文凭应用化学课程]]）** 化学教师埃里克·安东尼（[[Education Resources Information Center|Eric]] Antony）设计辅助层级应用化学选项，以基本原理为共同核心并提供八个应用领域，由[[School Choice|学校选择]]三个（例如重工业、农业与食品、化学与健康），既保[[Study Abroad|留学]]科基础又联系社会用途；IBO 随后将其列为常规课程选项。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, p. 204)]]
 
 ---
 
@@ -142,4 +149,4 @@ updated: 2026-12-15
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Peterson_1987_OpenCourt_Ch02|Peterson (1987, Ch. 2, 8)]] — 详细记载 Ecolint 从 1924 年建校、1925 年首次资格倡议、1960 年代教师课程合作、ISES 分离到 1985 年应用化学课程采用的历史轨迹（另见 [[Argument_Peterson_1987_OpenCourt_Ch08|Ch. 8]]）。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 记录 2018 年 Ecolint 毕业生在英国（209 人，含牛津剑桥 11 人）、北美（74 人）与瑞士（53 人）高校的高度聚群去向（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, p. 91]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 记录 2018 年 Ecolint 毕业生高校聚群去向，并在终章指出旧纪元“日内瓦失真”被德威模式取代及与非高端部门的割裂（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, p. 91]]；[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, pp. 126, 132]]）。

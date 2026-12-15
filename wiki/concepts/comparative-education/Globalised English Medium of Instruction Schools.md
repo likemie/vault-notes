@@ -7,7 +7,7 @@ aliases:
 summary: "位于非英语国家、具有全球视野并至少部分采用英语讲授非东道国课程的学校统称。该概念用以取代界限日益模糊的传统国际学校标签，涵盖理想主义国际学校、海外复制英美澳加学校及营利性双语融合学校等多元谱系。"
 type: concept
 domain: "comparative-education"
-related_count: 42
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -39,6 +39,8 @@ related_concepts:
   - "[[Liberalization]]"
   - "[[IB Diploma Programme]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Satellite College]]"
+  - "[[Education Export]]"
   - "[[Neoliberalism]]"
   - "[[Transnational Education]]"
   - "[[Geopolitics]]"
@@ -58,10 +60,14 @@ related_facts:
   - "[[Nord Anglia Education]]"
   - "[[ASEAN]]"
   - "[[GEMS Education]]"
+  - "[[Cognita]]"
+  - "[[International Schools Partnership]]"
 related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
 confidence: high
 status: active
@@ -155,7 +161,7 @@ updated: 2026-12-15
 | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2, pp. 60–65)]] | 2017–2018 年部门分层与学费 | 学费涨幅、市场份额与师资 | 27 国 688 所校 2018 年学费均涨 19%（中国年均 33,591 美元居首）；菲律宾约 2/3、柬埔寨 121 所中 107 所属非高端部门；中东 11.2 万名教师中 86% 为西方培养（高端校达 92%） | 全球仅约 10%–15% 的 GEMIS 属于高端“一级学校”；印度 75% 学生就读年费 4,000–10,000 美元的中端校 |
 | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2, pp. 66–67)]] | 2017 年 12 月 GIAC 极化分布 | 核心增长区与边缘区学校数 | 阿联酋 592 所（全球 6.5%）、沙特 241 所、中国（含港）744 所（8%）、印度 481 所（5%）；非洲仅 10 国超 15 所（埃及与尼日利亚超 100 所），前苏联 9 国不足 10 所 | 呈现“GIAC 地带”高度集聚与非洲/前苏联地区增长停滞的地理极化 |
 | [[Argument_Bunnell_2019_Emerald_Ch03\|Bunnell (2019, Ch. 3, pp. 76–77, 79, 82–83, 87, 93)]] | 2012–2018 年区域需求增长 | 中国、印度、东盟与拉[[Philosophical Aesthetics\|美学]]校及生源规模 | 中国 2017 年底达 807 所（2012 年起年复合增长 10.6%）、31.2 万生（年复合增长 12.7%），仅占私教支出 4%；印度 2013–2018 年增 45% 至 470 所、生源增 75% 至 26.8 万人；2015 年东盟 800 所 / 30 万生；缅甸 2012–2017 年由 25 所增至 51 所；阿根廷 2010–2015 年由 17 所增至 98 所 | 体现本地家庭从本土公私立学校向英语授课学校迁移的跨区域需求扩张 |
-| [[Argument_Bunnell_2019_Emerald_Ch04\|Bunnell (2019, Ch. 4, pp. 96–112)]] | 2013–2019 年供给侧资本与海外卫星学院扩张 | 营利集团规模、利润率与英国海外分校数 | 1,800 人 K-12 校利润率 20%–40%；2018 年 GEMS 78 校（113,345 生）、Cognita 68 校、诺德安达 55 校、ISP 28 校；英国海外卫星学院由 2013 年 29 所增至 2018 年 47–57 所（在华 19 所），预计 2019 年达 70–80 所 | 揭示私募股权 3–4 年退出周期、主权基金介入及英国国家教育出口驱动的供给扩张 |
+| [[Argument_Bunnell_2019_Emerald_Ch04\|Bunnell (2019, Ch. 4, pp. 96–112)]] | 2013–2019 年供给侧资本与海外[[Satellite College\|卫星学院]]扩张 | 营利集团规模、利润率与英国海外分校数 | 1,800 人 K-12 校利润率 20%–40%；2018 年 GEMS 78 校（113,345 生）、[[Cognita]] 68 校、诺德安达 55 校、[[International Schools Partnership\|ISP]] 28 校；英国海外卫星学院由 2013 年 29 所增至 2018 年 47–57 所（在华 19 所），预计 2019 年达 70–80 所 | 揭示私募股权 3–4 年退出周期、主权基金介入及英国国家[[Education Export\|教育出口]]驱动的供给扩张 |
 | [[Argument_Bunnell_2019_Emerald_Ch05\|Bunnell (2019, Ch. 5, pp. 115, 124–127, 132–133)]] | 2009–2018 年认证率、报道偏差与师资外流 | 认证比例、区域/品牌占比与英国师资外流 | 2018 年 9 月仅约 2,100 所（约 21%）获国际认证，约 80% 属非高端部门；中国 2018 年约 500 所（对比 2006 年预期 3,000 所）；卫星学院占全场不足 1%；2009–2013 年学费增 71%、生源增 42%；英国年外流教师 1.8 万 vs 培养 1.7 万 | 揭示“中国失真”与“德威失真”遮蔽下的隐蔽非高端主流及师资逆向流动 |
 
 ---

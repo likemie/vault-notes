@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 17
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -44,6 +44,8 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
   - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
 confidence: high
 status: active
 created: 2026-12-15
@@ -85,7 +87,7 @@ updated: 2026-12-15
 > [!indicators] 影响力维度与学术争议
 > - **商业增长话语的建构者** ISC Research 的年度数据与“约 9%—10% 稳定年增长”判断强化了供给侧投资者将国际学校视为“抗经济衰退金矿”的信心，助推了[[Dual-Guarantees Thesis|双重保障论题]]中的供给侧低风险预期。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 27–28, 40, 44–45)]]
 > - **工作定义的学术可争议性** 邦内尔指出，ISC Research 的定义主要服务于商业市场情报采集而非严谨社会学分类，其口径在学术上高度可争议，将大量无认证、教授非国际课程且以本地学生为主的[[Post-ideal Mode|后理想主义模式]]学校全部纳入统计，客观上促使学术界重新界定研究对象（即提出 GEMIS）。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 18, 21–22)]]
-> - **单一数据源依赖风险** 学界在 2000 年以来的国际学校宏观[[Quantitative Research|量化研究]]中高度依赖 ISC Research 这一商业机构的统计数据，开展二手数据分析时需充分审视其纳入标准微调与商业立场带来的口径限制。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 18, 21)]]
+> - **单一数据源与区域覆盖盲区风险** 学界在 2000 年以来的国际学校宏观[[Quantitative Research|量化研究]]中高度依赖 ISC Research 这一商业机构的统计数据，开展二手数据分析时需充分审视其纳入标准微调与商业立场带来的口径限制；此外，其对非洲（南非及东非局部以外）、俄罗斯与东欧地区的情报覆盖极为有限，易导致外界误判全球真实增长格局。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 18, 21)]]; [[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, pp. 126, 132)]]
 
 ---
 
@@ -108,3 +110,4 @@ updated: 2026-12-15
 > | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2)]] | 引用 ISC Research 2018 年 7 月 9,400 校基线及中东、亚洲数据，论证全球国际学校的“去 TCK 化”“去 IB 化”及卡塔尔断交危机后的生源本土化（pp. 57–58, 63, 66–67）。 |
 > | [[Argument_Bunnell_2019_Emerald_Ch03\|Bunnell (2019, Ch. 3)]] | 援引 ISC Research 2017 年中国国别报告（807 校、31.2 万生、民办支出占比 4% 及百万富翁与新生儿数据）与 2018 年官网论述，剖析需求侧增长动因（pp. 76–77, 91–93）。 |
 > | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 早期引用 ISCResearch.com 2010 年 3 月全球统计数据，呈现国际文凭在跨国商业学校扩张中的宏观背景（p. 352）。 |
+> | [[Argument_Bunnell_2019_Emerald_Ch05\|Bunnell (2019, Ch. 5)]] | 指出其对非洲、俄罗斯与东欧覆盖不足构成报道失真源头之一，并重申 2018 年 9 月仅约 21%（约 2,100 所）获认证而约 80% 隐于视野之外（pp. 126, 132）。 |

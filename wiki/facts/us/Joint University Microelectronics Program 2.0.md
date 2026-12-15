@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 41
+fact_related_count: 42
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -52,7 +52,8 @@ related_theories:
 related_methods:
   - "[[Perpetual Inventory Method]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[DARPA]]"
   - "[[Semiconductor Research Corporation]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-11-11
 > [!actor-grid] 组织协同矩阵
 > - **顶层发起与联合出资方（[[DARPA]] & [[Semiconductor Research Corporation|SRC]]）** DARPA 代表联邦战略与防务技术需求，SRC 代表半导体行业前竞争共性需求，双方共同设立联合指导委员会（Joint Advisory Board），统筹审定战略技术路线图与跨中心资源配置。
 > - **牵头主导高校（Lead Universities）** 宾夕法尼亚州立大学、乔治亚理工学院、哥伦比亚大学、加州大学圣地亚哥分校、UIUC、康奈尔大学、弗吉尼亚大学等 7 所牵头高校，设立中心主任与专属运营架构，负责[[Big Science|大科学]]实验设施协调与子课题任务分解。
-> - **协同[[Research Universities|研究型大学]]网络（Partner Universities）** 斯坦福大学、麻省理工学院（MIT）、加州大学伯克利分校等全美数十所顶尖[[Research Universities|研究型大学]]实验室深度参与，组建跨学科攻关团队。
+> - **协同[[Research Universities|研究型大学]]网络（Partner Universities）** 斯坦福大学、麻省理工学院（MIT）、加州大学[[Edmund Burke|伯克]]利分校等全美数十所顶尖[[Research Universities|研究型大学]]实验室深度参与，组建跨学科攻关团队。
 > - **产业导师与技术联络员（Industrial Liaisons & Mentors）** SRC 成员企业资深研发工程师被直接派驻至各中心课题组，每月跟踪进展、提供真实工业级设计套件（[[Process Design Kit|PDK]]）与测试数据支持。
 > - **受资助[[Early-Career Researchers|青年学者]]与研究生（SRC-JUMP Scholars）** 覆盖数百名博士后、博士与硕士研究生，通过前沿攻关与企业流片实操成长为高端微电子工程领军人才。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 23–24)]]; [[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 235–236)]]
 

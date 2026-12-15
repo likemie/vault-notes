@@ -10,9 +10,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 17
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 22
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: "跨国营利性国际学校运营集团 / 英国私校海外分支"
 established: "2003"
@@ -26,9 +26,12 @@ related_concepts:
   - "[[International Branch Campus]]"
   - "[[Post-ideal Mode]]"
   - "[[Global Middle Class]]"
+  - "[[Satellite College]]"
   - "[[Anchor School]]"
   - "[[Global Competence]]"
   - "[[Champ]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[Symbolic Capital]]"
   - "[[Theoretical Perspective]]"
   - "[[International Schools]]"
 related_theories:
@@ -46,6 +49,8 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
   - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
 confidence: high
 status: active
 created: 2026-12-15
@@ -81,6 +86,7 @@ updated: 2026-12-15
 > [!indicators] 影响力维度与理论阐释
 > - **[[World Society Theory|世界社会理论]]下的规范趋同案例** 研究者（Machin, 2017, p. 133；转引自 Bunnell, 2019）借助[[John W. Meyer|约翰·迈耶]]（John W. Meyer）的世界社会理论（World Polity Theory）与双向全球化视角，将商业化的德威国际模式阐释为全球教育规范趋同与人文主义理想退潮的典型[[Champ|场域]]。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 38–39)]]
 > - **单一场域双部门中的高端部门代表** 在[[One Field Two-Sectors Model|单一场域双部门模型]]中，以德威国际为代表的百年英国名校海外分校稳居制度化、高学费的“高端部门（Premium Sector）”，与边界模糊、缺乏认证的“非高端部门”形成鲜明分层。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 59–65)]]
+> - **“德威公学失真”与新殖民权力批评** 邦内尔指出，以德威国际为代表的卫星学院在媒体中获得不成比例的关注（取代了旧纪元的“日内瓦失真”），但实际占全球 [[Globalised English Medium of Instruction Schools|GEMIS]] 不足 1%；同时，德威在英国政府背书下进入缅甸仰光等弱势市场，凭借[[Symbolic Capital|符号资本]]压制本土学校并将利润回流英国母校，构成新殖民式财富再分配的争议案例。[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, pp. 126–127, 133–135)]]
 
 ---
 
@@ -104,3 +110,4 @@ updated: 2026-12-15
 > | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2)]] | 以 2018 年缅甸仰光星城德威学院为例，剖析英国精英私校分校在东南亚新市镇开发中的“锚定学校”功能（pp. 64–65）。 |
 > | [[Argument_Bunnell_2019_Emerald_Ch04\|Bunnell (2019, Ch. 4)]] | 披露 2017 年 142 万余英镑海外净收入及仅 8.3 万余英镑成本，揭示其反哺英国本土助学金与保护慈善免税地位的机制（pp. 107, 110–111）。 |
 > | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 记录德威公学 1996 年在泰国普吉岛率先开启英国精英私校海外商业复制的早期历史（p. 352）。 |
+> | [[Argument_Bunnell_2019_Emerald_Ch05\|Bunnell (2019, Ch. 5)]] | 提出“德威公学失真”概念指出其占全场不足 1%，并结合仰光分校批判其新殖民财富回流与对本土学校的挤压（pp. 126–127, 133–135）。 |

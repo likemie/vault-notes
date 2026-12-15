@@ -13,7 +13,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 38
+fact_related_count: 39
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -66,6 +66,7 @@ related_facts:
   - "[[Office of Science and Technology Policy]]"
   - "[[NSF I-Corps]]"
   - "[[SBIR and STTR Programs]]"
+  - "[[Inspired Group]]"
   - "[[NSF X-Labs]]"
   - "[[DARPA]]"
   - "[[National Semiconductor Technology Center]]"
@@ -76,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-12-08
 > - **跨部门咨询委员会与产业顾问团** 由高科技跨国企业高管（涵盖 [[Academic Engagement Team|AET]] 领袖）、顶尖[[Grandes Ecoles|大学校]]长与地方经济发展官员组成，定期评估技术路线图与转化实效。
 
 > [!pathways] 业务运行机制
-> - **“用驱动”阶段性资助模型（Use-Inspired Phased Funding）** 突破传统 NSF 单一课题组自由申报模式，推行“概念验证 $\to$ 团队组建 $\to$ 大额[[Scaling Up|规模化]]落地”的阶段性里程碑资助（Milestone-based Funding）。
+> - **“用驱动”阶段性资助模型（Use-[[Inspired Group|Inspired]] Phased Funding）** 突破传统 NSF 单一课题组自由申报模式，推行“概念验证 $\to$ 团队组建 $\to$ 大额[[Scaling Up|规模化]]落地”的阶段性里程碑资助（Milestone-based Funding）。
 > - **公私联合出资与风险共担杠杆** 要求参与企业和地方政府提供可观的对等配比资金（[[Matching]] Funds），以资本承诺检验商业转化前景。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, p. 233)]]
 > - **破格立项与非共识评审保护** 引入“金券（Golden Tickets）”制度，允许单个评审在缺乏群体共识时对颠覆性、高风险提案行使保全立项权，打破传统同行评议的折衷平庸偏好。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 28)]]
 > - **全链条创业与人才培育支架** 将技术研发与商业[[General Education|通识教育]]紧密绑定，系统性培养兼具工程科研实力与创业精神的复合型发明家队伍。

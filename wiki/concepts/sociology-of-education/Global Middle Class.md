@@ -87,6 +87,7 @@ updated: 2026-12-15
 
 > [!warning|limits] 研究缺口与概念边界
 > - **概念[[Operationalization|操作化]]尚不充分** 尽管相关经验报告（如 Ball & Nikita, 2014; Maxwell & Yemini, 2018）已记录该群体的兴起，但学界对其内部边界、跨文化认同与真实动机仍缺乏充分的理论化与实证考察。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 9, 48)]]
+> - **全球城市中心主义与后殖民历史盲区** 早期全球中产阶级理论以纽约、伦敦、巴黎和东京等全球城市中的跨国企业流动高管为原型（Ball, 2010; Ball & Nikita, 2014），忽略了殖民主义与新帝国主义等级关系。在澳大利亚和巴西等后殖民半边缘社会，国际化与双语课程的主要消费者往往是缺乏跨国流动史的本地白人中产阶级，而非真正跨国流动的专业移民家庭。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
 
 ---
 
@@ -106,3 +107,4 @@ updated: 2026-12-15
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析全球中产阶级如何通过 GEMIS 追求社会区分与资本积累，细分其“全球服务阶层”构成并追踪其在中国二线城市与跨国中介剥削中的活动（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]–[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5]]）。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 比较澳大利亚与巴西中产阶级教育策略，质疑全球中产阶级概念的统一性，指出国际化课程主要服务于本地中产阶级的社会区隔。

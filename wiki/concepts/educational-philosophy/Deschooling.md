@@ -8,7 +8,7 @@ aliases:
 summary: "20世纪下半叶兴起的激进教育批判思潮，主张废除制度化学校的垄断地位，倡导以学习网络与生活化非正式社群替代强制性学校规训"
 type: concept
 domain: "educational-philosophy"
-related_count: 26
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Verschulung]]"
   - "[[Alienation]]"
+  - "[[Homeschooling]]"
   - "[[Bureaucracy]]"
   - "[[Deprofessionalisation]]"
   - "[[Conscientization]]"
@@ -49,19 +50,20 @@ related_instruments: []
 related_persons:
   - "[[Paulo Freire]]"
   - "[[John Hattie]]"
-related_facts: []
+related_facts:
+  - "[[Inspired Group]]"
 related_arguments:
   - "[[Argument_Golovchin_2019_ESC]]"
 confidence: medium
 status: draft
 created: '2026-10-16'
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] Deschooling
-> **去[[Verschulung|学校化]]思潮（Deschooling / Unschooling）** 是20世纪60至70年代在西方激进教育哲学与[[Critical Theory|批判理论]]中兴起的反制度化教育思潮。该思潮主张打破国家与制度化现代学校对教育的特权垄断，认为强制性学校体制[[Alienation|异化]]了学习天性、制造了等级依附并沦为资本主义工厂式生产的规训工具；倡导以自由互助的学习网络（learning webs）、家庭教育（homeschooling）与扎根生活实践的自主社群替代由传统学科大纲和专职教师主导的官僚化班级授课体制。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 230–232)]]
+> **去[[Verschulung|学校化]]思潮（Deschooling / Unschooling）** 是20世纪60至70年代在西方激进教育哲学与[[Critical Theory|批判理论]]中兴起的反制度化教育思潮。该思潮主张打破国家与制度化现代学校对教育的特权垄断，认为强制性学校体制[[Alienation|异化]]了学习天性、制造了等级依附并沦为资本主义工厂式生产的规训工具；倡导以自由互助的学习网络（learning webs）、家庭教育（[[Homeschooling|homeschooling]]）与扎根生活实践的自主社群替代由传统学科大纲和专职教师主导的官僚化班级授课体制。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 230–232)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向对“学校（Schooling）”与“教育/学习（Education / Learning）”的本质解绑，反对将人的心智成长窄化为[[Bureaucracy|科层制]]机构内的文凭追逐。
@@ -71,7 +73,7 @@ updated: 2026-12-07
 > [!citation-card] 思想核心表述
 > 这一更为激进的去学校化理论倡导儿童完全脱离学校进行教育。在该趋势的框架内，奥地利理论哲学家伊凡·伊里奇（Ivan Illich）提出了‘将社会从学校的垄断中解放出来’的命题。受伊里奇思想的启发，美国教育学者约翰·霍尔特（John Holt）提出现代学校中学生学业失败的主要原因是学校体制本身，因为学校旨在培养‘生产者而非思考者’。在他看来，儿童的素质在教育机构围墙之外的‘自然条件’中才能得到最佳发展（‘最好的学习场所是在生活的深处’）。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 231–232)]]
 >
-> *"French teachers-innovators probably did not even suspect that their rather cautious ideas would be later developed in a more radical theory of unschooling – education of children in complete separation from school. Within the framework of this trend, the Austrian theoretical philosopher I. Illich developed the thesis about 'the liberation of society from the monopoly of the school'. Inspired by the ideas of Illich, American teacher J. Holt put forward a theory that the main cause of academic failure in the modern school is the school system itself, because it is interested in the formation of a 'producer rather than a thinker'."*
+> *"French teachers-innovators probably did not even suspect that their rather cautious ideas would be later developed in a more radical theory of unschooling – education of children in complete separation from school. Within the framework of this trend, the Austrian theoretical philosopher I. Illich developed the thesis about 'the liberation of society from the monopoly of the school'. [[Inspired Group|Inspired]] by the ideas of Illich, American teacher J. Holt put forward a theory that the main cause of academic failure in the modern school is the school system itself, because it is interested in the formation of a 'producer rather than a thinker'."*
 
 > [!boundary]- 概念边界
 > - **不等于 提出问题式教育** — [[Paulo Freire|保罗·弗莱雷]]（Paulo Freire）主张在师生对话与[[Conscientization|批判意识觉醒]]中改造教育，仍保留解放性课堂共同体的组织形式；而去学校化（如伊里奇与霍尔特）则更激进地要求解散学校实体机构本身。

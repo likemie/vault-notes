@@ -6,6 +6,7 @@ extracted_to:
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
 processed_date: 2026-12-14
 ---
 

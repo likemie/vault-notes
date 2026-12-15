@@ -8,7 +8,7 @@ aliases:
 summary: "由国家或公共权力自上而下设定明确战略目标、聚焦国家安全与重大关键技术突破的研发组织范式，强调战略需求牵引、资源垂直集中动员与确定性交付，与自由探索型研究及应用启发型研究构成现代科研生态的三大分化轨道。"
 type: concept
 domain: "science-policy"
-related_count: 46
+related_count: 47
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Innovation Desert]]"
   - "[[Market Failure]]"
+  - "[[Academisation]]"
   - "[[Variable]]"
   - "[[Basic-Applied Research Dichotomy]]"
   - "[[Big Science]]"
@@ -72,7 +73,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-11-15
+updated: 2026-12-15
 ---
 
 ---
@@ -184,7 +185,7 @@ updated: 2026-11-15
 > > - **[[Argument_Fan_2026_BCAS|樊春良 (2026)]]** 指出，任务导向虽能短期换取技术能力，但若以牺牲好奇心驱动的探索为代价，终将损害科学体系源头创新的长远根基。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1063–1064)]]
 
 > [!critique] 外部批评
-> - **去学术化与官僚干预风险** 批评者指出，2025 年起极端的任务导向往往伴随行政审计与政治指令，使科研人员退化为纯粹的合同执行人，严重侵蚀科学思想的批判性与自由度。
+> - **去[[Academisation|学术化]]与官僚干预风险** 批评者指出，2025 年起极端的任务导向往往伴随行政审计与政治指令，使科研人员退化为纯粹的合同执行人，严重侵蚀科学思想的批判性与自由度。
 
 > [!warning] 适用局限
 > 任务导向型研究仅适用于技术发展路径相对明确、瓶颈问题清晰且需要大规模资源集成的工程化突破，不适用于尚处于科学机理盲区的前[[Paradigm|范式]]原始探索。

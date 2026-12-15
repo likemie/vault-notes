@@ -10,10 +10,10 @@ title: "Argument_Bunnell_2019_Emerald_Ch04"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch04"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch04"
 argument_kind: "book-chapter"
-argument_related_count: 46
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: "International Schooling and Education in the ‘New Era’: Emerging Issues"
 publication_place: "Bingley"
 publisher: "Emerald Publishing"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[School Vouchers]]"
   - "[[Brain Drain]]"
   - "[[Global Competence]]"
+  - "[[Middling Actors]]"
   - "[[PISA Global Competence]]"
   - "[[International Branch Campus]]"
   - "[[Study Abroad]]"
@@ -49,6 +50,7 @@ related_concepts:
   - "[[Educational Neuroscience]]"
   - "[[International Baccalaureate]]"
   - "[[Global Education]]"
+  - "[[Professional Learning Community]]"
   - "[[International Education]]"
   - "[[Neoliberalism]]"
   - "[[Variable]]"
@@ -74,12 +76,14 @@ related_facts:
   - "[[GEMS Education]]"
   - "[[Nord Anglia Education]]"
   - "[[Cognita]]"
+  - "[[BE Education]]"
   - "[[Dulwich College International]]"
+  - "[[International Schools Partnership]]"
+  - "[[Inspired Group]]"
   - "[[ASEAN]]"
   - "[[EU]]"
   - "[[Grammar School]]"
   - "[[Clarendon Schools]]"
-  - "[[Chinese Academy of Sciences]]"
 status: draft
 created: 2026-12-15
 updated: 2026-12-15
@@ -96,7 +100,7 @@ updated: 2026-12-15
 > [!concept-lens] 阅读透镜
 > - **对象** 新纪元 GEMIS 供给侧的私募股权并购、主权财富基金介入、商业中介网络、东道国吸引政策、英国卫星学院出口及国际测评外部推力。（pp. 95–113）
 > - **张力** 一方面是 20%–40% 的高利润率、政府招商激励与品牌复制带来的迅猛供给扩张，另一方面是三至四年短期资本套利、监管冻结学费导致的上市受挫、市场饱和风险以及威权主权资本介入引发的后伦理治理争议。（pp. 97, 101–104, 108）
-> - **贡献** 打破国际学校研究偏重需求与课程的传统，系统绘制三大营利巨头（[[GEMS Education|环球教育管理系统]]，Global Educational Management Systems, GEMS；[[Nord Anglia Education|诺德安达教育]]；[[Cognita]]）的资本图谱，提出超国家学校教育与中间行动者（Middling Actors）概念，并揭示 PISA 测评向全球胜任力转向对国际学校供给的催化作用。（pp. 100–113）
+> - **贡献** 打破国际学校研究偏重需求与课程的传统，系统绘制三大营利巨头（[[GEMS Education|环球教育管理系统]]，Global Educational Management Systems, GEMS；[[Nord Anglia Education|诺德安达教育]]；[[Cognita]]）的资本图谱，提出超国家学校教育与[[Middling Actors|中间行动者]]（Middling Actors）概念，并揭示 PISA 测评向全球胜任力转向对国际学校供给的催化作用。（pp. 100–113）
 
 ---
 
@@ -108,7 +112,7 @@ updated: 2026-12-15
 > | **供给侧金融化与[[Private Equity\|私募股权]]周期** | Machin (2017); EduReach; Custer (2016) | 解释 2006–2008 年金融危机后资本如何因预收学费正向现金流、高利润率与抗衰退叙事而打破准入壁垒并建立三至四年短期退出模式。（pp. 96–97, 103–104） |
 > | **[[Plus-National Schooling and Education\|超国家学校教育]]与后伦理框架** | [[Tristan Bunnell\|特里斯坦·邦内尔]]（Tristan Bunnell） | 剖析巴林、新加坡等国[[Sovereign Wealth Funds\|主权财富基金]]参股或竞购跨国学校集团如何使一国发展政策直接介入他国教育供给，并引发人权与言论自由层面的后伦理（Post-ethical）张力。（pp. 102–103） |
 > | **制度化理论与制度性首要任务** | 制度化理论视角；Phillips (2017) | 将英国精英私校海外[[Satellite College\|卫星学院]]界定为慈善地位保护者（Charity-Status Protectors），揭示收益回流资助本土助学金的制度生存逻辑与社会学中间行动者盲区。（pp. 111–112） |
-> | **替代性供应链（Alternative Supply Chain）** | Bunnell (2014) | 说明以必益教育（British Education Ltd., BE Education）及本土企业家为代表的中介力量如何绕开传统区域国际学校协会直接促成海外建校。（p. 105） |
+> | **替代性供应链（Alternative Supply Chain）** | Bunnell (2014) | 说明以[[BE Education\|必益教育]]（British Education Ltd., BE Education）及本土企业家为代表的中介力量如何绕开传统区域国际学校协会直接促成海外建校。（p. 105） |
 > | **地理性[[Human Capital Theory\|人力资本]]外流与人才循环** | 政策经济学分析；Pells (2018) | 重构[[Brain Drain\|人才流失]]话语，阐明越南、中国等国如何借引入 GEMIS 推动人才循环与海归回流。（pp. 99, 106–107） |
 
 > [!warrant]- 理论如何支撑论证
@@ -181,7 +185,7 @@ updated: 2026-12-15
 > | **[[GEMS Education\|GEMS 教育]]** | 13 国 78 校，113,345 名学生（同比增 11%） | 黑石集团（Blackstone）、Fajr Capital 与巴林穆塔拉卡特控股公司（Bahrain Mumtalakat Holding Company, BMHC）；2017 年营业利润近 10 亿美元，2018 年搁置伦敦首次公开募股（Initial Public Offering, IPO） | 高估值扩张在地方学费冻结监管下暴露财务脆弱性（pp. 100–101） |
 > | **[[Nord Anglia Education\|诺德安达教育]]** | 25 国 55 校；2018 年在都柏林开设爱尔兰最贵学校 | 2017 年 4 月加拿大养老金计划投资委员会（Canada Pension Plan Investment Board, CPPIB）与霸菱亚洲主导的 Bach Finance 财团以 43 亿美元收购；计划 2020 年总部迁回伦敦 | 借助后脱欧外迁预期拓展欧洲新市场并保持资本市场融资便利（p. 101） |
 > | **[[Cognita]]** | 8 国 68 校 | 2018 年拍卖估值 28 亿英镑，2018 年 8 月由瑞士私募 Jacobs Holdings 以 20 亿英镑收购 | 分散市场向大型财团兼并整合，瑞士私募股权占主导（p. 102） |
-> | **国际学校合作伙伴（ISP）** | 8 国 28 校，22,000 名学生；2017 年资产 2.21 亿英镑（+40%） | 2015 年成立，获瑞士 Partners Group 支持；2018 年 8 月洽购越南加拿大国际学校（1.5 亿美元） | 三大巨头之外的新兴私募背景运营商迅速崛起（p. 102） |
+> | **国际学校合作伙伴（[[International Schools Partnership\|ISP]]）** | 8 国 28 校，22,000 名学生；2017 年资产 2.21 亿英镑（+40%） | 2015 年成立，获瑞士 Partners Group 支持；2018 年 8 月洽购越南加拿大国际学校（1.5 亿美元） | 三大巨头之外的新兴私募背景运营商迅速崛起（p. 102） |
 > | **ADvTECH 集团** | 非洲多国运营 | 南非上市公司 | 非洲本土上市教育集团开启区域扩张（p. 102） |
 
 > [!case] GEMS 教育的股权演变、海湾盈利基础与伦敦 IPO 搁置
@@ -191,10 +195,10 @@ updated: 2026-12-15
 
 > [!case] [[Nord Anglia Education|诺德安达]]与 [[Cognita]] 的并购重整（pp. 101–102）
 > - **诺德安达回流伦敦与都柏林新校** 原 1972 年创立于伦敦、2012 年总部迁至香港的诺德安达计划在 2020 年前迁回伦敦以利资本市场上市。2017 年 4 月由 CPPIB 与霸菱亚洲私募股权基金主导的 Bach Finance 财团同意以 43 亿美元收购诺德安达（Smith, 2017b）。2018 年该集团在都柏林微软前总部开设爱尔兰学费最昂贵的学校，提供[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）三大项目，由软件企业家 Barry O'Callaghan 的 Rise [[Global Education]] 支持，旨在承接英国脱欧后从伦敦外迁的跨国企业家庭。（p. 101）
-> - **Cognita 拍卖与瑞士资本** 2004 年创立的英国 Cognita 于 2018 年拍卖估值达 28 亿英镑，据称诺德安达投资方与 GEMS 均有竞购意向；最终于 2018 年 8 月由财富源于咖啡与可可制造业的瑞士私募股权机构 Jacobs Holdings 以 20 亿英镑购得。（p. 102）
+> - **Cognita 拍卖与瑞士资本及新兴集团** 2004 年创立的英国 Cognita 于 2018 年拍卖估值达 28 亿英镑，据称诺德安达投资方与 GEMS 均有竞购意向；最终于 2018 年 8 月由财富源于咖啡与可可制造业的瑞士私募股权机构 Jacobs Holdings 以 20 亿英镑购得。此外，三大巨头之外的新兴私募驱动集团亦迅速扩张，例如 2015 年在伦敦设立、获瑞士 Partners Group Holding [[Professional Learning Community|PLC]] 支持的 [[International Schools Partnership|国际学校伙伴集团]]（International Schools Partnership Ltd., ISP）至 2018 年已在 8 国运营 28 所学校（22,000 名学生，2017 年资产达 2.21 亿英镑且年增 40%），并于 2018 年 8 月洽谈以 1.5 亿美元收购越南加拿大国际学校。（p. 102）
 
 > [!evidence-grid] 三至四年短周期私募股权退出实证（pp. 103–104）
-> - **Inspired Group 与 ISE（4 年周期）** 2012 年成立、获 Oakley Capital Investments 支持的伦敦 Inspired Group（2018 年运营 26 校、2.6 万生）于 2016 年收购比利时滑铁卢圣约翰国际学校，旗下亦涵盖欧洲国际学校集团（International School of Europe, ISE，含 1958 年起由同一家族持有的米兰国际学校、肯尼亚 Brookhouse 与巴林英国学校）；其中 ISE 于 2012 年被 HIG 收购，四年后转手，呈现典型的四年投资周期。（p. 103）
+> - **[[Inspired Group]] 与 ISE（4 年周期）** 2012 年成立、获 Oakley Capital Investments 支持的伦敦 Inspired Group（2018 年运营 26 校、2.6 万生）于 2016 年收购比利时滑铁卢圣约翰国际学校，旗下亦涵盖欧洲国际学校集团（International School of Europe, ISE，含 1958 年起由同一家族持有的米兰国际学校、肯尼亚 Brookhouse 与巴林英国学校）；其中 ISE 于 2012 年被 HIG 收购，四年后转手，呈现典型的四年投资周期。（p. 103）
 > - **GFH（3.5 年回报 33%）** 巴林私募基金 GFH 于 2014 年 10 月入股迪拜费城私立学校（2006 年创立的 K-12 美式新英格兰学校与学院协会（New England Association of Schools and Colleges, NEASC）认证学校，当时 1,200 名学生），2018 年 3 月学校规模扩至 1,500 人时将 70% 股权售予持有其余 30% 的商人，在油价波动背景下仍于 3.5 年内录得 33% 回报（GFH 2016 年净利润达 2.17 亿美元）。
 > - **NACE 集团（3 年增值 2.5 亿欧元）** 2014 年西班牙 Magnum Capital 以约 1 亿欧元收购主要位于西、法、印的 21 所学校集团 NACE（1.1 万名学生），2017 年即以约 3.5 亿欧元转售予资产达 180 亿美元的美国普罗维登斯股权合伙公司（Providence Equity Partners），三年间实现 2.5 亿欧元利润。（p. 104）
 
@@ -207,8 +211,8 @@ updated: 2026-12-15
 > - **主权财富基金扩充建校资本（蓝方：供给扩容）** 巴林政府主权基金 BMHC（2006 年成立，依托油气盈余资金，2018 年在 13 国持有 60 家企业共 110 亿美元资产）于 2014 年收购 GEMS 教育 约 9% 股权，此后 GEMS 投入逾 10 亿美元新建学校；2018 年新加坡淡马锡控股（Temasek Holdings，资产 2,000 亿美元）与新加坡政府投资公司（Government of Singapore Investment Company, GIC，资产 3,600 亿美元）联手竞购 [[Cognita]]，展现出逾半万亿美元主权资本进入[[International Education|国际教育]]资产的趋势。[[Tristan Bunnell|邦内尔]]将一国发展政策（甚至在无意间）直接参与他国教育发展的现象称为[[Plus-National Schooling and Education|超国家学校教育]]。（pp. 102–103）
 > - **威权资本背景引发后伦理争议（红方：价值背离）** 巴林持续恶化的人权记录（McVeigh, 2018）与新加坡面临的放松言论及集会自由限制压力（Ungku, 2017），与传统国际学校的人文理想和伦理价值难以兼容，使该领域步入亟待批判审视的后伦理（Post-ethical）阶段。（p. 103）
 
-> [!case] 商业中介开辟替代性供应链（必益教育与本土企业家）
-> - **必益教育（BE Education）** 2003 年由伊顿公学校友 William Venbergen 创立，自称中国领先国际教育服务商，曾酝酿以 3 亿英镑估值赴伦敦上市（Bow, 2017）；2016 年协助威雅公学落地常州并计划在华开设至少 6 所品牌校及 2 所牛津国际学院背景学校，同时充当通往英国顶级私校的升学咨询桥梁。
+> [!case] 商业中介开辟替代性供应链（[[BE Education|必益教育]]与本土企业家）
+> - **[[BE Education|必益教育]]（British Education Ltd.）** 2003 年由伊顿公学校友 William Venbergen 创立，自称中国领先国际教育服务商，曾酝酿以 3 亿英镑估值赴伦敦上市（Bow, 2017）；2016 年协助威雅公学落地常州并计划在华开设至少 6 所品牌校及 2 所牛津国际学院背景学校，同时充当通往英国顶级私校的升学咨询桥梁。
 > - **本土家长兼投资者** 家长兼投资者吕建军在儿子就读苏格兰 Merchiston Castle 后，协助该校在深圳开设男女合校寄宿分校（Denholm, 2017）。此类中介力量巩固了绕开传统区域国际学校协会的替代性供应链（Bunnell, 2014, pp. 13–14），进一步消解了市场准入壁垒。（p. 105）
 
 ---
@@ -246,12 +250,12 @@ updated: 2026-12-15
 > [!stat-cards] 2013–2019 年英国精英私校海外卫星学院出口规模
 > - **£50M / £1B** 2012 年伦敦奥运会后英国政府启动投入约 5,000 万英镑的 [[GREAT Britain Campaign|非凡英国倡议]]（预计产出 2.5 亿英镑，首批瞄准中印等九国）；2013 年数据显示英国海外学校已为英国经济贡献近 10 亿英镑（其中海外分校约 3,000 万英镑，Harper, 2013）。
 > - **29 → 47–57 → 70–80** 根据 ISC 普查，英国精英私校海外分校从 2013 年 29 所、2014 年 39 所增至 2018 年至少 47 所（另有报道达 57 所，Turner, 2018），四年规模翻倍、服务 32,000 名学生（其中 19 所位于中国），预计 2019 年增至 70 至 80 所（Santry, 2018）（p. 109）。
-> - **£500M** 2018 年 2 月英国首相特蕾莎·梅访华签署 5 亿英镑贸易协议期间（Watts, 2018），瑞盖特[[Grammar School|文法学校]]（联合国家开发银行背景的开元教育基金拟在南京等地建五校，Woolcock, 2018）与威雅公学同步宣布在华扩张，凸显后脱欧时期英国将教育置于出口创收前沿（p. 112）。
+> - **£500M** 2018 年 2 月英国首相特蕾莎·梅访华签署 5 亿英镑贸易协议期间（Watts, 2018），瑞盖特文法学校（联合国家开发银行背景的开元教育基金拟在南京等地建五校，Woolcock, 2018）与威雅公学同步宣布在华扩张，凸显后脱欧时期英国将教育置于出口创收前沿（p. 112）。
 
 > [!quad-grid] 英国及多国精英私校海外[[Satellite College|卫星学院]]的区域布局（pp. 109–111）
 > - **中东与非洲布局** 2013 年 Repton 联合 Evolvence Knowledge Investments 开设阿布扎比校与迪拜 Foremarke 校；莫尔文公学（Malvern College）2016 年在开罗开设迄今唯一非洲分校。
 > - **东南亚与东亚扩张** 马来西亚马尔伯勒学院（2012 年 350 人、2013 年 600 人、规划 2018 年达 1,350 人）；德威公学 2017 年在仰光增设星城校区；Christ College Brecon 筹建马来西亚赛城亨利八世学院；NLCS 从济州拓展至新加坡；惠灵顿公学海外已设五校并筹建泰国分校；俄、越、日三国尚无英国分校。
-> - **中国二线城市集群** 温布尔登国王学院 2018 年 9 月开办无锡太湖新城校（计划设三校，报道称将使伦敦本土助学金名额翻倍，Roberts, 2015）；Lucton School（2018 年上海浦东）、Uppingham School（2019 年重庆）、Hurtwood House（2014 年起四校）、莫尔文公学（2019 年在华第三校，成都校区学费达当地居民年均收入五倍，Ge, 2017）、威雅公学（2019 年珠海第二校，规划五校）、瑞盖特文法学校（2020 年南京首校，规划五校）及 Myddleton、Sedbergh、St Bees（深圳）、Adcote（上海）、Durham（天津）深入[[Global Middle Class|全球中产阶级]]集聚的二线城市。
+> - **中国二线城市集群** 温布尔登国王学院 2018 年 9 月开办无锡太湖新城校（计划设三校，报道称将使伦敦本土助学金名额翻倍，Roberts, 2015）；Lucton School（2018 年上海浦东）、Uppingham School（2019 年重庆）、Hurtwood House（2014 年起四校）、莫尔文公学（2019 年在华第三校，成都校区学费达当地居民年均收入五倍，Ge, 2017）、威雅公学（2019 年珠海第二校，规划五校）、瑞盖特[[Grammar School|文法学校]]（2020 年南京首校，规划五校）及 Myddleton、Sedbergh、St Bees（深圳）、Adcote（上海）、Durham（天津）深入[[Global Middle Class|全球中产阶级]]集聚的二线城市。
 > - **非英格兰与欧美澳参与者** King's College St Michaels 逆向布局法兰克福；加拿大 Branksome Hall（济州）、纽约 Dwight School（迪拜、首尔）、墨尔本 Haileybury（北京附近）与苏格兰三校（Merchiston Castle、Mary Erskine 与 Stewart's Melville 落子深圳）亦加入竞争。
 
 > [!sub-claim] 2. 海外分校本质上是母校的免税护身符，却被社会学研究长期忽略
@@ -261,7 +265,7 @@ updated: 2026-12-15
 
 > [!factors] 严肃学术研究长期缺席的两大结构原因（pp. 111–112）
 > - **研究视野局限于本土名校** 尽管英国文化协会（British Council, 2015）与校长会议杂志 *Insights*（2016）已有行业报道，精英教育学术研究惯常聚焦母国本土名校（研究北伦敦哈罗公学，而非北曼谷哈罗公学）。
-> - **社会学探究的两极化偏好** 教育社会学倾向于向英格兰[[Clarendon Schools|克拉伦登委员会学校]]或薄弱学校两极集中，使游走于跨国商业空间的海外卫星学院沦为被忽视的中间行动者（Middling Actors）。
+> - **社会学探究的两极化偏好** 教育社会学倾向于向英格兰[[Clarendon Schools|克拉伦登委员会学校]]或薄弱学校两极集中，使游走于跨国商业空间的海外卫星学院沦为被忽视的[[Middling Actors|中间行动者]]（Middling Actors）。
 
 ---
 
@@ -294,7 +298,7 @@ updated: 2026-12-15
 > *Schools generate positive cash-flow because they collect fees in advance and are often profitable within three years of operation. Profit margins vary depending on the size of school but a good, 1800-pupil, K-12 school should generate profit margins of between 20 to 40%.*
 
 > [!citation-card] 英国海外[[Satellite College|卫星学院]]的“慈善地位保护”功能与社会学盲区
-> 基于制度化理论，我们可以将其识别为“制度性首要任务”，也就是说，作为机构，它们可以较为直白地被描述为“慈善地位保护者”……教育社会学研究往往偏向两个极端，即专注研究英格兰[[Clarendon Schools|克拉伦登委员会学校]]，或研究“薄弱学校”。海外“卫星学院”群体在社会学空间中或许可以被视为“中间行动者”。（pp. 111–112）
+> 基于制度化理论，我们可以将其识别为“制度性首要任务”，也就是说，作为机构，它们可以较为直白地被描述为“慈善地位保护者”……教育社会学研究往往偏向两个极端，即专注研究英格兰[[Clarendon Schools|克拉伦登委员会学校]]，或研究“薄弱学校”。海外“卫星学院”群体在社会学空间中或许可以被视为“[[Middling Actors|中间行动者]]”。（pp. 111–112）
 >
 > *Using institutionalisation theory, we can identify this as the ‘Institutional Primary Task’, that is, as institutions they can be described, rather crudely, as ‘charity-status protectors’ ... sociological inquiry tends to gravitate towards the extremes, that is, the studying of Clarendon Commission Schools (in England), or the study of ‘failing’ schools. The body of overseas ‘satellite colleges’ might be deemed to be ‘middling actors’ within the sociological space.*
 

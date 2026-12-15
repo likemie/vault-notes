@@ -6,7 +6,7 @@ aliases:
 summary: "以国家地缘竞争、产业全面复兴与绝对安全优势为导向，强调快速获取、工程部署与行政审计关键技术能力的新型科技治理形态，标志着国家与科学共同体关系由认知中心向能力中心的结构性转移。"
 type: concept
 domain: "science-policy"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,14 +25,15 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Research Security]]"
   - "[[Research Universities]]"
-  - "[[Pride in Learning]]"
   - "[[Diversity, Equity, and Inclusion]]"
   - "[[Original Innovation Capability]]"
   - "[[National Innovation System]]"
   - "[[Use-Inspired Basic Research]]"
+  - "[[Mimesis]]"
   - "[[Variable]]"
   - "[[Modern Industrial Policy]]"
 related_theories:
+  - "[[Institutional Logics]]"
   - "[[Social Contract of Science]]"
   - "[[Pasteur's Quadrant]]"
 related_facts:
@@ -50,7 +51,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -59,7 +60,7 @@ updated: 2026-11-11
 > 技术型社会契约（Technology-Oriented Social Contract）指国家与科研技术系统之间形成的一种以国家地缘竞争、产业全面复兴与绝对安全优势为首要诉求的新型制度性关系形态。其核心特征在于彻底打破以科学[[Knowledge Production|知识生产]]为基础的[[Cognitive Authority|认知权威]]作为资助合法性起点的传统假定，转向以关键战略技术能力的快速获取、工程化部署与行政可验证性为导向；国家科技治理逻辑由此展现出从以科学为中心的认知契约向以能力为中心的技术契约的根本性结构漂移。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1063)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 表征 2025 年以来大国科技治理中成型的一种替代性制度逻辑，科学活动由战后被奉为核心的国家认知中心，降级为服务于特定技术能力获取的从属组件。
+> - **含义** 表征 2025 年以来大国科技治理中成型的一种替代性[[Institutional Logics|制度逻辑]]，科学活动由战后被奉为核心的国家认知中心，降级为服务于特定技术能力获取的从属组件。
 > - **用途** 用于解释为何战后由《科学——无止境的边疆》确立的基础研究自明价值与学术免检资助遭遇全面退潮，以及行政当局为何倾向于绕开大学同行评议，直接依托跨部门总统行动与[[Public-Private Partnership|公私伙伴关系]]组织科研。
 > - **边界** 不等于彻底取消科学探索活动，是系统重塑了科学的合法性尺度与资源配置权柄；不同于二战时期的战时[[Big Science|大科学]]任务动员，后者高度尊重科学家的专业方案设计权，而技术型社会契约则强化行政目标与外部政治结果的可控性。
 
@@ -86,7 +87,7 @@ updated: 2026-11-11
 ---
 
 > [!feature] 技术型社会契约的四维治理要素 [[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1062–1063)]]
-> - **国家利益直接绑定关键技术** 科技政策不再以知识发现为[[Pride in Learning|自豪]]，是将赢得人工智能、量子科技和先进制程半导体竞赛确立为国家利益核心叙事，探索未知功能被系统性边际化。
+> - **国家利益直接绑定关键技术** 科技政策不再以知识发现为自豪，是将赢得人工智能、量子科技和先进制程半导体竞赛确立为国家利益核心叙事，探索未知功能被系统性边际化。
 > - **新型行政资源动员链条** 确立总统定向、联邦统筹、部门执行与公私伙伴协同的配置[[Paradigm|范式]]，依托战略工程与采购网络，国家实验室与企业成为技术攻坚主体，大学战略轴心地位显著边缘化。
 > - **惩罚性预算调整与行政扣留** 动用扣留拨款（impoundment）等行政裁量权，全面冻结或削减气候变化、公共卫生、成瘾医学、人类免疫缺陷病毒与获得性免疫缺陷综合征（HIV/AIDS）以及[[Diversity, Equity, and Inclusion|多元、平等与包容]]（DEI）领域的科研经费。
 > - **受限自治与程序审计替代** 颁布《[[Restoring Gold Standard Science Executive Order|恢复黄金标准的科学]]》行政令，以数据透明和方法复现为手段，将学术研究置于外部行政审计与程序合规控制之下，科学自治演变为高度安全化、政治化的受限自治。
@@ -164,7 +165,7 @@ updated: 2026-11-11
 > - **预算扣留对宪制权力平衡的践踏** 动用扣留拨款（impoundment）强行冻结国会法定拨款，打破了三权分立下立法机关对科研预算的法定分配权，使科技政策沦为行政独裁的政治筹码。
 
 > [!warning] 适用局限
-> 技术型社会契约是特定大国在极端地缘竞争焦虑与国内政治极化交织下产生的特殊治理形态，有别于放之四海皆准的科技现代化普遍规律；其牺牲长期认知探索以换取即时能力的急功近利做法具有高度情境性，盲目模仿跟风将严重动摇后发国家原始创新的根本基石。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1064)]]
+> 技术型社会契约是特定大国在极端地缘竞争焦虑与国内政治极化交织下产生的特殊治理形态，有别于放之四海皆准的科技现代化普遍规律；其牺牲长期认知探索以换取即时能力的急功近利做法具有高度情境性，盲目[[Mimesis|模仿]]跟风将严重动摇后发国家原始创新的根本基石。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1064)]]
 
 ---
 

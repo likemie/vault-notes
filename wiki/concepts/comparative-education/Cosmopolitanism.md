@@ -197,6 +197,12 @@ updated: 2026-12-15
 > > - **全球取向公民立场（Matthews & Sidhu, 2005）** 鉴于抽象全球公民缺乏行动与情感动力，改提全球取向的公民（globally oriented citizens），主张对地球上其他人承担道德责任，以此制衡[[Globalism|市场全球主义]]的同质化与狭隘国家本位。
 > > - **后殖民与援助[[Analytical Stance|批判立场]]（Avoseh, 2001; Spring, 2004; Lee & Friedrich, 2011）** 批评世界主义常带男性中心、个人主义与精英倾向，诸如[[UNESCO|联合国教科文组织]]推行的[[Education for All|全民教育]]的西方典范二元设计、[[World Bank|世界银行]]借 [[EdInvest]] 等教育贷款推动受援国向新自由主义转型，令发展中国家被迫接受结构调整而强国体系反获巩固；在国内政策中，世界主义的非国家中心全球公民理念也常与民族主义公开对峙（如美国犹他州围绕[[International Baccalaureate|国际文凭]]公立学校补助的争议，Parker, 2008）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 > > - **生态正义与复数世界精神对话立场** 面对世界和平与生态危机，[[UNESCO|联合国教科文组织]] 2050 教育宣言与 2021 年报告将生态正义提升为全球教育共同目标；化用[[Georg Wilhelm Friedrich Hegel|黑格尔]]隐喻，国际文凭等项目可作为驮负世界精神的马背与儒家修齐治平等本土传统互动，同时世界精神具有复数可能，各国均可提出自身的世界关怀路径。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+>
+> > [!axis] 跨文化开放伦理 vs 阶层区隔的[[Cosmopolitan Cultural Capital|世界主义文化资本]]
+> > 围绕教育中的世界主义究竟体现跨文化互认与草根融合，还是沦为优势阶层维持文化纯洁性与社会排斥的工具展开争论。
+> >
+> > - **草根世界主义立场（Windle & Maire, 2019）** 以墨尔本工业区公立中学民主课程改革与巴西保罗·弗莱雷（Paulo Freire）在圣保罗推行的包容性公校实践为例，强调接纳原住民、黑人与劳工移民文化的草根与亚属世界主义（vernacular or subaltern cosmopolitanism）才具有真正的跨文化使用价值。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
+> > - **精英文化纯洁性立场** 澳大利亚 [[IB Diploma Programme|IB 文凭项目]]与巴西高收费双语私立学校将世界主义转化为排他性的[[Cosmopolitan Cultural Capital|世界主义文化资本]]，通过学费门槛与宗主国语言（法语、英语）筛选维持白人中产阶级的社会与种族隔离。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
 
 > [!warning|limits] 适用局限
 > 世界主义[[Construct|构念]]长于规范性伦理思辨与反思狭隘沙文主义，在缺乏可信制度防卫与公共认同支撑的情境下，难以单独解释大规模政治实体的治理维系与主权防卫动员。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 198–204)]]
@@ -228,3 +234,4 @@ updated: 2026-12-15
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 将世界主义纳入国际教育意识形态坐标架构，剖析其作为全球伦理制衡力量与西方援助霸权话语的双刃特性。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 结合生态正义转向与黑格尔世界精神隐喻，分析美国保守派对世界主义的抵制及国际教育与本土传统对话的可能。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 探讨世界主义作为文化资本促进社会流动与分层（Friedman, 2018），并区分科威特国际学校的务实与忠诚世界主义家长（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 76, 87]]）。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 对比澳巴两国教育中的草根世界主义与作为文化资本的精英世界主义，揭示国际化课程如何维系殖民以来的社会与种族区隔。

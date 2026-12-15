@@ -294,4 +294,5 @@ updated: 2026-12-09
 > - [[Argument_Streeck_Thelen_2005_OUP|Streeck and Thelen (2005)]] — 运用历史比较分析与跨国经验案例考据，打破间断均衡范式，系统建构现代资本主义政治经济体制中[[Theory of Gradual Institutional Change|渐进制度变迁]]的五类形态学。
 > - [[Argument_Anderson_2016_Verso|Anderson (2016)]] — 运用历史比较法横向对照多国经验，在第9章（[[Argument_Anderson_2016_Verso_Ch09|Ch. 09]]）与第10章（[[Argument_Anderson_2016_Verso_Ch10|Ch. 10]]）分别剖析后革命政权承接旧国家行政网络与殖民三大制度对国家心智的规制。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 结合学科史[[Documentary Analysis|文献分析]]、个人通信与口述档案，运用历史比较法考证《[[European Education|欧洲教育]]》四十年办刊历程与方法论范式转型（pp. 17–31）。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 运用历史比较法与纠缠史视角，追踪澳大利亚与巴西自殖民时期至当代的课程保守主义与中产阶级国际化教育策略。
 

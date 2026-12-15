@@ -1919,6 +1919,14 @@
     ]
   },
   {
+    "title": "Middling Actors",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Middling Actors.md",
+    "aliases": [
+      "中间行动者"
+    ]
+  },
+  {
     "title": "Migrant Education",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Migrant Education.md",
@@ -44915,6 +44923,16 @@
     "subtype": "organization"
   },
   {
+    "title": "BE Education",
+    "type": "fact",
+    "path": "wiki/facts/china/BE Education.md",
+    "aliases": [
+      "必益教育",
+      "British Education Ltd."
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Center for Research on Chinese-ASEAN Vocational Education",
     "type": "fact",
     "path": "wiki/facts/china/Center for Research on Chinese-ASEAN Vocational Education.md",
@@ -48983,6 +49001,16 @@
     "subtype": "organization"
   },
   {
+    "title": "Inspired Group",
+    "type": "fact",
+    "path": "wiki/facts/global/Inspired Group.md",
+    "aliases": [
+      "启发教育集团",
+      "Inspired"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "International Development Association",
     "type": "fact",
     "path": "wiki/facts/global/International Development Association.md",
@@ -49046,6 +49074,17 @@
     "aliases": [
       "国际学校协会",
       "ISA"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "International Schools Partnership",
+    "type": "fact",
+    "path": "wiki/facts/global/International Schools Partnership.md",
+    "aliases": [
+      "国际学校伙伴集团",
+      "ISP",
+      "International Schools Partnership Ltd."
     ],
     "subtype": "organization"
   },

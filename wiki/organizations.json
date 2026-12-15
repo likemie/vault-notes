@@ -423,6 +423,14 @@
         "BBS"
       ]
     },
+    "BE Education": {
+      "path": "wiki/facts/china/BE Education.md",
+      "names": [
+        "BE Education",
+        "必益教育",
+        "British Education Ltd."
+      ]
+    },
     "Behavioural Insights Team": {
       "path": "wiki/facts/uk/Behavioural Insights Team.md",
       "names": [
@@ -1835,6 +1843,14 @@
         "IIFH"
       ]
     },
+    "Inspired Group": {
+      "path": "wiki/facts/global/Inspired Group.md",
+      "names": [
+        "Inspired Group",
+        "启发教育集团",
+        "Inspired"
+      ]
+    },
     "Institute for Advanced Study": {
       "path": "wiki/facts/us/Institute for Advanced Study.md",
       "names": [
@@ -2029,6 +2045,15 @@
         "International Schools Examination Syndicate",
         "国际学校考试辛迪加",
         "ISES"
+      ]
+    },
+    "International Schools Partnership": {
+      "path": "wiki/facts/global/International Schools Partnership.md",
+      "names": [
+        "International Schools Partnership",
+        "国际学校伙伴集团",
+        "ISP",
+        "International Schools Partnership Ltd."
       ]
     },
     "International Society of the Learning Sciences": {

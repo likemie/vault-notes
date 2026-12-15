@@ -10,7 +10,7 @@ title: "Argument_Hall(Ed.)_2025_Springer"
 argument_key: "Argument_Hall(Ed.)_2025_Springer"
 argument_display_title: "University-Industry Collaboration: Innovation at the Interface"
 argument_kind: "book"
-argument_related_count: 95
+argument_related_count: 96
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -98,6 +98,7 @@ related_facts:
   - "[[Morrill Land-Grant Act of 1862]]"
   - "[[Smith Lever Act of 1914]]"
   - "[[University Industry Demonstration Partnership]]"
+  - "[[The Avenues World School]]"
   - "[[Bayh-Dole Act of 1980]]"
   - "[[Advanced Manufacturing Research Centre]]"
   - "[[TUFF]]"
@@ -132,7 +133,7 @@ sources:
 part_of:
 status: draft
 created: 2026-05-26
-updated: 2026-12-08
+updated: 2026-12-15
 year: 2025
 doi: ""
 citation_aliases:
@@ -194,7 +195,7 @@ citation_aliases:
 ---
 
 > [!abstract] 全书结构
-> 全书分为三层——基础（Foundations）、路径（Avenues）和机制（Mechanics）——对应从"为什么做"到"在哪些领域做"再到"怎么做"的逻辑递进。共 17 章。
+> 全书分为三层——基础（Foundations）、路径（[[The Avenues World School|Avenues]]）和机制（Mechanics）——对应从"为什么做"到"在哪些领域做"再到"怎么做"的逻辑递进。共 17 章。
 
 ### 三层架构
 

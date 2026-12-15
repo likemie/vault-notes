@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 31
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 41
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "c. 1966"
 died: ""
 lifespan: "c. 1966–至今"
@@ -37,6 +37,13 @@ related_concepts:
   - "[[Globalised English Medium of Instruction Schools]]"
   - "[[English as a Medium of Instruction]]"
   - "[[Champ]]"
+  - "[[International Branch Campus]]"
+  - "[[Plus-National Schooling and Education]]"
+  - "[[Satellite College]]"
+  - "[[Middling Actors]]"
+  - "[[Private Equity]]"
+  - "[[Global Equity Schooling]]"
+  - "[[School Choice]]"
   - "[[Teacher Beliefs]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Socioeconomic Status]]"
@@ -56,11 +63,14 @@ related_persons:
   - "[[Pierre Bourdieu]]"
 related_facts:
   - "[[Tea Party Movement]]"
+  - "[[Independent Schools Initiative]]"
 related_arguments:
   - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Zhang_2021_SFE]]"
   - "[[Argument_Peng_2023_TJE]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
   - "[[Argument_Wu_2022_SFE]]"
 confidence: high
 status: active
@@ -81,7 +91,7 @@ updated: 2026-12-15
 > - **2009 — *The International Baccalaureate in the United States and the emerging ‘culture war’*** 剖析美国本土传统主义者、未受益中产家长与地方保守派抵制公立学校引入 IB 的政治与文化动因。[[Argument_Zhang_2021_SFE|(Bunnell, 2009; 转引自张玉娴等, 2021)]]
 > - **2010 — *The International Baccalaureate and a framework for class consciousness: The potential outcomes of a ‘class-for-itself’*** 系统考察 IB 自 1999 年以来的品牌统一、学习者特征话语与数字社群改革如何搭建跨国精英阶级意识的生成框架，并推演和平议程、商业议程与第三条道路三种分化前景。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, pp. 351–362)]]
 > - **2010–2012 — 美国 IB 失衡扩张与《遭受攻击的全球教育》（*[[Global Education]] under Attack*）** 在 *The Educational Forum*（2010）与专著 *Global Education under Attack: International Baccalaureate in America*（2012）中追踪美国 IB 学校自 1999 年 268 所增至 2009 年 1,000 所的失衡扩张，揭示欧洲构想转为北美现实后诱发的中产阶级[[Positional Good|位置性商品]]焦虑与[[Tea Party Movement|茶党]]政治化抵制。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 98–100, 102)]]
-> - **2019 — *International Schooling and Education in the ‘New Era’: Emerging Issues*** 界定[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools，GEMIS），借[[Pierre Bourdieu|布迪厄]][[Champ|场域]]与资本框架提出[[Dual-Guarantees Thesis|双重保障论题]]、[[Assumptions-Perceptions Model|假设—感知模型]]与[[One Field Two-Sectors Model|单一场域双部门模型]]，剖析新纪元家庭与资本预期、双部门分层及地缘与合法性危机[[Argument_Bunnell_2019_Emerald|(Bunnell, 2019, pp. 8–10, 44–48, 55, 65)]]；第四章将非营利名校主导的海外分校扩展界定为[[Plus-National Schooling and Education|超国家学校教育]]，指出英国独立学校借[[Satellite College|卫星学院]]维系慈善地位并作为中间行动者开拓东亚市场，同时剖析[[Private Equity|私募股权]]约 3 至 4 年退出周期重塑供给格局的机制[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 102–104, 111–112)]]；第五章进一步提出[[Global Equity Schooling|全球股权学校教育]]分类与后伦理价值赤字诊断，并倡导超越布迪厄以重构家长择校与跨国教师研究议程[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, pp. 130–142)]]。
+> - **2019 — *International Schooling and Education in the ‘New Era’: Emerging Issues*** 界定[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools，GEMIS），借[[Pierre Bourdieu|布迪厄]][[Champ|场域]]与资本框架提出[[Dual-Guarantees Thesis|双重保障论题]]、[[Assumptions-Perceptions Model|假设—感知模型]]与[[One Field Two-Sectors Model|单一场域双部门模型]]，剖析新纪元家庭与资本预期、双部门分层及地缘与合法性危机[[Argument_Bunnell_2019_Emerald|(Bunnell, 2019, pp. 8–10, 44–48, 55, 65)]]；第四章将非营利名校主导的[[International Branch Campus|海外分校]]扩展界定为[[Plus-National Schooling and Education|超国家学校教育]]，指出英国[[Independent Schools Initiative|独立学校]]借[[Satellite College|卫星学院]]维系慈善地位并作为[[Middling Actors|中间行动者]]开拓东亚市场，同时剖析[[Private Equity|私募股权]]约 3 至 4 年退出周期重塑供给格局的机制[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 102–104, 111–112)]]；第五章进一步提出[[Global Equity Schooling|全球股权学校教育]]分类与后伦理价值赤字诊断，并倡导超越布迪厄以重构家长[[School Choice|择校]]与跨国教师研究议程[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, pp. 130–142)]]。
 > - **2019–2020 — 关于 IB 教育者身份认同与国际情怀双重秩序的系列研究** 探讨 IB 制度化力量如何重塑[[Teacher Beliefs|教师教育信念]]与身份认同（Bunnell et al., 2019），并指出国际情怀借表意性秩序规范道德举止、借工具性秩序为跨国精英赋予劳动力市场红利（Bunnell et al., 2020a）。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]; [[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 ---

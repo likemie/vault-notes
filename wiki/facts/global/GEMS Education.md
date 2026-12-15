@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 24
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -48,6 +48,7 @@ related_persons:
   - "[[Jason Beech]]"
 related_facts:
   - "[[Nord Anglia Education]]"
+  - "[[Cognita]]"
 related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Bunnell_2010_Discourse]]"
@@ -55,6 +56,7 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
 confidence: high
 status: draft
 created: 2026-10-16
@@ -147,3 +149,4 @@ updated: 2026-12-15
 > | [[Argument_Bunnell_2019_Emerald\|Bunnell (2019)]] | 记录 2014 年 10 月巴林主权财富基金入股 GEMS 20% 股权及高管关于行业抗衰退韧性的论述，剖析“非理想主义”新纪元跨国教育融资的伦理悖论与供给侧保障预期（[[Argument_Bunnell_2019_Emerald_Ch01\|Ch. 1, pp. 41, 45]]）。 |
 > | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2)]] | 将 GEMS 确立为“单一场域双部门”市场垂直分层模式的先驱，剖析其迪拜平价校（年费 450 英镑）、A-Level 中端校与 IBDP 超高端校三级产品矩阵（p. 61）。 |
 > | [[Argument_Bunnell_2019_Emerald_Ch04\|Bunnell (2019, Ch. 4)]] | 追踪 2018 年 78 所学校规模、黑石与 BMHC 股权结构、近 10 亿美元营业利润及因迪拜冻结学费而搁置的 45–55 亿美元伦敦 IPO 计划（pp. 100–102）。 |
+> | [[Argument_Bunnell_2019_Emerald_Ch05\|Bunnell (2019, Ch. 5)]] | 讨论 GEMS 与 [[Cognita]] 潜在结盟、40 亿美元以上伦敦上市前景，以及巴林 BMHC 石油主权资本带来的“国间教育”与价值赤字争议（pp. 122, 129, 136）。 |

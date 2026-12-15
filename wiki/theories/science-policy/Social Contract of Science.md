@@ -8,7 +8,7 @@ aliases:
 summary: "社会整体与科学共同体围绕知识生产的公共价值形成的权利与责任结构性配置框架，核心涵盖合法性基础、制度与资源支持、自治空间、功能期待与责任结构五个分析维度"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 50
+theory_related_count: 51
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Technology-Oriented Social Contract]]"
   - "[[Basic-Applied Research Dichotomy]]"
   - "[[Curiosity-Driven Research]]"
+  - "[[Internationalism]]"
   - "[[Heterogeneity]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Research Universities]]"
@@ -76,7 +77,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -118,7 +119,7 @@ updated: 2026-11-11
 > | [[Big Science]] | 分类机制 | 区分依赖巨额工程预算的国家大设施项目与依托学者自主构想的小科学自由探索，为争取常规化预算增长提供分类学支撑。 |
 > | [[Technology-Oriented Social Contract]] | 替代[[Paradigm\|范式]] | 表征 2025 年后以技术能力快速获取和部署为目标的新型国家契约形态。 |
 > | [[Use-Inspired Basic Research]] | 调节机制 | 在后冷战再协商期用于调和[[Curiosity-Driven Research\|纯基础研究]]与国家实用需求张力的分类桥梁。 |
-> | [[Research Security]] | 治理约束 | 危机重构期重塑国际科研合作边界并削弱科学国际主义公理的国家安全工具。 |
+> | [[Research Security]] | 治理约束 | 危机重构期重塑国际科研合作边界并削弱科学[[Internationalism\|国际主义]]公理的国家安全工具。 |
 > | [[Restoring Gold Standard Science Executive Order]] | 行政审计工具 | 通过强化行政可验证性与程序审计收缩学术自治空间的制度性干预文本。 |
 
 ---

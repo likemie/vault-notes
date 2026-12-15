@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -48,16 +48,18 @@ related_facts:
   - "[[CHIPS and Science Act]]"
 related_arguments:
   - "[[Argument_Fan_2026_BCAS]]"
+related_methods:
+  - "[[Cost-Effectiveness Analysis]]"
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-10-22
+updated: 2026-12-15
 ---
 
 ---
 
 > [!policy-context] 政策背景
-> - **发布时间 / 发布主体** 2011 年 2 月由美国总统贝拉克·奥巴马（Barack Obama）行政当局联合发布，由白宫国家经济委员会（National Economic Council, NEC）、经济顾问委员会（Council of Economic Advisers, CEA）与[[Office of Science and Technology Policy|白宫科学技术政策办公室]]（Office of Science and Technology Policy, OSTP）共同编制。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1060)]]
+> - **发布时间 / 发布主体** 2011 年 2 月由美国总统贝拉克·奥巴马（Barack Obama）行政当局联合发布，由白宫国家经济委员会（National Economic Council, NEC）、经济顾问委员会（Council of Economic Advisers, [[Cost-Effectiveness Analysis|CEA]]）与[[Office of Science and Technology Policy|白宫科学技术政策办公室]]（Office of Science and Technology Policy, OSTP）共同编制。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1060)]]
 > - **适用地区 / 对象** 全美联邦科研机构、[[Research Universities|研究型大学]]、前沿战略产业部门及地方[[Innovation Ecosystem|创新生态系统]]。
 > - **问题背景** 2008 年国际金融危机后美国经济面临深度复苏压力，同时面对全球气候变暖、清洁能源转型以及来自新兴经济体的技术竞争，传统松散型、自发式的科研投资模式被认为难以有效应对结构性挑战。
 > - **制度位置** 属于奥巴马时期国家科技与产业政策的总体顶层纲领，系统确立了“宏大挑战”（[[Grand Challenges]]）[[Paradigm|范式]]，是推动美国[[Social Contract of Science|科学社会契约]]由“后冷战经济自证”迈向“使命驱动与社会问责”的关键转折性文本。

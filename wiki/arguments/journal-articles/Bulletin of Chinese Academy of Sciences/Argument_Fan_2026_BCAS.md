@@ -37,6 +37,7 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Reproducibility Crisis]]"
   - "[[Geopolitics]]"
+  - "[[Internationalism]]"
   - "[[Diversity, Equity, and Inclusion]]"
   - "[[General Purpose Technology]]"
   - "[[Alienation]]"
@@ -84,20 +85,21 @@ related_facts:
   - "[[March for Science 2017]]"
   - "[[Genesis Mission]]"
   - "[[Web of Science]]"
+  - "[[Inspired Group]]"
 related_arguments: []
 sources:
   - "[[sources/Fan_2026_BCAS|Fan_2026_BCAS]]"
 part_of:
 status: draft
 created: 2026-10-05
-updated: 2026-12-13
+updated: 2026-12-15
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Fan_2026_BCAS"
 argument_key: "Argument_Fan_2026_BCAS"
 argument_display_title: "科学还是无止境的边疆吗——从“科学的社会契约”看美国科学政策的过去与未来"
 argument_kind: "journal-article"
-argument_related_count: 60
+argument_related_count: 62
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -269,7 +271,7 @@ journal: "Bulletin of Chinese Academy of Sciences"
 > [!dev-timeline] 科学社会契约走向危机与重构的三个演进阶段
 > - **2010—2016 年 — 使命驱动与问责强化** 奥巴马政府推行[[Grand Challenges|重大挑战]]导向，但在推进技术突破的同时仍维护学术开放与基本互信。
 > - **2016—2020 年 — 政治极化与信任断裂** 特朗普第一任期对气候科学共识发起政治质疑，以削减经费施压，引发 2017 年“[[March for Science 2017|为科学而游行]]”（March for Science），府学互信急剧恶化。
-> - **2020—2024 年 — 安全化与产业政策再集权** 拜登政府签署《[[CHIPS and Science Act|芯片与科学法案]]》，将资金向战略产业倾斜；同时推进[[Research Security|科研安全]]法定化，将学术交流纳入地缘安全审查，削弱了科学国际主义传统。
+> - **2020—2024 年 — 安全化与产业政策再集权** 拜登政府签署《[[CHIPS and Science Act|芯片与科学法案]]》，将资金向战略产业倾斜；同时推进[[Research Security|科研安全]]法定化，将学术交流纳入地缘安全审查，削弱了科学[[Internationalism|国际主义]]传统。
 
 > [!conclusion] 国家绕开传统大学直接获取战略技术能力的现实可行性
 > 到 2025 年前夕，这一系列演进带来了一项不可逆的制度后果：在人工智能、先进制程等前沿领域，国家战略能力的获取已不再主要依托传统研究型大学的基础探索，而是越来越多地直接依靠私营科技巨头采购、国家实验室定向攻关与产业法案扶持。国家在实践中首次验证了“绕开基础科学中心地位直接获取战略技术能力”的可行性。
@@ -326,7 +328,7 @@ journal: "Bulletin of Chinese Academy of Sciences"
 
 > [!feature] 未来科研组织模式分化的三条轨道
 > - **[[Mission-Oriented Research|任务导向型研究]]（Mission-Oriented Research）** 在国家专项预算与产业政策扶持下极速膨胀，同国防安全、战略工程与关键供应链紧密绑定。
-> - **应用启发型研究（Use-Inspired Research）** 依托巴斯德象限范式，在公私合作研发网络中持续扮演连接机理理解与工程应用的实用枢纽。
+> - **应用启发型研究（Use-[[Inspired Group|Inspired]] Research）** 依托巴斯德象限范式，在公私合作研发网络中持续扮演连接机理理解与工程应用的实用枢纽。
 > - **[[Curiosity-Driven Research|自由探索型研究]]（Curiosity-Driven Research）** 在联邦稳定资助撤离与制度保护削弱的挤压下，逐步退缩为小众化、分散化乃至依赖私人慈善资本的边缘形态。
 
 > [!sub-claim] 2. 全球科技治理重塑与中国基础研究的战略协同定力
