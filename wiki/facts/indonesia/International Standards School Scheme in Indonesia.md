@@ -4,7 +4,7 @@ aliases:
   - 印度尼西亚国际标准学校计划
   - 印尼国际标准学校计划
   - International Standards-Pilot Schools
-summary: "印度尼西亚依据2003年《教育法》第50条第3款推行的公立学校跨国认证改革项目，旨在各县市设立具备英语数理教学与OECD成员国认证的国际标准示范学校以带动周边公立学校，最终因收费与经费倾斜引发不平等争议，于2013年1月被印尼宪法法院裁定违宪。"
+summary: "印度尼西亚依据2003年《教育法》推行的改革枢纽型跨国认证项目，2003至2013年间设立1,339所国际标准学校，要求数理英语授课与OECD成员国机构认证并获普通学校四倍预算，因88%生源集中于中高收入阶层且收费引发不平等争议，于2013年1月被印尼宪法法院裁定违宪。"
 type: fact
 subtype: program
 region: "indonesia"
@@ -48,7 +48,7 @@ updated: 2026-12-15
 ---
 
 > [!claim] 项目定位
-> 印度尼西亚国际标准学校计划（International Standards School Scheme in Indonesia, ISS）是印尼政府依据《2003年教育法》第50条第3款在全国推行的“改革枢纽型”[[Public-Private Partnership|公私伙伴关系]]与[[Transnational Accreditation|跨国认证]]项目，在 2003 至 2013 年间共设立 1,339 所国际标准试点学校，试图通过双边采用 [[OECD]] 成员国课程标准来带动全国公立学校质量提升（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 600–601]]）。
+> 印度尼西亚国际标准学校计划（International Standards School Scheme in Indonesia, ISS）是印尼政府依据《2003年教育法》第50条第3款在全国推行的改革枢纽型[[Public-Private Partnership|公私伙伴关系]]与[[Transnational Accreditation|跨国认证]]项目，在 2003 至 2013 年间共设立 1,339 所国际标准试点学校，试图通过双边采用[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）成员国课程标准来带动全国公立学校质量提升（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 600–601]]）。
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2003 年随《2003年教育法》启动，至 2013 年 1 月被印尼宪法法院裁定违宪而终止，历时十年。
@@ -61,7 +61,7 @@ updated: 2026-12-15
 > [!policy-design] 方案设计
 > - **九项质量保障标准** 获批的完整国际标准学校必须满足九项严格的质量保障要求，核心包括在数学与自然科学课程中使用[[English as a Medium of Instruction|英语作为教学语言]]，以及获得来自任意 [[OECD]] 成员国学校认证机构的认证（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 600–601]]）。
 > - **双边国别式跨国认证** 与哈萨克斯坦或蒙古直接对接[[International Baccalaureate|国际文凭组织]]或剑桥大学国际考评部不同，印[[Friedrich Nietzsche|尼采]]用的是双边、国别特定的认证规则，只要借用的国家课程标准源自某一 OECD 成员国即具备认证资格。
-> - **低收入群体配额要求** 政策规定国际标准学校必须从低收入家庭招收至少 20% 的学生，以兼顾教育公平目标（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]）。
+> - **低收入群体配额与级联扩散机制** 政策规定国际标准学校必须从低收入家庭招收至少 20% 的学生以兼顾公平，同时借助师资“级联培训”（train-the-trainers）与同伴培训向学区内周边学校扩散经验（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]）。
 
 ---
 

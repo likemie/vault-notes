@@ -3,13 +3,13 @@ title: Nazarbayev Intellectual Schools
 aliases:
   - 纳扎尔巴耶夫智力学校
   - Nazarbayev Intellectual Schools in Kazakhstan
-summary: "哈萨克斯坦政府与国际文凭组织合作建立的公立精英国际学校网络，至2017年在全国17个主要城市设立21所学校，旨在通过英语STEM教学与跨国课程认证充当全国教育改革与最佳实践扩散的枢纽。"
+summary: "哈萨克斯坦在择校与按人头拨款政策背景下联合国际文凭组织建立的公立精英国际学校网络，至2017年在全国17个主要城市建成21所学校，以英语讲授STEM学科并充当全国教育改革枢纽，但其全国范围的溢出实效尚缺乏实证研究支持。"
 type: fact
 subtype: program
 region: "kazakhstan"
 fact_region: "kazakhstan"
 fact_kind: "program"
-fact_related_count: 8
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[International Baccalaureate]]"
   - "[[International Schools]]"
+  - "[[School Choice]]"
   - "[[Public-Private Partnership]]"
   - "[[Transnational Accreditation]]"
   - "[[STEM Education]]"
@@ -44,10 +45,10 @@ updated: 2026-12-15
 ---
 
 > [!claim] 项目定位
-> 纳扎尔巴耶夫智力学校（Nazarbayev Intellectual Schools）是哈萨克斯坦政府联合[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）设立的公立“改革枢纽型”[[International Schools|国际学校]]网络，至 2017 年已在阿斯塔纳、阿拉木图等全国 17 个主要城市建成 21 所学校，承担将“世界一流”课程标准与教学实践向全国公立学校体系转译与扩散的政策功能（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 601–602]]）。
+> 纳扎尔巴耶夫智力学校（Nazarbayev Intellectual Schools）是哈萨克斯坦政府联合[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）设立的公立改革枢纽型[[International Schools|国际学校]]网络，至 2017 年已在阿斯塔纳、阿拉木图等全国 17 个主要城市建成 21 所学校，承担将世界一流课程标准与教学实践向全国公立学校体系转译与扩散的政策功能（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 601–602]]）。
 
 > [!program-context] 项目背景
-> - **发起方与资助机制** 由哈萨克斯坦政府以公共财政大力投资兴建，在人均 GDP 迈入中高收入水平（2016 年为 10,518 美元）的背景下，依托国家财政支持与 IBO 开展跨国合作（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 601–602]]）。
+> - **发起方与资助机制** 由哈萨克斯坦政府以公共财政大力投资兴建，在人均国内生产总值（Gross Domestic Product, GDP）迈入中高收入水平（2016 年为 10,518 美元）以及国内推行[[School Choice|择校]]与按人头拨款（per-capita financing）的政策背景下，依托国家财政支持与 IBO 开展跨国合作（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 601–603]]）。
 > - **覆盖范围与空间布局** 截至 2017 年，网络共包含 21 所学校，分布于包括阿斯塔纳与阿拉木图在内的哈萨克斯坦全部 17 个主要城市，试图作为区域节点向周边常规学校辐射改革经验（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]）。
 > - **核心问题导向** 政府旨在借助严格的国际课程标准提升本国英语与科技技能水平，以此防止国家在全球市场经济中掉队并支撑向知识社会的转型（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 602]]）。
 

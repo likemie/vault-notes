@@ -1935,7 +1935,9 @@
     "Ball & Nikita (2014)": "Ball & Nikita, 2014",
     "Ball & Nikita, 2014": "Ball & Nikita, 2014",
     "Ball & Youdell (2007)": "Ball & Youdell, 2007",
+    "Ball & Youdell (2008)": "Ball & Youdell, 2008",
     "Ball & Youdell, 2007": "Ball & Youdell, 2007",
+    "Ball & Youdell, 2008": "Ball & Youdell, 2008",
     "Ball (1990)": "Ball, 1990",
     "Ball (1991)": "Ball, 1991",
     "Ball (1993)": "Ball, 1993",
@@ -3945,6 +3947,10 @@
     "Brickman, 1968": "Brickman, 1968",
     "Brickman, 1981": "Brickman, 1981",
     "Brickman, 2002": "Brickman, 2002",
+    "Bridges (2014)": "Bridges, 2014",
+    "Bridges et al. (2014)": "Bridges et al., 2014",
+    "Bridges et al., 2014": "Bridges et al., 2014",
+    "Bridges, 2014": "Bridges, 2014",
     "Bridgman (1947)": "Bridgman, 1947",
     "Bridgman, 1947": "Bridgman, 1947",
     "Bridgstock (2009)": "Bridgstock, 2009",
@@ -7805,6 +7811,8 @@
     "Dogan et al. (2023)": "Dogan et al., 2023",
     "Dogan et al., 2021": "Dogan et al., 2021",
     "Dogan et al., 2023": "Dogan et al., 2023",
+    "Doherty & Shield (2012)": "Doherty & Shield, 2012",
+    "Doherty & Shield, 2012": "Doherty & Shield, 2012",
     "Doherty (2009)": "Doherty, 2009",
     "Doherty (2018)": "Doherty, 2018",
     "Doherty, 2009": "Doherty, 2009",
@@ -9331,6 +9339,8 @@
     "Feldman, 1989": "Feldman, 1989",
     "Feldt & Brennan (1993)": "Feldt & Brennan, 1993",
     "Feldt & Brennan, 1993": "Feldt & Brennan, 1993",
+    "Felouzis & Charmillot (2012)": "Felouzis & Charmillot, 2012",
+    "Felouzis & Charmillot, 2012": "Felouzis & Charmillot, 2012",
     "Felsenstein (1975)": "Felsenstein, 1975",
     "Felsenstein, 1975": "Felsenstein, 1975",
     "Felten (2011)": "Felten, 2011",
@@ -11083,6 +11093,8 @@
     "Goldfeld, 2012": "Goldfeld, 2012",
     "Goldhaber (2012)": "Goldhaber, 2012",
     "Goldhaber, 2012": "Goldhaber, 2012",
+    "Goldie et al. (2014)": "Goldie et al., 2014",
+    "Goldie et al., 2014": "Goldie et al., 2014",
     "Goldin et al. (2023)": "Goldin et al., 2023",
     "Goldin et al., 2023": "Goldin et al., 2023",
     "Golding (1971)": "Golding, 1971",
@@ -13961,7 +13973,9 @@
     "IBO (2013)": "IBO, 2013",
     "IBO (2014)": "IBO, 2014",
     "IBO (2015)": "IBO, 2015",
-    "IBO (2018)": "IBO, 2018",
+    "IBO (2018a)": "IBO, 2018a",
+    "IBO (2018b)": "IBO, 2018b",
+    "IBO (2018c)": "IBO, 2018c",
     "IBO (2019)": "IBO, 2019",
     "IBO (2020)": "IBO, 2020",
     "IBO (2022)": "IBO, 2022",
@@ -13984,7 +13998,10 @@
     "IBO, 2013": "IBO, 2013",
     "IBO, 2014": "IBO, 2014",
     "IBO, 2015": "IBO, 2015",
-    "IBO, 2018": "IBO, 2018",
+    "IBO, 2018": "IBO, 2018c",
+    "IBO, 2018a": "IBO, 2018b",
+    "IBO, 2018b": "IBO, 2018a",
+    "IBO, 2018c": "IBO, 2018c",
     "IBO, 2019": "IBO, 2019",
     "IBO, 2020": "IBO, 2020",
     "IBO, 2022": "IBO, 2022",
@@ -14015,8 +14032,10 @@
     "IQB (2016)": "IQB, 2016",
     "IQB, 2006": "IQB, 2006",
     "IQB, 2016": "IQB, 2016",
+    "ISC (2018)": "ISC, 2018",
     "ISC Research (2018)": "ISC Research, 2018",
     "ISC Research, 2018": "ISC Research, 2018",
+    "ISC, 2018": "ISC, 2018",
     "Ialongo (1999)": "Ialongo, 1999",
     "Ialongo, 1999": "Ialongo, 1999",
     "Ian D. Graham et al. (2006)": "Ian D. Graham et al., 2006",
@@ -23060,6 +23079,7 @@
     "Peterson (1979)": "Peterson, 1979",
     "Peterson (1980)": "Peterson, 1980",
     "Peterson (1992)": "Peterson, 1992",
+    "Peterson (2003)": "Peterson, 2003",
     "Peterson (2011)": "Peterson, 2011",
     "Peterson, 1970": "Peterson, 1970",
     "Peterson, 1972": "Peterson, 1972",
@@ -23067,6 +23087,7 @@
     "Peterson, 1979": "Peterson, 1979",
     "Peterson, 1980": "Peterson, 1980",
     "Peterson, 1992": "Peterson, 1992",
+    "Peterson, 2003": "Peterson, 2003",
     "Peterson, 2011": "Peterson, 2011",
     "Petkovic et al. (2010)": "Petkovic et al., 2010",
     "Petkovic et al., 2010": "Petkovic et al., 2010",
@@ -24343,11 +24364,13 @@
     "Resnick, 1989": "Resnick, 1989",
     "Resnick, 2015": "Resnick, 2015",
     "Resnik (2006)": "Resnik, 2006",
+    "Resnik (2009)": "Resnik, 2009",
     "Resnik (2012)": "Resnik, 2012",
     "Resnik (2014)": "Resnik, 2014",
     "Resnik (2015)": "Resnik, 2015",
     "Resnik (2016)": "Resnik, 2016",
     "Resnik, 2006": "Resnik, 2006",
+    "Resnik, 2009": "Resnik, 2009",
     "Resnik, 2012": "Resnik, 2012",
     "Resnik, 2014": "Resnik, 2014",
     "Resnik, 2015": "Resnik, 2015",
@@ -24867,10 +24890,8 @@
     "Rodríguez-Málaga, 2021a": "Rodríguez-Málaga, 2021b",
     "Rodríguez-Málaga, 2021b": "Rodríguez-Málaga, 2021b",
     "Rodwin (2014)": "Rodwin, 2014",
-    "Rodwin (2018)": "Rodwin, 2018",
     "Rodwin, 2014": "Rodwin, 2014",
     "Rodwin, 2014a": "Rodwin, 2014",
-    "Rodwin, 2018": "Rodwin, 2018",
     "Rogde et al. (2019)": "Rogde et al., 2019",
     "Rogde et al., 2019": "Rogde et al., 2019",
     "Roger Dale (2005)": "Roger Dale, 2005",
@@ -33193,9 +33214,7 @@
     "布洛克 (2008)": "布洛克, 2008",
     "布洛克, 2008": "布洛克, 2008",
     "布迪厄 (1999)": "布迪厄, 1999",
-    "布迪厄 (2005)": "布迪厄, 2005",
     "布迪厄, 1999": "布迪厄, 1999",
-    "布迪厄, 2005": "布迪厄, 2005",
     "布雷彻等 (2000)": "布雷彻等, 2000",
     "布雷彻等, 2000": "布雷彻等, 2000",
     "布雷钦卡 (2008)": "布雷钦卡, 2008",
@@ -33946,7 +33965,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
         "wiki/facts/indonesia/International Standards School Scheme in Indonesia.md"
       ],
-      "title": ""
+      "title": "Evaluation of International Standards School in Indonesia"
     },
     "ACLU, 2018": {
       "aliases": [
@@ -44920,7 +44939,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
-      "title": ""
+      "title": "The role of the gates foundation and the philanthropic sector in shaping the emerging education market: Lessons from the US on privatization of schools and education governance"
     },
     "Aubusson et al., 1997": {
       "aliases": [
@@ -47961,7 +47980,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
         "wiki/concepts/educational-policy-reform/Co-affiliation.md"
       ],
-      "title": ""
+      "title": "Networks, new governance and education"
     },
     "Ball & Nikita, 2014": {
       "aliases": [
@@ -48000,6 +48019,21 @@
         "wiki/concepts/educational-policy-reform/Exogenous Privatisation.md"
       ],
       "title": ""
+    },
+    "Ball & Youdell, 2008": {
+      "aliases": [
+        "Ball & Youdell, 2008",
+        "Ball & Youdell (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ball & Youdell, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Hidden privatisation in public education"
     },
     "Ball et al., 2012": {
       "aliases": [
@@ -54105,7 +54139,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
-      "title": ""
+      "title": "An investigation of chief administrator turnover in international schools"
     },
     "Bent, 1969": {
       "aliases": [
@@ -61119,7 +61153,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
         "wiki/concepts/comparative-education/Transnational Accreditation.md"
       ],
-      "title": ""
+      "title": "The social structures of the economy"
     },
     "Bourdieu, 2012": {
       "aliases": [
@@ -63104,6 +63138,36 @@
       "seen_in": [],
       "title": "Effects of a joint book reading strategy on Even Start"
     },
+    "Bridges et al., 2014": {
+      "aliases": [
+        "Bridges et al., 2014",
+        "Bridges et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bridges et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Lost-and-found in translation? Interpreting the processes of the international and intranational translation of educational policy and practice in Kazakhstan"
+    },
+    "Bridges, 2014": {
+      "aliases": [
+        "Bridges, 2014",
+        "Bridges (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bridges, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Educational reform and internationalisation: The case of school reform in Kazakhstan"
+    },
     "Bridgman, 1947": {
       "aliases": [
         "Bridgman, 1947",
@@ -64634,7 +64698,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
-      "title": ""
+      "title": "Charting the growth of international schools"
     },
     "Bruneel et al., 2010": {
       "aliases": [
@@ -65630,7 +65694,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
-      "title": ""
+      "title": "Portraying the global: Cross-national trends in textbooks’ portrayal of globalization and global citizenship"
     },
     "Budd, 2020": {
       "aliases": [
@@ -69822,7 +69886,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
-      "title": ""
+      "title": "Segmented labour markets in international schools"
     },
     "Cantrell, 2010": {
       "aliases": [
@@ -79049,9 +79113,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
         "wiki/facts/indonesia/International Standards School Scheme in Indonesia.md"
       ],
-      "title": ""
+      "title": "Allocating resources for English: The case of Indonesia’s English medium international standard schools"
     },
     "Colin Ager, 2005": {
       "aliases": [
@@ -91541,6 +91606,21 @@
       "seen_in": [],
       "title": "Effect of the Use of Six Thinking Hats Technique in Education on Academic Achievement: A Mixed-Meta Method Research."
     },
+    "Doherty & Shield, 2012": {
+      "aliases": [
+        "Doherty & Shield, 2012",
+        "Doherty & Shield (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Doherty & Shield, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Teachers’ work in curricular markets: Conditions of design and relations between the international Baccalaureate Diploma and the Local Curriculum"
+    },
     "Doherty, 2009": {
       "aliases": [
         "Doherty, 2009",
@@ -102846,6 +102926,21 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10.md"
       ],
       "title": ""
+    },
+    "Felouzis & Charmillot, 2012": {
+      "aliases": [
+        "Felouzis & Charmillot, 2012",
+        "Felouzis & Charmillot (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Felouzis & Charmillot, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Les Enquêtes PISA"
     },
     "Felsenstein, 1975": {
       "aliases": [
@@ -115766,6 +115861,21 @@
       "seen_in": [],
       "title": "Strategic pay reform  A student outcomes-based evaluation of Denver's ProComp teacher pay initiative"
     },
+    "Goldie et al., 2014": {
+      "aliases": [
+        "Goldie et al., 2014",
+        "Goldie et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Goldie et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Using bibliometric and social media analyses to explore the “echo chamber” hypothesis"
+    },
     "Goldin et al., 2023": {
       "aliases": [
         "Goldin et al., 2023",
@@ -127668,7 +127778,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
-      "title": ""
+      "title": "International schools: Current issues and future prospects"
     },
     "Hayden & Thompson, 2017": {
       "aliases": [
@@ -137365,10 +137475,40 @@
       ],
       "title": "U.S. Department of Education Recognizes Seattle-area IB Schools for Equity and Rigor"
     },
-    "IBO, 2018": {
+    "IBO, 2018a": {
       "aliases": [
-        "IBO, 2018",
-        "IBO (2018)"
+        "IBO, 2018a",
+        "IBO (2018a)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 2018b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Fees for authorized schools"
+    },
+    "IBO, 2018b": {
+      "aliases": [
+        "IBO, 2018b",
+        "IBO (2018b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 2018a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Mission"
+    },
+    "IBO, 2018c": {
+      "aliases": [
+        "IBO, 2018c",
+        "IBO (2018c)"
       ],
       "doi": "",
       "identity_keys": [
@@ -137637,6 +137777,21 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": "ISC Research China / global international schools market report"
+    },
+    "ISC, 2018": {
+      "aliases": [
+        "ISC, 2018",
+        "ISC (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "ISC, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Latest ISC market data: January 2018"
     },
     "Ialongo, 1999": {
       "aliases": [
@@ -198449,10 +198604,11 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
         "wiki/concepts/sociology-of-education/Data Infrastructure.md",
         "wiki/theories/political-economy-geopolitics/Governing at a Distance.md"
       ],
-      "title": ""
+      "title": "Governing Education through Data in England: From Regulation to Self-Evaluation"
     },
     "Ozga, 2011": {
       "aliases": [
@@ -204011,6 +204167,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Orthographic analogy training with kindergarten children: Effects on analogy use, phonemic segmentation, and letter-sound knowledge"
+    },
+    "Peterson, 2003": {
+      "aliases": [
+        "Peterson, 2003",
+        "Peterson (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Peterson, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Schools across frontiers. The story of the international Baccalaureate and the united world colleges"
     },
     "Peterson, 2011": {
       "aliases": [
@@ -213493,6 +213664,21 @@
       ],
       "title": ""
     },
+    "Resnik, 2009": {
+      "aliases": [
+        "Resnik, 2009",
+        "Resnik (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Resnik, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": "Multicultural education. Good for business but not for the state? The IB curriculum and global capitalism"
+    },
     "Resnik, 2012": {
       "aliases": [
         "Resnik, 2012",
@@ -213521,7 +213707,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
-      "title": ""
+      "title": "Who gets the best teachers? The incorporation of the IB program into public high schools and its impact on the teachers’ labor market and careers in Ecuador"
     },
     "Resnik, 2015": {
       "aliases": [
@@ -213533,7 +213719,9 @@
         "Resnik, 2015"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
       "title": "The incorporation of the International Baccalaureate in Magnet schools in the United States: Survival strategies of low performing schools"
     },
     "Resnik, 2016": {
@@ -217363,21 +217551,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
-      ],
-      "title": ""
-    },
-    "Rodwin, 2018": {
-      "aliases": [
-        "Rodwin, 2018",
-        "Rodwin (2018)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Rodwin, 2018"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/global/Leonora Dugonjić-Rodwin.md"
       ],
       "title": ""
     },
@@ -226306,7 +226479,7 @@
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
-      "title": ""
+      "title": "The Future of PISA"
     },
     "Schleicher, 2018": {
       "aliases": [
@@ -240550,7 +240723,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
-      "title": ""
+      "title": "Understanding business interests in international large-scale student assessments: A media analysis of The Economist, Financial Times, and Wall Street Journal"
     },
     "Steiner-Khamsi et al., 2020": {
       "aliases": [
@@ -257993,7 +258166,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
-      "title": ""
+      "title": "The emerging global education industry: Analysing market-making in education through market sociology"
     },
     "Verhoeven et al., 2020": {
       "aliases": [
@@ -270116,9 +270289,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
+        "wiki/concepts/comparative-education/Transnational Accreditation.md"
       ],
-      "title": ""
+      "title": "Implementation and impact of the dual language IB DP programme in Japanese secondary schools"
     },
     "Yaman & Karasah, 2018": {
       "aliases": [
@@ -278174,21 +278348,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/sociology-of-education/Habitus Divided Against Itself.md"
-      ],
-      "title": ""
-    },
-    "布迪厄, 2005": {
-      "aliases": [
-        "布迪厄, 2005",
-        "布迪厄 (2005)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "布迪厄, 2005"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
       "title": ""
     },

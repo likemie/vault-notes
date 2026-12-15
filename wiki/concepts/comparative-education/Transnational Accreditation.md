@@ -6,13 +6,13 @@ aliases:
   - 准跨国认证
   - Symbolic Transnational Accreditation
   - Quasi-Transnational Accreditation
-summary: "国际私立教育机构（如国际文凭组织、剑桥大学国际考评部）对主权国家公立学校课程与办学质量进行的正式跨国认证，以及经济合作与发展组织通过国际学生评估项目对整套国家教育体系授予的象征性跨国背书。"
+summary: "跨越单一主权国家教育管辖边界的外部质量背书机制，包括国际私立课程机构（如国际文凭组织、剑桥大学国际考评部）对公立学校项目授予的正式跨国认证，以及经济合作与发展组织通过国际学生评估项目（PISA）对国家教育体系授予的象征性准跨国认证。"
 type: concept
 domain: "comparative-education"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - region/global
   - theme/international-schooling
@@ -32,6 +32,8 @@ related_concepts:
   - "[[Mimesis]]"
   - "[[Scientific Literacy]]"
   - "[[Global Competence]]"
+  - "[[Bilingual Programs]]"
+  - "[[National Innovation System]]"
   - "[[Neoliberalism]]"
   - "[[School Vouchers]]"
   - "[[English as a Medium of Instruction]]"
@@ -81,6 +83,11 @@ updated: 2026-12-15
 > - **学校项目型正式跨国认证（轨道嵌入模式）** 政府、地方学区或教育部出资与 IBO 等私立提供方签订协议，在常规公立学校内部并行设立国际文凭大学预科项目（[[IB Diploma Programme|IB DP]]）等国际轨道（如美国、西班牙、厄瓜多尔与日本的部分公立高中），以满足本地中产阶层家长对[[Cosmopolitanism|世界主义]]、国际流动与[[Global Citizenship|全球公民]]教育的需求（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 596–599]]）。
 > - **改革枢纽型正式跨国认证（溢出扩散模式）** 发展中国家或转型国家政府动用公共财政设立少数获得 OECD 成员国、IBO 或 CAIE 认证的公立试点精英学校，预期其课程与教学创新能够通过师资培训与校际[[Mimesis|模仿]]溢出至周边公立学校并最终推广至全国，典型案例包括印度尼西亚的国际标准学校计划、哈萨克斯坦的[[Nazarbayev Intellectual Schools|纳扎尔巴耶夫智力学校]]与蒙古的剑桥标准实验学校（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 600–602]]）。
 > - **体系级象征性／准跨国认证（PISA 测评背书）** 与面向特定年级与国家课程的国际评估不同，[[PISA]] 刻意去领土化与去国家化，直接测评全球经济所需的阅读、数学、[[Scientific Literacy|科学素养]]及跨文化“[[Global Competence|全球胜任力]]”，从而为得分优异的国家教育体系赋予象征性的跨国“批准印章”，并反向刺激各国对跨国课程认证机构的需求（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 603–604]]）。
+
+> [!case] 跨国认证嵌入公立体系的代表性国别实践
+> - **美国与西班牙（地方公立嵌入）** 2008–2009 学年美国占全球[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）学校逾三分之一且近 91% 为地方公立学校，佛罗里达州甚至向教师发放每名达标学生 50 美元奖金；西班牙自 1980 年代中期起公私立 IB 校保持均衡，马德里市政府出资减轻候选公立校的入会负担（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 597–599]]）。
+> - **厄瓜多尔与日本（中央主导与语言调适）** 厄瓜多尔在曾任基多 IB 校长的教育部长劳尔·瓦列霍推动下将 IB 纳入国家公立体系，但因财政与师资紧缺被迫采用无选课自由的脚本化课程（scripted curriculum）；日本则因英语壁垒迫使 IBO 将原定纯英语方案调整为英日[[Bilingual Programs|双语项目]]（Yamamoto, 2016）。
+> - **印度尼西亚、哈萨克斯坦与蒙古（改革枢纽试点）** 印尼 2003–2013 年设立 1,339 所国际标准学校并要求获得 OECD 成员国机构认证，最终因公平争议被裁定违宪；哈萨克斯坦（21 所[[Nazarbayev Intellectual Schools|纳扎尔巴耶夫智力学校]]）与蒙古（3 所剑桥标准实验校）同样面临溢出实效缺乏实证检验的质疑。
 
 ---
 

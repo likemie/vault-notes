@@ -4,7 +4,7 @@ aliases:
   - Dugonjić-Rodwin, L.
   - 莱奥诺拉·杜戈尼奇-罗德温
   - 杜戈尼奇-罗德温
-summary: "教育社会学与历史学学者，专注国际文凭学校兴起、跨国符号商品经济与思想国际流通研究，提出考生资本概念并运用多重对应分析揭示全球国际学校场域的结构性分化。"
+summary: "教育社会学与教育史学者，巴黎社会科学高等学院与日内瓦大学联合培养博士，专注国际文凭学校兴起、跨国符号商品经济与思想国际流通研究，提出考生资本概念并运用多重对应分析揭示全球国际学校场域的既定者与局外人分化。"
 type: person
 cssclasses:
   - person-page
@@ -75,7 +75,7 @@ updated: 2026-12-15
 > [!person-thesis] 主张一｜国际文凭学校构成以考生资本为分化轴线的符号商品经济场域
 > 国际文凭组织与其成员学校之间的关系超越了单纯的商业或教学交易，在“国际”标签的符号权力运作下形成了围绕[[Symbolic Capital|符号资本]]与经济资本分化的全球学校场域。[[Argument_Steiner-Khamsi_2018_JCS|(Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 599–600, 604)]]
 >
-> > [!thesis-quote] Steiner-Khamsi & Dugonjić-Rodwin（2018）转述
+> > [!thesis-quote] *Journal of Curriculum Studies* (2018)
 > > 水平轴（符号轴）将私立国际学校与本地公立学校分隔开来，而垂直轴（经济轴）则将规模庞大、资历深厚的学校与规模较小、新近入会的学校区分开来。最终，资历更深的学校往往国际化程度更高，即汇聚了更多国籍的考生并提供更广泛的 IB 科目谱系。[[Argument_Steiner-Khamsi_2018_JCS|(Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 599)]]
 > >
 > > *In sum, the horizontal or symbolic axis distances private international schools from local state schools, while the vertical or economic axis opposes large established schools to small recent ones. Finally, the more established schools also tend to be more internationalized, i.e. they assemble candidates of a greater range of nationalities and offer a larger [[SPECTRUM|spectrum]] of IB subjects.*
