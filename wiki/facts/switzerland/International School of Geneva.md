@@ -45,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-22
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -142,3 +142,4 @@ updated: 2026-12-14
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Peterson_1987_OpenCourt_Ch02|Peterson (1987, Ch. 2, 8)]] — 详细记载 Ecolint 从 1924 年建校、1925 年首次资格倡议、1960 年代教师课程合作、ISES 分离到 1985 年应用化学课程采用的历史轨迹（另见 [[Argument_Peterson_1987_OpenCourt_Ch08|Ch. 8]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 记录 2018 年 Ecolint 毕业生在英国（209 人，含牛津剑桥 11 人）、北美（74 人）与瑞士（53 人）高校的高度聚群去向（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, p. 91]]）。

@@ -106,4 +106,5 @@ updated: 2026-12-15
 > |:---|:---|
 > | [[Argument_Bunnell_2019_Emerald_Ch01\|Bunnell (2019, Ch. 1)]] | 系统剖析 ISC Research 2018 年工作定义的学术争议，二手分析其 2000–2027 年全球学校、生源、师资与学费统计，揭示市场规模翻倍趋势与 21% 的低认证率（pp. 16–30, 37, 40）。 |
 > | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2)]] | 引用 ISC Research 2018 年 7 月 9,400 校基线及中东、亚洲数据，论证全球国际学校的“去 TCK 化”“去 IB 化”及卡塔尔断交危机后的生源本土化（pp. 57–58, 63, 66–67）。 |
+> | [[Argument_Bunnell_2019_Emerald_Ch03\|Bunnell (2019, Ch. 3)]] | 援引 ISC Research 2017 年中国国别报告（807 校、31.2 万生、民办支出占比 4% 及百万富翁与新生儿数据）与 2018 年官网论述，剖析需求侧增长动因（pp. 76–77, 91–93）。 |
 > | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 早期引用 ISCResearch.com 2010 年 3 月全球统计数据，呈现国际文凭在跨国商业学校扩张中的宏观背景（p. 352）。 |

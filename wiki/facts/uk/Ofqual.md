@@ -46,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 ---
@@ -116,3 +116,4 @@ updated: 2026-12-12
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 结合 Barcham（2021）、Wakefield（2020）与 Sellar and Gulson（2019）剖析英国资格监管办公室学术主导的治理结构、489 万份全球证书出口背景及 2020 年算法风波（pp. 7, 13）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出 Ofqual 遏制长达 26 年的成绩膨胀后，A-Level 声望回升并支撑英国课程在海外 [[Globalised English Medium of Instruction Schools|GEMIS]] 中的主导地位（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, p. 83]]）。
