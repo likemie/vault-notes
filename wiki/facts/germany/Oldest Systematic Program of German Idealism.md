@@ -37,15 +37,15 @@ related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
 confidence: high
-status: draft
+status: active
 created: "2026-11-15"
-updated: 2026-11-15
+updated: "2026-12-15"
 ---
 
 ---
 
 > [!claim] 核心定性
-> 《德国唯心论最古老的系统纲领》（*Das älteste Systemprogramm des deutschen Idealismus*，约 1796）是一份以格奥尔格·威廉·弗里德里希·[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）手迹存世、执笔归属在谢林、[[Friedrich Hölderlin|荷尔德林]]、黑格尔乃至第四位匿名撰稿人之间长期存疑的纲领性[[Document|文献]]。当代学者迪特·亨利希（Dieter Henrich）将其定性为“鼓动纲领”（program for agitation），该文献要求哲学家必须具备与诗人同等的审美力，并呼吁建构一种“服务于理性的[[New Mythology|新神话]]”以弥合哲学理性、艺术感性与现代政治共同体之间的裂痕。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 76)]]
+> 《德国唯心论最古老的系统纲领》（*Das älteste Systemprogramm des deutschen Idealismus*，约 1796）是一份以格奥尔格·威廉·弗里德里希·[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）手迹存世、执笔归属在谢林、[[Friedrich Hölderlin|荷尔德林]]、黑格尔乃至第四位匿名撰稿人之间长期存疑的纲领性文献。当代学者[[Dieter Henrich|迪特·亨利希]]（Dieter Henrich）将其定性为“鼓动纲领”（program for agitation），该文献要求哲学家必须具备与诗人同等的审美力，并呼吁建构一种“服务于理性的[[New Mythology|新神话]]”以弥合哲学理性、艺术感性与现代政治共同体之间的裂痕。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 76)]]
 
 > [!event-context] 文献背景
 > - **成文时间 / 地理语境** 约 1796 年，产生于德国古典唯心论向早期浪漫主义过渡的思想交汇期。
@@ -91,6 +91,7 @@ updated: 2026-11-15
 > | [[Friedrich Wilhelm Joseph Schelling]] | Person | 潜在执笔人之一，其 1800 年《先验唯心论体系》同样以新神话呼吁作结。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 75–76)]] |
 > | [[Friedrich Hölderlin]] | Person | 潜在执笔人之一，其 1790 年代末期美学残篇以美作为通向存在同一性的通道。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 64, 76)]] |
 > | [[Friedrich Schlegel]] | Person | 在知晓该纲领的前提下撰写 1800 年《神话演讲》，延续诗与神话合一的方案。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 76–77)]] |
+> | [[Dieter Henrich]] | Person | 考订该手稿文献性质，将其定性为呼吁理性新神话的“鼓动纲领”。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 76)]] |
 
 ---
 
