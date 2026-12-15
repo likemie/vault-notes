@@ -198,4 +198,4 @@ updated: 2026-12-15
 > - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 对比新西兰、澳大利亚与英国对可见的学习的政策嵌入，说明个体教师效能与数据问责逻辑如何推动其快速制度化，并引发新泰勒主义与商业化批评。
 > - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 指出新自由主义竞争下的标准、测评与问责改革，为哈蒂以价值中立实证综合重申教师中心提供了西方意识形态共鸣。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 揭示新自由主义作为市场全球主义核心，如何促使国家退居规则制定者并推动高等教育商品化、中小学改革趋同与教育援助结构调整。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以越南第 68 号法令阐明新自由主义松绑为 GEMIS 提供供给空间，并揭示其经济强、文化政治弱的扩张反差（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 14–15, 37]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, p. 68]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析越南法令松绑、马来西亚税收优惠及卡塔尔私立教育券等新自由主义政策如何打开 GEMIS 供给市场（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, p. 99]]）。

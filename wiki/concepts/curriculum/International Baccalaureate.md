@@ -427,5 +427,5 @@ updated: 2026-12-15
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 剖析 IB 从[[Internationalism|国际主义]]理想走向实用主义与市场化的两难，以及非国家机构中隐蔽的西方化与民族主义渗透。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 分析美国中产焦虑与[[Paleoconservatism|古典保守主义]]对 IB 的四重抵制，指出批判性思维、国际情怀与多元文化特质构成核心张力。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 考察美国四项联邦教育政策议程如何推动 IB 在公立学校由精英走向大众，并综合升学、公平、国际化与[[Teacher Quality|教师质量]]数据评估其影响与争议。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示商业学校脱离 IB 体系，同时记录 IB 在高端本地生源、澳洲大都市与名校聚群中的地位（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示商业校去 IB 化，同时记录 IB 在高端生源、名校聚群及 PISA 全球胜任力下的示范价值（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校的第三文化孩子个案，揭示西方中心课程与东道国后殖民文化对国际情怀的制约。

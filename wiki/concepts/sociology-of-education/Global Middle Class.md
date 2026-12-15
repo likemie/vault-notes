@@ -73,7 +73,7 @@ updated: 2026-12-15
 > [!feature] 全球中产阶级的核心特征与行动逻辑
 > - **“形成中的阶级”属性** 该群体在迪拜、曼谷、上海以及成都等城市迅速浮现，通过共同的国际化教育消费逐步塑造共享的抱负、视野与生活经验（Ball & Nikita, 2014; Maxwell & Yemini, 2018）。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 9)]]
 > - **多维资本的转换与积累** 借[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）的理论框架，该阶层将经济资本转化为子女的英语能力、西方名校入场券及[[Cosmopolitanism|世界主义]][[Habitus|习性]]（[[Habitus|惯习]]），同时为家长自身换取具有社会区分功能的[[Symbolic Capital|符号资本]]与人际关系网络。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 25–26, 45–46, 49)]]
-> - **内部阶层分化与非高端市场扩展** 除角逐一线城市顶级国际学校与英美名校的富裕阶层外，还包含大量对本国公立或私立教育不满、转而进入二线城市双语学校或低龄段英语幼儿园的本地中产家庭。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 12, 16, 46–47)]] 在此基础上，[[Argument_Bunnell_2019_Emerald_Ch03|Bunnell (2019, Ch. 3, pp. 86–89)]] 进一步区分了该群体与跨国资本家阶级（TNCC）：[[Global Middle Class|GMC]] 充当全球资本的日常雇员或“全球服务阶层”，主要聚居于全球城市（Ball & Nikita, 2014），并吸纳了如北京部分缺乏本地升学优势的“新富”企业家家庭（Young, 2017）、科威特的“务实世界主义者”（Reid & Ibrahim, 2017）以及通过“生育旅游”获取外籍护照的家庭（Wang, 2017）。
+> - **内部阶层分化与非高端市场扩展** 除角逐一线城市顶级国际学校与英美名校的富裕阶层外，还包含大量对本国公立或私立教育不满、转而进入二线城市双语学校或低龄段英语幼儿园的本地中产家庭。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 12, 16, 46–47)]] 在此基础上，[[Argument_Bunnell_2019_Emerald_Ch03|Bunnell (2019, Ch. 3, pp. 86–89)]] 进一步区分了该群体与跨国资本家阶级（TNCC）：[[Global Middle Class|GMC]] 充当全球资本的日常雇员或“全球服务阶层”，主要聚居于全球城市（Ball & Nikita, 2014），并吸纳了如北京部分缺乏本地升学优势的“新富”企业家家庭（Young, 2017）、科威特的“务实世界主义者”（Reid & Ibrahim, 2017）以及通过“生育旅游”获取外籍护照的家庭（Wang, 2017）；而在供给侧，英国及苏格兰精英私校海外[[Satellite College|卫星学院]]正加速向无锡、珠海、成都、南京与深圳等中国二线城市扩展，使这些城市成为 GMC 活动的新兴核心舞台。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, p. 111)]]
 
 ---
 
@@ -105,4 +105,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析全球中产阶级如何通过 GEMIS 追求社会区分与资本积累，并细分其“全球服务阶层”构成与中印消费动因（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析全球中产阶级如何通过 GEMIS 追求社会区分与资本积累，细分其“全球服务阶层”构成并追踪其在中国二线城市卫星学院布局中的活动（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, p. 111]]）。
