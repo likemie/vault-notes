@@ -6,21 +6,35 @@ aliases:
 summary: "莱奥诺拉·杜戈尼奇-罗德温基于皮埃尔·布迪厄符号商品经济与场域理论提出的概念，指学校在国际文凭组织网络中因入会年资、考生规模、生源国籍构成、语种选择及文凭形态而累积的符号与经济地位总和。"
 type: concept
 domain: "comparative-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 14
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/global
   - theme/international-schooling
   - theme/sociology-of-education
-related_concepts: []
+related_concepts:
+  - "[[International Baccalaureate]]"
+  - "[[International Education]]"
+  - "[[Champ]]"
+  - "[[Symbolic Capital]]"
+  - "[[International Schools]]"
+  - "[[Transnational Accreditation]]"
+  - "[[Discourse]]"
+  - "[[Extended Essay]]"
+  - "[[Theory of Knowledge]]"
+  - "[[IB Diploma Programme]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Ethnography]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Leonora Dugonjić-Rodwin]]"
+  - "[[Pierre Bourdieu]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-12-15
@@ -30,12 +44,12 @@ updated: 2026-12-15
 ---
 
 > [!def] Candidate Capital
-> **考生资本（Candidate Capital）** 是由社会学者[[Leonora Dugonjić-Rodwin|莱奥诺拉·杜戈尼奇-罗德温]]（Leonora Dugonjić-Rodwin）在研究[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）全球成员学校网络时提出的概念，源自[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）的符号商品经济（economy of symbolic goods）理论。该概念用以刻画各成员学校依据其考生的规模、来源构成与课程参与方式所拥有的资本总量与结构，揭示 IBO 与成员学校之间的交易具有超越单纯经济买卖的显著符号维度，并据此定位学校在全球国际教育场域中的分层位置（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 599–600]]）。
+> **考生资本（Candidate Capital）** 是由社会学者[[Leonora Dugonjić-Rodwin|莱奥诺拉·杜戈尼奇-罗德温]]（Leonora Dugonjić-Rodwin）在研究[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）全球成员学校网络时提出的概念，源自[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）的符号商品经济（economy of symbolic goods）理论。该概念用以刻画各成员学校依据其考生的规模、来源构成与课程参与方式所拥有的资本总量与结构，揭示 IBO 与成员学校之间的交易具有超越单纯经济买卖的显著符号维度，并据此定位学校在全球[[International Education|国际教育]][[Champ|场域]]中的分层位置（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 599–600]]）。
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 将学校层面的考生统计特征转化为可比较的符号资本与经济资本指标，解释同一跨国课程体系内部学校之间的结构性裂隙。
-> - **用途** 揭示“国际学校”标签内部公立学校与私立学校、老牌名校与新进学校之间的权力与声望不平等。
-> - **边界** 侧重于跨国认证机构数据库所映射的学校宏观结构位置，难以单独捕捉学校内部教师话语与日常微观实施策略，需结合田野民族志与历史考察。
+> - **含义** 将学校层面的考生统计特征转化为可比较的[[Symbolic Capital|符号资本]]与经济资本指标，解释同一跨国课程体系内部学校之间的结构性裂隙。
+> - **用途** 揭示“[[International Schools|国际学校]]”标签内部公立学校与私立学校、老牌名校与新进学校之间的权力与声望不平等。
+> - **边界** 侧重于[[Transnational Accreditation|跨国认证]]机构数据库所映射的学校宏观结构位置，难以单独捕捉学校内部教师[[Discourse|话语]]与日常微观实施策略，需结合田野[[Ethnography|民族志]]与历史考察。
 
 ---
 

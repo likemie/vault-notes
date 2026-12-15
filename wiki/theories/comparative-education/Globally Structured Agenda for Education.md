@@ -8,7 +8,7 @@ aliases:
 summary: "罗杰·戴尔提出的批判比较教育学核心理论，主张全球教育趋同并非自愿的普世启蒙文化扩散，而是由全球资本主义体系的内在结构性矛盾（资本积累、国家合法性与社会凝聚力）通过跨国经贸组织自上而下结构化塑造的。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 32
+theory_related_count: 35
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -23,6 +23,8 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Policy Mobility]]"
   - "[[Geopolitics]]"
+  - "[[Social Reproduction]]"
+  - "[[Scale in Higher Education]]"
   - "[[Variable]]"
   - "[[New Public Management]]"
   - "[[Neoliberalism]]"
@@ -30,6 +32,7 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[Research Question]]"
   - "[[Discourse]]"
+  - "[[Transnational Accreditation]]"
 related_theories:
   - "[[World Society Theory]]"
   - "[[World-Systems Theory]]"
@@ -60,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -72,7 +75,7 @@ updated: 2026-11-19
 > - **知识位置** 植根于西方[[Karl Marx|马克思]]主义批判教育社会学、批判地理学与[[World-Systems Theory|世界体系分析]]传统；在比较教育学界，与[[John W. Meyer|约翰·迈耶]]（John W. Meyer）的世界文化理论共同构成当代全球化研究最重要的二元理论对质轴线。
 
 > [!claim] 核心判断
-> 全球化对各民族国家教育系统的影响，本质上是由全球资本主义经济的内在结构性需求（保障资本积累、维系国家合法性、促进社会再生产）所驱动的结构化进程；外部影响并非抽象弥散的文化理念，而是通过跨国经贸协定（如 [[World Trade Organization|WTO]]/[[GATS and Trade in Education Services|GATS]]）、国际金融组织（如[[World Bank|世界银行]]、[[International Monetary Fund|IMF]]）以及区域一体化集团，借助借用、学习、强加、条件限制与协调等多重具体机制，自上而下重塑主权国家的教育优先事项与治理权力配置。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
+> 全球化对各民族国家教育系统的影响，本质上是由全球资本主义经济的内在结构性需求（保障资本积累、维系国家合法性、促进[[Social Reproduction|社会再生产]]）所驱动的结构化进程；外部影响并非抽象弥散的文化理念，而是通过跨国经贸协定（如 [[World Trade Organization|WTO]]/[[GATS and Trade in Education Services|GATS]]）、国际金融组织（如[[World Bank|世界银行]]、[[International Monetary Fund|IMF]]）以及区域一体化集团，借助借用、学习、强加、条件限制与协调等多重具体机制，自上而下重塑主权国家的教育优先事项与治理权力配置。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
 
 ---
 
@@ -95,7 +98,7 @@ updated: 2026-11-19
 > |:-----|:-----|:--------------|
 > | 全球资本主义核心问题 | 理论前提 | 资本积累、国家合法性与社会凝聚力构成的三维结构矛盾，决定了教育改革的动力源。 |
 > | 外部影响八大机制 | 机制工具 | 借用、学习、调和、传播、标准化、依存、强加与条件限制，解释外部压力如何进入国家政策。 |
-> | [[Pluri-Scalar Governance\|多标度治理]] | 空间架构 | 区分超国家、国家与次国家空间尺度，界定教育主权在不同地理层级上的重置。 |
+> | [[Pluri-Scalar Governance\|多标度治理]] | 空间架构 | 区分超国家、国家与次国家[[Scale in Higher Education\|空间尺度]]，界定教育主权在不同地理层级上的重置。 |
 > | [[State Educational Sovereignty\|国家教育主权]] | 核心[[Variable\|变量]] | 评估超国家经贸规制（如 [[World Trade Organization\|WTO]]/[[GATS and Trade in Education Services\|GATS]]）对民族国家教育统筹权的剥夺与再调适。 |
 
 ---
@@ -126,7 +129,7 @@ updated: 2026-11-19
 > |:---------|:---------------|:-----------------|:-----------------|
 > | 命题一：资本积累动力学 (Dale, 1999) | **政策议程的利益取向** 该改革优先服务于经济效率与劳动力商品化，还是公共福利与社会民主？ | 政策文本中对[[Human Capital Theory\|人力资本]]、绩效测验、企业契约与营利性准入的强调频次。 | 若政策指标被劳动力市场竞争率完全主导且伴随财政退缩，支持资本积累结构化解释。 |
 > | 命题二：外部传导机制 (Dale, 1999; [[Argument_Arnove_2009_WorldSystems\|Arnove, 2009]]) | **政策输入的机制类型** 外部影响是通过自发借用、同行学习、资格调和还是硬性条件限制输入的？ | 国际金融贷款合同协议、技术援助专家组组成、附带约束条款清单。 | 明确区分自愿性“学习”与惩罚性“附带条件”，避免将外在强加误读为本土主动理性选择。 |
-> | 多标度空间治理 (Robertson, Bonal, & Dale, 2002) | **空间权力的重配程度** 国家教育筹资、提供与规制职能向哪个空间尺度转移？ | 国际私立财团持股比例、跨国认证机构法律效力、中央教育部审批权变动。 | 区分国家主权的实质削弱与策略性主动利用（如大国借助世贸规则开拓国际生源）。 |
+> | 多标度空间治理 (Robertson, Bonal, & Dale, 2002) | **空间权力的重配程度** 国家教育筹资、提供与规制职能向哪个空间尺度转移？ | 国际私立财团持股比例、[[Transnational Accreditation\|跨国认证]]机构法律效力、中央教育部审批权变动。 | 区分国家主权的实质削弱与策略性主动利用（如大国借助世贸规则开拓国际生源）。 |
 
 ---
 

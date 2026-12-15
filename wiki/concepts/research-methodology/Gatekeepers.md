@@ -14,10 +14,10 @@ aliases:
 summary: "掌控组织边界准入、改革工具转译、政策法定通行与跨国话语限缩的关键权力主体与中介网络；涵盖微观田野准入把关人、中观学校变革把关人（校长）、宏观政策生命周期制度把关人，以及超国家质保法定准入与跨国依附把关人群体。"
 type: concept
 domain: "research-methodology"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 61
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - research-methodology
   - qualitative-research
@@ -31,6 +31,7 @@ tags:
 related_concepts:
   - "[[Discourse]]"
   - "[[Recontextualization]]"
+  - "[[Transnational Accreditation]]"
   - "[[Champ]]"
   - "[[Policy Entrepreneur]]"
   - "[[Discursive Field]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Research Translation]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Output-Oriented Governance]]"
+  - "[[Student Attitude]]"
   - "[[Variable]]"
   - "[[Performativity]]"
   - "[[Heterogeneity]]"
@@ -96,7 +98,7 @@ related_theories:
 confidence: high
 status: draft
 created: 2026-06-01
-updated: 2026-11-11
+updated: 2026-12-15
 ---
 
 ---
@@ -106,7 +108,7 @@ updated: 2026-11-11
 > 1. **微观[[Fieldwork|田野研究]]视阈** 指控制研究者进入现场场所（Access）及维持在场观察的权力裁量者，直接影响数据采集范围与田野安全边界；
 > 2. **中观学校组织变革视阈** 指处于宏观政策与基层教学交汇中枢的学校管理者（如校长），其基于专业信念对自上而下的政策工具实施认知过滤、工时重组与校本[[Recontextualization|再情境化]]转译；
 > 3. **宏观政策生命周期视阈** 指在议程设置、方案设计与法定表决等关口掌控政策选项通行动量的政治领袖、同行专家审查组与法定表决机构；
-> 4. **超国家与跨国治理视阈** 既包括在依附结构中因多重身份重叠而收窄国家可思空间的跨国把关人阶层，也涵盖如[[European Quality Assurance Register for Higher Education|欧洲高等教育质量保障注册局]]（EQAR）等依据统一元标准行使法定准入审查、把守跨国认证公信力关口的超国家制度守门人。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, Ch. 9, p. 199)]]; [[Argument_Altrichter_2019_ZfB|(Altrichter et al., 2019, pp. 20–21)]]; [[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 2–6)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 353–354)]]; [[Argument_Grek_2024_EERJ|(Grek & Russell, 2024)]]
+> 4. **超国家与跨国治理视阈** 既包括在依附结构中因多重身份重叠而收窄国家可思空间的跨国把关人阶层，也涵盖如[[European Quality Assurance Register for Higher Education|欧洲高等教育质量保障注册局]]（EQAR）等依据统一元标准行使法定准入审查、把守[[Transnational Accreditation|跨国认证]]公信力关口的超国家制度守门人。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, Ch. 9, p. 199)]]; [[Argument_Altrichter_2019_ZfB|(Altrichter et al., 2019, pp. 20–21)]]; [[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 2–6)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 353–354)]]; [[Argument_Grek_2024_EERJ|(Grek & Russell, 2024)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 表征了各层级社会组织与决策[[Champ|场域]]边界上的权力守卫与知识过滤中枢，决定谁能进入、何种方案能够推行、何种证据被采纳以及何种话语获得正统地位。
@@ -171,7 +173,7 @@ updated: 2026-11-11
 > **政策[[Recontextualization|再情境化]]与价值过滤机制** 剖析教育宏观治理向微观组织传导的非线性规律，论证管理者价值认同对改革落地与角色重塑的决定性中介效应。
 
 > [!claim] Altrichter, H., et al.; Fend, H.
-> **价值过滤与角色重构机制** [[Helmut Fend|芬德]]（Fend, 2006）与[[Herbert Altrichter|阿尔特里希特]]（Herbert Altrichter）等学者指出，宏观教育政策的落地具有非线性的离散特征，高度依赖基层把关人的再情境化转译。实证调查表明，仅有真正认同[[Output-Oriented Governance|产出导向治理]]工具的把关人，才会主动压缩直接兼课时间、深入课堂开展听课诊断并驱动同侪教学改进；固守传统投入诉求或持怀疑态度的把关人，则会将外部政策工具隔绝于校门之外或进行象征性敷衍，证实把关人的观念形态是决定教育改革实际成效的首要决定[[Variable|变量]]。[[Argument_Altrichter_2019_ZfB|(Altrichter et al., 2019, pp. 20–21, 27–32)]]
+> **价值过滤与角色重构机制** [[Helmut Fend|芬德]]（Fend, 2006）与[[Herbert Altrichter|阿尔特里希特]]（Herbert Altrichter）等学者指出，宏观教育政策的落地具有非线性的离散特征，高度依赖基层把关人的再情境化转译。实证调查表明，仅有真正认同[[Output-Oriented Governance|产出导向治理]]工具的把关人，才会主动压缩直接兼课时间、深入课堂开展听课诊断并驱动同侪教学改进；固守传统投入诉求或持怀疑[[Student Attitude|态度]]的把关人，则会将外部政策工具隔绝于校门之外或进行象征性敷衍，证实把关人的观念形态是决定教育改革实际成效的首要决定[[Variable|变量]]。[[Argument_Altrichter_2019_ZfB|(Altrichter et al., 2019, pp. 20–21, 27–32)]]
 
 ---
 

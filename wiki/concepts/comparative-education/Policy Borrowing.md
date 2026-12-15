@@ -7,7 +7,7 @@ aliases:
 summary: "教育改革选择性参照外部政策经验并在本地重新解释、合法化和变形的过程，是比较教育分析跨国改革流动的核心概念"
 type: concept
 domain: "comparative-education"
-related_count: 141
+related_count: 142
 related_level: 14
 related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -58,6 +58,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Discursive Field]]"
   - "[[School Effectiveness]]"
+  - "[[Transnational Accreditation]]"
   - "[[Public-Private Partnership]]"
   - "[[Knowledge Bank]]"
   - "[[Pragmatic Paradigm]]"
@@ -364,7 +365,7 @@ updated: 2026-12-15
 > **跨国网络行动者扩散与双重收拢机制** 本命题探讨全球化与网络社会下，漫步于世界教育花园的政策借用主体如何超越主权国家官方垄断，以及国际组织如何通过议程垄断封闭本土改革话语。
 
 > [!claim] [[Jason Beech|Beech, J.]]
-> **新型跨国借用行动者与国际机构的双重收拢机制** 杰森·比奇指出，19 世纪由主权国家特派官员垄断的花园采撷式借用，在当代已被四类跨国新型行动者所打破：携带商业方案周游列国的穿梭咨询专家、开辟海外咨询市场兜售[[School Effectiveness|学校效能]]知识的高校国际发展部门、推行[[Bologna Process|博洛尼亚进程]]与跨国认证的超国家区域联盟（如[[EU|欧盟]]），以及通过[[Public-Private Partnership|公私伙伴关系]]接管学校运营与督导的跨国营利性教育服务集团。更为根本的是，以[[World Bank|世界银行]]、经合组织与[[UNESCO|联合国教科文组织]]为代表的多边机构充当“[[Knowledge Bank|知识银行]]”，基于紧迫[[Pragmatic Paradigm|实用主义]]将复杂学术话语简化为包含五大支柱（[[Lifelong Learning|终身学习]]、[[Constructivist Instruction|建构主义教学]]、能力本位、机构自主与评估问责、新教师角色）的统一[[Global Educational Discourse|全球教育话语]]普遍方案。国际机构通过“界定危机”与“提供通用解方”的双重收拢机制，与受援国学术与官僚精英合一的[[Gatekeepers|守门人]]网络相互强化，严重收窄了受援国的政策话语空间与本土改革想象力。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 341–344, 348–353)]]
+> **新型跨国借用行动者与国际机构的双重收拢机制** 杰森·比奇指出，19 世纪由主权国家特派官员垄断的花园采撷式借用，在当代已被四类跨国新型行动者所打破：携带商业方案周游列国的穿梭咨询专家、开辟海外咨询市场兜售[[School Effectiveness|学校效能]]知识的高校国际发展部门、推行[[Bologna Process|博洛尼亚进程]]与[[Transnational Accreditation|跨国认证]]的超国家区域联盟（如[[EU|欧盟]]），以及通过[[Public-Private Partnership|公私伙伴关系]]接管学校运营与督导的跨国营利性教育服务集团。更为根本的是，以[[World Bank|世界银行]]、经合组织与[[UNESCO|联合国教科文组织]]为代表的多边机构充当“[[Knowledge Bank|知识银行]]”，基于紧迫[[Pragmatic Paradigm|实用主义]]将复杂学术话语简化为包含五大支柱（[[Lifelong Learning|终身学习]]、[[Constructivist Instruction|建构主义教学]]、能力本位、机构自主与评估问责、新教师角色）的统一[[Global Educational Discourse|全球教育话语]]普遍方案。国际机构通过“界定危机”与“提供通用解方”的双重收拢机制，与受援国学术与官僚精英合一的[[Gatekeepers|守门人]]网络相互强化，严重收窄了受援国的政策话语空间与本土改革想象力。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 341–344, 348–353)]]
 
 > [!claim] [[Argument_Stone_2020_PolSoc|Stone et al. (2020)]]
 > **对传统政策借用六大假设的系统解构与多标量循环演进** 戴安娜·斯通等系统解构了传统政策[[Transfer Science|转移学]]说的六大核心预设：工业化国家中心与成熟规制偏误、主权国家能力均质对等假定、专业建制化非政府组织参与、正式法治化准入渠道、实证学科与[[Technical Rationality|技术理性]]垄断，以及南北单向线性流动轨迹。斯通等人论证，在当代国际发展合作与全球治理网络中，政策流动已超越主权国家中央部委的双边线性移植：地方城市政府作为独立主体开展跨国借调，全球南方制度创新反向输出至北方发达国家，并依托[[Mutual Learning|互学互鉴]]与[[Triangular Cooperation|三方合作]]拓展了横向知识循环；在行动者维度，既有[[Chicago Boys|芝加哥男孩]]展现的高等教育跨国学术社会化与新自由主义制度实验，也有[[Academic-Administrator Entrepreneurs|学者型官员]]依托双栖资本开辟的行政引进通道，更有以[[Liberation Theology|解放神学]]与[[Paulo Freire|保罗·弗莱雷]]为代表的[[Representational Knowledge|代表性知识]]，凭借道德信念与底层团结从南美反哺成熟西方民主社会的教育与公共治理变革。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 2–13)]]

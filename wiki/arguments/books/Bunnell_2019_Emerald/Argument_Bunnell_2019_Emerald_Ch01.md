@@ -94,11 +94,11 @@ related_persons:
   - "[[Plato]]"
   - "[[John W. Meyer]]"
 related_facts:
+  - "[[National Education]]"
   - "[[ISC Research]]"
   - "[[GATS and Trade in Education Services]]"
   - "[[Nord Anglia Education]]"
   - "[[GEMS Education]]"
-  - "[[National Education]]"
   - "[[PISA]]"
   - "[[Dulwich College International]]"
   - "[[International Schools Association]]"
@@ -125,7 +125,7 @@ updated: 2026-12-15
 > [!concept-lens] 阅读透镜
 > - **对象** 非英语国家提供非东道国课程、至少部分采用英语授课的全球化学校谱系，及其在国际与全球化背景下的教育（Education in an International and Global Context, EIGC）版图中的位置。（pp. 8–10, 16–22）
 > - **张力** 商业市场统计所呈现的 2000–2027 年高速增长繁荣，与学术理论匮乏、传统[[Internationalism|国际主义]]理想消退以及东道国政府监管收紧之间的结构性张力。（pp. 31–35, 42–48）
-> - **贡献** 构建 GEMIS、[[Globalised Non-English Medium of Instruction Schools|全球化非英语授课学校]]（Globalised Non-English Medium of Instruction Schools, GNEMIS）与[[Internationalised National Schools|本国公立教育国际化]]（Internationalised Schooling and National Education, ISNE）三分域分类框架，提炼 2014 年 3 至 4 月新纪元诞生的历史坐标，提出整合需求侧与供给侧资本积累预期的双重保障模型，并确立[[Pierre Bourdieu|布迪厄]]场域、[[Habitus|惯习]]与多维资本分析纲领。（pp. 17–22, 40–50）
+> - **贡献** 构建 GEMIS、[[Globalised Non-English Medium of Instruction Schools|全球化非英语授课学校]]（Globalised Non-English Medium of Instruction Schools, GNEMIS）与[[Internationalised National Schools|本国公立教育国际化]]（Internationalised Schooling and [[National Education]], ISNE）三分域分类框架，提炼 2014 年 3 至 4 月新纪元诞生的历史坐标，提出整合需求侧与供给侧资本积累预期的双重保障模型，并确立[[Pierre Bourdieu|布迪厄]]场域、[[Habitus|惯习]]与多维资本分析纲领。（pp. 17–22, 40–50）
 
 ---
 
