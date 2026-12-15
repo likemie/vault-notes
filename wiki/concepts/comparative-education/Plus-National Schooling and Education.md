@@ -89,3 +89,4 @@ updated: 2026-12-15
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 基于巴林 BMHC 入股 GEMS 教育及新加坡淡马锡、GIC 竞购 Cognita 的案例，提出“超国家学校教育”概念并剖析其“后伦理”治理困境（[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 102–103]]）。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 借用 Buckner and Russell (2013) 的加国家与后国家区分，论证政府资助的国际文凭与剑桥项目仍属附着于国家公立体系之上的并行选项（pp. 596, 604–605）。

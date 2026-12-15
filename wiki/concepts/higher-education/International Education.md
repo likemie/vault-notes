@@ -362,3 +362,4 @@ updated: 2026-12-15
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 划分 EIGC 三类形态与双部门分层，剖析商业化、超国家主权资本与英国[[Satellite College|卫星学院]]出口（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校中的[[Third Culture Kids|第三文化孩子]]个案，揭示东道国主导文化与后殖民分层对国际教育认同的制约。
 > - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 比较澳大利亚 IBDP 与巴西商业双语学校，揭示国际教育选项在后殖民社会中主要服务本地白人中产阶级的社会区隔。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 剖析国际文凭与剑桥课程通过两类公私合作嵌入公立学校体系的动因与成本，论证其仍属加国家附加选项而非后国家替代（pp. 595–605）。

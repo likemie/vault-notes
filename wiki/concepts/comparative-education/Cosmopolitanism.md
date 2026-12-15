@@ -247,3 +247,4 @@ updated: 2026-12-15
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 结合生态正义转向与黑格尔世界精神隐喻，分析美国保守派对世界主义的抵制及国际教育与本土传统对话的可能。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 探讨世界主义作为[[Cultural Capital|文化资本]]促进社会流动与分层（Friedman, 2018），并区分科威特[[International Schools|国际学校]]的务实与忠诚世界主义家长（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 76, 87]]）。
 > - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 对比澳巴两国教育中的草根世界主义与作为文化资本的精英世界主义，揭示国际化课程如何维系殖民以来的社会与种族区隔。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 揭示中产阶层世界主义诉求如何推动政府出资引入国际文凭与 PISA 跨国认证，但课程仍延续欧洲中心等级（pp. 595, 602–604）。

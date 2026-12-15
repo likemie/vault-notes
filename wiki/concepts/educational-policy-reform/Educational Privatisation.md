@@ -89,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 ---
@@ -253,3 +253,4 @@ updated: 2026-12-12
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 考证新西兰教育私有化与教育券倡导的历史线索（如《[[The Scott Report|斯科特报告]]》），辨析公立教育公共性在政治博弈中的守成。
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 揭示北欧福利国家公立高中教育出口中的内生与外生私有化机制，实证剖析市镇离岸公司与私营教育科技中介如何将公立教育资产转化为商业创收工具。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Sellar（2019）与 Hogan and Thompson（2021），剖析商业排名机构、国际招生中介、商超应试练习册与校外补习产业如何嵌入公立教育数据基础设施与日常问责（pp. 2, 6, 12）。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 剖析政府资助私立国际文凭与剑桥课程嵌入公立学校的两类跨国认证合作，揭示印尼试点计划因商业化与不平等被裁定违宪（pp. 595–605）。

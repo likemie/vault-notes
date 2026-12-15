@@ -436,3 +436,4 @@ updated: 2026-12-15
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示商业校去 IB 化，记录 IB 在高端生源、PISA 全球胜任力下的示范价值及 2018 年五十周年之际与非高端部门的割裂（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]–[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, p. 132]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校的[[Third Culture Kids|第三文化孩子]]个案，揭示西方中心课程与东道国后殖民文化对国际情怀的制约。
 > - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 对比墨尔本与巴西的 IB 学校生源及考生国籍统计，论证 IBDP 在澳大利亚主要服务本地高社经非流动白人私校，在巴西则边缘化。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 追踪 2012–2017 年 IB 四大项目增长、十国政府公私合作及考生资本分化，揭示公立体系引入 IB 的高成本与脚本化局限（pp. 596–600）。

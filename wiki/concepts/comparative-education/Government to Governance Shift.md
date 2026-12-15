@@ -36,7 +36,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-07
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -154,3 +154,4 @@ updated: 2026-12-07
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Beech_2015_GSE|Beech and Artopoulos (2015)]] — 追踪多元行动者网络如何绕开国家正式政策部署权力，反思政策借用视角的局限。
 > - [[Argument_Rohde-Liebenau_Graf_2024_EERJ|Rohde-Liebenau and Graf (2024)]] — 结合欧洲与德国学徒制联盟，实证展现国家如何从科层干预演变为多利益相关方联盟的编排者。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 阐明国家从教育提供者退位为标准监管者后，如何通过公私伙伴关系引入国际文凭与剑桥课程提供方参与公立教育治理（pp. 602–603）。

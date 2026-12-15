@@ -3378,5 +3378,11 @@
       "sentence": "曾在纽约居住、后返里约热内卢担任大学教授的非白人父亲 João（有两个孩子），在访谈（2018 年 4 月 10 日）中明确担忧商业双语学校生源的种族与阶层同质性以及陈腐传统主义氛围。",
       "target": "wiki/concepts/science-policy/Homophily.md"
     }
+  ],
+  "wiki/concepts/comparative-education/Transnational Accreditation.md": [
+    {
+      "sentence": "跨国认证课程与 PISA 全球胜任力框架共同诉诸的核心教育理念。",
+      "target": "wiki/facts/new-zealand/CORE Education.md"
+    }
   ]
 }

@@ -298,3 +298,4 @@ updated: 2026-12-15
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 基于全球 158 篇文献系统综述，系统剖析新公共管理市场化体制如何利用基于测验的问责制（TBA）驱动家长择校与生源竞争，并揭示不同行政传统对择校政策的分化折射效应。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析本地中产与新富家庭逃离本土应试体制、选择 [[Globalised English Medium of Instruction Schools|GEMIS]] 追求名校通道与多维资本的择校动机（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
 > - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 比较澳巴两国的择校分化，揭示本地非流动白人中产借国际／双语私校维系区隔，而跨国流动家庭转向选拔性公立名校。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 剖析择校与按生均拨款政策如何催生政府资助国际认证项目的公私合作，并揭示其预设的校际模仿溢出效应缺乏实证支撑（pp. 596, 602–603）。
