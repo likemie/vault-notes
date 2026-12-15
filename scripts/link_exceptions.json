@@ -3215,6 +3215,24 @@
     {
       "sentence": "exegesis]- 耶尼希的评价分寸、耶拿浪漫派朋友圈聚散与谢林态度三变（1798–1807）",
       "target": "wiki/concepts/educational-psychology/Student Attitude.md"
+    },
+    {
+      "sentence": "真正的艺术家一旦着手创作，便会有一股超出个人掌控的外在力量降临，为作品增添超越单纯个人意图的客观要素；这种灵感的造访使艺术家与常人疏离，迫使他在作品中呈现出连自己亦无从完全参透的内涵。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "由此世间其实只存在唯一一件真正的艺术作品，即世界无限性的客观显现，千万件具体作品不过是它的不同化身与范例。",
+      "target": "wiki/concepts/educational-technology/Avatar.md"
+    },
+    {
+      "sentence": "未区分诗与神话，主张搁置理性思维的常规法则，引领人重返幻想的优美混沌与古代诸神绚丽群像",
+      "target": "wiki/concepts/educational-philosophy/Epoché.md"
+    }
+  ],
+  "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md": [
+    {
+      "sentence": "自 1950 年代以来，许多 GEMIS 一直被安全地归类为服务外籍子女、独立于东道国国民教育体系之外的机构。",
+      "target": "wiki/facts/hong-kong/National Education.md"
     }
   ]
 }

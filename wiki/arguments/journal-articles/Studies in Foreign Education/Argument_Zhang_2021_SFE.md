@@ -125,7 +125,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> [[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）项目由国际文凭组织（International Baccalaureate Organization，IBO）于 1968 年在瑞士日内瓦创立，最初面向外交官子女等国际流动儿童提供大学入学资格证书。1991 年引入中国后，IB 主要集中于私立机构且伴随公办国际班禁令与义务教育境外课程收紧；与之形成鲜明对照，1971 年进入美国的 IB 却在公立学校体系中实现大规模扩张，呈现出从精英走向大众的独特路径。究竟哪些联邦教育政策因素推动了 IB 在美国公立学校的快速发展？大规模公立化实施对美国教育质量、教育公平、学校国际化与[[Teacher Quality|教师质量]]产生了何种实证影响？美国社会围绕 IB 的本土争议又在多大程度上影响了其发展轨迹？
+> [[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）项目由国际文凭组织（International Baccalaureate Organization，IBO）于 1968 年在瑞士日内瓦创立，最初面向外交官子女等国际流动儿童提供大学入学资格证书。1991 年引入中国后，IB 主要集中于私立机构且伴随公办国际班禁令与义务教育境外课程收紧；与之形成鲜明对照，1971 年美国第一所私立 IB 高中[[United Nations International School|联合国国际学校]]（United Nations International School，UNIS）在纽约成立后，IB 却在美国公立学校体系中实现大规模扩张，呈现出从精英走向大众的独特路径。究竟哪些联邦教育政策因素推动了 IB 在美国公立学校的快速发展？大规模公立化实施对美国教育质量、教育公平、学校国际化与[[Teacher Quality|教师质量]]产生了何种实证影响？美国社会围绕 IB 的本土争议又在多大程度上影响了其发展轨迹？
 
 > [!claim] 核心主张
 > IB 能在美国公立学校快速发展，主要得益于美国联邦政府在提质促公平、问责标准化、提升全球[[Competitiveness|竞争力]]与推进教育国际化四条政策主线上的长期支持。借由地方分权留出的空间与联邦直接拨款，IB 在公立学校大规模落地后，不仅维持了高于全美平均的大学入学、保留与毕业水平，还明显改善了低收入与少数族裔学生的升学机会，带动学校走向国际化并促进教师专业成长。尽管本土传统派、中产家长与地方保守派发起了[[Culture War|文化战争]]式的抵制，但在[[Neoliberalism|新自由主义]]与[[Pragmatic Paradigm|实用主义]]主导的政策共识下，这些异议始终停留在主流之外，IB 仍在争议中持续扩展。
@@ -193,7 +193,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 《中小学教育法》的拨款自主权帮 IB 走出财政危机并打入公立校
 
 > [!case] 1965–1999 年：从财政危机到公立校采纳 IB 的起步过程
-> - **IBO 70 年代财政困境与北美转机** 福特基金会与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）是 IBO 早期主要资金来源。20 世纪 70 年代，福特基金会资助耗尽且 IBO 与 UNESCO 合作关系破裂，导致 IBO 整个 70 年代深陷财政困难、增长缓慢；70 年代后期 IBO 尝试向学校和学生收费自救（Tarc, 2009, p. 53）。1980–1985 年，北美地区 IB 学校数量扩张至原先的 300%，最大增量来自美国，迅速帮助 IBO 走出财政危机（[[Argument_Peterson_1987_OpenCourt|Peterson, 1987, pp. 45–49]]）。
+> - **IBO 70 年代财政困境与北美转机** [[Ford Foundation|福特基金会]]与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）是 IBO 早期主要资金来源。20 世纪 70 年代，福特基金会资助耗尽且 IBO 与 UNESCO 合作关系破裂，导致 IBO 整个 70 年代深陷财政困难、增长缓慢；70 年代后期 IBO 尝试向学校和学生收费自救（Tarc, 2009, p. 53）。1980–1985 年，北美地区 IB 学校数量扩张至原先的 300%，最大增量来自美国，迅速帮助 IBO 走出财政危机（[[Argument_Peterson_1987_OpenCourt|Peterson, 1987, pp. 45–49]]）。
 > - **ESEA 立法初衷与 Title I 拨款结构** 1965 年，民主党总统林登·约翰逊（Lyndon Johnson）以对贫困宣战（War on Poverty）为核心施政方针，推动国会通过《中小学教育法》（ESEA），旨在保障贫困儿童平等的受教育机会。法案核心为第一款（[[Title I of the Elementary and Secondary Education Act|Title I]]），依据学校接收低收入儿童的数量划拨联邦资助；为发挥最大效用，筹划者将资金拨给由公共机构控制与分派、为公私立学校儿童提供服务的项目，而不直接交给学校（Bailey & Mosher, 1968, pp. 235–266）。
 > - **地方自主权如何转化为 IB 早期财源** ESEA 开启了联邦政府通过财政拨款大规模介入地方教育事务的先河，但受地方分权传统制约，联邦仅要求 Title I 学校将资金用于提升教育质量的项目，未对具体采纳何种项目作硬性规定。这一松散管理结构使地方学校得以合法使用联邦拨款开设 IB 项目，间接为 IBO 早期运营提供了重要财政来源。
 > - **80–90 年代质量焦虑与市场定位扩散** 20 世纪 80 年代，公众普遍不满北美高中卓越标准下降，共和党政府国家处于危机中的政策话语加深了焦虑，促使学校寻找提升学术标准的替代方案，学术严谨的 IBDP 由此获大量学校采纳（[[Argument_Peterson_1987_OpenCourt|Peterson, 1987, p. 137]]）。90 年代，越来越多学业薄弱的城区学校将 IBDP 视为改进质量的工具，同时吸引寻求市场定位的[[Magnet Schools|磁石学校]]（Magnet School）及对美国[[Advanced Placement Program|大学先修课程]]（Advanced Placement，AP）极度不满的学校，推动美国 IB 学校在 1999 年达到 268 所（Hill, 2006, p. 57）。

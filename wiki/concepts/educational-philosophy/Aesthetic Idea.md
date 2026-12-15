@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-15
-updated: "2026-11-22"
+updated: 2026-12-15
 ---
 
 ---
@@ -134,7 +134,7 @@ updated: "2026-11-22"
 
 > [!dev-timeline] 概念演变
 > - **1790** — 康德在《判断力批判》第 49 节系统界定审美理念，阐释[[Aesthetic Genius|天才]]与想象力的自由构型。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 30)]]
-> - **1800** — 谢林将审美理念客体化为艺术[[Document|文献]]，视为绝对同一性的客观显现。
+> - **1800** — 谢林在《先验唯心论体系》中呼应康德审美理念，论证真正艺术品内含意识与无意识的永恒抗衡，因而具备[[Infinite Interpretability of Art|无限可阐释性]]并成为绝对同一性的客观显现。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 72–73)]]
 > - **1930 年代** — 卡西尔与海德格尔分别借符号形式与大地概念，延续审美理念抗拒科学抽象的深度。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 154–155)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, p. 182)]]
 > - **1970** — 阿多诺在《[[Aesthetic Theory|美学理论]]》中将审美理念重构为艺术的谜题特征，为现代主义[[Aesthetic Negativity|否定美学]]确立理论支点。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 205–206)]]
 
@@ -153,10 +153,11 @@ updated: "2026-11-22"
 > | [[Judgment of Taste]] | 概念 | 审美理念是鉴赏判断中想象力与知性自由游戏在表象层面的对应机制。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, p. 30)]] |
 > | [[Aesthetic Truth]] | 概念 | [[Alexander Gottlieb Baumgarten|鲍姆加登]]想象力的丰富性概念预示了康德审美理念的认识论内涵。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 11)]] |
 > | [[The Nonidentical]] | 概念 | 阿多诺美学中通过作品谜题特征抵御概念同一性暴力的非对称核心。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 205–206)]] |
+> | [[Infinite Interpretability of Art]] | 概念 | 谢林在《先验唯心论体系》中承接康德审美理念提出的艺术作品无限意义开放性命题。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 72–73)]] |
 > | [[Immanuel Kant]] | 人物 | 提出审美理念概念并开启现代艺术诠释学范式的启蒙哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, p. 30)]] |
 > | [[Theodor Adorno]] | 人物 | 将审美理念重构为艺术谜题特征与否定辩证法维度的批判哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 205–206)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 阐释审美理念演进：[[Argument_Hammermeister_2002_Cambridge_Ch01|第 1]]–[[Argument_Hammermeister_2002_Cambridge_Ch02|2 章]]析[[Alexander Gottlieb Baumgarten|鲍姆加登]]与康德；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析卡西尔与卢卡奇；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔大地概念；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]析阿多诺作品谜题特征与康德渊源（pp. 205–206）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 阐释审美理念演进：[[Argument_Hammermeister_2002_Cambridge_Ch01|第 1]]–[[Argument_Hammermeister_2002_Cambridge_Ch02|2 章]]析[[Alexander Gottlieb Baumgarten|鲍姆加登]]与康德；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]析谢林对审美理念的客体化承接（pp. 72–73）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析卡西尔与卢卡奇；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔大地概念；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]析阿多诺作品谜题特征与康德渊源（pp. 205–206）。

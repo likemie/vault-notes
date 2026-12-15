@@ -1489,6 +1489,14 @@
         "FLIBS"
       ]
     },
+    "Ford Foundation": {
+      "path": "wiki/facts/us/Ford Foundation.md",
+      "names": [
+        "Ford Foundation",
+        "福特基金会",
+        "福特基金"
+      ]
+    },
     "Forschungsmonitor Schule": {
       "path": "wiki/facts/germany/Forschungsmonitor Schule.md",
       "names": [
@@ -3465,6 +3473,15 @@
         "United Kingdom Metascience Unit",
         "英国元科学单元",
         "UK Metascience Unit"
+      ]
+    },
+    "United Nations International School": {
+      "path": "wiki/facts/us/United Nations International School.md",
+      "names": [
+        "United Nations International School",
+        "联合国国际学校",
+        "纽约联合国国际学校",
+        "UNIS"
       ]
     },
     "United States Congress": {

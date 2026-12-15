@@ -97,7 +97,7 @@ updated: 2026-12-15
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
-> - **跨国高端[[International Schools|国际学校]]网络** 提供涵盖[[International Baccalaureate|国际文凭组织]]课程（IB）、英国剑桥课程（CIE）与美式高级先修课程（AP）的全学段高端私立办学服务。
+> - **跨国高端[[International Schools|国际学校]]网络** 提供涵盖[[International Baccalaureate|国际文凭组织]]课程（IB）、英国剑桥课程（CIE）与美式高级先修课程（AP）的全学段高端私立办学服务；在迪拜市场率先推行三级分层（Three-Tier / 航空公司式与酒店式）办学模式，涵盖年费仅 450 英镑的平价校（如 Our Own English High School）、英国 A-Level 文法风格中端校与 [[IB Diploma Programme|IBDP]] 超高端校，成为行业垂直裂变的先驱。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 61)]]
 > - **主权政府教育改革咨询服务** 突破传统办学边界，直接向多国教育部出售课程标准包、督导评估系统及[[School Effectiveness|学校效能]]解决方案，成为非国家[[Policy Brokerage|政策中介]]。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 344)]]
 > - **教师专业发展与国际倡导** 设立自有教师培训学院，并通过全球教师奖重塑全球教育公共议程与声誉资本。
 
@@ -134,3 +134,4 @@ updated: 2026-12-15
 > | [[Argument_Beech_2009_GlobalGarden\|Beech (2009b)]] | 考察 GEMS 横跨 7 国运营 65 所[[International Schools\|国际学校]]并向政府输出咨询的跨国运作，以此论证全球多标度网络对传统国家借用垄断的彻底解构。 |
 > | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 将 GEMS 的 5,000 校全球扩张目标及迪拜威灵顿国际学校 2009 年初获 IBDP 授权作为营利性跨国学校网络与 IB 融合、服务[[Transnational Capitalist Class\|跨国资产阶级]]再生产的代表案例（p. 352）。 |
 > | [[Argument_Bunnell_2019_Emerald\|Bunnell (2019)]] | 记录 2014 年 10 月巴林主权财富基金入股 GEMS 20% 股权及高管关于行业抗衰退韧性的论述，剖析“非理想主义”新纪元跨国教育融资的伦理悖论与供给侧保障预期（[[Argument_Bunnell_2019_Emerald_Ch01\|Ch. 1, pp. 41, 45]]）。 |
+> | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2)]] | 将 GEMS 确立为“单一场域双部门”市场垂直分层模式的先驱，剖析其迪拜平价校（年费 450 英镑）、A-Level 中端校与 IBDP 超高端校三级产品矩阵（p. 61）。 |

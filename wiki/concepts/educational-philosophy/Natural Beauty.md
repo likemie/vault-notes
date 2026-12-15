@@ -43,7 +43,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-22
+updated: 2026-12-15
 ---
 
 ---
@@ -79,6 +79,7 @@ updated: 2026-11-22
 
 > [!feature] 现代美学谱系中的五大流变特征
 > - **康德的直接利害优位与宛若自然** 康德承袭柏拉图《蒂迈欧篇》、普罗提诺至托马斯·阿奎那的古典传统，将自然美置于艺术美之上，因为自然美诉诸直接的利害关切，而艺术总在题材与观者间夹杂人为中介，优美艺术因而必须宛若自然（*CJ*, §45；萨利姆·凯马尔 Salim Kemal 曾基于艺术与道德的纽带质疑此等级过于僵固，但不足以彻底颠倒之）。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 25, 35, 221 n.15)]]
+> - **谢林与索尔格的等级颠覆** 谢林在《先验唯心论体系》（1800）中率先颠覆康德《判断力批判》第 46 节“自然借天才为艺术立法”的次序，断言自然的有机产物即便为美亦纯属偶然，绝不可能为艺术立法，唯有完满形态的艺术作品才是评判自然之美的原则与尺度；[[Karl Wilhelm Ferdinand Solger|索尔格]]（Karl Wilhelm Ferdinand Solger）在《美学讲演录》开篇亦承接此说。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 73)]]
 > - **黑格尔的精神优位与暗示定位** 自然缺乏主观意识与客观真理性，自然美被视为精神艺术美的折射，仅在体系边缘保留“对概念的暗示”（13. 174）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 93)]]
 > - **叔本华的偶然杂质过滤** 艺术美与自然美同源通达柏拉图理念，艺术美仅在于替主体预先滤除自然界中伴随的偶然杂质。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 122)]]
 > - **尼采与卢卡奇的主体中心排除** 尼采基于拟人化权力感排斥自然他者，卢卡奇基于艺术呈现社会总体的典型性要求，均将自然美完全排斥在严肃审美范畴之外。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 149)]]；[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 166–167)]]
@@ -147,6 +148,7 @@ updated: 2026-11-22
 
 > [!dev-timeline] 概念演变
 > - **1790 — 康德确立自然美优位与崇高** 康德承袭古典至中世纪“美宽于艺术”的传统，在《判断力批判》中基于直接利害关切赋予自然美高于艺术美的优位，要求优美艺术宛若自然（*CJ*, §45）。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 25, 35, 221 n.15)]]
+> - **1800 — 谢林颠覆自然美高于艺术美的次序** 谢林在《先验唯心论体系》中反驳康德“自然借天才为艺术立法”，断言自然有机产物之美纯属偶然，唯有完满艺术作品才是评判自然之美的原则与尺度（索尔格《美学讲演录》第 1 页亦承接此说）。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 73)]]
 > - **1818–1835 — 黑格尔确立艺术美优位与自然美边缘化** 黑格尔在美学体系中界定美为精神之美的艺术，将自然美降为缺乏自我意识的次级折射，仅保留“对概念的暗示”。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 92–93)]]
 > - **1819 — 叔本华的同源纯化与偶然杂质过滤** 叔本华认为自然美与艺术美同能通达理念，艺术美在于滤除了自然美中的偶然杂质。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 122)]]
 > - **1888 — 尼采拟人化美感与自然美排除** 尼采在《偶像的黄昏》宣称“只有人是美的”，把美感归结为人类权力感与生命冲动的投射，排除了自然他者。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 149)]]
@@ -173,9 +175,10 @@ updated: 2026-11-22
 > | [[Nietzsche's Aesthetics]] | 理论 | 以拟人化权力感垄断美感定义并彻底排斥自然美的晚期美学纲领 [[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, p. 149)]]。 |
 > | [[Adorno's Aesthetics]] | 理论 | 在黑格尔之后重新把自然美纳入美学以抗衡技术理性与生产资源化 [[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, p. 206)]]。 |
 > | [[Immanuel Kant]] | 人物 | 承袭古典传统、基于直接利害关切将自然美置于艺术美之上的哲学家 [[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 25, 35)]]。 |
+> | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 在《先验唯心论体系》中率先颠覆康德次序、主张以完满艺术作为评判自然美尺度的哲学家 [[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 73)]]。 |
 > | [[Georg Wilhelm Friedrich Hegel]] | 人物 | 主张自然美是艺术美折射的哲学家 [[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 93)]]。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]析康德自然美优位；第 5 章析黑格尔降阶；[[Argument_Hammermeister_2002_Cambridge_Ch06|第 6]]、[[Argument_Hammermeister_2002_Cambridge_Ch07|7]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8 章]]析叔本华、尼采与卢卡奇；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]析阿多诺非同一性痕迹。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]析康德自然美优位；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]析谢林与索尔格对自然美优先次序的颠覆；第 5 章析黑格尔降阶；[[Argument_Hammermeister_2002_Cambridge_Ch06|第 6]]、[[Argument_Hammermeister_2002_Cambridge_Ch07|7]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8 章]]析叔本华、尼采与卢卡奇；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]析阿多诺非同一性痕迹。

@@ -56316,6 +56316,16 @@
     "subtype": "organization"
   },
   {
+    "title": "Ford Foundation",
+    "type": "fact",
+    "path": "wiki/facts/us/Ford Foundation.md",
+    "aliases": [
+      "福特基金会",
+      "福特基金"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Homebrew Computer Club",
     "type": "fact",
     "path": "wiki/facts/us/Homebrew Computer Club.md",
@@ -57063,6 +57073,17 @@
       "关于国际文凭的真相",
       "Truth About IB",
       "TruthAboutIB2"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "United Nations International School",
+    "type": "fact",
+    "path": "wiki/facts/us/United Nations International School.md",
+    "aliases": [
+      "联合国国际学校",
+      "纽约联合国国际学校",
+      "UNIS"
     ],
     "subtype": "organization"
   },
