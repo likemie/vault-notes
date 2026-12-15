@@ -59,6 +59,7 @@ updated: 2026-12-15
 > [!finding-cards] 精英再生产与跨国扩张机制
 > - **高度集中的精英准入通道** Reeves et al. (2017) 的实证研究表明，九所克拉伦登公学的校友进入英国精英阶层的概率为其他任何学校校友的 94 倍，且即使未经过牛津、剑桥或私人俱乐部，仍保留着显著的精英阶层准入优势。[[Argument_Bunnell_2019_Emerald_Ch03|(Reeves et al., 2017；引自 Bunnell, 2019, Ch. 3, pp. 82–83)]]
 > - **面向新兴中产的[[Soft Power|软实力]]与海外分校** 威斯敏斯特公学拟自 2020 年起在成都等地开设 6 所讲授中国国家课程的分校作为软实力倡议（Phillips, 2017），拉格比公学则于 2018 年进驻泰国；这类品牌极易被中印等国新兴中产视为通往成功的确定性保障。[[Argument_Bunnell_2019_Emerald_Ch03|(Bunnell, 2019, Ch. 3, pp. 82–83)]]
+> - **教育社会学研究的两极化参照** 在教育社会学探究中，英格兰本土的克拉伦登委员会学校与“薄弱学校”往往构成研究集中的两个极端，而这些精英公学在海外设立的[[Satellite College|卫星学院]]则处于被忽视的“中间行动者”位置。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 111–112)]]
 
 > [!stat-cards]- 核心规模与实证指标
 > - **9** 克拉伦登委员会涵盖的英国顶尖精英公学总所数。[[Argument_Bunnell_2019_Emerald_Ch03|(Bunnell, 2019, Ch. 3, p. 82)]]
@@ -76,4 +77,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析克拉伦登公学凭借 94 倍精英准入声望向中国与泰国开设卫星分校，以满足新兴中产对成功保障与符号资本的需求（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 82–83]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析克拉伦登公学借 94 倍精英准入声望向中泰开设分校（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 82–83]]），并指出社会学对其与薄弱学校的两极化关注使海外卫星学院沦为“中间行动者”（[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 111–112]]）。

@@ -171,7 +171,7 @@ issuing_organization: ""
 
 > [!feature] 流动学习者、文化杂糅与全球—地方张力
 > - **IB 的全球规模与跨国可迁移性** 全球化带来了距离的消逝（Walker, 2010, p. 69），IB 在 150 个国家约 4000 所学校为超过 600 万名 3 至 19 岁学生提供四类项目（IB, 2017a），其 IBDP 文凭获全球高校广泛认可（IB, 2017b），成为跨国流动家庭的重要教育选择。
-> - **TCK 的跨文化敏捷性与居间悖论** 跨国生活使许多 IB 学生具备在多元文化参照系间切换的跨文化能力（Bennett, 1993, 2008；Willis et al., 1994），但返乡时亦可能遭遇逆向文化休克。学界对文化杂糅（Bhabha, 1994）的评价已从早期的边缘焦虑形象（Park, 1928；Stonequist, 1935）转向赞赏其跨界协商的优越文化智力（Hoogvelt, 1997, p. 158）。
+> - **TCK 的跨文化敏捷性与居间悖论** 跨国生活使许多 IB 学生具备在多元文化参照系间切换的[[Intercultural Competence|跨文化能力]]（Bennett, 1993, 2008；Willis et al., 1994），但返乡时亦可能遭遇逆向文化休克。学界对[[Cultural Hybridity|文化杂糅]]（Bhabha, 1994）的评价已从早期的边缘焦虑形象（Park, 1928；Stonequist, 1935）转向赞赏其跨界协商的优越文化智力（Hoogvelt, 1997, p. 158）。
 > - **全球与地方的协调难题** [[Delors Report|德洛尔报告]]（Delors, 1998, p. 17）与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）2001 年、2005 年文化多样性公约均指出，教育面临的核心张力在于使学习者在不丧失本土根基的前提下成为世界公民；保罗·塔克（Paul Tarc）进一步揭示了 IB 在追求现代和平理想与满足多国大学入学标准之间的运作张力（Tarc, 2009, pp. 23–25）。
 
 > [!sub-claim] 2. IB 官方认为学校文化背景不重要，批判学者反对这一看法

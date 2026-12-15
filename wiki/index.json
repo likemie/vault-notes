@@ -887,6 +887,16 @@
     ]
   },
   {
+    "title": "Cultural Hybridity",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Cultural Hybridity.md",
+    "aliases": [
+      "文化杂糅",
+      "文化混杂",
+      "Hybridity"
+    ]
+  },
+  {
     "title": "Cultural Nationalism vs. Political Nationalism",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Cultural Nationalism vs. Political Nationalism.md",
@@ -1630,6 +1640,16 @@
       "校外无形精神力量",
       "Intangible, Impalpable, Spiritual Forces",
       "Spiritual Forces in Education"
+    ]
+  },
+  {
+    "title": "Intercultural Competence",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Intercultural Competence.md",
+    "aliases": [
+      "跨文化能力",
+      "跨文化胜任力",
+      "Intercultural Competency"
     ]
   },
   {

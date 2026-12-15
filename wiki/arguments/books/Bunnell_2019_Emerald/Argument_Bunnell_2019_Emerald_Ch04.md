@@ -269,7 +269,7 @@ updated: 2026-12-15
 > [[OECD]] 的 PISA 测试将测评重心拓展至[[Global Competence|全球胜任力]]与[[Creativity|创造性思维]]，促使发展中国家在公共教育体系内部引入带有[[International-mindedness|国际情怀]]的国际课程。（pp. 112–113）
 
 > [!warrant] PISA 测评转向全球胜任力提升国际课程示范价值
-> 自 2000 年起每三年实施一次的 PISA 测试（2015 年两小时测试覆盖 72 个国家逾 50 万名 15 岁学生）于 2018 年纳入[[PISA Global Competence|全球胜任力测评]]，考察青少年理解[[Multiculturalism|多元文化]]与视角的能力，并涉及虚假新闻、全球变暖与种族主义等议题（Atack, 2018）。尽管 2018 年初仅 28 国选择参加该项测试（Hazell, 2018），但 2021 年（拟纳入创造性思维）与 2023 年测试预计将促使更多国家加入。由于体验式学习项目（如 国际文凭大学预科项目（[[IB Diploma Programme|International Baccalaureate Diploma Programme]], IBDP）必修的创造、行动与服务（Creativity, Activity and Service, [[Chinese Academy of Sciences|CAS]]）板块，Hayden & McIntosh, 2018）高度契合上述测评取向，GEMIS 得以向希望在后续评估中取得佳绩的政府提供支持与可借鉴实践。（pp. 112–113）
+> 自 2000 年起每三年实施一次的 PISA 测试（2015 年两小时测试覆盖 72 个国家逾 50 万名 15 岁学生）于 2018 年纳入[[PISA Global Competence|全球胜任力测评]]，考察青少年理解[[Multiculturalism|多元文化]]与视角的能力，并涉及虚假新闻、全球变暖与种族主义等议题（Atack, 2018）。尽管 2018 年初仅 28 国选择参加该项测试（Hazell, 2018），但 2021 年（拟纳入创造性思维）与 2023 年测试预计将促使更多国家加入。由于体验式学习项目（如 国际文凭大学预科项目（[[IB Diploma Programme|International Baccalaureate Diploma Programme]], IBDP）必修的创造、行动与服务（Creativity, Activity and Service, CAS）板块，Hayden & McIntosh, 2018）高度契合上述测评取向，GEMIS 得以向希望在后续评估中取得佳绩的政府提供支持与可借鉴实践。（pp. 112–113）
 
 > [!case] 埃及 2030 愿景下的公立国际学校试点（p. 113）
 > 埃及教育部于 2018 年 9 月宣布配合埃及 2030 愿景在全国开设九所中等收费公立国际学校，直接引入 IB 与[[Advanced Placement Program|大学先修课程]]（Advanced Placement, AP）（*Egypt Today*），展现出国际测评议程演进与地方公共教育供给国际化之间的潜在关联。
