@@ -2,57 +2,95 @@
 title: Post-colonial Theory
 aliases:
   - 后殖民理论
-summary: "一种处理殖民主义文化遗产的批判理论，审视帝国主义意识形态如何通过知识生产、价值支配和身份建构延续对非西方群体的压制与边缘化。"
+summary: "审视殖民主义文化遗产及其在当代话语、知识生产与教育制度中延续的批判理论；通过剖析东方主义他者建构、文化纯洁性边界与亚属多元声音的抵抗，揭示西方价值如何在形式殖民结束后继续维持全球与地方等级秩序。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 7
+theory_related_count: 0
 theory_related_level: 0
 theory_related_stars: "☆"
 theory_related_color: "#e5e7eb"
 domain: "educational-philosophy"
-related_count: 7
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
 tags:
   - theory/critical
   - theory/postcolonial
-related_concepts:
-  - "[[Discourse]]"
-  - "[[Heterogeneity]]"
-related_theories:
-  - "[[Postmodernism]]"
-  - "[[Critical Theory]]"
-  - "[[Queer Theory]]"
-  - "[[Orientalism]]"
+related_concepts: []
+related_theories: []
 related_methods: []
+related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments:
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02]]"
+related_arguments: []
 confidence: medium
-status: draft
+status: active
 created: 2026-06-17
-updated: 2026-10-22
+updated: 2026-12-15
 ---
-
-> [!def] Post-colonial Theory
-> 后殖民理论与[[Postmodernism\|后现代主义]]有亲缘性，处理后殖民社会的经验（通常通过电影、文学、文化研究、政治和社会科学）和殖民主义的文化遗产。它审视帝国主义、支配和压制的意识形态与[[Discourse|话语]]的后效——包括西方价值观的支配和非西方价值观的去合法化——及其对参与者日常生活经验的实质性影响（materiality）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02\|(Cohen et al., 2011, pp. 412–413)]]
-
-> [!concept-lens] 概念透镜
-> - **含义** 殖民主义不仅是一个历史事件，更是一套持续运作的话语和意识形态系统——即使在正式殖民结束后，西方知识体系和价值观仍然以"普适性"为名支配着非西方社会对自身的理解。后殖民理论的任务是揭示、批判和解构这一延续。
-> - **用途** 为教育研究提供分析工具，追问课程中的知识选择是否在延续殖民话语（如西方文学被呈现为"世界文学"、西方科学被呈现为"现代科学"），以及教育如何再生产"西方/非西方"的等级关系。
-> - **边界** 后殖民理论主要处理殖民主义的话语和文化遗产，不直接解释其他形式的压迫（如阶级、性别），但它与其他[[Critical Theory\|批判理论]]（女性主义、[[Queer Theory\|酷儿理论]]、批判种族理论）在交叉分析中互补。
 
 ---
 
-> [!feature] 核心要素
-> - **[[Orientalism\|东方主义]]（Orientalism）** Said（1978）的奠基性概念——西方学术和文化传统如何将非西方群体系统性地建构为"他者"（the other），即神秘的、落后的、需要被西方文明教化的对象。东方主义不是关于东方的客观知识，而是**权力和知识的共谋**。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02\|(Cohen et al., 2011, pp. 412–413)]]
-> - **多元声音与[[Heterogeneity\|异质性]]的价值化** Babha（1994, p. 113）主张后殖民社会中的多元声音和异质性不应被视为"问题"或"落后"，而应被价值化——这些声音本身就是对单一支配叙事的抵抗。
-> - **抵抗边缘化** 后殖民理论关注后殖民社会中的群体如何抵抗被边缘化——不仅是政治抵抗，更是文化和[[Discourse|话语]]层面的抵抗。
-> - **身份的建构** 在殖民和新殖民条件下，身份的建构是一个持续的斗争过程——被殖民者如何在被强加的身份（他者）和自我定义的身份之间协商。
+> [!theory-position] 理论定位
+> - **解释对象** 殖民主义文化遗产、帝国主义支配[[Discourse|话语]]的后效，以及西方价值观对非西方社会知识、身份与日常经验的持续塑形。
+> - **理论问题** 回应形式殖民统治结束后西方知识与文化标准仍被包装为普适基准的现实困境，追问教育与文化制度如何再生产西方中心等级与种族、社会排斥。
+> - **理论类型** [[Critical Theory|批判理论]]与文化话语[[Analytic Framework|分析框架]]。
+> - **知识位置** 属于当代批判人文与社会理论传统，与[[Postmodernism|后现代主义]]存在亲缘性，并与女性主义、[[Queer Theory|酷儿理论]]及批判种族理论在交叉分析中形成互补。
+
+> [!claim] 核心判断
+> 殖民主义在政治主权更迭后仍以话语、知识选择与文化等级的形式持续运作，将非西方群体建构为有待教化或受污染的他者；解放性的批判实践必须揭示西方普适性宣称背后的权力共谋，并赋予后殖民社会中多元声音与[[Heterogeneity|异质性]]以正当价值。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, pp. 412–413)]]; [[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
 
 ---
 
-> [!case] 应用案例索引
-> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02\|Cohen et al. (2011, pp. 412–413)]] — 后殖民理论被列为[[Critical Theory\|批判理论]]伞下的重要取向，Said 的[[Orientalism\|东方主义]]和 Babha 的多元声音是核心概念。
+> [!theory-origin] 提出者如何形成理论
+> - **提出者与原始文本** 爱德华·萨义德（Edward Said）在《[[Orientalism|东方主义]]》（1978）中确立核心分析起点，霍米·巴巴（Homi Bhabha）进一步发展出混合性与亚属抵抗视角（Bhabha, 1994, 2015）。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
+> - **原初问题** 解释帝国主义在政治统治形式结束后，如何继续借助文学、电影、学术研究与教育课程维持西方价值观的支配地位，并将非西方价值观去合法化。
+> - **理论资源与材料** 依托福柯式话语与权力分析、比较文学文本、电影与文化研究档案，以及后殖民社会的教育与种族排斥史。
+> - **形成路径** 通过剖析西方学术与文化传统如何将东方系统性建构为神秘、落后的他者，证明客观知识宣称与帝国权力之间存在结构性共谋，并据此拓展至对日常物质经验与身份协商的分析。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, pp. 412–413)]]
+
+---
+
+> [!theory-constructs] 关键概念与理论构件
+> | 构件 | 类型 | 在理论中的功能 |
+> |:-----|:-----|:--------------|
+> | [[Orientalism\|东方主义]] | 机制 | 揭示西方学术与文化传统如何将非西方群体建构为有待教化的他者，实现权力与知识的共谋。 |
+> | 多元声音与[[Heterogeneity\|异质性]] | 规范构件 | 主张将后殖民社会中的多元声音视为对单一支配叙事的抵抗，反对将其贬低为落后或混乱。 |
+> | 宗主国近距认同与亚属疏离 | 空间-文化机制 | 解释后殖民精英如何在亲近西方宗主国的同时，与地理邻近但遭文化贬抑的本土群体保持距离。 |
+> | 身份协商 | 过程 | 刻画被殖民者在外部强加的他者身份与自我定义之间的持续抗争。 |
+
+---
+
+> [!theory-proposition] 命题一｜帝国话语通过他者建构将西方价值观确立为普适标准并贬抑非西方知识
+> 殖民支配延续至今的关键在于话语与知识的共谋机制。西方传统通过[[Orientalism|东方主义]]叙事将非西方社会界定为神秘、落后且需要教化的他者，从而在日常物质生活与学校课程中把西方文学、科学与价值观包装为普适基准，使非西方经验遭到去合法化。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, pp. 412–413)]]
+
+> [!example|notitle]
+> 在学校课程设置中，欧洲与北美文学、科学史常被直接命名为世界文学或现代科学，而本土历史与原住民知识则被归入地方性补充或彻底缺席。
+
+> [!theory-proposition] 命题二｜后殖民社会中的世界主义与精英教育实践依托宗主国认同与亚属排斥维持阶层边界
+> 在后殖民教育场域中，表面标榜开放的世界主义实践往往围绕向西方宗主国靠拢与维持文化纯洁性运转。精英学校与优势阶层通过吸纳宗主国语言与国际课程凭证兑换[[Symbolic Capital|符号资本]]，同时在文化与空间上疏离地理邻近但被视为低俗或受污染的本土亚属群体；唯有植根日常跨文化共处的草根世界主义与多元声音，才构成对单一支配叙事的实质抵抗。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, pp. 412–413)]]; [[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
+
+> [!example|notitle]
+> 澳大利亚老牌私立学校以法语和 [[IB Diploma Programme|IB 文凭项目]]维持本地白人中产的阶层与文化纯洁性，而巴西高收费商业双语私立学校则借助高学费与英美文化符号形成白人封闭空间，将跨国归国非白人家庭推向生源更多元的公立名校。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
+
+---
+
+> [!theory-use] 框架入口
+> - **研究问题** 适合追问课程知识选择是否在延续殖民话语、国际化教育如何再生产西方／非西方等级，以及边缘群体如何展开话语抵抗与身份协商。
+> - **分析对象与单位** 课程大纲、教材文本、学校招生与语言政策、大众文化文本及历史档案。
+> - **需要的材料** 政策与课程文本、历史档案、学校生源与资源统计及访谈记录。
+> - **解释目标** 揭示当代教育与文化实践中隐匿的殖民连续性，区分表面化的多元文化修辞与实质性的去排斥实践。
+
+> [!theory-framework] 命题如何转化为分析维度
+> | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
+> |:---------|:---------------|:-----------------|:-----------------|
+> | 命题一：他者建构与知识等级 [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02\|(Cohen et al., 2011)]] | **课程正典与知识合法性** 哪些知识被呈现为普适标准，哪些被边缘化为地方补充？ | 课程大纲、教材选目、考试评估语言与学科设置。 | 若西方经验被无条件设为中性基准且本土知识遭排斥，支持殖民话语延续判断。 |
+> | 命题二：宗主国认同与亚属疏离 [[Argument_Windle_2019_Discourse\|(Windle & Maire, 2019)]] | **国际课程的社会与种族屏蔽效应** 国际化或双语教育究竟促进跨文化融合，还是强化本地排斥？ | 学校生源构成、学费门槛、语言符号展示及跨国流动家庭的实际择校流向。 | 若高声望国际选项主要服务本地优势群体并隔离弱势族群，说明世界主义被转化为排他性文化资本。 |
+
+---
+
+> [!theory-boundary] 局限性与适用边界
+> - **适合分析** 殖民遗产深刻影响文化认同、课程等级与语言政治的社会及跨国教育场域。
+> - **解释边界** 主要聚焦殖民主义的话语、文化与身份后效，对阶级剥削、性别压迫等维度须与其他[[Critical Theory|批判理论]]结合开展交叉分析。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, pp. 412–413)]]
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|Cohen et al. (2011, pp. 412–413)]] — 将后殖民理论列为[[Critical Theory|批判理论]]伞下的重要取向，梳理 Said 的[[Orientalism|东方主义]]与 Bhabha 的多元声音在教育研究中的分析路径。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 运用后殖民视角重塑[[Cosmopolitan Cultural Capital|世界主义文化资本]]，揭示澳大利亚 IBDP 与巴西商业双语学校如何延续殖民时期的文化纯洁性与种族区隔。

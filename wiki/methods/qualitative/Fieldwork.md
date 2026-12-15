@@ -72,7 +72,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-25
-updated: 2026-11-20
+updated: 2026-12-15
 ---
 
 ---
@@ -171,3 +171,4 @@ updated: 2026-11-20
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009, pp. 128–129)]] — 梳理国际与比较教育研究中的田野伦理困境，深入反思跨文化田野调查中研究者与研究对象的权力关系、女性主义田野困境及本土化（[[Going Native]]）张力。
 > - [[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a, pp. 155–156)]] — 考证 20 世纪 80–90 年代人类学田野调查与女性主义广泛进入比较教育学、打破功能主义垄断的多元化历程，并警示田野微观繁荣背后学科深陷“[[Historical Amnesia|历史健忘症]]”的危机。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合坦桑尼亚长时段实地田野工作，阐明深度掌握本土语言与历史文化脉络的田野调查对检验国际组织宏观政策假设与保障生态效度的决定性价值。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 结合在巴西四所双国学校开展的探索性先导田野调查，佐证当地双语私立学校的本地白人中产生源构成。

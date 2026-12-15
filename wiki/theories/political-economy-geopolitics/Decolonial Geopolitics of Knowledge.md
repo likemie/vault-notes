@@ -81,7 +81,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-07'
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 > [!theory-position] 理论定位
@@ -103,7 +103,7 @@ updated: 2026-11-19
 
 > [!dev-timeline] 理论版本与贡献
 > - **1993 — 欧洲中心主义认识论批判** Enrique Dussel 发表 *Eurocentrism and Modernity*，指出后现代批判忽视了殖民差异维度，欧洲内部自我审视无法替代边缘主体的解放视角。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, p. 38)]]
-> - **2002 — 框架奠基** Walter Mignolo 发表 *The Geopolitics of Knowledge and the Colonial Difference*，确立去殖民知识地缘政治分析框架，指出知识地缘政治的历史演进围绕殖民差异与帝国差异的多元化展开。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, pp. 38–39)]]
+> - **2002 — 框架确立** Walter Mignolo 发表 *The Geopolitics of Knowledge and the Colonial Difference*，确立去殖民知识地缘政治分析框架，指出知识地缘政治的历史演进围绕殖民差异与帝国差异的多元化展开。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, pp. 38–39)]]
 > - **2007 — 南方理论拓展** 罗宾·康奈尔（Raewyn Connell）出版 *Southern Theory*，从社会学学科史角度论证主流社会学理论源自北方都市圈经验，推动南方认识论议程。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, p. 38)]]
 > - **2010 — 亚洲作为方法** 陈光兴（Chen Kuan-Hsing）出版 *Asia as Method*，将去殖民思考引向亚洲语境，主张知识是帝国主义行使权力的核心场所，呼吁推进去帝国、去殖民与去冷战的三重转化。[[Argument_Partaken_2022_Springer|(Partaken, 2022, pp. 73–74)]]
 > - **2018 — 多元世界转向** [[Arturo Escobar|阿图罗·埃斯科瓦尔]]（Arturo Escobar）出版 *Designs for the Pluriverse*，将去殖民视角从认识论批判深化至[[Ontology|本体论]]设计，倡导容纳多元世界（Pluriverse）的共生格局。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, pp. 38–39)]]
@@ -209,3 +209,4 @@ updated: 2026-11-19
 > - [[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral (2022)]] — 将去殖民知识地缘政治与批判地缘政治学结合构建新知识地缘政治框架，剖析全球高等教育创新话语的认识论等级。
 > - [[Argument_Partaken_2022_Springer|Partaken (2022)]] — 回溯法农与陈光兴思想谱系，检视知识生产与知识转移在大国博弈中的权力模态。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 结合去殖民视角与危机认识论，剖析国际组织关于全球学习危机话语中的白人救世主心态、技术主义赤字建构与国家教育主权侵蚀。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 运用去殖民批判剖析澳巴后殖民社会中的世界主义文化资本，揭示表面多元文化主义如何掩盖殖民等级并抹除亚属群体世界主义。
