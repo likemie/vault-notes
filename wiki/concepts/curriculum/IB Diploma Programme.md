@@ -101,6 +101,9 @@ updated: 2026-12-15
 > [!claim] Zemplén, G. Á.
 > **TOK 双重角色与评估框架三重困境** TOK 同时承担作为批判性思维独立空间（鼓励学生自由质疑包括科学权威在内的一切知识主张）与作为科学科目补充强化（帮助学生理解科学认识论地位）两项难以兼容的任务：若迁就科学科目则须妥协批判自由，若认真对待批判性思维则难以维护科学权威（pp. 179–181）。此外，TOK 评估本身制造了三重嵌套困境（pp. 171–174）：其一，框架问题（Framework-Problem），TOK 自创[[Ways of Knowing|认知方式]]与[[Areas of Knowledge|知识领域]]等术语作为评分依据，促使学生套用术语[[Mimesis|模仿]]批判语气，难以容纳[[Bruno Latour|布鲁诺·拉图尔]]式另类推理风格；其二，黑箱化（Black-Boxing），课程审查过度聚焦细化评分描述符而边缘化“是否测对目标”的根本问题；其三，批判性思维问题，课程未明确界定所期待的反思判断层次，高中生推理能力可能达不到隐含期望。[[Argument_Zemplen_2007_SciEduc|(Zemplén, 2007, pp. 171–174, 179–181)]]
 
+> [!claim] [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]]
+> **西方人文主义理性规范与非西方学习传统的文化失调** IBDP 及其 TOK 课程将 16 世纪以来的西方批判理性预设为普世标准并反对记忆型学习，使承袭记忆与权威尊重传统的非西方学生承受剧烈的认识论冲突；同时，语言与 TOK 课程内容长期聚焦欧美与澳洲议题，即使在后殖民岛国学校也难以纳入本土知识，令学生将国际情怀体验为西方情怀。[[Argument_Poonoosamy_2018_JRIE|(Poonoosamy, 2018)]]
+
 ---
 
 > [!concept-proposition] 命题二｜IBDP 通过学段分流、公立扩张与在线试点维持大学预科品牌与跨国联结
@@ -169,3 +172,4 @@ updated: 2026-12-15
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 整合威斯康辛大学、[[National Center for Education Statistics|NCES]] 与 SRI Education 数据，评估美国公立学校尤其是 Title I 学校中 IBDP 毕业生的大学入学、保留、毕业率及低收入群体表现。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理 DP 面对大学入学标准挤压的 1996 年跨学科改革、后续英[[Philosophical Aesthetics|美学]]术表现证据及 MYP/PYP/CP 的分流作用。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 记录 IBDP 在全球及英格兰的规模消长，以及泰国曼谷帕塔纳 IBDP 校毕业生在英国名校的高度聚群（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 83, 91]]）。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 剖析两名 17 岁 IBDP 女生在澳洲与印度洋岛国的课程体验，揭示 TOK 批判理性规范与欧美中心选材引发的文化失调。

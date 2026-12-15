@@ -161,7 +161,7 @@ related_instruments:
 confidence: medium
 status: stable
 created: 2026-06-30
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 > [!def] Critical Thinking
@@ -538,4 +538,5 @@ updated: 2026-12-14
 > - **[[Critical Thinking Assessment|批判性思维测评]]与测量方法学** 参见专门概念条目 [[Critical Thinking Assessment|批判性思维测评]]，该条目系统整合了从心理测量学客观测试（[[Watson-Glaser Critical Thinking Appraisal|WGCTA]]/[[California Critical Thinking Skills Test|CCTST]]）、自陈倾向[[Questionnaire|问卷]]（[[California Critical Thinking Disposition Inventory|CCTDI]]/[[Critical Thinking Strategies Scale|CTSS]]）到校本真实性[[Scoring Rubrics|评分量规]]（VALUE/[[CALOHEE Project|CALOHEE]]）的工具谱系、共同方法变异机制及形成性[[Formative Assessment|促学评价]]生态。
 > - **初等教育微观[[Classroom Observation|课堂观察]]与批判性思维[[Operationalization|操作化]]** [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] 在中低收入国家课堂观察工具 Teach 中将批判性思维操作化为开放式追问、实质性思维任务与学生主动提问三大微观行为，建立了区分[[Rote Learning|死记硬背]]与深层[[Content Analysis|内容分析]]的学科教学锚点。
 > - **批判反思与保守传统冲突** [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] 剖析 IB 通过知识论培养跨学科批判性思维，因动摇宗教权威与[[American Exceptionalism|美国例外]]心态而遭美国保守派抵制。
+> - **非西方学习者的认识论冲突** [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] 考察澳洲 IB 学校中韩国学生的课堂体验，揭示以西方理性与质疑权威为核心的批判性思维教学对非西方背诵学习传统造成的文化失调。
 

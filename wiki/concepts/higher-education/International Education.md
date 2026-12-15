@@ -356,3 +356,4 @@ updated: 2026-12-15
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 区分中性教育国际化与国际教育目的，综整民族、国际、全球与世界主义并构建国际教育意识形态坐标架构。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 以美国反 IB 争议为例，剖析国际教育在民族国家[[Pragmatic Paradigm|实用主义]]竞争逻辑与世界精神对话使命之间的张力。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 划分 EIGC 三类形态与双部门分层，剖析新纪元商业化扩张、去 IB 化及地缘与合法性[[Duality of Precarity|双重脆弱性]]（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 8–22]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 51–74]]）。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校中的第三文化孩子个案，揭示东道国主导文化与后殖民分层对国际教育认同的制约。

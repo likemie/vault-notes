@@ -19705,7 +19705,9 @@
     "Mehringer (2020)": "Mehringer, 2020",
     "Mehringer, 2020": "Mehringer, 2020",
     "Meier (2001)": "Meier, 2001",
+    "Meier (2007)": "Meier, 2007",
     "Meier, 2001": "Meier, 2001",
+    "Meier, 2007": "Meier, 2007",
     "Meinefeld (2004)": "Meinefeld, 2004",
     "Meinefeld, 2004": "Meinefeld, 2004",
     "Meinel et al. (2019)": "Meinel et al., 2019",
@@ -178791,6 +178793,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Book buddies in the Bronx  Testing a model for America Reads"
+    },
+    "Meier, 2007": {
+      "aliases": [
+        "Meier, 2007",
+        "Meier (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Meier, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md"
+      ],
+      "title": "Enhancing intercultural understanding using e-learning strategies"
     },
     "Meinefeld, 2004": {
       "aliases": [
