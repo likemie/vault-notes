@@ -4,7 +4,7 @@ aliases:
   - 约翰·戈特利布·费希特
   - 费希特
   - "Fichte, J. G."
-summary: "德国古典唯心论代表人物，在《知识学》中将纯粹自我确立为哲学第一原理，提出理智直观以指称自我设定自身的事行，并在论精神与字母的书简中阐发审美灵感凝聚共同体的普遍心意。"
+summary: "德国古典唯心论代表人物，在《知识学》中将纯粹自我确立为哲学第一原理，提出理智直观以指称自我设定自身的本原行动，并在论精神与字母的书简中阐发审美灵感凝聚共同体的普遍心意。"
 type: person
 cssclasses:
   - person-page
@@ -42,20 +42,20 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
 confidence: high
-status: draft
+status: active
 created: "2026-11-15"
-updated: 2026-12-07
+updated: "2026-12-15"
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 德国古典唯心论代表哲学家（1762–1814），曾任教于耶拿大学与柏林大学，首任柏林大学校长。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 66)]]
-> - **核心角色** 在后[[Immanuel Kant|康德]]哲学中将先验统觉提升为体系第一原理的“纯粹自我”，确立主体行动（*Tathandlung*）高于存在；其冲动模型直接启发了[[Friedrich Schiller|席勒]]的美育理论与早期谢林哲学；并在《论哲学中的精神与字母》中将鉴赏的可传达性拓展为凝聚人类共同体的普遍心意。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 37)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 51)]]；[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 67–69)]]
-> - **代表贡献** 创立知识学体系，在《知识学第二导论》（1797）中确立[[Intellectual Intuition|理智直观]]（*intellektuelle Anschauung*）指称自我设定自身的事行，提出普遍心意（*Universalsinn*）与三元冲动哲学框架。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–69)]]
+> - **核心角色** 在后[[Immanuel Kant|康德]]哲学中将先验统觉提升为体系第一原理的“纯粹自我”，确立本原行动（*Tathandlung*，亦译事行）高于存在；其冲动模型直接启发了[[Friedrich Schiller|席勒]]的美育理论与早期谢林哲学；并在《论哲学中的精神与字母》中将鉴赏的可传达性拓展为凝聚人类共同体的普遍心意。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 37)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 51)]]；[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 67–69)]]
+> - **代表贡献** 创立知识学体系，在《知识学第二导论》（1797）中确立[[Intellectual Intuition|理智直观]]（*intellektuelle Anschauung*）指称自我设定自身的本原行动，提出普遍心意（*Universalsinn*）与三元冲动哲学框架。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–69)]]
 
 > [!citation-card] 人物定位的关键来源：自我设定作为哲学的绝对第一原理
-> 自我设定自身，并且由于这一单纯的自身设定而存在；反之，自我存在并且由于其单纯的存在而设定其存在。这是理智直观的事行。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–69)]]
+> 自我设定自身，并且由于这一单纯的自身设定而存在；反之，自我存在并且由于其单纯的存在而设定其存在。这便是理智直观所指向的本原行动。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–69)]]
 >
 > *The ego posits itself, and it is in virtue of this mere self-positing; and conversely: the ego is, and it posits its existence in virtue of its mere being.*
 
@@ -75,14 +75,14 @@ updated: 2026-12-07
 ---
 
 > [!work-line] 主要著作
-> - **1794 — *Ueber den Begriff der Wissenschaftslehre*（《论知识学的概念》与《全部知识学的基础》）** 提出纯粹自我作为先于主客分裂的存在根基，确立行动（*Tathandlung*）高于存在的核心唯心论信条。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 67–68)]]
+> - **1794 — *Ueber den Begriff der Wissenschaftslehre*（《论知识学的概念》与《全部知识学的基础》）** 提出纯粹自我作为先于主客分裂的存在根基，确立本原行动（*Tathandlung*）高于存在的核心唯心论信条。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 67–68)]]
 > - **1794 — *Ueber Geist und Buchstab in der Philosophie*（《论哲学中的精神与字母》）** 探讨审美灵感如何将艺术家的个体性拓展为普遍心意（*Universalsinn*）并凝聚社会，同时反思席勒美育方案的循环。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 37, 221 n.17)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 59)]]
 > - **1797 — *Zweite Einleitung in die Wissenschaftslehre*（《知识学第二导论》）** 正式确立[[Intellectual Intuition|理智直观]]术语，界定哲学家对自我设定自身这一原初行动的直接观照。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–69, 226 n.13)]]
 
 ---
 
-> [!person-thesis] 主张一｜纯粹自我是先于主客分化的第一原理，理智直观使心智直接观照事行
-> 面对康德留下的物自体与现象界二元分裂，费希特主张哲学必须将先验统觉提升为体系的绝对第一原理。哲学家通过理智直观直接观照自我设定自身的事行（*Tathandlung*），在主客分裂之前确立人类一切知识与自由的终极统一依据。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 68–69)]]
+> [!person-thesis] 主张一｜纯粹自我是先于主客分化的第一原理，理智直观使心智直接观照本原行动
+> 面对康德留下的物自体与现象界二元分裂，费希特主张哲学必须将先验统觉提升为体系的绝对第一原理。哲学家通过理智直观直接观照自我设定自身的本原行动（*Tathandlung*），在主客分裂之前确立人类一切知识与自由的终极统一依据。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 68–69)]]
 >
 > > [!thesis-quote] 《知识学第二导论》（1797）
 > > 这种哲学家意识到的直接意识，即他在设定自我的同时做出了行动，被称为理智直观。它是人类知识绝对确定的唯一出发点。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–69)]]
@@ -128,11 +128,11 @@ updated: 2026-12-07
 > > [!axis] 理智直观能否作为免于主客分裂的绝对基石
 > > 争论以纯粹自我为出发点的理智直观是终结了主客二元对立，还是仍将体系封闭于主观唯心论。
 > >
-> > - **费希特知识学立场** 坚持理智直观通过自我设定自身的事行，提供了知识确立的绝对统一出发点。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–69)]]
+> > - **费希特知识学立场** 坚持理智直观通过自我设定自身的本原行动，提供了知识确立的绝对统一出发点。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–69)]]
 > > - **荷尔德林与谢林反思立场** 指出任何自我意识都必须以主客对立为前提，真正的绝对者先于自我意识而存在，因而必须转向存在哲学与自然哲学。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–70)]]
 
 > [!critique] 批评索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — 转述荷尔德林与黑格尔对费希特主观唯心论的批判，指出纯粹自我的事行预设依然受制于意识的反思结构，无法达成主客观的真正原初同一（pp. 64, 68–70）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — 转述荷尔德林与黑格尔对费希特主观唯心论的批判，指出纯粹自我的本原行动预设依然受制于意识的反思结构，无法达成主客观的真正原初同一（pp. 64, 68–70）。
 
 > [!warning] 未解问题与边界
 > 费希特将绝对第一原理完全系于反思自我的设定活动，使得外在自然世界仅仅被定义为提供道德努力阻力的“非我”（Nicht-Ich）。这种对自然客体自主地位的剥夺，引发了早期浪漫派与谢林自然哲学的强烈反弹，促使德国哲学转向客观唯心论。
@@ -143,7 +143,7 @@ updated: 2026-12-07
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[Intellectual Intuition]] | 概念 | 铸造该术语以指称哲学家对自我设定自身之“事行”的直接观照。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 68–69)]] |
+> | [[Intellectual Intuition]] | 概念 | 铸造该术语以指称哲学家对自我设定自身之本原行动的直接观照。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 68–69)]] |
 > | [[Aesthetic Education]] | 概念 | 提出普遍心意并批评席勒美育方案陷入政治自由的前提循环。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, p. 37)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, p. 59)]] |
 > | [[Schiller's Theory of Drives]] | 理论 | 席勒借用费希特三元冲动模型并改写第三冲动而建成。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, p. 51)]] |
 > | [[Immanuel Kant]] | 人物 | 将康德先验统觉推展为绝对第一原理，并深化其鉴赏传达论。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, p. 37)]]；[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 64)]] |

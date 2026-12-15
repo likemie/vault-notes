@@ -42,7 +42,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -87,9 +87,11 @@ updated: 2026-12-14
 > | [[Third Culture Kids\|第三文化孩子]] | 概念 | 同属国际学校服务的跨国群体标签，侧重儿童跨文化情感发展，区别于资本与阶层属性。[[Argument_Bunnell_2010_Discourse\|(Bunnell, 2010)]] |
 > | [[Global Citizenship\|全球公民]] | 概念 | 跨国资本家阶级倾向于对外投射的自我身份形象。[[Argument_Bunnell_2010_Discourse\|(Bunnell, 2010)]] |
 > | [[Cultural Capital\|文化资本]] | 概念 | 跨国精英借由国际文凭等资格积累的全球性符号优势与社会再生产资源。[[Argument_Bunnell_2010_Discourse\|(Bunnell, 2010)]] |
+> | [[Global Middle Class\|全球中产阶级]] | 概念 | 新纪元中充当“全球服务阶层”的新兴本地化消费阶层，与拥有或掌控全球资本的跨国资本家阶级相区别。[[Argument_Bunnell_2019_Emerald_Ch03\|(Bunnell, 2019, Ch. 3, p. 86)]] |
 > | [[GEMS Education\|环球教育管理系统]] | 事实 | 在全球连锁扩张中授权开设 IB 课程、对接跨国精英教育需求的营利性私立教育网络代表。[[Argument_Bunnell_2010_Discourse\|(Bunnell, 2010)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 援引斯克莱尔的跨国资本家阶级概念，指出国际文凭作为高端教育消费品与品牌网络可能促成该群体由自在阶级迈向自为阶级。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 区分作为全球资本掌控者的跨国资本家阶级与新纪元充当全球服务阶层的[[Global Middle Class|全球中产阶级]]（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, p. 86]]）。

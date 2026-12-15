@@ -168,4 +168,4 @@ updated: 2026-12-15
 > - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 比较五国大学承认 DP 作为独立入学资格的谈判机制，说明集权体制考试壁垒与分权体制留存率转译对项目扩张的影响。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 整合威斯康辛大学、[[National Center for Education Statistics|NCES]] 与 SRI Education 数据，评估美国公立学校尤其是 Title I 学校中 IBDP 毕业生的大学入学、保留、毕业率及低收入群体表现。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理 DP 面对大学入学标准挤压的 1996 年跨学科改革、后续英[[Philosophical Aesthetics|美学]]术表现证据及 MYP/PYP/CP 的分流作用。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 记录 2017 年[[Globalised English Medium of Instruction Schools|全球英语授课学校]]中 IBDP（1,513 所）已被美英输出课程反超，并指出英格兰公立校 IBDP 由 2010 年约 150 所降至 2018 年 30 所（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 18, 25]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 记录 IBDP 在全球及英格兰的规模消长，以及泰国曼谷帕塔纳 IBDP 校毕业生在英国名校的高度聚群（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 83, 91]]）。

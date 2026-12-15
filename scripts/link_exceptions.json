@@ -3258,5 +3258,39 @@
       "sentence": "自 1950 年代以来，许多 GEMIS 一直被安全地归类为服务外籍子女、独立于东道国国民教育体系之外的机构。",
       "target": "wiki/facts/hong-kong/National Education.md"
     }
+  ],
+  "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md": [
+    {
+      "sentence": "借助皮埃尔·布迪厄（Pierre Bourdieu）的资本积累框架，家庭购买英语媒介教学（English as a Medium of Instruction, EMI）与英美品牌学校兼具三重预期：为家长与子女同时获取带有凡勃仑商品色彩的符号资本、通过名校圈层与大学校友聚群积累社会资本、以及在国家层面人力资本理论（Human Capital Theory, HCT）回报弱化的背景下，为子女换取通往西方高等教育与全球职场的文化资本保障。",
+      "target": "wiki/concepts/higher-education/Grandes Ecoles.md"
+    },
+    {
+      "sentence": "**三类资本复合积累与价格悖论** 家庭选择 GEMIS 同时服务于父母与子女两代人的符号资本炫耀（呈现凡勃仑商品式的正向价格弹性）、排他性社交圈层及大学校友聚群形成的社会资本，以及海外高校与全球职场所需的文化资本。",
+      "target": "wiki/concepts/higher-education/Grandes Ecoles.md"
+    },
+    {
+      "sentence": "**贡献** 超越媒体关于中产阶级留学热的浅层叙事，将布迪厄三类资本框架、乌尔里希·贝克（Ulrich Beck）风险理性选择、凡勃仑商品、第三空间孩子（Third-space Kids, TSKs）、赴美产子与枢纽—辐条世界学校模式整合进国际学校需求分析。",
+      "target": "wiki/concepts/educational-policy-reform/Third Space Discourse.md"
+    },
+    {
+      "sentence": "**全球服务阶层与第三空间**",
+      "target": "wiki/concepts/educational-policy-reform/Third Space Discourse.md"
+    },
+    {
+      "sentence": "需求侧的新增力量已从随跨国企业外派的传统精英，扩展为以全球服务阶层和本地新富为主体的多元结构，并伴随第三空间孩子与出生公民等新兴身份策略。",
+      "target": "wiki/concepts/educational-policy-reform/Third Space Discourse.md"
+    },
+    {
+      "sentence": "**消费者阶级与学生身份重组** 需求主力已从传统跨国资本家阶级（TNCC）扩展至充当全球服务阶层的全球中产阶级（GMC）与北京新富企业家；伴随第三空间孩子（TSKs）与赴美产子现象出现，外籍护照持有者不再等同于传统第三文化孩子。",
+      "target": "wiki/concepts/educational-policy-reform/Third Space Discourse.md"
+    },
+    {
+      "sentence": "Paul's 与 Merchant Taylor's 四校尚未涉足海外分校；Reeves et al.",
+      "target": "wiki/concepts/higher-education/International Branch Campus.md"
+    },
+    {
+      "sentence": "简而言之，新纪元涌现的家长群体已不同于过去因工作跨国迁徙的外籍流动家庭。",
+      "target": "wiki/concepts/educational-philosophy/Emergence.md"
+    }
   ]
 }

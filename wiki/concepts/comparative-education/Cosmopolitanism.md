@@ -80,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -227,3 +227,4 @@ updated: 2026-12-14
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 结合有根的世界主义，剖析[[International Baccalaureate|国际文凭]]课程如何调和[[International Understanding|国际理解]]与国家认同张力及其[[Cultural Hierarchy|文化等级]]后果。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 将世界主义纳入国际教育意识形态坐标架构，剖析其作为全球伦理制衡力量与西方援助霸权话语的双刃特性。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 结合生态正义转向与黑格尔世界精神隐喻，分析美国保守派对世界主义的抵制及国际教育与本土传统对话的可能。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 探讨世界主义作为文化资本促进社会流动与分层（Friedman, 2018），并区分科威特国际学校的务实与忠诚世界主义家长（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 76, 87]]）。

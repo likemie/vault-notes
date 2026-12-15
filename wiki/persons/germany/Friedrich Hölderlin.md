@@ -46,9 +46,9 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
 confidence: high
-status: draft
+status: active
 created: "2026-11-15"
-updated: 2026-12-07
+updated: "2026-12-15"
 ---
 
 ---
@@ -84,7 +84,7 @@ updated: 2026-12-07
 ---
 
 > [!person-thesis] 主张一｜命题判断是对原初合一状态的分裂，自我无法充当哲学的终极根基
-> 一切命题思维都依赖主谓形式，因而在结构上必然破坏在主客体分化之前无差别统一的“存在”（*Seyn*）。即便是自我意识的同一性陈述，也预先要求主体将自身对象化为客体再进行相等判定，因而自我不能充当哲学的终极出发点。存在由此构成理智认知不可还原的界限，唯有在感性之美与审美直观中，人类心智方能重新触及先于反思的原初统一。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–70)]]
+> 一切命题思维都依赖主谓形式，因而在结构上必然破坏在主客体分化之前无差别统一的“存在”（*Seyn*）。即便是自我意识的同一性陈述，也预先要求主体将自身对象化为客体再进行相等判定，因而自我不能充当哲学的终极出发点。存在由此构成理智认知的边界概念（*Grenzbegriff*），唯有在感性之美与审美直观中，人类心智方能重新触及先于反思的原初统一。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–70)]]
 >
 > > [!thesis-quote] 《判断与存在》（1795）
 > > 判断是在理智直观中紧密合一的主体与客体的原初分离；唯有通过这种分离，概念意义上的主体与客体才成为可能。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 68)]]
@@ -103,7 +103,7 @@ updated: 2026-12-07
 
 > [!influence-path] 影响路径
 > - **唯心论与浪漫美学先导** 其统一哲学直接启发了谢林《先验唯心论体系》将艺术确立为哲学最高器官的构想，并为黑格尔辩证法的发展提供了早期图宾根和法兰克福时期的思想策源。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56)]]；[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 68–70)]]
-> - **存在之思与现代存在论诗学** 马丁·海德格尔在 20 世纪专辟荷尔德林诗歌讲座，将其奉为探究西方形而上学终结与存在敞开的指引者，重构了现代语言哲学与文学批评范式。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 173, 185–186)]]
+> - **存在之思与现代存在论诗学** 马丁·海德格尔在 20 世纪专辟荷尔德林诗歌讲座，将其奉为探究西方形而上学终结与存在敞开的指引者，重构了现代语言哲学与文学批评范式。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 185–186)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002)]] — 析荷尔德林统一哲学：[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论其小说《许佩里翁》突破席勒康德式框架建立统一哲学（pp. 55–56）；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论判断即原初分割（pp. 68–70）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]论海德格尔对其诗学的吸纳（pp. 173, 185–186）。
@@ -123,7 +123,7 @@ updated: 2026-12-07
 > > 争论荷尔德林诉诸感性美的统一哲学是真正解决了主客分离，还是仍停留在诗意隐喻层面。
 > >
 > > - **统一哲学阐释者（Frank, 1989）** [[Manfred Frank|曼弗雷德·弗兰克]]认为荷尔德林深刻洞察到反思结构的内在悖论，为摆脱理性中心主义提供了至关重要的客观唯心论通道。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56)]]
-> > - **体系反思批评派（Henrich, 1957）** 迪特尔·亨利希指出，若美仅仅在感官直观中映射存在，便难以通过概念论证解释这种美如何反过来规范具体的社会生活与逻辑认知。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 70)]]
+> > - **体系反思批评派（Henrich, 1957）** 迪特·亨利希（Dieter Henrich）指出，若美仅仅在感官直观中映射存在，便难以通过概念论证解释这种美如何反过来规范具体的社会生活与逻辑认知。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 70)]]
 
 > [!critique] 批评索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002)]] — 转述亨利希（1957）与弗兰克（1989）对荷尔德林的研究，剖析统一哲学对席勒美育模型的突破及其在处理感性直观与逻辑思维鸿沟时的内在张力（pp. 55–56, 70）。

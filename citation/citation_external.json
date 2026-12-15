@@ -12828,10 +12828,12 @@
     "Heritage Foundation, 1991": "Heritage Foundation, 1991",
     "Herman (1999)": "Herman, 1999",
     "Herman (2006)": "Herman, 2006",
+    "Herman (2015)": "Herman, 2015",
     "Herman Veluwenkamp & Stefan Buijsman (2025)": "Herman Veluwenkamp & Stefan Buijsman, 2025",
     "Herman Veluwenkamp & Stefan Buijsman, 2025": "Herman Veluwenkamp & Stefan Buijsman, 2025",
     "Herman, 1999": "Herman, 1999",
     "Herman, 2006": "Herman, 2006",
+    "Herman, 2015": "Herman, 2015",
     "Hermann (1969)": "Hermann, 1969",
     "Hermann, 1969": "Hermann, 1969",
     "Hermansen & Mausethagen (2023)": "Hermansen & Mausethagen, 2023",
@@ -14854,8 +14856,6 @@
     "Julian Higgins & Simon Thompson, 2002": "Julian Higgins & Simon Thompson, 2002",
     "Julian Nida-Rümelin (2011)": "Julian Nida-Rümelin, 2011",
     "Julian Nida-Rümelin, 2011": "Julian Nida-Rümelin, 2011",
-    "Julie Dearden (2015)": "Julie Dearden, 2015",
-    "Julie Dearden, 2015": "Julie Dearden, 2015",
     "Julie Delpy (2004)": "Julie Delpy, 2004",
     "Julie Delpy, 2004": "Julie Delpy, 2004",
     "Julie E. Learned et al. (2020)": "Julie E. Learned et al., 2020",
@@ -18915,14 +18915,15 @@
     "Marsh (1992)": "Marsh, 1992",
     "Marsh (2011)": "Marsh, 2011",
     "Marsh (2016)": "Marsh, 2016",
-    "Marsh (2017)": "Marsh, 2017",
+    "Marsh (2017a)": "Marsh, 2017a",
+    "Marsh (2017b)": "Marsh, 2017b",
     "Marsh et al. (2021)": "Marsh et al., 2021",
     "Marsh et al., 2021": "Marsh et al., 2021",
     "Marsh, 1992": "Marsh, 1992",
     "Marsh, 2011": "Marsh, 2011",
     "Marsh, 2016": "Marsh, 2016",
-    "Marsh, 2017": "Marsh, 2017",
-    "Marsh, 2017a": "Marsh, 2017",
+    "Marsh, 2017a": "Marsh, 2017a",
+    "Marsh, 2017b": "Marsh, 2017b",
     "Marshak (2011)": "Marshak, 2011",
     "Marshak, 2011": "Marshak, 2011",
     "Marshall & Rossman (1995)": "Marshall & Rossman, 1995",
@@ -19226,6 +19227,7 @@
     "Maxwell (2014a)": "Maxwell, 2014a",
     "Maxwell (2014b)": "Maxwell, 2014b",
     "Maxwell (2015)": "Maxwell, 2015",
+    "Maxwell (2016)": "Maxwell, 2016",
     "Maxwell et al. (2019)": "Maxwell et al., 2019",
     "Maxwell et al., 2019": "Maxwell et al., 2019",
     "Maxwell, 1992": "Maxwell, 1992",
@@ -19236,6 +19238,7 @@
     "Maxwell, 2014a": "Maxwell, 2014a",
     "Maxwell, 2014b": "Maxwell, 2014b",
     "Maxwell, 2015": "Maxwell, 2015",
+    "Maxwell, 2016": "Maxwell, 2016",
     "May (2016)": "May, 2016",
     "May et al. (2003)": "May et al., 2003",
     "May et al., 2003": "May et al., 2003",
@@ -20442,6 +20445,7 @@
     "Morrison (2011)": "Morrison, 2011",
     "Morrison (2013)": "Morrison, 2013",
     "Morrison (2016)": "Morrison, 2016",
+    "Morrison (2017)": "Morrison, 2017",
     "Morrison et al. (2011)": "Morrison et al., 2011",
     "Morrison et al. (2016)": "Morrison et al., 2016",
     "Morrison et al. (2018)": "Morrison et al., 2018",
@@ -20472,6 +20476,8 @@
     "Morrison, 2011": "Morrison, 2011",
     "Morrison, 2013": "Morrison, 2013",
     "Morrison, 2016": "Morrison, 2016",
+    "Morrison, 2017": "Morrison, 2017",
+    "Morrison, 2017b": "Morrison, 2017",
     "Morrow (1990a)": "Morrow, 1990a",
     "Morrow (1990b)": "Morrow, 1990b",
     "Morrow (1990c)": "Morrow, 1990c",
@@ -20882,6 +20888,8 @@
     "Nababan, 2017": "Nababan, 2017",
     "Nagel (1998)": "Nagel, 1998",
     "Nagel, 1998": "Nagel, 1998",
+    "Nagraj (2018)": "Nagraj, 2018",
+    "Nagraj, 2018": "Nagraj, 2018",
     "Naguib et al. (2009)": "Naguib et al., 2009",
     "Naguib et al., 2009": "Naguib et al., 2009",
     "Nagy (2022)": "Nagy, 2022",
@@ -24090,10 +24098,12 @@
     "Resh, 2001": "Resh, 2001",
     "Resnick (1987)": "Resnick, 1987",
     "Resnick (1989)": "Resnick, 1989",
+    "Resnick (2015)": "Resnick, 2015",
     "Resnick et al. (2010)": "Resnick et al., 2010",
     "Resnick et al., 2010": "Resnick et al., 2010",
     "Resnick, 1987": "Resnick, 1987",
     "Resnick, 1989": "Resnick, 1989",
+    "Resnick, 2015": "Resnick, 2015",
     "Resnik (2006)": "Resnik, 2006",
     "Resnik (2012)": "Resnik, 2012",
     "Resnik (2015)": "Resnik, 2015",
@@ -50208,7 +50218,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "Becoming ‘international’: On symbolic capital, conversion and privilege"
     },
     "Basil Bernstein, 1974": {
       "aliases": [
@@ -69558,7 +69568,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "Educating children in times of globalisation: Class-specific child-rearing practices and the acquisition of transnational cultural capital"
     },
     "Carlson, 1975": {
       "aliases": [
@@ -74628,7 +74638,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Guo_2025_TSC.md"
       ],
-      "title": ""
+      "title": "International schools ride booming demand in China"
     },
     "Cho & Kim, 2012": {
       "aliases": [
@@ -85834,7 +85844,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "What’s happening in China"
     },
     "Davis-Beggs, 2013": {
       "aliases": [
@@ -86573,9 +86583,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/concepts/comparative-education/English as a Medium of Instruction.md"
       ],
-      "title": ""
+      "title": "English as a medium of instruction – A growing global phenomenon"
     },
     "Deaton & Cartwright, 2018": {
       "aliases": [
@@ -105354,7 +105365,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "China’s demand for pricey international schools ‘insatiable’"
     },
     "Fox, 1998": {
       "aliases": [
@@ -105563,7 +105574,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "The negotiation of the relationship between home and school in the mind of grade 6 students in an international school in Qatar"
     },
     "Frank & Cook, 1995": {
       "aliases": [
@@ -107172,9 +107183,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/concepts/comparative-education/Cosmopolitanism.md"
       ],
-      "title": ""
+      "title": "The global citizenship agenda and the generation of cosmopolitan capital in British higher education"
     },
     "Friedman, 2023": {
       "aliases": [
@@ -113542,7 +113554,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "English-medium international schools"
     },
     "Glassman, 1989": {
       "aliases": [
@@ -128515,6 +128527,21 @@
       ],
       "title": ""
     },
+    "Herman, 2015": {
+      "aliases": [
+        "Herman, 2015",
+        "Herman (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Herman, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": "ASEAN creates ‘community’ encompassing 600 + million people"
+    },
     "Hermann, 1969": {
       "aliases": [
         "Hermann, 1969",
@@ -133410,7 +133437,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "Transnational families and their children’s education: China’s ‘study mothers’ in Singapore"
     },
     "Huang et al., 2013": {
       "aliases": [
@@ -136058,7 +136085,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "ISC Research China / global international schools market report"
     },
     "Ialongo, 1999": {
       "aliases": [
@@ -137179,7 +137206,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "China’s middle class is exploding"
     },
     "Ismaniati et al., 2022": {
       "aliases": [
@@ -143269,21 +143296,6 @@
       ],
       "title": ""
     },
-    "Julie Dearden, 2015": {
-      "aliases": [
-        "Julie Dearden, 2015",
-        "Julie Dearden (2015)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Julie Dearden, 2015"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
-      ],
-      "title": ""
-    },
     "Julie Delpy, 2004": {
       "aliases": [
         "Julie Delpy, 2004",
@@ -143574,7 +143586,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch04.md"
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch04.md",
+        "wiki/persons/germany/Dieter Jähnig.md"
       ],
       "title": ""
     },
@@ -146901,7 +146914,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "A little Latin"
     },
     "Keeling, 2015b": {
       "aliases": [
@@ -146916,7 +146929,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "International schools market expands to 8,000 schools"
     },
     "Keeling, 2016": {
       "aliases": [
@@ -172927,10 +172940,10 @@
       "seen_in": [],
       "title": "Long-term positive effects of repeating a year in school  Six-year longitudinal study of self-beliefs, anxiety, social relations, school grades, and test scores."
     },
-    "Marsh, 2017": {
+    "Marsh, 2017a": {
       "aliases": [
-        "Marsh, 2017",
-        "Marsh (2017)"
+        "Marsh, 2017a",
+        "Marsh (2017a)"
       ],
       "doi": "",
       "identity_keys": [
@@ -172941,6 +172954,21 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
       "title": "India’s international school enrolments surge 70%"
+    },
+    "Marsh, 2017b": {
+      "aliases": [
+        "Marsh, 2017b",
+        "Marsh (2017b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Marsh, 2017b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": "Vietnam: Local enrolments at foreign schools expected to grow after cap removed"
     },
     "Marshak, 2011": {
       "aliases": [
@@ -175242,6 +175270,19 @@
       ],
       "title": "Oracy Curriculum, Culture and Assessment Toolkit  Evaluation report and Executive summary"
     },
+    "Maxwell, 2016": {
+      "aliases": [
+        "Maxwell, 2016",
+        "Maxwell (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Maxwell, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "ASEAN’s international school boom: How AEC is transforming the region’s economy"
+    },
     "May et al., 2003": {
       "aliases": [
         "May et al., 2003",
@@ -175311,7 +175352,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "Failing state schools prompt parents to go private"
     },
     "Mayer et al., 2017": {
       "aliases": [
@@ -184358,6 +184399,21 @@
       ],
       "title": ""
     },
+    "Morrison, 2017": {
+      "aliases": [
+        "Morrison, 2017",
+        "Morrison (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Morrison, 2017b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": "World’s biggest education is opening for business"
+    },
     "Morrow, 1990a": {
       "aliases": [
         "Morrow, 1990a",
@@ -187379,6 +187435,21 @@
       ],
       "title": ""
     },
+    "Nagraj, 2018": {
+      "aliases": [
+        "Nagraj, 2018",
+        "Nagraj (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Nagraj, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": "International schools in the UAE made over $4.7bn in fees last year – Report"
+    },
     "Naguib et al., 2009": {
       "aliases": [
         "Naguib et al., 2009",
@@ -189724,7 +189795,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "Thinking globally or ‘glocally’? Bilingual identity of Vietnamese international school students"
     },
     "Nguyen & Ryan, 2008": {
       "aliases": [
@@ -210356,7 +210427,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "The decline and persistence of the old boy: Private schools and elite recruitment 1897 to 2016"
     },
     "Reeves, 2019": {
       "aliases": [
@@ -210487,7 +210558,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/concepts/sociology-of-education/Global Middle Class.md"
       ],
-      "title": ""
+      "title": "Imagining the cosmopolitan global citizen? Parents’ choice of international schools in Kuwait"
     },
     "Reid et al., 2003": {
       "aliases": [
@@ -211197,6 +211268,21 @@
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md"
       ],
       "title": ""
+    },
+    "Resnick, 2015": {
+      "aliases": [
+        "Resnick, 2015",
+        "Resnick (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Resnick, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": "The political economy of Africa’s emergent middle class: Retrospect and prospects"
     },
     "Resnik, 2006": {
       "aliases": [
@@ -216154,7 +216240,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "Top of the class at Yangon’s international schools"
     },
     "Rosemberg, 2011": {
       "aliases": [
@@ -221060,7 +221146,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "‘Keeping up with the time’: Rebranding education and class formation in globalising India"
     },
     "Sancilio, 1992": {
       "aliases": [
@@ -242586,7 +242672,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "A British brand abroad: The developing ‘international school’ market"
     },
     "Swift, 2017": {
       "aliases": [
@@ -258582,6 +258668,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Slavin_2021_ECNUROE.md",
+        "wiki/concepts/comparative-education/Third Culture Kids.md",
         "wiki/concepts/sociology-of-education/Global Middle Class.md",
         "wiki/facts/china/ECNU Declaration on Evidence-Based Research.md",
         "wiki/facts/us/FairTest.md"
@@ -268786,7 +268873,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "Demand for international schools in Asia continues"
     },
     "Yoshida, 1989": {
       "aliases": [
@@ -272133,7 +272220,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
-      "title": ""
+      "title": "China’s middle class to rise to more than third of population by 2030, research firm says"
     },
     "Zvoch, 2011": {
       "aliases": [

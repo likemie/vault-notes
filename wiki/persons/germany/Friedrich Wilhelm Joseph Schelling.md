@@ -75,7 +75,7 @@ related_facts:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 
 ---
@@ -83,10 +83,10 @@ updated: 2026-12-09
 > [!person-profile] 人物档案
 > - **身份位置** 德国哲学家（1775–1854），德国古典唯心论与耶拿早期浪漫派的核心代表，曾任教于耶拿大学与维尔茨堡大学。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62, 65–66)]]
 > - **核心角色** 在《[[System of Transcendental Idealism|先验唯心论体系]]》（1800）中把艺术推至哲学体系的最高峰，以[[Aesthetic Intuition|审美直观]]客观呈现[[Intellectual Intuition|理智直观]]所把握的绝对者；随后在《[[Philosophy of Art|艺术哲学]]》（1802–1805）及[[Identity Philosophy|同一哲学]]时期转向新[[Plato|柏拉图]]主义路径，使艺术从属于哲学概念的阐释。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 74–75, 77–82)]]
-> - **代表贡献** 建构[[Schelling's Aesthetics|谢林美学]]体系，提出[[Aesthetic Intuition|审美直观]]作为哲学的“工具（organon）与[[Document|文献]]（document）”、艺术中意识与无意识的天才统一，以及呼吁以[[New Mythology|新神话]]实现科学向普遍诗学的回归。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 71, 74–76)]]
+> - **代表贡献** 建构[[Schelling's Aesthetics|谢林美学]]体系，提出[[Aesthetic Intuition|审美直观]]作为哲学的“工具（*organon*）与文献（*document*）”、艺术中意识与无意识的[[Aesthetic Genius|天才]]统一，以及呼吁以[[New Mythology|新神话]]实现科学向普遍诗学的回归。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 71, 74–76)]]
 
 > [!citation-card] 人物定位的关键来源：艺术作为哲学的最高峰与器官
-> 谢林是德国唯心主义传统中唯一将艺术置于哲学体系顶峰的思想家。不同于[[Immanuel Kant|康德]]仅将艺术视作沟通理论与[[Phronesis|实践理性]]的桥梁，亦不同于[[Georg Wilhelm Friedrich Hegel|黑格尔]]宣告艺术最高使命的终结，谢林在《先验唯心论体系》中将审美直观确立为哲学的唯一工具与文献。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62, 75)]]
+> 谢林是德国唯心主义传统中唯一将艺术置于哲学体系顶峰的思想家。不同于[[Immanuel Kant|康德]]仅将艺术视作沟通理论与实践理性的桥梁，亦不同于[[Georg Wilhelm Friedrich Hegel|黑格尔]]宣告艺术最高使命的终结，谢林在《先验唯心论体系》中将审美直观确立为哲学的唯一工具与文献。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62, 75)]]
 >
 > *Friedrich Wilhelm Joseph Schelling is the only philosopher of the German idealist tradition who made art the center and the apex of his system... Schelling elevated aesthetic intuition to the organon of philosophy.*
 
@@ -97,7 +97,7 @@ updated: 2026-12-09
 > - **1794–1800** 开展自然哲学与先验哲学写作，1798 年在[[Johann Wolfgang von Goethe|歌德]]（Johann Wolfgang von Goethe）支持下年仅二十四岁受聘为耶拿大学教授，与[[Johann Gottlieb Fichte|费希特]]（Johann Gottlieb Fichte）共事，并融入以施莱格尔兄弟、卡罗琳·施莱格尔（Caroline Schlegel）与[[Novalis|诺瓦利斯]]（Novalis）为核心的[[Jena Romantics|耶拿浪漫派朋友圈]]。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 65–67)]]
 > - **1800** 年仅二十五岁出版《先验唯心论体系》（*System des transzendentalen Idealismus*），结束早期哲学阶段并将艺术置于体系顶点。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66–67)]]
 > - **1802–1807** 经历同一哲学时期，发表对话《布鲁诺》（1802）、讲授《艺术哲学》（1802–1803 年耶拿、1804–1805 年维尔茨堡，1859 年遗稿出版），发表《学术研究方法论讲演录》第十四讲（1803）与《论造型艺术与自然的关系》（1807）。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 65–66, 78–79)]]
-> - **1831–1854** 在[[Georg Wilhelm Friedrich Hegel|黑格尔]]去世后又生活了二十余年，并在后期《启示哲学》与基督教哲学视角下对世俗艺术采取审慎甚至排斥[[Student Attitude|态度]]，于 1854 年逝世。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62, 64–66)]]
+> - **1831–1854** 在[[Georg Wilhelm Friedrich Hegel|黑格尔]]去世后又生活了二十余年，并在后期《启示哲学》与基督教哲学视角下对世俗艺术采取审慎甚至排斥态度，于 1854 年逝世。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62, 64–66)]]
 
 ---
 
@@ -109,7 +109,7 @@ updated: 2026-12-09
 > - **1801–1807 — 同一哲学与新柏拉图主义转向** 进入所谓同一哲学（*Identitätsphilosophie*）中期阶段，改从绝对者内部理念（*Urbilder*）的流溢理解美与艺术。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 77–82)]]
 >   - **代表著作** 《布鲁诺》（1802）、《艺术哲学》（1802–1805）、《学术研究方法论讲演录》（1803）、《论造型艺术与自然的关系》（1807）。
 >   - **关键概念／方法** 理念（*Urbild*）与映象（*Gegenbild*）、[[The Sublime|崇高]]与美的相互蕴含、新柏拉图主义[[Mimesis|模仿论]]。
->   - **阶段转向** 艺术失去哲学体系顶石的地位，转而从属于需要哲学家加以阐释的概念知识，创作主体重心也由个体天才转向作为历史主体的整个民族。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 77–78, 81–82)]]
+>   - **阶段转向** 艺术不再居于哲学体系顶点，转而从属于需要哲学家加以阐释的概念知识，创作主体重心也由个体天才转向作为历史主体的整个民族。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 77–78, 81–82)]]
 > - **后期 — 启示哲学与基督教批判阶段** 从基督教哲学立场审视艺术创作及其产物，将艺术判定为具有“世俗与异教本性”的活动。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 66)]]
 
 ---
@@ -118,7 +118,7 @@ updated: 2026-12-09
 > 绝对者先于主客体分化而存在，任何依赖主谓命题的概念知识都会把绝对者贬降为受制于反思自我的“物”（*Ding*），因而哲学自身陷入“坦塔罗斯（Tantalus）”式的困境；唯有借助天才将有意识的技艺（*Kunst*）与无意识的诗性恩典（*Poesie*）融为一体的艺术作品，才能把主观不确定的[[Intellectual Intuition|理智直观]]转化为普遍客观的[[Aesthetic Intuition|审美直观]]，从而充当哲学不可或缺的真理揭示器官，并为科学借由[[New Mythology|新神话]]重返普遍诗学奠定基础。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 67–76)]]
 >
 > > [!thesis-quote] 《先验唯心论体系》（1800）
-> > 若审美直观仅仅是成为客观的理智直观，那么不言而喻，艺术同时是哲学唯一真实且永恒的工具与文献，它始终如一地重新证明哲学无法在外在层面予以呈现之物，即行动与生产中的无意识及其与意识的原初同一性。因此，艺术对哲学家而言乃是最高者。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 75)]]
+> > 既然审美直观不过是已经客观化的理智直观，那么道理便不言自明，艺术同时是哲学唯一真实而永恒的工具（*organon*）与文献（*document*），它总是一再印证哲学无法从外部呈现之物，即行动与创造中的无意识，以及它与意识原本的同一性。因此，在哲学家眼中，艺术至高无上……（*System*, 475）[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 75)]]
 > >
 > > *If the aesthetic intuition is merely the intellectual intuition gone objective, then it is self-understood that art is at once the only true and eternal organon and document of philosophy that always anew documents what philosophy cannot externally represent, namely the unconscious in act and production and its original identity with consciousness. Art is therefore the Highest to the philosopher... (System, 475)*
 
@@ -129,7 +129,7 @@ updated: 2026-12-09
 > - **跨领域传播** 将艺术确立为先于并支撑科学真理的世界揭示活动，在思想史上直接开启了[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）“艺术作为真理之敞开”、[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）的诠释学艺术真理论与[[Theodor Adorno|西奥多·阿多诺]]（Theodor W. Adorno）、[[Max Horkheimer|马克斯·霍克海默]]（Max Horkheimer）对[[Instrumental Rationality|工具理性]]的激进批判。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 85–86)]][[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 185–189, 193)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]评述谢林借助秘传摹仿反拨康德对艺术真理的[[Epoché|悬置]]；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]重构其美学演进；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔与伽达默尔的隐性重续。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]评述谢林借助秘传摹仿反拨康德对艺术真理的悬置；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]重构其美学演进；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔与伽达默尔的隐性重续。
 
 ---
 
@@ -164,6 +164,6 @@ updated: 2026-12-09
 > | [[Aesthetic Intuition]] | 概念 | 谢林界定艺术作为哲学唯一工具与文献的核心认识论机制。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 74–75)]] |
 > | [[Intellectual Intuition]] | 概念 | 谢林承自康德与费希特、用以无中介把握绝对者却因缺乏客观性而需艺术补足的直观形态。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 68–69, 74)]] |
 > | [[New Mythology]] | 概念 | 谢林在《先验唯心论体系》末尾提出的中介方案，旨在使科学与哲学重返普遍诗学。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 75–77)]] |
-> | [[Genius]] | 概念 | 谢林用以解释有意识技艺与无意识恩典如何在艺术作品中统一并赋予作品无限可阐释性的概念。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 71–73)]] |
+> | [[Aesthetic Genius]] | 概念 | 谢林用以解释有意识技艺与无意识恩典如何在艺术作品中统一并赋予作品无限可阐释性的概念。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 71–73)]] |
 > | [[Aesthetic Autonomy]] | 概念 | 谢林激烈反对赋予艺术任何实用、道德或科学从属目的，捍卫艺术作为自身目的的纯洁性。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 73–74)]] |
 > | [[The Sublime]] | 概念 | 谢林在《艺术哲学》中将崇高视为混沌的显现，并论证美与崇高彼此蕴含。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 78)]] |

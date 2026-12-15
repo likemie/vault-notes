@@ -334,352 +334,352 @@ updated: 2026-12-15
 > [!index-table] SSCI 来源期刊（教育学，共 346 种）
 > | 期刊名称 | 出版商、ISSN 与 WoS 类别 |
 > |---|---|
-> | Academic Psychiatry | Springer；ISSN: 1042-9670 / eISSN: 1545-7230；Psychiatry / Education & Educational Research |
-> | Academy of Management Learning & Education | Acad Management；ISSN: 1537-260X / eISSN: 1944-9585；Education & Educational Research / Management |
-> | Active Learning in Higher Education | Sage Publications Inc；ISSN: 1469-7874 / eISSN: 1741-2625；Education & Educational Research |
-> | Adult Education Quarterly | Sage Publications Inc；ISSN: 0741-7136 / eISSN: 1552-3047；Education & Educational Research |
-> | Advances in Health Sciences Education | Springer；ISSN: 1382-4996 / eISSN: 1573-1677；Education & Educational Research |
-> | AERA Open | Sage Publications Inc；eISSN: 2332-8584；Education & Educational Research |
-> | Aids Education and Prevention | Guilford Publications Inc；ISSN: 0899-9546 / eISSN: 1943-2755；Education & Educational Research / Public, Environmental & Occupational Health |
-> | AJIDD-American Journal on Intellectual and Developmental Disabilities | Amer Assoc Intellectual and Developmental Disabilities-Aaidd；ISSN: 1944-7515 / eISSN: 1944-7558；Education, Special / Rehabilitation |
-> | American Annals of the Deaf | Gallaudet Univ Press；ISSN: 0002-726X / eISSN: 1543-0375；Education, Special / Rehabilitation |
-> | American Educational Research Journal | Sage Publications Inc；ISSN: 0002-8312 / eISSN: 1935-1011；Education & Educational Research |
-> | American Journal of Education | Univ Chicago Press；ISSN: 0195-6744 / eISSN: 1549-6511；Education & Educational Research |
-> | Annals of Dyslexia | Springer；ISSN: 0736-9387 / eISSN: 1934-7243；Education, Special / Rehabilitation |
-> | Anthropology & Education Quarterly | Wiley；ISSN: 0161-7761 / eISSN: 1548-1492；Anthropology / Education & Educational Research |
-> | Applied Measurement in Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0895-7347 / eISSN: 1532-4818；Education & Educational Research / Psychology, Educational / Psychology, Mathematical |
-> | Asia Pacific Education Review | Springer；ISSN: 1598-1037 / eISSN: 1876-407X；Education & Educational Research |
-> | Asia Pacific Journal of Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0218-8791 / eISSN: 1742-6855；Education & Educational Research |
-> | Asia-Pacific Education Researcher | Springer Heidelberg；ISSN: 0119-5646 / eISSN: 2243-7908；Education & Educational Research |
-> | Asia-Pacific Journal of Teacher Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1359-866X / eISSN: 1469-2945；Education & Educational Research |
-> | Assessing Writing | Elsevier Sci Ltd；ISSN: 1075-2935 / eISSN: 1873-5916；Education & Educational Research / Linguistics |
-> | Assessment & Evaluation in Higher Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0260-2938 / eISSN: 1469-297X；Education & Educational Research |
-> | Assessment in Education-Principles Policy & Practice | Routledge Journals, Taylor & Francis Ltd；ISSN: 0969-594X / eISSN: 1465-329X；Education & Educational Research |
-> | Australasian Journal of Early Childhood | Sage Publications Ltd；ISSN: 1836-9391 / eISSN: 1839-5961；Education & Educational Research |
-> | Australasian Journal of Educational Technology | Australasian Soc Computers Learning Tertiary Education-Ascilite；ISSN: 1449-3098 / eISSN: 1449-5554；Education & Educational Research |
-> | Australian Educational Researcher | Springer；ISSN: 0311-6999 / eISSN: 2210-5328；Education & Educational Research |
-> | Australian Journal of Adult Learning | Adult Learning Australia Inc；ISSN: 1443-1394；Education & Educational Research |
-> | Australian Journal of Education | Sage Publications Ltd；ISSN: 0004-9441 / eISSN: 2050-5884；Education & Educational Research |
-> | Australian Journal of English Education | Aate-Australian Assoc Teaching English；ISSN: 2982-1215 / eISSN: 2982-1223；Education & Educational Research |
-> | Behavioral Disorders | Sage Publications Inc；ISSN: 0198-7429 / eISSN: 2163-5307；Psychology, Clinical / Education, Special / Psychology, Educational |
-> | Bmc Medical Education | Bmc；eISSN: 1472-6920；Education & Educational Research |
-> | British Educational Research Journal | Wiley；ISSN: 0141-1926 / eISSN: 1469-3518；Education & Educational Research |
-> | British Journal of Educational Psychology | Wiley；ISSN: 0007-0998 / eISSN: 2044-8279；Psychology, Educational |
-> | British Journal of Educational Studies | Routledge Journals, Taylor & Francis Ltd；ISSN: 0007-1005 / eISSN: 1467-8527；Education & Educational Research |
-> | British Journal of Educational Technology | Wiley；ISSN: 0007-1013 / eISSN: 1467-8535；Education & Educational Research |
-> | British Journal of Learning Disabilities | Wiley；ISSN: 1354-4187 / eISSN: 1468-3156；Education, Special |
-> | British Journal of Music Education | Cambridge Univ Press；ISSN: 0265-0517 / eISSN: 1469-2104；Education & Educational Research |
-> | British Journal of Religious Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0141-6200 / eISSN: 1740-7931；Education & Educational Research |
-> | British Journal of Sociology of Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0142-5692 / eISSN: 1465-3346；Education & Educational Research / Sociology |
-> | Cadmo | Franco Angeli；ISSN: 1122-5165 / eISSN: 1972-5019；Education & Educational Research；语种：Italian |
-> | Cambridge Journal of Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-764X / eISSN: 1469-3577；Education & Educational Research |
-> | Canadian Journal of School Psychology | Sage Publications Inc；ISSN: 0829-5735 / eISSN: 2154-3984；Psychology, Educational |
-> | Career Development and Transition for Exceptional Individuals | Sage Publications Inc；ISSN: 2165-1434 / eISSN: 2165-1442；Education, Special / Rehabilitation |
-> | Chemistry Education Research and Practice | Royal Soc Chemistry；ISSN: 1109-4028 / eISSN: 1756-1108；Education & Educational Research |
-> | Child Development | Oxford Univ Press；ISSN: 0009-3920 / eISSN: 1467-8624；Psychology, Educational / Psychology, Development |
-> | Child Language Teaching & Therapy | Sage Publications Ltd；ISSN: 0265-6590 / eISSN: 1477-0865；Education, Special / Linguistics |
-> | Cognition and Instruction | Routledge Journals, Taylor & Francis Ltd；ISSN: 0737-0008 / eISSN: 1532-690X；Psychology, Educational / Psychology, Experimental |
-> | Comparative Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-0068 / eISSN: 1360-0486；Education & Educational Research |
-> | Comparative Education Review | Univ Chicago Press；ISSN: 0010-4086 / eISSN: 1545-701X；Education & Educational Research |
-> | Compare-a Journal of Comparative and International Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-7925 / eISSN: 1469-3623；Education & Educational Research |
-> | Computer Assisted Language Learning | Routledge Journals, Taylor & Francis Ltd；ISSN: 0958-8221 / eISSN: 1744-3210；Education & Educational Research / Linguistics |
-> | Computers & Education | Pergamon-Elsevier Science Ltd；ISSN: 0360-1315 / eISSN: 1873-782X；Education & Educational Research |
-> | Contemporary Educational Psychology | Academic Press Inc Elsevier Science；ISSN: 0361-476X / eISSN: 1090-2384；Psychology, Educational |
-> | Creativity Research Journal | Routledge Journals, Taylor & Francis Ltd；ISSN: 1040-0419 / eISSN: 1532-6934；Psychology, Educational / Psychology, Multidisciplinary |
-> | Critical Studies in Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1750-8487 / eISSN: 1750-8495；Education & Educational Research |
-> | Croatian Journal of Education-Hrvatski Casopis Za Odgoj I Obrazovanje | Fac Teacher Education；ISSN: 1848-5189 / eISSN: 1848-5197；Education & Educational Research；语种：Croatian |
-> | Cultural Studies of Science Education | Springer；ISSN: 1871-1502 / eISSN: 1871-1510；Cultural Studies / Education & Educational Research |
-> | Culture and Education | Sage Publications Inc；ISSN: 1135-6405 / eISSN: 1578-4118；Education & Educational Research |
-> | Current Issues in Language Planning | Routledge Journals, Taylor & Francis Ltd；ISSN: 1466-4208 / eISSN: 1747-7506；Education & Educational Research / Linguistics |
-> | Curriculum Inquiry | Taylor & Francis Ltd；ISSN: 0362-6784 / eISSN: 1467-873X；Education & Educational Research |
-> | Curriculum Matters | New Zealand Council Educational Research；ISSN: 1177-1828；Education & Educational Research |
-> | Discourse Processes | Routledge Journals, Taylor & Francis Ltd；ISSN: 0163-853X / eISSN: 1532-6950；Psychology, Educational / Psychology, Experimental |
-> | Discourse-Studies in the Cultural Politics of Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0159-6306 / eISSN: 1469-3739；Education & Educational Research |
-> | Distance Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0158-7919 / eISSN: 1475-0198；Education & Educational Research |
-> | Dyslexia | Wiley；ISSN: 1076-9242 / eISSN: 1099-0909；Education, Special / Psychology, Educational / Rehabilitation |
-> | Early Child Development and Care | Routledge Journals, Taylor & Francis Ltd；ISSN: 0300-4430 / eISSN: 1476-8275；Education & Educational Research / Psychology, Development |
-> | Early Childhood Education Journal | Springer；ISSN: 1082-3301 / eISSN: 1573-1707；Education & Educational Research |
-> | Early Childhood Research Quarterly | Elsevier Science Inc；ISSN: 0885-2006 / eISSN: 1873-7706；Education & Educational Research / Psychology, Development |
-> | Early Education and Development | Routledge Journals, Taylor & Francis Ltd；ISSN: 1040-9289 / eISSN: 1556-6935；Education & Educational Research / Psychology, Educational / Psychology, Development |
-> | Early Years | Routledge Journals, Taylor & Francis Ltd；ISSN: 0957-5146 / eISSN: 1472-4421；Education & Educational Research |
-> | Economics of Education Review | Pergamon-Elsevier Science Ltd；ISSN: 0272-7757 / eISSN: 1873-7382；Economics / Education & Educational Research |
-> | Educacion Xx1 | Univ Nacional Educacion Distancia；ISSN: 1139-613X / eISSN: 2174-5374；Education & Educational Research；语种：Multi-Language |
-> | Education and Information Technologies | Springer；ISSN: 1360-2357 / eISSN: 1573-7608；Education & Educational Research |
-> | Education and Training | Emerald Group Publishing Ltd；ISSN: 0040-0912 / eISSN: 1758-6127；Education & Educational Research |
-> | Education and Training in Autism and Developmental Disabilities | Sage Publications Inc；ISSN: 2154-1647 / eISSN: 3068-1391；Education, Special / Rehabilitation |
-> | Education and Treatment of Children | Springernature；ISSN: 0748-8491 / eISSN: 1934-8924；Education, Special / Rehabilitation |
-> | Education and Urban Society | Sage Publications Inc；ISSN: 0013-1245 / eISSN: 1552-3535；Education & Educational Research / Urban Studies |
-> | Education as Change | Unisa Press；ISSN: 1682-3206 / eISSN: 1947-9417；Education & Educational Research |
-> | Education Finance and Policy | Mit Press；ISSN: 1557-3060 / eISSN: 1557-3079；Economics / Education & Educational Research |
-> | Educational Administration Quarterly | Sage Publications Inc；ISSN: 0013-161X / eISSN: 1552-3519；Education & Educational Research |
-> | Educational and Psychological Measurement | Sage Publications Inc；ISSN: 0013-1644 / eISSN: 1552-3888；Psychology, Educational / Psychology, Mathematical |
-> | Educational Assessment Evaluation and Accountability | Springer Heidelberg；ISSN: 1874-8597 / eISSN: 1874-8600；Education & Educational Research |
-> | Educational Evaluation and Policy Analysis | Sage Publications Inc；ISSN: 0162-3737 / eISSN: 1935-1062；Education & Educational Research |
-> | Educational Gerontology | Taylor & Francis Inc；ISSN: 0360-1277 / eISSN: 1521-0472；Education & Educational Research / Gerontology；语种：Multi-Language |
-> | Educational Leadership | Assoc Supervision Curriculum Development；ISSN: 0013-1784 / eISSN: 1943-5878；Education & Educational Research |
-> | Educational Management Administration & Leadership | Sage Publications Ltd；ISSN: 1741-1432 / eISSN: 1741-1440；Education & Educational Research |
-> | Educational Measurement-Issues and Practice | Wiley；ISSN: 0731-1745 / eISSN: 1745-3992；Education & Educational Research / Psychology, Educational |
-> | Educational Philosophy and Theory | Taylor & Francis Ltd；ISSN: 0013-1857 / eISSN: 1469-5812；Education & Educational Research |
-> | Educational Policy | Sage Publications Inc；ISSN: 0895-9048 / eISSN: 1552-3896；Education & Educational Research |
-> | Educational Psychologist | Routledge Journals, Taylor & Francis Ltd；ISSN: 0046-1520 / eISSN: 1532-6985；Education & Educational Research / Psychology, Educational |
-> | Educational Psychology | Routledge Journals, Taylor & Francis Ltd；ISSN: 0144-3410 / eISSN: 1469-5820；Education & Educational Research / Psychology, Educational |
-> | Educational Psychology Review | Springer/plenum Publishers；ISSN: 1040-726X / eISSN: 1573-336X；Psychology, Educational |
-> | Educational Research | Routledge Journals, Taylor & Francis Ltd；ISSN: 0013-1881 / eISSN: 1469-5847；Education & Educational Research |
-> | Educational Research Review | Elsevier Sci Ltd；ISSN: 1747-938X / eISSN: 1878-0385；Education & Educational Research |
-> | Educational Researcher | Sage Publications Inc；ISSN: 0013-189X / eISSN: 1935-102X；Education & Educational Research |
-> | Educational Review | Routledge Journals, Taylor & Francis Ltd；ISSN: 0013-1911 / eISSN: 1465-3397；Education & Educational Research |
-> | Educational Studies | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-5698 / eISSN: 1465-3400；Education & Educational Research |
-> | Educational Studies in Mathematics | Springer；ISSN: 0013-1954 / eISSN: 1573-0816；Education & Educational Research |
-> | Educational Technology & Society | Int Forum Educational Technology & Soc, Natl Taiwan Normal Univ；ISSN: 1176-3647 / eISSN: 1436-4522；Education & Educational Research |
-> | Egitim Ve Bilim-Education and Science | Turkish Education Assoc；ISSN: 1300-1337 / eISSN: 1300-1337；Education & Educational Research；语种：Turkish |
-> | Elementary School Journal | Univ Chicago Press；ISSN: 0013-5984 / eISSN: 1554-8279；Education & Educational Research |
-> | ELT Journal | Oxford Univ Press；ISSN: 0951-0893 / eISSN: 1477-4526；Education & Educational Research / Linguistics |
-> | English in Education | Taylor & Francis Ltd；ISSN: 0425-0494 / eISSN: 1754-8845；Education & Educational Research |
-> | English Teaching-Practice and Critique | Emerald Group Publishing Ltd；ISSN: 1175-8708 / eISSN: 1175-8708；Education & Educational Research / Linguistics |
-> | Ensenanza de Las Ciencias | Univ Autonoma Barcelona；ISSN: 0212-4521 / eISSN: 2174-6486；Education & Educational Research；语种：Spanish |
-> | Environmental Education Research | Routledge Journals, Taylor & Francis Ltd；ISSN: 1350-4622 / eISSN: 1469-5871；Education & Educational Research / Environmental Studies |
-> | Etr&d-Educational Technology Research and Development | Springer；ISSN: 1042-1629 / eISSN: 1556-6501；Education & Educational Research |
-> | European Early Childhood Education Research Journal | Routledge Journals, Taylor & Francis Ltd；ISSN: 1350-293X / eISSN: 1752-1807；Education & Educational Research |
-> | European Educational Research Journal | Sage Publications Ltd；ISSN: 1474-9041 / eISSN: 1474-9041；Education & Educational Research |
-> | European Journal of Education | Wiley；ISSN: 0141-8211 / eISSN: 1465-3435；Education & Educational Research |
-> | European Journal of Psychology of Education | Springer；ISSN: 0256-2928 / eISSN: 1878-5174；Psychology, Educational |
-> | European Journal of Special Needs Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0885-6257 / eISSN: 1469-591X；Education, Special |
-> | European Journal of Teacher Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0261-9768 / eISSN: 1469-5928；Education & Educational Research |
-> | European Physical Education Review | Sage Publications Ltd；ISSN: 1356-336X / eISSN: 1741-2749；Education & Educational Research |
-> | Exceptional Children | Sage Publications Inc；ISSN: 0014-4029 / eISSN: 2163-5560；Education, Special / Rehabilitation |
-> | Exceptionality | Routledge Journals, Taylor & Francis Ltd；ISSN: 0936-2835 / eISSN: 1532-7035；Education, Special |
-> | Focus on Autism and Other Developmental Disabilities | Sage Publications Inc；ISSN: 1088-3576 / eISSN: 1538-4829；Education, Special / Psychology, Development / Rehabilitation |
-> | Foreign Language Annals | Wiley；ISSN: 0015-718X / eISSN: 1944-9720；Education & Educational Research / Linguistics |
-> | Gender and Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0954-0253 / eISSN: 1360-0516；Education & Educational Research |
-> | Gifted Child Quarterly | Sage Publications Inc；ISSN: 0016-9862 / eISSN: 1934-9041；Education, Special / Psychology, Educational |
-> | Harvard Educational Review | Harvard Graduate School Education；ISSN: 0017-8055 / eISSN: 1943-5045；Education & Educational Research |
-> | Health Education Journal | Sage Publications Ltd；ISSN: 0017-8969 / eISSN: 1748-8176；Education & Educational Research / Public, Environmental & Occupational Health |
-> | Health Education Research | Oxford Univ Press；ISSN: 0268-1153 / eISSN: 1465-3648；Education & Educational Research / Public, Environmental & Occupational Health |
-> | High Ability Studies | Routledge Journals, Taylor & Francis Ltd；ISSN: 1359-8139 / eISSN: 1469-834X；Education, Special / Psychology, Educational |
-> | Higher Education | Springer；ISSN: 0018-1560 / eISSN: 1573-174X；Education & Educational Research |
-> | Higher Education Policy | Palgrave Macmillan Ltd；ISSN: 0952-8733 / eISSN: 1740-3863；Education & Educational Research |
-> | Higher Education Research & Development | Routledge Journals, Taylor & Francis Ltd；ISSN: 0729-4360 / eISSN: 1469-8366；Education & Educational Research |
-> | History of Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0046-760X / eISSN: 1464-5130；Education & Educational Research / History Of Social Sciences |
-> | IEEE Transactions on Learning Technologies | IEEE Computer Soc；ISSN: 1939-1382 / eISSN: 1939-1382；Education & Educational Research |
-> | Infants & Young Children | Lippincott Williams & Wilkins；ISSN: 0896-3746 / eISSN: 1550-5081；Education, Special / Psychology, Development / Rehabilitation |
-> | Innovation in Language Learning and Teaching | Routledge Journals, Taylor & Francis Ltd；ISSN: 1750-1229 / eISSN: 1750-1237；Education & Educational Research / Linguistics |
-> | Innovations in Education and Teaching International | Routledge Journals, Taylor & Francis Ltd；ISSN: 1470-3297 / eISSN: 1470-3300；Education & Educational Research |
-> | Instructional Science | Springer；ISSN: 0020-4277 / eISSN: 1573-1952；Education & Educational Research / Psychology, Educational |
-> | Intellectual and Developmental Disabilities | Amer Assoc Intellectual and Developmental Disabilities-Aaidd；ISSN: 1934-9491 / eISSN: 1934-9556；Education, Special / Rehabilitation |
-> | Interactive Learning Environments | Routledge Journals, Taylor & Francis Ltd；ISSN: 1049-4820 / eISSN: 1744-5191；Education & Educational Research |
-> | International Journal for Academic Development | Routledge Journals, Taylor & Francis Ltd；ISSN: 1360-144X / eISSN: 1470-1324；Education & Educational Research |
-> | International Journal for Educational and Vocational Guidance | Springer；ISSN: 1873-0388 / eISSN: 1573-1782；Education & Educational Research / Psychology, Applied |
-> | International Journal for Lesson and Learning Studies | Emerald Group Publishing Ltd；ISSN: 2046-8253 / eISSN: 2046-8261；Education & Educational Research |
-> | International Journal of Applied Linguistics | Wiley；ISSN: 0802-6106 / eISSN: 1473-4192；Education & Educational Research / Linguistics |
-> | International Journal of Art & Design Education | Wiley；ISSN: 1476-8062 / eISSN: 1476-8070；Education & Educational Research |
-> | International Journal of Bilingual Education and Bilingualism | Routledge Journals, Taylor & Francis Ltd；ISSN: 1367-0050 / eISSN: 1747-7522；Education & Educational Research / Linguistics |
-> | International Journal of Computer-Supported Collaborative Learning | Springer；ISSN: 1556-1607 / eISSN: 1556-1615；Education & Educational Research / Information Science & Library Science |
-> | International Journal of Developmental Disabilities | Taylor & Francis Ltd；ISSN: 2047-3869 / eISSN: 2047-3877；Education, Special / Rehabilitation |
-> | International Journal of Disability Development and Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1034-912X / eISSN: 1465-346X；Education, Special / Rehabilitation |
-> | International Journal of Educational Development | Pergamon-Elsevier Science Ltd；ISSN: 0738-0593 / eISSN: 1873-4871；Education & Educational Research |
-> | International Journal of Educational Research | Elsevier Sci Ltd；ISSN: 0883-0355 / eISSN: 1873-538X；Education & Educational Research |
-> | International Journal of Educational Technology in Higher Education | Springer；ISSN: 2365-9440 / eISSN: 2365-9440；Education & Educational Research |
-> | International Journal of Inclusive Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1360-3116 / eISSN: 1464-5173；Education & Educational Research |
-> | International Journal of Management Education | Elsevier Sci Ltd；ISSN: 1472-8117 / eISSN: 2352-3565；Business / Education & Educational Research / Management |
-> | International Journal of Multilingualism | Routledge Journals, Taylor & Francis Ltd；ISSN: 1479-0718 / eISSN: 1747-7530；Education & Educational Research / Linguistics |
-> | International Journal of Music Education | Sage Publications Ltd；ISSN: 0255-7614 / eISSN: 1744-795X；Education & Educational Research |
-> | International Journal of Science and Mathematics Education | Springer；ISSN: 1571-0068 / eISSN: 1573-1774；Education & Educational Research |
-> | International Journal of Science Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0950-0693 / eISSN: 1464-5289；Education & Educational Research |
-> | International Journal of STEM Education | Springer；ISSN: 2196-7822 / eISSN: 2196-7822；Education & Educational Research |
-> | International Journal of Sustainability in Higher Education | Emerald Group Publishing Ltd；ISSN: 1467-6370 / eISSN: 1758-6739；Green & Sustainable Science & Technology / Education & Educational Research |
-> | International Journal of Technology and Design Education | Springer；ISSN: 0957-7572 / eISSN: 1573-1804；Education & Educational Research |
-> | International Multilingual Research Journal | Routledge Journals, Taylor & Francis Ltd；ISSN: 1931-3152 / eISSN: 1931-3160；Education & Educational Research / Linguistics |
-> | International Review of Economics Education | Elsevier Sci Ltd；ISSN: 1477-3880 / eISSN: 2352-4421；Economics / Education & Educational Research |
-> | International Review of Research in Open and Distributed Learning | Athabasca Univ Press；ISSN: 1492-3831 / eISSN: 1492-3831；Education & Educational Research |
-> | Internet and Higher Education | Elsevier Science Inc；ISSN: 1096-7516 / eISSN: 1873-5525；Education & Educational Research |
-> | Intervention in School and Clinic | Sage Publications Inc；ISSN: 1053-4512 / eISSN: 1538-4810；Education, Special |
-> | IRAL-International Review of Applied Linguistics in Language Teaching | Walter de Gruyter Gmbh；ISSN: 0019-042X / eISSN: 1613-4141；Education & Educational Research / Linguistics |
-> | Irish Educational Studies | Routledge Journals, Taylor & Francis Ltd；ISSN: 0332-3315 / eISSN: 1747-4965；Education & Educational Research |
-> | Journal for Research in Mathematics Education | Natl Council Teachers Mathematics-Nctm；ISSN: 0021-8251 / eISSN: 1945-2306；Education & Educational Research |
-> | Journal for the Study of Education and Development | Sage Publications Inc；ISSN: 0210-3702 / eISSN: 1578-4126；Psychology, Educational / Psychology, Development；语种：Multi-Language |
-> | Journal of Adolescent & Adult Literacy | Wiley；ISSN: 1081-3004 / eISSN: 1936-2706；Education & Educational Research |
-> | Journal of Agricultural Education & Extension | Routledge Journals, Taylor & Francis Ltd；ISSN: 1389-224X / eISSN: 1750-8622；Education & Educational Research / Environmental Studies |
-> | Journal of American College Health | Routledge Journals, Taylor & Francis Ltd；ISSN: 0744-8481 / eISSN: 1940-3208；Education & Educational Research / Public, Environmental & Occupational Health |
-> | Journal of Applied Research in Intellectual Disabilities | Wiley；ISSN: 1360-2322 / eISSN: 1468-3148；Psychology, Educational / Rehabilitation |
-> | Journal of Baltic Science Education | Sci Methodical Ctr-Sci Educologica；ISSN: 1648-3898 / eISSN: 1648-3898；Education & Educational Research |
-> | Journal of Behavioral Education | Springer；ISSN: 1053-0819 / eISSN: 1573-3513；Education, Special |
-> | Journal of Beliefs & Values-Studies in Religion & Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1361-7672 / eISSN: 1469-9362；Education & Educational Research |
-> | Journal of Biological Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0021-9266 / eISSN: 2157-6009；Education & Educational Research |
-> | Journal of College Student Development | Johns Hopkins Univ Press；ISSN: 0897-5264 / eISSN: 1543-3382；Education & Educational Research / Psychology, Applied |
-> | Journal of Computer Assisted Learning | Wiley；ISSN: 0266-4909 / eISSN: 1365-2729；Education & Educational Research |
-> | Journal of Computing in Higher Education | Springer；ISSN: 1042-1726 / eISSN: 1867-1233；Education & Educational Research |
-> | Journal of Counseling Psychology | Amer Psychological Assoc；ISSN: 0022-0167 / eISSN: 1939-2168；Psychology, Educational / Psychology, Applied |
-> | Journal of Creative Behavior | Wiley；ISSN: 0022-0175 / eISSN: 2162-6057；Psychology, Educational |
-> | Journal of Curriculum Studies | Routledge Journals, Taylor & Francis Ltd；ISSN: 0022-0272 / eISSN: 1366-5839；Education & Educational Research |
-> | Journal of Deaf Studies and Deaf Education | Oxford Univ Press；ISSN: 1081-4159 / eISSN: 1465-7325；Education, Special / Rehabilitation |
-> | Journal of Developmental and Physical Disabilities | Springer/plenum Publishers；ISSN: 1056-263X / eISSN: 1573-3580；Education, Special / Psychology, Development / Rehabilitation |
-> | Journal of Diversity in Higher Education | Educational Publishing Foundation-American Psychological Assoc；ISSN: 1938-8926 / eISSN: 1938-8934；Education & Educational Research / Psychology, Educational / Psychology, Social |
-> | Journal of Early Childhood Literacy | Sage Publications Ltd；ISSN: 1468-7984 / eISSN: 1741-2919；Education & Educational Research |
-> | Journal of Early Intervention | Sage Publications Inc；ISSN: 1053-8151 / eISSN: 2154-3992；Education, Special / Psychology, Educational / Rehabilitation |
-> | Journal of Economic Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0022-0485 / eISSN: 2152-4068；Economics / Education & Educational Research |
-> | Journal of Education for Teaching | Routledge Journals, Taylor & Francis Ltd；ISSN: 0260-7476 / eISSN: 1360-0540；Education & Educational Research |
-> | Journal of Education Policy | Routledge Journals, Taylor & Francis Ltd；ISSN: 0268-0939 / eISSN: 1464-5106；Education & Educational Research |
-> | Journal of Educational Administration | Emerald Group Publishing Ltd；ISSN: 0957-8234 / eISSN: 1758-7395；Education & Educational Research |
-> | Journal of Educational and Behavioral Statistics | Sage Publications Inc；ISSN: 1076-9986 / eISSN: 1935-1054；Education & Educational Research / Social Sciences, Mathematical Methods / Psychology, Mathematical |
-> | Journal of Educational and Psychological Consultation | Routledge Journals, Taylor & Francis Ltd；ISSN: 1047-4412 / eISSN: 1532-768X；Psychology, Educational |
-> | Journal of Educational Change | Springer；ISSN: 1389-2843 / eISSN: 1573-1812；Education & Educational Research |
-> | Journal of Educational Computing Research | Sage Publications Inc；ISSN: 0735-6331 / eISSN: 1541-4140；Education & Educational Research |
-> | Journal of Educational Measurement | Wiley；ISSN: 0022-0655 / eISSN: 1745-3984；Psychology, Educational / Psychology, Applied / Psychology, Mathematical |
-> | Journal of Educational Psychology | Amer Psychological Assoc；ISSN: 0022-0663 / eISSN: 1939-2176；Psychology, Educational |
-> | Journal of Educational Research | Routledge Journals, Taylor & Francis Ltd；ISSN: 0022-0671 / eISSN: 1940-0675；Education & Educational Research |
-> | Journal of Emotional and Behavioral Disorders | Sage Publications Inc；ISSN: 1063-4266 / eISSN: 1538-4799；Education, Special / Psychology, Educational / Psychology, Multidisciplinary |
-> | Journal of Engineering Education | Wiley；ISSN: 1069-4730 / eISSN: 2168-9830；Education & Educational Research |
-> | Journal of English for Academic Purposes | Elsevier；ISSN: 1475-1585 / eISSN: 1878-1497；Education & Educational Research / Linguistics |
-> | Journal of Environmental Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0095-8964 / eISSN: 1940-1892；Education & Educational Research / Environmental Studies |
-> | Journal of Experimental Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0022-0973 / eISSN: 1940-0683；Education & Educational Research / Psychology, Educational |
-> | Journal of Fluency Disorders | Elsevier Science Inc；ISSN: 0094-730X / eISSN: 1873-801X；Rehabilitation / Education, Special / Linguistics |
-> | Journal of Geography in Higher Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0309-8265 / eISSN: 1466-1845；Education & Educational Research / Geography |
-> | Journal of Higher Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0022-1546 / eISSN: 1538-4640；Education & Educational Research |
-> | Journal of Higher Education Policy and Management | Routledge Journals, Taylor & Francis Ltd；ISSN: 1360-080X / eISSN: 1469-9508；Education & Educational Research |
-> | Journal of Hospitality Leisure Sport & Tourism Education | Elsevier Sci Ltd；ISSN: 1473-8376 / eISSN: 1473-8376；Education & Educational Research / Hospitality, Leisure, Sport & Tourism |
-> | Journal of Intellectual & Developmental Disability | Routledge Journals, Taylor & Francis Ltd；ISSN: 1366-8250 / eISSN: 1469-9532；Education, Special / Rehabilitation |
-> | Journal of Intellectual Disabilities | Sage Publications Ltd；ISSN: 1744-6295 / eISSN: 1744-6309；Education, Special / Rehabilitation |
-> | Journal of Intellectual Disability Research | Wiley；ISSN: 0964-2633 / eISSN: 1365-2788；Education, Special / Rehabilitation |
-> | Journal of Language Identity and Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1534-8458 / eISSN: 1532-7701；Education & Educational Research / Linguistics |
-> | Journal of Learning Disabilities | Sage Publications Inc；ISSN: 0022-2194 / eISSN: 1538-4780；Education, Special / Rehabilitation |
-> | Journal of Legal Education | Southwestern Law Sch；ISSN: 0022-2208 / eISSN: 0022-2208；Education & Educational Research / Law |
-> | Journal of Literacy Research | Sage Publications Inc；ISSN: 1086-296X / eISSN: 1554-8430；Education & Educational Research / Psychology, Educational |
-> | Journal of Marketing for Higher Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0884-1241 / eISSN: 1540-7144；Business / Education & Educational Research |
-> | Journal of Mathematics Teacher Education | Springer；ISSN: 1386-4416 / eISSN: 1573-1820；Education & Educational Research |
-> | Journal of Mental Health Research in Intellectual Disabilities | Routledge Journals, Taylor & Francis Ltd；ISSN: 1931-5864 / eISSN: 1931-5872；Education, Special / Psychiatry / Rehabilitation |
-> | Journal of Moral Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-7240 / eISSN: 1465-3877；Education & Educational Research |
-> | Journal of Philosophy of Education | Oxford Univ Press；ISSN: 0309-8249 / eISSN: 1467-9752；Education & Educational Research / History Of Social Sciences |
-> | Journal of Positive Behavior Interventions | Sage Publications Inc；ISSN: 1098-3007 / eISSN: 1538-4772；Psychology, Clinical / Education, Special |
-> | Journal of Professional Capital and Community | Emerald Group Publishing Ltd；ISSN: 2056-9548 / eISSN: 2056-9556；Education & Educational Research |
-> | Journal of Psychoeducational Assessment | Sage Publications Inc；ISSN: 0734-2829 / eISSN: 1557-5144；Psychology, Educational |
-> | Journal of Psychologists and Counsellors in Schools | Sage Publications Ltd；ISSN: 2055-6365 / eISSN: 2055-6373；Education & Educational Research / Social Work |
-> | Journal of Research in Music Education | Sage Publications Inc；ISSN: 0022-4294 / eISSN: 1945-0095；Education & Educational Research |
-> | Journal of Research in Reading | Wiley；ISSN: 0141-0423 / eISSN: 1467-9817；Education & Educational Research / Psychology, Educational |
-> | Journal of Research in Science Teaching | Wiley；ISSN: 0022-4308 / eISSN: 1098-2736；Education & Educational Research |
-> | Journal of Research on Educational Effectiveness | Routledge Journals, Taylor & Francis Ltd；ISSN: 1934-5747 / eISSN: 1934-5739；Education & Educational Research |
-> | Journal of Research on Technology in Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1539-1523 / eISSN: 1945-0818；Education & Educational Research |
-> | Journal of School Health | Wiley；ISSN: 0022-4391 / eISSN: 1746-1561；Public, Environmental & Occupational Health / Education & Educational Research |
-> | Journal of School Psychology | Pergamon-Elsevier Science Ltd；ISSN: 0022-4405 / eISSN: 1873-3506；Psychology, Educational |
-> | Journal of School Violence | Routledge Journals, Taylor & Francis Ltd；ISSN: 1538-8220 / eISSN: 1538-8239；Criminology & Penology / Education & Educational Research / Psychology, Educational / Psychology, Development |
-> | Journal of Science Education and Technology | Springer；ISSN: 1059-0145 / eISSN: 1573-1839；Education & Educational Research |
-> | Journal of Social Work Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1043-7797 / eISSN: 2163-5811；Education & Educational Research / Social Work |
-> | Journal of Special Education | Sage Publications Inc；ISSN: 0022-4669 / eISSN: 1538-4764；Education, Special |
-> | Journal of Special Education Technology | Sage Publications Inc；ISSN: 0162-6434 / eISSN: 2381-3121；Education, Special / Rehabilitation |
-> | Journal of Studies in International Education | Sage Publications Inc；ISSN: 1028-3153 / eISSN: 1552-7808；Education & Educational Research |
-> | Journal of Teacher Education | Sage Publications Inc；ISSN: 0022-4871 / eISSN: 1552-7816；Education & Educational Research |
-> | Journal of Teaching in Physical Education | Human Kinetics Publ Inc；ISSN: 0273-5024 / eISSN: 1543-2769；Education & Educational Research |
-> | Journal of the Learning Sciences | Routledge Journals, Taylor & Francis Ltd；ISSN: 1050-8406 / eISSN: 1532-7809；Education & Educational Research / Psychology, Educational |
-> | Kedi Journal of Educational Policy | Korean Educational Developmental Inst；ISSN: 1739-4341 / eISSN: 1739-4341；Education & Educational Research |
-> | Language and Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0950-0782 / eISSN: 1747-7581；Education & Educational Research / Linguistics |
-> | Language Assessment Quarterly | Routledge Journals, Taylor & Francis Ltd；ISSN: 1543-4303 / eISSN: 1543-4311；Psychology, Educational / Linguistics |
-> | Language Culture and Curriculum | Routledge Journals, Taylor & Francis Ltd；ISSN: 0790-8318 / eISSN: 1747-7573；Education & Educational Research / Linguistics |
-> | Language Learning | Wiley；ISSN: 0023-8333 / eISSN: 1467-9922；Education & Educational Research / Linguistics |
-> | Language Learning & Technology | Univ Hawaii, Natl Foreign Language Resource Center；ISSN: 1094-3501 / eISSN: 1094-3501；Education & Educational Research / Linguistics |
-> | Language Policy | Springer；ISSN: 1568-4555 / eISSN: 1573-1863；Education & Educational Research / Linguistics |
-> | Language Teaching | Cambridge Univ Press；ISSN: 0261-4448 / eISSN: 1475-3049；Education & Educational Research / Linguistics |
-> | Language Teaching Research | Sage Publications Ltd；ISSN: 1362-1688 / eISSN: 1477-0954；Education & Educational Research / Linguistics |
-> | Learning and Individual Differences | Elsevier；ISSN: 1041-6080 / eISSN: 1873-3425；Psychology, Educational |
-> | Learning and Instruction | Pergamon-Elsevier Science Ltd；ISSN: 0959-4752 / eISSN: 1873-3263；Education & Educational Research / Psychology, Educational |
-> | Learning Culture and Social Interaction | Elsevier Sci Ltd；ISSN: 2210-6561 / eISSN: 2210-657X；Education & Educational Research |
-> | Learning Disabilities Research & Practice | Sage Publications Inc；ISSN: 0938-8982 / eISSN: 1540-5826；Education, Special / Rehabilitation |
-> | Learning Disability Quarterly | Sage Publications Inc；ISSN: 0731-9487 / eISSN: 2168-376X；Education, Special / Rehabilitation |
-> | Learning Media and Technology | Routledge Journals, Taylor & Francis Ltd；ISSN: 1743-9884 / eISSN: 1743-9892；Education & Educational Research |
-> | Linguistics and Education | Elsevier；ISSN: 0898-5898 / eISSN: 1873-1864；Education & Educational Research / Linguistics |
-> | Literacy | Wiley；ISSN: 1741-4350 / eISSN: 1741-4369；Education & Educational Research / Linguistics |
-> | Mathematical Thinking and Learning | Routledge Journals, Taylor & Francis Ltd；ISSN: 1098-6065 / eISSN: 1532-7833；Education & Educational Research |
-> | Measurement and Evaluation in Counseling and Development | Routledge Journals, Taylor & Francis Ltd；ISSN: 0748-1756 / eISSN: 1947-6302；Psychology, Educational / Psychology, Applied |
-> | Measurement in Physical Education and Exercise Science | Routledge Journals, Taylor & Francis Ltd；ISSN: 1091-367X / eISSN: 1532-7841；Education & Educational Research / Hospitality, Leisure, Sport & Tourism |
-> | Medical Education Online | Taylor & Francis Ltd；ISSN: 1087-2981 / eISSN: 1087-2981；Education & Educational Research |
-> | Metacognition and Learning | Springer；ISSN: 1556-1623 / eISSN: 1556-1631；Education & Educational Research / Psychology, Educational |
-> | Mind Brain and Education | Wiley；ISSN: 1751-2271 / eISSN: 1751-228X；Education & Educational Research / Psychology, Development |
-> | Mind Culture and Activity | Routledge Journals, Taylor & Francis Ltd；ISSN: 1074-9039 / eISSN: 1532-7884；Education & Educational Research |
-> | Minerva | Springer；ISSN: 0026-4695 / eISSN: 1573-1871；Education & Educational Research / History & Philosophy Of Science / Social Sciences, Interdisciplinary |
-> | Modern Language Journal | Wiley；ISSN: 0026-7902 / eISSN: 1540-4781；Education & Educational Research / Linguistics |
-> | Movimento | Univ Fed Rio Grande Do Sul, Escola Educ Fisica；ISSN: 0104-754X / eISSN: 1982-8918；Education & Educational Research / Social Sciences, Interdisciplinary；语种：Portuguese |
-> | Music Education Research | Routledge Journals, Taylor & Francis Ltd；ISSN: 1461-3808 / eISSN: 1469-9893；Education & Educational Research |
-> | Npj Science of Learning | Nature Portfolio；eISSN: 2056-7936；Education & Educational Research / Psychology, Experimental |
-> | Oxford Review of Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-4985 / eISSN: 1465-3915；Education & Educational Research |
-> | Paedagogica Historica | Routledge Journals, Taylor & Francis Ltd；ISSN: 0030-9230 / eISSN: 1477-674X；Education & Educational Research / History Of Social Sciences |
-> | Pedagogische Studien | Vor-Vfo；ISSN: 0165-0645 / eISSN: 2666-3996；Education & Educational Research；语种：Dutch |
-> | Phi Delta Kappan | Sage Publications Inc；ISSN: 0031-7217 / eISSN: 1940-6487；Education & Educational Research |
-> | Physical Education and Sport Pedagogy | Routledge Journals, Taylor & Francis Ltd；ISSN: 1740-8989 / eISSN: 1742-5786；Education & Educational Research |
-> | Physical Review Physics Education Research | Amer Physical Soc；ISSN: 2469-9896 / eISSN: 2469-9896；Education & Educational Research |
-> | Porta Linguarum | Editorial Univ Granada；ISSN: 1697-7467 / eISSN: 2695-8244；Education & Educational Research / Linguistics；语种：Spanish |
-> | Professional Development in Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1941-5257 / eISSN: 1941-5265；Education & Educational Research |
-> | Psicologia Educativa | Colegio Oficial Psicologos Madrid；ISSN: 1135-755X / eISSN: 2174-0526；Education & Educational Research / Psychology, Educational / Psychology, Multidisciplinary；语种：Spanish |
-> | Psychologie in Erziehung und Unterricht | Ernst Reinhardt Gmbh Co Verlag；ISSN: 0342-183X / eISSN: 0342-183X；Psychology, Educational；语种：German |
-> | Psychology in the Schools | Wiley；ISSN: 0033-3085 / eISSN: 1520-6807；Psychology, Educational |
-> | Psychology of Music | Sage Publications Inc；ISSN: 0305-7356 / eISSN: 1741-3087；Psychology, Educational / Psychology, Applied / Psychology, Experimental |
-> | Quest | Routledge Journals, Taylor & Francis Ltd；ISSN: 0033-6297 / eISSN: 1543-2750；Education & Educational Research |
-> | Race Ethnicity and Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1361-3324 / eISSN: 1470-109X；Education & Educational Research / Ethnic Studies |
-> | Reading & Writing Quarterly | Routledge Journals, Taylor & Francis Ltd；ISSN: 1057-3569 / eISSN: 1521-0693；Education & Educational Research / Education, Special |
-> | Reading and Writing | Springer；ISSN: 0922-4777 / eISSN: 1573-0905；Education & Educational Research / Psychology, Educational |
-> | Reading Research Quarterly | Wiley；ISSN: 0034-0553 / eISSN: 1936-2722；Education & Educational Research / Psychology, Educational |
-> | Reading Teacher | Wiley；ISSN: 0034-0561 / eISSN: 1936-2714；Education & Educational Research |
-> | Recall | Cambridge Univ Press；ISSN: 0958-3440 / eISSN: 1474-0109；Education & Educational Research / Linguistics |
-> | Remedial and Special Education | Sage Publications Inc；ISSN: 0741-9325 / eISSN: 1538-4756；Education, Special |
-> | Research and Practice for Persons with Severe Disabilities | Sage Publications Inc；ISSN: 1540-7969 / eISSN: 2169-2408；Education, Special / Rehabilitation |
-> | Research in Autism | Elsevier Sci Ltd；ISSN: 3050-6573 / eISSN: 3050-6565；Education, Special / Psychology, Development / Psychiatry / Rehabilitation |
-> | Research in Developmental Disabilities | Pergamon-Elsevier Science Ltd；ISSN: 0891-4222 / eISSN: 1873-3379；Education, Special / Rehabilitation |
-> | Research in Higher Education | Springer；ISSN: 0361-0365 / eISSN: 1573-188X；Education & Educational Research |
-> | Research in Science & Technological Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0263-5143 / eISSN: 1470-1138；Education & Educational Research |
-> | Research in Science Education | Springer；ISSN: 0157-244X / eISSN: 1573-1898；Education & Educational Research |
-> | Research in the Teaching of English | Natl Council Teachers English；ISSN: 0034-527X / eISSN: 1943-2348；Education & Educational Research |
-> | Research Papers in Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0267-1522 / eISSN: 1470-1146；Education & Educational Research |
-> | Review of Educational Research | Sage Publications Inc；ISSN: 0034-6543 / eISSN: 1935-1046；Education & Educational Research |
-> | Review of Higher Education | Johns Hopkins Univ Press；ISSN: 0162-5748 / eISSN: 1090-7009；Education & Educational Research |
-> | Review of Research in Education | Sage Publications Inc；ISSN: 0091-732X / eISSN: 1935-1038；Education & Educational Research |
-> | Revista de Educacion | Ministry Education & Science；ISSN: 0034-8082 / eISSN: 1988-592X；Education & Educational Research；语种：Spanish |
-> | Revista de Psicodidactica | Elsevier Espana；ISSN: 1136-1034 / eISSN: 2254-4372；Education & Educational Research / Psychology, Educational；语种：Spanish |
-> | Revista Espanola de Pedagogia | Univ Int Rioja-Unir；ISSN: 0034-9461 / eISSN: 2174-0909；Education & Educational Research；语种：Spanish |
-> | Revista Latinoamericana de Investigacion en Matematica Educativa-Relime | Clame-Comite Latinoamericano Mat Educ；ISSN: 1665-2436 / eISSN: 2007-6819；Education & Educational Research；语种：Multi-Language |
-> | Ride-the Journal of Applied Theatre and Performance | Routledge Journals, Taylor & Francis Ltd；ISSN: 1356-9783 / eISSN: 1470-112X；Education & Educational Research |
-> | Ried-Revista Iberoamericana de Educacion a Distancia | Asociacion Iberoamericana Educacion Superior & Distancia - Aiesad；ISSN: 1138-2783 / eISSN: 1390-3306；Education & Educational Research；语种：Multi-Language |
-> | Scandinavian Journal of Educational Research | Routledge Journals, Taylor & Francis Ltd；ISSN: 0031-3831 / eISSN: 1470-1170；Education & Educational Research |
-> | School Effectiveness and School Improvement | Routledge Journals, Taylor & Francis Ltd；ISSN: 0924-3453 / eISSN: 1744-5124；Education & Educational Research |
-> | School Mental Health | Springer；ISSN: 1866-2625 / eISSN: 1866-2633；Psychology, Educational / Psychology, Development |
-> | School Psychology | Educational Publishing Foundation-American Psychological Assoc；ISSN: 2578-4218 / eISSN: 2578-4226；Psychology, Educational |
-> | School Psychology International | Sage Publications Ltd；ISSN: 0143-0343 / eISSN: 1461-7374；Psychology, Educational |
-> | School Psychology Review | Taylor & Francis Inc；eISSN: 2372-966X；Psychology, Educational |
-> | Science & Education | Springer；ISSN: 0926-7220 / eISSN: 1573-1901；History & Philosophy Of Science / Education & Educational Research |
-> | Science Education | Wiley；ISSN: 0036-8326 / eISSN: 1098-237X；Education & Educational Research |
-> | Scientific Studies of Reading | Routledge Journals, Taylor & Francis Ltd；ISSN: 1088-8438 / eISSN: 1532-799X；Education & Educational Research / Psychology, Educational |
-> | Second Language Research | Sage Publications Ltd；ISSN: 0267-6583 / eISSN: 1477-0326；Education & Educational Research / Linguistics |
-> | Sex Education-Sexuality Society and Learning | Routledge Journals, Taylor & Francis Ltd；ISSN: 1468-1811 / eISSN: 1472-0825；Education & Educational Research / Public, Environmental & Occupational Health |
-> | Smart Learning Environments | Springer Heidelberg；eISSN: 2196-7091；Education & Educational Research |
-> | Social Psychology of Education | Springer；ISSN: 1381-2890 / eISSN: 1573-1928；Psychology, Educational |
-> | Sociology of Education | Sage Publications Inc；ISSN: 0038-0407 / eISSN: 1939-8573；Education & Educational Research / Sociology |
-> | South African Journal of Education | Education Assoc South Africa；ISSN: 0256-0100 / eISSN: 2076-3433；Education & Educational Research |
-> | Sport Education and Society | Routledge Journals, Taylor & Francis Ltd；ISSN: 1357-3322 / eISSN: 1470-1243；Education & Educational Research / Hospitality, Leisure, Sport & Tourism |
-> | Studies in Continuing Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0158-037X / eISSN: 1470-126X；Education & Educational Research |
-> | Studies in Educational Evaluation | Elsevier；ISSN: 0191-491X；Education & Educational Research / Psychology, Educational |
-> | Studies in Higher Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0307-5079 / eISSN: 1470-174X；Education & Educational Research |
-> | Studies in Philosophy and Education | Springer；ISSN: 0039-3746 / eISSN: 1573-191X；Education & Educational Research |
-> | Studies in Science Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-7267 / eISSN: 1940-8412；Education & Educational Research |
-> | System | Elsevier Sci Ltd；ISSN: 0346-251X / eISSN: 1879-3282；Education & Educational Research / Linguistics |
-> | Teacher Education and Special Education | Sage Publications Inc；ISSN: 0888-4064 / eISSN: 1944-4931；Education & Educational Research |
-> | Teachers and Teaching | Routledge Journals, Taylor & Francis Ltd；ISSN: 1354-0602 / eISSN: 1470-1278；Education & Educational Research |
-> | Teachers College Record | Sage Publications Inc；ISSN: 0161-4681 / eISSN: 1467-9620；Education & Educational Research |
-> | Teaching and Teacher Education | Pergamon-Elsevier Science Ltd；ISSN: 0742-051X / eISSN: 1879-2480；Education & Educational Research |
-> | Teaching in Higher Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1356-2517 / eISSN: 1470-1294；Education & Educational Research |
-> | Teaching of Psychology | Sage Publications Ltd；ISSN: 0098-6283 / eISSN: 1532-8023；Education & Educational Research / Psychology, Multidisciplinary |
-> | Teaching Sociology | Sage Publications Inc；ISSN: 0092-055X / eISSN: 1939-862X；Education & Educational Research / Sociology |
-> | Technology Pedagogy and Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 1475-939X / eISSN: 1747-5139；Education & Educational Research |
-> | TESOL Quarterly | Wiley；ISSN: 0039-8322 / eISSN: 1545-7249；Education & Educational Research / Linguistics |
-> | Theory and Research in Social Education | Routledge Journals, Taylor & Francis Ltd；ISSN: 0093-3104 / eISSN: 2163-1654；Education & Educational Research |
-> | Theory Into Practice | Routledge Journals, Taylor & Francis Ltd；ISSN: 0040-5841 / eISSN: 1543-0421；Education & Educational Research |
-> | Thinking Skills and Creativity | Elsevier Sci Ltd；ISSN: 1871-1871 / eISSN: 1878-0423；Education & Educational Research |
-> | Topics in Early Childhood Special Education | Sage Publications Inc；ISSN: 0271-1214 / eISSN: 1538-4845；Education, Special |
-> | Training and Education in Professional Psychology | Educational Publishing Foundation-American Psychological Assoc；ISSN: 1931-3918 / eISSN: 1931-3926；Psychology, Educational |
-> | Urban Education | Sage Publications Inc；ISSN: 0042-0859 / eISSN: 1552-8340；Education & Educational Research / Urban Studies |
-> | Vocations and Learning | Springer；ISSN: 1874-785X / eISSN: 1874-7868；Education & Educational Research |
-> | Voprosy Psikhologii | Mezhdunarodnaya Kniga；ISSN: 0042-8841 / eISSN: 0042-8841；Psychology, Educational；语种：Russian |
-> | Zdm-Mathematics Education | Springer Heidelberg；ISSN: 1863-9690 / eISSN: 1863-9704；Education & Educational Research |
-> | Zeitschrift fur Entwicklungspsychologie und Padagogische Psychologie | Hogrefe Verlag；ISSN: 0049-8637 / eISSN: 2190-6262；Psychology, Educational；语种：English, German |
-> | Zeitschrift fur Erziehungswissenschaft | Springer Vieweg-Springer Fachmedien Wiesbaden Gmbh；ISSN: 1434-663X / eISSN: 1862-5215；Education & Educational Research；语种：German |
-> | Zeitschrift fur Padagogik | Verlag Julius Beltz；ISSN: 0044-3247 / eISSN: 0044-3247；Education & Educational Research；语种：German |
-> | Zeitschrift fur Padagogische Psychologie | Hogrefe Ag-Hogrefe Ag Suisse；ISSN: 1010-0652 / eISSN: 1664-2910；Psychology, Educational |
-> | Zeitschrift fur Soziologie der Erziehung und Sozialisation | Juventa Verlag Gmbh；ISSN: 1436-1957 / eISSN: 1436-1957；Education & Educational Research；语种：German |
+> | [Academic Psychiatry](https://link.springer.com/journal/40596) | Springer；ISSN: 1042-9670 / eISSN: 1545-7230；Psychiatry / Education & Educational Research |
+> | [Academy of Management Learning & Education](http://aom.org/amle/) | Acad Management；ISSN: 1537-260X / eISSN: 1944-9585；Education & Educational Research / Management |
+> | [Active Learning in Higher Education](http://alh.sagepub.com/) | Sage Publications Inc；ISSN: 1469-7874 / eISSN: 1741-2625；Education & Educational Research |
+> | [Adult Education Quarterly](http://www.sagepub.com/journals/Journal200765/title) | Sage Publications Inc；ISSN: 0741-7136 / eISSN: 1552-3047；Education & Educational Research |
+> | [Advances in Health Sciences Education](https://www.springer.com/journal/10459) | Springer；ISSN: 1382-4996 / eISSN: 1573-1677；Education & Educational Research |
+> | [AERA Open](https://us.sagepub.com/en-us/nam/journal/aera-open) | Sage Publications Inc；eISSN: 2332-8584；Education & Educational Research |
+> | [Aids Education and Prevention](http://guilfordjournals.com/loi/aeap) | Guilford Publications Inc；ISSN: 0899-9546 / eISSN: 1943-2755；Education & Educational Research / Public, Environmental & Occupational Health |
+> | [AJIDD-American Journal on Intellectual and Developmental Disabilities](https://portal.issn.org/resource/ISSN/1944-7515) | Amer Assoc Intellectual and Developmental Disabilities-Aaidd；ISSN: 1944-7515 / eISSN: 1944-7558；Education, Special / Rehabilitation |
+> | [American Annals of the Deaf](http://gupress.gallaudet.edu/annals) | Gallaudet Univ Press；ISSN: 0002-726X / eISSN: 1543-0375；Education, Special / Rehabilitation |
+> | [American Educational Research Journal](http://www.sagepub.com/journals/Journal201851/title) | Sage Publications Inc；ISSN: 0002-8312 / eISSN: 1935-1011；Education & Educational Research |
+> | [American Journal of Education](http://www.journals.uchicago.edu/aje) | Univ Chicago Press；ISSN: 0195-6744 / eISSN: 1549-6511；Education & Educational Research |
+> | [Annals of Dyslexia](https://link.springer.com/journal/11881) | Springer；ISSN: 0736-9387 / eISSN: 1934-7243；Education, Special / Rehabilitation |
+> | [Anthropology & Education Quarterly](https://anthrosource.onlinelibrary.wiley.com/journal/15481492) | Wiley；ISSN: 0161-7761 / eISSN: 1548-1492；Anthropology / Education & Educational Research |
+> | [Applied Measurement in Education](https://www.tandfonline.com/toc/hame20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0895-7347 / eISSN: 1532-4818；Education & Educational Research / Psychology, Educational / Psychology, Mathematical |
+> | [Asia Pacific Education Review](https://www.springer.com/journal/12564) | Springer；ISSN: 1598-1037 / eISSN: 1876-407X；Education & Educational Research |
+> | [Asia Pacific Journal of Education](https://www.tandfonline.com/toc/cape20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0218-8791 / eISSN: 1742-6855；Education & Educational Research |
+> | [Asia-Pacific Education Researcher](https://www.springer.com/journal/40299) | Springer Heidelberg；ISSN: 0119-5646 / eISSN: 2243-7908；Education & Educational Research |
+> | [Asia-Pacific Journal of Teacher Education](https://www.tandfonline.com/toc/capj20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1359-866X / eISSN: 1469-2945；Education & Educational Research |
+> | [Assessing Writing](https://www.journals.elsevier.com/assessing-writing) | Elsevier Sci Ltd；ISSN: 1075-2935 / eISSN: 1873-5916；Education & Educational Research / Linguistics |
+> | [Assessment & Evaluation in Higher Education](https://www.tandfonline.com/toc/caeh20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0260-2938 / eISSN: 1469-297X；Education & Educational Research |
+> | [Assessment in Education-Principles Policy & Practice](https://www.tandfonline.com/toc/caie20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0969-594X / eISSN: 1465-329X；Education & Educational Research |
+> | [Australasian Journal of Early Childhood](https://us.sagepub.com/en-us/nam/australasian-journal-of-early-childhood/journal203621) | Sage Publications Ltd；ISSN: 1836-9391 / eISSN: 1839-5961；Education & Educational Research |
+> | [Australasian Journal of Educational Technology](http://www.ascilite.org.au/ajet/ajet.html) | Australasian Soc Computers Learning Tertiary Education-Ascilite；ISSN: 1449-3098 / eISSN: 1449-5554；Education & Educational Research |
+> | [Australian Educational Researcher](https://link.springer.com/journal/13384) | Springer；ISSN: 0311-6999 / eISSN: 2210-5328；Education & Educational Research |
+> | [Australian Journal of Adult Learning](https://portal.issn.org/resource/ISSN/1443-1394) | Adult Learning Australia Inc；ISSN: 1443-1394；Education & Educational Research |
+> | [Australian Journal of Education](http://aed.sagepub.com/) | Sage Publications Ltd；ISSN: 0004-9441 / eISSN: 2050-5884；Education & Educational Research |
+> | [Australian Journal of English Education](https://portal.issn.org/resource/ISSN/2982-1215) | Aate-Australian Assoc Teaching English；ISSN: 2982-1215 / eISSN: 2982-1223；Education & Educational Research |
+> | [Behavioral Disorders](https://us.sagepub.com/en-us/nam/behavioral-disorders/journal203375) | Sage Publications Inc；ISSN: 0198-7429 / eISSN: 2163-5307；Psychology, Clinical / Education, Special / Psychology, Educational |
+> | [Bmc Medical Education](https://bmcmededuc.biomedcentral.com/) | Bmc；eISSN: 1472-6920；Education & Educational Research |
+> | [British Educational Research Journal](https://onlinelibrary.wiley.com/journal/14693518) | Wiley；ISSN: 0141-1926 / eISSN: 1469-3518；Education & Educational Research |
+> | [British Journal of Educational Psychology](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)2044-8279) | Wiley；ISSN: 0007-0998 / eISSN: 2044-8279；Psychology, Educational |
+> | [British Journal of Educational Studies](http://www.tandfonline.com/action/aboutThisJournal?journalCode=rbje20) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0007-1005 / eISSN: 1467-8527；Education & Educational Research |
+> | [British Journal of Educational Technology](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-8535) | Wiley；ISSN: 0007-1013 / eISSN: 1467-8535；Education & Educational Research |
+> | [British Journal of Learning Disabilities](https://onlinelibrary.wiley.com/journal/14683156) | Wiley；ISSN: 1354-4187 / eISSN: 1468-3156；Education, Special |
+> | [British Journal of Music Education](https://www.cambridge.org/core/journals/british-journal-of-music-education) | Cambridge Univ Press；ISSN: 0265-0517 / eISSN: 1469-2104；Education & Educational Research |
+> | [British Journal of Religious Education](http://www.tandfonline.com/toc/cbre20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0141-6200 / eISSN: 1740-7931；Education & Educational Research |
+> | [British Journal of Sociology of Education](https://www.tandfonline.com/toc/cbse20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0142-5692 / eISSN: 1465-3346；Education & Educational Research / Sociology |
+> | [Cadmo](https://www.francoangeli.it/riviste/sommario.asp?IDRivista=117) | Franco Angeli；ISSN: 1122-5165 / eISSN: 1972-5019；Education & Educational Research；语种：Italian |
+> | [Cambridge Journal of Education](https://www.tandfonline.com/toc/ccje20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-764X / eISSN: 1469-3577；Education & Educational Research |
+> | [Canadian Journal of School Psychology](http://www.uk.sagepub.com/journals/Journal201846/title) | Sage Publications Inc；ISSN: 0829-5735 / eISSN: 2154-3984；Psychology, Educational |
+> | [Career Development and Transition for Exceptional Individuals](https://us.sagepub.com/en-us/nam/journal/career-development-and-transition-exceptional-individuals) | Sage Publications Inc；ISSN: 2165-1434 / eISSN: 2165-1442；Education, Special / Rehabilitation |
+> | [Chemistry Education Research and Practice](http://www.rsc.org/Education/CERP/) | Royal Soc Chemistry；ISSN: 1109-4028 / eISSN: 1756-1108；Education & Educational Research |
+> | [Child Development](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-8624) | Oxford Univ Press；ISSN: 0009-3920 / eISSN: 1467-8624；Psychology, Educational / Psychology, Development |
+> | [Child Language Teaching & Therapy](http://clt.sagepub.com/) | Sage Publications Ltd；ISSN: 0265-6590 / eISSN: 1477-0865；Education, Special / Linguistics |
+> | [Cognition and Instruction](https://www.tandfonline.com/toc/hcgi20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0737-0008 / eISSN: 1532-690X；Psychology, Educational / Psychology, Experimental |
+> | [Comparative Education](https://www.tandfonline.com/toc/cced20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-0068 / eISSN: 1360-0486；Education & Educational Research |
+> | [Comparative Education Review](http://www.journals.uchicago.edu/cer) | Univ Chicago Press；ISSN: 0010-4086 / eISSN: 1545-701X；Education & Educational Research |
+> | [Compare-a Journal of Comparative and International Education](http://www.tandfonline.com/toc/ccom20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-7925 / eISSN: 1469-3623；Education & Educational Research |
+> | [Computer Assisted Language Learning](https://www.tandfonline.com/toc/ncal20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0958-8221 / eISSN: 1744-3210；Education & Educational Research / Linguistics |
+> | [Computers & Education](https://www.journals.elsevier.com/computers-and-education) | Pergamon-Elsevier Science Ltd；ISSN: 0360-1315 / eISSN: 1873-782X；Education & Educational Research |
+> | [Contemporary Educational Psychology](https://www.journals.elsevier.com/contemporary-educational-psychology) | Academic Press Inc Elsevier Science；ISSN: 0361-476X / eISSN: 1090-2384；Psychology, Educational |
+> | [Creativity Research Journal](https://www.tandfonline.com/toc/hcrj20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1040-0419 / eISSN: 1532-6934；Psychology, Educational / Psychology, Multidisciplinary |
+> | [Critical Studies in Education](https://www.tandfonline.com/toc/rcse20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1750-8487 / eISSN: 1750-8495；Education & Educational Research |
+> | [Croatian Journal of Education-Hrvatski Casopis Za Odgoj I Obrazovanje](https://portal.issn.org/resource/ISSN/1848-5189) | Fac Teacher Education；ISSN: 1848-5189 / eISSN: 1848-5197；Education & Educational Research；语种：Croatian |
+> | [Cultural Studies of Science Education](https://link.springer.com/journal/11422) | Springer；ISSN: 1871-1502 / eISSN: 1871-1510；Cultural Studies / Education & Educational Research |
+> | [Culture and Education](https://www.tandfonline.com/toc/rcye20/current) | Sage Publications Inc；ISSN: 1135-6405 / eISSN: 1578-4118；Education & Educational Research |
+> | [Current Issues in Language Planning](https://www.tandfonline.com/toc/rclp20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1466-4208 / eISSN: 1747-7506；Education & Educational Research / Linguistics |
+> | [Curriculum Inquiry](https://www.tandfonline.com/toc/rcui20/current) | Taylor & Francis Ltd；ISSN: 0362-6784 / eISSN: 1467-873X；Education & Educational Research |
+> | [Curriculum Matters](http://nzcer.org.nz/nzcerpress/curriculum-matters) | New Zealand Council Educational Research；ISSN: 1177-1828；Education & Educational Research |
+> | [Discourse Processes](https://www.tandfonline.com/toc/hdsp20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0163-853X / eISSN: 1532-6950；Psychology, Educational / Psychology, Experimental |
+> | [Discourse-Studies in the Cultural Politics of Education](https://www.tandfonline.com/toc/cdis20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0159-6306 / eISSN: 1469-3739；Education & Educational Research |
+> | [Distance Education](https://www.tandfonline.com/toc/cdie20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0158-7919 / eISSN: 1475-0198；Education & Educational Research |
+> | [Dyslexia](https://onlinelibrary.wiley.com/journal/10990909) | Wiley；ISSN: 1076-9242 / eISSN: 1099-0909；Education, Special / Psychology, Educational / Rehabilitation |
+> | [Early Child Development and Care](https://www.tandfonline.com/toc/gecd20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0300-4430 / eISSN: 1476-8275；Education & Educational Research / Psychology, Development |
+> | [Early Childhood Education Journal](http://www.springer.com/10643) | Springer；ISSN: 1082-3301 / eISSN: 1573-1707；Education & Educational Research |
+> | [Early Childhood Research Quarterly](http://www.elsevier.com/wps/find/journaldescription.cws_home/620184/description#description) | Elsevier Science Inc；ISSN: 0885-2006 / eISSN: 1873-7706；Education & Educational Research / Psychology, Development |
+> | [Early Education and Development](https://www.tandfonline.com/toc/heed20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1040-9289 / eISSN: 1556-6935；Education & Educational Research / Psychology, Educational / Psychology, Development |
+> | [Early Years](https://www.tandfonline.com/toc/ceye20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0957-5146 / eISSN: 1472-4421；Education & Educational Research |
+> | [Economics of Education Review](https://www.journals.elsevier.com/economics-of-education-review) | Pergamon-Elsevier Science Ltd；ISSN: 0272-7757 / eISSN: 1873-7382；Economics / Education & Educational Research |
+> | [Educacion Xx1](http://revistas.uned.es/index.php/educacionXX1/index) | Univ Nacional Educacion Distancia；ISSN: 1139-613X / eISSN: 2174-5374；Education & Educational Research；语种：Multi-Language |
+> | [Education and Information Technologies](https://www.springer.com/journal/10639) | Springer；ISSN: 1360-2357 / eISSN: 1573-7608；Education & Educational Research |
+> | [Education and Training](http://jet.macrothink.org) | Emerald Group Publishing Ltd；ISSN: 0040-0912 / eISSN: 1758-6127；Education & Educational Research |
+> | [Education and Training in Autism and Developmental Disabilities](https://daddcec.com/publications/etadd) | Sage Publications Inc；ISSN: 2154-1647 / eISSN: 3068-1391；Education, Special / Rehabilitation |
+> | [Education and Treatment of Children](https://www.springer.com/journal/43494) | Springernature；ISSN: 0748-8491 / eISSN: 1934-8924；Education, Special / Rehabilitation |
+> | [Education and Urban Society](http://www.sagepub.com/journals/Journal200780/title) | Sage Publications Inc；ISSN: 0013-1245 / eISSN: 1552-3535；Education & Educational Research / Urban Studies |
+> | [Education as Change](https://upjournals.co.za/index.php/EAC/index) | Unisa Press；ISSN: 1682-3206 / eISSN: 1947-9417；Education & Educational Research |
+> | [Education Finance and Policy](http://www.mitpressjournals.org/loi/edfp) | Mit Press；ISSN: 1557-3060 / eISSN: 1557-3079；Economics / Education & Educational Research |
+> | [Educational Administration Quarterly](http://www.sagepub.com/journals/Journal200854/title) | Sage Publications Inc；ISSN: 0013-161X / eISSN: 1552-3519；Education & Educational Research |
+> | [Educational and Psychological Measurement](http://www.sagepub.com/journals/Journal200914/title) | Sage Publications Inc；ISSN: 0013-1644 / eISSN: 1552-3888；Psychology, Educational / Psychology, Mathematical |
+> | [Educational Assessment Evaluation and Accountability](https://www.springer.com/journal/11092) | Springer Heidelberg；ISSN: 1874-8597 / eISSN: 1874-8600；Education & Educational Research |
+> | [Educational Evaluation and Policy Analysis](http://epa.sagepub.com/) | Sage Publications Inc；ISSN: 0162-3737 / eISSN: 1935-1062；Education & Educational Research |
+> | [Educational Gerontology](https://www.tandfonline.com/toc/uedg20/current) | Taylor & Francis Inc；ISSN: 0360-1277 / eISSN: 1521-0472；Education & Educational Research / Gerontology；语种：Multi-Language |
+> | [Educational Leadership](https://www.ascd.org/el) | Assoc Supervision Curriculum Development；ISSN: 0013-1784 / eISSN: 1943-5878；Education & Educational Research |
+> | [Educational Management Administration & Leadership](http://www.sagepub.com/journals/Journal200888/title) | Sage Publications Ltd；ISSN: 1741-1432 / eISSN: 1741-1440；Education & Educational Research |
+> | [Educational Measurement-Issues and Practice](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1745-3992) | Wiley；ISSN: 0731-1745 / eISSN: 1745-3992；Education & Educational Research / Psychology, Educational |
+> | [Educational Philosophy and Theory](https://www.tandfonline.com/toc/rept20/current) | Taylor & Francis Ltd；ISSN: 0013-1857 / eISSN: 1469-5812；Education & Educational Research |
+> | [Educational Policy](http://epx.sagepub.com/) | Sage Publications Inc；ISSN: 0895-9048 / eISSN: 1552-3896；Education & Educational Research |
+> | [Educational Psychologist](https://www.tandfonline.com/toc/hedp20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0046-1520 / eISSN: 1532-6985；Education & Educational Research / Psychology, Educational |
+> | [Educational Psychology](https://www.tandfonline.com/toc/cedp20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0144-3410 / eISSN: 1469-5820；Education & Educational Research / Psychology, Educational |
+> | [Educational Psychology Review](https://www.springer.com/journal/10648) | Springer/plenum Publishers；ISSN: 1040-726X / eISSN: 1573-336X；Psychology, Educational |
+> | [Educational Research](https://www.tandfonline.com/toc/rere20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0013-1881 / eISSN: 1469-5847；Education & Educational Research |
+> | [Educational Research Review](https://www.journals.elsevier.com/educational-research-review) | Elsevier Sci Ltd；ISSN: 1747-938X / eISSN: 1878-0385；Education & Educational Research |
+> | [Educational Researcher](http://www.sagepub.com/journals/Journal201856/title) | Sage Publications Inc；ISSN: 0013-189X / eISSN: 1935-102X；Education & Educational Research |
+> | [Educational Review](https://www.tandfonline.com/toc/cedr20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0013-1911 / eISSN: 1465-3397；Education & Educational Research |
+> | [Educational Studies](https://www.tandfonline.com/toc/ceds20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-5698 / eISSN: 1465-3400；Education & Educational Research |
+> | [Educational Studies in Mathematics](http://www.springer.com/education/mathematics+education/journal/10649) | Springer；ISSN: 0013-1954 / eISSN: 1573-0816；Education & Educational Research |
+> | [Educational Technology & Society](http://www.ifets.info/main.php) | Int Forum Educational Technology & Soc, Natl Taiwan Normal Univ；ISSN: 1176-3647 / eISSN: 1436-4522；Education & Educational Research |
+> | [Egitim Ve Bilim-Education and Science](https://educationandscience.ted.org.tr/index.php/es) | Turkish Education Assoc；ISSN: 1300-1337 / eISSN: 1300-1337；Education & Educational Research；语种：Turkish |
+> | [Elementary School Journal](http://www.journals.uchicago.edu/esj) | Univ Chicago Press；ISSN: 0013-5984 / eISSN: 1554-8279；Education & Educational Research |
+> | [ELT Journal](http://eltj.oxfordjournals.org) | Oxford Univ Press；ISSN: 0951-0893 / eISSN: 1477-4526；Education & Educational Research / Linguistics |
+> | [English in Education](https://www.tandfonline.com/toc/reie20/current) | Taylor & Francis Ltd；ISSN: 0425-0494 / eISSN: 1754-8845；Education & Educational Research |
+> | [English Teaching-Practice and Critique](https://portal.issn.org/resource/ISSN/1175-8708) | Emerald Group Publishing Ltd；ISSN: 1175-8708 / eISSN: 1175-8708；Education & Educational Research / Linguistics |
+> | [Ensenanza de Las Ciencias](https://revistes.uab.cat/ensciencias) | Univ Autonoma Barcelona；ISSN: 0212-4521 / eISSN: 2174-6486；Education & Educational Research；语种：Spanish |
+> | [Environmental Education Research](https://www.tandfonline.com/toc/ceer20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1350-4622 / eISSN: 1469-5871；Education & Educational Research / Environmental Studies |
+> | [Etr&d-Educational Technology Research and Development](https://www.springer.com/journal/11423) | Springer；ISSN: 1042-1629 / eISSN: 1556-6501；Education & Educational Research |
+> | [European Early Childhood Education Research Journal](https://www.tandfonline.com/toc/recr20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1350-293X / eISSN: 1752-1807；Education & Educational Research |
+> | [European Educational Research Journal](https://us.sagepub.com/en-us/nam/journal/european-educational-research-journal) | Sage Publications Ltd；ISSN: 1474-9041 / eISSN: 1474-9041；Education & Educational Research |
+> | [European Journal of Education](https://onlinelibrary.wiley.com/journal/14653435) | Wiley；ISSN: 0141-8211 / eISSN: 1465-3435；Education & Educational Research |
+> | [European Journal of Psychology of Education](https://www.springer.com/journal/10212) | Springer；ISSN: 0256-2928 / eISSN: 1878-5174；Psychology, Educational |
+> | [European Journal of Special Needs Education](https://www.tandfonline.com/toc/rejs20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0885-6257 / eISSN: 1469-591X；Education, Special |
+> | [European Journal of Teacher Education](https://www.tandfonline.com/toc/cete20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0261-9768 / eISSN: 1469-5928；Education & Educational Research |
+> | [European Physical Education Review](http://www.sagepub.com/journals/Journal200962/title) | Sage Publications Ltd；ISSN: 1356-336X / eISSN: 1741-2749；Education & Educational Research |
+> | [Exceptional Children](http://www.sagepub.com/journals/Journal202280/title) | Sage Publications Inc；ISSN: 0014-4029 / eISSN: 2163-5560；Education, Special / Rehabilitation |
+> | [Exceptionality](https://www.tandfonline.com/toc/hexc20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0936-2835 / eISSN: 1532-7035；Education, Special |
+> | [Focus on Autism and Other Developmental Disabilities](http://www.sagepub.com/journals/Journal201875/title) | Sage Publications Inc；ISSN: 1088-3576 / eISSN: 1538-4829；Education, Special / Psychology, Development / Rehabilitation |
+> | [Foreign Language Annals](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1944-9720) | Wiley；ISSN: 0015-718X / eISSN: 1944-9720；Education & Educational Research / Linguistics |
+> | [Gender and Education](https://www.tandfonline.com/toc/cgee20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0954-0253 / eISSN: 1360-0516；Education & Educational Research |
+> | [Gifted Child Quarterly](http://www.sagepub.com/journalsProdDesc.nav?prodId=Journal201850) | Sage Publications Inc；ISSN: 0016-9862 / eISSN: 1934-9041；Education, Special / Psychology, Educational |
+> | [Harvard Educational Review](http://hepg.org/her-home/home) | Harvard Graduate School Education；ISSN: 0017-8055 / eISSN: 1943-5045；Education & Educational Research |
+> | [Health Education Journal](http://www.sagepub.com/journals/Journal201777/title) | Sage Publications Ltd；ISSN: 0017-8969 / eISSN: 1748-8176；Education & Educational Research / Public, Environmental & Occupational Health |
+> | [Health Education Research](http://her.oxfordjournals.org) | Oxford Univ Press；ISSN: 0268-1153 / eISSN: 1465-3648；Education & Educational Research / Public, Environmental & Occupational Health |
+> | [High Ability Studies](https://www.tandfonline.com/toc/chas20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1359-8139 / eISSN: 1469-834X；Education, Special / Psychology, Educational |
+> | [Higher Education](http://www.springer.com/10734) | Springer；ISSN: 0018-1560 / eISSN: 1573-174X；Education & Educational Research |
+> | [Higher Education Policy](https://link.springer.com/journal/41307) | Palgrave Macmillan Ltd；ISSN: 0952-8733 / eISSN: 1740-3863；Education & Educational Research |
+> | [Higher Education Research & Development](https://www.tandfonline.com/toc/cher20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0729-4360 / eISSN: 1469-8366；Education & Educational Research |
+> | [History of Education](https://www.tandfonline.com/toc/thed20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0046-760X / eISSN: 1464-5130；Education & Educational Research / History Of Social Sciences |
+> | [IEEE Transactions on Learning Technologies](https://www.computer.org/web/tlt/about-tlt) | IEEE Computer Soc；ISSN: 1939-1382 / eISSN: 1939-1382；Education & Educational Research |
+> | [Infants & Young Children](https://journals.lww.com/iycjournal/pages/default.aspx) | Lippincott Williams & Wilkins；ISSN: 0896-3746 / eISSN: 1550-5081；Education, Special / Psychology, Development / Rehabilitation |
+> | [Innovation in Language Learning and Teaching](https://www.tandfonline.com/toc/rill20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1750-1229 / eISSN: 1750-1237；Education & Educational Research / Linguistics |
+> | [Innovations in Education and Teaching International](https://www.tandfonline.com/toc/riie20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1470-3297 / eISSN: 1470-3300；Education & Educational Research |
+> | [Instructional Science](https://www.springer.com/journal/11251) | Springer；ISSN: 0020-4277 / eISSN: 1573-1952；Education & Educational Research / Psychology, Educational |
+> | [Intellectual and Developmental Disabilities](https://www.aaidd.org/publications/journals) | Amer Assoc Intellectual and Developmental Disabilities-Aaidd；ISSN: 1934-9491 / eISSN: 1934-9556；Education, Special / Rehabilitation |
+> | [Interactive Learning Environments](https://www.tandfonline.com/toc/nile20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1049-4820 / eISSN: 1744-5191；Education & Educational Research |
+> | [International Journal for Academic Development](https://www.tandfonline.com/toc/rija20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1360-144X / eISSN: 1470-1324；Education & Educational Research |
+> | [International Journal for Educational and Vocational Guidance](https://www.springer.com/journal/10775) | Springer；ISSN: 1873-0388 / eISSN: 1573-1782；Education & Educational Research / Psychology, Applied |
+> | [International Journal for Lesson and Learning Studies](https://portal.issn.org/resource/ISSN/2046-8253) | Emerald Group Publishing Ltd；ISSN: 2046-8253 / eISSN: 2046-8261；Education & Educational Research |
+> | [International Journal of Applied Linguistics](https://onlinelibrary.wiley.com/journal/14734192) | Wiley；ISSN: 0802-6106 / eISSN: 1473-4192；Education & Educational Research / Linguistics |
+> | [International Journal of Art & Design Education](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1476-8070) | Wiley；ISSN: 1476-8062 / eISSN: 1476-8070；Education & Educational Research |
+> | [International Journal of Bilingual Education and Bilingualism](https://www.tandfonline.com/toc/rbeb20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1367-0050 / eISSN: 1747-7522；Education & Educational Research / Linguistics |
+> | [International Journal of Computer-Supported Collaborative Learning](https://www.springer.com/journal/11412) | Springer；ISSN: 1556-1607 / eISSN: 1556-1615；Education & Educational Research / Information Science & Library Science |
+> | [International Journal of Developmental Disabilities](https://www.tandfonline.com/toc/yjdd20/current) | Taylor & Francis Ltd；ISSN: 2047-3869 / eISSN: 2047-3877；Education, Special / Rehabilitation |
+> | [International Journal of Disability Development and Education](https://www.tandfonline.com/toc/cijd20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1034-912X / eISSN: 1465-346X；Education, Special / Rehabilitation |
+> | [International Journal of Educational Development](https://www.journals.elsevier.com/international-journal-of-educational-development) | Pergamon-Elsevier Science Ltd；ISSN: 0738-0593 / eISSN: 1873-4871；Education & Educational Research |
+> | [International Journal of Educational Research](https://www.journals.elsevier.com/international-journal-of-educational-research) | Elsevier Sci Ltd；ISSN: 0883-0355 / eISSN: 1873-538X；Education & Educational Research |
+> | [International Journal of Educational Technology in Higher Education](https://link.springer.com/journal/41239) | Springer；ISSN: 2365-9440 / eISSN: 2365-9440；Education & Educational Research |
+> | [International Journal of Inclusive Education](https://www.tandfonline.com/toc/tied20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1360-3116 / eISSN: 1464-5173；Education & Educational Research |
+> | [International Journal of Management Education](https://www.journals.elsevier.com/the-international-journal-of-management-education) | Elsevier Sci Ltd；ISSN: 1472-8117 / eISSN: 2352-3565；Business / Education & Educational Research / Management |
+> | [International Journal of Multilingualism](https://www.tandfonline.com/toc/rmjm20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1479-0718 / eISSN: 1747-7530；Education & Educational Research / Linguistics |
+> | [International Journal of Music Education](http://ijm.sagepub.com/) | Sage Publications Ltd；ISSN: 0255-7614 / eISSN: 1744-795X；Education & Educational Research |
+> | [International Journal of Science and Mathematics Education](https://www.springer.com/journal/10763) | Springer；ISSN: 1571-0068 / eISSN: 1573-1774；Education & Educational Research |
+> | [International Journal of Science Education](https://www.tandfonline.com/toc/tsed20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0950-0693 / eISSN: 1464-5289；Education & Educational Research |
+> | [International Journal of STEM Education](https://stemeducationjournal.springeropen.com) | Springer；ISSN: 2196-7822 / eISSN: 2196-7822；Education & Educational Research |
+> | [International Journal of Sustainability in Higher Education](http://info.emeraldinsight.com/products/journals/journals.htm?id=ijshe) | Emerald Group Publishing Ltd；ISSN: 1467-6370 / eISSN: 1758-6739；Green & Sustainable Science & Technology / Education & Educational Research |
+> | [International Journal of Technology and Design Education](https://www.springer.com/journal/10798) | Springer；ISSN: 0957-7572 / eISSN: 1573-1804；Education & Educational Research |
+> | [International Multilingual Research Journal](http://www.tandfonline.com/action/aboutThisJournal?journalCode=hmrj20) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1931-3152 / eISSN: 1931-3160；Education & Educational Research / Linguistics |
+> | [International Review of Economics Education](https://www.journals.elsevier.com/international-review-of-economics-education) | Elsevier Sci Ltd；ISSN: 1477-3880 / eISSN: 2352-4421；Economics / Education & Educational Research |
+> | [International Review of Research in Open and Distributed Learning](http://www.irrodl.org/) | Athabasca Univ Press；ISSN: 1492-3831 / eISSN: 1492-3831；Education & Educational Research |
+> | [Internet and Higher Education](https://www.journals.elsevier.com/the-internet-and-higher-education) | Elsevier Science Inc；ISSN: 1096-7516 / eISSN: 1873-5525；Education & Educational Research |
+> | [Intervention in School and Clinic](http://isc.sagepub.com/) | Sage Publications Inc；ISSN: 1053-4512 / eISSN: 1538-4810；Education, Special |
+> | [IRAL-International Review of Applied Linguistics in Language Teaching](https://portal.issn.org/resource/ISSN/0019-042X) | Walter de Gruyter Gmbh；ISSN: 0019-042X / eISSN: 1613-4141；Education & Educational Research / Linguistics |
+> | [Irish Educational Studies](https://www.tandfonline.com/toc/ries20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0332-3315 / eISSN: 1747-4965；Education & Educational Research |
+> | [Journal for Research in Mathematics Education](http://www.nctm.org/publications/jrme.aspx) | Natl Council Teachers Mathematics-Nctm；ISSN: 0021-8251 / eISSN: 1945-2306；Education & Educational Research |
+> | [Journal for the Study of Education and Development](https://www.tandfonline.com/toc/riya20/38/3) | Sage Publications Inc；ISSN: 0210-3702 / eISSN: 1578-4126；Psychology, Educational / Psychology, Development；语种：Multi-Language |
+> | [Journal of Adolescent & Adult Literacy](http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1936-2706) | Wiley；ISSN: 1081-3004 / eISSN: 1936-2706；Education & Educational Research |
+> | [Journal of Agricultural Education & Extension](https://www.tandfonline.com/toc/raee20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1389-224X / eISSN: 1750-8622；Education & Educational Research / Environmental Studies |
+> | [Journal of American College Health](https://www.tandfonline.com/toc/vach20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0744-8481 / eISSN: 1940-3208；Education & Educational Research / Public, Environmental & Occupational Health |
+> | [Journal of Applied Research in Intellectual Disabilities](https://onlinelibrary.wiley.com/journal/14683148) | Wiley；ISSN: 1360-2322 / eISSN: 1468-3148；Psychology, Educational / Rehabilitation |
+> | [Journal of Baltic Science Education](http://ei.libis.lt/pradinis.php?url=http://vingis.ktu.lt/~jbse/journal.htm) | Sci Methodical Ctr-Sci Educologica；ISSN: 1648-3898 / eISSN: 1648-3898；Education & Educational Research |
+> | [Journal of Behavioral Education](https://link.springer.com/journal/10864) | Springer；ISSN: 1053-0819 / eISSN: 1573-3513；Education, Special |
+> | [Journal of Beliefs & Values-Studies in Religion & Education](https://www.tandfonline.com/toc/cjbv20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1361-7672 / eISSN: 1469-9362；Education & Educational Research |
+> | [Journal of Biological Education](https://www.tandfonline.com/toc/rjbe20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0021-9266 / eISSN: 2157-6009；Education & Educational Research |
+> | [Journal of College Student Development](http://www.jcsdonline.org) | Johns Hopkins Univ Press；ISSN: 0897-5264 / eISSN: 1543-3382；Education & Educational Research / Psychology, Applied |
+> | [Journal of Computer Assisted Learning](https://onlinelibrary.wiley.com/journal/13652729) | Wiley；ISSN: 0266-4909 / eISSN: 1365-2729；Education & Educational Research |
+> | [Journal of Computing in Higher Education](https://www.springer.com/journal/12528) | Springer；ISSN: 1042-1726 / eISSN: 1867-1233；Education & Educational Research |
+> | [Journal of Counseling Psychology](http://www.apa.org/journals/cou/) | Amer Psychological Assoc；ISSN: 0022-0167 / eISSN: 1939-2168；Psychology, Educational / Psychology, Applied |
+> | [Journal of Creative Behavior](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)2162-6057) | Wiley；ISSN: 0022-0175 / eISSN: 2162-6057；Psychology, Educational |
+> | [Journal of Curriculum Studies](https://www.tandfonline.com/toc/tcus20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0022-0272 / eISSN: 1366-5839；Education & Educational Research |
+> | [Journal of Deaf Studies and Deaf Education](http://jdsde.oxfordjournals.org/) | Oxford Univ Press；ISSN: 1081-4159 / eISSN: 1465-7325；Education, Special / Rehabilitation |
+> | [Journal of Developmental and Physical Disabilities](https://www.springer.com/journal/10882) | Springer/plenum Publishers；ISSN: 1056-263X / eISSN: 1573-3580；Education, Special / Psychology, Development / Rehabilitation |
+> | [Journal of Diversity in Higher Education](http://www.apa.org/journals/dhe/) | Educational Publishing Foundation-American Psychological Assoc；ISSN: 1938-8926 / eISSN: 1938-8934；Education & Educational Research / Psychology, Educational / Psychology, Social |
+> | [Journal of Early Childhood Literacy](http://www.sagepub.com/journals/Journal201285/title) | Sage Publications Ltd；ISSN: 1468-7984 / eISSN: 1741-2919；Education & Educational Research |
+> | [Journal of Early Intervention](http://www.sagepub.com/journals/Journal201886/title) | Sage Publications Inc；ISSN: 1053-8151 / eISSN: 2154-3992；Education, Special / Psychology, Educational / Rehabilitation |
+> | [Journal of Economic Education](https://www.tandfonline.com/toc/vece20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0022-0485 / eISSN: 2152-4068；Economics / Education & Educational Research |
+> | [Journal of Education for Teaching](https://www.tandfonline.com/toc/cjet20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0260-7476 / eISSN: 1360-0540；Education & Educational Research |
+> | [Journal of Education Policy](https://www.tandfonline.com/toc/tedp20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0268-0939 / eISSN: 1464-5106；Education & Educational Research |
+> | [Journal of Educational Administration](http://www.emeraldinsight.com/0957-8234.htm) | Emerald Group Publishing Ltd；ISSN: 0957-8234 / eISSN: 1758-7395；Education & Educational Research |
+> | [Journal of Educational and Behavioral Statistics](http://www.sagepub.com/journals/Journal201853/title) | Sage Publications Inc；ISSN: 1076-9986 / eISSN: 1935-1054；Education & Educational Research / Social Sciences, Mathematical Methods / Psychology, Mathematical |
+> | [Journal of Educational and Psychological Consultation](https://www.tandfonline.com/toc/hepc20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1047-4412 / eISSN: 1532-768X；Psychology, Educational |
+> | [Journal of Educational Change](https://www.springer.com/journal/10833) | Springer；ISSN: 1389-2843 / eISSN: 1573-1812；Education & Educational Research |
+> | [Journal of Educational Computing Research](https://us.sagepub.com/en-us/nam/journal-of-educational-computing-research/journal202399) | Sage Publications Inc；ISSN: 0735-6331 / eISSN: 1541-4140；Education & Educational Research |
+> | [Journal of Educational Measurement](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1745-3984) | Wiley；ISSN: 0022-0655 / eISSN: 1745-3984；Psychology, Educational / Psychology, Applied / Psychology, Mathematical |
+> | [Journal of Educational Psychology](http://www.apa.org/pubs/journals/edu/) | Amer Psychological Assoc；ISSN: 0022-0663 / eISSN: 1939-2176；Psychology, Educational |
+> | [Journal of Educational Research](https://www.tandfonline.com/toc/vjer20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0022-0671 / eISSN: 1940-0675；Education & Educational Research |
+> | [Journal of Emotional and Behavioral Disorders](http://ebx.sagepub.com/) | Sage Publications Inc；ISSN: 1063-4266 / eISSN: 1538-4799；Education, Special / Psychology, Educational / Psychology, Multidisciplinary |
+> | [Journal of Engineering Education](https://onlinelibrary.wiley.com/journal/21689830) | Wiley；ISSN: 1069-4730 / eISSN: 2168-9830；Education & Educational Research |
+> | [Journal of English for Academic Purposes](https://www.journals.elsevier.com/journal-of-english-for-academic-purposes) | Elsevier；ISSN: 1475-1585 / eISSN: 1878-1497；Education & Educational Research / Linguistics |
+> | [Journal of Environmental Education](https://www.tandfonline.com/toc/vjee20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0095-8964 / eISSN: 1940-1892；Education & Educational Research / Environmental Studies |
+> | [Journal of Experimental Education](https://www.tandfonline.com/toc/vjxe20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0022-0973 / eISSN: 1940-0683；Education & Educational Research / Psychology, Educational |
+> | [Journal of Fluency Disorders](https://www.journals.elsevier.com/journal-of-fluency-disorders) | Elsevier Science Inc；ISSN: 0094-730X / eISSN: 1873-801X；Rehabilitation / Education, Special / Linguistics |
+> | [Journal of Geography in Higher Education](https://www.tandfonline.com/toc/cjgh20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0309-8265 / eISSN: 1466-1845；Education & Educational Research / Geography |
+> | [Journal of Higher Education](https://ohiostatepress.org/index.htm?journals/jhe/jhemain.htm) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0022-1546 / eISSN: 1538-4640；Education & Educational Research |
+> | [Journal of Higher Education Policy and Management](https://www.tandfonline.com/toc/cjhe20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1360-080X / eISSN: 1469-9508；Education & Educational Research |
+> | [Journal of Hospitality Leisure Sport & Tourism Education](https://www.journals.elsevier.com/journal-of-hospitality-leisure-sport-and-tourism-education) | Elsevier Sci Ltd；ISSN: 1473-8376 / eISSN: 1473-8376；Education & Educational Research / Hospitality, Leisure, Sport & Tourism |
+> | [Journal of Intellectual & Developmental Disability](http://www.informahealthcare.com/jidd) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1366-8250 / eISSN: 1469-9532；Education, Special / Rehabilitation |
+> | [Journal of Intellectual Disabilities](http://jid.sagepub.com/) | Sage Publications Ltd；ISSN: 1744-6295 / eISSN: 1744-6309；Education, Special / Rehabilitation |
+> | [Journal of Intellectual Disability Research](https://onlinelibrary.wiley.com/journal/13652788) | Wiley；ISSN: 0964-2633 / eISSN: 1365-2788；Education, Special / Rehabilitation |
+> | [Journal of Language Identity and Education](https://www.tandfonline.com/toc/hlie20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1534-8458 / eISSN: 1532-7701；Education & Educational Research / Linguistics |
+> | [Journal of Learning Disabilities](http://ldx.sagepub.com/) | Sage Publications Inc；ISSN: 0022-2194 / eISSN: 1538-4780；Education, Special / Rehabilitation |
+> | [Journal of Legal Education](https://jle.aals.org/home) | Southwestern Law Sch；ISSN: 0022-2208 / eISSN: 0022-2208；Education & Educational Research / Law |
+> | [Journal of Literacy Research](http://journals.sagepub.com/home/jlr) | Sage Publications Inc；ISSN: 1086-296X / eISSN: 1554-8430；Education & Educational Research / Psychology, Educational |
+> | [Journal of Marketing for Higher Education](https://www.tandfonline.com/toc/wmhe20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0884-1241 / eISSN: 1540-7144；Business / Education & Educational Research |
+> | [Journal of Mathematics Teacher Education](http://springerlink.metapress.com/content/102941/?p=c8c92f732da84dd390929b0bb5ac0de8&pi=0) | Springer；ISSN: 1386-4416 / eISSN: 1573-1820；Education & Educational Research |
+> | [Journal of Mental Health Research in Intellectual Disabilities](https://www.tandfonline.com/toc/umid20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1931-5864 / eISSN: 1931-5872；Education, Special / Psychiatry / Rehabilitation |
+> | [Journal of Moral Education](https://www.tandfonline.com/toc/cjme20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-7240 / eISSN: 1465-3877；Education & Educational Research |
+> | [Journal of Philosophy of Education](https://academic.oup.com/jope) | Oxford Univ Press；ISSN: 0309-8249 / eISSN: 1467-9752；Education & Educational Research / History Of Social Sciences |
+> | [Journal of Positive Behavior Interventions](http://pbi.sagepub.com/) | Sage Publications Inc；ISSN: 1098-3007 / eISSN: 1538-4772；Psychology, Clinical / Education, Special |
+> | [Journal of Professional Capital and Community](http://www.emeraldinsight.com/loi/jpcc) | Emerald Group Publishing Ltd；ISSN: 2056-9548 / eISSN: 2056-9556；Education & Educational Research |
+> | [Journal of Psychoeducational Assessment](http://jpa.sagepub.com/) | Sage Publications Inc；ISSN: 0734-2829 / eISSN: 1557-5144；Psychology, Educational |
+> | [Journal of Psychologists and Counsellors in Schools](https://www.cambridge.org/core/journals/journal-of-psychologists-and-counsellors-in-schools) | Sage Publications Ltd；ISSN: 2055-6365 / eISSN: 2055-6373；Education & Educational Research / Social Work |
+> | [Journal of Research in Music Education](http://jrm.sagepub.com/) | Sage Publications Inc；ISSN: 0022-4294 / eISSN: 1945-0095；Education & Educational Research |
+> | [Journal of Research in Reading](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-9817) | Wiley；ISSN: 0141-0423 / eISSN: 1467-9817；Education & Educational Research / Psychology, Educational |
+> | [Journal of Research in Science Teaching](https://onlinelibrary.wiley.com/journal/10982736) | Wiley；ISSN: 0022-4308 / eISSN: 1098-2736；Education & Educational Research |
+> | [Journal of Research on Educational Effectiveness](https://www.tandfonline.com/toc/uree20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1934-5747 / eISSN: 1934-5739；Education & Educational Research |
+> | [Journal of Research on Technology in Education](https://www.tandfonline.com/toc/ujrt20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1539-1523 / eISSN: 1945-0818；Education & Educational Research |
+> | [Journal of School Health](https://onlinelibrary.wiley.com/journal/17461561) | Wiley；ISSN: 0022-4391 / eISSN: 1746-1561；Public, Environmental & Occupational Health / Education & Educational Research |
+> | [Journal of School Psychology](https://www.journals.elsevier.com/journal-of-school-psychology) | Pergamon-Elsevier Science Ltd；ISSN: 0022-4405 / eISSN: 1873-3506；Psychology, Educational |
+> | [Journal of School Violence](https://www.tandfonline.com/toc/wjsv20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1538-8220 / eISSN: 1538-8239；Criminology & Penology / Education & Educational Research / Psychology, Educational / Psychology, Development |
+> | [Journal of Science Education and Technology](https://www.springer.com/journal/10956) | Springer；ISSN: 1059-0145 / eISSN: 1573-1839；Education & Educational Research |
+> | [Journal of Social Work Education](https://www.tandfonline.com/toc/uswe20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1043-7797 / eISSN: 2163-5811；Education & Educational Research / Social Work |
+> | [Journal of Special Education](http://sed.sagepub.com/) | Sage Publications Inc；ISSN: 0022-4669 / eISSN: 1538-4764；Education, Special |
+> | [Journal of Special Education Technology](https://us.sagepub.com/en-us/nam/journal-of-special-education-technology/journal202533) | Sage Publications Inc；ISSN: 0162-6434 / eISSN: 2381-3121；Education, Special / Rehabilitation |
+> | [Journal of Studies in International Education](http://www.sagepub.com/journals/Journal201378/title) | Sage Publications Inc；ISSN: 1028-3153 / eISSN: 1552-7808；Education & Educational Research |
+> | [Journal of Teacher Education](http://jte.sagepub.com/) | Sage Publications Inc；ISSN: 0022-4871 / eISSN: 1552-7816；Education & Educational Research |
+> | [Journal of Teaching in Physical Education](https://journals.humankinetics.com/journal/jtpe) | Human Kinetics Publ Inc；ISSN: 0273-5024 / eISSN: 1543-2769；Education & Educational Research |
+> | [Journal of the Learning Sciences](http://www.informaworld.com/smpp/title~db=all~content=g924504738~tab=summary) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1050-8406 / eISSN: 1532-7809；Education & Educational Research / Psychology, Educational |
+> | [Kedi Journal of Educational Policy](https://www.kedi.re.kr/eng/kedi/main/contents.do?menuNo=200022) | Korean Educational Developmental Inst；ISSN: 1739-4341 / eISSN: 1739-4341；Education & Educational Research |
+> | [Language and Education](https://www.tandfonline.com/toc/rlae20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0950-0782 / eISSN: 1747-7581；Education & Educational Research / Linguistics |
+> | [Language Assessment Quarterly](https://www.tandfonline.com/toc/hlaq20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1543-4303 / eISSN: 1543-4311；Psychology, Educational / Linguistics |
+> | [Language Culture and Curriculum](https://www.tandfonline.com/toc/rlcc20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0790-8318 / eISSN: 1747-7573；Education & Educational Research / Linguistics |
+> | [Language Learning](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-9922) | Wiley；ISSN: 0023-8333 / eISSN: 1467-9922；Education & Educational Research / Linguistics |
+> | [Language Learning & Technology](http://www.lltjournal.org) | Univ Hawaii, Natl Foreign Language Resource Center；ISSN: 1094-3501 / eISSN: 1094-3501；Education & Educational Research / Linguistics |
+> | [Language Policy](https://www.springer.com/journal/10993) | Springer；ISSN: 1568-4555 / eISSN: 1573-1863；Education & Educational Research / Linguistics |
+> | [Language Teaching](http://journals.cambridge.org/action/displayJournal?jid=LTA) | Cambridge Univ Press；ISSN: 0261-4448 / eISSN: 1475-3049；Education & Educational Research / Linguistics |
+> | [Language Teaching Research](http://ltr.sagepub.com/) | Sage Publications Ltd；ISSN: 1362-1688 / eISSN: 1477-0954；Education & Educational Research / Linguistics |
+> | [Learning and Individual Differences](http://www.elsevier.com/wps/find/journaldescription.cws_home/620190/description#description) | Elsevier；ISSN: 1041-6080 / eISSN: 1873-3425；Psychology, Educational |
+> | [Learning and Instruction](https://www.journals.elsevier.com/learning-and-instruction) | Pergamon-Elsevier Science Ltd；ISSN: 0959-4752 / eISSN: 1873-3263；Education & Educational Research / Psychology, Educational |
+> | [Learning Culture and Social Interaction](https://www.journals.elsevier.com/learning-culture-and-social-interaction) | Elsevier Sci Ltd；ISSN: 2210-6561 / eISSN: 2210-657X；Education & Educational Research |
+> | [Learning Disabilities Research & Practice](https://onlinelibrary.wiley.com/journal/15405826) | Sage Publications Inc；ISSN: 0938-8982 / eISSN: 1540-5826；Education, Special / Rehabilitation |
+> | [Learning Disability Quarterly](https://us.sagepub.com/en-us/nam/journal/learning-disability-quarterly) | Sage Publications Inc；ISSN: 0731-9487 / eISSN: 2168-376X；Education, Special / Rehabilitation |
+> | [Learning Media and Technology](https://www.tandfonline.com/toc/cjem20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1743-9884 / eISSN: 1743-9892；Education & Educational Research |
+> | [Linguistics and Education](https://www.journals.elsevier.com/linguistics-and-education) | Elsevier；ISSN: 0898-5898 / eISSN: 1873-1864；Education & Educational Research / Linguistics |
+> | [Literacy](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1741-4369) | Wiley；ISSN: 1741-4350 / eISSN: 1741-4369；Education & Educational Research / Linguistics |
+> | [Mathematical Thinking and Learning](http://www.tandfonline.com/loi/hmtl) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1098-6065 / eISSN: 1532-7833；Education & Educational Research |
+> | [Measurement and Evaluation in Counseling and Development](http://mec.sagepub.com/) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0748-1756 / eISSN: 1947-6302；Psychology, Educational / Psychology, Applied |
+> | [Measurement in Physical Education and Exercise Science](https://www.tandfonline.com/toc/hmpe20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1091-367X / eISSN: 1532-7841；Education & Educational Research / Hospitality, Leisure, Sport & Tourism |
+> | [Medical Education Online](https://www.tandfonline.com/toc/zmeo20/current) | Taylor & Francis Ltd；ISSN: 1087-2981 / eISSN: 1087-2981；Education & Educational Research |
+> | [Metacognition and Learning](https://link.springer.com/journal/11409) | Springer；ISSN: 1556-1623 / eISSN: 1556-1631；Education & Educational Research / Psychology, Educational |
+> | [Mind Brain and Education](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1751-228X) | Wiley；ISSN: 1751-2271 / eISSN: 1751-228X；Education & Educational Research / Psychology, Development |
+> | [Mind Culture and Activity](https://www.tandfonline.com/toc/hmca20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1074-9039 / eISSN: 1532-7884；Education & Educational Research |
+> | [Minerva](https://www.springer.com/journal/11024) | Springer；ISSN: 0026-4695 / eISSN: 1573-1871；Education & Educational Research / History & Philosophy Of Science / Social Sciences, Interdisciplinary |
+> | [Modern Language Journal](https://onlinelibrary.wiley.com/journal/15404781) | Wiley；ISSN: 0026-7902 / eISSN: 1540-4781；Education & Educational Research / Linguistics |
+> | [Movimento](https://www.seer.ufrgs.br/Movimento/index) | Univ Fed Rio Grande Do Sul, Escola Educ Fisica；ISSN: 0104-754X / eISSN: 1982-8918；Education & Educational Research / Social Sciences, Interdisciplinary；语种：Portuguese |
+> | [Music Education Research](https://www.tandfonline.com/toc/cmue20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1461-3808 / eISSN: 1469-9893；Education & Educational Research |
+> | [Npj Science of Learning](https://www.nature.com/npjscilearn/) | Nature Portfolio；eISSN: 2056-7936；Education & Educational Research / Psychology, Experimental |
+> | [Oxford Review of Education](https://www.tandfonline.com/toc/core20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-4985 / eISSN: 1465-3915；Education & Educational Research |
+> | [Paedagogica Historica](http://www.tandfonline.com/toc/cpdh20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0030-9230 / eISSN: 1477-674X；Education & Educational Research / History Of Social Sciences |
+> | [Pedagogische Studien](http://www.pedagogischestudien.nl/home) | Vor-Vfo；ISSN: 0165-0645 / eISSN: 2666-3996；Education & Educational Research；语种：Dutch |
+> | [Phi Delta Kappan](https://us.sagepub.com/en-us/nam/phi-delta-kappan/journal202327) | Sage Publications Inc；ISSN: 0031-7217 / eISSN: 1940-6487；Education & Educational Research |
+> | [Physical Education and Sport Pedagogy](https://www.tandfonline.com/toc/cpes20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1740-8989 / eISSN: 1742-5786；Education & Educational Research |
+> | [Physical Review Physics Education Research](https://journals.aps.org/prper) | Amer Physical Soc；ISSN: 2469-9896 / eISSN: 2469-9896；Education & Educational Research |
+> | [Porta Linguarum](https://revistaseug.ugr.es/index.php/portalin/en) | Editorial Univ Granada；ISSN: 1697-7467 / eISSN: 2695-8244；Education & Educational Research / Linguistics；语种：Spanish |
+> | [Professional Development in Education](https://www.tandfonline.com/toc/rjie20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1941-5257 / eISSN: 1941-5265；Education & Educational Research |
+> | [Psicologia Educativa](https://journals.copmadrid.org/psed/) | Colegio Oficial Psicologos Madrid；ISSN: 1135-755X / eISSN: 2174-0526；Education & Educational Research / Psychology, Educational / Psychology, Multidisciplinary；语种：Spanish |
+> | [Psychologie in Erziehung und Unterricht](https://reinhardt-journals.de/xibrary/start.xav?#/startseite?_ts=1750682399337) | Ernst Reinhardt Gmbh Co Verlag；ISSN: 0342-183X / eISSN: 0342-183X；Psychology, Educational；语种：German |
+> | [Psychology in the Schools](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1520-6807) | Wiley；ISSN: 0033-3085 / eISSN: 1520-6807；Psychology, Educational |
+> | [Psychology of Music](http://www.sagepub.com/journals/Journal201640/title) | Sage Publications Inc；ISSN: 0305-7356 / eISSN: 1741-3087；Psychology, Educational / Psychology, Applied / Psychology, Experimental |
+> | [Quest](https://www.tandfonline.com/toc/uqst20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0033-6297 / eISSN: 1543-2750；Education & Educational Research |
+> | [Race Ethnicity and Education](https://www.tandfonline.com/toc/cree20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1361-3324 / eISSN: 1470-109X；Education & Educational Research / Ethnic Studies |
+> | [Reading & Writing Quarterly](https://www.tandfonline.com/toc/urwl20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1057-3569 / eISSN: 1521-0693；Education & Educational Research / Education, Special |
+> | [Reading and Writing](https://www.springer.com/journal/11145) | Springer；ISSN: 0922-4777 / eISSN: 1573-0905；Education & Educational Research / Psychology, Educational |
+> | [Reading Research Quarterly](http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1936-2722) | Wiley；ISSN: 0034-0553 / eISSN: 1936-2722；Education & Educational Research / Psychology, Educational |
+> | [Reading Teacher](http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1936-2714) | Wiley；ISSN: 0034-0561 / eISSN: 1936-2714；Education & Educational Research |
+> | [Recall](http://journals.cambridge.org/rec) | Cambridge Univ Press；ISSN: 0958-3440 / eISSN: 1474-0109；Education & Educational Research / Linguistics |
+> | [Remedial and Special Education](http://rse.sagepub.com/) | Sage Publications Inc；ISSN: 0741-9325 / eISSN: 1538-4756；Education, Special |
+> | [Research and Practice for Persons with Severe Disabilities](https://us.sagepub.com/en-us/nam/journal/research-and-practice-persons-severe-disabilities) | Sage Publications Inc；ISSN: 1540-7969 / eISSN: 2169-2408；Education, Special / Rehabilitation |
+> | [Research in Autism](https://portal.issn.org/resource/ISSN/3050-6573) | Elsevier Sci Ltd；ISSN: 3050-6573 / eISSN: 3050-6565；Education, Special / Psychology, Development / Psychiatry / Rehabilitation |
+> | [Research in Developmental Disabilities](https://www.journals.elsevier.com/research-in-developmental-disabilities) | Pergamon-Elsevier Science Ltd；ISSN: 0891-4222 / eISSN: 1873-3379；Education, Special / Rehabilitation |
+> | [Research in Higher Education](https://link.springer.com/journal/11162) | Springer；ISSN: 0361-0365 / eISSN: 1573-188X；Education & Educational Research |
+> | [Research in Science & Technological Education](https://www.tandfonline.com/toc/crst20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0263-5143 / eISSN: 1470-1138；Education & Educational Research |
+> | [Research in Science Education](https://www.springer.com/journal/11165) | Springer；ISSN: 0157-244X / eISSN: 1573-1898；Education & Educational Research |
+> | [Research in the Teaching of English](http://books.google.com/books?id=Y1ExAAAAMAAJ) | Natl Council Teachers English；ISSN: 0034-527X / eISSN: 1943-2348；Education & Educational Research |
+> | [Research Papers in Education](https://www.tandfonline.com/toc/rred20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0267-1522 / eISSN: 1470-1146；Education & Educational Research |
+> | [Review of Educational Research](http://www.sagepub.com/journals/Journal201854/title) | Sage Publications Inc；ISSN: 0034-6543 / eISSN: 1935-1046；Education & Educational Research |
+> | [Review of Higher Education](http://www.press.jhu.edu/journals/review_of_higher_education/) | Johns Hopkins Univ Press；ISSN: 0162-5748 / eISSN: 1090-7009；Education & Educational Research |
+> | [Review of Research in Education](http://www.sagepub.com/journals/Journal201855/title) | Sage Publications Inc；ISSN: 0091-732X / eISSN: 1935-1038；Education & Educational Research |
+> | [Revista de Educacion](https://recyt.fecyt.es/index.php/Redu) | Ministry Education & Science；ISSN: 0034-8082 / eISSN: 1988-592X；Education & Educational Research；语种：Spanish |
+> | [Revista de Psicodidactica](https://portal.issn.org/resource/ISSN/1136-1034) | Elsevier Espana；ISSN: 1136-1034 / eISSN: 2254-4372；Education & Educational Research / Psychology, Educational；语种：Spanish |
+> | [Revista Espanola de Pedagogia](https://portal.issn.org/resource/ISSN/0034-9461) | Univ Int Rioja-Unir；ISSN: 0034-9461 / eISSN: 2174-0909；Education & Educational Research；语种：Spanish |
+> | [Revista Latinoamericana de Investigacion en Matematica Educativa-Relime](http://www.relime.org) | Clame-Comite Latinoamericano Mat Educ；ISSN: 1665-2436 / eISSN: 2007-6819；Education & Educational Research；语种：Multi-Language |
+> | [Ride-the Journal of Applied Theatre and Performance](https://www.tandfonline.com/toc/crde20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1356-9783 / eISSN: 1470-112X；Education & Educational Research |
+> | [Ried-Revista Iberoamericana de Educacion a Distancia](http://revistas.uned.es/index.php/ried) | Asociacion Iberoamericana Educacion Superior & Distancia - Aiesad；ISSN: 1138-2783 / eISSN: 1390-3306；Education & Educational Research；语种：Multi-Language |
+> | [Scandinavian Journal of Educational Research](https://www.tandfonline.com/toc/csje20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0031-3831 / eISSN: 1470-1170；Education & Educational Research |
+> | [School Effectiveness and School Improvement](https://www.tandfonline.com/toc/nses20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0924-3453 / eISSN: 1744-5124；Education & Educational Research |
+> | [School Mental Health](https://link.springer.com/journal/12310) | Springer；ISSN: 1866-2625 / eISSN: 1866-2633；Psychology, Educational / Psychology, Development |
+> | [School Psychology](https://www.apa.org/pubs/journals/spq) | Educational Publishing Foundation-American Psychological Assoc；ISSN: 2578-4218 / eISSN: 2578-4226；Psychology, Educational |
+> | [School Psychology International](http://spi.sagepub.com/) | Sage Publications Ltd；ISSN: 0143-0343 / eISSN: 1461-7374；Psychology, Educational |
+> | [School Psychology Review](https://www.tandfonline.com/toc/uspr20/current) | Taylor & Francis Inc；eISSN: 2372-966X；Psychology, Educational |
+> | [Science & Education](https://www.springer.com/journal/11191) | Springer；ISSN: 0926-7220 / eISSN: 1573-1901；History & Philosophy Of Science / Education & Educational Research |
+> | [Science Education](https://onlinelibrary.wiley.com/journal/1098237X) | Wiley；ISSN: 0036-8326 / eISSN: 1098-237X；Education & Educational Research |
+> | [Scientific Studies of Reading](https://www.tandfonline.com/toc/hssr20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1088-8438 / eISSN: 1532-799X；Education & Educational Research / Psychology, Educational |
+> | [Second Language Research](http://www.uk.sagepub.com/journals/Journal201828/title) | Sage Publications Ltd；ISSN: 0267-6583 / eISSN: 1477-0326；Education & Educational Research / Linguistics |
+> | [Sex Education-Sexuality Society and Learning](https://www.tandfonline.com/toc/csed20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1468-1811 / eISSN: 1472-0825；Education & Educational Research / Public, Environmental & Occupational Health |
+> | [Smart Learning Environments](https://slejournal.springeropen.com) | Springer Heidelberg；eISSN: 2196-7091；Education & Educational Research |
+> | [Social Psychology of Education](https://www.springer.com/journal/11218) | Springer；ISSN: 1381-2890 / eISSN: 1573-1928；Psychology, Educational |
+> | [Sociology of Education](http://soe.sagepub.com/) | Sage Publications Inc；ISSN: 0038-0407 / eISSN: 1939-8573；Education & Educational Research / Sociology |
+> | [South African Journal of Education](http://www.sajournalofeducation.co.za) | Education Assoc South Africa；ISSN: 0256-0100 / eISSN: 2076-3433；Education & Educational Research |
+> | [Sport Education and Society](https://www.tandfonline.com/toc/cses20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1357-3322 / eISSN: 1470-1243；Education & Educational Research / Hospitality, Leisure, Sport & Tourism |
+> | [Studies in Continuing Education](https://www.tandfonline.com/toc/csce20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0158-037X / eISSN: 1470-126X；Education & Educational Research |
+> | [Studies in Educational Evaluation](https://www.journals.elsevier.com/studies-in-educational-evaluation) | Elsevier；ISSN: 0191-491X；Education & Educational Research / Psychology, Educational |
+> | [Studies in Higher Education](http://www.tandfonline.com/toc/cshe20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0307-5079 / eISSN: 1470-174X；Education & Educational Research |
+> | [Studies in Philosophy and Education](https://www.springer.com/journal/11217) | Springer；ISSN: 0039-3746 / eISSN: 1573-191X；Education & Educational Research |
+> | [Studies in Science Education](https://www.tandfonline.com/toc/RSSE20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-7267 / eISSN: 1940-8412；Education & Educational Research |
+> | [System](http://www.elsevier.com/wps/find/journaldescription.cws_home/335/description#description) | Elsevier Sci Ltd；ISSN: 0346-251X / eISSN: 1879-3282；Education & Educational Research / Linguistics |
+> | [Teacher Education and Special Education](http://smh.sagepub.com/) | Sage Publications Inc；ISSN: 0888-4064 / eISSN: 1944-4931；Education & Educational Research |
+> | [Teachers and Teaching](https://www.tandfonline.com/toc/ctat20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1354-0602 / eISSN: 1470-1278；Education & Educational Research |
+> | [Teachers College Record](http://www.tcrecord.org) | Sage Publications Inc；ISSN: 0161-4681 / eISSN: 1467-9620；Education & Educational Research |
+> | [Teaching and Teacher Education](https://www.journals.elsevier.com/teaching-and-teacher-education) | Pergamon-Elsevier Science Ltd；ISSN: 0742-051X / eISSN: 1879-2480；Education & Educational Research |
+> | [Teaching in Higher Education](https://www.tandfonline.com/toc/cthe20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1356-2517 / eISSN: 1470-1294；Education & Educational Research |
+> | [Teaching of Psychology](http://top.sagepub.com/) | Sage Publications Ltd；ISSN: 0098-6283 / eISSN: 1532-8023；Education & Educational Research / Psychology, Multidisciplinary |
+> | [Teaching Sociology](http://ts.lemoyne.edu/tsmain.html) | Sage Publications Inc；ISSN: 0092-055X / eISSN: 1939-862X；Education & Educational Research / Sociology |
+> | [Technology Pedagogy and Education](https://www.tandfonline.com/toc/rtpe20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1475-939X / eISSN: 1747-5139；Education & Educational Research |
+> | [TESOL Quarterly](http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1545-7249) | Wiley；ISSN: 0039-8322 / eISSN: 1545-7249；Education & Educational Research / Linguistics |
+> | [Theory and Research in Social Education](https://www.tandfonline.com/toc/utrs20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0093-3104 / eISSN: 2163-1654；Education & Educational Research |
+> | [Theory Into Practice](https://www.tandfonline.com/toc/htip20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0040-5841 / eISSN: 1543-0421；Education & Educational Research |
+> | [Thinking Skills and Creativity](https://www.journals.elsevier.com/thinking-skills-and-creativity) | Elsevier Sci Ltd；ISSN: 1871-1871 / eISSN: 1878-0423；Education & Educational Research |
+> | [Topics in Early Childhood Special Education](http://tec.sagepub.com/) | Sage Publications Inc；ISSN: 0271-1214 / eISSN: 1538-4845；Education, Special |
+> | [Training and Education in Professional Psychology](http://www.apa.org/pubs/journals/tep/index.aspx) | Educational Publishing Foundation-American Psychological Assoc；ISSN: 1931-3918 / eISSN: 1931-3926；Psychology, Educational |
+> | [Urban Education](http://www.sagepub.com/journals/Journal200963/title) | Sage Publications Inc；ISSN: 0042-0859 / eISSN: 1552-8340；Education & Educational Research / Urban Studies |
+> | [Vocations and Learning](https://link.springer.com/journal/12186) | Springer；ISSN: 1874-785X / eISSN: 1874-7868；Education & Educational Research |
+> | [Voprosy Psikhologii](http://www.voppsy.ru) | Mezhdunarodnaya Kniga；ISSN: 0042-8841 / eISSN: 0042-8841；Psychology, Educational；语种：Russian |
+> | [Zdm-Mathematics Education](https://www.springer.com/journal/11858) | Springer Heidelberg；ISSN: 1863-9690 / eISSN: 1863-9704；Education & Educational Research |
+> | [Zeitschrift fur Entwicklungspsychologie und Padagogische Psychologie](https://www.hogrefe.com/de/zeitschrift/zeitschrift-fuer-entwicklungspsychologie-und-paedagogische-psychologie) | Hogrefe Verlag；ISSN: 0049-8637 / eISSN: 2190-6262；Psychology, Educational；语种：English, German |
+> | [Zeitschrift fur Erziehungswissenschaft](https://www.springer.com/journal/11618) | Springer Vieweg-Springer Fachmedien Wiesbaden Gmbh；ISSN: 1434-663X / eISSN: 1862-5215；Education & Educational Research；语种：German |
+> | [Zeitschrift fur Padagogik](http://www.beltz.de/index.php?id=186) | Verlag Julius Beltz；ISSN: 0044-3247 / eISSN: 0044-3247；Education & Educational Research；语种：German |
+> | [Zeitschrift fur Padagogische Psychologie](https://www.hogrefe.com/ch/zeitschrift/zeitschrift-fuer-paedagogische-psychologie) | Hogrefe Ag-Hogrefe Ag Suisse；ISSN: 1010-0652 / eISSN: 1664-2910；Psychology, Educational |
+> | [Zeitschrift fur Soziologie der Erziehung und Sozialisation](https://portal.issn.org/resource/ISSN/1436-1957) | Juventa Verlag Gmbh；ISSN: 1436-1957 / eISSN: 1436-1957；Education & Educational Research；语种：German |
 
 > [!index-table] 学科特色期刊：中文教学
 > | 期刊名称 | 主办单位与定位 |
