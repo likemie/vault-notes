@@ -46,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-07
+updated: "2026-12-15"
 ---
 
 ---
@@ -96,6 +96,9 @@ updated: 2026-12-07
 > >
 > > *Schelling continued his critique of Hegel's rationalism until the end of his life; the traditional placement of Schelling between Fichte and Hegel applies only to his early aesthetics, while in the history of philosophy at large Hegel could rather be seen as a transition between Fichte and Schelling.*
 
+> [!person-thesis] 主张三｜谢林中期美学在概念阐释绝对者与艺术无限可阐释性之间存在体系张力
+> 针对谢林在 1802–1805 年《艺术哲学》中将艺术阐释权交回哲学家的转向，弗兰克指出其中隐含不可调和的矛盾：若哲学能够通过对艺术作品的概念阐释直接把握绝对者，那么艺术的[[Infinite Interpretability of Art|无限可阐释性]]以及绝对者难以捉摸的本性便会陷入危境。若想保持体系自洽，这两个论点只能放弃其一，除非像黑格尔那样提出一种不再依赖特定艺术品具身显现的绝对者哲学构想。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 81–82)]]
+
 ---
 
 > [!influence-path] 影响路径
@@ -104,7 +107,7 @@ updated: 2026-12-07
 > - **认识论与商谈伦理学中介** 考订康德审美判断要求普遍赞同的主观普遍性机制，指出其构成了哈贝马斯商谈伦理学寻求主体间共识的思想渊源。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 220 n.11)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002)]] — 评介弗兰克的美学诠释：第 2 章考订康德主观普遍性与商谈伦理学关联；第 3 章转述其对席勒自由概念四重歧义与荷尔德林统一哲学的论断（pp. 55–56, 224 n.18）；第 4 章重排谢林哲学史序列；第 9 章论艺术语义敞开。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002)]] — 评介弗兰克美学诠释：第 2 章论康德与商谈伦理；第 3 章论席勒自由歧义与荷尔德林；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论谢林排序、中期美学张力与反讽；第 9 章论艺术语义敞开。
 
 ---
 

@@ -33,9 +33,9 @@ related_facts: []
 related_arguments:
   - "[[Argument_Cole_2005_JRIE]]"
 confidence: medium
-status: draft
-created: 2026-08-12
-updated: 2026-10-22
+status: active
+created: "2026-08-12"
+updated: "2026-12-15"
 ---
 
 ---
@@ -45,13 +45,13 @@ updated: 2026-10-22
 > - **核心角色** 在当代教育研究（尤其是受 Deleuze 等人影响的课程理论中），斯宾诺莎代表了一种“纯粹肯定”与“纯粹内在”的[[Ontology\|本体论]]。他的思想被用于对抗[[Georg Wilhelm Friedrich Hegel\|黑格尔]]式的压制性教育，为主张情感合法化、释放想象力的激进教学法提供理论基石。
 > - **代表贡献** 物质一元论（Monism）、内在性平面（Immanence）、[[Conatus\|欲力]]（Conatus）、群体力量（potentia multitudine）。
 
-> [!citation-card] 人物定位的关键来源
-> 国际斯宾诺莎课程不追求引导学生汇入一个普遍的乌托邦结局，而是将课堂转化为一种“[[Feeder Mechanism\|滋养机制]]”。教师不去压抑，而是探索和批判现存的情感机制，将负面性转化为生产性力量。[[Argument_Cole_2005_JRIE\|(Cole, 2005)]]
+> [!citation-card] 国际斯宾诺莎课程的滋养机制定位
+> 国际斯宾诺莎课程将课堂转化为一种“[[Feeder Mechanism\|滋养机制]]”，告别预设的普遍乌托邦结局；教师着重探索和批判现存的情感机制，将负面情绪转化为生产性力量。[[Argument_Cole_2005_JRIE\|(Cole, 2005)]]
 
 ---
 
-> [!claim] 核心思想
-> 在后现代教育哲学语境下，斯宾诺莎的主张被提炼为**基于情感重组与群体力量的内在性解放**。有别于心物二元论和目的论，斯宾诺莎的“内在性平面”消除了预设的矛盾与负面性。他将主体视为充满欲望的具身存在（[[Conatus\|欲力]]主体，Subjects of Desire/Conatus）。在此框架下，教育不再是理智对情感的规训，而是通过身体间的真实相遇和情感流动，运用“想象力”去表征和重构内在感受。其政治终点绝不是服从超越性的国家契约，而是彻底释放非辩证的群体力量，在充满不确定性的探索中获得真实的喜悦（Joy）。
+> [!person-thesis] 主张一｜以“神即自然”的物质一元论与内在性平面消解心物二元论，启发后现代情感课程与德国唯心论总体性追求
+> 斯宾诺莎以物质一元论与“神即自然”的总体性视野消解了传统心物二元论与预设目的论。在德国唯心论脉络中，[[Friedrich Wilhelm Joseph Schelling|谢林]]在《先验唯心论体系》（1800）中即试图将源自斯宾诺莎的宏大整体追求（先于主客体的绝对者）与费希特强调主体自由的《知识学》结合起来[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 67)]]。在当代后现代教育哲学语境下，斯宾诺莎的“内在性平面”被提炼为基于情感重组与群体力量的解放框架：主体被视为充满欲望的具身存在（[[Conatus\|欲力]]主体，Subjects of Desire/Conatus），教育通过身体间的真实相遇与情感流动，运用想象力表征和重构内在感受，释放非辩证的群体力量并在开放探索中获得真实的喜悦（Joy）。[[Argument_Cole_2005_JRIE\|(Cole, 2005)]]
 
 ---
 
@@ -60,7 +60,8 @@ updated: 2026-10-22
 > - **方法路径** 为突破僵化的知识传授（如 IB 体系中的[[Theory of Knowledge\|知识论]]教学壁垒）提供了新的行动指南：即将课堂中的焦虑、虚无主义等负面情绪合法化，并直接转化为探究的生产性材料。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Cole_2005_JRIE\|Cole (2005)]] — 提出了“国际斯宾诺莎主义课程”，论证了斯宾诺莎的哲学如何能够打破[[Georg Wilhelm Friedrich Hegel\|黑格尔]]式的规训，通过转化课堂上的负面情绪和释放想象力，促成深度的突破性学习。
+> - [[Argument_Cole_2005_JRIE\|Cole (2005)]] — 提出“国际斯宾诺莎主义课程”，论证斯宾诺莎哲学如何打破[[Georg Wilhelm Friedrich Hegel\|黑格尔]]式规训，转化负面情绪并释放想象力。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002, Ch. 4)]] — 指出谢林在《先验唯心论体系》（1800）中试图融合斯宾诺莎“神即自然”的总体性追求与费希特的主体自由哲学（p. 67）。
 
 ---
 
@@ -74,4 +75,8 @@ updated: 2026-10-22
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[Feeder Mechanism]] | 概念 | 斯宾诺莎的哲学为“动态滋养机制”提供了无必然终点（去目的论）的[[Epistemology\|认识论]]基础。 |
+> | [[Feeder Mechanism]] | 概念 | 斯宾诺莎的哲学为“动态滋养机制”提供了去目的论的[[Epistemology\|认识论]]基础。[[Argument_Cole_2005_JRIE\|(Cole, 2005)]] |
+> | [[Conatus]] | 概念 | 构成斯宾诺莎内在性哲学与后现代情感课程中具身欲力主体的核心动力。[[Argument_Cole_2005_JRIE\|(Cole, 2005)]] |
+> | [[International Spinozian Curriculum]] | 概念 | 将斯宾诺莎内在性平面与情感政治引入国际课程与知识论教学的前沿构想。[[Argument_Cole_2005_JRIE\|(Cole, 2005)]] |
+> | [[Georg Wilhelm Friedrich Hegel]] | 人物 | 当代批判教育学者以斯宾诺莎的内在性对抗黑格尔的目的论与辩证否定。[[Argument_Cole_2005_JRIE\|(Cole, 2005)]] |
+> | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 在《先验唯心论体系》中尝试融合斯宾诺莎“神即自然”的宏大整体与费希特《知识学》。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 67)]] |

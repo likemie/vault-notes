@@ -65,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-09
+updated: "2026-12-15"
 ---
 
 ---
@@ -83,7 +83,7 @@ updated: 2026-12-09
 ---
 
 > [!timeline] 生平与职涯
-> - **1900** 出生于德国马堡，早年在[[Mark Bray|布雷]]斯劳大学与马堡大学研读古典语文学与哲学。
+> - **1900** 出生于德国马堡，早年在布雷斯劳大学与马堡大学研读古典语文学与哲学。
 > - **1923–1928** 师从海德格尔研习[[Phenomenology|现象学]]与诠释学，完成大学任教资格专著。
 > - **1939–1947** 任莱比锡大学哲学教授，战后曾短暂出任该校校长。
 > - **1949–1968** 接替卡尔·雅斯贝尔斯担任海德堡大学哲学讲席教授，直至荣休。
@@ -116,7 +116,7 @@ updated: 2026-12-09
 > > *Aesthetics must be dissolved into hermeneutics. . . . Art is cognition and the experience of the work of art grants this cognition.*
 
 > [!person-thesis] 主张三｜席勒对实然与应然的审美和解构想留下了未解的二元鸿沟，导致普遍政治解放退守为沙龙精英主义
-> 在《真理与方法》对审美意识史的批判考察中，伽达默尔精准剖析了席勒[[Aesthetic Education|美育]]方案的根本两难。席勒试图以审美作为桥梁，和解康德哲学中“实然”（经验自然）与“应然”（道德自由）的深刻对立；然而在奠定这一和解的基础处，却裂开了一道更深且未解的二元鸿沟。由于[[Aesthetic Semblance|审美外观]]被规定为绝对外国于现实，形式与历史美学始终无法真正融为一体，席勒原本建立普遍平等道德共和国的政治蓝图最终落空，退守为极少数精英沙龙的个人教养游戏。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 60, 224 n.22)]]
+> 在《真理与方法》对审美意识史的批判考察中，伽达默尔精准剖析了席勒[[Aesthetic Education|美育]]方案的根本两难。席勒试图以审美作为桥梁，和解康德哲学中“实然”（经验自然）与“应然”（道德自由）的深刻对立；然而在奠定这一和解的基础处，却裂开了一道更深且未解的二元鸿沟。由于[[Aesthetic Semblance|审美外观]]被规定为绝对外在于现实，形式与历史美学始终无法真正融为一体，席勒原本建立普遍平等道德共和国的政治蓝图最终落空，退守为极少数精英沙龙的个人教养游戏。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 60, 224 n.22)]]
 >
 > > [!thesis-quote] 《真理与方法》（1960）
 > > 在对康德关于“实然”与“应然”之二元对立进行审美和解的基础之中，裂开了一道深刻而未解的二元鸿沟。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 60, 224 n.22)]]
@@ -127,12 +127,12 @@ updated: 2026-12-09
 
 > [!influence-path] 影响路径
 > - **理论路径** 创立当代哲学诠释学，深刻重塑了人文学科方法论、法学解释学、文学批评理论与宗教诠释学。
-> - **美学与艺术史路径** 其游戏理论、审美无区分与视域融合说，成为接受美学（姚斯、伊瑟尔）与当代艺术史解释学的核心思想基石。
+> - **美学与艺术史路径** 其游戏理论、审美无区分与视域融合说，成为接受美学（姚斯、伊瑟尔）与当代艺术史解释学的核心思想基石；其对“再现”（representation）古罗马法律代理原意的考据，亦被哈默迈斯特用以阐明谢林美学中艺术如何作为缺席与在场的中介象征绝对者。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 梳理[[Gadamer's Aesthetics|伽达默尔美学]]与诠释学渊源：[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]系统评析其以游戏与视域融合消融美学于诠释学；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]论其痛斥康德割裂艺术与真理；[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论其剖析席勒和解方案在实然与应然间留下的未解二元鸿沟（p. 60）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]析黑格尔对话原则之继承与转化。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 评析[[Gadamer's Aesthetics|伽达默尔美学]]：[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]论批康德；[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论析席勒二元鸿沟；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论再现代理原意；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论黑格尔对话原则；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]论诠释学美学。
 
 ---
 

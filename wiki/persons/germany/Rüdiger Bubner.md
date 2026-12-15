@@ -37,9 +37,9 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: medium
-status: draft
+status: active
 created: "2026-11-15"
-updated: 2026-12-07
+updated: "2026-12-15"
 ---
 
 ---
@@ -55,20 +55,22 @@ updated: 2026-12-07
 
 ---
 
-> [!person-thesis] 核心思想
-> - **浪漫反讽的辩证中介** 针对克尔凯郭尔等学者将[[Romantic Irony|浪漫反讽]]视为轻佻破坏严肃性的观点，布布纳提出更贴近[[Georg Wilhelm Friedrich Hegel|黑格尔]]绝对者追寻的辩证解读。他认为，[[Friedrich Schlegel|施莱格尔]]的反讽在[[Johann Gottlieb Fichte|费希特]]（Johann Gottlieb Fichte）作为哲学起点的“绝对自我”与黑格尔作为客观目的（*telos*）的“绝对者”之间发挥了中介作用：反讽不断唤醒人们超越一切特殊既得成就的渴望，从而持续推动思想向绝对者及其哲学概念迈进。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 227 n.37)]]
-> - **对卢卡奇外部理论特权悖论的批判** 布布纳（Bubner, 1973, 1980）指出，[[Georg Lukács|卢卡奇]]将艺术形式界定为强制引导接受的客观构图，在认识论上陷入矛盾：辨别好现实主义与坏自然主义必须预设马克思列宁主义历史唯物论作为外部认知裁判；既然理论已能直接揭开历史真理，艺术便沦为已知真理的装饰性重复或供未受教育者理解真理的世俗化穷人圣经（*biblia pauperum*）。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 168–169)]]
+> [!person-thesis] 主张一｜浪漫反讽在费希特“绝对自我”与黑格尔“客观绝对者”之间发挥辩证中介作用
+> 针对克尔凯郭尔等学者将[[Romantic Irony|浪漫反讽]]视为轻佻破坏严肃性的观点，布布纳提出更贴近[[Georg Wilhelm Friedrich Hegel|黑格尔]]绝对者追寻的辩证解读。他认为，[[Friedrich Schlegel|施莱格尔]]的反讽在[[Johann Gottlieb Fichte|费希特]]（Johann Gottlieb Fichte）作为哲学起点的“绝对自我”与黑格尔作为客观目的（*telos*）的“绝对者”之间发挥了中介作用：反讽不断唤醒人们超越一切特殊既得成就的渴望，从而持续推动思想向绝对者及其哲学概念迈进。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 227 n.37)]]
+
+> [!person-thesis] 主张二｜卢卡奇现实主义美学预设外部理论裁判，陷入认识论悖论
+> 布布纳指出，[[Georg Lukács|卢卡奇]]将艺术形式界定为强制引导接受的客观构图，在认识论上陷入矛盾：辨别好现实主义与坏自然主义必须预设马克思列宁主义历史唯物论作为外部认知裁判；既然理论已能直接揭开历史真理，艺术便沦为已知真理的装饰性重复或供未受教育者理解真理的世俗化穷人圣经（*biblia pauperum*）。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 168–169)]]
 
 ---
 
-> [!evidence-grid] 相关研究索引
+> [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002, Ch. 4, 8)]] — 述其浪漫反讽辩证阐释（p. 227 n.37），并析其对[[Georg Lukács|卢卡奇]]外部理论特权悖论的批判（pp. 168–169）。
 
 ---
 
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 关系 |
+> | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Romantic Irony]] | 概念 | 论证浪漫反讽具有推动超越特殊成就、趋向绝对者的辩证渴望。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 227 n.37)]] |
 > | [[Johann Gottlieb Fichte]] | 人物 | 将其“绝对自我”视为施莱格尔反讽所中介的哲学起点。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 227 n.37)]] |

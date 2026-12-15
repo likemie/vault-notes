@@ -66,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-09
+updated: "2026-12-15"
 ---
 
 ---
@@ -74,7 +74,7 @@ updated: 2026-12-09
 > [!person-profile] 人物档案
 > - **身份位置** 20 世纪德国哲学家，海德堡大学哲学讲座教授，慕尼黑大学荣休教授，德国唯心论与现代主体性哲学研究泰斗。
 > - **核心角色** 开创哲学史“星丛研究”（Konstellationsforschung）[[Paradigm|范式]]，重构自[[Immanuel Kant|康德]]经[[Friedrich Schiller|席勒]]、[[Friedrich Hölderlin|荷尔德林]]、[[Johann Gottlieb Fichte|费希特]]迈向谢林与[[Georg Wilhelm Friedrich Hegel|黑格尔]]的思想演进谱系；揭示席勒[[Philosophical Aesthetics|美学]]对康德先验框架的抗争与体系困境，阐明荷尔德林在唯心论起源中的关键桥梁作用。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56)]]
-> - **代表[[Document|文献]]** 《席勒美学中的美之概念》（1957）；《荷尔德林论[[Judgment and Being|判断与存在]]》（1965–1966）；《美与自由：席勒对康德美学的抗争》（1982）；《意识的根基》（1992）。
+> - **代表文献** 《席勒美学中的美之概念》（1957）；《荷尔德林论[[Judgment and Being|判断与存在]]》（1965–1966）；《美与自由：席勒对康德美学的抗争》（1982）；《意识的根基》（1992）。
 
 > [!citation-card] 哈默迈斯特论亨利希的唯心论与美学阐释
 > 迪特尔·亨利希敏锐指出，席勒以爱作为融通主客的[[Central Phenomenon|核心范畴]]，然而爱是平等者之间的结合，席勒全盘接受了康德理性统御感性的等级框架，使得平等的爱在其唯心论体系内部难以自洽。席勒极大拓展了先验唯心论的界限，却未能完全化解这一体系裂痕。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56, 224 n.15)]]
@@ -114,7 +114,7 @@ updated: 2026-12-09
 > > *However, since love is an encounter between equals, the hierarchical structure of Schiller’s idealism, which remains Kantian in its subjugation of the sensual under the rational, does not allow for such an experience of love. Schiller’s thought stretches the limits of transcendental idealism, but it cannot overcome them.*
 
 > [!person-thesis] 主张二｜荷尔德林的“存在”是认知的边界概念，感官美不足以弥合思想与现实的本体分裂
-> 亨利希在重构荷尔德林 1795 年残篇《判断与存在》时指出，原初未分的“存在”（*Seyn*）既不能被命题判断（*Urtheil*，即原初分割）直接把握，也不能等同于预设主客区分的意识同一性，构成了“认知的边界概念”（liminal concept of cognition）。在此基础上，亨利希审思了早期浪漫派的美学方案：即便[[Natural Beauty|自然美]]与艺术美在感官直观中得以映现这一原初统一，它依然无法跨越思维观念与外部现实世界之间的深层裂隙。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68, 70, 76, 225–226 nn.12, 17)]]
+> 亨利希在重构荷尔德林 1795 年残篇《判断与存在》时指出，原初未分的“存在”（*Seyn*）既不能被命题判断（*Urtheil*，即原初分割）直接把握，也不能等同于预设主客区分的意识同一性，构成了“认知的边界概念”（*Grenzbegriff* / liminal concept of cognition）。在此基础上，亨利希审思了早期浪漫派的美学方案：即便[[Natural Beauty|自然美]]与艺术美在感官直观中得以映现这一原初统一，它依然无法跨越思维观念与外部现实世界之间的深层裂隙。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–70, 76, 225–226 nn.12, 17)]]
 >
 > > [!thesis-quote] 《意识的根基》（1992）与哈默迈斯特论述
 > > 存在在荷尔德林那里成为了哲学的认知边界概念。倘若美仅仅在感性领域中照亮原初的合一，它便难以解释自身如何能弥合思维与外部现实之间的深渊。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68, 70)]]
@@ -124,7 +124,7 @@ updated: 2026-12-09
 ---
 
 > [!influence-path] 影响路径
-> - **“星丛研究”哲学史范式的确立** 倡导结合密集文献手稿考据与概念重构，将哲学家的思想置于同代同侪交错激荡的“星丛”语境[[Zhongkao|中考]]察，打破传统单线英雄传记式哲学史书写。
+> - **“星丛研究”哲学史范式的确立** 倡导结合密集文献手稿考据与概念重构，将哲学家的思想置于同代同侪交错激荡的“星丛”语境中考察，打破传统单线英雄传记式哲学史书写。
 > - **席勒美学客观化与康德张力阐释** 其关于席勒自由概念与康德美学抗争的阐释，成为当代英语界与德语界重估席勒客观[[Aesthetic Theory|美学理论]]深度的权威基准。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–56)]]
 > - **早期唯心论起源图景的重构** 将荷尔德林从单纯的抒情诗人提升为唯心论起源时期的关键哲学家，重塑了学界对费希特、谢林与黑格尔思想演化路径的理解。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–70)]]
 

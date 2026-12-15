@@ -36,9 +36,9 @@ related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
 confidence: high
-status: draft
+status: active
 created: "2026-11-15"
-updated: 2026-11-15
+updated: "2026-12-15"
 ---
 
 ---
@@ -52,10 +52,10 @@ updated: 2026-11-15
 
 ---
 
-> [!feature] 核心论证要点
+> [!indicators] 核心论证与历史影响维度
 > - **判断即“原初分割”（*Ur = Theilung*）** 荷尔德林借助德语词源拆解指出，“判断”（*Urtheil*）在最高、最严格的意义上就是主体与客体的“原初分割”（*Ur = Theilung*）；人只要通过“主语 + 谓语”作出命题陈述，就已经将原本在[[Intellectual Intuition|理智直观]]中紧密合一的主客体撕裂开来。
-> - **存在（*Seyn*）不可还原为“同一性”** 存在标志主客尚未分化的无差别状态，既不能成为认知对象，也不等同于“同一性”——因为任何“同一化”判断都必须先假定两个已分离的项，再宣称它们相等，故“自我”绝不可能充当哲学的终极原则。
-> - **存在作为认知的边界概念** 当代学者[[Dieter Henrich|迪特·亨利希]]（Dieter Henrich）据此将荷尔德林的“存在”概括为“认知的边界概念”（liminal concept of cognition）。荷尔德林随后在 1790 年代末的美学残篇中进一步提出，唯有兼具[[Natural Beauty|自然美]]与艺术美的感官之美能引导人重返这一原初存在。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–70, 225 n.12)]]
+> - **存在（*Seyn*）不可还原为“同一性”** 存在标志主客尚未分化的无差别状态，既不能成为认知对象，也不等同于“同一性”，因为任何“同一化”判断都必须先假定两个已分离的项再宣称它们相等，故“自我”绝不可能充当哲学的终极原则。
+> - **存在作为认知的边界概念** 当代学者[[Dieter Henrich|迪特·亨利希]]（Dieter Henrich）据此将荷尔德林的“存在”概括为“认知的边界概念”（*Grenzbegriff* / liminal concept of cognition）。荷尔德林随后在 1790 年代末的美学残篇中进一步提出，唯有兼具[[Natural Beauty|自然美]]与艺术美的感官之美能引导人重返这一原初存在。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–70, 225 n.12)]]
 
 ---
 
@@ -70,7 +70,7 @@ updated: 2026-11-15
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Friedrich Hölderlin]] | Person | 残篇作者，借此确立存在先于自我意识与判断的哲学立场。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 68–69)]] |
+> | [[Friedrich Hölderlin]] | Person | 撰写该残篇的诗人兼哲学家，借此确立存在先于自我意识与判断的哲学立场。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 68–69)]] |
 > | [[Johann Gottlieb Fichte]] | Person | 残篇直接反驳的理论对象，反对将其“自我”原则作为哲学最终基石。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 68)]] |
 > | [[Dieter Henrich]] | Person | 将文中的“存在”阐释为“认知的边界概念”，并检讨其美学转向的局限。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 68, 70)]] |
 > | [[Schelling's Aesthetics]] | Theory | 谢林在 1800 年《体系》中延续该残篇对语言命题切分绝对者的洞察。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 67–68)]] |

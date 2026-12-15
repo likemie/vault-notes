@@ -37,7 +37,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-07
+updated: "2026-12-15"
 ---
 
 ---
@@ -77,7 +77,7 @@ updated: 2026-12-07
 > [!indicators] 理论影响维度
 > - **美学本体论转型** 标志着德意志唯心论美学从先验主体性向客观唯心论形而上学的重要跨越，预示了黑格尔关于美是理念感性显现的命题。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 78)]]
 > - **摹仿论范式革新** 提出[[Esoteric Mimesis|秘传摹仿论]]，摒弃照搬经验自然的机械摹写，强调艺术直接摹仿事物内在的本质理念与神圣光辉。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 79)]]
-> - **艺术与宗教的共生** 将艺术创作比拟为神圣的个体化挣扎（*kenosis*），确立了艺术与神话、宗教不可分割的超越性品格。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 80–81)]]
+> - **艺术与宗教的共生** 借用《新约·腓立比书》“反倒虚己”（*kenosis*）观念将艺术创作比拟为充满孤独与煎熬的神圣个体化挣扎（与[[Plotinus|普罗提诺]]“无痛分娩”式宇宙流溢形成对照），确立了艺术与神话、宗教不可分割的超越性品格。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 80–81)]]
 
 ---
 
@@ -105,8 +105,8 @@ updated: 2026-12-07
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[The Sublime]] | 概念 | 阐述崇高直面绝对者的无底混沌而在其中透现理性秩序与美的痕迹。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 78)]] |
-> | [[Esoteric Mimesis]] | 概念 | 提出艺术直接摹仿永恒理念而非经验自然的秘传摹仿论。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 78–79)]] |
-> | [[Genius]] | 概念 | 创作主体从先验唯心论时期的个体天才扩展为具有历史厚度的整个民族。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 77–78)]] |
+> | [[Esoteric Mimesis]] | 概念 | 提出艺术离开经验自然表象、直接摹仿永恒理念的秘传摹仿论。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 78–79)]] |
+> | [[Aesthetic Genius]] | 概念 | 创作主体从先验唯心论时期的个体天才扩展为具有历史厚度的整个民族。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 77–78)]] |
 > | [[Identity Philosophy]] | 理论 | 讲稿构成了同一哲学时期以客观绝对者重构美学的核心代表文献。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 77–78)]] |
 > | [[Schelling's Aesthetics]] | 理论 | 标志着谢林美学从早期工具论向新柏拉图主义阶段的关键理论过渡。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 66, 77–82)]] |
 > | [[System of Transcendental Idealism]] | 事实 | 与 1800 年《体系》相比，讲稿取消了艺术高于哲学的特权地位，改由哲学家掌握最终阐释权。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 66, 77–78)]] |

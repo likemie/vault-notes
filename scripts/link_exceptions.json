@@ -3251,6 +3251,10 @@
     {
       "sentence": "哲学的理智直观好比一场极其清晰、令本人深信不疑的午夜顿悟，醒来后却无从向旁人出示凭证；而审美直观则如同作曲家将那份难以言传的体验谱成一首交响曲，乐谱与音响作为客观存在呈现在音乐厅中，任何聆听者皆可亲身体验那份主客交融的境界，艺术由此成为哲学唯一不容否认的客观文献。",
       "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "该圈子汇聚了创办《雅典娜神殿》的弗里德里希与奥古斯特·威廉·施莱格尔兄弟、沙龙灵魂人物卡罗琳·施莱格尔（Caroline Schlegel，原为奥古斯特·威廉之妻）、路德维希·蒂克（Ludwig Tieck）、弗里德里希·施莱尔马赫（Friedrich Schleiermacher）、多萝西娅·法伊特（Dorothea Veit）及戈特希尔夫·海因里希·舒伯特（Gotthilf Heinrich Schubert）。",
+      "target": "wiki/persons/germany/Martin Luther.md"
     }
   ],
   "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md": [
@@ -3291,6 +3295,14 @@
     {
       "sentence": "简而言之，新纪元涌现的家长群体已不同于过去因工作跨国迁徙的外籍流动家庭。",
       "target": "wiki/concepts/educational-philosophy/Emergence.md"
+    },
+    {
+      "sentence": "借助皮埃尔·布迪厄（Pierre Bourdieu）的资本积累框架，家庭购买英语媒介教学（English as a Medium of Instruction, EMI）与英美品牌学校兼具三重预期：为家长与子女同时获取带有凡勃仑商品色彩的符号资本、通过名校圈层与大学校友聚群积累社会资本、以及在国家层面人力资本理论（Human Capital Theory, HCT）回报弱化的背景下，为子女换取通往西方高等教育与全球职场的文化资本保障。",
+      "target": "wiki/theories/sociology-of-education/Effectively Maintained Inequality.md"
+    },
+    {
+      "sentence": "factors] 英语媒介教学（EMI）与英国公学品牌的需求拉动因素",
+      "target": "wiki/theories/sociology-of-education/Effectively Maintained Inequality.md"
     }
   ]
 }

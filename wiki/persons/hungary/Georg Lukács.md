@@ -55,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-07
+updated: "2026-12-15"
 ---
 
 ---
@@ -88,7 +88,7 @@ updated: 2026-12-07
 > - **1908–1918 — 浪漫反资本主义与新康德主义阶段** 反对商业化的资产阶级生活，追寻形式对孤独的克服；融合生命哲学与康德审美主观主义。
 >   - **代表著作** 《现代戏剧发展史》（1908）、《心灵与形式》（1911）、《审美文化》（1912）。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160–161)]]
 >   - **阶段转向** 1916 年后逐渐褪去生命哲学色彩并从康德转向黑格尔，直至 1918 年投身共产主义运动。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160, 162)]]
-> - **1916–1920 — 黑格尔主义过渡阶段** 以《小说理论》为标志，黑格尔此后始终作为其美学思考的恒常参照。
+> - **1916–1920 — 黑格尔主义过渡阶段** 以《小说理论》（1920）为标志，黑格尔此后始终作为其美学思考的恒常参照；该书还将早期浪漫派的[[Romantic Irony|浪漫反讽]]概括为“无神时代的否定神秘主义”与库萨的尼古拉意义上的“有学识的无知”（*docta ignorantia*），指出浪漫反讽所指向的绝对者在一切启示中始终隐匿自身，成为在场却又“不存在的上帝”。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 83–84)]]
 > - **1930s–1963 — 马克思主义现实主义与体系美学阶段** 透过 19 世纪文学现实主义发展马克思主义美学，在批判德国唯心主义美学先验局限的同时，最终在《审美的特性》（1963）中以历史唯物论与现实主义摹仿论集大成。
 >   - **代表著作** 《论席勒的美学》（1935）、《歌德及其时代》（1947）、《论作为美学范畴的典型性》（1957）及《审美的特性》（1963）。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 222 n.5, 224 n.23)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 160)]]
 
@@ -166,6 +166,7 @@ updated: 2026-12-07
 > | [[Catharsis\|卡塔西斯]] | 概念 | 经由莱辛重释亚里士多德，将卡塔西斯界定为引导日常伦理转化的理性震动。 |
 > | [[Alienation\|异化]] | 概念 | 将艺术视作高于资本主义异化劳动的创造实践，借以克服人与历史的疏离。 |
 > | [[Aesthetic State\|审美国家]] | 概念 | 审视唯心主义审美国家构想的退守与精英化命运，反思其历史局限。 |
+> | [[Romantic Irony\|浪漫反讽]] | 概念 | 在《小说理论》中将其界定为“无神时代的否定神秘主义”与“有学识的无知”。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 83–84)]] |
 > | [[Hegel's Aesthetics\|黑格尔美学]] | 理论 | 与黑格尔在摹仿问题上针锋相对，但在艺术超越日常现实上共识相通。 |
 > | [[Schopenhauer's Aesthetics\|叔本华美学]] | 理论 | 在《理性的毁灭》中批判其非理性主义与避世转向。 |
 > | [[Lukács's Aesthetics\|卢卡奇美学]] | 理论 | 涵盖其从早期浪漫反资本主义到 1963 年《审美的特性》的完整体系。 |
@@ -173,4 +174,4 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 梳理卢卡奇美学体系：[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]评析其由浪漫反资本主义向体系美学的演进与典型论；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]对勘其与黑格尔的摹仿论分歧；[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]考察其对席勒历史品格与审美外观乌托邦潜能的辨析。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论席勒美学反思；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论《小说理论》评浪漫反讽；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论黑格尔摹仿分歧；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]论体系美学与典型论。

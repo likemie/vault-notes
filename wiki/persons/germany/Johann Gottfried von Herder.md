@@ -51,8 +51,8 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
-created: 2026-11-12
-updated: 2026-11-24
+created: "2026-11-12"
+updated: "2026-12-15"
 ---
 
 ---
@@ -60,7 +60,7 @@ updated: 2026-11-24
 > [!person-profile] 人物档案
 > - **身份位置** 18世纪德国[[Enlightenment|启蒙运动]]晚期哲学家、神学家、文艺理论家与历史哲学家，魏玛古典主义思想中枢。
 > - **核心角色** 确立了语言、民间诗歌与民族精神（*Volksgeist*）的有机共生学说，开创了欧洲[[Cultural Nationalism vs. Political Nationalism|文化民族主义]]传统，将民族界定为以独特语言为界标的内生文化共同体。
-> - **代表贡献** 阐明每个民族拥有自身不可替代的语言与文化形成轨迹，直接启发了19世纪欧洲语文学家对民间史诗、方言词典与民族历史[[Document|文献]]的大规模发掘整理。
+> - **代表贡献** 阐明每个民族拥有自身不可替代的语言与文化形成轨迹，直接启发了19世纪欧洲语文学家对民间史诗、方言词典与民族历史文献的大规模发掘整理。
 
 ---
 
@@ -81,16 +81,16 @@ updated: 2026-11-24
 
 ---
 
-> [!person-thesis] 核心主张一：语言、文化形成与民族精神的内在共生
-> 赫尔德主张语言是人类意识与民族精神的活态容器，思维的发生完全依附于特定语言的范畴框架。世界历史展现为多元、独特的民族文化有机体在各自环境中的自然绽放，而非单线进步的机械阶梯；每一个民族共同体都凭借其独特的方言传统、民间传说与历史记忆，拥有不可剥夺的内在价值与生存权利。
+> [!person-thesis] 主张一｜语言、文化形成与民族精神的内在共生
+> 赫尔德主张语言是人类意识与民族精神的活态容器，思维的发生完全依附于特定语言的范畴框架。世界历史展现为多元、独特的民族文化有机体在各自环境中的自然绽放，有别于单线进步的机械阶梯；每一个民族共同体都凭借其独特的方言传统、民间传说与历史记忆，拥有不可剥夺的内在价值与生存权利。
 >
-> > [!citation-card] 赫尔德论各民族独特的历史形成轨迹
+> > [!thesis-quote] 赫尔德论各民族独特的历史形成轨迹
 > > 每个民族都是一个独立的民族；它拥有属于自身的民族文化形成方式，正如它拥有属于自身的民族语言一样。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, pp. 69–70)]]
 > >
 > > *Denn jedes Volk ist Volk; es hat seine National [[Bildung]] wie seine Sprache.*
 
-> [!person-thesis] 核心主张二：符号美学深化与感性审美人类学
-> 赫尔德在[[Philosophical Aesthetics|哲学美学]]领域承接并发展了[[Moses Mendelssohn|莫泽斯·门德尔松]]关于自然符号（natural signs）与任意符号（arbitrary signs）的艺术分类学。他进一步将诗歌确立为以任意时间符号运作的心灵艺术，并强调触觉与多重感官在审美知觉形成中的本体论地位，打破了古典主义视觉中心论，为感性审美经验的人类学生成机制提供了坚实辩护（[[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister, 2002, p. 18]]）。
+> [!person-thesis] 主张二｜符号美学深化与感性审美人类学
+> 赫尔德在[[Philosophical Aesthetics|哲学美学]]领域承接并发展了[[Moses Mendelssohn|莫泽斯·门德尔松]]关于自然符号（natural signs）与任意符号（arbitrary signs）的艺术分类学。他进一步将诗歌确立为以任意时间符号运作的心灵艺术，并强调触觉与多重感官在审美知觉形成中的本体论地位，打破了古典主义视觉中心论，为感性审美经验的人类学生成机制提供了坚实辩护。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 18)]]
 
 ---
 

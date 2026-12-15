@@ -35,9 +35,9 @@ related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
 confidence: medium
-status: draft
+status: active
 created: "2026-11-15"
-updated: 2026-12-09
+updated: "2026-12-15"
 ---
 
 ---
@@ -53,15 +53,18 @@ updated: 2026-12-09
 
 ---
 
-> [!claim] 核心思想
-> 鲍伊认为，谢林的[[Philosophical Aesthetics|美学]]与现代语言哲学之间存在紧密亲缘性，因为二者都颠覆了预设“被再现物完全在场”的传统“再现”观念。按照他的解读，语言与概念无法说出绝对者究竟是什么，艺术作品也仅仅“显示”（shows）绝对者，却并不使其成为可被概念认知的对象。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
+> [!person-thesis] 主张一｜谢林美学通过否定绝对者的完全在场，颠覆了传统“再现”观念
+> 鲍伊认为，谢林的[[Philosophical Aesthetics|美学]]与现代语言哲学之间存在紧密亲缘性，因为二者都颠覆了预设“被再现物完全在场”的传统“再现”观念。按照他的解读，语言与概念无法说出绝对者究竟是什么，艺术作品也仅仅“显示”（shows）绝对者，却无法使其成为可被概念认知的对象。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
 
 ---
 
 > [!debates] 学术争议
 >
 > > [!axis] “再现”的现代批判 vs 法律代理原意
-> > 凯·哈默迈斯特（Kai Hammermeister）指出，鲍伊所批判的是晚近哲学中预设“被再现物完全在场”的再现观；而若依[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）对“再现”古罗马法律原意的考据，再现本来就指缺席本人与在场代理人之间的情境中介——代理人既具有自身的物理与心理在场，又必须退隐到所代表之缺席者背后，这一[[Agendas of Attention|在场与缺席]]的奇特混合恰恰能够说明艺术如何象征绝对者。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
+> > 围绕谢林美学是否彻底拒斥了“再现”（representation）概念，鲍伊与哈默迈斯特存在阐释分歧。
+> >
+> > - **鲍伊立场（Bowie, 1993）** 针对晚近哲学中预设“被再现物完全在场”的再现观展开批判，主张艺术只能显示绝对者，无法使其成为完全在场的认知对象。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
+> > - **哈默迈斯特与伽达默尔立场** 援引[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）对“再现”古罗马法律代理原意的考据，指出代理人既具有自身的物理与心理在场，又必须退隐到缺席的被代表者身后，以此充当缺席者与在场者之间的情境中介，这一在场与缺席的混合恰恰能够说明艺术如何象征绝对者。
 
 ---
 
@@ -72,7 +75,8 @@ updated: 2026-12-09
 
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 关系 |
+> | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Schelling's Aesthetics]] | 理论 | 主张谢林美学与语言哲学一样颠覆了“完全在场”式再现观念。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 226 n.14)]] |
+> | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 当代谢林哲学研究者，从现代语言哲学视角重读其美学。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 226 n.14)]] |
 > | [[Hans-Georg Gadamer]] | 人物 | 哈默迈斯特援引伽达默尔对“再现”法律代理原意的考据回应鲍伊。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 226 n.14)]] |

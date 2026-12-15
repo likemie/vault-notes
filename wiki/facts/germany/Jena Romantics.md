@@ -39,9 +39,9 @@ related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
 confidence: high
-status: draft
+status: active
 created: "2026-11-15"
-updated: 2026-11-15
+updated: "2026-12-15"
 ---
 
 ---
@@ -51,7 +51,7 @@ updated: 2026-11-15
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 约 1798 至 1800 年，德国耶拿（耶拿大学周边知识圈）。
-> - **核心当事主体** [[Friedrich Schlegel|弗里德里希·施莱格尔]]（Friedrich Schlegel）、奥古斯特·威廉·施莱格尔（August Wilhelm Schlegel）、卡罗琳·施莱格尔（Caroline Schlegel）、[[Martin Luther|路德]]维希·蒂克（Ludwig Tieck）、弗里德里希·施莱尔马赫（Friedrich Schleiermacher）、多萝西娅·法伊特（Dorothea Veit）、戈特希尔夫·海因里希·舒伯特（Gotthilf Heinrich Schubert）以及谢林；[[Johann Gottlieb Fichte|费希特]]（Johann Gottlieb Fichte）与歌德（Johann Wolfgang von Goethe）亦为耶拿时期的关键外部关联人物。
+> - **核心当事主体** 创办《雅典娜神殿》的[[Friedrich Schlegel|弗里德里希·施莱格尔]]（Friedrich Schlegel）与[[August Wilhelm Schlegel|奥古斯特·威廉·施莱格尔]]（August Wilhelm Schlegel）兄弟、沙龙核心卡罗琳·施莱格尔（Caroline Schlegel）、路德维希·蒂克（Ludwig Tieck）、弗里德里希·施莱尔马赫（Friedrich Schleiermacher）、多萝西娅·法伊特（Dorothea Veit）、戈特希尔夫·海因里希·舒伯特（Gotthilf Heinrich Schubert）、[[Novalis|诺瓦利斯]]以及谢林；[[Johann Gottlieb Fichte|费希特]]（Johann Gottlieb Fichte）与[[Johann Wolfgang von Goethe|歌德]]（Johann Wolfgang von Goethe）亦为耶拿时期的关键外部关联人物。
 > - **深层思想背景** 群体在 1798 年由歌德力挺 24 岁的谢林出任耶拿大学教授并与费希特共事的学术环境中凝聚成型，共享对[[Immanuel Kant|康德]]主客二元论的克服诉求以及对艺术作为哲学最高补充的推崇。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64–66)]]
 
 ---
@@ -73,7 +73,9 @@ updated: 2026-11-15
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Friedrich Wilhelm Joseph Schelling]] | Person | 1798–1800 年间受该朋友圈深刻影响，写出《先验唯心论体系》第六章美学论纲，亦是引发 1800 年群体解体的核心当事人之一。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 65–66)]] |
-> | [[Friedrich Schlegel]] | Person | 耶拿浪漫派核心理论家，提出“断片”与“浪漫反讽”策略。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 62–63, 65)]] |
+> | [[Friedrich Schlegel]] | Person | 耶拿浪漫派核心理论家，创办《雅典娜神殿》并提出“断片”与“浪漫反讽”策略。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 62–63, 65)]] |
+> | [[August Wilhelm Schlegel]] | Person | 耶拿浪漫派核心成员，其柏林美学讲稿深刻影响谢林《艺术哲学》，卡罗琳离异风波亦导致圈子瓦解。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 65–66, 78)]] |
+> | [[Novalis]] | Person | 早期浪漫派代表诗人，以《花粉》断片揭示追寻无条件者必落回有限物的悖论。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 63, 68)]] |
 > | [[Johann Gottlieb Fichte]] | Person | 谢林在耶拿的同僚，其 1799 年因无神论指控离校间接促成谢林成为浪漫派核心哲学代表。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 65–66)]] |
 > | [[Schelling's Aesthetics]] | Theory | 其早期浪漫主义美学阶段（1800）直接孕育于耶拿朋友圈的思想互动。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 65–66)]] |
 

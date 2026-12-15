@@ -48,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-07
+updated: "2026-12-15"
 ---
 
 ---
@@ -100,11 +100,11 @@ updated: 2026-12-07
 
 > [!influence-path] 影响路径
 > - **唯心论合一美学思想渊源** 普罗提诺关于美是合一显现、爱是合一追求的学说，直接启迪了席勒与荷尔德林建立以爱沟通感性与理性的[[Philosophy of Unification|合一哲学]]。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55)]]
-> - **德国唯心论“理念感性显现”命题的先导** 谢林与黑格尔打破康德的主观反思立场，将艺术定义为感性世界与理智世界的高级和解，在本体论建构上深刻承接了普罗提诺而非柏拉图本人的路线。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
-> - **艺术超越摹仿的本体提升** 普罗提诺反驳柏拉图对艺术摹仿的贬抑，主张艺术家直接领悟并显现统领自然世界的理智原型，将艺术塑形确立为超越感官表象的精神创造，为近代艺术自律与浪漫派天才论奠定了形而上学基石。
+> - **德国唯心论“理念感性显现”命题的先导** 谢林与黑格尔打破康德的主观反思立场，将艺术定义为感性世界与理智世界的高级和解，在本体论建构上深刻承接了普罗提诺的新柏拉图主义路线。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
+> - **艺术超越摹仿的本体提升与秘传模仿论** 普罗提诺在《九章集》（V, 8, 1）中反驳柏拉图对艺术摹仿的贬抑，主张艺术家转身离开可见自然景物、直接模仿永恒理智原型（[[Esoteric Mimesis|秘传模仿论]]），这一进路被谢林在中期《艺术哲学》中直接承接；而在创生体验上，普罗提诺将宇宙流溢比作“无痛分娩”，与谢林借用《新约》“反倒虚己”（*kenosis*）强调艺术创作之孤独煎熬形成鲜明对照。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 78–81)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 专著系统评析普罗提诺对德国美学传统的深远影响：[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论席勒美与爱学说溯源至普罗提诺关于合一追求与酒神狂喜的阐发（pp. 54–55）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论黑格尔与谢林承继普罗提诺将美界定为感性与理智的和解，并剖析其将丑归因于灵魂沉溺肉体的形而上学论断（pp. 95, 105）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论席勒承继美爱合一与酒神狂喜（pp. 54–55）；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论谢林承接秘传模仿论并与无痛流溢对照（pp. 78–81）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论感性理智和解与丑论（pp. 95, 105）。
 
 ---
 
@@ -139,7 +139,7 @@ updated: 2026-12-07
 > | [[Philosophical Aesthetics]] | 概念 | 开创感性与理智和解的形而上学传统，为近代哲学美学奠定本体论基石。 |
 > | [[Aesthetic State]] | 概念 | 其美是太一合一之显现的命题，为席勒审美国家中以爱维系和谐共同体提供古典渊源。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 54–55)]] |
 > | [[Apollonian and Dionysian]] | 概念 | 阐发灵魂触碰美时的酒神狂喜与超越渴望，构成尼采酒神精神的重要思想渊源。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, p. 55)]] |
-> | [[Mimesis]] | 概念 | 修正柏拉图将摹仿降为三等影子的立场，将艺术塑形提升为对理智原型的直接呈现。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 95)]] |
+> | [[Mimesis]] | 概念 | 修正柏拉图将摹仿降为三等影子的立场，开创指向理智原型的[[Esoteric Mimesis\|秘传模仿论]]。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 78–79)]]；[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 95)]] |
 > | [[Philosophy of Unification]] | 理论 | 将爱界定为对合一的追求、美界定为合一的显现，直接启发早期唯心论合一哲学。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 54–55)]] |
 > | [[Hegel's Aesthetics]] | 理论 | 其美是感性与理智和解的论断深刻影响黑格尔“理念的感性显现”命题。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 95)]] |
 > | [[Schelling's Aesthetics]] | 理论 | 其太一流溢与理智和解架构为谢林艺术哲学的主客绝对同一提供古典范本。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 95)]] |

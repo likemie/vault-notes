@@ -34,9 +34,9 @@ related_facts:
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
 confidence: medium
-status: draft
+status: active
 created: "2026-11-15"
-updated: 2026-11-15
+updated: "2026-12-15"
 ---
 
 ---
@@ -47,8 +47,13 @@ updated: 2026-11-15
 
 ---
 
-> [!work-line] 主要讲稿与文本影响
-> - **1801–1803 — 柏林私人美学讲稿** 谢林在撰写《艺术哲学》第二部分（各门具体艺术体系）时，曾通过 1802 年 9 月至 10 月致施莱格尔的书信借阅该讲稿手稿，并对其内容多有直接沿用。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 78, p. 226 n.24)]]
+> [!work-line] 主要著作与讲稿
+> - **1801–1803 — 柏林私人美学讲稿** 系统论述各门具体艺术的哲学体系；谢林在撰写[[Philosophy of Art|《艺术哲学》]]第二部分时，曾于 1802 年 9 月至 10 月致信施莱格尔借阅该手稿，并在具体艺术门类论述中多有直接沿用。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 78, p. 226 n.24)]]
+
+---
+
+> [!person-thesis] 主张一｜在柏林美学讲稿中构建各门艺术的系统考察，直接滋养谢林《艺术哲学》的具体艺术体系
+> 作为耶拿浪漫派的核心理论家，奥古斯特·威廉·施莱格尔在 1801–1803 年的柏林私人美学讲演中对各门具体艺术展开了系统梳理。谢林在耶拿与维尔茨堡讲授[[Philosophy of Art|《艺术哲学》]]时，其第二部分关于具体艺术门类的体系阐述在很大程度上直接借用了施莱格尔这份讲稿手稿。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 78, p. 226 n.24)]]
 
 ---
 
@@ -65,8 +70,9 @@ updated: 2026-11-15
 
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 关系 |
+> | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
+> | [[Friedrich Schlegel]] | 人物 | 其胞弟，同为耶拿浪漫派与早期浪漫主义美学核心人物。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 65, 78)]] |
+> | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 谢林《艺术哲学》第二部分直接借用其柏林美学讲稿；同时因卡罗琳婚变导致耶拿浪漫派圈子瓦解。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 65–66, 78)]] |
 > | [[Jena Romantics]] | 事实 | 耶拿浪漫派早期核心成员之一。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 65)]] |
 > | [[Philosophy of Art]] | 事实 | 谢林《艺术哲学》第二部分在很大程度上直接依赖其 1801–1803 年柏林讲稿手稿。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 78, p. 226 n.24)]] |
-> | [[Friedrich Schlegel]] | 人物 | 其胞弟，同为耶拿浪漫派与早期浪漫主义美学核心人物。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 65, 78)]] |

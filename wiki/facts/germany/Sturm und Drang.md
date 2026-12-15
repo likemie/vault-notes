@@ -34,7 +34,7 @@ related_arguments:
 confidence: medium
 status: active
 created: "2026-11-15"
-updated: 2026-11-21
+updated: "2026-12-15"
 ---
 
 ---
@@ -45,7 +45,7 @@ updated: 2026-11-21
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 18 世纪 60 年代末至 80 年代的德意志文学与思想界（以施特拉斯堡等地青年作家群为核心）。
 > - **核心当事主体** 青年一代德意志作家与思想家，包括[[Johann Gottfried von Herder|约翰·戈特弗里德·冯·赫尔德]]（Johann Gottfried von Herder）与青年[[Johann Wolfgang von Goethe|约翰·沃尔夫冈·冯·歌德]]（Johann Wolfgang von Goethe）。
-> - **深层制度与社会背景** 18 世纪德国长期受制于从马丁·奥皮茨（M. Opitz）延续而来的巴洛克规则诗学及启蒙早期新古典主义规范，同时哥特式建筑等非古典趣味亦长期遭贬抑。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 12, 15–16)]]
+> - **深层制度与社会背景** 18 世纪德国长期受制于从马丁·奥皮茨（M. Opitz）延续而来的巴洛克规则诗学及启蒙早期新古典主义规范，同时哥特式建筑等非古典趣味亦长期遭贬抑；此前[[Johann Georg Hamann|约翰·格奥尔格·哈曼]]（Johann Georg Hamann）于 1762 年在《核桃壳里的美学》（*Aesthetica in nuce*）中以感性意象与“诗是人类的母语”反抗启蒙理性主义与沃尔夫学派形而上学，为狂飙突进运动提供了直接思想先声。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 12, 15–16)]]；[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 63–64)]]
 
 ---
 
@@ -71,7 +71,7 @@ updated: 2026-11-21
 > - **思想范式变迁** 终结了 18 世纪德国规则诗学的主导地位，将非语言艺术中的激情表达与突破概念框架的创作观推向浪漫主义前夜。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 12)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 交代狂飙突进运动如何以天才诗学替代规则诗学并重塑对哥特式建筑的审美评价（第 12, 15–16 页）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1 章]]交代狂飙突进以天才诗学替代规则诗学并重估哥特建筑（pp. 12, 15–16）；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]指出哈曼反理性主义诗学对其深刻影响（pp. 63–64）。
 
 ---
 
@@ -83,5 +83,6 @@ updated: 2026-11-21
 > | [[Aesthetic Genius]] | Concept | 狂飙突进运动的核心旗帜，主张艺术创作源自天才个体的非概念化激情与独创力。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 12)]] |
 > | [[Philosophical Poetics]] | Concept | 狂飙突进运动推动德国诗学由规则诗学向天才诗学的根本转型。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 12)]] |
 > | [[Alexander Gottlieb Baumgarten]] | Person | 其依赖科学规则的艺术观曾强化 18 世纪规则诗学，后被狂飙突进运动的天才诗学取代。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 12)]] |
+> | [[Johann Georg Hamann]] | Person | 其《核桃壳里的美学》（1762）以诗意语言反抗启蒙理性主义，深刻影响了狂飙突进运动。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 63–64)]] |
 > | [[Johann Gottfried von Herder]] | Person | 与歌德共同推动狂飙突进运动，扭转 18 世纪对哥特式建筑与民间诗歌的贬低。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 15–16)]] |
 > | [[Johann Wolfgang von Goethe]] | Person | 青年时期撰写《论德意志建筑》捍卫哥特式艺术，为狂飙突进运动树立美学宣言。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 15–16)]] |
