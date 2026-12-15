@@ -10,9 +10,9 @@ subtype: event
 region: indonesia
 fact_region: "indonesia"
 fact_kind: "event"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 11
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
 tags:
   - region/indonesia
@@ -21,19 +21,21 @@ tags:
   - international-schooling
   - geopolitics
 related_concepts:
+  - "[[International Schools]]"
   - "[[Duality of Precarity]]"
   - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[English as a Medium of Instruction]]"
   - "[[Post-ideal Mode]]"
-  - "[[International Schools]]"
+  - "[[International Baccalaureate]]"
   - "[[Geopolitics]]"
-  - "[[One Field Two-Sectors Model]]"
 related_theories:
-  - "[[Institutional Isomorphism]]"
+  - "[[One Field Two-Sectors Model]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Tristan Bunnell]]"
-related_facts: []
+related_facts:
+  - "[[National Education]]"
 related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
 confidence: high
@@ -49,8 +51,8 @@ updated: 2026-12-15
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2014 年 4 月集中爆发于印度尼西亚（核心震中为首都雅加达）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 51, 60)]]
-> - **核心当事主体** 印度尼西亚政府教育监管当局，以及在印尼运营的[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised English Medium of Instruction Schools, GEMIS），包括历史悠久的一级高端校（如原雅加达国际学校，Jakarta International School）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 51–52, 70, 72)]]
-> - **深层制度与社会背景** 自 1950 年代以来，许多 GEMIS 长期被安全假定为服务外籍侨民、独立于东道国国民教育体系之外的机构；但随着规模膨胀与本地生源剧增，这些学校在概念上不断弱化，并引发东道国关于课程供给与国民身份融合的关切。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 51–52)]]
+> - **核心当事主体** 印度尼西亚政府教育监管当局，以及在印尼运营的[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools, GEMIS），包括历史悠久的一级高端校（如原雅加达国际学校，Jakarta International School）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 51–52, 70, 72)]]
+> - **深层制度与社会背景** 自 1950 年代以来，许多 GEMIS 长期被安全假定为服务外籍侨民、独立于东道国[[National Education|国民教育]]体系之外的机构；但随着规模膨胀与本地生源剧增，这些学校在概念上不断弱化，并引发东道国关于课程供给与国民身份融合的关切。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 51–52)]]
 > - **直接触发机制** 印尼当局不再维持对国际学校意图、活动与实践的默认安全假定而介入近距离彻查，进而发现商业化与去规范化的“[[Post-ideal Mode|后理想主义模式]]”已在境内成型。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 52)]]
 
 ---
@@ -71,7 +73,7 @@ updated: 2026-12-15
 
 > [!actor-grid] 权力—立场矩阵
 > - **东道国监管主体（印尼政府当局）** 掌握主权立法与行政政令权力，收回对国际学校作为外籍飞地的默认信任，围绕课程合规、校名使用与国民身份融合实施突发审查。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 51–52)]]
-> - **受冲击学校主体（雅加达国际学校等 GEMIS）** 面对合法性审查缺乏有效外部制度护盾（尤其未获 [[International Baccalaureate|IB]] 等权威国际认证的学校），被迫通过更名（如改为“跨文化学校”）回应监管要求。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 59, 70, 72)]]
+> - **受冲击学校主体（雅加达国际学校等 GEMIS）** 面对合法性审查缺乏有效外部制度护盾（尤其未获 IB 等权威国际认证的学校），被迫通过更名（如改为“跨文化学校”）回应监管要求。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 59, 70, 72)]]
 
 ---
 

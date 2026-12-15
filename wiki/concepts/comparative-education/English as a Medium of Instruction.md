@@ -9,7 +9,7 @@ aliases:
 summary: "在多数人口母语非英语的国家或地区，使用英语讲授学术科目的教学模式，既是跨国经济与贸易一体化的语言工具，也构成全球化英语授课学校扩张的核心吸引力。"
 type: concept
 domain: "comparative-education"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -33,6 +33,7 @@ related_persons:
 related_facts:
   - "[[ASEAN]]"
 related_arguments:
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
 confidence: medium
 status: draft
@@ -43,7 +44,7 @@ updated: 2026-12-15
 ---
 
 > [!def] English as a Medium of Instruction
-> 英语媒介教学（English as a Medium of Instruction, EMI）是指在非英语母语（L1）人口占多数的国家或司法管辖区，采用英语讲授学术科目的教学模式。在基础教育阶段，英语媒介教学是推动[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised English Medium of Instruction Schools, GEMIS）需求快速增长的核心特征，使家长和学生将其视为连接西方高等教育与全球商业就业市场的语言通行证。[[Argument_Bunnell_2019_Emerald_Ch03|(Dearden, 2015, p. 2；引自 Bunnell, 2019, Ch. 3, pp. 81–82)]]
+> 英语媒介教学（English as a Medium of Instruction, [[Effectively Maintained Inequality|EMI]]）是指在非英语母语（L1）人口占多数的国家或司法管辖区，采用英语讲授学术科目的教学模式。在基础教育阶段，英语媒介教学是推动[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised English Medium of Instruction Schools, GEMIS）需求快速增长的核心特征，使家长和学生将其视为连接西方高等教育与全球商业就业市场的语言通行证。[[Argument_Bunnell_2019_Emerald_Ch03|(Dearden, 2015, p. 2；引自 Bunnell, 2019, Ch. 3, pp. 81–82)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 界定在非英语母语社会中用英语教授学科知识（如数学、科学、人文）而非仅将其作为外语课程的制度实践。

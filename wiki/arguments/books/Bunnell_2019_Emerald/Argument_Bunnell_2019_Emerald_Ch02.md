@@ -10,7 +10,7 @@ title: "Argument_Bunnell_2019_Emerald_Ch02"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch02"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch02"
 argument_kind: "book-chapter"
-argument_related_count: 45
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Emergence]]"
   - "[[School Leadership]]"
   - "[[Alienation]]"
+  - "[[Third Culture Indigenous Kids]]"
   - "[[Global Competence]]"
   - "[[International-mindedness]]"
   - "[[Intercultural Understanding]]"
@@ -149,7 +150,7 @@ updated: 2026-12-15
 > [!sub-claim] 1. 印尼整顿学校标志着东道国不再放任外籍学校
 
 > [!warrant] 印尼当局的审查打破了东道国对国际学校意图与实践的默认信任
-> 自 1950 年代以来，许多 [[Globalised English Medium of Instruction Schools|GEMIS]] 一直被安全地归类为服务外籍子女、独立于东道国国民教育体系之外的机构。随着规模膨胀、本地生源剧增以及课程供给与国民身份融合矛盾凸显，[[2014 Indonesia International School Regulation|印度尼西亚当局在 2014 年 4 月]]不再维持既有安全假定并介入彻查，发现后理想主义运作模式已然成型。这一事件同时揭露了[[Geopolitics|地缘政治]]运营的脆弱性：在快速增长的新兴民族国家中，政府部门可以不顾学校历史或品牌声誉而随时发布政令并采取政治行动。次年，泰国亦被指教育政策高度政治化且频遭审查、变更与大逆转（Maxwell, 2015）。将国际学校视为教育应急之举的国家，同样有能力要求学校朝令夕改，构成了新纪元的[[Duality of Precarity|双重脆弱性]]（Duality of Precarity）。（pp. 51–52）
+> 自 1950 年代以来，许多 [[Globalised English Medium of Instruction Schools|GEMIS]] 一直被安全地归类为服务外籍子女、独立于东道国国民教育体系之外的机构。随着规模膨胀、本地生源剧增以及课程供给与国民身份融合矛盾凸显，印度尼西亚当局在 2014 年 4 月不再维持既有安全假定并介入彻查，发现后理想主义运作模式已然成型。这一事件同时揭露了[[Geopolitics|地缘政治]]运营的脆弱性：在快速增长的新兴民族国家中，政府部门可以不顾学校历史或品牌声誉而随时发布政令并采取政治行动。次年，泰国亦被指教育政策高度政治化且频遭审查、变更与大逆转（Maxwell, 2015）。将国际学校视为教育应急之举的国家，同样有能力要求学校朝令夕改，构成了新纪元的[[Duality of Precarity|双重脆弱性]]（Duality of Precarity）。（pp. 51–52）
 
 > [!sub-claim] 2. 家长构成、升学目标与师资流动打破了原有假定
 

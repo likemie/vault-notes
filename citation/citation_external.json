@@ -4856,8 +4856,10 @@
     "Carlson (2005)": "Carlson, 2005",
     "Carlson et al. (1992)": "Carlson et al., 1992",
     "Carlson et al. (2011)": "Carlson et al., 2011",
+    "Carlson et al. (2017)": "Carlson et al., 2017",
     "Carlson et al., 1992": "Carlson et al., 1992",
     "Carlson et al., 2011": "Carlson et al., 2011",
+    "Carlson et al., 2017": "Carlson et al., 2017",
     "Carlson, 1975": "Carlson, 1975",
     "Carlson, 2005": "Carlson, 2005",
     "Carlton (2021)": "Carlton, 2021",
@@ -9721,6 +9723,8 @@
     "Fox & Al Shamisi (2013)": "Fox & Al Shamisi, 2013",
     "Fox & Al Shamisi, 2013": "Fox & Al Shamisi, 2013",
     "Fox (1998)": "Fox, 1998",
+    "Fox News (2016)": "Fox News, 2016",
+    "Fox News, 2016": "Fox News, 2016",
     "Fox, 1998": "Fox, 1998",
     "Foyle (1984)": "Foyle, 1984",
     "Foyle, 1984": "Foyle, 1984",
@@ -9746,6 +9750,8 @@
     "Franco Malerba, 2002": "Franco Malerba, 2002",
     "Franco et al. (2014)": "Franco et al., 2014",
     "Franco et al., 2014": "Franco et al., 2014",
+    "Frangie (2017)": "Frangie, 2017",
+    "Frangie, 2017": "Frangie, 2017",
     "Frank & Cook (1995)": "Frank & Cook, 1995",
     "Frank & Cook, 1995": "Frank & Cook, 1995",
     "Frank & Idris (2020)": "Frank & Idris, 2020",
@@ -9947,6 +9953,7 @@
     "Friedman (1990)": "Friedman, 1990",
     "Friedman (2000)": "Friedman, 2000",
     "Friedman (2001)": "Friedman, 2001",
+    "Friedman (2018)": "Friedman, 2018",
     "Friedman (2023)": "Friedman, 2023",
     "Friedman, 1955": "Friedman, 1955",
     "Friedman, 1970": "Friedman, 1970",
@@ -9954,6 +9961,7 @@
     "Friedman, 1990": "Friedman, 1990",
     "Friedman, 2000": "Friedman, 2000",
     "Friedman, 2001": "Friedman, 2001",
+    "Friedman, 2018": "Friedman, 2018",
     "Friedman, 2023": "Friedman, 2023",
     "Friedmann (2013)": "Friedmann, 2013",
     "Friedmann, 2013": "Friedmann, 2013",
@@ -13481,6 +13489,8 @@
     "Huais et al., 2023": "Huais et al., 2023",
     "Huang & Qiao (2024)": "Huang & Qiao, 2024",
     "Huang & Qiao, 2024": "Huang & Qiao, 2024",
+    "Huang & Yeoh (2005)": "Huang & Yeoh, 2005",
+    "Huang & Yeoh, 2005": "Huang & Yeoh, 2005",
     "Huang (1991)": "Huang, 1991",
     "Huang (2005)": "Huang, 2005",
     "Huang (2010)": "Huang, 2010",
@@ -13846,6 +13856,8 @@
     "IQB (2016)": "IQB, 2016",
     "IQB, 2006": "IQB, 2006",
     "IQB, 2016": "IQB, 2016",
+    "ISC Research (2018)": "ISC Research, 2018",
+    "ISC Research, 2018": "ISC Research, 2018",
     "Ialongo (1999)": "Ialongo, 1999",
     "Ialongo, 1999": "Ialongo, 1999",
     "Ian D. Graham et al. (2006)": "Ian D. Graham et al., 2006",
@@ -13996,6 +14008,8 @@
     "Ise et al., 2012": "Ise et al., 2012",
     "Isenberg & Jalongo (2006)": "Isenberg & Jalongo, 2006",
     "Isenberg & Jalongo, 2006": "Isenberg & Jalongo, 2006",
+    "Iskyan (2016)": "Iskyan, 2016",
+    "Iskyan, 2016": "Iskyan, 2016",
     "Ismaniati et al. (2022)": "Ismaniati et al., 2022",
     "Ismaniati et al., 2022": "Ismaniati et al., 2022",
     "Ison et al. (2015)": "Ison et al., 2015",
@@ -15335,11 +15349,12 @@
     "Keehn, 2008": "Keehn, 2008",
     "Keeley (1996)": "Keeley, 1996",
     "Keeley, 1996": "Keeley, 1996",
-    "Keeling (2015)": "Keeling, 2015",
+    "Keeling (2015a)": "Keeling, 2015a",
+    "Keeling (2015b)": "Keeling, 2015b",
     "Keeling (2016)": "Keeling, 2016",
     "Keeling (2017)": "Keeling, 2017",
-    "Keeling, 2015": "Keeling, 2015",
-    "Keeling, 2015b": "Keeling, 2015",
+    "Keeling, 2015a": "Keeling, 2015a",
+    "Keeling, 2015b": "Keeling, 2015b",
     "Keeling, 2016": "Keeling, 2016",
     "Keeling, 2017": "Keeling, 2017",
     "Keeling, 2017a": "Keeling, 2017",
@@ -19227,8 +19242,10 @@
     "May, 2016": "May, 2016",
     "Mayall (1999)": "Mayall, 1999",
     "Mayall, 1999": "Mayall, 1999",
+    "Mayberry (2015)": "Mayberry, 2015",
     "Mayberry et al. (2011)": "Mayberry et al., 2011",
     "Mayberry et al., 2011": "Mayberry et al., 2011",
+    "Mayberry, 2015": "Mayberry, 2015",
     "Mayer (2003)": "Mayer, 2003",
     "Mayer (2004)": "Mayer, 2004",
     "Mayer (2008)": "Mayer, 2008",
@@ -21182,6 +21199,8 @@
     "Ng, 2020": "Ng, 2020",
     "Ngeow (2022)": "Ngeow, 2022",
     "Ngeow, 2022": "Ngeow, 2022",
+    "Nguyen & Nguyen (2017)": "Nguyen & Nguyen, 2017",
+    "Nguyen & Nguyen, 2017": "Nguyen & Nguyen, 2017",
     "Nguyen & Ryan (2008)": "Nguyen & Ryan, 2008",
     "Nguyen & Ryan, 2008": "Nguyen & Ryan, 2008",
     "Nguyen (2008)": "Nguyen, 2008",
@@ -24728,6 +24747,7 @@
     "Rose (2007)": "Rose, 2007",
     "Rose (2012)": "Rose, 2012",
     "Rose (2016)": "Rose, 2016",
+    "Rose (2017)": "Rose, 2017",
     "Rose Report (2006)": "Rose Report, 2006",
     "Rose Report, 2006": "Rose Report, 2006",
     "Rose et al. (2017)": "Rose et al., 2017",
@@ -24743,6 +24763,7 @@
     "Rose, 2007": "Rose, 2007",
     "Rose, 2012": "Rose, 2012",
     "Rose, 2016": "Rose, 2016",
+    "Rose, 2017": "Rose, 2017",
     "Rosemberg (2011)": "Rosemberg, 2011",
     "Rosemberg, 2011": "Rosemberg, 2011",
     "Rosemont (2012)": "Rosemont, 2012",
@@ -28332,8 +28353,10 @@
     "Swidler (1986)": "Swidler, 1986",
     "Swidler, 1986": "Swidler, 1986",
     "Swift (2003)": "Swift, 2003",
+    "Swift (2015)": "Swift, 2015",
     "Swift (2017)": "Swift, 2017",
     "Swift, 2003": "Swift, 2003",
+    "Swift, 2015": "Swift, 2015",
     "Swift, 2017": "Swift, 2017",
     "Swing (2016)": "Swing, 2016",
     "Swing, 2016": "Swing, 2016",
@@ -31934,6 +31957,8 @@
     "York et al., 2015": "York et al., 2015",
     "Yorke (1978)": "Yorke, 1978",
     "Yorke, 1978": "Yorke, 1978",
+    "Yosef (2017)": "Yosef, 2017",
+    "Yosef, 2017": "Yosef, 2017",
     "Yoshida (1989)": "Yoshida, 1989",
     "Yoshida, 1989": "Yoshida, 1989",
     "Yoshino (2004)": "Yoshino, 2004",
@@ -32403,6 +32428,8 @@
     "Zumbrunn et al., 2016": "Zumbrunn et al., 2016",
     "Zumeta (2009)": "Zumeta, 2009",
     "Zumeta, 2009": "Zumeta, 2009",
+    "Zuo (2017)": "Zuo, 2017",
+    "Zuo, 2017": "Zuo, 2017",
     "Zvoch (2011)": "Zvoch, 2011",
     "Zvoch (2013)": "Zvoch, 2013",
     "Zvoch (2017)": "Zvoch, 2017",
@@ -65210,7 +65237,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": "The rise and decline of the IBDP in the United Kingdom"
     },
@@ -69514,6 +69542,21 @@
         "wiki/concepts/competency-and-assessment/Data Literacy.md",
         "wiki/concepts/educational-policy-reform/Data-Based Decision Making.md",
         "wiki/facts/netherlands/Data Team Intervention.md"
+      ],
+      "title": ""
+    },
+    "Carlson et al., 2017": {
+      "aliases": [
+        "Carlson et al., 2017",
+        "Carlson et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Carlson et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": ""
     },
@@ -79319,7 +79362,9 @@
         "Cook, 2018"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
       "title": "Evaluation of second step on early elementary students’ academic outcomes  A randomized controlled trial"
     },
     "Cooke & Lafferty, 1989": {
@@ -96848,6 +96893,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/concepts/comparative-education/GIAC Zone.md",
         "wiki/concepts/comparative-education/Third Culture Indigenous Kids.md",
         "wiki/concepts/comparative-education/Third Culture Kids.md"
@@ -105295,6 +105341,21 @@
       ],
       "title": ""
     },
+    "Fox News, 2016": {
+      "aliases": [
+        "Fox News, 2016",
+        "Fox News (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fox News, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Fox, 1998": {
       "aliases": [
         "Fox, 1998",
@@ -105486,6 +105547,21 @@
         "wiki/concepts/research-methodology/Preregistration.md",
         "wiki/concepts/research-methodology/Statistical Analysis Plan.md",
         "wiki/facts/uk/ISRCTN.md"
+      ],
+      "title": ""
+    },
+    "Frangie, 2017": {
+      "aliases": [
+        "Frangie, 2017",
+        "Frangie (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Frangie, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": ""
     },
@@ -107084,6 +107160,21 @@
         "wiki/arguments/journal-articles/PLOS ONE/Argument_VonDerHeyden_Heinze_2025_PLOSONE.md"
       ],
       "title": "The Politics of Excellence: Behind the Nobel Prize in Science"
+    },
+    "Friedman, 2018": {
+      "aliases": [
+        "Friedman, 2018",
+        "Friedman (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Friedman, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
     },
     "Friedman, 2023": {
       "aliases": [
@@ -133306,6 +133397,21 @@
       ],
       "title": ""
     },
+    "Huang & Yeoh, 2005": {
+      "aliases": [
+        "Huang & Yeoh, 2005",
+        "Huang & Yeoh (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Huang & Yeoh, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Huang et al., 2013": {
       "aliases": [
         "Huang et al., 2013",
@@ -135939,6 +136045,21 @@
       ],
       "title": ""
     },
+    "ISC Research, 2018": {
+      "aliases": [
+        "ISC Research, 2018",
+        "ISC Research (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "ISC Research, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Ialongo, 1999": {
       "aliases": [
         "Ialongo, 1999",
@@ -137042,6 +137163,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md"
+      ],
+      "title": ""
+    },
+    "Iskyan, 2016": {
+      "aliases": [
+        "Iskyan, 2016",
+        "Iskyan (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Iskyan, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": ""
     },
@@ -142500,7 +142636,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch01.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": "Why this expat business is moving back to Britain"
     },
@@ -146751,10 +146888,25 @@
       ],
       "title": ""
     },
-    "Keeling, 2015": {
+    "Keeling, 2015a": {
       "aliases": [
-        "Keeling, 2015",
-        "Keeling (2015)"
+        "Keeling, 2015a",
+        "Keeling (2015a)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Keeling, 2015a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
+    "Keeling, 2015b": {
+      "aliases": [
+        "Keeling, 2015b",
+        "Keeling (2015b)"
       ],
       "doi": "",
       "identity_keys": [
@@ -175085,6 +175237,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
         "wiki/concepts/comparative-education/GIAC Zone.md"
       ],
       "title": "Oracy Curriculum, Culture and Assessment Toolkit  Evaluation report and Executive summary"
@@ -175144,6 +175297,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Reading achievement in relation to phonological coding and awareness in deaf readers: A meta-analysis"
+    },
+    "Mayberry, 2015": {
+      "aliases": [
+        "Mayberry, 2015",
+        "Mayberry (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mayberry, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
     },
     "Mayer et al., 2017": {
       "aliases": [
@@ -189543,6 +189711,21 @@
       ],
       "title": ""
     },
+    "Nguyen & Nguyen, 2017": {
+      "aliases": [
+        "Nguyen & Nguyen, 2017",
+        "Nguyen & Nguyen (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Nguyen & Nguyen, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Nguyen & Ryan, 2008": {
       "aliases": [
         "Nguyen & Ryan, 2008",
@@ -202516,7 +202699,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
       ],
       "title": "Westminster school to set up branches in China to teach Chinese curriculum"
     },
@@ -215956,6 +216140,21 @@
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
       ],
       "title": "The end of average: How to succeed in a world that values sameness"
+    },
+    "Rose, 2017": {
+      "aliases": [
+        "Rose, 2017",
+        "Rose (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rose, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
     },
     "Rosemberg, 2011": {
       "aliases": [
@@ -242374,6 +242573,21 @@
       ],
       "title": "How Not to Be a Hypocrite: School Choice for the morally Perplexed Parent"
     },
+    "Swift, 2015": {
+      "aliases": [
+        "Swift, 2015",
+        "Swift (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Swift, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Swift, 2017": {
       "aliases": [
         "Swift, 2017",
@@ -268559,6 +268773,21 @@
       ],
       "title": ""
     },
+    "Yosef, 2017": {
+      "aliases": [
+        "Yosef, 2017",
+        "Yosef (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Yosef, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
+    },
     "Yoshida, 1989": {
       "aliases": [
         "Yoshida, 1989",
@@ -271890,6 +272119,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Theory and research in social education"
+    },
+    "Zuo, 2017": {
+      "aliases": [
+        "Zuo, 2017",
+        "Zuo (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Zuo, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md"
+      ],
+      "title": ""
     },
     "Zvoch, 2011": {
       "aliases": [
