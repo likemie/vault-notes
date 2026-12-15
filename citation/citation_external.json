@@ -3653,6 +3653,8 @@
     "Bourke, 2018": "Bourke, 2018",
     "Bouwer (2018)": "Bouwer, 2018",
     "Bouwer, 2018": "Bouwer, 2018",
+    "Bow (2017)": "Bow, 2017",
+    "Bow, 2017": "Bow, 2017",
     "Bowden et al. (2000)": "Bowden et al., 2000",
     "Bowden et al., 2000": "Bowden et al., 2000",
     "Bowe et al. (1992)": "Bowe et al., 1992",
@@ -3943,7 +3945,9 @@
     "British Columbia Ministry of Education (2015)": "British Columbia Ministry of Education, 2015",
     "British Columbia Ministry of Education, 2015": "British Columbia Ministry of Education, 2015",
     "British Council (2013)": "British Council, 2013",
+    "British Council (2015)": "British Council, 2015",
     "British Council, 2013": "British Council, 2013",
+    "British Council, 2015": "British Council, 2015",
     "British Educational Research Association (2004)": "British Educational Research Association, 2004",
     "British Educational Research Association, 2004": "British Educational Research Association, 2004",
     "British Psychological Society (2005)": "British Psychological Society, 2005",
@@ -7341,6 +7345,8 @@
     "Deng, 2009": "Deng, 2009",
     "Denham & Almeida (1987)": "Denham & Almeida, 1987",
     "Denham & Almeida, 1987": "Denham & Almeida, 1987",
+    "Denholm (2017)": "Denholm, 2017",
+    "Denholm, 2017": "Denholm, 2017",
     "Denis Phillips (2014)": "Denis Phillips, 2014",
     "Denis Phillips, 2014": "Denis Phillips, 2014",
     "Denis Thompson (1980)": "Denis Thompson, 1980",
@@ -15425,8 +15431,8 @@
     "Keeling, 2015a": "Keeling, 2015a",
     "Keeling, 2015b": "Keeling, 2015b",
     "Keeling, 2016": "Keeling, 2016",
-    "Keeling, 2017a": "Keeling, 2017b",
-    "Keeling, 2017b": "Keeling, 2017a",
+    "Keeling, 2017a": "Keeling, 2017a",
+    "Keeling, 2017b": "Keeling, 2017b",
     "Keenan & Grady (2014)": "Keenan & Grady, 2014",
     "Keenan & Grady, 2014": "Keenan & Grady, 2014",
     "Keenan (1977)": "Keenan, 1977",
@@ -15551,10 +15557,12 @@
     "Kennedy (1982)": "Kennedy, 1982",
     "Kennedy (2002)": "Kennedy, 2002",
     "Kennedy (2010)": "Kennedy, 2010",
+    "Kennedy (2018)": "Kennedy, 2018",
     "Kennedy, 1982": "Kennedy, 1982",
     "Kennedy, 1982b": "Kennedy, 1982",
     "Kennedy, 2002": "Kennedy, 2002",
     "Kennedy, 2010": "Kennedy, 2010",
+    "Kennedy, 2018": "Kennedy, 2018",
     "Kennet & Thyregod (2006)": "Kennet & Thyregod, 2006",
     "Kennet & Thyregod, 2006": "Kennet & Thyregod, 2006",
     "Kenneth Arrow (1962)": "Kenneth Arrow, 1962",
@@ -30826,7 +30834,9 @@
     "Watts & Strogatz (1998)": "Watts & Strogatz, 1998",
     "Watts & Strogatz, 1998": "Watts & Strogatz, 1998",
     "Watts (2003)": "Watts, 2003",
+    "Watts (2018)": "Watts, 2018",
     "Watts, 2003": "Watts, 2003",
+    "Watts, 2018": "Watts, 2018",
     "Wax (1982)": "Wax, 1982",
     "Wax, 1982": "Wax, 1982",
     "Waxman et al. (1985)": "Waxman et al., 1985",
@@ -32868,8 +32878,6 @@
     "博纳尔与戴尔, 2002": "博纳尔与戴尔, 2002",
     "卡勒斯 (2019)": "卡勒斯, 2019",
     "卡勒斯, 2019": "卡勒斯, 2019",
-    "卡塔尔 (2012)": "卡塔尔, 2012",
-    "卡塔尔, 2012": "卡塔尔, 2012",
     "卡斯滕森与施密特 (2016)": "卡斯滕森与施密特, 2016",
     "卡斯滕森与施密特, 2016": "卡斯滕森与施密特, 2016",
     "卡斯特罗 (2009)": "卡斯特罗, 2009",
@@ -44425,7 +44433,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
-      "title": ""
+      "title": "‘Global competence’ to be tested by OECD"
     },
     "Atash & Dawson, 1986": {
       "aliases": [
@@ -60721,6 +60729,21 @@
       "seen_in": [],
       "title": "Effects of a Strategy-Focused Instructional Program on the Writing Quality of Upper Elementary Students in the Netherlands."
     },
+    "Bow, 2017": {
+      "aliases": [
+        "Bow, 2017",
+        "Bow (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bow, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": "Best of British as elite public schools tap up wealthy Chinese pupils"
+    },
     "Bowden et al., 2000": {
       "aliases": [
         "Bowden et al., 2000",
@@ -62871,6 +62894,21 @@
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Erfurth_2022_education-hubs.md"
       ],
       "title": ""
+    },
+    "British Council, 2015": {
+      "aliases": [
+        "British Council, 2015",
+        "British Council (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "British Council, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": "Global expansion of UK boarding schools: A study of branch campuses"
     },
     "British Educational Research Association, 2004": {
       "aliases": [
@@ -76416,7 +76454,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
-      "title": ""
+      "title": "The booming international schools sector"
     },
     "Clark, 2025": {
       "aliases": [
@@ -87941,6 +87979,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Children's social problem-solving skills, behavioral adjustment, and interventions: A meta-analysis evaluating theory and practice"
+    },
+    "Denholm, 2017": {
+      "aliases": [
+        "Denholm, 2017",
+        "Denholm (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Denholm, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": "Scottish private boarding school unveils Chinese expansion"
     },
     "Denis Phillips, 2014": {
       "aliases": [
@@ -124779,7 +124832,7 @@
       "seen_in": [
         "wiki/facts/uk/GREAT Britain Campaign.md"
       ],
-      "title": ""
+      "title": "Boom in British schools overseas"
     },
     "Harper, 2016": {
       "aliases": [
@@ -127098,7 +127151,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
-      "title": ""
+      "title": "England shunning global skills test because pupils are ‘not ready for it’"
     },
     "He & Thompson, 2022": {
       "aliases": [
@@ -147618,13 +147671,13 @@
       ],
       "doi": "",
       "identity_keys": [
-        "Keeling, 2017b"
+        "Keeling, 2017a"
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
       ],
-      "title": ""
+      "title": "India international"
     },
     "Keeling, 2017b": {
       "aliases": [
@@ -147633,13 +147686,13 @@
       ],
       "doi": "",
       "identity_keys": [
-        "Keeling, 2017a"
+        "Keeling, 2017b"
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
-      "title": "India international"
+      "title": "Vietnam take-off? Stand by for action"
     },
     "Keenan & Grady, 2014": {
       "aliases": [
@@ -148588,6 +148641,21 @@
         "wiki/concepts/teacher-education/Teacher Qualifications.md"
       ],
       "title": "Attribution Error and the Quest for Teacher Quality"
+    },
+    "Kennedy, 2018": {
+      "aliases": [
+        "Kennedy, 2018",
+        "Kennedy (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kennedy, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": "17 ‘international schools’ to open in UAE"
     },
     "Kennet & Thyregod, 2006": {
       "aliases": [
@@ -176010,6 +176078,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/concepts/comparative-education/GIAC Zone.md"
       ],
       "title": "Oracy Curriculum, Culture and Assessment Toolkit  Evaluation report and Executive summary"
@@ -178572,7 +178641,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
-      "title": ""
+      "title": "British government accused of funding human rights abuses in Bahrain"
     },
     "McWayne et al., 2013": {
       "aliases": [
@@ -201223,7 +201292,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
-      "title": ""
+      "title": "China’s brain drain is ending"
     },
     "Pelonis, 2014": {
       "aliases": [
@@ -201529,7 +201598,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
-      "title": ""
+      "title": "Brexit postings for bankers may hinge on schools for kids"
     },
     "Penuel et al., 2002": {
       "aliases": [
@@ -215149,7 +215218,7 @@
         "wiki/concepts/comparative-education/Satellite College.md",
         "wiki/concepts/educational-policy-reform/Research-Engaged School.md"
       ],
-      "title": ""
+      "title": "Top London college partners with China to open three British schools"
     },
     "Roberts, 2016": {
       "aliases": [
@@ -222681,7 +222750,7 @@
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/concepts/comparative-education/Satellite College.md"
       ],
-      "title": ""
+      "title": "Record number of independent schools expand overseas"
     },
     "Sanz & Tena, 2023": {
       "aliases": [
@@ -235144,6 +235213,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
         "wiki/concepts/comparative-education/Global Testing Culture.md"
       ],
       "title": "The Long-Term Effects of Florida's Third Grade Retention Policy."
@@ -235176,7 +235246,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
-      "title": ""
+      "title": "Hong Kong international school supply to outstrip demand, report predicts"
     },
     "Smith, 2017c": {
       "aliases": [
@@ -254148,7 +254218,7 @@
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
-      "title": ""
+      "title": "Human Rights Watch calls on Singapore to relax free speech, assembly laws"
     },
     "Union Carbide Electronics, 1964": {
       "aliases": [
@@ -260762,6 +260832,21 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch22.md"
       ],
       "title": ""
+    },
+    "Watts, 2018": {
+      "aliases": [
+        "Watts, 2018",
+        "Watts (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Watts, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+      ],
+      "title": "Theresa May launches £500 million trade deal with China"
     },
     "Wax, 1982": {
       "aliases": [
@@ -275457,21 +275542,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/uk/David Carless.md"
-      ],
-      "title": ""
-    },
-    "卡塔尔, 2012": {
-      "aliases": [
-        "卡塔尔, 2012",
-        "卡塔尔 (2012)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "卡塔尔, 2012"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
       ],
       "title": ""
     },

@@ -9,9 +9,9 @@ summary: "质性研究与比较教育研究中超越参与者日常语言、运�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 116
-method_related_level: 11
-method_related_stars: "💎💎💎⭐⭐"
+method_related_count: 126
+method_related_level: 12
+method_related_stars: "💎💎💎💎"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -70,6 +70,11 @@ related_concepts:
   - "[[Pedagogical Hybridity]]"
   - "[[Discipline-Based Theory]]"
   - "[[Variable]]"
+  - "[[European Education Space]]"
+  - "[[Societalisation]]"
+  - "[[Educational Space]]"
+  - "[[Relational Space]]"
+  - "[[Visible Learning]]"
 related_theories:
   - "[[Phenomenology]]"
   - "[[Organizational Culture]]"
@@ -88,6 +93,8 @@ related_theories:
   - "[[Neo-Tributary Perspective]]"
   - "[[Three Pillars of Institutions]]"
   - "[[Educational Governance Framework]]"
+  - "[[Social Topology]]"
+  - "[[Spatial-Temporalities]]"
 related_methods:
   - "[[Qualitative Research]]"
   - "[[Descriptive Methods]]"
@@ -143,10 +150,13 @@ related_arguments:
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Chua_2011_CILP]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Seddon_2023_CE]]"
+  - "[[Argument_Wu_2026_ICE]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -280,5 +290,6 @@ updated: 2026-12-13
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 运用卡普兰与鲍尔道夫（Kaplan & Baldauf, 1997）的八维语言教育规划分析框架，系统解构新加坡从非英语社会转型为懂英语国家的政策协同机制与非预期语言接触后果（pp. 127–130）。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 整合新制度主义制度同构、布迪厄符号权力与制度混杂体分析框架，系统解构经合组织 PISA 测评对教育合法性定义的垄断及其在德国中等教育体制中催生的功能失调病理。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 阐明比较教育学者如何依托[[Discipline-Based Theory|学科基础理论]]确立概念分析框架，并结合跨学科方法以把握微观、国家与国际多尺度[[Variable|变量]]的复杂互动机制（p. 100）。
-> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 将[[European Education Space|欧洲教育空间]]扩展为整合[[Societalisation|社会化建构]]、叙事性与三重[[Spatial-Temporalities|时空]]的[[Educational Space|教育空间]]分析框架，用于剖解跨国教育治理与人类世危机下的学习边界（pp. 440–443）。
-> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 整合关系性空间、社会拓扑学与空间-时间性构建三维分析框架，用于比较可见的学习在八个国家及地区的三种全球迁移模式与重构机制。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 将[[European Education Space|欧洲教育空间]]扩展为整合[[Societalisation|社会化建构]]、叙事性与三重时空的[[Educational Space|教育空间]]分析框架，用于剖解跨国教育治理与人类世危机下的学习边界（pp. 440–443）。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 整合[[Relational Space|关系性空间]]、[[Social Topology|社会拓扑学]]与[[Spatial-Temporalities|空间-时间性]]构建三维分析框架，用于比较[[Visible Learning|可见的学习]]在八个国家及地区的三种全球迁移模式与重构机制。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 通过扎根理论编码两所 IB 学校 20 名学生的日志与访谈，构建整合存在、归属与生成三维哲学视角及六类情境因素的分析框架。

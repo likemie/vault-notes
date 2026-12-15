@@ -63,7 +63,7 @@ updated: 2026-12-15
 ---
 
 > [!feature] 英语媒介教学需求扩张的核心动因
-> - **全球商业与区域共同体通用语** 在[[ASEAN|东盟]]（[[ASEAN]]）等区域经济一体化进程中，英语被确立为跨国商业与区域沟通的通用语（lingua franca），直接拉动了区域内英语授课学校的需求。[[Argument_Bunnell_2019_Emerald_Ch03|(Bunnell, 2019, Ch. 3, p. 82)]]
+> - **全球商业与区域共同体通用语** 在[[ASEAN|东盟]]等区域经济一体化进程中，英语被确立为跨国商业与区域沟通的通用语（lingua franca），直接拉动了区域内英语授课学校的需求；其中柬埔寨、老挝、越南与泰国等将英语视为外语而非第二语言的国家面临英语能力赤字，促使越南等国加快放宽外资英语授课学校准入以培养本土英语人才。[[Argument_Bunnell_2019_Emerald_Ch03|(Bunnell, 2019, Ch. 3, p. 82)]]; [[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 106–107)]]
 > - **想象的未来身份与流动通道** 研究表明，在越南和拉丁美洲等新兴市场，学生和家长将英语媒介教学与想象中的未来全球身份及跨国流动机会绑定，促使部分原有西班牙语授课学校转型为英语授课学校。[[Argument_Bunnell_2019_Emerald_Ch03|(Bunnell, 2019, Ch. 3, pp. 81, 94)]]
 > - **自上而下推行带来的实施脆弱性** 英国文化协会（British Council）对 55 个国家的调查发现，英语媒介教学往往由政策制定者和教育管理者自上而下强行引入，缺乏与关键利益相关者的充分协商，且普遍面临语言合格师资短缺的困境。[[Argument_Bunnell_2019_Emerald_Ch03|(Dearden, 2015, p. 2；引自 Bunnell, 2019, Ch. 3, pp. 81–82)]]
 
@@ -100,4 +100,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 引用 55 国调查界定英语媒介教学，并分析其如何作为东盟与拉美地区 GEMIS 需求增长的核心动力（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 81–82, 93–94]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 界定英语媒介教学，剖析其如何作为东盟、拉美需求动力及越南应对贸易区英语赤字的供给动因（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 81–82]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 106–108]]）。

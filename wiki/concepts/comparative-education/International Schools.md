@@ -255,6 +255,7 @@ updated: 2026-12-15
 | [[Argument_Bunnell_2019_Emerald_Ch01\|Bunnell (2019, Ch. 1, pp. 23–26)]] | 2000–2027 年全球 GEMIS 规模与预测（ISC Research） | 学校、学生、师资、学费、区域与课程分布 | 2000–2017 年学校增 245%、学生增 385%、学费增 778%；2017 年 12 月 9,215 所中亚洲占 5,344 所，英国课程 3,553 所超 [[IB Diploma Programme\|IBDP]]（1,513 所）；预测 2027 年达 16,600 所、1,040 万人、92.9 万员工、820 亿美元学费 | 商业机构口径覆盖非高端及国家输出课程校；2022–2027 年为预测值 |
 | [[Argument_Bunnell_2019_Emerald_Ch02\|Bunnell (2019, Ch. 2, pp. 57–67)]] | 2017–2019 年去 IB 化、部门分层与学费 | IB 重叠规模、一级/二级占比与学费涨幅 | 2018 年 7 月 9,400 所 GEMIS 与 5,200 所 IB 世界学校仅重叠 300–400 所；全球仅 10%–15% 属一级校，菲律宾 2/3、柬埔寨 107/121 所为非高端；2018 年 27 国 688 校学费均涨 19% | 揭示商业化国际学校与传统 IB 体系分离，并按收费与认证呈垂直分化 |
 | [[Argument_Bunnell_2019_Emerald_Ch03\|Bunnell (2019, Ch. 3, pp. 76, 79, 82–84, 90–91, 93–94)]] | 2012–2018 年中印、[[ASEAN\|东盟]]与高校聚群 | 校数增幅、英美课程占比与大学录取 | 中国 807 所 / 31.2 万生，印度 470 所（生源增 75%），东盟 800 所 / 30 万生；全球 45% 校用英国课程；UBC 学生 70% 来自国际学校；圣保罗 [[The Avenues World School\|Avenues]] 目标 2,000 人（70% 本地生） | 反映本地中产向[[English as a Medium of Instruction\|英语授课]]与英美品牌迁移，并在海外名校形成毕业生聚群 |
+| [[Argument_Bunnell_2019_Emerald_Ch04\|Bunnell (2019, Ch. 4, pp. 100–112)]] | 2013–2019 年营利集团、私募并购与英国卫星学院 | 集团校数、利润率、并购估值与海外分校数 | 1,800 人校利润率 20%–40%；2018 年 GEMS 78 校（113,345 生）、Cognita 68 校（20 亿英镑被收购）、诺德安达 55 校（43 亿美元私有化）、ISP 28 校；英国海外分校 2013–2018 年由 29 所增至 47–57 所（预计 2019 年 70–80 所） | 揭示 3–4 年私募套利周期、主权基金介入及英国国家教育出口驱动的供给扩张 |
 
 ---
 
@@ -292,5 +293,5 @@ updated: 2026-12-15
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 阐述新加坡双语教育规划与英语[[Language-of-State|国家语言]]地位对国际涉外人才吸引及本土学校涉外延伸的宏观支撑。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 追溯国际文凭在日内瓦国际学校孵化及早期盎格鲁-撒克逊私立国际学校抵制政府监督的历史背景。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 梳理国际学校自 1866 年以来的国际主义渊源，并以意识形态型—市场型连续谱及具国际心灵的学校刻画其全球化转型。
-- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 提出 GEMIS 与双部门模型，剖析去 IB 化分层及中产多维资本需求（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 提出 GEMIS 与双部门模型，剖析去 IB 化分层、中产需求及私募主权供给驱动（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校中的[[Third Culture Kids|第三文化孩子]]个案，揭示校园主导文化与后殖民分层引发的[[Cultural Dissonance|文化失调]]。

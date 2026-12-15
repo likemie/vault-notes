@@ -9,9 +9,9 @@ summary: "一种广泛使用的调查研究工具，通过结构化或半结构�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 64
-method_related_level: 6
-method_related_stars: "💎💎"
+method_related_count: 72
+method_related_level: 7
+method_related_stars: "💎💎⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -21,6 +21,7 @@ tags:
   - method/questionnaire
   - source/textbook
 related_concepts:
+  - "[[Student Attitude]]"
   - "[[Variable]]"
   - "[[Unit of Analysis]]"
   - "[[Presence]]"
@@ -43,10 +44,15 @@ related_concepts:
   - "[[Response Bias]]"
   - "[[Causality]]"
   - "[[Heterogeneity]]"
+  - "[[Document]]"
   - "[[Common Method Variance]]"
   - "[[Continuous Research Funding]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Language Skills]]"
+  - "[[Knowledge Management]]"
+  - "[[Research Administrator]]"
+  - "[[International-mindedness]]"
+  - "[[Global Citizenship]]"
 related_methods:
   - "[[Survey Research]]"
   - "[[Multiple Regression]]"
@@ -72,6 +78,7 @@ related_methods:
   - "[[Imputation Methods]]"
   - "[[Confidence Interval]]"
   - "[[Sensitive Questions]]"
+  - "[[Meta-analysis]]"
   - "[[Likert Scale]]"
   - "[[Intervention Research]]"
   - "[[Questionnaire Wording]]"
@@ -86,19 +93,20 @@ related_arguments:
   - "[[Argument_Hogan_2013_ROE]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
   - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 related_facts:
   - "[[UN Sustainable Development Goals]]"
 related_theories: []
 confidence: medium
 status: active
 created: 2026-07-20
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
 
 > [!def] Questionnaire
-> 问卷（Questionnaire）是一种通过结构化、标准化或半结构化的题项序列系统收集受访者信息、态度、信念与行为数据的量化与[[Survey Research|调查研究]]工具。它能够提供结构化、通常是数字化的数据，可无需研究者在场施测，支持从描述性统计到高级多元统计分析的多种研究需求。问卷始终是对受访者生活的侵入，必须在研究设计伊始兼顾技术严谨性与伦理考量。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|(Cohen et al., 2011, Ch. 20, pp. 105–106)]]
+> 问卷（Questionnaire）是一种通过结构化、标准化或半结构化的题项序列系统收集受访者信息、[[Student Attitude|态度]]、信念与行为数据的量化与[[Survey Research|调查研究]]工具。它能够提供结构化、通常是数字化的数据，可无需研究者在场施测，支持从描述性统计到高级多元统计分析的多种研究需求。问卷始终是对受访者生活的侵入，必须在研究设计伊始兼顾技术严谨性与伦理考量。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|(Cohen et al., 2011, Ch. 20, pp. 105–106)]]
 
 > [!method-scope] 方法范围
 > - **研究对象** 个体的人口学特征、态度、信念、评价偏好、自我报告行为或组织管理特征。
@@ -169,7 +177,7 @@ updated: 2026-12-07
 > [!method-limits] 方法局限
 > - **偏误来源** 社会赞许偏差（Social Desirability Bias）、中心化趋中倾向、极端[[Response Bias|回应偏差]]、无回答偏差、回忆误差以及引导性措辞引发的系统性偏倚。
 > - **适用边界** 仅能测量受访者的自陈观点与报告认知，无法直接代表真实生活中的客观行为；结构化题项限制了参与者自由表达深层意义的空间。
-> - **误用风险** 将统计相关性草率解读为因果结论；忽视词语固有的语义歧义（不同受访者对同一量表等级的心理阈值存在[[Heterogeneity|异质性]]）；忽视未应答群体的系统性差异；在元分析中若缺乏文献质量准入门槛，将问卷调查与严谨实验干预等同合成计算，会导致证据库质量异质性失控（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 14]]）。
+> - **误用风险** 将统计相关性草率解读为因果结论；忽视词语固有的语义歧义（不同受访者对同一量表等级的心理阈值存在[[Heterogeneity|异质性]]）；忽视未应答群体的系统性差异；在[[Meta-analysis|元分析]]中若缺乏[[Document|文献]]质量准入门槛，将问卷调查与严谨实验干预等同合成计算，会导致证据库质量异质性失控（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 14]]）。
 > - **补救方式** 实施严格的多阶段[[Pilot Testing|预测试]]（认知访谈与统计检验）；采用反向题与匿名设计降低社会赞许性偏差；检验并控制[[Common Method Variance|共同方法偏差]]（Common Method Bias）。
 
 ---
@@ -197,4 +205,5 @@ updated: 2026-12-07
 > - [[Argument_Brown_Greany_2018_LPS|Brown and Greany (2018)]] — 编制四因素 14 题的基线问卷，经预测试检验[[Face Validity|表面效度]]与[[Construct Validity|建构效度]]后以在线方式施测，用于在干预前刻画英格兰 79 所小学 696 名实践者的[[Evidence-Informed Practice|证据知情实践]]准备状态。
 > - [[Argument_Custer_2021_AidData|Custer et al. (2021)]] — 针对南亚与中亚 12 国政商学界政策精英设计多[[Language Skills|语言能力]]与偏好问卷，结合交叉表与均值比较量化评估三大外语的地位阶梯与职业驱动意向（pp. 27, 33）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 批评在元分析中缺乏质量评价门槛，将宽泛粗疏的问卷调查与严密控制的实验干预混同计算，引发底层证据库严重的方法学质量异质性（p. 14）。
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 将抽象知识管理胜任力转化为 29 项具体日常活动题项，经预试优化后以网络问卷调查 119 名欧洲高校科研管理者（pp. 12–13）。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 将抽象[[Knowledge Management|知识管理胜任力]]转化为 29 项具体日常活动题项，经预试优化后以网络问卷调查 119 名欧洲高校[[Research Administrator|科研管理者]]（pp. 12–13）。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 在澳大利亚与印度洋岛国两所 IB 学校向每校 60 名高年级志愿学生发放 25 题半结构化问卷，收集其对认同、[[International-mindedness|国际情怀]]与[[Global Citizenship|全球公民]]的理解。
