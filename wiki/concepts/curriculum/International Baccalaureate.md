@@ -9,7 +9,7 @@ aliases:
 summary: "从国际学校共同资格发展而来的跨国课程与质量保障体系，通过课程核心、考试评价、区域支持和公共治理协调共同标准与地方实施。"
 type: concept
 domain: "curriculum"
-related_count: 109
+related_count: 108
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -66,7 +66,6 @@ related_concepts:
   - "[[International-mindedness]]"
   - "[[Internationalism]]"
   - "[[Teacher Quality]]"
-  - "[[Global Competence]]"
   - "[[Third Culture Kids]]"
 related_theories:
   - "[[Theory of Mind]]"
@@ -109,7 +108,6 @@ related_facts:
   - "[[Education Resources Information Center]]"
   - "[[International Baccalaureate Applied Chemistry Course]]"
   - "[[International Baccalaureate Nutritional Science Course]]"
-  - "[[PISA]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch07]]"
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
@@ -130,8 +128,9 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
-  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
   - "[[Argument_Poonoosamy_2018_JRIE]]"
+  - "[[Argument_Windle_2019_Discourse]]"
 confidence: high
 status: active
 created: 2026-05-17
@@ -436,3 +435,4 @@ updated: 2026-12-15
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 考察美国四项联邦教育政策议程如何推动 IB 在公立学校由精英走向大众，并综合升学、公平、国际化与[[Teacher Quality|教师质量]]数据评估其影响与争议。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示商业校去 IB 化，记录 IB 在高端生源、PISA 全球胜任力下的示范价值及 2018 年五十周年之际与非高端部门的割裂（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]–[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, p. 132]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校的[[Third Culture Kids|第三文化孩子]]个案，揭示西方中心课程与东道国后殖民文化对国际情怀的制约。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 对比墨尔本与巴西的 IB 学校生源及考生国籍统计，论证 IBDP 在澳大利亚主要服务本地高社经非流动白人私校，在巴西则边缘化。

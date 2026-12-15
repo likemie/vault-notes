@@ -36376,6 +36376,16 @@
     ]
   },
   {
+    "title": "Marcel Mauss",
+    "type": "person",
+    "path": "wiki/persons/france/Marcel Mauss.md",
+    "aliases": [
+      "Mauss, M.",
+      "马塞尔·莫斯",
+      "莫斯"
+    ]
+  },
+  {
     "title": "Pierre Bourdieu",
     "type": "person",
     "path": "wiki/persons/france/Pierre Bourdieu.md",
@@ -36456,6 +36466,17 @@
       "沙维尔·庞斯",
       "庞斯",
       "Pons, X."
+    ]
+  },
+  {
+    "title": "Émile Durkheim",
+    "type": "person",
+    "path": "wiki/persons/france/Émile Durkheim.md",
+    "aliases": [
+      "Durkheim, E.",
+      "埃米尔·涂尔干",
+      "涂尔干",
+      "迪尔凯姆"
     ]
   },
   {
@@ -49105,6 +49126,17 @@
       "国际学校伙伴集团",
       "ISP",
       "International Schools Partnership Ltd."
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "International Schools Review",
+    "type": "fact",
+    "path": "wiki/facts/global/International Schools Review.md",
+    "aliases": [
+      "ISR",
+      "ISR.com",
+      "国际学校评论网"
     ],
     "subtype": "organization"
   },

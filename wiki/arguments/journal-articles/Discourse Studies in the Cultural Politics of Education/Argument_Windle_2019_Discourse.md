@@ -35,7 +35,6 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Emergence]]"
   - "[[Industrial District]]"
-  - "[[Tracking]]"
   - "[[Mimesis]]"
   - "[[Transnational Education]]"
   - "[[Homophily]]"
@@ -60,11 +59,11 @@ related_instruments: []
 related_persons:
   - "[[Stephen Ball]]"
   - "[[Pierre Bourdieu]]"
-  - "[[Alexandre de Rhodes]]"
   - "[[Paulo Freire]]"
 related_facts:
-  - "[[My School Website]]"
   - "[[Australian Curriculum, Assessment and Reporting Authority]]"
+  - "[[OECD]]"
+  - "[[My School Website]]"
   - "[[Cram Schools]]"
   - "[[CREATES Project]]"
 related_arguments: []
@@ -80,7 +79,7 @@ title: "Argument_Windle_2019_Discourse"
 argument_key: "Argument_Windle_2019_Discourse"
 argument_display_title: "Beyond the global city: A comparative analysis of cosmopolitanism in middle-class educational strategies in Australia and Brazil"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -97,7 +96,7 @@ issuing_organization: ""
 > 当代教育社会学将[[Global Middle Class|全球中产阶级]]（Global Middle Class, GMC）界定为依托全球城市跨国流动、具备后国家[[Cosmopolitanism|世界主义]]敏感性并驱动[[International Education|国际教育]]扩张的新兴群体；这一源自全球北方的概念框架，能否有效解释全球南方与半边缘后殖民社会中中产阶级对[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）及双语教育选项的真实需求与阶层构成？
 
 > [!claim] 核心主张
-> 全球中产阶级（GMC）的概念统一性在经验与历史上均难以成立。在澳大利亚与巴西这两个后殖民社会中，[[IB Diploma Programme|国际文凭大学预科项目]]（International Baccalaureate Diploma Programme, IBDP）与商业化双语私立学校的扩张，主要由缺乏跨国流动史的本地白人主导中产阶级推动，借此积累维系文化纯洁性的[[Cosmopolitan Cultural Capital|世界主义文化资本]]并巩固殖民以来的社会与种族等级；真正的跨国流动中产家庭反而倾向回避这类排他性空间，转而选择生源更多元、学术竞争更强的选拔性公立学校。
+> 全球中产阶级（GMC）的概念统一性在经验与历史上均难以成立。在澳大利亚与巴西这两个后殖民社会中，国际文凭大学预科项目（[[IB Diploma Programme|International Baccalaureate Diploma Programme]], IBDP）与商业化双语私立学校的扩张，主要由缺乏跨国流动史的本地白人主导中产阶级推动，借此积累维系文化纯洁性的[[Cosmopolitan Cultural Capital|世界主义文化资本]]并巩固殖民以来的社会与种族等级；真正的跨国流动中产家庭反而倾向回避这类排他性空间，转而选择生源更多元、学术竞争更强的选拔性公立学校。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 澳大利亚（聚焦维多利亚州墨尔本）的 IBDP 学校，以及巴西的 IB 学校、高收费商业双语／双国私立学校与公立精英名校。
@@ -123,7 +122,7 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
 > | **[[Historical-Comparative Method\|历史比较法]]** | 系统梳理澳大利亚（原英属殖民地）与巴西（原葡属殖民地）自殖民时期至当代的阶层形成、课程结构、经费配置、选拔与分流机制，聚焦文化与语言接触的限制性条件。 |
-> | **教育与人口统计比较** | 整合澳大利亚联邦及维多利亚州教育部门、[[Australian Curriculum, Assessment and Reporting Authority|澳大利亚课程评估与报告局]]（Australian Curriculum, Assessment and Reporting Authority, ACARA）、维多利亚州课程与评估局（Victorian Curriculum and Assessment Authority, VCAA）、澳大利亚统计局（Australian Bureau of Statistics, ABS）、IB 统计公报及巴西劳动部的数据。 |
+> | **教育与人口统计比较** | 整合澳大利亚联邦及维多利亚州教育部门、[[Australian Curriculum, Assessment and Reporting Authority\|澳大利亚课程评估与报告局]]（Australian Curriculum, Assessment and Reporting Authority, ACARA）、维多利亚州课程与评估局（Victorian Curriculum and Assessment Authority, VCAA）、澳大利亚统计局（Australian Bureau of Statistics, ABS）、IB 统计公报及巴西劳动部的数据。 |
 > | **先导田野与个案访谈** | 结合在巴西里约热内卢四所双国学校开展的先导[[Fieldwork\|田野调查]]，以及 2018 年 4 月 10 日对归国非白人大学教授 João 的[[In-depth Interview\|深度访谈]]记录。 |
 
 > [!sample-panel]- 样本与材料快照
@@ -183,7 +182,7 @@ issuing_organization: ""
 > 墨尔本工业郊区 Broadmeadows（福特汽车制造厂所在地）是工人阶层多文化抗争与中学课程改革的交汇点。当地法语教师兼中学教师工会领袖比尔·汉南（Bill Hannan）领导了一场激进改革运动（Hannan, 1985, 2009; Marginson, 1997）：工会主张废除由大学控制的中学毕业证书，改设校本证书并推行大学抽签入学，同时削弱外部统一考试权重、废除能力分流、开设新科目、赋予教师与学生协商课程的自主权并建立社区学校。这一历史时刻试图通过民主化学校实践赋予多元底层文化以正当价值，直接动摇了法语、拉丁语等科目依托限制性准入与纯洁性维系的文化资本特权。
 
 > [!sub-claim] 2. 墨尔本的跨国移民集中在公立精英学校，IB 校主要是本地白人私校
-> 墨尔本约 40% 居民生于海外、逾 60% 至少有一位父母生于海外（ABS, 2017），但这一庞大的跨国人口极少符合 GMC 理论的跨国高管画像：经合组织（Organisation for Economic Co-operation and Development, OECD）数据显示，2015 年澳大利亚永久技术移民流入约 59,500 人（占永久移民 26%），而跨国公司内部调动签证仅约 7,800 份（OECD, 2017, pp. 23, 169）。来自东南亚与印度次大陆的专业移民中产家庭，往往借助中国数学教材进行周末家庭辅导或送子女进入社区周六学校（Windle, 2015），在中学阶段高度集中于执行维多利亚州教育证书（Victorian Certificate of Education, VCE）国家课程的**学术选拔性公立学校**，而非标榜国际化的 **IBDP 学校**。
+> 墨尔本约 40% 居民生于海外、逾 60% 至少有一位父母生于海外（ABS, 2017），但这一庞大的跨国人口极少符合 GMC 理论的跨国高管画像：[[OECD|经合组织]]（Organisation for Economic Co-operation and Development, OECD）数据显示，2015 年澳大利亚永久技术移民流入约 59,500 人（占永久移民 26%），而跨国公司内部调动签证仅约 7,800 份（OECD, 2017, pp. 23, 169）。来自东南亚与印度次大陆的专业移民中产家庭，往往借助中国数学教材进行周末家庭辅导或送子女进入社区周六学校（Windle, 2015），在中学阶段高度集中于执行维多利亚州教育证书（Victorian Certificate of Education, VCE）国家课程的**学术选拔性公立学校**，而非标榜国际化的 **IBDP 学校**。
 
 > [!row-contrast] 表 1：墨尔本 IB 文凭学校与学术选拔性公立学校的文化多样性及资源对比
 > | 学校类型 | % 非英语家庭背景（Language Background Other Than English, LBOTE） | % 最高社经四分位 | % 最低社经四分位 | % VCE 40 分及以上 | 生均资源（A\$） |
@@ -203,7 +202,10 @@ issuing_organization: ""
 >
 > 注：2 所公立 IB 学校引入 IBDP 旨在改善生源与学校形象，属于周边私校林立环境下[[Mimesis|模仿]]成功市场竞争者的策略。* 为维多利亚州全州统计；** 为澳大利亚全国统计。
 
-IBDP 主要被创立于殖民时期（除一所外均建于战后中学扩张之前）、坐落于墨尔本富裕且社会同质化街区的老牌私校吸纳，作为巩固传统学术课程、强化校内拔尖分流的荣誉项目；该类学校最常教授的外语同样是法语。IB 学生普遍自视为全校学术最强、由最资深教师执教的群体（Maire, 2016），且主要以英语为母语、白人、澳大利亚出生并计划留在澳大利亚升学与就业（Kenway et al., 2017; Maire, 2016；虽然 Doherty et al., 2012 指出其海外升学意愿略高于同校非 IBDP 学生）。2016 年 11 月考试季数据显示，澳大利亚学校共注册 2,281 名 IBDP 考生，其中 1,873 名（约五分之四）以澳大利亚为第一国籍（International Baccalaureate, 2017）。
+> [!feature] 墨尔本 IBDP 学校的本地精英属性
+> - **殖民老牌私校主导** 绝大多数 IBDP 学校创立于殖民时期（除一所外均建于战后中学扩张之前），坐落于墨尔本富裕且社会同质化的街区，将 IBDP 作为巩固传统学术课程、强化校内拔尖分流的荣誉项目；该类学校最常教授的外语同样是法语。
+> - **本地白人非流动生源** IB 学生普遍自视为全校学术最强、由最资深教师执教的群体（Maire, 2016），且主要以英语为母语、白人、澳大利亚出生并计划留在澳大利亚升学与就业（Kenway et al., 2017; Maire, 2016；虽然 Doherty et al., 2012 指出其海外升学意愿略高于同校非 IBDP 学生）。
+> - **本国国籍考生占绝对多数** 2016 年 11 月考试季数据显示，澳大利亚学校共注册 2,281 名 IBDP 考生，其中 1,873 名（约五分之四）以澳大利亚为第一国籍（International Baccalaureate, 2017）。
 
 ---
 
@@ -231,7 +233,8 @@ IBDP 主要被创立于殖民时期（除一所外均建于战后中学扩张之
 >
 > 数据来源：IB 统计公报（IB statistical bulletins, 2018）。
 
-与澳大利亚拥有 185 所 IB 学校形成鲜明对比，巴西全国仅 32 所 IB 学校（含 23 所 IBDP 校），且里约热内卢自 2006 年后未再新增任何 IB 学校，证明 2002–2012 年中产阶级扩张期并未带动巴西的 IB 投资热潮。真正爆发式增长的是面向本地大学升学与就业的商业化双语及双国私立学校。
+> [!warrant] 巴西中产扩张未带动 IB 增长，转而流向商业双语学校
+> 与澳大利亚拥有 185 所 IB 学校形成鲜明对比，巴西全国仅 32 所 IB 学校（含 23 所 IBDP 校），且里约热内卢自 2006 年后未再新增任何 IB 学校，证明 2002–2012 年中产阶级扩张期并未带动巴西的 IB 投资热潮。真正爆发式增长的是面向本地大学升学与就业的商业化双语及双国私立学校。
 
 > [!case] 巴西商业双语连锁学校的高学费种族筛选墙与英美符号展示
 > 巴西全国至少存在 500 所双语学校及数十种特许经营课程包，并因高回报率频繁登上财经投资杂志版面：仅 2016 年一年，老牌机构 Sistema 增长 63%，面向 8 个月至 7 岁婴幼儿的特许品牌 Franchise Learning Fun 增长 20%（Dino, 2017）。对四所双国学校的先导田野表明，在校生几乎全部为以国内升学和就业为目标的巴西本地白人儿童。在巴西白人中产阶级高度种族封闭的背景下（Telles, 2006），学前班起价约每月 2,000 雷亚尔（约 530 美元，Brandalise, 2017）的学费超过 79% 巴西劳动者的月总收入及公立学校教师月薪（Zanlorenssi & Ferreira, 2018），构成了事实上的种族筛选墙。这类学校普遍在校园、广告乃至教职工制服上展示英、美、加国旗，标榜美国课程赋予学生的文化底蕴（Zanlorenssi & Ferreira, 2018）。

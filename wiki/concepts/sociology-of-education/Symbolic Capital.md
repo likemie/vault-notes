@@ -6,7 +6,7 @@ aliases:
 summary: "皮埃尔·布迪厄提出的资本形态，指源于声望、社会义务履行与特定身份标识的荣誉性资源，在教育市场中表现为家庭借助国际化教育或精英学校头衔实现社会区分与地位展示。"
 type: concept
 domain: "sociology-of-education"
-related_count: 14
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -34,7 +34,10 @@ related_persons:
   - "[[Tristan Bunnell]]"
 related_facts: []
 related_arguments:
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Windle_2019_Discourse]]"
 confidence: medium
 status: draft
 created: 2026-12-15
@@ -104,3 +107,4 @@ updated: 2026-12-15
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 运用布迪厄符号资本与区隔框架，解释新兴[[Global Middle Class|全球中产阶级]]消费 GEMIS 的炫耀性动机及西方名校瓶颈对符号兑现的冲击（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]；[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5, pp. 128, 133]]）。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 揭示澳大利亚 IBDP 与巴西商业双语学校如何通过宗主国语言与课程纯洁性，在本地教育与职场中兑换阶层区隔的符号资本。

@@ -8,7 +8,7 @@ aliases:
 summary: "家长为子女选择就读学校的实践与政策逻辑，受家庭经济、社会与文化资本的系统筛选；在不同体制下分化为以新自由主义竞争为导向的市场化择校与以行政分流为导向的城镇化择校；多层实证数据显示学校间方差仅占 5–10%，择校难以替代微观教师教学质量。"
 type: concept
 domain: "sociology-of-education"
-related_count: 66
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -90,6 +90,8 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Windle_2019_Discourse]]"
 confidence: high
 status: active
 created: 2026-05-26
@@ -295,3 +297,4 @@ updated: 2026-12-15
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 阐释英格兰政策精英如何利用 PISA 2000 的优异排位为本土市场化择校竞争与高利害问责模式确立合法性，并借此掩盖严重的教育阶层差距（pp. 30–31）。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 基于全球 158 篇文献系统综述，系统剖析新公共管理市场化体制如何利用基于测验的问责制（TBA）驱动家长择校与生源竞争，并揭示不同行政传统对择校政策的分化折射效应。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析本地中产与新富家庭逃离本土应试体制、选择 [[Globalised English Medium of Instruction Schools|GEMIS]] 追求名校通道与多维资本的择校动机（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 比较澳巴两国的择校分化，揭示本地非流动白人中产借国际／双语私校维系区隔，而跨国流动家庭转向选拔性公立名校。

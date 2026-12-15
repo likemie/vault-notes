@@ -8,10 +8,10 @@ aliases:
 summary: "承认并尊重不同族群、语言与文化群体平等价值与独特性的社会理念与教育取向；在国际课程实践中通过多语言政策与跨文明历史设计落地，但在美国引发保守派同化论抵制，在非西方语境则面临西方单一哲学根基的智识殖民质疑。"
 type: concept
 domain: "comparative-education"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/multiculturalism
   - theme/international-education
@@ -53,6 +53,8 @@ related_facts:
   - "[[CORE Education]]"
 related_arguments:
   - "[[Argument_Peng_2023_TJE]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
+  - "[[Argument_Windle_2019_Discourse]]"
 confidence: medium
 status: draft
 created: 2026-12-14
@@ -148,3 +150,4 @@ updated: 2026-12-15
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 分析 IB 的多语言与多文明课程设计，对照呈现美国保守派的同化抵制与非西方学界的智识殖民批评，揭示文化本质主义的双向局限（pp. 107–109）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 考察澳大利亚与印度洋岛国两所 IB 学校中的文化失调与后殖民族群隔阂，揭示人口多元未必自动达成多元文化教育目标。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 批判澳巴国际课程与双语学校的表面多元文化主义，揭示其与社会种族隔离及殖民文化纯洁性逻辑的共生。

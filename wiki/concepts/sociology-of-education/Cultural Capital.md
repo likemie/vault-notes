@@ -8,9 +8,9 @@ aliases:
 summary: "Pierre Bourdieu 的核心概念，指个体通过家庭社会化与教育获得并在特定场域中具有交换价值的文化资源（具身化、客体化和制度化）。在大规模教育实证研究中常操作化为家庭藏书量等资源，实证表明其既直接提升学业表现，又通过培育批判性认识论信念间接促进高阶成就。"
 type: concept
 domain: "sociology-of-education"
-related_count: 68
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - cultural-capital
@@ -55,6 +55,7 @@ related_concepts:
   - "[[English as a Medium of Instruction]]"
   - "[[International Schools]]"
   - "[[International Baccalaureate]]"
+  - "[[Cosmopolitan Cultural Capital]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Social Capital Theory]]"
@@ -95,6 +96,7 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
   - "[[Argument_Poonoosamy_2018_JRIE]]"
+  - "[[Argument_Windle_2019_Discourse]]"
 confidence: medium
 status: active
 created: 2026-05-08
@@ -320,3 +322,4 @@ updated: 2026-12-15
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 揭示标准化技能规制如何迫使公立学校削减文化熏陶，导致深层文化资本退守至私立精英学校并加剧阶层隔离。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析新兴中产与全球定位孩子借[[English as a Medium of Instruction|英语授课]][[International Schools|国际学校]]积累跨国文化资本，以换取海外名校适应力与就业优势（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 76, 91–93]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 援引 Sriprakash et al. (2014) 并结合韩国女生在澳 IB 学校的经历，揭示[[International Baccalaureate|国际文凭]]课程向学生传递西方文化资本而边缘化非西方知识传统的倾向。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 将世界主义界定为追求文化纯洁性的[[Cosmopolitan Cultural Capital|世界主义文化资本]]，揭示澳巴国际课程与双语私校对本地阶层及种族区隔的维系。
