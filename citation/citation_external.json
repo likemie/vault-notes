@@ -21,6 +21,8 @@
     "ABS, 2017": "ABS, 2017",
     "ACARA (2017)": "ACARA, 2017",
     "ACARA, 2017": "ACARA, 2017",
+    "ACDP (2013)": "ACDP, 2013",
+    "ACDP, 2013": "ACDP, 2013",
     "ACLU (2018)": "ACLU, 2018",
     "ACLU, 2018": "ACLU, 2018",
     "ACT (2006)": "ACT, 2006",
@@ -1518,6 +1520,8 @@
     "Atlantic Monthly, 1945": "Atlantic Monthly, 1945",
     "Atterton (1985)": "Atterton, 1985",
     "Atterton, 1985": "Atterton, 1985",
+    "Au & Lubienski (2016)": "Au & Lubienski, 2016",
+    "Au & Lubienski, 2016": "Au & Lubienski, 2016",
     "Aubusson et al. (1997)": "Aubusson et al., 1997",
     "Aubusson et al., 1997": "Aubusson et al., 1997",
     "Auerbach & Silverstein (2003)": "Auerbach & Silverstein, 2003",
@@ -2746,6 +2750,8 @@
     "Bensaïd, 1999": "Bensaïd, 1999",
     "Benson & Jordan (2011)": "Benson & Jordan, 2011",
     "Benson & Jordan, 2011": "Benson & Jordan, 2011",
+    "Benson (2011)": "Benson, 2011",
+    "Benson, 2011": "Benson, 2011",
     "Bent (1969)": "Bent, 1969",
     "Bent, 1969": "Bent, 1969",
     "Bentivoglio et al. (2006)": "Bentivoglio et al., 2006",
@@ -3655,6 +3661,7 @@
     "Bourdieu (1998)": "Bourdieu, 1998",
     "Bourdieu (1999)": "Bourdieu, 1999",
     "Bourdieu (2003)": "Bourdieu, 2003",
+    "Bourdieu (2005)": "Bourdieu, 2005",
     "Bourdieu (2012)": "Bourdieu, 2012",
     "Bourdieu et al. (1999)": "Bourdieu et al., 1999",
     "Bourdieu et al., 1999": "Bourdieu et al., 1999",
@@ -3672,6 +3679,7 @@
     "Bourdieu, 1998": "Bourdieu, 1998",
     "Bourdieu, 1999": "Bourdieu, 1999",
     "Bourdieu, 2003": "Bourdieu, 2003",
+    "Bourdieu, 2005": "Bourdieu, 2005",
     "Bourdieu, 2012": "Bourdieu, 2012",
     "Bourhis & Allen (1992)": "Bourhis & Allen, 1992",
     "Bourhis & Allen, 1992": "Bourhis & Allen, 1992",
@@ -4144,6 +4152,8 @@
     "Bruhns, 2017": "Bruhns, 2017",
     "Brumariu et al. (2022)": "Brumariu et al., 2022",
     "Brumariu et al., 2022": "Brumariu et al., 2022",
+    "Brummitt & Keeling (2013)": "Brummitt & Keeling, 2013",
+    "Brummitt & Keeling, 2013": "Brummitt & Keeling, 2013",
     "Bruneel et al. (2010)": "Bruneel et al., 2010",
     "Bruneel et al., 2010": "Bruneel et al., 2010",
     "Bruner & Ross (1976)": "Bruner & Ross, 1976",
@@ -4272,6 +4282,8 @@
     "Buckley & Waring, 2009": "Buckley & Waring, 2009",
     "Buckner & Abdelaziz (2023)": "Buckner & Abdelaziz, 2023",
     "Buckner & Abdelaziz, 2023": "Buckner & Abdelaziz, 2023",
+    "Buckner & Russell (2013)": "Buckner & Russell, 2013",
+    "Buckner & Russell, 2013": "Buckner & Russell, 2013",
     "Budd (2020)": "Budd, 2020",
     "Budd, 2020": "Budd, 2020",
     "Budde (2008)": "Budde, 2008",
@@ -4830,6 +4842,8 @@
     "Cannell & Kahn, 1968": "Cannell & Kahn, 1968",
     "Cannon (2006)": "Cannon, 2006",
     "Cannon, 2006": "Cannon, 2006",
+    "Canterford (2003)": "Canterford, 2003",
+    "Canterford, 2003": "Canterford, 2003",
     "Cantrell (2010)": "Cantrell, 2010",
     "Cantrell (2014)": "Cantrell, 2014",
     "Cantrell (2016)": "Cantrell, 2016",
@@ -6095,12 +6109,14 @@
     "Coleman (1990)": "Coleman, 1990",
     "Coleman (1991)": "Coleman, 1991",
     "Coleman (2009)": "Coleman, 2009",
+    "Coleman (2011)": "Coleman, 2011",
     "Coleman et al. (1966)": "Coleman et al., 1966",
     "Coleman et al., 1966": "Coleman et al., 1966",
     "Coleman, 1988": "Coleman, 1988",
     "Coleman, 1990": "Coleman, 1990",
     "Coleman, 1991": "Coleman, 1991",
     "Coleman, 2009": "Coleman, 2009",
+    "Coleman, 2011": "Coleman, 2011",
     "Colin Ager (2005)": "Colin Ager, 2005",
     "Colin Ager, 2005": "Colin Ager, 2005",
     "College of Policing (2016)": "College of Policing, 2016",
@@ -12649,7 +12665,9 @@
     "Hawkins, 1999": "Hawkins, 1999",
     "Hay (2011)": "Hay, 2011",
     "Hay, 2011": "Hay, 2011",
+    "Hayden & Thompson (2016)": "Hayden & Thompson, 2016",
     "Hayden & Thompson (2017)": "Hayden & Thompson, 2017",
+    "Hayden & Thompson, 2016": "Hayden & Thompson, 2016",
     "Hayden & Thompson, 2017": "Hayden & Thompson, 2017",
     "Hayden (2006)": "Hayden, 2006",
     "Hayden, 2006": "Hayden, 2006",
@@ -24326,10 +24344,12 @@
     "Resnick, 2015": "Resnick, 2015",
     "Resnik (2006)": "Resnik, 2006",
     "Resnik (2012)": "Resnik, 2012",
+    "Resnik (2014)": "Resnik, 2014",
     "Resnik (2015)": "Resnik, 2015",
     "Resnik (2016)": "Resnik, 2016",
     "Resnik, 2006": "Resnik, 2006",
     "Resnik, 2012": "Resnik, 2012",
+    "Resnik, 2014": "Resnik, 2014",
     "Resnik, 2015": "Resnik, 2015",
     "Resnik, 2016": "Resnik, 2016",
     "Rethlefsen et al. (2015)": "Rethlefsen et al., 2015",
@@ -24846,6 +24866,11 @@
     "Rodríguez-Málaga, 2021": "Rodríguez-Málaga, 2021a",
     "Rodríguez-Málaga, 2021a": "Rodríguez-Málaga, 2021b",
     "Rodríguez-Málaga, 2021b": "Rodríguez-Málaga, 2021b",
+    "Rodwin (2014)": "Rodwin, 2014",
+    "Rodwin (2018)": "Rodwin, 2018",
+    "Rodwin, 2014": "Rodwin, 2014",
+    "Rodwin, 2014a": "Rodwin, 2014",
+    "Rodwin, 2018": "Rodwin, 2018",
     "Rogde et al. (2019)": "Rogde et al., 2019",
     "Rogde et al., 2019": "Rogde et al., 2019",
     "Roger Dale (2005)": "Roger Dale, 2005",
@@ -27997,9 +28022,11 @@
     "Steiner-Khamsi (2022)": "Steiner-Khamsi, 2022",
     "Steiner-Khamsi (2023)": "Steiner-Khamsi, 2023",
     "Steiner-Khamsi (2024)": "Steiner-Khamsi, 2024",
+    "Steiner-Khamsi et al. (2017)": "Steiner-Khamsi et al., 2017",
     "Steiner-Khamsi et al. (2020)": "Steiner-Khamsi et al., 2020",
     "Steiner-Khamsi et al. (2022)": "Steiner-Khamsi et al., 2022",
     "Steiner-Khamsi et al. (2024)": "Steiner-Khamsi et al., 2024",
+    "Steiner-Khamsi et al., 2017": "Steiner-Khamsi et al., 2017",
     "Steiner-Khamsi et al., 2020": "Steiner-Khamsi et al., 2020",
     "Steiner-Khamsi et al., 2022": "Steiner-Khamsi et al., 2022",
     "Steiner-Khamsi et al., 2024": "Steiner-Khamsi et al., 2024",
@@ -30373,7 +30400,9 @@
     "Vered et al. (2023)": "Vered et al., 2023",
     "Vered et al., 2023": "Vered et al., 2023",
     "Verger et al. (2016)": "Verger et al., 2016",
+    "Verger et al. (2017)": "Verger et al., 2017",
     "Verger et al., 2016": "Verger et al., 2016",
+    "Verger et al., 2017": "Verger et al., 2017",
     "Verhoeven et al. (2020)": "Verhoeven et al., 2020",
     "Verhoeven et al., 2020": "Verhoeven et al., 2020",
     "Verma & Mallick (1999)": "Verma & Mallick, 1999",
@@ -32034,6 +32063,8 @@
     "Yakar, 2021": "Yakar, 2021",
     "Yamamoto & Li (2012)": "Yamamoto & Li, 2012",
     "Yamamoto & Li, 2012": "Yamamoto & Li, 2012",
+    "Yamamoto (2016)": "Yamamoto, 2016",
+    "Yamamoto, 2016": "Yamamoto, 2016",
     "Yaman & Karasah (2018)": "Yaman & Karasah, 2018",
     "Yaman & Karasah, 2018": "Yaman & Karasah, 2018",
     "Yamato & Bray (2006)": "Yamato & Bray, 2006",
@@ -33162,7 +33193,9 @@
     "布洛克 (2008)": "布洛克, 2008",
     "布洛克, 2008": "布洛克, 2008",
     "布迪厄 (1999)": "布迪厄, 1999",
+    "布迪厄 (2005)": "布迪厄, 2005",
     "布迪厄, 1999": "布迪厄, 1999",
+    "布迪厄, 2005": "布迪厄, 2005",
     "布雷彻等 (2000)": "布雷彻等, 2000",
     "布雷彻等, 2000": "布雷彻等, 2000",
     "布雷钦卡 (2008)": "布雷钦卡, 2008",
@@ -33896,6 +33929,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/curriculum/Curriculum Connection.md"
+      ],
+      "title": ""
+    },
+    "ACDP, 2013": {
+      "aliases": [
+        "ACDP, 2013",
+        "ACDP (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "ACDP, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
+        "wiki/facts/indonesia/International Standards School Scheme in Indonesia.md"
       ],
       "title": ""
     },
@@ -44858,6 +44907,21 @@
       ],
       "title": ""
     },
+    "Au & Lubienski, 2016": {
+      "aliases": [
+        "Au & Lubienski, 2016",
+        "Au & Lubienski (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Au & Lubienski, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
+    },
     "Aubusson et al., 1997": {
       "aliases": [
         "Aubusson et al., 1997",
@@ -47894,6 +47958,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Beech_2015_GSE.md",
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
         "wiki/concepts/educational-policy-reform/Co-affiliation.md"
       ],
       "title": ""
@@ -54024,6 +54089,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Policy Studies/Argument_Legrand_2012_PolStud.md",
         "wiki/theories/comparative-education/Policy Transfer Framework.md"
+      ],
+      "title": ""
+    },
+    "Benson, 2011": {
+      "aliases": [
+        "Benson, 2011",
+        "Benson (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Benson, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
       "title": ""
     },
@@ -61025,6 +61105,22 @@
       ],
       "title": ""
     },
+    "Bourdieu, 2005": {
+      "aliases": [
+        "Bourdieu, 2005",
+        "Bourdieu (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bourdieu, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
+        "wiki/concepts/comparative-education/Transnational Accreditation.md"
+      ],
+      "title": ""
+    },
     "Bourdieu, 2012": {
       "aliases": [
         "Bourdieu, 2012",
@@ -64525,6 +64621,21 @@
       "seen_in": [],
       "title": "Anxiety, academic achievement, and academic self-concept: Meta-analytic syntheses of their relations across developmental periods."
     },
+    "Brummitt & Keeling, 2013": {
+      "aliases": [
+        "Brummitt & Keeling, 2013",
+        "Brummitt & Keeling (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Brummitt & Keeling, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
+    },
     "Bruneel et al., 2010": {
       "aliases": [
         "Bruneel et al., 2010",
@@ -65505,6 +65616,21 @@
         "wiki/arguments/journal-articles/Social Sciences/Argument_Phyo_2025_SocSci.md"
       ],
       "title": "Wealth-Based Inequalities in Higher Education Attendance: A Global Snapshot"
+    },
+    "Buckner & Russell, 2013": {
+      "aliases": [
+        "Buckner & Russell, 2013",
+        "Buckner & Russell (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Buckner & Russell, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
     },
     "Budd, 2020": {
       "aliases": [
@@ -69682,6 +69808,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Is full better than half? Examining the longitudinal effects of full-day kindergarten attendance"
+    },
+    "Canterford, 2003": {
+      "aliases": [
+        "Canterford, 2003",
+        "Canterford (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Canterford, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
     },
     "Cantrell, 2010": {
       "aliases": [
@@ -78896,6 +79037,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The role of specialized intervention programs in improving academic performance outcomes in at-risk middle school students"
+    },
+    "Coleman, 2011": {
+      "aliases": [
+        "Coleman, 2011",
+        "Coleman (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Coleman, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/indonesia/International Standards School Scheme in Indonesia.md"
+      ],
+      "title": ""
     },
     "Colin Ager, 2005": {
       "aliases": [
@@ -127499,6 +127655,21 @@
       ],
       "title": ""
     },
+    "Hayden & Thompson, 2016": {
+      "aliases": [
+        "Hayden & Thompson, 2016",
+        "Hayden & Thompson (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hayden & Thompson, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
+    },
     "Hayden & Thompson, 2017": {
       "aliases": [
         "Hayden & Thompson, 2017",
@@ -143437,7 +143608,9 @@
         "Johnson, 2011"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
       "title": "The effect of peer-based instruction on rhythm reading achievement"
     },
     "Johnson, 2013": {
@@ -213335,6 +213508,21 @@
       ],
       "title": "The denationalization of education and the expansion of the International Baccalaureate"
     },
+    "Resnik, 2014": {
+      "aliases": [
+        "Resnik, 2014",
+        "Resnik (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Resnik, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
+    },
     "Resnik, 2015": {
       "aliases": [
         "Resnik, 2015",
@@ -213359,7 +213547,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
       "title": "The development of the International Baccalaureate in Spanish speaking countries: A global comparative approach"
     },
@@ -217161,6 +217350,36 @@
       "isbn": "",
       "seen_in": [],
       "title": "Exploring the short-term and maintained effects of strategic instruction on the writing of 4th grade students  should strategies be focused on the process?"
+    },
+    "Rodwin, 2014": {
+      "aliases": [
+        "Rodwin, 2014",
+        "Rodwin (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rodwin, 2014a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
+    },
+    "Rodwin, 2018": {
+      "aliases": [
+        "Rodwin, 2018",
+        "Rodwin (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rodwin, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/global/Leonora Dugonjić-Rodwin.md"
+      ],
+      "title": ""
     },
     "Rogde et al., 2019": {
       "aliases": [
@@ -226084,7 +226303,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md"
+        "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md",
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
       "title": ""
     },
@@ -240316,6 +240536,21 @@
         "wiki/arguments/journal-articles/European Education/Argument_Silova_2009_EE.md"
       ],
       "title": "Special issue: Post–Cold War studies in education (Part I)"
+    },
+    "Steiner-Khamsi et al., 2017": {
+      "aliases": [
+        "Steiner-Khamsi et al., 2017",
+        "Steiner-Khamsi et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Steiner-Khamsi et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
     },
     "Steiner-Khamsi et al., 2020": {
       "aliases": [
@@ -257745,6 +257980,21 @@
       ],
       "title": "What are the role and impact of public-private partnerships in education? A realist evaluation of the chilean education quasi-market"
     },
+    "Verger et al., 2017": {
+      "aliases": [
+        "Verger et al., 2017",
+        "Verger et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Verger et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
+    },
     "Verhoeven et al., 2020": {
       "aliases": [
         "Verhoeven et al., 2020",
@@ -269855,6 +270105,21 @@
       ],
       "title": ""
     },
+    "Yamamoto, 2016": {
+      "aliases": [
+        "Yamamoto, 2016",
+        "Yamamoto (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Yamamoto, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
+    },
     "Yaman & Karasah, 2018": {
       "aliases": [
         "Yaman & Karasah, 2018",
@@ -277909,6 +278174,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/sociology-of-education/Habitus Divided Against Itself.md"
+      ],
+      "title": ""
+    },
+    "布迪厄, 2005": {
+      "aliases": [
+        "布迪厄, 2005",
+        "布迪厄 (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "布迪厄, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
       ],
       "title": ""
     },

@@ -667,6 +667,15 @@
     ]
   },
   {
+    "title": "Candidate Capital",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Candidate Capital.md",
+    "aliases": [
+      "考生资本",
+      "候选人资本"
+    ]
+  },
+  {
     "title": "Cassandra Statement",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Cassandra Statement.md",
@@ -2925,6 +2934,18 @@
       "3T framework",
       "政策迁移",
       "转移-转译-转化"
+    ]
+  },
+  {
+    "title": "Transnational Accreditation",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Transnational Accreditation.md",
+    "aliases": [
+      "跨国认证",
+      "跨国资质认证",
+      "准跨国认证",
+      "Symbolic Transnational Accreditation",
+      "Quasi-Transnational Accreditation"
     ]
   },
   {
@@ -37541,6 +37562,16 @@
     ]
   },
   {
+    "title": "Leonora Dugonjić-Rodwin",
+    "type": "person",
+    "path": "wiki/persons/global/Leonora Dugonjić-Rodwin.md",
+    "aliases": [
+      "Dugonjić-Rodwin, L.",
+      "莱奥诺拉·杜戈尼奇-罗德温",
+      "杜戈尼奇-罗德温"
+    ]
+  },
+  {
     "title": "Manfred B. Steger",
     "type": "person",
     "path": "wiki/persons/global/Manfred B. Steger.md",
@@ -50966,6 +50997,17 @@
     "subtype": "program"
   },
   {
+    "title": "International Standards School Scheme in Indonesia",
+    "type": "fact",
+    "path": "wiki/facts/indonesia/International Standards School Scheme in Indonesia.md",
+    "aliases": [
+      "印度尼西亚国际标准学校计划",
+      "印尼国际标准学校计划",
+      "International Standards-Pilot Schools"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Higher Education Authority",
     "type": "fact",
     "path": "wiki/facts/ireland/Higher Education Authority.md",
@@ -51235,6 +51277,16 @@
       "Japanese Yutori Education"
     ],
     "subtype": "policy"
+  },
+  {
+    "title": "Nazarbayev Intellectual Schools",
+    "type": "fact",
+    "path": "wiki/facts/kazakhstan/Nazarbayev Intellectual Schools.md",
+    "aliases": [
+      "纳扎尔巴耶夫智力学校",
+      "Nazarbayev Intellectual Schools in Kazakhstan"
+    ],
+    "subtype": "program"
   },
   {
     "title": "Latin American Debt Crisis of 1982",
@@ -61417,6 +61469,11 @@
     "title": "Argument_McPhail_2023_JCS",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+  },
+  {
+    "title": "Argument_Steiner-Khamsi_2018_JCS",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
   },
   {
     "title": "Argument_Terhart_2011_JCS",

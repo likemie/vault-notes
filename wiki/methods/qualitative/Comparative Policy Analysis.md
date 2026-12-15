@@ -90,7 +90,7 @@ related_persons:
 confidence: high
 status: completed
 created: 2026-10-06
-updated: 2026-11-21
+updated: 2026-12-15
 ---
 
 ---
@@ -205,3 +205,4 @@ updated: 2026-11-21
 > - [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] — 采用跨大西洋与跨国比较政策分析，对比欧盟[[Erasmus Programme|伊拉斯谟计划]]将[[Student Mobility|学生流动性]]建构为世界公民积极资本与美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》将学生流动性编码为病态化漂泊问责借口的[[Discourse|话语]]机制，并系统比较中、美、西、英、印等国对流动学童的空间教育治理政策。
 > - [[Argument_Thelen_2007_RegGov|Thelen (2007)]] — 运用比较制度与政策分析框架，系统对比德国双元制集体技能体制与美日等国技能体制，剖析 2005 年德国职教法改革在模块弹性与公私责任再平衡上的制度调适。
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 运用比较政策分析视角审视现存 254 个跨国职教合作平台的空间分布与专业结构数据，剖析主权规制差异对[[Transnational Education|跨境教育]]合作成效的制度制约（pp. 294–295）。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 横向比较政府引入国际文凭、剑桥课程与 [[PISA]] 的两类[[Public-Private Partnership|公私伙伴关系]]及多国案例，剖析跨国认证的政策动因与公平代价（pp. 595–605）。
