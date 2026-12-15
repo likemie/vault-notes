@@ -10,7 +10,7 @@ title: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch01"
 argument_kind: "book-chapter"
-argument_related_count: 73
+argument_related_count: 76
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -36,6 +36,8 @@ related_concepts:
   - "[[Global Middle Class]]"
   - "[[Geopolitics]]"
   - "[[Internationalism]]"
+  - "[[Globalised Non-English Medium of Instruction Schools]]"
+  - "[[Internationalised National Schools]]"
   - "[[Habitus]]"
   - "[[Global Perspectives]]"
   - "[[International Baccalaureate]]"
@@ -83,6 +85,7 @@ related_persons:
   - "[[Pierre Bourdieu]]"
   - "[[Tristan Bunnell]]"
   - "[[Jane Knight]]"
+  - "[[Émile Durkheim]]"
   - "[[Max Weber]]"
   - "[[Karl Marx]]"
   - "[[Auguste Comte]]"
@@ -275,7 +278,7 @@ updated: 2026-12-15
 
 > [!warrant]- 理论匮乏的制度根源与经典社会学工具箱
 > - **保护性机构的非决策权力** 冷战高峰期成立于全球北方的保护性机构，如美国海外学校办公室（US Office of Overseas Schools）、欧洲国际学校理事会（European Council of International Schools, ECIS）、英国海外学校理事会（Council of British International Schools, COBIS）与国际文凭组织（International Baccalaureate Organization, IBO），行使史蒂文·卢克斯（Steven Lukes）界定的非决策权力（non-decisional power），通过会议议程将讨论限定于实践层面，阻止对商业化与新殖民化展开批判性反思（[[Praxis|praxis]]）。（p. 32）
-> - **经典社会学缺席与补足路径** 由此导致埃米尔·涂尔干（Émile Durkheim，如失范 anomie）、[[Max Weber|马克斯·韦伯]]（Max Weber）与[[Karl Marx|马克思]]等经典思想家长期缺席；正如卡尔·曼海姆（Karl Mannheim）所主张的，社会学应直面真实生活议题（Loader, 2018），[[Auguste Comte|奥古斯特·孔德]]（Auguste Comte）的利他主义、[[Hannah Arendt|汉娜·阿伦特]]（Hannah Arendt）的积极生活（*vita activa*）、米歇尔·福柯（Michel Foucault）的权力-知识、批判教育社会学文献（Ballantine, Hammack, & Stuber, 2017; Musgrave, 2017; Swift, 2017; Brown, 2018）以及巴斯大学教育系近 25 年的研究传统（Hayden & Thompson, 2017）亟待引入这一场域。（pp. 32–33）
+> - **经典社会学缺席与补足路径** 由此导致[[Émile Durkheim|埃米尔·涂尔干]]（Émile Durkheim，如失范 anomie）、[[Max Weber|马克斯·韦伯]]（Max Weber）与[[Karl Marx|马克思]]等经典思想家长期缺席；正如卡尔·曼海姆（Karl Mannheim）所主张的，社会学应直面真实生活议题（Loader, 2018），[[Auguste Comte|奥古斯特·孔德]]（Auguste Comte）的利他主义、[[Hannah Arendt|汉娜·阿伦特]]（Hannah Arendt）的积极生活（*vita activa*）、米歇尔·福柯（Michel Foucault）的权力-知识、批判教育社会学文献（Ballantine, Hammack, & Stuber, 2017; Musgrave, 2017; Swift, 2017; Brown, 2018）以及巴斯大学教育系近 25 年的研究传统（Hayden & Thompson, 2017）亟待引入这一场域。（pp. 32–33）
 
 > [!case] 耀中双校长制与英国私校[[Satellite College|卫星学院]]模式的研究空白
 > - **实践导向的既有研究局限** 既有国际学校研究多停留在教学目标（如国际情怀）、课程、教师专业发展、[[Third Culture Kids|第三文化孩子]]（Third Culture Kids, TCKs）与领导力等实践议题上，缺乏理论根基（Budrow & Tarc, 2018, p. 865）。（pp. 33–34）

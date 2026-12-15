@@ -29,15 +29,13 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Champ]]"
   - "[[Symbolic Capital]]"
-  - "[[Alienation]]"
+  - "[[Vernacular Cosmopolitanism]]"
   - "[[Multiculturalism]]"
   - "[[School Choice]]"
-  - "[[Student Attitude]]"
-  - "[[Emergence]]"
+  - "[[Curriculum Conservatism]]"
+  - "[[Alienation]]"
   - "[[Industrial District]]"
-  - "[[Mimesis]]"
   - "[[Transnational Education]]"
-  - "[[Homophily]]"
   - "[[International Schools]]"
   - "[[Extracurricular Activities]]"
   - "[[Social Class]]"
@@ -45,6 +43,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Intercultural Competence]]"
   - "[[Competitiveness]]"
+  - "[[Cultural Purism]]"
   - "[[Habitus]]"
   - "[[Internationalism]]"
   - "[[Educational Space]]"
@@ -79,7 +78,7 @@ title: "Argument_Windle_2019_Discourse"
 argument_key: "Argument_Windle_2019_Discourse"
 argument_display_title: "Beyond the global city: A comparative analysis of cosmopolitanism in middle-class educational strategies in Australia and Brazil"
 argument_kind: "journal-article"
-argument_related_count: 41
+argument_related_count: 40
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -109,9 +108,9 @@ issuing_organization: ""
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **[[Cosmopolitan Cultural Capital\|世界主义文化资本]]**<br>[[Cosmopolitan Cultural Capital]] | 将世界主义重新界定为分布不均、受社会限制条件制约并在本地教育市场变现的[[Cultural Capital\|文化资本]]（Igarashi & Saito, 2014; Weenink, 2008），揭示其追求文化纯洁性、防范文化杂质的阶层任意性（Bourdieu, 1973, 1984; Bourdieu & Wacquant, 1992）。 |
-> | **[[Post-colonial Theory\|后殖民]]与去殖民批评**<br>[[Post-colonial Theory]] / [[Decolonial Geopolitics of Knowledge]] | 批判全球化理论将北方国家经验普遍化的北方理论倾向（Connell, 2007a, 2007b），揭示世界主义文化资本如何依托向西方宗主国的靠拢与认同，维持与地理邻近但遭贬抑的本土亚属群体的[[Alienation\|疏离]]（Bhabha, 2015; Kenway & Fahey, 2015）。 |
+> | **[[Post-colonial Theory\|后殖民]]与去殖民批评**<br>[[Post-colonial Theory]] / [[Decolonial Geopolitics of Knowledge]] | 批判全球化理论将北方国家经验普遍化的北方理论倾向（Connell, 2007a, 2007b），揭示世界主义文化资本如何依托向西方宗主国的靠拢与认同，维持与地理邻近但遭贬抑的本土亚属群体的疏离（Bhabha, 2015; Kenway & Fahey, 2015）。 |
 > | **纠缠史与比较历史社会学** | 将教育现象视为不同历史语境交汇与冲突的产物（Burson, 2013, p. 3; Kumar, 2015; Seddon et al., 2018, p. 9; Werner & Zimmermann, 2006），把当代国际化课程置于殖民遗产与 20 至 21 世纪大众教育扩张所引发的阶层冲突之中（Bourdieu, 1974）。 |
-> | **草根世界主义**<br>Vernacular Cosmopolitanism | 界定一种产生于[[Multiculturalism\|多元文化]]工厂车间、劳工移民社区与公立学校民主改革的跨文化使用价值（Bertone et al., 1995; Gandin & Apple, 2003; Prakash, 2015），用以对照精英学校表面多元文化主义（thin or cosmetic multiculturalism; Stein, 2017）的排他性。 |
+> | **[[Vernacular Cosmopolitanism\|草根世界主义]]**<br>Vernacular Cosmopolitanism | 界定一种产生于[[Multiculturalism\|多元文化]]工厂车间、劳工移民社区与公立学校民主改革的跨文化使用价值（Bertone et al., 1995; Gandin & Apple, 2003; Prakash, 2015），用以对照精英学校表面多元文化主义（thin or cosmetic multiculturalism; Stein, 2017）的排他性。 |
 
 > [!warrant]- 理论如何支撑论证
 > 通过把世界主义从无辜的跨国适应能力重构为受社会条件限制、具有纯洁性边界的[[Cosmopolitan Cultural Capital|世界主义文化资本]]，分析将当代国际课程锚定在殖民时期排斥原住民、黑人与劳工阶级的制度延续之中，超越将其视为全球化时代断裂式新生事物的静态视角，从而在理论上瓦解全球城市流动性必然催生国际教育的单一因果预设。
@@ -155,7 +154,7 @@ issuing_organization: ""
 > - **北方理论的跨尺度外推** 鲍尔（Ball, 2003, 2010, p. 139）将英格兰中产阶级择校研究直接放大至跨国企业高管与技术人员，以流动与流动性界定全球化，认为纽约、伦敦、巴黎、东京等全球城市（Sassen, 2001）孕育了具备后国家世界主义敏感性的全球人，却隐含地把工人阶级留在民族国家框架内（区别于 Sassen, 2007 的多阶级跨国分析）。如拉文·康奈尔（Raewyn Connell；见 Connell, 2007a, 2007b, p. 60）所指出的，这类全球化理论普遍拒绝将西方大都会命名为权力中心、文化支配代理者或资本积累场所，从而无法解释全球富人与穷人之间的结构性分化。
 > - **去历史化与去种族化的无辜形象** 将 GMC 限定于跨国公司软性技能流动，把该群体塑造成放下地域差异、适应全球经济的新生世界公民（Embong, 2000），却遮蔽了帝国主义战争强迫流离失所造就的跨国中产阶级（Bartlett & Ghaffar-Kucher, 2013）。
 > - **对非西方跨国性及底层世界主义的忽视** 主流学校体制通常无法辨识或珍视工人阶级与非白人群体的跨国经验（Cavalcanti & Maher, 2018; Lam, 2006; Windle, 2014），欧美穆斯林中产阶级的跨国连带亦因不吻合西方模板而遭忽略（Dohrn, 2014; Mandaville, 2011; Prakash, 2015）。同时，既有 GMC 讨论也长期缺席跨文化课程与语言教育研究（Alptekin, 2002; Gorski, 2008; Kerr & Keating, 2011）。
-> - **混淆跨国流动与世界主义[[Student Attitude|态度]]** 既有的教育精英研究（Kenway et al., 2017; Matthews & Sidhu, 2005; Maxwell & Aggleton, 2016; Outhwaite & Ferri, 2017）早已警示，跨国地理流动与真正的跨文化开放态度之间并不存在必然因果关联。
+> - **混淆跨国流动与世界主义态度** 既有的教育精英研究（Kenway et al., 2017; Matthews & Sidhu, 2005; Maxwell & Aggleton, 2016; Outhwaite & Ferri, 2017）早已警示，跨国地理流动与真正的跨文化开放态度之间并不存在必然因果关联。
 
 > [!sub-claim] 2. 学校里的世界主义其实是一种排他的文化资本
 
@@ -165,7 +164,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤二　澳大利亚的 IB 项目主要服务本地富裕白人家庭，而非跨国移民
-> 在澳大利亚，把教育史硬生生切成民族国家和全球化两段会掩盖其一脉相承的排他逻辑。[[IB Diploma Programme|IBDP]] 接过了从殖民时期延续至今的精英传统，成了老牌私立学校集中资源、筛出尖子生的新工具。
+> 在澳大利亚，把教育史硬生生切成民族国家和全球化两段会掩盖其一脉相承的排他逻辑。[[IB Diploma Programme|IBDP]] 接过了从殖民时期延续至今的[[Curriculum Conservatism|课程保守主义]]传统，成了老牌私立学校集中资源、筛出尖子生的新工具。
 
 > [!sub-claim] 1. 从殖民时代到九十年代，澳大利亚精英学校一直靠法语等传统科目筛人
 
@@ -173,7 +172,7 @@ issuing_organization: ""
 > 澳大利亚几乎所有主导升学排名的英国模式私立学校均早于民族国家建立而存在。1820 年代起，人数有限的殖民地中产阶级在教育选择上即表现出双重执念：隔离本地的罪犯子女与原住民儿童（后者先遭全面排除，继而被隔离训练为仆役），并培养源自英国宗主国的礼仪规范（Campbell & Proctor, 2014）。课程仿照英格兰模式，涵盖道德、英语、算术与法语，承载以基督教与欧洲文化为标准的教化使命。至 20 世纪战前，各州建立起连接小学、中学与大学的完整公共与私立教育体系（Teese, 2000），其中积累的世界主义文化资本服务于本地及全国范围的社会区隔，而非跨国流动。
 
 > [!phase] 阶段二　1970 年代战后劳工移民与草根世界主义的民主挑战
-> 二战后制造业繁荣（由跨国公司主导）吸引了大量劳工移民（如最初视自身为客籍工人但最终定居的土耳其移民，Inglis & Manderson, 1991），多族裔工厂车间与近郊公立中学[[Emergence|涌现]]出真实的草根世界主义（Bertone et al., 1995）。面对爆满的课堂与令人疏离的应试课程，改革力量在 1970 年代对精英课程纯洁性发起正面冲击。
+> 二战后制造业繁荣（由跨国公司主导）吸引了大量劳工移民（如最初视自身为客籍工人但最终定居的土耳其移民，Inglis & Manderson, 1991），多族裔工厂车间与近郊公立中学涌现出真实的草根世界主义（Bertone et al., 1995）。面对爆满的课堂与令人[[Alienation|疏离]]的应试课程，改革力量在 1970 年代对精英课程纯洁性发起正面冲击。
 
 > [!phase] 阶段三　1990 年代保守课程等级复辟与法语的想象优雅
 > 在大学、私立学校及学术选拔性公立学校的强力抵制下（Teese, 2014），维多利亚州在 1990 年代重新确立了保守的课程等级。1996 年统计显示，社经地位最高、成绩最优的学生普遍选修法语、德语、专业数学、物理、古典研究与政治学；成绩最弱、社经最低的学生则集中于当代社会、环境研究与澳大利亚研究——后几门课程虽极具培育世界主义视野的潜力，却缺乏精英场所赋予的声望（Teese, 2000, p. 198）。法语在澳大利亚缺乏本地母语人口，恰恰因此成为纯粹依靠想象的优雅与区隔运作的保守科目典范（Bourdieu & Thompson, 1991）。2017 年维多利亚州公立学校最常教授的外语依次为中文、法语、日语和德语（Department of Education and Training, 2017），而私立学校首位仍为法语（其次为日语、中文、德语；Tuckfield, 2017, p. 87）。
@@ -200,7 +199,7 @@ issuing_organization: ""
 > | **IB 公立学校** | 2 | 364 | 11 | 37 | 16 | 10,411 |
 > | **全州整体** | 572（全州总计）* | 61,335*（全州总计；含 16 所 IBDP 校） | 9* | 25** | 25** | 13,322** |
 >
-> 注：2 所公立 IB 学校引入 IBDP 旨在改善生源与学校形象，属于周边私校林立环境下[[Mimesis|模仿]]成功市场竞争者的策略。* 为维多利亚州全州统计；** 为澳大利亚全国统计。
+> 注：2 所公立 IB 学校引入 IBDP 旨在改善生源与学校形象，属于周边私校林立环境下模仿成功市场竞争者的策略。* 为维多利亚州全州统计；** 为澳大利亚全国统计。
 
 > [!feature] 墨尔本 IBDP 学校的本地精英属性
 > - **殖民老牌私校主导** 绝大多数 IBDP 学校创立于殖民时期（除一所外均建于战后中学扩张之前），坐落于墨尔本富裕且社会同质化的街区，将 IBDP 作为巩固传统学术课程、强化校内拔尖分流的荣誉项目；该类学校最常教授的外语同样是法语。
@@ -240,7 +239,7 @@ issuing_organization: ""
 > 巴西全国至少存在 500 所双语学校及数十种特许经营课程包，并因高回报率频繁登上财经投资杂志版面：仅 2016 年一年，老牌机构 Sistema 增长 63%，面向 8 个月至 7 岁婴幼儿的特许品牌 Franchise Learning Fun 增长 20%（Dino, 2017）。对四所双国学校的先导田野表明，在校生几乎全部为以国内升学和就业为目标的巴西本地白人儿童。在巴西白人中产阶级高度种族封闭的背景下（Telles, 2006），学前班起价约每月 2,000 雷亚尔（约 530 美元，Brandalise, 2017）的学费超过 79% 巴西劳动者的月总收入及公立学校教师月薪（Zanlorenssi & Ferreira, 2018），构成了事实上的种族筛选墙。这类学校普遍在校园、广告乃至教职工制服上展示英、美、加国旗，标榜美国课程赋予学生的文化底蕴（Zanlorenssi & Ferreira, 2018）。
 
 > [!case] 归国非白人教授 João 逃离双语学校社会气泡的择校个案
-> 曾在纽约居住、后返里约热内卢担任大学教授的非白人父亲 João（有两个孩子），在访谈（2018 年 4 月 10 日）中明确担忧商业双语学校生源的种族与阶层[[Homophily|同质性]]以及陈腐传统主义氛围。尽管子女当时仍在双语学校就读，全家仍持续尝试考入生源背景多元且在拉丁语及法、西、英等外语教学上实力雄厚的学术选拔性公立名校 Pedro II 学院。
+> 曾在纽约居住、后返里约热内卢担任大学教授的非白人父亲 João（有两个孩子），在访谈（2018 年 4 月 10 日）中明确担忧商业双语学校生源的种族与阶层同质性以及陈腐传统主义氛围。尽管子女当时仍在双语学校就读，全家仍持续尝试考入生源背景多元且在拉丁语及法、西、英等外语教学上实力雄厚的学术选拔性公立名校 Pedro II 学院。
 
 > [!voice] 归国教授 João 谈为何拒绝双语学校社会气泡并选择公立 Pedro II 学院
 > 我们夫妻俩一直最想让孩子上 Pedro II。在这个问题上我们想法完全一致，因为我们最担心的就是孩子在一个“社会气泡”里长大。我们都知道，那些双语和[[International Schools|国际学校]]里全是中上阶层和精英家庭的孩子；而我们一直希望孩子明白，巴西是一个社会不平等和阶级裂痕很深的国家。我觉得那些学校把孩子和现实隔绝开了，这会带来我们一直想通过[[Extracurricular Activities|课外活动]]去弥补的后患……虽然孩子现在还在双语学校读书，但我们还会继续争取让他们考进 Pedro II。那里的学生出身和阶层要多元得多，而且教学质量过硬，还开设了拉丁语以及法语、西班牙语、英语这些别的学校没有的课程。
@@ -286,7 +285,7 @@ issuing_organization: ""
 
 ---
 
-> [!citation-card] 文化纯洁主义才是中产阶级教育区隔的实质议程
+> [!citation-card] [[Cultural Purism|文化纯洁主义]]才是中产阶级教育区隔的实质议程
 > 顺着布迪厄对中产阶级追求文化纯洁性[[Habitus|习性]]的分析往下看，这种品味与殖民史上种族清洗、排斥和灭绝的逻辑一脉相承。无论过去还是现在，中产阶级学校教育所奉行的区隔议程，用文化纯洁主义来概括远比世界主义更为贴切。
 >
 > *Building on Bourdieu's analysis of middle-class dispositions in terms of cultural purity, we can make connections to colonial histories of racial purification, exclusion and extermination. Cultural purism, rather than cosmopolitanism, best describes the agenda of distinction in middle-class schooling, then, as now.*

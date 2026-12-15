@@ -3000,6 +3000,17 @@
     ]
   },
   {
+    "title": "Vernacular Cosmopolitanism",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Vernacular Cosmopolitanism.md",
+    "aliases": [
+      "草根世界主义",
+      "亚属世界主义",
+      "Subaltern Cosmopolitanism",
+      "本土世界主义"
+    ]
+  },
+  {
     "title": "Verschulung",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Verschulung.md",
@@ -4052,6 +4063,15 @@
     "aliases": [
       "课程连接",
       "学科间课程连接"
+    ]
+  },
+  {
+    "title": "Curriculum Conservatism",
+    "type": "concept",
+    "path": "wiki/concepts/curriculum/Curriculum Conservatism.md",
+    "aliases": [
+      "课程保守主义",
+      "保守课程等级"
     ]
   },
   {
@@ -22692,6 +22712,15 @@
       "文化错配",
       "文化规范错配",
       "规范错配"
+    ]
+  },
+  {
+    "title": "Cultural Purism",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Cultural Purism.md",
+    "aliases": [
+      "文化纯洁主义",
+      "文化纯粹主义"
     ]
   },
   {

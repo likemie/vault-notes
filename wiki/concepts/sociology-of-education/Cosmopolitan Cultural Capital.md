@@ -7,7 +7,7 @@ aliases:
 summary: "以对宗主国文化与高声望语言的排他性占有为核心的文化资本形式，表面呈现为跨文化开放素养，实则依托文化纯洁性边界在本地教育与劳动力市场中维系中上阶层的社会与种族区隔。"
 type: concept
 domain: "sociology-of-education"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Symbolic Capital]]"
   - "[[International Baccalaureate]]"
+  - "[[Vernacular Cosmopolitanism]]"
   - "[[Alienation]]"
   - "[[IB Diploma Programme]]"
   - "[[Champ]]"
@@ -55,7 +56,7 @@ updated: 2026-12-15
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 一种以跨国符号、宗主国语言（如法语、英语）与精英课程体系为载体的排他性文化资产。
 > - **用途** 解释为何缺乏跨国流动史或无意移居海外的本地中产家庭，依然热衷投资[[International Baccalaureate|国际文凭]]或双语私立学校。
-> - **边界** 区别于劳工阶级、原住民或跨国劳工在日常工业与社区交往中形成的草根世界主义（vernacular cosmopolitanism），前者服务于社会排斥，后者服务于日常跨文化互认。
+> - **边界** 区别于劳工阶级、原住民或跨国劳工在日常工业与社区交往中形成的[[Vernacular Cosmopolitanism|草根世界主义]]（vernacular cosmopolitanism），前者服务于社会排斥，后者服务于日常跨文化互认。
 
 > [!citation-card|notitle] 世界主义文化资本的纯洁性与后殖民向度
 > 世界主义文化资本可以被理解为对“普遍化”文化实践与回路的高度选择性珍视，这种取向展现出[[Pierre Bourdieu|布迪厄]]（Bourdieu, 1984）在欧洲精英文化生产与消费中所识别的对纯洁性的关切，并被小心保护以免受文化“杂质”的“污染”。用后殖民术语重塑，世界主义文化资本关乎向宗主国的靠拢与认同，同时与地理上近在咫尺但在文化上被视作“受污染”的亚属文化实践、人群及场所保持[[Alienation|疏离]]关系。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
