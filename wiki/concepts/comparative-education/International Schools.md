@@ -298,3 +298,4 @@ updated: 2026-12-15
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 梳理国际学校自 1866 年以来的国际主义渊源，并以意识形态型—市场型连续谱及具国际心灵的学校刻画其全球化转型。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 提出 GEMIS 与双部门模型，剖析去 IB 化分层、中产需求及私募主权供给驱动（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校中的[[Third Culture Kids|第三文化孩子]]个案，揭示校园主导文化与后殖民分层引发的[[Cultural Dissonance|文化失调]]。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 剖析巴西高收费商业双语及双国私立学校如何以英美文化符号与学费门槛维系白人中产的种族封闭，迫使跨国归国非白人家庭转向公立名校。

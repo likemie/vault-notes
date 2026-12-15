@@ -10,9 +10,9 @@ title: "Argument_Bunnell_2019_Emerald_Ch05"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch05"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch05"
 argument_kind: "book-chapter"
-argument_related_count: 67
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 70
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 book_title: "International Schooling and Education in the ‘New Era’: Emerging Issues"
 publication_place: "Bingley"
@@ -79,6 +79,7 @@ related_instruments: []
 related_persons:
   - "[[Pierre Bourdieu]]"
   - "[[Tristan Bunnell]]"
+  - "[[Émile Durkheim]]"
   - "[[Peter Turchin]]"
   - "[[Randall Collins]]"
   - "[[Erving Goffman]]"
@@ -86,6 +87,7 @@ related_persons:
   - "[[Max Weber]]"
   - "[[Hannah Arendt]]"
   - "[[Basil Bernstein]]"
+  - "[[Marcel Mauss]]"
   - "[[George Herbert Mead]]"
   - "[[Anthony Giddens]]"
 related_facts:
@@ -94,6 +96,7 @@ related_facts:
   - "[[Dulwich College International]]"
   - "[[ASEAN]]"
   - "[[PISA]]"
+  - "[[International Schools Review]]"
   - "[[GEMS Education]]"
   - "[[Nord Anglia Education]]"
   - "[[International Schools Partnership]]"
@@ -167,7 +170,7 @@ updated: 2026-12-15
 > [!sub-claim] 1. 传统[[International Schools|国际学校]]标签失效，市场已分化出以逐利技能为导向的新型学校
 
 > [!warrant] [[Paradigm|范式]]锁定与 GEMIS 内部的双重分化（pp. 114–115）
-> 2014 年以来，[[Post-ideal Mode|后理想主义模式]]已牢固确立为[[Champ|场域]]运作范式：商业化进程不可逆转，市场重心牢牢锚定服务本土消费者，地理格局则嵌入英语驱动的全球化与[[Neoliberalism|新自由主义]]交汇的海湾、印度、[[ASEAN|东盟]]加中国增长带（Gulf, India, ASEAN plus China, GIAC）（类似一场具有潜在脆弱性的淘金热，Machin, 2017），因此数据预测谨慎地止步于 2027 年。由于现有观察透镜已然过时且在实践中失效，引入 GEMIS 一词旨在与持续增长的非英语媒介全球化学校（Globalised Non-[[English as a Medium of Instruction|English Medium of Instruction]] Schools, GNEMIS）及国际化本国学校划清界限；而在 GEMIS 内部，已清晰分化出两大群体：一类是以教授[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）连续课程并培养[[International-mindedness|国际情怀]]为制度性首要任务的合法国际学校（Bunnell et al., 2017），另一类则是以输送全球资本所需技能与胜任力、服务新兴[[Global Middle Class|全球中产阶级]]（Global Middle Class, GMC）为主业，且集中于东盟教育枢纽与二线城市的全球化学校（2018 年[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）转向[[Global Competence|全球胜任力]]测试预计将进一步刺激这一替代模式）。
+> 2014 年以来，[[Post-ideal Mode|后理想主义模式]]已牢固确立为[[Champ|场域]]运作范式：商业化进程不可逆转，市场重心牢牢锚定服务本土消费者，地理格局则嵌入英语驱动的全球化与[[Neoliberalism|新自由主义]]交汇的海湾、印度、[[ASEAN|东盟]]加中国增长带（Gulf, India, ASEAN plus China, GIAC）（类似一场具有潜在脆弱性的淘金热，Machin, 2017），因此数据预测谨慎地止步于 2027 年。由于现有观察透镜已然过时且在实践中失效，引入 GEMIS 一词旨在与持续增长的[[Globalised Non-English Medium of Instruction Schools|非英语媒介全球化学校]]（Globalised Non-[[English as a Medium of Instruction|English Medium of Instruction]] Schools, GNEMIS）及[[Internationalised National Schools|国际化本国学校]]划清界限；而在 GEMIS 内部，已清晰分化出两大群体：一类是以教授[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）连续课程并培养[[International-mindedness|国际情怀]]为制度性首要任务的合法国际学校（Bunnell et al., 2017），另一类则是以输送全球资本所需技能与胜任力、服务新兴[[Global Middle Class|全球中产阶级]]（Global Middle Class, GMC）为主业，且集中于东盟教育枢纽与二线城市的全球化学校（2018 年[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）转向[[Global Competence|全球胜任力]]测试预计将进一步刺激这一替代模式）。
 
 > [!sub-claim] 2. 供需两端同步发力推动十年翻倍预期，但旧时代假定已全面破产
 

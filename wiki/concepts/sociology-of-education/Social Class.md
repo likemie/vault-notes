@@ -44,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -147,3 +147,4 @@ updated: 2026-12-14
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 整合 Katznelson 四层阶级架构、Sklair 跨国资本家阶级与 Reay 心理经济视角，分析国际学校与 IB 课程作为跨国自在阶级再生产通道的机制（pp. 353–354）。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 比较澳大利亚与巴西的中产阶级教育策略，揭示本地非流动白人中产阶级如何借国际与双语课程维系社会及种族区隔。

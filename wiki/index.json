@@ -1469,6 +1469,16 @@
     ]
   },
   {
+    "title": "Globalised Non-English Medium of Instruction Schools",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Globalised Non-English Medium of Instruction Schools.md",
+    "aliases": [
+      "GNEMIS",
+      "全球化非英语授课学校",
+      "非英语媒介全球化学校"
+    ]
+  },
+  {
     "title": "Globalism",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Globalism.md",
@@ -1728,6 +1738,17 @@
       "international mindedness",
       "具国际心灵的学校",
       "Internationally-Minded Schools"
+    ]
+  },
+  {
+    "title": "Internationalised National Schools",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Internationalised National Schools.md",
+    "aliases": [
+      "Internationalised Schooling and National Education",
+      "ISNE",
+      "国际化本国学校",
+      "本国公立教育国际化"
     ]
   },
   {
