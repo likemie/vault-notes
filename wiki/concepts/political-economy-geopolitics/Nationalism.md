@@ -100,7 +100,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -271,3 +271,4 @@ updated: 2026-12-14
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Anderson_2016_Verso|Anderson (2016)]] — 系统阐释民族起源与扩散，涵盖印刷资本主义与官方同化，并在第7章、第8章（[[Argument_Anderson_2016_Verso_Ch08]]）、第9章（[[Argument_Anderson_2016_Verso_Ch09]]）与第11章（[[Argument_Anderson_2016_Verso_Ch11]]）解构双重朝圣、种族主义本质分野、社会主义密室战争以及记忆与遗忘的自传叙事手术。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 分析全球化下民族主义如何通过美加日新等国国际教育政策及非国家机构渗透获得强化。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 以英国脱欧及“无乡之民”政治演讲为例，揭示民粹民族主义话语对全球公民与国际情怀理念的冲击（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 72–74]]）。

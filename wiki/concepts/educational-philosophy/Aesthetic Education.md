@@ -49,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -140,7 +140,7 @@ updated: 2026-12-07
 > - **1750–1758 — 完人理想先声** 鲍姆加登与迈尔提出兼顾感性与理性的审美完人（*felix aestheticus*），为美育提供早期人格理想。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 8–9, 13)]]
 > - **1755–1761 — 心理美育体系成形** 门德尔松在《论感觉的书信》与《狂想曲》中论证审美愉悦提升人的完善程度，将艺术明确确立为审美教育工具。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14, 19–20)]]
 > - **1790 — 康德的先验衔接** 康德在《判断力批判》中以审美社会可传达性与“美作为道德善的象征”论证美育作为从感官向习惯性道德兴趣过渡的准备阶段。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 36–41)]]
-> - **1796 — [[Friedrich Hölderlin|荷尔德林]]的哲学化推进** [[Friedrich Hölderlin|荷尔德林]]（Friedrich Hölderlin）在致尼特哈默信（1796 年 2 月 24 日）中筹划《人类审美教育新书简》，率先把美确立为通向概念无法认知的绝对者（*Seyn*）之御道（*via regia*），并将这一构想直接传递给谢林与[[Georg Wilhelm Friedrich Hegel|黑格尔]]。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 69–70)]]
+> - **1796 — [[Friedrich Hölderlin|荷尔德林]]的哲学化推进** [[Friedrich Hölderlin|荷尔德林]]（Friedrich Hölderlin）在致尼特哈默信（1796 年 2 月 24 日）中筹划《人类审美教育新书简》，率先把美确立为通向先于主客分化的绝对者“存在”（*Seyn*）之康庄大道（*via regia*），并将这一构想直接传递给同窗谢林与[[Georg Wilhelm Friedrich Hegel|黑格尔]]。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 69–70)]]
 > - **18 世纪末 — 德国古典主义美育** 门德尔松的人性完善美育观与康德的鉴赏交往论被席勒《审美教育书简》（1795）系统发展为融合人类学冲动论与历史进路的政治解放方案，并在歌德《威廉·迈斯特的学习时代》中得到文学呼应；但席勒在书简第 27 封信中又将“审美国家”收窄为少数精英沙龙圈层。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14, 19)]]; [[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 37)]]; [[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 45–54, 59–60)]]
 > - **20 世纪 — 新马克思主义对席勒美育关切的平行继承** 恩斯特·布洛赫、[[Georg Lukács|卢卡奇]]与[[Herbert Marcuse|马尔库塞]]等新马克思主义美学家虽主张艺术与政治革命并重（而非席勒式以美育替代革命），但仍重拾《审美教育书简》开启的双重关切：抵御艺术沦为政治宣传工具，并追问艺术如何克服异化、推动自由共同体的实现。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]
 
@@ -166,7 +166,7 @@ updated: 2026-12-07
 > | [[Moses Mendelssohn]] | 人物 | 将完美美学转向人性完善与审美教育，衔接莱布尼茨理性主义与德国古典主义。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 14, 19–20)]] |
 > | [[Immanuel Kant]] | 人物 | 在《判断力批判》中为审美教育提供社会交往与习惯性道德准备的先验框架。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 36–41)]] |
 > | [[Friedrich Schiller]] | 人物 | 撰著《审美教育书简》，将美育确立为克服现代性异化与暴力革命的政治迂回方案。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 44, 46–50)]] |
-> | [[Friedrich Hölderlin]] | 人物 | 1796 年筹划《人类审美教育新书简》，把美确立为通向绝对者的御道并传递给谢林与黑格尔。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 64, 69–70)]] |
+> | [[Friedrich Hölderlin]] | 人物 | 1796 年筹划《人类审美教育新书简》，把美确立为通向绝对者的康庄大道并传递给谢林与黑格尔。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 64, 69–70)]] |
 
 ---
 

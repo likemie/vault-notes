@@ -45,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -97,7 +97,7 @@ updated: 2026-12-07
 > **技艺与灵感的双向融合** 谢林（[[Friedrich Wilhelm Joseph Schelling]]）在《先验唯心论体系》（1800）中把艺术创作系于天才，同时赋予技艺修习与传统模仿以基础地位。
 
 > [!claim] Hammermeister, K.
-> **意识与无意识的客观化及等级翻转** 在谢林看来，天才使超越个人控制的无意识力量（诗意或“恩典”）加入艺术家有意识的构想与技艺（*Kunst* / *techne*）之中，赋予作品无限可阐释性；谢林强调单纯灵感离开技术与古代大师范例便一事无成，并翻转康德《判断力批判》第 46 节“自然借天才给艺术立法”的层级，论证自然美只是偶然出现，完美艺术才是评判自然美的原则与规范。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 71–73, 78)]]
+> **意识与无意识的客观化及等级翻转** 在谢林看来，天才使超越个人掌控的无意识力量（“诗意” *Poesie*，作为某种“恩典”的折射）汇入艺术家有意识的构想与“技艺”（*Kunst*，取古希腊语 *τέχνη* 之义）之中；二者既保持完整又同时被扬弃（*aufgehoben*），赋予作品[[Infinite Interpretability of Art|无限可阐释性]]与温克尔曼式的“静谧与宁静伟大”。比起浪漫派诗人的唯灵感信条，谢林更倾心于歌德的古典主义，强调离开技术功底与古代大师范例，单凭灵感便一事无成，而扎实技艺即便未臻伟大艺术之境仍能成就可观之作；由此他翻转了康德《判断力批判》第 46 节“自然借天才给艺术立法”的层级，论证自然美纯属偶然，唯独完满艺术才是评判自然之美的原则与尺度。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 71–73, 78)]]
 
 ---
 
@@ -141,6 +141,7 @@ updated: 2026-12-07
 > | [[Judgment of Taste]] | 概念 | 鉴赏判断规范审美接受与品评，天才则规范美的艺术生产。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 35–36)]] |
 > | [[Aesthetic Autonomy]] | 概念 | 天才超越外在规则规训，体现艺术在生产层面的自足性。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 35–36)]] |
 > | [[Philosophical Poetics]] | 概念 | 狂飙突进运动以天才诗学打破 18 世纪规则诗学的桎梏。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 7, 12)]] |
+> | [[Infinite Interpretability of Art]] | 概念 | 谢林美学中由天才融合意识技艺与无意识恩典所造就的作品意义开放性。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 71–72)]] |
 > | [[Alexander Gottlieb Baumgarten]] | 人物 | 确立包含修辞学三阶段的规则诗学，构成天才诗学反拨的历史语境。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 7, 12)]] |
 > | [[Immanuel Kant]] | 人物 | 在《判断力批判》第 46 节提出“自然借天才给艺术立法”。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 35–36)]] |
 > | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 以天才融合意识技艺与无意识恩典，逆转康德的自然美优先论。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 71–73)]] |

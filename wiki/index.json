@@ -1324,6 +1324,14 @@
     ]
   },
   {
+    "title": "Global Engagement",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Global Engagement.md",
+    "aliases": [
+      "全球参与"
+    ]
+  },
+  {
     "title": "Global Evidence-Based Educational Governance",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Global Evidence-Based Educational Governance.md",
@@ -1573,6 +1581,14 @@
       "跨文化教育学",
       "Interkulturelle Pädagogik",
       "Intercultural Pedagogy"
+    ]
+  },
+  {
+    "title": "Intercultural Understanding",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Intercultural Understanding.md",
+    "aliases": [
+      "跨文化理解"
     ]
   },
   {
@@ -3215,6 +3231,17 @@
     ]
   },
   {
+    "title": "Global Competence",
+    "type": "concept",
+    "path": "wiki/concepts/competency-and-assessment/Global Competence.md",
+    "aliases": [
+      "全球胜任力",
+      "全球和文化素养",
+      "全球素养",
+      "global and cultural competencies"
+    ]
+  },
+  {
     "title": "Higher-Order Thinking Skills",
     "type": "concept",
     "path": "wiki/concepts/competency-and-assessment/Higher-Order Thinking Skills.md",
@@ -4214,6 +4241,17 @@
     "path": "wiki/concepts/curriculum/Moral Judgement Programs.md",
     "aliases": [
       "道德判断项目"
+    ]
+  },
+  {
+    "title": "Multilingualism",
+    "type": "concept",
+    "path": "wiki/concepts/curriculum/Multilingualism.md",
+    "aliases": [
+      "多元语言",
+      "多语言能力",
+      "多语主义",
+      "多语言学习"
     ]
   },
   {
@@ -11934,6 +11972,18 @@
     "aliases": [
       "冷战大学",
       "冷战大学体制"
+    ]
+  },
+  {
+    "title": "College Retention",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/College Retention.md",
+    "aliases": [
+      "大学保留率",
+      "高等教育保留率",
+      "高校保留率",
+      "保留率",
+      "student retention"
     ]
   },
   {
@@ -23826,6 +23876,17 @@
       "期望效应",
       "皮格马利翁效应",
       "Pygmalion effect"
+    ]
+  },
+  {
+    "title": "Teacher Identity",
+    "type": "concept",
+    "path": "wiki/concepts/teacher-education/Teacher Identity.md",
+    "aliases": [
+      "教师身份认同",
+      "教师专业身份认同",
+      "教师认同",
+      "teacher professional identity"
     ]
   },
   {
@@ -56560,6 +56621,17 @@
       "NCEE",
       "IES NCEE",
       "National Center for Education Evaluation"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "National Center for Education Statistics",
+    "type": "fact",
+    "path": "wiki/facts/us/National Center for Education Statistics.md",
+    "aliases": [
+      "美国国家教育统计中心",
+      "美国教育统计中心",
+      "NCES"
     ],
     "subtype": "organization"
   },

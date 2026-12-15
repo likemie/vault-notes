@@ -808,7 +808,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/concepts/curriculum/Multilingualism.md"
       ],
       "title": "Introducing the IB Diploma Programme"
     },
@@ -10884,7 +10885,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/concepts/comparative-education/Intercultural Understanding.md"
       ],
       "title": "International Baccalaureate Implementation Study: Examination of District-wide Implementation in the US"
     },
@@ -11183,7 +11185,7 @@
         "wiki/concepts/educational-philosophy/Romantic Irony.md",
         "wiki/persons/germany/Friedrich Schlegel.md"
       ],
-      "title": ""
+      "title": "Die Theorie der romantischen Ironie"
     },
     "Behrman, 2015": {
       "datasets": [
@@ -11193,6 +11195,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Aligning learning incentives of students and teachers  Results from a social experiment in Mexican high schools"
+    },
+    "Beijaard et al., 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/teacher-education/Teacher Identity.md"
+      ],
+      "title": ""
     },
     "Beime et al., 2021": {
       "doi": "10.1002/berj.3697",
@@ -14671,6 +14681,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "A Comparison Study on the Effects of the Standardized and a Teacher Modified Dialogic Reading Programs on Early Literacy Outcomes of Preschool Children from Low Income Communities"
+    },
+    "Boix Mansilla & Jackson, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/competency-and-assessment/Global Competence.md"
+      ],
+      "title": ""
     },
     "Bok, 2006": {
       "doi": "",
@@ -18437,7 +18455,7 @@
         "wiki/concepts/educational-philosophy/Romantic Irony.md",
         "wiki/persons/germany/Friedrich Schlegel.md"
       ],
-      "title": ""
+      "title": "Zur dialektischen Bedeutung romantischer Ironie"
     },
     "Buch & Wetzel, 2001": {
       "doi": "",
@@ -18722,6 +18740,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/concepts/teacher-education/Teacher Identity.md",
         "wiki/persons/uk/Tristan Bunnell.md"
       ],
       "title": "The Institutionalisation of Schools and the Implications for Identity of Experienced Teachers: The Case of International Baccalaureate World Schools"
@@ -18749,6 +18768,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/concepts/comparative-education/Intercultural Understanding.md",
         "wiki/concepts/political-economy-geopolitics/Culture War.md"
       ],
       "title": "The International Baccalaureate in the United States and the emerging ‘culture war’"
@@ -18825,7 +18845,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/educational-leadership-administration/School Leadership.md"
       ],
       "title": "Social media comment on leaders in international schools: The causes of negative comments and the implications for leadership practices"
     },
@@ -20597,6 +20618,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/comparative-education/International-mindedness.md",
         "wiki/concepts/higher-education/Global Citizenship.md"
       ],
       "title": "Producing citizens of the world – Or of nowhere? Prospects for international schools and international education in a post-Brexit polity"
@@ -52260,7 +52282,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/concepts/higher-education/College Retention.md"
       ],
       "title": "Postsecondary Educational Attainment of IB Diploma Programme Candidates from US High Schools"
     },
@@ -52715,7 +52738,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/educational-leadership-administration/School Leadership.md"
       ],
       "title": "Dissonance between the ‘international’ and the conservative ‘national’: Challenges facing school leaders in international schools in Saudi Arabia"
     },
@@ -61200,7 +61224,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/concepts/comparative-education/Intercultural Understanding.md"
       ],
       "title": "What Is an IB Education?"
     },
@@ -67599,7 +67624,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/concepts/educational-leadership-administration/School Leadership.md"
       ],
       "title": "International schools as emotional arenas: Facing the leadership challenges in a German context"
     },
@@ -83821,7 +83847,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/concepts/comparative-education/Global Engagement.md"
       ],
       "title": "Going Global, for Rich and Poor"
     },
@@ -91237,7 +91264,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/concepts/higher-education/College Retention.md"
       ],
       "title": "Retention Rates First-Time College Freshmen Returning Their Second Year"
     },
@@ -110494,6 +110522,14 @@
       ],
       "title": ""
     },
+    "Sachs, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/teacher-education/Teacher Identity.md"
+      ],
+      "title": ""
+    },
     "Sackett et al., 1996": {
       "doi": "",
       "isbn": "",
@@ -117732,6 +117768,7 @@
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
+        "wiki/concepts/comparative-education/Intercultural Understanding.md",
         "wiki/concepts/comparative-education/Planetary Education.md"
       ],
       "title": "21st Century International Mindedness: An Exploratory Study of Its Conceptualisation and Assessment"
@@ -119334,7 +119371,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
+        "wiki/concepts/higher-education/College Retention.md"
       ],
       "title": "Digest of Education Statistics 2014"
     },
@@ -125227,6 +125265,7 @@
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
         "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md",
         "wiki/concepts/comparative-education/Cultural Essentialism.md",
+        "wiki/concepts/comparative-education/Global Engagement.md",
         "wiki/concepts/comparative-education/Multiculturalism.md",
         "wiki/concepts/political-economy-geopolitics/Intellectual Colonization.md",
         "wiki/persons/us/Howard Gardner.md",
@@ -127351,6 +127390,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Focusing Professional Development for Science Teachers on Student Learning"
+    },
+    "Tinto, 1975": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/College Retention.md"
+      ],
+      "title": ""
     },
     "Tinto, 1993": {
       "doi": "",

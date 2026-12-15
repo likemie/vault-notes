@@ -133,7 +133,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 1971 年至 2020 年底 IB 项目，重点为国际文凭大学预科项目（[[IB Diploma Programme|International Baccalaureate Diploma Programme]]，IBDP）在美国公立学校体系中的政策成因、追踪成效与社会争议。
 > - **张力** 跨国精英课程与大众公立教育之间的生源转型、联邦质量与竞争力诉求与地方保守主义文化抵制之间的冲突、低收入群体受教育机会扩大与阶层内部学业差距延续之间的并存。
-> - **贡献** 将美国 IB 公立化系统归因于四条联邦教育政策主线，整合威斯康辛大学、美国教育统计中心（National Center for Education Statistics，NCES）与斯坦福研究基金会（Stanford Research Institute，SRI Education）的纵向数据检验其质量与公平效应，并为中国国际教育政策提供开放本土化的比较参照。
+> - **贡献** 将美国 IB 公立化系统归因于四条联邦教育政策主线，整合威斯康辛大学、[[National Center for Education Statistics|美国教育统计中心]]（National Center for Education Statistics，NCES）与斯坦福研究基金会（Stanford Research Institute，SRI Education）的纵向数据检验其质量与公平效应，并为中国国际教育政策提供开放本土化的比较参照。
 
 > [!contrast-table] 中美两国 IB 发展格局与政策取向对照（截至 2020 年底）
 > | 比较维度 | 中国情境 | 美国情境 |
@@ -233,7 +233,7 @@ issuing_organization: ""
 > - 1988 年与 1998 年 随着全球经济一体化加速，《为全球胜任力而教》与《为全球胜任力而教：美国未来的通行证》等报告出台，强调培养创新能力、批判性思维与处理国际事务的能力。
 > - 2001 年后 9·11 事件促使美国社会认识到须让每个学生理解不同国家与文化群体的想法，并与不同语言、习俗及政治社会价值观者有效合作，推动加强国家国际教育战略（Hunter, 2003）。
 > - 2012 年 11 月 [[United States Department of Education|美国联邦教育部]]颁布《[[U.S. Department of Education International Strategy|美国教育部国际战略]] 2012–2016》，确立加强美国教育发展与提高美国教育世界排名两大目标；时任教育部长邓肯（Duncan）强调，美国欲在世界经济领域保持领先，必须推进[[International Education|国际教育]]改革，借鉴他国优质课程评价经验以培养国际化人才（马毅飞和谭可, 2015, pp. 62–66；U.S. Department of Education, 2014）。
-> - 2018 年 联邦教育部修订《国际教育战略》，将目标进一步强化为提升美国教育与推进美国教育的国际优先地位，提出提升所有美国学生的全球和文化素养（global and cultural competencies），包含多语言掌握、批判性思维、[[Creativity|创造力]]、沟通与合作、[[Social-Emotional Learning|社会情感能力]]、区域知识和[[Language Skills|语言能力]]，以及理解欣赏[[Multiculturalism|多元文化]]宗教观点并从多角度专业化解决问题的能力（U.S. Department of Education, 2018）。
+> - 2018 年 联邦教育部修订《国际教育战略》，将目标进一步强化为提升美国教育与推进美国教育的国际优先地位，提出提升所有美国学生的[[Global Competence|全球和文化素养]]（global and cultural competencies），包含多语言掌握、批判性思维、[[Creativity|创造力]]、沟通与合作、[[Social-Emotional Learning|社会情感能力]]、区域知识和[[Language Skills|语言能力]]，以及理解欣赏[[Multiculturalism|多元文化]]宗教观点并从多角度专业化解决问题的能力（U.S. Department of Education, 2018）。
 
 > [!warrant]- 国际教育战略与 IB 为何形成双向催化
 > IB 为美国落实国际教育战略提供了三项关键支撑：一是 IB 以[[International Understanding|促进国际理解]]和国际情怀为核心理念，弥补了美国传统教育的短板；二是 IB 培养的[[Ideal Learner|理想学习者]]与 2018 年新版战略的全球和文化素养高度重叠，其课程设计与教学方法提供了现成可行路径；三是美国借助 IB 这一标志性品牌重新定义国际教育并影响国际教育话语。与此同时，美国的大力推广也使 IB 在某种程度上呈现美国化特征，具体表现为 IB 在全球分布不均衡、英语在出版物、课程与考试语言中占绝对主导地位，以及超过 30% 的 IB 教师培训和研讨会在美国举行。
@@ -271,7 +271,7 @@ issuing_organization: ""
 > 资料来源：Cataldi and KewalRamani (2009)。
 
 > [!evidence-grid] 大学保留率、毕业率与名校录取表现
-> - **大学保留率** IBDP 毕业生第一年保留率（大一升大二）达 98%，两年保留率（大一升大三）在取得文凭学生中为 96%、未取得文凭学生中为 95%，几乎不受是否获颁文凭影响，远高于 2010 年全美 77% 的两年保留率（NCHEMS, 2010）。
+> - **[[College Retention|大学保留率]]** IBDP 毕业生第一年保留率（大一升大二）达 98%，两年保留率（大一升大三）在取得文凭学生中为 96%、未取得文凭学生中为 95%，几乎不受是否获颁文凭影响，远高于 2010 年全美 77% 的两年保留率（NCHEMS, 2010）。
 > - **四年与六年毕业率** 所有入学 IBDP 毕业生 4 年毕业率为 79%、6 年毕业率为 83%；私立院校（4 年 84%、6 年 86%）仅略高于公立院校（4 年 76%、6 年 81%）；取得文凭者（4 年 84%、6 年 87%）明显高于未取得文凭者（4 年 66%、6 年 72%），而两类群体的 6 年毕业率均大幅超过 2009 年全美 56% 的平均水平。
 > - **名校录取认可度** 录取 IBDP 毕业生人数最多的 25 所四年制大学中有 19 所位列全美排名前 100，包含宾夕法尼亚大学与康奈尔大学两所常春藤院校，显示高质量高校对 IB 学术标准的认可。
 
@@ -348,11 +348,11 @@ issuing_organization: ""
 > [!sub-claim] 1. 国际情怀补上了美国本土课程缺少外语和全球议题的短板
 
 > [!dimension] IB 国际情怀在公立学校落地的三个方面
-> - **多元语言**
+> - **[[Multilingualism|多元语言]]**
 >   外语学习在美国传统中学常受忽视，本土州立[[Common Core State Standards|共同核心标准]]（Common Core State Standards，CCSS）也未要求学生掌握任何外语。IB 要求学生除英语外必须至少掌握一门其他语言并提供多种语种选择，迫使开设 IB 的美国公立学校配套建设外语课程，促进美国学生对其他语言与文化的理解（Abrioux & Rutherford, 2013, p. 54）。
-> - **跨文化理解**
+> - **[[Intercultural Understanding|跨文化理解]]**
 >   要求学生批判性欣赏与反思人类共性、差异与多元联系，学习结果指向包容尊重、共情接纳、反思性包容与有原则的行动（International Baccalaureate, 2013, p. 27；Singh & Qi, 2013, pp. 16–22）。IB 建议学校采取三项策略：减少教室、学校和社区中的偏见与歧视，并将这一行动推及社会、国家与世界；在课程中强调文化的多面性并在不同情境中体验反思；引导学生反思视角差异并理解自身的文化身份。这一立场契合美国多元种族文化主流话语，既体现在全球史视野（突破传统仅讲授欧美史的局限）与校园定期多元文化活动中，也经实证证实能增强学生走出熟悉文化圈与接纳新事物的意愿（Beckwitt et al., 2015, pp. 62–63）。
-> - **全球参与**
+> - **[[Global Engagement|全球参与]]**
 >   作为国际情怀的核心，指向探索并参与环境、气候、发展、冲突、权利、合作与治理等跨国议题，贯穿各学段：小学项目（[[IB Primary Years Programme|Primary Years Programme]]，PYP）从全球与地方视角探讨个人与国家、文明的关联及资源分享权责；MYP 引导青少年关注平等、正义与责任议题及负责任行动；IBDP 几乎每科均嵌入全球议题，如生物探讨全球流行病与食品安全，政治从地方与全球视角分析权力、平等、自由与民主。部分公立学校教师因此将 IB 视为 CCSS 的升级版，借跨学科与[[Constructivist Paradigm|建构主义]]学习培养应对复杂情境的通用学科素养（Mathews & Mathew, 2012, pp. 44–51）。
 
 > [!sub-claim] 2. 认证仪式和全球学校网络把美国公立校接进了跨国升学通道
@@ -366,7 +366,7 @@ issuing_organization: ""
 > [!feature] IB 怎样带动美国教师专业成长
 > - **探究取向与多样化课堂策略** IB 教师常用[[Differentiated Instruction|差异化教学]]、[[Scaffolding|脚手架]]、体验式学习、基于探究的教学、[[Cooperative Learning|合作学习]]、以学生为中心的教学及[[Constructivist Instruction|建构主义教学法]]；与美国传统中学教师相比，IB 教师[[Classroom Management|课堂管理]]更有效多样，更注重[[Individualised Instruction|个性化教学]]、有效沟通、学生指导与高阶思维培养（Culross & Tarver, 2011, pp. 231–243）。
 > - **多元课堂评估与支持性[[Student-Teacher Relationship|师生关系]]** 课堂评估环节采用小组讨论、学生主导演示、大声朗读、课堂演讲以及动手设计和制作作品等多元方式；同时，IB 教师在课堂中表现出更多关怀、鼓励与尊重，更易与学生建立支持性关系（Hutchings, 2010, pp. 7–10）。
-> - **制度化力量重塑教育者身份** 沉浸在 IB 的工作方式中会改变教师理解与解释教育现象及教学法的方式，各类制度化力量实质性塑造出独特的教育信念、价值观与 IB 教育者身份认同（Bunnell et al., 2019, pp. 241–260）。
+> - **制度化力量重塑教育者身份** 沉浸在 IB 的工作方式中会改变教师理解与解释教育现象及教学法的方式，各类制度化力量实质性塑造出独特的教育信念、价值观与 IB [[Teacher Identity|教育者身份认同]]（Bunnell et al., 2019, pp. 241–260）。
 > - **课程自主权激发教学创造力** IB 给予教师充分的自主空间，要求在课程与[[Instructional Design|教学设计]]中融入全球意识、批判性思维与[[Inquiry-Based Learning|探究学习]]，促使教师发挥高度教学创造力；当教师充当学习促进者时，学生更加活跃，师生共同成为学习的共同创造者（Turner, 2013, pp. 23–40；Pendergast et al., 2014, pp. 16–25）。
 
 ---

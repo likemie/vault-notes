@@ -88,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-18
-updated: 2026-12-07
+updated: 2026-12-15
 ---
 
 ---
@@ -242,3 +242,4 @@ updated: 2026-12-07
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 结合新制度主义阐释主权国家为了获取合法性主动采纳全球标准化教育测验并诱发制度脱耦的机制。（p. 419）
 > - [[Argument_Murray_Moxon-Browne_2013_JCMS|Murray and Moxon-Browne (2013)]] — 将模仿型同构拓展至跨区域治理，剖析东盟对欧盟常驻代表机构的拟态借用及形式采纳与实质运作脱节机制（pp. 522–534）。
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 借鉴制度同构假定高校专业支持人员的跨校职业网络、申报培训与校内预审守门可能推动学术知识生产趋同并维系大学合法性（pp. 1055–1056）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出 IB 三年授权、实地考察与培训构成规制支柱，赋予少数国际学校与教师同形身份认同以抵御合法性质疑（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 58–59]]）。

@@ -102,7 +102,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-05-02
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 > [!def] School Leadership
@@ -361,3 +361,4 @@ updated: 2026-12-14
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, p. 18)]] — 呈现英格兰学校领导结合哈蒂研究与 [[Education Endowment Foundation|EEF]] 工具包打破家长对一对一专属助教预期并重组学科专职助教的治理个案。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出教育领域缺乏将商业产品对应至实证的证据分拣平台与实施理论，致使学校领导在将宏观[[Meta-analysis|元分析]]落地课堂时常被迫凭运气摸索（p. 48）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 援引 MET 项目揭示学校领导在[[Classroom Observation|课堂观察]]中受[[IKEA Effect|宜家效应]]与本地发明偏见影响，评分标准差比同行大 50% 且倾向高估本校教师（p. 13）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示新纪元国际学校领导者面临负面社交媒体审视（Bunnell, 2018）、沙特自由与保守语境冲突（Hammad & Shah, 2018）及德国情绪角力场（Kelly, 2017）等跨文化治理挑战（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 55, 68]]）。

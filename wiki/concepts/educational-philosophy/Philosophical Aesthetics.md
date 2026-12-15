@@ -119,7 +119,7 @@ related_facts:
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 
 ---
@@ -190,11 +190,11 @@ updated: 2026-12-09
 
 ---
 
-> [!concept-proposition] 命题三｜谢林与早期浪漫派把艺术推为先于科学的认识论顶石
+> [!concept-proposition] 命题三｜谢林与早期浪漫派把艺术推为先于科学的认识论顶点
 > **认识论中心主义美学范式** 1800 年前后，谢林与早期浪漫派颠覆康德将艺术附庸于自然的等级，把艺术确立为克服概念分裂、揭示绝对者的最高认识器官。
 
 > [!claim] Hammermeister, K.
-> **从体系顶石到哲学再阐释** 谢林在《[[System of Transcendental Idealism|先验唯心论体系]]》（1800）中借[[Aesthetic Intuition|审美直观]]把艺术推为哲学唯一真实的工具与[[Document|文献]]，以克服概念判断制造的主客分裂；随后在《[[Philosophy of Art|艺术哲学]]》（1802–1805）转向新[[Plato|柏拉图]]主义，将美界定为理念的感性映象并重归哲学家阐释。整个浪漫派范式将艺术的认识论功能置于首位、次化本体论并排斥功利与道德实践，既启发了[[Martin Heidegger|海德格尔]]与[[Theodor Adorno|阿多诺]]的现代批判，也因[[Romantic Irony|浪漫反讽]]与哲学受冷落而招致[[Georg Wilhelm Friedrich Hegel|黑格尔]]的反转。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–66, 73–86)]]
+> **从哲学顶点到概念再阐释** 谢林在《[[System of Transcendental Idealism|先验唯心论体系]]》（1800）中借[[Aesthetic Intuition|审美直观]]把艺术推为哲学唯一真实而永恒的工具（*organon*）与文献（*document*），以克服概念判断制造的主客分裂；随后在《[[Philosophy of Art|艺术哲学]]》（1802–1805）转向新[[Plato|柏拉图]]主义，将艺术品界定为永恒理念在感官世界中的映象，最终仍须由哲学家以概念加以阐释。整个浪漫派范式将艺术的认识论功能置于首位、次化本体论并排斥功利与道德实践，既启发了[[Martin Heidegger|海德格尔]]与[[Theodor Adorno|阿多诺]]的现代批判，也因认识论全面审美化与[[Romantic Irony|浪漫反讽]]的无限自我消解瓦解了公共沟通所需的概念根基，直接促使[[Georg Wilhelm Friedrich Hegel|黑格尔]]与克尔凯郭尔展开哲学反击。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–66, 73–86)]]
 
 ---
 
@@ -251,7 +251,7 @@ updated: 2026-12-09
 > |---|---|---|---|
 > | **感性辩护与学科独立** | 感性认识从理性主义辅助工具演变为独立于逻辑的批判力量 | 早期德国理性主义美学与[[Epistemology\|认识论]]确立 | Baumgarten, A. G.; Hammermeister, K. |
 > | **认知与情感取向接力** | 美学重心从客观创作规则转向主体心理感受与审美教育，为康德范式铺路 | 18 世纪德国启蒙美学史与美育传统 | Baumgarten, A. G.; Mendelssohn, M.; Hammermeister, K. |
-> | **审美认识论至上与浪漫派转向** | 艺术由哲学顶石回落至理念映象，建立起认识论主导、实践性退场的浪漫派美学范式 | 后康德唯心论、早期浪漫派与现代存在论美学源流 | [[Friedrich Wilhelm Joseph Schelling\|Schelling, F. W. J.]]; [[Friedrich Schlegel\|Schlegel, F.]]; Hammermeister, K. |
+> | **审美认识论至上与浪漫派转向** | 艺术由哲学体系顶点回落至理念映象，建立起认识论主导、实践性退场的浪漫派美学范式 | 后康德唯心论、早期浪漫派与现代存在论美学源流 | [[Friedrich Wilhelm Joseph Schelling\|Schelling, F. W. J.]]; [[Friedrich Schlegel\|Schlegel, F.]]; Hammermeister, K. |
 > | **客观唯心论与艺术历史化** | 艺术受限于感性显现而低于哲学概念，同时在起源与功能上全面历史化 | 德国古典唯心论终结、艺术史确立与艺术终结论 | Hegel, G. W. F.; Hammermeister, K. |
 > | **[[Voluntarism\|唯意志论]]逆转与唯美主义转向** | 艺术脱离共同体、理性与现实实践，转为个体摆脱欲望痛苦的暂时安慰 | 德国唯心论拆解、[[Schopenhauer's Aesthetics\|叔本华美学]]与现代唯美主义 | [[Arthur Schopenhauer\|Schopenhauer, A.]]; Hammermeister, K. |
 > | **反唯心论回溯与哲学审美化** | 克尔凯郭尔以存在论贬抑审美并丧失感性认知，尼采以应用生理学与[[Perspectivism\|视角主义]]扩张美学至全哲学并滑向“恐怖美学” | 存在主义美学批判、尼采哲学审美化与 20 世纪双向反弹 | Kierkegaard, S.; Nietzsche, F.; Hammermeister, K. |
@@ -267,7 +267,7 @@ updated: 2026-12-09
 > - **1755–1761 — 情感与心理转向** 门德尔松发表《论情感的书信》与《狂想曲》，将美学从认识论转向主体愉悦、[[The Sublime|崇高]]与审美教育。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14–19)]]
 > - **1781–1790 — 语义定型与独立学科确立** [[Immanuel Kant|康德]]在《纯粹理性批判》（1781）“先验感性论”中沿用感性经验先验条件之旧义，而在 1790 年《判断力批判》中正式将其转为关于鉴赏、美与艺术的哲学（同时区分哲学的“批判”即可能性条件探究与[[Johann Gottfried von Herder|约翰·戈特弗里德·赫尔德]]（Johann Gottfried Herder）、[[Gotthold Ephraim Lessing|莱辛]]的艺术批评），借由论证美独立于理论与道德两方面的概念知识，首次将哲学美学确立为一门独立学科，开启以形式主义、主观化及脱离认知与道德为特征的首个强美学范式；奥多·马夸德（Odo Marquard）将 18 世纪哲学美学的兴起解释为科学理性无法把握现实总体（物自体不可知）与[[Phronesis|实践理性]]脱离善的具体存在之双重挫折下的居间调停。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 23–24, 39–41, 219 n.2)]]
 > - **1795 — 历史化与人类学转向** [[Friedrich Schiller|席勒]]在《[[Aesthetic Education|审美教育]]书简》中批判康德美学的主观与非历史局限，引入历史维度、[[Schiller's Theory of Drives|冲动学说]]与[[Play Drive|游戏冲动]]，将美学重塑为应对现代性分裂与通向道德共同体的中介桥梁，开启从先验唯心论向[[Georg Wilhelm Friedrich Hegel|黑格尔]]客观唯心论的过渡。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 42–44, 51–54)]]
-> - **1800–1807 — 浪漫派美学与认识论中心主义** 谢林在《先验唯心论体系》（1800）中以[[Aesthetic Intuition|审美直观]]确立艺术高于概念哲学的地位，随后在《艺术哲学》（1802–1805）转向新柏拉图主义理念[[Mimesis|模仿]]并交由哲学阐释；浪漫派将艺术认识论功能绝对化的范式深远启发了海德格尔与阿多诺，并引发黑格尔对哲学地位的反转。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–66, 74–86)]]
+> - **1800–1807 — 浪漫派美学与认识论中心主义** 谢林在《先验唯心论体系》（1800）中以[[Aesthetic Intuition|审美直观]]确立艺术高于概念哲学的地位，随后在《艺术哲学》（1802–1805）转向新柏拉图主义，将艺术品界定为永恒理念的感官映象并交由哲学阐释；浪漫派将艺术认识论功能绝对化的范式深远启发了海德格尔与阿多诺，并引发黑格尔对哲学地位的反转。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–66, 74–86)]]
 > - **1817–1835 — 绝对精神体系与历史化转向** [[Georg Wilhelm Friedrich Hegel|黑格尔]]在《哲学全书纲要》与《美学讲演录》中将美界定为理念的感性显现，把艺术安置在[[Absolute Spirit|绝对精神]]的初级环节，反转浪漫派“艺术高于哲学”的秩序，并以历史三阶段与媒介谱系开启现代艺术史学科。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 87–95, 97–103)]]
 > - **1818 — 唯意志论逆转与唯美主义先声** [[Arthur Schopenhauer|阿图尔·叔本华]]（Arthur Schopenhauer）在《作为意志和表象的世界》中以非理性盲目意志取代理性本原，将艺术静观界定为短暂摆脱[[Principium Individuationis|个体化原理]]痛苦与直觉理念的安慰通道，并把音乐置于艺术顶端，由此开启对唯心论美学的怀疑论拆解与避世转向。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–127)]]
 > - **1843–1889 — 反唯心论的存在论降格与哲学审美化** 克尔凯郭尔在《非此即彼》等著述中越过唯心论回到 *aisthesis*，将审美生活定位于须由伦理扬弃的初级阶段；[[Friedrich Nietzsche|尼采]]则从《悲剧的诞生》与实证主义批判走向 1880 年代的应用生理学与全面哲学审美化，将美学推上取代形而上学的第一哲学位置。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 128–150)]]
@@ -333,7 +333,7 @@ updated: 2026-12-09
 > | [[Moses Mendelssohn]] | 人物 | 推动哲学美学向情感心理学与审美教育转向的关键人物。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 13–14, 18)]] |
 > | [[Immanuel Kant]] | 人物 | 赋予“美学”现代学科语义并确立首个强范式的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 23, 40–41)]] |
 > | [[Friedrich Schiller]] | 人物 | 引入历史维度与冲动学说突破康德主观主义，连接先验唯心论与黑格尔客观唯心论。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 42–44)]] |
-> | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 在《体系》中将艺术推为哲学最高工具，后于《艺术哲学》转向新柏拉图主义理念模仿。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 62, 74–82)]] |
+> | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 在《体系》中将艺术推为哲学最高工具，后于《艺术哲学》转向新柏拉图主义，将艺术品界定为理念的感官映象。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 62, 74–82)]] |
 > | [[Georg Wilhelm Friedrich Hegel]] | 人物 | 在绝对精神体系中历史化哲学美学并反转浪漫派艺术观的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 87–92)]] |
 > | [[Arthur Schopenhauer]] | 人物 | 以盲目意志形而上学拆解德国唯心论美学传统并开启避世唯美主义的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 111–113, 126–127)]] |
 > | [[Søren Kierkegaard]] | 人物 | 将审美降格为初级存在阶段并在感性论回溯中丧失认知功能的思想家。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 128–135)]] |
