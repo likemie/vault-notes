@@ -97,7 +97,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -179,6 +179,9 @@ updated: 2026-12-14
 > *“Market policies in education are not simply neutral choices for efficiency; as Ball (1993) argues, the education market is a class strategy designed to maintain and reproduce middle-class advantage in times of economic austerity.”*
 
 ---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 批判鲍尔（Ball, 2010; Ball & Nikita, 2014）基于全球城市跨国流动性建构的[[Global Middle Class|全球中产阶级]]概念，指出国际课程在澳巴主要服务本地非流动白人中产的社会区隔。
 
 > [!person-network] 关系网络
 > - **学术同道与合作** Deborah Youdell — 共同开展公共教育隐性私有化研究，系统提出内生与外生私有化双轨分析模型。
