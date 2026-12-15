@@ -1,12 +1,16 @@
 {
   "recentFiles": [
     {
-      "basename": "05 黑格尔",
-      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/05 黑格尔.md"
+      "basename": "Argument_Steiner-Khamsi_2018_JCS",
+      "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
     },
     {
       "basename": "Argument_Peng_2023_TJE",
       "path": "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+    },
+    {
+      "basename": "05 黑格尔",
+      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/05 黑格尔.md"
     },
     {
       "basename": "04 谢林",
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Downey_2016_SoE",
       "path": "wiki/arguments/journal-articles/Sociology of Education/Argument_Downey_2016_SoE.md"
-    },
-    {
-      "basename": "Argument_ONeill_2016_Report",
-      "path": "wiki/arguments/reports-policy-documents/Argument_ONeill_2016_Report.md"
     }
   ],
   "omittedPaths": [],

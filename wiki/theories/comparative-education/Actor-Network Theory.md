@@ -87,7 +87,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -232,6 +232,7 @@ updated: 2026-12-14
 
 > [!critique] 批评索引
 > - [[Argument_Beech_2015_GSE\|Beech and Artopoulos (2015)]] — 指出 ANT 在经验研究中存在方法论实施成本极高与浅层使用（Superficial usage）倾向，易退化为替代静态空间概念的词汇修饰游戏。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin (2018)]] — 肯定 Resnik (2016) 以 ANT 区分[[International Baccalaureate|国际文凭]]（IB）三类公私装配连续谱的贡献，但指出该类型学未能充分解释语言准入壁垒与地方学校间的象征及经济分层（pp. 598, 600）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 指出比较教育中沿袭 ANT 的政策装配与基础设施研究虽承认物质能动性，但考察的非人类实体总体仍局限于人造技术物，多将客体当作人类权力的传导节点，对自然界的独立能动性关注不足（pp. 188–189）。
 
 ---
@@ -245,4 +246,5 @@ updated: 2026-12-14
 > - [[Argument_DeJong_2024_SHE\|de Jong & del Junco (2024)]] — 提出结合行动者网络理论与[[Cycle of Credit|信用循环]]，田野追踪具体研究项目穿过[[Professional Support Staff|高校专业支持人员]]与学者网络时的多义转译与修改机制（p. 1058）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 梳理比较教育中 ANT 与政策装配研究（Gorur, 2011; Piattoeva, 2018）的进展，并指出其向新物质主义与[[Beyond-Human Spatialities|超越人类的空间性]]拓展的必要性（pp. 188–189）。
 > - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 将 ANT 拓展至宏观全球比较，追踪国际文凭组织如何以留存率研究与学校协会游说构建跨国大学入学装配并受制于集权或分权体制。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin (2018)]] — 评述 Resnik (2016) 以 ANT 区分国际文凭三类公私装配连续谱的贡献，并指出该类型学对语言壁垒与阶层分化解释不足（pp. 598, 600）。
 
