@@ -17965,6 +17965,8 @@
     "Lingard (2021a)": "Lingard, 2021a",
     "Lingard (2021b)": "Lingard, 2021b",
     "Lingard (2022)": "Lingard, 2022",
+    "Lingard et al. (2014)": "Lingard et al., 2014",
+    "Lingard et al., 2014": "Lingard et al., 2014",
     "Lingard, 2010": "Lingard, 2010",
     "Lingard, 2015": "Lingard, 2015",
     "Lingard, 2019": "Lingard, 2019",
@@ -28399,6 +28401,8 @@
     "Sule, 2016": "Sule, 2016",
     "Sullivan (1993)": "Sullivan, 1993",
     "Sullivan (2011)": "Sullivan, 2011",
+    "Sullivan et al. (2014)": "Sullivan et al., 2014",
+    "Sullivan et al., 2014": "Sullivan et al., 2014",
     "Sullivan, 1993": "Sullivan, 1993",
     "Sullivan, 2011": "Sullivan, 2011",
     "Sum & Jessop (2013)": "Sum & Jessop, 2013",
@@ -32738,8 +32742,6 @@
     "cit. in Boyadjieva, 2022": "cit. in Boyadjieva, 2022",
     "cit. in Rizvi (2022)": "cit. in Rizvi, 2022",
     "cit. in Rizvi, 2022": "cit. in Rizvi, 2022",
-    "citing Doolan & Blackmore (2018)": "citing Doolan & Blackmore, 2018",
-    "citing Doolan & Blackmore, 2018": "citing Doolan & Blackmore, 2018",
     "da Costa (2000)": "da Costa, 2000",
     "da Costa (2001)": "da Costa, 2001",
     "da Costa, 2000": "da Costa, 2000",
@@ -166299,6 +166301,21 @@
       ],
       "title": "Doing Time in the Sociology of Education"
     },
+    "Lingard et al., 2014": {
+      "aliases": [
+        "Lingard et al., 2014",
+        "Lingard et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lingard et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/australia/My School Website.md"
+      ],
+      "title": ""
+    },
     "Lingard, 2010": {
       "aliases": [
         "Lingard, 2010",
@@ -243362,6 +243379,21 @@
       "seen_in": [],
       "title": "Effects of assignment and class size on secondary school students' achievement in mathematics"
     },
+    "Sullivan et al., 2014": {
+      "aliases": [
+        "Sullivan et al., 2014",
+        "Sullivan et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sullivan et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/australia/My School Website.md"
+      ],
+      "title": ""
+    },
     "Sullivan, 1993": {
       "aliases": [
         "Sullivan, 1993",
@@ -274833,21 +274865,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md"
-      ],
-      "title": ""
-    },
-    "citing Doolan & Blackmore, 2018": {
-      "aliases": [
-        "citing Doolan & Blackmore, 2018",
-        "citing Doolan & Blackmore (2018)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "citing Doolan & Blackmore, 2018"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/australia/My School Website.md"
       ],
       "title": ""
     },
