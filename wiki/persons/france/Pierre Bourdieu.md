@@ -219,6 +219,7 @@ updated: 2026-12-15
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 结合布迪厄文化资本与资本转化理论剖析新加坡小学改革，揭示优势阶层如何将经济财富迅速转化为非学术资质并重新垄断名校录取。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 运用布迪厄多维资本积累与区隔框架，解释全球中产阶级与新富阶层消费英语授课国际学校的深层动因（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 78, 88–94]]）。
 > - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 运用布迪厄文化纯洁性与文化善意理论重塑[[Cosmopolitan Cultural Capital|世界主义文化资本]]，解释澳大利亚 IBDP 与巴西商业双语学校对本地阶层及种族等级的维系。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 运用布迪厄符号商品与[[Champ|场域]]理论剖析国际文凭跨国认证如何制造既定者与局外人学校分化（pp. 599–600）。
 
 ---
 

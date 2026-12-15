@@ -566,3 +566,4 @@ updated: 2026-12-15
 > - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 评述 Maren Elfert (2023) 对 OECD 与 UNESCO 历史承诺演变的研究，指出两大国际机构背离学术比较教育传统上的人文主义与民主承诺，亟需比较教育学者的批判性分析与评估（p. 334）。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 结合 [[World Yearbook of Education|WYB]] 2006 与 2002 年哈萨克斯坦现场考察，揭示 OECD 通过指标与预期故事推进的[[Soft Power|软权力]]治理（pp. 444–447）。
 > - [[Argument_Bunnell_2019_Emerald_Ch04|Bunnell (2019, Ch. 4)]] — 指出 OECD 将 PISA 测评重心拓展至全球胜任力（2018）与创造性思维（2021）提升了国际课程的示范价值，进而催化发展中国家设立公立[[International Schools|国际学校]]（pp. 112–113）。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 将经合组织 PISA（含 2018 年全球胜任力框架）定性为系统级象征性准跨国认证，剖析国家如何借其为公立教育体系背书（pp. 595, 601–605）。
