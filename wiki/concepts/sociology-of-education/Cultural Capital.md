@@ -317,3 +317,4 @@ updated: 2026-12-15
 > - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 揭示县域优势家庭如何将文化资本转化为直接学业辅导与高期望，而底层家庭因文化资本匮乏调低升学预期（pp. 71–72）。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 揭示标准化技能规制如何迫使公立学校削减文化熏陶，导致深层文化资本退守至私立精英学校并加剧阶层隔离。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析新兴中产与全球定位孩子借[[English as a Medium of Instruction|英语授课]][[International Schools|国际学校]]积累跨国文化资本，以换取海外名校适应力与就业优势（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 76, 91–93]]）。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 援引 Sriprakash et al. (2014) 并结合韩国女生在澳 IB 学校的经历，揭示国际文凭课程向学生传递西方文化资本而边缘化非西方知识传统的倾向。

@@ -43,7 +43,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 ---
 
 ---
@@ -122,3 +122,4 @@ updated: 2026-11-19
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 将破解被俘获的心智与认识论殖民性作为重构东南亚高教区域化的理论前设，呼吁以三大原住民哲学夺回知识主权（pp. 3, 7, 10–12）。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 援引 Collen (2001) 的被殖民心智概念，揭示后殖民印度洋岛国国际学校中对白人肤色与欧陆语言的默许敬意及其造成的族群隔阂。

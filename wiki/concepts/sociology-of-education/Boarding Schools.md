@@ -58,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-17'
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -183,3 +183,4 @@ updated: 2026-12-14
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] — 深入剖析印度游牧民拉巴里部族在寄宿学校定居化进程中开展生计保险博弈的经典比较教育文献。
 > - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 全景勾勒英澳加寄宿学校历史演变及其转型为国际留学生顶尖大学文凭跳板的实证文献。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 考察赴澳入读精英寄宿女校的韩国女生与曾在瑞士寄宿的流动女生在跨国求学中的思乡焦虑、归属建构与文化失调体验。

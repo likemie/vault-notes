@@ -68,7 +68,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ---
@@ -216,3 +216,4 @@ updated: 2026-12-13
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 揭示 PISA 规制与三轨分流碰撞下，文法中学与主要中学产生的师生身心异化、药物依赖及学校退化为排他性惩罚机器的异化现实。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 实证揭示高利害统一考试问责如何将课堂教学异化为以机械操练为主导的应试规程，造成对学生认识主体性与深层意义探究的结构性压制。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判循证教学沿袭泰勒制量化控制与行为主义刺激反应模型，以机械奖惩取代文化工具中介并生产出异化学习（pp. 113–114）。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 借海德格尔不在家视角揭示非西方第三文化孩子在西方中心课程中的疏离焦虑，以及后殖民岛国白人学生因种族礼貌距离遭受的疏离。

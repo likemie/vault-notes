@@ -110,7 +110,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-06-30
-updated: 2026-12-14
+updated: 2026-12-15
 ---
 
 ---
@@ -536,3 +536,4 @@ TOK 早期允许学校自行设计课程，并可因地方文化条件省略不�
 > - **[[Teacher Beliefs\|教师信念]]与实施挑战** 以混合方法考察 TOK 课程如何重塑教师信念，以及在评估与[[Time Management|时间管理]]上面临的系统性阻力。[[Argument_Bergeron_2019_JRIE\|Bergeron and Rogers (2019)]]
 > - **核心课程的[[Concurrency of Learning\|并发学习]]策略** 以混合方法探讨 TOK 与创造、行动与服务（[[Creativity, Action, Service]]，[[Chinese Academy of Sciences|CAS]]）、[[Extended Essay\|拓展论文]]（Extended Essay，EE）之间的跨组件连贯性及实践挑战。[[Argument_Metli_2022_IJEdReform\|Metli & Akış (2022)]]
 > - **美国文化战争中的认识论争议** 分析 TOK 以跨学科批判反思检验宗教与传统信条，引发美国基督保守主义抵制的深层张力。[[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
+> - **非西方学生的他者化与欧美中心案例** 揭示韩国学生在 TOK 课堂上对西方理性普世预设的困惑与他者化处境，以及印度洋岛国与瑞士学校 TOK 讨论偏向欧美议题的问题。[[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]]

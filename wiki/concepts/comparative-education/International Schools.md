@@ -288,3 +288,4 @@ updated: 2026-12-15
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 追溯国际文凭在日内瓦国际学校孵化及早期盎格鲁-撒克逊私立国际学校抵制政府监督的历史背景。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 梳理国际学校自 1866 年以来的国际主义渊源，并以意识形态型—市场型连续谱及具国际心灵的学校刻画其全球化转型。
 - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 提出 GEMIS 与双部门模型，剖析去 IB 化分层及中产多维资本需求（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对比澳大利亚与印度洋岛国两所 IB 学校中的第三文化孩子个案，揭示校园主导文化与后殖民分层引发的文化失调。
