@@ -3325,6 +3325,16 @@
     {
       "sentence": "当校园主导文化将西方规范视作不言自明的标准，而家庭又要求维系传统顺从时，学生无法在两者间建立平等对话，只能通过压抑原生文化身份来换取校园接纳。",
       "target": "wiki/concepts/educational-technology/Avatar.md"
+    },
+    {
+      "sentence": "采纳戴维·波洛克（David Pollock）与鲁思·范雷肯（Ruth Van Reken）的界定，结合文化杂糅理论刻画跨国成长青年无处不在又无处安放的居间状态与跨文化敏捷性。",
+      "target": "wiki/persons/us/Jackson Pollock.md"
+    }
+  ],
+  "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md": [
+    {
+      "sentence": "*Schools generate positive cash-flow because they collect fees in advance and are often profitable within three years of operation.",
+      "target": "wiki/concepts/learning-science-cognitive-science/Flow.md"
     }
   ]
 }

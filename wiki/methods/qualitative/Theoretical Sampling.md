@@ -35,7 +35,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-22
-updated: 2026-10-29
+updated: 2026-12-15
 ---
 
 > [!def] Theoretical Sampling
@@ -96,3 +96,4 @@ Ezzy（2002, pp. 74–75）在其失业研究中给出了另一个示例：初�
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08\|Cohen, Manion & Morrison (2011, Ch. 8)]] — 介绍理论抽样与 Glaser and Strauss（1967）的[[Saturation\|理论饱和]]；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11\|Ch. 11]] 以教师士气等研究展示其操作逻辑及与[[Analytic Induction\|分析归纳法]]的关系。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 在两所 IB 学校 10 名参与者的编码过程中依 Glaser (1978) 理论抽样逻辑提炼主题范畴，并据此选取背景形成对照的两名女生呈现个案。

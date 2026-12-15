@@ -9,10 +9,10 @@ aliases:
 summary: "经合组织（OECD）在 PISA 2018 测评周期中确立的多维跨学科综合素养框架，评估青少年审视地方、全球和跨文化议题，理解与欣赏不同视角与世界观，与不同文化背景者进行开放、得体和有效互动，以及为了集体福祉与可持续发展采取行动的综合能力；由包含情境化认知任务的直接认知测验与学生背景问卷两部分组成，展现出从工具性劳动力技能向跨文化公民素养与全球社会责任的范式拓展，但也引发了学界关于西方价值观预设与量化治理的激烈争论。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 36
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 concept_domain: "competency-and-assessment"
 concept_related_count: 25
 concept_related_level: 2
@@ -29,13 +29,16 @@ related_concepts:
   - "[[Global Citizenship]]"
   - "[[International Understanding]]"
   - "[[Language Skills]]"
+  - "[[Global Competence]]"
   - "[[Construct]]"
   - "[[Student Attitude]]"
+  - "[[Intercultural Understanding]]"
   - "[[Paradigm]]"
   - "[[Self-Efficacy]]"
   - "[[Ontology]]"
   - "[[Humility]]"
   - "[[Sustainability Education]]"
+  - "[[International Schools]]"
   - "[[Alienation]]"
   - "[[The Sublime]]"
   - "[[Public Value]]"
@@ -45,6 +48,8 @@ related_concepts:
   - "[[PISA Creative Thinking]]"
   - "[[Cross-cultural Validity]]"
   - "[[Space of Equivalence]]"
+  - "[[International Baccalaureate]]"
+  - "[[IB Diploma Programme]]"
 related_theories:
   - "[[Critical Theory]]"
 related_methods:
@@ -59,6 +64,8 @@ related_facts:
 related_persons: []
 related_arguments:
   - "[[Argument_Zhao_2020_JEC]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
 confidence: high
 status: active
 created: 2026-10-21
@@ -73,7 +80,7 @@ updated: 2026-12-15
 > - **边界** 属于教育评价中的综合素养框架，不直接等同于单一[[Language Skills|语言能力]]或单纯的道德道德说教。
 
 > [!def] PISA Global Competence
-> **[[PISA]] 全球胜任力（PISA Global Competence）** 是[[OECD|经济合作与发展组织]]（OECD）于 2018 年国际学生评估项目（[[PISA]]）中正式推出的多维跨学科素养测评框架。该[[Construct|构念]]将全球胜任力界定为个体综合调动知识、认知技能、[[Student Attitude|态度]]与价值观，以实现四大核心维度的综合能力系统：审视具有地方、全球与文化重要性的议题；理解并欣赏多元主体所持有的不同视角与世界观；与来自不同文化背景的人士建立开放、得体且有效的跨文化互动；为了所有人共同的福祉与可持续发展采取负责任的行动。该框架直接响应了联合国 2030 [[UN Sustainable Development Goals|可持续发展目标]]（SDG 4.7），标志着 PISA 测评从传统狭隘的读写数理工具性技能，拓展至兼具跨文化理解、公民参与和道德反思的综合育人[[Paradigm|范式]]。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
+> **[[PISA]] [[Global Competence|全球胜任力]]（PISA Global Competence）** 是[[OECD|经济合作与发展组织]]（OECD）于 2018 年国际学生评估项目（[[PISA]]）中正式推出的多维跨学科素养测评框架。该[[Construct|构念]]将全球胜任力界定为个体综合调动知识、认知技能、[[Student Attitude|态度]]与价值观，以实现四大核心维度的综合能力系统：审视具有地方、全球与文化重要性的议题；理解并欣赏多元主体所持有的不同视角与世界观；与来自不同文化背景的人士建立开放、得体且有效的跨文化互动；为了所有人共同的福祉与可持续发展采取负责任的行动。该框架直接响应了联合国 2030 [[UN Sustainable Development Goals|可持续发展目标]]（SDG 4.7），标志着 PISA 测评从传统狭隘的读写数理工具性技能，拓展至兼具[[Intercultural Understanding|跨文化理解]]、公民参与和道德反思的综合育人[[Paradigm|范式]]。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 
 > [!concept-scope] 概念范围
 > - **所属领域** 跨学科素养、国际比较公民教育、全球化时代的学校评价。
@@ -110,7 +117,7 @@ updated: 2026-12-15
 ---
 
 > [!lessons] 治理定位与全球影响
-> - **拓宽国家课程改革的育人视界** [[PISA]] 全球胜任力促使许多参测国突破传统孤立的学科知识边界，加速将[[Sustainability Education|可持续发展教育]]（ESD）、跨文化交流与联合国[[Global Citizenship|全球公民教育]]（GCED）理念纳入基础教育国家标准与校本特色课程；尽管 2018 年初仅 28 国选择参测，但随着后续周期（2021 年拟纳入创造性思维与 2023 年）压力上升，埃及于 2018 年 9 月宣布配合“埃及 2030”愿景开设九所引入 IB 与 AP 课程的公立国际学校，展现出测评导向对地方公立供给国际化的催化效应。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 112–113)]]
+> - **拓宽国家课程改革的育人视界** [[PISA]] 全球胜任力促使许多参测国突破传统孤立的学科知识边界，加速将[[Sustainability Education|可持续发展教育]]（ESD）、跨文化交流与联合国[[Global Citizenship|全球公民教育]]（GCED）理念纳入基础教育国家标准与校本特色课程；尽管 2018 年初仅 28 国选择参测，但随着后续周期（2021 年拟纳入创造性思维与 2023 年）压力上升，埃及于 2018 年 9 月宣布配合“埃及 2030”愿景开设九所引入 IB 与 AP 课程的公立[[International Schools|国际学校]]，展现出测评导向对地方公立供给国际化的催化效应。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 112–113)]]
 > - **防范量化指标对道德伦理的工具化收编** 教育哲学界警示，全球公民意识与同理心等深层人本素养具有丰富的历史文化内涵与实践伦理意义，若将其彻底[[Alienation|异化]]为跨国排行榜上的竞争点数，将侵蚀全球教育合作的[[The Sublime|崇高]][[Public Value|公共价值]]。
 
 ---
@@ -131,4 +138,4 @@ updated: 2026-12-15
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 揭示[[OECD|经合组织]]如何通过将全球胜任力等新兴概念纳入测评体系，迎合各国政界对未来不确定性的治理焦虑，反向巩固自身作为全球教育仲裁者的统治地位。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出 PISA 2018 全球胜任力测评提升了国际文凭（IBDP）等体验式课程在各国政府眼中的示范价值，并关联埃及九所公立国际学校的设立（[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 112–113]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出 PISA 2018 全球胜任力测评提升了[[International Baccalaureate|国际文凭]]（[[IB Diploma Programme|IBDP]]）等体验式课程在各国政府眼中的示范价值，并关联埃及九所公立国际学校的设立（[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 112–113]]）。

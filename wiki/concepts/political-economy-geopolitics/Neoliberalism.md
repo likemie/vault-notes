@@ -8,10 +8,10 @@ aliases:
 summary: "主张削减公共开支、去管制化、推行私有化与市场竞争的经济与政治治理哲学，在教育领域表现为引入准市场、择校竞争与绩效问责机制，将受教育者重塑为理性消费者并优先服务经济生产力"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 24
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 62
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - political-economy
   - governance
@@ -30,24 +30,62 @@ related_concepts:
   - "[[New Public Management]]"
   - "[[Alienation]]"
   - "[[University-Industry Collaboration]]"
+  - "[[Competition State]]"
+  - "[[Bildung]]"
+  - "[[International Education]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Geopolitics]]"
   - "[[Policy Borrowing]]"
+  - "[[Epistemology]]"
+  - "[[Teacher Professional Agency]]"
+  - "[[Washington Consensus]]"
+  - "[[Policy Conditionalities]]"
+  - "[[Institutional Hybridity]]"
+  - "[[Developmentalism]]"
+  - "[[Policy Mobility]]"
   - "[[Structural Adjustment Programs]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Purposes of Schooling]]"
+  - "[[Phronesis]]"
+  - "[[Ontology]]"
+  - "[[Visible Learning]]"
+  - "[[Neo-Taylorism]]"
+  - "[[Value Neutrality]]"
+  - "[[Globalism]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Developmental State]]"
-related_methods: []
+  - "[[Public Choice Theory]]"
+  - "[[Convergence Theory in Comparative Education]]"
+  - "[[Path Dependence]]"
+related_methods:
+  - "[[Effect Size]]"
 related_instruments: []
 related_persons:
+  - "[[Tim Cain]]"
   - "[[Saravanan Gopinathan]]"
-  - "[[Iveta Silova]]"
   - "[[Richard Münch]]"
+  - "[[Iveta Silova]]"
+  - "[[John Hattie]]"
 related_facts:
   - "[[World Bank]]"
+  - "[[EdInvest]]"
+  - "[[OECD]]"
+  - "[[Cram Schools]]"
 related_arguments:
   - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
+  - "[[Argument_Chiu_2012_JCST]]"
   - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Munch_2014_TCR]]"
+  - "[[Argument_McKnight_2020_Discourse]]"
+  - "[[Argument_Wu_2026_ICE]]"
+  - "[[Argument_Peng_2015_RED]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
 confidence: high
 status: active
 created: 2026-11-19
@@ -72,7 +110,7 @@ updated: 2026-12-15
 > [!boundary]- 概念边界
 > - 不等于 古典自由主义的完全放任 — 现代新自由主义高度依赖国家法制化监管框架、合同外包契约与量化产出评价工具来建构和维持市场秩序。
 > - 不等于 [[Developmental State|发展型国家]] [[Tactical Marketisation|战术性市场化]] — 发展型国家虽选择性采用竞争与放权手段，但国家始终掌握战略投资、核心课程大纲与公共目标主导权；新自由主义则要求国家让位于资本自由流动与市场竞争（[[Argument_Gopinathan_2007_GSE|Gopinathan, 2007, pp. 53–56]]）。
-> - 不等于 凯恩斯主义福利国家治理 — 福利国家将教育视作促进社会实质均等的公民权利与公共品，新自由主义则将其界定为提升经济效率的人力资本投资。
+> - 不等于 [[Tim Cain|凯恩]]斯主义福利国家治理 — 福利国家将教育视作促进社会实质均等的公民权利与公共品，新自由主义则将其界定为提升经济效率的人力资本投资。
 
 ---
 
@@ -91,8 +129,8 @@ updated: 2026-12-15
 > - **[[New Public Management|新公共管理]]与产出问责** 引入私营企业的绩效管理技术，制定量化目标、设置达标基准并对外公示学业排名，由过程监控转向产出控制。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, p. 55)]]
 > - **公民身份的消费主义[[Alienation|异化]]** 将家长与学生界定为教育市场的自主理性消费者，使个体对教育结果自行承担投资风险与责任，削弱了教育作为社会共同体契约的集体属性。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 54–55)]]
 > - **财政缩减与成本分担** 提倡公共开支精简与公共部门减负，倡导通过收取学费、筹集校友捐赠和[[University-Industry Collaboration|产学合作]]实现办学经费多元化。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 53–54)]]
-> - **循证排名与竞争国家转向** 在全球新自由主义教育治理中，标准化证据与效应量排名向全球市场输送可比信息，促使学校从培养民主公民转向训练参与国际竞争的行动者，边缘化民主、团结与教化（Bildung）等多元教育目的。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 124)]]
-> - **国际教育商品化与八理论集合** 在国际教育中，新自由主义汇聚职业主义、经济理性主义、管理理论、人力资本理论、公共选择理论、代理理论、货币主义与专业主义，将高等教育与跨国援助重塑为可交换的私有消费品（如世界银行 EdInvest 贷款推动受援国结构调整）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> - **循证排名与[[Competition State|竞争国家]]转向** 在全球新自由主义教育治理中，标准化证据与[[Effect Size|效应量]]排名向全球市场输送可比信息，促使学校从培养民主公民转向训练参与国际竞争的行动者，边缘化民主、团结与教化（[[Bildung]]）等多元教育目的。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 124)]]
+> - **[[International Education|国际教育]]商品化与八理论集合** 在国际教育中，新自由主义汇聚职业主义、经济理性主义、管理理论、人力资本理论、[[Public Choice Theory|公共选择理论]]、代理理论、货币主义与专业主义，将高等教育与跨国援助重塑为可交换的私有消费品（如[[World Bank|世界银行]] [[EdInvest]] 贷款推动受援国结构调整）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!logic-map]- 新自由主义在教育治理中的传导链条
 > ```mermaid
@@ -123,17 +161,17 @@ updated: 2026-12-15
 ---
 
 > [!concept-proposition] 命题三｜后社会主义转型中的新自由主义借用导致结构依附与主权侵蚀
-> **转型期结构依附与不平等扩散** 剖析在经济与地缘政治脆弱的转型国家中，外部多边机构通过政策借用强推新自由主义规训，引发公共资源撤资、教育不平等加剧与本土教育主权受损。
+> **转型期结构依附与不平等扩散** 剖析在经济与[[Geopolitics|地缘政治]]脆弱的转型国家中，外部多边机构通过[[Policy Borrowing|政策借用]]强推新自由主义规训，引发公共资源撤资、教育不平等加剧与本土教育主权受损。
 
 > [!claim] [[Argument_Silova_2009_EE|Silova (2009)]]
-> **后社会主义转型中的单向借用与本土主权侵蚀** 伴随苏联解体与东欧剧变，[[World Bank|世界银行]]与外部施援机构迅速向中东欧及中亚后社会主义转型国家推介一整套新自由主义改革方案，涵盖削减公共财政教育投入、激进分权化、私有化以及引入量化产出测评。此类单向的[[Policy Borrowing|政策借用]]忽视了后社会主义国家深厚的文化历史积淀与制度文脉，实质上使转型经济体在制度与认识论层面依附于西方核心规范；外部新自由主义指标强加的问责逻辑导致教师专业自主权丧失、优质教育资源向高收入阶层集中，加剧了区域与阶层分化。学者呼吁摆脱新自由主义教条，转向本土历史经验与去殖民认识论。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 24–27)]]
+> **后社会主义转型中的单向借用与本土主权侵蚀** 伴随苏联解体与东欧剧变，[[World Bank|世界银行]]与外部施援机构迅速向中东欧及中亚后社会主义转型国家推介一整套新自由主义改革方案，涵盖削减公共财政教育投入、激进分权化、私有化以及引入量化产出测评。此类单向的[[Policy Borrowing|政策借用]]忽视了后社会主义国家深厚的文化历史积淀与制度文脉，实质上使转型经济体在制度与[[Epistemology|认识论]]层面依附于西方核心规范；外部新自由主义指标强加的问责逻辑导致[[Teacher Professional Agency|教师专业自主权]]丧失、优质教育资源向高收入阶层集中，加剧了区域与阶层分化。学者呼吁摆脱新自由主义教条，转向本土历史经验与去殖民认识论。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 24–27)]]
 
 ---
 
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **生产力问责命题** | 压缩公平诉求，将教育合法性建立在经济效率与人力资本产出之上 | 经合组织国家公共教育治理与绩效联赛表推行 | [[Argument_Gopinathan_2007_GSE\|Gopinathan (2007)]] |
+> | **生产力问责命题** | 压缩公平诉求，将教育合法性建立在经济效率与人力资本产出之上 | [[OECD\|经合组织]]国家公共教育治理与绩效联赛表推行 | [[Argument_Gopinathan_2007_GSE\|Gopinathan (2007)]] |
 > | **战术性吸纳命题** | 国家战术性引入市场与分权工具，同时维系对战略全局的掌控 | 东亚发展型国家教育现代化与全球竞争力建设 | [[Argument_Gopinathan_2007_GSE\|Gopinathan (2007)]] |
 > | **后社会主义依附命题** | 外部强推新自由主义单向借用导致撤资、不平等加剧与主权侵蚀 | 中东欧与中亚后社会主义国家体制转型与援助评估 | [[Argument_Silova_2009_EE\|Silova (2009)]] |
 
@@ -141,10 +179,10 @@ updated: 2026-12-15
 
 > [!dev-timeline] 概念演变
 > - **1970s–1980s — 自由市场转向与新公共管理兴起** 英美保守派政府开启去管制化、紧缩公共开支与公办学校市场化改革，催生新公共管理范式。
-> - **1990s — 华盛顿共识与全球结构调整扩散** 国际金融机构通过贷款附加条件将私有化、去管制与成本分担机制推向全球南方及转型国家。
+> - **1990s — [[Washington Consensus|华盛顿共识]]与全球结构调整扩散** 国际金融机构通过[[Policy Conditionalities|贷款附加条件]]将私有化、去管制与成本分担机制推向全球南方及转型国家。
 > - **2000s — 东亚发展型国家的战术性调适** [[Saravanan Gopinathan|高平纳坦]]等学者揭示东亚国家如何将市场化作为工具性手段融入强国家调控网络，突破西方二元对立框架（[[Argument_Gopinathan_2007_GSE|Gopinathan, 2007, pp. 53–56]]）。
-> - **2000s — 后社会主义转型反思与依附批判** [[Iveta Silova|西洛娃]]等学者系统反思中东欧与中亚国家盲目照搬西方新自由主义模式的教训，揭示量化指标与单向借用对本土制度文脉与主权的损害（[[Argument_Silova_2009_EE|Silova, 2009, pp. 24–27]]）。
-> - **2014 — 跨国规制与大陆法系传统的冲突** [[Richard Münch|理查德·明希]]（Richard Münch）批判新自由主义区位竞争话语与经合组织测评专家网络如何垄断教育合法性，揭示麦当劳化课程与新公共管理绩效审计强行嫁接于德国深度分科及早期分流旧轨制所催生的制度混杂体失灵（[[Argument_Munch_2014_TCR|Münch, 2014, pp. 1–16]]）。
+> - **2000s — 后社会主义转型反思与依附批判** 西洛娃等学者系统反思中东欧与中亚国家盲目照搬西方新自由主义模式的教训，揭示量化指标与单向借用对本土制度文脉与主权的损害（[[Argument_Silova_2009_EE|Silova, 2009, pp. 24–27]]）。
+> - **2014 — 跨国规制与大陆法系传统的冲突** [[Richard Münch|理查德·明希]]（Richard Münch）批判新自由主义区位竞争话语与经合组织测评专家网络如何垄断教育合法性，揭示麦当劳化课程与新公共管理绩效审计强行嫁接于德国深度分科及早期分流旧轨制所催生的[[Institutional Hybridity|制度混杂]]体失灵（[[Argument_Munch_2014_TCR|Münch, 2014, pp. 1–16]]）。
 
 ---
 
@@ -154,12 +192,12 @@ updated: 2026-12-15
 > > 争论聚焦于择校与准市场机制究竟是激发了办学活力，还是加剧了阶层隔离。
 > >
 > > - **市场效率拥护派** 认为打破公立垄断能促使学校响应家庭多元需求，优胜劣汰提升总体质量。
-> > - **批判政治经济学派（[[Argument_Silova_2009_EE|Silova, 2009]]）** 指出市场化改革在公共资源匮乏的转型环境中迅速转化为影子教育与公立资源流失，剥夺弱势群体受教育权。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 25–26)]]
+> > - **批判政治经济学派（[[Argument_Silova_2009_EE|Silova, 2009]]）** 指出市场化改革在公共资源匮乏的转型环境中迅速转化为[[Cram Schools|影子教育]]与公立资源流失，剥夺弱势群体受教育权。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 25–26)]]
 >
-> > [!axis] 全球趋同论 vs 本土制度韧性与异质调适论
+> > [!axis] 全球[[Convergence Theory in Comparative Education|趋同论]] vs 本土制度韧性与异质调适论
 > > 全球化是否导致各国教育体系不可逆地趋同于英美新自由主义单一模式？
 > > - **全球化趋同论** 主张跨国资本流动与国际竞争不可抗拒地迫使所有国家采纳新自由主义规则。
-> > - **制度韧性与国家自主论（[[Argument_Gopinathan_2007_GSE|Gopinathan, 2007]]）** 论证后发国家能够战术性地规整市场工具，服务于强国家发展主义目标，呈现出显著的路径依赖与制度多样性。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 55–56)]]
+> > - **制度韧性与国家自主论（[[Argument_Gopinathan_2007_GSE|Gopinathan, 2007]]）** 论证后发国家能够战术性地规整市场工具，服务于强国家[[Developmentalism|发展主义]]目标，呈现出显著的[[Path Dependence|路径依赖]]与制度多样性。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 55–56)]]
 > > - **制度混杂失调论（[[Argument_Munch_2014_TCR|Münch, 2014]]）** 论证全球新自由主义标准化规制强行植入未彻底打破的历史旧体制（如德国三轨分流）时，既无法实现英美式的市场效率，又摧毁了本土深厚的人文教养传统，导致两头落空的制度混杂体。[[Argument_Munch_2014_TCR|(Münch, 2014, pp. 11–13)]]
 
 > [!warning|limits] 适用局限
@@ -179,7 +217,7 @@ updated: 2026-12-15
 > | [[Tactical Marketisation]] | 概念 | 东亚发展型国家将市场竞争手段从属于强国家战略目标的治理策略。 |
 > | [[New Public Management]] | 概念 | 支撑新自由主义教育改革的企业化管理、合同外包与绩效审计框架。 |
 > | [[Knowledge-Based Economy]] | 概念 | 新自由主义要求教育全面转向人力资本产出所应对的全球经济形态。 |
-> | [[Policy Borrowing]] | 概念 | 转型与发展中国家被迫或主动采纳西方新自由主义模式的跨国政策流动形态。 |
+> | [[Policy Borrowing]] | 概念 | 转型与发展中国家被迫或主动采纳西方新自由主义模式的跨国[[Policy Mobility\|政策流动]]形态。 |
 > | [[Structural Adjustment Programs]] | 概念 | 国际金融机构向借款国强推财政紧缩与公共教育撤资的结构性规训工具。 |
 > | [[Human Capital Theory]] | 理论 | 将教育定性为提高劳动生产率与经济收益的微观经济学基础。 |
 > | [[Developmental State]] | 理论 | 与纯粹新自由主义相对立、主张国家战略引领与深度干预的政治经济学理论。 |
@@ -193,9 +231,9 @@ updated: 2026-12-15
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 探讨新加坡等东亚发展型国家在面对新自由主义全球压力时，如何战术性运用准市场机制提升竞争力，同时保持国家核心战略掌控（pp. 53–56, 68）。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 批判后社会主义中东欧与中亚转型中西方新自由主义单向政策借用模式，揭示其对本土制度文脉与教育主权的侵蚀（pp. 24–27）。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 从新制度主义与符号权力视角，揭示新自由主义区位竞争与通用素养规制如何冲击德国传统人文教养体制，论证强行嫁接催生功能失调的制度混杂体（pp. 1–16）。
-> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 揭示循证教学的数值效应量与排名机制如何服务于全球新自由主义竞争治理，并将学校教育目的窄化为市场竞争力训练（p. 124）。
-> - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 揭示 VL 如何以多平台资本主义提取教师实践智慧并商标化回售，借多层全景监控使教师处于本体论不安全并压制异议（pp. 34–39）。
-> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 对比新西兰、澳大利亚与英国对可见的学习的政策嵌入，说明个体教师效能与数据问责逻辑如何推动其快速制度化，并引发新泰勒主义与商业化批评。
-> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 指出新自由主义竞争下的标准、测评与问责改革，为哈蒂以价值中立实证综合重申教师中心提供了西方意识形态共鸣。
-> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 揭示新自由主义作为市场全球主义核心，如何促使国家退居规则制定者并推动高等教育商品化、中小学改革趋同与教育援助结构调整。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析越南法令松绑、马来西亚税收优惠及卡塔尔私立教育券等新自由主义政策如何打开 GEMIS 供给市场（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, p. 99]]）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 揭示[[Evidence-Based Teaching|循证教学]]的数值效应量与排名机制如何服务于全球新自由主义竞争治理，并将[[Purposes of Schooling|学校教育目的]]窄化为市场竞争力训练（p. 124）。
+> - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 揭示 VL 如何以多平台资本主义提取教师[[Phronesis|实践智慧]]并商标化回售，借多层全景监控使教师处于[[Ontology|本体论]]不安全并压制异议（pp. 34–39）。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 对比新西兰、澳大利亚与英国对[[Visible Learning|可见的学习]]的政策嵌入，说明个体教师效能与数据问责逻辑如何推动其快速制度化，并引发[[Neo-Taylorism|新泰勒主义]]与商业化批评。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 指出新自由主义竞争下的标准、测评与问责改革，为[[John Hattie|哈蒂]]以[[Value Neutrality|价值中立]]实证综合重申教师中心提供了西方意识形态共鸣。
+> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 揭示新自由主义作为[[Globalism|市场全球主义]]核心，如何促使国家退居规则制定者并推动高等教育商品化、中小学改革趋同与教育援助结构调整。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析越南法令松绑、马来西亚税收优惠及卡塔尔私立教育券等新自由主义政策如何打开 [[Globalised English Medium of Instruction Schools|GEMIS]] 供给市场（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, p. 99]]）。

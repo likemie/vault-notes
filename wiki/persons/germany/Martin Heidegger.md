@@ -55,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-16"
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 
 ---
@@ -146,3 +146,4 @@ updated: 2026-12-09
 
 > [!evidence-grid-a|notitle]
 > - [[Argument_Hammermeister_2002_Cambridge_Ch09|Hammermeister (2002, Ch. 9, pp. 173–189)]] — 专章剖析海德格尔艺术哲学对传统美学的反思、世界与大地之争及真理与科学之分。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 借用海德格尔此在（Dasein）与不在家（not-at-home）视角作为核心分析透镜，剖析第三文化孩子在西方中心国际学校中的存在、归属与生成。

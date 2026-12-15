@@ -7846,9 +7846,11 @@
     "Donnelly & Linn, 2014": "Donnelly & Linn, 2014",
     "Donnelly (2002)": "Donnelly, 2002",
     "Donnelly (2017)": "Donnelly, 2017",
+    "Donnelly (2018)": "Donnelly, 2018",
     "Donnelly (2019)": "Donnelly, 2019",
     "Donnelly, 2002": "Donnelly, 2002",
     "Donnelly, 2017": "Donnelly, 2017",
+    "Donnelly, 2018": "Donnelly, 2018",
     "Donnelly, 2019": "Donnelly, 2019",
     "Donofrio & DeMarco (2022)": "Donofrio & DeMarco, 2022",
     "Donofrio & DeMarco, 2022": "Donofrio & DeMarco, 2022",
@@ -7856,6 +7858,8 @@
     "Donofrio, 1989": "Donofrio, 1989",
     "Donoghue (2020)": "Donoghue, 2020",
     "Donoghue, 2020": "Donoghue, 2020",
+    "Donovan & Lakes (2017)": "Donovan & Lakes, 2017",
+    "Donovan & Lakes, 2017": "Donovan & Lakes, 2017",
     "Donovan & Radosevich (1998)": "Donovan & Radosevich, 1998",
     "Donovan & Radosevich (1999)": "Donovan & Radosevich, 1999",
     "Donovan & Radosevich, 1998": "Donovan & Radosevich, 1998",
@@ -16163,8 +16167,6 @@
     "Kogan & Laursen, 2014": "Kogan & Laursen, 2014",
     "Kogan (1986)": "Kogan, 1986",
     "Kogan, 1986": "Kogan, 1986",
-    "Koh & Wissink (2018)": "Koh & Wissink, 2018",
-    "Koh & Wissink, 2018": "Koh & Wissink, 2018",
     "Koh (2002)": "Koh, 2002",
     "Koh (2003)": "Koh, 2003",
     "Koh (2006)": "Koh, 2006",
@@ -18206,6 +18208,8 @@
     "Lou, 2004": "Lou, 2004",
     "Louden (2008)": "Louden, 2008",
     "Louden, 2008": "Louden, 2008",
+    "Loughland & Sriprakash (2016)": "Loughland & Sriprakash, 2016",
+    "Loughland & Sriprakash, 2016": "Loughland & Sriprakash, 2016",
     "Louie (2005)": "Louie, 2005",
     "Louie, 2005": "Louie, 2005",
     "Louis Henry Jordan (1905)": "Louis Henry Jordan, 1905",
@@ -65413,7 +65417,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md"
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": "Establishing the legitimacy of a school’s claim to be ‘International’: The provision of an international curriculum as the institutional primary task"
     },
@@ -65637,6 +65642,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch02.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/concepts/educational-leadership-administration/School Leadership.md"
       ],
       "title": "Social media comment on leaders in international schools: The causes of negative comments and the implications for leadership practices"
@@ -75025,6 +75031,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch03.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Guo_2025_TSC.md"
       ],
       "title": "International schools ride booming demand in China"
@@ -91641,6 +91648,21 @@
       "seen_in": [],
       "title": "Physical activity and academic achievement across the curriculum  Results from a 3-year cluster-randomized trial"
     },
+    "Donnelly, 2018": {
+      "aliases": [
+        "Donnelly, 2018",
+        "Donnelly (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Donnelly, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
+      ],
+      "title": ""
+    },
     "Donnelly, 2019": {
       "aliases": [
         "Donnelly, 2019",
@@ -91697,6 +91719,21 @@
         "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Translating neuroscience and psychology into education: Towards a conceptual model for the science of learning"
+    },
+    "Donovan & Lakes, 2017": {
+      "aliases": [
+        "Donovan & Lakes, 2017",
+        "Donovan & Lakes (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Donovan & Lakes, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
+      ],
+      "title": ""
     },
     "Donovan & Radosevich, 1998": {
       "aliases": [
@@ -113898,7 +113935,8 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch29.md",
         "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Poonoosamy_2018_JRIE.md",
         "wiki/methods/qualitative/Constant Comparison.md",
-        "wiki/methods/qualitative/Memos.md"
+        "wiki/methods/qualitative/Memos.md",
+        "wiki/methods/qualitative/Theoretical Sampling.md"
       ],
       "title": "Theoretical sensitivity: Advances in the methodology of grounded theory"
     },
@@ -153087,21 +153125,6 @@
       ],
       "title": ""
     },
-    "Koh & Wissink, 2018": {
-      "aliases": [
-        "Koh & Wissink, 2018",
-        "Koh & Wissink (2018)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Koh & Wissink, 2018"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
-      ],
-      "title": ""
-    },
     "Koh, 2002": {
       "aliases": [
         "Koh, 2002",
@@ -167921,6 +167944,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md"
+      ],
+      "title": ""
+    },
+    "Loughland & Sriprakash, 2016": {
+      "aliases": [
+        "Loughland & Sriprakash, 2016",
+        "Loughland & Sriprakash (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Loughland & Sriprakash, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
       ],
       "title": ""
     },
@@ -235214,6 +235252,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md",
+        "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md",
         "wiki/concepts/comparative-education/Global Testing Culture.md"
       ],
       "title": "The Long-Term Effects of Florida's Third Grade Retention Policy."

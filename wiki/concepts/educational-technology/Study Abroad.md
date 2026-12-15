@@ -8,10 +8,10 @@ aliases:
 summary: "学习者跨越主权国界前往境外教育机构开展学分修读、学位攻读或研修实践的物理流动过程。作为第一代跨境教育的主导形态，出国留学是个人积累文化资本与语言技能的教育投资，也是国家培育全球化治理人才与吸纳国际知识要素的重要渠道；在当代高等教育与区域创新生态中，正与中外合作办学及国际教育枢纽等在地国际化路径形成协同。"
 type: concept
 domain: "educational-technology"
-related_count: 43
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 53
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - concept/study-abroad
   - theme/international-education
@@ -41,10 +41,16 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Education Export]]"
   - "[[Paradigm]]"
+  - "[[Global Perspectives]]"
   - "[[Alienation]]"
+  - "[[Global Competence]]"
+  - "[[Intercultural Understanding]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[International Schools]]"
   - "[[Educational Diplomacy]]"
   - "[[South-South Cooperation]]"
   - "[[Educational Assistance Modalities]]"
+  - "[[Cultural Dissonance]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Imagined Community]]"
@@ -67,6 +73,10 @@ related_arguments:
   - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch01]]"
   - "[[Argument_Anderson_2016_Verso_Ch09]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 confidence: high
 status: active
 created: 2026-10-22
@@ -183,8 +193,8 @@ updated: 2026-12-15
 > > - **智力外流批判论** 担忧发展中国家最顶尖的高科技与管理人才通过留学滞留发达国家，造成本土公共教育投资流失与核心技术人才断层。
 > > - **智力环流共生论** 强调当代留学生通过跨国联合科研、离岸孵化、短期讲学及返国创业构建起双向流动的智力网络，促进原籍国与全球前沿科技深度融合。
 >
-> > [!axis] 全球视野赋能 vs 文化[[Alienation|异化]]脱嵌
-> > - **世界公民培育论** 认为跨文化留学经历打破了狭隘的民族国家中心主义，塑造包容、多元且具备全球胜任力的公民素养。
+> > [!axis] [[Global Perspectives|全球视野]]赋能 vs 文化[[Alienation|异化]]脱嵌
+> > - **世界公民培育论** 认为跨文化留学经历打破了狭隘的民族国家中心主义，塑造包容、多元且具备[[Global Competence|全球胜任力]]的公民素养。
 > > - **本土情境脱嵌论** 指出过度西方化的学术训练可能导致部分留学生脱离本土经济与社会实际需求，在返国后出现制度适应不良与知识水土不服。
 >
 > > [!axis] 高阶精英学术深造 vs 应用技术本科流动
@@ -194,7 +204,7 @@ updated: 2026-12-15
 > > - **实用技能合作论（[[Argument_Nordtveit_2011_IJED|Nordtveit, 2011]]）** 强调发展中国家基础设施与工业化亟需大量懂技术的应用型本科人才，但必须同步建立属地化就业衔接机制以防范知识闲置。（pp. 101–103）
 
 > [!warning|limits] 适用局限
-> 出国留学特指个体的跨国地理流动；不能推导为只要有跨国流动即可自动达成跨文化理解，其实际收益高度取决于学习者原有的语言储备、目标国的包容程度以及跨文化交往设计的深度。
+> 出国留学特指个体的跨国地理流动；不能推导为只要有跨国流动即可自动达成[[Intercultural Understanding|跨文化理解]]，其实际收益高度取决于学习者原有的语言储备、目标国的包容程度以及跨文化交往设计的深度。
 
 ---
 
@@ -229,7 +239,7 @@ updated: 2026-12-15
 > | [[Argument_Zheng_2023_ShanghaiSanlian_Ch01\|郑雅君 (2023, p. 79)]]；潘昆峰和刘佳辰 (2018) | 首都高校本科生毕业追踪调研面板数据 | 计量回归分析（控制背景变量） | 初次就业起薪工资溢价率 | 控制个人、家庭、学校与在校表现等多重变量后，留学归国研究生相比国内读研群体的初次就业起薪溢价率约为 25% | — | 揭示文凭通胀下留学经历作为防御性竞争与劳动力市场筛选信号的经济回报机制，受限于自费留学的家庭经济门槛 |
 > | [[Argument_Nordtveit_2011_IJED\|Nordtveit (2011)]] | 喀麦隆赴华留学与教育合作项目（1993–2009 年） | 质性单国度[[Case Study\|案例研究]]（31 位[[Elite Interview\|关键知情人访谈]]与实地考察） | 奖学金配额、申请人数及短期培训规模 | 2009 年提供 40 个全额奖学金名额（申请者超 350 人，跃居喀第一大奖学金供给国）；年培训 100–110 名技术人员与公务员；2009 年底[[Confucius Institute\|孔院]]注册学员约 3000 人；微生物联合培养 28 名硕博研究生 | — | 揭示以本科实用技术为核心的双边留学生吸纳特征，以及中资企业自带劳工引发的归国对口就业脱节边界（pp. 101–105） |
 > | [[Argument_Bunnell_2019_Emerald_Ch03\|Bunnell (2019, Ch. 3, pp. 80–81, 89)]] | 中国出国留学与归国趋势（1987–2017 年） | 二手官方与市场数据追踪 | 出国留学人数、归国人数与归国率 | 2017 年中国出国留学 60.8 万人、归国 48.09 万人，归国率达 79%（1987 年仅为 5%） | — | 归国高学历家长成为中国一线及非高端 [[Globalised English Medium of Instruction Schools\|GEMIS]] 的重要新增消费群体 |
-| [[Argument_Bunnell_2019_Emerald_Ch04\|Bunnell (2019, Ch. 4, pp. 106–107)]] | 越南出国留学外流与外资学校政策（2011–2014 年） | 二手官方与行业统计追踪 | 留学生外流规模与归国率 | 2014 年越南出国留学达 11 万人；2011 年越南教育与培训部公布高达 70% 留学生毕业后不归 | — | 促使越南拟修订第 73 号法令引入国际学校以将人才外流转化为人才循环 |
+| [[Argument_Bunnell_2019_Emerald_Ch04\|Bunnell (2019, Ch. 4, pp. 106–107)]] | 越南出国留学外流与外资学校政策（2011–2014 年） | 二手官方与行业统计追踪 | 留学生外流规模与归国率 | 2014 年越南出国留学达 11 万人；2011 年越南教育与培训部公布高达 70% 留学生毕业后不归 | — | 促使越南拟修订第 73 号法令引入[[International Schools\|国际学校]]以将人才外流转化为人才循环 |
 
 ---
 
@@ -258,4 +268,4 @@ updated: 2026-12-15
 > - [[Argument_Anderson_2016_Verso_Ch09|(Anderson, 2016, p. 163)]] — 阐明20世纪中叶第三世界殖民地留学生在宗主国大都会（巴黎）吸纳欧洲革命模件与政治组织规范的历史机制。
 > - [[Argument_Zheng_2023_ShanghaiSanlian_Ch01|郑雅君 (2023)]] — 系统梳理中国名校学子借由出国留学抵御文凭贬值的机制，引证实证研究确证控制家庭与学业背景后留学归国研究生的初次就业起薪溢价率约为 25%（p. 79）。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示中国 79% 留学归国率拉动本地国际学校需求，以及越南 11 万留学外流与 70% 不归率对引智政策的推动（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 80–81]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 106–107]]）。
-> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 考察 12 岁赴澳寄宿留学的韩国女生经历，揭示家长以欧美大学升学为导向送子女留学时，学生在东道国校园面临的思乡与文化失调。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 考察 12 岁赴澳寄宿留学的韩国女生经历，揭示家长以欧美大学升学为导向送子女留学时，学生在东道国校园面临的思乡与[[Cultural Dissonance|文化失调]]。
