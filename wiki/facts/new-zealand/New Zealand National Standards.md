@@ -47,7 +47,7 @@ related_arguments:
 confidence: high
 status: completed
 created: '2026-05-06'
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 ---
@@ -103,6 +103,7 @@ updated: 2026-11-11
 > - **推动[[Learning Gain|增值评价]]理念普及** 促使新西兰中小学广泛关注学业进步轨迹，普及了利用评估工具指导日常教学的意识。[[Argument_Hattie_2010_NZJES|(Hattie, 2010, pp. 92–93)]]
 > - **综合教师判断[[Reliability|信度]]缺失** 缺乏全国统考参照系使得教师主观判断在校际间存在巨大方差，导致统计汇总数据失真，未能提供可靠的全国宏观监测基线。
 > - **政策阻抗与课程窄化效应** 外部高风险问责引发教师群体抵制，部分学校出现压缩艺术与体育课时、集中精力应付读写测验的课程窄化倾向。
+> - **课外补习与课程外包扩张** 国家标准一方面刺激了校外商业补习（如 Kip McGrath、Numberworks）与课后托管（如 sKids）需求，另一方面迫使学校压缩非标准学科的经费、师培与课时，为外部私营课程供应商腾出市场空间；2017 年废除强制报告后，围绕标准形成的商业补习与测评生态随之削弱。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 
 ---
 
@@ -137,3 +138,8 @@ updated: 2026-11-11
 > | [[Strategic Compliance]] | 概念 | 记录各校董事会与教师在抵制高风险排名的同时维持最低限度形式合规的策略。 |
 > | [[Critic and Conscience of Society]] | 概念 | 激发新西兰学界关于学者介入国家标准论争应承担何种公共伦理角色的思想大论战。 |
 > | [[Assessment Tools for Teaching and Learning]] | 工具 | 官方推荐用于辅助教师开展国家标准综合判断的核心[[Formative Assessment\|形成性评估]]工具。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 揭示国家标准在小学挤压非核心学科课时与师培经费，刺激校外商业补习与课后托管需求并助推外部课程外包常态化。

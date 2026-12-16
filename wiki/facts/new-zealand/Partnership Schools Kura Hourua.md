@@ -54,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -99,7 +99,7 @@ updated: 2026-12-07
 >   工党领导的新政府上台后，特许学校政策被作为破坏公共教育公平的典型而迅速废止。
 >
 >   - **2017 年 10 月** 杰辛达·阿德恩（Jacinda Ardern）领导的工党-优先党联合政府成立，将废除特许学校列入百日施政承诺。
->   - **2018 年 10 月** 国会通过教育修正法案，正式废除 PSKH 法律条款；全部现存特许学校在 2018 年底前被迫转制为指定性质公立学校（Designated Character Schools）或整合学校（State-Integrated Schools），彻底终结了公费私营商业特许实验。
+>   - **2018 年 10 月** 国会通过教育修正法案，正式废除 PSKH 法律条款；全期共宣布的 17 所伙伴学校中，除 1 所被关闭、3 所未推进外，其余及 2 所尚未以伙伴学校名义开学的学校在一年内借助 1975 年《[[Private Schools Conditional Integration Act 1975|私立学校有条件整合法案]]》转制为公立整合学校或指定性质公立学校，期间部分毛利群体对取消伙伴学校提出抗议。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 
 ---
 
@@ -146,3 +146,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 对 PSKH 的政治起源、去规制特权、赞助商结构及合同终止危机进行了系统实证调查。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 梳理全期宣布的 17 所伙伴学校去向（1 所关闭、3 所未推进、2 所未开学即转制）及 2018 年借 1975 年整合法案完成转制的过程与毛利群体抗议。
