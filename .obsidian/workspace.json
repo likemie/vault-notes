@@ -4,22 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "1f89e28959118c6c",
+        "id": "575b7e485cc41856",
         "type": "tabs",
         "children": [
           {
-            "id": "84530f8744b308a7",
+            "id": "b44d712078a850c0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "output/论文修改/张玉娴 知识论作为元课程：AI时代课程重构的一种设想（修改稿）.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "张玉娴 知识论作为元课程：AI时代课程重构的一种设想（修改稿）"
+              "title": "新标签页"
             }
           }
         ]
@@ -239,8 +234,10 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "84530f8744b308a7",
+  "active": "b44d712078a850c0",
   "lastOpenFiles": [
+    "output/related-updates/Argument_Steiner-Khamsi_2018_JCS-2c0c34de/batch-017/result.json",
+    "output/论文修改/张玉娴 知识论作为元课程：AI时代课程重构的一种设想（修改稿）.md",
     "output/related-updates/Argument_Steiner-Khamsi_2018_JCS-2c0c34de/batch-016/result.json",
     "output/related-updates/Argument_Steiner-Khamsi_2018_JCS-2c0c34de/batch-015/result.json",
     "output/related-updates/Argument_Steiner-Khamsi_2018_JCS-2c0c34de/batch-014/result.json",
@@ -251,7 +248,6 @@
     "output/related-updates/Argument_Steiner-Khamsi_2018_JCS-2c0c34de/batch-009/result.json",
     "output/related-updates/Argument_Steiner-Khamsi_2018_JCS-2c0c34de/batch-008/result.json",
     "output/related-updates/Argument_Steiner-Khamsi_2018_JCS-2c0c34de/batch-007/result.json",
-    "output/related-updates/Argument_Steiner-Khamsi_2018_JCS-2c0c34de/batch-006/result.json",
     "output/人工智能时代的科研范式变革与人文社会科学的未来.md",
     "output/文科何为？——人工智能时代的科研范式变革与价值重估（原稿精修版）.md",
     "output/文科何为？——人工智能时代的科研范式变革与价值重估.md",
@@ -286,7 +282,6 @@
     "output/ib-lecture/design-demos/polish-log.md",
     "output/ib-lecture/IB_逐页讲稿与出处.md",
     "file:/private/var/spool/pdfwriter/shaoyangwu/第三节/IB_国际课程讲座_30页逐页讲稿.md",
-    "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
     "未命名.canvas"
   ]
 }
