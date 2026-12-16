@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
@@ -68,7 +68,7 @@ updated: 2026-12-14
 ---
 
 > [!org-evolution] 组织发展历程
-> - **1934–1988** **草创奠基与独立法定地位确立**
+> - **1934–1988** **初创与独立法定地位确立**
 > 
 >   在跨国慈善基金与本土学界推动下创设，历经立法转型为国家法定学术智库；
 > 
@@ -79,6 +79,7 @@ updated: 2026-12-14
 > 
 >   在《明日学校》推行激进市场化分权背景下，承担全系统独立纵向监测职能；
 > 
+>   - **1997–1998** 转向[[New Public Management|新公共管理]]购买协议与绩效合同模式，按外部客户采购逻辑开展研究。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 >   - **1999** 发布[[Cathy Wylie|凯茜·怀利]]（Cathy Wylie）主持的十年追踪评估《十年回顾：学校如何看待教育改革》（*Ten years on: How schools view educational reform*），系统揭露 87% 校长面临的经费不足与恶性竞争困境，为国家政策转向微观教学提供关键依据（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 120]]）。
 > 
 > - **2003–至今** **循证中介与国家重[[China Integrated Circuit Industry Investment Fund|大基金]]运营**
@@ -136,3 +137,8 @@ updated: 2026-12-14
 > | [[Best Evidence Synthesis]] | 事实 (项目) | 与新西兰教育部[[Research Synthesis\|证据综合]]项目协同，为国家教育提供实证依据。 |
 > | [[Education Review Office]] | 事实 (组织) | 同为新西兰教育质量保障生态的法定机构，分别承担独立科研与外部视导职能。 |
 > | [[Australian Council for Educational Research]] | 事实 (组织) | 大洋洲[[Regionness\|区域性]]质相同的国家级教育研究与测评法定智库。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 记录 NZCER 在 1997–1998 年度转向新公共管理购买协议与绩效合同模式、按外部客户采购逻辑开展研究的历史节点。

@@ -67,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
@@ -103,7 +103,8 @@ updated: 2026-12-08
 >   深化与跨国[[Venture Philanthropy|风险慈善]]基金和国际[[OECD|经合组织]]的连接，成为[[Neoliberalism|新自由主义]]教师教育改革的样板节点。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 54, 57)]]
 >
 >   - **2015 年 10 月** TFNZ 与 Teach for All 在奥克兰联合主办全球年会（Teach for All Global Conference），汇聚来自 43 个国家的 200 余名全球教育中介代表；[[OECD]] 教育与技能司长[[Andreas Schleicher|安德烈亚斯·施莱歇尔]]（Andreas Schleicher）等国际政要出席发表主旨演讲。
->   - **2016 年** 累计招募学员达到 74 名，其中 42% 承担 STEM 学科教学，原住民毛利学员占 16%，太平洋岛民学员占 11%。
+>   - **2016 年** 累计招募学员达到 74 名，其中 42% 承担 STEM 学科教学，原住民毛利学员占 16%，太平洋岛民学员占 11%；同年获准扩招，随后合作培养机构由奥克兰大学转向 UNITEC 旗下的 The Mind Lab（Jones, 2016）。
+>   - **2017 年后** 工党联合政府执政后，因应中学 STEM 师资短缺仍继续追加资助 TFNZ，并任命 TFNZ 负责人杰伊·奥尔纳特（Jay Allnutt）进入政府教育审查与咨询组。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 
 ---
 
@@ -179,3 +180,4 @@ updated: 2026-12-08
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 对 TFNZ 的资金来源、跨国对冲基金背景、公私合作成本及去专业化机制进行了全面批判性解构。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 补充 TFNZ 2016 年扩招、培养合作转向 The Mind Lab 及 2017 年工党执政后因中学 STEM 师资短缺继续获资助与进入政府咨询组的延续轨迹。
