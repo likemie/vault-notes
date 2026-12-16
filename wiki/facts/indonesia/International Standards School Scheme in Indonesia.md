@@ -60,7 +60,7 @@ updated: 2026-12-16
 
 > [!policy-design] 方案设计
 > - **九项质量保障标准** 获批的完整国际标准学校必须满足九项严格的质量保障要求，核心包括在数学与自然科学课程中使用[[English as a Medium of Instruction|英语作为教学语言]]，以及获得来自任意 [[OECD]] 成员国学校认证机构的认证（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 600–601]]）。
-> - **双边国别式跨国认证** 与哈萨克斯坦或蒙古直接对接[[International Baccalaureate|国际文凭组织]]或[[Cambridge Assessment International Education|剑桥大学国际考评部]]不同，印尼采用的是双边、国别特定的认证规则，只要借用的国家课程标准源自某一 OECD 成员国即具备认证资格。
+> - **双边国别式跨国认证** 与哈萨克斯坦或蒙古直接对接[[International Baccalaureate|国际文凭组织]]或[[Cambridge Assessment International Education|剑桥大学国际考评部]]不同，印尼实行的是双边、国别特定的认证规则，只要借用的国家课程标准源自某一 OECD 成员国即具备认证资格。
 > - **低收入群体配额与级联扩散机制** 政策规定国际标准学校必须从低收入家庭招收至少 20% 的学生以兼顾公平，同时借助师资“级联培训”（train-the-trainers）与同伴培训向学区内周边学校扩散经验（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]）。
 
 ---
