@@ -9,9 +9,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: "商业市场情报与数据研究机构"
 headquarters: "英国牛津郡（Oxfordshire, UK）；曼谷设分支"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[School Choice]]"
   - "[[Post-ideal Mode]]"
+  - "[[Transnational Accreditation]]"
 related_theories:
   - "[[Dual-Guarantees Thesis]]"
 related_methods:
@@ -44,12 +45,13 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
   - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch05]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -68,7 +70,7 @@ updated: 2026-12-15
 > - **2010 年 3 月 — 早期全球市场统计发布** [[Tristan Bunnell|邦内尔]]在研究[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）[[Class Consciousness|阶级意识]]形成时已引用其全球国际学校统计作为宏观背景基线。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010, p. 352)]]
 > - **2013–2016 年 — 课程结构与增长[[Discourse|话语]]传播** 2013 年 8 月统计显示数据库中四分之一学校开设国际普通中等教育证书（IGCSE）课程；2016 年 3 月录得全球 8,257 所学校与逾 437 万名学生（Gaskell, 2016, p. 24），其机构发言亦在媒体中被援引为“每年稳定保持 9% 至 10% 增长”的抗衰退商业叙事（Custer, 2016）。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 21, 40)]]
 > - **2017 年 9–12 月 — 亚洲中心化与 2000–2017 年基准发布** 2017 年 9 月预测中国大陆 [[Globalised English Medium of Instruction Schools|GEMIS]] 在校生将从 47.5 万增至 2022 年的 88.1 万；12 月 17 日发布 2000 至 2017 年全套统计与分区域数据，显示全球学校数、学生数、师资与学费收入实现跨越式倍增。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 16, 22–26)]]
-> - **2018 年 7–11 月 — 9,400 校基线、认证率与升学路径报告** 2018 年 4 月数据库在一年内净增 704 校（76% 位于亚洲及中东），7 月学校总数达 9,400 所；9 月发布认证报告揭示全球仅约 2,100 所（约 21%）获得国际认证；11 月发布《从国际学校走向大学的路径》（*Pathway from International School to University*）报告，指出全球 90% 国际高中毕业生进入大学深造。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 16–17, 37)]]；[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 58)]]
+> - **2017–2018 年 7–11 月 — 9,318 至 9,400 校基线、2025 年预测与升学路径报告** 2017/18 年《全球报告》录得全球注册国际学校 9,318 所（较 1969 年 372 所大幅增长），并预测到 2025 年将新建近 6,000 所、总数达 15,100 所；2018 年 4 月数据库一年内净增 704 校（76% 位于亚洲及中东），7 月学校总数达 9,400 所；9 月发布认证报告揭示全球仅约 2,100 所（约 21%）获得国际认证；11 月发布《从国际学校走向大学的路径》（*Pathway from International School to University*）报告，指出全球 90% 国际高中毕业生进入大学深造。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 16–17, 37)]]；[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, p. 58)]]；[[Argument_Steiner-Khamsi_2018_JCS|(Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 595–596)]]
 
 ---
 
@@ -111,3 +113,4 @@ updated: 2026-12-15
 > | [[Argument_Bunnell_2019_Emerald_Ch03\|Bunnell (2019, Ch. 3)]] | 援引 ISC Research 2017 年中国国别报告（807 校、31.2 万生、民办支出占比 4% 及百万富翁与新生儿数据）与 2018 年官网论述，剖析需求侧增长动因（pp. 76–77, 91–93）。 |
 > | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 早期引用 ISCResearch.com 2010 年 3 月全球统计数据，呈现国际文凭在跨国商业学校扩张中的宏观背景（p. 352）。 |
 > | [[Argument_Bunnell_2019_Emerald_Ch05\|Bunnell (2019, Ch. 5)]] | 指出其对非洲、俄罗斯与东欧覆盖不足构成报道失真源头之一，并重申 2018 年 9 月仅约 21%（约 2,100 所）获认证而约 80% 隐于视野之外（pp. 126, 132）。 |
+> | [[Argument_Steiner-Khamsi_2018_JCS\|Steiner-Khamsi & Dugonjić-Rodwin (2018)]] | 援引 ISC 2017/18 年《全球报告》（9,318 所国际学校，较 1969 年 372 所激增，预测 2025 年达 15,100 所），作为公立学校引入[[Transnational Accreditation\|跨国认证]]扩张的宏观背景（pp. 595–596）。 |

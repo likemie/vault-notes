@@ -9,10 +9,10 @@ aliases:
 summary: "国际文凭为 16–19 岁学生设计的两年制大学预科课程，由六学科组加知识论、拓展论文与创造行动服务三项核心要素组成，在跨学科批判性思维教学、大学入学承认、公立校普及与在线交付改革间持续调适。"
 type: concept
 domain: "curriculum"
-related_count: 45
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 57
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/curriculum
   - theme/critical-thinking
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Extended Essay]]"
   - "[[Creativity, Action, Service]]"
   - "[[Critical Thinking]]"
+  - "[[Cultural Capital]]"
   - "[[IB Learner Profile]]"
   - "[[Epistemology]]"
   - "[[Learner Autonomy]]"
@@ -33,6 +34,8 @@ related_concepts:
   - "[[Ways of Knowing]]"
   - "[[Areas of Knowledge]]"
   - "[[Mimesis]]"
+  - "[[Cultural Dissonance]]"
+  - "[[International-mindedness]]"
   - "[[Global Perspectives]]"
   - "[[Whole Person Education]]"
   - "[[Variable]]"
@@ -40,7 +43,8 @@ related_concepts:
   - "[[Academic Self-Concept]]"
   - "[[College Retention]]"
   - "[[Philosophical Aesthetics]]"
-  - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[Global Competence]]"
+  - "[[Socioeconomic Status]]"
 related_theories:
   - "[[Explicit Critical Thinking Instruction]]"
 related_methods:
@@ -57,22 +61,30 @@ related_facts:
   - "[[IB Middle Years Programme]]"
   - "[[IB Career-related Programme]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
+  - "[[My School Website]]"
+  - "[[Australian Curriculum, Assessment and Reporting Authority]]"
   - "[[National Center for Education Statistics]]"
+  - "[[PISA]]"
 related_arguments:
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
   - "[[Argument_Bunnell_2010_Discourse]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
   - "[[Argument_Lakhani_2012_AKUIED]]"
   - "[[Argument_Zemplen_2007_SciEduc]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
   - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Cole_2015_AJE]]"
   - "[[Argument_Zhang_2021_SFE]]"
+  - "[[Argument_Windle_2019_Discourse]]"
   - "[[Argument_Resnik_2019_CSE]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
 confidence: medium
 status: draft
 created: 2026-07-01
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -83,7 +95,7 @@ updated: 2026-12-15
 > [!concept-lens|notitle] 概念透镜
 > - **含义** IBDP 的核心结构特征是学科学习与跨学科核心要素并行。TOK 要求学生反思知识本质，EE 要求完成 4,000 字独立研究，CAS 要求参与社区服务与创造活动。
 > - **用途** IBDP 以显性的[[Critical Thinking|批判性思维]]教学（尤其是 TOK 课程）作为区别于其他大学预科课程的关键特征；教师被鼓励在各学科中发展学生的批判性思维，促进 TOK 学习的跨学科迁移。
-> - **边界** IBDP 有别于 IB 整体（IB 还包括小学项目 [[IB Primary Years Programme|PYP]]、中学项目 [[IB Middle Years Programme|MYP]] 与职业相关课程 [[IB Career-related Programme|CP]]）。DP 的批判性思维培养依赖 TOK 课程和全校实施方式的配合，课程框架本身不自动保证效果；IB [[IB Learner Profile|学习者培养目标]]将探究者、思考者、风险承担者、反思者和创造者等角色作为培养方向，在 TOK 课程中通过[[Epistemology|认识论]]训练具体实践，支撑[[Learner Autonomy|学习者自主性]]的发展。[[Argument_Lakhani_2012_AKUIED|(Lakhani, 2012, pp. 177–178)]]
+> - **边界** IBDP 有别于 IB 整体（IB 还包括小学项目 [[IB Primary Years Programme|PYP]]、中学项目 [[IB Middle Years Programme|MYP]] 与职业相关课程 [[IB Career-related Programme|CP]]），也有别于同阶段按单科选修的 IB 证书项目（Certificates）：后者收费与学业门槛更低，经济与[[Cultural Capital|文化资本]]相对薄弱的学校往往更多呈报单科证书考生；即便采用完整文凭，在厄瓜多尔等预算受限体制下也会收缩为固定选科的脚本化课程（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 596, 599]]）。DP 的批判性思维培养依赖 TOK 课程和全校实施方式的配合，课程框架本身不自动保证效果；IB [[IB Learner Profile|学习者培养目标]]将探究者、思考者、风险承担者、反思者和创造者等角色作为培养方向，在 TOK 课程中通过[[Epistemology|认识论]]训练具体实践，支撑[[Learner Autonomy|学习者自主性]]的发展。[[Argument_Lakhani_2012_AKUIED|(Lakhani, 2012, pp. 177–178)]]
 
 ---
 
@@ -102,7 +114,7 @@ updated: 2026-12-15
 > **TOK 双重角色与评估框架三重困境** TOK 同时承担作为批判性思维独立空间（鼓励学生自由质疑包括科学权威在内的一切知识主张）与作为科学科目补充强化（帮助学生理解科学认识论地位）两项难以兼容的任务：若迁就科学科目则须妥协批判自由，若认真对待批判性思维则难以维护科学权威（pp. 179–181）。此外，TOK 评估本身制造了三重嵌套困境（pp. 171–174）：其一，框架问题（Framework-Problem），TOK 自创[[Ways of Knowing|认知方式]]与[[Areas of Knowledge|知识领域]]等术语作为评分依据，促使学生套用术语[[Mimesis|模仿]]批判语气，难以容纳[[Bruno Latour|布鲁诺·拉图尔]]式另类推理风格；其二，黑箱化（Black-Boxing），课程审查过度聚焦细化评分描述符而边缘化“是否测对目标”的根本问题；其三，批判性思维问题，课程未明确界定所期待的反思判断层次，高中生推理能力可能达不到隐含期望。[[Argument_Zemplen_2007_SciEduc|(Zemplén, 2007, pp. 171–174, 179–181)]]
 
 > [!claim] [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]]
-> **西方人文主义理性规范与非西方学习传统的文化失调** IBDP 及其 TOK 课程将 16 世纪以来的西方批判理性预设为普世标准并反对记忆型学习，使承袭记忆与权威尊重传统的非西方学生承受剧烈的认识论冲突；同时，语言与 TOK 课程内容长期聚焦欧美与澳洲议题，即使在后殖民岛国学校也难以纳入本土知识，令学生将国际情怀体验为西方情怀。[[Argument_Poonoosamy_2018_JRIE|(Poonoosamy, 2018)]]
+> **西方人文主义理性规范与非西方学习传统的[[Cultural Dissonance|文化失调]]** IBDP 及其 TOK 课程将 16 世纪以来的西方批判理性预设为普世标准并反对记忆型学习，使承袭记忆与权威尊重传统的非西方学生承受剧烈的认识论冲突；同时，语言与 TOK 课程内容长期聚焦欧美与澳洲议题，即使在后殖民岛国学校也难以纳入本土知识，令学生将[[International-mindedness|国际情怀]]体验为西方情怀。[[Argument_Poonoosamy_2018_JRIE|(Poonoosamy, 2018)]]
 
 ---
 
@@ -146,7 +158,7 @@ updated: 2026-12-15
 > | [[Argument_Zhang_2021_SFE\|张玉娴等 (2021)]] | 2008–2014 年美国公立学校 IB 考生（提供 IBDP 的公立校由 467 所增至 679 所，转引 SRI Education） | 多年趋势追踪（2008–2014 年） | 低收入参与率、考试均分、文凭率、升学率与毕业率 | 低收入 IBDP 学生由 2,173 人增至 6,155 人（15%→23%），均分 4.46→4.42（满分 7 分），文凭率 70%→68%；低收入 4 年制立即升学率 71%→76%（2 年制 3%→6%），2008 届 1 年/2 年保留率 90%/82%，4 年/6 年毕业率 51%/72%（高收入 66%/82%） | 2013 年全美 4 年制立即升学率 44%、低收入总体 46%；全美 4 年制 1 年保留率 79%；2006 届全美 4 年/6 年毕业率 39%/59% | 低收入学生在科学（<3.5）、数学、个人与社会、艺术（略低于 4）存在短板，在 TOK 与 EE 表现较好，与高收入同龄人差距仍显著 |
 > | [[Argument_Wu_2022_SFE\|伍绍杨等 (2022, p. 75)]] | 芝加哥公立学校 1.5 万名学生（转引 Saavedra, 2014） | 队列[[Cohort Study\|追踪研究]]（控制先前学业能力、家庭收入、性别与种族） | 高中毕业率、ACT 成绩与两年制大学入学率 | 高中毕业率提高 20%，ACT 成绩提高 0.54 个标准差，两年制大学入学率提高 38% | 控制背景变量后的同城非 DP 公立校学生 | 准实验控制设计，主要反映美国大城市公立学区情境 |
 > | [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] | 美国 12 所高校 92 名 IBDP 毕业生（转引 Duevel, 1999） | 毕业生去向追踪 | 职业领域分布与社区服务参与率 | 四分之三（约 75%）进入科学、技术或商业领域，几乎同等比例参与社区服务 | — | 职业分类较为粗略，未报告对照组对比数据 |
-> | [[Argument_Windle_2019_Discourse\|Windle and Maire (2019)]] | 墨尔本 12 所 IBDP 学校（10 所私立、2 所公立）与 4 所学术选拔性公立学校；巴西 2016–2017 年 IBDP 考生 | 行政与考试统计比较（My School、ACARA、VCAA、IB 统计公报） | 非英语家庭背景比例（LBOTE）、最高/最低社会经济四分位占比、VCE 40 分以上比例、生均资源（A\$）、考生国籍比例 | 墨尔本 IB 校 LBOTE 仅 33%（公立选拔校 82%），最高 SES 占 63%、生均资源 A\$21,842（私立 IB 达 A\$24,128）；2016 年 11 月澳洲 2,281 名考生中 1,873 名为澳籍；巴西 2016–2017 年合计仅 715 名本土校考生 | 全州 VCE 40+ 占比 9%、全国顶/底 SES 各 25%、全国生均资源 A\$13,322 | 描述性学校层统计对比，未控制个体层面的家庭选择偏误 |
+> | [[Argument_Windle_2019_Discourse\|Windle and Maire (2019)]] | 墨尔本 12 所 IBDP 学校（10 所私立、2 所公立）与 4 所学术选拔性公立学校；巴西 2016–2017 年 IBDP 考生 | 行政与考试统计比较（[[My School Website\|My School]]、[[Australian Curriculum, Assessment and Reporting Authority\|ACARA]]、VCAA、IB 统计公报） | 非英语家庭背景比例（LBOTE）、最高/最低社会经济四分位占比、VCE 40 分以上比例、生均资源（A\$）、考生国籍比例 | 墨尔本 IB 校 LBOTE 仅 33%（公立选拔校 82%），最高 SES 占 63%、生均资源 A\$21,842（私立 IB 达 A\$24,128）；2016 年 11 月澳洲 2,281 名考生中 1,873 名为澳籍；巴西 2016–2017 年合计仅 715 名本土校考生 | 全州 VCE 40+ 占比 9%、全国顶/底 SES 各 25%、全国生均资源 A\$13,322 | 描述性学校层统计对比，未控制个体层面的家庭选择偏误 |
 
 ---
 
@@ -172,6 +184,7 @@ updated: 2026-12-15
 > - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 比较五国大学承认 DP 作为独立入学资格的谈判机制，说明集权体制考试壁垒与分权体制留存率转译对项目扩张的影响。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 整合威斯康辛大学、[[National Center for Education Statistics|NCES]] 与 SRI Education 数据，评估美国公立学校尤其是 Title I 学校中 IBDP 毕业生的大学入学、保留、毕业率及低收入群体表现。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理 DP 面对大学入学标准挤压的 1996 年跨学科改革、后续英[[Philosophical Aesthetics|美学]]术表现证据及 MYP/PYP/CP 的分流作用。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 记录 IBDP 在全球及英格兰的消长、曼谷帕塔纳名校聚群，及 PISA 全球胜任力下 CAS 体验式学习的潜在优势（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, p. 113]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 记录 IBDP 在全球及英格兰的消长、曼谷帕塔纳名校聚群，及 [[PISA]] [[Global Competence|全球胜任力]]下 CAS 体验式学习的潜在优势（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, p. 113]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 剖析两名 17 岁 IBDP 女生在澳洲与印度洋岛国的课程体验，揭示 TOK 批判理性规范与欧美中心选材引发的文化失调。
-> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 基于墨尔本与巴西统计数据，揭示 IBDP 在澳大利亚主要服务于本地高社会经济地位白人私立学校，而非跨国流动家庭。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 基于墨尔本与巴西统计数据，揭示 IBDP 在澳大利亚主要服务于本地高[[Socioeconomic Status|社会经济地位]]白人私立学校，而非跨国流动家庭。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 统计 2012 至 2017 年全球 DP 学校由 2,346 所增至 3,101 所，对比完整文凭与低成本单科证书分化及厄瓜多尔公立校脚本化选科现实（pp. 596, 599）。

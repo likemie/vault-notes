@@ -15032,6 +15032,8 @@
     "Jules et al., 2021": "Jules et al., 2021",
     "Julia Kwong (2004)": "Julia Kwong, 2004",
     "Julia Kwong, 2004": "Julia Kwong, 2004",
+    "Julia Resnik (2016)": "Julia Resnik, 2016",
+    "Julia Resnik, 2016": "Julia Resnik, 2016",
     "Julian Higgins & Simon Thompson (2002)": "Julian Higgins & Simon Thompson, 2002",
     "Julian Higgins & Simon Thompson, 2002": "Julian Higgins & Simon Thompson, 2002",
     "Julian Nida-Rümelin (2011)": "Julian Nida-Rümelin, 2011",
@@ -24890,8 +24892,10 @@
     "Rodríguez-Málaga, 2021a": "Rodríguez-Málaga, 2021b",
     "Rodríguez-Málaga, 2021b": "Rodríguez-Málaga, 2021b",
     "Rodwin (2014)": "Rodwin, 2014",
+    "Rodwin (2018)": "Rodwin, 2018",
     "Rodwin, 2014": "Rodwin, 2014",
     "Rodwin, 2014a": "Rodwin, 2014",
+    "Rodwin, 2018": "Rodwin, 2018",
     "Rogde et al. (2019)": "Rogde et al., 2019",
     "Rogde et al., 2019": "Rogde et al., 2019",
     "Roger Dale (2005)": "Roger Dale, 2005",
@@ -145011,6 +145015,21 @@
       ],
       "title": ""
     },
+    "Julia Resnik, 2016": {
+      "aliases": [
+        "Julia Resnik, 2016",
+        "Julia Resnik (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Julia Resnik, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+      ],
+      "title": ""
+    },
     "Julian Higgins & Simon Thompson, 2002": {
       "aliases": [
         "Julian Higgins & Simon Thompson, 2002",
@@ -213741,6 +213760,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
+        "wiki/persons/global/Julia Resnik.md",
         "wiki/theories/comparative-education/Actor-Network Theory.md"
       ],
       "title": "The development of the International Baccalaureate in Spanish speaking countries: A global comparative approach"
@@ -217557,6 +217577,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
         "wiki/concepts/sociology-of-education/Cultural Hierarchy.md"
+      ],
+      "title": ""
+    },
+    "Rodwin, 2018": {
+      "aliases": [
+        "Rodwin, 2018",
+        "Rodwin (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rodwin, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/global/Julia Resnik.md"
       ],
       "title": ""
     },

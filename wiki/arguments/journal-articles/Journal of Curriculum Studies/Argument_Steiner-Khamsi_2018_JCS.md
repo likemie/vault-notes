@@ -68,6 +68,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Pierre Bourdieu]]"
+  - "[[Julia Resnik]]"
   - "[[Leonora Dugonjić-Rodwin]]"
   - "[[Andreas Schleicher]]"
 related_facts:
@@ -87,14 +88,13 @@ related_facts:
   - "[[Bill & Melinda Gates Foundation]]"
   - "[[TIMSS]]"
   - "[[PIRLS]]"
-  - "[[National Education]]"
 related_arguments: []
 sources:
   - "[[sources/Steiner-Khamsi_2018_JCS/Steiner-Khamsi_2018_JCS|Steiner-Khamsi_2018_JCS]]"
 part_of:
 status: active
 created: 2026-12-15
-updated: 2026-12-16
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Steiner-Khamsi_2018_JCS"
@@ -134,7 +134,7 @@ issuing_organization: ""
 > |---|---|
 > | **跨国认证**<br>[[Transnational Accreditation]] | 界定国际私立机构对公立学校课程的正式认证及 [[PISA]] 对国家教育体系的象征性背书权力。 |
 > | **符号商品经济与[[Candidate Capital\|考生资本]]**<br>[[Candidate Capital]] | 借助[[Pierre Bourdieu\|皮埃尔·布迪厄]]（Pierre Bourdieu）的符号商品理论，剖析国际文凭学校基于年资、规模、生源与文凭形态形成的结构性裂隙。 |
-> | **行动者网络集合体类型学**<br>[[Actor-Network Theory]] | 援引 Resnik (2016) 基于经费来源与决策主体的划分，区分[[International Baccalaureate\|国际文凭]]（International Baccalaureate, IB）私立、IB 公立与 IB 国家三种嵌入形态。 |
+> | **行动者网络集合体类型学**<br>[[Actor-Network Theory]] | 援引[[Julia Resnik\|朱莉娅·雷斯尼克]]（Julia Resnik, 2016）基于经费来源与决策主体的划分，区分[[International Baccalaureate\|国际文凭]]（International Baccalaureate, IB）私立、IB 公立与 IB 国家三种嵌入形态。 |
 > | **[[Network Governance\|网络治理]]与[[Governing by Numbers\|数字治理]]**<br>[[Government to Governance Shift]] | 解释国家从直接供给者退位为标准制定者与监管者后，非国家行动者如何作为政策伙伴进入公共教育。 |
 > | **加国家与后国家公民区分**<br>[[Plus-National Schooling and Education]] | 借用 Buckner and Russell (2013) 的术语，判定国际认证项目究属国家体系的附加选项还是系统替代。 |
 
@@ -265,7 +265,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四　公立体系内的[[Transnational Accreditation|跨国认证]]只是加国家选项，尚未取代本国公立学校
-> 跨国认证凭借国际标签的符号权力在公立与私立学校之间划出了既定者（established）与局外人（outsiders）的界线，但它目前只是附着在[[National Education|国民教育]]体系之上的并行选项，尚未取代常规公立学校。
+> 跨国认证凭借国际标签的符号权力在公立与私立学校之间划出了既定者（established）与局外人（outsiders）的界线，但它目前只是附着在国民教育体系之上的并行选项，尚未取代常规公立学校。
 
 > [!tension] 加国家附加供给 vs. 后国家系统转型
 > - **加国家现状** 借用 Buckner and Russell (2013, p. 5) 的术语，当前由公共财政资助、或与常规学校并行、或嵌入公立轨道（如美国公立 IB 校、日本第一条学校（Article One schools）向国际课程靠拢）、或作为改革枢纽的国际课程项目，均只是附加在国民公共学校之上的选项，并未取代常规公立教育体系。
