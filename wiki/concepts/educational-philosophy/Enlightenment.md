@@ -104,7 +104,7 @@ related_facts:
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -303,6 +303,8 @@ updated: 2026-12-09
 > | [[Technological Republic]] | 概念 | 启蒙现代性与前沿科技在当代国家安全、公民美德与制度防卫中的重构形态。 |
 > | [[Technological Agnosticism]] | 概念 | 启蒙科学道德迟钝预设在当代科技精英中异化出的[[Value Neutrality\|价值中立]]与政治回避倾向。 |
 > | [[Junzi]] | 概念 | 克服启蒙科学价值虚无、为现代技术治理提供实质伦理规范的儒家君子美德。 |
+> | [[Geisteswissenschaftliche Pädagogik]] | 概念 | 德国精神科学教育学传统，通过弗利特纳《普通教育学》的深邃与赫尔巴特启蒙传统形成双峰张力。[[Argument_Peng_2024_JES\|(彭正梅, 2024, pp. 3, 12–14)]] |
+> | [[German Movement]] | 事件 | 狄尔泰与诺尔阐释的反叛启蒙理性分裂、追求生命总体性的四波德国精神文化运动。[[Argument_Peng_2024_JES\|(彭正梅, 2024, pp. 4–7)]] |
 > | [[Immanuel Kant]] | 人物 | 确立“敢于求知（Sapere aude!）”启蒙定义与理性的公共运用原则。 |
 > | [[Jean-Jacques Rousseau]] | 人物 | 奠定自然主义教育哲学与自由个性发展的启蒙先驱。 |
 > | [[Marc-Antoine Jullien]] | 人物 | 启蒙自由派学者，将启蒙理性转化为比较教育[[Questionnaire\|问卷]]表与世界和平工程。 |
@@ -324,3 +326,4 @@ updated: 2026-12-09
 > - [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] — 阐释科学教育中以证据与理性说服为核心的[[Epistemic Practices|认识论实践]]，作为启蒙民主理性在课堂中的微观实现（pp. 147–148）。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic|Karp and Zamiska (2025)]] — 结合列奥·施特劳斯哲学警示，反思启蒙科学中立导致的现代虚无主义，倡导以实质伦理重铸[[Technological Republic|技术共和国]]。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 批判比较教育延续启蒙人类例外论与追求最优假设，主张在人类世转向支持他者与三重行星认识论（pp. 437, 439, 452–453）。
+> - [[Argument_Peng_2024_JES|彭正梅 (2024)]] — 剖析狄尔泰与诺尔如何将德意志运动定位为对抗启蒙理性分裂的新时代，并对比赫尔巴特启蒙《普通教育学》的“明朗”与弗利特纳文化《普通教育学》的“深邃”（pp. 3–4, 12–14）。

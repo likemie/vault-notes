@@ -98,7 +98,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-29
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -249,6 +249,7 @@ updated: 2026-12-13
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Bildung]] | 概念 | 德意志教化传统，精神科学在教育学领域的最高育人追求。 |
+> | [[Geisteswissenschaftliche Pädagogik]] | 概念 | 承接狄尔泰精神科学与诺尔德意志运动叙事的德国教育学主流范式，由弗利特纳系统化为《普通教育学》。[[Argument_Peng_2024_JES\|(彭正梅, 2024, pp. 3–7)]] |
 > | [[Didaktik]] | 概念 | 德语教学论传统，深植于精神科学的人文阐释与规范哲学母体。 |
 > | [[Protean Episteme]] | 概念 | 普罗透斯式认识体系，卡扎米亚斯用以指称精神科学传统的多样风貌。 |
 > | [[Historical Amnesia]] | 概念 | 历史健忘症，实证主义放逐精神科学传统导致的学科历史失落。 |
@@ -267,3 +268,4 @@ updated: 2026-12-13
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 对比精神科学教育学（*Geisteswissenschaftliche Pädagogik*）与经验教育研究的范式分歧，揭示德国应对 PISA 冲击过程中精神科学传统被实证[[Output-Oriented Governance|产出导向治理]]制度性替代的历程。
 > - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 借[[Theodor Litt|特奥多尔·利特]]的精神科学教育学实践观与[[Wolfgang Brezinka|布雷钦卡]]实证纲领对照，揭示技术性目的—手段图示对儿童自主性与人际教育互动的破坏风险。
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 梳理精神科学教育学经罗特现实主义转向与布雷钦卡经验科学转向的脉络，指出可见的学习以统计数据印证了该传统对教师不可替代性的人文坚持。
+> - [[Argument_Peng_2024_JES|彭正梅 (2024)]] — 追溯狄尔泰 1867 年巴塞尔就职报告及生命哲学如何经诺尔发展为德意志运动四阶段叙事，并阐明弗利特纳《普通教育学》对精神科学教育学的系统回应。
