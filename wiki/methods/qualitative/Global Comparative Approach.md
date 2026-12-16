@@ -8,7 +8,7 @@ summary: "将行动者网络理论拓展至宏观全球尺度的比较研究取�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 24
+method_related_count: 26
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Policy Mobility]]"
   - "[[Unit of Analysis]]"
+  - "[[Global Perspectives]]"
   - "[[Epistemology]]"
   - "[[Variable]]"
   - "[[Abstract]]"
@@ -46,20 +47,21 @@ related_methods:
   - "[[Transcription in Qualitative Research]]"
   - "[[Multilevel Comparative Analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Julia Resnik]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Resnik_2019_CSE]]"
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Global Comparative Approach
-> 全球比较取向（Global Comparative Approach）是将[[Actor-Network Theory|行动者网络理论]]（Actor-Network Theory, ANT）与宏观比较研究结合的质性方法论路径。该取向由朱莉娅·雷斯尼克（Julia Resnik）在研究[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）全球扩张时提出，旨在整合学校、省市、国家与全球四个分析层级，通过比较不同国家制度情境中地方装配（[[Assemblage]]）的演变与转译结果，揭示全球教育行动者的扩张机制，从而超越传统比较教育中的[[Methodological Nationalism|方法论民族主义]]（Methodological [[Nationalism]]）[[Argument_Resnik_2019_CSE|(Resnik, 2019)]]。
+> 全球比较取向（Global Comparative Approach）是将[[Actor-Network Theory|行动者网络理论]]（Actor-Network Theory, ANT）与宏观比较研究结合的质性方法论路径。该取向由[[Julia Resnik|朱莉娅·雷斯尼克]]（Julia Resnik）在研究[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）全球扩张时提出，旨在整合学校、省市、国家与全球四个分析层级，通过比较不同国家制度情境中地方装配（[[Assemblage]]）的演变与转译结果，揭示全球教育行动者的扩张机制，从而超越传统比较教育中的[[Methodological Nationalism|方法论民族主义]]（Methodological [[Nationalism]]）[[Argument_Resnik_2019_CSE|(Resnik, 2019)]]。
 
 > [!method-scope] 方法范围
 > - **研究对象** [[Transnational Education|跨国教育]]组织、国际课程或[[Policy Network|全球政策网络]]在不同国家与地方教育体系中形成的异质装配，以及人类行动者（如官员、校长协会、游说者）与非人类行动者（如文凭、研究数据、入学考试、网站）之间的协商与抗拒关系。
@@ -68,7 +70,7 @@ updated: 2026-12-14
 > - **输出形式** 跨国行动者矩阵、多层级转译机制解释、装配成败的条件比较。
 
 > [!citation-card] 全球比较取向的方法论界定
-> 全球比较取向是从全球视野来运用行动者网络理论。传统[[Ethnography|民族志]]学者往往在微观或中观层面追踪局部网络，而这一取向则把镜头拉到宏观的全球尺度，通过比较同一个跨国教育组织在不同地方呈现的复杂面貌，来弄清它究竟是如何向全球扩张的。（[[Argument_Resnik_2019_CSE|Resnik, 2019]])
+> 全球比较取向是从[[Global Perspectives|全球视野]]来运用行动者网络理论。传统[[Ethnography|民族志]]学者往往在微观或中观层面追踪局部网络，而这一取向则把镜头拉到宏观的全球尺度，通过比较同一个跨国教育组织在不同地方呈现的复杂面貌，来弄清它究竟是如何向全球扩张的。（[[Argument_Resnik_2019_CSE|Resnik, 2019]])
 >
 > *This work adopts a global comparative approach, a term I coined to refer to the use of ANT from a global perspective... In contrast, this study traces the multiple connections and assemblages at a macro, global level, in an effort to learn about the mechanisms of expansion of the IB network over the globe... In other words, the global comparative approach compares different local expressions in all their complexity in order to understand the dynamics of the expansion of the global actor.*
 

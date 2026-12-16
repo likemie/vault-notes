@@ -6,7 +6,7 @@ aliases:
 summary: "McPhail 提出的课程设计模型，基于社会实在论，将概念、内容和技能区分为不同类型的知识并要求在设计阶段明确其连接，以实现深层学习"
 type: theory
 theory_field: "curriculum"
-theory_related_count: 11
+theory_related_count: 12
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -18,6 +18,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Epistemology]]"
   - "[[Powerful Knowledge]]"
+  - "[[Theoretical Knowledge]]"
   - "[[Recontextualization]]"
   - "[[Knowledge-that and Know-how-to]]"
   - "[[Surface and Deep Learning]]"
@@ -34,7 +35,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-06
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 ---
@@ -50,7 +51,7 @@ updated: 2026-10-22
 ---
 
 > [!example] 概念辨析
-> - vs [[Powerful Knowledge\|有力知识]] — 有力知识描述学科知识的独特禀赋，即来自学科的概念性知识具有可概括性。CDCM 是一个[[Operationalization\|操作化]]工具，将有力知识的原则转化为可实施的课程设计框架。
+> - vs [[Powerful Knowledge\|有力知识]] — 有力知识描述学科知识的独特禀赋，即来自学科的[[Theoretical Knowledge|概念性知识]]具有可概括性。CDCM 是一个[[Operationalization\|操作化]]工具，将有力知识的原则转化为可实施的课程设计框架。
 > - vs [[Recontextualization\|再脉络化]] — 再脉络化描述知识从生产场所到课程的转化过程。CDCM 关注再脉络化之后的课程设计阶段，即如何在设计中保持知识的连贯性。
 
 ---

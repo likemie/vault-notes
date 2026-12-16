@@ -9,7 +9,7 @@ aliases:
 summary: "第三世界发展研究与国际政治经济学的重要批判理论流派，主张跨国大资产阶级与发展中国家本土统治阶级和管理资产阶级跨越国界结成支配同盟，解释了外围国家国家机器何以在外部跨国资本渗透与内部既得利益维护的双重合谋下推行阶级分化的教育与公共政策"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 14
+theory_related_count: 19
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -22,10 +22,13 @@ tags:
 related_concepts:
   - "[[Country Ownership]]"
   - "[[Pact of Domination]]"
+  - "[[Internationalism]]"
   - "[[Construct]]"
   - "[[Paradigm]]"
   - "[[Discourse]]"
   - "[[Neoliberalism]]"
+  - "[[Transnational Capitalist Class]]"
+  - "[[Class Consciousness]]"
   - "[[Financial-Intellectual Complex]]"
 related_theories:
   - "[[Dependency Theory]]"
@@ -35,6 +38,8 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Karl Marx]]"
+  - "[[Julia Resnik]]"
+  - "[[Christian Wolff]]"
   - "[[Liliana Esther Olmos]]"
   - "[[Atilio Borón]]"
 related_facts: []
@@ -43,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-17
 ---
 
 ---
@@ -63,11 +68,11 @@ updated: 2026-11-19
 > - **提出者与原始文本** 由理查德·斯克拉（Richard L. Sklar, 1976）在非洲与拉美企业实证研究中正式提出，并在大卫·贝克尔（David G. Becker）与斯克拉等学者合著的《后帝国主义：国际资本主义与跨国公司在第三世界》（*Postimperialism: International Capitalism and Development in the Late Twentieth Century*, 1987）中完成系统化建构。
 > - **原初问题** 20 世纪 70 年代跨国公司（TNCs）在第三世界迅猛扩张，本土精英并非单纯被动受害者，而是积极主动地入股、管理跨国投资并借此巩固国内阶级统治，这种跨国融合挑战了传统的国家中心主义依附模型。
 > - **理论资源与材料** 汲取[[Karl Marx|马克思]]主义阶级分析、葛兰西的霸权同盟思想，结合赞比亚铜矿国有化与秘鲁跨国投资等丰富的发展中国家实证案例。
-> - **形成路径** 从“企业组织与跨国阶级形成”切入，提炼出“公司国际主义”（Corporate Internationalism）与“跨国管理阶级”[[Construct|构念]]，指出阶级利益的跨国整合超越了单一民族国家的地理界限。
+> - **形成路径** 从“企业组织与跨国阶级形成”切入，提炼出“公司[[Internationalism|国际主义]]”（Corporate Internationalism）与“跨国管理阶级”[[Construct|构念]]，指出阶级利益的跨国整合超越了单一民族国家的地理界限。
 
 > [!dev-timeline] 理论版本与贡献
 > - **1987 — 理论系统化** 贝克尔与斯克拉（Becker & Sklar, 1987）确立后帝国主义[[Paradigm|范式]]，系统提出管理资产阶级概念。
-> - **1990 年代 — 批判政治经济学延展** 鲁西奥、雷斯尼克与沃尔夫（Ruccio, Resnick, & Wolff, 1991）将后帝国主义的跨国阶级视角拓展至超越民族国家的全面阶级分析。
+> - **1990 年代 — 批判政治经济学延展** 鲁西奥、[[Julia Resnik|雷斯尼克]]与[[Christian Wolff|沃尔夫]]（Ruccio, Resnick, & Wolff, 1991）将后帝国主义的跨国阶级视角拓展至超越民族国家的全面阶级分析。
 > - **2000 年代 — 比较教育政治社会学应用** [[Liliana Esther Olmos|奥尔莫斯]]与托雷斯（[[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009]]）将后帝国主义理论纳入解释第三世界国家教育政策的四大发展学派谱系，用于剖析外围资本主义[[Conditioned State Theory|受限国家]]如何通过教育政策维护跨国同盟利益。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 82–83)]]
 
 ---
@@ -105,9 +110,9 @@ updated: 2026-11-19
 > [!debates] 学术争议
 >
 > > [!axis] 跨国阶级同盟是否彻底终结了民族国家的结构对抗
-> > 争论聚焦于跨国资产阶级是否已超越民族国家竞争成为均质统一体。
+> > 争论聚焦于[[Transnational Capitalist Class|跨国资产阶级]]是否已超越民族国家竞争成为均质统一体。
 > >
-> > - **贝克尔与斯克拉（Becker & Sklar, 1987）** 主张跨国管理阶级具备共同阶级意识与协调机制。
+> > - **贝克尔与斯克拉（Becker & Sklar, 1987）** 主张跨国管理阶级具备共同[[Class Consciousness|阶级意识]]与协调机制。
 > > - **佩特拉斯（Petras, 1997）与[[Atilio Borón|博隆]]（Borón, 2002）** 批评其低估了美欧帝国主义国家机器在动用军事与地缘暴力维系霸权中的决定性作用。
 
 ---

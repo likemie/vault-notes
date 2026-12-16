@@ -8,7 +8,7 @@ aliases:
 summary: "指单纯依赖机械重复与表层记忆、缺乏深层因果推论与概念重构的认知加工方式。在现代认知心理学与教育测量中构成程序性知识习得的低阶层级，而在跨文化教育研究中，其与理解的非二元对立关系构成了理解东亚学习者成就悖论的关键。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 46
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -36,9 +36,11 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Justificatory Standards]]"
   - "[[Epistemological Beliefs]]"
+  - "[[Theoretical Knowledge]]"
   - "[[Procedural Knowledge]]"
   - "[[Developer-Made Measures]]"
   - "[[Outcomes-based Education]]"
+  - "[[Didactic Analysis]]"
   - "[[Cognitive Decoupling]]"
   - "[[Paradigm]]"
   - "[[Post-Fordism]]"
@@ -72,7 +74,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -140,7 +142,7 @@ updated: 2026-12-07
 > [!claim] [[Argument_Li_2012_Cambridge\|Li (2012, pp. 136–138)]]
 > **西方局外人观察的四个认知谬误** 将东亚学习者的记忆行为等同于死记硬背源于西方观察者的文化过滤偏见，存在四大根本谬误：
 > 1. **将外在行为等同于内心认知** 仅凭学生安静背诵与抄写，就断言其缺乏内在思维突破与探索发现；
-> 2. **选择性忽略西方自身的重复训练** 钢琴、芭蕾、体育乃至医学院导论中充斥着严酷的重复记忆（如拉赫玛尼诺夫童年高压琴练），但西方[[Discourse|话语]]习惯性将[[Genius|天才]]产出与艰苦重复割裂；
+> 2. **选择性忽略西方自身的重复训练** 钢琴、芭蕾、体育乃至医学院导论中充斥着严酷的重复记忆（如拉赫玛尼诺夫童年高压琴练），但西方[[Discourse|话语]]习惯性将天才产出与艰苦重复割裂；
 > 3. **静态假定初期行为不会演进** 将学生处于[[Familiarization\|熟悉化]]初期的记忆行为误判为终生固定状态，忽视了随后诗意领会与自主创作的动态进阶；
 > 4. **错误预设理解必须即时展现** 认定一节课 50 分钟内必须观察到理解，其实即时呈现的往往只是浅层见解，真正厚重的深层理解（如庖丁解牛）必须经过长周期反思与反刍。
 
@@ -156,7 +158,7 @@ updated: 2026-12-07
 > **高阶论证敏感性与程序记忆脱节** 认识论认知干预的核心机制在于打破学生将知识视作死记硬背标准答案的朴素信念，引导其建立以经验证据检验理论的严谨[[Justificatory Standards\|确证标准]]。这种深层认知机制决定了干预效果对结果指标的加工深度高度敏感：干预能大幅提升需要权衡证据的高阶论证表现与深层概念理解，但在考查机械记忆、公式套用与常规运算的程序性测验上，干预效应微弱且完全不具[[Statistical Significance\|统计显著性]]，证实认识论干预有别于提高机械做题速度的万灵药。
 
 > [!claim] [[Argument_Greene_2018_JEP\|Greene et al. (2018)]]
-> **[[Epistemological Beliefs\|认识论信念]]的层级关联递减法则** 大规模[[Meta-analysis\|元分析]]证实，认识论信念对[[Academic Achievement\|学业成就]]的预测效力随成绩指标所要求的认知加工深度呈阶梯式提升：认识论信念与高阶概念性知识和论证能力存在稳健正相关，对陈述性记忆知识的关联显著减弱，而对机械套用算法的[[Procedural Knowledge\|程序性知识]]则完全脱节，从[[Correlational Research\|相关性研究]]层面印证了机械记忆与认识论发展的分离性。
+> **[[Epistemological Beliefs\|认识论信念]]的层级关联递减法则** 大规模[[Meta-analysis\|元分析]]证实，认识论信念对[[Academic Achievement\|学业成就]]的预测效力随成绩指标所要求的认知加工深度呈阶梯式提升：认识论信念与高阶[[Theoretical Knowledge|概念性知识]]和论证能力存在稳健正相关，对陈述性记忆知识的关联显著减弱，而对机械套用算法的[[Procedural Knowledge\|程序性知识]]则完全脱节，从[[Correlational Research\|相关性研究]]层面印证了机械记忆与认识论发展的分离性。
 
 ---
 
@@ -179,7 +181,7 @@ updated: 2026-12-07
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **文化递进命题** | 重复记忆在东亚语境下是通往理解的初始阶梯，反驳西方四大观察谬误 | 跨文化比较教育、东亚学习者课堂教学分析 | Li; Marton et al. |
+> | **文化递进命题** | 重复记忆在东亚语境下是通往理解的初始阶梯，反驳西方四大观察谬误 | 跨文化比较教育、东亚学习者课堂[[Didactic Analysis\|教学分析]] | Li; Marton et al. |
 > | **[[Cognitive Decoupling\|认知脱钩]]命题** | 认识论干预大幅撬动论证与概念理解，但与机械程序记忆完全脱节 | 教学干预设计、学习结果分类评估 | Cartiff et al.; Greene et al. |
 > | **测量盲区命题** | 常规期末考聚焦死记硬背导致认识论提分假阴性，自编深度测验高度敏感 | 测量与评价设计、因果效应量偏倚诊断 | Cartiff et al. |
 > | **知识辩护命题** | 反对机械死记不能滑向极端建构主义，捍卫学科概念知识体系的育人价值 | 基础教育课程改革、知识社会学反思 | McPhail et al. |

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 6
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -28,7 +28,8 @@ related_theories:
   - "[[Social Realism]]"
   - "[[Curriculum Design Coherence Model]]"
 related_methods: []
-related_persons: []
+related_persons:
+  - "[[Émile Durkheim]]"
 related_facts:
   - "[[NZ Curriculum Refresh 2021-2026]]"
 related_arguments:
@@ -36,13 +37,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-07
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** Johan Muller 是南非裔英国教育社会学家，[[Social Realism\|社会实在论]]的核心学者之一。他的工作源自涂尔干传统，由 Moore (2007, 2013)、Muller (2009, 2022) 和 Young (2008) 等学者发展([[Argument_McPhail_2023_JCS\|McPhail et al., 2023]])。Muller and Young 共同提出了[[Powerful Knowledge\|有力知识]]概念，并将[[Curriculum Design Coherence Model\|课程设计连贯性模型]]描述为「从社会实在论首要原则推导出的演绎模型」（Muller, 2022, p.11, 引自）。
+> - **身份位置** Johan Muller 是南非裔英国教育社会学家，[[Social Realism\|社会实在论]]的核心学者之一。他的工作源自[[Émile Durkheim|涂尔干]]传统，由 Moore (2007, 2013)、Muller (2009, 2022) 和 Young (2008) 等学者发展([[Argument_McPhail_2023_JCS\|McPhail et al., 2023]])。Muller and Young 共同提出了[[Powerful Knowledge\|有力知识]]概念，并将[[Curriculum Design Coherence Model\|课程设计连贯性模型]]描述为「从社会实在论首要原则推导出的演绎模型」（Muller, 2022, p.11, 引自）。
 
 ---
 

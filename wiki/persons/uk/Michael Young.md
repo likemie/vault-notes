@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 7
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -31,20 +31,21 @@ related_concepts:
 related_theories:
   - "[[Social Realism]]"
 related_methods: []
-related_persons: []
+related_persons:
+  - "[[Émile Durkheim]]"
 related_facts: []
 related_arguments:
   - "[[Argument_McPhail_2023_JCS]]"
 confidence: medium
 status: draft
 created: 2026-06-07
-updated: 2026-11-19
+updated: 2026-12-17
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** Michael Young 是英国教育社会学家，[[Social Realism\|社会实在论]]的核心学者之一。他的工作源自涂尔干传统，由 Moore (2007, 2013)、Muller (2009, 2022) 和 Young (2008) 等学者发展([[Argument_McPhail_2023_JCS\|McPhail et al., 2023]])。Young and Muller 共同提出了[[Powerful Knowledge\|有力知识]]概念，强调学科知识对年轻人认知和社会发展的独特价值。
+> - **身份位置** Michael Young 是英国教育社会学家，[[Social Realism\|社会实在论]]的核心学者之一。他的工作源自[[Émile Durkheim|涂尔干]]传统，由 Moore (2007, 2013)、Muller (2009, 2022) 和 Young (2008) 等学者发展([[Argument_McPhail_2023_JCS\|McPhail et al., 2023]])。Young and Muller 共同提出了[[Powerful Knowledge\|有力知识]]概念，强调学科知识对年轻人认知和社会发展的独特价值。
 
 ---
 

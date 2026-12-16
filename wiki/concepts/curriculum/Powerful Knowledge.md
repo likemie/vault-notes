@@ -5,7 +5,7 @@ aliases:
 summary: "Young & Muller 提出的概念，指来自学科的、独立于知者的、具有独特禀赋的知识，能够使学生超越直接经验进行概括和理解"
 type: concept
 domain: "curriculum"
-related_count: 3
+related_count: 4
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,6 +15,7 @@ tags:
   - epistemology
 related_concepts:
   - "[[Recontextualization]]"
+  - "[[Theoretical Knowledge]]"
 related_theories:
   - "[[Curriculum Design Coherence Model]]"
 related_methods: []
@@ -25,7 +26,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-06
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 ---
@@ -49,7 +50,7 @@ updated: 2026-10-22
 > [!abstract] 核心要素
 > - **学科来源**。有力知识来自学科（如历史、生物、艺术等），这些学科是知识的生产场所。学校课程中的知识是这些学科知识经过[[Recontextualization\|再脉络化]]后的产物（McPhail, 2023）。
 > - **独立于知者**。有力知识是实在的，独立于知者存在，具有在世界中的效果。这一立场来自波普尔 (1978) 的实在论视角（McPhail, 2023）。
-> - **可概括性**。有力知识的独特禀赋在于它能够使学生超越直接经验进行概括。通过掌握学科的概念性知识，学生能够将抽象概念应用于一系列情境，包括社会文化世界（McPhail, 2023）。
+> - **可概括性**。有力知识的独特禀赋在于它能够使学生超越直接经验进行概括。通过掌握学科的[[Theoretical Knowledge|概念性知识]]，学生能够将抽象概念应用于一系列情境，包括社会文化世界（McPhail, 2023）。
 > - **认知和社会发展**。有力知识的禀赋对年轻人的认知和社会发展至关重要。获得这种知识是公平的基础（McPhail, 2023）。
 
 ---

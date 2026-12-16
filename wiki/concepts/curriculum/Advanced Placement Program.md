@@ -8,40 +8,49 @@ aliases:
 summary: "由美国大学理事会建立的高中大学水平单科课程与外部考试体系，用于大学分班与学分认定，并构成国际文凭进入北美公立高中的制度先例、竞争对象及联邦公平与竞争力政策的并行资助载体。"
 type: concept
 domain: "curriculum"
-related_count: 14
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 23
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - region/us
   - level/k12
   - subject/curriculum
   - theme/college-readiness
 related_concepts:
-  - "[[Scaling Up]]"
   - "[[International Baccalaureate]]"
   - "[[IB Diploma Programme]]"
   - "[[Theory of Knowledge]]"
   - "[[Extended Essay]]"
   - "[[Teacher Collaboration]]"
+  - "[[Competitiveness]]"
+  - "[[Scaling Up]]"
+  - "[[Variable]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Effect Size]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Alec Peterson]]"
+  - "[[Julia Resnik]]"
 related_facts:
-  - "[[Sputnik Shock 1957]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[Every Student Succeeds Act]]"
   - "[[American Recovery and Reinvestment Act of 2009]]"
+  - "[[National Academy of Sciences]]"
+  - "[[Rising Above the Gathering Storm 2007]]"
+  - "[[America COMPETES Act]]"
+  - "[[Ford Foundation]]"
+  - "[[Sputnik Shock 1957]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
-  - "[[Argument_Resnik_2019_CSE]]"
-  - "[[Argument_Zhang_2021_SFE]]"
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
+  - "[[Argument_Zhang_2021_SFE]]"
+  - "[[Argument_Resnik_2019_CSE]]"
 confidence: high
 status: active
 created: 2026-09-01
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -71,17 +80,17 @@ updated: 2026-12-15
 > - **外部课程与考试** 高校阶段的学科要求通过统一外部考试进入高中，但不要求建立全国统一高中课程。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, p. 136)]]
 > - **大学分班与学分认定** 成绩主要用于进入大学后的分班或学分折抵，不具备完整高中毕业资格的功能。
 > - **地方嵌入** 学校可将 AP 直接叠加于既有荣誉课程之上，对学校整体课程架构的改造成本较低。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, pp. 139–140)]]
-> - **联邦公平与竞争力政策载体** 在当代美国基础教育治理中，高贫困率高中广泛利用联邦 [[Title I of the Elementary and Secondary Education Act|Title I]] 补偿性资金，由地方教育机构为低收入学生采购 AP 备考材料与针对性辅导服务，以缩小大学准备度差距。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 170)]] 在联邦政策体系中，Title I 使用指南明确推荐学校开设 AP 与 IB 等高质量先修课程以帮助高中生获取大学学分（ESEA, 2021）；《[[Every Student Succeeds Act|每个学生成功法]]》（Every Student Succeeds Act，ESSA）下的学生支持和学术充实补助金及《[[American Recovery and Reinvestment Act of 2009|美国复苏与再投资法]]》（American Recovery and Reinvestment Act of 2009，ARRA）均允许资金用于扩大低收入学生参与 AP 与 IB 的机会、资助考试费及培训预科教师（王志强, 2010, pp. 62–66）；2005 年美国国家科学院《迎接风暴》报告与 2007 年《美国竞争法》亦将 AP 与 IB 并列为提升科技竞争力与数学、科学师资培养的核心预科渠道（Augustine, 2007, pp. 3–29; U.S. Government Accountability Office, 2013, p. 1）。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]
+> - **联邦公平与[[Competitiveness|竞争力]]政策载体** 在当代美国基础教育治理中，高贫困率高中广泛利用联邦 [[Title I of the Elementary and Secondary Education Act|Title I]] 补偿性资金，由地方教育机构为低收入学生采购 AP 备考材料与针对性辅导服务，以缩小大学准备度差距。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 170)]] 在联邦政策体系中，Title I 使用指南明确推荐学校开设 AP 与 IB 等高质量先修课程以帮助高中生获取大学学分（ESEA, 2021）；《[[Every Student Succeeds Act|每个学生成功法]]》（Every Student Succeeds Act，ESSA）下的学生支持和学术充实补助金及《[[American Recovery and Reinvestment Act of 2009|美国复苏与再投资法]]》（American Recovery and Reinvestment Act of 2009，ARRA）均允许资金用于扩大低收入学生参与 AP 与 IB 的机会、资助考试费及培训预科教师（王志强, 2010, pp. 62–66）；2005 年[[National Academy of Sciences|美国国家科学院]]《[[Rising Above the Gathering Storm 2007|迎接风暴]]》报告与 2007 年《[[America COMPETES Act|美国竞争法]]》亦将 AP 与 IB 并列为提升科技竞争力与数学、科学师资培养的核心预科渠道（Augustine, 2007, pp. 3–29; U.S. Government Accountability Office, 2013, p. 1）。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]
 
 ---
 
 > [!concept-proposition] 命题一｜单科外部考试结构使 AP 更易嵌入地方高中，同时塑造了北美公立学校接纳与竞争 IB 的制度先例与准入壁垒
 > **外部考试接入深度与制度先例效应** 考察同样依赖外部考试的 AP 与 IB 为何对学校课程结构产生不同改造深度，以及 AP 在美国大学录取体系中如何同时充当 IB 的制度参照与既定壁垒。
 
-> [!claim] Peterson, A. D. C.
+> [!claim] [[Alec Peterson|Peterson, A. D. C.]]
 > **单科嵌入先例与学校改造深度差异** AP 证明美国地方高中能够接受外部高级课程与统一考试，且 AP 负责人早期进入国际文凭理事会，为 IB 获得北美承认提供了制度先例。但在实施深度上，AP 允许学校从单门强势学科起步、学生只考一科，采纳决定停留在学科或个人层面；IB 完整文凭则要求六个学科组、共同核心与两年进程同步运作，外语准备常需向前延伸四年，数学等学科亦需低年级铺路，因而更可能推动学校纵向重组课程，同时也带来更大的教师劳动、学校成本与学生课程约束。鉴于 1982 年 AP 与 IB 的规模悬殊，IB 在北美的独特优势源于课程整体性、国际标准与校际网络，与规模无关。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, pp. 136, 139–140)]]
 
-> [!claim] Resnik, J.
+> [!claim] [[Julia Resnik|Resnik, J.]]
 > **既有招生体系中的制度壁垒** 在美国高等教育入学制度中，历史悠久且地位稳固的 AP 课程与州高中文凭共同构成既定制度架构；IB 大学预科文凭在争取美国高校独立入学承认与学分认定时，必须持续与 AP 确立的评价惯例进行谈判和竞争。[[Argument_Resnik_2019_CSE|(Resnik, 2019)]]
 
 ---
@@ -94,7 +103,7 @@ updated: 2026-12-15
 ---
 
 > [!dev-timeline] 概念演变
-> - **1950 年代中期 — 项目形成** 福特基金会对优秀学生提前进入大学的讨论、[[Sputnik Shock 1957|斯普特尼克冲击]]后的学术竞争焦虑，以及高中担心优秀学生提前离校，共同推动 AP 雏形确立。
+> - **1950 年代中期 — 项目形成** [[Ford Foundation|福特基金会]]对优秀学生提前进入大学的讨论、[[Sputnik Shock 1957|斯普特尼克冲击]]后的学术竞争焦虑，以及高中担心优秀学生提前离校，共同推动 AP 雏形确立。
 > - **1970 年 — [[Scaling Up|规模化]]实施** 约 55,000 名学生参加三小时 AP 考试，在高中阶段完成大学水平学习；其课程大纲比英国普通教育证书高级程度考试更具弹性，但同样以外部考试影响高中教学。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, p. 136)]]
 > - **1970–1990 年代 — 成为 IB 的制度接口与竞争对象** AP 负责人早期进入国际文凭理事会，助力 IB 获得北美承认；学校随后在扩展 AP 与引入 IB 之间权衡单科挑战、完整课程、国际标准与实施成本。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, pp. 136, 139–140)]] 20 世纪 90 年代，部分对 AP 课程不满的美国公立高中转向采纳 IBDP 作为替代性提质方案（Hill, 2006, p. 57）。
 > - **2000 年代至今 — 纳入联邦公平资助与国家竞争力战略** 在《不让一个孩子掉队法》、ESSA、ARRA 及《美国竞争法》等联邦政策框架下，AP 与 IB 并列成为联邦资金支持低收入学生提升大学准备度、报销考试费用及加强数学与科学教师培训的常规预科载体。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]; [[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 170)]]
@@ -103,10 +112,10 @@ updated: 2026-12-15
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Peterson_1987_OpenCourt_Ch06\|Peterson (1987, Ch. 6, p. 136)]] | 1970 年北美高中 AP 考生 | 历史规模统计 | 三小时 AP 考试参加人数 | 约 55,000 人 | — | 参加者可能仅考单科，不能等同于完成一套共同课程；不证明学习效果高低 |
 > | [[Argument_Peterson_1987_OpenCourt_Ch06\|Peterson (1987, Ch. 6, pp. 136, 139–140)]] | 1982 年北美高中 AP 与 IB 考生 | 历史规模比较统计 | AP 至少一门考试参加人数与北美两年制 IB 学生数 | AP 接近 142,000 人；北美两年制 IB 项目学生 1,449 人 | — | AP 参加人数不等同于课程门数，且不可与完整文凭学生作同单位直接比较；IB 项目学生数与最终获文凭人数不同 |

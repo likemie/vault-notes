@@ -10,18 +10,33 @@ aliases:
 summary: "Ryle 提出的知识区分，知其然是命题性知识，知其所用是应用性知识，两者的连接是深层学习的先决条件"
 type: concept
 domain: "curriculum"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/curriculum
   - epistemology
   - theory/social-realism
+related_concepts:
+  - "[[Operationalization]]"
+  - "[[Surface and Deep Learning]]"
+  - "[[Instructional Design]]"
+  - "[[Epistemology]]"
+  - "[[Problem Solving]]"
+  - "[[Procedural Knowledge]]"
+  - "[[Powerful Knowledge]]"
+  - "[[Big Ideas]]"
+related_theories:
+  - "[[Curriculum Design Coherence Model]]"
+related_facts:
+  - "[[NZ Curriculum Refresh 2021-2026]]"
+related_arguments:
+  - "[[Argument_McPhail_2023_JCS]]"
 confidence: medium
 status: active
 created: 2026-06-06
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
@@ -31,13 +46,13 @@ updated: 2026-12-14
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 区分陈述性的命题知识与实践性的应用知识，强调两者之间的显性连接构成深层理解的基础。
-> - **用途** 诊断课程大纲与教学设计中命题知识与技能实践脱节的问题，引导课程结构保持知识形式间的连贯性。
+> - **用途** 诊断课程大纲与[[Instructional Design|教学设计]]中命题知识与技能实践脱节的问题，引导课程结构保持知识形式间的连贯性。
 > - **边界** 侧重知识本身的逻辑与[[Epistemology|认识论]]形式区分，不同于学习者在具体任务中采取的学习取向或认知过程。
 
-> [!citation-card|notitle] Ryle 论命题知识与问题解决的结合
+> [!citation-card|notitle] Ryle 论命题知识与[[Problem Solving|问题解决]]的结合
 > 真正掌握一块知其然，意味着在需要时能够运用该知识来解决其他理论或实践问题。（Ryle, 1946, p. 16，引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）
 >
-> *Effective possession of a piece of 'knowledge-that' involves knowing how to use that knowledge, when required, for the solution of other theoretical or practical problems.*
+> *Effective possession of a piece of 'knowledge-that' involves [[Procedural Knowledge|knowing how]] to use that knowledge, when required, for the solution of other theoretical or practical problems.*
 
 > [!boundary]- 概念边界
 > - 区别于 [[Surface and Deep Learning]]：表层学习停留于事实背诵或技能的公式化展示，深层学习则是洞察学科认识论部分与整体联系的能力；知其然与知其所用的连接是深层学习的先决条件。

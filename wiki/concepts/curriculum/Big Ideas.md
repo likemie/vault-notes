@@ -13,8 +13,8 @@ tags:
   - theme/curriculum
   - method/curriculum-design
 related_concepts:
-  - "[[Powerful Knowledge]]"
   - "[[Epistemology]]"
+  - "[[Powerful Knowledge]]"
   - "[[Axiology]]"
 related_theories: []
 related_methods: []
@@ -26,7 +26,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-06
-updated: 2026-11-28
+updated: 2026-12-17
 ---
 
 ---
@@ -35,7 +35,7 @@ updated: 2026-11-28
 > **大概念（Big Ideas）** 是课程设计中的核心概念或主题，用于组织学科知识并促进学生对学科本质的理解。在[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]（[[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]]）中，大概念被定义为每个学习领域中心的一组独特且持久的核心思想，所有学习者都能联系并接触到这些思想（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 课程设计中用于组织学科核心内容、连接认识论结构的上位主题或核心主张。
+> - **含义** 课程设计中用于组织学科核心内容、连接[[Epistemology|认识论]]结构的上位主题或核心主张。
 > - **用途** 为跨单元课程编排提供连贯的框架与方向，向教师传递关于核心教学内容的明确概念信号。
 > - **边界** 区别于具体学科概念和一般社会文化价值声明，必须锚定应学习的学科核心知识，避免退化为空洞的价值口号。
 

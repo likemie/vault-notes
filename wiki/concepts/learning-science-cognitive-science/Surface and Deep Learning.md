@@ -7,10 +7,10 @@ aliases:
 summary: "区分学生在具体任务中采用的表层与深层学习方式，强调学习取向由学习意图、知识基础、任务活动、课程结构与评估情境共同塑造"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 58
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 62
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - surface-learning
   - deep-learning
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Structured Teaching]]"
   - "[[Learning Strategies]]"
   - "[[Higher-Order Thinking Skills]]"
+  - "[[Visible Learning]]"
 related_theories:
   - "[[Curriculum Design Coherence Model]]"
   - "[[Phenomenography]]"
@@ -68,6 +69,7 @@ related_persons:
   - "[[John Biggs]]"
   - "[[John Hattie]]"
   - "[[Jin Li]]"
+  - "[[Georg Friedrich Meier]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Biggs_1999_HERD]]"
@@ -81,10 +83,12 @@ related_arguments:
   - "[[Argument_Wu_Peng_2025_RED]]"
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
+  - "[[Argument_Wu_2021_OER]]"
+  - "[[Argument_Peng_2015_RED]]"
 confidence: medium
 status: draft
 created: '2026-05-04'
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -306,7 +310,7 @@ updated: 2026-12-13
 > - [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] — 阐明[[Cooperative Learning\|合作学习]]依托独学打底、图形组织与元[[Learning Strategies|认知策略]]实现表层与深层学习的动态平衡（p. 86）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 剖析哈蒂对[[Problem-Based Learning|问题本位学习]]的算术平均如何抹平深层理解大效应与浅层概念记忆小效应的分化（pp. 94–96）。
 > - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 结合工作记忆组块化与 SOLO 分类法构建表层—深度—迁移学习三阶段对照框架，论证表层自动化对[[Higher-Order Thinking Skills|高阶思维]]与协作探究的基础支撑。
-> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将可见的学习三阶段学习周期（表层、深层、迁移学习）分别对应任务、过程与自我调节三层面反馈，阐明反馈层级须随学习阶段动态迁移。
-> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 梳理哈蒂借助波普尔三个世界将学业成就分为表层、深层与建构性学习的理论整合，以及迈尔对表层与深层教学因素支架依赖关系的拆解。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将[[Visible Learning|可见的学习]]三阶段学习周期（表层、深层、迁移学习）分别对应任务、过程与自我调节三层面反馈，阐明反馈层级须随学习阶段动态迁移。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 梳理哈蒂借助波普尔三个世界将学业成就分为表层、深层与建构性学习的理论整合，以及[[Georg Friedrich Meier|迈尔]]对表层与深层教学因素支架依赖关系的拆解。
 
 ---

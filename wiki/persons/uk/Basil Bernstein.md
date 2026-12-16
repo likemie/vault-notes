@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 51
+person_related_count: 52
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -74,6 +74,7 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Critical Discourse Analysis]]"
 related_persons:
+  - "[[Émile Durkheim]]"
   - "[[Robert Cowen]]"
   - "[[Pierre Bourdieu]]"
   - "[[Stephen Ball]]"
@@ -84,12 +85,12 @@ related_facts:
 confidence: high
 status: completed
 created: '2026-06-06'
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 英国教育社会学家与社会语言学家，伦敦大学教育学院（IOE）卡尔·曼海姆（Karl Mannheim）社会学讲座教授，20 世纪下半叶[[International Education|国际教育]]社会学代表理论家。
-> - **核心角色** 在涂尔干宏观[[Positivism|实证主义]]、结构主义与微观互动论之间构建符号控制理论桥梁；既开创教育知识社会学，又批判微观[[Interpretivism|诠释主义]]忽视宏观权力强制的倾向。
+> - **核心角色** 在[[Émile Durkheim|涂尔干]]宏观[[Positivism|实证主义]]、结构主义与微观互动论之间构建符号控制理论桥梁；既开创教育知识社会学，又批判微观[[Interpretivism|诠释主义]]忽视宏观权力强制的倾向。
 > - **代表贡献** 提出限制代码与精致代码理论；建立教育知识的[[Bernstein's Theory of Pedagogic Codes|分类与框架理论]]；阐明[[Regulative and Instructional Discourse|规约性话语与教学性话语]]的[[Recontextualization|再脉络化]]机制；提出学科领域的[[Horizontal Knowledge Structure|横向知识结构]]与“弱语法”，并前瞻性提出[[Totally Pedagogised Society|全盘教育化社会]]概念。
 
 > [!citation-card] 教育知识选择、分类与传播的权力本质

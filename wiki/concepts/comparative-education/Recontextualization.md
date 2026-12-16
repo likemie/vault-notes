@@ -11,7 +11,7 @@ aliases:
 summary: "知识与教育话语脱离原始生产场所并在跨场域流转中被接受者选择性挪用、重新定位、改造并嵌入本土制度与文化秩序的再情境化过程"
 type: concept
 domain: "comparative-education"
-related_count: 58
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -62,6 +62,7 @@ related_persons:
   - "[[John Dewey]]"
   - "[[Michael Sadler]]"
   - "[[Hu Shi]]"
+  - "[[Karl Marx]]"
   - "[[Tao Xingzhi]]"
   - "[[Confucius]]"
 related_facts:
@@ -82,7 +83,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-11-15
+updated: 2026-12-17
 ---
 
 ---
@@ -156,7 +157,7 @@ updated: 2026-11-15
 > **转移中意义再造的必然性** 围绕外来知识离开原始生产情境后的脱情境与重情境机制展开。经典观点强调知识在传播中会因接受者的意识形态、集体经验与权力秩序而被重新赋予含义。
 
 > [!claim] [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]]
-> **接受者主动再造与[[John Dewey|杜威]]在中国的百年质变** 跨国教育思想转移由接受者基于本土意识形态议程与社会痛点展开的选择性挪用与重写。以约翰·杜威（John Dewey）思想在中国 100 年的四次再情境化为例：民国时期[[Hu Shi|胡适]]将其转译为反迷信武器与经世致用传统；毛泽东时代因威胁马克思主义根基而被批判为唯心主义毒瘤；1980 年代通过[[Tao Xingzhi|陶行知]]被重塑为现代化建设旗帜；当代被部署为[[Quality Education|素质教育]]代言人。最终产物是“Duwei”这一高度质变的本土[[Knowledge Building Theory|知识建构]]物。[[Argument_Schulte_2009_EncuentrosEducacion|(Schulte, 2009, pp. 68–93)]]
+> **接受者主动再造与[[John Dewey|杜威]]在中国的百年质变** 跨国教育思想转移由接受者基于本土意识形态议程与社会痛点展开的选择性挪用与重写。以约翰·杜威（John Dewey）思想在中国 100 年的四次再情境化为例：民国时期[[Hu Shi|胡适]]将其转译为反迷信武器与经世致用传统；毛泽东时代因威胁[[Karl Marx|马克思]]主义根基而被批判为唯心主义毒瘤；1980 年代通过[[Tao Xingzhi|陶行知]]被重塑为现代化建设旗帜；当代被部署为[[Quality Education|素质教育]]代言人。最终产物是“Duwei”这一高度质变的本土[[Knowledge Building Theory|知识建构]]物。[[Argument_Schulte_2009_EncuentrosEducacion|(Schulte, 2009, pp. 68–93)]]
 
 > [!claim] [[Argument_Beech_2009_CE|Beech (2009a)]]
 > **三层空间变形与[[Floating Signifier|漂浮能指]]的抽象化** 再情境化在不同空间层次上呈现出差异化机制：在全球层，话语被抽象化为漂浮能指以寻求最大跨国适用性；在国家层，官方将革新与保守话语并置以协商多元利益；在实践层，教师根据地缘物质条件（如将尊重多样性解读为“尊重贫困”）赋予其具体含义，甚至产生与原始意图相反的效果。[[Argument_Beech_2009_CE|(Beech, 2009a, pp. 353–361)]]
