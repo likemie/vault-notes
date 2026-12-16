@@ -1,6 +1,6 @@
 ---
 authors:
-  - "McPhail, G."
+  - "[[Graham McPhail|McPhail, G.]]"
   - "Ormond, B."
   - "Siteine, A."
 summary: "基于社会实在论、伯恩斯坦再情境化与规约性话语理论及课程设计连贯性模型（CDCM），剖析新西兰课程改革（Te Mātaiaho）中的知识转向、UKD 框架认识论混乱与跨学科内容特异性差异。"
@@ -11,7 +11,7 @@ title: "Argument_McPhail_2023_JCS"
 argument_key: "Argument_McPhail_2023_JCS"
 argument_display_title: "Knowledge and the New Zealand curriculum ‘refresh’"
 argument_kind: "journal-article"
-argument_related_count: 47
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Surface and Deep Learning]]"
   - "[[Regulative and Instructional Discourse]]"
   - "[[Outcomes-based Education]]"
+  - "[[Conceptual Signalling]]"
   - "[[Epistemology]]"
   - "[[Knowledge-that and Know-how-to]]"
   - "[[Recontextualization]]"
@@ -39,29 +40,26 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Rote Learning]]"
   - "[[Knowledge-Based Economy]]"
-  - "[[Constructed Knowledge]]"
   - "[[Postpositivism]]"
   - "[[Instrumental Rationality]]"
   - "[[Mātauranga Māori]]"
   - "[[Academic Achievement]]"
   - "[[Causality]]"
   - "[[Global Citizenship]]"
-  - "[[Document]]"
   - "[[Ontology]]"
   - "[[Big Ideas]]"
   - "[[Multiculturalism]]"
   - "[[Artefact]]"
   - "[[Axiology]]"
-  - "[[Champ]]"
   - "[[Community of Inquiry]]"
   - "[[Ways of Knowing]]"
   - "[[Construct]]"
-  - "[[Knowledge Questions]]"
 related_theories:
   - "[[Curriculum Design Coherence Model]]"
   - "[[Social Realism]]"
   - "[[Postmodernism]]"
 related_methods:
+  - "[[Translation Device]]"
   - "[[Qualitative Content Analysis]]"
   - "[[Discourse Analysis]]"
 related_persons:
@@ -70,10 +68,13 @@ related_persons:
   - "[[Johan Muller]]"
   - "[[Lev Vygotsky]]"
   - "[[Gilbert Ryle]]"
+  - "[[Graham McPhail]]"
 related_facts:
   - "[[OECD]]"
+  - "[[Aotearoa New Zealand's Histories]]"
   - "[[NZ Curriculum Refresh 2021-2026]]"
   - "[[The New Zealand Curriculum]]"
+  - "[[Te Tiriti o Waitangi]]"
 related_arguments: []
 sources:
   - "[[sources/McPhail_2023_JCS/McPhail_2023_JCS|McPhail_2023_JCS]]"
@@ -91,15 +92,15 @@ citation_aliases:
 ---
 
 > [!question]
-> 近年多国课程改革重新强调学科知识，例如挪威 (Bratland & El Ghami, 2022)、瑞典 (Adolfsson, 2018)、英格兰 (Spielman, 2018) 与南非 (Hoadley, 2018)，[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）《2030 学习指南》(OECD, 2019) 亦一改过去偏重通用技能的基调，将获取学科知识视作教育公平的基础 (Hughson & Wood, 2022)。在新西兰，2019 年历史教师协会发起「给我历史！」(Give me my History!) 请愿并获时任总理杰辛达·阿德恩（Jacinda Ardern）支持，催生了 2022 年 3 月发布的必修化新西兰历史课程（*Aotearoa New Zealand’s Histories*），并成为 2021–2026 年[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]（*Te Mātaiaho*）的原型 (Ministry of Education, 2022, 2023e, 2023f)。在此背景下，该改革究竟在多大程度上转向了学科知识？新引入的理解—知道—做（Understand, Know, Do, UKD）框架又能否支撑连贯的[[Instructional Design|教学设计]]与[[Surface and Deep Learning|深层学习]]？
+> 近年多国课程改革重新强调学科知识，例如挪威 (Bratland & El Ghami, 2022)、瑞典 (Adolfsson, 2018)、英格兰 (Spielman, 2018) 与南非 (Hoadley, 2018)，[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）《2030 学习指南》(OECD, 2019) 亦一改过去偏重通用技能的基调，将获取学科知识视作教育公平的基础 (Hughson & Wood, 2022)。在新西兰，2019 年历史教师协会发起「给我历史！」(Give me my History!) 请愿并获时任总理杰辛达·阿德恩（Jacinda Ardern）支持，催生了 2022 年 3 月发布的必修化[[Aotearoa New Zealand's Histories|新西兰历史课程]]（*Aotearoa New Zealand’s Histories*），并成为 2021–2026 年[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]（*Te Mātaiaho*）的原型 (Ministry of Education, 2022, 2023e, 2023f)。在此背景下，该改革究竟在多大程度上转向了学科知识？新引入的理解—知道—做（Understand, Know, Do, UKD）框架又能否支撑连贯的[[Instructional Design|教学设计]]与[[Surface and Deep Learning|深层学习]]？
 
 > [!claim] 核心主张
-> [[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]] 主要致力于建构以双文化主义、地方化与道德义务为核心的[[Regulative and Instructional Discourse|规约性话语]]，尚未实现向学科知识的实质转向；其 UKD 框架虽试图脱离[[Outcomes-based Education|结果导向教育]]并增加概念信号，却在[[Epistemology|认识论]]上混淆了[[Knowledge-that and Know-how-to|知其然]]与[[Knowledge-that and Know-how-to|知其所用]]，且缺乏系统的知识理论与认知科学依据，难以保障「不能留给偶然的学习」。
+> [[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]] 主要致力于建构以双文化主义、地方化与道德义务为核心的[[Regulative and Instructional Discourse|规约性话语]]，尚未实现向学科知识的实质转向；其 UKD 框架虽试图脱离[[Outcomes-based Education|结果导向教育]]并增加[[Conceptual Signalling|概念信号]]，却在[[Epistemology|认识论]]上混淆了[[Knowledge-that and Know-how-to|知其然]]与[[Knowledge-that and Know-how-to|知其所用]]，且缺乏系统的知识理论与认知科学依据，难以保障「不能留给偶然的学习」。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2022 年定稿的新西兰历史课程与 2023 年 3 月、5 月发布的 *Te Mātaiaho* 草案（含社会科学、英语、数学与统计 10 年级末进度成果）。
 > - **张力** 课程宣称转向进步导向与保障关键知识，但其[[Recontextualization|再情境化]]原则偏重双文化与地方自主，与学科[[Epistemic Ascent|概念进阶]]和跨校学习一致性之间存在冲突。
-> - **贡献** 将[[Curriculum Design Coherence Model|课程设计连贯性模型]]（Curriculum Design Coherence Model, CDCM）[[Operationalization|操作化]]为四维翻译装置，揭示 UKD 框架在概念标记、知识边界与设计顺序上的认识论缺陷，并提出知道—做—理解（Know, Do, Understand, KDU）替代序列。
+> - **贡献** 将[[Curriculum Design Coherence Model|课程设计连贯性模型]]（Curriculum Design Coherence Model, CDCM）[[Operationalization|操作化]]为四维[[Translation Device|翻译装置]]，揭示 UKD 框架在[[Conceptual Signalling|概念信号]]、知识边界与设计顺序上的认识论缺陷，并提出知道—做—理解（Know, Do, Understand, KDU）替代序列。
 
 ---
 
@@ -110,7 +111,7 @@ citation_aliases:
 > | **波普尔实在论与知识二分**<br>[[Epistemology]] | 援引波普尔 (Popper, 1978) 视角把学科知识视作独立于知者存在并产生现实效应的客观实在，配合 [[Michael Young]] (2010) 对知识（学习对象）与教学法（学习方式）的区分，使课程中的知识存在状态得以被独立检验。 |
 > | **再情境化与官方场域**<br>[[Recontextualization]] | 运用 [[Basil Bernstein]] (2000) 理论追踪大学等知识生产场域的学术话语在国家课程中被选择性挪用、重定位与重聚焦的过程，识别官方再情境化场域（Official Recontextualizing Field, ORF）中主导意识形态（如工具主义、文化认同、可持续性）对原初概念意义的改写 (Wheelahan, 2010)。 |
 > | **规约性与教学性话语**<br>[[Regulative and Instructional Discourse]] | 区分创造秩序、关系与身份的道德[[Discourse\|话语]]（规约性话语）与界定知识选择、顺序、步调和评价的教学性话语 (Bernstein, 2000)，揭示前者如何嵌入并制约后者，使课程成为特定公民想象的载体。 |
-> | **课程设计连贯性模型**<br>[[Curriculum Design Coherence Model]] | 被 [[Johan Muller]] (2022) 称为从社会实在论第一性原理演绎的模型，依托 [[Lev Vygotsky]] (1986) 科学概念与自发概念区分、[[Gilbert Ryle]] (1946) 知识二分，要求在备课阶段预先对齐命题、学科概念、内容与应用实践，防止课程滑向过度抽象、内容拥挤或工具主义 (McPhail, 2020b, 2023; Rata, 2021)。 |
+> | **课程设计连贯性模型**<br>[[Curriculum Design Coherence Model]] | 被 [[Johan Muller]] (2022) 称为从社会实在论第一性原理演绎的模型，依托 [[Lev Vygotsky]] (1986) 科学概念与自发概念区分、[[Gilbert Ryle]] (1946) 知识二分，要求在备课阶段预先对齐命题、学科概念、内容与应用实践，防止课程滑向过度抽象、内容拥挤或工具主义 ([[Graham McPhail\|McPhail]], 2020b, 2023; Rata, 2021)。 |
 
 > [!warrant]- 理论如何支撑论证
 > 社会实在论与波普尔实在论确立了评价课程的规范基准：学校区别于其他社会机构的根本职能在于提供结构化的学科知识，因此课程文件必须清晰标识值得学习的知识本身。伯恩斯坦的再情境化与双话语理论则解释了课程为何往往偏离这一基准——因为处于 ORF 的政策制定者总是将教学性话语嵌入更强的道德和政治[[Regulative and Instructional Discourse|规约性话语]]之中。最后，[[Curriculum Design Coherence Model|CDCM]] 将宏观认识论原则转化为可编码的分析量规，使研究者能够逐条检验课程文本是否真正区分并连接了知其然与知其所用。
@@ -162,7 +163,7 @@ citation_aliases:
 
 > [!feature] 知识边缘化的三大话语机制
 > - **建构主义与新自由主义合流** 两种话语表面存在分歧，却在 21 世纪学习叙事中共存 (Couch, 2018; Robertson, 2016)，将教育框定为服务[[Knowledge-Based Economy|知识经济]]的功能主义投资，使政府偏好可即时观测的通用技能与结果指标 (Lourie, 2020; Priestley & Sinnema, 2014)。
-> - **对知识本质的化约** 主流改革把学科知识等同于过时的静态事实汇编 ([[Rote Learning|死记硬背]])，宣称知识更新过快而无需教授 (De Bruychere et al., 2015)、学会学习比学什么更重要 (Claxton, 2013)，或要求学生自行[[Constructed Knowledge|建构知识]]并赋予高度选课自由 (McPhail, 2017; Bolstad et al., 2012)。
+> - **对知识本质的化约** 主流改革把学科知识等同于过时的静态事实汇编 ([[Rote Learning|死记硬背]])，宣称知识更新过快而无需教授 (De Bruychere et al., 2015)、学会学习比学什么更重要 (Claxton, 2013)，或要求学生自行建构知识并赋予高度选课自由 (McPhail, 2017; Bolstad et al., 2012)。
 > - **严格折衷主义传统** Clark (2004) 与 Kelly 在 2007 年[[The New Zealand Curriculum|新西兰课程]]出台前即批评教育部缺乏统领性哲学，在严格折衷主义（rigorous eclecticism）下拼贴[[Postpositivism|后实证主义]]、[[Instrumental Rationality|工具理性]]、[[Postmodernism|后现代主义]]、进步主义与建构主义，造成深层认识论矛盾 (Boyask, 2004; Mansfield, 2003; Peters, 2003)。
 
 > [!sub-claim] 2. 区分学什么与怎么学才能保障所有学生接触有力知识
@@ -180,7 +181,7 @@ citation_aliases:
 
 > [!dimension] 驱动 Te Mātaiaho 的三种再情境化原则
 > - **双文化主义与身份指令**
->   全纲以[[Mātauranga Māori|毛利知识体系]]提供主题与隐喻凝聚力，宣称落实《怀唐伊条约》(*Te Tiriti o Waitangi*, Orange, 2023)，保护毛利语 (*te reo Māori*)、习俗 (*tikanga Māori*) 与毛利知识等珍宝 (*taonga*)，以扭转毛利学生教育不平等 (Ministry of Education, March 2023d, pp. 5, 8, 12)。这延续并强化了 Siteine (2018) 识别的身份指令，即预设文化认同、语言与价值观融入课堂与[[Academic Achievement|学业成就]]提升之间存在[[Causality|因果关系]] (Berryman et al., 2018; Bishop, 2019; Hargreaves, 2022)。
+>   全纲以[[Mātauranga Māori|毛利知识体系]]提供主题与隐喻凝聚力，宣称落实[[Te Tiriti o Waitangi|《怀唐伊条约》]](*Te Tiriti o Waitangi*, Orange, 2023)，保护毛利语 (*te reo Māori*)、习俗 (*tikanga Māori*) 与毛利知识等珍宝 (*taonga*)，以扭转毛利学生教育不平等 (Ministry of Education, March 2023d, pp. 5, 8, 12)。这延续并强化了 Siteine (2018) 识别的身份指令，即预设文化认同、语言与价值观融入课堂与[[Academic Achievement|学业成就]]提升之间存在[[Causality|因果关系]] (Berryman et al., 2018; Bishop, 2019; Hargreaves, 2022)。
 > - **地方化意识形态**
 >   强调「与当地社区共同设计和审查学校课程」以及「通过与原住民 (*tangata whenua*) 和社区的关系来学习」(Ministry of Education, March 2023d, pp. 5–6, 38)。该原则把具体教学内容的选择权下放给学校，以避免国家层面过度规定。
 > - **义务论与美德伦理**
@@ -192,7 +193,7 @@ citation_aliases:
 > | 冲突维度 | Te Mātaiaho 规约性取向 | 学科知识与教学性要求 |
 > |---|---|---|
 > | **知识保障范围** | **地方化与社区共建** 由学校依据当地社区与 *tangata whenua* 偏好裁剪教学内容，避免国家过度规定 (Ministry of Education, March 2023d, pp. 5–6, 38)。 | **共同知识与高期望** 需确立「不能留给偶然的学习」并通过进度成果明确期待，保障跨校知识一致性、公平性并带学生超越直接经验 (Ministry of Education, March 2023d, pp. 5, 15, 18)。 |
-> | **进阶与学习机制** | **双文化愿景主导** 把[[Mātauranga Māori\|毛利知识体系]]置于核心，总纲声称受课程理论洞见启发却未给出具体教育[[Document\|文献]]引证 (Ministry of Education, March 2023d, p. 12)。 | **认识论与认知科学基础** 学习进阶建立在学科概念结构、认识论 (Winch, 2017) 与认知科学 (Sweller, 2021) 基础上，与毛利知识体系存在[[Ontology\|本体论]]和认识论差异 (Hikuroa, 2017; Stewart, 2022)。 |
+> | **进阶与学习机制** | **双文化愿景主导** 把[[Mātauranga Māori\|毛利知识体系]]置于核心，总纲声称受课程理论洞见启发却未给出具体教育文献引证 (Ministry of Education, March 2023d, p. 12)。 | **认识论与认知科学基础** 学习进阶建立在学科概念结构、认识论 (Winch, 2017) 与认知科学 (Sweller, 2021) 基础上，与毛利知识体系存在[[Ontology\|本体论]]和认识论差异 (Hikuroa, 2017; Stewart, 2022)。 |
 
 > [!implication] 拼贴折衷的实践后果
 > 教育部在 *Te Mātaiaho* 中通过拼贴（bricolage）把存在本体论与认识论冲突的多元理念并置在同一文本中，既未阐明潜在矛盾，也未向一线教师提供调和规约性愿景与学科知识进阶的理论桥梁。
@@ -239,7 +240,7 @@ citation_aliases:
 > [!spectrum] 四门学科的内容特异性梯度
 > **← 高度具体（贴近母学科）**　·　**高度宽泛（留待学校自定） →**
 >
-> - **新西兰历史** 特异性最高：在知道栏列举残疾人行动小组 (Disability Action Group)、波利尼西亚黑豹党 (Polynesian Panthers)、人头税道歉与黎明突袭道歉 (Ministry of Education, May 2023c, p. 20) 及怀唐伊审理庭调查程序与王室和解 (Ministry of Education, 2022, p. 25)，并配套关键问题与学习体验，知识贴近毛利与学术生产[[Champ|场域]] (Ormond, 2019)。
+> - **新西兰历史** 特异性最高：在知道栏列举残疾人行动小组 (Disability Action Group)、波利尼西亚黑豹党 (Polynesian Panthers)、人头税道歉与黎明突袭道歉 (Ministry of Education, May 2023c, p. 20) 及怀唐伊审理庭调查程序与王室和解 (Ministry of Education, 2022, p. 25)，并配套关键问题与学习体验，知识贴近毛利与学术生产场域 (Ormond, 2019)。
 > - **数学与统计** 特异性次之，各年级知识点较明确，但存在知识形式混杂。
 > - **社会科学** 对气候变化不公平影响或王室确立殖民国家与毛利人重商关系、主张自主权 (*tino rangatiratanga*) 未限定时间跨度与个案广度 (Ministry of Education, May 2023c, p. 21)。
 > - **英语** 内容框定最宽泛，未指明具体文本类型或篇目。
@@ -277,7 +278,7 @@ citation_aliases:
 >
 > *The [[Construct|constructs]] of the regulative discourse embedded in the curriculum refresh documents, rather than being the neutral carrier of certain expectations, are themselves implicated as part of the unavoidable ideological mechanism inherent in the construction of any curriculum (Bernstein, 2000). We argue that there is no easy escape from the play of ideology.*
 
-> [!citation-card] 课程中核心[[Knowledge Questions|知识问题]]的次要化
+> [!citation-card] 课程中核心知识问题的次要化
 > 作为一个国家，究竟期望学生在学校里知道什么、学会做什么、最终理解什么——这一最根本的问题在新课程中依然被摆在次要位置。对教什么缺乏清晰交代，正是教育体系长期难以解决学业落后问题的症结之一。
 >
 > *The primary question of exactly what we, as a nation, expect our students to know, do, and understand at school still appears to be a secondary or subsidiary concern in the curriculum. ... We suggest that this lack of clarity about what should be taught at school is part of the obstinate problem of underachievement in education systems.*

@@ -13,7 +13,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 21
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -45,6 +45,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Uno Cygnaeus]]"
+  - "[[Johann Friedrich Herbart]]"
   - "[[Pasi Sahlberg]]"
 related_facts:
   - "[[Gesamtschule]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-08
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-12-07
 > - **高频双向复盘与微格分析** 每堂试[[Lecturing|讲课]]后，带教导师、大学学科教学法教授与受训师范生必须开展即时深度复盘会，借助课堂录像回放细致剖析备课逻辑、提问链设计、学生认知负荷控制与板书规范。
 
 > [!citation-card] 萨尔格伦论师训体系与严格教学法的代际传承
-> 芬兰[[Normal School|师范教育]]在 20 世纪建立起极高学术标准。严格自上而下的赫尔巴特学派教学法与后来的硕士化科研训练，通过正规师范学校的系统规范长久熏陶着一代代年轻师资，使高度结构化和严谨备课的作风扎根于一线课堂。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 18, 23–24)]]
+> 芬兰[[Normal School|师范教育]]在 20 世纪建立起极高学术标准。严格自上而下的[[Johann Friedrich Herbart|赫尔巴特]]学派教学法与后来的硕士化科研训练，通过正规师范学校的系统规范长久熏陶着一代代年轻师资，使高度结构化和严谨备课的作风扎根于一线课堂。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 18, 23–24)]]
 >
 > *Finland's teacher education policy... relying heavily on Herbart-Zillerism as the pedagogical basis and later on master's-level academic rigorous training, systematically instilled [[Structured Teaching|structured teaching]] traditions through institutionalised normal schools.*
 

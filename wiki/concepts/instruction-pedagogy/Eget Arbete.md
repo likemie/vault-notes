@@ -9,7 +9,7 @@ aliases:
 summary: "瑞典基础教育在1994年大纲改革中普及的学生中心教学模式（瑞典语意为“自己的作业”），倡导学生自主安排进度、自选任务并在教师最低限度指导下独立完成，实证研究证实其大幅扩散与北欧学业成绩滑落存在显著关联。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -39,6 +39,7 @@ related_methods:
   - "[[Questionnaire]]"
 related_instruments: []
 related_persons:
+  - "[[Johann Friedrich Herbart]]"
   - "[[Catherine Haeck]]"
   - "[[Gabriel Heller Sahlgren]]"
   - "[[Hannu Simola]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 ---
@@ -99,7 +100,7 @@ updated: 2026-11-11
 > **制度惯性保护机制** 探讨职业文化惯性如何在政策倡导下维持传统教学法。
 >
 > > [!claim] Sahlgren, G. H.
-> > **教师惯性维持早期优势** 尽管[[Finnish National Board of Education|芬兰国家教育委员会]]在 1990 年代通过大纲与实验项目极力推广瑞典式自导作业与建构主义，但受赫尔巴特学派熏陶的芬兰老教师凭借专业自主权长期坚守全班直接讲授，使得芬兰在 2000 年代初暂时维持了卓越成绩；直到 2000 年代中后期年轻教师接班并广泛采纳类似自选模式后，芬兰成绩才步瑞典后尘发生崩塌。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 46–48, 58–60)]]
+> > **教师惯性维持早期优势** 尽管[[Finnish National Board of Education|芬兰国家教育委员会]]在 1990 年代通过大纲与实验项目极力推广瑞典式自导作业与建构主义，但受[[Johann Friedrich Herbart|赫尔巴特]]学派熏陶的芬兰老教师凭借专业自主权长期坚守全班直接讲授，使得芬兰在 2000 年代初暂时维持了卓越成绩；直到 2000 年代中后期年轻教师接班并广泛采纳类似自选模式后，芬兰成绩才步瑞典后尘发生崩塌。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 46–48, 58–60)]]
 
 ---
 

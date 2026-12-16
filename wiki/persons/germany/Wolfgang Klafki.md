@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 38
+person_related_count: 39
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -49,6 +49,7 @@ related_persons:
   - "[[Hilbert Meyer]]"
   - "[[John Hattie]]"
   - "[[Edmund Husserl]]"
+  - "[[Klaus Mollenhauer]]"
   - "[[Ewald Terhart]]"
 related_facts:
   - "[[PISA]]"
@@ -68,7 +69,7 @@ related_methods:
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -152,7 +153,7 @@ updated: 2026-12-13
 ---
 
 > [!person-network] 关系网络
-> - **师承／合作学者** 师从[[Geisteswissenschaften|精神科学]]教育学代表韦尼格（Erich Weniger）与哲学家利特（Theodor Litt）；思想与[[Phenomenology|现象学]]创始人胡塞尔（[[Edmund Husserl]]）的生活世界体验及具身反思传统相通。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 3–4, 6]] 同门同侪包括莫伦豪尔（Klaus Mollenhauer）、克朗普（Wolfgang Kramp）、布兰克茨（Herwig Blankertz），共同塑造二战后德国教育学[[Discourse|话语]]转向。
+> - **师承／合作学者** 师从[[Geisteswissenschaften|精神科学]]教育学代表韦尼格（Erich Weniger）与哲学家利特（Theodor Litt）；思想与[[Phenomenology|现象学]]创始人胡塞尔（[[Edmund Husserl]]）的生活世界体验及具身反思传统相通。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 3–4, 6]] 同门同侪包括[[Klaus Mollenhauer|莫伦豪尔]]（Klaus Mollenhauer）、克朗普（Wolfgang Kramp）、布兰克茨（Herwig Blankertz），共同塑造二战后德国教育学[[Discourse|话语]]转向。
 > - **学生／继承者** 贝格（Hans Christoph Berg，教学艺术 Lehrkunst 倡导者）、凯撒（Astrid Kaiser，常识课教学论学者）等 70 余名博士门生，广泛分布于德语区各大学教育学系。
 > - **学术对话者** [[Ewald Terhart]]（教学论学者，共同反思英美实证效能主义与可见学习的形式化局限）。
 

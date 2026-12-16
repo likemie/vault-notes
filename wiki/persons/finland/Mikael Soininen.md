@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: finland
 person_region: "finland"
-person_related_count: 13
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -39,6 +39,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Uno Cygnaeus]]"
+  - "[[Johann Friedrich Herbart]]"
   - "[[Johan Vilhelm Snellman]]"
 related_facts:
   - "[[National Board of General Education in Finland]]"
@@ -48,14 +49,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-07
-updated: 2026-11-14
+updated: 2026-12-17
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 19 世纪末至 20 世纪初芬兰教育思想家、国家教育行政官员与政治家，历任于韦斯屈莱与黑诺拉师范讲习所教师、国民学校国家视导员、赫尔辛基大学教育学教授、最高学校管理局局长，以及芬兰独立后的教育部长（1919–1922）。
-> - **核心角色** 继承并制度化了[[Uno Cygnaeus|乌诺·西格纽斯]]开创的世俗初等教育传统，将欧洲大陆赫尔巴特-齐勒学派教学法深度整合进芬兰[[Normal School|师范教育]]体系，确立以自上而下严格品格塑造与高结构讲授为特征的全国公立教学[[Paradigm|范式]]。
+> - **核心角色** 继承并制度化了[[Uno Cygnaeus|乌诺·西格纽斯]]开创的世俗初等教育传统，将欧洲大陆[[Johann Friedrich Herbart|赫尔巴特]]-齐勒学派教学法深度整合进芬兰[[Normal School|师范教育]]体系，确立以自上而下严格品格塑造与高结构讲授为特征的全国公立教学[[Paradigm|范式]]。
 > - **代表贡献** 撰写芬兰师范教育权威奠基教材《[[Allgemeine Pädagogik|普通教育学]]纲要》（*Yleinen kasvatusoppi*）；直接领导起草并推动议会通过《1921年义务教育法》，完成芬兰现代义务教育法制立基。
 
 > [!citation-card] 索伊尼宁对赫尔巴特学派的本土化

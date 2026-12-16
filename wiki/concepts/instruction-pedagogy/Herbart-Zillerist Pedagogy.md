@@ -8,7 +8,7 @@ aliases:
 summary: "由图伊斯孔·齐勒等学者在19世纪中后期对赫尔巴特普通教育学形式阶段说进行系统化改造而成的传统教学论体系；强调以教师为中心、严格五段教学步骤与系统知识讲授；在芬兰等北欧师范教育中长期占据主导，其形成的‘内生化集权’行业习惯成为芬兰教师在分权后仍长期坚守直接讲授与课堂纪律的隐性机制。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -37,6 +37,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Johann Friedrich Herbart]]"
   - "[[Gabriel Heller Sahlgren]]"
   - "[[Mikael Soininen]]"
 related_facts:
@@ -48,13 +49,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Herbart-Zillerist Pedagogy
-> 赫尔巴特-齐勒教学法（Herbart-Zillerist Pedagogy）特指 19 世纪中后期德国教育学者图伊斯孔·齐勒（Tuiskon Ziller, 1817–1882）及其追随者，在约翰·弗里德里希·赫尔巴特（Johann Friedrich Herbart）的“形式教学阶段说”基础上系统化发展出的规范化教学论体系。该教学法确立了以教师为中心、以严密步骤（分析、综合、联想、系统、应用）为特征的高结构化课堂流程；在比较教育历史制度分析中，该传统被视作北欧[[Normal School|师范教育]]长期维系“内生化集权（[[Internalised Centralisation]]）”教学规训与高效率[[Direct Instruction|直接讲授]]的深层制度遗产。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 46)]]
+> [[Johann Friedrich Herbart|赫尔巴特]]-齐勒教学法（Herbart-Zillerist Pedagogy）特指 19 世纪中后期德国教育学者图伊斯孔·齐勒（Tuiskon Ziller, 1817–1882）及其追随者，在约翰·弗里德里希·赫尔巴特（Johann Friedrich Herbart）的“形式教学阶段说”基础上系统化发展出的规范化教学论体系。该教学法确立了以教师为中心、以严密步骤（分析、综合、联想、系统、应用）为特征的高结构化课堂流程；在比较教育历史制度分析中，该传统被视作北欧[[Normal School|师范教育]]长期维系“内生化集权（[[Internalised Centralisation]]）”教学规训与高效率[[Direct Instruction|直接讲授]]的深层制度遗产。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 46)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向一套通过严格逻辑序列组织分科知识传授、确保全班学生同步达标的标准化教师主导教学程序。

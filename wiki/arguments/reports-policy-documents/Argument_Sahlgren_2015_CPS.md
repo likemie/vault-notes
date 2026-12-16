@@ -7,9 +7,9 @@ title: "Argument_Sahlgren_2015_CPS"
 argument_key: "Argument_Sahlgren_2015_CPS"
 argument_display_title: "Real Finnish Lessons: The true story of an education superpower"
 argument_kind: "report"
-argument_related_count: 89
-argument_related_level: 8
-argument_related_stars: "💎💎⭐⭐"
+argument_related_count: 90
+argument_related_level: 9
+argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
 authors:
   - "[[Gabriel Heller Sahlgren|Sahlgren, G. H.]]"
@@ -29,7 +29,7 @@ related_theories:
   - "[[Wealth Effect in Education]]"
 status: active
 created: 2026-11-06
-updated: 2026-12-13
+updated: 2026-12-17
 tags:
   - theme/pisa
   - theme/comparative-education
@@ -118,6 +118,7 @@ related_persons:
   - "[[Johan Vilhelm Snellman]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Mikael Soininen]]"
+  - "[[Johann Friedrich Herbart]]"
   - "[[John Hattie]]"
   - "[[Catherine Haeck]]"
   - "[[Hannah Arendt]]"
@@ -339,7 +340,7 @@ related_methods:
 > [!sub-claim] 3. 基层教师长期坚持直接讲授法，筑牢了扎实的学科基础
 
 > [!evidence-grid] 直接教学主导微观课堂的实证支柱
-> - **基层教师对时髦理论的专业抵御** 面对 1970 至 1980 年代教育行政官僚自上而下推广的[[Progressive Education|进步主义教育]]学试验，一线教师深受历史悠久的赫尔巴特-齐勒学派教学法（由[[Mikael Soininen|米卡埃尔·索伊尼宁]]系统本土化奠基）熏陶，在法定放权（随后由[[Basic Education Act 1998|1998年基础教育法]]法制化）下形成了独具特色的[[Internalised Centralisation|内生化集权制]]，凭借深厚权威传统对激进教学法展开强力抵御，将高度结构化的[[Direct Instruction|直接教学]]、全班整齐划一练习与讲台授课延续至 1990 年代末（pp. 38–41, 46）。
+> - **基层教师对时髦理论的专业抵御** 面对 1970 至 1980 年代教育行政官僚自上而下推广的[[Progressive Education|进步主义教育]]学试验，一线教师深受历史悠久的[[Johann Friedrich Herbart|赫尔巴特]]-齐勒学派教学法（由[[Mikael Soininen|米卡埃尔·索伊尼宁]]系统本土化奠基）熏陶，在法定放权（随后由[[Basic Education Act 1998|1998年基础教育法]]法制化）下形成了独具特色的[[Internalised Centralisation|内生化集权制]]，凭借深厚权威传统对激进教学法展开强力抵御，将高度结构化的[[Direct Instruction|直接教学]]、全班整齐划一练习与讲台授课延续至 1990 年代末（pp. 38–41, 46）。
 > - **跨国课堂录像取证证实高度保守** 跨国比较与课堂视频分析证实，在芬兰 PISA 巅峰期，其数理课堂呈现出全欧最高比例的教师主导讲授与独立静坐教材练习；全班合作探究与[[Inquiry-Based Learning|探究式学习]]占比在欧洲参测国中处于最低之列（Norris et al., 1996；见 pp. 41–43）。
 > - **微观计量因果检验支持显性教学** [[John Hattie|约翰·哈蒂]]（John Hattie）对数百项[[Meta-analysis|元分析]]的综合研判表明，主动主导的显性指导教学，其提升学业效果是建构主义非指导性探究的三倍以上；现代因果计量文献（Klahr & Nigam, 2004; Lavy, 2016）确证高结构显性教学在控制认知负荷与夯实基础学科测试表现上的压倒性优势（pp. 43–48）。
 

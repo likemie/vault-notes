@@ -69,6 +69,7 @@ related_concepts:
   - "[[Collaborative Learning]]"
   - "[[Brainstorming]]"
   - "[[Concept Mapping]]"
+  - "[[Bildsamkeit]]"
   - "[[Self-Efficacy]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Scientific Creativity]]"
@@ -112,14 +113,14 @@ related_theories:
   - "[[Creative Problem Solving]]"
 status: draft
 created: 2026-08-23
-updated: 2026-11-11
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Runco_2026_CRJ"
 argument_key: "Argument_Runco_2026_CRJ"
 argument_display_title: "Second-order meta-analysis of the creativity research"
 argument_kind: "journal-article"
-argument_related_count: 82
+argument_related_count: 83
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -396,7 +397,7 @@ issuing_organization: ""
 > [!seq-table] 创造力相关因素的实证效应分级与机制深度拆解
 > | 因素类别与层级 | 二阶统计指标 | 一阶核心构件与效应量 | 统计特征与理论含义 |
 > |---|---|---|---|
-> | **教育项目与教学干预**<br>（Intervention / Education） | **$r = 0.20$**<br>95% CI $[0.10, 0.29]$<br>95% PI $[-0.20, 0.54]$ | 创造性问题解决复合包（$d = 0.74–0.77$）、普渡思维方案（$d = 0.47–0.63$）、数学与科学问题驱动教学（$g = 0.87$）、STEAM 项目（$g = 0.76$）及显式指导语（$g = 0.53$）。 | 统计显著不为 0，位列所有外部相关因素第一；证实创造潜能具有高度的教育可塑性与教学响应度，彻底破除创造力纯属天赋不可教的宿命论。 |
+> | **教育项目与教学干预**<br>（Intervention / Education） | **$r = 0.20$**<br>95% CI $[0.10, 0.29]$<br>95% PI $[-0.20, 0.54]$ | 创造性问题解决复合包（$d = 0.74–0.77$）、普渡思维方案（$d = 0.47–0.63$）、数学与科学问题驱动教学（$g = 0.87$）、STEAM 项目（$g = 0.76$）及显式指导语（$g = 0.53$）。 | 统计显著不为 0，位列所有外部相关因素第一；证实创造潜能具有高度的[[Bildsamkeit\|教育可塑性]]与教学响应度，彻底破除创造力纯属天赋不可教的宿命论。 |
 > | **即时情境与环境影响**<br>（Immediate Influences） | **$r = 0.15$**<br>95% CI $[-0.07, 0.35]$<br>95% PI $[-0.35, 0.59]$ | 支持型领导（$r \approx 0.31$）、组织创新气候（$r \approx 0.22–0.30$）、团队认知多样性（$r \approx 0.16–0.26$）与挑战性任务压力。 | 呈现中等关联系数，但由于不同组织形态与具体任务情境间异质性极大导致置信区间跨越 0；外部情境是激活潜能的即时催化剂，但须以心理安全感为前提。 |
 > | **外认知与心理倾向因素**<br>（Extracognitive Correlates） | **$r = 0.14$**<br>95% CI $[0.06, 0.22]$<br>95% PI $[-0.24, 0.49]$ | 创造力[[Self-Efficacy\|自我效能感]]（$r = 0.29–0.39$）、好奇心（$r = 0.30$）、内在动机（$r = 0.28–0.32$）、经验开放性特质（$r \approx 0.25–0.30$）、积极高唤醒心境（$r \approx 0.16–0.24$）与正念（$r = 0.22$）。 | 统计显著稳定不为 0，效应强度与认知因素相当（$0.14$ vs $0.12$）；证实创造力绝非纯粹冷认知，动机、情绪与自我信念构成了创造表现的核心心理动力引擎。 |
 > | **认知基础与思维加工能力**<br>（Cognitive Correlates） | **$r = 0.12$**<br>95% CI $[0.04, 0.19]$<br>95% PI $[-0.27, 0.47]$ | 远距离联想与语义距离（$r = 0.23$）、基础智力与智商（$r \approx 0.17–0.22$）、心理表象能力（$r \approx 0.19–0.27$）、酝酿与顿悟解决（$d = 0.29–0.43$）及低潜抑制。 | 统计显著稳定不为 0，为复杂重构提供信息加工支持；基础认知是创造力的必要非[[Necessary and Sufficient Conditions\|充分条件]]，智力无法单独决定创造力表现。 |

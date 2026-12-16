@@ -11,7 +11,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -40,6 +40,7 @@ related_methods:
   - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Johann Friedrich Herbart]]"
   - "[[Pasi Sahlberg]]"
 related_facts:
   - "[[Finnish National Board of Education]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-17
 ---
 
 ---
@@ -99,7 +100,7 @@ updated: 2026-11-21
 
 > [!pathways] 实施路径
 > - **中央设计** 国家大纲大幅削减细节规定，从具体教学大纲转为原则性框架，倡导建构主义、[[Inquiry-Based Learning|探究式学习]]与跨学科活动。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 12, 58–59)]]
-> - **地方执行** 各市镇和学校组织教师团队共同撰写地方课程方案；由于老一代教师长期受赫尔巴特-齐勒学派教学法影响，实际课堂在 1990 年代依然普遍保持教师主导与全班划一讲授，改革设想在实践中存在长达十年的滞后。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 44–46, 58–60)]]
+> - **地方执行** 各市镇和学校组织教师团队共同撰写地方课程方案；由于老一代教师长期受[[Johann Friedrich Herbart|赫尔巴特]]-齐勒学派教学法影响，实际课堂在 1990 年代依然普遍保持教师主导与全班划一讲授，改革设想在实践中存在长达十年的滞后。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 44–46, 58–60)]]
 > - **代际更替扩散** 接受建构主义理论培训的年轻教师自 1990 年代末至 2000 年代中逐步入职，学生主导与独立[[Homework|作业]]模式才在 2000 年代后期实质性渗透进中小学日常教学。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 58–60)]]
 
 ---

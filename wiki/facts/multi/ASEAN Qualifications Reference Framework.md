@@ -10,7 +10,7 @@ subtype: policy
 region: multi
 fact_region: "multi"
 fact_kind: "policy"
-fact_related_count: 21
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -35,7 +35,8 @@ related_concepts:
   - "[[Discourse]]"
 related_theories:
   - "[[Comparative Regionalism]]"
-related_methods: []
+related_methods:
+  - "[[Translation Device]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-19
-updated: 2026-12-05
+updated: 2026-12-17
 ---
 
 ---
@@ -61,7 +62,7 @@ updated: 2026-12-05
 > - **发布时间 / 发布主体** 2014 年底至 2015 年，经由[[ASEAN|东盟]]经济部长会议（AEM）、[[ASEAN Education Ministers Meeting|东盟教育部长会议]]（ASED）与东盟劳工部长会议（ALMM）三大部长级机制联合审议通过并正式签署；由东盟秘书处牵头协调推进，早期获得东盟—澳大利亚—新西兰自由贸易区经济合作支持计划（AECSP）的专项资助。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 424, 429)]]
 > - **适用地区 / 对象** 覆盖东盟全部 10 个成员国（文莱、柬埔寨、印度尼西亚、老挝、马来西亚、缅甸、菲律宾、新加坡、泰国、越南），面向普通中等与高等教育、职业技术教育与培训（TVET）以及非正规与[[Lifelong Learning|终身学习]]全领域的资历认证机构、办学机构和受教育者。
 > - **问题背景** 东南亚各国分别承袭了英美、欧洲大陆、苏联等多元殖民与外来制度遗产，各国学制年限、文凭规格与能力标准高度分化，阻碍了《[[ASEAN Economic Community|东盟经济共同体]]蓝图》（AEC Blueprint）规划的专业人才与技术劳动力跨国流动；传统以学习年限和学分课时为基准的投入型评价难以在跨国场景中直接对齐。
-> - **制度位置** 作为东盟区域层面的最高资历元框架（Meta-Framework），AQRF 充当各国多元资历体系之间的通用“翻译转换机制”（Translation Device），在保持各成员国国家资历框架（NQF）与国内法权独立性的同时，为双边与多边学分互认、学位对齐提供公共基准。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 424–425)]]
+> - **制度位置** 作为东盟区域层面的最高资历元框架（Meta-Framework），AQRF 充当各国多元资历体系之间的通用“翻译转换机制”（[[Translation Device]]），在保持各成员国国家资历框架（NQF）与国内法权独立性的同时，为双边与多边学分互认、学位对齐提供公共基准。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 424–425)]]
 
 ---
 

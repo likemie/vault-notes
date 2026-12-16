@@ -26,6 +26,7 @@ related_concepts:
   - "[[Divergent Thinking]]"
   - "[[Problem Solving]]"
   - "[[Variable]]"
+  - "[[Bildsamkeit]]"
   - "[[Cognitive Flexibility]]"
   - "[[Incubation]]"
   - "[[Brainstorming]]"
@@ -95,14 +96,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-09-02
-updated: 2026-12-12
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Guo_2025_TSC"
 argument_key: "Argument_Guo_2025_TSC"
 argument_display_title: "Effect of training programs on the creativity of university students: A multi-level meta-analysis"
 argument_kind: "journal-article"
-argument_related_count: 64
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -122,7 +123,7 @@ issuing_organization: ""
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2000–2024 年间发表的 29 项聚焦高校大学生创造力干预的实验与准实验实证研究（涵盖 109 个独立[[Effect Size\|效应量]]与多国高校样本）。
-> - **张力** 早期[[Meta-analysis\|元分析]]（如 Torrance, 1972; Scott et al., 2004）多聚焦基础教育阶段儿童或混合人群，关于成年大学生认知定势固化背景下创造潜能的教育可塑性、时间窗口与最优教学策略存在长期争议与循证盲区。
+> - **张力** 早期[[Meta-analysis\|元分析]]（如 Torrance, 1972; Scott et al., 2004）多聚焦基础教育阶段儿童或混合人群，关于成年大学生认知定势固化背景下创造潜能的[[Bildsamkeit|教育可塑性]]、时间窗口与最优教学策略存在长期争议与循证盲区。
 > - **贡献** 运用多层[[Meta-analysis\|元分析]]（[[Three-Level Meta-Analysis\|三层元分析]]）框架克服效应量非独立性问题，量化确立了高校创造力训练的基准效应，实证揭示了干预周期的倒 U 型演变规律与认知言语训练的优势路径，为大学创新创业教育与课程改革提供了精细化的证据支持。
 
 ---

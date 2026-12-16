@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 14
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Knowledge Power]]"
   - "[[Cumulative Innovation]]"
   - "[[Epistemology]]"
+  - "[[Conceptual Signalling]]"
   - "[[Epistemological Theories]]"
 related_theories:
   - "[[Social Realism]]"
@@ -37,6 +38,7 @@ related_persons:
   - "[[Émile Durkheim]]"
   - "[[Basil Bernstein]]"
   - "[[Michael Young]]"
+  - "[[Graham McPhail]]"
 related_facts:
   - "[[NZ Curriculum Refresh 2021-2026]]"
 related_arguments:
@@ -58,7 +60,7 @@ updated: 2026-12-17
 > - **2009 — *Forms of Knowledge and [[Curriculum Coherence]]***：探讨知识形式差异与课程连贯性之间的内在关联，论证学科知识结构对课程编排的制约作用（Muller, 2009，引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 > - **2010 / 2019 — 有力知识与[[Knowledge Power|知识权力]]系列研究（与 Michael Young 合著）** 提出[[Powerful Knowledge|有力知识]]概念（Young & Muller, 2010），并在[[Cumulative Innovation|后续研究]]中重新检视知识、权力与有力知识的关系（Muller & Young, 2019）。
 > - **2019 — 南非课程改革与学业成就研究（与 Ursula Hoadley 合著）** 剖析南非课程改革中“应教什么”模糊化导致的学业成就悖论（Muller & Hoadley, 2019）。
-> - **2022 — *Powerful Knowledge, Disciplinary Knowledge, Curriculum Knowledge***：区分三类教育知识形态，并将格雷厄姆·麦克菲尔（Graham McPhail）的[[Curriculum Design Coherence Model|课程设计连贯性模型]]（CDCM）定性为从社会实在论首要原则推导出的演绎模型（Muller, 2022, p. 11）。
+> - **2022 — *Powerful Knowledge, Disciplinary Knowledge, Curriculum Knowledge***：区分三类教育知识形态，并将[[Graham McPhail|格雷厄姆·麦克菲尔]]（Graham McPhail）的[[Curriculum Design Coherence Model|课程设计连贯性模型]]（CDCM）定性为从社会实在论首要原则推导出的演绎模型（Muller, 2022, p. 11）。
 
 ---
 
@@ -66,7 +68,7 @@ updated: 2026-12-17
 > 约翰·穆勒（Johan Muller）指出，不同学科的知识形式具有特定的概念层级与[[Epistemology|认识论]]结构，课程连贯性必须尊重这些内在逻辑（Muller, 2009）。在此基础上，他区分了有力知识、学科知识与课程知识，强调国家与学校课程应当清晰阐明学生有权接触的具体知识内容，而课程设计连贯性模型（CDCM）正是将[[Social Realism|社会实在论]]首要原则转化为可操作课程设计框架的演绎模型（Muller, 2022, p. 11，引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
 > [!person-thesis] 主张二｜课程标准对“应教什么”的模糊表述会固化持续性的学业成就不平等
-> 穆勒与厄休拉·霍德利（Ursula Hoadley）在南非课程改革研究中发现，当课程文件对“应当教授什么具体知识”保持模糊、将知识隐没于泛化的能力或活动要求中时，教师缺乏统一的概念参照，进而加剧学生群体间持续存在的[[Academic Achievement|学业成就]]差距（Muller & Hoadley, 2019）。这一机制同样适用于剖析新西兰国家课程改革（[[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]]）中学科概念信号不足所带来的公平风险（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+> 穆勒与厄休拉·霍德利（Ursula Hoadley）在南非课程改革研究中发现，当课程文件对“应当教授什么具体知识”保持模糊、将知识隐没于泛化的能力或活动要求中时，教师缺乏统一的概念参照，进而加剧学生群体间持续存在的[[Academic Achievement|学业成就]]差距（Muller & Hoadley, 2019）。这一机制同样适用于剖析新西兰国家课程改革（[[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]]）中学科[[Conceptual Signalling|概念信号]]不足所带来的公平风险（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
 ---
 

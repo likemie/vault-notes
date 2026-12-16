@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 17
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Theoretical Knowledge]]"
   - "[[Epistemology]]"
   - "[[Recontextualization]]"
+  - "[[Conceptual Signalling]]"
   - "[[Sacred and Profane Knowledge]]"
   - "[[Discourse]]"
   - "[[Epistemological Theories]]"
@@ -41,6 +42,7 @@ related_persons:
   - "[[Émile Durkheim]]"
   - "[[Johan Muller]]"
   - "[[Basil Bernstein]]"
+  - "[[Graham McPhail]]"
 related_facts:
   - "[[NZ Curriculum Refresh 2021-2026]]"
 related_arguments:
@@ -75,10 +77,10 @@ updated: 2026-12-17
 
 > [!influence-path] 影响路径
 > - **理论路径** 继承[[Émile Durkheim|涂尔干]]与[[Basil Bernstein|巴兹尔·伯恩斯坦]]（Basil Bernstein）的知识结构与再情境化理论，与穆勒、罗伯·摩尔（Rob Moore）等学者共同创立[[Social Realism|社会实在论]]学派。
-> - **政策与课程设计路径** 其有力知识原则为格雷厄姆·麦克菲尔（Graham McPhail）提出[[Curriculum Design Coherence Model|课程设计连贯性模型]]（CDCM）提供了首要认识论依据，并被广泛用于评估新西兰等国的国家课程改革（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+> - **政策与课程设计路径** 其有力知识原则为[[Graham McPhail|格雷厄姆·麦克菲尔]]（Graham McPhail）提出[[Curriculum Design Coherence Model|课程设计连贯性模型]]（CDCM）提供了首要认识论依据，并被广泛用于评估新西兰等国的国家课程改革（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 以杨与穆勒的社会实在论及有力知识原则为理论基准，检验新西兰 *[[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]]* 课程改革文本的概念信号缺失问题。
+> - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 以杨与穆勒的社会实在论及有力知识原则为理论基准，检验新西兰 *[[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]]* 课程改革文本的[[Conceptual Signalling|概念信号]]缺失问题。
 
 ---
 

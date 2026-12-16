@@ -9,7 +9,7 @@ title: "Argument_Schulte_2009_EncuentrosEducacion"
 argument_key: "Argument_Schulte_2009_EncuentrosEducacion"
 argument_display_title: "The Chinese Dewey: Friend, fiend, and flagship"
 argument_kind: "journal-article"
-argument_related_count: 32
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Sage]]"
   - "[[Pragmatism in China]]"
   - "[[Scientism]]"
+  - "[[Student Attitude]]"
   - "[[Scientific Method]]"
   - "[[Scientific Attitude]]"
   - "[[Quality Education]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Creativity Training]]"
   - "[[Abstract]]"
   - "[[Document]]"
+  - "[[Educational Space]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
 related_methods:
@@ -57,6 +59,7 @@ related_persons:
   - "[[Confucius]]"
   - "[[Karl Marx]]"
   - "[[Jean-Jacques Rousseau]]"
+  - "[[Johann Friedrich Herbart]]"
 related_facts:
   - "[[May Fourth Movement]]"
 related_arguments: []
@@ -64,7 +67,7 @@ sources:
   - "[[sources/Schulte_2009_EncuentrosEducacion|Schulte_2009_EncuentrosEducacion]]"
 status: draft
 created: 2026-05-26
-updated: 2026-11-19
+updated: 2026-12-17
 year: 2009
 doi: ""
 citation_aliases:
@@ -153,7 +156,7 @@ citation_aliases:
 
 > [[Hu Shi\|胡适]]的动机与他的另一个判断直接相关：在中国，迷信（superstition）而非[[Scientism\|科学主义]]才是现代科学的主要敌人。杜威在美国语境中批评科学主义是有道理的，因为那里科学已经获得了几乎不受质疑的权威。但在 1910–1920 年代的中国，科学恰恰缺乏这种权威，多神论、风水、祖宗崇拜等在日常生活中仍广泛存在。因此[[Hu Shi\|胡适]]需要把实用主义重构为一把"武器"——"唯一的武器"——来打倒迷信。
 
-> 从再脉络化的角度看：[[Hu Shi\|胡适]]不是"误解"了杜威，而是根据他对中国问题的诊断，从杜威的丰富思想库中提取了最能用得上的元素（方法论的、反教条的、看似"科学"的那一面）并放大了它，同时忽略了杜威对科学主义的警惕、对传统的辩证态度、以及实用主义作为民主社会哲学的深度。
+> 从再脉络化的角度看：[[Hu Shi\|胡适]]不是"误解"了杜威，而是根据他对中国问题的诊断，从杜威的丰富思想库中提取了最能用得上的元素（方法论的、反教条的、看似"科学"的那一面）并放大了它，同时忽略了杜威对科学主义的警惕、对传统的辩证[[Student Attitude|态度]]、以及实用主义作为民主社会哲学的深度。
 
 #### 机制 2："实用"话语的本土嫁接
 
@@ -234,7 +237,7 @@ Jin Yuelin(1955)的论证暴露了这一焦虑的深度："我们能够认识客
 
 杜威的"教育即生活"、强调经验、"主动发展"等主张被广泛认为与[[Quality Education|素质教育]]理念兼容，两者都旨在"提升公民素质"和"使新一代公民更好地适应变化的社会生活——更重要的是，创造一个更好、更进步的社会"（Yu Kangping 2008，引自 p.91）。
 
-一些教育改革者甚至将中国教育的根本困境概括为"赫尔巴特 vs 杜威"：赫尔巴特代表了中国传统教学风格的"坏"的一面（教师中心、系统灌输、死记硬背）；杜威代表了改革方向的"好"的一面（学生中心、基于经验、主动探究）。这种二元对立框架虽然过度简化，但它有效地将杜威变成了"改革的代名词"——谁支持杜威谁就是改革派。
+一些教育改革者甚至将中国教育的根本困境概括为"[[Johann Friedrich Herbart|赫尔巴特]] vs 杜威"：赫尔巴特代表了中国传统教学风格的"坏"的一面（教师中心、系统灌输、死记硬背）；杜威代表了改革方向的"好"的一面（学生中心、基于经验、主动探究）。这种二元对立框架虽然过度简化，但它有效地将杜威变成了"改革的代名词"——谁支持杜威谁就是改革派。
 
 #### 战场 2：个体与社会和解的哲学保证人
 
@@ -294,7 +297,7 @@ Jin Yuelin(1955)的论证暴露了这一焦虑的深度："我们能够认识客
 > [!warning] 自述局限
 > - 该研究的分析素材以公开发表的中文[[Document|文献]]为主，对各个时期实际政策制定过程的链接为间接推断，未系统利用未公开的档案材料或内部政策讨论记录
 > - 不同时段资料覆盖不均衡：民国时期和 1980 年代的出版物较为丰富，1950–1960 年代因政治环境限制，可获得的文本在数量和类型上存在偏差；1990 年代后的资料量大但选择性较强
-> - 该研究聚焦于学术精英和官方出版物中的[[John Dewey\|杜威]][[Discourse|话语]]，未涉及课堂实践层面。教师在日常教学中如何理解和使用杜威、杜威思想在非正式教育空间中的传播，均不在分析范围内
+> - 该研究聚焦于学术精英和官方出版物中的[[John Dewey\|杜威]][[Discourse|话语]]，未涉及课堂实践层面。教师在日常教学中如何理解和使用杜威、杜威思想在非正式[[Educational Space|教育空间]]中的传播，均不在分析范围内
 
 ---
 

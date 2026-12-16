@@ -8,7 +8,7 @@ aliases:
 summary: "教育社会学与政策研究概念，指在法定行政分权与学校自主改革落地后，由于长期集权督导、严苛师资选拔与赫尔巴特学派教学传统的深层塑造，基层教师在微观课堂中内生化地延续统一教学规程、显性指导与权威秩序的制度惯性现象。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Best Practice Approach in Comparative Education]]"
   - "[[Kansankynttilä]]"
 related_persons:
+  - "[[Johann Friedrich Herbart]]"
   - "[[Hannu Simola]]"
   - "[[Gabriel Heller Sahlgren]]"
 related_facts:
@@ -44,7 +45,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-11-06
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -80,7 +81,7 @@ updated: 2026-12-13
 
 > [!feature] 核心要素
 > - **旧体制督导的历史阴影** 基层教师在长达数十年的指令性大纲、视导抽检与教材审查中建立起高度敬业、严密合规与系统讲授的职业习惯，这些习惯在外部视导撤销后依然深度留存。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 45–46)]]
-> - **高同质化师资素养基底** 极具[[Competitiveness|竞争力]]的师范录取门槛选拔了最具学术天资的青年，共同研习赫尔巴特学派教学法，促成不同地区教师具备几乎相同的课堂控制能力与学术要求。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 18–19, 45)]]
+> - **高同质化师资素养基底** 极具[[Competitiveness|竞争力]]的师范录取门槛选拔了最具学术天资的青年，共同研习[[Johann Friedrich Herbart|赫尔巴特]]学派教学法，促成不同地区教师具备几乎相同的课堂控制能力与学术要求。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 18–19, 45)]]
 > - **对时髦理论的专业抵抗** 享有自主权的成熟教师将自由用于抵抗行政官僚自上而下推广的非指导性探究试验，借助专业威望保护微观课堂免受未经检验的教学潮流侵扰。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 45, 60)]]
 > - **不可逆转的代际衰变周期** 内化集权本质上是老一代师范生对旧体制的活态承载；伴随老教师集中退休与新一代建构主义硕士登台，该机制会不可避免地退潮瓦解。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 16–17, 58–61)]]
 

@@ -9,7 +9,7 @@ summary: "将规则主导的系统性程序与质性诠释深度融合的文本�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 40
+method_related_count: 45
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dbeafe"
@@ -40,8 +40,10 @@ related_concepts:
   - "[[De-risking]]"
   - "[[Transnational Education]]"
   - "[[Knowledge Management]]"
+  - "[[Operationalization]]"
 related_theories:
   - "[[Decolonial Geopolitics of Knowledge]]"
+  - "[[Curriculum Design Coherence Model]]"
 related_methods:
   - "[[Content Analysis]]"
   - "[[Transcription in Qualitative Research]]"
@@ -56,10 +58,12 @@ related_methods:
   - "[[Coding in Qualitative Research]]"
   - "[[Qualitative Codebook]]"
   - "[[Grounded Theory]]"
+  - "[[Translation Device]]"
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[European Competence Framework for Research Managers]]"
+  - "[[NZ Curriculum Refresh 2021-2026]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30]]"
   - "[[Argument_Santos_Silova_2026_Discourse]]"
@@ -67,6 +71,7 @@ related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
   - "[[Argument_Luo_2026_IFDCK]]"
   - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
+  - "[[Argument_McPhail_2023_JCS]]"
 confidence: high
 status: stable
 created: 2026-09-08
@@ -163,4 +168,4 @@ updated: 2026-12-17
 > - [[Argument_Luo_2026_IFDCK|Luo (2026)]] — 运用 Mayring 质性内容分析法对 2015 至 2024 年间德国联邦对华政策文本、资助指南与智库报告系统编码，重构“[[China Competence|中国能力]]”从合作建构向[[De-risking|去风险]]安全治理的动态演化。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 运用 Mayring (2014) 质性内容分析法处理 23 位[[Transnational Education|跨国教育]]专家访谈文本与国际组织政策公文，解构全球学习危机话语的权力逻辑。
 > - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 阶段一归纳三套[[Knowledge Management|知识管理胜任力]]框架为 29 项高校活动指标，阶段三依 Mayring (2022) 将 20 项高分能力映射编码为[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]的显性、隐性与缺失表征。
-> - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 将课程设计连贯性模型（CDCM）操作化为四维演绎翻译装置，对新西兰 *Te Mātaiaho* 课程改革文本开展结构化编码分析。
+> - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 将[[Curriculum Design Coherence Model|课程设计连贯性模型]]（CDCM）[[Operationalization|操作化]]为四维演绎[[Translation Device|翻译装置]]，对新西兰 *[[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]]* 课程改革文本开展结构化编码分析。

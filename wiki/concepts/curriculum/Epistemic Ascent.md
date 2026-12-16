@@ -7,7 +7,7 @@ aliases:
 summary: "学习者在学科中从具体经验与运算规则向高阶抽象概念体系逐步演进的认知与课程发展路径；在实证因果数据匮乏情境下，学科公理演进与认识论上升成为课程标准与学习进阶研制的根本推理基石"
 type: concept
 domain: "curriculum"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Alienation]]"
   - "[[Discourse]]"
+  - "[[Conceptual Signalling]]"
   - "[[Academisation]]"
   - "[[Powerful Knowledge]]"
   - "[[Constructivist Paradigm]]"
@@ -124,7 +125,7 @@ updated: 2026-12-17
 > **抽象学科逻辑与具体课堂情境的现实张力** 探讨高度抽象的学术公理推演如何转化为一线普通教师可教、普通学生可学的现实课程进程。
 
 > [!claim] [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]]
-> **规范[[Discourse|话语]]挤压与概念标记缺失的双重危机** 在[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]中，虽然政策文本宣称关注认识论上升，但由于规范性话语压倒了教学性话语，[[Big Ideas|大概念]]往往沦为宽泛的价值宣言，未能与学科具体的概念层次和认识论结构精准对接，导致认识论上升缺乏明确的概念标记和教学路标，课程设计出现系统性认识论混乱。[[Argument_McPhail_2023_JCS|(McPhail et al., 2023, pp. 520–523)]]
+> **规范[[Discourse|话语]]挤压与[[Conceptual Signalling|概念标记]]缺失的双重危机** 在[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]中，虽然政策文本宣称关注认识论上升，但由于规范性话语压倒了教学性话语，[[Big Ideas|大概念]]往往沦为宽泛的价值宣言，未能与学科具体的概念层次和认识论结构精准对接，导致认识论上升缺乏明确的概念标记和教学路标，课程设计出现系统性认识论混乱。[[Argument_McPhail_2023_JCS|(McPhail et al., 2023, pp. 520–523)]]
 
 > [!claim] [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]]
 > **一线教师物理剪裁对认识论上升的现实可行性锚定** CCSS 研制经验表明，单纯依靠数学家推演的认识论上升条文具有高度[[Academisation|学术化]]与理想化倾向；[[American Federation of Teachers|全美教师联盟]]（AFT）组织骨干教师将草案条文逐条剪切、贴在墙上进行整整两天的物理比对，反复检验概念上升梯度在现实多元能力课堂中是否会导致学生断层，并逼迫起草组删除晦涩术语、调整年级梯度。这种实践检验表明，认识论上升必须经过一线教师专业审慎的具身校准，方能成为兼具理论严密性与教学可行性的实践路线图。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 15, 22–23)]]
@@ -141,7 +142,7 @@ updated: 2026-12-17
 ---
 
 > [!dev-timeline] 概念演变
-> - **1960 年代 — 螺旋式课程与学科结构论奠基** 杰罗姆·S·[[Jerome Bruner|布鲁纳]]（Jerome S. Bruner）在《教育过程》中提出螺旋式课程理念，主张任何学科的基础公理均能以理智上诚实的方式转化为概念阶梯，奠定了现代概念进阶的思想根基。
+> - **1960 年代 — 螺旋式课程与学科结构论兴起** 杰罗姆·S·[[Jerome Bruner|布鲁纳]]（Jerome S. Bruner）在《教育过程》中提出螺旋式课程理念，主张任何学科的基础公理均能以理智上诚实的方式转化为概念阶梯，确立了现代概念进阶的思想根基。
 > - **2000 年代 — [[Social Realism|社会实在论]]与“强[[Powerful Knowledge|有力知识]]”兴起** 迈克尔·扬（[[Michael Young]]）等学者确立专门化学科知识的客观边界，强调基础教育的核心使命在于引导处境不利学生超越日常琐碎经验，实现向非情境化高阶学科概念的[[Epistemology|认识论]]攀升。
 > - **2010 年代 — 国家标准研制与实践反思** 在美国[[Common Core State Standards|共同核心州立标准]]（CCSS）编制中，认识论上升充当了高年级数学因果实证空白时的公理推演工具；而在[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]中，认识论标记被过度宽泛的社会规范[[Discourse|话语]]所掩盖，引发了关于认识论上升如何有效落地的广泛反思。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 14)]]; [[Argument_McPhail_2023_JCS|(McPhail et al., 2023, pp. 520–523)]]
 

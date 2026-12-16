@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: finland
 person_region: "finland"
-person_related_count: 16
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -37,7 +37,8 @@ related_theories:
 related_methods:
   - "[[Discourse Analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Johann Friedrich Herbart]]"
 related_facts:
   - "[[Gesamtschule]]"
   - "[[Finnish PISA Miracle]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-17
 ---
 
 ---
@@ -56,7 +57,7 @@ updated: 2026-11-21
 > [!person-profile] 人物档案
 > - **身份位置** 赫尔辛基大学教育社会学与教育政策荣休教授，北欧教育治理与课程社会学研究网络的代表学者。
 > - **核心角色** 运用历史社会学与档案考证方法系统解构国际政策界对芬兰教育模式的浪漫化叙事，提出“芬兰教育之谜”与制度历史偶然性解释框架。
-> - **代表贡献** 论证 1990 年代前国家对教师的科层不信任；阐明威权顺从文化与赫尔巴特教学法在芬兰历史中的持久惯性；揭示[[New Public Management|新公共管理]]与评价治理在北欧的重构机制。
+> - **代表贡献** 论证 1990 年代前国家对教师的科层不信任；阐明威权顺从文化与[[Johann Friedrich Herbart|赫尔巴特]]教学法在芬兰历史中的持久惯性；揭示[[New Public Management|新公共管理]]与评价治理在北欧的重构机制。
 
 > [!citation-card] 人物定位的关键来源
 > 在 1990 年代之前的芬兰政策[[Discourse|话语]]中，政府对教师总体上极少抱持信任。对 1860 年代至 1990 年代初数千页国家档案的分析显示，自[[Gesamtschule|综合学校]]改革实施以来，国家官僚在文件中几乎一致将教师视为推进现代学校发展的潜在障碍。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 12)]]

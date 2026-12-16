@@ -46,7 +46,7 @@ updated: 2026-12-17
 > - **发布时间 / 发布主体** 1975 年于新西兰颁布，回应 1970 年代天主教学校系统面临的严重财政危机。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 > - **适用地区 / 对象** 新西兰私立学校（最初主要为天主教学校）及后续申请整合的特殊特色学校与精英私立学校。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 > - **问题背景** 尽管政府自 1970 年起向私立学校提供教师薪酬补贴（最初为 20%，1975 年增至 50%），天主教学校在 1970 年代仍面临倒闭风险；一旦大批学生涌入本已拥挤的公立学校体系，将给公共财政与校舍容量带来沉重压力。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
-> - **制度位置** 该法案确立了“公立整合学校”（state-integrated schools）这一混合制度安排，使私立教育与公共财政在随后数十年里深度交织。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
+> - **制度位置** 该法案确立了公立整合学校（state-integrated schools）这一混合制度安排，使私立教育与公共财政在随后数十年里深度交织。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 
 ---
 
@@ -56,14 +56,14 @@ updated: 2026-12-17
 > [!policy-design] 政策设计
 > - **政策目标** 防止私立[[Religious Schools|宗教学校]]因财政枯竭倒闭，在维持政教产权分离的同时稳定中小学学位供给。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 > - **适用对象** 具备宗教信仰或特定办学特色（如天主教、蒙台梭利、华德福等）并申请整合的私立学校。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
-> - **政策工具** 政府按国家统一薪级全额支付教师与校长薪酬；原校董保留土地与校舍所有权，并向家长收取“入学费”（attendance dues）以偿还校舍债务与维护成本。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
-> - **约束机制** 整合后的学校不得额外收取其他强制性学费，但可向家长募集预期支付的自愿“捐赠”（donation）。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
+> - **政策工具** 政府按国家统一薪级全额支付教师与校长薪酬；原校董保留土地与校舍所有权，并向家长收取入学费（attendance dues）以偿还校舍债务与维护成本。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
+> - **约束机制** 整合后的学校不得额外收取其他强制性学费，但可向家长募集预期支付的自愿捐赠。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 
 ---
 
 > [!timeline] 政策时间线
 > - **1975** 新西兰颁布《私立学校有条件整合法案》，为陷入财政困境的天主教学校提供整合入公立体系的法律路径。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
-> - **1990 年代** 国家党执政期间降低了“特殊办学特色”的准入门槛，使新设私立学校（如 1990 年成立、1994 年即获整合的 Hutt International Boys School）及拥有 60 公顷公园式校园的精英私立学校（如 1992 年整合的 Rathkeale College）得以享受公共财政资助。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
+> - **1990 年代** 国家党执政期间降低了特殊办学特色的准入门槛，使新设私立学校（如 1990 年成立、1994 年即获整合的 Hutt International Boys School）及拥有 60 公顷公园式校园的精英私立学校（如 1992 年整合的 Rathkeale College）得以享受公共财政资助。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 > - **1999–2008** 工党政府执政后收紧整合政策，开始拒绝部分私立学校的整合申请。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 > - **2008–2017** 国家党联合政府时期，受 2007–2008 年全球金融危机及本地金融公司倒闭冲击的昔日精英私立学校再度通过整合获得公共资助，同时通过高额年度入学费维持社会阶层筛选。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 > - **2018** 工党联合政府取消[[Partnership Schools Kura Hourua|伙伴学校]]（Partnership Schools）制度，并将原有及 2 所尚未开学的伙伴学校全部转制为公立整合学校。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
@@ -71,7 +71,7 @@ updated: 2026-12-17
 ---
 
 > [!case] 精英私校整合与高额入学费案例
-> 尽管该法案最初面向收费较低的天主教学校，1990 年代与 2008 年全球金融危机后多所精英私立学校借此并入公立财政供养体系。部分整合学校一方面由国家按公立标准支付全部教师与校长薪酬，另一方面向家长收取每年 5,000 新西兰元以上的“入学费”（attendance dues），在公共财政兜底的同时维持了高[[Socioeconomic Status|社会经济地位]]生源的排他性筛选（Fitzsimons, 2017）。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
+> 尽管该法案最初面向收费较低的天主教学校，1990 年代与 2008 年全球金融危机后多所精英私立学校借此并入公立财政供养体系。部分整合学校一方面由国家按公立标准支付全部教师与校长薪酬，另一方面向家长收取每年 5,000 新西兰元以上的入学费，在公共财政兜底的同时维持了高[[Socioeconomic Status|社会经济地位]]生源的排他性筛选（Fitzsimons, 2017）。[[Argument_Thrupp_2020_JEAH|(Thrupp et al., 2020)]]
 
 ---
 

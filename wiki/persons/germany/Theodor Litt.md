@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 15
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Geisteswissenschaften]]"
   - "[[Praxis]]"
   - "[[Student Attitude]]"
+  - "[[Bildsamkeit]]"
   - "[[Bildung]]"
   - "[[Visible Learning]]"
   - "[[Positivism]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-12-13
 > > 先决定目的然后寻求实现目的的手段这种思考方式，是如此地流行，被到处运用，以至于最终人的所有活动都必须按照这个图示来加以理解。但是，这种技术性的思考方式忘记了，这种源于人对待没有生命的物的思考方式是不能直接应用于与人际互动有关的情境之中的。[[Argument_Peng_2015_RED|(彭正梅, 2015, p. 7)]]
 
 > [!person-thesis] 主张二｜教育学的学科身份立足于可塑性与自主性的基本矛盾，独立于心理学与社会学
-> 利特认为，教育是在深刻人际关系下展开的事业，每个儿童的人性与人格发展都具有独特性。因此，教育学独立于思考生命过程的心理学与思考社会结构的社会学，专注于思考“儿童不确定的可塑性”与“促进其自主性”这对基本矛盾；这对张力构成了教育学不可被其他经验学科替代的独特学科身份。[[Argument_Peng_2015_RED|(彭正梅, 2015, p. 7)]]
+> 利特认为，教育是在深刻人际关系下展开的事业，每个儿童的人性与人格发展都具有独特性。因此，教育学独立于思考生命过程的心理学与思考社会结构的社会学，专注于思考“儿童[[Bildsamkeit|不确定的可塑性]]”与“促进其自主性”这对基本矛盾；这对张力构成了教育学不可被其他经验学科替代的独特学科身份。[[Argument_Peng_2015_RED|(彭正梅, 2015, p. 7)]]
 
 ---
 

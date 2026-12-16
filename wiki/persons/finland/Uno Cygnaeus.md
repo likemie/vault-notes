@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: finland
 person_region: "finland"
-person_related_count: 14
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -34,6 +34,7 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Johann Friedrich Herbart]]"
   - "[[Johann Heinrich Pestalozzi]]"
   - "[[Martin Luther]]"
 related_facts:
@@ -47,14 +48,14 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 19 世纪芬兰教育家、神职人员，曾任芬兰国民学校总监，被尊为芬兰公立初等教育体系的总设计师与奠基人。
-> - **核心角色** 领导芬兰初等教育脱离教会管辖的世俗化转型，将欧洲大陆赫尔巴特学派严谨教学法与[[Johann Heinrich Pestalozzi|裴斯泰洛齐]]教育思想本土化，奠定芬兰教师教育的高门槛选拔、全人德育规范与[[Kansankynttilä|民族之烛]]职业声望。
+> - **核心角色** 领导芬兰初等教育脱离教会管辖的世俗化转型，将欧洲大陆[[Johann Friedrich Herbart|赫尔巴特]]学派严谨教学法与[[Johann Heinrich Pestalozzi|裴斯泰洛齐]]教育思想本土化，奠定芬兰教师教育的高门槛选拔、全人德育规范与[[Kansankynttilä|民族之烛]]职业声望。
 > - **代表贡献** 创立[[Jyväskylä Teacher Seminary|于韦斯屈莱师范讲习所]]（Jyväskylä Teacher Seminary）；起草《1866 年国民学校法令》；首创现代手工劳作教育（Slöjd / Slojd）。
 
 > [!citation-card] 人物定位的关键来源

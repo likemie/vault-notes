@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 10
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,13 +25,16 @@ related_concepts:
   - "[[Knowledge-that and Know-how-to]]"
   - "[[Surface and Deep Learning]]"
   - "[[Procedural Knowledge]]"
+  - "[[Conceptual Signalling]]"
   - "[[Operationalization]]"
 related_theories:
   - "[[Curriculum Design Coherence Model]]"
 related_methods:
   - "[[Design-Based Research]]"
+  - "[[Translation Device]]"
 related_persons:
   - "[[Aristotle]]"
+  - "[[Graham McPhail]]"
 related_facts:
   - "[[NZ Curriculum Refresh 2021-2026]]"
 related_arguments:
@@ -61,15 +64,15 @@ updated: 2026-12-17
 > > 真正掌握一项知其然，意味着知道如何在需要时运用该知识来解决其他理论或实际问题。（Ryle, 1946, p. 16，引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）
 
 > [!person-thesis] 主张二｜命题通过“某事是如此”的断言为知识提供清晰识别信号
-> 赖尔指出，命题是提出核心主张的陈述，通过断定“某事是如此”使命题性知识得以清晰呈现。这一判断在课程[[Design-Based Research|设计研究]]中转化为“命题识别”原则，即课程文本需要通过明确命题向教师和学生传达清晰的概念信号，避免知识目标被泛化的活动描述所淹没（Ryle, 1946，引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+> 赖尔指出，命题是提出核心主张的陈述，通过断定“某事是如此”使命题性知识得以清晰呈现。这一判断在课程[[Design-Based Research|设计研究]]中转化为“命题识别”原则，即课程文本需要通过明确命题向教师和学生传达清晰的[[Conceptual Signalling|概念信号]]，避免知识目标被泛化的活动描述所淹没（Ryle, 1946，引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
 ---
 
 > [!influence-path] 影响路径
-> - **理论与课程设计路径** 赖尔的“知其然/知其所用”区分被格雷厄姆·麦克菲尔（Graham McPhail）直接吸收为[[Curriculum Design Coherence Model|课程设计连贯性模型]]（CDCM）的核心架构——将“知其然”[[Operationalization|操作化]]为命题、学科概念与内容语境，将“知其所用”操作化为技能与学科实践，并将两者的显性连接确立为实现“明智地知其所用”（intelligent know-how-to）与[[Surface and Deep Learning|深层学习]]的先决条件（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+> - **理论与课程设计路径** 赖尔的“知其然/知其所用”区分被[[Graham McPhail|格雷厄姆·麦克菲尔]]（Graham McPhail）直接吸收为[[Curriculum Design Coherence Model|课程设计连贯性模型]]（CDCM）的核心架构——将“知其然”[[Operationalization|操作化]]为命题、学科概念与内容语境，将“知其所用”操作化为技能与学科实践，并将两者的显性连接确立为实现“明智地知其所用”（intelligent know-how-to）与[[Surface and Deep Learning|深层学习]]的先决条件（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 将赖尔的“知其然/知其所用”哲学区分嵌入 CDCM 四维翻译装置，检验新西兰 *[[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]]* 课程文本“理解—知道—做”框架中的认识论混淆问题。
+> - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 将赖尔的“知其然/知其所用”哲学区分嵌入 CDCM 四维[[Translation Device|翻译装置]]，检验新西兰 *[[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]]* 课程文本“理解—知道—做”框架中的认识论混淆问题。
 
 ---
 

@@ -11,9 +11,9 @@ subtype: policy
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "policy"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 23
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: ""
 tags:
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Big Ideas]]"
   - "[[Study Abroad]]"
   - "[[Educational Expectations]]"
+  - "[[Conceptual Signalling]]"
   - "[[Epistemology]]"
   - "[[Discourse]]"
   - "[[Recontextualization]]"
@@ -39,11 +40,14 @@ related_concepts:
 related_theories:
   - "[[Curriculum Design Coherence Model]]"
   - "[[Social Realism]]"
-related_methods: []
+related_methods:
+  - "[[Translation Device]]"
 related_persons:
   - "[[Basil Bernstein]]"
 related_facts:
   - "[[The New Zealand Curriculum]]"
+  - "[[Aotearoa New Zealand's Histories]]"
+  - "[[Te Tiriti o Waitangi]]"
 related_arguments:
   - "[[Argument_McPhail_2023_JCS]]"
 confidence: medium
@@ -56,12 +60,12 @@ updated: 2026-12-17
 > - **发布时间 / 发布主体** 2021 年由新西兰教育部启动修订，计划于 2026 年全面完成，政策总纲定名为 *Te Mātaiaho*（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 > - **适用地区 / 对象** 覆盖新西兰全国 0–13 年级中小学及各学习领域课程。
 > - **问题背景** 2019 年新西兰历史教师协会发起“给我历史！”请愿，呼吁将新西兰历史设为必修课并获时任总理杰辛达·阿德恩（Jacinda Ardern）支持；同时学界与教育界长期反思 2007 年[[The New Zealand Curriculum|新西兰课程]]以结果导向和通用能力为主、由学校和教师高度自由选材导致的知识边缘化问题。
-> - **制度位置** 作为 2007 年课程的系统性替代方案，改革以 2022 年 3 月发布的必修新西兰历史课程（*Aotearoa New Zealand’s Histories*）为结构原型，并逐一重构各学习领域。
+> - **制度位置** 作为 2007 年课程的系统性替代方案，改革以 2022 年 3 月发布的必修[[Aotearoa New Zealand's Histories|新西兰历史课程]]（*Aotearoa New Zealand’s Histories*）为结构原型，并逐一重构各学习领域。
 
 ---
 
 > [!claim] 政策核心
-> *Te Mātaiaho* 宣称推动新西兰国家课程从[[Outcomes-based Education|结果导向教育]]转向“进阶导向课程”（progression-focused curriculum），在《怀唐伊条约》双文化承诺下引入“理解—知道—做”（Understand, Know, Do, UKD）框架与五个连续学习阶段，以细化各学段的教与学期望（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+> *Te Mātaiaho* 宣称推动新西兰国家课程从[[Outcomes-based Education|结果导向教育]]转向“进阶导向课程”（progression-focused curriculum），在[[Te Tiriti o Waitangi|《怀唐伊条约》]]双文化承诺下引入“理解—知道—做”（Understand, Know, Do, UKD）框架与五个连续学习阶段，以细化各学段的教与学期望（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
 > [!policy-design] 政策设计
 > - **政策目标** 界定“不能留给偶然的学习”，兑现《怀唐伊条约》义务并提升[[Mātauranga Māori|毛利知识体系]]与毛利语地位，同时为教师提供比旧版课程等级更清晰的[[Learning Progression|学习进阶]]指引。
@@ -100,7 +104,7 @@ updated: 2026-12-17
 
 > [!finding-cards] 效果与评价
 > - **跨学科内容特异性差异** 新西兰历史课程的内容特异性最高，社会科学和英语课程表述较为宽泛，数学与统计则较具体，可能导致不同学校学生实际接触的内容深度出现差异（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
-> - **概念标记不均衡** 尽管相比 2007 年课程增加了概念信号，但多数文本未显性标记核心概念，容易造成教师解读分歧。
+> - **[[Conceptual Signalling|概念标记]]不均衡** 尽管相比 2007 年课程增加了概念信号，但多数文本未显性标记核心概念，容易造成教师解读分歧。
 > - **边界条件** *Te Mātaiaho* 在 2023 年尚处于草案与分阶段发布期，地方化自主与全国一致进阶之间的实际平衡仍有待后续实施检验。
 
 ---
@@ -128,4 +132,4 @@ updated: 2026-12-17
 > | [[The New Zealand Curriculum]] | 政策 | 2007 年颁布的前期国家课程，构成此次全面修订的直接制度起点。 |
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 运用社会实在论、[[Basil Bernstein|伯恩斯坦]]再情境化理论与 CDCM 翻译装置系统剖析 *Te Mātaiaho* 的知识转向困境。
+> - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 运用社会实在论、[[Basil Bernstein|伯恩斯坦]]再情境化理论与 CDCM [[Translation Device|翻译装置]]系统剖析 *Te Mātaiaho* 的知识转向困境。

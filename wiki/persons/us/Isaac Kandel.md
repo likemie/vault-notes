@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 56
+person_related_count: 58
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Historical Amnesia]]"
   - "[[Whiggism]]"
   - "[[Construct]]"
+  - "[[Cultural Essentialism]]"
   - "[[Unit of Analysis]]"
   - "[[Protean Episteme]]"
   - "[[Comparative History of Comparative Education]]"
@@ -70,6 +71,7 @@ related_methods:
 related_persons:
   - "[[Michael Sadler]]"
   - "[[George Bereday]]"
+  - "[[Johann Friedrich Herbart]]"
   - "[[Plato]]"
   - "[[Aristotle]]"
   - "[[Nicholas Hans]]"
@@ -88,7 +90,7 @@ related_facts:
 confidence: high
 status: completed
 created: '2026-06-06'
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 > [!person-profile] 人物档案
@@ -106,7 +108,7 @@ updated: 2026-12-14
 > [!timeline] 生平与职涯
 > - **1881** **欧洲犹太家庭出身** 出生于罗马尼亚布加勒斯特的犹太家庭，幼年随家庭迁居英国曼彻斯特，接受英国自由人文教养（[[Argument_Kazamias_2009_ForgottenThemes|Kazamias, 2009b, p. 46]]，引 Bereday, 1966, pp. 147–150）。
 > - **1898–1906** **曼彻斯特大学受业[[Michael Sadler|迈克尔·萨德勒]]** 攻读古典学与历史学，师从[[Michael Sadler|萨德勒]]，汲取[[Intangible Spiritual Forces|校外无形精神力量]]、活体有机体与情境不可移植性等核心洞见。
-> - **1906–1908** **德国耶拿大学深造** 师从威廉·莱因（Wilhelm Rein），接受赫尔巴特学派教育哲学与欧陆制度科学训练。
+> - **1906–1908** **德国耶拿大学深造** 师从威廉·莱因（Wilhelm Rein），接受[[Johann Friedrich Herbart|赫尔巴特]]学派教育哲学与欧陆制度科学训练。
 > - **1908–1910** **哥伦比亚大学获哲学博士学位** 在哥大[[Normal School|师范学院]]师从保罗·门罗（Paul Monroe），1910 年以德国教师培训史研究获博士学位。
 > - **1914–1923** **卡内基基金会十年[[Fieldwork|实地调查]]** 出任卡内基教学促进基金会专职研究员，在全美与欧洲多国开展教师养老金、中等教育课程与学校管理体制调查。
 > - **1923** **参与创立哥大国际研究所** 受聘为比较教育学教授，开创现代跨国比较教育研究生培养体系。
@@ -211,7 +213,7 @@ updated: 2026-12-14
 > - [[Argument_Cowen_2009_HistoryCreation|Cowen (2009a)]] — 借助佩雷拉对坎德尔档案的挖掘，揭示比较教育史学缺乏制度性资助与研究深度的结构性困境（pp. 7–8）。
 
 > [!warning] 未解问题与边界
-> 坎德尔核心概念中的[[National Character|国民性格]]在二战后逐渐受到批判人类学与政治学的质疑，若缺乏动态的历史社会学生成论，极易滑向文化本质主义与同义反复。
+> 坎德尔核心概念中的[[National Character|国民性格]]在二战后逐渐受到批判人类学与政治学的质疑，若缺乏动态的历史社会学生成论，极易滑向[[Cultural Essentialism|文化本质主义]]与同义反复。
 
 ---
 

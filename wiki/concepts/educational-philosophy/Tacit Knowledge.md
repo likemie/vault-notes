@@ -9,7 +9,7 @@ aliases:
 summary: "由迈克尔·波兰尼（Michael Polanyi）提出、福雷与伦德瓦尔（Foray & Lundvall）引入知识经济学的认识论概念。指植根于个体实践行动、经验感知与身体机能之中，难以用形式化语言、符号或数字完全编码和传授的个人知识；在数字时代与编码知识形成互补，成为决定持续学习力与创新能力的核心资本。"
 type: concept
 domain: "educational-philosophy"
-related_count: 62
+related_count: 63
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -75,6 +75,7 @@ related_instruments: []
 related_persons:
   - "[[Dominique Foray]]"
   - "[[Bengt-Åke Lundvall]]"
+  - "[[Johann Friedrich Herbart]]"
   - "[[Michael Young]]"
 related_facts:
   - "[[OECD]]"
@@ -92,7 +93,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 ---
@@ -148,7 +149,7 @@ updated: 2026-12-12
 ---
 
 > [!concept-proposition] 命题二｜默会知识的获得依赖深度的具身实践而非符号化单向灌输
-> **学习方式的实践转向** 探讨默会知识独特的认知获取规律如何颠覆传统赫尔巴特式的“讲台授课”模式。
+> **学习方式的实践转向** 探讨默会知识独特的认知获取规律如何颠覆传统[[Johann Friedrich Herbart|赫尔巴特]]式的“讲台授课”模式。
 
 > [!claim] Polanyi, M.
 > **意会维度的实践优先性** 迈克尔·波兰尼（Polanyi, 1966）深刻揭示，无论是外科医生的触诊诊断、艺术家的运笔手感，还是自然科学家的科学直觉，本质上都依赖行动者在长期的试错、观察与模仿中内化的综合感知框架；这种知识绝不可能通过阅读操作规程单向灌输获得，必须通过全身心卷入的具身活动才能实现传递。

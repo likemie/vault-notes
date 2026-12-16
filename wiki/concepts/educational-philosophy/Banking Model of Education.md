@@ -10,7 +10,7 @@ aliases:
 summary: "保罗·弗莱雷提出的经典批判概念，指将学生客体化为被动接受知识存款之空容器的驯化性教育模式；在当代进一步拓展为批判生成式人工智能全流程代劳导致的数字储蓄式教育异化。"
 type: concept
 domain: "educational-philosophy"
-related_count: 53
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -75,6 +75,7 @@ related_persons:
   - "[[Paulo Freire]]"
   - "[[Bob Darwish]]"
   - "[[John Dewey]]"
+  - "[[Johann Friedrich Herbart]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Darwish_2009_Queens]]"
@@ -83,7 +84,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-25
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ## 定义
@@ -224,4 +225,4 @@ updated: 2026-12-15
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Darwish_2009_Queens|Darwish (2009)]] 结合[[John Dewey|杜威]]与[[Paulo Freire|弗莱雷]]哲学审查[[International Baccalaureate|国际文凭]]课程，系统解构储蓄式教育中“加仑事实”灌输与空容器假设对[[Active Learning|主动学习]]的侵害。
 > - [[Argument_Smith_2026_SPE|Smith (2026)]] 借鉴弗莱雷批判传统，深入剖析生成式 AI 时代大模型代劳造成的数字储蓄式教育[[Alienation|异化]]，构建防范[[Formative Epistemic Injustice|成长性认识不正义]]的三重防御规程。
-> - [[Argument_Partaken_2022_Springer|Partaken (2022)]] 运用弗莱雷储蓄式模型探讨[[Geopolitics of Knowledge|知识地缘政治]]，揭示赫尔巴特五段教学法与殖民教育中的[[Forced Knowledge Transfer|强制知识转移]]机制。
+> - [[Argument_Partaken_2022_Springer|Partaken (2022)]] 运用弗莱雷储蓄式模型探讨[[Geopolitics of Knowledge|知识地缘政治]]，揭示[[Johann Friedrich Herbart|赫尔巴特]]五段教学法与殖民教育中的[[Forced Knowledge Transfer|强制知识转移]]机制。

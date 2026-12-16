@@ -11,7 +11,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -36,7 +36,8 @@ related_concepts:
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Johann Friedrich Herbart]]"
 related_facts:
   - "[[Finnish National Board of Education]]"
   - "[[Gesamtschule]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-17
 ---
 
 ---
@@ -95,7 +96,7 @@ updated: 2026-11-21
 
 > [!pathways] 实施路径
 > - **统一课程落地** 国家大纲通过严密的教科书审批转化为具有可操作性的教学步调，消除教师个人教学理解偏差带来的学科内容遗漏。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 12, 43–45)]]
-> - **微观讲堂支撑** 一线教师在赫尔巴特严谨讲授传统下，高度依赖统一教科书展开“全班逐行跟读、统一解题练习”的高结构教学，使全国学校教学质量维持在极高基准线上。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 43–45)]]
+> - **微观讲堂支撑** 一线教师在[[Johann Friedrich Herbart|赫尔巴特]]严谨讲授传统下，高度依赖统一教科书展开“全班逐行跟读、统一解题练习”的高结构教学，使全国学校教学质量维持在极高基准线上。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 43–45)]]
 > - **[[Liberalization|自由化]]终结** 1991 年废除国家审批后，教科书市场转向完全自由竞争，学校开始自主选书，伴随 1994 年后[[Inquiry-Based Learning|探究式学习]]的普及，教科书在课堂中的统领地位逐步被自编讲义与网络探究素材所稀释。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 12–13, 58–61)]]
 
 ---

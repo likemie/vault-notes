@@ -10,7 +10,7 @@ aliases:
 summary: "由斯蒂芬·鲍尔与德博拉·尤德尔界定的教育私有化核心形态，特指公立教育体系在维持公有产权名义下内部运作的企业化与市场化转型。通过引入新公共管理技术、以考代评绩效问责、生均经费竞争、家长择校准市场以及使用者付费，将公立学校改组为自负盈亏的商业经营实体，并在高等教育中表现为依赖国际留学生学费维持生存的永久企业化。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 36
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -63,10 +63,11 @@ related_arguments:
   - "[[Argument_Olmos_Torres_2009_StateTheories]]"
   - "[[Argument_Rizvi_2022_Springer]]"
   - "[[Argument_Steiner-Khamsi_2018_JCS]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 ---
@@ -219,3 +220,4 @@ updated: 2026-12-16
 > - [[Argument_Rizvi_2022_Springer|Rizvi (2022)]] — 详尽解构[[Internationalization of Higher Education|高等教育国际化]]、全球生源竞争与西方公立大学永久性内生私有化之间的因果联动机制。
 > - [[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009)]] — 阐释使用者自费、以考代评等内生管理技术在[[Neoliberalism|新自由主义]]国家转嫁公共开支中的阶级控制功能。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 援引鲍尔与尤德尔“内生性私有化”框架，剖析政府以公款在公立学校内部并行设立[[International Baccalaureate|国际文凭]]轨道的公私合作模式（p. 600）。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 梳理新西兰自 1989 年《明日学校》起校董会自负盈亏、信息技术采购、商业赞助与课程外包的校内扩展路径。

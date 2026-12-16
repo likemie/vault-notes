@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 20
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1833"
 died: "1911"
 lifespan: "1833–1911"
@@ -36,6 +36,7 @@ related_instruments: []
 related_persons:
   - "[[Wolfgang Mitter]]"
   - "[[Marc-Antoine Jullien]]"
+  - "[[Johann Friedrich Herbart]]"
   - "[[Michael Sadler]]"
   - "[[Nicholas Hans]]"
   - "[[Theodor Litt]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -82,7 +83,7 @@ updated: 2026-12-15
 
 > [!work-line] 主要著作
 > - **1883 — *Einleitung in die Geisteswissenschaften*（《精神科学引论》）** 划分自然科学与精神科学的认识论分界，批判孔德与斯宾塞的机械[[Positivism|实证主义]]，以生命内在体验、表现与“理解”（Verstehen）确立精神科学的独立地位。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88–89)]]
-> - **1888 — *Über die Möglichkeit einer allgemeingültigen pädagogischen Wissenschaft*（《论一种普遍有效教育科学的可能性》）** 反思赫尔巴特学派脱离时空的普遍有效教育学假设，论证教育理想与实践结构深嵌于特定历史时代与民族精神之中。
+> - **1888 — *Über die Möglichkeit einer allgemeingültigen pädagogischen Wissenschaft*（《论一种普遍有效教育科学的可能性》）** 反思[[Johann Friedrich Herbart|赫尔巴特]]学派脱离时空的普遍有效教育学假设，论证教育理想与实践结构深嵌于特定历史时代与民族精神之中。
 > - **1910 — *Der Aufbau der geschichtlichen Welt in den Geisteswissenschaften*（《精神科学中历史世界的建构》）** 系统阐发“解释学循环”，指出个体意义与整体历史脉络相互阐明，为质性比较研究提供哲学根基。
 
 ---

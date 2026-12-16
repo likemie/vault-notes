@@ -5,7 +5,7 @@ aliases:
 summary: "课程设计中的核心概念或主题，用于组织学科知识并促进学生对学科本质的理解，在 UbD 框架和新西兰课程改革中被广泛使用。"
 type: concept
 domain: "curriculum"
-related_count: 5
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -14,6 +14,7 @@ tags:
   - method/curriculum-design
 related_concepts:
   - "[[Epistemology]]"
+  - "[[Conceptual Signalling]]"
   - "[[Powerful Knowledge]]"
   - "[[Axiology]]"
 related_theories: []
@@ -36,7 +37,7 @@ updated: 2026-12-17
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 课程设计中用于组织学科核心内容、连接[[Epistemology|认识论]]结构的上位主题或核心主张。
-> - **用途** 为跨单元课程编排提供连贯的框架与方向，向教师传递关于核心教学内容的明确概念信号。
+> - **用途** 为跨单元课程编排提供连贯的框架与方向，向教师传递关于核心教学内容的明确[[Conceptual Signalling|概念信号]]。
 > - **边界** 区别于具体学科概念和一般社会文化价值声明，必须锚定应学习的学科核心知识，避免退化为空洞的价值口号。
 
 > [!citation-card|notitle] 新西兰课程改革对大概念的界定

@@ -11,7 +11,7 @@ aliases:
 summary: "个体或群体在特定情境中综合调动认知、情绪与环境资源生成新颖且适切成果的心理能力与综合表现，在教育与心理学中兼具预测变量与发展结果的双重属性；在科学学与创新政策视阈下，个体科学创造力呈现显著的早年黄金生命周期，易受学术评价增量偏好与共识评审的体制性抑制。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 141
+related_count: 142
 related_level: 14
 related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Cooperative Learning]]"
   - "[[Creativity Training]]"
+  - "[[Bildsamkeit]]"
   - "[[Critical Thinking]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Generative Artificial Intelligence]]"
@@ -171,7 +172,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -260,7 +261,7 @@ updated: 2026-12-13
 > **教学干预、社会建构与时间窗口调节** 聚焦专门的[[Creativity Training|创造力训练]]课程、[[Cooperative Learning|合作学习]]策略及实施周期对创造力各[[Construct|构念]]维度的塑造效能。
 
 > [!claim] Scott et al.; Runco et al.
-> **专门教育训练对创造力的基准促进效能** 专门的教育干预（如[[Creative Problem Solving|创造性问题解决]] CPS 课程、启发式策略训练）在所有关联因素中展现出最高的促进效应，证实创造力具有明确的教育可塑性。[[Argument_Runco_2026_CRJ|(Runco et al., 2026, p. 7)]]
+> **专门教育训练对创造力的基准促进效能** 专门的教育干预（如[[Creative Problem Solving|创造性问题解决]] CPS 课程、启发式策略训练）在所有关联因素中展现出最高的促进效应，证实创造力具有明确的[[Bildsamkeit|教育可塑性]]。[[Argument_Runco_2026_CRJ|(Runco et al., 2026, p. 7)]]
 
 > [!claim] Güngör et al.
 > **[[Cooperative Learning|合作学习]]对创造性思维与高阶认知的优先赋能** [[Meta-meta-analysis|二阶元分析]]证实，[[Cooperative Learning|合作学习]]对涵盖创造性思维与[[Critical Thinking|批判性思维]]的[[Higher-Order Thinking Skills|高阶思维技能]]（HOTS）产生了强劲促进效应，高于对常规学业成就的促进幅度。小组成员的多视角碰撞能有效打破思维定势并激发原创构想。[[Argument_Gungor_2026_CP|(Güngör et al., 2026, pp. 8–9)]]

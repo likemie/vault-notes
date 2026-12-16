@@ -7,7 +7,7 @@ aliases:
 summary: "由斯滕·内珀·拉森提出的现象学教育哲学构念，用以替代可见学习等还原论模型。该构念将学习界定为身心综合在身体具身化（化入具身习惯与默会经验）与向外延展（拓展在世行动自由与世界理解空间）之间的双向生成运动，从现象学生存论视角复兴全人教化（Bildung）传统。"
 type: concept
 domain: "educational-philosophy"
-related_count: 42
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -57,6 +57,7 @@ related_persons:
   - "[[Thomas Fuchs]]"
   - "[[Socrates]]"
   - "[[John Hattie]]"
+  - "[[Johann Friedrich Herbart]]"
   - "[[Wolfgang Klafki]]"
   - "[[Francisco Varela]]"
 related_facts:
@@ -69,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-19
+updated: 2026-12-17
 ---
 
 ---
@@ -101,7 +102,7 @@ updated: 2026-11-19
 > | **身体地位** | 活生生的主体之身（Leib），认知与意义经验的发源地与承载者 | 提供反馈数据的客观肉体对象（Körper）与行为载体 | 精神升华的世俗物质基础，传统上受形而上学轻视 | 作为感官输入转换器与执行器的心智硬件附庸 |
 > | **可见性立场** | 强调深层不可见具身内化与潜移默化的生存转化 | 追求将学习过程与结果完全可视化、透明化与数据化 | 注重内在德性、审美品味与文化素养的内生积淀 | 关注输入与输出[[Variable\|变量]]之间的可计算因果关联 |
 > | **教师角色** | 带领主体与有价值文化内容相遭遇的精神同行者与示范者 | 监控数据成效、校准教学干预策略的效果管理者 | 崇高文化遗产的代表、[[Socrates\|苏格拉底]]式的思想引路人 | 提供[[Scaffolding\|认知脚手架]]与调试认知冲突的信息专家 |
-> | **代表[[Document\|文献]]** | [[Argument_Larsen_2019_EducSci\|Larsen (2019)]]; Fuchs (2018) | [[John Hattie\|Hattie]] (2009, 2012) | 洪堡; 赫尔巴特; 克拉夫基 | Fodor (1983); Newell and Simon (1972) |
+> | **代表[[Document\|文献]]** | [[Argument_Larsen_2019_EducSci\|Larsen (2019)]]; Fuchs (2018) | [[John Hattie\|Hattie]] (2009, 2012) | 洪堡; [[Johann Friedrich Herbart\|赫尔巴特]]; 克拉夫基 | Fodor (1983); Newell and Simon (1972) |
 
 ---
 

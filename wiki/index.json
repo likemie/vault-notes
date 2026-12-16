@@ -3986,6 +3986,16 @@
     ]
   },
   {
+    "title": "Conceptual Signalling",
+    "type": "concept",
+    "path": "wiki/concepts/curriculum/Conceptual Signalling.md",
+    "aliases": [
+      "概念信号",
+      "概念标记",
+      "knowledge signalling"
+    ]
+  },
+  {
     "title": "Concurrency of Learning",
     "type": "concept",
     "path": "wiki/concepts/curriculum/Concurrency of Learning.md",
@@ -5871,6 +5881,17 @@
       "贝叶斯知识论",
       "贝叶斯主义",
       "概率性因果观"
+    ]
+  },
+  {
+    "title": "Bildsamkeit",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Bildsamkeit.md",
+    "aliases": [
+      "教育可塑性",
+      "不确定的可塑性",
+      "Educability",
+      "受教育的可能性"
     ]
   },
   {
@@ -7811,6 +7832,17 @@
       "伦理生活",
       "伦理实体",
       "Ethical Life"
+    ]
+  },
+  {
+    "title": "Social Pedagogy",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Social Pedagogy.md",
+    "aliases": [
+      "社会教育学",
+      "Sozialpädagogik",
+      "社会基础教育",
+      "Social Basic Education"
     ]
   },
   {
@@ -31284,6 +31316,15 @@
     ]
   },
   {
+    "title": "Translation Device",
+    "type": "method",
+    "path": "wiki/methods/qualitative/Translation Device.md",
+    "aliases": [
+      "翻译装置",
+      "编码翻译装置"
+    ]
+  },
+  {
     "title": "Triangulation",
     "type": "method",
     "path": "wiki/methods/qualitative/Triangulation.md",
@@ -37023,6 +37064,16 @@
     ]
   },
   {
+    "title": "Johann Friedrich Herbart",
+    "type": "person",
+    "path": "wiki/persons/germany/Johann Friedrich Herbart.md",
+    "aliases": [
+      "Herbart, J. F.",
+      "约翰·弗里德里希·赫尔巴特",
+      "赫尔巴特"
+    ]
+  },
+  {
     "title": "Johann Georg Hamann",
     "type": "person",
     "path": "wiki/persons/germany/Johann Georg Hamann.md",
@@ -37164,6 +37215,16 @@
     "path": "wiki/persons/germany/Kerstin Martens.md",
     "aliases": [
       "克里斯汀·马滕斯"
+    ]
+  },
+  {
+    "title": "Klaus Mollenhauer",
+    "type": "person",
+    "path": "wiki/persons/germany/Klaus Mollenhauer.md",
+    "aliases": [
+      "Mollenhauer, K.",
+      "克劳斯·莫伦豪尔",
+      "莫伦豪尔"
     ]
   },
   {
@@ -38177,6 +38238,15 @@
     "path": "wiki/persons/new-zealand/Cathy Wylie.md",
     "aliases": [
       "凯茜·怀利"
+    ]
+  },
+  {
+    "title": "Graham McPhail",
+    "type": "person",
+    "path": "wiki/persons/new-zealand/Graham McPhail.md",
+    "aliases": [
+      "McPhail, G.",
+      "格雷厄姆·麦克菲尔"
     ]
   },
   {
@@ -52173,6 +52243,16 @@
     "subtype": "organization"
   },
   {
+    "title": "Aotearoa New Zealand's Histories",
+    "type": "fact",
+    "path": "wiki/facts/new-zealand/Aotearoa New Zealand's Histories.md",
+    "aliases": [
+      "新西兰历史课程",
+      "Aotearoa New Zealand’s Histories"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Contestable School Support Services",
     "type": "fact",
     "path": "wiki/facts/new-zealand/Contestable School Support Services.md",
@@ -52246,6 +52326,17 @@
       "1975年私立学校有条件整合法案",
       "私立学校有条件整合法案",
       "state-integrated schools"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Te Tiriti o Waitangi",
+    "type": "fact",
+    "path": "wiki/facts/new-zealand/Te Tiriti o Waitangi.md",
+    "aliases": [
+      "Treaty of Waitangi",
+      "怀唐伊条约",
+      "《怀唐伊条约》"
     ],
     "subtype": "policy"
   },
@@ -61553,6 +61644,11 @@
     "title": "Argument_Chiu_2012_JCST",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+  },
+  {
+    "title": "Argument_Benner_2024_JECNUES",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
   },
   {
     "title": "Argument_Bown_2024_JEconPersp",

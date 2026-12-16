@@ -9,7 +9,7 @@ aliases:
 summary: "由罗兹提出的经典创造力全域整合分析框架，将创造力系统解构为人（Person）、过程（Process）、产品（Product）与压力/环境（Press）四个交互维度，构成创造力心理学与教育实证研究的奠基性元理论。"
 type: theory
 theory_field: "educational-psychology"
-theory_related_count: 40
+theory_related_count: 42
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -31,11 +31,13 @@ related_concepts:
   - "[[Structured Teaching]]"
   - "[[Champ]]"
   - "[[Heterogeneity]]"
+  - "[[Bildsamkeit]]"
   - "[[Independent Variable]]"
   - "[[Predictive Validity]]"
   - "[[Dependent Variable]]"
   - "[[Wicked Problem]]"
   - "[[Open-Mindedness]]"
+  - "[[Academic Anxiety]]"
   - "[[Instructional Design]]"
   - "[[Epistemic Stances]]"
   - "[[Ontology]]"
@@ -65,7 +67,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-08-24
-updated: 2026-11-28
+updated: 2026-12-17
 ---
 
 ---
@@ -123,7 +125,7 @@ updated: 2026-11-28
 >   2. **Process（认知加工）：** 整合多阶段的创造过程（**$r = 0.27$**）显著强于单一[[Divergent Thinking\|发散思维]]（$r = 0.14$）；
 >   3. **Person（主体特质）：** 外认知动力（$r = 0.14$）与认知智力（$r = 0.12$）同等关键，人口背景无显著限制（$r = 0.07$）；
 >   4. **Product（效标产出）：** 受[[Criterion Problem\|效标问题]]制约呈现适度关联系数（$r = 0.12$）。
-> - **推导** 多水平[[Second-Order Meta-Regression\|二阶元回归]]检验表明，4P 框架不仅具有概念分类价值，更从统计学上证实了创造力具有高度的教育可塑性（Press 赋能）与多维认知深度（Process 整合），彻底破除了创造力纯属不可教天赋的宿命论。[[Argument_Runco_2026_CRJ\|(Runco et al., 2026, pp. 7–9)]]
+> - **推导** 多水平[[Second-Order Meta-Regression\|二阶元回归]]检验表明，4P 框架不仅具有概念分类价值，更从统计学上证实了创造力具有高度的[[Bildsamkeit|教育可塑性]]（Press 赋能）与多维认知深度（Process 整合），彻底破除了创造力纯属不可教天赋的宿命论。[[Argument_Runco_2026_CRJ\|(Runco et al., 2026, pp. 7–9)]]
 
 ---
 
@@ -165,7 +167,7 @@ updated: 2026-11-28
 
 > [!exegesis]- 教育研究例子：项目式跨学科 STEAM 课堂中的 4P 协同
 > 在一项检验跨学科 STEAM 项目式教学（PBL）对学生创造力提升的准[[Experimental Research\|实验研究]]中：
-> 1. **Press（环境塑造）** 教师设计[[Open-Mindedness|开放性]]真实劣构工程挑战（如设计低碳社区模型），建立免除评价焦虑的小组协作文化与显式原创性指导语；
+> 1. **Press（环境塑造）** 教师设计[[Open-Mindedness|开放性]]真实劣构工程挑战（如设计低碳社区模型），建立免除[[Academic Anxiety|评价焦虑]]的小组协作文化与显式原创性指导语；
 > 2. **Person（主体激活）** 任务激活了不同学科背景学生的经验开放性与创造性[[Self-Efficacy\|自我效能感]]，破除了传统唯智商论的筛选门槛；
 > 3. **Process（认知重构）** 学生经历“[[Problem Finding\|问题发现]] → 多方案发散 → 原型迭代 → 方案评估”的全流程认知加工，而非孤立做发散练习；
 > 4. **Product（产品物化）** 最终小组产出实体设计原型，由跨学科专家采用[[Consensual Assessment Technique\|同感评估技术]]（CAT）进行盲评。

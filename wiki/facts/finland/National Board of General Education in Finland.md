@@ -13,7 +13,7 @@ subtype: organization
 region: finland
 fact_region: "finland"
 fact_kind: "organization"
-fact_related_count: 21
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -45,6 +45,7 @@ related_instruments: []
 related_persons:
   - "[[Uno Cygnaeus]]"
   - "[[Mikael Soininen]]"
+  - "[[Johann Friedrich Herbart]]"
   - "[[Hannu Simola]]"
 related_facts:
   - "[[Primary School Decree of 1866]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-08
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -81,7 +82,7 @@ updated: 2026-12-13
 >   推行国民学校网络布局，建立国家视导员巡视制度，在沙皇俄国同化政策下捍卫芬兰语教学大纲。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 19–21)]]
 >
 >   - **1869** 机构正式挂牌，确立全国初等教育督学巡检职能。
->   - **1895** 将米卡埃尔·索伊尼宁编制的赫尔巴特学派教学法大纲推广至全国师范讲习所。
+>   - **1895** 将米卡埃尔·索伊尼宁编制的[[Johann Friedrich Herbart|赫尔巴特]]学派教学法大纲推广至全国师范讲习所。
 >
 > - **1917–1968** **独立建国与义务教育普及期**
 >

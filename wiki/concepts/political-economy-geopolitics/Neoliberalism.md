@@ -8,7 +8,7 @@ aliases:
 summary: "主张削减公共开支、去管制化、推行私有化与市场竞争的经济与政治治理哲学，在教育领域表现为引入准市场、择校竞争与绩效问责机制，将受教育者重塑为理性消费者并优先服务经济生产力"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 62
+related_count: 63
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -86,10 +86,11 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -237,3 +238,4 @@ updated: 2026-12-15
 > - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 指出新自由主义竞争下的标准、测评与问责改革，为[[John Hattie|哈蒂]]以[[Value Neutrality|价值中立]]实证综合重申教师中心提供了西方意识形态共鸣。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 揭示新自由主义作为[[Globalism|市场全球主义]]核心，如何促使国家退居规则制定者并推动高等教育商品化、中小学改革趋同与教育援助结构调整。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析越南法令松绑、马来西亚税收优惠及卡塔尔私立教育券等新自由主义政策如何打开 [[Globalised English Medium of Instruction Schools|GEMIS]] 供给市场（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, p. 99]]）。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 追踪 1984 年以来新西兰工党与国家党延续市场与管理主义取向的历程，并指出单一新自由主义标签解释早期改革的局限。

@@ -5,10 +5,10 @@ aliases:
 summary: "以爱弥儿·涂尔干、列夫·维果茨基与巴兹尔·伯恩斯坦为思想源流的教育认识论理论，主张学科知识虽由社会历史建构且可随时代修正，但一经形成便独立于个体知者存在并具有客观解释力，保障所有学生接触学科概念是教育公平的核心。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 15
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 32
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 domain: "educational-philosophy"
 related_count: 8
 related_level: 0
@@ -20,20 +20,37 @@ tags:
   - theme/curriculum
 related_concepts:
   - "[[Epistemology]]"
-  - "[[Ways of Knowing]]"
+  - "[[Outcomes-based Education]]"
+  - "[[Epistemological Theories]]"
   - "[[Constructivist Paradigm]]"
   - "[[Powerful Knowledge]]"
-  - "[[Community of Inquiry]]"
-  - "[[Recontextualization]]"
+  - "[[Neoliberalism]]"
   - "[[Rote Learning]]"
+  - "[[Sacred and Profane Knowledge]]"
+  - "[[Recontextualization]]"
+  - "[[Discourse]]"
+  - "[[Community of Inquiry]]"
+  - "[[Operationalization]]"
+  - "[[Knowledge Production]]"
+  - "[[Champ]]"
+  - "[[Research Question]]"
+  - "[[Document]]"
+  - "[[Student Attitude]]"
+  - "[[Conceptual Signalling]]"
+  - "[[Mātauranga Māori]]"
+  - "[[Ontology]]"
 related_theories:
+  - "[[Radical Constructivism]]"
   - "[[Curriculum Design Coherence Model]]"
 related_methods: []
 related_persons:
-  - "[[Lev Vygotsky]]"
-  - "[[Basil Bernstein]]"
   - "[[Michael Young]]"
   - "[[Johan Muller]]"
+  - "[[Émile Durkheim]]"
+  - "[[Lev Vygotsky]]"
+  - "[[Karl Popper]]"
+  - "[[Basil Bernstein]]"
+  - "[[Graham McPhail]]"
 related_facts:
   - "[[OECD]]"
   - "[[NZ Curriculum Refresh 2021-2026]]"
@@ -46,10 +63,10 @@ updated: 2026-12-17
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** 学校课程中知识的社会生产、客观约束力、课程分配公平性以及学习者认知发展的认识论基础。
-> - **理论问题** 回应激进建构主义与后现代相对主义将知识化约为主观体验或权力利益、以及结果导向教育边缘化系统学科知识的课程危机。
-> - **理论类型** 教育社会学与课程哲学领域的规范性认识论理论。
-> - **知识位置** 连接知识社会学与课程研究，在认识论上既反对将知识视为永恒绝对真理的传统保守主义，也反对将知识消解为相对主义经验的极端建构主义（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+> - **解释对象** 学校课程中知识的社会生产、客观约束力、课程分配公平性以及学习者认知发展的[[Epistemology|认识论]]基础。
+> - **理论问题** 回应[[Radical Constructivism|激进建构主义]]与后现代相对主义将知识化约为主观体验或权力利益、以及[[Outcomes-based Education|结果导向教育]]边缘化系统学科知识的课程危机。
+> - **理论类型** 教育社会学与课程哲学领域的规范性[[Epistemological Theories|认识论理论]]。
+> - **知识位置** 连接知识社会学与课程研究，在认识论上既反对将知识视为永恒绝对真理的传统保守主义，也反对将知识消解为相对主义经验的极端[[Constructivist Paradigm|建构主义]]（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
 > [!claim] 核心判断
 > 社会实在论（Social Realism）主张知识具有双重属性：一方面，知识在社会历史共同体中被生产并随着学术探究不断修正；另一方面，一旦客观化的概念体系形成，它便独立于个体知者而存在，并在世界与学习者的认知发展中产生真实效力，因此向所有学生提供接触系统学科[[Powerful Knowledge|有力知识]]的机会是教育公平的基础（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
@@ -57,15 +74,15 @@ updated: 2026-12-17
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 由罗伯·摩尔（Rob Moore；Moore, 2007, 2013）、迈克尔·杨（[[Michael Young]]；Young, 2008, 2010, 2020）与约翰·穆勒（[[Johan Muller]]；Muller, 2009, 2022）等教育社会学者在 2000 年代以来系统建构（引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
-> - **原初问题** 20 世纪末至 21 世纪初，全球课程改革受建构主义、能力本位与新自由主义影响，将学科知识贬低为过时的死记硬背清单，削弱了学校向弱势群体传授系统抽象概念的核心职能。
-> - **理论资源与材料** 理论源流上溯爱弥儿·涂尔干（Émile Durkheim；Durkheim, 1995）关于神圣知识与世俗知识分化的社会学分析、[[Lev Vygotsky|列夫·维果茨基]]（Lev Vygotsky；Vygotsky, 1986）关于科学概念与日常概念互动的文化历史心理学、卡尔·波普尔（Karl Popper；Popper, 1978）的实在论立场，以及[[Basil Bernstein|巴兹尔·伯恩斯坦]]（Basil Bernstein；Bernstein, 2000）的[[Recontextualization|再情境化]]与垂直/水平话语理论。
+> - **提出者与原始文本** 由罗伯·摩尔（Rob Moore；Moore, 2007, 2013）、[[Michael Young|迈克尔·杨]]（[[Michael Young]]；Young, 2008, 2010, 2020）与[[Johan Muller|约翰·穆勒]]（[[Johan Muller]]；Muller, 2009, 2022）等教育社会学者在 2000 年代以来系统建构（引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+> - **原初问题** 20 世纪末至 21 世纪初，全球课程改革受建构主义、能力本位与[[Neoliberalism|新自由主义]]影响，将学科知识贬低为过时的[[Rote Learning|死记硬背]]清单，削弱了学校向弱势群体传授系统抽象概念的核心职能。
+> - **理论资源与材料** 理论源流上溯爱弥儿·[[Émile Durkheim|涂尔干]]（Émile Durkheim；Durkheim, 1995）关于[[Sacred and Profane Knowledge|神圣知识与世俗知识]]分化的社会学分析、[[Lev Vygotsky|列夫·维果茨基]]（Lev Vygotsky；Vygotsky, 1986）关于科学概念与日常概念互动的文化历史心理学、[[Karl Popper|卡尔·波普尔]]（Karl Popper；Popper, 1978）的实在论立场，以及[[Basil Bernstein|巴兹尔·伯恩斯坦]]（Basil Bernstein；Bernstein, 2000）的[[Recontextualization|再情境化]]与垂直/水平[[Discourse|话语]]理论。
 > - **形成路径** 通过区分“知识的社会来源”与“知识的客观认识论地位”，社会实在论论证了知识的社会建构性不会消解其客观有效性，进而提出“把知识带回课程中心”（bringing knowledge back in）的理论纲领。
 
 > [!dev-timeline] 理论版本与贡献
 > - **2007–2013 — 认识论基础与有力知识概念确立** Moore (2007, 2013)、Young (2008) 与 Young and Muller (2010) 系统批判社会建构主义的知识相对主义倾向，提出并界定[[Powerful Knowledge|有力知识]]（Powerful Knowledge）概念。
-> - **2019–2020 — 学科探究社区与国际政策呼应** [[Michael Young|杨]]（Young, 2020）进一步提出让学生作为初级成员进入学科探究社区的路径；经济合作与发展组织（[[OECD]], 2019）亦指出获得学科知识的机会构成教育公平的基础。
-> - **2023 — 课程设计操作化与改革文本审计** 格雷厄姆·麦克菲尔（Graham McPhail）提出[[Curriculum Design Coherence Model|课程设计连贯性模型（CDCM）]]，并与奥蒙德、西泰内合作将社会实在论与伯恩斯坦理论应用于检验[[NZ Curriculum Refresh 2021-2026|新西兰国家课程改革（Te Mātaiaho）]]（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+> - **2019–2020 — 学科[[Community of Inquiry|探究社区]]与国际政策呼应** 杨（Young, 2020）进一步提出让学生作为初级成员进入学科探究社区的路径；[[OECD|经济合作与发展组织]]（[[OECD]], 2019）亦指出获得学科知识的机会构成教育公平的基础。
+> - **2023 — 课程设计[[Operationalization|操作化]]与改革文本审计** [[Graham McPhail|格雷厄姆·麦克菲尔]]（Graham McPhail）提出[[Curriculum Design Coherence Model|课程设计连贯性模型]]（CDCM），并与奥蒙德、西泰内合作将社会实在论与伯恩斯坦理论应用于检验新西兰国家课程改革（[[NZ Curriculum Refresh 2021-2026|Te Mātaiaho]]）（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
 ---
 
@@ -75,7 +92,7 @@ updated: 2026-12-17
 > | :--- | :--- | :--- |
 > | **[[Powerful Knowledge\|有力知识]]** | 概念 | 源自学科、独立于知者且能使学生超越直接经验进行概括的概念体系。 |
 > | **知识与教学法的区分** | 机制 | 将“学什么”（课程知识对象）与“怎么学”（教学法途径）加以区分，防止教学方法取代知识本身。 |
-> | **[[Recontextualization\|再情境化]]** | 机制 | 解释大学等知识生产场域的学科知识如何被选择、重定位并转化为学校课程内容。 |
+> | **[[Recontextualization\|再情境化]]** | 机制 | 解释大学等[[Knowledge Production\|知识生产]][[Champ\|场域]]的学科知识如何被选择、重定位并转化为学校课程内容。 |
 > | **实在论客观性（Popper, 1978）** | 前提 | 承认知识虽经社会建构且可修正，但作为概念结构客观存在并具备解释世界的能力。 |
 > | **学科探究社区（Young, 2020）** | 机制 | 强调学生通过在教师引导下以初级成员身份参与学科探究，逐步掌握抽象概念工具。 |
 
@@ -96,24 +113,24 @@ updated: 2026-12-17
 ---
 
 > [!theory-use] 框架入口
-> - **研究问题** 国家或地方课程改革是否真正向所有学生提供了系统、清晰的学科概念知识？课程文本在多大程度上混淆了“学什么”与“怎么学”？
+> - **[[Research Question|研究问题]]** 国家或地方课程改革是否真正向所有学生提供了系统、清晰的学科概念知识？课程文本在多大程度上混淆了“学什么”与“怎么学”？
 > - **分析对象与单位** 国家课程标准、课程改革政策文件、学科教学大纲以及教师课程设计方案。
-> - **需要的材料** 课程纲领文件、各学科目标与内容条目、学科知识结构参照文献及教学实施背景资料。
+> - **需要的材料** 课程纲领文件、各学科目标与内容条目、学科知识结构参照[[Document|文献]]及教学实施背景资料。
 > - **解释目标** 评价课程文本的知识供给质量与认识论清晰度，诊断技能本位或过度地方化倾向对教育公平的潜在影响。
 
 > [!theory-framework] 命题如何转化为分析维度
 >
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > | :--- | :--- | :--- | :--- |
-> | 知识与教学法区分（Young, 2010） | **本体对象清晰度** 文本是否清晰界定“学什么”，还是将其隐没在“怎么学”的活动描述中？ | 课程目标中学科核心概念名词 vs 通用能力动词与活动建议的占比。 | 若只见探究活动与价值态度而无明确概念对象，判定为知识边缘化。 |
-> | 有力知识供给公平（命题二） | **概念信号与统一性** 全国统一课程是否给出足够清晰的概念标记以保障跨校公平？ | 必修核心概念的明确程度与地方选材自由度的配置关系。 | 过度依赖地方自主且缺乏统一概念锚定时，判定为存在跨校知识获取不平等风险。 |
+> | 知识与教学法区分（Young, 2010） | **本体对象清晰度** 文本是否清晰界定“学什么”，还是将其隐没在“怎么学”的活动描述中？ | 课程目标中学科核心概念名词 vs 通用能力动词与活动建议的占比。 | 若只见探究活动与价值[[Student Attitude\|态度]]而无明确概念对象，判定为知识边缘化。 |
+> | 有力知识供给公平（命题二） | **[[Conceptual Signalling\|概念信号]]与统一性** 全国统一课程是否给出足够清晰的概念标记以保障跨校公平？ | 必修核心概念的明确程度与地方选材自由度的配置关系。 | 过度依赖地方自主且缺乏统一概念锚定时，判定为存在跨校知识获取不平等风险。 |
 
 ---
 
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 中小学课程政策与标准文本的知识社会学批判、学科课程连贯性评估、反技能主义与教育公平研究。
 > - **成立条件** 分析需结合具体学科的认识论结构与再情境化场域特征，不能脱离历史与制度背景空谈抽象概念。
-> - **解释不足** 部分研究指出，社会实在论偏重西方现代分科知识传统，在面对原住民整全知识体系（如新西兰毛利知识体系）时，如何处理不同本体论与认识论传统之间的共存与张力仍待深化（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+> - **解释不足** 部分研究指出，社会实在论偏重西方现代分科知识传统，在面对原住民整全知识体系（如新西兰[[Mātauranga Māori|毛利知识体系]]）时，如何处理不同[[Ontology|本体论]]与认识论传统之间的共存与张力仍待深化（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 > - **不能直接推出** 强调学科概念知识的重要性，不等于支持脱离学生经验的机械灌输或忽视文化响应教学法。
 
 ---

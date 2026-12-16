@@ -5,7 +5,7 @@ aliases:
 summary: "由公共财政资助、私营非营利或营利机构依据专门契约自主运营的公办民营学校形态；以解除常规学区行政规制换取严格的学业绩效问责，但在多国实践中引发了关于公共责任流失、筛选偏误以及实际学业增值近乎为零的激烈争论。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -56,10 +56,11 @@ related_arguments:
   - "[[Argument_Rowe_2023_ECNUROE]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Snook_2009_NZJES]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-17
 ---
 
 ---
@@ -214,6 +215,7 @@ updated: 2026-11-19
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 对特许学校元分析开展方法学审查，指出排除低质量研究后学业效应量趋近于零（p. 192）。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 综述基于测验的问责制在全球的扩散，揭示特许转制作为 AYP 未达标惩罚制裁工具的运作机制。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 揭示美国商业智库与教育改革派如何利用跨国测评数据动员危机感，推动以测验为中心的特许学校扩张。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 统计新西兰 2013 至 2017 年宣布的 17 所伙伴学校兴废去向，并记录 2018 年工党政府将其全部转制为公立整合学校的结局。
 
 ---
 
@@ -222,5 +224,5 @@ updated: 2026-11-19
 > |---|---|---|
 > | [[School Choice\|学校选择]] | 上位范畴 | 特许学校是新自由主义择校改革在供给侧重组的核心载体。 |
 > | [[Public-Private Partnership\|公私伙伴关系]] | 治理机制 | 公帑资助与私营非营利或商业运营分离的典型契约治理形态。 |
-> | [[Test-Based Accountability\|基于测验的问责制]] | 政策联动 | TBA 既是监督特许学校履约的标准，也是倒逼传统薄弱公校转制特许的动力。 |
+> | [[Test-Based Accountability\|基于测验的问责制]] | 政策联动 | TBA 既是监督特许学校履约的标准，也是迫使传统薄弱公校转制特许的动力。 |
 > | [[New Public Management\|新公共管理]] | 理论[[Paradigm\|范式]] | 特许学校制度充分体现了 NPM 解除内部规制、强化契约问责的理念。 |

@@ -11,7 +11,7 @@ title: "Argument_ONeill_2016_Report"
 argument_key: "Argument_ONeill_2016_Report"
 argument_display_title: "Charities, philanthropists, policy entrepreneurs, international companies and state schooling in Aotearoa New Zealand"
 argument_kind: "report"
-argument_related_count: 58
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -77,6 +77,7 @@ related_facts:
   - "[[Teach First New Zealand]]"
   - "[[Partnership Schools Kura Hourua]]"
   - "[[New Zealand Initiative]]"
+  - "[[Te Tiriti o Waitangi]]"
   - "[[Visible Learning Branding and Global Influences]]"
   - "[[Business Roundtable]]"
   - "[[Pearson Inc]]"
@@ -93,7 +94,7 @@ related_instruments:
   - "[[Visible Classroom]]"
 status: active
 created: '2026-05-04'
-updated: 2026-12-07
+updated: 2026-12-17
 year: 2016
 doi: ""
 citation_aliases:
@@ -191,7 +192,7 @@ citation_aliases:
 > - **试点创办[[Charter Schools|特许学校]]** 设立特许学校（[[Partnership Schools Kura Hourua]], PSKH），由亲市场商业智库[[New Zealand Initiative|新西兰倡议]]（New Zealand Initiative, NZI）等[[Policy Network|政策网络]]强力推动立法，允许私营营利和非营利机构依商业合同直接运营由公帑资助的学校。（pp.29–30, 52–53）
 > - **公私合资建设校舍** 引入政府与社会资本合作（[[Public-Private Partnership]], PPP）模式，将多所新建公立学校的规划、施工与日常物业长期外包给私营财团。（p.30）
 > - **企业赞助学生早餐** 恒天然与食品公司以企业社会责任为名向学校赞助早餐牛奶和谷物，随后政府出资跟进，将学生基础营养保障托付给企业善举。（p.30）
-> - **条约赔偿资金办学** 毛利部族将怀唐伊条约赔偿所得的商业资产投入教育，建立自主特许学校。（pp.31, 39–40）
+> - **条约赔偿资金办学** 毛利部族将[[Te Tiriti o Waitangi|怀唐伊条约]]赔偿所得的商业资产投入教育，建立自主特许学校。（pp.31, 39–40）
 
 这些[[Exogenous Privatisation|外生私有化]]举措表明，国家正系统性重构其教育供给职能与干预方式：
 

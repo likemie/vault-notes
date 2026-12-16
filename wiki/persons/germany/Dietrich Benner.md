@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 23
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Geisteswissenschaften]]"
   - "[[Bildung]]"
   - "[[Ontology]]"
+  - "[[Bildsamkeit]]"
   - "[[Revolutionism]]"
   - "[[Epistemology]]"
   - "[[Democratic Education]]"
@@ -32,6 +33,7 @@ related_concepts:
   - "[[Praxis]]"
   - "[[Didaktik]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Philosophical Hermeneutics]]"
   - "[[Inclusive Education]]"
   - "[[Evidence-Based Education]]"
   - "[[Paradigm]]"
@@ -43,6 +45,7 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Quantitative Research]]"
 related_persons:
+  - "[[Johann Friedrich Herbart]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[John Dewey]]"
   - "[[Ewald Terhart]]"
@@ -52,20 +55,20 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-05'
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 德国当代教育哲学家、现代[[Allgemeine Pädagogik|普通教育学]]（Allgemeine Pädagogik）领军学者，柏林洪堡大学教育科学研究所荣休教授，曾任明斯特大学教育学教授及德国教育科学学会（DGfE）主席。
-> - **核心角色** 扎根德语区[[Geisteswissenschaften|精神科学]]与赫尔巴特教育哲学传统，奠定“非肯定性教育理论”，严格界定品格陶成（[[Bildung]]）与教育实践（Erziehung）的范畴区隔，提出[[Didactic Triangle|修正版教学三角]]模型，为教育理论抵御技术主义还原与工具化规训确立规范性反思支点。
+> - **核心角色** 扎根德语区[[Geisteswissenschaften|精神科学]]与[[Johann Friedrich Herbart|赫尔巴特]]教育哲学传统，奠定“非肯定性教育理论”，严格界定品格陶成（[[Bildung]]）与教育实践（Erziehung）的范畴区隔，提出[[Didactic Triangle|修正版教学三角]]模型，为教育理论抵御技术主义还原与工具化规训确立规范性反思支点。
 > - **代表贡献** 构建现代[[Allgemeine Pädagogik|普通教育学]]核心原理与非肯定性教育思想；阐明教化（Bildung）与教育实践（Erziehung）的[[Ontology|本体论]]区分；提出[[Didactic Triangle|修正版教学三角]]（Modified Didactic Triangle）拓扑模型。
 
 > [!citation-card] 人物定位的关键来源
 > 教育行动具有不同于政治支配、经济交换与自然演化的相对独立性；普通教育学的根本任务在于澄清教育行动的内在原则，维护人的可塑性与面向不确定未来的自主行动权利。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, pp. 122–123)]]
 >
-> *Educational action possesses a relative independence that cannot be reduced to political domination or economic exchange; the core task of general pedagogy is to clarify the immanent principles of education, safeguarding human educability and the right to autonomous self-determination.*
+> *Educational action possesses a relative independence that cannot be reduced to political domination or economic exchange; the core task of general pedagogy is to clarify the immanent principles of education, safeguarding human [[Bildsamkeit|educability]] and the right to autonomous self-determination.*
 
 ---
 
@@ -98,8 +101,8 @@ updated: 2026-11-11
 
 > [!influence-path] 影响路径
 > - **理论路径** 推进非肯定性教育理论体系，将赫尔巴特可塑性学说与现代[[Praxis|实践哲学]]深度结合，使德语区普通教育学成为抵御单纯技术化管理主义的核心理论防线；修正版教学三角重塑了当代[[Didaktik|欧陆教学论]]（[[Didaktik]]）对[[Student-Teacher Relationship|师生关系]]的拓扑理解。
-> - **方法路径** 示范了基于概念分析与哲学诠释学（[[Geisteswissenschaften]]）的规范性教育学建构方法，强调透过历史思想对勘揭示被技术测量掩盖的价值前提。
-> - **政策与实践路径** 深刻影响德国各联邦州全纳教育（Inclusion）的学理反思，警示将[[Inclusive Education|融合教育]]简化为空间物理吸纳的技术主义倾向。
+> - **方法路径** 示范了基于概念分析与[[Philosophical Hermeneutics|哲学诠释学]]（[[Geisteswissenschaften]]）的规范性教育学建构方法，强调透过历史思想对勘揭示被技术测量掩盖的价值前提。
+> - **政策与实践路径** 深刻影响德国各联邦州[[Inclusive Education|全纳教育]]（Inclusion）的学理反思，警示将[[Inclusive Education|融合教育]]简化为空间物理吸纳的技术主义倾向。
 > - **跨国传播** 在波兰教育学界经达柳斯·斯滕普科夫斯基（Dariusz Stępkowski）系统引介并扩展，被用于比较透视新西兰与澳大利亚在[[Evidence-Based Education|循证教育]]改革中由外部行政重构向课堂微观互动的转向历程（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019]]）；在中日韩等东亚学界作为欧陆普通教育学基础理论被广泛译介。
 
 > [!evidence-grid-a] 相关研究索引
