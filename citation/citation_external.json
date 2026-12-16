@@ -33573,8 +33573,6 @@
     "沈颐, 1915": "沈颐, 1915",
     "法学博士 (1992)": "法学博士, 1992",
     "法学博士, 1992": "法学博士, 1992",
-    "波普尔 (1978)": "波普尔, 1978",
-    "波普尔, 1978": "波普尔, 1978",
     "波森与蒂利 (1997)": "波森与蒂利, 1997",
     "波森与蒂利, 1997": "波森与蒂利, 1997",
     "波特 (1990)": "波特, 1990",
@@ -55441,7 +55439,8 @@
         "wiki/arguments/journal-articles/Curriculum Inquiry/Argument_Lim_2015_CurricInq.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
         "wiki/concepts/curriculum/Regulative and Instructional Discourse.md",
-        "wiki/concepts/educational-philosophy/Narcissistic Rationality.md"
+        "wiki/concepts/educational-philosophy/Narcissistic Rationality.md",
+        "wiki/theories/educational-philosophy/Social Realism.md"
       ],
       "title": "Pedagogy, Symbolic Control and Identity: Theory, Research, Critique"
     },
@@ -94449,7 +94448,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
+        "wiki/theories/educational-philosophy/Social Realism.md"
       ],
       "title": "The elementary forms of religious life"
     },
@@ -131238,7 +131238,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
+        "wiki/concepts/curriculum/Mātauranga Māori.md"
       ],
       "title": "Mātauranga Māori—the ūkaipō of knowledge in New Zealand"
     },
@@ -180040,8 +180041,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/theories/curriculum/Curriculum Design Coherence Model.md",
-        "wiki/theories/educational-philosophy/Social Realism.md"
+        "wiki/theories/curriculum/Curriculum Design Coherence Model.md"
       ],
       "title": ""
     },
@@ -185775,7 +185775,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
+        "wiki/theories/educational-philosophy/Social Realism.md"
       ],
       "title": "Going critical: The problem of problematizing knowledge in education studies"
     },
@@ -188107,7 +188108,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
-        "wiki/persons/uk/Johan Muller.md"
+        "wiki/persons/uk/Johan Muller.md",
+        "wiki/theories/educational-philosophy/Social Realism.md"
       ],
       "title": "Forms of knowledge and curriculum coherence"
     },
@@ -207783,7 +207785,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
-        "wiki/concepts/curriculum/Powerful Knowledge.md"
+        "wiki/concepts/curriculum/Powerful Knowledge.md",
+        "wiki/theories/educational-philosophy/Social Realism.md"
       ],
       "title": "The tanner lecture on human values, three worlds"
     },
@@ -242650,7 +242653,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
+        "wiki/concepts/curriculum/Mātauranga Māori.md"
       ],
       "title": "Mātauranga Māori: A philosophy from Aotearoa"
     },
@@ -245749,6 +245753,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
+        "wiki/concepts/curriculum/Mātauranga Māori.md",
         "wiki/concepts/educational-philosophy/Progressive Education.md",
         "wiki/concepts/instruction-pedagogy/Discovery Learning.md",
         "wiki/facts/australia/Centre for Independent Studies.md",
@@ -259933,7 +259938,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
+        "wiki/theories/educational-philosophy/Social Realism.md"
       ],
       "title": "Thought and language"
     },
@@ -267530,7 +267536,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
+        "wiki/concepts/curriculum/Mātauranga Māori.md"
       ],
       "title": "Teachers’ know-how: A philosophical investigation"
     },
@@ -272560,7 +272567,8 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
         "wiki/concepts/curriculum/Powerful Knowledge.md",
         "wiki/persons/uk/Johan Muller.md",
-        "wiki/persons/uk/Michael Young.md"
+        "wiki/persons/uk/Michael Young.md",
+        "wiki/theories/educational-philosophy/Social Realism.md"
       ],
       "title": "Three educational scenarios for the future: Lessons from the sociology of knowledge"
     },
@@ -281113,21 +281121,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/Peter Thiel.md"
-      ],
-      "title": ""
-    },
-    "波普尔, 1978": {
-      "aliases": [
-        "波普尔, 1978",
-        "波普尔 (1978)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "波普尔, 1978"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-philosophy/Social Realism.md"
       ],
       "title": ""
     },

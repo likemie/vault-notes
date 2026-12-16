@@ -3390,5 +3390,23 @@
       "sentence": "跨国认证凭借国际标签的符号权力在公立与私立学校之间划出了既定者（established）与局外人（outsiders）的界线，但它目前只是附着在国民教育体系之上的并行选项，尚未取代常规公立学校。",
       "target": "wiki/facts/hong-kong/National Education.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md": [
+    {
+      "sentence": "**对知识本质的化约** 主流改革把学科知识等同于过时的静态事实汇编 (死记硬背)，宣称知识更新过快而无需教授 (De Bruychere et al., 2015)、学会学习比学什么更重要 (Claxton, 2013)，或要求学生自行建构知识并赋予高度选课自由 (McPhail, 2017; Bolstad et al., 2012)。",
+      "target": "wiki/concepts/educational-psychology/Constructed Knowledge.md"
+    },
+    {
+      "sentence": "**双文化愿景主导** 把毛利知识体系置于核心，总纲声称受课程理论洞见启发却未给出具体教育文献引证 (Ministry of Education, March 2023d, p.",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "25)，并配套关键问题与学习体验，知识贴近毛利与学术生产场域 (Ormond, 2019)。",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "citation-card] 课程中核心知识问题的次要化",
+      "target": "wiki/concepts/curriculum/Knowledge Questions.md"
+    }
   ]
 }

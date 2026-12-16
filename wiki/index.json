@@ -52239,6 +52239,17 @@
     "subtype": "policy"
   },
   {
+    "title": "Private Schools Conditional Integration Act 1975",
+    "type": "fact",
+    "path": "wiki/facts/new-zealand/Private Schools Conditional Integration Act 1975.md",
+    "aliases": [
+      "1975年私立学校有条件整合法案",
+      "私立学校有条件整合法案",
+      "state-integrated schools"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "The New Zealand Curriculum",
     "type": "fact",
     "path": "wiki/facts/new-zealand/The New Zealand Curriculum.md",

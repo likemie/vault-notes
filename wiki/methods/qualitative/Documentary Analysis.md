@@ -144,7 +144,7 @@ related_persons:
 confidence: medium
 status: draft
 created: 2026-06-24
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 ---
@@ -264,3 +264,4 @@ updated: 2026-12-16
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 提出通过对比职业协会大纲、会议摘要与岗位招聘启事识别制度逻辑变迁，并追踪[[Professional Support Staff|专业支持人员]]撰写的战略政策连续修订草案以捕捉日常[[Institutional Work|制度工作]]（pp. 1056–1057）。
 > - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 分析 [[International Baccalaureate|IBO]] 在线政策文件、全球研究部学生表现简报、西班牙国家官方公报法令与年度报告统计，并与五国访谈三角互证 DP 大学入学认证进程。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 结合美国联邦教育法案、教育部资助指南与[[U.S. Department of Education International Strategy|国际教育战略]]文本，以及威斯康辛大学、[[National Center for Education Statistics|NCES]] 与 SRI Education 的二手统计报告，分析 IB 在美国公立学校快速扩张的政策成因与多维影响。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 综合梳理新西兰企业与慈善组织公开报告、媒体报道、新闻稿及历届政府政策档案，结合访谈与既有学术文献，分四个历史时期追踪私营行动者进入新西兰基础教育体系的演进轨迹。
