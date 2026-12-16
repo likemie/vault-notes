@@ -34,7 +34,7 @@ related_arguments:
 confidence: medium
 status: active
 created: "2026-11-15"
-updated: "2026-12-15"
+updated: 2026-12-17
 ---
 
 ---
@@ -69,9 +69,11 @@ updated: "2026-12-15"
 
 > [!indicators] 历史影响维度
 > - **思想范式变迁** 终结了 18 世纪德国规则诗学的主导地位，将非语言艺术中的激情表达与突破概念框架的创作观推向浪漫主义前夜。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 12)]]
+> - **德意志精神与教育史定位** 在[[Herman Nohl|赫尔曼·诺尔]]（Herman Nohl）的德意志运动史观中，1770 年代兴起的狂飙突进运动被确立为德意志精神形成的“青春期”与第一阶段起点：青年一代以[[Johann Wolfgang von Goethe|歌德]]和[[Friedrich Schiller|席勒]]（Friedrich Schiller）为代表，反叛英法影响、启蒙理性崇尚、邦国专制主义与狭隘道德观，借非理性新生命感（*Lebensgefühl*）开启德意志自身启蒙，奠定后世[[Geisteswissenschaftliche Pädagogik|精神科学教育学]]的历史源头。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 4–5)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1 章]]交代狂飙突进以天才诗学替代规则诗学并重估哥特建筑（pp. 12, 15–16）；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]指出哈曼反理性主义诗学对其深刻影响（pp. 63–64）。
+> - [[Argument_Peng_2024_JES|彭正梅 (2024)]] — 梳理诺尔如何将狂飙突进运动定位为德意志运动第一阶段，阐述其新生命感与反理性自由诉求对精神科学教育学的源头意义（pp. 4–5）。
 
 ---
 
@@ -86,3 +88,6 @@ updated: "2026-12-15"
 > | [[Johann Georg Hamann]] | Person | 其《核桃壳里的美学》（1762）以诗意语言反抗启蒙理性主义，深刻影响了狂飙突进运动。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 63–64)]] |
 > | [[Johann Gottfried von Herder]] | Person | 与歌德共同推动狂飙突进运动，扭转 18 世纪对哥特式建筑与民间诗歌的贬低。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 15–16)]] |
 > | [[Johann Wolfgang von Goethe]] | Person | 青年时期撰写《论德意志建筑》捍卫哥特式艺术，为狂飙突进运动树立美学宣言。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 15–16)]] |
+> | [[Friedrich Schiller]] | Person | 狂飙突进时期青年领军者之一，高扬返回自然、个性解放与非理性自由。[[Argument_Peng_2024_JES\|(彭正梅, 2024, pp. 4–5)]] |
+> | [[Herman Nohl]] | Person | 将狂飙突进运动确立为德意志运动第一阶段与德意志精神“青春期”。[[Argument_Peng_2024_JES\|(彭正梅, 2024, pp. 4–5)]] |
+> | [[German Movement]] | Fact (Event) | 诺尔所界定的连续德意志精神文化运动，狂飙突进构成其历史起点。[[Argument_Peng_2024_JES\|(彭正梅, 2024, pp. 4–5)]] |
