@@ -50887,9 +50887,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md"
+        "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md",
+        "wiki/concepts/curriculum/Regulative and Instructional Discourse.md"
       ],
-      "title": ""
+      "title": "Pedagogy, symbolic control and identity: Theory, research, critique"
     },
     "Basil Bernstein, 2001": {
       "aliases": [
@@ -180039,7 +180040,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/curriculum/Powerful Knowledge.md",
         "wiki/theories/curriculum/Curriculum Design Coherence Model.md",
         "wiki/theories/educational-philosophy/Social Realism.md"
       ],
@@ -207782,7 +207782,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
+        "wiki/concepts/curriculum/Powerful Knowledge.md"
       ],
       "title": "The tanner lecture on human values, three worlds"
     },

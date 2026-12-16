@@ -11,7 +11,7 @@ title: "Argument_McPhail_2023_JCS"
 argument_key: "Argument_McPhail_2023_JCS"
 argument_display_title: "Knowledge and the New Zealand curriculum ‘refresh’"
 argument_kind: "journal-article"
-argument_related_count: 40
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -25,44 +25,51 @@ tags:
 related_concepts:
   - "[[Instructional Design]]"
   - "[[Surface and Deep Learning]]"
-  - "[[Epistemology]]"
-  - "[[Recontextualization]]"
   - "[[Regulative and Instructional Discourse]]"
-  - "[[Discourse]]"
-  - "[[Knowledge-that and Know-how-to]]"
   - "[[Outcomes-based Education]]"
-  - "[[Rote Learning]]"
+  - "[[Epistemology]]"
+  - "[[Knowledge-that and Know-how-to]]"
+  - "[[Recontextualization]]"
+  - "[[Epistemic Ascent]]"
+  - "[[Operationalization]]"
+  - "[[Powerful Knowledge]]"
+  - "[[Discourse]]"
+  - "[[Learning Progression]]"
   - "[[Constructivist Paradigm]]"
   - "[[Neoliberalism]]"
-  - "[[Postpositivism]]"
-  - "[[Instrumental Rationality]]"
+  - "[[Rote Learning]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Constructed Knowledge]]"
-  - "[[Ways of Knowing]]"
-  - "[[Powerful Knowledge]]"
+  - "[[Postpositivism]]"
+  - "[[Instrumental Rationality]]"
   - "[[Mātauranga Māori]]"
   - "[[Academic Achievement]]"
   - "[[Causality]]"
   - "[[Global Citizenship]]"
-  - "[[Ontology]]"
   - "[[Document]]"
+  - "[[Ontology]]"
   - "[[Big Ideas]]"
   - "[[Multiculturalism]]"
   - "[[Artefact]]"
-  - "[[Epistemic Ascent]]"
+  - "[[Axiology]]"
+  - "[[Champ]]"
   - "[[Community of Inquiry]]"
+  - "[[Ways of Knowing]]"
+  - "[[Construct]]"
+  - "[[Knowledge Questions]]"
 related_theories:
-  - "[[Social Realism]]"
   - "[[Curriculum Design Coherence Model]]"
+  - "[[Social Realism]]"
   - "[[Postmodernism]]"
 related_methods:
   - "[[Qualitative Content Analysis]]"
+  - "[[Discourse Analysis]]"
 related_persons:
+  - "[[Michael Young]]"
   - "[[Basil Bernstein]]"
+  - "[[Johan Muller]]"
   - "[[Lev Vygotsky]]"
   - "[[Gilbert Ryle]]"
-  - "[[Michael Young]]"
-  - "[[Johan Muller]]"
 related_facts:
   - "[[OECD]]"
   - "[[NZ Curriculum Refresh 2021-2026]]"
@@ -91,8 +98,8 @@ citation_aliases:
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2022 年定稿的新西兰历史课程与 2023 年 3 月、5 月发布的 *Te Mātaiaho* 草案（含社会科学、英语、数学与统计 10 年级末进度成果）。
-> - **张力** 课程宣称转向进步导向与保障关键知识，但其[[Recontextualization|再情境化]]原则偏重双文化与地方自主，与学科概念进阶和跨校学习一致性之间存在冲突。
-> - **贡献** 将[[Curriculum Design Coherence Model|课程设计连贯性模型]]（Curriculum Design Coherence Model, CDCM）操作化为四维翻译装置，揭示 UKD 框架在概念标记、知识边界与设计顺序上的认识论缺陷，并提出知道—做—理解（Know, Do, Understand, KDU）替代序列。
+> - **张力** 课程宣称转向进步导向与保障关键知识，但其[[Recontextualization|再情境化]]原则偏重双文化与地方自主，与学科[[Epistemic Ascent|概念进阶]]和跨校学习一致性之间存在冲突。
+> - **贡献** 将[[Curriculum Design Coherence Model|课程设计连贯性模型]]（Curriculum Design Coherence Model, CDCM）[[Operationalization|操作化]]为四维翻译装置，揭示 UKD 框架在概念标记、知识边界与设计顺序上的认识论缺陷，并提出知道—做—理解（Know, Do, Understand, KDU）替代序列。
 
 ---
 
@@ -102,7 +109,7 @@ citation_aliases:
 > | **社会实在论**<br>[[Social Realism]] | 将学科知识界定为从母学科[[Recontextualization\|再情境化]]而来的概念意义系统，既承认其社会建构性，又主张所有学生平等接触[[Powerful Knowledge\|有力知识]]是认知发展与教育公平的基础。 |
 > | **波普尔实在论与知识二分**<br>[[Epistemology]] | 援引波普尔 (Popper, 1978) 视角把学科知识视作独立于知者存在并产生现实效应的客观实在，配合 [[Michael Young]] (2010) 对知识（学习对象）与教学法（学习方式）的区分，使课程中的知识存在状态得以被独立检验。 |
 > | **再情境化与官方场域**<br>[[Recontextualization]] | 运用 [[Basil Bernstein]] (2000) 理论追踪大学等知识生产场域的学术话语在国家课程中被选择性挪用、重定位与重聚焦的过程，识别官方再情境化场域（Official Recontextualizing Field, ORF）中主导意识形态（如工具主义、文化认同、可持续性）对原初概念意义的改写 (Wheelahan, 2010)。 |
-> | **规约性与教学性话语**<br>[[Regulative and Instructional Discourse]] | 区分创造秩序、关系与身份的道德话语（规约性话语）与界定知识选择、顺序、步调和评价的教学性话语 (Bernstein, 2000)，揭示前者如何嵌入并制约后者，使课程成为特定公民想象的载体。 |
+> | **规约性与教学性话语**<br>[[Regulative and Instructional Discourse]] | 区分创造秩序、关系与身份的道德[[Discourse\|话语]]（规约性话语）与界定知识选择、顺序、步调和评价的教学性话语 (Bernstein, 2000)，揭示前者如何嵌入并制约后者，使课程成为特定公民想象的载体。 |
 > | **课程设计连贯性模型**<br>[[Curriculum Design Coherence Model]] | 被 [[Johan Muller]] (2022) 称为从社会实在论第一性原理演绎的模型，依托 [[Lev Vygotsky]] (1986) 科学概念与自发概念区分、[[Gilbert Ryle]] (1946) 知识二分，要求在备课阶段预先对齐命题、学科概念、内容与应用实践，防止课程滑向过度抽象、内容拥挤或工具主义 (McPhail, 2020b, 2023; Rata, 2021)。 |
 
 > [!warrant]- 理论如何支撑论证
@@ -114,8 +121,8 @@ citation_aliases:
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **翻译装置构建**<br>[[Qualitative Content Analysis]] | 参照 Bratland and El Ghami (2022) 研究挪威课程改革开发的分析量规与 Pountney and McPhail (2017) 的翻译装置方法，依据 [[Curriculum Design Coherence Model\|CDCM]] 核心原则构建四维编码框架，区分命题、学科概念、内容与技能/学科实践。 |
-> | **宏观话语与结构分析**<br>[[Qualitative Content Analysis]] | 对 *Te Mātaiaho* 总纲 (Ministry of Education, March 2023d) 的目标声明、学习进阶理念与 UKD 框架开展话语分析，识别驱动官方再情境化的意识形态原则及其内在张力。 |
-> | **十年级末纵向与跨学科比照**<br>[[Qualitative Content Analysis]] | 选取中学第二年结束节点（9–10 年级）的进度成果，横向比较社会科学、英语、数学与统计及新西兰历史四门学科的概念显性度与内容特异性，并与 2007 年版《新西兰课程》第 5 级成就目标进行纵向对照。 |
+> | **宏观话语与结构分析**<br>[[Qualitative Content Analysis]] | 对 *Te Mātaiaho* 总纲 (Ministry of Education, March 2023d) 的目标声明、[[Learning Progression\|学习进阶]]理念与 UKD 框架开展[[Discourse Analysis\|话语分析]]，识别驱动官方再情境化的意识形态原则及其内在张力。 |
+> | **十年级末纵向与跨学科比照**<br>[[Qualitative Content Analysis]] | 选取中学第二年结束节点（9–10 年级）的进度成果，横向比较社会科学、英语、数学与统计及新西兰历史四门学科的概念显性度与内容特异性，并与 2007 年版《[[The New Zealand Curriculum\|新西兰课程]]》第 5 级成就目标进行纵向对照。 |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
@@ -149,9 +156,9 @@ citation_aliases:
 ---
 
 > [!claim|step] 论证步骤一　学科知识被技能化改革边缘化，学校必须以学科概念为核心
-> 过去三十年国际与新西兰课程改革受建构主义与新自由主义双重驱动，持续滑向技能本位与折衷主义；社会实在论通过区分学什么与怎么学，为重建以学科概念为核心的课程提供了依据。
+> 过去三十年国际与新西兰课程改革受[[Constructivist Paradigm|建构主义]]与[[Neoliberalism|新自由主义]]双重驱动，持续滑向技能本位与折衷主义；社会实在论通过区分学什么与怎么学，为重建以学科概念为核心的课程提供了依据。
 
-> [!sub-claim] 1. 21 世纪学习潮流把知识简化为死记硬背的事实
+> [!sub-claim] 1. 21 世纪学习潮流把知识简化为[[Rote Learning|死记硬背]]的事实
 
 > [!feature] 知识边缘化的三大话语机制
 > - **建构主义与新自由主义合流** 两种话语表面存在分歧，却在 21 世纪学习叙事中共存 (Couch, 2018; Robertson, 2016)，将教育框定为服务[[Knowledge-Based Economy|知识经济]]的功能主义投资，使政府偏好可即时观测的通用技能与结果指标 (Lourie, 2020; Priestley & Sinnema, 2014)。
@@ -167,7 +174,7 @@ citation_aliases:
 ---
 
 > [!claim|step] 论证步骤二　新课程用道德与文化愿景取代了知识规划
-> 新西兰教育部在 ORF 中以毛利知识体系与伦理愿景贯通全纲，延续了拼贴折衷路径，使道德与身份指令压倒了对知识结构及学习机制的清晰界定。
+> 新西兰教育部在 ORF 中以[[Mātauranga Māori|毛利知识体系]]与伦理愿景贯通全纲，延续了拼贴折衷路径，使道德与身份指令压倒了对知识结构及学习机制的清晰界定。
 
 > [!sub-claim] 1. 双文化、地方化与伦理原则主导了新课程的价值取向
 
@@ -181,91 +188,102 @@ citation_aliases:
 
 > [!sub-claim] 2. 地方自主与文化愿景和全国统一的知识要求存在冲突
 
-> [!tension] 规约性愿景与教学性要求之间的结构冲突
-> - **地方自主与共同知识保障** 课程宣称旨在确立「不能留给偶然的学习」(Ministry of Education, March 2023d, p. 5) 并通过进度成果明确学习期待，同时又要求学校依据当地社区与 *tangata whenua* 偏好裁剪课程内容。若地方优先事项主导课堂，将削弱跨校知识一致性、公平性以及带学生超越直接经验的高期望原则 (Ministry of Education, March 2023d, p. 15)。
-> - **双文化愿景与认识论进阶** *Te Mātaiaho* 把[[Mātauranga Māori|毛利知识体系]]置于核心，同时宣称转向关注学习进阶 (Ministry of Education, March 2023d, p. 18)，但两者建立在截然不同的[[Ontology|本体论]]与认识论基础之上 (Hikuroa, 2017; Stewart, 2022)。总纲虽声称受一系列课程理论洞见启发 (Ministry of Education, March 2023d, p. 12)，却未给出具体教育[[Document|文献]]引证，也完全未吸纳认知科学 (Sweller, 2021) 或认识论 (Winch, 2017) 关于学习发生机制的研究。
->
-> **关键分歧** 教育部在 *Te Mātaiaho* 中通过拼贴（bricolage）把存在本体论与认识论冲突的多元理念并置在同一文本中，既未阐明潜在矛盾，也未向一线教师提供调和规约性愿景与学科知识进阶的理论桥梁。
+> [!tension-table] 规约性愿景与教学性要求之间的结构张力
+> | 冲突维度 | Te Mātaiaho 规约性取向 | 学科知识与教学性要求 |
+> |---|---|---|
+> | **知识保障范围** | **地方化与社区共建** 由学校依据当地社区与 *tangata whenua* 偏好裁剪教学内容，避免国家过度规定 (Ministry of Education, March 2023d, pp. 5–6, 38)。 | **共同知识与高期望** 需确立「不能留给偶然的学习」并通过进度成果明确期待，保障跨校知识一致性、公平性并带学生超越直接经验 (Ministry of Education, March 2023d, pp. 5, 15, 18)。 |
+> | **进阶与学习机制** | **双文化愿景主导** 把[[Mātauranga Māori\|毛利知识体系]]置于核心，总纲声称受课程理论洞见启发却未给出具体教育[[Document\|文献]]引证 (Ministry of Education, March 2023d, p. 12)。 | **认识论与认知科学基础** 学习进阶建立在学科概念结构、认识论 (Winch, 2017) 与认知科学 (Sweller, 2021) 基础上，与毛利知识体系存在[[Ontology\|本体论]]和认识论差异 (Hikuroa, 2017; Stewart, 2022)。 |
+
+> [!implication] 拼贴折衷的实践后果
+> 教育部在 *Te Mātaiaho* 中通过拼贴（bricolage）把存在本体论与认识论冲突的多元理念并置在同一文本中，既未阐明潜在矛盾，也未向一线教师提供调和规约性愿景与学科知识进阶的理论桥梁。
 
 ---
 
-> [!claim|step] 论证步骤三　「理解—知道—做」框架在各学科中概念不清、边界混乱
-> 相较于 2007 年课程，*Te Mātaiaho* 虽增加了命题式陈述，但不同学科小组对 UKD 三要素的理解与编写标准差异显著，在「理解」「知道」「做」内部均出现了认识论类别错误与结构脱节。
+> [!claim|step] 论证步骤三　理解—知道—做框架在各学科中概念不清、边界混乱
+> 相较于 2007 年课程，*Te Mātaiaho* 虽增加了命题式陈述，但不同学科小组对 UKD 三要素的理解与编写标准差异显著，在理解、知道、做内部均出现了认识论类别错误与结构脱节。
 
-> [!figure]- 图 1：理解—知道—做模型（Understand, Know, and Do Model）
+> [!figure]- 图 1：理解—知道—做模型
 > ![](https://img.mylikemie.icu/sources/McPhail_2023_JCS/figures/McPhail_2023_JCS_Fig1_Understand_Know_Do_Model.jpg)
-> 模型出自 *Te Mātaiaho* (Ministry of Education, March 2023d)，展示「理解（大概念）」「知道（背景与概念）」与「做（学科实践）」在五个学习阶段 (Years 0–3、4–6、7–8、9–10、11–13) 中的编织结构。
+> 模型出自 *Te Mātaiaho* (Ministry of Education, March 2023d)，展示理解（[[Big Ideas|大概念]]）、知道（背景与概念）与做（学科实践）在五个学习阶段（0–3 年级、4–6 年级、7–8 年级、9–10 年级、11–13 年级）中的编织结构。
 
-> [!sub-claim] 1. 相比 2007 年旧课程，新课程仍把「教什么」留给学校自己决定
+> [!sub-claim] 1. 相比 2007 年旧课程，新课程仍把教什么留给学校自己决定
 
-> [!contrast-table]- 表 2：新西兰 2007 年课程与 Te Mātaiaho 2023 年社会科学课程比较（9–10 年级「经济活动」）
-> | 2007 年课程成就目标（Achievement Objectives） | Te Mātaiaho 2023 年 5 月社会科学「知道」（Know） |
+> [!contrast-table]- 表 2：新西兰 2007 年课程与 Te Mātaiaho 2023 年社会科学课程比较（9–10 年级经济活动）
+> | 2007 年课程成就目标 | Te Mātaiaho 2023 年 5 月社会科学知道栏 |
 > |---|---|
-> | 理解人们如何通过商业、企业和创新追求经济增长。 | 个人、社区与社会通过创新和创业创造新机遇；这些机遇既能改善也可能损害民众生活，促使人们重新审视「需求」与「欲望」，并影响可持续发展。 |
+> | 理解人们如何通过商业、企业和创新追求经济增长。 | 个人、社区与社会通过创新和创业创造新机遇；这些机遇既能改善也可能损害民众生活，促使人们重新审视需求与欲望，并影响可持续发展。 |
 > | 理解人们对资源的管理如何影响环境与社会可持续性。 | 稀缺资源、商品、服务与财富的获取和分配失衡，带来了个人、社会与全球层面的难题，进而引发个人与集体的应对行动。 |
 
-> [!contrast-table]- 表 3：新西兰 2007 年课程与 Te Mātaiaho 2023 年英语课程比较（10 年级「文本目的与受众」）
-> | 2007 年课程第 5 级成就目标「目的与受众」 | Te Mātaiaho 2023 年 5 月英语「知道」——「文本目的与受众」 |
+> [!contrast-table]- 表 3：新西兰 2007 年课程与 Te Mātaiaho 2023 年英语课程比较（10 年级文本目的与受众）
+> | 2007 年课程第 5 级成就目标 | Te Mātaiaho 2023 年 5 月英语知道栏 |
 > |---|---|
 > | 学生将：理解文本如何针对不同目的与受众采用不同的表达方式。 | **我知道：** 所有文本撰稿人都带有自身立场或倾向，这可能强化也可能削弱其预期表达效果，而撰稿人与读者往往难以第一时间察觉。<br>读者因所处时代与地域不同而受不同因素影响，因此对同一文本的解读既会彼此相异，也可能与我的理解不同。 |
+
+> [!implication] 纵向对比的课程后果
+> *Te Mātaiaho* 将 2007 年的宽泛成就目标改写为命题句式，篇幅略有拉长，英语学科亦增加了多元解读与批判性审视偏见的说明；但社会科学命题仍高度概括，英语仍未指明文本类型或具体篇目。此类陈述属于重要的学习，却未必能保障「不能留给偶然的学习」，实质性的[[Recontextualization|再情境化]]工作仍由学校和教师承担 (Ormond, 2017)。
+
+> [!sub-claim] 2. 各学科对大概念的理解不一，部分命题缺少核心概念
+
+> [!quad-grid] 四门学科大概念与命题的概念清晰度
+> - **历史学科：清晰的概念锚定** 《新西兰历史》概览中的[[Big Ideas|大概念]]指出「新西兰历史的进程由权力的运用所塑造……既可能改善民众生活，也可能导致排斥、不公与冲突」(Ministry of Education, 2022, p. 2)，直接标明权力、不公、冲突三大核心概念，教师可据此对接 1840 年《怀唐伊条约》后英国王室殖民掠夺毛利土地等具体史实。
+> - **数学与统计：价值辩护与内容脱节** 数学与统计具有持续演变的历史这一大概念虽提及数量、数值表征、测量、维度、模式等词，却将其用作论证全球[[Multiculturalism|多元文化]]（含太平洋地区[[Multiculturalism|多元文化]]与[[Artefact|器物]]）对数学贡献的文化背景说明 (Ministry of Education, May 2023b, p. 5)；对应的知道板块虽提及多元文化途径，却并未包含数学发展史内容，导致大概念与教学内容脱节。
+> - **英语学科：混淆知识陈述与学科正当性辩护** 英语大概念既包含交流依赖于共享的符码与惯例等知识命题，又混入故事是快乐与营养的源泉、拓宽和深化对故事的智识与审美欣赏本身就是有价值的结果等学科[[Axiology|价值论]]证 (Ministry of Education, May 2023a, p. 4)——此类阐述更应归入前置的英语学科目的声明。
+> - **社会科学 9–10 年级：概念隐晦与概念缺失并存** 命题殖民化与定居点是新西兰过去 200 年历史的核心 (Ministry of Education, May 2023c, p. 20) 隐含殖民化与定居点，但未点明两者的因果推论关系，可能导致不同学校教学重心失衡；作为 *tangata whenua* 的毛利人被排斥在这些文化理想之外，他们经历了殖民化和同化同时嵌入三个关键概念而未界定权重；而二战以来新西兰与太平洋国家的关系反映了其自身利益 (Ministry of Education, May 2023c, p. 21) 则只给出时空语境，完全缺失独立、双边关系等学科概念，也未指明具体国家与利益内涵，无法启动 Rata (2021) 所说的课程设计连贯性。
+
+> [!sub-claim] 3. 数学混淆了知道与会做，各学科内容详略差异极大
+
+> [!critique] 数学与英语的知行边界缺陷
+> 1. **数学「我知道」与「我知道如何」的类别错误** 数学与统计知道板块独设「I know」与「I know how to」两栏 (Ministry of Education, May 2023b, p. 24)：前者恰当使用命题（如将分数乘以 1 的等价形式可得等价分数），后者则列出使用最高公因数简化分数等应用操作。知道板块本应提供阐释大概念的丰富语境，却混入了应用技能，构成认识论上的类别错误；同时对应的做板块仅写我能提出调查问题、我能使用表征支持论证 (Ministry of Education, May 2023b, p. 27)，表述过于笼统。
+> 2. **英语知道与做的显性连接缺失** 英语命题文本撰稿人选择文本结构以创造意义 (Ministry of Education, May 2023a, p. 14) 与做陈述有意识地从一系列策略中选择……以从文本中建构意义 (Ministry of Education, May 2023a, p. 15) 彼此割裂，教师必须自行完成知其然与知其所用的衔接 (Winch, 2017; McPhail, 2020b)。
+
+> [!spectrum] 四门学科的内容特异性梯度
+> **← 高度具体（贴近母学科）**　·　**高度宽泛（留待学校自定） →**
 >
-> *Te Mātaiaho* 将 2007 年的宽泛成就目标改写为命题句式，篇幅略有拉长，英语学科亦增加了多元解读与批判性审视偏见的说明；但社会科学命题仍高度概括，英语仍未指明文本类型或具体篇目。此类陈述属于「重要的学习」，却未必能保障「不能留给偶然的学习」，实质性的[[Recontextualization|再情境化]]工作仍由学校和教师承担 (Ormond, 2017)。
-
-> [!sub-claim] 2. 各学科对「大概念」的理解不一，部分命题缺少核心概念
-
-> [!case] 跨学科「大概念」与「命题」实证案例
-> - **历史学科：清晰的概念锚定** 《新西兰历史》「概览」中的[[Big Ideas|大概念]]明确指出「新西兰历史的进程由权力的运用所塑造……既可能改善民众生活，也可能导致排斥、不公与冲突」(Ministry of Education, 2022, p. 2)，直接标明「权力」「不公」「冲突」三大核心概念，教师可据此对接 1840 年《怀唐伊条约》后英国王室殖民掠夺毛利土地等具体史实。
-> - **数学与统计：价值辩护与内容脱节** 「数学与统计具有持续演变的历史」这一大概念虽提及「数量」「数值表征」「测量」「维度」「模式」等词，却将其用作论证全球多元文化（含太平洋地区[[Multiculturalism|多元文化]]与[[Artefact|器物]]）对数学贡献的文化背景说明 (Ministry of Education, May 2023b, p. 5)；对应的「知道」板块虽提及多元文化途径，却并未包含数学发展史内容，导致大概念与教学内容脱节。
-> - **英语学科：混淆知识陈述与学科正当性辩护** 英语大概念既包含「交流依赖于共享的符码与惯例」等知识命题，又混入「故事是快乐与营养的源泉……拓宽和深化对故事的智识与审美欣赏本身就是有价值的结果」等学科价值论证 (Ministry of Education, May 2023a, p. 4)——此类阐述更应归入前置的「英语学科目的声明」。
-> - **社会科学 9–10 年级：概念隐晦与概念缺失并存** 命题「殖民化与定居点是新西兰过去 200 年历史的核心」(Ministry of Education, May 2023c, p. 20) 隐含「殖民化」与「定居点」，但未点明两者的因果推论关系，可能导致不同学校教学重心失衡；「作为 *tangata whenua* 的毛利人被排斥在这些文化理想之外，他们经历了殖民化和同化」 同时嵌入三个关键概念而未界定权重；而「二战以来新西兰与太平洋国家的关系反映了其自身利益……」(Ministry of Education, May 2023c, p. 21) 则只给出时空语境，完全缺失「独立」「双边关系」等学科概念，也未指明具体国家与利益内涵，无法启动 Rata (2021) 所说的课程设计连贯性。
-
-> [!sub-claim] 3. 数学混淆了「知道」与「会做」，各学科内容详略差异极大
-
-> [!case] 知识边界混淆与内容特异性分化案例
-> - **数学「我知道」与「我知道如何」的类别错误** 数学与统计「知道」板块独设「I know」与「I know how to」两栏 (Ministry of Education, May 2023b, p. 24)：前者恰当使用命题（如「将分数乘以 1 的等价形式可得等价分数」），后者则列出「使用最高公因数简化分数」等应用操作。「知道」板块本应提供阐释大概念的丰富语境，却混入了应用技能，构成认识论上的类别错误；同时对应的「Do」板块仅写「我能提出调查问题」「我能使用表征支持论证」(Ministry of Education, May 2023b, p. 27)，表述过于笼统。
-> - **英语「知道」与「做」的显性连接缺失** 英语命题「文本撰稿人选择文本结构以创造意义」(Ministry of Education, May 2023a, p. 14) 与「Do」陈述「有意识地从一系列策略中选择……以从文本中建构意义」(Ministry of Education, May 2023a, p. 15) 彼此割裂，教师必须自行完成「知其然」与「知其所用」的衔接 (Winch, 2017; McPhail, 2020b)。
-> - **四门学科的内容特异性梯度** 《新西兰历史》特异性最高，不仅在「知道」中列举残疾人行动小组 (Disability Action Group)、波利尼西亚黑豹党 (Polynesian Panthers)、人头税道歉与黎明突袭道歉 (Ministry of Education, May 2023c, p. 20) 以及「怀唐伊审理庭调查程序及王室和解」(Ministry of Education, 2022, p. 25)，还配套「关键问题」与「学习体验」，使其知识更贴近毛利与学术生产场域 (Ormond, 2019)；数学次之；社会科学对「气候变化不公平影响」或「王室确立殖民国家与毛利人重商关系、主张自主权 (*tino rangatiratanga*)」未限定时间跨度与个案广度 (Ministry of Education, May 2023c, p. 21)；英语则最宽泛。
+> - **新西兰历史** 特异性最高：在知道栏列举残疾人行动小组 (Disability Action Group)、波利尼西亚黑豹党 (Polynesian Panthers)、人头税道歉与黎明突袭道歉 (Ministry of Education, May 2023c, p. 20) 及怀唐伊审理庭调查程序与王室和解 (Ministry of Education, 2022, p. 25)，并配套关键问题与学习体验，知识贴近毛利与学术生产[[Champ|场域]] (Ormond, 2019)。
+> - **数学与统计** 特异性次之，各年级知识点较明确，但存在知识形式混杂。
+> - **社会科学** 对气候变化不公平影响或王室确立殖民国家与毛利人重商关系、主张自主权 (*tino rangatiratanga*) 未限定时间跨度与个案广度 (Ministry of Education, May 2023c, p. 21)。
+> - **英语** 内容框定最宽泛，未指明具体文本类型或篇目。
 
 ---
 
-> [!claim|step] 论证步骤四　「知道—做—理解」才符合教学设计与学生学习的规律
-> 将「理解」置于架构顶端并宣称三要素「非分离、非顺序」，混淆了作为课程起点的「大概念」与作为学习结果的「深层理解」，暴露出顶层设计缺乏统一认识论意义系统的缺陷。
+> [!claim|step] 论证步骤四　知道—做—理解才符合教学设计与学生学习的规律
+> 将理解置于架构顶端并宣称三要素「非分离、非顺序」，混淆了作为课程起点的大概念与作为学习结果的深层理解，暴露出顶层设计缺乏统一认识论意义系统的缺陷。
 
-> [!sub-claim] 1. 把「理解」放在第一步会架空具体知识，课程还忽略了认知科学证据
+> [!sub-claim] 1. 把理解放在第一步会架空具体知识，课程还忽略了认知科学证据
 
 > [!tension] UKD 编织模型 vs KDU 认识论序列
-> - **Te Mātaiaho 的 UKD 编织模型** 课程文件主张「理解、知道、做」三个元素「不是分开的，也不是按顺序的」，应在教学中相互编织 (Ministry of Education, March 2023d, p. 23)，并将「理解」界定为各学习领域中心持久的「大概念」，同时声称该多层次结构「清晰且易于使用」(Ministry of Education, March 2023d, p. 5)。
-> - **社会实在论的 KDU 替代框架** 基于 [[Gilbert Ryle]] (1946)、Winch (2013, 2017)、Rata (2016) 与 Vernon (2020) 的[[Epistemic Ascent|认识论上升]]理论，无论在课程设计还是学生学习中，逻辑顺序都应是「知道 (Know) → 做 (Do) → 理解 (Understand)」。教师须先明确「知其然」（概念与内容），再设计活动让学生在实践中运用该知识（「知其所用」），当学生能将概念应用于新情境并阐明知识间联系（即「明智地知其所用」与「知其所以然」）时，真正的「理解」才得以验证 (McPhail, 2020b, 2023)。
+> - **Te Mātaiaho 的 UKD 编织模型** 课程文件主张理解、知道、做三个元素「不是分开的，也不是按顺序的」，应在教学中相互编织 (Ministry of Education, March 2023d, p. 23)，并将理解界定为各学习领域中心持久的大概念，同时声称该多层次结构「清晰且易于使用」(Ministry of Education, March 2023d, p. 5)。
+> - **社会实在论的 KDU 替代框架** 基于 [[Gilbert Ryle]] (1946)、Winch (2013, 2017)、Rata (2016) 与 Vernon (2020) 的[[Epistemic Ascent|认识论上升]]理论，无论在课程设计还是学生学习中，逻辑顺序都应是知道 → 做 → 理解。教师须先明确知其然（概念与内容），再设计活动让学生在实践中运用该知识（知其所用），当学生能将概念应用于新情境并阐明知识间联系（即明智地知其所用与知其所以然）时，真正的理解才得以验证 (McPhail, 2020b, 2023)。
 >
-> **关键分歧** *Te Mātaiaho* 把「理解」用作宽泛的元层大概念标签，未将其锚定在学科认识论结构上（虽增加了概念信号，Zohar & Hipkins, 2018），同时几乎完全忽视认知心理学与演化发展心理学关于人类认知发展的实证发现 (Geary, 2012; Geary & Berch, 2016; Sweller, 2021)，也未体现 [[Michael Young]] (2020) 所倡导的让学生作为初级成员进入学科「[[Community of Inquiry|探究社区]]」的培养路径。
+> **关键分歧** *Te Mātaiaho* 把理解用作宽泛的元层大概念标签，未将其锚定在学科认识论结构上（虽增加了概念信号，Zohar & Hipkins, 2018），同时几乎完全忽视认知心理学与演化发展心理学关于人类认知发展的实证发现 (Geary, 2012; Geary & Berch, 2016; Sweller, 2021)，也未体现 [[Michael Young]] (2020) 所倡导的让学生作为初级成员进入学科[[Community of Inquiry|探究社区]]的培养路径。
 
 ---
 
 > [!finding-cards] 核心发现
-> 1. **规约性话语优先于教学性话语** *Te Mātaiaho* 本质上是一份阐述双文化义务、地方参与和公民美德的道德政治文件，并未实现向学科知识的真正转向；尽管「进取与创业」等显性新自由主义表述有所减少，但结果导向与工具主义机制仍在教育结构中延续，并转向全球化与可持续性议题 (Harris & Ormond, 2019; Lee et al., 2004; Lourie, 2018, 2020; McPhail & McNeill, 2021)。
-> 2. **三种再情境化原则存在内在张力** 双文化主义、地方化与道德原则以「拼贴折衷」方式并存，地方课程自主权与[[Mātauranga Māori|毛利知识体系]]的本体论取向，和全国一致的学科[[Epistemic Ascent|认识论上升]]目标之间缺乏协调机制。
-> 3. **跨学科概念显性与特异性失衡** 《新西兰历史》概念明确、案例具体，而社会科学、数学与英语在「大概念」界定、命题概念含量与内容特异性上参差不齐，数学更将应用技能混入「知道」栏目。
-> 4. **UKD 序列存在认识论倒置** 课程宣称易于使用，实则结构繁复且把「理解」当作前置起点；从[[Curriculum Design Coherence Model|CDCM]] 视角看，「知道→做→理解」(KDU) 才符合知识转化与[[Surface and Deep Learning|深层学习]]的内在逻辑，也才能避免[[Johan Muller]] and Hoadley (2019) 所指出的因「教什么」模糊而导致学业落后的顽疾。
+> 1. **规约性话语优先于教学性话语** *Te Mātaiaho* 本质上是一份阐述双文化义务、地方参与和公民美德的道德政治文件，并未实现向学科知识的真正转向；尽管进取与创业等显性新自由主义表述有所减少，但结果导向与工具主义机制仍在教育结构中延续，并转向全球化与可持续性议题 (Harris & Ormond, 2019; Lee et al., 2004; Lourie, 2018, 2020; McPhail & McNeill, 2021)。
+> 2. **三种再情境化原则存在内在张力** 双文化主义、地方化与道德原则以拼贴折衷方式并存，地方课程自主权与[[Mātauranga Māori|毛利知识体系]]的本体论取向，和全国一致的学科[[Epistemic Ascent|认识论上升]]目标之间缺乏协调机制。
+> 3. **跨学科概念显性与特异性失衡** 《新西兰历史》概念明确、案例具体，而社会科学、数学与英语在大概念界定、命题概念含量与内容特异性上参差不齐，数学更将应用技能混入知道栏目。
+> 4. **UKD 序列存在认识论倒置** 课程宣称易于使用，实则结构繁复且把理解当作前置起点；从 CDCM 视角看，KDU 序列才符合知识转化与[[Surface and Deep Learning|深层学习]]的内在逻辑，也才能避免[[Johan Muller]] and Hoadley (2019) 所指出的因教什么模糊而导致学业落后的顽疾。
 
 ---
 
 > [!citation-card] 社会实在论对学科知识与教育公平的界定
 > 所谓学科知识，是指源自历史、生物、艺术等母学科、经过教育加工转化后用于学校教学的知识。社会实在论承认知识是在社会中建构并不断演变的，但同时强调：让所有学生都有机会掌握学科核心概念及其思考方式，是促进认知发展与教育公平的基石。
 >
-> *By disciplinary knowledge, we mean knowledge that is derived from the disciplines, such as History, Biology, Art etc., that is recontextualized for educational purposes (Bernstein, 2000). Social realism emphasizes the importance of providing access for all students to the conceptual ways of knowing subjects, while recognizing that knowledge is socially constructed and subject to change.*
+> *By disciplinary knowledge, we mean knowledge that is derived from the disciplines, such as History, Biology, Art etc., that is recontextualized for educational purposes (Bernstein, 2000). Social realism emphasizes the importance of providing access for all students to the conceptual [[Ways of Knowing|ways of knowing]] subjects, while recognizing that knowledge is socially constructed and subject to change.*
 
 > [!citation-card] 意识形态与规约性话语的不可回避性
 > 嵌入课程改革文件中的道德与政治规范，是任何课程建构都绕不开的意识形态机制。课程设计无法脱离意识形态的运作，分析工作的意义在于把这些隐含的价值预设摆到台面上，供公众讨论与检视。
 >
-> *The constructs of the regulative discourse embedded in the curriculum refresh documents, rather than being the neutral carrier of certain expectations, are themselves implicated as part of the unavoidable ideological mechanism inherent in the construction of any curriculum (Bernstein, 2000). We argue that there is no easy escape from the play of ideology.*
+> *The [[Construct|constructs]] of the regulative discourse embedded in the curriculum refresh documents, rather than being the neutral carrier of certain expectations, are themselves implicated as part of the unavoidable ideological mechanism inherent in the construction of any curriculum (Bernstein, 2000). We argue that there is no easy escape from the play of ideology.*
 
-> [!citation-card] 课程中核心知识问题的次要化
-> 作为一个国家，究竟期望学生在学校里知道什么、学会做什么、最终理解什么——这一最根本的问题在新课程中依然被摆在次要位置。对「教什么」缺乏清晰交代，正是教育体系长期难以解决学业落后问题的症结之一。
+> [!citation-card] 课程中核心[[Knowledge Questions|知识问题]]的次要化
+> 作为一个国家，究竟期望学生在学校里知道什么、学会做什么、最终理解什么——这一最根本的问题在新课程中依然被摆在次要位置。对教什么缺乏清晰交代，正是教育体系长期难以解决学业落后问题的症结之一。
 >
 > *The primary question of exactly what we, as a nation, expect our students to know, do, and understand at school still appears to be a secondary or subsidiary concern in the curriculum. ... We suggest that this lack of clarity about what should be taught at school is part of the obstinate problem of underachievement in education systems.*
 
 > [!citation-card] KDU 认识论序列
-> 在备课与课程设计阶段，教师必须先明确学生要「知道」哪些知识，再安排学生通过实践去运用这些知识（「做」）；只有当「知其然」与「知其所用」结合起来，学生才算真正达到了「理解」。
+> 在备课与课程设计阶段，教师必须先明确学生要知道哪些知识，再安排学生通过实践去运用这些知识（做）；只有当知其然与知其所用结合起来，学生才算真正达到了理解。
 >
 > *In the design phase, teachers first need to be clear on what is to be known (‘Know’) before that knowledge is put to work in some way with students (‘Do’) and then learning is demonstrated when ‘knowledge-that’ (‘Know’) and ‘know-how-to’ (‘Do’) come together to demonstrate what has been understood (‘Understand’).*
 

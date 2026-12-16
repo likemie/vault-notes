@@ -446,7 +446,7 @@ Total entries: **6011**
 > - [[Phonological Awareness]] — Visible Learning MetaX 因素语音意识的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Physical Development Approaches]] — EEF 教与学工具包策略身体发展教学的条目；目前只收录 EEF 证据汇总数据，概念界定待补充。
 > - [[Play Programs]] — Visible Learning MetaX 因素游戏项目的条目，归属课程 › 其他课程项目；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Powerful Knowledge]] — Young & Muller 提出的概念，指来自学科的、独立于知者的、具有独特禀赋的知识，能够使学生超越直接经验进行概括和理解
+> - [[Powerful Knowledge]] — 迈克尔·杨与约翰·穆勒提出的社会实在论课程概念，指源自学科、经由再情境化进入学校课程并能使学生超越直接经验进行概括的概念性知识体系。
 > - [[Print Versus Digital Reading]] — Visible Learning MetaX 因素纸质与数字阅读的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Reading Programs]] — 围绕基础阅读流利度、阅读理解策略、跨学科读写整合及特定困难群体补救而设计的系统化课程干预项目的统称；在《可见的学习》课程领域呈现稳健正向加速效应（德语版附录“重复阅读” d = 0.67，MetaX 七类阅读项目汇总 d = 0.38–0.80）。
 > - [[Reading Strategies]] — 读者在阅读过程中为促进文本理解、监控加工进程及克服理解障碍而自主调用的认知与元认知操作总和。以显性建模、元认知监控与真实语境应用为核心支架。

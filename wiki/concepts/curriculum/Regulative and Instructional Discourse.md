@@ -39,42 +39,76 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-06
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 ---
 
-> [!info] 定义
-> 规约性[[Discourse|话语]]和教学性话语是 [[Basil Bernstein\|伯恩斯坦]] (2000) 识别的课程构建的两个机制或原则。规约性话语是道德话语，创造秩序、关系和身份。教学性话语包含所选知识，通过选择、顺序、节奏和评估来组织。教学性话语嵌入更强的规约性话语之中（Bernstein, 2000, p.32, 引自 [[Argument_McPhail_2023_JCS\|McPhail et al., 2023]]）。
+> [!def] Regulative and Instructional Discourse
+> **规约性话语与教学性话语（Regulative and Instructional Discourse）** 是 [[Basil Bernstein|巴兹尔·伯恩斯坦]]（Basil Bernstein, 2000）提出的课程构建双重机制。规约性[[Discourse|话语]]是创造社会秩序、人际关系与身份认同的道德话语；教学性话语则涵盖被选定的知识及其通过选择、顺序、步调与评价进行的组织。在课程建构中，教学性话语始终嵌入更强的规约性话语之中（Bernstein, 2000, p. 32，引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
-> [!quote|notitle]
-> "An instructional discourse comprises the selected knowledge, its organization through selection, sequence, pacing, and evaluation. The instructional discourse is embedded in a stronger regulative discourse, 'the moral discourse which creates order, relations and identity'."（Bernstein, 2000, p.32, 引自 [[Argument_McPhail_2023_JCS\|McPhail et al., 2023]]）
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 揭示课程既包含知识组织的技术规则（教学性话语），也承载价值秩序、道德义务与公民身份想象（规约性话语），且前者受制于后者。
+> - **用途** 帮助课程研究者穿透中立的知识清单表象，识别官方课程改革中主导性的政治、文化与伦理预设。
+> - **边界** 侧重课程文本与话语层面的意识形态嵌入关系，不直接提供微观课堂任务设计或概念排序的操作规程。
+
+> [!citation-card|notitle] 教学性话语在规约性话语中的嵌入关系
+> 教学性话语包含所选知识及其通过选择、顺序、步调与评价实现的组织；教学性话语嵌入在更强的规约性话语之中，即创造秩序、关系与身份的道德话语。（Bernstein, 2000, p. 32，引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）
 >
-> 教学性话语包含所选知识，通过选择、顺序、节奏和评估来组织。教学性话语嵌入更强的规约性话语之中，即创造秩序、关系和身份的道德话语。
+> *An instructional discourse comprises the selected knowledge, its organization through selection, sequence, pacing, and evaluation. The instructional discourse is embedded in a stronger regulative discourse, 'the moral discourse which creates order, relations and identity'.*
+
+> [!boundary]- 概念边界
+> - 不等于 [[Recontextualization|再情境化]] — 再情境化描述知识从大学等生产场域向课程与学校转化的总体过程；规约性话语与教学性话语则是这一转化过程内部运作的两种具体话语机制。
+> - 不等于 [[Curriculum Design Coherence Model|课程设计连贯性模型]] — 该模型关注课程设计中命题、概念、内容与实践的认识论对齐；规约性话语与教学性话语则剖析课程构建背后的道德秩序与意识形态主导权。
 
 ---
 
-> [!example] 概念辨析
-> - vs [[Recontextualization\|再脉络化]] — 再脉络化描述知识从生产场所到课程的转化过程。规约性[[Discourse|话语]]和教学性话语是再脉络化过程中使用的两个机制，规约性话语决定什么被重视，教学性话语决定什么被教授。
-> - vs [[Curriculum Design Coherence Model\|课程设计连贯性模型]] — CDCM 关注课程设计中知识类型的区分和连接。规约性话语和教学性话语关注课程构建中的意识形态和道德维度。
+> [!contrast-table|notitle] 概念辨析
+> | 维度 | 规约性与教学性话语 | [[Recontextualization\|再情境化]] | [[Curriculum Design Coherence Model\|课程设计连贯性模型]] |
+> |---|---|---|---|
+> | **分析对象** | 课程内部的道德秩序与知识组织关系 | 知识跨场域移动与重定位过程 | 学科知识与教学活动的设计连贯性 |
+> | **核心机制** | 教学性话语嵌入更强的规约性话语 | 选择性挪用、重定位与重聚焦 | 区分并连接知其然与知其所用 |
+> | **主要关切** | 谁主导课程价值与公民想象 | 原始学术意义如何被改写 | 如何保障深度学习与认识论上升 |
 
 ---
 
-> [!abstract] 核心要素
-> - **规约性[[Discourse|话语]]的功能**。规约性话语在意识形态上运作，控制官方[[Recontextualization\|再脉络化]][[Champ\|场域]]的主导者的主导原则包含在课程的规约性话语中。它告诉我们什么应该被重视，并投射未来的想象（Bernstein, 2000, 引自 [[Argument_McPhail_2023_JCS\|McPhail et al., 2023]]）。
-> - **教学性话语的嵌入性**。教学性话语（教什么和怎么教）嵌入更强的规约性话语之中。这意味着任何课程都不是中性的知识传递工具，而是承载着特定的道德和意识形态立场（Bernstein, 2000, 引自）。
-> - **再脉络化原则**。再脉络化原则再生产并再脉络化一个社会在特定时期的主导话语和意识形态（Bernstein, 2000, 引自）。
+> [!feature] 核心要素
+> - **规约性话语的意识形态功能** 规约性话语在意识形态层面运作，集中体现官方再情境化场域（Official Recontextualizing Field, ORF）主导者的核心原则，界定何种知识与价值应被珍视，并投射关于未来公民的社会想象。
+> - **教学性话语的从属与嵌入** 教什么与怎么教的安排（教学性话语）被包裹在规约性话语之中，因此任何课程都承载着特定的道德与政治立场。
+> - **主导话语的再生产机制** 通过将社会特定时期的主导话语与意识形态编码为课程规范，官方课程文件完成对秩序、关系与学习者身份的符号规训（Bernstein, 2000, p. 37，引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 
 ---
 
-> [!example] [[NZ Curriculum Refresh 2021-2026\|新西兰课程改革]]中的规约性[[Discourse|话语]]
-> [[Argument_McPhail_2023_JCS\|McPhail et al. (2023)]] 分析发现，[[NZ Curriculum Refresh 2021-2026\|Te Mātaiaho]] 的规约性话语主要通过三种[[Recontextualization\|再脉络化]]原则运作：
+> [!concept-proposition] 命题一｜教学性话语嵌入更强的规约性话语之中，使课程改革优先服务于道德与身份建构
+> **意识形态嵌入与知识次要化** 阐述官方再情境化场域如何通过文化认同、地方参与及伦理规范塑造课程框架，进而压缩学科知识的系统规划。
+
+> [!claim] Bernstein, B.
+> **规约性话语作为意识的符号调节器** 任何课程建构都包含教学性话语与规约性话语的双重机制，后者作为创造秩序、关系和身份的道德话语处于支配地位；在官方再情境化场域占据主导的群体借此充当意识的符号调节器，将特定政治或道德原则内嵌为课程的合法性基础（Bernstein, 2000, pp. 32, 37，引自 [[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+
+> [!claim] McPhail et al.
+> **新西兰课程改革中的规约性话语主导** 对[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]（*Te Mātaiaho*）的分析表明，该课程的规约性话语主要由三种再情境化原则驱动：其一为双文化主义，以[[Mātauranga Māori|毛利知识体系]]提供主题凝聚力，并延续 Siteine（2018）识别的身份指令，预设民族身份认可与[[Academic Achievement|学业成就]]之间存在[[Causality|因果关系]]；其二为地方化，将课程内容选择权下放给学校与当地社区；其三为道德原则，以义务论伦理保障归属权利，以美德伦理描绘本地与[[Global Citizenship|全球公民]]画像。三者之间存在潜在的[[Ontology|本体论]]与[[Epistemology|认识论]]张力，导致学科概念知识与[[Epistemic Ascent|认识论上升]]在规约性话语中缺席，使该文件更偏重道德与政治义务宣示，而未能实现向学科知识的实质转向。[[Argument_McPhail_2023_JCS|(McPhail et al., 2023)]]
+
+---
+
+> [!contrast-table] 所有命题归纳
+> | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
+> |---|---|---|---|
+> | **意识形态嵌入与知识次要化** | 规约性话语支配教学性话语并重塑课程目标 | 国家课程改革文本分析与官方话语批判 | Basil Bernstein; McPhail et al. |
+
+---
+
+> [!entry-map] 条目关联
 >
-> - **双文化主义**。[[Mātauranga Māori\|毛利知识体系]]贯穿整个课程改革，为其提供了统一的主题和隐喻凝聚力。课程文件声称要落实怀唐伊条约的承诺，给予毛利知识体系和毛利语言突出地位。Siteine (2018) 理论化了一个强烈的身份指令，认为[[Academic Achievement\|学业成就]]与民族身份认可之间存在[[Causality\|因果关系]]，这一指令在课程改革中进一步强化。
-> - **地方化**。强调「与当地社区共同设计和审查学校课程」，通过「与当地人民和社区的关系来学习」。让学校与社区之间的边界更具渗透性，作为规约性理想可以产生积极成果，但如果地方化原则影响了课程内容的大部分，凌驾于教学理想之上，就可能产生张力。
-> - **道德原则**。义务论伦理指导课程内容的选择（如所有学习者有权通过高质量学习体验获得归属和繁荣），美德伦理则描绘了理想学生的画像（如学习者成长为有所贡献的本地和[[Global Citizenship\|全球公民]]）。
->
-> 这三种原则之间存在潜在的[[Ontology\|本体论]]和[[Epistemology\|认识论]]张力。规约性话语优先于教学性话语，学科概念知识和[[Epistemic Ascent\|认识论上升]]在规约性话语中缺席。
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Discourse]] | 概念 | 规约性与教学性话语是课程社会学对教育话语的核心二分。 |
+> | [[Recontextualization]] | 概念 | 知识跨场域转化过程中，规约性话语主导再情境化方向。 |
+> | [[Epistemic Ascent]] | 概念 | 在规约性话语过度主导的课程改革中常被边缘化的知识进阶维度。 |
+> | [[Curriculum Design Coherence Model]] | 理论 | 与规约性话语分析互补，从认识论角度检验课程设计的知识连贯性。 |
+> | [[Basil Bernstein]] | 人物 | 在《教育、符号控制与认同》中系统提出该双重话语理论的学者。 |
+> | [[NZ Curriculum Refresh 2021-2026]] | 事实 | 呈现双文化主义、地方化与道德规约性话语主导特征的典型课程改革。 |
 
 ---
 
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 运用伯恩斯坦双重话语理论剖析新西兰 *Te Mātaiaho* 课程改革，揭示双文化、地方化与道德规约性话语对学科知识的压倒性主导。

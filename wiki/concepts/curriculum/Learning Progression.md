@@ -55,7 +55,7 @@ related_arguments:
 confidence: high
 status: completed
 created: '2026-09-16'
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -158,6 +158,9 @@ updated: 2026-12-07
 > [!case] 全美 [[Common Core State Standards|CCSS]] 数学标准研制中的 K–2 实证轨迹与 [[American Federation of Teachers|AFT]] 物理剪裁审读
 > 在研制全美[[Common Core State Standards|共同核心州立标准]]（CCSS）数学标准时，设计团队在 K–2 年级直接采纳了儿童认知发展心理学的成熟学习轨迹，确保了早期数感与运算法则进阶的实证科学性；而在高中阶段因缺乏实证数据，编写组依靠学科逻辑演绎生成假说性进阶，并交由全美教师联盟（AFT）教师团队将标准打印剪贴在墙面上进行整整两天的物理可行性审查，对衔接断层与脱节表述进行纠偏。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 14–15, 22–23)]]
 
+> [!case] 新西兰 *Te Mātaiaho* 课程改革中的进阶导向转向与制度张力
+> [[NZ Curriculum Refresh 2021-2026|新西兰国家课程改革（Te Mātaiaho）]]宣称从结果导向转向“进阶导向课程”，将学习划分为五个阶段并设置具体“进展结果”（progress outcomes），以期界定“不能留给偶然的学习”。课程文本分析表明，这一进阶设计同时面临双重张力：地方化选材自主权可能削弱全国统一进阶标尺的一致性；以学科概念结构和认知科学为基础的知识进阶，也与课程核心纳入的毛利知识体系（*mātauranga Māori*）存在本体论与认识论差异，而改革文本尚未向教师提供调和两者的理论桥梁（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+
 ---
 
 > [!entry-map] 条目关联
@@ -180,3 +183,4 @@ updated: 2026-12-07
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 考证 CCSS 标准研制中学习进阶在不同学段的实证基础分化与同行审查校准机制。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 援引田纳西增值追踪数据（TVAAS），论述前 20% 与后 20% 教师对学生学业进阶（提升 52 vs 14 个百分位点）的深远分流效应。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从[[History Didactics|历史教学论]]指出精确把握历史学习进阶须依托领域特异性历史学习心理学，并回应小学历史思维启蒙与[[Gymnasium|文理中学]]批判反思之间的学段差异（pp. 104, 111–112）。
+> - [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] — 剖析新西兰 *Te Mātaiaho* 课程改革“进阶导向”转向中地方化自主与全国进展结果、学科知识进阶与毛利知识体系之间的认识论张力。
