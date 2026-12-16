@@ -85,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -203,6 +203,7 @@ updated: 2026-12-15
 > - **[[Determinism|决定论]]倾向指控** 批评者认为惯习概念过度偏重社会结构的代际复制，有削弱行动者主观能动性与变革可能性的嫌疑；对此，后续学者通过揭示“替代性惯习”的形成机制予以拓展（[[Argument_Eacott_2011_JEAH|Eacott, 2011]]）。
 > - **经验[[Operationalization|操作化]]壁垒** 惯习作为内化于身体深处的实践图式，在实证层面难以通过传统[[Quantitative Research|定量研究]]指标直接测量，多依赖[[Ethnography|民族志]]、[[In-depth Interview|深度访谈]]与[[Constructivist Grounded Theory|建构主义扎根理论]]加以推断（[[Argument_Zheng_2023_ShanghaiSanlian|郑雅君，2023]]）。
 > - **解释泛化风险** 概念具有较强的综合解释力，若不加约束地将所有成功、失败或行为变异均归因于惯习的调节，容易削弱其作为具体因果解释机制的分析锐度。
+> - **社会教育学对惯习分析边界的批评** 结合埃里邦《回归兰斯》（Eribon, 2016）与 Liebau (2009) 的反思，[[Dietrich Benner|本纳（Dietrich Benner）]]指出社会教育领域关于人生经历与教育历程的交流不应局限于布迪厄的资本类型、惯习或实践学理论分析，而须通过教育性影响与教化性互动促使受教者摆脱社会、文化与经济条件的限制，重新规划生活。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
 
 > [!warning] 适用局限
 > 惯习适用于解释具有长期历史连续性与相对稳定制度环境中的行为再生产；当面对急剧瓦解的制度环境或前所未有的制度突变时，惯习对行动的预测效力会显著下降。
@@ -228,7 +229,8 @@ updated: 2026-12-15
 > - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 借助生存心态视角解构中国农村底层教育观念，揭示宏观机会结构如何转化为分层[[Educational Expectations|教育期望]]与[[Phronesis|实践理性]]防御。
 > - [[Argument_Eacott_2011_JEAH|Eacott (2011)]] — 追踪澳大利亚公立学校校长在教育价值守正与绩效考核问责之间的领导惯习分裂。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 探讨地方教育行动者如何在既有制度常识与实践惯性中[[Recontextualization|再情境化]]跨国政策[[Paradigm|范式]]。
-- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 将[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（GEMIS）内部[[Multiculturalism|多元文化]]交织的日常常规与行为准则界定为场域惯习，用以解释行动者关系、身份认同与地位分化（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, p. 49]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 将[[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（GEMIS）内部[[Multiculturalism|多元文化]]交织的日常常规与行为准则界定为场域惯习，用以解释行动者关系、身份认同与地位分化（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, p. 49]]）。
+> - [[Argument_Benner_2024_JECNUES|底特里希·本纳 (2024)]] — 结合埃里邦《回归兰斯》与 Liebau (2009) 指出社会教育的人生历程交流不应局限于布迪厄资本类型与惯习理论，须通过教育性互动促成自我规划。
 
 ---
 

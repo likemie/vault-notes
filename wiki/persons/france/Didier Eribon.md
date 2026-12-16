@@ -44,7 +44,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-09
-updated: 2026-11-17
+updated: 2026-12-17
 ---
 
 ---
@@ -94,6 +94,9 @@ updated: 2026-11-17
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zheng_2023_ShanghaiSanlian_Ch06|郑雅君 (2023)]] — 结合埃里蓬《回归故里》的阶级和解命题，探讨名校弱势学子跨越身份自厌、将底层经历重构为能动优势的成长路径（pp. 369–370）。
+
+> [!critique] 批评索引
+> - [[Argument_Benner_2024_JECNUES|底特里希·本纳 (2024)]] — 以《回归兰斯》（Eribon, 2016）为例指出，沉溺于布迪厄资本类型理论使主人公生前未能理解工人父亲，论证社会教育的人生历程交流须超越资本与惯习分析。
 
 ---
 

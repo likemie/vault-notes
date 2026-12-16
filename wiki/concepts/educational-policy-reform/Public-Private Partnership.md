@@ -12,7 +12,7 @@ aliases:
 summary: "公共部门（政府机构）与私营部门（营利性企业、非营利组织或高校）之间建立的长期、制度化协作与契约化治理机制。在公共教育治理中，表现为政府将校舍基建（PFI）、地方教育局运营、学校督导、师资培训与教学服务向私营部门与跨国教育集团外包，引发教育外生私有化与商业顾问对公共政策主权的渗透；在战略科技创新中，表现为政府、产业界与研究型大学联合资助前竞争共性技术与战略攻关的多边研发联合体。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 63
+related_count: 64
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -95,10 +95,11 @@ related_arguments:
   - "[[Argument_Hardy_2023_CE]]"
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Logar_2014_Minerva]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: high
 status: active
 created: 2026-06-04
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 ---
@@ -258,6 +259,7 @@ updated: 2026-12-16
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti, 2025]] — 结合芬兰教育出口政策剖析公私伙伴关系话语，揭示政策如何将公立生态表征为封闭垄断，借助公私混合法人构建国内准市场并侵蚀公立教育根基。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Hogan and Thompson（2021）与 Sellar（2019），剖析大学国际招生代理、商业排名分析机构、校外补习业与零售教辅体系如何在公立教育日常中结成公私合作问责网络（pp. 2, 6, 12）。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 区分公立学校内设国际轨道与改革枢纽型国际标准学校两类[[Transnational Accreditation|跨国认证]] PPP，剖析其政策动因与“加国家”边界（pp. 595–605）。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 记录新西兰 2011–2015 年三批共 11 所学校 25 年期基建 PPP、内阁强制评估规定及 2017 年工党上台后的停办转向。
 
 ---
 

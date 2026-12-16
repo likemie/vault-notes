@@ -3408,5 +3408,53 @@
       "sentence": "citation-card] 课程中核心知识问题的次要化",
       "target": "wiki/concepts/curriculum/Knowledge Questions.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md": [
+    {
+      "sentence": "国家党政府将教育预算拨款重新界定为部分补贴，为国家财政承诺与公立体系供给范围划定上限，在忽视供给短缺的同时把关键责任外化给企业、慈善信托与政策企业家（O'Neill, 2013a, 2017a, 2017b）。",
+      "target": "wiki/concepts/comparative-education/Externalization.md"
+    },
+    {
+      "sentence": "**长短期因素的交互作用** 长期文化与政治因素（早期私校整合传统、小经济体易垄断、毛利自治诉求及 1980 年代以来的市场管理主义）与短期危机及政策需求（地震、金融危机、师资短缺、国家标准）共同促成私营扩张。",
+      "target": "wiki/concepts/research-methodology/Interaction Effect.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md": [
+    {
+      "sentence": "界定未成年人面向未知世界与多元共同体所具有的不确定开放潜能，否定出生等级宿命论，支撑面向全体青少年的基础教育与社会支持。",
+      "target": "wiki/concepts/learning-science-cognitive-science/Social Support.md"
+    },
+    {
+      "sentence": "梳理卢梭、赫尔巴特、施莱尔马赫、杜威、亚当斯、莫伦豪尔（Mollenhauer, 1983）、雷耶尔与多林格（Dollinger, 2006a; 2006b）以及当代教育学者（Reichenbach, 2007; Thompson, 2009; Winkler, 2021）关于现代教育学、教化危机体验（Koller, 1999; 2019）与社会工作起源的文献（Thole, 2012; Birgmeier & Mührel, 2013）。",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "教授书面语言、科学启蒙、外语、历史、伦理、法律、宗教与体操音乐表演艺术等一般基础素养",
+      "target": "wiki/concepts/educational-policy-reform/Foundational Literacy and Numeracy.md"
+    },
+    {
+      "sentence": "新教育的革命性纲领拒绝发明一个新人的乌托邦幻想（Winkler, 2017），转而依托教师支持让受教者掌握文字、习得科学基础并学会一门手艺。",
+      "target": "wiki/concepts/instruction-pedagogy/Teacher Support for Students.md"
+    },
+    {
+      "sentence": "目前有关教育效果的研究对于通过管理、扩展经验和交往以及支持自主负责行动来帮助个人和社会参与美好生活的内容，至多只是粗略带过。",
+      "target": "wiki/concepts/educational-philosophy/Buen Vivir.md"
+    },
+    {
+      "sentence": "107–109），帮助他们获得参与社会变革与分享美好生活的能力。",
+      "target": "wiki/concepts/educational-philosophy/Buen Vivir.md"
+    },
+    {
+      "sentence": "汉斯-乌韦·奥托（Hans-Uwe Otto）和汉斯·蒂尔施（Hans Thiersch）主编的《社会工作手册》（Otto & Thiersch, 2011）修订版问世后，埃尔克·斯坦巴赫（Elke Steinbacher）在教学法专题文章中充分论证（Steinbacher, 2011/2018），社会工作教学法无须从学校教育教学法及其课程中推导，但必须在社会工作和青少年帮扶中以教学形式扩展经验与交往。",
+      "target": "wiki/persons/uk/Nicholas Hans.md"
+    },
+    {
+      "sentence": "汉斯-乌韦·奥托（Hans-Uwe Otto）和汉斯·蒂尔施（Hans Thiersch）主编的《社会工作手册》（Otto & Thiersch, 2011）修订版问世后，埃尔克·斯坦巴赫（Elke Steinbacher）在教学法专题文章中充分论证（Steinbacher, 2011/2018），社会工作教学法无须从学校教育教学法及其课程中推导，但必须在社会工作和青少年帮扶中以教学形式扩展经验与交往。",
+      "target": "wiki/persons/us/Peter Thiel.md"
+    },
+    {
+      "sentence": "不同于英纳霍费尔（Innerhofer, 1974）、弗拉沙尔（Flašar, 2012）与迈尔斯（Myers, 2019/2020）用教化体验描绘当事人、社会关系与生活世界同步改变的作品，迪迪埃·埃里邦（Didier Eribon）在自传体小说《回归兰斯》（Eribon, 2016）中讲述了社会学家皮埃尔·布迪厄（Pierre Bourdieu）的一位学生从工人家庭成长为研究资本类型教授的经历。",
+      "target": "wiki/persons/germany/Georg Friedrich Meier.md"
+    }
   ]
 }

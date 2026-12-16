@@ -10,7 +10,7 @@ aliases:
 summary: "指将金融市场的风险投资与私募股权纪律同明确可测量的社会或教育改善目标相结合的投资范式。主要表现为以社会影响力债券为代表的金融衍生合同，以及以高参与度管理介入为特征的风险慈善。在追求财务保值增值的同时，要求以经审计的因果量规考核社会回报；但在教育实践中，不仅驱动了公共财政向私营资本的逆向输送，而且容易与本土弱势社区的文化自治产生剧烈治理冲突。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 23
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -35,6 +35,8 @@ related_concepts:
   - "[[Public-Private Partnership]]"
   - "[[Neoliberalism]]"
   - "[[Disciplina and Doctrina]]"
+  - "[[Discourse]]"
+  - "[[Educational Privatisation]]"
 related_theories:
   - "[[Theory of Change]]"
   - "[[Human Capital Theory]]"
@@ -50,10 +52,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Rowe_2023_ECNUROE]]"
   - "[[Argument_ONeill_2016_Report]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -195,3 +198,4 @@ updated: 2026-12-15
 > - [[Argument_Rowe_2023_ECNUROE|Rowe (2023)]] — 系统剖析 [[Social Ventures Australia|SVA]] 掌控的 1.5 亿澳元社会影响力投资基金及其背后的多层控股与政商兼任网络，揭示影响力投资在公共教育异层治理中的运作机制。
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 实证解构北部基金会 2,000 万新西兰元[[Venture Philanthropy|风险慈善]]与影响力投资案例，揭示商业量规对毛利本土文化的侵蚀与资本积累机制。
 > - Nicholls, A., Paton, R., & Emerson, J. (2015) — 社会金融与影响力投资领域的经典论著，系统分析社会影响力债券的运行原理与制度边界。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 揭示 2008 至 2017 年新西兰国家党政府如何借社会投资与社会企业（如 Eat My Lunch）[[Discourse|话语]]掩盖[[Educational Privatisation|教育私有化]]实践。

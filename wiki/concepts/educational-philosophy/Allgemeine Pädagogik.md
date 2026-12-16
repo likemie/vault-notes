@@ -5,7 +5,7 @@ aliases:
   - General Pedagogy
   - 德意志普通教育学
   - Allgemeine Erziehungswissenschaft
-summary: "欧陆尤其是德语区教育科学的奠基性母体学科。起源于哲学与神学传统，以人的教化（Bildung）与教育引导（Erziehung）为核心本体，为比较教育、学校教育学等各应用分支学科提供根本的价值规范、概念范畴与认识论反思，构成抵御技术官僚功利化与纯粹工具性实证主义的理论基础。"
+summary: "欧陆尤其是德语区教育科学的基础性母体学科。起源于哲学与神学传统，以人的教化（Bildung）与教育引导（Erziehung）为核心本体，为比较教育、学校教育学等各应用分支学科提供根本的价值规范、概念范畴与认识论反思，构成抵御技术官僚功利化与纯粹工具性实证主义的理论基础。"
 type: concept
 domain: "educational-philosophy"
 related_count: 30
@@ -70,7 +70,7 @@ updated: 2026-12-17
 > - **边界** 不等于具体的微观教学技巧汇编（Pedagogy），亦不等于英美传统中互不相属、经验拼合的各分支教育基础学科（Educational Studies）。
 
 > [!citation-card] 普通教育学母体地位的经典论述
-> 德国及相当一部分欧洲地区（尤其是中欧与东欧）比较教育的学科演进，其鲜明特征在于该学科直接源自奠基于哲学（此前则是神学）的普通教育学。[[Oskar Anweiler|奥斯卡·安维勒]]尽管将其界定为[[Comparative Education as a Cross-Sectional Area|交叉领域]]，却从未放弃该学科对作为母体学科的普通教育学的传统依附。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]
+> 德国及相当一部分欧洲地区（尤其是中欧与东欧）比较教育的学科演进，其鲜明特征在于该学科直接源自植根于哲学（此前则是神学）的普通教育学。[[Oskar Anweiler|奥斯卡·安维勒]]尽管将其界定为[[Comparative Education as a Cross-Sectional Area|交叉领域]]，却从未放弃该学科对作为母体学科的普通教育学的传统依附。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]
 >
 > *The development in Germany and in its counterparts in a good part of Europe (in particular in Central and Eastern Europe) has been characterised by the descent of the discipline from the philosophically (and before theologically) based 'general pedagogy', although Oskar Anweiler, already in the sixties of the twentieth century – though contested in that period – defined it as a "cross-sectional area" in reference to its historical and sociological neighbours (Anweiler, 1967). In this respect he contributed to laying the ground for opening its borders to interdisciplinarity without, however, abandoning its traditional affiliation to 'general pedagogy' as its 'mother-discipline'.*
 
@@ -111,7 +111,7 @@ updated: 2026-12-17
 ---
 
 > [!concept-proposition] 命题一｜[[Allgemeine Pädagogik|普通教育学]]作为母体学科为教育科学及其分支领域筑牢规范教化与哲学本体防线
-> **母体奠基与规范抵御维度** 探讨[[Allgemeine Pädagogik|普通教育学]]如何作为欧陆教育科学的母体中枢，为应用和分支学科提供价值防护。在技术官僚主义与唯经济效益论的冲击下，普通教育学维系了教育以人为本的核心尊严。
+> **母体支撑与规范抵御维度** 探讨[[Allgemeine Pädagogik|普通教育学]]如何作为欧陆教育科学的母体中枢，为应用和分支学科提供价值防护。在技术官僚主义与唯经济效益论的冲击下，普通教育学维系了教育以人为本的核心尊严。
 
 > [!claim] [[Wolfgang Mitter|Mitter, W.]]
 > **母体归属对学科独立性的庇护** 米特指出，德国及中东欧教育学科发展的一大核心特质，就是该学科从哲学与神学底色的普通教育学中衍生而来。这种源自普通教育学母体的血缘纽带，使得欧洲大陆的教育学者在面对政治动员、意识形态规训或外部经济功利指标冲击时，始终能够退守至对人的教化（[[Bildung]]）这一根本规范承诺之中，防止教育研究沦为纯粹服务于国家竞争的技术工程。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]
@@ -129,13 +129,13 @@ updated: 2026-12-17
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **母体奠基命题** | 普通教育学为各分支学科提供不可化约的教化价值核心与哲学本体防线 | 抵御功利技术主义、反思教育本质 | [[Wolfgang Mitter\|Mitter]]; [[Dietrich Benner\|Benner]] |
+> | **母体支撑命题** | 普通教育学为各分支学科提供不可化约的教化价值核心与哲学本体防线 | 抵御功利技术主义、反思教育本质 | [[Wolfgang Mitter\|Mitter]]; [[Dietrich Benner\|Benner]] |
 > | **交叉融通命题** | 普通教育学通过确立交叉领域建制化解形而上学封闭并融合经验社科 | 战后教育科学重建、两德体制比较研究 | [[Wolfgang Mitter\|Mitter]]; [[Oskar Anweiler\|Anweiler]] |
 
 ---
 
 > [!dev-timeline] 概念演变
-> - **1806 — 科学教育学奠基** [[Johann Friedrich Herbart|约翰·弗里德里希·赫尔巴特]]（Johann Friedrich Herbart）出版《从教育目的引出的[[Allgemeine Pädagogik|普通教育学]]》，标志着普通教育学作为独立科学门类的诞生；其体系以[[Praxis|实践哲学]]（伦理学）规定教育目的，以心理学阐明教学途径。
+> - **1806 — 科学教育学确立** [[Johann Friedrich Herbart|约翰·弗里德里希·赫尔巴特]]（Johann Friedrich Herbart）出版《从教育目的引出的[[Allgemeine Pädagogik|普通教育学]]》，标志着普通教育学作为独立科学门类的诞生；其体系以[[Praxis|实践哲学]]（伦理学）规定教育目的，以心理学阐明教学途径。
 > - **19世纪末–20世纪中叶 — [[Geisteswissenschaften|精神科学]]教育学派的深化** [[Wilhelm Dilthey|狄尔泰]]（Wilhelm Dilthey）、诺尔（Herman Nohl）等人确立精神科学教育学（Geisteswissenschaftliche Pädagogik），将普通教育学巩固为以历史文化理解、生命体验与人的教化为核心的人文科学母体。
 > - **1960s–1980s — 实证论战与[[Comparative Education as a Cross-Sectional Area|交叉领域]]建制重构** 在德国社会学[[Positivism|实证主义]]争论（[[Positivist Dispute in German Sociology|Positivismusstreit]]）冲击下，[[Oskar Anweiler|奥斯卡·安维勒]]提出将比较教育定性为横切历史与社会的“[[Comparative Education as a Cross-Sectional Area|交叉领域]]”，推动普通教育学打破封闭思辨，开启跨学科接口。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]
 > - **21世纪初至今 — 抵抗[[Neoliberalism|新自由主义]]指标异化与全球趋同** 面对以跨国大规模评估与可测量[[Performance Indicators|绩效指标]]为代表的全球教育治理，当代学者重拾普通教育学母体传统，捍卫教育活动的不可度量性与伦理尊严。
@@ -169,11 +169,14 @@ updated: 2026-12-17
 > | [[Comparative Education as a Cross-Sectional Area]] | 概念 | 安维勒提出的比较教育建制形态，明确依托普通教育学母体并向外部社科横切开放。 |
 > | [[Didaktik]] | 概念 | 德语教育传统中与普通教育学深度共生的教学理论，共同构成欧陆育人星座。 |
 > | [[Navigation Metaphor in Comparative Education]] | 概念 | 依托普通教育学学术传统的学者在面对行政权力干预时秉持的超然政策咨询立场。 |
+> | [[Social Pedagogy]] | 概念 | 普通教育学在社会行动领域的分支与专业实践体系，依托四大基本概念确立自身合法性。 |
+> | [[Bildsamkeit]] | 概念 | 普通教育学确立的核心人学前提，指未成年人面向未知世界开放的不确定可塑性。 |
 > | [[Oskar Anweiler]] | 人物 | 深刻阐发普通教育学母体地位、提出比较教育交叉领域论的德国比较教育学核心学者。 |
 > | [[Wolfgang Mitter]] | 人物 | 梳理普通教育学母体演进历程、对比欧陆与英国建制模式的比较教育学科史学者。 |
-> | [[Dietrich Benner]] | 人物 | 现代普通教育学奠基学者，系统建构了教育行动相对独立性与人的可塑性理论。 |
+> | [[Dietrich Benner]] | 人物 | 现代普通教育学核心学者，系统建构了教育行动相对独立性与人的可塑性理论。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 详尽剖析德意志及中东欧教育科学以哲学性[[Allgemeine Pädagogik|普通教育学]]为母体的历史谱系，阐明其与英美独立系所建制传统的根本[[Paradigm|范式]]差异。
+> - [[Argument_Benner_2024_JECNUES|底特里希·本纳 (2024)]] — 将现代[[Allgemeine Pädagogik|普通教育学]]四个基本概念与三种经典教育实践引入社会教育领域，界定其合法性与转变成效标准。

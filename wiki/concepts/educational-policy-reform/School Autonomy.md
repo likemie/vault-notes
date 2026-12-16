@@ -8,7 +8,7 @@ aliases:
 summary: "教育决策权从中央官僚机构向个别学校下放的制度安排。在微观实践中体现为资源配置与人事管理的权责重构，但深受新自由主义市场化逻辑扭曲而诱发学校残余化与不平等加剧；在全球治理中被世界银行与经合组织构造成全球教育话语五大支柱之一，通过与中央质量评估系统的捆绑实施远处治理并挤压受援国的政策探索空间；而在分权管辖中亦可与学校自我评估相结合，被地方教育当局作为抵御外来集权审计与市场化移植的专业防御机制。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 58
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -82,11 +82,12 @@ related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 related_instruments: []
 confidence: high
 status: completed
 created: 2026-05-02
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -283,3 +284,4 @@ updated: 2026-12-13
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 比较英格兰与苏格兰对跨国测评的吸纳机制，揭示苏格兰如何以 PISA 数据确证学校自我评估与[[Teacher Professional Agency|教师专业自主权]]，抵御英格兰式集权督导（pp. 31–32）。
 > - Keddie et al. (2020) — 深入调研澳大利亚四州公立教育体系，系统解构新自由主义市场逻辑如何腐蚀学校自主权并诱发严重的校际分层与残余化。
 > - Smyth (2011) — 提出学校自主权的激进政治民主替代方案，倡导以社区集体行动与社会正义伦理取代会计师市场问责。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 追踪 1989 年《明日学校》赋予校董会自主管理权后，学校在基建、IT、赞助、师培与课程九大领域全面引入私营力量的历史路径。

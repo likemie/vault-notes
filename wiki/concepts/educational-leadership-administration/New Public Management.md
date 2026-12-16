@@ -7,7 +7,7 @@ aliases:
 summary: "以企业管理与市场竞争逻辑重塑公共部门的治理范式，强调绩效指标、产出控制、性价比核算、供给竞争与服务外包；经合组织等借“良治”话语将教育治理从目的辩论置换为投入产出效率与比较绩效远处掌舵，在带来微观成本控制的同时导致公共部门去技能化与创新治理的青蛙视角。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 107
+related_count: 109
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -111,6 +111,7 @@ related_facts:
   - "[[Tomorrow's Schools Reforms]]"
   - "[[Education Review Office]]"
   - "[[PISA]]"
+  - "[[New Zealand Council for Educational Research]]"
 related_arguments:
   - "[[Argument_Møller_2017_EERJ]]"
   - "[[Argument_Helgetun_2022_JEdPolicy]]"
@@ -131,10 +132,11 @@ related_arguments:
   - "[[Argument_Maassen_Stensaker_2019_HEQ]]"
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
@@ -392,4 +394,5 @@ updated: 2026-12-08
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 系统考掘新西兰 1989 年《明日学校》新公共管理改革实践及其十年审查，揭示激进分权与外部问责在提升学业成就与公平方面的制度受挫，论证国家治理重心向课堂[[Didactic Triangle|教学三角]]回归的转型历程。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 对 43 篇[[System-Wide Improvement|教育系统改进]]实证文献开展主题综合，批判新公共管理依赖竞争、绩效薪酬与惩罚性问责的片面思路，论证基于[[Professional Capital|专业资本]]与协作文化的系统改进路径。
 > - [[Argument_Maassen_Stensaker_2019_HEQ|Maassen and Stensaker (2019)]] — 比较 5 所公立研究型大学的新公共管理改革实效，揭示强化领导权与科层管控并未带来一体化组织，反而催生了行政专门化与学术活动横向脱钩的脱钩型官僚制形态（pp. 465–466）。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 追踪 1988 年《国家部门法》契约制、[[New Zealand Council for Educational Research|NZCER]] 1997–1998 年购买协议转型与政府外包如何导致新西兰公共教育机构长期依赖私营部门。
 

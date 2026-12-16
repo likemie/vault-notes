@@ -83,7 +83,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -239,3 +239,4 @@ updated: 2026-12-07
 > - [[Argument_Klerides_2023_CE|Klerides (2023)]] — 将政策企业家引入理性主义比较教育发展框架，解释分散权威空间中基于基准数据的[[Governing at a Distance|远处治理]]协调机制。
 > - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 考察澳大利亚教育领域政策企业家如何借助高层机构任命与狭义循证话语，将二阶元分析转化为强制性州级教学清单并贬抑教师专长（pp. 44–45, 50）。
 > - [[Argument_Stone_2020_PolSoc|Stone et al. (2020)]] — 将政策企业家概念拓展至跨国发展合作与南南政策转移，提炼出推动治理模式跨国流动的“政策大使”与学术-行政企业家机制（pp. 6, 12–13）。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 考察新西兰国家党执政时期（2008–2017年）将教育企业家塑造成公民英雄的话语策略，以及2017年后私营部门领袖进入政府顾问团队并参与政策制定的路径。

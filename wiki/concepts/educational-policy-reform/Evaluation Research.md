@@ -7,10 +7,10 @@ aliases:
 summary: "运用社会科学研究方法回答特定政策或项目之有效性、实施与效果的应用研究分支；在分类资助驱动下成为政策议程塑形知识生产的重要载体（Cohen et al., 2011），与探索普遍规律的蓝天研究共享方法论工具但以决策效用为归宿，其结论采纳高度受制于政治契合度与方法学因果证据门槛（Berk, 2011）。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 52
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - concept/educational-policy-reform
   - method/research-methods
@@ -30,44 +30,59 @@ related_concepts:
   - "[[School Inspection]]"
   - "[[Reliability]]"
   - "[[Theoretical Validity]]"
+  - "[[Selection Bias]]"
+  - "[[Summer School]]"
+  - "[[External Validity]]"
+  - "[[Null Hypothesis]]"
   - "[[Variable]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Conformative Evaluation]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Ontology]]"
-  - "[[Concept Mapping]]"
+  - "[[Academic Achievement]]"
   - "[[Document]]"
   - "[[Literature Review]]"
   - "[[Attrition]]"
+  - "[[Theoretical Perspective]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03]]"
   - "[[Argument_Berk_2011_EvalRev]]"
+  - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Gorard_2020_ROE]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Regression Discontinuity Design]]"
   - "[[Random Assignment]]"
+  - "[[Pre-test and Post-test]]"
+  - "[[Delayed Treatment Control Group]]"
   - "[[Effect Size]]"
   - "[[Bibliometric Analysis]]"
 related_facts:
   - "[[Coleman Report 1966]]"
   - "[[Education Endowment Foundation]]"
   - "[[Danish Evaluation Institute]]"
+  - "[[Partnership Schools Kura Hourua]]"
+related_persons:
+  - "[[Edmund Burke]]"
+  - "[[Robert Slavin]]"
+  - "[[Ben Levin]]"
+  - "[[David Berliner]]"
 confidence: high
 status: active
 created: 2026-06-17
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Evaluation Research
-> 评估研究（Evaluation Research / Evaluative Research）是运用社会[[Scientific Method|科学方法]]与实证测量工具，专门回答特定政策方案、干预项目或教学改革的有效性、因果归因与实施过程问题的应用研究分支（Plewis & Mason, 2005; Morrison, 1993）。它以回答委托方或决策系统给定的实践问题为导向，理论在研究中通常被作为解决现实问题的既定工具，较少将理论本身的普遍性作为首要审问对象（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03|(Cohen et al., 2011, Ch. 3.1)]]）。在方法论与[[Epistemic Governance|知识治理]]视阈，理查德·伯克（[[Argument_Berk_2011_EvalRev|Berk, 2011]]）进一步强调评估研究旨在为公共干预建立严谨的[[Counterfactual|反事实]][[Causality|因果推断]]证据，将可信政策事实与缺乏有效因果对照的经验断言明确区分开来。
+> 评估研究（Evaluation Research / Evaluative Research）是运用社会[[Scientific Method|科学方法]]与实证测量工具，专门回答特定政策方案、干预项目或教学改革的有效性、因果归因与实施过程问题的应用研究分支（Plewis & Mason, 2005; Morrison, 1993）。它以回答委托方或决策系统给定的实践问题为导向，理论在研究中通常被作为解决现实问题的既定工具，较少将理论本身的普遍性作为首要审问对象（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03|(Cohen et al., 2011, Ch. 3.1)]]）。在方法论与[[Epistemic Governance|知识治理]]视阈，理查德·[[Edmund Burke|伯克]]（[[Argument_Berk_2011_EvalRev|Berk, 2011]]）进一步强调评估研究旨在为公共干预建立严谨的[[Counterfactual|反事实]][[Causality|因果推断]]证据，将可信政策事实与缺乏有效因果对照的经验断言明确区分开来。
 
 > [!concept-lens] 概念透镜
 > - **含义** 评估研究指向以回答特定实践问题为导向的研究活动，研究议程多由公共部门或资助方设定，成果直接服务于政策与项目决策。
@@ -145,8 +160,8 @@ updated: 2026-12-07
 > [!concept-proposition] 命题三｜评估研究必须通过[[Counterfactual|反事实]]因果设计抵御政策诱导下的伪科学泛滥
 > **方法学标准与[[Causality|因果推断]]防线维度** 探讨在大规模政策评估实践中，严谨的反事实因果推断框架如何保障证据质量与学术公信力。
 
-> [!claim] [[Robert Slavin|Slavin, R. E.]]
-> **项目评估的经费螺旋与选择偏差设计分工** 罗伯特·斯莱文（Robert E. Slavin）指出，教育研究之所以长期缺乏政策资助，源于学界偏重短时理论实验而极少对整学年可复制项目开展严格评估研究，导致政策制定者看不到研究相关性并陷入经费下滑的下降螺旋。在评估设计上，选择偏差发生在学生层面（如课后辅导、暑期学校或资优分班）时几乎必须采用随机分配；发生在学校或教师层面时，控制全校前测与人口特征后的严格匹配实验存在中等偏差，外部效度限于志愿学校，而事后对照与单组前后测极少满足零假设检验底线。约翰斯·霍普金斯大学的四项实践表明，借助免费供给与延迟处理对照组设计，随机项目评估在教育领域普遍可行。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 16–18)]]
+> [!claim] [[Robert Slavin|Slavin, R.]] E.
+> **项目评估的经费螺旋与[[Selection Bias|选择偏差]]设计分工** 罗伯特·斯[[Ben Levin|莱文]]（Robert E. Slavin）指出，教育研究之所以长期缺乏政策资助，源于学界偏重短时理论实验而极少对整学年可复制项目开展严格评估研究，导致政策制定者看不到研究相关性并陷入经费下滑的下降螺旋。在评估设计上，选择偏差发生在学生层面（如课后辅导、[[Summer School|暑期学校]]或资优分班）时几乎必须采用[[Random Assignment|随机分配]]；发生在学校或教师层面时，控制全校[[Pre-test and Post-test|前测]]与人口特征后的严格匹配实验存在中等偏差，[[External Validity|外部效度]]限于志愿学校，而事后对照与单组前后测极少满足[[Null Hypothesis|零假设]]检验底线。约翰斯·霍普金斯大学的四项实践表明，借助免费供给与[[Delayed Treatment Control Group|延迟处理对照组设计]]，随机项目评估在教育领域普遍可行。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 16–18)]]
 
 > [!claim] [[Argument_Berk_2011_EvalRev|Berk (2011)]]
 > **团队化严谨评估与因果推断标准** 理查德·伯克指出，公共政策领域充斥着缺乏有效反事实对照的经验断言，极易被利益主体包装为政策证据。评估研究必须依赖坚实的统计建模与规范设计（如真实[[Random Assignment|随机化]]或断点设计），厘清混淆[[Variable|变量]]与选择偏差。由于现代政策干预的复杂性，高水平的评估研究最好由具备扎实统计专业能力的多元团队协同开展，以此抵御缺乏因果证据力度的虚假结论，确保评估结论经得起方法学审查。[[Argument_Berk_2011_EvalRev|(Berk, 2011, pp. 72–77, 155)]]
@@ -191,7 +206,7 @@ updated: 2026-12-07
 > - **政治决策周期的即时性期待** 政策制定者往往要求在选期或预算审批前快速交付明确结论，导致方法学规范与行政效率之间产生制度张力。
 
 > [!warning] 适用局限
-> 评估研究主要回答特定情境下具体干预方案的有效性，其研究结论高度依赖干预执行环境与具体受众特征，不宜在缺乏多重情境检验的情况下直接推广为普遍性规律；若缺乏严格的反事实因果对照，其观测到的关联效应容易引发错误的政策归因。大卫·伯林纳（David C. Berliner）引述 Follow-Through 大规模项目评估（House et al., 1978）指出，在十余种早期儿童教学模式的多站点测试中，同一项目内部不同站点之间的学生学业成绩方差大于不同项目之间的方差，凸显出地方情境差异对评估结论外推的制约。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 19)]]
+> 评估研究主要回答特定情境下具体干预方案的有效性，其研究结论高度依赖干预执行环境与具体受众特征，不宜在缺乏多重情境检验的情况下直接推广为普遍性规律；若缺乏严格的反事实因果对照，其观测到的关联效应容易引发错误的政策归因。[[David Berliner|大卫·伯林纳]]（David C. Berliner）引述 Follow-Through 大规模项目评估（House et al., 1978）指出，在十余种早期儿童教学模式的多站点测试中，同一项目内部不同站点之间的学生[[Academic Achievement|学业成绩]]方差大于不同项目之间的方差，凸显出地方情境差异对评估结论外推的制约。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 19)]]
 
 ---
 
@@ -215,7 +230,7 @@ updated: 2026-12-07
 > | [[Scientific Method]] | 概念 | 评估研究共享社会科学的方法论工具与实证检验规范。 |
 > | [[Epistemic Governance]] | 概念 | 评估研究是国家与资助方借以实施知识治理与政策合法化的重要工具。 |
 > | [[Counterfactual]] | 概念 | 现代因果评估研究用来剥离政策净效应的核心反事实对照逻辑。 |
-> | [[Curiosity-Driven Research]] | 概念 | 与评估研究相对的基础理论取向，由研究者自主设定议程而非委托方给定问题。 |
+> | [[Curiosity-Driven Research]] | 概念 | 与评估研究相对的基础[[Theoretical Perspective\|理论取向]]，由研究者自主设定议程而非委托方给定问题。 |
 > | [[Pure Evaluation]] | 概念 | 侧重直接价值裁决的评价活动，区别于依托实证研究设计的评估研究。 |
 > | [[School Inspection]] | 概念 | 偏重行政合规核查的常规学校督导，区别于因果导向的评估研究。 |
 > | [[Evidence-Based Policy-Making]] | 概念 | 评估研究产出的实证因果证据构成循证政策制定的直接依据。 |
@@ -231,3 +246,4 @@ updated: 2026-12-07
 > - [[Argument_Gorard_2020_ROE|Gorard et al. (2020)]] — 大规模系统审查基础教育干预评估研究，揭示仅一成研究达到反事实因果标准的严峻现实。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]] — 追踪英格兰 EEF 评估研究体系的发展历程，实证展现专业证据中介在大规模 [[Randomised Controlled Trials|RCT]] 评估中的制度运作。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 比较北欧三国教育改革循证实践，实证揭示国家评估机构（如丹麦 [[Danish Evaluation Institute|EVA]]）受托评估报告在政策合法化中的主导地位与同行评议学术研究的边缘化。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 记录新西兰教育部通过电子招标将国家标准与[[Partnership Schools Kura Hourua|伙伴学校]]政策评估外包给私营咨询机构（如 Maths Technology、Martin Jenkins），取代大学研究者的历程。

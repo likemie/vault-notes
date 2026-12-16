@@ -563,6 +563,8 @@
     "Albrecht, 2012": "Albrecht, 2012",
     "Albuquerque Fávero (2006)": "Albuquerque Fávero, 2006",
     "Albuquerque Fávero, 2006": "Albuquerque Fávero, 2006",
+    "Albus et al. (2018)": "Albus et al., 2018",
+    "Albus et al., 2018": "Albus et al., 2018",
     "Alchin (2003a)": "Alchin, 2003a",
     "Alchin (2003b)": "Alchin, 2003b",
     "Alchin, 2003a": "Alchin, 2003a",
@@ -2736,15 +2738,19 @@
     "Benner (2004)": "Benner, 2004",
     "Benner (2012)": "Benner, 2012",
     "Benner (2015)": "Benner, 2015",
+    "Benner (2017)": "Benner, 2017",
     "Benner (2018)": "Benner, 2018",
     "Benner (2020)": "Benner, 2020",
     "Benner (2022)": "Benner, 2022",
     "Benner et al. (2010)": "Benner et al., 2010",
+    "Benner et al. (2015)": "Benner et al., 2015",
     "Benner et al., 2010": "Benner et al., 2010",
+    "Benner et al., 2015": "Benner et al., 2015",
     "Benner, 1980": "Benner, 1980",
     "Benner, 2004": "Benner, 2004",
     "Benner, 2012": "Benner, 2012",
     "Benner, 2015": "Benner, 2015",
+    "Benner, 2017": "Benner, 2017",
     "Benner, 2018": "Benner, 2018",
     "Benner, 2020": "Benner, 2020",
     "Benner, 2022": "Benner, 2022",
@@ -2911,9 +2917,6 @@
     "Bernard et al., 2014": "Bernard et al., 2014",
     "Bernard et al., 2019": "Bernard et al., 2019",
     "Bernard, 1994": "Bernard, 1994",
-    "Bernd Dollinger (2006)": "Bernd Dollinger, 2006",
-    "Bernd Dollinger, 2006": "Bernd Dollinger, 2006",
-    "Bernd Dollinger, 2006a": "Bernd Dollinger, 2006",
     "Berney & Betrancourt (2016)": "Berney & Betrancourt, 2016",
     "Berney & Betrancourt, 2016": "Berney & Betrancourt, 2016",
     "Berninger (2000)": "Berninger, 2000",
@@ -3165,6 +3168,8 @@
     "Birch & Muniesa, 2020": "Birch & Muniesa, 2020",
     "Birch (2016)": "Birch, 2016",
     "Birch, 2016": "Birch, 2016",
+    "Birgmeier & Mührel (2013)": "Birgmeier & Mührel, 2013",
+    "Birgmeier & Mührel, 2013": "Birgmeier & Mührel, 2013",
     "Birt et al. (2016)": "Birt et al., 2016",
     "Birt et al., 2016": "Birt et al., 2016",
     "Bishop & Glynn (1999)": "Bishop & Glynn, 1999",
@@ -7890,8 +7895,11 @@
     "Doll, 1998": "Doll, 1998",
     "Dollinger & Lodge (2020)": "Dollinger & Lodge, 2020",
     "Dollinger & Lodge, 2020": "Dollinger & Lodge, 2020",
+    "Dollinger (2006)": "Dollinger, 2006",
     "Dollinger et al. (2018)": "Dollinger et al., 2018",
     "Dollinger et al., 2018": "Dollinger et al., 2018",
+    "Dollinger, 2006": "Dollinger, 2006",
+    "Dollinger, 2006a": "Dollinger, 2006",
     "Dolmans et al. (2016a)": "Dolmans et al., 2016a",
     "Dolmans et al. (2016b)": "Dolmans et al., 2016b",
     "Dolmans et al., 2016": "Dolmans et al., 2016a",
@@ -13249,8 +13257,6 @@
     "Hills, 2000": "Hills, 2000",
     "Hilton & Skrutkowski (2002)": "Hilton & Skrutkowski, 2002",
     "Hilton & Skrutkowski, 2002": "Hilton & Skrutkowski, 2002",
-    "Hiltrud von Spiegel (2008)": "Hiltrud von Spiegel, 2008",
-    "Hiltrud von Spiegel, 2008": "Hiltrud von Spiegel, 2008",
     "Hinchliffe (2001)": "Hinchliffe, 2001",
     "Hinchliffe, 2001": "Hinchliffe, 2001",
     "Hine (2018)": "Hine, 2018",
@@ -15169,8 +15175,6 @@
     "Jürgen Habermas, 1972": "Jürgen Habermas, 1972",
     "Jürgen Habermas, 1985": "Jürgen Habermas, 1985",
     "Jürgen Habermas, 2007": "Jürgen Habermas, 2007",
-    "Jürgen Reyer (2002)": "Jürgen Reyer, 2002",
-    "Jürgen Reyer, 2002": "Jürgen Reyer, 2002",
     "Jürgen Schriewer (1987)": "Jürgen Schriewer, 1987",
     "Jürgen Schriewer (2006)": "Jürgen Schriewer, 2006",
     "Jürgen Schriewer (2012)": "Jürgen Schriewer, 2012",
@@ -16390,8 +16394,10 @@
     "Kolb, 1984": "Kolb, 1984",
     "Kolić-Vehovec (2002)": "Kolić-Vehovec, 2002",
     "Kolić-Vehovec, 2002": "Kolić-Vehovec, 2002",
+    "Koller (1999)": "Koller, 1999",
     "Koller et al. (2012)": "Koller et al., 2012",
     "Koller et al., 2012": "Koller et al., 2012",
+    "Koller, 1999": "Koller, 1999",
     "Kolloffel et al. (2010)": "Kolloffel et al., 2010",
     "Kolloffel et al., 2010": "Kolloffel et al., 2010",
     "Komatsu & Rappleye (2017)": "Komatsu & Rappleye, 2017",
@@ -16518,6 +16524,7 @@
     "Kraemer & Blasey (2016)": "Kraemer & Blasey, 2016",
     "Kraemer & Blasey, 2016": "Kraemer & Blasey, 2016",
     "Kraft (2001)": "Kraft, 2001",
+    "Kraft (2009)": "Kraft, 2009",
     "Kraft (2015)": "Kraft, 2015",
     "Kraft (2020)": "Kraft, 2020",
     "Kraft et al. (2018a)": "Kraft et al., 2018a",
@@ -16526,6 +16533,7 @@
     "Kraft et al., 2018a": "Kraft et al., 2018b",
     "Kraft et al., 2018b": "Kraft et al., 2018b",
     "Kraft, 2001": "Kraft, 2001",
+    "Kraft, 2009": "Kraft, 2009",
     "Kraft, 2015": "Kraft, 2015",
     "Kraft, 2020": "Kraft, 2020",
     "Krais (1989)": "Krais, 1989",
@@ -20608,8 +20616,14 @@
     "Moll & Amanti, 2005": "Moll & Amanti, 2005",
     "Moll & González (2005)": "Moll & González, 2005",
     "Moll & González, 2005": "Moll & González, 2005",
+    "Mollenhauer (1959)": "Mollenhauer, 1959",
+    "Mollenhauer (1964)": "Mollenhauer, 1964",
+    "Mollenhauer (1983)": "Mollenhauer, 1983",
     "Mollenhauer (1990)": "Mollenhauer, 1990",
     "Mollenhauer (1996)": "Mollenhauer, 1996",
+    "Mollenhauer, 1959": "Mollenhauer, 1959",
+    "Mollenhauer, 1964": "Mollenhauer, 1964",
+    "Mollenhauer, 1983": "Mollenhauer, 1983",
     "Mollenhauer, 1990": "Mollenhauer, 1990",
     "Mollenhauer, 1996": "Mollenhauer, 1996",
     "Mollick & Mollick (2023)": "Mollick & Mollick, 2023",
@@ -24437,7 +24451,9 @@
     "Rehman et al. (2024)": "Rehman et al., 2024",
     "Rehman et al., 2024": "Rehman et al., 2024",
     "Reichenbach (1956)": "Reichenbach, 1956",
+    "Reichenbach (2007)": "Reichenbach, 2007",
     "Reichenbach, 1956": "Reichenbach, 1956",
+    "Reichenbach, 2007": "Reichenbach, 2007",
     "Reichenberg (2021)": "Reichenberg, 2021",
     "Reichenberg, 2021": "Reichenberg, 2021",
     "Reichertz (2007)": "Reichertz, 2007",
@@ -24572,6 +24588,8 @@
     "Rex, 1974": "Rex, 1974",
     "Rey (2011)": "Rey, 2011",
     "Rey, 2011": "Rey, 2011",
+    "Reyer (2002)": "Reyer, 2002",
+    "Reyer, 2002": "Reyer, 2002",
     "Reynolds & Farrell (1996)": "Reynolds & Farrell, 1996",
     "Reynolds & Farrell, 1996": "Reynolds & Farrell, 1996",
     "Reynolds & Gutman (1988)": "Reynolds & Gutman, 1988",
@@ -29347,6 +29365,8 @@
     "Thistlethwaite et al., 2013": "Thistlethwaite et al., 2013",
     "Thody (1997)": "Thody, 1997",
     "Thody, 1997": "Thody, 1997",
+    "Thole (2012)": "Thole, 2012",
+    "Thole, 2012": "Thole, 2012",
     "Thomas & Harden (2008)": "Thomas & Harden, 2008",
     "Thomas & Harden, 2008": "Thomas & Harden, 2008",
     "Thomas & Kruse-Vaucienne (1977)": "Thomas & Kruse-Vaucienne, 1977",
@@ -29435,6 +29455,7 @@
     "Thompson (1991)": "Thompson, 1991",
     "Thompson (1998)": "Thompson, 1998",
     "Thompson (2007)": "Thompson, 2007",
+    "Thompson (2009)": "Thompson, 2009",
     "Thompson (2016a)": "Thompson, 2016a",
     "Thompson (2016b)": "Thompson, 2016b",
     "Thompson (2022)": "Thompson, 2022",
@@ -29445,6 +29466,7 @@
     "Thompson, 1991": "Thompson, 1991",
     "Thompson, 1998": "Thompson, 1998",
     "Thompson, 2007": "Thompson, 2007",
+    "Thompson, 2009": "Thompson, 2009",
     "Thompson, 2016": "Thompson, 2016a",
     "Thompson, 2016a": "Thompson, 2016b",
     "Thompson, 2016b": "Thompson, 2016b",
@@ -30768,6 +30790,8 @@
     "Volkmer, 2019": "Volkmer, 2019",
     "Voltmer & von Salisch (2017)": "Voltmer & von Salisch, 2017",
     "Voltmer & von Salisch, 2017": "Voltmer & von Salisch, 2017",
+    "Von Spiegel (2008)": "Von Spiegel, 2008",
+    "Von Spiegel, 2008": "Von Spiegel, 2008",
     "Vondrak (1996)": "Vondrak, 1996",
     "Vondrak, 1996": "Vondrak, 1996",
     "Vosniadou (2013)": "Vosniadou, 2013",
@@ -31865,7 +31889,9 @@
     "Winichakul (1994)": "Winichakul, 1994",
     "Winichakul, 1994": "Winichakul, 1994",
     "Winkler (2017)": "Winkler, 2017",
+    "Winkler (2021)": "Winkler, 2021",
     "Winkler, 2017": "Winkler, 2017",
+    "Winkler, 2021": "Winkler, 2021",
     "Winner & Cooper (2000)": "Winner & Cooper, 2000",
     "Winner & Cooper, 2000": "Winner & Cooper, 2000",
     "Winston A. Reynolds (1959)": "Winston A. Reynolds, 1959",
@@ -36077,7 +36103,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Democracy and Social Ethics"
     },
     "Addey & Gorur, 2020": {
       "aliases": [
@@ -38097,6 +38123,21 @@
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Windle_2019_Discourse.md"
       ],
       "title": "A Universidade no Brasil: Das origens à Reforma Universitária de 1968"
+    },
+    "Albus et al., 2018": {
+      "aliases": [
+        "Albus et al., 2018",
+        "Albus et al. (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Albus et al., 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Wirksamkeit"
     },
     "Alchin, 2003a": {
       "aliases": [
@@ -51605,7 +51646,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Sorge und Fürsorge"
     },
     "Bauersfeld, 1972": {
       "aliases": [
@@ -54232,6 +54273,21 @@
       "seen_in": [],
       "title": "A meta-analysis of the effects of reading instruction on the reading skills of students with or at risk of behavioral disorders"
     },
+    "Benner et al., 2015": {
+      "aliases": [
+        "Benner et al., 2015",
+        "Benner et al. (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Benner et al., 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Bildung – Moral – Demokratie. Theorien und Konzepte moralischer Erziehung und Bildung und ihre Beziehungen zu Ethik und Politik"
+    },
     "Benner, 1980": {
       "aliases": [
         "Benner, 1980",
@@ -54288,7 +54344,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Erziehung und Bildung! Zur Konzeptualisierung eines erziehenden Unterrichts, der bildet"
+    },
+    "Benner, 2017": {
+      "aliases": [
+        "Benner, 2017",
+        "Benner (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Benner, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Über Anerkennung und Macht in pädagogischen Kontexten"
     },
     "Benner, 2018": {
       "aliases": [
@@ -54318,7 +54389,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Umriss der allgemeinen Wissenschaftsdidaktik. Grundlagen und Orientierungen für Lehrerbildung, Unterricht und Forschung"
     },
     "Benner, 2022": {
       "aliases": [
@@ -54333,7 +54404,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Grundlegende pädagogische Unterscheidungen und ihre Bedeutung für erziehungswissenschaftliche Theorieentwicklung und Forschung"
     },
     "Bennett et al., 2018": {
       "aliases": [
@@ -55147,7 +55218,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Evaluation des Berliner Modellprojekts: Koordinierungsstelle zur Entwicklung flexibler Hilfesettings für Kinder und Jugendliche mit komplexem Hilfebedarf"
     },
     "Berk, 2004": {
       "aliases": [
@@ -55551,21 +55622,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch23.md"
-      ],
-      "title": ""
-    },
-    "Bernd Dollinger, 2006": {
-      "aliases": [
-        "Bernd Dollinger, 2006",
-        "Bernd Dollinger (2006)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Bernd Dollinger, 2006a"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
       "title": ""
     },
@@ -57471,6 +57527,21 @@
         "wiki/persons/new-zealand/John Hattie.md"
       ],
       "title": ""
+    },
+    "Birgmeier & Mührel, 2013": {
+      "aliases": [
+        "Birgmeier & Mührel, 2013",
+        "Birgmeier & Mührel (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Birgmeier & Mührel, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Handlung in Theorie und Wissenschaft Sozialer Arbeit"
     },
     "Birt et al., 2016": {
       "aliases": [
@@ -65891,7 +65962,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Bildsamkeit und Mündigkeit als pädagogische Grundbegriffe"
     },
     "Brüning & Saum, 2006": {
       "aliases": [
@@ -68152,7 +68223,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Im Dickicht der Studiengänge Soziale Arbeit verschwindet die Profession oder: auf der Suche nach dem wissenschaftlich ausgebildeten Praktiker"
     },
     "Börner et al., 2012": {
       "aliases": [
@@ -92461,6 +92532,21 @@
       ],
       "title": ""
     },
+    "Dollinger, 2006": {
+      "aliases": [
+        "Dollinger, 2006",
+        "Dollinger (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dollinger, 2006a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Die Pädagogik der sozialen Frage. (Sozial-)Pädagogische Theorie vom Beginn des 19. Jahrhunderts bis zum Ende der Weimarer Republik"
+    },
     "Dolmans et al., 2016a": {
       "aliases": [
         "Dolmans et al., 2016a",
@@ -99902,9 +99988,11 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md",
+        "wiki/concepts/sociology-of-education/Habitus.md",
+        "wiki/persons/france/Didier Eribon.md"
       ],
-      "title": ""
+      "title": "Rückkehr nach Reims"
     },
     "Eric Hanushek et al., 2014": {
       "aliases": [
@@ -107363,7 +107451,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Was ist Kritik?"
     },
     "Fourcade, 2006": {
       "aliases": [
@@ -132253,21 +132341,6 @@
       ],
       "title": ""
     },
-    "Hiltrud von Spiegel, 2008": {
-      "aliases": [
-        "Hiltrud von Spiegel, 2008",
-        "Hiltrud von Spiegel (2008)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Hiltrud von Spiegel, 2008"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
-      ],
-      "title": ""
-    },
     "Hinchliffe, 2001": {
       "aliases": [
         "Hinchliffe, 2001",
@@ -139236,7 +139309,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Schöne Tage"
     },
     "Innocenti & White, 1993": {
       "aliases": [
@@ -146280,21 +146353,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings.md"
-      ],
-      "title": ""
-    },
-    "Jürgen Reyer, 2002": {
-      "aliases": [
-        "Jürgen Reyer, 2002",
-        "Jürgen Reyer (2002)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Jürgen Reyer, 2002"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
       "title": ""
     },
@@ -155284,6 +155342,21 @@
       ],
       "title": "Philosophie des Lehrens"
     },
+    "Koller, 1999": {
+      "aliases": [
+        "Koller, 1999",
+        "Koller (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Koller, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Bildung und Widerstreit. Zur Struktur biographischer Bildungsprozesse in der (Post-)Moderne"
+    },
     "Kolloffel et al., 2010": {
       "aliases": [
         "Kolloffel et al., 2010",
@@ -156202,6 +156275,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The association between a home reading program and young children's early reading skill"
+    },
+    "Kraft, 2009": {
+      "aliases": [
+        "Kraft, 2009",
+        "Kraft (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kraft, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Pädagogisches Selbstbewusstsein. Studien zum Konzept des Pädagogischen Selbst"
     },
     "Kraft, 2015": {
       "aliases": [
@@ -157692,7 +157780,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Ungleichheit, Teilhabe, Exklusion. Systematische Anfänge der Sonderpädagogik als pädagogische Theorie und Praxis"
     },
     "Kuijk et al., 2020": {
       "aliases": [
@@ -166592,9 +166680,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md",
+        "wiki/concepts/sociology-of-education/Habitus.md"
       ],
-      "title": ""
+      "title": "Der Störenfried. Warum Pädagogen Bourdieu nicht mögen"
     },
     "Lieberman, 2002": {
       "aliases": [
@@ -183135,7 +183224,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Lernen als Umlernen. Zur Negativität des Lernprozesses"
     },
     "Meyerhöfer, 2005": {
       "aliases": [
@@ -186054,6 +186143,51 @@
       ],
       "title": ""
     },
+    "Mollenhauer, 1959": {
+      "aliases": [
+        "Mollenhauer, 1959",
+        "Mollenhauer (1959)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mollenhauer, 1959"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Die Ursprünge der Sozialpädagogik in der industriellen Gesellschaft. Eine Untersuchung zur Struktur pädagogischen Denkens und Handelns"
+    },
+    "Mollenhauer, 1964": {
+      "aliases": [
+        "Mollenhauer, 1964",
+        "Mollenhauer (1964)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mollenhauer, 1964"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Einführung in die Sozialpädagogik"
+    },
+    "Mollenhauer, 1983": {
+      "aliases": [
+        "Mollenhauer, 1983",
+        "Mollenhauer (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mollenhauer, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Vergessene Zusammenhänge. Über Kultur und Erziehung"
+    },
     "Mollenhauer, 1990": {
       "aliases": [
         "Mollenhauer, 1990",
@@ -186067,7 +186201,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Jugendhilfe. Modernitätsanforderungen und Traditionsbestände für die sozialpädagogische Zukunft"
     },
     "Mollenhauer, 1996": {
       "aliases": [
@@ -186082,7 +186216,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Über Mutmaßungen zum „Niedergang“ der Allgemeinen Pädagogik – eine Glosse"
     },
     "Mollick & Mollick, 2023": {
       "aliases": [
@@ -190056,7 +190190,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Wie Helfen zum Beruf wurde. Eine Methodengeschichte der Sozialen Arbeit"
     },
     "Müller, 2016": {
       "aliases": [
@@ -195871,7 +196005,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Was leisten die Erziehungshilfen? Eine einführende Übersicht zu Studien und Evaluationen der Hilfen zur Erziehung"
     },
     "O'Boyle et al., 2013": {
       "aliases": [
@@ -199693,7 +199827,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Handbuch Soziale Arbeit"
     },
     "Otto Bauer, 1907": {
       "aliases": [
@@ -207661,7 +207795,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Kindheitspädagogik auf dem Prüfstand. Umrisse einer allgemeinen Theorie frühkindlicher Erziehung und Bildung"
     },
     "Pisano, 2006": {
       "aliases": [
@@ -209671,7 +209805,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Die Zeigestruktur der Erziehung. Grundriss der Operativen Pädagogik"
     },
     "Prasad, 2002": {
       "aliases": [
@@ -214484,6 +214618,21 @@
       ],
       "title": ""
     },
+    "Reichenbach, 2007": {
+      "aliases": [
+        "Reichenbach, 2007",
+        "Reichenbach (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Reichenbach, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Philosophie der Bildung und Erziehung"
+    },
     "Reichenberg, 2021": {
       "aliases": [
         "Reichenberg, 2021",
@@ -215484,6 +215633,21 @@
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md"
       ],
       "title": "Reset button and instructional advice in computer simulations"
+    },
+    "Reyer, 2002": {
+      "aliases": [
+        "Reyer, 2002",
+        "Reyer (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Reyer, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Kleine Geschichte der Sozialpädagogik. Individuum und Gemeinschaft in der Pädagogik der Moderne"
     },
     "Reynolds & Farrell, 1996": {
       "aliases": [
@@ -229340,7 +229504,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Wie geht es weiter mit: Profession, Managerialisierung, Wirkungsorientierung"
     },
     "Schubert, 2013": {
       "aliases": [
@@ -229854,7 +230018,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Eskalation und De-Eskalation in der Jugendhilfe"
     },
     "Schwager, 2005": {
       "aliases": [
@@ -230351,7 +230515,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Frauenbewegung und soziale Reform. Jane Addams und Alice Salomon im transatlantischen Dialog"
     },
     "Schüll, 2014": {
       "aliases": [
@@ -250609,7 +250773,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Lebensweltorientierung und Lebensbewältigung. Gespräche zur Sozialpädagogik"
     },
     "Thirakunkovit & Chamcharatsri, 2019": {
       "aliases": [
@@ -250671,6 +250835,21 @@
         "wiki/methods/qualitative/Stories as Research Data.md"
       ],
       "title": ""
+    },
+    "Thole, 2012": {
+      "aliases": [
+        "Thole, 2012",
+        "Thole (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Thole, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Die Soziale Arbeit – Praxis, Theorie, Forschung und Ausbildung. Versuch einer Standortbestimmung"
     },
     "Thomas & Harden, 2008": {
       "aliases": [
@@ -251389,6 +251568,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effects of evaluative feedback on math self-efficacy, grade self-efficacy, and math achievement of ninth grade algebra students   A longitudinal approach"
+    },
+    "Thompson, 2009": {
+      "aliases": [
+        "Thompson, 2009",
+        "Thompson (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Thompson, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Bildung und die Grenzen der Erfahrung. Rundgänge der Bildungsphilosophie"
     },
     "Thompson, 2016a": {
       "aliases": [
@@ -260975,6 +261169,21 @@
       "seen_in": [],
       "title": "Three meta-analyses of children's emotion knowledge and their school success"
     },
+    "Von Spiegel, 2008": {
+      "aliases": [
+        "Von Spiegel, 2008",
+        "Von Spiegel (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Von Spiegel, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Methodisches Handeln in der Sozialen Arbeit. Grundlagen und Arbeitshilfen für die Praxis"
+    },
     "Vondrak, 1996": {
       "aliases": [
         "Vondrak, 1996",
@@ -269031,7 +269240,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
-      "title": ""
+      "title": "Not such politics, please! Verstreute Überlegungen"
+    },
+    "Winkler, 2021": {
+      "aliases": [
+        "Winkler, 2021",
+        "Winkler (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Winkler, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+      ],
+      "title": "Theorie der Sozialpädagogik"
     },
     "Winner & Cooper, 2000": {
       "aliases": [

@@ -10,10 +10,10 @@ aliases:
 summary: "指将私营企业的市场逻辑、绩效问责、契约管理与成本中心核算移植到公共教育特别是高等教育机构中的治理范式，强调通过目标量化、审计文化与行政集权重构学术组织。"
 type: concept
 domain: "higher-education"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - subject/higher-education
   - theme/educational-governance
@@ -51,14 +51,16 @@ related_persons:
   - "[[Robert Arnove]]"
 related_facts:
   - "[[Achieve]]"
+  - "[[New Zealand Council for Educational Research]]"
 related_arguments:
   - "[[Argument_Arnove_2009_WorldSystems]]"
   - "[[Argument_Grace_2010_NZJES]]"
   - "[[Argument_Haubrock_2026_NHB]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-17
 ---
 
 ---
@@ -180,3 +182,4 @@ updated: 2026-11-19
 > - [[Argument_Arnove_2009_WorldSystems|Arnove (2009)]] — 论证新自由主义全球化如何在微观上通过新管理主义重构高等教育运行逻辑，并与宏观世界体系的资本积累需求形成联动。
 > - [[Argument_Grace_2010_NZJES|Grace (2010)]] — 回溯新西兰高教治理史，论述如何通过立法确立大学作为[[Critic and Conscience of Society|社会的批评者与良知]]，抵御新管理主义与财政依附对学术独立性的侵蚀。
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 剖析新管理主义行政杂务与短期量化指标对深度思考时空的侵蚀，揭示其迫使青年学者采取策略性依从并扼杀科学创造力的制度传导链条。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 追踪 1984 至 2008 年新西兰工党与国家党延续市场与管理主义规范，以及 [[New Zealand Council for Educational Research|NZCER]] 转向购买协议与绩效合同的历程。

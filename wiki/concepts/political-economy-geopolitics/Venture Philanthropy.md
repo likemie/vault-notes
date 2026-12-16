@@ -8,7 +8,7 @@ aliases:
 summary: "以投资而非赠款为核心逻辑的金融化慈善模式，将风险投资与私募股权纪律引入公共治理，强调组织能力建设与量化回报；在教育政策中通过跨国资金流动与人事重叠构建影子网络，推动国家向异层治理转型，重构公共财政再分配并引发民主问责侵蚀争议。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 42
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -64,12 +64,13 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
   - "[[Argument_Rowe_2022_IJER]]"
   - "[[Argument_Rowe_2023_ECNUROE]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 related_instruments:
   - "[[Teach Classroom Observation Tool]]"
 confidence: high
 status: completed
 created: 2026-05-04
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -232,3 +233,4 @@ updated: 2026-12-15
 > - [[Argument_ONeill_2016_Report|O'Neill et al., 2016]] — 揭示新西兰 [[Foundation North]] 与 [[NEXT Foundation|NEXT 基金会]]如何通过风险慈善重塑公立教育与特许学校生态。
 > - [[Argument_Rowe_2022_IJER|Rowe, 2022]] — 剖析[[Social Ventures Australia|澳大利亚社会创投]]（SVA）如何借助免税庇护与政策游说推动国家证据中介 [[Australian Education Research Organisation|AERO]] 的制度化装配。
 > - [[Argument_Rowe_2023_ECNUROE|Rowe, 2023]] — 实证确证风险慈善构建[[Philanthrocapitalism|慈善资本主义]]异层再分配反馈回路，揭示税收庇护与公立学校附庸化机制。
+> - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 补充 Aotearoa Foundation 与 [[NEXT Foundation]] 资助 The Education Hub，以及 2017 年后工党政府对慈善资本的有条件接纳立场。

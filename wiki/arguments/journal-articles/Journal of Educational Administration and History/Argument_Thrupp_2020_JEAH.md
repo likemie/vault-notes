@@ -40,7 +40,6 @@ related_concepts:
   - "[[Evaluation Research]]"
   - "[[New Public Management]]"
   - "[[Policy Window]]"
-  - "[[Externalization]]"
   - "[[Policy Entrepreneur]]"
   - "[[Socioeconomic Status]]"
   - "[[Research Translation]]"
@@ -86,7 +85,7 @@ title: "Argument_Thrupp_2020_JEAH"
 argument_key: "Argument_Thrupp_2020_JEAH"
 argument_display_title: "Private actors in New Zealand schooling: The path to saturation"
 argument_kind: "journal-article"
-argument_related_count: 47
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -226,7 +225,7 @@ issuing_organization: ""
 > 约翰·基（John Key）领导的国家党联合政府以个人主义、自由选择、竞争与有限政府干预为核心，推行 NZ Inc 与市场进步主义，将国家定位为兜底安全网而非全面供给者，结合危机与特定[[Policy Window|政策窗口]]，将私营力量推向全面饱和。
 
 > [!sub-claim] 1. 政府划定财政上限，商业介入借社会投资和慈善名义进校园
-> 国家党政府将教育预算拨款重新界定为部分补贴，为国家财政承诺与公立体系供给范围划定上限，在忽视供给短缺的同时把关键责任[[Externalization|外化]]给企业、慈善信托与[[Policy Entrepreneur|政策企业家]]（O'Neill, 2013a, 2017a, 2017b）。私有化实践由此被包装在社会投资与社会企业话语之中，使风投慈善与商业逻辑以公益面貌进入校园（Jenkins, 2011）。
+> 国家党政府将教育预算拨款重新界定为部分补贴，为国家财政承诺与公立体系供给范围划定上限，在忽视供给短缺的同时把关键责任外化给企业、慈善信托与[[Policy Entrepreneur|政策企业家]]（O'Neill, 2013a, 2017a, 2017b）。私有化实践由此被包装在社会投资与社会企业话语之中，使风投慈善与商业逻辑以公益面貌进入校园（Jenkins, 2011）。
 
 > [!case] 慈善资本主义、社会企业与跨界赞助案例（2011–2018 年）
 > - **Eat My Lunch（2015 年成立）的买一捐一模式** 该社会企业宣称结合商业经营模式与慈善社会目的，雇佣 55 名以上员工并服务超过 2,000 家企业客户以维持商业规模化盈利，同时依托 35 名以上志愿者为低[[Socioeconomic Status|社会经济地位]]学校儿童制作免费午餐（Eat My Lunch, 2018, p. 5）。这一模式将企业主义、消费主义与福利捐赠话语融为一体，把商业介入塑造成解决贫困儿童温饱问题的公益投资（Powell, 2020）。
