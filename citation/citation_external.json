@@ -9772,6 +9772,10 @@
     "Flick, 2019": "Flick, 2019",
     "Flinders (2000)": "Flinders, 2000",
     "Flinders, 2000": "Flinders, 2000",
+    "Flitner (1979)": "Flitner, 1979",
+    "Flitner (1997)": "Flitner, 1997",
+    "Flitner, 1979": "Flitner, 1979",
+    "Flitner, 1997": "Flitner, 1997",
     "Flook (2010)": "Flook, 2010",
     "Flook (2015)": "Flook, 2015",
     "Flook, 2010": "Flook, 2010",
@@ -22168,6 +22172,8 @@
     "Odo, 2021": "Odo, 2021",
     "Odumosu & Vinsel (2013)": "Odumosu & Vinsel, 2013",
     "Odumosu & Vinsel, 2013": "Odumosu & Vinsel, 2013",
+    "Oelkers (1991)": "Oelkers, 1991",
+    "Oelkers, 1991": "Oelkers, 1991",
     "Oertel (2018)": "Oertel, 2018",
     "Oertel, 2018": "Oertel, 2018",
     "Oettl (2012)": "Oettl, 2012",
@@ -33342,6 +33348,8 @@
     "卢曼, 2012": "卢曼, 2012",
     "卢曼与肖尔 (1979)": "卢曼与肖尔, 1979",
     "卢曼与肖尔, 1979": "卢曼与肖尔, 1979",
+    "厄尔克斯 (1991)": "厄尔克斯, 1991",
+    "厄尔克斯, 1991": "厄尔克斯, 1991",
     "发布了 (2006)": "发布了, 2006",
     "发布了, 2006": "发布了, 2006",
     "史密斯 (2000)": "史密斯, 2000",
@@ -33506,6 +33514,8 @@
     "建构命题, 1982": "建构命题, 1982",
     "弗兰克 (1989)": "弗兰克, 1989",
     "弗兰克, 1989": "弗兰克, 1989",
+    "弗利特纳 (1979)": "弗利特纳, 1979",
+    "弗利特纳, 1979": "弗利特纳, 1979",
     "弗里曼 (1987)": "弗里曼, 1987",
     "弗里曼 (1995)": "弗里曼, 1995",
     "弗里曼, 1987": "弗里曼, 1987",
@@ -33522,8 +33532,10 @@
     "强世功, 2010": "强世功, 2010",
     "彭正梅 (2011)": "彭正梅, 2011",
     "彭正梅 (2023)": "彭正梅, 2023",
+    "彭正梅 (2024)": "彭正梅, 2024",
     "彭正梅, 2011": "彭正梅, 2011",
     "彭正梅, 2023": "彭正梅, 2023",
+    "彭正梅, 2024": "彭正梅, 2024",
     "彭正梅等 (2019)": "彭正梅等, 2019",
     "彭正梅等 (2020)": "彭正梅等, 2020",
     "彭正梅等 (2021)": "彭正梅等, 2021",
@@ -36101,7 +36113,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md",
+        "wiki/concepts/sociology-of-education/Social Work.md"
       ],
       "title": "Democracy and Social Ethics"
     },
@@ -38135,7 +38148,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md",
+        "wiki/concepts/sociology-of-education/Social Work.md"
       ],
       "title": "Wirksamkeit"
     },
@@ -55216,7 +55230,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md",
+        "wiki/concepts/sociology-of-education/Social Work.md"
       ],
       "title": "Evaluation des Berliner Modellprojekts: Koordinierungsstelle zur Entwicklung flexibler Hilfesettings für Kinder und Jugendliche mit komplexem Hilfebedarf"
     },
@@ -96486,7 +96501,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md"
+        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md",
+        "wiki/facts/new-zealand/Eat My Lunch.md"
       ],
       "title": "Impact Report: November 2018"
     },
@@ -106393,6 +106409,37 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
       ],
       "title": "The enduring centrality of individual ministerial responsibility within the British constitution"
+    },
+    "Flitner, 1979": {
+      "aliases": [
+        "Flitner, 1979",
+        "Flitner (1979)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Flitner, 1979"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-philosophy/Geisteswissenschaftliche Pädagogik.md",
+        "wiki/persons/germany/Wilhelm Flitner.md"
+      ],
+      "title": ""
+    },
+    "Flitner, 1997": {
+      "aliases": [
+        "Flitner, 1997",
+        "Flitner (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Flitner, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/germany/Wilhelm Flitner.md"
+      ],
+      "title": ""
     },
     "Flook, 2010": {
       "aliases": [
@@ -186202,7 +186249,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md",
+        "wiki/concepts/sociology-of-education/Social Work.md"
       ],
       "title": "Jugendhilfe. Modernitätsanforderungen und Traditionsbestände für die sozialpädagogische Zukunft"
     },
@@ -196006,7 +196054,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md",
+        "wiki/concepts/sociology-of-education/Social Work.md"
       ],
       "title": "Was leisten die Erziehungshilfen? Eine einführende Übersicht zu Studien und Evaluationen der Hilfen zur Erziehung"
     },
@@ -197717,6 +197766,23 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/science-policy/Long-Term Public Utility.md"
+      ],
+      "title": ""
+    },
+    "Oelkers, 1991": {
+      "aliases": [
+        "Oelkers, 1991",
+        "Oelkers (1991)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Oelkers, 1991"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-philosophy/Geisteswissenschaftliche Pädagogik.md",
+        "wiki/facts/germany/German Movement.md",
+        "wiki/persons/germany/Wilhelm Flitner.md"
       ],
       "title": ""
     },
@@ -209563,7 +209629,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md"
+        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md",
+        "wiki/facts/new-zealand/Eat My Lunch.md"
       ],
       "title": "School, Corporations, and the war on Childhood Obesity: How Corporate Philanthropy Shapes Public Health and Education"
     },
@@ -229505,7 +229572,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md",
+        "wiki/concepts/sociology-of-education/Social Work.md"
       ],
       "title": "Wie geht es weiter mit: Profession, Managerialisierung, Wirkungsorientierung"
     },
@@ -230019,7 +230087,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md",
+        "wiki/concepts/sociology-of-education/Social Work.md"
       ],
       "title": "Eskalation und De-Eskalation in der Jugendhilfe"
     },
@@ -251851,7 +251920,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md"
+        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md",
+        "wiki/persons/new-zealand/Martin Thrupp.md"
       ],
       "title": "Another Decade of New Zealand Education Policy: Where to Now?"
     },
@@ -251881,7 +251951,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md"
+        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md",
+        "wiki/persons/new-zealand/Martin Thrupp.md"
       ],
       "title": "The Search for Better Educational Standards: A Cautionary Tale"
     },
@@ -251896,7 +251967,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md"
+        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md",
+        "wiki/persons/new-zealand/Martin Thrupp.md"
       ],
       "title": "A Decade of Reform in New Zealand Education: Where to Now?"
     },
@@ -251911,7 +251983,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md"
+        "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md",
+        "wiki/persons/new-zealand/Martin Thrupp.md"
       ],
       "title": "To Be 'In the Tent' or Abandon It? A School Clusters Policy and the Responses of New Zealand Educational Leaders"
     },
@@ -261183,7 +261256,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md",
+        "wiki/concepts/sociology-of-education/Social Work.md"
       ],
       "title": "Methodisches Handeln in der Sozialen Arbeit. Grundlagen und Arbeitshilfen für die Praxis"
     },
@@ -279627,6 +279701,21 @@
       ],
       "title": ""
     },
+    "厄尔克斯, 1991": {
+      "aliases": [
+        "厄尔克斯, 1991",
+        "厄尔克斯 (1991)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "厄尔克斯, 1991"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-philosophy/Geisteswissenschaftliche Pädagogik.md"
+      ],
+      "title": ""
+    },
     "发布了, 2006": {
       "aliases": [
         "发布了, 2006",
@@ -280844,6 +280933,21 @@
       ],
       "title": ""
     },
+    "弗利特纳, 1979": {
+      "aliases": [
+        "弗利特纳, 1979",
+        "弗利特纳 (1979)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "弗利特纳, 1979"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-philosophy/Geisteswissenschaftliche Pädagogik.md"
+      ],
+      "title": ""
+    },
     "弗里曼, 1987": {
       "aliases": [
         "弗里曼, 1987",
@@ -280980,6 +281084,25 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "迈向民主的教化:杜威对德国教化传统的批判及重建"
+    },
+    "彭正梅, 2024": {
+      "aliases": [
+        "彭正梅, 2024",
+        "彭正梅 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "彭正梅, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-philosophy/Allgemeine Pädagogik.md",
+        "wiki/concepts/educational-philosophy/Geisteswissenschaftliche Pädagogik.md",
+        "wiki/facts/germany/German Movement.md",
+        "wiki/persons/germany/Herman Nohl.md",
+        "wiki/persons/germany/Wilhelm Flitner.md"
+      ],
+      "title": ""
     },
     "彭正梅等, 2019": {
       "aliases": [

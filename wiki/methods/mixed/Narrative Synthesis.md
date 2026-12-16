@@ -7,9 +7,9 @@ summary: "由 Jennie Popay et al.（2006）系统化制定的系统综述证据�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 29
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 32
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#fef3c7"
 cssclasses:
   - method-manual
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Concept Mapping]]"
   - "[[Logic Model]]"
   - "[[Reliability]]"
+  - "[[Social Work]]"
   - "[[Evaluation Research]]"
   - "[[Clinical Trial]]"
   - "[[Publication Bias]]"
@@ -46,7 +47,9 @@ related_methods:
   - "[[Mixed Methods Research]]"
   - "[[Qualitative Research]]"
   - "[[Effect Size]]"
+  - "[[Thematic Analysis]]"
   - "[[Content Analysis]]"
+  - "[[Vote Counting]]"
   - "[[Meta-analysis]]"
   - "[[Framework Synthesis]]"
 related_instruments: []
@@ -57,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-10-30
+updated: 2026-12-17
 ---
 
 ---
@@ -87,7 +90,7 @@ updated: 2026-10-30
 > [!method-stack] 方法层级
 > - **研究设计** 混合证据[[Systematic Review\|系统综述]]（Mixed Studies Systematic Review）、现实主义综述或复杂干预整合设计。
 > - **数据收集** 跨数据库系统检索、前瞻性与追溯性引文追踪、灰色文献搜集与多学科同行推荐。
-> - **分析方法** 主题分析（Thematic Analysis）、[[Content Analysis\|内容分析]]、投票计数（Vote Counting）、[[Concept Mapping\|概念图]]示（Concept Mapping）及跨案例模式匹配。
+> - **分析方法** [[Thematic Analysis|主题分析]]（Thematic Analysis）、[[Content Analysis\|内容分析]]、投票计数（[[Vote Counting]]）、[[Concept Mapping\|概念图]]示（Concept Mapping）及跨案例模式匹配。
 > - **辅助技术** 质性分析辅助软件（如 NVivo、Atlas.ti）、文献矩阵表及叙事汇总可视化工具。
 
 ---
@@ -107,7 +110,7 @@ updated: 2026-10-30
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 纳入综述的研究在干预方案、研究设计、测量指标或人群特征上具有高度[[Heterogeneity\|异质性]]，导致无法进行统计[[Meta-analysis\|元分析]]；涉及跨学科、跨行业（如教育、医疗、社会工作）的复杂制度或机制研究。[[Argument_Rickinson_2022_EducRes\|(Rickinson, Cirkony, et al., 2022, pp. 136–138)]]
+> - **适合使用** 纳入综述的研究在干预方案、研究设计、测量指标或人群特征上具有高度[[Heterogeneity\|异质性]]，导致无法进行统计[[Meta-analysis\|元分析]]；涉及跨学科、跨行业（如教育、医疗、[[Social Work|社会工作]]）的复杂制度或机制研究。[[Argument_Rickinson_2022_EducRes\|(Rickinson, Cirkony, et al., 2022, pp. 136–138)]]
 > - **谨慎使用** 文献仅有碎片化的定性观点且缺乏扎实的方法学记录，或[[Evaluation Research\|评价研究]]数量极少难以支撑跨研究比较。
 > - **不适合使用** 面对纯粹同质化的药物[[Clinical Trial\|临床试验]]或高度标准化的单一认知测验结果比较，此时应优先采用统计元分析。
 

@@ -8,10 +8,10 @@ aliases:
 summary: "Niklas Luhmann 与 Karl-Eberhard Schorr (1979) 提出的概念，指教育因果链条在当下无法获得经验验证，从而形成结构性技术赤字，催生了对量化硬事实与政策中介的永续需求。"
 type: concept
 domain: "comparative-education"
-related_count: 24
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - subject/comparative-education
   - theme/systems-theory
@@ -24,12 +24,16 @@ related_concepts:
   - "[[Scaffolding]]"
   - "[[Causality]]"
   - "[[Discourse]]"
+  - "[[Deficit Framing]]"
+  - "[[Visible Learning]]"
+  - "[[Professional Judgment]]"
   - "[[Evidence-Based Education]]"
   - "[[Policy Borrowing]]"
   - "[[Paradigm]]"
   - "[[New Public Management]]"
   - "[[Positivism]]"
   - "[[Open-Mindedness]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Variable]]"
   - "[[Performance Indicators]]"
 related_theories:
@@ -42,16 +46,18 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Niklas Luhmann]]"
+  - "[[Lars Qvortrup]]"
   - "[[Gita Steiner-Khamsi]]"
 related_facts:
   - "[[OECD]]"
   - "[[World Bank]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
+  - "[[Argument_Qvortrup_2019_NordSTEP]]"
 confidence: high
 status: draft
 created: 2026-09-12
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -112,7 +118,7 @@ updated: 2026-12-07
 > **因果技术的先天赤字** 教育系统宣称以人为加工对象并试图塑造其个性与未来，但由于心灵系统与心理过程对于外部交流具有操作封闭性，教育者永远无法精确预测或控制学生的内在认知反应；教育所宣称的长期育人功效必须推迟至未知的未来世界才能显现，这导致教育在本质上缺乏一种能确保投入必然产出预期成果的因果技术，构成了永久性的技术赤字。（Luhmann & Schorr, 1979）
 
 > [!claim] [[Lars Qvortrup|Qvortrup, L.]]
-> **微观教学中的情境相对因果计划与反馈修正** [[Lars Qvortrup|拉尔斯·克沃特鲁普]]（Lars Qvortrup）将卢曼与舍尔（Luhmann & Schorr, 1982a, 1982b）的教育技术赤字理论引入微观课堂教学与[[Visible Learning|可见的学习]]辩护，指出所有教师均在面向结果的努力效果无法完全预测的条件下工作。教师无法依赖机械的输入输出因果规则，而必须行使[[Professional Judgment|专业判断]]，依据“最可能有效”的统计概率知识制定情境相对的因果计划，主要面向事后可变因素调整行动，并将[[Feedback|反馈]]作为持续修正机制。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
+> **微观教学中的情境相对因果计划与反馈修正** [[Lars Qvortrup|拉尔斯·克沃特鲁普]]（Lars Qvortrup）将卢曼与舍尔（Luhmann & Schorr, 1982a, 1982b）的教育技术[[Deficit Framing|赤字理论]]引入微观课堂教学与[[Visible Learning|可见的学习]]辩护，指出所有教师均在面向结果的努力效果无法完全预测的条件下工作。教师无法依赖机械的输入输出因果规则，而必须行使[[Professional Judgment|专业判断]]，依据“最可能有效”的统计概率知识制定情境相对的因果计划，主要面向事后可变因素调整行动，并将反馈作为持续修正机制。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
 
 ---
 
@@ -151,7 +157,7 @@ updated: 2026-12-07
 > - **实证主义因果归因批判** 批判学者指出，将教育系统的不确定性绝对化为“技术赤字”，容易被政策制定者借用作为逃避政策失败责任或推卸教育质量承诺的理论托词。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
 
 > [!warning] 适用局限
-> 该概念解释的是政策制定者为何在宏观上面临无法消除的确定性焦虑，从而转向[[Policy Brokerage\|政策中介]]机构寻求量化工具支持；它不能直接作为微观教学拒绝采用有效循证教学策略或教育科研放弃因果实证探索的借口。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
+> 该概念解释的是政策制定者为何在宏观上面临无法消除的确定性焦虑，从而转向[[Policy Brokerage\|政策中介]]机构寻求量化工具支持；它不能直接作为微观教学拒绝采用有效[[Evidence-Based Teaching|循证教学]]策略或教育科研放弃因果实证探索的借口。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
 
 ---
 

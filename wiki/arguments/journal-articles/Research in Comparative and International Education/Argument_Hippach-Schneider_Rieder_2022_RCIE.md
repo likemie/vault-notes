@@ -27,6 +27,7 @@ related_concepts:
   - "[[Further Education]]"
   - "[[Literature Search]]"
   - "[[Apprenticeship]]"
+  - "[[Social Work]]"
   - "[[Lifelong Learning]]"
   - "[[Triangular Cooperation]]"
   - "[[Horizontal Coordination]]"
@@ -52,7 +53,6 @@ related_methods:
   - "[[Documentary Analysis]]"
   - "[[Expert Interview]]"
   - "[[Qualitative Content Analysis]]"
-  - "[[Content Analysis]]"
   - "[[Comparative Policy Analysis]]"
   - "[[In-depth Interview]]"
   - "[[Transcription in Qualitative Research]]"
@@ -78,7 +78,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-11-20
-updated: 2026-12-16
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hippach-Schneider_Rieder_2022_RCIE"
@@ -129,7 +129,7 @@ issuing_organization: ""
 > |------|----------------|
 > | **文献与政策文本分析**<br>[[Documentary Analysis]] | 检索 2016 至 2019 年间德瑞两国关于数字化与职教体系的初级政策文本、法案条文、行会倡议、白皮书及学术[[Document\|文献]]，归纳为五大主题群组与七类相关度分级范畴。 |
 > | **半结构化专家访谈**<br>[[Expert Interview]] | 针对德瑞两国职教与数字化交叉领域的 16 位核心行动者代表实施指南式访谈（Niebert & Gropengiesser, 2013; Coughlan et al., 2009），各访谈 8 位，覆盖雇主组织、工会、联邦主管部委、州文教部门、督导机构与教师协会。 |
-> | **质性内容分析**<br>[[Qualitative Content Analysis]] | 依据菲利普·迈林（Philipp Mayring）的归纳总结性质性[[Content Analysis\|内容分析]]规程（Mayring & Fenzl, 2019），对访谈逐字稿进行文本缩减、范畴提炼与双人独立循环复核，提取行动者诉求与利益博弈焦点。 |
+> | **质性内容分析**<br>[[Qualitative Content Analysis]] | 依据菲利普·迈林（Philipp Mayring）的归纳总结性质性内容分析规程（Mayring & Fenzl, 2019），对访谈逐字稿进行文本缩减、范畴提炼与双人独立循环复核，提取行动者诉求与利益博弈焦点。 |
 > | **比较政策分析**<br>[[Comparative Policy Analysis]] | 横向对照德瑞两国在法律宪制权限、政策行动空间、社会伙伴权能配比以及数字化应对弹性上的制度共性与国别分异（Ebner & Nikolai, 2010; Trampusch & Busemeyer, 2010）。 |
 
 > [!sample-panel]- 样本与材料快照
@@ -205,7 +205,7 @@ issuing_organization: ""
 > 德瑞两国应对数字化冲击的制度差异首先根源于国家公权力的法律职权配置。瑞士由联邦统揽各行业职业教育立法权，将职业培训与国家科研创新战略整体打包推进；德国则因联邦管理企业培训与各州掌控公立学校的双轨分割，加上宪法合作禁令限制，在学校数字化设备投资与国家层面统筹规划上产生巨大的协调内耗。
 
 > [!sub-claim] 1. 瑞士由联邦统一立法并打包国家科研预算，推动职教快速跟进数字转型
-> 瑞士在 1999 年修订《联邦宪法》时将原本分散于各州的卫生、社会工作与艺术类学徒制统一收归联邦管辖（宪法第 63 条与第 63a 条），打破了行业与学段区隔（Kiener, 2004a, 2004b; Wettstein et al., 2014）。2002 年通过并于 2004 年生效的《[[Swiss Vocational and Professional Education and Training Act|瑞士联邦职业教育法]]》（Vocational and Professional Education and Training Act, VPETA / BBG）第一条开宗明义确立合作原则，将职业与专业教育培训法定界定为联邦、州与工作界组织的共同任务。这一全行业立法架构带来了显著的战略协同优势（Hippach-Schneider & Rieder, 2021）。
+> 瑞士在 1999 年修订《联邦宪法》时将原本分散于各州的卫生、[[Social Work|社会工作]]与艺术类学徒制统一收归联邦管辖（宪法第 63 条与第 63a 条），打破了行业与学段区隔（Kiener, 2004a, 2004b; Wettstein et al., 2014）。2002 年通过并于 2004 年生效的《[[Swiss Vocational and Professional Education and Training Act|瑞士联邦职业教育法]]》（Vocational and Professional Education and Training Act, VPETA / BBG）第一条开宗明义确立合作原则，将职业与专业教育培训法定界定为联邦、州与工作界组织的共同任务。这一全行业立法架构带来了显著的战略协同优势（Hippach-Schneider & Rieder, 2021）。
 
 > [!feature] 瑞士全行业统筹与科研创新联动的制度支柱
 > - **宪制立法权统辖整合** 1999 年修宪前，瑞士职业教育呈现明显的条块分割：商业与手工业学徒制归联邦管理，卫生、护理、社会服务及艺术设计等领域的职业培训则由各州独立自治管辖。1999 年宪法修正案终结了这一割裂历史，将所有行业的全阶段职业技能培训立法权统辖于联邦经济、教育与科研部（Federal Department of Economic Affairs, Education and Research, EAER）辖下的国家教育、科研与创新秘书处（SBFI），奠定了全行业统一标准的宪法根基（Kiener, 2004a）。

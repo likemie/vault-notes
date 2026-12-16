@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 22
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -21,6 +21,7 @@ tags:
   - theme/curriculum
   - theory/social-realism
 related_concepts:
+  - "[[Social Work]]"
   - "[[Discourse]]"
   - "[[Powerful Knowledge]]"
   - "[[Epistemology]]"
@@ -55,7 +56,7 @@ updated: 2026-12-17
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 新西兰奥克兰大学教育与社会工作学院（Faculty of Education and Social Work, The University of Auckland）课程学者，[[Social Realism|社会实在论]]（Social Realism）课程研究代表人物（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
+> - **身份位置** 新西兰奥克兰大学教育与[[Social Work|社会工作]]学院（Faculty of Education and Social Work, The University of Auckland）课程学者，[[Social Realism|社会实在论]]（Social Realism）课程研究代表人物（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）。
 > - **核心角色** 将[[Basil Bernstein|巴兹尔·伯恩斯坦]]（Basil Bernstein）的课程[[Discourse|话语]]理论与[[Michael Young|迈克尔·杨]]（Michael Young）、[[Johan Muller|约翰·穆勒]]（Johan Muller）的[[Powerful Knowledge|有力知识]]原则转化为可操作的课程设计与文本编码工具。
 > - **代表贡献** 提出并发展[[Curriculum Design Coherence Model|课程设计连贯性模型]]（Curriculum Design Coherence Model, CDCM）；联合提出用于跨学科课程文本研究的[[Translation Device|翻译装置]]（Translation Device）；系统评估新西兰国家课程及[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]（Te Mātaiaho）中的[[Epistemology|认识论]]结构与[[Conceptual Signalling|概念信号]]。
 

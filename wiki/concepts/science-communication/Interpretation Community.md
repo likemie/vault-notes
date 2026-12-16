@@ -6,24 +6,33 @@ aliases:
 summary: "特定群体中某种解释因契合政治或意识形态利益而获得传播动量，并从个人观点演变为广为接受事实的社会认知机制"
 type: concept
 domain: "science-communication"
-related_count: 0
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - interpretation-community
   - paradigm/interpretivist
-related_concepts: []
+related_concepts:
+  - "[[Doxa]]"
+  - "[[Champ]]"
+  - "[[Falsification]]"
+  - "[[Visible Learning]]"
+  - "[[Positivism]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Lars Qvortrup]]"
+  - "[[John Hattie]]"
+related_facts:
+  - "[[Danish Public School Reform]]"
+related_arguments:
+  - "[[Argument_Qvortrup_2019_NordSTEP]]"
 confidence: low
 status: active
 created: '2026-05-03'
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -42,8 +51,8 @@ updated: 2026-12-07
 > *A particular, sometimes incorrect, interpretation gains momentum, e.g. because it supports political or ideological interests, and gradually it emerges from being an opinion to becoming a broadly accepted fact.*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Doxa]] — [[Doxa|不言自明之见]]强调社会场域中未经反思的前反思共识；解释社群侧重特定利益群体在争议情境中围绕特定文本或议题迅速结成并强化特定解读的动态过程。
-> - 不等于 纯学术反驳社群 — 科学共同体以公开透明的证据核查与可证伪性对话为基础；利益驱动的解释社群往往通过群体内部互相强化来排斥外部澄清。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
+> - 不等于 [[Doxa]] — 不言自明之见强调社会[[Champ|场域]]中未经反思的前反思共识；解释社群侧重特定利益群体在争议情境中围绕特定文本或议题迅速结成并强化特定解读的动态过程。
+> - 不等于 纯学术反驳社群 — 科学共同体以公开透明的证据核查与[[Falsification|可证伪性]]对话为基础；利益驱动的解释社群往往通过群体内部互相强化来排斥外部澄清。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
 
 ---
 

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: switzerland
 person_region: "switzerland"
-person_related_count: 36
+person_related_count: 39
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Epistemological Theories]]"
   - "[[Self-control]]"
   - "[[Emergence]]"
+  - "[[Scientific Reasoning]]"
   - "[[Paradigm]]"
   - "[[Prefrontal Cortex]]"
   - "[[Executive Function]]"
@@ -48,10 +49,12 @@ related_theories:
   - "[[Behaviorism]]"
   - "[[Dynamic Knowledge and Learning Model]]"
 related_methods:
+  - "[[Inference to the Best Explanation]]"
   - "[[Experimental Research]]"
 related_persons:
   - "[[Alfred Binet]]"
   - "[[Jean-Jacques Rousseau]]"
+  - "[[Martin Thrupp]]"
   - "[[John Hattie]]"
   - "[[Lev Vygotsky]]"
   - "[[B. F. Skinner]]"
@@ -66,7 +69,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-04
-updated: 2026-11-15
+updated: 2026-12-17
 ---
 
 ---
@@ -88,7 +91,7 @@ updated: 2026-11-15
 > - **1918** 获得纳沙泰尔大学自然科学博士学位，随后转向心理学、逻辑学与哲学认识论研究。
 > - **1919–1921** 在巴黎[[Alfred Binet|比奈]]实验室从事儿童智力测验标准化工作，注意到儿童在逻辑推理中展现出系统的定型错误，推断儿童思维拥有不同于成人的质性结构。
 > - **1921–1925** 受邀出任日内瓦[[Jean-Jacques Rousseau|卢梭]]研究所研究主任，广泛开展儿童语言、概念与道德判断的临床访谈。
-> - **1929–1939** 任日内瓦大学科学思想史教授，并长期兼任[[International Education|国际教育]]局（IBE）局长，推动儿童认知规律在国际教育中的应用。
+> - **1929–1939** 任日内瓦大学科学思想史教授，并长期兼任[[International Education|国际教育]]局（[[Inference to the Best Explanation|IBE]]）局长，推动儿童认知规律在国际教育中的应用。
 > - **1955** 创办日内瓦国际发生认识论中心并长期主持跨学科研究，汇聚全球哲学家、逻辑学家与心理学家。
 > - **1980** 逝世于瑞士日内瓦，享年 84 岁。
 
@@ -115,7 +118,7 @@ updated: 2026-11-15
 ---
 
 > [!claim] 核心思想
-> 皮亚杰断言知识是认知主体通过与物理和社会环境持续相互作用而积极建构的动态适应产物。儿童的智力发展表现为由低级向高级连续演进的认知平衡化过程：当外部经验挑战已有认知图式时，个体通过同化（将外部现实纳入既有图式）与顺应（应对环境扰动改造既有图式）达成认知再平衡，经历四个年龄依存且不可跳跃的发展阶段——感知运动阶段（0–2岁）、前运算阶段（2–7岁）、具体运算阶段（7–11岁）与形式运算阶段（11–16岁）。科学思维本质上是一个持续建构与重组的演进过程。
+> 皮亚杰断言知识是认知主体通过与物理和社会环境持续相互作用而积极建构的动态适应产物。儿童的智力发展表现为由低级向高级连续演进的认知平衡化过程：当外部经验挑战已有认知图式时，个体通过同化（将外部现实纳入既有图式）与顺应（应对环境扰动改造既有图式）达成认知再平衡，经历四个年龄依存且不可跳跃的发展阶段——感知运动阶段（0–2岁）、前运算阶段（2–7岁）、具体运算阶段（7–11岁）与形式运算阶段（11–16岁）。[[Scientific Reasoning|科学思维]]本质上是一个持续建构与重组的演进过程。
 
 > [!citation-card] 论知识作为主客交互动作的建构本质
 > 知识植根于动作，认知既非对客体的被动记录，亦非先天预设观念的简单展开；认识客体意味着对其施加操作与转换。[[Argument_Bolton_2017_ArchPsych|(Bolton & Hattie, 2017, pp. 2–3)]]
@@ -133,7 +136,7 @@ updated: 2026-11-15
 > - **理论路径** 奠定现代认知发展心理学与[[Constructivist Paradigm|建构主义范式]]的理论基石，催生了[[Neo-Piagetian Theories|新皮亚杰理论]]（Neo-Piagetian Theories）以及关于认知平衡化动力机制的持续探索。
 > - **方法路径** 创立“临床访谈法”（Clinical Method），将开放观察、实物操作与启发式反诘融为一体，为质性儿童思维与概念建构研究树立了方法学[[Paradigm|范式]]。
 > - **政策与实践路径** 深刻重塑了全球学前教育与K-12课程设计，确立了发展适宜性实践（Developmentally Appropriate Practice, DAP）原则与以动手探究为中心的活动课程传统。
-> - **跨国传播与论辩** 理论在当代教育研究中持续焕发活力：克沃特鲁普（[[Argument_Qvortrup_2015_Paideia|Qvortrup, 2015]]）以皮亚杰的同化与顺应阐释知识形态之间的动态互动；博尔顿与[[John Hattie|哈蒂]]（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017]]）将皮亚杰阶段过渡与[[Prefrontal Cortex|前额叶皮层]]生理发育和[[Executive Function|执行功能]]对齐；塞格霍姆等（[[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022, p. 650]]）借助皮亚杰关于“科学思维是持续建构与重组的过程而非静态实体”的认识论论断，批判国家[[School Inspection|教育督导]]机构将学术研究冻结为静态“当前知识状态”的[[Technical Rationality|技术理性]]倾向。
+> - **跨国传播与论辩** 理论在当代教育研究中持续焕发活力：克沃[[Martin Thrupp|特鲁普]]（[[Argument_Qvortrup_2015_Paideia|Qvortrup, 2015]]）以皮亚杰的同化与顺应阐释知识形态之间的动态互动；博尔顿与[[John Hattie|哈蒂]]（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017]]）将皮亚杰阶段过渡与[[Prefrontal Cortex|前额叶皮层]]生理发育和[[Executive Function|执行功能]]对齐；塞格霍姆等（[[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022, p. 650]]）借助皮亚杰关于“科学思维是持续建构与重组的过程而非静态实体”的认识论论断，批判国家[[School Inspection|教育督导]]机构将学术研究冻结为静态“当前知识状态”的[[Technical Rationality|技术理性]]倾向。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Bolton_2017_ArchPsych|Bolton and Hattie (2017)]] — 探究皮亚杰认知发展阶段与儿童大脑前额叶皮层发育及执行功能之间的神经生理对应机制。

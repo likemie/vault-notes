@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 44
+person_related_count: 45
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Positivism]]"
   - "[[Paradigm]]"
+  - "[[Social Work]]"
   - "[[Institutional Displacement]]"
   - "[[Discourse]]"
   - "[[Phronesis]]"
@@ -80,7 +81,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-03'
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -103,7 +104,7 @@ updated: 2026-12-13
 > - **1972** 出任麻省理工学院（MIT）城市研究与规划系福特讲席教授直至逝世，长期主持组织学习与专业实践研究。
 > - **1974 / 1978** 与克里斯·阿吉里斯合著《专业实践中的理论》（*Theory in Practice*）与《组织学习》（*Organizational Learning*），系统界定提倡理论（Espoused Theory）、使用理论（Theory-in-Use）与双环学习。
 > - **1983 / 1987** 先后出版代表作《反思性实践者》（*The Reflective Practitioner*）与《培养反思性实践者》（*Educating the Reflective Practitioner*），确立反思性专业认识论[[Paradigm|范式]]。
-> - **1997** 逝世于波士顿，其反思性实践理论成为教师教育、护理、社会工作与建筑规划领域的经典指南。
+> - **1997** 逝世于波士顿，其反思性实践理论成为教师教育、护理、[[Social Work|社会工作]]与建筑规划领域的经典指南。
 
 ---
 

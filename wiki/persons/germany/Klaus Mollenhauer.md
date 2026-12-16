@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1928"
 died: "1998"
 lifespan: "1928–1998"
@@ -23,6 +23,7 @@ tags:
   - region/germany
 related_concepts:
   - "[[Social Pedagogy]]"
+  - "[[Social Work]]"
   - "[[Buen Vivir]]"
   - "[[Champ]]"
   - "[[Allgemeine Pädagogik]]"
@@ -59,7 +60,7 @@ updated: 2026-12-17
 > - **1959 — *Die Ursprünge der Sozialpädagogik in der industriellen Gesellschaft*（《论工业社会中社会教育学的起源》）** 考察工业社会结构变革与工人阶级贫困问题，论证社会教育学起源于资本主义社会危机。
 > - **1964 — *Einführung in die Sozialpädagogik*（《社会教育学引论》）** 系统建构社会教育学学科框架，将普通性与社会性确立为新教育的前提和条件。
 > - **1983 — *Vergessene Zusammenhänge*（《被遗忘的关联》）** 探讨文化与教育关系，回溯[[Jean-Jacques Rousseau|卢梭]]至施莱尔马赫奠定的现代教育学开端传统。
-> - **1990 — *Jugendhilfe*（《青少年帮扶》）** 论述唯有促使受教者以自主活动参与自身教化过程并将社会工作置于与其他社会子系统的非等级性关系中，社会教育实践方能认可其开放的可塑性。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
+> - **1990 — *Jugendhilfe*（《青少年帮扶》）** 论述唯有促使受教者以自主活动参与自身教化过程并将[[Social Work|社会工作]]置于与其他社会子系统的非等级性关系中，社会教育实践方能认可其开放的可塑性。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
 
 ---
 

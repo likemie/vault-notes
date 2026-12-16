@@ -6,7 +6,7 @@ summary: "一种批判理论驱动的质性与行动研究方法，主张研究�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 15
+method_related_count: 16
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Informed Consent]]"
   - "[[Variable]]"
+  - "[[Social Work]]"
   - "[[Theoretical Perspective]]"
 related_theories:
   - "[[Critical Theory]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-06-16
-updated: 2026-11-25
+updated: 2026-12-17
 ---
 
 ---
@@ -110,7 +111,7 @@ updated: 2026-11-25
 > [!method-limits] 方法局限
 > - **偏误来源** 参与流于表面形式而实质权力仍由外部团队把控；社区强势个体可能代表弱势群体发声。
 > - **适用边界** 聚焦微观社区行动，对宏观政策法规等制度性结构约束的直接重塑能力有限。
-> - **误用风险** 将学术研究完全等同于社会工作干预，缺乏系统性的经验材料留存与批判性质性分析。
+> - **误用风险** 将学术研究完全等同于[[Social Work|社会工作]]干预，缺乏系统性的经验材料留存与批判性质性分析。
 > - **补救方式** 在启动阶段明晰各方决策权限与成果归属，引入持续反身性审议机制（Reflexive Audit）。
 
 ---

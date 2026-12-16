@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: russia
 person_region: "russia"
-person_related_count: 16
+person_related_count: 18
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ tags:
   - theme/collective-education
   - theme/labor-education
 related_concepts:
+  - "[[Social Work]]"
   - "[[Normal School]]"
   - "[[Pedagogical Subject]]"
   - "[[Document]]"
@@ -39,6 +40,7 @@ related_theories:
 related_methods: []
 related_persons:
   - "[[John Dewey]]"
+  - "[[Marcel Mauss]]"
   - "[[Stanislav Shatskii]]"
   - "[[Georg Lukács]]"
   - "[[Theodor Adorno]]"
@@ -51,11 +53,11 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-26
-updated: 2026-11-26
+updated: 2026-12-17
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 安东·马卡连柯（Anton Semyonovich Makarenko, 1888–1939）是苏联教育家、社会工作者和作家，主要以战后孤儿、流浪儿童和少年违法者的教育实践闻名（Filonov, 1994; Halvorsen, 2014）。
+> - **身份位置** 安东·马卡连柯（Anton Semyonovich Makarenko, 1888–1939）是苏联教育家、[[Social Work|社会工作]]者和作家，主要以战后孤儿、流浪儿童和少年违法者的教育实践闻名（Filonov, 1994; Halvorsen, 2014）。
 > - **核心关切** 将处境不利儿童的再社会化理解为集体生活的重建：儿童在有组织的共同劳动、共同责任与集体荣誉中重新获得社会身份。
 > - **方法与路径** 在高尔基工学团（Gorky Colony）和捷尔任斯基劳动公社（Dzerzhinsky labour commune）中发展出以**儿童集体、自我管理、劳动生产和严格要求中的尊重**为核心的教育方法（Filonov, 1994; Halvorsen, 2014）。
 > - **历史地位** 苏联集体主义教育与劳动教育的重要代表，并在英语矫正教育研究中被部分学者称为“苏联的[[John Dewey|杜威]]（John Dewey）”（Gehring et al., 2005；转引自 [[Argument_Ryabyy_2024_Maneto|Ryabyy, 2024, p. 103]]）。
@@ -74,7 +76,7 @@ updated: 2026-11-26
 > - **1930** 捷尔任斯基劳动公社实现经济自给，后来以工业生产和纪律化集体闻名。
 > - **1933–1935** 《教育诗》（*The Pedagogical Poem*，英译常作 *The Road to Life*）分期出版。
 > - **1935–1936** 在乌克兰内务人民委员部（NKVD）劳动殖民地部门任职，并一度负责布罗瓦雷殖民地。
-> - **1937–1938** 在莫斯科继续写作，出版《父母必读》和《塔上旗》。
+> - **1937–1938** 在[[Marcel Mauss|莫斯]]科继续写作，出版《父母必读》和《塔上旗》。
 > - **1939** 获劳动红旗勋章；同年 4 月 1 日在莫斯科近郊列车途中去世。
 
 > [!work-line] 主要著作与思想发展

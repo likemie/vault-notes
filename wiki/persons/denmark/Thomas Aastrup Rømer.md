@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: denmark
 person_region: "denmark"
-person_related_count: 49
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 50
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "1963"
 died: ""
 lifespan: "1963–至今"
@@ -63,6 +63,7 @@ related_persons:
   - "[[Immanuel Kant]]"
   - "[[Hannah Arendt]]"
   - "[[Ewald Terhart]]"
+  - "[[Martin Thrupp]]"
   - "[[Lars Qvortrup]]"
   - "[[Per Fibæk Laursen]]"
   - "[[Karl Popper]]"
@@ -80,7 +81,7 @@ related_facts:
 confidence: medium
 status: draft
 created: '2026-05-03'
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -141,7 +142,7 @@ updated: 2026-12-13
 > - **跨国传播与论辩** 其 2018 年发表于 *EPAT* 的研究成果被全球教育哲学界与批评学者广泛引用，与德国[[Ewald Terhart|特哈特]]（Terhart）、英国威廉（Wiliam）、里格利（Wrigley）及荷兰比斯塔（Biesta）的研究形成跨国批判共鸣。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 丹麦学者克沃特鲁普从支持者立场反驳罗默的反馈集权化论断，将其批评归入“[[Interpretation Community|解释社群]]”的误读。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 丹麦学者克沃[[Martin Thrupp|特鲁普]]从支持者立场反驳罗默的反馈集权化论断，将其批评归入“[[Interpretation Community|解释社群]]”的误读。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 丹麦心理学者与罗默就哈蒂底层理论是“激进[[Constructivist Paradigm|建构主义]]”还是“技术理性/[[Behaviorism|行为主义]]”展开深度学术商榷。
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 在波兰教育学研究中系统引介罗默关于可见学习导致“教学双重瓦解”的哲学批判。
 

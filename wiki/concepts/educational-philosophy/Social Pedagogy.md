@@ -8,7 +8,7 @@ aliases:
 summary: "植根于现代社会分化子系统的教育学分支与专业实践领域，以解决前现代等级危机与资本主义不平等危机为双重起源，通过管理性、扩展经验交往和咨询三类教育实践，支持受教者迈向自主行动并参与社会共同生活。"
 type: concept
 domain: "educational-philosophy"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ tags:
   - theme/social-work
   - region/germany
 related_concepts:
+  - "[[Social Work]]"
   - "[[Bildung]]"
   - "[[General Education]]"
   - "[[Bildsamkeit]]"
@@ -46,7 +47,7 @@ updated: 2026-12-17
 ---
 
 > [!def] Social Pedagogy
-> **社会教育学（Social Pedagogy，德文：Sozialpädagogik）** 是现代教育学中面向社会行动领域的分支学科与专业实践体系，其组织结构植根于分化的现代社会子系统之上，涵盖家庭社会工作、学校社会工作、就业社会工作、社区工作、青少年帮扶、社会热点干预与罪犯再社会化等专业形式。在现代教育与教化（[[Bildung]]）体系的基础阶段中，社会教育学负责传授和加强面向全体青少年的社会基础教育，与学校承担的普通基础教育（[[General Education]]）共同构成支持个体参与现代社会生活的基础支柱。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
+> **社会教育学（Social Pedagogy，德文：Sozialpädagogik）** 是现代教育学中面向社会行动领域的分支学科与专业实践体系，其组织结构植根于分化的现代社会子系统之上，涵盖家庭[[Social Work|社会工作]]、学校社会工作、就业社会工作、社区工作、青少年帮扶、社会热点干预与罪犯再社会化等专业形式。在现代教育与教化（[[Bildung]]）体系的基础阶段中，社会教育学负责传授和加强面向全体青少年的社会基础教育，与学校承担的普通基础教育（[[General Education]]）共同构成支持个体参与现代社会生活的基础支柱。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 将社会问题与生活困苦转化为具有自身逻辑的教育行动，通过教育支持使受教者获得参与社会变革与共同生活的能力。
@@ -152,6 +153,7 @@ updated: 2026-12-17
 > | [[Bildsamkeit]] | 概念 | 确立社会教育承认受教者开放发展潜能的人学前提。 |
 > | [[General Education]] | 概念 | 与社会基础教育共同组成现代教育和教化基础阶段的两大支柱。 |
 > | [[Didaktik]] | 概念 | 在社会教育领域分化为对象教学论、培训教学论与公共教学论。 |
+> | [[Social Work]] | 概念 | 社会教育学在家庭、学校、就业、社区与司法矫治等分化子系统中的主要专业实践形态。 |
 > | [[Dietrich Benner]] | 人物 | 系统提出社会教育学双重起源、三种教育实践与三重因果性检验标准。 |
 > | [[Klaus Mollenhauer]] | 人物 | 揭示工业社会与资本主义不平等构成社会教育学第二重历史起源。 |
 > | [[Johann Friedrich Herbart]] | 人物 | 奠定消极管理转向自我管理以及四阶段咨询性实践的理论原型。 |

@@ -10,7 +10,7 @@ title: "Argument_Peterson_1987_OpenCourt_Ch07"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch07"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch07"
 argument_kind: "book-chapter"
-argument_related_count: 45
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Summer School]]"
   - "[[Homework]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Social Work]]"
 related_persons:
   - "[[John Goormaghtigh]]"
   - "[[Gerard Renaud]]"
@@ -82,7 +83,7 @@ related_theories:
   - "[[Theory of Mind]]"
 status: draft
 created: 2026-09-29
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 ---
 
@@ -465,7 +466,7 @@ UWC 早期把和平寄托于潜在领导者的跨国共同生活、救援服务�
 > | 部分国家 | 中学生参与社会服务本身可能受到不鼓励 | 统一要求会与本国制度和政治文化冲突（pp. 183–184） |
 
 > [!case] 日常陪伴是否有价值，要看服务对象是否真正受益
-> 蒙得维的亚一名社会工作者提醒学生，探访老人、病人或处境不利儿童时，一盘棋或一次普通谈话在学生看来可能平淡，却可能是受访者整周最期待的时刻。这个案例说明，服务价值不能只按学生感到多么刺激来判断，还要看关系是否稳定、对方是否真正受益，以及学生是否克服了与陌生人接触的心理恐惧（p. 185）。
+> 蒙得维的亚一名[[Social Work|社会工作]]者提醒学生，探访老人、病人或处境不利儿童时，一盘棋或一次普通谈话在学生看来可能平淡，却可能是受访者整周最期待的时刻。这个案例说明，服务价值不能只按学生感到多么刺激来判断，还要看关系是否稳定、对方是否真正受益，以及学生是否克服了与陌生人接触的心理恐惧（p. 185）。
 
 > [!evidence-grid] CASS 的价值既来自紧急救援，也来自稳定的日常陪伴
 > - 大西洋学院救生艇和海岸警卫队在 1985 年 3 月凌晨参与海难搜救，并救起两名船员。

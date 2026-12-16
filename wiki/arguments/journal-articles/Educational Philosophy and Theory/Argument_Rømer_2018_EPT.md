@@ -35,6 +35,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Alienation]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Student Self-Assessment]]"
   - "[[Document]]"
   - "[[Educational Expectations]]"
   - "[[Academic Achievement]]"
@@ -54,6 +55,7 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Judgment of Taste]]"
   - "[[Education as Initiation]]"
+  - "[[Instructional Design]]"
   - "[[Objective Spirit]]"
   - "[[Falsification]]"
   - "[[Central Phenomenon]]"
@@ -72,6 +74,7 @@ related_methods:
   - "[[Internal Consistency]]"
 related_persons:
   - "[[John Hattie]]"
+  - "[[Martin Thrupp]]"
   - "[[Thomas Aastrup Rømer]]"
   - "[[Karl Popper]]"
   - "[[Immanuel Kant]]"
@@ -88,14 +91,14 @@ related_arguments:
   - "[[Argument_Qvortrup_2015_Paideia]]"
 status: completed
 created: '2026-05-03'
-updated: 2026-11-19
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Rømer_2018_EPT"
 argument_key: "Argument_Rømer_2018_EPT"
 argument_display_title: "A critique of John Hattie's theory of Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 61
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -104,7 +107,7 @@ journal: Educational Philosophy and Theory
 ---
 
 > [!question]
-> [[John Hattie|约翰·哈蒂]]（[[John Hattie]]）的《[[Visible Learning|可见的学习]]》（*Visible Learning*）在全球教育政策、[[School Leadership|学校领导]]与实践领域建立了广泛影响，但支撑其实证[[Meta-analysis|元分析]]背后的教育理论根基却鲜少接受哲学审查。托马斯·奥斯特鲁普·罗默（[[Thomas Aastrup Rømer]]）追问：可见学习深层所依赖的基本教育理论究竟是什么？该理论在概念逻辑、[[Epistemic Stances|认识论立场]]与教学论维度上是否能够成立？
+> [[John Hattie|约翰·哈蒂]]（[[John Hattie]]）的《[[Visible Learning|可见的学习]]》（*Visible Learning*）在全球教育政策、[[School Leadership|学校领导]]与实践领域建立了广泛影响，但支撑其实证[[Meta-analysis|元分析]]背后的教育理论根基却鲜少接受哲学审查。托马斯·奥斯[[Martin Thrupp|特鲁普]]·罗默（[[Thomas Aastrup Rømer]]）追问：可见学习深层所依赖的基本教育理论究竟是什么？该理论在概念逻辑、[[Epistemic Stances|认识论立场]]与教学论维度上是否能够成立？
 
 > [!claim] 核心主张
 > 可见学习根本上是一套狭隘评价理论吞噬教育与教学的产物；其实证体系通过[[Radical Constructivism|激进建构主义]]消解了教师作为文化中介的权威，依托逐级上收的反馈链构筑起监控性数据有机体，并在[[Epistemology|认识论]]层面将[[Karl Popper|卡尔·波普尔]]（[[Karl Popper]]）的客观知识世界彻底倒置为主观唯我论认知。
@@ -174,7 +177,7 @@ journal: Educational Philosophy and Theory
 > | 比较维度 | 传统教育学立场（[[Bildung]] / [[Didaktik]]） | 可见学习的评价理论立场（[[Pure Evaluation]]） |
 > |---|---|---|
 > | **教育本质** | 启蒙、成长、主体间交往与文化世代传承。 | 对给定干预目标达成度的回溯性量化审查。 |
-> | **[[Student-Teacher Relationship\|师生关系]]** | 教师作为文化传统代表者引导学生走向世界。 | 学习者成为自我监控、自我评价与自我调节的微型技术员。 |
+> | **[[Student-Teacher Relationship\|师生关系]]** | 教师作为文化传统代表者引导学生走向世界。 | 学习者成为自我监控、[[Student Self-Assessment\|自我评价]]与自我调节的微型技术员。 |
 > | **核心词汇** | 学科、民主、世界、开启、权威、引导、教化。 | 指标、基准、干预、测量、反馈、[[Effect Size\|效应量]]。 |
 > | **学科内容** | 教师热爱所教学科与人类客观文化精髓。 | 内容被边缘化，教师热爱退化为对自身教学效果的自恋。 |
 
@@ -303,7 +306,7 @@ journal: Educational Philosophy and Theory
 > | 维度 | 哲学对话范式（Buber / Bakhtin / Dewey / [[Socrates]]） | 可见学习的数据调控范式（Hattie） |
 > |---|---|---|
 > | **互动本质** | 主体间平等对话、意义生成的精神交往或苏格拉底式辨证。 | 追求 $d > 0.40$ 的信息碎片单向回路传输。 |
-> | **教育指向** | 理查德·斯坦利·彼得斯（Richard Stanley Peters）提出的[[Education as Initiation\|教育即引介]]（education as initiation），引领学生走入社会的艺术、文化与公共价值领域。 | 反向让学习对教师可见，为外科手术式的精准教学设计提供参数。 |
+> | **教育指向** | 理查德·斯坦利·彼得斯（Richard Stanley Peters）提出的[[Education as Initiation\|教育即引介]]（education as initiation），引领学生走入社会的艺术、文化与公共价值领域。 | 反向让学习对教师可见，为外科手术式的精准[[Instructional Design\|教学设计]]提供参数。 |
 > | **教师定位** | 引导学生探究公共世界的成熟文化主体。 | 彻底转变为自身教学效果的学徒与数据捕获者。 |
 
 通过抽空主体间对话，反馈演变为双重控制机制，其核心在于逆向捕获学生认知数据。

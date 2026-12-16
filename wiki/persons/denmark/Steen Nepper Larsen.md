@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: denmark
 person_region: "denmark"
-person_related_count: 33
+person_related_count: 39
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -41,10 +41,12 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[New Public Management]]"
   - "[[International Education]]"
+  - "[[Culture War]]"
   - "[[Document]]"
 related_theories:
   - "[[Phenomenology]]"
   - "[[Cognitive Capitalism]]"
+  - "[[Behaviorism]]"
   - "[[Critical Theory]]"
 related_methods:
   - "[[Effect Size]]"
@@ -56,19 +58,23 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Gert Biesta]]"
   - "[[Thomas Aastrup Rømer]]"
-related_facts: []
+  - "[[Lars Qvortrup]]"
+  - "[[Robin Alexander]]"
+related_facts:
+  - "[[European Education]]"
 related_arguments:
   - "[[Argument_Larsen_2019_EducSci]]"
+  - "[[Argument_Qvortrup_2019_NordSTEP]]"
 confidence: medium
 status: draft
 created: '2026-05-04'
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 丹麦奥胡斯大学（Aarhus University）丹麦教育学院（Danish School of Education）教育哲学副教授，当代欧洲教育哲学批判[[Positivism|实证主义]]证据本位运动的代表学者。
+> - **身份位置** 丹麦奥胡斯大学（Aarhus University）丹麦教育学院（Danish School of Education）教育哲学副教授，当代[[European Education|欧洲教育]]哲学批判[[Positivism|实证主义]]证据本位运动的代表学者。
 > - **核心角色** 在当代教育哲学与[[Critical Pedagogy|批判教育学]]网络中，以德国教化（[[Bildung]]）传统、二阶[[Blind Spot in Observation|观察盲点]]理论与具身[[Phenomenology|现象学]]为武器，系统解构[[John Hattie|约翰·哈蒂]]（John Hattie）的[[Visible Learning|可见的学习]]（Visible Learning，VL）[[Paradigm|范式]]，捍卫教育实践的不可还原性与不可即时可见性。
 > - **代表贡献** 提出解构证据主义的[[Blind Spot in Observation|观察盲点]]哲学批判框架、创立超越可见性范式的具身化与扩展辩证法、推动北欧当代 [[Bildung]] 理论复兴。
 
@@ -138,7 +144,7 @@ updated: 2026-12-08
 ---
 
 > [!critique] 批评索引
-> - **二分法与嘲弄话语批评** [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] 援引[[Robin Alexander|罗宾·亚历山大]]（Robin Alexander）的话语分类（Alexander, 2011）指出，拉森（Larsen, 2015; Bjerre et al., 2017）对哈蒂的批判采用二分法与嘲弄修辞，将统计学与关注独特学生强行对立，并把现代条件化[[Behaviorism|行为主义]]误读为台球碰撞式的古典机械因果论，使学术探讨滑向文化战争。
+> - **二分法与嘲弄话语批评** [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] 援引[[Robin Alexander|罗宾·亚历山大]]（Robin Alexander）的话语分类（Alexander, 2011）指出，拉森（Larsen, 2015; Bjerre et al., 2017）对哈蒂的批判采用二分法与嘲弄修辞，将统计学与关注独特学生强行对立，并把现代条件化[[Behaviorism|行为主义]]误读为台球碰撞式的古典机械因果论，使学术探讨滑向[[Culture War|文化战争]]。
 
 ---
 

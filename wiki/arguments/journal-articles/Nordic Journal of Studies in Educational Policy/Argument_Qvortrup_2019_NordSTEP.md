@@ -7,10 +7,10 @@ title: "Argument_Qvortrup_2019_NordSTEP"
 argument_key: "Argument_Qvortrup_2019_NordSTEP"
 argument_display_title: "Visible learning and its enemies – the missing link"
 argument_kind: "journal-article"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 authors:
   - "[[Lars Qvortrup|Qvortrup, L.]]"
 source_language: en
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Technology Deficit of Education]]"
   - "[[Reflexivity]]"
   - "[[Observing-Position Epistemology]]"
+  - "[[Culture War]]"
   - "[[Academic Achievement]]"
   - "[[Discourse]]"
   - "[[Self-Efficacy]]"
@@ -89,7 +90,7 @@ sources:
 part_of: ""
 status: active
 created: 2026-05-03
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
@@ -144,7 +145,7 @@ updated: 2026-12-08
 ---
 
 > [!claim|step] 论证步骤一　丹麦学界的误读来自政治动员与情绪化修辞
-> 丹麦教育界对 Hattie 及 VL 引介者的猛烈批评主要由反对改革的政治联盟驱动，其修辞策略把学术探讨变成了文化战争。
+> 丹麦教育界对 Hattie 及 VL 引介者的猛烈批评主要由反对改革的政治联盟驱动，其修辞策略把学术探讨变成了[[Culture War|文化战争]]。
 
 > [!sub-claim] 1. 反对 2014 年学校改革的政治利益催生了对 Hattie 的集体误读
 

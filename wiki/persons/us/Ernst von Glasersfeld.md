@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 25
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -26,6 +26,7 @@ tags:
   - cybernetics
   - cognitive-psychology
 related_concepts:
+  - "[[Scientific Reasoning]]"
   - "[[Epistemology]]"
   - "[[Paradigm]]"
   - "[[Constructivist Paradigm]]"
@@ -52,6 +53,7 @@ related_persons:
   - "[[Immanuel Kant]]"
   - "[[Niklas Luhmann]]"
   - "[[John Hattie]]"
+  - "[[Martin Thrupp]]"
   - "[[Thomas Aastrup Rømer]]"
   - "[[Karl Popper]]"
 related_facts: []
@@ -60,13 +62,13 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-03'
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 恩斯特·冯·[[Robert Glaser|格拉泽]]斯费尔德（Ernst von Glasersfeld, 1917–2010），德裔美籍哲学家、认知心理学家与二阶控制论学者，佐治亚大学名誉教授，科学推理研究所高级研究员。
+> - **身份位置** 恩斯特·冯·[[Robert Glaser|格拉泽]]斯费尔德（Ernst von Glasersfeld, 1917–2010），德裔美籍哲学家、认知心理学家与二阶控制论学者，佐治亚大学名誉教授，[[Scientific Reasoning|科学推理]]研究所高级研究员。
 > - **核心角色** 在当代[[Epistemology|认识论]]、认知发展理论与科学教育哲学网络中，他是[[Radical Constructivism|激进建构主义]]（Radical Constructivism）[[Paradigm|范式]]的开创者与旗帜人物；将[[Jean Piaget|让·皮亚杰]]（[[Jean Piaget]]）的发生认识论推向哲学彻底化，确立反表征主义与经验自足的学习观。
 > - **代表贡献** 创立[[Radical Constructivism|激进建构主义]]认识论框架；参与设计耶基斯灵长类人机交往的 Yerkish 人工语言系统；将经验可行性（Viability）原则引入数学与科学教育探究。
 
@@ -133,7 +135,7 @@ updated: 2026-10-22
 > - **哲学参照** 乔治·[[George Berkeley|贝克莱]]（[[George Berkeley]]） — 承袭其[[Empiricism|经验主义]]唯我论出发点，探讨存在即被感知的认知蕴涵。
 > - **理论对话者** [[Niklas Luhmann|尼克拉斯·卢曼]]（[[Niklas Luhmann]]） — 卢曼在社会系统论中高度赞赏并引证[[Robert Glaser|格拉泽]]斯费尔德的[[Radical Constructivism|激进建构主义]][[Epistemology|认识论]]与认知操作封闭性观点。
 > - **理论借用者** [[John Hattie|约翰·哈蒂]]（[[John Hattie]]） — 哈蒂在底层全面接纳其[[Constructivist Paradigm|建构主义]]学习观，却因试图在学生建构废墟上重构教师中心而引发理论自相矛盾。
-> - **批判论敌** 托马斯·奥斯特鲁普·罗默（[[Thomas Aastrup Rømer]]） — 严厉批评其唯我论前提将社会、文化、政治与公共真理排除在教育之外，使教学论退化为心智监控。
+> - **批判论敌** 托马斯·奥斯[[Martin Thrupp|特鲁普]]·罗默（[[Thomas Aastrup Rømer]]） — 严厉批评其唯我论前提将社会、文化、政治与公共真理排除在教育之外，使教学论退化为心智监控。
 > - **认识论对立面** [[Karl Popper|卡尔·波普尔]]（[[Karl Popper]]） — 波普尔的科学实在论与客观世界三构成了格拉泽斯费尔德主观经验论的精准对立面。
 
 ---

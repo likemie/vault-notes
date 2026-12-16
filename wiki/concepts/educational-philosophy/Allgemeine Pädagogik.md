@@ -126,17 +126,26 @@ updated: 2026-12-17
 
 ---
 
+> [!concept-proposition] 命题三｜德国普通教育学内部形成启蒙知识明朗与文化生命深邃并峙的双峰传统
+> **双峰传统与思想张力维度** 考察德国普通教育学在近代演进中分化出的两条主流路径及其相互制衡关系。
+>
+> > [!claim] 彭正梅 (2024)
+> > **启蒙《普通教育学》与文化《普通教育学》的辩证** 彭正梅指出，[[Johann Friedrich Herbart|赫尔巴特]]的《普通教育学》代表德国启蒙传统，以知识传递、概念分析与“精神呼吸法”展现教育的明朗；[[Wilhelm Flitner|威廉·弗利特纳]]（Wilhelm Flitner）的《普通教育学》（1950）则立足[[German Movement|德意志运动]]与[[Geisteswissenschaftliche Pädagogik|精神科学教育学]]传统，从自然、历史、精神唤醒与人格四重视角建构以生命和文化为核心的原理体系，展现教育的深邃。过度偏向赫尔巴特会使生命萎缩于知识教条之下，过度偏向弗利特纳则易使生命陷入非理性深渊并面临政治误用风险，二者间的张力构成德国普通教育学持续更新的动力。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 3, 7–9, 13–14)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **母体支撑命题** | 普通教育学为各分支学科提供不可化约的教化价值核心与哲学本体防线 | 抵御功利技术主义、反思教育本质 | [[Wolfgang Mitter\|Mitter]]; [[Dietrich Benner\|Benner]] |
 > | **交叉融通命题** | 普通教育学通过确立交叉领域建制化解形而上学封闭并融合经验社科 | 战后教育科学重建、两德体制比较研究 | [[Wolfgang Mitter\|Mitter]]; [[Oskar Anweiler\|Anweiler]] |
+> | **双峰张力命题** | 赫尔巴特启蒙明朗传统与弗利特纳文化深邃传统相互制衡 | 德国教育学史分期、启蒙与文化传统比较 | [[Johann Friedrich Herbart\|Herbart]]; [[Wilhelm Flitner\|Flitner]]; 彭正梅 |
 
 ---
 
 > [!dev-timeline] 概念演变
 > - **1806 — 科学教育学确立** [[Johann Friedrich Herbart|约翰·弗里德里希·赫尔巴特]]（Johann Friedrich Herbart）出版《从教育目的引出的[[Allgemeine Pädagogik|普通教育学]]》，标志着普通教育学作为独立科学门类的诞生；其体系以[[Praxis|实践哲学]]（伦理学）规定教育目的，以心理学阐明教学途径。
-> - **19世纪末–20世纪中叶 — [[Geisteswissenschaften|精神科学]]教育学派的深化** [[Wilhelm Dilthey|狄尔泰]]（Wilhelm Dilthey）、诺尔（Herman Nohl）等人确立精神科学教育学（Geisteswissenschaftliche Pädagogik），将普通教育学巩固为以历史文化理解、生命体验与人的教化为核心的人文科学母体。
+> - **19世纪末–20世纪中叶 — [[Geisteswissenschaftliche Pädagogik|精神科学教育学]]的系统化** [[Wilhelm Dilthey|狄尔泰]]（Wilhelm Dilthey）、[[Herman Nohl|赫尔曼·诺尔]]（Herman Nohl）等人奠定精神科学教育学，[[Wilhelm Flitner|弗利特纳]]（Wilhelm Flitner）则于 1933 年出版《系统教育学》、1950 年修订为《普通教育学》，将普通教育学确立为以生命四重视角、历史文化传承与参与式解释学为核心的人文科学体系。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]；[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 3, 7–11)]]
 > - **1960s–1980s — 实证论战与[[Comparative Education as a Cross-Sectional Area|交叉领域]]建制重构** 在德国社会学[[Positivism|实证主义]]争论（[[Positivist Dispute in German Sociology|Positivismusstreit]]）冲击下，[[Oskar Anweiler|奥斯卡·安维勒]]提出将比较教育定性为横切历史与社会的“[[Comparative Education as a Cross-Sectional Area|交叉领域]]”，推动普通教育学打破封闭思辨，开启跨学科接口。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]
 > - **21世纪初至今 — 抵抗[[Neoliberalism|新自由主义]]指标异化与全球趋同** 面对以跨国大规模评估与可测量[[Performance Indicators|绩效指标]]为代表的全球教育治理，当代学者重拾普通教育学母体传统，捍卫教育活动的不可度量性与伦理尊严。
 
@@ -171,12 +180,16 @@ updated: 2026-12-17
 > | [[Navigation Metaphor in Comparative Education]] | 概念 | 依托普通教育学学术传统的学者在面对行政权力干预时秉持的超然政策咨询立场。 |
 > | [[Social Pedagogy]] | 概念 | 普通教育学在社会行动领域的分支与专业实践体系，依托四大基本概念确立自身合法性。 |
 > | [[Bildsamkeit]] | 概念 | 普通教育学确立的核心人学前提，指未成年人面向未知世界开放的不确定可塑性。 |
+> | [[Geisteswissenschaftliche Pädagogik]] | 概念 | 德国普通教育学在 20 世纪上半叶的主流形态，以生命体验、文化传承与参与式解释学为特征。[[Argument_Peng_2024_JES\|(彭正梅, 2024, pp. 3, 11)]] |
 > | [[Oskar Anweiler]] | 人物 | 深刻阐发普通教育学母体地位、提出比较教育交叉领域论的德国比较教育学核心学者。 |
 > | [[Wolfgang Mitter]] | 人物 | 梳理普通教育学母体演进历程、对比欧陆与英国建制模式的比较教育学科史学者。 |
 > | [[Dietrich Benner]] | 人物 | 现代普通教育学核心学者，系统建构了教育行动相对独立性与人的可塑性理论。 |
+> | [[Herman Nohl]] | 人物 | 精神科学教育学核心奠基人，借德意志运动史观确立普通教育学的民族文化更新使命。[[Argument_Peng_2024_JES\|(彭正梅, 2024, pp. 6–7)]] |
+> | [[Wilhelm Flitner]] | 人物 | 撰成精神科学《普通教育学》（1950），形成与赫尔巴特启蒙传统并峙的文化高峰。[[Argument_Peng_2024_JES\|(彭正梅, 2024, p. 3)]] |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 详尽剖析德意志及中东欧教育科学以哲学性[[Allgemeine Pädagogik|普通教育学]]为母体的历史谱系，阐明其与英美独立系所建制传统的根本[[Paradigm|范式]]差异。
 > - [[Argument_Benner_2024_JECNUES|底特里希·本纳 (2024)]] — 将现代[[Allgemeine Pädagogik|普通教育学]]四个基本概念与三种经典教育实践引入社会教育领域，界定其合法性与转变成效标准。
+> - [[Argument_Peng_2024_JES|彭正梅 (2024)]] — 梳理弗利特纳《普通教育学》如何承接德意志运动与精神科学教育学传统，与赫尔巴特《普通教育学》构成德国教育学“启蒙”与“文化”的双峰传统。

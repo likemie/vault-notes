@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 21
+person_related_count: 22
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -26,6 +26,7 @@ tags:
   - theme/academic-mobility
 related_concepts:
   - "[[International Education]]"
+  - "[[Social Work]]"
   - "[[Student Mobility]]"
   - "[[Heterogeneity]]"
   - "[[Emergence]]"
@@ -55,13 +56,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 澳大利亚比较与[[International Education|国际教育]]学家，悉尼大学艺术与社会科学学院教育与社会工作学系正教授。
+> - **身份位置** 澳大利亚比较与[[International Education|国际教育]]学家，悉尼大学艺术与社会科学学院教育与[[Social Work|社会工作]]学系正教授。
 > - **学术专长** 专注亚太地区（特别是东南亚与中国）高等教育体制变革、教育政策移植、跨境[[Student Mobility|学生流动]]与学术治理比较研究。
 > - **代表贡献** 长期追踪[[ASEAN|东盟]]高等教育一体化与区域化进程，出版《东南亚高等教育：模糊的边界与变迁的平衡》（*Higher Education in Southeast Asia: Blurring Borders, Changing Balance*, 2011）等经典专著，系统厘清印尼、越南、马来西亚等国高等教育发展的历史文化[[Heterogeneity|异质性]]与现实瓶颈。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 4, 7, 8, 12)]]
 

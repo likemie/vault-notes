@@ -9,7 +9,7 @@ aliases:
 summary: "针对社会与心理科学（含教育学、犯罪学与社会工作）复杂随机对照试验的方法学报告规范与偏倚核查清单，在经典医学CONSORT标准基础上深度扩充了复杂干预理论、实施过程评估、对照组常规实践与利益冲突治理规范。"
 type: instrument
 instrument_type: checklist
-instrument_related_count: 22
+instrument_related_count: 23
 instrument_related_level: 2
 instrument_related_stars: "⭐⭐"
 instrument_related_color: "#e5e7eb"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Attrition]]"
   - "[[Variable]]"
   - "[[Evaluator Independence]]"
+  - "[[Social Work]]"
 related_theories:
   - "[[Theory of Change]]"
 related_methods:
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-10-16
+updated: 2026-12-17
 ---
 
 ---
@@ -138,6 +139,6 @@ updated: 2026-10-16
 > | 版本 | 语言与地区 | 目标人群 | 题项数 | 主要变化 | 来源 |
 > |---|---|---|---|---|---|
 > | CONSORT 2010 基础版 | 英语（全球） | 医学与临床平行组试验 | 25 项 | 确立医学双盲[[Randomised Controlled Trials\|随机对照试验]]报告金标准 | Schulz et al. (2010) |
-> | CONSORT-SPI 2018 扩展版 | 英语（全球） | 教育学、心理学、社会工作与犯罪学复杂干预试验 | 26 项（含拓展子条目共 37 个核查要素） | 增补[[Theory of Change\|变革理论]]、实施[[Implementation and Process Evaluation\|过程评估]]（IPE）、对照组常规状态描述、多层集群流失及利益冲突披露要求 | Montgomery et al. (2018) |
+> | CONSORT-SPI 2018 扩展版 | 英语（全球） | 教育学、心理学、[[Social Work\|社会工作]]与犯罪学复杂干预试验 | 26 项（含拓展子条目共 37 个核查要素） | 增补[[Theory of Change\|变革理论]]、实施[[Implementation and Process Evaluation\|过程评估]]（IPE）、对照组常规状态描述、多层集群流失及利益冲突披露要求 | Montgomery et al. (2018) |
 > | [[Education Endowment Foundation\|EEF]] 试验报告与 SAP 模板（2018 修订版） | 英语（英国） | 英格兰公立中小学现场教育干预 RCT | 契合 CONSORT-SPI 的刚性报告模板 | 将 CONSORT-SPI 全面融入 EEF 官方项目交付合同，要求评估团队必须按照此模板提交立项方案、[[Statistical Analysis Plan\|SAP]] 与最终报告 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]]; The EEF (2018) |
 

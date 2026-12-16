@@ -7,7 +7,7 @@ aliases:
 summary: "以商业资本逻辑、市场化工具与企业家精神重构社会公益与公共治理的宏观制度范式与意识形态，主张资本主义可天然具备慈善属性；其核心特征在于将国家传统的财政再分配职能转移至免税中介机构与顾问网络，将公共教育等领域转化为投资市场，引发民主问责侵蚀与公共财富逆向流动的批判。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -41,6 +41,7 @@ related_persons: []
 related_facts:
   - "[[McKinsey & Company]]"
   - "[[CORE Education]]"
+  - "[[Eat My Lunch]]"
   - "[[NEXT Foundation]]"
   - "[[Australian Schools Plus]]"
   - "[[Social Ventures Australia]]"
@@ -124,7 +125,7 @@ updated: 2026-12-17
 
 > [!case] 新西兰社会企业与跨界慈善赞助案例（2011–2018 年）
 > 2008 至 2017 年新西兰国家党执政期间，[[Social Impact Investing|社会投资]]与慈善话语成为[[Educational Privatisation|教育私有化]]的重要掩护（[[Argument_Thrupp_2020_JEAH\|Thrupp et al., 2020]]）：
-> - **Eat My Lunch（2015 年成立）** 采用买一捐一商业模式，雇佣 55 名以上员工并服务超过 2,000 家企业客户，同时依托 35 名以上志愿者为低[[Socioeconomic Status|社会经济地位]]学校儿童提供免费午餐，将商业盈利与福利捐赠话语融为一体。
+> - **[[Eat My Lunch]]（2015 年成立）** 采用买一捐一商业模式，雇佣 55 名以上员工并服务超过 2,000 家企业客户，同时依托 35 名以上志愿者为低[[Socioeconomic Status|社会经济地位]]学校儿童提供免费午餐，将商业盈利与福利捐赠话语融为一体。
 > - **The Education Hub** 由与美国 Robertson Foundation 关联的 Aotearoa Foundation 与 [[NEXT Foundation]] 资助，面向教师提供[[Research Translation|研究转化]]平台。
 > - **Life Education Trust** 作为新西兰最大的小学健康教育外部供应商，与软饮商 Frucor、药企葛兰素史克及多家老虎机信托建立合作，使企业与博彩业借公益形象获得公关声誉与政策影响力。
 

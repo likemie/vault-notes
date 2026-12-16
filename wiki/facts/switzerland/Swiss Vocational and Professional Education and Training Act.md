@@ -13,7 +13,7 @@ subtype: policy
 region: switzerland
 fact_region: "switzerland"
 fact_kind: "policy"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ tags:
   - theme/digital-transformation
 related_concepts:
   - "[[Further Education]]"
+  - "[[Social Work]]"
   - "[[Apprenticeship]]"
   - "[[School Inspection]]"
   - "[[General Education]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -59,7 +60,7 @@ updated: 2026-12-15
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 瑞士联邦议会于 2002 年 12 月 13 日审议通过，自 2004 年 1 月 1 日起全面生效实施。
 > - **适用地区 / 对象** 适用于瑞士全境二十六个联邦州；规范中等二级职业教育培训（Vocational Education and Training, VET）、高等专业教育（Professional Education and Training, [[Punctuated Equilibrium Theory|PET]]）、职业资格考试及职业导向的[[Further Education|继续教育]]。
-> - **问题背景** 历史传统的瑞士职业教育主要由各州自治管理且行业分散，卫生、护理、社会工作与艺术等关键领域长期游离于联邦统一职教体系之外；1999 年瑞士联邦宪法修正案（第 63 条与第 63a 条）赋予联邦对职业教育的全面管辖权，亟需整合全行业领域的现代统一法案。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 621, 627)]]
+> - **问题背景** 历史传统的瑞士职业教育主要由各州自治管理且行业分散，卫生、护理、[[Social Work|社会工作]]与艺术等关键领域长期游离于联邦统一职教体系之外；1999 年瑞士联邦宪法修正案（第 63 条与第 63a 条）赋予联邦对职业教育的全面管辖权，亟需整合全行业领域的现代统一法案。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 621, 627)]]
 > - **制度位置** 奠定瑞士现代职业与专业教育培训体系（Vocational and Professional Education and Training, VPET）的最高位阶基本法律，与 2017 年施行的《联邦继续教育法》（Continuing Education and Training Act, WeBiG）共同构成瑞士终身技能形成的法定制度基石。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 627–628)]]
 
 ---

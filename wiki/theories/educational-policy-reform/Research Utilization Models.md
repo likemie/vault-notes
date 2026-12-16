@@ -9,10 +9,10 @@ aliases:
 summary: "由卡罗尔·韦斯开创并经公共政策与教育研究发展的理论模型谱系，系统阐明学术研究进入政策与实践的非线性多元机制（知识驱动、问题解决、互动、政治、战术、启蒙及社会智识事业），奠定工具性、概念性与象征性使用三元分类的基础。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 59
-theory_related_level: 5
-theory_related_stars: "💎⭐⭐"
-theory_related_color: "#ffedd5"
+theory_related_count: 62
+theory_related_level: 6
+theory_related_stars: "💎💎"
+theory_related_color: "#fef3c7"
 tags:
   - field/educational-policy-reform
   - theme/research-use
@@ -55,12 +55,15 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Epistemology]]"
   - "[[Knowledge-that and Know-how-to]]"
+  - "[[Student Attitude]]"
   - "[[Academic Achievement]]"
   - "[[Research Question]]"
   - "[[Operationalization]]"
+  - "[[Social Work]]"
   - "[[Teacher Collaboration]]"
   - "[[Professional Judgment]]"
   - "[[Evidence-Based Policy-Making]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Knowledge Production]]"
   - "[[Document]]"
 related_theories:
@@ -87,7 +90,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-29
-updated: 2026-11-19
+updated: 2026-12-17
 ---
 
 ---
@@ -191,7 +194,7 @@ updated: 2026-11-19
 > [!theory-stance] [[Epistemic Stances\|认识论立场]]
 > - **[[Ontology\|本体论]]** 将社会实践、教育政策与教学过程理解为充斥着多元价值竞争、不确定性与微观互动的复杂社会系统，否定将实践简化为纯粹机械输入-输出工程的确定论本体观。
 > - **[[Epistemology\|认识论]]** 秉持多元认识论（Pluralist Epistemology），认为学术研究提供的命题性知识（[[Knowledge-that and Know-how-to\|propositional knowledge]]）并不天然高于实践者的情境性知识（Tacit & Contextual Knowledge），真正的有效利用是多元知识形态在情境中的重构与融合。
-> - **方法含义** 倡导采用[[Mixed Methods Research\|混合方法]]、[[Framework Synthesis\|框架综合]]、质性追踪与多维度量表测评（如将[[Research Utilization\|研究利用]]细分为意识、态度、技能、日常使用等多阶潜[[Variable\|变量]]），避免用简单的“用/没用”二分法进行统计。
+> - **方法含义** 倡导采用[[Mixed Methods Research\|混合方法]]、[[Framework Synthesis\|框架综合]]、质性追踪与多维度量表测评（如将[[Research Utilization\|研究利用]]细分为意识、[[Student Attitude|态度]]、技能、日常使用等多阶潜[[Variable\|变量]]），避免用简单的“用/没用”二分法进行统计。
 > - **不能直接推出的东西** 不能根据某一模型（如启蒙模型）自动证明具体教学改革必然提升学生[[Academic Achievement\|学业成绩]]，也不能从理论上论证“[[Conceptual, Instrumental, and Symbolic Use of Research\|工具性使用]]必然优于概念性使用”的规范性价值判断。
 
 > [!theory-use] 如何用于研究
@@ -224,7 +227,7 @@ updated: 2026-11-19
 > - **1980 — 机制深化** Weiss 发表 *Knowledge Creep and Decision Accretion*，正式提出“知识渗透”与“决策累积”概念，为[[Conceptual, Instrumental, and Symbolic Use of Research\|概念性使用]]奠定微观认知与社会学机制解释。
 > - **1982 — 类型学提炼** Beyer & Trice 在组织研究中进一步将纷繁的利用形态凝练为**工具性（Instrumental）**、**概念性（Conceptual）** 与**象征性（Symbolic）** 三元分类，成为后续实证研究最通用的[[Operationalization\|操作化]]工具。
 > - **1991 — 过程模型重构** Weiss 在公共政策研究中提炼出研发、问题解决、互动与战术四类政策过程模型（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03\|Cohen et al., 2011, p. 43]]）。
-> - **2007 — 跨部门体系化** Nutley, Walter & Davies 出版专著 *Using Evidence: How research can inform public services*，整合公共卫生、社会工作与教育研究中的证据利用机制，确立当代循证实践理论骨架。
+> - **2007 — 跨部门体系化** Nutley, Walter & Davies 出版专著 *Using Evidence: How research can inform public services*，整合公共卫生、[[Social Work|社会工作]]与教育研究中的证据利用机制，确立当代循证实践理论骨架。
 > - **2023 — 测量操作化落地** Kazancı Tınmaz & Sezgin 将研究利用模型与[[Theory of Planned Behavior\|计划行为理论]]深度融合，成功编制 20 题四维度[[Research Literacy Scale for Teachers\|教师研究素养量表]]（RLS），实证揭示做研究与读期刊的双轨赋能路径（[[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|Kazancı Tınmaz & Sezgin, 2023]]）。
 > - **2026 — 协作生态拓展** Hagevold et al. 在《Educational Research Review》发表综述，运用研究利用类型学剖析国际[[Teacher Collaboration|教师协作]]参与科研的深层整合与浅层合规机制（[[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al., 2026]]）。
 
@@ -241,7 +244,7 @@ updated: 2026-11-19
 > > [!axis] 线性传输假设与复杂系统演化的[[Paradigm\|范式]]对立
 > > 传统[[Evidence-Based Policy-Making|循证政策制定]]者依然偏好“知识驱动”与“[[Problem Solving\|问题解决]]”的线性逻辑，试图建立从国家证据中心（如 [[What Works Clearinghouse]]）直接下达操作指南的管道；[[Complexity Theory\|复杂性理论]]学者则认为该构想在复杂教育生态中注定失灵。
 > >
-> > - **Hargreaves（1996）** 主张建立类似循证医学的[[Knowledge Production\|知识生产]]与直接转化体系。
+> > - **Hargreaves（1996）** 主张建立类似[[Evidence-Based Medicine|循证医学]]的[[Knowledge Production\|知识生产]]与直接转化体系。
 > > - **Greenhalgh and Wieringa（2011）** 批评单纯的知识传输（[[Knowledge Transfer]]）隐喻脱离实际，呼吁全面转向基于社会实践的知识流动与共创（[[Knowledge Mobilisation]]）。
 
 > [!critique] 批评索引

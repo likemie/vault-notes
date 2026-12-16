@@ -7,7 +7,7 @@ aliases:
 summary: "分析教育哲学核心概念，由理查德·斯坦利·彼得斯提出，主张教育本质上是将学习者引接入人类共享的公共文化传统、客观知识体系与价值探究生活。"
 type: concept
 domain: "educational-philosophy"
-related_count: 22
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -43,13 +43,14 @@ related_instruments: []
 related_persons:
   - "[[Thomas Aastrup Rømer]]"
   - "[[John Hattie]]"
+  - "[[Martin Thrupp]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Rømer_2018_EPT]]"
 confidence: high
 status: draft
 created: '2026-10-18'
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
@@ -129,7 +130,7 @@ updated: 2026-12-14
 > [!dev-timeline] 概念演变
 > - **1964–1966 — 概念奠立** 理查德·斯坦利·彼得斯在伦敦大学教育学院就职演讲《教育即引介》（*Education as Initiation*）以及名著《伦理学与教育》（*Ethics and Education*）中系统阐发该概念，确立了分析教育哲学“伦敦学派”的立论基石。
 > - **1970–1980 年代 — 多元争鸣与拓展** 学界围绕引介概念展开深刻研讨，涉及传统权威与个人自由的张力，概念被延伸至[[Liberal Education|自由教育]]（Liberal Education）与公民道德教化理论。
-> - **2010 年代至今 — 对抗量化主义的哲学重振** 面对全球教育政策中量化测评与循证[[Performance Indicators|绩效指标]]的泛滥，托马斯·奥斯特鲁普·罗默等教育哲学家重拾“教育即引介”传统，作为抵御评价理论吞噬教育本质与文化传统的核心理论参照。[[Argument_Rømer_2018_EPT|(Rømer, 2018, p. 9)]]
+> - **2010 年代至今 — 对抗量化主义的哲学重振** 面对全球教育政策中量化测评与循证[[Performance Indicators|绩效指标]]的泛滥，托马斯·奥斯[[Martin Thrupp|特鲁普]]·罗默等教育哲学家重拾“教育即引介”传统，作为抵御评价理论吞噬教育本质与文化传统的核心理论参照。[[Argument_Rømer_2018_EPT|(Rømer, 2018, p. 9)]]
 
 ---
 

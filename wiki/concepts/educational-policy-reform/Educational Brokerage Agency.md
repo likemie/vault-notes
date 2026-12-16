@@ -14,7 +14,7 @@ aliases:
 summary: "产生、评估并在政策制定者、教育实践者与公众之间传播研究成果的制度化实体与中介网络，呈现出部委依附、政府资助自治与独立慈善三种治理模式，以及因果实证（RCT）与多元综合两种方法学立场；在两至三年的政治预算周期下面临突出的存续危机与跨机构元中介需求。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 150
+related_count: 151
 related_level: 15
 related_stars: "💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -87,6 +87,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Social Economy]]"
   - "[[Scientific Method]]"
+  - "[[Social Work]]"
   - "[[Implementation Fidelity]]"
   - "[[Philanthrocapitalism]]"
   - "[[Educational Science Communication]]"
@@ -184,7 +185,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-12
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 > [!def] Educational Brokerage Agency
@@ -449,7 +450,7 @@ updated: 2026-12-08
 > | | **老龄优化中心**<br>（Centre for Ageing Better） | 健康老龄化、长者体面就业与适老社区建设；中央与地方政策制定者、住房规划师与雇主 | 独立慈善留本基金会；由国家彩票社区基金注资 5000 万英镑设立独立运作留本基金 | 老龄政策证据审查、适老化住房改造与职场反年龄歧视行动指南、地方战略转型示范项目 | 留本基金赋予长达数十年长期变革视野；不以单一商业产品分级为主，而着力推动地方社会制度深层协同（pp. 149–150） |
 > | | **无家可归治理影响中心**<br>（Centre for Homelessness Impact, CHI） | 流浪无家可归救助、临时庇护与永久住房保障；地方议会住房管理部门、慈善庇护所社工 | 独立慈善机构；由地方政府联合会及住房部支持，[[EPPI-Centre]] 等专业研究中心提供方法学支撑 | 研制《无家可归证据与差距图谱》（EGMs）、有效干预工具包（Homelessness Toolkit） | 率先全面确立以系统综述为基础的通用策略评级，坚决规避对单兵孤立研究的采纳（pp. 149, 154） |
 > | | **地方经济增长有效性中心**<br>（What Works Centre for Local Economic Growth, WWG） | 区域经济增长、产业集聚、就业培训与地方基建投资；地方政府经济官员与商业决策者 | 大学依托型研究联盟；由伦敦政治经济学院（LSE）、奥雅纳工程顾问与萨塞克斯大学 SPRU 联合组建 | 发布地方经济政策工具箱（Policy Toolkits）、因果实证数据库，对数以万计评估报告展开方法学筛查 | 坚持马里兰[[Scientific Method\|科学方法]]量表（SMS 3级以上）严苛因果标准；突显了方法学纯洁性与一线可用证据匮乏之间的张力（p. 150） |
-> | | **儿童社会关怀有效性中心**<br>（What Works for Children's Social Care, WWCSC） | 脆弱儿童保护、家庭寄养与地方社会工作；地方政府儿童服务部、司法法庭与一线社工 | 由教育部出资委托智库孵化后独立的慈善法人（现合并重组为 Foundations） | 建立社会关怀实践证据工具包、资助地方开展家庭保障模式多中心因果试验、发布实务标准 | 深入高行政阻力与伦理争议的高风险领域，强调[[Evidence Standards\|证据标准]]中的[[Implementation Fidelity\|实施保真度]]，弥补纯效果测度的不足（pp. 149–150） |
+> | | **儿童社会关怀有效性中心**<br>（What Works for Children's Social Care, WWCSC） | 脆弱儿童保护、家庭寄养与地方[[Social Work\|社会工作]]；地方政府儿童服务部、司法法庭与一线社工 | 由教育部出资委托智库孵化后独立的慈善法人（现合并重组为 Foundations） | 建立社会关怀实践证据工具包、资助地方开展家庭保障模式多中心因果试验、发布实务标准 | 深入高行政阻力与伦理争议的高风险领域，强调[[Evidence Standards\|证据标准]]中的[[Implementation Fidelity\|实施保真度]]，弥补纯效果测度的不足（pp. 149–150） |
 > | **关联观察员组织** | **国际公共政策观察站**<br>（IPPO, International Public Policy Observatory） | 重大突发公共卫生危机、社会不平等、后疫情期复苏；英国四方政府高层决策者与智库 | 大学牵头跨国研究观察站；由伦敦大学学院教育研究院（UCL IOE）牵头联合顶尖高校组建，ESRC 资助 | 开辟 2–4 周极速系统综述（Rapid Evidence Syntheses）响应通道、组织闭门证据圆桌会与政策数据库 | 在重大危机中探索即时响应与科学严谨性的平衡，构建敏捷[[Knowledge Mediation\|知识中介]]元架构（pp. 147, 150） |
 
 ---

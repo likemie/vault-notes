@@ -7,9 +7,9 @@ title: "Argument_Nelson_2017_EducRes"
 argument_key: "Argument_Nelson_2017_EducRes"
 argument_display_title: "Evidence-informed practice in education: meanings and applications"
 argument_kind: "journal-article"
-argument_related_count: 57
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Educational Research"
 authors:
@@ -42,11 +42,11 @@ related_concepts:
   - "[[Construct]]"
   - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
   - "[[Epistemology]]"
+  - "[[Research Utilization]]"
   - "[[Data Literacy]]"
   - "[[Data-Based Decision Making]]"
   - "[[Research-Informed Teaching Practice]]"
   - "[[School Enquiry Cycle]]"
-  - "[[Research Utilization]]"
   - "[[Persuasive Communication in Education]]"
   - "[[Research-Practice Partnership]]"
   - "[[Technical Rationality]]"
@@ -63,6 +63,8 @@ related_concepts:
   - "[[Analytical Stance]]"
   - "[[Boundary Spanner]]"
   - "[[School Leadership]]"
+  - "[[Social Work]]"
+  - "[[Student Attitude]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Problem Finding]]"
   - "[[Knowledge Production]]"
@@ -95,6 +97,7 @@ related_facts:
   - "[[Knowledge Network for Applied Education Research]]"
   - "[[OECD]]"
   - "[[Education Endowment Foundation]]"
+  - "[[National Foundation for Educational Research]]"
 related_arguments:
   - "[[Argument_Brown_2017_EducRes]]"
 sources:
@@ -102,7 +105,7 @@ sources:
 part_of: ""
 status: draft
 created: "2026-05-01"
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 ---
 
@@ -136,7 +139,7 @@ updated: 2026-11-11
 > | **[[Conceptual, Instrumental, and Symbolic Use of Research\|研究使用的类型学（Typology of Research Use）]]**<br>Cynthia Coburn / NCRPP | 借鉴 Cynthia Coburn 与全美政策与实践研究中心（National Center for Research in Policy and Practice, NCRPP）学者，区分中间成果（行为、思维模式）与三类长期成果（工具性、概念性、象征性），为 EIP 的成效测量与影响评估提供结构化[[Analytic Framework\|分析框架]]。 |
 
 > [!warrant]- 理论如何支撑论证
-> 理论工具箱构建了“[[Epistemology\|认识论]]定位（EIP 与 PBE）—中介转化机制（KMb）—微观决策枢纽（专业判断）—成效评价标准（研究使用类型学）”的完整逻辑闭环：研究利用与知识动员揭示了证据进入实践的复杂社会过程，EIP 与专业判断确立了多元信息在教师层面的整合机制，而研究使用的类型学则为评估 EIP 实际成效提供了多层级观测语言。
+> 理论工具箱构建了“[[Epistemology\|认识论]]定位（EIP 与 PBE）—中介转化机制（KMb）—微观决策枢纽（专业判断）—成效评价标准（[[Research Utilization|研究使用]]类型学）”的完整逻辑闭环：研究利用与知识动员揭示了证据进入实践的复杂社会过程，EIP 与专业判断确立了多元信息在教师层面的整合机制，而研究使用的类型学则为评估 EIP 实际成效提供了多层级观测语言。
 
 ---
 
@@ -309,8 +312,8 @@ updated: 2026-11-11
 > | 国家／地区 | 核心发起机构与项目 | 核心测量策略与研发工具 | 测量关注层面与阶段特征 |
 > |---|---|---|---|
 > | **美国** | 教育研究利用中心（Center for Research Use in Education, CRUE） & [[National Center for Research in Policy and Practice\|全美政策与实践研究中心]]（National Center for Research in Policy and Practice, NCRPP） | 研发成套多层级调查[[Questionnaire\|问卷]]工具包（Survey Instruments），量化学校与学区维度的研究利用。 | 覆盖个体认知、组织决策与系统互动等多个成果层级；多处于工具开发与试测阶段。 |
-> | **苏格兰** | 圣安德鲁斯大学研究利用研究单元（Research Unit for Research Utilisation, RuRu） | 采用跨部门视角（涵盖公共卫生、社会工作与教育）探索研究利用的普适与特异性测量指标。 | 聚焦跨领域经验借鉴与方法论框架整合。 |
-> | **英格兰** | 教育捐赠基金会（[[Education Endowment Foundation\|EEF]]） & 英国国家教育研究基金会（National Foundation for Educational Research, NFER） | EEF 资助多项知识动员协作项目并开展相对有效性评估；NFER 开发专门的教师研究参与度测量问卷（Nelson et al., 2017; Poet et al., in press）。 | 评估不同动员策略对教师态度、行为与学校文化的影响；处于实证评估前沿。 |
+> | **苏格兰** | 圣安德鲁斯大学研究利用研究单元（Research Unit for Research Utilisation, RuRu） | 采用跨部门视角（涵盖公共卫生、[[Social Work\|社会工作]]与教育）探索研究利用的普适与特异性测量指标。 | 聚焦跨领域经验借鉴与方法论框架整合。 |
+> | **英格兰** | 教育捐赠基金会（[[Education Endowment Foundation\|EEF]]） & 英国国家教育研究基金会（National Foundation for Educational Research, NFER） | EEF 资助多项知识动员协作项目并开展相对有效性评估；[[National Foundation for Educational Research\|NFER]] 开发专门的教师研究参与度测量问卷（Nelson et al., 2017; Poet et al., in press）。 | 评估不同动员策略对教师[[Student Attitude\|态度]]、行为与学校文化的影响；处于实证评估前沿。 |
 >
 > **概览说明** 国际前沿测量工作正由概念辨析转向多维度、多层级调查工具与评估规程的系统研发。
 

@@ -2,7 +2,7 @@
 summary: "新西兰中小学教育体系如何在仅约 4% 独立私校的表象下被私营利益全面渗透。该研究划分 1989 年前至 2017 年后四个时期，揭示长期结构因素（早期私校整合通道、小经济体易垄断、毛利自治诉求及跨党派新自由主义改革）与短期危机政策契机（地震、金融危机、师资短缺与国家标准）如何交织促成零散且充满偶然性的私营饱和格局。"
 type: argument
 authors:
-  - "Thrupp, M."
+  - "[[Martin Thrupp|Thrupp, M.]]"
   - "O'Neill, J."
   - "Powell, D."
   - "Butler, P."
@@ -45,7 +45,6 @@ related_concepts:
   - "[[Research Translation]]"
   - "[[New Pedagogies for Deep Learning]]"
   - "[[Visible Learning]]"
-  - "[[Interaction Effect]]"
 related_theories:
   - "[[Path Dependence]]"
 related_methods:
@@ -54,6 +53,7 @@ related_methods:
   - "[[Fieldwork]]"
 related_instruments: []
 related_persons:
+  - "[[Martin Thrupp]]"
   - "[[Michael Fullan]]"
   - "[[John Hattie]]"
 related_facts:
@@ -68,6 +68,7 @@ related_facts:
   - "[[Teach First New Zealand]]"
   - "[[KidsCan]]"
   - "[[Te Tiriti o Waitangi]]"
+  - "[[Eat My Lunch]]"
   - "[[Teach First]]"
   - "[[Foundation North]]"
   - "[[Corwin Press]]"
@@ -85,7 +86,7 @@ title: "Argument_Thrupp_2020_JEAH"
 argument_key: "Argument_Thrupp_2020_JEAH"
 argument_display_title: "Private actors in New Zealand schooling: The path to saturation"
 argument_kind: "journal-article"
-argument_related_count: 46
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -107,7 +108,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 1989 年之前至 2017 年后工党执政初期新西兰中小学（含校内资助、设施与服务，以及教育部外围支持职能如教师与校长专业发展、国家课程开发与学校层面教育研究）中的私营行动者。
 > - **张力** 跨政党延续的[[Neoliberalism|新自由主义]]市场化改革与公共教育系统能力萎缩之间的张力，以及全球私有化模式与新西兰本土化（vernacular）特征（如小经济体易垄断、全球出版巨头忽略、毛利社群支持私营方案、精英私校整合）之间的交互。
-> - **贡献** 既往研究多局限于特定活动或单一类型的私营主体（Dyson et al., 2016; O'Neill, 2011, 2017a, 2017b; [[Argument_ONeill_2016_Report|O'Neill et al., 2016]]; Petrie et al., 2014; Powell, 2014, 2015, 2019; Wright & Peters, 2017），将跨时期、全链条的私营化轨迹整合起来，能够为公共教育系统空心化研究项目（Hollowing Out of Public Education Systems? Private Actors in Compulsory Schooling in Finland, Sweden and New Zealand, HOPES）提供芬兰、瑞典与新西兰跨国比较的整体参照（Ball, 2012; Verger et al., 2016; Amaral et al., 2019）。
+> - **贡献** 既往研究多局限于特定活动或单一类型的私营主体（Dyson et al., 2016; O'Neill, 2011, 2017a, 2017b; [[Argument_ONeill_2016_Report|O'Neill et al., 2016]]; Petrie et al., 2014; Powell, 2014, 2015, 2019; Wright & Peters, 2017），[[Martin Thrupp|马丁·特鲁普]]（Martin Thrupp）等人将跨时期、全链条的私营化轨迹整合起来，能够为公共教育系统空心化研究项目（Hollowing Out of Public Education Systems? Private Actors in Compulsory Schooling in Finland, Sweden and New Zealand, HOPES）提供芬兰、瑞典与新西兰跨国比较的整体参照（Ball, 2012; Verger et al., 2016; Amaral et al., 2019）。
 
 ---
 
@@ -228,7 +229,7 @@ issuing_organization: ""
 > 国家党政府将教育预算拨款重新界定为部分补贴，为国家财政承诺与公立体系供给范围划定上限，在忽视供给短缺的同时把关键责任外化给企业、慈善信托与[[Policy Entrepreneur|政策企业家]]（O'Neill, 2013a, 2017a, 2017b）。私有化实践由此被包装在社会投资与社会企业话语之中，使风投慈善与商业逻辑以公益面貌进入校园（Jenkins, 2011）。
 
 > [!case] 慈善资本主义、社会企业与跨界赞助案例（2011–2018 年）
-> - **Eat My Lunch（2015 年成立）的买一捐一模式** 该社会企业宣称结合商业经营模式与慈善社会目的，雇佣 55 名以上员工并服务超过 2,000 家企业客户以维持商业规模化盈利，同时依托 35 名以上志愿者为低[[Socioeconomic Status|社会经济地位]]学校儿童制作免费午餐（Eat My Lunch, 2018, p. 5）。这一模式将企业主义、消费主义与福利捐赠话语融为一体，把商业介入塑造成解决贫困儿童温饱问题的公益投资（Powell, 2020）。
+> - **[[Eat My Lunch]]（2015 年成立）的买一捐一模式** 该社会企业宣称结合商业经营模式与慈善社会目的，雇佣 55 名以上员工并服务超过 2,000 家企业客户以维持商业规模化盈利，同时依托 35 名以上志愿者为低[[Socioeconomic Status|社会经济地位]]学校儿童制作免费午餐（Eat My Lunch, 2018, p. 5）。这一模式将企业主义、消费主义与福利捐赠话语融为一体，把商业介入塑造成解决贫困儿童温饱问题的公益投资（Powell, 2020）。
 > - **The Education Hub** 标榜为教师提供一站式前沿[[Research Translation|研究转化]]平台（PPTA, 2018），其资金来自与美国 Robertson Foundation 关联的 Aotearoa Foundation 以及 [[NEXT Foundation]]。
 > - **Life Education Trust 的企业与博彩合作** 作为新西兰最大的小学健康教育外部供应商，该慈善机构与软饮料制造商 Frucor、跨国药企葛兰素史克以及 Pub Charity、The Lion Foundation、The Southern Trust 等老虎机信托（分配赌博收益的地方组织）建立合作，使企业与博彩业借公益形象获得公关声誉、品牌信任与政策影响力（Life Education, 2019; Powell, 2020）。
 
@@ -280,7 +281,7 @@ issuing_organization: ""
 
 > [!finding-cards] 核心发现
 > 1. **高饱和度与隐性渗透** 尽管纯独立私校仅占约 4%，商业企业、咨询机构、慈善信托与社会企业已广泛嵌入新西兰中小学的设施、师培、课程、评估与政策制定全链条。
-> 2. **长短期因素的[[Interaction Effect|交互作用]]** 长期文化与政治因素（早期私校整合传统、小经济体易垄断、毛利自治诉求及 1980 年代以来的市场管理主义）与短期危机及政策需求（地震、金融危机、师资短缺、国家标准）共同促成私营扩张。
+> 2. **长短期因素的交互作用** 长期文化与政治因素（早期私校整合传统、小经济体易垄断、毛利自治诉求及 1980 年代以来的市场管理主义）与短期危机及政策需求（地震、金融危机、师资短缺、国家标准）共同促成私营扩张。
 > 3. **本土化特征与偶然性轨迹** 新西兰私有化既符合全球新自由主义趋势，又因小国市场被培生（Pearson Education）等全球巨头忽略而孕育出本土垄断性机构，其演进条件往往零散、多变且充满偶然性。
 > 4. **公共系统能力空心化风险** 长期外包与财政限缩导致公共教育行政与研究支持体系丧失原有专业能力，形成即使政党轮替也难以彻底摆脱的私营[[Path Dependence|路径依赖]]。
 

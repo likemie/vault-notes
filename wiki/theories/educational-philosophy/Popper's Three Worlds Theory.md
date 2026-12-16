@@ -8,7 +8,7 @@ aliases:
 summary: "卡尔·波普尔提出的多元论本体论框架，将实在划分为物理世界（世界一）、主观经验世界（世界二）与客观知识世界（世界三）。在教育理论中，该框架常被用于界定独立于个体心理的客观知识建构，但在可见的学习等循证方案中遭受了联想式借用，引致将客观文化世界还原为纯粹主观认知操作、抽空学科实质内容与教化维度的学术争议。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 33
+theory_related_count: 39
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -22,6 +22,8 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Epistemology]]"
   - "[[Lecturing]]"
+  - "[[Objective Spirit]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Surface and Deep Learning]]"
   - "[[Didaktik]]"
   - "[[Bildung]]"
@@ -30,6 +32,7 @@ related_concepts:
   - "[[Falsification]]"
   - "[[Externalization]]"
   - "[[Research Question]]"
+  - "[[Instructional Design]]"
   - "[[Homework]]"
   - "[[Axiology]]"
   - "[[Big Ideas]]"
@@ -39,6 +42,7 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Metacognition]]"
+  - "[[Subjective Spirit]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Pluralism]]"
@@ -57,10 +61,12 @@ related_arguments:
   - "[[Argument_Qvortrup_2015_Paideia]]"
   - "[[Argument_Hattie_2017_SLM]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
+  - "[[Argument_Peng_2015_RED]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 confidence: high
 status: completed
 created: '2026-05-03'
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -83,9 +89,9 @@ updated: 2026-12-13
 > - **形成路径** 波普尔将达尔文适应机制迁移至思想领域，指出人类语言的外在编码功能使得假说能够脱离生物肌体而独立存在；通过将科学理论与艺术作品确立为世界三客观对象，建构出包含自主性、客观性与反思试错特性的三元实在论图式。
 
 > [!dev-timeline] 理论演进与教育学转化脉络
-> - **1960s–1970s — 三世界实在论提出** 波普尔发表三世界实在论，确立世界三作为客观精神产物的独立本体地位与自主演化机制。
+> - **1960s–1970s — 三世界实在论提出** 波普尔发表三世界实在论，确立世界三作为[[Objective Spirit|客观精神]]产物的独立本体地位与自主演化机制。
 > - **2002 — [[Knowledge Building Theory|知识建构]]转化：Bereiter 的教育学引介** 贝莱特（Bereiter, 2002）在《知识时代的教育与心智》（*Education and Mind in the Knowledge Age*）中将三个世界理论引入教育学，提出“心灵之外的知识”（knowledge outside the mind）范畴，区分学习（属于世界二的主观变化）与[[Knowledge Building Theory|知识建构]]（属于世界三的理论改善），但将文化对象简化为真假科学命题，排除了神学与纯艺术对象。
-> - **2009 — 循证教学借用：Hattie 的可见学习分层** [[John Hattie|约翰·哈蒂]]（Hattie, 2009）经由贝莱特中介吸纳该理论，将世界一对应为[[Surface and Deep Learning|表层学习]]（信息积累），世界二对应为深层学习（思维加工与反思），世界三对应为建构性理解（构建关于现实与认识的自洽理论）。
+> - **2009 — [[Evidence-Based Teaching|循证教学]]借用：Hattie 的可见学习分层** [[John Hattie|约翰·哈蒂]]（Hattie, 2009）经由贝莱特中介吸纳该理论，将世界一对应为[[Surface and Deep Learning|表层学习]]（信息积累），世界二对应为深层学习（思维加工与反思），世界三对应为建构性理解（构建关于现实与认识的自洽理论）。
 > - **2011 — 教学论批判解构：Terhart 论实质内容真空** [[Argument_Terhart_2011_JCS|埃瓦尔德·特哈特]]（Ewald Terhart, 2011, pp. 430–431）系统剖析哈蒂对波普尔理论的联想式借用，指出其完全倒向形式认知操作，彻底抽空了[[Didaktik|欧陆教学论]]与教化传统中的学科实质内容（Inhalt）与实质教化（material [[Bildung]]）维度，并陷入否定通用思维训练的教学论悖论。
 > - **2015 — 动态模型替代：Qvortrup 论层次对应模糊性** [[Argument_Qvortrup_2015_Paideia|克里斯蒂安·克沃特鲁普]]（Ane Qvortrup, 2015, pp. 30–32）指出哈蒂混杂波普尔/贝莱特三世界、布卢姆修订版目标分类与大头目（[[SOLO Taxonomy|SOLO]]）模型的做法缺乏明确的映射逻辑，转而主张采用贝特森（Bateson）式的动态学习阶层模型。
 > - **2018 — 实在论辩护与批判：Rømer 论世界三的心理学化** [[Argument_Rømer_2018_EPT|托马斯·奥斯特加德·勒默尔]]（Thomas Aastrup Rømer, 2018, pp. 10–11）系统论证哈蒂将客观文化实在消解为学习者主观自我监控，实质上是以[[Constructivist Paradigm|建构主义]]与心理认知主义吞噬波普尔的科学实在论，制造了一个丧失文化客体的教育学幻象。
@@ -125,7 +131,7 @@ updated: 2026-12-13
 
 > [!theory-use] 框架入口
 > - **[[Research Question|研究问题]]** 诊断课程标准、教学方案及教育科技软件如何处理客观知识、认知技能与主观体验之间的平衡关系。
-> - **分析对象与单位** 教学设计大纲、课堂师生互动记录、课程知识选择文本与评估量表。
+> - **分析对象与单位** [[Instructional Design|教学设计]]大纲、课堂师生互动记录、课程知识选择文本与评估量表。
 > - **需要的材料** 教学方案文本、课堂录像实录、师生访谈记录与学生生成的知识制品。
 > - **解释目标** 判别某一教学实践是真正引导学生接触并改造客观思想世界，还是将教学矮化为缺乏实质文化内涵的纯形式认知操练。
 
@@ -183,4 +189,4 @@ updated: 2026-12-13
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 剖析波普尔[[Falsification|证伪主义]]在可见学习中遭受的断章取义式挪用与商业修辞包装。
 > - [[Argument_Hattie_2017_SLM|Hattie (2017)]] — 哈蒂在面对学界批评时再度援引波普尔假说与证伪概念，为其[[Meta-meta-analysis|元-元分析]]架构的科学性辩护。
 > - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 梳理哈蒂借用波普尔三个世界理论（世界 1 知识与能力、世界 2 思维成就、世界 3 建构性现实）区分表层、深层与建构性理解的逻辑，指出哈蒂据此提出“教学主义的建构主义”，试图克服传统建构主义仅聚焦世界 2 的局限。
-> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 援引哈蒂与拉森（2024）对波普尔三个世界理论的再诠释，将学习结果区分为物理世界的表层学习、主观精神世界的深度学习与观念世界的建构迁移学习，以回应教育目的边界之争。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 援引哈蒂与拉森（2024）对波普尔三个世界理论的再诠释，将学习结果区分为物理世界的表层学习、[[Subjective Spirit|主观精神]]世界的深度学习与观念世界的建构迁移学习，以回应教育目的边界之争。

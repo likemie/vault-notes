@@ -11,7 +11,7 @@ aliases:
 summary: "实验或量化研究中被观察和测量的结果变量，其变化被假定为自变量的操纵或选择所导致，是因果推断中的输出条件。"
 type: concept
 domain: "research-methodology"
-related_count: 42
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -60,6 +60,7 @@ related_methods:
   - "[[Experimental Research]]"
 related_persons:
   - "[[Thomas Aastrup Rømer]]"
+  - "[[Martin Thrupp]]"
   - "[[Pierre Azoulay]]"
 related_facts: []
 related_arguments:
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-12
-updated: 2026-11-15
+updated: 2026-12-17
 ---
 
 ---
@@ -133,7 +134,7 @@ updated: 2026-11-15
 > **因变量操作化充分性与因果效应测量** 因变量必须具备对[[Independent Variable|自变量]]操纵的敏感性与充分的测量效度。因变量与其所代表理论构念之间的对应关系构成了[[Internal Validity|内部效度]]的核心；如果因变量的[[Definition of Terms|操作性定义]]不充分或代理指标失当，测量结果将无法反映理论构念的真实状态，使得因果推断指向错误的对象。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|(Cohen et al., 2011, Ch. 16, pp. 330–337)]]
 
 > [!claim] [[Thomas Aastrup Rømer|Rømer, T. A.]]
-> **评价综合中的因变量概念混淆与因果关系反转** 托马斯·奥斯特鲁普·罗默（[[Thomas Aastrup Rømer]]）以《[[Visible Learning|可见的学习]]》[[Meta-meta-analysis|二阶元分析]]为典型案例指出，在大规模量化综合中，因变量往往面临双重效度危机：一方面，研究者将“[[Academic Achievement|学业成就]]测验”、“认知结果”与多维复杂的“学习”构念笼统混并为单一效应指标，忽视底层上千项原始研究在因变量界定上的巨大[[Heterogeneity|异质性]]，导致因变量的实体效度无法明确；另一方面，狭隘评价导向的因变量反向界定了自变量（教学）——教学脱离了具有独立专业特性的原因变量地位，被单向还原为任何能提高因变量[[Effect Size|效应量]]的技术手段，使得自变量反向依存于因变量，在方法论上颠覆了因果实证研究的单向逻辑。[[Argument_Rømer_2018_EPT|(Rømer, 2018, pp. 6–7)]]
+> **评价综合中的因变量概念混淆与因果关系反转** 托马斯·奥斯[[Martin Thrupp|特鲁普]]·罗默（[[Thomas Aastrup Rømer]]）以《[[Visible Learning|可见的学习]]》[[Meta-meta-analysis|二阶元分析]]为典型案例指出，在大规模量化综合中，因变量往往面临双重效度危机：一方面，研究者将“[[Academic Achievement|学业成就]]测验”、“认知结果”与多维复杂的“学习”构念笼统混并为单一效应指标，忽视底层上千项原始研究在因变量界定上的巨大[[Heterogeneity|异质性]]，导致因变量的实体效度无法明确；另一方面，狭隘评价导向的因变量反向界定了自变量（教学）——教学脱离了具有独立专业特性的原因变量地位，被单向还原为任何能提高因变量[[Effect Size|效应量]]的技术手段，使得自变量反向依存于因变量，在方法论上颠覆了因果实证研究的单向逻辑。[[Argument_Rømer_2018_EPT|(Rømer, 2018, pp. 6–7)]]
 
 > [!claim] [[Argument_Azoulay_2011_RJE|Azoulay et al. (2011)]]
 > **多层分位数因变量指标捕获非线性探索因果效应** 在评估高风险前沿探索活动时，传统的单一平均发文量或均值被引因变量容易抹平极值变异。[[Pierre Azoulay|阿祖莱]]等学者在研究资助契约对[[Scientific Creativity|科学创造力]]的影响时，构建了覆盖不同分位数的因变量矩阵：不仅包含总发文篇数，更对称细分全球前 25%、前 5% 与前 1% 的顶尖引文分位数因变量，以及后 25% 与个人基准下的试错低引因变量（Flops）。半参数双重差分估计表明，宽松资助契约对因变量总量的效应系数仅为 $0.333$，但在前 1% 极端突破因变量上提高至 $0.678$ 并伴随试错因变量的显著增加。这证实针对高度右偏的[[Creativity|创造性]]活动，因变量设定必须超越线性均值，依托分位数梯度完整刻画探索行为的统计分布形态。[[Argument_Azoulay_2011_RJE|(Azoulay et al., 2011)]]

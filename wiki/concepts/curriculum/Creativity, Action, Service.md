@@ -10,10 +10,10 @@ aliases:
 summary: "国际文凭大学预科项目的核心要素，通过创意表达、身体活动、社区服务与反思，使学科学习与真实责任发生联系。"
 type: concept
 domain: "curriculum"
-related_count: 26
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - subject/curriculum
   - theme/active-learning
@@ -31,9 +31,12 @@ related_concepts:
   - "[[Concurrency of Learning]]"
   - "[[Epistemology]]"
   - "[[Knowledge Questions]]"
+  - "[[Global Perspectives]]"
   - "[[Research Question]]"
+  - "[[Social Work]]"
   - "[[Teacher Collaboration]]"
   - "[[Experiential Learning]]"
+  - "[[International-mindedness]]"
 related_theories: []
 related_methods:
   - "[[Pre-test and Post-test]]"
@@ -51,10 +54,11 @@ related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
   - "[[Argument_Metli_2022_IJEdReform]]"
   - "[[Argument_Peterson_1987_OpenCourt]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 confidence: high
 status: active
 created: 2026-07-26
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -145,7 +149,7 @@ updated: 2026-12-15
 
 > [!claim] Metli, A. & Akış, D.
 > **作为[[Epistemology|认识论]]现实锚点与实践出口的 CAS** 
-> CAS 提供的实践经验能够直接成为 TOK 中反思的素材，而 TOK 中讨论的伦理判断又能反向激发 CAS 行动。例如，利用 TOK 的核心[[Knowledge Questions\|知识问题]]“你的个人经验如何创造知识”可以极大地深化学生在 CAS 活动中的反思维度。同时，学生的 CAS 社区服务与志愿活动可以直接催生出具有全球视野的 EE [[Research Question\|研究问题]]，并在完成 EE 学术研究后回到 CAS（如发起环保俱乐部倡导活动）中将研究成果落地，从而实现[[Concurrency of Learning\|并发学习]]。[[Argument_Metli_2022_IJEdReform\|(Metli & Akış, 2022, pp. 228–229)]]
+> CAS 提供的实践经验能够直接成为 TOK 中反思的素材，而 TOK 中讨论的伦理判断又能反向激发 CAS 行动。例如，利用 TOK 的核心[[Knowledge Questions\|知识问题]]“你的个人经验如何创造知识”可以极大地深化学生在 CAS 活动中的反思维度。同时，学生的 CAS 社区服务与志愿活动可以直接催生出具有[[Global Perspectives|全球视野]]的 EE [[Research Question\|研究问题]]，并在完成 EE 学术研究后回到 CAS（如发起环保俱乐部倡导活动）中将研究成果落地，从而实现[[Concurrency of Learning\|并发学习]]。[[Argument_Metli_2022_IJEdReform\|(Metli & Akış, 2022, pp. 228–229)]]
 
 ---
 
@@ -165,7 +169,7 @@ updated: 2026-12-15
 > 1985 年 3 月一个星期六凌晨 3:30，一艘 30 英尺船只在阿伯塔湾外发出求救信号。大西洋学院的近岸救生艇组和海岸警卫组接到召集，两艘学院船只与巴里救生艇、灯塔管理机构船只、两艘渔船及直升机共同搜寻。四名落水船员被救起，其中两人由学院 B 艇救起。该案例的教育价值在于学生必须把长期训练、团队纪律和对他人生命的责任用于真实紧急情境，有别于危险本身。[[Argument_Peterson_1987_OpenCourt_Ch07\|Peterson (1987, Ch. 7, p. 184)]]
 
 > [!case] 蒙得维的亚的日常陪伴表明心理挑战不比身体挑战次要
-> 一名社会工作从业者向学生解释，在老人院、医院或处境不利儿童学校中，学生可能觉得聊天、下棋或玩桌游非常平常，对被探访者却可能是一周中最期待的时刻。这类服务要求学生放下对刺激与成就感的追求，学会站在对方角度判断价值，并克服与陌生人建立关系的不安。[[Argument_Peterson_1987_OpenCourt_Ch07\|Peterson (1987, Ch. 7, p. 185)]]
+> 一名[[Social Work|社会工作]]从业者向学生解释，在老人院、医院或处境不利儿童学校中，学生可能觉得聊天、下棋或玩桌游非常平常，对被探访者却可能是一周中最期待的时刻。这类服务要求学生放下对刺激与成就感的追求，学会站在对方角度判断价值，并克服与陌生人建立关系的不安。[[Argument_Peterson_1987_OpenCourt_Ch07\|Peterson (1987, Ch. 7, p. 185)]]
 
 ---
 
@@ -181,4 +185,4 @@ updated: 2026-12-15
 > - [[Argument_Peterson_1987_OpenCourt\|Peterson (1987)]] — 追溯 CASS 从最低制度要求（Ch. 3）到莫希[[International Schools|国际学校]]的社区服务（Ch. 4）与 Bellaire 高中路径（Ch. 6）；定义与评价争议见 [[Argument_Peterson_1987_OpenCourt_Ch07|Ch. 7]]。
 > - [[Argument_Darwish_2009_Queens\|Darwish (2009)]] — 分析 [[Chinese Academy of Sciences|CAS]] 在 IB 课程架构中的定位及其与 [[Theory of Knowledge\|TOK]] 的跨领域印证机制。
 > - [[Argument_Metli_2022_IJEdReform\|Metli & Akış (2022)]] — 探讨在 [[IB Diploma Programme|IBDP]] 中促进 CAS、TOK 与 EE 之间[[Concurrency of Learning\|并发学习]]的整合策略，主张通过[[Experiential Learning\|经验学习]]将[[Epistemology\|认识论]]思考转化为本地社区服务行动。
-> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 通过印度洋岛国白人学生的个案揭示 CAS 本土社区服务项目如何成为学生践行国际情怀与反思校园种族偏见的重要空间。
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 通过印度洋岛国白人学生的个案揭示 CAS 本土社区服务项目如何成为学生践行[[International-mindedness|国际情怀]]与反思校园种族偏见的重要空间。

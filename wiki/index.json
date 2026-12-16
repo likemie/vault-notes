@@ -6696,6 +6696,17 @@
     ]
   },
   {
+    "title": "Geisteswissenschaftliche Pädagogik",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Geisteswissenschaftliche Pädagogik.md",
+    "aliases": [
+      "精神科学教育学",
+      "文化教育学",
+      "Kulturpädagogik",
+      "Human Science Pedagogy"
+    ]
+  },
+  {
     "title": "General Education",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/General Education.md",
@@ -23661,6 +23672,15 @@
     ]
   },
   {
+    "title": "Social Work",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Social Work.md",
+    "aliases": [
+      "社会工作",
+      "Soziale Arbeit"
+    ]
+  },
+  {
     "title": "Socioeconomic Status",
     "type": "concept",
     "path": "wiki/concepts/sociology-of-education/Socioeconomic Status.md",
@@ -37036,6 +37056,16 @@
     ]
   },
   {
+    "title": "Herman Nohl",
+    "type": "person",
+    "path": "wiki/persons/germany/Herman Nohl.md",
+    "aliases": [
+      "赫尔曼·诺尔",
+      "诺尔",
+      "Nohl, H."
+    ]
+  },
+  {
     "title": "Hilbert Meyer",
     "type": "person",
     "path": "wiki/persons/germany/Hilbert Meyer.md",
@@ -37531,6 +37561,16 @@
       "威廉·狄尔泰",
       "狄尔泰",
       "Dilthey, W."
+    ]
+  },
+  {
+    "title": "Wilhelm Flitner",
+    "type": "person",
+    "path": "wiki/persons/germany/Wilhelm Flitner.md",
+    "aliases": [
+      "威廉·弗利特纳",
+      "弗利特纳",
+      "Flitner, W."
     ]
   },
   {
@@ -38297,6 +38337,16 @@
       "奥罗克",
       "O'Rourke, M.",
       "Maris L. O'Rourke"
+    ]
+  },
+  {
+    "title": "Martin Thrupp",
+    "type": "person",
+    "path": "wiki/persons/new-zealand/Martin Thrupp.md",
+    "aliases": [
+      "马丁·特鲁普",
+      "特鲁普",
+      "Thrupp, M."
     ]
   },
   {
@@ -47687,6 +47737,17 @@
     "subtype": "event"
   },
   {
+    "title": "German Movement",
+    "type": "fact",
+    "path": "wiki/facts/germany/German Movement.md",
+    "aliases": [
+      "德意志运动",
+      "Deutsche Bewegung",
+      "Die Deutsche Bewegung"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "German Translation of Visible Learning",
     "type": "fact",
     "path": "wiki/facts/germany/German Translation of Visible Learning.md",
@@ -52154,6 +52215,15 @@
       "核心教育",
       "CORE Education Charitable Trust",
       "CORE Education Limited"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Eat My Lunch",
+    "type": "fact",
+    "path": "wiki/facts/new-zealand/Eat My Lunch.md",
+    "aliases": [
+      "吃我的午餐"
     ],
     "subtype": "organization"
   },

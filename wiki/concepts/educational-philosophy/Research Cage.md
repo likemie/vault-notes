@@ -6,7 +6,7 @@ aliases:
 summary: "批判性认识论概念，指简陋评价理论主导下自变量与因变量相互循环界定的自洽封闭系统，虽具备统计信度，却割裂与外部现实的实质接触导致效度耗散。"
 type: concept
 domain: "educational-philosophy"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -52,6 +52,7 @@ related_methods:
   - "[[Philosophical Analysis in Education]]"
 related_instruments: []
 related_persons:
+  - "[[Martin Thrupp]]"
   - "[[Thomas Aastrup Rømer]]"
   - "[[John Hattie]]"
 related_facts: []
@@ -60,13 +61,13 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-10-18'
-updated: 2026-11-03
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Research Cage
-> **研究牢笼（Research Cage）** 是丹麦教育哲学家托马斯·奥斯特鲁普·罗默（[[Thomas Aastrup Rømer]]）在剖析[[John Hattie|约翰·哈蒂]]（[[John Hattie]]）《[[Visible Learning|可见的学习]]》时铸造的批判性[[Epistemology|认识论]]概念。该概念揭示了由简陋评价理论所构筑的自足封闭实证系统：在该系统内部，作为核心[[Dependent Variable|因变量]]的“[[Academic Achievement|学业成就]]/学习结果”与充当[[Independent Variable|自变量]]的各类教学干预完全依照评价逻辑展开相互界定与循环互证；系统虽凭借术语间的同义反复展现出极高的统计[[Reliability|信度]]与[[Internal Consistency|内部一致性]]，却彻底斩断了与真实教育世界、客观事物及经验客体的实质连结，导致其[[Construct Validity|建构效度]]与外部环境对应性严重耗散（[[Argument_Rømer_2018_EPT|Rømer, 2018, p. 6]]）。
+> **研究牢笼（Research Cage）** 是丹麦教育哲学家托马斯·奥斯[[Martin Thrupp|特鲁普]]·罗默（[[Thomas Aastrup Rømer]]）在剖析[[John Hattie|约翰·哈蒂]]（[[John Hattie]]）《[[Visible Learning|可见的学习]]》时铸造的批判性[[Epistemology|认识论]]概念。该概念揭示了由简陋评价理论所构筑的自足封闭实证系统：在该系统内部，作为核心[[Dependent Variable|因变量]]的“[[Academic Achievement|学业成就]]/学习结果”与充当[[Independent Variable|自变量]]的各类教学干预完全依照评价逻辑展开相互界定与循环互证；系统虽凭借术语间的同义反复展现出极高的统计[[Reliability|信度]]与[[Internal Consistency|内部一致性]]，却彻底斩断了与真实教育世界、客观事物及经验客体的实质连结，导致其[[Construct Validity|建构效度]]与外部环境对应性严重耗散（[[Argument_Rømer_2018_EPT|Rømer, 2018, p. 6]]）。
 
 > [!concept-lens] 概念透镜
 > - **含义** 评价逻辑对教育科研[[Causality|因果关系]]的自我参照与格式化：将探究对象压缩为能够产出孤立[[Effect Size|效应量]]的标准化测度，借由[[Variable|变量]]的循环互嵌制造出与现实脱节的自足数据网络。

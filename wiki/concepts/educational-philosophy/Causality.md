@@ -9,7 +9,7 @@ aliases:
 summary: "教育与社会科学中建立原因与效果之间关系的推理体系，涵盖概率因果、反事实潜在结果模型、因果识别设计层级（RCT/QED/RDD/SCD）以及生成性因果机制与筛选隔离逻辑。"
 type: concept
 domain: "educational-philosophy"
-related_count: 115
+related_count: 119
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Interaction Effect]]"
   - "[[Threats to Internal Validity]]"
   - "[[Selection Bias]]"
+  - "[[Regression to the Mean]]"
   - "[[Operationalization]]"
   - "[[Scientific Creativity]]"
   - "[[Paradigm]]"
@@ -55,6 +56,7 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Policy Borrowing]]"
   - "[[Credibility Revolution]]"
+  - "[[Social Work]]"
   - "[[Strategic Compliance]]"
   - "[[Implementation Fidelity]]"
   - "[[Open-Mindedness]]"
@@ -112,6 +114,7 @@ related_persons:
   - "[[Niklas Luhmann]]"
   - "[[Harold Noah]]"
   - "[[Max Eckstein]]"
+  - "[[Dietrich Benner]]"
 related_facts:
   - "[[What Works Clearinghouse]]"
   - "[[Blueprints for Healthy Youth Development]]"
@@ -137,6 +140,7 @@ related_arguments:
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
+  - "[[Argument_Benner_2024_JECNUES]]"
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Azoulay_2011_RJE]]"
@@ -200,7 +204,7 @@ updated: 2026-12-17
 > | **3 级（强因果推断）** | **随机对照试验（RCT）**<br>**断点回归（RDD）** | 随机分配使两组在可测与不可测[[Variable\|变量]]上均等价；断点局域随机化控制连续混杂 | 无保留达标（Meets Standards Without Reservations）；可作为最高评级（Model / [[Top Institute for Evidence-Based Education Research\|TIER]] 1）证据 |
 > | **2 级（中度因果推断）** | **严谨准实验设计（QED）**<br>**间断时间序列（ITS）** | 建立基线等值性（Baseline Equivalence，差值 $< 0.05\text{ SD}$）；多时间点追踪排除历史与成熟威胁 | 有保留达标（Meets Standards With Reservations）；满足联邦 Tier 2 标准 |
 > | **1 级（弱因果推断）** | **匹配不良的比较组研究**<br>**事后回溯相关研究** | 仅控制部分可观察协变量，存在严重的不可测选择偏倚（[[Selection Bias]]） | 通常判定为不达标（Does Not Meet Standards）；仅能作为初步探索线索 |
-> | **0 级（无效因果推断）** | **单组前后测设计（Pre-Post）**<br>**事后单次调查** | 无法分离自变量与自然成熟、历史事件、均值回归的混杂 | 完全被所有权威清算中心排除，不承认为因果证据 |
+> | **0 级（无效因果推断）** | **单组前后测设计（Pre-Post）**<br>**事后单次调查** | 无法分离自变量与自然成熟、历史事件、[[Regression to the Mean\|均值回归]]的混杂 | 完全被所有权威清算中心排除，不承认为因果证据 |
 
 > [!formula-step] 前后测控制组真实验的平均因果[[Effect Size\|效应量]]化
 > 在[[Pretest-Posttest Control Group Design\|前后测控制组设计]]（Pretest-Posttest Control Group Design）中，平均因果效应量化模型为([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16\|Cohen et al., 2011, Ch. 16, p. 314]])：
@@ -296,7 +300,7 @@ updated: 2026-12-17
 > - **2010–2021 — [[Credibility Revolution|可信性革命]]与因果识别共生生态** 实证微观计量经济学确立以随机对照试验与外生断点准实验消除不可观测变量的方法论标准（Angrist & Pischke, 2010）；科学学将其引入科技体制评价，并进一步反思高确定性因果识别在宏观政策外推中的效度局限，确立微观因果识别与宏观大数据观察建模并重的共生范式。[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|(Wang & Barabási, 2021, pp. 248–251)]]
 > - **2018 — 科技政策与资助机制的因果识别演进** 福图纳托等（[[Argument_Fortunato_2018_Science|Fortunato et al., 2018]]）在《科学》发文指出，科学学研究正从早期的描述性统计与关联挖掘走向结合准实验与因果推断设计，通过反事实对比准确评估资助机制（如 HHMI 稳定资助与长周期考核对突破性创新的因果净效应），为基于循证证据的科技体制政策设计提供严谨因果基础。
 > - **2024 — 清算体系因果综合反思** Wadhwa, Zheng & Cook 全景检验 10 所清算中心 1,359 个项目，实证揭示各机构在单项因果识别与跨[[Research Synthesis|研究综合]]门槛上的割裂，推动因果推断从“微观实验识别”走向“宏观证据生态审思”([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 3–5, 26–30]])。
-> - **2024 — 教育与社会工作中的三重转变因果性** [[Dietrich Benner|底特里希·本纳（Dietrich Benner）]]针对社会工作效果评估，区分经验关联或法理学意义上的外在因果归因与教育性转变因果性（教育的因果性、教化的因果性与独立继续及转换学习的因果性），论证教育干预的成效需以后者检验。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
+> - **2024 — 教育与[[Social Work|社会工作]]中的三重转变因果性** 底特里希·本纳（[[Dietrich Benner]]）针对社会工作效果评估，区分经验关联或法理学意义上的外在因果归因与教育性转变因果性（教育的因果性、教化的因果性与独立继续及转换学习的因果性），论证教育干预的成效需以后者检验。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
 
 ---
 

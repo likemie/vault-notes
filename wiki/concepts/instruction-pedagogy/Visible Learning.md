@@ -5,7 +5,7 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 273
+related_count: 277
 related_level: 27
 related_stars: "💎💎💎💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -143,6 +143,8 @@ related_concepts:
   - "[[Observing-Position Epistemology]]"
   - "[[Research Utilization]]"
   - "[[Science and Technology Studies]]"
+  - "[[Scientific Method]]"
+  - "[[Theory of Knowledge]]"
 related_theories:
   - "[[Organizational Culture]]"
   - "[[Bounded Rationality]]"
@@ -294,6 +296,8 @@ related_arguments:
   - "[[Argument_Handley_2021_JFDL]]"
   - "[[Argument_Wu_2026_ICE]]"
   - "[[Argument_Wu_2021_OER]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: high
 status: active
 created: 2026-05-02
@@ -642,6 +646,6 @@ updated: 2026-12-17
 > - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 从空间理论、[[Social Topology|社会拓扑学]]与[[Spatial-Temporalities|空间-时间性]]视角比较可见的学习的全球迁移，概括政策嵌入型、学术对话型与商业驱动型三种模式。
 > - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 述评可见的学习反馈模型（正馈、后馈、前馈与个人、任务、过程、自我调节矩阵），整合学习者评价素养、错误友好课堂及课堂暂停与数字媒介实践路径。
 > - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 解析哈蒂普通教学论架构、波普尔三世界整合与三层抽象边界，警示误读上海过度学习并呼唤本土实证转向。
-> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 考察可见的学习作为英美实证传统与德国经验科学转型交汇产物的建构逻辑、三层证据评价、双循环转化机制及概率性知识论辩护。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 考察可见的学习作为英美实证传统与德国[[Scientific Method|经验科学]]转型交汇产物的建构逻辑、三层证据评价、双循环转化机制及概率性[[Theory of Knowledge|知识论]]辩护。
 > - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 梳理认知教育公司（Cognition Education）在新西兰商业化推广可见的学习升级版（Visible Learning Plus），并于2018年随国际化进程将该产品线出售给科文出版社（Corwin）的商业运作路径。
 

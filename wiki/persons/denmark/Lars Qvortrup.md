@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: denmark
 person_region: "denmark"
-person_related_count: 40
+person_related_count: 41
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -60,6 +60,7 @@ related_methods:
 related_persons:
   - "[[Niklas Luhmann]]"
   - "[[John Hattie]]"
+  - "[[Martin Thrupp]]"
   - "[[Herbert A. Simon]]"
   - "[[Donald A. Schön]]"
   - "[[Thomas Aastrup Rømer]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-03'
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
@@ -115,7 +116,7 @@ updated: 2026-12-08
 ---
 
 > [!claim] 核心思想
-> 克沃特鲁普立足于社会系统论与[[Constructivist Paradigm|建构主义]][[Epistemology|认识论]]，主张教学与学习体现为两个操作封闭系统之间的结构性联动，难以还原为线性的机械因果决定。他认为实证[[Meta-analysis|元分析]]与[[Effect Size|效应量]]的核心功能在于为教师提供智能探究假设，以超越机械的技术操作；教师的[[Professional Judgment|专业判断]]正是连接研究证据与情境行动的核心枢纽（The Missing Link）。同时，他倡导多元观察透镜立场，主张定量元分析与定性人文研究属于互为补充的观察视角，共同服务于理解教育复杂性。
+> 克沃[[Martin Thrupp|特鲁普]]立足于社会系统论与[[Constructivist Paradigm|建构主义]][[Epistemology|认识论]]，主张教学与学习体现为两个操作封闭系统之间的结构性联动，难以还原为线性的机械因果决定。他认为实证[[Meta-analysis|元分析]]与[[Effect Size|效应量]]的核心功能在于为教师提供智能探究假设，以超越机械的技术操作；教师的[[Professional Judgment|专业判断]]正是连接研究证据与情境行动的核心枢纽（The Missing Link）。同时，他倡导多元观察透镜立场，主张定量元分析与定性人文研究属于互为补充的观察视角，共同服务于理解教育复杂性。
 
 > [!citation-card] 论专业判断作为教学与学习的缺失环节
 > 教学与学习表现为系统之间的结构联动，难以化约为简单的线性因果链条。实证证据在本质上作为探究假设存在，经由教师审慎的专业判断，研究数据得以转化为情境化的[[Problem Solving|问题解决]]策略。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, pp. 6–7)]]

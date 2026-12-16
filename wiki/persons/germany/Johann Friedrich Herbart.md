@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Central Phenomenon]]"
   - "[[Social Pedagogy]]"
   - "[[Herbart-Zillerist Pedagogy]]"
+  - "[[Social Work]]"
   - "[[Didaktik]]"
   - "[[Paradigm]]"
 related_theories: []
@@ -79,7 +80,7 @@ updated: 2026-12-17
 
 > [!influence-path] 影响路径
 > - **理论路径** 奠定德语区[[Allgemeine Pädagogik|普通教育学]]的概念框架，深刻影响底特里希·本纳（[[Dietrich Benner]]）的非肯定性教育理论及对[[Social Pedagogy|社会教育学]]三种教育实践的划分；其五段教学思想后来经齐勒等人演变为[[Herbart-Zillerist Pedagogy|赫尔巴特-齐勒教学法]]。
-> - **实践路径** 为青少年帮扶与社会工作中的危机干预提供理论依据，说明管理性措施必须先行抑制破坏行为，进而与扩展经验交往及咨询实践结合。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
+> - **实践路径** 为青少年帮扶与[[Social Work|社会工作]]中的危机干预提供理论依据，说明管理性措施必须先行抑制破坏行为，进而与扩展经验交往及咨询实践结合。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
 
 ---
 

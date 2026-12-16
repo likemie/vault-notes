@@ -7,9 +7,9 @@ aliases:
 summary: "源自古希腊教化与德国精神科学传统的品格陶成与自我形成概念，主张教育指向人（Anthropos）在开放未知未来的自主人格塑造，构成抵御狭隘工具化学校教育（Schooling）与数字化算法预测的本体防线。"
 type: concept
 domain: "educational-philosophy"
-related_count: 98
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 103
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - concept/bildung
@@ -62,9 +62,13 @@ related_concepts:
   - "[[Positivism]]"
   - "[[The Sublime]]"
   - "[[Ontology]]"
+  - "[[Social Pedagogy]]"
+  - "[[Bildsamkeit]]"
   - "[[Phenomenon-Based Learning]]"
   - "[[IB Diploma Programme]]"
   - "[[Theory of Knowledge]]"
+  - "[[Causality]]"
+  - "[[Social Work]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Offer-Use Model]]"
@@ -122,6 +126,7 @@ related_arguments:
   - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Peng_2015_RED]]"
   - "[[Argument_Peng_Wu_2026_JHE]]"
+  - "[[Argument_Benner_2024_JECNUES]]"
 confidence: high
 status: active
 created: 2026-05-04
@@ -362,6 +367,6 @@ updated: 2026-12-17
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Rømer (2014) 指出教育兼具审美体验、批判思维与团结等多重教化目的，难以简化为单一临床疗效指标（p. 125）。
 > - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 转述齐雷尔对《可见的学习》暑假低效应量（$d=-0.09$）的辩护，指出留给父母、朋友与无聊的时间对青少年教化具有超越可测量功用的意义。
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 回应拉森基于教化传统对效应量坐标系的批评，指出无论教育目的指向教化抑或学业成就，一旦目的确立均需条件性的有效性知识说明实现路径。
-> - [[Argument_Benner_2024_JECNUES|底特里希·本纳 (2024)]] — 区分教化因果性、教育因果性与独立转换学习因果性，论证社会工作通过教育性互动促成受教者自我与生活世界同步更新。
+> - [[Argument_Benner_2024_JECNUES|底特里希·本纳 (2024)]] — 区分教化[[Causality|因果性]]、教育因果性与独立转换学习因果性，论证[[Social Work|社会工作]]通过教育性互动促成受教者自我与生活世界同步更新。
 
 

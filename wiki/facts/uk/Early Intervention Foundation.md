@@ -10,7 +10,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 24
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Knowledge Mediation]]"
   - "[[Social-Emotional Learning]]"
   - "[[Implementation Fidelity]]"
+  - "[[Social Work]]"
   - "[[Multiculturalism]]"
   - "[[Blaming the Victim]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-13
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
@@ -127,7 +128,7 @@ updated: 2026-12-14
 > > 探讨循证中介应强制要求一线照搬原版方案，还是允许社工根据具体家庭因地制宜。
 > >
 > > - **中介机构的保真度坚持** EIF 强调，干预方案的有效性建立在严格的因果试验基础之上；如果地方工作者随意删改核心模块或减少家访频次（违背[[Implementation Fidelity\|实施保真度]]），干预效果往往迅速崩塌甚至带来潜在伤害。
-> > - **基层工作者与批判学者抗辩** 地方社会工作者指出，源自欧美中产阶级试验环境的标准化打包方案，在面对英国[[Multiculturalism|多元文化]]社区、少数族裔或多重创伤边缘家庭时极易出现“水土不服”；机械强调保真度压抑了一线工作者的专业自主权与同理心。
+> > - **基层工作者与批判学者抗辩** 地方[[Social Work|社会工作]]者指出，源自欧美中产阶级试验环境的标准化打包方案，在面对英国[[Multiculturalism|多元文化]]社区、少数族裔或多重创伤边缘家庭时极易出现“水土不服”；机械强调保真度压抑了一线工作者的专业自主权与同理心。
 >
 > > [!axis] 长期预防红利 vs 短期地方财政紧缩困境争议（长效实证 vs 紧缩现实）
 > > 探讨在地方财政极度匮乏环境下，长效预防性干预所面临的生存困境。

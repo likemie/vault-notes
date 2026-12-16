@@ -9,7 +9,7 @@ subtype: event
 region: denmark
 fact_region: "denmark"
 fact_kind: "event"
-fact_related_count: 26
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Critical Pedagogy]]"
   - "[[Bildung]]"
+  - "[[Culture War]]"
   - "[[Professional Judgment]]"
   - "[[Analytical Stance]]"
 related_theories:
@@ -53,11 +54,11 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-03'
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 > [!claim] 核心定性
-> 批判文集《丹麦语中的[[John Hattie|哈蒂]]》（*Hattie på dansk*）是斯堪的纳维亚学界针对约翰·哈蒂（[[John Hattie]]）《[[Visible Learning|可见的学习]]》（Visible Learning, VL）展开的最具标志性的批判性学术出版物，构成了反思丹麦 2014 年基础教育改革[[Technical Rationality|技术理性]]导向的重要理论界标。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, pp. 3–4)]]
+> 批判文集《丹麦语中的[[John Hattie|哈蒂]]》（*[[Hattie på dansk]]*）是斯堪的纳维亚学界针对约翰·哈蒂（[[John Hattie]]）《[[Visible Learning|可见的学习]]》（Visible Learning, VL）展开的最具标志性的批判性学术出版物，构成了反思丹麦 2014 年基础教育改革[[Technical Rationality|技术理性]]导向的重要理论界标。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, pp. 3–4)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2017 年于丹麦哥本哈根出版；背景深植于 2000 年代初丹麦加入[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）后的教育治理震荡。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, pp. 80, 82)]]
@@ -101,7 +102,7 @@ updated: 2026-12-08
 
 > [!finding-cards] 关键历史后果
 > 1. **破除实证证据的客观中立神话** 该书打破了丹麦政策界对[[John Hattie|哈蒂]]数据的盲从，促使社会公众意识到所谓的硬核实证证据在很大程度上充当了压制教师异议与推行行政紧缩的政治盾牌。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 86)]]
-> 2. **激化关于学术规范与文化战争的争辩** 支持者（如 Qvortrup）指责书中部分批判带有情绪化反弹与二元对立的修辞色彩；批判者则反驳称引介者站在官方既得利益立场上，忽视了[[Technical Rationality|技术理性]]对生活世界的实质殖民。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, pp. 4–5)]]
+> 2. **激化关于学术规范与[[Culture War|文化战争]]的争辩** 支持者（如 Qvortrup）指责书中部分批判带有情绪化反弹与二元对立的修辞色彩；批判者则反驳称引介者站在官方既得利益立场上，忽视了[[Technical Rationality|技术理性]]对生活世界的实质殖民。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, pp. 4–5)]]
 > 3. **推动教育研究回归日常实践关怀** 促成北欧教育界形成反思共识：改善学校教学的出发点绝不应是去寻找包治百病的技术干预处方，而必须首先回到探究学生、教师与家长为何参与学校日常实践的本源问题。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 89)]]
 
 ---

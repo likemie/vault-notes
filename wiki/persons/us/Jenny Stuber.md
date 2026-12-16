@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 24
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -24,6 +24,7 @@ tags:
   - theme/social-stratification
   - theme/cultural-capital
 related_concepts:
+  - "[[Social Work]]"
   - "[[Cultural Capital]]"
   - "[[Academic Engagement]]"
   - "[[Social Engagement]]"
@@ -49,6 +50,7 @@ related_instruments: []
 related_persons:
   - "[[Pierre Bourdieu]]"
   - "[[Yajun Zheng]]"
+  - "[[Annette Lareau]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
@@ -57,13 +59,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-17
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国当代教育社会学家，北佛罗里达大学（University of North Florida）社会学、人类学与社会工作系教授；印第安纳大学布卢明顿分校社会学博士。
+> - **身份位置** 美国当代教育社会学家，北佛罗里达大学（University of North Florida）社会学、人类学与[[Social Work|社会工作]]系教授；印第安纳大学布卢明顿分校社会学博士。
 > - **核心角色** 高等教育课外参与分层研究的奠基者与领军学者；系统揭示了校园课外生活（extra-curriculum）作为显露阶级分化与[[Cultural Capital|文化资本]]再生产的关键赛道，具有鲜明的阶层属性。
 > - **代表贡献** 提出大学生课外参与的阶层文化模式论，奠定了《金榜题名之后》第四章[[Academic Engagement|学业投入]]与[[Social Engagement|社会性投入]]双轨分化模型的理论基石。
 
@@ -118,7 +120,7 @@ updated: 2026-11-17
 
 > [!person-network] 关系网络
 > - **理论源流** [[Pierre Bourdieu]] — 斯图伯将布迪厄文化资本与[[Habitus|习性]]概念[[Operationalization|操作化]]为大学课外参与的微观机制。
-> - **学术共鸣** Annette Lareau — 继承拉罗关于家庭阶层教养方式（协同培养 vs 自然成长）对青年行动图式深远塑造的学术传统。
+> - **学术共鸣** [[Annette Lareau]] — 继承拉罗关于家庭阶层教养方式（协同培养 vs 自然成长）对青年行动图式深远塑造的学术传统。
 > - **研究应用** [[Yajun Zheng]] — 郑雅君在中国精英高校出路分化研究中全面检验并本土化了斯图伯关于课外投入阶层分化的理论命题。
 
 ---

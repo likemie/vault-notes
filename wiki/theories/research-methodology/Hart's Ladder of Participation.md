@@ -9,7 +9,7 @@ aliases:
 summary: "Hart(1992)提出的评估儿童在研究和社会行动中参与程度的八级阶梯模型，从底层的操纵和装饰到顶层的儿童自主发起与主导，为包容性研究设计提供渐进标准"
 type: theory
 theory_field: "research-methodology"
-theory_related_count: 11
+theory_related_count: 12
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -32,9 +32,10 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Research Purpose]]"
   - "[[Evaluation Research]]"
+  - "[[Social Work]]"
 status: draft
 created: 2026-06-22
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 > [!theory-position] 理论定位
@@ -82,7 +83,7 @@ updated: 2026-10-22
 > - **报告方式** 在方法部分说明研究的参与层级并解释其选择
 
 > [!theory-boundary] 适用边界
-> - **适合** 涉及儿童和青少年的教育研究、社会工作研究和社区发展项目；研究设计阶段的方法论反思；评估已有研究的包容性。
+> - **适合** 涉及儿童和青少年的教育研究、[[Social Work|社会工作]]研究和社区发展项目；研究设计阶段的方法论反思；评估已有研究的包容性。
 > - **谨慎** 涉及非常年幼的儿童（语言和认知能力限制参与形式）；紧急或危机情境中的研究（安全优先于参与）。
 > - **不适合** 不涉及人类参与者的研究；成人参与者研究（尽管模型的精神——渐进参与——可能适用，但具体分级是针对儿童的）。
 > - **常见误用** 将任何形式的儿童参与都等同于"达到阶梯高层级"；忽视参与需要成本（时间、资源、培训）；将阶梯机械地用作"评分工具"而非反思框架。

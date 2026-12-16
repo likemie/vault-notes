@@ -9,7 +9,7 @@ title: "Argument_Boyadjieva_2022_Springer"
 argument_key: "Argument_Boyadjieva_2022_Springer"
 argument_display_title: "(Un)avoidable clash: Higher education at the altar of its missions and rankings"
 argument_kind: "book"
-argument_related_count: 31
+argument_related_count: 32
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Competitiveness]]"
   - "[[Soft Power]]"
+  - "[[Social Work]]"
   - "[[Halo Effect]]"
   - "[[Reliability]]"
   - "[[Performance Indicators]]"
@@ -67,7 +68,7 @@ sources:
 part_of: "[[Argument_Parreira do Amaral_2022_Springer]]"
 status: draft
 created: 2026-05-11
-updated: 2026-12-12
+updated: 2026-12-17
 year: 2022
 doi: ""
 citation_aliases:
@@ -202,7 +203,7 @@ Boyadjieva 梳理了催生排名的八股社会趋势，这些趋势互相关联
 > [!example|notitle]
 > 所有全球排名系统都把"研究密集型综合大学"当成唯一的正常模板，用同一套指标去衡量所有机构(Kehm, 2014, p.104, p.132)。
 >
-> 举个例子：德国有一类大学叫 Fachhochschulen（应用科学大学），它们传统上专注于工程、设计、社会工作等应用领域，和产业界联系紧密，毕业生在德国就业市场上非常受欢迎，在德国国内享有很高声望。但它们在全球排名中几乎"隐形"——因为它们不追求在 *Nature* 或 *Science* 上发表论文，它们的教授不以英文发表为主要工作。同样的困境也发生在芬兰、瑞士和法国的同类院校身上(Marginson & Van der Wende, 2007, p.132)。
+> 举个例子：德国有一类大学叫 Fachhochschulen（应用科学大学），它们传统上专注于工程、设计、[[Social Work|社会工作]]等应用领域，和产业界联系紧密，毕业生在德国就业市场上非常受欢迎，在德国国内享有很高声望。但它们在全球排名中几乎"隐形"——因为它们不追求在 *Nature* 或 *Science* 上发表论文，它们的教授不以英文发表为主要工作。同样的困境也发生在芬兰、瑞士和法国的同类院校身上(Marginson & Van der Wende, 2007, p.132)。
 >
 > 这意味着：**排名不是在衡量"大学有多好"，而是在衡量"大学有多像哈佛"**。越不像哈佛的大学，排名越差——无论它在自己的使命上做得多么出色。
 

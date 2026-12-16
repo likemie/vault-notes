@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16"
 argument_display_title: "Research Methods in Education · Ch16"
 argument_kind: "book-chapter"
-argument_related_count: 97
+argument_related_count: 98
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -61,6 +61,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[School Climate Effects]]"
   - "[[Reliability]]"
+  - "[[Social Work]]"
   - "[[Definition of Terms]]"
   - "[[Construct]]"
   - "[[Internal and External Generalizability]]"
@@ -141,7 +142,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-07-12
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 > [!knowledge-map] 第16章 [[Concept Mapping\|概念地图]]
 > ![](https://img.mylikemie.icu/books/Cohen_Manion_Morrison_2011_Routledge/figures/Chapter_16_Concept_Map.jpg)
@@ -648,7 +649,7 @@ Campbell and Stanley (1963) 将单组前后测设计描述为展示混淆变量�
 ### 16.5 单一案研究：ABAB 设计
 
 > [!def] 单一案研究的两个核心特征
-> 单一案研究作为一种实验方法论，已延伸到临床心理学、医学、教育、社会工作、精神病学和咨询等领域（pp. 328–330）。
+> 单一案研究作为一种实验方法论，已延伸到临床心理学、医学、教育、[[Social Work|社会工作]]、精神病学和咨询等领域（pp. 328–330）。
 > - **连续评估** 在一段时间内对某方面的人类行为进行连续评估，需在各研究阶段内**多次施测**。
 > - **干预效应的复制** 干预效应在同一受试者身上随时间**被复制**。
 

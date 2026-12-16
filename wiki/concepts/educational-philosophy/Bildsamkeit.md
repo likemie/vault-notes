@@ -8,7 +8,7 @@ aliases:
 summary: "德国现代普通教育学核心基础概念，指涉未成年人面向未知世界与未来生活所具有的开放性与非预定潜能。该概念拒斥出生决定论与社会等级宿命论，构成现代教育实践与社会教育行动得以合法开展的人学前提。"
 type: concept
 domain: "educational-philosophy"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Allgemeine Pädagogik]]"
   - "[[Social Pedagogy]]"
   - "[[Bildung]]"
+  - "[[Social Work]]"
   - "[[Neuroplasticity]]"
   - "[[Open-Mindedness]]"
   - "[[Inclusive Education]]"
@@ -51,7 +52,7 @@ updated: 2026-12-17
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 强调人的发展方向在与世界互动中保持开放的可塑空间，超越生物禀赋或原生社会地位的预设限制。
-> - **用途** 为现代学校教育与社会工作提供价值与逻辑支点，解释为何面向所有人的基础教育与针对困境青少年的社会干预具有可能性和正当性。
+> - **用途** 为现代学校教育与[[Social Work|社会工作]]提供价值与逻辑支点，解释为何面向所有人的基础教育与针对困境青少年的社会干预具有可能性和正当性。
 > - **边界** 区别于将人视为被动塑造材料的[[Behaviorism|行为主义]]塑形观，亦不同于神经科学中单纯描述突触结构变化的[[Neuroplasticity|神经可塑性]]。
 
 > [!citation-card|notitle] 不确定的可塑性作为教育互动根基

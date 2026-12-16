@@ -9,7 +9,7 @@ aliases:
 summary: "执行功能的核心下属成分，指个体有意识地抑制内在优势冲动反应、抵御无关刺激干扰并将注意集中于当前目标的能力，在复杂数字化探究与科学模拟学习中起决定性信息过滤与调节作用"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -49,10 +49,12 @@ related_methods:
   - "[[Pre-test and Post-test]]"
 related_facts:
   - "[[PhET Interactive Simulations]]"
+related_persons:
+  - "[[Martin Thrupp]]"
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 > [!def] Inhibitory Control
@@ -82,7 +84,7 @@ updated: 2026-12-12
 >    - *机制* 在知觉输入层面抵抗无关竞争刺激或冲突语义的干扰，保持对目标维度的选择性注意。
 >    - *神经基础* 依赖背外侧[[Prefrontal Cortex\|前额叶皮层]]（dlPFC）与前扣带回皮层（ACC）的冲突监控网络。
 >    - *经典实验范式*
->      - *斯特鲁普效应（Stroop Effect）*：报告墨水颜色时抑制[[Automaticity|自动化]]的汉字语义阅读冲动（如红墨水打印的“蓝”字）。
+>      - *斯[[Martin Thrupp|特鲁普]]效应（Stroop Effect）*：报告墨水颜色时抑制[[Automaticity|自动化]]的汉字语义阅读冲动（如红墨水打印的“蓝”字）。
 >      - *侧翼任务（Eriksen Flanker Task）*：在箭头方向冲突的干扰侧翼中精准识别中心目标箭头方向。
 
 ---

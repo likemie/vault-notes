@@ -8,7 +8,7 @@ aliases:
 summary: "运用系统策略与数据库工具从多元渠道定位、筛选和获取相关研究文献的操作性环节（Creswell & Creswell, 2022; Cohen et al., 2011）；服务于理论框架构建与信效度支撑，数字化搜索与平衡前沿经典的知识热点架构显著拓宽了学术共同体记忆并促进重大突破（Wang & Barabási, 2021）。"
 type: concept
 domain: "research-methodology"
-related_count: 111
+related_count: 112
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Distance Education]]"
   - "[[Sage]]"
   - "[[Academic Press]]"
+  - "[[Social Work]]"
   - "[[Reliability]]"
   - "[[Variable]]"
   - "[[Cumulative Innovation]]"
@@ -137,7 +138,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 ---
@@ -554,7 +555,7 @@ updated: 2026-12-16
 > | [Journal of Positive Behavior Interventions](http://pbi.sagepub.com/) | Sage Publications Inc；ISSN: 1098-3007 / eISSN: 1538-4772；Psychology, Clinical / Education, Special |
 > | [Journal of Professional Capital and Community](http://www.emeraldinsight.com/loi/jpcc) | Emerald Group Publishing Ltd；ISSN: 2056-9548 / eISSN: 2056-9556；Education & Educational Research |
 > | [Journal of Psychoeducational Assessment](http://jpa.sagepub.com/) | Sage Publications Inc；ISSN: 0734-2829 / eISSN: 1557-5144；Psychology, Educational |
-> | [Journal of Psychologists and Counsellors in Schools](https://www.cambridge.org/core/journals/journal-of-psychologists-and-counsellors-in-schools) | Sage Publications Ltd；ISSN: 2055-6365 / eISSN: 2055-6373；Education & Educational Research / Social Work |
+> | [Journal of Psychologists and Counsellors in Schools](https://www.cambridge.org/core/journals/journal-of-psychologists-and-counsellors-in-schools) | Sage Publications Ltd；ISSN: 2055-6365 / eISSN: 2055-6373；Education & Educational Research / [[Social Work]] |
 > | [Journal of Research in Music Education](http://jrm.sagepub.com/) | Sage Publications Inc；ISSN: 0022-4294 / eISSN: 1945-0095；Education & Educational Research |
 > | [Journal of Research in Reading](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-9817) | Wiley；ISSN: 0141-0423 / eISSN: 1467-9817；Education & Educational Research / Psychology, Educational |
 > | [Journal of Research in Science Teaching](https://onlinelibrary.wiley.com/journal/10982736) | Wiley；ISSN: 0022-4308 / eISSN: 1098-2736；Education & Educational Research |
