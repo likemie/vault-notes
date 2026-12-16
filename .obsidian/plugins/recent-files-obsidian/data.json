@@ -1,6 +1,22 @@
 {
   "recentFiles": [
     {
+      "basename": "Argument_Peng_2023_TJE",
+      "path": "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
+    },
+    {
+      "basename": "人工智能时代的科研范式变革与人文社会科学的未来",
+      "path": "output/人工智能时代的科研范式变革与人文社会科学的未来.md"
+    },
+    {
+      "basename": "Argument_Resnik_2019_CSE",
+      "path": "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+    },
+    {
+      "basename": "基础领域青年人才与科研资助文献摘要",
+      "path": "output/基础领域青年人才与科研资助文献摘要.md"
+    },
+    {
       "basename": "Argument_Chiu_2012_JCST",
       "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
     },
@@ -21,20 +37,12 @@
       "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
     },
     {
-      "basename": "Argument_Peng_2023_TJE",
-      "path": "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
-    },
-    {
       "basename": "05 黑格尔",
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/05 黑格尔.md"
     },
     {
       "basename": "04 谢林",
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md"
-    },
-    {
-      "basename": "Argument_Resnik_2019_CSE",
-      "path": "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
     },
     {
       "basename": "Global Comparative Approach",
@@ -191,14 +199,6 @@
     {
       "basename": "Argument_Johnson_2023_CritEduc",
       "path": "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md"
-    },
-    {
-      "basename": "Argument_Larsen_2019_EducSci",
-      "path": "wiki/arguments/journal-articles/Education Sciences/Argument_Larsen_2019_EducSci.md"
-    },
-    {
-      "basename": "Argument_Simpson_2017_JEdPolicy",
-      "path": "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md"
     }
   ],
   "omittedPaths": [],
