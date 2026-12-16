@@ -191,7 +191,7 @@ issuing_organization: ""
 > [!sub-claim] 2. IB 凭课程弹性快速扩张并进入十国公立体系
 
 > [!timeline] 从日内瓦[[Curricular Markets|课程市场]]到国家体系嵌入的制度演进
-> - **1930s — [[International School of Geneva|日内瓦国际学校]]微型国际联盟** Doherty and Shield (2012) 将国际学校提供的多元课程组合称为[[Curricular Markets|课程市场]]（curricular markets）；日内瓦国际学校早在 1930 年代便开创双语（法语、英语）多轨市场，首批学生含 4 名瑞士人、4 名美国人与 1 名法国人（教师为 1 名美国人、1 名德俄裔与 1 名瑞士人），法语部对接法国业士文凭或瑞士成熟文凭，英语部对接美国大学理事会考试、剑桥入学考试或加拿大大学入学考试（Dugonjić-Rodwin, 2014b）。
+> - **1930s — [[International School of Geneva|日内瓦国际学校]]微型国际联盟** Doherty and Shield (2012) 将国际学校提供的多元课程组合称为[[Curricular Markets|课程市场]]（curricular markets）；日内瓦国际学校早在 1930 年代便开创双语（法语、英语）多轨市场，首批学生含 4 名瑞士人、4 名美国人与 1 名法国人（教师为 1 名美国人、1 名德俄裔与 1 名瑞士人），法语部对接法国业士文凭或瑞士成熟文凭，英语部对接[[College Board|美国大学理事会]]考试、剑桥入学考试或加拿大大学入学考试（Dugonjić-Rodwin, 2014b）。
 > - **1951–1968 — [[Transnational Accreditation|跨国认证]]机构正式成形** 1950 年代国际学校激增后，日内瓦国际学校联合十余所学校于 1951 年成立[[International Schools Association|国际学校协会]]，1964 年设立[[International Schools Examination Syndicate|国际学校考试辛迪加]]（International Schools Examination Syndicate, ISES），通过研讨会与各国元首、教育部长协作开发私立高中文凭，1968 年更名为 IB 办公室（Dugonjić-Rodwin, 2014a）。
 > - **1960s — 通过专精实现通识文化的课程哲学** IB 创始人 Peterson (2003, p. 42) 提出超越法国百科全书式传统与 1960 年代英国过度专精的第三条道路，主张从内容转向形式，以学会学习、[[Critical Thinking|批判性思维]]与[[International-mindedness|国际情怀]]为核心；IB 大学预科项目要求修读六大学科组（第一语言、第二语言、个人与社会、数学与计算机科学、实验科学、艺术——其中艺术可用前五组任一科目替代），辅以[[Extended Essay|拓展论文]]、[[Theory of Knowledge|知识论]]课程及创造、行动、服务选修活动。
 > - **2012–2018 — 规模扩张与十国政府协议** 2012 至 2017 年间 IBO 旗下四大项目，即小学项目（[[IB Primary Years Programme|Primary Years Programme]], PYP）、中学项目（[[IB Middle Years Programme|Middle Years Programme]], MYP）、大学预科项目（Diploma Programme, DP）与职业相关项目（[[IB Career-related Programme|Career-related Programme]], CP）总体增长近 40%；截至 2018 年已有 150 个国家采用至少一项 IBO 项目，半数以上位于美洲，其中 2008/09 学年美国占全球 IB 学校的逾三分之一且近 91% 为地方公立学校（Dugonjić-Rodwin, 2014a）。IBO 官方列出加拿大、厄瓜多尔、德国、日本、马来西亚、亚美尼亚、马其顿、西班牙、阿联酋与美国十国政府将其纳入国家教育体系，哈萨克斯坦等国亦开展实质合作（IBO, 2018a）。
@@ -242,9 +242,9 @@ issuing_organization: ""
 > [!sub-claim] 3. 印尼、哈萨克斯坦与蒙古的示范校并未证明能带动全国公立校
 
 > [!case] 印度尼西亚、哈萨克斯坦与蒙古的改革枢纽型试点案例
-> - **印度尼西亚国际标准学校计划（ISS, 2003–2013）** 《2003年教育法》第50条第3款强制要求每个县市设立一所国际标准教育单位，期望通过级联培训（train-the-trainers）与校际[[Mimesis|模仿]]实现全国扩散。完整 ISS 须满足 9 项严格质量标准，核心包括数理学科[[English as a Medium of Instruction|英语授课]]以及获得任意 [[OECD]] 成员国学校认证机构的认证（双边、国别特定）。然而 2003 至 2013 年间建成的 1,339 所学校（尚缺 884 所才能覆盖全国）中，没有任何一所能够充分证明满足全部 9 项标准；评估显示 88% 的录取学生来自中高收入家庭，严重违背 20% 低收入生源配额（ACDP, 2013; Coleman, 2011），且政府向其分配的预算达普通学校 4 倍。2013 年 1 月，印尼宪法法院裁定该计划违宪，指出向家长收费导致教育部门商业化，使优质教育沦为只有富人负担得起的昂贵商品（Johnson, 2011）。
+> - **印度尼西亚国际标准学校计划（ISS, 2003–2013）** 《2003年教育法》第50条第3款强制要求每个县市设立一所国际标准教育单位，期望通过级联培训（train-the-trainers）与校际[[Mimesis|模仿]]实现全国扩散。完整 ISS 须满足 9 项严格质量标准，核心包括数理学科[[English as a Medium of Instruction|英语授课]]以及获得任意 [[OECD]] 成员国学校认证机构的认证（双边、国别特定）。然而 2003 至 2013 年间建成的 1,339 所学校（尚缺 884 所才能覆盖全国）中，没有任何一所能够充分证明满足全部 9 项标准；评估显示 88% 的录取学生来自中高收入家庭，严重违背 20% 低收入生源配额（ACDP, 2013；[[British Council|英国文化协会]]出版的 Coleman, 2011），且政府向其分配的预算达普通学校 4 倍。2013 年 1 月，印尼宪法法院裁定该计划违宪，指出向家长收费导致教育部门商业化，使优质教育沦为只有富人负担得起的昂贵商品（Johnson, 2011）。
 > - **哈萨克斯坦[[Nazarbayev Intellectual Schools|纳扎尔巴耶夫智力学校]]** 在人均国内生产总值（Gross Domestic Product, GDP）由中低收入升至中高收入（2016 年 10,518 美元）及实行择校与按人头拨款的背景下，哈萨克斯坦政府至 2017 年在包括阿斯塔纳、阿拉木图在内的全国 17 个主要城市设立 21 所该网络学校，直接与 IBO 合作并以英语讲授科学、技术、工程与数学（Science, Technology, Engineering and Math, [[STEM Education|STEM]]）学科，旨在培养英语与科技技能以支撑知识社会转型（Bridges, 2014; Bridges et al., 2014）。批评者指出，目前尚无实证研究证明其经验真正溢出至全国，所谓溢出与[[Scaling Up|规模化]]只是正当化向少数精英学校倾注巨额公款的政治修辞。
-> - **[[Cambridge-Standards Laboratory Schools in Mongolia|蒙古剑桥标准实验学校]]** 依托矿业经济增长（人均 GDP 4,370 美元）并同样实行择校与按人头拨款，蒙古政府最初计划设立 20 所对接 CAIE 国际普通中等教育证书（International General Certificate of Secondary Education, IGCSE）课程的实验学校；2014 年迫于公民社会压力，新任教育与科学部长将规模缩减至乌兰巴托 3 所，强调能力本位课程、教学技术、关键节点[[High-Stakes Testing|高利害测验]]、批判性思维、[[Cooperative Learning|合作学习]]与可持续发展环境素养。与哈萨克斯坦类似，其全国范围的溢出效应同样缺乏实证检验。
+> - **[[Cambridge-Standards Laboratory Schools in Mongolia|蒙古剑桥标准实验学校]]** 依托矿业经济增长（人均 GDP 4,370 美元）并同样实行择校与按人头拨款，蒙古政府最初计划设立 20 所对接 CAIE [[International General Certificate of Secondary Education|国际普通中等教育证书]]（International General Certificate of Secondary Education, IGCSE）课程的实验学校；2014 年迫于公民社会压力，新任教育与科学部长将规模缩减至乌兰巴托 3 所，强调能力本位课程、教学技术、关键节点[[High-Stakes Testing|高利害测验]]、批判性思维、[[Cooperative Learning|合作学习]]与可持续发展环境素养。与哈萨克斯坦类似，其全国范围的溢出效应同样缺乏实证检验。
 
 ---
 
@@ -255,7 +255,7 @@ issuing_organization: ""
 > - **教育市场模型与从统治到治理的转向**
 >   1980 至 1990 年代[[New Public Management|新公共管理]]改革推动国家打破国家垄断，从教育提供者与监管者退位为标准制定者与监管者，以目标设定和基准比较为核心治理工具；由此催生的[[Governing by Numbers|数字治理]]（Ozga, 2009）与[[Network Governance|网络治理]]（Ball & Junemann, 2012）将教育企业和非政府组织纳入政策伙伴，导致国家体系去国家化，并通过择校、[[School Vouchers|教育券]]与按生均拨款（如蒙古与哈萨克斯坦）预设公立学校会模仿高绩效示范校。
 > - **财经媒体与商业慈善对公立教育的丑闻化（scandalization）**
->   Steiner-Khamsi et al. (2017) 对《经济学人》《金融时报》与《华尔街日报》的[[Content Analysis|内容分析]]揭示了商界的三大常见叙事：公立教育陷入危机、经费投入与教育产出毫无关联、学校问责制与教师绩效及分权化最为有效；在美国，[[Bill & Melinda Gates Foundation|盖茨基金会]]等商业慈善机构更直接资助择校、[[Charter Schools|特许学校]]与教育券政治运动（Au & Lubienski, 2016; Goldie et al., 2014; Verger et al., 2017）。
+>   Steiner-Khamsi et al. (2017) 对《[[The Economist|经济学人]]》《金融时报》与《华尔街日报》的[[Content Analysis|内容分析]]揭示了商界的三大常见叙事：公立教育陷入危机、经费投入与教育产出毫无关联、学校问责制与教师绩效及分权化最为有效；在美国，[[Bill & Melinda Gates Foundation|盖茨基金会]]等商业慈善机构更直接资助择校、[[Charter Schools|特许学校]]与教育券政治运动（Au & Lubienski, 2016; Goldie et al., 2014; Verger et al., 2017）。
 > - **PISA 的去国家化测评与象征性准跨国认证**
 >   不同于[[TIMSS|国际数学与科学趋势研究]]（Trends in International Mathematics and Science Study, [[TIMSS]]）或[[PIRLS|国际阅读素养进展研究]]（Progress in International Reading Literacy Study, [[PIRLS]]）比较特定年级的预期课程与习得课程，PISA 完全脱离国家课程，测评全球经济所需的阅读、数学、科学及附加领域（2012 年财经素养、2018 年全球胜任力），为高分国家提供象征性的跨国批准印章。
 
@@ -268,7 +268,7 @@ issuing_organization: ""
 > 跨国认证凭借国际标签的符号权力在公立与私立学校之间划出了既定者（established）与局外人（outsiders）的界线，但它目前只是附着在国民教育体系之上的并行选项，尚未取代常规公立学校。
 
 > [!tension] 加国家附加供给 vs. 后国家系统转型
-> - **加国家现状** 借用 Buckner and Russell (2013, p. 5) 的术语，当前由公共财政资助、或与常规学校并行、或嵌入公立轨道（如美国公立 IB 校、日本第一条学校（Article One schools）向国际课程靠拢）、或作为改革枢纽的国际课程项目，均只是附加在国民公共学校之上的选项，并未取代常规公立教育体系。
+> - **加国家现状** 借用 Buckner and Russell (2013, p. 5) 的术语，当前由公共财政资助、或与常规学校并行、或嵌入公立轨道（如美国公立 IB 校、日本[[Article One Schools|第一条学校]]（Article One schools）向[[Miscellaneous Schools in Japan|杂类学校]]所授国际课程靠拢）、或作为改革枢纽的国际课程项目，均只是附加在国民公共学校之上的选项，并未取代常规公立教育体系。
 > - **后国家门槛** 只有当这些受跨国认证的私立或试点国际学校真正作为最佳实践实现创新溢出与全国规模化推广，并促使整个公共教育体系完成国际化重塑时，才能被称为后国家学校体系；在实证证据缺位与精英补贴争议下，这一转型尚未发生。
 
 ---

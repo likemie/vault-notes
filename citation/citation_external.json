@@ -54380,7 +54380,9 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md"
+        "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md",
+        "wiki/concepts/educational-philosophy/Engagierte Hermeneutik.md",
+        "wiki/concepts/educational-philosophy/Erziehungsgemeinschaft.md"
       ],
       "title": "Hauptströmungen der Erziehungswissenschaft. Eine Systematik traditioneller und moderner Theorien"
     },
@@ -79844,7 +79846,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
-        "wiki/facts/indonesia/International Standards School Scheme in Indonesia.md"
+        "wiki/facts/indonesia/International Standards School Scheme in Indonesia.md",
+        "wiki/facts/uk/British Council.md"
       ],
       "title": "Allocating resources for English: The case of Indonesia’s English medium international standard schools"
     },
@@ -106502,7 +106505,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md"
+        "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md",
+        "wiki/concepts/educational-philosophy/Engagierte Hermeneutik.md"
       ],
       "title": "Gesammelte Schriften. Bd. 1. Erwachsenenbildung"
     },
@@ -106518,6 +106522,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md",
+        "wiki/concepts/educational-philosophy/Engagierte Hermeneutik.md",
+        "wiki/concepts/educational-philosophy/Erziehungsgemeinschaft.md",
         "wiki/persons/germany/Wilhelm Flitner.md"
       ],
       "title": "Allgemeine Pädagogik"
@@ -220032,7 +220038,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md"
+        "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md",
+        "wiki/concepts/educational-philosophy/Engagierte Hermeneutik.md"
       ],
       "title": "Erziehung und Kommunikation"
     },
@@ -242860,7 +242867,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
+        "wiki/facts/uk/The Economist.md"
       ],
       "title": "Understanding business interests in international large-scale student assessments: A media analysis of The Economist, Financial Times, and Wall Street Journal"
     },
@@ -272724,7 +272732,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md",
-        "wiki/concepts/comparative-education/Transnational Accreditation.md"
+        "wiki/concepts/comparative-education/Transnational Accreditation.md",
+        "wiki/facts/japan/Article One Schools.md",
+        "wiki/facts/japan/Miscellaneous Schools in Japan.md"
       ],
       "title": "Implementation and impact of the dual language IB DP programme in Japanese secondary schools"
     },

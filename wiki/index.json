@@ -5901,7 +5901,9 @@
     "aliases": [
       "精神教化",
       "Character Formation",
-      "Edification of Character"
+      "Edification of Character",
+      "Pädagogische Bildung",
+      "教育学教养"
     ]
   },
   {
@@ -6381,6 +6383,17 @@
     ]
   },
   {
+    "title": "Engagierte Hermeneutik",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Engagierte Hermeneutik.md",
+    "aliases": [
+      "参与式解释学",
+      "Engaged Hermeneutics",
+      "参与的能动的解释学",
+      "参与式反思"
+    ]
+  },
+  {
     "title": "Enlightenment",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Enlightenment.md",
@@ -6491,6 +6504,16 @@
     "aliases": [
       "替代性宗教",
       "审美救赎论"
+    ]
+  },
+  {
+    "title": "Erziehungsgemeinschaft",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Erziehungsgemeinschaft.md",
+    "aliases": [
+      "教育共同体",
+      "Pedagogical Community",
+      "Educational Community"
     ]
   },
   {
@@ -50378,6 +50401,17 @@
     "subtype": "program"
   },
   {
+    "title": "International General Certificate of Secondary Education",
+    "type": "fact",
+    "path": "wiki/facts/global/International General Certificate of Secondary Education.md",
+    "aliases": [
+      "国际普通中等教育证书",
+      "IGCSE",
+      "Cambridge IGCSE"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "International Indicators of Education Systems",
     "type": "fact",
     "path": "wiki/facts/global/International Indicators of Education Systems.md",
@@ -51404,6 +51438,17 @@
     "subtype": "policy"
   },
   {
+    "title": "Article One Schools",
+    "type": "fact",
+    "path": "wiki/facts/japan/Article One Schools.md",
+    "aliases": [
+      "第一条学校",
+      "一条校",
+      "Ichijōkō"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Japan Innovation Policy System",
     "type": "fact",
     "path": "wiki/facts/japan/Japan Innovation Policy System.md",
@@ -51411,6 +51456,18 @@
       "日本创新政策体系",
       "Japan Innovation Policy",
       "日本科技创新立国"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Miscellaneous Schools in Japan",
+    "type": "fact",
+    "path": "wiki/facts/japan/Miscellaneous Schools in Japan.md",
+    "aliases": [
+      "杂类学校",
+      "各种学校",
+      "Miscellaneous schools",
+      "Kakushu Gakkō"
     ],
     "subtype": "policy"
   },
@@ -53943,6 +54000,16 @@
     "subtype": "organization"
   },
   {
+    "title": "British Council",
+    "type": "fact",
+    "path": "wiki/facts/uk/British Council.md",
+    "aliases": [
+      "英国文化协会",
+      "英国文化教育协会"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "British Educational Research Association",
     "type": "fact",
     "path": "wiki/facts/uk/British Educational Research Association.md",
@@ -54393,6 +54460,16 @@
       "学校培训与发展署",
       "Training and Development Agency for Schools",
       "TDA"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "The Economist",
+    "type": "fact",
+    "path": "wiki/facts/uk/The Economist.md",
+    "aliases": [
+      "《经济学人》",
+      "经济学人"
     ],
     "subtype": "organization"
   },
@@ -56735,6 +56812,17 @@
     "aliases": [
       "冷泉港实验室",
       "CSHL"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "College Board",
+    "type": "fact",
+    "path": "wiki/facts/us/College Board.md",
+    "aliases": [
+      "美国大学理事会",
+      "大学入学考试委员会",
+      "College Entrance Examination Board"
     ],
     "subtype": "organization"
   },

@@ -494,6 +494,14 @@
         "British Association for International and Comparative Education (BAICE)"
       ]
     },
+    "British Council": {
+      "path": "wiki/facts/uk/British Council.md",
+      "names": [
+        "British Council",
+        "英国文化协会",
+        "英国文化教育协会"
+      ]
+    },
     "British Educational Research Association": {
       "path": "wiki/facts/uk/British Educational Research Association.md",
       "names": [
@@ -854,6 +862,15 @@
         "Cold Spring Harbor Laboratory",
         "冷泉港实验室",
         "CSHL"
+      ]
+    },
+    "College Board": {
+      "path": "wiki/facts/us/College Board.md",
+      "names": [
+        "College Board",
+        "美国大学理事会",
+        "大学入学考试委员会",
+        "College Entrance Examination Board"
       ]
     },
     "COMET Auckland": {
@@ -3410,6 +3427,14 @@
         "The Avenues: World School",
         "Avenues 世界学校",
         "Avenues"
+      ]
+    },
+    "The Economist": {
+      "path": "wiki/facts/uk/The Economist.md",
+      "names": [
+        "The Economist",
+        "《经济学人》",
+        "经济学人"
       ]
     },
     "The Education Trust": {

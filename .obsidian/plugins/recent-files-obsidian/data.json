@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "06 叔本华",
+      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/06 叔本华.md"
+    },
+    {
       "basename": "05 黑格尔",
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/05 黑格尔.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Cult of the Guru",
       "path": "wiki/concepts/educational-leadership-administration/Cult of the Guru.md"
-    },
-    {
-      "basename": "Argument_Johnson_2023_CritEduc",
-      "path": "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md"
     }
   ],
   "omittedPaths": [],
