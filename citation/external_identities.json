@@ -1432,12 +1432,12 @@
       "title": ""
     },
     "Adolfsson, 2018": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/09585176.2018.1442231",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Upgraded curriculum? An analysis of knowledge boundaries in teaching under the Swedish subject-based curriculum"
     },
     "Adorno, 1962": {
       "doi": "",
@@ -9646,12 +9646,12 @@
       "title": "The Power and Politics of International Comparisons"
     },
     "Barrett & McPhail, 2021": {
-      "doi": "",
+      "doi": "https://doi.org/10.1177/00220574211053576",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Conceptualizing a radical visible pedagogy"
     },
     "Barrett & Prendergast, 2025": {
       "doi": "",
@@ -12790,13 +12790,13 @@
       "title": ""
     },
     "Berryman et al., 2018": {
-      "doi": "",
+      "doi": "https://doi.org/10.18296/set.0096",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
         "wiki/concepts/curriculum/Mātauranga Māori.md"
       ],
-      "title": ""
+      "title": "Cultural relationships for responsive pedagogy: A bicultural mana ōrite perspective"
     },
     "Berso, 2020": {
       "datasets": [
@@ -13809,7 +13809,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
         "wiki/concepts/curriculum/Mātauranga Māori.md"
       ],
-      "title": ""
+      "title": "Teaching to the North-East: Relationship-based learning in practice"
     },
     "Bisra et al., 2014": {
       "datasets": [
@@ -14966,6 +14966,14 @@
         "wiki/arguments/journal-articles/Science/Argument_Fortunato_2018_Science.md"
       ],
       "title": ""
+    },
+    "Bolstad et al., 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+      ],
+      "title": "Supporting future-oriented learning and teaching – a New Zealand perspective"
     },
     "Bolton & Heathcote, 1999": {
       "doi": "",
@@ -16478,7 +16486,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Rubbing out the bodies of the artist, the teacher and the student: The visual arts in the New Zealand curriculum"
     },
     "Boyask, 2020": {
       "doi": "",
@@ -16818,12 +16826,12 @@
       "title": ""
     },
     "Bratland & El Ghami, 2022": {
-      "doi": "",
+      "doi": "https://doi.org/10.1002/curj.197",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Recontextualization of knowledge in the new Norwegian curriculum: Epistemic and non-epistemic design in learning objectives for social studies"
     },
     "Braudel, 1972": {
       "doi": "",
@@ -25658,7 +25666,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
         "wiki/facts/new-zealand/The New Zealand Curriculum.md"
       ],
-      "title": ""
+      "title": "Rigorous eclecticism: The Ministry of Education’s bizarre philosophy of the curriculum"
     },
     "Clark, 2006": {
       "doi": "",
@@ -25942,7 +25950,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Learning to learn: A key goal in a 21st century curriculum"
     },
     "Clayson, 2009": {
       "datasets": [
@@ -28406,7 +28414,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "From progressivism to instrumentalism: Innovative learning environments according to New Zealand’s ministry of education"
     },
     "Coughlan et al., 2009": {
       "doi": "10.12968/ijtr.2009.16.6.42440",
@@ -31661,12 +31669,12 @@
       "title": "Effects of aerobic and cognitively-engaging physical activity on academic skills  A cluster randomized controlled trial"
     },
     "De Bruychere et al., 2015": {
-      "doi": "",
+      "doi": "https://doi.org/10.1016/B978-0-12-801537-7.00003-2",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Urban myths about learning and education"
     },
     "De Francesco & Guaschino, 2020": {
       "doi": "",
@@ -35926,7 +35934,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "The elementary forms of religious life"
     },
     "Durlak & DuPre, 2008": {
       "doi": "",
@@ -46444,7 +46452,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Evolution and children’s cognitive and academic development"
     },
     "Geary, 2012": {
       "doi": "",
@@ -46452,7 +46460,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Application of evolutionary psychology to academic learning"
     },
     "Gee, 1993": {
       "datasets": [
@@ -54445,7 +54453,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Seven principles to effectively support Māori students as Māori"
     },
     "Hargrove & Nietfeld, 2015": {
       "doi": "",
@@ -54680,6 +54688,14 @@
         "wiki/concepts/educational-leadership-administration/Teacher Leadership.md"
       ],
       "title": ""
+    },
+    "Harris & Ormond, 2019": {
+      "doi": "https://doi.org/10.1080/00131911.2018.1462764",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+      ],
+      "title": "Historical knowledge in a knowledge economy – what types of knowledge matter?"
     },
     "Harris & Rosenthal, 1985": {
       "datasets": [
@@ -57766,12 +57782,12 @@
       "title": "Working memory capacity and L2 reading: A meta-analysis."
     },
     "Hikuroa, 2017": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03036758.2016.1252407",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Mātauranga Māori—the ūkaipō of knowledge in New Zealand"
     },
     "Hilbert Meyer, 2004": {
       "doi": "",
@@ -60594,12 +60610,12 @@
       "title": ""
     },
     "Hughson & Wood, 2022": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/02680939.2020.1865573",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "The OECD learning compass 2030 and the future of disciplinary learning: A Bernsteinian critique"
     },
     "Hui et al., 2025": {
       "doi": "",
@@ -76494,6 +76510,14 @@
       ],
       "title": ""
     },
+    "Lee et al., 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+      ],
+      "title": "“To market, to market . . . ” the mirage of certainty; an outcomes-based curriculum"
+    },
     "Lee et al., 2014": {
       "datasets": [
         "metax:S1271"
@@ -80580,14 +80604,22 @@
       ],
       "title": ""
     },
-    "Lourie, 2020": {
+    "Lourie, 2018": {
       "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+      ],
+      "title": "21st century practice in teaching and learning in New Zealand education: Strategic intention statements 2010-2016"
+    },
+    "Lourie, 2020": {
+      "doi": "https://doi.org/10.1007/s40841-020-00158-0",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
         "wiki/concepts/curriculum/Outcomes-based Education.md"
       ],
-      "title": ""
+      "title": "Recontextualising twenty-first century learning in New Zealand education policy: The reframing of knowledge, skills and competencies"
     },
     "Louw, 2012": {
       "doi": "",
@@ -83203,7 +83235,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Beyond the ‘beauty full’ classroom: The arts curriculum and teacher education in the postmodern context"
     },
     "Manski, 1993": {
       "doi": "",
@@ -86862,21 +86894,37 @@
       ],
       "title": "Thoughts on Subject Specificity"
     },
-    "McPhail, 2017": {
+    "McPhail & McNeill, 2021": {
       "doi": "",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Music education and the neoliberal turn in Aotearoa New Zealand"
+    },
+    "McPhail, 2017": {
+      "doi": "https://doi.org/10.18296/set.0081",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+      ],
+      "title": "Constructivism: Clearing up the confusion between a theory of learning and “constructing” knowledge"
     },
     "McPhail, 2020b": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/00220272.2020.1748231",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "The search for deep learning: A curriculum coherence model"
+    },
+    "McPhail, 2020c": {
+      "doi": "https://doi.org/10.1007/s40841-020-00172-2",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+      ],
+      "title": "Twenty-first century learning and the case for more knowledge about knowledge"
     },
     "McPhail, 2023": {
       "doi": "",
@@ -89270,7 +89318,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Grek_2009_JEdPolicy.md"
       ],
-      "title": ""
+      "title": "The New Zealand curriculum"
     },
     "Ministry of Education, 2009": {
       "doi": "",
@@ -89319,7 +89367,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Aotearoa New Zealand’s Histories in the New Zealand Curriculum"
     },
     "Ministério do Trabalho, 2017": {
       "doi": "",
@@ -90319,6 +90367,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The impact mentoring relationships in an after -school program has on academic achievement and behavioral growth of elementary -age students"
+    },
+    "Moore, 2007": {
+      "doi": "https://doi.org/10.1080/17508480601120970",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+      ],
+      "title": "Going critical: The problem of problematizing knowledge in education studies"
     },
     "Moore, 2008": {
       "datasets": [
@@ -91725,13 +91781,13 @@
       "title": ""
     },
     "Muller, 2009": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/13639080902957905",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
         "wiki/persons/uk/Johan Muller.md"
       ],
-      "title": ""
+      "title": "Forms of knowledge and curriculum coherence"
     },
     "Muller, 2022": {
       "doi": "",
@@ -97617,12 +97673,12 @@
       "title": ""
     },
     "Ormond, 2017": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/00220272.2016.1149225",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Curriculum decisions - the challenges of teacher autonomy over knowledge selection for history"
     },
     "Ormond, 2019": {
       "doi": "",
@@ -97630,7 +97686,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Knowledge in history education: History teachers as curriculum makers"
     },
     "Ornaghi, 2015": {
       "datasets": [
@@ -101277,7 +101333,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "What does it mean to be critical in arts education today?"
     },
     "Peters, 2010": {
       "datasets": [
@@ -103335,7 +103391,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "The tanner lecture on human values, three worlds"
     },
     "Popper, 2011": {
       "doi": "",
@@ -104093,12 +104149,12 @@
       "title": ""
     },
     "Priestley & Sinnema, 2014": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/09585176.2013.872047",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Downgraded curriculum? An analysis of knowledge in new curricula in Scotland and New Zealand"
     },
     "Prigogine & Stengers, 1985": {
       "doi": "",
@@ -105866,28 +105922,28 @@
       "title": ""
     },
     "Rata et al., 2019": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/09585176.2018.1557535",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "An engaging pedagogy for an academic curriculum"
     },
     "Rata, 2016": {
-      "doi": "",
+      "doi": "https://doi.org/10.1002/berj.3195",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "A pedagogy of conceptual progression and the case for academic knowledge"
     },
     "Rata, 2021": {
-      "doi": "",
+      "doi": "https://doi.org/10.1002/rev3.3254",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "The curriculum design coherence model in the knowledge-rich school project"
     },
     "Ratcliff, 2008": {
       "datasets": [
@@ -106593,7 +106649,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Curriculum philosophy and theory for music education praxis"
     },
     "Register, 2004": {
       "datasets": [
@@ -108968,7 +109024,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "The global governance of teachers’ work"
     },
     "Robertson, 2017": {
       "doi": "",
@@ -119580,7 +119636,7 @@
         "wiki/concepts/curriculum/Mātauranga Māori.md",
         "wiki/concepts/curriculum/Regulative and Instructional Discourse.md"
       ],
-      "title": ""
+      "title": "Identity, knowledge, and curriculum: A sociological study of ethnicity in New Zealand education"
     },
     "Sitzmann & Ely, 2011": {
       "datasets": [
@@ -122014,7 +122070,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "HMCI commentary: Curriculum and the new education inspection framework"
     },
     "Spielvogel, 2021": {
       "datasets": [
@@ -124064,12 +124120,12 @@
       "title": "A meta-analysis of the relationship between learning a foreign language in elementary school and student achievement."
     },
     "Stewart, 2022": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03036758.2020.1779757",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Mātauranga Māori: A philosophy from Aotearoa"
     },
     "Stichweh, 2001": {
       "doi": "",
@@ -125956,7 +126012,7 @@
         "wiki/facts/australia/Strong Beginnings Report.md",
         "wiki/theories/learning-science-cognitive-science/Cognitive Load Theory.md"
       ],
-      "title": ""
+      "title": "Why inquiry-based approaches harm students’ learning"
     },
     "Sweller, 2022": {
       "doi": "",
@@ -133747,12 +133803,12 @@
       "title": "Does problem-based learning work? A meta-analysis of evaluative research"
     },
     "Vernon, 2020": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/09585176.2019.1655460",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Teaching to the epistemic self: Ascending and descending the ladder of knowledge"
     },
     "Vernon-Feagans, 2009": {
       "datasets": [
@@ -137325,6 +137381,14 @@
       ],
       "title": ""
     },
+    "Wheelahan, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+      ],
+      "title": "Why knowledge matters in the curriculum"
+    },
     "Wheelahan, 2012": {
       "doi": "",
       "isbn": "",
@@ -138964,20 +139028,20 @@
       "title": ""
     },
     "Winch, 2013": {
-      "doi": "",
+      "doi": "https://doi.org/10.1111/1467-9752.12006",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Curriculum design and epistemic ascent"
     },
     "Winch, 2017": {
-      "doi": "",
+      "doi": "https://doi.org/10.1002/9781119355700",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
-      "title": ""
+      "title": "Teachers’ know-how: A philosophical investigation"
     },
     "Windle & Nogueira, 2015": {
       "doi": "",
@@ -141991,7 +142055,7 @@
       "title": ""
     },
     "Young & Muller, 2010": {
-      "doi": "",
+      "doi": "https://doi.org/10.1111/j.1465-3435.2009.01413.x",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
@@ -141999,7 +142063,7 @@
         "wiki/persons/uk/Johan Muller.md",
         "wiki/persons/uk/Michael Young.md"
       ],
-      "title": ""
+      "title": "Three educational scenarios for the future: Lessons from the sociology of knowledge"
     },
     "Young & Ravinet, 2022": {
       "doi": "",
@@ -142046,15 +142110,16 @@
       "title": "Enhancing student writing by teaching self-assessment strategies that incorporate the criteria of good writing"
     },
     "Young, 2008": {
-      "doi": "",
+      "doi": "https://doi.org/10.4324/9780203073667",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
         "wiki/concepts/educational-philosophy/Banking Model of Education.md",
         "wiki/persons/uk/Johan Muller.md",
         "wiki/persons/uk/Michael Young.md",
         "wiki/theories/educational-philosophy/Social Realism.md"
       ],
-      "title": ""
+      "title": "Bringing knowledge back in: From social constructivism to social realism in the sociology of education"
     },
     "Young, 2010": {
       "doi": "",
@@ -142064,7 +142129,7 @@
         "wiki/persons/uk/Michael Young.md",
         "wiki/theories/educational-philosophy/Social Realism.md"
       ],
-      "title": ""
+      "title": "Why educators must differentiate knowledge from experience"
     },
     "Young, 2014": {
       "datasets": [
