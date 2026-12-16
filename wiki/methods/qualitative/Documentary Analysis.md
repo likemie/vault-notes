@@ -10,7 +10,7 @@ summary: "一种通过系统评估文献的真实性、可靠性、意义和语�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 112
+method_related_count: 113
 method_related_level: 11
 method_related_stars: "💎💎💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -130,6 +130,7 @@ related_facts:
   - "[[World Bank]]"
   - "[[ASEAN]]"
   - "[[U.S. Department of Education International Strategy]]"
+  - "[[National Center for Education Statistics]]"
 related_theories:
   - "[[Institutional Work]]"
   - "[[Institutional Logics]]"
@@ -143,7 +144,7 @@ related_persons:
 confidence: medium
 status: draft
 created: 2026-06-24
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 ---
@@ -262,4 +263,4 @@ updated: 2026-12-14
 > - [[Argument_Natario_2025_IndHE|Natário and Oliveira (2025)]] — 依托政府、创新署及高校官方平台与[[Social Economy|社会经济]]组织[[Primary and Secondary Documents|一手文献]]，结合学术数据库定向检索，系统分析葡萄牙理工学院四个区域创新与共创案例。
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 提出通过对比职业协会大纲、会议摘要与岗位招聘启事识别制度逻辑变迁，并追踪[[Professional Support Staff|专业支持人员]]撰写的战略政策连续修订草案以捕捉日常[[Institutional Work|制度工作]]（pp. 1056–1057）。
 > - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 分析 [[International Baccalaureate|IBO]] 在线政策文件、全球研究部学生表现简报、西班牙国家官方公报法令与年度报告统计，并与五国访谈三角互证 DP 大学入学认证进程。
-> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 结合美国联邦教育法案、教育部资助指南与[[U.S. Department of Education International Strategy|国际教育战略]]文本，以及威斯康辛大学、NCES 与 SRI Education 的二手统计报告，分析 IB 在美国公立学校快速扩张的政策成因与多维影响。
+> - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 结合美国联邦教育法案、教育部资助指南与[[U.S. Department of Education International Strategy|国际教育战略]]文本，以及威斯康辛大学、[[National Center for Education Statistics|NCES]] 与 SRI Education 的二手统计报告，分析 IB 在美国公立学校快速扩张的政策成因与多维影响。

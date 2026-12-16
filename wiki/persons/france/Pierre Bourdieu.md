@@ -10,9 +10,9 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 74
-person_related_level: 7
-person_related_stars: "💎💎⭐"
+person_related_count: 86
+person_related_level: 8
+person_related_stars: "💎💎⭐⭐"
 person_related_color: "#fef3c7"
 born: "1930"
 died: "2002"
@@ -58,6 +58,13 @@ related_concepts:
   - "[[Opportunity Structure]]"
   - "[[Hopelessness in Schooling]]"
   - "[[School Leadership]]"
+  - "[[Global Middle Class]]"
+  - "[[English as a Medium of Instruction]]"
+  - "[[International Schools]]"
+  - "[[Cosmopolitan Cultural Capital]]"
+  - "[[IB Diploma Programme]]"
+  - "[[International Baccalaureate]]"
+  - "[[Transnational Accreditation]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Self Explanation]]"
   - "[[Determinism]]"
@@ -74,6 +81,7 @@ related_methods:
   - "[[Ethnography]]"
   - "[[In-depth Interview]]"
   - "[[Descriptive Analysis]]"
+  - "[[Multiple Correspondence Analysis]]"
   - "[[Analytic Framework]]"
 related_persons:
   - "[[Karl Marx]]"
@@ -97,6 +105,10 @@ related_arguments:
   - "[[Argument_Schulze-Cleven_2017_HE]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Lim_2013_APJE]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Windle_2019_Discourse]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 related_facts:
   - "[[CNRS]]"
   - "[[OECD]]"
@@ -105,7 +117,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-05-02
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -203,7 +215,7 @@ updated: 2026-12-15
 
 > [!influence-path] 影响路径
 > - **理论路径** 彻底改写了战[[Post-structuralism|后结构主义]]与功利主义的对抗格局，其习性、资本与[[Champ|场域]]框架成为教育社会学、文化社会学与批判政策分析的基础[[Paradigm|范式]]语言；后继学者（Lingard & Rawolle, 2011）将其延伸至超国家层面的[[Global Educational Policy Field|全球教育政策场域]]研究。
-> - **方法路径** 主张超越量化实证与质性[[Phenomenology|现象学]]的二元对立，将多维对应分析（MCA）与深度[[Ethnography|民族志]]结合，为社会空间的关系性建模提供了实证模版；倡导以[[Epistemological Break|认识论断裂]]和[[Epistemological Vigilance|认识论警觉]]开展反思性研究。
+> - **方法路径** 主张超越量化实证与质性[[Phenomenology|现象学]]的二元对立，将多维对应分析（[[Multiple Correspondence Analysis|MCA]]）与深度[[Ethnography|民族志]]结合，为社会空间的关系性建模提供了实证模版；倡导以[[Epistemological Break|认识论断裂]]和[[Epistemological Vigilance|认识论警觉]]开展反思性研究。
 > - **政策路径** 其教育再生产学说强力拆穿了贤能主义（Meritocracy）的客观神话，推动了西方对弱势阶层教育补偿、平权法案以及多元评价的政策讨论；晚期对新自由主义全球化的政治介入启发了对超国家组织物化全球化、强推[[Liberalization|经济自由化]]的政策[[Discourse|话语]]解构；并在跨国治理分析中揭示 [[OECD]] 如何凭借统计测量资本与[[Symbolic Capital|象征资本]]确立[[Transnational Education|跨国教育]]仲裁权威；[[Argument_Munch_2014_TCR|理查德·明希（Richard Münch, 2014）]]进一步动用布迪厄符号权力理论，解构跨国认知精英如何将 [[PISA]] 心理测量数据包装为不可挑战的客观证据，以此垄断教育合法性定义并压制本土人文教养传统的自决权。
 > - **跨国／跨领域传播** 在进入中国高等教育与基础教育研究中，其资本转换模型被相继改造，用以解析转型期大学生的求职分化（目标掌控与[[Intuition-Dependent Mode|直觉依赖模式]]）以及农村随迁家庭的[[School Choice|择校]]博弈；在澳大利亚与英美，其场域分析被广泛应用于解构校长培训体制的管理主义 Doxa 与高等教育学术界的新封建主义依附关系。
 
@@ -217,9 +229,9 @@ updated: 2026-12-15
 > - [[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al. (2017)]] — 运用其符号商品与学术阶级分数分析当代高等教育，指出绩效问责的无休止竞争正在学术界内部催生出新封建主义依附秩序。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 借鉴布迪厄的场域与资本理论（Lingard & Rawolle, 2011），将全球教育治理空间界定为跨国博弈场域，剖析 OECD 如何凭借统计测量资本与象征资本确立跨国仲裁权威并规制主权国家政策议程（p. 421）。
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 结合布迪厄文化资本与资本转化理论剖析新加坡小学改革，揭示优势阶层如何将经济财富迅速转化为非学术资质并重新垄断名校录取。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 运用布迪厄多维资本积累与区隔框架，解释全球中产阶级与新富阶层消费英语授课国际学校的深层动因（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 78, 88–94]]）。
-> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 运用布迪厄文化纯洁性与文化善意理论重塑[[Cosmopolitan Cultural Capital|世界主义文化资本]]，解释澳大利亚 IBDP 与巴西商业双语学校对本地阶层及种族等级的维系。
-> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 运用布迪厄符号商品与[[Champ|场域]]理论剖析国际文凭跨国认证如何制造既定者与局外人学校分化（pp. 599–600）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 运用布迪厄多维资本积累与区隔框架，解释[[Global Middle Class|全球中产阶级]]与新富阶层消费[[English as a Medium of Instruction|英语授课]][[International Schools|国际学校]]的深层动因（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 78, 88–94]]）。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 运用布迪厄文化纯洁性与文化善意理论重塑[[Cosmopolitan Cultural Capital|世界主义文化资本]]，解释澳大利亚 [[IB Diploma Programme|IBDP]] 与巴西商业双语学校对本地阶层及种族等级的维系。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 运用布迪厄符号商品与[[Champ|场域]]理论剖析[[International Baccalaureate|国际文凭]][[Transnational Accreditation|跨国认证]]如何制造既定者与局外人学校分化（pp. 599–600）。
 
 ---
 

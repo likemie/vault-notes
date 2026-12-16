@@ -7,7 +7,7 @@ aliases:
 summary: "在国际关系与比较教育视域下，主权国家通过学术声誉、价值传播与外交工具三大机制，将高等教育国际化资源转化为塑造他者认同与政策偏好的非强制性权力形态"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 43
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Education Going Global]]"
   - "[[Operationalization]]"
   - "[[Transnational Education]]"
+  - "[[Intercultural Understanding]]"
   - "[[Champ]]"
   - "[[Document]]"
 related_persons:
@@ -69,7 +70,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-10-25
-updated: 2026-12-08
+updated: 2026-12-16
 ---
 
 ---
@@ -192,7 +193,7 @@ updated: 2026-12-08
 > [!debates] 学术争议与批判反思
 >
 > > [!axis] 自发吸引认同 vs 国家地缘工具化
-> > 自由主义学者认为大学跨国办学与国际学生流动能够自发增进跨文化理解并带来真诚的价值吸引；批判学者则指出，一旦教育被单向绑定于民族国家的对外战略目标，容易沦为地缘竞争的制度化工具，侵蚀学术自主性与跨国互信纽带。
+> > 自由主义学者认为大学跨国办学与国际学生流动能够自发增进[[Intercultural Understanding|跨文化理解]]并带来真诚的价值吸引；批判学者则指出，一旦教育被单向绑定于民族国家的对外战略目标，容易沦为地缘竞争的制度化工具，侵蚀学术自主性与跨国互信纽带。
 > >
 > > - **自由主义与知识外交视角（Knight, 2021）** 倡导超越国家中心主义的软实力争夺，建立以平等互惠、双向协同和共同应对全球性危机为目标的知识共同体。
 > > - **[[Geopolitics|地缘政治]]现实主义视角** 强调涉外教育资源、全额奖学金与海外办学天然服务于施展国的地缘战略布局与未来精英绑定，难以脱离相对收益考量。

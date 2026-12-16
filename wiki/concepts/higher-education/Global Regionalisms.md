@@ -9,10 +9,10 @@ aliases:
 summary: "指高等教育被整合进跨国区域政治经济项目并成为划定地理合作边界、塑造地缘竞争优势与建构区域身份核心支柱的政治建构现象；在分析视阈上经历了从单纯考察超国家组织对教育的单向影响，向审视教育在想象与建构世界区域本身中的主动性转向，并分化出欧洲全域趋同的旗舰模式与东南亚主权防卫的多轨竞逐模式。"
 type: concept
 domain: "higher-education"
-related_count: 52
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 62
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/global-regionalisms
   - level/higher-education
@@ -22,16 +22,19 @@ tags:
 related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Alienation]]"
+  - "[[Educational Space]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Student Mobility]]"
   - "[[Unit of Analysis]]"
   - "[[Paradigm]]"
   - "[[Transnational Education]]"
   - "[[Education Export]]"
+  - "[[Global Perspectives]]"
   - "[[International Branch Campus]]"
   - "[[Geopolitics]]"
   - "[[ASEAN Way]]"
   - "[[Epistemology]]"
+  - "[[Avatar]]"
   - "[[Discourse]]"
   - "[[Interaction Effect]]"
   - "[[Variable]]"
@@ -41,14 +44,20 @@ related_concepts:
   - "[[Mimesis]]"
   - "[[Regulatory Regionalism]]"
   - "[[Competitiveness]]"
+  - "[[Constructivist Paradigm]]"
+  - "[[Mutual Learning]]"
+  - "[[Regionness]]"
   - "[[Politics of Knowledge]]"
   - "[[Research Tool]]"
   - "[[Geopolitics of Knowledge]]"
+  - "[[Dialogue in Education]]"
   - "[[Europe of Knowledge]]"
+  - "[[Sejahtera]]"
+  - "[[Papuan Social Ecology]]"
+  - "[[Kapwa]]"
   - "[[Public Value]]"
   - "[[Networked Regionalism]]"
-  - "[[Mutual Learning]]"
-  - "[[Constructivist Paradigm]]"
+  - "[[Network Governance]]"
 related_theories:
   - "[[Pluri-Scalar Governance]]"
   - "[[Discursive Institutionalism]]"
@@ -57,6 +66,7 @@ related_methods:
   - "[[Peer Debriefing]]"
   - "[[Comparative Case Study]]"
   - "[[In-depth Interview]]"
+  - "[[Process Tracing]]"
 related_instruments: []
 related_persons:
   - "[[Susan L. Robertson]]"
@@ -81,7 +91,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-07
-updated: 2026-12-07
+updated: 2026-12-16
 ---
 
 ---
@@ -91,7 +101,7 @@ updated: 2026-12-07
 
 > [!concept-lens] 概念透镜
 > - **含义** 指涉由国家权威与跨国多边机构主导推进的区域高等教育治理建构，强调通过学分互认、资格框架与质量保障等工具界定区域内部协调边界。
-> - **用途** 帮助研究者超越微观大学层面的跨境人员流动与宏观抽象的地缘经济分析，确立以政策部门为核心的中观分析视阈，解释不同区域如何通过差[[Alienation|异化]]制度安排建构多边高等教育空间。
+> - **用途** 帮助研究者超越微观大学层面的跨境人员流动与宏观抽象的地缘经济分析，确立以政策部门为核心的中观分析视阈，解释不同区域如何通过差[[Alienation|异化]]制度安排建构多边高等[[Educational Space|教育空间]]。
 > - **边界** 区别于个体院校自发开展的去中心化国际合作，高等教育区域主义始终包含具有管辖权的国家或多边权威的政治意志与制度协调框架；同时区别于单纯的欧洲博洛尼亚模式输出，非欧洲区域具备内生的制度生成动力与防御性治理诉求。
 
 > [!citation-card] 周孟萱与拉维内论高等教育区域主义的权威建构属性
@@ -115,7 +125,7 @@ updated: 2026-12-07
 > | 维度 | 高等教育区域主义 (Higher Education Regionalism) | [[Internationalization of Higher Education\|高等教育国际化 (Internationalization)]] | [[Transnational Education\|跨国高等教育]]市场化 (Transnational Education) |
 > |---|---|---|---|
 > | **主导驱动主体** | 国家权威、超国家实体（如[[European Commission\|欧盟委员会]]）与区域间政府间组织 | 高等院校、学术共同体与科研院所 | 营利性跨国教育集团、私立高校与[[Education Export\|教育出口]]经纪人 |
-> | **核心制度目标** | 构建跨国资格框架、互认机制，划定区域政策协调边界与身份认同 | 提升学术声誉、拓展科研合作网络与培养全球视野人才 | 拓展海外生源市场、实现办学收益资本化与品牌输出 |
+> | **核心制度目标** | 构建跨国资格框架、互认机制，划定区域政策协调边界与身份认同 | 提升学术声誉、拓展科研合作网络与培养[[Global Perspectives\|全球视野]]人才 | 拓展海外生源市场、实现办学收益资本化与品牌输出 |
 > | **治理协调机制** | 区域规制工具（学分转换体系、质量保障基准、政府间部长级公报） | 院校间双边协议、联盟网络与学者学术交往习惯 | 商业特许经营、[[International Branch Campus\|海外分校]]设立与跨国学位认证市场合同 |
 > | **空间与地理属性** | 明确界定特定地理区域的制度边界（如欧洲、东南亚、拉美） | 开放、非边界化的全球学术网络连接 | 遵循资本流向与市场需求的商业网点分布 |
 
@@ -149,7 +159,7 @@ updated: 2026-12-07
 > **区域建构的[[Epistemology|认识论]]转向** 探讨高等教育研究如何突破早期将区域视为既定地理容器的技术局限，确立教育政策在想象、界定与重塑世界区域空间秩序中的能动作用。
 
 > [!claim] Robertson et al. / Parreira do Amaral
-> **教育从被动反映空间到主动想象与生产世界区域** [[Susan L. Robertson|苏珊·罗伯逊]]（Susan L. Robertson）团队与[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|帕雷拉·杜阿马拉尔（Marcelo Parreira do Amaral, 2022）]]指出，早期研究多将区域主义视为给定的外在环境，仅考察超国家经济组织对教育政策的单向冲击。全球区域比较证实，教育是国家政府与跨国精英主动想象、划界并生产“世界区域（World Regions）”本身的关键制度载体。通过确立区域[[Student Mobility|学生流动]]项目、共同科研空间与区域质量基准，政策行动者在地理空间中塑造出共享的文化身份与[[Geopolitics|地缘政治]]合法性，使高等教育成为区域政治项目得以具象化存在的核心力量。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, pp. 41–42)]]
+> **教育从被动反映空间到主动想象与生产世界区域** [[Susan L. Robertson|苏珊·罗伯逊]]（Susan L. Robertson）团队与[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|帕雷拉·杜阿马拉尔（Marcelo Parreira do Amaral, 2022）]]指出，早期研究多将区域主义视为给定的外在环境，仅考察超国家经济组织对教育政策的单向冲击。全球区域比较证实，教育是国家政府与跨国精英主动想象、划界并生产“世界区域（World Regions）”本身的关键制度载体。通过确立区域[[Student Mobility|学生流动]]项目、共同科研空间与区域质量基准，政策行动者在地理空间中塑造出共享的文[[Avatar|化身]]份与[[Geopolitics|地缘政治]]合法性，使高等教育成为区域政治项目得以具象化存在的核心力量。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, pp. 41–42)]]
 
 ---
 
@@ -178,10 +188,10 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题五｜自愿协调、双向社会化与跨区域互鉴三维机制驱动自在区域向自为区域演进
-> **社会建构主义因果机制与区域再定位** 探讨后发国家如何依托柔性网络化多维互动机制突破物质依附，在观念协商中完成自为区域的身份认同生产。
+> **[[Constructivist Paradigm|社会建构主义]]因果机制与区域再定位** 探讨后发国家如何依托柔性网络化多维互动机制突破物质依附，在观念协商中完成自为区域的身份认同生产。
 
 > [!claim] Dang, Q. A.
-> **三维建构机制与自为区域认同生产** 邓桂英（Que Anh Dang）突破传统现实主义物质权力范式局限，将新区域主义方法（NRA）与建构主义因果机制拓展至高等教育政策领域。实证追踪表明，东南亚高等教育区域主义是由三大互补机制共同生产的动态社会建构过程：内部依托东盟方式展开非约束性的自愿协调，与东亚邻国依托弱连接多边网络推进渐进的双向社会化，与欧洲依托跨区域对话平台展开平权的互学互鉴。这一三维机制使东南亚中小国家得以摆脱大国地缘博弈的依附格局，推动区域由单纯因地理毗连形成的自在区域（region-in-itself）演进为具备集体行动自觉与认同生产力的自为区域（region-for-itself）。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 418–425)]]
+> **三维建构机制与自为区域认同生产** 邓桂英（Que Anh Dang）突破传统现实主义物质权力范式局限，将新区域主义方法（NRA）与建构主义因果机制拓展至高等教育政策领域。实证追踪表明，东南亚高等教育区域主义是由三大互补机制共同生产的动态社会建构过程：内部依托东盟方式展开非约束性的自愿协调，与东亚邻国依托弱连接多边网络推进渐进的双向社会化，与欧洲依托跨区域对话平台展开平权的[[Mutual Learning|互学互鉴]]。这一三维机制使东南亚中小国家得以摆脱大国地缘博弈的依附格局，推动区域由单纯因地理毗连形成的自在区域（region-in-itself）演进为具备集体行动自觉与认同生产力的自为区域（[[Regionness|region-for-itself]]）。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 418–425)]]
 
 ---
 
@@ -192,7 +202,7 @@ updated: 2026-12-07
 > | **制度模式类型分化** | 宏观治理规范与知识经济话语[[Interaction Effect\|交互作用]]，分化出欧洲旗舰趋同与东南亚双轨竞逐两类治理模式 | 跨区域[[Comparative Case Study\|比较案例研究]]、话语制度主义、欧洲与东盟教育一体化 | [[Argument_Chou_2017_PolSoc\|Chou and Ravinet (2017)]] |
 > | **扩散假说的经验证伪** | 实证推翻博洛尼亚全球单向扩散假说，确立基于政策部门与实地田野的内生治理分析进路 | 比较区域主义理论批判、政策转移与本土抵抗机制分析 | [[Argument_Chou_2017_PolSoc\|Chou and Ravinet (2017)]] |
 > | **规制工具与[[Research Tool\|科研工具]]化** | 规制区域主义与使命导向科研将高等教育工具化为地缘竞争附庸，导致学科层级化割裂 | 超国家科技资助评估、[[Geopolitics of Knowledge\|知识地缘政治]]、学术自主权批判 | [[Argument_Parreira do Amaral_2022_geopolitics-knowledge\|Parreira do Amaral (2022)]] |
-> | **自为区域建构机制** | 三维建构机制（自愿协调、社会化、互学互鉴）推动松散区域走向具备集体自觉的自为区域 | 发展中国家区域治理、跨区域教育对话、建构主义区域主义 | [[Argument_Dang_2017_ORE\|Dang (2017)]] |
+> | **自为区域建构机制** | 三维建构机制（自愿协调、社会化、互学互鉴）推动松散区域走向具备集体自觉的自为区域 | 发展中国家区域治理、跨区域[[Dialogue in Education\|教育对话]]、建构主义区域主义 | [[Argument_Dang_2017_ORE\|Dang (2017)]] |
 
 ---
 
@@ -204,7 +214,7 @@ updated: 2026-12-07
 > - **2017 年 — 部门跨区域比较确立与博洛尼亚扩散论证伪** 周孟萱与拉维内（[[Argument_Chou_2017_PolSoc|Chou & Ravinet, 2017]]）提出以高等教育政策部门为分析单位的比较区域主义路径，实证证伪了欧洲单向扩散假说，提炼出欧洲“旗舰模式”与东南亚“多轨竞逐模式”的制度类型学。
 > - **2017 年 — 建构主义因果机制与自为区域重塑** 邓桂英（[[Argument_Dang_2017_ORE|Dang, 2017]]）从社会建构主义视角追踪东盟高等教育演进，提炼出内部趋同协调、东亚社会化与亚欧双向互鉴三维机制，阐明东南亚由自在区域走向自为区域的能动重塑路径。
 > - **2020 年代至今 — 知识地缘政治回潮与使命导向科研规训** 伴随全球地缘大国博弈加剧，区域治理转向以“地平线欧洲”为代表的使命导向资助体系；高等教育与学术研究被深度卷入抗衡性地缘知识网络，规制区域主义对学术自主性构成了持续挑战。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, pp. 42–43)]]
-> - **2026 年 — 东南亚高教区域主义的认识论去殖民重塑** [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] 批判传统东盟高教区域主义消极不干涉导致的碎片化与对欧美、东亚双重新殖民依附，提出融合 Sejahtera、巴布亚社会生态学与 Kapwa 等本土哲学，以资源再分配与内生人才循环重构去殖民高教区域主义认同（pp. 4–15）。
+> - **2026 年 — 东南亚高教区域主义的认识论去殖民重塑** [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] 批判传统东盟高教区域主义消极不干涉导致的碎片化与对欧美、东亚双重新殖民依附，提出融合 [[Sejahtera]]、[[Papuan Social Ecology|巴布亚社会生态学]]与 [[Kapwa]] 等本土哲学，以资源再分配与内生人才循环重构去殖民高教区域主义认同（pp. 4–15）。
 
 ---
 
@@ -241,7 +251,7 @@ updated: 2026-12-07
 > | [[State Educational Sovereignty]] | 概念 | 区域治理中各主权国家坚决维护且防范超国家权力侵蚀的宪制底线。 |
 > | [[Mutual Learning]] | 概念 | 跨区域教育治理中打破规范单向输出、确立平权对话的核心机制。 |
 > | [[Constructivist Paradigm]] | 概念 | 阐释区域身份认同生产与观念规范重构的理论范式。 |
-> | [[Comparative Regionalism]] | 理论 | 比较欧洲制度化一体化与东南亚网络治理模式差异的宏观理论框架。 |
+> | [[Comparative Regionalism]] | 理论 | 比较欧洲制度化一体化与东南亚[[Network Governance\|网络治理]]模式差异的宏观理论框架。 |
 > | [[Pluri-Scalar Governance]] | 理论 | 透视高等教育区域主义跨越超国家、国家与微观院校多层次互动的理论工具。 |
 > | [[Discursive Institutionalism]] | 理论 | 解析知识经济话语如何转化为区域一体化合法性支点的制度主义理论。 |
 > | [[Susan L. Robertson]] | 人物 | 确立教育政策在想象、界定并合法化世界区域中主动作用的代表学者。 |
@@ -253,6 +263,6 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] — 基于话语制度主义框架与两地 53 场深度访谈，跨区域比较欧洲与东南亚高等教育合作演进，确立欧洲旗舰模式与东南亚竞逐模式，实证证伪博洛尼亚单向扩散论，并倡导以政策部门为分析单位的比较区域主义进路。
-> - [[Argument_Dang_2017_ORE|Dang (2017)]] — 运用建构主义过程追踪法分析东盟高等教育区域主义，提炼出趋同协调、社会化与互学互鉴三项机制，揭示弱连接网络如何支撑东南亚由自在区域走向自为区域。
+> - [[Argument_Dang_2017_ORE|Dang (2017)]] — 运用建构主义[[Process Tracing|过程追踪法]]分析东盟高等教育区域主义，提炼出趋同协调、社会化与互学互鉴三项机制，揭示弱连接网络如何支撑东南亚由自在区域走向自为区域。
 > - [[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral (2022)]] — 结合罗伯逊团队理论，系统阐述高等教育全球区域主义的认识论转向、知识地缘政治格局，并解构“地平线欧洲”使命导向科研资助下的学科层级化与工具化异化。
 > - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 从认识论去殖民化视角反思东南亚高等教育区域主义的传统东盟方式，提出依托三大本土哲学重构去殖民高教区域主义认同，推进跨国资源再分配与本土人才内生循环（pp. 4–15）。

@@ -9,9 +9,9 @@ subtype: program
 region: "kazakhstan"
 fact_region: "kazakhstan"
 fact_kind: "program"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "2008–至今"
 initiator_organization: "Government of Kazakhstan"
@@ -33,13 +33,14 @@ related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Cambridge-Standards Laboratory Schools in Mongolia]]"
   - "[[International Standards School Scheme in Indonesia]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: medium
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -56,7 +57,7 @@ updated: 2026-12-15
 
 > [!policy-design] 方案设计
 > - **与全球私立机构直接对接** 在哈萨克斯坦的[[Public-Private Partnership|公私伙伴关系]]设计中，学校直接采用 IBO 提供的教育项目并接受其[[Transnational Accreditation|跨国认证]]，从而在国家体系内引入国际认可的课程与评价标准。
-> - **英语讲授 [[STEM Education|STEM]] 学科** 与蒙古剑桥标准实验学校类似，该网络将英语作为科学、技术、工程与数学（Science, Technology, Engineering and Math, STEM）学科的教学语言，作为吸引生源与对接国际标准的核心特征（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]）。
+> - **英语讲授 [[STEM Education|STEM]] 学科** 与[[Cambridge-Standards Laboratory Schools in Mongolia|蒙古剑桥标准实验学校]]类似，该网络将英语作为科学、技术、工程与数学（Science, Technology, Engineering and Math, STEM）学科的教学语言，作为吸引生源与对接国际标准的核心特征（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]）。
 > - **改革枢纽与级联扩散机制** 政府预期这些重点投入的学校能够成为转译“最佳实践”的渠道，借助教师培训与校际交流带动全国普通公立学校改善（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 601–602]]）。
 
 ---

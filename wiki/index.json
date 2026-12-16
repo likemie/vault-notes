@@ -4033,6 +4033,14 @@
     "path": "wiki/concepts/curriculum/Curricular Governance.md"
   },
   {
+    "title": "Curricular Markets",
+    "type": "concept",
+    "path": "wiki/concepts/curriculum/Curricular Markets.md",
+    "aliases": [
+      "课程市场"
+    ]
+  },
+  {
     "title": "Curriculum Alignment",
     "type": "concept",
     "path": "wiki/concepts/curriculum/Curriculum Alignment.md",
@@ -32976,6 +32984,15 @@
     ]
   },
   {
+    "title": "Multiple Correspondence Analysis",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Multiple Correspondence Analysis.md",
+    "aliases": [
+      "多重对应分析",
+      "MCA"
+    ]
+  },
+  {
     "title": "Multiple Regression",
     "type": "method",
     "path": "wiki/methods/quantitative/Multiple Regression.md",
@@ -51433,6 +51450,16 @@
     "subtype": "policy"
   },
   {
+    "title": "Cambridge-Standards Laboratory Schools in Mongolia",
+    "type": "fact",
+    "path": "wiki/facts/mongolia/Cambridge-Standards Laboratory Schools in Mongolia.md",
+    "aliases": [
+      "蒙古剑桥标准实验学校",
+      "Cambridge-Standards Laboratory Schools"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Cram Schools",
     "type": "fact",
     "path": "wiki/facts/multi/Cram Schools.md",
@@ -53752,6 +53779,22 @@
       "英国内阁办公室",
       "英国内阁府",
       "UK Cabinet Office"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Cambridge Assessment International Education",
+    "type": "fact",
+    "path": "wiki/facts/uk/Cambridge Assessment International Education.md",
+    "aliases": [
+      "剑桥大学国际考评部",
+      "剑桥国际考评部",
+      "剑桥大学国际考试委员会",
+      "剑桥大学考评院",
+      "Cambridge Assessment",
+      "Cambridge International Examinations",
+      "CAIE",
+      "CIAE"
     ],
     "subtype": "organization"
   },

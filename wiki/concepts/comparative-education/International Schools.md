@@ -6,9 +6,9 @@ aliases:
 summary: "跨越单一国家教育体系、服务跨国流动家庭或本地国际课程需求的学校类型。从早期侨民通道发展出跨国资格协调、市场化连锁与国家调控规制形态。"
 type: concept
 domain: "comparative-education"
-related_count: 78
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 82
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - region/global
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Language-of-State]]"
   - "[[Third Culture Kids]]"
   - "[[Cultural Dissonance]]"
+  - "[[Candidate Capital]]"
 related_theories:
   - "[[Developmental State]]"
   - "[[Human Capital Theory]]"
@@ -73,6 +74,7 @@ related_facts:
   - "[[National Education]]"
   - "[[Education City Doha]]"
   - "[[International School of Geneva]]"
+  - "[[Cambridge Assessment International Education]]"
   - "[[International Schools Examination Syndicate]]"
   - "[[Science Technology and Social Change Curriculum Pilot]]"
   - "[[Singapore Ministry of Education]]"
@@ -100,10 +102,12 @@ related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Poonoosamy_2018_JRIE]]"
+  - "[[Argument_Windle_2019_Discourse]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -132,7 +136,7 @@ updated: 2026-12-15
 > | :--- | :--- | :--- | :--- | :--- |
 > | **典型代表** | 法国海外中学、早期驻外使馆学校 | [[International School of Geneva\|日内瓦国际学校]]、[[United World Colleges\|UWC]] | [[GEMS Education\|GEMS]]、[[Nord Anglia Education\|诺德安达]] | 新加坡英华国际、华中国际 |
 > | **创办主旨** | 服务特定国家侨民衔接回国通道 | 促进跨国理解，破除多国课程重复 | 资本跨国扩张与全球精英阶层生产 | 吸纳海外归国人才，丰富本土高中选择 |
-> | **课程体系** | 办学母国单一国家课程与考试 | 国际文凭（IB）或多国协调课程 | 剑桥国际（CIE）、AP、IB 组合 | IB 或剑桥 A-Level 结合国家双语大纲 |
+> | **课程体系** | 办学母国单一国家课程与考试 | 国际文凭（IB）或多国协调课程 | 剑桥国际（[[Cambridge Assessment International Education\|CIE]]）、AP、IB 组合 | IB 或剑桥 A-Level 结合国家双语大纲 |
 > | **国家规制关系** | 办学母国政府直接资助与监管 | 相对自主的非营利基金会运作 | 遵循市场准入与商业跨国法务 | 强国家调控（强制 50% 公民配额与[[National Education\|国民教育]]） |
 
 > [!logic-map]- 国际学校历史演进与治理分化

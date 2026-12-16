@@ -6,10 +6,10 @@ aliases:
 summary: "认识论与课程论中指称人类获取、建构、表达和审查知识的多维途径与经验资源；既是国际文凭知识论课程中连接个人与共享知识的元认知分析框架，也是科学教育视阈下体现学科特异性与文化多样性的认识论实践形态，并被拓展为比较教育中考察不同社会位置行动者知识主张的多尺度分析视角。"
 type: concept
 domain: "curriculum"
-related_count: 44
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 51
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/epistemology
   - theme/critical-thinking
@@ -25,10 +25,11 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[STEM Education]]"
   - "[[Epistemic Practices]]"
+  - "[[Knowledge Production]]"
   - "[[Champ]]"
+  - "[[Scientific Method]]"
   - "[[Knowledge Framework]]"
   - "[[Scaffolding]]"
-  - "[[Scientific Method]]"
   - "[[Retrodiction]]"
   - "[[Construct]]"
   - "[[Unit of Analysis]]"
@@ -44,24 +45,30 @@ related_concepts:
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Heterogeneity]]"
   - "[[Evidence Standards]]"
+  - "[[International Education]]"
+  - "[[Rich and Thick Description]]"
   - "[[Operationalization]]"
   - "[[Scoring Rubrics]]"
   - "[[Critical Thinking]]"
   - "[[Reliability]]"
   - "[[Problem Solving]]"
+  - "[[Alienation]]"
   - "[[Critical Thinking Assessment]]"
   - "[[Knowledge Questions]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
 related_methods:
   - "[[Domain Analysis]]"
+  - "[[Vertical Case Study]]"
+  - "[[Case Study]]"
   - "[[Comparative Case Study]]"
 related_instruments: []
 related_persons:
   - "[[Verna Masemann]]"
   - "[[Frances Vavrus]]"
   - "[[Lesley Bartlett]]"
-related_facts: []
+related_facts:
+  - "[[Comparative and International Education Society]]"
 related_arguments:
   - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Hughes_2014_JRIE]]"
@@ -71,7 +78,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-07-26
-updated: 2026-11-20
+updated: 2026-12-16
 ---
 
 ---
@@ -82,12 +89,12 @@ updated: 2026-11-20
 > [!concept-lens] 概念透镜
 > - **含义** 刻画知者借助哪些认知资源、符号中介、社会规程与权力网络形成并审查知识主张。
 > - **用途** 在跨学科课程中帮助学习者辨析不同学科知识主张的形成机制，反思感知偏差与修辞假设；在比较教育中打破单一国家层面的制度对比，追问何种知识可以通过比较被认知。
-> - **边界** 认知方式在实际求知活动中高度交织，提供的是考察知识生成全过程的认识论透镜，区别于彼此封闭割裂的心智模块或机械的操作步骤清单。
+> - **边界** 认知方式在实际求知活动中高度交织，提供的是考察[[Knowledge Production|知识生成]]全过程的认识论透镜，区别于彼此封闭割裂的心智模块或机械的操作步骤清单。
 
 > [!citation-card] 凯利与利科纳（2018）论学科认知方式与公共证据审查
 > 凯利与利科纳指出，认识论实践依学科领域与历史时代而变化，不存在一套固定不变的封闭实践清单。人类理解经验的途径展现出多元的学科与文化认知方式。科学教育的核心目的在于识别人们求知的多样化方式，使经验证据处于面向公共审查与评估的开放状态。[[Argument_Kelly_Licona_2018_EpistemicPractices|(Kelly & Licona, 2018, p. 154)]]
 >
-> *Since epistemic practices are [[Champ|field]]- and time-dependent... there is not a limited set of 'science practices.' This contrasts with how 'the scientific method' is often interpreted in education as a set of linear steps. Rather, there are disciplinary (and other!) ways of knowing that vary across the multiple ways that humans make sense of their experience. The point is not to define a given set of eight practices (NGSS Lead States 2013), or the five steps of the scientific method. Rather, the idea is to identify the ways people come to know and recognize the value of making sense in systematic ways that render evidence open for public scrutiny and evaluation.*
+> *Since epistemic practices are [[Champ|field]]- and time-dependent... there is not a limited set of 'science practices.' This contrasts with how 'the [[Scientific Method|scientific method]]' is often interpreted in education as a set of linear steps. Rather, there are disciplinary (and other!) ways of knowing that vary across the multiple ways that humans make sense of their experience. The point is not to define a given set of eight practices (NGSS Lead States 2013), or the five steps of the scientific method. Rather, the idea is to identify the ways people come to know and recognize the value of making sense in systematic ways that render evidence open for public scrutiny and evaluation.*
 
 > [!boundary]- 概念边界
 > - 不等于 [[Areas of Knowledge|知识领域]]（AOK）— 认知方式回答“知者如何获知与检验”，知识领域回答“知识在哪些学科体系与制度传统中得以积累与分类”（如数学、自然科学、人文历史）。
@@ -100,9 +107,9 @@ updated: 2026-11-20
 > | 比较维度 | 认知方式（Ways of Knowing） | 认识论实践（[[Epistemic Practices]]） | 知识领域（[[Areas of Knowledge]]） | 传统科学方法（[[Scientific Method]]） |
 > |---|---|---|---|---|
 > | **核心关切** | 知者如何获知与检验经验 | 共同体如何提出、沟通、评估与合法化主张 | 知识在哪些学科传统与社会领域中组织 | 如何通过经验观察与受控实验验证假设 |
-> | **[[Unit of Analysis|分析单位]]** | 感知、语言、理性等认知与符号资源 | 微观[[Discourse|话语]]互动、具身动作与社会规范规程 | 数学、自然科学、历史、艺术等大类系统 | 假设提出、[[Variable|变量]]控制与实验检验线性步骤 |
-> | **认识论取向** | [[Metacognition|元认知]]反思与跨尺度认识资源考察 | 社会建构论与情境化微观互动实践 | 知识分类学与[[Disciplinary Institutionalization|学科建制]]传统 | 经典[[Positivism|实证主义]]法则性推论与经验[[Falsification|证伪]] |
-> | **课程功能** | 提供追问知识形成来源的反思工具 | 引导学生深度参与学科真实探究文化 | 框定知识探究与课程大纲的具体领域 | 作为理科实验操作的标准[[Homework|作业]]程序规范 |
+> | **[[Unit of Analysis\|分析单位]]** | 感知、语言、理性等认知与符号资源 | 微观[[Discourse\|话语]]互动、具身动作与社会规范规程 | 数学、自然科学、历史、艺术等大类系统 | 假设提出、[[Variable\|变量]]控制与实验检验线性步骤 |
+> | **认识论取向** | [[Metacognition\|元认知]]反思与跨尺度认识资源考察 | 社会建构论与情境化微观互动实践 | 知识分类学与[[Disciplinary Institutionalization\|学科建制]]传统 | 经典[[Positivism\|实证主义]]法则性推论与经验[[Falsification\|证伪]] |
+> | **课程功能** | 提供追问知识形成来源的反思工具 | 引导学生深度参与学科真实探究文化 | 框定知识探究与课程大纲的具体领域 | 作为理科实验操作的标准[[Homework\|作业]]程序规范 |
 
 ---
 
@@ -173,11 +180,11 @@ updated: 2026-11-20
 
 ---
 
-> [!concept-proposition] 命题三｜比较与国际教育将认知方式拓展为多尺度认识论追问，比较不同社会位置行动者的知识主张
+> [!concept-proposition] 命题三｜比较与[[International Education|国际教育]]将认知方式拓展为多尺度认识论追问，比较不同社会位置行动者的知识主张
 > **跨尺度认识论追问与知识主张定位** 探讨比较教育学如何超越单一维度的国家制度对比，将认知方式拓展为追问知识如何生成、谁的知识被赋予特权的认识论反思。
 
-> [!claim] [[Frances Vavrus|Vavrus, F.]] & [[Lesley Bartlett|Bartlett, L.]]
-> **多尺度垂直透镜下的认知方式与知识主张比较** [[Verna Masemann|维斯娜·马塞曼]]（Masemann, 1990）指出，对“认知方式”概念的狭隘理解长期束缚了比较教育学的基本定义。比较教育的核心命题不仅在于比较不同国家的教育运行方式，更在于开展深层的认识论追问——确立何种知识可以通过比较被认知，以及人类如何获知世界。[[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 承接这一命题，指出垂直案例研究必须将处于不同社会位置行动者的知识主张纳入对比视野。通过在单个研究设计中贯通国际捐助方、国家教育部官员与基层学校师生的微观深描，研究者能够揭示各层级行动者不同的认知方式，使宏观技术官僚的抽象假设与微观群体的生存现实展开认识论对话。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 96–97)]]
+> [!claim] Vavrus, F. & Bartlett, L.
+> **多尺度垂直透镜下的认知方式与知识主张比较** [[Verna Masemann|维斯娜·马塞曼]]（Masemann, 1990）指出，对“认知方式”概念的狭隘理解长期束缚了比较教育学的基本定义。比较教育的核心命题不仅在于比较不同国家的教育运行方式，更在于开展深层的认识论追问——确立何种知识可以通过比较被认知，以及人类如何获知世界。[[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 承接这一命题，指出[[Vertical Case Study|垂直案例研究]]必须将处于不同社会位置行动者的知识主张纳入对比视野。通过在单个研究设计中贯通国际捐助方、国家教育部官员与基层学校师生的微观[[Rich and Thick Description|深描]]，研究者能够揭示各层级行动者不同的认知方式，使宏观技术官僚的抽象假设与微观群体的生存现实展开认识论对话。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 96–97)]]
 
 ---
 
@@ -197,13 +204,13 @@ updated: 2026-11-20
 > |---|---|---|---|
 > | **认知协同建构命题** | 多种认知方式动态互动，构成私人经验通向共享知识的认识论桥梁 | 跨学科探究、知识主张形成机制分析 | [[Argument_Darwish_2009_Queens\|Darwish (2009)]]; [[Argument_Hughes_2014_JRIE\|Hughes (2014)]] |
 > | **学科异质与公共审查命题** | 认知方式具有鲜明的学科特异性，核心在于使证据面向公共理性审查开放 | K-12 科学教育、跨学科认识论实践、科学方法批判 | [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]] |
-> | **多尺度认识论追问命题** | 认知方式超越表层制度对比，通过贯通垂直尺度揭示不同社会位置行动者的知识主张 | 比较与国际教育、垂直案例研究、多尺度政策分析 | [[Verna Masemann|Masemann]] (1990); [[Argument_Vavrus_2006_CICE\|Vavrus and Bartlett (2006)]] |
-> | **评估异化与构念张力命题** | 认知方式的标准化评分在促进对齐的同时存在术语表演与替代思维的风险 | 课程评估设计、文章量规研制、[[Critical Thinking Assessment\|批判性思维评价]] | [[Argument_Zemplen_2007_SciEduc\|Zemplén (2007)]]; 同上（Hughes） |
+> | **多尺度认识论追问命题** | 认知方式超越表层制度对比，通过贯通垂直尺度揭示不同社会位置行动者的知识主张 | 比较与国际教育、垂直[[Case Study\|案例研究]]、多尺度政策分析 | [[Verna Masemann\|Masemann]] (1990); [[Argument_Vavrus_2006_CICE\|Vavrus and Bartlett (2006)]] |
+> | **评估[[Alienation\|异化]]与构念张力命题** | 认知方式的标准化评分在促进对齐的同时存在术语表演与替代思维的风险 | 课程评估设计、文章量规研制、[[Critical Thinking Assessment\|批判性思维评价]] | [[Argument_Zemplen_2007_SciEduc\|Zemplén (2007)]]; 同上（Hughes） |
 
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990 — 比较教育认识论转向** [[Verna Masemann|马塞曼]]（Masemann, 1990）在比较与国际教育学会（CIES）会长演讲中指出，狭隘的认知方式理解束缚了比较教育的发展，呼吁确立探寻“何种知识能通过比较被认知”的认识论维度。
+> - **1990 — 比较教育认识论转向** [[Verna Masemann|马塞曼]]（Masemann, 1990）在[[Comparative and International Education Society|比较与国际教育学会]]（CIES）会长演讲中指出，狭隘的认知方式理解束缚了比较教育的发展，呼吁确立探寻“何种知识能通过比较被认知”的认识论维度。
 > - **1990s–2000s — IB [[Theory of Knowledge|知识论]]课程确立传统四项模型** 知识论大纲将感官知觉、情感、语言与理性确立为核心认知方式，突出认知主体中心与跨学科知识反思。[[Argument_Darwish_2009_Queens|(Darwish, 2009, pp. 16–17)]]
 > - **2006 — 垂直案例研究与多尺度知态比较** [[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）将认知方式引申至多尺度个案研究，强调比较处于不同社会位置行动者的知识主张。
 > - **2007 — 课程术语反思与规训批判** 曾普伦（[[Argument_Zemplen_2007_SciEduc|Zemplén, 2007]]）发表批判性研究，警示认知方式等分类术语在实际教学中可能演化为阻碍实质性反思的评价标签。

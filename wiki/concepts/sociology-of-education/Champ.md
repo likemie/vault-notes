@@ -6,7 +6,7 @@ aliases:
 summary: "Pierre Bourdieu 的核心概念，指具有相对自主性、客观位置关系网络和资本分布结构的社会空间，行动者在此依据内隐规则争夺特定资源与象征资本；亦被拓展用于分析超国家机构通过数据基础设施与可比指标建构的跨国政策场域。"
 type: concept
 domain: "sociology-of-education"
-related_count: 57
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -56,6 +56,7 @@ related_theories:
   - "[[Rational Action Theory]]"
 related_methods:
   - "[[Ethnography]]"
+  - "[[Multiple Correspondence Analysis]]"
   - "[[Effect Size]]"
   - "[[Critical Discourse Analysis]]"
   - "[[Comparative Case Study]]"
@@ -83,7 +84,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-08
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -210,7 +211,7 @@ updated: 2026-12-15
 > > 争论在田野实证研究中如何科学划定一个场域的经验边界。
 > >
 > > - **[[Positivism|实证主义]]方法学批评** 场域的边界在现实中高度模糊流动，缺乏明确的物理与机构判据，极易在[[Variable|变量]]操作化中陷入循环论证（由资本界定场域，又由场域定义有效资本）。
-> > - **关系主义实践立场** 认为场域边界即是其效应发生作用的边界，必须通过多重对应分析（MCA）与深度[[Ethnography|民族志]]共同追踪行动者的主观感知与客观流动轨迹来经验性确立。
+> > - **关系主义实践立场** 认为场域边界即是其效应发生作用的边界，必须通过[[Multiple Correspondence Analysis|多重对应分析]]（MCA）与深度[[Ethnography|民族志]]共同追踪行动者的主观感知与客观流动轨迹来经验性确立。
 >
 > > [!axis] 法国经验渊源 vs 非西方情境移植适切性
 > > 围绕起源于法国高度集权与精英主义教育体系的场域[[Construct|构念]]能否有效解释其他制度环境展开探讨。

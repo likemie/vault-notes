@@ -8,7 +8,7 @@ aliases:
 summary: "源自新几内亚岛巴布亚原住民文化与社会生态理论交叉的生态哲学构念，强调人是自然生态系统的有机组成部分，主张以人与环境的灵性互依和代际永续抵抗资本主义掠夺式开发；在高等教育去殖民化中，为系统内部各单元承担差异化互补功能、构建互惠共生的高教区域生态提供本体论依托"
 type: concept
 domain: "educational-philosophy"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Sejahtera]]"
   - "[[Developmentalism]]"
   - "[[Paradigm]]"
+  - "[[Student Attitude]]"
   - "[[Kapwa]]"
   - "[[Pluriverse]]"
   - "[[ASEAN Way]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-16
 ---
 
 ---
@@ -135,7 +136,7 @@ updated: 2026-11-19
 > [!debates|notitle] 学术争议
 >
 > > [!axis] 自然敬畏信仰：开发滞后的消极表现 vs 抵御资本掠夺的永续智慧
-> > 围绕巴布亚原住民对待自然环境的态度究竟属于发展失败还是可持续生存智慧展开争论。
+> > 围绕巴布亚原住民对待自然环境的[[Student Attitude|态度]]究竟属于发展失败还是可持续生存智慧展开争论。
 > >
 > > - **Mansoben (2007, p. 116)** 认为巴布亚传统中对自然精神力量的主导性信仰促使其对自然环境采取了较为被动的适应态度，未能深入探求对自然资源的全面开发。
 > > - **[[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026, p. 11)]]** 批评上述立场深嵌新自由主义偏见，指出将敬畏自然贬低为失败实质上是遗憾未能在资本主义市场中榨取自然资源牟利；巴布亚社会生态学恰恰提供了以生态关怀与社群和谐抵抗新殖民资本掠夺的典范。

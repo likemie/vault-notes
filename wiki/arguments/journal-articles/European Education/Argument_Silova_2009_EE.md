@@ -74,6 +74,7 @@ related_facts:
   - "[[European Education]]"
   - "[[National Defense Education Act of 1958]]"
   - "[[United States Congress]]"
+  - "[[Ford Foundation]]"
   - "[[M.E. Sharpe]]"
   - "[[Sputnik Shock 1957]]"
   - "[[Comparative and International Education Society]]"
@@ -96,14 +97,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-19
-updated: 2026-12-14
+updated: 2026-12-16
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Silova_2009_EE"
 argument_key: "Argument_Silova_2009_EE"
 argument_display_title: "The changing frontiers of comparative education: A forty-year retrospective on European Education"
 argument_kind: "journal-article"
-argument_related_count: 66
+argument_related_count: 67
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -182,7 +183,7 @@ issuing_organization: ""
 > [!event-context] 卫星危机与《国防教育法案》的防务科研绑定
 > - **历史触发** 1957 年苏联成功发射人造地球卫星引发美国朝野震动。
 > - **立法响应** 1958 年[[United States Congress|美国国会]]通过《1958年国防教育法案》（National Defense Education Act of 1958, NDEA），将区域研究与语言学习直接绑定于国家安全目标，旨在通过教育保持美国对苏联的战略优势（Noah, 2006; Tyack & Cuban, 1995）。
-> - **资源导向** 在 NDEA 专款与福特基金会资助的驱动下，美国比较教育学全面介入区域研究与发展研究，迎来学科建制的大规模扩张（Wilson, 1994）。
+> - **资源导向** 在 NDEA 专款与[[Ford Foundation|福特基金会]]资助的驱动下，美国比较教育学全面介入区域研究与发展研究，迎来学科建制的大规模扩张（Wilson, 1994）。
 > - **制度影响** 联邦资金流向彻底改写了学科的研究议程与地理版图，促成了从传统欧洲中心向战略对抗区域的大转移。
 
 > [!policy-context] 冷战防务需求催生苏联译介期刊群

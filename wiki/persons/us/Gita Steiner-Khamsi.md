@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 46
+person_related_count: 47
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -41,8 +41,8 @@ related_concepts:
   - "[[Concept Mapping]]"
   - "[[Pre-Transfer Agency]]"
   - "[[Global Education Governing Complex]]"
+  - "[[Educational Space]]"
   - "[[Heterogeneity]]"
-  - "[[Document]]"
   - "[[Relational Space]]"
   - "[[Methodological Nationalism]]"
 related_theories:
@@ -65,6 +65,7 @@ related_persons:
 related_facts:
   - "[[Comparative Education Society in Europe]]"
   - "[[Comparative and International Education Society]]"
+  - "[[World Yearbook of Education]]"
   - "[[World Bank]]"
   - "[[UNESCO]]"
   - "[[POLNET]]"
@@ -78,7 +79,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-06
-updated: 2026-12-09
+updated: 2026-12-16
 ---
 
 ---
@@ -101,7 +102,7 @@ updated: 2026-12-09
 > - **2004** 出版纲领性论著《[[Policy Borrowing\|教育借用]]与借出的全球政治》（*The Global Politics of Educational Borrowing and Lending*），确立当代跨国政策借用分析的基准[[Paradigm\|范式]]。
 > - **2004** 在德国教育研究协会苏黎世会议上报告重要研究，创新性结合社会[[Network Analysis\|网络分析]]与创新扩散理论，提出[[Transnational Education|跨国教育]]政策中的马里斯·[[Maris O'Rourke|奥罗克]]效应（Maris O'Rourke Effect）。
 > - **2009** 在 Cowen 与 Kazamias 主编的《比较教育学国际手册》中，不仅系统概念化了比较教育的历史演进，还率先推动运用口述史方法抢救被遮蔽的学科个人与学会记忆。[[Argument_Cowen_2009_HistoryCreation\|(Cowen, 2009a, pp. 7–8)]]
-> - **2012** 与弗洛里安·瓦尔多（Florian Waldow）共同主编《世界教育年鉴 2012：教育中的政策借用》（*World Yearbook of Education 2012*），进一步将政策借用理论扩展至实证比较。
+> - **2012** 与弗洛里安·瓦尔多（Florian Waldow）共同主编《[[World Yearbook of Education|世界教育年鉴]] 2012：教育中的政策借用》（*World Yearbook of Education 2012*），进一步将政策借用理论扩展至实证比较。
 > - **2024** 与 [[Kerstin Martens]] 及 [[Christian Ydesen]] 在 *Comparative Education* 合作发表重要成果，正式提出“[[Governing by Numbers\|数字治理]] 2.0”与[[Policy Brokerage\|政策中介]]跨学科比较研究议程。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024)]]
 
 ---
@@ -148,7 +149,7 @@ updated: 2026-12-09
 > - **合作主编** Florian Waldow 共同主编《世界教育年鉴 2012》，推进比较政策借用分析工具标准化。
 > - **跨国治理合作学者** [[Kerstin Martens]] 与 [[Christian Ydesen]] 共同开拓[[Governing by Numbers|数字治理]] 2.0 与[[Global Education Governing Complex|全球教育治理复合体]]研究。
 > - **史学对话者** [[Robert Cowen]] 高度评价其口述史开创性工作与学科演进概念化，呼吁欧洲学会全面跟进口述史方法。[[Argument_Cowen_2009_HistoryCreation|(Cowen, 2009a, pp. 7–8)]]
-> - **[[Pluri-Scalar Governance|多标度治理]]对话者** [[Jason Beech]] 借用其关于中国大学引入美国学分制与改革置换的历史分析，对比当代跨国公司网络对教育空间的商业化重构。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 344)]]
+> - **[[Pluri-Scalar Governance|多标度治理]]对话者** [[Jason Beech]] 借用其关于中国大学引入美国学分制与改革置换的历史分析，对比当代跨国公司网络对[[Educational Space|教育空间]]的商业化重构。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 344)]]
 
 ---
 

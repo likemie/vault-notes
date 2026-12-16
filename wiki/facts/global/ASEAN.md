@@ -10,9 +10,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 55
-fact_related_level: 5
-fact_related_stars: "💎⭐⭐"
+fact_related_count: 60
+fact_related_level: 6
+fact_related_stars: "💎💎"
 fact_related_color: "#fecdd3"
 org_type: intergovernmental-organization
 headquarters: 雅加达（印度尼西亚）
@@ -45,6 +45,8 @@ related_concepts:
   - "[[Institutional Mimesis]]"
   - "[[Epistemology]]"
   - "[[Global Regionalisms]]"
+  - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[Brain Drain]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Tributary System]]"
@@ -85,10 +87,13 @@ related_arguments:
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
   - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Indrarajah_2026_NJCIE]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
 confidence: high
 status: active
 created: 2026-10-20
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -236,4 +241,4 @@ updated: 2026-12-15
 > - [[Argument_Murray_Moxon-Browne_2013_JCMS|Murray and Moxon-Browne (2013)]] — 比较欧盟常驻代表委员会与东盟常驻代表委员会的治理架构，评估东盟在制度拟态中面临的资源约束、协商规范差异与履约机制缺失等治理瓶颈（pp. 522–535）。
 > - [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] — 比较欧洲与东南亚[[Global Regionalisms|高等教育区域主义]]，揭示东盟方式如何内生塑造名校结网与部委协调并立的双轨治理格局。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 考察东盟高教区域主义的三维治理机制，揭示非正式协商网络与弱连接在推进区域内协调及东亚社会化中的制度功能（pp. 3–14）。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析东盟确立英语为商业通用语如何推动区域 GEMIS 扩容（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, p. 82]]），并指出 CLVT 等国提升英语能力与遏制人才外流的需求进一步驱动其供给扩张（[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 106–107]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析东盟确立英语为商业通用语如何推动区域 [[Globalised English Medium of Instruction Schools|GEMIS]] 扩容（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, p. 82]]），并指出 CLVT 等国提升英语能力与遏制[[Brain Drain|人才外流]]的需求进一步驱动其供给扩张（[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 106–107]]）。

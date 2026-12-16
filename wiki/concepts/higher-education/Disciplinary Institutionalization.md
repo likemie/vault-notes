@@ -8,7 +8,7 @@ aliases:
 summary: "新兴知识领域通过确立学术研究范式、建立大学独立系所学位项目、获得外部公共经费持续支持并形成专业共同体的社会历史过程；二战后美国联邦国防研发资助直接催化了计算机科学等新兴技术领域的系所确立，冷战地缘博弈与防务资助亦深刻重塑了比较教育等社会科学的建制轨迹与地理重心。"
 type: concept
 domain: "higher-education"
-related_count: 33
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Innovation Ecosystem]]"
   - "[[Serialization]]"
   - "[[Geopolitics]]"
+  - "[[Area Studies]]"
   - "[[International Education]]"
   - "[[Center of Calculation]]"
   - "[[Ecological Validity]]"
@@ -46,12 +47,16 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Frances Vavrus]]"
+  - "[[Lesley Bartlett]]"
   - "[[David C. Mowery]]"
   - "[[Benedict Anderson]]"
   - "[[Iveta Silova]]"
 related_facts:
   - "[[Comparative and International Education Society]]"
   - "[[National Defense Education Act of 1958]]"
+  - "[[European Education]]"
+  - "[[Comparatively Speaking]]"
   - "[[Department of Defense]]"
 related_arguments:
   - "[[Argument_Fabrizio_Mowery_2005_REI]]"
@@ -61,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-20
+updated: 2026-12-16
 ---
 
 ---
@@ -138,13 +143,13 @@ updated: 2026-11-20
 ---
 
 > [!concept-proposition] 命题四｜外部地缘防务拨款与专业学会期刊协同塑造社会科学学科建制轨迹
-> **国家安全驱动与学术学会的学科塑造机制** 战后[[Geopolitics|地缘政治]]竞争与政府防务拨款深度介入社会科学与区域研究的学科建制化，通过定向资助高校中心、创立专业学术期刊与学会建制，重塑学科知识生产的重点与地理重心。
+> **国家安全驱动与学术学会的学科塑造机制** 战后[[Geopolitics|地缘政治]]竞争与政府防务拨款深度介入社会科学与[[Area Studies|区域研究]]的学科建制化，通过定向资助高校中心、创立专业学术期刊与学会建制，重塑学科知识生产的重点与地理重心。
 
 > [!claim] [[Argument_Silova_2009_EE|Silova (2009)]]
-> **防务教育资助与学会期刊对学科建制轨迹的塑造** 施洛娃考证了美国比较教育学科建制化进程：1956 年比较教育学会（[[Comparative and International Education Society|CIES]]）成立与 1957 年《比较教育评论》（CER）创刊奠定了该学科的专业共同体基准；然而 1958 年《[[National Defense Education Act of 1958|国防教育法]]》（NDEA）第六条款设立的联邦专项资助，将大量大学中心资源集中于苏联研究与非西方第三世界，直接驱动了学科重心的转向，致使西欧教育研究被学术建制边缘化，促使《欧洲教育》等专业区域期刊在建制夹缝中通过多案例横向比较承接纠偏功能。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–22)]]
+> **防务教育资助与学会期刊对学科建制轨迹的塑造** 施洛娃考证了美国比较教育学科建制化进程：1956 年比较教育学会（[[Comparative and International Education Society|CIES]]）成立与 1957 年《比较教育评论》（CER）创刊奠定了该学科的专业共同体基准；然而 1958 年《[[National Defense Education Act of 1958|国防教育法]]》（NDEA）第六条款设立的联邦专项资助，将大量大学中心资源集中于苏联研究与非西方第三世界，直接驱动了学科重心的转向，致使[[European Education|西欧教育]]研究被学术建制边缘化，促使《欧洲教育》等专业区域期刊在建制夹缝中通过多案例横向比较承接纠偏功能。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–22)]]
 
 > [!claim] [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]]
-> **学会半世纪建制分裂与研究生培养规程重塑** 瓦夫鲁斯与巴特利特结合 CIES 成立 50 周年口述史《相对而言》（Steiner-Khamsi & Johnson, 2006）指出，学科建制化后内部演化出理论与实践、学术比较教育与应用[[International Education|国际教育]]的深刻割裂；同时，依托防务资助建立的区域研究中心与大学传统学科系所在认识论与人才培养上形成长久藩篱。对此，必须将学科建制化从单纯设立院系与学会，深化为重塑博士生专业培养架构，将长时段区域田野深度与跨学科多元方法工具有机咬合，以确立高层次学术再生产的制度保障。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97, 101–102)]]
+> **学会半世纪建制分裂与研究生培养规程重塑** [[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]结合 CIES 成立 50 周年口述史《[[Comparatively Speaking|相对而言]]》（Steiner-Khamsi & Johnson, 2006）指出，学科建制化后内部演化出理论与实践、学术比较教育与应用[[International Education|国际教育]]的深刻割裂；同时，依托防务资助建立的区域研究中心与大学传统学科系所在认识论与人才培养上形成长久藩篱。对此，必须将学科建制化从单纯设立院系与学会，深化为重塑博士生专业培养架构，将长时段区域田野深度与跨学科多元方法工具有机咬合，以确立高层次学术再生产的制度保障。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97, 101–102)]]
 
 ---
 

@@ -13,7 +13,7 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 32
+fact_related_count: 34
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Institutional Complementarity]]"
   - "[[Vocational Holding Pattern]]"
   - "[[National Innovation System]]"
+  - "[[Institutional Maintenance]]"
   - "[[Pragmatism in China]]"
 related_theories:
   - "[[Varieties of Capitalism]]"
@@ -51,6 +52,7 @@ related_facts:
   - "[[Federal Institute for Vocational Education and Training]]"
   - "[[National Pact for Training and Young Skilled Staff]]"
   - "[[Realschule]]"
+  - "[[Gymnasium]]"
   - "[[Swiss Vocational and Professional Education and Training Act]]"
   - "[[Gewerbe-Institut]]"
   - "[[Alliance for Initial and Further Training]]"
@@ -68,7 +70,7 @@ related_methods: []
 confidence: high
 status: active
 created: 2026-06-05
-updated: 2026-11-21
+updated: 2026-12-16
 ---
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-11-21
 
 > [!policy-design] 政策设计
 > - **政策目标** 培育具备独立操作与排障能力的复合型高技能人才，保障学校向劳动力市场的顺畅转轨，支撑国家高端精密制造业的技能需求。[[Argument_Block_2008_PS|(Block, 2008, p. 198)]]
-> - **适用对象** 中学毕业生（初中、[[Realschule|实科中学]]及文理中学毕业生）、企业培训技师（Meister）及各类雇主企业。
+> - **适用对象** 中学毕业生（初中、[[Realschule|实科中学]]及[[Gymnasium|文理中学]]毕业生）、企业培训技师（Meister）及各类雇主企业。
 > - **政策工具** 国家统一定义的官方培训条例（Ausbildungsordnungen）、兼读制职业学校框架教学大纲、全国统一结业考试规程与法定学徒津贴标准。
 > - **约束机制** 依据《联邦职业教育法》实行严格的企业培训资质审核、行业商会监督以及国家资格证书认证，确保培训标准全国统一。
 
@@ -171,7 +173,7 @@ updated: 2026-11-21
 > | [[Developmental Network State]] | 理论 | 解释缺乏三方协同技能机制导致美国制造业外包与技工断层的理论框架。 |
 > | [[Fred Block]] | 人物 | 对比德美两国在生产工人技能形成上的制度差异、倡导三方协同机制的经济学家。 |
 > | [[Chris Freeman]] | 人物 | 考证德国工艺学校传统并阐述[[National Innovation System\|国家创新系统]]演化的经济学家。 |
-> | [[Kathleen Thelen]] | 人物 | 深入考察德国双元制技能演进历史、制度维护与当代改革的政治经济学者。 |
+> | [[Kathleen Thelen]] | 人物 | 深入考察德国双元制技能演进历史、[[Institutional Maintenance\|制度维护]]与当代改革的政治经济学者。 |
 
 ---
 

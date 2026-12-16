@@ -38,6 +38,7 @@ related_concepts:
   - "[[Global Competence]]"
   - "[[Global Citizenship]]"
   - "[[Internationalism]]"
+  - "[[Curricular Markets]]"
   - "[[Critical Thinking]]"
   - "[[International-mindedness]]"
   - "[[Extended Essay]]"
@@ -60,6 +61,7 @@ related_theories:
 related_methods:
   - "[[Comparative Policy Analysis]]"
   - "[[Discourse Analysis]]"
+  - "[[Multiple Correspondence Analysis]]"
   - "[[Content Analysis]]"
   - "[[Ethnography]]"
   - "[[Fieldwork]]"
@@ -69,6 +71,7 @@ related_persons:
   - "[[Leonora Dugonjić-Rodwin]]"
   - "[[Andreas Schleicher]]"
 related_facts:
+  - "[[Cambridge Assessment International Education]]"
   - "[[OECD]]"
   - "[[PISA]]"
   - "[[Nazarbayev Intellectual Schools]]"
@@ -79,6 +82,7 @@ related_facts:
   - "[[IB Middle Years Programme]]"
   - "[[IB Career-related Programme]]"
   - "[[International Standards School Scheme in Indonesia]]"
+  - "[[Cambridge-Standards Laboratory Schools in Mongolia]]"
   - "[[United Nations International School]]"
   - "[[Bill & Melinda Gates Foundation]]"
   - "[[TIMSS]]"
@@ -90,14 +94,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Steiner-Khamsi_2018_JCS"
 argument_key: "Argument_Steiner-Khamsi_2018_JCS"
 argument_display_title: "Transnational accreditation for public schools: IB, PISA and other public–private partnerships"
 argument_kind: "journal-article"
-argument_related_count: 60
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -111,7 +115,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 政府动用公共财政引入国际私立教育机构（如[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）、剑桥大学国际考评部（Cambridge Assessment [[International Education]], CAIE））或借助国际大型学生评估项目的象征性背书，究竟能否推动国民公共教育体系整体走向国际化，还是仅在公立教育内部制造新的分层特权？
+> 政府动用公共财政引入国际私立教育机构（如[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）、[[Cambridge Assessment International Education|剑桥大学国际考评部]]（Cambridge Assessment [[International Education]], CAIE））或借助国际大型学生评估项目的象征性背书，究竟能否推动国民公共教育体系整体走向国际化，还是仅在公立教育内部制造新的分层特权？
 
 > [!claim] 核心主张
 > 尽管[[Transnational Accreditation|跨国认证]]依托市场化治理转型、公立教育危机叙事与去国家化的二十一世纪技能[[Discourse|话语]]迅速扩展至多国公立学校体系，但由政府出资引入私立国际认证项目的两类[[Public-Private Partnership|公私伙伴关系]]（Public–Private Partnership, PPP）目前仍属于附着于国家教育体系之上的加国家（plus-national）供给，尚未在实证层面转化为取代常规公立学校的后国家（postnational）教育转型。
@@ -182,12 +186,12 @@ issuing_organization: ""
 > [!evidence-grid] 课程国际化与生源本国化的实证线索
 > - **教材[[Discourse|话语]]的加国家互补** Buckner and Russell (2013) 分析 70 多个国家 1970 至 2008 年出版的 500 本中学社会科、公民与历史教材，发现全球化议题从 1970 年的空白升至 2005 年的近 40%，[[Global Citizenship|全球公民]]进入四分之一国家的教材，且与国家公民身份并行，呈现加国家（plus-national）而非后国家（post-national）形态。
 > - **国际学校扩张与生源本国化** 全球注册国际学校从 1969 年的 372 所增至 2017/18 学年的 9,318 所，国际学校咨询机构预计至 2025 年达 15,100 所（ISC, 2018）；其中约 80% 学位已被本国学生而非外籍子女占据（Brummitt & Keeling, 2013）。
-> - **三类学校分化与机构份额** Hayden and Thompson (2016) 将国际学校分为服务外籍人士的 A 类、秉持[[Internationalism|国际主义]]理念的 B 类与服务富裕本国精英的 C 类（增长最迅猛）；在开设国际课程的学校中，23% 隶属 [[International Baccalaureate|IBO]]，居全球首位，其次为 CAIE。
+> - **三类学校分化与机构份额** Hayden and Thompson (2016) 将国际学校分为服务外籍人士的 A 类、秉持[[Internationalism|国际主义]]理念的 B 类与服务富裕本国精英的 C 类（增长最迅猛）；在开设国际课程的学校中，23% 隶属 [[International Baccalaureate|IBO]]，居全球首位，其次为 [[Cambridge Assessment International Education|CAIE]]。
 
 > [!sub-claim] 2. IB 凭课程弹性快速扩张并进入十国公立体系
 
-> [!timeline] 从日内瓦课程市场到国家体系嵌入的制度演进
-> - **1930s — [[International School of Geneva|日内瓦国际学校]]微型国际联盟** Doherty and Shield (2012) 将国际学校提供的多元课程组合称为课程市场（curricular markets）；日内瓦国际学校早在 1930 年代便开创双语（法语、英语）多轨市场，首批学生含 4 名瑞士人、4 名美国人与 1 名法国人（教师为 1 名美国人、1 名德俄裔与 1 名瑞士人），法语部对接法国业士文凭或瑞士成熟文凭，英语部对接美国大学理事会考试、剑桥入学考试或加拿大大学入学考试（Dugonjić-Rodwin, 2014b）。
+> [!timeline] 从日内瓦[[Curricular Markets|课程市场]]到国家体系嵌入的制度演进
+> - **1930s — [[International School of Geneva|日内瓦国际学校]]微型国际联盟** Doherty and Shield (2012) 将国际学校提供的多元课程组合称为[[Curricular Markets|课程市场]]（curricular markets）；日内瓦国际学校早在 1930 年代便开创双语（法语、英语）多轨市场，首批学生含 4 名瑞士人、4 名美国人与 1 名法国人（教师为 1 名美国人、1 名德俄裔与 1 名瑞士人），法语部对接法国业士文凭或瑞士成熟文凭，英语部对接美国大学理事会考试、剑桥入学考试或加拿大大学入学考试（Dugonjić-Rodwin, 2014b）。
 > - **1951–1968 — [[Transnational Accreditation|跨国认证]]机构正式成形** 1950 年代国际学校激增后，日内瓦国际学校联合十余所学校于 1951 年成立[[International Schools Association|国际学校协会]]，1964 年设立[[International Schools Examination Syndicate|国际学校考试辛迪加]]（International Schools Examination Syndicate, ISES），通过研讨会与各国元首、教育部长协作开发私立高中文凭，1968 年更名为 IB 办公室（Dugonjić-Rodwin, 2014a）。
 > - **1960s — 通过专精实现通识文化的课程哲学** IB 创始人 Peterson (2003, p. 42) 提出超越法国百科全书式传统与 1960 年代英国过度专精的第三条道路，主张从内容转向形式，以学会学习、[[Critical Thinking|批判性思维]]与[[International-mindedness|国际情怀]]为核心；IB 大学预科项目要求修读六大学科组（第一语言、第二语言、个人与社会、数学与计算机科学、实验科学、艺术——其中艺术可用前五组任一科目替代），辅以[[Extended Essay|拓展论文]]、[[Theory of Knowledge|知识论]]课程及创造、行动、服务选修活动。
 > - **2012–2018 — 规模扩张与十国政府协议** 2012 至 2017 年间 IBO 旗下四大项目，即小学项目（[[IB Primary Years Programme|Primary Years Programme]], PYP）、中学项目（[[IB Middle Years Programme|Middle Years Programme]], MYP）、大学预科项目（Diploma Programme, DP）与职业相关项目（[[IB Career-related Programme|Career-related Programme]], CP）总体增长近 40%；截至 2018 年已有 150 个国家采用至少一项 IBO 项目，半数以上位于美洲，其中 2008/09 学年美国占全球 IB 学校的逾三分之一且近 91% 为地方公立学校（Dugonjić-Rodwin, 2014a）。IBO 官方列出加拿大、厄瓜多尔、德国、日本、马来西亚、亚美尼亚、马其顿、西班牙、阿联酋与美国十国政府将其纳入国家教育体系，哈萨克斯坦等国亦开展实质合作（IBO, 2018a）。
@@ -210,7 +214,7 @@ issuing_organization: ""
 > |---|---|---|
 > | **制度安排** | 政府或地方学区出资与私立机构合作，在公立学校内开设选修或平行的国际课程轨道 | 政府设立少数受跨国认证的试点国际标准学校，作为创新示范中心 |
 > | **政策预期** | 响应中产阶层家长对[[School Choice\|择校]]、国际流动与全球公民文凭的需求 | 预期试点学校的最佳实践通过师资培训溢出至周边公立学校并推广至全国 |
-> | **代表案例** | 美国（近 91% IB 校为公立学校）、西班牙、厄瓜多尔、日本 | [[International Standards School Scheme in Indonesia\|印度尼西亚国际标准学校计划]]、[[Nazarbayev Intellectual Schools\|哈萨克斯坦纳扎尔巴耶夫智力学校]]、蒙古剑桥标准实验学校 |
+> | **代表案例** | 美国（近 91% IB 校为公立学校）、西班牙、厄瓜多尔、日本 | [[International Standards School Scheme in Indonesia\|印度尼西亚国际标准学校计划]]、[[Nazarbayev Intellectual Schools\|哈萨克斯坦纳扎尔巴耶夫智力学校]]、[[Cambridge-Standards Laboratory Schools in Mongolia\|蒙古剑桥标准实验学校]] |
 > | **运行特征** | 与国家毕业考试并存，依托择校或内生性私有化政策环境（Ball & Youdell, 2008） | 集中于发展中国家与转型国家，由本国政府主动发起而非外部捐助方驱动 |
 
 ---
@@ -233,14 +237,14 @@ issuing_organization: ""
 > [!feature] 公立体系引入 IB 课程的结构性代价
 > - **高昂收费与课程脚本化** 2018 年美国一所 IB 学校除需缴纳 11,650 美元年会员费外，还需支付每名考生 172 美元注册费与每科 119 美元评估费（IBO, 2018b, 2018c），并承担师资培训费用。经济与[[Cultural Capital|文化资本]]相对薄弱的学校倾向选择单科证书（Certificates）而非完整文凭；在厄瓜多尔，预算约束使公立 IB 大学预科沦为几乎无选课自由的脚本化课程（[[Scripted Curriculum|scripted curriculum]]），仅设西班牙语一语、英语二语、历史、数学、生物或化学及创业与管理（Resnik, 2014）。
 > - **师资争夺与分段就业市场** [[United Nations International School|纽约联合国国际学校]]等私立校在[[International Education|国际教育]]招聘会吸纳师资，而厄瓜多尔公立体系严重缺乏合格 IB 教师（Resnik, 2014），美国佛罗里达州则向教师发放每名达标学生 50 美元的绩效奖金（Resnik, 2015）。学校内部由 IB 协调员取代传统督学，经 IBO 在职培训的教师可在全球 IB 网络内流动，形成由英语母语教师尤其是英国教师占据优势的分段就业市场（Benson, 2011; Canterford, 2003）。
-> - **[[Candidate Capital|考生资本]]的双轴分化与美国公立校悖论** Dugonjić-Rodwin (2014a) 对 2008–2009 学年 124 个国家 1,579 所 IB 学校数据库执行多重对应分析（Multiple Correspondence Analysis, MCA），按入会年资、考生规模、生源国籍、语种及文凭或证书形态测算考生资本，发现水平符号轴分隔私立国际学校与本国公立学校，垂直经济轴分隔大型老牌学校与小型新进学校；由此解释了美国公立 IB 校经济成熟（考生规模庞大）却符号边缘（考生高度本地化）的结构悖论。
+> - **[[Candidate Capital|考生资本]]的双轴分化与美国公立校悖论** Dugonjić-Rodwin (2014a) 对 2008–2009 学年 124 个国家 1,579 所 IB 学校数据库执行[[Multiple Correspondence Analysis|多重对应分析]]（Multiple Correspondence Analysis, MCA），按入会年资、考生规模、生源国籍、语种及文凭或证书形态测算考生资本，发现水平符号轴分隔私立国际学校与本国公立学校，垂直经济轴分隔大型老牌学校与小型新进学校；由此解释了美国公立 IB 校经济成熟（考生规模庞大）却符号边缘（考生高度本地化）的结构悖论。
 
 > [!sub-claim] 3. 印尼、哈萨克斯坦与蒙古的示范校并未证明能带动全国公立校
 
 > [!case] 印度尼西亚、哈萨克斯坦与蒙古的改革枢纽型试点案例
 > - **印度尼西亚国际标准学校计划（ISS, 2003–2013）** 《2003年教育法》第50条第3款强制要求每个县市设立一所国际标准教育单位，期望通过级联培训（train-the-trainers）与校际[[Mimesis|模仿]]实现全国扩散。完整 ISS 须满足 9 项严格质量标准，核心包括数理学科[[English as a Medium of Instruction|英语授课]]以及获得任意 [[OECD]] 成员国学校认证机构的认证（双边、国别特定）。然而 2003 至 2013 年间建成的 1,339 所学校（尚缺 884 所才能覆盖全国）中，没有任何一所能够充分证明满足全部 9 项标准；评估显示 88% 的录取学生来自中高收入家庭，严重违背 20% 低收入生源配额（ACDP, 2013; Coleman, 2011），且政府向其分配的预算达普通学校 4 倍。2013 年 1 月，印尼宪法法院裁定该计划违宪，指出向家长收费导致教育部门商业化，使优质教育沦为只有富人负担得起的昂贵商品（Johnson, 2011）。
 > - **哈萨克斯坦[[Nazarbayev Intellectual Schools|纳扎尔巴耶夫智力学校]]** 在人均国内生产总值（Gross Domestic Product, GDP）由中低收入升至中高收入（2016 年 10,518 美元）及实行择校与按人头拨款的背景下，哈萨克斯坦政府至 2017 年在包括阿斯塔纳、阿拉木图在内的全国 17 个主要城市设立 21 所该网络学校，直接与 IBO 合作并以英语讲授科学、技术、工程与数学（Science, Technology, Engineering and Math, [[STEM Education|STEM]]）学科，旨在培养英语与科技技能以支撑知识社会转型（Bridges, 2014; Bridges et al., 2014）。批评者指出，目前尚无实证研究证明其经验真正溢出至全国，所谓溢出与[[Scaling Up|规模化]]只是正当化向少数精英学校倾注巨额公款的政治修辞。
-> - **蒙古剑桥标准实验学校** 依托矿业经济增长（人均 GDP 4,370 美元）并同样实行择校与按人头拨款，蒙古政府最初计划设立 20 所对接 CAIE 国际普通中等教育证书（International General Certificate of Secondary Education, IGCSE）课程的实验学校；2014 年迫于公民社会压力，新任教育与科学部长将规模缩减至乌兰巴托 3 所，强调能力本位课程、教学技术、关键节点[[High-Stakes Testing|高利害测验]]、批判性思维、[[Cooperative Learning|合作学习]]与可持续发展环境素养。与哈萨克斯坦类似，其全国范围的溢出效应同样缺乏实证检验。
+> - **[[Cambridge-Standards Laboratory Schools in Mongolia|蒙古剑桥标准实验学校]]** 依托矿业经济增长（人均 GDP 4,370 美元）并同样实行择校与按人头拨款，蒙古政府最初计划设立 20 所对接 CAIE 国际普通中等教育证书（International General Certificate of Secondary Education, IGCSE）课程的实验学校；2014 年迫于公民社会压力，新任教育与科学部长将规模缩减至乌兰巴托 3 所，强调能力本位课程、教学技术、关键节点[[High-Stakes Testing|高利害测验]]、批判性思维、[[Cooperative Learning|合作学习]]与可持续发展环境素养。与哈萨克斯坦类似，其全国范围的溢出效应同样缺乏实证检验。
 
 ---
 
@@ -278,7 +282,7 @@ issuing_organization: ""
 
 > [!stat-cards]- 核心数据
 > - **372 → 9,318 → 15,100** 全球注册[[International Schools|国际学校]]数量从 1969 年（372 所）增至 2017/18 学年（9,318 所），ISC 预计 2025 年达 15,100 所（约 80% 为本国学生）。
-> - **23%** 全球拥有国际课程的学校中隶属 IBO 的比例（位居第一，其次为 CAIE）。
+> - **23%** 全球拥有国际课程的学校中隶属 IBO 的比例（位居第一，其次为 [[Cambridge Assessment International Education|CAIE]]）。
 > - **2,346 → 3,101** 2012 至 2017 年间 IB 大学预科项目学校数（所）增长情况（IBO 整体项目增长接近 40%）。
 > - **$11,650 / $172 / $119** 2018 年美国单所 IB 学校的年会员费、每名考生注册费以及每科评估费。
 > - **1,339 / 88% / 4×** 2003–2013 年印尼国际标准学校建校数（所）、中高收入阶层生源占比以及相对于普通公立学校的政府财政拨款倍数（没有一所学校证明满足全部 9 项标准，2013 年 1 月被裁定违宪）。
@@ -317,7 +321,7 @@ issuing_organization: ""
 
 > [!warning|limits] 自述局限
 > - **溢出与[[Scaling Up|规模化]]效应缺乏实证检验** 哈萨克斯坦[[Nazarbayev Intellectual Schools|纳扎尔巴耶夫智力学校]]与蒙古剑桥标准学校虽然引发广泛媒体关注，但目前仍缺乏实证研究检验其改革经验是否真正溢出至周边学校或推广至全国，亟待后续经验调查核实哪些创新得以扩散、哪些仍局限于国家补贴的全球城市精英学校。
-> - **多重对应分析的方法边界** 多重对应分析虽能跨国界测绘 IB 学校的全球结构裂隙，但无法捕捉在教师日常[[Discourse|话语]]与单个学校策略中上演的微观分化过程，需与[[Ethnography|民族志]][[Fieldwork|田野调查]]及历史考察相结合。
+> - **[[Multiple Correspondence Analysis|多重对应分析]]的方法边界** 多重对应分析虽能跨国界测绘 IB 学校的全球结构裂隙，但无法捕捉在教师日常[[Discourse|话语]]与单个学校策略中上演的微观分化过程，需与[[Ethnography|民族志]][[Fieldwork|田野调查]]及历史考察相结合。
 
 ---
 

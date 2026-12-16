@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 53
+person_related_count: 56
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Scientism]]"
   - "[[Variable]]"
+  - "[[Area Studies]]"
   - "[[Transnational Education]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Paradigm]]"
@@ -72,6 +73,7 @@ related_persons:
   - "[[Brian Holmes]]"
   - "[[Andreas Kazamias]]"
 related_facts:
+  - "[[European Education]]"
   - "[[Comparative and International Education Society]]"
   - "[[Toward a Science of Comparative Education 1969]]"
   - "[[IEA]]"
@@ -85,17 +87,18 @@ related_arguments:
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Mattheou_2009_ScientificParadigm]]"
+  - "[[Argument_Cowen_2023_CE]]"
 confidence: high
 status: active
 created: 2026-09-05
-updated: 2026-12-09
+updated: 2026-12-16
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美籍英裔比较教育学家、教育经济学家，哥伦比亚大学[[Normal School|师范学院]]（Teachers College, Columbia University）经济学与教育学讲座教授、前院长（1976–1981），《西欧教育》（*Western European Education*）前主编，美国[[Comparative and International Education Society|比较与国际教育学会]]（Comparative and [[International Education]] Society, CIES）前会长（1976–1977）。
-> - **核心角色** 战后第三代际实证[[Scientism|科学主义]]运动中哥伦比亚大学学派（哥大学派/TC 学派）领军学者。与[[Max Eckstein|马克斯·埃克斯坦]]（[[Max Eckstein]]）长期合作，推动比较教育从古典历史-哲学人文主义向跨国量化[[Causal Modeling|因果建模]]与假说检验转型；提出“用[[Variable|变量]]名称替代教育系统与国家具体名称”的方法论纲领，并通过主编《西欧教育》打破冷战立法资助导向造成的区域研究隔绝。
+> - **身份位置** 美籍英裔比较教育学家、教育经济学家，哥伦比亚大学[[Normal School|师范学院]]（Teachers College, Columbia University）经济学与教育学讲座教授、前院长（1976–1981），《[[European Education|西欧教育]]》（*Western European Education*）前主编，美国[[Comparative and International Education Society|比较与国际教育学会]]（Comparative and [[International Education]] Society, CIES）前会长（1976–1977）。
+> - **核心角色** 战后第三代际实证[[Scientism|科学主义]]运动中哥伦比亚大学学派（哥大学派/TC 学派）领军学者。与[[Max Eckstein|马克斯·埃克斯坦]]（[[Max Eckstein]]）长期合作，推动比较教育从古典历史-哲学人文主义向跨国量化[[Causal Modeling|因果建模]]与假说检验转型；提出“用[[Variable|变量]]名称替代教育系统与国家具体名称”的方法论纲领，并通过主编《西欧教育》打破冷战立法资助导向造成的[[Area Studies|区域研究]]隔绝。
 > - **代表贡献** 与埃克斯坦合著专著《[[Toward a Science of Comparative Education 1969|走向比较教育科学]]》（*Toward a Science of Comparative Education*, 1969）；提出[[Transnational Education|跨国教育]]研究的“变量替代系统名称”准则与变量函数共变假设检验程序；深度参与[[IEA|国际教育成就评价协会]]（[[IEA]]）大规模跨国测评数据建模；主编《西欧教育》推动欧洲[[Primary and Secondary Documents|一手文献]]转译与跨国学术交流。
 
 > [!citation-card] 考恩论诺亚与埃克斯坦的学科起源史与学术合法化

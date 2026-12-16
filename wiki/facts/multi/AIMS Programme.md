@@ -14,7 +14,7 @@ subtype: program
 region: multi
 fact_region: "multi"
 fact_kind: "program"
-fact_related_count: 27
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Grandes Ecoles]]"
   - "[[Curriculum Alignment]]"
+  - "[[Intercultural Competence]]"
   - "[[Paradigm]]"
   - "[[Mosaic Harmonisation]]"
   - "[[Study Abroad]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-12-05
+updated: 2026-12-16
 ---
 
 ---
@@ -122,7 +123,7 @@ updated: 2026-12-05
 > [!indicators] 评估指标体系
 > - **投入指标** 各国教育部专项资助基金规模、参与高校配套奖学金到位率、学分转换指南覆盖专业数。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
 > - **过程指标** 学期学分完全互认兑换率、项目参与高校网络活跃度、交换学生课程依从度。
-> - **产出与结果指标** 跨国流动学生总人次、参与国别覆盖广度、回国后跨文化胜任力与就业率改善。
+> - **产出与结果指标** 跨国流动学生总人次、参与国别覆盖广度、回国后[[Intercultural Competence|跨文化胜任力]]与就业率改善。
 
 > [!finding-cards] 核心实证结论
 > - **开创柔性多边流动治理[[Paradigm|范式]]** 证实无需构建欧洲式超国家中央管理架构，依托政府间信任与对口学科互认，亦能支撑高质量本科生跨境学分流动，是[[Mosaic Harmonisation|马赛克式协调]]的标志性成果。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151–154)]]; [[Argument_Dang_2017_ORE|(Dang, 2017, pp. 424–425)]]

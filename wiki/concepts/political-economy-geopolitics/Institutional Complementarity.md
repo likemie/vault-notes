@@ -9,7 +9,7 @@ aliases:
 summary: "比较政治经济学核心概念，指不同制度领域之间相互支持、相互强化的协同配置状态，即某一制度的存在能提升另一制度的运行效能；传统理论视其为资本主义多样性的超稳定均衡基石，渐进变迁学派则批判其功能主义偏误，揭示行动者如何在松弛与杂糅的互补性外壳下推进局部演化与韧性调适。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 22
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,18 +21,22 @@ related_concepts:
   - "[[Document]]"
   - "[[Institutional Layering]]"
   - "[[Patient Capital]]"
+  - "[[Institutional Hybridity]]"
   - "[[Subversives]]"
   - "[[Opportunists]]"
   - "[[Variable]]"
   - "[[Liberalization]]"
   - "[[Institutional Displacement]]"
+  - "[[Verschulung]]"
   - "[[Apprenticeship]]"
 related_theories:
   - "[[Varieties of Capitalism]]"
   - "[[Historical Institutionalism]]"
+  - "[[Institutional Logics]]"
   - "[[Human Capital Theory]]"
   - "[[Path Dependence]]"
   - "[[Neocorporatism]]"
+  - "[[Collective Skill Formation]]"
 related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
@@ -42,6 +46,7 @@ related_persons:
   - "[[Kathleen Thelen]]"
 related_facts:
   - "[[German Dual Education System]]"
+  - "[[Organisations of the World of Work]]"
   - "[[OECD]]"
 related_arguments:
   - "[[Argument_Streeck_Thelen_2005_OUP]]"
@@ -49,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-11
-updated: 2026-11-21
+updated: 2026-12-16
 ---
 
 > [!def] Institutional Complementarity
@@ -74,8 +79,8 @@ updated: 2026-11-21
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | 传统 [[Varieties of Capitalism\|VoC]] 视角（静态均衡） | 渐进变迁视角（动态演化） | 杂糅与层叠视角（局部重构） |
 > |:---|:---|:---|:---|
-> | **核心假定** | 制度结构紧密连结、高度一致 | 制度间存在逻辑裂隙与功能松弛（Slack） | 新制度逻辑在旧互补性外围累积层叠 |
-> | **变迁观念** | 间断均衡：非整体存续即全盘崩溃 | 内生演化：在互补性外壳下渐进脱节 | 制度杂糅（Hybridization）：多元模式并存 |
+> | **核心假定** | 制度结构紧密连结、高度一致 | 制度间存在逻辑裂隙与功能松弛（Slack） | 新[[Institutional Logics\|制度逻辑]]在旧互补性外围累积层叠 |
+> | **变迁观念** | 间断均衡：非整体存续即全盘崩溃 | 内生演化：在互补性外壳下渐进脱节 | [[Institutional Hybridity\|制度杂糅]]（Hybridization）：多元模式并存 |
 > | **行动者角色** | 企业作为被动适应制度激励的协调者 | 行动者主动利用制度空隙推进策略重组 | [[Subversives\|颠覆者]]与[[Opportunists\|机会主义者]]利用边缘机制套利 |
 > | **代表学者** | [[Peter A. Hall\|Hall & Soskice (2001)]] | [[Wolfgang Streeck\|Streeck & Thelen (2005)]] | Crouch and Keune (2005); Thelen (2004) |
 
@@ -128,7 +133,7 @@ updated: 2026-11-21
 > **技能形成体制的互补韧性** 探讨双元制职教体系在面对数字化技术冲击时，如何依托长期积累的集体主义制度互补性抵御系统性崩溃。
 
 > [!claim] Hippach-Schneider & Rieder
-> **集体主义互补性抵御外部[[Institutional Displacement|制度替代]]** 德国与瑞士在面对工业4.0冲击时，双元制职教系统展现出强大的制度存续韧性，未走向体系崩溃或被全日制学校化模式所替代。这种韧性得益于两国长期积累的集体主义制度互补性：劳资集体谈判、行会质量监督与双元制职业培训深度嵌套；瑞士通过工作界组织牵头的多方协商与试验平台实现机制的自我升级，德国通过制度层叠嫁接软性协作网络维持法团主义框架存续，印证了制度互补性在剧烈技术冲击下具备支撑体系自保调适的制度功能。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 11–13)]]
+> **集体主义互补性抵御外部[[Institutional Displacement|制度替代]]** 德国与瑞士在面对工业4.0冲击时，双元制职教系统展现出强大的制度存续韧性，未走向体系崩溃或被全日制[[Verschulung|学校化]]模式所替代。这种韧性得益于两国长期积累的集体主义制度互补性：劳资集体谈判、行会质量监督与双元制职业培训深度嵌套；瑞士通过[[Organisations of the World of Work|工作界组织]]牵头的多方协商与试验平台实现机制的自我升级，德国通过制度层叠嫁接软性协作网络维持法团主义框架存续，印证了制度互补性在剧烈技术冲击下具备支撑体系自保调适的制度功能。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 11–13)]]
 
 ---
 
@@ -137,7 +142,7 @@ updated: 2026-11-21
 > |:---|:---|:---|:---|
 > | **协同优势命题** | 制度互补性产生比较制度优势，构筑抵御外生趋同的路径依赖牢笼 | 资本主义多样性（CME/LME）跨国比较与长期专业化分工 | Hall, P. A.; Soskice, D. |
 > | **动态松弛命题** | 互补性内部包含制度松弛与张力，为渐进自由化与杂糅重组提供温床 | 发达工业国家（德、日、法）在不拆解体制外壳下的深度演化 | Streeck, W.; Thelen, K. |
-> | **互补存续韧性命题** | 集体技能形成与法团主义协调网络的互补性抵御外生技术冲击与学校化替代 | 双元制职业教育系统应对数字化技术冲击的制度调适 | Hippach-Schneider & Rieder |
+> | **互补存续韧性命题** | [[Collective Skill Formation\|集体技能形成]]与法团主义协调网络的互补性抵御外生技术冲击与学校化替代 | 双元制职业教育系统应对数字化技术冲击的制度调适 | Hippach-Schneider & Rieder |
 
 ---
 

@@ -6,9 +6,9 @@ aliases:
 summary: "以理由权衡、有目的的反思判断和自我调节为核心，整合认知技能、思维倾向、领域知识与情境标准；在教育研究中用于设计教学、界定学习结果并检验课程与评估的构念效度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 136
-related_level: 13
-related_stars: "💎💎💎💎⭐"
+related_count: 142
+related_level: 14
+related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/critical-thinking
@@ -67,12 +67,14 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Reflexivity]]"
   - "[[Learning Gain]]"
+  - "[[Social Reproduction]]"
   - "[[Early-Career Researchers]]"
   - "[[Competitiveness]]"
   - "[[Public Value]]"
   - "[[Ways of Knowing]]"
   - "[[Theory of Knowledge]]"
   - "[[Falsification]]"
+  - "[[Natural Order]]"
   - "[[Variable]]"
   - "[[Dependent Variable]]"
   - "[[Domain Specificity]]"
@@ -94,6 +96,8 @@ related_concepts:
   - "[[Scoring Rubrics]]"
   - "[[Formative Assessment]]"
   - "[[American Exceptionalism]]"
+  - "[[Western Learner]]"
+  - "[[Cultural Dissonance]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Explicit Critical Thinking Instruction]]"
@@ -124,6 +128,7 @@ related_persons:
   - "[[Plato]]"
   - "[[Aristotle]]"
 related_facts:
+  - "[[Cambridge Assessment International Education]]"
   - "[[World Bank]]"
   - "[[Zhongkao]]"
   - "[[OECD]]"
@@ -149,6 +154,7 @@ related_arguments:
   - "[[Argument_Peng_2023_TJE]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Erdem_2026_SHE]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 related_instruments:
   - "[[Critical Thinking Strategies Scale]]"
   - "[[California Critical Thinking Disposition Inventory]]"
@@ -161,7 +167,7 @@ related_instruments:
 confidence: medium
 status: stable
 created: 2026-06-30
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 > [!def] Critical Thinking
@@ -219,7 +225,7 @@ updated: 2026-12-15
 > | **Paul 三维分类** | 情意维度、认知宏观能力和认知微观技能 | 把独立思考、公正与智识谦逊连接到来源评价、观点比较、假设审查、推论和后果分析。[[Argument_Hughes_2014_JRIE\|(Hughes, 2014, pp. 32–33)]] |
 > | **Abrami 三维教学干预框架** | [[Authentic Instruction\|真实性教学]]（A）、[[Dialogue in Education\|对话研讨]]（D）与[[Mentorship\|导师指导]]（M） | 切入微观教学过程，通过元分析确立 A+D+M 三维复合干预的最高协同效应（$g+=0.57$）与导师制的催化功能。[[Argument_Abrami_2015_RER\|(Abrami et al., 2015, pp. 285–288)]] |
 > | **Ennis 课程架构分类** | 通用独立（General）、学科融入（Infusion）、学科沉浸（[[Presence\|immersion]]）与显性混合（Mixed） | 区分思维技能显性教授程度与学科知识架构关系，混合模式实证效果最优。[[Argument_Abrami_2015_RER\|(Abrami et al., 2015, pp. 280–281)]] |
-> | **Cambridge Assessment 框架** | 论证分析、信息相关性判断、主张与解释评价、论证建构和有理由的决策 | 适合考试任务设计，明确把阅读理解、问题解决、创造和三段论置于构念边缘或外部。[[Argument_Hughes_2014_JRIE\|(Hughes, 2014, p. 33)]] |
+> | **[[Cambridge Assessment International Education\|Cambridge Assessment]] 框架** | 论证分析、信息相关性判断、主张与解释评价、论证建构和有理由的决策 | 适合考试任务设计，明确把阅读理解、问题解决、创造和三段论置于构念边缘或外部。[[Argument_Hughes_2014_JRIE\|(Hughes, 2014, p. 33)]] |
 > | **修订版 Bloom 分类法** | 记忆、理解、应用、分析、评价和创造 | 提供命令词层级；后三类可指示批判性或高阶思维，但行动词本身不能证明思维质量。[[Argument_Hughes_2014_JRIE\|(Hughes, 2014, pp. 33–35)]] |
 > | **[[World Bank\|世界银行]] Teach [[Classroom Observation\|课堂观察]]框架** | 开放式提问（6.1）、实质性思维任务（6.2）与学生主动探究（6.3） | 聚焦发展中国家初等教育微观课堂，打破死记硬背定势；确立死记硬背（低）、浅层匹配（中）与实质分析（高）三阶行为锚点。[[Argument_WorldBank_2019_Teach\|(World Bank Group, 2019, pp. 26–27)]] |
 
@@ -345,7 +351,7 @@ updated: 2026-12-15
 > | **操作化与效度** | 目标与评估须充分覆盖构念，高等教育普遍面临增益匮乏与评价断裂 | 课程审查、[[Learning Gain\|学习增益]]评估、效度研究 | Hughes; Zemplén; Bergeron & Rogers; Bok; Arum & Roksa; Huber & Kuncel; Bouckaert |
 > | **认知动力** | 评价论是触发批判性思维论辩的[[Epistemology\|认识论]]引擎，认识论干预对高阶批判论证产生最强因果促进并确立基础教育黄金窗口 | 成人思维发展、批判动机缺失、基础教育认识论课程 | [[Deanna Kuhn\|Kuhn]]; [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] |
 > | **人机[[Epistemological Vigilance\|认识论警觉]]** | 维持认识论摩擦与双轨支架是防止 AI 诱发认知卸载、激活批判性审验的核心机制；在对抗辩论与多源互证中，AI 偶尔犯错反而能激发深层证据评估与反思 | 人机协同探究、科学解释建构与高等教育 AI 整合 | [[Argument_Li_2026_CEAI\|Li et al. (2026)]]; Strobl et al. (2024); Fan et al. (2025); [[Argument_Zhao_2025_JIntell\|Zhao et al. (2025)]]; [[Argument_Han_Gutierez_2026_IJSE\|Han and Gutierez (2026)]] |
-> | **政治经济与民主批判** | 知识经济社会想象将批判性思维窄化为劳动力市场工具，微观课程组织分化为阶层特权理性与应试规训技术 | 全球教育治理、知识经济话语解构与社会再生产批判 | [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy\|Rizvi and Lingard (2009, p. 446)]]; Kenway et al. (2006); [[Argument_Lim_2015_CurricInq\|Lim and Apple (2015)]] |
+> | **政治经济与民主批判** | 知识经济社会想象将批判性思维窄化为劳动力市场工具，微观课程组织分化为阶层特权理性与应试规训技术 | 全球教育治理、知识经济话语解构与[[Social Reproduction\|社会再生产]]批判 | [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy\|Rizvi and Lingard (2009, p. 446)]]; Kenway et al. (2006); [[Argument_Lim_2015_CurricInq\|Lim and Apple (2015)]] |
 
 ---
 
@@ -387,7 +393,7 @@ updated: 2026-12-15
 > > 争论集中于批判性思维对[[Ways of Knowing|认知方式]]与文化预设的普遍检验是否会动摇宗教权威与本土历史叙事。
 > >
 > > - **进步主义与跨文化反思立场** 主张借由[[Theory of Knowledge|知识论]]等课程培养反思性与可[[Falsification|证伪]]意识，消除教条主义、刻板印象与威权教育模式。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
-> > - **美国保守主义防御立场** 批评将宗教信仰视为可能引发偏见的认知方式冲击犹太-基督教自然秩序，拒绝以批判视角审视美国自身的资源消耗与历史问题。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **美国保守主义防御立场** 批评将宗教信仰视为可能引发偏见的认知方式冲击犹太-基督教[[Natural Order|自然秩序]]，拒绝以批判视角审视美国自身的资源消耗与历史问题。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 > [!critique-method] 分类与测量风险
 > - **清单化还原** 将程序性且细腻的思维过程压缩为行动词，容易忽略倾向、视角、领域标准和任务语境。同一命令词的出现不能单独证明批判性思维已经发生。[[Argument_Hughes_2014_JRIE|(Hughes, 2014, pp. 34–35)]]
@@ -538,5 +544,5 @@ updated: 2026-12-15
 > - **[[Critical Thinking Assessment|批判性思维测评]]与测量方法学** 参见专门概念条目 [[Critical Thinking Assessment|批判性思维测评]]，该条目系统整合了从心理测量学客观测试（[[Watson-Glaser Critical Thinking Appraisal|WGCTA]]/[[California Critical Thinking Skills Test|CCTST]]）、自陈倾向[[Questionnaire|问卷]]（[[California Critical Thinking Disposition Inventory|CCTDI]]/[[Critical Thinking Strategies Scale|CTSS]]）到校本真实性[[Scoring Rubrics|评分量规]]（VALUE/[[CALOHEE Project|CALOHEE]]）的工具谱系、共同方法变异机制及形成性[[Formative Assessment|促学评价]]生态。
 > - **初等教育微观[[Classroom Observation|课堂观察]]与批判性思维[[Operationalization|操作化]]** [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] 在中低收入国家课堂观察工具 Teach 中将批判性思维操作化为开放式追问、实质性思维任务与学生主动提问三大微观行为，建立了区分[[Rote Learning|死记硬背]]与深层[[Content Analysis|内容分析]]的学科教学锚点。
 > - **批判反思与保守传统冲突** [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] 剖析 IB 通过知识论培养跨学科批判性思维，因动摇宗教权威与[[American Exceptionalism|美国例外]]心态而遭美国保守派抵制。
-> - **非西方学习者的认识论冲突** [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] 考察澳洲 IB 学校中韩国学生的课堂体验，揭示以西方理性与质疑权威为核心的批判性思维教学对非西方背诵学习传统造成的文化失调。
+> - **非[[Western Learner|西方学习者]]的认识论冲突** [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] 考察澳洲 IB 学校中韩国学生的课堂体验，揭示以西方理性与质疑权威为核心的批判性思维教学对非西方背诵学习传统造成的[[Cultural Dissonance|文化失调]]。
 

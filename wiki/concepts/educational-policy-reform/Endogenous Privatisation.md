@@ -10,7 +10,7 @@ aliases:
 summary: "由斯蒂芬·鲍尔与德博拉·尤德尔界定的教育私有化核心形态，特指公立教育体系在维持公有产权名义下内部运作的企业化与市场化转型。通过引入新公共管理技术、以考代评绩效问责、生均经费竞争、家长择校准市场以及使用者付费，将公立学校改组为自负盈亏的商业经营实体，并在高等教育中表现为依赖国际留学生学费维持生存的永久企业化。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 34
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Champ]]"
   - "[[Neoliberalism]]"
+  - "[[International Baccalaureate]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Organizational Culture]]"
@@ -61,10 +62,11 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
   - "[[Argument_Olmos_Torres_2009_StateTheories]]"
   - "[[Argument_Rizvi_2022_Springer]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-11-19
+updated: 2026-12-16
 ---
 
 ---
@@ -105,7 +107,7 @@ updated: 2026-11-19
 > - **自负盈亏的法人化管理** 将中央和地方行政权力下放至学校基层理事会或校董会（如新西兰《明日之学校》改革），推行整笔预算包干（Bulk Funding），迫使校长转型为自担财政风险的企业经理人。
 > - **量化[[Performance Indicators|绩效指标]]与以考代评问责** 依托标准化[[High-Stakes Testing|高利害测验]]建立公开绩效排行榜，以测验分数和升学指标决定学校声誉与教师评级，将复杂的育人过程简化为可统计的产出数值。
 > - **成本转嫁与使用者自费（Cost-Shifting & User Fees）** 缩减学校经常性公费配额，允许学校向学生家庭收取课本费、实验费、赞助费与活动自费项目，将公共财政责任转嫁给私人家庭。
-> - **留学生学费吸纳驱动的高教企业化** 在公立高等教育中，依赖招收全额付费的国际留学生弥补国内财政紧缩，倒逼大学全面推行海外商业营销、学院利润中心核算与排名竞争。
+> - **留学生学费吸纳驱动的高教企业化** 在公立高等教育中，依赖招收全额付费的国际留学生弥补国内财政紧缩，促使大学全面推行海外商业营销、学院利润中心核算与排名竞争。
 
 > [!logic-map]- 公立学校内部企业化运作机制
 > ```mermaid
@@ -146,7 +148,7 @@ updated: 2026-11-19
 
 ---
 
-> [!concept-proposition] 命题四｜跨国留学生学费吸纳倒逼公立高等教育走向不可逆的永久性内生企业化
+> [!concept-proposition] 命题四｜跨国留学生学费吸纳推动公立高等教育走向不可逆的永久性内生企业化
 > **高教国际化与财政依赖维度** 探讨高校对海外生源市场的依赖如何锁死公立大学的商业运作轨道。
 
 > [!claim] [[Fazal Rizvi|Rizvi, F.]]
@@ -206,7 +208,7 @@ updated: 2026-11-19
 > | [[New Public Management]] | 概念 | 理论与管理工具基础，为内生私有化提供绩效考评、以考代评与目标管理的具体技术。 |
 > | [[School Choice]] | 概念 | 准市场机制的操作手段，通过赋予家长选校自由激化公立学校间的生均经费竞争。 |
 > | [[Internationalization of Higher Education]] | 概念 | 在高等教育领域体现内生私有化的关键[[Champ\|场域]]，留学生全额学费成为企业化运作核心推力。 |
-> | [[Stephen Ball]] | 人物 | 奠基者，与尤德尔共同提出内生私有化概念并深入剖析绩效[[Performativity\|表演性]][[Disciplina and Doctrina\|规训]]。 |
+> | [[Stephen Ball]] | 人物 | 提出者，与尤德尔共同提出内生私有化概念并深入剖析绩效[[Performativity\|表演性]][[Disciplina and Doctrina\|规训]]。 |
 > | [[Fazal Rizvi]] | 人物 | 批判学者，系统论证留学生学费市场驱动下公立大学不可逆的永久性内生私有化。 |
 > | [[Tomorrow's Schools Reforms]] | 政策事实 | 全球最具代表性的公立基础教育内生私有化与校董会法人化激进改革案例。 |
 
@@ -216,3 +218,4 @@ updated: 2026-11-19
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 系统剖析新西兰公立教育三十年来从《明日之学校》内生分权自负盈亏向外部服务承包演进的全景历程。
 > - [[Argument_Rizvi_2022_Springer|Rizvi (2022)]] — 详尽解构[[Internationalization of Higher Education|高等教育国际化]]、全球生源竞争与西方公立大学永久性内生私有化之间的因果联动机制。
 > - [[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009)]] — 阐释使用者自费、以考代评等内生管理技术在[[Neoliberalism|新自由主义]]国家转嫁公共开支中的阶级控制功能。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 援引鲍尔与尤德尔“内生性私有化”框架，剖析政府以公款在公立学校内部并行设立[[International Baccalaureate|国际文凭]]轨道的公私合作模式（p. 600）。

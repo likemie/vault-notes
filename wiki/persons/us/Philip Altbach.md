@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 32
+person_related_count: 35
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -29,9 +29,12 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Paradigm]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
+  - "[[Internationalism]]"
   - "[[Knowledge Production]]"
   - "[[Epistemology]]"
   - "[[Academic Freedom]]"
+  - "[[Global Perspectives]]"
+  - "[[Brain Drain]]"
   - "[[Neoliberalism]]"
   - "[[Champ]]"
   - "[[Knowledge-Based Economy]]"
@@ -66,7 +69,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-01
-updated: 2026-12-01
+updated: 2026-12-16
 ---
 
 ---
@@ -87,7 +90,7 @@ updated: 2026-12-01
 > - **1941** 出生于美国伊利诺伊州芝加哥。
 > - **1966** 在芝加哥大学获得教育学与社会学博士学位，博士期间深入考察印度学生运动与高等教育政治，奠定跨国比较与学生能动性研究基础。
 > - **1978–1988** 担任国际顶级期刊《比较教育评论》（CER）主编长达十年，在此期间秉持包容开放的办刊方针，大力扶持[[Qualitative Research|质性研究]]、[[Critical Theory|批判理论]]与全球南方学者的发声，见证并助推了比较教育学[[Paradigm|范式]]多元化。
-> - **1989–1990** 当选[[Comparative and International Education Society|比较与国际教育学会]]（CIES）会长，发表著名的就职演说，倡导在全球化背景下重建国际主义学术正义。
+> - **1989–1990** 当选[[Comparative and International Education Society|比较与国际教育学会]]（CIES）会长，发表著名的就职演说，倡导在全球化背景下重建[[Internationalism|国际主义]]学术正义。
 > - **1991** 在《比较教育评论》发表专文《比较教育的趋势》（*Trends in Comparative Education*），系统梳理学科后功能主义时代的智识版图。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 155)]]
 > - **1994** 在波士顿学院创办国际高等教育中心（Center for International Higher Education, CIHE），创办《国际高等教育》（*International Higher Education*, IHE）资讯季刊，使其成为全球高等教育政策研究与学术领袖交流的最具影响力网络。
 
@@ -103,8 +106,8 @@ updated: 2026-12-01
 >   - **关键概念／方法** 范式多元化、[[Epistemology|认识论]]重构、质性[[Ethnography|民族志]]。
 >   - **阶段转向** 从单纯的国别个案考察上升为对全学科知识生产生态与学术潮流的宏观反思。
 > - **2000s–至今 — 全球大学卓越狂热与国际[[Academic Capitalism|学术资本主义]]批判** 批判跨国大学商业化排名与世界一流大学（World-Class Universities）迷思，呼吁捍卫大学作为公共利益机构的社会契约与[[Academic Freedom|学术自由]]。
->   - **代表著作** *World Class Worldwide* (2007); *The Road to Academic Excellence* (2011); *Global Perspectives on Higher Education* (2016)。
->   - **关键概念／方法** 世界一流大学、智力流失（Brain Drain）与智力循环（Brain Circulation）、学术卓越悖论。
+>   - **代表著作** *World Class Worldwide* (2007); *The Road to Academic Excellence* (2011); *[[Global Perspectives]] on Higher Education* (2016)。
+>   - **关键概念／方法** 世界一流大学、[[Brain Drain|智力流失]]（Brain Drain）与智力循环（Brain Circulation）、学术卓越悖论。
 >   - **阶段转向** 全面迎战[[Neoliberalism|新自由主义]]绩效主义，构建捍卫全球南方大学学术生态的规范性理论框架。
 
 ---

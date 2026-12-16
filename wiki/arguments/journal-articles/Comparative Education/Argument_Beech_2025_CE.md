@@ -26,6 +26,7 @@ related_concepts:
   - "[[Platformisation of Education]]"
   - "[[Datafication of Education]]"
   - "[[Anticipatory Governance]]"
+  - "[[Ecological Justice]]"
   - "[[Shape-Shifting]]"
   - "[[Posthumanism]]"
   - "[[Sympoiesis]]"
@@ -105,14 +106,14 @@ sources:
   - "[[sources/Beech_2025_CE/Beech_2025_CE|Beech_2025_CE]]"
 status: draft
 created: 2026-12-09
-updated: 2026-12-12
+updated: 2026-12-16
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Beech_2025_CE"
 argument_key: "Argument_Beech_2025_CE"
 argument_display_title: "Stretching spatial theories in comparative education: New approaches for challenging times"
 argument_kind: "journal-article"
-argument_related_count: 74
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -134,7 +135,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 2014 年以来比较教育与教育社会学中的空间理论进展，以及平台化、数字化与数据化（[[Platformisation of Education|Platformisation]], Digitisation, and [[Datafication of Education|Datafication]]，PDD）、教育治理转型和全球危机三大当代议题。
 > - **张力** 过去十年教育研究虽广泛引入空间视角，但对空间概念的理论界定仍不够显明，且常将空间与时间割裂、把非人类局限于人造技术工具而忽略自然生态能动性。
-> - **贡献** 系统拆解三种前沿空间理论进路，并借由丰富跨国政策、数字平台与生态危机案例示范它们如何协同揭示新型权力拓扑、实时[[Anticipatory Governance|预期治理]]与行星生态正义代价。
+> - **贡献** 系统拆解三种前沿空间理论进路，并借由丰富跨国政策、数字平台与生态危机案例示范它们如何协同揭示新型权力拓扑、实时[[Anticipatory Governance|预期治理]]与行星[[Ecological Justice|生态正义]]代价。
 
 ---
 

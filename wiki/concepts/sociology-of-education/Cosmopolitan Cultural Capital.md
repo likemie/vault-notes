@@ -7,7 +7,7 @@ aliases:
 summary: "以对宗主国文化与高声望语言的排他性占有为核心的文化资本形式，表面呈现为跨文化开放素养，实则依托文化纯洁性边界在本地教育与劳动力市场中维系中上阶层的社会与种族区隔。"
 type: concept
 domain: "sociology-of-education"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Intercultural Understanding]]"
   - "[[Global Middle Class]]"
   - "[[Document]]"
+  - "[[Curricular Markets]]"
   - "[[Discourse]]"
   - "[[Theoretical Standpoint]]"
 related_theories:
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-12-15
 > **历史延续与社会区隔** 探讨世界主义教育选项如何嵌入殖民时期形成的课程等级与种族隔离结构，从而在当代继续行使合法化社会不平等的功能。
 
 > [!claim] Windle, J. & Maire, Q.
-> **去历史化的全球流动假设之盲区** 既有的[[Global Middle Class|全球中产阶级]][[Document|文献]]往往将世界主义视作因应跨国企业流动而新生的功能性适应技能（Ball, 2010; Beck, 2004）。通过对澳大利亚和巴西殖民史与教育结构的比较溯源可见，中产阶级对“世界主义”文化符号的追求早在民族国家建立前便已成形：殖民地精英通过培养宗主国礼仪与欧洲语言（法语、葡萄牙语、英语）来隔离本地原住民与下层群体。当代 [[IB Diploma Programme|IB 文凭项目]]在澳大利亚白人高社经私立学校的集中，以及巴西高收费双语学校凭借学费壁垒实现的白人中产阶级种族封闭，均表明世界主义文化资本本质上是文化纯洁性议程在当代课程市场中的延续。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
+> **去历史化的全球流动假设之盲区** 既有的[[Global Middle Class|全球中产阶级]][[Document|文献]]往往将世界主义视作因应跨国企业流动而新生的功能性适应技能（Ball, 2010; Beck, 2004）。通过对澳大利亚和巴西殖民史与教育结构的比较溯源可见，中产阶级对“世界主义”文化符号的追求早在民族国家建立前便已成形：殖民地精英通过培养宗主国礼仪与欧洲语言（法语、葡萄牙语、英语）来隔离本地原住民与下层群体。当代 [[IB Diploma Programme|IB 文凭项目]]在澳大利亚白人高社经私立学校的集中，以及巴西高收费双语学校凭借学费壁垒实现的白人中产阶级种族封闭，均表明世界主义文化资本本质上是文化纯洁性议程在当代[[Curricular Markets|课程市场]]中的延续。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
 
 ---
 

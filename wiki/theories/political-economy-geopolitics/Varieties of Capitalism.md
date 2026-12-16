@@ -13,7 +13,7 @@ aliases:
 summary: "彼得·A·霍尔与戴维·索斯基斯于2001年提出的比较政治经济学经典分析框架；以企业为核心协调主体，将发达资本主义划分为自由市场经济体（LMEs）与协调型市场经济体（CMEs），强调金融、劳资、职业培训与公司治理间的跨领域制度互补性；施特雷克与希伦等学者后续批判其功能主义与超稳定假定，揭示两类体制在制度互补性遮蔽下共同走向渐进自由化的演化轨迹。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 34
+theory_related_count: 36
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Liberalization]]"
   - "[[Corporate Education]]"
   - "[[Apprenticeship]]"
+  - "[[Horizontal Coordination]]"
   - "[[Corporate University]]"
   - "[[Patient Capital]]"
   - "[[Feedback]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[University-Industry Collaboration]]"
   - "[[Causal Over-determination]]"
 related_theories:
+  - "[[Convergence Theory in Comparative Education]]"
   - "[[Historical Institutionalism]]"
   - "[[Theory of Gradual Institutional Change]]"
   - "[[Academic Capitalism]]"
@@ -66,14 +68,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-18
-updated: 2026-12-07
+updated: 2026-12-16
 ---
 
 ---
 
 > [!theory-position] 理论定位
 > - **解释对象** 发达资本主义国家在企业治理、劳资关系、金融体系、职业技能形成与产业竞争优势方面的持久制度差异。
-> - **理论问题** 回应 20 世纪末全球化趋同论（Convergence Thesis）的预言：新古典经济学假定跨国贸易竞争与资本自由流动必将抹平制度多样性，迫使所有国家向低成本、去管制的英美自由市场[[Paradigm|范式]]趋同；该理论解释了为何欧洲大陆与东亚的非市场协调机制能够维持长周期制度韧性。
+> - **理论问题** 回应 20 世纪末全球化[[Convergence Theory in Comparative Education|趋同论]]（Convergence Thesis）的预言：新古典经济学假定跨国贸易竞争与资本自由流动必将抹平制度多样性，迫使所有国家向低成本、去管制的英美自由市场[[Paradigm|范式]]趋同；该理论解释了为何欧洲大陆与东亚的非市场协调机制能够维持长周期制度韧性。
 > - **理论类型** 比较政治经济学制度[[Analytic Framework|分析框架]]与生产体制解释理论。
 > - **知识位置** 比较政治经济学（Comparative Political Economy）核心范式，融合了[[Historical Institutionalism|历史制度主义]]对正式机构演进的考察与理性选择制度主义的微观博弈视角；在制度变迁脉络中，其静态互补性假定构成了[[Theory of Gradual Institutional Change|渐进制度变迁理论]]反思与批判的核心学术靶标。
 
@@ -91,7 +93,7 @@ updated: 2026-12-07
 > [!dev-timeline] 理论版本与贡献
 > - **2001 年 — 原初建构** 霍尔与索斯基斯确立 LME 与 CME 二元类型学，提出[[Institutional Complementarity|制度互补性]]（Institutional Complementarities）与比较制度优势（Comparative Institutional Advantage）概念。
 > - **2005 年 — 动态变迁批判与内生[[Liberalization|自由化]]转向（[[Argument_Streeck_Thelen_2005_OUP|Streeck & Thelen, 2005]]）** [[Wolfgang Streeck|沃尔夫冈·施特雷克]]与[[Kathleen Thelen|凯瑟琳·希伦]]系统批判 VoC 将制度互补性等同于自我强化的超稳定功能主义均衡，指出两类体制在制度表面延续的假象下，实际均经历了通过分层、漂移与转换推动的深刻自由化，将制度研究由静态类型学引向渐进变迁动态学。
-> - **2007 年 — 双元技能形成体制的当代挑战与渐进自适应调适（[[Argument_Thelen_2007_RegGov|Thelen, 2007]]）** 希伦实证检视作为 CME 典范的德国双元制职业培训体系面临的培训成本攀升、东德制造业萎缩与服务业吸纳不足多重挑战，评估 2005 年《联邦职业教育法》改革在赋予企业模块化弹性与公立学校分担成本上的妥协，证实协调型市场体制依靠主动的政治维护而非机械自发均衡维系其制度互补性与比较优势。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 248–250, 254–257)]]
+> - **2007 年 — 双元技能形成体制的当代挑战与渐进自适应调适（[[Argument_Thelen_2007_RegGov|Thelen, 2007]]）** 希伦实证检视作为 CME 典范的[[German Dual Education System|德国双元制]]职业培训体系面临的培训成本攀升、东德制造业萎缩与服务业吸纳不足多重挑战，评估 2005 年《联邦职业教育法》改革在赋予企业模块化弹性与公立学校分担成本上的妥协，证实协调型市场体制依靠主动的政治维护而非机械自发均衡维系其制度互补性与比较优势。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 248–250, 254–257)]]
 > - **2017 年 — 高等教育与[[Academic Capitalism|学术资本主义]]跨国多样性扩展（[[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al., 2017]]）** 舒尔策-克[[Ben Levin|莱文]]等学者将 VoC 框架引入高等教育领域，揭示[[Academic Capitalism|学术资本主义]]如何映射国家生产体制类型：美国（LME）呈现激进的市场化与学生贷款金融化，德国（保守协调）在学费政策上遭遇社会自组织反弹并撤销改革，挪威（社会民主协调）则依托强国家供给维系公共教育韧性，论证制度互补性与合法性框架塑造的强[[Path Dependence|路径依赖]]。
 > - **2022 年 — [[Corporate Education|企业教育]]跨国化与组织架构映射（[[Argument_Hartmann_2022_CorporateEducation|Hartmann, 2022]]）** 哈特曼将 VoC 与跨国公司（Multinational Corporations, MNCs）产业组织学结合，证实德国等 CME 企业的初始职业教育与培训（Initial Vocational Education and Training, IVET）双元[[Apprenticeship|学徒制]]深嵌于母国制度网络，在跨国移植中屡遭失败；而美英 LME 企业依托商品化市场逻辑在[[Corporate Education|企业教育]]全球化中占据主导地位。
 > - **2022 年 — CME 双元制职教在数字化转型中的协调韧性** [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] 将 VoC 理论运用于德瑞两国双元制技能形成体系，指出两国作为典型协调型市场经济体（CMEs），在应对数字化技术冲击时依靠行业协会、企业与公共部门的非市场协同机制，有效克服个体企业技能投资中的搭便车困境，在维持传统生产体制优势的同时推动资格标准适应性更新。
@@ -113,7 +115,7 @@ updated: 2026-12-07
 ---
 
 > [!theory-proposition] 命题一｜企业协调方式的分野确立自由市场与协调市场两类理想生产体制
-> 在生产体制分析中，经济体系的比较优势根植于企业解决跨部门协调难题的制度基础设施。在自由市场经济体（LMEs）中，企业主要依靠竞争性市场信号和完备合同来协调与员工、股东、供应商及客户的关系；在协调型市场经济体（CMEs）中，企业则主要依赖非市场关系网络、跨组织协作与战略性协商。二者的微观协调差异延伸至跨国公司（MNCs）的组织形态中：源于 LMEs 的跨国企业多呈现高集中、低本地响应的“国际型 MNCs”，依赖标准化产品与市场化服务；源于 CMEs 的跨国企业则多呈现低整合、高本地自主权的“联邦型 MNCs”。[[Argument_Hartmann_2022_CorporateEducation|(Hartmann, 2022, pp. 184–188)]]
+> 在生产体制分析中，经济体系的比较优势根植于企业解决[[Horizontal Coordination|跨部门协调]]难题的制度基础设施。在自由市场经济体（LMEs）中，企业主要依靠竞争性市场信号和完备合同来协调与员工、股东、供应商及客户的关系；在协调型市场经济体（CMEs）中，企业则主要依赖非市场关系网络、跨组织协作与战略性协商。二者的微观协调差异延伸至跨国公司（MNCs）的组织形态中：源于 LMEs 的跨国企业多呈现高集中、低本地响应的“国际型 MNCs”，依赖标准化产品与市场化服务；源于 CMEs 的跨国企业则多呈现低整合、高本地自主权的“联邦型 MNCs”。[[Argument_Hartmann_2022_CorporateEducation|(Hartmann, 2022, pp. 184–188)]]
 
 > [!example|notitle]
 > 在跨国企业治理与[[Corporate University|企业大学]]建设中，美资跨国企业习惯于将员工技能培训视为可在竞争市场上自由外包采购的标准商品，从而在全球教育培训市场中形成先发垄断；欧陆德系跨国企业则倾向在海外分支复制内部治理与伙伴网络，赋予当地管理层极高自主权。

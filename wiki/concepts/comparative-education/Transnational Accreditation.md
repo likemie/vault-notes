@@ -9,7 +9,7 @@ aliases:
 summary: "跨越单一主权国家教育管辖边界的外部质量背书机制，包括国际私立课程机构（如国际文凭组织、剑桥大学国际考评部）对公立学校项目授予的正式跨国认证，以及经济合作与发展组织通过国际学生评估项目（PISA）对国家教育体系授予的象征性准跨国认证。"
 type: concept
 domain: "comparative-education"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -32,8 +32,8 @@ related_concepts:
   - "[[Mimesis]]"
   - "[[Scientific Literacy]]"
   - "[[Global Competence]]"
+  - "[[Scripted Curriculum]]"
   - "[[Bilingual Programs]]"
-  - "[[National Innovation System]]"
   - "[[Neoliberalism]]"
   - "[[School Vouchers]]"
   - "[[English as a Medium of Instruction]]"
@@ -41,31 +41,32 @@ related_concepts:
   - "[[Champ]]"
   - "[[Policy Borrowing]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Multiple Correspondence Analysis]]"
 related_instruments: []
 related_persons:
   - "[[Pierre Bourdieu]]"
   - "[[Gita Steiner-Khamsi]]"
   - "[[Leonora Dugonjić-Rodwin]]"
 related_facts:
+  - "[[Cambridge Assessment International Education]]"
   - "[[OECD]]"
   - "[[PISA]]"
   - "[[Nazarbayev Intellectual Schools]]"
   - "[[Bill & Melinda Gates Foundation]]"
-  - "[[CORE Education]]"
   - "[[International Standards School Scheme in Indonesia]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
 
 > [!def] Transnational Accreditation
-> **跨国认证（Transnational Accreditation）** 是指跨越单一主权国家教育管辖边界，由国际私立教育提供方或跨国治理机构对公立学校课程项目或整套国家教育体系授予质量背书与资质承认的制度安排。在学校与项目层面，该机制表现为政府出资引入[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）或剑桥大学国际考评部（Cambridge Assessment [[International Education]], CAIE）等私立机构的课程与考评标准，使公立学校获得跨国认可的文凭轨道或“国际标准”资格；在国家系统层面，该机制则表现为[[OECD|经济合作与发展组织]]（[[OECD]]）通过[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）脱离各国国家课程，以全球二十一世纪技能指标为高绩效教育体系提供象征性的准跨国认证（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 595–596, 603–604]]）。
+> **跨国认证（Transnational Accreditation）** 是指跨越单一主权国家教育管辖边界，由国际私立教育提供方或跨国治理机构对公立学校课程项目或整套国家教育体系授予质量背书与资质承认的制度安排。在学校与项目层面，该机制表现为政府出资引入[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）或[[Cambridge Assessment International Education|剑桥大学国际考评部]]（Cambridge Assessment [[International Education]], CAIE）等私立机构的课程与考评标准，使公立学校获得跨国认可的文凭轨道或“国际标准”资格；在国家系统层面，该机制则表现为[[OECD|经济合作与发展组织]]（[[OECD]]）通过[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）脱离各国国家课程，以全球二十一世纪技能指标为高绩效教育体系提供象征性的准跨国认证（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 595–596, 603–604]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 认证权威从民族国家教育行政部门向跨国私立课程提供方与国际测评机构发生部分转移，赋予受认证学校或国家体系较高的符号价值。
@@ -86,7 +87,7 @@ updated: 2026-12-15
 
 > [!case] 跨国认证嵌入公立体系的代表性国别实践
 > - **美国与西班牙（地方公立嵌入）** 2008–2009 学年美国占全球[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）学校逾三分之一且近 91% 为地方公立学校，佛罗里达州甚至向教师发放每名达标学生 50 美元奖金；西班牙自 1980 年代中期起公私立 IB 校保持均衡，马德里市政府出资减轻候选公立校的入会负担（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 597–599]]）。
-> - **厄瓜多尔与日本（中央主导与语言调适）** 厄瓜多尔在曾任基多 IB 校长的教育部长劳尔·瓦列霍推动下将 IB 纳入国家公立体系，但因财政与师资紧缺被迫采用无选课自由的脚本化课程（scripted curriculum）；日本则因英语壁垒迫使 IBO 将原定纯英语方案调整为英日[[Bilingual Programs|双语项目]]（Yamamoto, 2016）。
+> - **厄瓜多尔与日本（中央主导与语言调适）** 厄瓜多尔在曾任基多 IB 校长的教育部长劳尔·瓦列霍推动下将 IB 纳入国家公立体系，但因财政与师资紧缺被迫采用无选课自由的脚本化课程（[[Scripted Curriculum|scripted curriculum]]）；日本则因英语壁垒迫使 IBO 将原定纯英语方案调整为英日[[Bilingual Programs|双语项目]]（Yamamoto, 2016）。
 > - **印度尼西亚、哈萨克斯坦与蒙古（改革枢纽试点）** 印尼 2003–2013 年设立 1,339 所国际标准学校并要求获得 OECD 成员国机构认证，最终因公平争议被裁定违宪；哈萨克斯坦（21 所[[Nazarbayev Intellectual Schools|纳扎尔巴耶夫智力学校]]）与蒙古（3 所剑桥标准实验校）同样面临溢出实效缺乏实证检验的质疑。
 
 ---
@@ -114,7 +115,7 @@ updated: 2026-12-15
 > | [[Candidate Capital\|考生资本]] | 概念 | 衡量学校在跨国认证[[Champ\|场域]]中符号与经济地位分化的核心资本维度。 |
 > | [[New Public Management\|新公共管理]] | 概念 | 促成国家角色转向监管并引入市场竞争与外部认证的治理背景。 |
 > | [[Global Citizenship\|全球公民]] | 概念 | 跨国认证课程与 PISA 全球胜任力框架共同诉诸的核心教育理念。 |
-> | [[Leonora Dugonjić-Rodwin\|莱奥诺拉·杜戈尼奇-罗德温]] | 人物 | 运用社会学场域与多重对应分析揭示 IB 跨国认证符号经济结构的学者。 |
+> | [[Leonora Dugonjić-Rodwin\|莱奥诺拉·杜戈尼奇-罗德温]] | 人物 | 运用社会学场域与[[Multiple Correspondence Analysis\|多重对应分析]]揭示 IB 跨国认证符号经济结构的学者。 |
 > | [[Gita Steiner-Khamsi\|吉塔·施泰纳-卡姆西]] | 人物 | 从比较[[Policy Borrowing\|政策借用]]与公私合作视角剖析跨国认证扩散机制的学者。 |
 > | [[PISA]] | 事实 | 在国家教育体系层面发挥象征性准跨国认证功能的大型国际学生评估项目。 |
 > | [[OECD]] | 事实 | 主导 PISA 并通过去课程化的全球技能指标行使跨国符号背书权力的国际组织。 |

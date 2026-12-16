@@ -8,9 +8,9 @@ aliases:
 summary: "运用系统策略与数据库工具从多元渠道定位、筛选和获取相关研究文献的操作性环节（Creswell & Creswell, 2022; Cohen et al., 2011）；服务于理论框架构建与信效度支撑，数字化搜索与平衡前沿经典的知识热点架构显著拓宽了学术共同体记忆并促进重大突破（Wang & Barabási, 2021）。"
 type: concept
 domain: "research-methodology"
-related_count: 109
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 111
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - source/textbook
@@ -44,6 +44,8 @@ related_concepts:
   - "[[Normal School]]"
   - "[[Inclusive Education]]"
   - "[[Distance Education]]"
+  - "[[Sage]]"
+  - "[[Academic Press]]"
   - "[[Reliability]]"
   - "[[Variable]]"
   - "[[Cumulative Innovation]]"
@@ -135,7 +137,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -336,7 +338,7 @@ updated: 2026-12-15
 > |---|---|
 > | [Academic Psychiatry](https://link.springer.com/journal/40596) | Springer；ISSN: 1042-9670 / eISSN: 1545-7230；Psychiatry / Education & Educational Research |
 > | [Academy of Management Learning & Education](http://aom.org/amle/) | Acad Management；ISSN: 1537-260X / eISSN: 1944-9585；Education & Educational Research / Management |
-> | [Active Learning in Higher Education](http://alh.sagepub.com/) | Sage Publications Inc；ISSN: 1469-7874 / eISSN: 1741-2625；Education & Educational Research |
+> | [Active Learning in Higher Education](http://alh.sagepub.com/) | [[Sage]] Publications Inc；ISSN: 1469-7874 / eISSN: 1741-2625；Education & Educational Research |
 > | [Adult Education Quarterly](http://www.sagepub.com/journals/Journal200765/title) | Sage Publications Inc；ISSN: 0741-7136 / eISSN: 1552-3047；Education & Educational Research |
 > | [Advances in Health Sciences Education](https://www.springer.com/journal/10459) | Springer；ISSN: 1382-4996 / eISSN: 1573-1677；Education & Educational Research |
 > | [AERA Open](https://us.sagepub.com/en-us/nam/journal/aera-open) | Sage Publications Inc；eISSN: 2332-8584；Education & Educational Research |
@@ -384,7 +386,7 @@ updated: 2026-12-15
 > | [Compare-a Journal of Comparative and International Education](http://www.tandfonline.com/toc/ccom20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0305-7925 / eISSN: 1469-3623；Education & Educational Research |
 > | [Computer Assisted Language Learning](https://www.tandfonline.com/toc/ncal20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 0958-8221 / eISSN: 1744-3210；Education & Educational Research / Linguistics |
 > | [Computers & Education](https://www.journals.elsevier.com/computers-and-education) | Pergamon-Elsevier Science Ltd；ISSN: 0360-1315 / eISSN: 1873-782X；Education & Educational Research |
-> | [Contemporary Educational Psychology](https://www.journals.elsevier.com/contemporary-educational-psychology) | Academic Press Inc Elsevier Science；ISSN: 0361-476X / eISSN: 1090-2384；Psychology, Educational |
+> | [Contemporary Educational Psychology](https://www.journals.elsevier.com/contemporary-educational-psychology) | [[Academic Press]] Inc Elsevier Science；ISSN: 0361-476X / eISSN: 1090-2384；Psychology, Educational |
 > | [Creativity Research Journal](https://www.tandfonline.com/toc/hcrj20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1040-0419 / eISSN: 1532-6934；Psychology, Educational / Psychology, Multidisciplinary |
 > | [Critical Studies in Education](https://www.tandfonline.com/toc/rcse20/current) | Routledge Journals, Taylor & Francis Ltd；ISSN: 1750-8487 / eISSN: 1750-8495；Education & Educational Research |
 > | [Croatian Journal of Education-Hrvatski Casopis Za Odgoj I Obrazovanje](https://portal.issn.org/resource/ISSN/1848-5189) | Fac Teacher Education；ISSN: 1848-5189 / eISSN: 1848-5197；Education & Educational Research；语种：Croatian |

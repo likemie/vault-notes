@@ -9,9 +9,9 @@ subtype: organization
 region: multi
 fact_region: "multi"
 fact_kind: "organization"
-fact_related_count: 16
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 22
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: "政府间国际组织"
 headquarters: "曼谷（泰国）"
@@ -23,9 +23,15 @@ tags:
   - regional-cooperation
   - region/southeast-asia
 related_concepts:
+  - "[[Regionness]]"
   - "[[Student Mobility]]"
   - "[[ASEAN Way]]"
   - "[[State Educational Sovereignty]]"
+  - "[[Educational Space]]"
+  - "[[Paradigm]]"
+  - "[[Heterogeneity]]"
+  - "[[Epistemology]]"
+  - "[[Global Regionalisms]]"
 related_theories:
   - "[[Comparative Regionalism]]"
 related_methods: []
@@ -48,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-12-07
+updated: 2026-12-16
 ---
 
 > [!claim] 核心定位
@@ -57,7 +63,7 @@ updated: 2026-12-07
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1965 年 11 月由老挝、马来西亚、菲律宾、新加坡、泰国和南越六国教育部长在曼谷签署宪章创立，早于 1967 年东盟的建立。在东盟成立初期教育议题从属于政治外交且[[ASEAN Education Ministers Meeting|东盟教育部长会议]]长期停摆的背景下，SEAMEO 独立维系着东南亚政府间实质教育合作网络。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 147, 151)]]
 > - **总部地点 / 业务辐射** 常设秘书处（SEAMES）设于泰国曼谷；会员覆盖东南亚全部 11 个国家（东盟十国及东帝汶），同时拥有澳大利亚、加拿大、德国、新西兰等联系会员国及合作附属机构。
-> - **法人属性与经费基础** 独立的区域性政府间国际法实体；运行经费主要由成员国政府分摊会费及国际伙伴专项项目基金构成，其独立法人地位使其决策不受东盟秘书处指挥。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
+> - **法人属性与经费基础** 独立的[[Regionness|区域性]]政府间国际法实体；运行经费主要由成员国政府分摊会费及国际伙伴专项项目基金构成，其独立法人地位使其决策不受东盟秘书处指挥。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
 > - **核心宗旨与法定职责** 促进各成员国在教育、科学与文化领域的区域协作，增进人民相互理解，提升区域人力资源开发与治理能力。
 
 ---
@@ -100,7 +106,7 @@ updated: 2026-12-07
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
-> - **高等教育政策与质保对接** 依托[[SEAMEO RIHED]]研制《国家质量保障框架对接指南》及区域高等教育空间规划报告。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
+> - **高等教育政策与质保对接** 依托[[SEAMEO RIHED]]研制《国家质量保障框架对接指南》及区域高等[[Educational Space|教育空间]]规划报告。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
 > - **区域学生流动旗舰项目** 创设并运作[[AIMS Programme|亚洲国际学生流动计划]]，为区域内高校本科生学分互认与双向流动提供多边框架。
 > - **基础教育学业素养监测** 联合[[UNESCO|联合国教科文组织]]设立东南亚小学学业素养监测项目（[[SEA-PLM]]），提供区域性基础教育质量实证基线。
 
@@ -109,12 +115,12 @@ updated: 2026-12-07
 > [!indicators] 影响力维度与指标
 > - **成员国与联系国覆盖** 覆盖东南亚全部 11 个国家（东盟十国及东帝汶）教育行政主管部门，设立 8 个联系会员国与 5 个附属会员单位。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
 > - **专业区域中心网络** 设立分布于各成员国的 26 个专业区域中心，涵盖基础教育、职业培训、高等教育到公共卫生等业务谱系。
-> - **流动与监测项目覆盖** 统筹推进[[AIMS Programme|亚洲国际学生流动计划]]与[[SEA-PLM|东南亚小学学业素养监测项目]]，构建覆盖区域各级教育的实证监测与学生交流网络。
+> - **流动与监测项目覆盖** 统筹推进[[AIMS Programme|亚洲国际学生流动计划]]与东南亚小学学业素养监测项目，构建覆盖区域各级教育的实证监测与学生交流网络。
 
 > [!finding-cards] 关键成效与辐射影响
 > - **筑牢去中心化的政府间专业合作纽带** 在东盟初创期教育合作机制尚不健全的背景下，长期维系了东南亚教育部委间的常态化政策协调与技术合作，奠定了区域教育互信。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 147, 151)]]
-> - **确立以部委为核心的高教宏观协调范式** 依托专业中心开展全域性政策测绘与多边试点，与大学自治结网形成良性互补，维系各成员国主权决策权威。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151–152)]]
-> - **协同推进东南亚高等教育共同空间** 携手东盟推进区域学分互认、质保框架对接与流动规程建设，并在面对欧洲趋同模式时坚守本土异质性与自愿协商传统。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 153–155)]]; [[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 6–7)]]
+> - **确立以部委为核心的高教宏观协调[[Paradigm|范式]]** 依托专业中心开展全域性政策测绘与多边试点，与大学自治结网形成良性互补，维系各成员国主权决策权威。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151–152)]]
+> - **协同推进东南亚高等教育共同空间** 携手东盟推进区域学分互认、质保框架对接与流动规程建设，并在面对欧洲趋同模式时坚守本土[[Heterogeneity|异质性]]与自愿协商传统。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 153–155)]]; [[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 6–7)]]
 
 ---
 
@@ -143,6 +149,6 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 从认识论去殖民化视角检视 SEAMEO 与东盟双轨协调的高教共同空间建设，反思区域内部流动不平等并倡导本土哲学引领的包容性治理（pp. 6–7, 13–15）。
-> - [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] — 比较欧洲与东南亚高等教育区域主义，阐述 SEAMEO 独立法理地位、历史演进及其在东南亚部委协调模式中的核心支柱作用（pp. 147, 151–154）。
+> - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 从[[Epistemology|认识论]]去殖民化视角检视 SEAMEO 与东盟双轨协调的高教共同空间建设，反思区域内部流动不平等并倡导本土哲学引领的包容性治理（pp. 6–7, 13–15）。
+> - [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] — 比较欧洲与东南亚[[Global Regionalisms|高等教育区域主义]]，阐述 SEAMEO 独立法理地位、历史演进及其在东南亚部委协调模式中的核心支柱作用（pp. 147, 151–154）。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 阐述 SEAMEO 与东盟教育部长会议（ASED）的“兄弟协作”分工机制，揭示专业方案研发与政治合法性统揽如何共同维系区域高等教育治理（pp. 6–7）。

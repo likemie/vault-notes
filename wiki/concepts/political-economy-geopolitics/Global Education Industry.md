@@ -6,10 +6,10 @@ aliases:
 summary: "教育实践、供给、研究和政策被市场逻辑、投资关系和商业组织深度渗透所形成的跨国产业场域"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 44
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - concept/political-economy-geopolitics
   - theme/global-education-industry
@@ -19,6 +19,7 @@ tags:
   - region/global
   - level/higher-ed
 related_concepts:
+  - "[[Global Education]]"
   - "[[Champ]]"
   - "[[Neoliberalism]]"
   - "[[Discourse]]"
@@ -50,6 +51,7 @@ related_concepts:
   - "[[Epochal Key Problems]]"
   - "[[Paradigm]]"
   - "[[Geopolitics of Higher Education]]"
+  - "[[International Baccalaureate]]"
 related_theories:
   - "[[Phenomenology]]"
 related_methods:
@@ -57,11 +59,14 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Marcelo Parreira do Amaral]]"
+  - "[[Christian Wolff]]"
+  - "[[Marcel Mauss]]"
 related_facts:
   - "[[OECD]]"
   - "[[EU]]"
   - "[[PISA]]"
   - "[[Minerva University]]"
+  - "[[Cambridge Assessment International Education]]"
 related_arguments:
   - "[[Argument_Parreira do Amaral_2022_geopolitics-knowledge]]"
   - "[[Argument_Schaffar_2024_CogentEdu]]"
@@ -69,16 +74,17 @@ related_arguments:
   - "[[Argument_Amos_2022_Springer]]"
   - "[[Argument_Jornitz_2022_Bildung_algorithmic]]"
   - "[[Argument_Hartmann_2022_CorporateEducation]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-05-07
-updated: 2026-11-19
+updated: 2026-12-16
 ---
 
 ---
 
 > [!def] Global Education Industry
-> **全球教育产业（Global Education Industry, GEI）** 是指教育实践、供给、研究和政策日益被经济理性形塑的跨国[[Champ|场域]]，涵盖经济化、市场化、私有化、商品化和金融化等多重过程，将教育重构为一个日益全球化并由私营组织管理的部门（Verger et al., 2016, p. 3, cited in [[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral, 2022, p. 42]]）。在[[Neoliberalism|新自由主义]]全球治理下，它还通过可测量性和绩效问责制将教育实践及课程政策引向全球经济竞争轨道，侵蚀传统的教育公共属性与整体性价值。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, pp. 9–10)]]; [[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 1–4)]]
+> **全球教育产业（[[Global Education]] Industry, GEI）** 是指教育实践、供给、研究和政策日益被经济理性形塑的跨国[[Champ|场域]]，涵盖经济化、市场化、私有化、商品化和金融化等多重过程，将教育重构为一个日益全球化并由私营组织管理的部门（Verger et al., 2016, p. 3, cited in [[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral, 2022, p. 42]]）。在[[Neoliberalism|新自由主义]]全球治理下，它还通过可测量性和绩效问责制将教育实践及课程政策引向全球经济竞争轨道，侵蚀传统的教育公共属性与整体性价值。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, pp. 9–10)]]; [[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 1–4)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 不仅指向营利性教育产品和服务的跨国生产与消费，也指向一套关于教育效能与创新的新自由主义[[Discourse|话语]]系统和软治理技术。
@@ -150,7 +156,7 @@ updated: 2026-11-19
 > **替代性教育想象的制度生产** [[Marcelo Parreira do Amaral|马塞洛·帕雷拉·多·阿马拉尔]]（Marcelo Parreira do Amaral）论述指出，GEI 包含商业产品供给，更是一套深刻的话语生产机制。它通过生产诸如“颠覆”、“创新”和“面向未来的技能”等替代性教育想象，重塑社会公众对学校体制的理解，从而为私营行动者介入政策制定与替代公共管理确立合法性。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, pp. 42–43)]]
 
 > [!claim] Schaffar, B. & Wolff, L.-A.
-> **课程理念的技能原子化收编** 芬兰学者沙法尔（Birgit Schaffar）与沃尔夫（Lilli-Ann Wolff）指出，当整体性教育改革被纳入国家政策时，极易受到 GEI 及其背后的新自由主义问责体制的收编。通过 OECD 的“[[21st Century Skills and Competencies Discourse|21世纪技能]]”及欧盟的“横向能力”等话语，GEI 将指向生活世界的复杂探究拆解为细小的、可测量的技能包，以迎合全球经济竞争力需求，造成严重的“技能原子化”。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, pp. 8–10)]]
+> **课程理念的技能原子化收编** 芬兰学者沙法尔（Birgit Schaffar）与[[Christian Wolff|沃尔夫]]（Lilli-Ann Wolff）指出，当整体性教育改革被纳入国家政策时，极易受到 GEI 及其背后的新自由主义问责体制的收编。通过 OECD 的“[[21st Century Skills and Competencies Discourse|21世纪技能]]”及欧盟的“横向能力”等话语，GEI 将指向生活世界的复杂探究拆解为细小的、可测量的技能包，以迎合全球经济竞争力需求，造成严重的“技能原子化”。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, pp. 8–10)]]
 
 ---
 
@@ -158,7 +164,7 @@ updated: 2026-11-19
 > **数字化与算法对教学关系的重塑维度** 剖析数字教育技术（EdTech）的垄断、平台化运作以及背后的资本逻辑，分析算法技术如何将教师矮化为工具执行者，并推广标准化的商业教学假设。
 
 > [!claim] Amos, S.
-> **三重利益驱动下的数字化锁定** 西格丽德·阿莫斯（Sigrid Amos）指出，数字化在 GEI 中的强力扩张受到三重利益机制的相互强化：首先是商业巨头追求的高额利润；其次是由国际组织和慈善机构推动的、作为道德合法性外衣的教育正义与平等叙事；最后是教师专业发展对[[Learning Analytics|学习分析]]和个性化算法的实际需求。三者螺旋上升导致去数字化在现实中面临极强的体制锁定。[[Argument_Amos_2022_Springer|(Amos, 2022, pp. 56–57)]]
+> **三重利益驱动下的数字化锁定** 西格丽德·阿[[Marcel Mauss|莫斯]]（Sigrid Amos）指出，数字化在 GEI 中的强力扩张受到三重利益机制的相互强化：首先是商业巨头追求的高额利润；其次是由国际组织和慈善机构推动的、作为道德合法性外衣的教育正义与平等叙事；最后是教师专业发展对[[Learning Analytics|学习分析]]和个性化算法的实际需求。三者螺旋上升导致去数字化在现实中面临极强的体制锁定。[[Argument_Amos_2022_Springer|(Amos, 2022, pp. 56–57)]]
 
 > [!claim] Jornitz, E. & Klinge, A.
 > **数字学习平台的算法霸权** 约尔尼茨（E. Jornitz）与克林格（A. Klinge）论证指出，GEI 中的数字学习平台是承载了特定资本主义企业理念的载体，有别于[[Value Neutrality|价值中立]]的工具。它们通过代码设计限制了教学的可能性，将[[Knowledge Production|知识生产]]手段集中于少数跨国技术寡头手中，在全球推广标准化的学习行为模式，压制了地方文化与课程体系的多样性。[[Argument_Jornitz_2022_Bildung_algorithmic|(Jornitz & Klinge, 2022, pp. 231–232, 246)]]
@@ -217,3 +223,4 @@ updated: 2026-11-19
 > - [[Argument_Jornitz_2022_Bildung_algorithmic|Jornitz and Klinge (2022)]] — 探讨专有软件如何将特定教学假设编码进算法中，实现对教学关系的全球标准化重塑（pp. 231–246）。
 > - [[Argument_Schaffar_2024_CogentEdu|Schaffar and Wolff (2024)]] — 追溯芬兰现象本位学习的教化与现象学根源，揭示其在被政策收纳时面临的技能原子化张力（pp. 1–10）。
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 揭示全球教育产业如何通过芬兰高中教育出口与公私混合离岸架构，将公共教育声誉与学校空间转化为商业创收工具。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 结合全球教育产业视角，剖析[[International Baccalaureate|国际文凭组织]]与[[Cambridge Assessment International Education|剑桥国际考评部]]等跨国私营认证机构如何借公私合作渗入主权国家公立学校体系（pp. 600, 602）。

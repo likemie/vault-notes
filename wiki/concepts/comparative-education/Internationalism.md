@@ -6,7 +6,7 @@ aliases:
 summary: "起源于 19 世纪对狭隘民族主义反动的意识形态，主张以民主与责任功能主义促进国际了解、世界秩序与和平福祉；在国际教育中最早体现为国际学校的设立，并在全球化时代呈现从意识形态理想向市场实用取向的转型。"
 type: concept
 domain: "comparative-education"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -49,6 +49,7 @@ related_facts:
   - "[[The Spring Grove School]]"
   - "[[International School of Geneva]]"
   - "[[United World Colleges]]"
+  - "[[Cambridge Assessment International Education]]"
   - "[[International Schools Association]]"
   - "[[United Nations International School]]"
 related_arguments:
@@ -59,7 +60,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -92,7 +93,7 @@ updated: 2026-12-15
 > - **反民族主义的教育倡议** 19 世纪欧洲大众教育普遍服务于本土忠诚与爱国意识，英、法、德学者于是倡议跨越国界兴办学校，倡导积极的存在主义与实验教育哲学、个体道德发展、社区服务与世界公民责任（Sylvester, 2002; Cambridge & Thompson, 2004）。
 > - **国际学校与多边和平组织载体** 国际主义在教育上最早实体化于 1866 年英国设立的[[The Spring Grove School|斯普林格罗夫学校]]（The Spring Grove School），随后出现 1910 年美国波士顿国际和平学校、1921 年印度桑蒂尼克坦国际学校与丹麦国际民众高等学校，以及 1924 年服务国际联盟人员子女的[[International School of Geneva|日内瓦国际学校]]和冷战时期的[[United World Colleges|联合世界书院]]（United World Colleges, UWC）。
 > - **概念外延扩大至[[International-mindedness|具国际心灵的学校]]** [[Ian Hill|伊恩·希尔]]（Ian Hills）将国际主义教育从狭义的国际学校扩展为四类具国际心灵的学校（internationally-minded schools）：国家海外学校配母国课程、母国国内学校配国际课程、国际学校配国际课程，以及国际学校配多国国定课程（Hills, 2000）。
-> - **意识形态型与市场型连续谱** 迈克尔·马修斯（Michael Matthews）以伞架词概括高度分化的国际学校，以意识形态型和市场型作为两端标定不同学校的价值定位，前者以 UWC 为代表，后者以欧洲国际学校联合会议（European Council of International Schools, ECIS）与剑桥大学国际考试委员会（Cambridge International Examinations, CIE）为代表（Matthews, 1989）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> - **意识形态型与市场型连续谱** 迈克尔·马修斯（Michael Matthews）以伞架词概括高度分化的国际学校，以意识形态型和市场型作为两端标定不同学校的价值定位，前者以 UWC 为代表，后者以欧洲国际学校联合会议（European Council of International Schools, ECIS）与[[Cambridge Assessment International Education|剑桥大学国际考试委员会]]（Cambridge International Examinations, CIE）为代表（Matthews, 1989）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
 

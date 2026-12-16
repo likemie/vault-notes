@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 32
+person_related_count: 33
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -55,6 +55,7 @@ related_persons:
 related_facts:
   - "[[Cognition Education]]"
   - "[[Corwin Press]]"
+  - "[[Cambridge Assessment International Education]]"
   - "[[Nord Anglia Education]]"
 related_arguments:
   - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-16
 ---
 
 ---
@@ -78,7 +79,7 @@ updated: 2026-12-08
 
 > [!timeline] 生平与职涯
 > - **早年学术与社区教育经历** 在英国华威大学（Warwick University）从事教学与研究，并参与成人与社区教育工作。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. v)]]
-> - **约 2005–2020** 转向教育咨询领域逾 15 年，先后在剑桥评估（Cambridge Assessment）、[[Nord Anglia Education|诺德安达教育]]（Nord Anglia Education）、教育发展信托（Education Development Trust，前身为 CfBT）及英国文化协会（British Council）担任高级职务，长期支持各国教育部及企业资助方改善[[Learning Outcomes|学习成果]]。
+> - **约 2005–2020** 转向教育咨询领域逾 15 年，先后在剑桥评估（[[Cambridge Assessment International Education|Cambridge Assessment]]）、[[Nord Anglia Education|诺德安达教育]]（Nord Anglia Education）、教育发展信托（Education Development Trust，前身为 CfBT）及英国文化协会（British Council）担任高级职务，长期支持各国教育部及企业资助方改善[[Learning Outcomes|学习成果]]。
 > - **2018–2021** 出任认知教育集团教育总监，在英国、阿联酋、马来西亚、澳大利亚、新西兰及太平洋岛国等地区督导大规模教育改进项目交付，并与[[John Hattie|约翰·哈蒂]]合作发表《教育货物崇拜必须消亡》《真金还是愚人金》及《实施科学：可见的学习 G.O.L.D. 模型》等报告。[[Argument_Hattie_Hamilton_2018_Corwin|(Hattie & Hamilton, 2018)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. v, 10)]]
 
 ---

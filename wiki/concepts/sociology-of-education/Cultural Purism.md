@@ -6,10 +6,10 @@ aliases:
 summary: "以严格划定文化边界、排斥本土或亚属文化杂质为核心取向的阶层区隔议程；在教育中承袭殖民时期的种族隔离与宗主国礼仪传统，并通过排他性语言教学与高收费私立学校维系优势地位。"
 type: concept
 domain: "sociology-of-education"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - sociology-of-education
   - theme/cultural-capital
@@ -20,6 +20,7 @@ related_concepts:
   - "[[Cosmopolitanism]]"
   - "[[Vernacular Cosmopolitanism]]"
   - "[[Habitus]]"
+  - "[[Curricular Markets]]"
   - "[[IB Diploma Programme]]"
   - "[[Cosmopolitan Cultural Capital]]"
   - "[[Cultural Capital]]"
@@ -34,7 +35,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-12-15
 > **历史连续性** 探讨殖民时期的种族与文化隔离传统如何在当代国际课程与双语学校市场中转化为合法化的阶层区隔策略。
 
 > [!claim] Windle, J. & Maire, Q.
-> **殖民纯洁性在当代课程市场中的再生产** 在澳大利亚和巴西，中产阶级对文化纯洁性的追求均早于当代全球化浪潮。19 世纪澳大利亚殖民私校借道德、英语与法语隔离原住民与罪犯子女，巴西殖民精英则以法语象征欧洲文明与白人种族纯洁性；在当代，这一议程分别转化为澳大利亚白人高社经私立学校对 [[IB Diploma Programme|IBDP]] 的吸纳，以及巴西白人中产阶级通过高收费商业双语学校实现的种族封闭。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
+> **殖民纯洁性在当代[[Curricular Markets|课程市场]]中的再生产** 在澳大利亚和巴西，中产阶级对文化纯洁性的追求均早于当代全球化浪潮。19 世纪澳大利亚殖民私校借道德、英语与法语隔离原住民与罪犯子女，巴西殖民精英则以法语象征欧洲文明与白人种族纯洁性；在当代，这一议程分别转化为澳大利亚白人高社经私立学校对 [[IB Diploma Programme|IBDP]] 的吸纳，以及巴西白人中产阶级通过高收费商业双语学校实现的种族封闭。[[Argument_Windle_2019_Discourse|(Windle & Maire, 2019)]]
 
 ---
 

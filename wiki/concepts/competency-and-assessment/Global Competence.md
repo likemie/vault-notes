@@ -8,10 +8,10 @@ aliases:
 summary: "个体在高度互联互通的世界中分析地方与全球议题、理解多元文化视角、跨文化有效沟通并采取负责任行动的综合知识、技能与态度体系，构成美国国际教育战略与经合组织 PISA 2018 测评的核心素养框架"
 type: concept
 domain: "competency-and-assessment"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/international-education
   - theme/competency
@@ -43,6 +43,7 @@ related_concepts:
   - "[[International Schools]]"
   - "[[Multilingualism]]"
   - "[[Global Engagement]]"
+  - "[[Transnational Accreditation]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
@@ -64,10 +65,11 @@ related_arguments:
   - "[[Argument_Zhao_2020_JEC]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -164,4 +166,4 @@ updated: 2026-12-15
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 梳理美国 1988 年至 2018 年全球胜任力与全球和文化素养的政策演进及八项要素，阐明其如何催化国际文凭在美国公立学校的扩张（pp. 98–99, 109）。
 > - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 剖析经合组织在 PISA 2018 中对全球胜任力的多维操作化界定及其伴随的价值观预设与跨国测量争议。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示全球胜任力如何支撑国际学校商业会议议程，并借 PISA 2018 测评催化发展中国家公立国际学校项目（[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 97–98, 112–113]]）。
-> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 阐明 PISA 2018 去国家化的全球胜任力测评与 IB 课程取向同构，共同赋予高分体系象征性准跨国认证并拉动跨国课程需求（pp. 603–604）。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 阐明 PISA 2018 去国家化的全球胜任力测评与 IB 课程取向同构，共同赋予高分体系象征性[[Transnational Accreditation|准跨国认证]]并拉动跨国课程需求（pp. 603–604）。

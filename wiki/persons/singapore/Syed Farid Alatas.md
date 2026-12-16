@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: singapore
 person_region: "singapore"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ tags:
   - theme/sociology-of-knowledge
 related_concepts:
   - "[[Epistemic Coloniality]]"
+  - "[[Captive Mind]]"
   - "[[Knowledge Production]]"
   - "[[Epistemology]]"
   - "[[Discourse]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-16
 ---
 
 ---
@@ -54,7 +55,7 @@ updated: 2026-11-19
 > [!person-profile] 人物档案
 > - **身份位置** 马来西亚裔社会学家，美国约翰斯·霍普金斯大学社会学博士，新加坡国立大学社会学与人类学系教授。
 > - **核心角色** 当代全球南方理论与东南亚去殖民社会学研究的领军学者；继承并拓展了其父赛义德·侯赛因·阿拉塔斯（Syed Hussein Alatas）开创的学术批判传统，在解构欧洲中心主义知识霸权与重构本土大学课程体系方面具有广泛国际声誉。
-> - **代表贡献** 深化[[Epistemic Coloniality|认识论殖民性]]与学术依附分析；系统阐发被俘获的心智（Captive Mind）在当代高教中的运作机制；倡导扎根东南亚本土社会哲学的[[Knowledge Production|知识生产]]与课程改革。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 3, 7, 11)]]
+> - **代表贡献** 深化[[Epistemic Coloniality|认识论殖民性]]与学术依附分析；系统阐发[[Captive Mind|被俘获的心智]]（Captive Mind）在当代高教中的运作机制；倡导扎根东南亚本土社会哲学的[[Knowledge Production|知识生产]]与课程改革。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 3, 7, 11)]]
 
 > [!citation-card] 人物定位的关键来源
 > 去殖民化不仅是对殖民强加知识体系的有力抵抗，更是对受殖民主义严重损害的本土知识的主动重振。殖民主义造成的[[Epistemology|认识论]]侵害极为隐蔽，往往包裹在“客观性”与“理性”外衣之下，通过媒体与学术体制广泛传播，致使殖民知识系统被奉为不容置疑的事实与真理。通过控制课程、教学法与学术发表，新殖民剥削实践持续固化权力与知识的等级结构。高等教育课程开发必须摆脱欧洲中心主义规范，转向反映本土文化特质与民众实际诉求的自主探索。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 3, 7, 11)]]

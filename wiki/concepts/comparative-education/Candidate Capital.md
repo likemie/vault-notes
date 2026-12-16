@@ -6,7 +6,7 @@ aliases:
 summary: "莱奥诺拉·杜戈尼奇-罗德温基于布迪厄符号商品经济理论提出的分析构念，依据入会年资、考生规模、生源国籍构成、语种选择与文凭形态衡量学校在国际文凭场域中的符号与经济地位，揭示既定者与局外人学校之间的结构性分化。"
 type: concept
 domain: "comparative-education"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -28,6 +28,7 @@ related_concepts:
 related_theories: []
 related_methods:
   - "[[Ethnography]]"
+  - "[[Multiple Correspondence Analysis]]"
 related_instruments: []
 related_persons:
   - "[[Leonora Dugonjić-Rodwin]]"
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
@@ -63,7 +64,7 @@ updated: 2026-12-15
 ---
 
 > [!concept-proposition] 命题一｜考生资本的结构分布将全球 IB 学校分化为既定者与局外人
-> **双轴场域结构** 基于 2008–2009 学年覆盖 124 个国家 1,579 所学校 IBO 数据库的多重对应分析（Multiple Correspondence Analysis, MCA）显示，考生资本的差异在全球场域中塑造了清晰的“既定者”（established）与“局外人”（outsiders）分化。
+> **双轴场域结构** 基于 2008–2009 学年覆盖 124 个国家 1,579 所学校 IBO 数据库的[[Multiple Correspondence Analysis|多重对应分析]]（Multiple Correspondence Analysis, MCA）显示，考生资本的差异在全球场域中塑造了清晰的“既定者”（established）与“局外人”（outsiders）分化。
 >
 > > [!claim] Dugonjić-Rodwin, L.
 > > **符号轴与经济轴的交叉分化** 在全球 IB 学校场域中，水平轴（符号轴）将私立国际学校与本国公立学校分隔开来，垂直轴（经济轴）则将规模庞大、资历深厚的学校与规模较小、新近入会的学校区分开来；资历越深的学校往往国际化程度越高、生源国籍越多元且提供更广泛的科目谱系，而新进学校（以及考生主要为本地生源的美国公立学校）在符号维度上则处于“局外人”位置，呈现文凭导向与亲英语特征（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 599–600]]）。

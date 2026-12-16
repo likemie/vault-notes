@@ -13,7 +13,7 @@ subtype: organization
 region: multi
 fact_region: "multi"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -27,28 +27,34 @@ tags:
   - theme/student-mobility
   - theme/geopolitics
 related_concepts:
+  - "[[Constructivist Paradigm]]"
   - "[[Student Mobility]]"
+  - "[[Virtual University]]"
+  - "[[Champ]]"
   - "[[Scientific Mobility]]"
   - "[[Transnational Education]]"
   - "[[Soft Power]]"
+  - "[[Educational Diplomacy]]"
   - "[[ASEAN Way]]"
   - "[[Global Regionalisms]]"
-  - "[[Constructivist Paradigm]]"
+  - "[[Discourse]]"
 related_theories:
-  - "[[Decolonial Geopolitics of Knowledge]]"
   - "[[Dependency Theory]]"
+  - "[[Decolonial Geopolitics of Knowledge]]"
 related_methods:
   - "[[Critical Policy Analysis]]"
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[ASEAN]]"
   - "[[Ministry of Education, Culture, Sports, Science and Technology]]"
   - "[[ASEAN University Network]]"
   - "[[SEAMEO RIHED]]"
   - "[[SEAMEO]]"
   - "[[ASEAN Credit Transfer System]]"
   - "[[Ministry of Education of the People's Republic of China]]"
-  - "[[ASEAN]]"
+  - "[[CAMPUS Asia]]"
+  - "[[AIMS Programme]]"
 related_arguments:
   - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Indrarajah_2026_NJCIE]]"
@@ -56,13 +62,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-12-07
+updated: 2026-12-16
 ---
 
 ---
 
 > [!claim] 核心定位
-> 东盟与中日韩高等教育流动与质量保障工作组（ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education, APT-WG）是依托东盟与中日韩（10+3）合作框架设立的次区域高等教育专门协调机制。该工作组旨在促进东南亚与东亚三国高校间的学分互认、质量保障指南对接与学生跨境交流；在建构主义视角下，该平台发挥着东盟与东北亚大国双向社会化互动与规范调谐功能；在去殖民与依附理论视阈中，亦折射出外部地缘力量对区域教育议程的主导与生源吸附张力。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 8–10, 425–427)]]; [[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 8–9)]]
+> [[ASEAN|东盟]]与中日韩高等教育流动与质量保障工作组（ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education, APT-WG）是依托东盟与中日韩（10+3）合作框架设立的次区域高等教育专门协调机制。该工作组旨在促进东南亚与东亚三国高校间的学分互认、质量保障指南对接与学生跨境交流；在[[Constructivist Paradigm|建构主义]]视角下，该平台发挥着东盟与东北亚大国双向社会化互动与规范调谐功能；在去殖民与[[Dependency Theory|依附理论]]视阈中，亦折射出外部地缘力量对区域教育议程的主导与生源吸附张力。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 8–10, 425–427)]]; [[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 8–9)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 发起背景** 2013 年正式建立，由日本政府教育行政部门等各方共同推动创设，旨在将东亚高教质量保障与[[Student Mobility|学生流动]]经验嵌入东盟共同体建设进程。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 8–9)]]
@@ -83,18 +89,18 @@ updated: 2026-12-07
 > [!actor-grid] 组织治理架构
 > - **决策与协调机制** 由东盟轮值主席国与中日韩轮值协调国共同主持，向东盟与中日韩教育高官会（SOM-ED+3）及教育部长会议汇报工作。
 > - **技术支撑机构** 联合东盟大学联盟质量保障体系（AUN-QA）、日本大学改革与学位授予机构（NIAD-QE）、[[Ministry of Education of the People's Republic of China|中国教育部]]高等教育教学评估中心（HEEC）及韩国大学教育协议会（KCUE）共同开展标准比对。
-> - **高校实施网络** 东盟大学联盟成员高校及中日韩“亚洲校园”（CAMPUS Asia）结对高校承担跨境流动与双学位联合培养的具体落地。
+> - **高校实施网络** 东盟大学联盟成员高校及中日韩“[[CAMPUS Asia|亚洲校园]]”（CAMPUS Asia）结对高校承担跨境流动与双学位联合培养的具体落地。
 
 > [!pathways] 业务运行机制
 > - **适当性逻辑与非正式多边规范** 工作组运作遵循协商一致、照顾各方舒适度与不干涉内政准则，依托软法指南推进合作，避免设立超国家集权官僚。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 8–9)]]
 > - **双向社会化互动** 东盟成员国借助该多边平台向中日韩阐明东盟中心地位与本土多样性诉求，促使外部大国在奖学金设计与项目对接中适应东南亚的多边规则。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 8–10)]]
-> - **资源竞争与外部议程塑造** 中日韩三国依托资金资助、学术声誉与政策技术储备设定优先议题，中方侧重政府全额奖学金网络，日方聚焦质保技术标准与“亚洲校园”，韩方推进网络大学合作。[[Argument_Dang_2017_ORE|(Dang, 2017, p. 9)]]; [[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 8–9)]]
+> - **资源竞争与外部议程塑造** 中日韩三国依托资金资助、学术声誉与政策技术储备设定优先议题，中方侧重政府全额奖学金网络，日方聚焦质保技术标准与“亚洲校园”，韩方推进[[Virtual University|网络大学]]合作。[[Argument_Dang_2017_ORE|(Dang, 2017, p. 9)]]; [[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 8–9)]]
 
 ---
 
 > [!finding-cards] 核心业务矩阵与合作成果
 > - **质保准则与流动指南** 推动编制《东盟与中日韩学生流动与学分互认指南》，为跨国联合培养与双学位项目提供技术规范支持。
-> - **学分互认与制度接口** 促进东盟学分转换系统（ACTS）与东盟大学学分转换系统（AIMS）同中日韩高教学历评价机制形成柔性对接。
+> - **学分互认与制度接口** 促进东盟学分转换系统（ACTS）与东盟大学学分转换系统（[[AIMS Programme|AIMS]]）同中日韩高教学历评价机制形成柔性对接。
 > - **双向生源流动通道** 协同支持亚洲校园项目及政府间奖学金项目落地，拓宽次区域跨国人才培养途径。
 
 ---
@@ -112,7 +118,7 @@ updated: 2026-12-07
 > [!debates] 核心争议交锋
 >
 > > [!axis] 双向社会化平台 vs 外部地缘议程吸附
-> > 围绕工作组究竟是东盟发挥集体能动性进行双向社会化的场域，还是外部强国展开单向教育渗透的载体产生学术分歧。
+> > 围绕工作组究竟是东盟发挥集体能动性进行双向社会化的[[Champ|场域]]，还是外部强国展开单向教育渗透的载体产生学术分歧。
 > >
 > > - **建构主义与东盟能动视角** [[Argument_Dang_2017_ORE|Dang (2017)]] 论证，工作组为东盟提供了多边平衡机制，东盟行动者借助协商一致规范将中日韩社会化至东亚多边轨道，借大国竞争资源提升自身高等教育发展能力。
 > > - **去殖民与依附学派批判视角** [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] 指出，工作组议程受东亚大国主导，奖学金过度流向中日韩导致单向人才虹吸，东盟内部流动仅占 10%，加剧了中心—半边缘的依附结构。
@@ -132,13 +138,13 @@ updated: 2026-12-07
 > | [[Student Mobility]] | Concept | 工作组的核心业务领域，关注次区域跨国流动障碍的消除。 |
 > | [[Scientific Mobility]] | Concept | 涉及学者与科研人员在东盟与中日韩跨国网络中的协同合作。 |
 > | [[Transnational Education]] | Concept | 工作组推动联合培养、学分互认与跨境学位办学项目的直接载体。 |
-> | [[Soft Power]] | Concept | 东亚大国与东盟开展教育外交与高教辐射的理论框架。 |
+> | [[Soft Power]] | Concept | 东亚大国与东盟开展[[Educational Diplomacy\|教育外交]]与高教辐射的理论框架。 |
 > | [[ASEAN Way]] | Concept | 指导工作组遵循协商一致与照顾各方舒适度的核心规范。 |
 > | [[Global Regionalisms]] | Concept | 工作组所代表的东亚次区域高等教育治理维度。 |
 > | [[Decolonial Geopolitics of Knowledge]] | Theory | 剖析东亚力量借助多边工作组设定高教议程的理论框架。 |
 > | [[Dependency Theory]] | Theory | 解释东南亚高等教育对中日等外部资源产生结构性依附的理论依据。 |
 > | [[Constructivist Paradigm]] | Theory | [[Argument_Dang_2017_ORE\|Dang (2017)]] 解释工作组双向社会化机制的理论范式。 |
-> | [[Critical Policy Analysis]] | Method | 剖析该工作组发起意图、权力失衡与政策话语的核心方法。 |
+> | [[Critical Policy Analysis]] | Method | 剖析该工作组发起意图、权力失衡与政策[[Discourse\|话语]]的核心方法。 |
 > | [[ASEAN]] | Fact (Organization) | 工作组依托的核心区域母体组织。 |
 > | [[ASEAN University Network]] | Fact (Organization) | 与工作组紧密协同承接流动及质保落地的大学联盟。 |
 

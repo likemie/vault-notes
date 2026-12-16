@@ -8,7 +8,7 @@ aliases:
 summary: "历史制度主义的核心中观理论，由沃尔夫冈·施特雷克、凯瑟琳·希伦与詹姆斯·马奥尼先后奠定；突破传统间断均衡模型将制度视为静态稳态的偏误，将制度界定为具有权力分配后果的社会规制；基于成文规则与基层执行之间的内生缝隙，系统建构置换、分层、漂移、转换与耗竭五大变迁形态，并通过否决门槛、执行裁量权与微观行动者联盟动力学，解释常态历史时期的颠覆性质变。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 45
+theory_related_count: 48
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Institutional Layering]]"
   - "[[Institutional Exhaustion]]"
   - "[[Liberalization]]"
+  - "[[Process-Oriented Examination]]"
   - "[[Veto Possibilities]]"
   - "[[Enforcement Discretion]]"
   - "[[Insurrectionaries]]"
@@ -36,6 +37,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Institutional Conversion]]"
   - "[[Alienation]]"
+  - "[[Social Economy]]"
   - "[[Strategic Compliance]]"
   - "[[Zone of Discretion]]"
   - "[[Neoliberalism]]"
@@ -62,6 +64,7 @@ related_persons:
   - "[[George Tsebelis]]"
   - "[[Jeroen van der Heijden]]"
 related_facts:
+  - "[[German Dual Education System]]"
   - "[[International Reading Association]]"
 related_arguments:
   - "[[Argument_Streeck_Thelen_2005_OUP]]"
@@ -72,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-11
-updated: 2026-12-07
+updated: 2026-12-16
 ---
 
 ---
@@ -96,10 +99,10 @@ updated: 2026-12-07
 
 > [!dev-timeline] 理论演进与学术扩展
 > - **2005 年 — 经验形态学确立** 施特雷克与希伦打破间断均衡二元对立，正式提出渐进制度变迁形态学，系统界定置换（[[Institutional Displacement|displacement]]）、分层（[[Institutional Layering|layering]]）、漂移（Drift）、转换（conversion）与耗竭（[[Institutional Exhaustion|exhaustion]]）五大机制，揭示资本主义[[Liberalization|自由化]]如何以渐进演变为特权推进路径。[[Argument_Streeck_Thelen_2005_OUP|(Streeck & Thelen, 2005, pp. 18–34)]]
-> - **2007 年 — 双元技能形成体制的渐进维护经验检验（[[Argument_Thelen_2007_RegGov|Thelen, 2007]]）** 希伦实证检验德国职业培训体系在面临成本攀升与服务业短缺冲击时，如何通过 2005 年《联邦职业教育法》改革引入模块化选修、过程导向考核及校本学分折算，论证制度通过在核心规则边缘附加弹性机制与向公共部门部分转嫁成本，实现了渐进内生的制度适应与自我维系。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 248–250, 255–257)]]
+> - **2007 年 — 双元技能形成体制的渐进维护经验检验（[[Argument_Thelen_2007_RegGov|Thelen, 2007]]）** 希伦实证检验德国职业培训体系在面临成本攀升与服务业短缺冲击时，如何通过 2005 年《联邦职业教育法》改革引入模块化选修、[[Process-Oriented Examination|过程导向考核]]及校本学分折算，论证制度通过在核心规则边缘附加弹性机制与向公共部门部分转嫁成本，实现了渐进内生的制度适应与自我维系。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 248–250, 255–257)]]
 > - **2009 年 — 因果建模与行动者整合** 马奥尼与希伦建构“[[Veto Possibilities|否决可能性]] × [[Enforcement Discretion|执行裁量权]]”二维因果矩阵，将[[Insurrectionaries|起义者]]、[[Subversives|颠覆者]]、[[Symbionts|共生者]]与[[Opportunists|机会主义者]]四类变革行动者及同盟动力学引入模型，确立中观因果解释规范。[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, pp. 1–37)]]
 > - **2011 年 — [[Policy Science in Comparative Education|政策科学]]对话与指标审视** 耶龙·[[Jeroen van der Heijden|范德海登]]（Jeroen van der Heijden）系统梳理六十年期刊[[Document|文献]]，指出经验研究常将制度适应性再生产误判为渐进变迁，提出通过被添加的行动者与规制工具[[Variable|变量]]精确测量制度层叠，搭建起渐变模型与突变模型的微观桥梁。[[Argument_VanDerHeijden_2011_Politics|(Van der Heijden, 2011, pp. 9–16)]]
-> - **2022 年 — 双元制职教在技术冲击下的渐进层叠与转换** [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] 运用渐进制度变迁理论，揭示德瑞两国双元制技能系统面对工业 4.0 颠覆性技术冲击时，通过国家战略附加与能力中心构建（[[Institutional Layering|制度层叠]]）以及将传统培训条例引向数字化技能（[[Institutional Conversion|制度转换]]），在未发生根本性体制断裂的前提下实现系统的适应性韧性存续。
+> - **2022 年 — [[German Dual Education System|双元制]]职教在技术冲击下的渐进层叠与转换** [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] 运用渐进制度变迁理论，揭示德瑞两国双元制技能系统面对工业 4.0 颠覆性技术冲击时，通过国家战略附加与能力中心构建（[[Institutional Layering|制度层叠]]）以及将传统培训条例引向数字化技能（[[Institutional Conversion|制度转换]]），在未发生根本性体制断裂的前提下实现系统的适应性韧性存续。
 
 ---
 
@@ -110,7 +113,7 @@ updated: 2026-12-07
 > | **成文规则与执行缝隙**<br>Rule-Enactment Gaps | 微观温床 | 揭示认知局限、政治妥协、策略性遵从与时间流变制造的操作缝隙，使内生演进成为可能。（[[Argument_Streeck_Thelen_2005_OUP\|Streeck & Thelen, 2005, pp. 13–16]]） |
 > | **[[Institutional Displacement\|制度置换]]** | 演进形态 | 次要制度相对于主导制度的重要性缓慢上升，或外来惯例与本土沉睡资源被激活，逐步反客为主挤出旧体制。（pp. 19–22） |
 > | **[[Institutional Layering\|制度分层]]** | 演进形态 | 面对强大否决阻力，改革者在旧核心边缘附加修补性新规，借助差[[Alienation\|异化]]增长逐步掏空旧核心。（pp. 22–24） |
-> | **[[Institutional Drift\|制度漂移]]** | 演进形态 | 外部社会经济环境发生变迁，政治决策者策略性不作为阻挠规则更新，导致制度保护效力实质缩水。（pp. 24–26） |
+> | **[[Institutional Drift\|制度漂移]]** | 演进形态 | 外部[[Social Economy\|社会经济]]环境发生变迁，政治决策者策略性不作为阻挠规则更新，导致制度保护效力实质缩水。（pp. 24–26） |
 > | **[[Institutional Conversion\|制度转换]]** | 演进形态 | 成文规则保持完好，新行动者介入掌握操作权，利用法条的多义性将旧结构整体引向全新目标。（pp. 26–28） |
 > | **[[Institutional Exhaustion\|制度耗竭]]** | 演进形态 | 制度常规、成功的日常履行本身逐步吃光支撑其存续的外部财政或人口生态，遭遇增长极限而消亡。（pp. 29–31） |
 > | **[[Veto Possibilities\|否决可能性]]** | 结构[[Variable\|变量]] | 衡量政治体制中维持现状阵营阻挠正式修法与政策更新的制度化权力门槛。（[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change\|Mahoney & Thelen, 2009, pp. 18–20]]） |

@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 28
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 34
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1934"
 lifespan: "1934–至今"
 tags:
@@ -25,20 +25,26 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Influences Across Cultures]]"
+  - "[[Document]]"
   - "[[Multiplist]]"
+  - "[[Champ]]"
   - "[[Intercultural Education]]"
   - "[[International Education]]"
   - "[[Epistemology]]"
-  - "[[Document]]"
   - "[[Policy Borrowing]]"
   - "[[Theoretical Perspective]]"
   - "[[Academic Freedom]]"
+  - "[[Politicity of Education]]"
 related_theories:
   - "[[Pluralism]]"
   - "[[Typology of Educational Responses to Globalization]]"
   - "[[Structural Functionalism]]"
+  - "[[Modernization Theory]]"
+  - "[[Critical Theory]]"
 related_methods:
   - "[[Ethnography]]"
+  - "[[Questionnaire]]"
+  - "[[Vertical Case Study]]"
 related_instruments: []
 related_persons:
   - "[[Claude A. Eggertsen]]"
@@ -60,7 +66,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-29
-updated: 2026-12-07
+updated: 2026-12-16
 ---
 
 ---
@@ -68,12 +74,12 @@ updated: 2026-12-07
 > [!person-profile] 人物档案
 > - **身份位置** 美国比较教育学家与历史学家，加州大学洛杉矶分校（UCLA）教育与信息研究生院荣休教授；曾任[[Comparative and International Education Society|比较与国际教育学会]]（CIES）会长（1988–1989 年）。
 > - **核心角色** 在战后比较教育学从实证科学化走向后现代批判与多元[[Paradigm|范式]]转型的进程中，承担了方法论清理、制度借用史学考证与全球化理论建构的关键角色；倡导学科的健康[[Pluralism|多元主义]]，拓展比较研究方法维度。
-> - **代表贡献** 确立教育[[Influences Across Cultures|跨文化影响]]（Influences Across Cultures）的历史实证研究路径；主持 UCLA 团队对主流比较教育期刊方法与理论谱系的大规模文献计量调查；创立[[Typology of Educational Responses to Globalization|全球化教育响应类型学]]（接受、抵制、恢复与强制再生产模型）。
+> - **代表贡献** 确立教育[[Influences Across Cultures|跨文化影响]]（Influences Across Cultures）的历史实证研究路径；主持 UCLA 团队对主流比较教育期刊方法与理论谱系的大规模[[Document|文献]]计量调查；创立[[Typology of Educational Responses to Globalization|全球化教育响应类型学]]（接受、抵制、恢复与强制再生产模型）。
 
 > [!citation-card] 学科定位与[[Multiplist|多元主义立场]]
 > 从我们的视角来看，比较教育领域正在走向多元主义，而非陷入碎片化；这种多元主义应被视作学科的一种生命力与优势，它标志着学科成功打破了 1950 年代至 1960 年代初在理论与方法上限制学术探索的正统束缚。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, p. 132)]]
 >
-> *From our vantage point we see the field becoming pluralistic rather than fragmented, and that pluralism can be seen as a strength in that it indicates a break from the stifling orthodoxy, that characterized the field in the 1950s and early 1960s, both theoretically and methodologically.*
+> *From our vantage point we see the [[Champ|field]] becoming pluralistic rather than fragmented, and that pluralism can be seen as a strength in that it indicates a break from the stifling orthodoxy, that characterized the field in the 1950s and early 1960s, both theoretically and methodologically.*
 
 ---
 
@@ -92,14 +98,14 @@ updated: 2026-12-07
 > - **1989 — *The Democratic Tradition and the Evolution of Schooling in Norway*** 追踪挪威十九世纪以来的民主政治传统与学校制度演进，提出[[Policy Borrowing|政策借用]]从发起调研、凝聚共识、法定架构到落地实施的四阶段模型。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, p. 124)]]
 > - **1999 — *[[Research Strategies in Comparative Education]]*** 与学生合作在《比较教育评论》（*CER*）发表经验计量分析，检视 1950 年代以来比较教育研究在文本综述、量化测量、田野[[Ethnography|民族志]]与大型数据库运用上的演化轨迹。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, p. 135)]]
 > - **2002 — *The Problem of Horizontal Comparative Designs*** 反思比较教育历史上长期将研究局限于双边或多边横向跨国对比的倾向，提出应拓宽比较分析维度。[[Argument_Vavrus_2006_CICE|(Rust, 2002; Vavrus & Bartlett, 2006, p. 96)]]
-> - **2003 — *Theory in Comparative Education*** 基于对主要期刊撰稿人的问卷调查，绘制包含 26 种理论传统的学科全景图，反映学科从[[Structural Functionalism|结构功能主义]]走向理论[[Pluralism|多元主义]]的转变。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, p. 132)]]
+> - **2003 — *Theory in Comparative Education*** 基于对主要期刊撰稿人的[[Questionnaire|问卷调查]]，绘制包含 26 种理论传统的学科全景图，反映学科从[[Structural Functionalism|结构功能主义]]走向理论[[Pluralism|多元主义]]的转变。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, p. 132)]]
 > - **2004 — *Foreign Influences in Educational Reform*** 建构教育应对全球化的三维分析[[Paradigm|范式]]，将教育响应区分为主动采纳的“接受”、抵制霸权的“反抗”以及本土知识的“恢复”。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, pp. 133–134)]]
 > - **2009 — *Reflections on the Development of Comparative Education*** 总结比较教育学跨越两百年的学科史编纂学，平反前实证时期的跨文化经验研究，并将全球化响应模型拓展为涵盖“强制再生产”的四元架构。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, pp. 121–138)]]
 
 ---
 
-> [!person-thesis] 主张一｜比较教育走向理论多元主义反映了学科成熟，多元范式共存保障学术自由
-> 面对 1970 年代结构功能主义与现代化理论单一范式主导地位瓦解后学界的碎片化担忧，拉斯特通过文献计量调查证实，26 种并存的理论视角表明比较教育进入了健康的[[Pluralism|多元主义]]阶段。多元主义打破了限制学术探索的正统教条，赋予研究者根据多元社会现实自由选用概念工具的[[Academic Freedom|学术自由]]。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, pp. 131–132)]]
+> [!person-thesis] 主张一｜比较教育走向理论多元主义反映了学科成熟，多元范式共存保障[[Academic Freedom|学术自由]]
+> 面对 1970 年代结构功能主义与[[Modernization Theory|现代化理论]]单一范式主导地位瓦解后学界的碎片化担忧，拉斯特通过文献计量调查证实，26 种并存的理论视角表明比较教育进入了健康的[[Pluralism|多元主义]]阶段。多元主义打破了限制学术探索的正统教条，赋予研究者根据多元社会现实自由选用概念工具的[[Academic Freedom|学术自由]]。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, pp. 131–132)]]
 >
 > > [!thesis-quote] 《比较教育学国际手册》（2009）
 > > 从我们的视角来看，比较教育领域正在走向多元主义，而非陷入碎片化；这种多元主义应被视作学科的一种生命力与优势，它标志着学科成功打破了在理论与方法上限制学术探索的正统束缚。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, p. 132)]]
@@ -107,7 +113,7 @@ updated: 2026-12-07
 > > *From our vantage point we see the field becoming pluralistic rather than fragmented, and that pluralism can be seen as a strength in that it indicates a break from the stifling orthodoxy, that characterized the field in the 1950s and early 1960s, both theoretically and methodologically.*
 
 > [!person-thesis] 主张二｜跨文化流动是政策借用的历史源流，传统比较设计需克服单一横向国别对比的局限
-> 教育观念、实践与制度在时空维度中的[[Influences Across Cultures|跨文化流动]]构成了比较教育学深厚的经验传统，也是现代[[Policy Borrowing|政策借用]]理论的源流。同时，针对学科历史上长期将比较研究局限于两个或多个国家横向对比的倾向，拉斯特呼吁突破将民族国家视为孤立容器的单一视野，探索更加多维的比较分析路径。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, pp. 123–126)]]; [[Argument_Vavrus_2006_CICE|(Rust, 2002; Vavrus & Bartlett, 2006, p. 96)]]
+> 教育观念、实践与制度在时空维度中的跨文化流动构成了比较教育学深厚的经验传统，也是现代[[Policy Borrowing|政策借用]]理论的源流。同时，针对学科历史上长期将比较研究局限于两个或多个国家横向对比的倾向，拉斯特呼吁突破将民族国家视为孤立容器的单一视野，探索更加多维的比较分析路径。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, pp. 123–126)]]; [[Argument_Vavrus_2006_CICE|(Rust, 2002; Vavrus & Bartlett, 2006, p. 96)]]
 >
 > > [!thesis-quote] Vavrus and Bartlett 转述 Rust（2002）论横向比较设计局限
 > > 比较教育在历史上主要局限于在横向维度上对比两个或多个国家，未能充分观照连接微观与宏观维度的多层次比较路径。[[Argument_Vavrus_2006_CICE|(Rust, 2002; Vavrus & Bartlett, 2006, p. 96)]]
@@ -120,17 +126,17 @@ updated: 2026-12-07
 > - **史学与跨文化考据路径** 阐明 19 世纪跨文化制度借用传统的学术价值，论证学科史由早期描述向现代经验研究演进的连续性。
 > - **理论范式多元化路径** 依托对《比较教育评论》（CER）半个世纪发表成果的大规模文献计量调查，经验证实涵盖 26 种范式的健康多元主义，维护了比较学者的[[Academic Freedom|学术自由]]。
 > - **[[Policy Borrowing|政策借用]]模型路径** 基于挪威长程制度演进实证提炼出政策借用的四阶段模型，丰富了跨国制度移植与本土调适的研究维度。
-> - **全球化批判理论路径** 提出[[Typology of Educational Responses to Globalization|全球化教育响应类型学]]（接受、抵制、恢复与强制再生产），为解构外部市场化压力与考察本土教育自主性提供了概念分析工具。
+> - **全球化[[Critical Theory|批判理论]]路径** 提出[[Typology of Educational Responses to Globalization|全球化教育响应类型学]]（接受、抵制、恢复与强制再生产），为解构外部市场化压力与考察本土教育自主性提供了概念分析工具。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 总结比较教育两百年的学科史编纂学，考证前实证时期的跨文化经验研究，并建构全球化教育响应四元模型。
-> - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 援引拉斯特（Rust, 2002）对传统横向跨国对比局限的批判，论证垂直案例研究在贯通微观与宏观尺度上的必要性。
+> - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 援引拉斯特（Rust, 2002）对传统横向跨国对比局限的批判，论证[[Vertical Case Study|垂直案例研究]]在贯通微观与宏观尺度上的必要性。
 
 ---
 
 > [!person-network] 关系网络
 > - **学术先驱与史学考证对象** 朱利安（探索问卷调查与事实分类观察表）、[[Horace Mann|霍勒斯·曼]]（1844 年欧洲考察确立借用作为本土合法化论据）、[[Friedrich Schneider|弗里德里希·施奈德]]（1931 年创刊确立学术术语与 1943 年考证德国教育海外辐射）、[[Isaac Kandel|艾萨克·坎德尔]]（提出教育反映国家深层政治文化抱负的命题）。
-> - **理论对话者** [[Paulo Freire|保罗·弗莱雷]]（关于教育政治性与主体抗辩的论述）、[[Henry Giroux|亨利·吉鲁]]（再生产理论对不平等权力结构的批判）。
+> - **理论对话者** [[Paulo Freire|保罗·弗莱雷]]（关于[[Politicity of Education|教育政治性]]与主体抗辩的论述）、[[Henry Giroux|亨利·吉鲁]]（再生产理论对不平等权力结构的批判）。
 
 ---
 

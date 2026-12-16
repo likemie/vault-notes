@@ -9,7 +9,7 @@ summary: "用于分析纵向追踪与群聚相关数据的半参数半回归方�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 32
+method_related_count: 33
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -57,12 +57,13 @@ related_persons:
 related_facts:
   - "[[Advanced Technological Education]]"
   - "[[Education Endowment Foundation]]"
+  - "[[Independent Schools Initiative]]"
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-11-05
+updated: 2026-12-16
 ---
 
 ---
@@ -115,7 +116,7 @@ updated: 2026-11-05
 > 5. **提取并汇报稳健[[Standard Error\|标准误]]** 无论模型基于工作相关矩阵输出的模型标准误为何，最终结论必须汇报基于[[Robust Variance Estimation\|三明治估计量]]的经验稳健标准误（Robust Standard Errors）。
 
 > [!method-stack] 数据、[[Variable\|变量]]与模型
-> - **数据结构** 包含 $J$ 个独立学校集群（$j = 1, \dots, J$），第 $j$ 所学校包含 $n_j$ 名学生（$i = 1, \dots, n_j$），每个观测拥有[[Independent Variable\|预测变量]]向量 $\mathbf{X}_{ij}$ 与因变量 $Y_{ij}$。
+> - **数据结构** 包含 $J$ 个[[Independent Schools Initiative|独立学校]]集群（$j = 1, \dots, J$），第 $j$ 所学校包含 $n_j$ 名学生（$i = 1, \dots, n_j$），每个观测拥有[[Independent Variable\|预测变量]]向量 $\mathbf{X}_{ij}$ 与因变量 $Y_{ij}$。
 > - **核心变量**
 >   - 因变量 $Y_{ij}$：[[Pre-test and Post-test\|后测]]连续学业考分或及格达标二元哑变量。
 >   - 处理状态 $T_j$：学校层级干预指示变量（1/0）。

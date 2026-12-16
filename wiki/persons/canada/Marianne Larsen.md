@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: canada
 person_region: "canada"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 34
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1963"
 died: ""
 lifespan: "1963–至今"
@@ -26,24 +26,29 @@ tags:
 related_concepts:
   - "[[Historical Amnesia]]"
   - "[[Construct]]"
+  - "[[Educational Space]]"
+  - "[[Internationalization of Higher Education]]"
+  - "[[Scientific Mobility]]"
   - "[[Paradigm]]"
-  - "[[Global Citizenship]]"
-  - "[[International Education]]"
-  - "[[Champ]]"
-  - "[[Student Mobility]]"
-  - "[[Space Production]]"
-  - "[[Service Learning]]"
-  - "[[Discourse]]"
-  - "[[Policy Borrowing]]"
-  - "[[Neoliberalism]]"
-  - "[[Protean Episteme]]"
-  - "[[Alienation]]"
   - "[[Relational Space]]"
   - "[[Topological Spatialisation]]"
+  - "[[Global-Local Binary]]"
+  - "[[Student Mobility]]"
+  - "[[Global Citizenship]]"
+  - "[[Space Production]]"
+  - "[[International Education]]"
+  - "[[Service Learning]]"
+  - "[[Discourse]]"
+  - "[[Champ]]"
+  - "[[Policy Borrowing]]"
+  - "[[Neoliberalism]]"
+  - "[[Shape-Shifting]]"
+  - "[[Protean Episteme]]"
+  - "[[Alienation]]"
 related_theories:
   - "[[Post-structuralism]]"
-  - "[[Critical Theory]]"
   - "[[Spatial-Temporalities]]"
+  - "[[Critical Theory]]"
   - "[[Beyond-Human Spatialities]]"
 related_methods:
   - "[[Discourse Analysis]]"
@@ -51,26 +56,26 @@ related_methods:
   - "[[Historical-Comparative Method]]"
 related_instruments: []
 related_persons:
-  - "[[Andreas Kazamias]]"
   - "[[Jason Beech]]"
+  - "[[Andreas Kazamias]]"
 related_facts:
   - "[[Comparative and International Education Society]]"
   - "[[Research Strategies in Comparative Education]]"
 related_arguments:
-  - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Kazamias_2009_HistoricalReflections]]"
 confidence: high
 status: draft
 created: 2026-10-01
-updated: 2026-12-09
+updated: 2026-12-16
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 加拿大比较教育学家与教育史学家，西安大略大学（Western University）教育学院荣休教授，现任加拿大安大略省民选公立学区理事（public school board trustee），曾任[[Comparative and International Education Society|比较与国际教育学会]]（CIES）会长（2016–2017）；获伦敦大学教育学院（IOE）哲学博士学位。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 199)]]
-> - **核心角色** 比较教育学史学反思、批判性[[Discourse Analysis|话语分析]]与空间理论转向的代表学者。她通过对三大国际旗舰期刊 40 年文章的[[Content Analysis|内容分析]]，实证揭示了二战后比较教育边缘化历史维度的趋势并提出“[[Historical Amnesia|历史健忘症]]”（Historical Amnesia）[[Construct|构念]]；同时长期与[[Jason Beech|杰森·比奇]]合作推动比较教育空间思维革新，研究涵盖高等教育国际化、教师教育、国际研究合作与学术流动的方法论及伦理重构。
-> - **代表贡献** 1. 统计 1955–1994 年三大国际期刊近两千篇文章的研究策略，以历史研究占比跌破 5% 的数据确立“历史健忘症”诊断；2. 推进福柯历史谱系学与[[Post-structuralism|后结构主义]]在比较教育史学中的应用[[Paradigm|范式]]；3. 与比奇共同倡导超越全球/地方与空间/场所二元对立的[[Relational Space|关系性空间]]框架，并将其延伸至[[Topological Spatialisation|拓扑空间化]]、[[Spatial-Temporalities|时空性]]与[[Beyond-Human Spatialities|超越人类空间性]]。
+> - **核心角色** 比较教育学史学反思、批判性[[Discourse Analysis|话语分析]]与空间理论转向的代表学者。她通过对三大国际旗舰期刊 40 年文章的[[Content Analysis|内容分析]]，实证揭示了二战后比较教育边缘化历史维度的趋势并提出“[[Historical Amnesia|历史健忘症]]”（Historical Amnesia）[[Construct|构念]]；同时长期与[[Jason Beech|杰森·比奇]]合作推动比较[[Educational Space|教育空间]]思维革新，研究涵盖[[Internationalization of Higher Education|高等教育国际化]]、教师教育、国际研究合作与[[Scientific Mobility|学术流动]]的方法论及伦理重构。
+> - **代表贡献** 1. 统计 1955–1994 年三大国际期刊近两千篇文章的研究策略，以历史研究占比跌破 5% 的数据确立“历史健忘症”诊断；2. 推进福柯历史谱系学与[[Post-structuralism|后结构主义]]在比较教育史学中的应用[[Paradigm|范式]]；3. 与比奇共同倡导超越全球/地方与空间/场所二元对立的[[Relational Space|关系性空间]]框架，并将其延伸至[[Topological Spatialisation|拓扑空间化]]、[[Spatial-Temporalities|时空性]]与超越人类空间性。
 
 ---
 
@@ -78,7 +83,7 @@ updated: 2026-12-09
 > - **1963** 出生于加拿大。
 > - **2000** 在伦敦大学教育学院完成比较教育史学方向哲学博士学位，受欧洲史学传统与[[Critical Theory|批判理论]]熏陶。
 > - **2001** 在圣安东尼奥举行的 [[Comparative and International Education Society|CIES]] 年会上发表《通过福柯弥合鸿沟：在比较教育中重塑历史》（*Reinventing the historical in comparative education: Bridging the gap through Foucault*），公布三大期刊近两千篇文章的计量结果，正式提出“[[Historical Amnesia|历史健忘症]]”论断。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 156)]]
-> - **2000s–2010s** 任教于西安大略大学教育学院，出版维多利亚时代教师比较史与教育空间化专著；2014 年与[[Jason Beech|比奇]]连续发表两篇倡导比较教育新空间理论的研究，推动学科“空间转向”。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 185)]]
+> - **2000s–2010s** 任教于西安大略大学教育学院，出版维多利亚时代教师比较史与教育空间化专著；2014 年与比奇连续发表两篇倡导比较教育新空间理论的研究，推动学科“空间转向”。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 185)]]
 > - **2016–2017** 当选 [[Comparative and International Education Society|CIES]] 会长，推动学科反思全球不平等、历史记忆与学术伦理。
 > - **2020s–至今** 从西安大略大学荣休并担任安大略省民选公立学区理事，继续与比奇及魏薇合作推进比较教育空间理论在拓扑、时空交织与超越人类维度的拓展。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 183–201)]]
 
@@ -96,9 +101,9 @@ updated: 2026-12-09
 >   - **关键概念／方法** 新文化史、规训权力、主体化机制。
 >   - **阶段转向** 将后结构主义比较史学推进到具体的微观教师史与档案经验研究。
 > - **2014–至今 — [[Relational Space|关系性空间]]倡议与空间理论三重延伸**
->   融合地理学与社会学空间理论，先是破除全球/地方二元对立，考察国际志愿支教、[[Student Mobility|学生流动]]与[[Global Citizenship|全球公民教育]]的[[Space Production|空间生产]]逻辑；随后针对算法数据化与生态危机挑战，提出将空间理论延伸至拓扑、时空与超越人类维度。
->   - **代表著作** *Spatializing International and Comparative Education* (2014); *Replacing Old Spatial Empires of the Mind* (with [[Jason Beech]], 2014); *Spatial Theorizing in Comparative and International Education Research* (with [[Jason Beech]], 2014); *International [[Service Learning]]: Engaging Host Communities* (2015); *Stretching spatial theories in comparative education* (with [[Jason Beech]] & Wei Wei, 2025)。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 183–201)]]
->   - **关键概念／方法** [[Relational Space\|关系性空间]]、[[Topological Spatialisation\|拓扑空间化]]、[[Spatial-Temporalities\|时空性]]、[[Beyond-Human Spatialities\|超越人类空间性]]。
+>   融合地理学与社会学空间理论，先是破除[[Global-Local Binary|全球/地方二元对立]]，考察国际志愿支教、[[Student Mobility|学生流动]]与[[Global Citizenship|全球公民教育]]的[[Space Production|空间生产]]逻辑；随后针对算法数据化与生态危机挑战，提出将空间理论延伸至拓扑、时空与超越人类维度。
+>   - **代表著作** *Spatializing International and Comparative Education* (2014); *Replacing Old Spatial Empires of the Mind* (with [[Jason Beech]], 2014); *Spatial Theorizing in Comparative and [[International Education]] Research* (with [[Jason Beech]], 2014); *International [[Service Learning]]: Engaging Host Communities* (2015); *Stretching spatial theories in comparative education* (with [[Jason Beech]] & Wei Wei, 2025)。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 183–201)]]
+>   - **关键概念／方法** [[Relational Space\|关系性空间]]、[[Topological Spatialisation\|拓扑空间化]]、[[Spatial-Temporalities\|时空性]]、超越人类空间性。
 >   - **阶段转向** 从历史时间轴的纵向批判延伸至关系性、拓扑化与多物种共生的横向空间伦理构建。
 
 ---
@@ -112,7 +117,7 @@ updated: 2026-12-09
 > > *According to a recent study, '[[Research Strategies in Comparative Education]] from 1955 to 1994 revealed that only 10.5 per cent of almost 2000 articles in the International Journal of Educational Development, Comparative Education and Comparative Education Review relied on historiography and historical research'. And, even more disappointing: 'From 1985–1995, less than 5 per cent of all articles published were characterized as historical studies'. This state of affairs has prompted one commentator to observe that our [[Champ|field]] suffers from 'historical amnesia' (Larsen, 2001).*
 
 > [!person-thesis] 主张二｜比较教育空间研究应超越全球与地方二元对立，把关系性空间进一步拉伸至拓扑、时空交织与超越人类维度
-> 在 2014 年与[[Jason Beech|比奇]]共同发起空间转向倡议时，拉森主张打破全球/地方与空间/场所（space/place）的二元对立，将空间界定为由社会活动生产并反过来塑造社会活动的关系装配。十年后，她与比奇及魏薇进一步反思既有空间研究的静态描述倾向，主张将比较教育的空间理论拉伸至三条前沿路径：追踪非地理邻近连接与流形变形的[[Topological Spatialisation|拓扑空间化]]、揭示时间与空间相互构成的[[Spatial-Temporalities|时空性]]，以及直面生态危机、打破人类中心主义的[[Beyond-Human Spatialities|超越人类空间性]]。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 183–201)]]
+> 在 2014 年与比奇共同发起空间转向倡议时，拉森主张打破全球/地方与空间/场所（space/place）的二元对立，将空间界定为由社会活动生产并反过来塑造社会活动的关系装配。十年后，她与比奇及魏薇进一步反思既有空间研究的静态描述倾向，主张将比较教育的空间理论拉伸至三条前沿路径：追踪非地理邻近连接与流[[Shape-Shifting|形变]]形的[[Topological Spatialisation|拓扑空间化]]、揭示时间与空间相互构成的[[Spatial-Temporalities|时空性]]，以及直面生态危机、打破人类中心主义的超越人类空间性。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 183–201)]]
 
 ---
 

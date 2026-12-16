@@ -52,6 +52,7 @@ related_methods:
   - "[[Documentary Analysis]]"
   - "[[Expert Interview]]"
   - "[[Qualitative Content Analysis]]"
+  - "[[Content Analysis]]"
   - "[[Comparative Policy Analysis]]"
   - "[[In-depth Interview]]"
   - "[[Transcription in Qualitative Research]]"
@@ -77,14 +78,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-11-20
-updated: 2026-12-15
+updated: 2026-12-16
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hippach-Schneider_Rieder_2022_RCIE"
 argument_key: "Argument_Hippach-Schneider_Rieder_2022_RCIE"
 argument_display_title: "Between pressure to act and framework for action – the actors in the German and Swiss vocational education and training systems in the face of digitalisation"
 argument_kind: "journal-article"
-argument_related_count: 44
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -128,7 +129,7 @@ issuing_organization: ""
 > |------|----------------|
 > | **文献与政策文本分析**<br>[[Documentary Analysis]] | 检索 2016 至 2019 年间德瑞两国关于数字化与职教体系的初级政策文本、法案条文、行会倡议、白皮书及学术[[Document\|文献]]，归纳为五大主题群组与七类相关度分级范畴。 |
 > | **半结构化专家访谈**<br>[[Expert Interview]] | 针对德瑞两国职教与数字化交叉领域的 16 位核心行动者代表实施指南式访谈（Niebert & Gropengiesser, 2013; Coughlan et al., 2009），各访谈 8 位，覆盖雇主组织、工会、联邦主管部委、州文教部门、督导机构与教师协会。 |
-> | **质性内容分析**<br>[[Qualitative Content Analysis]] | 依据菲利普·迈林（Philipp Mayring）的归纳总结性质性内容分析规程（Mayring & Fenzl, 2019），对访谈逐字稿进行文本缩减、范畴提炼与双人独立循环复核，提取行动者诉求与利益博弈焦点。 |
+> | **质性内容分析**<br>[[Qualitative Content Analysis]] | 依据菲利普·迈林（Philipp Mayring）的归纳总结性质性[[Content Analysis\|内容分析]]规程（Mayring & Fenzl, 2019），对访谈逐字稿进行文本缩减、范畴提炼与双人独立循环复核，提取行动者诉求与利益博弈焦点。 |
 > | **比较政策分析**<br>[[Comparative Policy Analysis]] | 横向对照德瑞两国在法律宪制权限、政策行动空间、社会伙伴权能配比以及数字化应对弹性上的制度共性与国别分异（Ebner & Nikolai, 2010; Trampusch & Busemeyer, 2010）。 |
 
 > [!sample-panel]- 样本与材料快照

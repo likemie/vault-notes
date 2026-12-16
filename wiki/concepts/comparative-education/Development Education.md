@@ -9,9 +9,9 @@ aliases:
 summary: "聚焦全球南方国家教育现代化、体制重塑与国际援助合作的专门学术研究与政策实务领域。二战后因去殖民化与冷战地缘博弈而兴起，长期与侧重理论建构的主流比较教育学保持建制分流；后伴随多边开发银行的主权借贷与结构调整，从学术系所分立转向以项目评估、信贷约束与政策咨询为主轴的实务运作，但面临设计端理念前沿与执行端官僚失能、资金拨付考核与实质学习成效脱节的深层制度张力。"
 type: concept
 domain: "comparative-education"
-related_count: 69
-related_level: 6
-related_stars: "💎💎"
+related_count: 73
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/comparative-education
@@ -22,9 +22,12 @@ tags:
   - theory/dependency
 related_concepts:
   - "[[International Education]]"
+  - "[[Social Economy]]"
   - "[[Multilateral Development Bank]]"
   - "[[International Baccalaureate]]"
   - "[[International Schools]]"
+  - "[[Intercultural Understanding]]"
+  - "[[Global Competence]]"
   - "[[Champ]]"
   - "[[Policy Conditionalities]]"
   - "[[Epistemology]]"
@@ -49,10 +52,10 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Return on Investment]]"
   - "[[Variable]]"
-  - "[[Performance Indicators]]"
   - "[[Warehousing of Good Practices]]"
   - "[[Development Turn in Comparative Education]]"
   - "[[Educational Multilateralism]]"
+  - "[[Performance Indicators]]"
 related_theories:
   - "[[Phenomenology]]"
   - "[[Structural Functionalism]]"
@@ -62,9 +65,9 @@ related_theories:
   - "[[Modernization Theory]]"
   - "[[Dependency Theory]]"
   - "[[Historical Institutionalism]]"
-  - "[[World-Systems Theory]]"
   - "[[Conditioned State Theory]]"
   - "[[Strategic Bargaining Theory]]"
+  - "[[World-Systems Theory]]"
 related_methods:
   - "[[Historical-Comparative Method]]"
   - "[[Cost-Benefit Analysis]]"
@@ -93,19 +96,20 @@ related_arguments:
   - "[[Argument_Castro_2009_MultilateralBanks]]"
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Chiu_2012_JCST]]"
   - "[[Argument_Rust_2009_Reflections]]"
   - "[[Argument_Niemann_Martens_2018_GSP]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
 confidence: high
 status: active
 created: 2026-10-01
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 ---
 
 > [!def] Development Education
-> **发展教育（Development Education）**，在比较与[[International Education|国际教育]]研究中常与“发展中国家教育研究”（Education in Developing Countries）或“国际发展教育”（International Development Education）互称，指聚焦亚洲、非洲、拉丁美洲等全球南方国家的教育体制建设、社会经济现代化、教育扩张、不平等治理以及双多边国际发展援助合作的专门学术研究与政策实务领域。二战后受去殖民化与冷战地缘博弈推动，该领域长期与偏向欧美历史哲学的传统理论比较教育学保持平行分流；后在[[Multilateral Development Bank|多边开发银行]]（以[[World Bank|世界银行]]与[[Inter-American Development Bank|泛美开发银行]]为代表）的深度介入下，演进为依托专业技术官员与主权信贷的实务治理体系。发展教育的实务运作面临项目设计端敏捷吸收先进理念与执行端陷入繁琐审计泥潭、资金拨付考核与学生实质学业成效脱节的制度困境。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 455–457, 470–472)]]; [[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 541–542)]]
+> **发展教育（Development Education）**，在比较与[[International Education|国际教育]]研究中常与“发展中国家教育研究”（Education in Developing Countries）或“国际发展教育”（International Development Education）互称，指聚焦亚洲、非洲、拉丁美洲等全球南方国家的教育体制建设、[[Social Economy|社会经济]]现代化、教育扩张、不平等治理以及双多边国际发展援助合作的专门学术研究与政策实务领域。二战后受去殖民化与冷战地缘博弈推动，该领域长期与偏向欧美历史哲学的传统理论比较教育学保持平行分流；后在[[Multilateral Development Bank|多边开发银行]]（以[[World Bank|世界银行]]与[[Inter-American Development Bank|泛美开发银行]]为代表）的深度介入下，演进为依托专业技术官员与主权信贷的实务治理体系。发展教育的实务运作面临项目设计端敏捷吸收先进理念与执行端陷入繁琐审计泥潭、资金拨付考核与学生实质学业成效脱节的制度困境。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 455–457, 470–472)]]; [[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 541–542)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向一种以全球南方后发国家为研究对象，兼具高校学术建制（应用研究分支）与超国家金融治理工具（贷款项目实务）双重属性的知识与行动体系。
@@ -118,7 +122,7 @@ updated: 2026-12-14
 > *The use of the word ‘borrowers’ here does not only imply the borrowing of funds. Rather, the word ‘borrowers’ in this statement should also be seen as it has traditionally been used in comparative education: as referring to the borrowing of (particular) ideas. That is, when ‘client countries’ receive a loan for educational purposes from the World Bank, this act is not only a transfer of funds, but it is also an educational transfer. Together with financial resources, the ‘client country’ receives a particular vision of education.*
 
 > [!boundary]- 概念边界
-> - 不等于 [[International Education|国际教育]] — 国际教育侧重跨国人员流动、[[International Baccalaureate|国际文凭]]（IB）课程、[[International Schools|国际学校]]、跨文化理解与全球胜任力培养；发展教育则聚焦于发展中国家[[National Education|国民教育]]体系的制度建设、脱贫发展与外部援助规训；在学校实务层面，发展教育也指开展国际教育时将重心放在发展议题上的具体称谓（Marshall, 2006）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> - 不等于 [[International Education|国际教育]] — 国际教育侧重跨国人员流动、[[International Baccalaureate|国际文凭]]（IB）课程、[[International Schools|国际学校]]、[[Intercultural Understanding|跨文化理解]]与[[Global Competence|全球胜任力]]培养；发展教育则聚焦于发展中国家[[National Education|国民教育]]体系的制度建设、脱贫发展与外部援助规训；在学校实务层面，发展教育也指开展国际教育时将重心放在发展议题上的具体称谓（Marshall, 2006）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 > - 不等于 抽象理论比较教育学 — 传统比较教育学聚焦欧美工业化国家的体制比较与普适社会科学规律建构，长期对第三世界发展实务关注有限；发展教育则高度偏向应用导向、工程导向与政策评估导向。
 
 ---

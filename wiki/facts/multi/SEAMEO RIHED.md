@@ -11,7 +11,7 @@ subtype: organization
 region: multi
 fact_region: "multi"
 fact_kind: "organization"
-fact_related_count: 21
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -36,16 +36,19 @@ related_concepts:
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Raymond Boudon]]"
 related_facts:
   - "[[SEAMEO]]"
   - "[[UNESCO]]"
+  - "[[Ford Foundation]]"
   - "[[ASEAN]]"
   - "[[Southeast Asian Higher Education Common Space]]"
   - "[[ASEAN Education Ministers Meeting]]"
   - "[[ASEAN Economic Community]]"
   - "[[Bologna Process]]"
   - "[[AIMS Programme]]"
+  - "[[ASEAN Qualifications Reference Framework]]"
   - "[[ASEAN University Network]]"
   - "[[SHARE Programme]]"
 related_arguments:
@@ -55,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-16
 ---
 
 ---
@@ -64,7 +67,7 @@ updated: 2026-11-19
 > [[SEAMEO|东南亚教育部长组织]]高等教育与发展区域中心（SEAMEO Regional Centre for Higher Education and Development, SEAMEO RIHED）是东南亚教育部长组织设立的自治专门中心；代表成员国教育部门的政府权威，致力于推进覆盖全域高校的宏观政策对话、跨国质量保障框架对接以及[[Student Mobility|学生流动]]试点，构成了东南亚高等教育政府间多边治理与空间协调的核心政策枢纽。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151–152)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 组织雏形源于 1959 年[[UNESCO|联合国教科文组织]]、国际大学协会与福特基金会的联合倡议，1970 年在新加坡正式设立，后于 1985 年暂停运作；1993 年东南亚教育部长组织（SEAMEO）部长理事会正式决定在泰国曼谷重建该中心，以应对冷战后东南亚高等教育扩张与区域一体化协调诉求。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
+> - **成立时间 / 创设背景** 组织雏形源于 1959 年[[UNESCO|联合国教科文组织]]、国际大学协会与[[Ford Foundation|福特基金会]]的联合倡议，1970 年在新加坡正式设立，后于 1985 年暂停运作；1993 年东南亚教育部长组织（SEAMEO）部长理事会正式决定在泰国曼谷重建该中心，以应对冷战后东南亚高等教育扩张与区域一体化协调诉求。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
 > - **总部地点 / 业务辐射** 设于泰国曼谷，由泰国高等教育、科学、研究与创新部承办；业务覆盖东南亚教育部长组织全部 11 个成员国（含[[ASEAN|东盟]]十国与东帝汶）的全体公立与私立高校，并向东亚峰会对话伙伴拓展。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
 > - **法人属性与经费基础** 属于政府间区域国际组织的自治附属机构，常设行政预算由东道国泰国政府与各成员国教育部专项拨款支持，业务项目依托国际发展援助基金与多边伙伴联合资助。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
 > - **核心宗旨与法定职责** 代表具备政策制定与采纳权力的主权国家政府行动者，围绕高教机会公平、卓越追求与区域连通确立中长期发展议程，推进构建[[Southeast Asian Higher Education Common Space|东南亚高等教育共同空间]]。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151–152)]]
@@ -93,7 +96,7 @@ updated: 2026-11-19
 >
 >   - **2008** 发布《高等教育趋同：[[Bologna Process|博洛尼亚进程]]的经验教训》测绘报告，明确提示规避欧洲自上而下的同构趋同路径，并提出“迈向东南亚高等教育共同空间”蓝图。
 >   - **2010** 发起马印泰（M-I-T）学生流动试点，后升级为覆盖多国的[[AIMS Programme|亚洲国际学生流动计划]]（AIMS）。
->   - **2012** 发布东南亚国家质保模型研究报告，推进国家资格框架与东盟资历参考框架（AQRF）对标。
+>   - **2012** 发[[Raymond Boudon|布东]]南亚国家质保模型研究报告，推进国家资格框架与[[ASEAN Qualifications Reference Framework|东盟资历参考框架]]（AQRF）对标。
 >   - **2024** 协同东盟正式联合签署《东南亚高等教育共同空间宣言》，将长期培育的政策架构固化为区域最高政治承诺。
 
 ---

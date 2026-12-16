@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: global
 person_region: "global"
-person_related_count: 16
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -30,9 +30,11 @@ related_concepts:
   - "[[Public-Private Partnership]]"
   - "[[Internationalism]]"
   - "[[Educational Space]]"
+  - "[[Curricular Markets]]"
   - "[[Symbolic Capital]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Multiple Correspondence Analysis]]"
 related_instruments: []
 related_persons:
   - "[[Pierre Bourdieu]]"
@@ -41,20 +43,21 @@ related_persons:
 related_facts:
   - "[[International School of Geneva]]"
   - "[[PISA]]"
+  - "[[Cambridge Assessment International Education]]"
   - "[[SPECTRUM]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 教育社会学与教育史学者，巴黎社会科学高等学院（École des Hautes Études en Sciences Sociales, EHESS）与日内瓦大学（University of Geneva）联合培养社会学与教育学博士（2014），柏林洪堡大学（Humboldt University of Berlin）历史系访问学者。
-> - **核心角色** 研究[[International Baccalaureate|国际文凭]]（IB）学校的历史起源、社会阶层结构与全球化扩张，将[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）的[[Champ|场域]]理论与多重对应分析引入[[International Schools|国际学校]]跨国研究。
+> - **核心角色** 研究[[International Baccalaureate|国际文凭]]（IB）学校的历史起源、社会阶层结构与全球化扩张，将[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）的[[Champ|场域]]理论与[[Multiple Correspondence Analysis|多重对应分析]]引入[[International Schools|国际学校]]跨国研究。
 > - **代表贡献** 提出[[Candidate Capital|考生资本]]概念；结合历史档案与量化场域分析揭示国际文凭学校内部“既定者”与“局外人”的符号及经济分化，并参与剖析公立教育体系中[[Transnational Accreditation|跨国认证]]的[[Public-Private Partnership|公私合作伙伴关系]]机制。
 
 ---
@@ -67,8 +70,8 @@ updated: 2026-12-15
 
 > [!work-line] 主要著作
 > - **2014 — *Les IB Schools, une internationale élitiste. Émergence d’un espace mondial d’enseignement secondaire au XXe siècle*** 博士学位著作，基于 2008–2009 学年 124 个国家 1,579 所 IB 学校的数据库执行多重对应分析，提出[[Candidate Capital|考生资本]]概念以刻画全球 IB 学校场域的双轴分化（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 599, 605–606]]）。
-> - **2014 — *A ‘Miniature League of Nations’: Inquiry into the Social Origins of the international school, 1924–1930*** 历史社会学研究，追溯[[International School of Geneva|日内瓦国际学校]]在两次世界大战之间作为“微型国际联盟”所开创的双语及跨国课程市场起源（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 597, 606]]）。
-> - **2018 — *Transnational accreditation for public schools: IB, [[PISA]] and other public–private partnerships*** 与 Gita Steiner-Khamsi 合著，系统比较公立学校体系引入 IB、CAIE 与 PISA 跨国认证的两种公私合作模式及其“加国家”性质（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 595–607]]）。
+> - **2014 — *A ‘Miniature League of Nations’: Inquiry into the Social Origins of the international school, 1924–1930*** 历史社会学研究，追溯[[International School of Geneva|日内瓦国际学校]]在两次世界大战之间作为“微型国际联盟”所开创的双语及跨国[[Curricular Markets|课程市场]]起源（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 597, 606]]）。
+> - **2018 — *Transnational accreditation for public schools: IB, [[PISA]] and other public–private partnerships*** 与 Gita Steiner-Khamsi 合著，系统比较公立学校体系引入 IB、[[Cambridge Assessment International Education|CAIE]] 与 PISA 跨国认证的两种公私合作模式及其“加国家”性质（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 595–607]]）。
 
 ---
 

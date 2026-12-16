@@ -5,31 +5,39 @@ aliases:
 summary: "集成了计算机处理、数字显示与触控交互功能的电子教学界面，在课堂教学中通过多媒体展示、即时书写标注与交互反馈重构师生互动；其实际促学效能高度依赖教师的教学法设计整合与工作量制度支持，而非单纯的硬件技术替代。"
 type: concept
 domain: "educational-technology"
-related_count: 3
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - metax
   - educational-technology
 related_concepts:
+  - "[[Reciprocal Teaching]]"
+  - "[[Instructional Design]]"
+  - "[[Inquiry-Based Learning]]"
+  - "[[Learning Gain]]"
+  - "[[Academic Achievement]]"
+  - "[[Paradigm]]"
   - "[[Blended Learning]]"
   - "[[Apprenticeship]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[German Dual Education System]]"
 related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-20
+updated: 2026-12-16
 ---
 
 > [!def] Interactive Whiteboards
-> 交互式白板（Interactive Whiteboards, IWB，又称电子白板或智能白板 Smartboards）是指整合了数字显示屏、计算机处理与触摸感应输入技术的教学硬件界面，允许师生在投影表面直接通过触控笔或手指操作数字内容、批注教材并运行交互式教学软件。在教育技术与教学法研究中，交互式白板被视为支持多媒体呈现、全班同步互动与即时可视化的技术中介，其实际效能高度取决于教学组织形式、配套数字资源以及教师工作量与专业发展制度的协同支持，有别于传统黑板或静态投影幕布。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 10)]]
+> 交互式白板（Interactive Whiteboards, IWB，又称电子白板或智能白板 Smartboards）是指整合了数字显示屏、计算机处理与触摸感应输入技术的教学硬件界面，允许师生在投影表面直接通过触控笔或手指操作数字内容、批注教材并运行[[Reciprocal Teaching|交互式教学]]软件。在教育技术与教学法研究中，交互式白板被视为支持多媒体呈现、全班同步互动与即时可视化的技术中介，其实际效能高度取决于教学组织形式、配套数字资源以及教师工作量与专业发展制度的协同支持，有别于传统黑板或静态投影幕布。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 10)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 结合大屏显示与触觉交互的课堂多模态人机交互界面。
@@ -44,7 +52,7 @@ updated: 2026-11-20
 > [!boundary]- 概念边界
 > - 不等于 传统黑板或白板 — 具备数字化存储、多媒体播放与交互计算能力。
 > - 不等于 个人学生终端 — 交互式白板是全班面向的公共显示与集体互动中枢，有别于一对一个性化自适应终端。
-> - 不等于 教学法模式 — 属于硬件技术工具，必须依托特定的教学设计（如探究式教学、互动式反馈）才能产生实质学习增益。
+> - 不等于 教学法模式 — 属于硬件技术工具，必须依托特定的[[Instructional Design|教学设计]]（如[[Inquiry-Based Learning|探究式教学]]、互动式反馈）才能产生实质[[Learning Gain|学习增益]]。
 
 ---
 
@@ -78,7 +86,7 @@ updated: 2026-11-20
 > **教学法整合与技术中介** 围绕技术工具在课堂中的功能定位展开。交互式白板能够显著提升多媒体教学成效，但若缺乏互动教学设计，则容易退化为形式主义的投屏器。
 
 > [!claim] Gunduz & Kutluca; Akar
-> **全班交互与多媒体支架促进学业表现** 元分析证据表明，在中小学课堂中规范引入交互式白板能够产生中等至高度的学业促进效应。白板通过整合视觉线索、动态仿真与即时反馈，增强了抽象概念的可视化表征，提升了学生的课堂参与度与注意聚焦。
+> **全班交互与多媒体支架促进[[Academic Achievement|学业表现]]** [[Meta-analysis|元分析]]证据表明，在中小学课堂中规范引入交互式白板能够产生中等至高度的学业促进效应。白板通过整合视觉线索、动态仿真与即时反馈，增强了抽象概念的可视化表征，提升了学生的课堂参与度与注意聚焦。
 
 ---
 
@@ -108,7 +116,7 @@ updated: 2026-11-20
 
 > [!debates|notitle] 学术争议
 >
-> > [!axis] 教学范式重构 vs 昂贵的形式主义黑板
+> > [!axis] 教学[[Paradigm|范式]]重构 vs 昂贵的形式主义黑板
 > > 围绕交互式白板究竟是推动了以学生为中心的互动教学革命，还是仅仅沦为昂贵的课件翻页器展开争论。
 > >
 > > - **范式支持派** 强调白板提供了动态可视化与多模态交互界面，能够显著提升课堂参与度与认知表征质量。
@@ -124,7 +132,7 @@ updated: 2026-11-20
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Blended Learning]] | 概念 | 交互式白板常作为混合式教学中实体课堂的公共交互中枢与数字呈现支架。 |
-> | [[Apprenticeship]] | 概念 | 双元制职业教育中职业学校运用交互式白板承接前沿工控技术仿真教学。 |
+> | [[Apprenticeship]] | 概念 | [[German Dual Education System\|双元制]]职业教育中职业学校运用交互式白板承接前沿工控技术仿真教学。 |
 
 > [!metax-divider]
 

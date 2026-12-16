@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 56
+fact_related_count: 57
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Transnational Education]]"
   - "[[Empiricism]]"
+  - "[[Global Engagement]]"
   - "[[Construct]]"
   - "[[Discourse]]"
   - "[[Regression to the Mean]]"
@@ -89,7 +90,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-08
-updated: 2026-12-13
+updated: 2026-12-16
 ---
 
 ---
@@ -176,7 +177,7 @@ updated: 2026-12-13
 > - **跨国量化通则确立与文脉反思** 依托跨国变量统计控制寻找超越国别语境的普遍规律，构成战后比较教育实证量化极，引发了强调深嵌制度历史文脉之质性多案例比较学者的持久学术反思。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 20, 28–29)]]
 
 > [!stat-cards]- 核心规模数据
-> - **60+** 全球参与 IEA 周期性学业评价项目的成员国与地区数量。
+> - **60+** [[Global Engagement|全球参与]] IEA 周期性学业评价项目的成员国与地区数量。
 > - **1958** 学者在汉堡联合国教科文组织教育研究所发起筹备跨国测评项目的年份。
 > - **12** 1959 至 1962 年间参与 IEA 首个跨国先导测试的国家数量。
 > - **4 & 8** TIMSS 国际数学与科学趋势研究常态化评估的基础教育年级。

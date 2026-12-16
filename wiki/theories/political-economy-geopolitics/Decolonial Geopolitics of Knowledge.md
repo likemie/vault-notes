@@ -6,10 +6,10 @@ aliases:
 summary: "从去殖民视角审视知识与全球权力空间配置的批判理论，揭示西方认识论如何通过殖民差异维系全球等级秩序，主张打破现代性与殖民性联动并开辟多元认知传统。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 55
-theory_related_level: 5
-theory_related_stars: "💎⭐⭐"
-theory_related_color: "#ffedd5"
+theory_related_count: 60
+theory_related_level: 6
+theory_related_stars: "💎💎"
+theory_related_color: "#fef3c7"
 tags:
 - decolonial-theory
 - geopolitics-of-knowledge
@@ -53,6 +53,9 @@ related_concepts:
   - "[[Knowledge Co-production]]"
   - "[[Metacognition]]"
   - "[[Decodification]]"
+  - "[[Cosmopolitan Cultural Capital]]"
+  - "[[Multiculturalism]]"
+  - "[[Cosmopolitanism]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Critical Geopolitics]]"
@@ -66,6 +69,7 @@ related_methods:
 related_persons:
   - "[[Chen Kuan-Hsing]]"
   - "[[Walter Mignolo]]"
+  - "[[Aníbal Quijano]]"
   - "[[Immanuel Wallerstein]]"
   - "[[Frantz Fanon]]"
   - "[[Arturo Escobar]]"
@@ -78,10 +82,11 @@ related_arguments:
   - "[[Argument_Partaken_2022_Springer]]"
   - "[[Argument_Santos_Silova_2026_Discourse]]"
   - "[[Argument_Indrarajah_2026_NJCIE]]"
+  - "[[Argument_Windle_2019_Discourse]]"
 confidence: medium
 status: draft
 created: '2026-05-07'
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 > [!theory-position] 理论定位
@@ -96,7 +101,7 @@ updated: 2026-12-15
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 1990 年代至 2000 年代初由瓦尔特·米尼奥洛（[[Walter Mignolo]]）、恩里克·杜塞尔（Enrique Dussel）与阿尼瓦尔·基哈诺（Aníbal Quijano）等拉[[Philosophical Aesthetics|美学]]者确立基础。Mignolo (2002) 在 *The [[Geopolitics of Knowledge]] and the Colonial Difference* 中系统阐发去殖民知识地缘政治分析框架。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, pp. 38–39)]]
+> - **提出者与原始文本** 1990 年代至 2000 年代初由瓦尔特·米尼奥洛（[[Walter Mignolo]]）、恩里克·杜塞尔（Enrique Dussel）与[[Aníbal Quijano|阿尼瓦尔·基哈诺]]（Aníbal Quijano）等拉[[Philosophical Aesthetics|美学]]者确立基础。Mignolo (2002) 在 *The [[Geopolitics of Knowledge]] and the Colonial Difference* 中系统阐发去殖民知识地缘政治分析框架。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, pp. 38–39)]]
 > - **原初问题** 20 世纪下半叶民族独立运动虽瓦解了形式上的殖民行政体系，全球南北之间的知识等级、技术依赖与文化依附却持续加剧。西方内部[[Postmodernism|后现代主义]]对启蒙理性的反思局限于欧洲经验内部，无法诊断殖民差异对第三世界造成的系统性压制。
 > - **理论资源与材料** 吸收基哈诺关于“权力的殖民性”（coloniality of power）判断、[[Dependency Theory|依附理论]]、[[Immanuel Wallerstein|沃勒斯坦]]世界体系论，以及弗朗茨·[[Frantz Fanon|法农]]（Frantz Fanon）在《黑皮肤，白面具》（1952）中对殖民主体心理创伤与[[Cultural Hierarchy|文化等级]]的洞察。
 > - **形成路径** 从权力的殖民性推展至知识与存在的殖民性，证明知识始终具备空间与地理位置性；通过引入“殖民差异”，界定出帝国权力边界处知识被抹杀与重构的动力学机制，进而确立“去链接”（delinking）与“认识论不服从”纲领。
@@ -209,4 +214,4 @@ updated: 2026-12-15
 > - [[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral (2022)]] — 将去殖民知识地缘政治与批判地缘政治学结合构建新知识地缘政治框架，剖析全球高等教育创新话语的认识论等级。
 > - [[Argument_Partaken_2022_Springer|Partaken (2022)]] — 回溯法农与陈光兴思想谱系，检视知识生产与知识转移在大国博弈中的权力模态。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 结合去殖民视角与危机认识论，剖析国际组织关于全球学习危机话语中的白人救世主心态、技术主义赤字建构与国家教育主权侵蚀。
-> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 运用去殖民批判剖析澳巴后殖民社会中的世界主义文化资本，揭示表面多元文化主义如何掩盖殖民等级并抹除亚属群体世界主义。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 运用去殖民批判剖析澳巴后殖民社会中的[[Cosmopolitan Cultural Capital|世界主义文化资本]]，揭示表面[[Multiculturalism|多元文化主义]]如何掩盖殖民等级并抹除亚属群体[[Cosmopolitanism|世界主义]]。

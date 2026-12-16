@@ -10,7 +10,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 6
+fact_related_count: 7
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -22,23 +22,24 @@ tags:
   - theme/educational-governance
   - theme/educational-reform
   - theme/federalism
-related_concepts: []
+related_concepts:
+  - "[[Social Support]]"
 related_theories:
   - "[[Actor-Centred Institutionalism]]"
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[Federal Ministry of Education and Research]]"
-  - "[[DigitalPakt Schule]]"
-  - "[[Kooperationsverbot]]"
+  - "[[Hauptschule]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
+  - "[[Federal Ministry of Education and Research]]"
+  - "[[Kooperationsverbot]]"
 related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-16
 ---
 
 ---
@@ -50,7 +51,7 @@ updated: 2026-11-21
 > - **成立时间 / 创设背景** 2018 年德国联盟党与社民党（CDU/CSU/SPD）组阁协议正式写入倡议，旨在化解长期以来联邦各州各自为政导致的学制割裂与文凭互认壁垒。
 > - **总部地点 / 业务辐射** 原拟设于柏林，覆盖全德十六个联邦州的基础教育、职业教育与高等教育统筹协调。
 > - **法人属性与经费基础** 拟设为联邦与各州共建的半官方独立咨询审议平台，由联邦与各州财政共同分担运行开支。
-> - **核心宗旨与法定职责** 研拟跨州统一的教育质量基准，提升普通中学毕业会考（Abitur）与职业资格证书的透明度，协调各级教育数字化发展战略。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 629–630)]]
+> - **核心宗旨与法定职责** 研拟跨州统一的教育质量基准，提升[[Hauptschule|普通中学]]毕业会考（Abitur）与职业资格证书的透明度，协调各级教育数字化发展战略。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 629–630)]]
 
 ---
 
@@ -68,13 +69,13 @@ updated: 2026-11-21
 >
 > - **2021–至今** **学术委员会替代机制**
 >
->   各州文教部长联席会议（KMK）转而通过行政协定设立由 16 名学者组成的常设学术委员会（SWK），仅保留纯粹咨询功能。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 629–630)]]
+>   各州文教部长联席会议（[[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]]）转而通过行政协定设立由 16 名学者组成的常设学术委员会（SWK），仅保留纯粹咨询功能。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 629–630)]]
 
 ---
 
 > [!actor-grid] 组织治理架构
-> - **倡议推动方** [[Federal Ministry of Education and Research|德国联邦教育与研究部（BMBF）]]与联邦大联盟执政党团。
-> - **社会支持方** 德国全国总工会（DGB）与德国雇主联合会（BDA）。
+> - **倡议推动方** [[Federal Ministry of Education and Research|德国联邦教育与研究部]]（BMBF）与联邦大联盟执政党团。
+> - **[[Social Support|社会支持]]方** 德国全国总工会（DGB）与德国雇主联合会（BDA）。
 > - **否决阻抗方** 巴伐利亚州与巴登-符腾堡州政府领导层，依据《基本法》坚守各州独占的文教立法权。
 > - **协调替代机构** 各州文教部长联席会议（KMK）及其下设的常设学术委员会（SWK）。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 629–630)]]
 
@@ -83,7 +84,7 @@ updated: 2026-11-21
 > [!finding-cards] 倡议核心诉求与治理意图
 > - **资格互认与标准可比** 尝试建立全德统一的高中毕业考试（Abitur）与职业能力评估基准，减少跨州升学与就业摩擦。
 > - **跨部门治理衔接** 打破普通教育与职业教育之间的制度藩篱，促进学分互认与职业教育吸引力。
-> - **数字化统筹支持** 配合[[DigitalPakt Schule|学校数字化公约]]落地，提供跨越联邦与各州的顶层数字化教学标准协调。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 629–631)]]
+> - **数字化统筹支持** 配合学校数字化公约落地，提供跨越联邦与各州的顶层数字化教学标准协调。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 629–631)]]
 
 > [!citation-card] 地方州长对国家教育委员会的抵制言论
 > 巴伐利亚州州长马库斯·索德尔担忧来自柏林的中央统一高中毕业会考要求；巴登-符腾堡州州长温弗里德·克雷奇曼更是直言该机构毫无用处，并强调各州在教育事务上的宪法责任以及各州文教部长联席会议承担的协调职能。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 630)]]

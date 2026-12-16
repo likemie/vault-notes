@@ -11,7 +11,7 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 1
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -23,35 +23,40 @@ tags:
   - theme/educational-governance
   - theme/educational-finance
   - level/primary-secondary
-related_concepts: []
+related_concepts:
+  - "[[Informationalization]]"
+  - "[[Mobile Devices]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[Federal Ministry of Education and Research]]"
+  - "[[German Dual Education System]]"
+  - "[[Kooperationsverbot]]"
 related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-12-07
+updated: 2026-12-16
 ---
 
 ---
 
 > [!claim] 项目定位
-> 德国联邦政府与十六个联邦州在 2019 年正式签署并实施国家级教育信息化投资计划，由联邦财政在五年内提供 50 亿欧元专项资金，重点支持各州中小学与职业学校建设现代数字技术基础设施、校园宽带网络与数字化教学环境。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 629)]]
+> 德国联邦政府与十六个联邦州在 2019 年正式签署并实施国家级[[Informationalization|教育信息化]]投资计划，由联邦财政在五年内提供 50 亿欧元专项资金，重点支持各州中小学与职业学校建设现代数字技术基础设施、校园宽带网络与数字化教学环境。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 629)]]
 
 > [!program-context] 项目背景
 > - **立项时间与周期** 2019 年 5 月正式生效，资助周期为 2019 年至 2024 年。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 629)]]
-> - **发起方与资助机制** 由德国联邦教育与研究部发起，联合十六州文教部长联席会议签署行政协议；联邦提供 50 亿欧元基础拨款，各州至少配套提供 10%（约 5.5 亿欧元）共同出资。
-> - **覆盖范围与对象** 覆盖德国全境公立中小学校、特殊教育学校以及作为双元制职业教育培训基石的公立职业学校（Berufsschulen）。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 629)]]
+> - **发起方与资助机制** 由[[Federal Ministry of Education and Research|德国联邦教育与研究部]]发起，联合十六州文教部长联席会议签署行政协议；联邦提供 50 亿欧元基础拨款，各州至少配套提供 10%（约 5.5 亿欧元）共同出资。
+> - **覆盖范围与对象** 覆盖德国全境公立中小学校、特殊教育学校以及作为[[German Dual Education System|双元制]]职业教育培训基石的公立职业学校（Berufsschulen）。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 629)]]
 > - **核心问题导向** 应对全球工业 4.0 与数字化转型对人才技能结构的新要求，化解德国各级各类学校长期存在的网络连接迟缓、数字化终端匮乏及多媒体教学设备陈旧等结构性危机。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 621, 629)]]
 
 ---
 
 > [!claim] 核心干预假说与宪制突破
-> 联邦政府通过修改《基本法》第 104c 条绕过联邦制合作禁令（Kooperationsverbot），以中央直接专项转移支付的形式，为各州学校提供数字化硬件与系统基础设施补偿，从而提升全国学校教育与双元制职业培训的数字化适应水平。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 629)]]
+> 联邦政府通过修改《基本法》第 104c 条绕过[[Kooperationsverbot|联邦制合作禁令]]（Kooperationsverbot），以中央直接专项转移支付的形式，为各州学校提供数字化硬件与系统基础设施补偿，从而提升全国学校教育与双元制职业培训的数字化适应水平。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 629)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 推动全国学校数字基础设施标准化升级，促进信息技术与各学科教学深度融合，缩小不同联邦州之间以及普通学校与职业学校之间的数字化装备差距。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, p. 629)]]
@@ -79,7 +84,7 @@ updated: 2026-12-07
 >   2019 年 3 月《基本法》第 104c 条正式修订生效，同年 5 月联邦与十六州达成行政协议启动申报，但执行过程中暴露出申报程序繁琐与审批流转迟滞等科层问题。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 629–630)]]
 >
 >   - **2019** 《基本法》第 104c 条正式施行，数字公约行政协议全面生效。
->   - **2020** 针对新冠疫情暴露的远程授课危机，联邦与各州追加签署关于教师数字工作终端与困难学生移动设备的补充资助协议。
+>   - **2020** 针对新冠疫情暴露的远程授课危机，联邦与各州追加签署关于教师数字工作终端与困难学生[[Mobile Devices|移动设备]]的补充资助协议。
 
 ---
 

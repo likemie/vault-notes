@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: ghana
 person_region: "ghana"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 12
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1909"
 died: "1972"
 lifespan: "1909–1972"
@@ -24,9 +24,12 @@ tags:
   - theme/pan-africanism
   - theme/anti-imperialism
 related_concepts:
+  - "[[Benevolence]]"
+  - "[[Construct]]"
+  - "[[Policy Conditionalities]]"
   - "[[Epistemic Coloniality]]"
-  - "[[Geopolitics of Knowledge]]"
   - "[[Knowledge Production]]"
+  - "[[Geopolitics of Knowledge]]"
   - "[[Pluriverse]]"
   - "[[Global Regionalisms]]"
 related_theories:
@@ -42,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-16
 ---
 
 ---
@@ -55,7 +58,7 @@ updated: 2026-11-19
 > [!citation-card] 人物定位的关键来源
 > 新殖民主义具有隐蔽性，常在仁善援助与国际合作的幌子下运转。掠夺性力量通过对大学课程、教学法与学术成果的全面控制，固化权力与知识的等级体系。后发国家不能坐等掠夺性强权的善意施舍来纠正殖民主义造成的历史创伤；反抗新殖民主义的斗争，必须依赖被压迫民族在思想上形成明确共识，依靠内生团结共同瓦解持续存在的依附机制。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 5, 7, 12, 14–15)]]
 >
-> *Neocolonialism is insidious as it often works under the veneer of benevolence and cooperation (Nkrumah, 1965)... entrenching the hierarchies of power and knowledge through control of curricula, pedagogy, and scholarship... the battle against neocolonialism necessitates shared ideological clarity on how to oppose the hegemonic epistemological forces of neocoloniality and build collective unity... Nkrumah (1965) declares that the under-developed world cannot wait for the goodwill or generosity of exploitative powers to redress the wrongs of colonialism; rather it is incumbent upon the under-developed to resist the forces that seek to keep it down...*
+> *Neocolonialism is insidious as it often works under the veneer of [[Benevolence|benevolence]] and cooperation (Nkrumah, 1965)... entrenching the hierarchies of power and knowledge through control of curricula, pedagogy, and scholarship... the battle against neocolonialism necessitates shared ideological clarity on how to oppose the hegemonic epistemological forces of neocoloniality and build collective unity... Nkrumah (1965) declares that the under-developed world cannot wait for the goodwill or generosity of exploitative powers to redress the wrongs of colonialism; rather it is incumbent upon the under-developed to resist the forces that seek to keep it down...*
 
 ---
 
@@ -70,13 +73,13 @@ updated: 2026-11-19
 
 > [!work-line] 代表性论著
 > - **1963 — *Africa Must Unite*** 呼吁非洲国家超越狭隘国界藩篱，构建政治、经济与防务统一体，开辟自主发展道路。
-> - **1965 — *Neo-Colonialism: The Last Stage of Imperialism*** 首次系统界定新殖民主义构念，揭示前宗主国借助资本流动、技术特权与教育输出操纵受援国主权的政治经济学机制。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 5, 7, 11)]]
+> - **1965 — *Neo-Colonialism: The Last Stage of Imperialism*** 首次系统界定新殖民主义[[Construct|构念]]，揭示前宗主国借助资本流动、技术特权与教育输出操纵受援国主权的政治经济学机制。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 5, 7, 11)]]
 > - **1970 — *Class Struggle in Africa*** 剖析后殖民国家内部新兴官僚买办阶级与跨国资本共谋维护旧有特权的社会结构。
 
 ---
 
 > [!person-thesis] 主张一｜新殖民主义以发展合作与援助为外衣实施结构性支配
-> 政治主权形式上的宣告绝不意味着压迫关系的消亡。新殖民统治往往披着多边合作、人道援助或教育交流的中立外衣，暗中通过贷款附加条件、课程设置操纵与技术标准锁定，将发展中社会牢牢束缚在依附链条之中。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 5, 7)]]
+> 政治主权形式上的宣告绝不意味着压迫关系的消亡。新殖民统治往往披着多边合作、人道援助或教育交流的中立外衣，暗中通过[[Policy Conditionalities|贷款附加条件]]、课程设置操纵与技术标准锁定，将发展中社会牢牢束缚在依附链条之中。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 5, 7)]]
 >
 > > [!thesis-quote] 恩克鲁玛（1965）论新殖民主义的伪装性
 > > 新殖民主义具有隐蔽性，往往在仁善援助与国际合作的幌子下运转，通过控制课程、教学法与学术评价来固化权力与知识的等级体系。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 5, 7)]]
@@ -97,7 +100,7 @@ updated: 2026-11-19
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Epistemic Coloniality]] | 概念 | 恩克鲁玛新殖民主义理论在知识生产与大学课程维度的批判深化。 |
+> | [[Epistemic Coloniality]] | 概念 | 恩克鲁玛新殖民主义理论在[[Knowledge Production\|知识生产]]与大学课程维度的批判深化。 |
 > | [[Geopolitics of Knowledge]] | 概念 | 恩克鲁玛揭示外部强权通过技术输出与学术标准控制边缘国家的地缘视角。 |
 > | [[Knowledge Production]] | 概念 | 恩克鲁玛主张后发国家夺回自主权、摆脱外部议程控制的核心领域。 |
 > | [[Pluriverse]] | 概念 | 恩克鲁玛主张打破霸权支配后构建的平等共生世界愿景。 |
