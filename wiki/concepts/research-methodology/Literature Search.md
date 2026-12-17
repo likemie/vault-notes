@@ -727,6 +727,7 @@ updated: 2026-12-17
 > | [Memory of the World](https://library.memoryoftheworld.org) | 保存被遗忘和稀缺的书籍与文献 |
 > | [Ocean of PDF](https://oceanofpdf.com) | 免费 PDF 电子书搜索 |
 > | [Liber3](https://liber3.eth.limo) | Web3 去中心化电子书检索，通过 ENS 域名访问 |
+> | [OpenSLUM](https://open-slum.org/) | 影子图书馆可用性监控站（Shadow Library Uptime Monitor），实时追踪 Library Genesis、Z-Library、Sci-Hub 等镜像域名在线状态 |
 
 > [!index-table] 中文阅读平台
 > | 资源 | 说明 |
