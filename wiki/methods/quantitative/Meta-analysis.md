@@ -180,7 +180,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -466,3 +466,4 @@ updated: 2026-12-09
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 阐述初级研究、一级元分析与《可见的学习》二阶元分析的三层综合架构，并针对离散度、文件抽屉问题、西方样本、实施脱节与被动议题五项质疑提出回应（pp. 43–53）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 梳理涵盖逾 9 万项研究的元分析证据体量与六项常见挑战，论证设定 $d > 0.40$ 门槛过滤发表偏倚假阳性、建立教育研究[[Preregistration|预注册]]机制及结合观测数据完善实施指导的必要性（pp. 17–19）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 梳理教育元分析合并小样本与探索调节变量的三项优势，并系统剖析概念等价性、实施变异、发表偏倚（约 0.18）与聚类权重四重局限（pp. 238–244）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 综合四源 228 项学习策略元分析，论证不能脱离预学习、表层、深层与迁移阶段对元分析平均效应做静态排名。
