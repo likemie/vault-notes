@@ -171,4 +171,4 @@ updated: 2026-12-17
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 正式提出并阐述该概念模型，通过整合 228 项元分析（301 项效应、18,956 项研究）检验各阶段学习策略的差[[Alienation|异化]]效应量。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 正式提出并阐述该概念模型，通过整合 228 项元分析（301 项效应、18,956 项研究）检验各阶段学习策略的差异化效应量。

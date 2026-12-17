@@ -67,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-03
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -164,7 +164,7 @@ updated: 2026-12-12
 > [!dev-timeline] 认知灵活性理论演进脉络
 > - **1980 年代　认知灵活性理论（CFT）创立** 斯皮罗等（Spiro et al., 1988）针对复杂领域高级学习提出 CFT，批判传统线性教学的过度简化偏见，提倡“非线性随机超文本访问”与多重视角重访。
 > - **1990 年代　认知心理学任务转换[[Paradigm\|范式]]成熟** Rogers and Monsell (1995) 与 Meiran (1996) 确立任务转换范式（[[Cognitive Shifting\|task switching]] Paradigm），量化了转换损耗（Switch Cost）的认知心理学与神经机制。
-> - **2000–2010 年代　[[Executive Function\|执行功能]]三元模型奠基** Miyake et al. (2000) 与 Diamond (2013) 确立执行功能三成分（[[Working Memory\|工作记忆]]、[[Inhibitory Control\|抑制控制]]、认知灵活性），将灵活性定位为人类高级适应能力的顶峰。
+> - **2000–2010 年代　[[Executive Function\|执行功能]]三元模型确立** Miyake et al. (2000) 与 Diamond (2013) 确立执行功能三成分（[[Working Memory\|工作记忆]]、[[Inhibitory Control\|抑制控制]]、认知灵活性），将灵活性定位为人类高级适应能力的顶峰。
 > - **2020 年代　[[Creativity\|创造力]][[Three-Level Meta-Analysis\|多层元分析]]与教育干预验证** [[Argument_Guo_2025_TSC\|Guo et al. (2025)]] 实证确立聚焦认知灵活性的思维训练的高效能（$g = 0.762$），并与发散测量及技术型工具形成完整的干预生态。
 
 ---
@@ -243,6 +243,7 @@ updated: 2026-12-12
 > - [[Argument_Runco_2026_CRJ\|Runco et al. (2026)]] — [[Meta-meta-analysis\|二阶元分析]]确立包含认知灵活性在内的认知加工能力与全域创造力的稳健关联（$r = 0.23$）。
 > - Spiro et al. (1988) — 提出认知灵活性理论（CFT），奠定不良结构领域高级学习与多重表征理论基石。
 > - Diamond (2013) — 系统确立执行功能三成分模型并系统阐发认知灵活性的神经机制与发展规律。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 指出学习者须随表层、深层至迁移周期灵活切换策略，借认知灵活性打破沿用旧法的“成功暴政”。
 
 ---
 

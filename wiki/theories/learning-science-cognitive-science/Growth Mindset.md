@@ -229,6 +229,7 @@ updated: 2026-12-13
 > - [[Argument_Li_2012_Cambridge\|Li (2012)]] — 《文化归属：东西方学习信念比较研究》，系统论证实体智力观与西方[[Talent Assumption\|天赋假设]]、[[Intellectual-Social Divide\|知性-社交二分]]以及针对努力者的 [[Nerd]] 同伴制裁之间的因果关联，确立东亚勤勉信念的保护性文化功能。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 系统评述英国 [[Education Endowment Foundation\|EEF]] 资助的“改变思维（Changing Mindsets）”大规模全校效果试验（Foliano et al., 2019），以[[National Pupil Database\|国家学生数据库]]（NPD）客观 Key Stage 2 统考成绩为标尺，揭示大规模现场落地中[[Effect Size\|效应量]]归零（$ES \approx 0.00$）与未能弥合弱势差距的方法学教训。
 > - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将成长型思维界定为整合自我归因、自我效能感与内外控的复合构念，说明其如何调节学习者将外部反馈视为支持还是威胁（Moser et al., 2011; Van-Dijk & Kluger, 2001）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在学习意愿维度纳入 1 项元分析（85 项研究、113 个效应量）测得增量与实体思维效应量仅为 $d = 0.19$，反映能力分组与同伴比较文化下改变固定思维的难度。
 
 > [!metax-divider]
 
