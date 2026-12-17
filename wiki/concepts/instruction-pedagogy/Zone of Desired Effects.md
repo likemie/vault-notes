@@ -9,9 +9,9 @@ aliases:
 summary: "John Hattie 在《可见的学习》中设定的 d>=0.40 期望效应区阈值，将所有影响因素的简单算术均值假托为一年自然学业成长基准，被批判为缺乏物理实体基准与比率尺度属性的伪科学假象及政策规训工具。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 75
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 93
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - visible-learning
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Visible Learning]]"
   - "[[School Leadership]]"
+  - "[[Teacher Expectations]]"
   - "[[Variable]]"
   - "[[Heterogeneity]]"
   - "[[Critical Thinking]]"
@@ -39,29 +40,43 @@ related_concepts:
   - "[[Public Value]]"
   - "[[Dependent Variable]]"
   - "[[Socioeconomic Status]]"
+  - "[[Alienation]]"
+  - "[[Return on Investment]]"
+  - "[[School Autonomy]]"
+  - "[[Neo-Taylorism]]"
+  - "[[Web-Based Learning]]"
   - "[[Evidence-Based Education]]"
   - "[[Construct Validity]]"
-  - "[[Student Attitude]]"
-  - "[[Implementation Fidelity]]"
+  - "[[Artefact]]"
+  - "[[Paideia]]"
   - "[[Preregistration]]"
   - "[[Metascience]]"
+  - "[[Student Attitude]]"
+  - "[[Implementation Fidelity]]"
   - "[[PICO Framework]]"
+  - "[[Natural Order]]"
   - "[[Construct]]"
   - "[[Effective Teaching]]"
   - "[[Ecological Validity]]"
   - "[[Technical Rationality]]"
+  - "[[Student-Teacher Relationship]]"
   - "[[Learner Autonomy]]"
   - "[[Direct Instruction]]"
+  - "[[Teacher as Activator]]"
   - "[[Effective Factor Bundle]]"
-  - "[[Neo-Taylorism]]"
   - "[[Empirische Unterrichtsforschung]]"
+  - "[[Problem Solving]]"
+  - "[[Problem-Based Learning]]"
+  - "[[Counterfactual]]"
 related_theories:
+  - "[[Critical Realism]]"
   - "[[Legitimation Crisis]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
   - "[[Experimental Research]]"
+  - "[[Pre-test and Post-test]]"
   - "[[Cost-Benefit Analysis]]"
   - "[[Effect Size Conversion]]"
   - "[[Multiple-Choice Questions]]"
@@ -69,12 +84,14 @@ related_instruments: []
 related_persons:
   - "[[John Hattie]]"
   - "[[Adrian Simpson]]"
+  - "[[Terry Wrigley]]"
   - "[[Scott Eacott]]"
   - "[[Ewald Terhart]]"
   - "[[Pierre-Jérôme Bergeron]]"
   - "[[Olaf Köller]]"
   - "[[Hans Anand Pant]]"
 related_facts:
+  - "[[Australian Council for Educational Research]]"
   - "[[Cognition Education]]"
   - "[[Corwin Press]]"
   - "[[Visible Learning Branding and Global Influences]]"
@@ -94,6 +111,7 @@ related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Golovchin_2019_ESC]]"
@@ -104,7 +122,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-16"
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 > [!def] Zone of Desired Effects
@@ -115,7 +133,7 @@ updated: 2026-12-08
 > - **用途** 为教育政策制定者、行政管理层和[[School Leadership|学校领导]]者提供看似客观标准化的干预筛选工具，快速排定教学措施的优先序。
 > - **边界** 该指标本质上是无量纲统计合成值，不具备物理实体测量单位或比率尺度属性；不能脱离具体学科、学段、干预成本与生态情境被绝对化为普遍真理。
 
-> [!citation-card] 铰接点与期望效应区的界定
+> [!citation-card] 铰接点与[[Teacher Expectations|期望效应]]区的界定
 > 哈蒂将 $d=0.40$ 的效应量设定为所谓铰接点，并以此划分出期望效应区。这一设定在表面上制造出如同物理仪器读数般的科学精密感，但实际上该阈值仅仅是全书最初纳入的 138 项影响因素效应量的简单算术平均值。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 26)]]
 >
 > *Hattie established an effect size of d=0.40 as the 'hinge point,' delineating the 'zone of desired effects.' While appearing to possess the precision of a physical measuring instrument, this threshold was merely the unweighted arithmetic mean of the original 138 influences synthesized in the book.*
@@ -198,14 +216,14 @@ updated: 2026-12-08
 
 ---
 
-> [!concept-proposition] 命题五｜铰接点门槛忽略干预时长、学生年龄递减律与实验操控自由度，在管理主义下异化为校本投资回报账本
-> **设计敏感度偏误、学段分化承认与管理账本异化** 剖析 0.40 铰接点为何脱离实验设计差异与学段自然发展速率，以及它在校本管理中被化约为投资决策标尺的制度后果。
+> [!concept-proposition] 命题五｜铰接点门槛忽略干预时长、学生年龄递减律与实验操控自由度，在管理主义下[[Alienation|异化]]为校本[[Return on Investment|投资回报]]账本
+> **设计敏感度偏误、学段分化承认与管理账本异化** 剖析 0.40 铰接点为何脱离实验设计差异与学段自然发展速率，以及它在[[School Autonomy|校本管理]]中被化约为投资决策标尺的制度后果。
 
-> [!claim] [[Adrian Simpson|Simpson, A.]]; Wrigley, T.
-> **研究设计操纵度混同与时间—年龄参数缺失** [[Adrian Simpson|阿德里安·辛普森]]（Adrian Simpson）论证效应量实际反映的是“试验清晰度”（experimental clarity）：研究者在不同教育领域对比较组选取、样本范围控制和测量工具灵敏度拥有不对等的调节自由度，排名跨过所谓门槛往往体现实验设计的敏感度高低，有别于教育重要性本身。特里·瑞格利（Terry Wrigley）进一步指出，单一铰接点无视干预持续时间（短期强化干预在统计上系统性高于长期项目）、学生年龄导致的平均效应量非线性递减，以及对照组比较法与前—后测增值法的混算，从而使阈值裁决陷入方法学失真。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018)]]
+> [!claim] [[Adrian Simpson|Simpson, A.]]; [[Terry Wrigley|Wrigley, T.]]
+> **研究设计操纵度混同与时间—年龄参数缺失** [[Adrian Simpson|阿德里安·辛普森]]（Adrian Simpson）论证效应量实际反映的是“试验清晰度”（experimental clarity）：研究者在不同教育领域对比较组选取、样本范围控制和测量工具灵敏度拥有不对等的调节自由度，排名跨过所谓门槛往往体现实验设计的敏感度高低，有别于教育重要性本身。特里·瑞格利（Terry Wrigley）进一步指出，单一铰接点无视干预持续时间（短期强化干预在统计上系统性高于长期项目）、学生年龄导致的平均效应量非线性递减，以及对照组比较法与前—[[Pre-test and Post-test|后测]]增值法的混算，从而使阈值裁决陷入方法学失真。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018)]]
 
 > [!claim] [[Scott Eacott|Eacott, S.]]; [[Argument_Hattie_2015_Paideia|Hattie (2015b)]]
-> **管理投资回报账本与哈蒂晚期的学段分化自承** [[Scott Eacott|斯科特·伊科特]]（Scott Eacott）以澳大利亚公立学校为例指出，铰接点将高度情境化的教学实践降维为单一度量衡，使校长与行政官僚能够如同挑选股票般实施投资回报（ROI）审计，以此裁撤低于门槛的教学方式并强化新泰勒主义控制。面对学界质疑，[[John Hattie|哈蒂]]本人后期亦修正早年“低于门槛即耽误学生”的激进表述（[[Argument_Hattie_2005_ACER|Hattie, 2005, p. 16]]），转而承认小学与中学年均学业增幅存在显著差距，主张该参考线仅作对话起点，反对借其机械否定网络学习等低数值项目。[[Argument_Eacott_2017_SLM|(Eacott, 2017)]]; [[Argument_Hattie_2015_Paideia|(Hattie, 2015b)]]
+> **管理投资回报账本与哈蒂晚期的学段分化自承** [[Scott Eacott|斯科特·伊科特]]（Scott Eacott）以澳大利亚公立学校为例指出，铰接点将高度情境化的教学实践降维为单一度量衡，使校长与行政官僚能够如同挑选股票般实施投资回报（ROI）审计，以此裁撤低于门槛的教学方式并强化[[Neo-Taylorism|新泰勒主义]]控制。面对学界质疑，[[John Hattie|哈蒂]]本人后期亦修正早年“低于门槛即耽误学生”的激进表述（[[Argument_Hattie_2005_ACER|Hattie, 2005, p. 16]]），转而承认小学与中学年均学业增幅存在显著差距，主张该参考线仅作对话起点，反对借其机械否定[[Web-Based Learning|网络学习]]等低数值项目。[[Argument_Eacott_2017_SLM|(Eacott, 2017)]]; [[Argument_Hattie_2015_Paideia|(Hattie, 2015b)]]
 
 ---
 
@@ -221,12 +239,12 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 概念演变
-> - **1992–2005 年 — 通用连续体与关节点正式确立** [[John Hattie|哈蒂]]早于 1992 年汇总 134 项元分析提出以标准差为单位的“通用连续体”（均值 0.40，标准差 0.13；[[Argument_Higgins_2016_ROE|Higgins, 2016]]），并于 [[Argument_Hattie_2005_ACER|Hattie (2005)]] ACER 报告首次正式阐发以 $d=0.40$ 关节点评估“相对有效性”的系统模型。
+> - **1992–2005 年 — 通用连续体与关节点正式确立** [[John Hattie|哈蒂]]早于 1992 年汇总 134 项元分析提出以标准差为单位的“通用连续体”（均值 0.40，标准差 0.13；[[Argument_Higgins_2016_ROE|Higgins, 2016]]），并于 [[Argument_Hattie_2005_ACER|Hattie (2005)]] [[Australian Council for Educational Research|ACER]] 报告首次正式阐发以 $d=0.40$ 关节点评估“相对有效性”的系统模型。
 > - **2009 年 — 铰接点创立与期望效应区定型** [[John Hattie]] 出版《[[Visible Learning|可见的学习]]》，综合 800 余项[[Meta-analysis|元分析]]，正式提出以 $d=0.40$ 为界的期望效应区，将其界定为值得在学校推广的高效教学标准。
 > - **2010–2018 年 — 商业化普及与治理工具化** 伴随 [[Cognition Education|认知教育]]与[[Corwin Press|考文出版社]]运营的 [[Visible Learning Branding and Global Influences|Visible Learningplus]] 项目，期望效应区与[[Barometer of Achievement|成就气压计]]被打包为全球校长认证培训与校本 ROI 审计的标准化评级工具（[[Argument_Eacott_2017_SLM|Eacott, 2017]]）。
-> - **2014–2015 年 — 德语区“合成人工制品”批判与哈蒂学段校准** [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]）系统评述德语区对 $d=0.40$ 铰接点的审视，批评其为“合成人工制品”；克勒（[[Argument_Koller_2014_WhatWorks|Köller, 2014]]）结合德国常模予以有限辩护，赖斯与伯恩哈德（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]）揭示数学问题双因子横跨阈值的编码假象；[[Argument_Hattie_2015_Paideia|Hattie (2015b)]] 在 *Paideia* 专刊改称 0.40 仅是谈话起点并区分小学与中学年增幅。
+> - **2014–2015 年 — 德语区“合成[[Artefact|人工制品]]”批判与哈蒂学段校准** [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]）系统评述德语区对 $d=0.40$ 铰接点的审视，批评其为“合成人工制品”；克勒（[[Argument_Koller_2014_WhatWorks|Köller, 2014]]）结合德国常模予以有限辩护，赖斯与伯恩哈德（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]）揭示数学问题双因子横跨阈值的编码假象；[[Argument_Hattie_2015_Paideia|Hattie (2015b)]] 在 *[[Paideia]]* 专刊改称 0.40 仅是谈话起点并区分小学与中学年增幅。
 > - **2020 年 — 取消排名与 0.40 基准重申** [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] 在逾 1,600 项元分析尺度下重申全域均值仍为 $d = 0.40$，同时取消效应量排名，警示解读须结合结果指标窄度、干预成本与实施难度（pp. 13–14）。
-> - **2017–2025 年 — 统计学、批判实在论与全库审计合围** [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]]、[[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] 与 [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] 分别从设计操控自由度、时长年龄递减、非比率尺度与简单平均漏洞拆解阈值合法性；[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] 开展全库预注册元科学审计，动摇了底层数据链完整性。
+> - **2017–2025 年 — 统计学、[[Critical Realism|批判实在论]]与全库审计合围** [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]]、[[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] 与 [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] 分别从设计操控自由度、时长年龄递减、非比率尺度与简单平均漏洞拆解阈值合法性；[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] 开展全库[[Preregistration|预注册]][[Metascience|元科学]]审计，动摇了底层数据链完整性。
 
 ---
 
@@ -246,14 +264,14 @@ updated: 2026-12-08
 > > [!axis] 普适叙事切分点 vs 医学循证临床基准反差
 > > 探讨 $d=0.40$ 能否作为合理排斥低效应量干预措施的决策依据。
 > >
-> > - **[[John Hattie|哈蒂]]叙事门槛自白（[[Argument_Hattie_2010_NZJES|Hattie, 2010]]）** 承认 0.40 支点纯粹是便于讲故事的叙事修辞工具，而非不可逾越的客观自然法则（p. 89）。
+> > - **[[John Hattie|哈蒂]]叙事门槛自白（[[Argument_Hattie_2010_NZJES|Hattie, 2010]]）** 承认 0.40 支点纯粹是便于讲故事的叙事修辞工具，而非不可逾越的客观[[Natural Order|自然法则]]（p. 89）。
 > > - **医学临床对比与[[Construct|构念]][[Heterogeneity|异质性]]批判（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）** 斯诺克等（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）引入阿司匹林试验（$d = 0.07$）证实微小效应具有挽救生命的巨大[[Public Value|公共价值]]；硬性截断导致[[Effective Teaching|有效教学]]实践（如高阶[[Homework|作业]]、小班化及真实反馈干预）遭遇系统性误判或被异质拼贴。
 >
 > > [!axis] 通用筛选指标 vs 忽视生态情境与校外方差
 > > 争论能否依据单一[[Effect Size|效应量]]截断值指导全学段学校改革。
 > >
 > > - **[[Visible Learning]] 顾问网络** 认为期望效应区提供了普适的教学改进优先级，能够帮助学校聚焦高影响力策略。
-> > - **批判学者（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]；[[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）** 强调学生的学业差异约 80% 由校外环境（家庭贫困、健康营养、社会阶层）决定，期望效应区将校外因素系统性排除，并在校内以均值抹杀高中与小学的巨大差异，严重破坏了教育的[[Ecological Validity|生态效度]]（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 27–28]]）；同时，将跨越 195 个干预类别的 $d = 0.40$ 设为通用截断准则，反映了行政体制依托[[Technical Rationality|技术理性]]承诺缓解[[Legitimation Crisis|合法化危机]]的治理需求，并在微观层面将师生关系还原为因果控制变量。
+> > - **批判学者（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]；[[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）** 强调学生的学业差异约 80% 由校外环境（家庭贫困、健康营养、社会阶层）决定，期望效应区将校外因素系统性排除，并在校内以均值抹杀高中与小学的巨大差异，严重破坏了教育的[[Ecological Validity|生态效度]]（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 27–28]]）；同时，将跨越 195 个干预类别的 $d = 0.40$ 设为通用截断准则，反映了行政体制依托[[Technical Rationality|技术理性]]承诺缓解[[Legitimation Crisis|合法化危机]]的治理需求，并在微观层面将[[Student-Teacher Relationship|师生关系]]还原为因果控制变量。
 
 > [!warning|limits] 适用局限
 > - **非通用绝对标准** 效应量大小高度依赖测试工具的灵敏度、干预持续时间以及对比控制组的性质；脱离具体研究设计而孤立套用 $d \ge 0.40$ 会严重误判干预价值。
@@ -279,7 +297,7 @@ updated: 2026-12-08
 > | **规范反馈干预（FI）**<br>Kluger and DeNisi (1996) | $d = 0.38$ | 低于期望阈值 | 唯一符合严格反馈界定的[[Meta-analysis\|元分析]]，且 38% 的研究表现受损 | 处于 $0.40$ 阈值之下 | 因未达标促使哈蒂拼贴强化与即时亲和力等异质数据以虚构 $d = 0.73$ 虚假指标（[[Argument_Nielsen_2021_NordPsych\|Nielsen & Klitmøller, 2021a]]） |
 > | **澳大利亚 [[NAPLAN]] 年增幅对比**<br>[[Argument_Hattie_2015_Paideia\|Hattie (2015b)]] | $d = 0.40$（总） | — | 小学阶段年均增幅约 $0.55$；中学阶段年均增幅约 $0.25$ | 小学显著高于、中学低于 $0.40$ | 哈蒂本人后期据此说明 0.40 不可脱离学段与结果类型机械套用，例如网络学习综合 $d=0.18$ 应与同类比较 |
 > | **数学问题解决双因子反差**<br>[[Argument_Reiss_Bernhard_2014_MathematicsEducation\|Reiss and Bernhard (2014, pp. 93–96)]] | $0.61$ vs. $0.15$ | 第 20 位 vs. 第 118 位 | `problem-solving teaching`（$0.61$）依赖宽泛关键词聚合，`problem-based learning`（$0.15$）平均了深层大效应与浅层小效应 | 分别落入期望效应区与低效发展区 | 证明跨过 0.40 分界线与否高度受制于概念聚合粒度与算术平均掩盖，脱离理论模型易致误判 |
-> | **[[Direct Instruction\|直接教学]]按研究数加权重算**<br>[[Argument_Pant_2014_VisibleEvidence\|Pant (2014, pp. 143–144)]] | $0.59 \to 0.39$ | 原第 26 位 | 4 项元分析中最大规模的 Borman et al. (2003, $k = 232$) 效应量仅 $d = 0.21$；按原始研究数加权后降至 $0.39$ | 跌破 $d = 0.40$ 期望效应区门槛 | 证明二阶均值能否跨过 0.40 分水岭高度敏感于是否按研究规模加权，并动摇激活者模型的关键支柱 |
+> | **[[Direct Instruction\|直接教学]]按研究数加权重算**<br>[[Argument_Pant_2014_VisibleEvidence\|Pant (2014, pp. 143–144)]] | $0.59 \to 0.39$ | 原第 26 位 | 4 项元分析中最大规模的 Borman et al. (2003, $k = 232$) 效应量仅 $d = 0.21$；按原始研究数加权后降至 $0.39$ | 跌破 $d = 0.40$ 期望效应区门槛 | 证明二阶均值能否跨过 0.40 分水岭高度敏感于是否按研究规模加权，并动摇[[Teacher as Activator\|激活者]]模型的关键支柱 |
 
 ---
 
@@ -319,9 +337,9 @@ updated: 2026-12-08
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析德语区对可见的学习 0.40 期望效应区分水岭的方法学审视，批判其作为无量纲合成人工制品对教育决策的误导。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德国[[Empirische Unterrichtsforschung|实证教学研究]]论证 $d=0.40$ 与常态学科教学年增长的对应关系，将其确立为甄别深层教学质量与表层组织干预的实践标尺（pp. 27–29）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 剖析二阶元分析抹杀测验格式与微观情境所导致的“均值陷阱”，实证揭示 0.40 刚性阈值对小学开放教学评价的内在排斥（pp. 38–47）。
-> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决与问题本位学习效应量悬殊跨越 $0.40$ 门槛为例，揭示关键词聚合与平均化造成的判定假象（pp. 93–96）。
+> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学[[Problem Solving|问题解决]]与[[Problem-Based Learning|问题本位学习]]效应量悬殊跨越 $0.40$ 门槛为例，揭示关键词聚合与平均化造成的判定假象（pp. 93–96）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 重算直接教学 4 项元分析按原始研究数加权后的效应量（$0.59 \to 0.39$），证实未加权算法决定了关键因素能否跨过 $d = 0.40$ 期望效应区（pp. 141–144）。
-> - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 追溯 $d=0.40$ 通用连续体溯自 1992 年元综合的演变脉络，指出反事实条件变化使跨时期效应阈值稳定性存疑。
+> - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 追溯 $d=0.40$ 通用连续体溯自 1992 年元综合的演变脉络，指出[[Counterfactual|反事实]]条件变化使跨时期效应阈值稳定性存疑。
 > - [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]] — 论证高效应量门槛实测试验清晰度与研究者操控自由度，不宜据此决定国家教育资源投放方向。
 > - [[Argument_Eacott_2017_SLM|Eacott (2017)]] — 剖析澳大利亚校长治理场景中 $d=0.40$ 如何被制度化为行政投资回报（ROI）账本与新泰勒主义规训工具。
 > - [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] — 批判 0.40 铰链点无视干预时长、学生年龄递减律与对照基线差异，从批判实在论解构榜单修辞。

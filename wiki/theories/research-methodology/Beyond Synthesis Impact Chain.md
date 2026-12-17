@@ -7,7 +7,7 @@ aliases:
 summary: "面向教育与社会科学系统综述的实践导向方法论框架，将研究与实践的落差重构为辩证张力，通过实用选题、审慎规划、相关检索、反思性综合、有意义报告、可及性传播与可证实影响七个互依环节及持续双向交流提升综述采纳。"
 type: theory
 theory_field: "research-methodology"
-theory_related_count: 33
+theory_related_count: 32
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -48,7 +48,6 @@ related_methods:
 related_instruments:
   - "[[PRISMA]]"
 related_persons:
-  - "[[Charles Taylor]]"
   - "[[Yrjö Engeström]]"
   - "[[Donald A. Schön]]"
 related_facts:
@@ -59,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
@@ -76,7 +75,7 @@ updated: 2026-12-08
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 克里斯·格林（Chris Green）、西莉亚·[[Charles Taylor|泰勒]]（Celia Taylor）、莎伦·巴克利（Sharon Buckley）与莎拉·希恩（Sarah Hean）于 2016 年在《International Journal of Research & Method in Education》提出超越综合影响链（Beyond Synthesis Impact Chain, BSIC）。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]
+> - **提出者与原始文本** 克里斯·格林（Chris Green）、西莉亚·泰勒（Celia Taylor）、莎伦·巴克利（Sharon Buckley）与莎拉·希恩（Sarah Hean）于 2016 年在《International Journal of Research & Method in Education》提出超越综合影响链（Beyond Synthesis Impact Chain, BSIC）。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]
 > - **原初问题** 循证实践[[Discourse|话语]]普遍流行且英国科研卓越框架（[[Research Excellence Framework]], REF）将社会影响纳入 20% 评价权重，但健康专业教育领域大量已发表的系统综述却极少转化为可申报的社会影响案例（REF2014 提交的 6,975 项影响案例中教育占 368 项，健康专业教育仅占 4 项）。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]
 > - **理论资源与材料** 理论资源综合了巴图内克与莱恩斯（Bartunek & Rynes, 2014）的学界—实践界辩证张力观、于尔约·恩格斯特伦（[[Yrjö Engeström]]）与安娜丽莎·桑尼诺（Annalisa Sannino）的拓展性学习理论（Engeström & Sannino, 2010）、格里姆肖等人的[[Research Translation|知识转译]]推—拉—交流三分法（Grimshaw et al., 2012）、安德鲁·范德芬（Andrew van de Ven）的参与式学术（van de Ven, 2007）、[[Donald A. Schön|唐纳德·舍恩]]（Donald Schön）的反思性实践（Schön, 1983）与大卫·科尔布（David Kolb）的[[Experiential Learning|经验学习]]循环（Kolb, 1984）；经验材料取自四位提出者兼具健康专业教育实践者与系统综述生产者的双重实践反思及多组典型医学与健康专业教育综述案例。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]
 > - **形成路径** 提出者先剖析证据生产者与使用者相互指责的六类批评及系统综述的抽象化双难困境，提炼出削弱影响力的六项症结，进而将经验学习循环中的反思观察与抽象概念化凝练为七环互依的 BSIC 策略链，并计划在后续系统综述中推进至积极实验阶段以检验整套策略集群的成效。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]

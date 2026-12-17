@@ -5,7 +5,7 @@ aliases:
 summary: "围绕学习表现、理解状态与改进行动的信息交互机制，包含目标、当前表现与未来路径三维度；在宏观循证综合中常被泛化并混杂行为强化、教师亲和力与测验提示，其实践效能深度依赖情境、元认知引导与主体间承认。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 104
+related_count: 109
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Dynamic Assessment]]"
   - "[[Zone of Proximal Development]]"
+  - "[[Student Self-Assessment]]"
   - "[[Metacognition]]"
   - "[[Success Criteria]]"
   - "[[Constructive Support]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Technical Rationality]]"
   - "[[Paradigm]]"
+  - "[[Pedagogical Relation]]"
   - "[[Problem Solving]]"
   - "[[Construct Validity]]"
   - "[[Category Mistake]]"
@@ -65,6 +67,8 @@ related_concepts:
   - "[[History Didactics]]"
   - "[[Technology Deficit of Education]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Surface and Deep Learning]]"
+  - "[[Deliberate Practice]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Three Basic Dimensions of Teaching Quality]]"
@@ -125,12 +129,13 @@ related_arguments:
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Wu_2021_OER]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 related_instruments:
   - "[[Visible Classroom]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 > [!def] Feedback
@@ -153,7 +158,7 @@ updated: 2026-12-13
 > - **不等于 行为强化（Reinforcement）** 强化依赖外在奖励或惩罚以调节行为频次，不提供修正认知差距的结构化信息；将奖励等同于反馈属于[[Construct|构念]]混淆。
 > - **不等于 [[Teacher Immediacy|教师人际亲和力]]（Teacher Immediacy）** 教师肢体语言、微笑与幽默属于情感沟通特质，提供人际支持但本身不包含针对具体[[Academic Achievement|学业表现]]的形成性指导信息。
 > - **不等于 测验情境提示（[[Dynamic Assessment]] Prompting）** 动态测验中主考人提供的渐进线索旨在诊断潜在学习能力（[[Zone of Proximal Development|ZPD]]），脱离常态课堂教学活动中的形成性改进行动。
-> - **不等于 总结性评分（Grading）** 孤立的分数与排名容易将学生注意力引向自我评价与社交比较，削弱对任务解决策略的深层探究。
+> - **不等于 总结性评分（Grading）** 孤立的分数与排名容易将学生注意力引向[[Student Self-Assessment|自我评价]]与社交比较，削弱对任务解决策略的深层探究。
 
 ---
 
@@ -208,7 +213,7 @@ updated: 2026-12-13
 ---
 
 > [!concept-proposition] 命题二｜将反馈还原为[[Behaviorism|行为主义]]刺激—纠错回路消解了学习者[[Intentionality|意向性]]与主体间承认
-> **[[Epistemology|认识论]]前设与交往[[Alienation|异化]]批判** 从批判哲学与解释学视界反思[[Technical Rationality|技术理性]][[Paradigm|范式]]对教育关系的工具化降格。
+> **[[Epistemology|认识论]]前设与交往[[Alienation|异化]]批判** 从批判哲学与解释学视界反思[[Technical Rationality|技术理性]][[Paradigm|范式]]对[[Pedagogical Relation|教育关系]]的工具化降格。
 
 > [!claim] [[Klaus Nielsen|Nielsen, K.]] & Klitmøller, J.; Honneth, A.
 > **技术理性控制回路对[[Intentionality|主体意向性]]的消解** 尼尔森等（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）指出，[[John Hattie|哈蒂]]对反馈的界定承袭了[[B. F. Skinner|斯金纳]]—[[Robert Glaser|格拉泽]]（Skinner-Glaser）的[[Behaviorism|行为主义]]谱系，将反馈窄化为修正偏差的外部刺激回路，服务于工程学式的输入—输出控制。这种模式将能动学习者降格为被动响应的技术[[Problem Solving|问题解决]]器，忽略了个体寻求生命意义与社会认同的意向性（intentionality）。[[Axel Honneth|霍耐特]]（Honneth, 1996）的[[Recognition Theory|承认理论]]表明，对个体自主性与意向性的社会承认是人类健全发展的心理基石；若教学评估系统将师生对话矮化为单向纠错代码，便构成了对主体承认的系统性剥夺，导致教学实践的社会异化（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a, pp. 13–15]]）。
@@ -609,4 +614,5 @@ updated: 2026-12-13
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117, 120, 126–129, 131)]] — 将学生反馈与过程性反馈同列教学深层结构，主张定期征集学生反馈并在教学中即时回馈。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 将反馈定位为应对教师[[Bounded Rationality|有限理性]]与[[Technology Deficit of Education|教育技术赤字]]的持续修正机制，并反驳罗默将其视作集权化监控机器的指控（pp. 4, 6–7）。
 - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 梳理行为主义、认知主义与[[Constructivist Paradigm|建构主义]]三种反馈范式，述评[[John Hattie|哈蒂]]三视角四层面反馈矩阵与学习者/社会调节框架，并系统构建时机、互动与技术媒介实践策略。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在巩固[[Surface and Deep Learning|表层学习]]阶段综合 28 项元分析（$d = 0.71$），强调学生在[[Deliberate Practice|刻意练习]]与迁移中学会接收并运用反馈的重要性。
 

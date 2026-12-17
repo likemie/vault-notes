@@ -8,7 +8,7 @@ aliases:
 summary: "伴随学习意图向学生显性呈现的具体质性表现指标、证据特征与进阶阶梯，用于判定学生在何种程度上达成了预期的认知理解与能力目标"
 type: concept
 domain: "competency-and-assessment"
-related_count: 44
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -35,6 +35,8 @@ related_concepts:
   - "[[Experiential Learning]]"
   - "[[Teacher Effects]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Learning Strategies]]"
+  - "[[Concept Mapping]]"
   - "[[Paradigm]]"
   - "[[Creativity]]"
   - "[[Open-Mindedness]]"
@@ -61,10 +63,12 @@ related_facts:
   - "[[Education Endowment Foundation]]"
 related_arguments:
   - "[[Argument_Hattie_2005_ACER]]"
+  - "[[Argument_Wu_2021_OER]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Hattie_2015_SOTLP]]"
   - "[[Argument_Hattie_2015_Paideia]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
   - "[[Argument_Skipp_Tanner_2015_EEF]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
   - "[[Argument_Hattie_2017_SLM]]"
@@ -72,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 > [!def] Success Criteria
@@ -156,6 +160,9 @@ updated: 2026-12-13
 
 > [!claim] [[Argument_Hattie_2015_SOTLP|Hattie (2015a)]]; [[Argument_Hattie_2015_Paideia|Hattie (2015b)]]
 > **开端明示成功标准与表层/深层认知平衡** [[John Hattie|哈蒂]]在基于大规模[[Meta-analysis|元分析]]综合的高校与基础教育[[Teacher Effects|教师影响]]模型中，将“在系列课程伊始即明确告知学生成功标准”确立为提升教学影响力的六项核心条件之一。成功标准与精准评估先前学习、匹配适切挑战以及保持表层与[[Surface and Deep Learning|深层学习]]的合理比例相辅相成，使评价重点超越空洞的鼓励而落实为清晰可见的达成依据。[[Argument_Hattie_2015_SOTLP|(Hattie, 2015a)]]; [[Argument_Hattie_2015_Paideia|(Hattie, 2015b)]]
+>
+> > [!claim] Hattie, J., & Donoghue, G. M.
+> **作为表层知识组织支撑的预学习框架** 在[[Learning Strategies|学习策略]]概念模型中，课前让学生了解成功标准属于预学习阶段的核心条件，作用在于为后续表层知识提供可依附的整体格局与组织支架。相较于教师直接向学生发放现成[[Concept Mapping|概念图]]，师生共同协作绘制[[Concept Mapping|概念图]]更能帮助学生看清概念间的高阶联系并激活自我调节。[[Argument_Hattie_2016_npjSL|(Hattie & Donoghue, 2016)]]
 
 ---
 
@@ -216,6 +223,7 @@ updated: 2026-12-13
 > | 二阶[[Meta-analysis\|元分析]] | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]]与 95% PI | 关键解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
 > | Hattie (2009 / MetaX 2023) | <span class="mx-bar ef-bar" title="Cohen's d 0.64"><span class="b13"></span></span>0.64 | — | Cohen's $d$ / 二阶综合 | $M = 2$；$E = 163$；$k = 163$；$N = —$ | 干预因素：明晰成功标准对[[Academic Achievement\|学业成就]]的二阶干预效应 | — | 纳入自我评价标准设定与成功概览两项元分析；另见 [[Argument_Hattie_2015_SOTLP\|Hattie (2015a)]] / [[Argument_Hattie_2015_Paideia\|Hattie (2015b)]] 基于 1,200+ 项元分析所列“开端明确成功标准”点估计（$d = 0.77$） |
+> | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.55"><span class="b11"></span></span>0.55 | — | Cohen's $d$ / 二阶综合 | $M = 41$；$E = 5,176$；$k = 3,395$；$N = 57,850$（推算 $416,950$） | 预学习阶段：了解成功标准相关策略对学业成就的综合效应 | — | 涵盖成功标准（$1.13$）、计划预测（$0.76$）、目标意图（$0.68$）、概念图（$0.64$）、自我评价标准（$0.62$）、目标难度（$0.57$）、先行组织者（$0.42$）、目标承诺（$0.37$）与样例（$0.37$） |
 
 ---
 
@@ -248,3 +256,4 @@ updated: 2026-12-13
 > - [[Argument_Hattie_2017_SLM|Hattie (2017)]] — 将清晰界定成功标准列为可见学习尚未被经验研究[[Falsification|证伪]]的核心猜想之一，强调其与课堂信任及反馈循环的协同定位。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 指出教育证据解释高度依赖“什么结果最重要”，若各方设定的成功标准不同，即便面对相同实证数据也会得出截然相反的政策结论。
 > - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将成功标准界定为哈蒂正馈（Feed Up）的操作基准，区分强制性要素与可能性要素，并阐明师生共定标准在课堂暂停即时反馈中的锚定作用。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 综合 41 项元分析评估预学习阶段了解成功标准相关策略的学业效应（$d = 0.55$），阐明其为表层知识组织提供认知框架及师生共构概念图（$d = 0.64$）的作用机制。

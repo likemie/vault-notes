@@ -7,18 +7,39 @@ aliases:
 summary: "Cowen（2005）提出的概念，指学术管理话语中的压缩政策指令与控制话语，通过量化绩效衡量重新定义大学与合法知识"
 type: concept
 domain: "comparative-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 17
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/comparative-education
   - theme/higher-education
   - theory/critical-theory
+related_concepts:
+  - "[[Discourse]]"
+  - "[[Alienation]]"
+  - "[[Knowledge Production]]"
+  - "[[New Public Management]]"
+  - "[[Academicity]]"
+  - "[[Totally Pedagogised Society]]"
+  - "[[Disciplina and Doctrina]]"
+  - "[[Lifelong Learning]]"
+  - "[[Performance Indicators]]"
+  - "[[Reflexivity]]"
+  - "[[Academic Freedom]]"
+  - "[[Politics of Knowledge]]"
+  - "[[Doctoral Dissertation]]"
+  - "[[Theoretical Perspective]]"
+related_theories:
+  - "[[Critical Theory]]"
+related_persons:
+  - "[[Robert Cowen]]"
+related_arguments:
+  - "[[Argument_Cowen_2023_CE]]"
 confidence: medium
 status: draft
 created: 2026-06-06
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -33,7 +54,7 @@ updated: 2026-12-09
 
 > [!boundary]- 概念边界
 > - 不等于一般大学行政管理 — 常规行政管理协调教学与科研运行，演绎理性则通过压缩口号单方面裁定何为合法知识。
-> - 不等于 [[New Public Management|新公共管理]] — 新公共管理侧重公共部门引入市场竞争与合同外包的中观制度重组，演绎理性聚焦大学内部压制性话语对学术性的微观控制。
+> - 不等于 [[New Public Management|新公共管理]] — 新公共管理侧重公共部门引入市场竞争与合同外包的中观制度重组，演绎理性聚焦大学内部压制性话语对[[Academicity|学术性]]的微观控制。
 
 ---
 
@@ -64,7 +85,7 @@ updated: 2026-12-09
 ---
 
 > [!concept-proposition] 命题二｜大学绩效管理中的演绎理性与极端政治指令在压制机制上具有同构性
-> **话语压制与学术自由边界** 这类命题对比管理主义话语与历史上的强权政治口号对知识生态的破坏。
+> **话语压制与[[Academic Freedom|学术自由]]边界** 这类命题对比管理主义话语与历史上的强权政治口号对知识生态的破坏。
 
 > [!claim] [[Robert Cowen|Cowen, R.]]
 > **隐蔽管理指令与政治口号的同构性** 当前大学绩效管理主义的演绎理性虽然比政治口号更为隐蔽，但在通过压制性语言直接判定何为好知识的本质上，与历史上诸如号召向工农兵学习的政治演绎理性同样危险，长远来看均会摧毁[[Academicity|学术性]]、[[Academic Freedom|学术自由]]与新理论思想的萌芽。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 332)]]
@@ -75,7 +96,7 @@ updated: 2026-12-09
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **管理主义控制与学术腐蚀** | 量化指令垄断合法知识定义并制造应用养学术的制度悖论 | 大学绩效评估、博士培养与高等教育治理批判 | [[Robert Cowen\|Cowen, R.]] |
-> | **话语压制的政治同构** | 绩效管理话语与极端政治指令同样摧毁理论原创性 | 学术自由、大学自治与知识政治比较分析 | [[Robert Cowen\|Cowen, R.]] |
+> | **话语压制的政治同构** | 绩效管理话语与极端政治指令同样摧毁理论原创性 | 学术自由、大学自治与[[Politics of Knowledge\|知识政治]]比较分析 | [[Robert Cowen\|Cowen, R.]] |
 
 ---
 
@@ -103,7 +124,7 @@ updated: 2026-12-09
 > | [[Doctoral Dissertation]] | 概念 | 英格兰部分大学要求博士学位前附带影响声明是演绎理性的典型例证。 |
 > | [[Totally Pedagogised Society]] | 概念 | 与聚焦大学内部微观控制的演绎理性相呼应，揭示宏观社会的教育化控制。 |
 > | [[New Public Management]] | 概念 | 为大学推行量化绩效考核提供中观公共部门治理背景。 |
-> | [[Critical Theory]] | 理论 | 为解构演绎理性背后的权力控制提供批判理论视角。 |
+> | [[Critical Theory]] | 理论 | 为解构演绎理性背后的权力控制提供批判[[Theoretical Perspective\|理论视角]]。 |
 > | [[Robert Cowen]] | 人物 | 于 2005 年提出演绎理性概念并在 2023 年分析其在当代大学的腐蚀效应。 |
 
 ---

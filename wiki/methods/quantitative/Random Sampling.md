@@ -12,7 +12,7 @@ summary: "从研究总体中按非零且已知概率选取样本单元的方法�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 45
+method_related_count: 46
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -67,6 +67,7 @@ related_methods:
 related_persons: []
 related_facts:
   - "[[PISA]]"
+  - "[[Prueba de Selección Universitaria]]"
   - "[[TIMSS]]"
   - "[[Schools for Migrant Children]]"
 related_arguments:
@@ -76,7 +77,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-01
-updated: 2026-11-05
+updated: 2026-12-17
 ---
 
 ---
@@ -138,7 +139,7 @@ updated: 2026-11-05
 
 > [!method-stack] 数据、变量与模型
 > - **数据结构** 包含分层标识、集群编号与个体抽样权重的层次化[[Cross-sectional Study|横截面调查]]数据库。
-> - **样本与单位** 目标总体规模 $N$、实际样本量 $n$；初级抽样单位（PSU，如学校）与终极抽样单位（SSU，如学生）。
+> - **样本与单位** 目标总体规模 $N$、实际样本量 $n$；初级抽样单位（[[Prueba de Selección Universitaria|PSU]]，如学校）与终极抽样单位（SSU，如学生）。
 > - **核心变量** 抽样权重（设计权重、无应答调整权重、校准权重）与目标测验学业得分。
 > - **诊断与检验** 抽样框覆盖误差检验、[[Intraclass Correlation Coefficient|群内相关系数]]（Intraclass Correlation Coefficient, ICC）测定与设计效应（Design Effect, DEFF）评估。
 

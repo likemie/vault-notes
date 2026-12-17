@@ -7,24 +7,49 @@ aliases:
 summary: "Bernstein（2001）提出的概念，指教育关系超越传统学校围墙并嵌入整个社会的形态，Cowen 视其为分析 21 世纪教育变迁的关键理论资源"
 type: concept
 domain: "sociology-of-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/sociology-of-education
   - theory/bernstein
   - theme/comparative-education
+related_concepts:
+  - "[[Critical Pedagogy]]"
+  - "[[Pedagogical Relation]]"
+  - "[[Generative Artificial Intelligence]]"
+  - "[[Lifelong Learning]]"
+  - "[[Discourse]]"
+  - "[[Champ]]"
+  - "[[Educated Identity]]"
+  - "[[Operationalization]]"
+  - "[[Cumulative Innovation]]"
+  - "[[Transfer Translation Transformation]]"
+  - "[[Scientism]]"
+  - "[[Space of Places]]"
+  - "[[Educational Space]]"
+related_theories:
+  - "[[Human Capital Theory]]"
+related_persons:
+  - "[[Basil Bernstein]]"
+  - "[[Robert Cowen]]"
+  - "[[Émile Durkheim]]"
+related_facts:
+  - "[[National Security Law]]"
+  - "[[CREATES Project]]"
+related_arguments:
+  - "[[Argument_Cowen_2023_CE]]"
 confidence: medium
 status: draft
 created: 2026-06-06
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Totally Pedagogised Society
-> 全盘教育化社会（Totally Pedagogised Society，TPS）是教育社会学与[[Critical Pedagogy|批判教育学]]核心概念，由 [[Basil Bernstein]] 于 2001 年提出，指教学与教育关系（pedagogic relations）超越 19 和 20 世纪学校与大学围墙边界、系统性嵌入社会生活各领域的社会形态。[[Robert Cowen]] 将该概念引入比较教育前瞻分析，用于审视传统学校模式解体后由监控资本主义与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）教学法主导的新型社会控制网络。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 335–336)]]
+> 全盘教育化社会（Totally Pedagogised Society，TPS）是教育社会学与[[Critical Pedagogy|批判教育学]]核心概念，由 [[Basil Bernstein]] 于 2001 年提出，指教学与[[Pedagogical Relation|教育关系]]（pedagogic relations）超越 19 和 20 世纪学校与大学围墙边界、系统性嵌入社会生活各领域的社会形态。[[Robert Cowen]] 将该概念引入比较教育前瞻分析，用于审视传统学校模式解体后由监控资本主义与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）教学法主导的新型社会控制网络。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 335–336)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 教学评价、行为塑造与知识规训的逻辑从固定学校建制中溢散，重组为全社会范围内的微观规训网络。
@@ -32,7 +57,7 @@ updated: 2026-12-09
 > - **边界** 区别于[[Lifelong Learning|终身学习]]等鼓励性政策修辞，全盘教育化社会属批判性社会形态学诊断，揭示无孔不入的指标束缚与行为监控，而非个体自由成长。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 336)]]
 
 > [!boundary]- 概念边界
-> - 不等于 [[Lifelong Learning|终身学习]] — 终身学习强调个体在经济变迁中持续自我更新的规范性政策话语，全盘教育化社会则诊断教学与评价关系泛化为结构性控制网络。
+> - 不等于 [[Lifelong Learning|终身学习]] — 终身学习强调个体在经济变迁中持续自我更新的规范性政策[[Discourse|话语]]，全盘教育化社会则诊断教学与评价关系泛化为结构性控制网络。
 > - 不等于一般意义上的教育扩张 — 教育扩张指正规学校入学率与办学规模扩大，全盘教育化社会关注教育关系脱离学校制度并向家庭、职场与数字空间渗透。
 
 ---
@@ -46,7 +71,7 @@ updated: 2026-12-09
 ---
 
 > [!feature] 核心要素
-> - **涂尔干式社会基础** 扎根于对社会结构转型与劳动分工变迁的涂尔干式社会学透视，追问何种社会基础（the social base）系统性催生了学校围墙之外的教学关系。
+> - **[[Émile Durkheim|涂尔干]]式社会基础** 扎根于对社会结构转型与劳动分工变迁的涂尔干式社会学透视，追问何种社会基础（the social base）系统性催生了学校围墙之外的教学关系。
 > - **教育关系的去边界化弥散** 原本局限于学校和大学内部、由教师实施的教学与评估关系，向家庭、职场、社交网络与日常算法空间扩散。
 > - **从新闻热词向连贯理论的转化** Bernstein 将看似耸人听闻的记者式描述提炼为具备严格社会学基础的理论概念，用以诊断社会关系重组与控制机制。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 336)]]
 
@@ -60,11 +85,11 @@ updated: 2026-12-09
 
 ---
 
-> [!concept-proposition] 命题二｜应对全盘教育化社会要求比较教育回归转移形态学与受教育身份伦理
+> [!concept-proposition] 命题二｜应对全盘教育化社会要求比较教育回归转移形态学与[[Educated Identity|受教育身份]]伦理
 > **学科方法论与伦理回应** 这类命题探讨比较教育如何在学校之外的新型教育化社会中保持批判警觉。
 
 > [!claim] [[Robert Cowen|Cowen, R.]]
-> **二元支点与道德震荡词汇的结合** 在全面教育化社会与极端政治干预（如阿富汗、被占领的乌克兰与《[[National Security Law|香港国安法]]》后的香港）交织的背景下，比较教育必须回归[[Transfer Translation Transformation|转移]]（一移动就变形）与[[Educated Identity|受教育身份]]两大基础问题，同时将英雄的、陌生的与野蛮的（Cowen, 2011）这组道德词汇直接应用于学校系统与全面教育化社会，以打破专业相对主义滤镜，见证教育与训练对儿童造成的实际后果。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 335–336)]]
+> **二元支点与道德震荡词汇的结合** 在全面教育化社会与极端政治干预（如阿富汗、被占领的乌克兰与《[[National Security Law|香港国安法]]》后的香港）交织的背景下，比较教育必须回归转移（一移动就变形）与[[Educated Identity|受教育身份]]两大基础问题，同时将英雄的、陌生的与野蛮的（Cowen, 2011）这组道德词汇直接应用于学校系统与全面教育化社会，以打破专业相对主义滤镜，见证教育与训练对儿童造成的实际后果。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 335–336)]]
 
 ---
 
@@ -79,12 +104,12 @@ updated: 2026-12-09
 > [!citation-card|notitle] 关键表述
 > 至今最具启发性的线索来自巴兹尔·伯恩斯坦极具原创性的思考。伯恩斯坦以涂尔干式思维考察在 19 和 20 世纪学校制度之外系统性生成教育关系模式的社会基础，将全盘教育化社会这个看似耸人听闻的新闻用语转化为连贯的理论概念。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 336)]]
 >
-> *The best hint, so far, is in the remarkably original thinking of Basil Bernstein (2001). Bernstein turned what sounds like an alarmist bit of journalism – a ‘totally pedagogised society’ – into a coherent theoretical concept by thinking (in a Durkheimian way) about ‘the social base’ which systematically creates patterns of pedagogic relations outside of the institutions of nineteenth and twentieth century schooling.*
+> *The best hint, so far, is in the remarkably original thinking of Basil Bernstein (2001). Bernstein turned what sounds like an alarmist bit of journalism – a ‘totally pedagogised society’ – into a coherent theoretical concept by thinking (in a Durkheimian way) about ‘the social base’ which systematically [[CREATES Project|creates]] patterns of pedagogic relations outside of the institutions of nineteenth and twentieth century schooling.*
 
 ---
 
 > [!warning|limits] 适用局限
-> 全盘教育化社会在 [[Argument_Cowen_2023_CE|Cowen (2023)]] 中主要作为前瞻性的社会学理论提示，用以弥补学界在监控资本主义与 AI 教学法时代概念词汇的匮乏；针对具体数字平台或非学校教学机制的实证操作化尚待后续研究展开。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 335–336)]]
+> 全盘教育化社会在 [[Argument_Cowen_2023_CE|Cowen (2023)]] 中主要作为前瞻性的社会学理论提示，用以弥补学界在监控资本主义与 AI 教学法时代概念词汇的匮乏；针对具体数字平台或非学校教学机制的实证[[Operationalization|操作化]]尚待[[Cumulative Innovation|后续研究]]展开。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 335–336)]]
 
 ---
 
@@ -103,7 +128,7 @@ updated: 2026-12-09
 > | [[Human Capital Theory]] | 理论 | 支撑终身学习与劳动力持续再培训政策话语的经济理论基础。 |
 > | [[Basil Bernstein]] | 人物 | 于 2001 年提出全盘教育化社会及其社会基础概念。 |
 > | [[Robert Cowen]] | 人物 | 于 2023 年将该概念引入比较教育，用于诊断监控资本主义与 AI 时代的教育转型。 |
-> | [[National Security Law]] | 事实 | 极端政治干预教育空间与受教育身份的当代参照情境。 |
+> | [[National Security Law]] | 事实 | 极端政治干预[[Educational Space\|教育空间]]与受教育身份的当代参照情境。 |
 
 ---
 

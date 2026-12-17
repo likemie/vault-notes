@@ -10,7 +10,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 14
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Evaluation Research]]"
   - "[[Variable]]"
   - "[[Student Mobility]]"
+  - "[[Educational Space]]"
 related_theories:
   - "[[Governmentality]]"
 related_methods:
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-10
-updated: 2026-11-02
+updated: 2026-12-17
 ---
 
 ---
@@ -88,7 +89,7 @@ updated: 2026-11-02
 > - **受益流动群体** 包括墨西哥裔、海地裔、波多黎各裔、非洲裔、越南裔、柬埔寨裔及东欧移民背景的季节性农业务工子女与[[Migrant Children|流动儿童]]。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 365–366)]]
 
 > [!pathways] 实施路径与长远制度影响
-> - **学籍注册去身份化规约** 全美公立学校统一建立不得询问移民身份的注册制度，确保入学门槛仅以学区居住事实而非合法签证为前提。
+> - **学籍注册去身份化规范** 全美公立学校统一建立不得询问移民身份的注册制度，确保入学门槛仅以学区居住事实而非合法签证为前提。
 > - **流动儿童支持网络规范化** 推动各州教育厅设立流动学生教育专项服务，提供英语作为第二语言（English as a Second Language，ESL）辅导、跨校学分转接与健康支持。
 > - **登记政治与[[Governmentality|治理性]]建构** 尽管学校向流动儿童敞开，但联邦与州层面的入学档案登记与跨州学籍跟踪系统，构成了对流动人口实施行政监控与空间规范的治理技术。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 366)]]
 
@@ -114,7 +115,7 @@ updated: 2026-11-02
 > > [!axis] 人权平等保护 vs 州财政与边境管辖权
 > >
 > > - **保守主义与地方财政立场** 首席大法官伯格（Burger）领衔的少数异见认为，联邦最高法院不应越俎代庖干预州政府的财政分配政策，指出非法入境本属联邦法律明令禁止之行为，得州有权避免为非本地纳税人承担沉重教育包袱。
-> > - **自由主义人道立场** 多数派明确反驳指出，节省有限的州教育预算绝不能构成摧毁儿童基本发展前途的合法理由；拒绝为儿童提供教育最终会转变为对全社会公共治安与公民福祉的沉重长期反噬。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 365)]]
+> > - **自由主义人道立场** 多数派明确反驳指出，节省有限的州教育预算绝不能构成摧毁儿童基本发展前途的合法理由；拒绝为儿童提供教育最终会转变为全社会在公共治安与公民福祉方面承担的沉重长期代价。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 365)]]
 
 ---
 
@@ -126,7 +127,7 @@ updated: 2026-11-02
 > | [[Presence]] | 概念 | 布伦南大法官在判词中强调居住存在事实（Presence）先于法律身份，成为公民权利空间化的重要判例表征。 |
 > | [[Hukou System]] | 政策事实 | 与中国户籍制度排斥城市随迁儿童形成鲜明对照：美国确立了公立教育保障，但两者均折射出深刻的身份登记[[Governmentality\|治理术]]。 |
 > | [[No Child Left Behind Act 2001]] | 政策事实 | 尽管该判例保障了入学权，但后续 NCLB 的学校报告卡仍将流动学童的高流动率编码为负面失范指标。 |
-> | [[Comparative Policy Analysis]] | 研究方法 | 比较教育学者运用比较政策分析，将美、中、西、英对流动学童的教育空间治理政策展开横向对质。 |
+> | [[Comparative Policy Analysis]] | 研究方法 | 比较教育学者运用比较政策分析，将美、中、西、英对流动学童的[[Educational Space\|教育空间]]治理政策展开横向对质。 |
 
 ---
 

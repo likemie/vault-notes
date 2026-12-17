@@ -21,7 +21,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 > [!metax-divider]
@@ -37,4 +37,4 @@ updated: 2026-10-22
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Lavery (2008b) | Re-reading | 46 | NA | 46 | 0.59 |  |
-> > | Hattie & Donoghue (2016) | Reviewing records | 113 | 1,529 | 113 | 0.47 |  |
+> > | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | Reviewing records | 113 | 1,529 | 113 | 0.47 |  |

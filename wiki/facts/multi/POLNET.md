@@ -10,7 +10,7 @@ subtype: program
 region: multi
 fact_region: "multi"
 fact_kind: "program"
-fact_related_count: 30
+fact_related_count: 32
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[Technical Rationality]]"
   - "[[Tacit Knowledge]]"
+  - "[[Global Competence]]"
   - "[[Assemblage]]"
   - "[[Research Translation]]"
   - "[[Policy-Based Evidence-Making]]"
@@ -41,6 +42,7 @@ related_methods:
   - "[[Network Analysis]]"
   - "[[Expert Interview]]"
   - "[[Transcription in Qualitative Research]]"
+  - "[[Thematic Analysis]]"
   - "[[Criss-Crossing Comparison]]"
   - "[[Systematic Review]]"
   - "[[Meta-analysis]]"
@@ -60,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-09
-updated: 2026-11-10
+updated: 2026-12-17
 ---
 
 ---
@@ -89,7 +91,7 @@ updated: 2026-11-10
 
 > [!pathways] 研究设计与数据挖掘路径
 > - **文献计量网络分析** 依据施泰纳-哈姆西关于“引文作为证据有效性背书”（validation of evidence）的理论，将政策文献编码为学术期刊、著作、评估报告、政府公报等类别，展开相对频数与引证网络比对。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, p. 535)]]
-> - **半结构化深度[[Expert Interview|专家访谈]]** 实施 15 场时长 60 至 90 分钟的录音访谈，完整[[Transcription in Qualitative Research|转录]]后采用[[Context in Comparative Education|关系性背景]]（c/Context）、政治科学化与[[Democratisation of Expertise|专业知识民主化]][[Construct|构念]]展开理论导向的主题分析。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 535–537)]]
+> - **半结构化深度[[Expert Interview|专家访谈]]** 实施 15 场时长 60 至 90 分钟的录音访谈，完整[[Transcription in Qualitative Research|转录]]后采用[[Context in Comparative Education|关系性背景]]（c/Context）、政治科学化与[[Democratisation of Expertise|专业知识民主化]][[Construct|构念]]展开理论导向的[[Thematic Analysis|主题分析]]。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 535–537)]]
 > - **穿梭交叉比较（[[Criss-Crossing Comparison]]）** 追踪跨国知识流动（如[[OECD|经合组织]]能力[[Discourse|话语]]）如何在不同国家[[Champ|场域]]中被重新装配，打破静态二元比对。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, p. 537)]]
 
 ---
@@ -97,7 +99,7 @@ updated: 2026-11-10
 > [!finding-cards] 核心实证结论
 > - **学术期刊引文显著边际化** 文献计量显示丹麦同行评议学术成果占比仅为 16.02%，芬兰核心文件中仅占 9.45%，推翻了[[Technical Rationality|技术理性]]假定下的纯粹科学驱动模型。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, p. 535)]]
 > - **呈现鲜明的三种知识采信机制** 挪威依托常设委员会严格依赖[[Systematic Review|系统综述]]与[[Meta-analysis|元分析]]；芬兰凭借职业文官的[[Tacit Knowledge|默会知识]]与国家评估中心长期数据决策；丹麦则依从政治妥协与实用干预方案进行政策导向型证据制造。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 537–540)]]
-> - **确立大写背景（Big-C Context）的关系性建构** 证明国家的改革背景是行动者在遴选特定证据、吸纳全球素养框架并服务本土合法化需求中动态[[Assemblage|组装]]而成的社会现实。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 540–542)]]
+> - **确立大写背景（Big-C Context）的关系性建构** 证明国家的改革背景是行动者在遴选特定证据、吸纳[[Global Competence|全球素养]]框架并服务本土合法化需求中动态[[Assemblage|组装]]而成的社会现实。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 540–542)]]
 
 > [!stat-cards]- 关键实证数据
 > - **16** 纳入全景引证网络深度计量的北欧三国核心改革官方文本数。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, p. 535)]]

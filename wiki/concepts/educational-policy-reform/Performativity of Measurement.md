@@ -6,10 +6,10 @@ aliases:
 summary: "指测量不仅描述现实，也会通过分类、比较和激励机制主动塑造对象、行为和优先事项的生产性作用。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 40
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 39
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
 - performativity-of-measurement
 - performativity
@@ -48,7 +48,6 @@ related_methods:
   - "[[Effect Size]]"
 related_persons:
   - "[[John Hattie]]"
-  - "[[Charles Taylor]]"
 related_facts:
   - "[[ASEAN Credit Transfer System]]"
   - "[[OECD]]"
@@ -67,7 +66,7 @@ related_instruments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 > [!info] 定义
@@ -199,6 +198,6 @@ updated: 2026-12-07
 > - [[Visible Learning Branding and Global Influences]] — VL 商业产品（workshops、认证、[[Visible Classroom|Visible Classroom App]]）是 [[Performativity]] 在商业层面的制度化体现
 > - [[Victorian HITS and Literacy Toolkit]] — [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]] 记录的澳大利亚 HITS 实施中教师被迫执行"simplistic performative technical actions"
 > - [[Education at a Glance]] — [[Argument_Gorur_2014_Discourse\|Gorur (2014)]] 的核心案例，[[OECD]] 指标的 performativity 如何在政策层面制造世界
-> - [[Neo-Taylorism]] — 测量施行性与新[[Charles Taylor|泰勒]]主义共享全景监狱逻辑
+> - [[Neo-Taylorism]] — 测量施行性与新泰勒主义共享全景监狱逻辑
 > - [[New Public Management]] — NPM 的绩效问责制是 performativity 在公共部门扩散的制度载体
 

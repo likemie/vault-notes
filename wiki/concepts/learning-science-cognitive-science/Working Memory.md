@@ -7,7 +7,7 @@ aliases:
 summary: "个体在执行复杂认知任务时，用于短暂保持、动态操纵与更新信息的容量有限的认知加工系统，构成人类新异信息加工的瓶颈与高级思维的核心基石。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 45
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -69,10 +69,11 @@ related_arguments:
   - "[[Argument_Du_Yuan_2026_AIS]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Zhang_2022_EPR]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 > [!def] Working Memory
@@ -290,4 +291,5 @@ updated: 2026-12-12
 > - [[Argument_Du_Yuan_2026_AIS\|Du and Yuan (2026)]] — 提出人机中介学习中的[[Epistemic Dependence\|认识依赖]]与[[Cognitive Offloading\|认知卸载]][[Analytic Framework\|分析框架]]，阐明技术消除浪费性摩擦释放工作记忆资源与剥离生产性摩擦导致深层推理萎缩的深层机制。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教学研究与元分析数据，阐明概念图（$d = 0.57$）等可视化工具通过减轻工作记忆负担促进深层理解的认知机制（p. 34）。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 基于工作记忆容量与持续时间有限而长时记忆无限的认知架构，论证新手习得复杂科学新知时应优先接受显性[[Direct Instruction|直接教学]]而非自主探索。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 将工作记忆列为学习输入技能（4 项元分析、216 项研究，$d = 0.68$），并借 CogMed 长期追踪零迁移证据论证直接降低课堂工作记忆负荷优于孤立脑力训练。
 

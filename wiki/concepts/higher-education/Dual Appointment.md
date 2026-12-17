@@ -10,7 +10,7 @@ aliases:
 summary: "研究型大学中教师同时在传统学科院系与跨学科研究中心持有正式聘任的矩阵式人事治理制度；旨在防止多学科中心脱离大学育人主体，但也导致学者面临双重工作负荷及中心主任缺乏终身教职评审权的结构性治理张力。"
 type: concept
 domain: "higher-education"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -31,6 +31,7 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Ernst Bloch]]"
   - "[[Erich Bloch]]"
 related_facts:
   - "[[National Science Foundation]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 ---
@@ -98,7 +99,7 @@ updated: 2026-11-11
 > [!concept-proposition] 命题一｜双重聘任是防范跨学科[[Big Science|大科学]]中心脱离大学育人主体的制度锚点
 > **组织整合与教育反哺** 探讨如何通过强制人事绑定，确保获得巨额外部资助的研究中心不演化为封闭脱嵌的科研孤岛，使高水平前沿研发成果持续反哺大学常规学科教学与研究生培养。
 
-> [!claim] Bloch, E.
+> [!claim] [[Ernst Bloch|Bloch, E.]]
 > **防止中心官僚化脱嵌** 前 [[National Science Foundation|NSF]] 主任布洛赫指出，设立双重聘任制的根本目的在于确保中心研究人员与大学基础院系保持血肉联系；若允许中心独立招募专职研究员并授予独立编制，中心将迅速退化为封闭僵化、脱离大学立德树人使命的纯行政官僚实体。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, p. 373)]]
 
 ---

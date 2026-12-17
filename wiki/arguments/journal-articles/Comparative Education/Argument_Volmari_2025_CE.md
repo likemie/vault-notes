@@ -27,6 +27,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Discourse]]"
   - "[[Context in Comparative Education]]"
+  - "[[Global Competence]]"
   - "[[Document]]"
   - "[[Scientization of Politics]]"
   - "[[Nordic Model of Education]]"
@@ -46,6 +47,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Problem Finding]]"
   - "[[Epistemology]]"
+  - "[[Pedagogical Relation]]"
   - "[[Ontology]]"
   - "[[Assemblage]]"
   - "[[Champ]]"
@@ -92,16 +94,16 @@ sources:
 part_of:
 status: draft
 created: 2026-11-09
-updated: 2026-11-21
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Volmari_2025_CE"
 argument_key: "Argument_Volmari_2025_CE"
 argument_display_title: "Scientification or political legitimation? Tracing the concepts of evidence and context in Nordic school reforms"
 argument_kind: "journal-article"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 61
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Comparative Education"
 book_title: ""
@@ -116,7 +118,7 @@ issuing_organization: ""
 > 在全球倡导[[Evidence-Based Policy-Making|循证政策制定]]与福利国家教育趋同的背景下，北欧国家在学校改革中如何选择与利用学术研究作为政策证据？学术知识在多大程度上构成了真实决策的基石，抑或主要充当政治合法化的修辞工具？正如[[Sotiria Grek|索蒂丽亚·格雷克]]（Grek, 2013）所指出的，专业知识已深嵌并构成了当代政策过程本身的核心，折射出全球教育改革从权利本位向[[Data-Centrism in Education Reforms|数据中心主义]]的[[Paradigm|范式]]转向。国家教育改革如何在微观博弈与跨国[[Discourse|话语]]流通中共同建构自身的背景与证据？
 
 > [!claim] 核心主张
-> 学校改革中的证据采信深嵌于政治合法化博弈与非正式社会关系网络之中；各国的改革背景属于关系性的大写背景（[[Context in Comparative Education|Big-C Context]]），由决策者在挑选证据、平衡本土合法性与吸纳全球素养话语的过程中共同建构而成，超越了预设静止的制度容器假定。
+> 学校改革中的证据采信深嵌于政治合法化博弈与非正式社会关系网络之中；各国的改革背景属于关系性的大写背景（[[Context in Comparative Education|Big-C Context]]），由决策者在挑选证据、平衡本土合法性与吸纳[[Global Competence|全球素养]]话语的过程中共同建构而成，超越了预设静止的制度容器假定。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 丹麦 2014 年公立学校改革（Folkeskole Reform 2014）、芬兰 2014 年国家基础教育核心课程改革（Perusopetuksen opetussuunnitelman perusteet, POPS 2014）以及挪威 2020 年[[Fagfornyelsen|知识促进改革更新]]（Fagfornyelsen 2020）的核心政策文件（16 份官方[[Document|文献]]、1,314 条引文）与 15 位关键决策者及委员会[[Expert Interview|专家访谈]]。
@@ -292,7 +294,7 @@ issuing_organization: ""
 
 > [!sub-claim] 2. 国家背景在本土传统与跨国话语的持续交织中不断被重新定义
 
-> [!conclusion] 比较教育关系性大写背景的[[Ontology|本体论]]确立
+> [!conclusion] 比较[[Pedagogical Relation|教育关系]]性大写背景的[[Ontology|本体论]]确立
 > 背景是由政策行动者、知识证据网络、社会关系纽带与跨国流动话语相互装配（[[Assemblage|assemblage]]）与纠缠（entanglement）而动态生成的社会现实，超越了外在物理容器的设想。北欧学校改革正是这一大写背景不断被编织与重构的典型体现。
 
 ---

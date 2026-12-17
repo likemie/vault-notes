@@ -14,7 +14,7 @@ subtype: policy
 region: brazil
 fact_region: "brazil"
 fact_kind: "policy"
-fact_related_count: 32
+fact_related_count: 34
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Policy Mobility]]"
   - "[[Governance by Spin]]"
   - "[[Competitiveness]]"
+  - "[[Praxeology]]"
   - "[[Further Education]]"
   - "[[Epistemology]]"
   - "[[Falsification]]"
@@ -58,6 +59,7 @@ related_theories:
 related_persons:
   - "[[Jason Beech]]"
 related_facts:
+  - "[[Gymnasium]]"
   - "[[OECD]]"
   - "[[World Bank]]"
   - "[[UNESCO]]"
@@ -67,12 +69,12 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-09
-updated: 2026-11-19
+updated: 2026-12-17
 ---
 
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 1998 年 6 月由巴西国家教育委员会基础教育分会（Câmara de Educação Básica do Conselho Nacional de Educação, CEB/CNE）通过第 03/98 号决议（Resolução CEB/CNE N° 03/98），巴西联邦教育部（Ministério da Educação, MEC）正式颁布《国家中等教育课程指南》（Diretrizes Curriculares Nacionais Para O Ensino Médio, DCNEM）。[[Argument_Beech_2009_CE|(Beech, 2009a, p. 356)]]
-> - **适用地区 / 对象** 巴西全国公立与私立普通高级中学（Ensino Médio，覆盖 15–17 岁青年学段）、一线高中教师、各州教育部（Secretarias Estaduais de Educação）及师资培训机构。
+> - **适用地区 / 对象** 巴西全国公立与私立普通[[Gymnasium|高级中学]]（Ensino Médio，覆盖 15–17 岁青年学段）、一线高中教师、各州教育部（Secretarias Estaduais de Educação）及师资培训机构。
 > - **问题背景** 批判 20 世纪中叶以来盛行的法国式[[Encyclopaedic Definition of Knowledge|百科全书式知识观]]（将学校知识切分为 12–14 门脱离具体情境的细碎学科，以信息[[Rote Learning|死记硬背]]为主）；顺应[[OECD|经济合作与发展组织]]（OECD）、[[World Bank|世界银行]]与[[UNESCO|联合国教科文组织]]在全球倡导的能力本位与跨学科整合[[Discourse|话语]]。[[Argument_Beech_2009_CE|(Beech, 2009a, p. 356)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 347–349)]]
 > - **制度位置** 贯彻 1996 年巴西《国家教育指导方针与基准法》（Lei de Diretrizes e Bases da Educação Nacional, LDB No. 9394/96）第 35–36 条关于中等教育作为“基础教育终结阶段”具有独立法人地位的规定，同时承接世界银行拉美教育贷款项目中关于课程现代化的附加条件。[[Argument_Beech_2009_CE|(Beech, 2009a, p. 356)]]
 
@@ -145,7 +147,7 @@ updated: 2026-11-19
 > | 核心行动者 | 巴西联邦教育部（MEC）、国家教育委员会（CNE）、[[World Bank\|世界银行]]、跨国智库顾问 | 州立公立高中教师、综合性大学教授、师范进修学院学者 |
 > | 资源基础 | 国际金融资本、联邦行政立法权、国家统考（ENEM）设计权 | 课堂教学自由度、高校自主招生考卷（Vestibular）命题权、师范实训既有经验 |
 > | 利益框架 | 强调全球经济[[Competitiveness\|竞争力]]、灵活性与去分科的通用能力建构 | 强调学科严密逻辑、基础知识完整性与地方教学负荷现实 |
-> | 主要策略 | 制定《指南》三大领域框架、宣传跨学科工作口号 | 固守 14 门独立学科知识要点、抵制超负荷实践学时推挤 |
+> | 主要策略 | 制定《指南》三大领域框架、宣传跨学科工作口号 | 固守 14 门独立学科知识要点、抵制超负荷[[Praxeology\|实践学]]时推挤 |
 >
 > **关键分歧** 去情境化的全球能力模型与巴西深厚的分科知识传统及高校筛选体制之间的结构性脱节。[[Argument_Beech_2009_CE|(Beech, 2009a, pp. 356–357)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 354–355)]]
 

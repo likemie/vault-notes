@@ -7,9 +7,9 @@ aliases:
 summary: "围绕 John Hattie Visible Learning 展开的批评谱系，集中讨论效应量排名、元-元分析、教学理论、教育哲学、可见性政治和商业化政策扩张等争议。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 251
-related_level: 25
-related_stars: "💎💎💎💎💎💎💎💎⭐"
+related_count: 262
+related_level: 26
+related_stars: "💎💎💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - visible-learning
@@ -19,13 +19,13 @@ tags:
   - education-policy
 related_concepts:
   - "[[Visible Learning]]"
+  - "[[Didaktik]]"
   - "[[Neo-Taylorism]]"
   - "[[Zone of Desired Effects]]"
   - "[[Barometer of Achievement]]"
   - "[[Cargo Cult Science]]"
   - "[[Critique of Meta-meta-analysis]]"
   - "[[Critique of Meta-analysis]]"
-  - "[[Didaktik]]"
   - "[[Positivism]]"
   - "[[Neoliberalism]]"
   - "[[Paradigm]]"
@@ -37,13 +37,15 @@ related_concepts:
   - "[[PICO Framework]]"
   - "[[Bildung]]"
   - "[[Class Size]]"
+  - "[[Instrumental Rationality]]"
   - "[[Heterogeneity]]"
   - "[[Technical Rationality]]"
   - "[[Emergence]]"
   - "[[Participatory Sense-Making]]"
-  - "[[Teacher Professional Agency]]"
   - "[[Performativity]]"
+  - "[[Teacher Professional Agency]]"
   - "[[Mimesis]]"
+  - "[[Student Attitude]]"
   - "[[Falsification]]"
   - "[[Replication in Education Research]]"
   - "[[Commensuration]]"
@@ -54,8 +56,10 @@ related_concepts:
   - "[[Publication Bias]]"
   - "[[Homework]]"
   - "[[Whole Language]]"
+  - "[[Web-Based Learning]]"
   - "[[Direct Instruction]]"
   - "[[Study Population and Sample]]"
+  - "[[Inquiry-Based Learning]]"
   - "[[Variable]]"
   - "[[Homophily]]"
   - "[[Sampling Error]]"
@@ -87,7 +91,6 @@ related_concepts:
   - "[[Problem-Solving Teaching]]"
   - "[[Problem-Based Learning]]"
   - "[[General Purpose Technology]]"
-  - "[[Epoché]]"
   - "[[Subject Didactics]]"
   - "[[Critical Thinking]]"
   - "[[Empiricism]]"
@@ -99,14 +102,16 @@ related_concepts:
   - "[[Research Cage]]"
   - "[[Reliability]]"
   - "[[Independent Variable]]"
+  - "[[External Validity]]"
   - "[[Incarnation-Extension Dialectics]]"
   - "[[Neuroplasticity]]"
+  - "[[Performance Indicators]]"
   - "[[Discourse]]"
   - "[[The Sublime]]"
   - "[[Alienation]]"
   - "[[Cultural Capital]]"
   - "[[Teacher as Activator]]"
-  - "[[Inquiry-Based Learning]]"
+  - "[[Champ]]"
   - "[[Value Neutrality]]"
   - "[[Big Science]]"
   - "[[Intentionality]]"
@@ -121,11 +126,11 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Cult of the Guru]]"
   - "[[Cult of Efficiency]]"
+  - "[[School Effectiveness]]"
   - "[[Performance Pay]]"
   - "[[Peer-Supported Learning]]"
   - "[[Scapegoat Mechanism]]"
   - "[[Reform Pedagogy]]"
-  - "[[School Effectiveness]]"
   - "[[Global Education Reform Movement]]"
   - "[[Sage]]"
   - "[[Interpretation Community]]"
@@ -147,8 +152,10 @@ related_concepts:
   - "[[Cooperative Learning]]"
   - "[[History Didactics]]"
   - "[[Democratic Education]]"
+  - "[[Fade-out Effect]]"
   - "[[School Leadership]]"
   - "[[Third Voice]]"
+  - "[[Side Effects]]"
   - "[[Epistemic Governance]]"
 related_theories:
   - "[[Radical Constructivism]]"
@@ -187,8 +194,10 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Internal Consistency]]"
   - "[[Quantitative Research]]"
+  - "[[Analytic Framework]]"
   - "[[Practitioner Enquiry]]"
   - "[[Philosophical Analysis in Education]]"
+  - "[[Coding in Qualitative Research]]"
   - "[[Framework Synthesis]]"
 related_persons:
   - "[[John Hattie]]"
@@ -200,7 +209,6 @@ related_persons:
   - "[[Reinhart Koselleck]]"
   - "[[Carl Bereiter]]"
   - "[[Elliott Eisner]]"
-  - "[[Charles Taylor]]"
   - "[[Peter Sloterdijk]]"
   - "[[Basil Bernstein]]"
   - "[[Roy Nash]]"
@@ -209,6 +217,8 @@ related_persons:
   - "[[Klaus Zierer]]"
   - "[[Ewald Terhart]]"
   - "[[Hilbert Meyer]]"
+  - "[[Kazuo Mori]]"
+  - "[[Yong Zhao]]"
 related_facts:
   - "[[Visible Learning Branding and Global Influences]]"
   - "[[Visible Learning Meta-X]]"
@@ -271,6 +281,7 @@ related_arguments:
   - "[[Argument_Hogan_2013_ROE]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Wu_2026_ICE]]"
   - "[[Argument_Jansen_2026_EPR]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
@@ -278,11 +289,11 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
-> 本条目是 [[Visible Learning]] 外部学术批评的总览枢纽，涵盖方法论与统计缺陷、教学理论空洞、教育哲学偏狭、可见性监控、[[Neo-Taylorism|新泰勒主义]]管理以及商业化扩张六条批评脉络。更新内容时需与以下专设条目分工衔接：宏观理论本体见 [[Visible Learning]]；$d=0.40$ 门槛批判见 [[Zone of Desired Effects]]；仪表盘修辞批判见 [[Barometer of Achievement]]；商业扩张与版税追踪见 [[Visible Learning Branding and Global Influences]]；底层数据库审计见 [[Visible Learning Meta-X]]；科学划界与[[Cargo Cult Science|货物崇拜科学]]批判见 [[Cargo Cult Science]]；二阶/三阶[[Meta-analysis|元分析]]方法批判见 [[Critique of Meta-meta-analysis]]（通用一阶[[Critique of Meta-analysis|元分析批判]]见 [[Critique of Meta-analysis]]）。具体分流边界见文末维护分流矩阵。
+> 本条目是 [[Visible Learning]] 外部学术批评的总览枢纽，涵盖方法论与统计缺陷、[[Didaktik|教学理论]]空洞、教育哲学偏狭、可见性监控、[[Neo-Taylorism|新泰勒主义]]管理以及商业化扩张六条批评脉络。更新内容时需与以下专设条目分工衔接：宏观理论本体见 [[Visible Learning]]；$d=0.40$ 门槛批判见 [[Zone of Desired Effects]]；仪表盘修辞批判见 [[Barometer of Achievement]]；商业扩张与版税追踪见 [[Visible Learning Branding and Global Influences]]；底层数据库审计见 [[Visible Learning Meta-X]]；科学划界与[[Cargo Cult Science|货物崇拜科学]]批判见 [[Cargo Cult Science]]；二阶/三阶[[Meta-analysis|元分析]]方法批判见 [[Critique of Meta-meta-analysis]]（通用一阶[[Critique of Meta-analysis|元分析批判]]见 [[Critique of Meta-analysis]]）。具体分流边界见文末维护分流矩阵。
 
 ---
 
@@ -307,7 +318,7 @@ updated: 2026-12-14
 > | **核心视角** | 统计学、计量经济学、[[Metascience\|元科学]]审计 | 欧陆[[Didaktik\|教学论]]、科学哲学、分析哲学、现象学 | [[Critical Pedagogy\|批判教育学]]、教育社会学、劳动过程理论、政策[[Discourse Analysis\|话语分析]] |
 > | **代表[[Document\|文献]]** | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]]；[[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017)]]；[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] | [[Argument_Terhart_2011_JCS\|Terhart (2011)]]；[[Argument_Rømer_2018_EPT\|Rømer (2018)]]；[[Argument_Larsen_2019_EducSci\|Larsen (2019)]] | [[Argument_Grace_2010_NZJES\|Grace (2010)]]；[[Argument_Eacott_2019_IJLE\|Eacott (2019)]]；[[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]] |
 > | **审查焦点** | 公式透明度、样本量加权、[[PICO Framework\|PICO]] 合规率、方差失控与数据复现率 | 概念空洞、学科内容缺席、评价技术取代教育目的、[[Bildung]] 被遮蔽 | 排除社会不平等、新泰勒制监控、政商利益输送、以[[Class Size\|班额]]无效论服务财政紧缩 |
-> | **核心结论** | 在当前发表条件下该方法不可行；数据复现率不足 1%，不能作为决策依据 | 未能发现普遍的教育法则；工具理性挤压育人价值，形成系统性的观察盲区 | 充当新自由主义治理与跨国咨询资本推销廉价方案的意识形态工具 |
+> | **核心结论** | 在当前发表条件下该方法不可行；数据复现率不足 1%，不能作为决策依据 | 未能发现普遍的教育法则；[[Instrumental Rationality\|工具理性]]挤压育人价值，形成系统性的观察盲区 | 充当新自由主义治理与跨国咨询资本推销廉价方案的意识形态工具 |
 
 ---
 
@@ -323,7 +334,7 @@ updated: 2026-12-14
 > - **[[Neoliberalism|新自由主义]]商业化与财政紧缩借口（Neoliberal Commercialization & Fiscal Austerity）**
 >   追踪该体系如何深度嵌入新西兰公共教育外包改制：学者兼任咨询机构董事并收取高额版税，反复宣扬“[[Class Size|班级规模]]对学业几乎无影响”，恰好迎合政府削减教育经费、推卸公共财政责任的紧缩诉求。[[Argument_Grace_2010_NZJES|(Grace, 2010)]]; [[Argument_Bates_2017_CognitionEducationTrust|(Bates, 2017)]]; [[Argument_ONeill_2016_Report|(O'Neill et al., 2016)]]
 > - **[[Cargo Cult Science|货物崇拜科学]]与伪科学划界（Cargo Cult Science & Epistemic Demarcation）**
->   借用费曼的科学哲学标准剖析其伪科学特征：表面高度[[Mimesis|模仿]]自然科学的图表、公式和海量数据，实质上回避同行评议，缺乏主动寻找反证的求真态度，在封闭的商业运作中制造出无法[[Falsification|证伪]]的数字教条。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023)]]
+>   借用费曼的科学哲学标准剖析其伪科学特征：表面高度[[Mimesis|模仿]]自然科学的图表、公式和海量数据，实质上回避同行评议，缺乏主动寻找反证的求真[[Student Attitude|态度]]，在封闭的商业运作中制造出无法[[Falsification|证伪]]的数字教条。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023)]]
 
 ---
 
@@ -352,7 +363,7 @@ updated: 2026-12-14
 #### 二阶聚合缺少加权与算术平均不透明
 
 > [!critique-method] 底层研究缺少质量筛选与“垃圾进、垃圾出”困境（[[Argument_Snook_2009_NZJES|Snook et al., 2009, pp. 94–96]]）
-> [[Ivan Snook|伊万·斯努克]]等新西兰学者指出，按照证据知情[[Policy Network|政策网络]]（[[EVIPNet|Evidence-Informed Policy Network]], EVIPNet）的标准，严谨的[[Research Synthesis|研究综合]]（Research Synthesis）必须对[[Primary and Secondary Documents|初级文献]]设置明确的质量评估流程。[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》中明确表示不评价原始研究质量，结果低质研究被无差别纳入二阶聚合，落入心理学家汉斯·艾森克（Hans Eysenck）所批评的“垃圾进、垃圾出”（Garbage in, garbage out, GIGO）困境。不仅如此，哈蒂在书中还采用了双重标准：讨论[[Charter Schools|特许学校]]（报告 $d=0.20$）时，他承认剔除劣质研究后效应会降至零；讨论[[Learning Styles|学习风格]]（报告 $d=0.41$）时，他又以商业动机为由直接否定该数值。这说明单纯的效应量无法脱离研究质量独立解读，缺少客观准入标准的二阶聚合会削弱结论的科学性。
+> [[Ivan Snook|伊万·斯努克]]等新西兰学者指出，按照证据知情[[Policy Network|政策网络]]（[[EVIPNet|Evidence-Informed Policy Network]], EVIPNet）的标准，严谨的[[Research Synthesis|研究综合]]（Research Synthesis）必须对[[Primary and Secondary Documents|初级文献]]设置明确的质量评估流程。[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》中明确表示不评价原始研究质量，结果低质研究被无差别纳入二阶聚合，落入心理学家[[Nicholas Hans|汉斯]]·艾森克（Hans Eysenck）所批评的“垃圾进、垃圾出”（Garbage in, garbage out, GIGO）困境。不仅如此，哈蒂在书中还采用了双重标准：讨论[[Charter Schools|特许学校]]（报告 $d=0.20$）时，他承认剔除劣质研究后效应会降至零；讨论[[Learning Styles|学习风格]]（报告 $d=0.41$）时，他又以商业动机为由直接否定该数值。这说明单纯的效应量无法脱离研究质量独立解读，缺少客观准入标准的二阶聚合会削弱结论的科学性。
 
 > [!critique-method] [[Publication Bias|发表偏倚]]与[[Document|文献]]时效滞后
 > 有显著效果的研究更容易发表，无效结果往往留在抽屉里；只汇总已发表文献，容易高估实际效果。这一偏差需要在原始研究质量审查之外单独评估。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, p. 97)]]
@@ -373,13 +384,13 @@ updated: 2026-12-14
 > 计算过程既不按研究数量加权，也不区分研究质量，仅含 2 项研究的元分析与含 20 项研究的元分析被同等对待。
 
 > [!case] 精度加权修正后的排名剧烈变动（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016, pp. 29–30]]）
-> - **网络学习** 哈蒂用算术平均算出 $d = 0.59$（在全书 138 项中排第 26 位）；改用方差反比加权并处理元分析间 93% 的样本重叠后，效应量降至 $d = 0.23$，排名从第 26 位跌至第 98 位，变动幅度超过 50%。
+> - **[[Web-Based Learning|网络学习]]** 哈蒂用算术平均算出 $d = 0.59$（在全书 138 项中排第 26 位）；改用方差反比加权并处理元分析间 93% 的样本重叠后，效应量降至 $d = 0.23$，排名从第 26 位跌至第 98 位，变动幅度超过 50%。
 > - **[[Direct Instruction|直接教学]]** 在 Haas (2005)（含 $k = 19$ 个效应量，$SD_d = 0.59$）一例中，哈蒂赋予的权重为 54.9，而按主要[[Study Population and Sample|研究样本]]量算出的合理权重应为 118.1，权重被低估了约 53%。
 
 > [!critique-method] 加权方式的三类系统偏差（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016, p. 30, Table 1]]）
 > - **选择性加权** 面对一级元分析报告的[[Standard Error|标准误]]，哈蒂有时拿来加权，有时直接忽略，缺少统一规则。
 > - **用简单平均代替精度加权** 多数情况下，直接用等权重的简单算术平均取代反方差加权。
-> - **错误汇总标准误** 多个标准误同时可用时（例如探究学习案例），直接取算术平均，这在统计上属于无效的精度合并。
+> - **错误汇总标准误** 多个标准误同时可用时（例如[[Inquiry-Based Learning|探究学习]]案例），直接取算术平均，这在统计上属于无效的精度合并。
 
 > [!tension-table] 单一总均值如何掩盖分层差异（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 26–27]]；[[Argument_Snook_2009_NZJES|Snook et al., 2009, p. 97]]）
 > | 分析维度 | 汇总量化数值 | 分层真实情况 | 对实践与政策的误导 |
@@ -672,14 +683,14 @@ updated: 2026-12-14
 
 > [!tension] [[Dependent Variable|因变量]][[Operationalization|操作化]]模糊与[[Research Cage|研究牢笼]]的高[[Reliability|信度]]陷阱（[[Argument_Rømer_2018_EPT|Rømer, 2018, pp. 5–6]]；[[Argument_Qvortrup_2015_Paideia|Qvortrup, 2015]]）
 > - **学业成就的层次含糊** 哈蒂在概念上区分了表层、深层与建构性理解，但在 60,000 项[[Research Synthesis|研究综合]]中从未交代“学业成就”究竟对应哪一层次，实际测量严重偏向纸笔测验中的表层记忆。
-> - **研究牢笼（Research Cage）的高信度与低效度** 评价理论过度压缩“学习”概念，使因变量（被评价定义的学习）与[[Independent Variable|自变量]]（教学干预）完全按照评价逻辑循环互证。这套封闭体系在术语内部获得了很高的[[Internal Consistency|内部一致性]]与统计信度，却割裂了与真实世界的实质联系，外部效度极低，研究在自洽的数字游戏里丢掉了真正的研究对象。
+> - **研究牢笼（Research Cage）的高信度与低效度** 评价理论过度压缩“学习”概念，使因变量（被评价定义的学习）与[[Independent Variable|自变量]]（教学干预）完全按照评价逻辑循环互证。这套封闭体系在术语内部获得了很高的[[Internal Consistency|内部一致性]]与统计信度，却割裂了与真实世界的实质联系，[[External Validity|外部效度]]极低，研究在自洽的数字游戏里丢掉了真正的研究对象。
 
 > [!critique-logic] 学习的历时性与“课堂仅 20% 可见”的自反陷阱（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 3–4]]）
 > - **跨时间的学习体验无法用单点快照衡量** 学习贯穿一生，深远影响往往在几年甚至几十年后才显现。可见学习只截取期末测验的效应量快照，割裂了人在时间中体验生命意义的[[Phenomenology|现象学]]维度（[[Phenomenology]]）。
 > - **把盲区当成继续扩张的借口** 哈蒂与齐勒（Hattie & Zierer, 2017）自己承认，课堂教学只有 20% 可以观察，80% 属于不可见的复杂过程。但这一承认没有促使他们反思量化方法的边界，反而成了呼吁追加经费、继续扩大可见学习研究的理由。可见学习由此落入鲁曼（[[Niklas Luhmann]]）所分析的[[Autopoiesis|自创生]]系统（autopoietic system）：盲视成了观看的前提，系统把自身的视野局限转化为扩张版图的动力，在自我指涉中循环强化。
 
 > [!critique-logic] 以[[Ecology of the Brain|大脑生态学]]与[[Incarnation-Extension Dialectics|具身-延展辩证法]]反驳神经还原论（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 5–6, 10]]）
-> - **微观神经与日常人之间的层次错位** 人脑拥有约 860 亿个神经元和 13 万亿个突触，走进教室的是身心合一、身处具体社会历史中的活生生的人。人生活在微观突触与宏观宇宙之间的日常中间层面（in-betweeners），把[[Neuroplasticity|神经可塑性]]（[[Neuroplasticity]]）直接换算成通用绩效指标，在科学上属于[[Category Mistake|范畴错误]]（[[Category Mistake]]）。
+> - **微观神经与日常人之间的层次错位** 人脑拥有约 860 亿个神经元和 13 万亿个突触，走进教室的是身心合一、身处具体社会历史中的活生生的人。人生活在微观突触与宏观宇宙之间的日常中间层面（in-betweeners），把[[Neuroplasticity|神经可塑性]]（[[Neuroplasticity]]）直接换算成通用[[Performance Indicators|绩效指标]]，在科学上属于[[Category Mistake|范畴错误]]（[[Category Mistake]]）。
 > - **大脑作为共鸣中介器官** 按照身体现象学家[[Thomas Fuchs|托马斯·福克斯]]（[[Thomas Fuchs]]）的“大脑生态学”（[[Ecology of the Brain]]），大脑是有机体与环境、自我与他人动态共鸣的中介器官。教学理解依托师生面对面的具身协调，属于[[Emergence|涌现]]的“[[Participatory Sense-Making|参与式意义建构]]”（[[Participatory Sense-Making]]），无法装进单向数据监控模型。
 > - **具身化与向外延展的统一** 学习是肉身化（incarnation）与向世界延展（extension）螺旋推进的过程（[[Incarnation-Extension Dialectics]]）：有价值的内容融入身体图式后，人的身心向外部客观世界敞开，从而获得更开阔的视野与行动自由。
 
@@ -707,7 +718,7 @@ updated: 2026-12-14
 > - **单向删改印证先验偏见** 这种预设立场直接左右了数据处理：全书唯一一次通过手动删除正向研究来压低效应量的操作，恰好发生在全语言阅读教学上，与他的理论偏好完全吻合。
 
 > [!tension] 三个生活世界的不可通约与学习主体的缺席（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 4, 7]]）
-> 教育场域并存着三个理性与编码各异的世界：学生身处其中的一阶现象学世界（being-in-the-world）、教师追求成绩最大化的评估世界，以及追求透明问责的科学模板世界。三者无法直接通约；可见学习口头上强调倾听学生，实际上从未与活生生的学习者展开真正的现象学对话。
+> 教育[[Champ|场域]]并存着三个理性与编码各异的世界：学生身处其中的一阶现象学世界（being-in-the-world）、教师追求成绩最大化的评估世界，以及追求透明问责的科学模板世界。三者无法直接通约；可见学习口头上强调倾听学生，实际上从未与活生生的学习者展开真正的现象学对话。
 
 ---
 
@@ -757,7 +768,7 @@ updated: 2026-12-14
 
 ---
 > [!concept-proposition] 命题四｜可见性全景监控与标准化清单压缩了[[Teacher Professional Agency|教师专业能动性]]，诱发[[Performativity|表演性危机]]
-> **微观权力、劳动过程理论与新[[Charles Taylor|泰勒]]制规训** 这一脉络从福柯的微观权力分析和劳动过程理论出发，揭示“可见性”如何沦为精致的现代支配技术，剖析指标化软件和白板板书核查怎样削弱教师的情境化[[Professional Judgment|专业判断]]，把日常教学推向应付审查的[[Performativity|表演性危机]]。
+> **微观权力、劳动过程理论与新泰勒制规训** 这一脉络从福柯的微观权力分析和劳动过程理论出发，揭示“可见性”如何沦为精致的现代支配技术，剖析指标化软件和白板板书核查怎样削弱教师的情境化[[Professional Judgment|专业判断]]，把日常教学推向应付审查的[[Performativity|表演性危机]]。
 
 #### 互看互见话语与视觉中心主义的全景规训
 
@@ -832,7 +843,7 @@ updated: 2026-12-14
 > 哈蒂自称将阶级、贫困、家庭资源和健康营养等非学校因素排除在分析之外，由此形成一种还原且天真的看法：单靠改进校内教学技巧就能弥合学业差距。这让决策者得以顺理成章地绕开深层贫困与经济不平等。Grace 援引[[Basil Bernstein|伯恩斯坦]]（Basil Bernstein）“教育无法弥补社会缺陷”的经典论断，强调严肃研究必须把社会结构因素置于分析核心。
 
 > [!critique-method] 方差分解研究拆解“教师是最大影响因素”的神话（[[Argument_Snook_2009_NZJES|Snook et al., 2009, pp. 98–99]]）
-> [[Ivan Snook|斯努克]]等学者梳理国际多层学校效能研究后指出，哈蒂混淆了两类截然不同的研究范式：
+> [[Ivan Snook|斯努克]]等学者梳理国际多层[[School Effectiveness|学校效能]]研究后指出，哈蒂混淆了两类截然不同的研究范式：
 > - **偷换两类效能范式** 第一类研究同时比较校外家庭阶层与校内全部因素，一致表明 70% 至 80% 的成绩差异来自生源背景（英国 Gray et al., 1986 得出 80% 由生源决定；新西兰 Harker, 1995 得出学生背景解释 70%–80% 方差，学校仅解释 20%–30%）；第二类研究先剔除社会背景，只在校园内部比较校长、校舍、班额和教师的相对作用，才得出“教师是校内最重要变量”的限定结论。
 > - **向一线教师转嫁责任** 决策者把“教师在校内相对最重要”截头去尾，改写成“教师是决定学生成败的首要因素”，既背离[[OECD|经合组织]]（[[OECD]]）报告等国际共识，也在政治上把深层阶层危机与贫困责任推给了基层教师。
 > - **[[Performance Pay|绩效工资]]（Performance Pay）破坏教研信任** 斯努克等学者结合美国 25 年失败教训（Murnane & Cohen, 1981）与新西兰议会《[[The Scott Report|斯科特报告]]》（1986）的审慎结论指出，借哈蒂数据推行的教师绩效工资缺少实证支撑；靠金钱激励驱动的零和排名，还会直接破坏哈蒂自己倡导的关爱、互信、[[Peer-Supported Learning|同伴互助]]与容许试错的教师共同体文化。
@@ -881,7 +892,7 @@ updated: 2026-12-14
 #### 借认识论互补与鲁曼系统论修补机械因果观
 
 > [!tension] 论证一：批评者形成了意识形态驱动的解释社群（[[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019, pp. 3–5]]）
-> Qvortrup 借用 Fish (1980) 的解释社群概念，认为丹麦批评界在短期内结成了强烈的解释社群，把哈蒂从“教育英雄”重塑成“教育敌人”。他还借助 Alexander (2011) 的政策话语分析框架，指认批评文献中充斥着“统计对独特性”的二分法与嘲讽语气，主张这类批评已偏离波普尔意义上的科学检验。
+> Qvortrup 借用 Fish (1980) 的解释社群概念，认为丹麦批评界在短期内结成了强烈的解释社群，把哈蒂从“教育英雄”重塑成“教育敌人”。他还借助 Alexander (2011) 的政策话语[[Analytic Framework|分析框架]]，指认批评文献中充斥着“统计对独特性”的二分法与嘲讽语气，主张这类批评已偏离波普尔意义上的科学检验。
 
 > [!logic-map] 论证二：定量与定性之争源于混淆认识论与本体论（[[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019, p. 5]]）
 > 引入冯·福尔斯特（von Foerster, 1984）的观察立场与蒂森（Thyssen, 2012）的哲学视角后，Qvortrup 论证不同研究进路本可互补：现象学提供质性洞察，统计学勾勒宏观分布；只要恪守各自规范，两种方法能够良性协作。
@@ -933,7 +944,7 @@ updated: 2026-12-14
 > > 支持者与批评者围绕批判性质与[[Scientific Paradigm|科学范式]]展开的元理论交锋。
 > >
 > > - **[[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]]** 认为丹麦及国际批评界形成了意识形态化的解释社群，靠二分法和嘲讽[[Discourse|话语]]把[[John Hattie|哈蒂]]从教育英雄打成敌人，偏离了波普尔意义上的科学假说检验。
-> > - **[[Argument_Rømer_2018_EPT|Rømer (2018)]]; [[Argument_Terhart_2011_JCS|Terhart (2011)]]** 反驳称，学术批判立足于实证规范与哲学分析，直指该体系的形而上学矛盾、概念[[Operationalization|操作化]]断裂和初等计算错误；用“解释社群”贴标签，实质是把严肃的方法论质询消解为主观修辞的防御手法。
+> > - **[[Argument_Rømer_2018_EPT|Rømer (2018)]]; [[Argument_Terhart_2011_JCS|Terhart (2011)]]** 反驳称，学术批判立足于实证规范与[[Philosophical Analysis in Education|哲学分析]]，直指该体系的形而上学矛盾、概念[[Operationalization|操作化]]断裂和初等计算错误；用“解释社群”[[Coding in Qualitative Research|贴标签]]，实质是把严肃的方法论质询消解为主观修辞的防御手法。
 >
 > > [!axis] 鲁曼系统论修补 vs. 商业专营培训落地（Qvortrup vs. Knudsen & Johnson）
 > > 围绕理论辩护与现实商业培训脱节的争议。
@@ -994,7 +1005,7 @@ updated: 2026-12-14
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 一般教学论审读，分析德语区哈蒂热与选择性挪用，指出其只测现状未测潜能，并揭示内容结构与[[Democratic Education|民主教育]]缺口（pp. 117–128）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 方法论审读，揭露二阶聚合忽视异质性与研究数加权，以[[Direct Instruction|直接教学]]重算（$d = 0.59 \to 0.39$）警示排名敏感性（pp. 134–145）。
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 德译修订本译者评述，公开统计与气压计校勘，以[[Effective Factor Bundle|强效因子束]]回应快餐式读榜误读，并反思术语错位（pp. 147–161）。
-> - [[Argument_Allerup_2015_Paideia|Allerup (2015)]] — 统计学批评，推导 0.40 阈值对[[Sample Size Determination|样本量]]的依赖，揭示[[Confidence Interval|置信区间]]缺失及 [[TIMSS]] 控制背景[[Variable|变量]]后边际效应衰减。
+> - [[Argument_Allerup_2015_Paideia|Allerup (2015)]] — 统计学批评，推导 0.40 阈值对[[Sample Size Determination|样本量]]的依赖，揭示[[Confidence Interval|置信区间]]缺失及 [[TIMSS]] 控制背景[[Variable|变量]]后边际[[Fade-out Effect|效应衰减]]。
 > - [[Argument_Qvortrup_2015_Paideia|Qvortrup (2015)]] — 支持者的概念反思，指出常模测验偏向表层技能，且[[Dependent Variable|因变量]][[Operationalization|操作化]]含糊。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 计量统计学 6 步审计，证实[[Fixed-Effect Model|固定效应]]假设违背、简单平均偏差与 93% 样本重叠，判定二阶元分析在科学上不可行。
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 核查新西兰官方档案，披露[[Cognition Education|认知教育]]公司 2011–2015 年间向[[John Hattie|哈蒂]]支付超 86.9 万新西兰元第三方报酬的明细。

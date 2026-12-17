@@ -5,7 +5,7 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 277
+related_count: 278
 related_level: 27
 related_stars: "💎💎💎💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -292,6 +292,7 @@ related_arguments:
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Eacott_2017_SLM]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Handley_2021_JFDL]]"
   - "[[Argument_Wu_2026_ICE]]"
@@ -624,7 +625,7 @@ updated: 2026-12-17
 > - [[Argument_Eacott_2019_IJLE|Eacott (2019)]] — 批判 VL 在行政与商业推广中异化为[[Neo-Taylorism|新泰勒主义]]控制与[[Cult of the Guru|大师崇拜]]的制度风险。
 > - [[Argument_Simpson_2019_ERE|Simpson (2019)]] — 通过匈牙利语 *oktatás* 思想实验论证高排名主要反映低噪声实验清晰度，澄清信噪比与真实教育影响力的范畴混淆。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 检视 EEF 与 VL 跨级均值对实验异质性与窄化证据的放大，警示其对教育民主讨论与多元课程目标的挤压。
-> - [[Argument_Blass_2020_JESP|Blass (2020)]] — 揭示澳大利亚政策建制仍援引 1980–1990 年代数据抵制探究教学，对照哈蒂（Hattie & Donoghue, 2016; Hattie, 2020）放弃排名并转向三阶段学习模型的晚期演变。
+> - [[Argument_Blass_2020_JESP|Blass (2020)]] — 揭示澳大利亚政策建制仍援引 1980–1990 年代数据抵制探究教学，对照哈蒂（[[Argument_Hattie_2016_npjSL|Hattie & Donoghue, 2016]]; Hattie, 2020）放弃排名并转向三阶段学习模型的晚期演变。
 > - [[Argument_Qvortrup_2015_Paideia|Qvortrup (2015)]] — 批判 VL 测量工具对表层技能的偏向，倡导建立区分知识层次的动态学习模型。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 以[[Observing-Position Epistemology|观察位置认识论]]与系统论结构耦合为 VL 辩护，论证教师专业判断是连接统计概率与课堂情境的缺失环节。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 推导两级[[Fixed-Effect Model|固定效应模型]]代数等价性定理，基于 Eisenstaedt、Haas 及 Olson & Wisher 等案例实证揭示[[Meta-meta-analysis|二级元分析]]在当前学术发表体制下的不可行性。
@@ -648,4 +649,5 @@ updated: 2026-12-17
 > - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 解析哈蒂普通教学论架构、波普尔三世界整合与三层抽象边界，警示误读上海过度学习并呼唤本土实证转向。
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 考察可见的学习作为英美实证传统与德国[[Scientific Method|经验科学]]转型交汇产物的建构逻辑、三层证据评价、双循环转化机制及概率性[[Theory of Knowledge|知识论]]辩护。
 > - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 梳理认知教育公司（Cognition Education）在新西兰商业化推广可见的学习升级版（Visible Learning Plus），并于2018年随国际化进程将该产品线出售给科文出版社（Corwin）的商业运作路径。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 综合四源二阶元分析（328 项元分析、逾 1.89 万项研究），将可见的学习从静态因素排名推进至涵盖技能、意愿、热情与三阶段六层次的动态学习策略模型。
 

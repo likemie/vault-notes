@@ -10,7 +10,7 @@ aliases:
 summary: "将学习与练习任务在时间维度上划分为多轮次、有时间间隔的小剂量复习活动，依托编码变异性与提取努力抵抗遗忘并巩固长时记忆，实证证实其相比集中突击练习具有显著加速的学业增益。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -60,10 +60,11 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 ---
@@ -168,7 +169,7 @@ updated: 2026-12-12
 > > | Lee & Genovese (1988) | Spaced vs. massed practice | 52 | NA | 52 | 0.96 |  |
 > > | Donovan & Radosevich (1999) | Spaced vs. massed practice | 63 | NA | 112 | 0.46 |  |
 > > | Janiszewski et al. (2003) | Spaced vs. massed practice | 61 | NA | 484 | 0.72 |  |
-> > | Hattie & Donoghue (2016) | Distributed practice | 150 | 152,952 | 150 | 0.85 |  |
+> > | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | Distributed practice | 150 | 152,952 | 150 | 0.85 |  |
 > > | Cepeda et al. (2009) | Spaced vs. massed practice | 184 | 14,811 | 317 | 0.27 |  |
 > > | Latimer et al. (2021) | Spaced vs. massed retrieval | 39 | NA | 39 | 1.01 |  |
 > > | Kim & Webb (2022) | Spaced in L2 learning | 37 | NA | 48 | 0.58 |  |
@@ -181,7 +182,7 @@ updated: 2026-12-12
 > | 研究 | 效应量 $d$ | 95% CI | 异质性 $I^2$ | $k$ | $N$ | 偏倚风险 | 证据质量 | 结论 |
 > |---|---|---|---|---|---|---|---|---|
 > | [[Argument_Koller_2014_WhatWorks\|Köller (2014)]] | 0.71 | — | — | — | — | 中 | 中 | 3 至 4 轮跨情境针对性小剂量分散复习对学业成就产生高水平促学效应 |
-> | Hattie and Donoghue (2016) | 0.85 | — | — | 150 | 152,952 | 低 | 高 | 分散练习被确立为全域效果最为显著的学习策略之一 |
+> | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | 0.85 | — | — | 150 | 152,952 | 低 | 高 | 分散练习被确立为全域效果最为显著的学习策略之一 |
 > | Janiszewski et al. (2003) | 0.72 | — | — | 61 | — | 低 | 中 | 跨领域实验实证确证时间间隔对信息记忆保持的稳健促进 |
 > | Donovan and Radosevich (1999) | 0.46 | — | — | 63 | — | 低 | 中 | 分散练习相比集中练习展现出中等程度的稳健记忆保持优势 |
 
@@ -207,3 +208,4 @@ updated: 2026-12-12
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究与元分析数据，阐明分散练习（$d = 0.71$）在多样化情境中经过 3 至 4 次小剂量针对性复习对长时记忆巩固的卓越效能（p. 34）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 将间隔练习归入学习模型的表层巩固阶段（4 项元分析、360 项研究，$d = 0.60$；MetaX 分布练习 $d = 0.85$），阐明其与刻意练习及反馈协同增强记忆存储与提取强度的作用。

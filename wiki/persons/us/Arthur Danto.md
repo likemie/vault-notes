@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 16
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[End of Art]]"
+  - "[[Aesthetic Truth]]"
   - "[[Grand Theory]]"
   - "[[Paradigm]]"
   - "[[Post-histoire]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-12-09
 ---
 
 > [!person-thesis] 主张一｜艺术终结论标志着艺术主权与创作自由的解放开端
-> 丹托顺着黑格尔在《美学讲演录》中的判断，提出对“艺术终结”的解放性解读：历史意义上“艺术承担最高真理载体”的使命虽然结束了，但这恰恰标志着真正艺术主权的开始。当代艺术家不再受限于单一内容和对应形式，艺术摆脱了宏大历史叙事的羁绊，成为凭主观技艺自由运用的独立领域。然而，哈默迈斯特指出，这一解放解释虽能说明现代多种风格并存的多元现象，仍需补充规范性评判标准与艺术真理理论，否则容易滑向虚无主义并模糊艺术与庸俗作品的界限。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 102–103)]]
+> 丹托顺着黑格尔在《美学讲演录》中的判断，提出对“艺术终结”的解放性解读：历史意义上“艺术承担最高真理载体”的使命虽然结束了，但这恰恰标志着真正艺术主权的开始。当代艺术家不再受限于单一内容和对应形式，艺术摆脱了宏大历史叙事的羁绊，成为凭主观技艺自由运用的独立领域。然而，哈默迈斯特指出，这一解放解释虽能说明现代多种风格并存的多元现象，仍需补充规范性评判标准与[[Aesthetic Truth|艺术真理]]理论，否则容易滑向虚无主义并模糊艺术与媚俗（kitsch）的界限。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 102–103)]]
 >
 > > [!thesis-quote] 《艺术的终结之后》（1997；引自 Hammermeister, 2002）
 > > 艺术史的终结宣告了一种[[Grand Theory|宏大叙事]][[Paradigm|范式]]的退场，开启了风格[[Pluralism|多元主义]]与艺术主权的全面释放。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 102–103)]]
@@ -80,7 +81,7 @@ updated: 2026-12-09
 > - **[[Immanuel Kant|康德]]审美心理批判** 丹托系统评述并批判了部分艺术家关于“摆脱概念、如动物般感知”的“[[Innocent Eye|天真之眼]]”幻设，指出在康德第三批判视域下，[[Aesthetic Intuition|审美直观]]始终深嵌着知性与想象力的能动交织，纯粹无概念的视觉既不可能亦非审美所求。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 221 n.14)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]评述其对“天真之眼”动物式感知的批判；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]将丹托定位为现代黑格尔派，析其艺术主权论与标准缺失（pp. 102–103, 221 n.14）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — 第 5 章将丹托定位为现代黑格尔派，析其艺术主权论与标准缺失（pp. 102–103）；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]评述其对“天真之眼”的批判（p. 221 n.14）。
 
 ---
 

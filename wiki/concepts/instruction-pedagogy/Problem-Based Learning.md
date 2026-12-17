@@ -6,7 +6,7 @@ aliases:
 summary: "以经过选择的问题组织目标、学习活动与评估的教学系统，强调先备知识激活、协作探究、知识应用、模型修正和自我监控。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 67
+related_count: 69
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Discovery Learning]]"
   - "[[Surface and Deep Learning]]"
   - "[[Open-Mindedness]]"
+  - "[[College Retention]]"
   - "[[Epistemic Cognition]]"
   - "[[Academic Achievement]]"
   - "[[Inquiry-Based Learning]]"
@@ -45,13 +46,13 @@ related_concepts:
   - "[[Clinical Skills]]"
   - "[[Theoretical Knowledge]]"
   - "[[Critical Thinking]]"
+  - "[[Student Attitude]]"
   - "[[Paradigm]]"
   - "[[Apprenticeship]]"
   - "[[Self-Directed Learning]]"
   - "[[Constructivist Instruction]]"
   - "[[Scaffolding]]"
   - "[[Variable]]"
-  - "[[Student Attitude]]"
   - "[[Student Satisfaction]]"
   - "[[Problem Finding]]"
   - "[[Teacher Support for Students]]"
@@ -85,6 +86,7 @@ related_arguments:
   - "[[Argument_Blass_2020_JESP]]"
   - "[[Argument_Cartiff_2021_JEP]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
 related_instruments:
@@ -92,7 +94,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-04
-updated: 2026-11-27
+updated: 2026-12-17
 ---
 
 > [!def] Problem-Based Learning
@@ -230,7 +232,7 @@ updated: 2026-11-27
 > **问题结构需要保留认知搜索** 过度开放的问题可能使新手失去方向，过度结构化的项目则把步骤全部交给学生，使他们缺少搜索概念工具和选择应用案例的经验。问题设计需要规定目标与约束，同时保留解释、检索和方案选择的空间。[[Argument_Hattie_2015_SOTLP\|Perkins (2014, as cited in Hattie, 2015b, p. 86)]]
 
 > [!claim] Blass, E.
-> **教师能力影响参与条件** PBL 教师需要追踪学生探索方向、补充自身学科知识，并促进学生对发现过程的投入。Blass 报告 Inventorium 的实施测试中，由受训团队管理教师时学生保留率为 100%，交给未接受专门培训的课堂教师时几乎所有学生都停止参与。该观察缺少[[Sample Size Determination\|样本量]]和不确定性信息，但提示教师培训和实施管理不能从教学法效果中剥离。[[Argument_Blass_2020_JESP\|Blass (2020, p. 95)]]
+> **教师能力影响参与条件** PBL 教师需要追踪学生探索方向、补充自身学科知识，并促进学生对发现过程的投入。Blass 报告 Inventorium 的实施测试中，由受训团队管理教师时学生[[College Retention|保留率]]为 100%，交给未接受专门培训的课堂教师时几乎所有学生都停止参与。该观察缺少[[Sample Size Determination\|样本量]]和不确定性信息，但提示教师培训和实施管理不能从教学法效果中剥离。[[Argument_Blass_2020_JESP\|Blass (2020, p. 95)]]
 
 > [!claim] Cartiff, B. M.
 > **缺乏程序支架的 PBL 在复杂[[Epistemology\|认识论]]任务中成效受限** 在针对[[Epistemic Cognition\|认识论认知]]与高阶[[Academic Achievement\|学业成就]]的一阶[[Meta-analysis\|元分析]]中，基于问题的学习作为干预框架所取得的促进效应较为微弱且未达统计显著，显著落后于明确讲授探究规程的[[Inquiry-Based Learning\|指导式探究]]与[[Source Evaluation\|信源评估]]。元分析证实，面对多文本冲突与劣构争议情境，单纯呈现真实问题而不提供显性认知与[[Metacognition\|元认知]]支架，容易导致学生在过载的认知负荷中无所适从，印证了 PBL 必须高度依赖结构化支架与过程示范才能发挥实效的理论判断。[[Argument_Cartiff_2021_JEP\|(Cartiff et al., 2021, pp. 486, 492)]]
@@ -250,7 +252,7 @@ updated: 2026-11-27
 > **数据库构成限制[[External Validity\|可推广性]]** Blass 审查 Hattie (2009) 的八项 PBL 来源后发现，其中三项来自医学教育，一项属于探索性研究，一项属于[[Literature Review\|文献综述]]，两项主要讨论评估对结果的影响。只有 Haas (2005) 直接在学校情境比较教学方法，且报告最大的正向结果。这样的证据集合可以讨论特定专业课程，难以直接支持面向所有学校教学的统一排名。[[Argument_Blass_2020_JESP\|Blass (2020, pp. 92–93)]]
 
 > [!claim] Erdem, C., et al.
-> **聚焦高等教育的二阶综合报告高效应** 综合 20 项一阶元分析（469 项独立研究）的[[Meta-meta-analysis\|二阶元分析]]报告，PBL 在高等教育中对学生结果的总体效应为调整后 d = 0.60，[[Clinical Skills\|临床技能]]（d = 1.06）与满意度（d = 1.10）接近“很高”，[[Theoretical Knowledge\|理论性知识]]、[[Critical Thinking\|批判性思维]]与态度约 d = 0.56–0.59。该结果与跨学段混合综合的低平均效应（d ≈ 0.08）并存，差异主要来自教育阶段限定、按结果类型分列以及一阶元分析纳入范围；平均值仍不能替代对情境与结果类型的判断。[[Argument_Erdem_2026_SHE\|Erdem et al. (2026, pp. 960–963)]]
+> **聚焦高等教育的二阶综合报告高效应** 综合 20 项一阶元分析（469 项独立研究）的[[Meta-meta-analysis\|二阶元分析]]报告，PBL 在高等教育中对学生结果的总体效应为调整后 d = 0.60，[[Clinical Skills\|临床技能]]（d = 1.06）与满意度（d = 1.10）接近“很高”，[[Theoretical Knowledge\|理论性知识]]、[[Critical Thinking\|批判性思维]]与[[Student Attitude|态度]]约 d = 0.56–0.59。该结果与跨学段混合综合的低平均效应（d ≈ 0.08）并存，差异主要来自教育阶段限定、按结果类型分列以及一阶元分析纳入范围；平均值仍不能替代对情境与结果类型的判断。[[Argument_Erdem_2026_SHE\|Erdem et al. (2026, pp. 960–963)]]
 
 ---
 
@@ -350,6 +352,7 @@ updated: 2026-11-27
 > | --- | --- | --- | --- | --- | --- | --- | --- |
 > | [[Argument_Hattie_2015_SOTLP\|Hattie (2015a)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.08"><span class="b2"></span></span>0.08 | — | Cohen's d；早期二级综合（一级元分析效应的简单算术平均） | M = 9；k / N 未报告 | 干预因素（PBL）的总体学习结果 | 单项汇总效应 −0.30 至 0.32；正式指标未报告 | 早期粗放综合，未经[[Inverse-Variance Weighting\|逆方差加权]]；研究情境与结果类型混合 |
 > | [[Argument_Erdem_2026_SHE\|Erdem et al. (2026)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.68"><span class="b14"></span></span>0.68 | [0.57, 0.79] | Cohen's $d$ / 标准化均差（SMD）；[[Random-Effects Model\|随机效应模型]]；OR 转换 | M = 20；E = 47；k = 469；N 未报告 | 干预因素（PBL）的高等教育学生结果 | Q(46) = 730.67, p < .001, I² = 93.70% | 高等教育情境；存在轻微发表偏倚（详见 Argument）；注：剪补调整后 $d = 0.60$ $[0.49, 0.71]$ |
+> | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.15"><span class="b3"></span></span>0.15 | — | Cohen's $d$；二阶汇总（未报告正式加权模型） | M = 11；k = 509；N 未报告 | 干预因素（PBL）的总体学习结果 | 未报告 | 其中 4 项出自医学一年级，因表层知识不足导致逆向推理，至高年级转向正向推理后效应上升 |
 
 > [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
@@ -444,3 +447,4 @@ updated: 2026-11-27
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] 访谈记录[[John Hattie|哈蒂]]对 PBL 效应量偏低的认知解释，指出 90% 推行 PBL 的学校因缺乏表层知识铺垫过早引入探究，打乱认知进阶导致效能滑坡。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 梳理可见学习德译本中问题导向教学效应量（$d = 0.15$）落入协助者低效区的成因，指出脱离显性指导的放任探究难以激活深层理解。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] 对比哈蒂对问题本位学习的低排名（第 118 位，$d = 0.15$）与 Gijbels et al. (2005) 的分层发现，指出算术平均遮蔽了深层理解与浅层概念学习的效应分化（pp. 94–96）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] 汇总 11 项关于 PBL 的元分析（509 项研究，$d = 0.15$），指出其中 4 项来自医学一年级，缺乏表层知识迫使新手采用逆向推理并混入无关信息，高年级转向正向推理后效果方才上升。

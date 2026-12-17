@@ -21,7 +21,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 > [!metax-divider]
@@ -69,7 +69,7 @@ updated: 2026-10-22
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Kulik, Kulik, & Bangert (1984) | Practice testing | 19 | NA | 19 | 0.42 |  |
 > > | Pan & Rickard (2018) | Practice testing | 67 | 10,382 | 192 | 0.40 |  |
-> > | Hattie & Donoghue (2016) | Practice testing | 374 | 6,033 | 374 | 0.74 |  |
+> > | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | Practice testing | 374 | 6,033 | 374 | 0.74 |  |
 > > | Hausknecht et al. (2007) | Practice and retesting effects | 107 | 134,436 | 107 | 0.26 |  |
 > > | Fong, Krou, et al. (2021) | Self-testing | 177 | 71,857 | 210 | 0.16 |  |
 

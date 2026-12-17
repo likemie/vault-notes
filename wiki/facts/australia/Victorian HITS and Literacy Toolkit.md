@@ -11,7 +11,7 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 44
+fact_related_count: 43
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -61,7 +61,6 @@ related_methods:
 related_persons:
   - "[[John Hattie]]"
   - "[[James C. Scott]]"
-  - "[[Charles Taylor]]"
 related_facts:
   - "[[NAPLAN]]"
   - "[[Corwin Press]]"
@@ -79,7 +78,7 @@ part_of: ""
 confidence: high
 status: stable
 created: 2026-05-03
-updated: 2026-12-08
+updated: 2026-12-17
 year: 2017
 doi: ""
 citation_aliases: []
@@ -208,7 +207,7 @@ citation_aliases: []
 > > 聚焦微观日常实践，技术监控与教师情境化裁量权的剧烈碰撞。
 > >
 > > - **循证管理倡导者（Hattie, 2009; Fisher et al., 2016）** 认为统一的核查清单与[[Learning Intentions|学习意图]]显性化是确保教学质量底线、克服教师个人[[Empiricism|经验主义]]的必要手段。
-> > - **[[Critical Pedagogy|批判教育学]]者（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 29–30]]）** 指责强制板书打卡等要求是极其低幼化且[[Deprofessionalisation|去专业化]]的新[[Charles Taylor|泰勒]]主义规训，彻底摧毁了教师基于课堂现场变化的[[Professional Judgment|专业判断]]与同行互信。
+> > - **[[Critical Pedagogy|批判教育学]]者（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 29–30]]）** 指责强制板书打卡等要求是极其低幼化且[[Deprofessionalisation|去专业化]]的新泰勒主义规训，彻底摧毁了教师基于课堂现场变化的[[Professional Judgment|专业判断]]与同行互信。
 >
 > > [!axis] 公共财政转化与跨国商业特许经营
 > > 揭示公共教育预算如何借助政策转化流向特定私人企业与商业出版网络。

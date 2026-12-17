@@ -10,7 +10,7 @@ aliases:
 summary: "衡量学生在特定学习阶段、特定学科或特定学术任务中知识、技能与高阶思维掌握程度的多维结果指标。在教育心理学中通常通过课程加权总评成绩（Official Academic Achievement, OAA）、预估总评成绩（Estimated Overall Academic Achievement, EOAA）、标准化测试及良构与劣构任务表现进行操作化测度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 207
+related_count: 208
 related_level: 20
 related_stars: "💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -232,10 +232,11 @@ related_arguments:
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: active
 created: 2026-08-15
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
@@ -640,3 +641,4 @@ updated: 2026-12-08
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 辨析《可见的学习》聚焦认知学业产出的测度边界，指出学科成绩统计无法完整反映合作学习的社会、沟通与方法三维育人成效（pp. 78–79, 81–82）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 121–124)]] — 批评《可见的学习》过度聚焦认知学习进步并边缘化情感、社会与民主学习，区分学业成效实态值与潜在教学空间。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出教育学已积累逾 1,500 项聚焦学业成就的一级元分析，但结果指标过于单一，尚待整合动机、情绪、健康与[[Student Engagement|学习投入]]等多元结果（pp. 45–46, 50）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 整合 228 项元分析（301 项效应汇总、18,956 项研究）评估各类学习策略对学业成就的总体影响（$d = 0.53$），并确立先备学业成就（$d = 0.77$）与分阶段策略适配对后续成就的决定作用。

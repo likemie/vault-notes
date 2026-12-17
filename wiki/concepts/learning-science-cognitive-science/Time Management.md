@@ -6,10 +6,10 @@ aliases:
 summary: "个体对有限时间资源进行有意识规划、分配、保护与监控的认知与自我调节过程；在学习科学中作为自主学习的核心策略，元分析证实对学业成就有稳健促进效应（d = 0.47）；在科研劳动中表现为保障深度探索与应对教学行政多重角色撕扯的结构性张力。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/learning-strategies
   - theme/self-regulated-learning
@@ -35,15 +35,17 @@ related_concepts:
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
+  - "[[Effect Size]]"
 related_instruments: []
 related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Mo_2026_BNSFC]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 ---
@@ -169,3 +171,4 @@ updated: 2026-11-11
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Mo_2026_BNSFC|莫申江等 (2026)]] — 系统揭示青年学者在科研专注深耕与多元角色兼顾之间的时间管理张力，调查呈现多重角色精力分配比例及互补启发机制。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在学习环境管理维度综合 2 项元分析（86 项研究、86 个[[Effect Size|效应量]]），测得时间管理对学业成就的平均效应量为 $d = 0.40$。

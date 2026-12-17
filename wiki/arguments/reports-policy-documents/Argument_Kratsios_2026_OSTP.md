@@ -118,7 +118,6 @@ related_persons:
   - "[[Donald Stokes]]"
   - "[[Max Planck]]"
   - "[[Edmund Burke]]"
-  - "[[Charles Taylor]]"
 related_facts:
   - "[[Science A New Golden Age 2026]]"
   - "[[Office of Science and Technology Policy]]"
@@ -158,14 +157,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-07
-updated: 2026-12-12
+updated: 2026-12-17
 subtype: report
 publication_type: report
 title: "Argument_Kratsios_2026_OSTP"
 argument_key: "Argument_Kratsios_2026_OSTP"
 argument_display_title: "Science: A new golden age (Report to the President)"
 argument_kind: "report"
-argument_related_count: 128
+argument_related_count: 127
 argument_related_level: 12
 argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
@@ -270,7 +269,7 @@ issuing_organization: "[[Office of Science and Technology Policy]]"
 
 > [!sub-claim] 1. 联邦公共资助职能仍然成立，但发现的组织形态已发生根本重构
 
-[[Science, The Endless Frontier 1945|布什报告]]奠定的公共资助原则历经八十年依然坚固，但科学探索的组织规模与协同网络已发生根本蜕变。
+[[Science, The Endless Frontier 1945|布什报告]]奠定的公共资助原则历经八十年依然坚固，但科学探索的组织规模与协同网络已发生根本变化。
 
 > [!contrast-table] 战后初期与当代前沿科研组织模式对比
 > | 比较维度 | 1950 年代初期科研模式 | 2020 年代当代前沿科研模式 |
@@ -283,7 +282,7 @@ issuing_organization: "[[Office of Science and Technology Policy]]"
 不同的科研机构形态直接塑造了科学家的选题取向与风险承担模式。
 
 > [!case] 机构属性对科研人员选题与风险偏好的塑造
-> 量子信息科学领域的同一位学者，在[[Research Universities|研究型大学]]中必须严格依据研究生毕业周期、教职晋升标准与常规项目预算来[[Design-Based Research|设计实验]]；而在风险投资支持的初创企业中，则必须在约五年窗口期内跑通商业化闭环与技术落地。两种路径皆能推进科技前沿，但机构的制度规则决定了科研人员敢于承担何种风险，并将拔尖人才引向截然不同的探索方向（pp. 4–5）。
+> 量子信息科学领域的同一位学者，在[[Research Universities|研究型大学]]中必须严格依据研究生毕业周期、教职晋升标准与常规项目预算来[[Design-Based Research|设计实验]]；而在风险投资支持的初创企业中，则必须在约五年窗口期内实现商业化与技术落地。两种路径皆能推进科技前沿，但机构的制度规则决定了科研人员敢于承担何种风险，并将拔尖人才引向截然不同的探索方向（pp. 4–5）。
 
 > [!sub-claim] 2. 私人部门研发投资规模已全面赶超高校与联邦政府总和
 
@@ -455,7 +454,7 @@ issuing_organization: "[[Office of Science and Technology Policy]]"
 耗资数千万美元、需数十至上百人工程团队持续攻关五至十年的中等规模公共品科学，在既有大学单 PI 实验室与产业营利性实体之间形成了巨大的制度空白（pp. 22–24）。
 
 > [!case] 蛋白质结构预测 [[Critical Assessment of Structure Prediction|CASP]] 竞赛与[[Protein Data Bank|蛋白质数据库]]基础设施
-> 蛋白质折叠问题的突破并非单个大学系所的成果，它高度依赖于两套开放基础设施：一是全球六万余名科学家数十年自由共享解析成果的[[Protein Data Bank|蛋白质数据库]]（Protein Data Bank, PDB），二是提供客观测量基准的[[Critical Assessment of Structure Prediction|蛋白质结构预测关键评估]]（Critical Assessment of Protein Structure Prediction, CASP）竞赛。最终由企业前沿实验室的交叉工程团队与慈善基金支持的大学[[Center of Calculation|计算中心]]共同攻克，展现了中等规模工程科学的独特组织需求（p. 22）。
+> 蛋白质折叠问题的突破超出了单个大学系所的能力范围，它高度依赖于两套开放基础设施：一是全球六万余名科学家数十年自由共享解析成果的[[Protein Data Bank|蛋白质数据库]]（Protein Data Bank, PDB），二是提供客观测量基准的[[Critical Assessment of Structure Prediction|蛋白质结构预测关键评估]]（Critical Assessment of Protein Structure Prediction, CASP）竞赛。最终由企业前沿实验室的交叉工程团队与慈善基金支持的大学[[Center of Calculation|计算中心]]共同攻克，展现了中等规模工程科学的独特组织需求（p. 22）。
 
 为填补大学短周期课题组与企业专有研发之间的鸿沟，[[Focused Research Organization|聚焦研究组织]]（Focused Research Organization, FRO）等新型非营利载体应运而生。
 
@@ -485,7 +484,7 @@ NSF [[Directorate for Technology, Innovation and Partnerships|技术、创新与
 同行评议在区分合格与劣质研究上成效显著，但在识别颠覆性非共识成果时往往因过度依赖折衷妥协而扼杀真正创新；联邦资助体系必须引入基于机制设计理论的多元选拔工具（pp. 26–28）。
 
 > [!evidence-grid] 已有资助[[Mechanism Experiments|机制试验]]及其检验假设
-> - **[[Golden Ticket Mechanism|金券机制]]（[[Golden Ticket Mechanism]]）** 赋予单名评审专家在缺乏群体共识时强行资助非常规提案的特权，结合双盲评审弱化名校名气偏倚，为青年探索者提供破局通道。（pp. 27–28）
+> - **[[Golden Ticket Mechanism|金券机制]]（[[Golden Ticket Mechanism]]）** 赋予单名评审专家在缺乏群体共识时强行资助非常规提案的特权，结合双盲评审弱化名校名气偏倚，为青年探索者提供突破常规的资助通道。（pp. 27–28）
 > - **对人资助模式** 借鉴[[Howard Hughes Medical Institute|霍华德·休斯医学研究所]]（Howard Hughes Medical Institute, HHMI）与 NIH 主任先锋奖模式，提供为期七年、千万美元级且极少文书汇报的稳定支持，学者产出高影响论文的概率翻倍。（p. 28）
 > - **可携带式早期学者奖学金（[[Portable Fellowship]]）** 依托 NSF 研究生研究奖学金计划（Graduate Research Fellowship Program, GRFP）等项目，将资助直接赋权博士生本人并允许跨校跨组携带，激发对高水平导师的自主选择权。（p. 28）
 > - **快速资助通道（[[Fast Grants]]）** 简化繁琐流程，将申报审批压缩至 48 小时以内，适用于突发危机应对与窗口期极短的前沿探索。（p. 28）
@@ -493,7 +492,7 @@ NSF [[Directorate for Technology, Innovation and Partnerships|技术、创新与
 同时，资助体系应协同运用事前资助与事后买单的[[Pull Mechanisms for Innovation|拉动机制]]，在目标明确但路径未知的领域设立重大奖金与[[Advance Market Commitments|高级市场承诺]]（Advance Market Commitments, [[Academic Medical Center|AMC]]）。
 
 > [!feature] 拉动机制与前沿资助假设矩阵
-> - **重大技术悬赏奖金** 一千万美元私人亚轨道飞行奖金拉动数亿美元研发投入，展示以明确结果为导向的杠杆效应。（p. 29）
+> - **重大技术悬赏奖金** 一千万美元私人亚轨道飞行奖金拉动数亿美元研发投入，展示以明确结果为导向的放大效应。（p. 29）
 > - **跨学科开放竞赛** 赫库兰尼姆卷轴破译竞赛吸引计算机学生解开考古难题，证明外来解题者在跨界瓶颈上的突破力。（p. 29）
 > - **高级市场承诺保障** 在新型疫苗或储能产品开发成功前预先承诺采购规模，消除早期研发的市场不确定性。（pp. 28–29）
 > - **[[Quadratic Funding in Science|二次方配比资助]]试验** 强调基层共同体背书广度而非单一资助方额度，探索降低把关者偏倚的新型配置模式。（p. 30）
@@ -609,7 +608,7 @@ NSF [[Directorate for Technology, Innovation and Partnerships|技术、创新与
 对于单家企业无力承担、传统学术资助又过显应用的跨行业共性技术挑战，联邦政府应发挥战略召集功能。
 
 > [!case] 人类基因组计划与极紫外光刻联合体的攻坚范式
-> 1990 年启动的[[Human Genome Project|人类基因组计划]]通过分布式网络协调高校与国家实验室，坚持百慕大原则实时共享数据，以 38 亿美元联邦投入拉动了近 8000 亿美元经济产出；1997 年成立的[[EUV LLC|极紫外有限责任公司]]联合三大国家实验室与半导体领军企业，共同攻克等离子体物理与精密光学瓶颈，为极紫外光刻技术的奠基与成熟铺平了道路。这表明联邦政府在统筹共性风险、对齐多元主体方面的独特制度优势（pp. 43–45）。
+> 1990 年启动的[[Human Genome Project|人类基因组计划]]通过分布式网络协调高校与国家实验室，坚持百慕大原则实时共享数据，以 38 亿美元联邦投入拉动了近 8000 亿美元经济产出；1997 年成立的[[EUV LLC|极紫外有限责任公司]]联合三大国家实验室与半导体领军企业，共同攻克等离子体物理与精密光学瓶颈，为极紫外光刻技术的确立与成熟铺平了道路。这表明联邦政府在统筹共性风险、对齐多元主体方面的独特制度优势（pp. 43–45）。
 
 前竞争技术联合体在应对关键战略领域攻关时具有不可替代的机制特征。
 
@@ -629,7 +628,7 @@ NSF [[Directorate for Technology, Innovation and Partnerships|技术、创新与
 
 > [!policy-context] 联邦体制下各州规制试验的独特优势
 > - **分布式创新试验床** 五十个州与数千个地方政府可同时开展差异化规制、许可与税收激励试验。（p. 45）
-> - **成功范式快速扩散** 制度设计卓越的辖区能够迅速吸聚资本与拔尖人才，倒逼并带动其他地区学习迭代。（pp. 45–46）
+> - **成功范式快速扩散** 制度设计卓越的辖区能够迅速吸聚资本与拔尖人才，促使其他地区跟进学习与调整。（pp. 45–46）
 > - **因地制宜政策供给** 地方[[Anchor Institution|锚定机构]]与州政府能够根据本地产业禀赋精准提供土地、教育与基建支持。（p. 54）
 
 ---
@@ -684,7 +683,7 @@ NSF [[Directorate for Technology, Innovation and Partnerships|技术、创新与
 
 历史经验表明，长期的制造业集聚孕育出卓越的工程设计文化。随着研发与制造的物理贴近，区域内供应商网络与技术工人形成的协同效应难以被单纯的资本投入所复制（p. 54）。
 
-> [!case] 俄亥俄新奥尔巴尼与得克萨斯[[Charles Taylor|泰勒]]的半导体生态培育
+> [!case] 俄亥俄新奥尔巴尼与得克萨斯泰勒的半导体生态培育
 > 俄亥俄州通过 20 亿美元地方激励吸引先进制程半导体制造落地，依托[[Community College Strategic Anchoring|社区学院战略产业锚定模式]]统筹全州 23 所社区学院联合开发开放式芯片制造技术员课程体系；得克萨斯州泰勒市依托地方[[University-Industry Collaboration|产学合作]]吸引近 50 亿美元投资，形成了地方政府、教育机构与实体企业对齐的良性劳动力生态（p. 55）。
 
 深植于民间的建造文化与动手实践是[[National Innovation System|国家创新体系]]不可忽视的基石。
@@ -696,7 +695,7 @@ NSF [[Directorate for Technology, Innovation and Partnerships|技术、创新与
 
 > [!feature] 区域创新生态与产业公地的核心构件
 > - **密集的技术供应商网络** 数以千计的中小零部件制造商提供即时试制与极速工艺改进。（p. 54）
-> - **深厚的默会经验沉淀** 熟练机械师与工程师在现场[[Problem Solving|问题解决]]中积累世代相传的[[Phronesis|实践智慧]]。（p. 56）
+> - **深厚的默会经验积累** 熟练机械师与工程师在现场[[Problem Solving|问题解决]]中积累世代相传的[[Phronesis|实践智慧]]。（p. 56）
 > - **紧密的产研物理联结** 大学前沿研究与工厂一线制造近距离互动，形成问题与方案的持续循环。（p. 54）
 
 ---
@@ -704,7 +703,7 @@ NSF [[Directorate for Technology, Innovation and Partnerships|技术、创新与
 > [!claim|step] 论证步骤六　在人工智能时代同步扩大知识生成与同等规模的实验核验
 > 人工智能大幅降低了假设生成与论文撰写的成本，但并未自动消除实验反馈的物理约束；[[Genesis Mission|创世纪计划]]必须将国家算力仪器整合为发现引擎，并同步建立以黄金标准科学为核心的大规模自动化核验基础设施。（pp. 57–72）
 
-> [!sub-claim] 1. 认知工具跃升难以直接消除物理与制度层面的硬性约束
+> [!sub-claim] 1. 认知工具升级难以直接消除物理与制度层面的硬性约束
 
 2025 年美国企业对人工智能基础设施的投资承诺已逾 4000 亿美元，AI 系统在科学工作流程中展现出前所未有的加速能力。
 
@@ -835,7 +834,7 @@ NSF [[Directorate for Technology, Innovation and Partnerships|技术、创新与
 >
 > *We can know more than we can tell.*（p. 47，转引 Polanyi）
 
-> [!citation-card] 个人生产率跃升与科学系统演进的非线性关系
+> [!citation-card] 个人生产率提升与科学系统演进的非线性关系
 > 即便每一位科学家都因采用人工智能而受益，也不能推出科学作为整体就会前进。复杂系统的一个不合直觉的性质是，个人的收益不会自动加总成集体的进步。
 >
 > *Even if every scientist benefits from adopting AI, it does not follow that science as a whole will advance. Individual gains do not automatically aggregate into collective progress.*（p. 60）

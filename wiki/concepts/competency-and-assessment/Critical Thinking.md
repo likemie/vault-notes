@@ -6,7 +6,7 @@ aliases:
 summary: "以理由权衡、有目的的反思判断和自我调节为核心，整合认知技能、思维倾向、领域知识与情境标准；在教育研究中用于设计教学、界定学习结果并检验课程与评估的构念效度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 142
+related_count: 144
 related_level: 14
 related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -98,6 +98,7 @@ related_concepts:
   - "[[American Exceptionalism]]"
   - "[[Western Learner]]"
   - "[[Cultural Dissonance]]"
+  - "[[Surface and Deep Learning]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Explicit Critical Thinking Instruction]]"
@@ -155,6 +156,7 @@ related_arguments:
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Erdem_2026_SHE]]"
   - "[[Argument_Poonoosamy_2018_JRIE]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 related_instruments:
   - "[[Critical Thinking Strategies Scale]]"
   - "[[California Critical Thinking Disposition Inventory]]"
@@ -167,7 +169,7 @@ related_instruments:
 confidence: medium
 status: stable
 created: 2026-06-30
-updated: 2026-12-16
+updated: 2026-12-17
 ---
 
 > [!def] Critical Thinking
@@ -545,4 +547,5 @@ updated: 2026-12-16
 > - **初等教育微观[[Classroom Observation|课堂观察]]与批判性思维[[Operationalization|操作化]]** [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] 在中低收入国家课堂观察工具 Teach 中将批判性思维操作化为开放式追问、实质性思维任务与学生主动提问三大微观行为，建立了区分[[Rote Learning|死记硬背]]与深层[[Content Analysis|内容分析]]的学科教学锚点。
 > - **批判反思与保守传统冲突** [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] 剖析 IB 通过知识论培养跨学科批判性思维，因动摇宗教权威与[[American Exceptionalism|美国例外]]心态而遭美国保守派抵制。
 > - **非[[Western Learner|西方学习者]]的认识论冲突** [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] 考察澳洲 IB 学校中韩国学生的课堂体验，揭示以西方理性与质疑权威为核心的批判性思维教学对非西方背诵学习传统造成的[[Cultural Dissonance|文化失调]]。
+> - **深层巩固阶段的批判性思维技巧** [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] 在[[Surface and Deep Learning|深层学习]]巩固阶段汇总 117 项研究（161 个效应量），测得批判性思维技巧的平均效应量为 $d = 0.34$。
 

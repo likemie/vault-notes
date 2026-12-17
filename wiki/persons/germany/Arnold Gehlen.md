@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 7
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -33,13 +33,14 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Hans-Georg Gadamer]]"
   - "[[Arthur Danto]]"
+  - "[[Thomas Mann]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-15
+updated: 2026-12-17
 ---
 
 ---
@@ -49,11 +50,6 @@ updated: 2026-11-15
 > - **核心角色** 在现代艺术与[[Georg Wilhelm Friedrich Hegel|黑格尔]]“[[End of Art|艺术终结论]]”的当代接受史中，先于[[Hans-Georg Gadamer|伽达默尔]]与[[Arthur Danto|丹托]]提出冷峻的“[[Post-histoire|后历史]]”诊断。
 > - **代表贡献** 在《时代图像》（1960）中提出[[Post-histoire|后历史]]概念，指出有逻辑的艺术发展史已经完结，余下的是一切风格与可能性的混乱拼贴。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 103)]]
 
-> [!citation-card] 盖伦宣告艺术内在发展终结与后历史到来
-> 从今往后，不再有艺术内在的发展！任何有意义、有逻辑的艺术史都已经完结，就连荒诞演进的后果也已完结，发展已然脱轨，而接下来的一切已经摆在眼前：一切风格与可能性的混乱大融合，即“后历史”（post-histoire）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 103)]]
->
-> *From now on there will be no more art-immanent development! Any meaningful, logical history of art is done with, even the consequence of the absurdities is done with, the development is derailed, and what comes next exists already: the syncretism of the confusion of all styles and possibilities, the post-histoire. (Gehlen, 1960)*
-
 ---
 
 > [!work-line] 主要著作
@@ -61,8 +57,18 @@ updated: 2026-11-15
 
 ---
 
-> [!claim] 核心思想
+> [!person-thesis] 主张一｜艺术内在逻辑的发展史已经终结，当代进入诸风格混杂拼贴的“后历史”状态
 > 盖伦把黑格尔“艺术不再绑定于单一内容与固定形式”的现代处境推向冷峻的文化诊断：艺术内在逻辑的演进已经停止，连反叛与荒诞的推进序列也已走到尽头，当代艺术剩下的只是所有历史风格与可能性的混杂拼贴。在伽达默尔与丹托对艺术终结的乐观解读中，都能听到盖伦这一论断的回响。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 103)]]
+>
+> > [!thesis-quote] 《时代图像》（*Zeit-Bilder*, 1960）
+> > 从今往后，不再有艺术内在的发展！任何有意义、有逻辑的艺术史都已经完结，就连荒诞演进的后果也已完结，发展已然脱轨，而接下来的一切已经摆在眼前：一切风格与可能性的混乱大融合，即“后历史”（post-histoire）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 103)]]
+> >
+> > *From now on there will be no more art-immanent development! Any meaningful, logical history of art is done with, even the consequence of the absurdities is done with, the development is derailed, and what comes next exists already: the syncretism of the confusion of all styles and possibilities, the post-histoire. (Gehlen, 1960)*
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002, Ch. 5)]] — 援引盖伦《时代图像》（1960）的“后历史”论断，与伽达默尔、丹托及[[Thomas Mann|托马斯·曼]]构成“艺术终结论”现代诠释光谱（p. 103）。
 
 ---
 
@@ -72,14 +78,9 @@ updated: 2026-11-15
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002, Ch. 5)]] — 援引盖伦《时代图像》（1960）的“后历史”论断，与伽达默尔、丹托及托马斯·曼构成“艺术终结论”现代诠释光谱（p. 103）。
-
----
-
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 关系 |
+> | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Post-histoire]] | 概念 | 盖伦于 1960 年提出该概念，诊断艺术内在逻辑史终结后的风格混杂 [[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 103)]]。 |
 > | [[End of Art]] | 概念 | 盖伦将艺术终结理解为艺术发展脱轨后的后历史拼贴 [[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 103)]]。 |

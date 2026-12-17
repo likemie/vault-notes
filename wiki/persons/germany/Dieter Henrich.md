@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 32
+person_related_count: 33
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -62,11 +62,12 @@ related_facts:
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: "2026-12-15"
+updated: 2026-12-17
 ---
 
 ---
@@ -74,7 +75,7 @@ updated: "2026-12-15"
 > [!person-profile] 人物档案
 > - **身份位置** 20 世纪德国哲学家，海德堡大学哲学讲座教授，慕尼黑大学荣休教授，德国唯心论与现代主体性哲学研究泰斗。
 > - **核心角色** 开创哲学史“星丛研究”（Konstellationsforschung）[[Paradigm|范式]]，重构自[[Immanuel Kant|康德]]经[[Friedrich Schiller|席勒]]、[[Friedrich Hölderlin|荷尔德林]]、[[Johann Gottlieb Fichte|费希特]]迈向谢林与[[Georg Wilhelm Friedrich Hegel|黑格尔]]的思想演进谱系；揭示席勒[[Philosophical Aesthetics|美学]]对康德先验框架的抗争与体系困境，阐明荷尔德林在唯心论起源中的关键桥梁作用。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56)]]
-> - **代表文献** 《席勒美学中的美之概念》（1957）；《荷尔德林论[[Judgment and Being|判断与存在]]》（1965–1966）；《美与自由：席勒对康德美学的抗争》（1982）；《意识的根基》（1992）。
+> - **代表[[Document|文献]]** 《席勒美学中的美之概念》（1957）；《荷尔德林论[[Judgment and Being|判断与存在]]》（1965–1966）；《美与自由：席勒对康德美学的抗争》（1982）；《意识的根基》（1992）。
 
 > [!citation-card] 哈默迈斯特论亨利希的唯心论与美学阐释
 > 迪特尔·亨利希敏锐指出，席勒以爱作为融通主客的[[Central Phenomenon|核心范畴]]，然而爱是平等者之间的结合，席勒全盘接受了康德理性统御感性的等级框架，使得平等的爱在其唯心论体系内部难以自洽。席勒极大拓展了先验唯心论的界限，却未能完全化解这一体系裂痕。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56, 224 n.15)]]
@@ -100,6 +101,7 @@ updated: "2026-12-15"
 > [!work-line] 主要著作
 > - **1957 — *Der Begriff der Schönheit in Schillers Ästhetik*（《席勒美学中的美之概念》）** 载于《哲学研究杂志》（6: 527–547），系统分析席勒美与爱概念的内在机制，剖析理性统御感性的唯心论等级结构与平等之爱之间的体系裂痕。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 55, 224 n.15)]]
 > - **1965–1966 — *Hölderlin über Urteil und Sein: Eine Studie zur Entstehungsgeschichte des Idealismus*（《荷尔德林论判断与存在：唯心论发生史研究》）** 载于《荷尔德林年鉴》（14: 73–96），剖析荷尔德林 1795 年残篇对唯心论起源的枢纽意义及其感官美方案的理论困难。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 225 n.12)]]
+> - **1971 — *Hegel im Kontext*（《语境中的黑格尔》）** 收入专论《黑格尔与荷尔德林》（*Hegel und Hölderlin*, pp. 9–40，尤见 p. 27），剖析黑格尔在面对康德主客分裂困境时，如何以“精神”取代席勒与荷尔德林提出的“爱”。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 90, 228 n.6)]]
 > - **1982 — *Beauty and Freedom: Schiller's Struggle with Kant's Aesthetics*（《美与自由：席勒对康德美学的抗争》）** 收入 *Essays in Kant's Aesthetics*（pp. 237–257），细密分析席勒“[[Freedom in Appearance|外观中的自由]]”对康德第三批判的吸收与突破，阐释其客观美概念的先驱性质。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 223 n.11)]]
 > - **1992 — *Der Grund im Bewusstsein: Untersuchungen zu Hölderlins Denken (1794–1795)*（《意识的根基：荷尔德林思想研究》）** 详尽重构荷尔德林早期的意识哲学与原初同一性思考。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.17)]]
 
@@ -124,12 +126,12 @@ updated: "2026-12-15"
 ---
 
 > [!influence-path] 影响路径
-> - **“星丛研究”哲学史范式的确立** 倡导结合密集文献手稿考据与概念重构，将哲学家的思想置于同代同侪交错激荡的“星丛”语境中考察，打破传统单线英雄传记式哲学史书写。
+> - **“星丛研究”哲学史范式的确立** 倡导结合密集文献手稿考据与概念重构，将哲学家的思想置于同代同侪交错激荡的“星丛”语境[[Zhongkao|中考]]察，打破传统单线英雄传记式哲学史书写。
 > - **席勒美学客观化与康德张力阐释** 其关于席勒自由概念与康德美学抗争的阐释，成为当代英语界与德语界重估席勒客观[[Aesthetic Theory|美学理论]]深度的权威基准。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–56)]]
 > - **早期唯心论起源图景的重构** 将荷尔德林从单纯的抒情诗人提升为唯心论起源时期的关键哲学家，重塑了学界对费希特、谢林与黑格尔思想演化路径的理解。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–70)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 专著吸纳其核心判断：[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论席勒“外观中的自由”及理性统御架构下平等的“爱”之自洽难题（pp. 55–56）；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论荷尔德林“存在”作为认知边界概念及感官美局限（pp. 68–76）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论席勒“外观中的自由”与爱之困境（pp. 55–56）；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论荷尔德林“存在”边界概念（pp. 68–76）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]引《语境中的黑格尔》析黑格尔以“精神”取代“爱”（pp. 90, 228 n.6）。
 
 ---
 
@@ -168,7 +170,7 @@ updated: "2026-12-15"
 > | [[New Mythology]] | 概念 | 考订《系统纲领》的文献性质，将其阐释为以美学理性召唤新神话的鼓动文本。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 76)]] |
 > | [[Philosophy of Unification]] | 理论 | 系统阐发荷尔德林图宾根时期的合一哲学，并剖析席勒爱之自律受制于先验等级框架的内在困难。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 55–56)]] |
 > | [[Schelling's Aesthetics]] | 理论 | 阐明谢林绝对[[Identity Philosophy\|同一哲学]]的美学转向与荷尔德林存在思考的理论亲缘。 |
-> | [[Hegel's Aesthetics]] | 理论 | 追踪黑格尔与荷尔德林青年时期的思想交汇，揭示从爱到思辨辩证法的演化路径。 |
+> | [[Hegel's Aesthetics]] | 理论 | 追踪黑格尔与荷尔德林青年时期的思想交汇，阐明黑格尔以“精神”取代席勒与荷尔德林之“爱”的理论转向。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 90, 228 n.6)]] |
 > | [[Judgment and Being]] | 事实 | 提出“存在是认知的边界概念”的核心阐释，推动唯心论起源研究范式转向。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 68)]] |
 > | [[Oldest Systematic Program of German Idealism]] | 事实 | 将该文献定性为呼吁理性新神话的“鼓动纲领”（program for agitation）。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 76)]] |
 > | [[Friedrich Schiller]] | 人物 | 专论剖析其“外观中的自由”对康德美学的突破以及平等的爱在其唯心论体系中的自洽困境。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 55–56)]] |

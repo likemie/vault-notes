@@ -14,7 +14,7 @@ aliases:
 summary: "个体对自己认知过程的意识、评估与主动调节，包括元认知知识与元认知调节两个核心成分。它不仅构成批判性思维与人机协同认识论警觉的防御中介，更是驱动创造性问题解决、策略内化与克服思维定势的核心高阶认知机制。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 104
+related_count: 105
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -136,12 +136,13 @@ related_arguments:
   - "[[Argument_Cartiff_2021_JEP]]"
   - "[[Argument_Runco_2026_CRJ]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
 confidence: high
 status: active
 created: 2026-07-01
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 > [!def] Metacognition
@@ -814,4 +815,5 @@ updated: 2026-12-08
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究与元分析数据，阐明元认知策略训练（$d = 0.69$）对认知监控与思维调节的卓越促学价值（p. 34）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 在[[Cooperative Learning|合作学习]]的要素协同框架中，将充足的元认知策略确立为串联个体信息吸纳与同伴深度加工、平衡表层与深层学习的关键前置条件（pp. 85–86）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117, 126–129)]] — 将元认知策略界定为师生共思的“元教学”（Metaunterricht），并按三种教学基本形式差异化配置反思脚手架。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在获取深层学习阶段综合 5 项元分析（$d = 0.61$），强调元认知策略依赖学科知识基础，须结合具体学科开展教学。
 

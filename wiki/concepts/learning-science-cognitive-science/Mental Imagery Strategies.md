@@ -21,7 +21,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 > [!metax-divider]
@@ -37,4 +37,4 @@ updated: 2026-10-22
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Lavery (2008b) | Imagery | 12 | 991 | 59 | 0.45 |  |
-> > | Hattie & Donoghue (2016) | Imagery | 135 | 1,052 | 135 | 0.56 |  |
+> > | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | Imagery | 135 | 1,052 | 135 | 0.56 |  |

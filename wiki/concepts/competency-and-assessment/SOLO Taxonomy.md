@@ -9,7 +9,7 @@ aliases:
 summary: "按回答结构的复杂性区分五种理解水平的学习结果分类框架，以数量扩展与结构整合的质性转变为特征，用于将课程目标、等级标准与认知表现转化为可观察动词并指导认知进阶。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 31
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -36,6 +36,8 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Learning Intentions]]"
   - "[[Success Criteria]]"
+  - "[[Learning Strategies]]"
+  - "[[Surface and Deep Learning]]"
   - "[[Epistemology]]"
   - "[[Constructivist Paradigm]]"
   - "[[Wicked Problem]]"
@@ -45,6 +47,7 @@ related_concepts:
 related_theories:
   - "[[Bloom's Taxonomy]]"
 related_methods:
+  - "[[Meta-analysis]]"
   - "[[Multiple-Choice Questions]]"
   - "[[Effect Size]]"
 related_instruments: []
@@ -57,10 +60,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Biggs_1999_HERD]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: completed
 created: 2026-07-28
-updated: 2026-12-05
+updated: 2026-12-17
 ---
 
 ---
@@ -164,7 +168,8 @@ updated: 2026-12-05
 > [!dev-timeline] 概念演变
 > - **1982 — 理论创立与经典专著确立五级结构** [[John Biggs|约翰·比格斯]]与凯文·柯利斯出版《评估学习质量：SOLO 分类法》（*Evaluating the Quality of Learning: The SOLO Taxonomy*），开创性地提出超越[[Jean Piaget|皮亚杰]]静态认知发展阶段的质性评估工具，按回答结构复杂性确立五级层级。
 > - **1990 年代 — 高等教育教学论应用与[[Constructive Alignment|建构性对齐]]融合** 比格斯将 SOLO 深度融入高等教育[[Instructional Design|教学设计]]，提出以行为认知动词驱动的[[Constructive Alignment|建构性对齐]]理论，将五级结构推广为国际高等教育界规范课程大纲与评估标准的通行语言。[[Argument_Biggs_1999_HERD|(Biggs, 1999, pp. 66–67)]]
-> - **2000 年代–2010 年代 — [[Evidence-Based Education|循证教育]]与[[Learning Progression|学业进阶]]基础设施化** 《[[Visible Learning|可见的学习]]》框架将 SOLO 采纳为贯穿显性[[Learning Intentions|学习意图]]、[[Success Criteria|成功标准]]与学业进阶（Learning Progression）的核心认知支撑，广泛用于破除师生认知盲区并诊断教学干预的认知适切性。
+> - **2000年代–2010年代 — [[Evidence-Based Education|循证教育]]与[[Learning Progression|学业进阶]]基础设施化** 《[[Visible Learning|可见的学习]]》框架将 SOLO 采纳为贯穿显性[[Learning Intentions|学习意图]]、[[Success Criteria|成功标准]]与学业进阶（Learning Progression）的核心认知支撑，广泛用于破除师生认知盲区并诊断教学干预的认知适切性。
+> - **2016 — 228 项[[Learning Strategies|学习策略]][[Meta-analysis|元分析]]的阶段映射** [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] 依据 SOLO 四个水平区分[[Surface and Deep Learning|表层学习]]（单点与多点结构）与深层学习及远迁移（关联与拓展抽象结构），将 400 余种学习策略映射至习得与巩固阶段。
 > - **2017 — 探究教学时机审视与程序错位批判** 克努森（[[Argument_Knudsen_2017_NordSTEP|Knudsen, 2017]]）记录了[[John Hattie|哈蒂]]对 SOLO 进阶规律的[[Epistemology|认识论]]辩护，指出 90% 违规提前推行 PBL 的学校因缺乏表层知识基础而打乱了 SOLO 上升规律，确立了 SOLO 作为研判探究教学介入时机的批判性标尺。
 
 ---
@@ -191,3 +196,4 @@ updated: 2026-12-05
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Biggs_1999_HERD|Biggs (1999)]] — 将 SOLO 的五层理解结构系统转化为课程设计动词，用于建立连接目标、教学活动与表现标准的[[Constructive Alignment|建构性对齐]]模型。
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 记录[[John Hattie|哈蒂]]基于 SOLO 复杂性阶梯对[[Problem-Based Learning|基于问题的学习]]（PBL）偏低[[Effect Size|效应量]]的理论解释，论证了探究教学严格依循认知进阶规律的必要性。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 借助 SOLO 四个认知水平界定表层学习（单点/多点）与深层学习及迁移（关联/拓展抽象），据此分类并检验 228 项学习策略元分析。

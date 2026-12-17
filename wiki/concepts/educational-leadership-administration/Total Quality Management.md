@@ -4,10 +4,10 @@ aliases:
   - 全面质量管理
   - TQM
   - 全面品质管理
-summary: "全面质量管理（Total Quality Management, TQM）是以全员参与、流程持续改进（CQI）、学习者导向及客观数据决策为特征的组织治理范式。由戴明与朱兰奠基，经产业联盟（如 SEMATECH）实践后，于 1990 年代广泛渗透至高等教育质量保证与学校治理变革。"
+summary: "全面质量管理（Total Quality Management, TQM）是以全员参与、流程持续改进（CQI）、学习者导向及客观数据决策为特征的组织治理范式。由戴明与朱兰创立，经产业联盟（如 SEMATECH）实践后，于 1990 年代广泛渗透至高等教育质量保证与学校治理变革。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 34
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Homework]]"
   - "[[Performance Indicators]]"
   - "[[Performance Pay]]"
+  - "[[Horizontal Coordination]]"
   - "[[Data-Based Decision Making]]"
   - "[[Academic Freedom]]"
   - "[[National Innovation System]]"
@@ -51,8 +52,10 @@ related_instruments: []
 related_persons:
   - "[[David C. Mowery]]"
   - "[[Chris Freeman]]"
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[Sematech]]"
+  - "[[Gaokao Repetition]]"
   - "[[Competitive Semiconductor Manufacturing Program]]"
 related_arguments:
   - "[[Argument_Grindley_1994_JPAM]]"
@@ -61,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-11-15
+updated: 2026-12-17
 ---
 
 ---
@@ -96,7 +99,7 @@ updated: 2026-11-15
 ---
 
 > [!feature] 核心要素
-> - **全员参与与跨部门协同（Total Involvement and Cross-Functional Teams）** 打破部门壁垒，使从基层教职员工到高层管理者的所有人员都成为质量所有者与改进主体。[[Argument_Grindley_1994_JPAM|(Grindley et al., 1994, p. 735)]]
+> - **全员参与与[[Horizontal Coordination|跨部门协同]]（Total Involvement and Cross-Functional Teams）** 打破部门壁垒，使从基层教职员工到高层管理者的所有人员都成为质量所有者与改进主体。[[Argument_Grindley_1994_JPAM|(Grindley et al., 1994, p. 735)]]
 > - **学习者与外部利益相关者导向（Customer and Learner Orientation）** 识别教育与服务的核心受众（学生、雇主、学术共同体、公众），将多样化需求转化为质量改进标准。
 > - **持续流程改进与 PDCA 循环（Continuous Process Improvement）** 通过“计划（Plan）- 执行（Do）- 检查（Check）- 处理（Act）”的四阶段循环，不断消除流程变异与低效环节。
 > - **基于客观事实与数据的决策（[[Data-Based Decision Making]]）** 运用统计工具收集过程性与结果性数据，拒绝主观臆断与行政命令。
@@ -129,7 +132,7 @@ updated: 2026-11-15
 
 ---
 
-> [!concept-proposition] 命题三｜跨专业工程诊断与全流程持续改进使高复杂性制造在无需单一产品经验的条件下实现质量汇合
+> [!concept-proposition] 命题三｜跨专业工程诊断与全流程持续改进使[[Gaokao Repetition|高复]]杂性制造在无需单一产品经验的条件下实现质量汇合
 > **制造复杂性与跨职能协同机制** 检验质量管理对复杂产品制造能力的普适性：探讨 TQM 是否能打破“必须依赖标准化大宗商品制造作为工艺驱动器”的技术神话。
 
 > [!claim] [[Argument_Macher_1998_CMR|Macher et al. (1998)]]
@@ -161,7 +164,7 @@ updated: 2026-11-15
 ---
 
 > [!dev-timeline] 概念演变
-> - **1950s–1970s — 奠基与日本制造业实践** 爱德华兹·戴明（W. Edwards Deming）与约瑟夫·朱兰（Joseph M. Juran）将统计方法与系统管理引入战后日本，日本企业将其与车间一线技工参与（质量控制圈）深度融合，开创了全员参与的质量控制[[Paradigm|范式]]。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 11–12)]]
+> - **1950s–1970s — 理论创立与日本制造业实践** 爱德华兹·戴明（W. Edwards Deming）与约瑟夫·朱兰（Joseph M. Juran）将统计方法与系统管理引入战后日本，日本企业将其与车间一线技工参与（质量控制圈）深度融合，开创了全员参与的质量控制[[Paradigm|范式]]。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 11–12)]]
 > - **1980s–1990s 初 — 高技术研发与[[Industry Affiliate Program|产业联盟]]深化** 面对日本制造竞争压力，美国通过设立波多里奇国家质量奖（Malcolm Baldrige National Quality Award）和 [[Sematech]] “Partnering for Total Quality” 项目，将 TQM 推广至高科技中小企业与研发网络。[[Argument_Grindley_1994_JPAM|(Grindley et al., 1994, p. 735)]]
 > - **1990s — 先进晶圆厂微观工程实践与良率追赶** 美国商业芯片制造商将 TQM 与全员生产维护（TPM）融入逻辑芯片产线，破除了 DRAM 唯一驱动器假设，在先进逻辑制程中追平国际领先良率。[[Argument_Macher_1998_CMR|(Macher et al., 1998, pp. 113–118)]]
 > - **1990s 至今 — 深入教育管理与持续质量改进** TQM 广泛进入欧美高等教育质量评估（ABET 认证等）与 K-12 学校改进（School-Based Continuous Quality Improvement），演化为现代教育[[Output-Oriented Governance|循证治理]]与院校研究（Institutional Research）的重要基石。
@@ -203,7 +206,7 @@ updated: 2026-11-15
 
 > [!evidence-grid] 相关研究索引
 > - [[Argument_Grindley_1994_JPAM|Grindley et al. (1994)]] — 论述 [[Sematech]] 如何通过系统性推广 TQM 和 [[Statistical Process Control|SPC]]，提升半导体设备供应链的质量控制能力与组织韧性。
-> - [[Argument_Macher_1998_CMR|Macher et al. (1998)]] — 结合伯克利 [[Competitive Semiconductor Manufacturing Program|CSM]] 标杆项目，论述美国半导体制造企业如何依托 TQM、TPM 与跨专业工程改进，在先进逻辑制程中消除美日良率差距。
+> - [[Argument_Macher_1998_CMR|Macher et al. (1998)]] — 结合[[Edmund Burke|伯克]]利 [[Competitive Semiconductor Manufacturing Program|CSM]] 标杆项目，论述美国半导体制造企业如何依托 TQM、TPM 与跨专业工程改进，在先进逻辑制程中消除美日良率差距。
 > - [[Argument_Freeman_1995_CJE|Freeman (1995)]] — 从[[National Innovation System|国家创新系统]]与历史比较视角，论证 TQM 与质量控制圈如何作为微观组织[[Paradigm|范式]]打通日本企业内部研产横向协同，并与前苏联部属体制形成鲜明对照。
 
 ---

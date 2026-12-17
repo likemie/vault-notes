@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 18
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 21
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1879"
 died: "1960"
 lifespan: "1879–1960"
@@ -24,11 +24,13 @@ tags:
 related_concepts:
   - "[[Geisteswissenschaftliche Pädagogik]]"
   - "[[Reform Pedagogy]]"
+  - "[[Pedagogical Relation]]"
   - "[[Document]]"
   - "[[Geisteswissenschaften]]"
   - "[[Enlightenment]]"
   - "[[Creativity]]"
   - "[[Alienation]]"
+  - "[[Scientific Autarky]]"
   - "[[Life Power]]"
   - "[[Allgemeine Pädagogik]]"
   - "[[Reliability]]"
@@ -46,6 +48,7 @@ related_facts:
   - "[[National Education]]"
 related_arguments:
   - "[[Argument_Peng_2024_JES]]"
+  - "[[Argument_Wen_2025_JESHNU]]"
 confidence: high
 status: active
 created: 2026-12-17
@@ -57,7 +60,7 @@ updated: 2026-12-17
 > [!person-profile] 人物档案
 > - **身份位置** 19 世纪末至 20 世纪中叶德国教育哲学家与教育学家，[[Wilhelm Dilthey|威廉·狄尔泰]]（Wilhelm Dilthey）的学术助手，[[Geisteswissenschaftliche Pädagogik|精神科学教育学]]的核心创始人。
 > - **核心角色** 延续狄尔泰关于 1770–1800 年德国诗学与哲学运动的论题，将其扩展为贯穿四个阶段、直到青年运动与[[Reform Pedagogy|改革教育学]]（[[Reform Pedagogy|Reformpädagogik]]）的“[[German Movement|德意志运动]]”，从而确立了精神科学教育学的文化历史使命。
-> - **代表贡献** 提出德意志运动四阶段史观；论证教育是化解德意志精神堕落与民族认同危机的核心途径；界定教育关系中教育者兼顾儿童维护与社会文化传递的双重责任。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 4–7, 10)]]
+> - **代表贡献** 提出德意志运动四阶段史观；论证教育是化解德意志精神堕落与民族认同危机的核心途径；界定[[Pedagogical Relation|教育关系]]中教育者兼顾儿童维护与社会文化传递的双重责任。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 4–7, 10)]]
 
 > [!citation-card] 诺尔论德意志教育学与民族命运的关联
 > 教育学与我们总体上的民族命运，也就是一种带有德意志特色的德意志的教化，最为密切地交织在一起。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 6)]]；引自 Nohl [[Document|文献]]转引
@@ -91,13 +94,14 @@ updated: 2026-12-17
 > > [!thesis-quote] 诺尔论德意志运动与[[National Education|国民教育]]宝库
 > > 德意志运动是一场伟大的精神革命，最先开始于狂飙突进运动……第三次波涛体现在 1870 年之后的拉加德和[[Friedrich Nietzsche|尼采]]的文化批判之中，体现在狄尔泰新建立的精神科学和生命哲学之中……也体现在包括肯定教育的伟大的改革运动之中，体现在支持新德意志性和新的民族文化的青年运动、成人教育运动中。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 6)]]
 
-> [!person-thesis] 主张三｜教育者处于维护儿童发展与传承社会文化的双重责任张力中
-> 教育关系是教育学思考的核心起点。教育者一方面必须站在儿童立场维护其[[Life Power|生命力量]]的自然展开，另一方面必须代表客观文化、社会规范与民族共同体的法则，引导儿童融入历史社会生活并服务于共同体的更新。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 10)]]
+> [!person-thesis] 主张三｜以历史性与教育关系捍卫儿童视角和教育学双重相对自主性
+> 诺尔将历史性确立为教育科学理论建构的前提，依托文本分析与社会文化背景解释的历史地理解方法，捍卫教育与教育科学的双重相对自主性：教育自主性意指教育者对儿童的责任，教育[[Scientific Autarky|科学自主]]性则意味着只有教育科学才能把握儿童的教育现实与生活世界。教育者一方面必须站在儿童立场维护其[[Life Power|生命力量]]的自然展开，另一方面必须代表客观文化、社会规范与民族共同体的法则，引导儿童融入历史社会生活。回应施莱尔马赫“老一代究竟想要年轻一代做什么”的根本追问，诺尔主张从年轻一代出发建构教育学，将[[Pedagogical Relation|教育关系]]界定为“成人与处于自我塑造和自我实现的成长中的人之间的情感性关系”，把教育学定位为服务实践、实践高于理论的实用行动科学。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 10)]]; [[Argument_Wen_2025_JESHNU|(温辉等, 2025, p. 113)]]
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Peng_2024_JES|彭正梅 (2024)]] — 分析诺尔如何将狄尔泰的德意志运动叙事延展为四阶段精神史，以此论证精神科学教育学的文化使命及其向弗利特纳体系的过渡。
+> - [[Argument_Wen_2025_JESHNU|温辉等 (2025)]] — 阐述诺尔以历史性与历史地理解方法捍卫教育自主性和教育科学自主性，以及将教育学定位为实用行动科学的思想（p. 113）。
 
 ---
 

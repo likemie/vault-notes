@@ -12,7 +12,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 28
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -47,7 +47,6 @@ related_instruments: []
 related_persons:
   - "[[Ursula Springer]]"
   - "[[George Bereday]]"
-  - "[[Charles Taylor]]"
   - "[[William W. Brickman]]"
   - "[[Susanne Shafer]]"
   - "[[Nicholas Hans]]"
@@ -64,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
@@ -74,7 +73,7 @@ updated: 2026-12-14
 
 > [!program-context] 刊物创设背景
 > - **创刊时间 / 演进周期** 1969 年正式创刊；前二十年以《西欧教育》之名出版，1989/1990 年更名为《欧洲教育》，持续连续出版至今。[[Argument_Silova_2009_EE|(Silova, 2009, p. 18)]]
-> - **发起方与出版机制** 哥伦比亚大学[[Normal School|师范学院]]比较教育研究者发起，由专注于冷战区域译刊出版的 M.E. 夏普出版公司承担出版发行，后由英国[[Charles Taylor|泰勒]]-弗朗西斯集团（Routledge）接续出版。
+> - **发起方与出版机制** 哥伦比亚大学[[Normal School|师范学院]]比较教育研究者发起，由专注于冷战区域译刊出版的 M.E. 夏普出版公司承担出版发行，后由英国泰勒-弗朗西斯集团（Routledge）接续出版。
 > - **覆盖范围与地理重心** 创刊期聚焦西欧主要国家（法、德、意、英、瑞典等）；冷战终结后研究视野拓展至[[Council of Europe|欧洲委员会]]全部 47 个成员国，重点覆盖中东欧、外高加索与中亚后社会主义转型国家。
 > - **核心问题导向** 克服美国学界对欧洲非英语[[Document|文献]]的盲目自满，通过系统英译一手档案与推行主题化比较，抵抗技术主义跨国测验对制度文脉的抽空。
 

@@ -10,7 +10,7 @@ aliases:
 summary: "以学习者自主生成新知、依托经验证据推论、行使认识能动性并参与共同体批判协商为核心的教学取向，在适切支架与指导协同下对促进概念理解与远迁移显著优于单一直接讲授"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 92
+related_count: 93
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -120,10 +120,11 @@ related_arguments:
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Zhang_2022_SE]]"
   - "[[Argument_Zhang_2022_EPR]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 > [!def] Inquiry-Based Learning
@@ -372,4 +373,5 @@ updated: 2026-12-12
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 结合德译本评述探究学习在二阶元分析中的实证定位（$d = 0.31$），揭示其作为“教师作为促进者”实践相比于“教师作为激活者”（$d = 0.60$）的效能差距，阐明缺乏显性认知激活的探究活动无法突破[[Teacher Expectations|期望效应]]阈值（p. 19）。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，报告探究学习二阶效应量 $d = 0.33$，指出其激发好奇心与质疑精神的优势，以及缺乏先备知识支持时事实知识建构的局限性（pp. 31, 33–34）。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 基于美国巴尔的摩郡公立学校 STAT 技术整合项目五年 1,162 次[[Classroom Observation|课堂观察]]，发现探究式学习与项目式学习出现频率偏低，提出州与学区课程标准覆盖要求对高耗时高阶策略构成实践上限（pp. 118–119）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 报告探究式教学平均效应量为 $d = 0.31$，指出此类高阶策略须待学生建立充分的表层知识结构后方能有效发挥作用。
 

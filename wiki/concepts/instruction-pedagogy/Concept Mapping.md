@@ -10,7 +10,7 @@ aliases:
 summary: "包含显式概念节点、指示连线、命题连接词与跨分支横向交叉连接，用于结构化表征复杂领域知识与语义命题关系的高阶认知建模与评价工具。在有意义学习与科学教育中，它为深层知识整合提供严密语法，既是促学支架亦是诊断认知结构的评价工具。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Scaffolding]]"
   - "[[Dependent Variable]]"
   - "[[Convergent Thinking]]"
+  - "[[Success Criteria]]"
 related_theories:
   - "[[Knowledge Integration]]"
   - "[[Cognitive Load Theory]]"
@@ -64,13 +65,14 @@ related_arguments:
   - "[[Argument_Lei_Ding_Chiu_2026_ERR]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 related_persons:
   - "[[Olaf Köller]]"
   - "[[John Hattie]]"
 confidence: high
 status: active
 created: 2026-08-25
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 > [!def] Concept Mapping
@@ -317,3 +319,4 @@ updated: 2026-12-12
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 将概念图归为合作学习特征因子束成分，阐明个性化概念结构与思维导图如何在独学打底与同伴交流间平衡表层与深层学习（pp. 85–86）。
 > - Nesbit and Adesope (2006) — 55 项实证元分析，确立概念图对知识保持（$d = 0.60$）与知识迁移（$d = 0.46$）的稳健促学效应（pp. 415–420）。
 > - Novak and Gowin (1984) — 概念图开创性专著，确立概念图的命题语法、层级拓扑与基于交叉连接的四维评分标准（pp. 15–18）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在明确[[Success Criteria|成功标准]]阶段综合 9 项元分析（$d = 0.64$），指出教师直接提供概念图效应极低，师生合作绘制更能凸显高阶关系并启动自我调节。

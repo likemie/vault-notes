@@ -6,7 +6,7 @@ aliases:
 summary: "指在解决高度复杂现实危机与工程挑战过程中形成的一种以实战结果、系统演化、敏捷协作与权责对称机制为核心的组织文化与协同范式；在卡普与扎米斯卡（2025）的论证中，工程思维是互联网泡沫破裂与软件世纪洗礼后留下的最具颠覆性的组织制度遗产，它打破了官僚体制的避险合规与程序虔敬迷思，构成了重塑西方公共治理与重建技术共和国的核心组织基石。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 79
+related_count: 78
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -76,7 +76,6 @@ related_persons:
   - "[[Herbert Hoover]]"
   - "[[John Dewey]]"
   - "[[Taiichi Ohno]]"
-  - "[[Charles Taylor]]"
   - "[[Martin Lindauer]]"
   - "[[Giorgio Parisi]]"
   - "[[Keith Johnstone]]"
@@ -106,7 +105,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-03
+updated: 2026-12-17
 ---
 
 ---
@@ -204,7 +203,7 @@ updated: 2026-12-03
 > **组织社会学与国家治理维度** 该命题确立了工程思维在重塑现代公共部门与治理体系中的核心基石地位。
 
 > [!claim] [[Alexander Karp|Karp, A. C.]], & [[Nicholas Zamiska|Zamiska, N. W.]]
-> **[[Organizational Culture|组织文化]]遗产与治理重塑断言** 亚历山大·卡普与尼古拉斯·扎米斯卡论证指出，虽然 1990 年代末的[[Consumer Internet|消费互联网]]初创企业大多数因缺乏商业可持续性而破产，但软件工程师在对抗复杂系统过程中锻造出的工程思维，彻底打破了工业时代遗留的[[Charles Taylor|泰勒]]制官僚科层。这种以快速迭代、责任对称与尊重一线实践为特征的工程组织文化，不仅是高科技企业崛起的真正秘密，更是未来重构西方国家战略能力与改造公共部门[[Innovation Desert|创新荒漠]]的核心制度动力。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09|(Karp & Zamiska, 2025, p. 111)]]
+> **[[Organizational Culture|组织文化]]遗产与治理重塑断言** 亚历山大·卡普与尼古拉斯·扎米斯卡论证指出，虽然 1990 年代末的[[Consumer Internet|消费互联网]]初创企业大多数因缺乏商业可持续性而破产，但软件工程师在对抗复杂系统过程中锻造出的工程思维，彻底打破了工业时代遗留的泰勒制官僚科层。这种以快速迭代、责任对称与尊重一线实践为特征的工程组织文化，不仅是高科技企业崛起的真正秘密，更是未来重构西方国家战略能力与改造公共部门[[Innovation Desert|创新荒漠]]的核心制度动力。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09|(Karp & Zamiska, 2025, p. 111)]]
 
 ---
 

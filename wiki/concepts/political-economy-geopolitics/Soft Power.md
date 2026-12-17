@@ -7,9 +7,9 @@ aliases:
 summary: "约瑟夫·奈（Joseph S. Nye）提出的国际关系与地缘政治核心概念，指行为体通过文化吸引力、政治价值观感召与具有合法性的对外政策来塑造他者偏好而非诉诸军事或经济强制的能力。在当代全球教育治理与跨国比较中，软实力演进为“以硬事实施展软权力”（Soft Power by Hard Facts），国际组织通过探究模式与调解模式输出量化指标、跨国测评排名与最佳实践工具箱，对主权国家教育体系实施远处规制与政策趋同。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 81
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 95
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - concept/political-economy-geopolitics
@@ -43,26 +43,32 @@ related_concepts:
   - "[[Educational Soft Power]]"
   - "[[Epistemology]]"
   - "[[Alienation]]"
+  - "[[Pedagogical Relation]]"
   - "[[Open-Mindedness]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Winner's Fallacy]]"
   - "[[Power Conversion Dilemma]]"
   - "[[International Branch Campus]]"
+  - "[[Educational Diplomacy]]"
   - "[[Policy Borrowing]]"
   - "[[South-South Cooperation]]"
   - "[[Governing by Numbers]]"
-  - "[[Educational Diplomacy]]"
   - "[[Alumnus Effect]]"
   - "[[Education Going Global]]"
+  - "[[Educational Space]]"
+  - "[[Societalisation]]"
   - "[[Technological Republic]]"
   - "[[Cultural Recognition]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Chinese Exceptionalism]]"
   - "[[International Education]]"
+  - "[[Intercultural Understanding]]"
   - "[[Performativity]]"
   - "[[Champ]]"
   - "[[Center of Calculation]]"
   - "[[Policy Conditionalities]]"
+  - "[[Transnational Education]]"
+  - "[[Rich and Thick Description]]"
   - "[[Paradigm]]"
   - "[[Reference Society]]"
 related_theories:
@@ -74,6 +80,8 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Critical Discourse Analysis]]"
   - "[[Case Study]]"
+  - "[[In-depth Interview]]"
+  - "[[Discourse Analysis]]"
 related_instruments: []
 related_persons:
   - "[[Joseph S. Nye Jr.]]"
@@ -86,14 +94,19 @@ related_facts:
   - "[[Belt and Road Initiative]]"
   - "[[World Bank]]"
   - "[[International Indicators of Education Systems]]"
+  - "[[ASEAN]]"
   - "[[Confucius Institute]]"
   - "[[Belt and Road Education Action Plan]]"
+  - "[[World Yearbook of Education]]"
   - "[[Institute for Educational Quality Improvement]]"
   - "[[Systems Approach for Better Education Results]]"
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Xiamen University Malaysia]]"
   - "[[Soochow University in Laos]]"
   - "[[Bangkok Business School]]"
+  - "[[ASEAN Education Ministers Meeting]]"
+  - "[[CAMPUS Asia]]"
+  - "[[ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education]]"
 related_arguments:
   - "[[Argument_Yu_Xie_2025_JHE]]"
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
@@ -106,11 +119,12 @@ related_arguments:
   - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Velasco_2022_CSJ]]"
   - "[[Argument_Zhu_Yang_2023_HEP]]"
+  - "[[Argument_Seddon_2023_CE]]"
   - "[[Argument_Zhu_Yang_2025_HE]]"
 confidence: high
 status: active
 created: 2026-06-29
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -207,7 +221,7 @@ updated: 2026-12-09
 > **[[Geopolitics|地缘政治]]工具化与跨国学术信任侵蚀** 审视当学术交流与留学生教育被单向绑定于国家软实力竞争时，如何将跨国合作拖入零和对抗并消解学术信任。
 
 > [!claim] [[Jane Knight|Knight, J.]] & 余婧然和谢爱磊
-> **地缘工具化消解互信** 当学术交流、留学生教育和科研合作被过度工具化为国家软实力的地缘政治武器时，教育关系势必被拖入零和博弈的对抗轨道。国家中心主义的权力盘算直接压制了国际学术界固有的[[Open-Mindedness|开放性]]、互惠性与跨国信任纽带，诱发接受国的防御性反弹。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
+> **地缘工具化消解互信** 当学术交流、留学生教育和科研合作被过度工具化为国家软实力的地缘政治武器时，[[Pedagogical Relation|教育关系]]势必被拖入零和博弈的对抗轨道。国家中心主义的权力盘算直接压制了国际学术界固有的[[Open-Mindedness|开放性]]、互惠性与跨国信任纽带，诱发接受国的防御性反弹。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
 
 ---
 
@@ -232,7 +246,7 @@ updated: 2026-12-09
 > **既有存量借用与经济硬实力依附** 何岚（Lan He）与斯蒂芬·威尔金斯（Stephen Wilkins）对老挝、马来西亚与泰国的中国大学[[International Branch Campus|国际分校]]调研指出，海外分校直接回流并借用东道国千百年来积淀的中华历史文化与语言认知存量；驱动当地学生求学的根本动力源于经贸硬实力与中资企业出海带来的岗位薪资溢价，软实力投射深层依附于经济硬实力的支撑。[[Argument_He_2018_HEP|(He & Wilkins, 2018, pp. 333–335)]]
 
 > [!claim] [[Argument_Dang_2017_ORE|Dang (2017)]]
-> **区域社会化中的软实力竞争与反向规训** 考察东盟与中日韩（ASEAN+3）高等教育合作指出，外部大国（中、日、韩）将跨境学生流动与学分互认网络视为拓展教育外交、生源市场与提升区域软实力的重要途径；东盟则依托“东盟中心地位”（ASEAN Centrality）与非正式多边规范对大国施加反向社会化，将大国间的地缘竞争与软实力博弈引导并框定在服务东盟共同体建设的多边轨道中。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
+> **区域社会化中的软实力竞争与反向规训** 考察[[ASEAN|东盟]]与中日韩（ASEAN+3）高等教育合作指出，外部大国（中、日、韩）将跨境学生流动与学分互认网络视为拓展[[Educational Diplomacy|教育外交]]、生源市场与提升区域软实力的重要途径；东盟则依托“东盟中心地位”（ASEAN Centrality）与非正式多边规范对大国施加反向社会化，将大国间的地缘竞争与软实力博弈引导并框定在服务东盟共同体建设的多边轨道中。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
 
 ---
 
@@ -257,7 +271,7 @@ updated: 2026-12-09
 > - **2022 — 高等教育作为对外影响工具的体系化投射** [[Argument_Velasco_2022_CSJ|Velasco (2022)]] 考察中国对东南亚的[[Educational Diplomacy|高等教育外交]]，确立了留学生扩招（[[Alumnus Effect|校友效应]]与准外交中介）、[[International Branch Campus|境外办学]]分校与[[Confucius Institute|孔子学院]]三大支柱，揭示软实力投射与南海领土争端等地缘政治张力的共存困境。
 > - **2023 — [[South-South Cooperation|南南合作]]与[[Education Going Global|高教出海]]的经济依附解构** [[Argument_Woo_2023_HEP|Woo (2023)]] 将[[Critical Discourse Analysis|批判性话语分析]]引入[[Belt and Road Education Action Plan|“一带一路”教育行动]]，揭示非西方新兴大国在高等教育软实力投射中对经济[[Hard Power|硬实力]]诱因的深度寄生，拓展了软实力在外围国家落地面临的脆弱性与民意反弹机制。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 692–694)]]
 > - **2023 — [[Educational Soft Power Framework|教育软实力分析框架]]与新兴软实力资源** [[Argument_Zhu_Yang_2023_HEP|Zhu and Yang (2023)]] 整合教育软实力运作机制与五维软实力模型，基于中柬高教项目 40 位关键受访者的[[Case Study|案例研究]]，识别出当代生活吸引力、科技能力跃进、理工科教育声誉与经济发展模式四项新兴软实力资源。[[Argument_Zhu_Yang_2023_HEP|(Zhu & Yang, 2023, pp. 638–640, 651–653)]]
-> - **2023 — 教育空间中的[[Societalisation|社会化建构]]与软治理双向博弈** [[Argument_Seddon_2023_CE|Seddon (2023)]] 结合 2002 年哈萨克斯坦 [[PISA]] 推介工作坊与三卷《[[World Yearbook of Education|世界教育年鉴]]》，揭示超国家软治理通过文化性吸引与指标约束塑造心智，但在遭遇本土语言与民族认同抵制时会中断，证明软治理是双向博弈（pp. 444–446）。
+> - **2023 — [[Educational Space|教育空间]]中的[[Societalisation|社会化建构]]与软治理双向博弈** [[Argument_Seddon_2023_CE|Seddon (2023)]] 结合 2002 年哈萨克斯坦 [[PISA]] 推介工作坊与三卷《[[World Yearbook of Education|世界教育年鉴]]》，揭示超国家软治理通过文化性吸引与指标约束塑造心智，但在遭遇本土语言与民族认同抵制时会中断，证明软治理是双向博弈（pp. 444–446）。
 > - **2025 — 战略现实主义与算法时代的反思** 科技[[Geopolitics|地缘政治]]研究（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|Karp & Zamiska, 2025]]）重新审视软[[Hard Power|硬实力]]的辩证关系，指出在 21 世纪大国博弈中，仅靠道义吸引力的软实力无法自发维持自由民主秩序，软实力必须与以代码和算法为核心的[[Hard Power|硬实力]]深度嵌套，重构[[Technological Republic|技术共和国]]的战略威慑。
 > - **2025 — 软硬实力混合架构与[[Cultural Recognition|文化认同探索]]** [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025)]] 结合中柬跨境高等教育实证，批判将对外拓展割裂为软实力与硬实力二元对立的传统视角，指出大学在[[Pragmatic Paradigm|实用主义]][[Chinese Exceptionalism|中国例外论]]中兼具展示科技卓越与提供礼遇关照的双重职能，跨国高教交流的实质在于探索当代国家治理经验的文化认同，而非传统软实力理论所预设的单向文化同化。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 1043–1044, 1050–1051)]]
 
@@ -272,7 +286,7 @@ updated: 2026-12-09
 > > - **战略现实主义视角** 强调伤害能力即谈判筹码（Schelling, 1966），软实力必须依托硬实力威慑才能产生持久拘束力。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|(Karp & Zamiska, 2025, p. 32)]]
 >
 > > [!axis] 互惠合作 vs [[Geopolitics|地缘政治]]零和博弈
-> > 自由主义学者主张[[International Education|国际教育]]合作能够增进跨文化理解；批判学者则指出软实力框架天然将学术关系降格为争夺相对收益的帝国主义竞赛。
+> > 自由主义学者主张[[International Education|国际教育]]合作能够增进[[Intercultural Understanding|跨文化理解]]；批判学者则指出软实力框架天然将学术关系降格为争夺相对收益的帝国主义竞赛。
 > >
 > > - **自由主义与[[Knowledge Diplomacy|知识外交]]学派（Knight, 2021）** 强调学术交流的本质是互利共赢，软实力概念将大学降格为外交仆从，侵蚀了学术共同体的跨国互信。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
 > > - **新现实主义学派** 坚信文化与知识从来无法脱离国家权力的母体，教育输出本质上就是隐蔽的意识形态渗透与霸权维护。
@@ -304,7 +318,7 @@ updated: 2026-12-09
 > | **南亚与中亚教育公共外交** | 中国官方：251 项教育援助、35.8 万个奖学金名额、65 所孔子机构、高校全英文授课 | 52% 人文触点集聚于 16 个核心城市；86% 精英不会汉语但 64% 出于经贸就业意愿期望提升 | 创造实用技能红利但未能转化为深层政治互信，在地缘军事摩擦与族群政治敏感面前极为脆弱 | [[Argument_Custer_2021_AidData\|(Custer et al., 2021)]] |
 > | **东南亚高教外交与软实力指标** | [[Ministry of Education of the People's Republic of China\|中国教育部]]、孔子学院与高校境外分校 | 2018 年东南亚在华留学生约 8 万人，设立 31 所孔院与[[Xiamen University Malaysia\|厦大马校]]等；Soft Power 30 指数排第 27 位（文化/参与高但教育下滑） | 触发短期校友积极情感与长期准外交中介，但受南海领土争端与地缘历史戒心制约面临转化阻滞 | [[Argument_Velasco_2022_CSJ\|(Velasco, 2022)]] |
 > | **东南亚境外办学分校** | 中国高校海外实体分校（[[Soochow University in Laos\|老挝苏大]]、厦大马校、[[Bangkok Business School\|曼谷商学院]]） | 3 所部批分校，16 位知情人访谈，涵盖 7 项教育软实力指标 | 证明分校依靠借用既有文化存量稳固办学，中文求学动力直接来自经贸硬实力与中企岗位溢价 | [[Argument_He_2018_HEP\|(He & Wilkins, 2018)]] |
-> | **东盟与中日韩高等教育次区域合作** | 中日韩外部大国与东盟多边对话机制（ASED+3、CAMPUS Asia、APT-WG） | 30 余场半结构化深度访谈与多边政策文件追踪 | 外部大国以学生流动与奖学金提升区域软实力，东盟依托“东盟中心地位”实施反向社会化，将零和博弈转化为多边功能合作 | [[Argument_Dang_2017_ORE\|(Dang, 2017)]] |
+> | **东盟与中日韩高等教育次区域合作** | 中日韩外部大国与东盟多边对话机制（[[ASEAN Education Ministers Meeting\|ASED]]+3、[[CAMPUS Asia]]、[[ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education\|APT-WG]]） | 30 余场半结构化[[In-depth Interview\|深度访谈]]与多边政策文件追踪 | 外部大国以学生流动与奖学金提升区域软实力，东盟依托“东盟中心地位”实施反向社会化，将零和博弈转化为多边功能合作 | [[Argument_Dang_2017_ORE\|(Dang, 2017)]] |
 
 ---
 
@@ -317,9 +331,9 @@ updated: 2026-12-09
 > | [[Soft Power by Hard Facts]] | 概念 | 以硬事实施展软权力揭示国际组织通过量化指标与跨国测评行使隐蔽规制。 |
 > | [[Societalisation]] | 概念 | 从文化与日常叙事维度解释软权力如何先吸引、再规训受众心智的治理机制（[[Argument_Seddon_2023_CE\|Seddon, 2023]]）。 |
 > | [[Hard Power]] | 概念 | 硬实力构成软实力投射与谈判威慑的底层物质筹码与对比参照。 |
-> | [[Educational Diplomacy]] | 概念 | 教育外交是主权国家在跨国高等教育中施展与经营软实力的具体政策载体。 |
-> | [[Critical Discourse Analysis]] | 方法 | 批判话语分析用于解构公共外交修辞与国家软实力战略的深层意识形态。 |
-> | [[Case Study]] | 方法 | 案例研究用于深描多边国际合作与海外办学中的微观权力运作与认同博弈。 |
+> | [[Educational Diplomacy]] | 概念 | 教育外交是主权国家在[[Transnational Education\|跨国高等教育]]中施展与经营软实力的具体政策载体。 |
+> | [[Critical Discourse Analysis]] | 方法 | 批判[[Discourse Analysis\|话语分析]]用于解构公共外交修辞与国家软实力战略的深层意识形态。 |
+> | [[Case Study]] | 方法 | 案例研究用于[[Rich and Thick Description\|深描]]多边国际合作与海外办学中的微观权力运作与认同博弈。 |
 
 ---
 

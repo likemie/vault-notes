@@ -9,7 +9,7 @@ aliases:
 summary: "以将地球视为休戚与共的整体为前提的国际教育理念与课程主题，强调所有人类全球化流动均发生在同一星球之上，通过跨学科课程应对气候变迁、能源危机与生物多样性丧失，追求环境、社会与道德三重可持续性及生态正义。"
 type: concept
 domain: "comparative-education"
-related_count: 23
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -38,8 +38,7 @@ related_theories:
   - "[[Human Capital Theory]]"
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Charles Taylor]]"
+related_persons: []
 related_facts:
   - "[[UNESCO]]"
   - "[[IB Primary Years Programme]]"
@@ -51,7 +50,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -98,7 +97,7 @@ updated: 2026-12-15
 > **全球生态伦理与本土利益的冲突** 当地球教育借助《[[Earth Charter|地球宪章]]》等国际文本质疑高能耗发展模式与资源分配不公时，往往触动主权国家保守派的经济利益关切与文化例外立场。
 
 > [!claim] [[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
-> **美国保守派对环保与环境正义的排斥** 在美国反 IB 争议中，支持《地球宪章》与环保主义的课程内容遭到多方攻击：反对者认为严格环保立法会减少美国就业岗位和经济利益；评论者凯西·[[Charles Taylor|泰勒]]（Cathy Tyler）指责 IB 推动的社会正义和环境正义属于集体主义思维，背离机会平等与个人责任的美国梦；另有批评者抗议课堂讨论美国以不足世界 5% 的人口消耗 25% 资源并制造 25% 污染，认为这种反思破坏了[[American Exceptionalism|美国例外论]]。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 103, 105, 109)]]
+> **美国保守派对环保与环境正义的排斥** 在美国反 IB 争议中，支持《地球宪章》与环保主义的课程内容遭到多方攻击：反对者认为严格环保立法会减少美国就业岗位和经济利益；评论者凯西·泰勒（Cathy Tyler）指责 IB 推动的社会正义和环境正义属于集体主义思维，背离机会平等与个人责任的美国梦；另有批评者抗议课堂讨论美国以不足世界 5% 的人口消耗 25% 资源并制造 25% 污染，认为这种反思破坏了[[American Exceptionalism|美国例外论]]。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 103, 105, 109)]]
 
 ---
 

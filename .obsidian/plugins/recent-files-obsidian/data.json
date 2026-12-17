@@ -5,6 +5,46 @@
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/06 叔本华.md"
     },
     {
+      "basename": "template-argument-edited-volume",
+      "path": "wiki/templates/template-argument-edited-volume.md"
+    },
+    {
+      "basename": "template-argument-textbook",
+      "path": "wiki/templates/template-argument-textbook.md"
+    },
+    {
+      "basename": "template-argument-monograph",
+      "path": "wiki/templates/template-argument-monograph.md"
+    },
+    {
+      "basename": "Argument_Wen_2025_JESHNU",
+      "path": "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+    },
+    {
+      "basename": "Argument_Peng_2024_JES",
+      "path": "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md"
+    },
+    {
+      "basename": "Argument_Benner_2024_JECNUES",
+      "path": "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+    },
+    {
+      "basename": "Argument_Thrupp_2020_JEAH",
+      "path": "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md"
+    },
+    {
+      "basename": "Argument_Steiner-Khamsi_2018_JCS",
+      "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
+    },
+    {
+      "basename": "Argument_Bunnell_2019_Emerald_Ch05",
+      "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch05.md"
+    },
+    {
+      "basename": "Argument_Bunnell_2019_Emerald_Ch04",
+      "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald_Ch04.md"
+    },
+    {
       "basename": "05 黑格尔",
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/05 黑格尔.md"
     },
@@ -43,10 +83,6 @@
     {
       "basename": "IB_国际课程讲座_30页逐页讲稿",
       "path": "file:/private/var/spool/pdfwriter/shaoyangwu/第三节/IB_国际课程讲座_30页逐页讲稿.md"
-    },
-    {
-      "basename": "Argument_Steiner-Khamsi_2018_JCS",
-      "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
     },
     {
       "basename": "04 谢林",
@@ -163,42 +199,6 @@
     {
       "basename": "Argument_Hofinghoff_Oliveira_2026_JRMA",
       "path": "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
-    },
-    {
-      "basename": "可见的学习必用文献总结",
-      "path": "output/博士后写作计划/可见的学习必用文献总结.md"
-    },
-    {
-      "basename": "Goldilocks Principle",
-      "path": "wiki/concepts/instruction-pedagogy/Goldilocks Principle.md"
-    },
-    {
-      "basename": "Argument_Hattie_Hamilton_2020_Corwin",
-      "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
-    },
-    {
-      "basename": "Argument_Slavin_2002_ER",
-      "path": "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
-    },
-    {
-      "basename": "写作思路，需要修改",
-      "path": "output/博士后写作计划/写作思路，需要修改.md"
-    },
-    {
-      "basename": "Argument_Lilley_2022_TeacherExpertise",
-      "path": "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
-    },
-    {
-      "basename": "Scott Eacott",
-      "path": "wiki/persons/australia/Scott Eacott.md"
-    },
-    {
-      "basename": "Cult of the Guru",
-      "path": "wiki/concepts/educational-leadership-administration/Cult of the Guru.md"
     }
   ],
   "omittedPaths": [],

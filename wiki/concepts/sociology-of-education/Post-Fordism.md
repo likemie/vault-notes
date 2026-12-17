@@ -60,10 +60,10 @@ related_instruments:
 related_persons:
   - "[[Tim Cain]]"
   - "[[Michael W. Apple]]"
-  - "[[Charles Taylor]]"
   - "[[John Hattie]]"
   - "[[Liliana Esther Olmos]]"
 related_facts:
+  - "[[Inspired Group]]"
   - "[[Thinking Schools, Learning Nation]]"
 related_arguments:
   - "[[Argument_Olmos_Torres_2009_StateTheories]]"
@@ -72,7 +72,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -113,7 +113,7 @@ updated: 2026-12-07
 > - **弹性技能与[[Cognitive Deskilling|去技能化]]/再技能化辩证法** 资本不再保障长周期终身雇佣，要求学校破除传统人文知识体系，拆解出高度可拆卸、即插即用的模块化技能；在此过程中，劳动者对生产过程的整体理解力被剥离（去技能化），同时被要求持续学习碎片化软件与操作规程（再技能化）。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, p. 79)]]
 > - **[[Curricular Form|课程形式]]的技术控制逻辑** 遵循[[Michael W. Apple|迈克尔·阿普尔]]（Michael Apple, 1982）的批判分析，后福特制将[[Technical Rationality|技术理性]]内置于课程设计中，通过标准化测试、行为目标量规与教案脚本化，剥夺一线教师的专业自主权，将其降格为课程生产流水线的[[Assemblage|组装]]工。
 > - **公共性收缩与市场化准则注入** 伴随跨国资本对公共财政支出的挤压，国家逐步削减基础教育与高等教育的无偿转移支付，引入使用者付费（User Fees）、[[School Vouchers|教育券]]制度与院校绩效竞争，将教育转变为个体积累竞争优势的私人商品。
-> - **微观车间级数字化信息收集与全景监视渗透** 伴随工业生产由[[Charles Taylor|泰勒]]制、福特制向后福特制演进，现代工作场所的核心特征从实体传送带控制转向无处不在的数字化信息收集与全景监视（Portnoi, 2016; Rosenblat et al., 2014）。这一逻辑在教育领域的投射，体现为通过网络化评估软件（如 [[Assessment Tools for Teaching and Learning|asTTle]]）与气压计式绩效仪表盘（如 [[Barometer of Achievement|成就气压计]]），支持行政管理层对教师的软件使用、测试进度及[[Effect Size|效应量]]产出进行全网实时追踪，将学校微观课堂重构为受[[Panopticism|全景敞视]]技术控制的数据车间。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]
+> - **微观车间级数字化信息收集与全景监视渗透** 伴随工业生产由泰勒制、福特制向后福特制演进，现代工作场所的核心特征从实体传送带控制转向无处不在的数字化信息收集与全景监视（Portnoi, 2016; Rosenblat et al., 2014）。这一逻辑在教育领域的投射，体现为通过网络化评估软件（如 [[Assessment Tools for Teaching and Learning|asTTle]]）与气压计式绩效仪表盘（如 [[Barometer of Achievement|成就气压计]]），支持行政管理层对教师的软件使用、测试进度及[[Effect Size|效应量]]产出进行全网实时追踪，将学校微观课堂重构为受[[Panopticism|全景敞视]]技术控制的数据车间。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]
 
 > [!logic-map]- 后福特制生产[[Paradigm|范式]]对教育系统的结构重组机制
 > ```mermaid
@@ -194,7 +194,7 @@ updated: 2026-12-07
 > [!citation-card] 泰勒制、福特制至后福特制监视体系的演进
 > 工业生产由于泰勒制、福特制以及如今依托信息收集的后福特制（post-Fordism）的发展，使得生产效率与可预测性大幅提高，进而将问责制与监视机制牢固确立于现代工作场所之中。受到严密监视的工厂车间在一定程度上启发了福柯关于[[Panopticism|全景敞视]]的隐喻——只要意识到自己可能处于被观察之中，个体的行为就会受到深刻影响。那种认为教育也应当受到类似科学管理的观念，数代以来吸引了形形色色的改革议程。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]
 >
-> *Increases in productivity and predictability owing to Taylorism, the related concept of Fordism, and now post-Fordism, with its information gathering (Portnoi, 2016), have enshrined accountability and surveillance schemes into modern workplaces (Manokha, 2020; Rosenblat et al., 2014). Highly surveilled workshops partially inspired Foucault in his panopticon metaphor (Foucault, 1977)... The idea that education should be similarly scientifically managed has appealed to various reform agendas for generations.*
+> *Increases in productivity and predictability owing to Taylorism, the related concept of Fordism, and now post-Fordism, with its information gathering (Portnoi, 2016), have enshrined accountability and surveillance schemes into modern workplaces (Manokha, 2020; Rosenblat et al., 2014). Highly surveilled workshops partially [[Inspired Group|inspired]] Foucault in his panopticon metaphor (Foucault, 1977)... The idea that education should be similarly scientifically managed has appealed to various reform agendas for generations.*
 
 ---
 

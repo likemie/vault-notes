@@ -10,7 +10,7 @@ subtype: event
 region: france
 fact_region: "france"
 fact_kind: "event"
-fact_related_count: 13
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -30,28 +30,33 @@ related_methods:
   - "[[Action Research]]"
 related_instruments: []
 related_persons:
+  - "[[Johann Wolfgang von Goethe]]"
   - "[[Gerard Renaud]]"
+  - "[[Ralph W. Tyler]]"
 related_facts:
   - "[[International Schools Examination Syndicate]]"
   - "[[OECD]]"
   - "[[UNESCO]]"
-  - "[[Global Campaign for Education]]"
+  - "[[Council of Europe]]"
+  - "[[Ford Foundation]]"
+  - "[[Gymnasium]]"
+  - "[[United Nations International School]]"
   - "[[Founding of the International Baccalaureate]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch02]]"
 confidence: high
 status: draft
 created: 2026-08-17
-updated: 2026-10-23
+updated: 2026-12-17
 ---
 
 ---
 
 > [!event-context] 事件背景
 > - **时间／地点** 1967 年 2 月，法国塞夫尔[[International Education\|国际教育]]研究中心。[[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2, p. 26)]]
-> - **关键主体** [[International Schools Examination Syndicate\|ISES]]／[[International Baccalaureate|IBO]]、法国研究与实验中心、九所潜在试验学校，以及保加利亚、英国、喀麦隆、法国、两个西德州、波兰、瑞典、瑞士、坦桑尼亚的政府代表；大学、[[OECD]]、[[UNESCO]]、欧洲委员会和国家考试机构也派员参加。
-> - **制度背景** 早期教师会议已经产生课程讨论，但没有足够授权把 IB 变成大学入学资格。福特基金要求举行一场由实际承认主体参加的国际会议。
-> - **准备条件** 会前已完成六学科框架、英法双语教学大纲、考试方案与样题；九所学校愿意参与试验。会议因此评议的是可实施方案，而不是抽象愿景。[[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2, pp. 26–30)]]
+> - **关键主体** [[International Schools Examination Syndicate\|ISES]]／[[International Baccalaureate|IBO]]、法国研究与实验中心、九所潜在试验学校，以及保加利亚、英国、喀麦隆、法国、两个西德州、波兰、瑞典、瑞士、坦桑尼亚的政府代表；大学、[[OECD]]、[[UNESCO]]、[[Council of Europe|欧洲委员会]]和国家考试机构也派员参加。
+> - **制度背景** 早期教师会议已经产生课程讨论，但没有足够授权把 IB 变成大学入学资格。[[Ford Foundation|福特基金]]要求举行一场由实际承认主体参加的国际会议。
+> - **准备条件** 会前已完成六学科框架、英法双语教学大纲、考试方案与样题；九所学校愿意参与试验。会议因此评议的是具备操作基础的可实施方案。[[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2, pp. 26–30)]]
 
 ---
 
@@ -62,23 +67,23 @@ updated: 2026-10-23
 > | 大西洋学院 | 威尔士 | 已有国际学生共同课程经验，并参与六学科框架协商。 |
 > | 蒙得维的亚英国学校 | 乌拉圭 | 为南美洲试验提供学校节点。 |
 > | 日内瓦[[International Schools\|国际学校]]（Ecolint） | 瑞士 | 教师倡议、早期课程会议和 [[International Schools Examination Syndicate\|ISES]] 办公室的发源地。 |
-> | 歌德文理中学 | 西德法兰克福 | 连接德国高中课程改革与试验。 |
+> | [[Johann Wolfgang von Goethe\|歌德]][[Gymnasium\|文理中学]] | 西德法兰克福 | 连接德国高中课程改革与试验。 |
 > | 伊巴丹国际学校 | 尼日利亚 | 为西非国际学校参与提供节点。 |
 > | Iranzamin | 伊朗德黑兰 | 代表中东学校；后来因革命中断，但流亡师生参与西班牙国际学校创立。 |
 > | 圣日耳曼国际中学 | 法国 | 连接法国课程和考试主管体系。 |
 > | 圣地亚哥学院 | 智利 | 代表南美洲学校，虽曾短期退出，后来继续参加 [[International Baccalaureate\|IB]]。 |
-> | 联合国国际学校（UNIS） | 美国纽约 | 带来跨大西洋维度、联合国流动家庭需求和美国大学联系。 |
+> | [[United Nations International School\|联合国国际学校]]（UNIS） | 美国纽约 | 带来跨大西洋维度、联合国流动家庭需求和美国大学联系。 |
 >
 > 皮特森访问过的柏林法语文理中学、约翰·F·肯尼迪学校和罗马圣乔治学校则决定不采用。对照显示，课程可行不等于组织采用：教师少数派必须取得同事、校长和家长支持，首批学校中最关键的[[Variable\|变量]]通常是能说服各方的校长。[[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2, pp. 26–27)]]
 
 ---
 
 > [!dev-timeline] 三天会议的决策结构
-> - **会前组织 — 从开放讨论转为授权者会议** 与会者按其代表的国家、大学、考试和国际组织利益受邀。美国 AP 项目主任、伦敦大学 [[Global Campaign for Education|GCE]] 委员会秘书、法国 baccalauréat 办公室主任和瑞士成熟证书前负责人首次同桌讨论。[[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2, p. 26)]]
+> - **会前组织 — 从开放讨论转为授权者会议** 与会者按其代表的国家、大学、考试和国际组织利益受邀。美国 AP 项目主任、伦敦大学 GCE 委员会秘书、法国 baccalauréat 办公室主任和瑞士成熟证书前负责人首次同桌讨论。[[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2, p. 26)]]
 > - **首次全体会议后 — 分设两个委员会** A 委员会讨论课程结构、标准和教学大纲，由费舍尔-沃尔珀特主持、[[Gerard Renaud\|杰拉德·雷诺]]任顾问；B 委员会讨论考试组织与程序，由罗伯特·布莱克本主持、比尔·霍尔斯任顾问。
-> - **课程与考试原则 — 快速形成共识** 六学科总体结构、高级与辅助程度、成绩补偿原则获得接受。会议由此确认文凭应评价完整课程组合，而不是把六张互不相关的单科成绩简单相加。
+> - **课程与考试原则 — 快速形成共识** 六学科总体结构、高级与辅助程度、成绩补偿原则获得接受。会议由此确认文凭应将六门学科作为完整课程组合加以整体评价，避免将各科成绩孤立相加。
 > - **[[Open-Mindedness|开放性]]修正 — 文凭与证书并存** 德斯蒙德·科尔担心 IB 会形成校内精英轨道，提出保留整体文凭，同时向在个别科目达到要求但未取得文凭者颁发单科证书；方案得到一致接受。[[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2, pp. 30–31)]]
-> - **最终全体会议 — 提出有限承认试验** 拉尔夫·泰勒建议从 1969 年起进行六年试验，由尽可能多国家的大学和主管机关承认来自获批学校、每年不超过 500 名学生的 IB 成绩。
+> - **最终全体会议 — 提出有限承认试验** [[Ralph W. Tyler|拉尔夫·泰勒]]建议从 1969 年起进行六年试验，由尽可能多国家的大学和主管机关承认来自获批学校、每年不超过 500 名学生的 IB 成绩。
 
 ---
 
@@ -86,15 +91,15 @@ updated: 2026-10-23
 >
 > | 决策 | 解决的问题 | 内在限制或保护机制 |
 > |:---|:---|:---|
-> | 六学科结构 | 在通识广度与大学专业准备之间建立共同框架。 | 统一的是选科结构，并非所有学生学习相同内容。 |
+> | 六学科结构 | 在通识广度与大学专业准备之间建立共同框架。 | 统一的是选科结构，学生仍可在框架内选择不同具体内容。 |
 > | 高级／辅助程度 | 允许学生形成专业重点，同时继续跨领域学习。 | 具体程度与评价细节仍需后续开发。 |
-> | 成绩补偿 | 以整体课程表现判断文凭，而不是要求每科表现完全一致。 | 会议确认原则，但没有在此确定完整评分规则。 |
+> | 成绩补偿 | 以整体课程表现判断文凭，允许各科成绩之间进行适度补偿。 | 会议确认原则，但没有在此确定完整评分规则。 |
 > | 整体文凭＋单科证书 | 同时维护课程整体性，并避免只有少数精英能从 [[International Baccalaureate\|IB]] 考试获益。 | 单科证书不等于完整文凭，也不取消文凭的组合要求。 |
 > | 六年／每年 500 人试验 | 让大学和政府在有限风险下观察资格能否实际用于录取。 | 只适用于经 [[International Schools Examination Syndicate\|ISES]]／IBO 检查、获政府批准的学校。 |
 
 > [!tension] 整体性与[[Open-Mindedness|开放性]]的核心张力
 > - **整体文凭（蓝方）** 法国及多数欧洲代表反对把 IB 降为普通单科考试，强调跨学科课程组合本身就是资格价值。
-> - **广泛参与（红方）** 科尔担心完整文凭成为学校内部的超级大学预备轨道，使其他 16–18 岁学生被排除在项目成果之外。双层证书方案没有取消冲突，而是分别为两种目标建立出口（p. 30）。
+> - **广泛参与（红方）** 科尔担心完整文凭成为学校内部的超级大学预备轨道，使其他 16–18 岁学生被排除在项目成果之外。双层证书方案在保留该张力的同时，分别为两种目标建立了出口（p. 30）。
 
 ---
 

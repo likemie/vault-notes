@@ -8,7 +8,7 @@ aliases:
 summary: "由克鲁格与德尼西提出的反馈干预理论，主张反馈通过调节任务学习、任务动机与自我三个层级的注意力分配发挥作用，揭示了反馈具有高度情境脆弱性与超过三分之一的负向抑制效应，构成了现代教学反馈与绩效控制研究的关键理论基石"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 33
+theory_related_count: 36
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Working Memory]]"
   - "[[Sense of Shame]]"
+  - "[[Learning Strategies]]"
   - "[[Research Question]]"
   - "[[Discourse]]"
   - "[[Homework]]"
@@ -37,6 +38,7 @@ related_concepts:
   - "[[Interaction Effect]]"
   - "[[Variable]]"
   - "[[Task Structure]]"
+  - "[[Student Self-Assessment]]"
   - "[[Intentionality]]"
   - "[[Alienation]]"
   - "[[Neo-Taylorism]]"
@@ -58,10 +60,11 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Nielsen_2021_NordPsych]]"
+  - "[[Argument_Wu_2021_OER]]"
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 （反馈干预理论）
@@ -131,7 +134,7 @@ updated: 2026-12-13
 > 在复杂编程或高难度数学解题中，若教师批评“你连这个最简单的题都不会做”，学生的注意力即刻被[[Sense of Shame|羞耻感]]与自尊防御占据，无法集中精力检查具体的代码语法或公式推演，导致后续作答错误率飙升。
 
 > [!theory-proposition] 命题三｜反馈将注意导向自我层级时将引发负效应，导向任务细节时方能提升绩效
-> 克鲁格与德尼西（1996）最具突破性的经验发现指出：涉及人格特质、全局性表扬或威胁自尊的反馈，会将学习者的精力耗费在“维护自我形象”上，产生显著负向抑制效应（$d = -0.14$）；唯有明确指出任务具体线索、解释错误原因且不涉及人际排名的反馈，才能有效促进认知策略调整，录得稳定的正向提升（$d = 0.55$）。这一命题彻底摧毁了“所有反馈都有益”的通俗信条。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 11–12)]]
+> 克鲁格与德尼西（1996）最具突破性的经验发现指出：涉及人格特质、全局性表扬或威胁自尊的反馈，会将学习者的精力耗费在“维护自我形象”上，产生显著负向抑制效应（$d = -0.14$）；唯有明确指出任务具体线索、解释错误原因且不涉及人际排名的反馈，才能有效促进[[Learning Strategies|认知策略]]调整，录得稳定的正向提升（$d = 0.55$）。这一命题彻底摧毁了“所有反馈都有益”的通俗信条。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 11–12)]]
 
 > [!example|notitle]
 > 实验表明，对学生泛泛表扬“你真聪明”或公开张贴全班排名榜，会诱发学生规避困难任务并加剧表现焦虑；而指出“第 3 题的坐标系原点设定错误，建议改用极坐标”则能精准引导策略修正。
@@ -186,7 +189,7 @@ updated: 2026-12-13
 > - **成立条件** 必须存在可识别的目标标准与反馈回馈渠道；受试者必须能够理解反馈的认知含义并有能力采取修正行动。
 > - **解释不足** 理论主要建立在短期任务表现与实验心理学任务之上，对长周期师生交往中建立的信任关系、文化认同与深层社会情感联系的解释力相对有限。
 > - **转化困难** 在动态快节奏的真实课堂中，教师极难实时精准监控每一句话是否诱发了某个学生的隐性自尊威胁，难以确保反馈时刻精准停留在纯任务学习层级。
-> - **不能直接推出** 消除自我评价反馈不等于完全不需要人文关怀；不能机械推论课堂教学应当完全排除对学生的鼓励与肯定。
+> - **不能直接推出** 消除[[Student Self-Assessment|自我评价]]反馈不等于完全不需要人文关怀；不能机械推论课堂教学应当完全排除对学生的鼓励与肯定。
 
 ---
 

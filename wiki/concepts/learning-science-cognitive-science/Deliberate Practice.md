@@ -5,7 +5,7 @@ aliases:
 summary: "以目标导向的任务拆解、动态反馈循环与有能力他者的支架纠错为核心的结构化练习机制，通过组块化推动基础技能达至自动化并重塑神经回路。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 12
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -27,15 +27,17 @@ related_theories:
 related_methods:
   - "[[Cognitive Task Analysis]]"
   - "[[Effect Size]]"
+  - "[[Meta-analysis]]"
 related_instruments: []
 related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Wu_Peng_2025_RED]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -85,3 +87,4 @@ updated: 2026-12-13
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 界定刻意练习的三项要件，从工作记忆组块化与神经可塑性机制阐明其支撑学习进阶与高[[Effect Size|效应量]]（$d=0.79$）的原因。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 将刻意练习界定为在专家协助或练习反馈下进行的练习，将其定位为表层巩固阶段效用最强的策略之一（3 项[[Meta-analysis|元分析]]、161 项研究、13,689 名学生，$d = 0.77$）。

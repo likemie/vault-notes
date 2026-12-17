@@ -31,6 +31,7 @@ related_concepts:
   - "[[Human Cognitive Architecture]]"
   - "[[Problem Solving]]"
   - "[[Worked Examples]]"
+  - "[[Transfer Strategies]]"
   - "[[Expertise Reversal Effect]]"
   - "[[Task Complexity]]"
   - "[[External Validity]]"
@@ -91,16 +92,16 @@ sources:
 part_of:
 status: draft
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Zhang_2022_EPR"
 argument_key: "Argument_Zhang_2022_EPR"
 argument_display_title: "There is an evidence crisis in science educational policy"
 argument_kind: "journal-article"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Educational Psychology Review"
 book_title: ""
@@ -128,7 +129,7 @@ issuing_organization: ""
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **认知负荷理论**<br>[[Cognitive Load Theory]] | 基于[[Working Memory\|工作记忆]]容量与持续时间有限、长时记忆无限的[[Human Cognitive Architecture\|人类认知架构]]，解释为何初学者通过无指导[[Problem Solving\|问题解决]]获取新知会造成工作记忆超载，而从他人处直接获取信息更为高效。 |
-> | **样例效应**<br>[[Worked Examples]] | 说明新手学习者在复杂领域研习完整示范样例比独立求解等价问题能获得更优的学习迁移与概念掌握表现。 |
+> | **样例效应**<br>[[Worked Examples]] | 说明新手学习者在复杂领域研习完整示范样例比独立求解等价问题能获得更优的[[Transfer Strategies\|学习迁移]]与概念掌握表现。 |
 > | **专业知识反转效应**<br>[[Expertise Reversal Effect]] | 揭示教学策略效果随学习者专业水平提升而发生的交互反转规律，用于证明受控[[Factorial Design\|析因实验]]足以处理课堂多因素交互复杂度。 |
 
 > [!warrant]- 理论如何支撑论证

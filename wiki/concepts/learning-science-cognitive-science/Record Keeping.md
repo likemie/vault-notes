@@ -21,7 +21,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 > [!metax-divider]
@@ -36,4 +36,4 @@ updated: 2026-10-22
 > > [!metax-ma]- 1 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Hattie & Donoghue (2016) | Record keeping | 177 | NA | 177 | 0.60 |  |
+> > | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | Record keeping | 177 | NA | 177 | 0.60 |  |

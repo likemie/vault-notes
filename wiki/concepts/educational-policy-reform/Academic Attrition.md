@@ -11,7 +11,7 @@ aliases:
 summary: "在校学生在完成既定学业或获得法定文凭证书之前非自愿或自愿脱离学校教育系统的现象，由制度性惩戒排斥、高利害问责推挤、学业挫败及社会经济压力等多维机制引发，是教育公平、学校治理与辍学预防的核心议题"
 type: concept
 domain: "educational-policy-reform"
-related_count: 44
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,6 +24,8 @@ tags:
   - paradigm/critical-realist
 related_concepts:
   - "[[Attrition]]"
+  - "[[College Retention]]"
+  - "[[Pedagogical Relation]]"
   - "[[Grade Retention]]"
   - "[[Internal Validity]]"
   - "[[Causality]]"
@@ -76,16 +78,16 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Academic Attrition
-> 学业流失（Academic [[Attrition]]），亦称**学生流失（Student Attrition）** 或**学业脱落**，是指注册在读的学生在完成法定学段、达到毕业标准或获取既定学位之前，非自愿（如遭学校停课、开除劝退或行政推挤）或自愿（如因学业挫败、经济压力、家庭变故或心理脱嵌主动辍学）过早离开正规教育系统并中断学业的实质性教育现象。该指标是衡量教育系统公平性、学生留存率（Student Retention）以及制度包容性的关键逆向评价指标。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 45)]]; [[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 13–15)]]
+> 学业流失（Academic [[Attrition]]），亦称**学生流失（Student Attrition）** 或**学业脱落**，是指注册在读的学生在完成法定学段、达到毕业标准或获取既定学位之前，非自愿（如遭学校停课、开除劝退或行政推挤）或自愿（如因学业挫败、经济压力、家庭变故或心理脱嵌主动辍学）过早离开正规教育系统并中断学业的实质性教育现象。该指标是衡量教育系统公平性、学生留存率（[[College Retention|Student Retention]]）以及制度包容性的关键逆向评价指标。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 45)]]; [[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 13–15)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 指向真实受教育者与学校机构之间教育关系的实质性破裂与过早中断。
+> - **含义** 指向真实受教育者与学校机构之间[[Pedagogical Relation|教育关系]]的实质性破裂与过早中断。
 > - **用途** 揭示学校纪律制度的排斥性后果、高利害问责对边缘学生的制度性推挤，以及弱势群体在受教育权保障上面临的结构性不平等。
 > - **边界** 严格区别于方法学层面的实验样本流失（Experimental Attrition / Sample Attrition）；亦不同于因未达升学标准而在校继续留读的学业[[Grade Retention\|留级]]（Grade Retention）。
 
@@ -152,7 +154,7 @@ updated: 2026-12-14
 > **制度惩戒排斥维度** 探讨机械性刚性惩戒（停课、开除）对校园整体生态与被惩戒群体学业轨迹产生的因果后果。
 
 > [!claim] Skiba, R. J. & [[Zewelanji N. Serpell\|Serpell, Z. N.]]
-> **零容忍政策的反噬与结构性推挤** [[Russell J. Skiba\|拉塞尔·斯基巴]]（Russell J. Skiba）与泽韦兰吉·N·塞佩尔（Zewelanji N. Serpell, 2020）基于大量全国性实证数据论证指出，将刑事司法逻辑照搬至校园的“零容忍”排斥性纪律处分，不仅未能如立法者预期那样威慑不良行为或净化校园环境，反而呈现显著的种族与阶层不成比例性；非裔与残障学生因主观界定轻微违规而遭受停课开除的概率远高于白人同伴。这种排斥性管教强行斩断了学生与课堂教学的常态接触，剥夺了其受教育机会，直接加速了弱势青少年的学业流失（student [[Attrition]]），成为将青年推入刑事司法系统的“学校到监狱管道”的核心制度诱因。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 45)]]
+> **零容忍政策的负面后果与结构性推挤** [[Russell J. Skiba\|拉塞尔·斯基巴]]（Russell J. Skiba）与泽韦兰吉·N·塞佩尔（Zewelanji N. Serpell, 2020）基于大量全国性实证数据论证指出，将刑事司法逻辑照搬至校园的“零容忍”排斥性纪律处分，不仅未能如立法者预期那样威慑不良行为或净化校园环境，反而呈现显著的种族与阶层不成比例性；非裔与残障学生因主观界定轻微违规而遭受停课开除的概率远高于白人同伴。这种排斥性管教强行斩断了学生与课堂教学的常态接触，剥夺了其受教育机会，直接加速了弱势青少年的学业流失（student [[Attrition]]），成为将青年推入刑事司法系统的“学校到监狱管道”的核心制度诱因。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 45)]]
 
 ---
 

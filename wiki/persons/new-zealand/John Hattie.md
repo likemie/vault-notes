@@ -10,9 +10,9 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 239
-person_related_level: 23
-person_related_stars: "💎💎💎💎💎💎💎⭐⭐"
+person_related_count: 240
+person_related_level: 24
+person_related_stars: "💎💎💎💎💎💎💎💎"
 person_related_color: "#fef3c7"
 born: "1950"
 died: ""
@@ -196,6 +196,7 @@ related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Hattie_2015_SOTLP]]"
   - "[[Argument_Hattie_2015_Paideia]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
   - "[[Argument_Hamilton_Hattie_2021_Corwin]]"
   - "[[Argument_Blass_2020_JESP]]"
   - "[[Argument_McKnight_2020_Discourse]]"
@@ -272,7 +273,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -337,7 +338,7 @@ updated: 2026-12-13
 >   - **阶段转向** 结合认知科学阐释学习机制，将学术[[Research Translation|研究转化]]为连锁经营式的培训、评估工具（asTTle）与学校认证系统，强调将效应量结合学段解释，把[[Heterogeneity|异质性]]转化为[[Research Question|研究问题]]。
 >
 > - **2016 至今 — 排名反思、三阶段学习模型与跨国治理批判阶段** 此阶段主要回应学界关于伪科学、[[Neo-Taylorism|新泰勒主义]]监控的指控以及在北欧等国政策咨询中的治理落差。
->   - **代表著作** Hattie and Donoghue (2016) *[[Learning Strategies|Learning strategies]]: a synthesis and conceptual model*；Hattie (2020) *Lessons from Lockdown*；[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] *Getting to G.O.L.D.: The Visible Learning approach to unleashing education improvement*；Hattie (2023) *Visible Learning: The Sequel*。[[Argument_Blass_2020_JESP|(Blass, 2020, pp. 95–96)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 7–11)]]
+>   - **代表著作** [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] *[[Learning Strategies|Learning strategies]]: a synthesis and conceptual model*；Hattie (2020) *Lessons from Lockdown*；[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] *Getting to G.O.L.D.: The Visible Learning approach to unleashing education improvement*；Hattie (2023) *Visible Learning: The Sequel*。[[Argument_Blass_2020_JESP|(Blass, 2020, pp. 95–96)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 7–11)]]
 >   - **关键概念／方法** 三输入（技能/意愿/激情）三阶段（表层/深层/迁移）模型、“结果的暴政”（Tyranny of Outcomes）、[[Structural Coupling|结构耦合]]、法定行政法令引文过滤、[[Visible Learning G.O.L.D. Model]]。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]
 >   - **阶段转向** 放弃单一线性排行榜，承认教学干预的阶段变异与[[Problem-Based Learning|基于问题的学习]]（Problem-Based Learning，PBL）在迁移阶段的价值，反思证据本位对教育复杂性的遮蔽；跨国实证进一步解构了其作为个体学术权威在主权国家硬性规制中的制度穿透局限。
 
@@ -533,7 +534,7 @@ updated: 2026-12-13
 > [!warning] 未解问题与边界
 > - **Hattie 对批评的回应与自辩** Hattie 始终坚持技术批评未削弱支撑《[[Visible Learning|可见的学习]]》信息的核心故事；强调研究由持续元分析支撑以识别潜在[[Falsification|可证伪性]]；制定学者参与公共事务的三条自我约束原则。[[Argument_Hattie_2010_NZJES|(Hattie, 2010)]]; [[Argument_Hattie_2017_SLM|(Hattie, 2017)]]
 > - **科学理论成熟度自定位与元分析利益冲突自省** 借用[[Penrose's Four-Quadrant Framework|彭罗斯科学理论四象限分类]]，Hattie 与 Hamilton（2020a）将《可见的学习》定位在“有用理论”底端或“暂定理论”区间，承认其尚需更明确的理论公设与证伪检验，并坦承三十年深耕[[Meta-analysis|元分析]]可能引发沉没成本谬误与潜在利益冲突，需交由学界独立审视。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 10–11, 17–19)]]
-> - **对排名的放弃与立场转向** Hattie and Donoghue（2016）承认策略内部变异过大而放弃单一排名，开发三阶段学习模型；公开表示若能重来会极力避免“结果的暴政”；2020 年演讲进一步肯定失败与[[Inquiry-Based Learning|探究式学习]]的价值，呈现出晚期理论反思与早期直接教学排名的割裂。[[Argument_Blass_2020_JESP|(Blass, 2020, pp. 95–96)]]
+> - **对排名的放弃与立场转向** [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]]承认策略内部变异过大而放弃单一排名，开发三阶段学习模型；公开表示若能重来会极力避免“结果的暴政”；2020 年演讲进一步肯定失败与[[Inquiry-Based Learning|探究式学习]]的价值，呈现出晚期理论反思与早期直接教学排名的割裂。[[Argument_Blass_2020_JESP|(Blass, 2020, pp. 95–96)]]
 > - **2020 年白皮书的系统回应与数据库重构** 2020 年 Hattie 与阿里尔·汉密尔顿（Arriel Hamilton）基于 1,600 余项元分析系统回应七类元分析批评与七类体系批评，承认 2009 年版附录 [[Common Language Effect Size|CLES]] 栏位错位失误并彻底移除该指标，正式取消数据库效应量排名而改按七大领域与三十二个子领域字母序排列，同时以“教育版 TripAdvisor”界定概率性证据边界并结合 DIIE 实施循环回应落地难题。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, pp. 1–25)]]
 > - **[[Professional Judgment|专业判断]]与系统论张力** 支持者（如 Qvortrup）主张教学与学习之间是[[Structural Coupling|结构耦合]]而非简单因果决定，《可见的学习》提供的是智能解决问题的假设而非死板食谱，教育专业判断（Professional Judgment）仍是连接实证数据与课堂情境的不可替代中介。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, pp. 3–7)]]
 

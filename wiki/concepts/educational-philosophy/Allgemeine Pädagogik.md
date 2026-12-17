@@ -8,10 +8,10 @@ aliases:
 summary: "欧陆尤其是德语区教育科学的基础性母体学科。起源于哲学与神学传统，以人的教化（Bildung）与教育引导（Erziehung）为核心本体，为比较教育、学校教育学等各应用分支学科提供根本的价值规范、概念范畴与认识论反思，构成抵御技术官僚功利化与纯粹工具性实证主义的理论基础。"
 type: concept
 domain: "educational-philosophy"
-related_count: 30
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 43
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/pedagogy
   - theme/educational-philosophy
@@ -34,7 +34,12 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Open-Mindedness]]"
   - "[[Paradigm]]"
+  - "[[Geisteswissenschaftliche Pädagogik]]"
+  - "[[Empirical Educational Science]]"
+  - "[[Critical Educational Science]]"
+  - "[[Praxeology]]"
   - "[[Praxis]]"
+  - "[[Engagierte Hermeneutik]]"
   - "[[Positivism]]"
   - "[[Neoliberalism]]"
   - "[[Performance Indicators]]"
@@ -43,15 +48,23 @@ related_concepts:
 related_persons:
   - "[[Oskar Anweiler]]"
   - "[[Wolfgang Mitter]]"
-  - "[[Dietrich Benner]]"
   - "[[Johann Friedrich Herbart]]"
+  - "[[Wilhelm Flitner]]"
+  - "[[Klaus Mollenhauer]]"
+  - "[[Dietrich Benner]]"
   - "[[Wilhelm Dilthey]]"
+  - "[[Herman Nohl]]"
 related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
+  - "[[Argument_Peng_2024_JES]]"
+  - "[[Argument_Wen_2025_JESHNU]]"
+  - "[[Argument_Benner_2024_JECNUES]]"
 related_theories:
   - "[[Knowledge Integration]]"
+  - "[[Critical Theory]]"
 related_methods: []
 related_facts:
+  - "[[German Movement]]"
   - "[[Positivist Dispute in German Sociology]]"
 confidence: high
 status: active
@@ -129,8 +142,16 @@ updated: 2026-12-17
 > [!concept-proposition] 命题三｜德国普通教育学内部形成启蒙知识明朗与文化生命深邃并峙的双峰传统
 > **双峰传统与思想张力维度** 考察德国普通教育学在近代演进中分化出的两条主流路径及其相互制衡关系。
 >
-> > [!claim] 彭正梅 (2024)
+> > [!claim] [[Argument_Peng_2024_JES|彭正梅 (2024)]]
 > > **启蒙《普通教育学》与文化《普通教育学》的辩证** 彭正梅指出，[[Johann Friedrich Herbart|赫尔巴特]]的《普通教育学》代表德国启蒙传统，以知识传递、概念分析与“精神呼吸法”展现教育的明朗；[[Wilhelm Flitner|威廉·弗利特纳]]（Wilhelm Flitner）的《普通教育学》（1950）则立足[[German Movement|德意志运动]]与[[Geisteswissenschaftliche Pädagogik|精神科学教育学]]传统，从自然、历史、精神唤醒与人格四重视角建构以生命和文化为核心的原理体系，展现教育的深邃。过度偏向赫尔巴特会使生命萎缩于知识教条之下，过度偏向弗利特纳则易使生命陷入非理性深渊并面临政治误用风险，二者间的张力构成德国普通教育学持续更新的动力。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 3, 7–9, 13–14)]]
+
+---
+
+> [!concept-proposition] 命题四｜融合解释学、经验研究与[[Critical Theory|批判理论]]三种范式的现代普通教育学呈现多元一体风格
+> **范式整合与体系建构维度** 考察 20 世纪下半叶以来德国普通教育学如何在范式分化与争鸣中吸纳经验分析与社会批判维度，重新确立兼顾规范性、经验性与批判性的学科体系。
+>
+> > [!claim] [[Argument_Wen_2025_JESHNU|温辉等 (2025)]]
+> > **[[Klaus Mollenhauer|莫伦豪尔]]与本纳的范式融合路径** 在[[Geisteswissenschaftliche Pädagogik|精神科学教育学]]、[[Empirical Educational Science|经验教育科学]]与[[Critical Educational Science|批判教育科学]]各自确立其《普通教育学》体系后，莫伦豪尔（Klaus Mollenhauer）后期重返文化历史视野，借助图像解释学与展现生活方式、再现生活方式、信任可塑性、敦促自我活动四项原理，将解放诉求嵌于身份论证并结合经验案例；本纳（[[Dietrich Benner]]）则从[[Praxeology|实践学]]与问题史视角提出实践四特性、六大实践领域及教育思想与行动四原则，整合技术性、实用性与批判性知识，将教育学定位为反思性实践科学。二者共同展现了在多元范式中追求统一风格的普通教育学建构路径。[[Argument_Wen_2025_JESHNU|(温辉等, 2025)]]
 
 ---
 
@@ -140,12 +161,13 @@ updated: 2026-12-17
 > | **母体支撑命题** | 普通教育学为各分支学科提供不可化约的教化价值核心与哲学本体防线 | 抵御功利技术主义、反思教育本质 | [[Wolfgang Mitter\|Mitter]]; [[Dietrich Benner\|Benner]] |
 > | **交叉融通命题** | 普通教育学通过确立交叉领域建制化解形而上学封闭并融合经验社科 | 战后教育科学重建、两德体制比较研究 | [[Wolfgang Mitter\|Mitter]]; [[Oskar Anweiler\|Anweiler]] |
 > | **双峰张力命题** | 赫尔巴特启蒙明朗传统与弗利特纳文化深邃传统相互制衡 | 德国教育学史分期、启蒙与文化传统比较 | [[Johann Friedrich Herbart\|Herbart]]; [[Wilhelm Flitner\|Flitner]]; 彭正梅 |
+> | **范式融合命题** | 普通教育学整合解释学、经验研究与批判理论以兼具规范性、经验性与批判性 | 当代普通教育学重构、多元范式整合 | [[Klaus Mollenhauer\|Mollenhauer]]; [[Dietrich Benner\|Benner]]; 温辉等 |
 
 ---
 
 > [!dev-timeline] 概念演变
 > - **1806 — 科学教育学确立** [[Johann Friedrich Herbart|约翰·弗里德里希·赫尔巴特]]（Johann Friedrich Herbart）出版《从教育目的引出的[[Allgemeine Pädagogik|普通教育学]]》，标志着普通教育学作为独立科学门类的诞生；其体系以[[Praxis|实践哲学]]（伦理学）规定教育目的，以心理学阐明教学途径。
-> - **19世纪末–20世纪中叶 — [[Geisteswissenschaftliche Pädagogik|精神科学教育学]]的系统化** [[Wilhelm Dilthey|狄尔泰]]（Wilhelm Dilthey）、[[Herman Nohl|赫尔曼·诺尔]]（Herman Nohl）等人奠定精神科学教育学，[[Wilhelm Flitner|弗利特纳]]（Wilhelm Flitner）则于 1933 年出版《系统教育学》、1950 年修订为《普通教育学》，将普通教育学确立为以生命四重视角、历史文化传承与参与式解释学为核心的人文科学体系。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]；[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 3, 7–11)]]
+> - **19世纪末–20世纪中叶 — [[Geisteswissenschaftliche Pädagogik|精神科学教育学]]的系统化** [[Wilhelm Dilthey|狄尔泰]]（Wilhelm Dilthey）、[[Herman Nohl|赫尔曼·诺尔]]（Herman Nohl）等人奠定精神科学教育学，[[Wilhelm Flitner|弗利特纳]]（Wilhelm Flitner）则于 1933 年出版《系统教育学》、1950 年修订为《普通教育学》，将普通教育学确立为以生命四重视角、历史文化传承与[[Engagierte Hermeneutik|参与式解释学]]为核心的人文科学体系。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]；[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 3, 7–11)]]
 > - **1960s–1980s — 实证论战与[[Comparative Education as a Cross-Sectional Area|交叉领域]]建制重构** 在德国社会学[[Positivism|实证主义]]争论（[[Positivist Dispute in German Sociology|Positivismusstreit]]）冲击下，[[Oskar Anweiler|奥斯卡·安维勒]]提出将比较教育定性为横切历史与社会的“[[Comparative Education as a Cross-Sectional Area|交叉领域]]”，推动普通教育学打破封闭思辨，开启跨学科接口。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 97–98)]]
 > - **21世纪初至今 — 抵抗[[Neoliberalism|新自由主义]]指标异化与全球趋同** 面对以跨国大规模评估与可测量[[Performance Indicators|绩效指标]]为代表的全球教育治理，当代学者重拾普通教育学母体传统，捍卫教育活动的不可度量性与伦理尊严。
 
@@ -184,7 +206,7 @@ updated: 2026-12-17
 > | [[Oskar Anweiler]] | 人物 | 深刻阐发普通教育学母体地位、提出比较教育交叉领域论的德国比较教育学核心学者。 |
 > | [[Wolfgang Mitter]] | 人物 | 梳理普通教育学母体演进历程、对比欧陆与英国建制模式的比较教育学科史学者。 |
 > | [[Dietrich Benner]] | 人物 | 现代普通教育学核心学者，系统建构了教育行动相对独立性与人的可塑性理论。 |
-> | [[Herman Nohl]] | 人物 | 精神科学教育学核心奠基人，借德意志运动史观确立普通教育学的民族文化更新使命。[[Argument_Peng_2024_JES\|(彭正梅, 2024, pp. 6–7)]] |
+> | [[Herman Nohl]] | 人物 | 精神科学教育学核心开创者，借德意志运动史观确立普通教育学的民族文化更新使命。[[Argument_Peng_2024_JES\|(彭正梅, 2024, pp. 6–7)]] |
 > | [[Wilhelm Flitner]] | 人物 | 撰成精神科学《普通教育学》（1950），形成与赫尔巴特启蒙传统并峙的文化高峰。[[Argument_Peng_2024_JES\|(彭正梅, 2024, p. 3)]] |
 
 ---
@@ -193,3 +215,4 @@ updated: 2026-12-17
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 详尽剖析德意志及中东欧教育科学以哲学性[[Allgemeine Pädagogik|普通教育学]]为母体的历史谱系，阐明其与英美独立系所建制传统的根本[[Paradigm|范式]]差异。
 > - [[Argument_Benner_2024_JECNUES|底特里希·本纳 (2024)]] — 将现代[[Allgemeine Pädagogik|普通教育学]]四个基本概念与三种经典教育实践引入社会教育领域，界定其合法性与转变成效标准。
 > - [[Argument_Peng_2024_JES|彭正梅 (2024)]] — 梳理弗利特纳《普通教育学》如何承接德意志运动与精神科学教育学传统，与赫尔巴特《普通教育学》构成德国教育学“启蒙”与“文化”的双峰传统。
+> - [[Argument_Wen_2025_JESHNU|温辉等 (2025)]] — 比较三种范式各自建构的《普通教育学》体系，并剖析莫伦豪尔与本纳如何融合解释学、经验分析与批判理论形成多元一体的现代普通教育学。

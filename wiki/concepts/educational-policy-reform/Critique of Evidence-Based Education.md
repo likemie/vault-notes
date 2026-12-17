@@ -6,7 +6,7 @@ aliases:
 summary: "围绕证据本位教育（EBE）的认识论前提、方法论基础、实施效果和政治后果形成的多维度批评体系，涵盖民主缺陷、三重缺陷框架、方法论批评、制度政治批评及综合批判框架"
 type: concept
 domain: "educational-policy-reform"
-related_count: 110
+related_count: 111
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Rationalized Myth]]"
   - "[[Gatekeepers]]"
   - "[[Policy-Based Evidence-Making]]"
+  - "[[Pedagogical Relation]]"
   - "[[Deficit Framing]]"
   - "[[Causality]]"
   - "[[Phronesis]]"
@@ -134,7 +135,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-14
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -208,7 +209,7 @@ updated: 2026-12-15
 ---
 
 > [!concept-proposition] 命题一｜“什么有效”的[[Epistemology|认识论]]预设切断了教育的价值目的与情境连贯性
-> **[[Epistemology\|认识论]]预设与价值目的遮蔽** 聚焦 [[Evidence-Based Education\|EBE]] 的哲学前提，批判将复杂教育关系降格为确定性输入—产出机制对教育目的与认识论自洽性的系统破坏。
+> **[[Epistemology\|认识论]]预设与价值目的遮蔽** 聚焦 [[Evidence-Based Education\|EBE]] 的哲学前提，批判将复杂[[Pedagogical Relation|教育关系]]降格为确定性输入—产出机制对教育目的与认识论自洽性的系统破坏。
 
 > [!claim] [[Argument_Biesta_2010_SPE\|Biesta (2010)]]
 > **民主缺陷与三重[[Deficit Framing\|缺陷框架]]** 循证教育存在根本性的“民主缺陷”，将教育决策从价值审议转移为技术官僚的操作规程；同时面临三重内在缺陷：（1）知识缺陷：实验只能总结过去发生的事实，无法对未来的教育行动提供必然预测；（2）效力缺陷：教育[[Causality\|因果关系]]是非线性的、依赖意义诠释的开放过程，无法还原为物理式的封闭因果作用；（3）应用缺陷：科学知识在教育中的运用是[[Phronesis\|实践智慧]]（phronesis）的审辨，而非工程式的线性技术套用。[[Argument_Biesta_2010_SPE\|(Biesta, 2010, pp. 493–501)]]

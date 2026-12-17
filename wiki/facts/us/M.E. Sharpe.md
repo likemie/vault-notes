@@ -12,7 +12,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 16
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -36,7 +36,6 @@ related_instruments: []
 related_persons:
   - "[[Ursula Springer]]"
   - "[[Nicholas Hans]]"
-  - "[[Charles Taylor]]"
   - "[[William W. Brickman]]"
   - "[[Iveta Silova]]"
 related_facts:
@@ -48,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -80,7 +79,7 @@ updated: 2026-12-09
 >   顺应冷战终结与全球化进程，推动旗下区域译刊向标准同行评审学术刊物转型，拓展欧亚大陆与后社会主义研究前沿。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 27–29)]]
 >   - **1989/1990** 将《西欧教育》更名为《欧洲教育》（*European Education*），研究视野拓展至全欧与后社会主义转型国家。
 >   - **1997–2004** 在主编[[Nicholas Hans|汉斯]]·林根斯（Hans Lingens）主持下，推动期刊转型为刊发原创同行评审成果的国际学术综合期刊。
->   - **2014** 出版社期刊与学术图书资产由英国[[Charles Taylor|泰勒]]-弗朗西斯出版集团（Taylor & Francis / Routledge）收购整合。
+>   - **2014** 出版社期刊与学术图书资产由英国泰勒-弗朗西斯出版集团（Taylor & Francis / Routledge）收购整合。
 
 ---
 

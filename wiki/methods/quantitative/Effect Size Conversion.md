@@ -11,9 +11,9 @@ summary: "在元分析与证据合成中，将不同实证设计所报告的效�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 33
-method_related_level: 3
-method_related_stars: "💎"
+method_related_count: 40
+method_related_level: 4
+method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -26,16 +26,19 @@ related_concepts:
   - "[[Variable]]"
   - "[[Scale of Measurement]]"
   - "[[Unit of Analysis]]"
+  - "[[Epistemology]]"
+  - "[[Commensuration]]"
+  - "[[Primary and Secondary Documents]]"
+  - "[[Construct]]"
   - "[[Sampling Error]]"
   - "[[Dependent Variable]]"
   - "[[Concept Mapping]]"
   - "[[Visible Learning]]"
-  - "[[Commensuration]]"
   - "[[Direct Instruction]]"
   - "[[Zone of Desired Effects]]"
   - "[[Creativity]]"
   - "[[Floor and Ceiling Effects]]"
-  - "[[Primary and Secondary Documents]]"
+  - "[[Months of Progress]]"
   - "[[Category Mistake]]"
 related_methods:
   - "[[Effect Size]]"
@@ -45,11 +48,13 @@ related_methods:
   - "[[Sample Size Determination]]"
   - "[[Meta-regression]]"
   - "[[Standard Error]]"
-  - "[[Inverse-Variance Weighting]]"
-  - "[[Common Language Effect Size]]"
-  - "[[Correlational Research]]"
   - "[[Meta-meta-analysis]]"
+  - "[[Research Synthesis]]"
+  - "[[Pre-test and Post-test]]"
+  - "[[Common Language Effect Size]]"
+  - "[[Inverse-Variance Weighting]]"
   - "[[Robust Variance Estimation]]"
+  - "[[Correlational Research]]"
   - "[[Covariate Adjustment]]"
 related_persons:
   - "[[Gene Glass]]"
@@ -58,11 +63,14 @@ related_persons:
 related_arguments:
   - "[[Argument_Runco_2026_CRJ]]"
   - "[[Argument_Wecker_2016_ZfE]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
   - "[[Argument_Bergeron_2017_MJE]]"
+related_facts:
+  - "[[Education Endowment Foundation]]"
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -84,15 +92,15 @@ updated: 2026-12-09
 ---
 
 > [!method-position] [[Epistemology|认识论]]与方法定位
-> - **知识观** 将不同研究设计与测量工具报告的统计量视为同一潜在效应维度在不同量纲上的投影，通过严密的分布假定与代数变换建立跨研究可通约的量化基准。
-> - **研究者角色** 承担统计口径审定与公式匹配职责，需核查原始文献报告的变异指标（SD 与 SE）、组间与组内设计差异及样本分配平衡度，防止机械套用换算公式造成量级失真或排序颠倒。
+> - **知识观** 将不同研究设计与测量工具报告的统计量视为同一潜在效应维度在不同量纲上的投影，通过严密的分布假定与代数变换建立跨研究可[[Commensuration|通约]]的量化基准。
+> - **研究者角色** 承担统计口径审定与公式匹配职责，需核查[[Primary and Secondary Documents|原始文献]]报告的变异指标（SD 与 SE）、组间与组内设计差异及样本分配平衡度，防止机械套用换算公式造成量级失真或排序颠倒。
 > - **有效性标准** 分布假定满足度（正态性与方差齐性）、小样本无偏性、方差稳定化精度以及与原始研究设计逻辑的一致性。
-> - **不声称回答的问题** 数学换算本身无法将横向相关性转化为因果干预效应，也无法消除原始研究在构念定义、测量敏感度或对照基线上的实质差异。
+> - **不声称回答的问题** 数学换算本身无法将横向相关性转化为因果干预效应，也无法消除原始研究在[[Construct|构念]]定义、测量敏感度或对照基线上的实质差异。
 
 > [!method-stack] 方法层级
 > - **上位方法** [[Meta-analysis]]、[[Meta-meta-analysis]]与定量[[Research Synthesis|研究综合]]。
-> - **前置步骤** 原始统计量提取（均值、标准差、样本量、$t$/$F$/$\chi^2$ 值、比值比等）与研究设计类型核查（组间对照 vs 组内前后测 vs 相关研究）。
-> - **核心变换** Cohen's $d$ 至 Hedges' $g$ 小样本校正、$d$ 与 $r$ 双向方差分解换算、Logit 尺度 $OR \to d$ 变换、Fisher's $z$ 方差稳定化变换及面向实践传播的[[Common Language Effect Size|普通语言效应量]]（CLES）或[[Months of Progress|额外学习月数]]转译。
+> - **前置步骤** 原始统计量提取（均值、标准差、样本量、$t$/$F$/$\chi^2$ 值、比值比等）与研究设计类型核查（组间对照 vs 组内前[[Pre-test and Post-test|后测]] vs 相关研究）。
+> - **核心变换** Cohen's $d$ 至 Hedges' $g$ 小样本校正、$d$ 与 $r$ 双向方差分解换算、Logit 尺度 $OR \to d$ 变换、Fisher's $z$ 方差稳定化变换及面向实践传播的[[Common Language Effect Size|普通语言效应量]]（CLES）或额外学习月数转译。
 > - **下游应用** [[Inverse-Variance Weighting|逆方差加权]]聚合、[[Robust Variance Estimation|稳健方差估计]]（RVE）与[[Meta-regression|元回归]]调节分析。
 
 ---
@@ -382,9 +390,9 @@ updated: 2026-12-09
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** [[Meta-analysis|元分析]]与[[Meta-meta-analysis|二阶元分析]]需要整合报告不同统计指标（均值差、相关系数、比值比）的同构实证研究，并在统一量尺上计算加权合并效应量；或需将标准化均值差转译为普通语言效应量（CLES）与[[Months of Progress|额外学习月数]]以服务学校实践传播（[[Argument_Runco_2026_CRJ|Runco et al., 2026, p. 5]]；[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, pp. 246–247]]）。
+> - **适合使用** [[Meta-analysis|元分析]]与[[Meta-meta-analysis|二阶元分析]]需要整合报告不同统计指标（均值差、相关系数、比值比）的同构实证研究，并在统一量尺上计算加权合并效应量；或需将标准化均值差转译为[[Common Language Effect Size|普通语言效应量]]（CLES）与额外学习月数以服务学校实践传播（[[Argument_Runco_2026_CRJ|Runco et al., 2026, p. 5]]；[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, pp. 246–247]]）。
 > - **谨慎使用** 两组样本量严重失衡（须代入实际平衡常数 $a$）、样本量极小（需用 Hedges' $g$ 或 Hotelling 修正）或原始分布偏态显著的情境；将效应量进一步折算为额外学习月数时，须明示高年级段年度标准差收窄与精度损耗边界（[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, p. 247]]）。
-> - **不适合使用** 将横向[[Correlational Research|相关性研究]]、组内前后测设计与独立组间实验的换算结果未经区分地混入同一效应量池排序，或在未核查 SD 与 SE 口径的情况下直接套用公式（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016, pp. 26–27]]；[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 242–245]]）。
+> - **不适合使用** 将横向[[Correlational Research|相关性研究]]、组内前[[Pre-test and Post-test|后测]]设计与独立组间实验的换算结果未经区分地混入同一效应量池排序，或在未核查 SD 与 SE 口径的情况下直接套用公式（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016, pp. 26–27]]；[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 242–245]]）。
 
 ---
 
@@ -404,7 +412,7 @@ updated: 2026-12-09
 > |:-----|:-----|:-----|
 > | [[Effect Size]] | 上位方法 | 效应量转换是实现效应量跨设计比较的基础计算工具。 |
 > | [[Common Language Effect Size]] | 衍生表达 | 将连续均值差效应量 $d$ 映射为二元随机抽样胜率的概率化表达，在违背正态假定或极端效应下存在概率崩溃风险。 |
-> | [[Months of Progress]] | 实践转译 | 英国 EEF 工具包将标准化均值差按低龄保守基准换算为学年内额外学习月数的传播量尺。 |
+> | [[Months of Progress]] | 实践转译 | 英国 [[Education Endowment Foundation\|EEF]] 工具包将标准化均值差按低龄保守基准换算为学年内额外学习月数的传播量尺。 |
 > | [[Meta-analysis]] | 应用场景 | 元分析依赖效应量转换构建统一的数据矩阵。 |
 > | [[Robust Variance Estimation]] | 统计进阶 | 效应量转换后常需结合 RVE 校正依赖数据的方差结构。 |
 > | [[Category Mistake]] | 方法学批判 | 未作标准化转换直接混用异质分母测度构成范畴[[Commensuration\|通约]]失范。 |

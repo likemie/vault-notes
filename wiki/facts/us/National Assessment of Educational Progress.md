@@ -12,9 +12,9 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 27
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 31
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "1969–至今"
 initiator_organization: "National Center for Education Statistics"
@@ -27,9 +27,11 @@ tags:
   - nces
 related_concepts:
   - "[[Academic Achievement]]"
+  - "[[Parteilichkeit]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Problem Solving]]"
   - "[[Socioeconomic Status]]"
+  - "[[Social Economy]]"
   - "[[Alienation]]"
   - "[[Data Infrastructure]]"
   - "[[Test-Based Accountability]]"
@@ -43,10 +45,12 @@ related_methods:
   - "[[Item Response Theory]]"
   - "[[Sample Size Determination]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Ralph W. Tyler]]"
 related_facts:
   - "[[United States Department of Education]]"
   - "[[EdStats]]"
+  - "[[National Center for Education Statistics]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[Common Core State Standards]]"
@@ -62,17 +66,17 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-26
-updated: 2026-11-15
+updated: 2026-12-17
 ---
 
 ---
 
 > [!claim] 项目定位
-> 全国教育进展评估（National Assessment of Educational Progress, NAEP）是美国由联邦国会立法授权实施的全国唯一连续性、具有全国代表性的中小学生[[Academic Achievement|学业成就]]监测项目，在公共舆论与学术界被公认为“国家成绩单”（The Nation's Report Card）。该项目由[[United States Department of Education|美国联邦教育部]]下属的国家教育统计中心（National Center for [[EdStats|Education Statistics]], NCES）负责运营，并在独立的全国评估管理委员会（National Assessment Governing Board, NAGB）监督下开展，为衡量各州学生真实认知水平提供了客观公尺。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 9–10)]]
+> 全国教育进展评估（National Assessment of Educational Progress, NAEP）是美国由联邦国会立法授权实施的全国唯一连续性、具有全国代表性的中小学生[[Academic Achievement|学业成就]]监测项目，在公共舆论与学术界被公认为“国家成绩单”（The Nation's Report Card）。该项目由[[United States Department of Education|美国联邦教育部]]下属的国家教育统计中心（National Center for [[EdStats|Education Statistics]], [[National Center for Education Statistics|NCES]]）负责运营，并在独立的全国评估管理委员会（National Assessment Governing Board, NAGB）监督下开展，为衡量各州学生真实认知水平提供了客观公尺。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 9–10)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 始创于 1969 年。历经半个多世纪的常态化周期性实施，通常每两年对全美四年级和八年级学生进行数学与阅读的核心测评，并按更长周期测查科学、历史、公民等学科及十二年级综合表现。
-> - **发起方与资助机制** 由美国联邦国会全额财政拨款资助，依法由教育部评估与统计部门主导实施，保持高度的行政独立性与学术无党派性。
+> - **发起方与资助机制** 由美国联邦国会全额财政拨款资助，依法由教育部评估与统计部门主导实施，保持高度的行政独立性与学术无[[Parteilichkeit|党派性]]。
 > - **覆盖范围与对象** 覆盖全美 50 个州、华盛顿哥伦比亚特区以及国防部属地学校的公立与私立学校抽样学生，近年通常每年抽取数十万名学生代表。
 > - **核心问题导向** 针对美国教育宪政分权体制下各州自行设计考试、及格分数无法直接跨州比较的困局，建立一套超越地方利益干扰的全国统一测量基准尺。
 
@@ -94,7 +98,7 @@ updated: 2026-11-15
 ---
 
 > [!dev-timeline] 项目推进历程
-> - **1969–1980 年代 — 创设与全国长期趋势建立期** 由知名教育家拉尔夫·泰勒（Ralph Tyler）等人推动创立，早期仅发布全美总体的长期趋势报告，不公开各州单独排名以避免引发政治争议。
+> - **1969–1980 年代 — 创设与全国长期趋势建立期** 由知名教育家[[Ralph W. Tyler|拉尔夫·泰勒]]（Ralph Tyler）等人推动创立，早期仅发布全美总体的长期趋势报告，不公开各州单独排名以避免引发政治争议。
 > - **1988–2001 — 州级代表性测评与《不让一个孩子掉队法》法定绑定** 1988 年联邦立法授权启动州级自愿测评（State NAEP）；2001 年《不让一个孩子掉队法》（[[No Child Left Behind Act 2001|NCLB]]）正式通过，强制要求所有接受联邦 [[Title I of the Elementary and Secondary Education Act|Title I]] 拨款的州必须每隔两年参加 NAEP 四年级与八年级读写与数学测验，作为外部对照基准。
 > - **2007–2010 — 刻度映射研究与催生[[Common Core State Standards|共同核心标准]]** NCES 发布的各州合格线映射研究揭露了广泛存在的达标率断层，直接促成各州州长打破分权垄断、启动 CCSS 统一国家标准。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 9–10)]]
 > - **2015–至今 — 数字化机考转型与疫情后学业滑坡监测** 全面完成向计算机化自适应测评转型，在 2022 年发布的疫情后学业监测中客观记录了全美数十年来最严重的阅读与数学学业滑坡，持续充当宏观监测中枢。
@@ -117,7 +121,7 @@ updated: 2026-11-15
 > [!indicators] 评估指标体系
 > - **投入与覆盖指标** 联邦国会经常性预算拨款额、全美各州公立与私立学校抽样[[Sample Size Determination|样本量]]（通常覆盖数十万学生）。
 > - **过程与测量质控指标** 矩阵抽样完成率、IRT 跨期等值参数稳定性、自适应机考实施依从度。
-> - **产出与学业指标** 四年级、八年级与十二年级阅读与数学平均分尺度分（0–500 分）、三级成就水平（基础级、熟练级、高级）达标比例、各种族与社会经济阶层学业差距变动趋势。
+> - **产出与学业指标** 四年级、八年级与十二年级阅读与数学平均分尺度分（0–500 分）、三级成就水平（基础级、熟练级、高级）达标比例、各种族与[[Social Economy|社会经济]]阶层学业差距变动趋势。
 
 > [!finding-cards] 核心实证结论
 > - **击穿虚假及格率的“诚信鸿沟（Honesty Gap）”** 2007 年 NCES 映射研究成为打响全国标准改革的第一枪：田纳西州自评有高达 90% 的学生阅读合格，但在 NAEP 统一公尺下仅有 28% 达到熟练水平；各州为了逃避 [[No Child Left Behind Act 2001|NCLB]] 惩罚而展开的竞相向下沉沦被公之于众。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 9–10, 17–18)]]

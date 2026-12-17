@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 23
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Epistemic Inequality]]"
   - "[[Knowledge Transfer]]"
   - "[[Ganz-Methode]]"
+  - "[[Praxeology]]"
   - "[[Theoretical Standpoint]]"
   - "[[Corporate University]]"
   - "[[Ways of Knowing]]"
@@ -46,6 +47,7 @@ related_methods:
   - "[[Analytic Framework]]"
 related_persons:
   - "[[Dell Delambre]]"
+  - "[[Aníbal Quijano]]"
   - "[[Arturo Escobar]]"
   - "[[Chen Kuan-Hsing]]"
 related_facts: []
@@ -55,7 +57,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-07
-updated: 2026-11-19
+updated: 2026-12-17
 ---
 
 > [!person-profile] 人物档案
@@ -67,9 +69,9 @@ updated: 2026-11-19
 
 > [!note] 生平与职涯
 > - 1941 年出生于阿根廷
-> - 获阿根廷科尔多瓦国立大学哲学学士学位，后赴法国巴黎高等研究实践学院（École des Hautes Études）学习符号学，师从 Roland Barthes
+> - 获阿根廷科尔多瓦国立大学哲学学士学位，后赴法国巴黎高等研究[[Praxeology|实践学]]院（École des Hautes Études）学习符号学，师从 Roland Barthes
 > - 长期任职于杜克大学，为 William H. Wannamaker 文学与文化研究教授，曾任杜克大学拉丁美洲与加勒比研究中心主任([[Argument_Parreira do Amaral_2022_geopolitics-knowledge\|Parreira do Amaral, 2022, p.50]])
-> - 与 Enrique Dussel、Aníbal Quijano、Boaventura de Sousa Santos 等学者共同构成拉丁美洲去殖民思想网络，参与现代性/殖民性（M/C）研究项目
+> - 与 Enrique Dussel、[[Aníbal Quijano]]、Boaventura de Sousa Santos 等学者共同构成拉丁美洲去殖民思想网络，参与现代性/殖民性（M/C）研究项目
 > - 2011 年出版 *The Darker Side of Western Modernity*，系统阐述其"去殖民选项"（decolonial option）纲领
 
 > [!abstract] 主要著作与思想发展

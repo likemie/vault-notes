@@ -7,7 +7,7 @@ aliases:
 summary: "学生对特定学科、学习方法或教育环境的持久性认知评价与情感倾向，构成学习成果的关键非认知维度。问题本位学习通过主动探索能有效培育积极态度；而循证量化评价若过度偏执于标准化纸笔测验，极易在指标体系中放逐态度维度的育人价值。"
 type: concept
 domain: "educational-psychology"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -54,10 +54,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Erdem_2026_SHE]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: active
 created: 2026-08-24
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-09
 > - **用途** 用于评估教学改革对激发学生学科认同与内在动机的长效赋形，矫正单纯以应试分数衡量教学成效的狭隘评价倾向。
 > - **边界** 态度不同于短暂易变的情境情绪，亦区别于对单一服务的满意度评价；其测度多依赖自陈[[Questionnaire|问卷]]，需警惕社会赞许性偏差与情境[[Variable|变量]]干扰。
 
-> [!citation-card|notitle] 关键表述
+> [!citation-card|notitle] 标准化测验窄化对学生态度的系统性盲视
 > 布吕格尔曼指出，宏观实证综合若仅聚焦于短期纸笔测验分数，必然导致对学生态度与全面人格成长的系统性盲视：
 >
 > 很多大规模[[Meta-analysis|元分析]]收录的标准完全局限于标准化纸笔测验可测得的主干学科认知成绩；跨学科素养、学习态度以及长远社会成效全盘缺席，这在方法论上抽空了教育促进学生全面成长与人格健全的深层价值。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
@@ -186,3 +187,4 @@ updated: 2026-12-09
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Erdem_2026_SHE|Erdem et al. (2026)]] — 二阶元分析报告问题本位学习（PBL）对学生态度的显著促进效应（$d = 0.57$），阐明主动参与真实问题解决对培育积极学习态度的因果机制（pp. 955–956, 963–964）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 尖锐批判以纸笔测验认知成绩为唯一判准的实证指标窄化现象，指出学习态度、跨学科素养与长期成效的缺失使评价脱离了教育促进全人成长的根本宗旨（p. 43）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在学习意愿维度综合 4 项元分析（320 项研究、782 个效应量），测得学生对学习内容的态度平均效应量为 $d = 0.35$。

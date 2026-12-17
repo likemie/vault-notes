@@ -9,7 +9,7 @@ title: "Argument_Eacott_2017_SLM"
 argument_key: "Argument_Eacott_2017_SLM"
 argument_display_title: "School leadership and the cult of the guru: The neo-Taylorism of Hattie"
 argument_kind: "journal-article"
-argument_related_count: 48
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -69,7 +69,6 @@ related_methods:
   - "[[Discourse Analysis]]"
 related_persons:
   - "[[John Hattie]]"
-  - "[[Charles Taylor]]"
   - "[[Pierre Bourdieu]]"
   - "[[Herbert A. Simon]]"
   - "[[Scott Eacott]]"
@@ -87,7 +86,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-03
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 ---
 
@@ -102,7 +101,7 @@ updated: 2026-12-12
 > - **对象** 澳大利亚[[School Leadership\|学校领导力]]实践、哈蒂的VL品牌与国家行政权力的结盟。
 > - **工具** 卡拉汉的[[Cult of Efficiency\|效率崇拜]]历史类比，诊断VL为重构学校领导力的[[Neo-Taylorism\|新泰勒主义]]。
 > - **张力** 方法论的严厉学术批判与政策/实践界将哈蒂封神并制度性深锁之间的巨大鸿沟。
-> - **结论** 盲从[[Cult of the Guru\|大师崇拜]]是学校领导力的悲剧，它剥夺了教师自主权并倒退回百年前[[Charles Taylor|泰勒]]制的装配线控制中。
+> - **结论** 盲从[[Cult of the Guru\|大师崇拜]]是学校领导力的悲剧，它剥夺了教师自主权并倒退回百年前泰勒制的装配线控制中。
 
 ---
 

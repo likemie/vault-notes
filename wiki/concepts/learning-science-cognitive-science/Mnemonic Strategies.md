@@ -5,31 +5,41 @@ aliases:
 summary: "通过口诀、关键词联想等编码技巧帮助学习者记忆事实与规则的教学与学习策略，在短时实验中已确立显著记忆效果，但零星使用尚不足以构成整学年的系统学校改革。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - metax
   - learning-strategies
   - cognitive-psychology
-related_concepts: []
+related_concepts:
+  - "[[Learning Strategies]]"
+  - "[[Evidence-Based Education]]"
+  - "[[Surface and Deep Learning]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Experimental Research]]"
+  - "[[Meta-analysis]]"
+  - "[[Effect Size]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Robert Slavin]]"
+  - "[[Ben Levin]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Slavin_2002_ER]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Mnemonic Strategies
-> 记忆术（Mnemonic Strategies）指借助口诀、关键词联想等结构化记忆编码技巧帮助学习者提取拼读规则、序列知识或学科概念的教学与学习策略（如英语拼读口诀、太阳系行星排序口诀或三角函数口诀）。大量短时教育心理学实验已为记忆术的有效性及其最佳适用条件提供了充分证据（Levin & Levin, 1990），但在循证教育政策讨论中，这类微观技巧常被用来对照短时实验室实验与整学年可复制学校改革项目之间的鸿沟。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 16)]]
+> 记忆术（Mnemonic Strategies）指借助口诀、关键词联想等结构化记忆编码技巧帮助学习者提取拼读规则、序列知识或学科概念的教学与[[Learning Strategies|学习策略]]（如英语拼读口诀、太阳系行星排序口诀或三角函数口诀）。大量短时教育心理学实验已为记忆术的有效性及其最佳适用条件提供了充分证据（Levin & Levin, 1990），但在[[Evidence-Based Education|循证教育]]政策讨论中，这类微观技巧常被用来对照短时实验室实验与整学年可复制学校改革项目之间的鸿沟。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 16)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 通过有意设计的语言或视觉编码线索降低记忆提取负荷，直接服务于日常课堂中的具体记忆任务。
@@ -48,8 +58,8 @@ updated: 2026-12-07
 > [!concept-proposition] 命题一｜记忆术等短时实验成果虽具日常教学参考价值，但集合起来无法构成学校改革
 > **微观教学技巧与系统项目评估的鸿沟** 探讨教育心理学短时实验室研究与面向教育政策和学校整体改进的可复制项目评估之间的层级差异。
 
-> [!claim] [[Robert Slavin|Slavin, R. E.]]
-> **短时实验技巧难以拼出学校整体进步** 罗伯特·斯莱文（Robert E. Slavin）以记忆术研究（Levin & Levin, 1990）为例指出，教育领域并不缺少严谨的短时、人工、理论导向实验，这类成果对推进理论及帮助教师应对日常教学问题确有直接用处，但难以想象单靠教师零星使用一两种记忆术口诀便能推动教与学实现广泛进步。教育心理学教材中汇集的短时实验、相关与描述研究只是思考日常教学问题的建议，不能回答教育者与政策制定者面临的重大项目选择问题。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 16)]]
+> [!claim] [[Robert Slavin|Slavin, R.]] E.
+> **短时实验技巧难以拼出学校整体进步** 罗伯特·斯[[Ben Levin|莱文]]（Robert E. Slavin）以记忆术研究（Levin & Levin, 1990）为例指出，教育领域并不缺少严谨的短时、人工、理论导向实验，这类成果对推进理论及帮助教师应对日常教学问题确有直接用处，但难以想象单靠教师零星使用一两种记忆术口诀便能推动教与学实现广泛进步。教育心理学教材中汇集的短时实验、相关与描述研究只是思考日常教学问题的建议，不能回答教育者与政策制定者面临的重大项目选择问题。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 16)]]
 
 ---
 
@@ -80,7 +90,7 @@ updated: 2026-12-07
 > > [!metax-ma]- 4 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Hattie & Donoghue (2016) | Mnemonics | 107 | 580 | 107 | 0.50 |  |
+> > | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | Mnemonics | 107 | 580 | 107 | 0.50 |  |
 > > | Runyan (1987) | Mnemonic keyword recall program | 32 | 3,698 | 51 | 0.64 |  |
 > > | Mastropieri & Scruggs (1989) | Mnemonic keyword recall program | 19 | NA | 19 | 1.62 |  |
 > > | Kim, Kim, Lee, Park, Hong, & Kim (2008b) | Mnemonics | 8 | NA | 14 | 0.45 |  |
@@ -89,3 +99,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 以记忆术短时实验（Levin & Levin, 1990）为例说明微观教学技巧虽对日常教学有用，但无法替代整学年可复制项目的严格评估。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在[[Surface and Deep Learning|表层学习]]习得阶段综合 4 项[[Meta-analysis|元分析]]（80 项研究、171 个[[Effect Size|效应量]]），测得记忆术的平均效应量为 $d = 0.76$。

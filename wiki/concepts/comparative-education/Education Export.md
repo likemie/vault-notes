@@ -8,7 +8,7 @@ aliases:
 summary: "主权国家或教育机构将课程、学位、师资培训与教育科技等要素打包为商业产品面向国际市场有偿输出的跨国实践。在竞争国家与整合营销语境下，政策制定者借助 PISA 等测评声誉构建国家品牌与商业需求赤字，推动公立教育从福利公物向市场化出口资产重组，但伴生着优劣他者建构与不可证伪话术神话等伦理张力。"
 type: concept
 domain: "comparative-education"
-related_count: 51
+related_count: 52
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Critical Pedagogy]]"
   - "[[Alienation]]"
+  - "[[Pedagogical Relation]]"
   - "[[Variable]]"
   - "[[Problematisation]]"
   - "[[Operationalization]]"
@@ -79,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-08
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -186,7 +187,7 @@ updated: 2026-12-15
 > > - **[[Critical Pedagogy|批判教育学]]立场** 警告教育出口将民主平等的公物[[Alienation|异化]]为资本变现的特许商品，反向侵蚀了公共教育的道德制高点，并加剧了国内教育资源的阶层分化。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 391–393)]]
 >
 > > [!axis] 绝对优势营销 vs 等级化他者建构
-> > 争论出口营销中宣传绝对竞争优势对跨国教育关系的伦理冲击。
+> > 争论出口营销中宣传绝对竞争优势对跨国[[Pedagogical Relation|教育关系]]的伦理冲击。
 > >
 > > - **品牌建构立场** 强调借助最好等高辨识度标签能够迅速破除国际市场认知壁垒，吸引采购方信任。
 > > - **批判比较教育学立场** 指出标榜绝对优势必然伴生对低劣他者的居高临下建构，脱离了输入国具体的社会历史土壤，容易造成跨国政策盲目借用的制度灾难。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 8)]]

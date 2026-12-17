@@ -9,9 +9,9 @@ aliases:
 summary: "学习者在信息加工、理解建构与任务解决过程中为达成特定学习目标而采取的有意识、有计划的心智操作与行为规程；涵盖复述、精细加工、组织等认知策略，计划、监控与调节等元认知策略，以及资源管理与同伴互助策略。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 69
-related_level: 6
-related_stars: "💎💎"
+related_count: 80
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - learning-science
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Direct Instruction]]"
   - "[[Teaching for Understanding]]"
   - "[[Co-regulated Learning]]"
+  - "[[Student Self-Assessment]]"
   - "[[Peer Assessment]]"
   - "[[Scaffolding]]"
   - "[[Automaticity]]"
@@ -47,9 +48,14 @@ related_concepts:
   - "[[Reciprocal Teaching]]"
   - "[[Jigsaw]]"
   - "[[Graphic Organizer]]"
+  - "[[Alienation]]"
+  - "[[Success Criteria]]"
+  - "[[Deliberate Practice]]"
+  - "[[Strategy Monitoring]]"
   - "[[Cognitive Apprenticeship]]"
   - "[[Test-Based Accountability]]"
   - "[[Mind Mapping]]"
+  - "[[Decodification]]"
   - "[[Elaboration and Organization]]"
   - "[[Construct]]"
   - "[[Self-Regulated Learning]]"
@@ -59,6 +65,7 @@ related_concepts:
   - "[[Analytical Stance]]"
   - "[[Variable]]"
   - "[[Literature Review]]"
+  - "[[Heterogeneity]]"
   - "[[Mastery Learning]]"
   - "[[High-Stakes Testing]]"
   - "[[Epistemological Beliefs]]"
@@ -67,14 +74,17 @@ related_concepts:
 related_theories:
   - "[[Knowledge Integration]]"
   - "[[Knowledge Building Theory]]"
+  - "[[Hattie and Donoghue's Model of Learning]]"
   - "[[Path Dependence]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Classroom Observation]]"
   - "[[Causal Modeling]]"
-  - "[[Questionnaire]]"
   - "[[Effect Size]]"
+  - "[[Cohort Study]]"
+  - "[[Questionnaire]]"
   - "[[Meta-meta-analysis]]"
+  - "[[Standard Error]]"
 related_persons:
   - "[[John Hattie]]"
   - "[[Hilbert Meyer]]"
@@ -87,6 +97,7 @@ related_arguments:
   - "[[Argument_Hogan_2013_ROE]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Li_2012_Cambridge]]"
@@ -99,7 +110,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 > [!def] Learning Strategies
@@ -111,7 +122,7 @@ updated: 2026-12-12
 > - **边界** 学习策略不同于孤立的答题技巧或应试套路；它要求学习者具备对策略适用情境的元认知条件性知识（Conditional Knowledge），盲目套用固定规则而不加反思调适的行为不属于成熟的策略性学习。
 
 > [!citation-card] 教学引导向[[Learner Autonomy|自主学习]]策略的递进转化（[[Argument_Hogan_2013_ROE|Hogan et al., 2013]]）
-> 课堂教学规程与学生[[Surface and Deep Learning|深层学习]]策略呈现单向递进的因果依赖关系。[[Direct Instruction|显性直接教学]]与[[Teaching for Understanding|理解性教学]]构成了支撑[[Co-regulated Learning|共同调节学习]]策略（CRLS）的制度基础；结构方程模型证实，聚焦理解的教学对学生自主导向、自我评价与[[Peer Assessment|同伴评价]]策略产生高达 .73 至 .77 的直接效应，证实学生的策略习得必须依托前期教师的结构化示范与[[Scaffolding|脚手架]]搭建。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 91–92, 103)]]
+> 课堂教学规程与学生[[Surface and Deep Learning|深层学习]]策略呈现单向递进的因果依赖关系。[[Direct Instruction|显性直接教学]]与[[Teaching for Understanding|理解性教学]]构成了支撑[[Co-regulated Learning|共同调节学习]]策略（CRLS）的制度基础；结构方程模型证实，聚焦理解的教学对学生自主导向、[[Student Self-Assessment|自我评价]]与[[Peer Assessment|同伴评价]]策略产生高达 .73 至 .77 的直接效应，证实学生的策略习得必须依托前期教师的结构化示范与[[Scaffolding|脚手架]]搭建。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 91–92, 103)]]
 >
 > *Classroom teaching strategies and student learning strategies form a hierarchical sequence: teaching for understanding directly supports co-regulated learning strategies... while the latter requires substantial cognitive scaffolding.*
 
@@ -199,6 +210,14 @@ updated: 2026-12-12
 
 ---
 
+> [!concept-proposition] 命题五｜学习策略的效力取决于其在“表层—深层—迁移”学习周期中的实施阶段
+> **阶段适配与学科嵌入原则** 阐明孤立排列策略平均[[Effect Size|效应量]]的局限性，强调学习策略必须依据知识习得与巩固的不同阶段匹配使用，并直接嵌入具体学科教学内容中教授。
+
+> [!claim] [[John Hattie|Hattie, J.]], & Donoghue, G. M.
+> **阶段差[[Alienation|异化]]效用与条件性知识** 综合 228 项元分析（301 项效应、18,956 项研究）发现，学习策略对学业成就的总体平均效应量为 0.53，但各类策略在不同学习阶段呈现显著分化：预学习阶段明确[[Success Criteria|成功标准]]（$d = 0.55$）为组织知识提供框架；表层习得期以整合先备知识、提纲转换与记忆术为主（$d = 0.63$），表层巩固期则依赖[[Deliberate Practice|刻意练习]]、复述与反馈接收（$d = 0.57$）；深层习得期转向精细加工、[[Strategy Monitoring|策略监控]]与元认知策略（$d = 0.57$），深层巩固期以同伴求助、课堂讨论与自我提问为核心（$d = 0.53$）；迁移阶段则重在识别新旧情境的异同（$d = 1.09$）。脱离学科内容开设独立“学习技巧课”往往收效甚微，策略训练须嵌入学科教学并同步传授陈述性、程序性与条件性知识。[[Argument_Hattie_2016_npjSL|(Hattie & Donoghue, 2016)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
@@ -206,11 +225,17 @@ updated: 2026-12-12
 > | **阶梯依赖命题** | 共同调节与深层学习策略的行使高度依附于前期教师理解性支架 | 课堂教学法整合、[[Cognitive Apprenticeship\|认知学徒制]]建构 | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] |
 > | **制度塑形命题** | 高利害[[Test-Based Accountability\|考试问责]]迫使师生优先选择表层步骤演练，抑制深层策略发育 | 选拔性评价体系、课程与评价社会学 | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] |
 > | **合作协同命题** | 小组协作需配合专门合作策略、即时提问摘要指导与元认知调节方能释放增值效应 | [[Cooperative Learning\|合作学习]]课堂、[[Reciprocal Teaching\|互惠教学]]与小组讨论 | [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]]; Köller et al. |
+> | **阶段适配命题** | 策略效力随成功标准、表层习得/巩固、深层习得/巩固与迁移阶段而分化，须嵌入学科教授 | [[Hattie and Donoghue's Model of Learning\|哈蒂与多诺霍学习模型]]及跨阶段教学设计 | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] |
 
 ---
 
 > [!case] 合作课堂中认知策略与元认知支架的同步嵌入
 > 在探讨[[Cooperative Learning|合作学习]]为何需要专业设计时，[[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, pp. 83–84, 86)]] 综合高校小组实证与德语教学论证据指出：单纯把学生按组就座难以自动触发策略性加工；教师须一方面在独学阶段引入[[Mind Mapping|思维导图]]或[[Concept Mapping|概念图]]等组织工具梳理表层材料，另一方面在[[Reciprocal Teaching|互惠教学]]（$d = 0.74$）和[[Jigsaw|拼图法]]的配对与小组交流环节即时示范如何发问与摘要要点，并依托[[Metacognition|元认知]]策略（哈蒂排名第 13，$d = 0.67$）引导学生检验小组结论的合理性，从而达成方法能力与学科理解的同步增长。
+>
+---
+
+> [!case] 孤立工作记忆训练的零远迁移与适应性求助的课堂条件
+> [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] 通过两个实证案例揭示了策略使用脱离语境与缺乏条件性知识时的局限：其一，自适应工作记忆训练程序 CogMed（每日训练 30–40 分钟、持续 25 天）在商业团队汇总的 43 项研究中取得超过 $0.70$ 的短时效应，但针对 21 项长期[[Cohort Study|追踪研究]]的独立元分析显示，约 9 个月随访时增益并未维持，且对数学、阅读、词语[[Decodification|解码]]与算术的远迁移效应为零；其二，在深层巩固阶段的同伴求助中（总体 $d = 0.83$），若缺乏教师引导，学生容易从同伴处获取错误信息（Nuthall, 2007），而青少年早期旨在获取解释的“适应性求助”下降、直接索要答案的“权宜性求助”上升则伴随学业成绩下滑（Ryan & Shin, 2011）。这表明策略教学必须嵌入学科内容与支持性课堂结构之中。
 
 ---
 
@@ -221,6 +246,7 @@ updated: 2026-12-12
 > - **2009 年 — 可见学习元分析确立策略教学核心地位** 约翰·哈蒂（John Hattie）在《[[Visible Learning|可见的学习]]》中综合数十项元分析，确立教授学习策略具有 $d = 0.72$ 的显著加速效应。
 > - **2013 年 — 结构方程实证确证与应试制度挤压揭示** [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] 基于大规模中小学课堂编码与 SEM 建模，实证确证共同调节学习策略对教师理解性教学的强[[Path Dependence|路径依赖]]（$\beta = .73 \sim .77$），同时量化揭示了高利害考试对高阶策略的现实挤压。
 > - **2014 — 合作学习中的方法与元认知策略协同阐释，以及个别化与历史教学中的策略自觉** [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 梳理德译本中元认知策略（$d = 0.67$）作为激活型教学的核心位置；[[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 127, 129)]] 将“引导觉察实际运用的学习策略”纳入[[Individualised Instruction|个别化教学]]专属脚手架，并倡导借助简短元教学对话激发策略自觉；[[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, pp. 80, 82–86)]] 系统论证学习策略能力既是合作学习的四大目标维度之一，也是决定小组合作超越表面喧闹的关键机制；[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014, pp. 113–114)]] 则结合[[History Didactics|历史教学论]]指出练习唯有嵌入情境化学习策略才具实效，呼吁打破教法套路陷阱并补齐历史学科练习效果研究空白。
+> - **2016 年 — 阶段化学习策略综合与概念模型提出** [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] 整合 228 项元分析构建[[Hattie and Donoghue's Model of Learning|哈蒂与多诺霍学习模型]]，将 400 余种学习策略映射至输入产出（技能、意愿、热情）、成功标准及表层—深层—迁移阶段，论证策略效力随学习阶段与习得/巩固进程分化。
 
 ---
 
@@ -292,6 +318,7 @@ updated: 2026-12-12
 > |---|---|---|---|---|---|---|
 > | Hattie (2009); Dignath et al. (2008) | 国际中小学学生群体 | 元分析[[Literature Review\|文献综述]] | 学习策略与自我调节策略训练 | 综合加权平均效应量 $d = 0.70 \sim 0.74$（复合适用于认知+元认知策略训练） | — | 见上方 MetaX 22 项一阶元分析细目；复合策略显著优于孤立技巧 |
 > | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] | 新加坡中小学核心学科大规模课堂调查与编码 | 大规模问卷与课堂编码及结构方程模型（SEM） | 理解性教学、共同调节学习策略（CRLS）、步骤操练、探究研讨、自主调节与互评 | 理解性教学对 CRLS 直接路径系数 $\beta = 0.73 \sim 0.77$；步骤操练均分 $3.65\text{–}3.69$；探究研讨均分 $2.87\text{–}2.97$；自主调节与互评均分 $2.80\text{–}2.92$ | SEM 路径高显著 | 高利害考试问责生态显著挤压高阶学习策略的课堂出现频次 |
+> | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | 4 个元分析库，228 项元分析（18,956 项研究，1,100 万–2,000 万名学生） | 二阶[[Meta-meta-analysis\|元综合]] | 各学习模型阶段的策略效应量（成功标准、表层/深层习得与巩固、迁移、输入与环境） | 总体平均效应量 $0.53$（301 项效应）；迁移 $1.09$；技能 $0.75$；表层习得 $0.63$；表层巩固 $0.57$；深层习得 $0.57$；成功标准 $0.55$；深层巩固 $0.53$；意愿 $0.48$；热情 $0.34$；环境 $0.17$ | 仅报告各维度均值与部分[[Standard Error\|标准误]]，未报告统一[[Heterogeneity\|异质性]]检验 | 仅针对学业成就产出；同一策略在不同学习阶段效应差异显著 |
 
 ---
 
@@ -311,6 +338,7 @@ updated: 2026-12-12
 > | [[Concept Mapping]] | 概念 | 作为合作学习独学打底与信息整合阶段的核心图形组织策略工具。 |
 > | [[Individualised Instruction]] | 概念 | 迈耶将“引导觉察实际运用的学习策略”列为其六项深层脚手架之一的个别化教学路径。 |
 > | [[Visible Learning]] | 概念 | 将学习策略（$d = 0.67 \sim 0.72$）标定为激活型教学核心要素的宏观元分析模型。 |
+> | [[Hattie and Donoghue's Model of Learning]] | 理论 | 将学习策略映射至技能、意愿、热情与表层—深层—迁移阶段的动态概念框架。 |
 > | [[John Hattie]] | 人物 | 在[[Meta-meta-analysis\|二阶元分析]]中量化学习策略与元认知策略高促学效应的代表学者。 |
 > | [[Ewald Terhart]] | 人物 | 梳理元认知策略作为激活型高成效教学代表实践（$d = 0.67$）的德国教育学者。 |
 > | [[Hilbert Meyer]] | 人物 | 主张通过个别化脚手架与元教学对话唤醒学生既有学习策略意识（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
@@ -326,3 +354,4 @@ updated: 2026-12-12
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 论述学习策略作为合作学习四大整合能力之一，剖析专门合作策略与即时提问摘要指导对小组增效的决定作用（pp. 80, 82–86）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 结合历史教学论阐明练习须嵌入情境化学习策略方能生效，揭示该领域长期忽视练习效果研究的空白（pp. 113–114）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 127, 129)]] — 将“引导觉察实际运用的学习策略”设为个别化教学深层脚手架，并倡导借助简短元教学对话促发策略自觉。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 整合 228 项元分析提出学习策略概念模型，论证策略有效性取决于学习周期阶段与习得/巩固进程，并主张将策略嵌入学科教学。

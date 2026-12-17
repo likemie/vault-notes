@@ -7,7 +7,7 @@ aliases:
 summary: "区分学生在具体任务中采用的表层与深层学习方式，强调学习取向由学习意图、知识基础、任务活动、课程结构与评估情境共同塑造"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 62
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -35,23 +35,25 @@ related_concepts:
   - "[[Concept Mapping]]"
   - "[[Metacognition]]"
   - "[[Necessary and Sufficient Conditions]]"
+  - "[[Working Memory]]"
+  - "[[Deliberate Practice]]"
+  - "[[Automaticity]]"
   - "[[Educative Conceptual Change]]"
   - "[[Constructive Alignment]]"
   - "[[Assessment Backwash]]"
   - "[[Paradox of the Chinese Learner]]"
   - "[[Student Learning Research]]"
+  - "[[Learning Strategies]]"
+  - "[[Alienation]]"
   - "[[Learning Progression]]"
-  - "[[Working Memory]]"
-  - "[[Automaticity]]"
   - "[[Heterogeneity]]"
   - "[[Dependent Variable]]"
+  - "[[Academic Achievement]]"
   - "[[Chinese Learner]]"
   - "[[Dynamic Assessment]]"
-  - "[[Academic Achievement]]"
   - "[[Epistemology]]"
   - "[[Student Engagement]]"
   - "[[Structured Teaching]]"
-  - "[[Learning Strategies]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Visible Learning]]"
 related_theories:
@@ -60,6 +62,7 @@ related_theories:
   - "[[Dynamic Knowledge and Learning Model]]"
   - "[[Creative Problem Solving]]"
   - "[[Popper's Three Worlds Theory]]"
+  - "[[Hattie and Donoghue's Model of Learning]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
@@ -78,6 +81,7 @@ related_arguments:
   - "[[Argument_McPhail_2023_JCS]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
   - "[[Argument_Hattie_2015_Paideia]]"
   - "[[Argument_Qvortrup_2015_Paideia]]"
   - "[[Argument_Wu_Peng_2025_RED]]"
@@ -180,6 +184,9 @@ updated: 2026-12-17
 
 > [!claim] Kremers, T.
 > **[[Cooperative Learning|合作学习]]分阶段整合表层识记与深层理解** 托马斯·克雷默斯（Thomas Kremers）援引[[John Hattie|哈蒂]]（Hattie, 2013, p. 34）阐明，高效的[[Cooperative Learning|合作学习]]之所以能够兼顾基础巩固与认知深度，在于其达成了表层学习与深层学习的平衡：学生先在个体独立学习环节以偏记忆复现的方式扎实掌握基础信息，随后借助[[Graphic Organizer|图形组织器]]（如[[Mind Mapping|思维导图]]、[[Concept Mapping|概念图]]）在配对与小组对话中贯通关联并迈向更高理解层次，而适切的[[Metacognition|元认知]]策略正是促成从表层吸纳向深层建构转化的[[Necessary and Sufficient Conditions|必要条件]]。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 86)]]
+>
+> > [!claim] Hattie, J., & Donoghue, G. M.
+> **习得与巩固双亚阶段及先备知识门槛** 哈蒂与格雷戈里·多诺霍（Gregory M. Donoghue）在表层与深层学习内部进一步区分“习得”（进入[[Working Memory|短时工作记忆]]）与“巩固”（通过[[Deliberate Practice|刻意练习]]、间隔复述或同伴互教转入长时记忆并实现[[Automaticity|自动化]]）两个亚阶段。当学生尚未通过表层学习积累足够学科概念与自动化图式时，过早采用[[Problem-Based Learning|基于问题的学习]]（11 项元分析、509 项研究平均效应量仅为 $d = 0.15$）或错误探索策略（以表层记忆为目标时平均效应量为 $-0.15$，而在深层与远迁移任务中则达到 $0.80$）会迫使新手采取从未知倒推的逆向推理并产生更多错误。[[Argument_Hattie_2016_npjSL|(Hattie & Donoghue, 2016)]]
 
 ---
 
@@ -220,6 +227,7 @@ updated: 2026-12-17
 > - **2000–2012 — 跨文化研究扩展与综合** [[Argument_Li_2012_Cambridge\|Dahlin & Watkins (2000, as cited in Li, 2012, pp. 86–87)]] 对重复功能的中英比较，以及 [[Argument_Li_2012_Cambridge|Li (2012, pp. 82–89)]] 对[[Paradox of the Chinese Learner\|中国学习者悖论]]研究的系统整理，进一步表明学习行为必须放在文化信念和完整过程顺序中解释。
 > - **2009–2015 — [[Research Synthesis|证据综合]]与结果层次** Hattie 把表层知识、深层理解和迁移纳入教学影响的讨论，同时承认大量研究与课堂测量偏向表层结果。教学研究因而要追问不同层次之间何时转换，单纯比较方法名称无法回答这个问题。[[Argument_Hattie_2015_Paideia\|Hattie (2015b, pp. 18–19)]]；[[Argument_Hattie_2015_SOTLP\|Hattie (2015a, pp. 80, 84–85)]]
 > - **2015 — 动态知识模型的修正** Qvortrup 指出，单一的学习结果会掩盖表层、深层和概念理解之间的差异。[[Dynamic Knowledge and Learning Model\|动态知识与学习模型]]把知道什么、知道如何使用、知道为何如此及知识边界理解为相互作用的层次。[[Argument_Qvortrup_2015_Paideia\|Qvortrup (2015, pp. 27–32)]]
+> - **2016 — 习得与巩固双亚阶段及 228 项元分析综合** Hattie 与 Donoghue 进一步在表层和深层学习内部区分“习得”与“巩固”亚阶段，并以 228 项元分析的二阶综合检验各阶段[[Learning Strategies|学习策略]]的差[[Alienation|异化]]效应，解释了过早推行高阶探究失效的认知原因。[[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]]
 > - **2023 — 课程连贯性的扩展** McPhail et al. 将深层学习落实为概念知识与应用知识之间可说明的连接，进一步把学习取向问题转化为课程知识选择与组织问题。[[Argument_McPhail_2023_JCS\|McPhail et al. (2023, pp. 4–16)]]
 > - **2025 — [[Learning Progression|学习进阶]]三阶段与[[Working Memory|工作记忆]][[Automaticity|自动化]]的整合** [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] 结合哈蒂学习科学视角与 [[SOLO Taxonomy|SOLO]] 分类法，将表层学习（单点/多点结构）、深度学习（关联结构）与迁移学习（抽象拓展结构）整合为从工作记忆组块化到[[Creative Problem Solving|创造性问题解决]]的连续进阶路径，强调表层技能自动化是深度学习的前提条件。
 
@@ -236,6 +244,11 @@ updated: 2026-12-17
 > | [[Argument_Hattie_2015_SOTLP\|Henk & Stahl (1985, as cited in Hattie, 2015b, p. 84)]] | <span class="mx-bar ef-bar" title="Cohen's d 1.56"><span class="b28"></span></span>1.56 | — | Cohen's d；模型未报告 | 未报告 | 复习同一批笔记后的学习结果 | — | 所读文本未评级；结果表明后续加工的效果高于单纯记录，但测量层次未说明 |
 > | [[Argument_Hattie_2015_SOTLP\|Hattie (2015a)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.08"><span class="b2"></span></span>0.08 | — | Cohen's d；二级综合模型未报告 | 各元分析结果约为 −0.30 至 0.32；未报告正式异质性指标 | [[Problem-Based Learning\|问题本位学习]]的总体学习结果 | 9 项元分析 / N 未报告 | 所读文本未评级；平均值混合了知识获取、技能、评估结果和不同学段 |
 > | [[Argument_Hattie_2015_SOTLP\|Dochy et al. (2003, as cited in Hattie, 2015b, p. 86)]] | <span class="mx-bar ef-bar neg" title="Cohen's d −0.79"><span class="b16"></span></span>−0.79 | — | Cohen's d；模型未报告 | 未报告 | 问题本位学习中的知识获取 | — | 所读文本未评级；说明缺乏事实基础时的风险，不能推出问题本位学习普遍无效 |
+> | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.63"><span class="b13"></span></span>0.63 | — | Cohen's d；二级综合模型未报告 | 未报告 | 表层习得阶段学习策略对[[Academic Achievement\|学业成就]]的效应 | 26 项元分析 / 935 项研究 | 所读文本未评级；整合 4 个元分析来源 |
+> | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.57"><span class="b11"></span></span>0.57 | — | Cohen's d；二级综合模型未报告 | 未报告 | 表层巩固阶段学习策略对学业成就的效应 | 71 项元分析 / 3,366 项研究 | 所读文本未评级；整合 4 个元分析来源 |
+> | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.57"><span class="b11"></span></span>0.57 | — | Cohen's d；二级综合模型未报告 | 未报告 | 深层习得阶段学习策略对学业成就的效应 | 14 项元分析 / 1,066 项研究 | 所读文本未评级；整合 4 个元分析来源 |
+> | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.53"><span class="b11"></span></span>0.53 | — | Cohen's d；二级综合模型未报告 | 未报告 | 深层巩固阶段学习策略对学业成就的效应 | 58 项元分析 / 2,885 项研究 | 所读文本未评级；整合 4 个元分析来源 |
+> | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | <span class="mx-bar ef-bar" title="Cohen's d 1.09"><span class="b22"></span></span>1.09 | — | Cohen's d；二级综合模型未报告 | 未报告 | 迁移阶段学习策略对学业成就的效应 | 3 项元分析 / 110 项研究 | 所读文本未评级；整合 4 个元分析来源 |
 
 这些[[Effect Size|效应量]]没有直接测量统一的深层学习结果。Hattie 指出，大量研究依赖表层学习指标。因此，表格适合说明教学活动与后续加工的差异，不能单凭数值证明学生已经形成概念理解或迁移能力。[[Argument_Hattie_2015_Paideia|Hattie (2015b, pp. 18–19)]]；[[Argument_Qvortrup_2015_Paideia|Qvortrup (2015, pp. 27–29)]]
 
@@ -277,6 +290,11 @@ updated: 2026-12-17
 > [[Chinese Learner\|中国学习者]]研究提醒研究者，不要把安静、重复和背诵直接判为表层学习。[[Argument_Li_2012_Cambridge\|Marton et al. (1996, as cited in Li, 2012, pp. 86–87)]] 发现，学习者可能先准确记住材料，再通过持续回看形成对内容的整体理解。[[Argument_Li_2012_Cambridge\|Dahlin & Watkins (2000, as cited in Li, 2012, pp. 86–87)]] 的中英比较显示，英国学生较常把重复当作记忆检查，中国学生较常用重复形成更深印象；前者较容易把理解描述为突然领会，后者更强调长期的心智投入和逐步积累。
 >
 > [[Argument_Li_2012_Cambridge\|Li (2012, pp. 87–88)]] 转述的 Pratt et al. 四步过程进一步说明了这种顺序。学习者先记忆新材料，再理解其意图与含义，随后将知识应用于具体情境，最后质疑和修正原有材料。前三步可能包含长时间的独自练习，第四步才明显表现为公开讨论。教师若只以即时发言判断投入，可能把仍在组织知识的学生误判为被动。过程最终若没有进入联系、应用和反思，重复仍可能停在表层。
+>
+---
+
+> [!case] 案例四：医学教育问题本位学习与错误探索的阶段反转
+> [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] 剖析了两组体现表层与深层阶段门槛的实证案例。首先，11 项关于[[Problem-Based Learning|基于问题的学习]]（509 项研究）的元分析平均效应量仅为 $d = 0.15$，其中 4 项来自医学一年级；在缺乏足够表层学科知识时，新手被迫采用从未知倒推已知的逆向推理（backward reasoning），在解题中添加无关信息并固化错误（Albanese & Mitchell, 1993; Walker & Leary, 2009），唯有随年级升高与知识结构分化完善后转向正向推理，PBL 效应量才逐步提高。其次，Keith and Frese (2008) 的错误管理训练元分析显示，让学生探索错误与迷思概念在以表层记忆为目标时平均效应量为 $-0.15$，但在以深层理解与远迁移为目标时则达到 $0.80$。这证明高阶策略的成效依赖于前期表层知识的充分巩固。
 
 ---
 
@@ -294,6 +312,7 @@ updated: 2026-12-17
 > | [[Metacognition]] | 概念 | 调控学生从表层事实吸纳转向深层结构建构的关键策略机制。 |
 > | [[Curriculum Design Coherence Model]] | 理论 | 将深层学习具体化为命题知识与应用知识之间的显性连贯连接。 |
 > | [[Dynamic Knowledge and Learning Model]] | 理论 | 区分事实、操作、意义与边界多层知识，反思单一[[Academic Achievement\|学业成就]]指标化简。 |
+> | [[Hattie and Donoghue's Model of Learning]] | 理论 | 在表层与深层学习内部区分习得与巩固亚阶段，解释阶段匹配与先备知识门槛。 |
 > | [[John Biggs]] | 人物 | 提出建构性对齐理论与表层/深层学习取向的教学[[Analytic Framework\|分析框架]]。 |
 > | [[John Hattie]] | 人物 | 探讨表层与深层知识在教学干预中的分期与进阶衔接机制。 |
 
@@ -312,5 +331,6 @@ updated: 2026-12-17
 > - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 结合工作记忆组块化与 SOLO 分类法构建表层—深度—迁移学习三阶段对照框架，论证表层自动化对[[Higher-Order Thinking Skills|高阶思维]]与协作探究的基础支撑。
 > - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将[[Visible Learning|可见的学习]]三阶段学习周期（表层、深层、迁移学习）分别对应任务、过程与自我调节三层面反馈，阐明反馈层级须随学习阶段动态迁移。
 > - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 梳理哈蒂借助波普尔三个世界将学业成就分为表层、深层与建构性学习的理论整合，以及[[Georg Friedrich Meier|迈尔]]对表层与深层教学因素支架依赖关系的拆解。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 提出包含表层习得/巩固、深层习得/巩固与迁移的概念学习模型，通过 228 项元分析解释表层知识积累对高阶探究与迁移的基础支撑作用。
 
 ---

@@ -10,7 +10,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 12
+fact_related_count: 11
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -34,8 +34,7 @@ related_theories:
   - "[[Social Capital Theory]]"
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Charles Taylor]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
@@ -44,13 +43,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
 
 > [!claim] 核心定位
-> 克拉伦登公学（Clarendon Schools）是指英国克拉伦登委员会（Clarendon Commission）划定的九所最顶尖的传统私立大公学（Public Schools），包括威斯敏斯特公学（Westminster School）、拉格比公学（Rugby School）、查特豪斯公学（Charterhouse）、伊顿公学（Eton）、圣保罗公学（St. Paul's）与麦钱特[[Charles Taylor|泰勒]]斯公学（Merchant Taylor's）等，以极高的社会资本与[[Symbolic Capital|符号资本]]存量在英国精英再生产及[[Transnational Education|跨国教育]]输出中占据核心地位。[[Argument_Bunnell_2019_Emerald_Ch03|(Bunnell, 2019, Ch. 3, pp. 82–83)]]
+> 克拉伦登公学（Clarendon Schools）是指英国克拉伦登委员会（Clarendon Commission）划定的九所最顶尖的传统私立大公学（Public Schools），包括威斯敏斯特公学（Westminster School）、拉格比公学（Rugby School）、查特豪斯公学（Charterhouse）、伊顿公学（Eton）、圣保罗公学（St. Paul's）与麦钱特泰勒斯公学（Merchant Taylor's）等，以极高的社会资本与[[Symbolic Capital|符号资本]]存量在英国精英再生产及[[Transnational Education|跨国教育]]输出中占据核心地位。[[Argument_Bunnell_2019_Emerald_Ch03|(Bunnell, 2019, Ch. 3, pp. 82–83)]]
 
 > [!org-context] 机构背景
 > - **成员构成** 共包含九所历史悠久的英国精英私立公学，是英国本土等级最高的传统私立中学群体。

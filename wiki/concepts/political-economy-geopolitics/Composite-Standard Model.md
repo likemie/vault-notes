@@ -8,7 +8,7 @@ aliases:
 summary: "演化经济学与路径依赖理论中用以解释复杂技术与制度系统如何演化锁定的核心模型；由 Taylor Boas 提出，将系统解构为底层的核心复合标准与上层的外围简单标准，揭示外围图层越繁荣（高厚度商），底层核心标准的转换成本与报酬递增效应越高，从而将整个系统推向不可逆路径锁定的因果机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 11
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,7 +29,6 @@ related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
-  - "[[Charles Taylor]]"
   - "[[Jeroen van der Heijden]]"
   - "[[Kathleen Thelen]]"
 related_facts: []
@@ -38,13 +37,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Composite-Standard Model
-> [[Evolutionary Economics|演化经济学]]、科技政策与[[Path Dependence|路径依赖]]理论中用以解释复杂技术协议与大型制度系统连续性机制的核心模型；由政治学者[[Charles Taylor|泰勒]]·博阿斯（Taylor Boas, 2007）系统提出。该模型将复杂系统划分为底层的“核心复合标准”（Composite Standard，如互联网 TCP/IP 协议）与建构于其上的“外围简单标准序列”（Simple Standards，如电子邮件、网页浏览与文件传输协议）；核心标准为外围应用提供通用基础平台，外围应用的繁荣叠加（博阿斯称之为“厚度商”，Thickness Quotient）虽然在表面上呈现出活跃的图层累加，但由于外围构件必须依赖底层核心运作，这一过程不仅没有改变核心规则，反而呈指数级推高了全系统的迁移转换成本，将核心标准彻底锁死。（Boas, 2007; [[Argument_VanDerHeijden_2011_Politics|Van der Heijden, 2011, p. 13]]）
+> [[Evolutionary Economics|演化经济学]]、科技政策与[[Path Dependence|路径依赖]]理论中用以解释复杂技术协议与大型制度系统连续性机制的核心模型；由政治学者泰勒·博阿斯（Taylor Boas, 2007）系统提出。该模型将复杂系统划分为底层的“核心复合标准”（Composite Standard，如互联网 TCP/IP 协议）与建构于其上的“外围简单标准序列”（Simple Standards，如电子邮件、网页浏览与文件传输协议）；核心标准为外围应用提供通用基础平台，外围应用的繁荣叠加（博阿斯称之为“厚度商”，Thickness Quotient）虽然在表面上呈现出活跃的图层累加，但由于外围构件必须依赖底层核心运作，这一过程不仅没有改变核心规则，反而呈指数级推高了全系统的迁移转换成本，将核心标准彻底锁死。（Boas, 2007; [[Argument_VanDerHeijden_2011_Politics|Van der Heijden, 2011, p. 13]]）
 
 > [!concept-lens] 概念透镜
 > - **含义** 解构“核心—外围”复合架构中外围创新繁荣反向加固底层核心的非对称因果机制。
@@ -115,7 +114,7 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 复合标准模型概念演进
-> - **1985–1989 — 报酬递增与[[Path Dependence|技术锁定]]数学模型奠基** 保罗·戴维与布莱恩·阿瑟（David, 1985; Arthur, 1989）建立经典路径依赖[[Analytic Framework|分析框架]]。
+> - **1985–1989 — 报酬递增与[[Path Dependence|技术锁定]]数学模型确立** 保罗·戴维与布莱恩·阿瑟（David, 1985; Arthur, 1989）建立经典路径依赖[[Analytic Framework|分析框架]]。
 > - **2007 — 博阿斯正式建立复合标准模型** 泰勒·博阿斯发表经典文章，将互联网 TCP/IP 与应用层标准形式化为复合标准模型，提出厚度商概念。[[Argument_VanDerHeijden_2011_Politics|(Van der Heijden, 2011, p. 13)]]
 > - **2011 — [[Jeroen van der Heijden|范德海登]]学术史反思与边界界定** 范德海登（[[Argument_VanDerHeijden_2011_Politics|Van der Heijden, 2011]]）通过系统[[Document|文献]]考证，指出博阿斯将该模型与[[Institutional Layering|制度层叠]]相挂钩属于概念错置，确立其作为路径依赖与制度再生产典型[[Paradigm|范式]]的真实定位。[[Argument_VanDerHeijden_2011_Politics|(Van der Heijden, 2011, pp. 13–14)]]
 
@@ -123,7 +122,7 @@ updated: 2026-12-13
 
 > [!debates] 学术争议
 > 
-> > [!axis] 底层绝对锁定与外围倒逼脱钩的演化可能性
+> > [!axis] 底层绝对锁定与外围触发脱钩的演化可能性
 > > 争论聚焦于高厚度商是否必然导致底层永久刚性锁定，抑或外围创新能够积累到某一临界点实现底层架构的模块化脱钩。
 > > 
 > > - **刚性锁定派（Boas, 2007）** 强调网络外部性与转换成本具有天然垄断性，外围越繁荣，底层被替代的概率越趋近于零。

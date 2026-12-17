@@ -8,7 +8,7 @@ aliases:
 summary: "教师与学生在教学活动前共同明确的核心认知理解与概念迁移目标；但在新泰勒主义问责与循证政策规训下，原本指向深层认知建构的学习意图容易异化为形式主义的白板打卡与管理监控指标。"
 type: concept
 domain: "curriculum"
-related_count: 53
+related_count: 52
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -60,7 +60,6 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Hans-Joachim von Olberg]]"
   - "[[Hilbert Meyer]]"
-  - "[[Charles Taylor]]"
 related_facts:
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[NZ Curriculum Refresh 2021-2026]]"
@@ -82,7 +81,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 > [!def] Learning Intentions
@@ -196,7 +195,7 @@ updated: 2026-12-15
 > |---|---|---|---|
 > | **命题一：认知透明与概念深化** | 显性共享学习意图能打破学生对任务外在形式的盲目依赖，激活深层因果理解 | 单元教学初始设计、探究任务解构 | Clarke, Timperley, & Hattie (2003) |
 > | **命题二：形成性反馈基准坐标** | 学习意图为识别[[Learning Gap\|学习差距]]与制定下一步教学行动提供首要参照基准，须结合教学内容结构化补齐教学论根基 | [[Teacher Questioning\|课堂提问]]、备课目标分析与形成性反馈循环 | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]；[[Argument_VonOlberg_2014_GeneralDidactics\|von Olberg (2014)]]；[[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
-> | **命题三：管理主义清单异化** | 政策刚性推行将学习意图降格为课前白板打卡，滋生表演性合规与专业[[Cognitive Deskilling\|去技能化]] | 维州 HITS 落地、新[[Charles Taylor\|泰勒]]主义巡课、教师专业自主权批判 | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]；[[Argument_Lilley_2022_TeacherExpertise\|Lilley (2022)]] |
+> | **命题三：管理主义清单异化** | 政策刚性推行将学习意图降格为课前白板打卡，滋生表演性合规与专业[[Cognitive Deskilling\|去技能化]] | 维州 HITS 落地、新泰勒主义巡课、教师专业自主权批判 | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]；[[Argument_Lilley_2022_TeacherExpertise\|Lilley (2022)]] |
 > | **命题四：意向性置换与主体放逐** | 目标神圣化逻辑将学习窄化为机械控制，以心理学变量替换学生探索生活世界的主体意向 | 可见学习哲学批判、教育合法性危机反思 | [[Argument_Nielsen_2021_IRTP\|Nielsen and Klitmøller (2021b)]] |
 
 ---
@@ -206,7 +205,7 @@ updated: 2026-12-15
 > - **2003–2005 — 概念界定与可见学习吸纳** 克拉克、廷珀利与[[John Hattie|哈蒂]]（Clarke, Timperley, & Hattie, 2003; [[Argument_Hattie_2005_ACER|Hattie, 2005]]）在[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]中系统阐释 Learning Intentions，明确将其与任务完成区分开来，作为可见学习模型中“清晰教学”（[[Teacher Clarity]]）的关键实施路径。
 > - **2016–2019 — 商业培训与跨国扩张** 伴随 [[Corwin Press|Corwin]] 出版社对 [[Visible Learning Branding and Global Influences|Visible Learningplus]] 的推广，学习意图与[[Success Criteria|成功标准]]被打包为全球教师培训认证的标准操作程序（SOP），成为各国[[Evidence-Based Teaching|循证教学]]改革的通用术语。
 > - **2020–2021 — 统计审查与[[Technical Rationality|技术理性]]哲学批判** 奥康纳（[[Argument_OConnor_2020_AJLL|O'Connor, 2020]]）从统计学角度揭示可见学习证据筛选偏倚；尼尔森与克利特默勒（[[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）深入教育哲学层面，指出哈蒂体系将学习意图作为不容置疑的封闭终点，以既定目标神圣化教学手段，用心理学操作[[Variable|变量]]（[[Self-Efficacy|自我效能感]]、自我动机等）置换了学生探问生活世界意义的主体[[Intentionality|意向性]]。
-> - **2022–2023 — 政策制度化困境与新[[Charles Taylor|泰勒]]主义批判** 澳大利亚维州将学习意图作为 [[Victorian HITS and Literacy Toolkit|HITS]] 刚性指标后，基层遭遇白板打卡与行政扣分的形式主义困境；约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）综合一线实证（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]; Wescott, 2022）从政治经济学角度展开批判，揭露技术清单对教师[[Professional Judgment|专业判断]]的剥夺。
+> - **2022–2023 — 政策制度化困境与新泰勒主义批判** 澳大利亚维州将学习意图作为 [[Victorian HITS and Literacy Toolkit|HITS]] 刚性指标后，基层遭遇白板打卡与行政扣分的形式主义困境；约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）综合一线实证（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]; Wescott, 2022）从政治经济学角度展开批判，揭露技术清单对教师[[Professional Judgment|专业判断]]的剥夺。
 
 ---
 

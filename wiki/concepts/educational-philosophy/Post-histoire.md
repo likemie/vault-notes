@@ -45,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
@@ -82,15 +82,15 @@ updated: 2026-12-14
 ---
 
 > [!concept-proposition] 命题一｜后历史诊断揭示了艺术风格自由背后的规范性真空与真理[[Epoché|悬置]]
-> **自由与标准的内在张力**
+> **自由与标准的内在张力** 艺术摆脱内容与风格的必然序列后，若缺乏评判单件作品成败的规范性原则，绝对自由便会模糊艺术与媚俗的界线。
 
 > [!claim] Hammermeister, K.
-> **风格自由对真理理论的依赖** 盖伦的后历史诊断虽然准确捕捉了 19 世纪以来多种风格共时并存的历史现象，却未能解决艺术评判的规范性尺度问题。当艺术进入怎么都行的后历史状态时，若缺乏坚实的真理哲学维度与诠释学支撑，艺术与商业庸俗作品之间的界限便会趋于瓦解。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 103)]]
+> **风格自由对真理理论的依赖** 盖伦的后历史诊断虽然准确捕捉了 19 世纪以来多种风格共时并存的历史现象，却未能解决艺术评判的规范性尺度问题。当艺术进入怎么都行的后历史状态时，若缺乏坚实的真理哲学维度与诠释学支撑，艺术与媚俗（kitsch）之间的界限便会趋于瓦解。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 103)]]
 
 ---
 
 > [!concept-proposition] 命题二｜当代后历史美学在感官泛化与孤立沉默间摇摆，暴露出自律无根的深层危机
-> **自律无根与当代两难**
+> **自律无根与当代两难** 当代美学的多元复古取向折射出艺术赢得彻底自律后的精神无归宿处境。
 
 > [!claim] Hammermeister, K.
 > **当代五重复古取向与无根困局** 哈默迈斯特在总结当代美学现状时指出，后历史阶段的美学呈现出向[[Immanuel Kant|康德]]、黑格尔、浪漫派、[[Martin Heidegger|海德格尔]]或[[Theodor Adorno|阿多诺]]复古的多元割裂格局。这一现状暴露出西方美学演进至当代陷入了深层危机：艺术在赢得免除一切束缚的彻底自律后，若不能自愿重新依附于高于自身的形式之外的真理，便只能在感官研究的琐碎泛化与极端秘传的失语沉默之间疲惫徘徊。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 213–216)]]
@@ -142,4 +142,4 @@ updated: 2026-12-14
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — 析后历史理论：[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]辨析盖伦后历史拼贴与伽达默尔、丹托的解放论（p. 103）；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]论当代美学在感官与沉默间摇摆的后历史无根危机（pp. 213–216）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — 第 5 章辨析盖伦后历史拼贴与伽达默尔、丹托的解放论（p. 103）；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]论当代美学在感官与沉默间摇摆的后历史无根危机（pp. 213–216）。

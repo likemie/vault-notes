@@ -10,7 +10,7 @@ title: "Argument_Nielsen_2021_NordPsych"
 argument_key: "Argument_Nielsen_2021_NordPsych"
 argument_display_title: "Blind spots in visible learning: A critique of John Hattie as an educational theorist"
 argument_kind: "journal-article"
-argument_related_count: 75
+argument_related_count: 76
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Operationalization]]"
   - "[[Empiricism]]"
+  - "[[Natural Order]]"
   - "[[Theoretical Standpoint]]"
   - "[[Instructional Design]]"
   - "[[Constructivist Paradigm]]"
@@ -68,6 +69,7 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Dialogue in Education]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Pedagogical Relation]]"
   - "[[Barometer of Achievement]]"
   - "[[Neoliberalism]]"
   - "[[School Leadership]]"
@@ -92,7 +94,6 @@ related_persons:
   - "[[Donald A. Schön]]"
   - "[[Scott Eacott]]"
   - "[[Axel Honneth]]"
-  - "[[Charles Taylor]]"
   - "[[Herbert Walberg]]"
   - "[[Thomas Aastrup Rømer]]"
 related_facts:
@@ -110,7 +111,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-04'
-updated: 2026-12-14
+updated: 2026-12-17
 year: 2021
 doi: "10.1080/19012276.2021.1962731"
 citation_aliases:
@@ -141,7 +142,7 @@ citation_aliases:
 > | **[[Recognition Theory\|主体间承认理论]]与交往行为**<br>[[Critical Theory]]、[[Recognition Theory]] | 阿克塞尔·霍耐特（[[Axel Honneth]]）的承认理论。用于反思技术理性如何扼杀学习者与教师的[[Intentionality\|主体意向性]]、自主性与主体间意义生成。 |
 
 > [!warrant]- 理论如何支撑论证
-> 技术理性为理解[[John Hattie|哈蒂]]的[[Paradigm|研究范式]]提供了[[Epistemology|认识论]]透镜：执着于寻求脱离情境的离散因果因素、剔除[[Socioeconomic Status|社会经济地位]]调节[[Variable|变量]]、发明普适性的 $d = 0.40$ 截断值，本质上都是技术理性将工程诊断模式移植到社会领域的产物。当这种思维遇到行为主义学习论时，师生主体间交往便被降格为单向的机械信息矫正回路；而这套看似客观的控制技术，恰好契合了新[[Charles Taylor|泰勒]]主义追求管理效能与绩效问责的制度诉求。
+> 技术理性为理解[[John Hattie|哈蒂]]的[[Paradigm|研究范式]]提供了[[Epistemology|认识论]]透镜：执着于寻求脱离情境的离散因果因素、剔除[[Socioeconomic Status|社会经济地位]]调节[[Variable|变量]]、发明普适性的 $d = 0.40$ 截断值，本质上都是技术理性将工程诊断模式移植到社会领域的产物。当这种思维遇到行为主义学习论时，师生主体间交往便被降格为单向的机械信息矫正回路；而这套看似客观的控制技术，恰好契合了新泰勒主义追求管理效能与绩效问责的制度诉求。
 
 ---
 
@@ -189,7 +190,7 @@ citation_aliases:
 > |---|---|---|
 > | **身份认同** | 以测量研究者与统计学家自我定位，并明确将理论家身份排除在外（Hattie, in [[Argument_Knudsen_2017_NordSTEP\|Knudsen, 2017, p. 259]]）。 | 任何实证研究的[[Variable\|变量]]选择、[[Construct\|构念]][[Operationalization\|操作化]]与数据汇总必然建基于特定的理论判断。 |
 > | **数据地位** | 宣称元分析能够超越理论分歧，从数以千计的研究中无中介地提炼出普适的教育事实。 | 数据本身不会自发说话，拒绝反思理论预设会导致粗糙的[[Empiricism\|经验主义]]与教条化。 |
-> | **实践后果** | 追随者与政策制定者将《[[Visible Learning\|可见的学习]]》视作确凿无疑的事实指南。 | 隐藏理论假设剥夺了读者审查其前提的机会，将规范性判断误读为自然法则。 |
+> | **实践后果** | 追随者与政策制定者将《[[Visible Learning\|可见的学习]]》视作确凿无疑的事实指南。 | 隐藏理论假设剥夺了读者审查其前提的机会，将规范性判断误读为[[Natural Order\|自然法则]]。 |
 
 隐匿[[Theoretical Standpoint|理论立场]]的直接后果，是使特定的心理学传统未经审视地主导其[[Instructional Design|教学设计]]体系。
 
@@ -342,7 +343,7 @@ citation_aliases:
 > | **学习与发展的动力** | 提高解决既定技术问题的效率与测试分数。 | 通过社会性交往与自主反思，成长为能够批判性参与公共生活的自由行动者。 |
 
 > [!critique] [[Recognition Theory|承认理论]]视角下的主体性剥夺与社会异化
-> 德国哲学家[[Axel Honneth|阿克塞尔·霍耐特]]（[[Axel Honneth]], 1996, 2008）在其[[Recognition Theory|承认理论]]中强调，对个体[[Intentionality|意向性]]与自主性的社会承认是健全人格发展的心理基石。当教育评估系统将学习者还原为被动的数据修正器、拒绝理解其意向性时，便在制度层面构成了对主体承认的系统性剥夺，最终导致教育关系的异化。
+> 德国哲学家[[Axel Honneth|阿克塞尔·霍耐特]]（[[Axel Honneth]], 1996, 2008）在其[[Recognition Theory|承认理论]]中强调，对个体[[Intentionality|意向性]]与自主性的社会承认是健全人格发展的心理基石。当教育评估系统将学习者还原为被动的数据修正器、拒绝理解其意向性时，便在制度层面构成了对主体承认的系统性剥夺，最终导致[[Pedagogical Relation|教育关系]]的异化。
 
 > [!sub-claim] 2. 伪科学测量指标为行政官僚规训专业劳动提供了合法化外衣
 

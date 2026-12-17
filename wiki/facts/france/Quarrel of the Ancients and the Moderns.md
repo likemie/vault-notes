@@ -11,9 +11,9 @@ subtype: event
 region: france
 fact_region: "france"
 fact_kind: "event"
-fact_related_count: 16
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 24
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
 tags:
   - region/france
@@ -25,8 +25,13 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Paradigm]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Mimesis]]"
   - "[[The Sublime]]"
+  - "[[Natural Beauty]]"
   - "[[Enlightenment]]"
+  - "[[Kunstformen]]"
+  - "[[End of Art]]"
+  - "[[New Mythology]]"
   - "[[Homogeneous, Empty Time]]"
   - "[[Truth-Language]]"
   - "[[Print-Language]]"
@@ -38,15 +43,18 @@ related_instruments: []
 related_persons:
   - "[[Charles Perrault]]"
   - "[[René Descartes]]"
+  - "[[Johann Wolfgang von Goethe]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Erich Auerbach]]"
   - "[[Benedict Anderson]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-14
+updated: 2026-12-17
 ---
 
 ---
@@ -75,7 +83,7 @@ updated: 2026-11-14
 ---
 
 > [!citation-card] 奥尔巴赫论古今之争奠定现代文化独立地位
-> 埃里克·奥尔巴赫在《摹仿论》中指出，古今之争在欧洲思想史上首次拉开了古代与当下的历史纵深感；路易十四时期的法国知识界树立起强烈的文化自主意识，把自身文明确立为足以抗衡古典古代的有效典范，彻底终结了将古代视为不可逾越典范的盲目模仿，并推动现代文化范式向全欧洲扩散。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, pp. 70–71, n. 4)]]
+> 埃里克·奥尔巴赫在《[[Mimesis|摹仿]]论》中指出，古今之争在欧洲思想史上首次拉开了古代与当下的历史纵深感；路易十四时期的法国知识界树立起强烈的文化自主意识，把自身文明确立为足以抗衡古典古代的有效典范，彻底终结了将古代视为不可逾越典范的盲目模仿，并推动现代文化范式向全欧洲扩散。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, pp. 70–71, n. 4)]]
 >
 > *Auerbach demonstrates that the 'Battle of the Ancients and Moderns' established the historical depth and autonomous validity of modern culture, freeing vernacular civilization from mere imitation of antiquity.*
 
@@ -83,7 +91,7 @@ updated: 2026-11-14
 
 > [!actor-grid] 权力—立场矩阵
 > - **现代派（Moderns）** 夏尔·佩罗、封特奈尔 — 坚持人类理性与知识具有累积进步性，主张基督教现代文明在道德与科学上比异教古典时代更为[[The Sublime|崇高]]纯粹，全力捍卫现代法语文学的独立尊严。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, p. 70)]]
-> - **古人派（Ancients）** 布瓦洛、拉辛、拉封丹 — 坚持古希腊罗马作家发现了永恒不变的自然美学法则，强调艺术的至高任务在于严格遵循古典规范与理性秩序。
+> - **古人派（Ancients）** 布瓦洛、拉辛、拉封丹 — 坚持古希腊罗马作家发现了永恒不变的[[Natural Beauty|自然美]]学法则，强调艺术的至高任务在于严格遵循古典规范与理性秩序。
 > - **裁决与庇护者** 法兰西王室与学术院 — 借由推崇当代法国的卓越成就强化太阳王路易十四的王权神圣声望，客观上为现代派提供了坚固的制度依托。
 
 ---
@@ -92,6 +100,7 @@ updated: 2026-11-14
 > - **历史纵深感与世俗时间的生成** 彻底打破了中世纪基督教将圣经事件、古典时代与当下现实混为一谈的垂直预表图型，确立了古代与现代具有明确历史距离的新型时间意识。
 > - **白话语言自主性确立** 论战使现代白话从长期仰视古典拉丁文与希腊文的自卑情结中解放出来，赋予法语以及后续各欧陆民族语言独立创造高雅文化的道义底气。
 > - **启蒙进步观念的萌芽** 论战中提出的“矮人站在巨人肩膀上因而看得更远”的知识积累说，成为18世纪[[Enlightenment|启蒙哲学]]家阐发普遍人类进步史观的理论先声。
+> - **[[Johann Wolfgang von Goethe|歌德]]时代德国美学与[[Georg Wilhelm Friedrich Hegel|黑格尔]]三段式的晚期回响** 彼得·松迪（Peter Szondi）在《歌德时代美学中的古代与现代》（1974）中指出，18 世纪古今之争的对立结构延续至歌德时代德国美学；[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）将古典型与浪漫型[[Kunstformen|艺术形式]]的对立改造为增补古代东方象征型的三段式，既呼应了古今之争，又因坚持[[End of Art|艺术终结论]]而拒绝将[[New Mythology|新神话]]期盼为未来第三阶段。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 98–99, 229 n.17)]]
 
 ---
 
@@ -102,5 +111,7 @@ updated: 2026-11-14
 > | [[Homogeneous, Empty Time]] | 概念 | 论战打破垂直神圣时间感知，确立古代与现代在齐一均质历史河流中的先后坐标。 |
 > | [[Truth-Language]] | 概念 | 破除拉丁语与古希腊语作为不可逾越神圣典范的垄断，推动欧洲语言世俗化。 |
 > | [[Print-Language]] | 概念 | 为现代法语及其他民族白话印刷出版物的学术与文学合法性确立提供思想武器。 |
+> | [[Kunstformen]] | 概念 | 古典型与浪漫型艺术形式的对立延续了 18 世纪古今之争的审美史框架。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 99)]] |
 > | [[Erich Auerbach]] | 人物 | 在《摹仿论》中系统阐发古今之争在西方文学表象与现代历史意识生成中的枢纽地位。 |
 > | [[Benedict Anderson]] | 人物 | 在《[[Imagined Community\|想象的共同体]]》第五章将其作为解剖欧洲[[Nationalism\|民族主义]]语言平等主义兴起的认识论起点。 |
+> | [[Georg Wilhelm Friedrich Hegel]] | 人物 | 将古典型与浪漫型艺术形式的对立转化为三段式历史演进，构成古今之争在德国唯心主义美学中的晚期回响。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 98–99, 229 n.17)]] |

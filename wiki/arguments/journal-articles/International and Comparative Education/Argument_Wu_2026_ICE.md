@@ -7,9 +7,9 @@ title: "Argument_Wu_2026_ICE"
 argument_key: "Argument_Wu_2026_ICE"
 argument_display_title: "教育知识的全球迁移与重构——以“可见的学习”为例"
 argument_kind: "journal-article"
-argument_related_count: 74
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 84
+argument_related_level: 8
+argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "伍绍杨（Wu, S.）"
@@ -33,7 +33,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Technical Rationality]]"
   - "[[Relational Space]]"
-  - "[[Evidence-Based Education]]"
+  - "[[Global Evidence-Based Educational Governance]]"
   - "[[Document]]"
   - "[[Shape-Shifting]]"
   - "[[Knowledge Production]]"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Fast-Food-Hattie]]"
   - "[[Professional Judgment]]"
+  - "[[Evidence-Based Education]]"
   - "[[Paradigm]]"
   - "[[Structured Teaching]]"
   - "[[Effective Teaching]]"
@@ -83,13 +84,21 @@ related_persons:
   - "[[Klaus Zierer]]"
   - "[[Christof Wecker]]"
   - "[[Steen Nepper Larsen]]"
+  - "[[Per Fibæk Laursen]]"
   - "[[Thomas Nordahl]]"
+  - "[[Nobuyuki Harada]]"
+  - "[[Koyo Yamamori]]"
+  - "[[Kazuo Mori]]"
+  - "[[Douglas Fisher]]"
+  - "[[Nancy Frey]]"
+  - "[[Lea Waters]]"
   - "[[Yong Zhao]]"
   - "[[Jean-François Lyotard]]"
 related_facts:
   - "[[Education Review Office]]"
   - "[[PISA]]"
   - "[[Australian Institute for Teaching and School Leadership]]"
+  - "[[Osiris Educational]]"
   - "[[Sutton Trust]]"
   - "[[Education Endowment Foundation]]"
   - "[[Department for Education]]"
@@ -103,6 +112,7 @@ related_facts:
   - "[[Title I of the Elementary and Secondary Education Act]]"
 related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Cowen_2009_CE]]"
   - "[[Argument_Beech_2025_CE]]"
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_Bainbridge_2022_ROE]]"
@@ -115,7 +125,7 @@ sources:
 part_of:
 status: active
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-17
 book_title: ""
 publication_place: ""
 publisher: ""
@@ -218,7 +228,7 @@ issuing_organization: ""
 
 > [!case] 欧亚非英语国家的学术对话案例
 > - **德国（PISA 震动下的实证转向与方法论反思）** 德国长期以人文导向与规范性精神教育学为主，PISA 震动促使教育界反思传统教学有效性；《可见的学习》德语版罕见跻身畅销书榜，《亮点》杂志誉为“学习领域的《哈利·波特》”，并融入各联邦州师训体系。2014 年德国教育部长向所有教师发放克劳斯·齐雷尔（[[Klaus Zierer]]）编写的《写给忙碌教师的哈蒂研究》，齐雷尔随后与哈蒂合著多部著作并主持实验项目（Zierer et al., 2018）。同时，克里斯托夫·维克（[[Christof Wecker]]）等批评平均效应量计算“便捷、取巧而不精确”（Wecker et al., 2017），学界对[[Fast-Food-Hattie|快餐式哈蒂]]（如议员和教师因暑假或作业效应量较低而提案废除，[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014]]）的批判促使哈蒂本人更加强调[[Professional Judgment|专业判断]]。
-> - **丹麦（从强推 3,000 项学习目标到理性调适）** 丹麦于 2006 年建立欧洲大陆首个[[Evidence-Based Education|循证教育]]研究中心（[[Danish Clearinghouse for Educational Research]]）。面对 PISA 低迷，政府以哈蒂研究为依据推出公立基础学校改革，制定超 3,000 项国家学习目标并要求为每位学生制定年度个性化目标，引发教师工会强烈反对并导致谈判破裂，最终以牺牲教师权益为代价完成政策落地（Krejsler & Moos, 2021）。直至 2017 年在持续反对下才将学习目标从强制性转为指导性。斯蒂恩·内珀·拉森（[[Steen Nepper Larsen]]）批评[[Paradigm|范式]]滥用限制教师专业判断，并与哈蒂对话出版《教育的目的》；佩尔·菲贝克·劳森（[[Per Fibæk Laursen]]）分析丹麦最大教育研究项目数据，发现有效要素在丹麦同样呈现积极效果，反驳文化情境制约论（[[Argument_Laursen_2015_Paideia|Laursen, 2015]]）。经历调适后，2019 年“可见的学习+”伙伴学校中丹麦占比最大。
+> - **丹麦（从强推 3,000 项学习目标到理性调适）** 丹麦于 2006 年建立欧洲大陆首个[[Evidence-Based Education|循证教育]]研究中心（[[Danish Clearinghouse for Educational Research]]）。面对 PISA 低迷，政府以哈蒂研究为依据推出公立基础学校改革，制定超 3,000 项国家学习目标并要求为每位学生制定年度个性化目标，引发教师工会强烈反对并导致谈判破裂，最终以牺牲教师权益为代价完成政策落地（Krejsler & Moos, 2021）。直至 2017 年在持续反对下才将学习目标从强制性转为指导性。斯蒂恩·内珀·拉森（[[Steen Nepper Larsen]]）批评[[Paradigm|范式]]滥用限制教师专业判断，并与哈蒂对话出版《教育的目的》；[[Per Fibæk Laursen|佩尔·菲贝克·劳森]]（[[Per Fibæk Laursen]]）分析丹麦最大教育研究项目数据，发现有效要素在丹麦同样呈现积极效果，反驳文化情境制约论（[[Argument_Laursen_2015_Paideia|Laursen, 2015]]）。经历调适后，2019 年“可见的学习+”伙伴学校中丹麦占比最大。
 > - **瑞典与挪威（教学复兴与北欧三种立场）** 随着国际测评成绩下滑，瑞典去中心化教师自主模式受到质疑，2010 年学校法明确要求教育建立在科学基础上，2011 年新课程要求教师领导下的[[Structured Teaching|结构化教学]]，教育部长公开表示“长期被憎恨的‘讲台教学’必须重新普及”，2015 年成立教育研究院开展系统评议（Håkansson, 2015）。挪威一群学生最早发现普通语言效应（common language effect）的计算错误（Topphol, 2012）；[[Thomas Nordahl|托马斯·诺达尔]]（Thomas Nordahl）等梳理出北欧三种立场（意识形态批评立场、管理主义立场、结合证据与教师专业判断并通过专业学习共同体实现知识动员的建设性综合立场，[[Argument_Nordahl_2015_Paideia|Nordahl, 2015]]）。
 > - **日本（学会专题论战与行政转化受阻）** 2015 年日本教育学会《教育学研究》出版《教育研究的证据》特刊，[[Nobuyuki Harada|原田信之]]、[[Koyo Yamamori|山森光阳]]等学者系统译介哈蒂研究。2019 年日本课程学会、教育心理学会与教育方法学会先后展开专题讨论并演变为学术论战，[[Kazuo Mori|守一熊]]、石田智敏、森本和寿从方法论科学性、数据处理准确性与资料使用随意性提出质疑，原田信之则辩护其循证研究视角价值。虽然循证教育以温和形式进入[[Ministry of Education, Culture, Sports, Science and Technology|文部科学省]]政策话语，但受制于其他行政部门而未能真正转化为教育实践（三好大树和高益民, 2025）。
 
@@ -288,7 +298,7 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤五　全球循证教育治理集中了话语权，也暴露了普适与情境的冲突
+> [!claim|step] 论证步骤五　[[Global Evidence-Based Educational Governance|全球循证教育治理]]集中了话语权，也暴露了普适与情境的冲突
 > 可见的学习的全球成功揭示当代教育知识生产中[[Technical Rationality|技术理性]]占主导地位的趋势，并预示着以控制科学证据为核心的新型治理模式正在重塑教育成功的定义权。
 
 > [!sub-claim] 1. 掌握科学证据生产与资本网络的一方正在主导全球教育议程

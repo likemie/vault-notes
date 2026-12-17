@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: netherlands
 person_region: "netherlands"
-person_related_count: 24
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -28,7 +28,6 @@ related_concepts:
   - "[[Document]]"
   - "[[Regulatory Ratchet]]"
   - "[[Epistemology]]"
-  - "[[Doctoral Dissertation]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
   - "[[Problem of Many Hands]]"
@@ -56,7 +55,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-15
+updated: 2026-12-17
 ---
 
 ---
@@ -71,7 +70,7 @@ updated: 2026-11-15
 ---
 
 > [!academic-timeline] 生平与学术节点
-> - **2007 年 — 建筑规制执行追踪与[[Realist Evaluation|实在论评估]]发轫** 在代尔夫特理工大学完成[[Doctoral Dissertation|博士学位研究]]并发表关于荷兰建筑规制执行困境的研究，提出运用实在论视角解构不同层级主体对规制变革性质的时空感知差异。(Van der Heijden et al., 2007)
+> - **2007 年 — 建筑规制执行追踪与[[Realist Evaluation|实在论评估]]发轫** 在代尔夫特理工大学完成博士学位研究并发表关于荷兰建筑规制执行困境的研究，提出运用实在论视角解构不同层级主体对规制变革性质的时空感知差异。(Van der Heijden et al., 2007)
 > - **2010 年 — [[Theory of Gradual Institutional Change|渐进制度变迁]]研究批判** 在国际权威期刊 *Regulation & Governance* 发表综述文章，系统反思[[James Mahoney|马奥尼]]与希伦等人关于渐进制度变迁理论的解释力边界与实证检验限度。
 > - **2011 年 — [[Institutional Layering|制度层叠]]理论史经典定音** 在 *Politics* 发表里程碑综述 *Institutional Layering: A Review of the Use of the Concept*，系统梳理跨学科六十年 166 篇核心文献，确立行动者与工具[[Variable|变量]]的因果桥梁价值，批判当代文献混淆制度再生产的概念漂移。[[Argument_VanDerHeijden_2011_Politics|(Van der Heijden, 2011)]]
 > - **2014–2017 年 — 城市气候治理与规制实验拓展** 出版专著 *Innovations in Urban Climate Governance*（Cambridge University Press, 2017），将比较制度分析延伸至悉尼等全球典型城市的低碳规制[[Experimental Research|实验研究]]。

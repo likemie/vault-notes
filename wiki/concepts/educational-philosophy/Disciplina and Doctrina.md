@@ -50,6 +50,7 @@ related_concepts:
   - "[[Disciplinary Institutionalization]]"
   - "[[Externalization]]"
   - "[[Transnational Education]]"
+  - "[[Erziehungsgemeinschaft]]"
   - "[[Critical Pedagogy]]"
   - "[[Cognitive Deskilling]]"
   - "[[Individualised Instruction]]"
@@ -70,7 +71,6 @@ related_persons:
   - "[[Martin Carnoy]]"
   - "[[Fazal Rizvi]]"
   - "[[Bob Lingard]]"
-  - "[[Charles Taylor]]"
   - "[[John Hattie]]"
 related_facts:
   - "[[OECD]]"
@@ -93,7 +93,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-06-22
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -206,7 +206,7 @@ updated: 2026-12-07
 > **[[Neo-Taylorism|新泰勒主义]]监控与清单规训维度** 剖析[[Evidence-Based Education|循证教育]]倡导者如何通过行政监控软件、气压计指标与外科手术式核查清单，将一线教学降格为可直接管制的机械技术操作，剥夺教师在具体情境中的伦理审议与关系建构权力。
 
 > [!claim] [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]]
-> **新[[Charles Taylor|泰勒]]主义监控与教学人文关系维度的剥夺** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）揭示，《[[Visible Learning|可见的学习]]》对“科学管理”的狂热追求在本质上延续了泰勒制（Taylorism）工时与动作拆解的工业流水线逻辑（[[Argument_Eacott_2017_SLM|Eacott, 2017]]; Taylor, 1911）。在该[[Paradigm|范式]]中，[[John Hattie|约翰·哈蒂]]将一线教师的经验交流斥为缺乏科学依据的“轶事传闻”，甚至援引保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]的论调将教学贬抑为“不成熟的职业”（immature profession），从而为建立自上而下的技术规训（disciplina）确立合法性。哈蒂不仅主持开发了具备全景监控潜力的 [[Assessment Tools for Teaching and Learning|asTTle]] 计算机网络系统，更将该系统的[[Barometer of Achievement|气压计图表]]迁移至专著中，主张教学应当向外科手术与高山救援看齐。这种粗暴类比严重混淆了机械技术操作与复杂育人实践的本质边界：外科手术依赖固定清单与标准打结，而真正的教学（doctrina）是在特定社区与充满差异的班级中建设师生学习共同体的复杂人际与伦理过程。当学校被改造成由外部标准清单管制的加盟连锁店时，教师被异化为全景受控的技术操作工，学生被降格为未来测验的数据产出点，教育本身的人文关怀、民主价值与批判探索被技术规训彻底摧毁。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]
+> **新泰勒主义监控与教学人文关系维度的剥夺** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）揭示，《[[Visible Learning|可见的学习]]》对“科学管理”的狂热追求在本质上延续了泰勒制（Taylorism）工时与动作拆解的工业流水线逻辑（[[Argument_Eacott_2017_SLM|Eacott, 2017]]; Taylor, 1911）。在该[[Paradigm|范式]]中，[[John Hattie|约翰·哈蒂]]将一线教师的经验交流斥为缺乏科学依据的“轶事传闻”，甚至援引保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]的论调将教学贬抑为“不成熟的职业”（immature profession），从而为建立自上而下的技术规训（disciplina）确立合法性。哈蒂不仅主持开发了具备全景监控潜力的 [[Assessment Tools for Teaching and Learning|asTTle]] 计算机网络系统，更将该系统的[[Barometer of Achievement|气压计图表]]迁移至专著中，主张教学应当向外科手术与高山救援看齐。这种粗暴类比严重混淆了机械技术操作与复杂育人实践的本质边界：外科手术依赖固定清单与标准打结，而真正的教学（doctrina）是在特定社区与充满差异的班级中建设师生学习共同体的复杂人际与伦理过程。当学校被改造成由外部标准清单管制的加盟连锁店时，教师被异化为全景受控的技术操作工，学生被降格为未来测验的数据产出点，教育本身的人文关怀、民主价值与批判探索被技术规训彻底摧毁。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]
 
 ---
 
@@ -237,7 +237,7 @@ updated: 2026-12-07
 > - **1980s — 批判国家理论引入：Carnoy 论规训与民主化的拉锯** 卡诺伊（Carnoy & Levin, 1985）与卡扎米亚斯（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a, pp. 153–154]]）打破了将学校视为资本主义单向“规训”（disciplina）工具的机械论，确立了学校是经济规训再生产与民主主体赋权（doctrina）双向博弈辩证[[Champ|场域]]的核心命题。
 > - **2000s — 学术体制批判：Mitter 论规训压力的[[Externalization|外部化]]** 米特（[[Argument_Mitter_2009_Europe|Mitter, 2009]]）将“规训”（disciplina）范畴延伸至[[Transnational Education|跨国教育]]研究体制，揭示超国家机构与国家资助方如何通过[[Performance Indicators|绩效指标]]对学者施加规训压力，迫使自由探究（doctrina）向实用政策合规让步。
 > - **21世纪初 — 课程政策批判应用** 该二元概念被引入针对[[OECD|经合组织]]/[[PISA]] 测量风暴的政策批判，用以解释为何[[Phenomenon-Based Learning|现象本位学习]]（PhBL）在吸纳进课程政策时会发生技能原子化（[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 9–10]]）。
-> - **2009 — [[Governing by Numbers|数字治理]]与跨国规训装置：Rizvi & Lingard 论 PISA 联赛排位的[[Governing at a Distance|远处治理]]** 里兹维与林加德（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009, pp. 447–448]]）揭示 PISA 通过建构全球等价空间与发布绩效联赛榜，使“数字政策”成为超国家机构远处规训主权国家课程的主导工具，压制了本土教育共同体对教育目的的批判性审议（doctrina）。
+> - **2009 — [[Governing by Numbers|数字治理]]与跨国规训装置：Rizvi & Lingard 论 PISA 联赛排位的[[Governing at a Distance|远处治理]]** 里兹维与林加德（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009, pp. 447–448]]）揭示 PISA 通过建构全球等价空间与发布绩效联赛榜，使“数字政策”成为超国家机构远处规训主权国家课程的主导工具，压制了本土[[Erziehungsgemeinschaft|教育共同体]]对教育目的的批判性审议（doctrina）。
 > - **2011 — 视觉隐喻与全景微观规训：Terhart 论双向可见性对自我监控的内化** [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011, pp. 434–435]]）基于福柯权力理论解构《[[Visible Learning|可见的学习]]》，指出“通过学生眼睛看教学”的双向可见性隐喻是现代全景规训（disciplina）的精致变体，将传统外在统治内化为微观自我监控，进一步挤压了实质教化与主体批判（doctrina）的生存空间。
 > - **2023 — [[Neo-Taylorism|新泰勒主义]]管理与清单规训：Johnson & Janzen 论技术清单对人文关系的瓦解** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）剖析[[Evidence-Based Education|循证教育]]如何通过开发监控软件（如 [[Assessment Tools for Teaching and Learning|asTTle]]）、绘制气压计仪表盘以及推行强制教学清单，在微观课堂层面建立起新泰勒主义全景规训（disciplina），彻底剥夺了教师的[[Professional Judgment|专业判断]]与教育的人文关系属性（doctrina）。
 

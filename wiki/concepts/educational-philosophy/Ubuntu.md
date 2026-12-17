@@ -5,10 +5,10 @@ aliases:
 summary: "强调个体在关系中成其为人的非洲关系性伦理哲学，并在现代技术哲学与教育学中用于重构算法治理、促进共情与化解认识不正义。"
 type: concept
 domain: "educational-philosophy"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
 - ubuntu
 - african-philosophy
@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[Ontology]]"
   - "[[Instrumental Rationality]]"
+  - "[[Pedagogical Relation]]"
   - "[[Epistemic Scaffolding]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Posthumanism]]"
@@ -48,6 +49,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[René Descartes]]"
+  - "[[Marcel Mauss]]"
   - "[[Paulo Freire]]"
 related_facts: []
 related_arguments:
@@ -56,7 +58,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-08'
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 ## 定义
@@ -64,7 +66,7 @@ updated: 2026-12-12
 乌班图（Ubuntu）起源于南部非洲班图语系传统，是非洲传统哲学的核心伦理与[[Ontology|本体论]]基石。
 
 > [!def] Ubuntu
-> 乌班图的核心格言是“一个人之所以为人，是因为他人”（班图语：*Umuntu ngumuntu ngabantu*；英语：*I am because we are*）。该哲学将人的存在确立为彻底的关系性存在：个体是在与共同体他者、先祖及生态自然构成的活态互动网络中，通过相互承认与伦理责任才逐步成其为人，有别于孤立自足、先验存在的理性原子。在当代教育哲学与技术伦理中，该概念被进一步阐发为批判[[Instrumental Rationality|工具理性]]、化解算法[[Epistemic Injustice|认识不正义]]与重构人机教育关系的规范性伦理资源。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 64)]]; [[Argument_Smith_2026_SPE|(Smith, 2026, pp. 9–10)]]
+> 乌班图的核心格言是“一个人之所以为人，是因为他人”（班图语：*Umuntu ngumuntu ngabantu*；英语：*I am because we are*）。该哲学将人的存在确立为彻底的关系性存在：个体是在与共同体他者、先祖及生态自然构成的活态互动网络中，通过相互承认与伦理责任才逐步成其为人，有别于孤立自足、先验存在的理性原子。在当代教育哲学与技术伦理中，该概念被进一步阐发为批判[[Instrumental Rationality|工具理性]]、化解算法[[Epistemic Injustice|认识不正义]]与重构人机[[Pedagogical Relation|教育关系]]的规范性伦理资源。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 64)]]; [[Argument_Smith_2026_SPE|(Smith, 2026, pp. 9–10)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 确立关系先于实体的关系本体论（Relational Ontology），将主体性界定为在互依互惠关系中动态生成的品质。
@@ -128,7 +130,7 @@ updated: 2026-12-12
 > 围绕教育应培养自足的竞争性个体还是培育具身连带的关系性主体展开，为重构当代教育目的提供非西方文化资源。
 
 > [!claim] Amos, S.
-> **关系性本体论与后人类育人愿景** 斯蒂芬·阿莫斯（S. Amos）指出，乌班图与[[Posthumanism|后人类主义]]共享深层的关系性本体论底色。在现代教育中，若将育人目的设定为西方个体主义或[[Transhumanism|超人类主义]]所宣扬的“个体技能持续优化”，不仅会导致严重的社会撕裂，更会切断个体与支持其成长的共同体之间的伦理脐带；乌班图提供了一种替代性的教育愿景——教育的目标是培育能够感知他者脆弱性、积极回应彼此需求的关系性存在，将个体的成长深植于共同体的共同福祉之中。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 64)]]
+> **关系性本体论与后人类育人愿景** 斯蒂芬·阿[[Marcel Mauss|莫斯]]（S. Amos）指出，乌班图与[[Posthumanism|后人类主义]]共享深层的关系性本体论底色。在现代教育中，若将育人目的设定为西方个体主义或[[Transhumanism|超人类主义]]所宣扬的“个体技能持续优化”，不仅会导致严重的社会撕裂，更会切断个体与支持其成长的共同体之间的伦理脐带；乌班图提供了一种替代性的教育愿景——教育的目标是培育能够感知他者脆弱性、积极回应彼此需求的关系性存在，将个体的成长深植于共同体的共同福祉之中。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 64)]]
 
 ---
 

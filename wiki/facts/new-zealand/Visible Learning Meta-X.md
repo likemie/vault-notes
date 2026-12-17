@@ -10,7 +10,7 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 53
+fact_related_count: 54
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -75,6 +75,7 @@ related_facts:
   - "[[Visible Learning Branding and Global Influences]]"
 related_arguments:
   - "[[Argument_Jansen_2026_EPR]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
@@ -87,7 +88,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-09-18
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 > [!claim] 数据库定位
@@ -858,7 +859,7 @@ updated: 2026-12-12
 > - **类别异质** 同一领域混合了可操纵的教学干预、学生既有特征与家庭背景条件。学生领域同时包含情绪、人格、生理因素与先备知识，把它们平均为 0.18 既不对应任何可实施的举措，也不对应可检验的因果量。
 > - **方向抵消且依赖命名** 学生领域 77 个因素中有 24 个效应为负（如焦虑、抑郁），与正向因素相互抵消。效应方向取决于因素如何命名，同一现象记为焦虑或情绪稳定，会使领域均值朝相反方向变动。
 > - **分类粒度决定权重** 领域均值以因素为单位，一个主题被拆成多少个因素就占多少份权重。反馈被拆为 9 个因素，性别差异被拆为 5 个，拆得越细的主题在领域均值中分量越重。
-> - **同一证据重复使用** 121 项[[Meta-analysis|元分析]]被分配到两个及以上因素，例如 Hattie and Donoghue (2016) 的子结果进入 13 个因素。领域内累计元分析数因此高于去重数（全部为 2,720 对 2,478），这些子结果共享样本，不能当作独立证据重复计入。
+> - **同一证据重复使用** 121 项[[Meta-analysis|元分析]]被分配到两个及以上因素，例如 [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] 的子结果进入 13 个因素。领域内累计元分析数因此高于去重数（全部为 2,720 对 2,478），这些子结果共享样本，不能当作独立证据重复计入。
 > - **平均方式改变结论** 家庭领域按因素等权为 0.18，按研究数加权为 0.35；学校领域分别为 0.21 和 0.32。按研究数加权时家庭从第九位升至第六位，领域排序随平均方式而变。
 > - **效应量性质不一** 领域内既有实验或准[[Experimental Research|实验研究]]的组间差异，也有相关研究经相关系数转换得到的 $d$。后者反映关联强度，不反映干预效果，两类数值相加平均缺乏共同解释。
 > - **缺少不确定性信息** 领域均值不报告[[Confidence Interval|置信区间]]或[[Heterogeneity|异质性]]。各领域内因素效应量的标准差为 0.19 至 0.44，学生领域从 -0.74 到 1.28，教师领域从 -0.53 到 1.34，单一均值无法代表这样宽的分布。

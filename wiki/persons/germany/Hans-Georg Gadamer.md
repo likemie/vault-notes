@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 33
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -33,6 +33,8 @@ related_concepts:
   - "[[Judgment of Taste]]"
   - "[[Aesthetic Education]]"
   - "[[Aesthetic Semblance]]"
+  - "[[The Absolute]]"
+  - "[[Aesthetic Truth]]"
   - "[[Ontology]]"
   - "[[End of Art]]"
   - "[[Kunstformen]]"
@@ -41,8 +43,8 @@ related_concepts:
 related_theories:
   - "[[Phenomenology]]"
   - "[[Hegel's Aesthetics]]"
+  - "[[Schelling's Aesthetics]]"
   - "[[Gadamer's Aesthetics]]"
-  - "[[End of History Thesis]]"
 related_methods:
   - "[[Ideology Critique]]"
 related_instruments: []
@@ -55,17 +57,19 @@ related_persons:
   - "[[Plato]]"
   - "[[Arthur Danto]]"
   - "[[Jürgen Habermas]]"
+  - "[[Arnold Gehlen]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: "2026-12-15"
+updated: 2026-12-17
 ---
 
 ---
@@ -73,7 +77,7 @@ updated: "2026-12-15"
 > [!person-profile] 人物档案
 > - **身份位置** 20 世纪德国哲学家（1900–2002），当代[[Philosophical Hermeneutics|哲学诠释学]]创立者，[[Martin Heidegger|海德格尔]]的学生，曾任海德堡大学哲学讲席教授。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 97)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, p. 189)]]
 > - **核心角色** 承接[[Georg Wilhelm Friedrich Hegel|黑格尔]]艺术对话原则与海德格尔事实性诠释学，深入批判[[Immanuel Kant|康德]]与[[Friedrich Schiller|席勒]][[Subjectivism|主观主义]]审美意识在“实然”与“应然”之间留下的深刻鸿沟，将[[Philosophical Aesthetics|美学]]消融于以理解与[[Fusion of Horizons|视域融合]]为核心的哲学诠释学。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 60, 224 n.22)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–193)]]
-> - **代表贡献** 提出一切艺术的本质同时性、[[Aesthetic Nondifferentiation|审美无区分]]与[[Fusion of Horizons|视域融合]]，出版哲学诠释学代表作《真理与方法》（1960）。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–192)]]
+> - **代表贡献** 提出一切艺术的本质共时性、[[Aesthetic Nondifferentiation|审美无区分]]与[[Fusion of Horizons|视域融合]]，出版哲学诠释学代表作《真理与方法》（1960）。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–192)]]
 
 > [!citation-card] 哈默迈斯特论伽达默尔的诠释学美学
 > 伽达默尔将艺术体验确立为哲学诠释学的典范；他坚决反对将艺术作品从其历史与世界联系中抽离出来的孤立审美意识，主张理解艺术就是参与一场真正的对话，在视域融合中使存在真理显现。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–192)]]
@@ -83,7 +87,7 @@ updated: "2026-12-15"
 ---
 
 > [!timeline] 生平与职涯
-> - **1900** 出生于德国马堡，早年在布雷斯劳大学与马堡大学研读古典语文学与哲学。
+> - **1900** 出生于德国马堡，早年在[[Mark Bray|布雷]]斯劳大学与马堡大学研读古典语文学与哲学。
 > - **1923–1928** 师从海德格尔研习[[Phenomenology|现象学]]与诠释学，完成大学任教资格专著。
 > - **1939–1947** 任莱比锡大学哲学教授，战后曾短暂出任该校校长。
 > - **1949–1968** 接替卡尔·雅斯贝尔斯担任海德堡大学哲学讲席教授，直至荣休。
@@ -99,7 +103,7 @@ updated: "2026-12-15"
 
 ---
 
-> [!person-thesis] 主张一｜承接黑格尔艺术对话原则，确立“一切艺术的本质同时性”与艺术解放
+> [!person-thesis] 主张一｜承接黑格尔艺术对话原则，确立“一切艺术的本质共时性”与艺术解放
 > 面对艺术终结后的现代创作自由，伽达默尔拒绝将历史艺术作品封存在过去，指出伟大艺术能跨越时间向当代人直接发声，并以黑格尔艺术对话原则为基石，将艺术作品向观者发问并要求回应的结构发展为哲学诠释学，把现代艺术家脱离固定内容与形式束缚命名为艺术作为艺术的解放。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 89, 97, 103, 105)]]
 >
 > > [!thesis-quote] 伽达默尔承接[[Hegel's Aesthetics|黑格尔美学]]对话原则
@@ -127,7 +131,7 @@ updated: "2026-12-15"
 
 > [!influence-path] 影响路径
 > - **理论路径** 创立当代哲学诠释学，深刻重塑了人文学科方法论、法学解释学、文学批评理论与宗教诠释学。
-> - **美学与艺术史路径** 其游戏理论、审美无区分与视域融合说，成为接受美学（姚斯、伊瑟尔）与当代艺术史解释学的核心思想基石；其对“再现”（representation）古罗马法律代理原意的考据，亦被哈默迈斯特用以阐明谢林美学中艺术如何作为缺席与在场的中介象征绝对者。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
+> - **美学与艺术史路径** 其游戏理论、审美无区分与视域融合说，成为接受美学（姚斯、伊瑟尔）与当代艺术史解释学的核心思想基石；其对“再现”（representation）古罗马法律代理原意的考据，亦被哈默迈斯特用以阐明[[Schelling's Aesthetics|谢林美学]]中艺术如何作为缺席与在场的中介象征[[The Absolute|绝对者]]。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
 
 ---
 
@@ -137,7 +141,7 @@ updated: "2026-12-15"
 ---
 
 > [!person-network] 关系网络
-> - **思想渊源** [[Georg Wilhelm Friedrich Hegel|黑格尔]]、[[Martin Heidegger|马丁·海德格尔]]，其哲学诠释学同时承接自黑格尔美学的对话原则与海德格尔的事实性诠释学及艺术真理观。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 97, 103)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 179, 189)]]
+> - **思想渊源** [[Georg Wilhelm Friedrich Hegel|黑格尔]]、[[Martin Heidegger|马丁·海德格尔]]，其哲学诠释学同时承接自黑格尔美学的对话原则与海德格尔的事实性诠释学及[[Aesthetic Truth|艺术真理]]观。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 97, 103)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 179, 189)]]
 > - **批判对话对象** [[Immanuel Kant|康德]]、[[Friedrich Schiller|弗里德里希·席勒]]、[[Plato|柏拉图]]，在《真理与方法》中痛斥康德将审美判断主观化是美学史的巨大损失，揭示席勒在弥合实然与应然二元论时留下的深层鸿沟；同时反转柏拉图对艺术[[Ontology|本体论]]地位的贬低。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 23, 40, 219 n.4)]]; [[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 60, 224 n.22)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–190, 192)]]
 > - **当代呼应与对照** [[Arthur Danto|阿瑟·丹托]]，均从黑格尔[[End of Art|艺术终结论]]出发讨论现代[[Kunstformen|艺术形式]]自由，展现对[[Post-histoire|后历史]]艺术创作的积极理解。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 103)]]
 > - **同代论战同行** [[Jürgen Habermas|尤尔根·哈贝马斯]]，围绕诠释学的普遍有效性与[[Ideology Critique|意识形态批判]]的外部反思展开战后德国思想界著名的诠释学论战。
@@ -169,7 +173,7 @@ updated: "2026-12-15"
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[End of Art\|艺术终结论]] | 概念 | 将艺术终结后的现代自由界定为艺术作为艺术的解放。 |
-> | [[Post-histoire\|后历史]] | 概念 | 从积极解放视角看待艺术脱离固定内容，区别于冷峻的后[[End of History Thesis\|历史终结论]]。 |
+> | [[Post-histoire\|后历史]] | 概念 | 从积极解放视角看待艺术脱离固定内容，区别于[[Arnold Gehlen\|盖伦]]冷峻的后历史诊断。 |
 > | [[Fusion of Horizons\|视域融合]] | 概念 | 以过去与现在视域交融解释历史作品的当代生命力与转化力。 |
 > | [[Aesthetic Nondifferentiation\|审美无区分]] | 概念 | 拒斥作品与所呈现真理的二分，批判孤立审美意识。 |
 > | [[Mimesis\|摹仿]] | 概念 | 借毕达哥拉斯传统将模仿重释为宇宙与心灵秩序，赋予艺术存在增量。 |

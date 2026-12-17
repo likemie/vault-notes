@@ -2,27 +2,103 @@
 title: Flipped Classrooms
 aliases:
   - 翻转课堂
-summary: "Visible Learning MetaX 因素翻转课堂的条目，归属教学策略 › 教学方法；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "将传统课堂中的知识讲授前置为课前自主学习（如视频微课与预习材料），而将课堂时间用于讨论、问题解决与合作探究的混合式教学模式；Visible Learning MetaX 汇总 60 项元分析测得效应量为 d = 0.58，Hattie and Donoghue (2016) 指出其课前明确成功标准的实证证据仍显不足。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - metax
-related_concepts: []
+  - blended-learning
+  - instructional-design
+related_concepts:
+  - "[[Success Criteria]]"
+  - "[[Learning Intentions]]"
+  - "[[Blended Learning]]"
+  - "[[Learning Strategies]]"
+  - "[[Academic Achievement]]"
+  - "[[Surface and Deep Learning]]"
+  - "[[Cooperative Learning]]"
+  - "[[Peer-Supported Learning]]"
+  - "[[Time Management]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
+  - "[[Effect Size]]"
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[Visible Learning Meta-X]]"
+related_arguments:
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-11-03
+updated: 2026-12-17
 ---
+
+---
+
+> [!def] Flipped Classrooms
+> **翻转课堂（Flipped Classrooms）** 指颠倒传统“课上讲授、课后练习”时间分配的教学组织模式：学生在课前通过教学视频、阅读文本或数字微课自主完成表层概念的初步接触与习得，课堂时间则集中用于师生答疑、合作讨论、深层应用与反馈。在教学策略综合中，[[Visible Learning Meta-X]] 汇总 60 项[[Meta-analysis|元分析]]测得其加权平均[[Effect Size|效应量]]为 $d = 0.58$（稳健度 `●●●●●`）；不过[[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]]指出，关于翻转课堂如何在课前有效明确[[Success Criteria|成功标准]]的实证证据仍显不足。
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 重构课前表层信息接触与课中深层互动加工的时空顺序。
+> - **用途** 释放宝贵的课堂面对面时间，使教师能够针对学生困惑开展即时支架与深层巩固活动。
+> - **边界** 翻转课堂本身只是时空组织外壳；若课前材料缺乏清晰成功标准或课中仍流于机械刷题，其成效会大幅衰减。
+
+> [!boundary]- 概念边界
+> - 不等于 **纯在线视频教学** — 课前视频仅承担表层信息传递任务，翻转课堂的核心价值在于课中师生与同伴的高质量互动反馈。
+> - 不等于 **无指导自学** — 学生课前预习仍需依托明确的[[Learning Intentions|学习意图]]与成功标准指引，而非放任自流。
+
+---
+
+> [!contrast-table|notitle] 概念辨析
+> | 维度 | 翻转课堂（Flipped Classrooms） | 传统讲授课堂 | [[Blended Learning\|混合式学习]]（Blended Learning） |
+> |---|---|---|---|
+> | **知识初学时空** | 课前自主接触（视频或文本） | 课中教师集中讲授 | 线上与线下灵活组合 |
+> | **课堂核心活动** | 答疑、合作探究与深层巩固 | 知识传授为主，练习留作课后 | 视课程设计而定 |
+> | **MetaX 效应量参考** | $d = 0.58$（60 项元分析） | 基准对照 | 多种形态并存 |
+
+---
+
+> [!feature] 核心要素
+> - **课前表层接触与课中深层加工分工** 将单向信息接收移至课外，使课内时间服务于高互动性的深层巩固与迁移任务。
+> - **大规模元分析的整体加速效应** [[Visible Learning Meta-X]] 汇总 60 项元分析（2,877 项研究、192,889 名学生、3,692 个效应量），报告加权平均效应量 $d = 0.58$（如 Tutal & Yazar, 2021: $d = 0.76$；Strelan et al., 2020: $d = 0.50$；Bredow et al., 2021: $d = 0.39$；Lag & Saele, 2019: $d = 0.35$）。
+> - **预学习成功标准的证据缺口** [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] 指出，翻转课堂虽广受推崇（DeWitt, 2014），但学生课前预习阶段是否明确成功标准的直接实证检验仍然不足。
+
+> [!logic-map]- 翻转课堂的课前—课中双阶段衔接机制
+> ```mermaid
+> flowchart LR
+>     A["课前阶段：微课与预习<br>（明确成功标准 · 表层习得）"] --> B["课中阶段：答疑与合作讨论<br>（深层加工 · 即时反馈）"]
+>     B --> C["巩固理解并促进知识迁移"]
+> ```
+
+---
+
+> [!concept-proposition] 命题一｜翻转课堂总体呈现显著加速效应，但仍需补足课前成功标准与实施质量研究
+> **跨元分析综合与理论审视** 结合 MetaX 大样本汇总与[[Learning Strategies|学习策略]]模型的阶段视角，界定翻转课堂的实证表现与研究缺口。
+>
+> > [!claim] [[Visible Learning Meta-X]] 与 [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]]
+> > **高效应背后的调节与缺口** [[Visible Learning Meta-X]] 汇总 60 项元分析测得翻转课堂对[[Academic Achievement|学业成就]]加权平均效应量达 $d = 0.58$，但不同元分析间离散度较大（$d = 0.19$ 至 $2.29$）；[[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]]强调，翻转课堂作为新兴实践，尤其需要检验课前明确成功标准如何支撑后续课内[[Surface and Deep Learning|深层学习]]。
+
+---
+
+> [!warning|limits] 适用局限
+> 翻转课堂高度依赖学生的课前自律性、家庭数字设备条件及课前材料的清晰度；若部分学生未在课前完成表层预习，课内高阶研讨反而会因基础参差不齐而难以推进。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Blended Learning]] | 概念 | 上位概念，翻转课堂是线上预习与线下研讨结合的典型混合模式。 |
+> | [[Success Criteria]] | 概念 | 决定学生课前预习能否有效定向的关键前置条件。 |
+> | [[Cooperative Learning]] | 概念 | 翻转课堂释放的课内时间常用于小组合作讨论与[[Peer-Supported Learning\|同伴互助]]。 |
+> | [[Learning Strategies]] | 概念 | 翻转课堂要求学生具备课前自主编码与[[Time Management\|时间管理]]等学习策略。 |
 
 > [!metax-divider]
 
@@ -96,3 +172,9 @@ updated: 2026-11-03
 > > | Kazu & Yalçin (2022) | Flipped classrooms | 54 | NA | 58 | 0.98 |  |
 > > | Genç et al. (2022) | Flipped classrooms | 35 | NA | 35 | 0.73 |  |
 > > | Chien (2022) | Flipped classrooms | 33 | 4,662 | 39 | 0.31 |  |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Visible Learning Meta-X]] — 汇总 60 项元分析（2,877 项研究、192,889 名学生），测得翻转课堂加权平均效应量为 $d = 0.58$。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 指出翻转课堂虽广受推崇，但在课前明确成功标准方面的实证证据仍显不足。

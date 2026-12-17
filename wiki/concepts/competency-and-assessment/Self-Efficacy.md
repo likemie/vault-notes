@@ -9,7 +9,7 @@ aliases:
 summary: "阿尔伯特·班杜拉提出的社会认知动机核心构念，指个体对自身在特定任务情境中组织并执行必要行动以达成特定目标的胜任信念；通过预期、努力持久度与目标设定调节学习与教学，并在支架式探究与认识论实践中作为亲历掌握经验塑造的学科胜任信念与科学知者身份认同关键成果。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 56
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -68,6 +68,7 @@ related_methods:
   - "[[Design-Based Research]]"
   - "[[Discourse Analysis]]"
   - "[[Questionnaire]]"
+  - "[[Meta-analysis]]"
 related_persons:
   - "[[Albert Bandura]]"
   - "[[Sotiria Grek]]"
@@ -82,10 +83,11 @@ related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Kelly_Licona_2018_EpistemicPractices]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: completed
 created: 2026-05-23
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
@@ -308,4 +310,5 @@ updated: 2026-12-14
 > - [[Argument_Besa_2024_UW\|Besa (2024)]] — 揭示未经检验的[[Neuromyth|教育神经神话]]（如[[Learning Styles\|学习风格假说]]）通过本质主义标签对学生多通道任务自我效能感造成的习得性削弱与设限机制。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 阐明经合组织（OECD）如何通过 PISA 将自我效能感制度化为跨国可比的非认知素养指标，将其作为衡量未来生活通用胜任力与自主规制学习能力的关键政策基准（p. 27）。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 将班杜拉的自我效能期望（Bandura, 1977）归入现代认知社会[[Behaviorism|行为主义]]条件化循环，反驳批评者对《[[Visible Learning|可见的学习]]》机械刺激—反应论的误读（p. 4）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在学习意志（The Will）维度下汇报自我效能感效应量居首（$d = 0.90$，5 项[[Meta-analysis|元分析]]、140 项研究），指出提升信心有助于降低焦虑并释放学业认知资源。
 

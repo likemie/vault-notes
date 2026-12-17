@@ -10,7 +10,7 @@ aliases:
 summary: "科技政策与公共治理中对研发中心或资助项目预先设定的法定存续时限机制；要求受资助机构在限定培育期内证明学术与产业价值并建立多元造血能力，以遏制机构惰性与无限扩张，实现公共研发资金的动态代谢。"
 type: concept
 domain: "science-policy"
-related_count: 16
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -35,6 +35,7 @@ related_methods:
   - "[[Effect Size]]"
 related_instruments: []
 related_persons:
+  - "[[Ernst Bloch]]"
   - "[[Erich Bloch]]"
 related_facts:
   - "[[National Science Foundation]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-03
+updated: 2026-12-17
 ---
 
 ---
@@ -102,7 +103,7 @@ updated: 2026-11-03
 > [!concept-proposition] 命题一｜预设日落时限是防范实体科研机构惰性膨胀与大兴土木的核心治理工具
 > **组织惰性与机构边界控制** 探讨如何通过外生制度约束克服学术机构在获得公共财政支持后自我膨胀、追求物理实体扩张（bricks and mortar）以及形成财政依赖的内在惰性。
 
-> [!claim] Bloch, E.
+> [!claim] [[Ernst Bloch|Bloch, E.]]
 > **防范机构官僚化膨胀** 前 [[National Science Foundation|NSF]] 主任布洛赫指出，大学科研中心在获得长期资助后极易产生无休止扩张建筑与固定编制的官僚冲动；日落条款通过确立“不结出硕果即淘汰”（show fruit or die）的明确预期，从源头上遏制了中心将公共资金挥霍于僵化物理实体建设的倾向，确保科研团队始终聚焦于高价值前沿攻关。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 373–374)]]
 
 ---

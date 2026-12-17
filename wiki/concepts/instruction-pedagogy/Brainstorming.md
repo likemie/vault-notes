@@ -8,10 +8,10 @@ aliases:
 summary: "由亚历克斯·奥斯本提出的经典发散构思与群体创造力技法，以“延迟评判、以量求质、自由畅想、搭便车改进”四大原则为基石。当代群体动力学研究揭示了面对面口头互动中的生产阻塞与评价顾虑，推动了书面脑力激荡与个体-群体混合模式的发展。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 40
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 39
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/instruction
   - theme/creativity
@@ -62,12 +62,11 @@ related_arguments:
   - "[[Argument_Murphy_2026_JTS]]"
 related_persons:
   - "[[Alex Osborn]]"
-  - "[[Charles Taylor]]"
   - "[[Christian Wolff]]"
 confidence: high
 status: active
 created: 2026-09-03
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -195,7 +194,7 @@ updated: 2026-12-13
 
 > [!dev-timeline] 头脑风暴技法演进脉络
 > - **1953 年　奥斯本正式创立头脑风暴法** Osborn (1953) 出版《Applied Imagination》，提出四大基本规则，奠定当代群体创新与广告创意实务基石。
-> - **1960–1970 年代　早期实证检验与名义群体悖论** 马文·邓内特（Marvin Dunnette）等人（1963）与唐纳德·[[Charles Taylor|泰勒]]（Donald Taylor）等人（1958）开展严格受控实验，首次发现名义群体的产出系统性优于面对面头脑风暴群体。
+> - **1960–1970 年代　早期实证检验与名义群体悖论** 马文·邓内特（Marvin Dunnette）等人（1963）与唐纳德·泰勒（Donald Taylor）等人（1958）开展严格受控实验，首次发现名义群体的产出系统性优于面对面头脑风暴群体。
 > - **1987–1991 年　过程损失机制解离与[[Meta-analysis\|元分析]]确证** 迈克尔·迪尔（Michael Diehl）与[[Christian Wolff|沃尔夫]]冈·施特罗贝（Wolfgang Stroebe, 1987）通过四联实验精准分离出生产阻塞为核心根源；布莱恩·穆伦（Brian Mullen）等人（1991）元分析确立面对面群体损失[[Effect Size\|效应量]]（$d = -0.57$）。
 > - **2000 年代　书面脑力激荡与认知协同模型成型** 鲍勒斯（Paul Paulus, 2000）提出群体认知交互理论，并与杨晓（Huei-Chuan Yang, 2000）以及乔恩·巴鲁阿（Jonali Baruah, 2008）证实书面与电子异步脑力激荡能克服生产阻塞，逆转群体优势。
 > - **2025 年　[[Creativity\|创造力]][[Three-Level Meta-Analysis\|多层元分析]]量化独立练习优势** [[Argument_Guo_2025_TSC\|Guo et al. (2025)]] 实证确立独立练习（$g = 0.682$）对小组协作（$g = 0.567$）的效能胜出，为头脑风暴的[[Blended Learning\|混合教学]]交付确立坚实基准。

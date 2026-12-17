@@ -9,7 +9,7 @@ aliases:
 summary: "主张心理学与学习科学应聚焦于可观察、可测量的外显行为及其与环境刺激的函数关系，通过强化排程、程序化教学与矫正性反馈控制行为习得，构成了当代实证主义技术理性教学工程与输入—输出评价体系的深层心理学源流"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 71
+theory_related_count: 72
 theory_related_level: 7
 theory_related_stars: "💎💎⭐"
 theory_related_color: "#fef3c7"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[Heterogeneity]]"
   - "[[Socioeconomic Status]]"
+  - "[[Student Self-Assessment]]"
   - "[[Document]]"
   - "[[Construct]]"
   - "[[Creativity]]"
@@ -87,7 +88,6 @@ related_persons:
   - "[[Axel Honneth]]"
   - "[[Jürgen Habermas]]"
   - "[[Lev Vygotsky]]"
-  - "[[Charles Taylor]]"
 related_facts:
   - "[[PISA]]"
 related_arguments:
@@ -98,10 +98,11 @@ related_arguments:
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Wrigley_2019_ERE]]"
+  - "[[Argument_Wu_2021_OER]]"
 confidence: high
 status: completed
 created: 2026-10-17
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 ---
@@ -241,7 +242,7 @@ updated: 2026-12-13
 > | 一阶元分析 | 理论检验角色 | 对应亚组 | 证据规模 $k$ / $N$ | 亚组汇总效应与 95% CI | 正式组间检验 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | Lysakowski and Walberg (1982) | 命题检验：不同强化形态在教育情境中的有效性分化 | 代币与物质强化 vs 教师口语表扬 vs 矫正性线索反馈 | 代币 $k = 22$；表扬 $k = 38$；矫正 $k = 34$ | 代币 $d = 1.12$；表扬 $d = 0.88$；矫正 $d = 1.02$ | 组间差异未达统计显著（$p > .05$） | 证实结构化外在刺激在常规课堂情境中均能稳定诱发较高频率的目标行为 |
-> | Kluger and DeNisi (1996) | 边界检验：反馈指向任务细节 vs 指向学习者自我评价 | 指向任务本身（Task-focus）vs 指向人格自尊（Self-focus） | 任务 $k = 85$；自我 $k = 46$ | 任务 $d = 0.55$；自我 $d = -0.14$ | 组间差异极显著（$p < .001$） | 证明反馈在教育情境中具有高度条件性，缺乏单向普适的强化功能；涉及自我威胁时导致注意力偏离任务并恶化产出 |
+> | Kluger and DeNisi (1996) | 边界检验：反馈指向任务细节 vs 指向学习者[[Student Self-Assessment\|自我评价]] | 指向任务本身（Task-focus）vs 指向人格自尊（Self-focus） | 任务 $k = 85$；自我 $k = 46$ | 任务 $d = 0.55$；自我 $d = -0.14$ | 组间差异极显著（$p < .001$） | 证明反馈在教育情境中具有高度条件性，缺乏单向普适的强化功能；涉及自我威胁时导致注意力偏离任务并恶化产出 |
 
 > [!ref-table]- 其他实证结果（无效应量）
 > <span class="theory-other-empirical-table-marker" aria-hidden="true"></span>
@@ -310,6 +311,6 @@ updated: 2026-12-13
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 剖析行为主义心理学工程如何放逐师生[[Intentionality|主体意向性]]与生活世界价值，服务于官僚机构的技术治理。
 > - [[Argument_Jornitz_2022_Bildung_algorithmic|Jornitz and Klinge (2022)]] — 考察算法教育与数字化学习平台如何复活[[B. F. Skinner|斯金纳]]操作条件反射，指出其以行为控制消解深层理解的教学弊端。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 剖析德国 PISA 冲击后外部引进的能力测试行为主义取向对德意志本土欧陆教学论（Didaktik）和全人教化（Bildung）传统的系统性冲击与范式冲突。
-> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 指出行为主义以动物条件反射与机械奖惩替代文化符号中介，与[[Charles Taylor|泰勒]]制科学管理共同生产出[[Alienation|异化]]学习（p. 118）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 指出行为主义以动物条件反射与机械奖惩替代文化符号中介，与泰勒制科学管理共同生产出[[Alienation|异化]]学习（p. 118）。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 区分古典输入—输出行为主义与现代条件化循环行为主义，反驳丹麦学界对 [[Visible Learning]] 机械因果论的指控。
 > - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 梳理 Kulhavy and Wager (1993) 行为主义反馈的三重作用与三项前提，剖析普莱西教学机器、程序教学及表扬奖惩降低内在动机的黑箱局限。

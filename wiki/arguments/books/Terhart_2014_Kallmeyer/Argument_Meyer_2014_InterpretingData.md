@@ -7,7 +7,7 @@ title: "Argument_Meyer_2014_InterpretingData"
 argument_key: "Argument_Meyer_2014_InterpretingData"
 argument_display_title: "Auf den Unterricht kommt es an! Hatties Daten deuten lernen"
 argument_kind: "book-chapter"
-argument_related_count: 66
+argument_related_count: 67
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Three Basic Forms of Instruction]]"
   - "[[Didactic Analysis]]"
   - "[[Variable]]"
+  - "[[Praxeology]]"
   - "[[Didaktik]]"
   - "[[Direct Instruction]]"
   - "[[Cooperative Learning]]"
@@ -109,7 +110,7 @@ related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
 status: active
 created: 2026-12-02
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 > [!question]
@@ -128,7 +129,7 @@ updated: 2026-12-09
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |---|---|
-> | **可见的学习**<br>[[Visible Learning]] | 提炼“了解你的影响”（Know thy impact!；Hattie, 2012, p. IX）格言、六大路标（Hattie, 2013, pp. 280 f.）与八项心智框架（Hattie, 2012, pp. 159–166），提供实证参照，同时暴露从经验分析跨向实践学的盲区（pp. 117–119）。 |
+> | **可见的学习**<br>[[Visible Learning]] | 提炼“了解你的影响”（Know thy impact!；Hattie, 2012, p. IX）格言、六大路标（Hattie, 2013, pp. 280 f.）与八项心智框架（Hattie, 2012, pp. 159–166），提供实证参照，同时暴露从经验分析跨向[[Praxeology\|实践学]]的盲区（pp. 117–119）。 |
 > | **德语一般教学论**<br>[[Didaktik]] | 援引作为反思性实践（Westbury et al., 2000）的教学论传统、[[Wolfgang Klafki\|克拉夫基]][[Didactic Analysis\|教学分析]]（Klafki, 1959）与卡特曼教育重构模型（Duit et al., 2012），补足内容结构、民主教育与实证向行动转化的规范依据（p. 128）。 |
 > | **教学三种基本形式**<br>[[Three Basic Forms of Instruction]] | 依据迈耶与瓦尔特-拉格尔（Meyer & Walter-Laager, 2012）将[[Direct Instruction\|直接教学]]、[[Cooperative Learning\|合作教学]]与[[Individualised Instruction\|个别化教学]]确立为并列基本形式，主张学校发展争取三分均等与“混交林胜过单一人工林”（pp. 125–126）。 |
 > | **学习脚手架**<br>[[Scaffolding]] | 借用杜布斯（Dubs, 2009）界定的教学脚手架概念（Lerngerüste），说明三种基本形式必须借助过程性反馈、元教学与[[Peer-Supported Learning\|同伴互助]]等深层支持方能释放各自潜能（pp. 126–127）。 |

@@ -59,6 +59,8 @@ related_concepts:
   - "[[Areas of Knowledge]]"
   - "[[Epistemic Stances]]"
   - "[[International Understanding]]"
+  - "[[Intercultural Understanding]]"
+  - "[[Global Engagement]]"
   - "[[Planetary Education]]"
   - "[[Intellectual Equality]]"
   - "[[Language Skills]]"
@@ -80,7 +82,6 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Tristan Bunnell]]"
   - "[[Milton Bennett]]"
-  - "[[Charles Taylor]]"
   - "[[Martin Luther]]"
   - "[[Peter Facione]]"
   - "[[Johann Heinrich Pestalozzi]]"
@@ -117,14 +118,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Peng_2023_TJE"
 argument_key: "Argument_Peng_2023_TJE"
 argument_display_title: "世界精神的马背：为什么国际文凭课程会在美国引发争议"
 argument_kind: "journal-article"
-argument_related_count: 85
+argument_related_count: 86
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -236,7 +237,7 @@ issuing_organization: ""
 > [!case] 茶党州级立法受挫与反全球化阴谋论
 > - **宗教联盟与美国例外根基** 基督保守主义自 20 世纪 60 年代末由新教基要派、福音派右翼与天主教结盟复兴，深刻影响教育、反堕胎与反同性恋议题（Jacoby, 2018, p. 32）；帕特·布坎南警告美国正站在保守传统与自由破坏的十字路口，白人基督教国家面临瓦解（Buchanan, 2011, p. 10）。与之呼应，明尼苏达州 [[Edwatch]] 主席蕾妮·道尔宣称美国例外论是自由国度的根基（Doyle, 2010）。
 > - **茶党推动州议会反 IB 立法** 2009 年兴起的 TEA 将反 IB 纳入小政府降税与反深层国家威权世界政府的议程（Bunnell, 2012, p. 113; 陈沁涵, 2020）：2012 年新罕布什尔州众议院提出禁止学区采用受外国实体或组织控制的教育项目的议案，最终以 209∶102 被驳回（Robelen, 2012）；2013 年犹他州参议院以 21∶7 初审通过削减和限制 IB 学生奖学金的议案，指责 IB 是联合国社会主义阴谋，但部分参议员深入调查后改变立场，议案经激烈辩论最终搁置（Clark, 2013）。
-> - **脱离事实的两种反全球化话语** 尽管 IB 早在 20 世纪 70 年代中期便谋求独立并与 UNESCO 断绝关系（[[Argument_Wu_2022_SFE|伍绍杨等, 2022]]），攻击仍分化为两条路线：一是将 IB 斥为削弱爱国主义的标准化批发商，如 Lamb (2004) 抱怨学生不再学习联邦共和国结构与资本主义优势，转而被教导“美国人口不到世界 5%，却使用世界 25% 的资源并制造 25% 的污染”；二是将 IB 视为推动联合国《21 世纪议程》的超级全球化载体，如凯西·[[Charles Taylor|泰勒]]指责 IB 以集体主义、社会正义和环境正义取代机会平等与个人责任。
+> - **脱离事实的两种反全球化话语** 尽管 IB 早在 20 世纪 70 年代中期便谋求独立并与 UNESCO 断绝关系（[[Argument_Wu_2022_SFE|伍绍杨等, 2022]]），攻击仍分化为两条路线：一是将 IB 斥为削弱爱国主义的标准化批发商，如 Lamb (2004) 抱怨学生不再学习联邦共和国结构与资本主义优势，转而被教导“美国人口不到世界 5%，却使用世界 25% 的资源并制造 25% 的污染”；二是将 IB 视为推动联合国《21 世纪议程》的超级全球化载体，如凯西·泰勒指责 IB 以集体主义、社会正义和环境正义取代机会平等与个人责任。
 
 > [!case] 德州 IB 学校风波与 26 州禁限批判种族理论
 > - **亲美课程动员与学校指控** 2020 年弗洛伊德事件后，特朗普政府高调倡导[[Patriotic Education|爱国主义教育]]并成立 1776 委员会恢复亲美课程，指责批判种族主义和多元文化教育是“意识形态毒药”。德克萨斯州蒙哥马利郡两所 IB 学校随即被指控教授 CRT 和宣扬非白人嘻哈文化，部分 IB 学校被指采用《纽约时报》[[1619 Project|1619 项目]]材料动摇以白人为主体的传统历史叙事。
@@ -276,7 +277,7 @@ issuing_organization: ""
 >
 > - **2013 年　确立三大能力维度与三大核心主题**
 >
->   迈克尔·辛格与齐晶（Michael Singh & Jing Qi）的 IB 研究报告将国际情怀界定为让学习者为全球化世界做好准备的技能组，涵盖多语言、跨文化理解和全球参与三大能力维度，以及承认共同的人性、[[Planetary Education|共享地球]]、为世界和平与发展作贡献三大核心主题（Singh & Qi, 2013）。
+>   迈克尔·辛格与齐晶（Michael Singh & Jing Qi）的 IB 研究报告将国际情怀界定为让学习者为全球化世界做好准备的技能组，涵盖多语言、[[Intercultural Understanding|跨文化理解]]和[[Global Engagement|全球参与]]三大能力维度，以及承认共同的人性、[[Planetary Education|共享地球]]、为世界和平与发展作贡献三大核心主题（Singh & Qi, 2013）。
 
 > [!contrast-table] 《地球宪章》为何引爆保守派四重反击
 > | 争议维度 | 《地球宪章》核心主张 | 美国保守派反击逻辑 |

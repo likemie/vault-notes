@@ -9,7 +9,7 @@ title: "Argument_Cowen_2023_CE"
 argument_key: "Argument_Cowen_2023_CE"
 argument_display_title: "Comparative education: and now? Comparative Education, 59(3), 326–340"
 argument_kind: "journal-article"
-argument_related_count: 76
+argument_related_count: 78
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Performance Indicators]]"
   - "[[Academic Freedom]]"
+  - "[[Pedagogical Relation]]"
   - "[[Champ]]"
   - "[[Document]]"
   - "[[Neoliberalism]]"
@@ -66,6 +67,7 @@ related_methods:
 related_persons:
   - "[[Michael Sadler]]"
   - "[[Marc-Antoine Jullien]]"
+  - "[[Émile Durkheim]]"
   - "[[Andreas Kazamias]]"
   - "[[Eleftherios Klerides]]"
   - "[[Daniel Tröhler]]"
@@ -104,7 +106,7 @@ related_arguments:
   - "[[Argument_Cowen_2019_ERE]]"
 status: draft
 created: 2026-06-06
-updated: 2026-12-14
+updated: 2026-12-17
 year: 2023
 doi: "https://doi.org/10.1080/03050068.2023.2240207"
 citation_aliases:
@@ -137,7 +139,7 @@ sources:
 > | **[[Educated Identity\|受教育身份]]**<br>[[Educated Identity]] | 核心问题之二，最初见于 Joseph Lauwerys (1965) 对英、美、法、苏文化理想模型的理解（Verstehen）。被重塑为兼具伦理、政治与学术维度的追问，用以保持道德清晰度，见证以教育之名对世界儿童所做的一切。 |
 > | **[[Readings of the Global\|全球解读]]**<br>[[Readings of the Global]] | 历史分期与[[Geopolitics\|地缘政治分析]]维度。考察比较教育在不同历史阶段如何阅读世界政治与经济大叙事（从 18 世纪末民族国家建构到当代全球化叙事），揭示学科研究议程与国际政治秩序的密切关联。 |
 > | **[[Deductive Rationality\|演绎理性]]**<br>[[Deductive Rationality]] | 批判分析工具（Cowen, 2005）。指由上而下的浓缩政策指令与控制[[Discourse\|话语]]，如“产生即时影响”与“建设世界一流大学”等管理主义口号，用以揭示[[Performance Indicators\|绩效指标]]体系如何垄断合法知识定义并侵蚀[[Academic Freedom\|学术自由]]。 |
-> | **[[Totally Pedagogised Society\|全盘教育化社会]]**<br>[[Totally Pedagogised Society]] | 未来前瞻概念（Basil Bernstein, 2001）。以涂尔干式视角分析在 19 和 20 世纪学校制度之外系统性生成教育关系的“社会基础”，用以解释监控资本主义与 AI 教学法普及后传统学校瓦解的社会形态。 |
+> | **[[Totally Pedagogised Society\|全盘教育化社会]]**<br>[[Totally Pedagogised Society]] | 未来前瞻概念（Basil Bernstein, 2001）。以[[Émile Durkheim\|涂尔干]]式视角分析在 19 和 20 世纪学校制度之外系统性生成[[Pedagogical Relation\|教育关系]]的“社会基础”，用以解释监控资本主义与 AI 教学法普及后传统学校瓦解的社会形态。 |
 
 > [!warrant]- 理论如何支撑论证
 > 上述五项工具构成历史诊断、政治解构与伦理重构的论证框架。全球解读与演绎理性分别从宏观地缘政治与微观大学管理政治两条线索，拆穿比较教育中立科学的幻象；全盘教育化社会标定 21 世纪学校制度解体后的新经验[[Champ|场域]]；转移的形态变化与受教育身份则分别承担重建学科智识严谨度与道德见证力的双重支点。

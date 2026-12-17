@@ -5,7 +5,7 @@ aliases:
 summary: "综合性教学质量概念，关注教师如何通过明确领导、清晰目标、反馈、学习导向气氛和适配学生前提来促进学习；亦在批判视角下聚焦技术清单与管理监视同关系型学习共同体建构之间的深刻张力。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 127
+related_count: 128
 related_level: 12
 related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
@@ -116,6 +116,7 @@ related_persons:
   - "[[Ewald Terhart]]"
   - "[[Jürgen Baumert]]"
   - "[[Olaf Köller]]"
+  - "[[Per Fibæk Laursen]]"
   - "[[Robert Slavin]]"
   - "[[Eric Hanushek]]"
 related_facts:
@@ -150,7 +151,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
@@ -287,7 +288,7 @@ updated: 2026-12-08
 > - **2014 年 — 德语区可见学习接受与优质教学论争** [[Ewald Terhart|特哈特]]系统梳理德国对可见学习的接受史，辨析“优质教学”（guter Unterricht）从规范教学论向实证研究的过渡，指出[[Teacher Effects|教师效应]]源于认知激活与反馈而非人格神话，并揭示其 8%–21% 的有限方差边界。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 9–14)]]
 > - **2014 年 — 德语区实证审读与三大基准维度统整** [[Olaf Köller|奥拉夫·克勒]]系统梳理可见学习中教师与教学变量，将高成效教学策略统整于教学质量三大基准维度（班级管理、认知激活、建设性支持），提出以学生为中心的[[Evidence-Based Teaching|循证教学]]改进规程。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 35–36)]]
 > - **2014 年 — [[Subject Didactics|学科教学论]]视角下的有效学科教学改造** [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] 指出可见学习课堂高效应因素中缺少内容连贯性与概念深度等学科核心指标，提出须依托学科认识论、通史参照框架与情境化练习转化通用有效原则，避免陷入脱离学科语境的教法套路陷阱（pp. 105–114）。
-> - **2015 年 — 跨文化检验与社会背景调节深化** Per Fibæk Laursen 结合丹麦 SFI 报告检验国际综合，揭示有效教学质量的跨文化普适性及学生社会背景对开放教学效果的深度调节。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 38–40)]]
+> - **2015 年 — 跨文化检验与社会背景调节深化** [[Per Fibæk Laursen]] 结合丹麦 SFI 报告检验国际综合，揭示有效教学质量的跨文化普适性及学生社会背景对开放教学效果的深度调节。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 38–40)]]
 > - **2019 年 — 跨国观察规程与社会情感整合（Teach 范式）** [[World Bank|世界银行]]发布 Teach [[Classroom Observation|课堂观察]]框架，针对低收入与中等收入国家确立了有效教学四维测量架构（在任务时间、课堂文化、教学指导、社会情感技能），推动有效教学评估从高收入国家传统工具向全球普适性田野规程拓展。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019)]]
 > - **2019 年至今 — 循证改革批判与具体方案转向** [[Robert Slavin]] 系统指出抽象通用原则的实践失效，倡导将有效教学内嵌于达到 [[Every Student Succeeds Act|ESSA]] 强[[Evidence Standards|证据标准]]的成套课程与干预产品中。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 22–23)]]
 > - **2021 年 — [[Epistemology|认识论]]因果干预对有效教学核心要素的量化提炼** [[Argument_Cartiff_2021_JEP|Cartiff et al. (2021)]] 开展首个认识论教学元分析，实证确立了有效教学的四大循证支柱：显性[[Inquiry-Based Learning|指导式探究]]与[[Source Evaluation|信源评估]]的机制优势、1–4 周高浓度聚焦实施、[[Formative Assessment|形成性评价]]反馈撬动延时内化反弹，以及评价工具与深层[[Higher-Order Thinking Skills|高阶思维]]的精准对齐。

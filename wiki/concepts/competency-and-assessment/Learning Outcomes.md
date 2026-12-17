@@ -5,7 +5,7 @@ aliases:
 summary: "教育评估与实证研究中的核心结果构念，指学习者群体在知识、态度、技能或能力上出现的预期变化或稳定状态；在跨语际研究综合中须与泛指“研究发现”的混用严格区隔，并兼顾学科认知成绩与方法、个人及社会等非认知维度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 22
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Homework]]"
   - "[[Summer Vacation Length]]"
+  - "[[Learning Strategies]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
@@ -43,10 +44,11 @@ related_facts:
   - "[[German Translation of Visible Learning]]"
 related_arguments:
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: active
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-17
 ---
 
 > [!def] Learning Outcomes
@@ -86,6 +88,9 @@ updated: 2026-12-05
 > [!claim] Beywl, W. & Zierer, K.
 > **区分术语混用与统计视野边界** [[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）在译校[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》时指出，英语原著在“学习成果（learning outcomes）”与“研究发现”两类语境下混用 `outcomes`；德译本据此援引影响导向评估词典（Beywl & Niestroj, 2009）将其严格限定为学习者知识、态度、技能或能力的预期变化与稳定状态。同时二人强调，尽管哈蒂在导言中承认方法、个人与社会能力同属学习成果，但全书系统评估仍主要集中于读写数理等核心学科认知成绩，致使低年级[[Homework|家庭作业]]对自我调节能力的培养以及[[Summer Vacation Length|暑期]]对儿童教化成长的非分数价值大幅落出统计视野。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 152–153, 158)]]
 
+> [!claim] Hattie, J., & Donoghue, G. M.
+> **将技能、意愿与热情同列为独立学习成果** 哈蒂与格雷戈里·多诺霍（Gregory M. Donoghue）在[[Learning Strategies|学习策略]]概念模型中主张，学业技能、学习意愿与学习热情不仅是输入条件，也是同样值得学校教育追求的独立学习成果；然而，由于既有元分析数据高度集中于学业成绩，2016 年的二阶元分析仍仅能定量检验学业技能产出，意愿与热情产出的策略优化机制尚待后续综合。[[Argument_Hattie_2016_npjSL|(Hattie & Donoghue, 2016)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -110,3 +115,4 @@ updated: 2026-12-05
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 辨析《可见的学习》对 `outcomes` 的双义混用，依据影响导向评估词典确立其操作定义，并以家庭作业与暑期案例说明学科认知测度对非认知成果的遮蔽（pp. 152–153, 158）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 将学业技能、学习意愿与学习热情同列为学校教育的独立学习成果，同时指出既有元分析数据仍局限于技能产出。

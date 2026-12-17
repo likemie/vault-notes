@@ -12,7 +12,7 @@ aliases:
 summary: "由全球教育治理中的多边组织、国家政府和跨国智库共同推动的政策修辞与规范框架，旨在界定未来劳动力市场所需关键能力并塑造教育政策与自我企业家主体性；实证研究揭示其存在技能空心化、实践转译断裂以及高教宏观倡导与微观评价滞后的制度脱节，二阶元分析证实合作学习对21世纪综合高阶技能具有显著促进效应（ES = 0.76/0.84）。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 83
+related_count: 84
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -75,6 +75,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Operationalization]]"
   - "[[Public Value]]"
+  - "[[Learning Strategies]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
@@ -89,7 +90,6 @@ related_instruments: []
 related_persons:
   - "[[Jason Beech]]"
   - "[[Michael Kratsios]]"
-  - "[[Charles Taylor]]"
 related_facts:
   - "[[OECD]]"
   - "[[UNESCO]]"
@@ -115,10 +115,11 @@ related_arguments:
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Gungor_2026_CP]]"
   - "[[Argument_Zhao_2020_JEC]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: active
 created: 2026-05-20
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 ---
@@ -241,7 +242,7 @@ updated: 2026-12-12
 ---
 
 > [!dev-timeline] [[Discourse|话语]]演变与跨国扩散阶段
-> - **阶段零（历史-物质起源） — [[Post-Fordism|后福特主义]]生产组织转型** 能力（Competence）概念源于企业管理由[[Charles Taylor|泰勒]]制向丰田制的转型，后福特主义劳动组织要求新型工人具备流程改善与团队协作能力；进入[[Global Policy Space\|全球政策空间]]后，其具体的资本主义车间历史起源被抽象化为普世教育命题。[[Argument_Beech_2009_CE\|(Beech, 2009a, pp. 353–355)]]
+> - **阶段零（历史-物质起源） — [[Post-Fordism|后福特主义]]生产组织转型** 能力（Competence）概念源于企业管理由泰勒制向丰田制的转型，后福特主义劳动组织要求新型工人具备流程改善与团队协作能力；进入[[Global Policy Space\|全球政策空间]]后，其具体的资本主义车间历史起源被抽象化为普世教育命题。[[Argument_Beech_2009_CE\|(Beech, 2009a, pp. 353–355)]]
 > - **第一阶段（2000 年代初） — 欧盟灵活素养规训与美国国家框架** [[European Commission|欧盟委员会]]通过里斯本战略与技能流动行动计划，将商业精神、自负盈亏与灵活技能确立为欧洲关键能力的核心，把宏观经济风险内化为个体的素养升级责任（[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias & Roussakis, 2009, pp. 484, 487]]）；同时 enGauge（2003）与美国 P21（2009）框架确立 4C 技能（[[Critical Thinking\|批判性思维]]、[[Creativity\|创造力]]、协作、沟通）雏形，强调数字时代素养。
 > - **第二阶段（2010 年代） — 跨国协调与多边私营共建** ATCS 跨国评估项目、美国 NRC 报告（2012）与世界经济论坛（WEF, 2016）加入，私营部门直接介入技能标准设定，确立标准化测量意图。
 > - **第三阶段（2010 年代末至 2020 年代初） — 全球指标趋同与产品下沉** [[OECD]]《学习罗盘 2030》（2019）与[[EU|欧盟]]八大关键素养高度同质化；[[PISA]] 通过创新领域（协作[[Problem Solving\|问题解决]]、创造性思维）实现跨国测量落地。（OECD, 2019; [[Argument_Zelinka_2022_SCD_subjectivity\|Zelinka, 2022, p. 254]]）
@@ -329,3 +330,4 @@ updated: 2026-12-12
 > - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 批判新自由主义教育治理与技能测量对教育[[Public Value|公共价值]]的窄化。
 > - [[Argument_Gungor_2026_CP|Güngör et al. (2026)]] — [[Meta-meta-analysis|二阶元分析]]，量化证实[[Cooperative Learning|合作学习]]对 21 世纪技能等高阶认知产出的显著促进效能（$ES = 0.76$），并纳入 Solissa et al. (2023)（$ES = 0.84$）作为直接实证支撑。
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合福柯规训理论解构欧盟政策话语，揭示“灵活技能与素养”及商业企业家精神如何被工具化用于重塑自我雇佣与风险自负的现代劳动主体。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 从[[Learning Strategies|学习策略]]模型出发批判脱离学科内容单独培育“21 世纪技能”的误区，论证技能与策略必须嵌入具体学科知识方能有效发展。

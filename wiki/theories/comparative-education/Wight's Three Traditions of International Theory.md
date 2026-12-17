@@ -8,10 +8,10 @@ aliases:
 summary: "马丁·怀特将国际关系思想归纳为现实主义（马基雅维利）、理性主义（格劳秀斯）和革命主义（康德）三大传统，分别以权力、权威和武力为核心概念，克莱里德斯将其引入比较教育以解构学科的注意力议程与知识生产"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 59
-theory_related_level: 5
-theory_related_stars: "💎⭐⭐"
-theory_related_color: "#ffedd5"
+theory_related_count: 60
+theory_related_level: 6
+theory_related_stars: "💎💎"
+theory_related_color: "#fef3c7"
 tags:
   - theory/international-relations
   - subject/comparative-education
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Knowledge Exchange]]"
   - "[[Reliability]]"
   - "[[Banal Imperialism]]"
+  - "[[Pedagogical Relation]]"
   - "[[Epistemology]]"
   - "[[Methodological Statism]]"
   - "[[Research Problem]]"
@@ -84,7 +85,7 @@ related_facts:
 confidence: high
 status: draft
 created: '2026-06-08'
-updated: 2026-12-13
+updated: 2026-12-17
 ---
 
 > [!theory-position] 理论定位
@@ -167,7 +168,7 @@ updated: 2026-12-13
 > - **成立条件** 当研究关注全球教育不平等、知识霸权、殖民遗产或南方国家的本土知识自主性时，该命题提供核心解释力。
 
 > [!example|notitle] 经验对照：工人学院借用与[[Banal Imperialism|平庸的帝国主义]]批判
-> 1970—1980 年代卡诺伊与[[Philip Altbach|菲利普·阿特巴赫]]（Philip Altbach）借依附理论重构地缘教育关系，越南、古巴与莫桑比克革命政府从苏联借用工人学院模式重塑阶级结构（p. 427）。当代批判研究则指出，PISA 等国际测评构成“[[Banal Imperialism|平庸的帝国主义]]”，甚至朱利安 1817 年学科开创计划也与帝国分类治理密切相关，因此需要引入南方理论与原住民认知实现知识脱钩（p. 428）。
+> 1970—1980 年代卡诺伊与[[Philip Altbach|菲利普·阿特巴赫]]（Philip Altbach）借依附理论重构地缘[[Pedagogical Relation|教育关系]]，越南、古巴与莫桑比克革命政府从苏联借用工人学院模式重塑阶级结构（p. 427）。当代批判研究则指出，PISA 等国际测评构成“[[Banal Imperialism|平庸的帝国主义]]”，甚至朱利安 1817 年学科开创计划也与帝国分类治理密切相关，因此需要引入南方理论与原住民认知实现知识脱钩（p. 428）。
 
 > [!theory-proposition] 延伸命题｜三大传统的共存交叉与学科张力的持久性
 > - **核心主张** 三大传统属于共存且交叉的理论形态，而非彼此替代的历史分期；比较教育内部的长期方法论争论本质上是不同国际关系预设冲突的投影（[[Argument_Klerides_2023_CE|Klerides, 2023, p. 431]]）。

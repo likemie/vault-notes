@@ -39,9 +39,11 @@ related_concepts:
   - "[[Technology Transfer]]"
   - "[[Social Economy]]"
   - "[[Instructional Design]]"
+  - "[[Praxeology]]"
   - "[[Paradigm]]"
   - "[[Strategic Autonomy]]"
   - "[[University-Industry Collaboration]]"
+  - "[[Global Perspectives]]"
   - "[[Regionness]]"
   - "[[Evaluation Research]]"
   - "[[Academic Risk Aversion]]"
@@ -85,14 +87,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-20
-updated: 2026-12-09
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Luo_2026_IFDCK"
 argument_key: "Argument_Luo_2026_IFDCK"
 argument_display_title: "From cooperation to de-risking: The making of “China Competence” in Germany’s policy transformation (2015–2024)"
 argument_kind: "journal-article"
-argument_related_count: 53
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -189,7 +191,7 @@ issuing_organization: ""
 > [!case] 第一阶段典型高校中国中心实践形态
 > 各高校中心根据自身学科特色探索了多元化的实践路径（Abels & Bode, 2022; Thelen et al., 2022）：
 > - **图宾根大学当代中国研究中心（China Centre in Tübingen, [[Chartered College of Teaching|CCT]]）** 强调人文对话与深度文化理解，依托传统汉学优势为全校理科与人文社科师生提供高阶汉语选修与文化国情讲座。
-> - **基尔应用技术大学中国实践学期（China Practice Semester, [[Creative Problem Solving|CPS]]）** 依托同济大学中德工程学院（Chinesisch-Deutsche Hochschule für Angewandte Wissenschaften, CDHAW）平台，面向工科学生推行将专业技术实训与跨文化沉浸式教学相融合的项目式培养方案。
+> - **基尔应用技术大学中国[[Praxeology|实践学]]期（China Practice Semester, [[Creative Problem Solving|CPS]]）** 依托同济大学中德工程学院（Chinesisch-Deutsche Hochschule für Angewandte Wissenschaften, CDHAW）平台，面向工科学生推行将专业技术实训与跨文化沉浸式教学相融合的项目式培养方案。
 > - **多特蒙德应用技术大学对华合作能力中心（Dortmunder Kompetenzzentrum China, DoKoChi）** 聚焦应用技术大学（Universities of Applied Sciences, UAS）特征，构建对接区域制造业中小企业对华合作需求的实务技能实训体系。
 > - **卡尔斯鲁厄理工学院（Karlsruhe Institute of Technology, KIT）CuLTURE China 项目** 打造跨学科工程创新论坛，组织机械、材料等优势工科学者研讨对华技术交流中的文化协调方案。
 
@@ -279,7 +281,7 @@ issuing_organization: ""
 
 > [!dimension] 第二阶段去风险治理的五大行动者实践矩阵
 > - **高校与跨校研究联合体（Regio-China 区域协同）**
->   除启动“全球视角下的世界构建：与中国的对话”（2020–2023）、“现代中国研究 II”（BMBF, 2024a）以及对外汉语习得科研专项（BMBF, 2024b）外，BMBF 于 2023 年设立学术界[[Regionness|区域性]]拓展中国能力（Regio-China）计划（BMBF, 2021a），资助 11 个跨校区域联合体与 1 项独立[[Evaluation Research|评估研究]]（共 12 项，见上表）。该计划旨在通过区域高校组网、资源共享与经验流通，消除德国各联邦州在涉华交往风控能力上的不均衡。
+>   除启动“[[Global Perspectives|全球视角]]下的世界构建：与中国的对话”（2020–2023）、“现代中国研究 II”（BMBF, 2024a）以及对外汉语习得科研专项（BMBF, 2024b）外，BMBF 于 2023 年设立学术界[[Regionness|区域性]]拓展中国能力（Regio-China）计划（BMBF, 2021a），资助 11 个跨校区域联合体与 1 项独立[[Evaluation Research|评估研究]]（共 12 项，见上表）。该计划旨在通过区域高校组网、资源共享与经验流通，消除德国各联邦州在涉华交往风控能力上的不均衡。
 > - **公共资优人才促进基金会（China-KoBe 贯通培育）**
 >   BMBF 资助[[Nicholas Hans|汉斯]]·[[Edmund Burke|伯克]]勒基金会（Hans Böckler Stiftung）与德国经济基金会设立中国能力奖学金培训中心联合项目（China-Kompetenz-Zentrum für Begabtenförderungswerke, China-KoBe，2020–2023），自 2023 年 4 月起由汉斯·伯克勒基金会独立运营。项目选拔全德 13 家受国家支持的杰出学生促进机构（Begabtenförderungswerke）资助的顶尖本科生与博士生，开展涵盖国内预科研修、高强度语言集训与赴华实地学期的三年制贯通培养。
 > - **商业律师事务所与尽职审查数据库（穿透式风控落地）**

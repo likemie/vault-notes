@@ -9,10 +9,10 @@ aliases:
 summary: "社会科学与教育研究的基本认识论与方法论取向，将社会世界视为主观意识、语言符号与人造意义的建构产物；在组织与方法论上持唯名论、反实证主义、意志论与个例式假定，在比较教育学史中历经战后实证范式的系统清洗、批判二元论的情境整合以及后现代思潮对多元真理体制的重新合法化。"
 type: concept
 domain: "educational-philosophy"
-related_count: 55
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - paradigm/interpretive
   - theme/epistemology
@@ -26,7 +26,6 @@ related_concepts:
   - "[[Intentionality]]"
   - "[[Falsification]]"
   - "[[Absolutist]]"
-  - "[[Postpositivism]]"
   - "[[Paradigm]]"
   - "[[Champ]]"
   - "[[Hypothesis]]"
@@ -55,6 +54,9 @@ related_concepts:
   - "[[Intangible Spiritual Forces]]"
   - "[[Value Neutrality]]"
   - "[[Incommensurability]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Judgment of Taste]]"
+  - "[[Romantic Irony]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Structural Functionalism]]"
@@ -75,15 +77,18 @@ related_persons:
   - "[[Philip Altbach]]"
   - "[[Michael Sadler]]"
   - "[[Isaac Kandel]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Immanuel Kant]]"
 related_facts:
   - "[[CREATES Project]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Mattheou_2009_ScientificParadigm]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
 confidence: high
 status: draft
 created: 2026-06-14
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -99,9 +104,9 @@ updated: 2026-12-09
 > [!citation-card] 伯勒尔与摩根论主观主义的核心关切
 > 持主观主义取向的研究者强调个体主观经验在社会世界创造中的重要性。主要关注点在于理解个体如何创造、修改和解释他们所置身的世界。这一取向兼顾量化和质性；重点放在对独特的、个别案例的解释和理解上，而非一般的、普遍的情况；兴趣在于一个主观的、相对主义的社会世界，而非一个绝对主义的外部实在。这种以关注独特个体案例为特征的方法论取向被称为个例式进路。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]]
 >
-> *The principal concern is with an understanding of the way in which the individual [[CREATES Project\|CREATES]], modifies and interprets the world in which he or she finds himself or herself... The approach now takes on a qualitative as well as quantitative aspect... emphasis is placed on the explanation and understanding of the unique and the particular individual case rather than the general and the universal... interest is in a subjective, relativistic social world rather than an [[Absolutist]], external reality... This approach is termed idiographic.*
+> *The principal concern is with an understanding of the way in which the individual [[CREATES Project|creates]], modifies and interprets the world in which he or she finds himself or herself... The approach now takes on a qualitative as well as quantitative aspect... emphasis is placed on the explanation and understanding of the unique and the particular individual case rather than the general and the universal... interest is in a subjective, relativistic social world rather than an [[Absolutist]], external reality... This approach is termed idiographic.*
 
-> [!citation-card] 战[[Postpositivism\|后实证主义]]对主观主义与印象主义的[[Paradigm\|范式]]清洗
+> [!citation-card] 战后[[Positivism\|实证主义]]对主观主义与印象主义的[[Paradigm\|范式]]清洗
 > 比较教育学在 1950 年代末全面开启了争夺科学身份的学术转型。批评者断言，该领域获得科学地位的根本前提，在于彻底废除印象主义、主观主义、思辨、直觉与先验倾向，这些特质与先驱者历史哲学著述所滋养的质性及价值负荷特征紧密相连。新范式要求理解与解释不再依赖于比较学者直觉、有教养而敏感的心智，而必须立足于由法则和可检验定量假说构成的硬核科学理论。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 61–62)]]
 >
 > *A fundamental prerequisite for the [[Champ\|field]] to acquire scientific status was, according to the critics, the abolition of impressionism, subjectivity, speculation, intuition and predisposition, generically linked, with its qualitative and value-laden character, as this had been nurtured by the historical and philosophical work of its forefathers (Templeton, 1958; Epperson & Schmuck, 1963; Clayton, 1972)... Yet understanding and explanation should not be based any longer on the intuitive, cultivated and sensitive mind of the comparativist but on a hard-core scientific theory, comprising laws and verifiable quantitative [[Hypothesis\|hypotheses]] that would stand exhaustive empirical test.*
@@ -131,7 +136,7 @@ updated: 2026-12-09
 > - **[[Idiographic\|个例式]]方法论（Idiographic Approach）** 聚焦对独特个别案例的深入剖析与理解，通过语言、叙事与符号意义的系统分析呈现社会现实，以此作为跨情境理解的基础。
 
 > [!taxonomy] 格林菲尔德组织主观主义十维度矩阵
-> - **哲学基础** 观念论（Idealism）——世界客观存在，但不同个体以截然不同的方式解释它；组织是被发明的社会实在。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]]
+> - **哲学基础** 观念论（Idealism）：世界客观存在，但不同个体以截然不同的方式解释它；组织是被发明的社会实在。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]]
 > - **社会科学角色** 发现与揭示不同人群如何解释他们所生活的世界。
 > - **社会实在基本单位** 单独行动或在集体中互动的个体。
 > - **理解的方法** 解释个体赋予其行动的主观意义，发现此类行动背后遵循的主观规则。
@@ -200,7 +205,7 @@ updated: 2026-12-09
 
 > [!dev-timeline] 概念演变
 > - **19 世纪末–20 世纪初 — 古典人文历史主义确立** [[Michael Sadler\|迈克尔·萨德勒]]（Michael Sadler）与[[Isaac Kandel\|艾萨克·坎德尔]]（Isaac Kandel）将比较教育学建立在对[[Intangible Spiritual Forces\|无形精神力量]]、民族历史与文化理想的主观同情性理解之上。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 59–60)]]
-> - **1950 年代末–1960 年代 — 战[[Postpositivism\|后实证主义]]对主观主义的系统清算** 比较教育学掀起争夺科学地位的运动，坦普尔顿、安德森与诺亚等人强烈要求废除主观主义、印象主义与哲学思辨，代之以大[[Sample Size Determination\|样本量]]化与[[Variable\|变量]]函数共变。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 61–62, 65–66)]]
+> - **1950 年代末–1960 年代 — 战后[[Positivism\|实证主义]]对主观主义的系统清算** 比较教育学掀起争夺科学地位的运动，坦普尔顿、安德森与诺亚等人强烈要求废除主观主义、印象主义与哲学思辨，代之以大[[Sample Size Determination\|样本量]]化与[[Variable\|变量]]函数共变。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 61–62, 65–66)]]
 > - **1965–1970 年代初 — 霍姆斯[[Critical Dualism\|批判二元论]]的情境折衷** 霍姆斯运用波普尔批判二元论，将人类主观意志与文化信仰界定为“规范法则”，在批判实证派放逐主观精神的同时，实现了主观规范模式与客观社会学法则的综合。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 62–63, 67)]]
 > - **1975–1979 年 — 组织与社会学主观主义理论化** 格林菲尔德（1975）系统提出组织主观主义十维度理论，伯勒尔与摩根（1979）正式在四组假设构架中确立主观主义[[Paradigm\|范式]]（[[Nominalism\|唯名论]]、[[Interpretive Paradigm\|反实证主义]]、意志论与[[Idiographic\|个例式]]）。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]]
 > - **1980 年代至今 — 后现代转向与主观主义范式合法化** 实证规划神话破产与量子力学不确定性转向促使后现代思潮崛起，[[Grand Theory\|宏大理论]]被解构，主观、质性与参与性方法获得等同的学术合法性，学科走向复数真理体制。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 68–69)]]
@@ -225,6 +230,7 @@ updated: 2026-12-09
 > - **唯我论与相对主义困境** 批评者指出，极端主观主义将实在完全还原为个体意识与语言符号，容易滑向不可知论与极端的相对主义泥潭，难以对不同主观解释的优劣真伪作出理性裁决。
 > - **跨国可比性与概括化难题** 过于执迷于个案的独特性与个别性，导致研究结论难以向更广泛的制度情境迁移，无法满足宏观教育系统政策规划与资源调配的决策需求。
 > - **对结构性力量的漠视** 偏重微观互动与主观意义赋予，容易忽视宏观资本主义经济结构、阶层再生产与国家强制权力对个体行动的客观硬性约束。
+> - **[[Philosophical Aesthetics|美学]]史中的主观主义批判** 在德国观念论美学中，[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）批评[[Immanuel Kant|康德]]将美学建基于感性与想象力，使[[Judgment of Taste|鉴赏判断]]滞留于主观浅表层面，无法对艺术作品本身的客观真理作出论断。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 93–94)]]
 
 > [!warning|limits] 适用局限
 > 主观主义取向高度契合于微观学校文化剖析、教师与学生主体体验探究、以及政策实施过程中的意义建构研究；但不适宜单独用于需要精确投入产出核算、大样本财政预测或国家级教育质量宏观监测的研究场景。
@@ -232,12 +238,20 @@ updated: 2026-12-09
 ---
 
 > [!entry-map] 条目关联
-> - 上位维度：[[Epistemology|认识论]] / [[Ontology|本体论]]
-> - 对立概念：[[Objectivism|客观主义]]
-> - 关联范式：[[Positivism|实证主义]] / [[Critical Dualism|批判二元论]]
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Epistemology\|认识论]] | 概念 | 上位维度，主观主义主张社会知识源于个体经验与情境意义诠释。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]] |
+> | [[Ontology\|本体论]] | 概念 | 上位维度，主观主义在本体论上持唯名论立场，将组织视作人类发明的社会实在。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]] |
+> | [[Objectivism\|客观主义]] | 概念 | 伯勒尔与摩根四维假设框架中与主观主义相对立的另一极。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]] |
+> | [[Positivism\|实证主义]] | 概念 | 战后比较教育学中力图清洗主观主义与印象主义的主导科学范式。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 61–62, 65–66)]] |
+> | [[Critical Dualism\|批判二元论]] | 概念 | 霍姆斯借以将主观信念与文化规范重新纳入情境分析的折衷路径。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 62–63, 66–67)]] |
+> | [[Judgment of Taste\|鉴赏判断]] | 概念 | 美学领域中因立足感性与想象力而受到黑格尔主观主义批判的康德核心概念。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 93–94)]] |
+> | [[Georg Wilhelm Friedrich Hegel\|黑格尔]] | 人物 | 从客观真理立场批判康德美学主观主义的德国观念论哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 93–94)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011)]] — 详述伯勒尔与摩根的主观—客观四组假设构架，以及格林菲尔德组织主观主义十维度分析矩阵。
-> - [[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009)]] — 系统考掘战后比较教育学中[[Positivism\|实证主义]]对主观主义的清洗运动、霍姆斯[[Critical Dualism\|批判二元论]]对主观规范的情境整合，以及后现代思潮对多元真理体制与主观阐释进路的重新合法化。
+> - [[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009)]] — 考掘战后比较教育学中实证主义对主观主义的清洗、霍姆斯批判二元论的情境整合与后现代重新合法化。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch05\|Hammermeister (2002)]] — 第 5 章阐述黑格尔对康德美学主观主义与[[Romantic Irony|浪漫反讽]]主观任性的客观真理批判（pp. 93–94）。

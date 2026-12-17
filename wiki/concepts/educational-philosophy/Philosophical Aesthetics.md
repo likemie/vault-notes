@@ -7,7 +7,7 @@ aliases:
 summary: "以感性认识、美与艺术的本体论、认识论及实践功能为研究对象的独立哲学分支，18世纪中期由鲍姆加登在德国首次命名并开创体系。"
 type: concept
 domain: "educational-philosophy"
-related_count: 95
+related_count: 99
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -27,14 +27,17 @@ related_concepts:
   - "[[Independent Knowing]]"
   - "[[Mimesis]]"
   - "[[Document]]"
-  - "[[Paradigm]]"
   - "[[Aesthetic Truth]]"
+  - "[[Paradigm]]"
   - "[[Aesthetic Education]]"
   - "[[Disinterested Pleasure]]"
+  - "[[The Absolute]]"
   - "[[Aesthetic Intuition]]"
   - "[[Romantic Irony]]"
   - "[[Absolute Spirit]]"
+  - "[[Sensual Appearance of the Idea]]"
   - "[[End of Art]]"
+  - "[[Aesthetics of Ugliness]]"
   - "[[Ersatz Religion]]"
   - "[[Principle of Sufficient Reason]]"
   - "[[Aestheticism]]"
@@ -106,6 +109,7 @@ related_theories:
   - "[[Schopenhauer's Aesthetics]]"
   - "[[Critical Theory]]"
   - "[[Schiller's Theory of Drives]]"
+  - "[[Neoplatonic Aesthetics]]"
   - "[[Kierkegaard's Aesthetics]]"
   - "[[Nietzsche's Aesthetics]]"
   - "[[Cassirer's Aesthetics]]"
@@ -149,7 +153,7 @@ updated: 2026-12-17
 > |---|---|---|---|---|
 > | **核心对象** | 感性认识、美与艺术的本体论与认识论地位 | 具体艺术作品的阐释、鉴赏与价值评定 | 指导具体门类艺术创作的技术准则与风格法则 | 艺术风格、媒介流变与社会历史情境的演进史 |
 > | **探究方法** | 先验批判、范畴推导、存在论解构与辩证法 | 文本细读、修辞分析与审美直觉评价 | 规范性法则传授与范本[[Mimesis\|模仿]]操练 | 历史[[Document\|文献]]考证、图像学分析与社会学阐释 |
-> | **理论旨趣** | 确立感性认识合法性与艺术真理器官功能 | 引导公众鉴赏并确立当代文化评判标准 | 保障作品符合古典和谐与修辞得体规程 | 重构艺术作品的历史发生学与语境意义 |
+> | **理论旨趣** | 确立感性认识合法性与[[Aesthetic Truth\|艺术真理]]器官功能 | 引导公众鉴赏并确立当代文化评判标准 | 保障作品符合古典和谐与修辞得体规程 | 重构艺术作品的历史发生学与语境意义 |
 
 ---
 
@@ -191,7 +195,7 @@ updated: 2026-12-17
 ---
 
 > [!concept-proposition] 命题三｜谢林与早期浪漫派把艺术推为先于科学的认识论顶点
-> **认识论中心主义美学范式** 1800 年前后，谢林与早期浪漫派颠覆康德将艺术附庸于自然的等级，把艺术确立为克服概念分裂、揭示绝对者的最高认识器官。
+> **认识论中心主义美学范式** 1800 年前后，谢林与早期浪漫派颠覆康德将艺术附庸于自然的等级，把艺术确立为克服概念分裂、揭示[[The Absolute|绝对者]]的最高认识器官。
 
 > [!claim] Hammermeister, K.
 > **从哲学顶点到概念再阐释** 谢林在《[[System of Transcendental Idealism|先验唯心论体系]]》（1800）中借[[Aesthetic Intuition|审美直观]]把艺术推为哲学唯一真实而永恒的工具（*organon*）与文献（*document*），以克服概念判断制造的主客分裂；随后在《[[Philosophy of Art|艺术哲学]]》（1802–1805）转向新[[Plato|柏拉图]]主义，将艺术品界定为永恒理念在感官世界中的映象，最终仍须由哲学家以概念加以阐释。整个浪漫派范式将艺术的认识论功能置于首位、次化本体论并排斥功利与道德实践，既启发了[[Martin Heidegger|海德格尔]]与[[Theodor Adorno|阿多诺]]的现代批判，也因认识论全面审美化与[[Romantic Irony|浪漫反讽]]的无限自我消解瓦解了公共沟通所需的概念根基，直接促使[[Georg Wilhelm Friedrich Hegel|黑格尔]]与克尔凯郭尔展开哲学反击。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–66, 73–86)]]
@@ -199,10 +203,10 @@ updated: 2026-12-17
 ---
 
 > [!concept-proposition] 命题四｜黑格尔在[[Absolute Spirit|绝对精神]]体系中反转浪漫派秩序，将历史发展引入系统美学并宣告艺术最高功能的终结
-> **客观唯心论与艺术的历史化** 黑格尔在《哲学科学百科全书》与《美学讲演录》中终结了浪漫派“艺术高于哲学”的认识论范式，将美界定为理念的感性显现，并将艺术史三阶段与媒介物质性递减平行对应。
+> **客观唯心论与艺术的历史化** 黑格尔在《哲学科学百科全书》与《美学讲演录》中终结了浪漫派“艺术高于哲学”的认识论范式，将美界定为[[Sensual Appearance of the Idea|理念的感性显现]]，并将艺术史三阶段与媒介物质性递减平行对应。
 
 > [!claim] Hegel, G. W. F. & Hammermeister, K.
-> **从理念感性显现到艺术终结与当代修补** 在[[Absolute Spirit|绝对精神]]体系中，艺术与启示宗教、哲学共享同一真理内容，却因受限于感性显现而位于初级环节，最终在反思时代让位于哲学概念知识，形成[[End of Art|艺术终结论]]。尽管这一双轴体系略过了文艺复兴以来的大批艺术成就并赋予诗以例外特权，但它首次将起源历史性与功能历史性引入系统美学，启发了现代艺术史学科的兴起；当代诠释学则借由将艺术真理重定为现实多样性与各地社会伦理，并吸纳黑格尔派丑学，为这一体系开拓了延续路径。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 87–95, 97–108)]]
+> **从理念感性显现到艺术终结与当代修补** 在[[Absolute Spirit|绝对精神]]体系中，艺术与启示宗教、哲学共享同一真理内容，却因受限于感性显现而位于初级环节，最终在反思时代让位于哲学概念知识，形成[[End of Art|艺术终结论]]。尽管这一双轴体系略过了文艺复兴以来的大批艺术成就并赋予诗以例外特权，但它首次将起源历史性与功能历史性引入系统美学，启发了现代艺术史学科的兴起；当代诠释学则借由将艺术真理重定为现实多样性与各地社会伦理，并吸纳黑格尔派[[Aesthetics of Ugliness|丑学]]，为这一体系开拓了延续路径。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 87–95, 97–108)]]
 
 ---
 
@@ -267,7 +271,7 @@ updated: 2026-12-17
 > - **1755–1761 — 情感与心理转向** 门德尔松发表《论情感的书信》与《狂想曲》，将美学从认识论转向主体愉悦、[[The Sublime|崇高]]与审美教育。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14–19)]]
 > - **1781–1790 — 语义定型与独立学科确立** [[Immanuel Kant|康德]]在《纯粹理性批判》（1781）“先验感性论”中沿用感性经验先验条件之旧义，而在 1790 年《判断力批判》中正式将其转为关于鉴赏、美与艺术的哲学（同时区分哲学的“批判”即可能性条件探究与[[Johann Gottfried von Herder|约翰·戈特弗里德·赫尔德]]（Johann Gottfried Herder）、[[Gotthold Ephraim Lessing|莱辛]]的艺术批评），借由论证美独立于理论与道德两方面的概念知识，首次将哲学美学确立为一门独立学科，开启以形式主义、主观化及脱离认知与道德为特征的首个强美学范式；奥多·马夸德（Odo Marquard）将 18 世纪哲学美学的兴起解释为科学理性无法把握现实总体（物自体不可知）与[[Phronesis|实践理性]]脱离善的具体存在之双重挫折下的居间调停。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 23–24, 39–41, 219 n.2)]]
 > - **1795 — 历史化与人类学转向** [[Friedrich Schiller|席勒]]在《[[Aesthetic Education|审美教育]]书简》中批判康德美学的主观与非历史局限，引入历史维度、[[Schiller's Theory of Drives|冲动学说]]与[[Play Drive|游戏冲动]]，将美学重塑为应对现代性分裂与通向道德共同体的中介桥梁，开启从先验唯心论向[[Georg Wilhelm Friedrich Hegel|黑格尔]]客观唯心论的过渡。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 42–44, 51–54)]]
-> - **1800–1807 — 浪漫派美学与认识论中心主义** 谢林在《先验唯心论体系》（1800）中以[[Aesthetic Intuition|审美直观]]确立艺术高于概念哲学的地位，随后在《艺术哲学》（1802–1805）转向新柏拉图主义，将艺术品界定为永恒理念的感官映象并交由哲学阐释；浪漫派将艺术认识论功能绝对化的范式深远启发了海德格尔与阿多诺，并引发黑格尔对哲学地位的反转。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–66, 74–86)]]
+> - **1800–1807 — 浪漫派美学与认识论中心主义** 谢林在《先验唯心论体系》（1800）中以[[Aesthetic Intuition|审美直观]]确立艺术高于概念哲学的地位，随后在《艺术哲学》（1802–1805）转向[[Neoplatonic Aesthetics|新柏拉图主义]]，将艺术品界定为永恒理念的感官映象并交由哲学阐释；浪漫派将艺术认识论功能绝对化的范式深远启发了海德格尔与阿多诺，并引发黑格尔对哲学地位的反转。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–66, 74–86)]]
 > - **1817–1835 — 绝对精神体系与历史化转向** [[Georg Wilhelm Friedrich Hegel|黑格尔]]在《哲学科学百科全书》与《美学讲演录》中将美界定为理念的感性显现，把艺术安置在[[Absolute Spirit|绝对精神]]的初级环节，反转浪漫派“艺术高于哲学”的秩序，并以历史三阶段与媒介谱系启发了现代艺术史学科。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 87–95, 97–103)]]
 > - **1818 — 唯意志论逆转与唯美主义先声** [[Arthur Schopenhauer|阿图尔·叔本华]]（Arthur Schopenhauer）在《作为意志和表象的世界》中以非理性盲目意志取代理性本原，将艺术静观界定为短暂摆脱[[Principium Individuationis|个体化原理]]痛苦与直觉理念的安慰通道，并把音乐置于艺术顶端，由此开启对唯心论美学的怀疑论拆解与避世转向。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–127)]]
 > - **1843–1889 — 反唯心论的存在论降格与哲学审美化** 克尔凯郭尔在《非此即彼》等著述中越过唯心论回到 *aisthesis*，将审美生活定位于须由伦理扬弃的初级阶段；[[Friedrich Nietzsche|尼采]]则从《悲剧的诞生》与实证主义批判走向 1880 年代的应用生理学与全面哲学审美化，将美学推上取代形而上学的第一哲学位置。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 128–150)]]

@@ -48,7 +48,7 @@ related_methods:
   - "[[Historical-Comparative Method]]"
 related_instruments: []
 related_persons:
-  - "[[Charles Taylor]]"
+  - "[[Marcel Mauss]]"
 related_facts:
   - "[[CHIPS and Science Act]]"
   - "[[European Chips Act]]"
@@ -74,7 +74,7 @@ sources:
 part_of:
 status: active
 created: 2026-10-04
-updated: 2026-12-12
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Bown_2024_JEconPersp"
@@ -180,7 +180,7 @@ issuing_organization: ""
 > | 7 | 仙童半导体（Fairchild） | 富士通（Fujitsu） | 摩托罗拉（Motorola） | SK 海力士（SK Hynix） | 博通（Broadcom，无晶圆） |
 > | 8 | 日立（Hitachi） | 三菱电机（Mitsubishi） | 美光科技（Micron） | 意法半导体（STMicro） | 英伟达（Nvidia，无晶圆） |
 > | 9 | 东芝（Toshiba） | 国家半导体（National Semiconductor） | 现代电子（Hyundai） | 美光科技（Micron） | 德州仪器（Texas Instruments） |
-> | 10 | 莫斯泰克（Mostek） | 飞利浦（Philips） | 日立（Hitachi） | 高通（Qualcomm，无晶圆） | 苹果（Apple，内部自研） |
+> | 10 | [[Marcel Mauss\|莫斯]]泰克（Mostek） | 飞利浦（Philips） | 日立（Hitachi） | 高通（Qualcomm，无晶圆） | 苹果（Apple，内部自研） |
 
 日本半导体企业在 1980 年代的崛起，根植于其产业政策支持与独特的产业组织结构。
 
@@ -289,7 +289,7 @@ issuing_organization: ""
 > [!proc] 美国现代产业政策的攻守兼备组合
 > 1. **单边制裁与实体清单** 特朗普政府将华为、中芯国际列入实体清单，扩充外国直接产品规则（FDPR），禁止台积电等代工厂使用含有美国技术的设备和软件为华为代工。
 > 2. **全面先进制程出口管制** 拜登政府于 2022 年 10 月发布 2022 年 10 月[[October 2022 US Semiconductor Export Controls|美国半导体出口管制]]新规，设立先进制程技术阈值（逻辑芯片 $\le 16/14\,\text{nm}$、DRAM $\le 18\,\text{nm}$、与非闪存（NAND Flash Memory, NAND）$\ge 128$ 层），全面禁止先进芯片、制造设备及设计软件对华出口，限制美国公民与永久居民支持在华先进晶圆厂运营，并游说荷兰（ASML）与日本（东京电子）在 2023 年建立三边制造设备禁运同盟。
-> 3. **巨额本土制造补贴** 2022 年[[United States Congress|美国国会]]通过 [[CHIPS and Science Act|芯片与科学法案]]（CHIPS and Science Act），提供 390 亿美元直接建厂补贴与 25% 投资税收抵免，吸引台积电（亚利桑那州）、三星（德州[[Charles Taylor|泰勒]]）、美光（纽约州）与英特尔在本土建设先进制程晶圆厂。
+> 3. **巨额本土制造补贴** 2022 年[[United States Congress|美国国会]]通过 [[CHIPS and Science Act|芯片与科学法案]]（CHIPS and Science Act），提供 390 亿美元直接建厂补贴与 25% 投资税收抵免，吸引台积电（亚利桑那州）、三星（德州泰勒）、美光（纽约州）与英特尔在本土建设先进制程晶圆厂。
 > 4. **前沿研发与[[Workforce Development|劳动力发展]]专项拨款** 法案在 527 亿美元直接资金中专列 130 亿美元用于先进研发与劳动力技能培训（Workforce Development），汲取 SEMATECH 及欧洲大学微电子中心（IMEC）的产学研发枢纽经验，着力补齐本土工程技术人才短板，并创新性设立托儿服务（Childcare）配套要求与超额利润分享条款。
 > 5. **严格护栏条款（Guardrails）** 规定接受美国补贴的企业在未来 10 年内严禁在被列为关切国家（特别是中国）大幅扩建或升级先进制程产能（扩产比例严格限制在 5% 以内）。
 > 6. **友岸外包与区域协作** 设立 5 亿美元国际技术安全与创新基金（International Technology Security and Innovation Fund, ITSI），与越南、哥斯达黎加、巴拿马等建立伙伴关系，推动封装测试产线的分散转移。

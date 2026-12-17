@@ -48,15 +48,18 @@ related_concepts:
   - "[[Educational Soft Power]]"
   - "[[Japanese New Nationalism]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[Multilingualism]]"
   - "[[Multiculturalism]]"
   - "[[International-mindedness]]"
   - "[[Third Culture Kids]]"
+  - "[[Intercultural Competence]]"
   - "[[Employability]]"
   - "[[School Vouchers]]"
   - "[[University-Industry Collaboration]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Global Citizenship]]"
   - "[[Diversity Courses]]"
+  - "[[Pedagogical Relation]]"
 related_theories:
   - "[[International Education Ideology Framework]]"
   - "[[Four Quadrants of Educational Internationalization]]"
@@ -97,6 +100,7 @@ related_facts:
   - "[[Fulbright Program]]"
   - "[[Race to the Top]]"
   - "[[The Spring Grove School]]"
+  - "[[United Nations International School]]"
   - "[[Putting the World into World-Class Education]]"
   - "[[EdInvest]]"
   - "[[Taiwan Higher Education Export Action Plan]]"
@@ -106,16 +110,16 @@ sources:
 part_of:
 status: draft
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Chiu_2012_JCST"
 argument_key: "Argument_Chiu_2012_JCST"
 argument_display_title: "全球化时代国际教育中的意识形态"
 argument_kind: "journal-article"
-argument_related_count: 76
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 80
+argument_related_level: 8
+argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 journal: "Journal of Curriculum Studies (Taiwan)"
 book_title: ""
@@ -303,7 +307,7 @@ issuing_organization: ""
 > - **美国：从外交资产到经济—军事双重国家安全计划** 2000 年美国总统比尔·克林顿（Bill Clinton）发布《国际教育政策》，推出鼓励外籍生赴美、倡议美生出国留学、扩大富布赖特计划以及支持州与地方推进外语和文化学习四项举措。时任国务卿马德琳·奥尔布赖特（Madeleine Albright）直言：“美国外交政策的目标因国际教育而获益无穷，即外交政策透过至国外留学的美国人民，以及曾经访问美国而对美国文化及政府体系有深一层了解的各国领袖来推动。我见证这些计划都是美国最宝贵的资产”（NAFSA, 2000）。2008 年贝拉克·奥巴马（Barack Hussein Obama II）上任后基于国家安全导入 Start Talk 等外语计划，联邦与各州投入巨资推动《迈向巅峰》方案带动全美外语潮（US Department of Education, 2009）。沃尔特·帕克（Walter Parker）据此将美国国际教育定性为民族主义主导的国家安全计划，兼备两层意涵：经济上确保维持或重获国家[[Competitiveness|竞争力]]，军事上因沟通是军事要务、了解敌人语言文化为致胜关键，借此强化战备力量（Parker, 2008）。
 > - **加拿大：[[Internationalization of Higher Education|高等教育国际化]]的外交软实力转化** 加拿大联邦政府在海外发展援助与国际文化关系两大领域成功运用高等教育国际化达成外交目的，使国际教育成为加拿大外交软实力（Trilokekar, 2010）。
 > - **日本：1980—1990 年代课程改革中的[[Japanese New Nationalism|新民族主义]]三策** 戚与张（Qi & Zhang）借助米歇尔·福柯（Michel Foucault）权力概念检视日本课改论述，发现其有组织地推动新民族主义，落实在三项政策上：国际化必须先日本化；语言政策强调日语应成为国际流通语言；突出日本文化的重要性（Qi & Zhang, 2008）。这种新民族主义作为对全球化的反作用，表面标榜贡献世界社会，实质意在向外传播日本文化以扩大影响力。
-> - **新加坡：国家忠诚、英语枢纽与经济规划的三重整合** 乔尔·斯普林（Joel Spring）从三方面剖析新加坡如何借教育强化国家忠诚：第一，坚持民族主义传统教育形式，使新加坡人无论身处何地都维系对国家与经济体系的认同与忠诚；第二，政府通过多元语言文化支持化解多族群张力，同时凸显英语作为全球语言的重要地位；第三，将经济规划直接融入教育规划，调整课程对接经济需求，引导学生在观念上把工作等同于报效国家经济，同时向跨国公司领导者传递新加坡是安全经济活动天堂的信号（Spring, 2004）。
+> - **新加坡：国家忠诚、英语枢纽与经济规划的三重整合** 乔尔·斯普林（Joel Spring）从三方面剖析新加坡如何借教育强化国家忠诚：第一，坚持民族主义传统教育形式，使新加坡人无论身处何地都维系对国家与经济体系的认同与忠诚；第二，政府通过[[Multilingualism|多元语言]]文化支持化解多族群张力，同时凸显英语作为全球语言的重要地位；第三，将经济规划直接融入教育规划，调整课程对接经济需求，引导学生在观念上把工作等同于报效国家经济，同时向跨国公司领导者传递新加坡是安全经济活动天堂的信号（Spring, 2004）。
 > - **国际文凭组织（IBO）：非国家行动体中的隐性民族主义渗透** 若以为跨国企业或国际学校等有条件忠诚社会代表因不效忠特定国家便无民族主义意识形态，则脱离现实；盛行全球的国际文凭（IB）虽宣称培养国际了解与[[Multiculturalism|多元文化]]欣赏，内外部对其过度单一化、西方化的批评从未间断，印证民族主义即便没有国家头衔同样能够运作（Taylor & Porath, 2006）。
 
 > [!sub-claim] 2. 国际学校与国际文凭正从和平理想转向市场竞争与升学工具
@@ -317,7 +321,7 @@ issuing_organization: ""
 >
 > - **早期先驱与国际和平运动期（1866—1924 年）**
 >
->   西方首所国际学校[[The Spring Grove School|斯普林格罗夫学校]] 1866 年设立于如今英国希斯罗机场附近，随后 1910 年美国波士顿国际和平学校（后转型为世界和平基金会）、1921 年诺贝尔文学奖诗人拉宾德拉纳特·泰戈尔（Rabindranath Tagore）在加尔各答附近创办的桑蒂尼克坦国际学校、1921 年丹麦国际民众高等学校以及 1924 年服务国际联盟子女的日内瓦国际学校与战后纽约联合国国际学校相继出现，均带浓厚和平与国际主义色彩（Sylvester, 2002）。
+>   西方首所国际学校[[The Spring Grove School|斯普林格罗夫学校]] 1866 年设立于如今英国希斯罗机场附近，随后 1910 年美国波士顿国际和平学校（后转型为世界和平基金会）、1921 年诺贝尔文学奖诗人拉宾德拉纳特·泰戈尔（Rabindranath Tagore）在加尔各答附近创办的桑蒂尼克坦国际学校、1921 年丹麦国际民众高等学校以及 1924 年服务国际联盟子女的日内瓦国际学校与战后[[United Nations International School|纽约联合国国际学校]]相继出现，均带浓厚和平与国际主义色彩（Sylvester, 2002）。
 >
 > - **规模剧增与概念外延扩大期（1964—2000 年代）**
 >
@@ -344,7 +348,7 @@ issuing_organization: ""
 > [!case] 三项案例：国际学校与 IB 如何从理想走向实用
 > - **[[The Spring Grove School|斯普林格罗夫学校]]（1866—1889 年）：首所国际学校的 23 年拉锯** 位于如今英国希斯罗机场附近，首年招收 80 名来自法、德、意、西、葡、美、印度、巴西、智利、尼加拉瓜十国富裕家庭的学生，不限国籍、宗教与种族。学校课程具备三项特色：借物理科学与数学训练推理习惯、强化语文教育、推动国际主义。这所学校运作 23 年后于 1889 年关闭，全程呈现国内教育体系传统目标与国际教育为学生进入全球社会做准备之间的持续拉锯（Sylvester, 2002）。
 > - **国际文凭（IB）的扩张与理想／实用两难** IBO 会员校自 1970 年 20 所增至 2012 年覆盖 143 国 3,459 所、学生达 1,044,000 人；总部位于瑞士日内瓦，并在英国巴斯、中国北京、卡迪夫、印度孟买、美国纽约、新加坡、澳洲悉尼、日本东京与加拿大温哥华设有分部（IBO, 2010）。IB 初创偏重意识形态型并沿用法国前教育部长埃德加·富尔（Edgar Faure）倡导的学会学习理念（Fox, 1998），如今却日趋实用化并常遭文化帝国主义批评。范奥德（Lodewijk Van Oord）从教育目标、课程内容与知识论三层面点出三重症结：①课程虽渐国际化，西方思想仍是知识论基石，实质偏向面向赴西方发展学生的西方自由课程；②真正促进国际了解的是国际学校多元环境，而非课程本身；③推动非西方知识向西方化转型（Van Oord, 2007）。IB 由此陷入实用主义（为获西方大学承认文凭须西方化）与理想主义（倡导多元文化）的结构两难（Taylor & Porath, 2006）。
-> - **香港国际学校与全球新游民小社会** 高度全球化主义者（hyperglobalist）预言全球经济将分化出新赢家与新输家，接受优质国际教育者成为牧本（Makimoto）与曼纳斯（Manners）笔下新游牧时代的全球新游民（[[Third Culture Kids|global nomads]]）与第三文化孩童（third culture kids）（Anttila-Muilu, 2004; Langford, 1998）。大和（Yoko Yamato）研究香港国际学校发现，市场导向下中产阶层尤其专业阶层家庭持续涌入，借国际教育培育子女未来赴海外工作的能力，国际学校据此建立起满足流动人口需求的封闭小社会，标志国际教育由和平理想全面转向培养跨文化能力的工具理念（Yamato, 2003）。
+> - **香港国际学校与全球新游民小社会** 高度全球化主义者（hyperglobalist）预言全球经济将分化出新赢家与新输家，接受优质国际教育者成为牧本（Makimoto）与曼纳斯（Manners）笔下新游牧时代的全球新游民（[[Third Culture Kids|global nomads]]）与第三文化孩童（third culture kids）（Anttila-Muilu, 2004; Langford, 1998）。大和（Yoko Yamato）研究香港国际学校发现，市场导向下中产阶层尤其专业阶层家庭持续涌入，借国际教育培育子女未来赴海外工作的能力，国际学校据此建立起满足流动人口需求的封闭小社会，标志国际教育由和平理想全面转向培养[[Intercultural Competence|跨文化能力]]的工具理念（Yamato, 2003）。
 
 ---
 
@@ -418,7 +422,7 @@ issuing_organization: ""
 > | **[[Globalism\|全球主义]]** | 灌输以经济成长与同等消费机会概念解读世界，推动标准化绩效治理 | 关注文化趋同性且争议始于 20 世纪，与关注文化差异性且溯及公元前 1—2 世纪的世界主义形成鲜明对照（Watson, 2000; Carter, 2001） |
 > | **[[Cosmopolitanism\|世界主义]]** | 教导学生以生物圈视角认识地球生态环境，以实际行动关怀地球万物 | 虽与国际主义共倡和平，但可质疑并超越国家分类框架；在全球化时代构成制衡市场全球主义趋同化的道德力量，同时在国内面临民族主义对峙 |
 
-> [!figure]- 图3：四种意识形态与国际教育关系
+> [!figure]- 图3：四种意识形态与国际[[Pedagogical Relation|教育关系]]
 > ![](https://img.mylikemie.icu/sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig3_Four_Ideologies_and_International_Education.jpg)
 
 > [!sub-claim] 2. 各国国际教育就像调色盘，教育者可用坐标架构辨识文本真实意图

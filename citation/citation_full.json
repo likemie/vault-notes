@@ -5051,6 +5051,24 @@
       "title": "Argument_Hartong_2018_GSE",
       "year": "2018"
     },
+    "Hattie & Donoghue, 2016": {
+      "aliases": [
+        "Hattie & Donoghue, 2016",
+        "Hattie and Donoghue (2016)"
+      ],
+      "argument": "Argument_Hattie_2016_npjSL",
+      "authors": [
+        "[[John Hattie|Hattie, J. A. C.]]",
+        "Donoghue, G. M."
+      ],
+      "citation": "Hattie, J. A. C., & Donoghue, G. M. (2016). Learning strategies: A synthesis and conceptual model. npj Science of Learning, 1, Article 16013. https://doi.org/10.1038/npjscilearn.2016.13",
+      "doi": "https://doi.org/10.1038/npjscilearn.2016.13",
+      "isbn": "",
+      "path": "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+      "source_language": "en",
+      "title": "Argument_Hattie_2016_npjSL",
+      "year": "2016"
+    },
     "Hattie & Hamilton, 2018": {
       "aliases": [
         "Hattie & Hamilton, 2018",
@@ -5189,6 +5207,24 @@
       "source_language": "en",
       "title": "Argument_Hattie_2017_SLM",
       "year": "2017"
+    },
+    "Hattie and Donoghue (2016)": {
+      "aliases": [
+        "Hattie & Donoghue, 2016",
+        "Hattie and Donoghue (2016)"
+      ],
+      "argument": "Argument_Hattie_2016_npjSL",
+      "authors": [
+        "[[John Hattie|Hattie, J. A. C.]]",
+        "Donoghue, G. M."
+      ],
+      "citation": "Hattie, J. A. C., & Donoghue, G. M. (2016). Learning strategies: A synthesis and conceptual model. npj Science of Learning, 1, Article 16013. https://doi.org/10.1038/npjscilearn.2016.13",
+      "doi": "https://doi.org/10.1038/npjscilearn.2016.13",
+      "isbn": "",
+      "path": "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+      "source_language": "en",
+      "title": "Argument_Hattie_2016_npjSL",
+      "year": "2016"
     },
     "Hattie and Hamilton (2018)": {
       "aliases": [
@@ -14970,6 +15006,44 @@
       "source_language": "zh",
       "title": "Argument_Fan_2026_BCAS",
       "year": "2026"
+    },
+    "温辉等 (2025)": {
+      "aliases": [
+        "温辉等, 2025",
+        "温辉等 (2025)"
+      ],
+      "argument": "Argument_Wen_2025_JESHNU",
+      "authors": [
+        "温辉（Wen, H.）",
+        "克里斯托夫·武尔夫（Wulf, C.）",
+        "彭正梅（Peng, Z.）"
+      ],
+      "citation": "温辉, 克里斯托夫·武尔夫, & 彭正梅. (2025). 德国现代教育学知识体系三种范式的论争与融合. 湖南师范大学教育科学学报, 24(6), 112–121.",
+      "doi": "",
+      "isbn": "",
+      "path": "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md",
+      "source_language": "zh",
+      "title": "Argument_Wen_2025_JESHNU",
+      "year": "2025"
+    },
+    "温辉等, 2025": {
+      "aliases": [
+        "温辉等, 2025",
+        "温辉等 (2025)"
+      ],
+      "argument": "Argument_Wen_2025_JESHNU",
+      "authors": [
+        "温辉（Wen, H.）",
+        "克里斯托夫·武尔夫（Wulf, C.）",
+        "彭正梅（Peng, Z.）"
+      ],
+      "citation": "温辉, 克里斯托夫·武尔夫, & 彭正梅. (2025). 德国现代教育学知识体系三种范式的论争与融合. 湖南师范大学教育科学学报, 24(6), 112–121.",
+      "doi": "",
+      "isbn": "",
+      "path": "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md",
+      "source_language": "zh",
+      "title": "Argument_Wen_2025_JESHNU",
+      "year": "2025"
     },
     "程楠等 (2026)": {
       "aliases": [

@@ -9,7 +9,7 @@ aliases:
 summary: "贯穿研究规划与循证治理的核心方法论与认识论原则；主张研究设计、方法选择、效应量解释与证据评价必须由具体的研究与实践目的决定，而非受制于研究者个人偏好或去情境化的单一证据等级制"
 type: concept
 domain: "research-methodology"
-related_count: 48
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Falsification]]"
   - "[[What Works Movement]]"
   - "[[Causality]]"
+  - "[[Praxeology]]"
 related_theories:
   - "[[Quality Use of Research Evidence Framework]]"
   - "[[Pluralism]]"
@@ -75,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-19
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
@@ -206,7 +207,7 @@ updated: 2026-12-08
 > > 证据评级应当遵循统一硬性等级（如 [[Randomised Controlled Trials\|RCT]] 垄断塔尖），还是依据实践问题类型采取平权适配。
 > >
 > > - **[[Pragmatism in China\|实验主义]]与[[What Works Movement\|什么有效运动]]（What Works / [[Education Endowment Foundation\|EEF]]）** 主张[[Causality\|因果推断]]必须依赖严格随机试验与[[Meta-analysis\|元分析]]排行榜。
-> > - **目的适配与知情实践学派（Nutley, Rickinson, Biesta）** 坚信没有一种方法能适合回答所有教育问题；质性理解与机制阐释同样是不可替代的高质量证据。
+> > - **目的适配与知情[[Praxeology|实践学]]派（Nutley, Rickinson, Biesta）** 坚信没有一种方法能适合回答所有教育问题；质性理解与机制阐释同样是不可替代的高质量证据。
 >
 > > [!axis] 评价灵活性 vs 方法学标准相对主义风险
 > > 强调目的适配是否会成为掩盖低劣研究质量与方法缺陷的借口。

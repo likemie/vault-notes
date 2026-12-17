@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 52
+person_related_count: 53
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Theoretical Perspective]]"
   - "[[Epistemology]]"
   - "[[Output-Oriented Governance]]"
+  - "[[Pedagogical Relation]]"
   - "[[Critical Pedagogy]]"
   - "[[Didaktik]]"
   - "[[Sacred and Profane Knowledge]]"
@@ -143,7 +144,7 @@ updated: 2026-12-17
 > > 教学性话语总是深嵌于规约性话语之中，前者关涉技能与知识的传递，后者确立社会秩序、道德规范与学习者身份（[[Argument_McPhail_2023_JCS|McPhail et al., 2023, p. 111]]）。
 
 > [!person-thesis] 主张三｜教育学属于“弱语法”横向知识结构，无法被压缩为单一无争议的治理技术常模
-> 伯恩斯坦对比自然科学等级汇聚式的纵向知识结构与人文社科并立分化的[[Horizontal Knowledge Structure|横向知识结构]]，指出教育学属于典型的“弱语法”（weak grammar）社会科学：其语言缺乏精确的概念句法以生成形式化因果模型，必然由多重互不[[Commensuration|通约]]的[[Theoretical Perspective|理论视角]]构成（[[Argument_Ball_2008_SR|Ball, 2008, p. 651]]）。这一[[Epistemology|认识论]]属性决定了[[Output-Oriented Governance|循证治理]]与行政督导机构在试图把教育研究压缩为单一、无可辩驳的质量常模时，必然面临结构性障碍（[[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022, p. 653]]）。在晚期社会学前瞻中，他进一步提出[[Totally Pedagogised Society|全盘教育化社会]]，考察传统学校制度之外系统性生成教育关系的社会基础（[[Argument_Cowen_2023_CE|Cowen, 2023, pp. 335–336]]）。
+> 伯恩斯坦对比自然科学等级汇聚式的纵向知识结构与人文社科并立分化的[[Horizontal Knowledge Structure|横向知识结构]]，指出教育学属于典型的“弱语法”（weak grammar）社会科学：其语言缺乏精确的概念句法以生成形式化因果模型，必然由多重互不[[Commensuration|通约]]的[[Theoretical Perspective|理论视角]]构成（[[Argument_Ball_2008_SR|Ball, 2008, p. 651]]）。这一[[Epistemology|认识论]]属性决定了[[Output-Oriented Governance|循证治理]]与行政督导机构在试图把教育研究压缩为单一、无可辩驳的质量常模时，必然面临结构性障碍（[[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022, p. 653]]）。在晚期社会学前瞻中，他进一步提出[[Totally Pedagogised Society|全盘教育化社会]]，考察传统学校制度之外系统性生成[[Pedagogical Relation|教育关系]]的社会基础（[[Argument_Cowen_2023_CE|Cowen, 2023, pp. 335–336]]）。
 >
 > > [!thesis-quote] 《教学法、符号控制与认同》（2000）
 > > 教育学属于以“弱语法”为特征的社会科学，其语言缺乏明确的概念句法以生成相对精确的经验描述或经验关系的形式化模型。这一属性构成了国家治理机构试图借助教育研究确立无可辩驳的标准时难以逾越的认识论障碍（[[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022, p. 653]]，引 Bernstein, 2000, p. 163）。

@@ -7,7 +7,7 @@ aliases:
 summary: "要求在人与自然、当代与后代以及全球南北国家之间公平分配生态资源、环境负担与气候治理责任的伦理原则与教育范式目标；联合国教科文组织将其提升至与社会正义、经济正义并列的全球教育共同目标，但在民族国家政治中常遭遇高能耗经济利益与保守主义抵制。"
 type: concept
 domain: "comparative-education"
-related_count: 21
+related_count: 20
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,8 +36,7 @@ related_concepts:
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Charles Taylor]]"
+related_persons: []
 related_facts:
   - "[[UNESCO]]"
   - "[[Reimagining Our Futures Together]]"
@@ -47,7 +46,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -87,7 +86,7 @@ updated: 2026-12-15
 > **全球生态反思与本土例外心态的碰撞** 当课程借助生态正义视角反思富裕国家的高资源消耗与碳排放责任时，容易被保守势力贴上反本土经济与集体主义标签。
 
 > [!claim] [[Argument_Peng_2023_TJE|彭正梅等 (2023)]]
-> **美国反 IB 争议中对环境正义与《[[Earth Charter|地球宪章]]》的排斥** 在美国反 IB 运动中，生态与环境正义议题反复成为攻击焦点：反对者抨击《[[Earth Charter|地球宪章]]》倡导的环保主义和严格环保立法会减少美国就业岗位与经济利益；评论者凯西·[[Charles Taylor|泰勒]]（Cathy Tyler）指责 IB 推动的社会正义与环境正义属于集体主义思维，背离机会平等与个人责任的美国梦；另有批评者强烈反感课堂讨论“美国以不足世界 5% 的人口消耗 25% 的资源并制造 25% 的污染”，认为这种批判削弱爱国主义并违背不可批判的美国例外原则。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 103, 105, 109)]]
+> **美国反 IB 争议中对环境正义与《[[Earth Charter|地球宪章]]》的排斥** 在美国反 IB 运动中，生态与环境正义议题反复成为攻击焦点：反对者抨击《[[Earth Charter|地球宪章]]》倡导的环保主义和严格环保立法会减少美国就业岗位与经济利益；评论者凯西·泰勒（Cathy Tyler）指责 IB 推动的社会正义与环境正义属于集体主义思维，背离机会平等与个人责任的美国梦；另有批评者强烈反感课堂讨论“美国以不足世界 5% 的人口消耗 25% 的资源并制造 25% 的污染”，认为这种批判削弱爱国主义并违背不可批判的美国例外原则。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 103, 105, 109)]]
 
 ---
 

@@ -5,7 +5,7 @@ aliases:
 summary: "Castells 提出的网络社会核心空间范畴，指允许社会实践在无需领土毗连的条件下同时发生的物质与电子网络安排；在全球教育治理中体现为由国际组织、跨国倡导网络与全球学术精英构成的去领土化政策空间，其通过操演性竞争生产高度抽象可塑的漂浮能指话语。"
 type: concept
 domain: "comparative-education"
-related_count: 41
+related_count: 40
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -50,7 +50,6 @@ related_theories:
 related_methods: []
 related_persons:
   - "[[Jason Beech]]"
-  - "[[Charles Taylor]]"
   - "[[Manuel Castells]]"
   - "[[Basil Bernstein]]"
 related_facts:
@@ -65,7 +64,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-15
-updated: 2026-11-19
+updated: 2026-12-17
 ---
 
 ---
@@ -142,7 +141,7 @@ updated: 2026-11-19
 > **[[Performativity|操演性]]竞争与[[Discourse|话语]]普遍化** 揭示全球教育治理主体在流动空间中由于缺乏直接法定主权，如何被迫通过制造脱离具体时空经验的抽象符号以换取跨国流通的最大可接受性。
 
 > [!claim] [[Jason Beech|Beech, J.]]
-> **流动空间与[[Floating Signifier|漂浮能指]]生产假说** 比奇（[[Argument_Beech_2009_CE|Beech, 2009a]]）指出，运行于流动空间中的全球教育[[Policy Network|政策网络]]缺乏主权强制管辖权，必须依托扩大“操演性”（Performativity）和影响力范围来维持自身合法性。为了跨越[[Heterogeneity|异质性]]国家的政治与文化壁垒，网络中的行动者遵循[[Network Society|网络社会]]的电子超文本逻辑，系统性地抽空教育概念（如“能力发展”、“尊重多样性”）在特定历史场景（如[[Charles Taylor|泰勒]]制流水线控制、民权斗争）中的制度起源，将其重塑为含义极其宽泛、脱离历史经验的“[[Floating Signifier|漂浮能指]]”。这种真实虚拟文化使得[[Global Educational Discourse|全球教育话语]]能够作为看似无可置疑的“世界常识”在全球范围内迅速流通。[[Argument_Beech_2009_CE|(Beech, 2009a, pp. 350–355)]]
+> **流动空间与[[Floating Signifier|漂浮能指]]生产假说** 比奇（[[Argument_Beech_2009_CE|Beech, 2009a]]）指出，运行于流动空间中的全球教育[[Policy Network|政策网络]]缺乏主权强制管辖权，必须依托扩大“操演性”（Performativity）和影响力范围来维持自身合法性。为了跨越[[Heterogeneity|异质性]]国家的政治与文化壁垒，网络中的行动者遵循[[Network Society|网络社会]]的电子超文本逻辑，系统性地抽空教育概念（如“能力发展”、“尊重多样性”）在特定历史场景（如泰勒制流水线控制、民权斗争）中的制度起源，将其重塑为含义极其宽泛、脱离历史经验的“[[Floating Signifier|漂浮能指]]”。这种真实虚拟文化使得[[Global Educational Discourse|全球教育话语]]能够作为看似无可置疑的“世界常识”在全球范围内迅速流通。[[Argument_Beech_2009_CE|(Beech, 2009a, pp. 350–355)]]
 
 ---
 
@@ -202,6 +201,6 @@ updated: 2026-11-19
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Beech_2009_CE|Beech (2009a)]] — 经典奠基研究，运用流动空间框架系统追踪[[Policy Network|全球政策网络]]如何生产脱嵌历史的“能力发展”与“尊重多样性”[[Floating Signifier|漂浮能指]]，并考察其向国家和[[Space of Places|地方空间]]的下沉。
+> - [[Argument_Beech_2009_CE|Beech (2009a)]] — 代表性研究，运用流动空间框架系统追踪[[Policy Network|全球政策网络]]如何生产脱嵌历史的“能力发展”与“尊重多样性”[[Floating Signifier|漂浮能指]]，并考察其向国家和[[Space of Places|地方空间]]的下沉。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 运用流动空间刻画全球学术空间与国际机构的非领土化运作，系统阐述其五位置流通模型与知识的实用简化机制。
 > - [[Argument_Beech_2015_GSE|Beech and Artopoulos (2015)]] — 依托流动空间探讨教育思想在跨国网络中的关系性流通，批判传统比较教育中以国家领土为边界的静态转移观。

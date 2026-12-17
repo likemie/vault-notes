@@ -21,7 +21,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 > [!metax-divider]
@@ -36,6 +36,6 @@ updated: 2026-10-22
 > > [!metax-ma]- 3 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Hattie & Donoghue (2016) | Summarization | 234 | 1,914 | 234 | 0.44 |  |
+> > | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | Summarization | 234 | 1,914 | 234 | 0.44 |  |
 > > | Fong, Krou, et al. (2021) | Main Ideas | 181 | 71,856 | 268 | 0.31 |  |
 > > | Stevens et al. (2019) | Summarizing and main idea | 23 | NA | 109 | 0.97 |  |

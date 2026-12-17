@@ -9,7 +9,7 @@ aliases:
 summary: "指教师在宏观课程框架指引下，对教学法选择、探究实验设计、本土化课程开发与评价方式拥有充分的专业决策权与自主行动空间，并在遭遇新泰勒制规训与政策博弈时具备批判性审议与多阵线民主行动能力"
 type: concept
 domain: "teacher-education"
-related_count: 62
+related_count: 61
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -83,7 +83,6 @@ related_methods:
   - "[[Action Research]]"
   - "[[Systematic Review]]"
 related_persons:
-  - "[[Charles Taylor]]"
   - "[[John Hattie]]"
   - "[[Henry Giroux]]"
   - "[[Paulo Freire]]"
@@ -91,13 +90,13 @@ related_persons:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Teacher Professional Agency
-> 教师专业能动性（Teacher Professional Agency，又称教师专业自主权）是指一线教师在国家宏观课程框架指引下，在教学策略选择、实验探究设计、本土化课程开发与差[[Alienation|异化]]评价上所拥有的专业决策权、[[Phronesis|实践智慧]]与自主行动空间。该概念确立教师作为[[Reflexivity|反思性]]实践者与课堂育人共同体建构者的主体地位，超越了机械执行死板清单的技术工定位；在遭遇不合理行政规制、新[[Charles Taylor|泰勒]]制监控与资本渗透时，教师具备开展批判性政策审议、制度缓冲与多阵线民主维权的能动实践能力。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, p. 36)]]; [[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 6, 11–14)]]; [[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]; [[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 350–351)]]
+> 教师专业能动性（Teacher Professional Agency，又称教师专业自主权）是指一线教师在国家宏观课程框架指引下，在教学策略选择、实验探究设计、本土化课程开发与差[[Alienation|异化]]评价上所拥有的专业决策权、[[Phronesis|实践智慧]]与自主行动空间。该概念确立教师作为[[Reflexivity|反思性]]实践者与课堂育人共同体建构者的主体地位，超越了机械执行死板清单的技术工定位；在遭遇不合理行政规制、新泰勒制监控与资本渗透时，教师具备开展批判性政策审议、制度缓冲与多阵线民主维权的能动实践能力。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, p. 36)]]; [[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 6, 11–14)]]; [[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]; [[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 350–351)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 确立教师作为[[Reflexivity|反思性]]实践者与课堂学习共同体建构者的主体地位，既涵盖具体班级中的情境敏锐度与道德承诺，也延伸至直面国家政策与资本规训时的批判审议与集体行动。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 29)]]

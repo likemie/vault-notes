@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 32
+person_related_count: 31
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -24,7 +24,6 @@ tags:
   - theme/political-economy
 related_concepts:
   - "[[Philosophical Aesthetics]]"
-  - "[[Document]]"
   - "[[Paradigm]]"
   - "[[Alienation]]"
   - "[[The Sublime]]"
@@ -64,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
@@ -72,7 +71,7 @@ updated: 2026-12-14
 > [!person-profile] 人物档案
 > - **身份位置** 19 世纪德国思想家、经济学家与哲学家，辩证唯物主义与历史唯物主义创立者。
 > - **核心角色** 确立经济基础对上层建筑的决定性结构；在[[Philosophical Aesthetics|美学]]维度提出希腊艺术超越特定社会生产形态的经典反思难题。
-> - **代表[[Document|文献]]** 《政治经济学批判大纲》（*Grundrisse*, 1857–1858）；《资本论》（*Das Kapital*, 1867）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
+> - **代表贡献** 撰写《政治经济学批判大纲》（*Grundrisse*, 1857–1858）与《资本论》（*Das Kapital*, 1867），提出艺术发展与物质生产的不平衡关系及希腊艺术的超历史[[Paradigm|范式]]难题。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
 
 > [!citation-card] 马克思论希腊艺术的超历史[[Paradigm|范式]]地位
 > 困难之处不在于理解希腊艺术和史诗同一定的社会发展形式结合在一起；困难之处在于，它们至今仍能带给我们审美享受，而且在某种意义上依然被奉为规范和无法企及的范式。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
@@ -115,13 +114,13 @@ updated: 2026-12-14
 > - **社会哲学与[[Critical Pedagogy|批判教育学]]路径** 异化劳动批判与[[Ideology Critique|意识形态批判]]构成法兰克福学派[[Critical Theory|批判理论]]、批判教育学与现代课程批判的基石。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 梳理马克思与德国美学传统的关系：[[Argument_Hammermeister_2002_Cambridge_Ch01|前言与第 1 章]]阐明美学通史的入选边界与唯物主义转向（第 xiii–xiv 页）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]辨析希腊艺术超历史范式难题（第 89 页）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]论新马克思主义对[[Friedrich Schiller|席勒]]与[[Hegel's Aesthetics|黑格尔美学]]遗产的批判性重构（第 158–160 页）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 前言与第 1 章阐明美学通史入选边界（pp. xiii–xiv）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]辨析希腊艺术超历史范式难题（p. 89）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]论新马克思主义对[[Friedrich Schiller|席勒]]与[[Hegel's Aesthetics|黑格尔美学]]遗产的重构（pp. 158–160）。
 
 ---
 
 > [!person-network] 关系网络
 > - **哲学师承与对质** [[Georg Wilhelm Friedrich Hegel|黑格尔]] — 颠倒黑格尔唯心主义辩证法，将辩证运动确立在物质生产与[[Social Class|社会阶级]]关系的坚实基础上。
-> - **理论呼应** [[Hans-Georg Gadamer|伽达默尔]] — 马克思关于希腊艺术持久魅力的观察，与伽达默尔[[Philosophical Hermeneutics|哲学解释学]]关于“艺术本质的同时性”形成深刻共鸣。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
+> - **理论呼应** [[Hans-Georg Gadamer|伽达默尔]] — 马克思关于希腊艺术持久魅力的观察，与伽达默尔[[Philosophical Hermeneutics|哲学解释学]]关于“一切艺术的本质共时性”形成深刻共鸣。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
 > - **学派发展与后继** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Theodor Adorno|西奥多·阿多诺]] — 卢卡奇在《历史与[[Class Consciousness|阶级意识]]》中重振马克思物化理论，阿多诺与[[Max Horkheimer|霍克海默]]则将其转化为商品拜物教与[[Culture Industry|文化工业]]批判。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
 
 ---
@@ -149,5 +148,5 @@ updated: 2026-12-14
 > | [[Hegel's Aesthetics\|黑格尔美学]] | 理论 | 吸收其艺术历史性维度，同时以古希腊艺术的超历史规范魅力对质机械反映论。 |
 > | [[Critical Theory\|批判理论]] | 理论 | 其政治经济学与商品拜物教批判构成法兰克福学派社会批判的核心理论源流。 |
 > | [[Georg Wilhelm Friedrich Hegel\|黑格尔]] | 人物 | 哲学师承与批判扬弃对象，其唯心辩证法被马克思置于唯物主义地基之上。 |
-> | [[Hans-Georg Gadamer\|汉斯-格奥尔格·伽达默尔]] | 人物 | 其关于艺术本质同时性的阐释学命题与马克思关于希腊艺术持久魅力的观察形成互证。 |
+> | [[Hans-Georg Gadamer\|汉斯-格奥尔格·伽达默尔]] | 人物 | 其关于“一切艺术的本质共时性”的阐释学命题与马克思关于希腊艺术持久魅力的观察形成互证。 |
 > | [[Theodor Adorno\|西奥多·阿多诺]] | 人物 | 承继其拜物教批判，将其拓展为对文化工业商品拜物教与[[Instrumental Rationality\|工具理性]]的[[Aesthetic Negativity\|否定美学]]批判。 |

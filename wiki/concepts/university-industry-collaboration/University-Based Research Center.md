@@ -8,7 +8,7 @@ aliases:
 summary: "产学联盟四种组织模式中介于企业联盟计划和创新中心之间的形态，大学先选定研究方向后产业基于对齐度加入，由政府与产业双重资助，产业成员获得前景知识产权的优先谈判权"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 48
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -47,6 +47,7 @@ related_theories: []
 related_methods:
   - "[[Effect Size]]"
 related_persons:
+  - "[[Ernst Bloch]]"
   - "[[Erich Bloch]]"
   - "[[Nam Pyo Suh]]"
 related_facts:
@@ -73,7 +74,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-28
-updated: 2026-11-15
+updated: 2026-12-17
 ---
 
 ---
@@ -143,7 +144,7 @@ updated: 2026-11-15
 > [!concept-proposition] 命题二｜[[Sunset Provisions|日落条款]]是遏制大学实体中心无限膨胀并倒逼其建立产业自我造血机制的关键制度装置
 > **公共财政资助的可持续性与组织惯性防范** 探讨政府资助的多学科中心在经历初始培育期后，如何避免对公共财政形成单向依赖并保持创新敏捷度。
 
-> [!claim] Bloch, E.
+> [!claim] [[Ernst Bloch|Bloch, E.]]
 > **[[Sunset Provisions|日落条款]]倒逼自我造血与淘汰防惰性** 政府对大学研究型中心的资助必须设置刚性时间边界（如十年日落条款，Sunset Provisions）。日落条款的制度功能是双向施压：一方面从制度上遏制大学大兴土木、无节制扩张实体官僚架构的组织惯性，迫使中心在既定期限内必须拿出实质性技术成果证明自身价值，有别于消灭中心；另一方面切断中心对公帑的永久依赖预期，倒逼大学与中心主动对接产业界和地方政府，建立多元出资的自我造血循环。若中心无法建立自持能力，宁可果断终止资助，向学术界释放优胜劣汰的严肃问责信号。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 373–374)]]
 
 ---

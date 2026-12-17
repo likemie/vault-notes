@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 7
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 11
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1872"
 died: "1950"
 lifespan: "1872–1950"
@@ -22,13 +22,17 @@ tags:
   - anthropology
   - region/france
 related_concepts:
+  - "[[Praxeology]]"
   - "[[Habitus]]"
+  - "[[International Schools]]"
   - "[[Cultural Capital]]"
   - "[[International Education]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
+  - "[[Émile Durkheim]]"
   - "[[Pierre Bourdieu]]"
   - "[[Tristan Bunnell]]"
   - "[[Claude Lévi-Strauss]]"
@@ -38,13 +42,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 法国社会学家与社会人类学家（1872–1950），高等研究实践学院（EPHE）宗教史教授及法兰西学院社会学教授，[[Émile Durkheim|埃米尔·涂尔干]]（Émile Durkheim）的外甥与法国社会学年鉴学派主要继承人。
+> - **身份位置** 法国社会学家与社会人类学家（1872–1950），高等研究[[Praxeology|实践学]]院（EPHE）宗教史教授及法兰西学院社会学教授，[[Émile Durkheim|埃米尔·涂尔干]]（Émile Durkheim）的外甥与法国社会学年鉴学派主要继承人。
 > - **核心角色** 在社会学与人类学之间架设经验桥梁，通过“总体社会事实”（total social fact）、礼物交换与“身体技术”（techniques of the body）概念，将宏观集体意识落脚为具体的日常互惠、身体实践与符号交换机制。
 > - **代表贡献** 礼物交换三重义务理论、总体社会事实分析视角与身体技术（后被[[Pierre Bourdieu|布迪厄]]发展为[[Habitus|习性]]概念）。
 
@@ -66,13 +70,13 @@ updated: 2026-12-15
 ---
 
 > [!person-thesis] 主张一｜表面自愿的礼物交换实为维系社会纽带的强制性互惠契约
-> 礼物的馈赠在形式上看似自由且无偿，但在社会结构中却受制于给予、接受与回报三重强制性义务：拒绝接受或未能回礼会招致名誉受损与关系断裂，从而使礼物成为兼具经济、法律、道德与审美维度的“总体社会事实”。[[Tristan Bunnell|邦内尔]]（Tristan Bunnell）在展望国际学校未来研究议程时指出，可借助莫斯的礼物交换视角考察家长教师协会（Parent-Teacher Association, PTA）中的日常赠送与互助行为，揭示中产家长如何通过看似微小的礼仪交换编织社会关系网与排他性归属感。[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, p. 138)]]
+> 礼物的馈赠在形式上看似自由且无偿，但在社会结构中却受制于给予、接受与回报三重强制性义务：拒绝接受或未能回礼会招致名誉受损与关系断裂，从而使礼物成为兼具经济、法律、道德与审美维度的“总体社会事实”。[[Tristan Bunnell|邦内尔]]（Tristan Bunnell）在展望[[International Schools|国际学校]]未来研究议程时指出，可借助莫斯的礼物交换视角考察家长教师协会（Parent-Teacher Association, PTA）中的日常赠送与互助行为，揭示中产家长如何通过看似微小的礼仪交换编织社会关系网与排他性归属感。[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, p. 138)]]
 
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 直接启发了[[Claude Lévi-Strauss|克劳德·列维-斯特劳斯]]（Claude Lévi-Strauss）的结构人类学互惠模型，也通过“身体技术”与 `habitus` 术语影响了[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）的实践理论与[[Cultural Capital|文化资本]]身体化论述。
-> - **教育与微观研究路径** 其礼物与互惠分析框架被比较教育学者提议用于补充宏观阶级再生产研究的不足，使家校社群互动与情感维系得以进入经验考察视野。[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, p. 138)]]
+> - **理论路径** 直接启发了克劳德·[[Claude Lévi-Strauss|列维-斯特劳斯]]（Claude Lévi-Strauss）的结构人类学互惠模型，也通过“身体技术”与 `habitus` 术语影响了[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）的实践理论与[[Cultural Capital|文化资本]]身体化论述。
+> - **教育与微观研究路径** 其礼物与互惠[[Analytic Framework|分析框架]]被比较教育学者提议用于补充宏观阶级再生产研究的不足，使家校社群互动与情感维系得以进入经验考察视野。[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, p. 138)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Bunnell_2019_Emerald_Ch05|Bunnell (2019, Ch. 5)]] — 将莫斯的礼物交换理论纳入超越布迪厄的国际学校未来研究议程，建议用以分析家长教师协会（PTA）的微观互惠机制。

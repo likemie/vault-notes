@@ -10,10 +10,10 @@ aliases:
 summary: "关于实在本质的哲学假设，决定研究者如何看待社会现象的存在方式；在教育心理学中，也指代个体对知识属性进行分类的心智认知系统。"
 type: concept
 domain: "educational-philosophy"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 61
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/epistemology
   - theme/research-philosophy
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Judgment of Taste]]"
   - "[[Free Play]]"
+  - "[[Sensual Appearance of the Idea]]"
   - "[[Evidence-Based Education]]"
   - "[[Determinism]]"
   - "[[Complexity Reduction]]"
@@ -48,7 +49,6 @@ related_concepts:
   - "[[Natural Order]]"
   - "[[Assemblage]]"
   - "[[Network Governance]]"
-  - "[[Philosophical Aesthetics]]"
   - "[[Evidence-Based Teaching]]"
 related_theories:
   - "[[Complexity Theory]]"
@@ -64,6 +64,7 @@ related_methods:
 related_persons:
   - "[[Thomas Barr Greenfield]]"
   - "[[Immanuel Kant]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Martin Heidegger]]"
   - "[[Hans-Georg Gadamer]]"
   - "[[Plato]]"
@@ -78,6 +79,7 @@ related_arguments:
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Chou_Demiryol_2024_HE]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Wrigley_2019_ERE]]"
@@ -86,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -130,6 +132,7 @@ updated: 2026-12-15
 > - **空间治理与关系共生的开放本体论（Open Ontology of Spatial Governance / [[Tianxia Heuristic|Tianxia]]）** [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024, p. 1704)]] 引入非西方天下观的开放空间本体论。天下本体论将世界视作无外部边界的有机共生整体，将跨国空间治理建构为动态包容、层级与网络并存的演进秩序，超越威斯特伐利亚主权国家实体绝对二分的封闭设定，为理解[[Transnational Education|跨国高等教育]]区域化与全球知识流动提供了全新的本体基础。
 > - **大写背景的关系性本体论（Relational Ontology of Context）** 比较教育与政策知识社会学确立背景不仅是包含政策实施的外部容器或给定的物理地理疆域（小写 context），更是由政策行动者、知识[[Evidence Network|证据网络]]与跨国流动[[Discourse|话语]]相互装配并纠缠生成的动态社会实在（大写 Context；Volmari et al., 2025）。
 > - **[[Judgment of Taste|审美判断]]的本体论悬空与主体化（Ontological Subjectivization of Beauty）** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）在《判断力批判》中未回答艺术品的本体论追问，将美定性为想象力与知性[[Free Play|自由游戏]]所伴随的愉悦主观状态；所谓“美在观者眼中”在此具有本体论意义，世间并无优美客体，唯有能唤起审美愉悦回应的事物，这反过来引发了“主观快感如何区分艺术与非艺术”的理论难题。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 39–40)]]
+> - **客观唯心论的艺术本体调和（Art as Ontological Mediation）** [[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）反转康德的主观化路径，在本体论层面赋予艺术以调和自然有限性与纯粹思想无限性的中介地位，将艺术美界定为“[[Sensual Appearance of the Idea|理念的感性显现]]”。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 91–94, 103)]]
 > - **艺术体验先于物性本体论与存在增量（Art-First Ontology & Increase of Being）** 针对实体—偶性、感性杂多与质料—形式三类传统物性学说无法区分事物与艺术品的困境，[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）逆转提问次序，主张人须经由艺术作品才能认识器具性与物性；[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）则以“游戏”和存在增量（increase of true existence）反转[[Plato|柏拉图]]对艺术的本体论贬低。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 175–178, 190–192)]]
 > - **机械论本体论与教育开放递归符号系统（Mechanistic vs. Social Ontology）** [[Gert Biesta|格特·比斯塔]]（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 496–498]]）指出，[[Evidence-Based Education|循证教育]]围绕“什么有效”所预设的封闭[[Determinism|决定论]]机械因果观在人类互动领域属于例外；教育系统在结构上属于开放、递归且依赖意义诠释的符号系统，干预与效果之间至多存在非线性概率联系（效力缺陷），而学校秩序源于作为政治行为的[[Complexity Reduction|复杂性化简]]。
 > - **实在层级与反还原论（Ontological Levels & Anti-Reductionism）** 物理、化学、生物与社会现象分属不同实在层级，尽管低层级规律在高层级中继续运作，但以低层级受控实验方法解释高层级教育活动构成方法论还原论；[[Critical Realism|批判实在论]]进一步区分实在层、实际层与经验层，说明深层因果力在开放系统中可能未被触发或受阻。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 112–113, 117)]]
@@ -263,7 +266,7 @@ updated: 2026-12-15
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 依托具身认知与[[Phenomenology|现象学]]划分经验[[Epistemology|认识论]]与存在本体论界限，批判将活生生的具身学习降解为标准化量化指标的本体论扁平化（pp. 3–6）。
 > - [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024)]] — 引入源自古代中国哲学的“天下”概念构建开放空间本体论，超越主权国家领土二元对立，为解释跨国高等教育枢纽与知识[[Network Governance|网络治理]]提供全新的本体论支撑（pp. 1703–1705）。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 确立比较教育中关系性大写背景（Context）的生成本体论，揭示背景是由政策行动者、知识证据网络与跨国流动话语相互装配与纠缠而生成的动态实在（pp. 531, 542–544）。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch02|Hammermeister (2002)]] — 第 2 章析康德未答艺术本体论而将美主观化（pp. 39–40）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔逆转本体论与[[Philosophical Aesthetics|美学]]次序及伽达默尔以游戏与存在增量重构艺术本体论（pp. 175–184, 190–192）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch02|Hammermeister (2002)]] — 第 2 章析康德将美主观化（pp. 39–40）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]述黑格尔以艺术调和自然有限与思想无限（p. 103）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔与伽达默尔艺术本体论重构（pp. 175–184, 190–192）。
 > - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 批判循证教育的机械论本体论预设，将教育界定为开放递归符号系统并揭示效力缺陷与[[Complexity Reduction|复杂性化简]]的政治属性（pp. 496–498）。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 依据批判实在论区分物理、生物与社会实在层级及三层本体域，批判[[Evidence-Based Teaching|循证教学]]以低层级实验方法研究开放教育系统的还原论谬误（pp. 112–113, 117）。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 区分本体论真理预设与认识论观察位置，论证统计概率回应了师生互动的独特性并与[[Qualitative Observation|质性观察]]形成互补。

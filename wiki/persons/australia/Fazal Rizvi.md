@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 58
+person_related_count: 59
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Commensuration]]"
   - "[[Independent Variable]]"
+  - "[[Intercultural Understanding]]"
   - "[[Study Abroad]]"
   - "[[New Public Management]]"
   - "[[Transnational Research Collaboration]]"
@@ -91,7 +92,7 @@ related_arguments:
 confidence: high
 status: completed
 created: '2026-05-11'
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
@@ -130,7 +131,7 @@ updated: 2026-12-14
 > 里兹维的核心主张在于：当代教育政策转型与全球高等教育重构不能仅在民族国家封闭疆域内或孤立的技术效率层面被理解，而必须置于跨国[[Social Imaginary|社会想象]]、国际组织[[Discourse|话语]]霸权以及全球[[Geopolitics|地缘政治]]权力转移的多维透镜下审视。一方面，以[[OECD|经合组织]]为代表的跨国行动者依托[[New Growth Theory|内生新增长理论]]建构了排他性的“[[Knowledge-Based Economy|知识经济]]社会想象”，借由标准化测评数据制造跨国[[Space of Equivalence|等值空间]]，将公平与民主诉求降格为劳动力生产率的附庸；另一方面，亚洲的经济与政治崛起构成了重塑全球高等教育系统与[[Geopolitics of Knowledge|知识地缘政治]]格局的“独立因果力量”，驱动国际化理性从传统的现代化援助向全额付费的出口创收市场理性深刻转变。
 
 > [!citation-card] 经合组织与知识经济的全球社会想象
-> 结合[[Charles Taylor|查尔斯·泰勒]]（Charles Taylor, 2004）与阿尔君·阿帕杜莱（Arjun Appadurai, 1996）的理论，经合组织在 1990 年代中期后演变为自身独立的政策行动者。该组织将经济全球化本体化为不可抗拒的客观规律，融合内生新增长理论建构起一套兼具描述性与规范性的知识经济社会想象，推动学习从正规编码化的“[[Knowledge-that and Know-how-to|知其然]]”（knowing that）转向网络化、商业化的“知其操作”（[[Procedural Knowledge|knowing how]]）与[[Lifelong Learning|终身学习]]。在[[Economic Fundamentalism|经济基要主义]]框架下，性别平权、教育公平与社会资本并未被公然否定，而是被抽离了实质正义内涵，彻底重构为服务于[[Human Capital Theory|人力资本]]开发与生产率最大化的附属工具。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 438, 444–452)]]
+> 结合[[Charles Taylor|查尔斯·泰勒]]（Charles Taylor, 2004）与阿尔君·阿帕杜莱（Arjun Appadurai, 1996）的理论，经合组织在 1990 年代中期后演变为自身独立的政策行动者。该组织将经济全球化本体化为不可抗拒的客观规律，融合内生新增长理论建构起一套兼具描述性与规范性的知识经济社会想象，推动学习从正规编码化的“[[Knowledge-that and Know-how-to|知其然]]”（knowing that）转向网络化、商业化的“知其操作”（[[Procedural Knowledge|knowing how]]）与[[Lifelong Learning|终身学习]]。在[[Economic Fundamentalism|经济基要主义]]框架下，性别平权、教育公平与社会资本在名义上仍被保留，其实质正义内涵却被抽离，重构为服务于[[Human Capital Theory|人力资本]]开发与生产率最大化的附属工具。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 438, 444–452)]]
 >
 > *The OECD has now become a policy actor in its own right, promoting a particular social imaginary of the knowledge economy where social justice and [[Social Capital Theory|social capital]] are residualized to economic imperatives.*
 
@@ -142,7 +143,7 @@ updated: 2026-12-14
 > [!feature] 里兹维教育政策与高等教育批判研究的四大分析支柱
 > - **知识经济的全球社会想象** 结合泰勒与阿帕杜莱的想象理论，揭示经合组织如何将日常竞争焦虑与经济增长叙事交织在一起，建构出[[Doxa|不言自明]]的政策常识；通过 [[PISA]] 构筑全球可[[Commensuration|通约]]的等值空间与数字即政策治理网络。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 444–448)]]
 > - **亚洲崛起作为独立因果动力** 区别于将亚洲仅仅视为全球资本主义扩张受体或例证的西方中心论视角，强调亚洲经济腾飞与地缘政治位移本身就是主动塑造全球知识秩序、重构跨国大学形态的关键[[Independent Variable|自变量]]。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 89–90)]]
-> - **国际化理性的双重结构：发展主义 vs 市场理性** 揭示驱动[[Internationalization of Higher Education|高等教育国际化]]的两种对立逻辑：早期基于现代化援助、技术支持与跨文化理解的“发展主义理性”，逐步被将[[Study Abroad|留学]]生视为全额付费创收来源与出口产业的“市场理性”所排挤和取代，成为加速[[New Public Management|新公共管理]]（New Public Management, NPM）在大学渗透的核心催化剂。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 96–97)]]
+> - **国际化理性的双重结构：发展主义 vs 市场理性** 揭示驱动[[Internationalization of Higher Education|高等教育国际化]]的两种对立逻辑：早期基于现代化援助、技术支持与[[Intercultural Understanding|跨文化理解]]的“发展主义理性”，逐步被将[[Study Abroad|留学]]生视为全额付费创收来源与出口产业的“市场理性”所排挤和取代，成为加速[[New Public Management|新公共管理]]（New Public Management, NPM）在大学渗透的核心催化剂。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 96–97)]]
 > - **[[Transnational Research Collaboration|跨国研究合作]]中的多重理性缝合** 剖析推动[[Transnational Research Collaboration|跨国研究合作]]的四重异质诉求——个体学者的纯粹学术兴趣、大学机构的全球声誉与基建考量、主权国家的对外贸易与[[Public Diplomacy|公共外交]]，如何在现代政策[[Discourse|话语]]中被无缝拼接进同一套协同创新叙事中。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 98–99)]]
 
 ---
@@ -156,14 +157,14 @@ updated: 2026-12-14
 ---
 
 > [!citation-card] 比较教育学界论里兹维对全球化政策社会学的开拓贡献
-> 里兹维与林加德的学术贡献在于，他们彻底超越了将全球化描绘为单一同质化外部力量的粗糙[[Determinism|决定论]]，而是深刻揭示出全球化如何作为一种文化与意识形态想象，在具体制度实践、跨国流动网络以及[[Geopolitics|地缘政治]]位移中被创造、流通与抵抗。他们的著作不仅为理解超国家教育霸权提供了精致的理论地图，更重新擦亮了[[Critical Theory|批判理论]]直面全球不平等的敏锐锋芒。
+> 里兹维与林加德超越了将全球化描绘为单一同质化外部力量的粗糙[[Determinism|决定论]]，揭示出全球化如何作为一种文化与意识形态想象，在具体制度实践、跨国流动网络以及[[Geopolitics|地缘政治]]位移中被创造、流通与抵抗。他们的著作不仅为理解超国家教育霸权提供了精致的理论地图，更重新擦亮了[[Critical Theory|批判理论]]直面全球不平等的敏锐锋芒。
 >
 > *Rizvi's enduring contribution lies in moving beyond vulgar globalization theories to demonstrate how globalization operates as a fabricated [[Social Imaginary]]—one that mediates [[Policy Network|policy networks]], geopolitical reconfigurations, and the marketization of higher education across borders.*
 
 ---
 
 > [!person-network] 关系网络
-> - **师承／合作者** [[Bob Lingard]] — 长期核心学术合作者，共同创立全球教育政策批判社会学[[Paradigm|范式]]；Miriam Henry、Sandra Taylor — 早期 [[OECD]] 专著合著者。
+> - **师承／学术伙伴** [[Bob Lingard]] — 长期核心研究伙伴，共同创立全球教育政策批判社会学[[Paradigm|范式]]；Miriam Henry、Sandra Taylor — 早期 [[OECD]] 专著合著者。
 > - **理论思想资源** 查尔斯·泰勒（Charles Taylor）、阿尔君·阿帕杜莱（Arjun Appadurai） — [[Social Imaginary|现代社会想象]]理论；克劳斯·多兹（Klaus Dodds） — [[Critical Geopolitics|批判地缘政治学]]理论；[[Edward Said|爱德华·萨义德]]（Edward Said） — 后殖民主义与[[Orientalism|东方主义]]批判；[[Alain Desrosières|阿兰·德罗西埃]]（Alain Desrosières）、[[Nikolas Rose|尼古拉斯·罗斯]]（Nikolas Rose） — [[Space of Equivalence|统计等值空间]]与[[Governing at a Distance|远处治理]]。
 > - **对话学者／前沿争鸣** 迈克尔·彼得斯（Michael Peters） — [[Knowledge Capitalism|知识资本主义]]理论；[[Phillip Brown|菲利普·布朗]]（Phillip Brown）、休·劳德（Hugh Lauder） — 全球技能竞赛与工作性质转型研究。
 

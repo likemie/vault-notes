@@ -7,21 +7,34 @@ aliases:
 summary: "弗利特纳《普通教育学》五大核心范畴之一，指人与人之间形成教育情境的全部相遇和关系，其本质为基于责任和爱的非对称引导共同体，以受教育者觉醒并迈向自我教育、教育权威逐步退出为终点。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - subject/educational-philosophy
   - paradigm/bildung
   - region/germany
-related_concepts: []
+related_concepts:
+  - "[[Allgemeine Pädagogik]]"
+  - "[[Central Phenomenon]]"
+  - "[[Geisteswissenschaftliche Pädagogik]]"
+  - "[[Pedagogical Relation]]"
+  - "[[Champ]]"
+  - "[[Mimesis]]"
+  - "[[Creativity]]"
+  - "[[Bildung]]"
+  - "[[Bildsamkeit]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Wilhelm Flitner]]"
+  - "[[Herman Nohl]]"
+  - "[[Wilhelm Dilthey]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Peng_2024_JES]]"
 confidence: high
 status: active
 created: 2026-12-17
@@ -31,10 +44,10 @@ updated: 2026-12-17
 ---
 
 > [!def] Erziehungsgemeinschaft
-> **教育共同体（Erziehungsgemeinschaft）** 是[[Wilhelm Flitner|威廉·弗利特纳]]（Wilhelm Flitner）在《[[Allgemeine Pädagogik|普通教育学]]》中确立五大核心范畴的起点概念，指“人与人之间形成教育情境的全部相遇和关系，在这一情境中，人们感受到的是责任和义务”（Flitner, 1997, p. 70）。在[[Geisteswissenschaftliche Pädagogik|精神科学教育学]]体系中，教育共同体的本质是一种责任和爱的教育关系，通过整体性文化熏陶引导尚未觉醒的个体洞见价值、获得精神自主，并在受教育者走向自我教育时实现权威退场。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 10–11)]]
+> **教育共同体（Erziehungsgemeinschaft）** 是[[Wilhelm Flitner|威廉·弗利特纳]]（Wilhelm Flitner）在《[[Allgemeine Pädagogik|普通教育学]]》中确立五大[[Central Phenomenon|核心范畴]]的起点概念，指“人与人之间形成教育情境的全部相遇和关系，在这一情境中，人们感受到的是责任和义务”（Flitner, 1997, p. 70）。在[[Geisteswissenschaftliche Pädagogik|精神科学教育学]]体系中，教育共同体的本质是一种责任和爱的[[Pedagogical Relation|教育关系]]，通过整体性文化熏陶引导尚未觉醒的个体洞见价值、获得精神自主，并在受教育者走向自我教育时实现权威退场。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 10–11)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 围绕代际文化传承与精神唤醒形成的人际责任关系及整体性教育场域。
+> - **含义** 围绕代际文化传承与精神唤醒形成的人际责任关系及整体性教育[[Champ|场域]]。
 > - **用途** 解释外在教育在只能施加间接影响的局限下，如何借助共同体氛围、教育权威与价值示范触动受教育者的内在精神。
 > - **边界** 教育共同体承认教育者与受教育者之间存在理念领悟程度的结构性非对称，区别于抹平权威的绝对平权社群，也区别于压制个体自由的强制性政治共同体。
 
@@ -42,8 +55,8 @@ updated: 2026-12-17
 > 教育共同体指人与人之间形成教育情境的全部相遇和关系，在这一情境中，人们感受到的是责任和义务。（Flitner, 1997, p. 70；[[Argument_Peng_2024_JES|彭正梅, 2024, p. 10]]）
 
 > [!boundary]- 概念边界
-> - 区别于完全平等的成人社交共同体 — 教育共同体内部存在领悟事物理念的教育者与精神尚不活跃、仅止步于模仿或墨守成规的受教育者之间的非对称关系，因此教育权威具有必要性。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 10)]]
-> - 区别于永久性支配或极权占有 — 外在教育只能产生间接影响，教育权威的任务在于解放他人的创造性自我并逐步退出舞台，教育过程在教育关系消解时宣告完成。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 8, 10)]]
+> - 区别于完全平等的成人社交共同体 — 教育共同体内部存在领悟事物理念的教育者与精神尚不活跃、仅止步于[[Mimesis|模仿]]或墨守成规的受教育者之间的非对称关系，因此教育权威具有必要性。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 10)]]
+> - 区别于永久性支配或极权占有 — 外在教育只能产生间接影响，教育权威的任务在于解放他人的[[Creativity|创造性]]自我并逐步退出舞台，教育过程在教育关系消解时宣告完成。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 8, 10)]]
 
 ---
 

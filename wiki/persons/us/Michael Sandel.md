@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 21
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1953"
 lifespan: "1953–至今"
 tags:
@@ -39,6 +39,8 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[John Rawls]]"
+  - "[[Alexandre de Rhodes]]"
+  - "[[Charles Taylor]]"
   - "[[Socrates]]"
   - "[[Alasdair MacIntyre]]"
   - "[[Alexander Karp]]"
@@ -51,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 ---
@@ -59,7 +61,7 @@ updated: 2026-11-11
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代著名政治哲学家、哈佛大学政府系政治哲学讲座教授，当代西方社群主义（Communitarianism）学派核心代表人物，美国文理科学院院士。
 > - **核心角色** 20 世纪晚期以来西方政治哲学关于正义、权利与善观念（the Good）大论战的主力思想家，以系统批判[[John Rawls|罗尔斯]]式程序自由主义国家道德中立原则及市场逻辑无度扩张著称。
-> - **代表贡献** 出版奠基性理论著作《自由主义与正义的局限》（*Liberalism and the Limits of Justice*, 1982/1998）、《民主的不满》（*Democracy's Discontent*, 1996）、《金钱不能买什么：市场的道德界限》（*What Money Can't Buy: The Moral Limits of Markets*, 2012）与《精英的傲慢》（*The Tyranny of Merit*, 2020）；揭示自由主义放弃实质性道德辩护所导致的公共道德真空，提出“[[Market Triumphalism|市场必胜论]]”（Market Triumphalism）批判。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch05|(Karp & Zamiska, 2025, pp. 67–68)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, pp. 171–173)]]
+> - **代表贡献** 出版代表性理论著作《自由主义与正义的局限》（*Liberalism and the Limits of Justice*, 1982/1998）、《民主的不满》（*Democracy's Discontent*, 1996）、《金钱不能买什么：市场的道德界限》（*What Money Can't Buy: The Moral Limits of Markets*, 2012）与《精英的傲慢》（*The Tyranny of Merit*, 2020）；揭示自由主义放弃实质性道德辩护所导致的公共道德真空，提出“[[Market Triumphalism|市场必胜论]]”（Market Triumphalism）批判。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch05|(Karp & Zamiska, 2025, pp. 67–68)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, pp. 171–173)]]
 
 > [!citation-card] 政治[[Discourse|话语]]道德共鸣的丧失与公共生活的琐碎化（Ch. 5）
 > 当政治话语缺乏道德共鸣时，对更大意义公共生活的渴望便会找到不良的表达方式。其结果是，更广泛的文化话语萎缩为狭隘琐碎的东西，越来越沉迷于丑闻、轰动效应与忏悔自白；现代自由主义的单薄贫乏无法容纳充满生机的民主生活所必需的道德能量，从而造成了一个向偏狭与琐碎敞开大门的道德真空。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch05|(Karp & Zamiska, 2025, pp. 67–68)]]; (Sandel, 1998, p. 217)
@@ -75,7 +77,7 @@ updated: 2026-11-11
 
 > [!timeline] 生平与职涯
 > - **1953** 出生于美国明尼苏达州明尼阿波利斯。
-> - **1975** 毕业于布兰迪斯大学，随后获罗德奖学金赴英国牛津大学贝利奥尔学院深造，师从查尔斯·泰勒（Charles Taylor）等著名哲学家。
+> - **1975** 毕业于布兰迪斯大学，随后获[[Alexandre de Rhodes|罗德]]奖学金赴英国牛津大学贝利奥尔学院深造，师从[[Charles Taylor|查尔斯·泰勒]]（Charles Taylor）等著名哲学家。
 > - **1981** 获得牛津大学哲学博士学位，同年加入哈佛大学政府系任教。
 > - **1982** 出版[[Doctoral Dissertation|博士论文]]修订本《自由主义与正义的局限》，对[[John Rawls|约翰·罗尔斯]]《正义论》的先验主体设想与权利优先于善原则发起里程碑式批判，奠定社群主义政治哲学重镇地位。
 > - **1980–2000年代** 在哈佛大学开设传奇公开课“正义”（Justice），吸引全球数千万学生与公众，成为全球知名的公共哲学家。
@@ -98,7 +100,7 @@ updated: 2026-11-11
 ---
 
 > [!claim] 核心思想
-> 迈克尔·桑德尔指出，自由主义试图在重大道德与精神争议中保持绝对中立的企图注定是一场幻觉。当现代社会因害怕争议而要求公民将道德和精神信念留在公共广场之外时，留下的真空绝不会保持中立，而是迅速被不受约束的[[Market Triumphalism|市场必胜论]]（Market Triumphalism）所填补；科技企业领导人普遍臣服于这种市场逻辑，任由商业变现与资本估值取代对企业社会价值的自主思考。重建充满生机的民主生活与[[Technological Republic|技术共和国]]，必须打破道德不可知论，勇于在公共广场开展具有实质道德共鸣与公共善抱负的哲学辩论。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch05|(Karp & Zamiska, 2025, pp. 67–68)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, pp. 171–173)]]
+> 迈克尔·桑德尔指出，自由主义试图在重大道德与精神争议中保持绝对中立的企图注定是一场幻觉。当现代社会因害怕争议而要求公民将道德和精神信念留在公共广场之外时，留下的道德真空迅速被不受约束的[[Market Triumphalism|市场必胜论]]（Market Triumphalism）所填补；科技企业领导人普遍臣服于这种市场逻辑，任由商业变现与资本估值取代对企业社会价值的自主思考。重建充满生机的民主生活与[[Technological Republic|技术共和国]]，必须打破道德不可知论，勇于在公共广场开展具有实质道德共鸣与公共善抱负的哲学辩论。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch05|(Karp & Zamiska, 2025, pp. 67–68)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, pp. 171–173)]]
 
 ---
 

@@ -5,36 +5,40 @@ aliases:
 summary: "由大卫·奥苏贝尔提出、在新知识讲授前呈现的上位概括性引导材料，旨在激活学习者既有认知结构中的固定点并架设新旧知识衔接桥梁；在《可见的学习》中归属教学策略 › 学习意图（德语版附录 d = 0.41，MetaX 10 项元分析汇总 d = 0.42）。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 7
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - metax
 related_concepts:
-  - "[[Visible Learning]]"
-  - "[[Teacher Clarity]]"
   - "[[Concept Mapping]]"
+  - "[[Visible Learning]]"
+  - "[[Learning Intentions]]"
+  - "[[Teacher Clarity]]"
   - "[[Prior Achievement]]"
+  - "[[Success Criteria]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
+  - "[[Effect Size]]"
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Zierer_2015_KAS]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Advance Organizers
-> **先行组织者（Advance Organizers）** 由教育心理学家大卫·奥苏贝尔（David Ausubel）基于有意义学习理论提出，指在正式呈现具体新学习材料之前，预先向学习者提供的具有更高抽象性、概括性与包容性的引导性材料（如概念图景、类比框架或上位原理概述），用以激活学生长时记忆中相关的既有概念，为新知识的同化建立认知固定点（anchoring ideas）。在[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》体系中，德语版 138 项因素表将其与行为目标合并列于教学领域（$d = 0.41$）；MetaX 数据库归入“教学策略 › 学习意图”类目，汇总 10 项[[Meta-analysis|元分析]]（901 项研究、2,191 个效应量）报告综合效应量 $d = 0.42$（未加权 $d_u = 0.46$）。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 36)]]
+> **先行组织者（Advance Organizers）** 由教育心理学家大卫·奥苏贝尔（David Ausubel）基于有意义学习理论提出，指在正式呈现具体新学习材料之前，预先向学习者提供的具有更高抽象性、概括性与包容性的引导性材料（如[[Concept Mapping|概念图]]景、类比框架或上位原理概述），用以激活学生长时记忆中相关的既有概念，为新知识的同化建立认知固定点（anchoring ideas）。在[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》体系中，德语版 138 项因素表将其与行为目标合并列于教学领域（$d = 0.41$）；MetaX 数据库归入“教学策略 › [[Learning Intentions|学习意图]]”类目，汇总 10 项[[Meta-analysis|元分析]]（901 项研究、2,191 个[[Effect Size|效应量]]）报告综合效应量 $d = 0.42$（未加权 $d_u = 0.46$）。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 36)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 在新课展开前通过上位概括框架连接学习者先备经验与待学概念结构的认知桥梁。
@@ -82,3 +86,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 在《可见的学习》138 项因素附录表的教学领域中收录行为目标／先行组织者（$d = 0.41$）（p. 36）。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在预学习“了解[[Success Criteria|成功标准]]”阶段综合 12 项元分析（935 项研究、2,291 个效应量），测得先行组织者平均效应量为 $d = 0.42$。

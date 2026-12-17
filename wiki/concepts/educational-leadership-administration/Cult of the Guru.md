@@ -7,7 +7,7 @@ aliases:
 summary: "教育领导力与行政领域对单一权威人物及其研究范式的非批判性接纳与制度化追捧，表现为以量化指标技术化规训复杂教学、排斥替代性方法论并与商业中介深度共谋的知识治理现象。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 42
+related_count: 41
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -50,7 +50,6 @@ related_methods:
 related_persons:
   - "[[Michael Fullan]]"
   - "[[Andy Hargreaves]]"
-  - "[[Charles Taylor]]"
   - "[[Scott Eacott]]"
   - "[[John Hattie]]"
 related_facts:
@@ -68,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -89,7 +88,7 @@ updated: 2026-12-07
 > [!boundary]- 概念边界
 > - 不等于 学术名人（Academic Celebrity） — 学术名人研究聚焦于作为独立实体的知名学者个体（如 [[Michael Fullan]]、[[Andy Hargreaves]]），大师崇拜关注的是使单一权威得以制度化垄断的社会关系网络与结构性条件（[[Argument_Eacott_2017_SLM|Eacott, 2017, p. 414]]）。
 > - 不等于 管理时尚（Fad and Fashion） — 外部管理时尚多来自商业领域的概念移植，大师崇拜特指从教育研究内部生成并被教育系统不加审验接纳的内在权威，具有更强的合法化规训力量。
-> - 不等于 [[Neo-Taylorism|新泰勒主义]]（Neo-Taylorism） — 新[[Charles Taylor|泰勒]]主义揭示教学劳动被拆解为标准化动作清单的劳动过程同源性，大师崇拜揭示这种量化控制技术为何在特定制度生态中被奉为神圣教条（[[Argument_Eacott_2017_SLM|Eacott, 2017, pp. 419–420]]）。
+> - 不等于 [[Neo-Taylorism|新泰勒主义]]（Neo-Taylorism） — 新泰勒主义揭示教学劳动被拆解为标准化动作清单的劳动过程同源性，大师崇拜揭示这种量化控制技术为何在特定制度生态中被奉为神圣教条（[[Argument_Eacott_2017_SLM|Eacott, 2017, pp. 419–420]]）。
 
 ---
 

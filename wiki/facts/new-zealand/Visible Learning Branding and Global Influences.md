@@ -10,7 +10,7 @@ subtype: event
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "event"
-fact_related_count: 111
+fact_related_count: 115
 fact_related_level: 11
 fact_related_stars: "💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -59,11 +59,14 @@ related_concepts:
   - "[[Learning Intentions]]"
   - "[[Critiques of Visible Learning]]"
   - "[[Global Evidence-Based Educational Governance]]"
+  - "[[Transnational Education]]"
+  - "[[Policy Network]]"
+  - "[[Output-Oriented Governance]]"
   - "[[Policy Entrepreneur]]"
   - "[[Formative Assessment]]"
   - "[[Educational Management Organisation]]"
+  - "[[Structured Teaching]]"
   - "[[Streetlight Effect]]"
-  - "[[Transnational Education]]"
 related_theories:
   - "[[Legitimation Crisis]]"
   - "[[Panopticism]]"
@@ -80,6 +83,7 @@ related_methods:
   - "[[Framework Synthesis]]"
   - "[[Research Synthesis]]"
   - "[[Luuise]]"
+  - "[[Action Research]]"
 related_persons:
   - "[[John Hattie]]"
   - "[[Michael Fullan]]"
@@ -147,7 +151,7 @@ related_instruments:
 confidence: high
 status: stable
 created: '2026-05-04'
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 > [!claim] 核心定性
@@ -280,7 +284,7 @@ updated: 2026-12-14
 > | [[Visible Learning]] | 概念 | 品牌化运营所依托的学术母体与教育[[Research Synthesis\|证据综合]]框架。 |
 > | [[Learning Intentions]] | 概念 | 可见学习商业培训包中被重点标准化的核心教学概念，后在维州沦为白板打卡指标。 |
 > | [[Critiques of Visible Learning]] | 概念 | 汇总学界对 VL 统计方法、[[Neo-Taylorism\|新泰勒主义]]与商业化利益冲突的系统性学术批判入口。 |
-> | [[Global Evidence-Based Educational Governance]] | 概念 | 跨国教育企业、循证评级机构与国家政策网络共同塑造的全球循证治理形态。 |
+> | [[Global Evidence-Based Educational Governance]] | 概念 | [[Transnational Education\|跨国教育]]企业、循证评级机构与国家[[Policy Network\|政策网络]]共同塑造的全球[[Output-Oriented Governance\|循证治理]]形态。 |
 > | [[John Hattie]] | 人物 | 《可见的学习》专著著者、商业品牌核心人物与[[Policy Entrepreneur\|政策创业者]]。 |
 > | [[Douglas Fisher]] | 人物 | 与科温出版社协作将可见的学习拓展至 K-12 读写、数学、科学和社会科的核心专家。 |
 > | [[Nancy Frey]] | 人物 | 与 Douglas Fisher 及科温出版社协作开发分学科可见的学习课堂指南的核心专家。 |
@@ -300,7 +304,7 @@ updated: 2026-12-14
 > | [[Corwin Press]] | 事实 | 2013 年获“可见的学习+”北美独家合作权并于 2018 年完成全资收购的跨国出版机构。 |
 > | [[Osiris Educational]] | 事实 | 承担“可见的学习+”英国区域项目交付的核心商业合作伙伴。 |
 > | [[Danish Public School Reform]] | 事实 | 丹麦以哈蒂研究为依据推出超 3,000 项学习目标并经历冲突调适的政策嵌入案例。 |
-> | [[Swedish Institute for Educational Research]] | 事实 | 瑞典配合结构化教学转向成立的教育研究系统性评议机构。 |
+> | [[Swedish Institute for Educational Research]] | 事实 | 瑞典配合[[Structured Teaching\|结构化教学]]转向成立的教育研究系统性评议机构。 |
 > | [[Science of Learning Research Centre]] | 事实 | 澳大利亚获 1,600 万澳元资助成立、由哈蒂参与研究工作的跨机构研究中心。 |
 
 ---
@@ -333,4 +337,4 @@ updated: 2026-12-14
 > - [[Argument_Jansen_2026_EPR|Jansen et al. (2026)]] — 评测 Meta-X 数据库历史录入偏离并确立人机协同验证范式（pp. 16–18）。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 综合 109 项研究揭示标准循证问责下的象征性合规风险，呼吁转向信任与协同参与模式。
 > - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 比较可见的学习在英语国家、德日北欧与北美的全球迁移路径，揭示[[Transnational Education|跨国教育]]公司与科学合法性核心逻辑的拓扑维系机制。
-> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 对比英语区“可见的学习+（VL+）”三年期领导层主导全校文化重构（《学校能力评估矩阵》与跨校观察采样）与德语区[[Luuise|路易斯程序（Luuise）]]回避行政问责、由教师个体操作的短周期微行动研究调适路径（pp. 102–103）。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 对比英语区“可见的学习+（VL+）”三年期领导层主导全校文化重构（《学校能力评估矩阵》与跨校观察采样）与德语区[[Luuise|路易斯程序]]（Luuise）回避行政问责、由教师个体操作的短周期微[[Action Research|行动研究]]调适路径（pp. 102–103）。

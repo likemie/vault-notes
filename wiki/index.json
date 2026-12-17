@@ -6115,6 +6115,17 @@
     ]
   },
   {
+    "title": "Critical Educational Science",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Critical Educational Science.md",
+    "aliases": [
+      "批判教育科学",
+      "Kritische Erziehungswissenschaft",
+      "批判—解放教育学",
+      "批判-解放的教育学"
+    ]
+  },
+  {
     "title": "Critical Pedagogy",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Critical Pedagogy.md",
@@ -6345,6 +6356,17 @@
       "涌现秩序",
       "涌现性",
       "智能涌现"
+    ]
+  },
+  {
+    "title": "Empirical Educational Science",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Empirical Educational Science.md",
+    "aliases": [
+      "经验教育科学",
+      "Empirische Erziehungswissenschaft",
+      "批判理性主义教育学",
+      "Critical-Rationalist Pedagogy"
     ]
   },
   {
@@ -7381,6 +7403,16 @@
     ]
   },
   {
+    "title": "Pedagogical Relation",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Pedagogical Relation.md",
+    "aliases": [
+      "教育关系",
+      "Pädagogischer Bezug",
+      "教育学关系"
+    ]
+  },
+  {
     "title": "Perfect Moment",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Perfect Moment.md",
@@ -7558,6 +7590,15 @@
       "实用主义范式",
       "pragmatic worldview",
       "实用主义研究范式"
+    ]
+  },
+  {
+    "title": "Praxeology",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Praxeology.md",
+    "aliases": [
+      "教育实践学",
+      "实践学"
     ]
   },
   {
@@ -7846,6 +7887,15 @@
     ]
   },
   {
+    "title": "Sensual Appearance of the Idea",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Sensual Appearance of the Idea.md",
+    "aliases": [
+      "理念的感性显现",
+      "das sinnliche Scheinen der Idee"
+    ]
+  },
+  {
     "title": "Sensus Communis",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Sensus Communis.md",
@@ -7982,6 +8032,16 @@
       "das Absolute",
       "das Unbedingte",
       "无条件者"
+    ]
+  },
+  {
+    "title": "The Comical",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/The Comical.md",
+    "aliases": [
+      "滑稽范畴",
+      "喜剧性",
+      "das Komische"
     ]
   },
   {
@@ -14829,7 +14889,8 @@
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Teacher Support for Students.md",
     "aliases": [
-      "教师支持"
+      "教师支持",
+      "教师对学生的支持"
     ]
   },
   {
@@ -15252,7 +15313,8 @@
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Elaborative Interrogation.md",
     "aliases": [
-      "精细询问"
+      "精细询问",
+      "精细化质询"
     ]
   },
   {
@@ -15654,7 +15716,8 @@
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Self Consequences.md",
     "aliases": [
-      "自我奖惩"
+      "自我奖惩",
+      "自我后果预期"
     ]
   },
   {
@@ -15722,7 +15785,8 @@
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Self-Verbalization and Self-Questioning.md",
     "aliases": [
-      "自我言语化与自我提问"
+      "自我言语化与自我提问",
+      "自我言语化／自我提问"
     ]
   },
   {
@@ -15919,7 +15983,9 @@
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md",
     "aliases": [
-      "迁移策略"
+      "迁移策略",
+      "学习迁移",
+      "transfer of learning"
     ]
   },
   {
@@ -27863,6 +27929,17 @@
     ]
   },
   {
+    "title": "Hattie and Donoghue's Model of Learning",
+    "type": "theory",
+    "path": "wiki/theories/learning-science-cognitive-science/Hattie and Donoghue's Model of Learning.md",
+    "aliases": [
+      "哈蒂与多诺霍学习模型",
+      "技能—意愿—热情学习模型",
+      "Skill-Will-Thrill Model of Learning",
+      "Hattie and Donoghue Model of Learning"
+    ]
+  },
+  {
     "title": "Hebbian Principles",
     "type": "theory",
     "path": "wiki/theories/learning-science-cognitive-science/Hebbian Principles.md",
@@ -35599,7 +35676,6 @@
     "path": "wiki/persons/canada/Charles Taylor.md",
     "aliases": [
       "查尔斯·泰勒",
-      "泰勒",
       "Taylor, C."
     ]
   },
@@ -36773,6 +36849,16 @@
     ]
   },
   {
+    "title": "Christoph Wulf",
+    "type": "person",
+    "path": "wiki/persons/germany/Christoph Wulf.md",
+    "aliases": [
+      "Wulf, C.",
+      "克里斯托夫·武尔夫",
+      "武尔夫"
+    ]
+  },
+  {
     "title": "Dieter Henrich",
     "type": "person",
     "path": "wiki/persons/germany/Dieter Henrich.md",
@@ -36852,6 +36938,15 @@
     "aliases": [
       "恩斯特·贝勒",
       "Behler, E."
+    ]
+  },
+  {
+    "title": "Ernst Bloch",
+    "type": "person",
+    "path": "wiki/persons/germany/Ernst Bloch.md",
+    "aliases": [
+      "恩斯特·布洛赫",
+      "Bloch, E."
     ]
   },
   {
@@ -37047,6 +37142,16 @@
       "冯·奥尔贝格",
       "奥尔贝格",
       "von Olberg, H.-J."
+    ]
+  },
+  {
+    "title": "Hans-Jochen Gamm",
+    "type": "person",
+    "path": "wiki/persons/germany/Hans-Jochen Gamm.md",
+    "aliases": [
+      "Gamm, H.-J.",
+      "汉斯-约亨·伽姆",
+      "伽姆"
     ]
   },
   {
@@ -37521,6 +37626,15 @@
     "aliases": [
       "托马斯·福克斯",
       "Fuchs, T."
+    ]
+  },
+  {
+    "title": "Thomas Mann",
+    "type": "person",
+    "path": "wiki/persons/germany/Thomas Mann.md",
+    "aliases": [
+      "托马斯·曼",
+      "Mann, T."
     ]
   },
   {
@@ -61889,6 +62003,11 @@
     "path": "wiki/arguments/journal-articles/Journal of Educational Psychology/Argument_Greene_2018_JEP.md"
   },
   {
+    "title": "Argument_Wen_2025_JESHNU",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+  },
+  {
     "title": "Argument_Peng_2024_JES",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md"
@@ -62072,6 +62191,11 @@
     "title": "Argument_Nielsen_2021_NordPsych",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md"
+  },
+  {
+    "title": "Argument_Hattie_2016_npjSL",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
   },
   {
     "title": "Argument_Wu_2021_OER",

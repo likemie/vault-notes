@@ -10,13 +10,15 @@ subtype: event
 region: canada
 fact_region: "canada"
 fact_kind: "event"
-fact_related_count: 7
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
 tags: [region/canada, theme/international-education, theme/institution-building, theme/scholarship-policy]
 related_concepts:
   - "[[International Baccalaureate]]"
+  - "[[Educational Space]]"
+  - "[[Pedagogical Relation]]"
   - "[[Network Governance]]"
 related_theories: []
 related_methods: []
@@ -32,7 +34,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-01
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 ---
@@ -75,14 +77,14 @@ updated: 2026-10-22
 > | **资本** | 前期工作缺少可用资金 | 私人风险资本先支付筹备和购地 | 项目形成可供政府和捐助者继续投入的实际承诺 |
 > | **资格** | 加拿大没有统一全国考试 | 提前确认 IB 的大学承认 | 国际招生与跨国升学获得共同接口 |
 > | **公共身份** | 私立寄宿书院难以取得持续公共支持 | 建立皮尔逊国家和平纪念 | 联邦资本、贷款信用与年度奖学金获得政治依据 |
-> | **教育空间** | 传统校园容易强化正式等级 | 以本地红杉组织森林村落 | 住宿、学生自治、服务和师生关系进入同一生活空间。[[Argument_Peterson_1987_OpenCourt_Ch05\|Peterson (1987, Ch. 5, pp. 119–122)]] |
+> | **[[Educational Space\|教育空间]]** | 传统校园容易强化正式等级 | 以本地红杉组织森林村落 | 住宿、学生自治、服务和师生关系进入同一生活空间。[[Argument_Peterson_1987_OpenCourt_Ch05\|Peterson (1987, Ch. 5, pp. 119–122)]] |
 
 ---
 
 > [!finding-cards] 影响与后果
 > - **公共纪念进入经常预算** 国家纪念没有停留在冠名或建筑象征。联邦政府的资本支持改善贷款条件，每年四十名外国学生奖学金又把和平纪念转化为持续招生责任。[[Argument_Peterson_1987_OpenCourt_Ch05\|Peterson (1987, Ch. 5, p. 121)]]
 > - **自治与国家支持并存** 政府没有接管书院行政，西部治理机构仍负责办学。公共资本和奖学金却使书院接近国家支持的国际公共教育。
-> - **主动建设替代现成校园复制** 佩德湾案例证明，新书院可以围绕教育关系规划空间，不必等待军用或历史建筑转用。
+> - **主动建设替代现成校园复制** 佩德湾案例证明，新书院可以围绕[[Pedagogical Relation|教育关系]]规划空间，不必等待军用或历史建筑转用。
 > - **强构想获得现实案例** 百分之百奖学金目标、国家纪念和稳定外国学生名额，使皮尔逊书院成为 [[United World Colleges\|UWC]] 国家支持模式的首个完整案例。[[Argument_Peterson_1987_OpenCourt_Ch05\|Peterson (1987, Ch. 5, pp. 121–122)]]
 
 > [!stat-cards]- 关键资源规模

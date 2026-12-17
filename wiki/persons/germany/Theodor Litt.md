@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 16
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -23,6 +23,7 @@ tags:
   - region/germany
 related_concepts:
   - "[[Geisteswissenschaften]]"
+  - "[[Geisteswissenschaftliche Pädagogik]]"
   - "[[Praxis]]"
   - "[[Student Attitude]]"
   - "[[Bildsamkeit]]"
@@ -35,6 +36,8 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Herman Nohl]]"
+  - "[[Wilhelm Flitner]]"
   - "[[Wolfgang Klafki]]"
   - "[[Immanuel Kant]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
@@ -53,7 +56,7 @@ updated: 2026-12-17
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国文化与社会哲学家、教育理论家，与斯普朗格（Eduard Spranger）、诺尔（Herman Nohl）及弗利特纳（Wilhelm Flitner）并称为德国[[Geisteswissenschaften|精神科学]]教育学（Geisteswissenschaftliche Pädagogik）的主要代表人物。[[Argument_Peng_2015_RED|(彭正梅, 2015, p. 7)]]
+> - **身份位置** 德国文化与社会哲学家、教育理论家，与斯普朗格（Eduard Spranger）、[[Herman Nohl|诺尔]]（Herman Nohl）及[[Wilhelm Flitner|弗利特纳]]（Wilhelm Flitner）并称为德国[[Geisteswissenschaften|精神科学]]教育学（[[Geisteswissenschaftliche Pädagogik]]）的主要代表人物。[[Argument_Peng_2015_RED|(彭正梅, 2015, p. 7)]]
 > - **核心角色** 在现代教育学科学化与实证化争论中，站在[[Praxis|实践哲学]]与精神科学传统立场，批判将技术控制论和自然科学因果模型直接移植到人际教育互动中的做法。
 > - **代表贡献** 区分教育实践活动与技术制作活动，确立教育学既不同于心理学也不同于社会学的独特学科身份，为后续德国批判—建构教学论（如 [[Wolfgang Klafki]]）提供哲学基石。
 

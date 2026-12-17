@@ -5,7 +5,7 @@ aliases:
 summary: "以法兰克福学派与哈贝马斯认识兴趣论为基础的规范性社会理论，主张知识与政策均具利益构成性，致力于通过意识形态批判揭示支配结构，推动实践解放与实质民主"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 81
+theory_related_count: 86
 theory_related_level: 8
 theory_related_stars: "💎💎⭐⭐"
 theory_related_color: "#fef3c7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Scientific Paradigm]]"
   - "[[Paradigm]]"
+  - "[[Didactic Analysis]]"
   - "[[Transformative Paradigm]]"
   - "[[Evidence-Based Education]]"
   - "[[Intentionality]]"
@@ -37,6 +38,7 @@ related_concepts:
   - "[[Praxis]]"
   - "[[Institutional Displacement]]"
   - "[[Value Neutrality]]"
+  - "[[Natural Order]]"
   - "[[Cultural Capital]]"
   - "[[Policy Science in Comparative Education]]"
   - "[[Alienation]]"
@@ -50,6 +52,8 @@ related_concepts:
   - "[[Theoretical Standpoint]]"
   - "[[Pedagogical Subject]]"
   - "[[Aesthetic Semblance]]"
+  - "[[Societalisation]]"
+  - "[[Soft Power]]"
 related_theories:
   - "[[Recognition Theory]]"
   - "[[Structural Functionalism]]"
@@ -99,10 +103,11 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Seddon_2023_CE]]"
 confidence: high
 status: active
 created: 2026-06-16
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -134,7 +139,7 @@ updated: 2026-12-09
 > - **1944–1970 — 文化工业批判与[[Aesthetic Negativity|否定美学]]转向** 霍克海默与阿多诺在《[[Dialectic of Enlightenment|启蒙辩证法]]》（1944）中剖析文化工业对大众意识的商品化操纵；阿多诺在《[[Aesthetic Theory|美学理论]]》（1970）中进一步将审美经验确立为抵制同一性思维与[[Instrumental Rationality|工具理性]]的关键避难所，开辟了批判理论的[[Philosophical Aesthetics|美学]]救赎向度。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, Ch. 10, pp. 189–213)]]
 > - **1972 — 哈贝马斯确立认识兴趣三分法** 哈贝马斯提出技术兴趣（预测与控制）、实践兴趣（理解与交往）和解放兴趣（反思与解放），奠定了批判理论区分不同[[Scientific Paradigm|科学范式]]与认识论维度的基础分析架构。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, pp. 27–31)]]
 > - **1970s — 比较教育学科霸权的瓦解与批判转向** 随着民权运动与社会多元化诉求，新兴的“批判与解释性知识共同体”（Paulston, 1993）对战后长期垄断比较教育学的[[Structural Functionalism|结构功能主义]]与[[Modernization Theory|现代化理论]]发起根本性挑战，终结了实证主义单一霸权，将批判理论确立为重塑学科版图与推动理论多元化的 26 种核心[[Paradigm|范式]]之一。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, pp. 131–132, 136)]]
-> - **1980s — 教育研究与[[Action Research|行动研究]]的批判转向** 威尔弗雷德·卡尔与[[Stephen Kemmis|斯蒂芬·凯米斯]]（Wilfred Carr & Stephen Kemmis, 1986）出版《成为批判的》（*Becoming Critical*），雪莉·格兰迪（Shirley Grundy, 1987）将认识兴趣论引入课程与教学分析，构建技术性、实践性与[[Emancipatory Action Research|解放性行动研究]]类型学，开启教育批判[[Paradigm|研究范式]]。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, pp. 349–350)]]
+> - **1980s — 教育研究与[[Action Research|行动研究]]的批判转向** 威尔弗雷德·卡尔与[[Stephen Kemmis|斯蒂芬·凯米斯]]（Wilfred Carr & Stephen Kemmis, 1986）出版《成为批判的》（*Becoming Critical*），雪莉·格兰迪（Shirley Grundy, 1987）将认识兴趣论引入课程与[[Didactic Analysis|教学分析]]，构建技术性、实践性与[[Emancipatory Action Research|解放性行动研究]]类型学，开启教育批判[[Paradigm|研究范式]]。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, pp. 349–350)]]
 > - **2005 — 教育政策与立法权力的批判重构** 埃德蒙森（Edmondson）将批判理论扩展至联邦教育政策与科研管辖权分析，揭示法定科学标准背后的政商利益同盟，提出融合统整性研究与多阵线民主行动的[[Critical Pluralism|批判性多元主义]]框架。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 10–14)]]
 > - **2007 — 变革范式与[[Mixed Methods Research|混合方法研究]]统整** 唐娜·默滕斯（Donna Mertens）提出变革范式（[[Transformative Paradigm]]），将批判理论的解放关怀深度融入实证与混合方法研究程序中，赋予量化与质性工具服务弱势群体平权的行动属性。
 > - **2021 — 现代学校生活世界与技术理性殖民批判** 尼尔森与克利特默勒（[[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）将哈贝马斯系统与生活世界理论及舍恩技术理性说运用于教育心理学批判，揭示当代[[Evidence-Based Education|证据本位教育]]与可见学习热潮本质上是行政官僚系统应对[[Legitimation Crisis|合法化危机]]的技术掩体，批判其将充满[[Intentionality|意向性]]的鲜活师生还原为孤立[[Variable|变量]]并放逐学生主体性。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, pp. 83–89)]]
@@ -175,7 +180,7 @@ updated: 2026-12-09
 > [!example|notitle]
 > 在现代[[Evidence-Based Education|循证教育]]运动中，官方科研资助机构往往规定只有大样本[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）才算真实科研，将质性扎根、[[Narrative Research|叙事探究]]与[[Action Research|行动研究]]贬低为非科学。批判理论指出，这种排他性标准实质上是行政官僚机构为了实现对学校教学行为自上而下标准化技术控制而设立的制度壁垒，超越了单纯的学术[[Epistemology|认识论]]范畴。
 
-> [!theory-proposition] 命题二｜社会情境与现存制度属于特定阶层利益博弈的历史产物，有别于永恒不变的自然法则
+> [!theory-proposition] 命题二｜社会情境与现存制度属于特定阶层利益博弈的历史产物，有别于永恒不变的[[Natural Order|自然法则]]
 > 传统理论将学校、课程、评价标准等社会制度视作自然演化、不证自明的客观实在，研究者的任务仅在于测量其运行效率并提出优化建议。批判理论彻底瓦解了这一社会自然主义假设，强调任何现实安排都是历史上具体权力集团博弈妥协的凝固形态。统治阶层总是借由国家机器与意识形态国家机器，将其特殊利益包装为全社会的共同利益（Generalizable Interests），诱导被支配者产生虚假意识并将不平等处境归咎于自身缺陷。[[Ideology Critique|意识形态批判]]的任务就在于打破这一物化状态，证明看似永恒合理的秩序在历史上是人为造就的，因而同样可以通过实践行动予以重塑。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, pp. 29, 63)]]
 
 > [!example|notitle]

@@ -9,7 +9,7 @@ title: "Argument_Hattie_2015_Paideia"
 argument_key: "Argument_Hattie_2015_Paideia"
 argument_display_title: "Synlig læring i dag"
 argument_kind: "journal-article"
-argument_related_count: 21
+argument_related_count: 23
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -37,6 +37,8 @@ related_concepts:
   - "[[Web-Based Learning]]"
   - "[[Feedback]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Transfer Strategies]]"
+  - "[[Teacher Effects]]"
   - "[[Success Criteria]]"
   - "[[Problematisation]]"
   - "[[Self Explanation]]"
@@ -56,7 +58,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-21
-updated: 2026-11-11
+updated: 2026-12-17
 year: 2015
 doi: ""
 citation_aliases:
@@ -121,14 +123,14 @@ citation_aliases:
 > 13. 对“效应量不存在或不该使用”的批评，Hattie 的回应是：效应量属于统计学中的标准化测量，相关方法已经成熟，但具体计算方式、模型选择和方差估计确实存在争议。
 > 14. 对“只用高效应、排除低效应”的误读，文章明确反驳：低效应也可能有价值，因为它能提示干预为何弱、如何改进，以及是否在特定条件下仍有意义。
 > 15. 对“研究质量被忽视”的批评，Hattie 认为这是误读。他承认 Visible Learning 没有在书中深入处理质量编码，但主张研究质量应作为可能的调节变量来检验；若质量会改变结论，就应明确指出。
-> 16. 对“学习概念太薄”的批评，Hattie 部分接受。他承认学校测量和许多课堂结果过多停留在[[Surface and Deep Learning\|表层学习]]，但主张解决方案不是抽象赞美深度学习，而是研究表层学习、深度学习和学习迁移之间何时转换、如何平衡。
+> 16. 对“学习概念太薄”的批评，Hattie 部分接受。他承认学校测量和许多课堂结果过多停留在[[Surface and Deep Learning\|表层学习]]，但主张解决方案不是抽象赞美深度学习，而是研究表层学习、深度学习和[[Transfer Strategies|学习迁移]]之间何时转换、如何平衡。
 >
 > 这一段的核心防守策略是：Visible Learning 不是最终真理，而是一套可以被反驳、修正和本地检验的研究解释。它要求学校问更好的问题，而不是把研究综合当作免思考的命令。
 
 > [!success] 主要发现
 > - [[Visible Learning]] 的中心不是“高[[Effect Size\|效应量]]清单”，而是教师和学校以证据持续评估自身影响的专业姿态。
 > - d = 0.40 是所有可见教育影响的平均参考点，可用于开启比较讨论，但必须结合年级、结果类型、实施条件和同类研究背景解释。
-> - 教师影响的六个关键条件包括：理解自身角色是评价影响、与同事共同评价影响、清楚学生先前学习、开端明确[[Success Criteria\|成功标准]]、平衡表层与[[Surface and Deep Learning\|深层学习]]、提供适当挑战而不是满足于“尽力而为”。
+> - [[Teacher Effects|教师影响]]的六个关键条件包括：理解自身角色是评价影响、与同事共同评价影响、清楚学生先前学习、开端明确[[Success Criteria\|成功标准]]、平衡表层与[[Surface and Deep Learning\|深层学习]]、提供适当挑战而不是满足于“尽力而为”。
 > - Visible Learning 的实施需要学校和网络层面的集体评价文化，孤立教师很难单独完成；校长要为影响讨论提供时间、资源和安全环境。
 > - Hattie 接受[[Research Synthesis|研究综合]]仍需更好地处理调节[[Variable\|变量]]、学习结果类型和定性证据综合，但拒绝把这些问题理解为对全部证据综合工作的否定。
 > - 文章最后把 Visible Learning 的公共[[Problematisation|问题化]]为三个民主讨论题：什么算影响、期望影响多大、影响应覆盖多少学生；这些问题不能只由研究综合决定。

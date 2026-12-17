@@ -9,7 +9,7 @@ aliases:
 summary: "Lyotard 提出的输入输出效率原则与 Ball 发展的教育治理规训技术，要求社会系统与教育主体不断优化表现并以高度可见的方式生产合规证明，在微观上导致专业道德空心化与表演性危机，在宏观治理中促成证据的象征性公关与仪式化虚饰。"
 type: concept
 domain: "comparative-education"
-related_count: 53
+related_count: 52
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -63,7 +63,6 @@ related_instruments:
 related_persons:
   - "[[Jean-François Lyotard]]"
   - "[[Stephen Ball]]"
-  - "[[Charles Taylor]]"
   - "[[Jason Beech]]"
   - "[[Ray Pawson]]"
   - "[[Manuel Castells]]"
@@ -82,7 +81,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-09
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
@@ -111,7 +110,7 @@ updated: 2026-12-08
 > [!boundary]- 概念边界
 > - 不等于 **测量反应性（[[Performativity of Measurement]]）** — 测量反应性聚焦指标设定引发的应试扭曲与合规博弈（Goodhart 定律）；操演性探讨的是以可见性与通约化重塑组织主体道德灵魂的社会规训体系。
 > - 不等于 **身份操演性（Performative Identity）** — 性别与文化研究中的操演性聚焦身体重复实践建构主体；治理操演性聚焦审计系统对机构效能与劳动产出的数字通约控制。
-> - 不等于 **单纯的科学管理（[[Neo-Taylorism]]）** — 新[[Charles Taylor|泰勒]]制关注动作分解与工时测定；表演性更进一步要求行动者主动内化外部审查标准，制造出用于展示的光鲜合规档案。
+> - 不等于 **单纯的科学管理（[[Neo-Taylorism]]）** — 新泰勒制关注动作分解与工时测定；表演性更进一步要求行动者主动内化外部审查标准，制造出用于展示的光鲜合规档案。
 
 ---
 

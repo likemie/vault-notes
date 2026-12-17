@@ -52,13 +52,13 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
 
 > [!def] Judgment of Taste
-> 鉴赏判断（Judgment of Taste / *Geschmacksurteil*）是[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）在 1790 年《判断力批判》（*Critique of Judgment*, *CJ*）中界定的评判美的能力（*CJ*, §1 脚注），指主体脱离知性概念归摄、直接借助想象力将对象表象关联于自身快感或不快感的审美反思判断。该判断既脱离认知判断的逻辑普遍性，也区别于感官适意与道德善的利害关切，构成康德沟通纯粹理论理性（自然）与[[Phronesis|实践理性]]（自由）的中介桥梁。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 21–22, 27–32)]]
+> 鉴赏判断（Judgment of Taste / *Geschmacksurteil*）是[[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）在 1790 年《判断力批判》（*Critique of Judgment*, *CJ*）中界定的评判美的能力（*CJ*, §1），指主体脱离知性概念归摄、直接借助想象力将对象表象关联于自身快感或不快感的审美反思判断。该判断既脱离认知判断的逻辑普遍性，也区别于感官适意与道德善的利害关切，构成康德沟通纯粹理论理性（自然）与[[Phronesis|实践理性]]（自由）的中介桥梁。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 21–22, 27–32)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 依据《纯粹理性批判》的质、量、关系、模态四项范畴，从无利害性、主观普遍性、[[Purposiveness without Purpose|无目的的合目的性]]与必然性四个契机规定审美判断与美的本质。
@@ -132,7 +132,7 @@ updated: 2026-12-09
 ---
 
 > [!critique] 外部批评与后康德[[Paradigm|范式]]演进
-> - **客观唯心论的真理批评** [[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）高度赞赏康德将审美判断从占有欲与科学公式中解放出来，但批评康德将鉴赏判断局限于感性与想象力，使之停留在主观浅表层面，无法对艺术作品本身的客观真理作出断言。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 93–94)]]
+> - **客观唯心论的真理批评** [[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）肯定康德指出审美接受须摒弃欲望且艺术不可纳入科学公式，但批评康德将美学建基于感性与想象力，使鉴赏判断滞留于主观浅表层面，无法对艺术作品本身的客观真理作出论断。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 93–94)]]
 > - **存在论与诠释学对主观化的拆解** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）拒斥把审美动感局限于主体心理官能游戏与消费体验，将其移入作品客观的[[World and Earth|世界与大地]]争执；[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）则批评康德将审美判断主观化后剥夺了艺术的认知地位，导致作品与其历史生活世界割裂并迫使人文学科效仿自然[[Scientific Method|科学方法]]论。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 187–190)]]
 > - **[[Friedrich Nietzsche|尼采]]的趣味复兴及其个人主义悖论** [[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）逆转康德之后唯心论对趣味的边缘化，主张哲学依靠改变读者趣味而推进（《善恶的彼岸》§2、《快乐的科学》§39）；但 18 世纪道德与审美合一的趣味前提依赖于共享的社会理想，在尼采力图瓦解共同信念的个人主义哲学中重建趣味缺乏合法根基。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 148–149)]]
 
@@ -147,7 +147,7 @@ updated: 2026-12-09
 > | [[Aesthetic Idea]] | 概念 | 从想象力无法被概念穷尽的视角与鉴赏判断的自由游戏形成互补。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 30–31)]] |
 > | [[Aesthetic Autonomy]] | 概念 | 鉴赏判断脱离认知与道德概念，为审美领域的自主性确立了先验哲学框架。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 23, 39)]] |
 > | [[Immanuel Kant]] | 人物 | 在《判断力批判》（1790）中系统建构鉴赏判断四重契机的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 21, 27–32)]] |
-> | [[Georg Wilhelm Friedrich Hegel]] | 人物 | 肯定康德审美非功利与非概念化立场，同时批评鉴赏判断止步于主观感受而缺乏客观真理。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 93–94)]] |
+> | [[Georg Wilhelm Friedrich Hegel]] | 人物 | 肯定康德审美摒弃欲望与拒绝科学公式的立场，同时批评鉴赏判断止步于主观感受而无法论断客观真理。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 93–94)]] |
 > | [[Friedrich Nietzsche]] | 人物 | 试图以改变趣味取代哲学论证，却因个人主义瓦解共享社会理想而陷入徒劳。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 148–149)]] |
 > | [[Martin Heidegger]] | 人物 | 将审美动感从主体官能游戏移入作品客观的世界与大地争执。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 187–188)]] |
 > | [[Hans-Georg Gadamer]] | 人物 | 批判康德将审美判断主观化导致艺术丧失认知地位并被迫依附科学方法论。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 189–190)]] |

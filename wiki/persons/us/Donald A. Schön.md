@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 45
+person_related_count: 44
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -68,7 +68,6 @@ related_persons:
   - "[[Stephen Kemmis]]"
   - "[[Klaus Nielsen]]"
   - "[[Jürgen Habermas]]"
-  - "[[Charles Taylor]]"
   - "[[Herbert A. Simon]]"
 related_facts:
   - "[[Research in Schools Evaluation]]"
@@ -145,7 +144,7 @@ updated: 2026-12-17
 > [!influence-path] 影响路径
 > - **理论路径** 推动全球教师教育从“大学生产理论、一线机械套用”转向以[[Reflexivity|反思性]]实践、案例审议与专业自主为支柱的新[[Paradigm|范式]]；[[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]]将其反思性实践模型与西蒙的[[Bounded Rationality|有限理性]]整合，构建抵御机械循证问责的[[Professional Judgment|专业判断]]框架。
 > - **方法路径** 在[[Action Research|行动研究]]领域，舍恩与 John Elliott、Joseph Schwab、Lawrence Stenhouse 共同构成“反思实践传统”代表阵营：行动中反思与行动后反思分别支撑技术性与实践性行动研究，立足课堂现场以专业发展赢得专业自主权，与 Carr 和[[Stephen Kemmis|凯米斯]]的[[Critical Theory|批判理论]]阵营形成鲜明对照。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, pp. 349–350)]]
-> - **政策路径** [[Klaus Nielsen|克劳斯·尼尔森]]与约恩·克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]; [[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）将舍恩的技术理性批判与[[Jürgen Habermas|哈贝马斯]][[Legitimation Crisis|合法化危机]]理论结合，揭示教育行政官僚采纳《[[Visible Learning|可见的学习]]》手段-目的因果承诺以平息治理危机的机制，并剖析其底层[[Meta-analysis|元分析]]中的[[Behaviorism|行为主义]]预设与新[[Charles Taylor|泰勒]]主义规训。
+> - **政策路径** [[Klaus Nielsen|克劳斯·尼尔森]]与约恩·克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]; [[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）将舍恩的技术理性批判与[[Jürgen Habermas|哈贝马斯]][[Legitimation Crisis|合法化危机]]理论结合，揭示教育行政官僚采纳《[[Visible Learning|可见的学习]]》手段-目的因果承诺以平息治理危机的机制，并剖析其底层[[Meta-analysis|元分析]]中的[[Behaviorism|行为主义]]预设与新泰勒主义规训。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019, p. 6)]] — 将舍恩反思性实践模型与西蒙有限理性整合，构建教师专业判断[[Analytic Framework|分析框架]]。

@@ -8,7 +8,7 @@ aliases:
 summary: "旨在培养学生在真实物理、经济与社会多重约束下运用科学与数学原理进行系统设计、优化集成、原型迭代与排障工艺的专门教育范式；涵盖从狭隘学科分立向跨学科系统工程、车间手艺传承、开源事实标准嵌入（教育即标准）以及国家微电子战略统筹的微凭证至拔尖博士三级全谱系产教融合梯队的深层范式演进。"
 type: concept
 domain: "higher-education"
-related_count: 61
+related_count: 64
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Informal Reasoning]]"
   - "[[Phronesis]]"
   - "[[Scientific Literacy]]"
+  - "[[Praxeology]]"
   - "[[Big Science]]"
   - "[[Epistemic Practices]]"
   - "[[Domain Specificity]]"
@@ -63,7 +64,9 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Nam Pyo Suh]]"
+  - "[[Ernst Bloch]]"
   - "[[Erich Bloch]]"
+  - "[[Edmund Burke]]"
   - "[[Michael Kratsios]]"
 related_facts:
   - "[[Engineering Research Centers]]"
@@ -91,7 +94,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 ---
@@ -165,13 +168,13 @@ updated: 2026-11-11
 > [!claim] Suh, N. P.
 > **公理设计与工程系统集成** 麻省理工学院知名工程学者兼 [[National Science Foundation|NSF]] 工程学副主任[[Nam Pyo Suh|徐南杓]]指出，传统工程教育长期停留在狭隘学科碎片内；面对国际高技术竞争，必须将工程人才培养重构为以公理设计、系统优化和跨学科合成为核心的现代工程科学。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, p. 366)]]
 
-> [!claim] Bloch, E.
+> [!claim] [[Ernst Bloch|Bloch, E.]]
 > **破除 19 世纪割裂工程观** 前 NSF 主任[[Erich Bloch|埃里希·布洛赫]]强调，现实世界中根本不存在孤立的机械工程或化学工程，实际工程难题必然要求多学科深度融通；工程教育必须摆脱 19 世纪学科分类的禁锢，促使师生在跨学科中心开展大跨度协同学习。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 370–371, 373)]]
 
 ---
 
 > [!concept-proposition] 命题二｜动手实践与产学协同平台是打通工程教育理论向现实生产力转化的关键载体
-> **动手实践学习与产学融通** 探讨如何通过将工程教育嵌入真实工业环境与多学科[[Big Science|大科学]]中心，扭转传统工程教学偏向黑板纯理论推导的脱节倾向。
+> **动手[[Praxeology|实践学]]习与产学融通** 探讨如何通过将工程教育嵌入真实工业环境与多学科[[Big Science|大科学]]中心，扭转传统工程教学偏向黑板纯理论推导的脱节倾向。
 
 > [!claim] Bozeman, B. & Boardman, C.
 > **中心模式与动手实践教育** 研究表明，NSF 通过[[Engineering Research Centers|工程研究中心]]（ERC）将工程教育确立为法定考核指标，使学生在本科与研究生阶段直接参与企业前沿技术攻坚与真实流片验证；这一制度设计彻底扭转了 1970 年代大学工程教育过度理论化、缺乏实践动手能力的弊端，为高科技产业输送了高水准的系统工程师。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 367, 369–370)]]
@@ -198,7 +201,7 @@ updated: 2026-11-11
 > **课程生态扩散、操作习惯塑造与技术路径锁定** 探讨大学工程教育如何从被动适应产业标准，转变为在源头定义并锁定全球工业事实标准的策源地。
 
 > [!claim] 卓泽林（Zhuo, Z. L.）
-> **教育即标准与开源锁定论** 加利福尼亚大学伯克利分校等顶尖工科院校将自主研发的开源指令集架构（RISC-V）及配套开源 EDA 工具链（如 OpenROAD）深度内嵌于本科生与研究生核心工程课程中。这种将技术创新方案转化为基础教学内容的机制，使学生在早期工程实践中天然建立起对开源工具链的熟练度与认知依赖，进而在进入产业界后持续推动企业采纳，打破了专有芯片巨头对指令集与 EDA 软件的商业垄断，实现了从“课堂教学”到“全球工业事实标准”的路径锁定。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, p. 20)]]
+> **教育即标准与开源锁定论** 加利福尼亚大学[[Edmund Burke|伯克]]利分校等顶尖工科院校将自主研发的开源指令集架构（RISC-V）及配套开源 EDA 工具链（如 OpenROAD）深度内嵌于本科生与研究生核心工程课程中。这种将技术创新方案转化为基础教学内容的机制，使学生在早期工程实践中天然建立起对开源工具链的熟练度与认知依赖，进而在进入产业界后持续推动企业采纳，打破了专有芯片巨头对指令集与 EDA 软件的商业垄断，实现了从“课堂教学”到“全球工业事实标准”的路径锁定。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, p. 20)]]
 
 ---
 

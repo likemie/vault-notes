@@ -13,7 +13,7 @@ aliases:
 summary: "循证教育治理中的制度化中介机构，指通过设定因果证据标准、审查实证研究并发布项目有效性评级的专业实体平台；在更广泛的知识治理中涵盖部委嵌入、自主资助与独立慈善等多元制度谱系；实证研究表明其评级面临显著的跨机构门槛分歧与构念效度挑战，且在长效存续上面临2至3年短期政治预算周期的制度性制约。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 165
+related_count: 166
 related_level: 16
 related_stars: "💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -87,6 +87,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Zone of Desired Effects]]"
   - "[[Alienation]]"
+  - "[[Praxeology]]"
   - "[[Selectivity]]"
   - "[[Side Effects]]"
   - "[[Study Abroad]]"
@@ -205,7 +206,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-12
+updated: 2026-12-17
 ---
 
 ---
@@ -427,7 +428,7 @@ updated: 2026-12-12
 > > 围绕清算中心过分偏好小样本纯净实验还是重视大规模真实复杂情境的争论。
 > >
 > > - **方法学派** 坚守严格排除混杂与偏倚，要求多重独立复制与 12 个月[[Fade-out Effect\|持续效果]]([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 14–15]])。
-> > - **实践学派** 批评过度严苛的标准阻碍了富有前景的本土创新工具，呼吁建立更具弹性的包容性证据验证路径([[Argument_Dachet_2021_ECNUROE\|Dachet & Baye, 2021, pp. 175–176]])。
+> > - **[[Praxeology|实践学]]派** 批评过度严苛的标准阻碍了富有前景的本土创新工具，呼吁建立更具弹性的包容性证据验证路径([[Argument_Dachet_2021_ECNUROE\|Dachet & Baye, 2021, pp. 175–176]])。
 >
 > > [!axis] 单体机构孤岛运作 vs 跨国“中介的中介”元治理
 > > 围绕中介机构应当各自深耕本土还是联合建立跨国元协调网络的争议。

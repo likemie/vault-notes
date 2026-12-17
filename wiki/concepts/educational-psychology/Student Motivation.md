@@ -9,7 +9,7 @@ aliases:
 summary: "激发、引导并维持个体开展学业学习与智力探究的内在心理倾向与动力系统；在西方心理学中主要由自我决定理论、成就目标与期望-价值理论阐释，在跨文化视角下涵盖东亚道德自我完善的诚心驱动，并在大规模元分析中展现出对学业成就的稳健中等促进效应。"
 type: concept
 domain: "educational-psychology"
-related_count: 44
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,16 +24,18 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Variable]]"
   - "[[Heterogeneity]]"
+  - "[[Instructional Design]]"
   - "[[Operationalization]]"
   - "[[Self-Efficacy]]"
+  - "[[Learning Strategies]]"
   - "[[Reliability]]"
   - "[[Achievement Goal Orientations]]"
+  - "[[Academic Anxiety]]"
   - "[[Epistemology]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Interaction Effect]]"
   - "[[School Norm Adaptation]]"
   - "[[Surface and Deep Learning]]"
-  - "[[Academic Anxiety]]"
   - "[[Document]]"
   - "[[Learner Autonomy]]"
   - "[[Locus of Control]]"
@@ -55,6 +57,8 @@ related_methods:
   - "[[Factorial Design]]"
   - "[[Meta-analysis]]"
   - "[[Design-Based Research]]"
+  - "[[Meta-meta-analysis]]"
+  - "[[Effect Size]]"
 related_instruments:
   - "[[Motivated Strategies for Learning Questionnaire Critical Thinking Subscale]]"
 related_persons:
@@ -69,10 +73,11 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
   - "[[Argument_Lekhal_2015_Paideia]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 ---
@@ -82,14 +87,14 @@ updated: 2026-12-07
 
 > [!concept-lens] 概念透镜
 > - **含义** 学生在面对具体学习任务与长期学业生涯时投入认知资源、坚持解决困难与追求自我完善的能动力量。
-> - **用途** 帮助研究者透视学业成败背后的主观心理机制，解释相同教学资源投入为何在不同学生身上产生[[Heterogeneity|异质性]]学业表现，并指导教学设计与环境支持。
+> - **用途** 帮助研究者透视学业成败背后的主观心理机制，解释相同教学资源投入为何在不同学生身上产生[[Heterogeneity|异质性]]学业表现，并指导[[Instructional Design|教学设计]]与环境支持。
 > - **边界** 区别于作为外部[[Operationalization|操作化]]测评结果的学业成就（Academic Achievement）；区别于针对特定具体任务完成能力的[[Self-Efficacy|自我效能感]]（Self-Efficacy），动机侧重于更广泛的行动驱动倾向与价值归因。
 
 > [!citation-card] 东亚诚心驱动打破内在与外在动机二分
 > 东亚文化传统下的学习者深受道德自我完善与家庭社会伦理责任驱动。东亚教育传统强调通过学习实现品格修养，这种源自诚心的自我完善愿望具有高度的自主内化特征。将这种深刻的伦理追求简单归类为外在动机，体现了西方中心主义动机模型在跨文化情境下的解释局限。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 120–142, 3473)]]
 
 > [!boundary]- 概念边界
-> - **不等于学业成就（Academic Achievement）** 学习动机是内在的动力倾向与心理过程变量，学业成就则是标准化测试或课程成绩等外在产出指标；二者存在中等程度正相关，但高动机并不必然自发转化为高成就，仍受认知策略与教学质量调节。
+> - **不等于学业成就（Academic Achievement）** 学习动机是内在的动力倾向与心理过程变量，学业成就则是标准化测试或课程成绩等外在产出指标；二者存在中等程度正相关，但高动机并不必然自发转化为高成就，仍受[[Learning Strategies|认知策略]]与教学质量调节。
 > - **不等于学业自我效能感（Academic Self-Efficacy）** 自我效能感是个体对自己能否成功执行特定学业任务的信心判断，属于动机信念的关键输入构件之一，但不能涵盖追求学习目标的价值体验与情感投入。
 > - **不等于情境兴趣（Situational Interest）** 情境兴趣是由教学环境或任务新奇性诱发的一过性注意倾向，而学生学习动机涵盖更为稳定的个人兴趣、长远目标追求与自我调节意志。
 
@@ -107,7 +112,7 @@ updated: 2026-12-07
 
 > [!feature] 核心要素
 > - **自主性与基本心理需求** 依据自我决定理论（Self-Determination Theory, SDT），个体具有自主感（Autonomy）、胜任感（Competence）与归属感（Relatedness）三大核心心理需求。当教学环境支持学生自主选择、提供及时非惩罚性反馈并营造尊重接纳氛围时，外在要求更易转化为内化动机。[[Argument_Chen_Cheung_2025_ERR|(Chen & Cheung, 2025)]]
-> - **成就目标定向的分化结构** 学生确立的目标导向可区分为掌握目标（聚焦理解与个人能力增进）与表现目标（聚焦超越他人或避免表现愚蠢）。掌握目标与深层认知加工策略高度正相关，而表现回避目标则极易诱发考试焦虑与自我妨碍行为。
+> - **成就目标定向的分化结构** 学生确立的目标导向可区分为掌握目标（聚焦理解与个人能力增进）与表现目标（聚焦超越他人或避免表现愚蠢）。掌握目标与深层认知加工策略高度正相关，而表现回避目标则极易诱发[[Academic Anxiety|考试焦虑]]与自我妨碍行为。
 > - **期望-价值认知权衡** 动机强度取决于个体对成功的期望概率与对任务价值的主观感知（涵盖内在兴趣价值、实用效用价值与达成个人身份认同的重要性价值）。
 > - **文化图式与社会责任内化** 在非西方文化中，对自我修养、家庭期待与长辈培育恩情的体认，能将社会伦理责任深层转化为持久稳定的坚韧学习意志。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 120–142)]]
 
@@ -282,3 +287,4 @@ updated: 2026-12-07
 > - [[Argument_Lekhal_2015_Paideia|Lekhal et al. (2015)]] — 基于挪威 4128 名初中生样本，实证检验学习动机在人口学背景与学业成就间的中介传导效应。
 > - [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025)]] — 探讨人工智能支持下的数字化界面如何依托自我决定理论满足学生心理需求并维持学业动机。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 揭示高利害跨国测评与应试竞争对青少年学习动机与学术自信心的隐性损耗。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 将动机定位为学习模型的“热情”输入与输出，[[Meta-meta-analysis|二阶元分析]]显示深层动机[[Effect Size|效应量]]达 $d = 0.75$，而表层与表现动机呈负效应（$d = -0.19$）。

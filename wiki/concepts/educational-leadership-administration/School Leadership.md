@@ -6,9 +6,9 @@ aliases:
 summary: "围绕学校方向设定、人员发展、组织改进与信任建立展开的教育实践，在证据知情视域下依托榜样示范与制度化排程促成高质量研究使用与学校变革。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 77
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 81
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - field/educational-leadership-administration
@@ -47,12 +47,14 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Discourse]]"
   - "[[Dependent Variable]]"
+  - "[[Teacher Identity]]"
   - "[[Neo-Taylorism]]"
   - "[[Teacher Collaboration]]"
   - "[[Test-Based Accountability]]"
   - "[[Doxa]]"
   - "[[Cult of Efficiency]]"
   - "[[IKEA Effect]]"
+  - "[[International Schools]]"
 related_theories:
   - "[[Organizational Culture]]"
   - "[[Quality Use of Research Evidence Framework]]"
@@ -72,6 +74,8 @@ related_arguments:
   - "[[Argument_Cowen_2015_CHESS]]"
   - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
   - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch02]]"
 related_facts:
   - "[[OECD]]"
   - "[[Monash Q Project]]"
@@ -102,7 +106,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-05-02
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 > [!def] School Leadership
@@ -321,7 +325,7 @@ updated: 2026-12-15
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|---|
-> | [[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al. (2022)]] | 澳大利亚 4 州中小学 906 名教育者（两轮[[Questionnaire\|问卷]]）与 29 名访谈受访者 | 两轮标准化李克特问卷调查与[[In-depth Interview\|深度访谈]]主题分析 | 领导力在[[Research Utilization\|研究使用]]中的使能权重、言行示范认可度与互信文化诉求 | 89% 访谈与 72% 问卷认同领导力为核心驱动力；84% 管理者与 73% 教师认同领导必须言行一致示范转化；82% 视师资与领导互信为关键促成条件；领导支持显著提升常规使用概率 | $p < .05$（Fisher 精确检验显著） | 基于澳大利亚基础教育从业者主观经验自陈，证实了领导力示范在证据利用组织生态中的首要地位 |
+> | [[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al. (2022)]] | 澳大利亚 4 州中小学 906 名教育者（两轮[[Questionnaire\|问卷]]）与 29 名访谈受访者 | 两轮标准化李克特问卷调查与[[In-depth Interview\|深度访谈]]主题分析 | 领导力在[[Research Utilization\|研究使用]]中的使能权重、言行示范认可度与互信文化诉求 | 89% 访谈与 72% 问卷认同领导力为核心驱动力；84% 管理者与 73% [[Teacher Identity\|教师认同]]领导必须言行一致示范转化；82% 视师资与领导互信为关键促成条件；领导支持显著提升常规使用概率 | $p < .05$（Fisher 精确检验显著） | 基于澳大利亚基础教育从业者主观经验自陈，证实了领导力示范在证据利用组织生态中的首要地位 |
 > | [[Argument_Møller_2017_EERJ\|Møller (2017)]] | 20+ 个国家参与的国际成功学校校长项目（ISSPP）多样本 | 跨国质性多[[Case Study\|案例研究]]与叙事综合 | 成功学校校长的跨情境基本实践特征与伦理取向 | 提炼出设定方向、发展人员、组织改进、建立信任与安全环境 5 项基本实践；共同展现强烈的伦理关怀与社会正义承诺 | — | 案例高度依赖校长自我报告，需审慎防范个人英雄故事的方法学偏误 |
 > | Keddie et al. (2020) | 澳大利亚 42 位教育利益相关者（校长、教师工会、教育部官员） | 质性半结构化深度访谈与主题编码分析 | 市场驱动[[School Autonomy\|学校自主权]]改革对校长工作性质、伦理实践与身心健康的冲击 | 普遍报告预算裁量缺乏透明度导致公平资金被挪用；校长陷入自利竞争的企业家压力；偏远弱势校面临极端招聘困难（25 万澳元年薪无人问津） | — | 质性揭示市场化自主权改革在特定联邦分权体制下的病态衍生后果 |
 > | [[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]] | 109 项中小学教师与学校领导者研究使用实证研究（跨 28 国） | 框架综合（[[Framework Synthesis\|Framework Synthesis]]） | 学校领导在研究使用中的双重角色（促成 vs 障碍） | 领导作为使能与示范（$k = 25$ 项研究报告）vs 领导作为合规障碍或门禁（$k = 20$ 项研究报告） | [[Mixed Methods Research\|混合方法]]质性综合 | 揭示学校领导者既是营造信任与示范研究的关键催化剂，亦常因行政问责压力成为阻断教师探索的门禁（pp. 15, 17） |
@@ -361,4 +365,4 @@ updated: 2026-12-15
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, p. 18)]] — 呈现英格兰学校领导结合哈蒂研究与 [[Education Endowment Foundation|EEF]] 工具包打破家长对一对一专属助教预期并重组学科专职助教的治理个案。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出教育领域缺乏将商业产品对应至实证的证据分拣平台与实施理论，致使学校领导在将宏观[[Meta-analysis|元分析]]落地课堂时常被迫凭运气摸索（p. 48）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 援引 MET 项目揭示学校领导在[[Classroom Observation|课堂观察]]中受[[IKEA Effect|宜家效应]]与本地发明偏见影响，评分标准差比同行大 50% 且倾向高估本校教师（p. 13）。
-> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示新纪元国际学校领导者面临负面社交媒体审视（Bunnell, 2018）、沙特自由与保守语境冲突（Hammad & Shah, 2018）及德国情绪角力场（Kelly, 2017）等跨文化治理挑战（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 55, 68]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示新纪元[[International Schools|国际学校]]领导者面临负面社交媒体审视（Bunnell, 2018）、沙特自由与保守语境冲突（Hammad & Shah, 2018）及德国情绪角力场（Kelly, 2017）等跨文化治理挑战（[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2, pp. 55, 68]]）。

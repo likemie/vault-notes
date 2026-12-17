@@ -8,7 +8,7 @@ aliases:
 summary: "学习者在明确目标与支架支持下对自身学习过程主动承担责任、进行批判性反思与元认知调节的能力与意愿。在现代因果试验中，技术辅助的自主学习需与教师主导教学脱钩并析因测量，缺乏支架的放任个别化易诱发认知负荷失控与弱势学童掉队。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 64
+related_count: 65
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Self-Efficacy]]"
   - "[[Learning Strategies]]"
+  - "[[Transfer Strategies]]"
   - "[[Critical Thinking]]"
   - "[[International Baccalaureate]]"
   - "[[Theory of Knowledge]]"
@@ -92,7 +93,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-07-02
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -144,7 +145,7 @@ updated: 2026-12-09
 > - **自律组织力（Well-organized）** 能够科学规划任务时间表、拆解长效里程碑与管理学习资源。
 > - **主动发起者（Active Initiators）** 善于主动设定探究议题与发起同伴研讨，拒绝被动等待指令。
 > - **策略灵活性（Flexible）** 当既定方案受阻时，能够敏捷调整[[Learning Strategies|认知策略]]与技术工具。
-> - **泛在学习迁移（Opportunistic Learners）** 将日常社会经验、数字环境与课堂争议均转化为深层反思素材。
+> - **泛在[[Transfer Strategies|学习迁移]]（Opportunistic Learners）** 将日常社会经验、数字环境与课堂争议均转化为深层反思素材。
 
 ---
 

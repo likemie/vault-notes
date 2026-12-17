@@ -66,6 +66,7 @@ related_concepts:
   - "[[Knowledge Diplomacy]]"
   - "[[Hard Power]]"
   - "[[Instructional Design]]"
+  - "[[Pedagogical Relation]]"
   - "[[Knowledge Power]]"
   - "[[Transnational Education]]"
   - "[[Policy Network]]"
@@ -94,6 +95,7 @@ related_methods:
 related_persons:
   - "[[Harry S. Truman]]"
   - "[[Philip Altbach]]"
+  - "[[Marcel Mauss]]"
   - "[[Jürgen Habermas]]"
 related_facts:
   - "[[Bologna Process]]"
@@ -117,14 +119,14 @@ sources:
 part_of:
 status: draft
 created: 2026-06-26
-updated: 2026-12-15
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Yu_Xie_2025_JHE"
 argument_key: "Argument_Yu_Xie_2025_JHE"
 argument_display_title: "空间、权力与高等教育：地缘政治视角下的高等教育研究"
 argument_kind: "journal-article"
-argument_related_count: 90
+argument_related_count: 92
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -326,7 +328,7 @@ journal: "Journal of Higher Education"
 > [!claim] 地缘政治目标并不独立于教育之外，而是深深地嵌入课程与教学中
 > 通过独特的主体性召唤，教育使人才培养目标指向特定的地缘身份与政治位置。
 
-> [!case] 莫斯科国际关系学院（MGIMO）：围绕伟大强国想象组织课程
+> [!case] [[Marcel Mauss|莫斯]]科国际关系学院（MGIMO）：围绕伟大强国想象组织课程
 > 一项针对俄罗斯莫斯科国际关系学院的研究显示，课堂教学围绕伟大强国的想象组织课程内容与设置评估机制，将俄罗斯的国家身份与学生的认同深度绑定（Müller, 2011）。课程叙事不仅定义了国家是谁，也规定了公民应成为什么样的人。
 
 > [!case] 德国教科书中的环境安全叙事
@@ -433,7 +435,7 @@ journal: "Journal of Higher Education"
 > [!sub-claim] 从软实力到知识外交：概念的演进与局限
 
 > [!chain-link] 软实力（Soft Power）→ 知识外交（Knowledge Diplomacy）→ 空间项目（Spatial Project）的概念演进
-> - **软实力的零和局限** 当跨境合作被概念化为软实力的投射工具时，国家利益与竞争就成为其支配逻辑，教育关系易被简化为零和的权力博弈，合作、互惠与信任等价值会消失不见（p.11; Knight, 2021）。
+> - **软实力的零和局限** 当跨境合作被概念化为软实力的投射工具时，国家利益与竞争就成为其支配逻辑，[[Pedagogical Relation|教育关系]]易被简化为零和的权力博弈，合作、互惠与信任等价值会消失不见（p.11; Knight, 2021）。
 > - **[[Knowledge Diplomacy\|知识外交]]** 奈特（J. Knight）提出，跨境高等教育合作可被视为一种知识外交，通过教育、研究与创新来建立和强化国家间关系，促进合作理解与双向互动，立足互信互惠，共同应对全球挑战（p.11; Knight, 2021）。
 > - **两种模式的实证对比** 一项比较研究显示，在中国[[Belt and Road Initiative|一带一路倡议]]下的两类大学联盟中，[[Asian Universities Alliance|亚洲大学联盟]]通过高度精英化和排他性规则，体现出[[Knowledge Power|知识权力]]的取向（很大程度上仍是软实力的延伸）；[[University Alliance of the Silk Road|丝绸之路大学联盟]]则以开放和多边合作为特征，呈现出知识外交的价值理念（p.11; Pan, 2021）。
 > - **共同局限** 无论是以软实力还是知识外交为理论支点的研究，其背后都隐含着国家中心主义的分析前提。跨境合作中高校的能动性、跨国组织的角色以及高校与国家与超国家行为体间的动态权力关系难以捕捉。

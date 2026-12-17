@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 26
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 30
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1941"
 died: ""
 lifespan: "1941–至今"
@@ -30,18 +30,21 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Democratic Education]]"
   - "[[Transnational Education]]"
+  - "[[Praxeology]]"
+  - "[[Paradigm]]"
+  - "[[Reflexivity]]"
   - "[[Praxis]]"
   - "[[Didaktik]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Philosophical Hermeneutics]]"
   - "[[Inclusive Education]]"
   - "[[Evidence-Based Education]]"
-  - "[[Paradigm]]"
   - "[[Experiential Learning]]"
 related_theories:
   - "[[Didactic Triangle]]"
   - "[[Phenomenology]]"
 related_methods:
+  - "[[Ideology Critique]]"
   - "[[Analytic Framework]]"
   - "[[Quantitative Research]]"
 related_persons:
@@ -52,8 +55,9 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Sarbiewska_2019_KiW]]"
+  - "[[Argument_Wen_2025_JESHNU]]"
 confidence: medium
-status: draft
+status: active
 created: '2026-05-05'
 updated: 2026-12-17
 ---
@@ -74,7 +78,7 @@ updated: 2026-12-17
 
 > [!timeline] 生平与职涯
 > - **1941** 出生于德国诺伊斯（Neuss），后在波恩大学与维也纳大学攻读哲学、日耳曼语言文学与教育学，深受[[Phenomenology|现象学]]与欧陆精神科学传统熏陶。
-> - **1970** 获得波恩大学教育学教授资格（Habilitation），阐述[[Georg Wilhelm Friedrich Hegel|黑格尔]]与[[Revolutionism|康德传统]]对现代教育理论的[[Epistemology|认识论]]奠基。
+> - **1970** 获得波恩大学教育学教授资格（Habilitation），阐述[[Georg Wilhelm Friedrich Hegel|黑格尔]]与[[Revolutionism|康德传统]]对现代教育理论的[[Epistemology|认识论]]支撑。
 > - **1973–1991** 担任明斯特大学普通教育学正教授，出版里程碑专著《普通教育学》（*Allgemeine Pädagogik*），系统确立非肯定性教育理论体系。
 > - **1991–2009** 受聘担任柏林洪堡大学普通教育学正教授兼教育科学研究所主任，深度参与两德统一后德东地区高校教育学科体系重组与学术规范重建。
 > - **2017–2018** 发表关于[[John Dewey|杜威]]民主与教育思想的欧陆哲学对话，并在特殊教育学与包容性研究中正式提出修正版教学三角拓扑结构。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, pp. 122–123)]]
@@ -83,19 +87,22 @@ updated: 2026-12-17
 ---
 
 > [!work-line] 主要著作
-> - **1987 — *Allgemeine Pädagogik*（《普通教育学》）** 奠基性专著，系统阐明教育可塑性（Bildsamkeit）、自主活动诱导（Aufforderung zur Selbsttätigkeit）等四大基本原则，确立现代教育学独立反思范畴。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, p. 122)]]
+> - **1987 — *Allgemeine Pädagogik*（《普通教育学》）** 代表性专著，系统阐明教育可塑性（Bildsamkeit）、自主活动诱导（Aufforderung zur Selbsttätigkeit）等四大基本原则，确立现代教育学独立反思范畴。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, p. 122)]]
 > - **2017 — *John Dewey, a Modern Thinker: On Education (as Bildung and Erziehung) and Democracy*** 开展德美教育哲学对勘，厘清个体自我陶成（[[Bildung]]）与代际教育实践（Erziehung）的双重内涵及其与[[Democratic Education|民主教育]]的关系。
 > - **2018 — *Allgemeine Pädagogik und Sonderpädagogik*（《普通教育学与特殊教育学》）** 从教育过程三重因果律审视全纳与排斥，提出修正版教学三角模型，澄清师生协同的动态交汇机制。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, p. 123)]]
 
 ---
 
-> [!claim] 核心思想
-> 教育具有不可被外部政治指令、经济功利或社会既有结构单向决定的相对独立性。品格陶成（[[Bildung]]）与教育实践（Erziehung）具有不同的范畴定位：教育实践是成年一代对未成年一代自主性的唤醒与引导，教化则是个体在批判性探究世界的历程中实现的自我形成。在教学情境中，教学行动绝不自然等同于学习结果；教师教化行动与学生学习活动是两类各具自主逻辑的异质实践，课程作为共同朝向的指引目标，唯有促成师生在特定教学空间的深层协同，才能实现真正的教育生成。
-
-> [!citation-card] 修正版教学三角中的协同相遇
-> 教学绝不等于学习；教师的教育行动指向一个交汇区域，在此与学生的学习行动在课程目标的指引下相遇，教育的实质正是这两种独立活动的协同发生。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, pp. 122–123)]]
+> [!person-thesis] 主张一｜教育行动具有相对独立性，教学实质是教与学两类独立活动的协同
+> 教育具有不可被外部政治指令、经济功利或社会既有结构单向决定的相对独立性。品格陶成（[[Bildung]]）与教育实践（Erziehung）具有不同的范畴定位：教育实践是成年一代对未成年一代自主性的唤醒与引导，教化则是个体在批判性探究世界的历程中实现的自我形成。在教学情境中，教学行动绝不自然等同于学习结果；教师教化行动与学生学习活动是两类各具自主逻辑的异质实践，课程作为共同朝向的指引目标，唯有促成师生在特定教学空间的深层协同，才能实现真正的教育生成。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, pp. 122–123)]]
 >
-> *Teaching does not equal learning; the educational action from the teacher's side points to an intersectional zone where it meets the student's learning action under the direction of the curriculum, and education consists precisely in the synergy of these two independent activities.*
+> > [!thesis-quote] 《普通教育学与特殊教育学》（2018；引自 Sarbiewska, 2019）
+> > 教学绝不等于学习；教师的教育行动指向一个交汇区域，在此与学生的学习行动在课程目标的指引下相遇，教育的实质正是这两种独立活动的协同发生。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, pp. 122–123)]]
+> >
+> > *Teaching does not equal learning; the educational action from the teacher's side points to an intersectional zone where it meets the student's learning action under the direction of the curriculum, and education consists precisely in the synergy of these two independent activities.*
+
+> [!person-thesis] 主张二｜从[[Praxeology|实践学]]四特性与问题史原则出发，在普通教育学中整合三种知识[[Paradigm|范式]]
+> 在《普通教育学——教育思想和行动基本结构的系统的和问题史的引论》中，本纳批评单独依赖解释学、经验分析或[[Ideology Critique|意识形态批判]]均会导致教育理解失衡，转而基于人类实践的肉体性、自由性、历史性与语言性四项特性，构建由教育理论问题、教养理论问题与教育机构理论问题组成的行动理论。他主张从理论、实践与规范三维度考察基本问题，从系统性与问题史双维度探究思想发生逻辑，从而在普通教育学框架内整合技术性、实用性与批判性知识，将教育学定位为兼具经验检验意识与批判规范关怀的[[Reflexivity|反思性]]实践科学。[[Argument_Wen_2025_JESHNU|(温辉等, 2025, pp. 117–118)]]
 
 ---
 
@@ -107,6 +114,7 @@ updated: 2026-12-17
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 运用本纳修正版教学三角拓扑模型作为[[Analytic Framework|分析框架]]，阐明新西兰与澳大利亚基础教育循证改革如何促成师生微观协同与校内个体增量发展。
+> - [[Argument_Wen_2025_JESHNU|温辉等 (2025)]] — 梳理本纳从实践学四特性、四项基本原则与问题史维度出发，在普通教育学框架下整合经验、解释学与批判三种范式的理论建构（pp. 117–118）。
 
 ---
 
@@ -140,5 +148,5 @@ updated: 2026-12-17
 > | [[Bildung]] | 概念 | 严格确立品格陶成（Bildung）区别于社会化教育实践（Erziehung）的范畴独立性。 |
 > | [[Allgemeine Pädagogik]] | 概念 | 奠定当代德语区普通教育学基础，提出教育可塑性与非肯定性教育理论体系。 |
 > | [[Didactic Triangle]] | 理论 | 提出修正版教学三角，将课程提升为指引目标，阐明教与学在中心交汇区域的协同相遇。 |
-> | [[Democratic Education]] | 概念 | 通过与杜威[[Experiential Learning\|经验教育]]理论对话，深化品格陶成对现代民主生活方式的奠基机制。 |
+> | [[Democratic Education]] | 概念 | 通过与杜威[[Experiential Learning\|经验教育]]理论对话，深化品格陶成对现代民主生活方式的塑造机制。 |
 > | [[Evidence-Based Education]] | 概念 | 其教学论模型被研究者作为理论桥梁，用于审视英联邦循证改革中的微观课堂转向。 |

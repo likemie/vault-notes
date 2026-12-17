@@ -9,7 +9,7 @@ aliases:
 summary: "现代社会分工、专门化知识生产与科层理性造成个体官能分裂、劳动者与其劳动产物及本质相割裂的生存状态；在教育与社会批判中体现为高利害应试规训下学习者主体性受抑与意义感丧失的系统性危机。"
 type: concept
 domain: "educational-philosophy"
-related_count: 52
+related_count: 51
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -56,7 +56,6 @@ related_persons:
   - "[[Karl Marx]]"
   - "[[Georg Lukács]]"
   - "[[Richard Münch]]"
-  - "[[Charles Taylor]]"
   - "[[B. F. Skinner]]"
   - "[[Lev Vygotsky]]"
   - "[[Theodor Adorno]]"
@@ -80,7 +79,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 ---
@@ -165,7 +164,7 @@ updated: 2026-12-15
 > **体制碰撞下的身心异化与学校作为惩罚机器的异化** [[Richard Münch|理查德·明希]]（Richard Münch）揭示了 [[PISA]] 外部测试规制强行植入德国三轨分流旧结构所诱发的微观异化。在[[Gymnasium|文法中学]]，同龄人前 50% 争夺精英通道演变为对青少年的精细折磨，富裕家庭每月支付数百欧元课外补习，中枢神经兴奋剂在学生中泛滥，教师提前退休率高企；在[[Hauptschule|主要中学]]，排他性甄别威胁摧毁了传统师生学习共同体，学校退化为暴力、匮乏与排斥弱势群体的惩罚性机器。[[Argument_Munch_2014_TCR|(Münch, 2014, pp. 242, 249)]]
 
 > [!claim] [[Argument_Wrigley_2019_ERE|Wrigley, T. & McCusker, S.]]
-> **[[Behaviorism|行为主义]]与[[Charles Taylor|泰勒]]制量化控制催生异化学习** [[Evidence-Based Teaching|循证教学]]忽视人的能动性、[[Intentionality|意向性]]与反思能力，在教学实践中重演了泰勒制时间动作管理与巴甫洛夫、[[B. F. Skinner|斯金纳]]行为主义的路径，以机械奖惩刺激替代[[Lev Vygotsky|维果茨基]]式的语言与文化工具中介，将学生简化为离散干预的平均接收者，从而生产出异化的学习形态。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 113–114)]]
+> **[[Behaviorism|行为主义]]与泰勒制量化控制催生异化学习** [[Evidence-Based Teaching|循证教学]]忽视人的能动性、[[Intentionality|意向性]]与反思能力，在教学实践中重演了泰勒制时间动作管理与巴甫洛夫、[[B. F. Skinner|斯金纳]]行为主义的路径，以机械奖惩刺激替代[[Lev Vygotsky|维果茨基]]式的语言与文化工具中介，将学生简化为离散干预的平均接收者，从而生产出异化的学习形态。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 113–114)]]
 
 ---
 

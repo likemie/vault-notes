@@ -984,6 +984,14 @@
       ],
       "title": ""
     },
+    "Ackerman et al., 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Working memory and intelligence: The same or different constructs?"
+    },
     "Ackrill & Kay, 2006": {
       "doi": "",
       "isbn": "",
@@ -2268,9 +2276,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md"
+        "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+        "wiki/concepts/learning-science-cognitive-science/Surface and Deep Learning.md"
       ],
-      "title": ""
+      "title": "Problem-based learning: A review of literature on its outcomes and implementation issues"
     },
     "Albanese & Mitchell, 1993a": {
       "datasets": [
@@ -3357,6 +3367,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Cognitive, motor, behavioural and academic performances of children born preterm: a meta-analysis and systematic review involving 64 061 children."
+    },
+    "Alloway, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "How does working memory work in the classroom?"
     },
     "Allsopp, 1995": {
       "datasets": [
@@ -8778,10 +8796,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/concepts/competency-and-assessment/Creative Self-Efficacy.md",
         "wiki/concepts/competency-and-assessment/Self-Efficacy.md"
       ],
-      "title": ""
+      "title": "Self-efficacy: the Exercise of Control"
     },
     "Bandyopadhyay, 2019": {
       "doi": "",
@@ -9464,6 +9483,14 @@
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md"
       ],
       "title": ""
+    },
+    "Barnett & Ceci, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md"
+      ],
+      "title": "When and where do we apply what we learn? A taxonomy for far transfer"
     },
     "Barnett & Finnemore, 1999": {
       "doi": "",
@@ -11053,7 +11080,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Teaching Test Taking and Coaching.md"
+      ],
       "title": "Coaching for the Scholastic Aptitude Test: Further Synthesis and Appraisal"
     },
     "Becker, 2002": {
@@ -11247,6 +11276,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/global/Organisation for European Economic Co-operation.md"
+      ],
+      "title": ""
+    },
+    "Beech, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2009_CE.md"
       ],
       "title": ""
     },
@@ -11987,6 +12024,14 @@
       ],
       "title": "Hauptströmungen der Erziehungswissenschaft. Eine Systematik traditioneller und moderner Theorien"
     },
+    "Benner, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "Kritik und Negativität. Ein Versuch zur Pluralisierung von Kritik in Erziehung, Pädagogik und Erziehungswissenschaft"
+    },
     "Benner, 2004": {
       "datasets": [
         "eef:one-to-one-tuition"
@@ -12287,6 +12332,14 @@
         "wiki/theories/educational-philosophy/Complexity Theory.md"
       ],
       "title": "Technology and literacies: From print literacy to dialogic literacy"
+    },
+    "Bereiter & Scardamalia, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md"
+      ],
+      "title": "Knowledge Creation in Education"
     },
     "Bereiter, 2002": {
       "doi": "",
@@ -13635,6 +13688,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md",
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/educational-philosophy/Learnification.md",
         "wiki/facts/denmark/Danish Public School Reform.md",
@@ -13685,6 +13739,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Tutoring with Alphie  Evaluation report and executive summary"
+    },
+    "Biggs & Collis, 1982": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Evaluating the Quality of Learning: the SOLO Taxonomy (Structure of the Observed Learning Outcome)"
     },
     "Biggs & Tang, 2011": {
       "doi": "",
@@ -13982,7 +14044,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Underlining and Highlighting.md"
+      ],
       "title": "A meta-analysis of the effects of highlighting or underlining while studying"
     },
     "Bisra et al., 2018": {
@@ -13991,7 +14055,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Self Explanation.md"
+      ],
       "title": "Inducing self-explanation: A meta-analysis."
     },
     "Bittencourt & Willetts, 2018": {
@@ -14018,6 +14084,23 @@
         "wiki/persons/denmark/Steen Nepper Larsen.md"
       ],
       "title": "Hattie på dansk. Evidenstænkningen i et kritisk og konstruktivt perspektiv"
+    },
+    "Bjork & Bjork, 1992": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+        "wiki/concepts/learning-science-cognitive-science/Rehearsal and Memorization.md"
+      ],
+      "title": "A new theory of disuse and an old theory of stimulus fluctuation"
+    },
+    "Bjork et al., 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Learning how to learn: can experiencing the outcome of different encoding strategies enhance subsequent encoding?"
     },
     "Bjork et al., 2013": {
       "doi": "",
@@ -14920,6 +15003,22 @@
         "wiki/arguments/books/Hall_Boccanfuso_2025_Springer/Argument_Ulrichsen_2025_UIR_Evolution.md"
       ],
       "title": ""
+    },
+    "Boekaerts, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Self-regulated learning: a new concept embraced by researchers, policy makers, educators, teachers, and students"
+    },
+    "Boekaerts, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Self-regulated learning: Where we are today"
     },
     "Boeker, 1992": {
       "doi": "",
@@ -17266,7 +17365,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Flipped Classrooms.md"
+      ],
       "title": "To Flip or Not to Flip? A Meta-Analysis of the Efficacy of Flipped Learning in Higher Education."
     },
     "Breen & Goldthorpe, 1997": {
@@ -17475,6 +17576,14 @@
       ],
       "title": "Von der Pädagogik zur Erziehungswissenschaft: eine Einführung in die Metatheorie der Erziehung"
     },
+    "Brezinka, 1972": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "Von der Pädagogik zur Erziehungswissenschaft. Eine Einführung in die Metatheorie der Erziehung"
+    },
     "Brezinka, 1990": {
       "doi": "",
       "isbn": "",
@@ -17482,6 +17591,14 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
       "title": "Grundbegriffe der Erziehungswissenschaft. Analyse, Kritik, Vorschläge"
+    },
+    "Brezinka, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "Die „Verwissenschaftlichung“ der Pädagogik und ihre Folgen. Rückblick und Ausblick"
     },
     "Brian Holmes, 1965": {
       "doi": "",
@@ -18558,9 +18675,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/concepts/instruction-pedagogy/Folk Pedagogy.md"
       ],
-      "title": ""
+      "title": "The Culture of Education"
     },
     "Bruner, 2004": {
       "doi": "",
@@ -18576,7 +18694,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Interleaved Practice.md"
+      ],
       "title": "Similarity matters: A meta-analysis of interleaved learning and its moderators"
     },
     "Brunn, 1999": {
@@ -19708,7 +19828,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Rehearsal and Memorization.md"
+      ],
       "title": "Meta-analysis of incremental rehearsal using phi coefficients to compare single-case and group designs."
     },
     "Burns et al., 2016": {
@@ -20523,6 +20645,14 @@
         "wiki/persons/sweden/Jarl Bengtsson.md"
       ],
       "title": ""
+    },
+    "CERI, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "40th Anniversary International Conference on Learning in the 21st century"
     },
     "CERI, 2021": {
       "doi": "",
@@ -22350,6 +22480,14 @@
         "wiki/arguments/journal-articles/Social Sciences/Argument_Phyo_2025_SocSci.md"
       ],
       "title": "Globalization, Higher Education and Inequalities: Problems and Prospects"
+    },
+    "Carr & Claxton, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Tracking the development of learning dispositions"
     },
     "Carr & Kemmis, 1986": {
       "doi": "",
@@ -26012,9 +26150,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/concepts/research-methodology/Central Phenomenon.md"
       ],
-      "title": ""
+      "title": "Formative assessment in the secondary classroom"
     },
     "Clarke, 2006": {
       "datasets": [
@@ -28765,6 +28904,14 @@
       ],
       "title": ""
     },
+    "Cowan, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Working memory: The seat of learning and comprehension"
+    },
     "Cowen & Cartwright, 2015": {
       "doi": "",
       "isbn": "",
@@ -31248,6 +31395,14 @@
       ],
       "title": ""
     },
+    "David Ausubel, 1968": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Educational Psychology: a Cognitive View"
+    },
     "David Baker, 2014": {
       "doi": "",
       "isbn": "",
@@ -32155,6 +32310,15 @@
       "isbn": "",
       "seen_in": [],
       "title": "Student Teams Can Improve Basic Skills: TGT Applied to Reading."
+    },
+    "DeWitt, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+        "wiki/concepts/instruction-pedagogy/Flipped Classrooms.md"
+      ],
+      "title": "Flipping Leadership Doesn't Mean Reinventing the Wheel"
     },
     "DeYoung & Baas, 2012": {
       "doi": "",
@@ -33077,7 +33241,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Teaching Test Taking and Coaching.md"
+      ],
       "title": "Evaluating the effect of coaching on SAT scores: A meta-analysis"
     },
     "DerSimonian & Laird, 1986": {
@@ -33998,6 +34164,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Planning and Prediction.md",
         "wiki/concepts/learning-science-cognitive-science/Learning Strategies.md"
       ],
       "title": "How can primary school students learn self-regulated learning strategies most effectively?: A meta-analysis on self-regulation training programmes"
@@ -34008,7 +34175,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Underlining and Highlighting.md"
+      ],
       "title": "How can primary school students learn self-regulated learning strategies most effectively?: A meta-analysis on self-regulation training programmes."
     },
     "Dignath et al., 2023": {
@@ -34951,13 +35120,26 @@
       ],
       "title": ""
     },
+    "Donker et al., 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Effectiveness of learning strategy instruction on academic performance: A meta-analysis"
+    },
     "Donker et al., 2014": {
       "datasets": [
         "metax:S1312"
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Planning and Prediction.md",
+        "wiki/concepts/learning-science-cognitive-science/Elaboration and Organization.md",
+        "wiki/concepts/learning-science-cognitive-science/Rehearsal and Memorization.md",
+        "wiki/concepts/learning-science-cognitive-science/Strategy Monitoring.md"
+      ],
       "title": "Effectiveness of learning strategy instruction on academic performance: A meta-analysis"
     },
     "Donmoyer & Galloway, 2010": {
@@ -35046,6 +35228,14 @@
       "seen_in": [],
       "title": "The effects of the all-day everyday kindergarten program versus the halfday everyday kindergarten on student developmental gains in language, auditory, and visual skills"
     },
+    "Donoghue & Hattie, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "A Meta-Analysis of Learning Strategies based on Dunlosky et al."
+    },
     "Donoghue, 2020": {
       "doi": "",
       "isbn": "",
@@ -35068,7 +35258,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Goal Commitment.md"
+      ],
       "title": "The moderating role of goal commitment on the goal difficulty–performance relationship: A meta-analytic review and critical reanalysis."
     },
     "Donovan & Radosevich, 1999": {
@@ -36028,6 +36220,14 @@
       ],
       "title": "Democracy, bureaucracy and public choice: Economic explanations in political science"
     },
+    "Dunlosky et al., 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Improving students' learning with effective learning techniques promising directions from cognitive and educational psychology"
+    },
     "Dunn et al., 1995": {
       "datasets": [
         "metax:S1518"
@@ -36322,7 +36522,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Self-Verbalization and Self-Questioning.md"
+      ],
       "title": "The educational utility of cognitive behavior modification strategies with children: a quantitative synthesis"
     },
     "Dweck & Leggett, 1988": {
@@ -36358,6 +36560,14 @@
         "wiki/theories/curriculum/Explicit Critical Thinking Instruction.md"
       ],
       "title": ""
+    },
+    "Dweck, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Mindset: How You Can Fulfil Your Potential"
     },
     "Dwiggins, 2015": {
       "datasets": [
@@ -36440,6 +36650,14 @@
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md"
       ],
       "title": ""
+    },
+    "Dylan Wiliam, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Presentation to the Salzburg Global Seminar"
     },
     "Dynarski & Kainz, 2015": {
       "doi": "",
@@ -41416,6 +41634,15 @@
       ],
       "title": "Reading educational reform with actor network theory: Fluid spaces, otherings, and ambivalences"
     },
+    "Ference Marton, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+        "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md"
+      ],
+      "title": "Sameness and difference in transfer"
+    },
     "Ferguson et al., 2013": {
       "doi": "",
       "isbn": "",
@@ -42219,7 +42446,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Interleaved Practice.md"
+      ],
       "title": "A systematic review of interleaving as a concept learning strategy."
     },
     "Fischer & Pfost, 2015": {
@@ -44832,6 +45061,22 @@
       "seen_in": [],
       "title": "The relationships between violence in childhood and educational outcomes: a global systematic review and meta-analysis"
     },
+    "Frydenberg & Lewis, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Coping Scale for Adults"
+    },
+    "Frydenberg, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Think positively!: a Course For Developing Coping Skills In Adolescents"
+    },
     "Fryer, 2012": {
       "datasets": [
         "eef:performance-pay"
@@ -45921,6 +46166,14 @@
       "seen_in": [],
       "title": "Effect of a 20-week physical activity intervention on selective attention and academic performance in children living in disadvantaged neighborhoods  A cluster randomized control trial"
     },
+    "Galla & Wood, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Emotional self-efficacy moderates anxiety-related impairments in math performance in elementary school-age youth"
+    },
     "Gallagher, 2002": {
       "doi": "",
       "isbn": "",
@@ -46065,6 +46318,15 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": "Teachers who Change Lives"
+    },
+    "Gamm, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md",
+        "wiki/persons/germany/Hans-Jochen Gamm.md"
+      ],
+      "title": "Allgemeine Pädagogik: Die Grundlagen von Erziehung und Bildung in der bürgerlichen Gesellschaft"
     },
     "Gamson, 2000": {
       "doi": "",
@@ -52627,6 +52889,14 @@
       ],
       "title": ""
     },
+    "Guy Claxton, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "What's the Point of School? Rediscovering the Heart of Education"
+    },
     "Guyatt et al., 1992": {
       "doi": "",
       "isbn": "",
@@ -55583,6 +55853,14 @@
       ],
       "title": ""
     },
+    "Hattie & Brown, 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Cognitive processes in asTTle: the SOLO taxonomy (asTTle technical report No. 43)"
+    },
     "Hattie & Clarke, 2018": {
       "doi": "",
       "isbn": "",
@@ -55607,34 +55885,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Physical activity is not related to performance at school"
-    },
-    "Hattie & Donoghue, 2016": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
-        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
-        "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
-        "wiki/concepts/instruction-pedagogy/Visible Learning.md",
-        "wiki/concepts/learning-science-cognitive-science/Educational Neuroscience.md",
-        "wiki/concepts/learning-science-cognitive-science/Spaced Practice.md",
-        "wiki/concepts/learning-science-cognitive-science/Study Skills Programs.md",
-        "wiki/facts/australia/Science of Learning Research Centre.md",
-        "wiki/facts/new-zealand/Visible Learning Meta-X.md",
-        "wiki/persons/new-zealand/John Hattie.md"
-      ],
-      "title": "Learning strategies: A synthesis and conceptual model"
-    },
-    "Hattie & Donoghue, 2016a": {
-      "datasets": [
-        "metax:S1313"
-      ],
-      "doi": "",
-      "isbn": "",
-      "seen_in": [],
-      "title": "Learning strategies: A synthesis and conceptual model"
     },
     "Hattie & Hamilton, 2019": {
       "doi": "",
@@ -55754,9 +56004,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md"
+        "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
       ],
-      "title": ""
+      "title": "Effects of learning skills interventions on student learning: A meta-analysis"
     },
     "Hattie et al., 1996a": {
       "datasets": [
@@ -55906,6 +56157,7 @@
         "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/competency-and-assessment/Academic Achievement.md",
@@ -55914,8 +56166,7 @@
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/educational-philosophy/Blind Spot in Observation.md",
-        "wiki/concepts/educational-philosophy/Constructivist Paradigm.md",
-        "wiki/concepts/educational-philosophy/Disciplina and Doctrina.md"
+        "wiki/concepts/educational-philosophy/Constructivist Paradigm.md"
       ],
       "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement"
     },
@@ -57392,14 +57643,6 @@
       ],
       "title": "Der Begriff des Schönen in Schillers Ästhetik"
     },
-    "Henrich, 1971": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch05.md"
-      ],
-      "title": ""
-    },
     "Henrick et al., 2017": {
       "doi": "",
       "isbn": "",
@@ -57568,6 +57811,14 @@
         "wiki/facts/us/American Attraction to Japanese Education 1980s.md"
       ],
       "title": ""
+    },
+    "Heritage, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Formative assessment: What do teachers need to know and do?"
     },
     "Herman Veluwenkamp & Stefan Buijsman, 2025": {
       "doi": "",
@@ -57872,6 +58123,14 @@
         "wiki/concepts/science-policy/Modified Lottery in Research Funding.md"
       ],
       "title": ""
+    },
+    "Heydorn, 1980": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "Ungleichheit für alle"
     },
     "Heyneman, 1999": {
       "doi": "",
@@ -60562,7 +60821,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Self-Verbalization and Self-Questioning.md"
+      ],
       "title": "A meta-analysis of student self-questioning strategies."
     },
     "Huang, 2005": {
@@ -60988,7 +61249,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Student Self-Assessment.md"
+      ],
       "title": "The impact of formative peer feedback on higher education students' academic writing: a Meta-Analysis"
     },
     "Hull & Duch, 2018": {
@@ -65137,6 +65400,14 @@
       ],
       "title": ""
     },
+    "John Biggs, 1993": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "What do inventories of students' learning processes really measure? A theoretical review and clarification"
+    },
     "John Dewey, 1922": {
       "doi": "",
       "isbn": "",
@@ -65242,14 +65513,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md"
-      ],
-      "title": ""
-    },
-    "John Hattie, 2018": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
       ],
       "title": ""
     },
@@ -68563,6 +68826,14 @@
       ],
       "title": ""
     },
+    "Keckeisen, 1983": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "Kritische Erziehungswissenschaft"
+    },
     "Keddie et al., 2020": {
       "doi": "",
       "isbn": "",
@@ -68742,7 +69013,10 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+        "wiki/concepts/learning-science-cognitive-science/Surface and Deep Learning.md"
+      ],
       "title": "Effectiveness of error management training: a meta-analysis."
     },
     "Keith Johnstone, 1979": {
@@ -70035,7 +70309,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Planning and Prediction.md"
+      ],
       "title": "Effects of Cognitive Learning Strategies for Korean Learners."
     },
     "Kim et al., 2015": {
@@ -70976,6 +71252,14 @@
       ],
       "title": "Das pädagogische Problem des Elementaren und die Theorie der kategorialen Bildung"
     },
+    "Klafki, 1971": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "Erziehungswissenschaft als kritisch-konstruktive Theorie Hermeneutik - Empirie - Ideologiekritik"
+    },
     "Klafki, 1975": {
       "doi": "",
       "isbn": "",
@@ -71201,7 +71485,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Goal Commitment.md"
+      ],
       "title": "Goal commitment and the goal-setting process: conceptual clarification and empirical synthesis"
     },
     "Klein, 2002": {
@@ -71759,7 +72045,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Note-Taking.md"
+      ],
       "title": "What limits the encoding effect of note-taking?: a meta-analytic examination"
     },
     "Kobayashi, 2018": {
@@ -73780,7 +74068,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Teaching Test Taking and Coaching.md"
+      ],
       "title": "Effects of practice on aptitude and achievement test scores"
     },
     "Kulik et al., 1984a": {
@@ -74754,7 +75044,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Flipped Classrooms.md"
+      ],
       "title": "Does the flipped classroom improve student learning and satisfaction? A systematic review and meta-analysis"
     },
     "Lagemann, 2000": {
@@ -75582,7 +75874,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Note-Taking.md"
+      ],
       "title": "The impact of guided notes on post-secondary student achievement: A meta-analysis."
     },
     "Larwin et al., 2013": {
@@ -76007,7 +76301,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
       "title": "Self-regulated learning for academic success: An evaluation of instructional techniques"
     },
     "Lavery, 2008a": {
@@ -76018,6 +76314,15 @@
       "isbn": "",
       "seen_in": [],
       "title": "Learning strategies: A synthesis and conceptual model"
+    },
+    "Lavery, 2008b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Self Consequences.md",
+        "wiki/concepts/learning-science-cognitive-science/Self-Verbalization and Self-Questioning.md"
+      ],
+      "title": "Self-regulated learning for academic success: An evaluation of instructional techniques"
     },
     "Lavis et al., 2003": {
       "doi": "",
@@ -84884,6 +85189,14 @@
       ],
       "title": ""
     },
+    "Marton et al., 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "'Read a hundred times and the meaning will appear'. Changes in Chinese university students' views of the temporal structure of learning"
+    },
     "Marton, 1981": {
       "doi": "",
       "isbn": "",
@@ -84892,6 +85205,14 @@
         "wiki/concepts/learning-science-cognitive-science/Student Learning Research.md"
       ],
       "title": ""
+    },
+    "Marton, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md"
+      ],
+      "title": "Sameness and difference in transfer"
     },
     "Martyn Hammersley & Paul Atkinson, 1983": {
       "doi": "",
@@ -85950,6 +86271,14 @@
       ],
       "title": ""
     },
+    "Mayer, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Multimedia learning: Are we asking the right questions?"
+    },
     "Mayer, 2003": {
       "doi": "",
       "isbn": "",
@@ -85984,6 +86313,14 @@
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": "Factors Influencing the Implementation of an International Baccalaureate Diploma program in a Diverse Urban High School"
+    },
+    "Mayer, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "The Cambridge Handbook of Multimedia Learning (2nd edn)"
     },
     "Mayer-Kuckuk, 2023": {
       "doi": "",
@@ -87823,9 +88160,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/concepts/learning-science-cognitive-science/Executive Function.md"
       ],
-      "title": ""
+      "title": "Is working memory training effective? A meta-analytic review"
     },
     "Melby-Lervåg & Lervåg, 2011": {
       "datasets": [
@@ -88338,7 +88676,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Teaching Test Taking and Coaching.md"
+      ],
       "title": "Time and method in coaching for the SAT"
     },
     "Messick, 1989": {
@@ -89638,7 +89978,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Goal Commitment.md"
+      ],
       "title": "Regulatory Fit in Goal Pursuit: Implications for Goal Commitment, Goal Revision, and Academic Performance"
     },
     "Miltiades, 2008": {
@@ -90527,6 +90869,14 @@
       ],
       "title": "Einführung in die Sozialpädagogik"
     },
+    "Mollenhauer, 1968": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "Erziehung und Emanzipation"
+    },
     "Mollenhauer, 1983": {
       "doi": "",
       "isbn": "",
@@ -90551,6 +90901,14 @@
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
       ],
       "title": "Über Mutmaßungen zum „Niedergang“ der Allgemeinen Pädagogik – eine Glosse"
+    },
+    "Mollenhauer, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "Methoden erziehungswissenschaftlicher Bildinterpretation"
     },
     "Mollick & Mollick, 2023": {
       "doi": "",
@@ -95550,6 +95908,14 @@
       ],
       "title": "Caring: A feminine approach to ethics and moral education"
     },
+    "Noel Entwistle, 1976": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "The verb 'to learn' takes the accusative"
+    },
     "Noetel et al., 2021": {
       "datasets": [
         "metax:S1609"
@@ -96151,8 +96517,10 @@
       "seen_in": [
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md",
         "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
+        "wiki/concepts/learning-science-cognitive-science/Learning Strategies.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
         "wiki/persons/new-zealand/Graham Nuthall.md"
       ],
@@ -98520,6 +98888,14 @@
       ],
       "title": ""
     },
+    "Osgood, 1949": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md"
+      ],
+      "title": "The similarity paradox in human learning: A resolution"
+    },
     "Oskar Anweiler, 1967": {
       "doi": "",
       "isbn": "",
@@ -98757,6 +99133,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Paired reading  Effects of a parent involvement programme in advantaged community in South Africa."
+    },
+    "Owen et al., 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Putting brain training to the test"
     },
     "Owen et al., 2021": {
       "datasets": [
@@ -101054,6 +101438,15 @@
       ],
       "title": ""
     },
+    "Pegg & Tall, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+        "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
+      ],
+      "title": "The fundamental cycle of concept construction underlying various theoretical frameworks"
+    },
     "Peggy Noonan, 2019": {
       "doi": "",
       "isbn": "",
@@ -101551,6 +101944,14 @@
       ],
       "title": ""
     },
+    "Perkins et al., 1993": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Beyond abilities: A dispositional theory of thinking"
+    },
     "Perkins, 1993": {
       "doi": "",
       "isbn": "",
@@ -101574,6 +101975,14 @@
         "wiki/facts/us/PhET Interactive Simulations.md"
       ],
       "title": ""
+    },
+    "Perkins, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Future Wise: Educating our Children for a Changing World"
     },
     "Perkmann & Walsh, 2007": {
       "doi": "",
@@ -103313,9 +103722,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/concepts/competency-and-assessment/Metacognition.md"
       ],
-      "title": ""
+      "title": "Multiple goals, multiple pathways: the role of goal orientation in learning and achievement"
     },
     "Pintrich, 2002": {
       "doi": "",
@@ -103774,7 +104184,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Underlining and Highlighting.md"
+      ],
       "title": "Effects of Learner-Generated Highlighting and Instructor-Provided Highlighting on Learning from Text: A Meta-Analysis"
     },
     "Ponce, 2012": {
@@ -104014,6 +104426,7 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01.md",
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/concepts/educational-philosophy/Empiricism.md",
         "wiki/concepts/educational-philosophy/Positivism.md",
         "wiki/concepts/educational-philosophy/Postpositivism.md",
@@ -105290,7 +105703,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Rehearsal and Memorization.md"
+      ],
       "title": "The Relationship Between Study Skills and Learning Outcomes: A Meta-Analysis"
     },
     "Purdie et al., 2002": {
@@ -107223,7 +107638,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Note-Taking.md"
+      ],
       "title": "Note-taking interventions for college students: A synthesis and meta-analysis of the literature"
     },
     "Reed, 2001": {
@@ -108948,7 +109365,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Self Explanation.md"
+      ],
       "title": "Promoting self-explanation to improve mathematics learning: A meta-analysis and instructional design principles"
     },
     "Rittle-Johnson, 2006": {
@@ -109677,6 +110096,14 @@
       ],
       "title": ""
     },
+    "Robertson et al., 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Current concepts in procedural consolidation"
+    },
     "Robertson et al., 2016": {
       "doi": "",
       "isbn": "",
@@ -109790,6 +110217,14 @@
         "wiki/methods/qualitative/Role-playing.md"
       ],
       "title": ""
+    },
+    "Robinson & Stern, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Corporate creativity: How Innovation and Improvement Actually Happen"
     },
     "Robinson et al., 2007": {
       "doi": "",
@@ -110037,7 +110472,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Self-Verbalization and Self-Questioning.md"
+      ],
       "title": "Factors Associated with Decline of Test Scores of High School Seniors, 1972 to 1980. A Study of Excellence in High School Education"
     },
     "Rod Michalko, 2001": {
@@ -110494,6 +110931,14 @@
         "wiki/concepts/research-methodology/Consequential Validity.md"
       ],
       "title": ""
+    },
+    "Rombach, 1967": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "Der Kampf der Richtungen in der Wissenschaft (Eine wissenschaftstheoretische Auseinandersetzung)"
     },
     "Romer, 1986": {
       "doi": "",
@@ -112386,6 +112831,17 @@
       ],
       "title": ""
     },
+    "Ryan & Shin, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+        "wiki/concepts/instruction-pedagogy/Teacher Support for Students.md",
+        "wiki/concepts/learning-science-cognitive-science/Learning Strategies.md",
+        "wiki/theories/learning-science-cognitive-science/Hattie and Donoghue's Model of Learning.md"
+      ],
+      "title": "Help-seeking tendencies during early adolescence: an examination of motivational correlates and consequences for achievement"
+    },
     "Ryan, 1976": {
       "doi": "",
       "isbn": "9780394722269",
@@ -113523,6 +113979,14 @@
       ],
       "title": "Reexamining the methodology of research on media and technology in education"
     },
+    "Salomon & Perkins, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md"
+      ],
+      "title": "Rocky roads to transfer: rethinking mechanism of a neglected phenomenon"
+    },
     "Saltelli, 2017": {
       "doi": "",
       "isbn": "",
@@ -113764,7 +114228,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Student Self-Assessment.md"
+      ],
       "title": "Self-grading and peer-grading for formative and summative assessments in 3rd through 12th grade classrooms: A meta-analysis."
     },
     "Sancho, 2016": {
@@ -115847,7 +116313,8 @@
       "doi": "",
       "isbn": "9780029223819",
       "seen_in": [
-        "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md"
+        "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
+        "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md"
       ],
       "title": "Learning to think mathematically: Problem-solving, metacognition, and sense-making in mathematics"
     },
@@ -116029,6 +116496,14 @@
         "wiki/concepts/educational-technology/Gamification.md"
       ],
       "title": ""
+    },
+    "Schraw & Dennison, 1994": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Assessing metacognitive awareness"
     },
     "Schraw et al., 2002": {
       "doi": "",
@@ -116543,9 +117018,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/concepts/learning-science-cognitive-science/Productive Failure.md"
       ],
-      "title": ""
+      "title": "A time for telling"
     },
     "Schwartz & Martin, 2004": {
       "doi": "",
@@ -119112,6 +119588,14 @@
         "wiki/methods/quantitative/Intraclass Correlation Coefficient.md"
       ],
       "title": ""
+    },
+    "Shuell, 1990": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Teaching and learning as problem solving"
     },
     "Shukla & Mishra, 2024": {
       "doi": "https://doi.org/10.1177/00490857231221206",
@@ -121937,6 +122421,14 @@
       ],
       "title": ""
     },
+    "Soderstrom & Bjork, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Learning versus performance: an integrative review"
+    },
     "Sodian et al., 1991": {
       "doi": "10.1111/j.1467-8624.1991.tb01567.x",
       "isbn": "",
@@ -123029,6 +123521,14 @@
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md"
       ],
       "title": "Information-seeking Patterns of University Administrators and Nonfaculty Professional Staff Members"
+    },
+    "Spranger, 1973": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "Ist Pädagogik eine Wissenschaft?"
     },
     "Spratt, 2013": {
       "datasets": [
@@ -125395,7 +125895,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Flipped Classrooms.md"
+      ],
       "title": "The flipped classroom: A meta-analysis of effects on student performance across disciplines and education levels."
     },
     "Strenze, 2007": {
@@ -127499,6 +128001,14 @@
       ],
       "title": ""
     },
+    "Tan & Dimmock, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "How a 'top performing' Asian school system formulates and implements policy: The case of Singapore"
+    },
     "Tan Dan Feng, 2017": {
       "doi": "",
       "isbn": "",
@@ -127781,7 +128291,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Teacher Support for Students.md"
+      ],
       "title": "Perceived teacher support, student engagement, and academic achievement: a meta-analysis."
     },
     "Tarabini et al., 2017": {
@@ -128108,8 +128620,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch05.md",
-        "wiki/concepts/educational-philosophy/Mimesis.md",
-        "wiki/persons/canada/Charles Taylor.md"
+        "wiki/concepts/educational-philosophy/Mimesis.md"
       ],
       "title": ""
     },
@@ -131634,6 +132145,14 @@
       "seen_in": [],
       "title": "The effects of half-day kindergarten versus full-day kindergarten on third grade TAAS scores"
     },
+    "Tröhler et al., 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Accountability: antecedents, power, and processes"
+    },
     "Tröhler et al., 2022": {
       "doi": "",
       "isbn": "",
@@ -132123,6 +132642,14 @@
       ],
       "title": ""
     },
+    "Turley-Ames & Whitfield, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Strategy training and working memory task performance"
+    },
     "Turnbull, 1972": {
       "doi": "",
       "isbn": "",
@@ -132189,7 +132716,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Flipped Classrooms.md"
+      ],
       "title": "Flipped classroom improves academic achievement, learning retention and attitude towards course: a meta-analysis"
     },
     "Tutal, 2023": {
@@ -135261,7 +135790,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Note-Taking.md"
+      ],
       "title": "The effect of notetaking method on academic performance: A systematic review and meta-analysis."
     },
     "Voß & Bornemann, 2011": {
@@ -135945,7 +136476,10 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+        "wiki/concepts/learning-science-cognitive-science/Surface and Deep Learning.md"
+      ],
       "title": "A problem based learning meta analysis: Differences across problem types, implementation types, disciplines, and assessment levels."
     },
     "Walker & Warfa, 2017": {
@@ -138815,6 +139349,14 @@
       ],
       "title": ""
     },
+    "Widdowson et al., 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+      ],
+      "title": "Why go to school? Student, parent and teacher beliefs about the purposes of schooling"
+    },
     "Wideman, 1993": {
       "datasets": [
         "eef:metacognition-and-self-regulation"
@@ -139210,6 +139752,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
@@ -142022,7 +142565,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Student Self-Assessment.md"
+      ],
       "title": "Effects of self-assessment and peer-assessment interventions on academic performance: A meta-analysis."
     },
     "Yan et al., 2024": {
@@ -145945,6 +146490,14 @@
       ],
       "title": ""
     },
+    "侯怀银和王钰捷, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "中国教育学自主知识体系的大教育学建设"
+    },
     "先后在埃及亚历山大, 2006": {
       "doi": "",
       "isbn": "",
@@ -146034,6 +146587,14 @@
       ],
       "title": ""
     },
+    "刘庆昌, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "直面教育非实证研究"
+    },
     "刘欣, 2003": {
       "doi": "10.19934/j.cnki.shxyj.2003.06.003",
       "isbn": "",
@@ -146058,6 +146619,14 @@
         "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md"
       ],
       "title": "高等教育扩展与入学机会差异: 1978～2003"
+    },
+    "刘铁芳和罗典, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "兴发:一个教育学的中国概念"
     },
     "创刊背景与学术孤立反思, 2006": {
       "doi": "",
@@ -146154,6 +146723,14 @@
         "wiki/arguments/journal-articles/International and Comparative Education/Argument_Zhuo_2026_ICE.md"
       ],
       "title": ""
+    },
+    "博尔诺夫, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "教育人类学"
     },
     "博纳尔与戴尔, 2002": {
       "doi": "",
@@ -146306,6 +146883,14 @@
         "wiki/concepts/higher-education/Continuous Doctoral Training.md"
       ],
       "title": "直博还是普博：拔尖创新人才培养模式对博士生科研创新能力的影响"
+    },
+    "叶澜, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "新时代中国教育学发展之断想"
     },
     "吉洛维奇与特沃斯基, 1985": {
       "doi": "",
@@ -146659,6 +147244,14 @@
       ],
       "title": ""
     },
+    "孟照海, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "中国教育学自主知识体系的生成逻辑"
+    },
     "学生用书, 2003b": {
       "doi": "",
       "isbn": "",
@@ -146821,7 +147414,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md",
+        "wiki/persons/germany/Wolfgang Brezinka.md"
       ],
       "title": "教育目的、教育手段和教育成功———教育科学体系引论"
     },
@@ -147010,6 +147605,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md",
         "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
       ],
       "title": "生命、实践和教育学学科身份的寻求：“教化”的历史考察"
@@ -147021,6 +147617,14 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "迈向民主的教化:杜威对德国教化传统的批判及重建"
+    },
+    "彭正梅和苏娇, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "连接赫尔巴特和杜威:本纳普通科学教学论的考察"
     },
     "彭正梅等, 2019": {
       "doi": "",
@@ -147072,6 +147676,14 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "迈向天下教育学:对德国普通教育学现象的共同考察及中国回应"
+    },
+    "彭韬, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "施莱尔马赫教育理论体系研究"
     },
     "彻底关停, 2012": {
       "doi": "",
@@ -147661,6 +148273,14 @@
       ],
       "title": ""
     },
+    "李子腾和柳海民, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "教育学知识生产的现代性危机及其后现代重构"
+    },
     "李涛和邬志辉, 2015": {
       "doi": "10.15983/j.cnki.sxzm.2015.06.002",
       "isbn": "",
@@ -147995,6 +148615,30 @@
       ],
       "title": ""
     },
+    "温克勒和陈泺翔, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "批判教育学的概念"
+    },
+    "温晓情和冯建军, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "中国特色教育学标识性概念建构"
+    },
+    "温辉和彭正梅, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "莫伦豪尔的“普通教育学”:重建文化教育学原理体系"
+    },
     "满莹和柳海民, 2025": {
       "doi": "",
       "isbn": "",
@@ -148137,6 +148781,14 @@
       ],
       "title": "《2009美国复苏与再投资法案》教育项目解读"
     },
+    "王鉴, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "论中国教育学自主知识体系建构的根本问题"
+    },
     "班斯立场, 2020": {
       "doi": "",
       "isbn": "",
@@ -148161,6 +148813,14 @@
         "wiki/methods/quantitative/Quantitative Research.md"
       ],
       "title": ""
+    },
+    "田新铭, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "归根结底是建构中国自主的知识体系"
     },
     "申汪平等, 2018": {
       "doi": "",
@@ -148791,6 +149451,14 @@
       ],
       "title": ""
     },
+    "赫尔巴特, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "普通教育学"
+    },
     "赵乃传, 1925": {
       "doi": "",
       "isbn": "",
@@ -148907,6 +149575,14 @@
       ],
       "title": ""
     },
+    "郝文武, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "以教育思想创新推进中国教育学自主知识体系建设"
+    },
     "配合, 2010": {
       "doi": "",
       "isbn": "",
@@ -149019,6 +149695,14 @@
       ],
       "title": ""
     },
+    "陈桂生, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "教育学的建构(增订版)"
+    },
     "陈汉才, 1981": {
       "doi": "",
       "isbn": "",
@@ -149041,6 +149725,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md",
         "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md"
       ],
       "title": "盘点20世纪德国教育理论的经典"
@@ -149181,6 +149866,14 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30.md"
       ],
       "title": ""
+    },
+    "黄小洲, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
+      ],
+      "title": "狄尔泰的新浪漫主义美学论纲"
     },
     "默里, 2002": {
       "doi": "",

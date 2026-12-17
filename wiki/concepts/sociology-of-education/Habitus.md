@@ -7,10 +7,10 @@ aliases:
 summary: "Pierre Bourdieu 实践理论的核心枢纽概念，指行动者在特定社会生存条件中具身化的持久行为倾向系统，用于解释客观结构、身体实践与阶层再生产。"
 type: concept
 domain: "sociology-of-education"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 64
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - habitus
   - bourdieu
@@ -48,6 +48,8 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Mentorship]]"
   - "[[Operationalization]]"
+  - "[[Social Pedagogy]]"
+  - "[[Praxeology]]"
   - "[[Academic Engagement]]"
   - "[[Social Engagement]]"
   - "[[Extracurricular Activities]]"
@@ -72,6 +74,8 @@ related_persons:
   - "[[Scott Eacott]]"
   - "[[Marcia Baxter Magolda]]"
   - "[[Aristotle]]"
+  - "[[Marcel Mauss]]"
+  - "[[Dietrich Benner]]"
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Eacott_2011_JEAH]]"
@@ -79,6 +83,7 @@ related_arguments:
   - "[[Argument_Xie_2017_PKUER]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch05]]"
+  - "[[Argument_Benner_2024_JECNUES]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch01]]"
@@ -191,7 +196,7 @@ updated: 2026-12-17
 
 > [!dev-timeline] 概念演变
 > - **公元前 4 世纪 — 哲学渊源** [[Aristotle|亚里士多德]]在《尼各马可伦理学》中提出 *hexis* 概念，后经托马斯·阿奎那（Thomas Aquinas）译为拉丁语 *habitus*，指行动者倾向于以特定方式行事的持久状态。
-> - **1934 — 身体技术的引入** 马塞尔·莫斯（Marcel Mauss）在《身体技术》中运用 habitus 指称不同社会群体使用身体方式的习得性差异。
+> - **1934 — 身体技术的引入** [[Marcel Mauss|马塞尔·莫斯]]（Marcel Mauss）在《身体技术》中运用 habitus 指称不同社会群体使用身体方式的习得性差异。
 > - **1960s — 比阿尔恩农民考察** 布迪厄在法国比阿尔恩（Béarn）农村单身汉婚姻策略研究中首次尝试运用惯习解释婚姻模式的持久性。
 > - **1972 — 实践理论的系统阐发** 布迪厄在阿尔及利亚卡比利亚（Kabylie）田野基础上出版《实践理论大纲》（*Esquisse d'une théorie de la pratique*），系统确立惯习作为联结客观结构与微观实践的枢纽地位。
 > - **1980 — 实践感与生成语法深化** 《实践感》（*Le Sens pratique*）进一步阐明惯习的生成性特征，强化对[[Rational Action Theory|理性选择理论]]的系统反思。
@@ -203,7 +208,7 @@ updated: 2026-12-17
 > - **[[Determinism|决定论]]倾向指控** 批评者认为惯习概念过度偏重社会结构的代际复制，有削弱行动者主观能动性与变革可能性的嫌疑；对此，后续学者通过揭示“替代性惯习”的形成机制予以拓展（[[Argument_Eacott_2011_JEAH|Eacott, 2011]]）。
 > - **经验[[Operationalization|操作化]]壁垒** 惯习作为内化于身体深处的实践图式，在实证层面难以通过传统[[Quantitative Research|定量研究]]指标直接测量，多依赖[[Ethnography|民族志]]、[[In-depth Interview|深度访谈]]与[[Constructivist Grounded Theory|建构主义扎根理论]]加以推断（[[Argument_Zheng_2023_ShanghaiSanlian|郑雅君，2023]]）。
 > - **解释泛化风险** 概念具有较强的综合解释力，若不加约束地将所有成功、失败或行为变异均归因于惯习的调节，容易削弱其作为具体因果解释机制的分析锐度。
-> - **社会教育学对惯习分析边界的批评** 结合埃里邦《回归兰斯》（Eribon, 2016）与 Liebau (2009) 的反思，[[Dietrich Benner|本纳（Dietrich Benner）]]指出社会教育领域关于人生经历与教育历程的交流不应局限于布迪厄的资本类型、惯习或实践学理论分析，而须通过教育性影响与教化性互动促使受教者摆脱社会、文化与经济条件的限制，重新规划生活。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
+> - **[[Social Pedagogy|社会教育学]]对惯习分析边界的批评** 结合埃里邦《回归兰斯》（Eribon, 2016）与 Liebau (2009) 的反思，本纳（[[Dietrich Benner]]）指出社会教育领域关于人生经历与教育历程的交流不应局限于布迪厄的资本类型、惯习或[[Praxeology|实践学]]理论分析，而须通过教育性影响与教化性互动促使受教者摆脱社会、文化与经济条件的限制，重新规划生活。[[Argument_Benner_2024_JECNUES|(底特里希·本纳, 2024)]]
 
 > [!warning] 适用局限
 > 惯习适用于解释具有长期历史连续性与相对稳定制度环境中的行为再生产；当面对急剧瓦解的制度环境或前所未有的制度突变时，惯习对行动的预测效力会显著下降。

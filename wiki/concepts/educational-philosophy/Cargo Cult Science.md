@@ -6,7 +6,7 @@ aliases:
 summary: "Richard Feynman 提出的科学哲学概念，指具备数据、图表等严密外在形式却缺失认识论诚信与自我证伪诚意的伪科学实践；在教育领域表现为以不透明的量化指标和商业包装实施认知威慑与教条化控制。"
 type: concept
 domain: "educational-philosophy"
-related_count: 59
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -72,7 +72,6 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Robert K. Merton]]"
   - "[[Arran Hamilton]]"
-  - "[[Charles Taylor]]"
 related_facts:
   - "[[Corwin Press]]"
   - "[[Cognition Education]]"
@@ -86,7 +85,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-04
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 ---
@@ -238,6 +237,6 @@ updated: 2026-12-08
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 援引费曼的货物崇拜科学概念批判商业教育产品与培训市场中缺乏影响证据的“教育货物崇拜”，并结合行为经济学[[Cognitive Bias|认知偏误]]与[[Proxies for Learning|学习代理指标]]局限论证[[Meta-analysis|元分析]]及[[Visible Learning|可见的学习]]的甄别作用（pp. 7, 9, 15–17, 52）。
-> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 运用理查德·费曼的货物崇拜科学理论，从隐藏计算公式的简单算术平均、新[[Charles Taylor|泰勒]]制全景监控、新自由主义政商利益旋转门以及回避[[Falsification|证伪]]等四个维度，对 [[John Hattie]] 及其 [[Visible Learning]] 商业体系展开系统的科学哲学与政治经济学批判。
+> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 运用理查德·费曼的货物崇拜科学理论，从隐藏计算公式的简单算术平均、新泰勒制全景监控、新自由主义政商利益旋转门以及回避[[Falsification|证伪]]等四个维度，对 [[John Hattie]] 及其 [[Visible Learning]] 商业体系展开系统的科学哲学与政治经济学批判。
 > - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 从数理统计学视角审查《可见的学习》，确立了用真实数据构建伪科学纸牌屋的[[Analytic Framework|分析框架]]，并提出抵制学术指错后继续推销的蓄意盲目准则。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 开展首个全库[[Preregistration|预注册]][[Metascience|元科学]]质量审计，实证揭示 Visible Learning 底层数据链存在 44% [[Effect Size|效应量]]无引证支持、复现率不足 1% 等崩溃性问题，从元科学实证层面验证了货物崇拜科学在教育[[Research Synthesis|证据综合]]中的现实形态。

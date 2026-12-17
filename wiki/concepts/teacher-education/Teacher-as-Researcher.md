@@ -7,7 +7,7 @@ aliases:
 summary: "由Stenhouse开创并经复杂性理论深化的教育研究范式，主张教师从知识消费者转向自身实践的知识生产者，在复杂自组织教育生态中与外部研究者形成共生探究网络。"
 type: concept
 domain: "teacher-education"
-related_count: 45
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Reflective Thinking]]"
   - "[[Evidence-Based Education]]"
+  - "[[Praxeology]]"
   - "[[Alienation]]"
   - "[[Evidence-Based Medicine]]"
 related_theories:
@@ -70,7 +71,7 @@ related_facts: []
 confidence: high
 status: active
 created: 2026-07-19
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 ---
@@ -179,7 +180,7 @@ updated: 2026-12-09
 > > [!axis] 专业自主改良 vs 制度权力解构
 > > 争论焦点在于：聚焦于微观个体课堂的反思性探究，究竟是赋予了教师专业自主权，还是遮蔽了深层制度不公？
 > >
-> > - **反思性实践学者（Elliott, 1991; Schön）** 教师即研究者旨在最大化教师在其专业控制范围内的行动自主，通过持续微观改良实质性造福学生。
+> > - **反思性[[Praxeology|实践学]]者（Elliott, 1991; Schön）** 教师即研究者旨在最大化教师在其专业控制范围内的行动自主，通过持续微观改良实质性造福学生。
 > > - **批判理论学派（Kemmis, 1997; Carr）** 批评单纯个体化的教师研究容易忽视制约教育的宏观结构力量；若不直面制度利益分配，微观改良可能沦为对不合理体制的技术修补[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, pp. 349–350)]]。
 >
 > > [!axis] 个体独立探究 vs 批判共同体协作

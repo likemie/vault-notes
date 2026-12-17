@@ -9,7 +9,7 @@ aliases:
 summary: "由法兰克福学派第三代核心学者阿克塞尔·霍耐特提出，主张人类健全人格与能动主体性深植于爱、权利与社会尊严三位一体的主体间相互承认之中，否定或剥夺承认将导致社会异化与物化，为批判当代量化教育规训对师生主体意向性的消解提供了规范哲学基础"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 45
+theory_related_count: 46
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Neo-Taylorism]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Pedagogical Relation]]"
   - "[[Ontology]]"
   - "[[Instrumental Rationality]]"
   - "[[Pride in Learning]]"
@@ -75,7 +76,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 （承认理论）
@@ -89,7 +90,7 @@ updated: 2026-12-14
 > - **知识位置** 当代法兰克福批判理论第三代核心学说；远源植根于[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Hegel）早年耶拿时期的“承认斗争”辩证法与米德（Mead）的[[Symbolic Interactionism|符号互动论]]社会心理学，近源直面当代[[Neoliberalism|新自由主义]]绩效问责与[[Evidence-Based Education|循证教育]][[Technical Rationality|技术理性]]对生活世界的殖民，与[[Neo-Taylorism|新泰勒主义教育治理]]构成根本的规范性对峙。
 
 > [!claim] 核心判断
-> 个体自主性与意向性能力的生成依赖于主体间相互承认的社会实践；当学校教育与评价体系将[[Student-Teacher Relationship|师生关系]]矮化为单向输入—输出的纠错控制、放逐个体探寻生活世界意义的主体意向性时，构成了对主体承认的系统性剥夺，最终导致教育关系的异化与物化。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 14–15)]]
+> 个体自主性与意向性能力的生成依赖于主体间相互承认的社会实践；当学校教育与评价体系将[[Student-Teacher Relationship|师生关系]]矮化为单向输入—输出的纠错控制、放逐个体探寻生活世界意义的主体意向性时，构成了对主体承认的系统性剥夺，最终导致[[Pedagogical Relation|教育关系]]的异化与物化。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 14–15)]]
 
 ---
 

@@ -29,7 +29,7 @@ related_theories:
 related_methods: []
 related_persons:
   - "[[Claude Lévi-Strauss]]"
-  - "[[Charles Taylor]]"
+  - "[[Marcel Mauss]]"
 related_facts:
   - "[[OECD]]"
 related_arguments:
@@ -37,7 +37,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-09
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 ---
@@ -48,7 +48,7 @@ updated: 2026-12-14
 > [!concept-lens] 概念透镜
 > - **指向机制** 指向在[[Space of Flows\|流动空间]]中流转的去历史化、高度高度形式化的话语符号，其所指随接收方的意图而变。
 > - **学术用途** 用于解释为什么抽象的、自相矛盾的全球政策（如能力、多样性）能同时获得全球不同政治、文化背景之政府的广泛采纳。
-> - **适用边界** 并非指所有含义模糊的概念，而是指那些有意识或无意识在网络中被抽象化以求获得最大可接受性、且含义可供任意填充的系统性话语。
+> - **适用边界** 专指那些有意识或无意识在网络中被抽象化以求获得最大可接受性、且含义可供任意填充的系统性话语，有别于一般含义模糊的概念。
 
 > [!citation-card] 关键表述
 > 符号在流动空间中的特质：
@@ -73,7 +73,7 @@ updated: 2026-12-14
 > [!feature] 核心要素
 > - **抽离历史经验（De-contextualisation）** 全球政策[[Discourse|话语]]被剥离了具体的起源时间、地理地点和特定的社会斗争脉络，被抽象为普适化的通用符号。([[Argument_Beech_2009_CE\|Beech, 2009a, p. 354]])
 > - **可塑性与稳定性的双重结构（Malleability & Stability）** 话语的形式结构保持基本稳定以维系全球权威与品牌光环；但具体内涵高度可塑，以便与不同地缘语境整合。([[Argument_Beech_2009_CE\|Beech, 2009a, p. 353]])
-> - **多声部解读能力（Multivocality of Meanings）** 话语的传播价值在于“被用来说什么”而非“说了什么”。其价值不在于提供明确指令，而在于为不同利益主体提供各取所需的合法化说辞。
+> - **多声部解读能力（Multivocality of Meanings）** 话语的传播价值取决于“被用来说什么”而非“说了什么”，主要为不同利益主体提供各取所需的合法化说辞，并不以提供明确指令为功能。
 
 > [!logic-map]- 漂浮能指的跨空间运作机制
 > ```mermaid
@@ -87,7 +87,7 @@ updated: 2026-12-14
 
 > [!dev-timeline] 漂浮能指概念演变脉络
 > - **符号学与精神分析起源**
->   漂浮能指最初由 [[Claude Lévi-Strauss]] 在分析马塞尔·莫斯礼物理论时提出，后被 Jacques Lacan 引入精神分析领域，用于指代没有固定所指、可在能指链上滑动的符号。
+>   漂浮能指最初由 [[Claude Lévi-Strauss]] 在分析[[Marcel Mauss|马塞尔·莫斯]]礼物理论时提出，后被 Jacques Lacan 引入精神分析领域，用于指代没有固定所指、可在能指链上滑动的符号。
 > - **Castells 的网络空间理论**
 >   Castells (2000c) 指出，在[[Network Society\|网络社会]]的[[Space of Flows\|流动空间]]中，符号共存而不参照任何地方的经验，失去具体含义，唯一的共享价值在于成为网络中的通信节点。
 > - **Beech 的教育政策空间引入**
@@ -97,6 +97,6 @@ updated: 2026-12-14
 
 > [!evidence-grid-a] 漂浮能指在教育政策中的实证分析
 > - **能力[[Discourse|话语]]的漂浮与降落**
->   “能力”（Competency）概念起源于企业管理及[[Post-Fordism|后福特主义]]劳动组织需求（[[Charles Taylor|泰勒]]制到丰田制的转型）。但在[[Global Policy Space\|全球政策空间]]中被再生产时，其历史起源被模糊。[[OECD]] 报告将其重塑为“21世纪学习者素养”的普遍教育命题。在落地巴西等国时，它被与传统的百科全书式必修科目并置，化为既革新又保守的杂糅政策。([[Argument_Beech_2009_CE\|Beech, 2009a, pp. 353–354]])
+>   “能力”（Competency）概念起源于企业管理及[[Post-Fordism|后福特主义]]劳动组织需求（泰勒制到丰田制的转型）。但在[[Global Policy Space\|全球政策空间]]中被再生产时，其历史起源被模糊。[[OECD]] 报告将其重塑为“21世纪学习者素养”的普遍教育命题。在落地巴西等国时，它被与传统的百科全书式必修科目并置，化为既革新又保守的杂糅政策。([[Argument_Beech_2009_CE\|Beech, 2009a, pp. 353–354]])
 > - **多样性话语的脱脉络化**
 >   “尊重多样性”起源于[[Postmodernism\|后现代主义]]对[[Grand Theory\|宏大叙事]]的解构与[[Multiculturalism|多元文化]]运动。进入全球空间后，它被剥离了具体的抗争语境，成为抽象口号。这使其可以被反种族主义、包容教育或[[Neoliberalism|新自由主义]]等各种政治语境任意填充。在阿根廷贫民区学校的实践中，它甚至被教师重新编码为“尊重贫困”，成为推卸教学质量责任的保护伞。([[Argument_Beech_2009_CE\|Beech, 2009a, pp. 354–355]])

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 86
+person_related_count: 88
 person_related_level: 8
 person_related_stars: "💎💎⭐⭐"
 person_related_color: "#fef3c7"
@@ -69,6 +69,7 @@ related_concepts:
   - "[[Self Explanation]]"
   - "[[Determinism]]"
   - "[[Scientific Method]]"
+  - "[[Praxeology]]"
   - "[[Habitus Divided Against Itself]]"
   - "[[Positivism]]"
   - "[[Praxis]]"
@@ -109,6 +110,7 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
   - "[[Argument_Windle_2019_Discourse]]"
   - "[[Argument_Steiner-Khamsi_2018_JCS]]"
+  - "[[Argument_Benner_2024_JECNUES]]"
 related_facts:
   - "[[CNRS]]"
   - "[[OECD]]"
@@ -258,7 +260,7 @@ updated: 2026-12-17
 > [!critique] 批评索引
 > - [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] — 论证经典再生产模型低估了行动者的反思性评估与情感调适，未能充分捕捉底层学子在遭遇文化脱嵌后的情感折磨与反思性自我重构的动态机制。
 > - [[Argument_Eacott_2015_EPT|Eacott (2015)]] — 批评许多学者在运用场域工具时违背了认识论断裂的要求，陷入对习性和场域标签的修辞化套用，丧失了批判的警觉性。
-> - [[Argument_Benner_2024_JECNUES|底特里希·本纳 (2024)]] — 结合埃里邦《回归兰斯》（Eribon, 2016）与 Liebau (2009) 指出社会教育的人生历程交流不应局限于布迪厄资本类型、惯习或实践学理论分析，而须通过教育性互动促成自我规划。
+> - [[Argument_Benner_2024_JECNUES|底特里希·本纳 (2024)]] — 结合埃里邦《回归兰斯》（Eribon, 2016）与 Liebau (2009) 指出社会教育的人生历程交流不应局限于布迪厄资本类型、惯习或[[Praxeology|实践学]]理论分析，而须通过教育性互动促成自我规划。
 > - 雅克·朗西埃 (1983) — 在《哲学家及其穷人》中指责布迪厄的批判社会学陷入支配的循环确认，将社会学自身确立为掌握特权真理的科学，无形中强化了不平等。
 > - 布鲁诺·拉图尔 (2005) — 批评其关系社会学采取了俯视姿态，将行动者描述为缺乏自我解释能力、被习性支配的客体。
 > - 马塞尔·高谢 (2000) — 批评其思想带有粗糙的决定论色彩，未能合理解释现代社会的多元互动与自主运转机制。

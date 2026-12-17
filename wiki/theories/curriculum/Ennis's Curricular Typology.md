@@ -8,16 +8,18 @@ aliases:
 summary: "Robert Ennis (1989) 提出的批判性思维课程设计四分法理论，依据思维原则的显性程度与学科知识的结合架构划分为独立通用、学科融入、学科沉浸与显性混合四种模式"
 type: theory
 theory_field: "curriculum"
-theory_related_count: 19
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 21
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 tags:
   - theme/critical-thinking
   - theme/curriculum
   - theme/pedagogy
 related_concepts:
   - "[[Critical Thinking]]"
+  - "[[Transfer Strategies]]"
+  - "[[Instructional Design]]"
   - "[[Metacognition]]"
   - "[[Domain Specificity]]"
   - "[[Infusion Approach]]"
@@ -45,13 +47,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-10-22
+updated: 2026-12-17
 ---
 
 > [!theory-position] 理论定位
 > - **解释对象** [[Critical Thinking\|批判性思维]]教学在学校课程中的不同组织架构与实施路径。
-> - **理论问题** 批判性思维应如何与具体学科内容相结合？显性思维规则教学与学科情境浸入如何协同以实现最佳学习迁移？
-> - **理论类型** 中层课程分类与教学设计理论（Curricular Typology & Instructional Design Model）。
+> - **理论问题** 批判性思维应如何与具体学科内容相结合？显性思维规则教学与学科情境浸入如何协同以实现最佳[[Transfer Strategies|学习迁移]]？
+> - **理论类型** 中层课程分类与[[Instructional Design|教学设计]]理论（Curricular Typology & Instructional Design Model）。
 > - **知识位置** 批判性思维运动与课程论前沿。源于 Robert H. Ennis (1989) 的经典奠基论文，并经 [[Argument_Abrami_2015_RER\|Abrami et al. (2008, 2015)]] 大型[[Meta-analysis\|元分析]]在实证层面上全面验证。
 
 > [!claim] 核心主张
@@ -114,7 +116,7 @@ updated: 2026-10-22
 > [!proposition-chain] 命题推导
 > - **前提一** 单纯的独立通用模式（$g+ = 0.26$）缺乏丰富情境锚点，易陷入抽象形式主义；单纯的学科融入模式（$g+ = 0.29$）受制于学科课时与特定情境，跨领域迁移可能受阻。
 > - **前提二** 混合模式（Mixed approach）构建了“通用元认知规则（上层）+ 学科特异探究实践（下层）”的双层协同机制，在 341 项实证研究中获得了最高的通用思维干预[[Effect Size\|效应量]]（**$g+ = 0.38$**，显著高于沉浸模式 $g+ = 0.23$ 与通用模式 $g+ = 0.26$）（[[Argument_Abrami_2015_RER\|Abrami et al., 2015]]）。
-> - **推导结论** 显性混合模式是化解“通用主义”与“学科特异主义”对立的最优课程解决方案。独立思维模块赋予学生通用的分析工具箱，而学科融入则为工具箱提供了真实复杂的演练道场，二者结合最大化了学习迁移。
+> - **推导结论** 显性混合模式是化解“通用主义”与“学科特异主义”对立的最优课程解决方案。独立思维模块赋予学生通用的分析工具箱，而学科融入则为工具箱提供了真实复杂的演练道场，二者结合最大化了[[Transfer Strategies|学习迁移]]。
 
 ---
 

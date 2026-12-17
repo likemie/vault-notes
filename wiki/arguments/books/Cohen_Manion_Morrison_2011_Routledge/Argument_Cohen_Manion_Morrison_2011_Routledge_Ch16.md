@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16"
 argument_display_title: "Research Methods in Education · Ch16"
 argument_kind: "book-chapter"
-argument_related_count: 98
+argument_related_count: 99
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Order Effects]]"
   - "[[Lecturing]]"
   - "[[Flipped Classrooms]]"
+  - "[[Transfer Strategies]]"
   - "[[Internal Validity]]"
   - "[[Diversity Courses]]"
   - "[[Student Attitude]]"
@@ -558,7 +559,7 @@ Mitchell and Jolley (1988, p. 103) 提出比较两组时需考虑的三个问题
 > [!example] 适合重复测量设计的研究场景
 > - **教学方法比较** 同一批学生在三个不同单元分别接受[[Lecturing|讲授法]]、讨论法和[[Flipped Classrooms|翻转课堂]]教学，比较三种方法对单元测验成绩的影响。前提是三个单元难度相当、前一方法的效应不会延续到下一单元（通过拉丁方排列安排方法顺序）。
 > - **反馈类型研究** 同一组学生在三次写作任务后分别收到即时反馈、延迟反馈和无反馈，比较三次修改稿的质量差异。每位学生经历全部三种反馈条件，个体写作能力的差异被自动控制。
-> - **多感官学习材料比较** 同一组被试分别通过纯文字、图文混合和视频三种材料学习同一主题的三个独立知识点，测试即时回忆和理解深度。知识点必须彼此独立以避免学习迁移。
+> - **多感官学习材料比较** 同一组被试分别通过纯文字、图文混合和视频三种材料学习同一主题的三个独立知识点，测试即时回忆和理解深度。知识点必须彼此独立以避免[[Transfer Strategies|学习迁移]]。
 > - **药物剂量交叉试验** 同一组患者在三个治疗期内依次接受低剂量、高剂量和安慰剂，每期间隔足够的洗脱期（washout period）。每位患者作为自身对照，消除了患者间体质差异的混淆。
 > - **界面可用性测试** 同一组用户依次使用三种不同界面设计完成相同的任务，测量完成时间和错误率。通过随机化界面顺序控制练习效应。
 

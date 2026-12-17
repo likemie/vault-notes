@@ -24,6 +24,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Academic Achievement]]"
   - "[[Creativity]]"
+  - "[[Learning Organization]]"
   - "[[School Leadership]]"
   - "[[Reflexivity]]"
   - "[[Theoretical Standpoint]]"
@@ -44,6 +45,7 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Coding in Qualitative Research]]"
   - "[[Action Research]]"
+  - "[[Human Performance Technology]]"
   - "[[Open Coding]]"
   - "[[Classroom Observation]]"
   - "[[Fieldwork]]"
@@ -69,14 +71,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-07
-updated: 2026-12-13
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Handley_2021_JFDL"
 argument_key: "Argument_Handley_2021_JFDL"
 argument_display_title: "Authentic use of Hattie’s meta-analyses to frame educational research: A researcher’s reflection"
 argument_kind: "journal-article"
-argument_related_count: 37
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -174,7 +176,7 @@ issuing_organization: ""
 > [!sub-claim] 3. 把总结性数据用于过程调整能让科学规程与[[Creativity|创造性]]并存
 
 > [!feature] 圣吉第五项修炼在形成性研究中的转化
-> - **共同愿景与系统思考** 圣吉（Senge, 2012; Senge et al., 2012）强调学校应作为学习型组织运转，系统、子系统与个体都应持续精进，即便处于系统边缘的小角色也能提供宝贵改进数据。
+> - **共同愿景与系统思考** 圣吉（Senge, 2012; Senge et al., 2012）强调学校应作为[[Learning Organization|学习型组织]]运转，系统、子系统与个体都应持续精进，即便处于系统边缘的小角色也能提供宝贵改进数据。
 > - **破除教条的条件追问** 死守科学规程容易抑制好奇心，但结合心智模式与团队学习后，在确保底层数据效度与真实性的前提下，将总结性统计分类创造性地用于过程性评估，实现了严谨求真与灵活创新的并存。
 
 ---
@@ -186,7 +188,7 @@ issuing_organization: ""
 
 > [!phase] 研究设计的三轮演变历程
 >
-> - **第一轮构想：[[Action Research|行动研究]]与人类绩效技术（HPT）**
+> - **第一轮构想：[[Action Research|行动研究]]与[[Human Performance Technology|人类绩效技术]]（HPT）**
 >
 >   最初拟开展行动研究，借用范·蒂姆等人（Van Tiem et al., 2012）源于企业界的人类绩效技术模型，在学校内部开展绩效分析、差距分析与成因分析，进而制定系统性干预与实施方案。但该方案在实施条件与时间安排上难以落地，只得搁置并留待日后探索。
 >
@@ -252,7 +254,7 @@ issuing_organization: ""
 
 > [!finding-cards] 核心发现
 > 1. **观察透镜决定研究可用性** 将[[John Hattie|哈蒂]]（Hattie, 2009）的学校可控四领域用作形成性观察透镜，能够绕开流行口号，以结构化视角识别特许中学灵活性、[[Individualised Instruction|个性化教学]]与高期望文化三大核心实践。
-> 2. **既有数据不排斥[[Creativity|创造性]]转化** 总结性[[Meta-analysis|元分析]]结果同样能够与圣吉（Senge et al., 2012）的学习型组织工具结合，服务于过程性的形成性设计与一线学校动态调整。
+> 2. **既有数据不排斥[[Creativity|创造性]]转化** 总结性[[Meta-analysis|元分析]]结果同样能够与圣吉（Senge et al., 2012）的[[Learning Organization|学习型组织]]工具结合，服务于过程性的形成性设计与一线学校动态调整。
 > 3. **项目结题只是搭好球网的开场** 如同搭好羽毛球网与球拍架只是正式开赛、开展局中战术调整的前提，单[[Case Study|案例研究]]及其多轮修订不仅是个人韧性的历练，更构成未来结合超验[[Phenomenology|现象学]]开展持续探究的起点。
 
 > [!stat-cards]- 核心数据

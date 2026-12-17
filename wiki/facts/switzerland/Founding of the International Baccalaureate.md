@@ -9,7 +9,7 @@ subtype: event
 region: switzerland
 fact_region: "switzerland"
 fact_kind: "event"
-fact_related_count: 23
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -38,12 +38,17 @@ related_persons:
   - "[[John Goormaghtigh]]"
   - "[[Gerard Renaud]]"
   - "[[Alec Peterson]]"
+  - "[[Ralph W. Tyler]]"
 related_facts:
   - "[[International Schools Association]]"
   - "[[International Schools Examination Syndicate]]"
   - "[[International School of Geneva]]"
   - "[[UNESCO]]"
+  - "[[Ford Foundation]]"
+  - "[[United Nations International School]]"
+  - "[[European Education]]"
   - "[[EU]]"
+  - "[[College Board]]"
   - "[[Founding of Atlantic College]]"
   - "[[1967 Sevres International Conference on the IB]]"
 related_arguments:
@@ -51,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-17
-updated: 2026-11-11
+updated: 2026-12-17
 ---
 
 ---
@@ -72,7 +77,7 @@ updated: 2026-11-11
 > - **草根发动（1961–1962）** 德斯蒙德·科尔-贝克组织日内瓦[[International Schools\|国际学校]]教师行动；[[Bob Leach\|鲍勃·利奇]]召集会议、争取首笔经费，并推动“[[International Baccalaureate]]”名称进入正式讨论。
 > - **组织治理（1964 起）** [[John Goormaghtigh\|约翰·戈尔马蒂赫]]把教师项目接入独立、跨国且可持续的法律与治理结构；乔治·潘绍和让·西奥蒂提供教育与考试治理支持。
 > - **课程架构（1965–1967）** [[Gerard Renaud\|杰拉德·雷诺]]、安德烈·范·斯梅沃德与[[Alec Peterson\|亚历克·皮特森]]把课程广度、专业深度、双语考试和[[Theory of Knowledge\|知识论]]共同核心组合成可执行方案。
-> - **考试、筹资与试验设计（1966–1969）** 哈兰·“哈波”·汉森、德斯蒙德·科尔和拉尔夫·泰勒分别补足考试专业、跨大西洋参与、[[Open-Mindedness|开放性]]设计与有限规模[[Action Research\|行动研究]]。
+> - **考试、筹资与试验设计（1966–1969）** 哈兰·“哈波”·汉森、德斯蒙德·科尔和[[Ralph W. Tyler|拉尔夫·泰勒]]分别补足考试专业、跨大西洋参与、[[Open-Mindedness|开放性]]设计与有限规模[[Action Research\|行动研究]]。
 
 > [!index-table] 人物贡献与历史边界
 >
@@ -81,18 +86,18 @@ updated: 2026-11-11
 > | 保罗·迈霍弗（Paul Meyhoffer） | 思想先驱 | 1925 年向 17 位欧洲教育改革者发出[[Questionnaire\|问卷]]，提出 *maturité internationale*。 | 没有收到可查证的回复，也未建立课程、考试或组织，属于前史而非直接制度创立。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, p. 15)]] |
 > | 德斯蒙德·科尔-贝克（Desmond Cole-Baker） | 校内发动者 | 1961 年出任[[International School of Geneva\|日内瓦国际学校]]英语部主任后，把长期设想转为教师协作和机构行动。 | 主要作用是组织和启动；后续课程、考试与治理由多人共同完成。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, p. 17)]] |
 > | [[Bob Leach\|鲍勃·利奇（Bob Leach）]] | 草根倡议者 | 组织 1962 年日内瓦会议，明确讨论“International Baccalaureate”，并取得 [[UNESCO]] 2,500 美元资助；以社会研究课程为切入口建立跨校教师网络。 | 他自称“original promoter”，彼得森同时提醒他只是众多推动者之一，不能据此视为唯一创始人。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 17–18)]] |
-> | [[Gerard Renaud\|杰拉德·雷诺（Gerard Renaud）]] | 课程总架构者 | 与范·斯梅沃德提出六学科组折中；协商把法国必修哲学转化为全体学生共同修读的知识论，连接课程广度、选择和[[Reflexivity\|反思性]]共同核心。 | 他的贡献集中于课程架构；法律组织、融资、考试实施及资格承认并非由他单独完成。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 28–30)]] |
-> | 安德烈·范·斯梅沃德（André van Smeevoorde） | 课程与考试设计者 | 与雷诺形成六学科组方案，随后担任语言科首任主考官，帮助法英课程传统进入共同考试结构。 | 是关键共同设计者，但不是整个项目的行政负责人。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 28–30)]] |
-> | [[John Goormaghtigh\|约翰·戈尔马蒂赫（John Goormaghtigh）]] | 组织奠基者 | 借助卡内基国际和平基金会欧洲中心的法律与国际网络，长期领导 [[International Schools Examination Syndicate\|ISES]]／IBO 理事会，使项目获得独立治理和连续性。 | 主要贡献在制度治理与国际协调，而不是原创课程方案。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 18–20)]] |
-> | [[Alec Peterson\|亚历克·皮特森（Alec Peterson）]] | 执行领导与制度整合者 | 1966–1967 年近一年全职领导项目，与汉森促成福特基金 300,000 美元资助，把课程、考试、试验学校、家庭风险、大学承认和持续资金整合为可检验方案。 | 他是把分散工作推向实施的核心领导者，但 IB 的设想、教师网络和部分课程结构均早于其全职介入。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 23–24)]] |
-> | 哈兰·“哈波”·汉森（Harlan “Harpo” Hanson） | 考试与筹资合作者 | 以美国大学理事会[[Advanced Placement Program\|大学先修课程]]主管的经验补足考试专业和美国大学联系，并与彼得森促成福特基金支持。 | 属于关键支持与共同实施者，而非最早倡议者。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 21–24)]] |
-> | 德斯蒙德·科尔（Desmond Cole） | 跨大西洋与开放性设计者 | 代表联合国国际学校加入项目；1967 年提出在整体文凭之外颁发单科证书，防止 IB 学生在学校内部形成封闭精英群体。 | 贡献集中于项目开放性和北美参与，不等同于课程整体架构。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 22, 30)]] |
+> | [[Gerard Renaud\|杰拉德·雷诺（Gerard Renaud）]] | 课程总架构者 | 与范·斯梅沃德提出六学科组折中；协商把法国必修哲学转化为全体学生共同修读的知识论，连接课程广度、选择和[[Reflexivity\|反思性]]共同核心。 | 他的贡献集中于课程架构；法律组织、融资、考试实施及资格承认由其他成员共同承担。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 28–30)]] |
+> | 安德烈·范·斯梅沃德（André van Smeevoorde） | 课程与考试设计者 | 与雷诺形成六学科组方案，随后担任语言科首任主考官，帮助法英课程传统进入共同考试结构。 | 属于关键共同设计者，未担任整个项目的行政负责人。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 28–30)]] |
+> | [[John Goormaghtigh\|约翰·戈尔马蒂赫（John Goormaghtigh）]] | 组织创建者 | 借助卡内基国际和平基金会欧洲中心的法律与国际网络，长期领导 [[International Schools Examination Syndicate\|ISES]]／IBO 理事会，使项目获得独立治理和连续性。 | 主要贡献集中在制度治理与国际协调层面。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 18–20)]] |
+> | [[Alec Peterson\|亚历克·皮特森（Alec Peterson）]] | 执行领导与制度整合者 | 1966–1967 年近一年全职领导项目，与汉森促成[[Ford Foundation\|福特基金]] 300,000 美元资助，把课程、考试、试验学校、家庭风险、大学承认和持续资金整合为可检验方案。 | 他是把分散工作推向实施的核心领导者，但 IB 的设想、教师网络和部分课程结构均早于其全职介入。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 23–24)]] |
+> | 哈兰·“哈波”·汉森（Harlan “Harpo” Hanson） | 考试与筹资伙伴 | 以美国大学理事会[[Advanced Placement Program\|大学先修课程]]主管的经验补足考试专业和美国大学联系，并与彼得森促成福特基金支持。 | 属于关键支持与共同实施者，而非最早倡议者。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 21–24)]] |
+> | 德斯蒙德·科尔（Desmond Cole） | 跨大西洋与开放性设计者 | 代表[[United Nations International School\|联合国国际学校]]加入项目；1967 年提出在整体文凭之外颁发单科证书，防止 IB 学生在学校内部形成封闭精英群体。 | 贡献集中于项目开放性和北美参与，不等同于课程整体架构。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 22, 30)]] |
 > | 拉尔夫·泰勒（Ralph Tyler） | 试验设计者 | 1967 年提出自 1969 年开始、为期六年、每年最多 500 人并由大学和主管机关承认的行动研究方案。 | 他设计的是验证和扩展机制，而非最初课程理念。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, p. 31)]] |
 
 ---
 
 > [!dev-timeline] [[International Baccalaureate\|国际文凭]]的起源与早期制度形成
-> - **1924–1925 — 日内瓦[[International Schools\|国际学校]]提出最早设想** [[International School of Geneva\|日内瓦国际学校]]于 1924 年为国际联盟雇员子女创办。1925 年，校长保罗·迈霍弗（Paul Meyhoffer）依治理委员会要求，向 17 位欧洲教育改革者发出[[Questionnaire\|问卷]]，试探建立“国际毕业会考”（maturité internationale）的可能性。现存材料没有记录回复；当时国际学校和[[Student Mobility|跨国学生流动]]都很少，设想未进入实施，但[[General Education\|通识教育]]与专门化教育的关系已经成为核心问题。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, p. 15)]]
+> - **1924–1925 — 日内瓦[[International Schools\|国际学校]]提出最早设想** [[International School of Geneva\|日内瓦国际学校]]于 1924 年为国际联盟雇员子女创办。1925 年，校长保罗·迈霍弗（Paul Meyhoffer）依治理委员会要求，向 17 位[[European Education|欧洲教育]]改革者发出[[Questionnaire\|问卷]]，试探建立“国际毕业会考”（maturité internationale）的可能性。现存材料没有记录回复；当时国际学校和[[Student Mobility|跨国学生流动]]都很少，设想未进入实施，但[[General Education\|通识教育]]与专门化教育的关系已经成为核心问题。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, p. 15)]]
 >
 > - **1948–1955 — 战后需求使旧设想重新出现** 1948 年，国际意识学校会议要求日内瓦国际学校恢复倡议；1951 年成立的[[International Schools Association\|国际学校协会]]（International Schools Association，ISA）为不断增加的国际学校协调共同问题；1955 年，[[EU|欧洲共同体]]学校创办者范·豪特再次向 ISA 呼吁建立国际文凭。大学入学竞争加剧，使学生必须精确准备某一国家的课程与考试，国际共同资格由理想议题转为现实需要。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 15–17)]]
 >
@@ -102,7 +107,7 @@ updated: 2026-11-11
 >
 > - **1965 — 法律组织与六学科结构成形** ISES 于 1 月依瑞士法律正式注册。3 月课程会议上，[[Gerard Renaud\|杰拉德·雷诺]]（Gerard Renaud）与法国督学安德烈·范·斯梅沃德（André van Smeevoorde）形成关键折中：学生不必修读完全相同的学科，却必须从规定学科组中选择，结构包括第一语言、第二语言、数学、社会科学、实验科学和第六组。10 月，大西洋学院与日内瓦国际学校进一步确认课程框架；与法国哲学督学的协商又把法国会考中的必修哲学转化为全体学生的[[Theory of Knowledge\|知识论]]课程。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 28–30)]]
 >
-> - **1966 — 全职领导、国际扩展与福特基金支持** 项目在人员、财务和会议效率方面经历危机后，[[Alec Peterson\|亚历克·皮特森]]（Alec Peterson）投入近一年全职工作。牛津大学与美国大学理事会的承诺帮助取得福特基金 300,000 美元资助。可行性验证被明确为五项相互依赖的任务：形成统一课程与考试、取得多国大学承认、招募试验学校、让家长愿意承担新考试风险，并保证项目不会在学生修读中途因资金枯竭而崩溃。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 23–24)]]
+> - **1966 — 全职领导、国际扩展与福特基金支持** 项目在人员、财务和会议效率方面经历危机后，[[Alec Peterson\|亚历克·皮特森]]（Alec Peterson）投入近一年全职工作。牛津大学与[[College Board|美国大学理事会]]的承诺帮助取得福特基金 300,000 美元资助。可行性验证被明确为五项相互依赖的任务：形成统一课程与考试、取得多国大学承认、招募试验学校、让家长愿意承担新考试风险，并保证项目不会在学生修读中途因资金枯竭而崩溃。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 23–24)]]
 >
 > - **1967 — 双语方案与六年试验获得国际支持** 课程、英法双语教学大纲、考试方案和试题样本在塞夫尔国际会议前完成，九所学校愿意参加实验。会议接受六学科结构、高级与辅助程度、成绩补偿原则，以及德斯蒙德·科尔提出的“整体文凭 + 单科证书”方案。拉尔夫·泰勒（Ralph Tyler）建议从 1969 年起进行六年试验，每年不超过 500 名学生，并由参与国大学和主管机关给予入学资格承认。ISES 同年采用国际文凭办公室（International Baccalaureate Office，IBO）名称。[[Argument_Peterson_1987_OpenCourt\|Peterson (1987, Ch. 2, pp. 29–31)]]
 >

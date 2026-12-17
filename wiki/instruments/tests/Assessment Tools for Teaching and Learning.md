@@ -6,7 +6,7 @@ aliases:
 summary: "新西兰教育部委托奥克兰大学 John Hattie 团队开发的中小学读写与数学标准化形成性测评与报告系统，兼具诊断学情进阶与全网行政监控双重属性"
 type: instrument
 instrument_type: test
-instrument_related_count: 33
+instrument_related_count: 34
 instrument_related_level: 3
 instrument_related_stars: "💎"
 instrument_related_color: "#dbeafe"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Public-Private Partnership]]"
   - "[[Alienation]]"
   - "[[Performance Pay]]"
+  - "[[Educational Management Organisation]]"
 related_theories:
   - "[[Panopticism]]"
 related_methods:
@@ -67,7 +68,7 @@ related_persons:
 confidence: high
 status: completed
 created: 2026-09-16
-updated: 2026-12-04
+updated: 2026-12-17
 ---
 
 ---
@@ -78,7 +79,7 @@ updated: 2026-12-04
 > - **测量目的** 官方宣称为中小学教师提供关于学生[[Academic Achievement|学业成就]]与认知进阶的诊断性证据，支持课堂目标设定、学情归因研判、校本教研以及多时点[[Learning Gain|增值评价]]；批判视角则揭示其同时具备支持管理层全网追踪教师软件使用与推行泰勒制监控的行政规训功能（[[Argument_Hattie_2005_ACER|Hattie, 2005, pp. 11, 15]]; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 28]]）。
 > - **实施方式** 基于[[Item Response Theory|项目反应理论]]（Item Response Theory, IRT）的自适应或标准化测评软件，支持教师自定义测试时长与考察模块，测试完成后系统即时自动生成多层级表现剖面图与气压计仪表盘。
 
-> [!citation-card] 哈蒂论 asTTle 形成性评价三核心问题
+> [!citation-card] [[John Hattie|哈蒂]]论 asTTle 形成性评价三核心问题
 > asTTle 模型围绕三个核心问题展开：目标通往何处？当前行进至何处？下一步走向何方？因此，目标设定至关重要，揭示当前与目标表现之间的差距以及教师如何为所有学生缩小该差距同样不可或缺。该系统使国家测评体系能够以即时方式向师生提供这些维度的证据，涵盖学生个人成就、班级表现、群组年级分布、全校分析，并与具有适当挑战性的课程材料直接链接。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 15)]]
 >
 > *“The asTTle model is based around three major questions: Where are we going? How are we going? and Where to next? Thus, target setting is critical, as is evidence of the gap between current and targeted performance, and the manner in which teachers are going to reduce this gap for all students.”*
@@ -198,7 +199,7 @@ updated: 2026-12-04
 > | [[SOLO Taxonomy]] | 概念 | 认知分级：用于刻画 asTTle 报告中个体与班级在学科知识点上的认知进阶深度。 |
 > | [[Panopticism]] | 理论 | 批判视角：揭示 asTTle v4 跨学科全网追踪架构所隐含的行政全景敞视监控逻辑。 |
 > | [[Item Response Theory]] | 方法 | 计量基础：支撑 asTTle 1,500+ 标准化题库参数标定与自适应抽题的核心心理测量模型。 |
-> | [[Cognition Education]] | 事实 | 外包运营：承接新西兰教育部 e-asTTle 日常维护与教师有偿培训的商业教育管理组织。 |
+> | [[Cognition Education]] | 事实 | 外包运营：承接新西兰教育部 e-asTTle 日常维护与教师有偿培训的商业[[Educational Management Organisation\|教育管理组织]]。 |
 > | [[Visible Learning Branding and Global Influences]] | 事实 | 商业化脉络：记录 asTTle/e-asTTle 商业化招标与 VL 全球咨询网络的制度交织。 |
 > | [[John Hattie]] | 人物 | 首席开发者：受新西兰教育部委托在奥克兰大学主持研发 asTTle 系统的核心学者。 |
 

@@ -55,10 +55,10 @@ related_instruments: []
 related_persons:
   - "[[Michael Gove]]"
   - "[[Andreas Schleicher]]"
-  - "[[Charles Taylor]]"
 related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
+  - "[[The Economist]]"
   - "[[PISA Shock in Sweden]]"
   - "[[Whole Earth Catalog]]"
   - "[[Grammar School]]"
@@ -75,7 +75,7 @@ sources:
 part_of:
 status: draft
 created: 2026-09-11
-updated: 2026-12-07
+updated: 2026-12-17
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Grey_2018_CE"
@@ -132,7 +132,7 @@ issuing_organization: ""
 > |---|---|
 > | **OECD 官方文本样本** | ① 英国国别简报（UK Country Note, OECD 2013a）；② [[PISA]] 2012 主要报告《聚焦 PISA》（PISA in Focus, PIF, OECD 2013b）；③ 专题卷二报告《通过公平追求卓越》（Excellence through Equity, OECD 2013c）；④ OECD 教育总监 Andreas Schleicher 在伦敦发布会使用的 147 张演示幻灯片。 |
 > | **政治官方文本样本** | 英国时任教育大臣 Michael Gove 于 2013 年 12 月 3 日在英国议会下议院就 2012 年 PISA 结果发表的正式声明，完整记录于《英国议会议事录》（Hansard 2013）。 |
-> | **大众媒体报道样本** | 主流全国性严肃大报（The Guardian, The Daily Telegraph, The Times, Financial Times）；主要通俗小报（Daily Mail, The Sun）；网络媒体（The Independent）；商业政经期刊（The Economist）；国家与商业广播电视机构，包括英国广播公司（British Broadcasting Corporation, BBC）、英国独立电视台（Independent Television, ITV）、第四频道新闻台（Channel 4 News）以及英国天空新闻台（Sky News）在结果发布后的即时全量报道与评论。 |
+> | **大众媒体报道样本** | 主流全国性严肃大报（The Guardian, The Daily Telegraph, The Times, Financial Times）；主要通俗小报（Daily Mail, The Sun）；网络媒体（The Independent）；商业政经期刊（[[The Economist]]）；国家与商业广播电视机构，包括英国广播公司（British Broadcasting Corporation, BBC）、英国独立电视台（Independent Television, ITV）、第四频道新闻台（Channel 4 News）以及英国天空新闻台（Sky News）在结果发布后的即时全量报道与评论。 |
 
 > [!proc] 话语与叙事分析具体操作步骤
 > 1. **文本锚定与分流提取** 归集同一时间节点发布的三方文本，分别抽取其核心事实断言、规范性判断与修辞标签。
@@ -205,7 +205,7 @@ issuing_organization: ""
 > - 学会学习、复杂思考方式与高阶协作方式
 > - 仅比中等教育多受过数年培训的普通从业者
 > - 高水平专业知识人员与[[Reflexivity\|反思性]]实践者
-> - [[Charles Taylor|泰勒]]制、层级森严的科层管理模式
+> - 泰勒制、层级森严的科层管理模式
 > - 扁平化、同行协作与专业共同体结构
 > - 主要自上而下向教育行政管理部门与官僚权威负责
 > - 主要向专业同行与多元利益相关者负责
