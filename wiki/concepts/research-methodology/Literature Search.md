@@ -721,7 +721,7 @@ updated: 2026-12-17
 > [!index-table] 开放电子书与文献
 > | 资源 | 说明 |
 > |---|---|
-> | [Anna's Archive](https://zh.annas-archive.gl) | 聚合 Z-Library、Library Genesis 等多个来源，支持 ISBN/DOI 检索 |
+> | ~~Anna's Archive~~（已关闭） | 已关闭；原聚合 Z-Library、Library Genesis 等多个来源，支持 ISBN/DOI 检索 |
 > | [Library Genesis](https://libgen.bz) | 学术书籍与论文免费资源库 |
 > | [Z-Library](https://z-library.sk) | 最大的免费电子书库之一 |
 > | [Memory of the World](https://library.memoryoftheworld.org) | 保存被遗忘和稀缺的书籍与文献 |
