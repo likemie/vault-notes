@@ -19411,7 +19411,9 @@
     "Marton & Säljö, 1976": "Marton & Säljö, 1976",
     "Marton (1981)": "Marton, 1981",
     "Marton (2006)": "Marton, 2006",
+    "Marton et al. (1996)": "Marton et al., 1996",
     "Marton et al. (2005)": "Marton et al., 2005",
+    "Marton et al., 1996": "Marton et al., 1996",
     "Marton et al., 2005": "Marton et al., 2005",
     "Marton, 1981": "Marton, 1981",
     "Marton, 2006": "Marton, 2006",
@@ -72225,7 +72227,9 @@
         "Carpenter, 2007"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/theories/learning-science-cognitive-science/Biggs's 3P Model.md"
+      ],
       "title": "A comparison of the relationships of students' self-efficacy, goal orientation, and achievement across grade levels: a meta-analysis"
     },
     "Carpentier & Unterhalter, 2011": {
@@ -137523,7 +137527,9 @@
         "Hulleman et al., 2010"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/theories/learning-science-cognitive-science/Biggs's 3P Model.md"
+      ],
       "title": "A Meta-Analytic Review of Achievement Goal Measures: Different Labels for the Same Constructs or Different Constructs with Similar Labels?"
     },
     "Hulshof & De Jong, 2006": {
@@ -177564,9 +177570,25 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education Research & Development/Argument_Biggs_1999_HERD.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
-        "wiki/concepts/learning-science-cognitive-science/Student Learning Research.md"
+        "wiki/concepts/learning-science-cognitive-science/Student Learning Research.md",
+        "wiki/persons/sweden/Ference Marton.md"
       ],
-      "title": ""
+      "title": "On qualitative differences in learning: I—Outcome and process"
+    },
+    "Marton et al., 1996": {
+      "aliases": [
+        "Marton et al., 1996",
+        "Marton et al. (1996)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Marton et al., 1996"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/sweden/Ference Marton.md"
+      ],
+      "title": "Memorizing and understanding: The keys to the paradox?"
     },
     "Marton et al., 2005": {
       "aliases": [
@@ -177579,7 +177601,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
+        "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+        "wiki/persons/sweden/Ference Marton.md"
       ],
       "title": "'Read a hundred times and the meaning will appear'. Changes in Chinese university students' views of the temporal structure of learning"
     },
@@ -177610,7 +177633,9 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md"
+        "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md",
+        "wiki/persons/sweden/Ference Marton.md",
+        "wiki/theories/learning-science-cognitive-science/Variation Theory.md"
       ],
       "title": "Sameness and difference in transfer"
     },
@@ -224228,6 +224253,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md",
+        "wiki/concepts/educational-psychology/Academic Help-Seeking.md",
         "wiki/concepts/instruction-pedagogy/Teacher Support for Students.md",
         "wiki/concepts/learning-science-cognitive-science/Learning Strategies.md",
         "wiki/theories/learning-science-cognitive-science/Hattie and Donoghue's Model of Learning.md"

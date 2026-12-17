@@ -98,7 +98,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hattie_2016_npjSL"
@@ -136,9 +136,9 @@ issuing_organization: ""
 > |----------|----------|
 > | **哈蒂与多诺霍学习模型**<br>[[Hattie and Donoghue's Model of Learning]] | 整合三类输入与产出（技能、意愿、热情）、成功标准、学习环境与三阶段五亚阶段加工过程，作为分类与解释 228 项元分析效应量差异的整体概念骨架。 |
 > | **可观察学习结果结构分类法**<br>[[SOLO Taxonomy]] | 将学习结果划分为单点结构、多点结构（[[Surface and Deep Learning\|表层学习]]）与关联结构、抽象拓展结构（深层学习与远迁移），界定不同策略所指向的认知复杂度边界（可观察学习结果结构分类法，Structure of Observed [[Learning Outcomes]], SOLO）。 |
-> | **3P 学习过程与取向**<br>[[Surface and Deep Learning]] | 援引[[John Biggs\|约翰·比格斯]]（John Biggs）在学习过程模型（Presage-Process-Product, 3P）中区分的表层、深层与成就取向（极小投入换取最大回报的策略性取向），阐明动机与策略如何共同作用于学业产出。 |
+> | **3P 学习过程与取向**<br>[[Biggs's 3P Model]] | 援引[[John Biggs\|约翰·比格斯]]（John Biggs）在学习过程模型（Presage-Process-Product, 3P）中区分的表层、深层与成就取向（极小投入换取最大回报的策略性取向），阐明动机与策略如何共同作用于学业产出。 |
 > | **存储与提取强度理论**<br>Robert A. Bjork & Elizabeth L. Bjork | 区分记忆的存储强度与提取强度，解释表层巩固阶段[[Spaced Practice\|间隔练习]]与[[Deliberate Practice\|刻意练习]]的作用机制。 |
-> | **变异理论与迁移**<br>[[Transfer Strategies]] | 援引费伦茨·马顿（Ference Marton）的迁移理论，阐明检测新旧情境的相似性与微小差异如何驱动正向远迁移。 |
+> | **变异理论与迁移**<br>[[Transfer Strategies]] | 援引[[Ference Marton\|费伦茨·马顿]]（Ference Marton）的[[Variation Theory\|变异理论]]，阐明检测新旧情境的相似性与微小差异如何驱动正向远迁移。 |
 
 > [!warrant]- 理论如何支撑论证
 > 面对 Boekaerts (1997) 划分的认知、元认知与动机三类策略以及 Dignath et al. (2008) 增补的管理策略，直接比较平均效应量会掩盖条件调节作用。[[Hattie and Donoghue's Model of Learning|哈蒂与多诺霍学习模型]]结合 SOLO 分类法与记忆的习得—巩固双过程，先构建包含输入、预学习、环境、表层、深层与迁移在内的十个模型节点，再将 228 项元分析的 301 项效应逐一归入对应节点。通过节点内与节点间的效应对比，模型把策略是否有效转化为策略在何种知识基础与认知阶段有效，进而为问题本位学习低效与[[Working Memory|工作记忆]]训练无远迁移等反常现象提供机制解释。
@@ -269,7 +269,7 @@ issuing_organization: ""
 > - **表层巩固** 重点转向通过[[Spaced Practice|间隔练习]]、[[Deliberate Practice|刻意练习]]与反馈强化记忆存储强度与提取强度，激发持续投入意愿（Bjork & Bjork, 1992; Bjork et al., 2007; von Stumm et al., 2011）。
 > - **深层习得** 具备高元认知与自我调节水平的学生如同成为自己的老师，主动监控并建构概念联系（Hattie, 2009; Pintrich, 2000; Schraw & Dennison, 1994）。
 > - **深层巩固** 通过同伴求助、课堂讨论、[[Self Explanation|自我解释]]与同伴互教等言语化过程，深层理解进一步自动化并转化为新的基础想法，开启下一轮循环（Pegg & Tall, 2010）。
-> - **迁移** 遵循费伦茨·马顿（Ference Marton, 2006）的变异理论，引导学生在面对新问题时辨识其与既往情境的相似性与微小差异，录得全模型最高的平均效应量（$d = 1.09$）。
+> - **迁移** 遵循[[Ference Marton|费伦茨·马顿]]（Ference Marton, 2006）的[[Variation Theory|变异理论]]，引导学生在面对新问题时辨识其与既往情境的相似性与微小差异，录得全模型最高的平均效应量（$d = 1.09$）。
 
 > [!matrix-table]- 表 6–11：成功标准、表层、深层与迁移阶段策略明细汇总
 > | 阶段与策略 | 元分析数 | 研究数 | 报告人数 | 推算人数 | 效应量数 | 平均效应量（$d$） |
@@ -337,7 +337,7 @@ issuing_organization: ""
 > 尽管表 7 中工作记忆训练的平均效应量达到 $d = 0.72$（一般策略训练对工作记忆任务的效应为 $d = 0.53$；Turley-Ames & Whitfield, 2003），但商业化自适应训练程序 CogMed（要求每天训练 30–40 分钟、持续 25 天）的长期效果存在显著局限。商业团队主导的 43 项研究元分析（Owen et al., 2010）报告平均效应量超过 $0.70$；然而，Melby-Lervåg and Hulme (2013) 针对 21 项长期[[Cohort Study|追踪研究]]的独立元分析显示，约 9 个月后的随访未见增益维持，且在言语能力、词语解码、算术、数学或阅读等学科测验上均无普遍化迁移证据（最严谨研究的迁移效应为零）。基于 Alloway (2006) 的课堂研究，直接减轻课堂任务的工作记忆外在负荷往往比孤立训练工作记忆更有效。
 
 > [!case] 案例二：向同伴问思路能提分，直接抄答案会拖累成绩（Ryan & Shin, 2011; Nuthall, 2007）
-> 同伴求助在表 10 中录得 $d = 0.83$，但课堂运作高度依赖[[Teacher Support for Students|教师支持]]与同伴知识质量。Nuthall (2007) 指出，缺乏引导的学生常向同伴获取错误信息且浑然不觉。Ryan and Shin (2011) 进一步区分适应性求助（adaptive help seeking，索要解释、提示或范例以促进未来独立解题）与权宜性求助（expedient help seeking，直接索要答案以敷衍任务）；追踪数据显示，青少年早期向同伴的适应性求助下降而权宜性求助上升，且权宜性求助增加与学业成绩下降显著相关。教师须主动欢迎求助并显性教授适应性求助技能，将其转化为学生自主掌握的学习能力。
+> [[Academic Help-Seeking|同伴求助]]在表 10 中录得 $d = 0.83$，但课堂运作高度依赖[[Teacher Support for Students|教师支持]]与同伴知识质量。Nuthall (2007) 指出，缺乏引导的学生常向同伴获取错误信息且浑然不觉。Ryan and Shin (2011) 进一步区分适应性求助（adaptive help seeking，索要解释、提示或范例以促进未来独立解题）与权宜性求助（expedient help seeking，直接索要答案以敷衍任务）；追踪数据显示，青少年早期向同伴的适应性求助下降而权宜性求助上升，且权宜性求助增加与学业成绩下降显著相关。教师须主动欢迎求助并显性教授适应性求助技能，将其转化为学生自主掌握的学习能力。
 
 ---
 

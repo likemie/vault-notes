@@ -27845,6 +27845,17 @@
     ]
   },
   {
+    "title": "Biggs's 3P Model",
+    "type": "theory",
+    "path": "wiki/theories/learning-science-cognitive-science/Biggs's 3P Model.md",
+    "aliases": [
+      "3P 学习过程模型",
+      "3P 模型",
+      "Presage-Process-Product Model",
+      "Biggs 3P Model"
+    ]
+  },
+  {
     "title": "Bounded Rationality",
     "type": "theory",
     "path": "wiki/theories/learning-science-cognitive-science/Bounded Rationality.md",
@@ -28031,6 +28042,15 @@
       "转型学习理论",
       "转化学习",
       "Transformative Learning"
+    ]
+  },
+  {
+    "title": "Variation Theory",
+    "type": "theory",
+    "path": "wiki/theories/learning-science-cognitive-science/Variation Theory.md",
+    "aliases": [
+      "变异理论",
+      "迁移变异理论"
     ]
   },
   {
@@ -38863,6 +38883,15 @@
       "Alfred Bernhard Nobel",
       "阿尔弗雷德·诺贝尔",
       "阿尔弗雷德·伯恩哈德·诺贝尔"
+    ]
+  },
+  {
+    "title": "Ference Marton",
+    "type": "person",
+    "path": "wiki/persons/sweden/Ference Marton.md",
+    "aliases": [
+      "Marton, F.",
+      "费伦茨·马顿"
     ]
   },
   {
