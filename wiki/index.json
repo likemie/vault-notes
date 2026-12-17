@@ -7188,6 +7188,17 @@
     ]
   },
   {
+    "title": "Natural Education",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Natural Education.md",
+    "aliases": [
+      "自然教育",
+      "消极教育",
+      "爱弥儿幻象",
+      "negative education"
+    ]
+  },
+  {
     "title": "Natural Signs vs. Arbitrary Signs",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Natural Signs vs. Arbitrary Signs.md",
@@ -45149,6 +45160,17 @@
     "subtype": "program"
   },
   {
+    "title": "2009 China Inclusive Education Conference",
+    "type": "fact",
+    "path": "wiki/facts/china/2009 China Inclusive Education Conference.md",
+    "aliases": [
+      "首届中国全纳教育大会",
+      "中国全纳教育潍坊共识和建议",
+      "Weifang Consensus on Inclusive Education"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Academic Ranking of World Universities",
     "type": "fact",
     "path": "wiki/facts/china/Academic Ranking of World Universities.md",
@@ -45997,6 +46019,17 @@
       "985 工程",
       "国家985工程",
       "World-Class University Project"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Rural Education Action Program",
+    "type": "fact",
+    "path": "wiki/facts/china/Rural Education Action Program.md",
+    "aliases": [
+      "REAP",
+      "农村教育行动计划",
+      "REAP Computer-Assisted Math Remedial Tutoring"
     ],
     "subtype": "program"
   },
@@ -50105,6 +50138,17 @@
       "一起重新构想我们的未来",
       "Reimagining our futures together: A new social contract for education",
       "UNESCO 2021 未来教育报告"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Salamanca Statement",
+    "type": "fact",
+    "path": "wiki/facts/global/Salamanca Statement.md",
+    "aliases": [
+      "萨拉曼卡宣言",
+      "Salamanca Statement and Framework for Action",
+      "特殊需要教育行动纲领"
     ],
     "subtype": "policy"
   },
@@ -61467,6 +61511,11 @@
     "path": "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Slavin_2021_ECNUROE.md"
   },
   {
+    "title": "Argument_Xie_2021_ECNUROE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+  },
+  {
     "title": "Argument_Dezhina_2022_ECO",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/ECO/Argument_Dezhina_2022_ECO.md"
@@ -61695,6 +61744,11 @@
     "title": "Argument_Song_Choi_2026_FPSYG",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Frontiers in Psychology/Argument_Song_Choi_2026_FPSYG.md"
+  },
+  {
+    "title": "Argument_Peng_2009_GEO",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
   },
   {
     "title": "Argument_Xie_Li_Huang_2021_GEO",

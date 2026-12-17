@@ -8,7 +8,7 @@ aliases:
 summary: "重新组织学校文化、制度政策与课堂教学实践以接纳并支持所有异质性学习者共同参与常态学习的教育理念与组织模式，实证证实其相比隔离式特殊学校安置具有显著正向学业增益且不损害普通学生发展。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 40
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -28,6 +28,8 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Scaffolding]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Ways of Knowing]]"
+  - "[[Multiculturalism]]"
   - "[[Ableism]]"
   - "[[Discourse]]"
   - "[[Visible Learning]]"
@@ -44,6 +46,7 @@ related_concepts:
 related_theories:
   - "[[Organizational Culture]]"
   - "[[Legitimate Peripheral Participation]]"
+  - "[[Postmodernism]]"
   - "[[Two Problematics of Educational Inclusion and Exclusion]]"
 related_methods:
   - "[[Meta-analysis]]"
@@ -51,15 +54,20 @@ related_methods:
   - "[[Meta-meta-analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Plato]]"
+  - "[[John Rawls]]"
   - "[[Hans Anand Pant]]"
   - "[[John Hattie]]"
   - "[[Klaus Zierer]]"
   - "[[Olaf Köller]]"
 related_facts:
   - "[[UNESCO]]"
+  - "[[Salamanca Statement]]"
+  - "[[2009 China Inclusive Education Conference]]"
   - "[[PISA]]"
 related_arguments:
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Peng_2009_GEO]]"
   - "[[Argument_McKnight_2020_Discourse]]"
   - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
@@ -67,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -131,8 +139,8 @@ updated: 2026-12-08
 > [!concept-proposition] 命题四｜全纳教育以关联性与多元智能超越现代理性主体的认知霸权
 > **后现代哲学转向与社会正义重构** 从教育理想的历史演进视角考察全纳教育如何突破现代主客二元对立所导致的校园排斥与社会疏离。
 
-> [!claim] 彭正梅 (2009)
-> **从主客分离的理性主体走向万物一体的全纳共同体** 近代启蒙主体将他者视为占有、衡量与控制的对象，这种非关联的认知方式在班级与学校中催生了能力、外貌与背景驱动的小集团排斥。全纳教育依托后现代主义对主客二元论的消解，放弃以单一理性为标准的精英主义，转向多元文化与多元智能，要求学校针对学习者差异重构教学与支持体系。这一转向也折射出西方社会正义观的演进，即从柏拉图的等级正义和启蒙时代的最大多数人最大利益正义，转向罗尔斯（[[John Rawls]]）“利于处境不利人群”的实质平等正义观。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
+> [!claim] [[Argument_Peng_2009_GEO|彭正梅 (2009)]]
+> **从主客分离的理性主体走向万物一体的全纳共同体** 近代启蒙主体将他者视为占有、衡量与控制的对象，这种非关联的[[Ways of Knowing|认知方式]]在班级与学校中催生了能力、外貌与背景驱动的小集团排斥。全纳教育依托[[Postmodernism|后现代主义]]对主客二元论的消解，放弃以单一理性为标准的精英主义，转向[[Multiculturalism|多元文化]]与多元智能，要求学校针对学习者差异重构教学与支持体系。这一转向也折射出西方社会正义观的演进，即从[[Plato|柏拉图]]的等级正义和启蒙时代的最大多数人最大利益正义，转向[[John Rawls|罗尔斯]]（[[John Rawls]]）“利于处境不利人群”的实质平等正义观。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 
 ---
 
@@ -147,7 +155,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 概念演变
-> - **1994 — 国际全纳教育时代开启** [[UNESCO]] 在西班牙萨拉曼卡召开世界特殊需要教育大会，通过《[[Salamanca Statement\|萨拉曼卡宣言]]》与《特殊需要教育行动纲领》，标志着特殊教育经历隔离与一体化阶段后正式迈入全纳教育时代。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
+> - **1994 — 国际全纳教育时代开启** [[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, [[UNESCO]]）在西班牙萨拉曼卡召开世界特殊需要教育大会，通过《[[Salamanca Statement\|萨拉曼卡宣言]]》与《特殊需要教育行动纲领》，标志着特殊教育经历隔离与一体化阶段后正式迈入全纳教育时代。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 > - **2005 — 范畴拓展至全纳社会** [[UNESCO]] 发布《全纳教育指南》，明确由常规体制负责教育所有适龄儿童，将关注范围扩展至受虐待儿童、难民、离乡儿童及少数派宗教与文化群体。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 > - **2009 — 中国本土共识形成** [[2009 China Inclusive Education Conference\|首届中国全纳教育大会]]在山东潍坊召开，通过《中国全纳教育潍坊共识和建议》，提出结合随班就读与民工子女就地入学推进普通学校课程与教学改革。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 

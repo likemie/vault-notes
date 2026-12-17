@@ -6,9 +6,9 @@ aliases:
 summary: "以严格实验研究有效性证据作为选择教育项目和产品核心标准的政策治理框架，强调已验证项目存量、独立证据审查与政府财政激励三者的联动循环"
 type: concept
 domain: "educational-policy-reform"
-related_count: 89
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 92
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - evidence-based-reform
@@ -52,6 +52,7 @@ related_concepts:
   - "[[Evidence-Based School Development]]"
   - "[[Selection Bias]]"
   - "[[Instrumental Rationality]]"
+  - "[[Evaluation Research]]"
 related_theories:
   - "[[Critical Realism]]"
 related_methods:
@@ -100,6 +101,7 @@ related_facts:
   - "[[ROOTS Math]]"
   - "[[Numbers Count]]"
   - "[[Comprehensive School Reform Program]]"
+  - "[[Rural Education Action Program]]"
 related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
@@ -114,9 +116,10 @@ related_arguments:
   - "[[Argument_Peterson_2016_IJRME]]"
   - "[[Argument_Wadhwa_2024_RER]]"
   - "[[Argument_Altrichter_2019_ZfB]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 status: active
 created: '2026-05-01'
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -288,6 +291,7 @@ updated: 2026-12-08
 > | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | 美国 i3/[[Education Innovation and Research\|EIR]] 资助项目（171 项）与英国 [[Education Endowment Foundation\|EEF]] 资助项目（180+ 项） | 政策项目库统计与系统评价 | 达到 [[Every Student Succeeds Act\|ESSA]] 强与中等标准的阅读与数学方案数 | 约 100 个合规方案（阅读与数学） | — | 仅涵盖达标审查的 K-12 阅读与数学方案，科学/艺术领域依然匮乏 |
 > | [[Argument_Dachet_2021_ECNUROE\|Dachet and Baye (2021)]] | 法语比利时《[[Pact for Educational Excellence\|教育卓越公约]]》证据库（70 项教育资源） | 本土证据库分类普查 | 本土因果实验方案占比 | 本土严谨实验设计仅占 3%（2 项） | — | 说明非英美国家在推进 EBR 初期面临严重的本土实验方案存量不足瓶颈 |
 > | [[Argument_Altrichter_2019_ZfB\|Altrichter et al. (2019)]] | 奥地利施泰尔马克州 362 名公立义务教育学校校长 | 问卷调查与 $k$ 均值[[Cluster Analysis\|聚类分析]]（22 项治理工具评价） | 证据本位与[[Output-Oriented Governance\|产出导向治理]]工具（标准测试、国家报告、国际比较）的校长认同比例 | 仅 27.5% 校长高度认同循证治理（[[Evidence-Based School Development\|循证学校发展]]型），多数仍倾向资源驱动（37.5%）或弱发展取向（35.0%） | [[Intraclass Correlation Coefficient\|组内相关系数]]（ICC）介于 0.09 至 0.41；[[Analysis of Variance\|方差分析]]显著 | 揭示德语区欧陆语境下证据本位治理面临一线校长的认知分化与文化惯性制约 |
+> | [[Argument_Xie_2021_ECNUROE\|Xie (2021)]] | 美国（$k = 78$，$N = 81,189$）与中国大陆（$k = 36$，$N = 13,438$）教育技术数学干预研究 | 系统综述与随机效应[[Meta-analysis\|元分析]] | 符合 12 周与基线等价标准的 RCT 数量、大样本研究比例及 2010 年后 ESSA 达标项目数 | 中国大陆仅 4 项 RCT（美国 31 项）、6 项研究 $N > 200$（美国 54 项）、仅 [[Rural Education Action Program\|REAP]] 1 个强证据项目（美国 4 个强证据与 2 个有前景项目） | — | 表明中国大陆循证教育研究在起步时间（滞后近 20 年）、随机试验供给与大样本外部效度上仍存在明显缺口 |
 
 ---
 
@@ -324,3 +328,4 @@ updated: 2026-12-08
 > - [[Argument_Pellegrini_2021_ECNUROE|Pellegrini and Vivanet (2021)]] — 剖析欧洲大陆软法协调机制下的证据知情政策路径与多语言语境张力。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 探讨三条件框架下地方可用性信息（成本、技术支持）对学区采购决策的关键影响。
 > - [[Argument_Slavin_2021_ECNUROE|Slavin et al. (2021)]] — 跨国比较视域下的中美英循证改革演进与对中国学者五类质疑的理论辨正。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 以教育技术数学干预为案例对比中美循证[[Evaluation Research|评估研究]]的质量分布与 ESSA 分级有效项目供给，剖析中国推进循证改革的方法学与制度短板。

@@ -5,23 +5,35 @@ aliases:
 summary: "Visible Learning MetaX 因素语言教学技术、数学教学技术、其他学科教学技术、阅读／读写教学技术、科学教学技术、写作教学技术的条目，归属技术、学校与校外策略 › 学科信息技术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
 type: concept
 domain: "educational-technology"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Heterogeneity]]"
+  - "[[Academic Achievement]]"
+  - "[[Variable]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
+  - "[[Prediction Interval]]"
+  - "[[Covariate Adjustment]]"
+  - "[[Random-Effects Model]]"
+  - "[[Effect Size]]"
+  - "[[Randomised Controlled Trials]]"
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-18
+---
+
 ---
 
 > [!metax-divider]
@@ -153,3 +165,19 @@ updated: 2026-10-22
 > > | Wen & Walters (2022) | Technology on writing | 20 | 1,472 | 20 | 0.56 |  |
 > > | Xu, Banerjee, et al. (2019) | Technology apps on writing | 16 | 1,110 | 21 | 1.28 |  |
 > > | Al-Wasy (2020) | Technology in EFL/ESL writing | 18 | 1,281 | 18 | 1.59 |  |
+
+> [!empirical-divider]
+
+> [!ma-table]- 一阶[[Meta-analysis\|元分析]]总体结果
+> <span class="concept-meta-analysis-table-marker" aria-hidden="true"></span>
+>
+> | 一阶元分析 | 效应值 | 95% CI | 效应指标与模型 | $k$ / $N$ | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]]与[[Prediction Interval\|预测区间]] | 关键解释边界 |
+> | --- | --- | --- | --- | --- | --- | --- | --- |
+> | [[Argument_Xie_2021_ECNUROE\|Xie (2021)]]（美国） | <span class="mx-bar ef-bar" title="SMD +0.13"><span class="b3"></span></span>+0.13 | [0.10, 0.16] | [[Covariate Adjustment\|协变量调整]]后标准化均值差（ES）；[[Random-Effects Model\|随机效应模型]] | $k = 78$ / $N = 81,189$ | K–12 教育技术项目对数学[[Academic Achievement\|学业成就]]的总体干预效应（1980–2018） | $Q = 259.21, df = 77, p < .001$（固定效应模型 $d = +0.09$） | 纳入干预时长至少 12 周且具前测等价性的实验与准实验研究；31 项 RCT 与 47 项 QED |
+> | [[Argument_Xie_2021_ECNUROE\|Xie (2021)]]（中国大陆） | <span class="mx-bar ef-bar" title="SMD +0.39"><span class="b8"></span></span>+0.39 | [0.31, 0.48] | 协[[Variable\|变量]]调整后标准化均值差（ES）；随机效应模型 | $k = 36$ / $N = 13,438$ | 中小学（1–12 年级）教育技术项目对数学学业成就的总体干预效应（1999–2018） | $Q = 114.39, df = 35, p < .001$（固定效应模型 $d = +0.25$） | 仅 4 项 RCT 且 83%（30 项）为 $N \le 200$ 的小样本研究，均值受超实现偏倚拉高 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 对比美国与中国大陆教育技术项目对数学学业成就的元分析[[Effect Size|效应量]]（+0.13 vs. +0.39），揭示中国大陆在 [[Randomised Controlled Trials|RCT]] 比例、大样本试验与同行评议发表方面的质量差距。
+

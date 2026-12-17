@@ -8,17 +8,27 @@ summary: "2009年4月在山东潍坊召开的首届中国全纳教育大会，�
 type: fact
 subtype: event
 region: china
+fact_region: "china"
+fact_kind: "event"
+fact_related_count: 4
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#fef3c7"
 tags:
   - region/china
   - theme/inclusive-education
   - theme/education-reform
-related_concepts: []
+related_concepts:
+  - "[[Inclusive Education]]"
+  - "[[International Education]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[Salamanca Statement]]"
+related_arguments:
+  - "[[Argument_Peng_2009_GEO]]"
 confidence: medium
 status: active
 created: 2026-12-18
@@ -28,12 +38,12 @@ updated: 2026-12-18
 ---
 
 > [!claim] 核心定性
-> 首届中国全纳教育大会于 2009 年 4 月在山东潍坊召开，是中国教育界系统回应国际全纳教育思潮、通过《中国全纳教育潍坊共识和建议》并将全纳理念从特殊教育拓展至普通学校课程与教学改革的标志性会议。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
+> 首届中国[[Inclusive Education|全纳教育]]大会于 2009 年 4 月在山东潍坊召开，是中国教育界系统回应国际全纳教育思潮、通过《中国全纳教育潍坊共识和建议》并将全纳理念从特殊教育拓展至普通学校课程与教学改革的标志性会议。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2009 年 4 月 24 日至 26 日，在中国山东省潍坊市举行。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 > - **核心当事主体** 由华东师范大学全纳教育研究中心主办，山东省潍坊市教育局和潍坊盲童学校承办，来自 6 省 13 市的 52 名会议代表参会。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
-> - **直接前置事件** 2008 年国务委员刘延东出席主题为“全纳教育：未来之路”的第 48 届国际教育大会，并代表中国政府发表《推进全纳教育，促进和谐世界建设》的发言与承诺。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
+> - **直接前置事件** 2008 年国务委员刘延东出席主题为“全纳教育：未来之路”的第 48 届[[International Education|国际教育]]大会，并代表中国政府发表《推进全纳教育，促进和谐世界建设》的发言与承诺。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 
 ---
 

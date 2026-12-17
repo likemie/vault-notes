@@ -4019,6 +4019,8 @@
     "Brickman, 1968": "Brickman, 1968",
     "Brickman, 1981": "Brickman, 1981",
     "Brickman, 2002": "Brickman, 2002",
+    "Bridgeland & Orszag (2013)": "Bridgeland & Orszag, 2013",
+    "Bridgeland & Orszag, 2013": "Bridgeland & Orszag, 2013",
     "Bridges (2014)": "Bridges, 2014",
     "Bridges et al. (2014)": "Bridges et al., 2014",
     "Bridges et al., 2014": "Bridges et al., 2014",
@@ -5603,6 +5605,7 @@
     "Cheng & Koh (2022)": "Cheng & Koh, 2022",
     "Cheng & Koh, 2022": "Cheng & Koh, 2022",
     "Cheng (1996)": "Cheng, 1996",
+    "Cheng (2011)": "Cheng, 2011",
     "Cheng (2019)": "Cheng, 2019",
     "Cheng et al. (2011)": "Cheng et al., 2011",
     "Cheng et al. (2013)": "Cheng et al., 2013",
@@ -5619,6 +5622,7 @@
     "Cheng et al., 2022": "Cheng et al., 2022",
     "Cheng et al., 2023": "Cheng et al., 2023",
     "Cheng, 1996": "Cheng, 1996",
+    "Cheng, 2011": "Cheng, 2011",
     "Cheng, 2019": "Cheng, 2019",
     "Chengtao & Qiufeng (2020)": "Chengtao & Qiufeng, 2020",
     "Chengtao & Qiufeng, 2020": "Chengtao & Qiufeng, 2020",
@@ -6875,6 +6879,8 @@
     "Curlette et al., 2014": "Curlette et al., 2014",
     "Curr (1994)": "Curr, 1994",
     "Curr, 1994": "Curr, 1994",
+    "Curren (2003)": "Curren, 2003",
+    "Curren, 2003": "Curren, 2003",
     "Curry & Lillis (2018)": "Curry & Lillis, 2018",
     "Curry & Lillis, 2018": "Curry & Lillis, 2018",
     "Curry (2014)": "Curry, 2014",
@@ -6975,11 +6981,13 @@
     "Dahlin & Watkins, 2000": "Dahlin & Watkins, 2000",
     "Dahrendorf (1965)": "Dahrendorf, 1965",
     "Dahrendorf, 1965": "Dahrendorf, 1965",
+    "Dai (2011)": "Dai, 2011",
     "Dai et al. (2024a)": "Dai et al., 2024a",
     "Dai et al. (2024b)": "Dai et al., 2024b",
     "Dai et al., 2024": "Dai et al., 2024a",
     "Dai et al., 2024a": "Dai et al., 2024b",
     "Dai et al., 2024b": "Dai et al., 2024b",
+    "Dai, 2011": "Dai, 2011",
     "Daily Telegraph (2016)": "Daily Telegraph, 2016",
     "Daily Telegraph, 2016": "Daily Telegraph, 2016",
     "Dakowska (2020)": "Dakowska, 2020",
@@ -9200,6 +9208,8 @@
     "Eversole, 2010": "Eversole, 2010",
     "Every-Palmer & Howick (2014)": "Every-Palmer & Howick, 2014",
     "Every-Palmer & Howick, 2014": "Every-Palmer & Howick, 2014",
+    "Evidence for ESSA (2017)": "Evidence for ESSA, 2017",
+    "Evidence for ESSA, 2017": "Evidence for ESSA, 2017",
     "Ewald Terhart (2011)": "Ewald Terhart, 2011",
     "Ewald Terhart, 2011": "Ewald Terhart, 2011",
     "Ewbank (2005)": "Ewbank, 2005",
@@ -11918,6 +11928,8 @@
     "Gudynas, 2011": "Gudynas, 2011",
     "Guenther et al. (2023)": "Guenther et al., 2023",
     "Guenther et al., 2023": "Guenther et al., 2023",
+    "Gueron & Rolston (2013)": "Gueron & Rolston, 2013",
+    "Gueron & Rolston, 2013": "Gueron & Rolston, 2013",
     "Guerra (2016)": "Guerra, 2016",
     "Guerra, 2016": "Guerra, 2016",
     "Guerrero-Sosa et al. (2025)": "Guerrero-Sosa et al., 2025",
@@ -12869,12 +12881,14 @@
     "He & Thompson, 2022": "He & Thompson, 2022",
     "He (2001)": "He, 2001",
     "He (2006)": "He, 2006",
+    "He (2015)": "He, 2015",
     "He et al. (2019)": "He et al., 2019",
     "He et al. (2024)": "He et al., 2024",
     "He et al., 2019": "He et al., 2019",
     "He et al., 2024": "He et al., 2024",
     "He, 2001": "He, 2001",
     "He, 2006": "He, 2006",
+    "He, 2015": "He, 2015",
     "Heaberlin (2000)": "Heaberlin, 2000",
     "Heaberlin, 2000": "Heaberlin, 2000",
     "Head (2008)": "Head, 2008",
@@ -17111,7 +17125,9 @@
     "Lai (2018)": "Lai, 2018",
     "Lai (2019)": "Lai, 2019",
     "Lai et al. (2014)": "Lai et al., 2014",
+    "Lai et al. (2015)": "Lai et al., 2015",
     "Lai et al., 2014": "Lai et al., 2014",
+    "Lai et al., 2015": "Lai et al., 2015",
     "Lai, 1993": "Lai, 1993",
     "Lai, 2004": "Lai, 2004",
     "Lai, 2012": "Lai, 2012",
@@ -18287,6 +18303,8 @@
     "Liu (1998)": "Liu, 1998",
     "Liu (2002)": "Liu, 2002",
     "Liu (2010)": "Liu, 2010",
+    "Liu (2012)": "Liu, 2012",
+    "Liu (2013)": "Liu, 2013",
     "Liu (2014a)": "Liu, 2014a",
     "Liu (2014b)": "Liu, 2014b",
     "Liu (2015)": "Liu, 2015",
@@ -18312,6 +18330,8 @@
     "Liu, 1998": "Liu, 1998",
     "Liu, 2002": "Liu, 2002",
     "Liu, 2010": "Liu, 2010",
+    "Liu, 2012": "Liu, 2012",
+    "Liu, 2013": "Liu, 2013",
     "Liu, 2014": "Liu, 2014a",
     "Liu, 2014a": "Liu, 2014b",
     "Liu, 2014b": "Liu, 2014b",
@@ -20310,7 +20330,9 @@
     "Meyerhöfer (2005)": "Meyerhöfer, 2005",
     "Meyerhöfer, 2005": "Meyerhöfer, 2005",
     "Meyers et al. (2012)": "Meyers et al., 2012",
+    "Meyers et al. (2016)": "Meyers et al., 2016",
     "Meyers et al., 2012": "Meyers et al., 2012",
+    "Meyers et al., 2016": "Meyers et al., 2016",
     "Mezcua-Hidalgo (2019)": "Mezcua-Hidalgo, 2019",
     "Mezcua-Hidalgo, 2019": "Mezcua-Hidalgo, 2019",
     "Mezirow (1991)": "Mezirow, 1991",
@@ -20619,6 +20641,8 @@
     "Mizala & Schneider, 2014": "Mizala & Schneider, 2014",
     "Mizruchi (1982)": "Mizruchi, 1982",
     "Mizruchi, 1982": "Mizruchi, 1982",
+    "Mo et al. (2013)": "Mo et al., 2013",
+    "Mo et al., 2013": "Mo et al., 2013",
     "MoEYS (2007)": "MoEYS, 2007",
     "MoEYS, 2007": "MoEYS, 2007",
     "MoFAIC (2020)": "MoFAIC, 2020",
@@ -22748,6 +22772,8 @@
     "Pandit, 2009": "Pandit, 2009",
     "Pane (2010)": "Pane, 2010",
     "Pane (2014)": "Pane, 2014",
+    "Pane et al. (2014)": "Pane et al., 2014",
+    "Pane et al., 2014": "Pane et al., 2014",
     "Pane, 2010": "Pane, 2010",
     "Pane, 2014": "Pane, 2014",
     "Pang & Miao (2017)": "Pang & Miao, 2017",
@@ -25319,6 +25345,8 @@
     "Rosamond, 2000": "Rosamond, 2000",
     "Rosbach et al. (2025)": "Rosbach et al., 2025",
     "Rosbach et al., 2025": "Rosbach et al., 2025",
+    "Roschelle et al. (2016)": "Roschelle et al., 2016",
+    "Roschelle et al., 2016": "Roschelle et al., 2016",
     "Rose & Eriksson-Lee (2017)": "Rose & Eriksson-Lee, 2017",
     "Rose & Eriksson-Lee, 2017": "Rose & Eriksson-Lee, 2017",
     "Rose & Lin (1984a)": "Rose & Lin, 1984a",
@@ -25364,6 +25392,8 @@
     "Rosemberg, 2011": "Rosemberg, 2011",
     "Rosemont (2012)": "Rosemont, 2012",
     "Rosemont, 2012": "Rosemont, 2012",
+    "Rosen & BeckHill (2012)": "Rosen & BeckHill, 2012",
+    "Rosen & BeckHill, 2012": "Rosen & BeckHill, 2012",
     "Rosen & Salomon (2007)": "Rosen & Salomon, 2007",
     "Rosen & Salomon, 2007": "Rosen & Salomon, 2007",
     "Rosen (2003)": "Rosen, 2003",
@@ -25681,6 +25711,8 @@
     "Ruth Benedict, 1934": "Ruth Benedict, 1934",
     "Ruth Richardson (1990)": "Ruth Richardson, 1990",
     "Ruth Richardson, 1990": "Ruth Richardson, 1990",
+    "Rutherford et al. (2014)": "Rutherford et al., 2014",
+    "Rutherford et al., 2014": "Rutherford et al., 2014",
     "Ruthven (2011)": "Ruthven, 2011",
     "Ruthven, 2011": "Ruthven, 2011",
     "Rutkowski & Rutkowski (2016)": "Rutkowski & Rutkowski, 2016",
@@ -27641,7 +27673,9 @@
     "Slavin (2004)": "Slavin, 2004",
     "Slavin (2008)": "Slavin, 2008",
     "Slavin (2009)": "Slavin, 2009",
+    "Slavin (2013)": "Slavin, 2013",
     "Slavin (2014)": "Slavin, 2014",
+    "Slavin (2017)": "Slavin, 2017",
     "Slavin (2018)": "Slavin, 2018",
     "Slavin (2020)": "Slavin, 2020",
     "Slavin et al. (2003)": "Slavin et al., 2003",
@@ -27692,7 +27726,9 @@
     "Slavin, 2004": "Slavin, 2004",
     "Slavin, 2008": "Slavin, 2008",
     "Slavin, 2009": "Slavin, 2009",
+    "Slavin, 2013": "Slavin, 2013",
     "Slavin, 2014": "Slavin, 2014",
+    "Slavin, 2017": "Slavin, 2017",
     "Slavin, 2018": "Slavin, 2018",
     "Slavin, 2020": "Slavin, 2020",
     "Sledge & Vargas (2018)": "Sledge & Vargas, 2018",
@@ -31205,6 +31241,8 @@
     "Wang & Huang, 2024": "Wang & Huang, 2024",
     "Wang & Jones (2021)": "Wang & Jones, 2021",
     "Wang & Jones, 2021": "Wang & Jones, 2021",
+    "Wang & Woodworth (2011)": "Wang & Woodworth, 2011",
+    "Wang & Woodworth, 2011": "Wang & Woodworth, 2011",
     "Wang & Wu (2023)": "Wang & Wu, 2023",
     "Wang & Wu, 2023": "Wang & Wu, 2023",
     "Wang & Zhao (2022)": "Wang & Zhao, 2022",
@@ -31553,6 +31591,8 @@
     "Wen & Hu, 2019": "Wen & Hu, 2019",
     "Wen & Walters (2022)": "Wen & Walters, 2022",
     "Wen & Walters, 2022": "Wen & Walters, 2022",
+    "Wen (2014)": "Wen, 2014",
+    "Wen, 2014": "Wen, 2014",
     "Wenden (1991)": "Wenden, 1991",
     "Wenden, 1991": "Wenden, 1991",
     "Wendt (1999)": "Wendt, 1999",
@@ -32440,6 +32480,8 @@
     "Xiong et al. (2023)": "Xiong et al., 2023",
     "Xiong et al., 2023": "Xiong et al., 2023",
     "Xiong, 2020": "Xiong, 2020",
+    "Xu & Wang (2004)": "Xu & Wang, 2004",
+    "Xu & Wang, 2004": "Xu & Wang, 2004",
     "Xu (2017)": "Xu, 2017",
     "Xu (2021)": "Xu, 2021",
     "Xu (2025)": "Xu, 2025",
@@ -32779,9 +32821,11 @@
     "Yu, 2021c": "Yu, 2021c",
     "Yu, 2022": "Yu, 2022",
     "Yu, 2024": "Yu, 2024",
+    "Yuan (2012)": "Yuan, 2012",
     "Yuan (2017)": "Yuan, 2017",
     "Yuan et al. (2016)": "Yuan et al., 2016",
     "Yuan et al., 2016": "Yuan et al., 2016",
+    "Yuan, 2012": "Yuan, 2012",
     "Yuan, 2017": "Yuan, 2017",
     "Yuankai (2006)": "Yuankai, 2006",
     "Yuankai, 2006": "Yuankai, 2006",
@@ -32992,6 +33036,7 @@
     "Zheng & Tok, 2007": "Zheng & Tok, 2007",
     "Zheng & Zhang (2012)": "Zheng & Zhang, 2012",
     "Zheng & Zhang, 2012": "Zheng & Zhang, 2012",
+    "Zheng (2014)": "Zheng, 2014",
     "Zheng (2016)": "Zheng, 2016",
     "Zheng (2023)": "Zheng, 2023",
     "Zheng et al. (2013)": "Zheng et al., 2013",
@@ -33013,6 +33058,7 @@
     "Zheng et al., 2022": "Zheng et al., 2022",
     "Zheng et al., 2023": "Zheng et al., 2023",
     "Zheng et al., 2024": "Zheng et al., 2024",
+    "Zheng, 2014": "Zheng, 2014",
     "Zheng, 2016": "Zheng, 2016",
     "Zheng, 2023": "Zheng, 2023",
     "Zhexenova et al. (2020)": "Zhexenova et al., 2020",
@@ -33487,6 +33533,10 @@
     "卢曼, 2012": "卢曼, 2012",
     "卢曼与肖尔 (1979)": "卢曼与肖尔, 1979",
     "卢曼与肖尔, 1979": "卢曼与肖尔, 1979",
+    "卢梭 (1963)": "卢梭, 1963",
+    "卢梭 (2007)": "卢梭, 2007",
+    "卢梭, 1963": "卢梭, 1963",
+    "卢梭, 2007": "卢梭, 2007",
     "厄尔克斯 (1991)": "厄尔克斯, 1991",
     "厄尔克斯, 1991": "厄尔克斯, 1991",
     "发布了 (2006)": "发布了, 2006",
@@ -33609,6 +33659,8 @@
     "尼尔森等 (2021)": "尼尔森等, 2021",
     "尼尔森等, 2021": "尼尔森等, 2021",
     "尼尔森等, 2021a": "尼尔森等, 2021",
+    "尼采 (2007)": "尼采, 2007",
+    "尼采, 2007": "尼采, 2007",
     "尽管哈蒂 (2010)": "尽管哈蒂, 2010",
     "尽管哈蒂, 2010": "尽管哈蒂, 2010",
     "屈丽娟与代玉文 (2024)": "屈丽娟与代玉文, 2024",
@@ -33645,7 +33697,9 @@
     "库恩, 1962": "库恩, 1962",
     "库珀与施里弗 (1957)": "库珀与施里弗, 1957",
     "库珀与施里弗, 1957": "库珀与施里弗, 1957",
+    "康德 (1997)": "康德, 1997",
     "康德 (2005)": "康德, 2005",
+    "康德, 1997": "康德, 1997",
     "康德, 2005": "康德, 2005",
     "廖青 (2019)": "廖青, 2019",
     "廖青, 2019": "廖青, 2019",
@@ -33857,7 +33911,11 @@
     "李路路等 (2002)": "李路路等, 2002",
     "李路路等, 2002": "李路路等, 2002",
     "杜威 (1907)": "杜威, 1907",
+    "杜威 (2005)": "杜威, 2005",
+    "杜威 (2009)": "杜威, 2009",
     "杜威, 1907": "杜威, 1907",
+    "杜威, 2005": "杜威, 2005",
+    "杜威, 2009": "杜威, 2009",
     "杨善华和孙飞宇 (2005)": "杨善华和孙飞宇, 2005",
     "杨善华和孙飞宇, 2005": "杨善华和孙飞宇, 2005",
     "杨小微等 (2019)": "杨小微等, 2019",
@@ -33866,6 +33924,8 @@
     "杨振东等, 2019": "杨振东等, 2019",
     "杨深坑 (2009)": "杨深坑, 2009",
     "杨深坑, 2009": "杨深坑, 2009",
+    "柏拉图 (1995)": "柏拉图, 1995",
+    "柏拉图, 1995": "柏拉图, 1995",
     "柳学智 (1991)": "柳学智, 1991",
     "柳学智, 1991": "柳学智, 1991",
     "核心主张 (2015)": "核心主张, 2015",
@@ -33890,6 +33950,8 @@
     "桑迪福德, 1918": "桑迪福德, 1918",
     "梁荣华和贾瑞棋 (2025)": "梁荣华和贾瑞棋, 2025",
     "梁荣华和贾瑞棋, 2025": "梁荣华和贾瑞棋, 2025",
+    "梅因 (1996)": "梅因, 1996",
+    "梅因, 1996": "梅因, 1996",
     "樊小书 (2016)": "樊小书, 2016",
     "樊小书, 2016": "樊小书, 2016",
     "欧盟 (2009)": "欧盟, 2009",
@@ -34001,6 +34063,8 @@
     "程猛和康永久, 2016": "程猛和康永久, 2016",
     "程飞亚 (2025)": "程飞亚, 2025",
     "程飞亚, 2025": "程飞亚, 2025",
+    "童世骏 (2007)": "童世骏, 2007",
+    "童世骏, 2007": "童世骏, 2007",
     "第五阶段 (2023)": "第五阶段, 2023",
     "第五阶段, 2023": "第五阶段, 2023",
     "等人 (1958)": "等人, 1958",
@@ -34237,6 +34301,8 @@
     "鲍格丹与比克连, 1992": "鲍格丹与比克连, 1992",
     "黄小洲 (2023)": "黄小洲, 2023",
     "黄小洲, 2023": "黄小洲, 2023",
+    "黄志成 (2008)": "黄志成, 2008",
+    "黄志成, 2008": "黄志成, 2008",
     "默里 (2002)": "默里, 2002",
     "默里, 2002": "默里, 2002"
   },
@@ -64153,6 +64219,21 @@
       "seen_in": [],
       "title": "Effects of a joint book reading strategy on Even Start"
     },
+    "Bridgeland & Orszag, 2013": {
+      "aliases": [
+        "Bridgeland & Orszag, 2013",
+        "Bridgeland & Orszag (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bridgeland & Orszag, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
     "Bridges et al., 2014": {
       "aliases": [
         "Bridges et al., 2014",
@@ -75943,6 +76024,21 @@
       ],
       "title": "Excellence in education: Is it culture-free?"
     },
+    "Cheng, 2011": {
+      "aliases": [
+        "Cheng, 2011",
+        "Cheng (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cheng, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
     "Cheng, 2019": {
       "aliases": [
         "Cheng, 2019",
@@ -76168,6 +76264,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
         "wiki/arguments/journal-articles/Educational Research Review/Argument_Chen_Cheung_2025_ERR.md",
         "wiki/concepts/educational-technology/Marginal Gains Hypothesis.md",
         "wiki/persons/us/Robert Slavin.md"
@@ -76219,6 +76316,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Edovald_Nevill_2021_ECNUROE.md",
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Simpson_2019_ERE.md",
         "wiki/concepts/educational-policy-reform/Evaluator Independence.md",
         "wiki/concepts/research-methodology/Floor and Ceiling Effects.md",
@@ -85186,6 +85284,21 @@
       ],
       "title": ""
     },
+    "Curren, 2003": {
+      "aliases": [
+        "Curren, 2003",
+        "Curren (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Curren, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
+      ],
+      "title": "A companion to the philosophy of education"
+    },
     "Curry & Lillis, 2018": {
       "aliases": [
         "Curry & Lillis, 2018",
@@ -85962,6 +86075,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effects of artificial intelligence-powered virtual agents on learning outcomes in computer-based simulations: A meta-analysis."
+    },
+    "Dai, 2011": {
+      "aliases": [
+        "Dai, 2011",
+        "Dai (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dai, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
     },
     "Daily Telegraph, 2016": {
       "aliases": [
@@ -102404,6 +102532,21 @@
       ],
       "title": "How evidence-based medicine is failing due to biased trials and selective publication"
     },
+    "Evidence for ESSA, 2017": {
+      "aliases": [
+        "Evidence for ESSA, 2017",
+        "Evidence for ESSA (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Evidence for ESSA, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
     "Ewald Terhart, 2011": {
       "aliases": [
         "Ewald Terhart, 2011",
@@ -112583,7 +112726,9 @@
         "Gao, 2013"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
       "title": "Video game-based exercise, Latino children's physical health, and academic achievement"
     },
     "Gao, 2023": {
@@ -122494,6 +122639,21 @@
       ],
       "title": ""
     },
+    "Gueron & Rolston, 2013": {
+      "aliases": [
+        "Gueron & Rolston, 2013",
+        "Gueron & Rolston (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gueron & Rolston, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
     "Guerra, 2016": {
       "aliases": [
         "Guerra, 2016",
@@ -129756,6 +129916,21 @@
         "wiki/arguments/journal-articles/International Journal of Educational Development/Argument_Nordtveit_2011_IJED.md"
       ],
       "title": "Educational exchange and cooperation between China and Africa"
+    },
+    "He, 2015": {
+      "aliases": [
+        "He, 2015",
+        "He (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "He, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
     },
     "Heaberlin, 2000": {
       "aliases": [
@@ -160683,6 +160858,22 @@
       ],
       "title": ""
     },
+    "Lai et al., 2015": {
+      "aliases": [
+        "Lai et al., 2015",
+        "Lai et al. (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lai et al., 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/facts/china/Rural Education Action Program.md"
+      ],
+      "title": ""
+    },
     "Lai, 1993": {
       "aliases": [
         "Lai, 1993",
@@ -169505,6 +169696,36 @@
       "isbn": "",
       "seen_in": [],
       "title": "Metacognitive strategy training and Chinee EFL learner's writing."
+    },
+    "Liu, 2012": {
+      "aliases": [
+        "Liu, 2012",
+        "Liu (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Liu, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
+    "Liu, 2013": {
+      "aliases": [
+        "Liu, 2013",
+        "Liu (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Liu, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
     },
     "Liu, 2014a": {
       "aliases": [
@@ -184149,6 +184370,21 @@
       ],
       "title": "The quality implementation framework: A synthesis of critical steps in the implementation process"
     },
+    "Meyers et al., 2016": {
+      "aliases": [
+        "Meyers et al., 2016",
+        "Meyers et al. (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Meyers et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
     "Mezcua-Hidalgo, 2019": {
       "aliases": [
         "Mezcua-Hidalgo, 2019",
@@ -186439,6 +186675,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Co-affiliation.md"
+      ],
+      "title": ""
+    },
+    "Mo et al., 2013": {
+      "aliases": [
+        "Mo et al., 2013",
+        "Mo et al. (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mo et al., 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/facts/china/Rural Education Action Program.md"
       ],
       "title": ""
     },
@@ -202239,6 +202491,21 @@
       ],
       "title": "Leading internationalization"
     },
+    "Pane et al., 2014": {
+      "aliases": [
+        "Pane et al., 2014",
+        "Pane et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pane et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
     "Pane, 2010": {
       "aliases": [
         "Pane, 2010",
@@ -205100,7 +205367,9 @@
         "Pellegrini et al., 2018"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
       "title": "Effective programs in elementary mathematics: A best-evidence synthesis."
     },
     "Pellegrini, 1982": {
@@ -221319,6 +221588,21 @@
       ],
       "title": ""
     },
+    "Roschelle et al., 2016": {
+      "aliases": [
+        "Roschelle et al., 2016",
+        "Roschelle et al. (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Roschelle et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
     "Rose & Eriksson-Lee, 2017": {
       "aliases": [
         "Rose & Eriksson-Lee, 2017",
@@ -221672,6 +221956,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/chinese-philosophy/Junzi.md"
+      ],
+      "title": ""
+    },
+    "Rosen & BeckHill, 2012": {
+      "aliases": [
+        "Rosen & BeckHill, 2012",
+        "Rosen & BeckHill (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rosen & BeckHill, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
       "title": ""
     },
@@ -224026,6 +224325,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Effective Teaching.md"
+      ],
+      "title": ""
+    },
+    "Rutherford et al., 2014": {
+      "aliases": [
+        "Rutherford et al., 2014",
+        "Rutherford et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rutherford et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
       "title": ""
     },
@@ -238874,6 +239188,21 @@
       "seen_in": [],
       "title": "The Reading Edge  a randomized evaluation of a middle school cooperative reading program"
     },
+    "Slavin, 2013": {
+      "aliases": [
+        "Slavin, 2013",
+        "Slavin (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Slavin, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
     "Slavin, 2014": {
       "aliases": [
         "Slavin, 2014",
@@ -238887,6 +239216,21 @@
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Cooperative Learning.md",
         "wiki/persons/us/Mark Schneider.md"
+      ],
+      "title": ""
+    },
+    "Slavin, 2017": {
+      "aliases": [
+        "Slavin, 2017",
+        "Slavin (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Slavin, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
       "title": ""
     },
@@ -238917,7 +239261,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Cheung_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Cheung_2021_ECNUROE.md",
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
       "title": ""
     },
@@ -264591,6 +264936,21 @@
       ],
       "title": "Competing Institutional Logics of Academic Personnel System Reforms in Leading Chinese Universities"
     },
+    "Wang & Woodworth, 2011": {
+      "aliases": [
+        "Wang & Woodworth, 2011",
+        "Wang & Woodworth (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wang & Woodworth, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
     "Wang & Wu, 2023": {
       "aliases": [
         "Wang & Wu, 2023",
@@ -267111,6 +267471,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The impact of technology on students' writing performances in elementary classrooms: A meta-analysis."
+    },
+    "Wen, 2014": {
+      "aliases": [
+        "Wen, 2014",
+        "Wen (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wen, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
     },
     "Wenden, 1991": {
       "aliases": [
@@ -273377,7 +273752,9 @@
         "Xie et al., 2020"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
       "title": "The effects of computer-assisted instruction on mathematics achievement in mainland China: A meta-analysis"
     },
     "Xie et al., 2022a": {
@@ -273608,6 +273985,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A Meta-analysis on the Effects of Vocabulary Instruction for English Learners"
+    },
+    "Xu & Wang, 2004": {
+      "aliases": [
+        "Xu & Wang, 2004",
+        "Xu & Wang (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Xu & Wang, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
     },
     "Xu et al., 2019a": {
       "aliases": [
@@ -276011,6 +276403,21 @@
       ],
       "title": ""
     },
+    "Yuan, 2012": {
+      "aliases": [
+        "Yuan, 2012",
+        "Yuan (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Yuan, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
     "Yuan, 2017": {
       "aliases": [
         "Yuan, 2017",
@@ -277215,7 +277622,9 @@
         "Zhang, 2017"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
       "title": "Evaluating an Intelligent Tutoring System for Personalized Math Teaching"
     },
     "Zhang, 2018": {
@@ -277614,6 +278023,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Intelligence/Argument_Zhao_2025_JIntell.md"
+      ],
+      "title": ""
+    },
+    "Zheng, 2014": {
+      "aliases": [
+        "Zheng, 2014",
+        "Zheng (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Zheng, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
       "title": ""
     },
@@ -281038,6 +281462,37 @@
       ],
       "title": ""
     },
+    "卢梭, 1963": {
+      "aliases": [
+        "卢梭, 1963",
+        "卢梭 (1963)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "卢梭, 1963"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
+      ],
+      "title": "论科学和艺术"
+    },
+    "卢梭, 2007": {
+      "aliases": [
+        "卢梭, 2007",
+        "卢梭 (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "卢梭, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md",
+        "wiki/concepts/educational-philosophy/Natural Education.md"
+      ],
+      "title": "爱弥儿"
+    },
     "厄尔克斯, 1991": {
       "aliases": [
         "厄尔克斯, 1991",
@@ -281933,6 +282388,21 @@
       ],
       "title": ""
     },
+    "尼采, 2007": {
+      "aliases": [
+        "尼采, 2007",
+        "尼采 (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "尼采, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
+      ],
+      "title": "不合时宜的沉思"
+    },
     "尽管哈蒂, 2010": {
       "aliases": [
         "尽管哈蒂, 2010",
@@ -282211,6 +282681,21 @@
         "wiki/concepts/science-policy/Sleeping Beauty in Science.md"
       ],
       "title": ""
+    },
+    "康德, 1997": {
+      "aliases": [
+        "康德, 1997",
+        "康德 (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "康德, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
+      ],
+      "title": "历史理性批判文集"
     },
     "康德, 2005": {
       "aliases": [
@@ -283799,6 +284284,36 @@
       ],
       "title": ""
     },
+    "杜威, 2005": {
+      "aliases": [
+        "杜威, 2005",
+        "杜威 (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "杜威, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
+      ],
+      "title": "杜威五大讲演"
+    },
+    "杜威, 2009": {
+      "aliases": [
+        "杜威, 2009",
+        "杜威 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "杜威, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
+      ],
+      "title": "民主·经验·教育"
+    },
     "杨善华和孙飞宇, 2005": {
       "aliases": [
         "杨善华和孙飞宇, 2005",
@@ -283858,6 +284373,21 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": "比较教育的意义、目的、研究类型与方法策略"
+    },
+    "柏拉图, 1995": {
+      "aliases": [
+        "柏拉图, 1995",
+        "柏拉图 (1995)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "柏拉图, 1995"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
+      ],
+      "title": "理想国"
     },
     "柳学智, 1991": {
       "aliases": [
@@ -284039,6 +284569,21 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "社会科学、政策与政治:对《科尔曼报告》的批判史研究"
+    },
+    "梅因, 1996": {
+      "aliases": [
+        "梅因, 1996",
+        "梅因 (1996)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "梅因, 1996"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
+      ],
+      "title": "古代法"
     },
     "樊小书, 2016": {
       "aliases": [
@@ -284876,6 +285421,21 @@
         "wiki/facts/uk/Cavendish Laboratory.md"
       ],
       "title": ""
+    },
+    "童世骏, 2007": {
+      "aliases": [
+        "童世骏, 2007",
+        "童世骏 (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "童世骏, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
+      ],
+      "title": "批判与实践:论哈贝马斯的批判理论"
     },
     "第五阶段, 2023": {
       "aliases": [
@@ -286650,6 +287210,22 @@
         "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
       ],
       "title": "狄尔泰的新浪漫主义美学论纲"
+    },
+    "黄志成, 2008": {
+      "aliases": [
+        "黄志成, 2008",
+        "黄志成 (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "黄志成, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md",
+        "wiki/facts/global/Salamanca Statement.md"
+      ],
+      "title": "世界教育思潮"
     },
     "默里, 2002": {
       "aliases": [
