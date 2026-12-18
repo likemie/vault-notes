@@ -1,0 +1,762 @@
+[p. 104]
+
+CHAPTER 5
+
+
+
+
+   104
+
+[p. 105]
+
+ The Rabbit Hole of Visible Learning
+            Invisible Side Effects Lurk Ahead
+
+“It is perhaps education’s equivalent to the search for the Holy
+Grail—or the answer to life, the universe and everything,” reported
+Warwick Mansell in the 100-year-old, UK-based education
+magazine Times Education Supplement, or TES, in 2008.
+“Grappled with by teachers and educationists for millennia, the
+perennial question goes a bit like this: if you could change one
+thing about the way our schooling system is run, what would it
+be?” continued Mansell. “Now, what is believed to be the largest
+ever educational research study—covering more than 80 million
+pupils and bringing together more than 50,000 smaller studies—
+has come up with the answer.”
+    The Holy Grail of teaching that Mansell wrote about is a book
+called Visible Learning: A Synthesis of over 800 Meta-Analyses
+Relating to Achievement, authored by John Hattie (2008), an
+education professor at the University of Auckland in New Zealand
+at the time. The book reports results of Hattie’s synthesis of more
+than 800 meta-analyses of studies related to student
+achievement. Although Hattie stated in the book that he wanted to
+give “an explanatory story, not a ‘what works’ recipe” (p. 3), the
+book turns out, or at least is perceived by many readers, to be a
+list of what works or what works best in education (Bergeron,
+2017).
+    Basically, Hattie conducted a meta-analysis of other meta-
+analytical studies, a meta-meta-analysis in a sense. A meta-
+analysis is essentially a statistical approach to combining the
+results of many studies. It has been used in many fields as a way
+to come to some common truth that all existing scientific evidence
+supports. Hattie’s synthesis resulted in a list of more than 130
+influences that affect student achievement. He calculated the
+effect sizes for each and found that the average effect size of all
+interventions was 0.4; he used this “hinge point” to judge the
+effectiveness of the influences. He rank-ordered the influences
+
+
+
+                               105
+
+[p. 106]
+
+according to their effective sizes, resulting in a list of what works
+best or better in education.
+    Hattie continued his line of work and published his updated
+findings in his 2012 book Visible Learning for Teachers:
+Maximizing Impact on Learning and his article “The Applicability of
+Visible Learning to Higher Education” (2015). The list of factors
+was expanded from the original 138 to 150 and then to 195 in his
+2015 article. Hattie arranged the factors into six areas: the
+student, the home, the school, the curricula, the teacher, and
+teaching and learning approaches. But since he was not
+interested in “what cannot be influenced in schools” (Hattie, 2008,
+p. viii), his book is about what schools and teachers can do to help
+students learn.
+    Out of the six areas examined by Hattie, the teacher has the
+greatest effect. The three most effective factors are (1) self-
+reported grades, (2) Piagetian programs, and (3) providing
+formative evaluation. The factors that have weak effects are (1)
+multi-grade/age classes, (2) student control over learning, and (3)
+open versus traditional teaching. The ones that show the most
+negative and disabling effects are (1) retention, (2) television, and
+(3) familial mobility (relocation). Interested readers can check out
+the list of influences and their effect sizes at the Visible Learning
+website             (visible-learning.org/nvd3/visualize/hattie-ranking-
+interactive-2009-2011-2015.html).
+    This list of influences and their effect sizes are in essence the
+Holy Grail of teaching, the answer to what works in teaching and
+learning referred to by Warwick Mansell in the 2008 TES article. In
+a field that believes in panacea, Hattie’s work, with lots of
+numbers, simple answers to complex problems, and impressive
+presentations, was exactly what education policymakers, school
+leaders, and practitioners had been looking for. As a result, Visible
+Learning spread like wildfire globally. John Hattie and his visible
+learning have been embraced by policymakers and practitioners
+around the world. “He is not the messiah,” wrote Darren Evans
+(2012) in TES, the publication that 4 years earlier had called
+Visible Learning education’s Holy Grail, “but for many policy
+makers he comes close. John Hattie, possibly the world’s most
+influential education academic, has the ear of governments
+everywhere.”
+
+
+
+                                 106
+
+[p. 107]
+
+               Visible Learning spread like wildfire
+               globally.
+
+    Of course, Hattie and his work have not been without critics.
+On the contrary, Hattie as an academic and Visible Learning as an
+influential scholarly product have been criticized from different
+angles (Bergeron, 2017; Brown, 2013; Snook, O’Neill, Clark,
+O’Neill, & Openshaw, 2009; Terhart, 2011). The most serious and
+damaging criticism concerns the approach Hattie used to arrive at
+his conclusions. For example, Neil Brown, a computing education
+researcher at King’s College London, pointed out many
+methodological flaws in Hattie’s effect sizes. Brown (2013)
+charged that Hattie’s averaging and comparison of effect sizes
+across different studies and interventions were inappropriate,
+essentially confusing apples and oranges. Ewald Terhart (2011), a
+professor at the University of Münster in Germany, reviewed
+Hattie’s work and concluded: “It is obvious that Hattie in fact has
+not found the Holy Grail of research on schooling, teaching, and
+teachers” (p. 436).
+    It gets worse. Pierre-Jérôme Bergeron, a Canadian statistician
+at the University of Ottawa, charged Hattie with practicing
+pseudoscience. In an article titled “How to Engage in
+Pseudoscience with Real Data: A Criticism of John Hattie’s
+Arguments in Visible Learning from the Perspective of a
+Statistician,” Bergeron (2017) pointed out a number of
+methodological errors that threaten the foundation of Hattie’s
+conclusions. For example, Bergeron asserts: “Hattie’s method is
+not statistically sophisticated”; “he … is capable of using a formula
+that converts a correlation into Cohen’s d … , without
+understanding the prerequisites for this type of conversion to be
+valid. He is guilty of many errors.” After explaining Hattie’s
+statistical errors in detail, Bergeron concludes: “It is clear that
+John Hattie and his team have neither the knowledge nor the
+competencies required to conduct valid statistical analyses. No
+one should replicate this methodology because we must never
+accept pseudoscience” (Bergeron, 2017).
+
+               Serious damaging criticism concerns
+               the approachHattie used to arrive at
+               his conclusions.
+
+
+                                107
+
+[p. 108]
+
+                 Widespread and possibly growing
+                 influence over education policies and
+                 practices around the world is cause
+                 for attention to a bigger problem: side
+                 effects.
+
+    Whether Hattie’s Visible Learning is education’s Holy Grail or
+pseudoscience is certainly a very important issue toexplore. But
+the already widespread and possibly growing influence over
+education policies and practices around the world is cause for
+attention to a bigger problem: side effects on educational
+outcomes besides student achievement. Hattie (2008) made it
+clear that his review was concerned only with student
+achievement, and education should have many outcomes:
+   It is important from the start to note at least two critical codicils. Of
+   course, there are many outcomes of schooling, such as attitudes,
+   physical outcomes, belongingness, respect, citizenship, and the love of
+   learning. This book focuses on student achievement, and that is a
+   limitation of this review. (p. 6)
+
+                 Hattie … made it clear that his review
+                 was concerned only with student
+                 achievement, and education should
+                 have many outcomes.
+
+    In other words, the effects of Hattie’s list of factors, regardless
+of their validity, are effects on academic outcomes only. The
+effects on other educational outcomes were not studied. Thus, we
+have no idea whether the factors Hattie found to have large
+positive effects on achievement may negatively affect other
+outcomes, such as love of learning, or whether the ones Hattie
+found to have a negative effect on achievement actually may
+positively affect other outcomes, such as belongingness and
+citizenship.
+    However, policymakers and practitioners seem to have missed
+Hattie’s disclaimer. They have equated Visible Learning, which is
+about only one outcome, with the entire education experience,
+which must achieve many outcomes, without any concern about
+the adverse side effects Visible Learning can have on other
+outcomes. But side effects are inevitable.
+
+
+                                     108
+
+[p. 109]
+
+               Policymakers and practitioners seem
+               to have missed Hattie’s disclaimer.
+
+               MANY EDUCATIONAL OUTCOMES
+
+Schools are charged with the responsibility for cultivating qualities
+deemed valuable for successful functioning in a society. What is
+considered valuable and desirable, of course, varies a great deal
+across societies, but it is hard to believe that any modern society
+would believe that only one single quality was worth cultivating.
+There is no education system in the world that teaches only one
+subject, for example. Typically, modern schools teach a range of
+core subjects, such as civics, math, science, language, social
+sciences, and humanities. Additionally, they generally include
+other subjects, such as arts, music, physical education,
+technology/computers, economics, and so on. These academic
+courses include both content and skills often prescribed in some
+form of curriculum by a system. Schools thus are held
+accountable to ensure that their students master the prescribed
+content and skills. While schools often have been explicitly held
+accountable for academic outcomes, they also have been,
+sometimes maybe implicitly, asked to positively affect, or at least
+not hurt, other outcomes, such as social–emotional well-being and
+physical fitness.
+    Moreover, recent societal changes have prompted calls for
+schools to expand the definition of explicit educational outcomes
+to include the development of qualities beyond learning traditional
+academic content knowledge. For example, the definition of
+college and career readiness, a generally accepted goal for
+today’s schools in the United States, includes five categories: (1)
+academic knowledge, (2) critical thinking/problem solving, (3)
+social    and     emotional     learning,    collaboration,  and/or
+communication, (4) grit/resilience/perseverance, and (5)
+citizenship and/or community involvement (Mishkind, 2014). The
+Partnership for 21st Century Skills (2007) has convinced many
+schools and policymakers of the importance of the 4Cs—
+communication, collaboration, critical thinking, and creativity.
+Personal qualities also have been advocated as essential
+(Duckworth & Yeager, 2015). Other outcomes have been
+suggested as well: innovation (Wagner, 2008, 2012),
+
+
+                                109
+
+[p. 110]
+
+entrepreneurship (Aspen Institute, 2012; Zhao, 2006, 2012a), the
+ability to creatively respond to uncertainty (Beghetto, 2017), a
+growth mindset (Dweck, 2006), and social–emotional competency
+(Wentzel, 1991).
+    These are all valuable and desirable outcomes. There are
+compelling reasons behind all the existing and proposed
+knowledge, skills, abilities, attitudes, and capacities. All students
+should be equipped with them. But there are big questions. Can
+all students be equipped with them? Can they all acquire them at
+the same pace? Can a policy or practice lead to positive effects
+on all of them equally and simultaneously? This is dependent on
+the nature of the relationship among the many outcomes.
+
+                 AN ECOLOGICAL METAPHOR
+The assumption that educational interventions can benefit and
+hurt, just like medical interventions, is based not only on emerging
+evidence but also on the logical analysis of the nature of
+relationships among different outcomes. Ecology provides a
+useful framework for understanding the relationships among the
+different outcomes. Ecologists have identified five important types
+of interactions between two organisms: (1) competition—both
+organisms have some kind of negative effect on each other; (2)
+predation—positive for one (the predator) and negative for the
+other (the prey); (3) parasitism—negative for one (the host) and
+positive for the other (the parasite); (4) commensalism—positive
+for one (the commensal) and no effect on the other; and (5)
+mutualism—positive for both (Odum, 1997).
+    Without pushing the ecological metaphor too far, we can
+imagine individual students as an ecosystem in which the different
+qualities interact with one another as organisms do. The different
+qualities (intended outcomes) can be imagined to have types of
+relationships similar to those of living organisms in an ecosystem.
+There are perhaps four types of relationships that exist among the
+different educational outcomes or intended qualities.
+
+Competition
+Two outcomes compete with each other for resources. In an
+ecosystem, lizards and frogs are in competition because they both
+
+
+                                110
+
+[p. 111]
+
+eat small insects. This is a win–lose relationship. This relationship
+exists among educational outcomes all the time. For example,
+different subjects are in constant competition for time and other
+instructional resources, as well as students’ attention. A student
+cannot simultaneously devote time to music and math because
+time is a constant. For the same reason, a school cannot possibly
+increase time for math or reading without taking time away from
+other activities. Increasing time for one subject necessarily
+reduces time for other subjects. As evidenced in the effect of
+NCLB, schools increased time for math and reading, but they had
+to take time away from other subjects and activities, such as
+social studies, science, arts, music, and even recess.
+
+Predation
+Desired outcomes also can have a predatory relationship. In
+ecosystems, a predatory relationship is one in which the growth of
+the predator relies on the disappearance of the prey. This is also a
+win–lose relationship. For instance, different birds gain energy by
+eating earthworms, insects, or fish. A predatory relationship exists
+among educational outcomes because the growth of some
+outcomes depends on the decrease of others. For example, an
+increased level of obedience and compliance relies on a reduction
+in willingness to question the status quo and authority or to
+express one’s own thoughts and opinions. An individual cannot be
+compliant and creative at the same time. Academic performance
+typically reflects one’s willingness to follow instructions and
+provide predetermined answers, while creativity reflects more
+one’s confidence and courage to question the status quo and
+express one’s own views. Consequently, educational strategies
+that focus on increasing academic performance can prey on
+creative expression. There is evidence(e.g., Pretz & Kaufman,
+2015) suggesting that high levels of academic performance in the
+form of high school class rank can come at the cost of creative
+confidence.
+
+               A predatory relationship exists among
+               educational outcomes because the
+               growth of some outcomes depends
+               on the decrease of others.
+
+
+                                111
+
+[p. 112]
+
+Commensalism
+
+Some outcomes can benefit from other outcomes without
+benefiting or harming the other outcomes. The transparent shrimp
+that lives in a reef is an ecological example of this relationship in
+that the reef provides benefits to the shrimp in the form of
+camouflage but does not receive any benefit or damage from this
+relationship. This is a win–neutral relationship. In education, such
+relationships exist as well because the improvement in some
+outcomes is dependent on the increase of others but the
+relationship is unidirectional. For example, evidence suggests that
+grit and growth mindset can improve academic outcomes (Claro,
+Paunesku, & Dweck, 2016; Duckworth, Peterson, Matthews, &
+Kelly, 2007), but there is little evidence to suggest that academic
+outcomes increase or decrease grit or growth mindset.
+
+Mutualism
+
+It is also possible for some qualities to have a relationship in
+which they benefit from interacting with each other. An example of
+this type of relationship in ecology is that of bees and flowers in
+which bees get nectar from flowers and in return spread pollen so
+the plant can reproduce. This is a win–win relationship. In
+education, mutually beneficial relationships exist among outcomes
+as well. For instance, it is possible that self-determination and
+emotional well-being are mutually enhancing. When one is able to
+experience more autonomy, he or she has an increased sense of
+well-being psychologically (Ryan & Deci, 2017).
+    The types of relationships between outcomes are simplified in
+Figure 5.1. Out of the four types of possible relationships, one is
+mutually enhancing, which means an intervention intended to
+improve one outcome can improve another. This is a positive side
+effect. One is commensalism, meaning that efforts to increase one
+outcome do not help or hurt the others; thus there is no side
+effect. Two types of relationships indicate that an intervention
+intended to improve one outcome can hurt the development of
+another, resulting in an adverse side effect.
+    It is apparent that an individual cannot possibly pursue all
+outcomes with equal levels of success, nor can a treatment result
+in positive effects on all outcomes. Unfortunately, the lack of
+
+
+                                112
+
+[p. 113]
+
+attention to potential adverse side effects in education has left us
+with scant data to examine the effects and side effects of a
+treatment on different, potentially negatively related, outcomes.
+The majority of available evidence is about the effect or lack
+thereof on a single outcome. So we don’t know with much
+certainty about adverse effects on other outcomes. This is the
+case with the Visible Learning findings, research on direct
+instruction, and studies of other instructional strategies and
+policies.
+Figure 5.1. Types of Relationships Between Two Outcomes
+
+
+
+
+               If other outcomes are more important
+               to life success, should the merit of
+               policies and practices be judged
+               based on their effect on other
+               outcomes … in addition to academic
+               outcomes?
+
+    However, the analysis of the nature of relationships among
+different educational outcomes, supported by an emerging body of
+evidence, is sufficient grounds for caution on the part of
+policymakers, educators, and researchers. It raises important
+questions, such as whether the ever-expanding list of outcomes
+should be applied to all students or whether schools should be
+held accountable for achieving all the outcomes. More significant,
+if other outcomes are more important to life success, should the
+merit of policies and practices be judged based on their effect on
+other outcomes instead of, or at least in addition to, academic
+outcomes?
+
+    OUTCOMES VERSUS OUTCOMES: SIDE EFFECTS OF
+         PURSUING ACADEMIC ACHIEVEMENT
+
+
+                                113
+
+[p. 114]
+
+Academic achievement often is defined as students’ mastery of
+the intended knowledge and skills, which frequently are
+prescribed in system-level curricula or standards and interpreted
+and implemented in the classroom. Academic achievement is
+subject-specific, but there are general frameworks that aim to
+define and classify learning goals across subjects. For example,
+Bloom’s Taxonomy of Educational Objectives (Bloom, Englehart,
+Furst, Hill, & Krathwohl, 1956) and its revised version (Anderson &
+Sosniak, 1994; Anderson et al., 2001; Krathwohl, 2002) have
+been widely used to guide the development of instructional
+objectives across subjects, as have been Gagné’s (1968) learning
+hierarchies and types, albeit to a lesser extent.
+    Academic achievement, so defined, may have predatory or
+competitive relationships with some other educational outcomes
+because the characteristics of academic achievement stand in
+direct contrast to some, possibly more important outcomes. Thus,
+efforts to improve academic achievement may lead to the decline
+of other, nonacademic outcomes that are perhaps more important
+for individuals and society. We can examine the potential side
+effects of interventions aimed at boosting academic achievement
+by analyzing the relationship between academic achievement and
+other outcomes.
+
+Homogenizing Versus Diversifying
+
+Academic achievement is about homogenizing individuals. The
+highest goal for all interventions to boost academic achievement
+is to ensure that all students master all the intended knowledge
+and skills at the same rate. Consequently, the effectiveness of an
+intervention on academic achievement is assessed by the extent
+to which the intervention has succeeded in having all students
+master all the prescribed knowledge and skills in a given period of
+time. This is illustrated in the formula for computing effect size
+(see Figure 5.2), a favored indicator of an intervention’s
+effectiveness. The effect size of an intervention is determined by
+both the level of improvement (the average difference between
+the treatment group and the control group) and variations among
+students. Put in simpler terms, if an intervention leads to very
+significant improvement for only some students, the average
+mean difference can be large but its effect size is small because
+
+
+                               114
+
+[p. 115]
+
+of the large variation. Thus, for an intervention to be effective, it
+must be able to eliminate individual variations.
+    Educational treatments vary in terms of their scale, duration,
+and impact. They are not limited to a strategy to teach the
+multiplication table or a direct instruction program for improving
+reading. They also can be policies that have larger impact, such
+as NCLB. They also can be education systems, such as those in
+East Asia. Small or large, their effectiveness on academic
+achievement is measured in the same way: by the extent to which
+they are successful in homogenizing individuals. International
+assessments such as PISA and TIMSS judge the effectiveness of
+education systems by examining both the average scores and
+variations in content domains such as reading and math.
+Education systems that produce higher averages and smaller
+variation are considered better, more effective education systems
+or treatments.
+
+Talent Suppression
+Talent suppression is perhaps one of the most serious adverse
+side effects of treatments to boost academic achievement. As a
+result of the interactions between nature and nurture (Ridley,
+2003), people vary a great deal on multiple dimensions. They are
+differently talented and skilled (Gardner, 1983, 1993; Sternberg,
+1988), with a jagged profile of abilities in different domains (Rose,
+2016). They also differ in their motivation and interests(Reiss,
+2004; Zhao, 2018). They also have different personalities and
+mind-sets (Dweck, 1999; John, Robins, & Pervin, 2008). And, of
+course, their skills and knowledge in relation to a specific
+academic subject vary as well.
+Figure 5.2. An Effect Size Formula
+
+
+
+
+    Naturally, not all students are equally talented or interested in
+studying the same subject, nor do they uniformly believe in the
+value of academic achievement. Moreover, as aptitude–treatment
+interaction (ATI) research suggests, not all students respond the
+
+
+                                     115
+
+[p. 116]
+
+same way to the same treatment. But interventions aimed at
+boosting academic achievement, by design, must be effective in
+having all children learn the same subject equally well. Thus, the
+less talented, less interested, and less motivated students are
+forced to spend more time so as to improve their achievement in
+the desired subject or subjects. As discussed earlier, time is a
+constant. Those students who are willing to comply have to take
+time away from pursuing what they may be talented and
+interested in. Those who are unwilling to comply are deemed
+academic failures and deprived of further opportunities.
+
+               Time is a constant.
+
+    Furthermore, schools effective in academic achievement in a
+narrow set of subjects provide little chance for students who may
+have talent in domains outside the offered academic subjects to
+explore and discover their talent and interests. They might never
+know what they are talented and interested in. Instead, they just
+know what they are not good at or interested in.
+    Given the prominence of academic achievement in allocating
+opportunities and social resources, students who are talented in
+domains outside the academic subjects may not be able to seek
+further opportunities such as college and postgraduate studies
+because of their low academic performance. It is also likely, in a
+credential-conscious society, that they may never be given the
+opportunity and resources to develop their talents and pursue
+their interests. Consequently, these students’ talents will be
+suppressed and their interests and passions stifled.
+
+               Students who may have talent in
+               domains outside the offered
+               academic subjects … might never
+               know what they are talented and
+               interested in.
+
+    Talent suppression happens in all education systems, but more
+often in systems that are extremely effective in promoting
+academic achievement in narrower sets of subjects. As discussed
+in Chapter 4, East Asian education systems have experienced the
+most talent suppression because of their narrow definition of
+academic success, centralized standards, and high-stakes testing,
+
+
+                               116
+
+[p. 117]
+
+as well as the whole apparatus that incentivizes parents, students,
+and teachers to pursue academic achievement.
+    Talent suppression is harmful for individual students. It in
+essence deprives children who may be talented in nonacademic
+ways the opportunity to reach their potential. It is also harmful to
+societies. Modern societies require a diversity of talent in order to
+prosper, and the need for talent diversity is ever-increasing as
+jobs that require homogenous knowledge and skills are
+increasingly performed by smart machines (Florida, 2012; Page,
+2007; Rose, 2016; Zhao, 2015a). But talent suppression and the
+loss of talent diversity are an unavoidable side effect of narrow
+focus on academic achievement, which seeks to homogenize.
+
+               Talent suppression and the loss of
+               talent diversity are an unavoidable
+               side effect of narrow focus on
+               academic achievement, which seeks
+               to homogenize.
+
+Short-Term Versus Long-Term
+
+Academic achievement is often a measure of the short-term effect
+of interventions. Although there are measures, such as the ACT,
+PISA, and TIMSS, of the long-term cumulative effect of schooling
+in some academic domains, most of the time academic
+achievement is a measure of the degree to which students have
+mastered the intended knowledge and skills within a relatively
+short period of time. Grades, one of the most commonly used
+measures of academic achievement, typically are given at the end
+a course. Moreover, grades are based on even smaller units of
+measurement, such as weekly quizzes, the end of an instructional
+unit, daily homework completion, and midterm and end-of-course
+exams. Standardized tests often are given annually in a limited
+number of subjects. In research, longitudinal studies of academic
+achievement are not common.
+    Moreover, short-term academic achievement has more
+influence on practice and policy than long-term educational
+outcomes. Schools and teachers are held accountable for
+improving academic achievement in the short term, as exemplified
+by the AYP requirement in NCLB. Important decisions are made
+
+
+                                117
+
+[p. 118]
+
+about students based on short-term academic performance. For
+example, students are prescribed remediation, grade retention,
+special education, or gifted education based on performance over
+a year or scores on a test. Furthermore, parents judge their
+children and their children’s education based on improvement of
+academic achievement over a short period of time. Consequently,
+short-term academic achievement drives actions in education.
+    Efforts to boost short-term academic outcomes can have
+adverse side effects on other important, long-term outcomes.
+There is emerging evidence that short-term positive academic
+outcomes do not necessarily translate into long-term life quality
+outcomes. For example, the longitudinal study by Howard
+Friedman, mentioned in Chapter 3, found that early literacy was
+negatively associated with important indicators of life quality, such
+as social–emotional well-being and adjustment in the long term
+(Kern & Friedman, 2009).
+    There is also evidence that instructional interventions that
+result in more effective information acquisition or imitation can
+cause a suppression of curiosity and creativity in young children,
+as discussed in Chapter 3 (Bonawitza et al., 2011; Buchsbauma
+et al., 2011). Although it is unlikely that a one-time treatment of
+direct instruction would cause lifelong damage to creativity or
+curiosity, repeated direct teaching over time could (Zhao, 2014).
+For example, researchers have found a significantly negative
+relationship between academic outcomes such as high school
+class rank and students’ confidence to generate creative ideas
+(Pretz & Kaufman, 2015). Researchers also have found that
+extracurricular activities tend to be a stronger predictor of creative
+expression in college applicants than traditional admissions
+factors, such as SAT scores and high school rank (Cotter, Pretz, &
+Kaufman, 2016).
+    The peculiar negative correlations between scores and
+confidence across education systems, repeatedly found in TIMSS
+and other international studies, provide further evidence. In
+TIMSS, for example, there is a consistent pattern of students in
+education systems with higher scores tending to show less
+interest, enjoyment, and confidence in the tested subjects, as
+discussed in Chapter 4. Similar patterns also exist in PISA
+(Sjøberg, 2012; Zhao, 2012a, 2012b).
+
+
+
+                                 118
+
+[p. 119]
+
+    In today’s world, creativity, curiosity, confidence, and interest in
+a subject are much more significant qualities to cultivate than the
+achievement of short-term academic outcomes (Florida, 2012;
+Wagner, 2012). More important, they are more difficult to restore
+once lost than academic knowledge. Students can catch up
+academically if they are interested in the subject and have
+confidence that they can learn it. But if they have lost interest and
+confidence because of efforts to boost their short-term academic
+achievement, it will be much harder for them to get back their
+interest and confidence.
+
+                In today’s world, creativity, curiosity,
+                confidence, and interest in a subject
+                are much more significant…. More
+                important, they are more difficult to
+                restore once lost than academic
+                knowledge.
+
+   Certain interventions that are effective in improving short-term
+academic outcomes also can negatively affect long-term
+academic outcomes. For example, research has found that
+teaching decoding skills does not improve reading
+comprehension; however, decoding skills can be viewed by some
+as a necessary part of reading achievement. Thus, effort and time
+devoted to learning decoding skills are time and effort away from
+actually learning to read. Some strategies that teach children to
+memorize facts can show immediate positive effect, but they may
+negatively damage children’s interest in the subject or constrain
+them from developing deeper conceptual understanding of the
+subject (Kapur, 2014, 2016).
+
+Cognitive Versus Noncognitive
+Academic outcomes are more in the cognitive than the
+noncognitive domain. They are more often than not about
+students’ ability to memorize, follow directions, and apply
+information to solve problems. They relate to a person’s ability to
+perform certain tasks in a certain way. They typically do not
+consider a person’s desire to perform the tasks, which often is
+affected by a host of factors generally referred to as noncognitive
+skills. As result, very rarely are noncognitive outcomes such as
+
+
+                                  119
+
+[p. 120]
+
+motivation, persistence, confidence, and personality traits
+included in formal assessments of academic outcomes.
+     Noncognitive outcomes are not a single unit; rather, they refer
+to a wide range of personal qualities that are not typically or
+directly associated with cognitive abilities. The list of proposed
+noncognitive qualities is long. Some of the commonly cited ones
+include grit, motivation, confidence, conscientiousness, growth
+mindset, self-determination, self-control, emotional intelligence,
+social intelligence, gratitude, open-mindedness, and curiosity.
+     These diverse qualities have been found to enhance
+socioemotional well-being, facilitate goal-oriented effort, and help
+in making better judgments and decisions (Duckworth & Yeager,
+2015). Research has confirmed that these qualities are strongly
+associated with economic, psychological, and physical well-being,
+contributing to individuals’ lifelong success(Brunello & Schlotter,
+2010; Duckworth & Yeager, 2015; Levin, 2012). This is why
+academic outcomes (e.g., test scores) alone have not been
+reliable predictors of the future success of individuals or nations
+(Baker, 2007; Goleman, 1995; Tienken, 2008; Zhao, 2016a).
+     Noncognitive qualities may be difficult to teach explicitly. While
+it is unrealistic to fashion them into specific outcomes of a single
+course or two, the school experience can have a significant effect
+on the development of noncognitive qualities, as can cultural
+norms, value orientation of schools and education systems, and
+teachers and families. An exclusive focus on improving cognitive
+skills, particularly under the pressure of scoring high on
+standardized tests, can cause damage to noncognitive qualities.
+For instance, while the practice of publicly ranking students based
+on test scores, as practiced in many schools in China, certainly
+can help motivate students to score better, it also can decrease
+students’ confidence in their abilities. Except for a small group of
+students who are on top, the majority of students feel worse.
+Likewise, rote learning and direct instruction may result in short-
+term gains on test scores, but they can cause a loss of interest
+and engagement in the subjects because the teaching method
+inevitably makes the subjects much less interesting than they
+actually are.
+
+                             SUMMARY
+
+
+
+                                 120
+
+[p. 121]
+
+Education has many different outcomes, all of which are worth
+pursuing. But given the nature of their relationships, not all of the
+outcomes can coexist peacefully in a mutually beneficial way in
+one person. Efforts that have a positive effect on one outcome
+may have an adverse side effect on another. Therefore, promoting
+or discarding educational interventions or treatments based simply
+on their effects on academic outcomes is not wise. For example,
+John Hattie’s reviews show that direct instruction has an effect
+size of 0.60, well above his hinge point of 0.4, and thus it is an
+effective influence on student achievement. However, as
+discussed in Chapter 3, direct instruction has a negative effect on
+creativity and curiosity. In contrast, Hattie found the effect size of
+“student control of learning” to be only 0.01, which means it has
+no effect on student achievement and should not be used.
+However, “student control of learning” may benefit students in the
+long term and have a positive effect on their confidence, sense of
+autonomy, and self-determination.
+    There is no Holy Grail in education. The effects of educational
+treatments vary because of the individual variability of students.
+They can be positive for some students, but detrimental to others.
+They also differ because of variations in outcomes. They can be
+effective in improving some outcomes, but can be equally effective
+in impeding the development of others.
+
+
+
+
+                                 121

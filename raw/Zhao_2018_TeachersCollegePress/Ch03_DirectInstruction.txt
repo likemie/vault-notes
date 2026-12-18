@@ -1,0 +1,940 @@
+[p. 59]
+
+CHAPTER 3
+
+
+
+
+   59
+
+[p. 60]
+
+       Unproductive Successes and
+           Productive Failures
+    Direct Instruction and Classroom Side Effects
+
+“Early reading was associated with early educational success, but
+was also associated with worse long-term outcomes including less
+overall educational attainment, worse teenage and adult
+adjustment, and increased alcohol use,” concluded Margaret Kern
+and Howard S. Friedman (2009, p. 427). The two psychologists
+from the University of California, Riverside, reached this
+conclusion based on a study that followed the entire life span of
+more than 1,000 of the “smartest” individuals in the world. They
+reported their findings in an article published in the Journal of
+Applied Developmental Psychology in 2009.
+
+               “Early reading was associated with
+               early educational success, but was
+               also associated with worse long-term
+               outcomes.”
+
+    The study started in the 1920s with Stanford professor Lewis
+Terman, the developer of the widely used Stanford–Binet IQ test.
+Terman recruited over 1,500 “most intelligent” children to join the
+Terman Life Cycle Study of Children with High Ability. The children
+were born around 1910 and had to have an IQ score of 135 or
+above to be included in the project. They were followed
+throughout their lives, with data collected about their conditions
+every 5 or 10 years until their deaths.
+    Friedman and colleagues examined the data from the Terman
+project. While the data showed correlation, not direct causation,
+they came to the conclusion that early literacy was negatively
+associated with important indicators of life quality, such as social–
+emotional well-being and adjustment in the long term. They also
+discovered that early school entry had similar negative
+associations with life quality later on.
+
+
+
+                                 60
+
+[p. 61]
+
+    Does this mean early reading causes damage in the long
+term? We cannot be sure because the study was not a
+randomized controlled experiment on the effect of early reading
+on life quality. Other factors undoubtedly would come into play.
+However, it does cast doubt about the widespread belief that early
+reading ability set people on an upward trajectory for life(The
+Annie E. Casey Foundation, 2010, 2013). It at least suggests the
+existence of the possibility that efforts to boost early reading could
+backfire in the long term.
+    Unfortunately, studies like this are rare in education. The
+majority of studies in education are concerned with the immediate
+effectiveness of interventions. They typically are conducted to
+prove or disprove the effectiveness of a certain intervention in
+achieving short-term instructional outcomes, with little concern
+about whether the immediate success may be accompanied by
+failure in the long run. The effectiveness often is measured by the
+degree to which students can demonstrate their mastery of
+prescribed knowledge and skills. So long as the results show
+improvement, the intervention is deemed effective, although the
+effects may come at the cost of other, perhaps more important
+outcomes. Such is the case with direct instruction.
+    Direct instruction, also called explicit teaching or intentional
+teaching, is a teaching approach that “is skills-oriented, and the
+teaching practices it implies are teacher-directed” (Carnine,
+Silbert, Kame’enui, & Tarver, 2004, p. 11; see also Carnine, 2000).
+It is characterized by the explicit teaching of skills and content
+through instruction by teachers. The content and skills typically
+are broken down into small units and sequenced deliberately
+(Carnine et al., 2004; Rosenshine, 1978, 2008, 2009). There are
+two forms of direct instruction. One is the generic lowercase direct
+instruction, which includes a set of instructional practices that
+follow the general principles described above (Rosenshine, 1978,
+2008, 2009). The other is the uppercase Direct Instruction (DI), a
+specific teaching program following and going beyond the generic
+principles of direct instruction, providing teachers with scripts for
+instruction from which they are not to deviate.
+
+                Project Follow Through ultimately
+                became an experiment to test the
+                effectiveness of different models in
+
+
+                                 61
+
+[p. 62]
+
+               improving educational outcomes for
+               disadvantaged youth.
+
+    Direct instruction, in both lower- and uppercase forms, has
+been the major contender in recent years, against the child-
+centered models, for dominance in classrooms. It has been
+battled over in both the reading and math wars. To move forward,
+we should not continue the unproductive quarrel over whether
+direct instruction is effective, but rather should consider in which
+areas it is effective and whether it has long-term adverse side
+effects. The rest of the chapter uses the history of Direct
+Instruction to illustrate how understanding the effects and side
+effects of direct instruction can advance education.
+
+         THE GRIEVANCE OF DIRECT INSTRUCTION
+
+Direct Instruction made its debut in 1968 as Direct Instruction
+System for Teaching Arithmetic and Reading, or DISTAR, as one
+of the 22 instructional models included in Project Follow Through
+(Bereiter & Kurland, 1981; Stebbins, 1977), ostensibly the largest
+education experiment sponsored by the U.S. federal government.
+Initially proposed as a social service program to “follow through”
+on the popular Head Start program introduced in 1965 as a part of
+President Lyndon Johnson’s war on poverty, Project Follow
+Through ultimately became an experiment to test the
+effectiveness of different models in improving educational
+outcomes for disadvantaged youth. The experiment started in
+1968 and concluded in 1976, although the program continued into
+the 1990s. The experiment cost nearly $1 billion and involved
+hundreds of thousands of children in over 100 communities. A$30
+million national evaluation was conducted and four volumes of
+reports were published.
+
+Undisputed Winner
+
+DISTAR emerged to be the “undisputed winner” in the experiment,
+according to its co-inventor Siegfried Engelmann, who recounted
+DI’s successful showing in Project Follow Through in 2007: “Not
+only were we first in adjusted scores and first in percentile scores
+for basic skills, cognitive skills, and perceptions children had of
+themselves, we were first in spelling, first with sites that had a
+
+
+                                62
+
+[p. 63]
+
+Head Start preschool, first in sites that started in K, and first in
+sites that started in grade 1” (p. 228). The list of evidence of
+success goes on: “Our third-graders who went through only three
+years (grades 1–3) were, on average, over a year ahead of
+children in other models who went through four years—grades K–
+3” (Engelmann, 2007, pp. 228–229). Furthermore, Engelmann
+wrote: “We were first with Native Americans, first with non-English
+speakers, first in rural areas, first in urban areas, first with Whites,
+first with Blacks, first with the lowest disadvantaged children, and
+first with high performers” (p. 229).
+
+                DISTAR emerged to be the
+                “undisputed winner” in the
+                experiment, according to its co-
+                inventor.
+
+    Engelmann and associates were absolutely convinced that
+they had developed the most effective teaching approach. “For
+the first time in the history of compensatory education, DI showed
+that long-range, stable, replicable, and highly positive results were
+possible with at-risk children of different types and in different
+settings,” wrote Engelmann (2007, p. 229), asserting that all
+instructional programs before DI were “a phantom” and their
+effectiveness “a function of fortuitous happenings, a measurement
+artifact, or a hoax” (p. 229). Moreover, they believed that DI was
+effective for all students, in all subjects, for developing both basic
+skills and high-level cognitive skills. It was also effective in the
+affective domains because it made children confident(Engelmann,
+2007; National Institute for Direct Instruction, 2014). Best of all,
+Engelmann believed that DI did not turn children into robots.
+
+Underwhelming Reception
+Confident of their approach, the developers of DISTAR were
+eager to have the model be widely disseminated. As soon as the
+results were made public in 1977, co-developer Wesley C. Becker,
+a psychology professor, published an article about DI and its
+stunning performance in Project Follow Through in Harvard
+Educational Review, hoping to attract attention. “Wes anticipated
+that the article would stimulate great interest,” recounts
+Engelmann in his 2007 book. But it did not happen. “Instead, there
+
+
+                                  63
+
+[p. 64]
+
+was almost no response—no revelations reported by readers who
+realized that the practices they espoused had led to unnecessary
+failure or revelations that DI presented a better way to solve
+problems that had been haunting school districts since the
+                 1
+Coleman Report” (p. 231).
+    The developers of DISTAR also had expected Project Follow
+Through to declare their approach the only effective one and to
+provide funding for national dissemination. That did not happen,
+either. Instead DI was treated the same as all the other
+instructional models. Moreover, Project Follow Through changed
+from emphasizing sponsors of instructional models to individual
+schools. Schools applied for funds to disseminate their
+“successful” programs. Apparently, the programs that were
+validated as successful included DI and other models. In the end,
+out of the more than 200 schools validated to disseminate their
+programs through the National Diffusion Network, only three were
+DI schools (Engelmann, 2007).
+
+               People involved in education do
+               respect evidence but may have
+               different views about what constitutes
+               good evidence and how … evidence
+               should be interpreted.
+
+    The developers of DI were naturally unhappy. They protested.
+They wrote letters to the director of Project Follow Through. They
+contacted politicians, including then–Oregon Senator Bob
+Packwood, who intervened and received a response from the U.S.
+Commissioner of Education. But still, DI was not treated as the
+“undisputed winner” and promoted as the only effective approach
+nationally, as Engelmann and associates would have
+liked(Engelmann, 2007).
+    For the next few decades, DI proponents continued to promote
+the approach as the most effective (Becker & Gersten, 1982;
+Engelmann, 2007; Gersten & Keating, 1987; T. Kim & Axelrod,
+2005). They conducted numerous empirical studies and gathered
+mountains of evidence in support of DI’s effectiveness. They
+published books and journal articles, and even set up their own
+press and journals to disseminate the evidence and advocate for
+DI’s adoption. They organized hundreds of conferences and
+
+
+                               64
+
+[p. 65]
+
+training programs for educators to spread DI. These efforts
+certainly helped expand the acceptance of DI, but they failed to
+put DI in every classroom inAmerica, not even with the help of No
+Child Left Behind and Reading First, which explicitly favored
+approaches like DI.
+
+Sore and Unenlightened Losers
+
+Why has “the most effective” approach for educating children not
+been widely disseminated? DI advocates have put forth various
+theories. They believe there was a conspiracy against DI.
+Engelmann (2007) charged the federal Office of Education, which
+administered Project Follow Through, with “conspiracy to
+propagate lies and intellectual casuistry” by not recognizing DI as
+the most effective model discovered through Project Follow
+Through and consequently not promoting it as such in subsequent
+funding decisions (p. 252). Engelmann also named the Ford
+Foundation as a co-conspirator against DI for commissioning an
+independent review of the national evaluation of Project Follow
+Through, because the review was critical of the original evaluation
+and conclusion (House, Glass, McLean, & Walker, 1978).
+   As to why there was a conspiracy against DI, “sore loser”
+reaction was the answer from DI advocates. They believed that
+Project Follow Through showed that models that focused on
+explicit instruction of basic skills were clearly superior to “child-
+centered” models. However, the education establishment, which
+was deeply entrenched in the “child-centered” philosophy, was
+unwilling to face the results, mounted an attack against DI, and
+prevented the wide dissemination of the findings of Project Follow
+Through(Bereiter & Kurland, 1981; Carnine, 2000; Engelmann,
+2007; T. Kim & Axelrod, 2005; Watkins, 1995, 1997). For example,
+Kathy L. Watkins(1995), a recipient of the Association for Direct
+Instruction’s Excellence in Education Award and an inductee of
+the Association for Direct Instruction Hall of Fame, wrote:
+   Thus, the data from Follow Through fail to support the philosophy that
+   dominates colleges of education. This obviously made it difficult for
+   educators to accept the Follow Through findings and they responded by
+   discrediting the evaluation as well as by voicing specific objections
+   about the Direct Instruction model or questioning the values of the
+   model.
+
+
+
+                                    65
+
+[p. 66]
+
+    Advocates viewed all and any criticism of DI as the result of an
+unenlightened field that disregarded scientific research in favor of
+ideological faith. Douglas Carnine, an adamant advocate of DI,
+wrote a paper entitled Why Education Experts Resist Effective
+Practices (and What It Would Take to Make Education More Like
+Medicine) in 2000 for the conservative think tank Thomas B.
+Fordham Institute. He asserted that the education establishment
+was so indoctrinated in the “romantic notion” that children can
+learn naturally that it “has closed the minds of many experts to
+actual research findings about effective approaches to educating
+children”(p. 8). Accordingly, Carnine (2000) criticizes education as
+“an immature profession, one that lacks a solid scientific base and
+has less respect for evidence than for opinion and ideology” (p. 8).
+
+       EFFECTIVENESS VERSUS EFFECTS OF DIRECT
+                    INSTRUCTION
+
+Carnine is correct, to a degree. Education as a field indeed lacks
+a solid scientific base but it does not necessarily have “less
+respect for evidence than for opinion and ideology.” People
+involved in education do respect evidence but may have different
+views about what constitutes good evidence and how certain
+evidence should be interpreted. Moreover, educators are not
+aware of the difference between effectiveness and effects.
+Effectiveness is a measure of the extent to which an outcome is
+successfully produced, while effect is the outcome. While DI
+proponents have argued for DI’s effectiveness, its opponents have
+been concerned about its effects because they don’t necessarily
+agree that the outcomes (effects) DI is effective in producing are
+as important as other outcomes. In some cases, the more
+effective DI is, the more concerned we should become because it
+may be effective in causing unwanted effects. Skeptics of DI thus
+have been concerned about its undetected and unreported
+adverse effects on children (Schweinhart & Weikart, 1997;
+Schweinhart, Weikart, & Larner, 1986).
+
+               It is precisely the care for evidence
+               that led to the reanalysis and
+               reinterpretation of the data from
+               Project Follow Through.
+
+
+                                66
+
+[p. 67]
+
+Defending DI’s Effectiveness: The “He Said, She Said” of
+Project Follow Through
+
+It is unfair to accuse DI critics or the education establishment of
+having no respect for evidence. Quite the contrary, they all care
+about evidence. It is precisely the care for evidence that led to the
+reanalysis and reinterpretation of the data from Project Follow
+Through, which DI proponents have been using as their major
+supportive evidence.
+     The official evaluation of Project Follow Through was
+conducted by Abt Associates, which released their final report in
+1977. The main findings include:
+     The effectiveness of each Follow Through model varied substantially
+     from site group to site group; overall model averages varied little in
+     comparison.
+     Models that emphasize basic skills succeeded better than other models
+     in helping children gain these skills.
+     Where models have put their primary emphasis elsewhere than on the
+     basic skills, the children they served have tended to score lower on tests
+     of these skills than they would have done without Follow Through.
+     No type of model was notably more successful than the others in raising
+     scores on cognitive conceptual skills.
+     Models that emphasized basic skills produced better results on tests of
+     self-concept than did other models. (Stebbins, 1977, pp. 135–147)
+
+    Engelmann (2007) did not like the conclusions because they
+did not directly declare DI the clear winner. They did not explicitly
+state that DI was the most effective model in achievement scores
+in all three areas: basic skills, cognitive conceptual skills, and self-
+concept. He complained that the analysis “was bent to be unkind
+to DI” (p. 225). Nonetheless, he believed that the numbers did not
+lie, and according to his analysis and interpretation, DI sites
+indeed showed more improvement in all three areas than schools
+using other models.
+    More “unkind” analyses came soon after the release of the
+evaluation report. The review commissioned by the Ford
+Foundation and conducted by a panel of leading education
+experts, composed of professors Ernest House at the University
+of Illinois, Gene Glass at the University of Colorado–Boulder,
+Leslie D. McLean at the Ontario Institute for Studies in Education,
+and Decker F. Walker at Stanford University, pointed out that even
+
+
+                                     67
+
+[p. 68]
+
+the original “unkind” conclusion that basic skills models were more
+effective was erroneous (House et al., 1978). The reviewers
+believed one finding in the original report was valid: The
+effectiveness of a model varied a great deal from one site to
+another. Thus, they concluded that the differences in individual
+teachers, students, neighborhoods, and communities in different
+locations mattered a lot more to student achievement than
+instructional models did(House et al., 1978).
+
+               The review commissioned by the
+               Ford Foundation … pointed out that
+               even the original “unkind” conclusion
+               that basic skills models were more
+               effective was erroneous.
+
+    House and colleagues also raised questions about
+measurements, arguing that some very important outcomes, such
+as improvements in personality and character, the ability to read
+aloud, and the ability to write a story, were not measured. In
+addition, some of the instruments used were not sensitive to
+instruction and were unsophisticated. They also criticized the
+analyses as arbitrary and unwise. Finally, they argued that the
+scope of the measurement was biased because the evaluation did
+not assess all model goals (House et al., 1978).
+    Mary Kennedy at the U.S. Office of Education (1978)
+performed another analysis of the results of Project Follow
+Through that showed that the effectiveness of DI was not as great
+as its advocates claimed. She found that “the two models with at
+least one sizeable positive effect were both structured classroom
+approaches [DI and behavioral analysis], while the three with a
+sizeable negative effect were relatively unstructured approaches”
+(p. 5). However, she noted that “sizeable effects do not appear on
+all outcomes,” contrary to what Engelmann concluded.
+    Carl Bereiter, professor of education at Ontario Institute for
+Studies in Education, rushed to the defense of DI. Bereiter, who
+had worked with Engelmann in the early development of DI at the
+University of Illinois at Urbana–Champaign (UIUC), and Midian
+Kurland at UIUC reanalyzed the data (Bereiter & Kurland, 1981).
+They first disputed the finding of the original report and the House
+panel that the within-model variations across sites were larger
+
+
+                                68
+
+[p. 69]
+
+than the variations between models. They found significant
+differences between models. DI and behavior analysis, another
+basic skills model, were the winners in producing improvements in
+all achievement sub-tests (Bereiter & Kurland, 1981).
+    Kathy Watkins, a DI proponent, revisited the Project Follow
+Through data and history in her publications in 1995 and 1997. In
+both publications, she presented DI as the most effective
+instructional model. She contended that the lack of wider
+dissemination of DI was the result of resistance on the part of the
+establishment, which ignored or trivialized the findings of Project
+Follow Through (Watkins, 1995, 1997).
+    Education historian Maris Vinovskis at the University of
+Michigan reviewed the various analyses and reanalyses of Project
+Follow Through in his book History and Educational Policymaking
+(1999). He noted the controversies around the different
+interpretations of effects or lack thereof, sources of effects, and
+the general impact of the project. He found no indication that there
+was consensus that DI was indeed the most effective approach on
+all outcomes measured in Project Follow Through. But at the
+same time, there was no evidence to discredit the effectiveness of
+DI in some domains, especially basic skills in reading and math.
+    Evidence of the effectiveness of direct instruction, in both its
+uppercase and lowercase forms, continued to be produced after
+Project Follow Through. Today there are indeed mountains of
+evidence that support direct instruction as an effective
+instructional approach (Adams & Engelmann, 1996; Becker &
+Gersten, 1982; Brent & DiObilda, 1993; Dean & Kuhn, 2007;
+Gunn, Biglan, Smolkowski, & Ary, 2000; L. A. Meyer, 1984;
+Peterson, 1979; Roehler & Duffy, 1982; Schwerdt & Wuppermann,
+2011; Slavin, 2008; Stockard, 2010; Swanson & Sachse-Lee,
+2000). The National Institute for Direct Instruction published a
+102-page bibliography of writings on the effectiveness of Direct
+Instruction in 2015, each page containing about 12 entries.
+
+Genuine Concerns About Side Effects or Manufactured Myths
+But criticism of DI, and the unwillingness of many educators to
+accept it as an effective educational approach, comes from much
+more than uncertainty about its effectiveness. It originates from a
+broader suspicion of DI’s claim that it benefits all students, is
+
+
+                                69
+
+[p. 70]
+
+effective for all outcomes, and works in all settings. DI proponents
+have categorically viewed the criticism as biased, unenlightened,
+and ideologically driven myths. They have put in much effort to
+debunk the myths (Adams & Engelmann, 1996; Tarver, 1998).
+    The myths DI proponents have set out to debunk exemplify the
+concerns about DI’s effects and effectiveness. These “myths” are
+roughly related to concerns in two areas: outcomes and students.
+DI critics are most concerned about DI’s outcomes. DI advocates
+have claimed that it is effective in effecting positive changes in all
+outcome domains (National Institute for Direct Instruction, 2014),
+but is that true? Could it actually cause damage? For example, six
+out of the 10 myths University of Wisconsin professor Sara Tarver
+tried to debunk in her 1998 article “Myths and Truths About Direct
+Instruction” are related to outcomes:
+
+                 Criticism of DI … comes from much
+                 more than uncertainty about its
+                 effectiveness.
+   Myth #1: DI may be effective at teaching very rudimentary academic
+      skills but it is not effective at teaching problem solving or promoting
+      higher order cognitive learning.
+   Myth #2: DI reading programs may be effective at teaching decoding
+      and word recognition, but they are not effective at teaching reading
+      comprehension.
+   Myth #4: DI has a detrimental effect on students’ self concept or self
+      esteem and on attitudes toward learning.
+   Myth #8: The rigid structure of DI lessons fosters dependence on the
+      teacher; students taught with DI are not capable of functioning
+      successfully in independent situations.
+   Myth #9: Although DI produces academic gains in the early grades, it
+      has no lasting effects on students’ success in school.
+   Myth #10: DI’s structure and scripted lessons stifle teachers’ and
+      students’ creativity. (pp. 18–22)
+
+    The second area DI skeptics are concerned about is whether
+DI works for all students, as its proponents claim (National
+Institute for Direct Instruction, 2014). Three out of the 10 myths
+Tarver (1998) attempts to dispel are about DI’s effectiveness for
+different populations of students:
+   Myth #5: DI may be appropriate for disadvantaged students, but it is
+      not appropriate for other students who are at risk of failure in school
+
+
+
+                                      70
+
+[p. 71]
+
+      and it is not appropriate for average and above-average achievers.
+   Myth #6: DI is not appropriate for students with dyslexia because it is
+      not multisensory.
+   Myth #7: DI may be appropriate for students in the early grades, but it
+      is not appropriate for middle school students, high school students,
+      and adults. (pp. 18–22)
+
+   Gary Adams and Siegfried Engelmann also wrote about the
+myths about DI in their book Research on Direct Instruction: 25
+Years Beyond DISTAR in 1996. Four out of their eight myths are
+about outcomes:
+   Myth 3: DI eschews developmental progression and developmental
+      theory.
+   Myth 4: DI’s scripted presentations and predetermined lessons stifle the
+      teacher’s creativity.
+   Myth 6: DI promotes passive learning.
+   Myth 7: DI ignores individual differences. One is about appropriateness
+      for different populations of students and the rest [are] about the
+      characteristics and procedures of the program (Adams &
+      Engelmann, 1996, pp. 25–32).
+
+    In their efforts to debunk the myths, DI proponents relied more
+on a priori reasoning and general statements than on empirical
+evidence. For example, in an attempt to debunk the so-called
+myth about DI’s ineffectiveness in teaching comprehension, Tarver
+(1998) presents “Truth #2. DI reading programs have been used
+successfully to teach comprehension as well as decoding and
+recognition” (p. 19). She then explains how the DI reading
+program Reading Mastery VI teaches reasoning skills, but she
+cites no empirical evidence that it is actually effective. She admits
+that it “is accurate to say the evidence of the effectiveness of DI
+comprehension instruction is not as extensive as that for DI
+decoding instruction” (p. 19). In conclusion, she argues that “the
+evidence supporting DI comprehension instruction is substantial,”
+without citing any source. Interestingly, there is sufficient empirical
+evidence suggesting that strategies that improve decoding skills
+do not necessarily lead to improvement in reading comprehension
+(Cummins, 2007).
+    DI advocates also tried to conduct empirical studies to show
+the model’s long-term benefits, which also have been questioned
+by critics. In 1982, Wesley Becker and Russell Gersten,
+proponents of DI, published the results of a study of the later
+
+
+                                     71
+
+[p. 72]
+
+effects of DISTAR in the American Educational Research Journal.
+Essentially, the study found that students who had received the DI
+program from 1st to 3rd grades retained their advantage in 5th
+and 6th grades over those who had not. Becker and Gersten
+(1982) reported consistently strong significant effects on decoding
+skills, consistent but less significant effects on math problem
+solving and spelling, and “moderate effects in most other
+academic domains” (p. 75). Another study conducted by Linda
+Meyer (1984) at UIUC produced similar findings, confirming that
+DI had long-term positive effects on academic outcomes.
+    In 1987, Russell Gersten and Thomas Keating published
+another follow-up study undertaken to determine whether the
+positive effects of DI lasted into high school. Not surprisingly, they
+found that DI produced long-term benefits: Students who were in
+the DISTAR program from 1st to 3rd grades did better than those
+who did not experience the program. They “scored higher on
+standardized tests, dropped out less, and applied to college more
+often than did students in comparison groups” (Gersten& Keating,
+1987, p. 28). The authors claim that “in each of the four
+communities we studied, we found positive long-term effects for
+students in the direct instruction programs. These effects were
+consistent at all places and among all groups.” However, they
+contradict their claim in the next sentence: “In some places, such
+as Finley, the effects were in achievement but not in dropout rate;
+while in others, such as Williamsburg County, they were in
+graduation rates but not achievement” (p. 31).
+    These follow-up studies essentially confirmed earlier findings
+about DI. It was effective in some domains: basic skills in reading
+and math. But its proponents overstated its effects in the affective
+domain. As a result, neither the articles aiming to debunk the
+myths nor the follow-up studies worked to persuade more people
+to accept DI as an effective teaching model for all outcomes and
+students, and as a model without any negative side effects.
+
+Emerging Evidence of Side Effects
+Evidence of side effects gradually emerged. Because there was
+no tradition of studying side effects, few studies paid attention to
+the potential side effects of DI or other interventions. Most of the
+concerns about DI’s potential side effects were theoretical
+
+
+                                 72
+
+[p. 73]
+
+speculations. The first empirical study to show possible negative
+side effects of DI appeared in the journal Early Childhood
+Research Quarterly (Schweinhart et al., 1986).
+    The study started in 1967 in Ypsilanti, MI. Psychologist David
+P. Weikart and his colleagues decided to assess the relative
+effects of three different instructional models on preschoolers:
+High/Scope, a child-centered discovery learning approach
+developed by Weikart; Direct Instruction; and traditional nursery
+school. Sixty-eight 3- to 4-year-old children living in poverty were
+assigned to each condition using a stratified random-assignment
+procedure. The children experienced the programs for 1 or 2
+years. They were followed through later ages.
+    The study found that through age 10, the only noticeable
+difference among the three groups was that at age 5, children in
+the DI condition had a significantly higher mean IQ score than
+those in the traditional nursery condition. But through age 15, a
+shocking difference was observed when the researchers
+expanded the measurement of outcomes to include community
+behavior. They found that the DI group reported committing more
+acts of misconduct, two and a half times more, than the
+High/Scope group. Additionally, the DI group reported that they
+were not as well thought of by their families as were those in the
+other two groups. The DI group also had fewer members reporting
+engagement in positive social activities(Schweinhart & Weikart,
+1997).
+    This study drew swift criticism from proponents of Direct
+Instruction. Carl Bereiter quickly and rightly pointed out the
+possible conflict of interests of the researchers, who were the
+developers and owners of High/Scope, which was and still is a
+major competitor of DI. High/Scope also was not shown to be
+effective in the outcomes measured in Project Follow Through.
+Moreover, Bereiter (1986) challenged the validity of the findings,
+pointing out flaws in data collection and analysis.
+    About 10 years later, in 1997, the researchers published their
+latest findings. The children were then 22 years old. This follow-up
+study was more valid methodologically and addressed the
+challenges raised by Bereiter. Among other results, the study
+(Schweinhart & Weikart, 1997) found:
+
+
+
+
+                                73
+
+[p. 74]
+
+     The High/Scope group did better than the Direct Instruction
+     group in life quality outcomes such as highest year of
+     schooling planned, higher percentage living with spouse,
+     fewer sources of irritation, less self-reported misconduct at
+     age 15, fewer felony arrests, and fewer arrests for property
+     crimes.
+     The nursery school group had fewer suspensions from work
+     and fewer felony arrests at age 22 than the Direct Instruction
+     group.
+     Both the High/Scope and nursery school groups experienced
+     fewer years of identified emotional impairment or disturbance
+     and involved in more volunteer work than the Direct
+     Instruction group.
+
+    There are a number of issues that threaten the validity of the
+High/Scope studies. First, the conflict of interests was obvious.
+The researchers all had a vested interest, both ideologically and
+financially, in the success of High/Scope and failure of Direct
+Instruction because they are direct competitors. David Weikart
+was the initiator of High/Scope and Lawrence Schweinhart was
+the president of High/Scope Educational Research Foundation at
+the time. Second, the sample size was extremely small. With a
+total of 68 children placed in three conditions, each group had
+only about 23 members. With natural attrition over the years, only
+52 participants were included in the 1997 study. Although the
+researchers recognized the limitation of a small sample and took
+that into consideration in their analysis, it nonetheless significantly
+limits the study’s generalizability.
+
+  EFFECTS AND SIDE EFFECTS OF DIRECT INSTRUCTION
+
+There is more evidence of side effects of direct instruction.
+Despite DI advocates’ claim that DI does not stifle creativity, a
+review article by Penelope L. Peterson in 1979 found the contrary.
+DI indeed could suppress creativity and problem solving while
+boosting achievement test scores. After reviewing over 200
+studies, she concluded:
+   With direct or traditional teaching, students tend to do slightly better on
+   achievement tests, but they do slightly worse on tests of abstract
+   thinking, such as creativity and problem solving. Conversely, with open
+
+
+
+                                       74
+
+[p. 75]
+
+   teaching, students do somewhat worse on achievement tests, but they
+   do somewhat better on creativity and problem solving. Furthermore,
+   open approaches excel direct or traditional approaches in increasing
+   students’ attitudes toward school and toward the teacher and in
+   improving students’ independence and curiosity. In all these cases, the
+   effects were small. (p. 47)
+
+Suppressing Curiosity and Creativity
+Peterson’s observations are theoretically plausible. Direct
+instruction can be effective “in promoting rapid and efficient
+learning of target material”(Bonawitza et al., 2011, p. 322), but it
+can negatively impact creativity because “instruction necessarily
+limits the range of hypotheses children consider” (p. 322) and their
+attempt to explore novel situations. This reasoning was supported
+by evidence from two experimental studies. Findings of both
+studies were published in the journal Cognition (Bonawitza et al.,
+2011; Buchsbauma, Gopnika, Griffiths, & Shaftob, 2011).
+    In one study, Elizabeth Bonawitza at the University of
+California, Berkeley, and colleagues conducted two experiments
+among preschoolers. In the first experiment, 85 preschoolers
+aged from 48 to 72 months were randomly assigned into four
+conditions: one pedagogical and three non-pedagogical, which
+included interrupted, naïve, and baseline. The task was to play
+with a novel toy. In the pedagogical condition, the experimenter
+acted like a teacher using direct instruction. She told the children,
+“Look at my toy! This is my toy. I’m going to show you how my toy
+works. Watch this!” She then proceeded to demonstrate one of the
+multiple ways of playing with the toy. The interrupted condition
+had exactly the same treatment except that the experimenter
+interrupted herself and moved away from the scene immediately
+after the demonstration. In the naïve condition, the experimenter
+told the children she had just found the toy and as if by accident
+discovered the way to play with the toy by saying, “Huh! Did you
+see that? Let me try to do that!” She then performed the same
+action, but as if it was an accidental discovery of the function. In
+the baseline condition, the experimenter did not initially
+demonstrate the use of the toy. She simply called children’s
+attention to the toy by saying, “Wow, see this toy? Look at this!” To
+match the amount of familiarization time in other conditions, she
+looked at the toy for about 2 seconds and put it back on the table.
+
+
+                                     75
+
+[p. 76]
+
+In all conditions, after the initial introduction, the experimenter
+encouraged the children to figure out how the toy worked and then
+left them to play with it (Bonawitza et al., 2011, p. 322).
+    The researchers video-recorded all sessions and compared
+children’s total time playing, the number of unique actions
+performed, the proportion of time spent on the demonstrated
+function, and the total number of functions discovered. Their data
+suggest
+   that teaching constrains children’s exploration and discovery. Children
+   who were taught a function of a toy performed fewer kinds of actions of
+   the toy and discovered fewer of its other functions, than children who
+   did not receive a pedagogical demonstration, even though all children
+   were explicitly encouraged to explore the toy. (Bonawitza et al., 2011, p.
+   325)
+
+    The results of the second experiment confirmed findings of the
+first. It also found that children could infer pedagogical intentions.
+In other words, even if children are not directly instructed but are
+given the opportunity to overhear instructions to their peers, they
+believe teaching is happening and that they should follow the
+instructor.
+    The other study (Buchsbauma et al., 2011) provides more
+evidence that direct instruction is efficient and effective in teaching
+targeted knowledge, but inhibits curiosity and creativity. The study
+also was conducted with a group of preschoolers using toys. The
+results show that in situations where the experimenter adopted
+the role of an instructor and directly gave instructions and
+demonstrations, children were more likely to imitate the instructor
+than in other conditions. But they were found to be less likely to
+explore and come up with novel solutions (Buchsbauma et al.,
+2011).
+
+                 Drect instruction is efficient and
+                 effective in teaching targeted
+                 knowledge, but inhibits curiosity and
+                 creativity.
+
+   Similar findings are reported in math learning (Kapur, 2014).
+Manu Kapur, currently professor and chair of learning sciences
+and higher education at ETH Zurich, Switzerland, conducted an
+experiment that found students generated more solutions to
+
+
+                                      76
+
+[p. 77]
+
+problems before instruction than after. Students who received
+instruction first tended to produce only the correct solutions they
+were taught. Kapur (2016) thus suggests that instruction seems to
+constrain students’ search for novel solutions, which is necessary
+for creativity and inventiveness.
+
+Unproductive Successes
+Kapur (2016) used “unproductive success” to characterize direct
+instruction in a recent article in Educational Psychologist.
+According to Kapur, unproductive success is intervention that
+“may maximize performance in the shorter term without
+maximizing learning in the longer term … it is possible for
+students to show high performance on memory tasks or carrying
+out problem-solving procedures without a commensurable
+understanding of what it is that they are doing” (p. 290).
+    Kapur substantiated his assertion with empirical evidence. He
+conducted a quasi-experimental study where students were
+placed in two different conditions: direct instruction, in which
+students received teacher-led lectures guided by the course
+workbook, and productive failure, in which first students were
+asked to solve complex math problems and then the teacher
+provided explanations of “canonical” solutions. Kapur found that
+students in the direct instruction condition were initially more
+successful in solving well-structured problems (Kapur & Bielaczyc,
+2012). However, in the end, their performance on tasks that
+required deeper conceptual understanding was inferior to that of
+students in the productive failure condition.
+    Another form of unproductive success of direct instruction is
+that it may be more effective in teaching knowledge and skills than
+discovery learning, but the knowledge and skills acquired through
+direct instruction do not transfer to authentic contexts. In an
+attempt to counter this claim about direct instruction, Carnegie
+Mellon University psychologist David Klahr and Director of Applied
+Research and Evaluation at the University of Pittsburgh Milena
+Nigam conducted an experimental study on the effectiveness of
+direct instruction and discovery learning in science learning. The
+experiment was designed to see whether direct instruction, which
+previously had been confirmed through experiments to be more
+effective than discovery learning in teaching children an
+
+
+                                77
+
+[p. 78]
+
+elementary school science objective—control-of-variables strategy
+(CVS) (Klahr & Nigam, 2004)—would result in a level of transfer to
+authentic contexts similar to that in discovery learning.
+
+               Another form of unproductive
+               success of direct instruction is that …
+               knowledge and skills acquired
+               through direct instruction do not
+               transfer to authentic contexts.
+
+    The results show that direct instruction was much more
+effective in teaching the 3rd- and 4th-graders the concept of CVS,
+and the children who learned the concept through direct
+instruction were equally as good at applying the concept to
+authentic contexts the next day as children who learned the
+concept through discovery learning. Thus, Klahr and Nigam
+concluded that how children learned a concept (learning path)
+does not affect their ability to apply the concept. Hence, direct
+instruction is superior to discovery learning because it can
+produce more successful learning without affecting the longer-
+term goal of transfer (Klahr & Nigam, 2004).
+
+               The initial success of DI comes at the
+               cost of inferior performance on
+               transfer later.
+
+    This conclusion was soon proved to be wrong. David Dean Jr.
+and Deanna Kuhn, two psychologists at Teachers College,
+Columbia University, conducted an almost identical study to that
+by Klahr and Nigam, except that they followed the progress over
+an extended period of time. They found that “brief direct
+instruction is capable of producing a significant level of correct
+performance with respect to the control of variables strategy,
+immediately following instruction” (Dean & Kuhn, 2007, p. 394).
+However, at week 11, DI’s effects began to disappear. The
+performance of the direct instruction group on transfer was
+significantly lower than that of the children in the comparison
+group at week 11 and week 17. The study shows that the
+immediate success of DI is unnecessary because discovery
+learning eventually can lead to the same level of learning. More
+
+
+
+                                78
+
+[p. 79]
+
+important, the initial success of DI comes at the cost of inferior
+performance on transfer later(Dean & Kuhn, 2007).
+
+                            SUMMARY
+Obviously, we should be very cautious about drawing any general
+conclusions based on just a few studies. However, the philosophy
+underlying the studies is what we need in educational research.
+An approach that simultaneously studies effects and side effects
+of educational interventions holds great promise to resolve long-
+fought battles with empirical evidence. These studies essentially
+confirm that DI can be effective in knowledge transmission and
+suppress creativity and curiosity at the same time. In education,
+we need effective ways to both transmit knowledge and foster
+creativity. DI has its place in education. However, its side effects
+need to be minimized. To advance education, it is thus important
+to direct efforts to exploring when DI should be used, for what
+purpose, and for which population, as well as strategies to
+mitigate its adverse effects on creativity.
+    More important, studies like these give consumers information
+to make choices. Knowing the effects and side effects of
+educational interventions, consumers (policymakers, educators,
+parents, and students) can decide what interventions and
+instructional methods to adopt and can understand the potential
+risks and benefits of their decisions. In the case of DI, if further
+investigations confirm that its effectiveness in promoting rapid and
+efficient mastery of knowledge and skills comes at the expense of
+creativity and curiosity, education consumers can choose whether,
+when, or to what extent they wish to adopt it, or whether they want
+to turn to discovery learning. What is of particular importance is
+whether the damage to creativity and curiosity is long term and
+extends beyond the immediate situation. A one-time treatment of
+direct instruction is unlikely to inhibit children’s curiosity and
+creativity for life. But what if children are exposed to only direct
+instruction for 12 years or longer? Would it cause them to become
+less creative?
+
+
+
+
+                                79
+
+[p. 228]
+
+1. The Coleman Report (Coleman et al., 1966) is one of the most influential and
+controversial studies concerning education in the United States. The study
+found enormous racial gaps in educational achievement.
+
+
+
+
+                                     228

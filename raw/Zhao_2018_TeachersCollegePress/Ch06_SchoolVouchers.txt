@@ -1,0 +1,808 @@
+[p. 122]
+
+CHAPTER 6
+
+
+
+
+   122
+
+[p. 123]
+
+    From When Is It Effective to Who
+             Gets Hurt
+                When Vouchers Don’t Work
+
+“Our results indicate that a general increase in teacher cognitive
+abilities would increase the achievement gap between high and
+low-performing students, both by raising the achievement of high-
+performing students and lowering it for low-performing ones,” write
+Erik Gronqvist and Jonas Vlachos(2008, p. 27), researchers at the
+Swedish Research Institute of Industrial Economics, summarizing
+their findings from a study that examined the impact of teacher
+cognitive and noncognitive abilities on student achievement.
+Using longitudinal data, the researchers studied the impact of
+middle school teachers’ GPA in upper secondary school on
+student achievement. They found “that while high-ability students
+benefit from being matched to a high cognitive teacher, such a
+match is even detrimental for lower achieving students” (p. 26).
+They also found that low-performing students benefit from
+teachers with high social abilities, while teachers’ social ability had
+negligible effect on high-aptitude students.
+
+                Low-performing students benefit from
+                teachers with high social abilities,
+                while teachers’ social ability had
+                negligible effect on high-aptitude
+                students.
+
+   These findings fly in the face of the growing call for recruiting
+top-scoring high school graduates into the teaching profession
+(Auguste, Kihn, & Miller, 2010; McKinsey& Company, 2007).
+Despite the lack of convincing evidence that teachers’ academic
+performance in high school benefits all students (Gronqvist&
+Vlachos, 2008; Meroni, Vera-Toscano, & Costa, 2015; Rice,
+2003), McKinsey, the globally influential consulting firm, has been
+urging nations to attract and retain the top-third high school
+graduates in careers in teaching (Auguste et al., 2010; McKinsey
+
+
+                                 123
+
+[p. 124]
+
+& Company, 2007). McKinsey’s advice was based on its analysis
+of policies and practices in top-performing countries on PISA. The
+firm claims to have found that high-performing countries tend to
+recruit and retain top-scoring high school graduates in the
+teaching profession. For example, Singapore, Finland, and South
+Korea draw 100% of their teachers from the top third of the
+academic pool, according to the authors of the McKinsey report.
+In contrast, only 23% of U.S. teachers come from the top third of
+college graduates—and in high-poverty schools, that rate drops to
+14%. Hence, the authors believe that putting top scorers in
+classrooms will improve student achievement (Auguste et al.,
+2010).
+    McKinsey’s suggestion amounts to another panacea solution
+in education. But apparently, as the Swedish study demonstrates,
+the McKinsey panacea, like all other cure-all education solutions,
+is no more than a myth, “an urban legend,” as the Finnish
+education scholar Pasi Salhberg(2017) calls it. There is no
+evidence that Finland, a consistently high PISA performer, has
+been picking top academic performers to become teachers.
+Instead, the country that has received global admiration for its
+education has deliberately avoided using high school academic
+performance as a criterion for selecting teacher candidates
+because “the best students are not always the best teachers” (p.
+60).
+
+               Teachers who were the best students
+               can be the worst nightmares for low-
+               achieving students.
+
+    Worse yet, the teachers who were the best students can be
+the worst nightmares for low-achieving students, as the Swedish
+researchers found. The best students, when they become
+teachers, do not benefit their lowest-achieving students. On the
+contrary, they cause them harm. This is a perfect example of one
+of the major causes of adverse side effects in education:
+individual variability.
+
+               The effect of any treatment is the
+               result of interaction between the
+               characteristics of the treatment and
+               characteristics of the individual.
+
+                               124
+
+[p. 125]
+
+    Just as people can have different responses to the same
+medical treatment because of individual variability in genes,
+environment, and life style, students can have different reactions
+to the same educational treatment because of their individual
+conditions. In other words, the effect of any treatment is the result
+of interaction between the characteristics of the treatment and
+characteristics of the individual. There is a long history of studying
+this interaction in education.
+
+            APTITUDE–TREATMENT INTERACTION
+
+In 1957, Lee Cronbach, one of the most prominent and influential
+educational psychologists in history, called on psychologists to
+study the “interaction of treatment and individual” in his essay
+“The Two Disciplines of Scientific Psychology,” published in the
+American Psychologist. He observed the unhealthy and
+unproductive division in psychology between those who sought to
+develop an effective treatment that would apply to all individuals
+and those who focused on identifying unchangeable individual
+human traits. “Thus we come to have one psychology which
+accepts the institution, its treatment, and its criterion and finds
+men to fit the institution’s needs. The other psychology takes man
+—generalized man—as given and challenges any institution which
+does not conform to the measure of this standard man”
+(Cronbach, 1957, p. 679).
+    While both lines of pursuit were meaningful, neither one was
+completely correct because “the persons treated usually are
+observed to differ in their response to treatment, and also to differ
+from one another in many other correlated ways” (Snow, 1991, p.
+205). The questions regarding any treatment thus should go
+beyond the usual “what is best” or “how the treatment can be
+made better.” An important additional question should be: Is the
+treatment best or better for whom, when, and why?, according to
+Richard Snow (1991), another prominent Stanford educational
+psychologist and close collaborator with Cronbach. “The aptitude–
+treatment interaction (or ATI) paradigm was invented to address
+these questions in consort,” wrote Snow (1991) more than 3
+decades after Cronbach’s proposal in 1957:
+
+
+
+
+                                 125
+
+[p. 126]
+
+   ATI methodology is designed to take individual differences among
+   treated persons into account systematically in treatment evaluation—to
+   assess the degree to which alternative treatments have different effects
+   as a function of person characteristics and thus determine whether
+   particular treatments can be chosen or adapted to fit particular persons
+   optimally. Beyond methods for assessing interactions among person
+   and situation variables, however, the approach offers a framework for
+   new theories of aptitude interpreted as personal readiness to profit from
+   particular treatment situations. (p. 205)
+
+                 An important additional question
+                 should be: Is the treatment best or
+                 better for whom, when, and why?
+
+    Recognizing the interaction between treatment and individuals
+was a conceptual revolution in intervention sciences. It had great
+implications for education and other fields such as psychotherapy
+and medicine (Caspi & Bell, 2004; Snow, 1991). ATI quickly
+gained popularity among researchers who were interested in
+finding the best treatment for individuals instead of the average
+treatment. Educational researchers studied the effects of
+matching treatment with individual characteristics or aptitude.
+Instructional designers tried to design individualized learning
+programs according to the characteristics of individual students
+(Cronbach, 1975; Cronbach & Snow, 1981; Kieft, Rijlaarsdam, &
+van den Bergh, 2008; Snow, 1978, 1992).
+
+                 Recognizing the interaction between
+                 treatment and individuals was a
+                 conceptual revolution in intervention
+                 sciences.
+
+   Unfortunately, the problem of interactions between aptitudes
+and treatments is extremely complex. Due to this complexity and
+the failure of some researchers to follow the methodological
+advice of Snow and Cronbach, there was much inconsistency in
+empirical evidence of the existence of ATI (Cronbach, 1975;
+Snow, 1992). The inconsistent findings led many educational
+psychologists to ignore or reject the ATI phenomenon, calling it a
+fad (Corno et al., 2001). But it is no fad. “ATI are ubiquitous in
+education,” wrote Snow in 1992 (p. 11), summarizing decades of
+ATI research.
+
+
+                                     126
+
+[p. 127]
+
+    ATI research has not resulted in significant practical
+improvements in education, or in clear identification of how
+aptitude interacts with treatment. (There are many reasons for
+this, but they are outside the scope of this book.) As result,
+interest in ATI has waned over the years. Today there is not nearly
+as much interest among educational researchers in ATI as before.
+However, ATI is extremely relevant today, as it was from the
+1960s to the 1980s. Cronbach’s and Snow’s groundbreaking and
+visionary thinking and work provide an important foundation for
+future work on effects and side effects.
+    The most important contribution of ATI research is its empirical
+evidence of the ubiquitous existence of the phenomenon that
+individuals respond to the same treatment differently. Simply
+stated, the same treatment has different effects on different
+individuals. Individual characteristics play an important role in
+mediating the effect of treatment, a role that cannot be neglected.
+As Cronbach said in 1957: “If tranquilizers make everybody happy,
+why bother to diagnose patients to determine which treatments
+they should have? And if televised lessons can simplify things so
+that every freshman will enjoy and understand quantum
+mechanics, we will need neither college aptitude tests nor final
+examinations” (p. 678).
+
+               LESSONS FROM ATI RESEARCH
+
+There are other important contributions, of which the most
+relevant for understanding side effects are the continually refined
+conceptualizations of the complexity of interactions between
+treatment and individual, as well as the insightful definitions of
+aptitude and treatment.
+
+Interactions Are Complex
+In the view of ATI champions, the interaction between treatment
+and characteristics of the individual is extremely complex. As
+researchers began reporting inconsistent findings, Cronbach
+(1975) realized that he had been “shortsighted not to apply the
+same argument to interaction effects themselves” (p. 119). In
+other words, the effect of a treatment is dependent not only on
+one of the characteristics of the individual but also on further
+
+
+                                127
+
+[p. 128]
+
+variables. Essentially, interaction should not be limited to simply
+the first-order treatment with one characteristic.
+    This perspective on the complex and dynamic nature of
+interaction moves beyond simplistic views of the impact of
+educational interventions on individuals. The effect varies
+according to a host of interacting characteristics of individuals.
+The effect may be observed immediately, but also can be
+undetected until later. Thus, the effect, positive or negative, of a
+treatment must be examined in the context of multiple variables
+and over a long period of time.
+
+Aptitude Is More Than Intelligence
+Cronbach and Snow also conceived aptitude to be much broader
+than its traditional definition. According to them, aptitude includes
+intelligence, abilities, personality, motivation, styles, attitudes, and
+beliefs. Moreover, aptitude is not conceived necessarily as a
+relatively stable trait. Instead, an aptitude is “a relational construct,
+interpreting the behavior of person-in-situation, and characteristics
+of the situation are as much a part of the definition of a particular
+aptitude construct as are characteristics of the person”(Snow,
+1991, p. 206).
+    This conceptualization leads to an expanded set of individual
+characteristics that can mediate the effect of a treatment. Besides
+the traditional traits such as intelligence, personality, and
+motivation, the set can include race/ethnicity, immigration status,
+age, gender, social status, and physical attributes. More
+important, it can include familial variables such as parental
+education, income, and family structures. It also can include
+characteristics of the community one lives in. In short, the specific
+context and the general environment students are in can interact
+with the treatment, causing the same treatment to have positive
+effects, no effects, or adverse side effects on different students in
+different situations.
+
+Treatment Is Dynamic
+
+Within the ATI framework, treatment also is defined broadly, “as
+any manipulable situation variable” (Snow, 1991, p. 206). This
+definition includes characteristics of the context and
+
+
+                                  128
+
+[p. 129]
+
+characteristics of the treatment. For example, whether an
+instructional method is implemented in small groups or large
+groups is a contextual characteristic of the treatment. When
+studying the effects of teachers’ academic background on student
+achievement, the teachers’ gender, age, religion, or even physical
+appearance is considered a characteristic of the treatment.
+“Although these variables are technically not manipulable, client
+experience is manipulable by assignment rules with respect to
+them,” writes Snow (1991). “Just as aptitude is a relational
+concept, so too is treatment, because persons construct and
+adapt their situations to fit their own characteristics, at least to
+some degree” (p. 206).
+
+              FROM EFFECTS TO SIDE EFFECTS
+The purpose of the ATI paradigm is to look for the main effects of
+treatment. Its interest is to determine whether or to what extent a
+treatment is effective in causing the intended outcomes for
+individuals or groups of individuals with certain characteristics.
+The body of literature following the ATI paradigm contains
+evidence that the same treatment that produces positive main
+effects for people with certain aptitudes can lead to adverse
+unintended side effects for students with other aptitude patterns.
+
+               The purpose of the ATI paradigm …
+               is to determine whether or to what
+               extent a treatment is effective in
+               causing the intended outcomes for
+               individuals or groups.
+
+   The findings of the Swedish study mentioned in the opening
+paragraph of this chapter, for example, suggest that high-GPA
+teachers have the intended main effect (raising academic
+achievement) for high-achieving students, but the effect is
+negative for low-achieving students (Gronqvist & Vlachos, 2008).
+This is similar to the adverse side effect of thalidomide for
+pregnant women. A similar observation was made in a study
+published in 1979 in the AmericanEducational Research Journal:
+“Educated/secure teachers were quite unsuccessful with
+dependent and low achieving students who were in the control
+
+
+
+                                129
+
+[p. 130]
+
+treatment. On the other hand, they did best with high achieving
+students in the control group” (Ebmeier & Good, 1979, p. 11).
+    There are more examples. Recall the debate about the effects
+and side effects of direct instruction discussed in Chapter 3. Here
+is more evidence that direct instruction affects different students in
+different ways, some positively and some negatively. A 1981 study
+by Janicki and Peterson found that the effectiveness of direct
+instruction was dependent on students’ self-perception of personal
+control: Students who had a high internal locus of control did
+worse in math in direct instruction than in a small-group variation
+of direct instruction. The authors concluded that “direct instruction
+would be effective for external students, who have a locus of
+control that matches the actual teaching situation, and detrimental
+for internal students, who may be frustrated in a situation where
+they have little control” (pp. 77–78).
+
+                Literature following the ATIparadigm
+                contains evidence that the same
+                treatment that produces positive main
+                effects for people with certain
+                aptitudes can lead to adverse
+                unintended side effects for students
+                with other aptitude patterns.
+
+    There are ample examples in the ATI literature of potential
+negative side effects of the same interventions on students with
+different characteristics. Working memory capacity has been
+found to affect the effectiveness of different math instructional
+approaches (Fuchs et al., 2014). Students with low prior domain
+knowledge benefited from exploratory activities that preceded
+explicit instruction, but the same method had a negative effect on
+students with higher prior domain knowledge (Fyfe, Rittle-
+Johnson, & DeCaro, 2012). Dyslexic children’s initial response
+variability when processing sounds was found have an impact on
+the degree to which they benefited from wearing assistive
+listening devices to improve their phonological awareness and
+reading performance, with some benefiting more and others much
+less. And even worse, some experienced a negative effect
+(Hornickel, Zecker, Bradlow, & Kraus, 2012).
+
+
+
+
+                                 130
+
+[p. 131]
+
+               Students with low prior domain
+               knowledge benefited from exploratory
+               activities that preceded explicit
+               instruction, but the same method had
+               a negative effect on students with
+               higher prior domain knowledge.
+
+    The body of ATI literature confirms one of the two most
+important mechanisms that cause adverse side effects in
+education: individual variability. It clearly shows that the same
+treatment can have different effects on students with different
+characteristics or aptitudes. For some students, the effect can be
+detrimental, certainly unintended by the developers of the
+treatment. In other words, one student’s medicine can be another
+student’s poison. Individual variability as a cause of adverse side
+effects is illustrated in the case of school choice programs.
+
+   WHO GETS HURT: THE CASE OF SCHOOL VOUCHERS
+
+School choice has been one of the greatest debates in American
+education for many decades, since the 1950s when the free-
+market economist Milton Friedman, a Nobel prize winner in
+economic science, proposed to turn public education into a free
+market (Carnoy, 2001; Fowler, 2002; Friedman, 1955; Greene,
+2011; Willingham, 2017). The debate has become fiercer in recent
+years as many states have begun to implement various forms of
+school choice, such as public charter schools, magnet schools,
+and cross-district choices, resulting in greater levels of
+privatization and marketization (Ravitch, 2013). The election of
+Donald Trump as U.S. president in 2016 and his appointment of
+Betsy DeVos as Secretary of Education have made the debate
+even fiercer because of their strong support for school vouchers,
+that is, using public funds to support children attending private
+schools (Willingham, 2017).
+
+               The election of Donald Trump as U.S.
+               president … and his appointment of
+               Betsy DeVos … have made the
+               debate even fiercer because of their
+               strong support for school vouchers,
+
+
+
+                               131
+
+[p. 132]
+
+              … using public funds to support
+              children attending private schools.
+
+    The debate is centered on whether school choice ultimately
+improves American education. Proponents believe it does. Milton
+Friedman, sometimes called the grandfather of vouchers, and his
+wife Rose Friedman launched the Friedman Foundation for
+Educational Choice to “promote school choice as the most
+effective and equitable way to improve the quality of K–12
+education in America” (Forster, 2016). Opponents disagree
+(Ravitch, 2013). There are many different points of contention,
+which include whether school choice negatively affects public
+schools and whether school choice results in social segregation.
+But foremost and most important is whether school choice leads
+to better achievement for students participating in the choice
+programs.
+
+              There are many different points of
+              contention, which include whether
+              school choice negatively affects
+              public schools and whether school
+              choice results in social segregation.
+              But … most important is whether
+              school choice leads to better
+              achievement.
+
+    Since the 1990s, empirical evidence has emerged. Both sides
+have been using the same body of evidence to argue for and
+against school choice, despite its imperfect nature. The central
+point of disagreement is the size of the effect. The same body of
+evidence has generated different conclusions (Carnoy, 2001;
+Forster, 2016; Lubienski, 2016; Shakeel, Anderson,& Wolf, 2016).
+Proponents seem to have found more significant positive effects
+of the programs than independent researchers(Carnoy, 2001).
+
+              Even if the programs did have
+              positive effect on average, … we
+              need to know whether or to what
+              degree they caused damage to some
+              students due to individual variability.
+
+
+
+                              132
+
+[p. 133]
+
+    But the debate has missed an important point. The debate has
+been concerned only about the effect on average, on everyone in
+the programs, resulting in efforts from both sides to argue over the
+size of either the positive effect or the negative effect. Lessons
+from ATI research teach us that we need to pay attention to
+individual variability. That is, the effect of school choice is
+dependent on individual characteristics. Thus, even if the
+programs did have positive effect on average, and this question
+continues to be debated, we need to know whether or to what
+degree they caused damage to some students due to individual
+variability.
+
+“The Win–Win Solution”
+In May 2016, Greg Forster, a fellow at the Friedman Foundation
+for Educational Choice, released the 4th edition of a report about
+private school choice programs. As its title, A Win-Win Solution:
+The Empirical Evidence on School Choice, suggests, this series of
+reports aims to provide empirical evidence about the effects of
+school choice. Forster claims to have systematically reviewed
+publicly available empirical studies that used the “gold standard”
+of research methods—random assignment of participants. He
+concludes:
+   The empirical evidence shows that choice improves academic
+   outcomes for participants and public schools, saves taxpayer money,
+   moves students into more integrated classrooms, and strengthens the
+   shared civic values and practices essential to American democracy. (p.
+   1)
+
+    Essentially, Forster tries to advocate school choice as a
+panacea. He argues that empirical evidence obtained through the
+most rigorous research method shows that even the most
+controversial form of school choice, vouchers to send children to
+private schools, is a “win–win” solution for everyone in every
+aspect. Everybody benefits and nobody loses. Forster was not
+alone in relying on the gold standard of research design to
+buttress his argument for the effect of school vouchers. A group of
+voucher advocates at the University of Arkansas produced a
+report that shows positive effect of vouchers after “a meta-analytic
+and systematic review” of “the participant effects of private
+
+
+                                   133
+
+[p. 134]
+
+vouchers across the globe” (Shakeel et al., 2016, p. 1). Both
+reports have been criticized for their biased selection of studies
+and flawed analysis (Lubienski, 2016).
+
+                 Both reports have been criticized for
+                 their biased selection of studies and
+                 flawed analysis.
+
+    We are interested in side effects, adverse effects on groups of
+individuals with certain characteristics. There is no need to
+challenge Forster’s selection of studies and analysis because his
+report and the studies present clear evidence of the existence of
+side effects due to individual variability.
+
+A Win–Lose Solution
+Foster’s claim about the academic benefits of choice for
+participants was based on 18 studies using random-assignment
+methods. He concluded that “this body of evidence shows that
+school choice benefits students”:
+   Fourteen studies find positive effects on school choice participants: six
+   find choice had a positive effect across all students participating and
+   another eight find choice had a positive effect on some student groups
+   and no visible impact on other students. Two studies find no visible
+   effect from choice. Two studies on Louisiana’s voucher program find
+   that it had a negative effect. (Forster, 2016, p. 10)
+
+    Forster’s own data do not support his sweeping conclusion.
+Only six out of 18 studies, or about 30% of the studies, found
+positive effect across all students. The other eight studies Forster
+counted as having a positive effect actually had mixed results:
+positive for some and no visible effect on others. Furthermore, two
+studies found outright negative effect.
+    Judging from the evidence, school choice, just like all other
+educational interventions, is no panacea. It is subject to the law of
+aptitude–treatment interaction. Its effect is dependent on
+individual characteristics and contexts. The University of Arkansas
+report found that effect sizes of programs varied a great deal
+across countries and locations as well. The report’s authors found
+that the overall results “indicate that school vouchers have
+positive effects in both reading and math, but that these impacts
+
+
+                                     134
+
+[p. 135]
+
+are largest in programs outside of the US” (Shakeel et al., 2016,
+p. 33). Furthermore, they found no effect on reading in the United
+States but large positive effects in other countries, with the largest
+in Bogota, Colombia. This suggests that school choice programs
+can help or hurt depending on the context in which they are
+implemented.
+
+                Forster’s own data do not support his
+                sweeping conclusion.
+
+Effects of Contextual Variability
+
+The contexts in which a treatment is implemented can mediate its
+effect and cause adverse side effects. In one context, the
+treatment may result in its intended main effect, while causing
+harm in another context. As illustrated by the evidence (Figure
+6.1) Forster used, the voucher programs had different effects
+depending on location. The voucher program in Louisiana had
+negative effect, causing a decline in students’ achievement
+(Abdulkadiroglu, Pathak, & Walters, 2015; Mills & Wolf, 2016).
+The voucher programs in Washington, DC; Charlotte; and
+Milwaukee all were found to have positive effect for all students,
+while the majority of the studies of the New York City program
+found the effect to be positive for some students, with no or
+negative effect on others, as did the program in Dayton. The one
+study of the Toledo voucher program found no visible effect.
+    There is not much research about what and how contextual
+factors interact with school choice programs, but there is no lack
+of speculation. In an attempt to defend school choice as a “win–
+win” solution, Forster explains the significant negative impact of
+the Louisiana voucher program, found by two studies
+(Abdulkadiroglu et al., 2015; Mills & Wolf, 2016), as the result of
+“poor program design and fear of future action from hostile
+regulators” that led to low participation of private schools(Forster,
+2016, p. 12). Consequently, participating private schools “are
+likely to be the worst performing schools” (p. 13). Mark Dynarski
+(2016) argues that the negative effect may be due to the decline
+of quality of private schools and the narrowing gap in quality
+between public and private schools in Louisiana. The University of
+Arkansas report suggests that funding types can influence the
+
+
+                                 135
+
+[p. 136]
+
+effect of school choice programs. The report’s authors found that
+publicly funded vouchers delivered larger effect sizes than
+privately funded ones, but the difference is largely influenced by
+the outsized effect of one publicly funded program in Bogota,
+Colombia.
+
+               There are certainly … contextual
+               variables, such as population density,
+               transportation, culture, race/ethnicity
+               mixture, and religion in a given
+               location, that can influence the effect
+               of school choice, resulting in positive,
+               none, or negative impact on students.
+
+    There are certainly other contextual variables, such as
+population density, transportation, culture, race/ethnicity mixture,
+and religion in a given location, that can influence the effect of
+school choice, resulting in positive, none, or negative impact on
+students. Whatever the reason or combination of reasons, school
+choice is not a panacea. When it helps some, it is bound to hurt
+others. Thus, policymakers and parents cannot blindly adopt it or
+reject it without considering its effects and side effects.
+      Figure 6.1. Nature of Effect on Academic Outcomes of Choice
+   Participants by Location*
+
+
+
+
+                                136
+
+[p. 137]
+
+* Adapted from Forster (2016). Some of the publication years in the original
+report are changed to match actual years of publication.
+
+
+
+
+                                   137
+
+[p. 138]
+
+Effects of Student Variability—Tankers and Leapers
+
+The effect of attending private schools supported by school choice
+varies a great deal among participating students and across
+cohorts. Some students benefited, but some were hurt. Also, there
+were “tankers”—students who fell more than 1.5 standard
+deviations—and “leapers”—students whose scores rose by more
+than 2 standard deviations. They greatly influence the overall
+effect of programs, suggesting the different effect on different
+students. Different sites also saw inconsistent patterns of effects
+across cohorts, with the Washington, DC, program the only site
+that showed relatively consistent achievement gains across
+grades (Carnoy, 2001).
+
+               The effect of attending private
+               schools supported by school choice
+               varies a great deal among
+               participating students and across
+               cohorts.
+
+    What led to the tankers’ decline and the leapers’
+improvement? Why was there so much inconsistency across
+cohorts? There is evidence that individual variability played a role.
+For example, a group of researchers from the University of
+California, Irvine, found that the New York City voucher
+experiment “did little to influence student achievement” but had “a
+small negative effect for a small group of high-performing students
+after the first two years of the program” (Domina & Penner, 2013,
+p. 24). Similar findings were reported by another group of
+researchers (Barnard, Frangakis, Hill, & Rubin, 2003). The NYC
+experiment also was found to have a negative effect on non-Black
+students in math achievement (Krueger & Zhu, 2004). The effect
+of the Charlotte experiment also found different effects on
+students with different characteristics. For example, the effect was
+large and negative for African American students with mothers
+who dropped out of high school, while the effect was positive for
+those with mothers who graduated from college and those living in
+a two-parent home (Cowen, 2008).
+    There may be adverse effects on students with other
+characteristics, but these studies do not systematically report
+them, perhaps because the researchers did not intentionally look
+
+
+                                138
+
+[p. 139]
+
+for them in the data. It is also possible that the available data do
+not contain such evidence since interest has been on the overall
+effect instead of the effect on different individuals. It also should
+be kept in mind that the voucher programs have been designed to
+serve primarily low-income, minority students in urban areas. As a
+result, the student population studied is much more homogeneous
+than all students in American schools. Thus, when considering the
+expansion of school choice nationally, we must carefully study and
+report its effects and side effects on students with different sets of
+characteristics.
+
+Effects of Parent Variability
+Even if school choice led to positive effect for all students, not all
+parents are willing or able to participate. Parental choice hence
+adds another variable that influences the effect of school choice
+as an educational treatment. Characteristics of parents have been
+found to affect their decision to accept vouchers and send their
+children to private schools.
+    John Witte, professor of political science and public affairs at
+the University of Wisconsin, studied the Milwaukee Parental
+Choice Program and wrote a seminal book on school choice
+based on his study. In the book, The Market Approach to
+Education: Analysis of America’s First Voucher Program, Witte
+(2001) notes that African Americans and Hispanics are more likely
+than their White counterparts to apply to voucher programs like
+the one in Milwaukee, females are more likely to apply than
+males, and lower-income families are more likely to apply, as are
+mothers with higher levels of education. University of Chicago
+political science professor William Howell and Harvard University
+government professor Paul Peterson made both similar and
+different observations in their book, The Education Gap: Vouchers
+and Urban Schools (2006). In their studies, families with lower
+income were more likely to decline vouchers; there were more
+African American students among those who declined vouchers;
+and the mothers of students who declined had statistically
+significantly fewer years of education.
+
+                Characteristics of parents and the
+                homes children live in can affect
+
+
+                                 139
+
+[p. 140]
+
+               whether choice has positive, zero, or
+               negative effect…. Evidence of the
+               effect of voucher programs does not
+               support Forster’s rosy picture.
+
+    A more recent study of the voucher program in Charlotte found
+further evidence of the effect of parental characteristics. The
+researcher, Joshua Cowen, an education professor at the
+University of Wisconsin, found that parents who had attended
+some college were more likely to participate in the program.
+Students living in two-parent homes also were more likely to
+participate. African American parents were less likely to
+participate(Cowen, 2008). In summary, race, gender, education
+level, and family structure all mediate the effect of school choice
+on student achievement. Thus, characteristics of parents and the
+homes children live in can affect whether choice has positive,
+zero, or negative effect.
+    It is clear that the evidence of the effect of voucher programs
+does not support Forster’s rosy picture that school choice is the
+cure-all treatment to the education problems in America. The
+effect is far from uniformly positive for all students. Instead, it
+varies a great deal depending on the characteristics of the
+context, the students, and their parents. The effect can be
+negative for some students.
+
+                            SUMMARY
+
+One student’s medicine is another one’s poison. This chapter
+illustrates how negative side effects occur as a result of the
+interaction between students’ characteristics and educational
+treatments. Whether they are education policies to recruit and
+retain top-scoring high school graduates to the teaching
+profession, funding private schools with public dollars or allowing
+parents to choose schools, or practices such as direct instruction
+approaches, they cannot possibly affect all students positively in a
+uniform fashion. We should always be mindful of the potential
+adverse effects on some students due to their individual
+characteristics.
+
+               Negative side effects occur as a
+               result of the interaction between
+
+
+                                140
+
+[p. 141]
+
+               students’ characteristics and
+               educational treatments.
+
+    By the way, all the studies on the effects of school voucher
+programs found the effects to vary across different subjects. Most
+of the studies reported effects on only two subjects: reading and
+math. Many of the studies reviewed by Forster found more
+positive effect on math achievement than on reading. For
+example, a study of the Milwaukee program found positive effect
+on math achievement of low-income, minority students, but the
+“effects on the reading scores are as often negative as positive
+and are nearly always statistically indistinguishable from zero”
+(Rouse, 1998, p. 584). This difference confirms another major
+mechanism of side effects discussed earlier: a broad range of
+desirable and potentially competing educational outcomes.
+
+
+
+
+                               141
