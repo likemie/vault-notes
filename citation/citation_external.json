@@ -5649,14 +5649,12 @@
     "Cheung & Rensvold (2002)": "Cheung & Rensvold, 2002",
     "Cheung & Rensvold, 2002": "Cheung & Rensvold, 2002",
     "Cheung & Slavin (2012)": "Cheung & Slavin, 2012",
-    "Cheung & Slavin (2013a)": "Cheung & Slavin, 2013a",
-    "Cheung & Slavin (2013b)": "Cheung & Slavin, 2013b",
+    "Cheung & Slavin (2013)": "Cheung & Slavin, 2013",
     "Cheung & Slavin (2015)": "Cheung & Slavin, 2015",
     "Cheung & Slavin (2016)": "Cheung & Slavin, 2016",
     "Cheung & Slavin, 2012": "Cheung & Slavin, 2012",
-    "Cheung & Slavin, 2013": "Cheung & Slavin, 2013a",
-    "Cheung & Slavin, 2013a": "Cheung & Slavin, 2013b",
-    "Cheung & Slavin, 2013b": "Cheung & Slavin, 2013b",
+    "Cheung & Slavin, 2013": "Cheung & Slavin, 2013",
+    "Cheung & Slavin, 2013a": "Cheung & Slavin, 2013",
     "Cheung & Slavin, 2015": "Cheung & Slavin, 2015",
     "Cheung & Slavin, 2016": "Cheung & Slavin, 2016",
     "Cheung (2014)": "Cheung, 2014",
@@ -7410,6 +7408,8 @@
     "Decuypere & Simons, 2016": "Decuypere & Simons, 2016",
     "Decuypere et al. (2022)": "Decuypere et al., 2022",
     "Decuypere et al., 2022": "Decuypere et al., 2022",
+    "Dede (2008)": "Dede, 2008",
+    "Dede, 2008": "Dede, 2008",
     "Deeble & Vaughan (2018)": "Deeble & Vaughan, 2018",
     "Deeble & Vaughan, 2018": "Deeble & Vaughan, 2018",
     "Deem & Brehony (2005)": "Deem & Brehony, 2005",
@@ -10917,6 +10917,8 @@
     "Ghanizadeh et al., 2020": "Ghanizadeh et al., 2020",
     "Ghate & Hood (2019)": "Ghate & Hood, 2019",
     "Ghate & Hood, 2019": "Ghate & Hood, 2019",
+    "Ghebreyesus (2020)": "Ghebreyesus, 2020",
+    "Ghebreyesus, 2020": "Ghebreyesus, 2020",
     "Ghosh (2016)": "Ghosh, 2016",
     "Ghosh, 2016": "Ghosh, 2016",
     "Ghysels (2018)": "Ghysels, 2018",
@@ -12693,6 +12695,8 @@
     "Haskell, 1992": "Haskell, 1992",
     "Haskins & Baron (2011)": "Haskins & Baron, 2011",
     "Haskins & Baron, 2011": "Haskins & Baron, 2011",
+    "Haskins (2014)": "Haskins, 2014",
+    "Haskins, 2014": "Haskins, 2014",
     "Hassan & Madhum (2007)": "Hassan & Madhum, 2007",
     "Hassan & Madhum, 2007": "Hassan & Madhum, 2007",
     "Hassan et al. (2016)": "Hassan et al., 2016",
@@ -14822,6 +14826,10 @@
     "Jia, 2021": "Jia, 2021",
     "Jiahui et al. (2023)": "Jiahui et al., 2023",
     "Jiahui et al., 2023": "Jiahui et al., 2023",
+    "Jiang Menglin (1915)": "Jiang Menglin, 1915",
+    "Jiang Menglin, 1915": "Jiang Menglin, 1915",
+    "Jiang Qi (1919)": "Jiang Qi, 1919",
+    "Jiang Qi, 1919": "Jiang Qi, 1919",
     "Jiang et al. (2013)": "Jiang et al., 2013",
     "Jiang et al. (2020)": "Jiang et al., 2020",
     "Jiang et al. (2023)": "Jiang et al., 2023",
@@ -22411,6 +22419,8 @@
     "Olsen & Kagan, 1992": "Olsen & Kagan, 1992",
     "Olsen (1972)": "Olsen, 1972",
     "Olsen, 1972": "Olsen, 1972",
+    "Olson & Sabers (2008)": "Olson & Sabers, 2008",
+    "Olson & Sabers, 2008": "Olson & Sabers, 2008",
     "Olson & Wisher (2002a)": "Olson & Wisher, 2002a",
     "Olson & Wisher (2002b)": "Olson & Wisher, 2002b",
     "Olson & Wisher, 2002": "Olson & Wisher, 2002a",
@@ -27675,6 +27685,7 @@
     "Slavin (2009)": "Slavin, 2009",
     "Slavin (2013)": "Slavin, 2013",
     "Slavin (2014)": "Slavin, 2014",
+    "Slavin (2016)": "Slavin, 2016",
     "Slavin (2017)": "Slavin, 2017",
     "Slavin (2018)": "Slavin, 2018",
     "Slavin (2020)": "Slavin, 2020",
@@ -27728,6 +27739,7 @@
     "Slavin, 2009": "Slavin, 2009",
     "Slavin, 2013": "Slavin, 2013",
     "Slavin, 2014": "Slavin, 2014",
+    "Slavin, 2016": "Slavin, 2016",
     "Slavin, 2017": "Slavin, 2017",
     "Slavin, 2018": "Slavin, 2018",
     "Slavin, 2020": "Slavin, 2020",
@@ -31661,6 +31673,8 @@
     "Wettstein et al., 2014": "Wettstein et al., 2014",
     "Weßling (2011)": "Weßling, 2011",
     "Weßling, 2011": "Weßling, 2011",
+    "What Works Clearinghouse (2017)": "What Works Clearinghouse, 2017",
+    "What Works Clearinghouse, 2017": "What Works Clearinghouse, 2017",
     "Wheatley (1999)": "Wheatley, 1999",
     "Wheatley, 1999": "Wheatley, 1999",
     "Wheelahan (2010)": "Wheelahan, 2010",
@@ -49285,7 +49299,9 @@
         "Bangert-Drowns et al., 1985"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
       "title": "Effectiveness of Computer-Based Education in Secondary Schools"
     },
     "Bangert-Drowns et al., 1991a": {
@@ -60605,6 +60621,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/McGill Journal of Education/Argument_Bergeron_2017_MJE.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
@@ -64232,7 +64249,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Can government play moneyball?"
     },
     "Bridges et al., 2014": {
       "aliases": [
@@ -76253,14 +76270,15 @@
       "seen_in": [],
       "title": "Effective Reading Programs for Spanish-Dominant English Language Learners (ELLs) in the Elementary Grades: A Synthesis of Research"
     },
-    "Cheung & Slavin, 2013a": {
+    "Cheung & Slavin, 2013": {
       "aliases": [
-        "Cheung & Slavin, 2013a",
-        "Cheung & Slavin (2013a)"
+        "Cheung & Slavin, 2013",
+        "Cheung & Slavin (2013)"
       ],
-      "doi": "",
+      "doi": "10.1016/j.edurev.2013.01.001",
       "identity_keys": [
-        "Cheung & Slavin, 2013"
+        "Cheung & Slavin, 2013",
+        "Cheung & Slavin, 2013a"
       ],
       "isbn": "",
       "seen_in": [
@@ -76269,19 +76287,6 @@
         "wiki/concepts/educational-technology/Marginal Gains Hypothesis.md",
         "wiki/persons/us/Robert Slavin.md"
       ],
-      "title": ""
-    },
-    "Cheung & Slavin, 2013b": {
-      "aliases": [
-        "Cheung & Slavin, 2013b",
-        "Cheung & Slavin (2013b)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Cheung & Slavin, 2013a"
-      ],
-      "isbn": "",
-      "seen_in": [],
       "title": "The effectiveness of educational technology applications for enhancing mathematics achievement in K-12 classrooms: A meta-analysis."
     },
     "Cheung & Slavin, 2015": {
@@ -76309,7 +76314,7 @@
         "Cheung & Slavin, 2016",
         "Cheung & Slavin (2016)"
       ],
-      "doi": "",
+      "doi": "10.3102/0013189X16656615",
       "identity_keys": [
         "Cheung & Slavin, 2016"
       ],
@@ -76323,7 +76328,7 @@
         "wiki/facts/uk/National Pupil Database.md",
         "wiki/persons/china/Alan C. K. Cheung.md"
       ],
-      "title": ""
+      "title": "How methodological features affect effect sizes in education"
     },
     "Cheung, 2014": {
       "aliases": [
@@ -89260,6 +89265,21 @@
         "wiki/persons/belgium/Mathias Decuypere.md"
       ],
       "title": "Introduction: Space- and Time-Making in Education: Towards a Topological Lens"
+    },
+    "Dede, 2008": {
+      "aliases": [
+        "Dede, 2008",
+        "Dede (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dede, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": "Theoretical perspectives influencing the use of information technology in teaching and learning"
     },
     "Deeble & Vaughan, 2018": {
       "aliases": [
@@ -102545,7 +102565,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Evidence for ESSA standards and procedures"
     },
     "Ewald Terhart, 2011": {
       "aliases": [
@@ -115097,6 +115117,21 @@
       ],
       "title": ""
     },
+    "Ghebreyesus, 2020": {
+      "aliases": [
+        "Ghebreyesus, 2020",
+        "Ghebreyesus (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ghebreyesus, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": "WHO director-general's opening remarks at the media briefing on COVID-19"
+    },
     "Ghosh, 2016": {
       "aliases": [
         "Ghosh, 2016",
@@ -122652,7 +122687,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Fighting for reliable evidence"
     },
     "Guerra, 2016": {
       "aliases": [
@@ -128374,6 +128409,21 @@
         "wiki/persons/us/Carol Weiss.md"
       ],
       "title": ""
+    },
+    "Haskins, 2014": {
+      "aliases": [
+        "Haskins, 2014",
+        "Haskins (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Haskins, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": "Social programs that work"
     },
     "Hassan & Madhum, 2007": {
       "aliases": [
@@ -144121,6 +144171,36 @@
       "seen_in": [],
       "title": "A meta-analysis of the relationship between perceived social support and student academic achievement: the mediating role of student engagement."
     },
+    "Jiang Menglin, 1915": {
+      "aliases": [
+        "Jiang Menglin, 1915",
+        "Jiang Menglin (1915)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jiang Menglin, 1915"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/china/New Education Movement.md"
+      ],
+      "title": ""
+    },
+    "Jiang Qi, 1919": {
+      "aliases": [
+        "Jiang Qi, 1919",
+        "Jiang Qi (1919)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jiang Qi, 1919"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/china/New Education Movement.md"
+      ],
+      "title": ""
+    },
     "Jiang et al., 2013": {
       "aliases": [
         "Jiang et al., 2013",
@@ -156238,9 +156318,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Cheung_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Cheung_2021_ECNUROE.md",
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Guesses and hype give way to data in study of education"
     },
     "Kolakowski, 1978": {
       "aliases": [
@@ -159216,7 +159297,9 @@
         "Kulik et al., 1985"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
       "title": "Effectiveness of computer-based education in elementary schools"
     },
     "Kulik et al., 1986": {
@@ -199852,6 +199935,21 @@
       ],
       "title": ""
     },
+    "Olson & Sabers, 2008": {
+      "aliases": [
+        "Olson & Sabers, 2008",
+        "Olson & Sabers (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Olson & Sabers, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": "Standardized tests"
+    },
     "Olson & Wisher, 2002a": {
       "aliases": [
         "Olson & Wisher, 2002a",
@@ -230015,7 +230113,9 @@
         "Schmidt et al., 2009"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
       "title": "Constructivist, problem-based learning does work: A meta-analysis of curricular comparisons involving a single medical school"
     },
     "Schmidt, 1985": {
@@ -238788,7 +238888,9 @@
         "Slavin et al., 2009"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
       "title": "Effective Programs in Middle and High School Mathematics: A Best-Evidence Synthesis."
     },
     "Slavin et al., 2009d": {
@@ -239200,7 +239302,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Overcoming the four barriers to evidence-based education"
     },
     "Slavin, 2014": {
       "aliases": [
@@ -239218,12 +239320,27 @@
       ],
       "title": ""
     },
+    "Slavin, 2016": {
+      "aliases": [
+        "Slavin, 2016",
+        "Slavin (2016)"
+      ],
+      "doi": "10.1080/10824669.2015.1110028",
+      "identity_keys": [
+        "Slavin, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": "Getting to scale: Evidence, professionalism, and community"
+    },
     "Slavin, 2017": {
       "aliases": [
         "Slavin, 2017",
         "Slavin (2017)"
       ],
-      "doi": "",
+      "doi": "10.1080/10824669.2017.1334560",
       "identity_keys": [
         "Slavin, 2017"
       ],
@@ -239231,7 +239348,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Evidence-based reform in education"
     },
     "Slavin, 2018": {
       "aliases": [
@@ -267484,7 +267601,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Gaokao reform: Policy fairness and technical compatibility"
     },
     "Wenden, 1991": {
       "aliases": [
@@ -267988,6 +268105,21 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Brugelmann_2014_LocalPractice.md"
       ],
       "title": "Theorie der klinischen Evidenz. Versuch einer Kritik der Evidenzbasierten Medizin"
+    },
+    "What Works Clearinghouse, 2017": {
+      "aliases": [
+        "What Works Clearinghouse, 2017",
+        "What Works Clearinghouse (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "What Works Clearinghouse, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+      ],
+      "title": "Standards handbook (version 4.0)"
     },
     "Wheatley, 1999": {
       "aliases": [
@@ -273998,7 +274130,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Communalities and differences in the understanding of standardized test"
     },
     "Xu et al., 2019a": {
       "aliases": [
