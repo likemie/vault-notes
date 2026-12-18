@@ -19296,8 +19296,6 @@
     "Mantzicopoulos, 1992a": "Mantzicopoulos, 1992a",
     "Mantzicopoulos, 1992b": "Mantzicopoulos, 1992b",
     "Mantzicopoulos, 2013": "Mantzicopoulos, 2013",
-    "Manu Kapur (2014)": "Manu Kapur, 2014",
-    "Manu Kapur, 2014": "Manu Kapur, 2014",
     "Manuel Castells (1992)": "Manuel Castells, 1992",
     "Manuel Castells, 1992": "Manuel Castells, 1992",
     "Manuel DeLanda (2006)": "Manuel DeLanda, 2006",
@@ -23364,8 +23362,6 @@
     "Pencea, 2021": "Pencea, 2021",
     "Pendergast et al. (2014)": "Pendergast et al., 2014",
     "Pendergast et al., 2014": "Pendergast et al., 2014",
-    "Penelope L. Peterson (1979)": "Penelope L. Peterson, 1979",
-    "Penelope L. Peterson, 1979": "Penelope L. Peterson, 1979",
     "Penfield et al. (2014)": "Penfield et al., 2014",
     "Penfield et al., 2014": "Penfield et al., 2014",
     "Peng et al. (2016)": "Peng et al., 2016",
@@ -150090,7 +150086,9 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/concepts/competency-and-assessment/Creativity.md",
-        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
+        "wiki/concepts/competency-and-assessment/Problem Solving.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md",
+        "wiki/concepts/instruction-pedagogy/Task Structure.md"
       ],
       "title": "Productive failure in learning math"
     },
@@ -177271,22 +177269,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Science literacy in school and home contexts  Kindergarteners’ science achievement and motivation"
-    },
-    "Manu Kapur, 2014": {
-      "aliases": [
-        "Manu Kapur, 2014",
-        "Manu Kapur (2014)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Manu Kapur, 2014"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/competency-and-assessment/Problem Solving.md",
-        "wiki/concepts/instruction-pedagogy/Task Structure.md"
-      ],
-      "title": ""
     },
     "Manuel Castells, 1992": {
       "aliases": [
@@ -207413,21 +207395,6 @@
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
       "title": "Teacher Dependent Discourse Patterns: Variations in Student Discourse Roles in an International Baccalaureate School: A Mathematics Focus"
-    },
-    "Penelope L. Peterson, 1979": {
-      "aliases": [
-        "Penelope L. Peterson, 1979",
-        "Penelope L. Peterson (1979)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Penelope L. Peterson, 1979"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/competency-and-assessment/Problem Solving.md"
-      ],
-      "title": ""
     },
     "Penfield et al., 2014": {
       "aliases": [

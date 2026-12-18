@@ -176,7 +176,7 @@ updated: 2026-12-19
 > > 探讨教学应遵循从明确规则到开放探究的线性阶梯，还是以真实[[Wicked Problem|劣构问题]]解决激活深层概念重构。
 > >
 > > - **先良构讲授派** 强调先行提供标准算法与明确规则，以快速提升学生初期在良构任务上的程序解题成功率并控制认知负荷（[[Argument_Lodewyk_2007_EducPsych|Lodewyk, 2007, pp. 311, 324]]）。
-> > - **先复杂探索后讲授派** 援引马努·卡普尔（Manu Kapur, 2014, 2016）与 Kapur and Bielaczyc (2012) 的数学准实验指出，直接教学组虽在初期解决良构问题时表现更佳，却出现[[Unproductive Success|非生产性成功]]，倾向仅产出所授标准解法；先尝试解决复杂数学问题再听讲的[[Productive Failure|生产性失败]]组在解法多样性与深层概念理解任务上最终反超（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 76–78]]）。
+> > - **先复杂探索后讲授派** 援引马努·卡普尔（Manu Kapur）等人的数学准实验（Kapur, 2014, 2016; Kapur & Bielaczyc, 2012）指出，直接教学组虽在初期解决良构问题时表现更佳，却出现[[Unproductive Success|非生产性成功]]，倾向仅产出所授标准解法；先尝试解决复杂数学问题再听讲的[[Productive Failure|生产性失败]]组在解法多样性与深层概念理解任务上最终反超（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 76–78]]）。
 
 > [!warning|limits] 适用局限
 > 任务结构的划分具有相对性与情境依赖性；面对复杂综合课题，良构子任务常嵌套于劣构母任务之中。若脱离教师具体的[[Dialogue in Education|课堂对话]]质量与过程性支架，单纯分析纸面任务文本的结构化程度无法完全解释学生的实际认知参与深度。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 44–45)]]
