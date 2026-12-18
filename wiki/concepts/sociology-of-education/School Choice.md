@@ -95,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -240,6 +240,7 @@ updated: 2026-12-15
 > [!critique|notitle] 外部批评
 > - **效能盲区批评** 择校[[Discourse|话语]]假定学校是同质且效能差异巨大的实体，但实证数据显示学校间方差仅 5–10%，校内教师间方差高达 30%。择校政策诱导家长将大量资源与焦虑投入到校际竞争中，遮蔽了课堂内部教学法与教师专业发展的决定性作用。[[Argument_Hattie_2005_ACER|(Hattie, 2005, pp. 13–14)]]
 > - **公共性流失与国家责任外包批判** 批评者指出，择校政策以“赋予家长权利”为修辞，实质上是国家将自身应当承担的优质均衡教育责任转嫁给个体家庭与市场；当弱势家庭因资本匮乏无法在择校市场中竞争时，国家借助审计达标的程序中立性掩盖了结构性不平等，导致公共教育体系碎片化与民主公信力流失。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 107, 113)]]
+> - **副作用与公立学校私有化批判** [[Yong Zhao|赵勇（Yong Zhao）]]指出，美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act, NCLB）将择校与强制关闭未达标学校捆绑，在未能提升整体质量或缩小[[Achievement Gap|学业差距]]的同时，加速了[[Charter Schools|特许学校]]扩张与公立教育市场化，并使具备择校能力的家庭以损害无力择校者为代价获益（Ravitch, 2013）。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 18, 26, 38–39)]]
 
 > [!warning|limits] 适用局限
 > 择校理论主要适用于具有一定[[School Autonomy|学校自主权]]、生源选择空间与交通可达性的城镇教育系统；在边远农村或只有单一学校布局的孤立社区，择校选择缺乏现实基础；且单纯择校无法替代微观教学质量提升。[[Argument_Hattie_2005_ACER|(Hattie, 2005)]]; [[Argument_Teng_2025_CE|(Teng & Wang, 2025)]]
@@ -299,3 +300,4 @@ updated: 2026-12-15
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析本地中产与新富家庭逃离本土应试体制、选择 [[Globalised English Medium of Instruction Schools|GEMIS]] 追求名校通道与多维资本的择校动机（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
 > - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 比较澳巴两国的择校分化，揭示本地非流动白人中产借国际／双语私校维系区隔，而跨国流动家庭转向选拔性公立名校。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 剖析择校与按生均拨款政策如何催生政府资助国际认证项目的公私合作，并揭示其预设的校际模仿溢出效应缺乏实证支撑（pp. 596, 602–603）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 剖析 NCLB 将择校作为核心处方却与强制关校共同助推公立学校私有化、损害无力择校弱势群体的政策副作用（pp. 18, 26, 38–39）。

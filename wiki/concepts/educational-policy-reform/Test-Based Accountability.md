@@ -172,6 +172,9 @@ updated: 2026-12-18
 > [!claim] [[Argument_Hartong_Forschler_2019_BDS\|Hartong & Förschler, 2019]]
 > **防御性博弈、指标操纵与部门间数据隔离** [[Sigrid Hartong\|西格丽德·哈通]]（Sigrid Hartong）与安妮娜·弗施勒（Annina Förschler）以美国马萨诸塞州基础与中等教育厅（Department of Elementary and Secondary Education, [[Massachusetts Department of Elementary and Secondary Education\|DESE]]）为[[Case Study\|案例研究]]指出，基于马萨诸塞州综合评估系统（Massachusetts Comprehensive Assessment System, MCAS）统考成绩的高利害问责体系（第四/五级学校面临州政府接管危险）催生了系统性的防御性博弈。学校层面通过指导教师操纵全校氛围[[Questionnaire\|问卷]]（“刷满分”以规避惩戒）、学业顾问为保住“完成大学学业”指标而劝退缺乏信心的学生等策略进行数据烹饪（data cooking）。更为关键的是，这种惩罚性问责在州教育部内部筑起了物理与制度壁垒——数据问责部门与学校支持部门之间甚至安装了密码防盗铁门（steel door protocol），支持部门明确要求问责官员不得同行入校，以防学校因恐惧制裁而隐瞒真实教学困境，表明强惩戒性考试问责严重侵蚀了教育科层体系内部的专业信任。[[Argument_Hartong_Forschler_2019_BDS\|(Hartong & Förschler, 2019, pp. 11–13)]]
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao, Y.]]
+> **诊断错位下的多层级副作用与政策路径延续** [[Yong Zhao|赵勇（Yong Zhao）]]以美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act, NCLB）为例指出，基于考试的问责制将根源于贫困、种族隔离与资源不足的[[Achievement Gap|学业差距]]狭隘归咎于学校人员，既未能提升全国阅读与数学熟练率（2015 年 NAEP 过半学生未达熟练，且 Dee & Jacob 2010/2011 的 4 年级数学增益在剔除 2003 年数据后丧失显著性，Ladd, 2017），又在学生层面引发[[Curriculum Narrowing|课程窄化]]、应试教学、排斥边缘生与测验焦虑，在教师层面诱发工作负荷加剧与约 10% 的舞弊行为，并在文化层面固化了狭隘教育观与公立学校私有化趋势；2015 年继任法案《[[Every Student Succeeds Act|每个学生成功法]]》（Every Student Succeeds Act, ESSA）保留了相近规模的强制统考，未将既有损害识别为问责工具的内生[[Side Effects|副作用]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 24–41)]]
+
 ---
 
 > [!concept-proposition] 命题二｜考试问责与教学改革在特定共享目标建立下可实现并行与扩展性改造
@@ -266,6 +269,7 @@ updated: 2026-12-18
 > | [[Argument_Wang_2025_CE\|Wang and McLaughlin (2025)]] | 华北某区 4 所案例学校（2 城市、2 农村），4 位校长，9 位骨干教师，25 份访谈[[Transcription in Qualitative Research\|转录]]稿 | 质性[[Case Study\|案例研究]]与[[Third Generation Activity Theory\|活动理论]]模板分析 | 考试问责与教学改革系统 6 要素（规则、工具、分工等） | 城市一校（前 5%）与农村一校由于未调整考评规则与分工而陷入改革停滞；城市二校（优生率增长 10%）与农村二校（垫底校）通过重构观课规则与绩效加分，将改革绑定为高阶考题与课堂 45 分钟效率工具，实现扩展性改造 | 质性案例研究，无量化[[Statistical Significance\|显著性检验]] | 样本规模较小（4 校），田野窗口为 1 年，仅代表特定东亚考试文化情境 |
 > | [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018, pp. 121–122, 129–132)]] | 英格兰 79 所小学的 696 名教师与[[School Leadership\|学校领导]]者 | 横断面基线[[Questionnaire\|问卷]]（五级[[Likert Scale\|李克特量表]]） | 问责框架下证据类型的分布与协作探究深度：学校是否用证据提示改进策略、是否经常讨论影响关键决策的潜在假设、是否设有正式分享论坛 | 79% 表示学校用研究与证据向教职工提示改进策略，82% 曾与同事讨论相关研究发现;但仅 55% 表示学校经常讨论影响关键决策的潜在假设（30% 不确定、14% 不同意），仅 61% 确认学校设有正式分享论坛 | — | 横断面自陈数据，只能显示问责环境下[[Research Utilization\|证据使用]]与探究深度的分布特征，不能确立问责压力与探究深度之间的[[Causality\|因果关系]] |
 > | [[Argument_Hartong_Forschler_2019_BDS\|Hartong and Förschler (2019, pp. 11–14)]] | 美国马萨诸塞州（[[Massachusetts Department of Elementary and Secondary Education\|DESE]] 及相关公立学校）与德国汉堡（[[Institute for Educational Monitoring and Quality Improvement\|IfBQ]] 及相关学校），共 39 份[[Semi-structured Interview\|半结构化访谈]]与现场观察 | 比较[[Case Study\|案例研究]]与[[Documentary Analysis\|政策文本分析]] | 考试问责利害性（高利害接管 vs 低利害诊断）、[[Data Infrastructure\|数据基础设施]]流向与微观应对实践 | 高利害问责驱动了全校氛围问卷操纵、“劝退”边缘学生等数据烹饪，且促使行政部门设置防盗铁门以将问责人员隔离在支持工作之外；相比之下，低利害诊断模式虽避免了防御性造假，但导致基层对数据的利用率低，呈现出截然不同的组织动力学 | 质性深度案例研究，无统计推断 | 聚焦美德两个特定典型行政区，反映制度化极端的问责文化对照 |
+> | Jennings and Rentner (2006); Nichols and Berliner (2007)，引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|Zhao (2018, pp. 32–33, 36–37)]] | 全美受 NCLB 影响的公立学区及多州教师与学校管理者 | 全国学区实施追踪与全国性问卷调查 | 小学非统考科目课时削减比例、阅读最低课时规定比例与测验舞弊承认率 | 71% 学区削减小学其他学科课时，60% 规定阅读最低课时（高贫困学区达 97%，低贫困学区 55%–59%）；约 10% 教师与管理者承认存在测验舞弊或不当协助提分行为 | — | 揭示 NCLB 高利害考试问责在高贫困学区诱发剧烈课程窄化及广泛的专业伦理扭曲 |
 
 ---
 
@@ -290,3 +294,4 @@ updated: 2026-12-18
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 结合政策工具社会学与历史制度主义，通过 158 篇文献系统综述阐明考试问责在不同政体行政传统下的分层化演变。
 > - [[Argument_Li_2025_HSSC|Li et al. (2025)]] — 揭示 PISA 比较逻辑如何在中观治理层面嵌入国家考试问责体系。
 > - [[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]] — 运用第三代活动理论揭示中国学校在考试问责下建立共享目标、推动以学生为中心教育扩展性改造的实践机制。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 以 NCLB 为案例检验基于考试的问责制成效，揭示其未能达成 NAEP 目标却引发课程窄化、排斥考生、舞弊与文化窄化等系统副作用（pp. 24–41）。

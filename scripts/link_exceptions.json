@@ -3568,5 +3568,23 @@
       "sentence": "遵循儿童“性之自然趋势”，呼应夸美纽斯“自然法则、种子”、裴斯泰洛齐“自然天性”、福禄贝尔“神秘本能”、蒙台梭利“内在教师”、杜威“本能”、卢梭（Jean-Jacques Rousseau）“归于自然” (卢梭, 1985)、康德（Immanuel Kant）“向善发展的确实性向” (康德, 2005, p.",
       "target": "wiki/concepts/political-economy-geopolitics/Natural Order.md"
     }
+  ],
+  "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md": [
+    {
+      "sentence": "他以中国成语“饮鸩止渴”定性 NCLB，并于 2009 年出版 *Catching Up or Leading the Way: American Education in the Age of Globalization* 发出长期损害预警。",
+      "target": "wiki/concepts/political-economy-geopolitics/Technological Catch-up.md"
+    },
+    {
+      "sentence": "成长于中国的赵勇（Yong Zhao）基于切身经历指出，高利害测试与问责会将教育异化为应试准备，损害学生、家长与教师的身心健康，既难以培养捍卫民主的公民，也无法造就现代经济所需的创新人才，且在中国实践中非但未缩小不平等，反而固化了不平等。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**中美体制的双向副作用对照** 中国教育体系在培养服从且同质化的公民与劳动力方面极为有效，却未能培养出富有创造力与多元思维的人才；美国教育体系在孕育创造性与创业型个体方面表现突出，却未能让大批儿童掌握基础读写算技能。",
+      "target": "wiki/concepts/educational-policy-reform/Foundational Literacy and Numeracy.md"
+    },
+    {
+      "sentence": "**多元结构成因与狭隘归因** 学界公认学业差距成因复杂（Hess & Petrilli, 2004），涵盖社会经济不平等与贫困（Berliner, 2006; Crane, 1996; Koreman & Winship, 2000; Tate, 1997）、种族主义与种族隔离历史（Jones, 2013; Ladson-Billings, 2006; Valencia, 2012, 2015），以及弱势学校面临的资源匮乏与环境挑战（Darling-Hammond, 2010; Valencia, 2015）。",
+      "target": "wiki/concepts/economics/Social Economy.md"
+    }
   ]
 }
