@@ -33054,7 +33054,6 @@
     "Zhao & Meyer, 2013": "Zhao & Meyer, 2013",
     "Zhao (2003a)": "Zhao, 2003a",
     "Zhao (2003b)": "Zhao, 2003b",
-    "Zhao (2018)": "Zhao, 2018",
     "Zhao 2014 (2016)": "Zhao 2014, 2016",
     "Zhao 2014, 2016": "Zhao 2014, 2016",
     "Zhao 2014, 2016b": "Zhao 2014, 2016",
@@ -33069,7 +33068,6 @@
     "Zhao, 2003": "Zhao, 2003a",
     "Zhao, 2003a": "Zhao, 2003b",
     "Zhao, 2003b": "Zhao, 2003b",
-    "Zhao, 2018": "Zhao, 2018",
     "Zheng & Tok (2007)": "Zheng & Tok, 2007",
     "Zheng & Tok, 2007": "Zheng & Tok, 2007",
     "Zheng & Zhang (2012)": "Zheng & Zhang, 2012",
@@ -278285,23 +278283,6 @@
       "seen_in": [],
       "title": "Recent Developments in Technology and Language Learning: A Literature Review and Meta-analysis"
     },
-    "Zhao, 2018": {
-      "aliases": [
-        "Zhao, 2018",
-        "Zhao (2018)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Zhao, 2018"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md",
-        "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
-        "wiki/concepts/political-economy-geopolitics/Community of Shared Future for Mankind.md"
-      ],
-      "title": "What works may hurt: Side effects in education"
-    },
     "Zheng & Tok, 2007": {
       "aliases": [
         "Zheng & Tok, 2007",
@@ -284757,7 +284738,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md",
+        "wiki/concepts/chinese-philosophy/The Doctrine of the Mean.md"
       ],
       "title": "四书章句集注"
     },
@@ -287323,7 +287305,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md",
+        "wiki/concepts/chinese-philosophy/The Doctrine of the Mean.md"
       ],
       "title": "礼记正义"
     },
@@ -287563,7 +287546,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md",
+        "wiki/concepts/chinese-philosophy/The Doctrine of the Mean.md"
       ],
       "title": "中国教育学史遗稿"
     },

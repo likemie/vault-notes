@@ -14048,6 +14048,23 @@
       "title": "Argument_Zhao_2017_JEC",
       "year": "2017"
     },
+    "Zhao (2018)": {
+      "aliases": [
+        "Zhao, 2018",
+        "Zhao (2018)"
+      ],
+      "argument": "Argument_Zhao_2018_TeachersCollegePress",
+      "authors": [
+        "Zhao, Y."
+      ],
+      "citation": "Zhao, Y. (2018). What works may hurt: Side effects in education. Teachers College Press.",
+      "doi": "",
+      "isbn": "978-0-8077-7690-2",
+      "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress.md",
+      "source_language": "en",
+      "title": "Argument_Zhao_2018_TeachersCollegePress",
+      "year": "2018"
+    },
     "Zhao (2020)": {
       "aliases": [
         "Zhao, 2020",
@@ -14123,6 +14140,23 @@
       "source_language": "en",
       "title": "Argument_Zhao_2017_JEC",
       "year": "2017"
+    },
+    "Zhao, 2018": {
+      "aliases": [
+        "Zhao, 2018",
+        "Zhao (2018)"
+      ],
+      "argument": "Argument_Zhao_2018_TeachersCollegePress",
+      "authors": [
+        "Zhao, Y."
+      ],
+      "citation": "Zhao, Y. (2018). What works may hurt: Side effects in education. Teachers College Press.",
+      "doi": "",
+      "isbn": "978-0-8077-7690-2",
+      "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress.md",
+      "source_language": "en",
+      "title": "Argument_Zhao_2018_TeachersCollegePress",
+      "year": "2018"
     },
     "Zhao, 2020": {
       "aliases": [
@@ -14470,7 +14504,7 @@
       ],
       "argument": "Argument_Yu_2017_EDR",
       "authors": [
-        "于伟（Yu, W.）"
+        "[[Yu Wei|于伟（Yu, W.）]]"
       ],
       "citation": "于伟. (2017). “率性教育”：建构与探索. 教育研究, (5), 23–32.",
       "doi": "",
@@ -14487,7 +14521,7 @@
       ],
       "argument": "Argument_Yu_2017_EDR",
       "authors": [
-        "于伟（Yu, W.）"
+        "[[Yu Wei|于伟（Yu, W.）]]"
       ],
       "citation": "于伟. (2017). “率性教育”：建构与探索. 教育研究, (5), 23–32.",
       "doi": "",

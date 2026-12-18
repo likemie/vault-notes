@@ -438,6 +438,16 @@
     ]
   },
   {
+    "title": "The Doctrine of the Mean",
+    "type": "concept",
+    "path": "wiki/concepts/chinese-philosophy/The Doctrine of the Mean.md",
+    "aliases": [
+      "中庸",
+      "Zhongyong",
+      "Doctrine of the Mean"
+    ]
+  },
+  {
     "title": "The Great Learning",
     "type": "concept",
     "path": "wiki/concepts/chinese-philosophy/The Great Learning.md",
@@ -7681,6 +7691,16 @@
     "aliases": [
       "个体化原理",
       "individation principle"
+    ]
+  },
+  {
+    "title": "Principle of Natural Adaptability",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Principle of Natural Adaptability.md",
+    "aliases": [
+      "自然适应性原则",
+      "学不躐等",
+      "Naturalistic Development"
     ]
   },
   {
@@ -36205,6 +36225,15 @@
     ]
   },
   {
+    "title": "Yu Wei",
+    "type": "person",
+    "path": "wiki/persons/china/Yu Wei.md",
+    "aliases": [
+      "于伟",
+      "Yu, W."
+    ]
+  },
+  {
     "title": "Zhao Tingyang",
     "type": "person",
     "path": "wiki/persons/china/Zhao Tingyang.md",
@@ -61253,6 +61282,11 @@
     "title": "Argument_Zhang_2023_PHEI",
     "type": "argument",
     "path": "wiki/arguments/books/Zhang_2023_PHEI/Argument_Zhang_2023_PHEI.md"
+  },
+  {
+    "title": "Argument_Zhao_2018_TeachersCollegePress",
+    "type": "argument",
+    "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress.md"
   },
   {
     "title": "Argument_Zheng_2023_ShanghaiSanlian",
