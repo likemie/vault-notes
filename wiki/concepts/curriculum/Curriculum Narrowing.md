@@ -7,37 +7,50 @@ aliases:
 summary: "在高利害测验问责与固定教学时间约束下，学校将课时与资源集中向少数统考科目倾斜，进而削减非统考科目与综合育人活动的现象。"
 type: concept
 domain: "curriculum"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/curriculum
   - theme/high-stakes-testing
   - theme/side-effects
   - region/us
-related_concepts: []
+related_concepts:
+  - "[[High-Stakes Testing]]"
+  - "[[Test-Based Accountability]]"
+  - "[[Comprehensive Education]]"
+  - "[[Teaching to the Test]]"
+  - "[[Student Engagement]]"
+  - "[[Alienation]]"
+  - "[[Variable]]"
+  - "[[Side Effects]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Effect Size]]"
+  - "[[Cohort Study]]"
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Yong Zhao]]"
+related_facts:
+  - "[[No Child Left Behind Act 2001]]"
+related_arguments:
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
 confidence: medium
 status: active
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
 
 > [!def] Curriculum Narrowing
-> **课程窄化（Curriculum Narrowing）** 指在[[High-Stakes Testing|高利害测验]]与[[Test-Based Accountability|基于考试的问责制]]（Test-Based Accountability）驱动下，学校与学区为提升少数统考科目（如阅读与数学）的测验成绩，重新分配有限的教学时间与办学资源，大幅削减社会研究、艺术、音乐、体育等非统考科目及其他综合教育活动的现象。这一过程在服务处境不利学生的学校中表现得尤为显著。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 17–18, 32–33)]]
+> **课程窄化（Curriculum Narrowing）** 指在[[High-Stakes Testing|高利害测验]]与[[Test-Based Accountability|基于考试的问责制]]（Test-Based Accountability）驱动下，学校与学区为提升少数统考科目（如阅读与数学）的测验成绩，重新分配有限的教学时间与办学资源，大幅削减社会研究、艺术、音乐、体育等非统考科目及其他[[Comprehensive Education|综合教育]]活动的现象。这一过程在服务处境不利学生的学校中表现得尤为显著。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 17–18, 32–33)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 揭示固定时间与有限资源条件下，单一学科问责目标对学校整体课程结构的挤压效应。
 > - **用途** 用于分析高利害测验政策的隐性教学代价，特别是对弱势学生全面发展机会的剥夺。
-> - **边界** 课程窄化侧重跨学科课时与资源再分配；若教学时间在统考科目内部进一步收缩至仅关注必考知识点与应试技巧，则演变为应试教学（teaching to the test）。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 32–33)]]
+> - **边界** 课程窄化侧重跨学科课时与资源再分配；若教学时间在统考科目内部进一步收缩至仅关注必考知识点与应试技巧，则演变为[[Teaching to the Test|应试教学]]（teaching to the test）。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 32–33)]]
 
 > [!boundary]- 概念边界
 > - 区别于学科内部的应试教学（teaching to the test），课程窄化表现为统考科目挤占非统考科目的课时与资源，而应试教学进一步压缩统考科目内部的学习广度。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 32–33)]]
@@ -53,21 +66,21 @@ updated: 2026-12-18
 ---
 
 > [!concept-proposition] 命题一｜高利害测验驱动的课程窄化在未能提升统考成绩的同时加剧了弱势学生的教育剥夺
-> **时间再分配与机会剥夺机制** 阐明外部问责如何通过改变学校课时分配，在缺乏实质成绩收益的情况下损害学生的非学术素养与学习投入。
+> **时间再分配与机会剥夺机制** 阐明外部问责如何通过改变学校课时分配，在缺乏实质成绩收益的情况下损害学生的非学术素养与[[Student Engagement|学习投入]]。
 
-> [!claim] Zhao, Y.
-> **意图性实践改变与非意图性素养损耗** [[Yong Zhao|赵勇（Yong Zhao）]]指出，在《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act, NCLB）实施期间，将更多时间投入阅读与数学在某种程度上属于政策试图促成的实践转变，但这一转变并未带来阅读与数学成绩的预期提升。相反，课程窄化削弱了学校培养民主素养与个人实现等重要能力的潜力（Ladd, 2017），剥夺了学生探索个人兴趣、发现学校学习相关性的机会，进而加剧学生对学校的疏离感。由于处境不利学生缺乏富裕家庭所拥有的校外家庭与社区资源来弥补广博经验的缺失，课程窄化对其造成的长期损害尤为深重。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 32–33)]]
+> [!claim] [[Yong Zhao|Zhao, Y.]]
+> **意图性实践改变与非意图性素养损耗** 赵勇（Yong Zhao）指出，在《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act, NCLB）实施期间，将更多时间投入阅读与数学在某种程度上属于政策试图促成的实践转变，但这一转变并未带来阅读与数学成绩的预期提升。相反，课程窄化削弱了学校培养民主素养与个人实现等重要能力的潜力（Ladd, 2017），剥夺了学生探索个人兴趣、发现学校学习相关性的机会，进而加剧学生对学校的[[Alienation|疏离]]感。由于处境不利学生缺乏富裕家庭所拥有的校外家庭与社区资源来弥补广博经验的缺失，课程窄化对其造成的长期损害尤为深重。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 32–33)]]
 
 ---
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | Jennings and Rentner (2006, pp. 110–111)，引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|Zhao (2018, pp. 32–33)]] | 全美受 NCLB 影响的公立学区（教育政策中心追踪研究） | 全国学区政策实施追踪调查 | 小学非统考科目课时削减比例与阅读课时硬性规定比例 | 71% 的学区在不同程度上削减了小学其他学科的课时（社会研究受影响最大，体育最小）；60% 的学区对小学阅读规定了最低课时，其中高贫困学区比例高达 97%，低贫困学区为 55%–59% | — | 揭示 NCLB 实施初期学区层面的课时再分配格局及高贫困学区承受的更强课程压缩压力 |
+> | Jennings and Rentner (2006, pp. 110–111)，引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|Zhao (2018, pp. 32–33)]] | 全美受 NCLB 影响的公立学区（教育政策中心[[Cohort Study\|追踪研究]]） | 全国学区政策实施追踪调查 | 小学非统考科目课时削减比例与阅读课时硬性规定比例 | 71% 的学区在不同程度上削减了小学其他学科的课时（社会研究受影响最大，体育最小）；60% 的学区对小学阅读规定了最低课时，其中高贫困学区比例高达 97%，低贫困学区为 55%–59% | — | 揭示 NCLB 实施初期学区层面的课时再分配格局及高贫困学区承受的更强课程压缩压力 |
 
 ---
 

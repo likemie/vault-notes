@@ -10,7 +10,7 @@ aliases:
 summary: "国际大规模学业评估中名列前茅的教育系统总称。新自由主义全球治理常将其构建为可供跨国政策借用的最佳实践典范，通过将成功归因于教师资质与问责机制等去情境化输入要素，掩盖了深层制度传统与本土课堂教学规程的复杂性。"
 type: concept
 domain: "comparative-education"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Constructivist Instruction]]"
   - "[[Paradigm]]"
   - "[[Cultural Capital]]"
+  - "[[Teaching to the Test]]"
   - "[[Hybrid Pedagogy]]"
 related_methods:
   - "[[Analytic Framework]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-17
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -147,7 +148,7 @@ updated: 2026-12-18
 
 > [!debates] 学术争鸣
 > - **立场一：普遍管理主义[[Paradigm|范式]]** 跨国咨询机构与OECD官员主张，高绩效系统具有可复制的结构特征，通过优化教师招聘标准、校长领导力及基于数据的评价干预，任何系统均能提升绩效（Barber & Mourshed, 2007）。
-> - **立场二：情境与制度主义范式** 批判比较教育学者指出，HPES排名主要反映了深层的[[Cultural Capital|文化资本]]、社会分层压力与应试教学体制，抽离具体文化与制度情境的政策拼贴必然导致政策借用受挫（[[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]; Kamens, 2014）。
+> - **立场二：情境与制度主义范式** 批判比较教育学者指出，HPES排名主要反映了深层的[[Cultural Capital|文化资本]]、社会分层压力与[[Teaching to the Test|应试教学]]体制，抽离具体文化与制度情境的政策拼贴必然导致政策借用受挫（[[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]; Kamens, 2014）。
 
 ---
 

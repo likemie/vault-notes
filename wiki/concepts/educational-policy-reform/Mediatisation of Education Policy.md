@@ -5,10 +5,10 @@ aliases:
   - 政策媒介化
   - Mediatisation
   - Mediatization of Education Policy
-summary: "揭示大众媒体的运作逻辑、报道格式与戏剧化话语深度介入并重构教育政策制定过程的政策社会学概念；跨国评估结果在媒体场域中常被加工为政治危机叙事或政绩宣示，倒逼决策系统采取高可见度的激进改革"
+summary: "揭示大众媒体的运作逻辑、报道格式与戏剧化话语深度介入并重构教育政策制定过程的政策社会学概念；跨国评估结果在媒体场域中常被加工为政治危机叙事或政绩宣示，促使决策系统采取高可见度的激进改革"
 type: concept
 domain: "educational-policy-reform"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Competitiveness]]"
   - "[[Standardized Tests]]"
+  - "[[Teaching to the Test]]"
   - "[[School Choice]]"
   - "[[Governing by Numbers]]"
   - "[[Soft Power]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -118,8 +119,8 @@ updated: 2026-12-18
 > > [!axis] 民主监督渠道 vs 政策非理性扭曲
 > > 学界围绕媒体深度介入教育决策的规范性价值存在分歧。
 > >
-> > - **民主透明与公众问责视角** 认为媒介化打破了官僚闭门造车的黑箱，使公共教育资源投放与学业绩效暴露于公众监督之下，倒逼僵化体制反思改革。
-> > - **批判政策社会学视角** 指出媒体驱动的政策制定高度短视化，容易诱发“为考而教”、加剧学校[[School Choice|择校]]恶性竞争，最终损害教育的人文关怀与深层公平。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 28–31)]]
+> > - **民主透明与公众问责视角** 认为媒介化打破了官僚闭门造车的黑箱，使公共教育资源投放与学业绩效暴露于公众监督之下，促使僵化体制反思改革。
+> > - **批判政策社会学视角** 指出媒体驱动的政策制定高度短视化，容易诱发“[[Teaching to the Test|为考而教]]”、加剧学校[[School Choice|择校]]恶性竞争，最终损害教育的人文关怀与深层公平。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 28–31)]]
 
 ---
 
@@ -127,7 +128,7 @@ updated: 2026-12-18
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Bob Lingard]] | Person | 首次系统建构教育政策媒介化理论模型的奠基学者。 |
+> | [[Bob Lingard]] | Person | 首次系统建构教育政策媒介化理论模型的开创学者。 |
 > | [[Sotiria Grek]] | Person | 将政策媒介化概念拓展应用于欧洲跨国评估治理研究的学者。 |
 > | [[PISA]] | Fact (Program) | 媒介化机制借以展示戏剧化排位与引发政策动荡的核心全球测评。 |
 > | [[PISA Shock in Germany]] | Fact (Event) | 政策媒介化引发全国性激进制度重组的最典型经验案例。 |
@@ -139,4 +140,4 @@ updated: 2026-12-18
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 实证对比英、德、芬三国 PISA 报道版面与媒介化政策后果的奠基论证。
+> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 实证对比英、德、芬三国 PISA 报道版面与媒介化政策后果的代表性论证。

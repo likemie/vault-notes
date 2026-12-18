@@ -8,10 +8,10 @@ aliases:
 summary: "英格兰基础教育治理转型中的核心政策取向，主张学校与教师承担自我改进的第一责任，依托多学院信托与教学学校联盟实现校际互助与证据扩散，将中央干预降至最低；其实践成效高度依赖学校的研究使用能力，并与延续的高压绩效问责体制存在深层结构性张力。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - field/educational-policy-reform
   - theme/school-improvement
@@ -38,6 +38,8 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Grandes Ecoles]]"
   - "[[Performativity]]"
+  - "[[Curriculum Narrowing]]"
+  - "[[Teaching to the Test]]"
   - "[[School Leadership]]"
   - "[[Neoliberalism]]"
   - "[[Discourse]]"
@@ -67,7 +69,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 ---
@@ -96,7 +98,7 @@ updated: 2026-12-08
 > | 比较维度 | 自我改进学校系统（SISS） | 中央指令供给主导模式（新工党时期） | 自由放任市场竞争模式 |
 > |---|---|---|---|
 > | **改进动力的主要来源** | 内部生成：教师专业探究、校际协作网络与循证实践 | 外部驱动：中央政策规划、国家专项工程与行政指令 | 市场驱动：生源竞争、[[School Choice\|择校]]机制与优胜劣汰 |
-> | **核心运行机制** | 卓越学校辐射、[[Teaching Schools\|教学学校联盟]]互学、证据知情探究 | 政策层层下达、专项财政拨款、外派专家指导队 | 学校自主品牌包装、家长择校倒逼、[[Performance Indicators\|绩效指标]]竞争 |
+> | **核心运行机制** | 卓越学校辐射、[[Teaching Schools\|教学学校联盟]]互学、证据知情探究 | 政策层层下达、专项财政拨款、外派专家指导队 | 学校自主品牌包装、家长择校施压、[[Performance Indicators\|绩效指标]]竞争 |
 > | **政府与中央角色** | 最小化日常干预，制定准入标准与底线问责 | 方案设计者、资源供给者、过程推进者与全面督查者 | 市场规则制定者、信息公开平台搭建者与出局裁决者 |
 > | **[[Research Utilization\|研究使用]]的形态** | 需求拉动：围绕学校真实痛点主动寻求与转译证据 | 供给推送：自上而下单向分发科研成果与指导手册 | 工具营销：采用象征性研究成果作为学校宣传亮点 |
 > | **面临的核心风险** | 资源与能力分化、双轨制层级固化、高压问责挤压 | 机械服从导致内生动力衰竭、形式主义与合规应付 | 恶性争抢生源、加剧教育不公、缺乏系统性专业互助 |
@@ -167,7 +169,7 @@ updated: 2026-12-08
 > **高压问责框架对证据知情改进产生挤出效应** 尽管政策宣称赋予[[School Autonomy\|学校自主权]]，但英格兰现行的全国统一考试、排名榜与教育标准局（[[Ofsted]]）督导分级构成了决定性的外在惩戒结构。在严苛问责下，终结性测验数据压倒了一切形成性研究证据，学校往往倾向于揣摩督导员的偏好或盲从流行做法，从而跳过问题成因分析径直扑向解法，深陷形式主义的[[Activity Traps\|活动陷阱]]。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 121–122, 129–131)]]
 
 > [!claim] Ehren, M., Perryman, J. & Shackleton, N.; [[OECD]]
-> **高自主必须与高能力建设和审慎问责形成平衡** 国际经验表明，单纯扩[[Grandes Ecoles|大学校]]自治空间无法自动带来质量提升；高自主只有与高能力建设和支持性问责协同配套时才能奏效，过度表现主义（[[Performativity]]）的问责机制不仅无法促进自我改进，反而会加剧课程窄化与应试教学。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 121)]]
+> **高自主必须与高能力建设和审慎问责形成平衡** 国际经验表明，单纯扩[[Grandes Ecoles|大学校]]自治空间无法自动带来质量提升；高自主只有与高能力建设和支持性问责协同配套时才能奏效，过度表现主义（[[Performativity]]）的问责机制不仅无法促进自我改进，反而会加剧[[Curriculum Narrowing|课程窄化]]与[[Teaching to the Test|应试教学]]。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 121)]]
 
 ---
 

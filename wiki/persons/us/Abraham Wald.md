@@ -5,13 +5,13 @@ aliases:
   - 沃尔德
   - A. Wald
   - Wald, A.
-summary: "奥地利裔美籍数学家与统计学家，在二战哥伦比亚大学统计研究小组中提出战机装甲防护的幸存者偏差分析模型，创立序贯分析与统计决策理论，对数理统计、计量经济学与因果推断奠定奠基性基础"
+summary: "奥地利裔美籍数学家与统计学家，在二战哥伦比亚大学统计研究小组中提出战机装甲防护的幸存者偏差分析模型，创立序贯分析与统计决策理论，为数理统计、计量经济学与因果推断建立重要理论基础"
 type: person
 cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 7
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Reliability]]"
   - "[[Paradigm]]"
+  - "[[Selection Bias]]"
 related_theories: []
 related_methods:
   - "[[Memos]]"
@@ -40,20 +41,15 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-11-11
+updated: 2026-12-19
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 奥地利裔美籍数理统计学家与数学家，二战时期美国哥伦比亚大学统计研究小组（Statistical Research Group, SRG）核心科学家，哥伦比亚大学数理统计系教授。
-> - **核心角色** 现代数理统计学与统计决策论奠基人之一。在军事实践中开创性识别战机弹孔分布的反直觉特征，确立[[Survivorship Bias|幸存者偏差]]经典范例；在数理统计领域创立序贯概率比检验与瓦尔德检验统计量，深刻影响了现代微观计量经济学与实证[[Causality|因果推断]]。
+> - **核心角色** 现代数理统计学与统计决策论的重要开创者之一。在军事实践中开创性识别战机弹孔分布的反直觉特征，确立[[Survivorship Bias|幸存者偏差]]经典范例；在数理统计领域创立序贯概率比检验与瓦尔德检验统计量，深刻影响了现代微观计量经济学与实证[[Causality|因果推断]]。
 > - **代表贡献** 识别与形式化纠正[[Survivorship Bias|幸存者偏差]]机制、创立瓦尔德检验与序贯分析（Sequential Analysis）。
-
-> [!citation-card] 战机防护决策的幸存者偏差论断
-> 沃尔德向国防部门解释，正确的加固策略应当正好相反：把装甲加固在没有记录到弹孔的区域。所有数据都来自成功返回基地的飞机；只要能够往返，像瑞士奶酪一样的机身损伤并不致命。相反，那些缺少弹孔的部位（如发动机、驾驶舱等关键部位）才是真正需要额外保护的地方，因为被击中这些部位的飞机从未能够返航。[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|(Wang & Barabási, 2021, pp. 242–243)]]
->
-> *Abraham Wald, a statistician in the research group, stepped in. He explained to the Defense Department that the correct strategy should be doing exactly the opposite: applying armor to areas where bullet holes weren’t recorded. After all, all the data comes from planes that successfully returned to the base... Instead, parts that were missing bullet holes, corresponding to engines, culprit, and other critical parts, are what need the extra protection – as those planes never made it back.*
 
 ---
 
@@ -73,8 +69,13 @@ updated: 2026-11-11
 
 ---
 
-> [!claim] 核心思想
-> 观察样本的可见分布受制于选择机制的隐性过滤。当数据仅能从经受冲击并存活的个体中获取时，未受损部位往往代表系统脆弱环节而非安全区域。统计推断与决策分析必须将未被观测的淘汰样本纳入条件概率分布，依托序贯检验与极小化极大原则在不完全信息下实现稳健推断。
+> [!person-thesis] 主张一｜统计推断必须纳入被选择机制淘汰的不可见样本
+> 观察样本的可见分布受制于选择机制的隐性过滤。当数据仅能从经受冲击并存活的个体中获取时，未受损部位往往对应系统的致命脆弱环节。统计推断与决策分析必须将未被观测的淘汰样本纳入条件概率分布，依托序贯检验与极小化极大原则在不完全信息下实现稳健推断。[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|(Wang & Barabási, 2021, pp. 242–243)]]
+>
+> > [!thesis-quote] [[Argument_Wang_Barabasi_2021_Cambridge|Wang and Barabási (2021)]] 转述沃尔德的战机防护论断
+> > 沃尔德向国防部门解释，正确的加固策略应当正好相反：把装甲加固在没有记录到弹孔的区域。所有数据都来自成功返回基地的飞机；只要能够往返，像瑞士奶酪一样的机身损伤并不致命。相反，那些缺少弹孔的部位（如发动机、驾驶舱等关键部位）才是真正需要额外保护的地方，因为被击中这些部位的飞机从未能够返航。[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|(Wang & Barabási, 2021, pp. 242–243)]]
+> >
+> > *Abraham Wald, a statistician in the research group, stepped in. He explained to the Defense Department that the correct strategy should be doing exactly the opposite: applying armor to areas where bullet holes weren’t recorded. After all, all the data comes from planes that successfully returned to the base... Instead, parts that were missing bullet holes, corresponding to engines, culprit, and other critical parts, are what need the extra protection – as those planes never made it back.*
 
 ---
 
@@ -93,5 +94,5 @@ updated: 2026-11-11
 > | 条目 | 类型 | 贡献 |
 > |:---|:---|:---|
 > | [[Survivorship Bias]] | 概念 | 通过轰炸机弹孔反向概率建模，形式化奠定幸存者偏差识别与纠正范式。 |
-> | [[Causality]] | 概念 | 揭示观测选择对因果推断的系统性扭曲，确立样本选择偏差的数理纠偏机制。 |
+> | [[Causality]] | 概念 | 揭示观测选择对因果推断的系统性扭曲，确立样本[[Selection Bias\|选择偏差]]的数理纠偏机制。 |
 > | [[Memos]] | 方法 | 战时通过保密研究备忘录系统推导飞机易损性估计模型，开创运筹统计先河。 |

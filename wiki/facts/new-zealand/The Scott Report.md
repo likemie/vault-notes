@@ -10,7 +10,7 @@ subtype: policy
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "policy"
-fact_related_count: 30
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -29,10 +29,13 @@ related_concepts:
   - "[[Performance Pay]]"
   - "[[Epistemology]]"
   - "[[Variable]]"
+  - "[[Student Attitude]]"
   - "[[Historical Amnesia]]"
   - "[[Scale of Measurement]]"
   - "[[Socioeconomic Status]]"
   - "[[Neoliberalism]]"
+  - "[[Curriculum Narrowing]]"
+  - "[[Teaching to the Test]]"
   - "[[Visible Learning]]"
   - "[[Academic Achievement]]"
   - "[[Alienation]]"
@@ -62,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-03
-updated: 2026-11-19
+updated: 2026-12-19
 ---
 
 ---
@@ -73,7 +76,7 @@ updated: 2026-11-19
 > - **问题背景** 1980 年代中叶，面对英美[[New Public Management|新公共管理]]（New Public Management, NPM）运动渗透与社会各界对提高教学质量、推行量化问责的政治呼声，新西兰政界就是否引入教师绩效评估与外在经济激励展开激烈论战。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, p. 103)]]
 > - **制度位置** 属于新西兰 1989 年《明日学校》（[[Tomorrow's Schools Reforms|Tomorrow's Schools]]）市场化分权改制前夕，最高国家立法机构对教师专业质量测量可行性开展的最高级别专项审查。
 
-委员会由工党议员诺埃尔·[[James C. Scott|斯科特]]（Noel Scott）担任主席，其成员跨越了鲜明的党派界限，其中包括国家党议员鲁斯·理查森（Ruth Richardson，日后在 1990 年国家党政府中出任财政部长、推行激进新自由主义紧缩与“所有预算之母”方案的核心掌门人）。这一跨党派构成表明，《斯科特报告》关于测量极限复杂性的审慎定论绝非教师工会的行业保护托词，而是保守派与进步派政治家共同面对教育复杂性时的客观求真结论。
+委员会由工党议员诺埃尔·[[James C. Scott|斯科特]]（Noel Scott）担任主席，其成员跨越了鲜明的党派界限，其中包括国家党议员鲁斯·理查森（Ruth Richardson，日后在 1990 年国家党政府中出任财政部长、推行激进新自由主义紧缩与“所有预算之母”方案的核心掌门人）。这一跨党派构成表明，《斯科特报告》关于测量极限复杂性的审慎定论超越了行业保护立场，反映了保守派与进步派政治家共同面对教育复杂性时的客观求真结论。
 
 ---
 
@@ -94,7 +97,7 @@ updated: 2026-11-19
 > | **核心诉求** | 亟需掌握教师表现，但严谨认定测量极其复杂 | 借助学者声望强行兜售教师绩效工资制度 |
 > | **[[Epistemology\|认识论]]前提** | 承认教学劳动受家庭阶层与多重复杂情境制约 | 孤立割裂教师[[Variable\|变量]]，假定教学质量可轻易线性量化 |
 > | **工具成熟度判断** | 认定当时根本不存在科学工具，需大学长期研发 | 罔顾工具研发空白，幻想直接依凭现成数据考评奖惩 |
-> | **同行文化态度** | 警惕恶性竞争，优先保护学校团队专业合作 | 引入个体竞争性奖金，严重侵蚀教研室信任与容错生态 |
+> | **同行文化[[Student Attitude\|态度]]** | 警惕恶性竞争，优先保护学校团队专业合作 | 引入个体竞争性奖金，严重侵蚀教研室信任与容错生态 |
 > | **历史经验吸纳** | 充分吸收国际上绩效工资 25 年屡战屡败的历史教训 | 患上“[[Historical Amnesia\|历史失忆症]]”，将屡遭否证的旧政包装为循证创新 |
 
 > [!citation-card] 斯科特报告对教师表现测量复杂性与大学研究单位的建议
@@ -128,7 +131,7 @@ updated: 2026-11-19
 
 > [!finding-cards] 效果与历史定性
 > 1. **打破教师表现易于量化的政治幻想** 报告最具持久学术生命力之处，在于由跨党派政治精英共同确认了教学劳动评价的极限复杂性，断言其研发必然“漫长而复杂”，从源头上遏制了将工业计件逻辑粗暴移植入校园的冲动。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, p. 103)]]
-> 2. **成为抵御[[Neoliberalism|新自由主义]]绩效恶政的历史盾牌** [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 指出，《斯科特报告》的警示历经二十余年不仅未曾褪色，反而在 21 世纪绩效主义浪潮中愈显清醒：在缺乏健全工具的前提下强推[[Performance Pay|绩效工资]]，必然导致考场腐败、课程窄化与教师合作解体。
+> 2. **成为抵御[[Neoliberalism|新自由主义]]绩效恶政的历史盾牌** [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 指出，《斯科特报告》的警示历经二十余年不仅未曾褪色，反而在 21 世纪绩效主义浪潮中愈显清醒：在缺乏健全工具的前提下强推[[Performance Pay|绩效工资]]，必然导致考场腐败、[[Curriculum Narrowing|课程窄化]]与教师合作解体。
 > 3. **揭露当代循证政策征用的虚伪性** 报告的存在让 2009 年托利部长借学者之名推行绩效工资的政治修辞彻底破产，证明保守派政客是在明知测量工具缺失、明知历史教训惨痛的前提下，选择性征用学术片段作为削减公立教育开支的实证护盾。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, p. 103)]]
 
 ---
@@ -139,7 +142,7 @@ updated: 2026-11-19
 > > 关于能否开发出公正、客观且涵盖复杂育人目标的标准化教师表现测量工具，政治官僚与学术界存在长期交锋。
 > >
 > > - **政治问责驱动论** 认为公众税金投入必须看到可量化的教师绩效产出，即使指标粗糙也必须设立硬性绩效考核以施加竞争压力。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, p. 103)]]
-> > - **教育哲学与测量学界批判（Snook et al.）** 指出育人成效深受学生家庭背景与微观课堂情境影响，将复杂的师生交互简化为单一计件考核不仅在技术上不可行，更会诱发应试教学并瓦解教师间的同伴合作。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 103–104)]]
+> > - **教育哲学与测量学界批判（Snook et al.）** 指出育人成效深受学生家庭背景与微观课堂情境影响，将复杂的师生交互简化为单一计件考核不仅在技术上不可行，更会诱发[[Teaching to the Test|应试教学]]并瓦解教师间的同伴合作。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 103–104)]]
 >
 > > [!axis] 2009 年托利部长政策征用与[[John Hattie|哈蒂]]学术立场的反思
 > > 围绕教育部长公开征用哈蒂数据推销[[Performance Pay|绩效工资]]的学术伦理与政策修辞展开的辩论。

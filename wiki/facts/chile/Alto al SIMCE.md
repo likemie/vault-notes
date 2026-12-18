@@ -11,7 +11,7 @@ subtype: event
 region: chile
 fact_region: "chile"
 fact_kind: "event"
-fact_related_count: 13
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -27,8 +27,11 @@ related_concepts:
   - "[[Critical Pedagogy]]"
   - "[[School Vouchers]]"
   - "[[School Choice]]"
+  - "[[Teaching to the Test]]"
+  - "[[Social Economy]]"
   - "[[Firewall Effect]]"
   - "[[School Climate Effects]]"
+  - "[[Institutional Maintenance]]"
   - "[[Data Infrastructure]]"
 related_theories:
   - "[[Historical Institutionalism]]"
@@ -44,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-19
 ---
 
 ---
@@ -55,7 +58,7 @@ updated: 2026-11-19
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2014 年至 2016 年；发源并席卷智利全国各主要大区与首都圣地亚哥。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 > - **核心当事主体** [[Critical Pedagogy|批判教育学]]者（Campos-Martínez & Guerrero-Morales, 2016）、智利全国教师工会（Colegio de Profesores de Chile）、大中学生联合会及家长[[Alliance for Progress|进步联盟]]。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
-> - **深层制度与社会背景** 自 1988 年创设以来，[[SIMCE]] 统考被深度嵌入智利[[School Vouchers|教育券]]制度与准市场[[School Choice|择校]]体系中；统考成绩公开发布排位表，并与教师绩效奖金及学校关停接管挂钩，导致基础教育出现严重的应试教学、学校选择性排斥弱势生源以及按社会经济阶层高度分化的教育隔离格局。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 253, 257–258, 261)]]
+> - **深层制度与社会背景** 自 1988 年创设以来，[[SIMCE]] 统考被深度嵌入智利[[School Vouchers|教育券]]制度与准市场[[School Choice|择校]]体系中；统考成绩公开发布排位表，并与教师绩效奖金及学校关停接管挂钩，导致基础教育出现严重的[[Teaching to the Test|应试教学]]、学校选择性排斥弱势生源以及按[[Social Economy|社会经济]]阶层高度分化的教育隔离格局。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 253, 257–258, 261)]]
 > - **直接导火索 / 触发事件** 智利教育部持续扩张 SIMCE 的测验科目与学段覆盖（从基础教育拓展至学前与高中各年级），并计划依据统考结果对表现处于后 20% 的学校施加更严苛的行政督导与关校威胁。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 257, 261)]]
 
 ---
@@ -89,7 +92,7 @@ updated: 2026-11-19
 
 > [!actor-grid] 权力—立场矩阵
 > - **运动推进阵营** [[Alto al SIMCE]] 联盟、智利教师工会（Colegio de Profesores）、中学生协同协调协调委员会（CONES）与大学学生联合会（CONFECH）。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
-> - **制度维持阵营** 私立补贴学校联合会、新自由主义智库（如 Libertad y Desarrollo）及技术官僚心理测量机构。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 257–258)]]
+> - **[[Institutional Maintenance|制度维持]]阵营** 私立补贴学校联合会、新自由主义智库（如 Libertad y Desarrollo）及技术官僚心理测量机构。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 257–258)]]
 > - **官方调停裁决者** 智利教育部（MINEDUC）与教育质量署（Agencia de Calidad de la Educación）。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 
 > [!tension]- 阵营对立与斗争结构

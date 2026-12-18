@@ -7,7 +7,7 @@ aliases:
 summary: "指国家或地区课程标准、教学资源材料、课堂教学实践与学生学业测评之间在内容广度与认知要求层面的结构性匹配状态，由安德鲁·波特与苏珊·福尔曼等学者建立为衡量系统性教育改革执行效能与宏微观治理连贯性的关键分析构念。"
 type: concept
 domain: "curriculum"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Direct Instruction]]"
   - "[[Variable]]"
+  - "[[Teaching to the Test]]"
   - "[[Instructional Core]]"
   - "[[Pedagogical Hybridity]]"
   - "[[Document]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-20
+updated: 2026-12-19
 ---
 
 ---
@@ -169,7 +170,7 @@ updated: 2026-11-20
 > [!debates|notitle] 学术争议
 >
 > > [!axis] 专业自主权侵蚀与窄化教学风险
-> > 争议在于高度严密的课程对齐是否会限制教师临场教学机智，诱发应试训练（Teaching to the Test）。
+> > 争议在于高度严密的课程对齐是否会限制教师临场教学机智，诱发应试训练（[[Teaching to the Test]]）。
 > >
 > > - **标准化对齐倡导者（Fuhrman, 1993）** 强调对齐是保障弱势群体学生获得公平学习机会的底线正义工具。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 492)]]
 > > - **批判课程学者（Apple, 1996）** 指出过度对齐往往导致官方大纲对教师劳动的技术规训，剥夺课堂情境生成性。

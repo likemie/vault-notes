@@ -10,9 +10,9 @@ summary: "通过随机分配和变量控制建立因果关系的实验设计，�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 199
-method_related_level: 19
-method_related_stars: "💎💎💎💎💎💎⭐"
+method_related_count: 202
+method_related_level: 20
+method_related_stars: "💎💎💎💎💎💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Causal Processes]]"
   - "[[Emergence]]"
   - "[[Learning Gain]]"
+  - "[[Side Effects]]"
   - "[[Standardized Tests]]"
   - "[[Research Question]]"
   - "[[Attrition]]"
@@ -75,7 +76,6 @@ related_concepts:
   - "[[Effective Teaching]]"
   - "[[Counterfactual]]"
   - "[[Chain of Evidence]]"
-  - "[[Side Effects]]"
   - "[[PICO Framework]]"
   - "[[Access and Acceptance in Research]]"
   - "[[Fundamental Problem of Causal Inference]]"
@@ -133,6 +133,7 @@ related_methods:
   - "[[Ordinary Least Squares]]"
   - "[[Analysis of Covariance]]"
   - "[[Generalized Estimating Equations]]"
+  - "[[Hedges' g]]"
   - "[[Intraclass Correlation Coefficient]]"
   - "[[Sample Size Determination]]"
   - "[[Standard Error]]"
@@ -179,6 +180,7 @@ related_facts:
   - "[[Office of Science and Technology Policy]]"
   - "[[Teacher Choices]]"
   - "[[Researching School Choices]]"
+  - "[[Reading First]]"
   - "[[OECD]]"
   - "[[UNESCO]]"
   - "[[EEF Teaching and Learning Toolkit]]"
@@ -205,6 +207,7 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Wiliam_2019_ERE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
   - "[[Argument_Pampaka_2016_IJRME]]"
   - "[[Argument_Peterson_2016_IJRME]]"
@@ -229,7 +232,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -300,7 +303,7 @@ updated: 2026-12-18
 > - **知识观** RCT 隐含[[Empiricism\|经验主义]]和[[Positivism\|实证主义]]认识论：假设通过人为创造封闭系统（稳定干预以外的所有[[Variable\|变量]]），可以隔离单一干预的因果效应。这一假设在教育等开放系统中受到[[Critical Realism\|批判实在论]]的挑战——多重因果力量在开放系统中同时作用（相互矛盾或加强），人造封闭条件无法忠实反映真实教育情境中的[[Causal Processes\|因果过程]]（[[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, pp. 112–115]]）。
 > - **研究者角色** [[Random Assignment\|随机分配]]和变量控制旨在消除潜在混杂并追求客观中立，但其实验操作本身涉及对受试者的严格控制与变量操纵——“研究者是国王或女王，参与者是臣民”([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al., 2011, p. 78]])。
 > - **有效性标准** [[Internal Validity|内部效度]]优先（通过随机分配消除混淆），但[[External Validity|外部效度]]常被牺牲。[[Argument_Wiliam_2019_ERE|Wiliam (2019, p. 9)]] 从效度理论角度补充：继承 Lee Cronbach (1971) 和 Samuel Messick (1989)，效度属于推论的属性，独立于实验或测试工具本身；即使是设计良好的 RCT，其推论的效度也取决于排除替代解释的能力，而这种能力随着新证据的[[Emergence|涌现]]而持续演变。
-> - **不声称回答的问题** RCT 只能告诉我们"在已被测试的条件下已测试过的干预的效果"（[[Argument_Wiliam_2019_ERE\|Wiliam, 2019, p. 7]]），不能直接回答干预为什么有效、如何在其他情境中起作用、或未来是否仍然有效；亦无法直接回答宏观系统性治理与组织权力联动命题——如劳登布什（Stephen Raudenbush, 2015）指出，即使精细实验给出了特定因果答案，但若依据[[Learning Gain\|增值评价]]直接赋权学区辞退教师，是否会摧毁校长的治校权威？孤立因果效应无法涵盖宏观政策的治理连带反应（[[Argument_Serpell_2020_EducPsychol\|Serpell, 2020, p. 42]]）。
+> - **不声称回答的问题** RCT 只能告诉我们"在已被测试的条件下已测试过的干预的效果"（[[Argument_Wiliam_2019_ERE\|Wiliam, 2019, p. 7]]），不能直接回答干预为什么有效、如何在其他情境中起作用、或未来是否仍然有效；亦无法直接回答宏观系统性治理与组织权力联动命题——如劳登布什（Stephen Raudenbush, 2015）指出，即使精细实验给出了特定因果答案，但若依据[[Learning Gain\|增值评价]]直接赋权学区辞退教师，是否会摧毁校长的治校权威？孤立因果效应无法涵盖宏观政策的治理连带反应（[[Argument_Serpell_2020_EducPsychol\|Serpell, 2020, p. 42]]）。此外，[[Argument_Zhao_2018_TeachersCollegePress_Ch02\|Zhao (2018, Ch. 2, pp. 49–50, 52–53)]] 指出，RCT 仅是保障证据无偏、有效、可靠、可重复与可推广的技术工具，无法自行决定一项干预会产生哪些结果或应当测量哪些非预期结局，必须配套整体且长期的[[Side Effects\|副作用]]评估视角。
 
 > [!method-stack] 方法层级
 > - **研究设计** [[True Experimental Design\|真实验设计]]（随机分配至处理组和对照组）
@@ -328,7 +331,7 @@ updated: 2026-12-18
 > - **数据结构** 经典双臂或多臂实验截面数据、前后测重复测量数据、或学校/班级嵌套的多水平集群数据（Cluster Data）。
 > - **样本与单位** 个体学生、教师、教学班或整所学校；采用单纯[[Random Sampling\|随机抽样]]、分层随机分配或配对集群分配。
 > - **变量构成** [[Independent Variable\|自变量]]为干预分配状态（虚拟变量 $T \in \{0, 1\}$）；[[Dependent Variable\|因变量]]为标准化测验分数或行为指标；协变量包括前测分数、学生人口学特征与学校背景变量。
-> - **模型与估计量** [[Ordinary Least Squares\|普通最小二乘法]]（OLS）[[Analysis of Covariance\|协方差分析]]（ANCOVA）、分层线性模型（HLM / 多水平模型）、[[Generalized Estimating Equations\|广义估计方程]]（GEE）；计算标准化均值差效应量（Hedges' g）。
+> - **模型与估计量** [[Ordinary Least Squares\|普通最小二乘法]]（OLS）[[Analysis of Covariance\|协方差分析]]（ANCOVA）、分层线性模型（HLM / 多水平模型）、[[Generalized Estimating Equations\|广义估计方程]]（GEE）；计算标准化均值差效应量（[[Hedges' g]]）。
 > - **诊断与检验** 基线协变量平衡性检验、差异性样本流失检验、集[[Intraclass Correlation Coefficient\|群内相关系数]]（ICC）校正、统计功效与最小可检测效应量（MDES）敏感性检验。
 
 > [!formula-step] 公式步骤　标准化均值差效应量估计（Cohen's d 与 Hedges' g）
@@ -393,8 +396,8 @@ updated: 2026-12-18
 > - **偏误来源** 差异性[[Attrition\|样本流失]]偏差（Attrition Bias）、主体间干扰与溢出（[[Stable Unit Treatment Value Assumption\|SUTVA]] 违背）、对照组代偿性努力（亨利效应）与[[Business as Usual\|常态教学]][[Heterogeneity\|异质性]]基线、评估工具偏袒干预内容的测量偏倚（Ginsburg & Smith 12 威胁）。
 > - **对照组性质异质性（Active vs. Passive Control Baseline）** 对照条件的性质直接决定 RCT [[Effect Size|效应量]]的理论含义与相对量级。将干预与常规教学对照（Business as Usual，无额外支持）相比通常能观察到显著正向效应；而若与另一种经过精细设计的优质替代干预（Active Control）面对面对比，两组效应差异往往极度微弱。宏观[[Research Synthesis|证据综合]]若混淆这两类性质相异的对照基线，将系统性拉低[[Effective Teaching|有效教学]]策略的合并数值（[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al., 2025, pp. 14–15]]）。
 > - **适用边界** [[External Validity\|外部效度]]与情境依赖性受限（[[Efficacy Trial\|效力试验]]向[[Effectiveness Trial\|实效试验]]的[[Fade-out Effect\|效应衰减]]；跨学段与跨地区迁移阻滞）；[[Causality\|因果推断]]基本问题限制个体级[[Counterfactual\|反事实]]观察；科学发现周期与政策时效刚性的结构性脱节（建立 RCT 稳固证据共识需历时数年至十年，在教育信息化等快速迭代领域极易诱发“报告公布时技术已淘汰”；政策决策对证据及时性与相关性的客观诉求压倒对单一方法学的执念；[[Argument_Serpell_2020_EducPsychol\|Serpell, 2020, p. 42]]）。
-> - **误用风险** “黄金标准”教条化与法定单项合格门槛（单项合格即可获全美采购资质，掩盖全[[Chain of Evidence\|证据链]]中仅 49%–58% 获支持的合规假象）；黑箱[[Effect Size\|效应量]]掩盖微观因果机制与系统性[[Side Effects|副作用]]；微观技术[[Variable\|变量]]隔离屏蔽宏观政治经济结构；规制型政策进路下的高利害问责异化（如 NCLB 刚性绑定基于科学的实证指标，诱发教学窄化与集体篡改机读卡丑闻；[[Argument_Serpell_2020_EducPsychol\|Serpell, 2020, p. 41]]）。二阶[[Metascience|元科学]]审计证实，仅 30% 的宏观影响因素纯粹基于组间实验，过度合并相关与观察性研究彻底削弱了试验的因果诊断力（[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al., 2025]]）。
-> - **补救方式** 预先注册[[Statistical Analysis Plan\|统计分析计划]]（SAP）；严格基于 [[PICO Framework|PICO]] 框架审查[[Access and Acceptance in Research|研究准入]]与对照组定义；采用[[Mechanism Experiments\|机制实验]]（鼓励设计）拆解因果机制；深度整合[[Implementation and Process Evaluation\|实施与过程评估]]（IPE）；建立不良反应与副作用报告机制；推行多地点独立外部复制与全证据库综合。
+> - **误用风险** “黄金标准”教条化与法定单项合格门槛（单项合格即可获全美采购资质，掩盖全[[Chain of Evidence\|证据链]]中仅 49%–58% 获支持的合规假象）；黑箱[[Effect Size\|效应量]]掩盖微观因果机制与系统性[[Side Effects|副作用]]（如美国联邦[[Reading First|阅读优先]]评估未将阅读兴趣与动机纳入结果测量，并以统计不显著为由搁置站点间 -30 至 +35 量尺分的剧烈分化；[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao, 2018, Ch. 2, pp. 50–52]]）；微观技术[[Variable\|变量]]隔离屏蔽宏观政治经济结构；规制型政策进路下的高利害问责异化（如 NCLB 刚性绑定基于科学的实证指标，诱发教学窄化与集体篡改机读卡丑闻；[[Argument_Serpell_2020_EducPsychol\|Serpell, 2020, p. 41]]）。二阶[[Metascience|元科学]]审计证实，仅 30% 的宏观影响因素纯粹基于组间实验，过度合并相关与观察性研究彻底削弱了试验的因果诊断力（[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al., 2025]]）。
+> - **补救方式** 预先注册[[Statistical Analysis Plan\|统计分析计划]]（SAP）；严格基于 [[PICO Framework|PICO]] 框架审查[[Access and Acceptance in Research|研究准入]]与对照组定义；采用[[Mechanism Experiments\|机制实验]]（鼓励设计）拆解因果机制；深度整合[[Implementation and Process Evaluation\|实施与过程评估]]（IPE）；建立不良反应与副作用报告机制（借鉴现代医学研究性新药前置安全报告、临床试验同步监测与上市后持续追踪的全周期监管规程；[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao, 2018, Ch. 2, pp. 56–58]]）；推行多地点独立外部复制与全证据库综合。
 
 > [!assumptions] [[Random Assignment\|随机分配]]逻辑与 ceteris paribus 假定
 > 随机分配的核心逻辑是采纳**其他条件相同（ceteris paribus）** 条件——假设参与者构成中的大量未控制[[Variable\|变量]]在组间均匀分布，因此无需单独控制它们。但这是一个大胆且可能危险的假设：[[Complexity Theory\|复杂性理论]]和混沌理论表明，微小的变化和差异就可以带来结果的重大差异（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al., 2011, p. 78]]）。
@@ -478,3 +481,4 @@ updated: 2026-12-18
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以 [[Head Start]] 家长行为调适、田纳西 STAR 与加州缩班对比及[[Tracking|能力分组]]师资混淆为例，论证 RCT 结论必然局部且临时。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 从批判实在论开放系统观出发，剖析医学 RCT 移植至教育场景时因抽离语境与机制而导致的因果失真（pp. 110–115）。
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 统计中美中小学数学教育技术实验研究，揭示中国合格 RCT 仅 4 项（占美国 31 项的 13%），且 2010 年后仅[[Rural Education Action Program|农村教育行动计划]]（REAP）符合 ESSA 强证据的随机分配门槛。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 界分随机对照试验作为证据质量保障工具的技术边界与风险权衡哲学，结合美国[[Reading First|阅读优先]]评估盲区与现代医学药品监管史，论证教育循证研究须配套整体长期的[[Side Effects|副作用]]监测机制（pp. 49–53, 56–58）。

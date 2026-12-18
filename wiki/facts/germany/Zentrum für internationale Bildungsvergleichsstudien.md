@@ -10,7 +10,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 35
+fact_related_count: 36
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Critical Thinking]]"
+  - "[[Teaching to the Test]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Data Infrastructure]]"
 related_theories: []
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -137,7 +138,7 @@ updated: 2026-12-18
 > > [!axis] [[PISA]] 测验[[Paradigm\|范式]]与欧陆传统教育（[[Bildung]]）价值冲突
 > > 德国传统教育哲学界与部分教师工会长期批评 [[Zentrum für internationale Bildungsvergleichsstudien|ZIB]] 协助推广的 [[OECD]] 标准化测评过分偏重实用技能与经济主义导向，削弱了德国传统涵养教育（Bildung）中注重个体[[Critical Thinking\|批判性思维]]、审美素养与全人体格培养的核心宗旨。
 > >
-> > - **传统人文派观点** 担忧大规模测验引发“为考而教”（Teaching to the test）与中小学课程工具化。
+> > - **传统人文派观点** 担忧大规模测验引发“[[Teaching to the Test|为考而教]]”（Teaching to the test）与中小学课程工具化。
 > > - **ZIB 学术回应** 强调实证数据与教育哲学形成互补，为揭露社会不公与基础认知短板提供前提，科学测量恰恰是捍卫公平教育权的基石。
 
 ---

@@ -11,7 +11,7 @@ subtype: program
 region: "brazil"
 fact_region: "brazil"
 fact_kind: "program"
-fact_related_count: 13
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Mimesis]]"
   - "[[Alienation]]"
   - "[[Paradigm]]"
+  - "[[Teaching to the Test]]"
   - "[[Externalization]]"
   - "[[New Managerialism]]"
   - "[[National Large-Scale Assessments]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -103,7 +104,7 @@ updated: 2026-12-18
 
 > [!finding-cards] 核心实证结论
 > - **低利害向高利害的单向演进[[Paradigm|范式]]** 米纳斯吉拉斯州案例证实了发展中国家地方政权在采纳管理主义工具时，极易将原初设计用于诊断支持的测试改装为高强度的奖惩工具。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
-> - **显性指标短期飙升与实质教学矛盾** 强大利害促使该州在联邦 IDEB 排位中迅速升至全巴西前列，但实证调查揭示出严重的高利害扭曲，包括针对落后学生的策略性排斥与狭窄的应试教学。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
+> - **显性指标短期飙升与实质教学矛盾** 强大利害促使该州在联邦 IDEB 排位中迅速升至全巴西前列，但实证调查揭示出严重的高利害扭曲，包括针对落后学生的策略性排斥与狭窄的[[Teaching to the Test|应试教学]]。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
 > - **教师薪酬结构的风险[[Externalization|外部化]]** 依靠绩效奖金替代经常性工资普调的做法，加剧了基层教师的收入不稳定性，导致工会对抗情绪的持续积聚。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 259, 260)]]
 
 ---

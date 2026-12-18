@@ -3619,6 +3619,28 @@
     {
       "sentence": "*From the beginning, the Panel chose to conceptualize and review the field narrowly, in accordance with the philosophical orientation and the research interests of the majority of its members.",
       "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "**腐败与利益冲突指控** 《华盛顿邮报》记者迈克尔·格伦沃尔德（Michael Grunwald）在 2006 年的调查报道《教科书式的案例：数十亿美元的阅读内幕交易》中揭露，五年来的报告、访谈与项目档案表明，阅读优先跟科学或严谨沾不上边，数十亿美元流向了高层有熟人的未经检验项目，教育部官员与少数有影响力的承包商强迫各州和学区采纳少数几乎没有同行评审研究支撑的商业教材，最终导致项目高层因偏袒与利益冲突辞职或调任（Grunwald, 2006）。",
+      "target": "wiki/persons/us/Abraham Wald.md"
+    },
+    {
+      "sentence": "Massengill Co.）因一名南方推销员反馈市场需要液态制剂，令首席化学家兼药剂师哈罗德·科尔·沃特金斯（Harold Cole Watkins）研制成液态磺胺酏剂。",
+      "target": "wiki/persons/france/Alexandre de Rhodes.md"
+    },
+    {
+      "sentence": "Massengill Co.）因一名南方推销员反馈市场需要液态制剂，令首席化学家兼药剂师哈罗德·科尔·沃特金斯（Harold Cole Watkins）研制成液态磺胺酏剂。",
+      "target": "wiki/persons/australia/David Watkins.md"
+    },
+    {
+      "sentence": "1938 年 6 月 25 日，富兰克林·罗斯福（Franklin Roosevelt）总统签署《1938 年食品、药品和化妆品法案》（Food, Drug, and Cosmetic Act of 1938）。",
+      "target": "wiki/persons/us/Benjamin Franklin.md"
+    }
+  ],
+  "wiki/concepts/educational-policy-reform/Discriminating Attention.md": [
+    {
+      "sentence": "High-stakes testing creates conditions in which a great number of our most vulnerable and less advantaged students are denied a chance at a productive life.*",
+      "target": "wiki/facts/eu/CREATES Project.md"
     }
   ]
 }

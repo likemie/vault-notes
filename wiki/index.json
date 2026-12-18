@@ -3822,6 +3822,17 @@
     ]
   },
   {
+    "title": "Test Cheating",
+    "type": "concept",
+    "path": "wiki/concepts/competency-and-assessment/Test Cheating.md",
+    "aliases": [
+      "考试作弊",
+      "测验舞弊",
+      "标准化测验作弊",
+      "Standardized Test Cheating"
+    ]
+  },
+  {
     "title": "Test Scoring and Weighting",
     "type": "concept",
     "path": "wiki/concepts/competency-and-assessment/Test Scoring and Weighting.md",
@@ -8714,6 +8725,16 @@
     ]
   },
   {
+    "title": "Discriminating Attention",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Discriminating Attention.md",
+    "aliases": [
+      "选择性关注",
+      "差别化关注",
+      "区别性关注"
+    ]
+  },
+  {
     "title": "Diversity, Equity, and Inclusion",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Diversity, Equity, and Inclusion.md",
@@ -8805,6 +8826,17 @@
       "教育研发与创新",
       "Research, Development and Innovation",
       "RDI"
+    ]
+  },
+  {
+    "title": "Educational Triage",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Educational Triage.md",
+    "aliases": [
+      "教育分流策略",
+      "临界生策略",
+      "边缘生倾斜",
+      "Bubble Kids"
     ]
   },
   {
@@ -15035,6 +15067,17 @@
       "理解性教学",
       "TfU",
       "Teaching for Understanding Framework"
+    ]
+  },
+  {
+    "title": "Teaching to the Test",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Teaching to the Test.md",
+    "aliases": [
+      "为考而教",
+      "应试教学",
+      "教考试本身",
+      "Teaching the Test"
     ]
   },
   {

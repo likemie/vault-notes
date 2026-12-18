@@ -8,7 +8,7 @@ subtype: policy
 region: hong-kong
 fact_region: "hong-kong"
 fact_kind: "policy"
-fact_related_count: 31
+fact_related_count: 32
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[General Education]]"
   - "[[Inquisitive Mode of Governance]]"
   - "[[Critical Thinking]]"
+  - "[[Teaching to the Test]]"
   - "[[Student Attitude]]"
   - "[[Constructivist Paradigm]]"
   - "[[Shared Book Approach]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-14
+updated: 2026-12-19
 ---
 
 ---
@@ -74,7 +75,7 @@ updated: 2026-12-14
 > [[General Education\|通识教育]]科（LS）是香港高中必修的核心科目，课程采用跨学科议题本位[[Inquisitive Mode of Governance|探究模式]]，不设官方统编教科书，通过独立专题探究（[[Institute of Education Sciences\|IES]]）及分级外部考评，旨在培养学生的[[Critical Thinking\|批判性思维]]、多角度分析能力和责任市民素养（[[Argument_Yan_2025_JCS\|Yan & Morris, 2025, p. 485]]）。
 
 > [!policy-design] 政策设计
-> - **设计目标** 克服灌输式应试教学，引导学生从多角度分析争议性社会议题，培养理性沟通、尊重证据、包容不同价值观的开放[[Student Attitude|态度]]（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.150]]）。
+> - **设计目标** 克服灌输式[[Teaching to the Test|应试教学]]，引导学生从多角度分析争议性社会议题，培养理性沟通、尊重证据、包容不同价值观的开放[[Student Attitude|态度]]（[[Argument_Vickers_2024_CE\|Vickers, 2024, p.150]]）。
 > - **学习领域** 包含个人成长与人际关系、今日香港、现代中国、全球化、公共卫生、能源科技与环境六大关联的探究领域。
 > - **核心工具** 实行议题为本的[[Constructivist Paradigm\|建构主义]]教学法，采用包含独立专题探究（IES）的校本评估（[[Shared Book Approach|SBA]]），鼓励使用即时社会新闻等非常规辅助教材，豁免教育局教科书前置评审（[[Argument_Yan_2025_JCS\|Yan & Morris, 2025, p. 483]]）。
 > - **知识构建** 倡导知识是情境化的、跨学科的以及由个人和社会共同建构的，强调认同的[[Multiplicity\|多重性]]与[[Multiculturalism|多元文化]]共存的协商价值（[[Argument_Vickers_2024_CE\|Vickers, 2024, pp.148, 150]]）。
@@ -97,7 +98,7 @@ updated: 2026-12-14
 > | **历史与认同** | 视香港为移民社会，客观呈现多元且演变的代际本地认同与社会不满意度分析（p.148）。 | 强加本质论史观，以长达22页篇幅详细论证香港自古以来即为中国领土、从未属于殖民地（p.149）。 |
 > | **宪制关系定位** | 强调《基本法》是特区最高法律，是划分中央与特区自治治理边界的宪制契约（p.149）。 | 强调中国单一制国家事实，中央拥有对香港的绝对主权、全面管治权与剩余权力（pp.149–150）。 |
 > | **文化角色建构** | 倡导文化多元共生，警告使用主流文化进行同化会破坏稳定，接纳多重流变身份（p.150）。 | 确立中华文化为主体、多元文化从属于经济工具与国家[[Soft Power\|软实力]]推广的等级化秩序（p.151）。 |
-> | **权利与安全位阶** | 将集体抗议（如七一游行、六四晚会）作为行使表达自由的合法路径，辩论占中利弊（p.152）。 | 删除全部社会运动与集会论述，强调总体国家安全重于一切，权利并非绝对且受限（p.152）。 |
+> | **权利与安全位阶** | 将集体抗议（如七一游行、六四晚会）作为行使表达自由的合法路径，辩论占中利弊（p.152）。 | 删除全部社会运动与集会论述，强调总体国家安全重于一切，公民权利受法定边界限制（p.152）。 |
 > | **外部考评方式** | 实行分级评估（1至5**级），计入[[Gaokao\|高考]]分值，作为大学招生的重要学术指标。 | 简化为“通过/不通过”（pass/fail）的非分级考评，降低了学业要求并导致课程边缘化。 |
 
 ---

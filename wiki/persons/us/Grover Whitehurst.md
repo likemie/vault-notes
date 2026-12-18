@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 14
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 26
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1944"
 died: ""
 lifespan: "1944–至今"
@@ -23,61 +23,74 @@ tags:
 - oeri
 - region/us
 related_concepts:
-  - "[[Research Utilization]]"
-  - "[[Paradigm]]"
-  - "[[Evaluation Research]]"
+  - "[[Educational Evidence Clearinghouses]]"
+  - "[[Document]]"
+  - "[[Causality]]"
+  - "[[Academic Achievement]]"
   - "[[Evidence-Based Reform]]"
-  - "[[Evidence-Based Education]]"
   - "[[Policy Window]]"
+  - "[[Evaluation Research]]"
+  - "[[Evidence-Based Education]]"
 related_theories: []
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Random Assignment]]"
-related_persons: []
+  - "[[Experimental Research]]"
+related_persons:
+  - "[[Robert Slavin]]"
 related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
+  - "[[Argument_Zhang_2022_EPR]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
+  - "[[Argument_McDonnell_2013_AmJE]]"
 related_facts:
+  - "[[United States Department of Education]]"
   - "[[Office of Educational Research and Improvement]]"
   - "[[Institute of Education Sciences]]"
-  - "[[National Institutes of Health]]"
+  - "[[National Institute of Education]]"
   - "[[What Works Clearinghouse]]"
+  - "[[Follow-Through Study]]"
+  - "[[Education Sciences Reform Act 2002]]"
+  - "[[Reading First]]"
+  - "[[Brookings Institution]]"
   - "[[American Educational Research Association]]"
 confidence: medium
 status: active
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国教育心理学家与教育研究管理者，布什政府时期先后担任美国教育部[[Office of Educational Research and Improvement|教育研究与改进办公室]]（Office of Educational Research and Improvement, OERI）主任及[[Institute of Education Sciences|教育科学研究院]]（Institute of Education Sciences, IES）首任院长。
+> - **身份位置** 美国教育心理学家与教育研究管理者，布什政府时期先后担任[[United States Department of Education|美国教育部]][[Office of Educational Research and Improvement|教育研究与改进办公室]]（Office of Educational Research and Improvement, OERI）主任及[[Institute of Education Sciences|教育科学研究院]]（[[National Institute of Education|Institute of Education]] Sciences, IES）首任院长。
 > - **核心角色** 在美国联邦教育研究管理机构中推动[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）与[[Random Assignment|随机分配]]制度化的关键政策执行者。
-> - **代表贡献** 发布早期儿童教育项目第三方随机评估招标文件，制定 2002–2007 年战略规划中因果研究 75% 采用随机分配的目标，主持组建 [[Institute of Education Sciences|IES]] 并启动[[What Works Clearinghouse|有效干预清算中心]]（What Works Clearinghouse, WWC）。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–17)]]
+> - **代表贡献** 发布早期儿童教育项目第三方随机评估招标文件，制定 2002–2007 年战略规划中因果研究 75% 采用随机分配的目标，主持组建 [[Institute of Education Sciences|IES]] 并启动[[What Works Clearinghouse|有效干预清算中心]]（What Works [[Educational Evidence Clearinghouses|Clearinghouse]], WWC）。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–17)]]
 
 > [!citation-card] Slavin 论怀特赫斯特推动第三方随机评估转向
-> 布什政府时期的 OERI 主任格罗弗·怀特赫斯特是随机实验的坚定支持者（Whitehurst, 2002）。在一份本身即具革新意义的招标文件中，OERI 邀请早期儿童教育项目接受由第三方评估机构采集数据的随机评估，其他领域的同类招标也在推进之中。这是自 1970 年代跟进研究计划变异试验以来，首次以统一测量指标对具备大规模复制潜力的项目施加严格实验设计。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 15)]]
+> 布什政府时期的 OERI 主任格罗弗·怀特赫斯特是随机实验的坚定支持者（Whitehurst, 2002）。在一份本身即具革新意义的招标文件中，OERI 邀请早期儿童教育项目接受由第三方评估机构采集数据的随机评估，其他领域的同类招标也在推进之中。这是自 1970 年代[[Follow-Through Study|跟进研究]]计划变异试验以来，首次以统一测量指标对具备大规模复制潜力的项目施加严格[[Experimental Research|实验设计]]。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 15)]]
 >
-> *Grover Whitehurst, the Bush Administration's OERI director, has taken a strong line in support of randomized experiments (Whitehurst, 2002). In a request for proposals that is a revolutionary document in its own right, OERI invited early childhood programs to subject themselves to randomized evaluations in which data would be collected by third-party evaluators (U.S. Department of Education, 2002a).*
+> *Grover Whitehurst, the Bush Administration's OERI director, has taken a strong line in support of randomized experiments (Whitehurst, 2002). In a request for proposals that is a revolutionary [[Document|document]] in its own right, OERI invited early childhood programs to subject themselves to randomized evaluations in which data would be collected by third-party evaluators (U.S. Department of Education, 2002a).*
 
 ---
 
 > [!timeline] 生平与职涯
 > - **2002 年 — 执掌 OERI 并启动第三方随机评估招标** 担任美国教育部 OERI 主任，力推随机实验作为项目评估基准，发布早期儿童教育第三方随机评估招标，并在教育部 2002–2007 年战略规划中设定到 2004 年将 OERI 资助因果研究的随机分配比例从不足 5% 提升至 75% 的目标。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–17)]]
-> - **2002 年起 — 改组机构并出任 IES 首任院长** 伴随《教育科学改革法》对 OERI 的重组，出任教育科学研究院（IES）首任院长，主持设立并推动有效干预清算中心（WWC）的因果证据审查体系建设。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
-> - **2009 年 — 实证质疑州级课程标准对成绩的拉动** 与布鲁金斯学会学者协作提出统计证据，指出各州过往课程标准的严格程度与学生统考成绩之间几乎不存在统计相关性（$r \approx 0$）。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013)]]
+> - **2002 年起 — 改组机构并出任 IES 首任院长** 伴随《[[Education Sciences Reform Act 2002|教育科学改革法]]》对 OERI 的重组，出任教育科学研究院（IES）首任院长，主持设立并推动有效干预清算中心（WWC）的因果证据审查体系建设。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+> - **2008 年 — 公开确认[[Reading First|阅读优先]]未显著提升阅读理解** 此前担任教育部研究与改进助理部长期间曾指出阅读是教育中唯一拥有扎实且具说服力研究基础的领域；2008 年作为 IES 所长，在国会授权的五年期影响评估发布后公开确认，[[Reading First|阅读优先]]对一至三年级学生的阅读理解测验成绩均未产生统计显著影响（Glod, 2008；[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao, 2018, Ch. 2, pp. 43–44]]）。
+> - **2009 年 — 实证质疑州级课程标准对成绩的拉动** 与[[Brookings Institution|布鲁金斯学会]]学者协作提出统计证据，指出各州过往课程标准的严格程度与学生统考成绩之间几乎不存在统计相关性（$r \approx 0$）。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013)]]
 
 ---
 
 > [!work-line] 主要著作
-> - **2002 — *Charting a new course for the U.S. Office of Educational Research and Improvement*** 美国教育研究协会（AERA）年会报告，系统阐述 OERI 转向随机实验评估、提升政策相关性与重构教育研究公信力的方向。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15, 17)]]
-> - **2002–2003 — 教学因果研究方法论倡导文献** 在联邦科研改革语境下将随机对照试验确立为检验教学因果关系的黄金标准。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
-> - **2009 — 州课程标准严格度与学业成绩实证分析** 报告各州课程标准严格度与学生统考成绩之间相关性接近于零的统计发现。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013)]]
+> - **2002 — *Charting a new course for the U.S. Office of Educational Research and Improvement*** 美国教育研究协会（[[American Educational Research Association|AERA]]）年会报告，系统阐述 OERI 转向随机实验评估、提升政策相关性与重构教育研究公信力的方向。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15, 17)]]
+> - **2002–2003 — 教学因果研究方法论倡导文献** 在联邦科研改革语境下将随机对照试验确立为检验教学[[Causality|因果关系]]的黄金标准。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+> - **2009 — 州课程标准严格度与[[Academic Achievement|学业成绩]]实证分析** 报告各州课程标准严格度与学生统考成绩之间相关性接近于零的统计发现。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013)]]
 
 ---
 
 > [!person-thesis] 主张一｜项目与政策因果评估必须以随机分配实验为底线标准
-> Whitehurst 主张教育干预与政策的因果评估应当依托随机实验而非未经随机化的对比研究，借助第三方独立数据采集和大幅提高联邦因果研究的随机分配比例，使教育研究能够回答面向大规模可复制项目的真实效果问题，进而扭转教育研究在政策制定者眼中长期存在的公信力危机。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–17)]]; [[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+> Whitehurst 主张教育干预与政策的因果评估应当依托随机实验以替代未经随机化的对比研究，借助第三方独立数据采集和大幅提高联邦因果研究的随机分配比例，使教育研究能够回答面向大规模可复制项目的真实效果问题，进而扭转教育研究在政策制定者眼中长期存在的公信力危机。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–17)]]; [[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
 >
 > > [!thesis-quote] [[Argument_Slavin_2002_ER|Slavin (2002)]] 转述 Whitehurst (2002) 的联邦评估底线主张
 > > 近期，OERI 主任格罗弗·怀特赫斯特（2002）及其他教育研究者一直在论证：对于教育干预和政策的评估，唯有随机实验才足够充分。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 17)]]
@@ -113,3 +126,4 @@ updated: 2026-12-07
 > | [[Office of Educational Research and Improvement]] | 事实 | 2002 年担任该办公室主任期间推出早期儿童第三方随机评估招标。 |
 > | [[Institute of Education Sciences]] | 事实 | 在 OERI 改组后担任首任院长，按严格因果标准重塑联邦教育研究资助规范。 |
 > | [[What Works Clearinghouse]] | 事实 | 主持推动启动的联邦官方教育干预证据审查与清算平台。 |
+> | [[Reading First]] | 事实 | 担任 IES 所长期间公开确认该联邦阅读项目对一至三年级阅读理解成绩无统计显著影响（[[Argument_Zhao_2018_TeachersCollegePress_Ch02\|Zhao, 2018, Ch. 2, pp. 43–44]]）。 |

@@ -6,7 +6,7 @@ aliases:
 summary: "描述全球教育改革向标准化、问责、市场化和私有化集中的批判性术语，常用于分析新自由主义政策如何重塑学校制度"
 type: concept
 domain: "educational-policy-reform"
-related_count: 76
+related_count: 79
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Champ]]"
   - "[[Standardized Tests]]"
+  - "[[Curriculum Narrowing]]"
   - "[[Critical Pedagogy]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Evidence-Based Education]]"
@@ -36,6 +37,7 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[Discourse]]"
   - "[[Scientism]]"
+  - "[[Teaching to the Test]]"
   - "[[Whole Language]]"
   - "[[Class Size]]"
   - "[[Social Science as Legitimation Alibi]]"
@@ -49,6 +51,7 @@ related_concepts:
   - "[[Falsification]]"
   - "[[Cargo Cult Science]]"
   - "[[Socioeconomic Status]]"
+  - "[[Achievement Gap]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Performativity]]"
   - "[[Learning Intentions]]"
@@ -101,7 +104,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -130,7 +133,7 @@ updated: 2026-12-18
 > | 维度 | GERM | [[New Public Management\|新公共管理（NPM）]] | [[Test-Based Accountability\|基于测试的问责制]] |
 > |---|---|---|---|
 > | **分析对象** | 全球教育改革向新自由主义集中的意识形态取向与制度组合 | 公共部门以市场化与绩效合同为导向的行政管理模式 | 以[[Standardized Tests\|标准化测试]]分数为依据对学校与教师实施奖惩的评价制度 |
-> | **核心机制** | 标准化、课程窄化、低风险路径、企业管理与测试问责五支柱协同 | 商业考核指标、去中心化合同管理、成本效益核算与产出控制 | 测验数据公开排名、绩效与薪酬解聘挂钩、薄弱学校重组或关停 |
+> | **核心机制** | 标准化、[[Curriculum Narrowing\|课程窄化]]、低风险路径、企业管理与测试问责五支柱协同 | 商业考核指标、去中心化合同管理、成本效益核算与产出控制 | 测验数据公开排名、绩效与薪酬解聘挂钩、薄弱学校重组或关停 |
 > | **提出者与[[Champ\|场域]]** | Pasi Sahlberg (2012)；[[Critical Pedagogy\|批判教育学]]与教育政治学 | 1980–1990 年代公共行政学与公共政策理论 | 现代心理测量学与国家教育评价体制 |
 > | **相互关系** | 总体性批判框架，整合了管理学、测量学与政治经济学 | 为 GERM 引入企业管理模式提供了制度工具与技术合法性 | 构成 GERM 在学校日常微观运转中最具破坏力的[[Disciplina and Doctrina\|规训]]工具 |
 
@@ -179,7 +182,7 @@ updated: 2026-12-18
 > **循证科学与技术官僚规训** 探讨[[Scientism|科学主义]][[Discourse|话语]]如何将育人实践转化为可测量、可审计与可问责的行政指标。
 
 > [!claim] Sahlberg (2012)
-> **教学专业的工业泰勒制降格** Sahlberg (2012) 指出 GERM 通过将工业质量管理原则强加于教育，使学校丧失了探索复杂教学的生态空间；教师从具备自主裁量权的专业人员，退化为严格依从外部考核标准的生产线操作员，导致系统性教学窄化与防卫性应试教学。
+> **教学专业的工业泰勒制降格** Sahlberg (2012) 指出 GERM 通过将工业质量管理原则强加于教育，使学校丧失了探索复杂教学的生态空间；教师从具备自主裁量权的专业人员，退化为严格依从外部考核标准的生产线操作员，导致系统性教学窄化与防卫性[[Teaching to the Test|应试教学]]。
 
 > [!claim] Soler (2016)
 > **技能切片与技术控制的同构性** Soler (2016) 论证了技能切片教学法（如合成拼读法对[[Whole Language|全语言]]的压制）与[[Technical Rationality|技术理性]]治理的内在契合；该模式提供了一种自上而下高度可控的课程交付系统，使技术官僚能够绕过复杂的学校文化，直接依据短期技能测验对教师施加规训。
@@ -240,7 +243,7 @@ updated: 2026-12-18
 
 > [!critique] 外部批评
 > - **去情境化指标剥夺教师专业裁量权** 强行推行如澳大利亚维多利亚州 [[Victorian HITS and Literacy Toolkit|HITS]] 等固定技术清单，迫使教师在课堂白板上开展形式主义打卡，严重挫伤了教学的即兴[[Creativity|创造力]]与教育直觉（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 29–30]]）。
-> - **制造虚假的学术合法性** 借用不可[[Falsification|证伪]]的[[Cargo Cult Science|货物崇拜科学]]为政府削减教育经费推脱责任，掩饰校外[[Socioeconomic Status|社会经济背景]]对学业差距高达 80% 的解释力（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 27–28]], 34–36）。
+> - **制造虚假的学术合法性** 借用不可[[Falsification|证伪]]的[[Cargo Cult Science|货物崇拜科学]]为政府削减教育经费推脱责任，掩饰校外[[Socioeconomic Status|社会经济背景]]对[[Achievement Gap|学业差距]]高达 80% 的解释力（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 27–28]], 34–36）。
 > - **系统表层工具与课堂深层实践脱节** GERM 将改革重心置于国家课程标准、市场竞争、标准化测试问责与读写算术课时等系统表层结构，却与教师在课堂深层结构中的教学信念及微教学法各自独立运转，难以转化为学习者持久成效（[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton & Hattie, 2021, pp. 4–5]]）。
 
 > [!warning] 适用局限

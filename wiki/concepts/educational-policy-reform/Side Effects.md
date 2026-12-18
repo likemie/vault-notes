@@ -8,7 +8,7 @@ aliases:
 summary: "教育干预在达成预期教学或测验效果的同时伴随引发的非意图负面代价或长远损害；作为对“什么有效”单维评价逻辑的核心认识论与方法论反思，主张将副作用监测制度化为教育政策与循证干预的必备规程。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 45
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[School Choice]]"
   - "[[Evidence-Based Education]]"
+  - "[[Test Cheating]]"
   - "[[Operationalization]]"
   - "[[Typicality]]"
   - "[[Effective Teaching]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -160,7 +161,7 @@ updated: 2026-12-18
 > [!dev-timeline] 概念演变
 > - **1976 — 坎贝尔定律确立量化指标的腐蚀机制** 唐纳德·坎贝尔（Donald Campbell）指出高利害定量指标越用于决策越容易受到腐败压力并扭曲社会过程，为分析教育问责副作用奠定社会学基石。
 > - **1979 — 教学法效果与抽象思维代价的实证对照** 彼得森（Peterson, 1979）回顾 200 余项研究，实证指出直接教学法在考试成绩拔高的同时在创造力与独立性测试中呈现负向代价。
-> - **2007 — 高利害测试系统性副作用的全面记录** 尼科尔斯与柏林纳（Nichols & Berliner, 2007）系统记录《[[No Child Left Behind Act 2001|NCLB]]》在全美诱发的排斥弱势学生、测验舞弊与课程严重窄化等系统副作用。
+> - **2007 — 高利害测试系统性副作用的全面记录** 尼科尔斯与柏林纳（Nichols & Berliner, 2007）系统记录《[[No Child Left Behind Act 2001|NCLB]]》在全美诱发的排斥弱势学生、[[Test Cheating|测验舞弊]]与课程严重窄化等系统副作用。
 > - **2017 — 教育“副作用”理论框架的系统提出** [[Yong Zhao|赵勇]]（[[Argument_Zhao_2017_JEC|Zhao, 2017]]）在《教育变革杂志》发表《什么有效可能同时有害：教育中的副作用》，正式将医学临床审批类比引入教育学，提出副作用系统分类与 6 项行动建议。
 > - **2023–2026 — 公共卫生治理类比与循证教育生态转向** [[Pasi Sahlberg|帕西·萨尔伯格]]（Sahlberg, 2023）将大流行公共卫生协同治理经验引入教育学，[[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] 在实证[[Framework Synthesis|框架综合]]中将副作用意识与教师专业裁量权确立为超越教条主义行政问责、实现深度循证整合的核心治理机制。
 

@@ -9,7 +9,7 @@ aliases:
 summary: "由政府间组织或跨国学术联盟（如 OECD、IEA）主持，采用标准化跨文化心理测量学技术（如 IRT、矩阵抽样）与代表性概率抽样，对不同国家和地区的学生或成年人群体的认知素养与背景变量进行系统测度与比较分析的大型评价范式。作为“硬事实施展软权力”与数字治理的物质技术中枢，推动全球教育从“投入要素规制”迈向“基于产出与排名的绩效规制”，但亦因诱发 PISA 冲击、课程狭窄化及全球趋同而饱受批判。"
 type: concept
 domain: "comparative-education"
-related_count: 63
+related_count: 64
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Multiculturalism]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Teaching to the Test]]"
   - "[[Educational Privatisation]]"
   - "[[Consequential Validity]]"
   - "[[Document]]"
@@ -92,7 +93,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-14
+updated: 2026-12-19
 ---
 
 ---
@@ -197,7 +198,7 @@ updated: 2026-12-14
 > > [!axis] 教学过程异化与应试窄化危机
 > > 一线教育学家抨击排名导致广泛的应试化倾向。
 > >
-> > - **教育哲学家与教师组织** 担忧对 ILSAs 排名位次的痴迷导致各国竞相推行“为测验而教（Teaching to the Test）”，导致非测试科目（艺术、人文、体育）边缘化，侵蚀了教育培养完整人格的根本初心。
+> > - **教育哲学家与教师组织** 担忧对 ILSAs 排名位次的痴迷导致各国竞相推行“为测验而教（[[Teaching to the Test]]）”，导致非测试科目（艺术、人文、体育）边缘化，侵蚀了教育培养完整人格的根本初心。
 
 > [!critique] 外部批评
 > - **2014 年全球百名学者致[[Andreas Schleicher\|施莱歇尔]]公开信** 著名教育学者联合致信抨击[[OECD\|经合组织]] [[PISA]] 测评严重加剧了全球学生与教师的心理焦虑，将公共学校异化为跨国[[Educational Privatisation\|教育私有化]]资本与商业测试公司的牟利车间。

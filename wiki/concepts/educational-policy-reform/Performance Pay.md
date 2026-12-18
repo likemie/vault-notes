@@ -9,7 +9,7 @@ aliases:
 summary: "将教师薪酬与教学表现或测试产出挂钩的激励制度，新自由主义常视其为提升质量的手段，但面临跨国实证脱节、破坏合作文化及现场试验中遭教师强烈伦理抵制而流产等多重批判"
 type: concept
 domain: "educational-policy-reform"
-related_count: 52
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Peer-Supported Learning]]"
   - "[[Standardized Tests]]"
   - "[[Educational Level]]"
+  - "[[Curriculum Narrowing]]"
   - "[[Intrinsic vs Extrinsic Motivation]]"
   - "[[Policy Borrowing]]"
   - "[[Discourse]]"
@@ -46,6 +47,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Theoretical Perspective]]"
   - "[[Heterogeneity]]"
+  - "[[Teaching to the Test]]"
   - "[[Academic Achievement]]"
   - "[[Professional Capital]]"
   - "[[Document]]"
@@ -83,7 +85,7 @@ related_instruments:
 confidence: high
 status: completed
 created: '2026-05-03'
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -131,7 +133,7 @@ updated: 2026-12-18
 > | **核心理论假定** | 外在经济奖惩驱动教师自利竞争与产出最大化 | 长期任职稳定性保障职业承诺与职业安全 | 专业共同体自主发展与内在专业动机驱动 |
 > | **对学校文化影响** | 诱发教师间竞争与防卫心理，破坏教学经验分享 | 保障团队稳定，但可能弱化对卓越表现的激励 | 促进[[Peer-Supported Learning\|同伴互助]]与经验传承，构建专业梯队 |
 > | **典型代表或倡导者** | 英格兰 2013 改革、美国部分学区功绩工资 | 传统欧亚公立教育体系普遍基础构架 | 新加坡教育家阶梯体系、芬兰教师专业认证 |
-> | **主要风险与局限** | 应试导向、课程窄化、瓦解团队信任、招募流产 | 薪酬与实际专业水平脱节，缺乏发展激励 | 认证标准开发成本高昂，评定过程复杂冗长 |
+> | **主要风险与局限** | 应试导向、[[Curriculum Narrowing\|课程窄化]]、瓦解团队信任、招募流产 | 薪酬与实际专业水平脱节，缺乏发展激励 | 认证标准开发成本高昂，评定过程复杂冗长 |
 
 ---
 
@@ -241,7 +243,7 @@ updated: 2026-12-18
 
 > [!critique] 外部批评
 > - **测量工具效度赤字** 学生考试成绩受家庭背景、社会阶层（ESCS）、生源[[Heterogeneity\|异质性]]及其他学科教师共同影响，现有增值模型（VAM）存在严重的统计噪声与误差。
-> - **应试取向与课程窄化（Teaching to the Test）** 教师被迫将教学重心缩减至可测量的应试科目与答题套路，动手探究、人文审美与社会情感教育被边缘化。
+> - **应试取向与课程窄化（[[Teaching to the Test]]）** 教师被迫将教学重心缩减至可测量的应试科目与答题套路，动手探究、人文审美与社会情感教育被边缘化。
 > - **道德风险与考场异化** 在严苛经济问责重压下，诱发了系统性驱逐学困生、修改考卷及学术不端等防御性越轨行为。
 > - **同行信任瓦解与招募危机** 将同事重构为争夺有限奖金池的竞争对手，阻断跨班级教研合作，并在试验招募阶段引发集体抵制。
 

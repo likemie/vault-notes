@@ -10,7 +10,7 @@ subtype: organization
 region: australia
 fact_region: "australia"
 fact_kind: "organization"
-fact_related_count: 25
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Neoliberalism]]"
   - "[[School Choice]]"
+  - "[[Teaching to the Test]]"
   - "[[New Public Management]]"
 related_theories: []
 related_methods: []
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
@@ -130,7 +131,7 @@ updated: 2026-12-07
 > > - **机构立场** ACARA 强调统一国家基准是保障弱势群体教育公平的基础，并在修订中持续赋予学校校本裁剪空间。
 > 
 > > [!axis] 公开排名与[[Neoliberalism|新自由主义]]竞争争议
-> > My School 平台公开学校横向数据引发加剧学校间不当竞争、促使中产家庭[[School Choice|择校]]外流及应试教学窄化课程的广泛批评；官方与支持者则坚持公共资金资助的学校必须接受公众透明度审计与学业成效问责（[[Argument_Verger_2019_Discourse|Verger et al., 2019, p. 259]]）。
+> > My School 平台公开学校横向数据引发加剧学校间不当竞争、促使中产家庭[[School Choice|择校]]外流及[[Teaching to the Test|应试教学]]窄化课程的广泛批评；官方与支持者则坚持公共资金资助的学校必须接受公众透明度审计与学业成效问责（[[Argument_Verger_2019_Discourse|Verger et al., 2019, p. 259]]）。
 > > 
 > > - **外部批判视角** 学者指出简单发布横向比对数据强化了教育市场化与阶层分化。
 > > - **官方问责视角** 监管机构强调基于 ICSEA 指数的同类校比对有助于精准识别教学改进空间。

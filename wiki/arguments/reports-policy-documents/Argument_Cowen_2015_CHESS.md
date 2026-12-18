@@ -12,7 +12,7 @@ title: "Argument_Cowen_2015_CHESS"
 argument_key: "Argument_Cowen_2015_CHESS"
 argument_display_title: "Making the most of the evidence: Evidence-based policy in the classroom"
 argument_kind: "report"
-argument_related_count: 70
+argument_related_count: 72
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -58,10 +58,12 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Creativity]]"
   - "[[Free School Meals]]"
+  - "[[Achievement Gap]]"
   - "[[Formative Assessment]]"
   - "[[SOLO Taxonomy]]"
   - "[[Communities of Practice]]"
   - "[[Internal Validity]]"
+  - "[[Teaching to the Test]]"
   - "[[Teaching Test Taking and Coaching]]"
   - "[[Student Engagement]]"
   - "[[Progressive Education]]"
@@ -109,7 +111,7 @@ sources:
 part_of: ""
 status: draft
 created: "2026-05-01"
-updated: 2026-12-18
+updated: 2026-12-19
 year: 2015
 doi: ""
 citation_aliases:
@@ -271,7 +273,7 @@ source_language: en
 > [!case] 校内治理与实践迁移的三则学校实证案例
 > - **治理重锤与学科专职助教改革案** 多位受访者利用 EEF 工具包影响管理层与学校理事会决策：有教师在部门会议中援引工具包否决 8–9 年级按能力分班与[[Performance Pay|绩效工资]]提案；一位资深[[School Leadership|学校领导]]结合[[John Hattie|约翰·哈蒂]]（John Hattie）研究与 [[Sutton Trust]] 工具包，直面助教投入产出比不高、甚至可能拉低学生成绩的棘手结论，打破部分家长对特殊教育支持方案配备一对一专属助教的固守预期，重申教师对全班学生负首要责任，将助教改组为长期驻守科学等学科、熟悉学科课程并服务全班的学科专职助教（p. 18）。
 > - **学生反馈向教师视频观察迁移案** 一位特殊教育学校教师在工具包中看到反馈高居榜首，将其原理[[Creativity|创造性]]地迁移至教师表现管理：该校两名员工发起[[Action Research|行动研究]]项目，考察并引入闭路监控与课堂录像系统，使教师能将课堂表现片段展示给自闭症等领域的专家，通过两点肯定加一条建议获取正向反思反馈；从经典忠实执行视角看此类做法超出了原有实证数据的直接支持范围，但作为假设生成与专业审议工具则颇具启发（pp. 19, 35–36）。
-> - **高[[Free School Meals|免费校餐]]比例学校反转工具包性价比排序案** 某高免费校餐（Free School Meals, FSM）比例学校因获得巨额弱势生源专项经费（[[Pupil Premium]]），在本地情境中颠覆了工具包结论：工具包将一对一辅导标为高成本中等影响，该校却凭借充足经费将其转化为高成本高影响核心策略，将 FSM 与非 FSM 学生的学业差距缩窄至 5% 以内；与此同时，因该校儿童缺乏安全的家庭学习环境，校方对工具包高度评价的家庭作业采取极度审慎态度（pp. 22–23）。
+> - **高[[Free School Meals|免费校餐]]比例学校反转工具包性价比排序案** 某高免费校餐（Free School Meals, FSM）比例学校因获得巨额弱势生源专项经费（[[Pupil Premium]]），在本地情境中颠覆了工具包结论：工具包将一对一辅导标为高成本中等影响，该校却凭借充足经费将其转化为高成本高影响核心策略，将 FSM 与非 FSM 学生的[[Achievement Gap|学业差距]]缩窄至 5% 以内；与此同时，因该校儿童缺乏安全的家庭学习环境，校方对工具包高度评价的家庭作业采取极度审慎态度（pp. 22–23）。
 
 > [!sub-claim] 2. 教师会依据生源、课堂环境与中间指标检验干预效果
 
@@ -297,7 +299,7 @@ source_language: en
 > [!sub-claim] 1. 应试刷分让标准化考试成绩失真
 
 > [!case] 应试博弈、数据悖论与长期韧性断裂案例
-> - **副词教学与 D/C 临界线刷分案** 教师认可数据有助于打破纯凭直觉的评估并促进家校沟通，但当学校存亡绑定于等级指标时，应试教学与数据操纵便会滋生。受访教师指出自己可以通过突击教授副词强行把学生拉升至特定写作等级（如 3a），或将资源集中于普通中等教育证书（General Certificate of Secondary Education, GCSE）考试 D/C 临界线学生；这种做法既不能反映真实的读写水平，也向学生传递了为达标可以弄虚作假的错误示范（pp. 28–29）。
+> - **副词教学与 D/C 临界线刷分案** 教师认可数据有助于打破纯凭直觉的评估并促进家校沟通，但当学校存亡绑定于等级指标时，[[Teaching to the Test|应试教学]]与数据操纵便会滋生。受访教师指出自己可以通过突击教授副词强行把学生拉升至特定写作等级（如 3a），或将资源集中于普通中等教育证书（General Certificate of Secondary Education, GCSE）考试 D/C 临界线学生；这种做法既不能反映真实的读写水平，也向学生传递了为达标可以弄虚作假的错误示范（pp. 28–29）。
 > - **高分学生高中辍学案** 某校曾出现学生携优异 GCSE 成绩升学却因缺乏抗挫力而在高中阶段大量辍学的困境，促使学校在严苛的 GCSE 成绩目标之外，于 7 年级增设学会学习独立学习日与项目式作业（pp. 29–30）。
 > - **数据悖论与无数据先行归因案** 一位教师坦言自己在审阅外部研究时渴望看到严格的 RCT 量化指标，但在自身整体性教学中却依赖主观观察而非记分册数据；另有学校在某项试验尚无任何统计数据产出时，便仅凭主观良好体验认定其在本校奏效（p. 30）。
 

@@ -10,9 +10,9 @@ summary: "通过主动操纵自变量并随机分配处理组与对照组以严�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 78
-method_related_level: 7
-method_related_stars: "💎💎⭐"
+method_related_count: 82
+method_related_level: 8
+method_related_stars: "💎💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -63,6 +63,8 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Banality of Evil]]"
   - "[[Bureaucracy]]"
+  - "[[Research Tool]]"
+  - "[[Side Effects]]"
 related_theories: []
 related_methods:
   - "[[Random Assignment]]"
@@ -91,6 +93,7 @@ related_persons:
   - "[[John Dewey]]"
   - "[[Stanley Milgram]]"
 related_facts:
+  - "[[National Reading Panel]]"
   - "[[Tennessee STAR Project 1985-1989]]"
   - "[[Asch Conformity Experiment]]"
 related_arguments:
@@ -100,6 +103,7 @@ related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
   - "[[Argument_Cowen_2019_ERE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch12]]"
@@ -107,7 +111,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-30
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -185,7 +189,7 @@ updated: 2026-12-18
 > - **短时实验室实验与整学年项目评估的鸿沟** 教育研究虽不乏面向大学生的短时、人工、理论导向实验（如记忆术短时实验；Levin & Levin, 1990），却极少对持续整学年及以上的可复制实用项目开展严格实验评估；缺乏面向政策的大规模应用评估是教育研究陷入经费低迷下降螺旋的关键症结（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 16–17]]）。
 > - **复杂教育系统中的[[Variable|变量]]分离困境与因果交互掩盖** 真实课堂具有高度[[Open-Mindedness|开放性]]与情境嵌套性，有别于医学临床实验中可严格隔离药物 A 与药物 B 的封闭受控环境。教育干预中的核心变量（如[[Class Size|班级规模]]、教学技术、教师专业发展）具有极强的[[Interaction Effect|交互效应]]；孤立操纵单一变量的实验室思维极易在生态情境中失效，而对底层实验研究缺乏质控的粗糙[[Meta-analysis|元分析]]更会诱发严重的“垃圾进，垃圾出”（Garbage in, garbage out）政策误导。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97, 102–103)]]
 > - **实验证据向学区采购转化的结构性落差** 正式[[Educational Evidence Clearinghouses|教育证据清算中心]]虽以严格实验为筛选门槛，但周均使用数小时的补充性教育技术产品在常规样本规模下极难显现统计显著的成就增益；对 141 项大型教育 [[Randomised Controlled Trials|RCT]] 的汇总显示，[[Academic Achievement|学业成就]]平均[[Effect Size|效应量]]仅为 $0.06$ 个标准差且仅 23% 显著大于零（Lortie-Forgues & Inglis, 2019）。同时，仅报告内部效度与显著性的实验综述往往遗漏实施要求、成本、对照组强度与用户体验，促使学区决策者转向同伴推荐与本地试点。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 110–113, 120–122)]]
-> - **政策议程窄化与结构性因素排除** 当代由政策研究者主导的实验研究复兴（不同于早期教育心理实验室传统），倾向于围绕可直接交付实验检验的学校与课堂微观干预设立标准；而教育财政拨款、师资流失、选拔性学校制度与社区配套环境等无法在课堂尺度实施实验操纵的宏观结构性因素，则容易被系统性排除在证据议程之外 [[Argument_Cowen_2019_ERE|(Cowen, 2019)]]。
+> - **政策议程窄化与结构性因素排除** 当代由政策研究者主导的实验研究复兴（不同于早期教育心理实验室传统），倾向于围绕可直接交付实验检验的学校与课堂微观干预设立标准；而教育财政拨款、师资流失、选拔性学校制度与社区配套环境等无法在课堂尺度实施实验操纵的宏观结构性因素，则容易被系统性排除在证据议程之外 [[Argument_Cowen_2019_ERE|(Cowen, 2019)]]。类似地，美国[[National Reading Panel|国家阅读委员会]]将随机与准实验设为排他性证据门槛，把逾 100,000 项阅读研究压缩至约 500 项，使缺乏实验研究的阅读动机、兴趣、口语发展与读写结合领域整体出局（NICHD, 2000; Coles, 2003; NEA, 2011；[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao, 2018, Ch. 2, pp. 47–49]]）。
 
 ---
 
@@ -213,5 +217,6 @@ updated: 2026-12-18
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021, pp. 110–113, 120–122)]] — 剖析严格实验证据难以转化为学区采购实践的原因，指出补充性教育技术的检出力困境、大型教育 RCT 微弱平均效应及实施成本信息缺口。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 剖析政策主导型实验复兴如何通过[[Bureaucracy|官僚制]]委托偏好获得制度韧性，同时在方法议程上窄化为课堂可操纵变量而回避宏观资源与制度性因素。
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 对比中美数学教育技术实验研究，揭示中国实验设计以准实验为主（32/36 项）、[[Random Assignment|随机分配]]稀缺（4/36 项）导致平均效应量虚高的问题。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 剖析美国[[National Reading Panel|国家阅读委员会]]以排他性实验门槛将逾十万项阅读研究缩减至约 500 项、排斥口语发展与阅读动机等非实验领域的偏倚机制，并界分[[Research Tool|实验工具]]与[[Side Effects|副作用]]评估哲学（pp. 47–50, 52–53）。
 
 

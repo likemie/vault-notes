@@ -9,10 +9,10 @@ aliases:
 summary: "当代科学教育的核心范式：倡导学生像专业科学家共同体一样直面科学不确定性、构建与修订因果解释、展开基于证据的论辩并享有认识能动性，而非机械执行预设教案"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/science-education
   - science-practices
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Creativity]]"
   - "[[Open-Mindedness]]"
+  - "[[Teaching to the Test]]"
   - "[[Scaffolding]]"
   - "[[Scientific Uncertainty]]"
   - "[[Rote Learning]]"
@@ -33,6 +34,7 @@ related_concepts:
   - "[[Epistemic Responsibility]]"
   - "[[Epistemological Break]]"
   - "[[Variable]]"
+  - "[[Scientific Reasoning]]"
   - "[[Reflective Structuration]]"
   - "[[Scientific Explanation]]"
   - "[[Discourse]]"
@@ -50,6 +52,7 @@ related_persons:
   - "[[Jianwei Zhang]]"
 related_facts:
   - "[[National Research Council]]"
+  - "[[Next Generation Science Standards]]"
 related_arguments:
   - "[[Argument_Zhang_2022_SE]]"
   - "[[Argument_Sandoval_2005_SE]]"
@@ -57,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-22
-updated: 2026-11-26
+updated: 2026-12-19
 ---
 
 ---
@@ -78,7 +81,7 @@ updated: 2026-11-26
 > [!boundary]- 概念边界
 > - 不等于 传统学校实验（School Science Experiments） — 传统实验往往步骤固定、结果预知、旨在验证已知结论；真实科学实践包含[[Open-Mindedness|开放性]]探索、假说推敲与不确定性协商。
 > - 不等于 简单动手活动（Hands-on without Minds-on） — 单纯的感官操作或手工制作若缺乏因果机制推演与证据辩护，不构成真实科学实践。
-> - 不适用于 仅需短期机械识记科学名词与孤立事实的应试教学情境。
+> - 不适用于 仅需短期机械识记科学名词与孤立事实的[[Teaching to the Test|应试教学]]情境。
 
 ---
 
@@ -119,7 +122,7 @@ updated: 2026-11-26
 > **真实科学与学校科学的[[Epistemological Break|认识论断裂]]** 钦恩与马尔霍特拉通过系统对比指出，传统学校实验多为直线性、去情境化的简单观察，向学生传递了“科学即按部就班寻找确定真理”的扭曲认识论；唯有引入[[Variable|变量]]控制的复杂性、多重假设竞争与理论修正，才能还原真实科学探究的认识论本色。(Chinn & Malhotra, 2002)
 
 > [!claim] Manz, E.
-> **将不确定性转化为学习资源** 曼兹论证，传统教学常试图替学生消除一切实验波折与异常数据，但这恰恰剥夺了核心的科学思维机会；让学生直面材料与现象中的不确定性，是促成深层机制理解与概念重组的必要催化剂。(Manz, 2015; Manz & Suárez, 2018)
+> **将不确定性转化为学习资源** 曼兹论证，传统教学常试图替学生消除一切实验波折与异常数据，但这恰恰剥夺了核心的[[Scientific Reasoning|科学思维]]机会；让学生直面材料与现象中的不确定性，是促成深层机制理解与概念重组的必要催化剂。(Manz, 2015; Manz & Suárez, 2018)
 
 ---
 
@@ -157,7 +160,7 @@ updated: 2026-11-26
 > [!dev-timeline] 真实科学实践概念的学术演变脉络
 > - **2002 — [[Epistemology|认识论]]批判与框架确立** Chinn & Malhotra 发表经典论文《Authentic Inquiry in the Classroom》，正式确立真实科学探究与传统学校实验的认识论对比框架。
 > - **2006 — 建模与社会实践转向** Lehrer & Schauble 及 Ford & Forman 推动科学教育从孤立技能训练转向“参与科学实践（Engaging in Scientific Practices）”与模型建构。
-> - **2012–2013 — 政策标准确立与八大实践规范化** 美国国家研究理事会（[[National Research Council|NRC]]）发布《K-12 科学教育框架》，随后《下一代科学标准》（NGSS）正式确立涵盖提问、建模、调查、论辩等在内的八项核心科学与工程实践（SEPs）。
+> - **2012–2013 — 政策标准确立与八大实践规范化** 美国国家研究理事会（[[National Research Council|NRC]]）发布《K-12 科学教育框架》，随后《下一代科学标准》（[[Next Generation Science Standards|NGSS]]）正式确立涵盖提问、建模、调查、论辩等在内的八项核心科学与工程实践（SEPs）。
 > - **2015–2018 — 不确定性与[[Epistemic Agency|认识能动性]]深化** Manz、Miller 与 Stroupe 等学者深入探讨如何在真实课堂中驾驭[[Scientific Uncertainty|科学不确定性]]并落实学生的认识能动性。
 > - **2022 — 与[[Knowledge Building Theory|知识建构]]社群及自组织架构整合** [[Jianwei Zhang|张建伟]]等学者发表长周期实证[[Cohort Study|追踪研究]]，阐明如何通过[[Reflective Structuration|反思性结构化]]与[[Opportunistic Collaboration|弹性协作]]在小学科学课中全面激活学生的真实科学实践。[[Argument_Zhang_2022_SE\|(Zhang et al., 2022)]]
 

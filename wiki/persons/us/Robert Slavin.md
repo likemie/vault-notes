@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 53
+person_related_count: 55
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Internal Validity]]"
   - "[[Response to Proven Instruction]]"
   - "[[Determinism]]"
+  - "[[Side Effects]]"
   - "[[Publication Bias]]"
 related_theories: []
 related_methods:
@@ -86,10 +87,11 @@ related_arguments:
   - "[[Argument_Slavin_2021_ECNUROE]]"
   - "[[Argument_Xie_2021_ECNUROE]]"
   - "[[Argument_Biesta_2010_SPE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -200,6 +202,7 @@ updated: 2026-12-18
 
 > [!critique] 批评索引
 > - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 针对斯莱文（2002）以医学与农业类比倡导教育转向随机对照试验的修辞，论证教育属于开放递归符号系统，指出其隐含的封闭[[Determinism|决定论]]假设与拉图尔意义上的“应用缺陷”（pp. 495–498）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 针对斯莱文（2002, p. 16）将医学进步主要归功于随机临床试验的论断，指出随机对照试验仅保障证据质量，现代医学同样依赖全周期[[Side Effects|副作用]]监测，农业与工业忽视副作用亦曾造成公共健康与生态损害（pp. 49–50）。
 
 > [!warning] 未解问题与边界
 > Slavin 承认大规模 RCT 昂贵且周期漫长；如何在面对像生成式 AI 这样瞬息万变的技术爆发时，既坚守严格基线等效与[[Publication Bias\|发表偏倚]]校正，又加快证据产出节奏，是其学术继承者们持续探索的前沿难题。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 8, 15)]]
