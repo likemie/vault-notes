@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 6
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 12
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1931"
 died: "2019"
 lifespan: "1931–2019"
@@ -22,14 +22,20 @@ tags:
   - theme/direct-instruction
 related_concepts:
   - "[[Direct Instruction]]"
+  - "[[Co-invention]]"
+  - "[[Creativity]]"
+  - "[[Higher-Order Thinking Skills]]"
   - "[[Side Effects]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Cohort Study]]"
 related_instruments: []
 related_persons:
   - "[[Carl Bereiter]]"
+  - "[[Yong Zhao]]"
 related_facts:
   - "[[Follow-Through Study]]"
+  - "[[National Diffusion Network]]"
   - "[[Ford Foundation]]"
 related_arguments:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
@@ -43,15 +49,15 @@ updated: 2026-12-19
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国教育开发者与研究者，曾于伊利诺伊大学厄巴纳-香槟分校（University of Illinois at Urbana-Champaign, UIUC）与[[Carl Bereiter|卡尔·贝赖特]]（Carl Bereiter）合作开展早期教学研发，并与心理学教授韦斯利·贝克尔（Wesley C. Becker）共同开发脚本化教学方案。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 62–63, 68)]]
-> - **核心角色** [[Direct Instruction|直接教学]]（Direct Instruction, DI）与算术及阅读直接教学系统（Direct Instruction System for Teaching Arithmetic and Reading, DISTAR）的共同发明者及数十年来的核心倡导者，在[[Follow-Through Study|跟进计划]]（Project Follow Through）评估争议中代表基础技能显性教学阵营的核心声音。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 62–67)]]
-> - **代表贡献** 共同创立脚本化[[Direct Instruction|直接教学]]（DI / DISTAR）课程体系，参与[[Follow-Through Study|跟进计划]]大规模联邦实验并撰写多部实证辩护与历史回顾著作。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 62–65, 71)]]
+> - **核心角色** [[Direct Instruction|直接教学]]（Direct Instruction, DI）与算术及阅读直接教学系统（Direct Instruction System for Teaching Arithmetic and Reading, DISTAR）的[[Co-invention|共同发明]]者及数十年来的核心倡导者，在跟进计划（[[Follow-Through Study|Project Follow Through]]）评估争议中代表基础技能显性教学阵营的核心声音。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 62–67)]]
+> - **代表贡献** 共同创立脚本化[[Direct Instruction|直接教学]]（DI / DISTAR）课程体系，参与跟进计划大规模联邦实验并撰写多部实证辩护与历史回顾著作。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 62–65, 71)]]
 
 ---
 
 > [!timeline] 生平与职涯
-> - **1968** 与贝克尔等人共同推出的 DISTAR 模型作为 22 种教学模型之一进入美国联邦政府资助的[[Follow-Through Study|跟进计划]]（Project Follow Through）实验，面向处境不利儿童检验教学成效。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, p. 62)]]
-> - **1977** 跟进计划官方全国评估报告发布后，因联邦项目未宣布 DI 为唯一有效模式且在国家推广网络（National Diffusion Network）逾 200 所获批推广学校中仅 3 所为 DI 学校，恩格尔曼与团队向项目主任致信抗议并联系俄勒冈州参议员鲍勃·帕克伍德（Bob Packwood）介入。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 63–64)]]
-> - **1996** 与加里·亚当斯（Gary Adams）合著 *Research on Direct Instruction: 25 Years Beyond DISTAR*，系统梳理直接教学研究并试图反驳关于 DI 扼杀创造力、助长被动学习等八项质疑。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Adams & Engelmann, 1996; 引自 Zhao, 2018, p. 71)]]
+> - **1968** 与贝克尔等人共同推出的 DISTAR 模型作为 22 种教学模型之一进入美国联邦政府资助的跟进计划（Project Follow Through）实验，面向处境不利儿童检验教学成效。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, p. 62)]]
+> - **1977** 跟进计划官方全国评估报告发布后，因联邦项目未宣布 DI 为唯一有效模式且在国家推广网络（[[National Diffusion Network]]）逾 200 所获批推广学校中仅 3 所为 DI 学校，恩格尔曼与团队向项目主任致信抗议并联系俄勒冈州参议员鲍勃·帕克伍德（Bob Packwood）介入。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 63–64)]]
+> - **1996** 与加里·亚当斯（Gary Adams）合著 *Research on Direct Instruction: 25 Years Beyond DISTAR*，系统梳理直接教学研究并试图反驳关于 DI 扼杀[[Creativity|创造力]]、助长被动学习等八项质疑。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Adams & Engelmann, 1996; 引自 Zhao, 2018, p. 71)]]
 > - **2007** 出版专著回顾 DI 在跟进计划中的表现，指责美国联邦教育署（Office of Education）与[[Ford Foundation|福特基金会]]（Ford Foundation）存在压制 DI 推广的共谋。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007; 引自 Zhao, 2018, pp. 62–65)]]
 
 ---
@@ -63,7 +69,7 @@ updated: 2026-12-19
 ---
 
 > [!person-thesis] 主张一｜直接教学在跟进计划中全面领先并证明补偿教育可以实现稳定可复制的高成效
-> 恩格尔曼坚信脚本化直接教学对所有类型的弱势与不同背景学生、全部学科领域均高度有效，既能提升基础技能与高阶认知技能，也能通过学业成功增强儿童自信心，且不会将儿童变成机器人。他依据自身对跟进计划数据的解读，宣称此前一切补偿教育项目均属幻影或测量伪象，唯有 DI 首次证明在多类处境不利群体与不同学校情境中均能产出长期、稳定且可复制的积极结果。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007, pp. 228–229; 引自 Zhao, 2018, pp. 62–63)]]
+> 恩格尔曼坚信脚本化直接教学对所有类型的弱势与不同背景学生、全部学科领域均高度有效，既能提升基础技能与[[Higher-Order Thinking Skills|高阶认知技能]]，也能通过学业成功增强儿童自信心，且不会将儿童变成机器人。他依据自身对跟进计划数据的解读，宣称此前一切补偿教育项目均属幻影或测量伪象，唯有 DI 首次证明在多类处境不利群体与不同学校情境中均能产出长期、稳定且可复制的积极结果。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007, pp. 228–229; 引自 Zhao, 2018, pp. 62–63)]]
 >
 > > [!thesis-quote] 恩格尔曼 2007 年著作（pp. 228–229）
 > > 在补偿教育史上，直接教学首次证明，在不同情境下针对各类高危儿童实现长期、稳定、可复制且高度积极的结果是可能的……此前的一切教学项目都是“幻影”，其所谓成效只是“偶然事件、测量伪象或骗局的产物”。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007, p. 229; 引自 Zhao, 2018, p. 63)]]
@@ -81,12 +87,12 @@ updated: 2026-12-19
 ---
 
 > [!person-network] 关系网络
-> - **共同研发者** [[Carl Bereiter]] — 早期在伊利诺伊大学厄巴纳-香槟分校与恩格尔曼共同开发直接教学，此后在跟进计划数据重分析（Bereiter & Kurland, 1981）及回应高瞻学前追踪研究（Bereiter, 1986）中持续为 DI 辩护。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 68, 73)]]
+> - **共同研发者** [[Carl Bereiter]] — 早期在伊利诺伊大学厄巴纳-香槟分校与恩格尔曼共同开发直接教学，此后在跟进计划数据重分析（Bereiter & Kurland, 1981）及回应高瞻学前[[Cohort Study|追踪研究]]（Bereiter, 1986）中持续为 DI 辩护。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 68, 73)]]
 
 ---
 
 > [!critique] 批评索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 批评恩格尔曼及其支持者混淆“有效性”与“效应”，在反驳 DI 抑制创造力与情感发展等质疑时过度依赖先验推理，忽视了直接教学在好奇心、创造力、长期行为适应与知识迁移方面的潜在[[Side Effects|副作用]]（pp. 66–79）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 批评恩格尔曼及其支持者混淆有效性与效应，在反驳 DI 抑制创造力与情感发展等质疑时过度依赖先验推理，忽视了直接教学在好奇心、创造力、长期行为适应与知识迁移方面的潜在[[Side Effects|副作用]]（pp. 66–79）。
 
 ---
 
@@ -95,6 +101,6 @@ updated: 2026-12-19
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Direct Instruction]] | 概念 | 共同发明高度脚本化的直接教学（DI / DISTAR）课程体系并主导其长期实证倡导。 |
-> | [[Side Effects]] | 概念 | 其对 DI 全领域有效且无害的绝对化主张，成为赵勇剖析课堂教学副作用与区分“有效性”和“效应”的核心对照案例。 |
+> | [[Side Effects]] | 概念 | 其对 DI 全领域有效且无害的绝对化主张，成为[[Yong Zhao\|赵勇]]剖析课堂教学副作用与区分有效性和效应的核心对照案例。 |
 > | [[Follow-Through Study]] | 项目 | 率领 DISTAR 参与该联邦大规模教学模型实验，并围绕官方评估结论与联邦推广政策发起长期论战。 |
 > | [[Ford Foundation]] | 组织 | 因资助豪斯等人（House et al., 1978）重审跟进计划评估结果，被恩格尔曼公开指责为压制 DI 的共谋者。 |
