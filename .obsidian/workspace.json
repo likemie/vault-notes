@@ -8,18 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "7c80c4e895146fdc",
+            "id": "6e55bdbd90d9395a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "output/智体科研的兴起与教育学的未来_演讲稿.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "智体科研的兴起与教育学的未来_演讲稿"
+              "title": "新标签页"
             }
           }
         ]
@@ -239,8 +234,9 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "7c80c4e895146fdc",
+  "active": "6e55bdbd90d9395a",
   "lastOpenFiles": [
+    "output/智体科研的兴起与教育学的未来_演讲稿.md",
     "output/~$科研的兴起与教育学的未来_演讲稿.docx",
     "output/高等教育高质量发展战略支点与突破性政策调研报告.md",
     "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/06 叔本华.md",
@@ -257,7 +253,6 @@
     "output/Zhao_2018_TeachersCollegePress/Ch06_SchoolVouchers.txt",
     "output/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.txt",
     "output/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.txt",
-    "output/Zhao_2018_TeachersCollegePress/Ch02_ReadingFirst.txt",
     "books/Zhao_2018_TeachersCollegePress/Zhao_2018_TeachersCollegePress.md",
     "tmp/pdfs/zhao-2018-chapter-openings.png",
     "output/related-updates/Argument_Yu_2017_EDR-ee1ebc0f/batch-009/prompt.md",
