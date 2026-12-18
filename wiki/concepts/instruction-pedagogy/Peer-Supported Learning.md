@@ -90,7 +90,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 > [!def] Peer-Supported Learning
@@ -432,6 +432,15 @@ updated: 2026-12-07
 > > | Li (2006) <span class="eef-tag">1_1b</span> | 学位论文 | −0.51 | −0.82 ~ −0.20 | 0.8% |  |
 > > | Sumita (2021) | 期刊论文 | −0.62 | −1.14 ~ −0.10 | 0.7% |  |
 
+> [!empirical-divider]
+
+> [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
+> <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
+>
+> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
+> |---|---|---|---|---|---|---|---|
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.50"><span class="b10"></span></span>0.50 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶简单算术平均 | $M = 2$；$E = 125$；$k = 218$；$N = —$ | 干预因素：辅导（Tutoring）对学业成就的促进效应 | $SD = 0.12$；95% PI 未报告 | 同伴辅导在情感结果上亦具大效应（$d = 0.34$）；另报告同伴影响（Peer）$M = 1, k = 12, E = 122, d = 0.38$ |
+
 ---
 
 > [!entry-map] 条目关联
@@ -455,6 +464,7 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 2 项元分析（218 项研究、125 个效应量）报告辅导学业效应达 $d = 0.50$、同伴辅导情感效应达 $d = 0.34$，证明反馈结合打破了孤立个别化教学的低效僵局。
 > - [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]] — 揭示学校改进与有效教学高度依赖包容试错的教研室同伴文化，批判绩效工资对教师互信协作的破坏（pp. 103–104）。
 > - [[Argument_Li_2012_Cambridge\|Li (2012)]] — 剖析东亚学校基于“同学”伦理的学生同伴互助机制、课代表制度与学习美德实践（pp. 200–208）。
 > - [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] — 梳理哈蒂合作与高校小组元分析证据，说明高同伴卷入、配对引导及与协同教学的因子束联动机制（pp. 80, 82–86）。

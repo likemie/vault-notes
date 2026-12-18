@@ -49,7 +49,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -110,6 +110,13 @@ updated: 2026-12-08
 
 > [!empirical-divider]
 
+> [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
+> <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
+>
+> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
+> |---|---|---|---|---|---|---|---|
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.44"><span class="b9"></span></span>0.44 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶简单算术平均 | $M = 9$；$E = 1,097$；$k = 329$；$N = —$ | 预测因素：教师（背景 $0.60$、风格 $0.42$）对学业成就的效应 | $SD = 0.28$；95% PI 未报告 | 宏观归类中教师背景与风格为 $0.50$，教师可控学习过程达 $0.62$；仅适用于高收入英语国家 |
+
 > [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
@@ -138,4 +145,5 @@ updated: 2026-12-08
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 9 项元分析报告教师维度效应 $d = 0.44$（背景 $0.60$、风格 $0.42$）、可控学习过程达 $0.62$，并援引 Heyneman and Loxley (1983) 指出低收入国家教师质量效应弱于家庭阶层。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以加州缩小班额政策与英格兰能力分组研究为例，论证师资质量分布与供给瓶颈如何主导政策外推成败并使漏测师资的实验及准实验结论失去清晰因果解释（pp. 6–8, 12）。

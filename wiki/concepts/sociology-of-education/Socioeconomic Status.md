@@ -89,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 > [!def] Socioeconomic Status
@@ -278,20 +278,7 @@ updated: 2026-12-17
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Zheng_2023_ShanghaiSanlian_Ch03|郑雅君 (2023)]] — 考察中国顶尖大学优等生的生活史，揭示家庭社会经济背景如何通过中学素质闲暇与题海苦学、父母决策安全网与无奈放手，塑造出[[Goal-Controlled Mode|目标掌控]]与[[Intuition-Dependent Mode|直觉依赖]]两种高等教育实践图式（pp. 65–104）。
-> - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 审计[[John Hattie|哈蒂]] SES 正向[[Effect Size|效应量]]，揭示参照系反转后贫困成为全书最具破坏力的逆向因素（$-0.57$），并以挑战者号事故比喻批判去阶级情境的均值汇总（pp. 241–242）。
-> - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 批判[[John Hattie|哈蒂]]拒绝将 SES 纳入调节[[Variable|变量]]的孤立归因偏误，提出“阶级盲教学思维”概念（pp. 6–7）。
-> - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 援引[[OECD|经合组织]]数据确证家庭背景占据学业方差的绝对主导地位，反思新自由主义“学校抹平一切”的神话。
-> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 结合新加坡[[Integrated Programme|直通车计划]]与顶尖[[Independent Schools Initiative|独立学校]]分析，揭示高社会经济地位家庭如何凭借校外补习与文化资本优势捕获拔尖教育资源，侵蚀[[Educational Meritocracy|唯才是用]]神话的合法性（pp. 63–65）。
-> - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 基于 PISA 2000 德国国家报告次级分析，确证最高与最低 SES 四分位数学生阅读差距高居 OECD 首位，且高管阶层子女升入[[Gymnasium|文法中学]]的几率是非技术劳工子女的 5 倍，实证揭示中等教育三轨分流中社会选择性对学术选拔的系统性压倒（pp. 620–621）。
-> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 结合 PISA 2000/2009 与 [[PIRLS|IGLU]] 2004/2011 证实德国多轨制强化 SES 与学业关联，且在同 SES 同认知能力下两轨仍差 49 分（pp. 70–72）。
-> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 回应 [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 等对忽视校外家庭变量的批评，辩护称可见的学习重心置于校内可控因素旨在改善不同家庭背景学生的在校体验并防止将 SES 用作低成长借口（p. 20）。
-> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 总结家庭社会经济地位（$d = 0.56$）经父母投资、家庭压力与语言符码传导的三重机制，并指出学校层面效应（$d = 0.73$）高于个体层面（$d = 0.55$）。
-
----
-
-> [!entry-map] 相关概念与理论关系总览
+> [!entry-map] 条目关联
 > | 概念/理论 | 维度/关系类型 | 核心关联说明 |
 > |---|---|---|
 > | [[Cultural Capital\|文化资本]] | 资源维度 | SES 与文化资本紧密交织，共同决定学生在正规教育评估中的优势累积。 |
@@ -301,3 +288,17 @@ updated: 2026-12-17
 > | [[Homework]] | 阶层折射 | 家庭作业被实证证明高度依附于家庭文化资本与物理辅导空间，容易放大阶层差距。 |
 > | [[Neo-Taylorism\|新泰勒主义]] | 治理同谋 | 阶级盲思维为新泰勒主义将社会结构矛盾转嫁为教师个人考核问责提供了合法性借口。 |
 > | [[Technical Rationality\|技术理性]] | [[Epistemology\|认识论]]根源 | 将复杂的社会阶级剥离出分析视界，源于技术理性将教育还原为封闭机械工程的偏见。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 援引 Heyneman and Loxley (1983) 跨 29 国数据（52,252 名小学生）指出，低收入国家学业成就受学生社会经济地位影响大于学校与教师质量，界定发达国家效能结论的跨国边界（p. 11）。
+> - [[Argument_Zheng_2023_ShanghaiSanlian_Ch03|郑雅君 (2023)]] — 考察中国顶尖大学优等生的生活史，揭示家庭社会经济背景如何通过中学素质闲暇与题海苦学、父母决策安全网与无奈放手，塑造出[[Goal-Controlled Mode|目标掌控]]与[[Intuition-Dependent Mode|直觉依赖]]两种高等教育实践图式（pp. 65–104）。
+> - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 审计[[John Hattie|哈蒂]] SES 正向[[Effect Size|效应量]]，揭示参照系反转后贫困成为全书最具破坏力的逆向因素（$-0.57$），并以挑战者号事故比喻批判去阶级情境的均值汇总（pp. 241–242）。
+> - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 批判[[John Hattie|哈蒂]]拒绝将 SES 纳入调节[[Variable|变量]]的孤立归因偏误，提出“阶级盲教学思维”概念（pp. 6–7）。
+> - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 援引[[OECD|经合组织]]数据确证家庭背景占据学业方差的绝对主导地位，反思新自由主义“学校抹平一切”的神话。
+> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 结合新加坡[[Integrated Programme|直通车计划]]与顶尖[[Independent Schools Initiative|独立学校]]分析，揭示高社会经济地位家庭如何凭借校外补习与文化资本优势捕获拔尖教育资源，侵蚀[[Educational Meritocracy|唯才是用]]神话的合法性（pp. 63–65）。
+> - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 基于 PISA 2000 德国国家报告次级分析，确证最高与最低 SES 四分位数学生阅读差距高居 OECD 首位，且高管阶层子女升入[[Gymnasium|文法中学]]的几率是非技术劳工子女的 5 倍，实证揭示中等教育三轨分流中社会选择性对学术选拔的系统性压倒（pp. 620–621）。
+> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 结合 PISA 2000/2009 与 [[PIRLS|IGLU]] 2004/2011 证实德国多轨制强化 SES 与学业关联，且在同 SES 同认知能力下两轨仍差 49 分（pp. 70–72）。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 回应 [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 等对忽视校外家庭变量的批评，辩护称可见的学习重心置于校内可控因素旨在改善不同家庭背景学生的在校体验并防止将 SES 用作低成长借口（p. 20）。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 总结家庭社会经济地位（$d = 0.56$）经父母投资、家庭压力与语言符码传导的三重机制，并指出学校层面效应（$d = 0.73$）高于个体层面（$d = 0.55$）。

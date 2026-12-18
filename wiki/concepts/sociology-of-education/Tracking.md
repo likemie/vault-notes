@@ -114,7 +114,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 > [!def] Tracking
@@ -392,6 +392,13 @@ updated: 2026-12-07
 
 > [!empirical-divider]
 
+> [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
+> <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
+>
+> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
+> |---|---|---|---|---|---|---|---|
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.16"><span class="b3"></span></span>0.16 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶综合 | $M = —$；$E = —$；$k = —$；$N = —$（情感全集 2,269 项关联） | 干预因素：能力分组（Ability grouping）对[[Affective Outcomes\|情感结果]]的效应 | — | 处于情感结果连续体（总均值 $0.22$）低效应区 |
+
 > [!ref-table]- 经典与因果评估实证结果
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
@@ -433,6 +440,7 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 在 2,269 项情感结果关联的二阶综合中报告能力分组对情感结果仅产生低效应（$d = 0.16$）。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 考证施普林格对战后西欧中等教育分流与课程改革的多国主题比较（pp. 22–24）。
 > - [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]] — 考证新加坡《[[Goh Report|吴庆瑞报告]]》建立的中小学分流机制，说明其在降低流失率的同时如何固化差异化课程大纲。
 > - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 考察新加坡分轨制与精英学校的微观课程形态分异，揭示强弱教学代码如何合法化才能差异判断。

@@ -3548,5 +3548,11 @@
       "sentence": "斯莱文团队（Cheung & Slavin, 2013; Pellegrini et al., 2018; Xie et al., 2020）增设前测基线等价、至少持续 12 周、每组至少两名教师（防止把教师个人水平误算成技术效果）三道硬门槛，并剔除偏袒实验组的测验与自编测验，得出更为稳健保守的效应量。",
       "target": "wiki/persons/canada/Ben Levin.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md": [
+    {
+      "sentence": "1310）指出，在费舍尔式（Fisherian）显著性检验体系下，研究者过度关注统计显著性而忽视差异究竟有多大，而科学本质上关乎量级。",
+      "target": "wiki/concepts/competency-and-assessment/Nature of Science.md"
+    }
   ]
 }

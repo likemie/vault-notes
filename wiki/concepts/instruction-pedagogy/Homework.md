@@ -377,6 +377,7 @@ updated: 2026-12-18
 >
 > | 元分析来源 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $k$ / $N$ | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]]或亚组表现 | 关键解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.43"><span class="b9"></span></span>0.43 | — | Hedges & Olkin 纠偏标准化均值差 $d$ / 二阶简单算术平均 | 2 项元分析 / 44 项研究 / 110 个效应量 | 教学干预：家庭作业对[[Academic Achievement\|学业成就]]的促进效应 | $SD = 0.08$ | 明确指出附带反馈的家庭作业远胜无反馈作业 |
 > | [[Argument_Higgins_2016_ROE\|Higgins (2016)]]（引述 Hattie, 2009） | <span class="mx-bar ef-bar" title="Cohen's d 0.29"><span class="b6"></span></span>0.29 | — | Cohen's $d$ / 随机效应模型 | 涵盖 5 项元分析与 161 项原始研究 | 教学干预：家庭作业对[[Academic Achievement\|学业成绩]]的综合促进效应 | 处于教师常态效应区（$0.15 \sim 0.40$） | 粗放合并各类活动形态，掩盖了巨大内部方差；35% 原始研究呈中性或负效应 |
 > | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.29"><span class="b6"></span></span>0.29 | — | Cohen's $d$ | Hattie 数据集学段亚组 | 教学干预：学段对家庭作业学业效应的调节比较 | 组间差异极其显著 | 证实作业效益在不同学段具有质的分野，平均值会掩盖高中作业的高价值与小学作业的低产出 |
 > | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]（核查 Hattie 2009） | <span class="mx-bar ef-bar" title="Cohen's d 0.29"><span class="b6"></span></span>0.29 | — | Cohen's $d$ / 简单算术平均与权重均等化 | 5 项元分析 / 161 项研究 / 逾 10 万名被试 | [[Meta-meta-analysis\|元-元分析]]算法逆向还原：5 项作业元分析的简单算术平均 | 5 项元分析 $d$ 值分别为 $0.36, 0.21, 0.39, 0.21, 0.28$；研究数介于 15 至 77 项 | 证实[[John Hattie\|哈蒂]]隐匿公式并违背方差反比加权原则，以简单算术平均抹杀[[Sample Size Determination\|样本量]]差异与学段鸿沟；注：5 个 $d$ 值直接求和除以 5 |
@@ -417,6 +418,7 @@ updated: 2026-12-18
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 2 项元分析（44 项研究、110 个效应量）报告家庭作业效应 $d = 0.43$（$SD = 0.08$），并指出附带反馈的作业远胜无反馈作业。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 还原[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》作业[[Effect Size|效应量]]计算公式，证实其采用简单算术平均（$d=0.29$）掩盖[[Sample Size Determination|样本量]]权重与高中作业（$d=0.64$）与小学作业（$d=0.15$）的巨大鸿沟（pp. 25–27）。
 > - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 系统批判家庭作业在实证研究中的定义模糊性与“苹果和橙子”[[Construct|构念]]混淆，剖析干预效果与相关效果的本质区别（pp. 37–38, 44）。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 解构家庭作业的学段断层（小学 $d = 0.15$ vs 中学 $d = 0.64$），警示单一合并效应量对教育决策与教学实践的严重误导（p. 97）。

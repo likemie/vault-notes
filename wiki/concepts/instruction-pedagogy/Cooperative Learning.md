@@ -327,6 +327,7 @@ updated: 2026-12-18
 >
 > | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.21"><span class="b4"></span></span>0.21 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶综合 | $M = —$；$E = —$；$k = —$；$N = —$（情感全集 2,269 项关联） | 干预因素：合作学习环境（Co-operative learning environment）对[[Affective Outcomes\|情感结果]]的效应 | — | 处于情感结果连续体（总均值 $0.22$）中等效应区，高于能力分组（$0.16$）与计算机辅助教学（$0.05$） |
 > | [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.71"><span class="b14"></span></span>0.71 | [0.55, 0.87] | Cohen's $d$ / 随机效应模型经典逆方差加权 | $M = 15$；$E = 23$；$k = 403$；$N = —$ | 干预因素：合作学习对学生总体学习结果（[[Learning Outcomes]]）的二阶干预效应 | $Q(22) = 349.48, p < .01, I^2 = 93.70\%, \tau^2 = 0.13$；95% PI 未报告 | 纳入 15 项一阶元分析，涵盖认知与情感多维产出，研究间异质性极高 |
 > | [[Argument_Koller_2014_WhatWorks\|Köller (2014)]]，引自 [[Argument_Koller_2014_WhatWorks\|Köller (2014, p. 31)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.41"><span class="b8"></span></span>0.41 | — | Cohen's $d$ / 二阶综合 | $M = —$；$E = —$；$k = —$；$N = —$ | 干预因素：结构化合作学习对学业成就的二阶干预效应 | — | 德语区实证审读；指出互惠教学（$d = 0.74$）为其高效代表形态，归入认知激活维度 |
 > | [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]]，引自 Hattie (2013, pp. 251–252) | <span class="mx-bar ef-bar" title="Cohen's d 0.41"><span class="b8"></span></span>0.41 | — | Cohen's $d$ / 二阶综合 | $M = 4$；$E = —$；$k = 774$；$N = —$ | 干预因素：合作学习对比异质班级的学业产出效应（对比个体学习 $d = 0.59$，对比竞争学习 $d = 0.54$） | — | 另报告 2 项高等教育小组元分析；高同伴参与、分组训练与小规模分组显著放大效果 |
@@ -367,6 +368,7 @@ updated: 2026-12-18
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 在 2,269 项情感结果关联的二阶综合中报告合作学习环境具有中等促进效应（$d = 0.21$）。
 > - [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] — 综合 15 项[[Meta-analysis\|元分析]]的[[Meta-meta-analysis\|二阶元分析]]显示合作学习对[[Academic Achievement\|学业成就]]（0.71）、[[Higher-Order Thinking Skills\|高阶思维]]（0.76）与情感（0.51）均有效，[[Jigsaw\|拼图法]]等技术与学科具调节作用。
 > - [[Argument_Koller_2014_WhatWorks\|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，报告合作学习总体效应量 $d = 0.41$，指出互惠教学（$d = 0.74$）为其高效能代表形态，并将其归入教学质量三大基准维度中的认知激活维度（pp. 31, 35）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 评估[[John Hattie|哈蒂]]研究中合作学习的显性效应量（$d = 0.41$–$0.59$）与隐性因子束作用，驳斥传统讲授复辟并重申五大心理学要素（pp. 78–88）。

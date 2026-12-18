@@ -37,7 +37,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-05
+updated: 2026-12-18
 ---
 
 > [!def] Co-Teaching
@@ -75,16 +75,6 @@ updated: 2026-12-05
 
 ---
 
----
-
-> [!entry-map] 条目关联
->
-> | 条目 | 类型 | 关系 |
-> |:-----|:-----|:-----|
-> | [[Peer-Supported Learning]] | 概念 | 与协同教学组合即可构成彼此借力、放大教学成效的“强效因子束”。 |
-> | [[Cooperative Learning]] | 概念 | 协同教学融入结构化小组协作与反思机制后得以突破单因素低效局限。 |
-> | [[Visible Learning]] | 概念 | 收录协同教学总体元分析数据并通过德译本导言提出协同因子束解释视角。 |
-
 > [!metax-divider]
 
 > [!metax] [合作／协同教学 · Co- / team teaching](https://www.visiblelearningmetax.com/influences/view/co-~team_teaching)
@@ -107,8 +97,28 @@ updated: 2026-12-05
 > > | King-Sears et al. (2021) | Co-teaching with students with special needs | 26 | 3,714 | 26 | 0.47 |  |
 > > | Stefanidis et al. (2023) | Co-teaching | 28 | 21,717 | 28 | -0.12 |  |
 
+> [!empirical-divider]
+
+> [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
+> <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
+>
+> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
+> |---|---|---|---|---|---|---|---|
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.06"><span class="b1"></span></span>0.06 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶简单算术平均 | $M = 1$；$E = 41$；$k = 41$；$N = —$ | 干预因素：协同教学（Team teaching）对学业成就的效应 | $SD = 0.00$；95% PI 未报告 | 仅纳入 1 项一阶元分析，效应极微弱，说明单纯增加同堂教师而不改变课堂互动结构收效甚微 |
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Peer-Supported Learning]] | 概念 | 与协同教学组合即可构成彼此借力、放大教学成效的“强效因子束”。 |
+> | [[Cooperative Learning]] | 概念 | 协同教学融入结构化小组协作与反思机制后得以突破单因素低效局限。 |
+> | [[Visible Learning]] | 概念 | 收录协同教学总体元分析数据并通过德译本导言提出协同因子束解释视角。 |
+
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 在七大领域二阶元分析中报告协同教学（$M = 1, k = 41, E = 41$）平均效应量仅为 $d = 0.06$。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 援引 Beywl and Zierer（Hattie, 2013, p. IX）阐述协同教学与同伴辅导合成强效因子束、超越单一数字孤立评估的协同机理（p. 83）。
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 以团队教学（$d = 0.19$）配合形成性教学评价（$d = 0.90$）或同伴辅导（$d = 0.55$）为例，论证阶段性协同教学的因子束价值（pp. 153–154）。

@@ -48839,6 +48839,7 @@
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md",
         "wiki/concepts/educational-philosophy/Cargo Cult Science.md",
+        "wiki/concepts/educational-policy-reform/Class Size.md",
         "wiki/concepts/educational-policy-reform/Global Education Reform Movement.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/concepts/instruction-pedagogy/Visible Learning.md",
@@ -58303,7 +58304,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
-        "wiki/concepts/competency-and-assessment/Academic Achievement.md"
+        "wiki/concepts/competency-and-assessment/Academic Achievement.md",
+        "wiki/concepts/sociology-of-education/Socioeconomic Status.md",
+        "wiki/concepts/teacher-education/Teacher Quality.md"
       ],
       "title": "The effects of primary-school quality on academic achievement across twenty-nine high- and low-income countries"
     },

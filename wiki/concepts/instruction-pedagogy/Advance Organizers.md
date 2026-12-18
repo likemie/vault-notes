@@ -32,7 +32,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -49,15 +49,6 @@ updated: 2026-12-17
 > 如下方 MetaX 收录的 10 项早期元分析所示（主要发表于 1978–1992 年间），不同综合间存在明显效应离散：Kozlow & White (1978, $d = 0.89$) 与 Rolhelser-Bennett (1987, $d = 0.80$) 效应较高，而 Luiten et al. (1980, $d = 0.21$) 与纯行为目标（Asencio, 1984, $d = 0.12$）效应较低；当学生自身已具备丰富的领域先备知识时，外部先行组织者的边际增益通常会减弱。
 
 ---
-
-> [!entry-map] 条目关联
->
-> | 条目 | 类型 | 关系 |
-> |:-----|:-----|:-----|
-> | [[Visible Learning]] | 概念 | 将先行组织者归入教学策略 › 学习意图维度开展元分析综合（$d = 0.42$）。 |
-> | [[Teacher Clarity]] | 概念 | 教师在开课阶段通过先行组织者明晰概念结构，提升整体教学清晰度。 |
-> | [[Concept Mapping]] | 概念 | 同源有意义学习理论的可视化空间表征工具，常与先行组织者配合使用。 |
-> | [[Prior Achievement]] | 概念 | 先行组织者能否发挥桥梁作用，取决于其能否准确对接学习者的先备知识基线。 |
 
 > [!metax-divider]
 
@@ -82,8 +73,29 @@ updated: 2026-12-17
 > > | Mahar (1992) | Advance organizers | 50 | NA | 50 | 0.44 |  |
 > > | Catts (1992) | Intentional learning | 90 | NA | 1,065 | 0.35 |  |
 
+> [!empirical-divider]
+
+> [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
+> <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
+>
+> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
+> |---|---|---|---|---|---|---|---|
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.37"><span class="b7"></span></span>0.37 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶简单算术平均 | $M = 5$；$E = 387$；$k = 430$；$N = —$ | 干预因素：先行组织者作为学习策略对学业成就的效应 | $SD = 0.25$；95% PI 未报告 | 处于学习策略维度（总均值 $0.61$）中游水平，略低于学业成就总基准（$0.40$） |
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Visible Learning]] | 概念 | 将先行组织者归入教学策略 › 学习意图维度开展元分析综合（$d = 0.42$）。 |
+> | [[Teacher Clarity]] | 概念 | 教师在开课阶段通过先行组织者明晰概念结构，提升整体教学清晰度。 |
+> | [[Concept Mapping]] | 概念 | 同源有意义学习理论的可视化空间表征工具，常与先行组织者配合使用。 |
+> | [[Prior Achievement]] | 概念 | 先行组织者能否发挥桥梁作用，取决于其能否准确对接学习者的先备知识基线。 |
+
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 5 项元分析（430 项研究、387 个效应量）报告先行组织者对学业成就的二阶平均效应量为 $d = 0.37$（$SD = 0.25$）。
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 在《可见的学习》138 项因素附录表的教学领域中收录行为目标／先行组织者（$d = 0.41$）（p. 36）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在预学习“了解[[Success Criteria|成功标准]]”阶段综合 12 项元分析（935 项研究、2,291 个效应量），测得先行组织者平均效应量为 $d = 0.42$。

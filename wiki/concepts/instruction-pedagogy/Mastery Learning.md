@@ -29,7 +29,7 @@ related_arguments: []
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -173,6 +173,15 @@ updated: 2026-12-07
 > > - ∑ **自动核算 · 研究数不一致** 页面“How secure is the evidence?”一节称纳入 80 项研究；参考文献列表为 79 条效应量，来自 54 项研究，合并效应量据后者计算。
 > > - ∑ **自动核算 · 权重不闭合** 各研究权重合计 98.9%，应为 100%。
 
+> [!empirical-divider]
+
+> [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
+> <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
+>
+> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
+> |---|---|---|---|---|---|---|---|
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.50"><span class="b10"></span></span>0.50 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶简单算术平均 | $M = 3$；$E = 104$；$k = 106$；$N = —$ | 干预因素：掌握学习对学业成就的促进效应 | $SD = 0.08$；95% PI 未报告 | 情感结果效应量亦达 $d = 0.69$（大效应）；其高成效主要归因于内置形成性反馈机制 |
+
 ---
 
 > [!entry-map] 条目关联
@@ -185,3 +194,8 @@ updated: 2026-12-07
 > | [[Visible Learning]] | 概念 | 收录并汇总掌握学习多篇一阶元分析效应量的二阶综合框架。 |
 > | [[John Hattie]] | 人物 | 在《可见的学习》中将掌握学习归入激活型教师高成效策略的学者。 |
 > | [[Education Endowment Foundation]] | 事实 | 在教与学工具包中系统评估掌握学习学业增益、成本与证据强度的循证机构。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 3 项元分析（106 项研究、104 个效应量）报告掌握学习学业效应 $d = 0.50$ 与情感效应 $d = 0.69$，将其成效归因于反馈机制。

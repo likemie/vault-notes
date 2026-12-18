@@ -27,7 +27,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 > [!def] Programmed Instruction
@@ -55,18 +55,6 @@ updated: 2026-12-13
 
 ---
 
----
-
-> [!entry-map] 条目关联
->
-> | 条目 | 类型 | 关系 |
-> | :--- | :--- | :--- |
-> | [[Behaviorism]] | 理论 | 理论根基：程序教学直接源于行为主义操作性条件作用与强化理论。 |
-> | [[B. F. Skinner]] | 人物 | 代表学者：提出线性程序教学原则与教学机器，推动结构化自定步调学习。 |
-> | [[Feedback]] | 概念 | 核心机制：每一步作答后的即时正误反馈构成程序教学维持学习动机的关键环节。 |
-> | [[Mastery Learning]] | 概念 | 邻近模式：同样强调单元分解与达标过关，但掌握学习侧重班级群体达标与补救教学循环。 |
-> | [[Direct Instruction]] | 概念 | 教学对照：两者均强调高度结构化的内容序列与高频练习反馈，直接教学由教师实时主导节奏。 |
-
 > [!metax-divider]
 
 > [!metax] [程序教学 · Programmed instruction](https://www.visiblelearningmetax.com/influences/view/programmed_instruction)
@@ -87,8 +75,30 @@ updated: 2026-12-13
 > > | Mitchell (1987a) | PI in mathematics | 29 | NA | 29 | 0.15 |  |
 > > | Boden et al. (2000) | PI in high schools | 30 | NA | 30 | 0.40 |  |
 
+> [!empirical-divider]
+
+> [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
+> <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
+>
+> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
+> |---|---|---|---|---|---|---|---|
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.18"><span class="b4"></span></span>0.18 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶简单算术平均 | $M = 4$；$E = 220$；$k = 285$；$N = —$ | 干预因素：程序教学对学业成就的促进效应 | $SD = 0.10$；95% PI 未报告 | 因学生独自作业缺乏教师即时反馈而效应微弱；情感结果效应量为 $d = -0.14$ |
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> | :--- | :--- | :--- |
+> | [[Behaviorism]] | 理论 | 理论根基：程序教学直接源于行为主义操作性条件作用与强化理论。 |
+> | [[B. F. Skinner]] | 人物 | 代表学者：提出线性程序教学原则与教学机器，推动结构化自定步调学习。 |
+> | [[Feedback]] | 概念 | 核心机制：每一步作答后的即时正误反馈构成程序教学维持学习动机的关键环节。 |
+> | [[Mastery Learning]] | 概念 | 邻近模式：同样强调单元分解与达标过关，但掌握学习侧重班级群体达标与补救教学循环。 |
+> | [[Direct Instruction]] | 概念 | 教学对照：两者均强调高度结构化的内容序列与高频练习反馈，直接教学由教师实时主导节奏。 |
+
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 4 项元分析（285 项研究、220 个效应量）指出程序教学学业效应仅 $d = 0.18$、情感效应为 $-0.14$，主因独自作业缺乏反馈。
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 在德语区《可见的学习》百余项影响学业成就的因素总表中收录程序教学，报告其二阶综合效应量为 $d = 0.24$。
 > - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 追溯普莱西教学机器与斯金纳程序教学的行为主义反馈假设，剖析其忽略内部认知加工的黑箱局限。
