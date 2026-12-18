@@ -10,22 +10,37 @@ aliases:
 summary: "不直接归属于常规认知能力的多维个人特质与社会情感素养集合；在教育评估与副作用研究中用于衡量标准化测验之外影响个体长期经济、心理与生理福祉的关键育人维度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 15
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/noncognitive-skills
   - theme/educational-assessment
   - theme/side-effects
   - theme/socioemotional-learning
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Grit]]"
+  - "[[Self-control]]"
+  - "[[Academic Achievement]]"
+  - "[[Standardized Tests]]"
+  - "[[Side Effects]]"
+  - "[[Construct]]"
+  - "[[Social-Emotional Learning]]"
+  - "[[Direct Instruction]]"
+  - "[[Self-Efficacy]]"
+  - "[[Rote Learning]]"
+  - "[[The Interesting]]"
+related_theories:
+  - "[[Growth Mindset]]"
+  - "[[Self-Determination Theory]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Yong Zhao]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
 confidence: medium
 status: active
 created: 2026-12-19
@@ -35,12 +50,12 @@ updated: 2026-12-19
 ---
 
 > [!def] Noncognitive Skills
-> **非认知技能（Noncognitive Skills）（亦称非认知结果或非认知特质，noncognitive outcomes / qualities）** 指并不通常或直接与认知能力相联系的一系列多元个人特质，涵盖[[Grit|坚毅]]、动机、自信、尽责性、[[Growth Mindset|成长型思维]]、自我决定、自我控制、情商、社交智力、感恩、开放心态与好奇心等维度。这类特质决定个体执行任务的内在意愿、目标导向的持久努力以及社会情感适应水平，与经济、心理和生理福祉及终身成功密切相关，却极少被纳入以学业成绩为核心的正式学业评估体系。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 119–120)]]
+> **非认知技能（Noncognitive Skills）（亦称非认知结果或非认知特质，noncognitive outcomes / qualities）** 指并不通常或直接与认知能力相联系的一系列多元个人特质，涵盖[[Grit|坚毅]]、动机、自信、尽责性、[[Growth Mindset|成长型思维]]、自我决定、[[Self-control|自我控制]]、情商、社交智力、感恩、开放心态与好奇心等维度。这类特质决定个体执行任务的内在意愿、目标导向的持久努力以及社会情感适应水平，与经济、心理和生理福祉及终身成功密切相关，却极少被纳入以[[Academic Achievement|学业成绩]]为核心的正式学业评估体系。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 119–120)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 构成一个多元个人特质集合，侧重个体执行任务的意愿、情感调节、人际互动与持久投入，而非单纯的记忆、指令服从或标准化解题能力。
-> - **用途** 揭示仅凭标准化测验成绩预测个体与国家长期发展的局限性，用于诊断高利害认知应试对学生自信、学习兴趣与投入度造成的隐性[[Side Effects|副作用]]。
-> - **边界** 区别于单一心理构念，内部涵盖动机、人格特质与社会情感能力等多个子维度，且难以封装为一两门独立课程的显性教学产物。
+> - **用途** 揭示仅凭[[Standardized Tests|标准化测验]]成绩预测个体与国家长期发展的局限性，用于诊断高利害认知应试对学生自信、学习兴趣与投入度造成的隐性[[Side Effects|副作用]]。
+> - **边界** 区别于单一心理[[Construct|构念]]，内部涵盖动机、人格特质与[[Social-Emotional Learning|社会情感能力]]等多个子维度，且难以封装为一两门独立课程的显性教学产物。
 
 > [!boundary]- 概念边界
 > - 区别于 认知类[[Academic Achievement|学业成就]] 认知类学业结果聚焦记忆、按指令操作及运用信息解决既定问题的任务执行能力，通常不考察个体执行任务的内在意愿与情感倾向。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 119–120)]]
@@ -55,14 +70,14 @@ updated: 2026-12-19
 > | **典型表现** | 学科测验分数、课程成绩、标准答案掌握度 | [[Grit\|坚毅]]、动机、自信、尽责性、[[Growth Mindset\|成长型思维]]、自我决定、好奇心 |
 > | **正式评估纳入度** | 构成学校问责与标准化测评的核心指标 | 极少被纳入正式学业评估体系 |
 > | **长期预测价值** | 单靠测验分数难以可靠预测个体与国家的长期未来成功 | 与经济、心理、生理福祉及终身成功存在强关联 |
-> | **形成路径** | 可依托分科课程、练习与直接讲授在短期内显性训练 | 依赖学校经历、文化规范、体系价值取向及师生家庭互动长期涵养 |
+> | **形成路径** | 可依托分科课程、练习与[[Direct Instruction\|直接讲授]]在短期内显性训练 | 依赖学校经历、文化规范、体系价值取向及师生家庭互动长期涵养 |
 
 ---
 
 > [!feature] 非认知特质的代表性构成与功能面向
-> - **目标坚持与自我调节特质** 包括[[Grit|坚毅]]（grit）、动机（motivation）、尽责性（conscientiousness）与自我控制（self-control），直接促进目标导向的持续努力。
-> - **自我效能与自主性特质** 包括自信（confidence）、[[Growth Mindset|成长型思维]]（growth mindset）与自我决定（self-determination），支撑个体面对挑战时的韧性与心理自主。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 112, 120)]]
-> - **社会情感与开放探索特质** 包括情商（emotional intelligence）、社交智力（social intelligence）、感恩（gratitude）、开放心态（open-mindedness）与好奇心（curiosity），促进社会情感福祉与更优的判断决策（Duckworth & Yeager, 2015）。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, p. 120)]]
+> - **目标坚持与自我调节特质** 包括[[Grit|坚毅]]、动机、尽责性与自我控制，直接促进目标导向的持续努力。
+> - **[[Self-Efficacy|自我效能]]与自主性特质** 包括自信、[[Growth Mindset|成长型思维]]与自我决定，支撑个体面对挑战时的韧性与心理自主。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 112, 120)]]
+> - **社会情感与开放探索特质** 包括情商、社交智力、感恩、开放心态与好奇心，促进社会情感福祉与更优的判断决策（Duckworth & Yeager, 2015）。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, p. 120)]]
 
 ---
 
@@ -70,7 +85,7 @@ updated: 2026-12-19
 > **认知应试与非认知发展的代价关系** 探讨当学校教育把资源与评价重心过度集中于认知学业分数时，具体教学与管理实践如何侵蚀自信、学习兴趣与投入度。
 
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
-> **高利害认知排位与机械教学对非认知素养的损耗** [[Yong Zhao|赵勇]]（Yong Zhao）援引既有实证研究（Duckworth & Yeager, 2015; Brunello & Schlotter, 2010; Levin, 2012）指出，非认知特质与个体经济、心理及生理福祉高度相关，这也是单纯的测验分数无法可靠预测个人与国家未来成功的原因（Baker, 2007; Goleman, 1995; Tienken, 2008; Zhao, 2016a）。由于非认知品质深受学校体验与价值导向塑造，在标准化测验压力下排他性追求认知技能会对其造成直接损害：例如中国许多学校按考分公开排名的做法虽能刺激刷分动机，却令除少数顶尖学生外的绝大多数学生自信受损；同样，[[Rote Learning|死记硬背]]与[[Direct Instruction|直接教学]]即便带来短期测验提分，也会因削弱学科本身的趣味性而导致学习兴趣与投入度流失。此外，从结果间的生态关系看，坚毅与成长型思维虽能单向促进学业成绩（Claro et al., 2016; Duckworth et al., 2007），学业成绩提升本身却缺少反向增进这类特质的证据。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 112, 119–120)]]
+> **高利害认知排位与机械教学对非认知素养的损耗** [[Yong Zhao|赵勇]]（Yong Zhao）援引既有实证研究（Duckworth & Yeager, 2015; Brunello & Schlotter, 2010; Levin, 2012）指出，非认知特质与个体经济、心理及生理福祉高度相关，这也是单纯的测验分数无法可靠预测个人与国家未来成功的原因（Baker, 2007; Goleman, 1995; Tienken, 2008; Zhao, 2016a）。由于非认知品质深受学校体验与价值导向塑造，在标准化测验压力下排他性追求认知技能会对其造成直接损害：例如中国许多学校按考分公开排名的做法虽能刺激刷分动机，却令除少数顶尖学生外的绝大多数学生自信受损；同样，[[Rote Learning|死记硬背]]与[[Direct Instruction|直接教学]]即便带来短期测验提分，也会因削弱学科本身的[[The Interesting|趣味性]]而导致学习兴趣与投入度流失。此外，从结果间的生态关系看，坚毅与成长型思维虽能单向促进学业成绩（Claro et al., 2016; Duckworth et al., 2007），学业成绩提升本身却缺少反向增进这类特质的证据。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 112, 119–120)]]
 
 ---
 
