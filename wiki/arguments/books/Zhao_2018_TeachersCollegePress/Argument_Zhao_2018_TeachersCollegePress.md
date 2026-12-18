@@ -50,9 +50,10 @@ updated: 2026-12-18
 导言并入第 1 章，第 8 章末保留全书总结。TXT 逐页标注当前 PDF 上显示的页码。
 
 > [!textbook-overview] 章节导航
-> | 章节 | 阅读线索 | 本地文件 |
+> | 章节 | 内容概要 | 主要关联条目 |
 > |---|---|---|
-> | 第 1 章 · When Risks Outweigh Benefits: The Effectiveness, Effects, and Side Effects of NCLB（pp.14–41，含导言） | 以《不让一个孩子掉队法案》为例，比较政策预期收益与实施后出现的损害。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch01_NCLB.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch01_NCLB.txt) |
+> | 章节 | 阅读线索 | 本地文件 |
+> | [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|第 1 章 · When Risks Outweigh Benefits: The Effectiveness, Effects, and Side Effects of NCLB（pp.14–41，含导言）]] | 以《不让一个孩子掉队法案》为例，比较政策预期收益与实施后出现的损害。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch01_NCLB.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch01_NCLB.txt) |
 > | 第 2 章 · The Missed Lesson from Medical Research for Education: Why Randomized Controlled Trials (RCT) Couldn’t Cure Reading First（pp.42–58） | 以 Reading First 项目说明，为何用随机对照试验检验目标成效之外还需要调查副作用。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch02_ReadingFirst.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch02_ReadingFirst.txt) |
 > | 第 3 章 · Unproductive Successes and Productive Failures: Direct Instruction and Classroom Side Effects（pp.59–79，另附 p.228 尾注） | 以直接教学为例，区分课堂干预的目标成效及其可能伴随的副作用。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.txt) |
 > | 第 4 章 · At What Cost: Side Effects at the System Level in East Asia（pp.80–103） | 并列考察东亚教育体系的国际测验成绩与学生福祉、创造力方面的代价。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.txt) |

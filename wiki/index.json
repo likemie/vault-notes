@@ -4164,6 +4164,16 @@
     ]
   },
   {
+    "title": "Curriculum Narrowing",
+    "type": "concept",
+    "path": "wiki/concepts/curriculum/Curriculum Narrowing.md",
+    "aliases": [
+      "课程窄化",
+      "课程缩窄",
+      "narrowing of the curriculum"
+    ]
+  },
+  {
     "title": "Diversity Courses",
     "type": "concept",
     "path": "wiki/concepts/curriculum/Diversity Courses.md",
@@ -8401,6 +8411,17 @@
       "学术化学历膨胀",
       "学历通胀",
       "Academization"
+    ]
+  },
+  {
+    "title": "Achievement Gap",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Achievement Gap.md",
+    "aliases": [
+      "学业差距",
+      "成绩差距",
+      "学业成就差距",
+      "educational achievement gap"
     ]
   },
   {
@@ -61287,6 +61308,11 @@
     "title": "Argument_Zhao_2018_TeachersCollegePress",
     "type": "argument",
     "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress.md"
+  },
+  {
+    "title": "Argument_Zhao_2018_TeachersCollegePress_Ch01",
+    "type": "argument",
+    "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md"
   },
   {
     "title": "Argument_Zheng_2023_ShanghaiSanlian",

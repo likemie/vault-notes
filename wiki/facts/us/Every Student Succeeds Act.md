@@ -198,6 +198,9 @@ updated: 2026-12-18
 >
 > > [!axis] 单项合格研究门槛 vs 全量证据体审视
 > > ESSA 允许仅凭单项符合要求的实证研究即可满足 Tier 1–3 证据规定，导致地方学区能够轻而易举实现超过 95% 的形式合规；然而 [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024, pp. 163, 174–177)]] 对大型城市学区三年间 2.88 亿美元 [[Title I of the Elementary and Secondary Education Act\|Title I]] 资金的实证审计显示，若依据全量证据体综合评估，获稳定积极支持的资金比例不足 60%，且法案生效前后循证支出比例并未显著提高。
+>
+> > [!axis] 延续 NCLB 窄化教育观与测验问责逻辑
+> > [[Yong Zhao|赵勇（Yong Zhao）]]指出，尽管奥巴马在 2015 年签署 ESSA 时承认 NCLB 引发了过度测验与一刀切改革，但国会与白宫仍认可 NCLB 设定高标准、问责与缩小差距的基本处方，并维持几乎同等规模的标准化测验要求，未将 NCLB 的损害视作测验问责的内生[[Side Effects|副作用]]，因此 ESSA 延续了以阅读和数学分数等同于教育质量的狭隘教育观。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 37–38, 40–41)]]
 
 > [!citation-card] 代表性评论：法定门槛与全量证据评价的落差
 > 研究展示了记录地方教育机构在多大程度上将资金投资于循证实践的策略。根据循证实践是被定义为符合 ESSA 前三个证据等级的研究支持，还是被定义为获得更广泛证据体的支持（更贴近美国教育部 2016 年指南），测算结果呈现出从 95% 以上到 60% 以下的巨大落差。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, p. 177)]]
@@ -232,4 +235,5 @@ updated: 2026-12-18
 > - [[Argument_Gorard_2020_ROE\|Gorard et al. (2020)]] — 对比英美[[Evidence Standards\|证据标准]]，剖析 ESSA 证据层级在因果推论中的优势与潜在漏洞。
 > - [[Argument_Wolf_2020_JREE\|Wolf et al. (2020)]] — 实证检验各州在执行 ESSA 证据标准过程中的政策扩围与地方创新。
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 以 ESSA 强/中/有前景三级证据标准为标尺，清点 2010 年后中美中小学数学教育技术达标项目（美国强证据 4 项 vs. 中国仅 1 项）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 指出 ESSA 虽替换了 NCLB，但仍保留相近规模的标准化测验与狭隘教育质量观，未正视问责政策的内生副作用（pp. 37–38, 40–41）。
 \n
