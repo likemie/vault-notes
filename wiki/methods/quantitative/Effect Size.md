@@ -188,6 +188,7 @@ updated: 2026-12-18
 > - **1964** — Benjamin Bloom 提出“两个标准差问题”，以标准差为单位探讨一对一辅导与班级教学的效果差距，形成早期思想雏形（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 37]]）。
 > - **1969–1988** — [[Jacob Cohen]] 出版《行为科学[[Power Analysis|统计功效分析]]》，系统确立 Cohen's $d$ 公式，并提出基于正态分布的身高类比经验法则（$0.2$ 为小、$0.5$ 为中、$0.8$ 为大；[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 427]]）。
 > - **1976** — [[Gene Glass]] 提出[[Meta-analysis|元分析]]概念，将标准化效应量确立为跨研究聚合的核心工具（[[Argument_Higgins_2016_ROE|Higgins, 2016, pp. 36–37]]）。
+> - **1992** — [[John Hattie|约翰·哈蒂]]（[[Argument_Hattie_1992_AJE|Hattie, 1992]]）采用 Hedges and Olkin (1985) 纠偏标准化均值差公式综合 134 项元分析，首次提出以 $d = 0.40$ 为学校教育效应的通用连续体基准，并借助 Cohen (1977) 直观标尺区分统计显著与实践可见度（如计算机教学 $d = 0.31$）。
 > - **2005–2009** — [[John Hattie|约翰·哈蒂]]（[[John Hattie]]）在 [[Australian Council for Educational Research|ACER]] 会议与《[[Visible Learning|可见的学习]]》中，综合 800 余项元分析确立 $d = 0.40$ 为教学干预的“关节点（[[Zone of Desired Effects|Hinge Point]]）”，提出“零门槛谬误”，并依托[[Assessment Tools for Teaching and Learning|asTTle]]软件推动效应量在校本评价中的普及（[[Argument_Hattie_2005_ACER|Hattie, 2005]]；[[Argument_Terhart_2011_JCS|Terhart, 2011]]）。
 > - **2009** — [[Ivan Snook|斯努克]]等学者展开批判，援引低剂量阿司匹林试验（$d = 0.07$ 每千人净拯救 34 条生命）反证 $d = 0.40$ 截断值的武断性，揭示单一平均值掩盖微观亚组[[Heterogeneity|异质性]]（[[Homework|家庭作业]]小学 0.15 vs 高中 0.64）与小班化非线性突破门槛（STAR 试验 $d = 0.62–0.66$；[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）。
 > - **2014** — [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 12–13]]）厘清[[Statistical Significance|统计显著性]]（偶然性检验）与效应量 $d$（标准差差距度量）的实践分野，借助科恩身高类比（$d = 1.0$ 相当于 160 cm 与 183 cm 的差距，将受试者均值位移至未受训者的第 84 百分位数）直观阐释正态分布位移，并指出在 95% 教育因素均呈正向效应的前提下，$d = 0.40$ 仅代表常规教学的自然基准而非终极法则。
@@ -318,6 +319,7 @@ updated: 2026-12-18
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 采用 Hedges and Olkin (1985) 纠偏公式综合 134 项元分析确立 $d = 0.40$ 通用连续体基准，并以计算机教学（$d = 0.31$）阐释效应量与零假设检验的评价分歧。
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 引述跨领域对比综述指出匹配实验报告的效应量通常大于随机实验（效应方向大多一致），论证随机实验控制[[Selection Bias|选择偏差]]的必要性（p. 17）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 厘清统计显著性与效应量 $d$ 的度量分野，借助科恩身高类比阐释正态分布位移，并指出 95% 教育因素呈正向效应的前提下 $d = 0.40$ 仅代表常规教学的自然基准（pp. 12–13）。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审视二阶元分析效应量分布，确立初中全学年常态成长基准（$d = 0.30 \sim 0.50$），并据此对比表层结构与深层互动变量的实质促学效能（pp. 25, 28, 35）。

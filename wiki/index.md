@@ -2704,7 +2704,7 @@ Total entries: **6064**
 > - [[Response Certitude Model]] — 库尔哈维与斯托克（Kulhavy & Stock, 1989）提出的认知主义反馈模型，将反馈区分为验证与精加工两要素，并依据学习者对答案的差距大小与确信度高低决定三类差异化反馈策略。
 > - [[Transformative Learning Theory]] — 成人教育与学习科学中关于个体如何通过关键反思审视并重构既有心理假设、信念图式与参照框架，从而实现根本性视角转换的理论体系。
 > - [[Variation Theory]] — 费伦茨·马顿提出的迁移与学习理论，主张学习者能否把已学策略迁移至新情境，取决于其能否同时察觉新旧情境间的相似性与细微差异；在哈蒂与多诺霍二阶元分析中，异同辨识与模式识别是全模型效应量最高的迁移机制（d = 1.09–1.32）。
-> - [[Walberg's Educational Productivity Model]] — Herbert Walberg 提出的九因素教育生产力理论，试图通过量化合成识别影响学生学业成就和态度的关键因素，是教育研究中最早被大规模元综合检验的理论框架
+> - [[Walberg's Educational Productivity Model]] — Herbert Walberg 提出的九因素教育生产力模型，从学生特质、教学过程与环境条件三维度解释学业成就与态度产出，并引入柯布—道格拉斯函数刻画教育产出的边际报酬递减律。
 
 > [!index-list]- Political Economy Geopolitics (51)
 > - [[Actor-Centred Institutionalism]] — 由弗里茨·沙尔夫与雷娜特·迈恩茨建构的制度主义分析框架，将政策产出解释为具有特定偏好、认知与能力的行动者在制度规则约束与赋权的互动场域中博弈协商的产物。

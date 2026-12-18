@@ -31607,8 +31607,6 @@
     "Weiss, 2006": "Weiss, 2006",
     "Weitzman (1998)": "Weitzman, 1998",
     "Weitzman, 1998": "Weitzman, 1998",
-    "Welch & Hattie (1987)": "Welch & Hattie, 1987",
-    "Welch & Hattie, 1987": "Welch & Hattie, 1987",
     "Welch (1990)": "Welch, 1990",
     "Welch (1995)": "Welch, 1995",
     "Welch (2012)": "Welch, 2012",
@@ -80007,7 +80005,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
+        "wiki/methods/quantitative/Effect Size.md"
       ],
       "title": "Statistical power analysis for the social sciences"
     },
@@ -80098,7 +80097,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
+        "wiki/methods/quantitative/Statistical Significance.md"
       ],
       "title": "Things I have learned (so far)"
     },
@@ -109194,7 +109194,8 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/methods/qualitative/Comparative Meta-synthesis.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md",
-        "wiki/persons/us/Herbert Walberg.md"
+        "wiki/persons/us/Herbert Walberg.md",
+        "wiki/theories/learning-science-cognitive-science/Walberg's Educational Productivity Model.md"
       ],
       "title": ""
     },
@@ -130525,6 +130526,7 @@
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/methods/quantitative/Effect Size.md",
         "wiki/methods/quantitative/Meta-analysis.md"
       ],
       "title": "Statistical methods for meta-analysis"
@@ -145603,7 +145605,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
-        "wiki/concepts/research-methodology/Business as Usual.md"
+        "wiki/concepts/research-methodology/Business as Usual.md",
+        "wiki/facts/us/National Assessment of Educational Progress.md"
       ],
       "title": "Focusing the new design: The NAEP 1988 technical report: The nation's report card"
     },
@@ -196779,7 +196782,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
+        "wiki/methods/quantitative/Statistical Significance.md"
       ],
       "title": "Statistical methods for educational and psychological research"
     },
@@ -264200,7 +264204,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
+        "wiki/theories/learning-science-cognitive-science/Walberg's Educational Productivity Model.md"
       ],
       "title": "A psychological theory of educational productivity"
     },
@@ -267676,21 +267681,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/science-policy/Eroom's Law.md"
-      ],
-      "title": ""
-    },
-    "Welch & Hattie, 1987": {
-      "aliases": [
-        "Welch & Hattie, 1987",
-        "Welch & Hattie (1987)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Welch & Hattie, 1987"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/learning-science-cognitive-science/Walberg's Educational Productivity Model.md"
       ],
       "title": ""
     },

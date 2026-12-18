@@ -144,6 +144,7 @@ updated: 2026-12-18
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 援引 Cohen (1990) 与 Novick and Jackson (1974) 指出教育实践中虚无假设几乎注定为假，单靠统计显著性会误导倡导者，主张以真实世界基准（$d = 0.40$）替代零点参照。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 厘清统计显著性（检验随机误差概率）与效应量（衡量标准差差距）的度量分野，指出显著性无法替代实践效益评价（p. 12）。
 > - [[Argument_Allerup_2015_Paideia|Allerup (2015)]] — 推导显著性检验量与效应量在给定样本量下的代数关联，指出显著性受制于样本规模的数学机制。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 强调统计显著性仅说明结果不属于随机噪音，不能直接等同于教育实践的重要程度。

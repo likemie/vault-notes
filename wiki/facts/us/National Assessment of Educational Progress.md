@@ -66,7 +66,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-26
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -169,5 +169,6 @@ updated: 2026-12-17
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 依据 Johnson and Zwick (1990) 报告的 NAEP 六科（9/13/17 岁）年均效应量 $d = 0.24$，将其作为无刻意创新下的常规学校基准参照。
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 深度剖析 NCES 的 NAEP 映射报告如何被[[Policy Entrepreneur|政策企业家]]转化为议程工具的研究。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 将 NAEP 界定为美国问责体制中与全员统考互为对照的低利害国家抽样基准的论著。
