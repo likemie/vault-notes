@@ -66,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -151,6 +151,7 @@ updated: 2026-12-12
 > - **1960s–1970s — 环境丰富性实验与成人可塑性确立** 罗森茨威格（Mark Rosenzweig）通过丰富环境大鼠实验证实经验可改变脑皮层厚度与突触数量；休伯尔与维泽尔（Hubel & Wiesel）确立感觉皮层的发育关键期与经验依赖重组机制。
 > - **1990s–2000s — 无创脑成像技术繁荣与毕生发展观** [[Functional Magnetic Resonance Imaging|功能性磁共振成像]]（fMRI）与[[Electroencephalography|脑电图]]（EEG）揭示人类大脑在整个成年期依然保持显著的功能与结构可塑性，[[Synaptic Pruning|突触修剪]]与[[Myelination|髓鞘化]]成为解释高阶认知成熟的核心支柱。
 > - **2017 — 认知阶段论与前额叶生理发育系统对齐** [[Argument_Bolton_2017_ArchPsych|Bolton and Hattie (2017)]] 系统整合神经发育数据与发展心理学任务，论证前额叶突触修剪与髓鞘化是[[Jean Piaget|皮亚杰]]认知阶段过渡与[[Executive Function|执行功能]]发展的直接生理基础。
+> - **2017 — 本土教育哲学中与基因未特化编码的互喻** [[Argument_Yu_2017_EDR|于伟 (2017)]] 援引经济合作与发展组织（OECD）关于脑先天可塑性与记忆痕迹的结论，将其与人类脱氧核糖核酸（DNA）未特化开放编码相对应，以此论证小学阶段保护儿童天性与尊重个性的生物学基础。
 > - **2019 — 具身[[Phenomenology|现象学]]与存在论批判反思** [[Argument_Larsen_2019_EducSci|Larsen (2019)]] 结合[[Thomas Fuchs|托马斯·福克斯]]生态脑理论，以 13 万亿动态突触的极度复杂性，批判将学习过程还原为可见神经技术操控的政策迷思。
 > - **2025 — 跨层次证据互证与实践催化条件** [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] 将髓鞘增厚、树突棘增生与突触修剪的细胞机制同弗林效应（过去半世纪人类平均智商提升 20%）及任务时间（$d=0.42$）、[[Deliberate Practice|刻意练习]]（$d=0.79$）、[[Spaced Practice|分散练习]]（$d=0.65$）等[[Meta-analysis|元分析]]高效应量相互印证，并指出[[Growth Mindset|成长型思维]]与过程性反馈是神经可塑性充分实现的关键催化剂。
 
@@ -187,3 +188,4 @@ updated: 2026-12-12
 > - [[Argument_Bolton_2017_ArchPsych|Bolton and Hattie (2017)]] — 整合神经生物学与认知心理学证据，系统论证前额叶[[Synaptogenesis|突触发生]]、修剪与[[Myelination|髓鞘化]]等突触可塑性进程构成了[[Jean Piaget|皮亚杰]]认知发展阶段过渡与[[Executive Function|执行功能]]发展的生理基础。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 从身体[[Phenomenology|现象学]]与存在论哲学出发，援引人脑 13 万亿动态突触的可塑性复杂性，批判将学习降维简化为可见[[Effect Size|效应量]]与技术操控的还原论[[Paradigm|范式]]。
 > - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 将神经可塑性归纳为学习科学六大共通性主题之一，以弗林效应及练习类高效应量提供跨层次互证，并强调成长型思维的催化作用。
+> - [[Argument_Yu_2017_EDR|于伟 (2017)]] — 结合脑先天可塑性与人类基因未特化开放编码的生理匹配，为小学率性教育保护儿童天性与个性提供跨学科科学依据。
