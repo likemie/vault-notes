@@ -54,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
@@ -111,7 +111,7 @@ updated: 2026-12-07
 > **显性规则教学与探究发现的等效性** 针对 72 项探讨学生如何学习变量控制策略的[[Intervention Research\|干预研究]]进行的元分析表明，显性传授变量控制规则的教学干预，在促进策略习得方面并未表现出优于非显性规则探究的相对优势。学习者在具有合理支持的实验探究环境中同样能够有效归纳并掌握该策略。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 4–5)]]
 
 > [!claim] Dean & Kuhn
-> **长期保持与迁移中的探究优势** 尽管[[Direct Instruction\|显性直接教学]]在短期[[Pre-test and Post-test\|后测]]中能够促使学生迅速复现规则，但通过持续自主实验与探究发现习得变量控制策略的学生，在延迟后测以及向复杂真实情境的知识迁移中展现出更为持久的保持效果与深层策略理解。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 4)]]
+> **长期保持与迁移中的探究优势** 尽管[[Direct Instruction\|显性直接教学]]在短期[[Pre-test and Post-test\|后测]]中能够促使学生迅速复现规则，但通过持续自主实验与探究发现习得变量控制策略的学生，在延迟后测以及向复杂真实情境的知识迁移中展现出更为持久的保持效果与深层策略理解。针对 Klahr and Nigam (2004) 依据次日真实情境迁移测验断言直接教学全面优于[[Discovery Learning|发现学习]]的结论，Dean and Kuhn (2007, p. 394) 在近乎相同的实验设计中拉长追踪周期，发现简短直接教学的效应在第 11 周开始消退，直接教学组在第 11 周与第 17 周的迁移表现均显著低于对照组，表明直接教学的初期优势可能以较差的后期迁移为代价。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 4)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 77–79)]]
 
 ---
 
@@ -171,3 +171,4 @@ updated: 2026-12-07
 > - **[[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]** 引用 Schwichow et al.（2016）的[[Meta-analysis|元分析]]反驳 [[Argument_Zhang_2022_SE|Zhang et al. (2022)]]：[[Variable\|变量]]控制策略的习得中，显性讲授（g = 0.58）与[[Inquiry-Based Learning\|探究式教学]]（g = 0.65）效果相当。
 > - [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] — 将变量控制策略直接讲授与嵌入式软件导师归类为最高具体性解释类指导，指出其跨年龄段有效并梳理了相关提醒指导的术语混用问题。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 援引 Schwichow et al. (2016) 对 72 项变量控制干预研究的综述及 Klahr and Nigam (2004) 实验，论证探索型探究并不优于显性直接教学。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 对照 Klahr and Nigam (2004) 次日迁移与 Dean and Kuhn (2007) 第 11、17 周追踪，说明直接教学在 CVS 上存在初期成功与后期迁移受损的[[Unproductive Success|非生产性成功]]（pp. 77–79）。

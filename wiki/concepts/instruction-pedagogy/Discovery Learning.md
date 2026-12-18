@@ -68,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
@@ -150,7 +150,7 @@ updated: 2026-12-07
 > **教学时序编排与长周期效应维度** 探讨发现体验如何与显性讲授协同作用，支撑知识的长期保持。
 
 > [!claim] Dean, D. & [[Deanna Kuhn|Kuhn, D.]]
-> **长周期追踪确立发现内化的长期保持优势** 在[[Control of Variables Strategy|控制变量策略]]（CVS）的对照追踪实验中，直接讲授组在干预当期表现优异，但在延迟测验中出现明显遗忘；经历引导式发现试错并自主领悟策略的学生，在延迟测验中展现出远高于单纯直接讲授组的长期保持率。自主发现建构的知识具有更高的认知稳固性，更不易随时间衰退。（Dean & Kuhn, 2007；引自 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 4]]）
+> **长周期追踪确立发现内化的长期保持与迁移优势** 在[[Control of Variables Strategy|控制变量策略]]（CVS）的对照追踪实验中，直接讲授组在干预当期表现优异，但在延迟测验中出现明显遗忘；经历引导式发现试错并自主领悟策略的学生，在延迟测验中展现出远高于单纯直接讲授组的长期保持率。[[Yong Zhao|赵勇]]进一步对照 Klahr and Nigam (2004) 的次日迁移测试与 Dean and Kuhn (2007, p. 394) 的数月追踪指出，发现学习最终能够达到与直接教学同等的掌握水平，且在第 11 周与第 17 周的真实情境迁移测验上显著优于直接教学组，反驳了短期测验基础上关于直接教学全面占优的判断。（Dean & Kuhn, 2007；引自 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 4]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 77–79]]）
 
 > [!claim] [[David Klahr|Klahr, D.]] & Nigam, M.
 > **短期掌握速度与掌握后近迁移表现的分化** 小学科学课堂实验对比了直接讲授控制[[Variable|变量]]规则与发现学习在科学[[Experimental Research|实验设计]]质量与近迁移上的表现。直接讲授组短期掌握更快，而发现学习组中通过试错达成掌握的学生在近迁移表现上与直接讲授组相当；同时，后续分析指出该实验中的直接教学包含了动手设计与即时纠错反馈等探究互动要素，表明两类路径均可通向精熟，但各自在短期效率与深层卷入上各有侧重。（Klahr & Nigam, 2004；引自 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, pp. 4–5]]）
@@ -250,3 +250,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_DeJong_2023_ERR|De Jong et al. (2023)]] — 反驳[[Direct Instruction|直接教学]]垄断论，评析 Alfieri et al. (2011) 的[[Meta-analysis|元分析]]与 Mayer (2004)，区分无指导与有指导发现，确立有支架的发现学习在概念建构上的优势。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 结合高瞻学前追踪（Schweinhart & Weikart, 1997）与科学 CVS 迁移追踪（Dean & Kuhn, 2007），说明发现学习在长期适应与延迟迁移上优于直接教学（pp. 72–79）。

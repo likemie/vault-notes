@@ -3650,5 +3650,39 @@
       "sentence": "High-stakes testing creates conditions in which a great number of our most vulnerable and less advantaged students are denied a chance at a productive life.*",
       "target": "wiki/facts/eu/CREATES Project.md"
     }
+  ],
+  "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md": [
+    {
+      "sentence": "**贡献** 以有效性与效应的概念区分破解跟进计划争议，逐一核查直接教学辩护文献的先验推理与内部矛盾，综合学前追踪与四组认知/课堂实验阐明非生产性成功的作用机制，并将研究议程转向消费者知情选择与长期累积暴露评估。",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "区分广义小写直接教学（direct instruction，教师主导、小步子序列化的显性教学原则）与狭义大写直接教学（Direct Instruction, DI，提供严禁偏离脚本的特定课程如 DISTAR），确立剖析课堂副作用的核心对象。",
+      "target": "wiki/concepts/political-economy-geopolitics/Serialization.md"
+    },
+    {
+      "sentence": "区分有效性与效应构成了整套分析的逻辑桥梁：先借特曼高能力儿童生命周期研究（Kern & Friedman, 2009），以早期阅读与成年后生活质量呈负相关的反直觉发现打破早读必赢的默认前提；再复盘跟进计划 22 种模型的官方评估与五轮独立重分析，反驳直接教学支持者关于教育建制派无视证据、合谋打压的叙事，表明分歧根植于对证据标准、站点变异与未测目标的不同判断；接着核查破除迷思文章依赖空口推理以及长期追踪前后矛盾的漏洞，引入高瞻学前追踪（Schweinhart et al., 1986; Schweinhart & Weikart, 1997）作为早期实证警示并如实评析其小样本与利益冲突局限；最后整合 200 余项研究综述（Peterson, 1979）、两项《认知》（*Cognition*）学前儿童玩具实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）、数学准实验（Kapur & Bielaczyc, 2012; Kapur, 2014, 2016）及小学科学变量控制策略（Control-of-Variables Strategy, CVS）长程迁移追踪（Klahr & Nigam, 2004; Dean & Kuhn, 2007），证实直接教学在高效传递目标知识的同时压制好奇心、创造力与延迟迁移，进而论证并行研究成效与副作用对支持教育消费者知情选择的制度价值。",
+      "target": "wiki/concepts/research-methodology/Variable.md"
+    },
+    {
+      "sentence": "亦称显性教学（explicit teaching）或意图性教学（intentional teaching）；遵循一般显性教学原则的实践集合",
+      "target": "wiki/concepts/instruction-pedagogy/Intentional Teaching.md"
+    },
+    {
+      "sentence": "绝大多数教育研究仅以学生对既定知识与技能的掌握程度来证明或证伪干预的即时有效性，只要短期测验分提高即宣布有效，对伴随而来的长程代价漠不关心。",
+      "target": "wiki/concepts/educational-philosophy/Falsification.md"
+    },
+    {
+      "sentence": "DISTAR 共同发明者齐格弗里德·恩格尔曼将 DI 称为实验无可争议的赢家（Engelmann, 2007, pp.",
+      "target": "wiki/concepts/economics/Co-invention.md"
+    },
+    {
+      "sentence": "**以先验推理替代实证检验** 在反驳 DI 难以教好阅读理解（迷思 #2）时，威斯康星大学教授萨拉·塔弗提出“真相 #2：DI 阅读项目已被成功用于教授理解及解码识别”（Tarver, 1998, p.",
+      "target": "wiki/concepts/educational-philosophy/Decodification.md"
+    },
+    {
+      "sentence": "(2011) 模仿倾向与新颖方案抑制** 同样发表于《认知》的另一项学前儿童玩具实验（Buchsbaum, Gopnik, Griffiths, & Shafto, 2011）进一步证实：当实验者扮演教导者角色直接给出指导与示范时，儿童比在其他条件下更可能模仿实验者，但主动探索并提出新颖解决方案的可能性显著降低。",
+      "target": "wiki/concepts/educational-philosophy/Mimesis.md"
+    }
   ]
 }

@@ -15433,6 +15433,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/concepts/competency-and-assessment/Creativity.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
@@ -19311,6 +19312,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/concepts/competency-and-assessment/Creativity.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
@@ -68410,7 +68412,9 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/concepts/competency-and-assessment/Problem Solving.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md",
+        "wiki/concepts/instruction-pedagogy/Task Structure.md",
         "wiki/concepts/learning-science-cognitive-science/Productive Failure.md",
         "wiki/concepts/learning-science-cognitive-science/Unproductive Success.md"
       ],
@@ -68448,6 +68452,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/concepts/competency-and-assessment/Creativity.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
       "title": "Productive failure in learning math"
@@ -84814,6 +84819,15 @@
       "isbn": "",
       "seen_in": [],
       "title": "Science literacy in school and home contexts  Kindergarteners’ science achievement and motivation"
+    },
+    "Manu Kapur, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/competency-and-assessment/Problem Solving.md",
+        "wiki/concepts/instruction-pedagogy/Task Structure.md"
+      ],
+      "title": ""
     },
     "Manuel Castells, 1992": {
       "doi": "",
@@ -102691,6 +102705,14 @@
       ],
       "title": "Teacher Dependent Discourse Patterns: Variations in Student Discourse Roles in an International Baccalaureate School: A Mathematics Focus"
     },
+    "Penelope L. Peterson, 1979": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/competency-and-assessment/Problem Solving.md"
+      ],
+      "title": ""
+    },
     "Penfield et al., 2014": {
       "doi": "",
       "isbn": "",
@@ -103566,6 +103588,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2017_JEC.md",
+        "wiki/concepts/competency-and-assessment/Creativity.md",
+        "wiki/concepts/competency-and-assessment/Problem Solving.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
@@ -118310,7 +118334,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
-        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md",
+        "wiki/concepts/instruction-pedagogy/Discovery Learning.md"
       ],
       "title": "The High/Scope preschool curriculum comparison study through age 23"
     },

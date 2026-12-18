@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-19
-updated: 2026-12-09
+updated: 2026-12-19
 ---
 
 ---
@@ -174,6 +174,9 @@ updated: 2026-12-09
 >
 > > [!axis] 先良构后劣构序列 vs 劣构任务沉浸驱动
 > > 探讨教学应遵循从明确规则到开放探究的线性阶梯，还是以真实[[Wicked Problem|劣构问题]]解决激活深层概念重构。
+> >
+> > - **先良构讲授派** 强调先行提供标准算法与明确规则，以快速提升学生初期在良构任务上的程序解题成功率并控制认知负荷（[[Argument_Lodewyk_2007_EducPsych|Lodewyk, 2007, pp. 311, 324]]）。
+> > - **先复杂探索后讲授派** 援引马努·卡普尔（Manu Kapur, 2014, 2016）与 Kapur and Bielaczyc (2012) 的数学准实验指出，直接教学组虽在初期解决良构问题时表现更佳，却出现[[Unproductive Success|非生产性成功]]，倾向仅产出所授标准解法；先尝试解决复杂数学问题再听讲的[[Productive Failure|生产性失败]]组在解法多样性与深层概念理解任务上最终反超（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 76–78]]）。
 
 > [!warning|limits] 适用局限
 > 任务结构的划分具有相对性与情境依赖性；面对复杂综合课题，良构子任务常嵌套于劣构母任务之中。若脱离教师具体的[[Dialogue in Education|课堂对话]]质量与过程性支架，单纯分析纸面任务文本的结构化程度无法完全解释学生的实际认知参与深度。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 44–45)]]
@@ -209,9 +212,12 @@ updated: 2026-12-09
 > | [[Learner Autonomy]] | 概念 | 自主学习的实质成效取决于具体的任务结构设计，而非表面的学生独坐。 |
 > | [[Advance Organizers]] | 概念 | 良构任务常通过先行组织者提供清晰框架以降低理解难度。 |
 > | [[Scoring Rubrics]] | 概念 | 量规透明度是区分良构任务与劣构任务的关键[[Operationalization\|操作化]]维度。 |
+> | [[Productive Failure]] | 概念 | 先置复杂劣构任务探索再讲授的教学序列，对照先讲授良构任务的深层迁移差异。 |
+> | [[Unproductive Success]] | 概念 | 直接教学在良构任务上取得短期高分却伴随深层概念理解不足的典型副作用。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Lodewyk_2007_EducPsych|Lodewyk (2007)]] — 通过平衡顺序组内实验，系统对比高中生在良构与劣构任务中的学业表现，确立任务结构对认识论信念预测效应的调节机制（pp. 310–324）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 结合课堂教学实证案例批判宏观教学法标签化争端，指出微观任务结构与师生对话质量是超越表面自主与讲授二元对立的决定性机制（pp. 44–45）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018)]] — 援引 Kapur (2014, 2016) 与 Kapur and Bielaczyc (2012) 准实验，对照直接教学组在良构任务上的短期优势与生产性失败组在深层理解上的后期反超（Ch. 3, pp. 76–78）。

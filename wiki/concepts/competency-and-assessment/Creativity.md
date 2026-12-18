@@ -172,7 +172,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 ---
@@ -452,7 +452,7 @@ updated: 2026-12-17
 > > 争论以高频测试与外显指令为主导的教学模式是有利于夯实认知基础，还是压制了学生的自主探索与创造力空间。
 > >
 > > - **可见学习与显性教学倡导者（Hattie, 2009）** 主张教师激活与显性指导能够最大化促进学业成就增长。
-> > - **[[Critical Pedagogy|批判教育学]]立场（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]; [[Argument_Zhao_2017_JEC|Zhao, 2017]]）** 指出以高频测试与外显指令为主导的[[Direct Instruction|直接教学]]模式具有技术官僚主义与生产主义色彩，实质上压缩了学生的自主探索空间并抑制了创造潜能。
+> > - **[[Critical Pedagogy|批判教育学]]与教育副作用立场（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]; [[Argument_Zhao_2017_JEC|Zhao, 2017]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 74–77, 79]]）** 指出以高频测试与外显指令为主导的[[Direct Instruction|直接教学]]模式具有技术官僚主义与生产主义色彩，实质上压缩了学生的自主探索空间并抑制创造潜能；跨研究综述（Peterson, 1979）、学前儿童玩具探索实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）与数学教学实验（Kapur, 2014）均表明，成人显性示范会收窄儿童提出假设与搜寻新异解法的范围，即便长期累积暴露的后果仍有待追踪检验。
 
 ---
 
@@ -574,3 +574,4 @@ updated: 2026-12-17
 > - [[Argument_Naeem_2026_Episteme|Naeem (2026)]] — 界定创造力为[[Epistemic Virtues and Vices|理智美德]]，揭示过度依赖 AI 导致的[[Cognitive Deskilling|去技能化]]风险，提出[[Counterfactual|反事实]]设问与经验图式交织的支架路径。
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 系统批判当代学术体制量化考核与雇佣不稳定对科学创造力的结构性抑制，确立创造力作为支持性生态环境系统涌现属性的宏观理论框架。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 批判强[[Developmental State|发展型国家]]在[[Knowledge-Based Economy|知识经济]]转型中对创造力的技术化理解，揭示统一升学统考刚性对真正创造潜能与发散思维的制度性抑制。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 综合教学法综述（Peterson, 1979）、学前玩具实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）与数学实验，说明[[Direct Instruction|直接教学]]通过收窄假设空间抑制创造力（pp. 74–79）。
