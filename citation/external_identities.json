@@ -13613,6 +13613,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md",
         "wiki/concepts/educational-policy-reform/Global Education Reform Movement.md",
         "wiki/concepts/political-economy-geopolitics/Soft Power.md"
@@ -31508,6 +31509,14 @@
       ],
       "title": ""
     },
+    "Darling-Hammond & Lieberman, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
+    },
     "Darling-Hammond & Rothman, 2011": {
       "doi": "",
       "isbn": "",
@@ -42479,6 +42488,14 @@
       ],
       "title": ""
     },
+    "Figazzolo, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
+    },
     "Figlio, 2018": {
       "datasets": [
         "eef:extending-school-time"
@@ -43612,6 +43629,14 @@
         "wiki/arguments/journal-articles/Politics/Argument_VanDerHeijden_2011_Politics.md",
         "wiki/concepts/political-economy-geopolitics/Institutional Layering.md",
         "wiki/concepts/political-economy-geopolitics/Regulatory Ratchet.md"
+      ],
+      "title": ""
+    },
+    "Florida, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
       ],
       "title": ""
     },
@@ -53658,6 +53683,14 @@
       ],
       "title": "Pädagogische Psychologie des Lehrens und Lernens"
     },
+    "H.-D. Meyer & Benavot, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
+    },
     "H.R. 4875, 2000": {
       "doi": "",
       "isbn": "",
@@ -61870,6 +61903,14 @@
       ],
       "title": ""
     },
+    "HuicongNet, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
+    },
     "Huimin, 2021": {
       "datasets": [
         "metax:S0738"
@@ -65359,7 +65400,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
       "title": "Merit pay in Arkansas  An evaluation of the Cobra Pride Incentive Program in the Fountain Lake School District"
     },
     "Jensen, 2015": {
@@ -65814,6 +65857,14 @@
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
       ],
       "title": "Neural basis of cooperative behavior in biological and artificial intelligence systems"
+    },
+    "Jiang, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
     },
     "Jianhua, 2006": {
       "doi": "",
@@ -74208,14 +74259,6 @@
       ],
       "title": ""
     },
-    "Kristof, 2011": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
-      ],
-      "title": ""
-    },
     "Krockover, 1970": {
       "datasets": [
         "eef:mastery-learning"
@@ -76192,6 +76235,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Involving parents in paired reading with preschoolers  Results from a randomized controlled trial"
+    },
+    "Lamb & Fullarton, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
     },
     "Lamb et al., 2015": {
       "doi": "",
@@ -94597,6 +94648,14 @@
       ],
       "title": ""
     },
+    "NCES, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
+    },
     "NCES, 2007": {
       "doi": "",
       "isbn": "",
@@ -95322,6 +95381,14 @@
       ],
       "title": "National science education standards"
     },
+    "National Research Council, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
+    },
     "National Research Council, 2000": {
       "doi": "",
       "isbn": "",
@@ -95534,6 +95601,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education Review/Argument_McCormick_2012_CER.md"
+      ],
+      "title": ""
+    },
+    "Needham, 1954": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
       ],
       "title": ""
     },
@@ -95791,7 +95866,9 @@
       ],
       "doi": "https://doi.org/10.1177/10634266020100030201",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
       "title": "Maximizing student learning  the effects of a comprehensive school-based program for preventing problem behaviors"
     },
     "Nelson, 2003": {
@@ -96433,6 +96510,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Factorial Interpretive Framework.md"
+      ],
+      "title": ""
+    },
+    "Nicholas Kristof, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
       ],
       "title": ""
     },
@@ -100711,6 +100796,14 @@
       ],
       "title": ""
     },
+    "PISA, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
+    },
     "PISA. ... As Rose, 1999": {
       "doi": "",
       "isbn": "",
@@ -100861,6 +100954,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Industrial and Corporate Change/Argument_Kattel_Mazzucato_2018_ICC.md"
+      ],
+      "title": ""
+    },
+    "Pak, 1974": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
       ],
       "title": ""
     },
@@ -117410,6 +117511,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": "Interview on PISA annual cost in Sydney Morning Herald (Nov 29, 2013)"
@@ -117532,6 +117634,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch06.md"
+      ],
+      "title": ""
+    },
+    "Schmidt, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
       ],
       "title": ""
     },
@@ -119083,6 +119193,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "An evaluation of the federal class size reduction program in Wake County, North Carolina"
+    },
+    "Sean Coughlan, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
     },
     "Searle, 1969": {
       "doi": "",
@@ -146559,6 +146677,14 @@
       "title": "Who’s afraid of the big bad dragon: Why China has the best (and worst) education system in the world"
     },
     "Zhao, 2015a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+      ],
+      "title": ""
+    },
+    "Zhao, 2015b": {
       "doi": "",
       "isbn": "",
       "seen_in": [
