@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -206,3 +206,4 @@ updated: 2026-11-11
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 结合澳大利亚冈斯基 2.0 改革与新西兰教学实践，论证个性化学习作为以个体成长替代传统年龄流水线交付的国家战略演进。
 > - [[Argument_Amos_2022_Springer|Amos (2022)]] — 从全球教育治理与[[Knowledge-Based Economization|知识经济化]]视角，剖析个性化学习修辞如何创造新型教育数据市场与商业技术生态。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 探讨技术融入如何通过增加个性化学习活动释放教师时间，从而赋能针对性个别化辅导。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在 2010 年后美国教育技术数学干预分级中，将采用自适应个性化学习设计的 Carnegie Learning（$d = .03$）与 DreamBox Learning（$d = .11$）归为 ESSA 强证据项目路径之一。

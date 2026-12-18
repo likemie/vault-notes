@@ -4126,6 +4126,8 @@
     "Brosius et al., 2022": "Brosius et al., 2022",
     "Broucker et al. (2017)": "Broucker et al., 2017",
     "Broucker et al., 2017": "Broucker et al., 2017",
+    "Broudy (1988)": "Broudy, 1988",
+    "Broudy, 1988": "Broudy, 1988",
     "Brown & Hesketh (2004)": "Brown & Hesketh, 2004",
     "Brown & Hesketh, 2004": "Brown & Hesketh, 2004",
     "Brown & Kim (2021)": "Brown & Kim, 2021",
@@ -4750,6 +4752,8 @@
     "Cafri et al., 2010": "Cafri et al., 2010",
     "Caglak (2017)": "Caglak, 2017",
     "Caglak, 2017": "Caglak, 2017",
+    "Cahen & Davis (1987)": "Cahen & Davis, 1987",
+    "Cahen & Davis, 1987": "Cahen & Davis, 1987",
     "Cahoon et al. (2022)": "Cahoon et al., 2022",
     "Cahoon et al., 2022": "Cahoon et al., 2022",
     "Cai & Kivistö (2013)": "Cai & Kivistö, 2013",
@@ -6133,6 +6137,7 @@
     "Cohen (1984)": "Cohen, 1984",
     "Cohen (1986)": "Cohen, 1986",
     "Cohen (1988)": "Cohen, 1988",
+    "Cohen (1990)": "Cohen, 1990",
     "Cohen (1992)": "Cohen, 1992",
     "Cohen (1994)": "Cohen, 1994",
     "Cohen (1999)": "Cohen, 1999",
@@ -6166,6 +6171,7 @@
     "Cohen, 1984": "Cohen, 1984",
     "Cohen, 1986": "Cohen, 1986",
     "Cohen, 1988": "Cohen, 1988",
+    "Cohen, 1990": "Cohen, 1990",
     "Cohen, 1992": "Cohen, 1992",
     "Cohen, 1994": "Cohen, 1994",
     "Cohen, 1999": "Cohen, 1999",
@@ -12755,8 +12761,8 @@
     "Hattie & Zierer, 2017": "Hattie & Zierer, 2017",
     "Hattie & Zierer, 2018": "Hattie & Zierer, 2018",
     "Hattie & Zierer, 2019": "Hattie & Zierer, 2019",
+    "Hattie (1986)": "Hattie, 1986",
     "Hattie (1987)": "Hattie, 1987",
-    "Hattie (1992)": "Hattie, 1992",
     "Hattie (1999)": "Hattie, 1999",
     "Hattie (2003)": "Hattie, 2003",
     "Hattie (2006)": "Hattie, 2006",
@@ -12783,8 +12789,8 @@
     "Hattie et al., 2002": "Hattie et al., 2002",
     "Hattie et al., 2003": "Hattie et al., 2003",
     "Hattie et al., 2016": "Hattie et al., 2016",
+    "Hattie, 1986": "Hattie, 1986",
     "Hattie, 1987": "Hattie, 1987",
-    "Hattie, 1992": "Hattie, 1992",
     "Hattie, 1999": "Hattie, 1999",
     "Hattie, 2003": "Hattie, 2003",
     "Hattie, 2006": "Hattie, 2006",
@@ -13227,6 +13233,8 @@
     "Heyard et al., 2022": "Heyard et al., 2022",
     "Heydorn (1980)": "Heydorn, 1980",
     "Heydorn, 1980": "Heydorn, 1980",
+    "Heyneman & Loxley (1983)": "Heyneman & Loxley, 1983",
+    "Heyneman & Loxley, 1983": "Heyneman & Loxley, 1983",
     "Heyneman (1999)": "Heyneman, 1999",
     "Heyneman (2003)": "Heyneman, 2003",
     "Heyneman, 1999": "Heyneman, 1999",
@@ -14700,6 +14708,8 @@
     "Jen Webb, 2003": "Jen Webb, 2003",
     "Jencks (1972)": "Jencks, 1972",
     "Jencks (1988)": "Jencks, 1988",
+    "Jencks et al. (1972)": "Jencks et al., 1972",
+    "Jencks et al., 1972": "Jencks et al., 1972",
     "Jencks, 1972": "Jencks, 1972",
     "Jencks, 1988": "Jencks, 1988",
     "Jenkins (1991)": "Jenkins, 1991",
@@ -14933,14 +14943,12 @@
     "John Flavell, 1976": "John Flavell, 1976",
     "John Gargani (2019)": "John Gargani, 2019",
     "John Gargani, 2019": "John Gargani, 2019",
-    "John Hattie (1992)": "John Hattie, 1992",
     "John Hattie (2003)": "John Hattie, 2003",
     "John Hattie (2005)": "John Hattie, 2005",
     "John Hattie (2008)": "John Hattie, 2008",
     "John Hattie (2009)": "John Hattie, 2009",
     "John Hattie (2010)": "John Hattie, 2010",
     "John Hattie (2011)": "John Hattie, 2011",
-    "John Hattie, 1992": "John Hattie, 1992",
     "John Hattie, 2003": "John Hattie, 2003",
     "John Hattie, 2005": "John Hattie, 2005",
     "John Hattie, 2008": "John Hattie, 2008",
@@ -14999,6 +15007,8 @@
     "Johnson & Sackett, 1998": "Johnson & Sackett, 1998",
     "Johnson & Salas (1991)": "Johnson & Salas, 1991",
     "Johnson & Salas, 1991": "Johnson & Salas, 1991",
+    "Johnson & Zwick (1990)": "Johnson & Zwick, 1990",
+    "Johnson & Zwick, 1990": "Johnson & Zwick, 1990",
     "Johnson (1964)": "Johnson, 1964",
     "Johnson (1974)": "Johnson, 1974",
     "Johnson (1976)": "Johnson, 1976",
@@ -17567,6 +17577,8 @@
     "Lee & Anderson, 2013": "Lee & Anderson, 2013",
     "Lee & Bak (2018)": "Lee & Bak, 2018",
     "Lee & Bak, 2018": "Lee & Bak, 2018",
+    "Lee & Bryk (1989)": "Lee & Bryk, 1989",
+    "Lee & Bryk, 1989": "Lee & Bryk, 1989",
     "Lee & Burkam (2002)": "Lee & Burkam, 2002",
     "Lee & Burkam, 2002": "Lee & Burkam, 2002",
     "Lee & Card (2007)": "Lee & Card, 2007",
@@ -17835,7 +17847,9 @@
     "Levin (2011)": "Levin, 2011",
     "Levin (2012)": "Levin, 2012",
     "Levin (2013)": "Levin, 2013",
+    "Levin et al. (1987)": "Levin et al., 1987",
     "Levin et al. (2007)": "Levin et al., 2007",
+    "Levin et al., 1987": "Levin et al., 1987",
     "Levin et al., 2007": "Levin et al., 2007",
     "Levin, 1982": "Levin, 1982",
     "Levin, 1991": "Levin, 1991",
@@ -21968,6 +21982,8 @@
     "Novakovich & Fournier-Sylvester, 2014": "Novakovich & Fournier-Sylvester, 2014b",
     "Novakovich & Fournier-Sylvester, 2014a": "Novakovich & Fournier-Sylvester, 2014a",
     "Novakovich & Fournier-Sylvester, 2014b": "Novakovich & Fournier-Sylvester, 2014b",
+    "Novick & Jackson (1974)": "Novick & Jackson, 1974",
+    "Novick & Jackson, 1974": "Novick & Jackson, 1974",
     "Novitasri et al. (2022)": "Novitasri et al., 2022",
     "Novitasri et al., 2022": "Novitasri et al., 2022",
     "Novoa & Yariv-Mashal (2014)": "Novoa & Yariv-Mashal, 2014",
@@ -25434,7 +25450,9 @@
     "Rosenshine & Meister, 1994": "Rosenshine & Meister, 1994",
     "Rosenshine & Stevens (1986)": "Rosenshine & Stevens, 1986",
     "Rosenshine & Stevens, 1986": "Rosenshine & Stevens, 1986",
+    "Rosenshine (1979)": "Rosenshine, 1979",
     "Rosenshine (1986)": "Rosenshine, 1986",
+    "Rosenshine, 1979": "Rosenshine, 1979",
     "Rosenshine, 1986": "Rosenshine, 1986",
     "Rosenstreich (2021)": "Rosenstreich, 2021",
     "Rosenstreich, 2021": "Rosenstreich, 2021",
@@ -31103,9 +31121,11 @@
     "Wakefield et al., 1998": "Wakefield et al., 1998",
     "Wakefield, 1961": "Wakefield, 1961",
     "Wakefield, 2020": "Wakefield, 2020",
+    "Walberg (1981)": "Walberg, 1981",
     "Walberg (1982)": "Walberg, 1982",
     "Walberg (1984)": "Walberg, 1984",
     "Walberg (2010)": "Walberg, 2010",
+    "Walberg, 1981": "Walberg, 1981",
     "Walberg, 1982": "Walberg, 1982",
     "Walberg, 1984": "Walberg, 1984",
     "Walberg, 2010": "Walberg, 2010",
@@ -65025,6 +65045,21 @@
       "seen_in": [],
       "title": "Higher education research: Looking beyond new public management"
     },
+    "Broudy, 1988": {
+      "aliases": [
+        "Broudy, 1988",
+        "Broudy (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Broudy, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Brown & Hesketh, 2004": {
       "aliases": [
         "Brown & Hesketh, 2004",
@@ -69690,6 +69725,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Does Hands-on Science Practices Make an Impact on Achievement in Science? A Meta-Analysis."
+    },
+    "Cahen & Davis, 1987": {
+      "aliases": [
+        "Cahen & Davis, 1987",
+        "Cahen & Davis (1987)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cahen & Davis, 1987"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
     },
     "Cahoon et al., 2022": {
       "aliases": [
@@ -79992,6 +80042,21 @@
       ],
       "title": "Statistical power analysis for the behavioral sciences (2nd ed.)"
     },
+    "Cohen, 1990": {
+      "aliases": [
+        "Cohen, 1990",
+        "Cohen (1990)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cohen, 1990"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Cohen, 1992": {
       "aliases": [
         "Cohen, 1992",
@@ -80254,6 +80319,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/concepts/educational-leadership-administration/Extending School Time.md",
         "wiki/facts/us/Coleman Report 1966.md",
         "wiki/theories/sociology-of-education/Refraction Framework.md"
@@ -116605,6 +116671,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md",
         "wiki/concepts/educational-philosophy/Cargo Cult Science.md",
         "wiki/concepts/educational-policy-reform/Global Education Reform Movement.md",
@@ -120607,7 +120674,9 @@
         "Graue et al., 1983"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
       "title": "School-based home instruction and learning: A quantitative synthesis"
     },
     "Graup, 1985": {
@@ -128938,6 +129007,21 @@
       ],
       "title": ""
     },
+    "Hattie, 1986": {
+      "aliases": [
+        "Hattie, 1986",
+        "Hattie (1986)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hattie, 1986"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Hattie, 1987": {
       "aliases": [
         "Hattie, 1987",
@@ -128949,30 +129033,13 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/persons/denmark/Klaus Nielsen.md",
         "wiki/persons/new-zealand/John Hattie.md",
         "wiki/persons/us/B. F. Skinner.md",
         "wiki/persons/us/Robert Glaser.md",
         "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
-      ],
-      "title": ""
-    },
-    "Hattie, 1992": {
-      "aliases": [
-        "Hattie, 1992",
-        "Hattie (1992)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Hattie, 1992"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
-        "wiki/methods/quantitative/Meta-meta-analysis.md",
-        "wiki/persons/new-zealand/John Hattie.md",
-        "wiki/theories/learning-science-cognitive-science/Walberg's Educational Productivity Model.md"
       ],
       "title": ""
     },
@@ -130373,6 +130440,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
@@ -132454,6 +132522,21 @@
         "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
       ],
       "title": "Ungleichheit für alle"
+    },
+    "Heyneman & Loxley, 1983": {
+      "aliases": [
+        "Heyneman & Loxley, 1983",
+        "Heyneman & Loxley (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Heyneman & Loxley, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
     },
     "Heyneman, 1999": {
       "aliases": [
@@ -143297,6 +143380,21 @@
       ],
       "title": ""
     },
+    "Jencks et al., 1972": {
+      "aliases": [
+        "Jencks et al., 1972",
+        "Jencks et al. (1972)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jencks et al., 1972"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Jencks, 1972": {
       "aliases": [
         "Jencks, 1972",
@@ -144923,21 +145021,6 @@
       ],
       "title": ""
     },
-    "John Hattie, 1992": {
-      "aliases": [
-        "John Hattie, 1992",
-        "John Hattie (1992)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "John Hattie, 1992"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Individualised Instruction.md"
-      ],
-      "title": ""
-    },
     "John Hattie, 2003": {
       "aliases": [
         "John Hattie, 2003",
@@ -145421,6 +145504,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Brainstorming.md"
+      ],
+      "title": ""
+    },
+    "Johnson & Zwick, 1990": {
+      "aliases": [
+        "Johnson & Zwick, 1990",
+        "Johnson & Zwick (1990)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Johnson & Zwick, 1990"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
       "title": ""
     },
@@ -164259,6 +164357,21 @@
       "seen_in": [],
       "title": "A Meta-Analysis of Feedback Effects on Academic Achievement"
     },
+    "Lee & Bryk, 1989": {
+      "aliases": [
+        "Lee & Bryk, 1989",
+        "Lee & Bryk (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lee & Bryk, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Lee & Burkam, 2002": {
       "aliases": [
         "Lee & Burkam, 2002",
@@ -166102,6 +166215,21 @@
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
       ],
       "title": "What to do about educational research's credibility gaps?"
+    },
+    "Levin et al., 1987": {
+      "aliases": [
+        "Levin et al., 1987",
+        "Levin et al. (1987)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Levin et al., 1987"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
     },
     "Levin et al., 2007": {
       "aliases": [
@@ -196555,6 +196683,21 @@
       "seen_in": [],
       "title": "The impact of social media practices on learning outcomes in higher education: A meta-analysis"
     },
+    "Novick & Jackson, 1974": {
+      "aliases": [
+        "Novick & Jackson, 1974",
+        "Novick & Jackson (1974)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Novick & Jackson, 1974"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Novitasri et al., 2022": {
       "aliases": [
         "Novitasri et al., 2022",
@@ -203792,7 +203935,9 @@
         "Paschal et al., 1984"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
       "title": "The effects of homework on learning: A quantitative synthesis"
     },
     "Pascual et al., 2019": {
@@ -222298,6 +222443,21 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md"
       ],
       "title": "Teaching functions"
+    },
+    "Rosenshine, 1979": {
+      "aliases": [
+        "Rosenshine, 1979",
+        "Rosenshine (1979)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rosenshine, 1979"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
     },
     "Rosenshine, 1986": {
       "aliases": [
@@ -263928,6 +264088,21 @@
         "wiki/facts/uk/Ofqual.md"
       ],
       "title": "A-levels: Ofqual's 'Cheating' Algorithm Under Review"
+    },
+    "Walberg, 1981": {
+      "aliases": [
+        "Walberg, 1981",
+        "Walberg (1981)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Walberg, 1981"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
     },
     "Walberg, 1982": {
       "aliases": [

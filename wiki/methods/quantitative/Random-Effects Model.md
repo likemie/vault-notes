@@ -92,13 +92,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-08
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Random-Effects Model
-> 随机效应模型（Random-Effects Model）是[[Meta-analysis|元分析]]中应对初级研究间实质性[[Heterogeneity|异质性]]的标准统计建模[[Paradigm|范式]]。与[[Fixed-Effect Model|固定效应模型]]假定单一恒定真值不同，随机效应模型假定各纳入研究的真实[[Effect Size|效应量]]本身并不相同，而是服从一个具有均值 $\mu$ 与方差 $\tau^2$ 的广义真实效应正态分布。模型将观测变异显式分解为两个独立层次：**“研究内抽样方差”（Within-study variance, $v_i$）** 与 **“[[Between-Study Variance|研究间真实方差]]”（Between-study variance, $\tau^2$）**。通过将 $\tau^2$ 纳入[[Inverse-Variance Weighting|逆方差加权]]分母（$w_i^* = \frac{1}{v_i + \tau^2}$），模型实现了权重再平衡，并将统计推论拓展至包含未来研究的广义“超总体”（Super-population）。[[Argument_Higgins_2016_ROE|(Higgins, 2016, p. 39)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|(Cohen et al., 2011, Ch. 17)]]
+> 随机效应模型（Random-Effects Model）是[[Meta-analysis|元分析]]中应对初级研究间实质性[[Heterogeneity|异质性]]的标准统计建模[[Paradigm|范式]]。与[[Fixed-Effect Model|固定效应模型]]假定单一恒定真值不同，随机效应模型假定各纳入研究的真实[[Effect Size|效应量]]各自不同，服从一个具有均值 $\mu$ 与方差 $\tau^2$ 的广义真实效应正态分布。模型将观测变异显式分解为两个独立层次：**“研究内抽样方差”（Within-study variance, $v_i$）** 与 **“[[Between-Study Variance|研究间真实方差]]”（Between-study variance, $\tau^2$）**。通过将 $\tau^2$ 纳入[[Inverse-Variance Weighting|逆方差加权]]分母（$w_i^* = \frac{1}{v_i + \tau^2}$），模型实现了权重再平衡，并将统计推论拓展至包含未来研究的广义“超总体”（Super-population）。[[Argument_Higgins_2016_ROE|(Higgins, 2016, p. 39)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|(Cohen et al., 2011, Ch. 17)]]
 
 > [!method-scope] 方法范围
 > - **研究对象** 在教学情境、样本群体、干预时长及测量工具上存在合理变异的多中心或多研究实证效应量集合。
@@ -276,3 +276,4 @@ updated: 2026-11-02
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|Cohen, Manion & Morrison (2011, Ch. 17)]] — 系统介绍随机效应模型加权机制、$\tau^2$ 估计方法与[[Prediction Interval|预测区间]]解读规程。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009, p. 95)]] — 援引 Hattie 在课外活动中对随机效应模型导致[[Effect Size|效应量]]虚增的论述，批判宏观二阶综合在模型选择与研究质量审查上的随意性与双重标准。
 > - [[Argument_Hattie_2010_NZJES|Hattie (2010, p. 88)]] — 回应 Snook et al. 批评，辩护[[Meta-analysis|元分析]]处理异质性与质量控制的方法论权能，澄清对模型属性与调节变量的报告策略。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在中美中小学数学教育技术干预[[Meta-analysis|元分析]]中依据显著 $Q$ 检验与干预异质性选用随机效应模型（美国合并效应量 $+0.13$ vs. 固定效应 $+0.09$；中国 $+0.39$ vs. $+0.25$）。

@@ -6719,6 +6719,16 @@
     ]
   },
   {
+    "title": "From Status to Contract",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/From Status to Contract.md",
+    "aliases": [
+      "从身份到契约",
+      "身份到契约",
+      "Status to Contract"
+    ]
+  },
+  {
     "title": "Fusion of Horizons",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Fusion of Horizons.md",
@@ -61215,6 +61225,11 @@
     "title": "Argument_Cole_2015_AJE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Cole_2015_AJE.md"
+  },
+  {
+    "title": "Argument_Hattie_1992_AJE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
   },
   {
     "title": "Argument_OConnor_2020_AJLL",

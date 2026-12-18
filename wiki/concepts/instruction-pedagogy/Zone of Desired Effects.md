@@ -122,7 +122,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-16"
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 > [!def] Zone of Desired Effects
@@ -239,7 +239,7 @@ updated: 2026-12-17
 ---
 
 > [!dev-timeline] 概念演变
-> - **1992–2005 年 — 通用连续体与关节点正式确立** [[John Hattie|哈蒂]]早于 1992 年汇总 134 项元分析提出以标准差为单位的“通用连续体”（均值 0.40，标准差 0.13；[[Argument_Higgins_2016_ROE|Higgins, 2016]]），并于 [[Argument_Hattie_2005_ACER|Hattie (2005)]] [[Australian Council for Educational Research|ACER]] 报告首次正式阐发以 $d=0.40$ 关节点评估“相对有效性”的系统模型。
+> - **1992–2005 年 — 通用连续体与关节点正式确立** [[John Hattie|哈蒂]]早于 [[Argument_Hattie_1992_AJE|Hattie (1992)]] 汇总 134 项元分析提出以标准差为单位的“通用连续体”（均值 0.40，标准差 0.13；[[Argument_Higgins_2016_ROE|Higgins, 2016]]），并于 [[Argument_Hattie_2005_ACER|Hattie (2005)]] [[Australian Council for Educational Research|ACER]] 报告首次正式阐发以 $d=0.40$ 关节点评估“相对有效性”的系统模型。
 > - **2009 年 — 铰接点创立与期望效应区定型** [[John Hattie]] 出版《[[Visible Learning|可见的学习]]》，综合 800 余项[[Meta-analysis|元分析]]，正式提出以 $d=0.40$ 为界的期望效应区，将其界定为值得在学校推广的高效教学标准。
 > - **2010–2018 年 — 商业化普及与治理工具化** 伴随 [[Cognition Education|认知教育]]与[[Corwin Press|考文出版社]]运营的 [[Visible Learning Branding and Global Influences|Visible Learningplus]] 项目，期望效应区与[[Barometer of Achievement|成就气压计]]被打包为全球校长认证培训与校本 ROI 审计的标准化评级工具（[[Argument_Eacott_2017_SLM|Eacott, 2017]]）。
 > - **2014–2015 年 — 德语区“合成[[Artefact|人工制品]]”批判与哈蒂学段校准** [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]）系统评述德语区对 $d=0.40$ 铰接点的审视，批评其为“合成人工制品”；克勒（[[Argument_Koller_2014_WhatWorks|Köller, 2014]]）结合德国常模予以有限辩护，赖斯与伯恩哈德（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]）揭示数学问题双因子横跨阈值的编码假象；[[Argument_Hattie_2015_Paideia|Hattie (2015b)]] 在 *[[Paideia]]* 专刊改称 0.40 仅是谈话起点并区分小学与中学年增幅。
@@ -325,6 +325,7 @@ updated: 2026-12-17
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 134 项元分析确立学业成就典型效应基准 $d = 0.40$（$SD = 0.13$），并分解为成熟（$0.10$）、常态教学（$0.14$）与创新（$0.16$）。
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 奠定 $d=0.40$ 关节点“相对有效性”判准的系统阐述，主张高于该阈值的干预方具有超越常规教学的增值意义（pp. 16–19）。
 > - [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] — 结合澳大利亚 NAPLAN 小学与中学自然增幅差异，修正将 $d=0.40$ 视为绝对戒律的解读，将其重新定位为比较讨论的起点。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 确认 1,600 余项元分析均值仍为 $d=0.40$，但警示不可脱离结果广度、干预成本与实施难度机械套用，仅将其作为相对零假设的基准（pp. 13–14）。

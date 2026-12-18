@@ -123,7 +123,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -309,3 +309,4 @@ updated: 2026-12-07
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 阐明科学学利用政策行政切分线构建准实验设计以克服选择偏差，评估早期挫折对长期成就因果影响的规程与局限（pp. 243–245, 248–251）。
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 强调科学学研究必须超越纯描述性关联模型，倡导深度结合计量经济学准实验设计评估资助机制与评审政策改革的实际因果效应。（pp. 5–6）
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 指出准实验、自然实验与双重差分等设计在许多公共政策领域比 RCT 更能有效抽样一般目标总体，却因假设复杂、不利于非专业官僚快速审查而在现行循证教育中遭冷落。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 对比中美数学教育技术研究，发现中国 89%（32/36）的合格研究采用准实验设计（美国为 47/78），并指出准实验因无法排除未测量特征混杂而最高仅能达到 ESSA 中等证据。

@@ -105,7 +105,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -210,7 +210,7 @@ updated: 2026-12-09
 
 > [!dev-timeline] 概念演变历程
 > - **1960–1970 年代 — [[Programmed Instruction|程序教学]]与个别化教学系统（[[Problem Solving Inventory|PSI]]）兴起** [[B. F. Skinner|斯金纳]]的程序教学机与凯勒计划（Keller Plan）风行，试图通过标准小步子教材与自定步调考核实现完全个别化，因抽离了社会人际互动与师生对话而逐渐式微。
-> - **1992–2009 年 — [[Meta-analysis|元分析]]综合的低[[Effect Size|效应量]]量化定性** [[John Hattie|约翰·哈蒂]]（John Hattie, 1992, 2008）综合 134 项元分析指出，个别化教学平均效应量仅为 $d = 0.14$，在 138 项干预中居于垫底梯队，从而在循证政策界确立了“个别化教学投入大而收效微”的主流定调。[[Argument_Higgins_2016_ROE|(Higgins, 2016, p. 42)]]
+> - **1992–2009 年 — [[Meta-analysis|元分析]]综合的低[[Effect Size|效应量]]量化定性** [[John Hattie|约翰·哈蒂]]（[[Argument_Hattie_1992_AJE|Hattie, 1992]], 2008）综合 134 项元分析指出，个别化教学平均效应量仅为 $d = 0.14$，在 138 项干预中居于垫底梯队，从而在循证政策界确立了“个别化教学投入大而收效微”的主流定调。[[Argument_Higgins_2016_ROE|(Higgins, 2016, p. 42)]]
 > - **2006 — [[Peer-Learning Activities|欧盟同伴学习活动]]与芬兰个别化教学处方化** [[EU|欧盟]]委员会通过“[[Open Method of Coordination|开放协调法]]”组织各成员国教育专家前往芬兰考察，将芬兰综合学校面向特殊需求与学业落后学生的早期个别化教学经验，提炼为跨国流通的优质均衡政策处方（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, p. 33]]）。
 > - **2009 年 — 新西兰[[Critical Pedagogy|批判教育学]]者揭示情境与[[Variable|变量]]交互机制** [[Ivan Snook|斯努克]]等学者（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）批判哈蒂割裂变量的做法，基于奥克兰 [[Picking Up the Pace|PACE 项目]]指出个别化教学与[[Class Size|班额]]、教师专业培训深度交织，不能被简单单变量统计所否定。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 102–103)]]
 > - **2014 年 — 德语教学论三分均等构想与六项脚手架拟定** [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 125–127]]）指出个别化教学在哈蒂表层分类中偏低源自跨语境术语界定差异及高实施门槛，援引德国三大改革示范校评估论证其与直接、合作教学保持[[Three Basic Forms of Instruction|教学三种基本形式]]三分均等的可行性，并配套形成性评价、学习地图与学情诊断等六项深层脚手架。
@@ -391,6 +391,7 @@ updated: 2026-12-09
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 5 项元分析指出单纯个别化教学效应仅 $d = 0.14$（程序教学 $0.18$），主因缺乏教师反馈，结合反馈后可达 $0.50$。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 批判性政策审议与案例解构，证明小班额（15人）是个别化微型小组指导的必要条件，抨击单变量元分析割裂交互效应。
 > - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 跨文化教学实证综合，指出个别化教学不等于教师甩包袱；弱势背景学生对显性结构高度依赖，过度开放的个别化反会拉大差距。
 > - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 循证干预[[Meta-meta-analysis|元综合]]评价，归纳个别化教学在纯统计排名中的低效应量（$d = 0.14$），反思自定步调独立学习的局限。

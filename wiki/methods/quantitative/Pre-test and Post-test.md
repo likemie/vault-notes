@@ -65,7 +65,7 @@ related_facts: []
 confidence: high
 status: active
 created: 2026-07-13
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -167,3 +167,4 @@ updated: 2026-12-09
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 在以学生为中心的循证教学改进规程中，将形成性前测把脉起点（第 3 步）与标准化测验评估增值（第 5 步）确立为专业教学反思的[[Chain of Evidence|证据链]]条（p. 35）。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 揭示部分教育元分析在同一汇总中混用组间控制效应量与组内前后测效应量，造成统计口径不可比（p. 119）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 警示极端学业群体缺乏同水平对照时的回归均值偏差，引述 Schagen and Hodgen (2009) 指出前后测相关达 0.8 时回归均值可占低分与中等生差值变异的 20%（p. 247）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在中美中小学数学教育技术[[Meta-analysis|元分析]]中将前后测控制组设计及基线前测等值性设为核心纳入标准，用以剔除缺乏前测对照的弱研究。

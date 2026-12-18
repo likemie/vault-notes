@@ -183,7 +183,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -253,7 +253,7 @@ updated: 2026-12-17
 >   把各元分析报告的平均[[Effect Size\|效应量]]直接放到同一尺度上排序，追求规模与全景排行榜，但不加权、不统一测度、不处理初级研究重叠，也不报告[[Confidence Interval\|置信区间]]。[[Argument_Terhart_2011_JCS\|(Terhart, 2011, Table 1)]]; [[Argument_Wecker_2016_ZfE\|(Wecker et al., 2016)]]
 >
 >   - **1987** Fraser et al. (1987) 综合 226 项元分析，检验[[Walberg's Educational Productivity Model\|教育生产力模型]]。
->   - **1992** Hattie (1992) 汇总其中 134 项元分析，提出以标准差为单位的通用连续体。
+>   - **1992** [[Argument_Hattie_1992_AJE|Hattie (1992)]] 汇总其中 134 项元分析，提出以标准差为单位的通用连续体。
 >   - **2009** Hattie (2009)《[[Visible Learning\|可见的学习]]》扩展至 816 项元分析、52,649 项研究，建立 $d = 0.40$ 的影响气压计。
 >
 > - **1990s–至今** **第二代：规范化伞状二阶元分析**
@@ -547,6 +547,7 @@ updated: 2026-12-17
 ---
 
 > [!evidence-grid] 使用此方法的核心代表研究
+> - **学校教育效应连续体早期综合研究** [[Argument_Hattie_1992_AJE|Hattie (1992)]] 汇总 134 项一阶元分析（7,827 项研究、22,155 个效应量，约 500 万至 1,500 万名学生），首次提出以 $d = 0.40$ 为学校教育典型效应基准（情感结果 $d = 0.22$），并以此比较教师可控课堂过程与家庭社会因素的相对贡献。
 > - **[[Visible Learning]]** Hattie (2009) 综合 800 多项[[Meta-analysis|元分析]]的开创性巨型综合项目。[[Argument_Terhart_2011_JCS|(Terhart, 2011)]]
 > - **Visible Learning 方法论更新与批评回应** [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] 将数据库扩展至 1,600 余项元分析（9.6 万项研究、逾 3 亿名学生、273 项影响因素），取消排名并改按七大领域与三十二个子领域组织，结合 2009–2019 年效应量演变回应七类元分析批评与七类体系批评（pp. 1–25）。
 > - **二阶综合[[Epistemology|认识论]]审计与修补金字塔批判** [[Argument_Terhart_2011_JCS|Terhart (2011)]] 与 [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 对《可见的学习》816 项元分析开展方法学审读与认识论解构，剖析底层文献 10–20 年时滞脱节与质控标准缺位，指出粗放累加导致的经验信息损耗，并论证巨型综合筑起的是需无休止局部修补的庞大金字塔，破除终极圣杯神话。

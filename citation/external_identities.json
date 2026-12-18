@@ -18185,6 +18185,14 @@
       "seen_in": [],
       "title": "Higher education research: Looking beyond new public management"
     },
+    "Broudy, 1988": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Brown & Hesketh, 2004": {
       "doi": "10.1093/acprof:oso/9780199269549.001.0001",
       "isbn": "9780199269549",
@@ -20918,6 +20926,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Does Hands-on Science Practices Make an Impact on Achievement in Science? A Meta-Analysis."
+    },
+    "Cahen & Davis, 1987": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
     },
     "Cahoon et al., 2022": {
       "datasets": [
@@ -27104,6 +27120,14 @@
       ],
       "title": "Statistical power analysis for the behavioral sciences (2nd ed.)"
     },
+    "Cohen, 1990": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Cohen, 1992": {
       "doi": "",
       "isbn": "",
@@ -27261,6 +27285,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/concepts/educational-leadership-administration/Extending School Time.md",
         "wiki/facts/us/Coleman Report 1966.md",
         "wiki/theories/sociology-of-education/Refraction Framework.md"
@@ -48774,6 +48799,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md",
         "wiki/concepts/educational-philosophy/Cargo Cult Science.md",
         "wiki/concepts/educational-policy-reform/Global Education Reform Movement.md",
@@ -51173,7 +51199,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
       "title": "School-based home instruction and learning: A quantitative synthesis"
     },
     "Graup, 1985": {
@@ -56135,27 +56163,25 @@
       ],
       "title": ""
     },
+    "Hattie, 1986": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Hattie, 1987": {
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/persons/denmark/Klaus Nielsen.md",
         "wiki/persons/new-zealand/John Hattie.md",
         "wiki/persons/us/B. F. Skinner.md",
         "wiki/persons/us/Robert Glaser.md",
         "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
-      ],
-      "title": ""
-    },
-    "Hattie, 1992": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
-        "wiki/methods/quantitative/Meta-meta-analysis.md",
-        "wiki/persons/new-zealand/John Hattie.md",
-        "wiki/theories/learning-science-cognitive-science/Walberg's Educational Productivity Model.md"
       ],
       "title": ""
     },
@@ -57011,6 +57037,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
@@ -58223,6 +58250,14 @@
         "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
       ],
       "title": "Ungleichheit für alle"
+    },
+    "Heyneman & Loxley, 1983": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
     },
     "Heyneman, 1999": {
       "doi": "",
@@ -64581,6 +64616,14 @@
       ],
       "title": ""
     },
+    "Jencks et al., 1972": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Jencks, 1972": {
       "doi": "",
       "isbn": "",
@@ -65566,14 +65609,6 @@
       ],
       "title": ""
     },
-    "John Hattie, 1992": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Individualised Instruction.md"
-      ],
-      "title": ""
-    },
     "John Hattie, 2003": {
       "doi": "",
       "isbn": "",
@@ -65845,6 +65880,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Brainstorming.md"
+      ],
+      "title": ""
+    },
+    "Johnson & Zwick, 1990": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
       "title": ""
     },
@@ -77176,6 +77219,14 @@
       "seen_in": [],
       "title": "A Meta-Analysis of Feedback Effects on Academic Achievement"
     },
+    "Lee & Bryk, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Lee & Burkam, 2002": {
       "doi": "",
       "isbn": "9780877667100",
@@ -78308,6 +78359,14 @@
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
       ],
       "title": "What to do about educational research's credibility gaps?"
+    },
+    "Levin et al., 1987": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
     },
     "Levin et al., 2007": {
       "doi": "",
@@ -96467,6 +96526,14 @@
       "seen_in": [],
       "title": "A meta-analysis of the impact of social media on learning outcomes in higher education"
     },
+    "Novick & Jackson, 1974": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
+    },
     "Novitasri et al., 2022": {
       "datasets": [
         "metax:S2150"
@@ -100758,7 +100825,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
       "title": "The effects of homework on learning: A quantitative synthesis"
     },
     "Pascual et al., 2019": {
@@ -111665,6 +111734,14 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md"
       ],
       "title": "Teaching functions"
+    },
+    "Rosenshine, 1979": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
     },
     "Rosenshine, 1986": {
       "doi": "",
@@ -136519,6 +136596,14 @@
         "wiki/facts/uk/Ofqual.md"
       ],
       "title": "A-levels: Ofqual's 'Cheating' Algorithm Under Review"
+    },
+    "Walberg, 1981": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": ""
     },
     "Walberg, 1982": {
       "datasets": [

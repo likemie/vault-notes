@@ -135,7 +135,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 > [!def] Feedback
@@ -548,6 +548,7 @@ updated: 2026-12-17
 >
 > | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.35"><span class="b7"></span></span>0.35 | — | Hedges & Olkin 纠偏标准化均值差 $d$；未加权二阶元综合 | $M = 3$；$E = 146$；$k = 97$；$N = —$ | 干预因素：补救与反馈（Remediation/feedback）对学业成就的促进效应 | $SD = 0.22$ | 同期强化（$M=3, d=1.13$）与[[Mastery Learning\|掌握学习]]（$M=3, d=0.50$）均被归因于反馈机制；表 1 印刷值（$.35$）与正文引述值（$.65$）存在差异 |
 > | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]; Hattie (2009, 2021) | <span class="mx-bar ef-bar" title="SMD 0.73"><span class="b15"></span></span>0.73 | — | 标准化均值差 $d$；未加权二阶元综合 | $M = 23$（五大核心元分析占 $N$ 的 92.4%）；$E = 1,280$；$k = —$；$N = 195,649$ | 干预因素：宏观教学综合中作为顶级影响因素的教学反馈（Feedback）对学业成就的效应 | — | 经 [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]] 逐篇核查，支撑该效应 92.4% 样本量的 4 项一阶元分析严重偏离反馈构念（混入代币糖果强化、教师人际亲和力与动态测验提示），唯一契合的 Kluger & DeNisi 报告 38% 负效应且均值仅 $0.38$；粗放二阶合成掩盖了构念错位与真实异质性；注：早期版本为 $0.79$ |
 
 > [!ref-table]- 其他实证结果（无效应量）
@@ -591,6 +592,7 @@ updated: 2026-12-17
 ---
 
 > [!evidence-grid-a|notitle] 核心研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 综合 134 项元分析提出“大量反馈”为核心处方，论证反馈是区分高效与低效计算机教学及扭转个别化低效的关键机制。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 细读[[John Hattie|哈蒂]]反馈效应依赖的五大核心[[Meta-analysis|元分析]]（占样本 92.4%），实证揭示四项未测量反馈的[[Construct|构念]]混淆，并从[[Technical Rationality|技术理性]]与[[Axel Honneth|霍耐特]][[Recognition Theory|承认理论]]批判其[[Behaviorism|行为主义]]消解[[Intentionality|主体意向性]]的局限。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 专家德尔菲评审确立反馈为中小学实践相关度最高的前 5 项因素之一（$M=4.75$），同时揭示其[[Meta-meta-analysis|二阶元分析]]汇总存在严重的底层提取失误与设计混杂。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区教学质量三大基准维度，将反馈确立为建设性支持的核心支柱，实证辨析针对具体内容的方向性指导与空洞褒贬的本质区别，并阐明检测与形成性反馈联结的增益机制（pp. 33, 35）。

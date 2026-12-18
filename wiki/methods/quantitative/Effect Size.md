@@ -344,3 +344,4 @@ updated: 2026-12-18
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 在评估教育干预时以 $d > 0.40$ 作为过滤发表偏倚低值假阳性的门槛，同时指出单一均值会掩盖效应离散度与“何地、何时、如何起效”的调节线索（p. 18）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 阐释效应量保守折算为额外学习月数的转译逻辑，并剖析年龄衰减、测验敏感度、设计聚类与[[Scaling Up|规模化]]缩水四类效应量失真来源（pp. 245–248）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 汇总 228 项学习策略元分析（均值 $d = 0.53$），证明单一平均效应量掩盖了策略在不同学习阶段的效应分化。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 对比中美数学教育技术干预效应量（$+0.13$ vs. $+0.39$），并以样本量（$N \le 200$ $+0.44$ vs. $N > 1,000$ $+0.17$）与来源（硕士 $+0.46$ vs. 期刊 $+0.28$）揭示小规模研究偏高现象。

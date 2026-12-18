@@ -69,7 +69,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-08-24
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -177,10 +177,12 @@ updated: 2026-12-13
 >
 > | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.22"><span class="b4"></span></span>0.22 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶综合 | $M = —$；$E = 2,269$（关联关系）；$k = —$；$N = —$ | 结果变量：各类教育项目与教学干预对学生情感结果的总体效应 | — | 效应量显著低于学业成就均值（$0.40$）；[[Mastery Learning\|掌握学习]]（$0.69$）与同伴辅导（$0.34$）效应较高，而[[Class Size\|班级规模]]（$-0.09$）与程序教学（$-0.14$）呈微弱负向 |
 > | [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.51"><span class="b10"></span></span>0.51 | [0.17, 0.84] | Cohen's $d$ / 随机效应模型经典逆方差加权 | $M = 6$；$E = 6$；$k = —$；$N = —$（全数据集总 $k = 403$） | 结果变量：[[Cooperative Learning\|合作学习]]对情感行为（Affective Behaviors）的干预效应 | 全集 $Q(22) = 349.48, p < .01, I^2 = 93.70\%, \tau^2 = 0.13$；95% PI 未报告 | 情感行为包含态度、动机与自信心等异质测量，点估计为三类产出中最低；一阶研究集中于土耳其与印尼 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Hattie_1992_AJE\|Hattie (1992)]] — 综合 2,269 项关联确立情感结果二阶基准 $d = 0.22$，其中掌握学习（$0.69$）与同伴辅导（$0.34$）显著高于班级规模（$-0.09$）。
 > - [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] — [[Meta-meta-analysis\|二阶元分析]]，系统综合 6 项一阶[[Meta-analysis\|元分析]]中关于情感产出的实证证据，量化确立[[Cooperative Learning\|合作学习]]对[[Student Attitude\|学生态度]]、内在动机与自信心的中等促进效应（$ES = 0.51$），并揭示学科[[Task Structure\|任务结构]]对情感效应的显著调节作用。
 > - [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] — [[Meta-analysis\|元分析]]在严格控制基线等效前提下，检验生成式 AI 对大学生情感动机状态（AMS）的促进效应（$g^+ = 0.617$），表明无评判压力的人机交互能有效缓解求助焦虑并显著强化非认知维度的积极学习动力。
