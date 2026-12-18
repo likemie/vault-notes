@@ -50,7 +50,7 @@ related_facts:
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 ---
@@ -130,7 +130,7 @@ updated: 2026-12-17
 > - **1790 — 康德确立主体先验[[Paradigm|范式]]** 康德在《判断力批判》中区分数学崇高与力学崇高，使崇高脱离感性形式而归于主体的道德自由觉醒。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 32–34)]]
 > - **1793 — 席勒优雅与尊严的融合** 席勒发表《论优美与尊严》，将崇高与面对痛苦时彰显道德意志的尊严相联，构想美与崇高的辩证结合。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 43–44)]]
 > - **1802–1805 — 谢林哲学中的美崇互含** 谢林在《[[Philosophy of Art|艺术哲学]]》中将[[The Absolute|绝对者]]形容为“深不见底的空虚”（*bodenlose Leere*），指出美映照井然有序的宇宙，崇高令人直面混沌却须保有一丝美的秩序，美亦须蕴含崇高而隐隐令人敬畏惊悚的一面（承继[[Aristotle|亚里士多德]][[Catharsis|净化说]]，并呼应里尔克“美无非是恐怖的开端”）。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 78)]]
-> - **1818 — [[Arthur Schopenhauer|叔本华]]意志挣脱论** 叔本华指出崇高依赖主体有意识地挣脱意志威胁，暴露出无意志审美预设的内在张力。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 123)]]
+> - **1818 — [[Arthur Schopenhauer|叔本华]]意志挣脱论** 叔本华将崇高纳入意志形而上学，与康德借理性尊严化解恐惧不同，主张面对威胁意志自我延续的境遇时，主体须清醒而猛烈地挣脱危险感（即借意志之力克服意志本身）方能赢取纯粹认知，与“无需挣扎的认知”（美）相对，暴露出其“审美彻底无意志”预设的内在张力。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 123)]]
 > - **1830s — [[Georg Wilhelm Friedrich Hegel|黑格尔]]象征型艺术界定** 黑格尔在《美学讲演录》中将古代东方象征型艺术界定为追寻精神理念的崇高表达。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 98)]]
 > - **1830–1837 — 黑格尔学派的美崇丑重构** [[Christian Hermann Weisse|克里斯蒂安·赫尔曼·魏塞]]（Christian Hermann Weisse, 1830）将美视作崇高与丑的共同根基，把崇高界定为美向善与真的过渡，丑则标志从崇高向喜剧的过渡；弗里德里希·特奥多尔·菲舍尔（Friedrich Theodor Vischer, 1837）不同于康德与席勒将崇高视作与美并列的概念，主张崇高与喜剧同属美的显现形态。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 106, 230 n.30)]]
 
@@ -155,7 +155,7 @@ updated: 2026-12-17
 > | [[Friedrich Schiller]] | 人物 | 在《论优美与尊严》中将崇高融于尊严范畴，推进美与崇高的调和。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 43–44)]] |
 > | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 论证崇高显现混沌而仍存秩序痕迹，美与崇高内在互含。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 78)]] |
 > | [[Georg Wilhelm Friedrich Hegel]] | 人物 | 批评康德数学崇高，将古代东方象征型艺术定性为崇高的历史载体。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, p. 33)]]; [[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 98)]] |
-> | [[Arthur Schopenhauer]] | 人物 | 将崇高界定为主动挣脱意志威胁以赢得纯认知，凸显美学预设的内在矛盾。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, p. 123)]] |
+> | [[Arthur Schopenhauer]] | 人物 | 将崇高界定为清醒而猛烈地挣脱意志威胁以赢取纯粹认知，暴露出无意志审美预设的内在矛盾。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, p. 123)]] |
 
 ---
 

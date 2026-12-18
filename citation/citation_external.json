@@ -34147,8 +34147,6 @@
     "施奈德, 2022": "施奈德, 2022",
     "施特雷克与希伦 (2005)": "施特雷克与希伦, 2005",
     "施特雷克与希伦, 2005": "施特雷克与希伦, 2005",
-    "早期 (1912)": "早期, 1912",
-    "早期, 1912": "早期, 1912",
     "昆士兰 (2013)": "昆士兰, 2013",
     "昆士兰, 2013": "昆士兰, 2013",
     "是由 (2009)": "是由, 2009",
@@ -127542,7 +127540,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Aestheticism.md",
         "wiki/concepts/educational-philosophy/Ersatz Religion.md",
         "wiki/persons/germany/Arthur Schopenhauer.md",
         "wiki/theories/educational-philosophy/Schopenhauer's Aesthetics.md"
@@ -148999,7 +148996,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Aestheticism.md",
         "wiki/concepts/educational-philosophy/Principium Individuationis.md",
         "wiki/concepts/educational-philosophy/Principle of Sufficient Reason.md",
         "wiki/concepts/educational-philosophy/The Interesting.md",
@@ -286572,21 +286568,6 @@
       "seen_in": [
         "wiki/persons/germany/Wolfgang Streeck.md",
         "wiki/theories/political-economy-geopolitics/Theory of Gradual Institutional Change.md"
-      ],
-      "title": ""
-    },
-    "早期, 1912": {
-      "aliases": [
-        "早期, 1912",
-        "早期 (1912)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "早期, 1912"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Aestheticism.md"
       ],
       "title": ""
     },

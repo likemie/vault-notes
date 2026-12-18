@@ -123,7 +123,7 @@ related_facts:
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 ---
@@ -210,11 +210,11 @@ updated: 2026-12-17
 
 ---
 
-> [!concept-proposition] 命题五｜[[Arthur Schopenhauer|叔本华]]以盲目意志形而上学与个人主义转向开启了对德国唯心论哲学美学传统的怀疑论拆解
-> **唯心论传统的三重逆转** 尽管《作为意志和表象的世界》首版问世早于[[Hegel's Aesthetics|黑格尔美学]]讲演，叔本华已在哲学美学中从共同体、认识论与实践维度全面逆转德国唯心论传统。
+> [!concept-proposition] 命题五｜[[Arthur Schopenhauer|叔本华]]以盲目意志形而上学与个人主义转向开启了对德国唯心主义哲学美学传统的怀疑论拆解
+> **唯心主义传统的三重背离** 尽管《作为意志和表象的世界》首版问世早于[[Hegel's Aesthetics|黑格尔美学]]讲演，叔本华已在哲学美学中从共同体、认识论与实践维度全面逆转德国唯心主义传统。
 
 > [!claim] Hammermeister, K.
-> **从共同体参与转向避世[[Ersatz Religion|替代性宗教]]** 叔本华将审美体验从康德与黑格尔的共同体视野剥离为孤立个体的救赎安慰，一方面宣称脱离[[Principle of Sufficient Reason|充足理由律]]的艺术静观能直觉柏拉图理念并赋予音乐直接表达意志的最高位阶，另一方面又以意志工具论贬低理性与知性，使审美沦为逃离现实的[[Aestheticism|唯美主义]]避难所与替代性宗教，影响远胜学术哲学界而深植现代艺术创作。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–113, 118–127)]]
+> **从共同体参与转向避世[[Ersatz Religion|替代性宗教]]** 叔本华将审美体验从康德与黑格尔的共同体视野剥离为孤立个体的私人慰藉，一方面宣称独立于[[Principle of Sufficient Reason|充足理由律]]之外的艺术静观能直达柏拉图理念并赋予音乐直接客体化意志的最高位阶，另一方面又以意志工具论贬低理性与知性，从而在反理性形而上学与认知主义美学之间陷入认知官能空白的僵局；其个人主义转向将主观体验置于艺术作品之上，使审美沦为逃离现实的[[Aestheticism|唯美主义]]避难所与替代性宗教，在学术哲学界长期孤悬一隅，对现代艺术创作却影响至深。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–113, 118–127)]]
 
 ---
 
@@ -273,7 +273,7 @@ updated: 2026-12-17
 > - **1795 — 历史化与人类学转向** [[Friedrich Schiller|席勒]]在《[[Aesthetic Education|审美教育]]书简》中批判康德美学的主观与非历史局限，引入历史维度、[[Schiller's Theory of Drives|冲动学说]]与[[Play Drive|游戏冲动]]，将美学重塑为应对现代性分裂与通向道德共同体的中介桥梁，开启从先验唯心论向[[Georg Wilhelm Friedrich Hegel|黑格尔]]客观唯心论的过渡。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 42–44, 51–54)]]
 > - **1800–1807 — 浪漫派美学与认识论中心主义** 谢林在《先验唯心论体系》（1800）中以[[Aesthetic Intuition|审美直观]]确立艺术高于概念哲学的地位，随后在《艺术哲学》（1802–1805）转向[[Neoplatonic Aesthetics|新柏拉图主义]]，将艺术品界定为永恒理念的感官映象并交由哲学阐释；浪漫派将艺术认识论功能绝对化的范式深远启发了海德格尔与阿多诺，并引发黑格尔对哲学地位的反转。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–66, 74–86)]]
 > - **1817–1835 — 绝对精神体系与历史化转向** [[Georg Wilhelm Friedrich Hegel|黑格尔]]在《哲学科学百科全书》与《美学讲演录》中将美界定为理念的感性显现，把艺术安置在[[Absolute Spirit|绝对精神]]的初级环节，反转浪漫派“艺术高于哲学”的秩序，并以历史三阶段与媒介谱系启发了现代艺术史学科。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 87–95, 97–103)]]
-> - **1818 — 唯意志论逆转与唯美主义先声** [[Arthur Schopenhauer|阿图尔·叔本华]]（Arthur Schopenhauer）在《作为意志和表象的世界》中以非理性盲目意志取代理性本原，将艺术静观界定为短暂摆脱[[Principium Individuationis|个体化原理]]痛苦与直觉理念的安慰通道，并把音乐置于艺术顶端，由此开启对唯心论美学的怀疑论拆解与避世转向。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–127)]]
+> - **1818 — 唯意志论逆转与唯美主义先声** [[Arthur Schopenhauer|阿图尔·叔本华]]（Arthur Schopenhauer）在《作为意志和表象的世界》中以非理性盲目意志取代理性本原，将艺术静观界定为短暂摆脱[[Principium Individuationis|个体化原理]]痛苦与观照理念的慰藉通道，并把跳过理念直接显现意志的音乐推至艺术顶端，由此开启对德国唯心主义美学的怀疑论拆解与避世转向。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–127)]]
 > - **1843–1889 — 反唯心论的存在论降格与哲学审美化** 克尔凯郭尔在《非此即彼》等著述中越过唯心论回到 *aisthesis*，将审美生活定位于须由伦理扬弃的初级阶段；[[Friedrich Nietzsche|尼采]]则从《悲剧的诞生》与实证主义批判走向 1880 年代的应用生理学与全面哲学审美化，将美学推上取代形而上学的第一哲学位置。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 128–150)]]
 > - **1920s–1944 — 新康德主义符号美学复兴** [[Ernst Cassirer|卡西尔]]以[[Animal Symbolicum|符号动物]]重铸康德艺术自律原则，在《人论》（1944）及文化科学研究院演讲中提出艺术对现实的集中强化与形式净化，但面临非历史性与纯形式真理连接困境。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–158)]]
 > - **1930s–1963 — 马克思主义现实主义美学体系化** [[Georg Lukács|卢卡奇]]在《审美的特性》（1963）等著述中以[[Typicality|典型性]]、党性与理性[[Catharsis|卡塔西斯]]重构[[Mimesis|摹仿]]论，试图通过艺术克服现代[[Alienation|异化]]，却因外部理论认知特权引发艺术自主性悖论。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160–169)]]
