@@ -63,7 +63,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-09-05
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 > [!def] Blended Learning
@@ -246,3 +246,4 @@ updated: 2026-12-16
 > - [[Argument_Zhao_2025_JIntell|Zhao et al. (2025)]] — 在生成式 AI 促进学生[[Higher-Order Thinking Skills|高阶思维]]的[[Meta-analysis|元分析]]中，将混合式学习作为核心教学模式调节[[Variable|变量]]（$k = 22, g = 0.525, p < 0.001$），实证确证了双轨探究环境在激发学生逻辑排错与反思评估中的稳健促学价值，促学效果显著超越传统讲授式课堂。
 > - [[Argument_Du_Yuan_2026_AIS|Du and Yuan (2026)]] — 将混合学习拓展为人机混合认知与关系性主体性协同的新范式，论证线下面对面研讨在注入[[Epistemic Friction|认知摩擦]]与防范算法依赖中的战略价值。
 > - [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] — 揭示职业教育在开发混合式教学与工控仿真课程中，因各州人事考核仍沿用纯讲授课时标准而面临的教师工时与体制瓶颈（p. 10）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 收录美国混合教材与自适应软件 MATHia 的 Carnegie Learning 高中代数（ESSA 强证据，$d = .03$）及 Time to Know 混合教学（有前景证据，$d = .31$）。

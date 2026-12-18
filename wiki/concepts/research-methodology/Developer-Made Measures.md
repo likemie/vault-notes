@@ -64,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-03
+updated: 2026-12-18
 ---
 
 ---
@@ -169,3 +169,4 @@ updated: 2026-11-03
 > - [[Evidence Standards]] — 法定因果证据分级标准主条目，阐述结局测量独立性在判定 [[Every Student Succeeds Act\|ESSA]] 强/中证据中的红线地位。
 > - [[Replication in Education Research]] — 教育研究复现危机条目，分析自编测验、小样本与开发者自评三者如何共同驱动非复现性。
 > - [[Evaluator Independence]] — 评估者独立性主条目，剖析第三方评估与独立测量的防火墙隔离机制。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在中美教育技术数学干预元分析中排除不公平与偏袒实验组的自编测验，对比美国（75 项标准化 vs. 3 项自编）与中国大陆（35 项广义标准化 vs. 1 项自编）的测量工具分布，并指出地方统考缺乏常模参照与测验等值的局限。

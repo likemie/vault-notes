@@ -123,7 +123,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-09-13
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -397,6 +397,7 @@ updated: 2026-12-08
 > | [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022, p. 155)]] | 国际 15 个网络证据门户（5 个项目类、10 个策略类；Gough & White, 2018） | 跨门户方法学标准内容普查 | 各类门户采纳系统综述或 1–2 项单兵研究的比例 | 40.0%（6/15）采用系统综述；33.3%（5/15）且占项目类门户的 100%（5/5）仅依据 1–2 项研究 | — | 横断面门户样本调查，揭示项目类门户普遍存在低标准定性有效风险 |
 > | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019, pp. 22–26)]] | [[Evidence for ESSA]] 平台 K–12 阅读与数学干预研究库 | 依据 ESSA 法定四级标准与五大硬约束的系统筛查 | 符合 Tier 1–3 标准的原始研究筛选通过率 | 严苛方法学准入过滤掉 90% 以上低质研究 | — | 仅限 K–12 阅读与数学项目库，反映严格门槛对自编测验与短期研究的淘汰力度 |
 > | [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024, pp. 174–177)]] | 美国特大型城市学区三年 2.88 亿美元 [[Title I of the Elementary and Secondary Education Act\|Title I]] 联邦资金（129 项检索词） | 联邦资金逐笔审计与跨四大证据库综合比对 | ESSA 法定单项合格标准 vs 全量证据综合积极支持率 | 法定单项标准合规率达 95%–99%；全量证据综合积极或多半积极支持率骤降至 49%–58% | — | 单一特大型学区案例，揭示法定单项门槛与全量证据综合评价之间的断崖落差 |
+> | [[Argument_Xie_2021_ECNUROE\|Xie (2021)]] | 2010 年以来中美 K–12 教育技术数学干预项目（美国 6 项、中国大陆 6 项） | 依据 [[Evidence for ESSA]] 三级标准（强证据 / 中等证据 / 有前景）进行项目分级 | 达到 ESSA 强证据、中等证据与有前景等级的项目数量 | 美国 4 项强证据、2 项有前景；中国大陆仅 [[Rural Education Action Program\|REAP]] 1 项强证据，其余 5 项为中等证据 | — | 仅纳入 2010 年后评估项目；准实验因无法排除未测量特征偏差而不能获评强证据 |
 
 ---
 
@@ -437,3 +438,4 @@ updated: 2026-12-08
 > - [[Argument_Burns_Schuller_2022_BrokerageAgencies|Burns and Schuller (2022)]] — 考证全球教育中介机构在因果金标准派与多[[Meta-meta-analysis|元综合]]派之间的分化，分析[[Cumulative Knowledge Base|累积性知识库]]建构的制度障碍。
 > - [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs et al. (2022)]] — Mark Schneider 论述 IES 推行的 SEER 九大卓越标准，将证据评价拓展至构件解构、成本核算、通用测量与教育公平（pp. 206–209）。
 > - [[Argument_Ginsberg_2024_EducPolicy|Ginsberg et al. (2024)]] — 审计大型城市学区 2.88 亿美元 Title I 资金，量化证实法定单项门槛（95%–99%）与全量综合标准（49%–58%）的巨大落差（pp. 174–178）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 运用 Evidence for ESSA 标准对 2010 年后中美教育技术数学干预项目进行跨国证据分级，对比强证据项目存量（美国 4 项 vs. 中国大陆 1 项）。

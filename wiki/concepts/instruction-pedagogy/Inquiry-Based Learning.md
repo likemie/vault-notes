@@ -124,7 +124,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 > [!def] Inquiry-Based Learning
@@ -374,4 +374,5 @@ updated: 2026-12-17
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，报告探究学习二阶效应量 $d = 0.33$，指出其激发好奇心与质疑精神的优势，以及缺乏先备知识支持时事实知识建构的局限性（pp. 31, 33–34）。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 基于美国巴尔的摩郡公立学校 STAT 技术整合项目五年 1,162 次[[Classroom Observation|课堂观察]]，发现探究式学习与项目式学习出现频率偏低，提出州与学区课程标准覆盖要求对高耗时高阶策略构成实践上限（pp. 118–119）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 报告探究式教学平均效应量为 $d = 0.31$，指出此类高阶策略须待学生建立充分的表层知识结构后方能有效发挥作用。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在 2010 年后中美教育技术数学干预分级中，收录美国 eMINTS 探究式专业发展项目（ESSA 强证据，$d = .15$）与中国大陆计算机辅助探究学习（ESSA 中等证据，$d = .44$）。
 

@@ -72,7 +72,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-08-25
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 > [!def] Concept Mapping
@@ -320,3 +320,4 @@ updated: 2026-12-17
 > - Nesbit and Adesope (2006) — 55 项实证元分析，确立概念图对知识保持（$d = 0.60$）与知识迁移（$d = 0.46$）的稳健促学效应（pp. 415–420）。
 > - Novak and Gowin (1984) — 概念图开创性专著，确立概念图的命题语法、层级拓扑与基于交叉连接的四维评分标准（pp. 15–18）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在明确[[Success Criteria|成功标准]]阶段综合 9 项元分析（$d = 0.64$），指出教师直接提供概念图效应极低，师生合作绘制更能凸显高阶关系并启动自我调节。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 收录中国大陆博客与概念图辅助合作学习数学干预（Dai, 2011；ESSA 中等证据，$d = .61$），展示教师搭建主干、小组课后补全与博客互评的操作路径及单校两班样本的外部效度局限。

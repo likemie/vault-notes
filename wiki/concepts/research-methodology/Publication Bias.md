@@ -89,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 > [!def] Publication Bias
@@ -253,3 +253,4 @@ updated: 2026-12-09
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出期刊偏好显著正向结果导致教育元分析易产生假阳性，主张建立研究预注册库并以 $d > 0.40$ 过滤噪声（pp. 47–48）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 承认文件抽屉问题是《[[Visible Learning|可见的学习]]》将显著门槛设在 $d > 0.40$ 以过滤假阳性的重要原因，并呼吁建立类似医学界的全球教育研究预注册库（p. 18）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 援引 Polanin et al. (2016) 指出教育与心理学元分析中已发表与未发表研究的典型发表偏倚约为 0.18（95% CI 0.10–0.25），说明文件抽屉问题会推高公开综合效应量（p. 240）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 指出中美教育技术干预研究均存在小效应或零结果难以发表的偏倚问题，建议政府或第三方机构建立公开数据库收录无显著差异的评估结果。

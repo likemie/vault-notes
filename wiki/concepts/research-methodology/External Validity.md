@@ -84,7 +84,7 @@ related_persons:
   - "[[Egon G. Guba]]"
 status: active
 created: 2026-05-31
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -249,3 +249,4 @@ updated: 2026-12-09
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 综合卡特赖特与迪顿因果推论批判，论证脱离机制理论时 RCT 与元分析均无法克服便利抽样偏倚与归纳外推谬误。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以田纳西 STAR 项目与加州 1996 年全州缩班政策对比，揭示选校偏倚、随机化破坏与师资质量稀释对外推效度的制约。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 对比美国 WWC 外部效度宣称与英国 EEF 工具包“过去有效”定位，指出教育缺乏重复研究与反事实演变限制直接外推。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 指出中国大陆 36 项合格教育技术数学干预研究中有 29 项（及全部 5 项中等证据项目）仅取单校两班样本，且 83% 为不超过 200 人的小样本研究，跨校跨师外部效度尚待大样本验证。

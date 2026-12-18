@@ -42,7 +42,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-08
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -83,7 +83,7 @@ updated: 2026-12-15
 > - **传统规模化模型的衰减困境** [[Richard Elmore|理查德·埃尔莫尔]]（Elmore, 1996）归纳的四种传统教育规模化路径——包括“逐步增补核心团队成员”“单点突破后直接外推”“试点学校复制”以及“独立研发后推广”——在脱离初期强力资源支持或进入异质学校后，均普遍出现效能衰减或难以持续的问题。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 38–39)]]
 > - **变革幅度与教师信念张力** 变革幅度越细微、越不违背教师既有教育价值观，规模化成功概率越高；反之，要求教师全盘弃用原有经验、按统一脚本授课的“推倒重来”式变革，往往在课堂深层结构中遭遇强烈抵制。
 > - **本地改编与所有权认同** 允许一线教师借助[[Wiggle Tool|微调工具]]（Wiggle Tool）或本土化工作坊改写方案术语与实施细节，能够借助[[IKEA Effect|宜家效应]]激发实践者的所有权认同，进而转化为更高的执行稳定性与成效保真度。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 28, 40)]]
-> - **规模化效应衰减与效能阶段前置识别** 教育干预在从受控小规模效能试验走向常态大规模推广时，效应量普遍呈下降趋势（Wigelsworth et al., 2016；Cheung & Slavin, 2015）；因此须先在效能阶段识别关键实施影响因素，在自然情境中允许适度调适的同时持续监测保真度（Lendrum & Humphrey, 2012；[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, p. 244]]）。
+> - **规模化效应衰减与效能阶段前置识别** 教育干预在从受控小规模效能试验走向常态大规模推广时，效应量普遍呈下降趋势（Wigelsworth et al., 2016；Cheung & Slavin, 2015）；因此须先在效能阶段识别关键实施影响因素，在自然情境中允许适度调适的同时持续监测保真度（Lendrum & Humphrey, 2012；[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, p. 244]]）。中美教育技术数学干预元分析亦印证了这一规律：中国大陆 200 人以下小样本平均效应量高达 +0.44，而千人以上大样本回落至 +0.17；且 5 个中等证据项目因缺少正式名称、专职推广机构与多点大样本检验，尚不具备规模化复制条件，唯有 [[Rural Education Action Program|REAP]] 补救辅导项目凭借四项 RCT 强证据与免师资培训设计具备规模化资助资格。[[Argument_Xie_2021_ECNUROE|(Xie, 2021)]]
 > - **改革枢纽型国际学校的溢出与公平困境** 发展中国家常通过公私合作设立少数国际标准示范校，预期其依托师资级联培训溢出并规模化至全国；然而印度尼西亚 1,339 所试点校无一证成全部质量标准且 88% 生源集中于中高收入阶层（最终被裁定违宪），哈萨克斯坦与蒙古同类项目亦缺乏全国扩散的实证证据（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 600–602, 605]]）。
 
 > [!warning] 实施局限与边界条件
@@ -108,3 +108,4 @@ updated: 2026-12-15
 > - [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] — 辨析规模化定义争议，整合 Elmore (1996) 传统模型批评，并提出“变革幅度 × 传播机制”[[Analytic Framework|分析框架]]与元适应规模化路径（pp. 38–40）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 援引 Wigelsworth et al. (2016) 与 Cheung and Slavin (2015) 警示干预规模化推广中的效应衰减规律，主张在效能阶段前置识别关键实施因素（p. 244）。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 剖析印尼、哈萨克斯坦与蒙古通过国际标准示范校推动全国改革溢出与规模化的政策设计，揭示其公平代价与实证缺口（pp. 600–602, 605）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 揭示中国大陆小样本教育技术研究（+0.44）向大样本（+0.17）过渡时的效应衰减，并对比中美达到 ESSA 规模化资助门槛的强证据项目供给（4 项 vs. 1 项）。

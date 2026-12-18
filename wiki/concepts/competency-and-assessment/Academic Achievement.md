@@ -236,7 +236,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-15
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -642,3 +642,4 @@ updated: 2026-12-17
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 121–124)]] — 批评《可见的学习》过度聚焦认知学习进步并边缘化情感、社会与民主学习，区分学业成效实态值与潜在教学空间。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出教育学已积累逾 1,500 项聚焦学业成就的一级元分析，但结果指标过于单一，尚待整合动机、情绪、健康与[[Student Engagement|学习投入]]等多元结果（pp. 45–46, 50）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 整合 228 项元分析（301 项效应汇总、18,956 项研究）评估各类学习策略对学业成就的总体影响（$d = 0.53$），并确立先备学业成就（$d = 0.77$）与分阶段策略适配对后续成就的决定作用。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 对比中美教育技术项目对 K–12 数学学业成就的元分析效应（$+0.13$ vs. $+0.39$），揭示中国大陆地方统考在常模参照与测验等值上的局限对效应估计的影响。
