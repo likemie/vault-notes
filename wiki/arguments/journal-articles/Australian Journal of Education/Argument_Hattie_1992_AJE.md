@@ -7,10 +7,10 @@ title: "Argument_Hattie_1992_AJE"
 argument_key: "Argument_Hattie_1992_AJE"
 argument_display_title: "Measuring the effects of schooling"
 argument_kind: "journal-article"
-argument_related_count: 42
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 51
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 authors:
   - "[[John Hattie|Hattie, J.]]"
 source_language: en

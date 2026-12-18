@@ -6721,6 +6721,16 @@
     ]
   },
   {
+    "title": "Free-spirited Education",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Free-spirited Education.md",
+    "aliases": [
+      "率性教育",
+      "率性教学",
+      "率性学校"
+    ]
+  },
+  {
     "title": "Freedom in Appearance",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Freedom in Appearance.md",
@@ -32625,7 +32635,6 @@
     "type": "method",
     "path": "wiki/methods/quantitative/Hedges' g.md",
     "aliases": [
-      "Hedges' 𝑔",
       "Hedges g",
       "赫奇斯 g",
       "无偏标准化均值差"
@@ -61734,6 +61743,11 @@
     "title": "Argument_Rickinson_2022_EducRes",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md"
+  },
+  {
+    "title": "Argument_Yu_2017_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
   },
   {
     "title": "Argument_Zhang_Zhao_2026_EDR",

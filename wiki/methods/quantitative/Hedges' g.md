@@ -1,13 +1,17 @@
 ---
 title: "Hedges' g"
 aliases:
-  - "Hedges' 𝑔"
   - "Hedges g"
   - "赫奇斯 g"
   - "无偏标准化均值差"
 summary: "在科恩 d 基础上引入小样本偏差校正因子的标准化均值差统计量，消除小样本下合并标准差对总体效应量的高估偏差，广泛用于元分析与跨研究效果量合成"
 type: method
 method_type: quantitative
+method_family: "quantitative"
+method_related_count: 20
+method_related_level: 2
+method_related_stars: "⭐⭐"
+method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
 tags:
