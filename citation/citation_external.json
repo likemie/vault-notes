@@ -12549,8 +12549,6 @@
     "Hans, 1958": "Hans, 1958",
     "Hans, 1959": "Hans, 1959",
     "Hans, 1964": "Hans, 1964",
-    "Hans-Dieter Bahr (1970)": "Hans-Dieter Bahr, 1970",
-    "Hans-Dieter Bahr, 1970": "Hans-Dieter Bahr, 1970",
     "Hans-Georg Gadamer (1990)": "Hans-Georg Gadamer, 1990",
     "Hans-Georg Gadamer, 1990": "Hans-Georg Gadamer, 1990",
     "Hanscomb & MacBeath (2003)": "Hanscomb & MacBeath, 2003",
@@ -23263,8 +23261,6 @@
     "Paul Cairney, 2016": "Paul Cairney, 2016",
     "Paul Gilroy (1993)": "Paul Gilroy, 1993",
     "Paul Gilroy, 1993": "Paul Gilroy, 1993",
-    "Paul Guyer (1996)": "Paul Guyer, 1996",
-    "Paul Guyer, 1996": "Paul Guyer, 1996",
     "Paul Higgins (2016)": "Paul Higgins, 2016",
     "Paul Higgins, 2016": "Paul Higgins, 2016",
     "Paul Holland (1986)": "Paul Holland, 1986",
@@ -34305,8 +34301,6 @@
     "杨振东等, 2019": "杨振东等, 2019",
     "杨深坑 (2009)": "杨深坑, 2009",
     "杨深坑, 2009": "杨深坑, 2009",
-    "林毅夫 (2006)": "林毅夫, 2006",
-    "林毅夫, 2006": "林毅夫, 2006",
     "柏拉图 (1995)": "柏拉图, 1995",
     "柏拉图, 1995": "柏拉图, 1995",
     "柳学智 (1991)": "柳学智, 1991",
@@ -124796,6 +124790,7 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch06.md",
         "wiki/concepts/educational-philosophy/The Interesting.md",
+        "wiki/persons/germany/Arthur Schopenhauer.md",
         "wiki/theories/educational-philosophy/Schopenhauer's Aesthetics.md"
       ],
       "title": "Pleasure and Knowledge in Schopenhauer's Aesthetics"
@@ -127756,21 +127751,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2009_CE.md"
-      ],
-      "title": ""
-    },
-    "Hans-Dieter Bahr, 1970": {
-      "aliases": [
-        "Hans-Dieter Bahr, 1970",
-        "Hans-Dieter Bahr (1970)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Hans-Dieter Bahr, 1970"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/germany/Arthur Schopenhauer.md"
       ],
       "title": ""
     },
@@ -206723,21 +206703,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/methods/qualitative/Social Cartography.md"
-      ],
-      "title": ""
-    },
-    "Paul Guyer, 1996": {
-      "aliases": [
-        "Paul Guyer, 1996",
-        "Paul Guyer (1996)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Paul Guyer, 1996"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/germany/Arthur Schopenhauer.md"
       ],
       "title": ""
     },
@@ -287862,21 +287827,6 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": "比较教育的意义、目的、研究类型与方法策略"
-    },
-    "林毅夫, 2006": {
-      "aliases": [
-        "林毅夫, 2006",
-        "林毅夫 (2006)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "林毅夫, 2006"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/china/Civil Service Examination.md"
-      ],
-      "title": ""
     },
     "柏拉图, 1995": {
       "aliases": [

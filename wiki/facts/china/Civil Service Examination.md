@@ -108,7 +108,7 @@ updated: 2026-12-19
 > - [[Argument_Anderson_2016_Verso|Anderson (2016)]] — 指出科举选拔维系了真理语言与文官疆界（[[Argument_Anderson_2016_Verso_Ch02|Ch02]]、[[Argument_Anderson_2016_Verso_Ch03|Ch03]]），并揭示法国在印支废除科举以阻断跨国华风渗透（[[Argument_Anderson_2016_Verso_Ch07|Ch07, pp. 127–128]]）。
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 梳理科举千年演变史，论证其如何促成道德、学术与权力的五合一融贯，确立了学习在儒家文化中的至高地位。
 > - [[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]] — 实证分析科举传统衍生的考试文化对当代高中以学生为中心教学法改革的制约作用。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 援引林毅夫（2006）指出科举虽维系农业帝国稳定，却因制造机会人为稀缺与削减[[Talent Diversity|人才多样性]]而阻断中国开启现代科学革命（pp. 90–91, 98–99）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 援引林毅夫（J. Y. Lin, 2006）指出科举虽维系农业帝国稳定，却因制造机会人为稀缺与削减[[Talent Diversity|人才多样性]]而阻断中国开启现代科学革命（pp. 90–91, 98–99）。
 
 ---
 
