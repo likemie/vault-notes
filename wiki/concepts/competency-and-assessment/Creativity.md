@@ -11,7 +11,7 @@ aliases:
 summary: "个体或群体在特定情境中综合调动认知、情绪与环境资源生成新颖且适切成果的心理能力与综合表现，在教育与心理学中兼具预测变量与发展结果的双重属性；在科学学与创新政策视阈下，个体科学创造力呈现显著的早年黄金生命周期，易受学术评价增量偏好与共识评审的体制性抑制。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 142
+related_count: 145
 related_level: 14
 related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -85,6 +85,7 @@ related_concepts:
   - "[[Lifestyle Technology]]"
   - "[[Nature of Innovation]]"
   - "[[Critical Pedagogy]]"
+  - "[[Side Effects]]"
   - "[[Direct Instruction]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Jigsaw]]"
@@ -151,9 +152,11 @@ related_arguments:
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Zhao_2017_JEC]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Bouckaert_2023_OECD]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 related_theories:
   - "[[Virtue Epistemology]]"
   - "[[Creative Problem Solving]]"
@@ -452,7 +455,7 @@ updated: 2026-12-19
 > > 争论以高频测试与外显指令为主导的教学模式是有利于夯实认知基础，还是压制了学生的自主探索与创造力空间。
 > >
 > > - **可见学习与显性教学倡导者（Hattie, 2009）** 主张教师激活与显性指导能够最大化促进学业成就增长。
-> > - **[[Critical Pedagogy|批判教育学]]与教育副作用立场（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]; [[Argument_Zhao_2017_JEC|Zhao, 2017]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 74–77, 79]]）** 指出以高频测试与外显指令为主导的[[Direct Instruction|直接教学]]模式具有技术官僚主义与生产主义色彩，实质上压缩了学生的自主探索空间并抑制创造潜能；跨研究综述（Peterson, 1979）、学前儿童玩具探索实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）与数学教学实验（Kapur, 2014）均表明，成人显性示范会收窄儿童提出假设与搜寻新异解法的范围，即便长期累积暴露的后果仍有待追踪检验。
+> > - **[[Critical Pedagogy|批判教育学]]与教育[[Side Effects|副作用]]立场（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]; [[Argument_Zhao_2017_JEC|Zhao, 2017]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 74–77, 79]]）** 指出以高频测试与外显指令为主导的[[Direct Instruction|直接教学]]模式具有技术官僚主义与生产主义色彩，实质上压缩了学生的自主探索空间并抑制创造潜能；跨研究综述（Peterson, 1979）、学前儿童玩具探索实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）与数学教学实验（Kapur, 2014）均表明，成人显性示范会收窄儿童提出假设与搜寻新异解法的范围，即便长期累积暴露的后果仍有待追踪检验。
 
 ---
 

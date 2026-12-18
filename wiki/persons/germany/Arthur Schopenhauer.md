@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 40
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 39
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: 1788
 died: 1860
 lifespan: "1788–1860"
@@ -34,8 +34,6 @@ related_concepts:
   - "[[The Interesting]]"
   - "[[Veil of Maya]]"
   - "[[Epoché]]"
-  - "[[Asceticism]]"
-  - "[[Ersatz Religion]]"
   - "[[Praxis]]"
   - "[[Mimesis]]"
   - "[[Epistemology]]"
@@ -45,6 +43,7 @@ related_concepts:
   - "[[Aesthetic Autonomy]]"
   - "[[Methexis]]"
   - "[[Aesthetic Genius]]"
+  - "[[Ersatz Religion]]"
 related_theories:
   - "[[Schopenhauer's Aesthetics]]"
 related_methods:
@@ -112,13 +111,13 @@ updated: 2026-12-19
 > >
 > > *All willing is founded in need [Bedürfniss], hence in lack [Mangel], hence in suffering.*
 
-> [!person-thesis] 主张二｜审美静观与音乐能够暂时悬置意志奴役，但艺术只能提供个人避世的短暂慰藉
-> 唯有在审美体验、同情与[[Asceticism|禁欲退隐]]三条道路中，主体才能暂时或彻底摆脱[[Principium Individuationis|个体化原理]]的幻象。在审美体验中，天才与静观主体脱离充足理由律的因果关联，直接直观意志客体化的[[Plato|柏拉图]]理念，而音乐更跳过理念直接客体化意志本身；然而，主体终究须重返争斗不休的日常世界，艺术因此从道德与共同体教化抽离，转化为孤立个体逃离现实的短暂慰藉。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 116–127)]]
+> [!person-thesis] 主张二｜审美静观与音乐能够暂时[[Epoché|悬置]]意志奴役，但艺术只能提供个人避世的短暂慰藉
+> 唯有在审美体验、同情与禁欲退隐三条道路中，主体才能暂时或彻底摆脱[[Principium Individuationis|个体化原理]]的幻象。在审美体验中，天才与静观主体脱离充足理由律的因果关联，直接直观意志客体化的[[Plato|柏拉图]]理念，而音乐更跳过理念直接客体化意志本身；然而，主体终究须重返争斗不休的日常世界，艺术因此从道德与共同体教化抽离，转化为孤立个体逃离现实的短暂慰藉。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 116–127)]]
 >
 > > [!thesis-quote] 凯·哈默迈斯特论叔本华美学的历史转向
 > > 在叔本华那里，美学的实践维度不再导向投身世界，而是导向从世界抽身而退；审美体验成为一种脱离尘世的解脱技术，其中唯一残存的“实践要素”在于终结一切实践（即便不是永久，至少也是暂时的）。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 112–113, 126–127)]]
 > >
-> > *The practical moment of aesthetics in Schopenhauer no longer leads to an engagement with the world but to a withdrawal from it. Thus, aesthetic experience is putatively a technique of liberation from the world in which the only practical element left is the one that aims to end all praxis – if not for good, then at least temporarily.*
+> > *The practical moment of aesthetics in Schopenhauer no longer leads to an engagement with the world but to a withdrawal from it. Thus, aesthetic experience is putatively a technique of liberation from the world in which the only practical element left is the one that [[AIMS Programme|aims]] to end all [[Praxis|praxis]] – if not for good, then at least temporarily.*
 
 ---
 
@@ -149,7 +148,7 @@ updated: 2026-12-19
 > > [!axis] 审美解脱的慰藉价值 vs 避世主义意识形态
 > > 学界对叔本华将艺术界定为逃离苦难的避难所存在截然不同的历史与政治评价。
 > >
-> > - **汉斯-迪特·巴尔（Hans-Dieter Bahr）与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）** 巴尔于 1970 年从[[Ideology Critique|意识形态批判]]出发将其静观美学界定为“被束缚的介入”，卢卡奇则在《理性的毁灭》语境下批判其反理性主义后果。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 127, 231–232)]]
+> > - **[[Nicholas Hans|汉斯]]-迪特·巴尔（Hans-Dieter Bahr）与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）** 巴尔于 1970 年从[[Ideology Critique|意识形态批判]]出发将其静观美学界定为“被束缚的介入”，卢卡奇则在《理性的毁灭》语境下批判其反理性主义后果。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 127, 231–232)]]
 > > - **哈默迈斯特** 认为叔本华虽然在哲学论证上充满裂隙，却使艺术摆脱功利附庸，深刻启发了现代主义艺术创作与[[Aesthetic Autonomy|艺术自主性]]意识。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–113, 126–127)]]
 
 > [!warning] 未解问题与边界
@@ -168,7 +167,7 @@ updated: 2026-12-19
 > | [[Aesthetic Genius]] | 概念 | 界定为认知压倒意志的罕见禀赋，承担剥除现象杂质与传达理念的功能。 |
 > | [[The Sublime]] | 概念 | 区分美与崇高：前者无冲突进入静观，后者需主体猛烈挣脱恐惧进入静观。 |
 > | [[The Interesting]] | 概念 | 界定迫使意志作出反应的刺激物，划清纯粹美感与欲望扰动的边界。 |
-> | [[Aestheticism]] | 概念 | 剥离艺术的道德与共同体义务，开启个体避世与艺术替代性宗教的现代转向。 |
+> | [[Aestheticism]] | 概念 | 剥离艺术的道德与共同体义务，开启个体避世与艺术[[Ersatz Religion\|替代性宗教]]的现代转向。 |
 > | [[Immanuel Kant]] | 人物 | 继承其先验表象论与无利害静观，但以意志打破物自体不可知论并反转音乐位阶。 |
 > | [[Georg Wilhelm Friedrich Hegel]] | 人物 | 激烈抨击黑格尔的历史主义与体系哲学，标志德国唯心论美学的怀疑论瓦解。 |
 > | [[Friedrich Nietzsche]] | 人物 | 其悲剧美学与生命哲学的重要思想起点与批判改造对象。 |

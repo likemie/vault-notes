@@ -5,22 +5,34 @@ aliases:
 summary: "学生在学校教育与成长过程中体验到的身心健康、生活满意度、学业情绪与学校归属感综合状态；在教育政策与比较教育研究中，该构念是评估高绩效测验体系是否伴随系统性副作用的关键非认知效标。"
 type: concept
 domain: "educational-psychology"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - metax
   - theme/well-being
   - theme/side-effects
   - region/east-asia
-related_concepts: []
+related_concepts:
+  - "[[Sense of School Belonging]]"
+  - "[[International Large-Scale Assessments]]"
+  - "[[Side Effects]]"
+  - "[[Self-Efficacy]]"
+  - "[[Variable]]"
+  - "[[Academic Anxiety]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Effect Size]]"
+  - "[[Questionnaire]]"
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Yong Zhao]]"
+related_facts:
+  - "[[PISA]]"
+  - "[[OECD]]"
+related_arguments:
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 confidence: medium
 status: active
 created: 2026-10-22
@@ -30,12 +42,12 @@ updated: 2026-12-19
 ---
 
 > [!def] Student Well-being
-> **学生福祉（Student Well-being，又称学生幸福感）** 是指学生在学校教育与日常成长中所达到的身体健康、社会适应与心理情绪综合状态，涵盖生活满意度、学业相关焦虑水平、[[Sense of School Belonging|学校归属感]]以及视力与心理健康等维度。在国际大规模评估（如 [[PISA]]）与教育[[Side Effects|副作用]]分析中，学生福祉被用作检验高学业测验表现是否以牺牲儿童身心健康和校园归属感为代价的核心指标。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 96–97)]]
+> **学生福祉（Student Well-being，又称学生幸福感）** 是指学生在学校教育与日常成长中所达到的身体健康、社会适应与心理情绪综合状态，涵盖生活满意度、学业相关焦虑水平、[[Sense of School Belonging|学校归属感]]以及视力与心理健康等维度。在[[International Large-Scale Assessments|国际大规模评估]]（如 [[PISA]]）与教育[[Side Effects|副作用]]分析中，学生福祉被用作检验高学业测验表现是否以牺牲儿童身心健康和校园归属感为代价的核心指标。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 96–97)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 跨越身体健康、主观生活满意、情绪压力与校园社交归属的多维发展结果，反映教育过程对学习者整体生活质量的影响。
 > - **用途** 在评价高绩效教育体系或高强度学业干预时，识别测验成绩提升背后潜藏的身心健康损耗与情绪代价。
-> - **边界** 区别于单一维度的学业自我效能或学科兴趣，强调超越课堂认知表现的整体生活与心理状态。
+> - **边界** 区别于单一维度的学业[[Self-Efficacy|自我效能]]或学科兴趣，强调超越课堂认知表现的整体生活与心理状态。
 
 ---
 
@@ -69,9 +81,9 @@ updated: 2026-12-19
 > [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | OECD (2017)（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao, 2018, p. 97]]） | 2015 年 [[PISA]] 逾 70 个教育体系 15 岁学生 | 跨国大规模问卷调查 | 生活满意度均值（OECD 均值 7.31）与学业相关焦虑指数（均值 0） | 东亚体系生活满意度均低于 OECD 均值（中国四省市 6.83、日本 6.80、澳门 6.59、台北 6.59、香港 6.48、韩国 6.36；对比美国 7.36、荷兰 7.83、芬兰 7.89）；学业焦虑指数普遍偏高（新加坡 0.6、澳门 0.4、台北 0.4、日本 0.3、香港 0.3、中国四省市 0.2、韩国 0.1）；澳门、香港、中国四省市与新加坡的[[Sense of School Belonging\|学校归属感]]位居全球末列 | 东亚体系与 OECD 均值差异显著 | 新加坡与越南未报告生活满意度数据；跨国截面数据反映系统关联 |
+> | OECD (2017)（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao, 2018, p. 97]]） | 2015 年 [[PISA]] 逾 70 个教育体系 15 岁学生 | 跨国大规模[[Questionnaire\|问卷调查]] | 生活满意度均值（[[OECD]] 均值 7.31）与学业相关焦虑指数（均值 0） | 东亚体系生活满意度均低于 OECD 均值（中国四省市 6.83、日本 6.80、澳门 6.59、台北 6.59、香港 6.48、韩国 6.36；对比美国 7.36、荷兰 7.83、芬兰 7.89）；学业焦虑指数普遍偏高（新加坡 0.6、澳门 0.4、台北 0.4、日本 0.3、香港 0.3、中国四省市 0.2、韩国 0.1）；澳门、香港、中国四省市与新加坡的[[Sense of School Belonging\|学校归属感]]位居全球末列 | 东亚体系与 OECD 均值差异显著 | 新加坡与越南未报告生活满意度数据；跨国截面数据反映系统关联 |
 > | Carey (2015)；北京大学与浙江调查（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao, 2018, p. 96]]） | 中国（上海、北京、浙江）、台湾、日本、新加坡、韩国与英国中小学生 | 流行病学与心理健康调查汇总 | 近视率与自杀意念比例 | 东亚青少年近视率高达 90%（英国总体低于 30%）；上海学生 2009 年研究显示 24% 曾有自杀意念，北京大学两年期研究显示 20.4% 高中生曾考虑自杀，浙江中小学生该比例为 13% | — | 多源横断面调查汇总，提示东亚高强度学业生态下的严峻身心风险 |
 
 ---

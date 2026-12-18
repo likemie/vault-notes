@@ -10,7 +10,7 @@ title: "Argument_Zhao_2018_TeachersCollegePress"
 argument_key: "Argument_Zhao_2018_TeachersCollegePress"
 argument_display_title: "What Works May Hurt: Side Effects in Education"
 argument_kind: "book"
-argument_related_count: 15
+argument_related_count: 19
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#ede9fe"
@@ -32,6 +32,9 @@ related_concepts:
   - "[[Side Effects]]"
   - "[[Direct Instruction]]"
   - "[[Unproductive Success]]"
+  - "[[Manufactured Scarcity]]"
+  - "[[Student Well-being]]"
+  - "[[Talent Diversity]]"
   - "[[Creativity]]"
   - "[[Visible Learning]]"
   - "[[Academic Achievement]]"
@@ -48,6 +51,7 @@ related_arguments:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 status: draft
 created: 2026-12-18
 updated: 2026-12-19
