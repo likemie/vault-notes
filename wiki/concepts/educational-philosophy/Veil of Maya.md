@@ -58,7 +58,7 @@ updated: 2026-12-19
 ---
 
 > [!feature] 摩耶之幕在叔本华体系中的三大维度
-> - **印度哲学的东方思想资源** 19 世纪初浪漫派学者发掘与引介古印度《奥义书》（*Upanishads*），为叔本华提供了批判西方理性主义的词汇工具；晚年[[Friedrich Wilhelm Joseph Schelling|谢林]]（Friedrich Wilhelm Joseph Schelling）亦曾指出叔本华思想与印度宗教遗产的契合。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 114)]]
+> - **印度哲学的东方思想资源** 19 世纪初浪漫派学者发掘与引介古印度《奥义书》（*Upanishads*），为叔本华提供了批判西方理性主义的词汇工具；晚年[[Friedrich Wilhelm Joseph Schelling|谢林]]（Friedrich Wilhelm Joseph Schelling）亦曾指出叔本华思想与印度宗教遗产的契合。
 > - **康德“表象与自在之物”的通俗对接** 康德将世界划分为主观时空形式下的“现象”与不可知的“自在之物”。叔本华用“摩耶之幕”指称受充足理由律支配的一切表象，借身体的意志体验刺破此幕，使自在之物以意志形态显露出来。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 114)]]
 > - **审美体验的穿透特权** 日常[[Observation Method|科学观察]]与世俗知性受困于幕布之内的因果网络与利己争斗，唯有艺术静观能够短暂穿透摩耶之幕，使主体从时间流变中抽身，直接把握作为意志客体化层级的[[Plato|柏拉图]]（Plato）理念。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 119)]]
 

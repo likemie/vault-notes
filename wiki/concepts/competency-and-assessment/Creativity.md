@@ -574,4 +574,4 @@ updated: 2026-12-19
 > - [[Argument_Naeem_2026_Episteme|Naeem (2026)]] — 界定创造力为[[Epistemic Virtues and Vices|理智美德]]，揭示过度依赖 AI 导致的[[Cognitive Deskilling|去技能化]]风险，提出[[Counterfactual|反事实]]设问与经验图式交织的支架路径。
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 系统批判当代学术体制量化考核与雇佣不稳定对科学创造力的结构性抑制，确立创造力作为支持性生态环境系统涌现属性的宏观理论框架。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 批判强[[Developmental State|发展型国家]]在[[Knowledge-Based Economy|知识经济]]转型中对创造力的技术化理解，揭示统一升学统考刚性对真正创造潜能与发散思维的制度性抑制。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 综合教学法综述（Peterson, 1979）、学前玩具实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）与数学实验，说明[[Direct Instruction|直接教学]]通过收窄假设空间抑制创造力（pp. 74–79）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 结合直接教学实验与东亚应试体系，说明收窄假设空间、挤占非认知时间、功利动机与快速闭合课堂互动如何抑制创造力（pp. 74–79, 101–103）。

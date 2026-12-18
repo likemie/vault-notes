@@ -39,7 +39,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
@@ -94,6 +94,7 @@ updated: 2026-12-07
 > >
 > > - **[[Argument_Anderson_2016_Verso_Ch02|Anderson (2016)]]** 强调科举制度通过相同的经典考卷选拔帝国各处候选人，使文人官僚享有同一套神圣真理语言，构成了前现代世界特有的共同体表象风格。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, pp. 13–14)]]
 > > - **批判史学观点** 指出八股文考核形式僵化，束缚知识分子的创造性思维，造成传统中国科学技术的制度性迟滞。
+> > - **[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]]; J. Y. Lin (2006)** 认为科举制度通过制造理想机会的[[Manufactured Scarcity|人为稀缺]]与同质化顺从人口支撑了古代农业帝国稳定，却将富有好奇心的天才从数学与受控实验中分流，阻断了经验观察升级为现代科学并导致中国错失工业革命，成为历史层面教育[[Side Effects|副作用]]的经典例证（pp. 90–91, 98–99）。
 >
 > > [!axis] 公平阶梯正当性 vs 高利害应试对现代教学的约束
 > > 评价科举遗存对当代中国教育生态的正负向功能。
@@ -107,6 +108,7 @@ updated: 2026-12-07
 > - [[Argument_Anderson_2016_Verso|Anderson (2016)]] — 指出科举选拔维系了真理语言与文官疆界（[[Argument_Anderson_2016_Verso_Ch02|Ch02]]、[[Argument_Anderson_2016_Verso_Ch03|Ch03]]），并揭示法国在印支废除科举以阻断跨国华风渗透（[[Argument_Anderson_2016_Verso_Ch07|Ch07, pp. 127–128]]）。
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 梳理科举千年演变史，论证其如何促成道德、学术与权力的五合一融贯，确立了学习在儒家文化中的至高地位。
 > - [[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]] — 实证分析科举传统衍生的考试文化对当代高中以学生为中心教学法改革的制约作用。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 援引林毅夫（2006）指出科举虽维系农业帝国稳定，却因制造机会人为稀缺与削减[[Talent Diversity|人才多样性]]而阻断中国开启现代科学革命（pp. 90–91, 98–99）。
 
 ---
 

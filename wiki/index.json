@@ -1896,6 +1896,17 @@
     ]
   },
   {
+    "title": "Manufactured Scarcity",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Manufactured Scarcity.md",
+    "aliases": [
+      "人为稀缺",
+      "机会人为稀缺",
+      "人为机会稀缺",
+      "manufactured scarcity of desirable opportunities"
+    ]
+  },
+  {
     "title": "Meditative Mode of Governance",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Meditative Mode of Governance.md",
@@ -10248,6 +10259,17 @@
       "战术性全球化",
       "Tactical Globalisation",
       "Tactical Marketization"
+    ]
+  },
+  {
+    "title": "Talent Diversity",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+    "aliases": [
+      "人才多样性",
+      "才能多样性",
+      "diversity of human talents",
+      "diversity of talents"
     ]
   },
   {
@@ -61514,6 +61536,11 @@
     "title": "Argument_Zhao_2018_TeachersCollegePress_Ch03",
     "type": "argument",
     "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+  },
+  {
+    "title": "Argument_Zhao_2018_TeachersCollegePress_Ch04",
+    "type": "argument",
+    "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
   },
   {
     "title": "Argument_Zheng_2023_ShanghaiSanlian",

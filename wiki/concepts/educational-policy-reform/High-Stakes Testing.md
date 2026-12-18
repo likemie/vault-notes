@@ -147,6 +147,9 @@ updated: 2026-12-19
 >
 > > [!claim] Hogan et al.
 > > **制度性权威与微观教学规程锁定效应** 新加坡中学实证表明，全国高利害统一考试（小六会考与剑桥 O 水准考试）对课堂教学施加绝对的制度性权威；教师即使认同[[Teach Less, Learn More|少教多学]]与[[Teaching for Understanding|理解性教学]]改革愿景，在应试升学与家长期待约束下，依然被迫将教学牢固锚定在大纲内容全覆盖、教材刷题和重复演练上，导致探究性研讨与个性化反馈被系统性边缘化，阻碍了教学[[Paradigm|范式]]向以学习者为中心的实质性转型。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 58–60, 98–101)]]
+>
+> > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]]
+> > **高考压力的逐级下渗与“关卡体系”的双向后果** 赵勇指出，在东亚教育体系中，形式上唯一的高利害考试是决定大学层次与未来职业前景的高校入学考试，但其选拔压力会产生剧烈的逐级下渗效应（trickle-down effect）：优质高中取决于高校录取率，优质初中、小学乃至幼儿园依次通过各类考试层层筛选生源，最终使整个基础教育阶段的每一次考试都演变为高利害关卡。[[Marc Tucker|马克·塔克]]（Marc Tucker, 2011）曾盛赞这种外部评分的“关卡与检查点”体系能激励学生选修高难度课程并防止投机备考；但赵勇反驳称，该体系驱使师生与家长排斥一切非考纲知识，仅承认应试专长而淘汰其他领域的[[Talent Diversity|人才多样性]]，以顺从考官标准取代独立创新，并以功利性文凭获取取代内在学习动机，甚至催生广泛的考试作弊。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 89–90, 99–102)]]
 
 ---
 
@@ -233,4 +236,4 @@ updated: 2026-12-19
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 实证揭示新加坡全国统一高利害考试对中学课堂施加的制度性权威，证明其将教学实践规锁于大纲覆盖与机械操练。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 系统阐明以小六会考（[[Primary School Leaving Examination|PSLE]]）与剑桥 O/A 水准为代表的高利害考试体系如何作为终极制度锚点，强力规训微观课堂教学并驱动庞大的校外补习产业，解释了新加坡在国际测验中持续名列前茅的制度动力。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 将高利害测评定位为粗粒度的“星光航海”代理指标，论证单日总分若缺乏起点控制、增值测算与题目级数据，无法归因至教师或教育产品成效（pp. 15–16）。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 以美国 NCLB 为例揭示高利害测验引发的测验焦虑加剧、排斥弱势考生（埃尔帕索学区案例）与约 10% 教师及管理者舞弊等系统[[Side Effects|副作用]]（pp. 34–37）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 借美国 NCLB 与东亚高考逐级下渗剖析高利害测验诱发的焦虑、参考池操控、舞弊及对[[Talent Diversity|人才多样性]]与创造力的压制（pp. 34–37, 89–102）。

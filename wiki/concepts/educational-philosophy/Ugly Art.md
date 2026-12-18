@@ -39,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-24"
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
@@ -100,6 +100,7 @@ updated: 2026-12-07
 > - **公元前 4 世纪 — 诗学摹仿范式确立** [[Aristotle|亚里士多德]]在《诗学》中指出，观赏尸体等丑陋之物的艺术图像能因摹仿的求知而获得快感。
 > - **1766 — 媒介分界与丑的限度** [[Gotthold Ephraim Lessing|莱辛]]在《拉奥孔》中探讨诗歌与造型艺术表现痛苦与丑陋的媒介限度，警示雕塑不宜直呈极端丑恶。
 > - **1790 — 批判哲学的意象容纳与作呕界限** 康德在《判断力批判》确立优美艺术描绘丑恶的合法性，并以作呕作为绝对禁区。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 27)]]
+> - **1818 — 叔本华的理念显现与概念摇摆** [[Arthur Schopenhauer|阿图尔·叔本华]]（Arthur Schopenhauer）在《作为意志和表象的世界》中认为丑陋艺术严格而言不配称作艺术且阻碍认知，但又承认柏拉图理念仍在其中显现，暴露出其“万物皆美”与艺术特权界定间的张力。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 122–123)]]
 > - **1853 — 丑之美学的体系化独立** 卡尔·罗森克兰茨出版《丑的美学》（*Ästhetik des Häßlichen*），首次将丑提升为独立的美学理论范畴。
 > - **1970 — 否定性与现代艺术的核心合法性** [[Theodor Adorno|阿多诺]]在《美学理论》中将丑、破碎与苦难视为现代艺术抵抗总体性异化社会的真理载体。
 
@@ -123,8 +124,9 @@ updated: 2026-12-07
 > | [[Immanuel Kant\|伊曼努尔·康德]] | 人物 | 在第三批判中确立艺术描绘丑恶题材的先验机制与作呕禁区。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 27, 39–40)]] |
 > | [[Aristotle\|亚里士多德]] | 人物 | 《诗学》中摹仿尸体求知快感的提出者，康德丑的艺术之古典思想来源。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, p. 27)]] |
 > | [[Gotthold Ephraim Lessing\|戈特霍尔德·埃夫莱姆·莱辛]] | 人物 | 在《拉奥孔》中深入辨析丑与作呕在造型艺术与诗歌中的界限。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 22, 27)]] |
+> | [[Arthur Schopenhauer\|阿图尔·叔本华]] | 人物 | 指出丑陋艺术阻碍认知却仍显现理念，映射出其美的界定游移。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 122–123)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch02|Hammermeister (2002)]] — 分析康德关于艺术描绘丑陋题材与作呕界限的论述（p. 27），并基于审美意象概念回应古德曼对康德美学无法容纳丑陋现代艺术的质疑（pp. 39–40, 222 n.19）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch02|Hammermeister (2002)]] — 第 2 章析康德对丑陋题材与作呕界限的论述并回应古德曼质疑（pp. 27, 39–40）；[[Argument_Hammermeister_2002_Cambridge_Ch06|第 6 章]]析叔本华论丑陋艺术阻碍认知却仍显现理念（pp. 122–123）。

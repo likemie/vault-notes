@@ -33,7 +33,7 @@ related_arguments: []
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-19
 ---
 
 ---
@@ -53,6 +53,7 @@ updated: 2026-12-15
 > - **1936–1950 年 — 地方创立与全球转型** 1936 年创立于密歇根州；二战后承接巨额遗产并依据盖瑟委员会报告确立面向全球和平与教育发展的国际使命。
 > - **1953–1960 年代 — 迁址纽约与冷战国际教育资助高峰** 1953 年迁址纽约；与美国国防教育法专款共同驱动美国比较教育学全面介入区域研究与发展研究，资助跨国欧洲中等教育课程改革研究，并与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）在 1959 年共同倡议东南亚区域高教合作机构。[[Argument_Silova_2009_EE|(Silova, 2009)]]; [[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017)]]
 > - **1964–1976 年 — 国际文凭试验与联合国国际学校跨大西洋桥梁** 为纽约[[United Nations International School|联合国国际学校]]（UNIS）新校舍投入数百万美元，促成日内瓦国际学校教师小组与 UNIS 结盟；同时向 [[International Baccalaureate|IBO]] 提供 30 万美元级早期启动资金及 1969 年 20 万美元终结性后续拨款、最高 10 万美元配比资助，并明确坚持阶段性资助原则，促使 IBO 在 1970 年代后期转向学校收费与北美扩张以实现财务自立。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, Ch. 2)]]; [[Argument_Peterson_1987_OpenCourt_Ch04|(Ch. 4, pp. 83–85)]]; [[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]
+> - **1978 年 — 委托独立专家组重审联邦跟进计划全国评估** 委托欧内斯特·豪斯（Ernest House）、[[Gene Glass|吉恩·格拉斯]]（Gene Glass）、莱斯利·麦克莱恩（Leslie McLean）与德克尔·沃克（Decker Walker）组成独立专家组，重新审查[[Follow-Through Study|跟进计划]]（Project Follow Through）官方评估报告（House et al., 1978）；专家组质疑基础技能模型胜出的原始结论并强调站点与社区变异，随后遭到[[Direct Instruction|直接教学]]共同发明者[[Siegfried Engelmann|齐格弗里德·恩格尔曼]]（Engelmann, 2007, p. 252）指控为压制直接教学推广的共谋。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 65, 67)]]
 
 ---
 
@@ -72,6 +73,7 @@ updated: 2026-12-15
 > | [[Ursula Springer]] | 人物 | 长期主持受福特基金会与美国联邦政府资助的战后欧洲中等教育课程改革跨国研究的学者。 |
 > | [[United Nations International School]] | 事实（机构） | 获福特基金会数百万美元新校舍资助并由此对接日内瓦 IB 课程联盟的纽约国际学校。 |
 > | [[UNESCO]] | 事实（机构） | 早期与福特基金会共同资助 IBO 并联合倡议东南亚区域高教合作机制的国际组织。 |
+> | [[Follow-Through Study]] | 事实（项目） | 1978 年福特基金会委托 House 等独立专家组重审该联邦实验官方评估，引发长期方法学与推广争议（[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, pp. 65, 67]]）。 |
 
 ---
 
@@ -81,3 +83,4 @@ updated: 2026-12-15
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 指出福特基金会与 UNESCO 是 IBO 早期主要财源，其资助耗尽促发 IBO 转向学校收费与北美扩张（p. 94）。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 记载福特基金会资助冷战时期美国比较教育区域研究扩张及欧洲中等教育课程改革跨国课题。
 > - [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] — 提及 1959 年福特基金会与 UNESCO 共同倡议促成东南亚高等教育区域合作机构的前身。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 记载福特基金会 1978 年委托 House 等独立专家组重审跟进计划官方评估报告，以及恩格尔曼据此对其提出的共谋指控（pp. 65, 67）。
