@@ -127,6 +127,7 @@ updated: 2026-12-18
 > - **击穿虚假及格率的“诚信鸿沟（Honesty Gap）”** 2007 年 NCES 映射研究成为打响全国标准改革的第一枪：田纳西州自评有高达 90% 的学生阅读合格，但在 NAEP 统一公尺下仅有 28% 达到熟练水平；各州为了逃避 [[No Child Left Behind Act 2001|NCLB]] 惩罚而展开的竞相向下沉沦被公之于众。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 9–10, 17–18)]]
 > - **提供跨世纪的教育公平追踪数据** 积累了美国长达半个世纪关于种族学业差距与贫富差距演变的连续数据，成为社会流动性研究不可或缺的底层数据源。
 > - **充当州级测评有效性的黄金校验计与低利害诊断基线** 韦尔赫等（[[Argument_Verger_2019_Discourse|Verger et al., 2019, p. 254]]）指出，NAEP 作为全美教育评估体系中的低利害抽样基线（Sampling Baseline），与 NCLB/[[Race to the Top|RTTT]] 框架下的高利害全员统考形成了明确的功能分工与参照对照；各州在采纳 [[Common Core State Standards|CCSS]] 前后均以 NAEP 作为最终校正标尺。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 18)]]
+> - **检验 NCLB 十二年全员达标与缩小差距承诺的直接实证标尺** [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1, pp. 27–29)]] 援引 2015 年 NAEP 成绩数据指出，在 NCLB 法定 100% 达标截止年后，全美 4、8、12 年级阅读与数学整体熟练率仍普遍低于 40%（最高为 4 年级数学 40%，12 年级数学仅 25%、阅读 37%），且非裔与西裔学生与白人、亚裔之间的熟练率落差持续存在（如 12 年级数学非裔仅 7%、西裔 12%，白人 32%、亚裔 47%）。
 
 > [!stat-cards]- 标志性指标反差（NCES 2007 映射数据）
 > - **90% vs. 28%** 田纳西州原考卷自称阅读及格率（90%）与 NAEP 实际熟练率（28%）的极端悬殊反差。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 9)]]
@@ -172,3 +173,4 @@ updated: 2026-12-18
 > - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 依据 Johnson and Zwick (1990) 报告的 NAEP 六科（9/13/17 岁）年均效应量 $d = 0.24$，将其作为无刻意创新下的常规学校基准参照。
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 深度剖析 NCES 的 NAEP 映射报告如何被[[Policy Entrepreneur|政策企业家]]转化为议程工具的研究。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 将 NAEP 界定为美国问责体制中与全员统考互为对照的低利害国家抽样基准的论著。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 运用 2015 年 NAEP 4、8、12 年级分族裔阅读与数学熟练率数据及因果归因争论（Dee & Jacob, 2010; Ladd, 2017），检验 NCLB 十二年预期疗效（pp. 27–29）。

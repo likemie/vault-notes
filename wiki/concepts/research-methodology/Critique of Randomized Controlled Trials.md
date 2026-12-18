@@ -128,7 +128,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -207,8 +207,8 @@ updated: 2026-12-07
 > [!claim] Ginsburg, A., & Smith, M. S. (2016)
 > **权威清算中心高评分 RCT 的十二项致命威胁** 在细读审查 27 项获得有效教育清算所（[[What Works Clearinghouse\|WWC]]）高评级的数学课程 RCT 后，发现 26 项存在多重严重缺陷：课程开发者利益关联、常态对照组课程未界定、干预组获得额外教学时间、评估工具系统性偏袒自身课程内容等。单一威胁引入的偏倚幅度往往已超过干预本身的平均[[Effect Size\|效应量]]。[[Argument_Wrigley_2019_ERE\|(Wrigley & McCusker, 2019, p. 115; Ginsburg & Smith, 2016)]]
 
-> [!claim] Zhao, Y. (2017)
-> **医学工具借用中的[[Side Effects|副作用]]与不良反应盲点** 教育研究引进了医学的 RCT 试验[[Paradigm\|范式]]，却系统性遗漏了 FDA 强制要求的“不良反应与副作用上市后监测机制”。教育 RCT 普遍只测量并报告预设的正向结局指标，完全无视干预对学生[[Creativity\|创造力]]、睡眠、心理负担或非考科目的系统性附带损害。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 42–44)]]
+> [!claim] Zhao, Y. (2017, 2018)
+> **医学工具借用中的[[Side Effects|副作用]]与不良反应盲点** 教育研究引进了医学的 RCT 试验[[Paradigm\|范式]]，却系统性遗漏了美国食品药品监督管理局（Food and Drug Administration, FDA）强制要求的“不良反应与副作用全周期监测机制”。随机对照试验作为技术工具能够保障证据的无偏、有效、可靠、可重复与可推广，却无法自行决定应当测量哪些结果变量，也无法消除干预对复杂有机系统不同部位和不同个体的差异化伤害；在[[Reading First|阅读优先]]等项目中，仅围绕狭隘结局开展实验评估，导致干预对学生阅读动机、兴趣、[[Creativity\|创造力]]、心理负担或非考科目的系统性附带损害长期处于盲区。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 42–44)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02\|(Zhao, 2018, pp. 49–53, 58)]]
 
 > [!claim] Edovald, F., & Nevill, C. (2021) & Kraft, M. A. (2023)
 > **效力向实效推广的大规模效应断崖衰减** 密集监控的小规模[[Efficacy Trial\|效力试验]]（Efficacy Trials）具有极高[[Implementation Fidelity\|实施保真度]]，易产生显著正向因果效应；然而一旦推向数百所学校的大规模[[Effectiveness Trial\|实效试验]]（Effectiveness Trials），外部支持稀释、各校[[Business as Usual\|照常教学]]（BAU）的高异质基线导致复制频繁失败。Kraft 在 3,426 个教育 RCT 样本中发现：在标准化学业测验下，36% 的干预效应量低于 0.05，整体中位数仅为 0.10。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 57)]]；[[Argument_Kraft_2023_ER\|(Kraft, 2023, pp. 183, 185)]]
@@ -302,6 +302,7 @@ updated: 2026-12-07
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 批评 NCLB 将随机实验等同于科学，以情境力量、普遍交互与短半衰期论证教育研究的独特复杂度，反对单一方法垄断。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al. (2011)]] — 第 1 章与第 4 章系统阐释[[Complexity Theory\|复杂性理论]]对受控实验的四大解构、Kuhn 五大公理与[[Unit of Analysis\|分析单位]]向生态网络的转向，详述概率因果、[[Counterfactual\|反事实]]、[[Screening Off\|筛选隔离]]及真实课堂复杂性对 [[Randomised Controlled Trials\|RCT]] 的方法论挑战。
 > - [[Argument_Berk_2011_EvalRev\|Berk (2011)]] — 基于 35 年主编经验揭示集群 RCT 对 [[Stable Unit Treatment Value Assumption\|SUTVA]] 假设的违背，提出[[Pragmatic Paradigm\|实用主义]]“铜标准”辩护。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 以美国阅读优先项目与现代医学制药史为证，指出 RCT 仅是保障证据质量的技术手段，脱离副作用监测哲学便无法防止干预在部分学生或未测维度上造成损害（pp. 42–58）。
 > - [[Argument_Wiliam_2019_ERE\|Wiliam (2019)]] — 揭示田纳西 STAR 实验[[Random Assignment\|随机化]]被家长转组与数据缺失破坏的机制，指出未测量教师质量的颠覆性混淆。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 英国 [[Education Endowment Foundation\|EEF]] 独立评估人机制与十年制度演进，剖析效力向[[Effectiveness Trial\|实效试验]]的[[Fade-out Effect\|效应衰减]]与[[School Choice\|学校选择]]新设计。
 > - [[Argument_Helgetun_2022_JEdPolicy\|Helgetun and Menter (2022)]] — 实证解剖英格兰[[Evidence Era\|证据时代]]临床医学 RCT 的[[Rationalized Myth\|合理化神话]]、[[Epistemological Coherence\|全流程认识论连贯性]]断裂及“依策造据”（[[Policy-Based Evidence-Making\|PBEM]]）。

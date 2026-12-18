@@ -193,3 +193,4 @@ updated: 2026-12-18
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 将国家阅读委员会与国家阅读专家小组报告视为独立共识面板开展持续[[Research Synthesis|研究综合]]、化解“专家意见不一”质疑的政策典范（p. 19）。
 > - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 考证 NRP 拼读与实验标准经由 REA 立法与 NCLB 制度化为法定科学门槛的过程（pp. 31–33）。
 > - [[Argument_Edmondson_2005_EPAA|Edmondson (2005)]] — 从精英民主理论与次政府合谋视角批判 NRP 遴选机制、方法论垄断及少数派异见边缘化（pp. 8–11）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 指出 NRP 预设实验门槛将逾十万项研究缩减至约 500 项，排斥阅读动机、兴趣、口语与写作研究，构成了阅读优先失效的偏倚科学根源（pp. 44–52）。

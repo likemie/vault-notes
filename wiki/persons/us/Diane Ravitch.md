@@ -66,13 +66,14 @@ updated: 2026-12-18
 
 > [!timeline] 生平与职涯
 > - **1990s–2000s 初** 先后获美国总统乔治·H·W·布什（George H. W. Bush）与比尔·克林顿（Bill Clinton）任命为美国助理教育部长，早年大力支持以标准化测验与市场化竞争为核心的教育改革政策。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, p. 124)]]
-> - **2011** 出版代表性著作 *The Death and Life of the Great American School System: How Testing and Choice Are Undermining Education*，系统转向并批判其早年笃信的测试问责与择校政策。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124, 127)]]
-> - **2012–2014** 在《华盛顿邮报》撰文警示培生集团与 [[OECD]] 合作扩张对公共教育的威胁（2012 年 5 月 7 日），并参与支持全球学者联署致施莱歇尔的 2014 年 PISA 公开信。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124–125)]]
+> - **2011** 出版代表性著作 *The Death and Life of the Great American School System: How Testing and Choice Are Undermining Education*（2010 年初版），在目睹《不让一个孩子掉队法案》（No Child Left Behind Act, [[No Child Left Behind Act 2001|NCLB]]）对公立学校造成的破坏后，彻底转向并批判其早年笃信的测试问责与择校政策。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124, 127)]]
+> - **2012–2015** 在《华盛顿邮报》撰文警示培生集团与 [[OECD]] 合作扩张对公共教育的威胁（2012 年 5 月 7 日）；2013 年出版 *Reign of Error* 系统揭露教育私有化运动；2014 年参与支持全球学者联署致施莱歇尔的 PISA 公开信；2015 年评估指出若严格执行 NCLB 法条，几乎所有公立学校都将面临关闭或移交私营管理。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124–125)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 38–39)]]
 
 ---
 
 > [!work-line] 主要著作
-> - **2011 — *The Death and Life of the Great American School System: How Testing and Choice Are Undermining Education***（New York: Basic Books）以教育史与政策分析批判标准化测验、自由择校与市场化改革对美国公立学校系统的侵蚀。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124, 127)]]
+> - **2011 — *The Death and Life of the Great American School System: How Testing and Choice Are Undermining Education***（New York: Basic Books；2010 年初版）以教育史与政策分析批判标准化测验、自由择校与市场化改革对美国公立学校系统的侵蚀。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124, 127)]]
+> - **2013 — *Reign of Error: The Hoax of the Privatization Movement and the Danger to America's Public Schools***（New York: Knopf）系统批判美国[[Educational Privatisation|教育私有化]]运动，论证私有化既未缩小美国[[Achievement Gap|学业差距]]，也未提升整体教育质量。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, p. 39)]]
 
 ---
 
@@ -97,6 +98,8 @@ updated: 2026-12-18
 > |:-----|:-----|:-----|
 > | [[Critique of PISA]] | 概念 | 参与全球学者公开批判联盟并警示跨国测评的商业化绑定风险。[[Argument_Sjøberg_2015_EJMSTE\|(Sjøberg, 2015, pp. 124–125)]] |
 > | [[School Choice]] | 概念 | 在专著中系统批判自由择校与市场化政策对美国公立学校体系的削弱。[[Argument_Sjøberg_2015_EJMSTE\|(Sjøberg, 2015, p. 124)]] |
+> | [[Educational Privatisation]] | 概念 | 在 *Reign of Error*（2013）中系统揭露教育私有化运动既未缩小差距也未提升教育质量。[[Argument_Zhao_2018_TeachersCollegePress_Ch01\|(Zhao, 2018, Ch. 1, p. 39)]] |
+> | [[No Child Left Behind Act 2001]] | 事实 (政策) | 由早期支持者转为核心批判者，估算若严格执行 NCLB 法条将导致几乎所有公立学校被关闭或移交私营管理。[[Argument_Zhao_2018_TeachersCollegePress_Ch01\|(Zhao, 2018, Ch. 1, pp. 38–39)]] |
 > | [[Pearson Inc]] | 事实 (机构) | 公开质疑培生集团借由 [[PISA]] 合作垄断教育评估市场与知识定义权。[[Argument_Sjøberg_2015_EJMSTE\|(Sjøberg, 2015, p. 125)]] |
 > | [[2014 Open Letter on PISA]] | 事实 (事件) | 公开支持约 40 国逾 2,000 名学者联署致施莱歇尔的抗议信行动。[[Argument_Sjøberg_2015_EJMSTE\|(Sjøberg, 2015, p. 124)]] |
 

@@ -3589,6 +3589,14 @@
     {
       "sentence": "在 NCLB 实施期间，各州降低学术标准与及格分数线的案例屡见不鲜，熟练的界定在各州间差异悬殊（Kamenetz, 2014; Nichols & Berliner, 2007），使州级统考无法真实反映全美学习水平。",
       "target": "wiki/concepts/educational-philosophy/Philosophical Aesthetics.md"
+    },
+    {
+      "sentence": "**对核心处方的态度**",
+      "target": "wiki/concepts/educational-psychology/Student Attitude.md"
+    },
+    {
+      "sentence": "*Testing creates significant stress for students, teachers and parents.",
+      "target": "wiki/facts/eu/CREATES Project.md"
     }
   ]
 }
