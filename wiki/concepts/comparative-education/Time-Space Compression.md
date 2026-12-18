@@ -8,7 +8,7 @@ aliases:
 summary: "指由信息通信技术和交通革命驱动的物理距离与沟通时滞的急剧缩减，它深刻改变了资本、劳动力与知识的流动方式，成为界定全球化时代教育变革与传统世界体系历史阶段质性差异的关键本体论基础。"
 type: concept
 domain: "comparative-education"
-related_count: 30
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,9 +33,16 @@ related_concepts:
   - "[[Post-Fordism]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Educational Privatisation]]"
+  - "[[Topological Spatialisation]]"
+  - "[[COVID-19 Disruption to Schooling]]"
+  - "[[Class Size]]"
+  - "[[Professional Judgment]]"
   - "[[Distance Education]]"
   - "[[Datascape]]"
+  - "[[Globalism]]"
   - "[[Space of Places]]"
+  - "[[Datafication of Education]]"
+  - "[[Standardized Tests]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[World-Systems Theory]]"
@@ -58,7 +65,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 ---
@@ -136,7 +143,7 @@ updated: 2026-12-11
 > **拓扑加速与信息中心决策机制** 探讨二十一世纪计算机算力大幅提高与危机治理如何通过拓扑关系和算法拼接改变教育时间体验。
 
 > [!claim] Hardy, I., Phillips, L., Reyes, V., & Hamid, M. O.
-> **教育加速主义与疫情应急算法压缩学习过程** 在计算机算力快速扩张的第二机器时代，围绕读写、数学与科学分数开展学校管理与生源竞争，使时空压缩在当代呈现出质性升级（Brynjolfsson & McAfee, 2014; Buddeberg & Hornberg, 2017; Sellar & Cole, 2017）。这一过程同[[Topological Spatialisation|拓扑空间化]]及信息中心决策（Sellar & Gulson, 2019）交织，将传统教学节奏拧成令人焦躁的热年表（Leaton Gray, 2017）。新冠疫情停课期间，英国考试监管机构依据学校往年成绩与[[Class Size|班级规模]]推算普通教育高级程度证书（General Certificate of Education Advanced Level，GCE/A-level）分数、孟加拉国政府以 75% 十年级统考与 25% 八年级统考公式批出高中毕业证书全员自动通过，均绕开真实学习过程将过往数据压缩并直接投射为当下毕业结果，并在加速监视文化中削弱教师的专业判断权。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> **教育加速主义与疫情应急算法压缩学习过程** 在计算机算力快速扩张的第二机器时代，围绕读写、数学与科学分数开展学校管理与生源竞争，使时空压缩在当代呈现出质性升级（Brynjolfsson & McAfee, 2014; Buddeberg & Hornberg, 2017; Sellar & Cole, 2017）。这一过程同[[Topological Spatialisation|拓扑空间化]]及信息中心决策（Sellar & Gulson, 2019）交织，将传统教学节奏拧成令人焦躁的热年表（Leaton Gray, 2017）。[[COVID-19 Disruption to Schooling|新冠疫情停课]]期间，英国考试监管机构依据学校往年成绩与[[Class Size|班级规模]]推算普通教育高级程度证书（General Certificate of Education Advanced Level，GCE/A-level）分数、孟加拉国政府以 75% 十年级统考与 25% 八年级统考公式批出高中毕业证书全员自动通过，均绕开真实学习过程将过往数据压缩并直接投射为当下毕业结果，并在加速监视文化中削弱教师的[[Professional Judgment|专业判断]]权。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---
 
@@ -158,7 +165,7 @@ updated: 2026-12-11
 ---
 
 > [!tension] 核心张力
-> - **全球无界论（激进全球主义）** 认为时空压缩彻底宣告了“地理的终结”与“民族国家的消亡”，全球化将迅速抹平所有地域界限，形成同质化的无边界世界。
+> - **全球无界论（激进[[Globalism|全球主义]]）** 认为时空压缩彻底宣告了“地理的终结”与“民族国家的消亡”，全球化将迅速抹平所有地域界限，形成同质化的无边界世界。
 > - **地理不平衡发展论（批判历史唯物主义）** 坚持时空压缩是高度不平等的阶级过程；物理距离的缩短非但没有消弭不平等，反倒赋予了跨国流动资本更强的剥削与逃逸自由，而广大边缘劳工与贫困学生仍被牢牢禁锢在特定[[Space of Places|地方空间]]之中。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 106–107, 113–114)]]
 
 > [!warning] 适用局限
@@ -184,4 +191,4 @@ updated: 2026-12-11
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Arnove_2009_WorldSystems|Arnove (2009)]] — 运用时空压缩概念辨析全球化与[[World-Systems Theory|世界体系分析]]的理论边界，阐释跨国教育网络化与自下而上全球化抗争的生成机制。
-> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 将哈维的时空压缩与加速主义、拓扑关系结合，剖析标准化测验与疫情期间算法决策如何加速压缩学校与大学的教育时空。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 将哈维的时空压缩与加速主义、拓扑关系结合，剖析[[Standardized Tests|标准化测验]]与疫情期间算法决策如何加速压缩学校与大学的教育时空。

@@ -9,7 +9,7 @@ title: "Argument_Wiliam_2019_ERE"
 argument_key: "Argument_Wiliam_2019_ERE"
 argument_display_title: "Some reflections on the role of evidence in improving education"
 argument_kind: "journal-article"
-argument_related_count: 75
+argument_related_count: 77
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Literature Review]]"
   - "[[Lecturing]]"
   - "[[Variable]]"
+  - "[[Standardized Tests]]"
   - "[[Research Utilization]]"
   - "[[Construct]]"
   - "[[Homework]]"
@@ -97,6 +98,7 @@ related_persons:
   - "[[Robert Marzano]]"
   - "[[John Hattie]]"
   - "[[Robert Slavin]]"
+  - "[[Marcel Mauss]]"
   - "[[Jacob Cohen]]"
 related_facts:
   - "[[California Class Size Reduction 1996]]"
@@ -114,7 +116,7 @@ sources:
 part_of: ""
 status: draft
 created: '2026-05-01'
-updated: '2026-12-07'
+updated: 2026-12-18
 year: 2019
 doi: "10.1080/13803611.2019.1617993"
 citation_aliases:
@@ -227,7 +229,7 @@ isbn: ""
 > [!sub-claim] 1. 田纳西 STAR 项目入选学校偏大且分班遭家长干预，结果难以代表外州
 
 > [!case] 田纳西 STAR 小班化随机试验设计与成效（1985–1989）
-> 1985 年至 1989 年在美国田纳西州实施的[[Tennessee STAR Project 1985-1989|田纳西学生教师成就比项目]]（Student-Teacher Achievement Ratio, STAR）是设计最严谨、引用最广泛的小班化试验之一，统计学家弗雷德里克·莫斯特勒（Frederick Mosteller）誉之为“史上最重要的教育调查之一”（Mosteller, 1995, p. 113）。该项目满足了 RCT 的绝大多数要求（盲法除外）：幼儿园学生被随机分入小班（13 至 17 人）、大班（22 至 26 人）或配备助教的大班，教师也同样[[Random Assignment|随机分配]]至各班（这在美国尤为关键，因为许多学区允许高年资教师优先选班）。到二年级末，小班学生学业进度领先大班 3 个月，贫困与少数族裔学生的收益高达两倍（Grissmer, 1999; Molnar et al., 1999），且四年级回到常规班额后收益仍得以延续；Levin et al. (2007) 估算，从幼儿园至三年级持续就读小班可使高中毕业率提高 11 个百分点。
+> 1985 年至 1989 年在美国田纳西州实施的[[Tennessee STAR Project 1985-1989|田纳西学生教师成就比项目]]（Student-Teacher Achievement Ratio, STAR）是设计最严谨、引用最广泛的小班化试验之一，统计学家弗雷德里克·[[Marcel Mauss|莫斯]]特勒（Frederick Mosteller）誉之为“史上最重要的教育调查之一”（Mosteller, 1995, p. 113）。该项目满足了 RCT 的绝大多数要求（盲法除外）：幼儿园学生被随机分入小班（13 至 17 人）、大班（22 至 26 人）或配备助教的大班，教师也同样[[Random Assignment|随机分配]]至各班（这在美国尤为关键，因为许多学区允许高年资教师优先选班）。到二年级末，小班学生学业进度领先大班 3 个月，贫困与少数族裔学生的收益高达两倍（Grissmer, 1999; Molnar et al., 1999），且四年级回到常规班额后收益仍得以延续；Levin et al. (2007) 估算，从幼儿园至三年级持续就读小班可使高中毕业率提高 11 个百分点。
 
 > [!evidence-grid] STAR 项目[[Internal Validity|内部效度]]与外部代表性缺口
 > - **参与学校系统性不具代表性** 符合入选条件的学校每年级须有约 60 名学生（以便同时开设两个大班和一个小班），导致样本学校规模偏大；同时样本学校的非裔美国学生比例高于全州均值 40% 以上（Hanushek, 1999），由于少数族裔学生从缩班中获益更大，在少数族裔比例较低的地区推行缩班，预期效果将会打折扣。
@@ -259,7 +261,7 @@ isbn: ""
 > [!sub-claim] 1. 教师水平差距远大于分班方式的影响，好老师分给谁决定成绩高低
 
 > [!stat-cards] 教师质量差异的经验证据（美国）
-> - **0.15 SD** 美国标准化测验数据显示，教师质量每提升 1 个标准差（Standard Deviation, SD）对应学生成就提高约 0.15 个标准差（Hanushek & Rivkin, 2010）。
+> - **0.15 SD** 美国[[Standardized Tests|标准化测验]]数据显示，教师质量每提升 1 个标准差（Standard Deviation, SD）对应学生成就提高约 0.15 个标准差（Hanushek & Rivkin, 2010）。
 > - **6 : 12 : 24** 在一组 50 名教师中，由最高效教师任教的学生仅需 6 个月即可掌握普通教师需 12 个月、最低效教师需 24 个月才能完成的学业进度。
 
 > [!warrant]- 师资分配效应如何混淆能力分组研究结论

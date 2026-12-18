@@ -9,7 +9,7 @@ aliases:
 summary: "布雷彻等创立、阿诺夫引入比较教育学的批判社会运动与教育改革理论，指跨国界基层社会运动、原住民团体与教师工会依托数字通信构筑的以太流散空间，利用普世人权话语反哺抗争新自由主义自上而下的政策规训，通过跨国社会连带争取教育公平并推动世界体系向全球社会民主转型"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 40
+theory_related_count: 41
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[School Vouchers]]"
   - "[[Costs Benefits Ratio in Research Ethics]]"
   - "[[Multiculturalism]]"
+  - "[[Standardized Tests]]"
   - "[[Geopolitics]]"
   - "[[Nationalism]]"
   - "[[Creativity]]"
@@ -76,7 +77,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-29
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -210,7 +211,7 @@ updated: 2026-12-14
 > **分层依据** 结合布雷彻等（2000）、鲍尔斯顿与勒鲁瓦（1980）以及阿诺夫（2005, 2009）的社会运动与教育改革理论整合构建。
 
 > [!exegesis]- 北美自贸协定下教师工会反私有化跨国抗争
-> - **现象与问题** 北美自由贸易协定签署后，墨西哥与美国部分州政府在跨国金融机构与跨国资本推动下，试图推行包含全面削减公立教育拨款、引入私营教育券与强化高利害标准化测验的“现代化”教育法案；两国教师工会与原住民社群联合发起了持续的跨国抗议运动（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009]]）。
+> - **现象与问题** 北美自由贸易协定签署后，墨西哥与美国部分州政府在跨国金融机构与跨国资本推动下，试图推行包含全面削减公立教育拨款、引入私营教育券与强化高利害[[Standardized Tests|标准化测验]]的“现代化”教育法案；两国教师工会与原住民社群联合发起了持续的跨国抗议运动（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009]]）。
 > - **维度与材料**
 >   - *发起与目标轴双维测定* 审查官方改革方案，发现其源于跨国自贸协定与中央财政部的强制下达（D1.1 政策强加），核心目标在于压低公共福利支出以提供廉价劳动力（D2.1 经济积累取向）；而工会维权由墨西哥全国教育工作者协调会（CNTE）与美国进步教师工会自发组织（D1.2 草根自组织），其纲领聚焦扞卫免费公立教育与原住民文化自主权（D2.2 政治正义取向）。
 >   - *流散空间与规范反哺* 调取两国工会通过早期互联网建立的跨境通信记录（D1.2.2 流散空间），发现双方不仅实时共享反私有化抗议策略与课程资料，更联合起草宣言，援引[[UNESCO|联合国教科文组织]]全民教育宣言与联合国《世界人权宣言》第 26 条，指责国家推行[[Educational Privatisation|教育私有化]]是践踏受教育基本人权的违宪之举（D2.2.2 人权规范反向挪用）。

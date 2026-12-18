@@ -48,7 +48,9 @@ related_concepts:
   - "[[Research Topic]]"
   - "[[School Bullying]]"
   - "[[Community of Inquiry]]"
+  - "[[Gray Literature]]"
   - "[[Doctoral Dissertation]]"
+  - "[[Selection Bias]]"
   - "[[Within-Class Grouping]]"
   - "[[Falsification]]"
   - "[[Classroom Management]]"
@@ -86,14 +88,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-16
-updated: 2026-11-19
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kalmendal_2025_PsyArXiv"
 argument_key: "Argument_Kalmendal_2025_PsyArXiv"
 argument_display_title: "Visible flaws: A comprehensive quality assessment of Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 50
+argument_related_count: 52
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -298,7 +300,7 @@ issuing_organization: ""
 
 分布显示，小学技术应用完全基于上世纪八九十年代的 6 篇综述，2000 年之后的文献为 0；中学技术应用中 2010 年之后的文献同样为 0；电视观看时长的主要文献针对的是显像管电视机时代。用这些资料指导当下的智能教学决策，存在明显的时代错位。
 
-> [!sub-claim] 2. 多达 24 项影响因素完全基于未发表的灰色文献
+> [!sub-claim] 2. 多达 24 项影响因素完全基于未发表的[[Gray Literature|灰色文献]]
 
 从全库文献类型来看，期刊论文占绝大多数，但这掩盖了部分重要决策因素对单一学生论文的极端依赖。
 
@@ -334,7 +336,7 @@ issuing_organization: ""
 研究团队设计了穷尽性的逐项复现检验规程。
 
 > [!proc] 独立数据复现检验规程（Replication until failure）
-> 1. **随机排序** 利用随机数发生器对每个影响因素内收录的一阶元分析进行完全随机排序，排除主观选择偏差。
+> 1. **随机排序** 利用随机数发生器对每个影响因素内收录的一阶元分析进行完全随机排序，排除主观[[Selection Bias|选择偏差]]。
 > 2. **逐项查对** 调取一阶元分析原始期刊论文或报告全文，独立提取效应量、[[Sample Size Determination|样本量]]、研究数与效应数。
 > 3. **遇错即止** 一旦排序在前的元分析出现数值不一致或指标错位，即判定该影响因素数据复现失败并终止后续核验。
 

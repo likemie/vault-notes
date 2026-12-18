@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: canada
 person_region: "canada"
-person_related_count: 14
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Normal School]]"
   - "[[Paradigm]]"
   - "[[International Education]]"
+  - "[[Standardized Tests]]"
   - "[[Transnational Education]]"
   - "[[Scientific Paradigm]]"
   - "[[Area Studies]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-01
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-12-09
 > - **1910–1913** 留任哥伦比亚大学师范学院讲授教育学与比较教育课程，协助规划战前[[International Education|国际教育]]交流。
 > - **1913** 迁往加拿大，受聘多伦多大学安大略教育学院任教，成为加拿大现代教育研究与师资培训的核心学术带头人。
 > - **1918** 联合英美多位学者编著出版里程碑式教材《比较教育：六个现代国家教育体制之研究》，系统剖析美国、德国、英国、法国、加拿大与丹麦学制，成为全球大学通用比较教育教本。[[Argument_Rust_2009_Reflections|Rust et al. (2009, p. 122)]]
-> - **1920–1930年代** 在多伦多大学创立并主持教育研究系（Department of Educational Research），推动标准化测验、教育统计与心理测量在加拿大的制度化应用。
+> - **1920–1930年代** 在多伦多大学创立并主持教育研究系（Department of Educational Research），推动[[Standardized Tests|标准化测验]]、教育统计与心理测量在加拿大的制度化应用。
 > - **1941** 逝世于加拿大多伦多。
 
 ---

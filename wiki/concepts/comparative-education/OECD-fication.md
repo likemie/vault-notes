@@ -9,7 +9,7 @@ aliases:
 summary: "经合组织在缺乏法定强制力与财政制裁的情形下，依托跨国大规模量化测评、人力资本话语与软法规制，将原本属于民族国家主权专属管辖的公共教育转变为服务于知识经济与经济竞争力的国际基准议程，驱动全球教育政策向其评价标尺与治理范式实质趋同的宏观历史演进过程"
 type: concept
 domain: "comparative-education"
-related_count: 62
+related_count: 63
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Data Infrastructure]]"
   - "[[Variable]]"
   - "[[Policy Brokerage]]"
+  - "[[Standardized Tests]]"
   - "[[European Education Space]]"
   - "[[Multilateral Surveillance]]"
   - "[[Heterogeneity]]"
@@ -91,7 +92,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -158,7 +159,7 @@ updated: 2026-12-14
 > **国内权力配置与制度变迁机制** 探讨外部跨国数据进入主权国家内部后，如何非对称性地改变不同政治与专业利益集团的[[Discourse|话语]]权对比。
 
 > [!claim] Niemann & Martens
-> **不对称赋权与反对力量瓦解** 经合组织数据硬事实对国内体制产生影响，取决于其对国内政治力量对比的隐蔽重组。诉求与经合组织[[Human Capital Theory|人力资本]]与绩效问责导向一致的群体（如雇主联合会、财政与经济规划部门）获得了权威的客观实证支持；而传统抵制标准化测验与市场化改革的群体（如教师工会）由于缺乏对等量化数据而在公共辩论中丧失筹码，使政策制定者得以绕过议会审议僵局并强推结构重组。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, pp. 277–278)]]
+> **不对称赋权与反对力量瓦解** 经合组织数据硬事实对国内体制产生影响，取决于其对国内政治力量对比的隐蔽重组。诉求与经合组织[[Human Capital Theory|人力资本]]与绩效问责导向一致的群体（如雇主联合会、财政与经济规划部门）获得了权威的客观实证支持；而传统抵制[[Standardized Tests|标准化测验]]与市场化改革的群体（如教师工会）由于缺乏对等量化数据而在公共辩论中丧失筹码，使政策制定者得以绕过议会审议僵局并强推结构重组。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, pp. 277–278)]]
 
 > [!claim] Grek
 > **数据治理驱动[[European Education Space|欧洲教育空间]]同构** 经合组织生产的比较数据成为[[European Education|欧洲教育]]网络日常运转的基础语言，[[European Commission|欧盟委员会]]与成员国政府借由 PISA 等工具推行软性[[Multilateral Surveillance|多边监督]]，促使欧洲各[[Heterogeneity|异质性]]教育传统在产出控制与问责治理上趋于一致。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 25–28)]]

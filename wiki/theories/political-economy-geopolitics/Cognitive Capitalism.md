@@ -8,7 +8,7 @@ aliases:
 summary: "探讨后福特制时期资本积累逻辑向非物质劳动、知识与心智能力转移的批判政治经济学理论，揭示教育与学习如何被吸纳为劳动力交换价值增殖的润滑剂与发展主义强制工具。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 28
+theory_related_count: 29
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Learner Autonomy]]"
   - "[[Research Question]]"
   - "[[Performance Indicators]]"
+  - "[[Standardized Tests]]"
   - "[[High-Stakes Testing]]"
   - "[[Determinism]]"
   - "[[Bildung]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-18
-updated: 2026-12-05
+updated: 2026-12-18
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-12-05
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---------|:---------------|:-----------------|:-----------------|
 > | **命题一（资本吸纳）**<br>[[Argument_Larsen_2019_EducSci\|(Larsen, 2019, pp. 8–9)]] | **教育目标的工具化对齐维度**<br>教育体系在多大程度上将育人终极目的等同于国家经济竞争力和劳动力供给？ | 政策文本中对“创新人才”“经济增长极”“国际[[Competitiveness\|竞争力]]”与“技能缺口”的出现频次与权重。 | 若政策将学科教学的合法性完全锚定在未来就业率与薪资水平上，支持资本吸纳解释。 |
-> | **命题二（价值分裂）**<br>[[Argument_Larsen_2019_EducSci\|(Larsen, 2019, pp. 7–8)]] | **学习价值取向的商品化裂解维度**<br>评价体系在多大程度上将学业成就还原为可定价、可交换的量化凭证？ | 标准化测验成绩与排名在学校宣传、绩效拨款与生源竞争中的挂钩机制；非应试素养的边缘化程度。 | 若[[High-Stakes Testing\|高利害测验]]分数完全遮蔽了学生对知识的审美与道德理解，表明交换价值全面压制使用价值。 |
+> | **命题二（价值分裂）**<br>[[Argument_Larsen_2019_EducSci\|(Larsen, 2019, pp. 7–8)]] | **学习价值取向的商品化裂解维度**<br>评价体系在多大程度上将学业成就还原为可定价、可交换的量化凭证？ | [[Standardized Tests\|标准化测验]]成绩与排名在学校宣传、绩效拨款与生源竞争中的挂钩机制；非应试素养的边缘化程度。 | 若[[High-Stakes Testing\|高利害测验]]分数完全遮蔽了学生对知识的审美与道德理解，表明交换价值全面压制使用价值。 |
 > | **命题三（发展强制）**<br>[[Argument_Larsen_2019_EducSci\|(Larsen, 2019, pp. 8–9)]] | **主体化技术与自由治理维度**<br>学校在多大程度上通过“自主学习”与“发展主义”话语诱导学生展开无休止的自我监控？ | 自我评估表、个性化成长档案、反思日志的考核要求；学生对“停止学习即落后”的焦虑叙事。 | 若自发学习诉求转变为普遍的焦虑性内卷与过度劳作，印证以自由之名施加治理的有效运作。 |
 
 ---

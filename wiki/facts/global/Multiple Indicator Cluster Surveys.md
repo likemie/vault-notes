@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -27,8 +27,10 @@ related_concepts:
   - "[[Policy Brokerage]]"
   - "[[Social-Emotional Learning]]"
   - "[[Knowledge Mediation]]"
+  - "[[Horizontal Coordination]]"
   - "[[Learning Crisis]]"
   - "[[Test Validity]]"
+  - "[[Standardized Tests]]"
   - "[[Reliability]]"
   - "[[Higher-Order Thinking Skills]]"
 related_theories: []
@@ -47,13 +49,14 @@ related_facts:
   - "[[UNESCO]]"
   - "[[Learning Data Compact]]"
   - "[[PISA]]"
+  - "[[Demographic and Health Surveys]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Phyo_2025_SocSci]]"
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 > [!claim] 项目定位
@@ -98,7 +101,7 @@ updated: 2026-12-07
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 联合国儿童基金会派遣区域技术顾问团队开展高强度驻地封闭培训，确保每一位入户调查员掌握标准的儿童能力测试流程。
-> - **横向跨部门协同** 强制要求国家统计局打破部门藩篱，将教育部门学籍数据与卫生部门出生免疫记录进行入户实地核验。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 强制要求国家统计局打破部门藩篱，将教育部门学籍数据与卫生部门出生免疫记录进行入户实地核验。
 > - **动态反馈与调整** 在面临战乱或流行病突发情境时，敏锐部署卫星地理标记与电话辅助远程抽样替代技术。
 
 ---
@@ -120,7 +123,7 @@ updated: 2026-12-07
 > > [!axis] 入户简略[[Test Validity\|测验效度]] vs 学校标准心理测量学深度的技术争鸣
 > > 测量学家对 MICS 基础学习模块的测量精度提出学术审视。
 > >
-> > - **标准化测验学者** 质疑 MICS 基础学习模块由于受到入户访谈时长限制，仅采用了少数几道极简试题，其心理测量学[[Reliability\|信度]]与复杂[[Higher-Order Thinking Skills\|高阶思维]]解释力，远不能与[[OECD\|经合组织]] [[PISA]] 或[[World Bank\|世行]]支持的大型纸笔测验相提并论。
+> > - **[[Standardized Tests|标准化测验]]学者** 质疑 MICS 基础学习模块由于受到入户访谈时长限制，仅采用了少数几道极简试题，其心理测量学[[Reliability\|信度]]与复杂[[Higher-Order Thinking Skills\|高阶思维]]解释力，远不能与[[OECD\|经合组织]] [[PISA]] 或[[World Bank\|世行]]支持的大型纸笔测验相提并论。
 > > - **[[UNICEF\|儿童基金会]]反驳** 强调 MICS 的核心灵魂在于“包容性（Inclusiveness）”；任何纯学校测验都系统性遗漏了最弱势的失学、残障与流动难民儿童，MICS 提供的虽是基础认知刻度，却是唯一能捕捉“谁被遗忘在文明基准线之下”的实证镜鉴。
 >
 > > [!axis] 外部技术主导与主权国家统计能力的真实赋能
@@ -149,4 +152,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024, pp. 544–545)]] — 论述联合国儿童基金会以 MICS 微观家庭调查为工具参与全球教育治理的知识中介路径。
-> - [[Argument_Phyo_2025_SocSci|Phyo and Ilie (2025)]] — 结合 MICS 与 DHS 微观调查数据对老挝、越南与泰国等国高等教育获得的多维不平等进行跨期建模。
+> - [[Argument_Phyo_2025_SocSci|Phyo and Ilie (2025)]] — 结合 MICS 与 [[Demographic and Health Surveys|DHS]] 微观调查数据对老挝、越南与泰国等国高等教育获得的多维不平等进行跨期建模。

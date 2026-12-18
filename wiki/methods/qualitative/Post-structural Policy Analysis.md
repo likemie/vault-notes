@@ -9,7 +9,7 @@ summary: "基于福柯权力/知识与治理术视角及后结构主义认识论
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 35
+method_related_count: 36
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Competitiveness]]"
   - "[[Bureaucracy]]"
+  - "[[Standardized Tests]]"
   - "[[Social Economy]]"
 related_theories:
   - "[[Post-structuralism]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-08
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -123,7 +124,7 @@ updated: 2026-12-12
 
 > [!method-fit] 适用判断
 > - **适合使用** 剖析教育商业化转型、[[Neoliberalism|新自由主义]]问责改革、[[Competitiveness|国家竞争力]]政策文本解构以及[[Bureaucracy|官僚制]]度重构过程。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 379–381)]]
-> - **谨慎使用** 涉及微观课堂教学互动或大规模标准化测试统计有效性验证时，需与其他实证观察方法或量化模型结合。
+> - **谨慎使用** 涉及微观课堂教学互动或大规模[[Standardized Tests|标准化测试]]统计有效性验证时，需与其他实证观察方法或量化模型结合。
 > - **不适合使用** 评估政策因果[[Effect Size|效应量]]大小、测算公共支出投入产出弹性或制定即时性行政技术操作细则。
 
 ---

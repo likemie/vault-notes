@@ -8,7 +8,7 @@ summary: "信度作为内部一致性的形式，衡量多项目量表中各条�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 26
+method_related_count: 28
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Construct]]"
   - "[[Homophily]]"
+  - "[[Standardized Tests]]"
   - "[[Variable]]"
   - "[[Unit of Analysis]]"
   - "[[Epistemology]]"
@@ -29,6 +30,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Construct Validity]]"
   - "[[Operationalization]]"
+  - "[[Student Attitude]]"
 related_methods:
   - "[[Questionnaire]]"
   - "[[Survey Research]]"
@@ -50,7 +52,7 @@ related_theories:
   - "[[Classical Test Theory]]"
 status: draft
 created: 2026-05-31
-updated: 2026-12-03
+updated: 2026-12-18
 ---
 
 ---
@@ -59,7 +61,7 @@ updated: 2026-12-03
 > 内部一致性（Internal Consistency）是[[Reliability|信度]]在量化测量中的核心形式，衡量多项目量表中各条目（items）在单次测验中指向同一底层[[Construct|构念]]的统计[[Homophily|同质性]]程度（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al., 2011, Ch. 10, pp. 202–204]]）。
 
 > [!method-scope] 方法范围
-> - **研究对象** 心理量表、[[Questionnaire|问卷]]题项、标准化测验试题与多指标评估工具。
+> - **研究对象** 心理量表、[[Questionnaire|问卷]]题项、[[Standardized Tests|标准化测验]]试题与多指标评估工具。
 > - **问题类型** 适合回答测验题项是否协同测量单一潜[[Variable|变量]]、各题项间相关强度及量表同质性检验。
 > - **[[Unit of Analysis|分析单位]]** 测验题项、量表维度与受试者单次反应得分。
 > - **输出形式** 半分相关系数、Spearman-Brown 校正系数与 Cronbach's $\alpha$ 估计值。
@@ -145,7 +147,7 @@ updated: 2026-12-03
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 多项目单维度[[Scale Development|量表编制]]、态度与心理特质测量工具[[Reliability|信度]]检验、单次施测[[Questionnaire|问卷]]的质量评估（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022]]）。
+> - **适合使用** 多项目单维度[[Scale Development|量表编制]]、[[Student Attitude|态度]]与心理特质测量工具[[Reliability|信度]]检验、单次施测[[Questionnaire|问卷]]的质量评估（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022]]）。
 > - **谨慎使用** 包含明显子维度的综合性多维量表，需按各个独立子维度分别计算内部一致性，不可盲目合并计算全量表 $\alpha$。
 > - **不适合使用** 速度测验（Speed Tests，未作答题目会导致一致性虚高）或动态追踪跨期稳定性的研究设计。
 

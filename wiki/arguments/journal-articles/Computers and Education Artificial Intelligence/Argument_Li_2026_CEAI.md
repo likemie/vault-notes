@@ -76,10 +76,12 @@ related_concepts:
   - "[[Primary and Secondary Documents]]"
   - "[[Feedback]]"
   - "[[Externalization]]"
+  - "[[Adaptive Expertise]]"
   - "[[Area Studies]]"
   - "[[Instructional Design]]"
   - "[[Surface and Deep Learning]]"
   - "[[Publication Bias]]"
+  - "[[Standardized Tests]]"
   - "[[AI Agent in Education]]"
   - "[[Critical Thinking Assessment]]"
 related_theories:
@@ -122,14 +124,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-08-31
-updated: 2026-12-12
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Li_2026_CEAI"
 argument_key: "Argument_Li_2026_CEAI"
 argument_display_title: "The cognitive impact of ChatGPT in higher education: A systematic review of critical and creative thinking outcomes"
 argument_kind: "journal-article"
-argument_related_count: 90
+argument_related_count: 92
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -413,7 +415,7 @@ issuing_organization: ""
 > | **认知任务本质** | 一次性结果交付导向（重视产出速度与文面光滑度） | 递归式探究过程导向（重视思维[[Externalization\|外化]]、方案修改与迭代辩护） |
 > | **人机劳动分工** | 人类全盘让渡思考劳动，或陷入技术对立的零和博弈 | 工具承担机械检索与发散初筛，人类承担价值审定与批判裁决 |
 > | **学术诚信规制** | 基于侦测软件的“猫鼠游戏”式的惩罚性封堵 | 基于过程性对话日志、提示词追踪与反思答辩的透明治理 |
-> | **核心培养目标** | 静态的学科事实记忆与孤立的写作排版技能 | 兼具发散创新与严密批判的**自适应专业特长（Adaptive Expertise）** |
+> | **核心培养目标** | 静态的学科事实记忆与孤立的写作排版技能 | 兼具发散创新与严密批判的**自适应专业特长（[[Adaptive Expertise]]）** |
 
 > [!implication]- 课程、评价与政策层面的系统性推论
 > 1. **课程设计层面** 必须立即终结传统的、允许学生单向提交终稿的作业形式，转向基于项目学习（PBL）与设计思维（Design Thinking）的全程伴随式教学。
@@ -459,7 +461,7 @@ issuing_organization: ""
 
 > [!warning] 自述局限
 > - **语言与文献类型检索边界** 仅纳入以英文发表的同行评议期刊文献（截至 2025 年 4 月），排除了会议论文（如 LAK、AIED、L@S 等前沿阵地）、专著、预印本及非英语数据库文献，可能存在潜在的[[Publication Bias\|发表偏倚]]并错失最新的方法学创新试点。
-> - **初级研究的方法学[[Heterogeneity\|异质性]]** 纳入文献在研究设计、[[Construct\|构念]]界定与测量工具上存在极大异质性（定性反思、主观自陈调查与实验测验并存），绝大多数研究缺乏对照组、标准化测验或长期纵向追踪，限制了因果效应推断与量化[[Meta-analysis\|元分析]]的开展。
+> - **初级研究的方法学[[Heterogeneity\|异质性]]** 纳入文献在研究设计、[[Construct\|构念]]界定与测量工具上存在极大异质性（定性反思、主观自陈调查与实验测验并存），绝大多数研究缺乏对照组、[[Standardized Tests|标准化测验]]或长期纵向追踪，限制了因果效应推断与量化[[Meta-analysis\|元分析]]的开展。
 > - **技术迭代与横断时间敏感性** 大语言模型技术演进迅猛，不同研究测试的模型版本差异显著（[[General Purpose Technology|GPT]]-3.5、GPT-4 等）；随着多模态与[[AI Agent in Education\|智能体]]技术的融合，部分早期静态文本交互的实证结论可能面临重构需求。
 > - **测量不对称性与自陈偏倚** [[Critical Thinking Assessment\|批判性思维评估]]过多依赖学生的间接自我报告与主观反思[[Questionnaire\|问卷]]，而[[Creativity\|创造性思维]]则较多采用客观行为测验，测量维度的不对称性可能放大了不同领域效应稳健性的表观差异。
 

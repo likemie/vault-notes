@@ -7,7 +7,7 @@ title: "Argument_Sahlgren_2015_CPS"
 argument_key: "Argument_Sahlgren_2015_CPS"
 argument_display_title: "Real Finnish Lessons: The true story of an education superpower"
 argument_kind: "report"
-argument_related_count: 90
+argument_related_count: 91
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -29,7 +29,7 @@ related_theories:
   - "[[Wealth Effect in Education]]"
 status: active
 created: 2026-11-06
-updated: 2026-12-17
+updated: 2026-12-18
 tags:
   - theme/pisa
   - theme/comparative-education
@@ -54,6 +54,7 @@ related_concepts:
   - "[[Class Size]]"
   - "[[School Choice]]"
   - "[[Document]]"
+  - "[[Standardized Tests]]"
   - "[[Cultural Capital]]"
   - "[[Kansankynttilä]]"
   - "[[Dual School System]]"
@@ -178,7 +179,7 @@ related_methods:
 > | 样本层面 | 构成 |
 > |---|---|
 > | **跨国评估样本** | 涵盖 1965 年 FIMS、1970/1983 年科学研究、1991 年阅读研究、1995–2011 年 TIMSS、2000–2012 年历届 PISA，以及 2012 年 PIAAC 成人素养样本。 |
-> | **国内认知样本** | 芬兰国防军数十万名 18 至 20 岁入伍男青年的算术、言语推理及空间逻辑矩阵标准化测试档案。 |
+> | **国内认知样本** | 芬兰国防军数十万名 18 至 20 岁入伍男青年的算术、言语推理及空间逻辑矩阵[[Standardized Tests\|标准化测试]]档案。 |
 > | **境内族群样本** | PISA 2009 芬兰境内瑞典语少数族裔超额抽样样本与芬兰语主体样本的跨期对比微观数据。 |
 > | **质性访谈样本** | 2014 年 9 月在赫尔辛基及周边地区对 20 余位前教育部长、教育委员会决策官员、大学教育学教授与一线中小学校长的深度实地访谈记录。 |
 

@@ -11,9 +11,9 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 39
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 41
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
 period: "1990s–至今"
 initiator_organization: "范德堡大学（Vanderbilt University）"
@@ -40,6 +40,8 @@ related_concepts:
   - "[[Document]]"
   - "[[Causality]]"
   - "[[Attrition]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Standardized Tests]]"
   - "[[Dependent Variable]]"
   - "[[Business as Usual]]"
   - "[[Literature Search]]"
@@ -75,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -136,10 +138,10 @@ updated: 2026-11-15
 > [!finding-cards] 核心实证结论与 [[Every Student Succeeds Act\|ESSA]] 证据分级
 > - **全班预防与靶向补救双重增益** 在[[Robert Slavin\|罗伯特·斯拉文]]（Robert Slavin）针对小学阅读实证方案的[[Meta-analysis\|元分析]]综合中，PALS 一年级全班阅读干预展现出高达 $+0.58$ 的加权[[Effect Size\|效应量]]，达到 ESSA 证据第二层级（Tier 2，中等证据）。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 23)]]
 > - **弱势与二语学童显著受益** Sáenz et al. (2005) 等多项研究证实，PALS 显著缩小了西语裔英语学习者及特殊教育需要学童与普通同伴的学业差距。
-> - **极高的实施性价比** 相比每年每校需耗资数万美元的全校性综合改革（CSR）方案，PALS 仅需少量耗材手册与短期教师培训，是全美投入产出比最高的循证教学策略之一。
+> - **极高的实施性价比** 相比每年每校需耗资数万美元的全校性综合改革（CSR）方案，PALS 仅需少量耗材手册与短期教师培训，是全美投入产出比最高的[[Evidence-Based Teaching|循证教学]]策略之一。
 
 > [!stat-cards]- 关键实证数据
-> - **$+0.58$** （$+0.58$ 一年级阅读效应量） 经独立标准化测试验证的一年级阅读干预效应量（[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019, p. 23]]）。
+> - **$+0.58$** （$+0.58$ 一年级阅读效应量） 经独立[[Standardized Tests|标准化测试]]验证的一年级阅读干预效应量（[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019, p. 23]]）。
 > - **$+0.20 \sim +0.35$** （跨学科平均增益） Fuchs 团队多中心试验中阅读流畅度与数学运算技能的稳定正向效应量区间。
 > - **5** （权威清算中心审查） 涵盖 [[National Dropout Prevention Center\|NDPC]]、[[Blueprints for Healthy Youth Development\|Blueprints]]、[[Best Evidence Encyclopedia\|BEE]]、[[What Works Clearinghouse\|WWC]] 与 [[Clearinghouse for Military Family Readiness Continuum of Evidence\|CMFR]] 的全方位循证审查（[[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024]]）。
 

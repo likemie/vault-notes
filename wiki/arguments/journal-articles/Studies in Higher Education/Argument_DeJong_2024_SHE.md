@@ -7,7 +7,7 @@ title: "Argument_DeJong_2024_SHE"
 argument_key: "Argument_DeJong_2024_SHE"
 argument_display_title: "How do professional staff influence academic knowledge development? A literature review and research agenda"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -52,6 +52,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Structural Holes]]"
   - "[[Research Universities]]"
+  - "[[Gray Literature]]"
 related_theories:
   - "[[Institutional Logics]]"
   - "[[Institutional Work]]"
@@ -88,7 +89,7 @@ sources:
 part_of:
 status: draft
 created: 2026-11-26
-updated: 2026-12-03
+updated: 2026-12-18
 ---
 
 ---
@@ -386,7 +387,7 @@ updated: 2026-12-03
 ---
 
 > [!warning] 自述局限
-> - **检索语种与学术数据库范围局限** 文献检索仅纳入英语文献及 WoS、Scopus 等索引学术出版物，主动排除了灰色文献与行业专业报告；尽管前五位高产研究者中多数具备专业支持人员从业背景，排除非学术实务报告仍可能漏掉从业者自己总结的部分内部经验。
+> - **检索语种与学术数据库范围局限** 文献检索仅纳入英语文献及 WoS、Scopus 等索引学术出版物，主动排除了[[Gray Literature|灰色文献]]与行业专业报告；尽管前五位高产研究者中多数具备专业支持人员从业背景，排除非学术实务报告仍可能漏掉从业者自己总结的部分内部经验。
 > - **未逐篇评价既有研究的方法与理论深度** 仅梳理纳入实证文献在概念框架与研究设计上的整体分布，未逐篇考核各自的方法严谨度与理论展开细节。
 > - **研究假说尚待后续实证检验** 有关制度逻辑转变（尤其是私营部门经验的具体能力内涵）、知识趋同假说、非精英大学中影响更强之预期以及幕后行政岗位对信用循环之作用的判断，在该综述中均作为待检命题提出。其中非近研岗位通过资源管理影响信用循环的部分设想已由 [[Argument_DeJong_2026_SHE|de Jong (2026)]] 通过访谈展开初步检验，其余命题仍待依托长期[[Ethnography|民族志]]配合问卷改编、社会网络分析与文本追踪加以检验。
 

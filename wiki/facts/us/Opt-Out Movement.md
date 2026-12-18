@@ -11,7 +11,7 @@ subtype: event
 region: "us"
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Learning Gain]]"
+  - "[[Standardized Tests]]"
   - "[[Creativity]]"
   - "[[Discourse]]"
   - "[[Progressive Education]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-11-19
 ---
 
 > [!citation-card] 退考运动倡导声明
-> 退考家长与草根联盟公开声明，标准化测验无法真实衡量学生的复杂思维与[[Creativity|创造力]]，高利害考核导致学校课程严重剥离艺术、体育与人文体验；拒绝参与统考旨在保护儿童免受过度量化考核的伤害，捍卫公立教育的公共性。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
+> 退考家长与草根联盟公开声明，[[Standardized Tests|标准化测验]]无法真实衡量学生的复杂思维与[[Creativity|创造力]]，高利害考核导致学校课程严重剥离艺术、体育与人文体验；拒绝参与统考旨在保护儿童免受过度量化考核的伤害，捍卫公立教育的公共性。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 >
 > *These social movements, which tend to be led by middle-class families, articulate a very sophisticated narrative regarding the non-desired educational effects of standardized testing, and are particularly skillful in managing social media and performing innovative collective actions.*
 

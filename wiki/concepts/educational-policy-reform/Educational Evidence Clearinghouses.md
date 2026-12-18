@@ -13,7 +13,7 @@ aliases:
 summary: "循证教育治理中的制度化中介机构，指通过设定因果证据标准、审查实证研究并发布项目有效性评级的专业实体平台；在更广泛的知识治理中涵盖部委嵌入、自主资助与独立慈善等多元制度谱系；实证研究表明其评级面临显著的跨机构门槛分歧与构念效度挑战，且在长效存续上面临2至3年短期政治预算周期的制度性制约。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 166
+related_count: 167
 related_level: 16
 related_stars: "💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Dialogue in Education]]"
   - "[[Attrition]]"
   - "[[Literature Search]]"
+  - "[[Gray Literature]]"
   - "[[Variable]]"
   - "[[Evaluator Independence]]"
   - "[[Fade-out Effect]]"
@@ -206,7 +207,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -251,7 +252,7 @@ updated: 2026-12-17
 
 > [!feature] 清算中心评级运作的五大操作环节（[[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024]]）
 > - **[[Evidence Standards\|证据标准]]制定（Standard Setting）** 明确界定何种研究设计具备因果证据效力。普遍推崇 [[Randomised Controlled Trials\|随机对照试验]]（RCT），但在集群随机校正（[[Hierarchical Linear Model\|HLM]]/[[Intraclass Correlation Coefficient\|ICC]]）、[[Attrition|样本流失]]模型（Attrition Models）、[[Intent-to-Treat Analysis\|意向治疗分析]]（ITT）与准实验（[[Quasi-Experimental Designs\|QED]]）上设定了悬殊的技术门槛([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 8–11]])。
-> - **[[Literature Search\|文献检索]]与准入筛选（Literature Screening）** 依据机构资助与使命筛选[[Document|文献]]池。部分机构强制要求同行评审学术期刊（如 [[Clearinghouse for Military Family Readiness Continuum of Evidence\|CMFR]]、[[California Evidence Based Clearinghouse for Child Social and Economic Welfare\|CEBC]]），部分机构依托充足财政预算开展大规模灰色文献与委托评估报告审查（如 [[What Works Clearinghouse\|WWC]]；[[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 6–8]]）。
+> - **[[Literature Search\|文献检索]]与准入筛选（Literature Screening）** 依据机构资助与使命筛选[[Document|文献]]池。部分机构强制要求同行评审学术期刊（如 [[Clearinghouse for Military Family Readiness Continuum of Evidence\|CMFR]]、[[California Evidence Based Clearinghouse for Child Social and Economic Welfare\|CEBC]]），部分机构依托充足财政预算开展大规模[[Gray Literature|灰色文献]]与委托评估报告审查（如 [[What Works Clearinghouse\|WWC]]；[[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 6–8]]）。
 > - **单项研究因果质量评估（Study Quality Appraisal）** 对单项研究设计的[[Internal Validity\|内部效度]]进行独立技术审查，重点核验基线等值性、样本流失偏倚风险以及潜在混杂[[Variable\|变量]]控制([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 8–10]])。
 > - **跨研究[[Research Synthesis|证据综合]]与最高门槛判定（Evidence Synthesis & Highest Hurdle）** 决定项目获得最高评级的前置条件，核心分歧集中于 **[[Evaluator Independence\|独立评估者]]复制（Evaluator Independence）**、**12 个月[[Fade-out Effect\|干预后持续效果]]（Sustained Effects）** 以及 **[[Iatrogenic Effects in Education\|医源性伤害]]排除（Iatrogenic Harm）**([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 11–15]])。
 > - **面向实践者的信息转译与发布（Public Dissemination）** 将高度复杂的微观计量模型与统计参数转换为分层评级语言（如 Recommended / Promising / TIER 1），发布于开放数据库供政策制定者与学校校长检索采纳([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, p. 4]])。

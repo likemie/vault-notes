@@ -10,38 +10,41 @@ aliases:
 summary: "通过增加每日在校课时、延长学期天数或提供系统课后辅导以增加学生在校学习与活动总量的组织改革举措。教育捐赠基金会（EEF）元分析显示其对整体学业成就具有中等促进效应（+3 个月学业进展，SMD = 0.19）；在宏观教育改革中常被作为兼顾学业提升与社会公平的核心政策议程（如丹麦 2014 年综合学校改革），其实施效能关键取决于新增时间的教学实质与师生精力负荷管理（Volmari et al., 2025）。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 26
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
 status: active
 related_concepts:
-  - "[[Theoretical Perspective]]"
-  - "[[Time on Task]]"
-  - "[[Cultural Capital]]"
-  - "[[Document]]"
+  - "[[Learner Autonomy]]"
   - "[[Differentiated Instruction]]"
   - "[[Academic Achievement]]"
-  - "[[Learner Autonomy]]"
   - "[[Learning Progression]]"
   - "[[Extracurricular Activities]]"
+  - "[[Cultural Capital]]"
+  - "[[Social Reproduction]]"
   - "[[Heterogeneity]]"
   - "[[Small Group Tuition]]"
+  - "[[Evaluation Research]]"
+  - "[[Alienation]]"
   - "[[Discourse]]"
+  - "[[Competitiveness]]"
   - "[[Charter Schools]]"
   - "[[Creativity]]"
-  - "[[Concept Mapping]]"
+  - "[[Time on Task]]"
+  - "[[Variable]]"
   - "[[Formative Assessment]]"
   - "[[School Autonomy]]"
   - "[[Output-Oriented Governance]]"
+  - "[[Standardized Tests]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
 related_facts:
-  - "[[Gesamtschule]]"
   - "[[Danish Evaluation Institute]]"
   - "[[Cram Schools]]"
   - "[[Education Endowment Foundation]]"
+  - "[[Gesamtschule]]"
   - "[[A Nation at Risk 1983]]"
 related_arguments:
   - "[[Argument_Volmari_2025_CE]]"
@@ -53,7 +56,7 @@ tags:
   - theme/evidence-based-policy
   - eef
 created: 2026-10-25
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -86,12 +89,12 @@ updated: 2026-12-15
 ---
 
 > [!feature] 核心要素与理论视阈
-> - **名义时间与任务时间的区分** 物理在校时长的扩张只有转化为高专注度的学术学习时间（Academic Learning Time）与[[Time on Task|任务专注时间]]，才能产生真实认知增量。
+> - **名义时间与任务时间的区分** 物理在校时长的扩张只有转化为高专注度的学术学习时间（Academic Learning Time）与任务专注时间，才能产生真实认知增量。
 > - **教学内容的复合化再组织** 延长的课时通常整合学科精熟辅导、[[Differentiated Instruction|差异化教学]]支架、日常体育锻炼与社会情感拓展等多维模块。
 > - **财政与人力密集性** 实施学时延长需要充足的校舍维护预算、[[Extracurricular Activities|课外活动]]耗材以及高强度的教师工时与辅助人员投入。
 > - **学习机会理论（Opportunity to Learn，OTL）** Carroll（1963）指出学习时间总量是认知积累与技能熟练的基础载体，增加教学与任务专注时间直接关系到知识获取上限。
 > - **补偿性教育视阈** Coleman et al.（1966）指出处境不利家庭往往缺乏课后学术辅导与[[Cultural Capital|文化资本]]支持，延长在校时间试图通过公共资源均等覆盖缩小课后与假期拉大的阶层学业鸿沟。
-> - **福利国家社会再生产与劳动力支持视阈** 延长学校日在现代福利社会承担超越学科教学的社会功能，通过提供可靠日间监护支持女性劳动力市场参与，并构筑全纳性社会整合空间。
+> - **福利国家[[Social Reproduction|社会再生产]]与劳动力支持视阈** 延长学校日在现代福利社会承担超越学科教学的社会功能，通过提供可靠日间监护支持女性劳动力市场参与，并构筑全纳性社会整合空间。
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -106,7 +109,7 @@ updated: 2026-12-15
 > **有效认知时间优先** 单纯增加物理在校时长无法保证学习效果的线性提升；新增课时的教学组织结构与师生互动深度决定了最终认知收益。
 
 > [!claim] [[Education Endowment Foundation|Education Endowment Foundation]]
-> **高异质性下的教学内容决定机制** [[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation，EEF）教与学工具包的大规模[[Meta-analysis|元分析]]综合显示，延长在校时间对整体学业成就具有中等平均促进效应，但不同研究之间的[[Heterogeneity|异质性]]极高。将新增时间用于有针对性的[[Small Group Tuition|小组辅导]]与高阶学习支持时能产生清晰收益，用于机械看管或低质自习时效应趋近于零。
+> **高[[Heterogeneity|异质性]]下的教学内容决定机制** [[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation，EEF）教与学工具包的大规模[[Meta-analysis|元分析]]综合显示，延长在校时间对整体学业成就具有中等平均促进效应，但不同研究之间的[[Heterogeneity|异质性]]极高。将新增时间用于有针对性的[[Small Group Tuition|小组辅导]]与高阶学习支持时能产生清晰收益，用于机械看管或低质自习时效应趋近于零。
 
 ---
 
@@ -114,7 +117,7 @@ updated: 2026-12-15
 > **多目标政策重载** 在国家层面的学校制度改革中，延长学校日常被同时赋予促进社会融合、释放劳动力与提升统考表现等多重使命。
 
 > [!claim] Volmari, K., et al.
-> **丹麦综合学校改革中的证据背书与合法化定位** 丹麦在 2014 年公立学校改革（Folkeskole Reform）中将延长学校日确立为核心举措，并依托丹麦评估研究所等官方受托报告论证其科学性。政策制定者将更长学时同差异化教学与学业提升直接绑定，借以平息财政重组与工时调整带来的工会冲突，反映出延长学时在政治合法化论述中的工具性定位。[[Argument_Volmari_2025_CE|(Volmari et al., 2025)]]
+> **丹麦[[Gesamtschule|综合学校]]改革中的证据背书与合法化定位** 丹麦在 2014 年公立学校改革（Folkeskole Reform）中将延长学校日确立为核心举措，并依托丹麦[[Evaluation Research|评估研究]]所等官方受托报告论证其科学性。政策制定者将更长学时同差[[Alienation|异化]]教学与学业提升直接绑定，借以平息财政重组与工时调整带来的工会冲突，反映出延长学时在政治合法化论述中的工具性定位。[[Argument_Volmari_2025_CE|(Volmari et al., 2025)]]
 
 ---
 
@@ -137,8 +140,8 @@ updated: 2026-12-15
 
 > [!dev-timeline] 概念演变
 > - **1963 年 — 提出学习机会理论** John B. Carroll 发表《学校学习模型》（*A Model of School Learning*），确立有效学习时间与学习机会理论基石。
-> - **1983 年 — 国家竞争力焦虑推动延长学时倡议** 美国《国家处在危险之中》（*[[A Nation at Risk 1983|A Nation at Risk]]*）报告呼吁大幅延长学校日与学年总天数，以应对国际经济竞争压力。
-> - **2000 年代初 — 美国特许学校高强度实践** 以 KIPP 为代表的美国[[Charter Schools|特许学校]]将延长在校时间作为核心办学模式，在弱势社区取得短期统考成绩提振。
+> - **1983 年 — [[Competitiveness|国家竞争力]]焦虑推动延长学时倡议** 美国《国家处在危险之中》（*[[A Nation at Risk 1983|A Nation at Risk]]*）报告呼吁大幅延长学校日与学年总天数，以应对国际经济竞争压力。
+> - **2000 年代初 — 美国[[Charter Schools|特许学校]]高强度实践** 以 KIPP 为代表的美国[[Charter Schools|特许学校]]将延长在校时间作为核心办学模式，在弱势社区取得短期统考成绩提振。
 > - **2014 年 — 丹麦全日制综合学校立法改革** 丹麦通过基础公立学校重大改革法案，全面推行更长学校日并重构教师工时协议，引发欧洲对全日制福利学校的广泛研讨。[[Argument_Volmari_2025_CE|(Volmari et al., 2025)]]
 > - **2025 年 — EEF 循证综合更新** EEF 教与学工具包完成新一轮大规模循证综合更新，确立延长在校时间对学业进展的中等平均[[Effect Size|效应量]]及成本效益边界。
 
@@ -171,13 +174,13 @@ updated: 2026-12-15
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Time on Task]] | 概念 | 决定名义在校时长能否转化为真实认知增量的核心中介变量。 |
+> | [[Time on Task]] | 概念 | 决定名义在校时长能否转化为真实认知增量的核心中介[[Variable\|变量]]。 |
 > | [[Differentiated Instruction]] | 概念 | 延长学校日改革中常与新增课时绑定的微观教学组织配套举措。 |
 > | [[Small Group Tuition]] | 概念 | EEF 证据中使新增在校时间产生较高学业收益的代表性辅导形态。 |
 > | [[Formative Assessment]] | 概念 | 支撑延长课时期间精准诊断与反馈的核心教学评估机制。 |
 > | [[Cram Schools]] | 概念 | 与公立延长在校时间形成公私资源与公平效应对照的影子教育形态。 |
 > | [[School Autonomy]] | 概念 | 弹性学时与地方课程调配所依赖的学校治理边界。 |
-> | [[Output-Oriented Governance]] | 概念 | 推动宏观学时改革绑定标准化测验与证据背书的治理框架。 |
+> | [[Output-Oriented Governance]] | 概念 | 推动宏观学时改革绑定[[Standardized Tests\|标准化测验]]与证据背书的治理框架。 |
 > | [[Gesamtschule]] | 事实 | 丹麦 2014 年延长学校日改革所依托的基础综合学校制度语境。 |
 > | [[Danish Evaluation Institute]] | 事实 | 在丹麦 2014 年改革中为延长学校日提供评估报告支撑的官方机构。 |
 > | [[Education Endowment Foundation]] | 事实 | 发布延长在校时间元分析汇总效应与成本效益评级的循证机构。 |

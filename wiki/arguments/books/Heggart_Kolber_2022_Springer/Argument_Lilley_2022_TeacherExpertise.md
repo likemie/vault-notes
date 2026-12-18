@@ -7,9 +7,9 @@ title: "Argument_Lilley_2022_TeacherExpertise"
 argument_key: "Argument_Lilley_2022_TeacherExpertise"
 argument_display_title: "The demise of teacher expertise and agency by the “evidence-based discourse”"
 argument_kind: "book-chapter"
-argument_related_count: 69
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 70
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "Lilley, G."
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Student Motivation]]"
   - "[[Variable]]"
   - "[[Determinism]]"
+  - "[[Standardized Tests]]"
   - "[[Class Size]]"
   - "[[Direct Instruction]]"
   - "[[School Autonomy]]"
@@ -111,7 +112,7 @@ sources:
 part_of: "[[Heggart_Kolber_2022_Springer]]"
 status: draft
 created: 2026-12-07
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -235,7 +236,7 @@ updated: 2026-12-15
 ---
 
 > [!claim|step] 论证步骤三　教师[[Determinism|决定论]]掩盖了办学条件不足，把系统性责任全推给普通教师
-> 行政系统借助哈蒂关于教师方差占 30% 的图形修辞与 NAPLAN、PISA 标准化测验，把[[Class Size|班级规模]]、经费与学生家庭背景归为干扰项，从而为削减资源投入与实施机械清单检查提供合法性，最终诱发教师职业倦怠与大规模离职潮（pp. 49–50, 52–55）。
+> 行政系统借助哈蒂关于教师方差占 30% 的图形修辞与 NAPLAN、PISA [[Standardized Tests|标准化测验]]，把[[Class Size|班级规模]]、经费与学生家庭背景归为干扰项，从而为削减资源投入与实施机械清单检查提供合法性，最终诱发教师职业倦怠与大规模离职潮（pp. 49–50, 52–55）。
 
 > [!sub-claim] 1. 教师占 30% 方差缺乏文献依据，学校却借此拒绝对大班额作出改变
 

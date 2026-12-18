@@ -10,7 +10,7 @@ summary: "心理测量学与大规模标准化测验中用于诊断题目偏差�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 28
+method_related_count: 29
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Epistemic Stances]]"
   - "[[Interaction Effect]]"
+  - "[[Teacher Qualifications]]"
   - "[[Heterogeneity]]"
   - "[[Cultural Validity]]"
 related_theories: []
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-11-11
 > - **适合使用**
 >   1. **跨国测验的翻译与文化适应性审查** 在 [[PISA]]、[[TIMSS]] 等跨国评估中，检验源语言试题（英语/法语）翻译为数十种本土语言版本后，是否因语意多义性或文化习俗差异导致特定国家学生答题受损。
 >   2. **测验性别公平性审查** 检验数理题目是否过度引入具有特定性别经验偏向的情境（如汽车发动机机械构造或特定编织工艺）。
->   3. **高利害标准化入学与资格考试** SAT、ACT、GRE、教师资格统考题库在投入正式实测前的预试筛选与偏差剔除。
+>   3. **高利害标准化入学与资格考试** SAT、ACT、GRE、[[Teacher Qualifications|教师资格]]统考题库在投入正式实测前的预试筛选与偏差剔除。
 > - **谨慎使用**
 >   - [[Sample Size Determination|样本量]]在数万人以上的超大型数据集；此时极微弱且无实质教学意义的细微差异也会表现为卡方统计学显著，研究者必须以实际[[Effect Size|效应量]]大小而非 $p$ 值作为主要决策依据。
 > - **不适合使用**

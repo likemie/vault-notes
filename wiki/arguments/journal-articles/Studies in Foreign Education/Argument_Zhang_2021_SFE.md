@@ -35,6 +35,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Magnet Schools]]"
   - "[[Advanced Placement Program]]"
+  - "[[Standardized Tests]]"
   - "[[Extending School Time]]"
   - "[[Academic Achievement]]"
   - "[[Higher-Order Thinking Skills]]"
@@ -86,7 +87,6 @@ related_persons:
 related_facts:
   - "[[United Nations International School]]"
   - "[[National Center for Education Statistics]]"
-  - "[[EdStats]]"
   - "[[Elementary and Secondary Education Act of 1965]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Every Student Succeeds Act]]"
@@ -113,7 +113,7 @@ sources:
 part_of:
 status: draft
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Zhang_2021_SFE"
@@ -142,7 +142,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 1971 年至 2020 年底 IB 项目，重点为国际文凭大学预科项目（[[IB Diploma Programme|International Baccalaureate Diploma Programme]]，IBDP）在美国公立学校体系中的政策成因、追踪成效与社会争议。
 > - **张力** 跨国精英课程与大众公立教育之间的生源转型、联邦质量与竞争力诉求与地方保守主义文化抵制之间的冲突、低收入群体受教育机会扩大与阶层内部学业差距延续之间的并存。
-> - **贡献** 将美国 IB 公立化系统归因于四条联邦教育政策主线，整合威斯康辛大学、[[National Center for Education Statistics|美国教育统计中心]]（National Center for [[EdStats|Education Statistics]]，NCES）与斯坦福研究基金会（Stanford Research Institute，SRI Education）的纵向数据检验其质量与公平效应，并为中国国际教育政策提供开放本土化的比较参照。
+> - **贡献** 将美国 IB 公立化系统归因于四条联邦教育政策主线，整合威斯康辛大学、[[National Center for Education Statistics|美国教育统计中心]]（National Center for Education Statistics，NCES）与斯坦福研究基金会（Stanford Research Institute，SRI Education）的纵向数据检验其质量与公平效应，并为中国国际教育政策提供开放本土化的比较参照。
 
 > [!contrast-table] 中美两国 IB 发展格局与政策取向对照（截至 2020 年底）
 > | 比较维度 | 中国情境 | 美国情境 |
@@ -213,7 +213,7 @@ issuing_organization: ""
 >
 > - **2001–2011 年：NCLB 问责促使公立校转向高质量预科项目**
 >
->   小布什政府颁布《不让一个孩子掉队法》（NCLB），确立问责制与标准化测试两大核心机制：各州须制定逐年递进的适当年度进步率（[[Adequate Yearly Progress]]，AYP），对 3–8 年级学生实施阅读与数学年度测试，每校参考率须不低于 95%；若低收入或少数族裔等特定群体未达标，学校将受处罚或失去拨款，连续五年不达标则由州政府接管、重组或关闭，同时由美国教育进步评估机构评估各州质量（U.S. Department of Education, 2001）。NCLB 生效后，Title I 学校面临严峻问责压力，而教师专业发展、放学后项目、教室技术化、暑期项目、[[Extending School Time|延长在校时间]]及校车服务等大量常规项目均未被证明能切实提升[[Academic Achievement|学业成就]]（Dynarski, 2016, pp. 1–5）。由于 IB 属于少数经验证可提高学业成就的项目，Title I 使用指南明确推荐学校开展“旨在增加教育机会和有助于学生在高质量的先修课程中取得成功以在高中阶段获取大学学分的项目（比如 AP、IB 等课程项目）”（ESEA, 2021）。这一导向促使 2000–2011 年美国 IBDP 项目数量增长近 3 倍，平均每月有 4 所学校新开设 IBDP（Bunnell, 2012, p. 58）。
+>   小布什政府颁布《不让一个孩子掉队法》（NCLB），确立问责制与[[Standardized Tests|标准化测试]]两大核心机制：各州须制定逐年递进的适当年度进步率（[[Adequate Yearly Progress]]，AYP），对 3–8 年级学生实施阅读与数学年度测试，每校参考率须不低于 95%；若低收入或少数族裔等特定群体未达标，学校将受处罚或失去拨款，连续五年不达标则由州政府接管、重组或关闭，同时由美国教育进步评估机构评估各州质量（U.S. Department of Education, 2001）。NCLB 生效后，Title I 学校面临严峻问责压力，而教师专业发展、放学后项目、教室技术化、暑期项目、[[Extending School Time|延长在校时间]]及校车服务等大量常规项目均未被证明能切实提升[[Academic Achievement|学业成就]]（Dynarski, 2016, pp. 1–5）。由于 IB 属于少数经验证可提高学业成就的项目，Title I 使用指南明确推荐学校开展“旨在增加教育机会和有助于学生在高质量的先修课程中取得成功以在高中阶段获取大学学分的项目（比如 AP、IB 等课程项目）”（ESEA, 2021）。这一导向促使 2000–2011 年美国 IBDP 项目数量增长近 3 倍，平均每月有 4 所学校新开设 IBDP（Bunnell, 2012, p. 58）。
 >
 > - **2015 年起：ESSA 转向[[Higher-Order Thinking Skills|高阶思维]]评价并拓宽三类联邦资助渠道**
 >

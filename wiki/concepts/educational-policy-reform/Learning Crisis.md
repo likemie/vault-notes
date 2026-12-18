@@ -10,7 +10,7 @@ aliases:
 summary: "中低收入国家基础教育入学率普及后大量儿童仍无法掌握基本读写算技能的系统性困境（有学校无学习）。由联合国教科文组织与世界银行正式界定，促使国际教育议程从硬件扩张转向微观教学质量监测与循证改进；主权国家亦将其转译为展示危机化解能力与责任感、驱动国家教育品牌化与服务出口的合法性叙事。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -33,9 +33,11 @@ related_concepts:
   - "[[Variable]]"
   - "[[Educational Level]]"
   - "[[School Effectiveness]]"
+  - "[[Standardized Tests]]"
   - "[[Paradigm]]"
   - "[[Education Export]]"
   - "[[Document]]"
+  - "[[Inclusive Education]]"
   - "[[Nation Branding]]"
   - "[[Crisis Epistemology]]"
   - "[[Epistemology]]"
@@ -72,7 +74,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-15
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -130,7 +132,7 @@ updated: 2026-11-11
 > **教学实践作为化解危机的核心决定机制** 在教育经济学与[[School Effectiveness|学校效能]]研究中，学者强调教师微观课堂实践对学业增益的决定性影响，主张化解学习危机的根本动力在于教学质量的提升。
 > 
 > > [!claim] [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]]
-> > **微观师生互动对学业差距的实质补偿** 全球学习危机的核心是教学危机。在发展中国家基础教育情境中，一名高效能教师与一名薄弱教师对学生标准化测试成绩的影响差距，等价于一至两年的全日制学校正规教育增量。更为关键的是，持续接受优质教学能够有效缩小来自贫困、边缘化家庭儿童的初始认知差距，并对其成年后的长期福祉产生持久正向收益。因此，任何不直面微观课堂师生互动的政策方案均无法根本打破危机。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, p. 2)]]
+> > **微观师生互动对学业差距的实质补偿** 全球学习危机的核心是教学危机。在发展中国家基础教育情境中，一名高效能教师与一名薄弱教师对学生[[Standardized Tests|标准化测试]]成绩的影响差距，等价于一至两年的全日制学校正规教育增量。更为关键的是，持续接受优质教学能够有效缩小来自贫困、边缘化家庭儿童的初始认知差距，并对其成年后的长期福祉产生持久正向收益。因此，任何不直面微观课堂师生互动的政策方案均无法根本打破危机。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, p. 2)]]
 
 ---
 
@@ -153,7 +155,7 @@ updated: 2026-11-11
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表[[Document\|文献]] |
 > |---|---|---|---|
-> | **教学核心决定命题** | 学习危机本质是教学危机，教师微观互动是决定学业增益的最主要校内力量 | 基础教育生产函数分析、弱势补偿政策论证、全纳教育改革 | [[Argument_WorldBank_2019_Teach\|World Bank Group (2019)]] |
+> | **教学核心决定命题** | 学习危机本质是教学危机，教师微观互动是决定学业增益的最主要校内力量 | 基础教育生产函数分析、弱势补偿政策论证、[[Inclusive Education\|全纳教育]]改革 | [[Argument_WorldBank_2019_Teach\|World Bank Group (2019)]] |
 > | **微观实践转向命题** | 摆脱传统文凭崇拜与硬件[[Path Dependence\|路径依赖]]，以微观课堂观察与循证辅导撬动实践变革 | 督导评估体制转型、教师专业发展设计、系统性教育质量监测 | [[Argument_WorldBank_2019_Teach\|World Bank Group (2019)]] |
 > | **危机话语声誉资本化命题** | 将解决全球学习危机转译为[[Nation Branding\|国家品牌]]的情感利益与教育出口的合法性工具 | [[Nation Branding\|国家品牌化]]战略、[[Education Export\|教育出口]]公关、多边国际援助 | [[Argument_Yang_2023_ICE\|杨明全和邓丽 (2023)]] |
 

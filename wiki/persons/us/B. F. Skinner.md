@@ -4,13 +4,13 @@ aliases:
   - 伯尔赫斯·弗雷德里克·斯金纳
   - 斯金纳
   - Burrhus Frederic Skinner
-summary: "美国著名心理学家，操作性行为主义奠基人，教学机器与程序教学发明者，其强化控制与小步子分步教学原理构成了当代教育技术、系统教学设计与量化教学反馈的理论基石"
+summary: "美国著名心理学家，操作性行为主义开创者，教学机器与程序教学发明者，其强化控制与小步子分步教学原理构成了当代教育技术、系统教学设计与量化教学反馈的理论基石"
 type: person
 cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 36
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Direct Instruction]]"
   - "[[Criterion-Referenced Test]]"
   - "[[Instructional Design]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Gamification]]"
   - "[[Creativity]]"
@@ -69,7 +70,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 （伯尔赫斯·弗雷德里克·斯金纳）
@@ -91,12 +92,12 @@ updated: 2026-12-12
 > [!timeline] 生平与职涯
 > - **1904** 出生于美国宾夕法尼亚州萨斯奎汉纳。
 > - **1931** 获哈佛大学心理学博士学位，潜心研究白鼠在自制实验箱（斯金纳箱）中的压杆反应与环境偶联。
-> - **1938** 出版奠基性著作《有机体的行为》（*The Behavior of Organisms*），正式提出操作性条件反射概念，确立与巴甫洛夫经典条件反射的理论边界。
+> - **1938** 出版代表性专著《有机体的行为》（*The Behavior of Organisms*），正式提出操作性条件反射概念，确立与巴甫洛夫经典条件反射的理论边界。
 > - **1948** 出版乌托邦小说《沃尔登第二》（*Walden Two*），构想完全基于行为强化技术管理的理想合作社会。
 > - **1948–1974** 长期执教于哈佛大学心理学系，担任心理学教授与爱德华·皮尔斯心理学讲座教授。
-> - **1954** 在哈佛教育学院研讨会上演示机械教学机器原型，并发表标志性论文《学习的科学与教学的艺术》（*The Science of Learning and the Art of Teaching*），掀起全球程序化教学浪潮。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, p. 4)]]
+> - **1954** 在哈佛教育学院研讨会上演示机械教学机器原型，并发表标志性文章《学习的科学与教学的艺术》（*The Science of Learning and the Art of Teaching*），掀起全球程序化教学浪潮。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, p. 4)]]
 > - **1956** 与人本主义心理学家[[Carl Rogers|卡尔·罗杰斯]]（[[Carl Rogers]]）在美洲心理学会年会上展开著名的关于人类控制、自由与价值选择的世纪论辩。
-> - **1958** 在《科学》（*Science*）发表重要论文《教学机器》（*Teaching Machines*），系统论证[[Automaticity|自动化]]机器在克服教师反馈延迟与实现个别化自定步调学习中的革命性潜力。
+> - **1958** 在《科学》（*Science*）发表专文《教学机器》（*Teaching Machines*），系统论证[[Automaticity|自动化]]机器在克服教师反馈延迟与实现个别化自定步调学习中的革命性潜力。
 > - **1968** 出版《教学技术学》（*The Technology of Teaching*），系统总结行为工程学在班级管理、课程编写与教育测量中的应用规范。
 > - **1971** 出版引发剧烈学术反响的专著《超越自由与尊严》（*Beyond Freedom and Dignity*），主张彻底放弃传统自主意志假设，依凭行为技术应对人类社会生存危机。
 > - **1990** 逝世于美国马萨诸塞州坎布里奇，享年 86 岁；逝世前数日仍在美国心理学会年会发表演讲捍卫行为分析学派。
@@ -126,7 +127,7 @@ updated: 2026-12-12
 
 > [!influence-path] 影响路径
 > - **行为分析与系统教学论** 斯金纳的操作性框架催生了应用行为分析（Applied Behavior Analysis, ABA）与[[Direct Instruction|直接教学]]法（Direct Instruction）；经由其学生[[Robert Glaser|格拉泽]]（[[Robert Glaser]]）的发展，演进为涵盖起点行为、任务分析与[[Criterion-Referenced Test|标准参照测验]]的现代[[Instructional Design|教学设计]]学科。
-> - **教育技术与计算机辅助教学** 教学机器的机械构想直接启蒙了 1960 年代以后的计算机辅助教学（Computer-Assisted Instruction, CAI）、当代的智能自适应学习系统以及各类基于算法排程的在线练习软件。
+> - **教育技术与[[Computer-Assisted Instruction|计算机辅助教学]]** 教学机器的机械构想直接启蒙了 1960 年代以后的计算机辅助教学（Computer-Assisted Instruction, CAI）、当代的智能自适应学习系统以及各类基于算法排程的在线练习软件。
 > - **[[Evidence-Based Teaching|循证教学]]效能与反馈模型回响** [[John Hattie|哈蒂]]（[[John Hattie]]）在《[[Visible Learning|可见的学习]]》中对反馈机制的高调推崇（$d = 0.73$），实质上再现了斯金纳关于即时矫正强化能最大化知识习得的假定，把课堂教学简化为输入—输出的纠错链条。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 4–5)]]
 > - **当代商业算法与[[Gamification|游戏化]]调控** 现代数字科技巨头与教育 App 广泛吸收斯金纳的变比率强化排程，设计出充满积分金币、随机宝箱与即时视听刺激的[[Gamification|游戏化]]系统，以维持学生的粘性停留与连续答题行为。[[Argument_Jornitz_2022_Bildung_algorithmic|(Jornitz & Klinge, 2022, pp. 236–237)]]
 
@@ -175,7 +176,7 @@ updated: 2026-12-12
 > [!entry-map] 人物与理论思想网络关联
 > | 关联对象 | 关系性质 | 核心说明 |
 > |---|---|---|
-> | [[Behaviorism\|行为主义]] | 理论奠基 | 操作性条件反射理论是现代行为主义学习理论的最核心支柱。 |
+> | [[Behaviorism\|行为主义]] | 理论开创 | 操作性条件反射理论是现代行为主义学习理论的核心支柱。 |
 > | [[Robert Glaser\|罗伯特·格拉泽]] | 学术传承与合作 | 斯金纳的重要合作者与思想继承人，将操作强化拓展为系统教学设计模型与[[Criterion-Referenced Test\|标准参照]]测评。 |
 > | [[John Hattie\|约翰·哈蒂]] | 思想回响 | 早期学习模型依凭格拉泽，在《[[Visible Learning\|可见的学习]]》中全盘再现了斯金纳式的输入—输出与即时反馈纠偏逻辑。 |
 > | [[Technical Rationality\|技术理性]] | [[Epistemology\|认识论]]基础 | 其行为工程学将教育还原为确定性技术控制，深刻体现了技术理性的工具主义取向。 |

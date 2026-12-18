@@ -9,7 +9,7 @@ summary: "结合微观话语分析与历时民族志的质性研究范式，通�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 32
+method_related_count: 33
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Theory of Knowledge]]"
   - "[[Artefact]]"
   - "[[Champ]]"
+  - "[[Standardized Tests]]"
   - "[[Variable]]"
   - "[[Hawthorne Effect]]"
   - "[[Reflective Structuration]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-22
-updated: 2026-10-29
+updated: 2026-12-18
 ---
 
 ---
@@ -131,7 +132,7 @@ updated: 2026-10-29
 > [!method-fit] 适用判断
 > - **适合使用** 探究微观教学互动如何孕育宏观文化准则、追踪长期合作探究中的认知与组织演进机制、揭示师生在复杂社会技术情境中如何行使能动性并重构实践规范。[[Argument_Zhang_2022_SE|(Zhang et al., 2022, pp. 899–900)]]
 > - **谨慎使用** 观察周期较短（如仅一两次课）、缺乏长期文化积淀或语料单一匮乏的情境；此种情况下难以建立稳固的历时互文链条。
-> - **不适合使用** 纯粹评估标准化测试前[[Pre-test and Post-test|后测]]干预效应、测定大规模人群[[Variable|变量]]分布或建立线性预测回归模型。
+> - **不适合使用** 纯粹评估[[Standardized Tests|标准化测试]]前[[Pre-test and Post-test|后测]]干预效应、测定大规模人群[[Variable|变量]]分布或建立线性预测回归模型。
 
 ---
 

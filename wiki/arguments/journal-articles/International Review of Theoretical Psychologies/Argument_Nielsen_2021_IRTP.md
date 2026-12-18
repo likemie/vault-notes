@@ -10,9 +10,9 @@ title: "Argument_Nielsen_2021_IRTP"
 argument_key: "Argument_Nielsen_2021_IRTP"
 argument_display_title: "Measured lives in educational psychology"
 argument_kind: "journal-article"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: International Review of Theoretical Psychologies
 citation: "Nielsen, K., & Klitmøller, J. (2021). Measured lives in educational psychology. International Review of Theoretical Psychologies, 1(1), 78–92."
@@ -40,8 +40,10 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Socioeconomic Status]]"
   - "[[Reliability]]"
+  - "[[Instrumental Rationality]]"
   - "[[Scientific Explanation]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Standardized Tests]]"
   - "[[Self-Efficacy]]"
   - "[[Doxa]]"
   - "[[Primary and Secondary Documents]]"
@@ -72,7 +74,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-03'
-updated: 2026-11-15
+updated: 2026-12-18
 year: 2021
 doi: ""
 citation_aliases:
@@ -192,7 +194,7 @@ citation_aliases:
 > [!tension-table] 学校治理理性格局的历史变迁
 > | 比较维度 | 传统现代时期的学校治理 | 晚期现代时期的学校治理 |
 > |---|---|---|
-> | **主导治理理性** | 传统与共识纽带理性（Consensus-Bound Rationality） | 行政工具与技术理性（Administrative Instrumental Rationality） |
+> | **主导治理理性** | 传统与共识纽带理性（Consensus-Bound Rationality） | 行政工具与技术理性（Administrative [[Instrumental Rationality]]） |
 > | **合法性依托** | 植根于日常生活世界、伦理传统与师生共同体共识（Ziehe, 2003） | 依赖外部专家系统出具的科学结论与效率量化证明（Habermas, 1976） |
 > | **管理控制手段** | 面对面的语言交往、文化传承与专业师道认同 | 行政权力与金钱拨款，依凭指标考核与过程监督 |
 > | **体系内部危机** | 文化传承在代际间缓慢变化，矛盾局限于内部规范争鸣 | 管理系统与日常生活脱节，学校滋生冷漠、意义丧失与普遍厌学 |
@@ -224,7 +226,7 @@ PISA 排名狠狠打击了传统教育的自信心，给各国政府带来了巨
 > [!case] 丹麦 2014 年基础教育改革实践（Folkeskole Reform 2014）
 > 丹麦在 2000 年代加入 PISA 后面临巨大的教育合法化压力。2014 年丹麦通过划时代的公立学校改革法案，将哈蒂的理念全面转化为国家治理规程：
 > 1. **改革目标的彻底量化** 办学宗旨被明确改写为确保教育系统中的每名学生学到尽可能多的知识，全盘吸纳了哈蒂式的产出效能叙事。
-> 2. **微观教学过程的技术规训** 传统的民主反思与北欧教养传统被边缘化，取而代之的是由上至下层层下达的可测量学习目标、密集的标准化测试，以及严格依照哈蒂向后、向上、向前反馈程式组织的课堂监控。
+> 2. **微观教学过程的技术规训** 传统的民主反思与北欧教养传统被边缘化，取而代之的是由上至下层层下达的可测量学习目标、密集的[[Standardized Tests|标准化测试]]，以及严格依照哈蒂向后、向上、向前反馈程式组织的课堂监控。
 > 3. **借学术招牌规避民主争议** 当延长课时和死板指标引发广大教师与家长的抗议时，教育部与地方市政官员反复将哈蒂的全球[[Meta-analysis|元分析]]包装为不可违背的科学铁律，以此回避民主商榷并削弱教师的专业自主权。
 
 这一政策案例证明，哈蒂的理论构想已切实成为行政系统维系自身合法性的关键支柱。

@@ -10,9 +10,9 @@ summary: "RCT 与组间比较中最直观的基础统计模型，直接以处理
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 38
-method_related_level: 3
-method_related_stars: "💎"
+method_related_count: 40
+method_related_level: 4
+method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Researcher Degrees of Freedom]]"
   - "[[Internal Validity]]"
   - "[[Heterogeneity]]"
+  - "[[Standardized Tests]]"
   - "[[Attrition]]"
   - "[[Null Hypothesis]]"
   - "[[Dependent Variable]]"
@@ -59,7 +60,8 @@ related_methods:
   - "[[Experimental Research]]"
   - "[[Analysis of Covariance]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Anthony Welch]]"
 related_facts:
   - "[[Advanced Technological Education]]"
   - "[[Education Endowment Foundation]]"
@@ -69,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-10-29
+updated: 2026-12-18
 ---
 
 ---
@@ -107,7 +109,7 @@ updated: 2026-10-29
 
 > [!method-stack] 方法层级
 > - **研究设计** 简单[[Randomised Controlled Trials\|随机对照试验]]（Individual RCT）、实验室双组实验、AB 测试。
-> - **数据收集** 实验终结性标准化测验、学业考分、量表[[Questionnaire\|问卷]]后测总分。
+> - **数据收集** 实验终结性[[Standardized Tests|标准化测验]]、学业考分、量表[[Questionnaire\|问卷]]后测总分。
 > - **分析方法** 独立双样本 $t$ 检验（Student's $t$ / Welch's $t$）、单因素无协变量[[Analysis of Variance\|方差分析]]（ANOVA）、双变量哑变量 OLS 回归。
 > - **辅助技术** 随机化基线平衡性检验、置换检验（Permutation Test / Fisher's Exact Test）、Bootstrap 重抽样标准误。
 
@@ -117,7 +119,7 @@ updated: 2026-10-29
 > 1. **检验[[Random Assignment\|随机分配]]质量与基线平衡性** 比较处理组与对照组在基线人口统计学特征上的分布，评估是否存在严重的偶然基线偏差。
 > 2. **计算两组[[Pre-test and Post-test\|后测]][[Descriptive Analysis\|描述统计]]量** 分别计算处理组（$N_T$）与对照组（$N_C$）的[[Sample Size Determination\|样本量]]、后测算术均值（$\bar{Y}_T, \bar{Y}_C$）与样本方差（$s_T^2, s_C^2$）。
 > 3. **计算简单均值差点估计量** 直接两组相减计算 $\hat{\tau}_{\text{SDM}} = \bar{Y}_T - \bar{Y}_C$。
-> 4. **执行假设检验与推断** 检验两组方差齐性（Levene 检验）；若方差不齐采用韦尔奇 $t$ 检验（Welch's $t$），构建[[Confidence Interval\|置信区间]]与确定 $p$ 值。
+> 4. **执行假设检验与推断** 检验两组方差齐性（Levene 检验）；若方差不齐采用[[Anthony Welch|韦尔奇]] $t$ 检验（Welch's $t$），构建[[Confidence Interval\|置信区间]]与确定 $p$ 值。
 > 5. **换算标准化[[Effect Size\|效应量]]** 结合全样本对照组标准差换算为 Cohen's $d$ 或小样本校正的 Hedges' $g$。
 
 > [!method-stack] 数据、[[Variable\|变量]]与模型

@@ -6,7 +6,7 @@ aliases:
 summary: "教师在复杂、非线性的教学情境中整合研究证据、伦理标准、教育学原则与实践经验做出决策的核心专业能力，是 EIP 多源整合的枢纽与抵御技术官僚主义去专业化的关键防线。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 134
+related_count: 135
 related_level: 13
 related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -79,6 +79,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Critical Pedagogy]]"
   - "[[Ecological Validity]]"
+  - "[[Standardized Tests]]"
   - "[[Return on Investment]]"
   - "[[Typicality]]"
   - "[[Tacit Knowledge]]"
@@ -160,7 +161,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-05-03
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -380,7 +381,7 @@ updated: 2026-12-17
 > > 探讨将教学比附为外科手术或高山救援、依赖标准化清单与监控软件是否优于教师的现场专业判断。
 > >
 > > - **新泰勒制技术管理视角** 认为教学必须向精密手术看齐，依靠标准清单与实时进度仪表盘进行自上而下严格质控。
-> > - **[[Critical Pedagogy|批判教育学]]与人文育人视角** [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] 指出，育人作为包含伦理关怀、人格养成与情境生成的复杂人文实践，区别于对照清单打紧绳结或缝合血管的机械操作；强加清单不仅损害了教师的[[Ecological Validity|生态效度]]与专业互信，更将学生降格为标准化测验的数据点（pp. 28–30）。
+> > - **[[Critical Pedagogy|批判教育学]]与人文育人视角** [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] 指出，育人作为包含伦理关怀、人格养成与情境生成的复杂人文实践，区别于对照清单打紧绳结或缝合血管的机械操作；强加清单不仅损害了教师的[[Ecological Validity|生态效度]]与专业互信，更将学生降格为[[Standardized Tests|标准化测验]]的数据点（pp. 28–30）。
 >
 > > [!axis] 算法驱动标准化处方 vs 现场临床专业审议
 > > 探讨在教育科技与算法管理兴起背景下，算法推荐能否替代教师在真实教学互动中的专业判断。

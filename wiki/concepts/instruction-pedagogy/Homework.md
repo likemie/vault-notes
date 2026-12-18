@@ -8,7 +8,7 @@ aliases:
 summary: "教师布置并在校外非教学时段由学生独立或在支持下完成的学习任务，其学业效果受学段认知发展高度调节，并在元分析构念聚合与比较基线不对等上面临方法学争议"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 80
+related_count: 84
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -77,6 +77,8 @@ related_facts:
   - "[[Teacher Choices]]"
   - "[[Sputnik Shock 1957]]"
   - "[[Teach Less, Learn More]]"
+  - "[[ASSISTments]]"
+  - "[[Every Student Succeeds Act]]"
 related_arguments:
   - "[[Argument_Higgins_2016_ROE]]"
   - "[[Argument_Simpson_2017_JEdPolicy]]"
@@ -89,9 +91,11 @@ related_arguments:
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Nielsen_2021_NordPsych]]"
+  - "[[Argument_Hattie_1992_AJE]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Cowen_2015_CHESS]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 related_persons:
   - "[[Steve Higgins]]"
   - "[[Wolfgang Beywl]]"
@@ -433,5 +437,5 @@ updated: 2026-12-18
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 对比 Cooper et al. (2006) 双变量元分析与 Trautwein et al. (2009) 多层纵向分析，揭示瑞士学校类型混淆与先前成绩控制后的效应反转（pp. 138–139）。
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 反驳据哈蒂排名（第 88 位，$d = 0.29$）取消作业的快餐式误读，强调弱正向性质、高中高增益及低年级自我调节等非认知价值（pp. 152–153）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 22–23, 25)]] — 结合英国学校访谈指出，当学生缺乏安全安静的家庭学习空间时，校方对高评级的家庭作业干预持审慎[[Student Attitude|态度]]，或以课后作业俱乐部作为功能替代（亦引述 Cartwright & Cowen, 2014）。
-> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 收录在线数学作业平台 ASSISTments（美国 ESSA 强证据，$d = .18$，配合教师教练支持并要求家庭联网条件）与基于 Moodle 平台的发展性作业（中国大陆中等证据，$d = .36$）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 收录在线数学作业平台 [[ASSISTments]]（美国 [[Every Student Succeeds Act|ESSA]] 强证据，$d = .18$，配合教师教练支持并要求家庭联网条件）与基于 Moodle 平台的发展性作业（中国大陆中等证据，$d = .36$）。
 

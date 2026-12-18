@@ -11,7 +11,7 @@ subtype: program
 region: "brazil"
 fact_region: "brazil"
 fact_kind: "program"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Externalization]]"
   - "[[New Managerialism]]"
   - "[[National Large-Scale Assessments]]"
+  - "[[Standardized Tests]]"
   - "[[Test-Based Accountability]]"
 related_theories: []
 related_methods:
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -121,7 +122,7 @@ updated: 2026-11-19
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[National Large-Scale Assessments]] | Concept | SIMAVE 在州域范围内全员施测的大规模标准化测验范畴。 |
+> | [[National Large-Scale Assessments]] | Concept | SIMAVE 在州域范围内全员施测的大规模[[Standardized Tests\|标准化测验]]范畴。 |
 > | [[Test-Based Accountability]] | Concept | SIMAVE 将测验结果与生产力奖金深度硬性绑定的绩效问责模式。 |
 > | [[Value-Added Model]] | Method | SIMAVE 计算各校排除基准差异后的相对学业进步度时所依赖的统计模型构件。 |
 > | [[SNED]] | Fact (Program) | 智利在国家层面将测验与教师团队奖金挂钩的项目，与米纳斯吉拉斯州的地方实践互为对照。 |

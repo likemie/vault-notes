@@ -8,7 +8,7 @@ aliases:
 summary: "以具体经验、实例或问题为起点，引导学生通过观察、分析与比较自主提炼规则、原理或概念结构的教学范式；与演译式显性教学相对，涵盖探究学习、问题导向学习与发现学习等多元形态；在实证二阶综合中曾因效应量偏低及概念错划引发关于元分析分类偏倚的学术审视。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 42
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Analytical Stance]]"
   - "[[Variable]]"
+  - "[[Standardized Tests]]"
   - "[[Constructivist Instruction]]"
   - "[[Category Mistake]]"
   - "[[Constructivist Paradigm]]"
@@ -61,6 +62,7 @@ related_persons:
   - "[[Ewald Terhart]]"
   - "[[Hans Anand Pant]]"
   - "[[John Dewey]]"
+  - "[[Jerome Bruner]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
@@ -69,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -154,7 +156,7 @@ updated: 2026-12-09
 
 > [!dev-timeline] 概念演变
 > - **20 世纪初 — [[Progressive Education|进步主义教育]]与归纳探究思想确立** [[John Dewey|约翰·杜威]]倡导基于儿童真实经验的探究反思，反对脱离实际生活的机械死记硬背。
-> - **1960 年代 — 发现学习与认知建构运动** 杰罗姆·布鲁纳提出发现学习理论，主张引导学生自主发现学科基本结构，奠定现代归纳教学的理论基础。
+> - **1960 年代 — 发现学习与认知建构运动** [[Jerome Bruner|杰罗姆·布鲁纳]]提出发现学习理论，主张引导学生自主发现学科基本结构，奠定现代归纳教学的理论基础。
 > - **1983 年 — 科学教育归纳教学元分析** 洛特（Lott, 1983）综合 24 项科学教育实证研究，报告归纳教学与演绎教学在测验成绩上的效应量差异仅为 $d = 0.06$。
 > - **2009 年 — 可见学习综合与低效应量争议** 约翰·哈蒂在《可见的学习》中仅采纳 Lott (1983) 数据，将归纳教学排在极低位次；特哈特（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]）指出其在欧洲大陆教学论界引发广泛争鸣。
 > - **2014 年 — 内部数据矛盾与文献遗漏核查** 潘特（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014]]）揭露 Hattie (2009) 第 243 页表 1（$d = 0.06$）与第 208 页气压计（$d = 0.33$）存在内部矛盾，且表 1 无故遗漏 Klauer 与 Phye (2008，$d = 0.59$)。
@@ -203,7 +205,7 @@ updated: 2026-12-09
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或干预 | 原始统计结果 | 不确定性或[[Effect Size\|效应量]] | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | Lott (1983) | 中小学科学课堂教学实验 | 元分析（$k = 24$） | 科学课程中的归纳教学 vs 演绎讲授 | 学生科学学业成就差异微小 | $d = 0.06$ | 早期科学教育综合显示归纳模式与演绎模式在标准化测验上无实质效应量差距 |
+> | Lott (1983) | 中小学科学课堂教学实验 | 元分析（$k = 24$） | 科学课程中的归纳教学 vs 演绎讲授 | 学生科学学业成就差异微小 | $d = 0.06$ | 早期科学教育综合显示归纳模式与演绎模式在[[Standardized Tests\|标准化测验]]上无实质效应量差距 |
 > | Klauer (2014) | 4,668 名儿童认知训练实验 | 训练效应元分析（$k = 109$） | 归纳推理特种心理训练课程 vs 无训练对照 | 归纳推理与智力测验表现显著改善 | $d = 0.68$ | 属于针对个体思维操作的心理学干预，非全班常规课堂学科教学模式 |
 > | [[John Hattie\|Hattie]] (2009) | 仅纳入 Lott (1983) 单项元分析 | 二阶综合算术汇总 | 归纳教学 vs 常规教学 | 效应量被判定为微不足道 | $d = 0.06$ | [[Argument_Terhart_2014_HolyGrail\|Terhart (2014, p. 18)]] 援引此数据作为低效应量案例；其后 MetaX 混入心理训练使数值突增至 0.57 |
 > | [[Argument_Pant_2014_VisibleEvidence\|Pant (2014, p. 141, fn. 3)]] | 核查 Hattie (2009) 归纳教学数据 | 文献核查与数据比对 | 表 1（p. 243）vs 气压计（p. 208）及 Klauer and Phye (2008) | 表 1 仅采用较早且规模较小的元分析，遗漏后续归纳推理训练元分析 | 表 1 $d = 0.06$；气压计 $d = 0.33$；Klauer and Phye (2008) $d = 0.59$ | 内部口径不一且未说明遗漏理由，人为拉大激活者与促进者教学模式的效应差距 |

@@ -10,7 +10,7 @@ aliases:
 summary: "打破按能力或社会阶层过早分流、在统一学校内向所有适龄学生提供相同或共通基础课程的教育组织原则；欧洲战后普遍通过综合化改革促进教育民主化与社会融合，但其实施过程中在追求形式平等与应对学生资质异质性之间持续面临张力。"
 type: concept
 domain: "comparative-education"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -44,6 +44,7 @@ related_persons:
 related_facts:
   - "[[General Act of Education of 1970]]"
   - "[[Gesamtschule]]"
+  - "[[Gymnasium]]"
   - "[[PISA]]"
   - "[[Integrated Programme]]"
   - "[[Grammar School]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-11-21
+updated: 2026-12-18
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-11-21
 > | **西班牙（义务中等教育，ESO）** | 12–16 岁（4 年） | 强制实施统一步调单一课程，无实质分流。（pp. 330–331） | 高中（Bachillerato）仅 2 年，堆砌 10–12 门科目，学术准备不足。（p. 331） | 诞生大批学业抗拒者（Student Objectors），卓越率不足 4%，系统整体平庸。 |
 > | **英国（综合中学）** | 11–16 岁（5 年） | 普通中等教育证书（General Certificate of Secondary Education，GCSE）阶段设立广泛核心加选修组合，允许适度分层。 | 六年级高级阶段（Sixth Form）历时 2 年，高度聚焦 3–4 门高级课程深度研习。（p. 331） | 校际声誉差异与隐性阶层聚集。 |
 > | **法国（单一初中）** | 11–15 岁（4 年） | 统一步调初中课程，初中毕业设职业与普通中专分流。 | 高中历时 3 年，分为普通、技术与职业三大成熟高中序列。 | [[Grade Retention\|留级]]率较高，初高中衔接门槛明显。 |
-> | **德国（分轨为主）** | 10–16 岁（部分综合中学 Gesamtschule） | 传统四轨或三轨并存，综合中学作为补充选项。 | 文理中学高中部历时 2–3 年，直通中学毕业文凭与升学考试。 | 10 岁过早分流导致阶层固化争议，[[PISA\|国际学生评估项目]]（PISA）冲击后探索两轨合并。 |
+> | **德国（分轨为主）** | 10–16 岁（部分综合中学 Gesamtschule） | 传统四轨或三轨并存，综合中学作为补充选项。 | [[Gymnasium\|文理中学]]高中部历时 2–3 年，直通中学毕业文凭与升学考试。 | 10 岁过早分流导致阶层固化争议，[[PISA\|国际学生评估项目]]（PISA）冲击后探索两轨合并。 |
 > | **北欧国家（基础学校）** | 7–16 岁（9 年一贯制） | 高度弹性化的个别辅导与跨学科主题式共通学习。 | 高中历时 3 年，涵盖学术与职业模块化自选。 | 依赖极高水平师资均质性与福利社会托底。 |
 
 ---

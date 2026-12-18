@@ -7,7 +7,7 @@ aliases:
 summary: "论辩推理模型中的基础认识论立场，视知识为绝对客观、存在唯一正确答案的事实；在人机共生学习中表现为将大模型视为确定性答案机而产生表面顺从与消极认知卸载。"
 type: concept
 domain: "educational-psychology"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -16,6 +16,7 @@ related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Certainty of Knowledge]]"
   - "[[Justification for Knowing]]"
+  - "[[Student Attitude]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Cognitive Offloading]]"
   - "[[Epistemic Agency]]"
@@ -44,7 +45,7 @@ related_methods:
   - "[[Chi-Squared Test]]"
 status: active
 created: 2026-08-15
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -54,7 +55,7 @@ updated: 2026-11-15
 
 > [!concept-lens] 概念透镜
 > - **含义** 标志着个体在“[[Certainty of Knowledge\|知识的确定性]]”与“[[Justification for Knowing\|认知的辩护]]”上处于最低层级，完全被外部客观维度主导。
-> - **用途** 帮助教育者识别学生所处的认识论发展位置，解释他们为何对存在合理争议的议题持非黑即白的态度，以及为何在人机交互中容易产生盲信与偷懒。
+> - **用途** 帮助教育者识别学生所处的认识论发展位置，解释他们为何对存在合理争议的议题持非黑即白的[[Student Attitude|态度]]，以及为何在人机交互中容易产生盲信与偷懒。
 > - **[[Man-Computer Symbiosis|人机共生]]视界** 在智能中介环境中，绝对论立场是诱发消极[[Cognitive Offloading\|认知卸载]]（表面顺从）的核心根源，导致学习者将[[Epistemic Agency\|认识主体性]]完全让渡给技术算法。
 > - **边界** 个体在某一领域是绝对论者，不代表其在所有领域都是绝对论者。通常个体在物理事实与算法生成领域维持绝对论的时间最长。
 

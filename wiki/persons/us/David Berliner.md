@@ -16,7 +16,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 54
+person_related_count: 55
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -52,6 +52,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Performance Indicators]]"
   - "[[Alienation]]"
+  - "[[Standardized Tests]]"
   - "[[Goodhart's Law]]"
   - "[[Discourse]]"
   - "[[Public Value]]"
@@ -94,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-05
-updated: 2026-12-06
+updated: 2026-12-18
 ---
 
 ---
@@ -140,7 +141,7 @@ updated: 2026-12-06
 > > *We do our science under conditions that physical scientists find intolerable. We face particular problems and must deal with local conditions that limit generalizations and theory building—problems that are different from those faced by the easier-to-do sciences.*
 
 > [!person-thesis] 主张二｜高利害标准化问责将[[Performance Indicators|绩效指标]][[Alienation|异化]]为排斥弱势群体与破坏课程生态的制度性[[Side Effects|副作用]]
-> 当外部问责法案将单一标准化测验分数设定为学校重组、关闭或资金奖惩的硬性裁决指标时，测量工具就会沿着[[Goodhart's Law|古德哈特定律]]与坎贝尔定律发生系统性腐化。与 Nichols 合著的跨州调查证实，在《不让一个孩子掉队法》（NCLB）与年度充分进步（Adequate Yearly Progress, AYP）达标压力下，约一成一线教师与管理者承认存在修改答案等测验舞弊，学区更普遍采取将临界线后进生转入免考残障类别或施压使其转学弃学的排异策略，同时大幅削减音乐、体育、艺术与社会学科课时，导致[[Academic Attrition|学业流失]]与课程生态全面失衡。[[Argument_Zhao_2017_JEC|(Zhao, 2017, pp. 13–15)]]
+> 当外部问责法案将单一[[Standardized Tests|标准化测验]]分数设定为学校重组、关闭或资金奖惩的硬性裁决指标时，测量工具就会沿着[[Goodhart's Law|古德哈特定律]]与坎贝尔定律发生系统性腐化。与 Nichols 合著的跨州调查证实，在《不让一个孩子掉队法》（NCLB）与年度充分进步（Adequate Yearly Progress, AYP）达标压力下，约一成一线教师与管理者承认存在修改答案等测验舞弊，学区更普遍采取将临界线后进生转入免考残障类别或施压使其转学弃学的排异策略，同时大幅削减音乐、体育、艺术与社会学科课时，导致[[Academic Attrition|学业流失]]与课程生态全面失衡。[[Argument_Zhao_2017_JEC|(Zhao, 2017, pp. 13–15)]]
 
 > [!person-thesis] 主张三｜宏观跨国测评将教育公平窄化为形式入学准入，并借制造危机修辞回避社会结构正义
 > 在市场化政策[[Discourse|话语]]与跨国量化评估体系主导下，社会公平常被技术性地改写为进入学校的法律与形式入口（formal access）及背景变量统计相关度，掩盖了贫困、种族隔离、文化排斥与公共资源分配不均等实质结构问题（Berliner, 2007；[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009, pp. 448–449]]）。同时，政界与智库常以夸大的学业危机叙事（如《[[A Nation at Risk 1983|国家在危机中]]》）推动自上而下的市场竞争与标准测试改革，迫切需要基于全口径实证数据的公共反击，以捍卫公立学校的民主[[Public Value|公共价值]]。[[Argument_Rappleye_2006_RCIE|(Rappleye, 2006, pp. 234–235)]]; [[Argument_Grey_2018_CE|(Grey & Morris, 2018, p. 123)]]

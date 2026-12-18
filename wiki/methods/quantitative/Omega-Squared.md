@@ -7,7 +7,7 @@ summary: "方差分析中用于估计自变量解释总体方差比例的无偏�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 24
+method_related_count: 26
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -25,9 +25,11 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Causality]]"
   - "[[Paradigm]]"
+  - "[[Standardized Tests]]"
   - "[[Document]]"
   - "[[Effective Sample Size]]"
   - "[[Interaction Effect]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods:
   - "[[Analysis of Variance]]"
@@ -51,7 +53,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-10-30
+updated: 2026-12-18
 ---
 
 ---
@@ -80,7 +82,7 @@ updated: 2026-10-30
 
 > [!method-stack] 方法层级
 > - **研究设计** [[Randomised Controlled Trials\|随机对照试验]]（RCT）、准实验组间比较、横截面分类调查设计。
-> - **数据收集** 标准化测验成绩、[[Likert Scale\|李克特量表]][[Questionnaire\|问卷调查]]、行为时间记录。
+> - **数据收集** [[Standardized Tests|标准化测验]]成绩、[[Likert Scale\|李克特量表]][[Questionnaire\|问卷调查]]、行为时间记录。
 > - **分析方法** 单因素方差分析（One-way ANOVA）、多因素方差分析（Factorial ANOVA）。
 > - **辅助技术** 
 >   - Levene 方差齐性检验
@@ -158,7 +160,7 @@ updated: 2026-10-30
 >
 > | 研究文献 | 分析模型与[[Variable\|变量]] | $F$ 检验与样本量 | $\omega^2$ 统计结果 | 效应等级与实证解释 |
 > |---|---|---|---|---|
-> | [[Argument_Altrichter_2019_ZfB\|Altrichter et al. (2019, p. 29, 教学活动)]] | 校长治理态度聚类（3组）对**校本教学发展活动**的影响 | $F(2, 301) = 7.99, p < .001, N = 304$ | $\omega^2 = 0.04$ | 小到中等效应；证实循证治理态度能实质解释约 4% 的教学发展活动变异。 |
+> | [[Argument_Altrichter_2019_ZfB\|Altrichter et al. (2019, p. 29, 教学活动)]] | 校长治理[[Student Attitude\|态度]]聚类（3组）对**校本教学发展活动**的影响 | $F(2, 301) = 7.99, p < .001, N = 304$ | $\omega^2 = 0.04$ | 小到中等效应；证实循证治理态度能实质解释约 4% 的教学发展活动变异。 |
 > | [[Argument_Altrichter_2019_ZfB\|Altrichter et al. (2019, p. 29, 协同发展)]] | 校长治理态度聚类（3组）对**教师协同发展能力**的影响 | $F(2, 291) = 9.66, p < .001, N = 294$ | $\omega^2 = 0.06$ | **标准中等效应**；证实治理理念差异对学校教研共同体建设具有稳健的塑造作用。 |
 > | [[Argument_Altrichter_2019_ZfB\|Altrichter et al. (2019, p. 30)]] | 校长治理态度聚类（3组）对**课堂直接授课工时占比**的影响 | $F(2, 299) = 10.51, p < .001, N = 302$ | $\omega^2 = 0.06$ | **标准中等效应**；证实治理态度可解释校长直接授课比例 6% 的总体方差变异，驱动其向管理角色转型。 |
 

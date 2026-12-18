@@ -8,7 +8,7 @@ aliases:
 summary: "学习者理解何为良好工作质量，并能够对自己及他人的工作质量做出审慎、明智评价决策的核心能力。在高等教育与智能化求知情境中，评价性判断被确立为不可向算法外包的核心认识能力与终身学习基石。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[Strategic Compliance]]"
   - "[[Automaticity]]"
+  - "[[Standardized Tests]]"
   - "[[Theoretical Perspective]]"
   - "[[Lifelong Learning]]"
   - "[[Peer Assessment]]"
@@ -51,7 +52,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 （评价性判断 / 评估判断力）
@@ -84,7 +85,7 @@ updated: 2026-12-12
 > |---|---|---|---|---|
 > | **认知层级** | 高阶元能力，融合学科标准与反思决策 | 中阶认知行为，指向具体任务的自查 | 低阶依从行为，对照既定指标逐条核对 | 外部机器计算，基于统计或模式匹配输出 |
 > | **标准来源** | 内部内化并动态校准的质量表征 | 外部给定的量规或教师提供的范例 | 显性化的文字评分规则细则 | 深度学习算法的隐性权重与概率分布 |
-> | **适用情境** | 开放劣构情境、[[Man-Computer Symbiosis\|人机协同]]辩论、终身专业实践 | 结构化课程[[Homework\|作业]]、阶段性模拟测验 | 封闭性标准测试、考试阅卷评分 | 语法排错、标准化测试与海量作业初筛 |
+> | **适用情境** | 开放劣构情境、[[Man-Computer Symbiosis\|人机协同]]辩论、终身专业实践 | 结构化课程[[Homework\|作业]]、阶段性模拟测验 | 封闭性标准测试、考试阅卷评分 | 语法排错、[[Standardized Tests\|标准化测试]]与海量作业初筛 |
 > | **主体角色** | 独立负责的评判者与知识主张捍卫者 | 任务执行者与行为校正者 | 规则遵循者与合规操作人员 | 机器评价结果的被动接收者 |
 
 ---

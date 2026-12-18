@@ -14,7 +14,7 @@ aliases:
 summary: "创造力测评是对个体的发散思维潜能、创造过程认知加工、实际创新产品与日常观念行为特质的操作化测定与质性评价；在教育与心理研究中用于诊断创造潜能、衡量干预效果并化解效标困境。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 77
+related_count: 78
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Executive Function]]"
   - "[[Cognitive Flexibility]]"
   - "[[Working Memory]]"
+  - "[[Standardized Tests]]"
   - "[[Creativity Training]]"
   - "[[Predictive Validity]]"
   - "[[Constructive Alignment]]"
@@ -110,7 +111,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -199,7 +200,7 @@ updated: 2026-12-12
 ---
 
 > [!concept-proposition] 命题四｜课程嵌入式真实性[[Scoring Rubrics|评分量规]]能够有效化解常模脱节，赋能微观教学中的形成性反馈
-> **校本评价与形成性促学生态** 探讨高校如何跨越标准化测验与微观专业教学之间的鸿沟，构建支持创造力培育的评价体系。
+> **校本评价与形成性促学生态** 探讨高校如何跨越[[Standardized Tests|标准化测验]]与微观专业教学之间的鸿沟，构建支持创造力培育的评价体系。
 
 > [!claim] Rhodes; Vincent-Lancrin et al.; Wagenaar; Bouckaert
 > **真实性评分量规的促学赋能机制** 斯腾伯格在大学招生中试行的“[[Rainbow Project\|彩虹项目]]”与“万花筒项目”虽然证实了创造力任务的增益价值，但因常模校准繁复未能制度化；以 AAC&U VALUE 创造性思维量规、[[OECD]] [[Centre for Educational Research and Innovation\|CERI]] 原型量规和欧洲 [[CALOHEE Project\|CALOHEE]] 参照框架为代表的课程嵌入式质性评分量规，将“承担智识风险”、“突破常规模式”与“多源观念整合”转化为公开透明的 4 级阶梯表现描述符，直接嵌入专业课程[[Homework\|作业]]与毕业设计中。它既克服了标准化测验的常模脱节，又为师生提供了低利害试错与多轮反馈的形成性支架。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, pp. 24–30)]]

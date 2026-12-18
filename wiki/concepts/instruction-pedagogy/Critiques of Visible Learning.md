@@ -7,7 +7,7 @@ aliases:
 summary: "围绕 John Hattie Visible Learning 展开的批评谱系，集中讨论效应量排名、元-元分析、教学理论、教育哲学、可见性政治和商业化政策扩张等争议。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 262
+related_count: 263
 related_level: 26
 related_stars: "💎💎💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -83,6 +83,7 @@ related_concepts:
   - "[[Ableism]]"
   - "[[Floor and Ceiling Effects]]"
   - "[[Developer-Made Measures]]"
+  - "[[Standardized Tests]]"
   - "[[Measurement Alignment]]"
   - "[[Metacognition]]"
   - "[[Category Mistake]]"
@@ -289,7 +290,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -587,7 +588,7 @@ updated: 2026-12-17
 
 > [!critique-method] 三级聚合失真、范围限制与实验清晰度谬误（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]]; [[Argument_Wrigley_2018_BERJ|Wrigley, 2018]]; [[Argument_Simpson_2019_ERE|Simpson, 2019]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]]）
 > - **三级聚合逐层失真与课程窄化** 里格利指出，循证排名从一阶 [[Randomised Controlled Trials|RCT]]（缺少安慰剂对照、对照组界定含糊）、二阶元分析（违背格拉斯“应展示结果变异而非只报均值”的警示，硬把“反馈”下的异质研究合在一起）到三阶元-元分析，经历了三重统计失真。哈蒂的 $d=0.40$ 分界点忽视干预时长（短期密集干预往往高于长期项目）、学生年龄递减趋势和对照组差异，结果诱导学校把重心挪向容易量化测验的科目。
-> - **排行榜的三大系统偏差** 辛普森剖析工具包偏差时指出：零干预对照会系统抬高效应量；样本局限于窄化特异人群（范围限制，[[Floor and Ceiling Effects|range restriction]]）会压小分母标准差，人为放大 $d$ 值；[[Developer-Made Measures|开发者自编测验]]测出的效应量大约是第三方标准化测验的两倍。
+> - **排行榜的三大系统偏差** 辛普森剖析工具包偏差时指出：零干预对照会系统抬高效应量；样本局限于窄化特异人群（范围限制，[[Floor and Ceiling Effects|range restriction]]）会压小分母标准差，人为放大 $d$ 值；[[Developer-Made Measures|开发者自编测验]]测出的效应量大约是第三方[[Standardized Tests|标准化测验]]的两倍。
 > - **混淆实验清晰度（experimental clarity）与教育影响力** 辛普森在后续测量论研究中设计了匈牙利语词汇 *oktatás* 的思想实验，说明同一教学活动只要改变分组设计、噪声控制和[[Measurement Alignment|测量对齐]]程度，效应量就能从 $0$ 变到无穷大。反馈和[[Metacognition|元认知]]之所以高居榜首，主要因为它们在低噪声短周期实验里更容易做出高信噪比；把实验清晰度直接等同于真实课堂中的教育影响力，属于[[Category Mistake|范畴错误]]。
 
 > [!critique-method] 数学[[Problem Solving|问题解决]]排名反差与关键词聚合的盲区（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014, pp. 89–98]]）

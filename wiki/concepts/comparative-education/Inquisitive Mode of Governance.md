@@ -10,7 +10,7 @@ aliases:
 summary: "国际组织软治理的双重基础运行模式之一，指超国家机构在缺乏强制性法权时，通过跨国大样本数据收集、标准化测量指标开发与因果解释加工，将未经处理的原始事实转化为实质性知识，从而夺取对特定政策领域“核心问题与危机何在”的排他性定义权"
 type: concept
 domain: "comparative-education"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -22,6 +22,7 @@ tags:
   - theme/governing-by-numbers
 related_concepts:
   - "[[Soft Power]]"
+  - "[[Standardized Tests]]"
   - "[[Commensuration]]"
   - "[[Knowledge Production]]"
   - "[[Peer Pressure]]"
@@ -64,13 +65,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Inquisitive Mode of Governance
-> **探究式治理模式（Inquisitive Mode of Governance）** 是指超国家国际组织在缺乏传统科层行政指令权与物质强制手段的情形下，施展[[Soft Power|软权力]]与[[Governing at a Distance|远程治理]]的双重基础模式之一。在此模式下，国际组织充当全球信息的采集者、度量者与因果解释者，通过跨国大规模标准化测验、统一统计指标开发与集中数据普查，将零散、去脉络的原始行政与测评信息，根据组织自身的价值理念加工为具备因果解释力的实质性知识，从而在主权国家层面夺取对“什么是紧迫政策问题与制度危机”的排他性界定权（Problem Definition）。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, pp. 270–271)]]
+> **探究式治理模式（Inquisitive Mode of Governance）** 是指超国家国际组织在缺乏传统科层行政指令权与物质强制手段的情形下，施展[[Soft Power|软权力]]与[[Governing at a Distance|远程治理]]的双重基础模式之一。在此模式下，国际组织充当全球信息的采集者、度量者与因果解释者，通过跨国大规模[[Standardized Tests|标准化测验]]、统一统计指标开发与集中数据普查，将零散、去脉络的原始行政与测评信息，根据组织自身的价值理念加工为具备因果解释力的实质性知识，从而在主权国家层面夺取对“什么是紧迫政策问题与制度危机”的排他性界定权（Problem Definition）。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, pp. 270–271)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向国际组织在软治理前端开展的信息搜集、指标[[Commensuration|通约化]]与因果[[Knowledge Building Theory|知识建构]]机制。

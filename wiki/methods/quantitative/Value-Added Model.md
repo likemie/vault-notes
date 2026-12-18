@@ -9,7 +9,7 @@ summary: "一种基于纵向追踪测验数据的教育统计计量方法，通�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 32
+method_related_count: 33
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Learning Gain]]"
   - "[[Academic Achievement]]"
   - "[[Variable]]"
+  - "[[Standardized Tests]]"
   - "[[Unit of Analysis]]"
   - "[[School Effectiveness]]"
   - "[[Epistemology]]"
@@ -63,7 +64,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-10-29
+updated: 2026-12-18
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-10-29
 > [[Learning Gain|增值评价]]模型（Value-Added Model, VAM）是一类依托纵向追踪测试数据，利用回归分析或[[Hierarchical Linear Model|多层线性模型]]控制学生先期[[Academic Achievement|学业成就]]、个人背景及学校环境[[Variable|变量]]，旨在隔离出特定教师、学校或教育干预对学生学业成长净贡献的教育统计计量方法。在规制型教育治理中，增值模型被广泛作为将标准化考试结果与教师人事评价、绩效激励或学校等级问责直接绑定的量化评估工具。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 253, 256–257)]]
 
 > [!method-scope] 方法范围
-> - **研究对象** 学生跨学年标准化测验成绩轨迹、学生家庭背景协变量、班级生源构成及教师任教匹配数据。
+> - **研究对象** 学生跨学年[[Standardized Tests|标准化测验]]成绩轨迹、学生家庭背景协变量、班级生源构成及教师任教匹配数据。
 > - **问题类型** 测度特定教育供给者（教师或学校）在既定期限内带来的平均学业增长效应，回答绩效归因与效能增益问题。
 > - **[[Unit of Analysis|分析单位]]** 嵌套于班级和学校的学生个体观测值；核心估计参数聚焦于教师或学校层面的固定或[[Random-Effects Model|随机效应]]。
 > - **输出形式** 教师或[[School Effectiveness|学校效能]]增值系数（Value-Added Score）、年级百分位排位、增值[[Confidence Interval|置信区间]]及达标分类标签。

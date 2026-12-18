@@ -10,7 +10,7 @@ aliases:
 summary: "利用人工智能算法对学习者认知状态、知识掌握与解题步骤（以及科学探究过程）进行细致建模并提供自适应个性化教学指导的计算机系统，涵盖良构问题解题分步支架与探究式智能导师系统（Inq-ITS），由领域模型、学生模型、教学模型与交互界面四大经典构件组成。"
 type: concept
 domain: "educational-technology"
-related_count: 62
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Zone of Proximal Development]]"
   - "[[Academic Achievement]]"
   - "[[STEM Education]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Automaticity]]"
   - "[[Evaluative Judgement]]"
   - "[[Generative AI Agent in Education]]"
@@ -61,6 +62,7 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[Epistemic Stances]]"
   - "[[Epistemic Agency]]"
+  - "[[Visible Learning]]"
   - "[[Computer Simulation]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
@@ -74,6 +76,7 @@ related_methods:
   - "[[Chain-of-Thought Prompting]]"
   - "[[Quasi-Experimental Designs]]"
   - "[[Critical Review]]"
+  - "[[Effect Size]]"
 related_persons:
   - "[[Socrates]]"
 related_facts:
@@ -88,10 +91,11 @@ related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Naeem_2026_Episteme]]"
   - "[[Argument_Chen_2025_HSSC]]"
+  - "[[Argument_Wu_2021_OER]]"
 confidence: high
 status: completed
 created: 2026-08-25
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 > [!def] Intelligent Tutoring Systems
@@ -114,7 +118,7 @@ updated: 2026-12-13
 > *Tutorials and Intelligent Tutoring systems convey new concepts and skills in a structured manner with adaptive diagnosis and step-by-step hints, demonstrating substantially higher learning benefits than drill-and-practice or hypermedia systems in secondary [[STEM Education]].*
 
 > [!boundary]- 概念边界
-> - **不等于 计算机辅助教学（Computer-Assisted Instruction, CAI）** 传统 CAI 采用预设的分支跳转逻辑，无法根据学习者解题过程中的认知概率模型进行动态推断与分步干预。
+> - **不等于 [[Computer-Assisted Instruction|计算机辅助教学]]（Computer-Assisted Instruction, CAI）** 传统 CAI 采用预设的分支跳转逻辑，无法根据学习者解题过程中的认知概率模型进行动态推断与分步干预。
 > - **不等于 操练与练习程序（Drill-and-Practice Programs）** 操练程序侧重于对既有记忆与[[Automaticity|自动化]]反应的机械强化，仅提供正误判定与答案反馈，无法自主引导全新概念与高级程序性技能的系统建构。
 > - **不等于 通用大语言模型（LLM）与开放式生成系统** 传统 ITS 拥有确定性、预设且透明的学科领域规则模型与教学策略模型，提供的是具有可追溯性与因果可恢复性的过程性步骤脚手架（Procedural Scaffolding with Predetermined Standards）；而生成式大模型在劣构领域提供概率性综合，极易跨越边界直接输出承载判断型协助，置换学习者的[[Evaluative Judgement\|评价性判断]]。[[Argument_Du_Yuan_2026_AIS\|(Du & Yuan, 2026, pp. 3–5)]]
 
@@ -322,7 +326,7 @@ updated: 2026-12-13
 > - [[Argument_Knogler_2025_BB\|Knogler et al. (2025)]] — 评述 Hillmayr et al.（2020）对中学理科数字工具的元分析（k = 92）：智能辅导系统效应最大（g = 0.65），教师教学法培训是关键调节因素。
 > - [[Argument_Du_Yuan_2026_AIS\|Du and Yuan (2026)]] — 在关于[[Epistemic Dependence\|认识依赖]]的[[Critical Review\|批判性综述]]中，将传统智能导师系统的步骤级透明规则协助作为对照基准，深入辨析其与生成式大语言模型在知识确证分工、协助形态分层（过程性协助 vs 承载判断型协助）及认知可恢复性维护上的本质分野。
 > - [[Argument_Naeem_2026_Episteme\|Naeem (2026)]] — 从[[Virtue Epistemology|美德认识论]]出发对传统 ITS 的直接答案导向设计逻辑提出根本性批判，提出提问型导师（Q-Tutor）作为颠覆性替代架构：以直接答案拦截规则与封闭→开放问题递进序列，将智能导师从答案传递者重构为认知挣扎的催化者，从而防范[[Cognitive Deskilling\|认知去技能化]]并培育[[Epistemic Virtues and Vices|理智美德]]。
-> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 援引可见的学习证据指出智能辅导系统效应量达 $d = 0.51$（Fisher et al., 2020），同时揭示多数自动化反馈系统仍停留于任务层纠错而缺乏过程与自我调节提示（Keuning et al., 2018）。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 援引[[Visible Learning|可见的学习]]证据指出智能辅导系统[[Effect Size|效应量]]达 $d = 0.51$（Fisher et al., 2020），同时揭示多数自动化反馈系统仍停留于任务层纠错而缺乏过程与自我调节提示（Keuning et al., 2018）。
 
 ---
 

@@ -8,7 +8,7 @@ aliases:
 summary: "通过收集、测量、分析和报告学习者及其环境的数字痕迹以理解和优化学习的技术与治理实践；既支持个性化自适应与纵向学习增益测查，也在预期治理、先发制人治理、算法主体性规训与构念简化上面临深刻伦理挑战。"
 type: concept
 domain: "educational-technology"
-related_count: 51
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Automaticity]]"
   - "[[Paradigm]]"
+  - "[[Standardized Tests]]"
   - "[[Formative Assessment]]"
   - "[[Reliability]]"
   - "[[Computerized Adaptive Testing]]"
@@ -79,10 +80,11 @@ related_arguments:
   - "[[Argument_Amos_2022_Springer]]"
   - "[[Argument_Jornitz_2022_Bildung_algorithmic]]"
   - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Wu_2021_OER]]"
 confidence: high
 status: completed
 created: 2026-05-08
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -103,7 +105,7 @@ updated: 2026-12-13
 ---
 
 > [!contrast-table] 学习分析与相关技术治理[[Paradigm\|范式]]辨析
-> | 维度 | 学习分析 (Learning Analytics) | 传统标准化测验 (Standardized Testing) | 形成性课堂评价 ([[Formative Assessment]]) |
+> | 维度 | 学习分析 (Learning Analytics) | 传统[[Standardized Tests\|标准化测验]] (Standardized Testing) | 形成性课堂评价 ([[Formative Assessment]]) |
 > |---|---|---|---|
 > | **数据源泉** | 动态数字足迹（点击流、交互日志、CBT 反应时） | 静态纸笔或机考终结性答卷（正误得分） | 教师即时口头提问、课堂观察与[[Homework\|作业]]批改 |
 > | **分析时间轴** | 持续、实时或纵向跨阶段追踪 | 离散的单次时间截面 | 教学过程中的嵌入式即时发生 |

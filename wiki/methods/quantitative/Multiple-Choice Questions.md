@@ -12,7 +12,7 @@ summary: "教育测量与心理测验中最经典的客观量化题型，由题�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 28
+method_related_count: 29
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Content Validity]]"
   - "[[Construct]]"
+  - "[[Standardized Tests]]"
   - "[[Areas of Knowledge]]"
   - "[[Creativity]]"
   - "[[Wicked Problem]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-28
-updated: 2026-12-06
+updated: 2026-12-18
 ---
 
 ---
@@ -86,7 +87,7 @@ updated: 2026-12-06
 > - **测量学局限与核心危机** 仅能测量“再认（Recognition）”而非“主动生成（Generation）”；测量高阶复杂[[Construct|构念]]时极易引发严重的**构念代表性不足（Construct Underrepresentation）**。[[Argument_Bouckaert_2023_OECD|(Frederiksen, 1984; Shepard, 2000; Bouckaert, 2023, pp. 24–25)]]
 
 > [!method-stack] 方法层级
-> - **研究设计** 标准化测验编制、大规模常模参照或[[Criterion-Referenced Test|标准参照]]测评、准实验前[[Pre-test and Post-test|后测]]。
+> - **研究设计** [[Standardized Tests|标准化测验]]编制、大规模常模参照或[[Criterion-Referenced Test|标准参照]]测评、准实验前[[Pre-test and Post-test|后测]]。
 > - **数据收集** 纸笔客观题卷或计算机化施测系统收集的离散选择反应记录。
 > - **分析方法** [[Classical Test Theory|经典测验理论]]项目难度与区分度分析、干扰项功能分析、[[Item Response Theory|项目反应理论]]（IRT）标定与因子分析。
 > - **辅助技术** 双向细目表蓝图设计、认知访谈预试、题项偏差（[[Differential Item Functioning|DIF]]）检验与机器自动阅卷。

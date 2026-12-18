@@ -7,7 +7,7 @@ aliases:
 summary: "在教育标准与产出导向治理背景下兴起的教学取向，主张课堂教学从逐项完成教材内容清单转向依托学科内容培养可检验的学生能力，在德语区引发了关于是否“抽空内容”的长期争论。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 6
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -18,6 +18,7 @@ tags:
   - theme/educational-standards
   - region/germany
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Instructional Psychology]]"
 related_theories: []
@@ -33,7 +34,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -44,7 +45,7 @@ updated: 2026-12-07
 > [!concept-origin] 概念溯源与边界
 > - **政策与学科背景** 2000 年首轮 PISA 结果发布后，德语区教育政策转向以质量监控与产出评估为核心的治理策略，试图比以往更系统地追踪学校教育的实际成效，并据此推动学校与课堂改进。能力导向教学正是教育标准政策在课堂教学层面的直接落地形式。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, p. 92)]]
 > - **核心设计原则** 依据改革方案与相关教学论阐述（Lersch & Schreder, 2013），能力导向教学始终围绕特定学科内容加以构想和设计，要求学生通过与具体学科内容的深入交锋获得相应能力。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, p. 92)]]
-> - **边界与局限** 关注学生实际形成何种能力属于教学与教学论的基本问题，但教育界必须清醒认识到，学校教学在教育意义上所追求的全部效应与影响，远超出标准化测验所能测量的范围。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, p. 92)]]
+> - **边界与局限** 关注学生实际形成何种能力属于教学与教学论的基本问题，但教育界必须清醒认识到，学校教学在教育意义上所追求的全部效应与影响，远超出[[Standardized Tests|标准化测验]]所能测量的范围。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, p. 92)]]
 
 > [!tension] 围绕“内容抽空”（Entkernung）的争论（pp. 91–92）
 > - **批评立场（“能力导向的贫困”）** 在 2000 年 PISA 之后的德语区论战中，部分教学论学者对能力导向教学发起激烈批评（如 Sander, 2013），指责其将教学“去核化/抽空内容”（*entkernen*），使课堂退化为无实质内容支撑、表面化训练形式技能的操练场。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, pp. 91–92)]]

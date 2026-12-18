@@ -8,10 +8,10 @@ aliases:
 summary: "将学生置于模拟现实专业或社会生活的劣构情境中，要求其主动建构、综合应用知识并生成复杂实质作品的教学评价取向"
 type: concept
 domain: "competency-and-assessment"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 confidence: high
 status: draft
 tags:
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Scoring Rubrics]]"
   - "[[Reliability]]"
   - "[[Ecological Validity]]"
+  - "[[Standardized Tests]]"
   - "[[Formative Assessment]]"
   - "[[Automaticity]]"
   - "[[Surface and Deep Learning]]"
@@ -56,7 +57,7 @@ related_arguments:
   - "[[Argument_Lim_2015_CurricInq]]"
   - "[[Argument_Biggs_1999_HERD]]"
 created: 2026-08-26
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -81,7 +82,7 @@ updated: 2026-12-12
 
 ---
 
-> [!contrast-table|notitle] 真实性评价与传统标准化测验对比
+> [!contrast-table|notitle] 真实性评价与传统[[Standardized Tests|标准化测验]]对比
 > | 比较维度 | 真实性评价（Authentic Assessment） | 传统标准化测验（Standardized Testing） |
 > |---|---|---|
 > | **任务情境** | 现实专业/社会生活中的劣构情境、开放式问题 | 去情境化、高度结构化的封闭式题目 |

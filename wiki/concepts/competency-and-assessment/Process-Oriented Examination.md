@@ -11,17 +11,23 @@ aliases:
 summary: "职业教育与技能评价中突破传统终结性纸笔测试与静态模拟的现代考核模式；要求学员在真实工作现场独立完成贯穿工作计划、实施排障与成果交付的完整工作任务，并将分阶段中期考核成绩按权重折算计入最终结业认证评级。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 7
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 14
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/vocational-education
   - theme/assessment
   - theme/work-based-learning
   - concept/process-oriented-examination
 related_concepts:
+  - "[[Paradigm]]"
+  - "[[Homework]]"
+  - "[[Standardized Tests]]"
+  - "[[Theoretical Knowledge]]"
   - "[[Authentic Assessment]]"
+  - "[[Ecological Validity]]"
+  - "[[Reliability]]"
   - "[[Berufsprinzip]]"
   - "[[Work-Based Learning]]"
 related_theories: []
@@ -30,6 +36,7 @@ related_instruments: []
 related_persons:
   - "[[Kathleen Thelen]]"
 related_facts:
+  - "[[Schulen im Team]]"
   - "[[Vocational Training Act of 2005]]"
   - "[[German Dual Education System]]"
 related_arguments:
@@ -37,26 +44,26 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-22
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Process-Oriented Examination
-> **过程导向型考核（Process-Oriented Examination）** 是现代职业教育与工作本位技能评估中用于测量复杂职业行动能力的结构化考核模式。该模式打破将笔试与实操割裂、依靠一次性终结性大考的传统范式，要求学徒在企业生产一线针对真实技术任务或业务流程开展独立项目作业，全面考核其计划制订、方案实施、现场排障、质量控制与专业答辩的全流程胜任力；在德国职业教育法制中，该模式通常与两段式结业大考（Gestreckte Abschlussprüfung）机制相结合，允许将培训中期实施的实操阶段考试成绩按法定权重折算计入最终结业总分。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 254–255)]]
+> **过程导向型考核（Process-Oriented Examination）** 是现代职业教育与工作本位技能评估中用于测量复杂职业行动能力的结构化考核模式。该模式打破将笔试与实操割裂、依靠一次性终结性大考的传统[[Paradigm|范式]]，要求学徒在企业生产一线针对真实技术任务或业务流程开展独立项目[[Homework|作业]]，全面考核其计划制订、方案实施、现场排障、质量控制与专业答辩的全流程胜任力；在德国职业教育法制中，该模式通常与两段式结业大考（Gestreckte Abschlussprüfung）机制相结合，允许将培训中期实施的实操阶段考试成绩按法定权重折算计入最终结业总分。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 254–255)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指以企业工作场所中的真实复杂任务为载体、评估学徒从策划到交付全流程综合行动能力与阶段性成果的考核机制。
-> - **用途** 用于解决传统标准化测验脱离现场工艺情境、无法有效检验现场动态排障与复合协作能力的局限。
-> - **边界** 适用于具有明确工作流程与产出标准的现场学徒与工艺技术培训，不适用于纯书本理论知识的快速大样本普适性筛查。
+> - **用途** 用于解决传统[[Standardized Tests|标准化测验]]脱离现场工艺情境、无法有效检验现场动态排障与复合协作能力的局限。
+> - **边界** 适用于具有明确工作流程与产出标准的现场学徒与工艺技术培训，不适用于纯书本[[Theoretical Knowledge|理论知识]]的快速大样本普适性筛查。
 
 > [!citation-card|notitle] 关键表述
 > 在信息与通信技术及金属和电子工业中，企业广泛推行过程导向型培训与考核方法，学徒直接将参与厂区真实工程项目作为结业考核的核心构成。新法案允许学徒参加分阶段中期考试并折算计入最终考核成绩，为学力相对薄弱的学徒提供了制度弹性。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, p. 254)]]
 >
-> *This is sometimes associated with increasingly popular 'process-oriented' approaches to training – in which, for example, apprentices participate in some kind of in-plant project as part of the examination ... Another aspect of the new law ... provides flexibility in the examination procedures by allowing apprentices to sit for interim exams that then count as credits toward final examination results.*
+> *This is sometimes associated with increasingly popular 'process-oriented' approaches to training – in which, for example, apprentices participate in some kind of in-plant project as part of the examination ... Another aspect of the new law ... provides flexibility in the examination procedures by allowing apprentices to [[Schulen im Team|sit]] for interim exams that then count as credits toward final examination results.*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Authentic Assessment|真实性评价（Authentic Assessment）]] — 真实性评价泛指在教育教学中引入贴近真实生活情境的评估理念；过程导向型考核特指在现代职业教育公法体系下，由行业商会与考官网络直接介入真实生产流程、具有法定资格效应的标准化工程考核制度。
+> - 不等于 [[Authentic Assessment|真实性评价]]（Authentic Assessment） — 真实性评价泛指在教育教学中引入贴近真实生活情境的评估理念；过程导向型考核特指在现代职业教育公法体系下，由行业商会与考官网络直接介入真实生产流程、具有法定资格效应的标准化工程考核制度。
 > - 不等于传统技能竞赛操作测试 — 传统静态实操测试通常要求学徒在指定台架上加工孤立的标准试件；过程导向考核要求在企业运转现场应对具有不确定性的真实工单与客户需求。
 
 ---
@@ -81,8 +88,8 @@ updated: 2026-12-07
 > [!concept-proposition] 命题一｜依托真实生产项目开展过程导向考核，能够有效测定高阶行动能力并激发学徒的即期劳动生产力
 > **情境嵌入与生产力转化机制** 阐述为什么过程考核能够促使企业更乐于接纳学徒深度参与一线生产，降低企业培训成本损耗。
 >
-> > [!claim] Thelen, K.
-> > **过程考核的企业协同与效益回收效应** 过程导向型考核使学徒在备考过程中直接参与企业实际工程与装配项目，这不仅消除了脱离生产的虚构测试，更显著提升了高年级学徒在培训期内的实际产出价值，部分冲抵了企业施训净成本；同时，在真实压力下的排障表现为行业商会考官提供了极高生态效度的评估证据。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, p. 254)]]
+> > [!claim] [[Kathleen Thelen|Thelen, K.]]
+> > **过程考核的企业协同与效益回收效应** 过程导向型考核使学徒在备考过程中直接参与企业实际工程与装配项目，这不仅消除了脱离生产的虚构测试，更显著提升了高年级学徒在培训期内的实际产出价值，部分冲抵了企业施训净成本；同时，在真实压力下的排障表现为行业商会考官提供了极高[[Ecological Validity|生态效度]]的评估证据。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, p. 254)]]
 
 > [!concept-proposition] 命题二｜分阶段中期考核折算机制降低了边缘群体的结业淘汰壁垒，维持了资格体系的包容性
 > **风险分散与渐进评价机制** 分析分段考核如何为学力较弱的学徒提供制度安全网，防止终结性测试造成单次淘汰。
@@ -109,7 +116,7 @@ updated: 2026-12-07
 
 > [!debates|notitle] 学术争议
 >
-> > [!axis] 真实项目个性化情境 vs 全国统一考核信度
+> > [!axis] 真实项目个性化情境 vs 全国统一考核[[Reliability|信度]]
 > > 围绕不同企业现场项目的差异是否会损害商会结业证书在全国范围内的客观公正性产生学术分歧。
 > >
 > > - **标准化计量传统派** 质疑企业现场项目千差万别，缺乏完全相同的难易度标尺，考官主观评价难以保障全国横向可比性。

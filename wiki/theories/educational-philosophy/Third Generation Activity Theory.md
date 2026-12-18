@@ -15,10 +15,10 @@ aliases:
 summary: "在维果茨基中介三角与恩格斯托姆六要素模型基础上发展出的理论范式，聚焦多活动系统相遇时的结构性矛盾、边界跨越、人机协同分工与扩展性改造机制，包含教育技术领域的 AT-MCSCL 全要素分析框架。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 49
-theory_related_level: 4
-theory_related_stars: "💎⭐"
-theory_related_color: "#fce7f3"
+theory_related_count: 50
+theory_related_level: 5
+theory_related_stars: "💎⭐⭐"
+theory_related_color: "#ffedd5"
 tags:
   - theme/activity-theory
   - theme/educational-reform
@@ -58,6 +58,7 @@ related_concepts:
   - "[[Language Skills]]"
   - "[[Scaffolding]]"
   - "[[Concept Mapping]]"
+  - "[[Standardized Tests]]"
   - "[[Discourse]]"
   - "[[Interaction Effect]]"
 related_theories: []
@@ -82,7 +83,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -210,7 +211,7 @@ updated: 2026-11-15
 > | **活动主体（Subject）**（命题一） | 学习者的先验认知基础、学科背景与学段特征如何调节技术敏感性。 | 学[[Pre-test and Post-test\|前测]]评、生源背景[[Questionnaire\|问卷]]、专业属性及大一新生适应期记录。 | 过渡阶段与语言学科对智能工具增益更为敏感，需匹配[[Scaffolding\|脚手架]]。 |
 > | **中介工具（Tools）**（命题一、五） | 工具在认知加工中扮演脚手架、对话伙伴还是替代性外包载体。 | 交互日志、多模态软件使用频率、知识可视化制品与[[Concept Mapping\|概念图]]。 | 工具形式不决定效果，关键在于是否承载深层探究任务与批判对话。 |
 > | **劳动分工（Division of Labor）**（命题五） | 人机与师生之间如何分配认知控制权与评价权威。 | 提示词提示策略、修改轨迹、课堂发言权分配与小组分工记录。 | 机器定位为平等学习同伴时显著优于单向说教导师，自主性更高。 |
-> | **规则与规程（Rules）**（命题二、五） | 评价制度与干预周期如何规训日常学业行为并防范习惯性脱敏。 | 课程考核准则、提示词追踪要求、测验工具类型与实施周期。 | 4至12周为技能内化黄金期；自编测验效应显著高于标准化测验。 |
+> | **规则与规程（Rules）**（命题二、五） | 评价制度与干预周期如何规训日常学业行为并防范习惯性脱敏。 | 课程考核准则、提示词追踪要求、测验工具类型与实施周期。 | 4至12周为技能内化黄金期；自编测验效应显著高于[[Standardized Tests\|标准化测验]]。 |
 > | **共同体与情境（Community）**（命题三、四） | 教学活动嵌入何种组织权力结构、数字基建与文化传统。 | 师生权力距离、学校软硬件配置、校本教研文化与政策问责强度。 | 高权力距离与低资源情境中智能工具有望发挥更显著的平权赋能。 |
 
 ---

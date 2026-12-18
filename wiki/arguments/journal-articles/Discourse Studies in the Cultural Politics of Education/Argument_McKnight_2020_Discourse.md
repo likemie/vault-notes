@@ -10,7 +10,7 @@ title: "Argument_McKnight_2020_Discourse"
 argument_key: "Argument_McKnight_2020_Discourse"
 argument_display_title: "Seven reasons to question the hegemony of Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 52
+argument_related_count: 54
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Ethics of Care]]"
   - "[[Implementation Fidelity]]"
   - "[[Epistemology]]"
+  - "[[Standardized Tests]]"
   - "[[Phronesis]]"
   - "[[Lesson Study]]"
   - "[[Artefact]]"
@@ -80,6 +81,7 @@ related_persons:
   - "[[Stephen Ball]]"
   - "[[Gert Biesta]]"
   - "[[Michael W. Apple]]"
+  - "[[Howard Gardner]]"
 related_facts:
   - "[[Cognition Education]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
@@ -95,7 +97,7 @@ sources:
 part_of: ""
 status: active
 created: "2026-05-02"
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 > [!question]
@@ -164,7 +166,7 @@ updated: 2026-12-08
 ---
 
 > [!claim|step] 论证步骤一　“可见的学习”用监视制度控制教师
-> “可见的学习”在自由主义语境中带有鲜明的政治倾向。视觉作为文艺复兴以来确立的主导性与殖民性感官（Berger, 1972; Mulvey, 1975），将教育成败完全归因于教师与学生个人的可控行动，从而遮蔽了国家强制课程、标准化测试与学校排名表所施加的结构性暴力，并把质疑 VL 的教师界定为懒惰或“在黑暗中运作”的失职者。
+> “可见的学习”在自由主义语境中带有鲜明的政治倾向。视觉作为文艺复兴以来确立的主导性与殖民性感官（Berger, 1972; Mulvey, 1975），将教育成败完全归因于教师与学生个人的可控行动，从而遮蔽了国家强制课程、[[Standardized Tests|标准化测试]]与学校排名表所施加的结构性暴力，并把质疑 VL 的教师界定为懒惰或“在黑暗中运作”的失职者。
 
 > [!sub-claim] 1. “可见”把结构问题推给个人，制造全员互相监视
 
@@ -255,7 +257,7 @@ updated: 2026-12-08
 > [!sub-claim] 5. 单一教条抹除教师经验来源，并直接规定教师进教室后的身体动作
 
 > [!evidence-grid] 教条化与身体规训的四重表现
-> - **市场化伟大人物神话** 在短期合同、排名表、基准测试与学校市场化环境中，公立学校依附名牌大师（如霍华德·加德纳、爱德华·德·波诺乃至约翰·哈蒂）进行品牌竞争，延续了男性伟大人物拯救教育的迷思（[[Argument_Eacott_2017_SLM|Eacott, 2017, p. 8]]），并在新自由主义人为制造的冲击周期中（Springer, 2016），从一个商业方案摇摆到另一个商业方案。
+> - **市场化伟大人物神话** 在短期合同、排名表、基准测试与学校市场化环境中，公立学校依附名牌大师（如[[Howard Gardner|霍华德·加德纳]]、爱德华·德·波诺乃至约翰·哈蒂）进行品牌竞争，延续了男性伟大人物拯救教育的迷思（[[Argument_Eacott_2017_SLM|Eacott, 2017, p. 8]]），并在新自由主义人为制造的冲击周期中（Springer, 2016），从一个商业方案摇摆到另一个商业方案。
 > - **极权式的有组织遗忘** VL 培训极少包含对自身的批判或[[Reflexivity|反身性]]检视，并通过有组织的遗忘（Kundera, 1981）系统性抹除其推广策略原本属于教师日常实践的事实，同时无视 Foucault（1975/1995, p. 200）关于“规训渗透至最微小细节”的警示。
 > - **奇观化与法西斯主义警示** Pinar（2011, p. 214）指出，教师若无理解地套用课程，剩下的便只有奇观与“我们时代的法西斯主义”；在葛兰西意义上，VL 通过学校要求教师与学生共同遵守外显行为规范而实现了景观式霸权，即便教师直觉感到外部强加的循证做法未必有效（Biesta, 2007）。
 > - **对教师身体与想象的殖民** 依据数百名澳大利亚职前教师在数百所学校的实习反馈，VL 获得了空前的官方背书：管理层禁止教师以其他方式开课，要求其一踏入教室便必须立即走向黑板写下[[Learning Intentions|学习意图]]。这种控制不仅殖民了教师的身体动作，更借助个人主义式的自我规训与修整（Giddens, 1991; McRobbie, 2005）殖民了教师的表演性教学想象（McKnight, 2016），促使女性化职业中的教师与学生一并成为被凝视的客体（Walkerdine & Ringrose, 2006, p. 37）。

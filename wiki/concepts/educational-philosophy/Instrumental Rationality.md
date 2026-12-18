@@ -8,7 +8,7 @@ aliases:
 summary: "指将理性活动限定于计算和优化达成既定目标的有效手段，而悬置对目标本身合理性与伦理价值进行反思的认知取向；在课程与教育中将思维活动降格为服务于劳动力市场与绩效考核的封闭解题技能，维系既有社会分层与权力再生产"
 type: concept
 domain: "educational-philosophy"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Alienation]]"
   - "[[Epistemological Understanding]]"
+  - "[[Standardized Tests]]"
   - "[[Procedural Knowledge]]"
   - "[[Operationalization]]"
   - "[[Paradigm]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -150,7 +151,7 @@ updated: 2026-12-14
 > > 争论政策制定与跨国治理应依赖工具理性的物质收益最大化与计量参数优化，还是依托价值理性与深层情境[[Epistemological Understanding|认识论理解]]。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]；[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 97)]]
 
 > [!warning|limits] 适用局限
-> 工具理性分析适用于揭示标准化测验与功利导向下知识学习异化的机制，但不宜将一切实用性专业技能与[[Procedural Knowledge|程序性知识]]的学习均简单判定为意识形态规训。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 486)]]
+> 工具理性分析适用于揭示[[Standardized Tests|标准化测验]]与功利导向下知识学习异化的机制，但不宜将一切实用性专业技能与[[Procedural Knowledge|程序性知识]]的学习均简单判定为意识形态规训。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 486)]]
 
 ---
 

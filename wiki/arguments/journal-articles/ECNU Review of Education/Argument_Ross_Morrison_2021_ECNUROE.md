@@ -7,9 +7,9 @@ title: "Argument_Ross_Morrison_2021_ECNUROE"
 argument_key: "Argument_Ross_Morrison_2021_ECNUROE"
 argument_display_title: "Achieving better educational practices through research evidence: A critical analysis and case illustration of benefits and challenges"
 argument_kind: "journal-article"
-argument_related_count: 69
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 70
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "[[Steven M. Ross|Ross, S. M.]]"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Self-Efficacy]]"
   - "[[School Climate Effects]]"
+  - "[[Standardized Tests]]"
   - "[[Internal Validity]]"
   - "[[Implementation Fidelity]]"
   - "[[Summer Vacation Length]]"
@@ -111,7 +112,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-23
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -215,7 +216,7 @@ updated: 2026-12-13
 > - **大型严格实验普遍呈现微弱效应** 即使在公认严谨度最高的大规模学业成就 RCT 中，显著正向效应依然稀缺。对 141 项大型教育 RCT 的汇总分析表明，干预对学业成就的平均[[Effect Size|效应量]]仅为 $0.06$ 个标准差（Standard Deviation, SD），且仅有 23% 的效应显著大于零（Lortie-Forgues & Inglis, 2019）。
 
 > [!example] 补充性教育技术的短期检出力困境
-> 若一款数学或阅读教育技术软件每周仅在课堂中使用两至三小时，即使它有效提高了学生练习投入度并帮助教师精准识别学习困难，期末标准化测验成绩仍主要由核心课程、教师教学水平与全校其他举措主导；在常规样本规模下，该软件很难单独达到统计显著门槛。
+> 若一款数学或阅读教育技术软件每周仅在课堂中使用两至三小时，即使它有效提高了学生练习投入度并帮助教师精准识别学习困难，期末[[Standardized Tests|标准化测验]]成绩仍主要由核心课程、教师教学水平与全校其他举措主导；在常规样本规模下，该软件很难单独达到统计显著门槛。
 
 ---
 

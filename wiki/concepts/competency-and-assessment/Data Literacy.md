@@ -7,7 +7,7 @@ aliases:
 summary: "涵盖个体在数字化社会中理解、解读与批判评估数据的通识能力，以及教育者在学校探究中系统采集质检多源数据、超越单一终结性评价、进行定性定量三角验证的专业实践胜任力；虽能精准诊断学情病因，但自身不包含现成教学策略，亟需与研究素养协同驱动完整的学校探究循环。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 52
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[School Leadership]]"
   - "[[Analytical Stance]]"
+  - "[[Scientific Reasoning]]"
   - "[[Data-Based Decision Making]]"
   - "[[Research Literacy]]"
   - "[[Alienation]]"
@@ -31,6 +32,7 @@ related_concepts:
   - "[[Disciplina and Doctrina]]"
   - "[[Effective Teaching]]"
   - "[[Reliability]]"
+  - "[[Standardized Tests]]"
   - "[[Hypothesis]]"
   - "[[Variable]]"
   - "[[Grade Retention]]"
@@ -78,7 +80,7 @@ related_theories:
 confidence: high
 status: draft
 created: 2026-08-22
-updated: 2026-11-25
+updated: 2026-12-18
 ---
 
 ---
@@ -88,7 +90,7 @@ updated: 2026-11-25
 
 > [!concept-lens] 概念透镜
 > - **含义** 区分通识公民素养（面向学生日常决策、科学探究与批判思考）与专业探究素养（面向教育者教学诊断、评价反思与数据质检）。
-> - **用途** 支撑 K-12 跨学科数据探究与科学推理，支持学校[[Data Team Intervention\|数据团队]]（Data Team）攻关真实学情难题与[[Data-Based Decision Making\|基于数据的决策]]（DBDM）。
+> - **用途** 支撑 K-12 跨学科数据探究与[[Scientific Reasoning|科学推理]]，支持学校[[Data Team Intervention\|数据团队]]（Data Team）攻关真实学情难题与[[Data-Based Decision Making\|基于数据的决策]]（DBDM）。
 > - **边界** 数据素养擅长基于校本数据诊断学业问题的深层病因，但其自身并不等同于教学干预方案的研制能力；必须与[[Research Literacy\|研究素养]]深度协同，才能完成由数据诊断向教学革新的完整循环。
 
 > [!citation-card] 曼迪纳赫与古默论教育者数据素养
@@ -118,7 +120,7 @@ updated: 2026-11-25
 > - **概率与风险推断（Probability and Risk Reasoning）** 准确把握随机性、期望值与风险概率，克服直觉偏差与恐慌心理。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, p. 31)]]
 > - **数据批判与质量核验（Critical Evaluation & Quality Checking）** 识别数据代表性、测量误差与选择性报告，对原始数据开展[[Reliability\|信度]]与效度质检。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, p. 157)]]
 > - **多维校本数据广度（Broad View of School Data）** 兼顾学生背景等输入数据、师生互动等过程数据、学校文化等情境数据以及考试成绩等结果数据。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, pp. 156–157)]]
-> - **定性定量[[Triangulation\|三角验证]]（Triangulation of Evidence）** 交叉比对标准化测试成绩与日常课堂[[Qualitative Observation\|质性观察]]，破除对单一量化分数的排他性依赖。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 129)]]
+> - **定性定量[[Triangulation\|三角验证]]（Triangulation of Evidence）** 交叉比对[[Standardized Tests|标准化测试]]成绩与日常课堂[[Qualitative Observation\|质性观察]]，破除对单一量化分数的排他性依赖。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 129)]]
 > - **成因假设检验思维（[[Hypothesis]]-Testing Stance）** 引导教师将主观臆断转化为可检验的实证假设，利用客观数据验证或推翻偏见。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, p. 166)]]
 > - **结构化[[Data Team Intervention\|数据团队]]探究（Data Team Inquiry Scaffold）** 依托规范的八步探究规程开展协作攻关，形成集体意义建构文化。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, p. 158)]]
 > - **双素养协同整合（Data & [[Research Literacy]] Synergy）** 将数据素养的问题诊断功能与研究素养的方案搜寻功能无缝对接。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, p. 167)]]

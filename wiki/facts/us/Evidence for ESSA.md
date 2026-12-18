@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 48
+fact_related_count: 49
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Document]]"
   - "[[Preregistration]]"
+  - "[[Standardized Tests]]"
   - "[[Developer-Made Measures]]"
   - "[[Statistical Analysis Plan]]"
   - "[[Business as Usual]]"
@@ -117,7 +118,7 @@ updated: 2026-12-18
 ---
 
 > [!feature] Evidence for [[Every Student Succeeds Act\|ESSA]] 五大方法学硬约束（[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019, pp. 22–26]]）
-> - **高质量独立标准化测量** 强制使用第三方成熟标准化测验，坚决排除研究者或[[Developer-Made Measures\|开发者自编测验]]，防止[[Effect Size\|效应量]]被夸大 50% 至 100%。
+> - **高质量独立标准化测量** 强制使用第三方成熟[[Standardized Tests|标准化测验]]，坚决排除研究者或[[Developer-Made Measures\|开发者自编测验]]，防止[[Effect Size\|效应量]]被夸大 50% 至 100%。
 > - **干预实施周期刚性门槛** 要求干预与评估周期至少达到 12 周（1 学期至 1–3 年），排除超短期受控实验对长期成效的虚假夸大。
 > - **独立第三方评估要求** 优先采纳无利益关联的独立评估，严密审查开发者自评研究中的潜在偏倚。
 > - **方案[[Preregistration\|预注册]]与分析计划锁定** 倡导公开注册试验方案并锁定[[Statistical Analysis Plan\|统计分析计划]]，防范事后数据挖掘（p-hacking）。

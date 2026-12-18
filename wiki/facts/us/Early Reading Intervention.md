@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 24
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Evidence Standards]]"
   - "[[Teaching Assistant]]"
   - "[[Paradigm]]"
+  - "[[Standardized Tests]]"
   - "[[Response to Proven Instruction]]"
   - "[[Instructional Design]]"
 related_theories: []
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -110,7 +111,7 @@ updated: 2026-12-12
 ---
 
 > [!finding-cards] 核心实证结论
-> - **显著的标准化早期阅读[[Effect Size\|效应量]]** 在严格[[Randomised Controlled Trials\|随机对照试验]]中，接受 ERI 辅导的幼儿在早期读写标准化测验（如 Woodcock-Johnson 与 DIBELS）上取得了平均 $+0.31$ 的显著因果效应量，达 [[Every Student Succeeds Act\|ESSA]] Strong 强证据等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
+> - **显著的标准化早期阅读[[Effect Size\|效应量]]** 在严格[[Randomised Controlled Trials\|随机对照试验]]中，接受 ERI 辅导的幼儿在早期读写[[Standardized Tests|标准化测验]]（如 Woodcock-Johnson 与 DIBELS）上取得了平均 $+0.31$ 的显著因果效应量，达 [[Every Student Succeeds Act\|ESSA]] Strong 强证据等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 > - **显著遏制一年级学业脱轨** [[Cohort Study\|追踪研究]]表明，接受 ERI 干预的幼儿在升入小学一年级后，需要进入 Tier 3 个别化深度补救的比例相比对照组减少了 50% 以上。
 > - **极高的商业可用性与实施便利度** 成套商业化设计的操作材料大幅降低了学区自主研发课程的负担，使普通公立学校能够以极低筹备周期迅速建立起幼儿园小组干预防线。
 

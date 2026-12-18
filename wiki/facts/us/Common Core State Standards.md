@@ -12,7 +12,7 @@ subtype: policy
 region: "us"
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 43
+fact_related_count: 45
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -29,8 +29,10 @@ related_concepts:
   - "[[Learning Progression]]"
   - "[[Policy Window]]"
   - "[[Alienation]]"
+  - "[[Student Attitude]]"
   - "[[Policy Entrepreneur]]"
   - "[[Discourse]]"
+  - "[[Standardized Tests]]"
   - "[[Scaffolding]]"
   - "[[Academic Achievement]]"
   - "[[Curriculum Alignment]]"
@@ -76,7 +78,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-24
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -134,7 +136,7 @@ updated: 2026-11-15
 > - **高权力 · 高利益 — 关键行动者** [[National Governors Association|NGA]] 与 [[Council of Chief State School Officers|CCSSO]]（标准发起人与版权所有者）、[[Hunt Institute|亨特研究所]]（跨界组织动员中介）以及各州教育行政长官。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 8, 20)]]
 > - **高权力 · 低利益 — 潜在否决者或盟友** 各州教育委员会（掌握法定标准采纳与投票否决权）、州立法机关以及地方学区管理委员会。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 16–17)]]
 > - **低权力 · 高利益 — 受影响群体** [[American Federation of Teachers|AFT]] 与 [[National Education Association|NEA]] 两大教师工会组织、一线执教教师、学生家长联盟（如 [[FairTest]] 与 United Opt Out）及教科书出版商。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 15)]]; [[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 261–262)]]
-> - **低权力 · 低利益 — 边缘行动者** 大学学科研究者、民间智库评估团队以及对国家标准持怀疑态度的意识形态批评团体。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 15–16)]]
+> - **低权力 · 低利益 — 边缘行动者** 大学学科研究者、民间智库评估团队以及对国家标准持怀疑[[Student Attitude|态度]]的意识形态批评团体。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 15–16)]]
 
 > [!prop-table]- 关键行动者属性
 > | 行动者 | 资源类型 | 核心利益 | 立场 | 策略 |
@@ -152,7 +154,7 @@ updated: 2026-11-15
 > |:---|:---|:---|
 > | 核心行动者 | [[Policy Entrepreneur\|政策企业家]]（Hunt Institute, Achieve）、两党州长、NGA/CCSSO、盖茨基金会。 | 学科严苛派学者（Milgram, Stotsky）、中产退考家长组织（United Opt Out）、州权保守派。 |
 > | 资源基础 | 43.5 亿美元 [[Race to the Top\|RTTT]] 联邦基金、8,900 万美元慈善资本、50 州最高教育行政网络。 | 学术同行声誉、草根家长动员力、学区教育董事会投票权。 |
-> | 利益框架 | 提升国家[[Human Capital Theory\|人力资本]]竞争力，消除虚假高达标率，实现教育机会均等与社会流动。 | 反对课程平庸化、抵制高利害标准化测试对教学和学生身心的异化。 |
+> | 利益框架 | 提升国家[[Human Capital Theory\|人力资本]]竞争力，消除虚假高达标率，实现教育机会均等与社会流动。 | 反对课程平庸化、抵制高利害[[Standardized Tests\|标准化测试]]对教学和学生身心的异化。 |
 > | 主要策略 | 将标准去政治化为客观技术规范，强调由实证证据驱动，运用 Crosswalks 逐条对比。 | 组织罢考（Opt-Out）、质疑缺乏长期课堂因果实证、指责联邦资金暗推集权。 |
 >
 > **关键分歧** 联盟之间在国家统一基准与各州自主权、科学研究护栏与学科深奥水准、高利害问责测试与人文育人本位上的核心争议。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 16–19)]]; [[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 261–262)]]

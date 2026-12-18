@@ -5,7 +5,7 @@ aliases:
 summary: "政府依据州级或国家级学业评估涨跌对学校施加奖惩与外部监管的治理机制，自 1980 年代初起成为美国教育政策主轴，但因年度分数噪声与反馈滞后须与循证项目选择结合。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -17,6 +17,7 @@ tags:
 related_concepts:
   - "[[Reliability]]"
   - "[[Test-Based Accountability]]"
+  - "[[Standardized Tests]]"
   - "[[Evidence-Based Education]]"
   - "[[Institutional Complementarity]]"
   - "[[Student Mobility]]"
@@ -36,7 +37,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -50,7 +51,7 @@ updated: 2026-12-07
 > - **边界** 无法替代经过严格实验验证的教学项目、与州标准对齐的专业发展及有效教材供给；年度校级测验分数波动亦不能直接等同于学校办学质量变化。
 
 > [!boundary]- 概念边界
-> - 不等于 [[Test-Based Accountability]] 考试问责特指以标准化测验分数为单一核心指标的问责形式；学校问责制度涵盖更广的评估、监控与奖惩安排，在 [[Visible Learning Meta-X|Visible Learning MetaX]] 中作为学校资源领域的制度因素进行[[Meta-analysis|元分析]]汇总。
+> - 不等于 [[Test-Based Accountability]] 考试问责特指以[[Standardized Tests|标准化测验]]分数为单一核心指标的问责形式；学校问责制度涵盖更广的评估、监控与奖惩安排，在 [[Visible Learning Meta-X|Visible Learning MetaX]] 中作为学校资源领域的制度因素进行[[Meta-analysis|元分析]]汇总。
 > - 不等于 [[Evidence-Based Education]] 循证教育关注项目与实践本身的因果实效证据，学校问责制度关注本校结果监测与外部后果约束，两者须协同配合。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 19)]]
 
 ---

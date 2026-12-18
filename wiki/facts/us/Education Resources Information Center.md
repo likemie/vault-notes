@@ -10,9 +10,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 32
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
 org_type: "government-database"
 headquarters: "Washington, D.C., USA"
@@ -28,8 +28,10 @@ related_concepts:
   - "[[Document]]"
   - "[[Evidence-Based Education]]"
   - "[[International Education]]"
+  - "[[Gray Literature]]"
   - "[[Publication Bias]]"
   - "[[Comprehensive Education]]"
+  - "[[Language Experience Approach]]"
   - "[[Abstract]]"
   - "[[Literature Search]]"
   - "[[Internal Validity]]"
@@ -47,6 +49,7 @@ related_persons:
 related_facts:
   - "[[United States Department of Education]]"
   - "[[Institute of Education Sciences]]"
+  - "[[National Institute of Education]]"
   - "[[Elementary and Secondary Education Act of 1965]]"
   - "[[Education Sciences Reform Act 2002]]"
   - "[[Every Student Succeeds Act]]"
@@ -63,13 +66,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-17
-updated: 2026-12-01
+updated: 2026-12-18
 ---
 
 ---
 
 > [!claim] 核心定位
-> 教育资源信息中心（Education Resources Information Center, ERIC）是由[[United States Department of Education|美国联邦教育部]]（U.S. Department of Education）所属[[Institute of Education Sciences|教育科学研究院]]（Institute of Education Sciences, IES）出资赞助并维护的国家级、公益性教育[[Document|文献]]数字图书馆与检索系统，是全球规模最大、历史最悠久的教育学专业文献索引与全文存储枢纽。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 171)]]
+> 教育资源信息中心（Education Resources Information Center, ERIC）是由[[United States Department of Education|美国联邦教育部]]（U.S. Department of Education）所属[[Institute of Education Sciences|教育科学研究院]]（[[National Institute of Education|Institute of Education]] Sciences, IES）出资赞助并维护的国家级、公益性教育[[Document|文献]]数字图书馆与检索系统，是全球规模最大、历史最悠久的教育学专业文献索引与全文存储枢纽。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 171)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1964 年由美国联邦教育署（U.S. Office of Education）立项设立，作为肯尼迪与约翰逊政府“向贫困宣战”与《1965 年[[Elementary and Secondary Education Act of 1965|初等与中等教育法]]》实施的配套信息基础设施，旨在集中整理并向全国开放未正式出版的教育科研报告、政府资助课题与课程实验材料。
@@ -101,9 +104,9 @@ updated: 2026-12-01
 
 > [!finding-cards] 核心产品与业务矩阵
 > - **全球最大教育文献索引库** 汇集超过 170 万条教育学领域文献书目记录，覆盖 1,000 余种主流教育同行评议学术期刊。
-> - **灰色文献与政府委托评估档案库** 系统保存美国各级政府、州教育厅、学区及第三方科研智库公开发布的非正式出版研究报告（ERIC Documents, ED），有效平抑学术[[Publication Bias|发表偏倚]]。
+> - **[[Gray Literature|灰色文献]]与政府委托评估档案库** 系统保存美国各级政府、州教育厅、学区及第三方科研智库公开发布的非正式出版研究报告（ERIC Documents, ED），有效平抑学术[[Publication Bias|发表偏倚]]。
 > - **《ERIC 叙词表》（Thesaurus of ERIC Descriptors）** 研制包含上万条教育学受控词汇的权威叙词系统，为全球教育信息分类、精准检索与知识图谱构建提供标准化语义基准。
-> - **公共证据检索基石** 作为美国唯一完全由联邦全额补贴、零商业门槛开放的[[Comprehensive Education|综合教育]]数据库，成为地方教育机构（LEA）在面对循证采购法定义务时最易获取的文献源。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 171)]]
+> - **公共证据检索基石** 作为美国唯一完全由联邦全额补贴、零商业门槛开放的[[Comprehensive Education|综合教育]]数据库，成为地方教育机构（[[Language Experience Approach|LEA]]）在面对循证采购法定义务时最易获取的文献源。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 171)]]
 
 > [!citation-card] 机构使命声明
 > 教育资源信息中心的使命是为公众提供全面、易于获取、可检索的高质量教育研究与信息互联网数字资源库，以促进证据在决策和实践中的有效使用。

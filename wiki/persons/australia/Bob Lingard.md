@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 64
+person_related_count: 65
 person_related_level: 6
 person_related_stars: "💎💎"
 person_related_color: "#fef3c7"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Economic Fundamentalism]]"
   - "[[Network Governance]]"
   - "[[Creativity]]"
+  - "[[Standardized Tests]]"
   - "[[Governing by Numbers]]"
   - "[[Commensuration]]"
   - "[[Scale in Higher Education]]"
@@ -95,7 +96,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-07
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -127,7 +128,7 @@ updated: 2026-12-15
 > - **2009 — "The OECD and Global Shifts in Education Policy"（与 [[Fazal Rizvi]] 合著）** 对比 1960–1990 年社会民主主义多元妥协与 1990 年代中期后[[Neoliberalism|新自由主义]]转向；提出[[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]概念，揭示 [[PISA]] 构筑[[Space of Equivalence|等值空间]]与社会公平被[[Economic Fundamentalism|经济基要主义]]工具化收编的机制。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 437–453)]]
 > - **2010 — *Globalizing Education Policy*（与 [[Fazal Rizvi]] 合著）** 构建全球化教育政策[[Analytic Framework|分析框架]]，梳理从民族国家科层统辖转向跨国[[Network Governance|网络治理]]的演进逻辑，提出政策学习（Policy Learning）框架反思去情境化政策借用。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 450)]]
 > - **2011 — "Bourdieu and Educational Research: Thinking with and Beyond Bourdieu"（与 Shaun Rawolle 合著）** [[Creativity|创造性]]运用[[Pierre Bourdieu|布迪厄]]场域理论，提炼出相对自主的[[Global Educational Policy Field|全球教育政策场域]]分析模型。[[Argument_Xie_Li_Huang_2021_GEO|(Lingard & Rawolle, 2011; Xie et al., 2021, p. 421)]]
-> - **2013 — *Globalizing Educational Accountabilities*（与 [[Sam Sellar]] 等合著）** 剖析全球问责体制如何依托标准化测试数据向地方学区与一线教师施加高利害规训，解构绩效问责对教师专业自主性的侵蚀。
+> - **2013 — *Globalizing Educational Accountabilities*（与 [[Sam Sellar]] 等合著）** 剖析全球问责体制如何依托[[Standardized Tests|标准化测试]]数据向地方学区与一线教师施加高利害规训，解构绩效问责对教师专业自主性的侵蚀。
 > - **2017–2023 — 时空治理与学校版 PISA 拓扑研究系列（与 Thompson, Lewis, [[Sam Sellar]] 等合著）** 提出全球同步比较“时空（timespace）”概念剖析 PISA，并揭示学校版 PISA 如何使基层学校直接绕过本国政府参与全球参照，在拓扑意义上与本国及州级绩效机制区隔开来。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 189, 194)]]
 > - **2021 — 教育[[Datascape|数据景观]]（datascapes）与批判政策社会学多元时间性转向（Lingard, 2021a, 2021b）** 受阿帕杜[[Ben Levin|莱文]]化流动理论启发提出教育数据景观概念，主张在批判政策社会学中追踪超越民族国家界限的政策时间性与多尺度时空（timespaces）交织（转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023, pp. 3–4]]）。
 

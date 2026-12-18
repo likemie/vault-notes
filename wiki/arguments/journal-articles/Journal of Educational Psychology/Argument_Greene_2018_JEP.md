@@ -32,6 +32,7 @@ related_concepts:
   - "[[Study Population and Sample]]"
   - "[[Document]]"
   - "[[Publication Bias]]"
+  - "[[Gray Literature]]"
   - "[[Heterogeneity]]"
   - "[[Epistemological Beliefs]]"
   - "[[Simplicity of Knowledge]]"
@@ -47,6 +48,7 @@ related_concepts:
   - "[[Theoretical Knowledge]]"
   - "[[Procedural Knowledge]]"
   - "[[Educational Level]]"
+  - "[[Standardized Tests]]"
   - "[[Chain of Evidence]]"
   - "[[Human Cognitive Architecture]]"
   - "[[Open-Mindedness]]"
@@ -99,14 +101,14 @@ sources:
   - "[[sources/Greene_2018_JEP/Greene_2018_JEP|Greene_2018_JEP]]"
 status: draft
 created: 2026-08-19
-updated: 2026-12-07
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Greene_2018_JEP"
 argument_key: "Argument_Greene_2018_JEP"
 argument_display_title: "A meta-analytic review of the relationship between epistemic cognition and academic achievement"
 argument_kind: "journal-article"
-argument_related_count: 74
+argument_related_count: 76
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -201,7 +203,7 @@ issuing_organization: ""
 >
 > > [!evidence-grid] 证实不存在发表偏倚的多重统计检验
 > > - **[[Funnel Plot\|漏斗图]]与插补测试 (Funnel Plot & Imputing)** [[Standard Error\|标准误]]与 Fisher's z 的漏斗图基本对称；CMA 软件的缺失研究插补测试表明，插补缺失数据后漏斗图外观无显著变化。
-> > - **经典[[Fail-Safe N\|失安全系数]] (Classic Fail-safe N)** 为 9,265。即需要 9,265 项呈现零效应的未发表研究，才能将观察到的 $p$ 值推升至 .05 以上。
+> > - **经典[[Fail-Safe N\|失安全系数]] (Classic Fail-safe N)** 为 9,265。即需要 9,265 项呈现零效应的[[Gray Literature|未发表研究]]，才能将观察到的 $p$ 值推升至 .05 以上。
 > > - **Orwin's 失安全系数 (Orwin's Fail-safe N)** 为 881。将微小相关性阈值设为 .100，缺失研究的平均相关性设为 .090，仍需额外 881 项研究才能将整体[[Effect Size\|效应量]]拉低至微小阈值之下。
 > > - **Duval & Tweedie 修剪与填充 (Trim-and-fill)** 检验未指示需要进行任何修剪或填充，效应量分布未见偏倚倾斜。
 
@@ -359,7 +361,7 @@ issuing_organization: ""
 >   - 对综合性通用成就（GPA / 统考，$r = .160$）保持稳健正相关；
 >   - 而对底层机械的**陈述性知识（$r = .127$）** 和**程序性知识（$r = .077$）** 效应量急剧衰减，程序性知识的 95% CI 跨越 0（$[-.102, .251]$），在统计学上不显著异于 0。
 > - **学段（[[Educational Level]]）的“反直觉”倒挂** 传统阶段发展理论（如 Perry）默认儿童与青少年缺乏成熟认识论思维。然而数据显示，**初中生（$r = .246$）和小学生（$r = .212$）的整体效应量显著高于大学生（$r = .131$）**，且初中生与大学生的 95% CI 完全不重叠，颠覆了大学专属性假设。
-> - **成就测量方式的客观性惩罚** 采用**标准化测试（$r = .214$）** 和研究者开发客观测试（$r = .177$）的研究效应量，显著碾压参与者主观自报成绩（$r = .083$），证实主观报告的测量误差严重稀释了理论关联。
+> - **成就测量方式的客观性惩罚** 采用 **[[Standardized Tests|标准化测试]]（$r = .214$）** 和研究者开发客观测试（$r = .177$）的研究效应量，显著碾压参与者主观自报成绩（$r = .083$），证实主观报告的测量误差严重稀释了理论关联。
 
 > [!ma-table]- 表 12：成就类型调节变量分析
 > | 成就类型 (Achievement Type) | 样本数 (k) | 效应量 (ES) | 95% CI | 认知加工层级特征 |

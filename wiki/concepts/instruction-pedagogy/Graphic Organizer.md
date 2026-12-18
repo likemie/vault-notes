@@ -8,10 +8,10 @@ aliases:
 summary: "通过空间隐喻与视觉拓扑结构表征概念关系、逻辑论证与层级脉络的教学与认知脚手架，能有效卸载低阶信息检索负荷并释放高阶认知资源"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 36
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/graphic-organizer
   - instruction/pedagogy
@@ -35,8 +35,10 @@ related_concepts:
   - "[[Meta-Representational Competence]]"
   - "[[Self-Scaffolding]]"
   - "[[Cooperative Learning]]"
-  - "[[Metacognition]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Metacognition]]"
+  - "[[Instructional Design]]"
+  - "[[Alienation]]"
   - "[[Rote Learning]]"
   - "[[Heterogeneity]]"
   - "[[Dependent Variable]]"
@@ -45,6 +47,8 @@ related_concepts:
   - "[[Construct]]"
   - "[[Open-Mindedness]]"
   - "[[Scoring Rubrics]]"
+  - "[[Standardized Tests]]"
+  - "[[Learning Strategies]]"
 related_theories:
   - "[[Knowledge Integration]]"
 related_methods:
@@ -63,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-25
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 > [!def] Graphic Organizer
@@ -149,7 +153,7 @@ updated: 2026-12-07
 > **个体知识梳理与合作深层对话衔接** 探讨图形组织器如何在合作学习“个体—同伴—小组”序列中连接表层吸纳与深层交流。
 
 > [!claim] Kremers, T.
-> **图形组织器支撑合作学习实现表层与深层学习的平衡** 克雷默斯指出，诸如[[Mind Mapping\|思维导图]]（援引布吕宁与绍姆，Brüning & Saum）和结构更为复杂、更具个体思想表达特征的[[Concept Mapping\|概念图]]等图形组织器，在[[Cooperative Learning\|合作学习]]中占据重要地位。它们配合学生的[[Metacognition\|元认知]]策略，帮助学习者在独立思考阶段率先将较为再现性的基础信息结构化，再以此为底本转入同伴配对与小组交换讨论，从而共同推动向[[Surface and Deep Learning\|深层学习]]的转化。[[Argument_Kremers_2014_CooperativeLearning\|(Kremers, 2014, pp. 85–86)]]
+> **图形组织器支撑合作学习实现表层与[[Surface and Deep Learning|深层学习]]的平衡** 克雷默斯指出，诸如[[Mind Mapping\|思维导图]]（援引布吕宁与绍姆，Brüning & Saum）和结构更为复杂、更具个体思想表达特征的[[Concept Mapping\|概念图]]等图形组织器，在[[Cooperative Learning\|合作学习]]中占据重要地位。它们配合学生的[[Metacognition\|元认知]]策略，帮助学习者在独立思考阶段率先将较为再现性的基础信息结构化，再以此为底本转入同伴配对与小组交换讨论，从而共同推动向[[Surface and Deep Learning\|深层学习]]的转化。[[Argument_Kremers_2014_CooperativeLearning\|(Kremers, 2014, pp. 85–86)]]
 
 ---
 
@@ -157,8 +161,8 @@ updated: 2026-12-07
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **认知负荷卸载命题** | 空间隐喻降低低阶心智负担，释放工作记忆用于高阶思维 | 各学段与学科的可视化教学干预 | [[Argument_Lei_Ding_Chiu_2026_ERR\|Lei et al. (2026)]] |
-> | **工具结构复杂度命题** | 工具组织形式越简洁聚焦（导图 > 论证图 > 概念图），促学效应越强 | 教学设计中组织器类型的甄选 | [[Argument_Lei_Ding_Chiu_2026_ERR\|Lei et al. (2026)]] |
-> | **发展适切性与元表征命题** | 外在工具收益在中学生阶段达到峰值，受诱人细节与自我脚手架双向约束 | 分学段差异化脚手架提供 | [[Argument_Lei_Ding_Chiu_2026_ERR\|Lei et al. (2026)]] |
+> | **工具结构复杂度命题** | 工具组织形式越简洁聚焦（导图 > 论证图 > 概念图），促学效应越强 | [[Instructional Design\|教学设计]]中组织器类型的甄选 | [[Argument_Lei_Ding_Chiu_2026_ERR\|Lei et al. (2026)]] |
+> | **发展适切性与元表征命题** | 外在工具收益在中学生阶段达到峰值，受诱人细节与自我脚手架双向约束 | 分学段差[[Alienation\|异化]]脚手架提供 | [[Argument_Lei_Ding_Chiu_2026_ERR\|Lei et al. (2026)]] |
 > | **合作学习预备中介命题** | 导图与概念图等结构化工具支撑合作学习个体预备，衔接同伴深层加工 | 合作学习个体—同伴—小组三步设计 | [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] |
 
 ---
@@ -215,7 +219,7 @@ updated: 2026-12-07
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026)]] · 干预因素（结果变量类型）** 侧重逻辑判断与确定性推导
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026)]] · 干预因素（结果构念层级）** [[Likert Scale|李克特量表]]测度，激发探究与反思心向
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026)]] · 干预因素（结果构念层级）** [[Open-Mindedness|开放性]]写作与[[Scoring Rubrics|评分量规]]测度，直接反映思维加工质量
-> - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026)]] · 干预因素（结果构念层级）** 多项选择标准化测验测度，反映远端综合技能
+> - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026)]] · 干预因素（结果构念层级）** 多项选择[[Standardized Tests|标准化测验]]测度，反映远端综合技能
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026)]] · 干预因素（学习者学段）** 处于形式运算阶段且具抗干扰力，获益最大
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026)]] · 干预因素（学习者学段）** [[Meta-Representational Competence\|元表征能力]]较弱，易受诱人细节干扰
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026)]] · 干预因素（学习者学段）** 内部[[Self-Scaffolding\|自我脚手架]]成熟，外在工具增益边际递减
@@ -236,7 +240,7 @@ updated: 2026-12-07
 > | [[Seductive Details Effect]] | 概念 | 干扰边界，过度装饰性插图容易分散低龄学生注意力。 |
 > | [[Cooperative Learning]] | 概念 | 应用情境，图形组织器辅助合作学习个体预备期知识结构化。 |
 > | [[Surface and Deep Learning]] | 概念 | 认知推进，个体阶段借助组织器吸纳表层内容并衔接同伴深层交流。 |
-> | [[Metacognition]] | 概念 | 协同前提，适切的元认知策略与图形组织器配合支持合作学习成效。 |
+> | [[Metacognition]] | 概念 | 协同前提，适切的元[[Learning Strategies\|认知策略]]与图形组织器配合支持合作学习成效。 |
 > | [[Knowledge Integration]] | 理论 | 学科整合视角，阐明概念图等工具如何促进跨概念命题联结。 |
 > | [[Meta-analysis]] | 方法 | 综合量化检验图形组织器对高阶思维总体效应与学段/工具调节差的方法。 |
 

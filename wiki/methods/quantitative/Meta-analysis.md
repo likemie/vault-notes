@@ -6,7 +6,7 @@ summary: "通过汇总多项独立初级研究的效应量来综合定量证据�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 156
+method_related_count: 157
 method_related_level: 15
 method_related_stars: "💎💎💎💎💎"
 method_related_color: "#dcfce7"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Business as Usual]]"
   - "[[Commensuration]]"
   - "[[Research Contribution]]"
+  - "[[Standardized Tests]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Professional Judgment]]"
   - "[[Visible Learning]]"
@@ -381,7 +382,7 @@ updated: 2026-12-18
 
 > [!method-fit] 适用判断
 > - **适合使用** 对针对同一实质[[Research Question|研究问题]]的多项定量因果评估或[[Correlational Research|相关性研究]]进行系统[[Research Synthesis|证据综合]]、量化干预措施的平均[[Effect Size|效应量]]、检验[[Construct|理论构念]]与情境[[Variable|变量]]的[[Interaction Effect|调节效应]]（[[Argument_Higgins_2016_ROE|Higgins, 2016]]；[[Argument_Abrami_2015_RER|Abrami et al., 2015]]）；在多重背景与普遍交互成为常态的教育领域，元分析尤其适合作为探索调节性情境条件的起点及破除缺乏实证支撑的政策迷思（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138, 144–145]]）。
-> - **谨慎使用** 纳入文献存在高度测量工具[[Heterogeneity|异质性]]（自编 vs 标准化测验）、对照组条件差异巨大（活跃对照 vs [[Business as Usual|照常教学]]）、或底层文献高度重叠的二阶综合（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]；[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）；严格仅纳随机对照试验的单因素疗效证实取向仅适用于界定清晰、范围狭窄且按统一标准推行的项目（如标准化阅读障碍辅导方案；[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 144–145]]）。
+> - **谨慎使用** 纳入文献存在高度测量工具[[Heterogeneity|异质性]]（自编 vs [[Standardized Tests|标准化测验]]）、对照组条件差异巨大（活跃对照 vs [[Business as Usual|照常教学]]）、或底层文献高度重叠的二阶综合（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]；[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）；严格仅纳随机对照试验的单因素疗效证实取向仅适用于界定清晰、范围狭窄且按统一标准推行的项目（如标准化阅读障碍辅导方案；[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 144–145]]）。
 > - **不适合使用** [[Primary and Secondary Documents|原始文献]]数量稀少且质量低下（“垃圾进，垃圾出”；Eysenck, 1978; Slavin, 1984）、研究构念严重泛化不可[[Commensuration|通约]]、或企图以此直接取代对微观课堂教学机制的质性反思与个别化[[Professional Judgment|专业判断]]（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]；[[Argument_Terhart_2011_JCS|Terhart, 2011]]）。
 
 ---

@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 25
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Whole Language]]"
   - "[[Decodification]]"
+  - "[[Standardized Tests]]"
   - "[[Multiculturalism]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Critical Thinking]]"
@@ -47,6 +48,7 @@ related_persons:
   - "[[John Dewey]]"
   - "[[Ken Goodman]]"
 related_facts:
+  - "[[College Board]]"
   - "[[Reading Excellence Act]]"
   - "[[National Research Council]]"
   - "[[No Child Left Behind Act 2001]]"
@@ -59,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-24
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -68,7 +70,7 @@ updated: 2026-12-14
 > 全美英语教师委员会（National Council of Teachers of English, NCTE）是美国规模最大、历史最悠久的专业语文教育学术团体与教师专业组织。其法定使命在于通过推进语言与读写教学的严谨研究、倡导以学生为中心的全面素养教育，捍卫各学段英语教师的专业裁量权与[[Academic Freedom|学术自由]]；在联邦与州级教育立法中扮演基层公立学校教师的坚定利益代言者。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 4, 6)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 1911 年在芝加哥由全美各中学与高校英语教师联合创设，直接起因是抵制当时大学入学考试委员会对中学英语课程极其死板狭隘的经典名著清单管制。
+> - **成立时间 / 创设背景** 1911 年在芝加哥由全美各中学与高校英语教师联合创设，直接起因是抵制当时[[College Board|大学入学考试委员会]]对中学英语课程极其死板狭隘的经典名著清单管制。
 > - **总部地点 / 业务辐射** 设于美国伊利诺伊州厄巴纳（Urbana, Illinois），分支网络覆盖全美 50 州从学前教育、K-12 中小学到大学写作与教师教育的数十万一线教师与学者。
 > - **法人属性与经费基础** 501(c)(3) 非营利专业学术团体，运营资金来自会员会费、顶级同行评审期刊订阅、全国年会注册及针对性扫盲与文学基金。
 > - **核心宗旨与法定职责** 提升全美读写教学质量；捍卫教师根据课堂真实语境开展教学的自主权；出版顶尖语言教育学术成果；就联邦与州级课程、测评及科研立法代表教师共同体发声。
@@ -79,7 +81,7 @@ updated: 2026-12-14
 > - **1911–1930s — 创设与进步主义语文教育奠基** 确立反抗僵化外部规约的办会传统，创办旗舰学术期刊《英语杂志》（*English Journal*）与《小学英语》（*Language Arts*），积极吸纳[[John Dewey|约翰·杜威]]（John Dewey）[[Progressive Education|进步主义教育]]哲学。
 > - **1960s–1980s — 读写过程运动与[[Constructivist Paradigm|建构主义]]繁荣** 成立大学写作与交流大会（CCCC），大力支持读写作为社会文化实践的研究，成为[[Whole Language|全语言]]运动（[[Whole Language]]）与儿童文学情境教学的最坚实支持阵地。
 > - **1997–1998 — 领衔反抗《[[Reading Excellence Act|卓越阅读法案]]》的[[Pluralism|多元主义]]抗争** 面对国会试图将阅读定义法定窄化为机械拼读[[Decodification|解码]]，NCTE 联合[[National Research Council|国家研究委员会]]（NRC）质性学者与语言读写研究全国会议（NCRLL），代表逾 100,000 名教育工作者起草联合抗议声明，并发动全美基层教师向国会议员寄送信件请愿，成为该时期草根多元主义参政的代表性典范。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 4, 6)]]
-> - **2001–至今 — 抵制高利害标准化测试与当代倡导** 在 [[No Child Left Behind Act 2001|NCLB]] 与 [[Every Student Succeeds Act|ESSA]] 时代，持续发布关于反思过度标准化考试、捍卫[[Multiculturalism|多元文化]]儿童读物与反思[[Generative Artificial Intelligence|生成式人工智能]]写作伦理的国家指导意见。
+> - **2001–至今 — 抵制高利害[[Standardized Tests|标准化测试]]与当代倡导** 在 [[No Child Left Behind Act 2001|NCLB]] 与 [[Every Student Succeeds Act|ESSA]] 时代，持续发布关于反思过度标准化考试、捍卫[[Multiculturalism|多元文化]]儿童读物与反思[[Generative Artificial Intelligence|生成式人工智能]]写作伦理的国家指导意见。
 
 ---
 

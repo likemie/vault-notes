@@ -14,7 +14,7 @@ cssclasses:
   - person-page
 nationality: "germany"
 person_region: "germany"
-person_related_count: 37
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[International Large-Scale Assessments]]"
   - "[[Didaktik]]"
   - "[[Competence Clash]]"
+  - "[[Standardized Tests]]"
   - "[[Paradigm]]"
   - "[[Empirische Unterrichtsforschung]]"
   - "[[Output-Oriented Governance]]"
@@ -74,7 +75,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-25
+updated: 2026-12-18
 ---
 
 ---
@@ -152,7 +153,7 @@ updated: 2026-11-25
 > > [!axis] 国家标准与教学论教化传统的张力
 > > 围绕克利梅报告确立的国家标准模型，德语教育学界爆发了激烈的学术论战。赞同方认为基于心理测量学的标准有助于建立质量保障底线，而教学论学者则担忧能力细分将削弱教学的整体性育人功能。
 > > - **Sloane and Dilger（2005）** 认为外来的胜任力界定与德语职业教育与普通教育的行动陶冶传统发生[[Competence Clash|能力范式冲突]]。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 628)]]
-> > - **[[Argument_Hopmann_2007_EERJ|Hopmann (2007)]]** 认为标准体系将教师从教学意义的诠释者降格为标准化测验的备考组织者。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007)]]
+> > - **[[Argument_Hopmann_2007_EERJ|Hopmann (2007)]]** 认为标准体系将教师从教学意义的诠释者降格为[[Standardized Tests|标准化测验]]的备考组织者。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007)]]
 
 > [!warning] 未解问题与边界
 > 虽然《克利梅报告》在理论上设定了标准与大纲并立的理想格局，但在实践中，部分联邦州为追求改革声势直接废止大纲，导致基层教师出现严重备课困难并倒退回对商业教科书的依赖。标准能否真正反哺课堂微观教学质量提升，而非诱发迎考训练（teaching to the test），仍是国际与德国教育评价界持续探讨的核心议题。

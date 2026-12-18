@@ -6,7 +6,7 @@ aliases:
 summary: "一种将研究证据定位为多元决策资源之一的实践取向，主张以专业判断为核心枢纽，情境化整合研究证据、系统数据与课堂数据，并依托榜样领导、专有排程与全系统知识动员推进高质量证据使用与教育改进"
 type: concept
 domain: "educational-policy-reform"
-related_count: 112
+related_count: 113
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Data-Based Decision Making]]"
   - "[[School Enquiry Cycle]]"
+  - "[[Standardized Tests]]"
   - "[[Pragmatism in China]]"
   - "[[Practice-Based Evidence]]"
   - "[[Empiricism]]"
@@ -139,7 +140,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-05-01"
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -175,7 +176,7 @@ updated: 2026-12-15
 > | 比较维度 | 证据知情实践（EIP） | [[Evidence-Based Education\|证据本位教育]]（EBE） | [[Research-Informed Teaching Practice\|研究知情教学实践]]（RITP） | [[Data-Based Decision Making\|基于数据的决策]]（DBDM） |
 > |---|---|---|---|---|
 > | **证据在决策中的地位** | 多元决策资源之一，情境化审议 | 核心决策驱动力，强调严格依从 | 实践改进的理论与规律依据 | 教学诊断与策略调整的量化依据 |
-> | **核心证据来源** | 研究证据＋系统数据＋课堂数据＋专业经验 | 高等级实证研究（尤其 [[Randomised Controlled Trials\|RCT]]） | 学术出版物与二次研究文献 | 校内标准化测试与评估数据 |
+> | **核心证据来源** | 研究证据＋系统数据＋课堂数据＋专业经验 | 高等级实证研究（尤其 [[Randomised Controlled Trials\|RCT]]） | 学术出版物与二次研究文献 | 校内[[Standardized Tests\|标准化测试]]与评估数据 |
 > | **主导决策机制** | [[Professional Judgment\|专业判断]]引领的四源整合探究 | 证据等级规则与标准化实施方案 | 文献解读与教学法直接转化 | 数据仪表盘指标与差距分析 |
 > | **专业人员角色** | 批判性审议者与情境改编者 | 遵循有效性结论的干预执行者 | 学术知识的消费者与实施者 | 测试数据的分析者与反馈者 |
 > | **知识流动形态** | 多方协作共创的社会交互网络 | 自上而下的单向线性技术输出 | 学术界向实践界的单向辐射 | 组织内部反馈回路数据流通 |

@@ -38,6 +38,7 @@ related_concepts:
   - "[[Externalization]]"
   - "[[Zone of Proximal Development]]"
   - "[[Variable]]"
+  - "[[Student Attitude]]"
   - "[[Heterogeneity]]"
   - "[[Publication Bias]]"
   - "[[Doctoral Dissertation]]"
@@ -51,6 +52,7 @@ related_concepts:
   - "[[Anchored Instruction]]"
   - "[[Cognitive Apprenticeship]]"
   - "[[Direct Instruction]]"
+  - "[[Standardized Tests]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Phronesis]]"
   - "[[Document]]"
@@ -90,14 +92,14 @@ sources:
 part_of:
 status: draft
 created: 2026-08-24
-updated: 2026-12-07
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Abrami_2015_RER"
 argument_key: "Argument_Abrami_2015_RER"
 argument_display_title: "Strategies for teaching students to think critically: A meta-analysis"
 argument_kind: "journal-article"
-argument_related_count: 57
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -141,7 +143,7 @@ issuing_organization: ""
 > |---|---|---|
 > | **通用批判性思维技能**<br>（Generic CT Skills） | 跨领域的[[Generic Skills\|通用认知技能]]，包括论证分析、证据评价、假设识别与逻辑推论。 | 标准化测试：[[California Critical Thinking Disposition Inventory\|CCTDI]] 关联技能量表、加州批判性思维技能测验（CCTST）、Watson-Glaser 批判性思维评估（WGCTA）、Ennis-Weir 批判性思维论证测试、Cornell 批判性思维测试；纳入 $k = 341$ 个效应量。 |
 > | **[[Domain Specificity\|学科特异性]]批判性思维技能**<br>（Content-Specific CT Skills） | 嵌入特定学科领域（如化学、历史、护理）的情境化批判性思维表现。 | 学科特异性标准化与自编测验；纳入 $k = 97$ 个效应量。 |
-> | **[[Critical Thinking Disposition\|批判性思维倾向]]**<br>（CT Dispositions） | 运用批判性思维的习惯、态度与倾向（求真、开放、探究、系统性等）。 | 加州批判性思维倾向问卷（[[California Critical Thinking Disposition Inventory\|CCTDI]]）等自陈量表；排除前实验后纳入 $k = 25$ 个效应量。 |
+> | **[[Critical Thinking Disposition\|批判性思维倾向]]**<br>（CT Dispositions） | 运用批判性思维的习惯、[[Student Attitude\|态度]]与倾向（求真、开放、探究、系统性等）。 | 加州批判性思维倾向问卷（[[California Critical Thinking Disposition Inventory\|CCTDI]]）等自陈量表；排除前实验后纳入 $k = 25$ 个效应量。 |
 > | **学业成就**<br>（Achievement） | 课程学科知识与常规内容掌握度。 | 学科期末考试、标准化成就测验；纳入 $k = 140$ 个效应量。 |
 > | **教学策略：对话**<br>（Dialogue） | 师生或生生之间针对有争议问题的互动论辩与研讨。 | 11 个子类编码：教师提问（2.1）、学生提问（2.2）、双人配对（2.3/2.6）、全班研讨（2.4/2.7）、小组研讨（2.5/2.8）、正式辩论（2.9）、学生汇报后研讨（2.10）、[[Socrates\|苏格拉底]]对话（2.11）。 |
 > | **教学策略：真实性教学**<br>（Authentic Instruction） | 呈现源自现实生活的真实、复杂或有意义的探究情境。 | 4 个子类编码：应用型问题解决（3.1）、[[Role-playing\|角色扮演]]（3.2）、情境模拟（3.3）、两难困境分析（3.4）。 |
@@ -321,7 +323,7 @@ issuing_organization: ""
 
 > [!chain-link] 证据到判断
 > 1. **Ennis 课程模式比较** 混合模式（独立思维教学 + 学科融入）获得最高的促进效果（$g+ = 0.38$），优于融入模式（$g+ = 0.29$）、[[Direct Instruction\|直接教学]]（$g+ = 0.26$）与沉浸模式（$g+ = 0.23$）。
-> 2. **学科特异性批判性思维技能** 嵌入具体学科情境的批判性思维干预获得更高的总体效应（$g+ = 0.57$），其中自编测验达 $g+ = 0.65$，标准化测验达 $g+ = 0.40$。
+> 2. **学科特异性批判性思维技能** 嵌入具体学科情境的批判性思维干预获得更高的总体效应（$g+ = 0.57$），其中自编测验达 $g+ = 0.65$，[[Standardized Tests|标准化测验]]达 $g+ = 0.40$。
 > 3. **常规学业成就** 批判性思维教学对常规学科成绩产生显著正向促进（$g+ = 0.33$），课程期末考试中增益尤为显著（$g+ = 0.37$），证明思维训练与知识学习相得益彰。
 > 4. **[[Critical Thinking Disposition\|批判性思维倾向]]** 教学干预显著培育了批判性思维倾向（$g+ = 0.23$），在融入导师制时达到峰值（$g+ = 0.38$）。
 

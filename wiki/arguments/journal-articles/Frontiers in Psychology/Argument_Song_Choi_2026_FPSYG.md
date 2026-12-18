@@ -64,6 +64,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Student Motivation]]"
   - "[[Self-Regulated Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Publication Bias]]"
   - "[[Causality]]"
   - "[[External Validity]]"
@@ -105,14 +106,14 @@ sources:
 part_of:
 status: draft
 created: 2026-08-20
-updated: 2026-12-05
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Song_Choi_2026_FPSYG"
 argument_key: "Argument_Song_Choi_2026_FPSYG"
 argument_display_title: "A three-level meta-analysis of the association between students’ epistemic cognition and learning outcomes in South Korea"
 argument_kind: "journal-article"
-argument_related_count: 74
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -453,7 +454,7 @@ issuing_organization: ""
 > [!exegesis]- 文化机制解构：为什么东亚情境下学习成果类型不产生调节效应？
 > - **西方文献的经典发现** 在 [[Argument_Greene_2018_JEP|Greene et al. (2018)]] 的跨国元分析中，认识论认知与高阶认知成果（概念转变 $r = 0.190$、论证 $r = 0.154$）的关联显著高于陈述性与程序性低阶知识（$r = 0.077$，不显著）。西方理论认为成熟认识论仅服务于需要深层反思的复杂任务。
 > - **韩国样本的均一性表现** 在韩国数据中，低阶认知（$r = 0.208$）、动机（$r = 0.189$）、高阶认知（$r = 0.188$）与自我调节（$r = 0.186$）的效应量惊人地一致且均高度显著（$p < 0.001$）。
-> - **文化解释** 在以儒家伦理为底色的韩国社会中，学习被深度内化为一种关乎个人品格、家庭责任与坚韧意志的“自我修养（Self-discipline）”过程（Choi & Kwon, 2012）。成熟的认知信念不仅指导复杂的探究任务，而且全面强化了学生在日常背诵、标准化测验准备、情绪调控与目标坚持上的自我监控能力，从而在所有学习成果类型上产生了全域性的正向拉动。
+> - **文化解释** 在以儒家伦理为底色的韩国社会中，学习被深度内化为一种关乎个人品格、家庭责任与坚韧意志的“自我修养（Self-discipline）”过程（Choi & Kwon, 2012）。成熟的认知信念不仅指导复杂的探究任务，而且全面强化了学生在日常背诵、[[Standardized Tests|标准化测验]]准备、情绪调控与目标坚持上的自我监控能力，从而在所有学习成果类型上产生了全域性的正向拉动。
 > - **测量混淆解释** 领域特异性与对齐度的不显著，很大程度上源于原始研究在数据收集时的工具混用。例如在 Kim and Chung (2015) 中，要求学生在完成领域特异的科学探究测验时填写领域通用的认识论量表，导致学生在作答时将学科特异认知与通用认知相互混淆，抹平了潜在的方差差异。
 
 > [!warrant]- 推理桥梁

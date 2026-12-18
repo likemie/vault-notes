@@ -8,7 +8,7 @@ aliases:
 summary: "由帕林克萨与布朗开创的结构化对话教学模式，依托提问、阐明、总结与预测四项核心元认知策略，在师生角色渐进转移与协作对话中提升文本理解；在可见学习中以d=0.74位居挑战者激活型实践榜首。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Externalization]]"
   - "[[Cognitive Apprenticeship]]"
   - "[[Reading Strategies]]"
+  - "[[Standardized Tests]]"
   - "[[Developer-Made Measures]]"
   - "[[Effective Factor Bundle]]"
   - "[[Student-Teacher Relationship]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Strong Classroom Cohesion]]"
   - "[[Visible Learning]]"
   - "[[Three Basic Forms of Instruction]]"
+  - "[[Individualised Instruction]]"
   - "[[Critical Thinking]]"
   - "[[Paradigm]]"
   - "[[Heterogeneity]]"
@@ -68,7 +70,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 > [!def] Reciprocal Teaching
@@ -134,7 +136,7 @@ updated: 2026-12-07
 > **学生置身讲解者角色与互惠教学的认知激活机理** 奥拉夫·克勒（Olaf Köller）在审读[[Meta-meta-analysis|二阶元分析]]与德国教学质量维度时强调，互惠教学（Reziprokes Lernen）是极具代表性的高成效认知激活形态。在互惠教学规程中，学生轮流置身于教师或讲解者角色向同伴阐释内容，这种视角转换迫使学生主动调用深层元认知监控，对知识进行重新组织和清晰表征，依托结构化的提问、总结、澄清与预测链条克服盲目忙碌（mindless busy work）。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 31, 34–35)]]
 
 > [!claim] Rosenshine, B. & Meister, C.
-> **跨测验类型的稳健促学效能** 巴拉克·罗森夏因（Barak Rosenshine）与卡拉·迈斯特（Carla Meister, 1994）系统汇总多项交互教学[[Intervention Research|干预研究]]，发现在标准化测验与[[Developer-Made Measures|研究者自编测验]]中交互教学均展现出高度稳健的总体促进效应，证实其在认知策略习得与复杂文本理解上的可靠效能。
+> **跨测验类型的稳健促学效能** 巴拉克·罗森夏因（Barak Rosenshine）与卡拉·迈斯特（Carla Meister, 1994）系统汇总多项交互教学[[Intervention Research|干预研究]]，发现在[[Standardized Tests|标准化测验]]与[[Developer-Made Measures|研究者自编测验]]中交互教学均展现出高度稳健的总体促进效应，证实其在认知策略习得与复杂文本理解上的可靠效能。
 
 ---
 
@@ -145,7 +147,7 @@ updated: 2026-12-07
 > **合作框架下的策略嵌入与师生信任前置** 托马斯·克雷默斯（Thomas Kremers）援引科勒等（Köller et al., 2013, p. 42）指出，在清晰课堂结构铺垫下运用互惠教学或[[Jigsaw|拼图法]]让学生轮流担任教师与学习者角色时，若教师同时及时传授“如何提问题”“如何把复杂对象提炼为要点摘要”等认知学习策略，学生的知识与能力增进尤为突出。克雷默斯同时在合作学习因子束分析中强调，互惠教学与同伴辅导虽能推进生生交流并改善小组气氛与[[Strong Classroom Cohesion|班级凝聚力]]，但因果次序不可倒置：教师须先与全班建立互信安全的[[Student-Teacher Relationship|师生关系]]，互惠对话方能在合作课堂中切实生效。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 84–86)]]
 
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
-> **合作教学基本形式中的专属深层脚手架定位** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）在重构《[[Visible Learning|可见的学习]]》表层与深层结构谱系时，将互惠教学（Reziprokes Lernen，学生相互帮助与承担教学任务）列为高推理深层结构核心特征；在配套的[[Three Basic Forms of Instruction|教学三种基本形式]]脚手架矩阵中，迈耶进一步将互惠教学明确划归为[[Cooperative Learning|合作学习]]的六项专属脚手架之一，与团队协作训练、自主计划训练、阶段反思、公开展示及档案袋学习协同运转，以落实“混交林胜过单一林”的多形态均等教学目标（有别于划归个别化教学的生生同伴辅导系统）。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 125–127)]]
+> **合作教学基本形式中的专属深层脚手架定位** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）在重构《[[Visible Learning|可见的学习]]》表层与深层结构谱系时，将互惠教学（Reziprokes Lernen，学生相互帮助与承担教学任务）列为高推理深层结构核心特征；在配套的[[Three Basic Forms of Instruction|教学三种基本形式]]脚手架矩阵中，迈耶进一步将互惠教学明确划归为[[Cooperative Learning|合作学习]]的六项专属脚手架之一，与团队协作训练、自主计划训练、阶段反思、公开展示及档案袋学习协同运转，以落实“混交林胜过单一林”的多形态均等教学目标（有别于划归[[Individualised Instruction|个别化教学]]的生生同伴辅导系统）。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 125–127)]]
 
 ---
 

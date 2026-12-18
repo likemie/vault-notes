@@ -8,7 +8,7 @@ aliases:
 summary: "北欧福利国家公共教育范式，以民主、团结、社会公平与全纳基础教育为核心原则；在全球化与循证治理冲击下，既展现出文化语言上的防御韧性，又在证据采信与改革机制上呈现显著的国别分化与隐秘跨国趋同。"
 type: concept
 domain: "comparative-education"
-related_count: 36
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Context in Comparative Education]]"
   - "[[Homophily]]"
+  - "[[Global Competence]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Methodological Nationalism]]"
   - "[[Champ]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-22
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -163,7 +164,7 @@ updated: 2026-11-19
 > > - **区域[[Homophily|同质性]]范式** 强调五国共同的历史社会民主传统、全纳学校结构与福利国家制度基底，主张保留北欧模式作为统一的分析理想型。
 > > - **国别机制解构立场（[[Argument_Volmari_2025_CE|Volmari et al., 2025]]）** 指出在证据采信、文官传统、学者参与和问责逻辑上各国走向了不同方向，将北欧视为单一容器会遮蔽微观政策过程的复杂性。
 >
-> > [!axis] 传统平等固守 vs 全球素养话语的主动吸纳
+> > [!axis] 传统平等固守 vs [[Global Competence|全球素养]]话语的主动吸纳
 > > 争论北欧国家推行的[[21st Century Skills and Competencies Discourse|核心素养]]改革是否代表着对传统福利教育平等理想的根本背离。
 > >
 > > - **新自由主义同化论（[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024]]）** 认为吸纳经合组织能力话语意味着向市场化生产力逻辑妥协，弱化了人道主义德性成长。

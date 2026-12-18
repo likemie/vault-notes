@@ -9,7 +9,7 @@ aliases:
 summary: "知识动员中划分证据供给侧主动单向推送与实践需求端主动吸收牵引的双机制分析模型；揭示传统线性供给之局限并倡导向学校吸收能力与使能条件重构。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Research Translation]]"
   - "[[Knowledge Transfer]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Standardized Tests]]"
   - "[[Variable]]"
   - "[[Alienation]]"
 related_theories:
@@ -64,7 +65,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-09-14
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -176,7 +177,7 @@ updated: 2026-11-15
 > > - **实践使能阵营** 强调数十年的证据库建设已导致“学术生产过剩与实践吸收乏力”并存，系统必须将增量资金转向学校教师工时保障与教研组织建设。[[Argument_Rickinson_2022_UsingResearchWell\|(Rickinson, Walsh, et al., 2022, pp. 193–195)]]
 
 > [!warning] 适用局限
-> - **需求窄化与消费主义陷阱** 若过度迎合实践端的短期需求牵引（Pull），可能诱发教学中的功利[[Pragmatic Paradigm\|实用主义]]倾向，使学校仅搜寻能立竿见影提高标准化测验分数的应急处方，忽视具有深层育人价值但见效较慢的基础理论。
+> - **需求窄化与消费主义陷阱** 若过度迎合实践端的短期需求牵引（Pull），可能诱发教学中的功利[[Pragmatic Paradigm\|实用主义]]倾向，使学校仅搜寻能立竿见影提高[[Standardized Tests|标准化测验]]分数的应急处方，忽视具有深层育人价值但见效较慢的基础理论。
 
 ---
 

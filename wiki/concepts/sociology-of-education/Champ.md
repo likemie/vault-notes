@@ -6,7 +6,7 @@ aliases:
 summary: "Pierre Bourdieu 的核心概念，指具有相对自主性、客观位置关系网络和资本分布结构的社会空间，行动者在此依据内隐规则争夺特定资源与象征资本；亦被拓展用于分析超国家机构通过数据基础设施与可比指标建构的跨国政策场域。"
 type: concept
 domain: "sociology-of-education"
-related_count: 58
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Tacit Knowledge]]"
   - "[[New Public Management]]"
+  - "[[Standardized Tests]]"
   - "[[School Leadership]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
@@ -84,7 +85,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-08
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 ---
@@ -144,7 +145,7 @@ updated: 2026-12-16
 > **相对自主性与外部场域渗透** 探讨教育场域如何维持自身独特的专业价值，以及[[New Public Management|新公共管理]]与市场逻辑对场域自主性的侵蚀。
 
 > [!claim] Eacott; Blackmore
-> **外部管理主义逻辑对教育场域自主性的侵蚀** 一个场域的相对自主性体现为其将外部干预折射为本场域内部专门逻辑的能力。在教育管理领域，随着[[New Public Management|新公共管理]]（NPM）与市场竞争机制的渗透，标准化测试成绩和外在排名被直接用于界定[[School Leadership|学校领导力]]与办学成效。当外在的政治与经济指标直接凌驾于育人过程之上时，教师与教育管理者丧失了自主定义成就标准的专业能力，标志着教育场域相对自主性的系统性退化。[[Argument_Eacott_2011_JEAH|(Eacott, 2011, pp. 48–49)]]
+> **外部管理主义逻辑对教育场域自主性的侵蚀** 一个场域的相对自主性体现为其将外部干预折射为本场域内部专门逻辑的能力。在教育管理领域，随着[[New Public Management|新公共管理]]（NPM）与市场竞争机制的渗透，[[Standardized Tests|标准化测试]]成绩和外在排名被直接用于界定[[School Leadership|学校领导力]]与办学成效。当外在的政治与经济指标直接凌驾于育人过程之上时，教师与教育管理者丧失了自主定义成就标准的专业能力，标志着教育场域相对自主性的系统性退化。[[Argument_Eacott_2011_JEAH|(Eacott, 2011, pp. 48–49)]]
 
 ---
 

@@ -54,6 +54,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[New Public Management]]"
+  - "[[Standardized Tests]]"
   - "[[Evaluation Research]]"
   - "[[Academic Achievement]]"
   - "[[Socioeconomic Status]]"
@@ -150,14 +151,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-26
-updated: 2026-12-15
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Xie_Li_Huang_2021_GEO"
 argument_key: "Argument_Xie_Li_Huang_2021_GEO"
 argument_display_title: "全球药方还是特洛伊木马? PISA的教育政策效应批判——一份基于教育政策社会学视角的文献报告"
 argument_kind: "journal-article"
-argument_related_count: 117
+argument_related_count: 118
 argument_related_level: 11
 argument_related_stars: "💎💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -306,7 +307,7 @@ issuing_organization: ""
 > | **[[PISA Shock in Norway\|挪威]]** | 2006 年发布新国家课程，将阅读和数学基础技能强制渗透至所有科目 | 调整义务教育阶段课时标准与设施保障 | 建立国家质量评估系统，在 5、8、9 年级推行国家统一测试 | 强化教师在核心学科上的教学法技能考核 |
 > | **丹麦** | 在公立人民学校（Folkeskole）推行全新学业产出标准与能力目标 | 推动学校基础设施和数字化学习设备全面现代化 | 创设覆盖义务教育阶段的新型国家级测试规程 | 加强教师基于评估数据调整课堂教学的研修培训 |
 > | **墨西哥** | 2008 年推行《[[Alianza por la Calidad de la Educación\|教育质量联盟]]》国家改革，全面对标 PISA 教学标准 | 优化薄弱学校基础设施与管理规程 | 建立全国性学业测试与学校绩效独立考评体系 | 设立独立机构组织教师入职晋升测试，年终奖金同成绩挂钩 |
-> | **意大利** | 依据测试差距调整全国数学、阅读与科学学科课程框架 | 设立专项转移支付基金，向经济薄弱的南部学校定向注资 | 在各级学校全面引入标准化测验与阶段性质量监测 | 启动在职教师国家级培训，开展 M@t.abel、Poseidon 与实验科学教学工程（Insegnare Scienze Sperimentali, ISS） |
+> | **意大利** | 依据测试差距调整全国数学、阅读与科学学科课程框架 | 设立专项转移支付基金，向经济薄弱的南部学校定向注资 | 在各级学校全面引入[[Standardized Tests\|标准化测验]]与阶段性质量监测 | 启动在职教师国家级培训，开展 M@t.abel、Poseidon 与实验科学教学工程（Insegnare Scienze Sperimentali, ISS） |
 > | **斯洛伐克** | 实施符合 PISA 关键能力标准的全新国家课程标准 | 推进教育系统标准化规范管理 | 完善国家核心素养达标考核机制 | 健全教师学科教学标准与专业发展规程 |
 > | **土耳其** | 2003 年制定新的小学课程，成立专项委员会重构数学、科学与语言课程 | 推进教学设施均等化与标准化建设 | 引入定期国家学业监测机制 | 加强教师适应新课程能力标准的专业培训 |
 > | **卢森堡** | 引入全新国家教学与能力标准 | 优化多语种学校管理架构 | 引入新型教育评估与学业诊断方法 | 完善教师职前资格审查与能力考核机制 |

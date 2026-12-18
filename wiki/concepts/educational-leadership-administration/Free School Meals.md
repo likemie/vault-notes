@@ -9,10 +9,10 @@ aliases:
 summary: "国家或学区向公立学校适龄儿童免费提供日常营养餐食的公共福利制度与教育补偿干预。既作为保障学生营养摄入、出勤与平等的社会安全网底色，又在英美等国政策研究中作为识别处境不利家庭社会经济地位（SES）的核心代理指标；在国家形象建构中被作为展现人本温度与平等制度的微观叙事载体。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - metax
   - concept/educational-policy
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Variable]]"
   - "[[Nation Branding]]"
+  - "[[Standardized Tests]]"
   - "[[Social Economy]]"
   - "[[Inclusive Education]]"
   - "[[Academic Achievement]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-12-07
 
 > [!boundary]- 概念边界
 > - 不等于 纯商业化校园餐饮承包 — 免费校餐的核心在于公共财政托底、普遍福利保障与去商品化属性，排斥以利润最大化为导向的商业溢价。
-> - 不等于 单一学科学业干预 — 免费校餐的直接效应在于缓解饥饿、提高出勤率与促进营养健康，其对标准化测试成绩的直接增益微弱（$d = 0.04$），主要通过改善课堂专注度与家庭福祉发挥基础支撑作用。
+> - 不等于 单一学科学业干预 — 免费校餐的直接效应在于缓解饥饿、提高出勤率与促进营养健康，其对[[Standardized Tests|标准化测试]]成绩的直接增益微弱（$d = 0.04$），主要通过改善课堂专注度与家庭福祉发挥基础支撑作用。
 
 ---
 

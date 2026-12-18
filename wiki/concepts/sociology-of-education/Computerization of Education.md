@@ -7,7 +7,7 @@ aliases:
 summary: "由 William Davies (2022) 批判提出并由 Smith (2026) 引入教育哲学的批判社会学概念，指在标准化改革与高利害测验压力下，读写教育系统性向计算机优势能力（信息处理与模式识别）靠拢，从而边缘化并驱逐人类独有的主观阐释与深层理解；在生成式 AI 时代，算法代劳与套路八股形成恶性共谋，前置并加剧了成长性认识不正义。"
 type: concept
 domain: "sociology-of-education"
-related_count: 23
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Informationalization]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Epistemology]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Paradigm]]"
@@ -34,6 +35,7 @@ related_concepts:
   - "[[Cognitive Deskilling]]"
   - "[[Alien Intelligence]]"
   - "[[The Sublime]]"
+  - "[[Standardized Tests]]"
   - "[[Curricular Form]]"
   - "[[Learned Helplessness]]"
   - "[[Epistemic Malformation]]"
@@ -51,7 +53,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-23
-updated: 2026-11-25
+updated: 2026-12-18
 ---
 
 ---
@@ -62,7 +64,7 @@ updated: 2026-11-25
 > [!concept-lens] 概念透镜
 > - **含义** 指向课程与教学目标的降格——将鲜活的人文求知实践窄化为机器亦能胜任的套路化算法操作。
 > - **用途** 帮助教育社会学与哲学研究者透视大语言模型在学校流行背后的制度土壤，批判应试标准化教育与算法代劳的结构性共谋。
-> - **边界** 不等于教育[[Informationalization|信息化]]、数字化校园建设或中性的计算机辅助教学（CAI）；它专指教育评价与认知要求向机器模式对齐的“去人性化（De-humanizing）”退化。
+> - **边界** 不等于教育[[Informationalization|信息化]]、数字化校园建设或中性的[[Computer-Assisted Instruction|计算机辅助教学]]（CAI）；它专指教育评价与认知要求向机器模式对齐的“去人性化（De-humanizing）”退化。
 
 > [!citation-card] 读写教育的计算机化及其[[Epistemology|认识论]]窄化
 > 这种套路化写作运用的是信息处理和模式识别等技能，这些技能在读写教育中挤压了阐释与理解等更具主观性的技能；而计算机恰恰擅长做这种读写。读写教育与计算机能力的对齐，表明了当代读写教育走向计算机化的一种趋势……生成式 AI 进入的是一个认识论视阈已被严重窄化的世界，而这种狭隘状态早已面临造成[[Formative Epistemic Injustice|成长性认识不正义]]的风险。[[Argument_Smith_2026_SPE|Smith (2026, pp. 5–6)]]
@@ -103,7 +105,7 @@ updated: 2026-11-25
 ---
 
 > [!concept-proposition] 命题一｜应试标准化与[[High-Stakes Testing|高利害测验]]驱动了读写教育向计算机信息处理能力的异化对齐
-> **课程社会学与政策规训维度** 探讨标准化测验如何重塑[[Curricular Form|课程形态]]，使人类读写教育向机器算力优势退化。
+> **课程社会学与政策规训维度** 探讨[[Standardized Tests|标准化测验]]如何重塑[[Curricular Form|课程形态]]，使人类读写教育向机器算力优势退化。
 
 > [!claim] Collin & Applebee
 > **从探究至善到应试套路的退化** 英语教育的历史演进展现出深刻的工具化堕落：十九世纪美国读写教育的开端是以理解神学教义、探索道德真理与社会至善为旨归；但随着教育体制全面屈从于政客要求的标准化技能考核，读写教学被彻底窄化为寻找中心句与圈出过渡词的技术八股。Applebee (1974); Collin (2024, pp. 16–21)
@@ -130,7 +132,7 @@ updated: 2026-11-25
 ---
 
 > [!dev-timeline] 概念演变
-> - **1974 — 英语课程史批判奠基** 阿瑟·[[Michael W. Apple|阿普尔]]比（Arthur Applebee）出版《英语教学的传统与改革：一部历史》，系统梳理美国文学与读写教学从道德神学探究走向技能化八股的历程。Applebee (1974)
+> - **1974 — 英语课程史系统梳理** 阿瑟·[[Michael W. Apple|阿普尔]]比（Arthur Applebee）出版《英语教学的传统与改革：一部历史》，系统梳理美国文学与读写教学从道德神学探究走向技能化八股的历程。Applebee (1974)
 > - **2022 — “教育计算机化”概念提出** 英国社会学家威廉·[[Bronwyn Davies|戴维斯]]（William Davies）在《伦敦书评》发表文章，敏锐指出标准化公式写作本质是向计算机的信息处理与模式识别对齐，正式命名“读写教育的计算机化”。Davies (2022)
 > - **2026 — 引入生成式 AI 与成长性认识正义批判** 斯宾塞·J·史密斯（Spencer J. Smith）将教育计算机化作为解释生成式 AI 课堂危害的制度前置条件，指出应试八股与大模型代劳达成了扼杀学生心智发育的恶性共谋。[[Argument_Smith_2026_SPE|Smith (2026)]]
 

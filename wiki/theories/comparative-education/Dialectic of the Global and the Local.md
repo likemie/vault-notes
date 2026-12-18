@@ -8,10 +8,10 @@ aliases:
 summary: "阿诺夫与托雷斯开创的批判比较教育学核心理论框架，强调全球经济、政治与文化力量并非单向决定本土教育，而是与民族国家和基层社区的能动力量发生持续的相互渗透、中介过滤与冲突重塑。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 49
-theory_related_level: 4
-theory_related_stars: "💎⭐"
-theory_related_color: "#fce7f3"
+theory_related_count: 50
+theory_related_level: 5
+theory_related_stars: "💎⭐⭐"
+theory_related_color: "#ffedd5"
 tags:
   - theory/comparative-education
   - globalization
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Recontextualization]]"
   - "[[Creativity]]"
   - "[[Class Size]]"
+  - "[[Standardized Tests]]"
   - "[[Falsification]]"
   - "[[Credential Inflation]]"
   - "[[Document]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -124,7 +125,7 @@ updated: 2026-11-19
 > 全球化对教育的影响绝非不可逆的单向同质化过程；以国际组织为代表的外部力量试图在全球推广标准化的新自由主义竞争、私有化与绩效问责脚本，但这些外部力量一旦进入具体的本土脉络，必然遭遇本土历史传统、政治经济结构与微观行动者的持续协商与变通，改革在各地绝不会产生完全相同的结果。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 106–108)]]
 
 > [!example|notitle]
-> 安德森-莱维特（Anderson-Levitt, 2003, 2004）在几内亚、法国与美国的跨国阅读教学比较中发现，尽管三国教师均熟悉国际主流倡导的以儿童为中心的现代阅读教学规范，但受制于几内亚的大[[Class Size|班额]]与资源匮乏、法国的共和主义国家传统以及美国的标准化测验压力，实际课堂教学呈现出迥然各异的本土常模。
+> 安德森-莱维特（Anderson-Levitt, 2003, 2004）在几内亚、法国与美国的跨国阅读教学比较中发现，尽管三国教师均熟悉国际主流倡导的以儿童为中心的现代阅读教学规范，但受制于几内亚的大[[Class Size|班额]]与资源匮乏、法国的共和主义国家传统以及美国的[[Standardized Tests|标准化测验]]压力，实际课堂教学呈现出迥然各异的本土常模。
 
 > [!theory-proposition] 命题二｜民族国家与中间制度对全球外部政策模板具有关键的中介过滤与重构功能
 > 全球教育模式无法绕过民族国家与地方中间制度直接决定微观结果；国家在全球体系中的权力标度、国内阶级力量对比以及行政分权政策，深刻重组了外部政策的分配后果。在宏观官方课程大纲或形式指标趋同的表象之下，微观制度实践往往因社会阶层与资源动员能力的差异而发生实质分化。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108, 110–111)]]

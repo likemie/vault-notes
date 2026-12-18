@@ -6,7 +6,7 @@ aliases:
 summary: "指在全球量化治理与新自由主义基于结果的规制驱动下，教育系统将关注焦点从教学转移到学习，并将复杂的育人过程与认知成长还原为可追踪、可量化、跨国可比的数字流、能力指标与数据库资产的认识论与社会技术过程。"
 type: concept
 domain: "sociology-of-education"
-related_count: 45
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Bildung]]"
   - "[[Paradigm]]"
+  - "[[Standardized Tests]]"
   - "[[Unit of Analysis]]"
   - "[[Automaticity]]"
   - "[[Discourse]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-12'
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -96,7 +97,7 @@ updated: 2026-12-12
 ---
 
 > [!contrast-table] 学习评价与技术形态的比较辨析
-> | 比较维度 | 本概念（学习数据化 Datafication of Learning） | 教育数字化转型（Digitalisation of Education） | 传统纸笔标准化测验（Standardised Testing） |
+> | 比较维度 | 本概念（学习数据化 Datafication of Learning） | 教育数字化转型（Digitalisation of Education） | 传统纸笔[[Standardized Tests\|标准化测验]]（Standardised Testing） |
 > |---|---|---|---|
 > | **[[Epistemology\|认识论]]预设** | 认知与经验可被完全离散化、[[Commensuration\|通约化]]与算法表征 | 数字化工具能提升信息传播与知识获取效率 | 学生能力服从正态分布，可按知识点线性测量 |
 > | **核心[[Unit of Analysis\|分析单元]]** | 细粒度行为数据流、点击率、能力等级与微观指标 | 数字化教学平台、智能终端设备、课程资源库 | 试卷总分、试题得分率、常模百分位数 |

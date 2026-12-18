@@ -7,7 +7,7 @@ aliases:
 summary: "以相对风险规避为核心机制解释不同阶层教育选择差异的中层社会学理论，主张教育决策是个体在阶级约束条件下对成本、风险和收益的理性权衡。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 42
+theory_related_count: 43
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Cultural Barrier]]"
   - "[[Research Question]]"
   - "[[Unit of Analysis]]"
+  - "[[Standardized Tests]]"
   - "[[Bureaucracy]]"
   - "[[Postpositivism]]"
   - "[[Neoliberalism]]"
@@ -69,7 +70,7 @@ related_instruments: []
 confidence: medium
 status: draft
 created: 2026-05-08
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -143,7 +144,7 @@ updated: 2026-12-14
 > [!theory-use] 框架入口
 > - **[[Research Question|研究问题]]** 解释控制学业能力后各阶层在教育分流点上的选择分歧；评估学费补贴、助学贷款或教育扩张政策为何未能消除阶层相对不平等；审视跨文化情境中现代教育方案与本土行动逻辑的冲突。
 > - **分析对象与单位** 面临教育制度分流点的家庭或个体；[[Unit of Analysis|分析单位]]为学生及其监护人组成的决策单元。
-> - **需要的材料** 纵向队列追踪数据、各阶层收支与储蓄指标、[[Academic Achievement|学业成绩]]标准化测验数据、升学志愿填报记录、以及[[Qualitative Interview|质性访谈]]中对求学成本、成败风险与职业回报的主观感知口述。
+> - **需要的材料** 纵向队列追踪数据、各阶层收支与储蓄指标、[[Academic Achievement|学业成绩]][[Standardized Tests|标准化测验]]数据、升学志愿填报记录、以及[[Qualitative Interview|质性访谈]]中对求学成本、成败风险与职业回报的主观感知口述。
 > - **解释目标** 识别驱动选择分化的次属效应权重，区分客观财务瓶颈与相对风险规避心理，并检验是否存在超越经济效用的文化与伦理边界。
 
 > [!theory-framework] 理性行动理论教育分流决策[[Analytic Framework|分析框架]]

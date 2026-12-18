@@ -11,7 +11,7 @@ summary: "实验与评估中在干预前后分别实施的基准确立与效应�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 47
+method_related_count: 48
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Internal Validity]]"
   - "[[Formative Assessment]]"
   - "[[External Validity]]"
+  - "[[Standardized Tests]]"
   - "[[Chain of Evidence]]"
 related_theories: []
 related_methods:
@@ -177,7 +178,7 @@ updated: 2026-12-18
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 区分学校或教师层面控制前测的去偏效力与学生层面仅凭前测匹配遗漏动机和家庭支持的局限，并排除无对照组的单组前后测设计（pp. 17–18）。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011)]] — 详述前后测在[[Experimental Research|实验设计]]中的双重差分计算逻辑、前测敏感化局限以及后测时机选择带来的因果解释困境（Ch. 16, pp. 314, 334–336）。
-> - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 在以学生为中心的循证教学改进规程中，将形成性前测把脉起点（第 3 步）与标准化测验评估增值（第 5 步）确立为专业教学反思的[[Chain of Evidence|证据链]]条（p. 35）。
+> - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 在以学生为中心的循证教学改进规程中，将形成性前测把脉起点（第 3 步）与[[Standardized Tests|标准化测验]]评估增值（第 5 步）确立为专业教学反思的[[Chain of Evidence|证据链]]条（p. 35）。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 揭示部分教育[[Meta-analysis|元分析]]在同一汇总中混用组间控制效应量与组内前后测效应量，造成统计口径不可比（p. 119）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 警示极端学业群体缺乏同水平对照时的回归均值偏差，引述 Schagen and Hodgen (2009) 指出前后测相关达 0.8 时回归均值可占低分与中等生差值变异的 20%（p. 247）。
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在中美中小学数学教育技术[[Meta-analysis|元分析]]中将前后测控制组设计及基线前测等值性设为核心纳入标准，用以剔除缺乏前测对照的弱研究。

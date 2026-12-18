@@ -9,7 +9,7 @@ aliases:
 summary: "个体对认知的主观维度与客观维度的协调能力，以及对认识论理想与可靠认识过程之规范合理性与边界条件的元认知理解。"
 type: concept
 domain: "educational-psychology"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Reliability]]"
   - "[[Epistemological Beliefs]]"
+  - "[[Student Attitude]]"
   - "[[Domain Specificity]]"
   - "[[Areas of Knowledge]]"
   - "[[Critical Thinking]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-16
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-11-11
 > | 维度 | [[Epistemological Understanding]]（认识论理解） | [[Epistemological Beliefs]]（认识论信念） | [[Epistemic Ideals]]（认识论理想） | 认知操作技能（Cognitive Skills） |
 > |---|---|---|---|---|
 > | 分析层次 | 协调主客观维度的[[Metacognition\|元认知]]能力与机制理解 | 关涉知识性质与来源的主观信念倾向 | 评估论证与模型质量的规范性评价标准 | 探究程序的具体操作与流程执行 |
-> | 核心机制 | 辨析“为何可靠”并协调冲突证据与准则 | 形成对知识确定性或权威依赖的态度 | 设定证据契合度、直接性与决定性量规 | 实施双盲、设置对照、记录数据 |
+> | 核心机制 | 辨析“为何可靠”并协调冲突证据与准则 | 形成对知识确定性或权威依赖的[[Student Attitude\|态度]] | 设定证据契合度、直接性与决定性量规 | 实施双盲、设置对照、记录数据 |
 > | 评价表征 | 评价论立场与对方法局限性的理性审视 | [[Questionnaire\|问卷]]中的抽象同意度（如知识是可变的） | 审查模型是否统领全部高质量证据 | 能否按步骤完成实验与文本写作 |
 > | 典型缺陷 | 停滞于多元论宽容陷阱，拒绝客观评估 | 信念与实际复杂探究表现脱节 | 机械套用直接性标准而排斥间接证据 | 仅有形式部件而缺乏实质认识论[[Reliability\|信度]] |
 

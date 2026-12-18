@@ -10,7 +10,7 @@ summary: "通过主动操纵自变量并随机分配处理组与对照组以严�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 77
+method_related_count: 78
 method_related_level: 7
 method_related_stars: "💎💎⭐"
 method_related_color: "#dcfce7"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Professional Judgment]]"
   - "[[Emergence]]"
+  - "[[Standardized Tests]]"
   - "[[Preregistration]]"
   - "[[Operationalization]]"
   - "[[Research Question]]"
@@ -132,7 +133,7 @@ updated: 2026-12-18
 
 > [!method-stack] 方法层级
 > - **研究设计** [[True Experimental Design|真实验设计]]（前[[Pre-test and Post-test|后测]]对照、仅后测对照、所罗门四组、[[Factorial Design|因子设计]]）、[[Quasi-Experimental Designs|准实验设计]]、[[Single-Subject Design|单受试者设计]]（N of 1）。
-> - **数据收集** 标准化测验、自陈[[Questionnaire|问卷]]、行为编码观察、反应时与眼动等生理心理测量指标。
+> - **数据收集** [[Standardized Tests|标准化测验]]、自陈[[Questionnaire|问卷]]、行为编码观察、反应时与眼动等生理心理测量指标。
 > - **分析方法** 独立样本 $t$ 检验、单因素/多因素[[Analysis of Variance|方差分析]]（[[Analysis of Variance|ANOVA]]）、[[Analysis of Covariance|协方差分析]]（[[Analysis of Covariance|ANCOVA]]）、[[Multivariate Analysis of Variance|多元方差分析]]（[[Multivariate Analysis of Variance|MANOVA]]）与[[Effect Size|效应量]]计算。
 > - **辅助技术** [[Random Assignment|随机分配]]、功效分析与[[Sample Size Determination|样本量]]估算、掩饰故事（[[Cover Story]]）、盲法控制与公开[[Preregistration|预注册]]。
 

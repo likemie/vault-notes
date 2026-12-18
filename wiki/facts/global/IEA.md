@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 57
+fact_related_count: 58
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Scientism]]"
   - "[[Variable]]"
   - "[[Social Science as Legitimation Alibi]]"
+  - "[[Standardized Tests]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Scientific Paradigm]]"
   - "[[Test Specifications and Test Blueprint]]"
@@ -90,7 +91,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-08
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 ---
@@ -102,7 +103,7 @@ updated: 2026-12-16
 > - **成立时间 / 创设背景** 1958 年在[[UNESCO|联合国教科文组织]]汉堡教育研究所会议上发起筹划，1967 年在比利时正式注册为独立国际学术非政府组织；旨在将全世界视作天然“教育实验室”，通过量化数据检验不同课程与教学体制的实际效能。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, p. 68)]]
 > - **总部地点 / 业务辐射** 秘书处设在荷兰阿姆斯特丹，数据处理与研究中心设在德国汉堡；官方门户为 [IEA 官方网站](https://www.iea.nl/)，业务辐射覆盖全球 60 余个国家与地区的核心研究中心。
 > - **法人属性与经费基础** 国际独立学术非政府组织（NGO）；依靠各成员机构缴纳的常年规费、参与国分摊的项目专项资金以及国际基金会与多边组织的资助维持运行。
-> - **核心宗旨与法定职责** 坚持课程本位评价（Curriculum-based Assessment），通过跨国大规模标准化测试协助各国监测基础教育学业质量，探寻课程实施、学校环境与学生成就之间的统计共变关系。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 147–149)]]
+> - **核心宗旨与法定职责** 坚持课程本位评价（Curriculum-based Assessment），通过跨国大规模[[Standardized Tests|标准化测试]]协助各国监测基础教育学业质量，探寻课程实施、学校环境与学生成就之间的统计共变关系。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 147–149)]]
 
 ---
 

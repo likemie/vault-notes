@@ -7,10 +7,10 @@ aliases:
 summary: "教育实践者基于特定时空情境、人际网络与组织约束形成的经验性理解与专业判断，是解释外部科学证据为何在特定学校情境中有效或失效的关键认识论基础，亦是揭示宏观政策修辞与基层实践断层的重要实证来源。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 48
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 52
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - evidence-based-policy
   - local-knowledge
@@ -39,10 +39,13 @@ related_concepts:
   - "[[Homework]]"
   - "[[Variable]]"
   - "[[Formative Assessment]]"
+  - "[[Standardized Tests]]"
   - "[[Technical Rationality]]"
+  - "[[Implementation Science]]"
   - "[[Tacit Knowledge]]"
   - "[[Structural Adjustment Programs]]"
   - "[[Alienation]]"
+  - "[[Global Evidence-Based Educational Governance]]"
 related_theories:
   - "[[Organizational Culture]]"
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
@@ -72,10 +75,11 @@ related_arguments:
   - "[[Argument_Wiliam_2019_ERE]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
   - "[[Argument_Berliner_2002_ER]]"
+  - "[[Argument_Wu_2026_ICE]]"
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -138,7 +142,7 @@ updated: 2026-12-13
 > **[[Formative Assessment|形成性评价]]与多元利益博弈** 探讨多方主体如何运用在地经验解释评估数据。
 
 > [!claim] [[Steven M. Ross|Ross, S. M.]] & Morrison, G. R.
-> **利益相关者的情境化解释** [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] 分析巴尔的摩学区[[Students and Teachers Accessing Tomorrow|STAT]] 数字化转型改革指出，外部研究者产出的评估数据需要经过学区管理层、教师和家长的在地解释。面对标准化测验成绩波动，不同群体结合课堂纪律、技术易用性和学生专注度等本地观察，得出了截然不同的政策满意度结论，证实实证指标的政策意义必须在本土语境中被重新阐释。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 122–123)]]
+> **利益相关者的情境化解释** [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] 分析巴尔的摩学区[[Students and Teachers Accessing Tomorrow|STAT]] 数字化转型改革指出，外部研究者产出的评估数据需要经过学区管理层、教师和家长的在地解释。面对[[Standardized Tests|标准化测验]]成绩波动，不同群体结合课堂纪律、技术易用性和学生专注度等本地观察，得出了截然不同的政策满意度结论，证实实证指标的政策意义必须在本土语境中被重新阐释。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 122–123)]]
 
 ---
 
@@ -162,7 +166,7 @@ updated: 2026-12-13
 > [!dev-timeline] 概念演变脉络
 > - **1984 — 政策修辞与实践断层揭示** 克罗斯利与武利亚米（Crossley & Vulliamy, 1984）指出个案研究的核心价值在于揭示官方政策修辞与基层实践之间的结构性脱节。
 > - **1990 年代 — [[Technical Rationality|技术理性]]的贬抑期** 早期循证政策倡导者推崇严格量化实验，将教师经验和地方知识视作缺乏科学依据的“轶事”或需要被纠正的偏见。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 14)]]
-> - **2000 年代中叶 — 实施科学的重新发现** 随着跨地区政策推广频频受挫，[[Systematic Review|系统综述]]表明缺乏本土数据和[[Tacit Knowledge|默会知识]]支撑的项目失败率居高不下，地方情境被重新纳入学界视野。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 12)]]
+> - **2000 年代中叶 — [[Implementation Science|实施科学]]的重新发现** 随着跨地区政策推广频频受挫，[[Systematic Review|系统综述]]表明缺乏本土数据和[[Tacit Knowledge|默会知识]]支撑的项目失败率居高不下，地方情境被重新纳入学界视野。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 12)]]
 > - **2002 — 教育作为最难开展的科学与地方知识的不可替代性** [[David Berliner|戴维·伯林纳]]（David C. Berliner）指出，与物理科学追求跨情境一般规律不同，教育科学受制于庞大的情境效应与校园互动网络，教育者迫切需要关于具体与地方的知识，这构成了质性探究在教育研究中愈发关键的认识论根源。[[Argument_Berliner_2002_ER|(Berliner, 2002)]]
 > - **2006 — 垂直案例研究与地方知识的认识论平权** 瓦夫鲁斯与巴特利特（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）将基层行动者的地方知识置于与官方权威知识同等的认识论高度，通过多尺度调查揭示宏观政策在微观执行中的意外后果。
 > - **2010 年代至今 — 证据知情实践的互补共识** 政策学界转向[[Evidence-Informed Practice|证据知情实践]]，主张通用科研证据与专业情境判断深度整合，确立本地知识在政策转化链条中的合法地位。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 11–13)]]
@@ -202,4 +206,4 @@ updated: 2026-12-13
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 以学区数字化转型改革为案例，展现不同利益主体如何依托本地关切对形成性评价证据展开差[[Alienation|异化]]解读（pp. 120–123）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 将基层本地知识置于与官方政策平等的认识论地位，揭示坦桑尼亚中等教育成本分担政策中修辞与实践的断层（pp. 96–97）。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 以[[Follow-Through Study|跟进研究]]与校园日常互动网络说明庞大情境效应，论证教育科学高度依赖地方知识与质性探究，难以照搬物理科学的普适外推模式。
-> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 揭示全球循证教育治理中技术化科学证据生产对地方知识与经验智慧的边缘化风险。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 揭示[[Global Evidence-Based Educational Governance|全球循证教育治理]]中技术化科学证据生产对地方知识与经验智慧的边缘化风险。

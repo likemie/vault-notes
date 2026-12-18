@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Post-Fordism]]"
   - "[[STEM Education]]"
+  - "[[Standardized Tests]]"
   - "[[Discourse]]"
   - "[[Critical Pedagogy]]"
   - "[[Teacher Professional Agency]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-11-19
 
 > [!finding-cards] 核心产品与业务矩阵
 > - **旗舰白皮书与政策蓝图** 定期发布关于美国 K-12 与[[Competitiveness|高等教育竞争力]]报告，强推基于 [[STEM Education|STEM]] 与市场导向的课程技能标准。
-> - **企业化评价体系** 极力倡导用商业会计逻辑评估学校办学效能，主张将教师薪酬与学生标准化测试成绩硬性捆绑。
+> - **企业化评价体系** 极力倡导用商业会计逻辑评估学校办学效能，主张将教师薪酬与学生[[Standardized Tests|标准化测试]]成绩硬性捆绑。
 > - **校企合作与课程介入** 推动企业直接进入公立学校董事会，主导开发与企业岗位直接挂钩的职业技术能力证书。
 
 > [!citation-card] [[World Bank|世界银行]]与商业圆桌会的[[Selective Affinity|选择性亲和]]

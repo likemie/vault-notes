@@ -10,7 +10,7 @@ aliases:
 summary: "测量工具因题项难度分布或量程受限导致得分在最高端或最低端过度聚集的数据截断缺陷，会导致方差缩减并人为低估干预的真实因果效应量，是导致教育试验微弱效应的关键测量学根源"
 type: concept
 domain: "research-methodology"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -23,6 +23,7 @@ tags:
   - validity
 related_concepts:
   - "[[Scale of Measurement]]"
+  - "[[Standardized Tests]]"
   - "[[Predictive Validity]]"
   - "[[Homophily]]"
   - "[[Learning Gain]]"
@@ -58,13 +59,13 @@ related_facts:
   - "[[SPECTRUM]]"
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
-  - "[[Argument_Lei_Ding_Chiu_2026_ERR]]"
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
+  - "[[Argument_Lei_Ding_Chiu_2026_ERR]]"
 related_instruments: []
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -77,7 +78,7 @@ updated: 2026-12-08
 > - **用途** 用于诊断评估测验是否具备足够的区分度，解释教育因果试验中效应量出现异常萎缩的方法学诱因。
 > - **边界** 区别于干预本身的无效性；当两组真实学业差距确实存在但测验无法捕捉时，属于测量工具效度赤字而非实践失败。
 
-> [!citation-card] 商业标准化测验的量程截断危机（Hodgen et al., 2019; [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）
+> [!citation-card] 商业[[Standardized Tests|标准化测验]]的量程截断危机（Hodgen et al., 2019; [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）
 > 在[[Catch Up Numeracy\|小学数学干预]]试验 Catch Up Numeracy 中，评估团队采用市售标准化数学测试作为终结性[[Pre-test and Post-test\|后测]]工具。然而，由于该商业测验题项难度阶梯分布不当、有效量程严重受限，导致最终测试数据遭遇了严重的天花板效应（高水平学生轻易取得满分）与地板效应（基础薄弱学生大量得零分）。这种量程截断人为抹平了干预组与对照组在分布两端的细微真实差距，严重低估了干预的真实效应量，动摇了统计推断的稳健性。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 54)]]
 >
 > *“Recent analysis of archived data has shown that many assessments offer only moderate [[Predictive Validity]], and some evaluations have suffered from floor and ceiling effects (e.g., Hodgen et al., 2019)... truncation of variance artificially obscures real educational gains.”*

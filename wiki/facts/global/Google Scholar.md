@@ -10,7 +10,7 @@ subtype: program
 region: "global"
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Automaticity]]"
   - "[[Document]]"
   - "[[Career Collective Impact]]"
+  - "[[Gray Literature]]"
   - "[[Paradigm]]"
   - "[[Hot Streak]]"
   - "[[Literature Review]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-03
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 > [!claim] 项目定位
@@ -64,7 +65,7 @@ updated: 2026-12-12
 > - **立项时间 / 周期** 2004 年 11 月正式上线测试版；2011 年推出 Google Scholar Citations 个人主页与指标体系；2012 年发布《谷歌学术指标》（Google Scholar Metrics），长周期常态化免费运行至今。
 > - **发起方与资助机制** 由谷歌公司全额资助并运营，属于非商业订阅性质的公共学术数据产品，依托谷歌全球网络爬虫技术与分布式计算集群支撑。
 > - **覆盖范围与对象** 估计收录超过 3.89 亿篇学术文献（包括同行评议期刊、预印本、会议录、学术专著、专利与工作报告），覆盖英语及海量多语种文献，被公认为全球文献覆盖规模最大的学术引文索引系统。
-> - **核心问题导向** 消除传统商业引文数据库（如 [[Web of Science|WoS]]、[[Scopus]]）昂贵的高校订阅壁垒，打破传统数据库对非英语文献与灰色文献的系统性排斥，提供人人可查、全球互联的学术知识发现与个体引文追踪工具。
+> - **核心问题导向** 消除传统商业引文数据库（如 [[Web of Science|WoS]]、[[Scopus]]）昂贵的高校订阅壁垒，打破传统数据库对非英语文献与[[Gray Literature|灰色文献]]的系统性排斥，提供人人可查、全球互联的学术知识发现与个体引文追踪工具。
 
 ---
 

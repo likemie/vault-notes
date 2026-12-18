@@ -45,6 +45,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Research Cage]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Metacognition]]"
   - "[[Theoretical Perspective]]"
   - "[[Discourse]]"
@@ -91,14 +92,14 @@ related_arguments:
   - "[[Argument_Qvortrup_2015_Paideia]]"
 status: completed
 created: '2026-05-03'
-updated: 2026-12-17
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Rømer_2018_EPT"
 argument_key: "Argument_Rømer_2018_EPT"
 argument_display_title: "A critique of John Hattie's theory of Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 64
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -220,7 +221,7 @@ journal: Educational Philosophy and Theory
 > [!contrast-table] 学习概念层级与实证测量的断裂
 > | 概念层级 | 理论界定与哲学渊源 | 实证分析与测量现实 |
 > |---|---|---|
-> | **[[Surface and Deep Learning\|表层学习]]** | 基础事实与孤立信息的记忆复现，哈蒂关联至波普尔世界一。 | 经验元分析中大部分标准化测验的主导内容，实为狭隘评价概念的产物。 |
+> | **[[Surface and Deep Learning\|表层学习]]** | 基础事实与孤立信息的记忆复现，哈蒂关联至波普尔世界一。 | 经验元分析中大部分[[Standardized Tests\|标准化测验]]的主导内容，实为狭隘评价概念的产物。 |
 > | **深层学习** | 关系理解、思维加工与抽象反思，哈蒂关联至波普尔世界二。 | 概念界限模糊，缺乏与表层学习之关系的理论探讨与独立测量工具。 |
 > | **建构性理解** | 包含自我调节、自我监控与自我评价的[[Metacognition\|元认知]]技能，哈蒂宣称对应波普尔世界三。 | 未能在 60,000 项元分析数据中得到操作化分离，沦为思辨性修辞。 |
 

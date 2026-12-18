@@ -7,7 +7,7 @@ aliases:
 summary: "教师在课程制定、教学法选择与专业发展上的自主判断空间被自上而下的标准化清单、绩效问责与管理主义话语系统压缩，从而从具有自主裁量权的专业主体退化为机械执行指令的技术操作员的过程。"
 type: concept
 domain: "teacher-education"
-related_count: 21
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -19,6 +19,7 @@ tags:
 related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Professional Judgment]]"
+  - "[[Standardized Tests]]"
   - "[[Visible Learning]]"
   - "[[Teacher Professional Agency]]"
   - "[[Performativity]]"
@@ -27,12 +28,16 @@ related_concepts:
   - "[[Discourse]]"
   - "[[School Leadership]]"
   - "[[Teacher Effects]]"
+  - "[[Phronesis]]"
+  - "[[Knowledge Production]]"
+  - "[[Learning Intentions]]"
   - "[[Alienation]]"
   - "[[High-Stakes Testing]]"
   - "[[Document]]"
 related_theories: []
 related_methods:
   - "[[Quantitative Research]]"
+  - "[[Meta-analysis]]"
 related_instruments:
   - "[[Framework for Teaching]]"
 related_persons:
@@ -44,10 +49,11 @@ related_facts:
   - "[[NSW What Works Best]]"
 related_arguments:
   - "[[Argument_Lilley_2022_TeacherExpertise]]"
+  - "[[Argument_McKnight_2020_Discourse]]"
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -57,7 +63,7 @@ updated: 2026-12-08
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向专业群体自主裁量权、知识合法性与工作控制权被官僚规程或外部“权威证据”持续剥夺的结构性过程（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 47–50]]）。
-> - **用途** 帮助研究者识别高利害标准化测验、强制性教学模板与绩效问责如何在表面提升“科学性”的同时，实质瓦解教师的专业地位与职业认同（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46–49, 54–55]]）。
+> - **用途** 帮助研究者识别高利害[[Standardized Tests|标准化测验]]、强制性教学模板与绩效问责如何在表面提升“科学性”的同时，实质瓦解教师的专业地位与职业认同（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46–49, 54–55]]）。
 > - **边界** 不等同于对教师实施正常的在职培训或同行专业支持；只有当外部规范取代而非服务于教师的情境判断、并伴随批评压制与顺从惩罚时，才构成去专业化（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45, 48, 54]]）。
 
 > [!citation-card|notitle] 循证监控下的教师顺从与自主权丧失
@@ -103,10 +109,10 @@ updated: 2026-12-08
 ---
 
 > [!concept-proposition] 命题二｜女性化教学职业中的知识商品化与多平台资本主义将教师重塑为顺从消费者
-> > **性别化劳动贬值与知识回售机制** 从文化政治与女性主义视角看，去专业化不仅表现为行政规训，更通过将教师实践智慧抽离、品牌化并高价回售给教师，使女性化职业中的从业者丧失知识生产主体地位。
+> > **性别化劳动贬值与知识回售机制** 从文化政治与女性主义视角看，去专业化不仅表现为行政规训，更通过将教师[[Phronesis|实践智慧]]抽离、品牌化并高价回售给教师，使女性化职业中的从业者丧失[[Knowledge Production|知识生产]]主体地位。
 >
 > > [!claim] [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]]
-> > **多平台资本主义与脚本化培训下的身体与话语规训** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）指出，《可见的学习》借助元分析提取教师在课堂中积累的智慧，将其加工为受商标保护的书籍、视频与培训项目后作为外部专家指令卖回给教师，将教师建构为知识匮乏的顺从消费者。该培训体系严格按脚本逐字执行，考核通过率仅为五分之一，并禁止教师分享课堂故事；同时在实习学校中强制规定职前教师一进教室便须走向黑板写下学习意图，直接规训了教师的课堂身体与教学想象。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 34–40)]]
+> > **多平台资本主义与脚本化培训下的身体与话语规训** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）指出，《可见的学习》借助[[Meta-analysis|元分析]]提取教师在课堂中积累的智慧，将其加工为受商标保护的书籍、视频与培训项目后作为外部专家指令卖回给教师，将教师建构为知识匮乏的顺从消费者。该培训体系严格按脚本逐字执行，考核通过率仅为五分之一，并禁止教师分享课堂故事；同时在实习学校中强制规定职前教师一进教室便须走向黑板写下[[Learning Intentions|学习意图]]，直接规训了教师的课堂身体与教学想象。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 34–40)]]
 
 ---
 

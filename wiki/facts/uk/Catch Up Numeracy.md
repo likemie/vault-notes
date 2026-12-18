@@ -11,7 +11,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 37
+fact_related_count: 38
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Scaling Up]]"
   - "[[Free School Meals]]"
   - "[[Business as Usual]]"
+  - "[[Standardized Tests]]"
   - "[[Floor and Ceiling Effects]]"
   - "[[Response to Proven Instruction]]"
   - "[[Evidence Standards]]"
@@ -74,7 +75,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -102,7 +103,7 @@ updated: 2026-12-08
 >   3. **阶梯式进度记录** 每周动态追踪学生进步并适时调整教学重点。
 > - **实施控制** 采用学校内部或学校间[[Random Assignment\|随机分配]]，设立接受常态课堂教学的[[Business as Usual\|常规对照组]]；[[Pre-test and Post-test\|后测]]采用市售权威标准化数学统考测验。
 
-> [!citation-card] 商业标准化测验在试验评估中的量程截断危机
+> [!citation-card] 商业[[Standardized Tests|标准化测验]]在试验评估中的量程截断危机
 > 在小学数学干预 Catch Up Numeracy 的独立评估中，研究团队严格遵循 [[Education Endowment Foundation\|EEF]] 指南采用市售标准化测验测量学业结局。然而该商业测验因[[Item Analysis\|题目难度]]分布不当，在受试样本中产生了严重的[[Floor and Ceiling Effects\|天花板与地板效应]]，人为压缩了真实能力方差并严重削弱了因果[[Effect Size\|效应量]]的估计效度。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 54)]]
 >
 > *“A study may have the most precise analysis but without psychometrically reliable and valid measurement instruments, [[Randomised Controlled Trials\|RCT]] results have little meaning... some evaluations have suffered from floor and ceiling effects (e.g., Hodgen et al., 2019).”*

@@ -13,7 +13,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 46
+fact_related_count: 48
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Social-Emotional Learning]]"
   - "[[Gamification]]"
   - "[[Socioeconomic Status]]"
+  - "[[Standardized Tests]]"
   - "[[Discourse]]"
   - "[[Educational Level]]"
   - "[[Affective Outcomes]]"
@@ -47,6 +48,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Cultural Mismatch]]"
   - "[[Document]]"
+  - "[[Global Education]]"
   - "[[Evaluation Research]]"
   - "[[Lifelong Learning]]"
   - "[[Test-Based Accountability]]"
@@ -81,7 +83,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-06-06
-updated: 2026-12-05
+updated: 2026-12-18
 ---
 
 ---
@@ -121,7 +123,7 @@ updated: 2026-12-05
 
 > [!dev-timeline] 项目推进历程
 > - **2015–2016 — 概念动议与国际争议酝酿** [[OECD]] 正式公布学前国际测评方案构想，立即在国际早期儿童教育学界激起前所未有的抵制浪潮。来自全球多国的学前教育学者联名发表公开信，警示将 [[PISA]] 模式机械复制至幼儿阶段将严重摧毁学前教育的多元游戏生态（Pence, 2016; Urban, 2017）。
-> - **2017 — 先导试验与主要国家抵制杯葛** OECD 开展跨国先导测试（Field Trial），对测验软件与题目反应模型（[[Rasch Measurement]]）进行技术标定。然而，包括瑞典、挪威、丹麦等北欧传统幼教强国，以及德国、新西兰等国官方和专业组织明确拒绝参与首轮试点，批评该项目推行盎格鲁-撒克逊式的狭隘标准化测验。
+> - **2017 — 先导试验与主要国家抵制杯葛** OECD 开展跨国先导测试（Field Trial），对测验软件与题目反应模型（[[Rasch Measurement]]）进行技术标定。然而，包括瑞典、挪威、丹麦等北欧传统幼教强国，以及德国、新西兰等国官方和专业组织明确拒绝参与首轮试点，批评该项目推行盎格鲁-撒克逊式的狭隘[[Standardized Tests|标准化测验]]。
 > - **2018–2019 — 首期实测推进与样本窄化** 最终仅有三个国家（英格兰、爱沙尼亚、美国）正式加入首轮实测。项目团队在上述三国抽取了数百所幼儿园所及数千名 5 岁儿童完成了正式数据采集（[[Argument_Zhao_2020_JEC\|Zhao, 2020]]）。
 > - **2020–至今 — 报告发布与全球产品线整合** 2020 年初正式发布首期研究报告。尽管参与国受限，OECD 仍积极将 IELS 成果打包为其“教育与技能全景体系”的关键基石，与针对 15 岁的 [[PISA]]、针对成人的 [[Programme for the International Assessment of Adult Competencies\|PIAAC]] 以及校级 PISA（[[PISA for Schools]]）共同构建起全生命历程的[[Human Capital Theory\|人力资本]]监测网络（[[Argument_Grey_2018_CE\|Grey & Morris, 2018, p. 126]]）。
 
@@ -180,7 +182,7 @@ updated: 2026-12-05
 > 
 > Baby PISA 意味着 PISA 企业将不仅成为学校质量的仲裁者，更成为学前班、社区和家庭质量的仲裁者……加上评估 16 至 65 岁技能的 PIAAC，PISA 企业将成为从学前班到高中再到退休的全球教育政治、政策和实践中最有影响力的单一机构。（[[Argument_Zhao_2020_JEC\|Zhao, 2020, p. 21]]）
 > 
-> *Baby PISA means the PISA enterprise will become the arbiter of the quality of not only schools, but also preschools, communities, and families... Combined with PIAAC that assesses skills of 16-to-65-year-olds, the PISA enterprise will be the single most influential agency in global education politics, policy, and practices from preschool to high school to retirement.*
+> *Baby PISA means the PISA enterprise will become the arbiter of the quality of not only schools, but also preschools, communities, and families... Combined with PIAAC that assesses skills of 16-to-65-year-olds, the PISA enterprise will be the single most influential agency in [[Global Education|global education]] politics, policy, and practices from preschool to high school to retirement.*
 
 ---
 

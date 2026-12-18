@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: "portugal"
 person_region: "portugal"
-person_related_count: 13
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,8 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[System-Wide Improvement]]"
   - "[[Determinism]]"
+  - "[[Standardized Tests]]"
+  - "[[Learning Outcomes]]"
   - "[[Constructivist Paradigm]]"
   - "[[Curriculum Alignment]]"
   - "[[Output-Oriented Governance]]"
@@ -39,13 +41,14 @@ related_facts:
   - "[[PISA]]"
   - "[[OECD]]"
   - "[[World Bank]]"
+  - "[[Portuguese Education Reform 2011–2015]]"
   - "[[Polish Education Reform of 1999]]"
 related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -55,10 +58,10 @@ updated: 2026-11-15
 > - **核心角色** 21 世纪欧洲基础[[System-Wide Improvement|教育系统改进]]的标志性学者型政治家；在欧洲主权债务危机及[[International Monetary Fund|国际货币基金组织]]紧缩救助协议的严苛约束下，成功领导了“葡萄牙教育奇迹（Portuguese Educational Miracle）”，破除了“没有巨额追加财政投入就无法提升教育质量”的传统[[Determinism|决定论]]。
 > - **代表贡献** 确立以学术严谨性为导向的结构化国家大纲；建立全国小学 4 年级、初中 6 年级与 9 年级统一外部考试；著有《改善一个国家的教育：基于 [[PISA]] 2018 的反思》（*Improving a Country's Education*）。
 
-> [!citation-card] 巴雷内切亚等论克拉托将标准化测验与结构化大纲确立为提质驱动要素（[[Argument_Barrenechea_2023_JEC|Barrenechea et al., 2023]]）
+> [!citation-card] 巴雷内切亚等论克拉托将[[Standardized Tests|标准化测验]]与结构化大纲确立为提质驱动要素（[[Argument_Barrenechea_2023_JEC|Barrenechea et al., 2023]]）
 > 近年来的跨国全系统改进研究将视线投向了以往鲜受关注但取得长周期显著改善的中小系统，如爱沙尼亚与葡萄牙（Crato, 2021; Carvalho et al., 2017）。克拉托等学者和决策者的实证反思证实，围绕清晰的学科核心知识构建国家大纲，并依托全国统考实施及时的学业诊断与补偿支持，能够在资源有限的条件下驱动全系统整体攀升。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 482, 487)]]
 >
-> *Scholars have shifted policymakers’ and experts’ attention toward systems that had received little attention in the past, such as Estonia or Portugal (Boman, 2020; Carvalho et al., 2017)... associated with learning outcomes along the same organizations that applied standardized assessments (Alves, 2008; Crato, 2021).*
+> *Scholars have shifted policymakers’ and experts’ attention toward systems that had received little attention in the past, such as Estonia or Portugal (Boman, 2020; Carvalho et al., 2017)... associated with [[Learning Outcomes|learning outcomes]] along the same organizations that applied standardized assessments (Alves, 2008; Crato, 2021).*
 
 ---
 
@@ -73,7 +76,7 @@ updated: 2026-11-15
 > [!work-line] 主要著作
 > - **2006 — *Apelo às Armas pela Educação*（《为了教育的动员令》）** 尖锐批评葡萄牙公立教育长期盛行的[[Constructivist Paradigm|建构主义]]口号与学科内容空心化，呼吁重返学科结构与严谨标准。
 > - **2020 — *Data-Driven Policy in Education: Lessons from the Portuguese Miracle*** 总结如何依托国家级数据库与计量分析工具进行微观学业诊断与资源精准投放。
-> - **2021 — *Improving a Country's Education: PISA 2018 Results in Perspective*（主编）** 汇集国际比较教育与测量专家，全面解构葡萄牙基础教育改革的政策因果机制。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 482)]]
+> - **2021 — *Improving a Country's Education: PISA 2018 Results in Perspective*（主编）** 汇集国际比较教育与测量专家，全面解构[[Portuguese Education Reform 2011–2015|葡萄牙基础教育改革]]的政策因果机制。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 482)]]
 
 ---
 

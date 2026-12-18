@@ -8,7 +8,7 @@ aliases:
 summary: "在教育心理学实证研究中，测量工具与结果变量在特异性层次及学科情境维度上的严格对应匹配，是避免效应量人为衰减的核心方法论法则。"
 type: concept
 domain: "research-methodology"
-related_count: 30
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,9 +33,12 @@ related_concepts:
   - "[[Ecological Validity]]"
   - "[[Epistemology]]"
   - "[[Epistemological Beliefs]]"
+  - "[[Student Attitude]]"
   - "[[Heterogeneity]]"
   - "[[Justificatory Standards]]"
   - "[[Reliable Epistemic Processes]]"
+  - "[[Subject Didactics]]"
+  - "[[Standardized Tests]]"
   - "[[Rote Learning]]"
   - "[[Developer-Made Measures]]"
 related_methods:
@@ -53,7 +56,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-08-19
-updated: 2026-11-03
+updated: 2026-12-18
 ---
 
 （测量对齐）
@@ -85,7 +88,7 @@ updated: 2026-11-03
 
 > [!feature] 错配对[[Effect Size\|效应量]]的衰减机制
 > 任何维度的错配都会在统计上引入额外的未建模噪声，导致可观测效应量发生人为衰减（Attenuation）：
-> - **跨层次衰减** 宏观态度无法充分解释微观情境下的具体认知决策。
+> - **跨层次衰减** 宏观[[Student Attitude|态度]]无法充分解释微观情境下的具体认知决策。
 > - **跨领域稀释** 不同学科规范下的证成标准存在[[Heterogeneity\|异质性]]，跨领域调用将导致[[Construct\|构念]]解释力被学科噪声淹没。
 
 ---
@@ -123,7 +126,7 @@ updated: 2026-11-03
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **双重对齐红利** | 分析层次与学科情境的同构匹配能显著消除未建模方差，最大化预测效应量 | 教育心理学实证研究设计、量化测评 | Greene et al. |
-> | **学科规范调节** | 学科确证规则越明确（如科学、数学），领域对齐测量的预测效能越稳健 | 跨学科认识论研究、学科教学论 | Greene et al. |
+> | **学科规范调节** | 学科确证规则越明确（如科学、数学），领域对齐测量的预测效能越稳健 | 跨学科认识论研究、[[Subject Didactics\|学科教学论]] | Greene et al. |
 > | **干预对齐反转** | 干预研究中深层任务测验的高构念敏感度可打破形式对齐，出现未对齐效应反超 | 实验教学干预评价、自编深层测验开发 | Cartiff et al. |
 
 ---
@@ -164,7 +167,7 @@ updated: 2026-11-03
 > | [[Argument_Greene_2018_JEP\|Greene et al. (2018)]] | 学科领域 | 科学 | $r$ | — | <span class="mx-bar ef-bar conv" title="r .199 → d ≈ 0.41（d = 2r / √(1 − r²)）"><span class="b8"></span></span>.199 | — | $Q_{between}$ 显著；预设 |
 > |  |  | 数学 |  | — | <span class="mx-bar ef-bar conv" title="r .157 → d ≈ 0.32（d = 2r / √(1 − r²)）"><span class="b6"></span></span>.157 | — | — |
 >
-> 完全对齐：多选用学校常规期末考或标准化测验，易受[[Rote Learning|机械记忆]]题稀释；未对齐：采用针对具体主题的自编高阶论证测验，构念敏感度极高；组间：证实干预研究中测验敏感度可超越形式对齐主导效应量
+> 完全对齐：多选用学校常规期末考或[[Standardized Tests|标准化测验]]，易受[[Rote Learning|机械记忆]]题稀释；未对齐：采用针对具体主题的自编高阶论证测验，构念敏感度极高；组间：证实干预研究中测验敏感度可超越形式对齐主导效应量
 >
 > - **[[Argument_Greene_2018_JEP|Greene et al. (2018)]] · 学科领域** 规范明确的硬科学领域对齐收益最大
 

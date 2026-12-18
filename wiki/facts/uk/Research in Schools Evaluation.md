@@ -10,9 +10,9 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2015–2017"
 initiator_organization: "[[Education Endowment Foundation]]"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Business as Usual]]"
   - "[[Socioeconomic Status]]"
   - "[[Literature Search]]"
+  - "[[Standardized Tests]]"
   - "[[Reliability]]"
   - "[[Research Translation]]"
   - "[[Engineered Evidence]]"
@@ -45,6 +46,8 @@ related_instruments:
 related_persons: []
 related_facts:
   - "[[Education Endowment Foundation]]"
+  - "[[Hauptschule]]"
+  - "[[Zhongkao]]"
   - "[[Literacy Octopus]]"
   - "[[Research Learning Communities]]"
 related_arguments:
@@ -52,13 +55,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-16
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ---
 
 > [!claim] 项目定位
-> **英国学校研究评估项目（Research in Schools Evaluation, RISE）** 是由英国[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation, EEF）资助、英国国家社会研究中心（National Centre for Social Research, NatCen）作为[[Evaluator Independence|第三方独立评估]]的大规模中学[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）。该试验旨在检验在普通中学内部设立专职“研究骨干”（Research Leads）推动证据转译的模式，能否有效改善教师教学实践并提升 10 年级与 11 年级学生在英国普通中等教育证书（General Certificate of Secondary Education, GCSE）统考中的客观[[Academic Achievement|学业成绩]]。[[Argument_Gorard_2020_ROE|(Gorard et al., 2020, p. 592)]]
+> **英国学校研究评估项目（Research in Schools Evaluation, RISE）** 是由英国[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation, EEF）资助、英国国家社会研究中心（National Centre for Social Research, NatCen）作为[[Evaluator Independence|第三方独立评估]]的大规模中学[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）。该试验旨在检验在[[Hauptschule|普通中学]]内部设立专职“研究骨干”（Research Leads）推动证据转译的模式，能否有效改善教师教学实践并提升 10 年级与 11 年级学生在英国普通中等教育证书（General Certificate of Secondary Education, GCSE）统考中的客观[[Academic Achievement|学业成绩]]。[[Argument_Gorard_2020_ROE|(Gorard et al., 2020, p. 592)]]
 
 > [!program-context] 项目背景
 > - **立项时间与周期** 2015 年正式启动，历经两学年干预与终期追踪，2019 年由 NatCen 评估团队发布终期评估报告（Wiggins et al., 2019）。
@@ -69,7 +72,7 @@ updated: 2026-11-02
 ---
 
 > [!claim] 核心干预／机制假说
-> 假定通过在中学内部选拔并培训专职研究骨干，由其负责系统检索、筛选优质教育实证证据并向数学与英语教研组开展同行转译与教学指导，能够有效克服教师个体检索[[Document|文献]]的时间与专业素养壁垒，进而转化为中考统考成绩的稳步增长。[[Argument_Gorard_2020_ROE|(Gorard et al., 2020, p. 592)]]
+> 假定通过在中学内部选拔并培训专职研究骨干，由其负责系统检索、筛选优质教育实证证据并向数学与英语教研组开展同行转译与教学指导，能够有效克服教师个体检索[[Document|文献]]的时间与专业素养壁垒，进而转化为[[Zhongkao|中考]]统考成绩的稳步增长。[[Argument_Gorard_2020_ROE|(Gorard et al., 2020, p. 592)]]
 
 > [!policy-design] 方案设计
 > - **骨干选拔与外部赋能** 各项目校推选 1–2 名骨干教师担任校内“研究骨干”（Research Leads），接受外部专业循证培训，学习如何检索、评估与解读因果实证文献。
@@ -106,7 +109,7 @@ updated: 2026-11-02
 
 > [!indicators] 评估指标体系
 > - **投入与过程指标** 研究骨干参训出勤率、校内教研工作坊召开场次、骨干教师在岗留存率与人员流失率。
-> - **学业结局指标** 10 年级（第一年末）与 11 年级（第二年末，GCSE 全国统一考试）数学与英语客观标准化测试得分。
+> - **学业结局指标** 10 年级（第一年末）与 11 年级（第二年末，GCSE 全国统一考试）数学与英语客观[[Standardized Tests|标准化测试]]得分。
 
 > [!finding-cards] 核心实证结论
 > - **微弱且逐年衰减的学业效应** 干预组学生第一年末数学[[Effect Size|效应量]]（Effect Size, ES）仅为 $ES = 0.09$，第二年末衰减至 $ES = 0.04$；英语学科效应量第一年为 $ES = 0.05$，第二年衰减至 $ES = 0.03$。尽管效应方向为正，但数值极其微弱，缺乏现实教育决策中的实质干预价值。[[Argument_Gorard_2020_ROE|(Gorard et al., 2020, p. 592)]]

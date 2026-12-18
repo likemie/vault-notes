@@ -25,6 +25,7 @@ tags:
   - theme/accountability
   - theme/standardized-testing
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Academic Achievement]]"
   - "[[Competitiveness]]"
   - "[[Neoliberalism]]"
@@ -44,14 +45,13 @@ related_facts:
   - "[[SNTE]]"
   - "[[PISA]]"
   - "[[OECD]]"
-  - "[[Alianza por la Calidad de la Educación]]"
   - "[[INEE]]"
 related_arguments:
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
 confidence: high
 status: draft
 created: 2026-10-27
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -65,7 +65,7 @@ updated: 2026-12-07
 ---
 
 > [!claim] 政策核心
-> 《[[Alianza por la Calidad de la Educación|教育质量联盟]]》（Alianza por la Calidad de la Educación）是一项以提高办学质量与治理效率为目标的全国性协议；该方案全面对标 PISA 能力框架，通过确立全国公开招考竞争机制打破工会对编制的垄断，并引入外部独立考评机构，将教师职业晋升与绩效奖励同学生标准化测验成绩紧密绑定。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 64, 67)]]
+> 《[[Alianza por la Calidad de la Educación|教育质量联盟]]》（Alianza por la Calidad de la Educación）是一项以提高办学质量与治理效率为目标的全国性协议；该方案全面对标 PISA 能力框架，通过确立全国公开招考竞争机制打破工会对编制的垄断，并引入外部独立考评机构，将教师职业晋升与绩效奖励同学生[[Standardized Tests|标准化测验]]成绩紧密绑定。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 64, 67)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 全面提升公立基础教育[[Academic Achievement|学业表现]]与国际[[Competitiveness|竞争力]]，根除教职买卖与腐败，重构国家对公立学校教师队伍的准入与评价控制权。

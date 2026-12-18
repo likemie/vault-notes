@@ -9,7 +9,7 @@ aliases:
 summary: "指教师在教学互动中通过眼神接触、微笑、开放姿态、幽默与直呼姓名等言语与非言语行为，缩短师生间物理与心理距离并增进人际亲和感、情感认同与感知学习效果的教学沟通构念"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Automaticity]]"
   - "[[Placement, Formative, Diagnostic, and Summative Testing]]"
   - "[[Affective Outcomes]]"
+  - "[[Standardized Tests]]"
   - "[[Instructional Design]]"
   - "[[Scaffolding]]"
   - "[[Primary and Secondary Documents]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 （教师即时性 / 教师亲和力）
@@ -121,7 +122,7 @@ updated: 2026-12-12
 情感满意度与客观知识掌握在测量维度上存在实质分离，教师的人际亲和力并不自动等同于教学法的高效性。
 
 > [!concept-lens] [[Affective Outcomes|情感产出]]与客观认知表现的分离
-> 探讨人际亲和力如何强劲塑造学生的主观学习体验与自评满意度，但为何其转化为标准化测验分数的路径相对间接且效应温和。
+> 探讨人际亲和力如何强劲塑造学生的主观学习体验与自评满意度，但为何其转化为[[Standardized Tests|标准化测验]]分数的路径相对间接且效应温和。
 
 > [!claim] Witt, Wheeless, and Allen (2004)
 > **自评感知效应与客观认知效应的巨大落差** 威特等人的[[Meta-analysis|元分析]]汇总了 81 项研究与 24,474 名学生数据，发现教师即时性与学生的情感学习（Affective Learning, $r = .49$）及自评感知学习（Perceived Learning, $r = .51$）呈现极高相关（转化为[[Effect Size|效应量]]高达 $d = 1.15$）；然而当测量指标切换为客观标准化测试（Cognitive Learning）时，相关系数骤降至 $r = .14\text{–}.17$。这表明亲和力能够创造积极的课堂人际环境并让学生“感觉学到了很多”，但无法替代严谨的[[Instructional Design|教学设计]]与[[Scaffolding|认知脚手架]]。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 11–13)]]

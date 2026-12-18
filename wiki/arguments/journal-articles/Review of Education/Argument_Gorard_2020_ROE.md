@@ -7,7 +7,7 @@ title: "Argument_Gorard_2020_ROE"
 argument_key: "Argument_Gorard_2020_ROE"
 argument_display_title: "What is the evidence on the best way to get evidence into use in education? Review of Education, 8(2), 570–610"
 argument_kind: "journal-article"
-argument_related_count: 91
+argument_related_count: 92
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Student Attitude]]"
   - "[[Counterfactual]]"
+  - "[[Gray Literature]]"
   - "[[Causality]]"
   - "[[Reliability]]"
   - "[[Research Question]]"
@@ -109,7 +110,7 @@ related_facts:
   - "[[Strategic School Improvement Fund]]"
 status: completed
 created: 2026-09-15
-updated: 2026-12-08
+updated: 2026-12-18
 journal: Review of Education
 citation: "Gorard, S., See, B. H., & Siddiqui, N. (2020). What is the evidence on the best way to get evidence into use in education? Review of Education, 8(2), 570–610."
 authors:
@@ -193,7 +194,7 @@ sources:
 > | Ovid [[MEDLINE]] | 107 | 临床医学与循证医疗专业数据库 |
 > | First Search 电子书专著遴选 | 6,856 | 电子书与专著文献遴选 |
 > | JSTOR | 263,242 | 人文与社会科学核心历史典藏期刊库 |
-> | [[Google Scholar]] | 3,050,000 | 全球学术网络开放检索，高覆盖度灰色文献与行业报告 |
+> | [[Google Scholar]] | 3,050,000 | 全球学术网络开放检索，高覆盖度[[Gray Literature\|灰色文献]]与行业报告 |
 > | **总计** | **3,353,213** | **初筛排除 99.98% 噪声后锁定 582 篇，全文深研 323 篇** |
 
 对纳入文献的方法学核查采用专为教育[[Causality|因果推断]]设计的评价工具。

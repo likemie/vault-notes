@@ -7,7 +7,7 @@ aliases:
 summary: "指全球教育治理与比较教育政策研究从传统的入学机会、学制年限与公共财政投入等输入端指标，根本性转向将大规模标准化测评中的可度量学业产出确立为最高评判准则的范式演变，由法兹尔·里兹维与杰森·比奇等学者系统阐述。"
 type: concept
 domain: "comparative-education"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Goodhart's Law]]"
   - "[[Academic Achievement]]"
   - "[[Discourse]]"
+  - "[[Standardized Tests]]"
   - "[[Competitiveness]]"
   - "[[Variable]]"
   - "[[Bureaucracy]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -116,7 +117,7 @@ updated: 2026-12-07
 > **价值排序重构** 表现主义转向打破了传统比较教育依赖专家非系统化考察旅行或描述性立法的传统，建立起以大规模学业测试为基础的时间序列度量体系，驱动政策[[Discourse|话语]]向国际基准看齐。
 >
 > > [!claim] [[Fazal Rizvi|Rizvi, F.]] & [[Jason Beech|Beech, J.]]
-> > **学生学习结果成为全球教育政策的圣杯** 里兹维（Fazal Rizvi）与比奇（Jason Beech）指出，全球化背景下的教育治理已彻底告别对传统制度结构的静态描述，转而将学生在标准化测验中的学习成效界定为衡量国家[[Human Capital Theory|人力资本]][[Competitiveness|竞争力]]与政府执政绩效的终极硬核指标。（Rizvi & Beech, 2017，引自 [[Argument_Barrenechea_2023_JEC|Barrenechea et al., 2023, p. 495]]）
+> > **学生学习结果成为全球教育政策的圣杯** 里兹维（Fazal Rizvi）与比奇（Jason Beech）指出，全球化背景下的教育治理已彻底告别对传统制度结构的静态描述，转而将学生在[[Standardized Tests|标准化测验]]中的学习成效界定为衡量国家[[Human Capital Theory|人力资本]][[Competitiveness|竞争力]]与政府执政绩效的终极硬核指标。（Rizvi & Beech, 2017，引自 [[Argument_Barrenechea_2023_JEC|Barrenechea et al., 2023, p. 495]]）
 >
 > > [!claim] Barrenechea, I. et al.
 > > **文献演进的三阶段历史印证度量中枢确立** 巴雷内切亚等通过梳理系统改进研究史指出，研究经历了从关注“显著案例”的静态空间对标、美国学区纵向追踪，走向全面依托 PISA 等大规模国际测评的第三阶段，表现主义逻辑构成了当代全部改进文献的底层底色。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 480, 494)]]

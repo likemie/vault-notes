@@ -4,7 +4,7 @@ aliases:
 summary: "新公共管理与理性选择理论在教育系统改革中的工具化呈现；依托中央或部门级交付单元、少数聚焦的刚性量化指标、严密的推进时间表与层层问责例会，旨在通过外部目标压力与标准化处方集推动教育系统学业表现的快速突破。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -16,6 +16,7 @@ tags:
 related_concepts:
   - "[[New Public Management]]"
   - "[[Academic Achievement]]"
+  - "[[Standardized Tests]]"
   - "[[Champ]]"
   - "[[Learning Outcomes]]"
   - "[[Professional Learning Community]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -61,7 +62,7 @@ updated: 2026-12-13
 > - **边界** 区别于注重教师专业共同体文化滋养的制度演进路径；该模式核心关注自上而下推动目标达成，容易将复杂的教育过程简化为指标追逐。
 
 > [!citation-card] 成果交付体系对快速见效处方的追逐
-> 交付学在教育决策者群体中产生了广泛影响，许多急于在短时间内改善[[Academic Achievement|学业表现]]的官员将其视作指导改革的操作处方集；该书主张依托标准化测验的绩效压力驱动变革，许诺提供能够突破具体国情限制的快速提质方案。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 484)]]
+> 交付学在教育决策者群体中产生了广泛影响，许多急于在短时间内改善[[Academic Achievement|学业表现]]的官员将其视作指导改革的操作处方集；该书主张依托[[Standardized Tests|标准化测验]]的绩效压力驱动变革，许诺提供能够突破具体国情限制的快速提质方案。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 484)]]
 >
 > *One of the most noteworthy examples of this kind of approach is Barber et al. (2011) “Deliverology 101: A [[Champ|Field]] Guide For Educational Leaders”. The book promotes reforms based on pressures for performance in standardized tests and has been very influential with policymakers looking for recipes to improve [[Learning Outcomes|learning outcomes]], promising rapid results.*
 

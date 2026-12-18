@@ -7,7 +7,7 @@ aliases:
 summary: "研究结果能够推广到更广泛总体、案例、情境、时间或环境的程度，在量化研究中关乎从样本到总体的统计推广，在质性研究中转化为可比较性和可迁移性"
 type: concept
 domain: "research-methodology"
-related_count: 62
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Business as Usual]]"
   - "[[Attrition]]"
   - "[[Counterfactual]]"
+  - "[[Standardized Tests]]"
   - "[[Internal and External Generalizability]]"
   - "[[Variable]]"
   - "[[Causality]]"
@@ -61,8 +62,10 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Systematic Review]]"
   - "[[Convenience Sampling]]"
+  - "[[Comparative Meta-synthesis]]"
   - "[[Case Study]]"
   - "[[Action Research]]"
+  - "[[Intervention Research]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10]]"
   - "[[Argument_Creswell_2022_SAGE]]"
@@ -72,11 +75,14 @@ related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Wiliam_2019_ERE]]"
   - "[[Argument_Cowen_2019_ERE]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
   - "[[Argument_Cowen_2015_CHESS]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[EEF Teaching and Learning Toolkit]]"
+  - "[[What Works Clearinghouse]]"
 related_theories: []
 related_persons:
   - "[[Nick Cowen]]"
@@ -123,7 +129,7 @@ updated: 2026-12-18
 > - **人群推广性（Population Generalizability）** 研究结论能否从特定实验或调查样本推广到更广泛的目标总体，取决于抽样代表性与[[Attrition|样本流失]]控制（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al., 2011, p. 169]]）。在将自愿实施项目的学校或教师与非自愿对照组匹配的准实验研究中，即使控制了[[Pre-test and Post-test|前测]]与人口学特征，其外部效度仍仅适用于自愿参与的学校或教师（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 17]]）。
 > - **情境与生态推广性（Ecological Generalizability）** 在特定人工环境或封闭实验室获得的成效能否在常态机构运作中复现，受制于真实场景的组织惯性与基线竞争（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al., 2011, p. 170]]）。
 > - **时间推广性（Temporal Generalizability）** 特定历史时期确立的因果效应在未来是否依然成立，面临[[Counterfactual|反事实]]环境动态演变的侵蚀（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 44]]）。
-> - **构念与测验推广性（Outcome Generalizability）** 干预在特定紧密贴合测验上呈现的效应能否推广至独立标准化测验与国家关键考试，防范过度拟合（[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 54)]]）。
+> - **构念与测验推广性（Outcome Generalizability）** 干预在特定紧密贴合测验上呈现的效应能否推广至独立[[Standardized Tests|标准化测验]]与国家关键考试，防范过度拟合（[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 54)]]）。
 > - **确定性与通用性权衡（Certainty-Generalizability Trade-off）** 因果识别设计所获结论的确定性往往建立在狭窄微观问题之上，面对宏观复杂治理命题时面临显著外推约束（[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási, 2021, pp. 250–251]]）。
 
 > [!logic-map]- 外部效度要素与威胁机制
@@ -180,7 +186,7 @@ updated: 2026-12-18
 > **脱离因果机制理论时，元分析仍受制于[[Convenience Sampling|便利抽样]]与归纳谬误** 考恩援引迪顿与卡特赖特（Deaton & Cartwright, 2018）指出，即便汇总大量高质量 RCT，元分析在缺乏干预作用机制理论时依然无法解决外部效度难题：一方面潜在影响因素组合无限，另一方面能够配合长期随机试验的学校往往具备特定资源与信任基础，构成便利样本而非随机样本（Fortin et al., 2006），使推广失利时难以区分执行走样还是干预失效。[[Argument_Cowen_2019_ERE|(Cowen, 2019)]]
 
 > [!claim] [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]]
-> **教育外部效度困境与“过去有效”的概率界定** 针对美国 [[What Works Clearinghouse|WWC]] 依托底层研究内部效度作出的较强外部效度宣称，[[Steve Higgins|希金斯]]与卡齐帕塔基援引布拉赫特和格拉斯（Bracht & Glass, 1968）及重复研究匮乏的实证（Ahn et al., 2012）指出，教育领域的外部效度历来困难。由于历史证据依赖当时常规教学反事实（Lemons et al., 2014）与特定实例化条件（Bassey, 2001），比较性元分析只适合界定为反映过去有效经验的概率指南，由学校对照本校常规做法与因果路径（Cartwright & Hardie, 2012）审慎转化。[[Argument_Higgins_2016_IJRME|(Higgins & Katsipataki, 2016)]]
+> **教育外部效度困境与“过去有效”的概率界定** 针对美国 [[What Works Clearinghouse|WWC]] 依托底层研究内部效度作出的较强外部效度宣称，希金斯与卡齐帕塔基援引布拉赫特和格拉斯（Bracht & Glass, 1968）及重复研究匮乏的实证（Ahn et al., 2012）指出，教育领域的外部效度历来困难。由于历史证据依赖当时常规教学反事实（Lemons et al., 2014）与特定实例化条件（Bassey, 2001），[[Comparative Meta-synthesis|比较性元分析]]只适合界定为反映过去有效经验的概率指南，由学校对照本校常规做法与因果路径（Cartwright & Hardie, 2012）审慎转化。[[Argument_Higgins_2016_IJRME|(Higgins & Katsipataki, 2016)]]
 
 ---
 
@@ -249,4 +255,4 @@ updated: 2026-12-18
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 综合卡特赖特与迪顿因果推论批判，论证脱离机制理论时 RCT 与元分析均无法克服便利抽样偏倚与归纳外推谬误。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以田纳西 STAR 项目与加州 1996 年全州缩班政策对比，揭示选校偏倚、随机化破坏与师资质量稀释对外推效度的制约。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 对比美国 WWC 外部效度宣称与英国 EEF 工具包“过去有效”定位，指出教育缺乏重复研究与反事实演变限制直接外推。
-> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 指出中国大陆 36 项合格教育技术数学干预研究中有 29 项（及全部 5 项中等证据项目）仅取单校两班样本，且 83% 为不超过 200 人的小样本研究，跨校跨师外部效度尚待大样本验证。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 指出中国大陆 36 项合格教育技术数学[[Intervention Research|干预研究]]中有 29 项（及全部 5 项中等证据项目）仅取单校两班样本，且 83% 为不超过 200 人的小样本研究，跨校跨师外部效度尚待大样本验证。

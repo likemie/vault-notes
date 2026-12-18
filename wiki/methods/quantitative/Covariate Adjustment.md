@@ -9,7 +9,7 @@ summary: "在统计与因果推断模型中纳入基线预测变量以减少混�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 43
+method_related_count: 46
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -31,7 +31,9 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Internal Validity]]"
   - "[[Causality]]"
+  - "[[Selection Bias]]"
   - "[[Statistical Analysis Plan]]"
+  - "[[Standardized Tests]]"
   - "[[Free School Meals]]"
   - "[[Document]]"
   - "[[Academic Achievement]]"
@@ -67,6 +69,7 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[Education Endowment Foundation]]"
+  - "[[Zhongkao]]"
 related_arguments:
   - "[[Argument_Allerup_2015_Paideia]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
@@ -74,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -108,7 +111,7 @@ updated: 2026-11-11
 > [!contrast-table] 协变量调整在观察性研究 vs 随机对照试验中的功能对比
 > | 考察维度 | 观察性研究（Observational Studies） | 随机对照试验（Randomised Controlled Trials） |
 > |---|---|---|
-> | **首要建模动机** | **消除选择偏差（Deconfounding）** | **提高估计精度与功效（Precision & Power）** |
+> | **首要建模动机** | **消除[[Selection Bias\|选择偏差]]（Deconfounding）** | **提高估计精度与功效（Precision & Power）** |
 > | **随机化基线假定** | 不成立（组别间存在内在系统性差异） | 严格成立（$\mathbb{E}[\mathbf{X} \mid Z=1] = \mathbb{E}[\mathbf{X} \mid Z=0]$） |
 > | **协变量首选类型** | 影响“进入处理”与“产出”的共同混杂变量 | 与“产出”高度相关的基线[[Pre-test and Post-test\|前测]]成绩（预后变量） |
 > | **未观测变量威胁** | **存在不可观测选择偏误的致命威胁**（[[Argument_Berk_2011_EvalRev\|Berk, 2011]]） | **无威胁**（随机分配已保证期望均衡） |
@@ -116,7 +119,7 @@ updated: 2026-11-11
 
 > [!method-stack] 方法层级
 > - **研究设计** 实验设计（[[Analysis of Covariance\|ANCOVA]]）、[[Quasi-Experimental Designs\|准实验设计]]（[[Difference-in-Differences\|DID]]/QED）、观察性截面[[Multiple Regression\|多元回归]]。
-> - **数据收集** 基线统考标准化测试、国家行政数据库背景档案（[[Free School Meals|FSM]]/SEND）、[[Questionnaire\|问卷调查]]。
+> - **数据收集** 基线统考[[Standardized Tests|标准化测试]]、国家行政数据库背景档案（[[Free School Meals|FSM]]/SEND）、[[Questionnaire\|问卷调查]]。
 > - **分析方法** [[Ordinary Least Squares\|普通最小二乘法]]（OLS）、分层线性[[Hierarchical Linear Model\|多水平模型]]（HLM）、[[Generalized Estimating Equations\|广义估计方程]]（GEE）。
 > - **辅助技术** 方差膨胀因子（VIF）多重共线性检验、倾向得分加权、残差正态性检验。
 
@@ -166,7 +169,7 @@ updated: 2026-11-11
 > - **适合使用**
 >   - [[Randomised Controlled Trials\|随机对照试验]]与整群 RCT（通过控制强相关前测大幅降低残差方差，提升小效应识别精度；[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）；
 >   - 准实验与观察性研究中控制明确已知的人口学与先前学业基线差异；
->   - [[Meta-analysis\|元分析]]中考察不同一级研究因模型设定不同导致的[[Effect Size\|效应量]]不可比问题。
+>   - [[Meta-analysis\|元分析]][[Zhongkao|中考]]察不同一级研究因模型设定不同导致的[[Effect Size\|效应量]]不可比问题。
 > - **谨慎使用**
 >   - 协[[Variable\|变量]]与处理变量高度共线性（严重增大方差膨胀因子）；
 >   - 协变量缺失值过多且属于非随机缺失（需配合多重插补）。

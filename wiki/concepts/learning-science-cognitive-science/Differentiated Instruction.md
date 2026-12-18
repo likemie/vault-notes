@@ -7,35 +7,34 @@ aliases:
 summary: "教师根据学生在准备度、兴趣和学习风格等维度的个体差异，主动调整教学内容、教学过程、学习成果及学习环境的教学框架（Tomlinson, 2001, 2014）；在班级异质性扩大的背景下被多国基础教育改革（如丹麦 2014 年综合学校改革）确立为兼顾卓越与公平的核心举措（Volmari et al., 2025），元分析显示其对整体学业成就具有加速效应（MetaX d = 0.58），但其实施成效高度依赖教师专业诊断能力与弹性分组机制。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 43
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
 status: active
 related_concepts:
   - "[[Alienation]]"
-  - "[[Metacognition]]"
   - "[[Heterogeneity]]"
   - "[[Learning Outcomes]]"
-  - "[[Theoretical Perspective]]"
-  - "[[Constructivist Paradigm]]"
-  - "[[Zone of Proximal Development]]"
-  - "[[Student Motivation]]"
-  - "[[Teacher Beliefs]]"
   - "[[Formative Assessment]]"
+  - "[[Policy Translation]]"
+  - "[[Standardized Tests]]"
+  - "[[Tracking]]"
+  - "[[Individualised Instruction]]"
+  - "[[Teacher Beliefs]]"
   - "[[Learning Progression]]"
   - "[[Learning Styles]]"
   - "[[Homework]]"
-  - "[[Tracking]]"
-  - "[[Individualised Instruction]]"
   - "[[Cooperative Learning]]"
   - "[[Visible Learning]]"
-  - "[[Paradigm]]"
   - "[[Higher-Order Thinking Skills]]"
+  - "[[Zone of Proximal Development]]"
+  - "[[Student Motivation]]"
   - "[[Academic Achievement]]"
+  - "[[Evaluation Research]]"
   - "[[Instructional Design]]"
+  - "[[Paradigm]]"
   - "[[Evidence-Based Education]]"
-  - "[[Policy Translation]]"
   - "[[Scaffolding]]"
   - "[[Open-Mindedness]]"
   - "[[Professional Judgment]]"
@@ -43,23 +42,25 @@ related_concepts:
   - "[[Learner Autonomy]]"
   - "[[Class Size]]"
   - "[[Cognitive Shifting]]"
-  - "[[Concept Mapping]]"
   - "[[Direct Instruction]]"
-  - "[[Evidence-Based Policy-Making]]"
+  - "[[Task Complexity]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
-  - "[[Sample Size Determination]]"
 related_facts:
+  - "[[Gesamtschule]]"
   - "[[Common Core State Standards]]"
   - "[[Visible Learning Meta-X]]"
-  - "[[Gesamtschule]]"
   - "[[Danish Evaluation Institute]]"
 related_arguments:
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Volmari_2025_CE]]"
+related_instruments:
+  - "[[Framework for Teaching]]"
+related_persons:
+  - "[[Lev Vygotsky]]"
 confidence: high
 tags:
   - concept/learning-science-cognitive-science
@@ -68,18 +69,18 @@ tags:
   - theme/evidence-based-policy
   - metax
 created: 2026-10-22
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Differentiated Instruction
-> 差异化教学（Differentiated Instruction）指教师在面对学生不同认知水平与[[Heterogeneity|异质性]]背景时，预先且持续规划的主动教学策略。教师依据对学生准备度（Readiness）、兴趣（Interest）与学习偏好（Learning Profile）的评估，在教学内容（Content）、学习过程（Process）、[[Learning Outcomes|学习成果]]（Product）及课堂学习环境（Learning Environment）四个核心维度实施动态调整，使每位学习者在适合自身的发展区内获得适切挑战（Tomlinson, 2001, 2014）。
+> 差[[Alienation|异化]]教学（Differentiated Instruction）指教师在面对学生不同认知水平与[[Heterogeneity|异质性]]背景时，预先且持续规划的主动教学策略。教师依据对学生准备度（Readiness）、兴趣（Interest）与学习偏好（Learning Profile）的评估，在教学内容（Content）、学习过程（Process）、[[Learning Outcomes|学习成果]]（Product）及课堂学习环境（Learning Environment）四个核心维度实施动态调整，使每位学习者在适合自身的发展区内获得适切挑战（Tomlinson, 2001, 2014）。
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 以持续的[[Formative Assessment|形成性评估]]为依据，在异质常规班级内部对教学内容、过程、成果与环境进行动态调整的响应式教学框架。
-> - **用途** 帮助教师与政策研究者在混合能力班级中兼顾学业卓越与教育公平，同时为检视宏观教育改革（如北欧综合学校改革）中的[[Policy Translation|政策转译]]与一线实施瓶颈提供分析视角。
-> - **边界** 严格区别于基于标准化测验设立的刚性能力分轨（[[Tracking]]）、一对一孤立推进的完全[[Individualised Instruction|个别化教学]]，以及放弃统一学科核心标准的放任式自由探索。
+> - **含义** 以持续的[[Formative Assessment|形成性评估]]为依据，在异质常规班级内部对教学内容、过程、成果与环境进行动态调整的响应式[[Framework for Teaching|教学框架]]。
+> - **用途** 帮助教师与政策研究者在混合能力班级中兼顾学业卓越与教育公平，同时为检视宏观教育改革（如北欧[[Gesamtschule|综合学校]]改革）中的[[Policy Translation|政策转译]]与一线实施瓶颈提供分析视角。
+> - **边界** 严格区别于基于[[Standardized Tests|标准化测验]]设立的刚性能力分轨（[[Tracking]]）、一对一孤立推进的完全[[Individualised Instruction|个别化教学]]，以及放弃统一学科核心标准的放任式自由探索。
 
 > [!citation-card] Tomlinson 论差异化教学的响应式课堂架构
 > 差异化教学建立在所有学生都具备学习潜能、但学习路径各异的[[Teacher Beliefs|教师信念]]之上。教师需要从统一灌输式讲授转向响应式课堂架构，以形成性评估为导向，通过弹性分组在异质集体中保障每个个体的[[Learning Progression|学习进阶]]，依托准备度、兴趣、[[Learning Styles|学习风格]]三大调节依据与内容、过程、成果、环境四大调控环节的交叠矩阵，为全纳背景下的班级教学提供可操作框架（Tomlinson, 2001, 2014）。
@@ -105,7 +106,7 @@ updated: 2026-12-15
 > - **持续的形成性评价（Continuous Formative Assessment）** 评价作为指导教学的导航机制贯穿教学前、教学中与教学后，即时反馈学生的学习进展与障碍。
 > - **弹性动态分组（Flexible Grouping）** 学生依据具体任务要求、主题兴趣或技能熟练度在全班、小组、结对及独立作业之间频繁切换，避免形成固化能力标签。
 > - **高质量适切任务（Respectful Tasks）** 各类变式任务均围绕相同的核心概念与本质问题展开，使所有学生都能参与[[Higher-Order Thinking Skills|高阶思维]]活动，避免给低基础学生分配低阶机械练习。
-> - **社会建构与[[Zone of Proximal Development|最近发展区]]视阈** 基于维果茨基（Vygotsky, 1978）最近发展区（Zone of Proximal Development，ZPD）理论，教学介入应紧贴学生独立解决问题与在指导下解决问题之间的临界区间，通过弹性支架协助学习者跨越认知阶梯。
+> - **社会建构与[[Zone of Proximal Development|最近发展区]]视阈** 基于[[Lev Vygotsky|维果茨基]]（Vygotsky, 1978）最近发展区（Zone of Proximal Development，ZPD）理论，教学介入应紧贴学生独立解决问题与在指导下解决问题之间的临界区间，通过弹性支架协助学习者跨越认知阶梯。
 > - **[[Cognitive Load Theory|认知负荷理论]]视阈** 依据 Sweller（1988）认知负荷理论（Cognitive Load Theory，CLT），按学生先验知识储备调整教学信息复杂度与呈现方式，降低外在认知负荷，防止初学者认知超载或熟练者遭遇专业知识逆反效应。
 > - **多元智能与动机视阈** 结合 Gardner（1983）与 Ryan and Deci（2000）理论，承认学生在智能形态与兴趣驱动上的异质性，通过多元表达通道与自主选择权提升自我决定感与内在[[Student Motivation|学习动机]]。
 
@@ -122,14 +123,14 @@ updated: 2026-12-15
 > **学业效能机制** 借助持续的形成性评价诊断学生先验图式，使教学活动保持在最近发展区内，减少传统无差别教学带来的认知脱节与学习空转。
 
 > [!claim] [[Visible Learning Meta-X|Visible Learning MetaX]]
-> **大规模元分析确证中高水平正向促进效应** [[Visible Learning Meta-X|Visible Learning MetaX]] 整合多项[[Meta-analysis|元分析]]证据表明，系统实施差异化教学干预对整体学业成就具有中高水平加速效应，展现出高于常规无差别教学的学业增长潜力。
+> **大规模[[Meta-analysis|元分析]]确证中高水平正向促进效应** [[Visible Learning Meta-X|Visible Learning MetaX]] 整合多项[[Meta-analysis|元分析]]证据表明，系统实施差异化教学干预对整体学业成就具有中高水平加速效应，展现出高于常规无差别教学的学业增长潜力。
 
 ---
 
 > [!concept-proposition] 命题二｜弹性动态分组机制是防止差异化演变为校内隐性分层的结构屏障
 > **组织公平防线** 差异化教学与传统能力分轨的根本区别在于分组的流动性与情境化；若缺乏频繁重组机制，班级内差异化易退化为固定层级的马太效应。
 
-> [!claim] 班级组织与形成性评价研究视角
+> [!claim] 班级组织与形成性[[Evaluation Research|评价研究]]视角
 > **任务导向重组打破能力标签的自我实现预言** 当教师根据具体概念的理解程度与任务需求组织弹性分组，而非依据综合总分设立固定层级时，学生在不同学科或同一学科不同模块中承担多元角色，有助于阻断负面刻板印象的形成并维系学业自我概念与求知动力。
 
 ---
@@ -192,7 +193,7 @@ updated: 2026-12-15
 > | [[Tracking]] | 概念 | 与班级内弹性差异化形成鲜明对照的刚性能力分轨与固定快慢班制度。 |
 > | [[Individualised Instruction]] | 概念 | 侧重一对一独立步调的个别化教学，在德语区常与差异化教学产生跨语际口径分歧。 |
 > | [[Direct Instruction]] | 概念 | 与差异化响应式架构在课堂组织与教师主导度上形成对比的教学范式。 |
-> | [[Cognitive Load Theory]] | 理论 | 解释依据先验知识调节任务复杂度以防范认知超载的认知理论基础。 |
+> | [[Cognitive Load Theory]] | 理论 | 解释依据先验知识调节[[Task Complexity\|任务复杂度]]以防范认知超载的认知理论基础。 |
 > | [[Gesamtschule]] | 事实 | 丹麦 2014 年将差异化教学与延长学时配套制度化的基础综合学校语境。 |
 > | [[Danish Evaluation Institute]] | 事实 | 在丹麦 2014 年改革中为差异化教学提供官方评估背书的机构。 |
 > | [[Visible Learning Meta-X]] | 事实 | 汇总 6 项元分析并量化报告差异化教学学业效应量的证据平台。 |

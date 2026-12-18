@@ -9,7 +9,7 @@ aliases:
 summary: "英国教育捐赠基金会（EEF）研发的因果证据质量与偏倚风险质评核查规程，通过0至5把挂锁直观呈现干预试验核心效应的内部效度与确定性"
 type: instrument
 instrument_type: checklist
-instrument_related_count: 42
+instrument_related_count: 43
 instrument_related_level: 4
 instrument_related_stars: "💎⭐"
 instrument_related_color: "#e5e7eb"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[External Validity]]"
   - "[[Developer-Made Measures]]"
+  - "[[Standardized Tests]]"
   - "[[Internal Validity]]"
   - "[[Academic Achievement]]"
   - "[[Ecological Validity]]"
@@ -79,7 +80,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -116,7 +117,7 @@ updated: 2026-12-15
 > | 2 | **样本量与统计功效核查** 审查试验的最小可测效应量（MDES）与统计功效 | 功效充足 / 不足 | 样本量不足导致统计功效低于 80% 或 MDES 过大，扣减 1 把锁 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
 > | 3 | **总体流失与差异流失判定** 审查[[Pre-test and Post-test\|后测]]学生总体脱落比例及组间流失差异 | <10% / <20% / <30% / ≥30% 或显著差异流失 | 总体流失率超过 30% 直接降级；处理组与对照组出现统计显著差异流失，扣减 1–2 把锁 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
 > | 4 | **基线失衡核查** 检验实验组与对照组在前测统考成绩或核心人口统计学[[Variable\|变量]]上的标准化均值差 | 平衡 / 经校正平衡 / 失衡 | 基线差异较大且未能在主分析模型中充分进行[[Covariate Adjustment\|协变量调整]]，扣减 1 把锁 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
-> | 5 | **测量工具效度风险** 核查主要结局指标是否采用高[[External Validity\|外部效度]]标准化考试（如英格兰[[National Pupil Database\|国家学生数据库]]（National Pupil Database，NPD）成绩） | 标准化统考 / [[Developer-Made Measures\|开发者自编测验]] | 放弃标准化考试改用开发者自编、过度贴合干预内容的非标准化测验，扣减 1 把锁 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
+> | 5 | **测量工具效度风险** 核查主要结局指标是否采用高[[External Validity\|外部效度]]标准化考试（如英格兰[[National Pupil Database\|国家学生数据库]]（National Pupil Database，NPD）成绩） | 标准化统考 / [[Developer-Made Measures\|开发者自编测验]] | 放弃标准化考试改用开发者自编、过度贴合干预内容的非[[Standardized Tests\|标准化测验]]，扣减 1 把锁 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
 > | 6 | **保真度与污染核查** 结合[[Implementation and Process Evaluation\|实施与过程评估]]（Implementation and Process Evaluation，IPE）核查对照污染与实施妥协 | 无明显污染 / 局部妥协 / 严重污染 | 对照组大面积接触类似干预或实施严重妥协，视偏倚威胁严重程度扣锁 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
 
 > [!ref-table]- 单项试验 0–5 锁等级评定阶梯

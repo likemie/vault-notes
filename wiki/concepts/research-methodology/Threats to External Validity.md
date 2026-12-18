@@ -6,7 +6,7 @@ aliases:
 summary: "在量化研究中限制研究发现从样本推广到更广泛总体、情境和时间的系统性偏差来源，Campbell and Stanley 经典框架列出九种量化威胁，Lincoln and Guba 将其扩展至自然主义研究中的四种威胁"
 type: concept
 domain: "research-methodology"
-related_count: 36
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -30,6 +30,8 @@ related_concepts:
   - "[[Interaction Effect]]"
   - "[[Ecological Validity]]"
   - "[[Class Size]]"
+  - "[[Computer-Assisted Instruction]]"
+  - "[[Student Attitude]]"
   - "[[Construct]]"
   - "[[Policy Window]]"
   - "[[Catalytic Validity]]"
@@ -55,7 +57,7 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
 status: draft
 created: 2026-06-23
-updated: 2026-10-22
+updated: 2026-12-18
 ---
 
 ---
@@ -64,7 +66,7 @@ updated: 2026-10-22
 > [[External Validity\|外部效度]]威胁（Threats to external validity）指限制研究发现从[[Study Population and Sample\|研究样本]]推广到更广泛总体、情境和时间的系统性偏差来源。[[External Validity\|外部效度]]关注研究发现的**可推广性（generalizability）**——这些威胁正是那些**收缩可推广边界**的因素。当存在外部效度威胁时，研究者无法确定其发现在研究情境之外的适用性。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10\|(Cohen et al., 2011, Ch. 10, pp. 168–173)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 外部效度威胁关注的不是"研究内部是否有效"（那是[[Threats to Internal Validity\|内部效度威胁]]的问题），而是"研究的发现在多大范围内适用"。这些威胁在根本上限制着研究者能从其特定研究中做出多广的推论。
+> - **含义** 外部效度威胁关注研究的发现在多大范围内适用（研究内部是否有效则属于[[Threats to Internal Validity\|内部效度威胁]]的范畴），这些威胁在根本上限制着研究者能从其特定研究中做出多广的推论。
 > - **用途** 在研究设计阶段帮助研究者预见限制可推广性的因素并预先设计策略；在评估已有研究时提供批判性[[Evaluation Research\|评估研究]]发现适用边界的结构化工具。
 > - **边界** 外部效度威胁不同于内部效度威胁——前者关注推广的边界（"这个发现能走多远？"），后者关注[[Causality\|因果推断]]的内部可信性（"X 真的导致了 Y 吗？"）。Pilliner (1973) 指出两者之间的不对称关系：没有[[Internal Validity\|内部效度]]，实验不可能有外部效度；但一个内部有效的实验可能有也可能没有外部效度。
 
@@ -108,9 +110,9 @@ Creswell and Guetterman (2018) 将外部效度威胁按交互类型分为三种�
 > [!example] Creswell 三类威胁的案例
 > **选择 × 处理** 一项在某精英私立学校中验证有效的新教学法，不能直接宣称对所有学校都有效。该校学生家庭背景优越、师资充足、[[Class Size\|班级规模]]小——这些特征可能共同塑造了教学法的效果。在公立学校或农村学校中能否复制同样效果，需要额外研究来验证。
 >
-> **情境 × 处理** 一项在设备先进、小班教学（每班 15 人）的实验室学校中验证有效的计算机辅助教学方案，未必能在设备陈旧、每班 45 人的普通公立学校中产生同样效果。情境不单是物理环境，也包括师生比、学校文化、社区支持等不可见的因素。只有在新情境中复制实验，才能确定结果的推广边界。
+> **情境 × 处理** 一项在设备先进、小班教学（每班 15 人）的实验室学校中验证有效的[[Computer-Assisted Instruction|计算机辅助教学]]方案，未必能在设备陈旧、每班 45 人的普通公立学校中产生同样效果。情境不单是物理环境，也包括师生比、学校文化、社区支持等不可见的因素。只有在新情境中复制实验，才能确定结果的推广边界。
 >
-> **历史 × 处理** 2020 年疫情期间进行的一项在线教学效果实验中，受试者处于被迫远程教学的非常态下，对在线学习的态度和投入度与常态时期可能完全不同。该实验结果不能自动推广到疫情结束之后的情境。在后续时间点复制研究，可以检验结果的时间稳定性。
+> **历史 × 处理** 2020 年疫情期间进行的一项在线教学效果实验中，受试者处于被迫远程教学的非常态下，对在线学习的[[Student Attitude|态度]]和投入度与常态时期可能完全不同。该实验结果不能自动推广到疫情结束之后的情境。在后续时间点复制研究，可以检验结果的时间稳定性。
 
 ---
 
@@ -159,10 +161,10 @@ Onwuegbuzie & Leech (2006b: 237–8) 进一步识别了质性研究中跨越十�
 > | 维度 | [[Quantitative Research\|量化研究]] | 质性研究 |
 > |---|---|---|
 > | **核心策略** | 通过大样本[[Random Sampling\|随机抽样]]和统计推断**扩大**推广范围 | 通过[[Rich and Thick Description\|厚描述]]和典型案例让读者**自行判断**迁移可能性 |
-> | **威胁态度** | 需要测量和控制的偏差来源 | 情境本身即是意义——威胁概念需要重新定义 |
+> | **威胁[[Student Attitude\|态度]]** | 需要测量和控制的偏差来源 | 情境本身即是意义——威胁概念需要重新定义 |
 > | **推广方式** | 从样本到总体的统计推广 | 从典型案例到类似情境的分析性迁移 |
 > | **研究者任务** | 提供可推广性证据（[[Sampling Error\|抽样误差]]、[[Confidence Interval\|置信区间]]） | 提供足够丰富的描述，不提供可迁移性指标（Lincoln & Guba, 1985, p. 316） |
 > | **判断者** | 研究者通过统计证据来判断 | 读者基于厚描述自行判断迁移是否可能 |
 
 > [!note] Schofield 的质性可推广性路径
-> Schofield (1996, p. 200) 认为质性研究提供清晰、详细和深入的描述至关重要——以便他人判断研究发现的可推广性。他提出两条路径（p. 209）：研究**典型案例**（其对其他情境的适用性）；以及进行**多场所研究（multi-site studies, Miles & Huberman, 1984）**。Bogdan and Biklen (1992, p. 45) 总结说质性研究中更关心的是发现**可能**适用于哪些环境、人群和情境——而不是发现是否在最广义上是可推广的。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10\|(Cohen et al., 2011, Ch. 10)]]
+> Schofield (1996, p. 200) 认为质性研究提供清晰、详细和深入的描述至关重要——以便他人判断研究发现的可推广性。他提出两条路径（p. 209）：研究**典型案例**（其对其他情境的适用性）；以及进行**多场所研究（multi-site studies, Miles & Huberman, 1984）**。Bogdan and Biklen (1992, p. 45) 总结说，相较于追问发现在最广义上是否普遍可推广，质性研究中更关心的是发现**可能**适用于哪些环境、人群和情境。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10\|(Cohen et al., 2011, Ch. 10)]]

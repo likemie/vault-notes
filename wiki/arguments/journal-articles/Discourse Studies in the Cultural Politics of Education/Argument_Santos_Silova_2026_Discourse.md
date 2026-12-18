@@ -51,8 +51,10 @@ related_concepts:
   - "[[Cultural Validity]]"
   - "[[Paradigm]]"
   - "[[Social-Emotional Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Normal School]]"
   - "[[Effective Teaching]]"
+  - "[[Student Attitude]]"
 related_theories:
   - "[[Decolonial Geopolitics of Knowledge]]"
 related_methods:
@@ -84,14 +86,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-11-10
-updated: 2026-11-11
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Santos_Silova_2026_Discourse"
 argument_key: "Argument_Santos_Silova_2026_Discourse"
 argument_display_title: "From Finland to the world: Interrogating the global learning crisis"
 argument_kind: "journal-article"
-argument_related_count: 44
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -214,7 +216,7 @@ journal: "Discourse: Studies in the Cultural Politics of Education"
 > [!sub-claim] 1. 统一的[[Foundational Literacy and Numeracy|基础读写算]]指标排斥了本土文化与多元学习传统
 
 > [!assumptions] 普世量化指标背后的认识论假设
-> - **西方中心主义认知范式** 以标准化测试、个人成就与正规学校教育为核心，预设教育成效可脱离具体社会情境进行跨国通约。
+> - **西方中心主义认知范式** 以[[Standardized Tests|标准化测试]]、个人成就与正规学校教育为核心，预设教育成效可脱离具体社会情境进行跨国通约。
 > - **本土多元实践的系统性排斥** 忽视嵌入在本土文化、社区生活与口述传统中的多元学习实践；剥离具体情境强行套用单一指标造成了严重的文化剥离。
 
 ---
@@ -236,7 +238,7 @@ journal: "Discourse: Studies in the Cultural Politics of Education"
 > 专家 ID19 与 ID4 深入剖析了外部干预回避社会现实的困境：
 > - **早期生理发育与饥饿困境** 许多儿童在幼年阶段严重缺乏基础营养，大脑发育未能获得必要支持；儿童饿着肚子来到学校，完全无法在课堂上集中精力学习（ID19, ID4）。
 > - **基础卫生设施匮乏致使女童缺课** 学校甚至缺乏最基本的厕所（latrines），导致青春期女童在每月生理期期间不得不连续缺课整整一周，严重损害了受教育权益（ID19）。
-> - **捐助方与教育部的推诿** 面对上述残酷现实，国际捐资方与受援国教育部采取视而不见的官僚态度，以“这属于校外事务而非教育范畴”为由拒绝介入，将学校孤立地割裂于社会物质环境之外（ID19）。
+> - **捐助方与教育部的推诿** 面对上述残酷现实，国际捐资方与受援国教育部采取视而不见的官僚[[Student Attitude|态度]]，以“这属于校外事务而非教育范畴”为由拒绝介入，将学校孤立地割裂于社会物质环境之外（ID19）。
 
 ---
 

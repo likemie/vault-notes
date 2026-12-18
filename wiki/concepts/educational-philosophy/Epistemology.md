@@ -8,7 +8,7 @@ aliases:
 summary: "关于知识本质、形式与获取方式的哲学假设，在研究哲学中决定不同范式的有效知识判准；在教育心理学与学习科学中，表现为个体心智协调主观与客观维度的认识论理解演进。"
 type: concept
 domain: "educational-philosophy"
-related_count: 183
+related_count: 185
 related_level: 18
 related_stars: "💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -69,6 +69,7 @@ related_concepts:
   - "[[Cognitive Decoupling]]"
   - "[[Scientism]]"
   - "[[Technical Rationality]]"
+  - "[[Standardized Tests]]"
   - "[[Practical Epistemology]]"
   - "[[Areas of Knowledge]]"
   - "[[Epistemological Understanding]]"
@@ -206,11 +207,12 @@ related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Peng_Wu_2026_JHE]]"
+  - "[[Argument_Poonoosamy_2018_JRIE]]"
 related_instruments: []
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -317,7 +319,7 @@ updated: 2026-12-15
 > **行政审计中“静态知识状态”的技术官僚认识论幻觉** 针对[[Swedish Schools Inspectorate|瑞典学校督察局]]的实证研究表明，官僚机构宣称其督导标准建立在客观中立的“当前知识状态”（the current state of knowledge）之上，这一假设在科学哲学上无法成立。教育学兼具[[Horizontal Knowledge Structure|弱语法]]结构与动态演进特征，缺乏自然科学的强层级公理；将特定流派（如成功学校研究）的暂定性实证结论固化为法定的质量常模，本质上是技术官僚权力对动态认识论过程的政治截断与静态虚构（[[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022, pp. 654–655]]）。
 
 > [!claim] Brügelmann
-> **宏观实证概括与微观课堂决策的认识论尺度张力** [[Nicholas Hans|汉斯]]·布吕格尔曼（Hans Brügelmann）立足德国初等教育实证反思指出，大样本标准化测验与[[Meta-meta-analysis|二阶元分析]]所依赖的实证主义客观中立假设在微观课堂中难以成立。霍斯特·伦普夫（Rumpf, 1969）早已证明教学活动是深度价值涉入与师生主动建构意义的情境化过程，不存在客体中立的教学方法；海因里希·鲍尔斯费尔德（Bauersfeld, 1972）提出的“课程测不准原理”揭示了认识论上的变焦两难：追求宏观全景概览必然以抹杀微观课堂细节为代价，而微观长焦聚焦则无法直接外推为全局行政禁令。布吕格尔曼据此提出[[Practical Epistemology|实践认识论]]转向：大样本统计关联仅构成待检验的实践假说，一线实践者的反思性经验与累积性[[Case Study|个案研究]]才是检验宏观推论的终极试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40–46)]]
+> **宏观实证概括与微观课堂决策的认识论尺度张力** [[Nicholas Hans|汉斯]]·布吕格尔曼（Hans Brügelmann）立足德国初等教育实证反思指出，大样本[[Standardized Tests|标准化测验]]与[[Meta-meta-analysis|二阶元分析]]所依赖的实证主义客观中立假设在微观课堂中难以成立。霍斯特·伦普夫（Rumpf, 1969）早已证明教学活动是深度价值涉入与师生主动建构意义的情境化过程，不存在客体中立的教学方法；海因里希·鲍尔斯费尔德（Bauersfeld, 1972）提出的“课程测不准原理”揭示了认识论上的变焦两难：追求宏观全景概览必然以抹杀微观课堂细节为代价，而微观长焦聚焦则无法直接外推为全局行政禁令。布吕格尔曼据此提出[[Practical Epistemology|实践认识论]]转向：大样本统计关联仅构成待检验的实践假说，一线实践者的反思性经验与累积性[[Case Study|个案研究]]才是检验宏观推论的终极试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40–46)]]
 
 ---
 

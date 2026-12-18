@@ -12,7 +12,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -29,7 +29,9 @@ tags:
 related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Document]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Self-Efficacy]]"
+  - "[[Gray Literature]]"
   - "[[Scaling Up]]"
   - "[[Fade-out Effect]]"
   - "[[Academic Achievement]]"
@@ -42,6 +44,7 @@ related_instruments: []
 related_persons:
   - "[[Dwight D. Eisenhower]]"
 related_facts:
+  - "[[Ford Foundation]]"
   - "[[National Dropout Prevention Center]]"
   - "[[What Works Clearinghouse]]"
   - "[[Blueprints for Healthy Youth Development]]"
@@ -52,13 +55,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
 
 > [!info] 项目定位与方案概况
-> **量子机会项目（Quantum Opportunity Program, QOP）** 最早由美国机会工业化中心（OICA）与福特基金会（Ford Foundation）于 1980 年代末共同设计，后由[[Dwight D. Eisenhower|艾森豪威尔]]基金会进一步改良为**艾森豪威尔量子机会项目（Eisenhower Quantum Opportunities Program, EQOP）**，是一项贯穿高中完整四年（9–12 年级）的全方位、全天候综合性青少年发展与预防辍学干预方案。
+> **量子机会项目（Quantum Opportunity Program, QOP）** 最早由美国机会工业化中心（OICA）与[[Ford Foundation|福特基金会]]（Ford Foundation）于 1980 年代末共同设计，后由[[Dwight D. Eisenhower|艾森豪威尔]]基金会进一步改良为**艾森豪威尔量子机会项目（Eisenhower Quantum Opportunities Program, EQOP）**，是一项贯穿高中完整四年（9–12 年级）的全方位、全天候综合性青少年发展与预防辍学干预方案。
 >
 > 在[[Evidence-Based Education\|循证教育]]元评估中，QOP/EQOP 作为 **“项目版本世代迭代与[[Document|文献]]可得性引发评级分歧（Version Iteration and Literature Accessibility Divergence）”** 的典型案型——被 [[National Dropout Prevention Center\|NDPC]]、[[What Works Clearinghouse\|WWC]]、[[Blueprints for Healthy Youth Development\|Blueprints]] 与 [[Clearinghouse for Military Family Readiness Continuum of Evidence\|CMFR]] 四大机构评估，展现了同一干预家族在不同世代、不同文献可得性规则下评级完全脱节的制度现象([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 24–25]])。
 
@@ -66,10 +69,10 @@ updated: 2026-12-08
 
 > [!policy-design] 方案架构与“250 × 3”核心机制
 > QOP 专为来自低收入家庭、处于学业失败与辍学高风险中的高中生设计，要求受试学生每年完成 **750 小时** 的结构化课外与社区活动：
-> - **学业发展模块（Academic Development · 250 小时/年）** 包含课后同伴辅导、计算机辅助教学、阅读写作强化与大学申请准备。
+> - **学业发展模块（Academic Development · 250 小时/年）** 包含课后同伴辅导、[[Computer-Assisted Instruction|计算机辅助教学]]、阅读写作强化与大学申请准备。
 > - **社区服务模块（Community Service · 250 小时/年）** 组织学生参与社区公共服务、公益项目与公民志愿行动，培养社会责任感与[[Self-Efficacy\|自我效能]]。
 > - **生活技能与职业准备（Development Activities · 250 小时/年）** 开展领导力培训、健康心理教育、职场影子实习（Job Shadowing）与财务素养课程。
-> - **经济激励机制** 设立参与工时即时现金津贴，并建立等额大学奖学金信托账户（1:1 配比存入），形成强劲的长期激励杠杆。
+> - **经济激励机制** 设立参与工时即时现金津贴，并建立等额大学奖学金信托账户（1:1 配比存入），为学生提供持续的长期经济激励。
 
 ---
 
@@ -79,7 +82,7 @@ updated: 2026-12-08
 > | **原始 QOP 底线评级** | **Promising / Strong**<br>(基于未具名多中心 RCT 强力推荐) | **No Discernible Effects**<br>(未发现明显效果·证据不足) | **Uncertified**<br>(未发现达标正向证据·不予认证) | 未独立审查原始版 |
 > | **改良版 EQOP 底线评级** | 归入主干方案推荐 | 未独立审查 EQOP | **Promising（有望）**<br>(基于 Curtis 2015 报告认证) | **Insufficient Evidence**<br>(未找到已发表期刊文献·不推荐) |
 > | **核心证据池与文献采纳** | 依赖 2 项声称在单一试点显示毕业正效应的多中心 [[Randomised Controlled Trials\|RCT]]（未公开篇目） | 审查 2 项研究；仅 Schirm et al. (2006) 达标（有保留），但效果不显著 | 原始 QOP 判定无合格研究；EQOP 采纳 1 项 Child Trends 技术报告 | 检索截至 2019 年初因缺乏同行评审期刊文献直接否决 |
-> | **文献可得性规则门槛** | 宽容采纳内部评估报告 | 严格因果审查，采纳达标政府评估报告 | **允许采纳未发表评估报告**（但核查研究严谨性） | **刚性排斥灰色文献**（仅限同行评审期刊发表文章） |
+> | **文献可得性规则门槛** | 宽容采纳内部评估报告 | 严格因果审查，采纳达标政府评估报告 | **允许采纳未发表评估报告**（但核查研究严谨性） | **刚性排斥[[Gray Literature\|灰色文献]]**（仅限同行评审期刊发表文章） |
 > | **[[Scaling Up\|规模化]]复制效应审视** | 聚焦早期小规模试点高效应 | 聚焦全国 7 城市大规模集群 RCT（揭示[[Fade-out Effect\|效应衰减]]） | 关注最新单中心评估结果 | 关注学术期刊公开出版物 |
 
 ---

@@ -11,9 +11,9 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 31
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[Singapore Ministry of Education]]"
 tags:
@@ -25,6 +25,7 @@ tags:
   - theme/elite-schooling
 related_concepts:
   - "[[Tracking]]"
+  - "[[Standardized Tests]]"
   - "[[Creativity]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Mentorship]]"
@@ -42,6 +43,7 @@ related_concepts:
   - "[[Academicity]]"
 related_theories:
   - "[[Developmental State]]"
+  - "[[Institutional Logics]]"
 related_methods: []
 related_instruments:
   - "[[Framework for Teaching]]"
@@ -62,7 +64,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-12-18
 ---
 
 ---
@@ -76,7 +78,7 @@ updated: 2026-11-25
 ---
 
 > [!claim] 政策核心
-> 新加坡天才教育计划（Gifted Education Programme, GEP）是通过全国统一的多阶段标准化测验，在初等教育低年段精准遴选排名前 1% 的极少数资优儿童，将其集中配置于少数历史名校开展高难度个性化深层探究培育的国家拔尖人才战略。该计划致力于将学术严谨性、人文情怀与领导力担当相融合，为新加坡政界与商业领袖蓄水池源源不断输送顶尖英才。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 476)]]
+> 新加坡天才教育计划（Gifted Education Programme, GEP）是通过全国统一的多阶段[[Standardized Tests|标准化测验]]，在初等教育低年段精准遴选排名前 1% 的极少数资优儿童，将其集中配置于少数历史名校开展高难度个性化深层探究培育的国家拔尖人才战略。该计划致力于将学术严谨性、人文情怀与领导力担当相融合，为新加坡政界与商业领袖蓄水池源源不断输送顶尖英才。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 476)]]
 
 > [!policy-design] 政策设计
 > - **两轮严密选拔机制** 每年向全岛小学三年级学生开放初选。第一轮为全国统一筛选测验（Screening Test），考核基础英文与数学；排名前 10% 者受邀参加第二轮选拔测验（Selection Test），深度评估高级英语、数学洞察力与综合空间逻辑潜能，最终录取前 1% 顶尖生源（每届约 400 至 500 人）。
@@ -158,5 +160,5 @@ updated: 2026-11-25
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 实证剖析新加坡小学三年级 GEP 选拔如何作为早期分轨节点，与独立高中课程形态共同维系社会优势阶层的权力再生产。
-> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 结合发展型国家人力规划，论述新加坡早期分流与资优英才培育对支撑国家工业化结构升级的制度逻辑。
+> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 结合发展型国家人力规划，论述新加坡早期分流与资优英才培育对支撑国家工业化结构升级的[[Institutional Logics|制度逻辑]]。
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 探讨小学教育改革中均等化口号与 GEP 等传统拔尖通道之间的结构性张力。

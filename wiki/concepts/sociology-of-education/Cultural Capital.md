@@ -8,7 +8,7 @@ aliases:
 summary: "Pierre Bourdieu 的核心概念，指个体通过家庭社会化与教育获得并在特定场域中具有交换价值的文化资源（具身化、客体化和制度化）。在大规模教育实证研究中常操作化为家庭藏书量等资源，实证表明其既直接提升学业表现，又通过培育批判性认识论信念间接促进高阶成就。"
 type: concept
 domain: "sociology-of-education"
-related_count: 70
+related_count: 72
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Epistemological Beliefs]]"
   - "[[Variable]]"
   - "[[Discourse]]"
+  - "[[Standardized Tests]]"
   - "[[School Leadership]]"
   - "[[Epoché]]"
   - "[[Task Structure]]"
@@ -55,6 +56,7 @@ related_concepts:
   - "[[English as a Medium of Instruction]]"
   - "[[International Schools]]"
   - "[[International Baccalaureate]]"
+  - "[[Cosmopolitanism]]"
   - "[[Cosmopolitan Cultural Capital]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -100,7 +102,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-08
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -265,7 +267,7 @@ updated: 2026-12-15
 > > - **[[Argument_Teng_2025_CE|Teng and Wang (2025)]]** 论证了小城市简化选拔机制下文化资本的边缘化与妥协。
 >
 > > [!axis] 公立学校通用技能标准化 vs 私立精英阶层文化资本垄断
-> > 围绕标准化测试与通用技能考核能否实质促进教育公平展开争论。
+> > 围绕[[Standardized Tests|标准化测试]]与通用技能考核能否实质促进教育公平展开争论。
 > > - **新自由主义绩效平等论** 主张以量化通用技能和最低标准兜底弱势学生基础能力，破除传统文化特权对选拔的垄断。
 > > - **制度社会学批判论（[[Argument_Munch_2014_TCR|Münch, 2014]]）** 指出公立学校在标准化测试重压下将课程退化为快餐式技能模块，而优势阶层通过购买私立精英教育垄断了高师生比的深层文化资本涵育，造成新的阶层隔离。
 
@@ -322,4 +324,4 @@ updated: 2026-12-15
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 揭示标准化技能规制如何迫使公立学校削减文化熏陶，导致深层文化资本退守至私立精英学校并加剧阶层隔离。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 分析新兴中产与全球定位孩子借[[English as a Medium of Instruction|英语授课]][[International Schools|国际学校]]积累跨国文化资本，以换取海外名校适应力与就业优势（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 76, 91–93]]）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 援引 Sriprakash et al. (2014) 并结合韩国女生在澳 IB 学校的经历，揭示[[International Baccalaureate|国际文凭]]课程向学生传递西方文化资本而边缘化非西方知识传统的倾向。
-> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 将世界主义界定为追求文化纯洁性的[[Cosmopolitan Cultural Capital|世界主义文化资本]]，揭示澳巴国际课程与双语私校对本地阶层及种族区隔的维系。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 将[[Cosmopolitanism|世界主义]]界定为追求文化纯洁性的[[Cosmopolitan Cultural Capital|世界主义文化资本]]，揭示澳巴国际课程与双语私校对本地阶层及种族区隔的维系。

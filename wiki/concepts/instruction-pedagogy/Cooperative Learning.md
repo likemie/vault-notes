@@ -7,7 +7,7 @@ aliases:
 summary: "以异质性小组为基本组织形式，依托积极互赖、面对面互动与个体责任协同促进学生学业成就、高阶思维与社会情感发展的社会建构主义教学范式；二阶元分析证实其对多维产出具有稳健促进效应（ES = 0.71），在高阶思维技能上的提升最为突出（ES = 0.76），并受具体技术与学科情境显著调节。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 73
+related_count: 77
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -67,6 +67,8 @@ related_concepts:
   - "[[Placemat]]"
   - "[[Cooperative, Competitive and Individualistic Learning]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Concept Mapping]]"
+  - "[[External Validity]]"
 related_theories:
   - "[[Three Basic Dimensions of Teaching Quality]]"
 related_methods:
@@ -95,7 +97,9 @@ related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
+  - "[[Argument_Hattie_1992_AJE]]"
   - "[[Argument_Hattie_2016_npjSL]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: draft
 created: 2026-08-24
@@ -374,5 +378,5 @@ updated: 2026-12-18
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 评估[[John Hattie|哈蒂]]研究中合作学习的显性效应量（$d = 0.41$–$0.59$）与隐性因子束作用，驳斥传统讲授复辟并重申五大心理学要素（pp. 78–88）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 125–127)]] — 确立合作学习在[[Three Basic Forms of Instruction|教学三种基本形式]]中的三分均等支柱地位，并拟定团队训练、互惠教学与档案袋学习等六项深层脚手架。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 将合作学习置于[[Surface and Deep Learning|深层学习]]巩固阶段，综合 18 项元分析（512 项研究、1,074 个效应量）测得平均效应量为 $d = 0.38$。
-> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 收录中国大陆博客与概念图辅助合作学习数学干预（Dai, 2011；ESSA 中等证据，$d = .61$），并指出该类单校两班准实验在外部效度与专职推广机构上的缺口。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 收录中国大陆博客与[[Concept Mapping|概念图]]辅助合作学习数学干预（Dai, 2011；ESSA 中等证据，$d = .61$），并指出该类单校两班准实验在[[External Validity|外部效度]]与专职推广机构上的缺口。
 

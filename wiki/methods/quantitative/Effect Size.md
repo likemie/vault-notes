@@ -6,7 +6,7 @@ summary: "比较不同干预或变量影响强度的标准化统计指标，被�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 123
+method_related_count: 126
 method_related_level: 12
 method_related_stars: "💎💎💎💎"
 method_related_color: "#dcfce7"
@@ -50,11 +50,13 @@ related_concepts:
   - "[[Public Value]]"
   - "[[Effective Factor Bundle]]"
   - "[[External Validity]]"
+  - "[[Standardized Tests]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Evaluation Research]]"
   - "[[Professional Learning Community]]"
   - "[[Direct Instruction]]"
   - "[[Critique of Effect Size]]"
+  - "[[Null Hypothesis]]"
   - "[[Selection Bias]]"
   - "[[Co-regulated Learning]]"
   - "[[Developer Effect]]"
@@ -119,6 +121,7 @@ related_arguments:
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Terhart_2011_JCS]]"
+  - "[[Argument_Hattie_1992_AJE]]"
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
@@ -285,7 +288,7 @@ updated: 2026-12-18
 > - **误用风险与[[Category Mistake|范畴错误]]批判** 
 >   1. **[[Epistemology|认识论]]与存在论范畴错误** 将学习简化为可见的即时效应量快照，混淆了短期测验表现与长周期终身心智成长，演化为[[Cognitive Capitalism|认知资本主义]]对教师与学生的数字规训（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 1–4, 10]]；[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）。
 >   2. **现状均值误读与处方化移植** 将高聚合效应量均值直接等同于既定教学发展潜能，或在缺乏本土检验与学科教学法转译的情况下当作直接操作配方照搬（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 123–124, 131]]）。
-> - **补救方式** 采用[[EEF Padlock Security Rating|挂锁安全评级]]与效应量双轨呈现（[[Education Endowment Foundation|EEF]]）；采用因果 [[Randomised Controlled Trials|RCT]] 经验分布与失败频率作为政策解释基准（[[Argument_Kraft_2023_ER|Kraft, 2023]]）；选用高[[External Validity|外部效度]]、对接国家统考的标准化测验（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]]）；严格执行[[Baseline Standardized Mean Difference|基线等效性]]筛查（$|d_{\text{baseline}}| \le 0.25$）；在课堂层面向行动—反思螺旋导入宏观均值作为待检验的工作假设（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 120, 131]]）。
+> - **补救方式** 采用[[EEF Padlock Security Rating|挂锁安全评级]]与效应量双轨呈现（[[Education Endowment Foundation|EEF]]）；采用因果 [[Randomised Controlled Trials|RCT]] 经验分布与失败频率作为政策解释基准（[[Argument_Kraft_2023_ER|Kraft, 2023]]）；选用高[[External Validity|外部效度]]、对接国家统考的[[Standardized Tests|标准化测验]]（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]]）；严格执行[[Baseline Standardized Mean Difference|基线等效性]]筛查（$|d_{\text{baseline}}| \le 0.25$）；在课堂层面向行动—反思螺旋导入宏观均值作为待检验的工作假设（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 120, 131]]）。
 
 > [!ref-table]- 参照基准与阈值
 > | 情境 | 参照值 | 来源 |
@@ -319,7 +322,7 @@ updated: 2026-12-18
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 采用 Hedges and Olkin (1985) 纠偏公式综合 134 项元分析确立 $d = 0.40$ 通用连续体基准，并以计算机教学（$d = 0.31$）阐释效应量与零假设检验的评价分歧。
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 采用 Hedges and Olkin (1985) 纠偏公式综合 134 项元分析确立 $d = 0.40$ 通用连续体基准，并以计算机教学（$d = 0.31$）阐释效应量与[[Null Hypothesis|零假设]]检验的评价分歧。
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 引述跨领域对比综述指出匹配实验报告的效应量通常大于随机实验（效应方向大多一致），论证随机实验控制[[Selection Bias|选择偏差]]的必要性（p. 17）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 厘清统计显著性与效应量 $d$ 的度量分野，借助科恩身高类比阐释正态分布位移，并指出 95% 教育因素呈正向效应的前提下 $d = 0.40$ 仅代表常规教学的自然基准（pp. 12–13）。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审视二阶元分析效应量分布，确立初中全学年常态成长基准（$d = 0.30 \sim 0.50$），并据此对比表层结构与深层互动变量的实质促学效能（pp. 25, 28, 35）。

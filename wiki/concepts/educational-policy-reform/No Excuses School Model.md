@@ -9,7 +9,7 @@ aliases:
 summary: "兴起于美国城市特许学校的高期望、严纪律与高结构直接讲授办学范式，拒绝将贫困或家庭劣势作为学业失败的借口，通过严明行为规范、延长有效教学时间与显性讲授显著提升弱势学生认知成绩。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Scaffolding]]"
   - "[[Critical Thinking]]"
   - "[[Variable]]"
+  - "[[Standardized Tests]]"
   - "[[School Autonomy]]"
 related_theories: []
 related_methods:
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -135,7 +136,7 @@ updated: 2026-12-13
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Sahlgren_2015_CPS\|Sahlgren (2015)]] | 波士顿与新奥尔良特许学校摇号录取的数万名内城学生 | 准实验随机摇号估计 | 数学与阅读标准化测验成绩 | 免借口特许学校学生学业表现系统性超越常规公立学校生源 | $p < 0.01$ | 证实严格纪律、高期望与直接讲授能够在短期内扭转弱势群体的学业劣势 |
+> | [[Argument_Sahlgren_2015_CPS\|Sahlgren (2015)]] | 波士顿与新奥尔良特许学校摇号录取的数万名内城学生 | 准实验随机摇号估计 | 数学与阅读[[Standardized Tests\|标准化测验]]成绩 | 免借口特许学校学生学业表现系统性超越常规公立学校生源 | $p < 0.01$ | 证实严格纪律、高期望与直接讲授能够在短期内扭转弱势群体的学业劣势 |
 > | [[Argument_Sahlgren_2015_CPS\|Sahlgren (2015)]] | 芬兰 20 世纪下半叶处于崛起期的全国初级与初中学校 | 历史时间序列与[[Classroom Observation\|课堂观察]]综合分析 | 教师主导讲授比例与全班练习占比 | 数理课堂保持超过三分之二时间的教师讲授与全班规范自习 | — | 表明芬兰早期高均值学业奇迹同样建立在与免借口范式相通的传统权威与显性讲授之上 |
 
 ---

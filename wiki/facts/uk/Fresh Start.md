@@ -9,7 +9,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Scaling Up]]"
   - "[[Positivism]]"
+  - "[[Standardized Tests]]"
   - "[[Empiricism]]"
   - "[[Causality]]"
   - "[[Face Validity]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -73,7 +74,7 @@ updated: 2026-12-08
 > > [!axis] “什么有效”经验测量 vs 因果机制与基线审计
 > > 围绕 Fresh Start 试验报告是否提供了可靠的循证依据，以及教育干预评估应否追问读写困难的深层成因。
 > >
-> > - **[[Positivism|实证主义]]效果测量路径** 聚焦于干预组与对照组在标准化测验上的平均效应量（$+0.24$ SD）报告，服务于工具包快速评级与推广筛选。
+> > - **[[Positivism|实证主义]]效果测量路径** 聚焦于干预组与对照组在[[Standardized Tests|标准化测验]]上的平均效应量（$+0.24$ SD）报告，服务于工具包快速评级与推广筛选。
 > > - **批判实在论审计视角（[[Argument_Wrigley_2018_BERJ|Wrigley, 2018, p. 5]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019, p. 117]]）** 揭示前测失衡制造了虚假统计增益，并批评仅问“是否有效”而忽视阅读困难成因及教师/学生能动机制的[[Empiricism|经验主义]]盲区。
 
 ---

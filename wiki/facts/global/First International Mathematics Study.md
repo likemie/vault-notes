@@ -11,9 +11,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 27
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "1964–1967"
 initiator_organization: "International Association for the Evaluation of Educational Achievement"
@@ -34,8 +34,10 @@ related_concepts:
   - "[[Socioeconomic Status]]"
   - "[[Paradigm]]"
   - "[[Transnational Education]]"
+  - "[[Standardized Tests]]"
   - "[[Variable]]"
   - "[[Homework]]"
+  - "[[College Retention]]"
   - "[[Causality]]"
 related_theories: []
 related_methods:
@@ -47,6 +49,7 @@ related_persons:
 related_facts:
   - "[[IEA]]"
   - "[[UNESCO]]"
+  - "[[Ford Foundation]]"
   - "[[FocusMath]]"
   - "[[Second International Mathematics Study]]"
   - "[[TIMSS]]"
@@ -62,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-06
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -72,7 +75,7 @@ updated: 2026-12-13
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 1961 年启动方案论证与跨国预试，1964 至 1965 年全面实测，1967 年由约翰·威利父子出版公司（John Wiley & Sons）正式出版两卷本总结报告。
-> - **发起方与资助机制** 由设在[[UNESCO|联合国教科文组织]]教育研究所（UNESCO Institute for Education, 汉堡）的 IEA 国际科研网络发起，受美国福特基金会（Ford Foundation）及各参测国国家教育部专项财政拨款资助。
+> - **发起方与资助机制** 由设在[[UNESCO|联合国教科文组织]]教育研究所（UNESCO Institute for Education, 汉堡）的 IEA 国际科研网络发起，受美国[[Ford Foundation|福特基金会]]（Ford Foundation）及各参测国国家教育部专项财政拨款资助。
 > - **覆盖范围与对象** 涵盖全球 12 个发达工业化国家（澳大利亚、比利时、英国／英格兰与苏格兰、芬兰、法国、联邦德国、以色列、日本、荷兰、瑞典、美国），覆盖 5,300 余所学校与 133,000 余名中小学生。
 > - **核心问题导向** 打破传统比较教育依赖非实证[[Document|文献]]描述的局限，探索不同入学年龄、中学早期分流与教学时间对初中与高中毕业班学生数学素养的真实因果关联。
 
@@ -95,7 +98,7 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 项目推进历程
-> - **1959–1961 — 概念构想与小规模先导试验期** 汇聚 12 国心理测量学家与教育学者，在汉堡开展涵盖数学、科学与阅读的先导探索，确认跨国标准化测试的技术可行性。
+> - **1959–1961 — 概念构想与小规模先导试验期** 汇聚 12 国心理测量学家与教育学者，在汉堡开展涵盖数学、科学与阅读的先导探索，确认跨国[[Standardized Tests|标准化测试]]的技术可行性。
 > - **1962–1965 — 工具研制与跨国实地施测期** 最终[[FocusMath|聚焦数学]]学科，编制跨语言等值试卷并完成 12 国 13 万余名学生的抽样调查与机读卡数据采集。
 > - **1966–1967 — 数据清洗与成果出版** 完成首批国际比较数据清理，胡森正式出版两卷本里程碑报告《国际数学成就比较研究》（*International Study of Achievement in Mathematics: A Comparison of Twelve Countries*）。
 > - **1980年代至今 — 长周期跨期刻度基准确立** 随着[[Second International Mathematics Study|第二届国际数学研究]]（SIMS）与后续 [[TIMSS]]、[[PISA]] 的推行，FIMS 数据被计量经济学者（如 Altinok et al., 2014）统一换算为半个世纪跨国学业演进的原始历史零点。
@@ -131,7 +134,7 @@ updated: 2026-12-13
 > > - **批评观点** 各国数学课程安排进度不一，测验题目对未教授特定知识点的国家学生构成系统性惩罚。
 > > - **回应辩护** 研究团队专门引入 OTL 指标并在分析中作为控制[[Variable|变量]]，发现即便在控制学习机会后，学校教学效率与课后[[Homework|作业]]量仍具备显著独立效应。
 >
-> > [!axis] 高中保留率对样本代表性的扭曲
+> > [!axis] 高中[[College Retention|保留率]]对样本代表性的扭曲
 > > 各国高中毕业年级学生占同龄人口的比例差异悬殊（美国高达 70% 以上，德英等国不足 20%），直接比较高中毕业班平均分存在严重的选择偏误。
 > >
 > > - **处理方案** 后续计量研究主要依赖 13 岁初中适龄组（接近 100% 入学率）进行跨国[[Causality|因果推断]]。

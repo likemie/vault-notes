@@ -11,10 +11,10 @@ aliases:
 summary: "学习者在课堂教学过程中实际专注投入于教师所提供学习活动的时间总量或比例。作为有效教学与学业成就的基础性前置条件，它反映了潜在教学机会向实质学习经历的转化效率；在世界银行Teach等工具中，通过瞬时定格快照操作化为教师提供学习活动与学生在轨人数的客观状态判定，但实证研究一致表明单纯增加在轨时间若缺乏高推论教学质量支撑，无法自发带来深层认知与社会情感技能发展。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 31
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/pedagogy
   - theme/classroom-observation
@@ -36,7 +36,11 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Effective Teaching]]"
   - "[[Critical Thinking]]"
+  - "[[Direct Instruction]]"
+  - "[[Teacher Clarity]]"
+  - "[[Cognitive Activation]]"
   - "[[Cooperative Learning]]"
+  - "[[Visible Learning]]"
   - "[[Teacher as Activator]]"
   - "[[Document]]"
   - "[[Reliability]]"
@@ -44,15 +48,20 @@ related_concepts:
   - "[[Class Size]]"
   - "[[Predictive Validity]]"
   - "[[Dependent Variable]]"
+  - "[[Task Structure]]"
+  - "[[Construct]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
+  - "[[Three Basic Dimensions of Teaching Quality]]"
 related_methods:
   - "[[Classroom Observation]]"
+  - "[[Meta-meta-analysis]]"
   - "[[Standard Error]]"
 related_instruments:
   - "[[Stallings Classroom Observation System]]"
 related_persons:
   - "[[Olaf Köller]]"
+  - "[[John Hattie]]"
   - "[[David Berliner]]"
 related_facts:
   - "[[World Bank]]"
@@ -63,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-15
-updated: 2026-12-05
+updated: 2026-12-18
 ---
 
 > [!def] Time on Task
@@ -158,13 +167,13 @@ updated: 2026-12-05
 > 剖析教学活动切换、指令下达与事务处理对学生注意力连续性的冲击机理。
 
 > [!claim] [[Olaf Köller|Köller, O.]]
-> **在任务时间作为有效班级管理基准的实证效应** 奥拉夫·克勒在审读二阶元分析时指出，在任务时间（Time on Task）对学业具有稳健的正向促学效应，紧随直接教学与干扰预防之后。克勒强调，提高在任务时间的核心在于教师在课堂运行中将纯粹的行政管理与组织事务最大程度外置或精简，确保有限课时高密度聚焦于学科实质性认知加工。在教学质量三大基准维度中，在任务时间与教学清晰度、干扰预防共同构成了有效班级管理（Klassenführung）的核心支柱，为深层认知激活提供不可或缺的时间容器。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 31, 35)]]
+> **在任务时间作为有效班级管理基准的实证效应** 奥拉夫·克勒在审读[[Meta-meta-analysis|二阶元分析]]时指出，在任务时间（Time on Task）对学业具有稳健的正向促学效应，紧随[[Direct Instruction|直接教学]]与干扰预防之后。克勒强调，提高在任务时间的核心在于教师在课堂运行中将纯粹的行政管理与组织事务最大程度外置或精简，确保有限课时高密度聚焦于学科实质性认知加工。在[[Three Basic Dimensions of Teaching Quality|教学质量三大基准维度]]中，在任务时间与[[Teacher Clarity|教学清晰度]]、干扰预防共同构成了有效班级管理（Klassenführung）的核心支柱，为深层[[Cognitive Activation|认知激活]]提供不可或缺的时间容器。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 31, 35)]]
 
 > [!claim] [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]]
 > **活动切换与事务交叠的时间损耗机制** 发展中国家基础教育课堂中大量时间耗散于无序的课时过渡与行政事务。在任务在轨时间规程中，活动过渡只有在教师向绝大多数学生提供下一项明确学习活动时方告结束；若教师指令模糊或材料准备脱节，过渡期拖延将引发大面积隐性离轨。同时，当教师在课堂中并发处理点名、翻阅教案或批改[[Homework|作业]]等事务时，唯有通过事先设计结构化的学生自主/小组任务，才能阻断行政行为对学生在轨注意力的分散侵蚀。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 41–42)]]
 
 > [!claim] Kremers, T.
-> **紧凑时限与清晰结构保障[[Cooperative Learning|合作学习]]中的有效时间利用** 克雷默斯梳理哈蒂《可见的学习》对[[Teacher as Activator|激活型教师]]的界定指出，决定学生实际收获的关键因素之一在于教师能够有结构、有纪律、紧扣学科地组织课堂并高效利用学习时间；在合作学习任务中设定清晰的工作结构以及“紧凑而切合实际的时间限制”（knappe, aber realistische Zeitvorgaben），能够减少小组空转并促成高密度的有效在轨学习时间。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 87)]]
+> **紧凑时限与清晰结构保障[[Cooperative Learning|合作学习]]中的有效时间利用** 克雷默斯梳理[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》对[[Teacher as Activator|激活型教师]]的界定指出，决定学生实际收获的关键因素之一在于教师能够有结构、有纪律、紧扣学科地组织课堂并高效利用学习时间；在合作学习任务中设定清晰的工作结构以及“紧凑而切合实际的时间限制”（knappe, aber realistische Zeitvorgaben），能够减少小组空转并促成高密度的有效在轨学习时间。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 87)]]
 
 ---
 
@@ -183,7 +192,7 @@ updated: 2026-12-05
 > [!dev-timeline] 概念演变
 > - **1963 — 学校学习时间模型提出** 约翰·卡罗尔（John Carroll）提出学校学习模型，指出学习程度是学生实际花费的时间（Time Spent）与掌握该任务所需时间（Time Needed）的函数比值，将时间利用引入学习科学核心。
 > - **1975–1980 — 课堂微观时间实证测量** 简·斯托林斯（Jane Stallings）开发[[Stallings Classroom Observation System|斯托林斯课堂观察系统]]，采用连续时段编码测量教师教学时间与互动类型，开启大规模实地在轨时间计量先河。
-> - **1990 — 学业学习时间（ALT）分层成熟** [[David Berliner|戴维·伯利纳]]（David Berliner）系统提出学业学习时间理论，严格区分分配时间、教学时间、在轨时间与成功学业学习时间，确立时间四层递进漏斗模型。
+> - **1990 — 学业学习时间（ALT）分层成熟** 戴维·伯利纳（[[David Berliner]]）系统提出学业学习时间理论，严格区分分配时间、教学时间、在轨时间与成功学业学习时间，确立时间四层递进漏斗模型。
 > - **2019 — 全球中低收入国家标准化双轨融合** [[World Bank|世界银行]]发布 Teach [[Classroom Observation|课堂观察]]系统，将任务在轨时间与高推论行为量规分离并重，确立基于 1–10 秒瞬时定格快照的低推论抽样技术，成为全球南方教育质量监测的标准度量衡。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 2–5)]]
 
 ---
@@ -252,9 +261,9 @@ updated: 2026-12-05
 > |---|---|---|
 > | [[Classroom Management]] | 概念 | 上位机制，通过预防干扰、紧凑计时与顺畅过渡保障学生在轨学习时间。 |
 > | [[Effective Teaching]] | 概念 | 核心维度，构成学习机会转化为实质认知加工的基础门槛。 |
-> | [[Cooperative Learning]] | 概念 | 实践情境，依托清晰任务结构与紧凑时间限制实现合作时间高效利用。 |
-> | [[Teacher as Activator]] | 概念 | 教师角色，以结构化、有纪律意识的方式把控学习时间并激活学生投入。 |
-> | [[Student Engagement]] | 概念 | 上位构念，覆盖行为投入之外的深层认知投入与情感投入。 |
+> | [[Cooperative Learning]] | 概念 | 实践情境，依托清晰[[Task Structure\|任务结构]]与紧凑时间限制实现合作时间高效利用。 |
+> | [[Teacher as Activator]] | 概念 | 教师角色，以结构化、有纪律意识的方式把控学习时间并激活[[Student Engagement\|学生投入]]。 |
+> | [[Student Engagement]] | 概念 | 上位[[Construct\|构念]]，覆盖行为投入之外的深层认知投入与情感投入。 |
 > | [[Classroom Observation]] | 方法 | 测量手段，借瞬时定格快照客观捕捉教师供学与学生在轨人数比例。 |
 > | [[Stallings Classroom Observation System]] | 工具 | 经典时间编码观察系统，测量教师教学时间分配与互动模式。 |
 > | [[Olaf Köller]] | 人物 | 论证在任务时间为德国班级管理质量维度核心支柱。 |
@@ -263,6 +272,6 @@ updated: 2026-12-05
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — 确立任务在轨时间的定格快照[[Operationalization|操作化]]规程，证实其作为基础支柱对学生学业增益的联合预测力。
-> - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 梳理在任务时间作为班级管理基准维度的二阶元分析效应并强调精简行政事务（pp. 31, 35）。
+> - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 梳理在任务时间作为班级管理基准维度的[[Meta-meta-analysis|二阶元分析]]效应并强调精简行政事务（pp. 31, 35）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 阐明激活型教师在[[Cooperative Learning|合作学习]]中凭借清晰结构与紧凑切合实际的时间限制促成有效学习时间利用（p. 87）。
 

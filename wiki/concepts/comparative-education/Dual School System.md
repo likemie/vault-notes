@@ -12,7 +12,7 @@ aliases:
 summary: "19世纪在欧洲大陆确立的阶级分选式教育制度，由面向平民大众的初等终点性轨道与面向大资产阶级和统治精英的中等文理学术轨道构成，形成阶层固化与教育特权再生产的二元学制格局"
 type: concept
 domain: "comparative-education"
-related_count: 44
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Social Class]]"
   - "[[Tracking]]"
   - "[[Conatus]]"
+  - "[[Standardized Tests]]"
   - "[[Competitiveness]]"
   - "[[Normal School]]"
   - "[[Paradigm]]"
@@ -54,6 +55,7 @@ related_persons:
   - "[[Andreas Kazamias]]"
   - "[[Liliana Esther Olmos]]"
   - "[[Carlos Alberto Torres]]"
+  - "[[Marcel Mauss]]"
   - "[[Johann Wilhelm Süvern]]"
   - "[[Calvin Stowe]]"
   - "[[Henry Barnard]]"
@@ -77,7 +79,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -113,7 +115,7 @@ updated: 2026-12-14
 > | 维度 | 双轨学制（Dual School System） | 单轨学制（[[Common School Movement\|Common School System]]） | 校内分轨制（[[Tracking]]） |
 > |---|---|---|---|
 > | **历史发轫** | 19 世纪欧陆立宪君主国（法、德、英） | 19 世纪北美自由共和政体（美） | 20 世纪下半叶欧美现代[[Gesamtschule\|综合中学]] |
-> | **招[[Conatus\|生机]]制** | **出生阶级身份决定**，平民入初小，精英入预备班 | **社区地缘普遍准入**，不分阶层混合入学 | **标准化测试与学科学力分类** |
+> | **招[[Conatus\|生机]]制** | **出生阶级身份决定**，平民入初小，精英入预备班 | **社区地缘普遍准入**，不分阶层混合入学 | **[[Standardized Tests\|标准化测试]]与学科学力分类** |
 > | **升学接口** | **初等轨绝不通往大学**，中等轨直通高等教育 | **垂直贯通**（小学 ➔ 中学 ➔ 大学） | 共享同一高中毕业文凭，但分化升学[[Competitiveness\|竞争力]] |
 > | **课程哲学** | 初等轨重 3Rs 与道德安抚；中等轨重古典[[Culture Générale\|普通文化]] | 统一公民基础知识、无宗派道德与实用民主素养 | 分化为荣誉学术课程、普通课程与职业技术课程 |
 > | **核心社会功能** | 维系资产阶级与贵族统治秩序，防范阶层流动失序 | 熔铸统一的爱国公民认同，促进代际平等流动 | 适应多样化学术需求，但隐性再生产家庭资本优势 |
@@ -188,7 +190,7 @@ updated: 2026-12-14
 > **依附性资本积累与外围双轨制** 揭示第三世界[[Conditioned State Theory|受限国家]]在跨国资本与本土寡头联盟支配下，如何形成公私分立、阶层隔离且资源极度失衡的双轨教育体系。
 
 > [!claim] [[Liliana Esther Olmos|Olmos, L. E.]] and [[Carlos Alberto Torres|Torres, C. A.]]
-> **外围资本主义国家的双轨教育分选与合法化补偿** 奥尔莫斯与托雷斯指出，在第三世界外围资本主义国家中，教育系统的扩张是演化出了结构性的双轨系统：富裕阶层与特权精英垄断优质私立教育与公立高等教育资源，而下层劳工与边缘群体则被限制在资源匮乏、质量低劣的初等与职业公立轨道中，有别于普惠性的民主化过程；国家通过非生产性的教育膨胀向大众提供边际文凭，行使[[Compensatory Legitimation|补偿性合法化]]职能，掩盖外围资本积累体制内在的依附性与分配危机。[[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009, pp. 81–82)]]
+> **外围资本主义国家的双轨教育分选与合法化补偿** 奥尔[[Marcel Mauss|莫斯]]与托雷斯指出，在第三世界外围资本主义国家中，教育系统的扩张是演化出了结构性的双轨系统：富裕阶层与特权精英垄断优质私立教育与公立高等教育资源，而下层劳工与边缘群体则被限制在资源匮乏、质量低劣的初等与职业公立轨道中，有别于普惠性的民主化过程；国家通过非生产性的教育膨胀向大众提供边际文凭，行使[[Compensatory Legitimation|补偿性合法化]]职能，掩盖外围资本积累体制内在的依附性与分配危机。[[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009, pp. 81–82)]]
 
 ---
 

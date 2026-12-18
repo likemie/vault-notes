@@ -12,9 +12,9 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
 issuing_organization: "中共中央; 中华人民共和国国务院"
 tags:
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Informationalization]]"
   - "[[Cooperative Education]]"
   - "[[Nation Branding]]"
+  - "[[Standardized Tests]]"
 related_theories: []
 related_methods:
   - "[[Meta-meta-analysis]]"
@@ -169,4 +170,4 @@ updated: 2026-12-18
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 考证《中国教育现代化 2035》作为中国高等教育由生源输出国转向国际教育枢纽的上位国家纲领，实证分析其对长三角、大湾区与海南自贸港三大教育枢纽建设的优先赋权与机制驱动作用（pp. 2, 3）。
-> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 围绕该规划“先试点、再系统推进”的改革路径，对比中美数学教育技术干预证据质量，指出中国落地该路径需补齐实验评估与标准化测验短板。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 围绕该规划“先试点、再系统推进”的改革路径，对比中美数学教育技术干预证据质量，指出中国落地该路径需补齐实验评估与[[Standardized Tests|标准化测验]]短板。

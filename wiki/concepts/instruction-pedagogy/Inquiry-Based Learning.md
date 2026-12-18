@@ -10,7 +10,7 @@ aliases:
 summary: "以学习者自主生成新知、依托经验证据推论、行使认识能动性并参与共同体批判协商为核心的教学取向，在适切支架与指导协同下对促进概念理解与远迁移显著优于单一直接讲授"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 93
+related_count: 96
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -107,6 +107,8 @@ related_facts:
   - "[[Students and Teachers Accessing Tomorrow]]"
   - "[[TIMSS]]"
   - "[[Web-based Inquiry Science Environment]]"
+  - "[[eMINTS]]"
+  - "[[Every Student Succeeds Act]]"
 related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Lazonder_2016_RER]]"
@@ -121,6 +123,7 @@ related_arguments:
   - "[[Argument_Zhang_2022_SE]]"
   - "[[Argument_Zhang_2022_EPR]]"
   - "[[Argument_Hattie_2016_npjSL]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-09-20
@@ -374,5 +377,5 @@ updated: 2026-12-18
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，报告探究学习二阶效应量 $d = 0.33$，指出其激发好奇心与质疑精神的优势，以及缺乏先备知识支持时事实知识建构的局限性（pp. 31, 33–34）。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 基于美国巴尔的摩郡公立学校 STAT 技术整合项目五年 1,162 次[[Classroom Observation|课堂观察]]，发现探究式学习与项目式学习出现频率偏低，提出州与学区课程标准覆盖要求对高耗时高阶策略构成实践上限（pp. 118–119）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 报告探究式教学平均效应量为 $d = 0.31$，指出此类高阶策略须待学生建立充分的表层知识结构后方能有效发挥作用。
-> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在 2010 年后中美教育技术数学干预分级中，收录美国 eMINTS 探究式专业发展项目（ESSA 强证据，$d = .15$）与中国大陆计算机辅助探究学习（ESSA 中等证据，$d = .44$）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在 2010 年后中美教育技术数学干预分级中，收录美国 [[eMINTS]] 探究式专业发展项目（[[Every Student Succeeds Act|ESSA]] 强证据，$d = .15$）与中国大陆计算机辅助探究学习（ESSA 中等证据，$d = .44$）。
 

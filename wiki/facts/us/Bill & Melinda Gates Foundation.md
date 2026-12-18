@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 30
+fact_related_count: 31
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Halo Effect]]"
   - "[[Critical Pedagogy]]"
   - "[[Technical Rationality]]"
+  - "[[Standardized Tests]]"
 related_theories: []
 related_methods:
   - "[[Analytic Framework]]"
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -143,7 +144,7 @@ updated: 2026-12-08
 > > - **基金会立场** 强调慈善资本属于催化性风险投资，旨在分担公共部门在早期探索中的财政与政治风险，为弱势学生提供高质量学术标准保护。
 >
 > > [!axis] 自上而下[[Technical Rationality|技术理性]]与基层教育生态的反弹
-> > 基金会早期的改革策略过度偏重标准化测验指标与高利害问责，低估了公立学校一线教学的复杂情境。
+> > 基金会早期的改革策略过度偏重[[Standardized Tests|标准化测验]]指标与高利害问责，低估了公立学校一线教学的复杂情境。
 > >
 > > - **教师与学区反弹** 基层教师工会与家长团体强烈抗议高频统考和将评估结果与教师解聘挂钩的做法，引发跨党派的抵制统考浪潮。
 > > - **战略调适** 促使基金会逐步回撤激进问责主张，转向高质量本土教材供给与多边资助协同。

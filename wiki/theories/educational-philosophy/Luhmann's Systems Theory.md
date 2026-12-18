@@ -8,7 +8,7 @@ aliases:
 summary: "将社会理解为由自创生沟通构成的功能分化系统，严格区分社会系统与个体心理系统，以操作封闭、系统结构联结与盲点机制揭示观察界限与自适应生态演化。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 38
+theory_related_count: 39
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Professional Judgment]]"
+  - "[[Standardized Tests]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Discourse]]"
   - "[[Research Question]]"
@@ -63,7 +64,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 （[[Niklas Luhmann|卢曼]]系统理论）
@@ -151,7 +152,7 @@ updated: 2026-12-15
 > 观察的本质是确立一项区分并指出区分的其中一侧。观察者在运用该区分进行视见的瞬间，必然无法在同一时刻观察到该区分本身的局限；看到某物的先决条件正是确立何者为“不可见”。一阶观察将观察结果等同于客观现实；二阶观察能够识别一阶观察的盲点，但自身在划定新区分时必然伴随属于自己的二阶盲点。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 10)]]
 
 > [!example|notitle]
-> 可见学习研究依据“可见效应量/不可见过程”的二元区分展开测量，能够识别标准化测验分数的变动，却必然遗漏师生之间的存在性信任、无意识熏陶与长期人格教化，并对其自身框架的排除效应缺乏自觉。
+> 可见学习研究依据“可见效应量/不可见过程”的二元区分展开测量，能够识别[[Standardized Tests|标准化测验]]分数的变动，却必然遗漏师生之间的存在性信任、无意识熏陶与长期人格教化，并对其自身框架的排除效应缺乏自觉。
 
 > [!theory-proposition] 命题四｜教育治理与[[Knowledge Mobilisation|知识动员]]遵循复杂自适应生态的自组织演化机制
 > 现代社会的高度功能分化确立了子系统之间的平行关系：科学系统依据“真/假”代码运转，政治系统依据“权力/合法性”代码运转，教育系统依据“可教/不可教”代码运转，没有任何单个子系统能够单向度指挥其他子系统。整体教育生态的行为源于各行动者在多层级反馈回路中的自发[[Emergence|涌现]]，超越了机械的自上而下工程操纵。[[Argument_Torres_2022_KMModels|(Torres, 2022b, pp. 35–37)]]

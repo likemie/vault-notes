@@ -12,7 +12,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -35,8 +35,10 @@ related_concepts:
   - "[[Communities of Practice]]"
   - "[[Social-Emotional Learning]]"
   - "[[Document]]"
+  - "[[Verschulung]]"
   - "[[Alienation]]"
   - "[[Heterogeneity]]"
+  - "[[Standardized Tests]]"
   - "[[Recontextualization]]"
   - "[[OECD-fication]]"
 related_theories:
@@ -56,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-01
+updated: 2026-12-18
 ---
 
 ---
@@ -128,7 +130,7 @@ updated: 2026-12-01
 
 > [!debates] 核心争议
 >
-> > [!axis] 学校化倾向与童年生态工具主义[[Alienation|异化]]
+> > [!axis] [[Verschulung|学校化]]倾向与童年生态工具主义[[Alienation|异化]]
 > > 批判学者指责项目将学前教育视为初等教育的备战工坊，过早植入学业竞争与绩效评估。
 > >
 > > - **批判学者** 指出 Starting Strong 系列在人力资本理论主导下，倾向于将早期幼儿阶段工具化为未来劳动力竞争力的预备期，加剧了幼儿园“小学化”（Schoolification）倾向，压缩了自由游戏与自然成长的空间。
@@ -140,7 +142,7 @@ updated: 2026-12-01
 > > - **文化学派研究者** 强调各国的家庭育儿观念、亲子纽带与社区支持体系存在深层文化[[Heterogeneity|异质性]]，机械照搬基于西方核心家庭模式的工具箱容易引发制度水土不服。
 
 > [!lessons] 经验教训与启示
-> - **警惕标准化测验过早下沉** 早期教育的核心在于营造安全包容的环境与优质的师幼互动，必须防范将高利害绩效问责盲目延伸至幼儿阶段。
+> - **警惕[[Standardized Tests|标准化测验]]过早下沉** 早期教育的核心在于营造安全包容的环境与优质的师幼互动，必须防范将高利害绩效问责盲目延伸至幼儿阶段。
 > - **平衡普适框架与本土文化适应** 国际组织推介的最佳实践工具箱必须为各国保留本土转译与[[Recontextualization|再语境化]]的弹性空间。
 
 ---

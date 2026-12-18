@@ -7,7 +7,7 @@ title: "Argument_Bouckaert_2023_OECD"
 argument_key: "Argument_Bouckaert_2023_OECD"
 argument_display_title: "The assessment of students' creative and critical thinking skills in higher education across OECD countries: A review of policies and related practices (OECD Education Working Papers No"
 argument_kind: "report"
-argument_related_count: 124
+argument_related_count: 125
 argument_related_level: 12
 argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
@@ -63,6 +63,7 @@ related_concepts:
   - "[[Domain Specificity]]"
   - "[[Ecological Validity]]"
   - "[[Reliability]]"
+  - "[[Standardized Tests]]"
   - "[[Student Engagement]]"
   - "[[Learning Analytics]]"
   - "[[Normal School]]"
@@ -165,7 +166,7 @@ sources:
 issuing_organization: "[[OECD]]"
 status: draft
 created: 2026-08-26
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 ---
 
@@ -323,7 +324,7 @@ updated: 2026-12-12
 >   - **制度背景与转译** 意大利国家大学与科研评估署（Agenzia Nazionale di Valutazione del Sistema Universitario e della Ricerca, ANVUR）探索国家级本科质量监测，与[[Council for Aid to Education\|美国援助教育理事会]]（Council for Aid to Education, CAE）深度合作，将大学学习评估（[[Collegiate Learning Assessment\|CLA+]]）系统翻译与文化本土化为意大利大学生素养测验（Test sulle Competenze, TECO）。
 >   - **实证检验** 2015 年在全意 23 所大学对 6,000 多名本科生实施全真施测，成功验证了在欧洲大陆大学语境下运用真实文档库情境化表现任务（Performance Tasks）测量批判性思维与书面沟通的[[Ecological Validity\|生态效度]]与测量[[Reliability\|信度]]。（p. 17）
 > - **英国[[Higher Education Funding Council for England\|英格兰高等教育拨款委员会]]学习增益项目（Higher Education Funding Council for England, HEFCE Learning Gain Project, 2014–2018）：纵向队列增益追踪**
->   - **资金与协作规模** [[Higher Education Funding Council for England\|英格兰高等教育拨款委员会]]（HEFCE）注资 400 万英镑设立国家专项，联合全英 70 多所高校开展 13 个试点项目，探索标准化测试、纵向学业增益、[[Student Engagement\|学生投入]]与[[Learning Analytics\|学习分析]]大数据的多元路径。
+>   - **资金与协作规模** [[Higher Education Funding Council for England\|英格兰高等教育拨款委员会]]（HEFCE）注资 400 万英镑设立国家专项，联合全英 70 多所高校开展 13 个试点项目，探索[[Standardized Tests|标准化测试]]、纵向学业增益、[[Student Engagement\|学生投入]]与[[Learning Analytics\|学习分析]]大数据的多元路径。
 >   - **增益机制探索** 其中两个项目重点将 CLA+ 适配至英国高教语境，开展大一入学至大三毕业的纵向队列追踪，精确绘制了批判性思维在本科阶段的增长轨迹，有力推动了参与高校对日常考核中缺乏高阶思维任务的制度反思。（pp. 17–18）
 > - **美国州际新教师评估与支持联盟（[[InTASC Standards\|InTASC]]）与[[Educational Testing Service\|美国教育考试服务中心]]（ETS）教师[[Test of Teaching Knowledge\|教学知识测验]]（Test of Teaching Knowledge, TTK）：生成性情境执业评估**
 >   - **跨州政策联盟** 美国各[[Council of Chief State School Officers|州首席教育官理事会]]（Council of Chief State School Officers, CCSSO）下属州际新教师评估与支持联盟（InTASC）联合 15 个州教育厅与[[Educational Testing Service\|美国教育考试服务中心]]（Educational Testing Service, ETS）联合研制。

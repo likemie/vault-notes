@@ -9,7 +9,7 @@ aliases:
 summary: "由国家或地方政府授权的外部独立机构对学校教育教学质量、管理运行与合规状态开展现场审查、评级发布与行政问责的制度化规制机制"
 type: concept
 domain: "educational-policy-reform"
-related_count: 71
+related_count: 72
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Test-Based Accountability]]"
   - "[[Self-control]]"
+  - "[[Standardized Tests]]"
   - "[[Automaticity]]"
   - "[[School Leadership]]"
   - "[[Dialogue in Education]]"
@@ -100,7 +101,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-11
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -119,7 +120,7 @@ updated: 2026-12-12
 > *Michael Gove reported that systems without accountability ‘often underperform’, and then went on to explain that this: ‘… is why we have sharpened OFSTED inspections, recruited more outstanding serving teachers to inspect schools and demanded that underperforming schools improve far faster.’ There was no mention of school inspection in the OECD report, which favours [[Self-control\|self-regulation]] among groups of teachers rather than punitive accountability from external bodies. Words like ‘demanded’, ‘sharpened’ and ‘underperforming’ do not align with Schleicher’s priorities... which associated accountability by ‘authorities’ with the ‘old bureaucratic system’.*
 
 > [!boundary]- 概念边界
-> - 不等于 **基于测试的问责（[[Test-Based Accountability]]）** — 后者纯粹依赖统一标准化测验分数实施算法化远程监控；前者则依托专业督学开展质性实地走访、[[Classroom Observation|课堂观察]]与质询，给出定性等级报告。
+> - 不等于 **基于测试的问责（[[Test-Based Accountability]]）** — 后者纯粹依赖统一[[Standardized Tests|标准化测验]]分数实施算法化远程监控；前者则依托专业督学开展质性实地走访、[[Classroom Observation|课堂观察]]与质询，给出定性等级报告。
 > - 不等于 **校本自我评估（School Self-Evaluation, SSE）** — 外部督导由政府外部机构实施，注重公信力、横向可比性与合规问责；校本自评由一线教职员工内部主导，侧重形成性反思与内生改进。
 > - 不适用于 **微观课堂教学行为的自动纠偏** — 外部督导虽能发现办学短板，但诊断结果向单校教学行动的转化呈非线性特征，无法直接作为微观教学改进的[[Automaticity|自动化]]保障。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9, 11–12)]]
 

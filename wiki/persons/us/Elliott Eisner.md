@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 28
+person_related_count: 29
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Creativity]]"
   - "[[Positivism]]"
+  - "[[Standardized Tests]]"
   - "[[Ecological Validity]]"
   - "[[Hidden Curriculum]]"
   - "[[Null Curriculum]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-10-16"
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -80,7 +81,7 @@ updated: 2026-12-17
 > [!timeline] 生平与职涯
 > - **1950–1960 年代** 在芝加哥大学师从本杰明·布卢姆（Benjamin Bloom）与约瑟夫·施瓦布（Joseph Schwab），深受芝加哥学派人文课程传统熏陶。
 > - **1965 年** 加盟斯坦福大学教育学院，开创艺术教育与质性课程研究方向。
-> - **1970–1980 年代** 针对全美盛行的行为目标模式与[[Positivism|实证主义]]标准化测验垄断，系统构想教育鉴赏与批评[[Qualitative Research|质性研究]][[Paradigm|范式]]，发表代表作《教学的艺术与工艺》（Eisner, 1983）。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 35)]]
+> - **1970–1980 年代** 针对全美盛行的行为目标模式与[[Positivism|实证主义]][[Standardized Tests|标准化测验]]垄断，系统构想教育鉴赏与批评[[Qualitative Research|质性研究]][[Paradigm|范式]]，发表代表作《教学的艺术与工艺》（Eisner, 1983）。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 35)]]
 > - **1992–1993 年** 当选美国教育研究协会（[[American Educational Research Association|AERA]]）主席，推动质性[[Narrative Research|叙事探究]]、艺术本位研究（Arts-Based Research）与批判质性方法进入主流学术殿堂。
 > - **2000 年代至今** 其反思实验室控制范式、强调[[Ecological Validity|生态效度]]的经典论述被广泛用于批判《可见学习》等[[Meta-meta-analysis|二阶元分析]]还原主义。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 35–36)]]
 

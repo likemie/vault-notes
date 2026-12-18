@@ -7,7 +7,7 @@ aliases:
 summary: "在规划、实施或调整政策、项目与服务前系统咨询最佳可用研究证据的审议过程，强调通过六大因果机制改变决策者行为与心理状态的系统框架。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 40
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Literature Search]]"
   - "[[Professional Learning Community]]"
+  - "[[Standardized Tests]]"
   - "[[Dialogue in Education]]"
   - "[[Research Literacy]]"
   - "[[Discourse]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Data Literacy]]"
   - "[[Phronesis]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Science of Using Science]]"
   - "[[Policy Network]]"
   - "[[Paradigm]]"
@@ -65,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-12'
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -94,7 +96,7 @@ updated: 2026-12-13
 > | 维度 | 证据知情决策（EIDM） | [[Data-Based Decision Making\|基于数据的决策]]（DBDM） | [[Research-Informed Teaching Practice\|研究知情教学实践]]（RITP） |
 > |---|---|---|---|
 > | **核心适用主体** | 教育行政官员、政策制定者、项目规划者 | 学校管理者、教研组长、一线教师 | 课堂任课教师、[[Professional Learning Community\|专业学习共同体]] |
-> | **主要证据来源** | 外部学术实证文献、[[Systematic Review\|系统综述]]与循证评估报告 | 内部管理数据、标准化测试成绩、课堂形成性记录 | 外部发表的教学法实证研究、[[Meta-analysis\|元分析]]与教师实践证据 |
+> | **主要证据来源** | 外部学术实证文献、[[Systematic Review\|系统综述]]与循证评估报告 | 内部管理数据、[[Standardized Tests\|标准化测试]]成绩、课堂形成性记录 | 外部发表的教学法实证研究、[[Meta-analysis\|元分析]]与教师实践证据 |
 > | **核心解释目标** | 解释政策规划与干预背后的**决策者行为改变**因果链 | 解释校本问题诊断与基于指标的精准干预流程 | 解释外部研究在课堂日常教学中的审议转化与三种声音[[Dialogue in Education\|对话]] |
 > | **关键理论代表** | Langer et al. (2016); [[Argument_Torres_2022_KMModels\|Torres (2022b)]] | Schildkamp et al. (2017) | Cain (2015); [[Argument_Nelson_2017_EducRes\|Nelson and Campbell (2017)]] |
 
@@ -181,7 +183,7 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990s — 证据为本决策（Evidence-Based Policymaking）的兴起** 受循证医学启发，英国布莱尔政府提出“什么有效即是真理”，开启了追求高等级实证证据指导政策的时代。
+> - **1990s — 证据为本决策（Evidence-Based Policymaking）的兴起** 受[[Evidence-Based Medicine|循证医学]]启发，英国布莱尔政府提出“什么有效即是真理”，开启了追求高等级实证证据指导政策的时代。
 > - **2000s — 从 Evidence-Based 向 Evidence-Informed 的现实转向** 政策学者意识到政治博弈、价值冲突与行政情境的制约，“证据知情”（Evidence-Informed）取代“证据为本”，承认证据是决策审议的多元输入之一而非唯一决定者。
 > - **2016 — Langer 等人提出 EIDM 行为改变因果框架** [[EPPI-Centre]] 的 Laurenz Langer 等人发表《The [[Science of Using Science]]》，整合行为科学与心理学理论，首次构建以行为改变为终极目标、包含六大机制与 [[COM-B Model\|COM-B]] 中介心理[[Construct\|构念]]的 EIDM 分析模型。
 > - **2022 — [[OECD]] [[Knowledge Mobilisation\|知识动员]]比较中的理论定位** [[Argument_Torres_2022_KMModels\|Torres (2022b)]] 将 EIDM 确立为补充宏观动员模型理论盲区的前沿微观机制典范，强调其填补了决策端行动者微观因果转化机制的长期空白。

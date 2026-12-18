@@ -11,7 +11,7 @@ summary: "将受试对象按概率均等原则分派至不同实验处理条件�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 78
+method_related_count: 79
 method_related_level: 7
 method_related_stars: "💎💎⭐"
 method_related_color: "#dcfce7"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Reliability]]"
   - "[[External Validity]]"
+  - "[[Standardized Tests]]"
   - "[[Independent Variable]]"
   - "[[Business as Usual]]"
   - "[[Attrition]]"
@@ -154,7 +155,7 @@ updated: 2026-12-18
 
 > [!method-stack] 方法层级
 > - **研究设计** [[True Experimental Design|真实验设计]]（如[[Pre-test and Post-test|前测]]-后测对照组设计、[[Posttest-Only Control Group Design|仅后测对照组设计]]、集群随机化设计 [[Critical Race Theory|CRT]]）。
-> - **数据收集** 前后测标准化测验、[[Questionnaire|问卷]]量表、行政数据、基金评审得分记录。
+> - **数据收集** 前后测[[Standardized Tests|标准化测验]]、[[Questionnaire|问卷]]量表、行政数据、基金评审得分记录。
 > - **分析方法** 组间独立样本 t 检验、[[Analysis of Variance|方差分析]]（ANOVA）、[[Analysis of Covariance|协方差分析]]（ANCOVA）、[[Hierarchical Linear Model|多水平模型]]（HLM）及 Hedges' g [[Effect Size|效应量]]计算。
 > - **辅助技术** 伪随机数发生器、分层随机化（Stratified Randomisation）、区组随机化（Block Randomisation）、最小化法（Minimisation）。
 

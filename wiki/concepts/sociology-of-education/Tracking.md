@@ -9,7 +9,7 @@ aliases:
 summary: "根据学术能力、测试成绩或职业取向将学生分配至不同课程轨道、教学班组或学校类型的制度化分流实践，在宏观上加剧社会阶层隔离并削弱公平与动机，在微观上强化能力固化信念与自我实现预言"
 type: concept
 domain: "sociology-of-education"
-related_count: 83
+related_count: 88
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -22,6 +22,7 @@ tags:
   - metax
   - eef
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Social Economy]]"
   - "[[Student Motivation]]"
   - "[[Academic Achievement]]"
@@ -52,6 +53,8 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Competitiveness]]"
   - "[[Interaction Effect]]"
+  - "[[Heterogeneity]]"
+  - "[[Affective Outcomes]]"
   - "[[Academic Attrition]]"
   - "[[Academic Anxiety]]"
   - "[[Tripartite School System]]"
@@ -73,6 +76,7 @@ related_methods:
   - "[[Difference-in-Differences]]"
   - "[[Regression Discontinuity Design]]"
   - "[[Meta-analysis]]"
+  - "[[Meta-meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Discourse Analysis]]"
 related_instruments: []
@@ -110,6 +114,7 @@ related_arguments:
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Lim_2015_CurricInq]]"
+  - "[[Argument_Hattie_1992_AJE]]"
   - "[[Argument_Deng_2016_CE]]"
 confidence: high
 status: active
@@ -118,7 +123,7 @@ updated: 2026-12-18
 ---
 
 > [!def] Tracking
-> 分轨制（Tracking）指根据学生的学业能力评估、标准化测验成绩或既定职业取向，将其系统性分配至不同课程难度轨道（Tracks）、教学班组或不同类型中等学校的制度化组织实践。在宏观制度层面，跨国比较实证研究表明，学校体系的分层与早期分轨不仅未能促进卓越，反而加剧了[[Social Economy|社会经济]]阶层隔离，对教育公平（Equity）与学生的[[Student Motivation|学习动机]]产生显著负面抑制（[[Argument_Grey_2018_CE\|Grey & Morris, 2018]]；OECD, 2013b）；在微观文化心理层面，分轨制深植于西方文化的“固定自我观”与天赋论假设，通过“适应学生已有特征”而非“通过教学发展学生”的组织逻辑，促使低轨学生在长期的认知降级中陷入自我实现的失败预言（[[Argument_Li_2012_Cambridge\|Li, 2012]]）。
+> 分轨制（Tracking）指根据学生的学业能力评估、[[Standardized Tests|标准化测验]]成绩或既定职业取向，将其系统性分配至不同课程难度轨道（Tracks）、教学班组或不同类型中等学校的制度化组织实践。在宏观制度层面，跨国比较实证研究表明，学校体系的分层与早期分轨不仅未能促进卓越，反而加剧了[[Social Economy|社会经济]]阶层隔离，对教育公平（Equity）与学生的[[Student Motivation|学习动机]]产生显著负面抑制（[[Argument_Grey_2018_CE\|Grey & Morris, 2018]]；OECD, 2013b）；在微观文化心理层面，分轨制深植于西方文化的“固定自我观”与天赋论假设，通过“适应学生已有特征”而非“通过教学发展学生”的组织逻辑，促使低轨学生在长期的认知降级中陷入自我实现的失败预言（[[Argument_Li_2012_Cambridge\|Li, 2012]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向中等教育中依据[[Academic Achievement\|学业表现]]对学生实施的结构性分流与层化机制，涵盖校内课程分轨、全科分班以及校际选拔等形态。
@@ -395,7 +400,7 @@ updated: 2026-12-18
 > [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
 > <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
 >
-> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
+> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]]与 95% PI | 关键解释边界 |
 > |---|---|---|---|---|---|---|---|
 > | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.16"><span class="b3"></span></span>0.16 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶综合 | $M = —$；$E = —$；$k = —$；$N = —$（情感全集 2,269 项关联） | 干预因素：能力分组（Ability grouping）对[[Affective Outcomes\|情感结果]]的效应 | — | 处于情感结果连续体（总均值 $0.22$）低效应区 |
 

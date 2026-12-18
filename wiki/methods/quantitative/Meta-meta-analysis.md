@@ -14,9 +14,9 @@ summary: "在更高层级汇总多个已发表元分析结果的统计综合方�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 148
-method_related_level: 14
-method_related_stars: "💎💎💎💎⭐⭐"
+method_related_count: 150
+method_related_level: 15
+method_related_stars: "💎💎💎💎💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Construct]]"
   - "[[Heterogeneity]]"
+  - "[[Gray Literature]]"
   - "[[Interaction Effect]]"
   - "[[External Validity]]"
   - "[[Epistemology]]"
@@ -150,6 +151,7 @@ related_arguments:
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Gungor_2026_CP]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
+  - "[[Argument_Hattie_1992_AJE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Erdem_2026_SHE]]"
@@ -192,7 +194,7 @@ updated: 2026-12-18
 > [[Meta-meta-analysis\|元-元分析]]（Meta-[[Meta-analysis]]，在现代统计学中亦称二阶元分析 Second-Order Meta-Analysis, SOMA，早期[[Document|文献]]称 Mega-analysis 或 Meta-synthesis）指在更高统计层级上对多个已发表[[Meta-analysis\|元分析]]（Meta-analysis）结果进行系统检索、方法学质控与定量合成的方法体系。与一阶元分析综合原始主要研究不同，二阶元分析以一阶元分析提取的汇总[[Effect Size\|效应量]]（及其背后的[[Sampling Error\|抽样误差]]结构）为[[Unit of Analysis\|分析单位]]，旨在估计宏观领域效应量基准、比较不同[[Construct\|理论构念]]与干预维度的相对有效性，并识别全领域效应[[Heterogeneity\|异质性]]的深层来源。[[Argument_Terhart_2011_JCS\|(Terhart, 2011, p. 436)]]; [[Argument_Runco_2026_CRJ\|(Runco et al., 2026, p. 2)]]
 
 > [!method-scope] 方法范围
-> - **研究对象** 已发表或灰色文献中关于特定主题的系统评价与一阶元分析汇总效应量矩阵。
+> - **研究对象** 已发表或[[Gray Literature|灰色文献]]中关于特定主题的系统评价与一阶元分析汇总效应量矩阵。
 > - **问题类型** 评估跨领域宏观效应量强度、检验不同理论构念或干预模式的相对差异、探索出版偏倚与方法学质量的[[Interaction Effect\|调节效应]]。
 > - **分析单位** 纳入的一阶元分析或其报告的独立一阶效应量集群（Clusters）。
 > - **输出形式** 经[[Small Study Effects\|小研究效应]]偏倚校正后的二阶总体效应量点估计值（$r$ 或 $g$）、95% [[Confidence Interval\|置信区间]]（CI）、95% [[Prediction Interval\|预测区间]]（PI）及多水平二阶[[Meta-regression\|元回归]]调节系数。
@@ -366,7 +368,7 @@ updated: 2026-12-18
 ---
 
 > [!proc] 现代二阶[[Meta-analysis\|元分析]]六步标准操作规程
-> 1. **前置 [[PICO Framework|PICO]] [[Construct|构念]]对齐与多数据库检索** 检索主流学术数据库与灰色文献，依据 [[PICO Framework|PICO]] 框架严格界定研究人群、干预措施、对照组属性（活跃对照 vs 照常对照）与学业成果构念，严格排除缺乏定量合并矩阵或构念严重错位的元分析；遵循 [[PRISMA]] 声明透明报告筛选流程。
+> 1. **前置 [[PICO Framework|PICO]] [[Construct|构念]]对齐与多数据库检索** 检索主流学术数据库与[[Gray Literature|灰色文献]]，依据 [[PICO Framework|PICO]] 框架严格界定研究人群、干预措施、对照组属性（活跃对照 vs 照常对照）与学业成果构念，严格排除缺乏定量合并矩阵或构念严重错位的元分析；遵循 [[PRISMA]] 声明透明报告筛选流程。
 > 2. **[[AMSTAR]] 方法学质量评估** 采用改编的 AMSTAR 准则，[[Argument_Runco_2026_CRJ|Runco et al. (2026)]] 的改编版为 12 项（原版 AMSTAR 为 11 项，AMSTAR 2 为 16 项）进行双人独立编码（一致率 $\ge 95\%$），设定得分阈值（如 $\ge 0.75$）作为高质量指示[[Variable\|变量]]。
 > 3. **[[Effect Size|效应量]]标准化转换与可比性核查** 将不同一阶指标统一转换为[[Pearson Product-Moment Correlation\|皮尔逊相关]]系数 $r$ 或标准化均值差 $g$，严格审查[[Experimental Research|实验设计]]类型，杜绝将组内（Within-Subject）与组间（Between-Subject）设计效应量混为一谈(Morris & DeShon, 2002)，并运用 Fisher's $z$ 变换实现方差稳定化。
 > 4. **多水平 [[Correlated and Hierarchical Effects Model\|CHE]] 与 [[Robust Variance Estimation\|RVE]] 稳健方差建模** 设定同一集群内效应量抽样误差的相关系数 $\rho$，[[Argument_Runco_2026_CRJ|Runco et al. (2026)]] 取 0.8，应在合理区间内做敏感性分析，运用经验残差构造三明治估计量，计算稳健[[Standard Error\|标准误]]与小样本 $F$ 检验。

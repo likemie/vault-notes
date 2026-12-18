@@ -5,7 +5,7 @@ aliases:
 summary: "围绕元分析方法论前提、证据库与操作程序、统计推断、聚合后的政策用途和认识论立场形成的批评体系，并对照各项批评的方法学回应与遗留问题"
 type: concept
 domain: "research-methodology"
-related_count: 90
+related_count: 92
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Attrition]]"
   - "[[Interaction Effect]]"
   - "[[Independent Variable]]"
+  - "[[Gray Literature]]"
   - "[[Learning Styles]]"
   - "[[Teacher Effects]]"
   - "[[Scientific Method]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Business as Usual]]"
   - "[[Developer-Made Measures]]"
+  - "[[Standardized Tests]]"
   - "[[Extending School Time]]"
   - "[[Document]]"
   - "[[Direct Instruction]]"
@@ -114,7 +116,7 @@ related_persons:
 confidence: medium
 status: draft
 created: 2026-07-13
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -201,7 +203,7 @@ updated: 2026-12-09
 ## 二、证据库与操作程序
 
 > [!concept-proposition] 命题四｜[[Publication Bias|发表偏倚]]与选择偏倚系统性地扭曲证据库
-> **证据库的完整性** [[Meta-analysis|元分析]]的结论取决于纳入研究的代表性。已发表研究与未发表研究系统不同时，平均[[Effect Size|效应量]]会高估真实效果。技术诊断方法见 [[Publication Bias]] 与 [[Funnel Plot]]。
+> **证据库的完整性** [[Meta-analysis|元分析]]的结论取决于纳入研究的代表性。已发表研究与[[Gray Literature|未发表研究]]系统不同时，平均[[Effect Size|效应量]]会高估真实效果。技术诊断方法见 [[Publication Bias]] 与 [[Funnel Plot]]。
 
 > [!claim] Wolf (1986); Rosenthal (1991)
 > **文件抽屉问题** Wolf (1986) 把发表偏倚列为第三项批评：已发表研究更受青睐，结果不显著的未发表研究难以纳入。Glass et al. (1981) 回应称，未发表研究（尤其是博士和硕士学位研究）报告的效应往往较弱，纳入它们可以对冲已发表研究。Rosenthal (1991) 提出计算推翻显著结论所需的零效应未发表研究数，但该方法假定未发表研究的平均效应为零，这一假设本身可能不成立。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17\|(Cohen et al., 2011, Ch. 17)]]
@@ -253,7 +255,7 @@ updated: 2026-12-09
 > **可比较性与可合并性两项假设均被违背** 教育元分析依赖两项假设：效应量越大的干预教育意义越大（可比较性），不同研究的效应量可以合并（可合并性）[[Argument_Simpson_2017_JEdPolicy\|(Simpson, 2017, pp. 4–5)]]。三类系统偏差使两者都不成立（详见 [[Effect Size#Simpson (2017) 的三大系统性偏差：原始论证]]）：
 > - **比较组不对等** 无干预、替代处理与[[Business as Usual\|照常教学]]三种基线使效应量不可比，“一个分析的实验组是另一个分析的控制组”；Camilli et al. (2010) 发现与“无干预”比较的效应量是与“替代处理”比较的 3 倍以上 (p. 7)。
 > - **范围限制** 样本越窄方差越小，效应量随之放大；模拟显示中等能力组的效应量可膨胀约 40% (pp. 8–9)。
-> - **测量设计** [[Developer-Made Measures|研究者自编测验]]的效应量比标准化测验平均高约 40%，测验长度翻倍可使效应量膨胀 20% 至 100% 以上 (p. 12)。
+> - **测量设计** [[Developer-Made Measures|研究者自编测验]]的效应量比[[Standardized Tests|标准化测验]]平均高约 40%，测验长度翻倍可使效应量膨胀 20% 至 100% 以上 (p. 12)。
 >
 > 这些偏差随研究领域系统变化：反馈研究容易使用无反馈对照、窄化样本、设计聚焦测验，[[Extending School Time|延长在校时间]]或校服研究做不到。合并效应量实际合并的是不同领域操纵研究设计的不同自由度 [[Argument_Simpson_2017_JEdPolicy\|(Simpson, 2017, pp. 5–14)]]。
 

@@ -5,7 +5,7 @@ aliases:
 summary: "社会心理学概念，指个体意识到针对自身群体的负面刻板印象时产生的额外情感与认知负担，进而影响表现、参与和认同。"
 type: concept
 domain: "sociology-of-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Chinese Learner]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Standardized Tests]]"
   - "[[Educational Expectations]]"
   - "[[Opportunity Structure]]"
   - "[[Champ]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-17'
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 > [!def] Stereotype Threat
@@ -80,7 +81,7 @@ updated: 2026-12-12
 > > 在跨文化教育中，西方学术界将[[Chinese Learner|中国学习者]]定义为对西方规范的偏离（Watkins & Biggs, 2001, p.4），提供了[[Discourse|话语]]激活条件（[[Orientalism|东方主义]]，Said, 1978）。同时，[[Student-Teacher Relationship|师生关系]]中的权力不对等使教师携带的文化预设具有更强支配效应（Louie, 2005, p.23, 转引自 [[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, p.49]]）。相对地，[[Meta-Cultural Sensitivity|元文化敏感度]]提供了超越刻板印象的教师应对路径。
 
 > [!dev-timeline] 概念演进
-> - **2002 年** Aronson 在社会心理学领域提出 stereotype threat 概念，最初用于解释标准化测试中的种族与性别成绩差距。
+> - **2002 年** Aronson 在社会心理学领域提出 stereotype threat 概念，最初用于解释[[Standardized Tests|标准化测试]]中的种族与性别成绩差距。
 > - **2007 年** Ryan 与 Louie 将该概念引入[[Intercultural Education|跨文化教育]]研究，发现[[Chinese Learner|中国学习者]]在西方课堂中内化了“被动”刻板描述，甚至主动为此道歉（[[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, p.44]]）。
 > - **2010 年** [[Argument_Ryan_2010_ChineseLearner|Ryan (2010)]] 在 [[Chinese Learner]] 批判分析中展示其在跨文化教育中的运作链条，并与 [[Orientalism]] 理论框架对接。
 > - **2017 年** 谢爱磊在农村弱势群体教育观念研究中评析该假说，指出底层低[[Educational Expectations|教育期望]]不能仅归因于心理图式内化，还须结合宏观[[Opportunity Structure|机会结构]]固化与求学成本收益的现实算计（[[Argument_Xie_2017_PKUER|谢爱磊, 2017, p. 94]]）。

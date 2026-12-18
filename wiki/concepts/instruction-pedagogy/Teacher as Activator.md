@@ -10,10 +10,10 @@ aliases:
 summary: "约翰·哈蒂在《可见的学习》中提出的有效教师行为构念，特指主动主导教学进程、设定高挑战目标、高频提供形成性反馈并透视学生认知进程的教师行为模式；与被动退隐的促进型教师相对立，其实证干预平均效应量达 d=0.60。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 56
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - teacher-as-activator
   - visible-learning
@@ -47,13 +47,16 @@ related_concepts:
   - "[[Instructional Design]]"
   - "[[Discourse]]"
   - "[[Euphemism Treadmill]]"
-  - "[[Teacher Mindframes]]"
+  - "[[Operationalization]]"
+  - "[[Teacher Clarity]]"
   - "[[Effective Factor Bundle]]"
   - "[[Progressive Education]]"
   - "[[Inductive Teaching]]"
+  - "[[Standardized Tests]]"
   - "[[Heterogeneity]]"
   - "[[Feedback]]"
   - "[[Academic Achievement]]"
+  - "[[Teacher Mindframes]]"
   - "[[Think-Pair-Share]]"
   - "[[Constructivist Instruction]]"
   - "[[Document]]"
@@ -78,13 +81,14 @@ related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Zierer_2015_KAS]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 > [!def] Teacher as Activator
@@ -162,8 +166,8 @@ updated: 2026-12-07
 > [!dev-timeline] 概念演变
 > - **2009 — 概念确立与效应量分化** 哈蒂在《可见的学习》首版中正式提出 Activator 与 Facilitator 的对立二分模型，通过元分析数据确立激活型教师的量化优势。
 > - **2011–2014 — 德语世界引介与[[Discourse|话语]]商榷** 埃瓦尔德·特哈特（Ewald Terhart）主持德语专著讨论，剖析德语学界将 Activator 译为 Herausforderer（挑战者）所蕴含的普通教学论意涵；官方德译本译者[[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）则援引史蒂文·[[Steven Pinker|平克]]（Steven Pinker）的[[Euphemism Treadmill|委婉语踏车]]隐喻（Pinker, 2003）说明，为避免“挑战者/协助者”附带过多褒贬色彩，德译本最终采用“导演（Regisseur）”与“引导者/主持人（Moderator）”予以对译（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 158–159]]）。
-> - **2015 — 导演角色的操作化与实证自助原则** 齐勒在政策报告中进一步展开导演（Regisseur）角色定位，将其锚定于九项[[Teacher Mindframes|教师思维框架]]，并以包含师生关系（$d = 0.72$）、纠错文化、双向反馈（$d = 0.73$）、教师清晰度（$d = 0.75$）、同伴学习、合作学习与直接教学（$d = 0.59$）的[[Effective Factor Bundle|强效因子束]]加以刻画，同时将“了解你的影响”界定为教师以证据自我检验教学效果的实证自助原则（[[Argument_Zierer_2015_KAS|Zierer, 2015, pp. 24–25]]）。
-> - **2016 至今 — 三阶段整合与情境化校准** 哈蒂与多诺霍（Hattie & Donoghue, 2016）对早期两分法做出修正，承认表层知识获取阶段直接激活最为有效，而在深层迁移与概念整合阶段，促进式探究具有不可替代的互补价值。
+> - **2015 — 导演角色的[[Operationalization|操作化]]与实证自助原则** 齐勒在政策报告中进一步展开导演（Regisseur）角色定位，将其锚定于九项教师思维框架，并以包含师生关系（$d = 0.72$）、纠错文化、双向反馈（$d = 0.73$）、[[Teacher Clarity|教师清晰度]]（$d = 0.75$）、同伴学习、合作学习与直接教学（$d = 0.59$）的[[Effective Factor Bundle|强效因子束]]加以刻画，同时将“了解你的影响”界定为教师以证据自我检验教学效果的实证自助原则（[[Argument_Zierer_2015_KAS|Zierer, 2015, pp. 24–25]]）。
+> - **2016 至今 — 三阶段整合与情境化校准** 哈蒂与多诺霍（[[Argument_Hattie_2016_npjSL|Hattie & Donoghue, 2016]]）对早期两分法做出修正，承认表层知识获取阶段直接激活最为有效，而在深层迁移与概念整合阶段，促进式探究具有不可替代的互补价值。
 
 ---
 
@@ -177,7 +181,7 @@ updated: 2026-12-07
 > > - **[[Argument_Pant_2014_VisibleEvidence|Pant (2014)]]** 强调激活者与促进者指向不同教学行为模式（未必等同于固化教师类型），并指出哈蒂支撑该模型的两处统计漏洞：直接教学按原始研究数加权重算后由 $d = 0.59$ 跌至 $d = 0.39$（低于 $0.40$ 门槛），且促进者对照表中的[[Inductive Teaching|归纳教学]]（$d = 0.06$）无故排除了 Klauer and Phye (2008)（$d = 0.59$），人为拉大了两组落差。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 140–144)]]
 
 > [!warning|limits] 适用局限
-> 激活型教师模型所依托的效应量数据主要来自标准化测验能够度量的认知与技能目标；在培养学生批判性反思意识、审美情趣以及面对不确定情境的[[Creative Problem Solving|创造性问题解决]]方面，高密度结构化指导的解释力存在显著边界（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]）。
+> 激活型教师模型所依托的效应量数据主要来自[[Standardized Tests|标准化测验]]能够度量的认知与技能目标；在培养学生批判性反思意识、审美情趣以及面对不确定情境的[[Creative Problem Solving|创造性问题解决]]方面，高密度结构化指导的解释力存在显著边界（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]）。
 
 ---
 

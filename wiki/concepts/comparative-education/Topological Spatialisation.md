@@ -13,7 +13,7 @@ aliases:
 summary: "人文地理学与批判政策社会学的核心空间概念，指打破传统欧几里得几何与层级化行政疆界的连续、关系性空间构型。在教育治理中，它揭示数据基础设施与算法通约如何压缩时空距离，将分散微观的学校实践与跨区域甚至跨国计算中心折叠进即时连通的拓扑网络中。"
 type: concept
 domain: "comparative-education"
-related_count: 47
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -25,6 +25,7 @@ tags:
   - theme/topology
 related_concepts:
   - "[[Educational Space]]"
+  - "[[Standardized Tests]]"
   - "[[Data Infrastructure]]"
   - "[[Center of Calculation]]"
   - "[[Commensuration]]"
@@ -79,13 +80,13 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Topological Spatialisation
-> 拓扑空间化（Topological Spatialisation），亦称拓扑空间（Topological Space）或拓扑治理（Topological Governance），是批判性政策社会学与[[Educational Space|教育空间]]理论用以超越传统欧几里得（Euclidean）领土尺度的新型空间构型概念。它将空间视为由异质节点在动态关系中通过拉伸（stretching）、折叠（folding）、连接（connectivity）与触达（[[Reach]]）持续编织的关系网络；在教育治理实践中，拓扑空间化重点揭示以标准化测试、绩效数据库和互操作协议为中介的[[Data Infrastructure\|教育数据基础设施]]，如何打破传统的地方—联邦州—国家—跨国嵌套科层等级，将远距离分散的课堂实践与中央[[Center of Calculation\|计算中心]]压缩折叠为即时可比、实时干预的紧密拓扑邻近关系（[[Argument_Hartong_2018_GSE\|Hartong, 2018, pp. 135–137]]；Allen, 2011; Ruppert, 2012）。
+> 拓扑空间化（Topological Spatialisation），亦称拓扑空间（Topological Space）或拓扑治理（Topological Governance），是批判性政策社会学与[[Educational Space|教育空间]]理论用以超越传统欧几里得（Euclidean）领土尺度的新型空间构型概念。它将空间视为由异质节点在动态关系中通过拉伸（stretching）、折叠（folding）、连接（connectivity）与触达（[[Reach]]）持续编织的关系网络；在教育治理实践中，拓扑空间化重点揭示以[[Standardized Tests|标准化测试]]、绩效数据库和互操作协议为中介的[[Data Infrastructure\|教育数据基础设施]]，如何打破传统的地方—联邦州—国家—跨国嵌套科层等级，将远距离分散的课堂实践与中央[[Center of Calculation\|计算中心]]压缩折叠为即时可比、实时干预的紧密拓扑邻近关系（[[Argument_Hartong_2018_GSE\|Hartong, 2018, pp. 135–137]]；Allen, 2011; Ruppert, 2012）。
 
 > [!concept-lens] 概念透镜
 > - **含义** 空间不再被定义为预先存在的固定地理容器或层级化的科层阶梯，是由关系性连通、数据流转与算法[[Commensuration\|通约]]实时生成的效果。

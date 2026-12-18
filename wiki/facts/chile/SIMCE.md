@@ -11,7 +11,7 @@ subtype: program
 region: chile
 fact_region: "chile"
 fact_kind: "program"
-fact_related_count: 23
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Socioeconomic Status]]"
   - "[[Institutional Layering]]"
   - "[[Neoliberalism]]"
+  - "[[Standardized Tests]]"
   - "[[Educational Privatisation]]"
   - "[[International Large-Scale Assessments]]"
   - "[[Test-Based Accountability]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -129,7 +130,7 @@ updated: 2026-11-19
 > > - **[[Alto al SIMCE]] 批判阵营** 指控统考直接导致严重应试操练、剥夺落后学校尊严并加剧种族与阶层隔离，呼吁彻底取消全员高利害考试。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 
 > [!lessons] 经验教训与启示
-> - **实施教训** 将单一标准化测验成绩与高利害奖惩（奖金、择校排行榜、学校关停）深度绑定，极易诱发应试操练、虚假应对与生源筛选，加剧优质与薄弱学校间的社会阶层隔离，侵蚀教育全纳底线。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 253, 261)]]
+> - **实施教训** 将单一[[Standardized Tests|标准化测验]]成绩与高利害奖惩（奖金、择校排行榜、学校关停）深度绑定，极易诱发应试操练、虚假应对与生源筛选，加剧优质与薄弱学校间的社会阶层隔离，侵蚀教育全纳底线。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 253, 261)]]
 > - **对未来改革的启示** 基础教育评价应平衡外部绩效问责与校本形成性诊断，审慎剥离直接附着于统考之上的惩罚性后果；在引入跨国测评基准的同时，须建立向弱势生源和薄弱学区实质倾斜的补偿机制。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]; [[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, p. 64)]]
 
 ---

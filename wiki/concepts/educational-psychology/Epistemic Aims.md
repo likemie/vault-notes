@@ -6,7 +6,7 @@ aliases:
 summary: "在认识论认知AIR模型中，指引探究、发现与信念形成过程的规范性意向与认知成就追求，是区分认识论认知与非认识论认知的根本标尺。"
 type: concept
 domain: "educational-psychology"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Learning Strategies]]"
   - "[[Epistemic Value]]"
   - "[[Scientific Explanation]]"
+  - "[[Standardized Tests]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Cognitive Deskilling]]"
   - "[[Working Memory]]"
@@ -60,16 +61,18 @@ related_arguments:
   - "[[Argument_Duncan_2025_CI]]"
   - "[[Argument_Cartiff_2021_JEP]]"
   - "[[Argument_Naeem_2026_Episteme]]"
+related_facts:
+  - "[[AIMS Programme]]"
 confidence: high
 status: active
 created: 2026-08-17
-updated: 2026-11-03
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Epistemic Aims
-> [[Epistemology\|认识论]]目标（Epistemic Aims）是个体或共同体在探究、发现事物以及形成信念过程中所采纳的、指引具体认知活动并追求特定认识成就（epistemic achievements，如真理、深层因果理解或经验模型）的意图与目标。[[Argument_Chinn_2011_EducPsychol\|(Chinn et al., 2011, p. 142)]]; [[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 206–207)]]
+> [[Epistemology\|认识论]]目标（Epistemic [[AIMS Programme|Aims]]）是个体或共同体在探究、发现事物以及形成信念过程中所采纳的、指引具体认知活动并追求特定认识成就（epistemic achievements，如真理、深层因果理解或经验模型）的意图与目标。[[Argument_Chinn_2011_EducPsychol\|(Chinn et al., 2011, p. 142)]]; [[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 206–207)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 个体在认知活动中所追求的终极认识产出状态，包括获取真实信念、把握深层机制理解、产出高可信科学论证或仅仅满足于应对测试的最低限度记忆。
@@ -92,7 +95,7 @@ updated: 2026-11-03
 > | 维度 | [[Epistemic Aims]]（认识论目标） | 一般成就目标（Achievement Goals） | [[Epistemic Ideals]]（认识论理想） |
 > |---|---|---|---|
 > | 核心追求 | 真理、因果理解、经验解释等认识成就 | 考试成绩、胜任感、相对他人表现 | 证据与模型的评价准则、[[Justificatory Standards\|辩护标准]] |
-> | 功能定位 | 指引探究方向，激活特定的认知策略 | 提供行为动机，决定投入努力水平 | 评估认知产出是否达到规范品质 |
+> | 功能定位 | 指引探究方向，激活特定的[[Learning Strategies\|认知策略]] | 提供行为动机，决定投入努力水平 | 评估认知产出是否达到规范品质 |
 > | 典型表征 | 探明病毒耐药机制、消除理论误解 | 获得课程绩点 A、在辩论赛中获胜 | 证据契合度、推论直接性、设计决定性 |
 
 ---
@@ -140,7 +143,7 @@ updated: 2026-11-03
 > **目标对齐与评价敏感性维度** 探讨[[Epistemic Cognition\|认识论认知]]干预的成效为何高度依赖评价任务所预设的认识目标层级，揭示测验对齐对干预效应释放的决定性影响。
 
 > [!claim] [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]]
-> **目标对齐与高阶认识成就敏感性** 认识论认知干预的学业收益是取决于评价任务所激活的认识目标层级，有别于无差别地投射在所有类型的学业测验上。在对[[Intervention Research\|干预研究]]的一阶[[Meta-analysis\|元分析]]中，当[[Pre-test and Post-test\|后测]]任务直接对齐高阶认识目标（如撰写需要协调冲突证据的论证性文章或建构因果解释模型）时，学生展现出极高的干预获益；而当后测降级为脱离具体认识目标的通用远程标准化测验或低阶事实记忆时，干预效应则大幅衰减甚至变得不显著。这一机制表明，认识论认知干预的核心价值在于赋能深层探究与批判性知识裁决，而非提升机械化的解题效率。
+> **目标对齐与高阶认识成就敏感性** 认识论认知干预的学业收益是取决于评价任务所激活的认识目标层级，有别于无差别地投射在所有类型的学业测验上。在对[[Intervention Research\|干预研究]]的一阶[[Meta-analysis\|元分析]]中，当[[Pre-test and Post-test\|后测]]任务直接对齐高阶认识目标（如撰写需要协调冲突证据的论证性文章或建构因果解释模型）时，学生展现出极高的干预获益；而当后测降级为脱离具体认识目标的通用远程[[Standardized Tests|标准化测验]]或低阶事实记忆时，干预效应则大幅衰减甚至变得不显著。这一机制表明，认识论认知干预的核心价值在于赋能深层探究与批判性知识裁决，而非提升机械化的解题效率。
 
 ---
 

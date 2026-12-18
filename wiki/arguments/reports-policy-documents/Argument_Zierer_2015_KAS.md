@@ -7,9 +7,9 @@ title: "Argument_Zierer_2015_KAS"
 argument_key: "Argument_Zierer_2015_KAS"
 argument_display_title: "Kernbotschaften aus John Hatties Visible Learning (2., überarb"
 argument_kind: "report"
-argument_related_count: 108
-argument_related_level: 10
-argument_related_stars: "💎💎💎⭐"
+argument_related_count: 111
+argument_related_level: 11
+argument_related_stars: "💎💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "[[Klaus Zierer|Zierer, K.]]"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Academic Achievement]]"
   - "[[Summer Vacation Length]]"
+  - "[[Gray Literature]]"
   - "[[Publication Bias]]"
   - "[[Variable]]"
   - "[[Student-Teacher Relationship]]"
@@ -103,6 +104,7 @@ related_concepts:
   - "[[Teacher Questioning]]"
   - "[[Advance Organizers]]"
   - "[[Learning Styles]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Inductive Teaching]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Homework]]"
@@ -131,6 +133,7 @@ related_persons:
   - "[[Klaus Zierer]]"
   - "[[Karl Popper]]"
   - "[[Jürgen Habermas]]"
+  - "[[Howard Gardner]]"
   - "[[Niklas Luhmann]]"
   - "[[Jean Piaget]]"
 related_facts:
@@ -149,7 +152,7 @@ sources:
 part_of:
 status: active
 created: 2026-12-05
-updated: 2026-12-14
+updated: 2026-12-18
 journal: ""
 book_title: ""
 publication_place: "Sankt Augustin / Berlin"
@@ -178,7 +181,7 @@ issuing_organization: "[[Konrad-Adenauer-Stiftung]]"
 > | **威尔伯四象限认识论模型**<br>[[Wilber's Four-Quadrant Epistemological Model]] | 借鉴[[Karl Popper\|卡尔·波普尔]]（Karl Popper）与[[Jürgen Habermas\|尤尔根·哈贝马斯]]（Jürgen Habermas）区分客观、主观、主体间与客体间四种认识取向及其有效性诉求（真理、真诚、文化适配、功能适配），划定《可见的学习》的实证边界，将好学校拆解为四项并行子问题（pp. 26–31）。 |
 > | **教师心智框架**<br>[[Teacher Mindframes]] | 以哈蒂九项专业心智与执教取向 (Hattie, 2014) 及“知晓你的影响！”循证自助原则为核心，说明教学质量取决于教师如何做与为何如此做背后的专业[[Student Attitude\|态度]]，确立导演（Regisseur）型教师定位（pp. 22–25）。 |
 > | **卢曼系统理论**<br>[[Luhmann's Systems Theory]] | 支撑威尔伯模型中的客体间取向，以政治（权力）、经济（利润）、宗教（信仰）与学校（教化）等社会子系统的二元代码冲突，解释德国[[Hauptschule\|主要中学]]因毕业生难以顺利过渡到劳动力市场而丧失存在根基的系统困境（pp. 29–30）。 |
-> | **3E 专业素养观**<br>[[Teacher Expertise]] | 援引霍华德·加德纳（Howard Gardner）、米哈里·契克森米哈赖（Mihaly Csikszentmihalyi）与威廉·戴蒙（William Damon）的卓越、伦理与投入三要素 (Gardner et al., 2005)，论证专家型教师依赖学科、教育学与教学论能力的协同融合，与教龄和工时脱钩（pp. 22–23）。 |
+> | **3E 专业素养观**<br>[[Teacher Expertise]] | 援引[[Howard Gardner\|霍华德·加德纳]]（Howard Gardner）、米哈里·契克森米哈赖（Mihaly Csikszentmihalyi）与威廉·戴蒙（William Damon）的卓越、伦理与投入三要素 (Gardner et al., 2005)，论证专家型教师依赖学科、教育学与教学论能力的协同融合，与教龄和工时脱钩（pp. 22–23）。 |
 
 > [!warrant]- 理论如何支撑论证
 > 整个分析从二阶[[Meta-analysis|元分析]]（[[Meta-meta-analysis]]）与[[Effect Size|效应量]]（$d$）的方法口径切入，厘清哈蒂数据的生成逻辑、方法利弊与三步核查法，廓清公共舆论中的误读源头；继而以 3E 专业素养观与[[Teacher Mindframes|教师心智框架]]打通外部结构与经费投入、教师课堂行为转化、师生对话与学业产出的中间环节，说明制度变动为何必须依靠教师激活；最后引入[[Wilber's Four-Quadrant Epistemological Model|威尔伯四象限认识论模型]]与[[Luhmann's Systems Theory|卢曼系统理论]]跳出纯量化视域，将实证效能重新安放于兼顾情感体验、文化课程商议与社会系统衔接的好学校整体坐标中（pp. 11–16, 20–31）。
@@ -236,7 +239,7 @@ issuing_organization: "[[Konrad-Adenauer-Stiftung]]"
 
 > [!tension] 元分析方法的四项优势与三项局限
 > - **方法优势（整合与诊断）** 能够将海量分散的量化原始研究汇总为一般性结论、提升研究效度、澄清不同研究间的变异来源，并直观暴露学界的研究盲区（如教学领域多达 365 项元分析，而教师领域仅有 31 项）。
-> - **方法局限（质量与偏倚）** 面临三项固有挑战：纳入单项原始研究的质量标准参差不齐、已发表研究与未发表研究之间存在[[Publication Bias|发表偏倚]]差异，以及不同研究设计结果在统计上的可比性难题。
+> - **方法局限（质量与偏倚）** 面临三项固有挑战：纳入单项原始研究的质量标准参差不齐、已发表研究与[[Gray Literature|未发表研究]]之间存在[[Publication Bias|发表偏倚]]差异，以及不同研究设计结果在统计上的可比性难题。
 >
 > **方法论定位** 每种研究方法皆有利弊，必须在既定研究目标下权衡其效用，既不可神化数据规模，亦不可因方法局限全盘否定其综合价值（pp. 12, 14）。
 
@@ -552,7 +555,7 @@ issuing_organization: "[[Konrad-Adenauer-Stiftung]]"
 > | 教学 | Verhaltensziele/[[Advance Organizers]] | 行为目标／先行组织者 | 0.41 |
 > | 教学 | Passung von Lernmethoden und Lernstilen | 教学方法与[[Learning Styles\|学习风格]]匹配 | 0.41 |
 > | 教学 | Aktive Lernzeit | 有效学习时间 | 0.38 |
-> | 教学 | Computerunterstützung | 计算机辅助教学 | 0.37 |
+> | 教学 | Computerunterstützung | [[Computer-Assisted Instruction\|计算机辅助教学]] | 0.37 |
 > | 教学 | Ergänzende Materialien | 辅助教学材料／附属问题 | 0.37 |
 > | 教学 | Taktung von Leistungstests | 频繁测验与测试效应 | 0.34 |
 > | 教学 | Simulationen und Simulationsspiele | 模拟与模拟游戏 | 0.33 |

@@ -6,7 +6,7 @@ aliases:
 summary: "教育治理与政策工具分析概念，指将标准化学生评估完全脱钩于惩罚性的物质、科层或声誉后果（不关校、不解聘、不公布公开排行榜），主要限定于校本自我诊断、教学质量支持与系统监测的治理形态。该模式虽外观温和，但借助量化指标构造出的数字等值空间，依然在微观层面诱发无处不在的横向比较与表现主义规训压力。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,6 +16,7 @@ tags:
   - theme/standardized-testing
   - theme/performativity
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Space of Equivalence]]"
   - "[[Shape-Shifting]]"
   - "[[Test-Based Accountability]]"
@@ -42,13 +43,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Soft Accountability
-> 软问责（Soft Accountability）指在教育评价与治理体系中，国家虽常态化推行全员或抽样的大规模标准化测验，但明确将测试结果与针对学校或教师的高利害惩戒后果（如学校关停接管、教师解聘评级、绩效薪酬发放及官方排位表公开）予以解绑，主要用于教学诊断支持、校本反思与宏观系统监测的制度安排。韦尔热等人指出，软问责虽常被视作温和的替代方案，但通过量化指标构造的数字[[Space of Equivalence|等值空间]]，依然会在学校生态中生成隐蔽的表现主义规训效应。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 263–265)]]
+> 软问责（Soft Accountability）指在教育评价与治理体系中，国家虽常态化推行全员或抽样的大规模[[Standardized Tests|标准化测验]]，但明确将测试结果与针对学校或教师的高利害惩戒后果（如学校关停接管、教师解聘评级、绩效薪酬发放及官方排位表公开）予以解绑，主要用于教学诊断支持、校本反思与宏观系统监测的制度安排。韦尔热等人指出，软问责虽常被视作温和的替代方案，但通过量化指标构造的数字[[Space of Equivalence|等值空间]]，依然会在学校生态中生成隐蔽的表现主义规训效应。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 263–265)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向剥离显性行政与经济惩罚手段、依托自我技术与同行比较运行的柔性治理机制。

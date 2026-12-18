@@ -7,7 +7,7 @@ title: "Argument_Kazamias_2009_ForgottenThemes"
 argument_key: "Argument_Kazamias_2009_ForgottenThemes"
 argument_display_title: "Forgotten men, forgotten themes: The historical-philosophical-cultural and liberal humanist motif in comparative education"
 argument_kind: "book-chapter"
-argument_related_count: 107
+argument_related_count: 109
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -58,6 +58,7 @@ related_concepts:
   - "[[Research Purpose]]"
   - "[[Student Attitude]]"
   - "[[The Nation-State as the Unit of Comparison]]"
+  - "[[Standardized Tests]]"
   - "[[Variable]]"
   - "[[Neoliberalism]]"
   - "[[Intangible Spiritual Forces]]"
@@ -81,6 +82,7 @@ related_concepts:
   - "[[School Autonomy]]"
   - "[[Liberal Education]]"
   - "[[Enlightenment]]"
+  - "[[Natural Order]]"
   - "[[Competitiveness]]"
   - "[[Bureaucracy]]"
   - "[[Bildung]]"
@@ -147,7 +149,7 @@ related_theories:
   - "[[Behaviorism]]"
 status: draft
 created: 2026-09-06
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 ---
 
@@ -266,7 +268,7 @@ updated: 2026-12-14
 > | **认识论前设** | 教育品质体现在学校整体精神氛围、文化价值与制度结构中 | 教育成效必须转化为可由统计数据客观证实与检验的量化指标 |
 > | **统计数据效能** | 仅能在单国内部使用；跨国比较因概念与社会语境差异而失效 | 追求建立跨越国界的通用指标体系与量化模型 |
 > | **教育目标界定** | 坚信统计方法只能测量结果，**绝无法定义教育的宗旨与目标** | 试图通过常模与效率指标反向规范教育行为 |
-> | **典型案例批判** | 汉斯严厉批判战后美国滥用智商测验推导北欧白人优于斯拉夫或意大利移民的伪科学种族偏见 | 依赖标准化测验与心理智商度量判定群体优劣 |
+> | **典型案例批判** | 汉斯严厉批判战后美国滥用智商测验推导北欧白人优于斯拉夫或意大利移民的伪科学种族偏见 | 依赖[[Standardized Tests\|标准化测验]]与心理智商度量判定群体优劣 |
 
 与此同时，四位学者全员浸润于西方古典人文教化（*[[Paideia]]*）传统，坚信启蒙理智与公民自由，并在解释中赋予观念、理想与文化形态高于经济物质的决定性权重。（pp.40–42）
 
@@ -403,7 +405,7 @@ updated: 2026-12-14
 >
 > - **理性主义时代的启蒙科学与世俗国家塑造（Rationalism）**
 >
->   [[Francis Bacon|培根]]、[[René Descartes\|笛卡尔]]、洛克、[[Jean-Jacques Rousseau\|卢梭]]与康德掀起的科学革命与[[Enlightenment\|启蒙运动]]，以人类自主理性、经验观察与自然法则彻底驱逐了传统神学权威与经院残余。启蒙哲人坚信人性的无限可塑性与通过教育实现社会进步的历史乐观主义；卢梭《爱弥儿》开创遵循儿童天性的自然主义教育，[[Johann Heinrich Pestalozzi\|裴斯泰洛齐]]推进现代要素教学法。在政治维度上，民族主权国家崛起并将教育视为培育公民国家认同、传播科学知识与强化[[Competitiveness|国家竞争力]]的战略工具，国家政权逐步从教会手中收回教育领导权（如普鲁士 1794 年《普通邦法》与法国大革命及拿破仑帝国大学），由此确立了由国家集中规划的现代公共教育系统。
+>   [[Francis Bacon|培根]]、[[René Descartes\|笛卡尔]]、洛克、[[Jean-Jacques Rousseau\|卢梭]]与康德掀起的科学革命与[[Enlightenment\|启蒙运动]]，以人类自主理性、经验观察与[[Natural Order|自然法则]]彻底驱逐了传统神学权威与经院残余。启蒙哲人坚信人性的无限可塑性与通过教育实现社会进步的历史乐观主义；卢梭《爱弥儿》开创遵循儿童天性的自然主义教育，[[Johann Heinrich Pestalozzi\|裴斯泰洛齐]]推进现代要素教学法。在政治维度上，民族主权国家崛起并将教育视为培育公民国家认同、传播科学知识与强化[[Competitiveness|国家竞争力]]的战略工具，国家政权逐步从教会手中收回教育领导权（如普鲁士 1794 年《普通邦法》与法国大革命及拿破仑帝国大学），由此确立了由国家集中规划的现代公共教育系统。
 >
 > - **工业科学技术时期的大众教育与人性异化危机（Science and Technology）**
 >

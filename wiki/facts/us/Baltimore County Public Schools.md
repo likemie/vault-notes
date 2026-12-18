@@ -9,7 +9,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Absorptive Capacity]]"
   - "[[Champ]]"
   - "[[Socioeconomic Status]]"
+  - "[[Standardized Tests]]"
   - "[[Formative Assessment]]"
   - "[[Logic Model]]"
   - "[[Success Criteria]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-07
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -58,7 +59,7 @@ updated: 2026-12-13
 
 > [!org-context] 机构背景
 > - **地理位置与生源结构** 位于美国马里兰州；全学区人口与[[Socioeconomic Status|社会经济背景]]多元，接近 50% 的在校学生符合免费或减价餐（free or reduced-price meals）资格。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 114, 118)]]
-> - **学业基线位置** 学区在马里兰州 PARCC 标准化测验中的整体熟练率通常低于 40%，大致接近但略低于马里兰州平均水平，低于州内经济条件更优的学区。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 118)]]
+> - **学业基线位置** 学区在马里兰州 PARCC [[Standardized Tests|标准化测验]]中的整体熟练率通常低于 40%，大致接近但略低于马里兰州平均水平，低于州内经济条件更优的学区。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 118)]]
 > - **政策改革契机** 为推动课堂教学向学生中心与 21 世纪学习转型，并改善全学区学校间的数字设备与资源接入公平，学区启动了覆盖小学至高中的系统性技术整合工程。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 114–115, 123)]]
 
 ---

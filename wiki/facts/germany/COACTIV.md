@@ -11,7 +11,7 @@ subtype: program
 region: "germany"
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 42
+fact_related_count: 43
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Cognitive Bias]]"
   - "[[Document]]"
+  - "[[Standardized Tests]]"
   - "[[Subject Didactics]]"
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
@@ -76,7 +77,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-10-17
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -154,7 +155,7 @@ updated: 2026-12-08
 > > - **前沿严格追踪视角（Baumert et al., 2010; Kunter et al., 2011; [[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Koller_2014_WhatWorks|Köller, 2014]]）** COACTIV 严格证实经过专业化训练的学科教学知识对深层认知具有不可替代的驱动价值。[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 437]]）借此实例确立[[Stability vs. Variability Dilemma|变异性假说]]；柯勒（[[Argument_Koller_2014_WhatWorks|Köller, 2014, p. 32]]）进一步依据追踪结果直接驳斥[[John Hattie|哈蒂]]低估教师学科专业知识（$d = 0.09$）的论断，确证学科知识是发展教学法知识与促成学业增长的必要基底。
 
 > [!lessons] 经验教训与启示
-> - **方法学启示** 证实教师专业能力研究必须摆脱“任教资历”或“资格证书”等粗糙代理指标，依托情境化标准化测验直接测定学科教学法知识（PCK）与学科知识（CK）。
+> - **方法学启示** 证实教师专业能力研究必须摆脱“任教资历”或“资格证书”等粗糙代理指标，依托情境化[[Standardized Tests|标准化测验]]直接测定学科教学法知识（PCK）与学科知识（CK）。
 > - **对教师教育改革的启示** 实证确证学科知识是发展高质量教学法诊断与认知激活能力的必要基石，为大学阶段强化高阶学科专业训练与[[Subject Didactics|学科教学论]]深度融合提供了坚实循证依据。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, p. 32)]]
 
 ---

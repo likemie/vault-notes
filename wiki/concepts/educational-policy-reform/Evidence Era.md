@@ -6,7 +6,7 @@ aliases:
 summary: "由 Helgetun & Menter 提出的教育治理范式概念，指教育政策合法化超越单纯依靠量化指标的测量时代，演进为借助学术引用、国际最佳实践、医学类比与随机对照试验等多维证据修辞确立正当性的治理新阶段"
 type: concept
 domain: "educational-policy-reform"
-related_count: 30
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -19,10 +19,12 @@ related_concepts:
   - "[[Champ]]"
   - "[[Rationalized Myth]]"
   - "[[Governing by Numbers]]"
+  - "[[Academisation]]"
   - "[[Discourse]]"
   - "[[Document]]"
   - "[[Reflexivity]]"
   - "[[Problematisation]]"
+  - "[[Standardized Tests]]"
   - "[[Performance Indicators]]"
   - "[[Causality]]"
   - "[[Policy Borrowing]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-16
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -64,7 +66,7 @@ updated: 2026-11-11
 
 > [!concept-lens] 概念透镜
 > - **含义** 揭示当代教育治理中政策合法化修辞从单一[[Governing by Numbers\|数字治理]]向全方位科学证据包装的范式演进。
-> - **用途** 帮助分析政策白皮书中的学术化引证风格、智库与专业团体在证据中介中的角色，以及循证修辞如何重构专业[[Discourse|话语]]权。
+> - **用途** 帮助分析政策白皮书中的[[Academisation|学术化]]引证风格、智库与专业团体在证据中介中的角色，以及循证修辞如何重构专业[[Discourse|话语]]权。
 > - **边界** 并不意味着政策制定真正变得完全由科学理性主导，是指诉诸证据成为了政策合法化不可或缺的制度性仪式与文化认知脚本。
 
 > [!citation-card] 从测量时代向证据时代的范式演进
@@ -73,7 +75,7 @@ updated: 2026-11-11
 > *The term 'evidence era' has become more apt than 'age of measurement' to indicate how even though large-scale data uses are still central, they are not alone, and require new forms of [[Problematisation|problematization]].*
 
 > [!boundary]- 概念边界
-> - 不等于 测量时代（Age of Measurement） — 测量时代的核心支柱是大规模标准化测验、[[Performance Indicators\|绩效指标]]与量化审计监控；证据时代则将测量数据整合进更庞大的[[Evidence Network\|证据网络]]中，吸收了学术文章引用、临床实践模式与[[Causality\|因果推断]]实验。
+> - 不等于 测量时代（Age of Measurement） — 测量时代的核心支柱是大规模[[Standardized Tests|标准化测验]]、[[Performance Indicators\|绩效指标]]与量化审计监控；证据时代则将测量数据整合进更庞大的[[Evidence Network\|证据网络]]中，吸收了学术文章引用、临床实践模式与[[Causality\|因果推断]]实验。
 > - 不等于 科学决策的完全实现 — 证据时代的本质是证据成为主导性合理化神话，政策深层仍受意识形态与适宜性逻辑驱动。
 
 ---

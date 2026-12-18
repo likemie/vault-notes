@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 20
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -31,19 +31,24 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Comparative Pedagogy]]"
   - "[[Lifelong Learning]]"
+  - "[[Neoliberalism]]"
+  - "[[Standardized Tests]]"
   - "[[Creativity]]"
   - "[[Formative Assessment]]"
   - "[[Learner Autonomy]]"
   - "[[Champ]]"
+  - "[[Determinism]]"
   - "[[Intangible Spiritual Forces]]"
   - "[[Protean Episteme]]"
 related_theories:
   - "[[Situative Perspective]]"
-related_methods: []
+related_methods:
+  - "[[Qualitative Interview]]"
 related_instruments: []
 related_persons:
   - "[[Robin Alexander]]"
   - "[[David P. Phillips]]"
+  - "[[Alexandre de Rhodes]]"
   - "[[Michael Sadler]]"
   - "[[Andreas Kazamias]]"
 related_facts:
@@ -55,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-01
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -66,7 +71,7 @@ updated: 2026-12-07
 > - **代表贡献** 提出微观“学习学”（Learnology）跨国比较框架；主持英法初等教育评价与体验跨国比较项目（[[Picking Up the Pace|PACE 项目]]）；与[[Robin Alexander|罗宾·亚历山大]]、[[David P. Phillips|戴维·菲利普斯]]合著《从比较中学习》（*Learning from Comparing*, 1999），推动英国比较教育对课堂、情境与文化的关注。
 
 > [!citation-card] 人物定位的关键来源
-> 在英国比较教育的学术版图上，存在着若干鲜明的[[Epistemology|认识论]]与方法论特征及全新取向：首先，重新强调了多年前被称为‘[[Comparative Pedagogy|比较教学论]]’的领域——这是教育过程中至关重要的维度，以及布罗德富特所称的教育‘学习学’（Alexander et al., 1999; Broadfoot, 1999）；其次，重申了英国对情境与文化的传统关注……这两大认识论侧重点使英国比较教育比美国更具人文关怀，对世界的阐释也较少受到机械和功利性经济动机的驱使。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 155)]]
+> 在英国比较教育的学术版图上，存在着若干鲜明的[[Epistemology|认识论]]与方法论特征及全新取向：首先，重新强调了多年前被称为‘[[Comparative Pedagogy|比较教学论]]’的领域——这是教育过程中至关重要的维度，以及布[[Alexandre de Rhodes|罗德]]富特所称的教育‘学习学’（Alexander et al., 1999; Broadfoot, 1999）；其次，重申了英国对情境与文化的传统关注……这两大认识论侧重点使英国比较教育比美国更具人文关怀，对世界的阐释也较少受到机械和功利性经济动机的驱使。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 155)]]
 >
 > *First, there is the renewed emphasis on what many years back we had called 'comparative pedagogy', a most important aspect of the process of education, and what Broadfoot has called 'learneology' of education (Alexander et al., 1999; Broadfoot, 1999). Second, I wish to underline the British traditional and lately reinvented emphasis on contexts and cultures... These two epistemic emphases render the British comparative education more human and humane than the American, and the way of reading the world less mechanistically and economically motivated (Kazamias, 2001).*
 
@@ -90,7 +95,7 @@ updated: 2026-12-07
 >   - **代表著作** *Education, Assessment and Society: A Sociological Analysis* (1996); *Learning from Comparing* (1999); *Towards a neo-comparative 'learnology' of education* (1999)。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 155)]]
 >   - **关键概念／方法** [[Learnology|微观学习学]]、[[Comparative Pedagogy|比较教学论]]、课堂生态学。
 >   - **阶段转向** 与亚历山大等学者合作，推动比较教育研究由宏观体制描述向微观课堂与学习者经验延伸。
-> - **2000s–至今 — 评价功能调和与[[Lifelong Learning|终身学习]]支持** 反思新自由主义问责制与标准化测验对学生[[Creativity|创造力]]的影响，倡导促进学习的评价（[[Formative Assessment|assessment for learning]], AfL）。
+> - **2000s–至今 — 评价功能调和与[[Lifelong Learning|终身学习]]支持** 反思[[Neoliberalism|新自由主义]]问责制与[[Standardized Tests|标准化测验]]对学生[[Creativity|创造力]]的影响，倡导促进学习的评价（[[Formative Assessment|assessment for learning]], AfL）。
 >   - **代表著作** *Assessment: Resolving the Third-Generation Conflict* (2000); *Empowering Learners Through Assessment* (2007)。
 >   - **关键概念／方法** 发展性评价、[[Learner Autonomy|自主学习]]者认同、评价生态学。
 >   - **阶段转向** 结合全球化背景，探索通过评价机制支持学习者适应复杂多变的社会需求。
@@ -106,7 +111,7 @@ updated: 2026-12-07
 > > *Towards a neo-comparative 'learnology' of education that places the learner, their identity and the cultural mediation of assessment at the very heart of international educational research (Broadfoot, 1999).*
 
 > [!person-thesis] 主张二｜地方微观情境知识是理解教育实践的基础，不可被宏观普适政策模型取代
-> 比较教育研究需要秉持[[Situative Perspective|情境观]]考察课堂教学与评价。地方微观层面的文化传统、教师实践与学生体验构成了独特的生态系统，宏观层面的决定论政策设计若脱离对微观具体情境的经验考察，将难以解释地方实践的多样性与复杂性。[[Argument_Vavrus_2006_CICE|(Broadfoot, 1999; Vavrus & Bartlett, 2006, pp. 96, 100)]]
+> 比较教育研究需要秉持[[Situative Perspective|情境观]]考察课堂教学与评价。地方微观层面的文化传统、教师实践与学生体验构成了独特的生态系统，宏观层面的[[Determinism|决定论]]政策设计若脱离对微观具体情境的经验考察，将难以解释地方实践的多样性与复杂性。[[Argument_Vavrus_2006_CICE|(Broadfoot, 1999; Vavrus & Bartlett, 2006, pp. 96, 100)]]
 >
 > > [!thesis-quote] Vavrus and Bartlett 转述 Broadfoot（1999）
 > > 深入探究地方情境中的教学与评价过程，要求比较教育超越跨国普遍主义概括，转向对微观情境特异性的多学科审视。[[Argument_Vavrus_2006_CICE|(Broadfoot, 1999; Vavrus & Bartlett, 2006, pp. 96, 100)]]
@@ -117,7 +122,7 @@ updated: 2026-12-07
 
 > [!influence-path] 影响路径
 > - **理论路径** 提出的微观[[Learnology|学习学]]为跨文化教育评价与比较教学论提供了概念分析视角，拓展了比较教育对课堂与学习者主体的关注。
-> - **方法路径** 结合长期跨国课堂追踪（如 PACE 项目）与质性访谈，为微观比较研究提供了课堂生态与多学科情境分析的方法范例。
+> - **方法路径** 结合长期跨国课堂追踪（如 PACE 项目）与[[Qualitative Interview|质性访谈]]，为微观比较研究提供了课堂生态与多学科情境分析的方法范例。
 > - **政策路径** 针对标准化测验与问责制度的反思，直接启发了英国及国际组织对“促进学习的评价”（AfL）和终身学习能力培育的政策讨论。
 
 > [!evidence-grid-a] 相关研究索引

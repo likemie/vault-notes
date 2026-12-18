@@ -8,7 +8,7 @@ aliases:
 summary: "批判性思维测评是对个体在论证分析、证据评价、推论构建与反思判断等高阶认知技能及求真探究倾向的操作化测量与促学评价；在教育与心理研究中用于量化学业增益、诊断思维短板并检验课程对齐与构念效度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 74
+related_count: 75
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Critical Thinking Disposition]]"
   - "[[Rote Learning]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Interaction Effect]]"
   - "[[Executive Function]]"
   - "[[Problem Solving]]"
@@ -101,7 +102,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -167,7 +168,7 @@ updated: 2026-12-12
 ---
 
 > [!concept-proposition] 命题一｜[[Multiple-Choice Questions|客观选择题]]测验存在[[Construct|构念]]代表性不足，难以测度主动生成性高阶论证
-> **题型格式与认知效度** 探讨标准化测试中选项辨析与真实[[Higher-Order Thinking Skills\|高阶思维]]加工之间的认知鸿沟。
+> **题型格式与认知效度** 探讨[[Standardized Tests|标准化测试]]中选项辨析与真实[[Higher-Order Thinking Skills\|高阶思维]]加工之间的认知鸿沟。
 >
 > > [!claim] Frederiksen, N.; Lane, S.; Shepard, L. A.; Bouckaert, M.
 > > **选项再认与主动生成的认知鸿沟** 传统客观[[Multiple-Choice Questions\|多项选择题]]（MCQs）虽然具备极高的心理测量学[[Reliability\|信度]]与低廉的自动化评分成本，但受限于题型格式，测量的只是学生从预设答案中辨析正误的“再认（Recognition）”能力，无法激活真实世界专业实践中至关重要的“主动生成（Generation）”新论点、构想替代解释与构建复杂论证的高级认知加工，存在严重的[[Construct\|构念]]代表性不足（Construct Underrepresentation）。因此，单纯依靠选择题统考无法全面表征[[Critical Thinking\|批判性思维]]全貌。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, pp. 24–26)]]

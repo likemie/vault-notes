@@ -8,7 +8,7 @@ aliases:
 summary: "西方教育思想史上关于知识组织和传授的一对经典二元范式：disciplina 侧重既有知识的灌训与规训，doctrina 侧重知识的动态生产与开放更新。在当代超国家治理与循证教育中，跨国测评排位赛与新泰勒主义清单监控作为强有力的远处规训机制（disciplina），将教学活动窄化为数据合规，严重压制了教育的人文关系建构与批判性审议（doctrina）。"
 type: concept
 domain: "educational-philosophy"
-related_count: 67
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Paradigm]]"
   - "[[Knowledge Production]]"
+  - "[[Standardized Tests]]"
   - "[[Epochal Key Problems]]"
   - "[[Performance Indicators]]"
   - "[[Scientific Literacy]]"
@@ -93,7 +94,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-06-22
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -123,7 +124,7 @@ updated: 2026-12-17
 > | **核心指向** | 巩固、存储并复制既有的知识与规范（[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, p. 5]]）。 | 生产、质疑、调整并更新人类的知识系统。 |
 > | **教育手段** | 方法灌输、纪律约束、流程标准化与失误纠正。 | 行动者反思、师生协作、批判性对话与未知探索。 |
 > | **时间取向** | 面向过去（维护传统的稳定性与技能再生产）。 | 面向未知与开放的未来（非预设的生成过程）。 |
-> | **政策与实践表现** | 标准化测试、成果导向课程、清单打卡、全景式绩效监控。 | 跨学科探究、围绕[[Epochal Key Problems\|时代关键问题]]的共同体审议、关系性育人。 |
+> | **政策与实践表现** | [[Standardized Tests\|标准化测试]]、成果导向课程、清单打卡、全景式绩效监控。 | 跨学科探究、围绕[[Epochal Key Problems\|时代关键问题]]的共同体审议、关系性育人。 |
 
 ---
 

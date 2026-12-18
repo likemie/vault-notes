@@ -16,7 +16,7 @@ title: "Argument_Keddie_2020_JEAH"
 argument_key: "Argument_Keddie_2020_JEAH"
 argument_display_title: "School autonomy, marketisation and social justice: the plight of principals and schools"
 argument_kind: "journal-article"
-argument_related_count: 12
+argument_related_count: 13
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[School Autonomy]]"
   - "[[Theoretical Standpoint]]"
   - "[[Document]]"
+  - "[[Standardized Tests]]"
   - "[[System-Wide Improvement]]"
   - "[[Socioeconomic Status]]"
 related_theories: []
@@ -52,7 +53,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-02'
-updated: 2026-11-11
+updated: 2026-12-18
 year: 2020
 doi: ""
 citation_aliases:
@@ -76,7 +77,7 @@ citation_aliases:
 > [!example] 核心论证
 > 1. **原则上的支持与现实的腐败** 大多数利益相关者原则上支持[[School Autonomy\|学校自主权]]（因其允许地方化决策和灵活资源配置），但指出在现实中，自主权"并非真正的自主权"，因为它被竞争和外部问责的边界所限定。
 >
-> 2. **市场逻辑的系统性腐蚀** 市场逻辑——竞争（通过 [[My School Website\|My School]]）、经济效率（通过预算下放）和公共问责（通过标准化测试）——将自主权从潜在的公平工具转变为制造不平等的机制。这些逻辑"对儿童是有毒的"——儿童存在于"赢家/输家"市场等级中的观念与教育的公共产品本质相悖。
+> 2. **市场逻辑的系统性腐蚀** 市场逻辑——竞争（通过 [[My School Website\|My School]]）、经济效率（通过预算下放）和公共问责（通过[[Standardized Tests|标准化测试]]）——将自主权从潜在的公平工具转变为制造不平等的机制。这些逻辑"对儿童是有毒的"——儿童存在于"赢家/输家"市场等级中的观念与教育的公共产品本质相悖。
 >
 > 3. **校长的困境**
 >    - 预算自主权缺乏透明度和问责：公平资金的使用不受监控，"除了校长没有人知道"资金流向

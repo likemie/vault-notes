@@ -12,7 +12,7 @@ subtype: organization
 region: denmark
 fact_region: "denmark"
 fact_kind: "organization"
-fact_related_count: 21
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -31,8 +31,10 @@ related_concepts:
   - "[[Differentiated Instruction]]"
   - "[[Academic Achievement]]"
   - "[[Categorical Funding]]"
+  - "[[Standardized Tests]]"
   - "[[Document]]"
   - "[[Classroom Management]]"
+  - "[[Immigrant Status]]"
   - "[[Extending School Time]]"
   - "[[Policy-Based Evidence-Making]]"
   - "[[Evidence-Based Policy-Making]]"
@@ -52,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-09
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -94,7 +96,7 @@ updated: 2026-11-11
 
 > [!pathways] 证据供给与政策转化机制
 > - **[[Categorical Funding|委托研究]]与快速转化** 接受教育部等中央部委直接委托，针对既定政策议题开展快速调研并产出实证咨询专报。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 534, 539)]]
-> - **大样本计量建模** 依托丹麦完善的国民微观注册数据库（Administrative Register Data），将学校组织特征、师资配置与学生标准化测试成绩实施高精度匹配分析。
+> - **大样本计量建模** 依托丹麦完善的国民微观注册数据库（Administrative Register Data），将学校组织特征、师资配置与学生[[Standardized Tests|标准化测试]]成绩实施高精度匹配分析。
 > - **政策议程契合度筛选** 丹麦决策系统在推行公立学校改革时，高度依赖 SFI 提供的组织诊断与领导力评估报告作为政策合法化的核心依据。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 534, 539)]]
 
 ---
@@ -102,7 +104,7 @@ updated: 2026-11-11
 > [!finding-cards] 核心研究成果与教育报告
 > - **学校领导力专题调查（2011）** 《公立学校的领导力：学校管理的条件与形式》（*Ledelse af folkeskolerne – vilkår og former for skoleledelse*），全面测定丹麦公立学校校长的管理权力边界与治理方式，成为 2014 公立学校改革提案正式引证的 4 份核心政策[[Document|文献]]之一。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 534, 547)]]
 > - **教师与教学质量监测报告（2013）** 《教师、教学与学生表现》（*Lærere, undervisning og elevpræstationer i folkeskolen*），系统检验显性[[Classroom Management|课堂管理]]与教师合作对学生学业成绩的促进作用，被视作丹麦基础教育规模最大、方法最严密的本土循证成果之一。
-> - **福利与弱势群体[[Cohort Study|追踪研究]]** 持续产出针对移民背景学生、特殊教育需求群体学业表现的纵向追踪实证分析。
+> - **福利与弱势群体[[Cohort Study|追踪研究]]** 持续产出针对[[Immigrant Status|移民背景]]学生、特殊教育需求群体学业表现的纵向追踪实证分析。
 
 ---
 

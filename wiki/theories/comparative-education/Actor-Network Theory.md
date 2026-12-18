@@ -8,9 +8,9 @@ aliases:
 summary: "起源于布鲁诺·拉图尔、米歇尔·卡隆与约翰·劳的科学技术学（STS）社会理论与方法论框架，将社会与制度理解为人类与非人类行动者通过持续转译与关系物质性生成的异质网络。在比较教育研究中，它被用于解构国家中心主义与政策借用假设，通过追踪多尺度网络、互客体性、耐用客体装配（教科书、测评量规、技术协议、立法条款）与关系空间，揭示隐藏在教育改革与远处治理背后的非线性转译、变异及公私权力重组机制。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 60
-theory_related_level: 6
-theory_related_stars: "💎💎"
+theory_related_count: 74
+theory_related_level: 7
+theory_related_stars: "💎💎⭐"
 theory_related_color: "#fef3c7"
 tags:
   - social-theory
@@ -33,13 +33,20 @@ related_concepts:
   - "[[Topological Spatialisation]]"
   - "[[Data Infrastructure]]"
   - "[[Venture Philanthropy]]"
+  - "[[Research Universities]]"
+  - "[[Epistemic Governance]]"
+  - "[[Professional Support Staff]]"
+  - "[[Policy Network]]"
   - "[[Transfer Translation Transformation]]"
   - "[[Posthumanism]]"
+  - "[[Standardized Tests]]"
   - "[[Doxa]]"
   - "[[Independent Variable]]"
   - "[[Effective Teaching]]"
-  - "[[Policy Network]]"
   - "[[Educational Brokerage Agency]]"
+  - "[[Technology Transfer]]"
+  - "[[Problem Finding]]"
+  - "[[Knowledge Production]]"
   - "[[Research Question]]"
   - "[[Champ]]"
   - "[[Unit of Analysis]]"
@@ -48,19 +55,22 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[Variable]]"
   - "[[Rich and Thick Description]]"
+  - "[[International Baccalaureate]]"
   - "[[Co-affiliation]]"
-  - "[[Professional Support Staff]]"
 related_theories:
   - "[[Governing at a Distance]]"
   - "[[Post-structuralism]]"
   - "[[Cycle of Credit]]"
+  - "[[Beyond-Human Spatialities]]"
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Qualitative Observation]]"
   - "[[Analytic Framework]]"
   - "[[Network Ethnography]]"
   - "[[Item Response Theory]]"
-  - "[[Randomised Controlled Trials]]"
   - "[[Ethnography]]"
+  - "[[Cohort Study]]"
+  - "[[Randomised Controlled Trials]]"
 related_persons:
   - "[[Baruch Spinoza]]"
   - "[[Bruno Latour]]"
@@ -72,6 +82,7 @@ related_facts:
   - "[[PISA]]"
   - "[[OECD]]"
   - "[[Australian Education Research Organisation]]"
+  - "[[McKinsey & Company]]"
   - "[[Social Ventures Australia]]"
   - "[[Education Endowment Foundation]]"
   - "[[Sutton Trust]]"
@@ -83,11 +94,14 @@ related_arguments:
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Hartong_2018_GSE]]"
   - "[[Argument_DeJong_2024_SHE]]"
+  - "[[Argument_Beech_2025_CE]]"
   - "[[Argument_Li_2025_HSSC]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
+  - "[[Argument_Resnik_2019_CSE]]"
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -116,8 +130,8 @@ updated: 2026-12-15
 > - **2015–2023 — 比较教育[[Policy Mobility\|政策流动]]转向** Beech & Artopoulos 将 ANT 引入跨国数字教育，提出超越领土国家的“[[Relational Space\|关系空间]]”政策流通论；Klerides 追溯比较教育引入 ANT 以解构全球治理流动[[Discourse|话语]]与基准测评[[Governing at a Distance\|远处治理]]黑箱。（[[Argument_Beech_2015_GSE\|Beech & Artopoulos, 2015, pp. 8–11]]；[[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]]）
 > - **2018 — 拓扑学空间化与国家[[Center of Calculation\|计算中心]]** [[Sigrid Hartong\|西格丽德·哈通]]（Sigrid Hartong）将 ANT 的[[Center of Calculation\|计算中心]]（Centers of Calculation）与[[Topological Spatialisation\|拓扑空间]]理论结合，考察德国绩效[[Data Infrastructure\|数据基础设施]]（[[Institute for Educational Quality Improvement\|IQB]]、[[Vergleichsarbeiten\|VERA]]）如何在维持地方文化主权的同时，通过不变移动物（统一题库、数字练习平台）实现跨尺度的远处治理与拓扑政策重组。（[[Argument_Hartong_2018_GSE\|Hartong, 2018, pp. 134–146]]）
 > - **2022 — 无生命客体装配与国家科研中介批判** 埃玛·罗威（Emma Rowe）结合[[Network Ethnography\|网络民族志]]，提出“无生命客体的装配”，揭示《公司法》注册架构、董事交叉兼职与标准化量规如何将跨国[[Venture Philanthropy\|风险慈善]]网络装配为看似客观中立的国家中介实体。（[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 1–5]]）
-> - **2024 — 高校内部多岗位项目转译追踪议程** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 将 ANT 引入研究型大学内部知识治理分析，提出结合[[Cycle of Credit|信用循环]]，按田野追踪方式考察同一科研项目在穿过学者与多类专业支持人员网络时如何发生利益转译并改变研究走向（p. 1058）。
-> - **2025 — 超越人类空间转向与人造物偏倚反思** [[Argument_Beech_2025_CE|Beech et al. (2025, pp. 188–189)]] 肯定了 [[Radhika Gorur|Gorur (2011)]]、Piattoeva (2018) 等沿袭 ANT 将评估工具与[[Data Infrastructure|数据基础设施]]纳入跨国政策网络分析的贡献，同时推动比较教育从人造技术中继器进一步迈向自然物质与[[Beyond-Human Spatialities|超越人类的空间性]]。
+> - **2024 — 高校内部多岗位项目转译追踪议程** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 将 ANT 引入[[Research Universities|研究型大学]]内部[[Epistemic Governance|知识治理]]分析，提出结合[[Cycle of Credit|信用循环]]，按田野追踪方式考察同一科研项目在穿过学者与多类[[Professional Support Staff|专业支持人员]]网络时如何发生利益转译并改变研究走向（p. 1058）。
+> - **2025 — 超越人类空间转向与人造物偏倚反思** [[Argument_Beech_2025_CE|Beech et al. (2025, pp. 188–189)]] 肯定了 Gorur (2011)、Piattoeva (2018) 等沿袭 ANT 将评估工具与[[Data Infrastructure|数据基础设施]]纳入跨国[[Policy Network|政策网络]]分析的贡献，同时推动比较教育从人造技术中继器进一步迈向自然物质与[[Beyond-Human Spatialities|超越人类的空间性]]。
 
 ---
 
@@ -130,7 +144,7 @@ updated: 2026-12-15
 > | [[Posthumanism\|广义对称性（Generalized Symmetry）]] | 原则 / 假设 | 在分析起点赋予人类与非人类以对等的能动资格，不预设人类的主体特权。 |
 > | [[Relational Space\|关系性空间（Relational Space）]] | 概念 | 将空间视为网络关系拓扑生产的效果，而非容纳社会过程的静态欧几里得容器。 |
 > | [[Center of Calculation\|计算中心（Centers of Calculation）]] | 结构 / 机制 | 汇聚、编码与处理远处异质材料并重新输出标准化指令或基准的中央节点（Latour, 1987; [[Argument_Hartong_2018_GSE\|Hartong, 2018]]）。 |
-> | 不变移动物（Immutable Mobiles） | 构件 | 能够在广袤地理空间中自由传输且保持内部信息与格式不失真的耐用载体（如标准化测验、编码量规、数据表格）。 |
+> | 不变移动物（Immutable Mobiles） | 构件 | 能够在广袤地理空间中自由传输且保持内部信息与格式不失真的耐用载体（如[[Standardized Tests\|标准化测验]]、编码量规、数据表格）。 |
 > | 耐用材料（Durable Materials） | 机制 | 将社会关系具身于法规、章程、硬件中以克服瞬时性并维系长程秩序的策略（Law, 1992）。 |
 > | 互客体性（Interobjectivity） | 概念 | 复杂社会互动借由客体构成的层叠网络实现秩序固化与权力传导（Latour, 2002; [[Argument_Rowe_2022_IJER\|Rowe, 2022]]）。 |
 > | 黑箱化（Black-boxing） | 状态 | 网络运作高度稳定后，内部异质博弈与利益妥协被遮蔽为[[Doxa\|不言自明]]的客观工具或事实。 |
@@ -153,7 +167,7 @@ updated: 2026-12-15
 > 将社会关系具身于耐用材料（durable materials，如公司章程、法律修订案、标准化量规、咨询合同）中，是一种高效的秩序化策略。无生命客体能够跨越广袤地理空间维系形状，使科研事实与政策指令产生普遍性表象；与此同时，这种由客观仪器与法规文本构成的“互客体性”黑箱，往往掩盖了私营金融资本、智库游说与商业分包网络在国家行政内部的深层筑巢，规避了民主公开审议。（Law, 1992; Latour, 2002; [[Argument_Rowe_2022_IJER\|Rowe, 2022]]）
 
 > [!example|notitle]
-> 澳大利亚国家[[Educational Brokerage Agency\|证据中介机构]][[Australian Education Research Organisation\|澳大利亚教育研究组织]]（AERO）对外标榜为客观中立的公共机构（犹如荒原上的防野狗围栏），但维系该机构的是依据《公司法》注册的担保有限法律实体、特许慈善界合作的法案修正案及排他性因果量规；整套耐用装配将麦肯锡背景的[[Social Ventures Australia\|澳大利亚社会创投]]（SVA）及跨国金融资本合法嵌入国家科研议程，并赋予其审计保密豁免。（[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 1–5, 11]]）
+> 澳大利亚国家[[Educational Brokerage Agency\|证据中介机构]][[Australian Education Research Organisation\|澳大利亚教育研究组织]]（AERO）对外标榜为客观中立的公共机构（犹如荒原上的防野狗围栏），但维系该机构的是依据《公司法》注册的担保有限法律实体、特许慈善界合作的法案修正案及排他性因果量规；整套耐用装配将[[McKinsey & Company|麦肯锡]]背景的[[Social Ventures Australia\|澳大利亚社会创投]]（SVA）及跨国金融资本合法嵌入国家科研议程，并赋予其审计保密豁免。（[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 1–5, 11]]）
 
 > [!theory-proposition] 命题四｜[[Center of Calculation\|计算中心]]与拓扑[[Data Infrastructure\|数据基础设施]]能够跨越行政与地理阻隔实现远处治理与政策重组
 > 政策网络无需依赖传统的层级行政命令或领土强制，而是通过设立专门的[[Center of Calculation\|计算中心]]（Centers of Calculation），向边缘学校和课堂输送标准化测试题库与自适应练习系统等“不变移动物”（Immutable Mobiles），并在中心汇集、清洗和再处理各州绩效数据。这种社会-技术装配将远处的国际和国家质量基准直接“折叠”（folding）进微观日常教学，在尊重地方形式自治的同时实现了对教育系统的精细远处治理。（Latour, 1987; [[Argument_Hartong_2018_GSE\|Hartong, 2018, pp. 136–144]]）
@@ -162,10 +176,10 @@ updated: 2026-12-15
 > 德国[[Institute for Educational Quality Improvement\|柏林教育质量发展研究所]]（IQB）作为国家计算中心，通过开发经[[Item Response Theory\|项目反应理论]]（IRT）校准的统一题库与校际比较诊断（[[Vergleichsarbeiten\|VERA]]），将国家教育标准直接下沉至 16 个联邦州的数万间教室，在未触动宪法文化主权壁垒的前提下重组了全国教育政策空间。（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]）
 
 > [!theory-proposition] 命题五｜科研项目在高校内部与外部多岗位网络流转中经历多义转译并改变知识产出性质
-> 同一科研工作进入大学内部治理与外部合作网络后，会依据不同专业支持岗位（包括学者、资助顾问、伦理与数据保护官、财务会计、技术转移官员与传播顾问）的职责位置及制度逻辑被赋予截然不同的问题界定；随着研究项目沿该异质网络流转，各节点之间的利益磋商与材料修改不仅调整研究方案，还可能把企业等外部行动者直接连入传统学术网络，从而改变最终知识的性质与社会影响。（[[Argument_DeJong_2024_SHE|de Jong & del Junco, 2024, p. 1058]]）
+> 同一科研工作进入大学内部治理与外部合作网络后，会依据不同专业支持岗位（包括学者、资助顾问、伦理与数据保护官、财务会计、[[Technology Transfer|技术转移]]官员与传播顾问）的职责位置及[[Institutional Logics|制度逻辑]]被赋予截然不同的[[Problem Finding|问题界定]]；随着研究项目沿该异质网络流转，各节点之间的利益磋商与材料修改不仅调整研究方案，还可能把企业等外部行动者直接连入传统学术网络，从而改变最终知识的性质与社会影响。（[[Argument_DeJong_2024_SHE|de Jong & del Junco, 2024, p. 1058]]）
 
 > [!example|notitle]
-> 在 [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 给出的高校分析推演中，同一个研究项目在学者眼中是同行声誉积累机会，在资助顾问眼中是可吸引经费的项目标的，在伦理与数据保护官眼中是潜在机构声誉风险点，在财务会计眼中是收支流水，在技术转移官员眼中是校企合作与商业卖点，在传播顾问眼中则是提升媒体能见度的素材；借助民族志追踪研究项目如何穿过上述网络并接受修改，能够把非教职行政工作与知识生产变化直接关联起来（p. 1058）。
+> 在 [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 给出的高校分析推演中，同一个研究项目在学者眼中是同行声誉积累机会，在资助顾问眼中是可吸引经费的项目标的，在伦理与数据保护官眼中是潜在机构声誉风险点，在财务会计眼中是收支流水，在技术转移官员眼中是校企合作与商业卖点，在传播顾问眼中则是提升媒体能见度的素材；借助[[Ethnography|民族志]][[Cohort Study|追踪研究]]项目如何穿过上述网络并接受修改，能够把非教职行政工作与[[Knowledge Production|知识生产]]变化直接关联起来（p. 1058）。
 
 > [!mechanism-map]- 多尺度行动者网络转译、计算中心与远处治理机制
 > ```mermaid

@@ -7,7 +7,7 @@ title: "Argument_Koller_2014_WhatWorks"
 argument_key: "Argument_Koller_2014_WhatWorks"
 argument_display_title: "What works best in school? Hatties Befunde zu Effekten von Schul- und Unterrichtsvariablen auf Schulleistungen"
 argument_kind: "book-chapter"
-argument_related_count: 55
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -77,6 +77,7 @@ related_concepts:
   - "[[Learning Outcomes]]"
   - "[[Success Criteria]]"
   - "[[Structured Teaching]]"
+  - "[[Standardized Tests]]"
 related_theories:
   - "[[Three Basic Dimensions of Teaching Quality]]"
   - "[[Process-Product Paradigm]]"
@@ -96,7 +97,7 @@ related_facts:
   - "[[Institute for Educational Quality Improvement]]"
 status: completed
 created: 2026-11-24
-updated: 2026-12-05
+updated: 2026-12-18
 ---
 
 ---
@@ -291,7 +292,7 @@ updated: 2026-12-05
 > 2. **规划终结核验** 预先设计期末测量方式以确保目标与评估严格匹配。
 > 3. **形成性[[Pre-test and Post-test|前测]]诊断** 在教学展开前测查学生的先备知识基础与概念起点。
 > 4. **实施[[Structured Teaching|结构化教学]]** 在课堂中展开高认知激活与形成性反馈教学。
-> 5. **测量实际增值** 运用标准化测验客观评估学生的能力增长幅度。
+> 5. **测量实际增值** 运用[[Standardized Tests|标准化测验]]客观评估学生的能力增长幅度。
 > 6. **反思教学归因** 将学生能力增量作为教师自我教学反思的依据，分析不同学生达成目标的具体原因以持续改进后续设计。
 
 ---

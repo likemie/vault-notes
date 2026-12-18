@@ -16,10 +16,10 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 49
-fact_related_level: 4
-fact_related_stars: "💎⭐"
-fact_related_color: "#dbeafe"
+fact_related_count: 50
+fact_related_level: 5
+fact_related_stars: "💎⭐⭐"
+fact_related_color: "#fecdd3"
 issuing_organization: "美国联邦政府（U.S. Congress & White House）"
 tags:
   - policy/federal
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Logic Model]]"
   - "[[Operationalization]]"
+  - "[[Standardized Tests]]"
   - "[[Developer-Made Measures]]"
   - "[[Causality]]"
   - "[[Policymaking Chronosystem]]"
@@ -124,7 +125,7 @@ updated: 2026-12-18
 
 > [!feature] 官方实施指南与清算机构的[[Operationalization\|操作化]]技术约束（[[Argument_Ross_Morrison_2021_ECNUROE\|Ross & Morrison, 2021, p. 109]]）
 > 联邦教育部非强制性指南、[[What Works Clearinghouse\|WWC]] 及 [[Evidence for ESSA]] 等平台对法条落地确立了关键方法学硬约束：
-> - **独立标准化测量工具** 强制要求使用成熟独立的第三方标准化测验，坚决排除过度对齐干预内容的[[Developer-Made Measures\|开发者自编测验]]，杜绝[[Effect Size\|效应量]]被人为虚夸 50% 至 100%。
+> - **独立标准化测量工具** 强制要求使用成熟独立的第三方[[Standardized Tests|标准化测验]]，坚决排除过度对齐干预内容的[[Developer-Made Measures\|开发者自编测验]]，杜绝[[Effect Size\|效应量]]被人为虚夸 50% 至 100%。
 > - **干预持续时间刚性底线** 方案实施与评估周期必须达到足够时长（如 Evidence for ESSA 规定至少 12 周），排除超短期实验室教学对长期学习成效的虚假夸大。
 > - **整群设计自由度校正** 针对以学校或班级为单位的干预，必须在整群层级采用[[Hierarchical Linear Model\|多层线性模型]]（HLM）进行方差分解与自由度校正，防范单元膨胀带来的假阳性[[Causality\|因果推断]]（通常需 40–50 所学校）。
 > - **基线等值性[[Pre-test and Post-test\|前测]]匹配** QED 与相关性研究必须在前测学业成就和人口统计学变量上满足严格的基线等值性检验（标准化均数差通常需 $\le 0.25$）。

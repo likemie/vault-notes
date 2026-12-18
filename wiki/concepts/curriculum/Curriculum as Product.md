@@ -6,7 +6,7 @@ aliases:
 summary: "课程理论的三大经典范式之一，源于泰勒（Tyler）与博比特（Bobbitt）的技术官僚取向。将课程视为预先设定行为目标、单向传输知识存货并以标准化测试测量结果的控制过程。"
 type: concept
 domain: "curriculum"
-related_count: 16
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Paradigm]]"
   - "[[Rote Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Curriculum as Process]]"
   - "[[Phronesis]]"
   - "[[Curriculum as Praxis]]"
@@ -40,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-03
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -49,7 +50,7 @@ updated: 2026-11-15
 > **作为产物的课程（Curriculum as Product）** 是课程理论中的[[Technical Rationality\|技术理性]][[Paradigm\|范式]] (Grundy, 1987; [[Argument_Darwish_2009_Queens\|Darwish, 2009, pp. 64–65]])。该模式将课程视为一种以达成预设行为目标为目的的技术控制过程：教育专家自上而下制定学习结果指标，教师扮演技术员角色按照既定步骤传递知识存货，学生通过[[Rote Learning\|机械记忆]]与复述再现这些目标。
 
 > [!concept-lens] 概念透镜
-> - **含义** 指向以预设行为目标与标准化测试为核心的技术官僚控制课程模式。
+> - **含义** 指向以预设行为目标与[[Standardized Tests|标准化测试]]为核心的技术官僚控制课程模式。
 > - **用途** 帮助研究者诊断和解构应试导向、技术官僚化与知识存货剥离的课程体系。
 > - **边界** 不等于任何关注教学结果的课程；若目标完全压制了探究过程与主体能动性，则属于产物范式。
 

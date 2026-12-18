@@ -12,9 +12,9 @@ subtype: program
 region: "spain"
 fact_region: "spain"
 fact_kind: "program"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "2005–2015"
 initiator_organization: "马德里自治区政府（Comunidad de Madrid） / 马德里教育厅（Consejería de Educación）"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[School Choice]]"
   - "[[School Autonomy]]"
+  - "[[Standardized Tests]]"
   - "[[Policy Entrepreneur]]"
   - "[[Socioeconomic Status]]"
   - "[[Test-Based Accountability]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-11-19
 > - **实施控制** 实行单一无边界学区（Zona Única），允许家长依据排位表跨区申请任何公立或补贴私校，并向高绩效学校增拨特许办学奖励与优质生源。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]
 
 > [!citation-card] 拿破仑体制下的新自由主义离群孤岛
-> 类似的动态可以在西班牙马德里自治区观察到。该地区在 2000 年代初引入了一系列基于市场的问责举措，包括引入基于普查的标准化测验并扩大择校自由。伴随这些政策的出台，该地区走出了一条显然与[[Napoleonic Administrative Tradition|拿破仑行政传统]]主要特征不相符的‘离群值’市场轨迹。这些改革的采纳很大程度上归功于阿吉雷主席（2003–2012 年主政）强有力的领导、企业家精神与自上而下的施政风格，她对包括教育在内的各领域市场自由怀有极强的个人信念。然而，这项改革在阿吉雷于 2012 年辞职后未能长久存续，新政府即使由同一政党掌控，也放弃了公布学校成绩等标志性的市场问责举措，并减少了测验频次。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 258–259)]]
+> 类似的动态可以在西班牙马德里自治区观察到。该地区在 2000 年代初引入了一系列基于市场的问责举措，包括引入基于普查的[[Standardized Tests|标准化测验]]并扩大择校自由。伴随这些政策的出台，该地区走出了一条显然与[[Napoleonic Administrative Tradition|拿破仑行政传统]]主要特征不相符的‘离群值’市场轨迹。这些改革的采纳很大程度上归功于阿吉雷主席（2003–2012 年主政）强有力的领导、企业家精神与自上而下的施政风格，她对包括教育在内的各领域市场自由怀有极强的个人信念。然而，这项改革在阿吉雷于 2012 年辞职后未能长久存续，新政府即使由同一政党掌控，也放弃了公布学校成绩等标志性的市场问责举措，并减少了测验频次。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 258–259)]]
 >
 > *Similar dynamics can be observed in Madrid, an autonomous region of Spain that, during the early 2000s introduced a series of market-based accountability measures, including the introduction of a standardized and census-based test combined with an increase in school choice freedom. With these policies in place, this region took an ‘outlier’ market trajectory that, apparently, did not fit well with the main characteristics of a Napoleonic administrative tradition. The adoption of these reforms owed much to the strong leadership, entrepreneurship and top-down government style of President Aguirre (2003–2012)... However, the reform was not resilient to Aguirre’s resignation in 2012, and the new government – even when it was in hands of the same political party – abandoned some of the most emblematic market-accountability dispositions, including the publication of school results, and reduced the frequency of testing (Pagès & Prieto, 2018).*
 

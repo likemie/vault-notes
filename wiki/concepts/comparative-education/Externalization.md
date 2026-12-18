@@ -8,7 +8,7 @@ aliases:
 summary: "比较教育学与社会学系统论的核心分析概念，指教育系统根据自身内部问题构型与反思情境，通过在语义上将内部矛盾投射到外部参照系或传统记忆中来为改革或抵制提供正当性辩护的策略性建构过程。"
 type: concept
 domain: "comparative-education"
-related_count: 44
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[International Large-Scale Assessments]]"
   - "[[Normal School]]"
+  - "[[Standardized Tests]]"
   - "[[Tracking]]"
   - "[[Recontextualization]]"
   - "[[Transfer Space]]"
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-06
-updated: 2026-11-21
+updated: 2026-12-18
 ---
 
 ---
@@ -86,7 +87,7 @@ updated: 2026-11-21
 > - **边界** 外化描述的是语义建构与修辞策略，不能等同于教育系统在客观物质层面发生的真实历史演进过程。
 
 > [!citation-card] 外部参照点的内部建构与“仿佛有效”的规制投射
-> 依据系统论的语言，系统对“外部参照点的内部建构”（Mangez and Vanden Broeck 2020）能够产生额外的意义，有助于再生产自身的认同，并制造出确定性。根据卢曼（Luhmann 1995, 481）的观点，外化或对这类拟似外部参考点的建构，充当了‘规制性理念’；在更细致的考察下，它们实际上是‘只有当它们“仿佛”有效时才具有效力的投射’。‘芬兰的成功’就是一个绝佳的例证。对于芬兰学生为何能在[[International Large-Scale Assessments|国际大规模学生评估]]中取得优异成绩，人们给出了长长的解释清单。取决于政策行动者究竟要为哪项争议性政策议题寻找（内部诱导的）拟似外部权威来源，芬兰的成功被交替归因于其扎实的高校[[Normal School|师范教育]]体系、极少进行学生分流的包容性学校教育，或是学生讽刺性地极少面临高利害标准化测验的关怀型校园环境。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 546)]]
+> 依据系统论的语言，系统对“外部参照点的内部建构”（Mangez and Vanden Broeck 2020）能够产生额外的意义，有助于再生产自身的认同，并制造出确定性。根据卢曼（Luhmann 1995, 481）的观点，外化或对这类拟似外部参考点的建构，充当了‘规制性理念’；在更细致的考察下，它们实际上是‘只有当它们“仿佛”有效时才具有效力的投射’。‘芬兰的成功’就是一个绝佳的例证。对于芬兰学生为何能在[[International Large-Scale Assessments|国际大规模学生评估]]中取得优异成绩，人们给出了长长的解释清单。取决于政策行动者究竟要为哪项争议性政策议题寻找（内部诱导的）拟似外部权威来源，芬兰的成功被交替归因于其扎实的高校[[Normal School|师范教育]]体系、极少进行学生分流的包容性学校教育，或是学生讽刺性地极少面临高利害[[Standardized Tests|标准化测验]]的关怀型校园环境。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 546)]]
 >
 > *In the language of systems theory, the system's 'internal construction of external points of reference' (Mangez and Vanden Broeck 2020) generates additional meaning, helps reproduce its identity, and produces certainty. According to Luhmann (1995, 481), externalisation or the construction of such quasi-external points of reference serve as 'regulative ideas', which on closer examination are 'projections' that 'are valid only "as if" they were valid.' 'Finnish success' is a good case in point. A long list of explanations is given for why Finnish students do well on ILSAs. Depending on what the controversial policy issue is for which policy actors seek a (internally induced) quasi-external source of authority, Finland's success is alternately attributed to its university-based solid teacher education system, its inclusive schooling with minimal [[Tracking]] of students, or the nurturing environment in schools where students are ironically exposed to few high-stakes standardised tests.*
 

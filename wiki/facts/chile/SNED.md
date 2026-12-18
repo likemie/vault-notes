@@ -11,7 +11,7 @@ subtype: program
 region: "chile"
 fact_region: "chile"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Socioeconomic Status]]"
   - "[[School Choice]]"
+  - "[[Social Economy]]"
   - "[[Grade Retention]]"
   - "[[New Public Management]]"
   - "[[Neoliberalism]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -82,7 +83,7 @@ updated: 2026-11-19
 
 > [!dev-timeline] 项目推进历程
 > - **1995–1996 — 法律确立与首次施测** 智利颁布第 19.410 号法律，将全国测验结果直接与教职工津贴挂钩，正式启动首届 SNED 评比。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 257)]]
-> - **1997–2007 — 测算指标完善与组别细化** 引入多期 [[SIMCE]] 跟踪数据以强化学业增值维度的测量权重，同质分组标准进一步细分为数十个社会经济组别，抑制不同办学阶层间的劣势扭曲。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 256–257)]]
+> - **1997–2007 — 测算指标完善与组别细化** 引入多期 [[SIMCE]] 跟踪数据以强化学业增值维度的测量权重，同质分组标准进一步细分为数十个[[Social Economy|社会经济]]组别，抑制不同办学阶层间的劣势扭曲。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 256–257)]]
 > - **2008–至今 — 与深度问责法案并存联动** 伴随《优先学校补贴法》（[[Ley SEP]]）的出台，智利教育治理形成了以 SNED 作为顶端卓越奖励、以 SEP 作为底部托底与淘汰处罚的完整利害结构。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 257–258)]]
 
 ---

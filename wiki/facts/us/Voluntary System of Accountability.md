@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -23,6 +23,7 @@ tags:
   - theme/learning-gain
   - theme/higher-order-thinking
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Critical Thinking]]"
   - "[[Scoring Rubrics]]"
   - "[[Attrition]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-10-26
+updated: 2026-12-18
 ---
 
 ---
@@ -58,7 +59,7 @@ updated: 2026-10-26
 ---
 
 > [!claim] 政策核心
-> VSA 建立“大学画像”（College Portrait）在线公共报告系统，要求成员高校从大一入学至大四毕业，运用经官方认证的三大标准化测验之一（[[Collegiate Learning Assessment\|CLA]]、[[Collegiate Assessment of Academic Proficiency\|CAAP]] 或 [[ETS Proficiency Profile\|MAPP]]）测算并向公众公开学生的[[Critical Thinking\|批判性思维]]与书面沟通增值指标。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 25)]]
+> VSA 建立“大学画像”（College Portrait）在线公共报告系统，要求成员高校从大一入学至大四毕业，运用经官方认证的三大[[Standardized Tests|标准化测验]]之一（[[Collegiate Learning Assessment\|CLA]]、[[Collegiate Assessment of Academic Proficiency\|CAAP]] 或 [[ETS Proficiency Profile\|MAPP]]）测算并向公众公开学生的[[Critical Thinking\|批判性思维]]与书面沟通增值指标。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 25)]]
 
 > [!policy-design] 政策设计
 > - **目标** 向公众、学生与政策制定者提供可比较的本科教育质量与核心能力增益数据。

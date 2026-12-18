@@ -9,7 +9,7 @@ aliases:
 summary: "主张心理学与学习科学应聚焦于可观察、可测量的外显行为及其与环境刺激的函数关系，通过强化排程、程序化教学与矫正性反馈控制行为习得，构成了当代实证主义技术理性教学工程与输入—输出评价体系的深层心理学源流"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 72
+theory_related_count: 73
 theory_related_level: 7
 theory_related_stars: "💎💎⭐"
 theory_related_color: "#fef3c7"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Homework]]"
   - "[[Research Question]]"
   - "[[Placement, Formative, Diagnostic, and Summative Testing]]"
+  - "[[Standardized Tests]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Dependent Variable]]"
   - "[[Heterogeneity]]"
@@ -102,7 +103,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -192,7 +193,7 @@ updated: 2026-12-17
 > [!theory-use] 框架入口
 > - **[[Research Question|研究问题]]** 某项教育政策、教学软件、课堂评价模式或教师发展项目在多大程度上采纳了行为主义假设？其技术规程如何界定学习目标、强化手段与师生互动？该设计在提升基础技能熟练度的同时，是否对学习者的自主性与批判思维构成挤压？
 > - **分析对象与单位** 包含[[Classroom Observation|课堂教学观察]]记录、教学软件交互界面与算法逻辑、标准化行为干预方案（如正向行为干预 PBIS）、绩效奖励细则、[[Placement, Formative, Diagnostic, and Summative Testing|形成性测验]]规程。
-> - **需要的材料** 教学平台人机交互日志、分步教材单元设计文本、课堂师生逐字言语[[Transcription in Qualitative Research|转录]]、行为强化物分发账目、标准化测试达标追踪数据。
+> - **需要的材料** 教学平台人机交互日志、分步教材单元设计文本、课堂师生逐字言语[[Transcription in Qualitative Research|转录]]、行为强化物分发账目、[[Standardized Tests|标准化测试]]达标追踪数据。
 > - **解释目标** 识别教学与管理实践中的行为主义控制特征，评估其对常规任务执行效率的促进作用，同时诊断其在复杂意义建构、情感体验与[[Intentionality|主体意向性]]层面的系统性盲区。
 
 > [!theory-framework] 行为主义分析维度与判读规则

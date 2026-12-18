@@ -5,7 +5,7 @@ aliases:
 summary: "在研究开始前公开登记研究设计、结果测量和分析计划的做法，用于减少事后调整、选择性报告和可疑研究实践。"
 type: concept
 domain: "research-methodology"
-related_count: 65
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Trust Calibration]]"
   - "[[Internal Validity]]"
   - "[[Literature Review]]"
+  - "[[Standardized Tests]]"
   - "[[PICO Framework]]"
   - "[[Developer Effect]]"
 related_theories: []
@@ -88,10 +89,12 @@ related_arguments:
   - "[[Argument_Slavin_2019_EducPsychol]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit10]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -267,7 +270,7 @@ updated: 2026-12-08
 > | The EEF (2019c) 评估集 | 英格兰公立中小学 150+ 项 [[Education Endowment Foundation\|EEF]] 资助的大规模学校 [[Randomised Controlled Trials\|RCT]]（逾 8,000 校次） | 制度运行与[[Literature Review\|文献回顾]] | 方案预注册、[[Statistical Analysis Plan\|SAP]] 公开及获 3 锁以上评级比例 | 方案与 SAP 100% 事前预注册与公开；85% 的已发表评估报告获得 3 把锁及以上安全评级 | 平均流失率严格控制在 30% 以下（早期为 24%） | 证明强制预注册与三方独立协议可有效保障大规模现场试验的方法学质量 |
 > | Xiao et al. (2016) 复算审计 | 杜伦大学对 EEF 早期 17 项已归档 RCT 的四模型复算研究 | 开放数据二次复算 | 简单均值、[[Covariate Adjustment\|协变量调整]]、HLM 与 GEE 四种模型的估计差异 | 统计分析模型设定导致效应量估计值大幅漂移 | 模型间差异具统计实质性 | 实证证明若不预先在 SAP 中刚性锁定模型与协变量，[[Researcher Degrees of Freedom\|研究者自由度]]极易扭曲结论 |
 > | EEF-NPD 开放档案库 | 英格兰[[National Pupil Database\|国家学生数据库]]（NPD）对接试验微观数据库 | 纵向行政档案关联 | 完整关联行政大数据的预注册试验归档数量 | 105 项独立试验微观数据完整归档并对学界开放 | — | 为长期因果效应追踪与第三方复算提供了全球首个国家级教育微观数据库 |
-> | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | 全美 i3 / [[Education Innovation and Research\|EIR]] 与英国 EEF 资助的数百项大规模现场试验 | 循证改革质量综述与方法学评估 | 预注册与质控标准对破除[[Replication in Education Research\|复现危机]]的作用 | 大样本预注册、独立评估与标准化测验结合彻底扭转了小样本自评导致的不复现困境 | 质实质控飞跃 | 确立预注册为联邦 [[Every Student Succeeds Act\|ESSA]] 分层证据体系的核心质控支柱 |
+> | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | 全美 i3 / [[Education Innovation and Research\|EIR]] 与英国 EEF 资助的数百项大规模现场试验 | 循证改革质量综述与方法学评估 | 预注册与质控标准对破除[[Replication in Education Research\|复现危机]]的作用 | 大样本预注册、独立评估与[[Standardized Tests\|标准化测验]]结合彻底扭转了小样本自评导致的不复现困境 | 质实质控飞跃 | 确立预注册为联邦 [[Every Student Succeeds Act\|ESSA]] 分层证据体系的核心质控支柱 |
 > | [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] | 《[[Visible Learning\|可见的学习]]》（1.2 版）全库 322 个影响因素（检索精读 1,369 篇一阶[[Meta-analysis\|元分析]]） | 预注册全量[[Metascience\|元科学]]审计与双独立编码 | OSF 方案预注册、[[PICO Framework\|PICO]] 纳入合规率与数据复现率 | 预先在 OSF 锁定审计方案；仅 19% 满足 PICO 关卡，301 项中仅 2 项（0.66%）数据提取完全可复现，44% 报告效应量查无出处 | 审计方案 100% 事前锁定并公开发表 | 证实预注册规程对于防止审查偏倚、开展高[[Reliability\|信度]]二阶证据审查的关键方法学价值 |
 > | [[Argument_Wang_Barabasi_2021_Cambridge_Unit10\|Wang & Barabási (2021)]] | 跨学科实证研究出版偏倚与医学预注册制度历史基准 | 政策元分析与制度效果比较 | 负面结果报告率下降与未注册临床试验拒收率 | 负面结果从 30% 降至 14%（Fanelli, 2012）；ICMJE 铁律实现未注册试验 100% 拒收 | 跨时期显著 | 确立预注册绑定发表门槛对扭转文件抽屉效应与拥挤前沿的核心机制 |
 

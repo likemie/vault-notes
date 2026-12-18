@@ -9,7 +9,7 @@ aliases:
 summary: "比较教育历史主义学派的核心本体论范畴，由迈克尔·萨德勒在 1900 年吉尔福德演讲中首倡，主张支撑国家教育系统有效运转并决定其实践效能的核心动因深植于校外不可捉摸的民族精神与历史土壤之中。"
 type: concept
 domain: "comparative-education"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Nationalism]]"
   - "[[Emergence]]"
+  - "[[Standardized Tests]]"
   - "[[National Character]]"
   - "[[Student Attitude]]"
   - "[[Falsification]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-07
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -85,7 +86,7 @@ updated: 2026-12-09
 > [!boundary]- 概念边界
 > - 不等于 超自然宗教神启 — 萨德勒与[[Isaac Kandel\|坎德尔]]使用的“精神力量”源自牛津唯心主义哲学（如 T. H. 格林思想），指民族在历史演化中积淀的世俗伦理共同体生命力，有别于神秘主义的宗教预言。
 > - 不等于 经验量化统计指标 — 萨德勒与坎德尔坚决反对将教育降格为纯粹统计测量，强调量化指标只能测出有限表象，无法捕捉精神力量所定义的质性价值标准。
-> - 不适用于 仅以短期投入产出比或标准化测验为单一评估准绳的微观技术工程。
+> - 不适用于 仅以短期投入产出比或[[Standardized Tests|标准化测验]]为单一评估准绳的微观技术工程。
 
 ---
 

@@ -8,7 +8,7 @@ aliases:
 summary: "研究共同体共享的世界观、信念体系与原则集合，涵盖本体论、认识论与方法论承诺，决定何为合法的科学知识；在科学学与社会科学中历经科学革命、实证论战与当代跨学科计量对范式开创成果注意力极化的实证确证。"
 type: concept
 domain: "educational-philosophy"
-related_count: 131
+related_count: 132
 related_level: 13
 related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[School Inspection]]"
   - "[[Epistemological Break]]"
   - "[[Visible Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Evidence-Based Medicine]]"
   - "[[Teacher-as-Researcher]]"
   - "[[Alienation]]"
@@ -157,7 +158,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -247,7 +248,7 @@ updated: 2026-12-12
 > **行政审计通过锁定单一范式消除知识争议与制造确定性** 在国家[[School Inspection|教育督导]]与质量审计实践中，官僚机构面对学术界的多范式分歧，倾向于在外部学者介入前预先编制仅锚定于单一研究范式的学术综述；通过排斥竞争性范式与异质视角，机构人为建构起“无可争议的当前知识状态”与确定性幻觉，以迎合行政规程的统一性与标准化问责需求。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 649–650)]]
 
 > [!claim] Brügelmann
-> **大[[Sample Size Determination|样本量]]化技术范式与微观本土实践探究范式的[[Epistemological Break|认识论断裂]]** 汉斯·布吕格尔曼（Hans Brügelmann）在剖析[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》所掀起的循证热潮时指出，教育学界正深陷于大样本标准化测验与[[Meta-meta-analysis|二阶元分析]]所主导的量化技术主义范式。该范式预设教学活动可以脱离学科内容与复杂课堂情境进行客体中立评价，企图以宏观[[Effect Size|效应量]]均值推导微观一刀切操作指令。借用课程测不准原理与[[Evidence-Based Medicine|循证医学]]三要素平衡原则，布吕格尔曼指出大样本统计关联对于微观课堂仅构成待检验的假说，微观个案的真实成效无法被宏观均值所吞噬；他倡导从自上而下的技术控制范式，转向确立一线实践者为主体、累积性个案检验为试金石的“[[Teacher-as-Researcher|教师即研究者]]”实践探究范式。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–47)]]
+> **大[[Sample Size Determination|样本量]]化技术范式与微观本土实践探究范式的[[Epistemological Break|认识论断裂]]** 汉斯·布吕格尔曼（Hans Brügelmann）在剖析[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》所掀起的循证热潮时指出，教育学界正深陷于大样本[[Standardized Tests|标准化测验]]与[[Meta-meta-analysis|二阶元分析]]所主导的量化技术主义范式。该范式预设教学活动可以脱离学科内容与复杂课堂情境进行客体中立评价，企图以宏观[[Effect Size|效应量]]均值推导微观一刀切操作指令。借用课程测不准原理与[[Evidence-Based Medicine|循证医学]]三要素平衡原则，布吕格尔曼指出大样本统计关联对于微观课堂仅构成待检验的假说，微观个案的真实成效无法被宏观均值所吞噬；他倡导从自上而下的技术控制范式，转向确立一线实践者为主体、累积性个案检验为试金石的“[[Teacher-as-Researcher|教师即研究者]]”实践探究范式。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–47)]]
 
 ---
 

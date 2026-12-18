@@ -4,7 +4,7 @@ title: "Argument_Darwish_2009_Queens"
 argument_key: "Argument_Darwish_2009_Queens"
 argument_display_title: "Education as a political act: Dewey, Freire and the (International Baccalaureate) Theory of Knowledge curriculum (Master's thesis)"
 argument_kind: "books"
-argument_related_count: 70
+argument_related_count: 72
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -42,7 +42,7 @@ tags:
   - school-reform
   - constructivism
 created: 2026-07-28
-updated: 2026-12-14
+updated: 2026-12-18
 sources:
   - "[[books/Darwish_2009_Queens/Darwish_2009_Queens|Darwish_2009_Queens]]"
 related_concepts:
@@ -73,6 +73,7 @@ related_concepts:
   - "[[Areas of Knowledge]]"
   - "[[Rote Learning]]"
   - "[[Progressive Education]]"
+  - "[[Natural Education]]"
   - "[[Experiential Learning]]"
   - "[[Interaction Effect]]"
   - "[[Educative Experience]]"
@@ -102,6 +103,7 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Curriculum as Product]]"
   - "[[Positivism]]"
+  - "[[Standardized Tests]]"
   - "[[Curriculum as Process]]"
   - "[[Curriculum as Praxis]]"
   - "[[Classroom Debate]]"
@@ -194,7 +196,7 @@ related_persons:
 
 > [!chain-link] 第3章逻辑推导链条
 > - **传统教育与[[Progressive Education\|进步教育]]的[[Paradigm\|范式]]分野**
->   [[John Dewey\|杜威]]解构传统储蓄式静态知识灌输与权威训导（将学习降格为背诵长者头脑与书本中的成规），提出过去是现在的过去（Dewey, 1961, p. 76），确立以儿童为起点与中心、通过调控客观环境进行的间接教育，并警惕仅基于拒绝与对立的消极教育哲学 (pp. 26–28, pp. 43–44)。
+>   [[John Dewey\|杜威]]解构传统储蓄式静态知识灌输与权威训导（将学习降格为背诵长者头脑与书本中的成规），提出过去是现在的过去（Dewey, 1961, p. 76），确立以儿童为起点与中心、通过调控客观环境进行的间接教育，并警惕仅基于拒绝与对立的[[Natural Education|消极教育]]哲学 (pp. 26–28, pp. 43–44)。
 > - **[[Experiential Learning\|经验教育]]理论与生长的判定双原则**
 >   提出连续性（Continuity）与“[[Interaction Effect\|交互作用]]”（Interaction）双重原则，严密区分促进生长的“[[Educative Experience\|教育性经验]]”与阻碍未来的“[[Mis-educative Experience\|反教育经验]]”，确立成熟教育者调查社区物理、历史、经济与职业资源并将其转化为教育工具的专业职责 (pp. 29–33)。
 > - **反思性探究五步骤、“[[Learning by Doing\|在做中学]]”与面对面对话**
@@ -580,7 +582,7 @@ related_persons:
 > [!def] 课程理论的三大范式
 > 基于雪莉·葛兰蒂（Shirley Grundy, 1987）与劳伦斯·斯滕豪斯（Lawrence Stenhouse, 1975）的课程理论，梳理了课程研究的三种认识论取向 (pp. 64–71)：
 > - **一、[[Curriculum as Product\|作为产物的课程]]（Curriculum as Product）**
->   建立在[[Positivism\|实证主义]]与技术控制理性之上 (Tyler, 1949; Bobbitt, 1918)。将课程视为预先设定行为目标、单向传输静态知识存货并通过标准化测试测量结果的技术流水线。教师被降格为传递目标的技术员，学生成为被被动加工的客体 (pp. 64–65; Grundy, 1987, p. 28)。
+>   建立在[[Positivism\|实证主义]]与技术控制理性之上 (Tyler, 1949; Bobbitt, 1918)。将课程视为预先设定行为目标、单向传输静态知识存货并通过[[Standardized Tests|标准化测试]]测量结果的技术流水线。教师被降格为传递目标的技术员，学生成为被被动加工的客体 (pp. 64–65; Grundy, 1987, p. 28)。
 > 
 > - **二、[[Curriculum as Process\|作为过程的课程]]（Curriculum as Process）**
 >   建立在人文主义与亚里士多德[[Phronesis\|实践明智]]（*Phronesis*）的理性之上 (Stenhouse, 1975; Peters, 1966)。课程不预设固定的行为结果，而是提供探究与对话的过程原则（procedural principles）。师生在开放探究中共同审议与重构知识，教师作为高级研究者与学生建立共同认识的伙伴关系 (pp. 65–67; Stenhouse, 1975, p. 84)。

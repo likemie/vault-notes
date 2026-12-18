@@ -6,7 +6,7 @@ aliases:
 summary: "描述全球教育改革向标准化、问责、市场化和私有化集中的批判性术语，常用于分析新自由主义政策如何重塑学校制度"
 type: concept
 domain: "educational-policy-reform"
-related_count: 75
+related_count: 76
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[New Public Management]]"
   - "[[Paradigm]]"
   - "[[Champ]]"
+  - "[[Standardized Tests]]"
   - "[[Critical Pedagogy]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Evidence-Based Education]]"
@@ -100,7 +101,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-12-17
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | GERM | [[New Public Management\|新公共管理（NPM）]] | [[Test-Based Accountability\|基于测试的问责制]] |
 > |---|---|---|---|
-> | **分析对象** | 全球教育改革向新自由主义集中的意识形态取向与制度组合 | 公共部门以市场化与绩效合同为导向的行政管理模式 | 以标准化测试分数为依据对学校与教师实施奖惩的评价制度 |
+> | **分析对象** | 全球教育改革向新自由主义集中的意识形态取向与制度组合 | 公共部门以市场化与绩效合同为导向的行政管理模式 | 以[[Standardized Tests\|标准化测试]]分数为依据对学校与教师实施奖惩的评价制度 |
 > | **核心机制** | 标准化、课程窄化、低风险路径、企业管理与测试问责五支柱协同 | 商业考核指标、去中心化合同管理、成本效益核算与产出控制 | 测验数据公开排名、绩效与薪酬解聘挂钩、薄弱学校重组或关停 |
 > | **提出者与[[Champ\|场域]]** | Pasi Sahlberg (2012)；[[Critical Pedagogy\|批判教育学]]与教育政治学 | 1980–1990 年代公共行政学与公共政策理论 | 现代心理测量学与国家教育评价体制 |
 > | **相互关系** | 总体性批判框架，整合了管理学、测量学与政治经济学 | 为 GERM 引入企业管理模式提供了制度工具与技术合法性 | 构成 GERM 在学校日常微观运转中最具破坏力的[[Disciplina and Doctrina\|规训]]工具 |

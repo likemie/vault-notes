@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: "netherlands"
 person_region: "netherlands"
-person_related_count: 22
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Discovery Learning]]"
   - "[[Scaffolding]]"
   - "[[Problem Solving]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Variable]]"
   - "[[Instructional Design]]"
   - "[[Scaling Up]]"
@@ -53,7 +54,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-12-12
 
 > [!timeline] 生平与职涯
 > - **1980 年代** 在荷兰阿姆斯特丹大学获得教育学硕士学位，并在埃因霍温理工大学获得博士学位，聚焦[[Problem Solving\|问题解决]]与知识结构表征。
-> - **1990 年代** 投身计算机辅助教学与模拟环境设计，1998 年在《Review of Educational Research》发表关于[[Computer Simulation\|计算机模拟]]科学[[Discovery Learning\|发现学习]]的标杆性综述，奠定其国际学术声誉。
+> - **1990 年代** 投身[[Computer-Assisted Instruction|计算机辅助教学]]与模拟环境设计，1998 年在《Review of Educational Research》发表关于[[Computer Simulation\|计算机模拟]]科学[[Discovery Learning\|发现学习]]的标杆性综述，奠定其国际学术声誉。
 > - **2000 年代初** 获聘特温特大学教学技术学讲席教授，历任行为科学学院院长、教学技术系主任，致力于数字技术赋能理科教学的理论建构。
 > - **2012–2020** 作为协调人与首席科学家，领衔[[EU|欧盟]]第七框架（FP7）与“地平线 2020”（Horizon 2020）重大专项，创建欧洲跨国数字实验室平台 Go-Lab，覆盖欧洲数十国数万名师生。
 > - **2014 & 2021** 在[[Richard E. Mayer\|理查德·梅耶]]主编的《剑桥多媒体学习手册》（The Cambridge Handbook of Multimedia Learning）中两度系统阐发“引导式探究与引导式发现原则”。

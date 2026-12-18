@@ -10,7 +10,7 @@ aliases:
 summary: "指将私营企业的市场逻辑、绩效问责、契约管理与成本中心核算移植到公共教育特别是高等教育机构中的治理范式，强调通过目标量化、审计文化与行政集权重构学术组织。"
 type: concept
 domain: "higher-education"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Red Tape]]"
   - "[[Early-Career Researchers]]"
   - "[[School Autonomy]]"
+  - "[[Standardized Tests]]"
   - "[[Externalization]]"
   - "[[New Public Management]]"
   - "[[International Education]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -135,7 +136,7 @@ updated: 2026-12-17
 > **审计控制下的假性自主** 新管理主义在形式上将预算编制、日常人事与教学安排下放给基层学术单位或中小学校长，营造出高度分权自治的表象；但中央政府与管理高层通过牢牢掌控评估指标、认证标准与资金挂钩机制，实现了比传统[[Bureaucracy|官僚制]]更为苛刻的远距离行为控制。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 107)]]
 
 > [!claim] [[Robert Arnove|Arnove, R.]] F.
-> **新自由主义[[Governmentality|治理术]]的双重运作** 无论在高等教育还是中小学改革中，选择权、分权化与自负盈亏始终与标准化测试、问责制紧密绑定；中央国家通过卸下公共财政直接兜底责任，同时以最严厉的标准化考核评估各次级单位，实现了责任[[Externalization|外部化]]与控制集权化的统一。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 107)]]
+> **新自由主义[[Governmentality|治理术]]的双重运作** 无论在高等教育还是中小学改革中，选择权、分权化与自负盈亏始终与[[Standardized Tests|标准化测试]]、问责制紧密绑定；中央国家通过卸下公共财政直接兜底责任，同时以最严厉的标准化考核评估各次级单位，实现了责任[[Externalization|外部化]]与控制集权化的统一。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 107)]]
 
 ---
 

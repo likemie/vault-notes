@@ -11,9 +11,9 @@ summary: "在不同时间点抽取不同独立样本以持续追踪相同因素�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 29
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 30
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Ecological Fallacy]]"
   - "[[Research Question]]"
+  - "[[Standardized Tests]]"
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
   - "[[Pre-test Sensitisation]]"
@@ -59,7 +60,7 @@ related_facts:
 confidence: medium
 status: draft
 created: 2026-07-09
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -96,7 +97,7 @@ updated: 2026-11-11
 
 > [!proc] 通用程序
 > 1. **确立[[Research Question|研究问题]]与目标因素** 明确需要追踪演化的核心概念、指标或文本要素，划定纵向考察的时间窗口与观察频次。
-> 2. **建立时间跨度上的可比数据源** 检索连续年份的统计年鉴、标准化测验或文献引文库，确保测量口径与[[Sampling Frame|抽样框架]]跨期一致。
+> 2. **建立时间跨度上的可比数据源** 检索连续年份的统计年鉴、[[Standardized Tests|标准化测验]]或文献引文库，确保测量口径与[[Sampling Frame|抽样框架]]跨期一致。
 > 3. **数据采集与清洗对齐** 提取各时间节点上的横截面样本，校准通胀率、分类体系变更或数据库收录边界带来的测量扰动。
 > 4. **趋势拟合与模式识别** 运用统计图表、移动平均、回归模型或引文网络计量，呈现指标的增长、停滞、周期波动或结构突变。
 > 5. **外推审慎性与稳健性检验** 检验趋势对特定时间切片和指标定义的敏感性，区分真实长期趋势与短期统计波动。

@@ -9,9 +9,9 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 0
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 13
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: ''
 tags:
@@ -20,17 +20,30 @@ tags:
   - level/k12
   - assessment
   - accountability
-related_concepts: []
+related_concepts:
+  - "[[School Choice]]"
+  - "[[Standardized Tests]]"
+  - "[[Socioeconomic Status]]"
+  - "[[School Autonomy]]"
+  - "[[New Public Management]]"
+  - "[[Performance Indicators]]"
+  - "[[Performativity of Measurement]]"
+  - "[[Academic Achievement]]"
+  - "[[Social Economy]]"
+  - "[[IB Diploma Programme]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[NAPLAN]]"
+related_arguments:
+  - "[[Argument_Eacott_2011_JEAH]]"
+  - "[[Argument_Windle_2019_Discourse]]"
 confidence: medium
 status: active
 created: '2026-05-02'
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -39,7 +52,7 @@ updated: 2026-12-15
 > - **发布时间 / 发布主体** 2008 年在澳大利亚建立并上线。[[Argument_Eacott_2011_JEAH|(Eacott, 2011)]]
 > - **适用地区 / 对象** 覆盖澳大利亚全国所有学校，服务家长[[School Choice|择校]]与学校绩效比较。
 > - **问题背景** 为家长提供关于学校质量的透明度，以支持其为子女做出知情择校决策（Keddie et al., 2020, p. 434，引自 Doolan & Blackmore, 2018; Lingard et al., 2014）。
-> - **制度位置** 与国家课程及全国读写算标准化测试（[[NAPLAN]]）同步推进，构成澳大利亚公立教育系统市场问责机制的核心基础设施；[[Argument_Eacott_2011_JEAH|Eacott (2011)]] 将其视为国家对教育的管理主义项目接近完成的标志之一。
+> - **制度位置** 与国家课程及全国读写算[[Standardized Tests|标准化测试]]（[[NAPLAN]]）同步推进，构成澳大利亚公立教育系统市场问责机制的核心基础设施；[[Argument_Eacott_2011_JEAH|Eacott (2011)]] 将其视为国家对教育的管理主义项目接近完成的标志之一。
 
 ---
 
@@ -77,13 +90,13 @@ updated: 2026-12-15
 > |---|---|---|
 > | [[School Choice]] | 概念 | 政策旨在通过公开学校数据为家长择校提供透明度支持。 |
 > | [[School Autonomy]] | 概念 | 市场驱动型学校自主权改革所配套的核心外部问责工具。 |
-> | [[New Public Management]] | 概念 | 体现新公共管理以产出控制与公开绩效指标实行管理问责的逻辑。 |
+> | [[New Public Management]] | 概念 | 体现新公共管理以产出控制与公开[[Performance Indicators\|绩效指标]]实行管理问责的逻辑。 |
 > | [[Performativity of Measurement]] | 概念 | 网站排名使 [[NAPLAN]] 分数从测量工具转化为界定学校身份的核心标准。 |
 > | [[Socioeconomic Status]] | 概念 | 网站公开发布的关键学校人口统计维度之一。 |
-> | [[NAPLAN]] | 事实 | 网站用于开展跨校学业成绩横向比较的核心标准化测试数据来源。 |
+> | [[NAPLAN]] | 事实 | 网站用于开展跨校[[Academic Achievement\|学业成绩]]横向比较的核心标准化测试数据来源。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Eacott_2011_JEAH|Eacott (2011)]] — 将 2008 年 My School 网站的设立视为澳大利亚国家教育管理主义项目接近完成的标志。
-> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 依据 My School 网站的社会经济四分位与生均资源数据，对比墨尔本 [[IB Diploma Programme|IBDP]] 私立学校与学术选拔性公立学校的资源与阶层集中度。
+> - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 依据 My School 网站的[[Social Economy|社会经济]]四分位与生均资源数据，对比墨尔本 [[IB Diploma Programme|IBDP]] 私立学校与学术选拔性公立学校的资源与阶层集中度。

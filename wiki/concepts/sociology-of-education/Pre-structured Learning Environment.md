@@ -7,7 +7,7 @@ aliases:
 summary: "德国多轨制中等教育研究中用于刻画不同学校轨道构成差异化学习条件的概念，指学校类型在入学选拔之外通过生源构成、教学节奏与同伴期望持续拉开同质学生的学业表现差距。"
 type: concept
 domain: "sociology-of-education"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Teacher Expectations]]"
   - "[[Socioeconomic Status]]"
   - "[[Tripartite School System]]"
+  - "[[Standardized Tests]]"
   - "[[Academic Achievement]]"
   - "[[Variable]]"
   - "[[Tracking]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-26
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-09
 > [!feature] 核心要素
 > - **制度化轨道划分** 以[[Tripartite School System|三轨学制]]或同类多轨中等教育体系为基础，在小学毕业阶段将学生分配至[[Gymnasium|文理中学]]、[[Realschule|实科中学]]或主体中学等不同培养轨道。[[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, pp. 71–72)]]
 > - **选拔后的环境持续作用** 轨道间差异部分源于过渡期选拔，但一旦进入不同轨道，课程深度、同伴学习氛围与师资配置便构成独立于个体先备条件的学习环境。
-> - **可测量的净学业分化** 当控制基础认知能力与家庭社会经济地位后，不同轨道学生之间依然存在大幅标准化测验分差，反映出环境本身的不均等促进效果。[[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, p. 72)]]
+> - **可测量的净学业分化** 当控制基础认知能力与家庭社会经济地位后，不同轨道学生之间依然存在大幅[[Standardized Tests|标准化测验]]分差，反映出环境本身的不均等促进效果。[[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, p. 72)]]
 
 ---
 

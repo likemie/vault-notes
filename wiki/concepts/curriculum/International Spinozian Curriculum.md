@@ -5,7 +5,7 @@ aliases:
 summary: "由 Cole (2005) 提出的一种以想象力和情感政治为核心的课程设计主张，主张在内在性平面上通过组合学生身体的相遇与欲力以引导智识创新。"
 type: concept
 domain: "curriculum"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Conatus]]"
   - "[[Knowledge Power]]"
   - "[[Feeder Mechanism]]"
+  - "[[Standardized Tests]]"
   - "[[Knowledge Production]]"
   - "[[Areas of Knowledge]]"
   - "[[Paradigm]]"
@@ -37,7 +38,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-13
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -48,7 +49,7 @@ updated: 2026-11-15
 > [!concept-lens] 概念透镜
 > - **含义** 这个概念指向一种以想象力为引擎、以情感生产力为纽带、以权力探索为导向的非契约化、生产性课程模式。（pp.214, 222）
 > - **用途** 它为后现代数字互联背景下的跨学科探究，例如城市学（urbanism）提供将情感训练与理性探究相结合的[[Feeder Mechanism\|滋养机制]]（feeder mechanism）设计思路。（p.220）
-> - **边界** 它不提供固定的课程大纲、知识条目或标准化测试指南，而聚焦于创造[[Knowledge Production\|知识生成]]的元素情感与相遇环境。（pp.213, 215）
+> - **边界** 它不提供固定的课程大纲、知识条目或[[Standardized Tests|标准化测试]]指南，而聚焦于创造[[Knowledge Production\|知识生成]]的元素情感与相遇环境。（pp.213, 215）
 
 ---
 

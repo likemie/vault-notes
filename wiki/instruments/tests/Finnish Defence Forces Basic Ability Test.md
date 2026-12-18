@@ -9,9 +9,9 @@ aliases:
 summary: "芬兰国防军面向全体男性应征士兵施测的标准化综合认知能力测验，包含算术推理、言语推理和空间逻辑矩阵三大维度，构成芬兰经济学与比较教育研究检验长周期学业因果效应的核心微观数据库。"
 type: instrument
 instrument_type: test
-instrument_related_count: 9
-instrument_related_level: 0
-instrument_related_stars: "☆"
+instrument_related_count: 10
+instrument_related_level: 1
+instrument_related_stars: "⭐"
 instrument_related_color: "#dbeafe"
 part_of: ""
 developers:
@@ -31,6 +31,7 @@ tags:
   - econometrics
 related_concepts:
   - "[[Achievement and Aptitude Tests]]"
+  - "[[Standardized Tests]]"
   - "[[Academic Achievement]]"
   - "[[Reliability]]"
   - "[[Problem Solving]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-18
 ---
 
 ---
@@ -57,7 +58,7 @@ updated: 2026-11-21
 > - **工具类型** 标准化普遍性认知能力与智力[[Achievement and Aptitude Tests|成就测验]]。
 > - **开发者与年份** 芬兰国防军人事与训练司令部（Finnish Defence Forces, 1955 年代起推行，历经多次题库标准化修订）。
 > - **测量目的** 评估应征入伍男青年的通用认知潜能、数理逻辑素养与军官选拔适任性；在社会科学领域作为微观计量数据库检验长时段教育改革与政策因果效应。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 15, 24)]]
-> - **实施方式** 纸笔标准化测验，在入伍集训第一阶段（受训前两周）由军方心理测验人员在高度受控的集中管理场所中统一集体施测。
+> - **实施方式** 纸笔[[Standardized Tests|标准化测验]]，在入伍集训第一阶段（受训前两周）由军方心理测验人员在高度受控的集中管理场所中统一集体施测。
 
 ---
 

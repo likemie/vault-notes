@@ -7,7 +7,7 @@ title: "Argument_WorldBank_2019_Teach"
 argument_key: "Argument_WorldBank_2019_Teach"
 argument_display_title: "Teach: Observer manual (1st ed.)"
 argument_kind: "report"
-argument_related_count: 48
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dcfce7"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Construct]]"
   - "[[International Education]]"
+  - "[[Standardized Tests]]"
   - "[[Critical Thinking]]"
   - "[[Document]]"
   - "[[Paradigm]]"
@@ -91,7 +92,7 @@ sources:
   - "[[sources/WorldBank_2019_Teach/WorldBank_2019_Teach|WorldBank_2019_Teach]]"
 status: active
 created: 2026-10-15
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 ---
 
@@ -175,7 +176,7 @@ Teach 工具的研发并非孤立的技术性指标拼凑，而是植根于[[Eff
 过去四分之一个世纪中，中低收入国家的适龄儿童入学率取得了历史性突破，但教育系统的扩张并未同步转化为实质性的[[Human Capital Theory|人力资本]]积累。大量完成基础教育阶段学习的儿童甚至无法掌握最基础的阅读、书写与基础算术，形成了严峻的[[Learning Crisis|全球学习危机]]（UNESCO, 2013; World Bank, 2018）。实证计量证据清晰揭示，学校教育内部对学生成长影响最大的要素不是硬件设施或生均经费，而是教师的教学质量（Hanushek & Rivkin, 2010; Snilstveit et al., 2016）：
 
 > [!evidence-grid] 教师教学效能对学业产出的实质性差距
-> - **学业进展鸿沟** 在发展中国家情境下，一名优秀教师与一名薄弱教师对学生标准化测试成绩的影响差异，相当于一至两年的全日制正规学校教育增益（Araujo et al., 2016; Bau & Das, 2017; Hanushek & Rivkin, 2010; Evans & Yuan, 2018）。
+> - **学业进展鸿沟** 在发展中国家情境下，一名优秀教师与一名薄弱教师对学生[[Standardized Tests|标准化测试]]成绩的影响差异，相当于一至两年的全日制正规学校教育增益（Araujo et al., 2016; Bau & Das, 2017; Hanushek & Rivkin, 2010; Evans & Yuan, 2018）。
 > - **弱势群体补偿** 连续数年接受高效能教师的指导，能够完全弥补来自边缘化与弱势家庭背景学生的初始认知劣势，并对学生的长期升学、就业与成年期发展轨迹产生深远积极影响（Chetty et al., 2014; Hanushek & Rivkin, 2006; Nye et al., 2004）。（p. 2）
 
 > [!sub-claim] 2. 学历与教龄等传统外在资质无法解释教学成效变异，倒逼评价体系转向对具体课堂互动的直接观察

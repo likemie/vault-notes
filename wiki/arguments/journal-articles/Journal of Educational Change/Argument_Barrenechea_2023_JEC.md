@@ -40,6 +40,7 @@ related_concepts:
   - "[[Literature Search]]"
   - "[[Research Purpose]]"
   - "[[Comparative Turn in Education Policy]]"
+  - "[[Standardized Tests]]"
   - "[[Unit of Analysis]]"
   - "[[International Large-Scale Assessments]]"
   - "[[Performative Turn]]"
@@ -86,6 +87,7 @@ related_persons:
   - "[[Ben Levin]]"
   - "[[Nuno Crato]]"
 related_facts:
+  - "[[McKinsey & Company]]"
   - "[[Tinkering Toward Utopia 1995]]"
   - "[[McKinsey Education Reports]]"
   - "[[PISA]]"
@@ -106,14 +108,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-10
-updated: 2026-11-15
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Barrenechea_2023_JEC"
 argument_key: "Argument_Barrenechea_2023_JEC"
 argument_display_title: "How can education systems improve? A systematic literature review"
 argument_kind: "journal-article"
-argument_related_count: 75
+argument_related_count: 77
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -134,7 +136,7 @@ issuing_organization: ""
 
 > [!concept-lens] 阅读透镜
 > - **对象** 1970 篇跨国与区域教育系统改革[[Document|文献]]中经过严格筛选确立的 43 篇核心实证研究，涵盖加拿大安大略省、澳大利亚维多利亚州、智利、芬兰、波兰、英国伦敦及美国多个代表性学区。
-> - **张力** [[New Public Management|新公共管理]]模式的[[Technical Rationality|技术理性]]与激励控制，同关注历史脉络、制度惯性与本土文化的系统复杂性取向之间的理论冲突；麦肯锡线性发展阶段论的标准化假设与高度情境化实践之间的现实张力。
+> - **张力** [[New Public Management|新公共管理]]模式的[[Technical Rationality|技术理性]]与激励控制，同关注历史脉络、制度惯性与本土文化的系统复杂性取向之间的理论冲突；[[McKinsey & Company|麦肯锡]]线性发展阶段论的标准化假设与高度情境化实践之间的现实张力。
 > - **贡献** 梳理了系统改进研究从前国际评估的空间比较、学区纵向追踪到跨国时空度量的三阶段演进历史，通过扎根编码提炼出四大关键驱动要素，确立了以宏微观治理桥接与教学为中心的整合性[[Analytic Framework|分析框架]]。
 
 ---
@@ -217,7 +219,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　标准化测评推动教育[[Comparative Turn in Education Policy|比较转向]]追踪真实提质增量
-> 早期跨国比较主要依赖零星走访与外生科技归因，难以确立教育质量的因果依据；跨时间标准化测验与纵向追踪体系的确立，让识别和解释教育系统的真实进步成为可能。
+> 早期跨国比较主要依赖零星走访与外生科技归因，难以确立教育质量的因果依据；跨时间[[Standardized Tests|标准化测验]]与纵向追踪体系的确立，让识别和解释教育系统的真实进步成为可能。
 
 > [!sub-claim] 1. 早期比较多凭直观印象，统测数据让系统提质变得可度量
 

@@ -7,7 +7,7 @@ title: "Argument_Heggart_Kolber_2022_Springer"
 argument_key: "Argument_Heggart_Kolber_2022_Springer"
 argument_display_title: "Empowering teachers and democratising schooling: Perspectives from Australia"
 argument_kind: "edited-volume"
-argument_related_count: 7
+argument_related_count: 8
 argument_related_level: 0
 argument_related_stars: "☆"
 argument_related_color: "#e5e7eb"
@@ -35,12 +35,13 @@ related_concepts:
   - "[[Teacher Expertise]]"
   - "[[Discourse]]"
   - "[[Neoliberalism]]"
+  - "[[Standardized Tests]]"
   - "[[Homework]]"
 related_arguments:
   - "[[Argument_Lilley_2022_TeacherExpertise]]"
 status: draft
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ## 编著定位
@@ -93,7 +94,7 @@ updated: 2026-12-07
 > - **Ch. 07 · Teaching for Democracy**（pp.101–110）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch07_Paterson_Gavrin_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch07_Paterson_Gavrin_2022.txt)  
 >   借助历史教学实践，考察学生如何学习参与民主生活。 `Argument_Paterson_Gavrin_2022_TeachingForDemocracy` 待解读。
 > - **Ch. 08 · Democracy Starts in the Classroom**（pp.111–126）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch08_Kolber_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch08_Kolber_2022.txt)  
->   讨论标准化测验如何缩小教师工作的范围，并提出课堂民主实践的方向。 `Argument_Kolber_2022_ClassroomDemocracy` 待解读。
+>   讨论[[Standardized Tests|标准化测验]]如何缩小教师工作的范围，并提出课堂民主实践的方向。 `Argument_Kolber_2022_ClassroomDemocracy` 待解读。
 > - **Ch. 09 · Australian Teachers as Democracy Workers**（pp.129–142）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch09_Heggart_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch09_Heggart_2022.txt)  
 >   讨论澳大利亚教师如何支持青年发展行使民主权利的知识和能力。 `Argument_Heggart_2022_DemocracyWorkers` 待解读。
 > - **Ch. 10 · Finding Teachers’ Voices**（pp.143–158）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch10_Cotton_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch10_Cotton_2022.txt)  

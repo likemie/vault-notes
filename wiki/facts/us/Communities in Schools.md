@@ -10,7 +10,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 25
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Academic Achievement]]"
   - "[[Attrition]]"
+  - "[[Gray Literature]]"
   - "[[Intelligent Tutoring Systems]]"
   - "[[Counterfactual]]"
   - "[[Educational Evidence Clearinghouses]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -84,7 +85,7 @@ updated: 2026-11-19
 > | **PPN** | **Promising（有望）**<br>(历史认证推荐) | Urban Institute 评估报告 (Rossman & Morley, 1995) | 基于多地点准[[Experimental Research\|实验研究]]，但**干预组与比较组完全未实施任何匹配控制**。 |
 > | **[[CNCS Evidence Exchange]]** | **Moderate Support（中度支持）**<br>(联邦志愿服务资助认证) | [[MDRC]] 系列评估报告 (Parise 2017; Somers 2017) | 采纳 2 年期 RCT（改善非学业参与）与间断时间序列（[[Time Series Design\|ITS]]），认可其系统推进成效。 |
 > | **[[Blueprints for Healthy Youth Development\|Blueprints]]** | **Inconclusive / Uncertified**<br>(证据不确定·不予认证) | 检索审查现有候选实证文献 | **方法学缺陷一票否决**，指出研究普遍存在严重[[Attrition\|差异流失]]、基线不平衡及缺乏独立复制。 |
-> | **[[Clearinghouse for Military Family Readiness Continuum of Evidence\|CMFR]]** | **Insufficient Evidence**<br>(证据不足·不予推荐) | 检索截至 2018 年初公开文献 | **刚性排斥灰色文献**，因检索不到任何**同行评审学术期刊发表**的评估论文而直接拒绝背书。 |
+> | **[[Clearinghouse for Military Family Readiness Continuum of Evidence\|CMFR]]** | **Insufficient Evidence**<br>(证据不足·不予推荐) | 检索截至 2018 年初公开文献 | **刚性排斥[[Gray Literature\|灰色文献]]**，因检索不到任何**同行评审学术期刊发表**的评估论文而直接拒绝背书。 |
 > | **[[What Works Clearinghouse\|WWC]]** | **No Discernible Effects**<br>(无明显效果·未证实) | 审查防辍学协议下达标因果研究 | 严格因果识别判定：在防辍学核心学业指标上未发现统计显著或实质重要的正向因果效应。 |
 
 ---

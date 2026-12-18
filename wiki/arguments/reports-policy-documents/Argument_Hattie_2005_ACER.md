@@ -7,7 +7,7 @@ title: "Argument_Hattie_2005_ACER"
 argument_key: "Argument_Hattie_2005_ACER"
 argument_display_title: "What is the nature of evidence that makes a difference to learning? In Using data to support learning: Proceedings of the ACER Research Conference 2005 (pp. 11–21)"
 argument_kind: "conference-paper"
-argument_related_count: 47
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#e5e7eb"
@@ -24,7 +24,7 @@ citation_aliases:
 isbn: ""
 status: active
 created: 2026-09-16
-updated: 2026-11-15
+updated: 2026-12-18
 tags:
   - theme/accountability
   - theme/formative-assessment
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Construct]]"
   - "[[Home Environment]]"
+  - "[[Learning Strategies]]"
   - "[[Direct Instruction]]"
   - "[[Class Size]]"
   - "[[Homework]]"
@@ -59,6 +60,7 @@ related_concepts:
   - "[[Floor and Ceiling Effects]]"
   - "[[Zone of Desired Effects]]"
   - "[[Learned Helplessness]]"
+  - "[[Standardized Tests]]"
   - "[[Learning Intentions]]"
   - "[[Success Criteria]]"
   - "[[Avatar]]"
@@ -123,7 +125,7 @@ sources:
 > |---|---|---|
 > | **干预相对有效性**<br>（Relative Effectiveness, $d$） | 衡量某项教学或制度创新相较于常规教学的标准化效应强度，界定是否超越自然成熟与常规教学的平均门槛。 | 标准化均值差效应量公式：两组或两时点均值差除以合并标准差；门槛设为 $d = 0.40$（关节点）；涵盖 100 余项重大干预创新，基于 30 万项研究元分析数据综合。（p. 16） |
 > | **学业成就变异来源**<br>（Sources of Achievement Variance） | 将学生最终[[Academic Achievement\|学业成就]]的多重决定因素按照方差解释力进行多层次分解。 | 六大方差源分解：学生个人差异（50%）、教师教学效能（30%）、[[Home Environment\|家庭环境]]（5–10%）、学校环境（5–10%）、同伴影响（5–10%）以及校长领导力（间接）。（p. 13） |
-> | **学业进阶轨迹**<br>（Achievement Progression） | 刻画特定学科知识理解与认知策略随年级和教学干预从初阶向高阶推进的纵向曲线。 | [[Assessment Tools for Teaching and Learning\|asTTle]] 标准化常模测评：覆盖新西兰 5–12 年级 25,000 余名学生与 1,500 余道数学试题，操作化分为“数运算策略”与“几何推理”等分维度曲线。（pp. 15–16） |
+> | **学业进阶轨迹**<br>（Achievement Progression） | 刻画特定学科知识理解与[[Learning Strategies\|认知策略]]随年级和教学干预从初阶向高阶推进的纵向曲线。 | [[Assessment Tools for Teaching and Learning\|asTTle]] 标准化常模测评：覆盖新西兰 5–12 年级 25,000 余名学生与 1,500 余道数学试题，操作化分为“数运算策略”与“几何推理”等分维度曲线。（pp. 15–16） |
 > | **教师评价观**<br>（Conceptions of Assessment） | 教师关于评价功能与价值的内隐信念图式，分为改进教学、机构问责、学生认证及无关性四类。 | 加文·布朗（Gavin Brown, 2004）编制的教师评价观量表（COA），通过因子分析提炼四维构念，解释教师对轶事证据与外部测验的接纳差异。（p. 17） |
 
 ---
@@ -305,7 +307,7 @@ sources:
 
 > [!case] 低社会经济地位学校读写评估干预与“数据意外”实验（Timperley, 2004, 2005）
 > - **研究场景与档案积压** 廷珀利深入新西兰一所极低社会经济地位学校（Decile 1，最低十分位）。每位教师的文件柜中都塞满了详尽的学生个体成长记录册，然而正规标准化工具（如玛丽·克莱的早期读写观察调查，Clay, 1993）却被教师视为“做给副校长看的形式主义材料”，被束之高阁。
-> - **主观轶事记录的局限** 教师日常完全依赖零散的主观轶事记录（Anecdotal Records），坚信这种日常随感比标准化测验更真实可靠；然而副校长深感忧虑，因为轶事记录无法揭示本校学生在国家横向参照下的真实掉队程度。
+> - **主观轶事记录的局限** 教师日常完全依赖零散的主观轶事记录（Anecdotal Records），坚信这种日常随感比[[Standardized Tests|标准化测验]]更真实可靠；然而副校长深感忧虑，因为轶事记录无法揭示本校学生在国家横向参照下的真实掉队程度。
 > - **教师的防御性归因抗拒** 当向教师出具国家常模数据、揭示本校学生严重落后时，教师产生强烈的认知防御，抛出一系列借口：
 >   1. “全国样本里的孩子跟我们这群孩子根本不是一回事”；
 >   2. “面对这种生源，我已经教到了自己能力的极限”；

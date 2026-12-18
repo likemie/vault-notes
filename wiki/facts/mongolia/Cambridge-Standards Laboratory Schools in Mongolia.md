@@ -9,7 +9,7 @@ subtype: program
 region: "mongolia"
 fact_region: "mongolia"
 fact_kind: "program"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -40,6 +40,7 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[Cambridge Assessment International Education]]"
+  - "[[International General Certificate of Secondary Education]]"
   - "[[UN Sustainable Development Goals]]"
   - "[[Nazarbayev Intellectual Schools]]"
   - "[[International Standards School Scheme in Indonesia]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 ---
@@ -57,7 +58,7 @@ updated: 2026-12-16
 > 蒙古剑桥标准实验学校（Cambridge-Standards Laboratory Schools）是蒙古国教育与科学部依托[[Cambridge Assessment International Education|剑桥国际考评部]]（Cambridge Assessment [[International Education]], CAIE）技术援助设立的公立改革枢纽型[[International Schools|国际学校]]项目，旨在将能力本位课程、教学技术与关键节点测评引入公立体系并向全国扩散（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 601–602]]）。
 
 > [!program-context] 项目背景
-> - **立项与规模调整** 蒙古政府最初计划参照剑桥国际普通中等教育证书（International General Certificate of Secondary Education, IGCSE）设立 20 所实验学校；2014 年迫于公民社会压力，新任教育与科学部长将数量缩减至首都乌兰巴托的 3 所学校（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]）。
+> - **立项与规模调整** 蒙古政府最初计划参照剑桥[[International General Certificate of Secondary Education|国际普通中等教育证书]]（International General Certificate of Secondary Education, IGCSE）设立 20 所实验学校；2014 年迫于公民社会压力，新任教育与科学部长将数量缩减至首都乌兰巴托的 3 所学校（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]）。
 > - **发起方与政策条件** 在矿业部门带动经济快速增长（人均国内生产总值［Gross Domestic Product, GDP］达 4,370 美元）及国内实施[[School Choice|择校]]与按人头拨款（[[School Vouchers|教育券]]模式）的背景下，由国家公共财政出资并与全球私立认证机构合作推进（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 601–603]]）。
 > - **核心问题导向** 政府希望提升国民英语与科技能力以防止在市场经济中掉队，并借能力本位课程培养[[Critical Thinking|批判性思维]]、[[Cooperative Learning|合作学习]]与环境响应素养，服务[[UN Sustainable Development Goals|可持续发展目标]]（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 602]]）。
 

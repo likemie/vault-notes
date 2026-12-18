@@ -11,7 +11,7 @@ subtype: event
 region: finland
 fact_region: "finland"
 fact_kind: "event"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Educational Level]]"
   - "[[Multiculturalism]]"
   - "[[Cultural Capital]]"
+  - "[[Standardized Tests]]"
 related_theories: []
 related_methods:
   - "[[Natural Experiment]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-06
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -139,7 +140,7 @@ updated: 2026-12-14
 > | [[Finnish PISA Miracle]] | Fact | 芬兰教育奇迹讨论中瑞典语学校构成了关键的体制内参照对照组。 |
 > | [[Natural Experiment]] | Method | 萨尔格伦用于控制外部宏观制度并检验教师声望因果效应的研究设计。 |
 > | [[Cultural Capital]] | Concept | 瑞典语人群拥有的高阶传统文化资本在特定教育情境中的转化机制。 |
-> | [[Academic Achievement]] | Concept | 瑞典语学校与芬兰语学校在标准化测试中呈现系统性差异的核心指标。 |
+> | [[Academic Achievement]] | Concept | 瑞典语学校与芬兰语学校在[[Standardized Tests\|标准化测试]]中呈现系统性差异的核心指标。 |
 
 ---
 

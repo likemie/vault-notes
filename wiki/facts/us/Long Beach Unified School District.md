@@ -8,7 +8,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Curriculum Alignment]]"
   - "[[Academic Achievement]]"
+  - "[[Standardized Tests]]"
   - "[[Instructional Core]]"
   - "[[Multi-Grade Classes]]"
   - "[[Professional Accountability]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-11
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -96,7 +97,7 @@ updated: 2026-12-08
 ---
 
 > [!finding-cards] 关键成效与辐射影响
-> - **[[Academic Achievement|学业表现]]跨周期持续提升** 在加州全州标准化测验中，长滩学区各族裔学生成绩长期大幅超出同等贫困背景学区的全州平均水平，拉美裔与非裔学生的毕业率和大学录取率稳步攀升。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 482)]]
+> - **[[Academic Achievement|学业表现]]跨周期持续提升** 在加州全州[[Standardized Tests|标准化测验]]中，长滩学区各族裔学生成绩长期大幅超出同等贫困背景学区的全州平均水平，拉美裔与非裔学生的毕业率和大学录取率稳步攀升。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 482)]]
 > - **打破城市教育短期功利主义** 为比较教育与政策执行学界提供了反思“改革疲劳症”的鲜活实证，证明制度稳定性与专业文化建设的累积效能远胜于激进的外部问责冲击。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 490)]]
 
 > [!citation-card] 扎瓦德斯基论长滩学区的制度稳定性（Zavadsky, 2016）

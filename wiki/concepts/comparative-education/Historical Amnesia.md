@@ -7,7 +7,7 @@ aliases:
 summary: "指学术学科或产业精英在特定知识生产与意识形态驱动下，主动割裂、边缘化乃至集体遗忘制度生成演化史与公共先导传统的病理状态；既表现为比较教育学在实证量化狂潮中放逐历史编纂法与长时段历史意识，亦表现为硅谷科技巨头抹杀国家公共研发投资开创作用的自由市场神话。"
 type: concept
 domain: "comparative-education"
-related_count: 31
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -21,15 +21,17 @@ related_concepts:
   - "[[Construct]]"
   - "[[Value Neutrality]]"
   - "[[International Education]]"
+  - "[[Champ]]"
   - "[[Technological Agnosticism]]"
   - "[[Technological Republic]]"
   - "[[Social Science as Legitimation Alibi]]"
+  - "[[Standardized Tests]]"
   - "[[Policy Brokerage]]"
+  - "[[Alienation]]"
   - "[[Cosmopolitanism]]"
   - "[[Working Hypothesis]]"
   - "[[Cult of Optionality]]"
   - "[[Protean Episteme]]"
-  - "[[Alienation]]"
   - "[[Positivism]]"
   - "[[Empiricism]]"
   - "[[Epistemology]]"
@@ -58,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-01
-updated: 2026-12-01
+updated: 2026-12-18
 ---
 
 ---
@@ -78,7 +80,7 @@ updated: 2026-12-01
 > [!citation-card] 比较教育学深陷历史健忘症的确证
 > 根据一项最新研究，对 1955 至 1994 年间比较教育研究策略的调查表明，在《[[International Education|国际教育]]发展杂志》（IJED）、《比较教育》（CE）和《比较教育评论》（CER）三大国际旗舰期刊近 2000 篇文章中，仅有 10.5% 的文章依赖史学编纂与历史研究；更为令人失望的是：从 1985 到 1995 年，发表的历史性研究文章占比已不足 5%。这种严峻现状促使一位评论者指出，我们的领域正严重患上‘历史健忘症’。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 156)]]
 >
-> *According to a recent study, '[[Research Strategies in Comparative Education]] from 1955 to 1994 revealed that only 10.5 per cent of almost 2000 articles in the International Journal of Educational Development, Comparative Education and Comparative Education Review relied on historiography and historical research'. And, even more disappointing: 'From 1985–1995, less than 5 per cent of all articles published were characterized as historical studies'. This state of affairs has prompted one commentator to observe that our field suffers from 'historical amnesia' (Larsen, 2001).*
+> *According to a recent study, '[[Research Strategies in Comparative Education]] from 1955 to 1994 revealed that only 10.5 per cent of almost 2000 articles in the International Journal of Educational Development, Comparative Education and Comparative Education Review relied on historiography and historical research'. And, even more disappointing: 'From 1985–1995, less than 5 per cent of all articles published were characterized as historical studies'. This state of affairs has prompted one commentator to observe that our [[Champ|field]] suffers from 'historical amnesia' (Larsen, 2001).*
 
 > [!citation-card] 科技巨头对国家公共研发先导作用的历史健忘
 > 个人电脑、互联网与现代数字革命是冷战时期美国国防部高级研究计划局（DARPA）等公共机构长期战略投资与订单托底的直接产物，有别于纯粹由自由市场孕育。科技巨头改写历史、将自己置于创新宇宙中心叙事的行为，反映出公共契约精神的严重断裂。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 74–75)]]
@@ -109,14 +111,14 @@ updated: 2026-12-01
 > [!concept-proposition] 命题一｜跨国量化测试与政策立即可用性追求是导致社会科学深陷历史健忘症的体制性根源
 
 > [!claim] 命题核心主张
-> 二战后比较教育学为了迎合政府机构与多边国际组织（如[[World Bank|世界银行]]、[[OECD]]）对短平快政策方案的急迫需求，大规模引入跨国标准化测试（如[[IEA]]、[[PISA]]）与计量回归分析；这种[[Policy Brokerage|政策中介]]取向将学术合法性完全绑定在即时因果预测上，直接导致耗时耗力、难以直接转化为操作性工具的长时段历史研究遭遇系统性挤压与淘汰。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 145–149, 155–156)]]
+> 二战后比较教育学为了迎合政府机构与多边国际组织（如[[World Bank|世界银行]]、[[OECD]]）对短平快政策方案的急迫需求，大规模引入跨国[[Standardized Tests|标准化测试]]（如[[IEA]]、[[PISA]]）与计量回归分析；这种[[Policy Brokerage|政策中介]]取向将学术合法性完全绑定在即时因果预测上，直接导致耗时耗力、难以直接转化为操作性工具的长时段历史研究遭遇系统性挤压与淘汰。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 145–149, 155–156)]]
 
 ---
 
 > [!concept-proposition] 命题二｜硅谷对底层公共研发投资的历史健忘是其陷入[[Technological Agnosticism|技术不可知论]]与逃避防卫义务的观念庇护所
 
 > [!claim] 命题核心主张
-> [[Alexander Karp|亚历山大·卡普]]与[[Nicholas Zamiska|尼古拉斯·扎米斯卡]]指出，当代硅谷软件巨头在面对国家集体防务需求时普遍表现出道德疏离与责任逃避（如抵制[[Project Maven|梅文项目]]）。这种行为的理论温床正是一种系统性的历史健忘症：科技精英集体抹杀了冷战时期美国军方与 [[DARPA]] 在资助底层计算架构、算法与微电子突破中的决定性作用，构建了自身自足创新的虚假神话，从而在享受国家安全庇护的同时自诩为超越国家责任的“[[Cosmopolitanism|世界主义]]无国界公民”。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 74–75)]]
+> [[Alexander Karp|亚历山大·卡普]]与[[Nicholas Zamiska|尼古拉斯·扎米斯卡]]指出，当代硅谷软件巨头在面对国家集体防务需求时普遍表现出道德[[Alienation|疏离]]与责任逃避（如抵制[[Project Maven|梅文项目]]）。这种行为的理论温床正是一种系统性的历史健忘症：科技精英集体抹杀了冷战时期美国军方与 [[DARPA]] 在资助底层计算架构、算法与微电子突破中的决定性作用，构建了自身自足创新的虚假神话，从而在享受国家安全庇护的同时自诩为超越国家责任的“[[Cosmopolitanism|世界主义]]无国界公民”。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 74–75)]]
 
 ---
 

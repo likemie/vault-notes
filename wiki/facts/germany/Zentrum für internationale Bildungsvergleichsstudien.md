@@ -33,6 +33,7 @@ related_concepts:
   - "[[PISA Shock]]"
   - "[[Socioeconomic Status]]"
   - "[[Scientific Literacy]]"
+  - "[[Standardized Tests]]"
   - "[[Knowledge Mediation]]"
   - "[[Paradigm]]"
   - "[[School Inspection]]"
@@ -55,7 +56,6 @@ related_persons:
   - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Tina Seidel]]"
 related_facts:
-  - "[[Zentrum für internationale Bildungsvergleichsstudien]]"
   - "[[Federal Ministry of Education and Research]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[OECD]]"
@@ -72,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -90,7 +90,7 @@ updated: 2026-12-07
 
 > [!dev-timeline] 组织发展历程
 > - **2010–2012 — 机构创建与体制化确立** [[Federal Ministry of Education and Research\|BMBF]] 与 [[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 签署共建协议，选址慕尼黑工业大学设立 [[Zentrum für internationale Bildungsvergleichsstudien|ZIB]] 实体；汇聚克里斯蒂娜·赖斯（Kristina Reiss）等知名学者，正式承接 [[PISA]] 2012 德国国家测评的研发与实施任务。
-> - **2013–2019 — 周期性国家测评深化与周期扩展** 连续主导完成 PISA 2015（聚焦[[Scientific Literacy\|科学素养]]）与 PISA 2018（聚焦阅读素养）的德国国家报告；开创将国际标准化测验与德国各州课程标准微观比对的方法体系。
+> - **2013–2019 — 周期性国家测评深化与周期扩展** 连续主导完成 PISA 2015（聚焦[[Scientific Literacy\|科学素养]]）与 PISA 2018（聚焦阅读素养）的德国国家报告；开创将国际[[Standardized Tests|标准化测验]]与德国各州课程标准微观比对的方法体系。
 > - **2020–至今 — 跨机构证据协同与“[[Clearing House Unterricht\|CHU]] x ZIB”双轨模式** 统筹发布经历新冠疫情冲击的 PISA 2022 报告；与同设于慕尼黑工业大学的[[Clearing House Unterricht\|德国教学研究清算中心]]（CHU）正式建立深度战略合作机制（CHU x ZIB），探索将宏观国家监测与微观教学效能证据相融通的新型[[Knowledge Mediation\|知识中介]][[Paradigm\|范式]]。
 
 ---

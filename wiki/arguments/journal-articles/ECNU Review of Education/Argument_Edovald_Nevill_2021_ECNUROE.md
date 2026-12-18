@@ -7,7 +7,7 @@ title: "Argument_Edovald_Nevill_2021_ECNUROE"
 argument_key: "Argument_Edovald_Nevill_2021_ECNUROE"
 argument_display_title: "Working out what works: The case of the Education Endowment Foundation in England"
 argument_kind: "journal-article"
-argument_related_count: 144
+argument_related_count: 145
 argument_related_level: 14
 argument_related_stars: "💎💎💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -67,6 +67,7 @@ related_concepts:
   - "[[Developer-Made Measures]]"
   - "[[Construct Validity]]"
   - "[[Academic Achievement]]"
+  - "[[Standardized Tests]]"
   - "[[Predictive Validity]]"
   - "[[Floor and Ceiling Effects]]"
   - "[[Alienation]]"
@@ -185,7 +186,7 @@ sources:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 ---
 
@@ -366,7 +367,7 @@ updated: 2026-12-15
 
 > [!critique-method] 传统教育试验终结性测量的两大心理计量陷阱
 > - **[[Developer-Made Measures\|开发者自编测验]]的虚高溢价** 题项内容极易与干预教学要点发生高度同构，导致统计[[Effect Size\|效应量]]被人为夸大 50% 至 100%，严重脱离常态[[Academic Achievement\|学业表现]]（Cheung & Slavin, 2016; WWC, 2017）。
-> - **商业标准化测验的量程与效度截断** 开发商对长期[[Predictive Validity\|预测效度]]秘而不宣，且在常态学生群体中频发[[Floor and Ceiling Effects\|天花板与地板效应]]，人为抹平真实组间差异（Allen et al., 2018; Hodgen et al., 2019）。
+> - **商业[[Standardized Tests|标准化测验]]的量程与效度截断** 开发商对长期[[Predictive Validity\|预测效度]]秘而不宣，且在常态学生群体中频发[[Floor and Ceiling Effects\|天花板与地板效应]]，人为抹平真实组间差异（Allen et al., 2018; Hodgen et al., 2019）。
 
 > [!contrast-table] 评价测量工具的三种类型对比：全国高利害统考（NPD 成绩） vs 商业标准化测验 vs 开发者自编非标准化测验
 > | 属性维度 | 全国高利害标准化统考（NPD 成绩） | 商业标准化测验 | 开发者自编非标准化测验（Inherent Measures） |

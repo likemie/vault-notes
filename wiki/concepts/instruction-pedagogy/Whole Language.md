@@ -8,7 +8,7 @@ aliases:
 summary: "强调儿童在真实完整的交际与文学语境中整体习得语言与读写的教学哲学，主张阅读是读者协同调动语义、句法与字形线索的心理语言学猜测游戏；反对将读写能力机械拆解为脱离语境的孤立子技能灌输，并作为新加坡英文学习与阅读策略项目（STELLAR）等宏观课程改革的核心教学法基石。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 57
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Shared Book Approach]]"
   - "[[Language Experience Approach]]"
   - "[[Technical Rationality]]"
+  - "[[Standardized Tests]]"
   - "[[Professional Judgment]]"
   - "[[Operationalization]]"
   - "[[Variable]]"
@@ -85,7 +86,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-12-07
 
 > [!boundary]- 概念边界
 > - 不等于 放任自流或排斥一切拼读技能 — 全语言学者强调在真实文学阅读中顺势讲授解码技巧，反对的是将拼读作为孤立先决条件进行前置性机械操练。
-> - 不仅是微观教学法更是对[[Technical Rationality|技术理性]]的抵抗 — 全语言坚决抵制将读写素养削足适履为标准化测验中的量化切片，倡导保护学习者的主体性与教师的教学[[Professional Judgment|专业判断]]力（[[Argument_Edmondson_2005_EPAA|Edmondson, 2005, p. 143]]）。
+> - 不仅是微观教学法更是对[[Technical Rationality|技术理性]]的抵抗 — 全语言坚决抵制将读写素养削足适履为[[Standardized Tests|标准化测验]]中的量化切片，倡导保护学习者的主体性与教师的教学[[Professional Judgment|专业判断]]力（[[Argument_Edmondson_2005_EPAA|Edmondson, 2005, p. 143]]）。
 > - 不等于 具有严密化学边界的[[Operationalization|操作化]][[Variable|变量]] — 全语言与技能教学处于儿童中心与教师主导的连续谱系上，极难形成无争议的离散分类界线，其干预效果高度敏感于编码者的界定标准（[[Argument_Snook_2009_NZJES|Snook et al., 2009, p. 97]]）。
 
 ---

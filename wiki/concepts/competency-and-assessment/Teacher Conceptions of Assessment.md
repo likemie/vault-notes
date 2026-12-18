@@ -7,7 +7,7 @@ aliases:
 summary: "教师关于评价本质、目的与价值的内隐信念体系，涵盖改进教学、学校问责、学生问责与无关性四种取向，直接决定评价数据在课堂中的实际功用"
 type: concept
 domain: "competency-and-assessment"
-related_count: 12
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,10 +16,12 @@ tags:
   - theme/teacher-beliefs
   - paradigm/quantitative
 related_concepts:
+  - "[[Student Attitude]]"
   - "[[Construct]]"
   - "[[Reliability]]"
   - "[[Teacher Expectations]]"
   - "[[Alienation]]"
+  - "[[Standardized Tests]]"
   - "[[Reflexivity]]"
   - "[[Formative Assessment]]"
   - "[[Test-Based Accountability]]"
@@ -34,13 +36,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Teacher Conceptions of Assessment
-> **教师评价观（Teacher Conceptions of Assessment, COA）** 指教师对学生学业评价的本质属性、教育功能及其在学校组织中合法用途所持有的内隐认知图式、价值判断与态度倾向（Brown (2004)；[[Argument_Hattie_2005_ACER\|Hattie, 2005, p. 17]]）。该概念揭示了外部测评数据转化为实际教学行动的认知过滤机制，表明教师是依据自身评价信念对证据进行筛选、接纳或抵制的主动诠释者，有别于中立执行数据反馈的被动中介。
+> **教师评价观（Teacher Conceptions of Assessment, COA）** 指教师对学生学业评价的本质属性、教育功能及其在学校组织中合法用途所持有的内隐认知图式、价值判断与[[Student Attitude|态度]]倾向（Brown (2004)；[[Argument_Hattie_2005_ACER\|Hattie, 2005, p. 17]]）。该概念揭示了外部测评数据转化为实际教学行动的认知过滤机制，表明教师是依据自身评价信念对证据进行筛选、接纳或抵制的主动诠释者，有别于中立执行数据反馈的被动中介。
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向教师心智中关于“为何评价、为谁评价以及评价结果意味着什么”的根本性假设。
@@ -62,7 +64,7 @@ updated: 2026-11-15
 > - **教学改进取向（Improvement of Teaching and Learning）** 认为评价的根本目的在于诊断学生理解断层、揭示认知盲区，为教师调整后续教学方案与提供差[[Alienation|异化]]指导提供循证反馈。
 > - **学校与教师问责取向（School and Teacher Accountability）** 将评价视作外部行政机关对学校办学绩效、办学合格率及教师教学效能进行监督、排名、问责与资源分配的控制手段。
 > - **学生问责取向（Student Accountability）** 强调评价的主要功能是对学生的个体学业资质进行终结性认证、等级评定、选拔分流或施加学习外在动力。
-> - **评价无关性取向（Irrelevance of Assessment）** 坚信标准化测试或正规评价脱离真实的日常教学互动，属于侵占师生时间的官僚负担或对学生真实能力的虚妄歪曲。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, p. 17)]]
+> - **评价无关性取向（Irrelevance of Assessment）** 坚信[[Standardized Tests|标准化测试]]或正规评价脱离真实的日常教学互动，属于侵占师生时间的官僚负担或对学生真实能力的虚妄歪曲。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, p. 17)]]
 
 ---
 

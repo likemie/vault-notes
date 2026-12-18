@@ -7,7 +7,7 @@ title: "Argument_Hattie_Hamilton_2020_Corwin"
 argument_key: "Argument_Hattie_Hamilton_2020_Corwin"
 argument_display_title: "Real gold versus fool's gold: The Visible Learning methodology for finding what works best in education"
 argument_kind: "report"
-argument_related_count: 83
+argument_related_count: 87
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -70,12 +70,15 @@ related_concepts:
   - "[[Implementation Fidelity]]"
   - "[[Class Size]]"
   - "[[Success Criteria]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Charter Schools]]"
   - "[[Surface and Deep Learning]]"
   - "[[Problem-Based Learning]]"
   - "[[Goldilocks Principle]]"
   - "[[Student Engagement]]"
   - "[[Evaluative Judgement]]"
+  - "[[Visible Learning Model]]"
+  - "[[Gray Literature]]"
   - "[[Aptitude-treatment Interactions]]"
   - "[[Interaction Effect]]"
   - "[[Homework]]"
@@ -119,13 +122,14 @@ related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Simpson_2017_JEdPolicy]]"
   - "[[Argument_Snook_2009_NZJES]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
 sources:
   - "[[sources/Hattie_Hamilton_2020_Corwin/Hattie_Hamilton_2020_Corwin|Hattie_Hamilton_2020_Corwin]]"
 issuing_organization: "[[Corwin Press]]"
 publisher: "Corwin"
 status: active
 created: "2026-12-07"
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 > [!question]
@@ -295,7 +299,7 @@ updated: 2026-12-13
 > | **[[Teacher Credibility\|教师可信度]]**<br>（Teacher credibility） | — | 0.74 | 0.90 | 1.09 | 2012 年首次纳入，随着新研究加入效应量持续走高，进一步印证学生感知的教师可信度具有极高影响力（p. 16）。 |
 > | **[[Student-Teacher Relationship\|师生关系]]**<br>（Teacher-student relationships） | 0.72 | 0.72 | 0.52 | 0.48 | 早期仅 Cornelius-White (2007, $d=0.72$)，后期纳入聚焦“亲密感/无冲突”（Nurmi, 2012, $d=0.20$）与“归属感”（Moallem, 2013, $d=0.45$）的子构念元分析后均值回落，但整体正向关系结论不变（p. 17）。 |
 > | **[[Formative Assessment\|提供形成性评价]]**<br>（Providing formative evaluation） | 0.90 | 0.90 | 0.48 | 0.34 | 2009/2012 版仅含 1 项元分析；此后新增 1 项并将另 1 项重分类，导致效应量大幅下降，说明其效能高度取决于反馈的针对性、具体性与被行动采纳的程度（p. 17）。 |
-> | **[[Study Skills Programs\|学习策略与技能]]**<br>（Study skills） | 0.59 | 0.63 | 0.46 | 0.45 | 2012 年后新增 2 项元分析拉低均值；独立开设如何学习项目效果有限，嵌入学科情境并配合学习阶段方能取得更佳效果 (Hattie & Donoghue, 2016)（综合 $d=0.53$，pp. 17–18）。 |
+> | **[[Study Skills Programs\|学习策略与技能]]**<br>（Study skills） | 0.59 | 0.63 | 0.46 | 0.45 | 2012 年后新增 2 项元分析拉低均值；独立开设如何学习项目效果有限，嵌入学科情境并配合学习阶段方能取得更佳效果 ([[Argument_Hattie_2016_npjSL\|Hattie & Donoghue, 2016]])（综合 $d=0.53$，pp. 17–18）。 |
 > | **[[Worked Examples\|样例教学]]**<br>（Worked examples） | 0.57 | 0.57 | 0.37 | 0.37 | 2012 年仅 1 项元分析，此后新增 Wittwer and Renkl (2010, $d=0.16$)；因综述数量偏少，单个新研究即可显著改变均值，总体仍具中等正向作用（p. 18）。 |
 > | **以学生为中心的教学**<br>（Student-centered teaching） | — | 0.54 | 0.36 | 0.36 | 在 2012 年小规模数学元分析 (Preston, 2007) 基础上新增 Thomas et al. (2012, $d=0.16$) 与涵盖逾 290 项研究的 Bernard et al. (2013, $d=0.37$)，后者的跨学科技术辅助学习样本主导了整体估值（p. 18）。 |
 > | **[[Classroom Management\|课堂管理]]**<br>（Classroom management） | 0.52 | 0.52 | 0.35 | 0.35 | 2012 年仅纳入 Marzano (2003, $d=0.52$)，此后加入 Korpershoek et al. (2016, $d=0.17$)；课堂管理总体仍有效，但需进一步拆解具体有效成分（p. 18）。 |
@@ -328,7 +332,7 @@ updated: 2026-12-13
 > |---|---|
 > | **1. [[Collective Teacher Efficacy\|集体教师效能感]]** 校领导营造信任环境并赋予协作时间，教师集体规划、分享教学、互相评价影响并主动收集学生反馈（pp. 22–23）。 | **1. 教师人口学特征** 真正起作用的是教师如何思考，这比其个人身份特征或接受过何种职前培养更关键（p. 23）。 |
 > | **2. 了解学生先备学习** 教师掌握并响应学生的先备知识、性向与动机，同时培养学生识别自身强项与缺口的自我评估及同伴评估能力（p. 23）。 | **2. 学生一般属性** 除先备知识、学生自我效能与[[Learning Strategies\|学习策略]]外，性别、人格等个体属性对[[Academic Achievement\|学业成就]]变异的解释力极小（p. 24）。 |
-> | **3. 强调[[Success Criteria\|成功标准]]** 明确具有适度挑战性的学习意图与成功标准，使师生的精力、时间与思考精准聚焦（p. 23）。 | **3. 教育技术** 绝大多数计算机辅助教学或基于技术的干预对学习的平均影响虽为正值但幅度较小（p. 24）。 |
+> | **3. 强调[[Success Criteria\|成功标准]]** 明确具有适度挑战性的学习意图与成功标准，使师生的精力、时间与思考精准聚焦（p. 23）。 | **3. 教育技术** 绝大多数[[Computer-Assisted Instruction\|计算机辅助教学]]或基于技术的干预对学习的平均影响虽为正值但幅度较小（p. 24）。 |
 > | **4. 运用反馈、欢迎错误与建立信任** 师生主动寻求、接收并落实关于影响的反馈与前馈，建立互信师生与生生关系，营造安全有序且欢迎错误的课堂氛围（p. 23）。 | **4. 学校与班级结构** 班级规模、能力分组、复式混龄班，以及单性别学校、宗教学校、[[Charter Schools\|特许学校]]、学日长度与学校规模对学业成就的效应均较小（p. 24）。 |
 > | **5. [[Surface and Deep Learning\|表层之上建构深层学习]]** 先夯实必要的表层内容知识再推进关联与拓展；例如[[Problem-Based Learning\|问题本位学习]]在缺乏先备知识时无效，在具备充分表层知识后则极为有效（p. 23）。 | — |
 > | **6. 高期望与难度刚刚好的挑战** 设定既不太难也不无聊的最优挑战区间（[[Goldilocks Principle\|Goldilocks principle]]），激发[[Student Engagement\|学习投入]]并最大化学习产出（p. 23）。 | — |
@@ -358,8 +362,8 @@ updated: 2026-12-13
 > - **0.40** 跨越 800 项至 1,600 余项元分析后保持不变的全域平均效应量[[Zone of Desired Effects|铰接点]]（p. 14）。
 
 > [!ref-table]- 配套附录《常见可见的[[Learning Strategies|学习方法]]论批评与回应》（38 条）补充要点（Appendix, pp. 1–15）
-> 同卷附带的 15 页配套文本 *Common VISIBLE LEARNING™ Methodology Critiques and Responses* 按元分析问题（1–12）、效应量（13–18）、效应量解读（19–32）与可见的学习模型（33–38）四类逐条回应方法论质疑，补充了正文未展开的实证基准与边界条件：
-> - **研究质量与发表状态调节基准（Critique #5, p. 3）** 援引 Lipsey 与 Wilson (1993) 对 302 项心理学与教育元分析的汇总，显示仅随机设计与非随机设计均值相近（$d = 0.46$ vs. $d = 0.41$），高质量与低质量研究亦相近（$d = 0.40$ vs. $d = 0.37$），而[[Publication Bias|发表偏倚]]表现为已发表研究高于未发表研究（$d = 0.53$ vs. $d = 0.39$）；Sipe 与 Curlette (1996) 对 97 项元分析（总均值 $d = 0.34$）亦呈现相似格局（已发表 $d = 0.46$ vs. 未发表 $d = 0.36$）。
+> 同卷附带的 15 页配套文本 *Common VISIBLE LEARNING™ Methodology Critiques and Responses* 按元分析问题（1–12）、效应量（13–18）、效应量解读（19–32）与[[Visible Learning Model|可见的学习模型]]（33–38）四类逐条回应方法论质疑，补充了正文未展开的实证基准与边界条件：
+> - **研究质量与发表状态调节基准（Critique #5, p. 3）** 援引 Lipsey 与 Wilson (1993) 对 302 项心理学与教育元分析的汇总，显示仅随机设计与非随机设计均值相近（$d = 0.46$ vs. $d = 0.41$），高质量与低质量研究亦相近（$d = 0.40$ vs. $d = 0.37$），而[[Publication Bias|发表偏倚]]表现为已发表研究高于[[Gray Literature|未发表研究]]（$d = 0.53$ vs. $d = 0.39$）；Sipe 与 Curlette (1996) 对 97 项元分析（总均值 $d = 0.34$）亦呈现相似格局（已发表 $d = 0.46$ vs. 未发表 $d = 0.36$）。
 > - **1,600 项元分析的口径与因果类型拆解（Critique #13, p. 5）** 截至 2020 年的 1,600 项元分析中，基于相关系数换算与基于均值差计算的效应量均值同为 $0.40$；按研究属性拆解，“因果—干预”类因素均值达 $0.50$，高于相关类因素（$0.30$）、无干预因果因素（$0.28$）与情境性因果干预（$0.28$）。
 > - **[[Aptitude-treatment Interactions|性向-处理交互作用]]与调节[[Variable|变量]]稀缺（Critique #22, pp. 7–8）** 呼应 Cronbach 与 Snow (1977) 对“性向-处理[[Interaction Effect|交互作用]]”普遍规律稀缺的经典结论，强调仍需持续追问干预对何人、以何方式、何时及何种幅度生效，并以[[Homework|家庭作业]]均值（$0.29$）掩盖小学（$0.15$）与高中（$0.64$）差异作为例证。
 > - **[[Instructional Sensitivity|教学敏感性]]五级分类与比较边界（Critiques #26, #28, pp. 9–10）** 援引 Popham (2007) 与 Ruiz-Primo et al. (2002) 将测评与课程实施的距离划分为即时、贴近、近端、远端与极远端五级，并引述[[Dylan Wiliam|迪伦·威廉]]对 *Inside the Black Box* 的回顾（Didau, 2014），指出只有当实验时长、受试群体与结果测验教学敏感性相近时，效应量比较方具解释力。

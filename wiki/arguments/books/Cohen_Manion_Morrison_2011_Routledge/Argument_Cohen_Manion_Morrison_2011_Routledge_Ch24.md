@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch24"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch24"
 argument_display_title: "Research Methods in Education · Ch24"
 argument_kind: "book-chapter"
-argument_related_count: 60
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -35,6 +35,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 related_concepts:
   - "[[Concept Mapping]]"
+  - "[[Student Attitude]]"
   - "[[Criterion-Referenced Test]]"
   - "[[Research Tool]]"
   - "[[Achievement and Aptitude Tests]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[Language Skills]]"
   - "[[Locus of Control]]"
   - "[[Creativity Assessment]]"
+  - "[[Standardized Tests]]"
   - "[[Reliability]]"
   - "[[Norm-Referenced Test]]"
   - "[[Domain-Referenced Test]]"
@@ -53,9 +55,11 @@ related_concepts:
   - "[[Developer-Made Measures]]"
   - "[[Construct]]"
   - "[[Cultural Capital]]"
+  - "[[Social Economy]]"
   - "[[Placement, Formative, Diagnostic, and Summative Testing]]"
   - "[[Test Specifications and Test Blueprint]]"
   - "[[Content Validity]]"
+  - "[[Theoretical Knowledge]]"
   - "[[Test Validity]]"
   - "[[Construct Validity]]"
   - "[[Convergent and Discriminant Validity]]"
@@ -68,6 +72,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Success Criteria]]"
   - "[[Professional Judgment]]"
+  - "[[The Interesting]]"
   - "[[Divergent Thinking]]"
   - "[[Test Scoring and Weighting]]"
   - "[[Trust Calibration]]"
@@ -99,7 +104,7 @@ related_methods:
 related_instruments: []
 status: draft
 created: 2026-07-24
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 ---
 
@@ -112,7 +117,7 @@ updated: 2026-11-15
 
 > [!question] 核心问题
 >
-> - **测试什么？** 成就、能力倾向、态度、人格、智力、社会适应等
+> - **测试什么？** 成就、能力倾向、[[Student Attitude|态度]]、人格、智力、社会适应等
 > - **采用参数还是非参数测验？** 是否对总体分布做出假设
 > - **常模参照还是[[Criterion-Referenced Test\|标准参照]]？** 比较他人还是满足标准
 > - **商业测验还是自编测验？** 购买成熟工具还是自行开发
@@ -204,7 +209,7 @@ updated: 2026-11-15
 > - **连续等距** 测验分数之间为连续且等距的间隔
 > - **真正零点与比率数据** 具有真正零点的测验允许比率比较，例如 80% 的分数可以是 40% 的两倍。这与[[Questionnaire\|问卷]]设计中的顺序量表不同，后者不能假设每两个分数之间的等间隔
 
-参数测验通常是商业出版的已标准化测验，在具有代表性的大样本上经过[[Pilot Testing|预测试]]和标准化，并附有[[Reliability|信度]]和效度的统计数据。使用这些测验使研究者能够应用适用于等距和比率数据的统计方法。
+参数测验通常是商业出版的已[[Standardized Tests|标准化测验]]，在具有代表性的大样本上经过[[Pilot Testing|预测试]]和标准化，并附有[[Reliability|信度]]和效度的统计数据。使用这些测验使研究者能够应用适用于等距和比率数据的统计方法。
 
 > [!def] 非参数测验
 > 非参数测验对总体分布和总体特征做出**很少或不做出假设**。测验不假设更广泛总体中的钟形分布曲线，事实上更广泛的总体可能无关紧要，因为这些测验是为特定具体群体设计的：学校里的一个班级、一个化学小组、一个小学年级组。
@@ -372,7 +377,7 @@ Cunningham（1998）暗示，成就与能力倾向之间的差异在很大程度
 然而，CTT 认识到现实世界中误差确实存在：
 
 > [!factors] 测量误差的来源
-> - **文化与社经背景** 受试者的[[Cultural Capital\|文化资本]]和社会经济条件可能系统性地影响测验表现
+> - **文化与社经背景** 受试者的[[Cultural Capital\|文化资本]]和[[Social Economy|社会经济]]条件可能系统性地影响测验表现
 > - **测验偏差** 测验项目本身可能存在语言、内容或形式上的偏差
 > - **施测与计分过程** 测验的施测条件、计分方式和评分者差异引入额外变异
 > - **受试者态度** 受试者对测验的动机、焦虑或抵触情绪影响真实能力的展现
@@ -476,7 +481,7 @@ IRT 建立在以下关键假设之上：
 > ![](https://img.mylikemie.icu/books/Cohen_Manion_Morrison_2011_Routledge/figures/Figure_24-3_Table_24-2_Compiling_Elements_of_Test_Item.jpg)
 
 > [!info] 表 24.2 的替代用途
-> 列标题中的具体目标可以替换为**事实性知识**、**概念性知识与原理**和**技能**；内容行也可以替换为活动的具体方面，如设计起重机、制作起重机、测试起重机、评估结果、改进设计。该表显示实操技能的分值低于记录技能，制作和评估获得相等的分值。
+> 列标题中的具体目标可以替换为**事实性知识**、**[[Theoretical Knowledge|概念性知识]]与原理**和**技能**；内容行也可以替换为活动的具体方面，如设计起重机、制作起重机、测试起重机、评估结果、改进设计。该表显示实操技能的分值低于记录技能，制作和评估获得相等的分值。
 
 矩阵构建的一个困难是它很容易变成失控的活动——生成非常多的测验项目，导致测验变得不可行地长。**一个测验编制的技能是用一个测验项目为多个因素同时提供有效且可靠的数据。** 矩阵还使研究者得以估算测验的项目数量：历史测验的 9×6 矩阵 = 54 个可能项目，起重机活动的 5×4 矩阵 = 20 个可能项目。
 
@@ -624,7 +629,7 @@ Gronlund and Linn（1990）建议题目分析需考虑八项准则：
 > - 每个项目处理什么类型的任务——练习项目（重复已知知识）、应用项目（应用已知知识）还是综合项目（汇集和整合不同领域的知识）？
 > - 如果不是同等难度，什么使某些项目比其他项目更难？
 > - 项目是否充分处于学生经验范围之内？
-> - 每项内容对学生的动机程度如何（相关性、趣味性）？
+> - 每项内容对学生的动机程度如何（相关性、[[The Interesting|趣味性]]）？
 
 ---
 

@@ -11,7 +11,7 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 43
+fact_related_count: 44
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Student Engagement]]"
   - "[[Decodification]]"
+  - "[[Standardized Tests]]"
   - "[[Critical Pedagogy]]"
   - "[[Discourse]]"
   - "[[Whole Language]]"
@@ -78,7 +79,7 @@ part_of: ""
 confidence: high
 status: stable
 created: 2026-05-03
-updated: 2026-12-17
+updated: 2026-12-18
 year: 2017
 doi: ""
 citation_aliases: []
@@ -168,7 +169,7 @@ citation_aliases: []
 > [!prop-table]- 关键行动者属性
 > | 行动者 | 资源类型 | 核心利益 | 立场 | 典型策略 |
 > |:---|:---|:---|:---|:---|
-> | **维多利亚州教育部** | 政策制定权 / 财政预算 | 达成政治问责与提升标准化测验名次 | 坚定推行 | 行政督导、绩效考核与强制巡视 |
+> | **维多利亚州教育部** | 政策制定权 / 财政预算 | 达成政治问责与提升[[Standardized Tests\|标准化测验]]名次 | 坚定推行 | 行政督导、绩效考核与强制巡视 |
 > | **商业出版集团（Corwin）** | 版权资产 / 培训特许权 | 扩大图书销量与咨询培训市场份额 | 强力支持 | 游说决策层、开发配套课程模块 |
 > | **公立学校一线教师** | 教学专业知识 / 课堂时间 | 保障教学自主权、师生互动与执教热情 | 被动抵制或表演合规 | 课前白板打卡、迎合巡检、课后暗中变通 |
 > | **[[Critical Pedagogy\|批判教育学]]者** | 统计学方法 / 同行评议[[Discourse\|话语]] | 维护教育研究的科学真实性与人文宗旨 | 深度批判 | 数据反推、政策细读与社会学批判 |

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: finland
 person_region: "finland"
-person_related_count: 33
+person_related_count: 35
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Finnish Paradoxes]]"
   - "[[Paradigm]]"
   - "[[High-Stakes Testing]]"
+  - "[[Global Education]]"
   - "[[Test-Based Accountability]]"
   - "[[Visible Learning]]"
   - "[[Alienation]]"
@@ -43,6 +44,7 @@ related_concepts:
   - "[[New Managerialism]]"
   - "[[Typicality]]"
   - "[[School Autonomy]]"
+  - "[[Standardized Tests]]"
   - "[[Educational Decentralization]]"
 related_theories: []
 related_methods:
@@ -65,7 +67,7 @@ related_arguments:
 confidence: high
 status: completed
 created: "2026-10-16"
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -78,7 +80,7 @@ updated: 2026-11-19
 > [!citation-card] 萨尔伯格对全球教育改革运动的诊断
 > 萨尔伯格指出，一种如同病毒般在全球蔓延的教育政策正统（GERM）正在深刻侵蚀世界各国的学校：它以标准化、课程窄化、基于[[High-Stakes Testing|高利害测验]]的绩效问责以及将市场竞争和企业管理模式强加给学校为特征。这种改革不仅未能实现所承诺的高质量与公平，反而严重摧毁了教师的职业自豪感与教学自主权。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 25, citing Sahlberg, 2012)]]
 >
-> *Sahlberg described the Global Education Reform Movement (GERM) as an epidemic marked by standardization, [[Test-Based Accountability]], and corporate market logic, which systematically degrades teacher professionalism rather than improving education.*
+> *Sahlberg described the [[Global Education]] Reform Movement (GERM) as an epidemic marked by standardization, [[Test-Based Accountability]], and corporate market logic, which systematically degrades teacher professionalism rather than improving education.*
 
 ---
 
@@ -145,7 +147,7 @@ updated: 2026-11-19
 > > [!axis] 历史时序倒置与因果归因伪证（萨尔格伦的实证反驳）
 > > 围绕《芬兰传奇》（*Finnish Lessons*）所倡导的去标准化、去问责与教师高自主叙事是否构成芬兰早期国际测验成功的真正因果机制展开交锋。
 > >
-> > - **Sahlberg (2011, 2015)** 坚持芬兰教育成功的基石在于摆脱全球教育改革运动（GERM），推行专业信任、[[School Autonomy|学校自主]]与无标准化测验的宽松环境。
+> > - **Sahlberg (2011, 2015)** 坚持芬兰教育成功的基石在于摆脱全球教育改革运动（GERM），推行专业信任、[[School Autonomy|学校自主]]与无[[Standardized Tests|标准化测验]]的宽松环境。
 > > - **[[Argument_Sahlgren_2015_CPS|Sahlgren (2015)]]** 实证指出该叙事犯了严重的时代错置与因果倒置错误：芬兰学业飞跃发生在 1970–1980 年代中央集权、详尽大纲与严格督导传统时期；而 1990 年代推行的去问责与学生中心探究教学法不仅与崛起无关，更是诱发 2006 年后 PISA 持续滑落的核心诱因（pp. 7–17, 63–66）。
 
 ---

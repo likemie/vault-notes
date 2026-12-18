@@ -11,7 +11,7 @@ aliases:
 summary: "在多元教育情境中对前人干预方案或实证发现进行独立重复检验的方法学机制，旨在克服小样本偏倚、开发者利益冲突与自编测验虚夸，确立研究成果的外部概化效度与实践可靠性"
 type: concept
 domain: "research-methodology"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[External Validity]]"
   - "[[Evaluator Independence]]"
   - "[[Teacher Expectations]]"
+  - "[[Standardized Tests]]"
   - "[[Preregistration]]"
   - "[[Variable]]"
   - "[[Chain of Evidence]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-17'
-updated: 2026-12-05
+updated: 2026-12-18
 ---
 
 ---
@@ -85,7 +86,7 @@ updated: 2026-12-05
 > [!feature] 破解教育复现危机的四大方法学支柱
 > - **[[Evaluator Independence\|第三方独立评估]]（Evaluator Independence）** 彻底切断方案开发者与评估团队之间的利益关联，由无商业利益冲突的独立研究者[[Implementation and Process Evaluation\|实施评估]]，消除实验者[[Teacher Expectations|期望效应]]与挑选性报告。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 27)]]
 > - **大样本多中心聚类设计（Multi-Site [[Cluster Randomized Trials\|Cluster RCT]]）** 纳入 40–50 所跨区域学校进行整群[[Random Assignment\|随机分配]]，并在学校层级采用[[Hierarchical Linear Model\|多层线性模型]]（HLM）分析，平滑个别学校的背景异常。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 26–27)]]
-> - **强制采用独立标准化测验（Independent Standardized Tests）** 严格排除开发者自编的过度对齐测验，统一采用国家或全州统考测验，杜绝人为虚夸[[Effect Size\|效应量]]。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 24–25, 27)]]
+> - **强制采用独立[[Standardized Tests|标准化测验]]（Independent Standardized Tests）** 严格排除开发者自编的过度对齐测验，统一采用国家或全州统考测验，杜绝人为虚夸[[Effect Size\|效应量]]。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 24–25, 27)]]
 > - **研究设计与分析计划[[Preregistration\|预注册]]（Preregistration）** 在干预实施前公开假设与统计模型，防止事后数据挖掘（p-hacking）与假阳性结果发布。
 
 ---

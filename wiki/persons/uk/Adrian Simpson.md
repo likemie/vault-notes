@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 23
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Category Mistake]]"
   - "[[Critique of Effect Size]]"
+  - "[[Standardized Tests]]"
   - "[[Metacognition]]"
   - "[[Extending School Time]]"
   - "[[Cumulative Innovation]]"
@@ -56,7 +57,7 @@ related_facts:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -85,7 +86,7 @@ updated: 2026-12-07
 ---
 
 > [!person-thesis] 主张一｜效应量测量的是“试验清晰度”与设计灵敏度，存在三大系统性偏差
-> [[Argument_Simpson_2017_JEdPolicy|Simpson（2017）]]指出，标准化效应量度量的是“试验设计使效应可见的清晰度”（effect clarity），受制于三项因研究领域而异的系统性操纵自由度：比较组不对等性（同一元分析混并不同对照基线，如 Graham, Hebert & Harris, 2015）、范围限制（如限制能力范围使方差缩小，10,000 次模拟显示效应量膨胀约 40%，英国 14 至 16 岁数学相关 $r \approx 0.85$ 时膨胀 50%–75%），以及测量设计聚焦度与精确度（[[EEF Teaching and Learning Toolkit|EEF Toolkit]] 中非标准化测试平均比标准化测试高约 40%，$\alpha = 0.75$ 下 20 题可使效应量翻倍以上）。因此，基于效应量排序的证据阶梯反映的是研究者设计敏感试验的难易程度（如反馈与[[Metacognition|元认知]]相对易操纵，而[[Extending School Time|延长学校日]]与校服研究难以操纵）。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017, pp. 2, 5–15)]]
+> [[Argument_Simpson_2017_JEdPolicy|Simpson（2017）]]指出，标准化效应量度量的是“试验设计使效应可见的清晰度”（effect clarity），受制于三项因研究领域而异的系统性操纵自由度：比较组不对等性（同一元分析混并不同对照基线，如 Graham, Hebert & Harris, 2015）、范围限制（如限制能力范围使方差缩小，10,000 次模拟显示效应量膨胀约 40%，英国 14 至 16 岁数学相关 $r \approx 0.85$ 时膨胀 50%–75%），以及测量设计聚焦度与精确度（[[EEF Teaching and Learning Toolkit|EEF Toolkit]] 中非[[Standardized Tests|标准化测试]]平均比标准化测试高约 40%，$\alpha = 0.75$ 下 20 题可使效应量翻倍以上）。因此，基于效应量排序的证据阶梯反映的是研究者设计敏感试验的难易程度（如反馈与[[Metacognition|元认知]]相对易操纵，而[[Extending School Time|延长学校日]]与校服研究难以操纵）。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017, pp. 2, 5–15)]]
 >
 > > [!thesis-quote] *The misdirection of public policy*（2017）
 > > 优秀的实验者合理地操纵 $d$（如同操纵[[Sample Size Determination|样本量]]）以增强实验对干预影响的灵敏度，但他们这样做的自由度在不同教育情境之间存在差异。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017, p. 5)]]

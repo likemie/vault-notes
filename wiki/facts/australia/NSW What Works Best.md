@@ -10,7 +10,7 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 23
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Classroom Management]]"
   - "[[Document]]"
   - "[[Discourse]]"
+  - "[[Standardized Tests]]"
   - "[[Teacher Professional Agency]]"
   - "[[Deprofessionalisation]]"
   - "[[Educational Brokerage Agency]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -85,7 +86,7 @@ updated: 2026-12-07
 
 > [!pathways] 实施路径
 > - **州级指南发布与学校采纳** 州教育部门通过发布八项《最有效策略》官方出版物确立课堂教学标准，与维多利亚州 10 项 HITS 一道在学校研究与实践[[Discourse|话语]]中占据支配地位（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45–46]]）。
-> - **全澳教学法标准化联动** 两州分别推行的 10 项 HITS 与 8 项最有效策略相互呼应，连同统一国家课程与标准化测验，推动澳大利亚基础教育走向全国性教学法标准化（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, p. 49]]）。
+> - **全澳教学法标准化联动** 两州分别推行的 10 项 HITS 与 8 项最有效策略相互呼应，连同统一国家课程与[[Standardized Tests|标准化测验]]，推动澳大利亚基础教育走向全国性教学法标准化（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, p. 49]]）。
 
 ---
 

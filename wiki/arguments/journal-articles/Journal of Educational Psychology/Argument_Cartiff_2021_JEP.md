@@ -24,6 +24,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Justificatory Standards]]"
   - "[[Academic Achievement]]"
+  - "[[Instructional Design]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Rote Learning]]"
   - "[[Fade-out Effect]]"
@@ -47,13 +48,16 @@ related_concepts:
   - "[[Nature of Science]]"
   - "[[Publication Bias]]"
   - "[[Critical Thinking]]"
+  - "[[Gray Literature]]"
   - "[[Determinism]]"
   - "[[Metacognition]]"
   - "[[Scientific Method]]"
   - "[[Direct Instruction]]"
+  - "[[Theoretical Knowledge]]"
   - "[[Developer-Made Measures]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Measurement Alignment]]"
+  - "[[Standardized Tests]]"
   - "[[Dependent Variable]]"
   - "[[Sleeper Effect]]"
   - "[[Learner Autonomy]]"
@@ -97,16 +101,16 @@ sources:
 part_of: ""
 status: active
 created: 2026-09-21
-updated: 2026-10-29
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Cartiff_2021_JEP"
 argument_key: "Argument_Cartiff_2021_JEP"
 argument_display_title: "The effect of epistemic cognition interventions on academic achievement: A meta-analysis"
 argument_kind: "journal-article"
-argument_related_count: 66
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 70
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Journal of Educational Psychology"
 ---
@@ -115,7 +119,7 @@ journal: "Journal of Educational Psychology"
 > [!question]
 > 在网络信息良莠不齐、错误信息与争议言论泛滥的时代，学生面对不同观点时往往容易走向两个极端：要么盲目相信权威与课本，视所有印刷内容为绝对真理；要么走向虚无主义，认为每个人都有自己的看法、谁也无法证明谁是对的。长久以来，许多发展心理学家认为[[Epistemic Cognition\|认识论认知]]是个体伴随年龄与心理成熟逐渐形成的稳固特质，短期的课堂教学难以对其产生因果改变；同时教育界也对专门花时间教[[Epistemology\|认识论]]是否会挤占学科知识教学存在疑虑。
 >
-> 教学干预能否通过改变学生的[[Epistemic Cognition\|认识论认知]]（即关于知识本质以及如何通过证据验证知识的理解），帮助其建立理性的[[Justificatory Standards\|确证标准]]并实质性促进[[Academic Achievement\|学业成就]]？这种促进效应究竟有多大？具体通过哪些教学设计与测量方式才能取得最佳效果？
+> 教学干预能否通过改变学生的[[Epistemic Cognition\|认识论认知]]（即关于知识本质以及如何通过证据验证知识的理解），帮助其建立理性的[[Justificatory Standards\|确证标准]]并实质性促进[[Academic Achievement\|学业成就]]？这种促进效应究竟有多大？具体通过哪些[[Instructional Design|教学设计]]与测量方式才能取得最佳效果？
 
 > [!claim] 核心主张
 > 对 26 项实验与准实验[[Intervention Research\|干预研究]]（28 个独立样本、$N = 4{,}373$）的[[Meta-analysis\|元分析]]表明，认识论认知教学干预对学业成就具有稳健且达中等强度的因果促进效应（[[Random-Effects Model\|随机效应模型]] $d = 0.509$），超越了一般教育干预的平均基线水平；在教学方式上，明确讲授证据评估规则与提供支架的[[Inquiry-Based Learning\|指导式探究]]显著优于放任型自由探索；在测量敏感度上，干预重点促进高阶论证建构与概念理解而非[[Rote Learning\|机械记忆]]；短周期集中教学（数天至 4 周）配合即时反馈比长达一学期的干预更易见效且在延时测试中表现出显著的后劲反弹；中小学学生的干预效果是大学生的两倍，证实了认识论认知在基础教育阶段可教、易学且成效突出。
@@ -202,7 +206,7 @@ journal: "Journal of Educational Psychology"
 > 漏斗图呈现一定不对称性，提示文献中可能存在抽屉效应（未发表的非显著结果）。进一步统计诊断：
 > 1. **Egger 线性回归检验** 证实漏斗图不对称显著；
 > 2. **Duval & Tweedie 剪补法** 虚拟填补 6 项缺失研究后，效应量从 $d = 0.509$ 保守下调为 $d = 0.342$（$95\% \text{ CI } [0.155, 0.528], p < .001$），依然高度显著；
-> 3. **Rosenthal 经典失安全数** $N_{fs} = 2{,}593$，需要 2,593 项零效应的未发表研究才能推翻总体结论；
+> 3. **Rosenthal 经典失安全数** $N_{fs} = 2{,}593$，需要 2,593 项零效应的[[Gray Literature|未发表研究]]才能推翻总体结论；
 > 4. **Orwin 失安全数** 需要 46 项零效应缺失研究，才能将效应压低至 $d = 0.20$。
 
 ---
@@ -304,7 +308,7 @@ journal: "Journal of Educational Psychology"
 > | 学业成就类型 | 被试量（N） | 样本量（k） | 效应量（d） | 95% 置信区间（95% CI） | Z 值 | Q 值 | df | 异质性（I²） |
 > |---|---|---|---|---|---|---|---|---|
 > | 论证表现 | 477 | 5 | 1.047 | [.481, 1.614] | 3.622*** | 69.849*** | 4 | 94.273% |
-> | 概念性知识 | 2455 | 19 | .557 | [.323, .791] | 4.665*** | 215.295*** | 18 | 91.639% |
+> | [[Theoretical Knowledge\|概念性知识]] | 2455 | 19 | .557 | [.323, .791] | 4.665*** | 215.295*** | 18 | 91.639% |
 > | 陈述性知识 | 261 | 3 | .494 | [.244, .743] | 3.874*** | 2.807 | 2 | 28.755% |
 > | 一般常规知识测验 | 1529 | 5 | .127 | [-.383, .637] | .488 | 90.155*** | 4 | 95.563% |
 > | [[Procedural Knowledge\|程序性知识]] | 100 | 1 | .140 | [-.257, .537] | .692 | 0.000 | 0 | 0.000% |
@@ -352,7 +356,7 @@ journal: "Journal of Educational Psychology"
 > |---|---|---|---|---|---|---|---|
 > | 平均学分绩点（GPA） | 490 | 1 | .470 | [.289, .651] | 5.083*** | 0.000 | 0 |
 > | [[Developer-Made Measures\|研究者自编测验]] | 2429 | 20 | .651 | [.456, .846] | 6.539*** | 189.986*** | 19 |
-> | 外部标准化测验 | 915 | 4 | .304 | [-.208, .816] | 1.164 | 39.123*** | 3 |
+> | 外部[[Standardized Tests\|标准化测验]] | 915 | 4 | .304 | [-.208, .816] | 1.164 | 39.123*** | 3 |
 > | 任课教师自编常规测验 | 789 | 5 | .012 | [-.449, .473] | .052 | 47.768*** | 4 |
 > | 组间差异 | — | — | — | — | — | 7.271 | 3 |
 >

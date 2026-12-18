@@ -20,6 +20,7 @@ tags:
   - theme/learning-outcomes
 related_concepts:
   - "[[Generative Artificial Intelligence]]"
+  - "[[Gray Literature]]"
   - "[[Learning Outcomes]]"
   - "[[Academic Achievement]]"
   - "[[Affective Outcomes]]"
@@ -131,14 +132,14 @@ sources:
 part_of:
 status: draft
 created: 2026-09-04
-updated: 2026-12-13
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Chen_Cheung_2025_ERR"
 argument_key: "Argument_Chen_Cheung_2025_ERR"
 argument_display_title: "Effect of generative artificial intelligence on university students learning outcomes: A systematic review and meta-analysis"
 argument_kind: "journal-article"
-argument_related_count: 101
+argument_related_count: 102
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -151,7 +152,7 @@ issuing_organization: ""
 
 
 > [!question]
-> [[Generative Artificial Intelligence\|生成式人工智能]]（Generative Artificial Intelligence, Gen-AI）在高等教育中的应用日益广泛，但学界关于其促学[[Effect Size\|效应量]]大小与作用机制尚未达成共识，既有[[Meta-analysis\|元分析]]常因未严格控制实验[[Pre-test and Post-test\|前测]][[Baseline Standardized Mean Difference\|基线等效性]]、忽视未发表研究或局限于语言与认知单项技能而可能高估效应量。核心探究问题在于：在控制基线等效性的方法学门槛下，生成式 AI 对大学生的多维[[Learning Outcomes|学习成果]]（[[Academic Achievement\|学业成绩]]、[[Affective Outcomes\|情感动机]]、[[Higher-Order Thinking Skills\|高阶思维]]、[[Language Skills\|语言技能]]与[[Metacognition\|元认知]]）究竟具有多大效应？这些效应如何受到学习者特征、工具形态、AI 角色、干预规则以及社会文化情境等 17 项调节[[Variable\|变量]]的调节？
+> [[Generative Artificial Intelligence\|生成式人工智能]]（Generative Artificial Intelligence, Gen-AI）在高等教育中的应用日益广泛，但学界关于其促学[[Effect Size\|效应量]]大小与作用机制尚未达成共识，既有[[Meta-analysis\|元分析]]常因未严格控制实验[[Pre-test and Post-test\|前测]][[Baseline Standardized Mean Difference\|基线等效性]]、忽视[[Gray Literature|未发表研究]]或局限于语言与认知单项技能而可能高估效应量。核心探究问题在于：在控制基线等效性的方法学门槛下，生成式 AI 对大学生的多维[[Learning Outcomes|学习成果]]（[[Academic Achievement\|学业成绩]]、[[Affective Outcomes\|情感动机]]、[[Higher-Order Thinking Skills\|高阶思维]]、[[Language Skills\|语言技能]]与[[Metacognition\|元认知]]）究竟具有多大效应？这些效应如何受到学习者特征、工具形态、AI 角色、干预规则以及社会文化情境等 17 项调节[[Variable\|变量]]的调节？
 
 > [!claim] 核心主张
 > 在严格控制基线等效性（基线组间差异标准化均数差 $d < 0.25$）的前提下，生成式 AI 对大学生的综合学习成果具有大效应量（$g^+ = 0.804$），在[[Language Skills\|语言技能]]、[[Academic Achievement\|学业成绩]]、[[Affective Outcomes\|情感动机]]和[[Higher-Order Thinking Skills\|高阶思维]]上均表现出显著促进，但对[[Metacognition\|元认知]]无统计显著效应；其促学效果受到学科领域、学段、测量工具、干预时长以及社会经济与权力距离等文化情境因素的显著调节，且在[[Trim and Fill Method\|剪补法]]校正[[Publication Bias\|发表偏倚]]后总体效应回落至客观真实的基准水平（$g^+ = 0.321$）。

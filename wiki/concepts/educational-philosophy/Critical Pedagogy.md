@@ -7,7 +7,7 @@ aliases:
 summary: "一种将课程与教学视为文化政治斗争场域的批判教育哲学，主张以学生的活经验为起点，通过对话式提问、批判意识觉醒与可能性的语言，解构传统储蓄式教育与当代数智异化中的权力压迫，旨在培育具有自主性与社会解放潜能的批判求知者。"
 type: concept
 domain: "educational-philosophy"
-related_count: 67
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Forced Knowledge Transfer]]"
   - "[[Policy Borrowing]]"
   - "[[Posthumanism]]"
+  - "[[Standardized Tests]]"
   - "[[Dialogue in Education]]"
   - "[[Educational Privatisation]]"
   - "[[Curriculum Ideologies]]"
@@ -94,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-17
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -248,7 +249,7 @@ updated: 2026-12-14
 
 > [!warning|limits] 适用局限
 > - **修辞丰富与实践指导的脱节** 部分理论论述高度抽象，在缺乏配套评价改革的情境中，容易沦为宏大政治口号而难以转化为具体的课堂干预方案。
-> - **制度化规训阻力** 现存教育体系高度依赖标准化测验与分数排位，批判教育学对传统知识体系与等级结构的解构尝试往往遭遇强大的体制惯性反弹。
+> - **制度化规训阻力** 现存教育体系高度依赖[[Standardized Tests|标准化测验]]与分数排位，批判教育学对传统知识体系与等级结构的解构尝试往往遭遇强大的体制惯性反弹。
 
 ---
 

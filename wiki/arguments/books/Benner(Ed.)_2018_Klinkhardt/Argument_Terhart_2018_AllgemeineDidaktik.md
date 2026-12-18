@@ -7,9 +7,9 @@ title: "Argument_Terhart_2018_AllgemeineDidaktik"
 argument_key: "Argument_Terhart_2018_AllgemeineDidaktik"
 argument_display_title: "Allgemeine Didaktik und Unterrichtstheorie im deutschsprachigen Raum: Beobachtungen und Einordnungen"
 argument_kind: "book-chapter"
-argument_related_count: 41
-argument_related_level: 4
-argument_related_stars: "💎⭐"
+argument_related_count: 35
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
 authors:
   - "[[Ewald Terhart|Terhart, E.]]"
@@ -38,32 +38,25 @@ related_concepts:
   - "[[Subject Didactics]]"
   - "[[Instructional Psychology]]"
   - "[[Academic Achievement]]"
-  - "[[Alienation]]"
   - "[[Bildung]]"
-  - "[[Interaction Effect]]"
-  - "[[Document]]"
-  - "[[Student Attitude]]"
   - "[[Side Effects]]"
   - "[[Reflexivity]]"
   - "[[Cooperative Learning]]"
-  - "[[Open-Mindedness]]"
-  - "[[Cognitive Source]]"
+  - "[[Student Attitude]]"
   - "[[Further Education]]"
-  - "[[Class Size]]"
-  - "[[Champ]]"
-  - "[[International Education]]"
   - "[[General Subject Didactics]]"
-  - "[[Comparative Pedagogy]]"
+  - "[[Class Size]]"
   - "[[Variable]]"
+  - "[[Champ]]"
   - "[[Recommendations for Practice]]"
+  - "[[Standardized Tests]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[International Education]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Determinism]]"
   - "[[Instructional Design]]"
   - "[[Student-Teacher Relationship]]"
-  - "[[Affective Outcomes]]"
   - "[[Opportunity Structure]]"
-  - "[[Success Criteria]]"
   - "[[Learner Autonomy]]"
   - "[[Cognitive Activation]]"
 related_theories:
@@ -77,12 +70,13 @@ related_persons:
   - "[[Gert Biesta]]"
 related_facts:
   - "[[PISA]]"
+  - "[[Two-Phase Teacher Education in Germany]]"
 related_arguments: []
 sources:
   - "[[books/Benner(Ed.)_2018_Klinkhardt/Terhart_2018|Terhart_2018]]"
 status: active
 created: 2026-12-06
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -95,7 +89,7 @@ updated: 2026-12-07
 
 > [!concept-lens] 阅读透镜
 > - **对象** 当代德语区一般教学论的三大范式、师资培养制度定位、各门学科教学论（Fachdidaktiken）与教学心理学（Unterrichtspsychologie）的关系以及国际学术地位。
-> - **张力** 一方面是围绕教学究竟是什么的密集哲学与理论辩论，另一方面是德国每日课堂实态描述性认知的匮乏，以及教育科学与心理学在科学观和实践观上的相互[[Alienation|疏离]]。
+> - **张力** 一方面是围绕教学究竟是什么的密集哲学与理论辩论，另一方面是德国每日课堂实态描述性认知的匮乏，以及教育科学与心理学在科学观和实践观上的相互疏离。
 > - **贡献** 构建德语区教学论的三大范式坐标系与四重结构性诊断框架，并将源自实证心理学的供给-使用模型重新阐释为与教化论和解放性教学观兼容的对话平台。
 
 ---
@@ -104,7 +98,7 @@ updated: 2026-12-07
 > | 理论工具 | 解释功能 |
 > |---|---|
 > | **[[Didaktik\|一般教学论]]**<br>Allgemeine Didaktik | 德语教育科学中研究普遍教学条件、课程内容选择正当性与教学行动的传统学科分支，内容维度（为何教什么）具有构成性意义。 |
-> | **[[Bildung\|教化]]**<br>Bildung | 教化范式的核心规范理念，将个体学习视为终身性的主体与经验世界[[Interaction Effect\|交互作用]]，要求学校在普遍性的课程媒介中向所有人开放世界。 |
+> | **[[Bildung\|教化]]**<br>Bildung | 教化范式的核心规范理念，将个体学习视为终身性的主体与经验世界交互作用，要求学校在普遍性的课程媒介中向所有人开放世界。 |
 > | **[[Offer-Use Model\|供给-使用模型]]**<br>Angebots-Nutzungs-Modell | 形式化的课堂教学系统模型，区分教师提供的学习机会（Angebot）与学生基于自身前提的能动使用（Nutzung），用以沟通不同教学范式。 |
 > | **[[Empirische Unterrichtsforschung\|实证教学研究]]** | 源自经验心理学与社会科学的研究路径，聚焦目标导向的教与学效果关联、学习进步诊断与教学过程优化。 |
 
@@ -116,9 +110,9 @@ updated: 2026-12-07
 > [!method-panel] 研究设计
 > | 模块 | 材料与处理方式 |
 > |---|---|
-> | **学科史与[[Document\|文献]]综合** | 整理自 2015 年 11 月在德国奥尔登堡大学“第二届中德教学论对话”研讨会上的报告（p. 83），系统梳理德语区经典与当代教学论教科书、教学心理学手册及师资培养实证研究。 |
+> | **学科史与文献综合** | 整理自 2015 年 11 月在德国奥尔登堡大学“第二届中德教学论对话”研讨会上的报告（p. 83），系统梳理德语区经典与当代教学论教科书、教学心理学手册及师资培养实证研究。 |
 > | **范式类型学归类** | 忽略局部细微差异、承认边界重叠，依据核心理念、知识类型与实践指导逻辑将一般教学论与教学理论划归为三大范式。 |
-> | **制度与结构性诊断** | 结合[[Two-Phase Teacher Education in Germany|德国师资培养两阶段体制]]、跨学科研究旨趣、后 [[PISA]] 教育标准争论及东亚国际接收状况，剖析学科地位变迁。 |
+> | **制度与结构性诊断** | 结合[[Two-Phase Teacher Education in Germany\|德国师资培养两阶段体制]]、跨学科研究旨趣、后 [[PISA]] 教育标准争论及东亚国际接收状况，剖析学科地位变迁。 |
 
 ---
 
@@ -137,7 +131,7 @@ updated: 2026-12-07
 ---
 
 > [!claim|step] 论证步骤一　一般教学论分为三大[[Paradigm|范式]]，但都难直接指导课堂
-> 若暂且搁置局部细节并承认边界重叠，德语区关于一般教学论与[[Didaktik|教学理论]]的众多取向（包括经典教科书如 Jank & Meyer, 2002; Terhart, 2009; Kron et al., 2014; Porsch, 2015 及新近发展 Bohl & Zierer, 2013）可归整为三大范式；尽管三者对教学改善的[[Student Attitude|态度]]截然不同，却均无法回避科学知识向日常教师实践转化的结构性张力（pp. 83–85）。
+> 若暂且搁置局部细节并承认边界重叠，德语区关于一般教学论与[[Didaktik|教学理论]]的众多取向（包括经典教科书如 Jank & Meyer, 2002; Terhart, 2009; Kron et al., 2014; Porsch, 2015 及新近发展 Bohl & Zierer, 2013）可归整为三大范式；尽管三者对教学改善的态度截然不同，却均无法回避科学知识向日常教师实践转化的结构性张力（pp. 83–85）。
 
 > [!sub-claim] 1. 三大范式对教学目标和教师角色有不同预设
 
@@ -145,15 +139,15 @@ updated: 2026-12-07
 > | 维度 | 教化范式（Bildungsparadigma） | 生产-效能激活范式（Produktions-/Effektivierungsparadigma） | 互动范式（Interaktionsparadigma） |
 > |---|---|---|---|
 > | **核心理念** | 纳入所有围绕[[Bildung\|教化]]概念集结的取向（含未显性使用该词者）。教学须促成认知、社会道德、审美与精神等**多维学习**；个体教化是主体与经验空间交互的终身过程，学校应按在普遍性的媒介中向所有人开放一切的原则加以引导（pp. 83–84）。 | 致力于最优化教学目标与达成路径，将教学视为实现学生认知与社会道德学习及教化目标的过程；通过实证研究揭示教、学、体验过程与短期及长期结果之间的**效果关联**（p. 84）。 | 将教学视为受制度框架约束、由参与者**情境性建构的社会互动与社会化过程**，系统考察其中**预期内与预期外[[Side Effects\|副作用]]**，使社会化流程透明化（pp. 84–85）。 |
-> | **代表脉络** | 与[[Wolfgang Klafki\|沃尔夫冈·克拉夫基]]（Wolfgang Klafki, 1927–2016）的毕生工作紧密相连，后续由 Trautmann（2004）、Koch-Priewe et al.（2007）及 Köker and Störtländer（2017）推进（p. 84）。 | 承续海曼（Paul Heimann）与舒尔茨（Wolfgang Schulz）的学-教理论教学论（lehr-lerntheoretische Didaktik）、学习目标导向教学及指令与教学心理学；实证量化代表有 Helmke（2009）、Kunter and Trautwein（2013）与 Lipowsky（2015）（p. 84）。 | 源于沟通与互动理论模型及对教学作为互动建构现实的分析，采纳文化分析思考框架，既考察行动者的主观意义结构，也追问深层潜在模式，代表研究包括 Budde（2013）、Bräu and Schlickum（2015）、Schmitt（2011）与 Röhl（2013）（p. 85）。 |
+> | **代表脉络** | 与[[Wolfgang Klafki\|沃尔夫冈·克拉夫基]]（Wolfgang Klafki, 1927–2016）的毕生工作紧密相连，后续由 Trautmann（2004）、Koch-Priewe et al.（2007）及 Köker and Störtländer（2017）推进（p. 84）。 | 承续海曼（Paul Heimann）与舒尔茨（Wolfgang Schulz）的学-教理论教学论（lehr-lerntheoretische Didaktik）、学习目标导向教学及指令与[[Instructional Psychology\|教学心理学]]；实证量化代表有 Helmke（2009）、Kunter and Trautwein（2013）与 Lipowsky（2015）（p. 84）。 | 源于沟通与互动理论模型及对教学作为互动建构现实的分析，采纳文化分析思考框架，既考察行动者的主观意义结构，也追问深层潜在模式，代表研究包括 Budde（2013）、Bräu and Schlickum（2015）、Schmitt（2011）与 Röhl（2013）（p. 85）。 |
 > | **教师观与实践逻辑** | 教学职责超越单纯促成资格与学习，旨在使教化成为可能。教师专业能力绑定于**学科事物知识**、**教学论展开能力**以及**个人特质与信念**（p. 84）。 | 实用导向：将实证知识转化为教师行动建议；因成效无法机械生产，更适切称作效能激活范式。教师须突破单纯的手艺娴熟，掌握**诊断—学习规划—评估**三步循环以稳步推进学习（p. 84）。 | **不提供具体设计建议** 将严格目标导向的优化努力判定为根本不确定、常无效且最坏情况下具畸变性的干预；专业提升依托个人化、[[Reflexivity\|反思性]]的**决疑式个案研习（kasuistische Fallarbeit）** 与同伴[[Cooperative Learning\|合作学习]]（p. 85）。 |
 
 > [!sub-claim] 2. 三大范式边界重叠，且都面对理论与实践的脱节
 
 > [!feature] 三大范式的交叠边界与共享困境（p. 85）
-> - **重叠区域与边缘立场** 三大范式的划分具有[[Open-Mindedness|开放性]]，存在宽窄不一的交叠地带，以及处于三者边缘甚至之外的独立立场。
-> - **纯解释分支与教学论旨趣的[[Alienation|疏离]]** 不同范式对教学实践的指向强度不同；例如在互动范式中，许多理论建构与实证研究秉持纯粹的解释-重构旨趣，刻意拒绝充当旨在提升教师教学效能的指导性教学论。
-> - **科学—实践转化张力与职业生涯视角** 三个范式共同强调将科学系统产出的理论或经验知识与实践者日常行动紧密对接的困难，均感知到自身与教师日常实践之间的张力；同时，三者一致将教师能力与态度的养成视为**职业生涯传记式发展过程（berufsbiographischer Entwicklungsprozess）**，贯穿大学初始培养、准备实习期直至整个在职生涯。
+> - **重叠区域与边缘立场** 三大范式的划分具有开放性，存在宽窄不一的交叠地带，以及处于三者边缘甚至之外的独立立场。
+> - **纯解释分支与教学论旨趣的疏离** 不同范式对教学实践的指向强度不同；例如在互动范式中，许多理论建构与实证研究秉持纯粹的解释-重构旨趣，刻意拒绝充当旨在提升教师教学效能的指导性教学论。
+> - **科学—实践转化张力与职业生涯视角** 三个范式共同强调将科学系统产出的理论或经验知识与实践者日常行动紧密对接的困难，均感知到自身与教师日常实践之间的张力；同时，三者一致将教师能力与[[Student Attitude|态度]]的养成视为**职业生涯传记式发展过程（berufsbiographischer Entwicklungsprozess）**，贯穿大学初始培养、准备实习期直至整个在职生涯。
 
 ---
 
@@ -162,8 +156,8 @@ updated: 2026-12-07
 
 > [!sub-claim] 1. 多学科分流与师培两阶段割裂削弱了一般教学论的地位
 
-> [!phase] 德国师资培养两阶段体制中的教学论与教学研究定位（pp. 85–86）
-> - **跨学科研究旨趣格局** 教学与教师工作分别在哲学、教育科学、教学与学习心理学、微社会学、语言学及各领域[[Subject Didactics|学科教学论]]中得到考察，分别追踪哲学与分析理论旨趣（Breidenstein, 2010; Bühler et al., 2010; Gellert & Sertl, 2012; Meseth et al., 2011; Pazzini et al., 2010; Koller et al., 2012; Geier & Pollmanns, 2016; Trautmann, 2016）、量化/质性/混合的经验分析旨趣，以及在纯粹教学理论中较为少见的实践建构旨趣，三者均为一般教学论的合法[[Cognitive Source|认知来源]]。
+> [!phase] [[Two-Phase Teacher Education in Germany|德国师资培养两阶段体制]]中的教学论与教学研究定位（pp. 85–86）
+> - **跨学科研究旨趣格局** 教学与教师工作分别在哲学、教育科学、教学与学习心理学、微社会学、语言学及各领域[[Subject Didactics|学科教学论]]中得到考察，分别追踪哲学与分析理论旨趣（Breidenstein, 2010; Bühler et al., 2010; Gellert & Sertl, 2012; Meseth et al., 2011; Pazzini et al., 2010; Koller et al., 2012; Geier & Pollmanns, 2016; Trautmann, 2016）、量化/质性/混合的经验分析旨趣，以及在纯粹教学理论中较为少见的实践建构旨趣，三者均为一般教学论的合法认知来源。
 > - **第一阶段（大学阶段）** 偏重理论与研究关联，教学与教学论在培养方案与模块手册中列为**必修要素**，诸多教育心理学主题则多归入**选修领域（Terhart et al., 2010; Schulze-Stocker, 2016）**。
 > - **第二阶段（准备实习期，Vorbereitungsdienst）** 以实践-建构要素为主导，围绕教学规划与教案编写（Unterrichtsentwürfe）的行动图式及建议展开，使毕业生能够准备、实施教学并从自身经验评估中学习。
 > - **在职阶段** 在职教师主要通过[[Further Education|继续教育]]及校本学校与教学发展吸纳最新研究成果。
@@ -171,7 +165,7 @@ updated: 2026-12-07
 > [!feature] 对当前德语一般教学论状况的诊断（援引 Trautmann, 2016, p. 46）（pp. 86–87）
 > - **领军人物与未来议程缺席** 缺乏具感召力的代表人物与令人信服的未来议程，取而代之的是大量零碎的局部讨论；1970 至 1980 年代曾属于一般教学论的学术声誉已转移至“实证教育研究”（[[Empirische Unterrichtsforschung|empirische Bildungsforschung]]）。
 > - **现代化与议题拓展** 面向实证研究路径的开放已经启动，传统议题谱系亦有所扩展，不再局限于教学规划与教学方法论。
-> - **邻近领域边界持续消融** 面对学校教育学、教学研究、专业研究、教育研究、各学科教学论乃至“一般学科教学论”的竞争，一般教学论的独特贡献愈发模糊；面对研究学校与教学的诸学科碎片化，“教育科学”（Bildungswissenschaften）能否充当统一括号尚属未定之数。
+> - **邻近领域边界持续消融** 面对学校教育学、教学研究、专业研究、教育研究、各学科教学论乃至“[[General Subject Didactics|一般学科教学论]]”的竞争，一般教学论的独特贡献愈发模糊；面对研究学校与教学的诸学科碎片化，“教育科学”（Bildungswissenschaften）能否充当统一括号尚属未定之数。
 
 > [!sub-claim] 2. 大规模测验只看结果，无法填补日常课堂过程的认知空白
 
@@ -192,28 +186,28 @@ updated: 2026-12-07
 ---
 
 > [!claim|step] 论证步骤三　一般教学论受制于四重结构困境
-> 德语区一般教学论的边缘化源于深层且持续的结构性约束：对内，“一般性”宣称被学校[[Champ|场域]]与学科教学论的独立运动所挤压；对外，它与教学心理学陷入“陌生的姐妹”式互相指责，并在[[International Education|国际教育]]研究版图中失去昔日的输出典范地位（pp. 88–92）。
+> 德语区一般教学论的边缘化源于深层且持续的结构性约束：对内，“一般性”宣称被学校场域与学科教学论的独立运动所挤压；对外，它与教学心理学陷入“陌生的姐妹”式互相指责，并在国际教育研究版图中失去昔日的输出典范地位（pp. 88–92）。
 
 > [!sub-claim] 1. 名为“一般”却局限于中小学，且学科教学论正在独立
 
 > [!feature] 两重内部结构性问题（pp. 88–89）
 > - **问题一：名实之间的“学校教学论”局限** 尽管标榜“一般”（allgemein），德语一般教学论本质上首先是针对学校组织化教与学的“学校教学论”（Schul-Didaktik）。学前教育（Elementarbereich）、成人教育（Erwachsenenbildung）、高等教育以及职业教育均已分化出各自独立的教学论，使得“一般教学论究竟有多一般”成为合理质疑。
-> - **问题二：学科教学论独立与“一般学科教学论”构想** 各门[[Subject Didactics|学科教学论]]在理论与研究方法上日渐脱离一般教学论。学习心理学导向的教与学研究与学科教学论紧密结合，对一般教学论构成强劲挑战；部分学科教学论学者主张从各门具体学科出发提炼共性，自下而上建构“[[General Subject Didactics|一般学科教学论]]”（Allgemeine Fachdidaktik）（Terhart, 2010; Bayrhuber et al., 2011; Bayrhuber et al., 2017; Geiss et al., 2016），这一动向与法语学界推进的[[Comparative Pedagogy|比较教学论]]（didactique comparative）（Hudson & Meyer, 2011; Ligozat & Leutenegger, 2012; Ligozat et al., 2015）形成呼应。无论学科管辖权如何争议，在教师教育层面，厘清**学科科学—学科教学论—教育科学**三者关联始终具有基础性意义（Terhart, 2013a）（p. 89）。
+> - **问题二：学科教学论独立与“一般学科教学论”构想** 各门[[Subject Didactics|学科教学论]]在理论与研究方法上日渐脱离一般教学论。学习心理学导向的教与学研究与学科教学论紧密结合，对一般教学论构成强劲挑战；部分学科教学论学者主张从各门具体学科出发提炼共性，自下而上建构“[[General Subject Didactics|一般学科教学论]]”（Allgemeine Fachdidaktik）（Terhart, 2010; Bayrhuber et al., 2011; Bayrhuber et al., 2017; Geiss et al., 2016），这一动向与法语学界推进的比较教学论（didactique comparative）（Hudson & Meyer, 2011; Ligozat & Leutenegger, 2012; Ligozat et al., 2015）形成呼应。无论学科管辖权如何争议，在教师教育层面，厘清**学科科学—学科教学论—教育科学**三者关联始终具有基础性意义（Terhart, 2013a）（p. 89）。
 
 > [!sub-claim] 2. 一般教学论与教学心理学如“陌生的姐妹”般互相批评
 
 > [!tension] 一般教学论与教学心理学的“陌生的姐妹”关系及互相批评（pp. 89–92）
-> - **一般教学论（教育科学脉络）** 源于教师教育与教育学，以理论、研究和培养/实践为三大支点；对适切、重要且具教化价值教学内容的选择具有**构成性地位**。批评教学心理学采用简化论、[[Variable|变量]]分解的对象观，局限于量化实证数据采集并流于技术官僚式的应用建议（p. 91）；在 2000 年 [[PISA]] 后，部分学者激烈抨击能力导向教学抽空课堂内容、将其缩减为无内容的形式技能训练（pp. 91–92）。
-> - **教学心理学／[[Empirische Unterrichtsforschung\|实证教学研究]]（心理学脉络）** 源于心理学学科传统，将教学视为复杂但难以触及的应用场域；放弃早期从一般学习规律直接推导教学处方的企图后，转向结合具体学科/领域开展教与学研究，聚焦目标导向组织、学习进步诊断与过程优化，通常不讨论课程基本准则（pp. 89, 91）。批评教学论关于教学本质与应然的教育哲学预设缺乏依据且不可检验，将质性个案探索视作前研究预备，认为其[[Recommendations for Practice|实践建议]]过于含糊或未经充分实证检验。
+> - **一般教学论（教育科学脉络）** 源于教师教育与教育学，以理论、研究和培养/实践为三大支点；对适切、重要且具教化价值教学内容的选择具有**构成性地位**。批评教学心理学采用简化论、[[Variable|变量]]分解的对象观，局限于量化实证数据采集并流于技术官僚式的应用建议（p. 91）；在 2000 年 [[PISA]] 后，部分学者激烈抨击[[Competence-Oriented Teaching|能力导向教学]]抽空课堂内容、将其缩减为无内容的形式技能训练（pp. 91–92）。
+> - **教学心理学／[[Empirische Unterrichtsforschung\|实证教学研究]]（心理学脉络）** 源于心理学学科传统，将教学视为复杂但难以触及的应用[[Champ|场域]]；放弃早期从一般学习规律直接推导教学处方的企图后，转向结合具体学科/领域开展教与学研究，聚焦目标导向组织、学习进步诊断与过程优化，通常不讨论课程基本准则（pp. 89, 91）。批评教学论关于教学本质与应然的教育哲学预设缺乏依据且不可检验，将质性个案探索视作前研究预备，认为其[[Recommendations for Practice|实践建议]]过于含糊或未经充分实证检验。
 
 > [!warrant] 从相互批评转向互补与能力导向争论的辨正（pp. 91–92）
-> 尽管双方存在源自学科出身的沟通障碍，使二者宛如拥有家族纽带却依然陌生的姐妹（fremde Schwestern，Terhart, 2002; Arnold et al., 2009），但相互指责对方认识界限的做法并无助益，聚焦于相互补充、启发与修正更具建设性。针对 2003 年《[[Eckhard Klieme|克利梅]]报告》（Klieme et al., 2003）开启的教育标准与能力导向改革，关于能力导向抽空内容的极端批判实则落空，因为能力导向教学（Lersch & Schreder, 2013；批评分析见 Sander, 2013）始终是围绕学科内容构想的，学生必须通过与内容交锋来习得能力；不过学界仍须清醒认识到，学校教学在教育意义上所追求的全部效应与影响，远超出标准化测验所能测量的范围（p. 92）。
+> 尽管双方存在源自学科出身的沟通障碍，使二者宛如拥有家族纽带却依然陌生的姐妹（fremde Schwestern，Terhart, 2002; Arnold et al., 2009），但相互指责对方认识界限的做法并无助益，聚焦于相互补充、启发与修正更具建设性。针对 2003 年《[[Eckhard Klieme|克利梅]]报告》（Klieme et al., 2003）开启的教育标准与能力导向改革，关于能力导向抽空内容的极端批判实则落空，因为能力导向教学（Lersch & Schreder, 2013；批评分析见 Sander, 2013）始终是围绕学科内容构想的，学生必须通过与内容交锋来习得能力；不过学界仍须清醒认识到，学校教学在教育意义上所追求的全部效应与影响，远超出[[Standardized Tests|标准化测验]]所能测量的范围（p. 92）。
 
 > [!sub-claim] 3. 德国教学论国际影响减弱，但国际化不等于全面量化
 
 > [!warrant]- 德语教学论的国际处境与概念桥梁建设（pp. 89–90）
 > - **双向影响力的逆转** 当代德语一般教学论已失去昔日在北欧及中国、日本、韩国等亚洲国家的典范地位，目前东亚对德国教学论虽仍有一定兴趣，但评估基础较为狭窄且高度依赖个别学者联系（Meyer & Meyer, 2017）。相反，自 1960 年代经验转向及西德教育改革（1965–1975）以来，德语区教学论持续接受英[[Philosophical Aesthetics|美学]]习与课程研究的深刻影响（Terhart, 2015），1980 至 1990 年代起亦追随国际实证教与学研究范式（p. 90）。
-> - **国际化与范式多元性** 德语学者若以英文（或其他语种）发表并对接国际标准即可获得引用，但将德语区本土模型融入国际教育科学共同体时，必须搭建精细的概念与语言桥梁（例如[[Gert Biesta|格特·比斯塔]]依托人文与文化批判教育哲学立场，在国际学界反对教育与教学论的心理学化，见 Biesta, 2012, 2015a, 2015b, 2017; Biesta & Stengel, 2016）。德语教育科学与教学论的国际化绝不等同于转向实证量化心理学研究或“美国化”，国际教育与教学研究同样并存着多元理论范式与方法论。
+> - **国际化与范式多元性** 德语学者若以英文（或其他语种）发表并对接国际标准即可获得引用，但将德语区本土模型融入[[International Education|国际教育]]科学共同体时，必须搭建精细的概念与语言桥梁（例如[[Gert Biesta|格特·比斯塔]]依托人文与文化批判教育哲学立场，在国际学界反对教育与教学论的心理学化，见 Biesta, 2012, 2015a, 2015b, 2017; Biesta & Stengel, 2016）。德语教育科学与教学论的国际化绝不等同于转向实证量化心理学研究或“美国化”，国际教育与教学研究同样并存着多元理论范式与方法论。
 
 ---
 
@@ -241,11 +235,11 @@ updated: 2026-12-07
 > | **宏观与基底框架** | **社会框架条件**（顶层）、**教育系统与教师教育**（左侧输入箭头）、**学生先决条件**（底层） | 构成约束并支撑学校教学供给与学生学习参与的制度、社会与个体基础条件。 |
 > | **第一列：教师与学校供给** | **教师特质**（能力、经验、压力与应对）；**[[Instructional Design\|教学设计]]**（领导、氛围、方法）；**单所学校**（组织、安全、氛围） | 表征教师与学校层面可塑造的教学供给结构。 |
 > | **第二列：中介因素** | **自我调节**、**动机**、**参与度**、**[[Student-Teacher Relationship\|师生关系]]**、**同伴关系**、**家庭背景** | 决定教学供给如何被学生实际接纳与转化的心理、人际及背景中介机制。 |
-> | **第三列：学生期结果** | **学业成就**（分数、成绩单、考试、档案袋）；**身心健康**；**社会[[Affective Outcomes\|情感行为]]**；**社会能力与政治参与** | 将教学成效从单一学科测验扩展至全人健康、社会情感与公民素养。 |
+> | **第三列：学生期结果** | **学业成就**（分数、成绩单、考试、档案袋）；**身心健康**；**社会情感行为**；**社会能力与政治参与** | 将教学成效从单一学科测验扩展至全人健康、社会情感与公民素养。 |
 > | **第四列：成人期后果** | **健康**、**职业**、**家庭**、**公民参与** | 追踪学校教学经验在个体生命历程中的长期社会与生活后果。 |
 
 > [!implication] 超越测验模型的理论含义与教师[[Opportunity Structure|机会结构]]使命（pp. 93–94）
-> Capella et al.（2016, p. 250）在《教学研究手册》（Handbook of Research on Teaching）第五版中提出的上述模型，标志着研究范式向少机械性、审慎相关性且更具整体性的方向演进，不再将[[Success Criteria|成功标准]]局限于可测量的学科认知成绩（p. 93）。在该视野下，学生对教学成败与学习结果的共担责任早已蕴含于[[Learner Autonomy|自主学习]]观之中，但这绝不免除教师设计能够激励并切实被多数学生有效利用的学习环境的专业职责；教师的现实教学论使命依然是构建具备[[Opportunity Structure|机会结构]]特征的课堂，使这一取向与教化理论、认知理论及沟通理论主导的解放性教学观高度兼容（p. 94）。
+> Capella et al.（2016, p. 250）在《教学研究手册》（Handbook of Research on Teaching）第五版中提出的上述模型，标志着研究范式向少机械性、审慎相关性且更具整体性的方向演进，不再将成功标准局限于可测量的学科认知成绩（p. 93）。在该视野下，学生对教学成败与学习结果的共担责任早已蕴含于[[Learner Autonomy|自主学习]]观之中，但这绝不免除教师设计能够激励并切实被多数学生有效利用的学习环境的专业职责；教师的现实教学论使命依然是构建具备机会结构特征的课堂，使这一取向与教化理论、认知理论及沟通理论主导的解放性教学观高度兼容（p. 94）。
 
 > [!proc] 欧洲教化与教学论传统下教师的核心任务（p. 95）
 > 1. **确立双重关切坐标** 始终兼顾教学内容（为何要学习什么）与学习者主体（谁应以何种方式学习）的双重关联，把握客观对象面与主观学习面的交织（Verklammerung von Objekt- und Subjektseite）。
@@ -259,7 +253,7 @@ updated: 2026-12-07
 > [!finding-cards] 核心发现
 > 1. **三大[[Paradigm|范式]]的分类与共同实践困境** 当代德语区一般教学论可归整为教化范式、生产-效能激活范式与互动范式；三者虽在目标预设与教师干预立场上存在根本差异，却均面临科学知识难以顺畅转化为日常教学实践的困境，且一致将教师能力视为贯穿职业生涯的发展过程（pp. 83–85）。
 > 2. **课堂现实普查清册的经验空白** 尽管德国每日有约 79 万名教师与 820 万名学生在教室内开展教学，但学界在理论辩论与产出导向测评之外，极度匮乏关于教学形式频次、学生专注时长及分层教学实施状况等基础描述性认知（pp. 87–88）。
-> 3. **一般教学论的四重结构性约束** 一般教学论面临学校中心主义限制、[[Subject Didactics|学科教学论]]脱离并探索“一般学科教学论”、与教学心理学处于互相批评的“陌生的姐妹”关系以及国际辐射力退潮四重结构性问题（pp. 88–92）。
+> 3. **一般教学论的四重结构性约束** 一般教学论面临学校中心主义限制、[[Subject Didactics|学科教学论]]脱离并探索“[[General Subject Didactics|一般学科教学论]]”、与[[Instructional Psychology|教学心理学]]处于互相批评的“陌生的姐妹”关系以及国际辐射力退潮四重结构性问题（pp. 88–92）。
 > 4. **[[Offer-Use Model|供给-使用模型]]的跨范式对话潜力** 供给-使用模型因坚持学习自主性、告别机械因果预设及强调参与者共构，加之 Capella et al.（2016）超越单一[[Achievement and Aptitude Tests|成绩测验]]的整体性拓展，能够成为连通[[Empirische Unterrichtsforschung|实证教学研究]]与欧洲教化传统对象与主体交织使命的共同基础（pp. 92–95）。
 
 ---
@@ -276,7 +270,7 @@ updated: 2026-12-07
 >
 > *Der sehr umfänglichen und intensiven theoretischen Debatte um die Antwort auf die Frage, was Unterricht ,eigentlich‘ ist, steht ein nur sehr ungefähres Bild über die breite Realität des Unterrichts in den Klassenzimmern an deutschen Schulen gegenüber... Insofern fehlt gewissermaßen ein Kataster der Unterrichtswirklichkeit in ihrer Breite und Vielfalt.*
 
-> [!citation-card] 一般教学论与教学心理学的“陌生的姐妹”关系
+> [!citation-card] 一般教学论与[[Instructional Psychology|教学心理学]]的“陌生的姐妹”关系
 > 一般教学论出身于教师教育与教育学，教学心理学则出身于心理学。双方由此在科学观、研究取向与实践关联上形成不同理解，也导致了彼此间的沟通障碍。正因如此，二者的关系如同“陌生的姐妹”：虽有家族渊源，却依然彼此陌生。（p. 91）
 >
 > *Aus dieser unterschiedlichen Herkunft aus Lehrerbildung bzw. Pädagogik einerseits und Psychologie andererseits und den damit verbundenen Unterschieden im Verständnis von Wissenschaft, Forschung und Praxisbezug resultieren bestimmte Verständigungsschwierigkeiten zwischen Allgemeiner [[Didaktik]] und Unterrichtspsychologie. Aus diesem Grunde habe ich das Verhältnis zwischen diesen beiden als ein Verhältnis zwischen „fremden Schwestern“ bezeichnet.*
@@ -298,7 +292,7 @@ updated: 2026-12-07
 > [!warning] 自述局限
 > - **[[Paradigm|范式]]划分的边界弹性** 教化、生产-效能激活与互动三大范式的划分并不完全泾渭分明，存在或宽或窄的重叠区域以及处于三者边缘或之外的个别学术立场（p. 85）。
 > - **东亚国际影响评估的证据范围** 关于当代德语教学论在东亚国家（中国、日本、韩国）受关注程度的判断，依据相对狭窄且高度依赖个别学者联系，难以得出单一均质的国际回响图景（pp. 89–90）。
-> - **学科整合前景的[[Open-Mindedness|开放性]]** 面对教育学内部各分支的分化，“教育科学”（Bildungswissenschaften）一词最终能否充当整合各研究领域的统一框架，仍有待进一步观察（p. 87）。
+> - **学科整合前景的开放性** 面对教育学内部各分支的分化，“教育科学”（Bildungswissenschaften）一词最终能否充当整合各研究领域的统一框架，仍有待进一步观察（p. 87）。
 
 ---
 

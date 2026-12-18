@@ -11,7 +11,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06"
 argument_display_title: "Research Methods in Education · Ch06"
 argument_kind: "book-chapter"
-argument_related_count: 75
+argument_related_count: 77
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -52,6 +52,7 @@ related_concepts:
   - "[[Research Scope]]"
   - "[[Variable]]"
   - "[[Independent Variable]]"
+  - "[[Standardized Tests]]"
   - "[[School Bullying]]"
   - "[[Self-Efficacy]]"
   - "[[Class Size]]"
@@ -64,6 +65,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Emergence]]"
   - "[[Doctoral Dissertation]]"
+  - "[[Student Attitude]]"
   - "[[Creativity]]"
   - "[[Research Problem]]"
   - "[[Champ]]"
@@ -112,7 +114,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-06-19
-updated: 2026-11-17
+updated: 2026-12-18
 ---
 > [!logic-map]- 论证结构
 > ```mermaid
@@ -428,7 +430,7 @@ updated: 2026-11-17
 > Axline 在 *Dibs in Search of Self* 中研究了**游戏治疗（play therapy）** 对一名儿童 Dibs 的修复和治疗效果，样本仅为**一个孩子**。通过深度个案追踪，Axline 详细展示了游戏治疗如何帮助这名情感受创的儿童重建自我意识和人际关系能力。这本著作后来成为心理治疗和教育领域的经典。一个孩子的研究——当被仔细、深度、有限边界地执行时——可以产生对整个领域的巨大贡献。窄聚焦不意味着浅薄，恰恰相反，窄聚焦使深层理解成为可能。
 
 > [!case] 案例六：Piaget (1932) — 少数几个孩子的理论革命
-> Piaget 在 *The Moral Judgement of the Child* 中研究了儿童道德判断的发展，样本仅为**少数几个孩子（a handful of children）**。他没有使用大样本或标准化测验，而是通过对少数儿童进行[[In-depth Interview\|深度访谈]]和对游戏规则的细致观察，提出了从他律道德（heteronomous morality，规则来自外部权威）到自律道德（autonomous morality，规则来自相互尊重和合作）的发展阶段模型。这一理论深刻影响了整个20世纪的发展心理学和教育学。
+> Piaget 在 *The Moral Judgement of the Child* 中研究了儿童道德判断的发展，样本仅为**少数几个孩子（a handful of children）**。他没有使用大样本或[[Standardized Tests|标准化测验]]，而是通过对少数儿童进行[[In-depth Interview\|深度访谈]]和对游戏规则的细致观察，提出了从他律道德（heteronomous morality，规则来自外部权威）到自律道德（autonomous morality，规则来自相互尊重和合作）的发展阶段模型。这一理论深刻影响了整个20世纪的发展心理学和教育学。
 
 > [!lessons] Axline和Piaget的共同方法论启示
 > 两个经典案例共同说明：**小样本、窄聚焦的研究可以产生卓越的成果。** 研究对象被仔细限定（Axline聚焦一个孩子的一种治疗形式，Piaget聚焦少数儿童的道德推理），研究执行深度而非广度，边界清晰使严谨性成为可能。对新手研究者的核心启示是：不要害怕做得小。小不是缺点，只要足够深、足够严谨、有清晰边界。
@@ -572,7 +574,7 @@ updated: 2026-11-17
 
 
 > [!conclusion] 本章结语
-> 无论新手还是经验丰富者，都应以**谨慎的态度（caution）** 对待研究课题的选择和决策，睁着眼睛进入（going into it with their eyes open），既了解可能的**陷阱（pitfalls）**，也理解**收益和影响（benefits and implications）**。
+> 无论新手还是经验丰富者，都应以**谨慎的[[Student Attitude|态度]]（caution）** 对待研究课题的选择和决策，睁着眼睛进入（going into it with their eyes open），既了解可能的**陷阱（pitfalls）**，也理解**收益和影响（benefits and implications）**。
 
 Box 6.1 将全章散落在各节的实操建议精炼为36条清单，按逻辑主题组织如下：
 

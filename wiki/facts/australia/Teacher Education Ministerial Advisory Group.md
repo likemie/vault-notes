@@ -13,7 +13,7 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 7
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[Initial Teacher Training]]"
   - "[[Teacher Quality]]"
+  - "[[Standardized Tests]]"
 related_theories: []
 related_methods: []
 related_persons: []
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -86,7 +87,7 @@ updated: 2026-12-07
 
 > [!tension] 争议焦点
 > - **工具争议（守门机制的合理性与中介机构红利）** 学者指出[[LANTITE]]等测试被作为一种强力的“守门机制”（gate-keeping mechanism），其高昂的测试费用为独立运营机构[[Australian Council for Educational Research\|ACER]]带来了每年数百万澳元的商业性收益，但对提升教学实际效果的作用受到质疑（Barnes & Cross, 2021, p. 455）。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 11]])
-> - **执行争议（教师教育者的边缘化与自主权剥夺）** 过度标准化和合规审计的增强，导致大学里的“教师教育者日益边缘化”（teacher educators marginalised），教学自主权被外部标准化测试和评估程序剥夺（Alexander & Bourke, 2021, p. 471）。
+> - **执行争议（教师教育者的边缘化与自主权剥夺）** 过度标准化和合规审计的增强，导致大学里的“教师教育者日益边缘化”（teacher educators marginalised），教学自主权被外部[[Standardized Tests|标准化测试]]和评估程序剥夺（Alexander & Bourke, 2021, p. 471）。
 > - **逻辑延续与转向** 2023年发布的《强劲开端》报告完全延续了TEMAG的标准化与惩罚性问责逻辑，并在此基础上将“大脑与学习”（脑科学与认知科学）列为法定制式的核心课程，代表了澳大利亚教师教育向更深层生物简化主义标准化的转向。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 3, pp. 5–6]])
 
 ---

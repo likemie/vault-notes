@@ -34,6 +34,7 @@ related_concepts:
   - "[[Teaching Assistant]]"
   - "[[Gamification]]"
   - "[[Self-Efficacy]]"
+  - "[[Standardized Tests]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Response to Proven Instruction]]"
 related_theories: []
@@ -43,7 +44,6 @@ related_methods:
   - "[[Effect Size]]"
 related_instruments: []
 related_persons:
-  - "[[Jack Douglas]]"
   - "[[Ben Levin]]"
 related_facts:
   - "[[United States Department of Education]]"
@@ -57,13 +57,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
 
 > [!claim] 项目定位
-> **Tutor-Assisted Math [[Problem Solving]]（助教辅助数学问题解决，简称 TAMPS）** 是由范德堡大学（Vanderbilt University）林恩·富克斯（Lynn S. Fuchs）与[[Jack Douglas\|道格拉斯]]·富克斯（Douglas Fuchs）等知名特殊教育学者研发的小学三年级数学文字应用题 Tier 3 个别化干预方案；其核心目标是针对三年级在文字题理解与逻辑推理上面临严重障碍的高危儿童，由受训教学助教开展高度结构化的一对一认知基模策略辅导，阻断学困儿童在初等数学高阶认知任务上的学业失败。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
+> **Tutor-Assisted Math [[Problem Solving]]（助教辅助数学问题解决，简称 TAMPS）** 是由范德堡大学（Vanderbilt University）林恩·富克斯（Lynn S. Fuchs）与道格拉斯·富克斯（Douglas Fuchs）等知名特殊教育学者研发的小学三年级数学文字应用题 Tier 3 个别化干预方案；其核心目标是针对三年级在文字题理解与逻辑推理上面临严重障碍的高危儿童，由受训教学助教开展高度结构化的一对一认知基模策略辅导，阻断学困儿童在初等数学高阶认知任务上的学业失败。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 
 > [!program-context] 项目背景
 > - **立项时间与周期** 研发始于 2000 年代中后期，受[[United States Department of Education|美国联邦教育部]]国家[[Institute of Education Sciences\|教育科学研究院]]（IES）重大[[Intervention Research\|干预研究]]资助，经多项随机试验检验后，其核心基模教学模式衍生并融入后续 [[Pirate Math]] 等方案。
@@ -106,7 +106,7 @@ updated: 2026-11-11
 ---
 
 > [!finding-cards] 核心实证结论
-> - **卓越的标准化[[Problem Solving\|问题解决]][[Effect Size\|效应量]]** 在独立[[Randomised Controlled Trials\|随机对照试验]]中，接受辅导的学生在爱荷华基本技能测验（ITBS）应用题分测验与研究者独立标准化测验上取得了平均 1.42$ 的显著效应量，达到 [[Every Student Succeeds Act\|ESSA]] Strong 强证据等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
+> - **卓越的标准化[[Problem Solving\|问题解决]][[Effect Size\|效应量]]** 在独立[[Randomised Controlled Trials\|随机对照试验]]中，接受辅导的学生在爱荷华基本技能测验（ITBS）应用题分测验与研究者独立[[Standardized Tests|标准化测验]]上取得了平均 1.42$ 的显著效应量，达到 [[Every Student Succeeds Act\|ESSA]] Strong 强证据等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 > - **打破[[Higher-Order Thinking Skills\|高阶思维]]只能由专任教师传授的迷思** 实证数据表明，通过高度结构化的基模教学脚本，非专业教学助教同样能够成功指导学生进行抽象概念表征转换与高阶逻辑推理。
 > - **显著的跨题型迁移效益** 追踪显示，学生不仅能熟练解决直接练习过的题型，在面对包含干扰信息和复合结构的迁移题目时，解题正确率同样显著优于常规控制组。
 

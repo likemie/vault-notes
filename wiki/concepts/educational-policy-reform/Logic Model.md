@@ -8,10 +8,10 @@ aliases:
 summary: "将项目投入、实施活动、即时产出、中期结果与长期影响串联的外显化评价工具，用于建立利益相关者共享预期并为形成性评价提供假设检验框架。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 25
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - method/logic-model
   - method/mixed
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Counterfactual]]"
   - "[[Causality]]"
   - "[[Operationalization]]"
+  - "[[Student Attitude]]"
   - "[[Variable]]"
   - "[[Individualised Instruction]]"
   - "[[Academic Achievement]]"
@@ -33,6 +34,7 @@ related_concepts:
   - "[[Absorptive Capacity]]"
   - "[[University-Industry Collaboration]]"
   - "[[Emergence]]"
+  - "[[Standardized Tests]]"
 related_theories:
   - "[[Theory of Change]]"
   - "[[Organizational Culture]]"
@@ -42,8 +44,12 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Quasi-Experimental Designs]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Steven M. Ross]]"
+  - "[[Jennifer R. Morrison]]"
+  - "[[Keith Morrison]]"
 related_facts:
+  - "[[Baltimore County Public Schools]]"
   - "[[Students and Teachers Accessing Tomorrow]]"
   - "[[Every Student Succeeds Act]]"
   - "[[University Industry Demonstration Partnership]]"
@@ -53,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-23'
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -82,7 +88,7 @@ updated: 2026-12-07
 > | 维度 | 逻辑模型（Logic Model） | [[Theory of Change\|变革理论（Theory of Change）]] | 黑箱投入产出评价 |
 > |:---|:---|:---|:---|
 > | **分析对象** | 项目投入、实施组件与多阶段递进序列 | 促成干预生效的底层因果机理与前提假设 | 宏观经费/资源投入与终极学业/经济产出 |
-> | **核心机制** | 呈现“如果……那么……”的[[Operationalization\|操作化]]实施链条 | 解构为何干预能够引发态度、行为与结构转变 | 统计检验投入与产出[[Variable\|变量]]间的净相关或净效应 |
+> | **核心机制** | 呈现“如果……那么……”的[[Operationalization\|操作化]]实施链条 | 解构为何干预能够引发[[Student Attitude\|态度]]、行为与结构转变 | 统计检验投入与产出[[Variable\|变量]]间的净相关或净效应 |
 > | **功能定位** | 形成性反馈、过程监测与利益相关者共识建立 | 理论建构、机制验证与复杂干预情境适配 | 总结性评价、成本效益核算与宏观问责决策 |
 
 ---
@@ -111,7 +117,7 @@ updated: 2026-12-07
 > **过程透明性与形成性反馈机制** 阐述逻辑模型如何打破黑箱断裂，建立从微观教学变革到宏观成效的阶梯性因果预期。
 
 > [!claim] [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]]
-> **阶梯式假设外显与双向反馈假说** 史蒂文·罗斯（Steven M. Ross）与詹妮弗·莫里森（Jennifer R. Morrison）在评价巴尔的摩郡公立学校 [[Students and Teachers Accessing Tomorrow|STAT]] [[Technology Infusion|技术融入]]改革时指出，复杂教育干预的效果展现为多阶段渐进积累过程，沿着专业培训、课堂环境与教学实践改善、数字内容使用、学生主动参与再到学业成就提升的链条逐步推进，不同于单一维度的即时测试分值变化。在《每个学生都成功法案》（[[Every Student Succeeds Act|ESSA]]）四级证据体系中，基于研究构建清晰的逻辑模型本身亦构成第四级“理论依据展示”的法定标准。外部评价者与利益相关者共同建构逻辑模型，有助于建立分阶段预期、防止各方过早从投入跳向提分期待，并形成从形成性评估数据向左回流至投入与实施过程的双向调控机制，进而提升[[Absorptive Capacity|组织吸收能力]]。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 109, 115, 121–124)]]
+> **阶梯式假设外显与双向反馈假说** [[Steven M. Ross|史蒂文·罗斯]]（Steven M. Ross）与[[Jennifer R. Morrison|詹妮弗·莫里森]]（Jennifer R. Morrison）在评价[[Baltimore County Public Schools|巴尔的摩郡公立学校]] [[Students and Teachers Accessing Tomorrow|STAT]] [[Technology Infusion|技术融入]]改革时指出，复杂教育干预的效果展现为多阶段渐进积累过程，沿着专业培训、课堂环境与教学实践改善、数字内容使用、学生主动参与再到学业成就提升的链条逐步推进，不同于单一维度的即时测试分值变化。在《每个学生都成功法案》（[[Every Student Succeeds Act|ESSA]]）四级证据体系中，基于研究构建清晰的逻辑模型本身亦构成第四级“理论依据展示”的法定标准。外部评价者与利益相关者共同建构逻辑模型，有助于建立分阶段预期、防止各方过早从投入跳向提分期待，并形成从形成性评估数据向左回流至投入与实施过程的双向调控机制，进而提升[[Absorptive Capacity|组织吸收能力]]。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 109, 115, 121–124)]]
 
 ---
 
@@ -135,7 +141,7 @@ updated: 2026-12-07
 > - **1970s — Suchman 与 Weiss 提出项目理论构想** 评估学者反思传统“黑箱评价”模式，提出应深入探寻干预方案发生作用的内部机制与逻辑步骤。
 > - **1990s — 美国政府绩效与成果法案推动逻辑模型制度化** 联邦政府要求公共项目制定清晰的投入、活动、产出与结果指标，逻辑模型在非营利与公共行政领域被广泛采纳。
 > - **2004 — W.K. Kellogg 基金会发布《逻辑模型开发指南》** 系统确立“计划工作-预期结果”二分框架与系统因果图式标准，成为国际项目评价的核心规范。
-> - **2010s–2020s — 进入教育循证改革与形成性项目评价** 史蒂文·罗斯与詹妮弗·莫里森（[[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021]]）将双向反馈逻辑模型应用于大规模教育技术融入项目的纵向形成性评价中，牛津大学与 UIDP（[[Argument_OxfordUIDP_2019_UIPartnerships|Oxford & UIDP, 2019]]）将其拓展至产学研发伙伴关系绩效治理。
+> - **2010s–2020s — 进入教育循证改革与形成性项目评价** 史蒂文·罗斯与詹妮弗·[[Keith Morrison|莫里森]]（[[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021]]）将双向反馈逻辑模型应用于大规模教育技术融入项目的纵向形成性评价中，牛津大学与 UIDP（[[Argument_OxfordUIDP_2019_UIPartnerships|Oxford & UIDP, 2019]]）将其拓展至产学研发伙伴关系绩效治理。
 
 ---
 
@@ -150,7 +156,7 @@ updated: 2026-12-07
 ---
 
 > [!warning|limits] 适用局限
-> - **无法调和价值规范冲突** 逻辑模型虽然澄清了阶段指标与实施里程碑，但当不同利益相关者在核心价值取向（如标准化测试成绩 vs 数字素养与技术公平）上存在政治分歧时，该模型无法自动达成价值共识。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 122–123)]]
+> - **无法调和价值规范冲突** 逻辑模型虽然澄清了阶段指标与实施里程碑，但当不同利益相关者在核心价值取向（如[[Standardized Tests|标准化测试]]成绩 vs 数字素养与技术公平）上存在政治分歧时，该模型无法自动达成价值共识。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 122–123)]]
 > - **无法替代反事实因果设计** 即使逻辑模型在理论上自洽完备，在缺乏纯控制条件并伴随其他课程与行政政策混杂的情境下，不能单独证明干预措施的独立因果效应。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 124)]]
 
 ---

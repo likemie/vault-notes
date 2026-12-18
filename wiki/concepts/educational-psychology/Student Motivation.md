@@ -9,10 +9,10 @@ aliases:
 summary: "激发、引导并维持个体开展学业学习与智力探究的内在心理倾向与动力系统；在西方心理学中主要由自我决定理论、成就目标与期望-价值理论阐释，在跨文化视角下涵盖东亚道德自我完善的诚心驱动，并在大规模元分析中展现出对学业成就的稳健中等促进效应。"
 type: concept
 domain: "educational-psychology"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - concept/educational-psychology
   - theme/student-motivation
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Instructional Design]]"
   - "[[Operationalization]]"
   - "[[Self-Efficacy]]"
+  - "[[Standardized Tests]]"
   - "[[Learning Strategies]]"
   - "[[Reliability]]"
   - "[[Achievement Goal Orientations]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -94,7 +95,7 @@ updated: 2026-12-17
 > 东亚文化传统下的学习者深受道德自我完善与家庭社会伦理责任驱动。东亚教育传统强调通过学习实现品格修养，这种源自诚心的自我完善愿望具有高度的自主内化特征。将这种深刻的伦理追求简单归类为外在动机，体现了西方中心主义动机模型在跨文化情境下的解释局限。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 120–142, 3473)]]
 
 > [!boundary]- 概念边界
-> - **不等于学业成就（Academic Achievement）** 学习动机是内在的动力倾向与心理过程变量，学业成就则是标准化测试或课程成绩等外在产出指标；二者存在中等程度正相关，但高动机并不必然自发转化为高成就，仍受[[Learning Strategies|认知策略]]与教学质量调节。
+> - **不等于学业成就（Academic Achievement）** 学习动机是内在的动力倾向与心理过程变量，学业成就则是[[Standardized Tests|标准化测试]]或课程成绩等外在产出指标；二者存在中等程度正相关，但高动机并不必然自发转化为高成就，仍受[[Learning Strategies|认知策略]]与教学质量调节。
 > - **不等于学业自我效能感（Academic Self-Efficacy）** 自我效能感是个体对自己能否成功执行特定学业任务的信心判断，属于动机信念的关键输入构件之一，但不能涵盖追求学习目标的价值体验与情感投入。
 > - **不等于情境兴趣（Situational Interest）** 情境兴趣是由教学环境或任务新奇性诱发的一过性注意倾向，而学生学习动机涵盖更为稳定的个人兴趣、长远目标追求与自我调节意志。
 

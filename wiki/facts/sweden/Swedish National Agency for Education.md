@@ -13,9 +13,9 @@ subtype: organization
 region: sweden
 fact_region: "sweden"
 fact_kind: "organization"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: government-agency
 headquarters: 瑞典斯德哥尔摩索尔纳
@@ -29,6 +29,7 @@ tags:
   - theme/school-inspection
 related_concepts:
   - "[[Further Education]]"
+  - "[[Standardized Tests]]"
   - "[[Educational Decentralization]]"
   - "[[School Choice]]"
   - "[[School Inspection]]"
@@ -48,6 +49,7 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Independent Schools Initiative]]"
   - "[[Swedish Schools Inspectorate]]"
   - "[[Swedish Institute for Educational Research]]"
 related_arguments:
@@ -55,17 +57,17 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-11-02
+updated: 2026-12-18
 ---
 
 ---
 
 > [!claim] 核心定位
-> 瑞典国家教育局（Swedish National Agency for Education；瑞典语 Skolverket，常简称为 NAE）是瑞典中央政府主管全国学前教育、义务教育、高中教育及成人[[Further Education|继续教育]]的最高行政执行机关，直属瑞典教育部领导。该机构负责将议会与政府的教育立法转化为具体的国家课程大纲、学科目标方案与全国标准化测试，并通过编制国家教育统计指标与支持地方学校发展，在全国高度分散的自治办学格局中维系瑞典教育的等值性与基本质量底线。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 645–646)]]
+> 瑞典国家教育局（Swedish National Agency for Education；瑞典语 Skolverket，常简称为 NAE）是瑞典中央政府主管全国学前教育、义务教育、高中教育及成人[[Further Education|继续教育]]的最高行政执行机关，直属瑞典教育部领导。该机构负责将议会与政府的教育立法转化为具体的国家课程大纲、学科目标方案与全国[[Standardized Tests|标准化测试]]，并通过编制国家教育统计指标与支持地方学校发展，在全国高度分散的自治办学格局中维系瑞典教育的等值性与基本质量底线。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 645–646)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 创立于 1991 年。正值瑞典推行战后最彻底的[[Educational Decentralization|教育分权]]化与学校市场化（自由[[School Choice|择校]]与教育凭券）改革，中央撤销了原有高度集权的全国学校委员会（Skolöverstyrelsen），新设以目标管理与绩效评估为宗旨的 NAE。
-> - **总部地点 / 业务辐射** 总部设于瑞典斯德哥尔摩索尔纳（Solna），业务辐射全国 290 个市镇自治体公立学校及全境独立学校（Friskolor）。
+> - **总部地点 / 业务辐射** 总部设于瑞典斯德哥尔摩索尔纳（Solna），业务辐射全国 290 个市镇自治体公立学校及全境[[Independent Schools Initiative|独立学校]]（Friskolor）。
 > - **法人属性与经费基础** 中央官方公立全额拨款国家行政主管机关，年度经费全部来自瑞典中央政府财政预算安排。
 > - **核心宗旨与法定职责** 确保所有儿童与青少年享有平等的优质教育权利；起草并维护国家课程标准（Lgr11/Lgr22）、命制全国统考（Nationella prov）、实施教师专业资质注册以及监督国家教育改进规划。
 

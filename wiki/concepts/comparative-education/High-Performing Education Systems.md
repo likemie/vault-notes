@@ -10,7 +10,7 @@ aliases:
 summary: "国际大规模学业评估中名列前茅的教育系统总称。新自由主义全球治理常将其构建为可供跨国政策借用的最佳实践典范，通过将成功归因于教师资质与问责机制等去情境化输入要素，掩盖了深层制度传统与本土课堂教学规程的复杂性。"
 type: concept
 domain: "comparative-education"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Discourse]]"
   - "[[Policy Borrowing]]"
+  - "[[Standardized Tests]]"
   - "[[Academic Achievement]]"
   - "[[Emergence]]"
   - "[[Global Universities Rankings]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-17
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-12-14
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指代在国际测评联赛表中表现优异的学校教育系统，以及围绕其成功秘诀建构的政策[[Discourse|话语]]体系。
 > - **用途** 帮助研究者透视跨国[[Policy Borrowing|政策借用]]话语如何简化本土复杂的教育生态，揭示全球教育治理中的样板塑造机制。
-> - **边界** 限于国际标准化测试界定的[[Academic Achievement|学业成就]]维度，无法涵盖学校教育在社会整合、公民塑造与身心福祉等维度的多元产出。
+> - **边界** 限于国际[[Standardized Tests|标准化测试]]界定的[[Academic Achievement|学业成就]]维度，无法涵盖学校教育在社会整合、公民塑造与身心福祉等维度的多元产出。
 
 > [!citation-card] 卓越表现教育系统概念的缘起与流布
 > 卓越表现教育系统这一术语用于指代近年在PISA排行榜中名列前茅的教育系统。基于各轮PISA评估结果，这类系统被跨国机构与政策制定者奉为教育明星与改革典范，催生出大量试图解密其成功秘诀并向其他系统输出政策建议的文献。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 450)]]

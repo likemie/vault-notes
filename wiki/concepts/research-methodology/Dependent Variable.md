@@ -11,7 +11,7 @@ aliases:
 summary: "实验或量化研究中被观察和测量的结果变量，其变化被假定为自变量的操纵或选择所导致，是因果推断中的输出条件。"
 type: concept
 domain: "research-methodology"
-related_count: 43
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Evaluation Research]]"
   - "[[Positivism]]"
+  - "[[Standardized Tests]]"
 related_theories: []
 related_methods:
   - "[[Quantitative Research]]"
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-12
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -162,7 +163,7 @@ updated: 2026-12-17
 > > [!axis] 单一量化指标的测量便利性 vs 复杂教育结果的构念效度
 > > 争论大规模[[Evaluation Research|评价研究]]中是否应将标准测验分数直接等同于学习因[[Variable|变量]]。
 > >
-> > - **[[Positivism|实证主义]]量化进路** 追求跨研究可比性与[[Effect Size|效应量]]聚合，倾向于使用统一标准化测验分数作为因变量。
+> > - **[[Positivism|实证主义]]量化进路** 追求跨研究可比性与[[Effect Size|效应量]]聚合，倾向于使用统一[[Standardized Tests|标准化测验]]分数作为因变量。
 > > - **构念效度与批判学者** 指出标准化测验仅能捕捉浅层成就，将复杂的认知、情感与批判思维强行缩减为单一因变量，会引发严重的[[Construct|构念]]下溢与效度失真。[[Argument_Rømer_2018_EPT|(Rømer, 2018, pp. 6–7)]]
 >
 > > [!axis] 自变量与因变量的单向因果界定 vs 评价驱动下的反向定义

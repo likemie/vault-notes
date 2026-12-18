@@ -12,7 +12,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 21
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -30,14 +30,14 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Categorical Funding]]"
   - "[[Scientifically Based Research]]"
+  - "[[Standardized Tests]]"
+  - "[[Zone of Discretion]]"
   - "[[Alienation]]"
   - "[[Evidence Standards]]"
   - "[[Technical Rationality]]"
   - "[[Logic Model]]"
   - "[[Educational Decentralization]]"
-  - "[[Paradigm]]"
   - "[[Evidence-Based Education]]"
-  - "[[Positivism]]"
 related_theories: []
 related_methods:
   - "[[Randomised Controlled Trials]]"
@@ -47,16 +47,19 @@ related_facts:
   - "[[Every Student Succeeds Act]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[Adequate Yearly Progress]]"
-  - "[[Foundations for Evidence-Based Policymaking Act of 2018]]"
   - "[[United States Department of Education]]"
+  - "[[Comprehensive School Reform Program]]"
+  - "[[Foundations for Evidence-Based Policymaking Act of 2018]]"
   - "[[Institute of Education Sciences]]"
+  - "[[Gesamtschule]]"
 related_arguments:
   - "[[Argument_Serpell_2020_EducPsychol]]"
+  - "[[Argument_Slavin_2002_ER]]"
 related_persons: []
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -92,7 +95,7 @@ updated: 2026-12-07
 > [!dev-timeline] 母法演进与历次重大重新授权
 > - **1965** 约翰逊总统签署初等与中等教育法（ESEA, P.L. 89-10），确立第一条款等五大分编，建立联邦补偿性财政支持框架。
 > - **1968–1994** 经历多次定期重新授权（Reauthorization），陆续扩充第七条款（双语教育）及第九条款；1994 年克林顿政府签署《改善美国学校法案》（IASA），首次将基于标准的改革理念引入 ESEA。
-> - **2001–2002** 乔治·W·布什总统签署《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》（NCLB），使 ESEA 整体联邦拨款增加 18%（创当时最大单次增幅），并将“[[Scientifically Based Research\|基于科学的研究]]”（SBR）作为法定义务写入法条，推行年度全员标准化测试与“年级[[Adequate Yearly Progress|充分学业进展]]”（AYP）问责；2002 年[[United States Department of Education|美国教育部]]更新综合学校改革项目指引，收紧“经证明有效”（proven）与“综合性”（comprehensive）界定，但各州评审官员仍保留削弱或忽略研究依据的裁量空间。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–16)]]
+> - **2001–2002** 乔治·W·布什总统签署《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》（NCLB），使 ESEA 整体联邦拨款增加 18%（创当时最大单次增幅），并将“[[Scientifically Based Research\|基于科学的研究]]”（SBR）作为法定义务写入法条，推行年度全员[[Standardized Tests|标准化测试]]与“年级[[Adequate Yearly Progress|充分学业进展]]”（AYP）问责；2002 年[[United States Department of Education|美国教育部]]更新[[Comprehensive School Reform Program|综合学校改革项目]]指引，收紧“经证明有效”（proven）与“综合性”（comprehensive）界定，但各州评审官员仍保留削弱或忽略研究依据的[[Zone of Discretion|裁量空间]]。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–16)]]
 > - **2015** 巴拉克·奥巴马总统签署《[[Every Student Succeeds Act\|每一个学生成功法案]]》（ESSA），对 ESEA 实施第七次全面重新授权，吸取 NCLB 问责[[Alienation|异化]]教训，将评价自主权重新赋予各州，转向包含学术与学校环境的多重评估指标，并正式确立四级分级[[Evidence Standards\|证据标准]]。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 41)]]
 > - **2019** 特朗普总统签署《[[Foundations for Evidence-Based Policymaking Act of 2018\|2018年循证决策基础法案]]》，为跨部门安全调用和分析 ESEA 第一条款等国家级纵向教育行政微观数据确立全政府治理规范。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, pp. 42–43)]]
 
@@ -133,7 +136,7 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Slavin_2002_ER|Slavin (2002)]]：记载 2001 年 NCLB 重新授权使 ESEA 拨款增幅达 18%，并分析更新后的综合学校改革指引如何仍留有州级评审自由裁量空间（pp. 15–16）。
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]]：记载 2001 年 NCLB 重新授权使 ESEA 拨款增幅达 18%，并分析更新后的[[Gesamtschule|综合学校]]改革指引如何仍留有州级评审自由裁量空间（pp. 15–16）。
 > - [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]]：梳理 1965 年 ESEA 至 NCLB、ESSA 的联邦教育治理与证据标准演进，阐明重新授权周期作为政策时间系统节点对科研供给的意义（pp. 41–46）。
 
 ---

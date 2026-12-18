@@ -10,7 +10,7 @@ aliases:
 summary: "由历史文化过程积淀并持续演进的共享概念框架，在微观层面指文化成员用以解释、预测与指导学习及社会行动的原型图式（如东西方学习模型），在宏观跨国层面指世界社会理论所论述的普世化制度脚本（如国民经济发展、公民资产与国家可改进性信念）。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 54
+theory_related_count: 56
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -37,9 +37,11 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Institutional Mimesis]]"
   - "[[Self-Cultivation]]"
+  - "[[Standardized Tests]]"
   - "[[Lifelong Learning]]"
   - "[[International Education]]"
   - "[[Social Class]]"
+  - "[[Cultural Essentialism]]"
   - "[[Mimesis]]"
   - "[[New Public Management]]"
   - "[[Paradigm]]"
@@ -83,7 +85,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-22
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -172,7 +174,7 @@ updated: 2026-12-14
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---------|:---------------|:-----------------|:-----------------|
 > | **微观认知传统 ([[Argument_Li_2012_Cambridge\|Li, 2012]])** | 学习者如何理解学习的目的与卓越品质？（心智探索 vs 美德[[Self-Cultivation\|修身]]） | 学习相关的高频评价词汇、典型故事原型、家长表扬与批评话语。 | 出现高频“好奇、挑战、探究”支持心智模型；出现“刻苦、恒心、尊师、反省”支持美德模型；需排除应试压力带来的临时表层顺从。 |
-> | **宏观制度传统与跨国测评扩散 (Meyer et al., 1992, 1997; [[Argument_Munch_2014_TCR\|Münch, 2014]])** | 国家教育规划是否采纳普世世界文化模型与标准化测试指标？ | 宪法与教育法陈述、官方课程大纲中数理与人文课时分配比例、PISA 测试对齐政策。 | 全盘使用“[[Human Capital Theory\|人力资本]]”、“[[Lifelong Learning\|终身学习]]”、加码通用技能测试支持普世模型采纳；需同步核查实际财政配置与本土课程冲突。 |
+> | **宏观制度传统与跨国测评扩散 (Meyer et al., 1992, 1997; [[Argument_Munch_2014_TCR\|Münch, 2014]])** | 国家教育规划是否采纳普世世界文化模型与[[Standardized Tests\|标准化测试]]指标？ | 宪法与教育法陈述、官方课程大纲中数理与人文课时分配比例、PISA 测试对齐政策。 | 全盘使用“[[Human Capital Theory\|人力资本]]”、“[[Lifelong Learning\|终身学习]]”、加码通用技能测试支持普世模型采纳；需同步核查实际财政配置与本土课程冲突。 |
 > | **批判政治经济视角 ([[Argument_Olmos_Torres_2009_StateTheories\|Olmos & Torres, 2009]]; Wallerstein, 1974)** | 普世文化修辞下是否存在掩盖阶级分选与依附的机制？ | 公共财政在不同学段的支出比例、初中辍学率与中高等教育扩招增速对比。 | 若中高等教育激进扩张伴随大众初等教育高辍学与高文盲率，证明普世模型充当了维持[[Dual School System\|双轨学制]]的合法化面纱。 |
 > | **微观课堂民族志与制度混杂批判 (Anderson-Levitt, 2003; [[Argument_Munch_2014_TCR\|Münch, 2014]])** | 地方行动者在课堂实践中如何变通或因强行嫁接陷入体制混杂失调？ | 教师对标准化教学法的实际执行方式、早期分流轨道中的学制压缩与生源隔离数据。 | 出现日常教学与官方大纲脱节，或国际标准硬套于历史分流体制导致学制挤压与社会断裂，支持本土折射与制度混杂体判读。 |
 
@@ -192,7 +194,7 @@ updated: 2026-12-14
 > > 围绕文化模型共享性的讨论，聚焦于其是否模糊了社会内部不同阶层和群体的利益对抗。
 > >
 > > - **文化心理学者 ([[Argument_Li_2012_Cambridge\|Li, 2012]])** 认为文化模型在群体层面高度稳定且具有普遍可识别性，照亮了基本的文化导向。
-> > - **批判社会学学者** 批评强调共享性容易滑向文化本质主义，忽视了弱势群体对主流[[Hegemony|文化霸权]]的抵抗与颠覆。
+> > - **批判社会学学者** 批评强调共享性容易滑向[[Cultural Essentialism|文化本质主义]]，忽视了弱势群体对主流[[Hegemony|文化霸权]]的抵抗与颠覆。
 >
 > > [!axis] 普世理性文化模型 vs 依附性资本积累与双轨分选
 > > 争论世界范围内的教育扩张是普世文化理性的胜利，还是跨国资本积累在全球南方维系统治的工具。

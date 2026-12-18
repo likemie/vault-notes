@@ -11,7 +11,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 54
+fact_related_count: 55
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Reusability Paradox]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Critical Thinking]]"
+  - "[[Standardized Tests]]"
   - "[[External Validity]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Educational Brokerage Agency]]"
@@ -84,7 +85,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-23
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -189,7 +190,7 @@ updated: 2026-12-15
 > > 争论跨学科综合素养是否能够被传统循证测量工具精准测度。
 > >
 > > - **能力导向诉求** 《欧洲终身学习核心素养》倡导[[Critical Thinking\|批判性思维]]、[[Creativity\|创造力]]与公民素养等高阶能力。
-> > - **测量效度危机** 复杂能力的发展路径高度非线性，传统清算中心依赖的标准化测试难以捕捉其长远增值，导致素养改革在循证评价中面临指标矮化风险([[Argument_Pellegrini_2021_ECNUROE\|Pellegrini & Vivanet, 2021, pp. 39–41]])。
+> > - **测量效度危机** 复杂能力的发展路径高度非线性，传统清算中心依赖的[[Standardized Tests|标准化测试]]难以捕捉其长远增值，导致素养改革在循证评价中面临指标矮化风险([[Argument_Pellegrini_2021_ECNUROE\|Pellegrini & Vivanet, 2021, pp. 39–41]])。
 
 > [!warning] 欧洲证据生态的结构性局限
 > - **缺乏可持续跨国财政机制** EIPPEE 项目在欧盟官方资助结束后只能依靠志愿性维护，揭示出缺乏常设预算保障的跨国元网络难以维持高强度的深度研究产出。

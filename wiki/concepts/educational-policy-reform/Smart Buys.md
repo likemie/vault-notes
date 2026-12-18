@@ -9,7 +9,7 @@ aliases:
 summary: "由全球教育证据咨询小组（GEEAP）与世界银行、英国外交发展部、联合国儿童基金会及美国国际开发署联合提出的教育循证决策与援助投资分级框架；该框架依据因果实验证据与单位成本学习收益率，将全球教育干预措施划分为极佳投资、智能购买、前景良好但证据有限及不良投资四级采购矩阵，旨在资源约束情境下指导中低收入国家实现高性价比的教育干预选优；因其强烈的技术官僚理性倾向与去情境化偏颇，在比较教育学中引发广泛批判。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Heterogeneity]]"
   - "[[Scaling Up]]"
+  - "[[Standardized Tests]]"
   - "[[Dependent Variable]]"
 related_theories: []
 related_methods:
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-25
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -140,5 +141,5 @@ updated: 2026-12-08
 ---
 
 > [!critique] 外部批评
-> - **测量偏倚与短期效应局限** 批评指出，智能购买所依赖的实验干预多以短期标准化测验为单一[[Dependent Variable|因变量]]，严重忽略了社会情感素养、公民意识及长期批判思维等难以短期量化测量的教育目标。
+> - **测量偏倚与短期效应局限** 批评指出，智能购买所依赖的实验干预多以短期[[Standardized Tests|标准化测验]]为单一[[Dependent Variable|因变量]]，严重忽略了社会情感素养、公民意识及长期批判思维等难以短期量化测量的教育目标。
 > - **忽视体制内部经常性开支负担** 许多被评为高性价比的微观项目在实验期依赖外部资助团队维系运转，一旦移交由受援国常规财政承担，极易因行政能力不足而迅速失效。

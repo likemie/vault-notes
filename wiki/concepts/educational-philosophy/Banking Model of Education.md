@@ -10,7 +10,7 @@ aliases:
 summary: "保罗·弗莱雷提出的经典批判概念，指将学生客体化为被动接受知识存款之空容器的驯化性教育模式；在当代进一步拓展为批判生成式人工智能全流程代劳导致的数字储蓄式教育异化。"
 type: concept
 domain: "educational-philosophy"
-related_count: 54
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Instrumental Rationality]]"
   - "[[Learned Helplessness]]"
   - "[[Hypothesis]]"
+  - "[[Standardized Tests]]"
   - "[[Praxis]]"
   - "[[Rote Learning]]"
   - "[[Pragmatic Paradigm]]"
@@ -84,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-25
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ## 定义
@@ -156,7 +157,7 @@ updated: 2026-12-17
 本命题确立[[Critical Pedagogy|批判教育学]]对传统教学论的根本性反思，揭示知识传递背后的权力压迫逻辑。
 
 > [!concept-lens] 批判认识论与意识形态驯化
-> 聚焦自上而下的教材灌输与标准化测验如何剥夺学习者的反思实践（[[Praxis]]），维护统治阶级的[[Hegemony|文化霸权]]。
+> 聚焦自上而下的教材灌输与[[Standardized Tests|标准化测验]]如何剥夺学习者的反思实践（[[Praxis]]），维护统治阶级的[[Hegemony|文化霸权]]。
 
 > [!claim] [[Paulo Freire|Freire, P.]]
 > **知识施舍背后的权力支配与主体压制** 保罗·弗莱雷论证指出，储蓄式教育的本质是一种伪善的文化支配。当教育者假定自己拥有全部智慧而学生一无所知时，知识便沦为统治阶级维持现状的工具；真正的知识必须诞生于人们与世界的辩证互动之中，诞生于反思与行动的交织中。储蓄式教育切断了人与现实的鲜活联结，使受教育者在无尽的[[Rote Learning|死记硬背]]（[[Rote Learning]]）中退化为顺从既定秩序的工具人。引自 [[Argument_Partaken_2022_Springer|(Partaken, 2022, pp. 75–76)]]; [[Argument_Darwish_2009_Queens|(Darwish, 2009, pp. 5–9)]]

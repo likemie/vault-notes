@@ -9,7 +9,7 @@ aliases:
 summary: "由美国医学院协会（AAMC）开发的高利害医学院准入选拔考试，其关键模块批判性分析与推理技能（CARS）通过53道情境题全面测查申请者的文本批判理解、论据推理与跨情境推论能力。"
 type: instrument
 instrument_type: test
-instrument_related_count: 5
+instrument_related_count: 6
 instrument_related_level: 0
 instrument_related_stars: "☆"
 instrument_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ tags:
   - medical-admission
 related_concepts:
   - "[[Critical Thinking]]"
+  - "[[Standardized Tests]]"
   - "[[Predictive Validity]]"
 related_theories: []
 related_methods:
@@ -42,7 +43,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-10-16
+updated: 2026-12-18
 ---
 
 ---
@@ -77,7 +78,7 @@ updated: 2026-10-16
 >
 > | 研究 | 工具版本 | 样本与用途 | 测量属性 | 关键结果 |
 > |---|---|---|---|---|
-> | [[Argument_Bouckaert_2023_OECD\|Bouckaert (2023)]] | MCAT 2015 新版 CARS 模块 | [[OECD]] 报告综述高利害准入考试在测量跨学科高级思辨能力中的应用典范 | 专业入学标准化测验 | 证实 CARS 模块能极其有效地区分考生的批判性文本解释与论证推理潜能，展现出高度的学业[[Predictive Validity\|预测效度]] |
+> | [[Argument_Bouckaert_2023_OECD\|Bouckaert (2023)]] | MCAT 2015 新版 CARS 模块 | [[OECD]] 报告综述高利害准入考试在测量跨学科高级思辨能力中的应用典范 | 专业入学[[Standardized Tests\|标准化测验]] | 证实 CARS 模块能极其有效地区分考生的批判性文本解释与论证推理潜能，展现出高度的学业[[Predictive Validity\|预测效度]] |
 
 ---
 

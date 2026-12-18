@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 216
+fact_related_count: 219
 fact_related_level: 21
 fact_related_stars: "💎💎💎💎💎💎💎"
 fact_related_color: "#fecdd3"
@@ -125,9 +125,11 @@ related_concepts:
   - "[[Soft Power]]"
   - "[[Social Economy]]"
   - "[[Output-Oriented Governance]]"
+  - "[[Standardized Tests]]"
   - "[[Promissory Legitimacy]]"
   - "[[Topological Spatialisation]]"
   - "[[International Schools]]"
+  - "[[Transnational Accreditation]]"
 related_theories:
   - "[[Governing at a Distance]]"
   - "[[Human Capital Theory]]"
@@ -250,10 +252,11 @@ related_arguments:
   - "[[Argument_Cowen_2023_CE]]"
   - "[[Argument_Seddon_2023_CE]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch04]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 > [!claim] 核心定位
@@ -553,7 +556,7 @@ updated: 2026-12-15
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit07|Wang & Barabási (2021)]] — 援引 OECD 博士培养规模追踪数据，为量化识别全球科研劳动力市场供需失衡与学术职业瓶颈提供实证基准。
 > - [[Argument_Li_2025_HSSC|Li et al. (2025)]] — 考察 OECD 指标体系与[[Output-Oriented Governance|循证治理]]对主权国家建立国家级质量监测与督导评估机制的推动作用。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 剖析 OECD 与[[European Commission|欧盟委员会]]的跨机构共生机制，揭示比较指标如何成为赋权主权国家推行国内改革的准外部合法化权威。
-> - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 运用批判哲学透视 OECD 全景敞视式量化测评对存在性自由的剥夺，揭示其标准化测验与高阶反思思维的悖论。
+> - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 运用批判哲学透视 OECD 全景敞视式量化测评对存在性自由的剥夺，揭示其[[Standardized Tests|标准化测验]]与高阶反思思维的悖论。
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 在全球 654 个证据平台网络测绘中将 OECD 定位于中心群第 4 位，揭示多边机构主导全球证据生产的格局。
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 评析 OECD 知识动员与证据利用调查报告，批判其将系统性制度供给不足转嫁为公职人员个体能力赤字的倾向。
 > - [[Argument_King_2007_CE|King (2007)]] — 考证经合组织 DAC 1996 年巴黎会议闭门确立国际开发目标并将教育窄化为初等与性别两项指标的历史脉络。
@@ -566,4 +569,4 @@ updated: 2026-12-15
 > - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 评述 Maren Elfert (2023) 对 OECD 与 UNESCO 历史承诺演变的研究，指出两大国际机构背离学术比较教育传统上的人文主义与民主承诺，亟需比较教育学者的批判性分析与评估（p. 334）。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 结合 [[World Yearbook of Education|WYB]] 2006 与 2002 年哈萨克斯坦现场考察，揭示 OECD 通过指标与预期故事推进的[[Soft Power|软权力]]治理（pp. 444–447）。
 > - [[Argument_Bunnell_2019_Emerald_Ch04|Bunnell (2019, Ch. 4)]] — 指出 OECD 将 PISA 测评重心拓展至全球胜任力（2018）与创造性思维（2021）提升了国际课程的示范价值，进而催化发展中国家设立公立[[International Schools|国际学校]]（pp. 112–113）。
-> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 将经合组织 PISA（含 2018 年全球胜任力框架）定性为系统级象征性准跨国认证，剖析国家如何借其为公立教育体系背书（pp. 595, 601–605）。
+> - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 将经合组织 PISA（含 2018 年全球胜任力框架）定性为系统级象征性[[Transnational Accreditation|准跨国认证]]，剖析国家如何借其为公立教育体系背书（pp. 595, 601–605）。

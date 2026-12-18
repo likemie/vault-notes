@@ -8,7 +8,7 @@ aliases:
 summary: "以学校内部组织与教学差异解释学业成就的研究取向，在政策治理中将学校重塑为可量化干预的技术对象，并在全球教育转移中被学术重商主义包装为跨国咨询商品。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 64
+related_count: 65
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Variable]]"
   - "[[School Leadership]]"
+  - "[[Standardized Tests]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Transnational Education]]"
   - "[[Paradigm]]"
@@ -103,7 +104,7 @@ updated: 2026-12-18
 > **学校效能（School Effectiveness，或称学校效能研究，School Effectiveness Research, SER）** 是一种将学校内部的组织架构、管理风气、教学质量与领导力差异作为解释学生[[Academic Achievement|学业成就]]差异核心[[Variable|变量]]的实证与政策研究取向。在微观教育学维度，它致力于探究在控制学生家庭背景等输入变量后“学校造成的实际差异”；在宏观政治社会学与比较教育学维度，它构成了现代国家治理与跨国咨询资本将微观学校组织对象化、常模化并在全球市场中作为商品输出的通用社会技术。[[Argument_Ball_2008_SR|(Ball, 2008, pp. 662–665)]]；[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 342–344)]]
 
 > [!concept-lens] 概念透镜
-> - **关注焦点** 学校内部可调控管理变量（如[[School Leadership|学校领导]]、教学常规、期望管理、评估反馈）与标准化测验产出之间的函数关联。
+> - **关注焦点** 学校内部可调控管理变量（如[[School Leadership|学校领导]]、教学常规、期望管理、评估反馈）与[[Standardized Tests|标准化测验]]产出之间的函数关联。
 > - **制度功能** 从战后教育社会学的阶级与宏观不平等批判，转向为政府提供可操作、可审查、可排名的技术官僚问责规程。
 > - **跨国流动** 在高等教育财政紧缩与晚期现代[[Knowledge-Based Economy|知识经济]]中，效能研究成果被大学国际咨询部与[[Transnational Education|跨国教育]]资本打包为标准化的政策商品向全球兜售。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 342–344)]]
 

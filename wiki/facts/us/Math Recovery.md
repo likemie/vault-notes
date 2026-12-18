@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 12
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,9 @@ tags:
   - region/us
 related_concepts:
   - "[[Evidence Standards]]"
+  - "[[Standardized Tests]]"
+  - "[[Teacher Qualifications]]"
+  - "[[Learning Strategies]]"
   - "[[Response to Proven Instruction]]"
 related_theories:
   - "[[Radical Constructivism]]"
@@ -49,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -84,14 +87,14 @@ updated: 2026-11-11
 
 > [!dev-timeline] Math Recovery 发展历程
 > - **1995–2003 — 跨国理论转化与美国理事会创立** 赖特等学者专著出版后，美国数学教育学者将模式引入北美，建立系统化的专业研修认证体系。
-> - **2007–2013 — 范德堡大学大规模[[Randomised Controlled Trials\|随机对照试验]]** 史密斯、科布等学者（Smith et al., 2013）在多州 20 所公立小学开展严格的田野 RCT 评估，追踪证实干预对一年级学生标准化测验的显著因果增益。
+> - **2007–2013 — 范德堡大学大规模[[Randomised Controlled Trials\|随机对照试验]]** 史密斯、科布等学者（Smith et al., 2013）在多州 20 所公立小学开展严格的田野 RCT 评估，追踪证实干预对一年级学生[[Standardized Tests|标准化测验]]的显著因果增益。
 > - **2015–至今 — [[Every Student Succeeds Act\|ESSA]] 循证库收录与多层支持整合** 在斯莱文桑代克奖演说论著与 [[Evidence for ESSA]] 库中被正式确立为小学数学 Tier 3 专业教师辅导的典型实证案例。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 
 ---
 
 > [!actor-grid] 实施协同矩阵
 > - **理事会与培训中心（US Math Recovery Council）** 负责提供长达数十课时的专任教师执教资质培训与教学案例研讨。
-> - **一线专业师资（认证数学介入教师 Certified Teachers）** 具备专业教师资格，独立承担儿童临床评估、教案编制与每日 1:1 辅导。
+> - **一线专业师资（认证数学介入教师 Certified Teachers）** 具备专业[[Teacher Qualifications|教师资格]]，独立承担儿童临床评估、教案编制与每日 1:1 辅导。
 > - **校级领导与协调团队（小学校长与特教主管）** 协调每日课表保障 1:1 专属辅导时段，提供专属具身教具室。
 > - **目标受益儿童（小学一年级极端数学薄弱生）** 获得极度个性化的温和支持，彻底消除对数学的早期恐惧。
 
@@ -99,7 +102,7 @@ updated: 2026-11-11
 
 > [!finding-cards] 核心实证结论
 > - **稳健的标准化早期数学[[Effect Size\|效应量]]** 在史密斯等学者开展的严格多中心[[Randomised Controlled Trials\|随机对照试验]]中，接受辅导的一年级高危学生在标准化数学测验上取得了 1.24$ 的因果效应量，达 [[Every Student Succeeds Act\|ESSA]] Moderate 中等证据等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
-> - **认知策略质变优于机械答题速度** 质性临床评估与思维测试证实，学生在面对未见过的复杂数数情境时，依赖手指逐一数数的比例大幅下降，采用凑十与基准数心理表征的比例翻倍。
+> - **[[Learning Strategies|认知策略]]质变优于机械答题速度** 质性临床评估与思维测试证实，学生在面对未见过的复杂数数情境时，依赖手指逐一数数的比例大幅下降，采用凑十与基准数心理表征的比例翻倍。
 > - **实施成本与师资培训门槛高** 相比助教辅导方案，Math Recovery 要求教师接受长期研修且实施极高成本的 1:1 辅导，更适合作为 Tier 3 针对最严重学困儿童的精准兜底手段。
 
 > [!stat-cards]- 关键实证数据

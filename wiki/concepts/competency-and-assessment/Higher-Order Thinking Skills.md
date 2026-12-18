@@ -10,7 +10,7 @@ aliases:
 summary: "超越基础事实再认与机械程序算法的复杂心智加工能力，植根于布鲁姆认知目标分类学高阶层级并涵盖批判性思维、问题解决、元认知、协作与创造力"
 type: concept
 domain: "competency-and-assessment"
-related_count: 100
+related_count: 101
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -81,6 +81,7 @@ related_concepts:
   - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Task Structure]]"
   - "[[Scoring Rubrics]]"
+  - "[[Standardized Tests]]"
   - "[[Hybrid Pedagogy]]"
   - "[[Knowledge-Based Economy]]"
   - "[[AI Agent in Education]]"
@@ -129,7 +130,7 @@ related_arguments:
   - "[[Argument_Bouckaert_2023_OECD]]"
 status: active
 created: 2026-08-24
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -362,7 +363,7 @@ updated: 2026-12-12
 > - **[[Argument_Zhao_2025_JIntell|Zhao et al. (2025)]] · 干预措施** 真实[[Task Structure\|劣构任务]]驱动的 PBL 展现出最显著的高阶思维促学成效
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026, p. 9)]] · 结果变量（构念构成）** [[Likert Scale|李克特量表]]测度，激发探究与反思心向
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026, p. 10)]] · 结果变量（构念构成）** 开放性写作与[[Scoring Rubrics|评分量规]]测度，直接反映思维加工质量
-> - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026, p. 11)]] · 结果变量（构念构成）** 多项选择标准化测验测度，反映远端综合技能
+> - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026, p. 11)]] · 结果变量（构念构成）** 多项选择[[Standardized Tests|标准化测验]]测度，反映远端综合技能
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026, p. 12)]] · 结果变量（思维类型）** 生成性独创发散构想获益显著高于聚合逻辑
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026, p. 13)]] · 结果变量（思维类型）** 侧重逻辑批判与确定性推理
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026, p. 14)]] · 结果变量（干预形态）** 单一中心发散，认知负荷最低，促学效应最强

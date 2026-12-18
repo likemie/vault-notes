@@ -9,7 +9,7 @@ aliases:
 summary: "探讨学校制度在社会中所承担的多重规范性使命与功能维度的概念框架，涵盖经济与职业资格化、文化与规范社会化以及个体主体性发展，揭示以单一经济或测试指标窄化学校职能的还原论局限"
 type: concept
 domain: "educational-philosophy"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Knowledge Framework]]"
   - "[[Alienation]]"
   - "[[Commensuration]]"
+  - "[[Standardized Tests]]"
   - "[[Language Skills]]"
   - "[[Educational Meritocracy]]"
   - "[[Value-Based Education]]"
@@ -51,7 +52,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-11-18
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -120,7 +121,7 @@ updated: 2026-12-15
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **三维结构命题** | 资格化、社会化与主体化构成教育的完整规范体系 | 教育哲学与教育基础理论分析 | [[Argument_Biesta_2010_SPE\|Biesta (2010)]] |
-> | **目的窄化批判命题** | 跨国指标治理导致教育政策经济化并遮蔽公共使命 | 全球比较教育治理与标准化测验评估 | [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]] |
+> | **目的窄化批判命题** | 跨国指标治理导致教育政策经济化并遮蔽公共使命 | 全球比较教育治理与[[Standardized Tests\|标准化测验]]评估 | [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]] |
 
 ---
 

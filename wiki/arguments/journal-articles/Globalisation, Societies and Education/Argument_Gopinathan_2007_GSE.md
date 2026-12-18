@@ -48,6 +48,7 @@ related_concepts:
   - "[[Further Education]]"
   - "[[Ability-Driven Education]]"
   - "[[Higher-Order Thinking Skills]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Learning Organization]]"
   - "[[Technology Infusion]]"
   - "[[Class Size]]"
@@ -102,14 +103,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-17
-updated: 2026-12-14
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Gopinathan_2007_GSE"
 argument_key: "Argument_Gopinathan_2007_GSE"
 argument_display_title: "Globalisation, the Singapore developmental state and education policy: a thesis revisited"
 argument_kind: "journal-article"
-argument_related_count: 71
+argument_related_count: 72
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -312,7 +313,7 @@ issuing_organization: ""
 > [!feature] 思考型学校，学习型国家（TSLN）四大支柱与落地举措
 > - **全面对齐[[Desired Outcomes of Education|教育期望成果]]** 以教育期望成果（Desired Outcomes of Education, [[Department of Energy|DOE]]）为总体成效总纲，分学段细化全人素养指标。
 > - **批判与创造性思维** 削减各科统编大纲10%–20%内容，在各学科全面推行思维技能显性教授与课堂浸润式探究。
-> - **教育信息技术应用** 投入巨额专项国库预算，确保软硬件全面进校，将计算机辅助教学考核纳入教师职前必修。
+> - **教育信息技术应用** 投入巨额专项国库预算，确保软硬件全面进校，将[[Computer-Assisted Instruction|计算机辅助教学]]考核纳入教师职前必修。
 > - **强化国家国民教育** 应对全球化带来的公民归属感淡化风险，通过课堂内外历史国情体验强化新加坡作为共同家园的认同。
 > - **行政管理追求卓越** 推行[[School Excellence Model|学校卓越成就模型]]（SEM），重塑校长领导力研修，将学校建设为具备自我造血功能的[[Learning Organization|学习型组织]]。
 

@@ -9,9 +9,9 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[Baltimore County Public Schools]]"
 tags:
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Small Group Tuition]]"
   - "[[Formative Assessment]]"
   - "[[Learner Autonomy]]"
+  - "[[Standardized Tests]]"
   - "[[Student Attitude]]"
   - "[[Alienation]]"
   - "[[Inquiry-Based Learning]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-23
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -109,7 +110,7 @@ updated: 2026-12-13
 > [!indicators] 评价指标
 > - **投入指标** 面向教师、管理者与 STAT 教练的专业发展活动，以及通过 [[STAT Teacher Program Survey]] 测量的 STAT 教练可及性、跟进落实情况与培训形式帮助程度。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 115–116)]]
 > - **过程指标** 依托 [[Observation of Active Student Instruction in Schools of the 21st Century]] 收集的课堂环境、学生参与度、教学策略类型及设备使用程度评分，辅以学生与教师焦点小组及校长、教练访谈。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 116–117)]]
-> - **结果指标** 学校出勤率与停学率、各队列阅读与数学形成性及总结性基准测试表现，以及 3 年级及以上马里兰州 PARCC 标准化测验 ELA 与数学熟练率趋势。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 117–118)]]
+> - **结果指标** 学校出勤率与停学率、各队列阅读与数学形成性及总结性基准测试表现，以及 3 年级及以上马里兰州 PARCC [[Standardized Tests|标准化测验]] ELA 与数学熟练率趋势。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 117–118)]]
 
 > [!finding-cards] 效果与评价
 > - **师生与家长的稳定积极认可** 前四年评价结果跨年份与队列保持高度稳定；绝大多数校长与教师对项目持积极[[Student Attitude|态度]]，高度肯定 STAT 教练的专业支持及专业发展对学生中心教学与参与度的促进作用，家长与 STAT 教练亦普遍支持项目延续。

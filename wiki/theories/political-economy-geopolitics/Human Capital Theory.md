@@ -7,7 +7,7 @@ aliases:
 summary: "将教育与技能投资视为提升劳动生产率与驱动内生经济增长的核心生产性投资之经济学理论；二战后经舒尔茨与贝克尔奠定微观与宏观基础，在冷战地缘博弈中成为经合组织（OECD）推行人力规划与世界银行构建跨国放贷指标帝国的理论支柱；尼曼与马滕斯（2018）等实证揭示其在当代被转化为 PISA 量化硬事实以确立经合组织全球认知权威与软治理机制"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 137
+theory_related_count: 139
 theory_related_level: 13
 theory_related_stars: "💎💎💎💎⭐"
 theory_related_color: "#fef3c7"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Disciplina and Doctrina]]"
   - "[[Total Factor Productivity]]"
   - "[[Independent Variable]]"
+  - "[[Standardized Tests]]"
   - "[[Open Method of Coordination]]"
   - "[[Educational Decentralization]]"
   - "[[Learning by Doing]]"
@@ -163,10 +164,11 @@ related_arguments:
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Dustmann_2017_EconJ]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
 confidence: high
 status: completed
 created: 2026-09-08
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -249,7 +251,7 @@ updated: 2026-12-15
 > 1970 年代经济滞胀导致大量高校毕业生面临结构性失业与文凭贬值时，教育行政官员援引劳动力市场结构性摩擦与统计时滞模型为规划失灵辩护，成功抵御了公众对教育扩张政策的追责。
 
 > [!theory-proposition] 命题四｜跨国组织将人力资本理论重构为控制论规划、指标帝国与软治理硬事实
-> 经合组织在冷战初期将人力资本理论与控制论规划结合以抗衡苏联计划经济，并在 1990 年代转向知识经济与终身学习范式；世界银行则建立教育收益率数据库作为结构性调整与政策放贷的量化门槛（[[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al., 2024]]）。丹尼斯·尼曼（Dennis Niemann）与克斯汀·马滕斯（Kerstin Martens, 2018）进一步揭示，经合组织在当代通过跨国标准化测验（[[PISA]]）将人力资本范式编码为量化“硬事实”（Hard Facts），把教育过程简化为服务于知识经济生产率的个体核心素养；在缺乏法定强制管辖权的情形下，经合组织依托硬事实与跨国排名确立起全球教育评估的[[Cognitive Authority|认知权威]]，通过激活各国内部危机意识实施跨国软治理（[[Argument_Niemann_Martens_2018_GSP|Niemann & Martens, 2018, pp. 268–272]]）。帕西亚斯与鲁萨基斯（[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias & Roussakis, 2009]]）论证，欧盟委员会在《里斯本战略》中同样将人力资本理论升格为超国家治理支柱，把教育界定为对人力资本的“无形投资”，并通过[[Open Method of Coordination|开放协调法]]（OMC）建立基准比对与指标监控，把适应知识经济波动的责任全面转嫁至受教育个体，将学习者塑造成自负盈亏的人力资本自营者。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 482–484)]] 奈夫卡·亚历克夏杜与哈维尔·兰布拉（[[Argument_Alexiadou_Rambla_2023_EERJ|Alexiadou & Rambla, 2023]]）在分析面向 2030 年的[[European Education Area|欧洲教育区]]战略时进一步揭示，超国家人力资本治理展现出显著的制度惯性与连续性。从 2000 年里斯本战略、2009 年 [[Education and Training 2020|ET2020]] 框架至 2021 年欧洲教育区，[[EU|欧盟]]在基础技能、早期离校与高等教育比例等核心量化基准上保持了长达二十年的监控连续性；尽管委员会起草团队试图以社会包容与性别平等重新建构政策[[Discourse|话语]]，但受制于欧洲学期的宏观经济协调与欧洲社会基金资助要求，以就业力和人力资本积累为核心的规制逻辑依然是维系各方妥协的制度压舱石。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 855–857, 863–864)]]
+> 经合组织在冷战初期将人力资本理论与控制论规划结合以抗衡苏联计划经济，并在 1990 年代转向知识经济与终身学习范式；世界银行则建立教育收益率数据库作为结构性调整与政策放贷的量化门槛（[[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al., 2024]]）。丹尼斯·尼曼（Dennis Niemann）与克斯汀·马滕斯（Kerstin Martens, 2018）进一步揭示，经合组织在当代通过跨国[[Standardized Tests|标准化测验]]（[[PISA]]）将人力资本范式编码为量化“硬事实”（Hard Facts），把教育过程简化为服务于知识经济生产率的个体核心素养；在缺乏法定强制管辖权的情形下，经合组织依托硬事实与跨国排名确立起全球教育评估的[[Cognitive Authority|认知权威]]，通过激活各国内部危机意识实施跨国软治理（[[Argument_Niemann_Martens_2018_GSP|Niemann & Martens, 2018, pp. 268–272]]）。帕西亚斯与鲁萨基斯（[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias & Roussakis, 2009]]）论证，欧盟委员会在《里斯本战略》中同样将人力资本理论升格为超国家治理支柱，把教育界定为对人力资本的“无形投资”，并通过[[Open Method of Coordination|开放协调法]]（OMC）建立基准比对与指标监控，把适应知识经济波动的责任全面转嫁至受教育个体，将学习者塑造成自负盈亏的人力资本自营者。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 482–484)]] 奈夫卡·亚历克夏杜与哈维尔·兰布拉（[[Argument_Alexiadou_Rambla_2023_EERJ|Alexiadou & Rambla, 2023]]）在分析面向 2030 年的[[European Education Area|欧洲教育区]]战略时进一步揭示，超国家人力资本治理展现出显著的制度惯性与连续性。从 2000 年里斯本战略、2009 年 [[Education and Training 2020|ET2020]] 框架至 2021 年欧洲教育区，[[EU|欧盟]]在基础技能、早期离校与高等教育比例等核心量化基准上保持了长达二十年的监控连续性；尽管委员会起草团队试图以社会包容与性别平等重新建构政策[[Discourse|话语]]，但受制于欧洲学期的宏观经济协调与欧洲社会基金资助要求，以就业力和人力资本积累为核心的规制逻辑依然是维系各方妥协的制度压舱石。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 855–857, 863–864)]]
 
 > [!example|notitle]
 > 瑞士在 PISA 测评中总分位居前列，但细分数据显示约 20% 学生阅读素养仅处于最低等级，经合组织据此发布报告指出其存在严重的人力资本短板，成功打破瑞士各州长期的[[Educational Decentralization|教育分权]]自治壁垒，促使瑞士联邦政府采纳统一的国家教育标准（[[HarmoS]] 协约）。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, p. 276)]]

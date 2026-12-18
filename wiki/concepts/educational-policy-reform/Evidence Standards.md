@@ -9,7 +9,7 @@ aliases:
 summary: "指知识中介机构与证据门户用于规范、筛选和评定研究证据可信度与相关性的方法学准则、报告标准及功效主张判定体系，用于防范未获充分实证支持的结论误导政策与教学实践"
 type: concept
 domain: "educational-policy-reform"
-related_count: 94
+related_count: 98
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Appropriate Research]]"
   - "[[Publication Bias]]"
   - "[[Alienation]]"
+  - "[[Standardized Tests]]"
   - "[[Statistical Analysis Plan]]"
   - "[[Business as Usual]]"
   - "[[Counterfactual]]"
@@ -57,6 +58,7 @@ related_concepts:
   - "[[Access and Acceptance in Research]]"
   - "[[Professional Judgment]]"
   - "[[Bureaucracy]]"
+  - "[[Mathematics Intervention Programs]]"
   - "[[Cumulative Knowledge Base]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
@@ -99,6 +101,7 @@ related_facts:
   - "[[What Works Network]]"
   - "[[Early Intervention Foundation]]"
   - "[[Comprehensive School Reform Program]]"
+  - "[[Rural Education Action Program]]"
 related_arguments:
   - "[[Argument_Gough_2022_EvidenceOnEIPP]]"
   - "[[Argument_Pellegrini_2021_ECNUROE]]"
@@ -111,6 +114,7 @@ related_arguments:
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
   - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
   - "[[Argument_Burns_Schuller_2022_BrokerageAgencies]]"
 related_theories:
   - "[[Organizational Culture]]"
@@ -197,7 +201,7 @@ updated: 2026-12-18
 > - **解释偏差与跨情境生搬硬套** 将实验室或高度控制环境下的平均有效性，未加修正地强行外推到资源禀赋、[[Organizational Culture|组织文化]]完全不同的[[Heterogeneity|异质性]]学校情境。
 
 > [!feature] 循证改革分级证据架构与五大方法学硬约束（[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019, pp. 22–26]]）
-> - **高质量独立标准化测量** 强制采用第三方独立标准化测验，严禁开发者自编过度对齐测验（自编测验会导致[[Effect Size\|效应量]]虚高 50% 至 100%）。
+> - **高质量独立标准化测量** 强制采用第三方独立[[Standardized Tests|标准化测验]]，严禁开发者自编过度对齐测验（自编测验会导致[[Effect Size\|效应量]]虚高 50% 至 100%）。
 > - **干预实施周期刚性门槛** 明确干预评估周期至少达 12 周以上，杜绝两三周超短期受控实验对长期学业成效的虚假夸大。
 > - **独立第三方评估** 强制引入无商业利益关联的独立第三方评估团队，彻底切断开发者自评带来的实验者期望偏倚。
 > - **方案[[Preregistration\|预注册]]与分析计划锁定** 提前在权威平台公开试验方案并锁定[[Statistical Analysis Plan\|统计分析计划]]（SAP），遏制事后数据挖掘（p-hacking）。
@@ -397,7 +401,7 @@ updated: 2026-12-18
 > | [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022, p. 155)]] | 国际 15 个网络证据门户（5 个项目类、10 个策略类；Gough & White, 2018） | 跨门户方法学标准内容普查 | 各类门户采纳系统综述或 1–2 项单兵研究的比例 | 40.0%（6/15）采用系统综述；33.3%（5/15）且占项目类门户的 100%（5/5）仅依据 1–2 项研究 | — | 横断面门户样本调查，揭示项目类门户普遍存在低标准定性有效风险 |
 > | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019, pp. 22–26)]] | [[Evidence for ESSA]] 平台 K–12 阅读与数学干预研究库 | 依据 ESSA 法定四级标准与五大硬约束的系统筛查 | 符合 Tier 1–3 标准的原始研究筛选通过率 | 严苛方法学准入过滤掉 90% 以上低质研究 | — | 仅限 K–12 阅读与数学项目库，反映严格门槛对自编测验与短期研究的淘汰力度 |
 > | [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024, pp. 174–177)]] | 美国特大型城市学区三年 2.88 亿美元 [[Title I of the Elementary and Secondary Education Act\|Title I]] 联邦资金（129 项检索词） | 联邦资金逐笔审计与跨四大证据库综合比对 | ESSA 法定单项合格标准 vs 全量证据综合积极支持率 | 法定单项标准合规率达 95%–99%；全量证据综合积极或多半积极支持率骤降至 49%–58% | — | 单一特大型学区案例，揭示法定单项门槛与全量证据综合评价之间的断崖落差 |
-> | [[Argument_Xie_2021_ECNUROE\|Xie (2021)]] | 2010 年以来中美 K–12 教育技术数学干预项目（美国 6 项、中国大陆 6 项） | 依据 [[Evidence for ESSA]] 三级标准（强证据 / 中等证据 / 有前景）进行项目分级 | 达到 ESSA 强证据、中等证据与有前景等级的项目数量 | 美国 4 项强证据、2 项有前景；中国大陆仅 [[Rural Education Action Program\|REAP]] 1 项强证据，其余 5 项为中等证据 | — | 仅纳入 2010 年后评估项目；准实验因无法排除未测量特征偏差而不能获评强证据 |
+> | [[Argument_Xie_2021_ECNUROE\|Xie (2021)]] | 2010 年以来中美 K–12 教育技术[[Mathematics Intervention Programs\|数学干预项目]]（美国 6 项、中国大陆 6 项） | 依据 [[Evidence for ESSA]] 三级标准（强证据 / 中等证据 / 有前景）进行项目分级 | 达到 ESSA 强证据、中等证据与有前景等级的项目数量 | 美国 4 项强证据、2 项有前景；中国大陆仅 [[Rural Education Action Program\|REAP]] 1 项强证据，其余 5 项为中等证据 | — | 仅纳入 2010 年后评估项目；准实验因无法排除未测量特征偏差而不能获评强证据 |
 
 ---
 

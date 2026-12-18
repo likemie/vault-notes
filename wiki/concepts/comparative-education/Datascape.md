@@ -8,7 +8,7 @@ aliases:
 summary: "受阿帕杜莱全球文化流动理论启发形成的比较教育空间概念，指由跨界流动的教育数据与多重文化景观交织构成的兼具实体、想象、虚拟与情动维度的治理场域，用以剖析标准化测评、算法决策及主体的切身情感经验。"
 type: concept
 domain: "comparative-education"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Educational Space]]"
   - "[[Champ]]"
   - "[[Space of Flows]]"
+  - "[[Standardized Tests]]"
   - "[[Data Infrastructure]]"
   - "[[Datafication of Education]]"
   - "[[Time-Space Compression]]"
@@ -39,6 +40,7 @@ related_instruments: []
 related_persons:
   - "[[Bob Lingard]]"
 related_facts:
+  - "[[Inspired Group]]"
   - "[[Quacquarelli Symonds]]"
   - "[[UK Education Advisory Services]]"
   - "[[NAPLAN]]"
@@ -48,7 +50,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-10
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -58,13 +60,13 @@ updated: 2026-12-12
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向全球化与数字化条件下，由多尺度教育数据流动、算法技术、商业利益与情感体验交织而成的[[Space of Flows|流动空间]]格局。
-> - **用途** 帮助研究者跨越单一民族国家边界，追踪标准化测验、排名与预测算法如何在不同国家和次国家情境中改变教育实践与主体感受。
+> - **用途** 帮助研究者跨越单一民族国家边界，追踪[[Standardized Tests|标准化测验]]、排名与预测算法如何在不同国家和次国家情境中改变教育实践与主体感受。
 > - **边界** 侧重数据流动与多种文化景观交织产生的空间与情动体验，区别于仅关注技术载体的[[Data Infrastructure|数据基础设施]]或仅关注编码过程的[[Datafication of Education|教育数据化]]。
 
 > [!citation-card|notitle] 关键表述
 > 在二十一世纪前二十五年及全球大流行期间，技术的广泛使用导致了数据流动的普遍存在，并催生了受阿帕杜莱启发而被称为数据景观的日益显著的全球现象，在教育领域尤为如此。这类数据景观体现了随着技术基础设施日益先进而愈发流动和动态的[[Time-Space Compression|时空压缩]]，既可以是真实的、有形的、想象的，也可以是虚拟的、被感知的或情动性的空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 >
-> *In the first quarter of the twenty-first Century and in the midst of a global pandemic, the widespread use of technology has also led to the ubiquity of data flows and an increasing global phenomenon of what has been described, inspired by Appadurai, as 'datascapes' (Lingard 2021a), particularly in education. Such datascapes reflect a time and space compression that has become increasingly more fluid and dynamic as technological infrastructures have become more advanced. We would also argue such datascapes could be 'real', tangible, imagined (cf. Anderson 1983/2016), virtual, felt or 'affective' spaces (Beer 2016).*
+> *In the first quarter of the twenty-first Century and in the midst of a global pandemic, the widespread use of technology has also led to the ubiquity of data flows and an increasing global phenomenon of what has been described, [[Inspired Group|inspired]] by Appadurai, as 'datascapes' (Lingard 2021a), particularly in education. Such datascapes reflect a time and space compression that has become increasingly more fluid and dynamic as technological infrastructures have become more advanced. We would also argue such datascapes could be 'real', tangible, imagined (cf. Anderson 1983/2016), virtual, felt or 'affective' spaces (Beer 2016).*
 
 > [!boundary]- 概念边界
 > - 区别于 [[Datafication of Education|教育数据化]] — 教育数据化聚焦将[[Pedagogical Subject|教育主体]]与教学活动转化为可计算数字数据的过程；数据景观聚焦这些数据流在跨国与地方交汇后所形成的空间形态、文化想象与情动场域。

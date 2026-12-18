@@ -7,7 +7,7 @@ title: "Argument_Arnove_2009_WorldSystems"
 argument_key: "Argument_Arnove_2009_WorldSystems"
 argument_display_title: "World-systems analysis and comparative education in the age of globalization"
 argument_kind: "book-chapter"
-argument_related_count: 63
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[School Vouchers]]"
   - "[[School Choice]]"
   - "[[Academic Achievement]]"
+  - "[[Standardized Tests]]"
   - "[[New Managerialism]]"
   - "[[Virtual University]]"
   - "[[Discourse]]"
@@ -107,7 +108,7 @@ sources:
 part_of: "[[books/Cowen(Ed.)_2009_Springer/Cowen(Ed.)_2009_Springer|Cowen(Ed.)_2009_Springer]]"
 status: draft
 created: 2026-09-29
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 ---
 
@@ -219,7 +220,7 @@ updated: 2026-12-14
 
 > [!policy-context] 新自由主义教育改革的核心内容与政策组合
 > - **经济学理论渊源** 植根于古典自由主义经济学教条，主张充分发挥自由市场竞争、供求规律与比较优势的作用，大幅削减政府社会开支，取消行政管制并推行贸易[[Liberalization|自由化]]。
-> - **基础教育政策组合** 在中小学推行管理权力下放、学校私有化、[[School Vouchers|教育券]]与[[School Choice\|择校]]计划，并设立统一的[[Academic Achievement\|学业成就]]标准与基于标准化测验的严格绩效问责制度，使国家退缩为制定指标与评估结果的审计者。
+> - **基础教育政策组合** 在中小学推行管理权力下放、学校私有化、[[School Vouchers|教育券]]与[[School Choice\|择校]]计划，并设立统一的[[Academic Achievement\|学业成就]]标准与基于[[Standardized Tests|标准化测验]]的严格绩效问责制度，使国家退缩为制定指标与评估结果的审计者。
 > - **高等教育管理转型** 引入[[New Managerialism|新管理主义]]（New Managerialism），将市场的语言与运行逻辑直接套用于大学管理，将院系科研与教学改造成追求经济效益与市场排名的经营单位，并催生出依托跨国特许经营协议的[[Virtual University|虚拟大学]]。（pp.107, 112）
 
 新自由主义理念并非自发扩散，而是由占据优势地位的国际组织通过特定的[[Discourse|话语]]体系（如[[Cost-Benefit Analysis|成本效益分析]]与教育生产函数）制度化地强加给受援国（Carnoy & Rhoten, 2002; Heyneman, 2003）。

@@ -47,11 +47,13 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Harry S. Truman]]"
+  - "[[Larry Cuban]]"
   - "[[William H. Schmidt]]"
   - "[[G. Reid Lyon]]"
   - "[[Joseph Schumpeter]]"
   - "[[Patrick Shannon]]"
   - "[[Plato]]"
+  - "[[Nancy Frey]]"
 related_facts:
   - "[[Reading Excellence Act]]"
   - "[[International Reading Association]]"
@@ -63,6 +65,7 @@ related_facts:
   - "[[Open Court Reading]]"
   - "[[Business Roundtable]]"
   - "[[National Reading Panel]]"
+  - "[[Reading First]]"
   - "[[FairTest]]"
 related_arguments: []
 sources:
@@ -70,16 +73,16 @@ sources:
 part_of:
 status: draft
 created: 2026-09-24
-updated: 2026-11-11
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Edmondson_2005_EPAA"
 argument_key: "Argument_Edmondson_2005_EPAA"
 argument_display_title: "Policymaking in education: Understanding influences on the Reading Excellence Act"
 argument_kind: "journal-article"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 42
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Education Policy Analysis Archives"
 book_title: ""
@@ -110,7 +113,7 @@ issuing_organization: ""
 > | 理论流派 | 核心描述与理论渊源 | 在教育政策中的典型表现与局限 |
 > |:---|:---|:---|
 > | **[[Pluralism\|多元主义]]（Pluralism）** | 主张公共政策是社会各群体相互竞争与博弈的产物。不同群体向政府施加压力以争取有利政策；与戴维·[[Harry S. Truman\|杜鲁门]]（David Truman, 1971）和罗伯特·达尔（Robert Dahl, 1967）的研究相联系。 | 预设多元群体平等参与，但忽略了基层教师在面对国家立法机器时语言资本与政治资源的严重匮乏。 |
-> | **[[Elite Theory\|精英理论]]（Elite Theory）** | 主张政策由持有相似信念的小规模有影响力的领导集团制定。政策由权力精英（power elite）的偏好决定；与 C. 赖特·米尔斯（C. Wright Mills, 1956）、拉尔夫·米利班德（Ralph Miliband, 1969）以及戴维·亚克和拉里·古巴（Tyack & Cuban, 1995）的研究相关。 | 将政策视为少数政界与学术权威意志的单向投射，使普通教师和公众沦为被动执行者。 |
+> | **[[Elite Theory\|精英理论]]（Elite Theory）** | 主张政策由持有相似信念的小规模有影响力的领导集团制定。政策由权力精英（power elite）的偏好决定；与 C. 赖特·米尔斯（C. Wright Mills, 1956）、拉尔夫·米利班德（Ralph Miliband, 1969）以及戴维·亚克和[[Larry Cuban\|拉里·古巴]]（Tyack & Cuban, 1995）的研究相关。 | 将政策视为少数政界与学术权威意志的单向投射，使普通教师和公众沦为被动执行者。 |
 > | **[[Neocorporatism\|法团主义]]（Corporatism）** | 将政策制定解释为受利益集团影响的过程，这些利益集团成为决策和执行体系的有机组成部分，替政府管理社会；与菲利普·[[William H. Schmidt\|施密特]]（Philippe Schmitter, 1979）的研究联系最密。 | 大型专业组织通过闭门妥协换取立法成果，导致基层会员被代表和被出卖的信任断层。 |
 > | **[[Subgovernment Theory\|次政府理论]]（Subgovernments）** | 强调政府分支部门与利益集团密切协同制定政策，由国会议员、行政官僚机构与行业利益集团结成联盟，围绕专门领域垄断政策制定；源自休·赫克洛（Hugh Heclo, 1978）的铁三角模型。 | 形成高度封闭的专业知识与资源垄断，将纳税人公帑导向特定同盟企业，剥夺公众民主审议权。 |
 
@@ -306,9 +309,9 @@ issuing_organization: ""
 
 > [!pathways] 批判性多元主义的三维战略行动阵线
 > - **阵线一：深耕本土实践与行使合宪抵制权**
->   美国联邦宪法并未赋予联邦政府直接管理教育课程的权力，联邦政府通常只能以巨额财政补贴作为政策诱饵（Linn, 2003）。因此地方学区拥有完全合宪的权利拒绝附带不合理教学限制的资金。宾夕法尼亚州数个学区面对后续带有严苛拼读限制的联邦阅读优先（Reading First）资助，坚决选择不予申请，以保护本学区多年证明行之有效的多元读写课程，树立了地方自治与专业坚守的典范。
+>   美国联邦宪法并未赋予联邦政府直接管理教育课程的权力，联邦政府通常只能以巨额财政补贴作为政策诱饵（Linn, 2003）。因此地方学区拥有完全合宪的权利拒绝附带不合理教学限制的资金。宾夕法尼亚州数个学区面对后续带有严苛拼读限制的联邦[[Reading First|阅读优先]]（Reading First）资助，坚决选择不予申请，以保护本学区多年证明行之有效的多元读写课程，树立了地方自治与专业坚守的典范。
 > - **阵线二：走出专业孤岛与广泛社会大众结盟**
->   教育组织必须摆脱行业精英主义，放弃高层封闭密室谈判，主动走向更广泛的公共领域。专业协会应积极联合全国公平与公开测试中心（[[FairTest|National Center for Fair & Open Testing]], FairTest）、家长教师协会（Parent-Teacher Association, PTA）以及基层青年组织（例如东费城青年联合求变组织 Youth United for Change）。正如南希·弗雷泽（Nancy Fraser, 1997）与瓦尔特·帕克（Walter Parker, 2003）所指出的，健康的民主不能停留在消极容忍差异，而必须在社会各阶层的广泛团结中推进资源公正分配。
+>   教育组织必须摆脱行业精英主义，放弃高层封闭密室谈判，主动走向更广泛的公共领域。专业协会应积极联合全国公平与公开测试中心（[[FairTest|National Center for Fair & Open Testing]], FairTest）、家长教师协会（Parent-Teacher Association, PTA）以及基层青年组织（例如东费城青年联合求变组织 Youth United for Change）。正如[[Nancy Frey|南希·弗雷]]泽（Nancy Fraser, 1997）与瓦尔特·帕克（Walter Parker, 2003）所指出的，健康的民主不能停留在消极容忍差异，而必须在社会各阶层的广泛团结中推进资源公正分配。
 > - **阵线三：斩断利益链条并坚守学术伦理底线**
 >   学者必须正视自身的伦理裂痕。肯尼斯·古德曼（Kenneth Goodman, 1999）曾尖锐抨击部分阅读学者一方面在学术刊物上抨击联邦政策僵化霸道，另一方面却私下接受大型商业出版集团的丰厚报酬担任商业拼读教材编委或设计商业测试试题。这种双重角色不仅让学者丧失了公信力，而且实质上充当了次政府商业利益链条的合谋者。教育者唯有守住伦理底线，拒绝为商业教材背书或参与垄断测试命题，才能重建专业实践的公信力。
 

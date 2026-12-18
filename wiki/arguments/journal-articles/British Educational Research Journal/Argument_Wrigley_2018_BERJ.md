@@ -9,7 +9,7 @@ title: "Argument_Wrigley_2018_BERJ"
 argument_key: "Argument_Wrigley_2018_BERJ"
 argument_display_title: "The power of 'evidence': Reliable science or a set of blunt tools? British Educational Research Journal, 44(3), 359–376"
 argument_kind: "journal-article"
-argument_related_count: 55
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[School Autonomy]]"
   - "[[School Leadership]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Standardized Tests]]"
   - "[[Critique of Meta-analysis]]"
   - "[[Heterogeneity]]"
   - "[[Variable]]"
@@ -94,7 +95,7 @@ part_of: ""
 related_instruments: []
 status: draft
 created: 2026-05-01
-updated: 2026-12-14
+updated: 2026-12-18
 year: 2018
 doi: 10.1002/berj.3338
 citation_aliases:
@@ -198,7 +199,7 @@ citation_aliases:
 ### 论证步骤二：元分析与第二级（Level 2）异质性混淆
 
 > [!claim] [[Meta-analysis\|元分析]]通过技术标准强行聚合异质研究，造成“苹果与橘子”的混淆
-> 元分析根据有无对照组、有无标准化测试等纯技术指标筛选文献，缺乏理论构建标准。这种去情境化的数据叠加，将本质不同的教学实践混为一谈，计算出的平均效应量毫无意义，这构成了[[Critique of Meta-analysis\|元分析批判]]的关键论点。
+> 元分析根据有无对照组、有无[[Standardized Tests|标准化测试]]等纯技术指标筛选文献，缺乏理论构建标准。这种去情境化的数据叠加，将本质不同的教学实践混为一谈，计算出的平均效应量毫无意义，这构成了[[Critique of Meta-analysis\|元分析批判]]的关键论点。
 
 > [!critique-method] 统计炼金术与 [[Heterogeneity\|异质性]]抹除
 > 1. **苹果与橘子的炼金术**Feinstein (1995) 曾痛陈元分析是“21世纪的统计炼金术”，它将患者病情严重程度等关键 [[Variable\|变量]]剥离，把截然相反的实证结果强行合流，“将重要的不一致性埋入统计泥浆中”。

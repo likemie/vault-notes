@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Implementation Fidelity]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Multi-tiered Systems of Support]]"
+  - "[[Standardized Tests]]"
   - "[[Response to Proven Instruction]]"
   - "[[Response to Intervention]]"
 related_theories: []
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-14
+updated: 2026-12-18
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-11-14
 ---
 
 > [!finding-cards] 核心实证结论
-> - **稳健的标准化数学[[Effect Size|效应量]]** 在两项覆盖数十所学校的大样本整群[[Randomised Controlled Trials|随机对照试验]]中，接受 ROOTS 辅导的一年级学生在早期数学能力标准化测试（如 TEMA-3 测试）上取得了平均 $+0.24$ 的因果效应量，达 [[Every Student Succeeds Act|ESSA]] Strong 强证据等级。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, p. 28)]]
+> - **稳健的标准化数学[[Effect Size|效应量]]** 在两项覆盖数十所学校的大样本整群[[Randomised Controlled Trials|随机对照试验]]中，接受 ROOTS 辅导的一年级学生在早期数学能力[[Standardized Tests|标准化测试]]（如 TEMA-3 测试）上取得了平均 $+0.24$ 的因果效应量，达 [[Every Student Succeeds Act|ESSA]] Strong 强证据等级。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, p. 28)]]
 > - **显著缩减学前学业准备鸿沟** 评估数据显示，接受 ROOTS 干预的弱势学生在学年末的数感表现接近乃至达到了中产阶级同龄儿童的基线水平，展现出良好的补偿性效应。
 > - **助教[[Implementation Fidelity|实施保真度]]与成效高度正相关** [[Implementation and Process Evaluation|过程评估]]表明，助教只要严格遵循三步教学规程并保证每日练习频次，其授课所达到的学业增益与专任特教教师相当。
 

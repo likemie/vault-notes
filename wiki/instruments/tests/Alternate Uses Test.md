@@ -11,7 +11,7 @@ aliases:
 summary: "由 J. P. Guilford 于 1967 年开发的经典发散思维与创造力认知测评工具，要求被试在限定时间内为日常物品提出非常规、新颖且实用的用途，从流畅性、灵活性、原创性与精致性四个维度量化发散认知潜能。"
 type: instrument
 instrument_type: test
-instrument_related_count: 15
+instrument_related_count: 16
 instrument_related_level: 1
 instrument_related_stars: "⭐"
 instrument_related_color: "#dbeafe"
@@ -32,6 +32,7 @@ tags:
   - cognitive-assessment
 related_concepts:
   - "[[Divergent Thinking]]"
+  - "[[Standardized Tests]]"
   - "[[Creativity]]"
   - "[[Externalization]]"
   - "[[Problem Solving]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-02
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 （另类用途测验 / 非常规用途测验）
@@ -60,7 +61,7 @@ updated: 2026-12-12
 ---
 
 > [!instrument-profile] Alternate Uses Test（AUT）
-> - **工具类型** 认知[[Divergent Thinking\|发散思维]]标准化测验（Divergent Thinking Cognitive Test）。
+> - **工具类型** 认知[[Divergent Thinking\|发散思维]][[Standardized Tests|标准化测验]]（Divergent Thinking Cognitive Test）。
 > - **开发者与年份** J. P. Guilford (1967, 1978)。
 > - **测量目的** 测量个体打破思维定势、发散搜索远距离概念联想并生成新颖用途的认知能力，被视为[[Creativity\|创造力]]研究中最经典的金标准思维型（thinking-focused）客观测量工具。
 > - **实施方式** 纸笔或计算机施测；呈现常见日常物品（如砖块、回形针、报纸、轮胎），每个物品限定 2–3 分钟作答。

@@ -10,7 +10,7 @@ summary: "准实验设计的重要范式，通过在干预前后开展多次等�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 35
+method_related_count: 37
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -30,6 +30,8 @@ related_concepts:
   - "[[Causality]]"
   - "[[Epistemology]]"
   - "[[Postpositivism]]"
+  - "[[Standardized Tests]]"
+  - "[[Regression to the Mean]]"
   - "[[Order Effects]]"
   - "[[Hawthorne Effect]]"
   - "[[Dependent Variable]]"
@@ -67,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-25
-updated: 2026-10-29
+updated: 2026-12-18
 ---
 
 ---
@@ -99,7 +101,7 @@ updated: 2026-10-29
 
 > [!method-stack] 方法层级
 > - **设计变体** 单组间断时间序列（Single-Group ITS）、控制组间断时间序列（Comparative ITS, C-ITS）、相等时间样本轮换设计（Equivalent Time Samples）、多基线时间序列（Multiple Baseline ITS）。
-> - **数据采集** 历史档案行政数据库、等间隔标准化测验、高频出勤与纪律记录系统。
+> - **数据采集** 历史档案行政数据库、等间隔[[Standardized Tests|标准化测验]]、高频出勤与纪律记录系统。
 > - **计量分析技术** 分段[[Ordinary Least Squares\|普通最小二乘回归]]（OLS）、自回归积分滑动平均模型（ARIMA）、Cochrane-Orcutt / Prais-Winsten 广义自回归纠偏模型、Newey-West 异方差自相关稳健[[Standard Error\|标准误]]（HAC）。
 
 ---
@@ -117,7 +119,7 @@ updated: 2026-10-29
 > [!framework-table] 时间序列设计四大经典亚型对比（基于 Cohen et al., 2011; [[Argument_QiMei_2015_EducationalResearchMethods\|齐梅, 2015]]）
 > | 设计亚型 | 经典符号模型 | 核心机制与控制优势 | 主要效度威胁与防范 | 典型应用情境 |
 > |:---|:---:|:---|:---|:---|
-> | **单组间断时间序列<br>(Single-Group ITS)** | $O_1 O_2 O_3 O_4 \ \mathbf{X} \ O_5 O_6 O_7 O_8$ | 受试组成为自身对照；多次前测建立动态基线，有效控制成熟与均值回归 | 威胁：**共时历史事件（Co-occurring History）**；防范：查证同期外部政策 | 全校推行新晨读方案对阅读能力的演进影响 |
+> | **单组间断时间序列<br>(Single-Group ITS)** | $O_1 O_2 O_3 O_4 \ \mathbf{X} \ O_5 O_6 O_7 O_8$ | 受试组成为自身对照；多次前测建立动态基线，有效控制成熟与[[Regression to the Mean\|均值回归]] | 威胁：**共时历史事件（Co-occurring History）**；防范：查证同期外部政策 | 全校推行新晨读方案对阅读能力的演进影响 |
 > | **控制组间断时间序列<br>(Comparative ITS / C-ITS)** | $\frac{O_1 O_2 O_3 O_4 \ \mathbf{X} \ O_5 O_6 O_7 O_8}{O_1 O_2 O_3 O_4 \ \quad\quad \ O_5 O_6 O_7 O_8}$ | 增加平行非等对对照组时间序列；通过双序列差分彻底剥离外部共时历史事件 | 威胁：对照组与干预组的差异性历史事件；防范：选择平行性最优的对照学区 | 某州[[Gaokao\|高考]]改革试点与未改革邻州的历年追踪对比 |
 > | **相等时间样本设计<br>(Equivalent Time Samples)** | $X_1 O_1 \ X_0 O_2 \ X_1 O_3 \ X_0 O_4$ | 实验处理 $X_1$ 与常规控制 $X_0$ 在相等时间段交替出现（可采用 ABBA 轮换） | 威胁：**[[Order Effects\|练习效应]]与处理残留污染**；防范：设置充足的重置清洗期 | 两种短期互补课堂教学管理软件的交替测试 |
 > | **多基线跨情境时间序列<br>(Multiple Baseline ITS)** | $\begin{aligned} &O O O \ \mathbf{X} \ O O O O O \ &O O O O O \ \mathbf{X} \ O O O \end{aligned}$ | 在不同学校或班级分批次、阶梯式引入干预，通过交错介入点确证因果特异性 | 威胁：处理扩散与外溢效应；防范：物理隔离不同介入试点 | 区域分批次推进数字化教学平台的梯次因果检验 |

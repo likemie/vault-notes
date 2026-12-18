@@ -3,9 +3,9 @@ summary: "实践认识论分析（Practical Epistemological Analysis, PEA）由�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 29
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 30
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Rich and Thick Description]]"
   - "[[Academic Achievement]]"
   - "[[Reflexivity]]"
+  - "[[Standardized Tests]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Operationalization]]"
   - "[[Epistemic Practices]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-22
-updated: 2026-10-29
+updated: 2026-12-18
 ---
 
 ---
@@ -138,7 +139,7 @@ updated: 2026-10-29
 >   - 教师主导的纯讲授式大班教学（学生自发言语极少，难以捕捉裂隙与关联建构）；
 >   - 缺乏高质量录像与多模态[[Transcription in Qualitative Research\|转录]]条件的二手研究。
 > - **不适合使用** 
->   - 试图评估教学干预对全校学生标准化测试成绩的宏观平均[[Effect Size\|效应量]]；
+>   - 试图评估教学干预对全校学生[[Standardized Tests|标准化测试]]成绩的宏观平均[[Effect Size\|效应量]]；
 >   - 测量孤立个体心智中跨情境的抽象认知阶段。
 
 ---

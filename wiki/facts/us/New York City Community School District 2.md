@@ -9,9 +9,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: school-district
 headquarters: "New York City, United States"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Mentorship]]"
   - "[[Homework]]"
+  - "[[Standardized Tests]]"
   - "[[Formative Assessment]]"
   - "[[Academic Achievement]]"
   - "[[Instructional Core]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -95,7 +96,7 @@ updated: 2026-11-11
 
 > [!pathways] 业务运行机制
 > - **打破专业孤立** 通过强制跨校互访与结对研讨，破除传统公立学校教师关起门来各自为政的组织隔阂。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 489)]]
-> - **基于数据的精准诊断** 依托标准化测试与日常课堂[[Formative Assessment|形成性评价]]，精准识别落后学校的教学短板，由学区直接调配教练团队定向进驻支持。
+> - **基于数据的精准诊断** 依托[[Standardized Tests|标准化测试]]与日常课堂[[Formative Assessment|形成性评价]]，精准识别落后学校的教学短板，由学区直接调配教练团队定向进驻支持。
 > - **互惠问责规程** 学区在要求学校提升[[Academic Achievement|学业表现]]的同时，必须无条件提供相应的经费、替岗代课与专业发展资源保障。
 
 ---

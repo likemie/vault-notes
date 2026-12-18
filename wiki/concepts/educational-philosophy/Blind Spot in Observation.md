@@ -7,7 +7,7 @@ aliases:
 summary: "卢曼社会系统理论与二阶控制论的核心认识论概念，指任何观察活动都必然建立在某一特定的二元区分之上，观察者在运用该区分进行视见时无法同时看见该区分本身；二阶观察能够指认前者的盲点，但自身必然伴随新的盲点产生。"
 type: concept
 domain: "educational-philosophy"
-related_count: 21
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,10 +22,13 @@ related_concepts:
   - "[[Humility]]"
   - "[[Positivism]]"
   - "[[Reflexivity]]"
+  - "[[Student Attitude]]"
   - "[[Constructivist Paradigm]]"
   - "[[Visible Learning]]"
   - "[[Institutional Displacement]]"
   - "[[Electronic Design Automation]]"
+  - "[[Standardized Tests]]"
+  - "[[Habitus Hysteresis]]"
   - "[[Document]]"
 related_theories:
   - "[[Luhmann's Systems Theory]]"
@@ -44,7 +47,7 @@ related_methods:
 confidence: medium
 status: draft
 created: 2026-05-04
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 （观察盲点）
@@ -71,7 +74,7 @@ updated: 2026-11-11
 > |---|---|---|
 > | **核心提问** | “看到了什么？”（What is observed?） | “如何进行观看？使用了何种区分？”（How is it observed?） |
 > | **操作机制** | 直接运用特定区分指称世界中的对象（如：合格/不合格、有效/无效） | 将他人的观察活动及其所使用的区分作为观察客体 |
-> | **对盲点的态度** | 完全沉浸于被指称侧，对自身依赖的区分及其盲点毫无察觉 | 显性指认一阶观察者无法自见的区分基底与盲点边界 |
+> | **对盲点的[[Student Attitude\|态度]]** | 完全沉浸于被指称侧，对自身依赖的区分及其盲点毫无察觉 | 显性指认一阶观察者无法自见的区分基底与盲点边界 |
 > | **自身的[[Epistemology\|认识论]]状态** | 朴素实在论假定（将观察结果等同于客观世界本身） | [[Constructivist Paradigm\|建构主义]]建构自省（承认所有观察皆为主体建构） |
 > | **最终局限** | 陷入测量拜物教与单向度可见性迷思 | 二阶观察本身依然是一种观察，必然伴随自身的二阶盲点 |
 > | **教育研究典型代表** | 标准化测试、[[Visible Learning\|可见的学习]]效应量排名与绩效量化核算 | 对可见学习范式展开二阶反思的教育哲学批判（[[Argument_Larsen_2019_EducSci\|Larsen, 2019]]） |
@@ -126,7 +129,7 @@ updated: 2026-11-11
 > **实证眼球中心主义与教育遮蔽批判** 探讨教育评价中盲点遗忘的病理机制，揭示数据主义对教育多维存在的遮蔽。
 
 > [!claim] [[Argument_Larsen_2019_EducSci|Larsen (2019)]]
-> **可见学习[[Paradigm|范式]]的盲点遗忘与眼球中心主义模拟** [[Steen Nepper Larsen|斯滕·内珀·拉森]]（Steen Nepper Larsen）指出，以[[Visible Learning|可见的学习]]（VL）为代表的[[Positivism|实证主义]]评价范式，将教育完全窄化为可量化[[Effect Size|效应量]]与标准化测试分数，却遗忘了自身观察赖以建立的微观区分。强大的科学与政策跟从者深陷“看不见自己看不见之物”的双重盲区——既看不见被自身指标排除的师生肉身关系、无意识浸润、长期滞后效应与人格陶成，亦看不见自身指标体系的建构属性。这种范式将有限的数据拼凑为关于教育全貌的“超积极可见性意识形态”，制造出一场庞大的眼球中心主义模拟幻象。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, pp. 1, 4, 10)]]
+> **可见学习[[Paradigm|范式]]的盲点遗忘与眼球中心主义模拟** [[Steen Nepper Larsen|斯滕·内珀·拉森]]（Steen Nepper Larsen）指出，以[[Visible Learning|可见的学习]]（VL）为代表的[[Positivism|实证主义]]评价范式，将教育完全窄化为可量化[[Effect Size|效应量]]与[[Standardized Tests|标准化测试]]分数，却遗忘了自身观察赖以建立的微观区分。强大的科学与政策跟从者深陷“看不见自己看不见之物”的双重盲区——既看不见被自身指标排除的师生肉身关系、无意识浸润、长期[[Habitus Hysteresis|滞后效应]]与人格陶成，亦看不见自身指标体系的建构属性。这种范式将有限的数据拼凑为关于教育全貌的“超积极可见性意识形态”，制造出一场庞大的眼球中心主义模拟幻象。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, pp. 1, 4, 10)]]
 
 ---
 

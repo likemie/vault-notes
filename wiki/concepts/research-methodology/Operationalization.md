@@ -4,7 +4,7 @@ aliases: ["操作化", "operationalizing research", "研究操作化"]
 summary: "将一般研究目的逐层分解为具体、可回答的研究问题或可检验的假设的过程，是研究规划中从抽象到具体的关键步骤。"
 type: concept
 domain: "research-methodology"
-related_count: 64
+related_count: 65
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Education Export]]"
   - "[[Problematisation]]"
   - "[[Higher-Order Thinking Skills]]"
+  - "[[Standardized Tests]]"
   - "[[Research Cage]]"
   - "[[Class Size]]"
   - "[[Commensuration]]"
@@ -83,7 +84,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -225,7 +226,7 @@ updated: 2026-12-07
 > [!debates|notitle] 学术争议
 >
 > > [!axis] [[Construct|构念]]与经验测量的操作化断裂
-> > [[Argument_Rømer_2018_EPT|Rømer (2018, pp. 5–6)]] 揭示宏观实证综合中普遍存在操作化断裂危机：研究者在理论层面宣称探讨[[Higher-Order Thinking Skills|高阶思维]]、概念理解与自我调节等丰富构念，但在经验[[Meta-analysis|元分析]]的操作化落地中，往往退化为单一的表层标准化测验分数。这种理论构念与经验测量之间的断裂，导致实证证据构筑起脱离具身学校实践的[[Research Cage|封闭研究牢笼]]（research cage）。
+> > [[Argument_Rømer_2018_EPT|Rømer (2018, pp. 5–6)]] 揭示宏观实证综合中普遍存在操作化断裂危机：研究者在理论层面宣称探讨[[Higher-Order Thinking Skills|高阶思维]]、概念理解与自我调节等丰富构念，但在经验[[Meta-analysis|元分析]]的操作化落地中，往往退化为单一的表层[[Standardized Tests|标准化测验]]分数。这种理论构念与经验测量之间的断裂，导致实证证据构筑起脱离具身学校实践的[[Research Cage|封闭研究牢笼]]（research cage）。
 >
 > > [!axis] 去脉络化的碎片化操作化倾向
 > > [[Argument_Rømer_2018_EPT|Rømer (2018, pp. 4–5)]] 指出，为了迎合统计模型与[[Effect Size|效应量]]计算，复杂的制度化教育实体（如“学校”）常被拆解为经费、[[Class Size|班额]]、管理编制等零散参数进行操作化。这种还原主义操作化切断了教育活动与具体历史文化脉络的有机联系。

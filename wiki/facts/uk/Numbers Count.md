@@ -10,9 +10,9 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2007–至今"
 initiator_organization: "边山大学（Edge Hill University）/ 英国教育部（Department for Education）"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Evidence Standards]]"
   - "[[Document]]"
   - "[[Teacher Qualifications]]"
+  - "[[Standardized Tests]]"
   - "[[Business as Usual]]"
   - "[[Response to Proven Instruction]]"
 related_theories: []
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-11-11
 ---
 
 > [!finding-cards] 核心实证结论
-> - **卓越的全国标准化因果[[Effect Size\|效应量]]** 在约克大学主导的 [[Education Endowment Foundation\|EEF]] 独立整群[[Randomised Controlled Trials\|随机对照试验]]中，干预组学生在 Progress in Maths 等全国标准化测验上取得了平均 $+0.33$ 的因果效应量（相当于额外多获得约 7 个月的学业进步），达 [[Every Student Succeeds Act\|ESSA]] 强证据等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
+> - **卓越的全国标准化因果[[Effect Size\|效应量]]** 在约克大学主导的 [[Education Endowment Foundation\|EEF]] 独立整群[[Randomised Controlled Trials\|随机对照试验]]中，干预组学生在 Progress in Maths 等全国[[Standardized Tests|标准化测验]]上取得了平均 $+0.33$ 的因果效应量（相当于额外多获得约 7 个月的学业进步），达 [[Every Student Succeeds Act\|ESSA]] 强证据等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 > - **对绝对极度学困生的强力拉动** 评估显示，处于后 5% 的学生中有超过 70% 在完成 12 周干预后成功追平该年龄段的国家平均数学水平。
 > - **成本与师资门槛争议** 尽管成效卓著，但因每位专职辅导教师每年仅能深度辅导约 12–16 名儿童，生均成本高达约 1,300–1,800 英镑，促使后续学界与决策层探索如 [[Catch Up Numeracy]] 等依托非专业教学助教的平价替代方案。
 

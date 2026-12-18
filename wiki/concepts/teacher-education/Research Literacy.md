@@ -6,9 +6,9 @@ aliases:
 summary: "指专业从业者（教师与公职决策者）以维护专业实践完整性与批判思维的方式理解、审视与整合多元方法论研究的能力与德性；不仅是在有效性与适切性之间进行专业判断的中介素养，更是抵御后真相算法操纵、捍卫作为基本民主权利的科学素养的制度基石"
 type: concept
 domain: "teacher-education"
-related_count: 66
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - field/teacher-education
@@ -52,6 +52,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[School Enquiry Cycle]]"
   - "[[Paradigm]]"
+  - "[[Standardized Tests]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Educational Brokerage Agency]]"
 related_methods:
@@ -72,6 +73,7 @@ related_arguments:
   - "[[Argument_Kazanci_Tinmaz_Sezgin_2023_SO]]"
   - "[[Argument_Brown_2017_EducRes]]"
   - "[[Argument_Kelly_2025_ROE]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
 related_instruments:
   - "[[PRISMA]]"
   - "[[Research Literacy Scale for Teachers]]"
@@ -88,10 +90,12 @@ related_facts:
   - "[[General Teaching Council for Scotland]]"
   - "[[OECD]]"
   - "[[Zhongkao]]"
+  - "[[Education Endowment Foundation]]"
+  - "[[ResearchED]]"
 confidence: high
 status: active
 created: 2026-08-25
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -271,7 +275,7 @@ updated: 2026-12-07
 > [!debates] 学术争议
 >
 > > [!axis] 个体技能测度 vs 专业德性与[[Knowledge Integration\|知识整合]]
-> > 传统实证研究往往将研究素养简化为可通过标准化测试或培训提升的个体技能，并将其作为诊断教师能力缺陷的指标；批判学者与 [[Quality Use of Research Evidence Framework\|QURE]] 框架则主张研究素养是一种实践德性与个体使能，必须置于学校生态与知识整合中考量。
+> > 传统实证研究往往将研究素养简化为可通过[[Standardized Tests|标准化测试]]或培训提升的个体技能，并将其作为诊断教师能力缺陷的指标；批判学者与 [[Quality Use of Research Evidence Framework\|QURE]] 框架则主张研究素养是一种实践德性与个体使能，必须置于学校生态与知识整合[[Zhongkao|中考]]量。
 > >
 > > - **Williams and Coles (2007); Brown and Zhang (2016)** 侧重测量个体教师的信息素养与研究态度。
 > > - **[[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|Kazancı Tınmaz & Sezgin (2023)]]** 主张将意识、态度、知觉技能与外显使用统整建模，通过[[Theory of Planned Behavior\|计划行为理论]]解释态度向行为转化的知觉控制中介机制。
@@ -279,7 +283,7 @@ updated: 2026-12-07
 > > - **[[Argument_Rickinson_2022_EducRes\|Rickinson, Cirkony, et al. (2022)]]** 强调研究素养必须从孤立技能转向支撑适切证据与深思熟虑参与双核融合的个体使能构件，并与组织领导力和反思文化深度互构。
 > > - **[[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]]** 强调若脱离组织与系统的可持续结构与信任机制，单靠提升个体研究素养无法促成深度[[Research Utilization\|研究使用]]。
 > > - **[[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]]** 指出若将研究素养的培养局限于一线教师，而忽视掌握顶层资源的公职政策制定者，极易造成政策层面的“系统性脱责”；公职人员若缺乏批判素养，易使国家问责与科研拨款沦为商业利益俘获的工具。
-> > - **[[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]]** 批判教育捐赠基金会（EEF）与 ResearchED 以“研究素养”为名推广处方化、单维度证据观，主张真正的研究素养应包含聚焦观察、提出假设、反思数据与澄清教育目的及概念（pp. 123–124）。
+> > - **[[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]]** 批判[[Education Endowment Foundation|教育捐赠基金会]]（EEF）与 [[ResearchED]] 以“研究素养”为名推广处方化、单维度证据观，主张真正的研究素养应包含聚焦观察、提出假设、反思数据与澄清教育目的及概念（pp. 123–124）。
 
 ---
 

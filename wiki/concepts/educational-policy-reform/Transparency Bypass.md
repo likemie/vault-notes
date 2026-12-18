@@ -8,7 +8,7 @@ aliases:
 summary: "教育治理与政策工具分析概念，指在中央或国家政府明确暂停、废除或拒绝编制公立学校表现排行榜之后，地方市政当局、大众传媒或市场倡导型智库利用公共行政透明度法案与信息公开规章合法调取原始评估数据，并在体制外自主编制和发布非官方学校排位表，使市场竞争与声誉问责得以变相存续的制度溢出机制。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Test-Based Accountability]]"
   - "[[Differentiated Instruction]]"
   - "[[National Large-Scale Assessments]]"
+  - "[[Standardized Tests]]"
   - "[[Alienation]]"
   - "[[Quasi-market]]"
   - "[[Analytical Stance]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -78,7 +79,7 @@ updated: 2026-11-15
 
 > [!feature] 核心要素
 > - **中央政策的去市场化禁令** 国家教育主管部门在政治博弈或社会抗议下，正式宣布不发布、叫停或废除官方学校排行榜，致力于将评估局限于校本诊断支持。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 254–255, 258)]]
-> - **全系统底层数据资产的存在** [[National Large-Scale Assessments|国家大规模评估]]体系已常态化运行，持续累积覆盖各校的大样本或全员标准化测试数据集。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]
+> - **全系统底层数据资产的存在** [[National Large-Scale Assessments|国家大规模评估]]体系已常态化运行，持续累积覆盖各校的大样本或全员[[Standardized Tests|标准化测试]]数据集。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]
 > - **普遍性行政透明度法规作为法律通道** 行动者援引公共行政信息公开法案（如丹麦 2002 年《透明度法案》）申请披露原始数据，使教育行政机关难以依法予以拒绝。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]
 > - **第三方加工者与传媒扩散网络** 市场化导向智库（如加拿大[[Fraser Institute|弗雷泽研究所]]）或商业报刊介入重构数据，编制通俗简明的星级排位表，经由大众传播渠道引发公众[[School Choice|择校]]关注。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]
 

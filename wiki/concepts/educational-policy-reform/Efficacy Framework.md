@@ -8,10 +8,10 @@ aliases:
 summary: "由跨国教育出版巨头培生集团在首席教育顾问 Michael Barber 主导下推出的全球商业产品审计体系，要求所有产品附带量化学习成效证据，被批判教育社会学揭示为跨国资本垄断公共采购标准、构建循证话语门槛的核心治理工具。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/educational-policy-reform
   - theme/evidence-based-education
@@ -50,19 +50,21 @@ related_persons:
   - "[[Stephen Ball]]"
   - "[[John O'Neill]]"
 related_facts:
+  - "[[Pearson Inc]]"
   - "[[What Works Clearinghouse]]"
   - "[[Education Endowment Foundation]]"
+  - "[[McKinsey & Company]]"
 related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
 status: active
 created: '2026-10-16'
-updated: 2026-12-05
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Efficacy Framework
-> **实效性框架（Efficacy Framework）** 指[[Transnational Education|跨国教育]]公司对自身研发与销售的教育产品（包括教材、自适应软件、测验工具与教师研训方案）建立的内部因果影响审计与认证机制，要求所有商业产品必须出具提升学生学习成效（[[Learning Outcomes]]）的可测量实证依据。该框架于 2013 年由培生集团（Pearson plc）在首席教育顾问[[Michael Barber|迈克尔·巴伯]]爵士（Sir [[Michael Barber]]）主导下创设，在政策社会学中被界定为跨国资本将循证理念工具化、垄断公共教育采购标准并构建排他性准入门槛的[[Discourse|话语]]治理工具。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 11, 77–81)]]
+> **实效性框架（Efficacy Framework）** 指[[Transnational Education|跨国教育]]公司对自身研发与销售的教育产品（包括教材、自适应软件、测验工具与教师研训方案）建立的内部因果影响审计与认证机制，要求所有商业产品必须出具提升学生学习成效（[[Learning Outcomes]]）的可测量实证依据。该框架于 2013 年由[[Pearson Inc|培生集团]]（Pearson plc）在首席教育顾问[[Michael Barber|迈克尔·巴伯]]爵士（Sir [[Michael Barber]]）主导下创设，在政策社会学中被界定为跨国资本将循证理念工具化、垄断公共教育采购标准并构建排他性准入门槛的[[Discourse|话语]]治理工具。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 11, 77–81)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向跨国教育商业公司内部建立的标准化学习产出因果审计机制与质量声誉建构流程。
@@ -146,7 +148,7 @@ updated: 2026-12-05
 ---
 
 > [!dev-timeline] 概念演变
-> - **2007 年 — 交付学管理逻辑形成** [[Michael Barber|迈克尔·巴伯]]通过麦肯锡咨询报告确立目标驱动的绩效交付框架，主张用因果数据监控公共系统改进。
+> - **2007 年 — 交付学管理逻辑形成** [[Michael Barber|迈克尔·巴伯]]通过[[McKinsey & Company|麦肯锡]]咨询报告确立目标驱动的绩效交付框架，主张用因果数据监控公共系统改进。
 > - **2013 年 — 培生集团官方推行实效性框架** 培生成立全球实效性审计委员会，做出到 2018 年所有产品必须通过实效审计的战略承诺。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 77)]]
 > - **2014–2016 年 — 批判政策社会学实证解构** [[John O'Neill|约翰·奥尼尔]]与[[Stephen Ball|斯蒂芬·鲍尔]]等学者揭示其作为跨国商业准入门槛与廉价私立教育（PALF）游说工具的制度本质。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 78–81)]]
 

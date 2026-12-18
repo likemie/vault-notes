@@ -7,7 +7,7 @@ aliases:
 summary: "比较教育政策社会学与新制度主义世界社会理论视阈下的宏观分析构念，指二战后在理性主义世界文化扩散下形成的将大规模标准化能力测验视为主权国家现代性与教育质量合法性先验标尺的跨国规范秩序。该文化以实证主义与方法论个体主义为本体论假定，崇尚学术技能竞争与新自由主义绩效问责；通过将参与跨国测评建构为国家现代化的仪式性义务，反向确立了 PISA 等跨国工具的规训合法性，并诱发了国家宏观政策修辞与学校日常实践之间深刻的制度脱节（Decoupling）。"
 type: concept
 domain: "comparative-education"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Methodological Individualism]]"
   - "[[School Effectiveness]]"
+  - "[[Standardized Tests]]"
   - "[[Scientism]]"
   - "[[Habitus]]"
   - "[[Discourse]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-27
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -94,7 +95,7 @@ updated: 2026-12-14
 ---
 
 > [!feature] 全球考试文化的三大支柱（Smith, 2016；[[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等, 2021]]）
-> - **核心[[Ontology|本体论假设]]（Ontological Assumptions）** 信奉[[Positivism|实证主义]]与[[Methodological Individualism|方法论个体主义]]。假定复杂的学生素养与[[School Effectiveness|学校效能]]均可还原为脱离本土文化情境的通用心理测量指标，假定个体在标准化测试中的表现能够完全映射国家未来的[[Human Capital Theory|人力资本]]储量。
+> - **核心[[Ontology|本体论假设]]（Ontological Assumptions）** 信奉[[Positivism|实证主义]]与[[Methodological Individualism|方法论个体主义]]。假定复杂的学生素养与[[School Effectiveness|学校效能]]均可还原为脱离本土文化情境的通用心理测量指标，假定个体在[[Standardized Tests|标准化测试]]中的表现能够完全映射国家未来的[[Human Capital Theory|人力资本]]储量。
 > - **价值规范体系（Normative Values）** 将教育界定为基本人权与经济繁荣的核心动能，崇尚学术认知能力，狂热信奉量化[[Scientism|科学主义]]与新自由主义管理哲学；强调以产出绩效为锚点、推行放权与问责并行的现代治理秩序。
 > - **制度化实践模式（Institutionalized Practices）** 将高利害标准化测试确立为主权国家公共政策工具箱中的默认必需项。国家教育行政部门将参与跨国测评视为展示“负责任的现代国家”形象的先决仪式。
 

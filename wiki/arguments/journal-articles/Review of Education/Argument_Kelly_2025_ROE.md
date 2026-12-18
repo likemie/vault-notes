@@ -58,6 +58,7 @@ related_concepts:
   - "[[Teaching Assistant]]"
   - "[[Reflexivity]]"
   - "[[Visible Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Professional Judgment]]"
   - "[[Bureaucracy]]"
 related_theories: []
@@ -92,14 +93,14 @@ sources:
 part_of:
 status: draft
 created: 2026-09-18
-updated: 2026-12-15
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kelly_2025_ROE"
 argument_key: "Argument_Kelly_2025_ROE"
 argument_display_title: "Comparing school leaders' experiences of research use in England, Scotland and Germany"
 argument_kind: "journal-article"
-argument_related_count: 60
+argument_related_count: 61
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -278,7 +279,7 @@ issuing_organization: ""
 宏观问责与中介包装共同推动了[[Research Utilization|证据使用]]在微观场域中的功能异化。
 
 > [!chain-link] 治理机制异化[[Research Utilization\|证据使用]]的逻辑推导链
-> - **前提：高利害市场竞争与督导问责** 学校生源与财政拨款与标准化测验和督导评级直接绑定，校长处于极高职业不安全感中。
+> - **前提：高利害市场竞争与督导问责** 学校生源与财政拨款与[[Standardized Tests|标准化测验]]和督导评级直接绑定，校长处于极高职业不安全感中。
 > - **中介：交互专长资本化与工具包神圣化** 商业与慈善中介将医学化研究包装为标准工具包，官方督导将其确立为理性决策的考核范式。
 > - **机制：专业反思让位于防御性依从** 校长无暇深究研究方法缺陷，被迫购买号称基于研究的现成方案，用以抵御督导质疑并展示专业区隔。
 > - **结论：证据沦为维持合法性的表演性修辞** 研究使用脱离教学真实改进，转变为巩固专业地位与规避治理惩罚的话语屏障。

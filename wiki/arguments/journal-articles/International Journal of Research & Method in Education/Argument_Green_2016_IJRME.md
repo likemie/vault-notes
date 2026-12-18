@@ -42,6 +42,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Literature Search]]"
   - "[[Publication Bias]]"
+  - "[[Gray Literature]]"
   - "[[Deliberate Practice]]"
   - "[[Abstract]]"
   - "[[Research Question]]"
@@ -84,14 +85,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-08
-updated: 2026-12-15
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Green_2016_IJRME"
 argument_key: "Argument_Green_2016_IJRME"
 argument_display_title: "Beyond synthesis: Augmenting systematic review procedures with practical principles to optimise impact and uptake in educational policy and practice"
 argument_kind: "journal-article"
-argument_related_count: 52
+argument_related_count: 53
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -277,7 +278,7 @@ issuing_organization: ""
 > | 证据所处状态 | 证据流失原因 | 优化证据获取与保留的策略 |
 > |--------------|--------------|--------------------------|
 > | **本应存在的证据** | 发表偏倚 | 估计并建模评估发表偏倚的潜在影响 |
-> | **实际存在的证据** | 检索策略遗漏研究 | 扩展数据库与灰色文献检索（含手工检索及纳入研究的引文追踪）；与信息专家协作完善检索式；先期开展范围综述核查已知文献是否命中 |
+> | **实际存在的证据** | 检索策略遗漏研究 | 扩展数据库与[[Gray Literature\|灰色文献]]检索（含手工检索及纳入研究的引文追踪）；与信息专家协作完善检索式；先期开展范围综述核查已知文献是否命中 |
 > | **检索命中的证据** | 误筛剔除；纳入标准过严导致排除 | 制定纳入排除标准时咨询利益相关者；在范围综述之后、正式综述之前确定最终标准并评估其对潜在影响的作用；实行双人筛选与团队充分讨论共识 |
 > | **拟纳入综述的证据** | 原始研究未报告所需数据；原始研究未通过质量评估 | 尽可能联系原始研究团队补充数据；审慎审视质量评估标准的主观性 |
 > | **综述实际使用的证据** | 数据提取失误 | 实行双人独立数据提取，团队充分研讨提取口径以达成共识 |

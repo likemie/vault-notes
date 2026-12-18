@@ -9,7 +9,7 @@ summary: "不操纵自变量而以量化资料分析变量共变、预测模式�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 83
+method_related_count: 85
 method_related_level: 8
 method_related_stars: "💎💎⭐⭐"
 method_related_color: "#dcfce7"
@@ -27,11 +27,13 @@ related_concepts:
   - "[[Socioeconomic Status]]"
   - "[[Academic Achievement]]"
   - "[[Unit of Analysis]]"
+  - "[[Natural Education]]"
   - "[[Counterfactual]]"
   - "[[Causality]]"
   - "[[Epistemology]]"
   - "[[Positivism]]"
   - "[[Postpositivism]]"
+  - "[[Standardized Tests]]"
   - "[[External Validity]]"
   - "[[Ecological Validity]]"
   - "[[Internal Validity]]"
@@ -113,7 +115,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -128,7 +130,7 @@ updated: 2026-12-07
 > - **输出形式** [[Pearson Product-Moment Correlation\|皮尔逊相关]]系数（$r$）、斯皮尔曼等级相关系数（$\rho$）、[[Multiple Regression\|多元回归]]系数（$\beta$）、判定系数（$R^2$）、路径系数、结构方程模型（Structural Equation Modeling, [[Causal Modeling\|SEM]]）拟合指数。
 
 > [!citation-card] [[Mark Bray|布雷]]迪等论非干预[[Quantitative Research\|量化研究]]的性质与边界
-> 观察与相关性研究被明确界定为不操纵自变量且包含定量数据的非干预实证研究。这类研究能够在大规模自然教育情境中描摹变量间的真实分布与潜在关联模式，构成了因果假设生成的经验起点；但由于其缺乏将处理组与对照组完全隔绝的实验[[Counterfactual\|反事实]]设计，极易受到未观测混杂因素的污染，绝不能直接等同于因果干预依据。[[Argument_Brady_2023_EPR\|(Brady et al., 2023, pp. 3–4)]]
+> 观察与相关性研究被明确界定为不操纵自变量且包含定量数据的非干预实证研究。这类研究能够在大规模[[Natural Education|自然教育]]情境中描摹变量间的真实分布与潜在关联模式，构成了因果假设生成的经验起点；但由于其缺乏将处理组与对照组完全隔绝的实验[[Counterfactual\|反事实]]设计，极易受到未观测混杂因素的污染，绝不能直接等同于因果干预依据。[[Argument_Brady_2023_EPR\|(Brady et al., 2023, pp. 3–4)]]
 
 ---
 
@@ -142,7 +144,7 @@ updated: 2026-12-07
 
 > [!method-position] [[Epistemology\|认识论]]与因果梯级定位
 > - **知识观** 遵循[[Positivism\|实证主义]]与[[Postpositivism\|后实证主义]]认识论，认为教育现象中的各属性能够被客观量化测量，通过大样本统计分布可揭示变量间的稳定协变规律。
-> - **研究者角色** 保持客观被动的测量者与观察者身份，不人为干扰现场生态，通过[[Questionnaire\|问卷调查]]、档案调取或标准化测验收集经验数据。
+> - **研究者角色** 保持客观被动的测量者与观察者身份，不人为干扰现场生态，通过[[Questionnaire\|问卷调查]]、档案调取或[[Standardized Tests|标准化测验]]收集经验数据。
 > - **有效性标准** 高度侧重测量效度、统计结论效度与[[External Validity\|外部效度]]（[[Ecological Validity\|生态效度]]高）；但[[Internal Validity\|内部效度]]（因果隔离能力）天然处于脆弱地位。
 > - **不声称回答的问题** 绝不能在缺乏[[Counterfactual\|反事实]]推断框架的前提下断言“改变 X 能够必然引起 Y 的增长”，严禁将统计相关性伪装为因果有效性。
 

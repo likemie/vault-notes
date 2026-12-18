@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 10
+fact_related_count: 11
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -22,6 +22,7 @@ tags:
   - theme/inquiry-based-learning
 related_concepts:
   - "[[Business as Usual]]"
+  - "[[Standardized Tests]]"
   - "[[Academic Achievement]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Variable]]"
@@ -40,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -56,7 +57,7 @@ updated: 2026-12-07
 
 > [!policy-design] 方案设计
 > - **多要素捆绑干预** 项目在探究式课程之外，同时整合了多种形式的技术支持、密集的教师专业发展工作坊以及额外的教学资源投入。
-> - **对比设计** 比较 LeTUS 课程参与学生与未参与该项目学生在标准化测验上的[[Academic Achievement|学业成就]]表现（Geier et al., 2008）。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022, p. 1163)]]
+> - **对比设计** 比较 LeTUS 课程参与学生与未参与该项目学生在[[Standardized Tests|标准化测验]]上的[[Academic Achievement|学业成就]]表现（Geier et al., 2008）。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022, p. 1163)]]
 
 ---
 

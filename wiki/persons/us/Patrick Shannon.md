@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 27
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Democratic Education]]"
   - "[[Whole Language]]"
   - "[[Positivism]]"
+  - "[[Standardized Tests]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Hegemony]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-24
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -127,7 +128,7 @@ updated: 2026-12-07
 > > [!axis] 意识形态化批判 vs. 技术有效性追求
 > > 主流[[Positivism|实证主义]]与量化认知心理学学者（如 Lyon, [[National Reading Panel|NRP]]）常指责香农等批判学派的论述“过于政治化与意识形态化”，认为其忽视了大样本干预试验所证实的音位拼读对弱势儿童的短期测验效益。
 > >
-> > - **香农的回应** 坚称标准化测验分数增量不能等同于批判性读写素养，将政治性从教育中抽离本身就是一种服务于既得利益者的新自由主义意识形态。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 11–13)]]
+> > - **香农的回应** 坚称[[Standardized Tests|标准化测验]]分数增量不能等同于批判性读写素养，将政治性从教育中抽离本身就是一种服务于既得利益者的新自由主义意识形态。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 11–13)]]
 
 ---
 

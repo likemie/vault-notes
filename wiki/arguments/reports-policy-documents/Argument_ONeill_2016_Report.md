@@ -11,9 +11,9 @@ title: "Argument_ONeill_2016_Report"
 argument_key: "Argument_ONeill_2016_Report"
 argument_display_title: "Charities, philanthropists, policy entrepreneurs, international companies and state schooling in Aotearoa New Zealand"
 argument_kind: "report"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 issuing_organization: Massey University
 citation: "O'Neill, J., with Duffy, C., & Fernando, S. (2016). Charities, philanthropists, policy entrepreneurs, international companies and state schooling in Aotearoa New Zealand. Final report to NZEI Te Riu Roa, NZPPTA Te Wehengarua, and NZPF Ngā Tumuaki o Aotearoa. Massey University."
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Dual-Entity Legal Structure]]"
   - "[[Visible Learning]]"
   - "[[Teacher Qualifications]]"
+  - "[[Standardized Tests]]"
   - "[[Education Export]]"
   - "[[New Pedagogies for Deep Learning]]"
   - "[[Informationalization]]"
@@ -94,7 +95,7 @@ related_instruments:
   - "[[Visible Classroom]]"
 status: active
 created: '2026-05-04'
-updated: 2026-12-17
+updated: 2026-12-18
 year: 2016
 doi: ""
 citation_aliases:
@@ -317,7 +318,7 @@ citation_aliases:
 > [!row-contrast] 新西兰公立教育私营部门参与六大案例多维对比
 > | 案例机构 | 组织属性与法律治理 | 核心业务范畴 | 资金规模（2015） | 资本流动与留存特征 | 核心网络连接节点 |
 > |---|---|---|---|---|---|
-> | **Pearson plc** | 跨国上市集团；NZ 由本地公司 Edify 代理 | 标准化测试、数字化教材、Open Ideas 智库出版 | 全球营收 £44.68 亿；NZ 代理商业绩未单列 | 商业利润回流全球股东；基金会慈善支出仅占税前利润 2% | [[Michael Barber\|迈克尔·巴伯]]爵士、全球测试联盟、培生廉价学习基金（PALF） |
+> | **Pearson plc** | 跨国上市集团；NZ 由本地公司 Edify 代理 | [[Standardized Tests\|标准化测试]]、数字化教材、Open Ideas 智库出版 | 全球营收 £44.68 亿；NZ 代理商业绩未单列 | 商业利润回流全球股东；基金会慈善支出仅占税前利润 2% | [[Michael Barber\|迈克尔·巴伯]]爵士、全球测试联盟、培生廉价学习基金（PALF） |
 > | **[[Cognition Education]]** | 慈善信托 100% 控股商业咨询有限公司 | 教师研修合同、中东[[Education Export\|教育出口]]、Visible Learningplus | 集团营收 NZD 2809 万（峰值 6915 万） | 商业利润免税转入信托；2015 外部捐赠仅 25.1 万（占营收 0.9%） | 约翰·哈蒂、教育部评审专家、各大区公立学校校长协会 |
 > | **[[CORE Education]]** | 慈善信托全资控股商业有限责任公司 | 数字化学习研发、ULearn 研讨会、[[New Pedagogies for Deep Learning\|NPDL]] 跨国特许 | 集团营收 NZD 2277 万；员工 180 人 | 营收高度依赖政府合同；对外慈善捐赠仅占总收入 1.3% | 德里克·温茅斯、坎特伯雷大学、教育部[[Informationalization\|信息化]]司 |
 > | **[[Foundation North]]** | 依据 1957 年法案设立的永久性社区信托 | 战略性[[Venture Philanthropy\|风险慈善]]、社会影响力投资、MPEI 专项 | 年投资收益 NZD 1.37 亿；净资产 NZD 12.15 亿 | 2010–2015 年均仅将 23.3% 投资收益用于捐赠；76% 留存滚存 | 奥克兰商界领袖、星径项目、社会影响力中心 |

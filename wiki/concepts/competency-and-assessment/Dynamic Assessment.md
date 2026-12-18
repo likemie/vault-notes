@@ -8,10 +8,10 @@ aliases:
 summary: "建立在维果茨基最近发展区理论基础之上，通过主考人在测验情境中提供渐进式线索、提示与中介指导，测量个体认知可塑性与潜在学习能力的交互式测评范式"
 type: concept
 domain: "competency-and-assessment"
-related_count: 37
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - dynamic-assessment
   - cognitive-modifiability
@@ -24,7 +24,9 @@ related_concepts:
   - "[[Feedback]]"
   - "[[Operationalization]]"
   - "[[Formative Assessment]]"
+  - "[[Standardized Tests]]"
   - "[[Dialogue in Education]]"
+  - "[[Learning Strategies]]"
   - "[[Scaffolding]]"
   - "[[Success Criteria]]"
   - "[[Socioeconomic Status]]"
@@ -35,6 +37,7 @@ related_concepts:
   - "[[Working Memory]]"
   - "[[Business as Usual]]"
   - "[[Chain of Evidence]]"
+  - "[[Typicality]]"
   - "[[Document]]"
   - "[[Visible Learning]]"
   - "[[Reliability]]"
@@ -65,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 > [!def] Dynamic Assessment
@@ -87,12 +90,12 @@ updated: 2026-11-11
 
 ---
 
-> [!contrast-table] 动态评估与静态标准化测验及常规[[Formative Assessment|形成性评价]]的对比
+> [!contrast-table] 动态评估与静态[[Standardized Tests|标准化测验]]及常规[[Formative Assessment|形成性评价]]的对比
 > | 维度 | 动态评估（Dynamic Assessment） | 传统静态测验（Static Testing） | 课堂形成性评价（Formative Assessment） |
 > |---|---|---|---|
 > | **理论基石** | [[Lev Vygotsky\|维果茨基]][[Zone of Proximal Development\|最近发展区]]、认知可变性 | 心理计量学、特质论、常模参照 | [[Cognitive Constructivism\|认知建构主义]]、[[Dialogue in Education\|对话教学]]论 |
 > | **施测流程** | 前测 $\to$ 中介指导 $\to$ 后测（交互式） | 刺激呈现 $\to$ 独立作答 $\to$ 计分（中立无干预） | 教学 $\to$ 表现 $\to$ 针对性反馈 $\to$ 教学调整 |
-> | **评估目标** | 潜在学习能力、认知策略可塑性 | 既往累积知识量、横向相对排位 | 教学目标达成度、理解偏差定位 |
+> | **评估目标** | 潜在学习能力、[[Learning Strategies\|认知策略]]可塑性 | 既往累积知识量、横向相对排位 | 教学目标达成度、理解偏差定位 |
 > | **主考人角色** | 积极的中介者、策略引导者 | 严守中立、拒绝互动的客观观察者 | 组织对话、提供[[Scaffolding\|脚手架]]的专业教师 |
 
 ---
@@ -140,7 +143,7 @@ updated: 2026-11-11
 心理学测验情境下的认知潜能诊断程序不能跨情境机械套用到常规课堂教学中。
 
 **测量情境与教学情境的范畴界定**
-探讨实证综合者如何因忽略施测情境的特殊性，将实验室测验辅助误读为大众化课堂教学举措。
+探讨实证综合者如何因忽略施测情境的[[Typicality|特殊性]]，将实验室测验辅助误读为大众化课堂教学举措。
 
 > [!claim] [[Klaus Nielsen|Nielsen, K.]] and Klitmøller, J. (2021a)
 > **临床测验提示不可等同于日常课堂反馈** 尼尔森与克利特默勒通过[[Document|文献]]细读指出，[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》中将斯旺森等人的动态评估元分析直接列为支撑其反馈超高效应的核心证据。斯旺森与吕西耶在研究中严格限定探讨为了评估学习潜能而由主考人实施的特定测试辅助（Examiner assistance via cues, hints or prompts in examination），而非师生日常教学交流。哈蒂将测验情境的认知潜能诊断移花接木为常态课堂教学法，抽离了动态评估高度专业化、个别化与昂贵临床测验的物质前提，造成了实证证据的严重泛化失真。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 12–13)]]

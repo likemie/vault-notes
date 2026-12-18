@@ -5,7 +5,7 @@ aliases:
 summary: "指课程目标、教学内容、教科书与评估工具之间在逻辑和结构上的深度对齐，以及学科知识在跨学段纵向序列与跨领域横向关联上的内在一致性；该构念揭示了国家课程中枢如何通过规范学习轨迹促进学生学业成就的普遍达成。"
 type: concept
 domain: "curriculum"
-related_count: 13
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,9 +18,12 @@ related_concepts:
   - "[[Learning Progression]]"
   - "[[Curricular Governance]]"
   - "[[Scripted Curriculum]]"
+  - "[[Instructional Design]]"
+  - "[[Standardized Tests]]"
   - "[[Feedback]]"
   - "[[Scaffolding]]"
   - "[[Academic Achievement]]"
+  - "[[Curriculum Alignment]]"
   - "[[Instructional Core]]"
   - "[[Causality]]"
   - "[[Variable]]"
@@ -37,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -72,7 +75,7 @@ updated: 2026-11-11
 
 > [!feature] 课程连贯性的核心要素
 > - **纵向螺旋进阶（Vertical Alignment）** 知识单元依据学科结构由低阶到高阶递进分布，后继学段内容深度依托前置学段打下的概念基础，避免知识断裂或无意义的年级间机械重复。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 485)]]
-> - **横向工具对准（Horizontal Alignment）** 法定国家课程标准、各版本统一教科书编写、教师日常教学设计与国家标准化测验考查重点保持内容等价性与难度对齐。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 485)]]
+> - **横向工具对准（Horizontal Alignment）** 法定国家课程标准、各版本统一教科书编写、教师日常[[Instructional Design|教学设计]]与国家[[Standardized Tests|标准化测验]]考查重点保持内容等价性与难度对齐。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 485)]]
 > - **概念聚焦与深度推进（Focus over Breadth）** 优先筛选学科核心概念并提供充足探索时间，杜绝“一英里宽、一英寸深”（A mile wide and an inch deep）的蜻蜓点水式课程设计。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 485)]]
 
 > [!logic-map]- 课程连贯性结构拓扑
@@ -111,7 +114,7 @@ updated: 2026-11-11
 > 当课程标准碎片化或缺乏统一材料保障时，高资历教师能够自主重构知识体系，而薄弱学校的薄弱师资则难以有效填补课程缺漏，进而放大社会阶层差异对[[Academic Achievement|学业成绩]]的不良影响。
 
 > [!claim] Cogan et al. (2001)
-> **学习机会公平与课程对齐** 基于 TIMSS 数据对学生数学学习机会（Opportunities to Learn, OTL）的研究表明，课程连贯性直接决定了弱势群体能否接触高阶认知内容。严整对齐的课程体系能够显著降低不同背景学校之间的内容差距，成为系统提质不可或缺的制度兜底。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 485)]]
+> **学习机会公平与[[Curriculum Alignment|课程对齐]]** 基于 TIMSS 数据对学生数学学习机会（Opportunities to Learn, OTL）的研究表明，课程连贯性直接决定了弱势群体能否接触高阶认知内容。严整对齐的课程体系能够显著降低不同背景学校之间的内容差距，成为系统提质不可或缺的制度兜底。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 485)]]
 
 ---
 

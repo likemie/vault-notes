@@ -8,7 +8,7 @@ aliases:
 summary: "用于评估系统评价与元分析方法学质量的批判性评价规程，包含12项标准与高质量阈值判定"
 type: instrument
 instrument_type: checklist
-instrument_related_count: 26
+instrument_related_count: 27
 instrument_related_level: 2
 instrument_related_stars: "⭐⭐"
 instrument_related_color: "#e5e7eb"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Heterogeneity]]"
   - "[[Conflict of Interest in Research]]"
+  - "[[Gray Literature]]"
   - "[[Variable]]"
   - "[[Creativity]]"
   - "[[Cooperative Learning]]"
@@ -67,7 +68,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-08-23
-updated: 2026-10-30
+updated: 2026-12-18
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-10-30
 > | 1 | 是否提供先验设计？[[Research Question\|研究问题]]与纳入标准是否在综述开展前预先注册？ | 是 / 否 | 满足得 1 分，否则 0 分 | [[Argument_Runco_2026_CRJ\|Runco et al. (2026, p. 4)]] |
 > | 2 | 是否进行重复的研究筛选与数据提取？是否有至少两名独立提取员及分歧协商机制？ | 是 / 否 | 满足得 1 分，否则 0 分 | — |
 > | 3 | 是否执行了全面的[[Literature Search\|文献检索]]？是否检索至少两个电子数据库，明确关键词、检索词、日期范围与整体策略？ | 是 / 否 | 满足得 1 分，否则 0 分 | — |
-> | 4 | 检索过程中是否纳入灰色文献？是否未仅凭出版状态排除文献？ | 是 / 否 | 满足得 1 分，否则 0 分 | — |
+> | 4 | 检索过程中是否纳入[[Gray Literature\|灰色文献]]？是否未仅凭出版状态排除文献？ | 是 / 否 | 满足得 1 分，否则 0 分 | — |
 > | 5 | 是否提供纳入研究清单？选定纳入的研究是否在正文中列出或在参考文献中加星号注明？ | 是 / 否 | 满足得 1 分，否则 0 分 | — |
 > | 6 | 是否提供纳入研究的特征？是否以汇总表格或[[Forest Plot\|森林图]]提供各项研究的[[Variable\|变量]]、干预与结果等相关信息？ | 是 / 否 | 满足得 1 分，否则 0 分 | — |
 > | 7 | 是否评估并记录了纳入研究的科学质量？是否提供对纳入研究方法学质量评估的详细说明？ | 是 / 否 | 满足得 1 分，否则 0 分 | — |

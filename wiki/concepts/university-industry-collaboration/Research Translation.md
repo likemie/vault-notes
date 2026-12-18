@@ -12,7 +12,7 @@ aliases:
 summary: "连接科学研究发现与实际应用的跨界转化过程。在产学合作中体现为成果商业化漏斗，在学校教育中体现为基于行动理论的再脉络化课例探究，在行政督导中体现为将成功学校研究编码为法定评估常模并服务于国家简化，在宏观立法中体现为依托政策简报的法条采纳，在前沿科技中体现为公共代理人依托嵌入型网络治理引导颠覆性轨道，在硬科技与安全治理中体现为依托共享试验场与首要买家拉动将前沿突破转化为本土实体制造与战略交付能力。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 144
+related_count: 145
 related_level: 14
 related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -63,6 +63,7 @@ related_concepts:
   - "[[Activity Traps]]"
   - "[[Structural Holes]]"
   - "[[Business as Usual]]"
+  - "[[Standardized Tests]]"
   - "[[Codification]]"
   - "[[Policy Window]]"
   - "[[University-Industry Co-location]]"
@@ -181,7 +182,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-03
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -256,7 +257,7 @@ updated: 2026-12-12
 ---
 
 > [!feature|notitle]
-> - **跨界语言转译与文类重塑（Linguistic Translation & Genre Reconstruction）** 破除学术界晦涩黑话，将高深因果模型重构为工程师的操作规程、教师的教研课例指南、由律师起草的示范法条（Model Statutory Language），或工业级标准化测试协议。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, p. 46)]]; [[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025)]]; [[Argument_Fuchs_2010_RP|(Fuchs, 2010, p. 1142)]]
+> - **跨界语言转译与文类重塑（Linguistic Translation & Genre Reconstruction）** 破除学术界晦涩黑话，将高深因果模型重构为工程师的操作规程、教师的教研课例指南、由律师起草的示范法条（Model Statutory Language），或工业级[[Standardized Tests|标准化测试]]协议。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, p. 46)]]; [[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025)]]; [[Argument_Fuchs_2010_RP|(Fuchs, 2010, p. 1142)]]
 > - **跨部门监护权交接管理（Custody Hand-off Management）** 明确跨界移交时的责任标准与考核节点，防止原始成果在学者、中介者与实践者之间的交接缝隙中遗失。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 221, 232)]]
 > - **规程编码与终审定稿清洗（[[Codification]] into Inscribed Norms & Redrafting）** 在科层行政转化中，将外部实证文献定向压缩为可操作的评估规程常模；在终审定稿中通过文本重写清洗批判性制度反思，使实证材料服务于既定行政结论与问责导向。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 648, 651–653)]]
 > - **本土情境[[Recontextualization|再脉络化]]与支撑条件对齐（Recontextualisation）** 拒绝机械复制，穿透原干预措施的表象，识别其起效的底层行动理论与必需的支撑性因果条件，因地制宜调适方案。[[Argument_Brown_Greany_2018_LPS|(Brown & Greany, 2018, p. 123)]]

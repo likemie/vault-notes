@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 56
+fact_related_count: 58
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -36,11 +36,13 @@ related_concepts:
   - "[[Variable]]"
   - "[[International Large-Scale Assessments]]"
   - "[[Curriculum Alignment]]"
+  - "[[Global Engagement]]"
   - "[[Competitiveness]]"
   - "[[Multiculturalism]]"
   - "[[Direct Instruction]]"
   - "[[Hybrid Pedagogy]]"
   - "[[Rote Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Alienation]]"
   - "[[Research Utilization]]"
   - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
@@ -90,7 +92,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -173,7 +175,7 @@ updated: 2026-12-14
 > [!stat-cards]- 关键实证数据
 > - **4** （年）为固定周期的常态化全球测评跨度。
 > - **4 / 8** （年级）覆盖小学 4 年级与初中 8 年级两大关键认知转折期。
-> - **60+** 覆盖全球参与国家与伙伴经济体。
+> - **60+** 覆盖[[Global Engagement|全球参与]]国家与伙伴经济体。
 > - **500 / 100** 跨国平均分与标准差标准刻度基准。
 
 ---
@@ -205,7 +207,7 @@ updated: 2026-12-14
 > > - **课程实证批判视角（Hopmann, 2008; [[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]）** [[Zongyi Deng|邓宗怡]]与[[Saravanan Gopinathan|高平纳坦]]实证指出，两类国际测评的试题本质上均为高度结构化与抽象化的纸笔学术测试；以直接讲授为骨干、查漏补缺为辅助的[[Hybrid Pedagogy|混合教学法]]规程，对学生在 TIMSS 与 PISA 中的顶尖得分均具备最稳健的预测效力，打破了将 TIMSS 贬低为单纯[[Rote Learning|机械记忆]]测试的刻板偏见。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 450, 454)]]
 >
 > > [!axis] 跨国大规模量化测评的技术主义去情境化 vs 深嵌历史制度文脉的多案例比较
-> > 围绕以 TIMSS 和 PISA 为代表的跨国标准化测验带来的去情境化技术主义冲击，与扎根具体社会历史文脉和制度生态的质性多案例比较传统之间的学科争鸣。
+> > 围绕以 TIMSS 和 PISA 为代表的跨国[[Standardized Tests|标准化测验]]带来的去情境化技术主义冲击，与扎根具体社会历史文脉和制度生态的质性多案例比较传统之间的学科争鸣。
 > >
 > > - **跨国标准化量化立场（IEA / TIMSS 路径）** 坚持通过跨国统一试卷、课程大纲对标与心理测量学统计控制，消除文化环境干扰以衡量课程实施效能并寻找普遍共变规律。
 > > - **深层文脉质性立场（Silova 分析）** 批评大规模跨国测验将丰富的教育制度抽离为去情境化的量化排位与技术指标；坚守深嵌欧洲具体历史文脉、国家政策再协商与微观学校田野实践的多标度多案例质性比较底线。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 28–29)]]

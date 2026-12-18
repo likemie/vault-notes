@@ -9,7 +9,7 @@ title: "Argument_Simpson_2017_JEdPolicy"
 argument_key: "Argument_Simpson_2017_JEdPolicy"
 argument_display_title: "The misdirection of public policy: Comparing and combining standardised effect sizes"
 argument_kind: "journal-article"
-argument_related_count: 24
+argument_related_count: 25
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Floor and Ceiling Effects]]"
   - "[[Metacognition]]"
   - "[[Extending School Time]]"
+  - "[[Standardized Tests]]"
   - "[[Critical Thinking]]"
 related_theories: []
 related_methods:
@@ -56,7 +57,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-04'
-updated: 2026-11-11
+updated: 2026-12-18
 year: 2017
 doi: ""
 citation_aliases:
@@ -134,7 +135,7 @@ citation_aliases:
 > **聚焦度——思想实验** 假设肥料仅对暴露在直射阳光下的豆子有效。第一位农民选择容易够到的豆子（多在阳光下）测量，第二位从整株植物（包括叶子遮蔽的）中随机选择。第一位报告更大的效应量——不是因为肥料更有效，而是因为测量更聚焦于受影响的豆子。
 >
 > **教育中的表现**
-> - 同一元分析(Higgins et al., 2005)包含使用与干预内容完全相同的测试题的研究、使用来自广泛数据库的测试题的研究、以及使用标准化测试（Iowa Test of Basic Skills）的研究
+> - 同一元分析(Higgins et al., 2005)包含使用与干预内容完全相同的测试题的研究、使用来自广泛数据库的测试题的研究、以及使用[[Standardized Tests|标准化测试]]（Iowa Test of Basic Skills）的研究
 > - Abrami et al. (2008) 在[[Critical Thinking\|批判性思维]]元分析中发现：标准化测试的平均效应量为 0.24，非标准化（通常是研究者自编的）测试为 0.53
 > - 在 [[Education Endowment Foundation\|EEF]] Toolkit 的 14 项明确报告测量设计调节分析的元分析中，非标准化测试平均效应量比标准化测试高约 40%
 >

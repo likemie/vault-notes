@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 13
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
   - theme/school-choice
   - theme/pisa
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[School Choice]]"
   - "[[Critique of PISA]]"
 related_theories: []
@@ -46,14 +47,14 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国教育史与教育哲学杰出教授，曾任[[United States Department of Education|美国联邦教育部]]助理教育部长（先后获乔治·H·W·布什与比尔·克林顿两任总统任命）。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, p. 124)]]
-> - **核心角色** 从早年市场化教育改革的坚定支持者转向当代美国与跨国公共教育捍卫阵营的代表性批评学者，在反对高利害标准化测验、自由[[School Choice|择校]]及教育商业化扩张的公共辩论中承担重要节点角色。
+> - **核心角色** 从早年市场化教育改革的坚定支持者转向当代美国与跨国公共教育捍卫阵营的代表性批评学者，在反对高利害[[Standardized Tests|标准化测验]]、自由[[School Choice|择校]]及教育商业化扩张的公共辩论中承担重要节点角色。
 > - **代表贡献** 出版《伟大美国学校制度的生与死：测试与选择如何摧毁教育》（2011）；参与支持 2014 年致[[Andreas Schleicher|施莱歇尔]]公开信（[[2014 Open Letter on PISA]]）；公开警示跨国商业教育巨头[[Pearson Inc|培生集团]]借 [[PISA]] 合作介入公共教育知识定义权。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124–125)]]
 
 > [!citation-card] 拉维奇警示[[Pearson Inc|培生集团]]介入公共教育知识定义权

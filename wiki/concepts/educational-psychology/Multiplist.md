@@ -7,10 +7,10 @@ aliases:
 summary: "论辩推理模型中的中间认识论立场，主张知识纯属主观意见，所有观点都同等有效；在人机共生学习中表现为意识到大模型输出的多样性但缺乏客观评判标准，导致选择迷失与批判性比较匮乏。"
 type: concept
 domain: "educational-psychology"
-related_count: 15
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 related_concepts:
   - "[[Epistemology]]"
   - "[[Generative Artificial Intelligence]]"
@@ -18,11 +18,24 @@ related_concepts:
   - "[[Epistemic Agency]]"
   - "[[Absolutist]]"
   - "[[Evaluativist]]"
+  - "[[Knowledge Production]]"
   - "[[Epistemic Stances]]"
-  - "[[Evaluative Judgement]]"
+  - "[[Discourse]]"
+  - "[[Variable]]"
   - "[[Man-Computer Symbiosis]]"
+  - "[[Scale of Measurement]]"
+  - "[[Problem Solving]]"
+  - "[[Epistemological Beliefs]]"
+  - "[[Learning Strategies]]"
+  - "[[Student Attitude]]"
+  - "[[Brainstorming]]"
+  - "[[Standardized Tests]]"
+  - "[[Evaluative Judgement]]"
+  - "[[Champ]]"
 related_theories:
   - "[[Pluralism]]"
+  - "[[Knowledge Building Theory]]"
+  - "[[Argumentative Reasoning]]"
 related_arguments:
   - "[[Argument_Kuhn_2000_CD]]"
   - "[[Argument_Wu_2025_ER]]"
@@ -30,16 +43,19 @@ related_arguments:
   - "[[Argument_Hofer_1997_RER]]"
 related_persons:
   - "[[Deanna Kuhn]]"
-related_methods: []
+related_methods:
+  - "[[Chi-Squared Test]]"
+  - "[[Pearson Product-Moment Correlation]]"
+  - "[[Effect Size]]"
 status: active
 created: 2026-08-15
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Multiplist
-> 多元论者（Multiplist）是 Kuhn et al.（1991, 2000）[[Epistemology|认识论]]模型中的关键过渡立场。当绝对论受到现实争议挑战时，个体转向承认认知的主观维度，认为知识完全是个人视角的产物。因此，所有争议仅仅是主观偏好（“意见”）的不同，所有观点都同等有效，缺乏去评估比较不同观点优劣的动机与客观依据。在[[Generative Artificial Intelligence|生成式人工智能]]学习环境中，多元主义立场表现为学习者能够主动引导大语言模型（Large Language Model, LLM）生成多种替代方案或视角，但因缺乏明确的评价标准与证据约束，无法对不同方案进行深层权衡，陷入相对主义的选择迷失或虚无。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, p. 310)]]; [[Argument_Wu_2025_ER|(Wu et al., 2025, pp. 360–364)]]
+> 多元论者（Multiplist）是 Kuhn et al.（1991, 2000）[[Epistemology|认识论]]模型中的关键过渡立场。当绝对论受到现实争议挑战时，个体转向承认认知的主观维度，认为知识完全是个人视角的产物。因此，所有争议仅仅是主观偏好（“意见”）的不同，所有观点都同等有效，缺乏去评估比较不同观点优劣的动机与客观依据。在[[Generative Artificial Intelligence|生成式人工智能]]学习环境中，[[Pluralism|多元主义]]立场表现为学习者能够主动引导大语言模型（Large Language Model, LLM）生成多种替代方案或视角，但因缺乏明确的评价标准与证据约束，无法对不同方案进行深层权衡，陷入相对主义的选择迷失或虚无。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, p. 310)]]; [[Argument_Wu_2025_ER|(Wu et al., 2025, pp. 360–364)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 标志个体从盲从权威的绝对客观转向彻底的主观立场，知识被等同于个人意见。
@@ -54,7 +70,7 @@ updated: 2026-12-07
 ---
 
 > [!contrast-table|notitle] 概念辨析
-> | 维度 | [[Absolutist|绝对论者]] | 本概念（多元论者） | [[Evaluativist|评价论者]] |
+> | 维度 | [[Absolutist\|绝对论者]] | 本概念（多元论者） | [[Evaluativist\|评价论者]] |
 > |---|---|---|---|
 > | **知识本质** | 确定，来自外部客观现实或权威 | 不确定，纯属主观意见，各有道理 | 不确定，由主观建构，但可基于证据客观评估 |
 > | **观点的有效性** | 只有一个绝对正确的标准答案 | 所有观点同等有效，无法客观比较 | 观点有优劣之分，取决于论据强度与情境约束 |
@@ -64,10 +80,10 @@ updated: 2026-12-07
 ---
 
 > [!feature] 核心要素
-> - **主观性的极端化** 知识生成过程被归结为人脑内部完全不受外部现实约束的自由生成，从而消解了客观标准；由于不存在共同遵守的判断准则，理性论辩失去了评价基础。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, p. 314)]]
-> - **主观性的极速渗透机制** 只要个体在某一领域承认了主观性的存在，主观经验的解释力会迅速蔓延并解构既有的绝对客观体系，促使认识立场由绝对论直接滑向多元论。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, p. 320)]]
-> - **宽容表象对认知攀升的阻抑** 成人在价值观领域的多元论立场常被社会宽容与权利尊重的美德话语包裹，将“包容不同观点”泛化为“所有观点皆等效”，弱化了向高阶评价论发展的探究动机。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, pp. 325–326)]]
-> - **生成式 AI 交互中的选择迷失** 在面对大语言模型输出的多种代码、算法或论点时，多元论者缺乏依据变量类型、统计前提或现实约束进行因果检验的自发意愿，易陷入主观随意的决策停滞。[[Argument_Wu_2025_ER|(Wu et al., 2025, pp. 363–364)]]
+> - **主观性的极端化** [[Knowledge Production|知识生成]]过程被归结为人脑内部完全不受外部现实约束的自由生成，从而消解了客观标准；由于不存在共同遵守的判断准则，理性论辩失去了评价基础。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, p. 314)]]
+> - **主观性的极速渗透机制** 只要个体在某一领域承认了主观性的存在，主观经验的解释力会迅速蔓延并解构既有的绝对客观体系，促使[[Epistemic Stances|认识立场]]由绝对论直接滑向多元论。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, p. 320)]]
+> - **宽容表象对认知攀升的阻抑** 成人在价值观领域的多元论立场常被社会宽容与权利尊重的美德[[Discourse|话语]]包裹，将“包容不同观点”泛化为“所有观点皆等效”，弱化了向高阶评价论发展的探究动机。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, pp. 325–326)]]
+> - **生成式 AI 交互中的选择迷失** 在面对大语言模型输出的多种代码、算法或论点时，多元论者缺乏依据[[Variable|变量]]类型、统计前提或现实约束进行因果检验的自发意愿，易陷入主观随意的决策停滞。[[Argument_Wu_2025_ER|(Wu et al., 2025, pp. 363–364)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -97,10 +113,10 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题三｜人工智能多元输出加剧相对主义迷失并需双轨支架突破
-> **人机共生中的相对主义瓶颈** 揭示大语言模型的多视角生成如何转化为认知陷阱，以及技术与教学双轨干预的推进路径。
+> **[[Man-Computer Symbiosis|人机共生]]中的相对主义瓶颈** 揭示大语言模型的多视角生成如何转化为认知陷阱，以及技术与教学双轨干预的推进路径。
 >
 > > [!claim] Wu et al.
-> > **算法多元呈现下的评价性缺失与双轨干预** 生成式人工智能具备强大的多视角生成能力，能够根据提示词瞬间提供多种替代解法。持多元主义立场的学生虽能意识到不同解法并存（如对比卡方检验与皮尔逊相关系数的异同），但缺乏依据数据分布、测量尺度与统计假设进行权衡的评价标准，容易在多项选择前无所适从或随机决断。要突破多元主义的相对主义瓶颈，教学中必须协同引入技术侧提示词支架（驱动模型显式阐释方案前提假设与边界）与教学侧同行评审支架（要求学生公开辩护方案选择理由），推动认识立场向评价论演进。[[Argument_Wu_2025_ER|(Wu et al., 2025, pp. 363–366)]]
+> > **算法多元呈现下的评价性缺失与双轨干预** 生成式人工智能具备强大的多视角生成能力，能够根据提示词瞬间提供多种替代解法。持多元主义立场的学生虽能意识到不同解法并存（如对比[[Chi-Squared Test|卡方检验]]与[[Pearson Product-Moment Correlation|皮尔逊相关]]系数的异同），但缺乏依据数据分布、[[Scale of Measurement|测量尺度]]与统计假设进行权衡的评价标准，容易在多项选择前无所适从或随机决断。要突破多元主义的相对主义瓶颈，教学中必须协同引入技术侧提示词支架（驱动模型显式阐释方案前提假设与边界）与教学侧同行评审支架（要求学生公开辩护方案选择理由），推动认识立场向评价论演进。[[Argument_Wu_2025_ER|(Wu et al., 2025, pp. 363–366)]]
 
 ---
 
@@ -109,7 +125,7 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **极速解构命题** | 主观性觉醒促成认识立场向多元论快速滑落，缺乏渐进缓冲 | 早期认知发展、主客观认知分化阶段 | [[Argument_Kuhn_2000_CD\|Kuhn et al. (2000)]] |
 > | **宽容停滞命题** | 文化宽容话语将观点等效化，阻抑向评价论攀升 | 成人群体、社会科学与道德价值观判断 | [[Argument_Kuhn_2000_CD\|Kuhn et al. (2000)]] |
-> | **人机迷失命题** | 算法多解法输出缺乏评价标准诱发选择迷失，需双轨支架促成评价论转化 | 大模型多元方案探究、统计推断与复杂问题解决 | [[Argument_Wu_2025_ER\|Wu et al. (2025)]] |
+> | **人机迷失命题** | 算法多解法输出缺乏评价标准诱发选择迷失，需双轨支架促成评价论转化 | 大模型多元方案探究、统计推断与[[Problem Solving\|复杂问题解决]] | [[Argument_Wu_2025_ER\|Wu et al. (2025)]] |
 
 ---
 
@@ -125,18 +141,18 @@ updated: 2026-12-07
 > - **认识相对主义固化论（认识论视角）** [[Argument_Wu_2025_ER|Wu et al. (2025)]] 指出，若学习者缺乏评价论立场，算法的多元呈现无法自发提升批判力，反而易强化“一切皆为主观意见、无需实证核验”的相对主义虚无。[[Argument_Wu_2025_ER|(Wu et al., 2025, pp. 360–364)]]
 
 > [!warning|limits] 适用局限
-> 多元论者概念源于认知发展与认识论信念研究，主要用于解释个体面对多元观点冲突时的认知策略与价值立场。该概念侧重于主观认知态度的描述，不应被机械泛化为所有情境下的探究能力缺陷；在鼓励头脑风暴、审美鉴赏或初步假设生成阶段，暂时的多元发散具有积极的探索价值。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, pp. 314–316)]]
+> 多元论者概念源于认知发展与[[Epistemological Beliefs|认识论信念]]研究，主要用于解释个体面对多元观点冲突时的[[Learning Strategies|认知策略]]与价值立场。该概念侧重于主观认知[[Student Attitude|态度]]的描述，不应被机械泛化为所有情境下的探究能力缺陷；在鼓励[[Brainstorming|头脑风暴]]、审美鉴赏或初步假设生成阶段，暂时的多元发散具有积极的探索价值。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, pp. 314–316)]]
 
 ---
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Kuhn_2000_CD\|Kuhn et al. (2000)]] | $N=129$ 名成人与青少年及 $N=21$ 名儿童 | 跨领域认识论评估（15 题标准化测验） | 多元论模式在五个判断领域的分布 | 非专家组中纯粹处于彻底多元论（除个人品味外所有领域均为多元论）占比最高，达 37 人（约占非专家子样本的 35%） | — | 反映青春期至成年的普遍认知停滞状态 |
+> | [[Argument_Kuhn_2000_CD\|Kuhn et al. (2000)]] | $N=129$ 名成人与青少年及 $N=21$ 名儿童 | 跨领域认识论评估（15 题[[Standardized Tests\|标准化测验]]） | 多元论模式在五个判断领域的分布 | 非专家组中纯粹处于彻底多元论（除个人品味外所有领域均为多元论）占比最高，达 37 人（约占非专家子样本的 35%） | — | 反映青春期至成年的普遍认知停滞状态 |
 
 ---
 
@@ -149,12 +165,12 @@ updated: 2026-12-07
 > | [[Absolutist]] | 概念 | 多元论的前一阶段，主张知识确定且由外部权威掌控。 |
 > | [[Evaluativist]] | 概念 | 多元论的后一进阶阶段，通过实证与论据对多元观点进行客观权衡。 |
 > | [[Critical Thinking]] | 概念 | 评价论所必需的认知技能，多元论因回避理性裁决而抑制其发展。 |
-> | [[Epistemic Agency]] | 概念 | 学习者在知识建构中自主权衡证据的主体性能力。 |
+> | [[Epistemic Agency]] | 概念 | 学习者在[[Knowledge Building Theory\|知识建构]]中自主权衡证据的主体性能力。 |
 > | [[Evaluative Judgement]] | 概念 | 依据规范标准权衡方案优劣的判断力，是突破多元论瓶颈的核心要素。 |
 > | [[Generative Artificial Intelligence]] | 概念 | 输出多元观点的智能环境，加剧多元论者的选择迷失。 |
-> | [[Man-Computer Symbiosis]] | 概念 | 人机共生探究情境，为多元主义认识立场的表征与支架干预提供场域。 |
+> | [[Man-Computer Symbiosis]] | 概念 | 人机共生探究情境，为多元主义认识立场的表征与支架干预提供[[Champ\|场域]]。 |
 > | [[Pluralism]] | 理论 | 多元主义理论，探讨多重视角共存与相对主义认识形态。 |
-> | [[Deanna Kuhn]] | 人物 | 论辩推理与认识论发展模型的主要提出者。 |
+> | [[Deanna Kuhn]] | 人物 | [[Argumentative Reasoning\|论辩推理]]与认识论发展模型的主要提出者。 |
 
 ---
 

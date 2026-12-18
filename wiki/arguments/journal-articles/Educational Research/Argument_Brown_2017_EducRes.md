@@ -38,6 +38,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Socioeconomic Status]]"
   - "[[Classroom Management]]"
+  - "[[Standardized Tests]]"
   - "[[Grade Retention]]"
   - "[[Data Literacy]]"
   - "[[Scaling Up]]"
@@ -87,14 +88,14 @@ sources:
   - "[[sources/Brown_2017_EducRes|Brown_2017_EducRes]]"
 status: draft
 created: 2026-09-15
-updated: 2026-12-08
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Brown_2017_EducRes"
 argument_key: "Argument_Brown_2017_EducRes"
 argument_display_title: "Combining the best of two worlds: A conceptual proposal for evidence-informed school improvement"
 argument_kind: "journal-article"
-argument_related_count: 56
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -187,7 +188,7 @@ DBDM 定义为系统分析校内现有数据源，并将分析结果应用于革
 > - **输入数据** 包含学生背景特征、家庭[[Socioeconomic Status|社会经济地位]]（Socioeconomic Status, SES）与过往学业记录等。
 > - **过程数据** 包含[[Classroom Observation|课堂教学观察]]记录、教学进度、[[Classroom Management\|课堂管理]]与师生互动质量。
 > - **情境数据** 包含学校[[Organizational Culture\|组织文化]]、社区环境、家长参与度与办学资源条件。
-> - **结果数据** 包含标准化测试成绩、形成性课堂测评、各学科及格率与[[Grade Retention\|留级]]率。
+> - **结果数据** 包含[[Standardized Tests|标准化测试]]成绩、形成性课堂测评、各学科及格率与[[Grade Retention\|留级]]率。
 > - **形成性转向与基于数据定位** DBDM 早期受美国《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》（No Child Left Behind Act, NCLB）驱动，过度聚焦终结性标准化考试用于行政问责；当代文献已转向形成性视角，承认决策不能由数据单一驱动，而应结合教师的专业经验与默会智慧，演化为基于数据或数据知情的决策（Lai and Schildkamp, 2013; Supovitz, 2010）。
 
 DBDM 的行动理论包含五大普遍阶段：设定目标、收集数据（围绕成因假设展开）、分析与质检（数据转化为信息，结合专业理解升华为知识）、落实改进举措、成效评估，且各阶段之间存在动态反馈回路。

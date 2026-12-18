@@ -7,7 +7,7 @@ aliases:
 summary: "以可测量的学习成果而非学科知识内容为中心的课程设计范式，广泛嵌入全球教育改革与绩效问责体系，但在社会实在论与比较教育批判中面临掏空学科知识与学术理解的质疑。"
 type: concept
 domain: "curriculum"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Academicity]]"
   - "[[Avatar]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
+  - "[[Standardized Tests]]"
   - "[[Discipline-Based Theory]]"
 related_theories:
   - "[[Curriculum Design Coherence Model]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-06-06
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -123,7 +124,7 @@ updated: 2026-12-17
 > - **地方多样性忽视批评** 标准化结果评估体系在跨地区推行时容易忽视[[Local Knowledge in Evidence-Based Policy|地方知识]]与文化差异。
 
 > [!warning|limits] 适用局限
-> 结果导向课程在缺乏明确学科知识骨架与师资课程设计能力支撑时，容易导致不同学校之间课程内容品质出现较大分化，且国际标准化测试结果常被工具化为政治问责依据。
+> 结果导向课程在缺乏明确学科知识骨架与师资课程设计能力支撑时，容易导致不同学校之间课程内容品质出现较大分化，且国际[[Standardized Tests|标准化测试]]结果常被工具化为政治问责依据。
 
 ---
 

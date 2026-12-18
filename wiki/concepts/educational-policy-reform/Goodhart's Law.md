@@ -7,7 +7,7 @@ aliases:
 summary: "治理与评估社会学中的核心经验定律：当一个量化指标被选定作为决策和控制的目标时，该指标就会立即失去其作为有效衡量尺度的价值；在科研治理与教育评价中表现为学者或机构针对发表篇数、影响因子、升学率与排名等量化指标展开策略性博弈、指标刷量与功利化合规，导致指标数值虚高而实质学术卓越与教育质量倒退。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 46
+related_count: 47
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -19,6 +19,7 @@ tags:
   - theme/higher-education
 related_concepts:
   - "[[Sociology of Valuation and Evaluation]]"
+  - "[[Standardized Tests]]"
   - "[[Original Innovation Capability]]"
   - "[[Document]]"
   - "[[Metascience]]"
@@ -73,13 +74,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Goodhart's Law
-> **古德哈特定律（Goodhart's Law）** 是治理科学、[[Bibliometric Analysis|文献计量学]]与教育[[Sociology of Valuation and Evaluation|评估社会学]]中的核心经验定律。其经典表述为：**“当一个量化测度被选定作为政策控制与利益分配的目标时，该测度就会立即失去其原有的有效信息价值。”** 在科研资助、大学治理与教育政策中，该定律揭示了当期刊发表篇数（Paper Counts）、[[Journal Impact Factor|期刊影响因子]]（Impact Factor）、大学排名位次或标准化测验均分等可量化代理指标被绑定于教职晋升、经费拨款与学校考核时，行动者必然展开策略性博弈与指标刷量（Metric Gaming），最终导致指标数值虚高而实质性[[Original Innovation Capability|原始创新]]与深层教育质量遭受系统性侵蚀。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 67–68)]]; [[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 538–540)]]
+> **古德哈特定律（Goodhart's Law）** 是治理科学、[[Bibliometric Analysis|文献计量学]]与教育[[Sociology of Valuation and Evaluation|评估社会学]]中的核心经验定律。其经典表述为：**“当一个量化测度被选定作为政策控制与利益分配的目标时，该测度就会立即失去其原有的有效信息价值。”** 在科研资助、大学治理与教育政策中，该定律揭示了当期刊发表篇数（Paper Counts）、[[Journal Impact Factor|期刊影响因子]]（Impact Factor）、大学排名位次或[[Standardized Tests|标准化测验]]均分等可量化代理指标被绑定于教职晋升、经费拨款与学校考核时，行动者必然展开策略性博弈与指标刷量（Metric Gaming），最终导致指标数值虚高而实质性[[Original Innovation Capability|原始创新]]与深层教育质量遭受系统性侵蚀。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 67–68)]]; [[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 538–540)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指标作为“无意图的观察标尺”时具有参考意义，但一旦作为“具有高利害关系的奖励标靶”，便会不可避免地诱发理性行动者的合规套利与反向适应。
@@ -122,7 +123,7 @@ updated: 2026-12-08
 > **跨国量化治理与教育窄化** 揭示超国家机构量化指标帝国如何通过硬事实排他性规训国家教育价值。
 
 > [!claim] [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]]
-> **跨国指标霸权与教育价值窄化假说** [[OECD]] 与[[World Bank|世界银行]]依托 [[PISA]] 等自指性量化指标行使[[Soft Power by Hard Facts|硬事实软权力]]。当各国政府将国际排名位次作为衡量教育改革成败的绝对标靶时，古德哈特定律促使政策制定者将课程资源向易于被标准化测验测量的应试技能倾斜，从而边缘化了深层文化理解、哲学批判反思与公民民主审议等难以简单量化的根本教育目标。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 538–540)]]
+> **跨国指标霸权与教育价值窄化假说** [[OECD]] 与[[World Bank|世界银行]]依托 [[PISA]] 等自指性量化指标行使[[Soft Power by Hard Facts|硬事实软权力]]。当各国政府将国际排名位次作为衡量教育改革成败的绝对标靶时，古德哈特定律促使政策制定者将课程资源向易于被[[Standardized Tests|标准化测验]]测量的应试技能倾斜，从而边缘化了深层文化理解、哲学批判反思与公民民主审议等难以简单量化的根本教育目标。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 538–540)]]
 
 ---
 

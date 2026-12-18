@@ -10,9 +10,9 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 16
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 22
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[Department for Education|英国教育部（Department for Education）]]"
 tags:
@@ -21,15 +21,20 @@ tags:
   - theme/selective-education
   - theme/educational-reform
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Tracking]]"
   - "[[Free School Meals]]"
   - "[[Cultural Capital]]"
   - "[[Analytical Stance]]"
   - "[[Comprehensive Education]]"
   - "[[Discourse]]"
+  - "[[Pragmatism in China]]"
+  - "[[Evidence-Based Education]]"
+  - "[[Learning Styles]]"
   - "[[Selective Education]]"
 related_theories: []
 related_methods:
+  - "[[Random Assignment]]"
   - "[[Discourse Analysis]]"
 related_instruments: []
 related_persons: []
@@ -43,10 +48,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Bainbridge_2022_ROE]]"
+  - "[[Argument_Cowen_2019_ERE]]"
 confidence: high
 status: active
 created: 2026-05-07
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -65,7 +71,7 @@ updated: 2026-12-08
 > [!policy-design] 政策设计
 > - **政策目标** 为学术潜质优异的学生提供高标准文理学术课程，储备高等教育与专业精英生源。[[Argument_Silova_2009_EE|(Silova, 2009, p. 24)]]
 > - **适用对象** 参加 11-plus 选拔性入学考试的 11 岁小学毕业生及英格兰 163 所存续文法学校。[[Argument_Bainbridge_2022_ROE|(Bainbridge et al., 2022, p. 3)]]
-> - **政策工具** 11-plus 认知能力与学业倾向标准化测验、高学术导向国家课程与选修组合、专项扩展基金（SSEF）。[[Argument_Bainbridge_2022_ROE|(Bainbridge et al., 2022, pp. 3, 18)]]
+> - **政策工具** 11-plus 认知能力与学业倾向[[Standardized Tests|标准化测验]]、高学术导向国家课程与选修组合、专项扩展基金（SSEF）。[[Argument_Bainbridge_2022_ROE|(Bainbridge et al., 2022, pp. 3, 18)]]
 > - **约束机制** 2006 年法定义务禁止设立任何新文法学校；招生名额受地方教育当局与独立基金会监管；严格依据分数线排序录取。
 
 > [!citation-card] 关键条文
@@ -128,11 +134,11 @@ updated: 2026-12-08
 > >
 > > - **批判研究立场** 贝恩布里奇等（2022）指出，政策制定者将 Ofsted 督导评级误用为实证科学证据，以此为借口向仅占 5% 的文法学校专项注资 5000 万英镑，制造了公共教育资源分配的内在矛盾。[[Argument_Bainbridge_2022_ROE|(Bainbridge et al., 2022, pp. 17–19)]]
 >
-> > [!axis] 选择性采信循证话语与随机试验议程盲区
-> > 探讨实验主义循证教育（EBE）为何难以检验文法学校等宏观结构性制度议题。
+> > [!axis] 选择性采信循证[[Discourse|话语]]与随机试验议程盲区
+> > 探讨[[Pragmatism in China|实验主义]][[Evidence-Based Education|循证教育]]（EBE）为何难以检验文法学校等宏观结构性制度议题。
 > >
 > > - **[[Random Assignment|随机分配]]的方法论边界** 选拔性文法学校究竟有助于还是有害于缩小弱势与优势学生差距，取决于中央政府的宏观制度抉择而非校长与教师的微观决策，无法通过[[Random Assignment|随机分配]]实验加以检验（Krauss, 2018；[[Argument_Cowen_2019_ERE|Cowen, 2019]]）。
-> > - **政治立场对证据的选择性过滤** 尽管非实验实证研究已强力表明文法学校无益于学业提升且加剧社会分化（Gorard & Siddiqui, 2018），但以尼克·吉布（Nick Gibb, 2017）为代表的保守党教育官员仍一边援引实验证据否定教师的课堂实践（如学习风格），一边对否定其政府所支持的文法学校政策的证据视而不见（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）。
+> > - **政治立场对证据的选择性过滤** 尽管非实验实证研究已强力表明文法学校无益于学业提升且加剧社会分化（Gorard & Siddiqui, 2018），但以尼克·吉布（Nick Gibb, 2017）为代表的保守党教育官员仍一边援引实验证据否定教师的课堂实践（如[[Learning Styles|学习风格]]），一边对否定其政府所支持的文法学校政策的证据视而不见（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）。
 
 > [!citation-card] 代表性评论
 > 议会辩论中对文法学校的道德化推崇，掩盖了实证研究关于选择性教育无效与加剧不平等的坚实证据。政策制定者将 Ofsted 评级与科学研究证据相混淆，维系了文法学校作为好学校的意识形态神话。[[Argument_Bainbridge_2022_ROE|(Bainbridge et al., 2022, pp. 17–19)]]

@@ -11,7 +11,7 @@ subtype: policy
 region: "global"
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 58
+fact_related_count: 59
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Absorptive Capacity]]"
   - "[[Development Turn in Comparative Education]]"
   - "[[Multilateral Development Bank]]"
+  - "[[Standardized Tests]]"
   - "[[Performance Pay]]"
   - "[[Inclusive Education]]"
   - "[[Neoliberalism]]"
@@ -91,7 +92,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -122,7 +123,7 @@ updated: 2026-12-15
 ---
 
 > [!timeline] 政策时间线
-> - **1990** 泰国宗滴恩世界全民教育大会开幕，155 国代表一致通过《世界全民教育宣言：满足基本学习需求》与配套行动纲领。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]；本次大会实质由[[World Bank|世界银行]]强力主导，标志着全球教育理念领导权从[[UNESCO|联合国教科文组织]]向[[Multilateral Development Bank|多边开发银行]]发生历史性转移，开启了以标准化测试、统一教材、凭证制与[[Performance Pay|绩效工资]]为特征的技术治理时代。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 466, 474)]]
+> - **1990** 泰国宗滴恩世界全民教育大会开幕，155 国代表一致通过《世界全民教育宣言：满足基本学习需求》与配套行动纲领。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]；本次大会实质由[[World Bank|世界银行]]强力主导，标志着全球教育理念领导权从[[UNESCO|联合国教科文组织]]向[[Multilateral Development Bank|多边开发银行]]发生历史性转移，开启了以[[Standardized Tests|标准化测试]]、统一教材、凭证制与[[Performance Pay|绩效工资]]为特征的技术治理时代。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 466, 474)]]
 > - **2000** 塞内加尔达喀尔世界教育论坛召开，164 国政府通过《达喀尔行动纲领：全民教育——实现我们的集体承诺》，明确确立 2015 年前达成的六大定量发展目标。
 > - **2002** [[World Bank|世界银行]]联合七国集团正式启动[[Global Partnership for Education|全民教育快车道倡议]]（EFA Fast Track Initiative，EFA-FTI），直接将跨国优惠无偿援助与发展中国家基础教育量化指标完成度挂钩。
 > - **2009** 在国别受援协调层面，新兴出资国（如中国驻喀麦隆使馆）开始列席由联合国教科文组织驻雅温得代表处召集的全民教育行业协调会，但双边援助项目与多边 EFA 监测体系仍处于相对分割状态。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 105, 107)]]

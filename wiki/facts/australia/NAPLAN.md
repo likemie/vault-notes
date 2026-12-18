@@ -11,9 +11,9 @@ subtype: program
 region: "australia"
 fact_region: "australia"
 fact_kind: "program"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2008–至今"
 initiator_organization: "澳大利亚教育部长理事会（MCEETYA / Education Council） / 澳大利亚课程、评估与报告局（ACARA）"
@@ -23,17 +23,20 @@ tags:
   - theme/accountability
   - region/australia
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Computerized Adaptive Testing]]"
   - "[[Test Production]]"
   - "[[School Inspection]]"
   - "[[Assemblage]]"
   - "[[Performativity]]"
   - "[[Heterogeneity]]"
+  - "[[Alienation]]"
   - "[[School Choice]]"
   - "[[Neoliberalism]]"
   - "[[Professional Judgment]]"
   - "[[National Large-Scale Assessments]]"
   - "[[Test-Based Accountability]]"
+  - "[[Datascape]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -50,7 +53,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 > [!claim] 项目定位
@@ -65,7 +68,7 @@ updated: 2026-12-12
 ---
 
 > [!claim] 核心干预／机制假说
-> 依据国家共同能力量规对全体学生实施标准化测验，通过生成横跨四个学段的纵向连续能力量表，监测全国最低国家标准达成情况并为学校教育改进提供精细诊断。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
+> 依据国家共同能力量规对全体学生实施[[Standardized Tests|标准化测验]]，通过生成横跨四个学段的纵向连续能力量表，监测全国最低国家标准达成情况并为学校教育改进提供精细诊断。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 测度学生在阅读、写作、语言规范（拼写、语法和标点）以及计算四大核心领域的素养达成水平，识别学业落后群体。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
@@ -108,7 +111,7 @@ updated: 2026-12-12
 > - **[[Assemblage|政策装配]]与治理模式调整** 经验研究表明，NAPLAN 数据构成了一种新型“政策装配”（policy assemblage），促成了联邦政府、州官僚机构、媒体与资本市场的联动运作。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
 > - **课程窄化与[[Performativity|表演性]]应试** 统考的常态化导致学校普遍削减艺术、科学和体育课时，大量开展模拟考题操练，诱发了广泛的教育表演主义与师生心理压力。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 256, 259)]]
 > - **次国家级问责的非对称加码** 地方各州在运用数据时展现出差异化的规制强度，部分州采取温和支持，而另一些州则引入刚性校长合同考核，展现出分权政体下的治理[[Heterogeneity|异质性]]。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
-> - **一线教师的专业失调与道德疏离** 昆士兰州的实证研究记录显示，在狭隘聚焦 NAPLAN 分数的高压问责下，部分教师感到士气低落且专业价值被贬损，陷入心存抵触却被迫照做（doing without believing）的道德疏离与专业失调状态（Daliri-Ngametua & Hardy, 2022；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, p. 49]]）。
+> - **一线教师的专业失调与道德[[Alienation|疏离]]** 昆士兰州的实证研究记录显示，在狭隘聚焦 NAPLAN 分数的高压问责下，部分教师感到士气低落且专业价值被贬损，陷入心存抵触却被迫照做（doing without believing）的道德疏离与专业失调状态（Daliri-Ngametua & Hardy, 2022；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, p. 49]]）。
 > - **层级化行政问责、商业渗透与学生情动伤害** 昆士兰州的实证观察揭示，系统效度压倒了教师关切的现场效度（Freebody & Wyatt-Smith, 2004, p. 43）；分管 20–30 余所学校的区域副主管（Assistant Regional Directors, ARDs）作为校长的直接上级，甚至会就仅有两名五年级学生的乡村学校年度分数波动向校长追责（Hardy, 2021, p. 163）。与此同时，教育企业依托报刊亭与超市售卖商业备考练习册将测评渗透进家庭日常，许多教师虽口头否认受其左右却在日常持续追踪读写算分数，学界与工会亦不断指出测验引发学生自我价值感丧失乃至自伤风险（Howell, 2016; Rice et al., 2016）。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 8–9, 12)]]
 
 ---
@@ -138,4 +141,4 @@ updated: 2026-12-12
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 将 NAPLAN 剖析为澳大利亚联邦分权体制下次国家级问责逐步加码与数据“政策装配”的典型案例（pp. 253, 256, 259–260）。
 > - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 转引昆士兰实证研究，指出 NAPLAN 狭隘分数问责引发教师道德疏离与专业失调，并引发对效度与新自由主义控管的学界批判（p. 49）。
-> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 通过昆士兰州教育亲历剖析 NAPLAN 中系统效度压倒现场效度、区域副主管行政追责与商业教辅进入家庭的复合数据景观效应（pp. 8–9, 12）。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 通过昆士兰州教育亲历剖析 NAPLAN 中系统效度压倒现场效度、区域副主管行政追责与商业教辅进入家庭的复合[[Datascape|数据景观]]效应（pp. 8–9, 12）。

@@ -7,10 +7,10 @@ aliases:
 summary: "将数字设备、网络资源、教师专业发展与学科教学法系统嵌入课堂教学的组织与课程改革。技术融入不同于单一软件干预或孤立设备配发，其评价需区分输入、输出与长短期结果，防范将技术成效狭隘化为短期统考分数的倾向。"
 type: concept
 domain: "educational-technology"
-related_count: 35
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 45
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept
   - educational-technology
@@ -19,8 +19,10 @@ tags:
   - program-evaluation
 related_concepts:
   - "[[Informationalization]]"
+  - "[[Instructional Design]]"
   - "[[Computer Simulation]]"
   - "[[Learner Autonomy]]"
+  - "[[Standardized Tests]]"
   - "[[School Leadership]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Academic Achievement]]"
@@ -28,6 +30,9 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Alienation]]"
+  - "[[Classroom Management]]"
+  - "[[Teacher Support for Students]]"
+  - "[[Formative Assessment]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Cognitive Offloading]]"
@@ -37,6 +42,7 @@ related_concepts:
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Differentiated Instruction]]"
   - "[[Variable]]"
+  - "[[Homework]]"
   - "[[Paradigm]]"
 related_theories:
   - "[[Behaviorism]]"
@@ -46,12 +52,16 @@ related_methods:
   - "[[Pre-test and Post-test]]"
   - "[[Formative Program Evaluation]]"
   - "[[Meta-analysis]]"
+  - "[[Statistical Significance]]"
 related_instruments: []
 related_persons:
+  - "[[Steven M. Ross]]"
+  - "[[Jennifer R. Morrison]]"
   - "[[Saravanan Gopinathan]]"
 related_facts:
   - "[[Singapore Ministry of Education]]"
   - "[[Azione LIM]]"
+  - "[[Baltimore County Public Schools]]"
   - "[[Students and Teachers Accessing Tomorrow]]"
   - "[[Every Student Succeeds Act]]"
   - "[[Thinking Schools, Learning Nation]]"
@@ -62,7 +72,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-23
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -76,7 +86,7 @@ updated: 2026-12-07
 > - **边界** 技术作为传递特定课程内容与教学策略的媒介载体，与教师教学法紧密交织；技术融入区别于单纯的硬件配发，也区别于单一封闭算法软件的短期试用。
 
 > [!citation-card|notitle] 技术作为教学传递载体的系统属性
-> 技术本质上是通过不同课程、教学设计和教学策略传递教学的载体媒介，缺乏作为独立“干预”的操作定义；因此，把各种技术应用混合成一个总体[[Effect Size|效应量]]，容易遮蔽核心项目、补充项目、教程、练习、模拟、[[Behaviorism|行为主义]]或认知取向设计之间的差异。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 113)]]
+> 技术本质上是通过不同课程、[[Instructional Design|教学设计]]和教学策略传递教学的载体媒介，缺乏作为独立“干预”的操作定义；因此，把各种技术应用混合成一个总体[[Effect Size|效应量]]，容易遮蔽核心项目、补充项目、教程、练习、模拟、[[Behaviorism|行为主义]]或认知取向设计之间的差异。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 113)]]
 >
 > *Technology is not an intervention per se, but rather a vehicle for delivering instruction via various curricula, instructional designs, and pedagogy... Combining studies into an overall effect size masks critical differences among core, supplemental, drill-and-practice, or [[Computer Simulation|simulation]] approaches.*
 
@@ -91,7 +101,7 @@ updated: 2026-12-07
 > | 维度 | 系统技术融入（Technology Infusion） | 单纯设备配发（Device Distribution） | 单一教育软件试用（Standalone Software） |
 > |---|---|---|---|
 > | **干预性质** | 涵盖硬件、课程、师训与教学法的复杂系统改革 | 物质基础设施与硬件设备的单向供给 | 针对特定知识点或技能的封闭程序干预 |
-> | **核心目标** | 重塑日常教与学形态，发展高阶探究素养 | 提高硬件普及率与生机比指标 | 提高特定标准化测验点位的刷题效率 |
+> | **核心目标** | 重塑日常教与学形态，发展高阶探究素养 | 提高硬件普及率与生机比指标 | 提高特定[[Standardized Tests\|标准化测验]]点位的刷题效率 |
 > | **教师角色** | 教学设计者与技术引导者，经历深度专业重构 | 仅承担设备保管与常规课堂纪律维护职责 | 充当软件使用考勤员与上机监督员 |
 > | **评价焦点** | 输入、即时产出、学习体验与长远发展多元诊断 | 交付数量、设备完好率与通网率 | 软件前[[Pre-test and Post-test\|后测]]分数增长与效应量点估计 |
 
@@ -119,7 +129,7 @@ updated: 2026-12-07
 > [!concept-proposition] 命题一｜技术融入属于交织硬件、课程与教学法的多组分复杂系统改革
 > **复杂系统属性与因果效应分离困境** 剖析技术融入在因果评估中的方法学特质，阐明技术作为中介载体与教学法、组织环境紧密交织的本质。
 >
-> > [!claim] Ross, S. M. and Morrison, J. R.
+> > [!claim] [[Steven M. Ross|Ross, S. M.]] and [[Jennifer R. Morrison|Morrison, J. R.]]
 > > **技术作为教学传递载体的系统性** 两位学者指出，教育技术研究长期陷入将“技术”视作单一独立干预的误区。在真实的学区与学校改革中，技术融入始终与教师专业发展、[[Personalized Learning|个性化学习]]策略、课程大纲调整及行政领导风格交织在一起。由于缺乏纯粹孤立的对照组，把所有技术项目打包合成单一[[Meta-analysis|元分析]]效应量必然会掩盖教学法差异；科学的评价必须将技术视作教学传递的复杂中介载体，采用[[Formative Program Evaluation|形成性项目评价]]全面追踪各组件的协同演变。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 113–115)]]
 
 ---
@@ -139,7 +149,7 @@ updated: 2026-12-07
 > > **缺乏证据设计的大规模硬件普及陷阱** 两位学者考察意大利全国互动白板行动（[[Azione LIM]]）指出，政府投入巨额公共财政为中小学普及数字硬件，但因缺乏高质量教学整合设计与基于证据的教学法培训，最终在学业产出上收效微弱。盲目的技术配发若缺少对课堂深度互动的支撑，容易[[Alienation|异化]]为形式主义的高成本投入。[[Argument_Pellegrini_2021_ECNUROE|(Pellegrini & Vivanet, 2021, p. 27)]]
 >
 > > [!claim] Ross, S. M. and Morrison, J. R.
-> > **多维成效衡量、课标上限与课堂管理挑战** 巴尔的摩郡公立学校 [[Students and Teachers Accessing Tomorrow|STAT]] 五年纵向评估表明，技术融入能显著推动课堂从教师主导转向伴随频繁数字工具使用的学生中心与差异教学，并提升教师支持满意度与改革基层存续力；但在州课程标准覆盖压力下，探究式与项目式等高阶策略面临时间与设计的实践上限，且设备入课堂会伴随玩游戏、上网与手机分心等课堂管理挑战（有经验的教师和学校可逐步缓解）。若在改革初期片面依据短期标准化测验成绩判定项目成败，将过早扼杀具备长远潜力的深层教学变革。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 110–113, 118–119, 123)]]
+> > **多维成效衡量、课标上限与[[Classroom Management|课堂管理]]挑战** [[Baltimore County Public Schools|巴尔的摩郡公立学校]] [[Students and Teachers Accessing Tomorrow|STAT]] 五年纵向评估表明，技术融入能显著推动课堂从教师主导转向伴随频繁数字工具使用的学生中心与差异教学，并提升[[Teacher Support for Students|教师支持]]满意度与改革基层存续力；但在州课程标准覆盖压力下，探究式与项目式等高阶策略面临时间与设计的实践上限，且设备入课堂会伴随玩游戏、上网与手机分心等课堂管理挑战（有经验的教师和学校可逐步缓解）。若在改革初期片面依据短期标准化测验成绩判定项目成败，将过早扼杀具备长远潜力的深层教学变革。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 110–113, 118–119, 123)]]
 
 ---
 
@@ -148,7 +158,7 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **复杂系统属性命题** | 技术融入是交织硬件、课程与教学法的复杂系统，不可还原为单一因果效应量 | 全校/全学区教育信息化项目评价、干预设计 | [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] |
 > | **国家总蓝图驱动命题** | 国家顶层规划与巨额财政注资能够快速突破硬件瓶颈并制度化技术融入课时 | 东亚强发展型国家教育现代化、顶层战略推进 | [[Argument_Gopinathan_2007_GSE\|Gopinathan (2007)]] |
-> | **评价多维反思命题** | 警惕盲目硬件配发陷阱，形成性评价须衡量学习参与、自主性与多样化产出 | 区域技术采纳决策、循证政策审查（如 [[Every Student Succeeds Act\|ESSA]]） | [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]]; [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] |
+> | **评价多维反思命题** | 警惕盲目硬件配发陷阱，[[Formative Assessment\|形成性评价]]须衡量学习参与、自主性与多样化产出 | 区域技术采纳决策、循证政策审查（如 [[Every Student Succeeds Act\|ESSA]]） | [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]]; [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] |
 
 ---
 
@@ -181,8 +191,8 @@ updated: 2026-12-07
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Gopinathan_2007_GSE\|Gopinathan (2007)]] | 新加坡全国中小学（第一阶段信息技术总蓝图，1997–2002） | 宏观政策投入与全国实施指标追踪 | 生机比、财政专款投入、技术融入教学时间占比 | 财政统筹斥资 20 亿新元；生机比从 5:1 优化至 2:1；硬性要求数字技术整合占课堂教学时间的 30% | 官方统计指标 | 证实国家战略意志与巨额专款能够强力打破硬件瓶颈，确立技术融入的制度化基准（p. 58） |
-> | [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] | 北卡罗来纳州 Mooresville 学区一对一笔记本项目（引述 Hull & Duch, 2018） | 学区级准实验与多年追踪评估 | 数学与阅读标准化测验分数、数字作业完成率 | 短期内学生测验成绩无显著提升，但中期数学成绩提升 0.13 SD；家庭网络可及性与数字化作业提交率上升 | 统计显著 | 验证技术融入对学业成就的滞后显现规律，同时研究者承认无法剥离具体生效组件（p. 114） |
-> | [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] | 美国巴尔的摩郡公立学校 STAT 全学区技术整合（2014–2019，10 学期每学期 10–37 校） | 五年多源[[Formative Program Evaluation\|形成性项目评价]]（课堂观察、问卷、访谈与 PARCC 趋势） | 课堂教学转型、教师支持满意度与 PARCC 熟练度趋势 | 累计 1,162 次 20 分钟课堂观察（评分者一致性 $\alpha = .972$）；教师问卷三年回应 2,209 / 1,798 / 1,901 人；学区整体 PARCC 熟练率低于 40% 且跨年级呈混合趋势 | 未做显著性检验（分类熟练度趋势比较） | 证实多源形成性评价支撑学生中心转型与跨越领导更替的基层存续，但无法证明独立因果提分效应（pp. 116–119） |
+> | [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] | 北卡罗来纳州 Mooresville 学区一对一笔记本项目（引述 Hull & Duch, 2018） | 学区级准实验与多年追踪评估 | 数学与阅读标准化测验分数、数字[[Homework\|作业]]完成率 | 短期内学生测验成绩无显著提升，但中期数学成绩提升 0.13 SD；家庭网络可及性与数字化作业提交率上升 | 统计显著 | 验证技术融入对学业成就的滞后显现规律，同时研究者承认无法剥离具体生效组件（p. 114） |
+> | [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] | 美国巴尔的摩郡公立学校 STAT 全学区技术整合（2014–2019，10 学期每学期 10–37 校） | 五年多源[[Formative Program Evaluation\|形成性项目评价]]（课堂观察、问卷、访谈与 PARCC 趋势） | 课堂教学转型、教师支持满意度与 PARCC 熟练度趋势 | 累计 1,162 次 20 分钟课堂观察（评分者一致性 $\alpha = .972$）；教师问卷三年回应 2,209 / 1,798 / 1,901 人；学区整体 PARCC 熟练率低于 40% 且跨年级呈混合趋势 | 未做[[Statistical Significance\|显著性检验]]（分类熟练度趋势比较） | 证实多源形成性评价支撑学生中心转型与跨越领导更替的基层存续，但无法证明独立因果提分效应（pp. 116–119） |
 
 ---
 

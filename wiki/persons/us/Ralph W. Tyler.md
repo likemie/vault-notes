@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 13
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[Instructional Design]]"
   - "[[Criterion-Referenced Test]]"
+  - "[[Standardized Tests]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Student Attitude]]"
   - "[[Variable]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-14
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-12-17
 
 > [!influence-path] 影响路径
 > - **理论路径** “泰勒原理”成为 20 世纪全球课程编制、[[Instructional Design|教学设计]]与逆向目标对齐的[[Criterion-Referenced Test|标准参照]]体系。
-> - **方法路径** 在“八年研究”中将教育评价界定为学生行为变化与预设目标的对照过程，拓展了标准化测验对[[Higher-Order Thinking Skills|高阶思维]]与[[Student Attitude|态度]]倾向的测查维度。
+> - **方法路径** 在“八年研究”中将教育评价界定为学生行为变化与预设目标的对照过程，拓展了[[Standardized Tests|标准化测验]]对[[Higher-Order Thinking Skills|高阶思维]]与[[Student Attitude|态度]]倾向的测查维度。
 > - **政策路径** 推动美国联邦教育评价制度化（NAEP），为后续英美教育研究聚焦可测[[Variable|变量]]与干预有效性奠定基础。[[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 98)]]
 
 > [!evidence-grid-a] 相关研究索引

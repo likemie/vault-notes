@@ -7,7 +7,7 @@ aliases:
 summary: "英格兰与苏格兰基础教育中由学校雇用的准专业人员，常规配置下因角色错位易导致学困生学业逆转；EEF 提炼七项循证建议并通过区域战役证实结构性优化能带来显著学业增益；跨国实证进一步揭示官方助教证据在英格兰被工具化挪用为财政裁员借口，而在苏格兰则遭到一线实践者凭借贡献型专长的坚决抵制。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Professional Support Staff]]"
   - "[[Document]]"
   - "[[Epistemology]]"
+  - "[[Standardized Tests]]"
   - "[[Heterogeneity]]"
   - "[[Professional Judgment]]"
   - "[[Variable]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-09-14'
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -139,7 +140,7 @@ updated: 2026-12-08
 > [!debates] 助教效能的[[Epistemology\|认识论]]与治理争议
 > 
 > > [!axis] 技术量化评估（[[Effect Size\|效应量]]低） vs 具身关怀价值（微观生态不可或缺）
-> > 探讨标准化测验效应量是否能完整衡量助教的全部专业价值。
+> > 探讨[[Standardized Tests|标准化测验]]效应量是否能完整衡量助教的全部专业价值。
 > > 
 > > - **标准化计量立场** 指出大规模测验表明常规助教并未带来明显的学业增分，反而耗费巨额财政预算。（[[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022]]）
 > > - **实践手艺与关怀立场** 强调助教在维持课堂心理安全感、处理严重行为突发问题、关照重度特殊需求儿童方面提供了不可替代的隐性支持，这些成效无法被短期标准化测验捕捉。（[[Argument_Kelly_2025_ROE\|Kelly et al., 2025]]）

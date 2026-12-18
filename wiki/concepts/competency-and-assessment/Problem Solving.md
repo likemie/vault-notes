@@ -10,7 +10,7 @@ aliases:
 summary: "指个体在面对阻碍且无直接算法可用时，通过表征初始状态、搜索算子空间、在多重约束下权衡取舍、应用启发式策略与现场排障调试，以克服障碍并达成目标状态的高级认知与实践过程。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 70
+related_count: 71
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -61,6 +61,7 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Learning Strategies]]"
   - "[[Computer Simulation]]"
+  - "[[Standardized Tests]]"
   - "[[Heterogeneity]]"
   - "[[Process Knowledge]]"
   - "[[Subject Didactics]]"
@@ -100,7 +101,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-05
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 > [!def] Problem Solving
@@ -226,7 +227,7 @@ updated: 2026-12-12
 > > - **[[Cognitive Offloading|认知外包]]批评者** 警告过度依赖[[Computer Simulation|虚拟仿真]]与代码生成会导致“捷径式学习”，削弱工程师在真实物理世界中的异常诊断与排障手感。[[Argument_Zhao_2025_JIntell|(Zhao et al., 2025, pp. 14–15)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 48, 52)]]
 
 > [!warning|limits] 适用局限
-> 纸笔标准化测验往往只能测查静态的陈述性推导，难以有效评估动态复杂问题解决（[[Creative Problem Solving|CPS]]）中的自适应调控能力与物理排障手艺；高阶表现性测验（如 [[Collegiate Learning Assessment|CLA+]] 任务）评分成本高昂，且易受被试作答动机波动影响。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 12–14)]]
+> 纸笔[[Standardized Tests|标准化测验]]往往只能测查静态的陈述性推导，难以有效评估动态复杂问题解决（[[Creative Problem Solving|CPS]]）中的自适应调控能力与物理排障手艺；高阶表现性测验（如 [[Collegiate Learning Assessment|CLA+]] 任务）评分成本高昂，且易受被试作答动机波动影响。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 12–14)]]
 
 ---
 

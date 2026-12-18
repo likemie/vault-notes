@@ -43,6 +43,7 @@ related_concepts:
   - "[[Electronic Design Automation]]"
   - "[[Emergence]]"
   - "[[Precompetitive Research]]"
+  - "[[Standardized Tests]]"
   - "[[Cost of Ownership]]"
   - "[[Fair Market Value]]"
 related_theories:
@@ -75,14 +76,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-04
-updated: 2026-12-12
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Macher_1998_CMR"
 argument_key: "Argument_Macher_1998_CMR"
 argument_display_title: "Reversal of Fortune? The Recovery of the U.S. Semiconductor Industry"
 argument_kind: "journal-article"
-argument_related_count: 38
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -296,7 +297,7 @@ issuing_organization: ""
 
 > [!quad-grid] 外部政策、[[University-Industry Collaboration|产学合作]]与制度要素的多维评估
 > - **研发联盟 [[Sematech]] 与 [[Semiconductor Research Corporation|SRC]] 的协同支持**
->   联盟放弃了建立集中式通用制造产线的初期设想，转向扶持本土半导体制造装备与材料（Semiconductor Manufacturing Equipment and Materials, SME）供应商，推广标准化测试规程与[[Cost of Ownership|所有权成本]]（Cost of Ownership, COO）模型；同时每年将 **1000 万至 1500 万美元** 经费转拨给 SRC 运营的[[Sematech Centers of Excellence|大学卓越中心]]（SCOE）网络，协同加州微电子创新与计算机研究机会计划（California MICRO Program）等州级公私匹配项目，共同支撑高校前沿微电子工艺探索。（pp. 121–122, 121 note 48）
+>   联盟放弃了建立集中式通用制造产线的初期设想，转向扶持本土半导体制造装备与材料（Semiconductor Manufacturing Equipment and Materials, SME）供应商，推广[[Standardized Tests|标准化测试]]规程与[[Cost of Ownership|所有权成本]]（Cost of Ownership, COO）模型；同时每年将 **1000 万至 1500 万美元** 经费转拨给 SRC 运营的[[Sematech Centers of Excellence|大学卓越中心]]（SCOE）网络，协同加州微电子创新与计算机研究机会计划（California MICRO Program）等州级公私匹配项目，共同支撑高校前沿微电子工艺探索。（pp. 121–122, 121 note 48）
 > - **[[1986 U.S.-Japan Semiconductor Trade Agreement|美日半导体贸易协定]]的复杂效应**
 >   价格底线机制设立[[Fair Market Value|公平市场价值]]（Fair Market Value, FMV）约束低价倾销，在催生短期存储器短缺的同时为韩国生产商切入市场提供了价格空间；20% 市场准入目标则帮助美国微处理器打入日本系统市场。
 > - **知识产权司法保护力度强化**

@@ -9,7 +9,7 @@ aliases:
 summary: "产学合作中最核心的定制化契约工具，企业向大学特定科研项目提供全额定向经费支持，标准条款包含前景知识产权的非排他免版税内部使用许可、限期商业独家谈判选择权及学术文章限期审查发表机制；在企业内部依赖学术参与团队实行两阶段监护机制以平衡学术长周期与季度交付节奏。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Industry Affiliate Program]]"
   - "[[Master Agreement]]"
   - "[[Academic Engagement Team]]"
+  - "[[Standardized Tests]]"
   - "[[Freedom to Operate]]"
   - "[[Indirect Costs of Research]]"
   - "[[Pre-negotiated IP Rights]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-11-11
 > | 契约工具类型 | 研发性质与目标 | 成果所有权（IP Ownership） | 企业商业转化权利 | 文章发表与公开规则 | 内部主导部门 |
 > |---|---|---|---|---|---|
 > | **赞助研究协议（SRA）** | 前瞻性、探索性原创科研，接受失败风险 | 归大学所有，发明人享有署名权 | 享非排他内部使用权及 6 个月独占商业谈判期 | 允许发表，企业享 30–60 天保密与专利审查期 | 中央 [[Academic Engagement Team\|AET]] 早期孵化，业务部后期接管 |
-> | **技术服务协议（[[Thinking Skills Assessment\|TSA]]）** | 标准化测试、分析与技术验证，无新理论 | 通常由企业拥有全部数据与产出 | 直接取得专有商业使用权 | 成果通常属于企业专有商业秘密，不公开发表 | 业务线产品工程团队独立管理 |
+> | **技术服务协议（[[Thinking Skills Assessment\|TSA]]）** | [[Standardized Tests\|标准化测试]]、分析与技术验证，无新理论 | 通常由企业拥有全部数据与产出 | 直接取得专有商业使用权 | 成果通常属于企业专有商业秘密，不公开发表 | 业务线产品工程团队独立管理 |
 > | **[[Industry Affiliate Program\|产业联盟计划]]（CAP）** | 前竞争共性技术扫描、人才培育与同行交流 | 基础算法开源共享，或由会员池共有 | 早期预览权、通用非排他使用或单独跟进 SRA | 全面公开发表，定期举行技术交流简报 | [[University-Industry Collaboration\|产学参与]]办公室与院系联合运作 |
 > | **企业赠款（Gifts）** | 学者好奇心驱动的基础探索与学科建设 | 大学完全拥有，无权利附带 | 无任何优先商业转化权利 | 学者享有完全无限制的发表自由 | 大学发展与校友联络基金会 |
 

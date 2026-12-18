@@ -6,7 +6,7 @@ aliases:
 summary: "作为德语教学理论传统的欧陆教学论（Didaktik），关注课程内容的选择价值、人性的教化目的与教学判断，在教育研究中用于协调规训与生成、内容与规范之间的复杂张力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 74
+related_count: 75
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Central Phenomenon]]"
   - "[[Knowledge Production]]"
+  - "[[Standardized Tests]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Reflexivity]]"
   - "[[Democratic Education]]"
@@ -93,7 +94,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-06'
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -180,7 +181,7 @@ updated: 2026-12-17
 > 教学行动立足于教师、学生与学科内容构成的三元关系。特哈特（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）运用[[Panopticism|全景敞视]]理论指出，当教学理论将师生互看与相互观察的双向可见性置于核心并抽离具体学科内容时，表面上的学生中心修辞便转化为隐性的微观控制，教学判断易退化为内化的全景自我监控机制。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 434–435)]]
 
 > [!claim] Hopmann, S.
-> **克制型教学与内容意义的生成性相遇** 斯特凡·霍普曼（[[Argument_Hopmann_2007_EERJ|Hopmann, 2007]]）论证，教学论各学派共同秉持[[Restrained Teaching|克制型教学]]（Restrained Teaching）原则。教学行动的核心专业判断体现于区分客观教学内容（Inhalt）与教育性内涵（Gehalt），通过审慎节制外部干预，在具体课堂相遇中为学生个体精神的世界性敞开提供可能。评价教学质量的准绳是教育意义的动态生成，而非标准化测试所测查的封闭掌握度。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 115–117)]]
+> **克制型教学与内容意义的生成性相遇** 斯特凡·霍普曼（[[Argument_Hopmann_2007_EERJ|Hopmann, 2007]]）论证，教学论各学派共同秉持[[Restrained Teaching|克制型教学]]（Restrained Teaching）原则。教学行动的核心专业判断体现于区分客观教学内容（Inhalt）与教育性内涵（Gehalt），通过审慎节制外部干预，在具体课堂相遇中为学生个体精神的世界性敞开提供可能。评价教学质量的准绳是教育意义的动态生成，而非[[Standardized Tests|标准化测试]]所测查的封闭掌握度。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 115–117)]]
 
 > [!claim] [[Hans-Joachim von Olberg|von Olberg, H.-J.]]
 > **一般教学论的四层[[Knowledge Integration|知识整合]]与[[Evidence-Based Teaching|循证教学论]]的方面局限** 汉斯-约阿希姆·冯·奥尔贝格（[[Hans-Joachim von Olberg]]）将教学论界定为研究“教的条件下的学习”的多层级知识形态。对照弗里德里希·W. 克朗（Friedrich W. Kron）2008 年的教学论五级范围谱系，以[[John Hattie|约翰·哈蒂]]（John Hattie）、罗伯特·J. 马扎诺（[[Robert Marzano|Robert J. Marzano]]）与[[Geoff Petty|杰夫·佩蒂]]（Geoff Petty）为代表的[[Evidence-Based Teaching|循证教学]]仅对应“学习过程调控理论”与“心理教学理论应用”两个较窄层级，且在目标论证、学校制度情境及课程内容关联上存在结构缺口，因此只构成一种单向度的方面教学论（Aspekt-Didaktik）。健全的专业教学要求教师在职业成长中将日常知识（Alltagswissen）、职业规则知识（Berufswissen）与系统科学知识（Wissenschaftliches Wissen）整合为专业知识（Professionswissen）。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51, 61–65)]]

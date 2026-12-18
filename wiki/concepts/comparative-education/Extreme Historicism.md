@@ -6,10 +6,10 @@ aliases:
 summary: "安德森与卡扎米亚斯等学者针对战后比较教育早期人文历史流派提出的批判性概念，指将各国教育制度视作完全由本土独特性文化与民族性格决定的不可通约产物，进而导致跨国比较丧失分析解释力并陷入比较不可能的认识论困境。"
 type: concept
 domain: "comparative-education"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/epistemology
   - subject/comparative-education
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Rich and Thick Description]]"
   - "[[Theories of Policy Change]]"
   - "[[Scientific Paradigm]]"
+  - "[[Standardized Tests]]"
   - "[[Context in Comparative Education]]"
   - "[[Alienation]]"
   - "[[Paradigm]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-18
 ---
 
 ---
@@ -124,7 +125,7 @@ updated: 2026-11-20
 >   - **核心主张** 教育制度完全依附于民族国家的文化独特性与历史积淀，只能依赖一手史料考据与单国个案[[Rich and Thick Description|深描]]展开纵向理解。
 >   - **分析局限** 陷入孤立主义，抗拒跨国横向分析工具，难以回答当代宏观[[Theories of Policy Change|政策变革]]的共变规律。
 > - **实证科学主义阵营（量化行为[[Scientific Paradigm|科学范式]] · 红方）**
->   - **核心主张** 比较教育必须成为检验假设的经验社会科学，依托跨国标准化测验（如 [[IEA]]）实施客观多变量统计控制。
+>   - **核心主张** 比较教育必须成为检验假设的经验社会科学，依托跨国[[Standardized Tests|标准化测验]]（如 [[IEA]]）实施客观多变量统计控制。
 >   - **分析局限** 抽空具体的历史制度土壤与文化意义，将复杂教育生态降格为去情境化的数字关联。
 
 ---

@@ -6,7 +6,7 @@ aliases:
 summary: "以理由权衡、有目的的反思判断和自我调节为核心，整合认知技能、思维倾向、领域知识与情境标准；在教育研究中用于设计教学、界定学习结果并检验课程与评估的构念效度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 144
+related_count: 145
 related_level: 14
 related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -77,6 +77,7 @@ related_concepts:
   - "[[Natural Order]]"
   - "[[Variable]]"
   - "[[Dependent Variable]]"
+  - "[[Standardized Tests]]"
   - "[[Domain Specificity]]"
   - "[[Critical Thinking Disposition]]"
   - "[[Jigsaw]]"
@@ -169,7 +170,7 @@ related_instruments:
 confidence: medium
 status: stable
 created: 2026-06-30
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 > [!def] Critical Thinking
@@ -446,7 +447,7 @@ updated: 2026-12-17
 >
 > | 一阶元分析 | 效应值 | 95% CI | 效应指标与模型 | $k$ / $N$ | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]]与[[Prediction Interval\|预测区间]] | 关键解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | [[Argument_Abrami_2015_RER\|Abrami et al. (2015)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.30"><span class="b6"></span></span>0.30 | [0.25, 0.34] | Hedges' $g+$ / [[Random-Effects Model\|随机效应模型]] | $k = 341$ / $N = —$ | [[Dependent Variable\|结果变量]]：教学干预对通用批判性思维技能的促进效应 | $Q(340) = 1,225.89, p = .001, I^2 = 72.27\%$ | 严格排除前实验与非标准化测验；通用批判性思维标准化测试结果 |
+> | [[Argument_Abrami_2015_RER\|Abrami et al. (2015)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.30"><span class="b6"></span></span>0.30 | [0.25, 0.34] | Hedges' $g+$ / [[Random-Effects Model\|随机效应模型]] | $k = 341$ / $N = —$ | [[Dependent Variable\|结果变量]]：教学干预对通用批判性思维技能的促进效应 | $Q(340) = 1,225.89, p = .001, I^2 = 72.27\%$ | 严格排除前实验与非[[Standardized Tests\|标准化测验]]；通用批判性思维标准化测试结果 |
 > | 同上 | <span class="mx-bar ef-bar" title="Hedges' g 0.57"><span class="b11"></span></span>0.57 | [0.47, 0.68] | Hedges' $g+$ / 随机效应模型 | $k = 97$ / $N = —$ | 结果变量：教学干预对[[Domain Specificity\|学科特异性]]批判性思维技能的促进效应 | $Q(96) = 544.32, p < .001, I^2 = 82.36\%$ | 排除前实验；包含学科特异性标准化（$g+=0.40$）与非标准化（$g+=0.65$）测验 |
 > | 同上 | <span class="mx-bar ef-bar" title="Hedges' g 0.23"><span class="b5"></span></span>0.23 | [0.06, 0.40] | Hedges' $g+$ / 随机效应模型 | $k = 25$ / $N = —$ | 结果变量：教学干预对[[Critical Thinking Disposition\|批判性思维倾向]]的促进效应 | $Q(24) = 82.32, p < .001, I^2 = 70.84\%$ | 排除前实验；采用 CCTDI 等自陈倾向问卷测量 |
 > | [[Argument_Zhao_2025_JIntell\|Zhao et al. (2025)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.691"><span class="b14"></span></span>0.691 | [0.464, 0.918] | Hedges' $g$ / [[Random-Effects Model\|随机效应模型]] | $k = 20$ / 29 项研究中 20 个效应量 | [[Dependent Variable\|结果变量]]：生成式 AI 对学生批判性思维技能的促进效应 | $Z = 5.973, p < .001$ | 综合 2022–2025 年实验证据，生成式 AI 辩论与提示脚手架显著促进论证评估与事实核验反思 |

@@ -11,9 +11,9 @@ title: "Argument_Wadhwa_2024_RER"
 argument_key: "Argument_Wadhwa_2024_RER"
 argument_display_title: "How consistent are meanings of evidence-based? A comparative review of 12 clearinghouses that rate the effectiveness of educational programs"
 argument_kind: "journal-article"
-argument_related_count: 89
-argument_related_level: 8
-argument_related_stars: "💎💎⭐⭐"
+argument_related_count: 90
+argument_related_level: 9
+argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
 journal: Review of Educational Research
 citation: "Wadhwa, M., Zheng, J., & Cook, T. D. (2024). How consistent are meanings of evidence-based? A comparative review of 12 clearinghouses that rate the effectiveness of educational programs. Review of Educational Research, 94(1), 3–32. https://doi.org/10.3102/00346543231152262"
@@ -72,6 +72,7 @@ related_concepts:
   - "[[Social-Emotional Learning]]"
   - "[[Learning Strategies]]"
   - "[[Alienation]]"
+  - "[[Gray Literature]]"
   - "[[Output-Oriented Governance]]"
   - "[[Paradigm]]"
   - "[[Epistemology]]"
@@ -133,7 +134,7 @@ sources:
 part_of: ""
 status: active
 created: 2026-05-05
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 ---
 
@@ -435,7 +436,7 @@ updated: 2026-12-13
 > 1. **首要解释：证据综合与最高评级门槛差异 (Standards for Research Synthesis)**
 >    单项具有统计显著性的 RCT/QED 即可满足某些中心的最高推荐（如 NDPC），但要达到 Blueprints 或 CEBC 的高等级，必须跨越双重严苛门槛——至少 2 项独立样本 RCT、必须有独立评估者、必须在干预结束后 12 个月展现持续效果。这种门槛悬殊构成了高等级评价不一致的最主要根源。
 > 2. **次要重要解释：纳入研究池与文献检索差异 (Differences in Included Studies)**
->    不同清算中心的审查更新时间不同、文献检索资金预算悬殊（WWC 拥有超 1 亿美元资助，能进行极为详尽的灰色文献与委托报告筛查），且对入库文献有硬性门槛限制（如 CMFR 与 CEBC 强制要求同行评审期刊发表，而其他中心大量吸纳机构评估报告）。
+>    不同清算中心的审查更新时间不同、文献检索资金预算悬殊（WWC 拥有超 1 亿美元资助，能进行极为详尽的[[Gray Literature|灰色文献]]与委托报告筛查），且对入库文献有硬性门槛限制（如 CMFR 与 CEBC 强制要求同行评审期刊发表，而其他中心大量吸纳机构评估报告）。
 > 3. **调节解释一：评估结果域的分化 (Differences in Analyzed Outcomes)**
 >    如 WWC 严格按结果域分别评级（在拼读上推荐而在理解上不推荐），而其他中心往往跨域给出单一综合得分，导致使用者跨中心比较时产生混淆。
 > 4. **调节解释二：同名项目不同变体与版本混淆 (Differences in Program Variants)**

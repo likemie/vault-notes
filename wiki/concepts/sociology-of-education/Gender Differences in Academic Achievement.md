@@ -8,7 +8,7 @@ aliases:
 summary: "男女学生在学业成绩、微观学术任务及认知信念上呈现的系统性差异。既有实证揭示女生在平时总评与良构/劣构任务上普遍领先，其机制受学校规范适应、学习动机投入、能力可塑性信念及关系性认知方式的共同驱动。"
 type: concept
 domain: "sociology-of-education"
-related_count: 36
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -20,6 +20,7 @@ tags:
   - metax
 related_concepts:
   - "[[Academic Achievement]]"
+  - "[[Standardized Tests]]"
   - "[[School Norm Adaptation]]"
   - "[[Student Motivation]]"
   - "[[Epistemological Beliefs]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-06
-updated: 2026-11-03
+updated: 2026-12-18
 ---
 
 （[[Academic Achievement|学业成就]]性别差异）
@@ -72,7 +73,7 @@ updated: 2026-11-03
 ---
 
 > [!def] Gender Differences in Academic Achievement
-> [[Academic Achievement\|学业成就]]性别差异（gender differences in academic achievement）是指在特定教育与学科情境中，男女学生在学业平均分、标准化测验、微观任务表现及认知信念上呈现出的系统性分化，以及这些分化与[[School Norm Adaptation\|学校规范适应]]、[[Student Motivation|学习动机]]、[[Epistemological Beliefs\|认识论信念]]和性别角色社会化之间的深层关联。[[Argument_Lekhal_2015_Paideia\|(Lekhal et al., 2015, p. 76)]]; [[Argument_Lodewyk_2007_EducPsych\|(Lodewyk, 2007, pp. 321-322)]]
+> [[Academic Achievement\|学业成就]]性别差异（gender differences in academic achievement）是指在特定教育与学科情境中，男女学生在学业平均分、[[Standardized Tests|标准化测验]]、微观任务表现及认知信念上呈现出的系统性分化，以及这些分化与[[School Norm Adaptation\|学校规范适应]]、[[Student Motivation|学习动机]]、[[Epistemological Beliefs\|认识论信念]]和性别角色社会化之间的深层关联。[[Argument_Lekhal_2015_Paideia\|(Lekhal et al., 2015, p. 76)]]; [[Argument_Lodewyk_2007_EducPsych\|(Lodewyk, 2007, pp. 321-322)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 它是学生内部认知信念、动机投入、行为调控与外部学校评价体制在长周期交互下的多维产物。

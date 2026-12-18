@@ -10,7 +10,7 @@ summary: "由 Sue Duval 与 Richard Tweedie（2000）开发的一种用于检测
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 22
+method_related_count: 23
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Logic Model]]"
   - "[[Cooperative Learning]]"
   - "[[Problem-Based Learning]]"
+  - "[[Gray Literature]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -123,7 +124,7 @@ updated: 2026-12-13
 > | 优势 (Strengths) | 局限 (Limitations) |
 > |---|---|
 > | 能够直接给出**偏倚校正后的具体[[Effect Size\|效应量]]与[[Confidence Interval\|置信区间]]**，突破了失安全数只能检验假设的缺陷 | 严重依赖“漏斗图不对称必然源于[[Publication Bias\|发表偏倚]]”的前提假定 |
-> | 非参数估计，无需对未发表研究的效应分布做过于严苛的参数先验设定 | 在研究间存在高度真实[[Heterogeneity\|异质性]]时容易误判，导致过度填补并产生保守偏倚 |
+> | 非参数估计，无需对[[Gray Literature\|未发表研究]]的效应分布做过于严苛的参数先验设定 | 在研究间存在高度真实[[Heterogeneity\|异质性]]时容易误判，导致过度填补并产生保守偏倚 |
 > | 结果直观，可通过[[Funnel Plot\|漏斗图]]可视化呈现填补后的完整证据图景 | 在多水平嵌套或文献重叠复杂数据中需结合多水平[[Meta-regression\|元回归]]谨慎解释 |
 
 ---

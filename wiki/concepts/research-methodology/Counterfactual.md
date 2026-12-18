@@ -10,7 +10,7 @@ aliases:
 summary: "因果推断中通过构建与设想原因不存在时的潜在结果以识别真实因果效应的核心推理机制，在实证研究中依托控制组与随机分配构建无偏反事实代理"
 type: concept
 domain: "research-methodology"
-related_count: 70
+related_count: 73
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Variable]]"
   - "[[Order Effects]]"
+  - "[[Regression to the Mean]]"
   - "[[Selection Bias]]"
   - "[[Internal Validity]]"
   - "[[Independent Variable]]"
@@ -45,10 +46,10 @@ related_concepts:
   - "[[Hawthorne Effect]]"
   - "[[Mimesis]]"
   - "[[Logic Model]]"
+  - "[[Document]]"
   - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Statistical Analysis Plan]]"
   - "[[Researcher Degrees of Freedom]]"
-  - "[[Document]]"
   - "[[System-Wide Improvement]]"
 related_theories:
   - "[[Potential Outcomes Framework]]"
@@ -67,6 +68,7 @@ related_methods:
   - "[[Career Shuffling Method]]"
   - "[[Cluster Randomized Trials]]"
   - "[[Regression Discontinuity Design]]"
+  - "[[Meta-analysis]]"
   - "[[Effect Size]]"
 related_persons:
   - "[[Pierre Azoulay]]"
@@ -93,13 +95,14 @@ related_arguments:
   - "[[Argument_Fortunato_2018_Science]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
 related_instruments:
   - "[[EEF Padlock Security Rating]]"
 confidence: high
 status: draft
 created: 2026-06-17
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -119,7 +122,7 @@ updated: 2026-12-09
 
 > [!boundary]- 概念边界
 > - 不等于 单纯前[[Pre-test and Post-test\|后测]]对比（Pre-post Comparison） — 前后测只记录了干预组自身随时间推移的变化，混杂了学生生理心理自然成熟、测试[[Order Effects\|练习效应]]与外部环境干扰，缺乏真正的无干预反事实对照。
-> - 不等于 观察性统计相关与[[Covariate Adjustment\|协变量调整]] — 统计回归控制虽然能在数学上调整已知可测混淆因素，但无法排除未观测混淆变量（Unobserved Confounders）与[[Selection Bias|选择偏差]]，不能等同于实验诱导的反事实状态。
+> - 不等于 观察性统计相关与[[Covariate Adjustment\|协变量调整]] — [[Regression to the Mean|统计回归]]控制虽然能在数学上调整已知可测混淆因素，但无法排除未观测混淆变量（Unobserved Confounders）与[[Selection Bias|选择偏差]]，不能等同于实验诱导的反事实状态。
 > - 不等于 纯思辨性哲学思想实验 — 现代实证科学中的反事实要求通过大样本[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trial, RCT）或高质量准实验，在真实世界中构建可度量、可复现的实体对照组代理。
 
 ---
@@ -247,7 +250,7 @@ updated: 2026-12-09
 > - **对照组污染与[[Hawthorne Effect\|霍桑效应]]** 在学校实地研究中，控制组教师可能通过非正式交流[[Mimesis|模仿]]实验组做法（对照污染），或因意识到处于对照状态而改变日常行为（霍桑效应/补偿性均等），从而扭曲真实的反事实基准。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 54–55)]]
 > - **非实验情境下的混淆假设风险** 在缺乏[[Random Assignment\|随机分配]]的观察性研究中，反事实推论极度依赖“可忽略性假设”（Ignorability），若遗漏关键未测[[Variable\|变量]]，反事实估计将产生严重系统性偏倚。
 > - **反事实对照组强度盲区** 现行教育证据审查机制严审研究的[[Internal Validity\|内部效度]]与偏倚控制，却普遍未审查反事实对照组本身是否具备证据支持、清晰[[Logic Model\|逻辑模型]]或足够使用强度（Jacob et al., 2019）；与低质量、低强度常规方案对照的干预在实验评比中天然占优，而与成熟高强度方案竞争的项目反而更难达标。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 112)]]
-> - **历史演变的反事实与元分析平均化约束** 跨约 30 年积累的元分析证据反映的是干预相对于当时常规教学反事实的效果（Lemons et al., 2014; Bracht & Glass, 1968），且文献往往较少详述对照组做法；在累积元分析中，不同情境的反事实与干预实例化被一同平均，因此只能提示高胜算与低胜算的相对概率，若本校日常教学与原研究对照组差异较大，实际成效可能大相径庭。[[Argument_Higgins_2016_IJRME\|(Higgins & Katsipataki, 2016)]]
+> - **历史演变的反事实与[[Meta-analysis|元分析]]平均化约束** 跨约 30 年积累的元分析证据反映的是干预相对于当时常规教学反事实的效果（Lemons et al., 2014; Bracht & Glass, 1968），且[[Document|文献]]往往较少详述对照组做法；在累积元分析中，不同情境的反事实与干预实例化被一同平均，因此只能提示高胜算与低胜算的相对概率，若本校日常教学与原研究对照组差异较大，实际成效可能大相径庭。[[Argument_Higgins_2016_IJRME\|(Higgins & Katsipataki, 2016)]]
 
 ---
 

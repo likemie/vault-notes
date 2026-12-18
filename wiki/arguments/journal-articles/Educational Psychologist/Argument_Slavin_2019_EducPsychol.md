@@ -9,7 +9,7 @@ title: "Argument_Slavin_2019_EducPsychol"
 argument_key: "Argument_Slavin_2019_EducPsychol"
 argument_display_title: "How evidence-based reform will transform research and practice in education"
 argument_kind: "journal-article"
-argument_related_count: 105
+argument_related_count: 106
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -61,6 +61,7 @@ related_concepts:
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Seed Funding]]"
   - "[[Developer-Made Measures]]"
+  - "[[Standardized Tests]]"
   - "[[Gatekeepers]]"
   - "[[School Leadership]]"
   - "[[Academic Achievement]]"
@@ -142,7 +143,7 @@ related_persons:
   - "[[Nancy Madden]]"
 status: draft
 created: 2026-05-01
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 ---
 
@@ -264,7 +265,7 @@ updated: 2026-12-08
 
 > [!policy-design] 循证资助管线确立的方法学质量约束
 > - **剔除自编过度对齐测验** 严格排除[[Developer-Made Measures\|开发者自编测验]]，根除[[Effect Size\|效应量]]被人为虚夸 50% 至 100% 的虚假繁荣。
-> - **强制第三方标准化独立测量** 统一采用具有国家公信力的成熟标准化测验与统考数据库，确保跨项目横向可比。
+> - **强制第三方标准化独立测量** 统一采用具有国家公信力的成熟[[Standardized Tests|标准化测验]]与统考数据库，确保跨项目横向可比。
 > - **切断开发者利益冲突** 强制引入无商业利益关联的独立第三方评估团队，彻底阻断实验者期望偏差。
 
 > [!sub-claim] 2. 面向实践者的独立证据审查系统打破信息壁垒

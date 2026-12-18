@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 54
+fact_related_count: 55
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Grandes Ecoles]]"
   - "[[Phonological Awareness]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Teacher Professional Agency]]"
   - "[[Praxeology]]"
   - "[[Student Attitude]]"
@@ -88,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-24
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-12-17
 
 > [!dev-timeline] 组织发展历程
 > - **1997–1998 — 筹建与专家选拔期** 美国国会通过拨款法案指令成立 NRP。[[National Academy of Sciences|美国国家科学院]]（NAS）与[[National Research Council|国家研究委员会]]（NRC）高级官员亚历山德拉·威格多（Alexandra Wigdor）与 [[National Institute of Child Health and Human Development|NICHD]] 负责人[[G. Reid Lyon|里德·里昂]]（G. Reid Lyon）主导遴选规则，确立“以专业知识为唯一标准、将政治意识形态关在门外”的专家准入原则，最终组建由马里兰[[Grandes Ecoles|大学校]]长唐纳德·兰根伯格（Donald N. Langenberg）为主席的 14 人专家委员会。与此同时，国会资深幕僚斯威特查阅包括 NRC 在内的科研机构资料并咨询 20–25 位认知心理学专家，将 NRP 关注的拼读与实验标准内化为 [[Reading Excellence Act|REA]] 的法定定义。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, p. 32)]]; [[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 9–10)]]
-> - **1998–2000 — 循证审查与里程碑报告发布** 委员会召开多次全国公开听证会，设立[[Phonological Awareness|语音意识]]、拼读、流畅性、词汇、理解及计算机辅助教学等亚专业小组。2000 年 4 月，委员会向国会正式提交旗舰报告《教儿童阅读：阅读科学文献的循证评估及其对教学的启示》（*Teaching Children to Read*），确立了著名的“五大阅读支柱”（Big Five）。委员会任务完成后于 2000 年底正式解散。
+> - **1998–2000 — 循证审查与里程碑报告发布** 委员会召开多次全国公开听证会，设立[[Phonological Awareness|语音意识]]、拼读、流畅性、词汇、理解及[[Computer-Assisted Instruction|计算机辅助教学]]等亚专业小组。2000 年 4 月，委员会向国会正式提交旗舰报告《教儿童阅读：阅读科学文献的循证评估及其对教学的启示》（*Teaching Children to Read*），确立了著名的“五大阅读支柱”（Big Five）。委员会任务完成后于 2000 年底正式解散。
 > - **2001–至今 — 制度化遗产与政治化发酵** NRP 报告的审查标准与核心结论被小布什政府几乎原封不动写入 2001 年《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（NCLB），直接催生了年均预算达 10 亿美元的“[[Reading First|阅读优先]]”（Reading First）联邦专项拨款，成为塑造 21 世纪美国识字教育政策的最核心制度遗产。但在随后实施中，该标准的排他性实验偏好引发了关于限制学术多元与[[Teacher Professional Agency|教师专业自主权]]的激烈反弹。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 31–33)]]
 
 ---

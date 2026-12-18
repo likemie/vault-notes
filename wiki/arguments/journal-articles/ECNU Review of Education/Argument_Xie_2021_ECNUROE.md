@@ -35,7 +35,9 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Information and Computer Technology]]"
   - "[[Document]]"
+  - "[[Standardized Tests]]"
   - "[[Developer-Made Measures]]"
+  - "[[Gray Literature]]"
   - "[[Heterogeneity]]"
   - "[[Doctoral Dissertation]]"
   - "[[Sampling Error]]"
@@ -91,6 +93,12 @@ related_facts:
   - "[[What Works Clearinghouse]]"
   - "[[Best Evidence Encyclopedia]]"
   - "[[Evidence for ESSA]]"
+  - "[[eMINTS]]"
+  - "[[ASSISTments]]"
+  - "[[Carnegie Learning High School Math Solution]]"
+  - "[[DreamBox Learning]]"
+  - "[[Time to Know]]"
+  - "[[Spatial Temporal Math]]"
   - "[[Gaokao]]"
 related_arguments: []
 sources:
@@ -104,9 +112,9 @@ title: "Argument_Xie_2021_ECNUROE"
 argument_key: "Argument_Xie_2021_ECNUROE"
 argument_display_title: "What can China learn from evidence-based educational reform? A comparative review of educational technology programs' effects on mathematics achievement"
 argument_kind: "journal-article"
-argument_related_count: 67
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 75
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "ECNU Review of Education"
 ---
@@ -158,7 +166,7 @@ journal: "ECNU Review of Education"
 > [!proc] 系统综述与元分析四步操作规程
 > 1. **全域检索与引文追踪** 以 `educational technology`、`instructional technology`、`computer-assisted instruction`、`experiment`、`trial`、`intervention`、`treatment` 为检索词检索 1960–2018 年中英文数据库，并核查既往综述与合格[[Document|文献]]的参考文献。
 > 2. **七项标准严格筛选** 依次核验：主题为教育技术对数学成绩的影响；采用前测–后测–对照组设计（对照组接受传统教学）；随机分配或前测匹配以保证初始等价；干预时长不少于 12 周（确保真实学校情境下的可复制性）；实施于中国大陆或美国且排除仅针对学习障碍等特殊群体的研究；采用量化且对对照组公平的数学测验；报告效应量或提供可计算数据。
-> 3. **六维研究特征编码** 对合格研究按学段（中国 1–6/7–12 年级；美国 K–5/6–12 年级）、发表年代、组别设计（RCT / QED）、结果测量（标准化测验 / [[Developer-Made Measures|研究者自编测验]]）、[[Sample Size Determination|样本量]]（1–200、201–500、501–1,000、>1,000）与发表类型（已发表 / 未发表灰色文献）进行分类编码。
+> 3. **六维研究特征编码** 对合格研究按学段（中国 1–6/7–12 年级；美国 K–5/6–12 年级）、发表年代、组别设计（RCT / QED）、结果测量（[[Standardized Tests|标准化测验]] / [[Developer-Made Measures|研究者自编测验]]）、[[Sample Size Determination|样本量]]（1–200、201–500、501–1,000、>1,000）与发表类型（已发表 / 未发表[[Gray Literature|灰色文献]]）进行分类编码。
 > 4. **效应量计算与模型检验** 计算调整前测与协变量后的标准化均值差，运行[[Fixed-Effect Model|固定效应]]与随机效应模型，结合 $Q$ 检验与 $Z$ 检验判断[[Heterogeneity|异质性]]与总体效应显著性。
 
 > [!sample-panel]- 样本与材料快照
@@ -259,12 +267,12 @@ journal: "ECNU Review of Education"
 > [!row-contrast] 2010 年以来中美有效教育技术数学项目证据分级
 > | 国家与项目名称 | ESSA 证据等级 | 平均效应量 | 代表性评估研究 | 核心干预类型 |
 > |---|---|---|---|---|
-> | **美国 · eMINTS** | Strong | .15 | Meyers et al. (2016) | [[Inquiry-Based Learning\|探究式教学]]专业发展与 1:1 硬件环境 |
-> | **美国 · ASSISTments** | Strong | .18 | Roschelle et al. (2016) | 在线[[Homework\|作业]]评估平台配合教师教练支持 |
-> | **美国 · Carnegie Learning High School Math Solution** | Strong | .03 | Pane et al. (2014) | 传统教材与自适应软件混合代数课程 |
-> | **美国 · DreamBox Learning** | Strong | .11 | Wang and Woodworth (2011) | K–8 [[Gamification\|游戏化]]自适应在线数学系统 |
-> | **美国 · Time to Know** | Promising | .31 | Rosen and BeckHill (2012) | 1:1 笔记本电脑[[Blended Learning\|混合教学]]与驻校辅导 |
-> | **美国 · ST Math** | Promising | .08 | Rutherford et al. (2014) | 补充性在线视觉动画谜题课程 |
+> | **美国 · [[eMINTS]]** | Strong | .15 | Meyers et al. (2016) | [[Inquiry-Based Learning\|探究式教学]]专业发展与 1:1 硬件环境 |
+> | **美国 · [[ASSISTments]]** | Strong | .18 | Roschelle et al. (2016) | 在线[[Homework\|作业]]评估平台配合教师教练支持 |
+> | **美国 · [[Carnegie Learning High School Math Solution]]** | Strong | .03 | Pane et al. (2014) | 传统教材与自适应软件混合代数课程 |
+> | **美国 · [[DreamBox Learning]]** | Strong | .11 | Wang and Woodworth (2011) | K–8 [[Gamification\|游戏化]]自适应在线数学系统 |
+> | **美国 · [[Time to Know]]** | Promising | .31 | Rosen and BeckHill (2012) | 1:1 笔记本电脑[[Blended Learning\|混合教学]]与驻校辅导 |
+> | **美国 · [[Spatial Temporal Math\|ST Math]]** | Promising | .08 | Rutherford et al. (2014) | 补充性在线视觉动画谜题课程 |
 > | **中国大陆 · [[Rural Education Action Program\|REAP]]** | Strong | .18 | Lai et al. (2015); Mo et al. (2013); Mo, Zhang, Luo, et al. (2014); Mo, Zhang, Wang, et al. (2014) | 课余双人共机动画数学游戏补救辅导 |
 > | **中国大陆 · 计算机辅助探究学习** | Moderate | .44 | Gao (2013); Liu (2012); Yuan (2012); Zheng (2014) | 问题情境创设与软件探究实验 |
 > | **中国大陆 · 几何画板辅助教学** | Moderate | .42 | He (2015); Liu (2013) | 动态几何软件演示图形变换 |

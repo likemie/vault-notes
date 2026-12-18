@@ -9,10 +9,10 @@ aliases:
 summary: "由美国哲学学会主持、Peter Facione 领衔 46 位国际学者达成的里程碑式共识报告，系统确立了批判性思维的六大核心认知技能与七大情意倾向双元框架"
 type: theory
 theory_field: "curriculum"
-theory_related_count: 27
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 35
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 tags:
   - theme/critical-thinking
   - educational-philosophy
@@ -25,37 +25,45 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Open-Mindedness]]"
   - "[[Lifelong Learning]]"
+  - "[[Construct]]"
   - "[[Critical Thinking Disposition]]"
   - "[[Metacognition]]"
   - "[[Phronesis]]"
-  - "[[Construct]]"
-  - "[[Mentorship]]"
+  - "[[Document]]"
+  - "[[Necessary and Sufficient Conditions]]"
   - "[[Habitus]]"
   - "[[Scaffolding]]"
+  - "[[Mentorship]]"
+  - "[[Research Question]]"
+  - "[[Standardized Tests]]"
   - "[[Generic Skills]]"
   - "[[Variable]]"
 related_theories:
   - "[[Ennis's Curricular Typology]]"
 related_methods:
+  - "[[Selective Coding]]"
   - "[[Delphi Technique]]"
   - "[[Experimental Research]]"
+  - "[[Research Synthesis]]"
+  - "[[Intervention Research]]"
   - "[[Meta-analysis]]"
   - "[[Confidence Interval]]"
 related_instruments:
-  - "[[California Critical Thinking Disposition Inventory]]"
   - "[[California Critical Thinking Skills Test]]"
   - "[[Ennis-Weir Critical Thinking Essay Test]]"
+  - "[[California Critical Thinking Disposition Inventory]]"
 related_persons:
+  - "[[Peter Facione]]"
   - "[[Robert Ennis]]"
   - "[[Matthew Lipman]]"
-  - "[[Peter Facione]]"
+  - "[[Richard Paul]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Abrami_2015_RER]]"
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -64,7 +72,7 @@ updated: 2026-12-14
 > - **解释对象** [[Critical Thinking|批判性思维]]（Critical Thinking）的本质内涵、核心构成要素、[[Operationalization|操作化]]定义及其在教育评估中的通用标准。
 > - **理论问题** 回应 20 世纪 80 年代批判性思维领域派系林立、定义模糊、测量工具缺乏统一[[Construct Validity|构念效度]]基准的学界困境。
 > - **理论类型** 规范性与操作化共识理论框架（Normative & Operational Consensus Framework）。
-> - **知识位置** 处于教育哲学、认知心理学与[[Higher-Order Thinking Skills|高阶思维]]教学的交汇核心，与 [[Ennis's Curricular Typology]] 等课程模式理论相呼应，并成为后续大型实证综述（[[Argument_Abrami_2015_RER|Abrami et al., 2008, 2015]]）的核心编码基准。
+> - **知识位置** 处于教育哲学、认知心理学与[[Higher-Order Thinking Skills|高阶思维]]教学的交汇核心，与 [[Ennis's Curricular Typology]] 等课程模式理论相呼应，并成为后续大型实证综述（[[Argument_Abrami_2015_RER|Abrami et al., 2008, 2015]]）的[[Selective Coding|核心编码]]基准。
 
 > [!claim] 核心判断
 > 批判性思维是一种有目的的、自我调节的判断过程，展现为解释、分析、评价、推论、说明和自我调节六大核心认知技能，并由追求真理、[[Open-Mindedness|思想开放]]、审慎分析、系统条理、思维自信、探究好奇与认知成熟七大情意倾向共同驱动；认知技能与情意倾向共同构成理性公民与[[Lifelong Learning|终身学习]]者的双元支柱。[[Argument_Abrami_2015_RER|(Abrami et al., 2015, pp. 277–278)]]
@@ -78,8 +86,8 @@ updated: 2026-12-14
 
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 由美国哲学学会（American Philosophical Association，APA）于 1988–1989 年发起，[[Peter Facione|彼得·法西昂]]（Peter A. Facione）担任首席研究员，于 1990 年发布《德尔菲批判性思维共识报告》（Facione, 1990，转引自后述综合研究）。
-> - **原初问题** 20 世纪 80 年代末批判性思维的理论定义与测评工具高度分散，教学干预与测量构念脱节，难以开展跨研究定量综合。
-> - **理论资源与材料** 汇集来自哲学、教育学、心理学与物理学等领域的 46 位国际学者，涵盖 [[Robert Ennis|罗伯特·恩尼斯]]（Robert Ennis）、[[Matthew Lipman|马修·李普曼]]（Matthew Lipman）、理查德·保罗（Richard Paul）、哈维·西格尔（Harvey Siegel）与约翰·麦克佩克（John McPeck）等代表人物。
+> - **原初问题** 20 世纪 80 年代末批判性思维的理论定义与测评工具高度分散，教学干预与测量[[Construct|构念]]脱节，难以开展跨研究定量综合。
+> - **理论资源与材料** 汇集来自哲学、教育学、心理学与物理学等领域的 46 位国际学者，涵盖 [[Robert Ennis|罗伯特·恩尼斯]]（Robert Ennis）、[[Matthew Lipman|马修·李普曼]]（Matthew Lipman）、[[Richard Paul|理查德·保罗]]（Richard Paul）、哈维·西格尔（Harvey Siegel）与约翰·麦克佩克（John McPeck）等代表人物。
 > - **形成路径** 通过多轮[[Delphi Technique|德尔菲法]]历时两年反复征询、整合与投票（95% 专家赞成将技能与情意倾向并列），将批判性思维操作化为六大认知技能与七大情意倾向的双元架构。[[Argument_Abrami_2015_RER|(Abrami et al., 2015, pp. 277–278)]]
 
 ---
@@ -129,21 +137,21 @@ updated: 2026-12-14
 > 早期批判性思维研究因缺乏权威共识，测验工具与教学干预经常脱节，难以实现跨研究定量综合。德尔菲报告明确界定解释、分析、评价、推论、说明与自我调节六大核心技能，使研究者得以据此筛选真正测量批判性思维的标准化工具（如 [[California Critical Thinking Skills Test|CCTST]] 与 [[Ennis-Weir Critical Thinking Essay Test|Ennis-Weir]]），从而建立跨情境可比的实证评估标准。[[Argument_Abrami_2015_RER|(Abrami et al., 2015, pp. 277–278)]]
 
 > [!example|notitle]
-> [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] 严格以德尔菲技能框架作为文献纳入与编码基准，在 341 项标准化实验与准[[Experimental Research|实验研究]]中测得通用批判性思维技能总体干预效应为 $g+ = 0.30$（95% [[Confidence Interval|CI]] $[0.25, 0.34]$），在 97 项学科特异技能测验中测得 $g+ = 0.57$（95% CI $[0.47, 0.68]$），印证了该构念在跨研究综合中的稳健性。
+> [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] 严格以德尔菲技能框架作为[[Document|文献]]纳入与编码基准，在 341 项标准化实验与准[[Experimental Research|实验研究]]中测得通用批判性思维技能总体干预效应为 $g+ = 0.30$（95% CI $[0.25, 0.34]$），在 97 项学科特异技能测验中测得 $g+ = 0.57$（95% CI $[0.47, 0.68]$），印证了该构念在跨[[Research Synthesis|研究综合]]中的稳健性。
 
-> [!theory-proposition] 命题二｜认知技能与情意倾向的协同互动构成高阶思维迁移的必要条件
+> [!theory-proposition] 命题二｜认知技能与情意倾向的协同互动构成高阶思维迁移的[[Necessary and Sufficient Conditions|必要条件]]
 > 德尔菲专家组以 95% 的高赞成率确认，脱离情意倾向的认知技能容易退化为巧言令色的诡辩术（Sophistry），而缺乏认知技能的情意倾向则流于盲目热情。有效的批判性思维教学需要将技能训练与[[Habitus|习性]]培养结合，通过[[Scaffolding|认知脚手架]]与[[Mentorship|导师制]]榜样示范同步促进两个支柱的发展。[[Argument_Abrami_2015_RER|(Abrami et al., 2015, pp. 277–278, 296–298)]]
 
 > [!example|notitle]
-> [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] 对 25 项情意倾向干预研究的[[Meta-analysis|元分析]]表明，教学干预在提升技能（$g+ = 0.30$）的同时也能显著提升情意倾向（$g+ = 0.23$，95% CI $[0.06, 0.40]$），且融入导师制干预时倾向增益达到峰值（$g+ = 0.38$）。
+> [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] 对 25 项情意倾向[[Intervention Research|干预研究]]的[[Meta-analysis|元分析]]表明，教学干预在提升技能（$g+ = 0.30$）的同时也能显著提升情意倾向（$g+ = 0.23$，95% CI $[0.06, 0.40]$），且融入导师制干预时倾向增益达到峰值（$g+ = 0.38$）。
 
 ---
 
 > [!theory-use] 框架入口
-> - **研究问题** 界定和测量课程改革、教学干预或评估工具是否真正培养了批判性思维技能与情意倾向。
-> - **分析对象与单位** 课程大纲目标、标准化测验题项、课堂教学策略以及学习者个体的论证表现与自陈倾向。
+> - **[[Research Question|研究问题]]** 界定和测量课程改革、教学干预或评估工具是否真正培养了批判性思维技能与情意倾向。
+> - **分析对象与单位** 课程大纲目标、[[Standardized Tests|标准化测验]]题项、课堂教学策略以及学习者个体的论证表现与自陈倾向。
 > - **需要的材料** 标准化批判性思维测试成绩（如 CCTST、Ennis-Weir）、情意倾向量表（如 CCTDI）、学科测评结果与教学干预设计文档。
-> - **解释目标** 区分通用认知技能、学科特异技能与情意倾向三类产出，检验教学干预的构念覆盖度与净效应。
+> - **解释目标** 区分[[Generic Skills|通用认知技能]]、学科特异技能与情意倾向三类产出，检验教学干预的构念覆盖度与净效应。
 
 > [!theory-framework] 命题如何转化为分析维度
 >

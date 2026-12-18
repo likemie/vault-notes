@@ -6,7 +6,7 @@ aliases:
 summary: "Bourdieu 场域理论概念，指场域中被自然化为理所当然的正统信念，通过结构安排而非显性强制维持其合法性"
 type: concept
 domain: "sociology-of-education"
-related_count: 24
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,11 +23,13 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Tracking]]"
   - "[[Paradigm]]"
+  - "[[Natural Order]]"
   - "[[School Leadership]]"
   - "[[Intellectual-Social Divide]]"
   - "[[Talent Assumption]]"
   - "[[Nerd]]"
   - "[[New Public Management]]"
+  - "[[Standardized Tests]]"
   - "[[Epistemology]]"
   - "[[Operationalization]]"
   - "[[Determinism]]"
@@ -50,7 +52,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-09
-updated: 2026-11-20
+updated: 2026-12-18
 ---
 
 ---
@@ -95,7 +97,7 @@ updated: 2026-11-20
 ---
 
 > [!concept-proposition] 命题一｜场域内的 doxa 通过制度结构自然化特定标准，从而排除了对评估前提的追问
-> **制度安排的去政治化机制** 在教育治理与学校场域中，doxa 将特定知识观、能力观或成败归因固化为自然秩序，使“谁设定标准”退出公共讨论。
+> **制度安排的去政治化机制** 在教育治理与学校场域中，doxa 将特定知识观、能力观或成败归因固化为[[Natural Order|自然秩序]]，使“谁设定标准”退出公共讨论。
 
 > [!claim] [[Scott Eacott|Eacott, S.]]
 > **[[School Leadership|学校领导力]]中的“证据本位”doxa** 澳大利亚新南威尔士州校长培养项目将“证据本位策略”作为“什么有效”的自明框架，从而把“学校成功的衡量标准由谁设定”与“谁决定什么重要”等根本前提排除在讨论之外。[[Argument_Eacott_2011_JEAH|(Eacott, 2011, p. 50)]]
@@ -114,7 +116,7 @@ updated: 2026-11-20
 
 > [!example] 学校场域与教育治理中的 doxa 运作案例
 > - **智识-社交分离与[[Talent Assumption|天赋假设]]的相互锚定** 在美国高中场域中，“智力先天固定”与“社交魅力先天固定”的信念相互锚定，使“擅长一方必不擅长另一方”成为常识，进而催生对 [[Nerd]] 同伴群体的骚扰与排斥；这种排斥源于学校场域的特定结构性 doxa。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 96–98)]]
-> - **[[New Public Management|新公共管理]]（NPM）的 doxa 置换** NPM 渗透教育场域表现为经济-政治场域的 doxa（效率、可测量、竞争）逐步置换教育本位与专业自治，标准化测试、排名与能力框架构成其制度化载体。
+> - **[[New Public Management|新公共管理]]（NPM）的 doxa 置换** NPM 渗透教育场域表现为经济-政治场域的 doxa（效率、可测量、竞争）逐步置换教育本位与专业自治，[[Standardized Tests|标准化测试]]、排名与能力框架构成其制度化载体。
 > - **科学建构前的[[Epistemological Break|认识论断裂]]** 研究者自身亦嵌入特定场域，须将促成 doxic 体验的前科学表征与认知图式一并提交科学审查，方能开展科学建构。[[Argument_Eacott_2015_EPT|(Eacott, 2015, p. 320)]]
 
 ---

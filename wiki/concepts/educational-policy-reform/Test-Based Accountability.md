@@ -10,7 +10,7 @@ aliases:
 summary: "以学生标准化考试成绩评估、监督和规制学校与教师教学实践的制度安排，核心在于将评价结果制度化地与奖惩考核挂钩，是全球教育治理中的显著特征之一"
 type: concept
 domain: "educational-policy-reform"
-related_count: 67
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Grade Retention]]"
   - "[[Student Mobility]]"
   - "[[Bilingual Education Policy]]"
+  - "[[Standardized Tests]]"
   - "[[Critical Thinking]]"
   - "[[Global Education Reform Movement]]"
   - "[[New Public Management]]"
@@ -96,7 +97,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 ---
@@ -177,7 +178,7 @@ updated: 2026-12-16
 > **问责与改革的情境化调和** 这类命题挑战将考试问责与教学改革绝对二分对立的观点，探讨在特定历史文化与[[School Leadership\|学校领导力]]作用下，两者实现协同与扩展性改造的条件。
 
 > [!claim] Boardman, A. G. & Woodruff, A. L.
-> **测试对特定技能教学的框架支持** 高利害考试不应被绝对负面看待，部分教师能从标准化测试中受益，因为测试为特定技能教学提供了清晰框架。[[Argument_Wang_2025_CE\|(Boardman & Woodruff, 2004, 引自 Wang & McLaughlin, 2025, p. 588)]]
+> **测试对特定技能教学的框架支持** 高利害考试不应被绝对负面看待，部分教师能从[[Standardized Tests|标准化测试]]中受益，因为测试为特定技能教学提供了清晰框架。[[Argument_Wang_2025_CE\|(Boardman & Woodruff, 2004, 引自 Wang & McLaughlin, 2025, p. 588)]]
 
 > [!claim] Solomon, Y. & Lewin, C.
 > **改革目标与问责目标的平衡** 在特定条件下，考试问责目标与教育创新目标能够建立平衡。[[Argument_Wang_2025_CE\|(Solomon & Lewin, 2016, 引自 Wang & McLaughlin, 2025, p. 588)]]

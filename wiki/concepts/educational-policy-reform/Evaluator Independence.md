@@ -10,7 +10,7 @@ aliases:
 summary: "要求实证干预评估由与项目开发者无经济利益或学术隶属关联的独立团队完成的方法学准则，用于消除研发者自研自评导致的效应量夸大并确立循证最高认证。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 51
+related_count: 52
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Developer-Made Measures]]"
   - "[[Selection Bias]]"
   - "[[Publication Bias]]"
+  - "[[Standardized Tests]]"
   - "[[Causality]]"
   - "[[Statistical Analysis Plan]]"
   - "[[Replication in Education Research]]"
@@ -81,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-22
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -144,7 +145,7 @@ updated: 2026-12-08
 > **方法学偏倚与内隐利益** 研发者在学术声誉与商业转化动机的驱动下，在测验工具选择与数据采集环节存在固有的自利倾向，破坏测量的客观性。
 
 > [!claim] Wadhwa et al.
-> **自评[[Effect Size\|效应量]]的虚高规律** 元评估表明，开发者自评研究所报告的平均效应量在统计上系统性高于独立第三方评估，且测验工具的贴合度是解释这一差距的核心来源。采用自编测验的研究不仅夸大干预真实效能，而且在独立团队尝试进行全州标准化测验复制时往往难以重现预期的因果效应。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 11–15)]]
+> **自评[[Effect Size\|效应量]]的虚高规律** 元评估表明，开发者自评研究所报告的平均效应量在统计上系统性高于独立第三方评估，且测验工具的贴合度是解释这一差距的核心来源。采用自编测验的研究不仅夸大干预真实效能，而且在独立团队尝试进行全州[[Standardized Tests|标准化测验]]复制时往往难以重现预期的因果效应。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 11–15)]]
 
 ---
 

@@ -11,7 +11,7 @@ summary: "基于潜在特质与概率函数的现代心理测量与测验理论�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 30
+method_related_count: 31
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
   - method/quantitative
 related_concepts:
   - "[[Computerized Adaptive Testing]]"
+  - "[[Standardized Tests]]"
   - "[[Unit of Analysis]]"
   - "[[Epistemology]]"
   - "[[Variable]]"
@@ -61,7 +62,7 @@ related_instruments: []
 confidence: high
 status: stable
 created: 2026-07-24
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-07
 > 项目反应理论（Item Response Theory, IRT；又称潜在特质理论 Latent Trait Theory）是现代心理与教育测量学的核心量化建模方法体系。该方法假设个体的可观测测验反应由不可直接观测的潜在特质（Latent Traits, $\theta$）与测验题目的内在计量属性（难度、区分度、伪猜测率）共同决定的非线性数学概率函数所支配；其核心计量突破在于实现了**题目参数估计的样本无关性（Sample Invariance）** 与**受试者能力估计的测验题目无关性（Item Invariance）**，为跨时空测验等值、[[Computerized Adaptive Testing\|计算机自适应测验]]（Computerized Adaptive Testing, CAT）与大规模国家教育监测题库标定提供了根本方法学支撑。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch24\|(Ch24, 24.5 节)]]; [[Argument_Hartong_2018_GSE\|(Hartong, 2018, pp. 140–141)]]
 
 > [!method-scope] 方法范围
-> - **研究对象** 个体在标准化测验、量表[[Questionnaire\|问卷]]或认知任务中的离散反应数据（二分作答如对/错，或多分类等级作答如[[Likert Scale\|李克特量表]]评分）。
+> - **研究对象** 个体在[[Standardized Tests|标准化测验]]、量表[[Questionnaire\|问卷]]或认知任务中的离散反应数据（二分作答如对/错，或多分类等级作答如[[Likert Scale\|李克特量表]]评分）。
 > - **问题类型** 潜在特质测度、题目质量诊断、跨群体与历时测验等值、题目偏差检验（[[Differential Item Functioning]], DIF）、自适应个性化测评算法构建。
 > - **[[Unit of Analysis\|分析单位]]** 被试个体、题目项（Item）、测验分量表以及群体水平的能力分布。
 > - **输出形式** 被试潜在特质得分（$\theta$）及其个性化测量[[Standard Error\|标准误]]、题目特征曲线（Item Characteristic Curve, [[Intraclass Correlation Coefficient\|ICC]]）、测验信息函数（Test Information Function, TIF）与等值能力量规。

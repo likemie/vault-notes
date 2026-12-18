@@ -12,9 +12,9 @@ title: "Argument_Cowen_2015_CHESS"
 argument_key: "Argument_Cowen_2015_CHESS"
 argument_display_title: "Making the most of the evidence: Evidence-based policy in the classroom"
 argument_kind: "report"
-argument_related_count: 69
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 70
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 issuing_organization: Durham University
 citation: "Cowen, N., Cartwright, N., Virk, B., & Mascarenhas-Keyes, S. (2015). Making the most of the evidence: Evidence-based policy in the classroom. CHESS Working Paper No. 2015–03, Durham University."
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Implementation Fidelity]]"
   - "[[Programme Fidelity vs Adaptation]]"
+  - "[[Standardized Tests]]"
   - "[[Research Utilization]]"
   - "[[External Validity]]"
   - "[[Literature Review]]"
@@ -108,7 +109,7 @@ sources:
 part_of: ""
 status: draft
 created: "2026-05-01"
-updated: 2026-12-08
+updated: 2026-12-18
 year: 2015
 doi: ""
 citation_aliases:
@@ -129,7 +130,7 @@ source_language: en
 > [!concept-lens] 阅读透镜
 > - **对象** 涵盖医学与教育领域的 EBP 实施[[Document|文献]]（含[[Systematic Review|系统综述]]与美国实践指南）、EEF 工具包内容，以及英格兰 12 所中小学 22 位教师与学校管理人员的[[Elite Interview|精英访谈]]资料（pp. 3–18）。
 > - **张力** 集中化[[Educational Evidence Clearinghouses|证据清算中心]]（Educational Evidence Clearinghouses）提供的跨样本平均效应量（在某处有效）与学校高度异质化的社会经济情境（对我们有效）之间存在[[Causality|因果推断]]鸿沟，而严格[[Implementation Fidelity|实施忠实度]]与情境化调适（[[Programme Fidelity vs Adaptation|项目忠实性与适应]]）在实践中形成持续张力（pp. 5–6, 11–13, 35–36）。
-> - **贡献** 结合哲学因果推理与一线教师访谈，揭示标准化测试指标与教育标准办公室（[[Ofsted|Office for Standards in Education, Children's Services and Skills]], Ofsted）问责制对[[Research Utilization|证据使用]]的制度性扭曲，并提出以流动性（fluidity）替代机械忠实度（fidelity）的实施视角及具体政策建议（pp. 35–40）。
+> - **贡献** 结合哲学因果推理与一线教师访谈，揭示[[Standardized Tests|标准化测试]]指标与教育标准办公室（[[Ofsted|Office for Standards in Education, Children's Services and Skills]], Ofsted）问责制对[[Research Utilization|证据使用]]的制度性扭曲，并提出以流动性（fluidity）替代机械忠实度（fidelity）的实施视角及具体政策建议（pp. 35–40）。
 
 ---
 

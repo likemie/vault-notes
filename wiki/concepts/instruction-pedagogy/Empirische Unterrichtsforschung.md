@@ -10,7 +10,7 @@ aliases:
 summary: "德国教育学界在PISA震荡后经历“急剧经验转向”而崛起为主流的核心研究范式；以经验社会科学、心理测量与因果推断为方法根基，探究“学校实际是怎样的”而非规范性“学校应当是怎样的”，打破了人文学派普通教学论（Allgemeine Didaktik）对教育独特性与不可测教化传统的垄断，将素养、能力与课堂互动转化为量化实证指标。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 57
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Scientific Hegemony]]"
   - "[[Visible Learning]]"
   - "[[Streetlight Effect]]"
+  - "[[Instructional Psychology]]"
   - "[[Research Translation]]"
   - "[[Output-Oriented Governance]]"
   - "[[Empiricism]]"
@@ -87,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-12-06
+updated: 2026-12-18
 ---
 
 ---
@@ -170,7 +171,7 @@ updated: 2026-12-06
 > - **2000–2003 — PISA 震荡引爆“急剧经验转向”** 国际测评惨败促使政界与社会对形而上学思辨彻底失去耐心，教育心理学与实证教学研究团队迅速填补制度真空，主导《[[Eckhard Klieme|克利梅]]报告》与国家教育标准研制。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 621, 627)]]
 > - **2004 至今 — 确立[[Evidence-Based Education|循证教育]]治理的[[Scientific Hegemony|学术霸权]]** 柏林教育质量发展所（[[Institute for Educational Quality Improvement|IQB]]）设立，[[Gesamtstrategie zum Bildungsmonitoring|国家教育监测总体战略]]成型，实证教学研究成为联邦与各州科研资助重点，稳固占据德国教育科学核心主导地位。
 > - **2014 — 德语区借引《[[Visible Learning|可见的学习]]》反思过程-结果范式与“[[Streetlight Effect|路灯效应]]”** [[Ewald Terhart|特哈特]]主持编撰《讨论中的[[John Hattie|哈蒂]]研究》（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]），借由审读哈蒂二阶[[Meta-meta-analysis|元综合]]，剖析实证教学研究的过程-结果范式陷入“路灯效应”，指出唯分数测量系统性排斥了道德判断、审美陶冶与文化反思等不可度量维度，警惕技术官僚主义与教室美国化倾向。
-- **2018 — “陌生的姐妹”定位与[[Offer-Use Model|供给-使用模型]]的对话契机** 特哈特（[[Argument_Terhart_2018_AllgemeineDidaktik|Terhart, 2018]]）将一般教学论与教学心理学的关系界定为“陌生的姐妹”（fremde Schwestern），剖析双方因源自教师教育传统与心理学学科脉络而产生的科学观及方法论互相批评，并主张以[[Offer-Use Model|供给-使用模型]]促进跨范式互补（pp. 90–95）。
+- **2018 — “陌生的姐妹”定位与[[Offer-Use Model|供给-使用模型]]的对话契机** 特哈特（[[Argument_Terhart_2018_AllgemeineDidaktik|Terhart, 2018]]）将一般教学论与[[Instructional Psychology|教学心理学]]的关系界定为“陌生的姐妹”（fremde Schwestern），剖析双方因源自教师教育传统与心理学学科脉络而产生的科学观及方法论互相批评，并主张以[[Offer-Use Model|供给-使用模型]]促进跨范式互补（pp. 90–95）。
 
 ---
 

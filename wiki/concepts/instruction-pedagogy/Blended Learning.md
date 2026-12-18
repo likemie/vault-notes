@@ -10,10 +10,10 @@ aliases:
 summary: "有机结合面对面实体课堂教学与数字化在线学习环境的教学模式，通过整合物理临场交互、异步自主探究与自适应智能支架，重构学习时空并促进深层理解与高阶思维发展。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 37
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 42
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/instruction
   - theme/pedagogy
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Curriculum Alignment]]"
   - "[[Learning Management Systems]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[AI Agent in Education]]"
   - "[[Epistemology]]"
   - "[[Evaluative Judgement]]"
@@ -58,8 +59,13 @@ related_arguments:
   - "[[Argument_Zhao_2025_JIntell]]"
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
   - "[[Argument_Du_Yuan_2026_AIS]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 related_methods:
   - "[[Meta-analysis]]"
+related_facts:
+  - "[[Carnegie Learning High School Math Solution]]"
+  - "[[Every Student Succeeds Act]]"
+  - "[[Time to Know]]"
 confidence: high
 status: active
 created: 2026-09-05
@@ -165,7 +171,7 @@ updated: 2026-12-18
 ---
 
 > [!dev-timeline] 混合式学习的概念演化
-> - **1990s 末–2000s 初 — 媒体补充与技术初兴阶段** 随着早期网络课程管理系统（CMS/[[Learning Management Systems|LMS]]）的普及，高校开始尝试将实体面授与课后在线公告、文本论坛相结合，概念多被狭义定义为“面对面教学与计算机辅助教学的混合”。
+> - **1990s 末–2000s 初 — 媒体补充与技术初兴阶段** 随着早期网络课程管理系统（CMS/[[Learning Management Systems|LMS]]）的普及，高校开始尝试将实体面授与课后在线公告、文本论坛相结合，概念多被狭义定义为“面对面教学与[[Computer-Assisted Instruction|计算机辅助教学]]的混合”。
 >
 >   *此阶段侧重于教学资料的数字化分发与行政事务管理。*
 >
@@ -246,4 +252,4 @@ updated: 2026-12-18
 > - [[Argument_Zhao_2025_JIntell|Zhao et al. (2025)]] — 在生成式 AI 促进学生[[Higher-Order Thinking Skills|高阶思维]]的[[Meta-analysis|元分析]]中，将混合式学习作为核心教学模式调节[[Variable|变量]]（$k = 22, g = 0.525, p < 0.001$），实证确证了双轨探究环境在激发学生逻辑排错与反思评估中的稳健促学价值，促学效果显著超越传统讲授式课堂。
 > - [[Argument_Du_Yuan_2026_AIS|Du and Yuan (2026)]] — 将混合学习拓展为人机混合认知与关系性主体性协同的新范式，论证线下面对面研讨在注入[[Epistemic Friction|认知摩擦]]与防范算法依赖中的战略价值。
 > - [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] — 揭示职业教育在开发混合式教学与工控仿真课程中，因各州人事考核仍沿用纯讲授课时标准而面临的教师工时与体制瓶颈（p. 10）。
-> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 收录美国混合教材与自适应软件 MATHia 的 Carnegie Learning 高中代数（ESSA 强证据，$d = .03$）及 Time to Know 混合教学（有前景证据，$d = .31$）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 收录美国混合教材与自适应软件 [[Carnegie Learning High School Math Solution|MATHia]] 的 Carnegie Learning 高中代数（[[Every Student Succeeds Act|ESSA]] 强证据，$d = .03$）及 [[Time to Know]] 混合教学（有前景证据，$d = .31$）。

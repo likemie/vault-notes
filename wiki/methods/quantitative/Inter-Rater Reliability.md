@@ -10,7 +10,7 @@ summary: "多位独立评判者使用同一工具对相同对象评分时彼此�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 66
+method_related_count: 67
 method_related_level: 6
 method_related_stars: "💎💎"
 method_related_color: "#dcfce7"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Observer Drift]]"
   - "[[Halo Effect]]"
   - "[[Construct Validity]]"
+  - "[[Standardized Tests]]"
   - "[[Document]]"
   - "[[Homophily]]"
   - "[[Construct]]"
@@ -94,7 +95,7 @@ related_theories:
   - "[[Classical Test Theory]]"
 status: active
 created: 2026-06-01
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 > [!def] Inter-Rater Reliability
@@ -126,7 +127,7 @@ updated: 2026-12-12
 在研究方法架构中，评分者间信度构成了连接微观[[Qualitative Observation|质性观察]]与宏观计量分析的质量中介层。
 
 > [!method-stack] 测量架构与信度类型谱系
-> - **研究设计** 结构化[[Classroom Observation|课堂观察]]、大规模教育调查、标准化测验阅卷、[[Qualitative Content Analysis|质性内容分析]]、[[Systematic Review|系统综述]][[Document|文献]]筛选。
+> - **研究设计** 结构化[[Classroom Observation|课堂观察]]、大规模教育调查、[[Standardized Tests|标准化测验]]阅卷、[[Qualitative Content Analysis|质性内容分析]]、[[Systematic Review|系统综述]][[Document|文献]]筛选。
 > - **数据收集** 现场瞬时定格快照、连续时段行为记录、主观试卷评分、访谈[[Transcription in Qualitative Research|转录]]稿类目赋码。
 > - **分析方法** 边际偶合校正分析、交叉矩阵[[Chi-Squared Test|卡方检验]]、双向[[Random-Effects Model|随机效应]]方差分解、容差邻域一致性分析。
 > - **辅助技术** 

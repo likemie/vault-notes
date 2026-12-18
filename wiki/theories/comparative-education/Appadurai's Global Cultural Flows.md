@@ -9,7 +9,7 @@ aliases:
 summary: "阿尔君·阿帕杜莱提出的全球化文化分析框架，通过人群、媒体、技术、金融与意识形态五类流动景观及其集体想象机制，揭示全球文化经济的非规则流动特征，为比较教育剖析跨国数据景观与政策扩散提供分析工具。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 26
+theory_related_count: 27
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Multiculturalism]]"
   - "[[Social Imaginary]]"
   - "[[Champ]]"
+  - "[[Standardized Tests]]"
   - "[[Discourse]]"
   - "[[Self-Efficacy]]"
   - "[[Research Question]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-10
-updated: 2026-12-14
+updated: 2026-12-18
 ---
 
 ---
@@ -98,7 +99,7 @@ updated: 2026-12-14
 ---
 
 > [!theory-proposition] 命题一｜全球文化流动通过五类不规则景观的叠加而非均质扩散来塑造地方教育实践
-> 全球化背景下的观念、媒介、技术、资本与人员沿着各自不同的轨道流动，在特定国家与次国家[[Champ|场域]]中以不规则的方式交汇。在教育领域，标准化测验之所以产生强大约束力，往往源于意识形态景观（如精英选拔与绩优信念）、媒体景观（如排行榜与放榜报道）、技术景观（如预测算法与数据库）和金融景观（如校外补习与商业测评产业）的同时作用，形成相互强化的复合空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 3–4, 11–13)]]
+> 全球化背景下的观念、媒介、技术、资本与人员沿着各自不同的轨道流动，在特定国家与次国家[[Champ|场域]]中以不规则的方式交汇。在教育领域，[[Standardized Tests|标准化测验]]之所以产生强大约束力，往往源于意识形态景观（如精英选拔与绩优信念）、媒体景观（如排行榜与放榜报道）、技术景观（如预测算法与数据库）和金融景观（如校外补习与商业测评产业）的同时作用，形成相互强化的复合空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 3–4, 11–13)]]
 
 > [!example|notitle]
 > 在新加坡与澳大利亚的基础教育场域中，[[Primary School Leaving Examination|小六离校考试]]（Primary School Leaving Examination，PSLE）与[[NAPLAN]]不仅依托官方测验制度运行，更在怕输主义（kiasuism）等意识形态景观、媒体渲染以及覆盖商场与社区的校外补习和备考资料金融景观的共同推动下，将标准化成绩竞争延伸至幼儿阶段与家庭私人空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 10–12)]]

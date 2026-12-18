@@ -8,7 +8,7 @@ aliases:
 summary: "量化研究中将理论构念转化为可分析数据的赋值法则与度量层级，涵盖分类量表（名义、顺序）与连续量表（等距、比率），其心理计量属性与量程灵敏度直接决定了统计模型推断效度与因果评价公信力。"
 type: concept
 domain: "research-methodology"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
+  - "[[Standardized Tests]]"
   - "[[Developer-Made Measures]]"
   - "[[Floor and Ceiling Effects]]"
   - "[[Dependent Variable]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-12-15
+updated: 2026-12-18
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-12-15
 ---
 
 > [!contrast-table|notitle] 评价测量尺度的三种实证样态对比
-> | 属性维度 | 全国高利害统考标准化连续尺度（NPD 成绩） | 商业标准化测验尺度 | 开发者自编非标准化测验（[[Developer-Made Measures\|Inherent Measures]]） |
+> | 属性维度 | 全国高利害统考标准化连续尺度（NPD 成绩） | 商业[[Standardized Tests\|标准化测验]]尺度 | 开发者自编非标准化测验（[[Developer-Made Measures\|Inherent Measures]]） |
 > |---|---|---|---|
 > | **尺度独立性** | **完全独立**（国家考试院命题与阅卷） | 独立于研究者，但常模代表性有限 | **严重缺乏独立性**（由干预方自行编订） |
 > | **[[Effect Size\|效应量]]虚高风险** | **极低**（客观独立评判，无教学贴合溢价） | 较低（非项目方自主掌控题目设定） | **极高**（题项与干预要点同构，效应量平均虚高 50%–100%） |

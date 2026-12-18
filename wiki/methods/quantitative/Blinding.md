@@ -10,7 +10,7 @@ summary: "实验研究中使实验者或受试者不知道受试者所属研究�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 22
+method_related_count: 24
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -27,8 +27,10 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Epistemology]]"
   - "[[Research Purpose]]"
+  - "[[Standardized Tests]]"
   - "[[Variable]]"
   - "[[Dependent Variable]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Research Topic]]"
   - "[[Informed Consent]]"
   - "[[Wisdom of Crowds]]"
@@ -48,7 +50,7 @@ related_persons:
   - "[[John Hattie]]"
 status: active
 created: 2026-05-31
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-12-08
 > [!proc] 通用程序
 > 1. **评估盲法可行性与层级** 依据干预物理可见性与交互特征，判定采用双盲（受试者与研究者均不知情）、单盲（仅受试者不知情）或无盲法加客观替代测量（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022, Ch8]]）。
 > 2. **建立信息隔离与第三方托管** 在双盲设计中由独立第三方持有组别分配信息，或对评审材料进行匿名化去标识处理。
-> 3. **部署现场防串扰与替代策略** 若施测者知晓分组可能以更具暗示性的方式施测，应改派不知情的独立施测者，或采用标准化测验替代主观评分；在满足伦理正当性的前提下，也可告知所有受试者研究关注另一中性主题（put them off the scent），使额外努力指向同一方向（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al., 2011, Ch16, pp. 314–315]]）。
+> 3. **部署现场防串扰与替代策略** 若施测者知晓分组可能以更具暗示性的方式施测，应改派不知情的独立施测者，或采用[[Standardized Tests|标准化测验]]替代主观评分；在满足伦理正当性的前提下，也可告知所有受试者研究关注另一中性主题（put them off the scent），使额外努力指向同一方向（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al., 2011, Ch16, pp. 314–315]]）。
 > 4. **测量完成后揭盲与局限披露** 待全部结果测量完毕后再行揭盲；若使用掩饰策略，需在结束后开展事后说明，并在方法部分诚实说明无法实施完全盲法的局限。
 
 > [!method-stack] 数据与[[Variable|变量]]
@@ -101,7 +103,7 @@ updated: 2026-12-08
 > | **双盲（Double-Blind）** | 否 | 否（由第三方持有组别信息） | 参与者预期效应 + [[Experimenter Bias\|实验者偏差]] | 较低（教师通常知道自己使用的教学方法） |
 > | **无盲法（Open-Label）** | 是 | 是 | 无 | 最高（但偏差风险最大） |
 >
-> 教育研究中单盲比双盲更容易实施。在比较计算机辅助教学与传统面授时，教师和学生能够直接分辨所用的教学方式，此时双盲在操作上不可行，可通过客观标准化测试降低评分主观偏差（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022, Ch8]]）。
+> 教育研究中单盲比双盲更容易实施。在比较[[Computer-Assisted Instruction|计算机辅助教学]]与传统面授时，教师和学生能够直接分辨所用的教学方式，此时双盲在操作上不可行，可通过客观标准化测试降低评分主观偏差（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022, Ch8]]）。
 
 ---
 

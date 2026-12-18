@@ -7,7 +7,7 @@ title: "Argument_Hattie_Hamilton_2020_AsGoodAsGold"
 argument_key: "Argument_Hattie_Hamilton_2020_AsGoodAsGold"
 argument_display_title: "As good as gold? Why we focus on the wrong drivers in education"
 argument_kind: "report"
-argument_related_count: 56
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Paradigm]]"
   - "[[Publication Bias]]"
+  - "[[Gray Literature]]"
   - "[[Preregistration]]"
   - "[[Literature Review]]"
   - "[[Within-School Variance]]"
@@ -79,6 +80,7 @@ related_persons:
   - "[[Daniel Kahneman]]"
   - "[[Mark Bray]]"
   - "[[Michael Fullan]]"
+  - "[[Marcel Mauss]]"
   - "[[Herbert A. Simon]]"
   - "[[Gene Glass]]"
 related_facts:
@@ -98,7 +100,7 @@ sources:
 part_of:
 status: draft
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-18
 journal: ""
 book_title: ""
 publication_place: ""
@@ -217,7 +219,7 @@ issuing_organization: "[[Corwin Press|Corwin]]"
 > [!sub-claim] 1. 人类很少靠精密算账做决策，常先拍板再事后找理由
 
 > [!theory-origin] 行为经济学对完全理性假设的修正（p. 6）
-> - **有限理性与事后合理化** 20 世纪 70 至 80 年代以来，阿莫斯·特沃斯基（Amos Tversky）、丹尼尔·卡尼曼（Daniel Kahneman）、[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）、卡斯·桑斯坦（C. R. Sunstein）与理查德·塞勒（Richard Thaler）等行为经济学与心理学家通过实验室实验与心理测量证实，人类日常极少通过精密计算收益与代价来做选择，通常在信息有限的条件下即时拍板，并在事后通过认知失调机制合理化错误决定。
+> - **有限理性与事后合理化** 20 世纪 70 至 80 年代以来，阿[[Marcel Mauss|莫斯]]·特沃斯基（Amos Tversky）、丹尼尔·卡尼曼（Daniel Kahneman）、[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）、卡斯·桑斯坦（C. R. Sunstein）与理查德·塞勒（Richard Thaler）等行为经济学与心理学家通过实验室实验与心理测量证实，人类日常极少通过精密计算收益与代价来做选择，通常在信息有限的条件下即时拍板，并在事后通过认知失调机制合理化错误决定。
 > - **心理盲区与心智框架** 过去四十年间，行为经济学已累计编目超过 80 种认知偏误；这些心理盲区若不加防范，将直接驱使教育决策者追逐华而不实的教育产品，使一线教育者丧失持续检验自身教学影响的心智框架（[[Teacher Mindframes|Mindframes]]）。
 
 > [!sub-claim] 2. 十五类认知偏误使教育采购与评估持续偏离真实证据
@@ -304,7 +306,7 @@ issuing_organization: "[[Corwin Press|Corwin]]"
 
 > [!challenges] 元分析的六项常见挑战与应对边界（pp. 18–19）
 > 1. **单一数值无法概括整个研究领域** 批评指出总体均值会掩盖不同研究的效应离散度；但若同类元分析均值一致则可增强信心，若不一致则恰恰暴露出“在何地、何时、如何起效”的调节线索，属于双赢。
-> 2. **文件抽屉问题（[[Publication Bias|发表偏倚]]）** 研究者倾向于仅发表阳性结果导致假阳性偏高。[[Visible Learning|可见的学习]]为此将显著门槛设定在 $d > 0.40$ 以过滤低值假阳性；除借助统计方法估算未发表研究数量外，亟需效仿医学界建立全球教育研究[[Preregistration|预注册]]机制，强制登记阴性结果。
+> 2. **文件抽屉问题（[[Publication Bias|发表偏倚]]）** 研究者倾向于仅发表阳性结果导致假阳性偏高。[[Visible Learning|可见的学习]]为此将显著门槛设定在 $d > 0.40$ 以过滤低值假阳性；除借助统计方法估算[[Gray Literature|未发表研究]]数量外，亟需效仿医学界建立全球教育研究[[Preregistration|预注册]]机制，强制登记阴性结果。
 > 3. **西方中心与数据时效局限** 现有一级研究高度集中于英语发达国家且部分年代较早。虽然[[Literature Review|文献综述]]本属回顾式研究，但忽视历史经验向前推进同样危险；现阶段推论宜优先约束在校间方差远小于[[Within-School Variance|校内方差]]的发达国家，对撒哈拉以南非洲等发展中情境须高度审慎，并依托教育部与研究机构协同众包填补空白。
 > 4. **缺乏落地实施指导** 元分析擅长提供宏观全貌（如四万英尺高空俯瞰），但在中观指导乃至一线课堂落地时指导力骤减。当前缺口主要在于缺乏将商业化产品直接映射至证据的分拣站以及有效实施方法理论（另有专文探讨）。
 > 5. **被动反应性研究格局** 分析师只能整合他人已选定研究的课题，导致部分领域被过度开采而另一些空白无人问津。英国[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation, EEF）已率先绘制知识缺口地图并定向资助盲区研究。

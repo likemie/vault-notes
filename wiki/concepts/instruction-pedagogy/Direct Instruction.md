@@ -7,7 +7,7 @@ aliases:
 summary: "由教师主动主导、以明确目标说明、分步示范、有指导练习、理解检查与即时反馈为核心的高结构化教学模式，在程序性知识与基础技能教学中成效显著，但在高阶思维培养中需与情境探究结合以避免教育副作用"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 108
+related_count: 109
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[Creativity Training]]"
   - "[[Divergent Thinking]]"
+  - "[[Standardized Tests]]"
   - "[[Didaktik]]"
   - "[[Positivism]]"
   - "[[Paradigm]]"
@@ -136,7 +137,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -228,7 +229,7 @@ updated: 2026-12-12
 ---
 
 > [!concept-proposition] 命题三｜直接教学存在不可忽视的教育副作用与过度脚本化风险
-> **教育生态与多维目标代价** 探讨直接教学在追求短期标准化测验高分时，对学生远期心智品质可能造成的隐性损害。
+> **教育生态与多维目标代价** 探讨直接教学在追求短期[[Standardized Tests|标准化测验]]高分时，对学生远期心智品质可能造成的隐性损害。
 
 > [!claim] [[Yong Zhao\|Zhao, Y.]]
 > **短期测验获益与创造力、自主性被抑制的教育副作用** 任何强效教育干预都伴随着副作用。直接教学在拼写、计算等基础技能上得分极高，但在衡量高阶[[Problem Solving\|问题解决]]与自主探究倾向时往往落后。长期接受严格直接教学的学生容易形成依赖标准答案的被动服从习惯，削弱其创造力冒险精神、不确定性耐受力与好奇心。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 7–10)]]

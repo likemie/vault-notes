@@ -12,7 +12,7 @@ aliases:
 summary: "指以最终实质成效与产出为核心裁判尺度的现代治理范式。在教育领域，表现为以国家质量标准、系统成效监测与数据反馈为核心，强调路径自主而非目标自主的调控模式；在国家战略与公共治理领域，表现为以物理世界实质成果（如建造战略重器、攻克疾病、消除犯罪）为最高衡量基准，反对以程序合规和道德表演替代实质战功的防卫型官僚主义。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 61
+related_count: 63
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -50,11 +50,13 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Data Literacy]]"
   - "[[Variable]]"
+  - "[[Student Attitude]]"
   - "[[Document]]"
   - "[[Discourse]]"
   - "[[Effective Teaching]]"
   - "[[Dependent Variable]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Gray Literature]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Cluster Analysis]]"
@@ -94,7 +96,7 @@ related_theories:
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-11-21
+updated: 2026-12-18
 ---
 
 ---
@@ -262,7 +264,7 @@ updated: 2026-11-21
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Altrichter_2019_ZfB\|Altrichter et al. (2019, p. 28)]] | 奥地利施泰尔马克州 362 名公立义务教育学校校长 | 问卷调查与 $k$ 均值[[Cluster Analysis\|聚类分析]]（22 项治理工具评价） | 治理态度亚群分布比例 | [[Evidence-Based School Development\|循证学校发展]]型（27.5%）；资源驱动发展型（37.5%）；弱发展取向型（35.0%） | [[Intraclass Correlation Coefficient\|组内相关系数]]（ICC）介于 0.09 至 0.41；资源类题项组间方差最高 | 针对奥地利中小学样本，揭示了真正认同产出导向与循证工具的校长仅占少数 |
+> | [[Argument_Altrichter_2019_ZfB\|Altrichter et al. (2019, p. 28)]] | 奥地利施泰尔马克州 362 名公立义务教育学校校长 | 问卷调查与 $k$ 均值[[Cluster Analysis\|聚类分析]]（22 项治理工具评价） | 治理[[Student Attitude\|态度]]亚群分布比例 | [[Evidence-Based School Development\|循证学校发展]]型（27.5%）；资源驱动发展型（37.5%）；弱发展取向型（35.0%） | [[Intraclass Correlation Coefficient\|组内相关系数]]（ICC）介于 0.09 至 0.41；资源类题项组间方差最高 | 针对奥地利中小学样本，揭示了真正认同产出导向与循证工具的校长仅占少数 |
 > | [[Argument_Volmari_2025_CE\|Volmari et al. (2025, pp. 535–540)]] | 丹麦、芬兰、挪威 16 份基础教育改革核心官方[[Document\|文献]]（含 1,385 条引文） | 政策知识社会学与[[Bibliometric Analysis\|文献计量分析]] | 循证产出治理的[[Discourse\|话语]]修辞与实际文献引用结构 | 改革文本普遍将产出导向与循证治理作为核心合法化话语，但实际引用中同行评议学术研究仅占 13.9%–14.5%，逾六成依赖政府委托报告与评估文献 | 跨国全样本的文献计量与话语追踪 | 证实产出导向循证治理在实际政治运作中脱离了理性技术主义模型，常异化为选择性引用与政治后置合法化工具 |
 > | [[Argument_Ertl_2006_ORE\|Ertl (2006)]] | 德国各州（如巴登-符腾堡、莱法）新课程法令与 [[KMK-Bildungsstandards\|KMK 2003 国家教育标准]] | 政策文献与[[Discourse Analysis\|话语分析]] | 输入控制转向产出规制（Lehrpläne to Bildungsstandards）、胜任力操作化真空、教科书依附 | 联邦与 16 州废除传统教学大纲（单州废除超 **300** 部）；创立柏林 IQB 行使全国统测；但因缺乏微观操作化指南，基层教师备课对商业教科书的依附率发生反弹性激增 | 政策法规档案追踪与个案分析 | 证实缺乏[[Effective Teaching\|有效教学]]转化的激进产出导向改革，不仅无法实现设想的路径自主，反而诱发基层向商业出版物转嫁大纲功能的制度反噬 |
 
@@ -322,6 +324,6 @@ updated: 2026-11-21
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|Karp & Zamiska (2025)]] — 将产出导向治理拓展至国家战略与技术采办领域，批判官僚体制内以形式合规替代实质战略产出的[[Procedural Piety|程序虔敬]]，提倡以物理世界交付战功为最高裁判尺度。
 > - [[Argument_Kickert_1995_Governance|Kickert (1995)]] — 从公共管理与控制论视角阐明事后产出调控原理，剖析政府如何通过统包预算与产出考核赋予公共机构自适应运行空间。
 > - [[Argument_Legrand_2012_PolStud|Legrand (2012)]] — 揭示新工党政府以[[Pragmatic Paradigm|实用主义]]和“何者有效”为导向推行循证治理，通过引进海外量化评估技术打破传统科层流程规制，将政策合法性锚定于可测量的实质政策产出。
-> - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 比较北欧三国基础教育改革中的循证产出治理修辞，实证揭示理性循证假设与政策文本高度依赖官方委托灰色文献之间的结构性脱节。
+> - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 比较北欧三国基础教育改革中的循证产出治理修辞，实证揭示理性循证假设与政策文本高度依赖官方委托[[Gray Literature|灰色文献]]之间的结构性脱节。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 梳理波兰基础教育学制改革，指出在各学段终点设立全国统一统考可作为循证治理的数据中枢，为诊断教学薄弱与调控政策提供客观依据（p. 5）。
 

@@ -12,7 +12,7 @@ subtype: policy
 region: "italy"
 fact_region: "italy"
 fact_kind: "policy"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[School Leadership]]"
   - "[[Evaluation Research]]"
+  - "[[Standardized Tests]]"
   - "[[Test-Based Accountability]]"
   - "[[Alienation]]"
   - "[[School Autonomy]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-11-19
 > - **政策目标** 克服学校科层体制的僵化懈怠，提升基础教育质量与欧洲[[Competitiveness|竞争力]]，将国家评估工具由边缘试探转变为常规治理装置。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 255, 258)]]
 > - **适用对象** 全国公立[[School Leadership|学校领导]]（Dirigente Scolastico）、在职常任教师及聘期代课教师。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]
 > - **政策工具** 设立国家教师绩效专项奖金基金（Bonus Premiale Docenti）、确立三年期学校教育规划方案（PTOF）以及全国学校评估系统（SNV）的三阶核查机制。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]
-> - **约束机制** 将国家教育[[Evaluation Research|评估研究]]所（[[INVALSI]]）的标准化测试数据作为编制自我评估报告（RAV）与外部督导视导（NEV）的核心参照系，实行行政评估结果公开发布。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 253, 258)]]
+> - **约束机制** 将国家教育[[Evaluation Research|评估研究]]所（[[INVALSI]]）的[[Standardized Tests|标准化测试]]数据作为编制自我评估报告（RAV）与外部督导视导（NEV）的核心参照系，实行行政评估结果公开发布。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 253, 258)]]
 
 > [!citation-card] 试错反复与技术官僚破冰
 > 在拿破仑传统国家中，基于测验的问责改革通过试错逻辑与充满断裂的前后拉锯动态向前推进。基于测验的问责体制相对不发达，利害程度的提高在很大程度上取决于执政政府的政治倾向。在意大利引入校长评估的尝试充分说明了这种动态。2000 年代初中右翼政府开发了一系列校长评估试点，虽属自愿性质却遭到极高拒绝率；2006 年中左翼联盟执政后项目被叫停。2008 年新中右翼政府再次将校长评估列入议程；2010 年代初提出自愿评价项目，并在 2012 年发展出结合学校增值与校长评估的实验模型。直到 2015 年技术官僚内阁通过《好学校》教育改革法案，校长评估才作为全新问责框架的一部分得到巩固。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]

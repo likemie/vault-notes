@@ -8,10 +8,10 @@ aliases:
 summary: "依托互联网平台向海量学习者开放的数字化课程形态，包含联通主义 cMOOC 与行为主义 xMOOC 两种范式，在跨国教育合作中发挥数字化资源共享枢纽功能。"
 type: concept
 domain: "educational-technology"
-related_count: 23
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - educational-technology
   - online-learning
@@ -21,20 +21,27 @@ tags:
 related_theories:
   - "[[Connectivism]]"
   - "[[Behaviorism]]"
+  - "[[Social Topology]]"
+  - "[[Spatial-Temporalities]]"
 related_arguments:
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
+  - "[[Argument_Beech_2025_CE]]"
 related_concepts:
+  - "[[Curricular Form]]"
   - "[[Collaborative Learning]]"
   - "[[Internationalization of Vocational Education]]"
   - "[[Co-Teaching]]"
+  - "[[Instructional Design]]"
+  - "[[Peer Assessment]]"
   - "[[Student Engagement]]"
   - "[[Computer Simulation]]"
   - "[[Distance Education]]"
   - "[[Class Size]]"
   - "[[Paradigm]]"
+  - "[[Learning Management Systems]]"
   - "[[Blended Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Knowledge Production]]"
-  - "[[Peer Assessment]]"
   - "[[Scaffolding]]"
   - "[[Learner Autonomy]]"
   - "[[Academic Achievement]]"
@@ -43,23 +50,24 @@ related_concepts:
   - "[[Flipped Classrooms]]"
   - "[[Online Education]]"
   - "[[Student Motivation]]"
+  - "[[Theoretical Perspective]]"
 related_methods:
   - "[[Meta-analysis]]"
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Massive Open Online Courses
-> 大规模开放在线课程（Massive Open Online Courses，简称慕课或 MOOCs）是指依托互联网平台面向公众开放、支持大规模学习者注册参与的数字化课程形态。该概念由戴夫·科米尔（Dave Cormier）与布赖恩·亚历山大（Bryan Alexander）于 2008 年提出，融合了开放教育资源与网络[[Collaborative Learning|协作学习]]理念；在高等教育与[[Internationalization of Vocational Education|职业教育国际化]]中，慕课作为跨国数字教育资源共享枢纽，支持跨时空[[Co-Teaching|协同教学]]、多语种资源共建与学分学时对接。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 299–300)]]
+> 大规模开放在线课程（Massive Open Online Courses，简称慕课或 MOOCs）是指依托互联网平台面向公众开放、支持大规模学习者注册参与的数字化[[Curricular Form|课程形态]]。该概念由戴夫·科米尔（Dave Cormier）与布赖恩·亚历山大（Bryan Alexander）于 2008 年提出，融合了开放教育资源与网络[[Collaborative Learning|协作学习]]理念；在高等教育与[[Internationalization of Vocational Education|职业教育国际化]]中，慕课作为跨国数字教育资源共享枢纽，支持跨时空[[Co-Teaching|协同教学]]、多语种资源共建与学分学时对接。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 299–300)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指涉具备大规模并发（Massive）、开放准入（Open）、网络在线交互（Online）与完整课程结构（Course）四大特征的新型数字化教育模式。
 > - **用途** 帮助研究者透视数字技术如何降低优质高等教育与职业培训的边际成本，探索跨国教学资源共享与终身技能培养的制度机制。
-> - **边界** 区别于简单的教学视频录播或离散素材库，慕课包含结构化的教学设计、交互式自测与同伴评价机制；同时需直面高注册率与低完课率并存的[[Student Engagement|学习投入]]张力。
+> - **边界** 区别于简单的教学视频录播或离散素材库，慕课包含结构化的[[Instructional Design|教学设计]]、交互式自测与[[Peer Assessment|同伴评价]]机制；同时需直面高注册率与低完课率并存的[[Student Engagement|学习投入]]张力。
 
 > [!citation-card] 跨国数字教育资源共享中的慕课平台建设
 > 依托数字丝绸之路建设，推动职业教育与高等教育数字化升级，重点建设跨国数字资源中心、[[Computer Simulation|虚拟仿真]]实训基地与远程多语种慕课空间，为区域技能协作提供无界化的知识共享载体。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 299–300)]]
@@ -73,10 +81,10 @@ updated: 2026-12-09
 ---
 
 > [!contrast-table] 慕课两种核心[[Paradigm|范式]]与传统网络课程辨析
-> | 维度 | [[Connectivism\|联通主义]]慕课（cMOOC） | [[Behaviorism\|行为主义]]慕课（xMOOC） | 传统高校网络课程（SPOC / LMS） |
+> | 维度 | [[Connectivism\|联通主义]]慕课（cMOOC） | [[Behaviorism\|行为主义]]慕课（xMOOC） | 传统高校网络课程（SPOC / [[Learning Management Systems\|LMS]]） |
 > |---|---|---|---|
 > | **学习理论基础** | [[Connectivism\|联通主义]]与社会建构主义 | 行为主义、认知主义与讲授直传 | [[Blended Learning\|混合式教学]]与讲义辅助学习 |
-> | **课程知识结构** | 去中心化、生成性、分布式网络共创 | 结构化微视频、标准化测试与自动判分 | 对应校内实体课程周历与指定教材章节 |
+> | **课程知识结构** | 去中心化、生成性、分布式网络共创 | 结构化微视频、[[Standardized Tests\|标准化测试]]与自动判分 | 对应校内实体课程周历与指定教材章节 |
 > | **师生角色定位** | 教师作为节点促进者，学生为[[Knowledge Production\|知识生产]]者 | 教师作为权威主讲，学生为标准接受者 | 实体班级授课教师主导，学生完成规定学业 |
 > | **典型平台代表** | CCK08 早期实验、个人博客与维基网络 | Coursera、edX、学堂在线、爱课程 | Blackboard、Canvas、校内教务网络平台 |
 
@@ -145,7 +153,7 @@ updated: 2026-12-09
 > | [[Blended Learning]] | 概念 | 线下课堂与在线学习结合的教学形态，常与慕课资源整合运用 |
 > | [[Flipped Classrooms]] | 概念 | 借助慕课微视频前置知识讲授以释放课堂深度研讨时间的教学模式 |
 > | [[Connectivism]] | 理论 | 支撑早期 cMOOC 去中心化与分布式网络共创的学习理论基础 |
-> | [[Behaviorism]] | 理论 | 支撑 xMOOC 微视频讲授与标准化即时自测的经典学习理论取向 |
+> | [[Behaviorism]] | 理论 | 支撑 xMOOC 微视频讲授与标准化即时自测的经典学习[[Theoretical Perspective\|理论取向]] |
 > | [[Social Topology]] | 理论 | 解释 2020 年后慕课与在线平台如何动摇远近与内外教育空间边界（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[Spatial-Temporalities]] | 理论 | 阐释慕课跨时区同时在场对传统课堂“此时此地”时间性的重塑（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[Meta-analysis]] | 方法 | 量化综合慕课对知识理解与学业成就中等正向效应（$d = 0.40$）的证据合成方法 |

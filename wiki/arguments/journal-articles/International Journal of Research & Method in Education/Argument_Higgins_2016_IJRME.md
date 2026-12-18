@@ -34,6 +34,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Research Question]]"
   - "[[Variable]]"
+  - "[[Gray Literature]]"
   - "[[Whole Language]]"
   - "[[Unit of Analysis]]"
   - "[[Academic Achievement]]"
@@ -53,6 +54,7 @@ related_concepts:
   - "[[Achievement and Aptitude Tests]]"
   - "[[Fade-out Effect]]"
   - "[[Developer-Made Measures]]"
+  - "[[Standardized Tests]]"
   - "[[Self-Regulated Learning]]"
   - "[[Oral Language Interventions]]"
   - "[[Cooperative Learning]]"
@@ -111,16 +113,16 @@ sources:
   - "[[sources/Higgins_2016_IJRME/Higgins_2016_IJRME|Higgins_2016_IJRME]]"
 status: active
 created: 2026-12-08
-updated: 2026-12-15
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Higgins_2016_IJRME"
 argument_key: "Argument_Higgins_2016_IJRME"
 argument_display_title: "Communicating comparative findings from meta-analysis in educational research: Some examples and suggestions"
 argument_kind: "journal-article"
-argument_related_count: 79
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 81
+argument_related_level: 8
+argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 journal: "International Journal of Research & Method in Education"
 book_title: ""
@@ -207,7 +209,7 @@ issuing_organization: ""
 > [!feature] 一阶元分析的四项核心方法学局限
 > - **概念与问题等值性前提** 跨研究合并默认不同评估对干预的定义与操作具有等值性，核心难点在于概念一致性（Lipsey & Wilson, 1993）。比较性元分析须在早期即清晰界定[[Research Question|研究问题]]与纳入标准，事前逐一审查各研究的方法、研究问题与术语，以提升数据均一性与可比性。
 > - **平均效应遮蔽实施与校际变异** 过度凸显平均效应容易模糊引起成效波动的关键[[Variable|变量]]。项目从创建到交付各阶段的实施过程会直接左右结果（Lendrum & Humphrey, 2012），深入剖析实施环节方能理解并复制背后的因果机制（Cartwright & Hardie, 2012）；同时须关注学校层面效应对学生产出的差异化影响（Sellström & Bremberg, 2006）。
-> - **发表偏倚与文件抽屉问题** 研究能否发表若取决于结果是否统计显著，或学界普遍偏好正向发现，零效应与负效应研究就会被系统搁置（Scargle, 1999），导致元分析高估真实效应。Polanin et al. (2016) 估计教育与心理学元分析中已发表与未发表研究间的典型发表偏倚高达 0.18（95% 置信区间 0.10–0.25）。
+> - **发表偏倚与文件抽屉问题** 研究能否发表若取决于结果是否统计显著，或学界普遍偏好正向发现，零效应与负效应研究就会被系统搁置（Scargle, 1999），导致元分析高估真实效应。Polanin et al. (2016) 估计教育与心理学元分析中已发表与[[Gray Literature|未发表研究]]间的典型发表偏倚高达 0.18（95% 置信区间 0.10–0.25）。
 > - **学校嵌套与聚类结构忽略** 学生自然嵌套于班级与学校之中，班级与学校环境均会影响干预成效（Raudenbush, 1997; Campbell et al., 2012; Sellström & Bremberg, 2006）；若统计模型未纳入聚类变异，干预效应将被系统性高估（Hedges & Olkin, 2014）。
 
 > [!example] 概念边界案例：自然拼读的两种研究问题与分类逻辑
@@ -358,7 +360,7 @@ issuing_organization: ""
 > [!feature] 跨研究比较效应量的四类统计警示（Cheung & Slavin, 2015）
 > - **正态分布假设与样本标准差扭曲** 效应量假定分数服从正态分布，偏离正态将导致比较失真；样本未覆盖完整总体范围会缩窄标准差并虚增效应量，使用低信度测验则会拉大标准差并压低效应量。
 > - **标准差口径选择与指标实测差异** 选择对照组标准差还是实验组与对照组的合并标准差直接决定效应量可比性（Hill et al., 2008; Coe, 2002; White & Thomas, 2005; Olejnik & Algina, 2000）；不过在教育试验实践中，Hedges' $g$、Cohen's $d$ 与 Glass' $\Delta$ 的估计差异非常微小（Xiao et al., 2016）。
-> - **学科与测量工具敏感度差异** 数学与科学领域通常报告比英语更大的效应量（Higgins et al., 2005）；[[Developer-Made Measures|研究者自编测验]]与教师评定往往产生比标准化测验和公开考试更大的效应量（Hill et al., 2008, p. 7; Cheung & Slavin, 2015）。
+> - **学科与测量工具敏感度差异** 数学与科学领域通常报告比英语更大的效应量（Higgins et al., 2005）；[[Developer-Made Measures|研究者自编测验]]与教师评定往往产生比[[Standardized Tests|标准化测验]]和公开考试更大的效应量（Hill et al., 2008, p. 7; Cheung & Slavin, 2015）。
 > - **极端群体中的[[Regression to the Mean|回归均值]]偏差** 针对高分或低分学习者群体若未与同等学业水平组对照，会受回归均值（regression to the mean）严重影响：低分学生重测更易提分而虚增效应量，高分学生与普通学生比较时效应量则被压低。前[[Pre-test and Post-test|后测]]相关为 0.8 时，回归均值在低分与中等学生测试差值变异中占比可高达 20%（Schagen & Hodgen, 2009）。
 
 > [!assumptions] 工具包比较的经验前提与两条校准路径

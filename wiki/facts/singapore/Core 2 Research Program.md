@@ -11,10 +11,10 @@ subtype: program
 region: "singapore"
 fact_region: "singapore"
 fact_kind: "program"
-fact_related_count: 49
-fact_related_level: 4
-fact_related_stars: "💎⭐"
-fact_related_color: "#ede9fe"
+fact_related_count: 50
+fact_related_level: 5
+fact_related_stars: "💎⭐⭐"
+fact_related_color: "#fecdd3"
 period: "2008–2011"
 initiator_organization: "Centre for Research in Pedagogy and Practice"
 tags:
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Teacher Beliefs]]"
   - "[[Congressional Earmarks]]"
   - "[[Reliability]]"
+  - "[[Teacher Identity]]"
   - "[[Construct]]"
   - "[[Causality]]"
   - "[[Learning Gain]]"
@@ -82,7 +83,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -143,7 +144,7 @@ updated: 2026-11-19
 
 > [!finding-cards] 核心实证结论
 > - **单向递归因果链条确证** SEM 全模型证实，教学策略遵循传统教学 $\rightarrow$ 直接教学 $\rightarrow$ 理解教学 $\rightarrow$ 共同调节学习的单向递进链条，传统讲授与直接教学为高阶理解提供了基础结构支撑。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 88–94)]]
-> - **高利害考试的制度约束** 92.5% 的受访教师认同全国统一会考决定了其实际教学方式，超过 84% 的教师明确指出考试严重限制了尝试探究式新教法的意愿与制度机会。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 97–101)]]
+> - **高利害考试的制度约束** 92.5% 的受访[[Teacher Identity|教师认同]]全国统一会考决定了其实际教学方式，超过 84% 的教师明确指出考试严重限制了尝试探究式新教法的意愿与制度机会。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 97–101)]]
 > - **学科间稳健一致性** 数学与英语两门学科在整体因果网络结构与高利害考试约束特征上高度同构，印证了制度规训力量超越了具体学科知识属性的差异。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 94–96)]]
 
 > [!stat-cards]- 关键实证数据

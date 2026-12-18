@@ -15,7 +15,7 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 46
+fact_related_count: 47
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Didactic Analysis]]"
   - "[[Professional Judgment]]"
+  - "[[Standardized Tests]]"
   - "[[Output-Oriented Governance]]"
   - "[[Competence Clash]]"
   - "[[Paradigm Wars]]"
@@ -85,7 +86,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-12-05
+updated: 2026-12-18
 ---
 
 ---
@@ -142,7 +143,7 @@ updated: 2026-12-05
 > [!indicators] 政策影响维度
 > - **课程大纲[[Paradigm|范式]]解构** 彻底改变了传统以[[Didactic Analysis|教学论分析]]为依据的详尽大纲形态：巴符州引入“教育计划”（Bildungspläne，2/3 核心课时严格对标国家标准，1/3 赋予校本课程）；北威州以简短的“核心大纲”（Kernlehrpläne）取代旧大纲；莱法州更在 2003 年中小学法中激进规定不再制定新大纲，教师直接以国家标准作为教学规划依据。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 625–626)]]
 > - **联邦宪制协同创新** 各州首次在不修订《基本法》的前提下自愿出让部分课程主权，建立起跨州联合标准与全国集中测试机构，重塑了战后联邦与各州教育权力平衡。
-> - **评价与教学论脱钩** 终结了德国教育界“评价不应干涉课程与教学[[Professional Judgment|专业判断]]”的历史信条，将外在标准化测验确立为规制课堂教学的合法治理手段。
+> - **评价与教学论脱钩** 终结了德国教育界“评价不应干涉课程与教学[[Professional Judgment|专业判断]]”的历史信条，将外在[[Standardized Tests|标准化测验]]确立为规制课堂教学的合法治理手段。
 
 > [!finding-cards] 关键政策后果
 > - **向[[Output-Oriented Governance|产出导向治理]]的历史性飞跃** [[Argument_Ertl_2006_ORE|Ertl (2006)]] 论证，国家教育标准打破了德国长期信任“只要规定教学内容、培训师资并认证合格即可保障质量”的输入控制假定，全面确立了以可测量胜任力为尺度的产出控制主导逻辑。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 624–625)]]

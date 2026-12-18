@@ -54,6 +54,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Literature Search]]"
   - "[[Flow]]"
+  - "[[Gray Literature]]"
   - "[[Research Question]]"
   - "[[Publication Bias]]"
   - "[[Conflict of Interest in Research]]"
@@ -113,14 +114,14 @@ related_theories:
   - "[[Creative Problem Solving]]"
 status: draft
 created: 2026-08-23
-updated: 2026-12-17
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Runco_2026_CRJ"
 argument_key: "Argument_Runco_2026_CRJ"
 argument_display_title: "Second-order meta-analysis of the creativity research"
 argument_kind: "journal-article"
-argument_related_count: 83
+argument_related_count: 84
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -224,7 +225,7 @@ issuing_organization: ""
 > [!example] 图1：[[Literature Search\|文献检索]]与筛选流程图（PRISMA [[Flow]] Diagram）
 > ![](https://img.mylikemie.icu/sources/Runco_2026_CRJ/figures/Runco_2026_CRJ_Fig1_PRISMA_Flow_Diagram.jpg)
 >
-> **图表解读** 本图展示了二阶元分析从初始检索到最终纳入的四阶段 PRISMA 筛选流程。通过检索 5 个主流学术数据库与灰色文献库共检出 4,228 篇文献，初筛后对 78 篇进行全文审查。研究严格排除了缺乏定量合并效应量矩阵的质性综述以及未报告相关系数的脑成像坐标元分析（如[[Functional Magnetic Resonance Imaging\|功能性磁共振成像]]（Functional Magnetic Resonance Imaging, fMRI）激活坐标聚合），最终锁定 52 项方法学合规的一阶元分析（包含 2,609 项主要实证研究与 124 万名参与者），确保了二阶证据库的代表性与统计严密性。
+> **图表解读** 本图展示了二阶元分析从初始检索到最终纳入的四阶段 PRISMA 筛选流程。通过检索 5 个主流学术数据库与[[Gray Literature|灰色文献]]库共检出 4,228 篇文献，初筛后对 78 篇进行全文审查。研究严格排除了缺乏定量合并效应量矩阵的质性综述以及未报告相关系数的脑成像坐标元分析（如[[Functional Magnetic Resonance Imaging\|功能性磁共振成像]]（Functional Magnetic Resonance Imaging, fMRI）激活坐标聚合），最终锁定 52 项方法学合规的一阶元分析（包含 2,609 项主要实证研究与 124 万名参与者），确保了二阶证据库的代表性与统计严密性。
 
 > [!seq-table]- 表 1：AMSTAR 12 项方法学质量评估准则
 > | 评估维度 | 准则核心内容与检验要求 |

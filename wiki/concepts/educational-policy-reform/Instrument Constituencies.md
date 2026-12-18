@@ -9,16 +9,17 @@ aliases:
 summary: "政策科学与治理研究概念，指因专业权威、组织法定职责或经济收益而高度依赖特定政策工具，并致力于开发、维护和扩张该工具治理模式的行动者群体。在教育治理中，由国际组织、国家测评机构、商业测评企业与智库构成的支持群体，推动评估工具从抽样向全员持续扩张，并形成阻断体制退出的制度锁定效应。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/policy-instruments
   - theme/educational-governance
   - theme/accountability
   - theory/policy-instrumentation
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Learning Gain]]"
   - "[[Operationalization]]"
   - "[[Epistemic Community]]"
@@ -37,6 +38,7 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Pearson Inc]]"
   - "[[Australian Council for Educational Research]]"
   - "[[INVALSI]]"
   - "[[OECD]]"
@@ -46,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-03
+updated: 2026-12-18
 ---
 
 ---
@@ -65,7 +67,7 @@ updated: 2026-11-03
 > *New constituencies are comprised of political and/or economic actors 'oriented towards developing, maintaining and expanding a specific instrumental model of governing' (Simons & Voß, 2018, p. 31) that have vested interests in the intensification of instrument uses... When the political and economic interests of these groups are strong, there are more reasons to expect that these policy instruments will endure in time, independently of their effectiveness.*
 
 > [!boundary]- 概念边界
-> - 区别于倡导联盟（Advocacy Coalitions）：倡导联盟围绕深层核心信念和宏观政策目标（如教育公平或市场自由）结盟，工具支持群体则围绕具体技术装置（如全员标准化测验、[[Learning Gain|增值评价]]算法）的[[Operationalization|操作化]]使用与市场采购建立利益联结。
+> - 区别于倡导联盟（Advocacy Coalitions）：倡导联盟围绕深层核心信念和宏观政策目标（如教育公平或市场自由）结盟，工具支持群体则围绕具体技术装置（如全员[[Standardized Tests|标准化测验]]、[[Learning Gain|增值评价]]算法）的[[Operationalization|操作化]]使用与市场采购建立利益联结。
 > - 区别于[[Epistemic Community|认识共同体]]（Epistemic Communities）：认识共同体由共享因果信念与真理标准的科学专家构成，工具支持群体则包含谋求商业利润的测评承包商、依赖数据报表维持行政管辖权的技术官僚以及倡导市场规制的智库。
 > - 适用范围限制：适用于分析具备高度专业技术壁垒、需要持续财政投入与第三方采购外包的数据密集型或规制型政策工具，不适用于高度依赖自发道德感召且无常设技术载体的分散性政策倡议。
 
@@ -82,7 +84,7 @@ updated: 2026-11-03
 ---
 
 > [!feature] 核心要素
-> - **物质与商业利益绑定** 私营测评企业（如培生集团〔Pearson〕、[[Australian Council for Educational Research|澳大利亚教育研究理事会]]〔Australian Council for Educational Research, ACER〕等）通过承揽国家统考命题、阅卷平台运维及学校改进咨询服务，获得巨额公共财政采购合同，形成推动统考扩容的商业动能。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
+> - **物质与商业利益绑定** 私营测评企业（如[[Pearson Inc|培生集团]]〔Pearson〕、[[Australian Council for Educational Research|澳大利亚教育研究理事会]]〔Australian Council for Educational Research, ACER〕等）通过承揽国家统考命题、阅卷平台运维及学校改进咨询服务，获得巨额公共财政采购合同，形成推动统考扩容的商业动能。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
 > - **专业管辖权与技术合法性** 国家层面的专业评估机构（如[[INVALSI|意大利国家教育培训系统评估研究院]]〔INVALSI〕）与大学测评中心将自身的行政权力与学科权威锚定在复杂测量模型上，通过提升技术指标门槛巩固不可替代性。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 256–257, 260)]]
 > - **跨国政策倡导中介** 国际组织（如[[OECD|经济合作与发展组织]]〔OECD〕）通过[[PISA|国际学生评估项目]]（PISA）及相关评估治理出版物，在全球范围内扮演跨国工具支持群体的枢纽角色，持续推行以数据问责为导向的治理模式。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 263)]]
 > - **方案寻找问题机制** 拥有现成工具包的支持群体在政治议程中主动搜寻可供该工具套用的治理危机或质量缺陷，使工具的应用范围不断拓展。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 251)]]

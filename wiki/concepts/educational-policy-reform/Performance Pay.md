@@ -9,7 +9,7 @@ aliases:
 summary: "将教师薪酬与教学表现或测试产出挂钩的激励制度，新自由主义常视其为提升质量的手段，但面临跨国实证脱节、破坏合作文化及现场试验中遭教师强烈伦理抵制而流产等多重批判"
 type: concept
 domain: "educational-policy-reform"
-related_count: 50
+related_count: 52
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Variable]]"
   - "[[Peer-Supported Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Educational Level]]"
   - "[[Intrinsic vs Extrinsic Motivation]]"
   - "[[Policy Borrowing]]"
@@ -33,6 +34,7 @@ related_concepts:
   - "[[Effective Teaching]]"
   - "[[Visible Learning]]"
   - "[[Transnational Education]]"
+  - "[[Student Attitude]]"
   - "[[Evaluation Research]]"
   - "[[Statistical Analysis Plan]]"
   - "[[Mediatised Governance]]"
@@ -81,7 +83,7 @@ related_instruments:
 confidence: high
 status: completed
 created: '2026-05-03'
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -125,7 +127,7 @@ updated: 2026-12-13
 > [!contrast-table] 教师薪酬分配模式对比
 > | 维度 | 绩效工资 (Performance Pay) | 资历与工龄工资 (Seniority Pay) | 专业胜任力阶梯 (Career Ladder) |
 > |---|---|---|---|
-> | **分配核心依据** | 学生标准化测试分数（如增值模型）、督导绩效评级 | 任教年限、[[Educational Level\|学历层次]]与固定服务阶梯 | 经同行评议认证的高阶专业知识与带教贡献 |
+> | **分配核心依据** | 学生[[Standardized Tests\|标准化测试]]分数（如增值模型）、督导绩效评级 | 任教年限、[[Educational Level\|学历层次]]与固定服务阶梯 | 经同行评议认证的高阶专业知识与带教贡献 |
 > | **核心理论假定** | 外在经济奖惩驱动教师自利竞争与产出最大化 | 长期任职稳定性保障职业承诺与职业安全 | 专业共同体自主发展与内在专业动机驱动 |
 > | **对学校文化影响** | 诱发教师间竞争与防卫心理，破坏教学经验分享 | 保障团队稳定，但可能弱化对卓越表现的激励 | 促进[[Peer-Supported Learning\|同伴互助]]与经验传承，构建专业梯队 |
 > | **典型代表或倡导者** | 英格兰 2013 改革、美国部分学区功绩工资 | 传统欧亚公立教育体系普遍基础构架 | 新加坡教育家阶梯体系、芬兰教师专业认证 |
@@ -175,7 +177,7 @@ updated: 2026-12-13
 > [!claim] [[Argument_Grey_2018_CE\|Grey and Morris (2018, pp. 116–122)]]
 > **逆向借用与遗漏[[Discourse|话语]]操作** 深入剖析英格兰 2013 年由教育大臣 [[Michael Gove]]（迈克尔·戈夫）推行的教师绩效工资制（PRP）改革。官方动用体制与媒介资本，高调借用 [[PISA]] 评估中的上海高分表现以及 [[OECD]] 负责人的只言片语，宣称“国际证据表明提升教育质量的关键在于重构薪酬激励以重奖优秀教师”。然而实证检验表明：
 > 1. **跨国证据脱节** 经合组织自身的大规模数据库显示，在所有参与国范围内，是否推行教师绩效工资与 PISA 表现完全无统计相关；顶尖系统（如芬兰）坚决拒绝绩效工资，而拉美等表现偏弱系统反而普遍采纳。
-> 2. **榜样实情相左** 被借用为标杆的上海教育体系，其核心机制在于教研组集体备课、听课评课与非物质性专业声望体系，上海教师对单纯的金钱奖金激励甚至持怀疑态度。
+> 2. **榜样实情相左** 被借用为标杆的上海教育体系，其核心机制在于教研组集体备课、听课评课与非物质性专业声望体系，上海教师对单纯的金钱奖金激励甚至持怀疑[[Student Attitude|态度]]。
 > 3. **遗漏话语（Discourse of Omission）** 官方通过精心设计的公关修辞，刻意遗漏 OECD 报告中关于合作文化与去分流的关键警告，将缺乏本土实证支撑且遭到工会强烈反对的争议政策，包装为具备国际科学证据的必然选择。
 
 ---

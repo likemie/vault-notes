@@ -10,7 +10,7 @@ summary: "一种借鉴种群生态学调查原理测算互联网与数据库不�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 20
+method_related_count: 21
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Construct Validity]]"
   - "[[Automaticity]]"
   - "[[Sampling Error]]"
+  - "[[Gray Literature]]"
   - "[[Heterogeneity]]"
   - "[[Big Science]]"
   - "[[Science Immediacy]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -212,7 +213,7 @@ updated: 2026-12-12
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 评估互联网开源学术文献规模、测定隐蔽学术灰色文献存量，以及核验不同文献数据库的收录完整性。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, p. 163)]]
+> - **适合使用** 评估互联网开源学术文献规模、测定隐蔽学术[[Gray Literature|灰色文献]]存量，以及核验不同文献数据库的收录完整性。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, p. 163)]]
 > - **谨慎使用** 两数据库抓取偏好高度趋同（如均优先抓取同一商业出版集团期刊）时，必须实施[[Heterogeneity|异质性]]加权校正。
 > - **不适合使用** 总体处于极度剧烈变动状态，或样本捕获概率与文献特征深度绑定的强选择性场景。
 

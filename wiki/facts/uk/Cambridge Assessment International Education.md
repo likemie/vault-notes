@@ -15,7 +15,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 31
+fact_related_count: 32
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -52,6 +52,7 @@ related_instruments:
   - "[[BioMedical Admissions Test]]"
 related_persons: []
 related_facts:
+  - "[[International General Certificate of Secondary Education]]"
   - "[[Advanced Technological Education]]"
   - "[[Educational Testing Service]]"
   - "[[Cambridge-Standards Laboratory Schools in Mongolia]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 ---
@@ -82,7 +83,7 @@ updated: 2026-12-16
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
-> - **国际课程与跨国资格体系** 提供剑桥国际普通中等教育证书（International General Certificate of Secondary Education, IGCSE）及剑桥国际小学课程（CIPP）等跨国课程与考试标准，支持多国学校实施[[Transnational Education|跨国教育]]（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]；[[Argument_Bunnell_2019_Emerald_Ch01|Bunnell, 2019, p. 25]]）。
+> - **国际课程与跨国资格体系** 提供剑桥[[International General Certificate of Secondary Education|国际普通中等教育证书]]（International General Certificate of Secondary Education, IGCSE）及剑桥国际小学课程（CIPP）等跨国课程与考试标准，支持多国学校实施[[Transnational Education|跨国教育]]（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]；[[Argument_Bunnell_2019_Emerald_Ch01|Bunnell, 2019, p. 25]]）。
 > - **专业领域高利害选拔考试** 开发并运营[[Thinking Skills Assessment|剑桥思维技能测评]]（Thinking Skills Assessment, TSA）与[[BioMedical Admissions Test|生物医学入学考试]]（BioMedical Admissions Test, BMAT）等专业准入测评，聚焦批判分析推理、[[Scientific Reasoning|科学推理]]与情境决策（[[Argument_Bouckaert_2023_OECD|Bouckaert, 2023]]）。
 > - **[[Critical Thinking|批判性思维]]评价框架** 依托 Black（2008）等内部研究建构剑桥考评版批判性思维分类框架，将论证分析、信息相关性、主张评价与有理由的判断置于[[Construct|构念]]核心，同时将阅读理解、[[Problem Solving|问题解决]]、创造与三段论置于构念边缘或之外（[[Argument_Hughes_2014_JRIE|Hughes, 2014]]）。
 > - **跨国技术援助与改进咨询服务** 在智利教育补贴与外部技术支持（[[Advanced Technological Education|ATE]]）市场中与培生、[[Educational Testing Service|教育考试服务中心]]（Educational Testing Service, ETS）共同作为跨国供应商承接数据生产与学校改进咨询合同；在英格兰等体系中产出高影响力政策研究报告以提炼[[High-Performing Education Systems|高绩效教育系统]]经验（[[Argument_Verger_2019_Discourse|Verger et al., 2019]]；[[Argument_Forestier_2017_Compare|Forestier & Adamson, 2017]]）。

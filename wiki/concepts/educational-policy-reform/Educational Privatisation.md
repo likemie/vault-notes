@@ -10,7 +10,7 @@ aliases:
 summary: "指将公共教育的供给、资金、管理及政策制定权向私营部门、市场机制或商业逻辑转移的结构性变革过程。在新自由主义全球化下，斯蒂芬·鲍尔与托雷斯等学者将其界定为国家重塑教育权力的阶级策略，通常分化为公立系统内部企业化改组的内生私有化与外部服务及立法议程承包的外生私有化。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 65
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Policy Conditionalities]]"
   - "[[Structural Adjustment Programs]]"
   - "[[Statistical Analysis Plan]]"
+  - "[[Standardized Tests]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Washington Consensus]]"
   - "[[International Education]]"
@@ -95,7 +96,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -171,7 +172,7 @@ updated: 2026-12-17
 > **双轨演化与治理网络维度** 探讨公立系统内部的企业化改造如何为外部商业资本的进入提供标准化对接端口。
 
 > [!claim] Ball, S. J. & Youdell, D.; O'Neill, J. et al.
-> **内外双轨的协同共生** 鲍尔与尤德尔指出，[[Endogenous Privatisation|内生私有化]]与[[Exogenous Privatisation|外生私有化]]是相互强化的共生网络，有别于割裂的独立过程。外生私有化（如向私营机构购买标准化测验与师训项目）制造了对内部量化绩效控制的技术需求；而内部推行的[[New Public Management|新公共管理]]指标考核则为外部私营承包商提供了精确的合同结算界面与利润实现渠道。[[John O'Neill|约翰·奥尼尔]]（John O'Neill）等学者进一步证实，二者交织使得私营资本从单纯的服务承包升级为国家立法议程的制定者。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 4–5)]]
+> **内外双轨的协同共生** 鲍尔与尤德尔指出，[[Endogenous Privatisation|内生私有化]]与[[Exogenous Privatisation|外生私有化]]是相互强化的共生网络，有别于割裂的独立过程。外生私有化（如向私营机构购买[[Standardized Tests|标准化测验]]与师训项目）制造了对内部量化绩效控制的技术需求；而内部推行的[[New Public Management|新公共管理]]指标考核则为外部私营承包商提供了精确的合同结算界面与利润实现渠道。[[John O'Neill|约翰·奥尼尔]]（John O'Neill）等学者进一步证实，二者交织使得私营资本从单纯的服务承包升级为国家立法议程的制定者。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 4–5)]]
 
 ---
 

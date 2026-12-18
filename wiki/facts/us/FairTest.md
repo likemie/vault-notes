@@ -10,7 +10,7 @@ subtype: organization
 region: "us"
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
   - theme/accountability
   - region/us
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Authentic Assessment]]"
   - "[[Examination-Oriented Education]]"
   - "[[Emergence]]"
@@ -45,11 +46,11 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 > [!claim] 核心定位
-> 国家公正与公开测试中心（National Center for Fair & Open Testing，简称 FairTest）是美国倡导教育评价改革与反对标准化测验误用的先锋独立非营利组织，长期充当公民社会抵制高利害问责的理论与法律支持中枢。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
+> 国家公正与公开测试中心（National Center for Fair & Open Testing，简称 FairTest）是美国倡导教育评价改革与反对[[Standardized Tests|标准化测验]]误用的先锋独立非营利组织，长期充当公民社会抵制高利害问责的理论与法律支持中枢。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1985 年由一批反歧视倡导者、民权活动家及教育测量专家在马萨诸塞州联合创设，早期主要针对 SAT、ACT 等大学入学考试中的种族、性别及阶层文化偏见展开调查。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]

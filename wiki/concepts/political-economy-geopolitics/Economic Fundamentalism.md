@@ -5,10 +5,10 @@ aliases:
 summary: "指将自由市场机制与经济效率上升为解释并裁决人类一切社会生活、制度安排与道德伦理的最高自明法则；在跨国教育政策中，将教育公平窄化为形式上的学校准入，将性别平权简化为盘活女性劳动力的减贫工具，将社会资本残余化为社会维稳手段，抽空了实质社会正义的批判核心。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - neoliberalism
   - political-economy
@@ -32,8 +32,10 @@ related_concepts:
   - "[[Recontextualization]]"
   - "[[Variable]]"
   - "[[Alienation]]"
+  - "[[Student Attitude]]"
   - "[[Lifelong Learning]]"
   - "[[Competitiveness]]"
+  - "[[Standardized Tests]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Social Capital Theory]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-12-05
+updated: 2026-12-18
 ---
 
 ---
@@ -120,8 +122,8 @@ updated: 2026-12-05
 > [!concept-proposition] 命题二｜在经济基要主义主导下教育公平被窄化为形式上的学校准入门槛并回避结构性正义
 > **公平概念窄化维度** 本类命题探讨教育公平在跨国政策中如何经历从追求社会实质平等向满足劳动力准入形式平等的转变。
 
-> [!claim] Berliner, D. C.
-> **量化技术对政治正义的遮蔽** [[David Berliner|戴维·伯利纳]]（David C. Berliner, 2007）指出，在大规模跨国测评的技术框架下，关于公平的考察被严重简化为统计[[Variable|变量]]层面的形式入学机会与背景变量关联度分析，这种技术聚焦掩盖了国家内部及国家之间根深蒂固的贫困、种族与制度性剥夺等核心正义问题。
+> [!claim] [[David Berliner|Berliner, D. C.]]
+> **量化技术对政治正义的遮蔽** 戴维·伯利纳（David C. Berliner, 2007）指出，在大规模跨国测评的技术框架下，关于公平的考察被严重简化为统计[[Variable|变量]]层面的形式入学机会与背景变量关联度分析，这种技术聚焦掩盖了国家内部及国家之间根深蒂固的贫困、种族与制度性剥夺等核心正义问题。
 
 > [!claim] Rizvi, F. & Lingard, B.
 > **形式准入对实质不平等的掩饰** 里兹维与林加德（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）进一步论证，虽然经合组织声称重视教育机会均等，但其关切仅仅停留在“为所有人提供形式上的学校教育入口”，以保证劳动力供给的充足性；这一做法完全符合市场效率原则，却刻意回避了不同阶层在教育过程中所遭遇的[[Hegemony|文化霸权]]、课程排斥与毕业后不平等的社会结果，将追求实质正义的广泛民主事业矮化为单纯的资源输入管理。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 448–449)]]
@@ -146,7 +148,7 @@ updated: 2026-12-05
 > **政策吸纳社会资本的三重功利冲动** 帕特·汤姆森（Pat Thomson, 1999）指出，政策话语之所以对罗伯特·普特南（Robert Putnam, 2000）式的社会资本产生狂热兴趣，主要源于三种实用冲动：对新自由主义极端个人主义瓦解国家凝聚力之弊病的对冲、维系市场运转所必需的基本信任与秩序维持、以及防范公民对经济繁荣产生[[Alienation|异化]]感。
 
 > [!claim] Rizvi, F. & Lingard, B.
-> **社会排斥的个体技能归因谬误** 里兹维与林加德（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）批判经合组织将社会资本工具化为管理边缘人口与防范社会排斥波及经济增长的“残余性维稳手段”；在这种视角下，失业与边缘化被歪曲归咎于处于弱势的个体“未能掌握知识经济所需的灵活技能与积极态度”，从而免除了对宏观经济结构与资本积累机制的制度性追责。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 450)]]
+> **社会排斥的个体技能归因谬误** 里兹维与林加德（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）批判经合组织将社会资本工具化为管理边缘人口与防范社会排斥波及经济增长的“残余性维稳手段”；在这种视角下，失业与边缘化被歪曲归咎于处于弱势的个体“未能掌握知识经济所需的灵活技能与积极[[Student Attitude|态度]]”，从而免除了对宏观经济结构与资本积累机制的制度性追责。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 450)]]
 
 ---
 
@@ -176,7 +178,7 @@ updated: 2026-12-05
 > > - **[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]]** 批判此种逻辑本末倒置，导致教育彻底丧失社会民主主义传统中的批判反思功能，使社会不公被形式平等的假象所合法化。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 448–450)]]
 >
 > > [!axis] 形式准入门槛平等 vs 结构性权力与文化再生产变革
-> > 争论实现教育正义是否仅需保障入学机会与标准化测试公平，还是必须触及课程知识选择与阶级性别权力关系的重构。
+> > 争论实现教育正义是否仅需保障入学机会与[[Standardized Tests|标准化测试]]公平，还是必须触及课程知识选择与阶级性别权力关系的重构。
 > >
 > > - **技术官僚与政策评估派（2000s）** 主张基于客观数据的形式机会平等等指标具有可操作性与跨国推广性，是推进公平的切实路径。
 > > - **Berliner（2007）** 强调脱离了反贫困和再分配机制的形式准入不过是掩人耳目的技术修辞，完全无法消解深层的教育不公。

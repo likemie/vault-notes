@@ -10,7 +10,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 97
+fact_related_count: 99
 fact_related_level: 9
 fact_related_stars: "💎💎💎"
 fact_related_color: "#fecdd3"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Transiency]]"
   - "[[Instrument Constituencies]]"
   - "[[Charter Schools]]"
+  - "[[Standardized Tests]]"
   - "[[Alienation]]"
   - "[[Data-Based Decision Making]]"
   - "[[Paradigm]]"
@@ -97,6 +98,7 @@ related_facts:
   - "[[Race to the Top]]"
   - "[[Common Core State Standards]]"
   - "[[United States Department of Education]]"
+  - "[[National Center for Education Statistics]]"
   - "[[Educational Testing Service]]"
   - "[[National Education Association]]"
   - "[[American Federation of Teachers]]"
@@ -130,7 +132,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -190,7 +192,7 @@ updated: 2026-12-13
 > - **非学校情境缺失引发的治理危机** [[Argument_Downey_2016_SoE|Downey and Condron (2016, pp. 10–11)]] 指出，NCLB 最初实施时完全依赖单一时间点的绝对通过率来评估学校，未对校际之间显著的非学校环境（如家庭[[Socioeconomic Status|社会经济地位]]差距）进行任何统计调整。由于校际成就差距在儿童进入幼儿园时便已广泛成型，这种不考虑情境的静态考评在方法学与教育学上存在重大缺陷。
 > - **向增值评估（Value-Added Assessments）的制度转变** 面对治理危机，多州在执行后期逐步摒弃静态通过率，转向运用统计模型分离学校净增贡献的增值评估模型。Downey & Condron 将这一转变定性为“情境方的一次值得关注的胜利”，表明政策制定者被迫承认了学校外部社会环境的基础性作用。[[Argument_Downey_2016_SoE|(Downey & Condron, 2016, p. 11)]]
 > - **学校报告卡与[[Student Mobility|学生流动]]的病态化编码** 法案强制推行的“学校报告卡”（School Report Card）要求公开追踪中小学生的学年中途转校率（[[Student Mobility|学生流动性]]）。在问责指标体系中，学生流动被[[Problematisation|问题化]]为表征贫困、家庭破裂与学业失败的“[[Transiency|流动漂泊]]”（Transiency），并被学校管理层视作解释未能达成 AYP 绩效目标的潜在推卸借口或失范指标，折射出空间[[Governmentality|治理术]]将不服从空间圈禁的学生界定为越轨群体的规训逻辑。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 361–362)]]
-> - **各州标准碎片化与“竞相向下沉沦”（Race to the Bottom）** NCLB 授权各州自主界定“熟练”（proficient）标准并选择统考测验，导致全美形成 50 套互不可比的割裂标准。为规避未达 AYP 带来的严厉联邦制裁与重组处罚，大量州政府纷纷采取下调考试及格线、简化试题难度的“战略性妥协”。美国国家教育统计中心（NCES, 2007）的实证映射研究确证，部分州报告的高达 80%–90% 的熟练率在国家教育进展评估（[[National Assessment of Educational Progress|NAEP]]）标准下仅对应 30% 左右的真实熟练水平。各州间的巨大差距与竞相向下沉沦的逆向激励，直接暴露了 NCLB 分权标准的制度失灵，为后续推动全美统一的[[Common Core State Standards|共同核心州立标准]]（Common Core State Standards, CCSS）提供了最直接的危机动员依据。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 8–9)]]
+> - **各州标准碎片化与“竞相向下沉沦”（Race to the Bottom）** NCLB 授权各州自主界定“熟练”（proficient）标准并选择统考测验，导致全美形成 50 套互不可比的割裂标准。为规避未达 AYP 带来的严厉联邦制裁与重组处罚，大量州政府纷纷采取下调考试及格线、简化试题难度的“战略性妥协”。[[National Center for Education Statistics|美国国家教育统计中心]]（NCES, 2007）的实证映射研究确证，部分州报告的高达 80%–90% 的熟练率在国家教育进展评估（[[National Assessment of Educational Progress|NAEP]]）标准下仅对应 30% 左右的真实熟练水平。各州间的巨大差距与竞相向下沉沦的逆向激励，直接暴露了 NCLB 分权标准的制度失灵，为后续推动全美统一的[[Common Core State Standards|共同核心州立标准]]（Common Core State Standards, CCSS）提供了最直接的危机动员依据。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 8–9)]]
 > - **商业测评产业的利益锁定与支持联盟形成** 韦尔赫等（[[Argument_Verger_2019_Discourse|Verger et al., 2019, pp. 259–260]]）考证指出，NCLB 确立的全员标准化统考为私营测评与出版巨头创造了庞大的市场机会；以教育测试服务社（[[Educational Testing Service|ETS]]）、培生（Pearson）为代表的测评机构结成强大的支持工具联盟（Pro-[[Instrument Constituencies|instrument Constituencies]]），通过深度参与命题、技术外包与政策游说，将基于测验的问责规程锁定为不可逆转的制度常态。
 
 ---
@@ -219,7 +221,7 @@ updated: 2026-12-13
 > | 利益框架 | 强调以客观测量保障所有学生权益，打破公立系统平庸 | 强调教学情境复杂性，反对唯分数论惩戒与课程生态窄化 |
 > | 主要策略 | 设定刚性 AYP 考核红线与阶梯制裁，推动[[Charter Schools\|特许学校]]改制 | 调低及格线制造达标假象，诉诸司法诉讼与推动立法修订 |
 >
-> **关键分歧** 双方核心分歧在于：教育质量改进应依赖刚性量化指标惩戒施压，还是依托支持性资源投入与专业自主发展；以及外部标准化测验是否能够无损表征复杂的人性化育人过程。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 253–254, 260–261)]]; [[Argument_Slavin_2002_ER|(Slavin, 2002, p. 16)]]
+> **关键分歧** 双方核心分歧在于：教育质量改进应依赖刚性量化指标惩戒施压，还是依托支持性资源投入与专业自主发展；以及外部[[Standardized Tests|标准化测验]]是否能够无损表征复杂的人性化育人过程。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 253–254, 260–261)]]; [[Argument_Slavin_2002_ER|(Slavin, 2002, p. 16)]]
 
 ---
 

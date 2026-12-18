@@ -10,7 +10,7 @@ summary: "通过随机分配和变量控制建立因果关系的实验设计，�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 196
+method_related_count: 199
 method_related_level: 19
 method_related_stars: "💎💎💎💎💎💎⭐"
 method_related_color: "#dcfce7"
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Causal Processes]]"
   - "[[Emergence]]"
   - "[[Learning Gain]]"
+  - "[[Standardized Tests]]"
   - "[[Research Question]]"
   - "[[Attrition]]"
   - "[[Dependent Variable]]"
@@ -183,6 +184,7 @@ related_facts:
   - "[[EEF Teaching and Learning Toolkit]]"
   - "[[Employment Retention and Advancement]]"
   - "[[Head Start]]"
+  - "[[Rural Education Action Program]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04]]"
   - "[[Argument_Wrigley_2019_ERE]]"
@@ -221,6 +223,7 @@ related_arguments:
   - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Zhang_2022_EPR]]"
   - "[[Argument_Cowen_2015_CHESS]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 related_instruments:
   - "[[Study Design and Implementation Assessment Device]]"
 confidence: high
@@ -301,7 +304,7 @@ updated: 2026-12-18
 
 > [!method-stack] 方法层级
 > - **研究设计** [[True Experimental Design\|真实验设计]]（随机分配至处理组和对照组）
-> - **数据收集** [[Pre-test and Post-test\|前测]]（可选）、后测、标准化测验、[[Questionnaire\|问卷]]或行政数据
+> - **数据收集** [[Pre-test and Post-test\|前测]]（可选）、后测、[[Standardized Tests|标准化测验]]、[[Questionnaire\|问卷]]或行政数据
 > - **分析方法** 均值差比较、标准化[[Effect Size\|效应量]]计算、t 检验、[[Analysis of Variance\|方差分析]]、[[Hierarchical Linear Model\|多水平模型]]
 > - **辅助技术** [[Random Assignment\|随机分配]]、[[Blinding\|盲法]]（教育中常不可行）、[[Intent-to-Treat Analysis\|意向治疗分析]]、集群随机化、部分嵌套设计
 

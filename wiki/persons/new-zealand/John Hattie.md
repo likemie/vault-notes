@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 240
+person_related_count: 242
 person_related_level: 24
 person_related_stars: "💎💎💎💎💎💎💎💎"
 person_related_color: "#fef3c7"
@@ -96,6 +96,7 @@ related_concepts:
   - "[[Whole Language]]"
   - "[[Floor and Ceiling Effects]]"
   - "[[Developer-Made Measures]]"
+  - "[[Standardized Tests]]"
   - "[[Positivism]]"
   - "[[Educational Management Organisation]]"
   - "[[Dual-Entity Legal Structure]]"
@@ -193,6 +194,7 @@ related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Jansen_2026_EPR]]"
+  - "[[Argument_Hattie_1992_AJE]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Hattie_2015_SOTLP]]"
   - "[[Argument_Hattie_2015_Paideia]]"
@@ -273,7 +275,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -323,7 +325,7 @@ updated: 2026-12-17
 
 > [!thought-timeline] 思想发展
 > - **1987–1996 — 早期心理测量与[[Meta-meta-analysis|元综合]]探索阶段** 此阶段主要回应教育研究中孤立小样本实证缺乏宏观可比性与[[Walberg's Educational Productivity Model|教育生产力模型]]实证检验的问题。
->   - **代表著作** Fraser, Walberg, Welch, & Hattie (1987) *Syntheses of educational productivity research*；Hattie (1992) *Measuring the effects of schooling*；Hattie, Biggs, & Purdie (1996) *Effects of learning skills interventions on student learning*。[[Argument_Higgins_2016_ROE|(Higgins, 2016, pp. 41–42)]]
+>   - **代表著作** Fraser, Walberg, Welch, & Hattie (1987) *Syntheses of educational productivity research*；[[Argument_Hattie_1992_AJE|Hattie (1992)]] *Measuring the effects of schooling*；Hattie, Biggs, & Purdie (1996) *Effects of learning skills interventions on student learning*。[[Argument_Higgins_2016_ROE|(Higgins, 2016, pp. 41–42)]]
 >   - **关键概念／方法** [[Walberg's Educational Productivity Model]]、[[Meta-analysis]]、[[Effect Size]]、[[Meta-meta-analysis]]、通用连续体（Universal Continuum）。
 >   - **阶段转向** 从传统单项心理测量转向跨领域海量数据整合，引入以标准差为单位的通用连续体（平均效应量 $d=0.40$），确立了以实证汇总打破教学直觉的方法论基石。
 >
@@ -474,7 +476,7 @@ updated: 2026-12-17
 > > - **Golovchin** 对 133 项正向效应量开展变差系数（$V_\sigma$）检验，发现总体变差系数高达 56.87%（学生特征 71.24%、学校环境 65.97%），证实效应量呈极端不均匀分布，$d=0.40$ 无法充当普遍有效的因果基准线。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 238–241)]]
 > > - **Kalmendal et al.** 开展针对全库 322 个影响因素的[[Preregistration|预注册]][[Metascience|元科学]]审计，证实仅 19% 满足 [[PICO Framework|PICO]] 纳入基准，仅 0.66%（2 项）可完全复现数据提取，44% 报告的效应量在所引文献中完全不存在，实证瓦解了聚合效应量的科学可[[Reliability|信度]]。[[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025, pp. 1, 14–19)]]
 > > - **Allerup 与 O'Connor** 指出排名缺乏[[Statistical Significance|显著性检验]]且控制[[Socioeconomic Status|社会经济背景]]后边际效应骤降，[[Whole Language|全语言]]案例审查揭示出分类错误与先验偏见驱动的单向修正。[[Argument_Allerup_2015_Paideia|(Allerup, 2015)]]; [[Argument_OConnor_2020_AJLL|(O'Connor, 2020)]]
-> > - **Simpson 与 Wrigley** 从循证工具包与三级聚合机制批判元-元分析在零干预对照组设置、窄化人群范围限制（[[Floor and Ceiling Effects|range restriction]]）与[[Developer-Made Measures|开发者自编测验]]（效应估计约为第三方标准化测验两倍）上的系统性偏差，通过匈牙利语 *oktatás* 思想实验论证高居榜首的“反馈”与“元认知”主要反映低噪声受控实验的测量清晰度（experimental clarity），而非更大的真实课堂影响力，并指出三阶平均掩盖持续时间、年龄递减与课程复杂性。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018)]]; [[Argument_Simpson_2019_ERE|(Simpson, 2019)]]; [[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019)]]
+> > - **Simpson 与 Wrigley** 从循证工具包与三级聚合机制批判元-元分析在零干预对照组设置、窄化人群范围限制（[[Floor and Ceiling Effects|range restriction]]）与[[Developer-Made Measures|开发者自编测验]]（效应估计约为第三方[[Standardized Tests|标准化测验]]两倍）上的系统性偏差，通过匈牙利语 *oktatás* 思想实验论证高居榜首的“反馈”与“元认知”主要反映低噪声受控实验的测量清晰度（experimental clarity），而非更大的真实课堂影响力，并指出三阶平均掩盖持续时间、年龄递减与课程复杂性。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018)]]; [[Argument_Simpson_2019_ERE|(Simpson, 2019)]]; [[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019)]]
 > > - **Terhart 提出[[Stability vs. Variability Dilemma|双重困境模型]]** 针对二阶元分析的累加逻辑提出“稳定性假说与变异性假说”双重困境：[[Effective Teaching|有效教学]]因素仅能渐近逼近教科书已知常识而缺乏知识增量，特定关键领域又因文献陈旧被最新实证（如 [[COACTIV]] 证实教师专业知识关键性）推翻，论证巨型综合陷入了修补金字塔困境。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 436–437)]]
 >
 > > [!axis] 文化政治批判：[[Cult of the Guru|大师崇拜]]、[[Neo-Taylorism|新泰勒主义]]与[[Policy Brokerage|政策中介]]制度落差

@@ -8,7 +8,7 @@ aliases:
 summary: "由教育实践者在教学现场生成的细粒度、情境化知识与微观过程数据，作为对抗实验主义认识论霸权的合法证据形态，为教师专业学习与教学形成性改进提供关键支撑。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 53
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -19,6 +19,7 @@ tags:
   - research-use
   - teacher-development
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Phronesis]]"
   - "[[Reflexivity]]"
   - "[[Epistemology]]"
@@ -32,6 +33,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Data-Based Decision Making]]"
   - "[[Professional Learning Community]]"
+  - "[[Instructional Design]]"
   - "[[Further Education]]"
   - "[[Knowledge Production]]"
   - "[[Differentiated Instruction]]"
@@ -80,13 +82,13 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-08-26"
-updated: 2026-11-03
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Practice-Based Evidence
-> 实践本位证据（Practice-Based Evidence, PBE）指教育实践者在真实教学现场生成的细粒度、情境化知识与微观过程数据。它区别于外部研究者在受控实验室或标准化测试中产出的去情境化结论，将一线教师确立为合法的证据生产主体；通过在具体教学情境中持续积累[[Phronesis\|实践智慧]]，形成性地支持教师专业学习、教学策略微调与学生学业成长。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 129)]]; [[Argument_Peterson_2016_IJRME\|(Peterson, 2016, p. 306)]]
+> 实践本位证据（Practice-Based Evidence, PBE）指教育实践者在真实教学现场生成的细粒度、情境化知识与微观过程数据。它区别于外部研究者在受控实验室或[[Standardized Tests|标准化测试]]中产出的去情境化结论，将一线教师确立为合法的证据生产主体；通过在具体教学情境中持续积累[[Phronesis\|实践智慧]]，形成性地支持教师专业学习、教学策略微调与学生学业成长。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 129)]]; [[Argument_Peterson_2016_IJRME\|(Peterson, 2016, p. 306)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 将证据生产与解释的主权拓展至教学一线现场，确立扎根实践的微观观察、形成性数据与[[Reflexivity\|反思性]]知识具有不可替代的[[Epistemology\|认识论]]合法性。
@@ -115,7 +117,7 @@ updated: 2026-11-03
 > |---|---|---|---|---|
 > | **证据生产主体** | 一线教师、教研组、[[Snowball Sampling\|网络化]]改进共同体 | 专业学术研究者、智库、第三方评估机构 | 学校管理层、测试机构、行政督导部门 | 学术期刊撰写者、二次研究合成专家 |
 > | **知识核心属性** | 细粒度、高情境化、过程性[[Phronesis\|实践智慧]] | 统计平均值、去情境化、普遍因果律 | 终结性指标、量化分数、横向排位数据 | 理论概括、教学法概念、学术命题 |
-> | **主要应用功能** | 形成性支持教学微调与[[Professional Learning Community\|专业学习共同体]] | 宏观政策方案筛选与教育干预准入 | 学校绩效考核、学业达标预警与分流 | 拓展教师理论视野与教学设计启发 |
+> | **主要应用功能** | 形成性支持教学微调与[[Professional Learning Community\|专业学习共同体]] | 宏观政策方案筛选与教育干预准入 | 学校绩效考核、学业达标预警与分流 | 拓展教师理论视野与[[Instructional Design\|教学设计]]启发 |
 > | **决策[[Epistemology\|认识论]]取向** | 关注情境变异性与行动机制的动态调适 | 追求普遍因果效度与标准化干预依从 | 追求数字指标达成与量化问责达标 | 追求学术研究结论向课堂教学的转译 |
 > | **流动与中介机制** | 同行专业网络、跨校教研联盟横向扩散 | 自上而下的指南推送与证据工具包分发 | 内部数据仪表盘与管理行政指令流转 | 学术出版物、[[Further Education\|继续教育]]培训与专家讲座 |
 

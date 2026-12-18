@@ -7,10 +7,10 @@ aliases:
 summary: "杜威实用主义与批判教育学的核心哲学构念。杜威经典定义“教育即生长”，指儿童以自身经验为中心在环境与社区沟通中持续重组与改组经验的自主过程；批判教育学在此基础上指出单纯理智反思的局限，强调将经验生长升华为打破沉默文化、唤醒批判意识并在解放性实践（praxis）中变革压迫现实。"
 type: concept
 domain: "educational-philosophy"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/educational-philosophy
   - educational-philosophy
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Praxis]]"
   - "[[Rote Learning]]"
   - "[[Banking Model of Education]]"
+  - "[[Standardized Tests]]"
   - "[[Positivism]]"
   - "[[Empiricism]]"
   - "[[Liberation Theology]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-07-25
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-11-15
 
 > [!concept-lens] 概念透镜
 > - **含义** 拒绝将受教育过程退化为[[Rote Learning|机械记忆]]既定事实或顺从既有社会阶层分工，确立个体在能动经验反思与社会交往中持续重组自我、实现智性与政治解放的动态过程。
-> - **用途** 帮助研究者透视传统讲授式与[[Banking Model of Education|储蓄式教育]]对生命生长的压制，为课程设计与教学评价确立超越标准化测验分数的长周期育人标准。
+> - **用途** 帮助研究者透视传统讲授式与[[Banking Model of Education|储蓄式教育]]对生命生长的压制，为课程设计与教学评价确立超越[[Standardized Tests|标准化测验]]分数的长周期育人标准。
 > - **边界** 生长不能孤立发生于封闭个体的纯粹内省，必须依托人与环境的具身交互以及面向社会现实的实践行动。
 
 > [!citation-card] 杜威论儿童中心与教育即生长

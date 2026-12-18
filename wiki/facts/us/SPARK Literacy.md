@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Phonemic Awareness]]"
   - "[[Direct Instruction]]"
   - "[[Reading Strategies]]"
+  - "[[Standardized Tests]]"
   - "[[Response to Proven Instruction]]"
 related_theories: []
 related_methods:
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-11-11
 ---
 
 > [!finding-cards] 核心实证结论
-> - **优异的标准化因果学业[[Effect Size\|效应量]]** 在独立因果评估中，接受 SPARK 辅导的学生在 STAR Reading 等独立标准化测验上取得了平均 $+0.51$ 的高因果效应量，达 [[Every Student Succeeds Act\|ESSA]] Strong 强证据等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
+> - **优异的标准化因果学业[[Effect Size\|效应量]]** 在独立因果评估中，接受 SPARK 辅导的学生在 STAR Reading 等独立[[Standardized Tests|标准化测验]]上取得了平均 $+0.51$ 的高因果效应量，达 [[Every Student Succeeds Act\|ESSA]] Strong 强证据等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 > - **出勤稳定性与依从度的质的飞跃** 相比传统纯义务志愿者，有偿服务队成员由于享有官方津贴与组织荣誉感，全年辅导依从度达到 95% 以上，彻底克服了志愿服务普遍存在的流失断档困境。
 > - **城市高贫困社区的双赢效应** 既大幅提升了极度贫困儿童的基础读写能力，又为大批有志于从事教育事业的青年人才提供了高质量的实战浸润平台。
 

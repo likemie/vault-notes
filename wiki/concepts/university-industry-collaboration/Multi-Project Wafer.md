@@ -11,7 +11,7 @@ aliases:
 summary: "通过在单片物理晶圆上拼版整合多个独立设计团队的掩模图案，以分摊昂贵光罩与代工制造成本的集成电路先导中试与样片制造共享机制；作为发展型网络国家打破重资产制造壁垒的核心基础设施，使去中心化的学术界与初创企业得以低成本流片验证激进芯片架构。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Scaling Up]]"
   - "[[Champ]]"
   - "[[Process Design Kit]]"
+  - "[[Standardized Tests]]"
   - "[[Valley of Death]]"
   - "[[Computer Simulation]]"
   - "[[Technology Readiness Level]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -95,7 +96,7 @@ updated: 2026-12-08
 > - **光罩拼版规划与物理切分（Reticle Floorplanning & Dicing Boundaries）** 代理机构或晶圆厂在掩模曝光视场（Reticle [[Champ|field]]）内为不同客户划分标准化网格，预留统一划片槽与工艺控制监测（PCM）测试图形。
 > - **中介需求聚合平台（Brokering & Aggregation Entity）** 由第三方中枢（如历史上的 [[MOSIS]]、欧洲 Europractice 或当前的 [[National Science and Technology Council|NSTC]]）汇总分散的大学与中小微流片需求，与商业晶圆代工厂谈判锁定批次并协调排期。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 27)]]
 > - **标准化工艺套件与设计准入规则（Unified [[Process Design Kit|PDK]] & DRC Rules）** 所有拼圆参与方必须使用代工厂指定的统一版本[[Process Design Kit|工艺设计套件]]（PDK），并在截稿日前通过代工厂严格的设计规则检查（DRC）与天线效应核验。
-> - **周期性班车排期与标准化测试封装（Fixed Shuttle Schedules & Packaging）** 晶圆代工厂按固定季度发布“流片班车（Shuttle）”日历，出片后统一提供标准引线键合或晶圆级封装测试服务。
+> - **周期性班车排期与[[Standardized Tests|标准化测试]]封装（Fixed Shuttle Schedules & Packaging）** 晶圆代工厂按固定季度发布“流片班车（Shuttle）”日历，出片后统一提供标准引线键合或晶圆级封装测试服务。
 
 > [!logic-map]- 多项目晶圆从需求聚合到样片交付的全流程结构
 > ```mermaid

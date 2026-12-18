@@ -7,7 +7,7 @@ title: "Argument_Brugelmann_2014_LocalPractice"
 argument_key: "Argument_Brugelmann_2014_LocalPractice"
 argument_display_title: "Gilt nach Hattie: Je häufiger, desto besser? Zur Bedeutung von „Evidenzbasierung“ für pädagogisches Handeln vor Ort"
 argument_kind: "book-chapter"
-argument_related_count: 37
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -35,6 +35,7 @@ tags:
 sources:
   - "[[books/Terhart_2014_Kallmeyer/Ch03_Brugelmann_2014|Ch03_Brugelmann_2014]]"
 related_concepts:
+  - "[[Standardized Tests]]"
   - "[[Epistemology]]"
   - "[[Implementation Fidelity]]"
   - "[[Professional Judgment]]"
@@ -55,6 +56,7 @@ related_concepts:
   - "[[Inquiry-Based Learning]]"
   - "[[Instructional Design]]"
   - "[[Student Attitude]]"
+  - "[[Computer-Assisted Instruction]]"
   - "[[Learner Autonomy]]"
   - "[[Task Structure]]"
   - "[[Academic Achievement]]"
@@ -77,13 +79,13 @@ related_facts:
   - "[[Gesamtschule]]"
 status: completed
 created: 2026-11-24
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
 
 > [!question]
-> 实证教育研究依托海量样本与标准化测验所建立的统计学关联与宏观效应均值，能否直接推导出指导微观课堂教学实践的确定性行动方案？认为观察关联越频繁、[[Effect Size|效应量]]均值越大则实践效力越高的量化循证假定，在面对具体教学个案、多样化生源与复杂学校情境时面临何种[[Epistemology|认识论]]限度与实践困境？
+> 实证教育研究依托海量样本与[[Standardized Tests|标准化测验]]所建立的统计学关联与宏观效应均值，能否直接推导出指导微观课堂教学实践的确定性行动方案？认为观察关联越频繁、[[Effect Size|效应量]]均值越大则实践效力越高的量化循证假定，在面对具体教学个案、多样化生源与复杂学校情境时面临何种[[Epistemology|认识论]]限度与实践困境？
 
 > [!claim] 核心主张
 > 实证教育研究提炼的统计指标仅为概率性陈述，对微观教学情境仅能提供待检验的实践假说；将大样本宏观均值直接等同于微观教学行动法则必然陷入均值陷阱，遮蔽具体干预的[[Implementation Fidelity|实施保真度]]、情境复杂性与个案特异性；唯有尊重一线实践者的[[Professional Judgment|专业判断]]，将教学经验与累积性[[Case Study|个案研究]]确立为验证外部研究的最终试金石，方能构建真正服务于本土教育行动的循证实践生态。
@@ -198,7 +200,7 @@ updated: 2026-12-09
 > | **成就测度极度窄化** | 仅收录标准化纸笔测验可测得的主干学科认知成绩，跨学科素养、[[Student Attitude\|学习态度]]、长远成效全盘缺席 (p. 43)。 | 无法反映教育促进学生全面成长与人格健全的深层价值。 |
 > | **测试格式引发偏差** | 采用字词图画配对、选词填空或文本问答等不同格式测定阅读素养，儿童表现出截然不同的成绩分布 (pp. 43–44)。 | 单一技能上的优势无法换算为综合素养，不同题型的合并导致效能数值虚假同质化。 |
 > | **完全脱离实施保真度** | 原始研究普遍未曾检验教学干预在实施过程中的真实遵循程度（Konzepttreue），抹杀教师素养与信念动机 (p. 43)。 | 测量到的往往是未按规范实施的劣质操作，却将其归咎于教学法本身无效。 |
-> | **[[Document\|文献]]历史断代滞后** | 纳入的 114 项计算机辅助教学元分析中，有 25 项早于 1990 年完成，另有 25 项早于 2000 年完成 (pp. 43–44)。 | 将数十年前简陋单机系统与现代多媒体交互同等对待，结论严重落后于当代技术生态。 |
+> | **[[Document\|文献]]历史断代滞后** | 纳入的 114 项[[Computer-Assisted Instruction\|计算机辅助教学]]元分析中，有 25 项早于 1990 年完成，另有 25 项早于 2000 年完成 (pp. 43–44)。 | 将数十年前简陋单机系统与现代多媒体交互同等对待，结论严重落后于当代技术生态。 |
 > | **组内方差被粗暴抹杀** | 仅聚焦于不同方法之间的均值对比，忽视同一方法内部展现出的巨大效应离散度（Streuung）(p. 42, p. 44)。 | 组内变异远超组间均值差异，抽象优劣排序彻底失去实践指导价值。 |
 
 > [!sub-claim] 3. 哈蒂的数据体系对同类教学的评价自相矛盾
@@ -272,7 +274,7 @@ updated: 2026-12-09
 > - **85%** 假定新药在临床试验中超越旧药的胜率，医学常识确认医生绝不因此对所有个体无差别开药而放弃个体化鉴别诊断 (pp. 45–46)。
 > - **50 / 114** 纳入哈蒂综合的 114 项计算机辅助教学元分析中，有 50 项完成于 2000 年以前（其中 25 项早于 1990 年），暴露出文献时间跨度断代的严重失真 (pp. 43–44)。
 > - **PR 69–73** 德国采用由写促读教学法的跨年级小学班级在标准化的汉堡书写测试（HSP）中取得的常模平均百分位等级，显著超越全国常模中线 (pp. 39–40)。
-> - **PR 82** 该跨年级实验班级四年级学生在 HSP 标准化测验中达到的平均百分位等级，有力[[Falsification|证伪]]了该法必然导致学业落后的断言 (p. 39)。
+> - **PR 82** 该跨年级实验班级四年级学生在 HSP [[Standardized Tests|标准化测验]]中达到的平均百分位等级，有力[[Falsification|证伪]]了该法必然导致学业落后的断言 (p. 39)。
 
 ---
 

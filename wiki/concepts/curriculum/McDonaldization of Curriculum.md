@@ -8,7 +8,7 @@ aliases:
 summary: "教育社会学与批判课程论概念；指将乔治·里兹的麦当劳化理论延伸至教育领域，通过知识单元微型化、考核标准化与教学法预制化，将课程解构为追求短期应试效率的同质化快餐式商品"
 type: concept
 domain: "curriculum"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Scaling Up]]"
   - "[[Transnational Education]]"
+  - "[[Standardized Tests]]"
   - "[[The Sublime]]"
   - "[[Technical Rationality]]"
   - "[[Instrumental Rationality]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -119,7 +120,7 @@ updated: 2026-12-08
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **流水线异化命题** | 快餐化知识包装与教学法控制以短期考试通过率消解课程深度 | 遭受高利害标准化测试与商业出版渗透的课程改革系统 | Münch, R. |
+> | **流水线异化命题** | 快餐化知识包装与教学法控制以短期考试通过率消解课程深度 | 遭受高利害[[Standardized Tests\|标准化测试]]与商业出版渗透的课程改革系统 | Münch, R. |
 
 ---
 

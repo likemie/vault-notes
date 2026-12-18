@@ -8,9 +8,9 @@ aliases:
 summary: "正面或显著结果比零结果或负面结果更可能被发表或传播的系统性倾向，导致已发表文献库系统性高估干预的真实有效性；元分析中常结合漏斗图、Egger检验、剪补法与失安全数进行综合诊断与稳健性校正"
 type: concept
 domain: "research-methodology"
-related_count: 62
-related_level: 6
-related_stars: "💎💎"
+related_count: 72
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - publication-bias
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Learning Styles]]"
   - "[[Cumulative Knowledge Base]]"
   - "[[Evidence-Based Policy-Making]]"
+  - "[[Gray Literature]]"
   - "[[Visible Learning]]"
   - "[[Hypothesis]]"
   - "[[Epistemic Cognition]]"
@@ -38,8 +39,11 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Heterogeneity]]"
+  - "[[Typicality]]"
+  - "[[Null Hypothesis]]"
   - "[[Zone of Desired Effects]]"
   - "[[Higher-Order Thinking Skills]]"
+  - "[[Literature Search]]"
   - "[[Survivorship Bias]]"
 related_theories: []
 related_methods:
@@ -61,6 +65,7 @@ related_methods:
   - "[[Random-Effects Model]]"
   - "[[Experimental Research]]"
   - "[[Quasi-Experimental Designs]]"
+  - "[[Intervention Research]]"
 related_persons:
   - "[[Ivan Snook]]"
   - "[[John Hattie]]"
@@ -84,8 +89,13 @@ related_arguments:
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Zhao_2025_JIntell]]"
   - "[[Argument_Higgins_2016_ROE]]"
+  - "[[Argument_Cowen_2019_ERE]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-05-02
@@ -135,7 +145,7 @@ updated: 2026-12-18
 > - **[[Funnel Plot\|漏斗图]]（Funnel Plot）目视诊断** 以[[Effect Size\|效应量]]为横轴、[[Sample Size Determination\|样本量]]或[[Standard Error\|标准误]]为纵轴绘制散点图；在无偏倚情境下散点呈对称倒漏斗状；若左下角（小样本零结果/负结果）出现明显缺失，提示存在偏倚。
 > - **Egger 线性回归检验** 对漏斗图的不对称性进行定量参数检验，以标准化效应量对测量精度进行回归，通过截距项显著性判定漏斗图是否存在统计学不对称。
 > - **[[Trim and Fill Method\|剪补法]]（Duval & Tweedie Trim and Fill）** 非参数迭代算法，首先“剪除”导致不对称的极端研究以估计对称中心，随后沿中心对称轴“虚拟填补”缺失的对侧研究，重新计算校正后的合并效应量与[[Confidence Interval\|置信区间]]。[[Argument_Cartiff_2021_JEP\|(Cartiff et al., 2021, p. 484)]]
-> - **Rosenthal [[Fail-Safe N\|经典失安全数]]（Fail-Safe N）** 计算需要多少项效应为零的未发表研究，才能将当前元分析的合并显著性水平压低至临界值（$\alpha = .05$）；失安全数远超 $5k + 10$ 时，表明结论抗偏倚性强。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17\|(Cohen et al., 2011, Ch17, p. 355)]]
+> - **Rosenthal [[Fail-Safe N\|经典失安全数]]（Fail-Safe N）** 计算需要多少项效应为零的[[Gray Literature|未发表研究]]，才能将当前元分析的合并显著性水平压低至临界值（$\alpha = .05$）；失安全数远超 $5k + 10$ 时，表明结论抗偏倚性强。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17\|(Cohen et al., 2011, Ch17, p. 355)]]
 > - **Orwin 失安全数** 针对效应量大小而非单纯 p 值的指标，计算需要多少项零效应研究才能将加权平均效应量降低至具有实质教学意义的阈值以下（如 $d = 0.20$）。[[Argument_Cartiff_2021_JEP\|(Cartiff et al., 2021, p. 485)]]
 > - **极端离群值缩尾（Winsorization）** 在开展偏倚检验前，对 Grubbs' 检验检出的极端离群效应量进行缩尾处理（如将 $d = 3.2$ 缩尾至次大值 $d = 2.6$），防止单项极端值扭曲漏斗图基线。
 
@@ -205,8 +215,8 @@ updated: 2026-12-18
 
 > [!warning] 统计校正模型的前提假设与适用局限
 > - **权重函数模型与[[Trim and Fill Method|剪补法]]的模型假设** Vevea-Hedges 权重模型高度依赖发表概率与 p 值区间的先验假设；剪补法假定[[Funnel Plot|漏斗图]]不对称完全源于发表偏倚，但在真实研究中，小样本研究质量较差、干预强度更高或研究间实质[[Heterogeneity|异质性]]同样会导致漏斗图不对称，机械剪补可能过度下调真实效应。[[Argument_Wolf_2020_JREE|(Wolf et al., 2020, p. 442)]]
-> - **官方清算机构（[[What Works Clearinghouse|WWC]]）数据的特殊性** 由于美国联邦项目资助合同强制要求提交结题评估报告，美国强效清算中心（WWC）库容中包含了大量独立评估的零效应报告；因此一般商业期刊文献库中的发表偏倚通常远比 WWC 数据严重。
-> - **假阳性随机误差与发表偏倚的叠加** 即使所有单个研究均属无偏估计，按照常规统计显著性检验标准，每 20 个无偏估计中预期仍有 1 个错误拒绝零假设；在发表偏倚筛选下，这类偶然显著的错误结果仍会留存在学术文献中（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）。
+> - **官方清算机构（[[What Works Clearinghouse|WWC]]）数据的[[Typicality|特殊性]]** 由于美国联邦项目资助合同强制要求提交结题评估报告，美国强效清算中心（WWC）库容中包含了大量独立评估的零效应报告；因此一般商业期刊文献库中的发表偏倚通常远比 WWC 数据严重。
+> - **假阳性随机误差与发表偏倚的叠加** 即使所有单个研究均属无偏估计，按照常规统计显著性检验标准，每 20 个无偏估计中预期仍有 1 个错误拒绝[[Null Hypothesis|零假设]]；在发表偏倚筛选下，这类偶然显著的错误结果仍会留存在学术文献中（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）。
 
 > [!critique] 同行评审质控神话与二阶综合中的偏倚累加
 > 围绕宏观[[Research Synthesis|证据综合]]是否有效控制了发表偏倚，学界爆发了尖锐的方法论交锋：
@@ -231,7 +241,7 @@ updated: 2026-12-18
 > | [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] | 认识论认知干预文献库，26 项实验与准实验（28 个独立样本、$N = 4,373$） | [[Random-Effects Model\|随机效应]]元分析多重偏倚诊断 | [[Funnel Plot\|漏斗图]]、Egger 检验、Duval & Tweedie [[Trim and Fill Method\|剪补法]]、Rosenthal 与 Orwin [[Fail-Safe N\|失安全数]] | 漏斗图呈现不对称且 Egger 检验显著；剪补法虚拟填补 6 项研究后效应量从 $d = 0.509$ 下调为 $d = 0.342$；失安全数 $N_{fs} = 2{,}593$；Orwin $N_{fs} = 46$（目标 $d = 0.20$） | 剪补后 $95\% \text{ CI } [0.155, 0.528], p < .001$，仍高度显著 | 严谨的多工具互证证实认识论干预即使扣除潜在发表偏倚后，依然保持稳健的中等因果促进效应（pp. 484–485） |
 > | [[Argument_Zhao_2025_JIntell\|Zhao et al. (2025)]] | 生成式 AI 促进[[Higher-Order Thinking Skills\|高阶思维]]的 29 项实验与准[[Experimental Research\|实验研究]]（59 个[[Effect Size\|效应量]]） | 一阶元分析偏倚审计 | 漏斗图目视诊断结合 Egger 线性回归截距检验 | 漏斗图散点大体围绕均值对称分布；Egger 回归截距检验统计量 $t = 1.871, p = 0.066$ | $p > 0.05$ 未达统计显著水平 | 参数检验排除了严重发表偏倚对合并促学效应（$g = 0.609$）的实质性扭曲（pp. 9–10） |
 > | [[Argument_Wolf_2020_JREE\|Wolf et al. (2020)]] | [[What Works Clearinghouse\|WWC]] 收录的中小学数学与阅读干预 [[Randomised Controlled Trials\|RCT]]/[[Quasi-Experimental Designs\|QED]] 研究库 | 权重函数模型校正 | Vevea-Hedges 权重函数模型、亚组效应对比 | 开发者研究原始 $ES = +0.292$，校正后 $+0.276$；独立研究原始 $ES = +0.177$，校正后 $+0.200$；组间差异由 0.115 降为 0.076 | 独立研究校正前后差异达显著（$p < .05$） | 证实发表偏倚约解释 66% 的[[Developer Effect\|开发者效应]]，且独立评估更容易受制于期刊选择性发表（p. 442） |
-> | [[Argument_Higgins_2016_IJRME\|Higgins and Katsipataki (2016)]]（引 Polanin et al., 2016） | 教育与心理学领域[[Meta-analysis\|元分析]]中的已发表与未发表研究比较 | 二阶综述与发表偏倚幅度汇总 | 已发表研究与未发表研究[[Effect Size\|效应量]]差值 | 已发表与未发表研究之间的典型发表偏倚约为 $0.18$ | $95\% \text{ CI } [0.10, 0.25]$ | 提示未经未发表文献检索或偏倚校正的公开文献综合可能系统性高估干预成效（p. 240） |
+> | [[Argument_Higgins_2016_IJRME\|Higgins and Katsipataki (2016)]]（引 Polanin et al., 2016） | 教育与心理学领域[[Meta-analysis\|元分析]]中的已发表与未发表研究比较 | 二阶综述与发表偏倚幅度汇总 | 已发表研究与未发表研究[[Effect Size\|效应量]]差值 | 已发表与未发表研究之间的典型发表偏倚约为 $0.18$ | $95\% \text{ CI } [0.10, 0.25]$ | 提示未经未发表[[Literature Search\|文献检索]]或偏倚校正的公开文献综合可能系统性高估干预成效（p. 240） |
 
 ---
 
@@ -253,4 +263,4 @@ updated: 2026-12-18
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出期刊偏好显著正向结果导致教育元分析易产生假阳性，主张建立研究预注册库并以 $d > 0.40$ 过滤噪声（pp. 47–48）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 承认文件抽屉问题是《[[Visible Learning|可见的学习]]》将显著门槛设在 $d > 0.40$ 以过滤假阳性的重要原因，并呼吁建立类似医学界的全球教育研究预注册库（p. 18）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 援引 Polanin et al. (2016) 指出教育与心理学元分析中已发表与未发表研究的典型发表偏倚约为 0.18（95% CI 0.10–0.25），说明文件抽屉问题会推高公开综合效应量（p. 240）。
-> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 指出中美教育技术干预研究均存在小效应或零结果难以发表的偏倚问题，建议政府或第三方机构建立公开数据库收录无显著差异的评估结果。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 指出中美教育技术[[Intervention Research|干预研究]]均存在小效应或零结果难以发表的偏倚问题，建议政府或第三方机构建立公开数据库收录无显著差异的评估结果。

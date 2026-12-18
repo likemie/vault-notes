@@ -8,10 +8,10 @@ aliases:
 summary: "描述科研人员、资助体制与政策评估在数据可得性与量化指标驱动下，系统性过度聚集于已被照亮的易测成熟领域，进而忽视处于幽暗未测处的重大前沿或不可度量价值的认知与制度偏误机制。"
 type: concept
 domain: "science-policy"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 33
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/science-policy
   - theme/sociology-of-science
@@ -19,48 +19,72 @@ tags:
   - theme/epistemology
   - theme/educational-policy
 related_concepts:
-  - "[[Publication Bias]]"
-  - "[[Goodhart's Law]]"
-  - "[[Preregistration]]"
+  - "[[Big Science]]"
+  - "[[Document]]"
+  - "[[Paradigm]]"
+  - "[[Standardized Tests]]"
+  - "[[Data Infrastructure]]"
+  - "[[Epistemology]]"
   - "[[Knowledge Production]]"
-  - "[[Visible Learning]]"
+  - "[[Publication Bias]]"
+  - "[[Research Problem]]"
+  - "[[Cumulative Innovation]]"
   - "[[Empirische Unterrichtsforschung]]"
+  - "[[Goodhart's Law]]"
+  - "[[Alienation]]"
+  - "[[Preregistration]]"
+  - "[[Variable]]"
+  - "[[Achievement and Aptitude Tests]]"
+  - "[[Evidence-Based Education]]"
+  - "[[Empiricism]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Visible Learning]]"
+  - "[[Champ]]"
+  - "[[Construct]]"
   - "[[Academic Achievement]]"
-related_theories: []
-related_methods: []
+  - "[[Dependent Variable]]"
+related_theories:
+  - "[[Path Dependence]]"
+  - "[[Process-Product Paradigm]]"
+related_methods:
+  - "[[Effect Size]]"
+  - "[[Bibliometric Analysis]]"
 related_instruments: []
-related_persons: []
-related_facts: []
+related_persons:
+  - "[[Ewald Terhart]]"
+  - "[[John Hattie]]"
+related_facts:
+  - "[[Cognition Education]]"
 related_arguments:
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
 confidence: high
 status: completed
 created: 2026-11-02
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
 
 > [!def] Streetlight Effect
-> **街灯效应（Streetlight Effect，亦称路灯效应）** 源于在街灯下找钥匙的经典寓言，描述科研主体、资助体系与政策评估因数据可得性、测量便利度或量化考核导向，系统性过度聚集于已有成熟数据与易测指标的既有领域，进而忽视处于幽暗未测处的重大科学前沿或不可度量价值维度的观测与制度偏误机制。在科学学中，表现为文献数据库与常规资助对成熟赛道的过度倾斜对高风险颠覆性探索的挤出；在教育研究与政策中，特指过程-结果实证范式仅在标准化测验分数能够照亮的范围内探寻教学因果，系统性排斥道德判断、审美陶冶、公民素养与文化反思等不可度量的深层育人目标。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 1048–1049)]]; [[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 20–21)]]
+> **街灯效应（Streetlight Effect，亦称路灯效应）** 源于在街灯下找钥匙的经典寓言，描述科研主体、资助体系与政策评估因数据可得性、测量便利度或量化考核导向，系统性过度聚集于已有成熟数据与易测指标的既有领域，进而忽视处于幽暗未测处的重[[Big Science|大科学]]前沿或不可度量价值维度的观测与制度偏误机制。在科学学中，表现为[[Document|文献]]数据库与常规资助对成熟赛道的过度倾斜对高风险颠覆性探索的挤出；在教育研究与政策中，特指过程-结果实证[[Paradigm|范式]]仅在[[Standardized Tests|标准化测验]]分数能够照亮的范围内探寻教学因果，系统性排斥道德判断、审美陶冶、公民素养与文化反思等不可度量的深层育人目标。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 1048–1049)]]; [[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 20–21)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 指涉由数据基础设施、文献计量可测性与评价避险机制共同驱动的选题路径依赖与认识论盲区固化。
+> - **含义** 指涉由[[Data Infrastructure|数据基础设施]]、文献计量可测性与评价避险机制共同驱动的选题[[Path Dependence|路径依赖]]与[[Epistemology|认识论]]盲区固化。
 > - **用途** 帮助研究者诊断科研资助与政策评估中的结构性偏误，揭示唯量化指标如何诱发对难以度量的核心育人价值或颠覆性前沿的系统性漠视。
-> - **边界** 关注知识生产的选题空间偏倚（在何处搜寻证据），不同于实验完成后的发表选择偏倚（是否发表结果，即发表偏倚）。
+> - **边界** 关注[[Knowledge Production|知识生产]]的选题空间偏倚（在何处搜寻证据），不同于实验完成后的发表选择偏倚（是否发表结果，即[[Publication Bias|发表偏倚]]）。
 
 > [!citation-card|notitle] 关键表述
-> 科学文献与引文数据库倾向于收录那些成熟、热门且易于发表的研究议题，产生显著的街灯效应。这种机制促使后续研究过度聚焦于已知和容易测量的既有领域，分散并抑制了学术共同体对高风险、未被测绘的原创前沿领域的探索注意力。[[Argument_Liu_2023_NHB|(Liu et al., 2023, p. 1048)]]
+> 科学文献与引文数据库倾向于收录那些成熟、热门且易于发表的[[Research Problem|研究议题]]，产生显著的街灯效应。这种机制促使[[Cumulative Innovation|后续研究]]过度聚焦于已知和容易测量的既有领域，分散并抑制了学术共同体对高风险、未被测绘的原创前沿领域的探索注意力。[[Argument_Liu_2023_NHB|(Liu et al., 2023, p. 1048)]]
 >
 > *The streetlight effect: datasets focus on established, easily accessible topics, drawing attention away from high-risk, unmapped frontiers.*
 
-> [!citation-card] 特哈特论实证教学研究过程-结果范式的路灯效应
-> 这一局限体现为典型的路灯效应：研究者只能在实证光照充分的区域展开搜寻，而教育中诸多关键的道德判断、审美陶冶、民主公民素养与文化反思等不可度量的维度仍处于幽暗之中。哈蒂所呈现的 138 项因素仅展现了在现有实证测量技术允许看清的范畴。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 20–21)]]
+> [!citation-card] [[Ewald Terhart|特哈特]]论[[Empirische Unterrichtsforschung|实证教学研究]][[Process-Product Paradigm|过程-结果范式]]的路灯效应
+> 这一局限体现为典型的路灯效应：研究者只能在实证光照充分的区域展开搜寻，而教育中诸多关键的道德判断、审美陶冶、民主公民素养与文化反思等不可度量的维度仍处于幽暗之中。[[John Hattie|哈蒂]]所呈现的 138 项因素仅展现了在现有实证测量技术允许看清的范畴。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 20–21)]]
 
 > [!boundary]- 概念边界
 > - 不等于 **[[Publication Bias|发表偏倚]]** 发表偏倚发生于实验完成后因统计不显著或零结果而被锁入抽屉、未被期刊录用的产出阶段；街灯效应前置于研究构思与选题立项阶段，关注因数据稀缺或缺乏成熟测量工具而根本未被涉足的研究空间盲区。
-> - 不等于 **[[Goodhart's Law|古德哈特定律]]** 古德哈特定律关注评价指标被正式引入考核后引发的策略性迎合与行为异化；街灯效应重点揭示工具可测性本身对认知视界的单向牵引与遮蔽。
+> - 不等于 **[[Goodhart's Law|古德哈特定律]]** 古德哈特定律关注评价指标被正式引入考核后引发的策略性迎合与行为[[Alienation|异化]]；街灯效应重点揭示工具可测性本身对认知视界的单向牵引与遮蔽。
 
 ---
 
@@ -90,24 +114,24 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题二｜过程-结果量化测量窄化教育研究视界并排斥不可度量育人价值
-> **评价指标对复杂教育目标的遮蔽** 揭示实证教学研究将课堂简化为标准化测验增长变量时所导致的育人视界萎缩与认识论偏误。
+> **评价指标对复杂教育目标的遮蔽** 揭示实证教学研究将课堂简化为标准化测验增长[[Variable|变量]]时所导致的育人视界萎缩与认识论偏误。
 
 > [!claim] Terhart, E.
-> **过程-结果范式的测量假设与路灯效应** 哈蒂的研究建立在实证教学研究的过程-结果范式（Process-Product Paradigm）之上，该范式将能够被量化测量、在标准化成就测验上表现为成绩增长的变量作为核心因果线索。这种研究取向构成了典型的路灯效应：研究者仅在量化测验技术允许照亮的区域寻找影响因素，而教育中关乎道德判断、审美陶冶、民主公民素养与文化反思等非认知与不可度量的育人维度，则因无法提供即时测验数据而被系统性排斥在实证视界之外。由此产生的效应量排行榜仅反映了实证技术能看清的狭窄截面，而非教育实践的全貌。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 20–21)]]
+> **过程-结果范式的测量假设与路灯效应** 哈蒂的研究建立在实证教学研究的过程-结果范式（Process-Product Paradigm）之上，该范式将能够被量化测量、在标准化[[Achievement and Aptitude Tests|成就测验]]上表现为成绩增长的变量作为核心因果线索。这种研究取向构成了典型的路灯效应：研究者仅在量化测验技术允许照亮的区域寻找影响因素，而教育中关乎道德判断、审美陶冶、民主公民素养与文化反思等非认知与不可度量的育人维度，则因无法提供即时测验数据而被系统性排斥在实证视界之外。由此产生的[[Effect Size|效应量]]排行榜仅反映了实证技术能看清的狭窄截面，而非教育实践的全貌。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 20–21)]]
 
 ---
 
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **选题空间失衡与避险机制** | 数据密集与计量便利驱动科研人员扎堆成熟赛道，抑制未测高风险前沿 | 科技政策制定、基金项目评审与科学计量学评价 | [[Argument_Liu_2023_NHB\|Liu et al. (2023)]] |
-> | **量化测量对育人目标的遮蔽** | 过程-结果范式依赖标准化测验指标，排斥道德、审美与文化反思等不可度量维度 | 循证教育改革、课堂教学效能评估与教育研究方法论审视 | [[Argument_Terhart_2014_HolyGrail\|Terhart (2014)]] |
+> | **选题空间失衡与避险机制** | 数据密集与计量便利驱动科研人员扎堆成熟赛道，抑制未测高风险前沿 | 科技政策制定、基金项目评审与[[Bibliometric Analysis\|科学计量学]]评价 | [[Argument_Liu_2023_NHB\|Liu et al. (2023)]] |
+> | **量化测量对育人目标的遮蔽** | 过程-结果范式依赖标准化测验指标，排斥道德、审美与文化反思等不可度量维度 | [[Evidence-Based Education\|循证教育]]改革、课堂教学效能评估与教育研究方法论审视 | [[Argument_Terhart_2014_HolyGrail\|Terhart (2014)]] |
 
 ---
 
 > [!dev-timeline] 概念演变
-> - **20世纪中期 — 寓言比喻的科学哲学与经济学借用** 醉汉在路灯下找钥匙的民间寓言被引入社会科学与经济学方法论，用以批评研究者仅因数据便于获取而忽视关键问题的经验主义偏向。
-> - **2014年 — 教育研究与循证教学效能批判应用** 特哈特（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]）将路灯效应引入对《可见的学习》及实证教学研究过程-结果范式的学理批判，揭示唯分数测量对非认知核心育人价值的系统性遮蔽。
+> - **20世纪中期 — 寓言比喻的科学哲学与经济学借用** 醉汉在路灯下找钥匙的民间寓言被引入社会科学与经济学方法论，用以批评研究者仅因数据便于获取而忽视关键问题的[[Empiricism|经验主义]]偏向。
+> - **2014年 — 教育研究与[[Evidence-Based Teaching|循证教学]]效能批判应用** 特哈特（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]）将路灯效应引入对《[[Visible Learning|可见的学习]]》及实证教学研究过程-结果范式的学理批判，揭示唯分数测量对非认知核心育人价值的系统性遮蔽。
 > - **2023年 — 科学学实证测定与知识生产偏误建模** 刘等人（[[Argument_Liu_2023_NHB|Liu et al., 2023]]）首次基于大规模引文与文本数据对科学系统中的街灯效应进行实证测定，量化证实引文数据库对成熟主题的倾斜对未测前沿探索的抑制。
 
 ---
@@ -135,12 +159,12 @@ updated: 2026-12-07
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Knowledge Production]] | 概念 | 知识生产选题空间受制于数据可得性与制度考核牵引的宏观发生场域。 |
-> | [[Publication Bias]] | 概念 | 与街灯效应形成互补的学术偏误构念，分别作用于立项选题与成果发表阶段。 |
+> | [[Knowledge Production]] | 概念 | 知识生产选题空间受制于数据可得性与制度考核牵引的宏观发生[[Champ\|场域]]。 |
+> | [[Publication Bias]] | 概念 | 与街灯效应形成互补的学术偏误[[Construct\|构念]]，分别作用于立项选题与成果发表阶段。 |
 > | [[Goodhart's Law]] | 概念 | 揭示指标成为目标后行为异化的规律，与街灯效应共同构成量化治理反思的双翼。 |
 > | [[Visible Learning]] | 概念 | 实证教育巨型综合的典型代表，因聚焦标准化测验被特哈特指认为路灯效应典型样本。 |
 > | [[Empirische Unterrichtsforschung]] | 概念 | 过程-结果实证教学研究传统，其对可测变量的依赖构成了路灯效应在教育中的范式根源。 |
-> | [[Academic Achievement]] | 概念 | 最常充当实证光照焦点的因变量指标，其可测性压倒了非认知教育产出。 |
+> | [[Academic Achievement]] | 概念 | 最常充当实证光照焦点的[[Dependent Variable\|因变量]]指标，其可测性压倒了非[[Cognition Education\|认知教育]]产出。 |
 
 ---
 

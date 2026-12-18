@@ -8,7 +8,7 @@ summary: "研究综合是系统检索、严格评估并整合针对特定研究�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 61
+method_related_count: 63
 method_related_level: 6
 method_related_stars: "💎💎"
 method_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Sampling Error]]"
   - "[[Heterogeneity]]"
+  - "[[Gray Literature]]"
   - "[[Publication Bias]]"
   - "[[Internal Validity]]"
   - "[[Ecological Validity]]"
@@ -86,11 +87,12 @@ related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Wadhwa_2024_RER]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
   - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -114,7 +116,7 @@ updated: 2026-12-08
 > [!method-position] [[Epistemology|认识论]]与方法定位
 > - **知识观** 视科学知识为累积性与情境性共存的产物；单个实证研究受限于样本[[Sampling Error|抽样误差]]、地域局限与测量噪声，唯有通过跨情境的系统综合方能辨析稳健机制；但统计聚合不能自动取代情境化理论反思。
 > - **研究者角色** 在检索策略构建、纳入与排除标准设定、方法学质量评级（Risk of Bias / Study Quality Appraisal）以及[[Heterogeneity|异质性]]解释中承担审慎的学术把关者角色。
-> - **有效性标准** 过程透明度（[[PRISMA]] 规范）、检索全面性（覆盖灰色文献以控制[[Publication Bias|发表偏倚]]）、初级研究[[Internal Validity|内部效度]]控制（剔除低质研究）、统计结论效度与[[Ecological Validity|生态效度]]。
+> - **有效性标准** 过程透明度（[[PRISMA]] 规范）、检索全面性（覆盖[[Gray Literature|灰色文献]]以控制[[Publication Bias|发表偏倚]]）、初级研究[[Internal Validity|内部效度]]控制（剔除低质研究）、统计结论效度与[[Ecological Validity|生态效度]]。
 > - **不声称回答的问题** 不能依靠数学平均数消除初级研究本身的测量错误与设计缺陷；不能脱离微观教学情境与组织条件将抽象平均效应直接等同于万能处方。
 
 > [!method-stack] 方法层级

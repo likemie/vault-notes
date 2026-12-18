@@ -7,7 +7,7 @@ aliases:
 summary: "特里·塞登提出的学习观，指跨越学校制度边界、嵌入家庭、信仰、职场与社区日常事件，并在情感强度、记忆与三重时空交错中动态展开的知识建构与能动性生成过程。"
 type: concept
 domain: "comparative-education"
-related_count: 16
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Employability]]"
   - "[[Champ]]"
+  - "[[Standardized Tests]]"
   - "[[Performance Indicators]]"
   - "[[Academic Achievement]]"
   - "[[STEM Education]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 ---
@@ -69,7 +70,7 @@ updated: 2026-12-10
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | 液态学习（Liquid Learning） | 学校中心学习（Schooling-Bound Learning） | 治理化终身学习（[[Lifelong Learning]]） |
 > |------|--------------------------|------------------------------------------|---------------------------------------|
-> | **发生[[Champ\|场域]]** | 家庭、信仰、职场、社区与危机现场 | 教室、课程表与标准化测验场所 | 跨学段培训、职业资格与平台评估体系 |
+> | **发生[[Champ\|场域]]** | 家庭、信仰、职场、社区与危机现场 | 教室、课程表与[[Standardized Tests\|标准化测验]]场所 | 跨学段培训、职业资格与平台评估体系 |
 > | **驱动机制** | 情感强度、记忆、力比多经济与时空交错 | 课程标准、教师讲授与分等筛选 | [[Human Capital Theory\|人力资本]]投资、就业竞争力与[[Performance Indicators\|绩效指标]] |
 > | **核心关注** | 危机时刻的主体能动性与生活经验重构 | [[Academic Achievement\|学业成就]]、可测能力增值与升学分流 | 劳动力适应性与经济产出最大化 |
 

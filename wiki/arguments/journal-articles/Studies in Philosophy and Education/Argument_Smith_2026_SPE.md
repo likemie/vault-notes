@@ -45,6 +45,7 @@ related_concepts:
   - "[[Divergent Thinking]]"
   - "[[Reflexivity]]"
   - "[[Writing Habit]]"
+  - "[[Standardized Tests]]"
   - "[[Ubuntu]]"
   - "[[Banking Model of Education]]"
   - "[[Metacognition]]"
@@ -70,16 +71,16 @@ sources:
 part_of:
 status: active
 created: 2026-09-23
-updated: 2026-11-25
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Smith_2026_SPE"
 argument_key: "Argument_Smith_2026_SPE"
 argument_display_title: "Generative artificial intelligence, formative epistemic injustice, and educators’ solutions"
 argument_kind: "journal-article"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Studies in Philosophy and Education"
 book_title: ""
@@ -258,7 +259,7 @@ issuing_organization: ""
 > | **认识正义与发展权** | 局限于中性语法工具，不侵占核心认知负荷。 | 强力捍卫并滋养学生的[[Epistemic Agency\|认识主体性]]，促进求知能力真实生长。 | 剥离反思修改闭环，诱发双向信度失真，构成典型[[Formative Epistemic Injustice\|成长性认识不正义]]。 |
 
 > [!implication]- 修改黑箱化诱发的双重认知失真
-> 算法一键润色剥离了自我评估反思链条，使修改过程彻底黑箱化。这诱发了严重的双向认知失真：一方面，学生凭借 AI 生成的虚高文本获得好评，产生自满的信度通胀（Credibility Excess），在 SAT、ACT 等闭卷或禁限工具的标准化测验中盲目自信一稿而遭遇惨败；另一方面，在脱离工具的环境下被要求自主修改时，又因从未内化任何评价图式而深感无助，陷入严重的自贬型信度赤字（Self-Imposed Credibility Deficit）。
+> 算法一键润色剥离了自我评估反思链条，使修改过程彻底黑箱化。这诱发了严重的双向认知失真：一方面，学生凭借 AI 生成的虚高文本获得好评，产生自满的信度通胀（Credibility Excess），在 SAT、ACT 等闭卷或禁限工具的[[Standardized Tests|标准化测验]]中盲目自信一稿而遭遇惨败；另一方面，在脱离工具的环境下被要求自主修改时，又因从未内化任何评价图式而深感无助，陷入严重的自贬型信度赤字（Self-Imposed Credibility Deficit）。
 
 ---
 

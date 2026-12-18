@@ -10,9 +10,9 @@ aliases:
 summary: "衡量学生在特定学习阶段、特定学科或特定学术任务中知识、技能与高阶思维掌握程度的多维结果指标。在教育心理学中通常通过课程加权总评成绩（Official Academic Achievement, OAA）、预估总评成绩（Estimated Overall Academic Achievement, EOAA）、标准化测试及良构与劣构任务表现进行操作化测度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 208
-related_level: 20
-related_stars: "💎💎💎💎💎💎⭐⭐"
+related_count: 211
+related_level: 21
+related_stars: "💎💎💎💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - theme/academic-achievement
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Epistemic Cognition]]"
   - "[[Metacognition]]"
   - "[[Operationalization]]"
+  - "[[Standardized Tests]]"
   - "[[Task Structure]]"
   - "[[Reflexivity]]"
   - "[[Construct]]"
@@ -225,6 +226,7 @@ related_arguments:
   - "[[Argument_Abrami_2015_RER]]"
   - "[[Argument_Gungor_2026_CP]]"
   - "[[Argument_Erdem_2026_SHE]]"
+  - "[[Argument_Hattie_1992_AJE]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Sarbiewska_2019_KiW]]"
   - "[[Argument_Larsen_2019_EducSci]]"
@@ -233,6 +235,7 @@ related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
   - "[[Argument_Hattie_2016_npjSL]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-08-15
@@ -246,7 +249,7 @@ updated: 2026-12-18
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 它是学生内部认知加工（如概念整合、假设检验）、动机信念（如能力可塑性信念）以及[[Metacognition\|元认知]]策略在外部学习环境中的具象化产物。
-> - **用途** 将其[[Operationalization\|操作化]]为具体的宏观指标（如课程加权总评成绩（Official Academic Achievement, OAA）、自报预估总成绩（Estimated Overall Academic Achievement, EOAA）、标准化测验）或微观任务得分（[[Task Structure\|良构任务]]得分 vs 劣构任务[[Reflexivity\|反思性]]论辩得分）后，可精准检验不同心理[[Construct\|构念]]对学习深度与学业成功的预测机制。
+> - **用途** 将其[[Operationalization\|操作化]]为具体的宏观指标（如课程加权总评成绩（Official Academic Achievement, OAA）、自报预估总成绩（Estimated Overall Academic Achievement, EOAA）、[[Standardized Tests|标准化测验]]）或微观任务得分（[[Task Structure\|良构任务]]得分 vs 劣构任务[[Reflexivity\|反思性]]论辩得分）后，可精准检验不同心理[[Construct\|构念]]对学习深度与学业成功的预测机制。
 > - **边界** 学业成就表现为多层次的结构化指标，随测试所要求的认知深度（程序性 vs 论证性）以及任务的结构化程度（良构 vs 劣构）发生深刻的性质分化。单一使用平均学分绩点（Grade Point Average, GPA）往往会掩盖深层的认知心理规律。
 
 > [!citation-card] [[Ewald Terhart|特哈特]]论学业成就指标的量化窄化与教育多维价值排除（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）

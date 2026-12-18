@@ -7,10 +7,10 @@ aliases:
 summary: "空间治理术是尼古拉斯·罗斯对福柯治理术理论的空间化拓展，指出治理不仅是对身体与时间的规训，更本质地依赖于空间的构想、划界与操控；该理论通过领地化划界、空间化统治之眸与空间质地建模三大轴线，揭示了现代学校如何作为封闭性空间容器与资格筛选装置，规制不同人口群体的物理与社会流动。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 29
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 30
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 tags:
   - theory/sociology-of-education
   - theme/spatial-turn
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Space Production]]"
   - "[[Migrant Children]]"
   - "[[Industrial District]]"
+  - "[[Standardized Tests]]"
   - "[[Methexis]]"
   - "[[Knowledge Questions]]"
   - "[[Sedentarism]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-10
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -132,7 +133,7 @@ graph TD
 > 在现代教育问责制中，中央教育部门假定全州学校处于同一个等方考核平面上，要求所有学校达标统考；但对于游牧民儿童、无证移民儿童或贫民区[[Migrant Children|流动儿童]]所在的边缘空间，政策系统又将其定义为带有文明欠缺或社会病态的特殊纵深区域，实施强制定居化安排或附加严格的学籍准入审查。
 
 > [!theory-proposition] 命题三｜学校兼具规训身体的空间容器与社会准入的筛选关卡功能
-> 学校既非孤立于社会的象牙塔，亦非中立的知识传授场所，而是现代空间[[Governmentality|治理术]]的枢纽装置。一方面，学校扮演着严密的空间容器角色，依靠围墙、教室门禁、考勤钟声与固定座位，将儿童固定在可严密监控的物理微观空间中，切断流浪与无序流动；另一方面，学校扮演着社会分层的空间筛选关卡角色，通过标准化测验、文凭认证与行为定性，赋予一部分人向更高阶级空间跨越的通行证，同时以学业失败或行为不端为由，取消边缘群体进入主流劳动力市场或公民权力空间的合法资格。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 361)]]
+> 学校既非孤立于社会的象牙塔，亦非中立的知识传授场所，而是现代空间[[Governmentality|治理术]]的枢纽装置。一方面，学校扮演着严密的空间容器角色，依靠围墙、教室门禁、考勤钟声与固定座位，将儿童固定在可严密监控的物理微观空间中，切断流浪与无序流动；另一方面，学校扮演着社会分层的空间筛选关卡角色，通过[[Standardized Tests|标准化测验]]、文凭认证与行为定性，赋予一部分人向更高阶级空间跨越的通行证，同时以学业失败或行为不端为由，取消边缘群体进入主流劳动力市场或公民权力空间的合法资格。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 361)]]
 
 > [!example|notitle]
 > 在美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》实施背景下，公立学校既通过考勤与安全门禁将底层流动儿童约束在校舍内，又在学校报告卡中将频繁中途转学的学生标记为拉低学业达标率的负面指标，使其在事实上面临隐性劝退与分流排斥。

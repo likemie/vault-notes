@@ -7,7 +7,7 @@ summary: "通过明确的纳入标准和系统搜索策略识别、筛选与评�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 104
+method_related_count: 105
 method_related_level: 10
 method_related_stars: "💎💎💎⭐"
 method_related_color: "#dbeafe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Research Scope]]"
   - "[[Heterogeneity]]"
+  - "[[Gray Literature]]"
   - "[[Publication Bias]]"
   - "[[Unit of Analysis]]"
   - "[[Inclusive Education]]"
@@ -146,7 +147,7 @@ updated: 2026-12-18
 > 现代研究综合追求双重目标：不仅要发现表面相似的初级研究之间的一致性，更要系统解释不同研究情境之间的变异性与异质性（Cooper & Hedges, 1994, p. 4），进而在有限情境中审慎推导结论的外部适用边界（Davies, 2000, p. 366）。
 
 > [!method-scope] 方法范围
-> - **研究对象** 已公开发表或未发表的实证研究文献，涵盖[[Quantitative Research|定量研究]]、[[Qualitative Research|质性研究]]与[[Mixed Methods Research|混合方法研究]]；强制检索灰色文献以最大程度遏制[[Publication Bias|发表偏倚]]。
+> - **研究对象** 已公开发表或未发表的实证研究文献，涵盖[[Quantitative Research|定量研究]]、[[Qualitative Research|质性研究]]与[[Mixed Methods Research|混合方法研究]]；强制检索[[Gray Literature|灰色文献]]以最大程度遏制[[Publication Bias|发表偏倚]]。
 > - **问题类型** 适合回答“什么干预措施有效？”（因果评价）、“为何有效、对谁有效、在何种制度与文化情境下有效？”（机制与情境解释）以及多方案横向比较问题。
 > - **[[Unit of Analysis|分析单位]]** 单项独立实证研究（study-level）或特定干预项目为基本[[Unit of Analysis|分析单位]]；亦可以人群亚组、设计类型或干预剂量为亚单位。
 > - **输出形式** 结构化系统综述技术报告——包含检索流程图（如 [[PRISMA|PRISMA Flow Diagram]]）、纳入排除清单、偏倚风险质量评定矩阵、机制综合叙述及政策建议；定量综合时输出合并效应量、[[Forest Plot|森林图]]及[[Funnel Plot|漏斗图]]。

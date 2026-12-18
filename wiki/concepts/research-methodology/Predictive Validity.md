@@ -8,7 +8,7 @@ aliases:
 summary: "效标关联效度的一种核心形式，衡量测量工具在当前时间点的得分对受试者未来认知表现、学业成就或实际成果的跨期预测能力。在教育测评中涵盖从入学考选拔、高阶创造潜能到微观课堂教学行为对学业增益的实证预测，依赖无偏效标与行为锚定规程进行验证。"
 type: concept
 domain: "research-methodology"
-related_count: 60
+related_count: 62
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Problem Solving]]"
   - "[[Class Size]]"
+  - "[[Learning Outcomes]]"
   - "[[Concurrent Validity]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Content Validity]]"
@@ -35,6 +36,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Evaluation Research]]"
   - "[[Paradigm]]"
+  - "[[Standardized Tests]]"
   - "[[Document]]"
   - "[[Transnational Education]]"
   - "[[Criterion Problem]]"
@@ -87,7 +89,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-23
-updated: 2026-11-11
+updated: 2026-12-18
 ---
 
 ---
@@ -112,7 +114,7 @@ updated: 2026-11-11
 > [!citation-card] 世界银行论课堂观察工具对学业增益的预测效力
 > 教学评估框架的效度基石在于将观测到的微观教学实践与学生学习产出直接建立预测链条。吉尔等人对五大主流课堂观察工具的分析表明，有效的工具必须基于能够实际预测学生学业增长的微观教学行为来构建维度，从而在控制[[Class Size|班级规模]]与学生基线背景后，依然对长期学业增益展现出稳健的统计预测力。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, p. 12)]]
 >
-> *"The Teach framework built upon the inventory created by Gill and others (2016), who conducted a [[Content Analysis]] of the differences in [[Dimensions|dimensions]] of instructional practice of 5 commonly used classroom observation tools comparing the behaviors they measure with the extent to which they predict student learning... Explicitly linking teaching practices with learning outcomes serves to increase the validity and salience of the assessment."*
+> *"The Teach framework built upon the inventory created by Gill and others (2016), who conducted a [[Content Analysis]] of the differences in [[Dimensions|dimensions]] of instructional practice of 5 commonly used classroom observation tools comparing the behaviors they measure with the extent to which they predict student learning... Explicitly linking teaching practices with [[Learning Outcomes|learning outcomes]] serves to increase the validity and salience of the assessment."*
 
 在测量学规范中，准确厘清预测效度与临近效度构念的界限，是避免测量目标混淆的前提。
 
@@ -184,7 +186,7 @@ updated: 2026-11-11
 > 探讨评估教师专业生产力时，职前静态学历文凭与职后高推论[[Classroom Observation|课堂观察]]在预测学生学业增长上的效力优劣。
 
 > [!claim] Gill et al. (2016); Molina et al. (2018); [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]]; Bau and Das (2017)
-> **微观课堂行为对学业增益的稳健预测力** 传统教育政策普遍依赖教师静态资格（如学历文凭、教龄或职前资格考试）作为选拔依据，然而实证研究表明这类静态指标对学生未来的学业增益几乎不具备预测效度（关联系数近乎为零，Bau & Das, 2017）。与此相反，基于行为锚定的标准化高推论课堂观察工具（如 Teach）展现出显著的跨期预测效度：在控制学生初始基线学业、家庭背景、[[Class Size|班级规模]]及教师学科测试成绩后，教师在 Teach 工具上的微观教学得分每增加 1 个标准差，学生标准化测验成绩仍能显著提升 0.08 至 0.12 个标准差（Molina et al., 2018; [[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 4, 12, 20)]]），实证确立了高推论课堂观察工具在教育[[Human Capital Theory|人力资本]]投入中的预测有效性。
+> **微观课堂行为对学业增益的稳健预测力** 传统教育政策普遍依赖教师静态资格（如学历文凭、教龄或职前资格考试）作为选拔依据，然而实证研究表明这类静态指标对学生未来的学业增益几乎不具备预测效度（关联系数近乎为零，Bau & Das, 2017）。与此相反，基于行为锚定的标准化高推论课堂观察工具（如 Teach）展现出显著的跨期预测效度：在控制学生初始基线学业、家庭背景、[[Class Size|班级规模]]及教师学科测试成绩后，教师在 Teach 工具上的微观教学得分每增加 1 个标准差，学生[[Standardized Tests|标准化测验]]成绩仍能显著提升 0.08 至 0.12 个标准差（Molina et al., 2018; [[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 4, 12, 20)]]），实证确立了高推论课堂观察工具在教育[[Human Capital Theory|人力资本]]投入中的预测有效性。
 
 ---
 

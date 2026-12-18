@@ -9,7 +9,7 @@ summary: "结合量化与质性数据并通过特定设计进行系统整合的�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 73
+method_related_count: 79
 method_related_level: 7
 method_related_stars: "💎💎⭐"
 method_related_color: "#fef3c7"
@@ -37,7 +37,9 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Open-Mindedness]]"
   - "[[Construct]]"
+  - "[[Standardized Tests]]"
   - "[[Problem Finding]]"
+  - "[[Regression to the Mean]]"
   - "[[Integration Statement]]"
   - "[[Recommendations for Practice]]"
   - "[[Academic Achievement]]"
@@ -52,6 +54,8 @@ related_concepts:
   - "[[Theory of Knowledge]]"
   - "[[Critical Thinking]]"
   - "[[Concurrency of Learning]]"
+  - "[[Knowledge Management]]"
+  - "[[Research Administrator]]"
 related_theories:
   - "[[Phenomenology]]"
 related_methods:
@@ -81,9 +85,11 @@ related_methods:
   - "[[Focus Group]]"
   - "[[Group Interview]]"
   - "[[Systematic Review]]"
+  - "[[Content Analysis]]"
 related_persons: []
 related_facts:
   - "[[Mixed Methods International Research Association]]"
+  - "[[European Competence Framework for Research Managers]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Creswell_2022_SAGE]]"
@@ -102,7 +108,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -158,12 +164,12 @@ updated: 2026-12-07
 >   - **[[Exploratory Sequential Design|探索性序列设计]]（Exploratory Sequential Design）** 先开展[[Open-Mindedness|开放性]]质性田野探索以提炼核心[[Construct|构念]]与本土概念，再据此开发量化测量工具并开展大样本统计检验与推广性评估。
 > - **特德利与塔沙克里扩展类型学（Teddlie & Tashakkori, 2009）**
 >   - **转换混合设计（Conversion [[Between-Subjects and Within-Subjects Designs|Mixed Design]]）** 在推进过程中将一种形态数据转化为另一种形态（如[[Coding in Qualitative Research|质性编码]]频次化）并开展联动运算。
->   - **多层混合设计（Multilevel Mixed Design）** 在生态系统的不同层级运用不同方法（如微观学生层采集标准化测试分，中观学校层开展深度访谈）。
+>   - **多层混合设计（Multilevel Mixed Design）** 在生态系统的不同层级运用不同方法（如微观学生层采集[[Standardized Tests|标准化测试]]分，中观学校层开展深度访谈）。
 >   - **完全整合混合设计（Fully Integrated Mixed Design）** 混合逻辑贯穿从[[Problem Finding|问题界定]]、抽样、工具研制到数据解析的全流程。
 > - **四大数据整合策略（Caracelli & Greene, 1993）**
 >   - **数据转换（Data Transformation）** 包含定性文本量化转换（quantitizing）与统计画像质化转换（qualitizing）。
 >   - **类型学发展（Typology Development）** 从一类数据中提炼出的分类框架直接用于指导另一类数据的抽样与定向分析。
->   - **极端案例分析（Extreme Case Analysis）** 针对统计回归中的离群值定向运用深度访谈开展机制探究。
+>   - **极端案例分析（Extreme Case Analysis）** 针对[[Regression to the Mean|统计回归]]中的离群值定向运用深度访谈开展机制探究。
 >   - **数据合并（Data Consolidation / Merging）** 将两套独立数据集在个案层级并联，构建复合分析变量。
 
 ---
@@ -231,4 +237,4 @@ updated: 2026-12-07
 > - [[Argument_Metli_2022_IJEdReform|Metli and Akış (2022)]] — 结合问卷调查与[[Focus Group|焦点小组]]访谈，质性阐释[[Concurrency of Learning|并发学习]]认知挑战，量化统计印证定性发现。（p. 222）
 > - [[Argument_Bergeron_2015_TeachingTOK|Bergeron and Rogers (2015)]] — 采用解释性序列设计，结合大规模问卷与焦点[[Group Interview|小组访谈]]评估 TOK 课程实施影响。（p. 10）
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — [[Systematic Review|系统综述]]纳入融合量化成效评估与实地田野追踪的混合方法研究设计，为阐明教育系统提质机制提供综合证据（p. 5）。
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 采用探索性序列混合方法设计，将三套知识管理胜任力框架内容分析、119 名科研管理者问卷与 RM Comp 对照映射相整合（pp. 10–13）。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 采用探索性序列混合方法设计，将三套[[Knowledge Management|知识管理胜任力]]框架[[Content Analysis|内容分析]]、119 名[[Research Administrator|科研管理者]]问卷与 [[European Competence Framework for Research Managers|RM Comp]] 对照映射相整合（pp. 10–13）。

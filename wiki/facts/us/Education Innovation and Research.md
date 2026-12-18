@@ -13,7 +13,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 30
+fact_related_count: 31
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Evaluator Independence]]"
   - "[[Logic Model]]"
   - "[[Developer-Made Measures]]"
+  - "[[Standardized Tests]]"
   - "[[Evidence Standards]]"
   - "[[Social-Emotional Learning]]"
   - "[[Implementation Fidelity]]"
@@ -69,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -93,7 +94,7 @@ updated: 2026-12-08
 >   1. **早期开发类（Early-phase）** 资助具有研究支撑[[Logic Model|逻辑模型]]但尚未充分验证的创新干预，资助上限约 300–400 万美元；
 >   2. **中期验证类（Mid-phase）** 资助具备初步有效性证据、需在大样本下检验因果效能的项目，资助上限约 800–1200 万美元；
 >   3. **规模化扩展类（Expansion）** 资助已达到 [[Every Student Succeeds Act|ESSA]] 强证据（Strong）标准并在多元地区开展全国性规模化推广的项目，资助上限达 2000–3000 万美元。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 23–24)]]
-> - **方法学质量硬约束** 绝大多数获得资助的项目必须强制委托具备资质的第三方评估机构开展[[Randomised Controlled Trials|随机对照试验]]（RCT）或优质[[Quasi-Experimental Designs|准实验设计]]（QED），排除[[Developer-Made Measures|研究者自编测验]]，采用独立标准化测试与多层线性建模。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 24–27)]]
+> - **方法学质量硬约束** 绝大多数获得资助的项目必须强制委托具备资质的第三方评估机构开展[[Randomised Controlled Trials|随机对照试验]]（RCT）或优质[[Quasi-Experimental Designs|准实验设计]]（QED），排除[[Developer-Made Measures|研究者自编测验]]，采用独立[[Standardized Tests|标准化测试]]与多层线性建模。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 24–27)]]
 > - **[[Evidence Standards|证据标准]]法定对齐** 项目产出评估报告直接对齐强效清算中心（[[What Works Clearinghouse]], WWC）与 [[Evidence for ESSA]] 证据审查平台。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 24–25)]]
 
 > [!citation-card] EIR 计划承继 i3 的制度演进

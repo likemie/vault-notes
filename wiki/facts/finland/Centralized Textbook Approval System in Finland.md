@@ -11,7 +11,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[School Inspection]]"
   - "[[Liberalization]]"
   - "[[Inquiry-Based Learning]]"
+  - "[[Standardized Tests]]"
   - "[[Direct Instruction]]"
   - "[[Homophily]]"
   - "[[Academic Achievement]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-12-17
 > [!indicators] 评价指标
 > - **投入指标** 国家教材审查专家编制与财政预算、送审教材品种数量。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 12)]]
 > - **过程指标** 送审教材通过率、整改通知下发频次、公立学校选用合规率。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 12)]]
-> - **结果指标** 全国各校学科进度同步性、各学科基础知识掌握均衡度、国际标准化测试成绩。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 12–14, 43–45)]]
+> - **结果指标** 全国各校学科进度同步性、各学科基础知识掌握均衡度、国际[[Standardized Tests|标准化测试]]成绩。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 12–14, 43–45)]]
 
 > [!finding-cards] 效果与评价
 > - **隐性质量平衡仪** 剑桥评估学者 Tim Oates（2014）实证分析指出，芬兰在缺乏外部高利害统考的环境下之所以能维持极高的教学质量，高度依赖审定教科书充当了结构化知识支架，使普通教师也能依循清晰路径实施高质量[[Direct Instruction|直接讲授]]。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 43–45)]]

@@ -11,7 +11,7 @@ aliases:
 summary: "起源于福柯治理术谱系并经罗斯、米勒与拉图尔发展、在批判教育社会学与拓扑学中深化的空间治理理论，指权力不依赖直接行政命令或物理在场，而是通过将宏观政治抱负转译为技术标准、计算中心、不变移动物与自适应数据基础设施，在“远处”重塑主体认知与微观实践的非接触式权力机制。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 52
+theory_related_count: 54
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Geopolitics]]"
   - "[[Transfer Translation Transformation]]"
+  - "[[Standardized Tests]]"
   - "[[Performance Indicators]]"
   - "[[Research Topic]]"
   - "[[Competitiveness]]"
@@ -48,6 +49,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Document]]"
   - "[[Grandes Ecoles]]"
+  - "[[Decentralised Cooperation]]"
   - "[[Output-Oriented Governance]]"
   - "[[Educational Brokerage Agency]]"
 related_theories:
@@ -83,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-09
-updated: 2026-11-19
+updated: 2026-12-18
 ---
 
 ---
@@ -119,7 +121,7 @@ updated: 2026-11-19
 > |:-----|:-----|:--------------|
 > | [[Transfer Translation Transformation\|转译（Translation）]] | 机制 | 将宏观统治意图与价值诉求转换为专业中立的指标、算法与量规技术。 |
 > | [[Center of Calculation\|计算中心（Centers of Calculation）]] | 结构 / 机制 | 汇聚、清洗并标准化处理远处回传数据，并向外辐射基准参数的权威实体（如 [[OECD]]、[[Institute for Educational Quality Improvement\|IQB]]）。 |
-> | 不变移动物（Immutable Mobiles） | 构件 | 能够在广袤地理空间中自由传输且保持内部信息格式不变的载体（如标准化测试卷、数字测评平台）。 |
+> | 不变移动物（Immutable Mobiles） | 构件 | 能够在广袤地理空间中自由传输且保持内部信息格式不变的载体（如[[Standardized Tests\|标准化测试]]卷、数字测评平台）。 |
 > | 拓扑折叠（Topological Folding） | 机制 | 借助数据网络跨越行政层级与地理阻隔，使远处标准直接内嵌于微观实践空间（Allen, 2011; [[Argument_Hartong_2018_GSE\|Hartong, 2018]]）。 |
 > | 自由的主体性（Governing through Freedom） | 状态 / 目标 | 被治理者将外部[[Performance Indicators\|绩效指标]]内化为自我评价与自我提升的道德诉求，实现主动合规。 |
 > | 去政治化（Depoliticisation） | 策略 | 借由科学实证、心理测量与最佳实践修辞，遮蔽权力运作背后的价值偏好与利益冲突。 |
@@ -199,7 +201,7 @@ updated: 2026-11-19
 > [!debates] 理论争议
 >
 > > [!axis] 技术中立效能 vs 霸权权力隐藏
-> > 争论远处治理输出的标准化数据是促进去中心化合作的“中立公共产品”，还是掩盖西方中心主义与新自由主义渗透的“政治护身符”。
+> > 争论远处治理输出的标准化数据是促进[[Decentralised Cooperation|去中心化合作]]的“中立公共产品”，还是掩盖西方中心主义与新自由主义渗透的“政治护身符”。
 > > - **理性主义立场** 强调数据基准为发展中国家与地方学校提供了低成本诊断工具，促进了[[Output-Oriented Governance\|循证治理]]与公平质量改进。
 > > - **批判政治经济学立场** 批评远处治理在科学外衣下将教育去政治化，抹杀了不平等权力结构并将公共品彻底商品化。（[[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]]）
 >

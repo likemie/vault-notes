@@ -7,7 +7,7 @@ title: "Argument_Peng_Wu_2026_JHE"
 argument_key: "Argument_Peng_Wu_2026_JHE"
 argument_display_title: "建构以有效性为核心的教育知识体系——以哈蒂“可见的学习”为例的考察"
 argument_kind: "journal-article"
-argument_related_count: 123
+argument_related_count: 124
 argument_related_level: 12
 argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[School Effectiveness]]"
   - "[[Geisteswissenschaften]]"
+  - "[[Standardized Tests]]"
   - "[[Paradigm]]"
   - "[[Variable]]"
   - "[[Academic Achievement]]"
@@ -162,7 +163,7 @@ sources:
   - "[[sources/Peng_Wu_2026_JHE/Peng_Wu_2026_JHE|Peng_Wu_2026_JHE]]"
 status: active
 created: 2026-12-13
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -235,7 +236,7 @@ updated: 2026-12-17
 > [!phase] 英美教育实证化的四个演进阶段
 > - **心理测量与课程科学化**
 >
->   20 世纪初爱德华·桑代克（Edward L. Thorndike）将心理学与哲学剥离，确立以[[Experimental Research|实验设计]]、标准化测试和统计分析为核心的[[Paradigm|研究范式]]；美国教育学由此倒向心理学框架，将可量化的学习行为与教学[[Variable|变量]]确立为基本单元，并经教育测量运动与[[Ralph W. Tyler|拉尔夫·泰勒]]（Ralph W. Tyler）的课程科学化在 20 世纪中期牢固确立。
+>   20 世纪初爱德华·桑代克（Edward L. Thorndike）将心理学与哲学剥离，确立以[[Experimental Research|实验设计]]、[[Standardized Tests|标准化测试]]和统计分析为核心的[[Paradigm|研究范式]]；美国教育学由此倒向心理学框架，将可量化的学习行为与教学[[Variable|变量]]确立为基本单元，并经教育测量运动与[[Ralph W. Tyler|拉尔夫·泰勒]]（Ralph W. Tyler）的课程科学化在 20 世纪中期牢固确立。
 >
 > - **[[Coleman Report 1966|科尔曼报告]]的宿命论冲击**
 >

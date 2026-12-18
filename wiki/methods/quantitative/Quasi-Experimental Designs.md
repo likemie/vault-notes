@@ -11,7 +11,7 @@ summary: "在无法实现随机分配的真实教育情境中通过非等对控�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 102
+method_related_count: 103
 method_related_level: 10
 method_related_stars: "💎💎💎⭐"
 method_related_color: "#dcfce7"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Business as Usual]]"
   - "[[Implementation Fidelity]]"
+  - "[[Standardized Tests]]"
   - "[[Attrition]]"
   - "[[Interaction Effect]]"
   - "[[Falsification]]"
@@ -176,7 +177,7 @@ updated: 2026-12-18
 > 1. **选择非等对比较组** 依据地理区位、历史[[Academic Achievement\|学业成绩]]与生源特征，匹配选择与干预组最相似的自然对照学校或行政班级。
 > 2. **实施全面基线测量** 采集详尽的[[Pre-test and Post-test\|前测]][[Academic Achievement\|学业成绩]]与背景协[[Variable\|变量]]，严密核验两组基线等值性（[[Baseline Standardized Mean Difference\|Baseline Equivalence]]）。
 > 3. **常态化现场干预实施** 干预组落实新教学方案，对照组维持**常规[[Business as Usual\|照常教学]]（Business-As-Usual, BAU）**，同步监控[[Implementation Fidelity\|实施忠实度]]（Implementation Fidelity）。
-> 4. **终结性后测数据采集** 采用完全相同的独立标准化测验开展后测，系统排查差异性[[Attrition\|样本流失]]（Differential Attrition）。
+> 4. **终结性后测数据采集** 采用完全相同的独立[[Standardized Tests|标准化测验]]开展后测，系统排查差异性[[Attrition\|样本流失]]（Differential Attrition）。
 > 5. **构建统计因果纠偏模型** 运用[[Difference-in-Differences\|双重差分法]]（DID）、[[Inverse Probability of Treatment Weighting|逆概率加权]]（Inverse Probability Weighting, IPW）或[[Analysis of Covariance\|协方差分析]]（ANCOVA）剥离基线初始差异与自然时间趋势。
 > 6. **开展替代解释敏感性分析** 针对历史事件、测验敏感化、选择-成熟[[Interaction Effect\|交互作用]]及对照组代偿性努力开展[[Falsification\|证伪]]与安慰剂检验。
 

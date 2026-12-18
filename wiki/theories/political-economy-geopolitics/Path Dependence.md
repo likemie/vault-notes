@@ -9,7 +9,7 @@ aliases:
 summary: "由 David 与 Arthur 提出、经 Pierson 扩展至制度分析的演化经济学与制度主义核心理论；阐明历史偶然事件在规模报酬递增、自我强化机制、网络外部性与高转换成本驱动下，如何将技术轨道、产业标准或组织制度锁定于特定均衡；在半导体与高教领域，揭示高校通过“教育即标准”将开源架构内生化为全球产业生态路径依赖的微观机制。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 41
+theory_related_count: 43
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Multilateral Development Bank]]"
   - "[[Counterpart Funds]]"
   - "[[New Public Management]]"
+  - "[[Standardized Tests]]"
   - "[[Co-Design]]"
   - "[[Knowledge Production]]"
   - "[[Paradigm]]"
@@ -67,10 +68,11 @@ related_arguments:
   - "[[Argument_VanDerHeijden_2011_Politics]]"
   - "[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change]]"
   - "[[Argument_Murray_Moxon-Browne_2013_JCMS]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -98,7 +100,7 @@ updated: 2026-12-17
 > - **2009 — 国际主权借贷契约惯性与审计锁定拓展** [[Claudio de Moura Castro|克劳迪奥·德·莫拉·卡斯特罗]]（[[Argument_Castro_2009_MultilateralBanks|Castro, 2009]]）将路径依赖理论运用于超国家[[Multilateral Development Bank|多边开发银行]]的主权教育贷款治理，揭示契约惰性与[[Counterpart Funds|对等配套资金]]在抵御借款国内阁政客短视更迭的积极减震功能，以及放贷流水线指标与报销审计程序如何造成灾难性的合规锁定与“白色大象”。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 458, 470–472)]]
 > - **2014–2026 — 开源生态与“教育即标准”机制拓展** Krste Asanović 与 David Patterson（2014）推动 RISC-V 架构发展，卓泽林进一步揭示大学如何通过课程教学体系、教材编写与跨层级工程人才培养，将开源指令集架构直接内生化为新一代软硬件开发者的认知事实标准，在全球范围内形成反向锁定与技术生态主导权。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, p. 20)]]
 > - **2018 — 科学学超图网络与学科拓扑路径依赖** [[Santo Fortunato|桑托·福图纳托]]（Santo Fortunato）等在《科学》（*Science*）综述中指出，科学知识网络的微观演化存在显著的近邻稠密化机制；研究者在开拓新课题时高度依赖自身或团队成员的既有专长，导致学术关联局限在相隔一至两步的近邻节点内，学术关系网的局部过度稠密反向锁定了学科发展轨道并阻碍向未知领域的跨界探索。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, p. 2)]]
-> - **2019 — 国家行政传统对政策工具折射的路径依赖** 安东尼·维格（Antoni Verger）等学者揭示不同国家的历史行政传统（如英美[[New Public Management|新公共管理]]体制与欧洲大陆[[Neo-Weberian State|新韦伯主义]]体制）构成强大的制度路径依赖，系统性过滤与折射全球流动的标准化测验问责工具，抑制了全球政策走向同质模式。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 250, 262–263)]]
+> - **2019 — 国家行政传统对政策工具折射的路径依赖** 安东尼·维格（Antoni Verger）等学者揭示不同国家的历史行政传统（如英美[[New Public Management|新公共管理]]体制与欧洲大陆[[Neo-Weberian State|新韦伯主义]]体制）构成强大的制度路径依赖，系统性过滤与折射全球流动的[[Standardized Tests|标准化测验]]问责工具，抑制了全球政策走向同质模式。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 250, 262–263)]]
 > - **2022 — [[German Dual Education System|双元制]]职教系统的制度韧性与路径分化** [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] 将路径依赖理论引入双元制职业教育系统的跨国比较，指出面对数字化技术外部冲击，德瑞两国依托各自深厚的制度传统展现出极强韧性与自我存续特征，同时揭示两国宏观治理结构的差异使系统在应对相同冲击时沿着不同的路径依赖轨迹演进。
 
 ---

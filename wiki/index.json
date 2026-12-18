@@ -1,5 +1,15 @@
 [
   {
+    "title": "Gray Literature",
+    "type": "concept",
+    "path": "wiki/concepts/academic-publishing-and-research-practice/Gray Literature.md",
+    "aliases": [
+      "灰色文献",
+      "未发表研究",
+      "unpublished studies"
+    ]
+  },
+  {
     "title": "Abstract",
     "type": "concept",
     "path": "wiki/concepts/academic-writing/Abstract.md",
@@ -3768,6 +3778,16 @@
       "Structure of Observed Learning Outcomes",
       "Structure of the Observed Learning Outcome",
       "SOLO"
+    ]
+  },
+  {
+    "title": "Standardized Tests",
+    "type": "concept",
+    "path": "wiki/concepts/competency-and-assessment/Standardized Tests.md",
+    "aliases": [
+      "标准化测验",
+      "standardized test",
+      "标准化测试"
     ]
   },
   {
@@ -11459,6 +11479,16 @@
       "simulation",
       "虚拟仿真",
       "计算机仿真"
+    ]
+  },
+  {
+    "title": "Computer-Assisted Instruction",
+    "type": "concept",
+    "path": "wiki/concepts/educational-technology/Computer-Assisted Instruction.md",
+    "aliases": [
+      "计算机辅助教学",
+      "CAI",
+      "computer-assisted teaching"
     ]
   },
   {
@@ -59032,11 +59062,30 @@
     "subtype": "program"
   },
   {
+    "title": "ASSISTments",
+    "type": "fact",
+    "path": "wiki/facts/us/ASSISTments.md",
+    "aliases": [
+      "ASSISTments 在线数学作业与评估平台"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Blueprint for Student Success",
     "type": "fact",
     "path": "wiki/facts/us/Blueprint for Student Success.md",
     "aliases": [
       "blueprint-for-student-success"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Carnegie Learning High School Math Solution",
+    "type": "fact",
+    "path": "wiki/facts/us/Carnegie Learning High School Math Solution.md",
+    "aliases": [
+      "MATHia",
+      "Carnegie Learning 高中数学方案"
     ],
     "subtype": "program"
   },
@@ -59120,6 +59169,16 @@
     "subtype": "program"
   },
   {
+    "title": "DreamBox Learning",
+    "type": "fact",
+    "path": "wiki/facts/us/DreamBox Learning.md",
+    "aliases": [
+      "DreamBox",
+      "DreamBox 自适应在线数学项目"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Early Reading Intervention",
     "type": "fact",
     "path": "wiki/facts/us/Early Reading Intervention.md",
@@ -59188,6 +59247,16 @@
       "EEI",
       "DARPA EEI",
       "嵌入式商业化加速计划"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "eMINTS",
+    "type": "fact",
+    "path": "wiki/facts/us/eMINTS.md",
+    "aliases": [
+      "enhancing Missouri's Instructional Networked Teaching Strategies",
+      "增强密苏里州教学网络化教学策略"
     ],
     "subtype": "program"
   },
@@ -60040,6 +60109,16 @@
     "subtype": "program"
   },
   {
+    "title": "Spatial Temporal Math",
+    "type": "fact",
+    "path": "wiki/facts/us/Spatial Temporal Math.md",
+    "aliases": [
+      "ST Math",
+      "空间时间数学"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Start Making a Reader Today",
     "type": "fact",
     "path": "wiki/facts/us/Start Making a Reader Today.md",
@@ -60083,6 +60162,15 @@
       "STAR Project",
       "Project STAR",
       "田纳西学生教师成就比项目"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Time to Know",
+    "type": "fact",
+    "path": "wiki/facts/us/Time to Know.md",
+    "aliases": [
+      "Time to Know 混合式数学教学项目"
     ],
     "subtype": "program"
   },

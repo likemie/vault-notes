@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: sweden
 person_region: "sweden"
-person_related_count: 41
+person_related_count: 42
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -34,10 +34,12 @@ related_concepts:
   - "[[Rightness]]"
   - "[[Lifelong Learning]]"
   - "[[Variable]]"
+  - "[[Standardized Tests]]"
   - "[[Class Size]]"
   - "[[Teacher Qualifications]]"
   - "[[Alienation]]"
   - "[[Scientism]]"
+  - "[[Verschulung]]"
   - "[[Dual School System]]"
   - "[[New Public Management]]"
   - "[[Cultural Disembedding]]"
@@ -50,7 +52,6 @@ related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
-  - "[[Torsten Husén]]"
   - "[[C. Arnold Anderson]]"
   - "[[Max Eckstein]]"
   - "[[Harold Noah]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-08
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -114,7 +115,7 @@ updated: 2026-12-07
 ---
 
 > [!person-thesis] 主张一｜跨国实证调查应将世界各国视为天然教育实验室，以检验输入[[Variable|变量]]与成就产出之间的因果假说
-> 胡森主张，大规模跨国学业成就测评的核心价值，在于将不同国家异质的学校结构、课程模式与资源配置作为“自然的教育实验室”。跨国研究应当超越单国经验的局限，通过多国样本的标准化测试与统计控制，经验检验[[Class Size|班级规模]]、教学时数、[[Teacher Qualifications|教师资质]]与早期分流对学业成就的实际效能；跨国调查的目的在于服务于国家教育体系的理智革新，拒绝将其[[Alienation|异化]]为政客之间争夺政绩与声望的排名游戏。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 90–91)]]; [[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, p. 68)]]
+> 胡森主张，大规模跨国学业成就测评的核心价值，在于将不同国家异质的学校结构、课程模式与资源配置作为“自然的教育实验室”。跨国研究应当超越单国经验的局限，通过多国样本的[[Standardized Tests|标准化测试]]与统计控制，经验检验[[Class Size|班级规模]]、教学时数、[[Teacher Qualifications|教师资质]]与早期分流对学业成就的实际效能；跨国调查的目的在于服务于国家教育体系的理智革新，拒绝将其[[Alienation|异化]]为政客之间争夺政绩与声望的排名游戏。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 90–91)]]; [[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, p. 68)]]
 >
 > > [!thesis-quote] 《跨国数学成就研究》（1967）
 > > 跨国调查将国际舞台转化为一个庞大的自然实验室，使我们能够在不同的学校组织形态和课程安排中，经验检验在单一国家内部无法评估的教学与社会变量效应。
@@ -122,7 +123,7 @@ updated: 2026-12-07
 > > *Cross-national [[Survey Research|survey research]] transforms the international arena into a vast natural laboratory, enabling the empirical testing of institutional and curricular variables that cannot be varied within a single national system.*
 
 > [!person-thesis] 主张二｜战后实证规划承诺的破灭揭示了教育技术主义的局限，必须直面学校制度的合法性危机
-> 胡森在晚年反思中指出，二战后西方社会对通过大规模教育扩张和实证量化规划消除社会不平等、保障持续繁荣抱有盲目乐观的信念；然而冷酷的社会现实表明，纯粹技术官僚式的实证模型未能兑现其对政策正义性与有效性的保证。学校制度的无限膨胀不仅未能根除家庭背景对学业分层的制约，反而诱发了严重的文凭贬值、过度竞争与制度合法性危机；比较教育学必须打破单一[[Scientism|科学主义]]神话，包容多重视角并直面过度学校化的制度病理。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 68–69)]]
+> 胡森在晚年反思中指出，二战后西方社会对通过大规模教育扩张和实证量化规划消除社会不平等、保障持续繁荣抱有盲目乐观的信念；然而冷酷的社会现实表明，纯粹技术官僚式的实证模型未能兑现其对政策正义性与有效性的保证。学校制度的无限膨胀不仅未能根除家庭背景对学业分层的制约，反而诱发了严重的文凭贬值、过度竞争与制度合法性危机；比较教育学必须打破单一[[Scientism|科学主义]]神话，包容多重视角并直面过度[[Verschulung|学校化]]的制度病理。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 68–69)]]
 >
 > > [!thesis-quote] 《面临质疑的学校》（1979/1982）
 > > 科学研究与规划未能实践其对政策方案正义性与有效性的保证。残酷的生活事实让所有关于科学方法客观、无误的浮夸言辞失去了可靠性，动摇了实证规划声誉的基石。

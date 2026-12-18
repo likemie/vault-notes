@@ -7,7 +7,7 @@ title: "Argument_Hamilton_Hattie_2021_Corwin"
 argument_key: "Argument_Hamilton_Hattie_2021_Corwin"
 argument_display_title: "Getting to G.O.L.D.: The Visible Learning approach to unleashing education improvement"
 argument_kind: "report"
-argument_related_count: 66
+argument_related_count: 69
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -43,9 +43,11 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Automaticity]]"
   - "[[Global Education Reform Movement]]"
+  - "[[Global Education]]"
   - "[[School Inspection]]"
   - "[[Performance Pay]]"
   - "[[School Choice]]"
+  - "[[Standardized Tests]]"
   - "[[Class Size]]"
   - "[[Learning Outcomes]]"
   - "[[Progressive Education]]"
@@ -66,6 +68,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Academic Achievement]]"
   - "[[Deprofessionalisation]]"
+  - "[[Teacher Identity]]"
   - "[[Research Scope]]"
   - "[[Document]]"
 related_methods:
@@ -105,7 +108,7 @@ related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
 status: active
 created: 2026-12-08
-updated: 2026-12-13
+updated: 2026-12-18
 ---
 
 ---
@@ -182,14 +185,14 @@ updated: 2026-12-13
 > > - **未来技能挑战** 现行学校体系沿袭工业时代模式；随着算法接管选股、病理诊断与法律审查等常规工作（Ford, 2017），缺乏好奇心、[[Creativity|创造力]]、协作、批判反思与沟通五项能力的群体将面临被[[Automaticity|自动化]]替代的风险（Harari, 2019; Fullan & Scott, 2014; Jefferson & Anderson, 2017）。
 
 > [!sub-claim] 2. 制度改革停在表层，教师课堂信念才是成败关键
-> 许多国家的教育改革日益趋同于[[Global Education Reform Movement|全球教育改革运动]]（Global Education Reform Movement，GERM）的标准化政策组合（Sahlberg, 2015; p. 4）。
+> 许多国家的教育改革日益趋同于[[Global Education Reform Movement|全球教育改革运动]]（[[Global Education]] Reform Movement，GERM）的标准化政策组合（Sahlberg, 2015; p. 4）。
 >
 > > [!ref-table] GERM 教育改进模型（Sahlberg, 2015, p. 4）
 > > | 政策维度 | 核心处方 |
 > > |---|---|
 > > | **标准化教与学** | 国家教学标准、国家课程、通用数据标准 |
 > > | **市场化改革** | [[School Inspection\|学校督导]]、学校排行榜、教师[[Performance Pay\|绩效工资]]、家长[[School Choice\|择校]]、学校自治 |
-> > | **基于测试的问责** | 与市场化改革挂钩的国家标准化测试 |
+> > | **基于测试的问责** | 与市场化改革挂钩的国家[[Standardized Tests\|标准化测试]] |
 > > | **聚焦读写与算术** | 增加数学、阅读、写作与科学的教学课时 |
 >
 > > [!ref-table] 教育改进的五个层级（p. 5）
@@ -418,7 +421,7 @@ updated: 2026-12-13
 > 1. **表层政策与深层课堂的平行断层** 标准化课程、市场竞争与测试问责等 [[Global Education Reform Movement|GERM]] 政策工具停留于系统表层结构，往往与教师在深层结构中的信念和日常教学脱节，无法自动转化为学习成效（pp. 4–6）。
 > 2. **[[Implementation Science|实施科学]]的三重转向** 教育改进需要从单向寻找什么有效转向如何对谁在何种条件下奏效，将实施过程质量、实践者行动理论对话以及研究者共同问责置于核心（pp. 6–7, 26）。
 > 3. **G.O.L.D. 四阶段元适应路径** 通过目标搜寻锁定真因果、方案筛选微调竞争性方案并分析人为因素、启动交付监控产出、回溯阶段开展清晰箱实时迭代，可在复杂系统中逐步逼近最优本土方案（pp. 10–37）。
-> 4. **以成效保真度重塑[[Scaling Up|规模化]]标准** 相较于机械复制单一固定项目，规模化推广具备本地调适能力的 G.O.L.D. 元流程更能兼顾变革幅度与教师认同，实现跨场域的成效保真度（pp. 38–40）。
+> 4. **以成效保真度重塑[[Scaling Up|规模化]]标准** 相较于机械复制单一固定项目，规模化推广具备本地调适能力的 G.O.L.D. 元流程更能兼顾变革幅度与[[Teacher Identity|教师认同]]，实现跨场域的成效保真度（pp. 38–40）。
 
 > [!stat-cards]- 核心数据
 > - **89% / 263M** 全球已有 89% 的儿童接受过某种形式的学校教育，但仍有 2.63 亿儿童及青少年失学（p. 3）。
@@ -455,7 +458,7 @@ updated: 2026-12-13
 > - **缺乏跨方法[[Meta-analysis|元分析]]检验** 尽管已有鼓舞人心的[[Case Study|个案研究]]支持交付学、[[Spirals of Inquiry|探究螺旋]]等改进方法论，但[[Document|文献]]与 [[Visible Learning Meta-X|Visible Learning MetaX]] 数据库中均尚未出现横向比较不同改进方法[[Scaling Up|规模化]]成效的元分析（p. 9）。
 > - **实践启发式而非绝对定律** G.O.L.D. 模型整合了既有方法与实地试错经验，属于实用导向的改进流程，其有效性仍需在具体场域中不断检验（pp. 9–10）。
 > - **规模化规律尚不成熟** 关于如何高保真地规模化推广教育改进，教育界仍需大量集体探索与试验，当前对哪些模式无效的认识仍多于哪些模式必胜（p. 29）。
-> - **评估工具固有限制** [[Clear Box Evaluation|清晰箱评估]]常用的[[Classroom Observation|课堂观察]]、标准化测验、教师心智[[Questionnaire|问卷]]、学生家长反馈与培训满意度调查均存在[[Inter-Rater Reliability|评分者信度]]、安慰剂效应或知行脱节等固有陷阱（p. 37）。
+> - **评估工具固有限制** [[Clear Box Evaluation|清晰箱评估]]常用的[[Classroom Observation|课堂观察]]、[[Standardized Tests|标准化测验]]、教师心智[[Questionnaire|问卷]]、学生家长反馈与培训满意度调查均存在[[Inter-Rater Reliability|评分者信度]]、安慰剂效应或知行脱节等固有陷阱（p. 37）。
 
 ---
 

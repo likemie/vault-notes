@@ -11,9 +11,9 @@ summary: "假定真实效应量服从正态分布并同时分解抽样方差与�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 59
-method_related_level: 5
-method_related_stars: "💎⭐⭐"
+method_related_count: 61
+method_related_level: 6
+method_related_stars: "💎💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Learning Styles]]"
   - "[[Class Size]]"
   - "[[Construct]]"
+  - "[[Gray Literature]]"
   - "[[Critical Thinking]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Graphic Organizer]]"
@@ -89,6 +90,7 @@ related_arguments:
   - "[[Argument_Chen_Cheung_2025_ERR]]"
   - "[[Argument_Lei_Ding_Chiu_2026_ERR]]"
   - "[[Argument_Zhao_2025_JIntell]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: completed
 created: 2026-06-08
@@ -220,7 +222,7 @@ updated: 2026-12-18
 > 2. **前置[[Heterogeneity|异质性]]量化检验** 计算 Cochran's $Q$ 统计量与 $I^2$ 指数；只要存在潜在真实变异或 $I^2 > 25\%$，默认采用随机效应模型。
 > 3. **稳健参数估计与模型拟合** 优先采用限制性最大似然法（REML）替代传统 DL 矩估计法，计算[[Between-Study Variance|研究间方差]] $\hat{\tau}^2$；由 $w_i^* = 1/(v_i + \hat{\tau}^2)$ 计算合并平均效应量与 95% [[Confidence Interval|置信区间]]。
 > 4. **计算 95% [[Prediction Interval|预测区间]]（PI）** 结合 $t$ 分布与总方差估计，显式计算并汇报 95% 预测区间，评估真实效应跨越 0 甚至呈现负效应的风险边界。
-> 5. **[[Publication Bias|发表偏倚]]诊断与敏感性检验** 绘制[[Funnel Plot|漏斗图]]，配合 Egger 线性回归与 Begg [[Begg and Mazumdar Rank Correlation|秩相关检验]][[Small Study Effects|小研究效应]]；运用[[Trim and Fill Method|剪补法]]（Trim and Fill）检验在填补潜在未发表研究后合并效应量与置信区间的稳定性。
+> 5. **[[Publication Bias|发表偏倚]]诊断与敏感性检验** 绘制[[Funnel Plot|漏斗图]]，配合 Egger 线性回归与 Begg [[Begg and Mazumdar Rank Correlation|秩相关检验]][[Small Study Effects|小研究效应]]；运用[[Trim and Fill Method|剪补法]]（Trim and Fill）检验在填补潜在[[Gray Literature|未发表研究]]后合并效应量与置信区间的稳定性。
 
 ---
 

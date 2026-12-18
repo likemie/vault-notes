@@ -12,7 +12,7 @@ subtype: policy
 region: denmark
 fact_region: "denmark"
 fact_kind: "policy"
-fact_related_count: 30
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Academic Achievement]]"
   - "[[Technical Rationality]]"
+  - "[[Standardized Tests]]"
   - "[[Document]]"
   - "[[Whole Person Education]]"
   - "[[Extracurricular Activities]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Rote Learning]]"
   - "[[Policy-Based Evidence-Making]]"
   - "[[Learnology]]"
+  - "[[Interpretation Community]]"
 related_theories:
   - "[[Legitimation Crisis]]"
   - "[[Critical Theory]]"
@@ -54,6 +56,7 @@ related_facts:
   - "[[Visible Learning Branding and Global Influences]]"
   - "[[Hattie på dansk]]"
   - "[[Corwin Press]]"
+  - "[[Independent Schools Initiative]]"
 related_arguments:
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
@@ -64,7 +67,7 @@ related_instruments: []
 confidence: high
 status: completed
 created: '2026-05-03'
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -107,7 +110,7 @@ updated: 2026-11-15
 > - **发布主体** 丹麦议会多数派、教育部（Undervisningsministeriet）。
 > - **执行主体** 各地方市镇协会（Kommunernes Landsforening, KL）、各单体学校校长与督导委员会。
 > - **适用对象** 一线教师（被要求转型为目标达成技术的执行者）与学生（被要求持续向学习目标靠拢）。
-> - **政策工具** 嵌入将近 3,000 个细分学习目标的课程框架、国家标准化测验数据库与 [[Visible Learning]] 工作坊。
+> - **政策工具** 嵌入将近 3,000 个细分学习目标的课程框架、国家[[Standardized Tests|标准化测验]]数据库与 [[Visible Learning]] 工作坊。
 
 > [!pathways] 实施路径与技术规训
 > - **国家课程目标彻底量化** 传统的自由讨论与教养（Dannelse）传统被全面边缘化，取而代之的是由上至下层层下达的可测量学习指标。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 86)]]
@@ -128,7 +131,7 @@ updated: 2026-11-15
 > [!indicators] 评价指标
 > - **投入指标** 延长全国学生每周在校课时（小学低年级增至每周 30 课时、高年级增至 35 课时）、增加丹麦语与数学核心课时、强制削减教师传统备课工时额度。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 5)]]
 > - **过程指标** 98 个市镇落实近 3,000 个细分学习目标进度、教师在校考勤与微观课堂反馈规程合规率、全日制[[Extracurricular Activities|课外活动]]与体育活动嵌入度。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 2)]]
-> - **结果指标** PISA 国际排名位次、全国标准化统考平均分、骨干教师离职与转岗率、公立基础学校生源流失至私立独立学校（Friskoler）比例。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 86)]]
+> - **结果指标** PISA 国际排名位次、全国标准化统考平均分、骨干教师离职与转岗率、公立基础学校生源流失至私立[[Independent Schools Initiative|独立学校]]（Friskoler）比例。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 86)]]
 
 > [!finding-cards] 效果与评价
 > - **政策合法性与公信力遭遇严重受挫** 改革未能在不增加投入的前提下有效提升学业水平，反而引发大批经验丰富的骨干教师辞职、学生转入私立学校（Friskoler），加剧了公立教育系统的离心倾向。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 86)]]
@@ -178,6 +181,6 @@ updated: 2026-11-15
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 以丹麦 2014 年教改为例批判技术理性与合法化危机防御机制的权威期刊[[Document|文献]]。
-> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 记录丹麦 2014 年教改引发的“解释社群”极化对立与教师劳动法争议。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 记录丹麦 2014 年教改引发的“[[Interpretation Community|解释社群]]”极化对立与教师劳动法争议。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 揭示丹麦 2014 年教改中三千个学习目标的细分及其引发的“学习化”异化。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 实证解构丹麦 2014 年公立学校改革核心提案的文献计量引文网络与证据利用模式，揭示实证证据服从于政治合法化诉求的工具主义本质（pp. 535–536, 542–544）。

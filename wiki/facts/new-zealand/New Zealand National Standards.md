@@ -9,9 +9,9 @@ subtype: policy
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "policy"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "新西兰教育部"
 tags:
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Formative Assessment]]"
   - "[[Visible Learning]]"
   - "[[Homework]]"
+  - "[[Standardized Tests]]"
   - "[[Strategic Compliance]]"
   - "[[Learning Gain]]"
   - "[[Reliability]]"
@@ -43,11 +44,12 @@ related_facts:
 related_arguments:
   - "[[Argument_Hattie_2010_NZJES]]"
   - "[[Argument_Grace_2010_NZJES]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
   - "[[Argument_Snook_2009_NZJES]]"
 confidence: high
 status: completed
 created: '2026-05-06'
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -94,7 +96,7 @@ updated: 2026-12-17
 
 > [!pathways] 实施路径
 > - **中央顶层下达** 教育部统一制定全国读写算成就图式，要求学校将学生划分至“低于、接近、达到、高于”四级标准。
-> - **学校校本研判** 教师依据日常[[Homework|作业]]、标准化测试及课堂表现形成综合教师判断（OTJ），但各校评定尺度缺乏严格校准。
+> - **学校校本研判** 教师依据日常[[Homework|作业]]、[[Standardized Tests|标准化测试]]及课堂表现形成综合教师判断（OTJ），但各校评定尺度缺乏严格校准。
 > - **阻抗与策略遵从** 众多学校董事会与教师工会发起抵制运动，部分学校采取[[Strategic Compliance|策略性遵从]]，仅提供最少合规数据以防范非官方学校排名的生成。[[Argument_Hattie_2010_NZJES|(Hattie, 2010, p. 92)]]
 
 ---

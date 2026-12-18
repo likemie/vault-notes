@@ -9,7 +9,7 @@ aliases:
 summary: "20世纪下半叶经验教学研究的统治性范式，将教师课堂可观察行为作为过程变量，将学生标准化测验成绩作为结果变量，通过统计相关与实验干预确立有效教学法则；它构成了《可见的学习》的底层认识论母体，因其对不可测育人维度的系统性排斥而饱受路灯效应批判。"
 type: theory
 theory_field: "instruction-pedagogy"
-theory_related_count: 44
+theory_related_count: 47
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
   - "[[Direct Instruction]]"
+  - "[[Standardized Tests]]"
   - "[[Effective Teaching]]"
   - "[[Time on Task]]"
   - "[[Construct]]"
@@ -39,9 +40,7 @@ related_concepts:
   - "[[Streetlight Effect]]"
   - "[[Socioeconomic Status]]"
   - "[[Teacher Effects]]"
-  - "[[Lesson Study]]"
   - "[[Achievement and Aptitude Tests]]"
-  - "[[Aura]]"
   - "[[Research Question]]"
   - "[[Operationalization]]"
   - "[[Teacher Questioning]]"
@@ -59,20 +58,25 @@ related_methods:
   - "[[Scale Development]]"
   - "[[Meta-meta-analysis]]"
   - "[[Covariate Adjustment]]"
+  - "[[Observation Method]]"
   - "[[Effect Size]]"
 related_persons:
+  - "[[Robert Slavin]]"
   - "[[Richard J. Shavelson]]"
   - "[[Olaf Köller]]"
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
 related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Terhart_2011_JCS]]"
+related_facts:
+  - "[[Success for All]]"
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-12-07
+updated: 2026-12-18
 ---
 
 ---
@@ -92,7 +96,7 @@ updated: 2026-12-07
 > - **提出者与原始文本** 纳撒尼尔·盖奇（Nathaniel Gage, 1963）在《教学研究手册》（*Handbook of Research on Teaching*）首版中系统确立该范式，随后由杰里·布罗菲（Jere Brophy）与托马斯·古德（Thomas Good, 1986）在第三版手册中全面总结为“过程-结果研究”（Process-Product Research）。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 20)]]
 > - **原初问题** 战后教育扩张背景下，政策制定者急切要求回答“究竟何为好教师”，传统基于教师学历或师德的定性评估无法提供稳定的因果证据。
 > - **理论资源与材料** 吸收弗兰德斯（Ned Flanders）互动分类系统等课堂系统观察编码技术，结合农业试验设计的[[Analysis of Variance|方差分析]]与[[Multiple Regression|多元回归]]统计模型。
-> - **形成路径** 研究者首先进入课堂高密度记录教师提问、表扬、[[Direct Instruction|直接讲授]]与练习监控频次（过程），随后对学生实施学期末标准化测验（结果），通过偏相关分析抽取出独立于学生智商与家庭背景的[[Effective Teaching|有效教学]]行为清单。
+> - **形成路径** 研究者首先进入课堂高密度记录教师提问、表扬、[[Direct Instruction|直接讲授]]与练习监控频次（过程），随后对学生实施学期末[[Standardized Tests|标准化测验]]（结果），通过偏相关分析抽取出独立于学生智商与家庭背景的[[Effective Teaching|有效教学]]行为清单。
 
 > [!dev-timeline] 理论版本与贡献
 > - **1960s–1970s — 范式确立与行为编码经典期** 盖奇等学者确立过程-结果范式，大量开展[[Classroom Observation|课堂观察]][[Scale Development|量表开发]]，确立任务投入时间（[[Time on Task]]）与直接教学（Direct Instruction）的基础法则。
@@ -117,7 +121,7 @@ updated: 2026-12-07
 > 教学效能取决于特定显性教学动作的组合与发生频率，通过大样本测量能够提炼出超越情境的有效教学普遍法则。过程-结果研究证实，教师在课堂中维持高任务专注度、提供清晰结构化讲解以及进行即时矫正反馈，与学生在标准化阅读和数学测验上的成绩增益存在稳定的正相关；现代教学研究元分析进一步表明，深层互动过程变量的解释力显著强于表层组织变量。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 20–21)]]; [[Argument_Koller_2014_WhatWorks|(Köller, 2014, p. 28)]]
 
 > [!example|notitle]
-> **示例** 在大规模小学数学课堂观察研究中，观察员使用编码表记录教师用于引导练习的时间占比（过程变量），学期末对比各班统考增值分（结果变量），以此确立练习反馈频次对数学运算能力的标准化[[Effect Size|效应量]]。在真实项目研发中，[[Success for All|人人成功]]项目也直接借鉴了 1970 至 1980 年代过程-结果相关与描述研究筛选出的关键教学变量，将其转化为可经严格实验评估的全校阅读方案（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 18]]）。
+> **示例** 在大规模小学数学课堂[[Observation Method|观察研究]]中，观察员使用编码表记录教师用于引导练习的时间占比（过程变量），学期末对比各班统考增值分（结果变量），以此确立练习反馈频次对数学运算能力的标准化[[Effect Size|效应量]]。在真实项目研发中，[[Success for All|人人成功]]项目也直接借鉴了 1970 至 1980 年代过程-结果相关与描述研究筛选出的关键教学变量，将其转化为可经严格实验评估的全校阅读方案（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 18]]）。
 
 ---
 

@@ -5,7 +5,7 @@ aliases:
 summary: "研究者在样本选择、变量处理、模型设定和案例排除等分析决策上的自由度累积效应，用于解释结果偏差和可重复性问题。"
 type: concept
 domain: "research-methodology"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[Independent Variable]]"
   - "[[Implementation Fidelity]]"
+  - "[[Standardized Tests]]"
   - "[[Publication Bias]]"
   - "[[Preregistration]]"
   - "[[Developer-Made Measures]]"
@@ -36,7 +37,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-02'
-updated: 2026-10-22
+updated: 2026-12-18
 ---
 
 > [!info] 定义
@@ -52,7 +53,7 @@ updated: 2026-10-22
 > 3. **案例排除** 如何处理离群值（outliers）和缺失数据
 > 4. **分析选择** 选择何种统计模型、是否包含交互项、如何处理聚类
 >
-> > 例：一个教育科技公司评估其数学项目时，可以（1）排除[[Implementation Fidelity\|实施忠实度]]低于 80% 的班级（样本选择），（2）使用公司自编的数学测试而非州标准化测试作为主要结果（变量选择），（3）将成绩异常的学生标记为"离群值"予以排除（案例排除），（4）在发现总体效应不显著后转向子组分析（分析选择）。每一种选择单独看都可能合理，但累积使用可大幅抬高最终报告的[[Effect Size\|效应量]]。
+> > 例：一个教育科技公司评估其数学项目时，可以（1）排除[[Implementation Fidelity\|实施忠实度]]低于 80% 的班级（样本选择），（2）使用公司自编的数学测试而非州[[Standardized Tests|标准化测试]]作为主要结果（变量选择），（3）将成绩异常的学生标记为"离群值"予以排除（案例排除），（4）在发现总体效应不显著后转向子组分析（分析选择）。每一种选择单独看都可能合理，但累积使用可大幅抬高最终报告的[[Effect Size\|效应量]]。
 
 
 > [!abstract] 心理学中的证据

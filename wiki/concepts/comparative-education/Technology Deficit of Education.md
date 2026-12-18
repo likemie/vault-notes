@@ -8,7 +8,7 @@ aliases:
 summary: "Niklas Luhmann 与 Karl-Eberhard Schorr (1979) 提出的概念，指教育因果链条在当下无法获得经验验证，从而形成结构性技术赤字，催生了对量化硬事实与政策中介的永续需求。"
 type: concept
 domain: "comparative-education"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[Paradigm]]"
   - "[[New Public Management]]"
+  - "[[Standardized Tests]]"
   - "[[Positivism]]"
   - "[[Open-Mindedness]]"
   - "[[Evidence-Based Teaching]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-12
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 ---
@@ -140,7 +141,7 @@ updated: 2026-12-17
 
 > [!dev-timeline] 概念演变
 > - **1979 — 系统论起源** [[Niklas Luhmann\|尼克拉斯·卢曼]]与卡尔-埃伯哈德·舍尔合著《教育系统的反思问题》（*Reflexionsprobleme im Erziehungssystem*），首次系统提出教育的技术赤字命题，奠定社会学系统论分析教育因果困境的理论[[Paradigm\|范式]]。
-> - **1990–2000年代 — 绩效治理与[[New Public Management\|新公共管理]]反思** 随着[[New Public Management\|新公共管理]]（New Public Management，NPM）在西方普及，教育学者引入该概念批判以标准化测验与指标问责模拟工业质量管理的虚幻性。
+> - **1990–2000年代 — 绩效治理与[[New Public Management\|新公共管理]]反思** 随着[[New Public Management\|新公共管理]]（New Public Management，NPM）在西方普及，教育学者引入该概念批判以[[Standardized Tests|标准化测验]]与指标问责模拟工业质量管理的虚幻性。
 > - **2024 — 全球教育[[Policy Brokerage\|政策中介]]生态分析** [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]] 将该概念与歧义性、公共争议性并列，作为剖析信息过载时代国际组织政策中介霸权兴起的底层生态支柱。
 
 ---

@@ -6,7 +6,7 @@ aliases:
 summary: "以学习者为中心的教学与学习模式，主张依据学生的先验知识、认知进度与兴趣需求动态定制学习目标、路径与步调；在当代教育治理与学习科学中深度融合智能导学系统（ITS）、自适应算法与形成性评价，元分析显示其对学业成就具有中等促进效应（d = 0.46），其实践成效高度取决于技术脚手架与教师即时反馈的有机结合。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 38
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -54,6 +54,7 @@ related_instruments:
 related_persons:
   - "[[John Hattie]]"
 related_facts:
+  - "[[DreamBox Learning]]"
   - "[[Every Student Succeeds Act]]"
 related_arguments:
   - "[[Argument_Unal_2026_JECR]]"
@@ -208,4 +209,4 @@ updated: 2026-12-18
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 结合澳大利亚冈斯基 2.0 改革与新西兰教学实践，论证个性化学习作为以个体成长替代传统年龄流水线交付的国家战略演进。
 > - [[Argument_Amos_2022_Springer|Amos (2022)]] — 从全球教育治理与[[Knowledge-Based Economization|知识经济化]]视角，剖析个性化学习修辞如何创造新型教育数据市场与商业技术生态。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 探讨技术融入如何通过增加个性化学习活动释放教师时间，从而赋能针对性个别化辅导。
-> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在 2010 年后美国教育技术数学干预分级中，将采用自适应个性化学习设计的 Carnegie Learning（$d = .03$）与 DreamBox Learning（$d = .11$）归为 [[Every Student Succeeds Act|ESSA]] 强证据项目路径之一。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在 2010 年后美国教育技术数学干预分级中，将采用自适应个性化学习设计的 Carnegie Learning（$d = .03$）与 [[DreamBox Learning]]（$d = .11$）归为 [[Every Student Succeeds Act|ESSA]] 强证据项目路径之一。

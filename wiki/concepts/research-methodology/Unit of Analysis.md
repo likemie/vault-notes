@@ -13,7 +13,7 @@ aliases:
 summary: "研究设计、质性编码与内容分析中确定数据切片与分类基本边界的核心概念，涵盖抽样单位、记录单位与语境单位三层体系，量化证据综合中底层独立原始研究与高阶汇聚元分析层级的对齐，以及宏观比较研究中从19世纪以校为中心的孤立办学考察向萨德勒民族国家整体教育体系、世界体系整体、超国家度量网络与流动空间多标度结构位置的历史演进"
 type: concept
 domain: "research-methodology"
-related_count: 124
+related_count: 125
 related_level: 12
 related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
@@ -61,6 +61,7 @@ related_concepts:
   - "[[Scale in Higher Education]]"
   - "[[Epistemology]]"
   - "[[Meaningful Human Control]]"
+  - "[[Standardized Tests]]"
   - "[[Commensuration]]"
   - "[[Research Question]]"
   - "[[The Nation-State as the Unit of Comparison]]"
@@ -156,7 +157,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-08
-updated: 2026-12-16
+updated: 2026-12-18
 ---
 
 ---
@@ -406,7 +407,7 @@ updated: 2026-12-16
 > > 争论宏观比较教育的分析单位应当坚守富含历史文化个殊性的民族国家学制容器，还是拥抱由跨国测评构建的去情境化度量空间。
 > >
 > > - **文化主义与历史制度取向（[[Argument_Mitter_2009_Europe|Mitter, 2009]]）** 强调教育制度深嵌于国家政治主权与文化传统，分析单位必须保持对国别历史脉络与制度[[Heterogeneity|异质性]]的[[Rich and Thick Description|深描]]，反对将国家粗暴降格为均质测评点。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 87, 94)]]
-> > - **国际测评与经济主义治理取向（[[OECD]]/[[PISA]]）** 将学生个体标准化测试表现与技能指标作为可跨国直接[[Commensuration|通约]]的基本分析单位，追求指标跨国等值与通用政策推论。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 95–96)]]
+> > - **国际测评与经济主义治理取向（[[OECD]]/[[PISA]]）** 将学生个体[[Standardized Tests|标准化测试]]表现与技能指标作为可跨国直接[[Commensuration|通约]]的基本分析单位，追求指标跨国等值与通用政策推论。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 95–96)]]
 >
 > > [!axis] 原子化离散切分 vs 整体性语境保留
 > > 争文章本分析单位究竟应当尽量细切以追求编码精度，还是保持较大篇幅以维护经验叙事的完整感。
