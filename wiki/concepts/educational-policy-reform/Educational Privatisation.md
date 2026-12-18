@@ -202,6 +202,7 @@ updated: 2026-12-18
 > - **1993 年 — 市场化作为阶级策略确立** [[Stephen Ball|斯蒂芬·鲍尔]]发表经典论著，确立教育市场化与私有化是主权国家推行阶级再生产策略的政治社会学定性。
 > - **2007–2008 年 — 内生与[[Exogenous Privatisation|外生私有化]]双维框架提出** 鲍尔与尤德尔在为[[International Education|国际教育]]组织（[[Education International]]）撰写的报告中，正式界定“在公立体系内部（in）”与“针对公立体系（of）”的私有化形态分类。
 > - **2016 年 — 政策制定权私有化与双层法人实证深化** [[John O'Neill|约翰·奥尼尔]]等（[[Argument_ONeill_2016_Report|O'Neill et al., 2016]]）以新西兰为个案，揭示[[Charter Schools|特许学校]]推行过程中跨界非正式精英网络如何实现国家教育立法议程的隐性私有化与双层企业避税。
+> - **2018 年 — 美国高利害问责制催化公立学校私有化与特许扩张** [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] 指出，美国[[No Child Left Behind Act 2001|《不让一个孩子掉队法案》（No Child Left Behind Act, NCLB）]]以年度充分进展（Adequate Yearly Progress, AYP）不达标为由强制关闭公立学校并推行择校条款，叠加奥巴马政府与特朗普政府对特许学校及教育券的延续推动，成为美国加速削弱公立学校体系并推进教育私有化的重要机制（pp. 38–39）。
 > - **2020 年 — 新西兰中小学私营饱和的历史轨迹** [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] 梳理 1989 年前至 2017 年后四个时期，揭示长期结构因素与地震、金融危机、师资短缺等短期契机如何促成新西兰公立中小学的私营饱和与[[Path Dependence|路径依赖]]。
 > - **2022 年 — 高等教育跨国市场永久企业化理论整合** [[Fazal Rizvi|法扎尔·里兹维]]（[[Argument_Rizvi_2022_Springer|Rizvi, 2022]]）系统阐述留学生学费吸纳与公立大学永久企业化的双向依赖机制。
 > - **2023 年 — 教育[[Data Infrastructure|数据基础设施]]与跨国商业问责嵌合** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 结合塞勒（Sellar, 2019）与霍根、汤普森（Hogan & Thompson, 2021）指出，公立学校数据基础设施正与跨国高教招生代理机构、高校排名商业分析公司、商超应试练习册以及低龄私人补习业深度绑定，使商业营利逻辑经由公私合作机制制度化嵌入公立学校与家庭日常（pp. 2, 6, 12）。
@@ -263,3 +264,4 @@ updated: 2026-12-18
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 揭示北欧福利国家公立高中[[Education Export|教育出口]]中的内生与外生私有化机制，实证剖析市镇离岸公司与私营教育科技中介如何将公立教育资产转化为商业创收工具。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Sellar（2019）与 Hogan and Thompson（2021），剖析商业排名机构、国际招生中介、商超应试练习册与校外补习产业如何嵌入公立教育数据基础设施与日常问责（pp. 2, 6, 12）。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 剖析政府资助私立[[International Baccalaureate|国际文凭]]与剑桥课程嵌入公立学校的两类[[Transnational Accreditation|跨国认证]]合作，揭示印尼试点计划因商业化与不平等被裁定违宪（pp. 595–605）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 分析美国《不让一个孩子掉队法案》（NCLB）以问责不达标为由强制关闭公立学校并结合择校条款，如何直接助推[[Charter Schools|特许学校]]扩张、公立体系削弱与教育券议程（pp. 38–39）。
