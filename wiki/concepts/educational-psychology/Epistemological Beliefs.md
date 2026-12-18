@@ -3,7 +3,7 @@ title: Epistemological Beliefs
 summary: "关于个体对知识本质及认知过程的假设与信念。该研究领域经历了从早期一维发展阶段模型，到 Schommer 多维独立量表，再到被重构为“认识论理论”核心四维度，以及近期被拆分为本体论与认识论认知（EOC）的演变过程。"
 type: concept
 domain: "educational-psychology"
-related_count: 50
+related_count: 52
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -34,6 +34,8 @@ related_concepts:
   - "[[Source of Knowledge]]"
   - "[[Justification for Knowing]]"
   - "[[Domain Specificity]]"
+  - "[[Typicality]]"
+  - "[[Instructional Design]]"
   - "[[Epistemic Cognition]]"
   - "[[Interaction Effect]]"
   - "[[Inquiry-Based Learning]]"
@@ -70,7 +72,7 @@ related_arguments:
   - "[[Argument_Lodewyk_2007_EducPsych]]"
 status: active
 created: 2026-08-13
-updated: 2026-11-15
+updated: 2026-12-19
 ---
 
 ---
@@ -142,12 +144,12 @@ updated: 2026-11-15
 > **维度整合与[[Domain Specificity\|领域特殊性]]** 探讨如何将多维独立信念重新整合为发展阶段，并在不同学科之间体现出差异。
 
 > [!claim] [[Argument_Greene_2010_JEP\|Greene et al. (2010)]]
-> **多维阶段融合模型与领域特殊性** Greene et al. 提出整合性的[[Epistemic and Ontological Cognition\|认识论与本体论认知]]（[[Epistemic and Ontological Cognition\|EOC]]）模型，认为“[[Simplicity of Knowledge\|知识的简单性]]与确定性”属于[[Ontology\|本体论]]层面的分类，而“辩护方式”属于认识论层面。同时，借助量化的多维度测量与[[Factor Mixture Modeling\|因子混合模型]]聚类，可以识别出个体的特定信念组合档案，从而映射出其所处的发展阶段（现实主义者、教条主义者、怀疑论者、理性主义者）。研究还证实，认识论发展并不绝对领域一般性，个体在劣构领域（如历史）中的认知往往先于良构领域（如数学）发展。[[Argument_Greene_2010_JEP\|(Greene et al., 2010, pp. 245-247)]]
+> **多维阶段融合模型与领域[[Typicality|特殊性]]** Greene et al. 提出整合性的[[Epistemic and Ontological Cognition\|认识论与本体论认知]]（[[Epistemic and Ontological Cognition\|EOC]]）模型，认为“[[Simplicity of Knowledge\|知识的简单性]]与确定性”属于[[Ontology\|本体论]]层面的分类，而“辩护方式”属于认识论层面。同时，借助量化的多维度测量与[[Factor Mixture Modeling\|因子混合模型]]聚类，可以识别出个体的特定信念组合档案，从而映射出其所处的发展阶段（现实主义者、教条主义者、怀疑论者、理性主义者）。研究还证实，认识论发展并不绝对领域一般性，个体在劣构领域（如历史）中的认知往往先于良构领域（如数学）发展。[[Argument_Greene_2010_JEP\|(Greene et al., 2010, pp. 245-247)]]
 
 ---
 
 > [!concept-proposition] 命题四｜聚焦知识本质与确证机制的现代认识论干预显著优于宽泛的学习特质信念
-> **理论模型指导干预的因果分野** 探讨指导教学设计的[[Epistemological Theories\|认识论理论]]框架如何实质调节对学业成就的促进成效。
+> **理论模型指导干预的因果分野** 探讨指导[[Instructional Design|教学设计]]的[[Epistemological Theories\|认识论理论]]框架如何实质调节对学业成就的促进成效。
 
 > [!claim] Cartiff, B. M.
 > **[[Construct\|构念]]纯化与理论模型干预效能分野** 在[[Epistemic Cognition\|认识论认知]]干预的一阶[[Meta-analysis\|元分析]]中，基于不同理论模型的干预方案在学业产出上存在显著分野。以 [[Argument_Hofer_1997_RER\|Hofer and Pintrich (1997)]] 多维信念模型（$d = 0.625$）以及 Kuhn / Barzilai 发展协调模型（$d = 0.633$）为指导的教学干预，能够带来中等至大程度的稳健学业增益；相反，基于 Schommer (1990) 宽泛认知信念模型（混入了固定能力、快速学习等非认识论特质）的干预方案，平均[[Effect Size\|效应量]]仅为 $d = 0.185$（未达[[Statistical Significance\|统计显著性]]）。这一因果证据从实践干预维度有力确证了 Hofer 和 Pintrich 的理论主张：只有将认识论信念严格聚焦于“知识的本质”与“辩护来源”（而非泛化的学习意志力或智力特质），教学干预才能精准激活学生的深度证据检验与论证推理能力。[[Argument_Cartiff_2021_JEP\|(Cartiff et al., 2021, pp. 486, 492)]]

@@ -11,7 +11,7 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit10"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit10"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 56
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -83,6 +83,7 @@ related_facts:
   - "[[AlphaFold]]"
   - "[[Critical Assessment of Structure Prediction]]"
   - "[[Reproducibility Project Psychology]]"
+  - "[[Food and Drug Administration]]"
   - "[[ClinicalTrials.gov]]"
   - "[[Bell Labs]]"
   - "[[Howard Hughes Medical Institute]]"
@@ -96,7 +97,7 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-31"
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 ---
@@ -144,7 +145,7 @@ updated: 2026-12-12
 > | **生物医学文献知识网络** | 1983 年至 2008 年间发表于全球生物医学核心期刊的数百万篇论著摘要，提取数万种化学分子实体及其共现关联。 |
 > | **CASP13 蛋白质评估样本** | 2018 年国际蛋白质结构预测评估竞赛提供的 90 个具有实验验证标准结构的目标蛋白质链。 |
 > | **学术重复性实验基准队列** | 心理学可重复性项目（[[Research-Practice Partnership\|RPP]]）严谨完成的 100 项经典实验复现数据，以及 249 项用于模型样本外泛化验证的跨学科实证研究。 |
-> | **转化医学研发时间线样本** | 过去 25 年间美国食品药品监督管理局（Food and Drug Administration, FDA）批准的最具变革性新药全样本，追踪其底层基础科学发现至最终获批的历史时间跨度。 |
+> | **转化医学研发时间线样本** | 过去 25 年间[[Food and Drug Administration\|美国食品药品监督管理局]]（Food and Drug Administration, FDA）批准的最具变革性新药全样本，追踪其底层基础科学发现至最终获批的历史时间跨度。 |
 
 ---
 

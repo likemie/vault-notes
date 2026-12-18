@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 66
+fact_related_count: 67
 fact_related_level: 6
 fact_related_stars: "💎💎"
 fact_related_color: "#fecdd3"
@@ -79,6 +79,7 @@ related_facts:
   - "[[Accelerating Medicines Partnership]]"
   - "[[MEDLINE]]"
   - "[[Protein Data Bank]]"
+  - "[[Food and Drug Administration]]"
   - "[[DARPA]]"
   - "[[Howard Hughes Medical Institute]]"
   - "[[NIH R01 Grant]]"
@@ -100,7 +101,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-19
+updated: 2026-12-19
 ---
 
 ---
@@ -156,7 +157,7 @@ updated: 2026-11-19
 > *Stokes argued that scientific efforts were best carried out in what he termed 'Pasteur's Quadrant,' where researchers are motivated simultaneously by expanding understanding and increasing applied capabilities.*
 
 > [!citation-card] [[Mariana Mazzucato|马祖卡托]]论 NIH 对新药突破的决定性公共贡献
-> NIH 每年向生物医学研发注入超过 300 亿美元的公共资金。实证研究表明，食品药品监督管理局（FDA）批准的绝大多数极具临床价值的“新分子实体”（NMEs），其底层科学突破与研发高风险阶段均由 NIH 资金全额或实质性承担，证明公共部门是真正的[[Market Shaping and Creating|市场创造]]者而非被动补贴者。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, p. 809)]]
+> NIH 每年向生物医学研发注入超过 300 亿美元的公共资金。实证研究表明，[[Food and Drug Administration|食品药品监督管理局]]（FDA）批准的绝大多数极具临床价值的“新分子实体”（NMEs），其底层科学突破与研发高风险阶段均由 NIH 资金全额或实质性承担，证明公共部门是真正的[[Market Shaping and Creating|市场创造]]者而非被动补贴者。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, p. 809)]]
 >
 > *The US National Institutes of Health (NIH) invests over \$30 billion a year in biomedical research... Around 75% of the most innovative new molecular entities approved by the FDA trace their primary high-risk research directly to public NIH funding.*
 

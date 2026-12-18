@@ -7,10 +7,10 @@ aliases:
 summary: "高中毕业学分提前完成且大学筛选考试缺少课程激励时，十二年级学生在等待升学期间出现的智识投入下降，揭示招生筛选与高年级课程挑战之间的制度断裂。"
 type: concept
 domain: "educational-psychology"
-related_count: 7
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - region/us
   - level/k12
@@ -27,13 +27,16 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[SAT]]"
+  - "[[Zhongkao]]"
+  - "[[College Board]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
 confidence: medium
 status: draft
 created: 2026-09-03
-updated: 2026-10-22
+updated: 2026-12-19
 ---
 
 ---
@@ -48,7 +51,7 @@ updated: 2026-10-22
 
 > [!feature] 滑坡形成的四个环节
 > - **毕业要求提前完成** 学生可能在十二年级开始前已经修满高中毕业所需学分。
-> - **筛选考试缺少可教内容** 学术能力测验（Scholastic [[Achievement and Aptitude Tests\|aptitude test]]，SAT）声称测量长期形成的能力，不鼓励学生相信短期课程或突击复习可以明显改善表现。
+> - **筛选考试缺少可教内容** 学术能力测验（Scholastic [[Achievement and Aptitude Tests\|aptitude test]]，[[SAT]]）声称测量长期形成的能力，不鼓励学生相信短期课程或突击复习可以明显改善表现。
 > - **升学决定与课程脱节** SAT 主要筛选谁可以进入大学，不能规定十一、十二年级应学习什么，也不能单独刺激更高的已达学术水平。
 > - **等待期缺少挑战** 学生仍需留校等待大学开始，却缺少高风险、连贯并能产生大学回报的毕业阶段任务。[[Argument_Peterson_1987_OpenCourt_Ch06\|Peterson (1987, Ch. 6, pp. 135–136)]]
 
@@ -79,7 +82,7 @@ updated: 2026-10-22
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果 | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Peterson_1987_OpenCourt_Ch06\|Peterson (1987, Ch. 6, pp. 135–136)]] | 1950—1970 年美国高中考试环境 | 历史组织记录 | College Board 考试覆盖与 AP 参与 | 1950 年考试覆盖不超过高中毕业生 5%，1960 年约为此前四倍；1970 年约 55,000 人参加 AP 三小时考试 | — | 这些数字说明外部考试扩大，不测量十二年级滑坡发生率或变化 |
+> | [[Argument_Peterson_1987_OpenCourt_Ch06\|Peterson (1987, Ch. 6, pp. 135–136)]] | 1950—1970 年美国高[[Zhongkao\|中考]]试环境 | 历史组织记录 | [[College Board]] 考试覆盖与 AP 参与 | 1950 年考试覆盖不超过高中毕业生 5%，1960 年约为此前四倍；1970 年约 55,000 人参加 AP 三小时考试 | — | 这些数字说明外部考试扩大，不测量十二年级滑坡发生率或变化 |
 > | [[Argument_Peterson_1987_OpenCourt_Ch06\|Peterson (1987, Ch. 6, p. 139)]] | 1982 年北美高级课程 | 历史组织记录 | AP 与 IB 参与规模 | 近 142,000 人参加一门或多门 AP 考试，1,449 人进入两年制 IB 项目 | — | 项目规模不能比较两类课程缓解学习松弛的效果 |
 
 > [!warning] 解释边界

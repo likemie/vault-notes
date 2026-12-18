@@ -7,7 +7,7 @@ title: "Argument_Hattie_Hamilton_2018_Corwin"
 argument_key: "Argument_Hattie_Hamilton_2018_Corwin"
 argument_display_title: "Education cargo cults must die"
 argument_kind: "report"
-argument_related_count: 62
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -85,6 +85,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Graham Nuthall]]"
+  - "[[Marcel Mauss]]"
   - "[[Daniel Kahneman]]"
   - "[[Herbert A. Simon]]"
   - "[[Gene Glass]]"
@@ -96,15 +97,17 @@ related_facts:
   - "[[PISA]]"
   - "[[Ofsted]]"
   - "[[Civil Service Examination]]"
+  - "[[SAT]]"
   - "[[Visible Learning Branding and Global Influences]]"
   - "[[Schulen im Team]]"
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hattie_2016_npjSL]]"
 sources:
   - "[[sources/Hattie_Hamilton_2018_Corwin/Hattie_Hamilton_2018_Corwin|Hattie_Hamilton_2018_Corwin]]"
 part_of:
 status: active
 created: 2026-12-08
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 ---
@@ -172,7 +175,7 @@ updated: 2026-12-12
 > [!evidence-grid] 全球教育预算结构与投入产出脱钩（pp. 12–14）
 > - **宏观支出规模** 根据[[World Bank|世界银行]]（World Bank, 2017）数据，全球生产总值（Gross World Product, GWP）超过 75 万亿美元；按[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（UNESCO Institute for Statistics, 2013）统计，全球约 4.7% 的 GWP（每年约 3.5 万亿美元）投入教育，总额超过俄罗斯与印度两国（合计 14 亿人口）的经济活动总和。
 > - **96% 刚性与 4% 弹性划分** 按 G20 国家公共教育预算分类拆解后，96% 属于在政治与制度上极难短期调整的固定及经常性支出，真正可供学校与决策者灵活配置的仅有占比约 4%（每年约 1,400 亿美元，超过卢森堡与阿曼两国国内生产总值（Gross Domestic Product, GDP）之和）的课堂教育产品采购与在职教师专业学习预算。
-> - **投入总额与成绩脱钩** 经购买力平价（Purchasing Power Parity, PPP）调整后，各国教育总投入与[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）成绩之间并无必然正相关，决定成效的关键在于资金的具体投向（p. 14, 脚注 3）。
+> - **投入总额与成绩脱钩** 经购买力平价（Purchasing Power Parity, PPP）调整后，各国教育总投入与[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）成绩之间并无必然正相关，决定成效的关键在于资金的具体投向（p. 14）。
 
 > [!ref-table]- 全球教育支出构成估算（基于 G20 公共教育预算分类，p. 13）
 > | 序号 | 支出领域 | 估算占比* | 估算全球年均总额（取整） | 预算属性 |
@@ -209,7 +212,7 @@ updated: 2026-12-12
 
 > [!tension] 传统理性人假定 vs 行为经济学[[Bounded Rationality|有限理性]]（p. 19）
 > - **传统经济学完全理性假定（蓝方）** 假定人类是完全理性的计算者，能够逐项审慎权衡每种行动方案的正负收益并据此作出最优决策。
-> - **行为经济学实证发现（红方）** 1970 至 1980 年代，阿莫斯·特沃斯基（Amos Tversky）、[[Daniel Kahneman|丹尼尔·卡尼曼]]（Daniel Kahneman）、[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）、理查德·塞勒（Richard Thaler）与卡斯·桑斯坦（Cass Sunstein）等学者推翻了该假定，指出只有受过专门训练的经济学家才接近理性计算模式，绝大多数人在信息有限时即时决策，并在事后通过认知失调合理化错误选择。
+> - **行为经济学实证发现（红方）** 1970 至 1980 年代，阿[[Marcel Mauss|莫斯]]·特沃斯基（Amos Tversky）、[[Daniel Kahneman|丹尼尔·卡尼曼]]（Daniel Kahneman）、[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）、理查德·塞勒（Richard Thaler）与卡斯·桑斯坦（Cass Sunstein）等学者推翻了该假定，指出只有受过专门训练的经济学家才接近理性计算模式，绝大多数人在信息有限时即时决策，并在事后通过认知失调合理化错误选择。
 
 > [!sub-claim] 2. 15 类偏误会扭曲教育采购、培训评价与项目止损
 
@@ -277,7 +280,7 @@ updated: 2026-12-12
 > [!sub-claim] 3. 一次性统考只能粗略指路，改进教学要靠全程追踪与形成性评价
 
 > [!case] 历史与当代案例：高利害测评作为成人礼与选拔制度（pp. 37–39）
-> 高利害测试长期充当跨入成人世界的仪式：澳大利亚原住民男孩需独自在荒野生存长达六个月，部分非洲部落要求猎狮，部分南美社群要求耐受包括摄入神经毒素在内的极高痛阈值；公元 605 年中国创立[[Civil Service Examination|科举制度]]以替代世袭任命，考生在独立隔间内连续应试数日、夜晚以写字板为床（Fukuyama, 2011）。当代学术能力评估测试（Scholastic Assessment Test, SAT）、英国普通教育高级证书（General Certificate of Education Advanced Level, A-Level）与[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）虽去除了物理生命风险，仍承担向高校与雇主传递学科胜任力信号的职能，但难以精确测度学习能力、好奇心、归属感与外部支持等[[Adjustment to College|大学适应]]要素（p. 37）。
+> 高利害测试长期充当跨入成人世界的仪式：澳大利亚原住民男孩需独自在荒野生存长达六个月，部分非洲部落要求猎狮，部分南美社群要求耐受包括摄入神经毒素在内的极高痛阈值；公元 605 年中国创立[[Civil Service Examination|科举制度]]以替代世袭任命，考生在独立隔间内连续应试数日、夜晚以写字板为床（Fukuyama, 2011）。当代学术能力评估测试（[[SAT|Scholastic Assessment Test]], SAT）、英国普通教育高级证书（General Certificate of Education Advanced Level, A-Level）与[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）虽去除了物理生命风险，仍承担向高校与雇主传递学科胜任力信号的职能，但难以精确测度学习能力、好奇心、归属感与外部支持等[[Adjustment to College|大学适应]]要素（p. 37）。
 
 > [!critique-method] 高利害统考作为教学与产品评价代理的三重推断断裂（pp. 38–39）
 > - **[[Unit of Analysis|分析单位]]错置** 校内教师间的学业变异往往远大于校际变异（McGaw, 2008），以学校为单位的排名与归因难以反映真实教学差异。
@@ -324,7 +327,7 @@ updated: 2026-12-12
 
 > [!pathways] 破解实践者信息困境与拓展证据边界的路径（pp. 49–50, 52）
 > - **打破付费墙与行文壁垒** 一线教师、校长与政策制定者日常工作负荷繁重，最核心的研究往往锁在付费墙后且行文晦涩，免费公开文献又常带有说服同行的特定议程，迫使实践者在压力下退回直觉与认知偏误（p. 50）。
-> - **拓展非认知结果维度的元分析** 现有元分析主要汇总学业[[Achievement and Aptitude Tests|成就测验]]结果，尚未充分覆盖动机、情绪（提及德国团队未发表综合）、[[Learning Strategies|学习策略]]（Hattie & Donoghue, 2016）、身心健康与返校意愿等多元结果。
+> - **拓展非认知结果维度的元分析** 现有元分析主要汇总学业[[Achievement and Aptitude Tests|成就测验]]结果，尚未充分覆盖动机、情绪（提及德国团队未发表综合）、[[Learning Strategies|学习策略]]（[[Argument_Hattie_2016_npjSL|Hattie & Donoghue, 2016]]）、身心健康与返校意愿等多元结果。
 > - **持续开放可及证据与校本转化** Visible Learning 全球网络与 [[Visible Learning Branding and Global Influences|Visible Learningplus]] 校本专业学习模式致力于持续开放可及证据，帮助实践者聚焦对学生产生何种影响、哪些学生受益以及影响是否匹配投入这一核心追问（pp. 49, 52）。
 
 > [!case] 隐喻结语：塔纳岛菲利普亲王运动与影响证据崇拜（p. 53）

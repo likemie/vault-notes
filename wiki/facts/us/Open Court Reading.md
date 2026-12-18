@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 42
+fact_related_count: 43
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Chain of Evidence]]"
   - "[[Deprofessionalisation]]"
   - "[[Technical Rationality]]"
+  - "[[Science of Reading]]"
   - "[[Epoché]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Internal Validity]]"
@@ -78,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
@@ -151,7 +152,7 @@ updated: 2026-12-07
 > > [!axis] 商业垄断寻租与[[Deprofessionalisation|教师去专业化]]之争（次政府与[[Technical Rationality|技术理性]]批判）
 > > [[Argument_Edmondson_2005_EPAA\|Edmondson (2005, pp. 6, 8–9)]] 结合[[Critical Theory|批判理论]]与[[Subgovernment Theory\|次政府理论]]，剖析了 OCR 扩张背后深刻的政治经济学寻租与教育去专业化危机：
 > >
-> > - **教育服务于儿童还是服务于企业财报？** 正如 Steven Strauss (2001) 在《国家》（*The Nation*）杂志上尖锐质问：“联邦阅读政策的目标究竟是教孩子们学会阅读，还是为了让麦格劳-希尔（McGraw-Hill）大发横财？”联邦通过排他性地界定 SBRR，实质上利用国库公共财政为 [[Sponsored Research Agreement|SRA]]/McGraw-Hill 锁定了数十亿美元的垄断性教材市场。
+> > - **教育服务于儿童还是服务于企业财报？** 正如 Steven Strauss (2001) 在《国家》（*The Nation*）杂志上尖锐质问：“联邦阅读政策的目标究竟是教孩子们学会阅读，还是为了让麦格劳-希尔（McGraw-Hill）大发横财？”联邦通过排他性地界定 [[Science of Reading|SBRR]]，实质上利用国库公共财政为 [[Sponsored Research Agreement|SRA]]/McGraw-Hill 锁定了数十亿美元的垄断性教材市场。
 > > - **次政府利益铁三角运作** 国会委员会领导人、联邦科研主管与商业教科书巨头的高管及幕僚（如罗伯特·斯威特）通过旋转门与封闭磋商，将商业课程直接包装为“国家科学共识”，剥夺了地方学区与一线教育者的多元课程选择权。
 > > - **技术理性对[[Teacher Professional Agency|教师能动性]]的剥夺** OCR 强制推行的脚本化教学体现了极端工具化的[[Technical Rationality\|技术理性]]。教师被降格为流水线上的技术操作员，其情境反思、教学智慧与专业能动性被彻底[[Epoché|悬置]]与剥夺，造成了广泛的教师职业倦怠与抵抗。
 

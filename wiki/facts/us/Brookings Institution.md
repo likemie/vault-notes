@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 26
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -28,6 +28,7 @@ tags:
   - evidence-based-policy
 related_concepts:
   - "[[Document]]"
+  - "[[Regression to the Mean]]"
   - "[[Variable]]"
   - "[[Demand-side Innovation Policy]]"
   - "[[Market Shaping and Creating]]"
@@ -52,6 +53,7 @@ related_persons:
   - "[[Grover Whitehurst]]"
   - "[[William H. Schmidt]]"
 related_facts:
+  - "[[Center on Education Policy]]"
   - "[[Common Core State Standards]]"
   - "[[Institute of Education Sciences]]"
   - "[[National Assessment of Educational Progress]]"
@@ -62,13 +64,13 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-11-02
+updated: 2026-12-19
 ---
 
 ---
 
 > [!claim] 核心定位
-> 布鲁金斯学会（Brookings Institution）是美国历史最悠久、公信力最高的无党派百年独立跨学科公共政策研究机构之一，在公共治理与经济社会学界被公认为“美国现代智库之母”。该机构秉持“独立、质量与影响力”的学术准则，其研究横跨宏观经济、产业政策、科技扩散与国内治理等诸多领域：在战后科技与产业经济学界，布鲁金斯学会出版了[[John E. Tilton|约翰·E·蒂尔顿]]（John E. Tilton, 1971）关于半导体技术国际扩散与市场结构演变的里程碑专著，为理解需求侧政府采购重塑高科技产业竞争格局提供了奠基性实证支撑；旗下布朗教育政策中心（Brown Center on Education Policy）长期以设计严密的大样本计量经济学评估与全国学业数据分析见长，在[[Common Core State Standards|共同核心州立标准]]（Common Core State Standards, CCSS）运动中汇聚了最具影响力的“学术怀疑派”阵营，以严苛的实证检验对国家标准的提分神话提出了震撼性的科学质疑。[[Argument_Schnee_1978_RP|(Schnee, 1978, p. 8)]]; [[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 20–22)]]
+> 布鲁金斯学会（Brookings Institution）是美国历史最悠久、公信力最高的无党派百年独立跨学科公共政策研究机构之一，在公共治理与经济社会学界被公认为“美国现代智库之母”。该机构秉持“独立、质量与影响力”的学术准则，其研究横跨宏观经济、产业政策、科技扩散与国内治理等诸多领域：在战后科技与产业经济学界，布鲁金斯学会出版了[[John E. Tilton|约翰·E·蒂尔顿]]（John E. Tilton, 1971）关于半导体技术国际扩散与市场结构演变的里程碑专著，为理解需求侧政府采购重塑高科技产业竞争格局提供了奠基性实证支撑；旗下布朗[[Center on Education Policy|教育政策中心]]（Brown Center on Education Policy）长期以设计严密的大样本计量经济学评估与全国学业数据分析见长，在[[Common Core State Standards|共同核心州立标准]]（Common Core State Standards, CCSS）运动中汇聚了最具影响力的“学术怀疑派”阵营，以严苛的实证检验对国家标准的提分神话提出了震撼性的科学质疑。[[Argument_Schnee_1978_RP|(Schnee, 1978, p. 8)]]; [[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 20–22)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 创立于 1916 年（最初为政府研究所），由商人兼慈善家罗伯特·S·布鲁金斯（Robert S. Brookings）资助发起，旨在通过科学的实证调查与无党派分析改善政府决策效能。
@@ -92,7 +94,7 @@ updated: 2026-11-02
 > - **布朗教育政策中心管理层** 由资深计量测量学者担任主任，学者享有充分的研究自主权，以敢于对两党主流政策共识唱反调著称。
 
 > [!pathways] 业务运行机制
-> - **全美长期趋势计量建模** 依托全美各州长达数十年的统考面板数据与[[National Assessment of Educational Progress|全国教育进展评估]]（[[National Assessment of Educational Progress|NAEP]]）数据库，构建多维统计回归模型，严格控制家庭贫困率与人口学[[Variable|变量]]以检验因果真实性。
+> - **全美长期趋势计量建模** 依托全美各州长达数十年的统考面板数据与[[National Assessment of Educational Progress|全国教育进展评估]]（[[National Assessment of Educational Progress|NAEP]]）数据库，构建多维[[Regression to the Mean|统计回归]]模型，严格控制家庭贫困率与人口学[[Variable|变量]]以检验因果真实性。
 > - **旗舰年度报告与学术专著出版** 定期出版高影响力的实证研究专著（如高科技产业扩散、联邦研发绩效评估等）与每年春季公开发布的《布朗教育报告》，以犀利的实证数据直接冲击华盛顿决策圈。
 > - **匿名高层决策[[In-depth Interview|深度访谈]]反馈** 在重大学术争议中积极参与政策学术审议，接受政策[[Process Tracing|过程追踪]]学者的深度访谈以还原争论内幕。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 20)]]
 

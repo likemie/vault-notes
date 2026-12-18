@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -49,13 +49,14 @@ related_facts:
   - "[[Institute of Education Sciences]]"
   - "[[Success for All]]"
   - "[[Every Student Succeeds Act]]"
+  - "[[SAT]]"
   - "[[Sound Partners]]"
 related_arguments:
   - "[[Argument_Slavin_2019_EducPsychol]]"
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-12-08
 ---
 
 > [!finding-cards] 核心实证结论
-> - **显著的全国标准化阅读[[Effect Size\|效应量]]** 在大规模多校整群[[Randomised Controlled Trials\|随机对照试验]]中，接受 ECRI 干预的学校在全美独立标准化阅读测试（如 DIBELS 流畅度测验、SAT-10）上取得了平均 $+0.22$ 的显著因果效应量，达 [[Every Student Succeeds Act\|ESSA]] 强[[Evidence Standards\|证据标准]]。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
+> - **显著的全国标准化阅读[[Effect Size\|效应量]]** 在大规模多校整群[[Randomised Controlled Trials\|随机对照试验]]中，接受 ECRI 干预的学校在全美独立标准化阅读测试（如 DIBELS 流畅度测验、[[SAT]]-10）上取得了平均 $+0.22$ 的显著因果效应量，达 [[Every Student Succeeds Act\|ESSA]] 强[[Evidence Standards\|证据标准]]。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 > - **对处于阅读困难边缘儿童的超常保护力** [[Heterogeneity\|异质性]]分析显示，ECRI 对入组时处于全班后 20% 的高危弱势儿童成效最为显著，其语音分割与无意义假词[[Decodification\|解码]]能力大幅追平同龄常模。
 > - **极低的教材重置成本与高可行性** 由于不需要学区推翻已采购的数百万美元核心教材，各学区引入 ECRI 的组织阻力极小，显著化解了[[Evidence-Based Teaching|循证教学]]改革与地方采购政治之间的矛盾。
 

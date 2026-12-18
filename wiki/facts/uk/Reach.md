@@ -11,9 +11,9 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2013–至今"
 initiator_organization: "Education Endowment Foundation"
@@ -32,7 +32,9 @@ related_concepts:
   - "[[Implementation Fidelity]]"
   - "[[Evidence Standards]]"
   - "[[Teaching Assistant]]"
+  - "[[Professional Support Staff]]"
   - "[[Academic Achievement]]"
+  - "[[Teacher Qualifications]]"
   - "[[Grade Retention]]"
   - "[[Construct]]"
   - "[[Dependent Variable]]"
@@ -53,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-19
 ---
 
 ---
@@ -125,9 +127,9 @@ updated: 2026-11-11
 > [!debates] 核心争议与学术反思
 >
 > > [!axis] 助教干预有效性争议（结构化规程 vs 随意使用）
-> > 英国早期 DISS 项目（Deployment and Impact of Support Staff）曾指出助教对[[Academic Achievement|学业成绩]]存在零效应甚至负效应。
+> > 英国早期 DISS 项目（Deployment and Impact of [[Professional Support Staff|Support Staff]]）曾指出助教对[[Academic Achievement|学业成绩]]存在零效应甚至负效应。
 > >
-> > - **传统怀疑视角** 认为助教缺乏学科专业教师资格，随意使用助教可能将学困生与优质课堂教学隔离。
+> > - **传统怀疑视角** 认为助教缺乏学科专业[[Teacher Qualifications|教师资格]]，随意使用助教可能将学困生与优质课堂教学隔离。
 > > - **Reach 实证回应** 证明助教效能取决于使用方式：当助教接受针对性读写培训并遵循高度结构化的 1 对 1 教学规程时，能释放出极高的因果补偿效益。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, p. 28)]]
 >
 > > [!axis] 一对一个别辅导的成本收益与规模推广

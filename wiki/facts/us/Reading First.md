@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 26
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -22,6 +22,7 @@ tags:
   - theme/evidence-based-education
 related_concepts:
   - "[[Scientifically Based Research]]"
+  - "[[Science of Reading]]"
   - "[[Phonemic Awareness]]"
   - "[[Decodification]]"
   - "[[Side Effects]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-12-18
 
 > [!program-context] 项目背景
 > - **立项时间与法源** 2001 年随《[[Elementary and Secondary Education Act of 1965|初等与中等教育法]]》（ESEA）重新授权为 [[No Child Left Behind Act 2001|NCLB]] 而设立，是联邦阅读政策强化科学证据要求的关键板块。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 15)]]
-> - **资助机制与规制方** 依托 NCLB 联邦专项拨款运行，2002 至 2008 年间每年提供约 10 亿美元资助，由[[United States Department of Education|美国教育部]]发布项目指引并规范地方实施，旨在支持各州和学区运用科学本位阅读研究及经验证的教学与测评工具，确保全体儿童在三年级结束前具备良好阅读能力（U.S. Department of Education, 2002b）。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15, 18)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, p. 43)]]
+> - **资助机制与规制方** 依托 NCLB 联邦专项拨款运行，2002 至 2008 年间每年提供约 10 亿美元资助，由[[United States Department of Education|美国教育部]]发布项目指引并规范地方实施，旨在支持各州和学区运用[[Science of Reading|科学本位阅读研究]]及经验证的教学与测评工具，确保全体儿童在三年级结束前具备良好阅读能力（U.S. Department of Education, 2002b）。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15, 18)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, p. 43)]]
 > - **覆盖学段与并行项目** 阅读优先聚焦 K–3 年级阅读教学，迅速覆盖全美处境最不利学校的逾 150 万名儿童；其姊妹项目早期阅读优先（Early Reading First）覆盖学前（pre-kindergarten）阶段，共同衔接小学早期识字与阅读能力培养。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 15)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, p. 58)]]
 
 ---
@@ -101,7 +102,7 @@ updated: 2026-12-18
 > > [!axis] 利益冲突丑闻、政治反击与“偏倚科学”的[[Side Effects|副作用]]反思
 > > 围绕项目为何投入巨资却未提升阅读理解成绩，媒体、国会、保守派智库与循证反思学者给出了截然不同的解释。
 > >
-> > - **腐败与利益冲突指控** 《华盛顿邮报》记者迈克尔·格伦沃尔德（Michael Grunwald）及教育部督察长办公室（Office of Inspector General, OIG）指出，部分联邦官员与承包商强推缺乏同行评审证据的少数商业教材，导致项目主管克里斯托弗·多尔蒂（Christopher Doherty）等高层辞职或调任，国会议员戴维·奥比（David Obey）与乔治·米勒（George Miller）严词谴责其管理失当与利益冲突（Grunwald, 2006; Office of Inspector General, 2006）。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 45–47)]]
+> > - **腐败与利益冲突指控** 《华盛顿邮报》记者迈克尔·格伦[[Abraham Wald|沃尔德]]（Michael Grunwald）及教育部督察长办公室（Office of Inspector General, OIG）指出，部分联邦官员与承包商强推缺乏同行评审证据的少数商业教材，导致项目主管克里斯托弗·多尔蒂（Christopher Doherty）等高层辞职或调任，国会议员戴维·奥比（David Obey）与乔治·米勒（George Miller）严词谴责其管理失当与利益冲突（Grunwald, 2006; Office of Inspector General, 2006）。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 45–47)]]
 > > - **保守派智库的反辩护** 保守派智库托马斯·福德姆研究所（[[Thomas B. Fordham Institute]]）资助索尔·斯特恩（Sol Stern）撰文辩护，称丑闻实为[[Whole Language|全语言]]阵营与反布什媒体的政治反扑，多尔蒂是在国会放宽准入标准后坚守科学底线的受害者（Stern, 2008）。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 46–47)]]
 > > - **偏倚科学与副作用盲区解释** [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018)]] 指出，官方评估证实五大要素在课堂得到忠实执行，表明问题出在背后的阅读科学假定：[[National Reading Panel|国家阅读委员会]]排除了阅读动机、兴趣、口语发展与写作等非[[Experimental Research|实验研究]]领域，且项目评估完全忽视潜在[[Side Effects|副作用]]与学生[[Heterogeneity|异质性]]，致使解码训练可能挤占理解时间或削弱长期阅读兴趣，也未能检验 [[National Assessment of Educational Progress|NAEP]] 4 年级上升 10 分而 8 年级持平、12 年级微降的长期分化趋势。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 47–52, 58)]]
 

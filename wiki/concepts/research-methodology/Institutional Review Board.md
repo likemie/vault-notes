@@ -8,7 +8,7 @@ aliases:
 summary: "设立于高校和研究机构内部依据法规在数据收集前审查涉及人类受试者研究方案的伦理治理机构；在规范受试者风险防范与知情同意的同时，也因规章形式主义、情境伦理钝感与抑制激进科学探索而面临深刻的制度批评。"
 type: concept
 domain: "research-methodology"
-related_count: 42
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -57,6 +57,7 @@ related_facts:
   - "[[American Educational Research Association]]"
   - "[[British Educational Research Association]]"
   - "[[Clinical Trials Transformation Initiative]]"
+  - "[[Food and Drug Administration]]"
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-11-26
+updated: 2026-12-19
 ---
 
 ---
@@ -139,7 +140,7 @@ updated: 2026-11-26
 > **受试者保护与制度化合规维度** 探讨 IRB 如何通过制度化程序防范研究风险、确立[[Informed Consent|知情同意]]权并守护科学探索的伦理底线。
 
 > [!claim] [[John W. Creswell|Creswell, J. W.]], & [[J. David Creswell|Creswell, J. D.]]; Bang, S.
-> **受试者保护制度基石断言** 约翰·W·克雷斯威尔与 J·戴维·克雷斯威尔论证指出，IRB 的强制前置审查机制有效终结了科学探索中对受试者知情权的漠视，通过对身体、心理、社会、经济与法律五类风险的系统评估与对弱势群体的严格保护，为现代实证科学设立了不可逾越的伦理红线。在现代产业化[[Clinical Trial|临床试验]]中，IRB 审查与 FDA 1572 表格监管进一步构成了保障试验合规性、受试者生命健康与数据完整性的核心治理枢纽。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, 第 4 章)]]; [[Argument_Bang_2025_ClinicalTrials|(Bang, 2025, pp. 206–211)]]
+> **受试者保护制度基石断言** 约翰·W·克雷斯威尔与 J·戴维·克雷斯威尔论证指出，IRB 的强制前置审查机制有效终结了科学探索中对受试者知情权的漠视，通过对身体、心理、社会、经济与法律五类风险的系统评估与对弱势群体的严格保护，为现代实证科学设立了不可逾越的伦理红线。在现代产业化[[Clinical Trial|临床试验]]中，IRB 审查与 [[Food and Drug Administration|FDA]] 1572 表格监管进一步构成了保障试验合规性、受试者生命健康与数据完整性的核心治理枢纽。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, 第 4 章)]]; [[Argument_Bang_2025_ClinicalTrials|(Bang, 2025, pp. 206–211)]]
 
 ---
 

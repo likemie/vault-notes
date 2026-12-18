@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 8
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: 1926
 lifespan: "1926–至今"
 tags:
@@ -27,19 +27,21 @@ related_concepts:
   - "[[Engineering Mindset]]"
 related_theories:
   - "[[Organizational Culture]]"
-related_methods: []
+related_methods:
+  - "[[Cost-Effectiveness Analysis]]"
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[1997 Asian Financial Crisis]]"
   - "[[Dot-Com Bubble]]"
+  - "[[American Enterprise Institute]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-19
+updated: 2026-12-19
 ---
 
 ---
@@ -59,9 +61,9 @@ updated: 2026-11-19
 > [!timeline] 生平与职涯
 > - **1926** 出生于美国纽约市曼哈顿。
 > - **1948–1977** 毕业于纽约大学获得经济学学士与硕士学位，1977 年获得纽约大学经济学博士学位；长期经营经济咨询公司 Townsend-Greenspan & Co.。
-> - **1974–1977** 担任福特总统的白宫经济顾问委员会（CEA）主席。
+> - **1974–1977** 担任福特总统的白宫经济顾问委员会（[[Cost-Effectiveness Analysis|CEA]]）主席。
 > - **1987–2006** 由里根总统任命为美联储主席，并在老布什、克林顿和小布什总统任期内连续连任五届。
-> - **1996-12** 在美国企业研究所（AEI）年度晚宴上发表著名演讲，提出“非理性繁荣”概念警示科技股投机。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09|(Greenspan, 1996; Karp & Zamiska, 2025, p. 110)]]
+> - **1996-12** 在[[American Enterprise Institute|美国企业研究所]]（AEI）年度晚宴上发表著名演讲，提出“非理性繁荣”概念警示科技股投机。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09|(Greenspan, 1996; Karp & Zamiska, 2025, p. 110)]]
 > - **2007** 出版自传《动荡年代》（*The Age of Turbulence*）。
 
 ---

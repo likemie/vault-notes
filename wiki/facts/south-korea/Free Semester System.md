@@ -11,9 +11,9 @@ subtype: policy
 region: south-korea
 fact_region: "south-korea"
 fact_kind: "policy"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 22
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "韩国教育部（Ministry of Education, MOE）"
 tags:
@@ -32,10 +32,12 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Alienation]]"
   - "[[Formative Assessment]]"
+  - "[[Student Attitude]]"
   - "[[Progressive Education]]"
   - "[[Student Motivation]]"
   - "[[Paradigm]]"
   - "[[Active Learning]]"
+  - "[[Achievement Gap]]"
   - "[[PISA Literacy]]"
 related_theories:
   - "[[Creative Problem Solving]]"
@@ -45,6 +47,7 @@ related_persons: []
 related_facts:
   - "[[PISA]]"
   - "[[OECD]]"
+  - "[[AIMS Programme]]"
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Cram Schools]]"
 related_arguments:
@@ -52,7 +55,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-11-19
+updated: 2026-12-19
 ---
 
 ---
@@ -77,7 +80,7 @@ updated: 2026-11-19
 > [!citation-card] 关键条文：初中自由学期制课程运作方针
 > 自由学期制旨在摆脱以知识记忆为主的灌输式教学，通过重组教学计划，在上午进行融合核心概念的参与式、探究式基础学科学习，下午全面开展生涯探索、主题选择、艺术体育和社团活动；在该学期内，不实施任何终结性纸笔统考，以过程性评价全面记录学生潜能与个性成长。[[Argument_Li_2025_HSSC|(Li et al., 2025)]]；Kim and Choi (2023)
 >
-> *The Free Semester System aims to transition middle school education from rote exam preparation to student-centered learning... paper-and-pencil mid-term and final examinations are suspended to cultivate students' dream, talent and future competences.*
+> *The Free Semester System [[AIMS Programme|aims]] to transition middle school education from rote exam preparation to student-centered learning... paper-and-pencil mid-term and final examinations are suspended to cultivate students' dream, talent and future competences.*
 
 ---
 
@@ -105,7 +108,7 @@ updated: 2026-11-19
 
 > [!actor-grid] 权力—利益矩阵
 > - **高权力 · 高利益 — 关键行动者** 韩国教育部与民选教育监 — 借改革破除应试危机并重塑公立教育公信力。[[Argument_Li_2025_HSSC|(Li et al., 2025)]]
-> - **高权力 · 低利益 — 潜在制衡者** 传统大学招生委员会与精英高中 — 依赖量化分数排位筛选生源，对取消考试持审慎观望态度。
+> - **高权力 · 低利益 — 潜在制衡者** 传统大学招生委员会与精英高中 — 依赖量化分数排位筛选生源，对取消考试持审慎观望[[Student Attitude|态度]]。
 > - **低权力 · 高利益 — 受影响群体** 初中学生及其家长 — 既渴望摆脱童年应试重负，又高度担忧在激烈升学中处于劣势。
 > - **低权力 · 低利益 — 边缘行动者** 私营校外补习机构（Hagwon） — 借家长的焦虑情绪推销假期超前拔高课程。
 
@@ -140,7 +143,7 @@ updated: 2026-11-19
 > > 各方对自由学期制是否实质减轻学生负担的分歧。
 > >
 > > - **官方与改革派（2016）** 坚信免除纸笔测验能够重构学生的[[Learner Autonomy|自主学习]]动机与幸福感。[[Argument_Li_2025_HSSC|(Li et al., 2025)]]
-> > - **批评学者与部分家长（2018）** 指出在终极升学选拔没有根本改变的背景下，家长倾向于利用自由学期将孩子送入[[Cram Schools|补习班]]进行应试超前抢跑，反而拉大了阶层间的学业差距。
+> > - **批评学者与部分家长（2018）** 指出在终极升学选拔没有根本改变的背景下，家长倾向于利用自由学期将孩子送入[[Cram Schools|补习班]]进行应试超前抢跑，反而拉大了阶层间的[[Achievement Gap|学业差距]]。
 
 > [!citation-card] 代表性学术评论：金与崔论韩国治理结构下的政策回应
 > 韩国对 [[PISA]] 的政策回应融合了与许多西方国家不同的特征。政府拥有非常强势的规制能力，而新兴行动者（教育监）正在分权化教育政策；面对极端的高压应试生态，韩国通过[[Reference Society|参考社会]]向芬兰的转换，试图利用初中自由学期等政策纠偏，但这种改革始终必须面对家庭重教文化与庞大校外补习体系的剧烈拉锯。[[Argument_Li_2025_HSSC|(Li et al., 2025)]]；Kim and Choi (2023)

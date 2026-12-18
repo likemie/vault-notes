@@ -14728,6 +14728,17 @@
     ]
   },
   {
+    "title": "Science of Reading",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Science of Reading.md",
+    "aliases": [
+      "阅读科学",
+      "科学本位阅读研究",
+      "Scientifically Based Reading Research",
+      "SBRR"
+    ]
+  },
+  {
     "title": "Scoring Rubrics",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Scoring Rubrics.md",
@@ -43004,6 +43015,16 @@
     ]
   },
   {
+    "title": "Margaret Spellings",
+    "type": "person",
+    "path": "wiki/persons/us/Margaret Spellings.md",
+    "aliases": [
+      "玛格丽特·斯佩林斯",
+      "斯佩林斯",
+      "Margaret LaMontagne"
+    ]
+  },
+  {
     "title": "Mark A. Runco",
     "type": "person",
     "path": "wiki/persons/us/Mark A. Runco.md",
@@ -56980,6 +57001,16 @@
     "subtype": "organization"
   },
   {
+    "title": "American Enterprise Institute",
+    "type": "fact",
+    "path": "wiki/facts/us/American Enterprise Institute.md",
+    "aliases": [
+      "美国企业研究所",
+      "AEI"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "American Federation of Teachers",
     "type": "fact",
     "path": "wiki/facts/us/American Federation of Teachers.md",
@@ -57143,6 +57174,16 @@
       "Johns Hopkins University Center for Research and Reform in Education",
       "Center for Research and Reform in Education, Johns Hopkins University",
       "约翰斯·霍普金斯大学教育研究与改革中心"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Center on Education Policy",
+    "type": "fact",
+    "path": "wiki/facts/us/Center on Education Policy.md",
+    "aliases": [
+      "教育政策中心",
+      "CEP"
     ],
     "subtype": "organization"
   },
@@ -57416,6 +57457,18 @@
     "aliases": [
       "佛罗里达国际文凭学校协会",
       "FLIBS"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Food and Drug Administration",
+    "type": "fact",
+    "path": "wiki/facts/us/Food and Drug Administration.md",
+    "aliases": [
+      "美国食品药品监督管理局",
+      "食品药品监督管理局",
+      "FDA",
+      "U.S. Food and Drug Administration"
     ],
     "subtype": "organization"
   },
@@ -60135,6 +60188,18 @@
       "ROOTS Math Project",
       "ROOTS Math Intervention",
       "ROOTS早期数感方案"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "SAT",
+    "type": "fact",
+    "path": "wiki/facts/us/SAT.md",
+    "aliases": [
+      "Scholastic Assessment Test",
+      "Scholastic Aptitude Test",
+      "学术能力评估测验",
+      "美国大学入学测验"
     ],
     "subtype": "program"
   },

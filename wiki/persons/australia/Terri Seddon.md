@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 23
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Context in Comparative Education]]"
   - "[[Epistemology]]"
   - "[[Societalisation]]"
+  - "[[Science of Reading]]"
   - "[[Process Knowledge]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-19
 ---
 
 ---
@@ -103,7 +104,7 @@ updated: 2026-12-10
 > > *Societalisation signifies governing by embrace: first seduction, then straight-jacket. This governing is cultural, shaping hearts and minds in ways that advantage those who steer the narrative, defining how this governmentality unfolds and who benefits.*
 
 > [!person-thesis] 主张二｜面对人类世危机，比较教育必须整合三重行星[[Epistemology|认识论]]，从“测量他者”转向“支持他者”
-> 地球物理科学证据与历史经验表明，单靠科学化的跨国排名与经济竞争指标无法应对不可预测的气候剧变，反而会固化民族国家牢笼与人类例外论。人类世要求比较教育并置阅读科学、人文与传播三种行星认识论，并将维系代际生命的时间性置于空间竞争之上。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 451–453)]]
+> 地球物理科学证据与历史经验表明，单靠科学化的跨国排名与经济竞争指标无法应对不可预测的气候剧变，反而会固化民族国家牢笼与人类例外论。人类世要求比较教育并置[[Science of Reading|阅读科学]]、人文与传播三种行星认识论，并将维系代际生命的时间性置于空间竞争之上。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 451–453)]]
 >
 > > [!thesis-quote] *Comparative Education*（2023, p. 451）
 > > 为了在人类世存活下来，人类需要全部三种行星认识论。科学、人文与传播对于设计行动、重构社会科学以及建立超越民族国家及其领土主张的世界、系统与[[Process Knowledge|过程知识]]而言，都是不可或缺的。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 451)]]

@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 37
+fact_related_count: 38
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -59,6 +59,7 @@ related_persons:
   - "[[Dylan Wiliam]]"
   - "[[John Hattie]]"
 related_facts:
+  - "[[SAT]]"
   - "[[California Class Size Reduction 1996]]"
   - "[[Picking Up the Pace]]"
 related_arguments:
@@ -70,7 +71,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-01
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-12-07
 > [!dev-timeline] 项目推进历程
 > - **1985–1986 — 方案启动与基线双向[[Random Assignment|随机分配]]** 幼儿园阶段正式启动，参与小学的初入学儿童与指派教师被双向随机分配至三组。基线检验显示三组学生在家庭经济背景、初始认知水平上完全均衡，教师在学历与教龄上亦无系统偏差。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 5)]]
 > - **1986–1989 — 纵向干预推进与学业优势显现** 试验班级随年级晋升连续干预至三年级。至二年级末，小班学生的[[Academic Achievement|学业成就]]即已全面领先常规大班约 3 个月学习进度，少数族裔与贫困家庭儿童的获益幅度达到白人与中产同伴的两倍。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 6)]]
-> - **1989–至今 — 常规班回归与长期效应追踪（LAST / 跨学段追踪）** 自四年级起所有受试学生全部回归常态规模大班。后续[[Cohort Study|追踪研究]]（Project Challenge 与 LAST 项目）证实，早期小班经历对学生的初中成绩、大学入学考试（ACT/SAT）选考率及高中毕业率产生了长达十余年的显著正向留存效应（Levin et al., 2007）。
+> - **1989–至今 — 常规班回归与长期效应追踪（LAST / 跨学段追踪）** 自四年级起所有受试学生全部回归常态规模大班。后续[[Cohort Study|追踪研究]]（Project Challenge 与 LAST 项目）证实，早期小班经历对学生的初中成绩、大学入学考试（ACT/[[SAT]]）选考率及高中毕业率产生了长达十余年的显著正向留存效应（Levin et al., 2007）。
 
 ---
 

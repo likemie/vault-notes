@@ -10,7 +10,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 104
+fact_related_count: 108
 fact_related_level: 10
 fact_related_stars: "💎💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -97,6 +97,7 @@ related_facts:
   - "[[Reading Excellence Act]]"
   - "[[Adequate Yearly Progress]]"
   - "[[Reading First]]"
+  - "[[National Reading Panel]]"
   - "[[Comprehensive School Reform Program]]"
   - "[[American Educational Research Association]]"
   - "[[Race to the Top]]"
@@ -115,12 +116,14 @@ related_facts:
   - "[[Kenniskamer]]"
   - "[[Education Sciences Reform Act 2002]]"
   - "[[Institute of Education Sciences]]"
+  - "[[Center on Education Policy]]"
 related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
   - "[[Argument_Serpell_2020_EducPsychol]]"
   - "[[Argument_Verger_2019_Discourse]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
   - "[[Argument_McDonnell_2013_AmJE]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
   - "[[Argument_Downey_2016_SoE]]"
@@ -133,6 +136,7 @@ related_arguments:
   - "[[Argument_OConnor_2020_AJLL]]"
   - "[[Argument_Revai_2022_ChangingLandscape]]"
   - "[[Argument_Berliner_2002_ER]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress]]"
 related_instruments: []
 confidence: high
 status: active
@@ -159,7 +163,7 @@ updated: 2026-12-19
 > - **适用对象** 全美各州教育厅、学区公立中小学校、K–12 教师及在读学生。
 > - **政策工具** 借助联邦 [[Elementary and Secondary Education Act of 1965|ESEA]] 专项拨款（整体拨款因法案增长 18%），重点嵌入以下核心项目：
 >   - **[[Title I of the Elementary and Secondary Education Act|Title I]]** 为高贫困学校提供补充教育资金；
->   - **[[Reading First]]** K–3 年级阅读教学专项扶持；
+>   - **[[Reading First]]** K–3 年级阅读教学专项扶持（2002 至 2008 年间年均拨款约 10 亿美元，将[[National Reading Panel|国家阅读委员会]]五大要素法定化；[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao, 2018, Ch. 2, pp. 43–45]]）；
 >   - **Early Reading First** 学前阶段早期[[Reading Programs|阅读项目]]；
 >   - **Comprehensive School Reform (CSR)** [[Comprehensive School Reform Program|综合学校改革项目]]；
 >   - **学校报告卡（School Report Card）** 强制各州和学区公开追踪并公示学校统考表现、师资资质及学年中途转校率（[[Student Mobility|学生流动性]]）。
@@ -258,7 +262,7 @@ updated: 2026-12-19
 > | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | 全美 1988–2017 年中小学实证[[Intervention Research\|干预研究]]库 | 政策法案与因果实证文献演进分析 | 符合严格因果标准（ESSA 强/中等）的研究产出数量 | 1988–2003 年（NCLB 前期）每两年仅产出 **0–2 项**合格因果研究；[[Institute of Education Sciences\|IES]] 成立及 i3 实施后增长至每两年 **20+ 项** | 证明单纯提出“科学本位研究”口号无效，唯有配套公共研发管线才能形成项目存量 |
 > | Nichols and Berliner (2007)，引自 [[Argument_Zhao_2017_JEC\|Zhao (2017)]] | 全美多州公立中小学师生与管理者 | 全国性[[Questionnaire\|问卷调查]]与高风险问责行为分析 | 考场作弊、免考排斥与科目课时变化 | 约 **10%** 教师与管理者存在修改答案等作弊行为；非统考科目（音体美社会）课时被系统性削减 | 实证确证了坎贝尔定律下高利害外部测试对教学行为与学校生态的严重扭曲 |
 | NAEP (2015)，引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|Zhao (2018, pp. 27–28)]] | 2015 年全美 4、8、12 年级学生 | 全国代表性学业评估（[[National Assessment of Educational Progress\|NAEP]]） | 阅读与数学达到或超过熟练水平的学生比例及族裔差距 | 2015 年阅读熟练率 4、8、12 年级分别为 **36%**、**34%**、**37%**，数学分别为 **40%**、**33%**、**25%**；非裔与白人差距在各年级维持 **25–32 个百分点** | 处于 2014 年全员达标法定截止期后一年，证实 NCLB 未能达成全员熟练与缩小[[Achievement Gap\|学业差距]]目标 |
-| Jennings and Rentner (2006)，引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|Zhao (2018, pp. 32–33)]] | 全美受 NCLB 影响的公立学区（教育政策中心追踪） | 全国学区政策实施追踪调查 | 小学非统考科目课时削减率与阅读课时硬性规定比例 | **71%** 的学区削减小学其他学科课时（社会研究受影响最大）；**60%** 的学区规定小学阅读最低课时，高贫困学区达 **97%**（低贫困学区为 **55%–59%**） | 证实 NCLB 诱发的[[Curriculum Narrowing\|课程窄化]]在高贫困弱势学区最为剧烈 |
+| Jennings and Rentner (2006)，引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|Zhao (2018, pp. 32–33)]] | 全美受 NCLB 影响的公立学区（[[Center on Education Policy\|教育政策中心]]追踪） | 全国学区政策实施追踪调查 | 小学非统考科目课时削减率与阅读课时硬性规定比例 | **71%** 的学区削减小学其他学科课时（社会研究受影响最大）；**60%** 的学区规定小学阅读最低课时，高贫困学区达 **97%**（低贫困学区为 **55%–59%**） | 证实 NCLB 诱发的[[Curriculum Narrowing\|课程窄化]]在高贫困弱势学区最为剧烈 |
 | Bidwell (2015)，引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|Zhao (2018, p. 31)]] | 2012–2013 学年全美公立高中毕业生 | 全国高中毕业率统计追踪 | 总体高中毕业率与群体差异 | 2012–2013 学年总体高中毕业率为 **81%**，白人显著高于非裔、拉丁裔与原住民，低收入、英语受限及残障学生远低于全国均值 | 表明全员高中毕业目标同样未能实现，群体毕业差距持续存在 |
 
 > [!stat-cards]- 核心数据
@@ -338,4 +342,4 @@ updated: 2026-12-19
 > - [[Argument_Burns_Schuller_2022_BrokerageAgencies|Burns and Schuller (2022)]] — 深入论证了 NCLB 法定授权与经常性预算对[[Educational Brokerage Agency|证据中介机构]]跨越政党选举周期的关键制度护城河作用。
 > - [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] — 揭示 NCLB 学校报告卡将学生流动性建构为失范指标与人口治理规训工具的机制。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 批判 NCLB 逾百次援引“科学研究”实为独尊随机实验的代名词，混淆科学方法与科学目标，并指出联邦政策一边垄断研究标准、一边无视既有明确教育证据的矛盾（pp. 18, 20）。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 从医学[[Side Effects|副作用]]视角评估 NCLB 的四项处方与 NAEP 成效，系统归类其对学生、教师及美国教育文化造成的长期损害（pp. 22–41）。
+> - [[Argument_Zhao_2018_TeachersCollegePress|Zhao (2018)]] — 以医学[[Side Effects|副作用]]视角评估 NCLB 四项处方与 NAEP 成效及长期损害（[[Argument_Zhao_2018_TeachersCollegePress_Ch01|Ch. 1]], pp. 22–41），并复盘其基石项目[[Reading First|阅读优先]]忠实落实却无阅读理解收益的悖论（[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]], pp. 43–52）。

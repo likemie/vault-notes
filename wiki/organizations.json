@@ -138,6 +138,14 @@
         "美国教育研究学会"
       ]
     },
+    "American Enterprise Institute": {
+      "path": "wiki/facts/us/American Enterprise Institute.md",
+      "names": [
+        "American Enterprise Institute",
+        "美国企业研究所",
+        "AEI"
+      ]
+    },
     "American Federation of Teachers": {
       "path": "wiki/facts/us/American Federation of Teachers.md",
       "names": [
@@ -662,6 +670,14 @@
         "Center for Research on Chinese-ASEAN Vocational Education",
         "中国—东盟职业教育研究中心",
         "CCAVEC"
+      ]
+    },
+    "Center on Education Policy": {
+      "path": "wiki/facts/us/Center on Education Policy.md",
+      "names": [
+        "Center on Education Policy",
+        "教育政策中心",
+        "CEP"
       ]
     },
     "Centre for Educational Assessment": {
@@ -1550,6 +1566,16 @@
         "Florida International Baccalaureate Schools",
         "佛罗里达国际文凭学校协会",
         "FLIBS"
+      ]
+    },
+    "Food and Drug Administration": {
+      "path": "wiki/facts/us/Food and Drug Administration.md",
+      "names": [
+        "Food and Drug Administration",
+        "美国食品药品监督管理局",
+        "食品药品监督管理局",
+        "FDA",
+        "U.S. Food and Drug Administration"
       ]
     },
     "Ford Foundation": {

@@ -29,10 +29,12 @@ related_concepts:
   - "[[Technology Transfer Office]]"
   - "[[Operationalization]]"
   - "[[Strategic Compliance]]"
-related_theories: []
+related_theories:
+  - "[[Institutional Logics]]"
 related_methods: []
 related_persons: []
 related_facts:
+  - "[[Food and Drug Administration]]"
   - "[[National Science Foundation]]"
   - "[[OMB Uniform Guidance for Federal Awards]]"
   - "[[Bayh-Dole Act of 1980]]"
@@ -46,14 +48,14 @@ sources:
 part_of: "[[Hall_Boccanfuso_2025_Springer]]"
 status: draft
 created: 2026-06-04
-updated: 2026-11-11
+updated: 2026-12-19
 subtype: book-chapter
 publication_type: book
 title: "Argument_Hall_2025_EthicalLegalFrameworks"
 argument_key: "Argument_Hall_2025_EthicalLegalFrameworks"
 argument_display_title: "Ethical relationships, legal frameworks, and agreements"
 argument_kind: "book"
-argument_related_count: 25
+argument_related_count: 27
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
@@ -65,7 +67,7 @@ citation_aliases:
   - "Hall (2025)"
 ---
 > [!question]
-> 大学与企业的合作从非正式关系走向正式协议时，面临一个系统性的谈判难题：双方在法律合规要求、组织价值观和政策规范上存在深层差异。这些差异不是偶发的摩擦，而是两种制度逻辑在"界面"上相遇时的结构性产物。大学以[[Academic Freedom\|学术自由]]和知识传播为核心使命，企业以市场竞争优势和股东回报为目标。如何在协议设计中使双方的成本、收益和风险得到匹配(p.259)，需要从战略、法律和伦理三个维度同时审视。
+> 大学与企业的合作从非正式关系走向正式协议时，面临一个系统性的谈判难题：双方在法律合规要求、组织价值观和政策规范上存在深层差异。这些差异不是偶发的摩擦，而是两种[[Institutional Logics|制度逻辑]]在"界面"上相遇时的结构性产物。大学以[[Academic Freedom\|学术自由]]和知识传播为核心使命，企业以市场竞争优势和股东回报为目标。如何在协议设计中使双方的成本、收益和风险得到匹配(p.259)，需要从战略、法律和伦理三个维度同时审视。
 
 ---
 
@@ -128,7 +130,7 @@ citation_aliases:
 > 五个问题中没有任何一个可以由单一个人独立回答。组织内部的沟通——包括执行者（如项目负责人）、合同官员、合规官员、[[Technology Transfer\|技术转移]]官员和高级领导层——是达成协议的[[Necessary and Sufficient Conditions\|必要条件]]。每个人贡献独特的视角：执行者知道研究内容和团队能力，合同官员知道可接受的条款边界，合规官员知道法规红线，技术转移官员知道知识产权商业化通道，领导层知道战略优先级(p.263)。缺少任何一方，谈判可能遗漏关键风险。
 
 > [!example|notitle]
-> 以问题 1（战略对齐）为例：一家制药公司希望赞助一所大学的[[Clinical Trial\|临床试验]]。从公司角度，目标是验证新药的安全性和有效性以获得美国食品药品监督管理局（Food and Drug Administration, FDA）批准；从大学角度，目标包括研究经费、学术发表和临床培训机会。这些目标大部分对齐，但潜在一个关键分歧——公司可能希望控制发表时间以配合监管提交的时间表，而大学的研究者需要在合理时间内发表结果以满足学术职业要求。如果这一分歧在谈判前未被识别和讨论，它可能在协议执行中途爆发为冲突。
+> 以问题 1（战略对齐）为例：一家制药公司希望赞助一所大学的[[Clinical Trial\|临床试验]]。从公司角度，目标是验证新药的安全性和有效性以获得[[Food and Drug Administration|美国食品药品监督管理局]]（Food and Drug Administration, FDA）批准；从大学角度，目标包括研究经费、学术发表和临床培训机会。这些目标大部分对齐，但潜在一个关键分歧——公司可能希望控制发表时间以配合监管提交的时间表，而大学的研究者需要在合理时间内发表结果以满足学术职业要求。如果这一分歧在谈判前未被识别和讨论，它可能在协议执行中途爆发为冲突。
 
 ---
 

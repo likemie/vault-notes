@@ -6,7 +6,7 @@ aliases:
 summary: "Jacqueline Edmondson 提出的教育政策分析理论框架，将批判理论与参与式多元主义相结合，主张政策是负载权威价值观的社会建构，倡导教育者通过三类政策研究与多阵线政治策略实现实质性民主参与"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 23
+theory_related_count: 26
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Decodification]]"
   - "[[Paradigm]]"
+  - "[[Science of Reading]]"
   - "[[Theories of Policy Change]]"
   - "[[Research Question]]"
   - "[[Evidence Standards]]"
@@ -42,15 +43,17 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Patrick Shannon]]"
+  - "[[Nancy Frey]]"
 related_facts:
   - "[[Reading Excellence Act]]"
   - "[[FairTest]]"
+  - "[[Reading First]]"
 related_arguments:
   - "[[Argument_Edmondson_2005_EPAA]]"
 confidence: high
 status: draft
 created: 2026-09-24
-updated: 2026-11-19
+updated: 2026-12-19
 ---
 
 > [!theory-position] 理论定位
@@ -67,7 +70,7 @@ updated: 2026-11-19
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 杰奎琳·埃德蒙森（Jacqueline Edmondson）于 2005 年在《教育政策分析档案》（Education Policy Analysis Archives）发表的论文《教育中的政策制定：理解对[[Reading Excellence Act|卓越阅读法案]]的影响》（Policymaking in Education: Understanding Influences on the Reading Excellence Act）中正式系统阐发。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 1–2, 10–11)]]
 > - **原初问题** 针对美国 1998 年《[[Reading Excellence Act|卓越阅读法案]]》立法进程中国会、联邦行政官僚与商业出版集团结盟垄断教学科研定义，而广大教师和学者却在政策制定中陷入失语与无力抵抗的困境。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 2–4)]]
-> - **理论资源与材料** 批判性吸收了斯黛拉·西奥杜卢（Stella Theodoulou）与马修·卡恩（Matthew Cahn）的政策制定四分类型学，整合了香农关于三类政策研究的划分、帕克的公民参与民主观以及南希·弗雷泽（Nancy Fraser）关于承认与再分配的正义理论。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 2–3, 11–13)]]
+> - **理论资源与材料** 批判性吸收了斯黛拉·西奥杜卢（Stella Theodoulou）与马修·卡恩（Matthew Cahn）的政策制定四分类型学，整合了香农关于三类政策研究的划分、帕克的公民参与民主观以及[[Nancy Frey|南希·弗雷]]泽（Nancy Fraser）关于承认与再分配的正义理论。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 2–3, 11–13)]]
 > - **形成路径** 通过对《卓越阅读法案》在参众两院不同草案文本、听证会实录及专业组织公关行动的深度案例分析，揭示既有政策理论在解释教育实践者能动性上的空白，进而建构出批判性[[Pluralism|多元主义]]框架。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 10–14)]]
 
 > [!dev-timeline] 理论版本与演变脉络
@@ -106,13 +109,13 @@ updated: 2026-11-19
 > 教育者若要打破政策制定的技术神秘化壁垒，不能仅依赖单一的[[Paradigm|研究范式]]。受香农（Shannon, 1991）政策研究分类的启发，批判性[[Pluralism|多元主义]]要求研究者超越单一实证范式。功能主义研究提供政策在具体情境中的操作性实证反馈；沟通性研究揭示政策博弈参与各方的认知框架与谈判话语；批判性研究则追溯政策的权力来源、历史成因及其所剥夺的替代性可能。唯有三者统一，才能形成洞察政策全局的战略性知识。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 11–12)]]
 
 > [!example|notitle]
-> 面对联邦推行的科学本位阅读研究法规，学者不仅需要评估其在小学课堂的实际教学效果（功能主义），还需要记录专业协会与国会委员会闭门博弈的叙事细节（沟通性），更需剖析国家机构如何通过拨款权将实验医学范式强加于教育学科的思想史脉络（批判性）。
+> 面对联邦推行的[[Science of Reading|科学本位阅读研究]]法规，学者不仅需要评估其在小学课堂的实际教学效果（功能主义），还需要记录专业协会与国会委员会闭门博弈的叙事细节（沟通性），更需剖析国家机构如何通过拨款权将实验医学范式强加于教育学科的思想史脉络（批判性）。
 
 > [!theory-proposition] 命题三｜教育者的[[Theories of Policy Change|政策变革]]必须依托本土抵制、专业结盟与伦理对质的多阵线协同行动
 > 民主参与并非单纯在立法者设定的既有规则下提交请愿信，而是要求教育者在多个治理层级开展协同行动。在地方层级，学区和教师有权基于专业自主性和宪法权利拒绝违背教育宗旨的联邦附条件拨款；在组织层级，专业学会应与全国公平与公开测试中心（[[FairTest|National Center for Fair & Open Testing]], FairTest）、家长教师协会（Parent-Teacher Association, PTA）以及基层青年组织（如东费城青年联合求变组织 Youth United for Change）结盟，将教室扩展到公共领域（Fraser, 1997; Parker, 2003）；在学术伦理层级，学者应公开揭露商业出版商、官方专家委员会与官僚机构之间的利益合谋，拒绝兼任垄断性商业基础读本编委或考题作者，划清伦理界线。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 13–14)]]
 
 > [!example|notitle]
-> 宾夕法尼亚州部分学区面对带有严苛限制的联邦阅读优先拨款项目，主动放弃申请资金以保护本校经过检验的多元读写实践；同时教师与跨学科学者联名公开质询联邦机构与教材出版商的利益关联。
+> 宾夕法尼亚州部分学区面对带有严苛限制的联邦[[Reading First|阅读优先]]拨款项目，主动放弃申请资金以保护本校经过检验的多元读写实践；同时教师与跨学科学者联名公开质询联邦机构与教材出版商的利益关联。
 
 ---
 

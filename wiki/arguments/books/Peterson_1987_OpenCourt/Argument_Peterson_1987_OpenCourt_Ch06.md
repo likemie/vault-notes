@@ -10,7 +10,7 @@ title: "Argument_Peterson_1987_OpenCourt_Ch06"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch06"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch06"
 argument_kind: "book-chapter"
-argument_related_count: 53
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -76,7 +76,10 @@ related_facts:
   - "[[United World Colleges]]"
   - "[[International School of Geneva]]"
   - "[[A Nation at Risk 1983]]"
+  - "[[United Nations International School]]"
   - "[[Global Campaign for Education]]"
+  - "[[SAT]]"
+  - "[[College Board]]"
   - "[[Sputnik Shock 1957]]"
   - "[[Gaokao]]"
   - "[[China Integrated Circuit Industry Investment Fund]]"
@@ -90,7 +93,7 @@ related_theories:
   - "[[Theory of Mind]]"
 status: draft
 created: 2026-09-01
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 ---
 
@@ -178,7 +181,7 @@ updated: 2026-12-08
 > IB 的创建者首先把跨国学生集中的[[International Schools\|国际学校]]视为稳定核心，继而推想两类机构会自然接续：学术实力强、重视大学升学的精英预科学校，以及需要[[General Education\|通识教育]]和转学资格的两年制社区学院。三类学校看似分别具有国际使命、学术能力与升学接口，但后两条路径都没有形成持续增长。失败并非简单表示学校“不喜欢 IB”，而是暴露出采用必须同时满足三个条件：现有课程存在未被填补的缺口、学校能独立控制两年实施过程、组织不会因采用而损失已有利益（pp. 131–134）。
 
 > [!evidence-grid] 原先预期的国际学校核心
-> - **联合国国际学校（UNIS）** 直接服务多国学生，国际资格与学校日常生源结构一致，因此不是额外附加项目，而是对既有办学问题的回应。
+> - **[[United Nations International School|联合国国际学校]]（UNIS）** 直接服务多国学生，国际资格与学校日常生源结构一致，因此不是额外附加项目，而是对既有办学问题的回应。
 > - **华盛顿国际学校** 联合创办人兼校长多萝西·古德曼（Dorothy Goodman）此后十年持续在 IB 各理事机构发挥重要作用，说明早期采用不仅依赖学校类型，也依赖能够连接学校与 IB 组织的个人推动者。
 > - **纽约英美学校与旧金山法美学校** 同样位于跨国人口流动明显的城市，为不同国别课程和大学资格之间的衔接提供了直接需求。
 > - **[[United World Colleges\|联合世界书院]]** 加拿大太平洋地区的皮尔逊联合世界书院与新墨西哥州美国西部的阿曼德·哈默联合世界书院后来加入，使[[International Education\|国际教育]]使命、寄宿制跨国生源和 IB 文凭形成高度一致的组合（p. 131）。
@@ -249,7 +252,7 @@ updated: 2026-12-08
 ### 主题二　分权、外部考试先例与质量危机形成制度机会结构
 
 > [!claim] 北美扩张需要“采用权限、制度接口与改革需求”同时出现
-> 北美公立高中大规模采用 IB，并不能只用课程质量解释。地方分权使单个学校和学区拥有引入外部课程的权限；大学理事会、SAT 与 AP 为私人机构跨越高中—大学边界建立了先例；持续数十年的学术标准焦虑，又让学校主动寻找比单科加深更完整的改革方案。三者分别回答“能不能采用”“如何获得外部承认”和“为什么此时愿意采用”，共同构成 IB 从少数试验点扩展为公立高中项目的制度[[Opportunity Structure|机会结构]]（pp. 134–140）。
+> 北美公立高中大规模采用 IB，并不能只用课程质量解释。地方分权使单个学校和学区拥有引入外部课程的权限；大学理事会、[[SAT]] 与 AP 为私人机构跨越高中—大学边界建立了先例；持续数十年的学术标准焦虑，又让学校主动寻找比单科加深更完整的改革方案。三者分别回答“能不能采用”“如何获得外部承认”和“为什么此时愿意采用”，共同构成 IB 从少数试验点扩展为公立高中项目的制度[[Opportunity Structure|机会结构]]（pp. 134–140）。
 
 > [!contrast-table] 分权程度决定 IB 是少数试验还是多点扩散
 > | 教育治理结构 | 课程控制 | 成绩标准控制 | IB 可以采取的进入方式 | 实际扩散形态 |
@@ -271,7 +274,7 @@ updated: 2026-12-08
 ---
 
 > [!claim] 外部考试先例逐步把“大学筛选”推进为“高中课程塑造”
-> 美国高中标准分散，高等教育却需要跨地区比较申请者，由此产生了校外考试的制度空间。1900 年后的大学入学考试委员会先提供共同科目考试；1926 年后的 SAT 把重心转向大学学习能力筛选；1950 年代中期的 AP 又重新进入课程与学业标准领域。IB 继承的不是某一种考试形式，而是私人组织可以为地方高中提供外部大纲、考试和大学分班承认这一制度合法性（pp. 135–136）。
+> 美国高中标准分散，高等教育却需要跨地区比较申请者，由此产生了校外考试的制度空间。1900 年后的[[College Board|大学入学考试委员会]]先提供共同科目考试；1926 年后的 SAT 把重心转向大学学习能力筛选；1950 年代中期的 AP 又重新进入课程与学业标准领域。IB 继承的不是某一种考试形式，而是私人组织可以为地方高中提供外部大纲、考试和大学分班承认这一制度合法性（pp. 135–136）。
 
 > [!contrast-table] College Board、SAT、AP 与 IB 的功能递进
 > | 制度 | 时间与规模 | 核心功能 | 对高中课程的介入 | 留给 IB 的空间 |

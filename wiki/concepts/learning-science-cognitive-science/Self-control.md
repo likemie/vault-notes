@@ -8,7 +8,7 @@ aliases:
 summary: "个体在目标导向活动中主动调节注意、情绪与冲动反应以实现长远目标的非认知心理能力。在学习科学中，它构成了元认知调节与社会情感能力的底层基础，表现为反应抑制、情绪稳定与任务切换，对学业持久性与课堂适应具有关键支撑作用。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 53
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -75,6 +75,7 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[Education Endowment Foundation]]"
+  - "[[SAT]]"
   - "[[EEF Teaching and Learning Toolkit]]"
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
@@ -83,7 +84,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 （自我控制）
@@ -165,7 +166,7 @@ updated: 2026-12-12
 > **非认知对学业增益的底层支撑** 自我控制是学生调用高阶[[Learning Strategies|学习策略]]的先决条件，有别于孤立的品格表现。在英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）的实证证据体系中，自我控制与自我调节构成了教学与学习工具箱中“[[Metacognition\|元认知]]与自我调节”（Metacognition and Self-regulation）策略的核心基底，能够为中小学学童带来平均 7 个月的额外学业进展（$+7$ months progress）。当学生能够有效抵御即时诱惑并维持任务注意时，[[Higher-Order Thinking Skills\|高阶思维]]与探究活动才能在课堂中持续展开。
 
 > [!claim] Mischel et al. (1989); Duckworth and Seligman (2005)
-> **延迟满足对长期成就的因果效应** 经典纵向[[Cohort Study\|追踪研究]]表明，儿童期展现出的延迟满足与冲动控制能力对青少年时期的标准化统考成绩（SAT/GCSE）、身心健康与社会流动具有强稳健的预测效力，甚至超越智力测验（IQ）的独立解释方差，确立了自我控制在全人发展因果网络中的枢纽地位。
+> **延迟满足对长期成就的因果效应** 经典纵向[[Cohort Study\|追踪研究]]表明，儿童期展现出的延迟满足与冲动控制能力对青少年时期的标准化统考成绩（[[SAT]]/GCSE）、身心健康与社会流动具有强稳健的预测效力，甚至超越智力测验（IQ）的独立解释方差，确立了自我控制在全人发展因果网络中的枢纽地位。
 
 ---
 

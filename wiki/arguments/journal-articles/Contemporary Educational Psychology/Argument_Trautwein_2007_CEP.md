@@ -51,6 +51,7 @@ related_concepts:
   - "[[Engineering Education]]"
   - "[[Discourse]]"
   - "[[Critical Thinking]]"
+  - "[[Open-Mindedness]]"
   - "[[Scientific Paradigm]]"
   - "[[Tracking]]"
   - "[[Cumulative Innovation]]"
@@ -72,6 +73,7 @@ related_methods:
   - "[[Trend Study]]"
   - "[[Effect Size]]"
   - "[[Longitudinal Study]]"
+  - "[[Model Fit Indices in SEM and CFA]]"
   - "[[Intraclass Correlation Coefficient]]"
   - "[[Multiple Regression]]"
   - "[[Cross-sectional Study]]"
@@ -84,6 +86,7 @@ related_instruments:
 related_persons:
   - "[[Ulrich Trautwein]]"
 related_facts:
+  - "[[Gymnasium]]"
   - "[[TOSCA]]"
   - "[[TIMSS]]"
   - "[[Nobel Prize in Physiology or Medicine]]"
@@ -94,14 +97,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-08-19
-updated: 2026-12-06
+updated: 2026-12-19
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Trautwein_2007_CEP"
 argument_key: "Argument_Trautwein_2007_CEP"
 argument_display_title: "Epistemological beliefs, school achievement, and college major: A large-scale longitudinal study on the impact of certainty beliefs"
 argument_kind: "journal-article"
-argument_related_count: 61
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -120,7 +123,7 @@ issuing_organization: ""
 > 科学知识确定性信念是独立于认知能力与家庭阶层背景的负向学业成就预测源，并在因果链条上部分中介了认知能力与家庭文化资本对学业成绩的促进效应；不同学科间的认识论信念分化同时受自我选择与[[Disciplinary Socialization\|学科社会化]]的双重机制驱动——高中毕业生在专业选择前已存在显著的[[Epistemology\|认识论]]自我分流，而大学就读经验则进一步拉大了“硬科学/应用学科”与“软科学/人文学科”之间的认识论鸿沟。由 [[Ulrich Trautwein]] 与 Oliver Lüdtke 主导的这一研究确立了认识论信念的大样本纵向因果解释力。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 德国巴登-符腾堡州 90 所代表性高级文理中学（Gymnasium）高三毕业生在高中毕业阶段（Time 1，T1，样本量 Sample Size $N = 2854$）及其在升入全德近百所高校两年后的大学追踪阶段（Time 2，T2，$N = 1094$）的队列（中等教育转型与学术职业追踪项目 [[TOSCA\|Transformation of the Secondary School System and Academic Careers]]，[[TOSCA]]）。
+> - **对象** 德国巴登-符腾堡州 90 所代表性高级[[Gymnasium|文理中学]]（Gymnasium）高三毕业生在高中毕业阶段（Time 1，T1，样本量 Sample Size $N = 2854$）及其在升入全德近百所高校两年后的大学追踪阶段（Time 2，T2，$N = 1094$）的队列（中等教育转型与学术职业追踪项目 [[TOSCA\|Transformation of the Secondary School System and Academic Careers]]，[[TOSCA]]）。
 > - **张力** 既往关于认识论信念与学业表现关系的研究结果充满矛盾且[[Sample Size Determination\|样本量]]普遍较小，未能有效排除智力与家庭资本等关键第三[[Variable\|变量]]混淆；既往关于学科认识论差异的研究多为横截面设计，无法在分析上有效分离生源先验选择效应与大学环境社会化效应。
 > - **贡献** 首次基于大规模代表性两波纵向追踪数据，运用潜变量结构方程模型（Structural Equation Modeling，[[Causal Modeling\|SEM]]）确立了确定性信念对学业表现的独立净效应与中介机制，并从纵向因果面板上证实了学科专业分化中的“先验自我选择—后继学科社会化”复合发展机制。
 
@@ -321,7 +324,7 @@ issuing_organization: ""
 > - **什么是中介效应（Mediation Effect）？** 
 >   中介分析用于探索“自变量通过什么内部桥梁传递给因变量”。本模型发现：高认知能力（$\beta = -0.15$）与高文化资本（$\beta = -0.13$）首先降低了学生的确定性信念，而较低的确定性信念又转化为更高的学业成绩（$\beta = -0.15$）。这意味着：聪明孩子的智力优势、书香门第的文化优势，**不仅**直接体现在做题效率上，**而且**部分通过帮助孩子建立起“敢于怀疑绝对真理、接纳理论暂时性”的成熟知识观，进而间接赋能其高阶学业表现。
 > - **模型拟合指标（Model Fit Indices）判定标准** 
->   - **$\text{TLI} = .952$（Tucker-Lewis 指数）** 取值通常在 0 到 1 之间，一般要求 $> .90$（大于 .95 为极优）。.952 说明理论构建的因果路径能非常优秀地拟合实际观测数据。
+>   - **$\text{[[Model Fit Indices in SEM and CFA|TLI]]} = .952$（Tucker-Lewis 指数）** 取值通常在 0 到 1 之间，一般要求 $> .90$（大于 .95 为极优）。.952 说明理论构建的因果路径能非常优秀地拟合实际观测数据。
 >   - **$\text{RMSEA} = .033$（近似误差均方根）** 衡量理论模型与真实总体之间的残差差异，一般要求 $< .05$ 为优秀。此处仅 .033，说明模型与现实的拟合误差极小。
 >   - **$\text{SRMR} = .025$（标准化残差均方根）** 要求 $< .08$。此处仅 .025，表明预测协方差与实际观测协方差的平均误差极低。
 > - **复合抽样校正（Type=Complex）的必要性** 学生是嵌套在 90 所学校中的。同一所中学的学生由于共享老师和校风，彼此的回答存在一定相似性（[[Intraclass Correlation Coefficient\|组内相关系数]] ICC $< .10$）。如果不作校正，统计软件会低估标准误，导致假阳性错误（Type I Error）；Type=Complex 调整了聚类效应，使得模型给出的显著性检验（$p < .001$）诚实而稳健。
@@ -433,7 +436,7 @@ issuing_organization: ""
 > [!exegesis]- 科学知识暂时性案例：胃溃疡病因认识的[[Paradigm\|范式]]转变与科学史对照
 > - **历史上的“医学铁律”与确定性迷思** 在 20 世纪的大部分时间里，主流医学教科书与临床权威均将胃溃疡牢固地界定为是由“心理社会压力（Psychosocial Stress）与胃酸分泌过多”所直接引发的确定事实。基于这一权威定论，全球医学界与制药工业耗费数十亿美元开发抑酸药物（如 H2 受体阻滞剂）并推行心理减压疗法。在当时的医学生与大众认知中，这一病因机制被视为无可辩驳的客观真理。
 > - **颠覆性实证突破与范式革命** 澳大利亚学者 Barry Marshall 与 Robin Warren 在胃黏膜活检中发现了幽门螺杆菌（*Helicobacter pylori*），并提出胃炎与胃溃疡的根源是细菌感染而非心理压力。这一革命性假说在提出初期遭遇了整个医学共同体的强烈抵制与嘲讽，因为当时的“确定科学常识”认为强酸性的胃液中不可能有任何细菌存活。Marshall 甚至亲自吞服幽门螺杆菌培养液诱发胃炎并成功用抗生素自愈，从而确立了因果铁证。这一颠覆性研究彻底重构了消化内科学体系，使胃溃疡从一种反复发作的心身慢性病转变为短期抗生素即可彻底根治的感染性疾病，两位学者因此荣膺 2005 年[[Nobel Prize in Physiology or Medicine\|诺贝尔生理学或医学奖]]（[[Nobel Prize in Physiology or Medicine]]）。
-> - **案例对科学教育的核心启示** 这一科学史经典案例生动地表明：哪怕是在最讲求客观实验证据的医学与生命科学中，即便是写进权威教科书数十年的“定论”，也随时可能被更具穿透力的新证据所推翻。科学知识是在假说竞争、证据博弈与不断证伪中演进的动态过程，具有持续修正的开放性。
+> - **案例对科学教育的核心启示** 这一科学史经典案例生动地表明：哪怕是在最讲求客观实验证据的医学与生命科学中，即便是写进权威教科书数十年的“定论”，也随时可能被更具穿透力的新证据所推翻。科学知识是在假说竞争、证据博弈与不断证伪中演进的动态过程，具有持续修正的[[Open-Mindedness|开放性]]。
 
 > [!implication]- 破除不当确定性信念的两大可操作科学教学干预路径
 > 1. **干预路径一：引入真实世界争议议题的冲突性证据（Presenting Conflicting Scientific Views on Real-World Issues）** 

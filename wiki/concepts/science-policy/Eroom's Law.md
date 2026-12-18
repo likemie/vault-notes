@@ -7,7 +7,7 @@ aliases:
 summary: "生物医药与科学研发经济学中的核心经验规律（摩尔定律 Moore Law 的反向拼写）：指尽管计算机算力、高通量筛选与基因测序技术呈指数级进步，通胀调整后每十亿美元研发投入所产生的新药获批数量却呈现每九年减半的长期指数级下降趋势；在更广阔的科学政策视阈下，该定律用于表征当代科研边际生产率普遍放缓、行政合规成本膨胀与既有研发组织范式陷入瓶颈的系统性困境。"
 type: concept
 domain: "science-policy"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -45,6 +45,7 @@ related_instruments: []
 related_persons:
   - "[[Michael Kratsios]]"
 related_facts:
+  - "[[Food and Drug Administration]]"
   - "[[Genesis Mission]]"
   - "[[National Institutes of Health]]"
   - "[[Science A New Golden Age 2026]]"
@@ -55,13 +56,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 ---
 
 > [!def] Eroom's Law
-> **厄鲁姆定律（Eroom's Law）** 是生物医药研发经济学与国家科学政策中的经典经验规律，其名称为信息科学中“摩尔定律”（Moore's Law）的反向拼写。该定律由杰克·斯坎内尔（Jack Scannell）等学者于 2012 年提出，指在过去数十年中，尽管高通量筛选、生物信息学、计算化学与基因组测序工具呈现指数级进步，但全球经通胀调整后 **“每 10 亿美元研发支出所获批的新药数量（FDA approvals per billion USD）大体每 9 年减半”**。在当代科学政策与[[Metascience|元科学]]视阈下，厄鲁姆定律被广泛引申为表征现代前沿科研中研发投入成倍激增而边际产出效率反而持续放缓的系统性“生产率悖论”。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 13–15)]]
+> **厄鲁姆定律（Eroom's Law）** 是生物医药研发经济学与国家科学政策中的经典经验规律，其名称为信息科学中“摩尔定律”（Moore's Law）的反向拼写。该定律由杰克·斯坎内尔（Jack Scannell）等学者于 2012 年提出，指在过去数十年中，尽管高通量筛选、生物信息学、计算化学与基因组测序工具呈现指数级进步，但全球经通胀调整后 **“每 10 亿美元研发支出所获批的新药数量（[[Food and Drug Administration|FDA]] approvals per billion USD）大体每 9 年减半”**。在当代科学政策与[[Metascience|元科学]]视阈下，厄鲁姆定律被广泛引申为表征现代前沿科研中研发投入成倍激增而边际产出效率反而持续放缓的系统性“生产率悖论”。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 13–15)]]
 
 > [!concept-lens|notitle]
 > - **含义** 揭示了技术工具的算力进步难以自发转化为前沿科学发现与终端产品转化的线性加速。

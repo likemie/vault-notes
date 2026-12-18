@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 18
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 21
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1969"
 died: ""
 lifespan: "1969–至今"
@@ -37,9 +37,12 @@ related_theories:
   - "[[Knowledge Building Theory]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Alexandre de Rhodes]]"
 related_facts:
+  - "[[College Board]]"
   - "[[Common Core State Standards]]"
+  - "[[SAT]]"
   - "[[National Governors Association]]"
   - "[[Council of Chief State School Officers]]"
   - "[[Achieve]]"
@@ -52,14 +55,14 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-11-02
+updated: 2026-12-19
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国当代著名教育政策改革家、课程大纲设计者与教育企业家，学生成就伙伴组织（Student Achievement Partners）联合创始人，美国大学理事会（College Board）第九任首席执行官兼总裁。
-> - **核心角色** 被全美教育界与公众媒体普遍定性为[[Common Core State Standards|共同核心州立标准]]（CCSS）的“总设计师”（Architect of the Common Core）。他在研制阶段直接主持英语语言艺术（ELA）与读写能力标准的起草工作，确立了以“文本复杂度”、“基于文本证据的精读”与“跨学科非虚构阅读”为核心的全新教学哲学，并随后主导了全美 SAT 考试的全面改革以对标该套标准。
+> - **身份位置** 美国当代著名教育政策改革家、课程大纲设计者与教育企业家，学生成就伙伴组织（Student Achievement Partners）联合创始人，[[College Board|美国大学理事会]]（College Board）第九任首席执行官兼总裁。
+> - **核心角色** 被全美教育界与公众媒体普遍定性为[[Common Core State Standards|共同核心州立标准]]（CCSS）的“总设计师”（Architect of the Common Core）。他在研制阶段直接主持英语语言艺术（ELA）与读写能力标准的起草工作，确立了以“文本复杂度”、“基于文本证据的精读”与“跨学科非虚构阅读”为核心的全新教学哲学，并随后主导了全美 [[SAT]] 考试的全面改革以对标该套标准。
 > - **代表贡献** 主持研制 [[Common Core State Standards|CCSS]] 英语语言艺术与历史/科学技术学科读写标准；联合创立学生成就伙伴组织；全面主导 2016 年 SAT 考试改革；出版并推广《核心教学转向》（*Key Instructional Shifts*）。
 
 > [!citation-card] 科尔曼作为通用标准核心起草者的制度定性
@@ -70,7 +73,7 @@ updated: 2026-11-02
 ---
 
 > [!timeline] 生平与职涯
-> - **1990年代** 毕业于耶鲁大学获得历史与英国文学学士学位，荣获罗德学者奖学金前往牛津大学与剑桥大学深造英国古典文学，深受西方经典文本细读与公理化论证传统浸润。
+> - **1990年代** 毕业于耶鲁大学获得历史与英国文学学士学位，荣获[[Alexandre de Rhodes|罗德]]学者奖学金前往牛津大学与剑桥大学深造英国古典文学，深受西方经典文本细读与公理化论证传统浸润。
 > - **2000年** 创立成长网络公司（The Grow Network），开发将大规模标准化统考数据转化为教师日常教学诊断报告的信息系统，该公司后被麦格劳-希尔教育集团收购。
 > - **2007年** 联合贾森·津巴（Jason Zimba）与休·皮门特尔创立非营利智库学生成就伙伴组织（Student Achievement Partners），专注于研究如何提升全美弱势学生的大学与就业[[Competitiveness|竞争力]]。
 > - **2009–2010年** 受[[National Governors Association|全国州长协会]]（NGA）与[[Council of Chief State School Officers|州首席教育官理事会]]（CCSSO）正式聘任，出任 [[Common Core State Standards|CCSS]] 英语语言艺术与读写标准首席起草人，全美巡回向各州政要宣讲标准的教学转向。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 13, 22)]]

@@ -10,7 +10,7 @@ subtype: organization
 region: "us"
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 13
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Authentic Assessment]]"
   - "[[Examination-Oriented Education]]"
   - "[[Emergence]]"
+  - "[[Achievement Gap]]"
   - "[[Test-Based Accountability]]"
   - "[[Paradigm]]"
 related_theories: []
@@ -35,6 +36,7 @@ related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[SAT]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Opt-Out Movement]]"
   - "[[Race to the Top]]"
@@ -46,14 +48,14 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 > [!claim] 核心定位
 > 国家公正与公开测试中心（National Center for Fair & Open Testing，简称 FairTest）是美国倡导教育评价改革与反对[[Standardized Tests|标准化测验]]误用的先锋独立非营利组织，长期充当公民社会抵制高利害问责的理论与法律支持中枢。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 1985 年由一批反歧视倡导者、民权活动家及教育测量专家在马萨诸塞州联合创设，早期主要针对 SAT、ACT 等大学入学考试中的种族、性别及阶层文化偏见展开调查。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
+> - **成立时间 / 创设背景** 1985 年由一批反歧视倡导者、民权活动家及教育测量专家在马萨诸塞州联合创设，早期主要针对 [[SAT]]、ACT 等大学入学考试中的种族、性别及阶层文化偏见展开调查。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 > - **总部地点 / 业务辐射** 总部位于美国马萨诸塞州，业务辐射全美 50 个州的 K-12 基础教育学区与高等院校。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 > - **法人属性与经费基础** 独立免税非营利机构（501(c)(3)），主要依托慈善基金会无条件资助、公共小额捐赠以及研究报告版权与咨询服务维持运营。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 > - **核心宗旨与法定职责** 终结滥用标准化考试对学生、教师及学校造成的制度性伤害，促进公平、无偏见且对教学有建设性指导价值的[[Authentic Assessment|真实性评价]]体系。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
@@ -114,7 +116,7 @@ updated: 2026-12-18
 > - **公职选举渗透度** 具有[[Opt-Out Movement|退考运动]]背景的家长与倡导者在地方学区委员会选举中的当选席位。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 
 > [!finding-cards] 影响与体系成效
-> - **填补教师工会的集体行动盲区** 当主要教师工会因担心被指责漠视学生学业差距而陷入战略犹疑时，FairTest 支持的退考运动以家长为主体开辟了反抗新战线，突破了职业工会的行动局限。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 260–261)]]
+> - **填补教师工会的集体行动盲区** 当主要教师工会因担心被指责漠视学生[[Achievement Gap|学业差距]]而陷入战略犹疑时，FairTest 支持的退考运动以家长为主体开辟了反抗新战线，突破了职业工会的行动局限。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 260–261)]]
 > - **迫使政府降低测验利害与频次** 强力推动了纽约州等地方当局暂停将测试与教师评价硬性挂钩，并大幅缩减了中小学统考时长与施测科目。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 > - **从体制外抗争向体制内决策转变** 促成了退考运动领袖与家长进入官方学区委员会，使基层教育抵抗力量直接参与学区教育政策制订。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 261)]]
 

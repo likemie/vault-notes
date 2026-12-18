@@ -34,6 +34,7 @@ related_concepts:
   - "[[Innovation Park]]"
   - "[[Grandes Ecoles]]"
   - "[[Technology Transfer Office]]"
+  - "[[Student Attitude]]"
   - "[[Concierge Service]]"
   - "[[Boundary Spanner]]"
   - "[[Research Universities]]"
@@ -46,6 +47,7 @@ related_concepts:
   - "[[Hypothesis]]"
 related_theories:
   - "[[Triple Helix]]"
+  - "[[Institutional Logics]]"
   - "[[Organizational Culture]]"
 related_methods:
   - "[[Questionnaire]]"
@@ -58,22 +60,24 @@ related_facts:
   - "[[National Science Foundation]]"
   - "[[University Industry Demonstration Partnership]]"
   - "[[University Inc]]"
+  - "[[Food and Drug Administration]]"
+  - "[[McKinsey & Company]]"
 related_arguments: []
 sources:
   - "[[books/Hall_Boccanfuso_2025_Springer/Ch3_Boccanfuso_Hall_2025|Ch3_Boccanfuso_Hall_2025]]"
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-05-27
-updated: 2026-10-30
+updated: 2026-12-19
 subtype: book-chapter
 publication_type: book
 title: "Argument_Boccanfuso_Hall_2025_OrgStrategy"
 argument_key: "Argument_Boccanfuso_Hall_2025_OrgStrategy"
 argument_display_title: "Organization and strategy for university-industry relationships"
 argument_kind: "book"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 43
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
 book_title: "University-Industry Collaboration: Innovation at the Interface"
 year: 2025
@@ -182,7 +186,7 @@ citation_aliases:
 
 基于对八位资深产学参与官员的访谈，四类成功特征被归纳出来（Table 3.3, p.60）：
 
-- **态度（Attitudes）** 大学内部跨单位合作、追求持久关系而非一次性交易、强调互利而非单方受益、灵活克服组织障碍、将诉讼视为最后手段而非第一选项、以服务心态面对产业伙伴
+- **[[Student Attitude|态度]]（Attitudes）** 大学内部跨单位合作、追求持久关系而非一次性交易、强调互利而非单方受益、灵活克服组织障碍、将诉讼视为最后手段而非第一选项、以服务心态面对产业伙伴
 - **经验与能力（Experience & Capabilities）** 产学合作官员最好有产业界工作经验（了解企业的语言和节奏）、有创业经历（理解从实验室到市场的路径）、引入实践教授（professors of practice，有丰富产业背景的教师）
 - **服务（Services）** 创新园区硬件、跨多个研究者的知识产权打包（降低企业逐一谈判的成本）、C 级高管对接、[[Concierge Service|礼宾服务]]（concierge service）、主动接触潜在产业伙伴（而非坐等企业找上门）、产业关系官员对合作关系全生命周期的管理
 - **属性（Attributes）** 赋权的联盟经理/[[Boundary Spanner|边界跨越者]]（有实权而非仅传递信息）、商业情报与技术预测支持决策、清晰传达的产学合作规范、整合研究-教育-经济发展的统一产业对接窗口、校长或教务长层面的明确战略、与产业方向对齐的大学重点领域、与产学合作兼容的大学政策
@@ -224,7 +228,7 @@ citation_aliases:
 整体来看，在八个活动领域中，中心办公室被归类为"直接负责"（responsible）的总共仅 39 次，而"未提及"（no mention）达 187 次、"不适用"（N/A）14 次。最常见的角色是"导航者"（120 次）或"礼宾"（115 次）。
 
 > [!example|notitle]
-> 这个发现的深层含义是：**大学内部的权力分布在院系和专业单位手中，不在中心办公室手中**。中心办公室可以介绍一家生物技术公司认识医学院的教授（导航），可以帮助协调第一次会谈（礼宾），但临床试验协议的具体条款一定是由临床试验办公室来谈判的——因为这个办公室才真正理解 FDA 法规、患者隐私保护（HIPAA）和[[Institutional Review Board\|机构审查委员会]]（IRB）的要求。中心办公室没有、也不可能有取代这些专业单位的知识和权力。
+> 这个发现的深层含义是：**大学内部的权力分布在院系和专业单位手中，不在中心办公室手中**。中心办公室可以介绍一家生物技术公司认识医学院的教授（导航），可以帮助协调第一次会谈（礼宾），但临床试验协议的具体条款一定是由临床试验办公室来谈判的——因为这个办公室才真正理解 [[Food and Drug Administration|FDA]] 法规、患者隐私保护（HIPAA）和[[Institutional Review Board\|机构审查委员会]]（IRB）的要求。中心办公室没有、也不可能有取代这些专业单位的知识和权力。
 >
 > 这其实是一个组织结构的基本悖论：最了解产学合作全局的人（中心办公室）没有权力签合同；有权力签合同的人（各专业单位）不了解产学合作的全局。
 
@@ -252,7 +256,7 @@ citation_aliases:
 - 产业关系官员本身也**分布在组织的各个角落** 平均 26% 在学院/系（嵌入学术单位），25% 在中央科研办公室，16% 在中央发展部门，仅 14% 在专门的产业关系办公室
 
 > [!example|notitle]
-> 这个数据揭示了一个有趣的组织现象：**即使大学设立了"中心产业关系办公室"，大部分产业关系官员其实不在这个办公室里工作**。他们分散在工学院、商学院、医学院——各自服务各自的产业伙伴。中心办公室的官员可能了解化学公司 DuPont 和工学院之间的合作，但他们未必知道商学院和 McKinsey 之间有什么安排。这导致了一个结构性困境：大学对产业界的"面孔"不是一张，而是几十张——每张面孔只知道自己的那一小块。
+> 这个数据揭示了一个有趣的组织现象：**即使大学设立了"中心产业关系办公室"，大部分产业关系官员其实不在这个办公室里工作**。他们分散在工学院、商学院、医学院——各自服务各自的产业伙伴。中心办公室的官员可能了解化学公司 DuPont 和工学院之间的合作，但他们未必知道商学院和 [[McKinsey & Company|McKinsey]] 之间有什么安排。这导致了一个结构性困境：大学对产业界的"面孔"不是一张，而是几十张——每张面孔只知道自己的那一小块。
 
 ---
 
@@ -287,7 +291,7 @@ citation_aliases:
 
 ---
 
-**步骤 11：大学想要"高层对接"，企业想要"知识产权打包"——分歧背后的制度逻辑**
+**步骤 11：大学想要"高层对接"，企业想要"知识产权打包"——分歧背后的[[Institutional Logics|制度逻辑]]**
 
 大学对"C 级高管对接"的重视和企业对"知识产权打包"的重视，反映了第一章建立的两种制度逻辑(pp.67–68)：
 

@@ -11,7 +11,7 @@ aliases:
 summary: "由澳大利亚莫纳什大学 Q 项目提出的研究使用理论框架，将质量使用界定为对适切研究证据的审慎参与与实施，受个体、组织与系统多层使能构件协同支持，提炼出六大实践特征并广泛应用于学校实践与跨国政策生态诊断"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 52
+theory_related_count: 53
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Evidence-Based Policy-Making]]"
   - "[[Unit of Analysis]]"
   - "[[Literature Search]]"
+  - "[[Science of Reading]]"
   - "[[Academic Achievement]]"
   - "[[Discourse]]"
   - "[[Research Impact]]"
@@ -85,7 +86,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-12-06
+updated: 2026-12-19
 ---
 
 ---
@@ -177,7 +178,7 @@ updated: 2026-12-06
 > | **系统级影响维度**<br>[[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022)]] | 宏观政策与督导机制是促进还是挤压了深思熟虑对话？中介资源如何分布？ | 督导评估指标、知识中介岗位分布统计、政策咨询机制文本。 | 存在嵌入式中介与对话空间为正向使能；仅考核表面达标率并挤压研讨时间为反向抑制。 |
 
 > [!exegesis]- 从理论到材料的一次完整分析
-> - **现象与问题** 一所普通公立中学推行基于阅读科学的教学改进，但历时一年后教师抵触强烈，教学无实质变化。
+> - **现象与问题** 一所普通公立中学推行基于[[Science of Reading|阅读科学]]的教学改进，但历时一年后教师抵触强烈，教学无实质变化。
 > - **维度与材料** 收集校内排程表、教师工作量日志、教研组会议纪要及访谈记录。从适切性维度发现校方下发的系大学实验室理想环境报告，脱离该校多语言弱势生源现实；从审慎度维度发现校方仅在全校大会单向宣讲，缺乏研讨；从组织维度发现教师未获专有教研时间，70% 需周末加班研读，且校长未曾参与课堂听课示范。
 > - **综合判读** 该校研究使用的形式化异化，根源于证据不适切、缺乏审慎审议机制、时间赤字与领导示范缺位等多层使能条件的系统性掣肘。
 > - **结论强度** 该分析指明了阻碍常态化研究使用的组织与情境机制，为学校重构排程与校本化选材提供了直接依据，但并不直接证明阅读干预对学生考试分数的绝对因果[[Effect Size|效应量]]。

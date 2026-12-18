@@ -9,7 +9,7 @@ aliases:
 summary: "William Perry提出的认识论认知开创性阶段发展理论，描述大学生在知识本质、真理与权威认知上从二元论、多元论、相对主义到相对主义内承诺的演进轨迹。"
 type: theory
 theory_field: "educational-psychology"
-theory_related_count: 35
+theory_related_count: 36
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -56,10 +56,11 @@ related_methods:
   - "[[Qualitative Research]]"
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
-related_persons: []
+related_persons:
+  - "[[Marcia Baxter Magolda]]"
 status: active
 created: 2026-08-13
-updated: 2026-11-11
+updated: 2026-12-19
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-11-11
 > - **解释对象** 大学生在面对多元、冲突的高等教育学术与文化环境时，其对知识、真理、价值观与权威角色的认知结构转变过程。
 > - **理论问题** 学习者如何理解[[Certainty of Knowledge\|知识的确定性]]？当权威发生分歧或知识出现相对性时，个体如何从被动接收真理演进为主动的意义建构者与责任承担者？
 > - **理论类型** 发生认识论取向的微观发展阶段模型（Cognitive-developmental stage model）。
-> - **知识位置** 教育心理学与大学教学论中关于[[Epistemic Cognition\|认识论认知]]（Epistemic Cognition）研究的历史基石与奠基[[Paradigm\|范式]]，直接启发了后续一系列认识论模型（如 Belenky et al.、Baxter Magolda、King & Kitchener）。[[Argument_Hofer_1997_RER\|(Hofer & Pintrich, 1997, p. 90)]]
+> - **知识位置** 教育心理学与大学教学论中关于[[Epistemic Cognition\|认识论认知]]（Epistemic Cognition）研究的历史基石与奠基[[Paradigm\|范式]]，直接启发了后续一系列认识论模型（如 Belenky et al.、[[Marcia Baxter Magolda|Baxter Magolda]]、King & Kitchener）。[[Argument_Hofer_1997_RER\|(Hofer & Pintrich, 1997, p. 90)]]
 
 > [!claim] 核心主张
 > 大学生的智力与认识论发展并非零散经验的线性累加，而是经历了一个从“非黑即白的绝对权威依赖（二元论）”，走向“人人皆有理的主观并存（多元论）”，进而跃迁至“依语境证据评估知识（相对主义）”，并最终在不确定世界中确立自我价值与学术使命（相对主义内的承诺）的阶梯式质变过程。[[Argument_Hofer_1997_RER\|(Hofer & Pintrich, 1997, p. 91)]]

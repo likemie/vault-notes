@@ -53,6 +53,7 @@ related_methods:
 related_persons: []
 related_facts:
   - "[[Alliance for Southern California Innovation]]"
+  - "[[Food and Drug Administration]]"
   - "[[National Science Foundation]]"
   - "[[First Look SoCal]]"
   - "[[National Institutes of Health]]"
@@ -71,14 +72,14 @@ sources:
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-05-29
-updated: 2026-12-12
+updated: 2026-12-19
 subtype: book-chapter
 publication_type: book
 title: "Argument_Gilison_Wilson_2025_UniversityStartups"
 argument_key: "Argument_Gilison_Wilson_2025_UniversityStartups"
 argument_display_title: "University-based startups and entrepreneurship: A practical guide for industry collaboration"
 argument_kind: "book"
-argument_related_count: 48
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -118,7 +119,7 @@ citation_aliases:
 1. 宿舍创业叙事——学生在宿舍想出点子然后辍学创建下一个 Facebook——深深嵌入了社会对创新的集体想象。这种叙事之所以流行，部分是因为它迎合了我们对"个人英雄主义"的文化偏好：一个年轻人单枪匹马改变世界。但[[University Spin-Out|大学衍生企业]]的现实路径与此截然不同：它们从实验室研究项目起步，路径漫长而艰难，依赖团队的坚持和来自市场的持续输入，而非个人灵感与才华(pp.141-142)。
 
 > [!example|notitle]
-> 一个典型的混淆是：把聪明的本科生在宿舍创建社交应用，与一位博士后花五年研发癌症早筛技术然后试图创建公司，当作同一类"大学创业"来讨论。两者在技术成熟度、资金需求、监管路径和团队构成上的差异至少差一个数量级。前者可能只需要几台电脑和一个好想法，后者需要数百万美元的实验室设备、多年的临床验证、FDA 审批流程，以及一个既懂科学又懂商业的跨学科团队。
+> 一个典型的混淆是：把聪明的本科生在宿舍创建社交应用，与一位博士后花五年研发癌症早筛技术然后试图创建公司，当作同一类"大学创业"来讨论。两者在技术成熟度、资金需求、监管路径和团队构成上的差异至少差一个数量级。前者可能只需要几台电脑和一个好想法，后者需要数百万美元的实验室设备、多年的临床验证、[[Food and Drug Administration|FDA]] 审批流程，以及一个既懂科学又懂商业的跨学科团队。
 >
 > 在教育领域，类似的混淆同样存在。一位教育学院的博士生在课堂上做了一个教育技术（Educational Technology, EdTech）原型，被媒体报道为"大学创业新星"，这与一位教育心理学教授基于十年的阅读障碍研究、开发了一套经过[[Randomised Controlled Trials\|随机对照试验]]验证的早期识字评估工具、并正在考虑是否要为此创建一家公司，两者面临的是完全不同的商业化逻辑。前者的原型可能永远停留在课堂展示阶段；后者需要的不仅是技术开发，更是与学区谈判试点、向教育出版商证明产品的循证效果、以及应对教育市场的长采购周期。把两者混为一谈，会严重低估衍生企业所需的系统性支持(pp.141-142)。
 

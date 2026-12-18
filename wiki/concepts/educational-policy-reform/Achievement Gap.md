@@ -8,10 +8,10 @@ aliases:
 summary: "处境有利与处境不利学生群体之间在标准化测验成绩、高中毕业率及大学就读率上的持续性差距，是美国现代教育公平政策与问责改革的核心政策议题。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/equity
   - theme/educational-policy
@@ -39,6 +39,7 @@ related_persons:
   - "[[Yong Zhao]]"
 related_facts:
   - "[[National Assessment of Educational Progress]]"
+  - "[[SAT]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Brookings Institution]]"
 related_arguments:
@@ -66,7 +67,7 @@ updated: 2026-12-19
 ---
 
 > [!feature] 核心要素
-> - **测验成绩落差** 在[[National Assessment of Educational Progress|全国教育进展评估]]（National Assessment of Educational Progress, NAEP）与大学入学测验（Scholastic Assessment Test, SAT）等[[Standardized Tests|标准化测验]]中，非裔与拉丁裔学生的数学和阅读平均表现持续低于白人与亚裔学生。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, p. 23)]]
+> - **测验成绩落差** 在[[National Assessment of Educational Progress|全国教育进展评估]]（National Assessment of Educational Progress, NAEP）与大学入学测验（[[SAT|Scholastic Assessment Test]], SAT）等[[Standardized Tests|标准化测验]]中，非裔与拉丁裔学生的数学和阅读平均表现持续低于白人与亚裔学生。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, p. 23)]]
 > - **教育获得落差** 群体差异进一步延伸至高中毕业率、辍学率以及大学入学率与毕业率，低收入、英语水平受限及残障学生的毕业率显著低于全国平均水平。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 23, 31)]]
 > - **道德与经济双重属性** 差距既违背机会均等的社会正义与民权理念（Ladson-Billings, 2006; Paige & Whitty, 2010），也带来严重的社会与经济成本，直接影响国家经济繁荣与竞争力（Darling-Hammond, 2010; McKinsey & Company, 2009）。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, p. 24)]]
 

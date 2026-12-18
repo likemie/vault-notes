@@ -11,7 +11,7 @@ subtype: program
 region: africa
 fact_region: "africa"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[STEM Education]]"
   - "[[Scaling Up]]"
   - "[[Normal School]]"
+  - "[[Learning Management Systems]]"
   - "[[Multilateral Development Bank]]"
   - "[[Teacher Qualifications]]"
   - "[[Epistemic Dependence]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 # African Virtual University
@@ -75,7 +76,7 @@ updated: 2026-12-08
 
 > [!policy-design] 方案设计
 > - **方案目标** 扩大非洲高等教育尤其是理科[[Normal School|师范教育]]的公平可及性，增强本土高校数字化教学与课程开发能力。
-> - **技术架构演变** 早期阶段采用甚小口径卫星终端（VSAT）技术，自欧美及非洲骨干大学向各受援国高校学习中心单向卫星广播数字讲座并配套双向音频互动；后期全面过渡至互联网开放教育资源平台与学习管理系统。
+> - **技术架构演变** 早期阶段采用甚小口径卫星终端（VSAT）技术，自欧美及非洲骨干大学向各受援国高校学习中心单向卫星广播数字讲座并配套双向音频互动；后期全面过渡至互联网开放教育资源平台与[[Learning Management Systems|学习管理系统]]。
 > - **核心课程模块开发** 重点建设数学、物理、化学、生物、信息技术等基础学科的教师在职培训学位课程，辅以应用计算机与工商管理等通用专业。
 > - **多语种互认框架** 课程方案同步覆盖英语、法语与葡萄牙语三大语系区域，打破殖民历史形成的语言藩篱。
 

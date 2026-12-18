@@ -11,7 +11,7 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Competitiveness]]"
   - "[[ASEAN Way]]"
+  - "[[Horizontal Coordination]]"
   - "[[Discourse]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Global Regionalisms]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-19
 ---
 
 ---
@@ -71,7 +72,7 @@ updated: 2026-11-19
 > - **约束机制** 依托各成员国自主签署批准的多边经济协定与法律文件，辅以非约束性的“东盟经济共同体记分牌”（AEC Scorecard）实施[[Peer Debriefing|同行审议]]，在坚持[[ASEAN Way|东盟方式]]前提下通过渐进自愿协商化解非关税壁垒。
 
 > [!citation-card] 2015 期限对跨部门教育合作的倒逼机制
-> 2007 年，东盟宣布了在 2015 年前完成东盟经济共同体建设的截止期限。这项重大的政治承诺促使经济支柱之外的政策行动者——在我们的研究中即东盟社会文化共同体支柱——在其各自专业领域内加速推进合作……这种现象凸显了高等教育等复杂政策领域的跨部门特征，其有效制定与实施必然需要横向协同。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 153)]]
+> 2007 年，东盟宣布了在 2015 年前完成东盟经济共同体建设的截止期限。这项重大的政治承诺促使经济支柱之外的政策行动者——在我们的研究中即东盟社会文化共同体支柱——在其各自专业领域内加速推进合作……这种现象凸显了高等教育等复杂政策领域的跨部门特征，其有效制定与实施必然需要[[Horizontal Coordination|横向协同]]。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 153)]]
 >
 > *In 2007, ASEAN announced the deadline of 2015 for completing the ASEAN Economic Community. This political commitment propelled policy actors outside of the AEC pillar – in our case, ASEAN Socio-Cultural Community pillar – to advance cooperation in their respective sectors. While readers familiar with the European case may point out this is reminiscent of [[European Commission]]’s 'creeping competence' or the 'spill-over' effect of European integration, it generally emphasises the cross-cutting nature of complex policy areas such as higher education, where effective policy-making and implementation require some horizontal coordination.*
 

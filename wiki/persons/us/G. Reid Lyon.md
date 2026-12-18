@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 26
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -22,6 +22,7 @@ tags:
   - theme/evidence-standards
   - paradigm/positivist
 related_concepts:
+  - "[[Science of Reading]]"
   - "[[Evidence Standards]]"
   - "[[Direct Instruction]]"
   - "[[Phonics Instruction]]"
@@ -40,6 +41,7 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
 related_instruments: []
 related_persons:
+  - "[[Margaret Spellings]]"
   - "[[Ken Goodman]]"
   - "[[Patrick Shannon]]"
 related_facts:
@@ -64,7 +66,7 @@ updated: 2026-12-19
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代神经心理学家、联邦高级科技官僚，曾任美国[[National Institute of Child Health and Human Development|国家儿童健康与人类发展研究所]]（[[National Institute of Child Health and Human Development|NICHD]]）儿童发展与行为分支（CDBB）主管、乔治·W·布什总统白宫教育顾问。
-> - **核心角色** 1990 年代美国“阅读战争”中实验心理学与直接拼读派的最高行政领袖，主导了联邦科研基金向[[Randomised Controlled Trials|随机对照试验]]与医学神经科学的倾斜，是将“科学本位阅读研究”写入联邦法案的核心官僚操盘手。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 8)]]
+> - **核心角色** 1990 年代美国“阅读战争”中实验心理学与直接拼读派的最高行政领袖，主导了联邦科研基金向[[Randomised Controlled Trials|随机对照试验]]与医学神经科学的倾斜，是将“[[Science of Reading|科学本位阅读研究]]”写入联邦法案的核心官僚操盘手。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 8)]]
 > - **代表贡献** 主导确立《[[Reading Excellence Act|卓越阅读法案]]》与 [[No Child Left Behind Act 2001|NCLB]] “[[Reading First|阅读优先]]”项目的法定科学[[Evidence Standards|证据标准]]；召集并主导设立[[National Reading Panel|国家阅读委员会]]（NRP）。
 
 > [!citation-card] 里德·里昂在国会听证会上的实证宣示（G. Reid Lyon, 1997）
@@ -79,7 +81,7 @@ updated: 2026-12-19
 > - **1991–2005** 出任 [[National Institute of Child Health and Human Development|NICHD]] 儿童发展与行为分支主管，全权掌控联邦阅读科研项目招标，构建起庞大的认知神经心理学研究网络；此前曾任乔治·W·布什主政得克萨斯州时期的阅读主管，长期坚定主张显性[[Phonics Instruction|自然拼读教学]]（[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao, 2018, Ch. 2, pp. 47–48]]）。
 > - **1997** 出席[[United States Congress|美国国会]]众议院教育委员会听证会，其宣称的直接拼读“科学定论”被委员会主席比尔·古德林原封不动转化为法案条文。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 8)]]
 > - **1997–2000** 协同教育部主持组建[[National Reading Panel|国家阅读委员会]]（NRP），由其执掌的 NICHD 分支提供资助并确立[[Causality|因果推断]]实验筛选标准。
-> - **2001–2005** 2001 年 1 月 12 日（布什总统就职次日）与路易莎·莫茨（Louisa Moats）、芭芭拉·富尔曼（Barbara Foorman）及克劳德·戈登伯格（Claude Goldenberg）向布什总统、第一夫人劳拉·布什（Laura Bush）与国内政策顾问玛格丽特·斯佩林斯（Margaret Spellings）推介国家阅读委员会的阅读科学方案，推动其进入 [[No Child Left Behind Act 2001|NCLB]] 与[[Reading First|阅读优先]]条文（Stern, 2008, p. 9；[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao, 2018, Ch. 2, pp. 44–45]]）；随后深度参与阅读优先执行，遭遇政商旋转门与排他性采购审查风暴，离开联邦政府转向私立科研与教育咨询领域。
+> - **2001–2005** 2001 年 1 月 12 日（布什总统就职次日）与路易莎·莫茨（Louisa Moats）、芭芭拉·富尔曼（Barbara Foorman）及克劳德·戈登伯格（Claude Goldenberg）向布什总统、第一夫人劳拉·布什（Laura Bush）与国内政策顾问[[Margaret Spellings|玛格丽特·斯佩林斯]]（Margaret Spellings）推介国家阅读委员会的阅读科学方案，推动其进入 [[No Child Left Behind Act 2001|NCLB]] 与[[Reading First|阅读优先]]条文（Stern, 2008, p. 9；[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao, 2018, Ch. 2, pp. 44–45]]）；随后深度参与阅读优先执行，遭遇政商旋转门与排他性采购审查风暴，离开联邦政府转向私立科研与教育咨询领域。
 
 ---
 

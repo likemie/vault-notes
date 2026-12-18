@@ -8,7 +8,7 @@ aliases:
 summary: "国家科技与产业政策中为新兴颠覆性技术创设的受控豁免试验机制；在划定安全边界与限制时空范围内，免除特定前置行政审批与繁文缛节，允许创新主体在真实运行中快速测试原型并积累一手实证数据，实现从防范假设性风险向循证动态治理的转变。"
 type: concept
 domain: "science-policy"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -39,6 +39,7 @@ related_instruments: []
 related_persons:
   - "[[Michael Kratsios]]"
 related_facts:
+  - "[[Food and Drug Administration]]"
   - "[[Department of Energy]]"
   - "[[EU]]"
   - "[[Nuclear Regulatory Reform Executive Orders 2025]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-19
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-11-15
 > **规制[[Epistemology|认识论]]与循证标准制定** 阐明如何通过真实运行数据替代防御性案头猜想，制定真正适配新技术特性的高质量监管规则。
 
 > [!claim] [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]]
-> **真实世界证据与规制精准化假说** 传统预防原则往往基于极端假设性风险采取“默认封禁或无休止审查”，导致技术停滞并带来巨大的隐性社会代价（如放弃更安全清洁核能或延误重症新疗法）。监管沙盒将监管机构的决策基底从防御性假设转向现场实证数据：例如食品药品监督管理局（FDA）借助沙盒接受真实世界证据，将视网膜假体等突破性疗法的重复[[Clinical Trial|临床试验]]优化为一项高统计效力的确证性研究。这种基于现场数据的动态标准制定，兼顾了安全底线与创新扩散。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 37–38)]]
+> **真实世界证据与规制精准化假说** 传统预防原则往往基于极端假设性风险采取“默认封禁或无休止审查”，导致技术停滞并带来巨大的隐性社会代价（如放弃更安全清洁核能或延误重症新疗法）。监管沙盒将监管机构的决策基底从防御性假设转向现场实证数据：例如[[Food and Drug Administration|食品药品监督管理局]]（FDA）借助沙盒接受真实世界证据，将视网膜假体等突破性疗法的重复[[Clinical Trial|临床试验]]优化为一项高统计效力的确证性研究。这种基于现场数据的动态标准制定，兼顾了安全底线与创新扩散。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 37–38)]]
 
 ---
 

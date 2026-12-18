@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Academic Freedom]]"
   - "[[Teacher Qualifications]]"
   - "[[Neoliberalism]]"
+  - "[[Science of Reading]]"
   - "[[Instructional Design]]"
   - "[[Professional Judgment]]"
   - "[[Abstract]]"
@@ -35,6 +36,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Discourse]]"
   - "[[Test-Based Accountability]]"
+  - "[[Achievement Gap]]"
   - "[[Gatekeepers]]"
   - "[[Document]]"
   - "[[Student Attitude]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-26
-updated: 2026-12-15
+updated: 2026-12-19
 ---
 
 ---
@@ -91,7 +93,7 @@ updated: 2026-12-15
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
-> - **专业学术期刊《美国教育家》（*American Educator*）** 面向公立中小学教职员工的权威季度期刊，高频刊登顶尖认知心理学、阅读科学与学科教学法专家的前沿研究，致力于架设学术证据与日常课堂的桥梁。
+> - **专业学术期刊《美国教育家》（*American Educator*）** 面向公立中小学教职员工的权威季度期刊，高频刊登顶尖认知心理学、[[Science of Reading|阅读科学]]与学科教学法专家的前沿研究，致力于架设学术证据与日常课堂的桥梁。
 > - **开源教学资源网络平台（Share My Lesson）** 全美最大的教师自主共享协作平台，由 AFT 投资维护，收录数百万份严格对标国家与各州标准的[[Instructional Design|教学设计]]方案、测评工具与课堂活动资源。
 > - **国家课程标准审读备忘录与修正案** 在 [[Common Core State Standards|CCSS]] 研制中出具多份极具分量的审读报告，迫使编写组删除脱离公立学校现实的纯学术行话，并优化年级进阶衔接。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 15, 22–23)]]
 
@@ -137,7 +139,7 @@ updated: 2026-12-15
 > > [!axis] [[Test-Based Accountability|基于测验的问责制]]下的政治谨慎与民意困境
 > > 批判学者深入反思全美教师联盟在面对《不让一个孩子掉队》法案（[[No Child Left Behind Act 2001|NCLB]]）高利害问责扩张时的复杂策略选择。
 > >
-> > - **批判学者诊断（[[Argument_Verger_2019_Discourse|Verger et al., 2019]]）** 维格等学者指出，在 NCLB 强力推行基于测验的问责制（TBA）期间，全美教师联盟（AFT）与全美教育协会（NEA）等主要工会表现出显著的政治审慎，尽管对法案普遍不满，却未能达成统一的抗争立场。工会领导层受制于 NCLB 强大的“教育公平”与消除族裔学业差距的话语包装，极力避免被社会舆论定性为对儿童学习困境麻木不仁；加之美国社会对教师队伍的信任度不高，且测验竞争与绩效功利主义价值观在美国文化中根深蒂固，使得工会对统考问责的抵制陷入深刻的民意与道德两难。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 260)]]
+> > - **批判学者诊断（[[Argument_Verger_2019_Discourse|Verger et al., 2019]]）** 维格等学者指出，在 NCLB 强力推行基于测验的问责制（TBA）期间，全美教师联盟（AFT）与全美教育协会（NEA）等主要工会表现出显著的政治审慎，尽管对法案普遍不满，却未能达成统一的抗争立场。工会领导层受制于 NCLB 强大的“教育公平”与消除族裔[[Achievement Gap|学业差距]]的话语包装，极力避免被社会舆论定性为对儿童学习困境麻木不仁；加之美国社会对教师队伍的信任度不高，且测验竞争与绩效功利主义价值观在美国文化中根深蒂固，使得工会对统考问责的抵制陷入深刻的民意与道德两难。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 260)]]
 > > - **工会立场辩护** AFT 领导层指出，在全美朝野形成强问责共识的政治高压下，单纯采取对抗立场将导致教师被进一步边缘化；工会转而采取揭露单兵统考缺陷、支持科学课程进阶并严防测验结果直接用于解聘教师的务实防守策略。
 
 ---

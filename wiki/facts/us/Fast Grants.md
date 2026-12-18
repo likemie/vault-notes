@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 14
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -42,13 +42,14 @@ related_persons:
 related_facts:
   - "[[National Institutes of Health]]"
   - "[[National Science Foundation]]"
+  - "[[Food and Drug Administration]]"
   - "[[UK Research and Innovation]]"
 related_arguments:
   - "[[Argument_Kratsios_2026_OSTP]]"
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 ---
@@ -81,7 +82,7 @@ updated: 2026-12-17
 
 > [!dev-timeline] Fast Grants 创设与演进历程
 > - **2020 年 4 月 — 项目闪电上线与首轮资助** 网站上线第一周内即收到数千份全球顶尖实验室申请，数天内批准首批数十个关键攻关项目（包括 SalivaDirect 唾液快检技术与早期基因组监测网络）。
-> - **2020–2021 — [[Scaling Up|规模化]]资助与学术成果井喷** 累计发放超过 260 项资助，支持的项目产出了数十篇顶级期刊论文与数项获得 FDA 紧急使用授权的快检产品。
+> - **2020–2021 — [[Scaling Up|规模化]]资助与学术成果井喷** 累计发放超过 260 项资助，支持的项目产出了数十篇顶级期刊论文与数项获得 [[Food and Drug Administration|FDA]] 紧急使用授权的快检产品。
 > - **2021–2024 — [[Metascience|元科学]]实证评估与制度反思** 组织对受资助者的广泛实证调查，揭示传统资助让顶尖科学家耗费逾 40% 时间填写合规表格，推动全美对联邦科研资助机制的深层反思。
 > - **2025–2026 — 白宫国家科技战略确立其为联邦组合资助范本** [[Michael Kratsios|迈克尔·克拉齐奥斯]]（[[Argument_Kratsios_2026_OSTP|Kratsios, 2026]]）报告第二章将 Fast Grants 确立为国家[[Portfolio-Based Research Funding|组合式科研资助]]体系中的重要支柱，倡导在联邦科研机构中全面设立 48 小时快速资助通道。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 28)]]
 

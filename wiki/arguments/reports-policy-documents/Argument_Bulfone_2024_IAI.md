@@ -23,7 +23,7 @@ title: "Argument_Bulfone_2024_IAI"
 argument_key: "Argument_Bulfone_2024_IAI"
 argument_display_title: "Adjusting to new geopolitical realities: Semiconductors industrial policy in the US and EU (IAI Papers 24 | 13)"
 argument_kind: "report"
-argument_related_count: 32
+argument_related_count: 33
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dcfce7"
@@ -65,9 +65,11 @@ related_facts:
   - "[[Inflation Reduction Act]]"
   - "[[Horizon Europe]]"
   - "[[National Institute of Standards and Technology]]"
+related_theories:
+  - "[[Developmental State]]"
 status: draft
 created: 2026-10-06
-updated: 2026-11-15
+updated: 2026-12-19
 tags:
   - argument/report
   - industrial-policy
@@ -249,7 +251,7 @@ tags:
 > [!claim|step] 论证步骤四　刚性附加条件确立国家规制权威，超国家财政缺位制约欧洲战略自主
 > 政府向私营企业提供巨额公共资金时，必须施加具有实质约束力的附加条件，才能防止资本寻租并确保公共利益得到履行；美国通过全流程刚性法律条件锁定了国家安全护栏与社会分配责任，而欧盟依附于危机触发的弱约束难以有效规制跨国资本，欧洲若不补齐超国家财政主权短板，战略自主将沦为纸上谈兵。（pp.14–17）
 
-依据[[Modern Industrial Policy|现代产业政策]]理论与爱丽丝·阿姆斯登（Alice Amsden, 2001）的发展型国家命题，政府出资补贴企业绝不应是单向的利益输送。国家必须与受助企业签订明确的双向契约，建立严格的“[[Reciprocal Control Mechanism|对等控制机制]]（Reciprocal Control Mechanism）”，规定企业在享受公共财政支持的同时必须承担明确的社会责任与战略义务。（pp.14–15）
+依据[[Modern Industrial Policy|现代产业政策]]理论与爱丽丝·阿姆斯登（Alice Amsden, 2001）的[[Developmental State|发展型国家]]命题，政府出资补贴企业绝不应是单向的利益输送。国家必须与受助企业签订明确的双向契约，建立严格的“[[Reciprocal Control Mechanism|对等控制机制]]（Reciprocal Control Mechanism）”，规定企业在享受公共财政支持的同时必须承担明确的社会责任与战略义务。（pp.14–15）
 
 > [!tension-table] 美欧半导体法案附加条件规制强度对照
 > | 规制维度 | 美国集中式法定强约束模式 | 欧盟去中心化弱约束与危机激活模式 |

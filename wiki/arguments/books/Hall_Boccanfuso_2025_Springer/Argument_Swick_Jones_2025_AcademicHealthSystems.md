@@ -47,6 +47,7 @@ related_persons:
 related_facts:
   - "[[Nobel Prize in Physiology or Medicine]]"
   - "[[University Industry Demonstration Partnership]]"
+  - "[[Food and Drug Administration]]"
   - "[[Achieve]]"
 related_arguments: []
 sources:
@@ -54,14 +55,14 @@ sources:
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-06-02
-updated: 2026-12-08
+updated: 2026-12-19
 subtype: book-chapter
 publication_type: book
 title: "Argument_Swick_Jones_2025_AcademicHealthSystems"
 argument_key: "Argument_Swick_Jones_2025_AcademicHealthSystems"
 argument_display_title: "The unique role of academic health systems in facilitating innovative UI partnerships"
 argument_kind: "book"
-argument_related_count: 32
+argument_related_count: 33
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
@@ -156,7 +157,7 @@ citation_aliases:
 > - 《反回扣法》（Anti-Kickback Statute, 42 U.S.C. § 1320a-7b(b)）— 禁止医师为获取回扣而进行不必要的诊疗或诱导偏向转诊
 > - 《医师自我转诊法》（Physician Self-Referral Law / Stark 法, 42 U.S.C. § 1395nn）— 禁止医师将患者转诊至其有经济利益的实体
 >
-> 涉及研究的合规要求，包括食品药品监督管理局（Food and Drug Administration, FDA）、卫生与公众服务部（Department of Health and Human Services, HHS）和[[Institutional Review Board\|机构审查委员会]]（Institutional Review Board, IRB）的规定，需要大量行政资源、专门法律知识和持续政策跟踪(p.184)。
+> 涉及研究的合规要求，包括[[Food and Drug Administration|食品药品监督管理局]]（Food and Drug Administration, FDA）、卫生与公众服务部（Department of Health and Human Services, HHS）和[[Institutional Review Board\|机构审查委员会]]（Institutional Review Board, IRB）的规定，需要大量行政资源、专门法律知识和持续政策跟踪(p.184)。
 
 ---
 

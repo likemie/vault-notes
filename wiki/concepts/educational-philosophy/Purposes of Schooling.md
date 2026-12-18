@@ -9,7 +9,7 @@ aliases:
 summary: "探讨学校制度在社会中所承担的多重规范性使命与功能维度的概念框架，涵盖经济与职业资格化、文化与规范社会化以及个体主体性发展，揭示以单一经济或测试指标窄化学校职能的还原论局限"
 type: concept
 domain: "educational-philosophy"
-related_count: 24
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Commensuration]]"
   - "[[Standardized Tests]]"
+  - "[[High-Stakes Testing]]"
   - "[[Language Skills]]"
   - "[[Educational Meritocracy]]"
   - "[[Value-Based Education]]"
@@ -41,6 +42,7 @@ related_persons:
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Developmental State]]"
@@ -49,10 +51,12 @@ related_methods:
   - "[[Philosophical Analysis in Education]]"
 related_facts:
   - "[[PISA]]"
+  - "[[No Child Left Behind Act 2001]]"
+  - "[[Every Student Succeeds Act]]"
 confidence: high
 status: draft
 created: 2026-11-18
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -126,10 +130,11 @@ updated: 2026-12-18
 ---
 
 > [!dev-timeline] 概念演变
-> - **1916 — 民主主义与教育奠基** [[John Dewey]] 在《民主主义与教育》中奠定学校作为社会延续器官与民主生活胚胎的双重目的论基石。
+> - **1916 — 民主主义与教育确立** [[John Dewey]] 在《民主主义与教育》中确立学校作为社会延续器官与民主生活胚胎的双重目的论基石。
 > - **1997 — 美国教育目的三重冲突理论** David Labaree 提出民主平等（Democratic Equality）、社会效率（Social Efficiency）与社会流动（Social Mobility）的三重张力模型，揭示公私利益冲突对学校功能的重塑。
 > - **2009–2010 — 三维目的[[Analytic Framework|分析框架]]确立** Gert Biesta 系统提出资格化、社会化与主体化的三维分类法，直接反思“测验时代”（Age of Measurement）对教育本质目的的遗忘。[[Argument_Biesta_2010_SPE|(Biesta, 2010)]]
 > - **2016 — 跨国比较视阈下的立国使命重估** [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] 将三维目的论引入对 PISA 经济主义单维标尺的系统反思，强调后殖民多元社会中族群团结与国家认同等公民功能的不可替代性。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 464–465)]]
+> - **2018 — 联邦[[High-Stakes Testing|高利害测验]]对教育目的的长期文化窄化** [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] 综合 Dewey (1975)、Labaree (1997)、Hess (2011)、Ladd (2017) 与 Ravitch (2013) 指出，美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act, [[No Child Left Behind Act 2001|NCLB]]）长达十二年的强制指令与数十亿美元投入，将阅读与数学测验提分深植为公众与媒体衡量教育质量的集体意识，且在《[[Every Student Succeeds Act|每个学生成功法]]案》（Every Student Succeeds Act, [[Every Student Succeeds Act|ESSA]]）中得以延续（p. 37）。
 
 ---
 
@@ -167,3 +172,4 @@ updated: 2026-12-18
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 阐明证据本位运动的[[Technical Rationality|技术理性]]困境，系统建构资格化、社会化与主体化的教育目的三维规范框架。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 批判 PISA 将教育质量还原为单一经济资格化技能，结合新加坡立国史论证学校在社会凝聚与公民认同中的不可替代功能。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 揭示 NCLB 十二年联邦统考如何贬低广博育人目的，将阅读与数学分数固化为美国社会衡量教育质量的集体意识并在 ESSA 中延续（p. 37）。

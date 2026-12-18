@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 14
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -40,13 +40,14 @@ related_persons: []
 related_facts:
   - "[[United States Congress]]"
   - "[[House Committee on Education and the Workforce]]"
+  - "[[Center on Education Policy]]"
   - "[[United States Department of Education]]"
 related_arguments:
   - "[[Argument_Serpell_2020_EducPsychol]]"
 confidence: high
 status: completed
 created: 2026-09-17
-updated: 2026-11-14
+updated: 2026-12-19
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-11-14
 
 > [!timeline] 生平与职涯
 > - **1980–1989** 获得明尼苏达大学教育心理学博士学位，受[[Behaviorism|行为主义]]干预与学校心理测量传统训练，初期聚焦于特殊需要学生的行为评估与[[Classroom Management\|课堂管理]]技术。
-> - **1990–2000** 任教于印第安纳大学，创立印第安纳教育政策中心学校纪律研究室。面对 1990 年代全美泛滥的“严打”与学校零容忍立法潮，率先开展全州范围的学籍惩戒大数据挖掘。
+> - **1990–2000** 任教于印第安纳大学，创立印第安纳[[Center on Education Policy|教育政策中心]]学校纪律研究室。面对 1990 年代全美泛滥的“严打”与学校零容忍立法潮，率先开展全州范围的学籍惩戒大数据挖掘。
 > - **2001–2014** 创立并领导“公平项目”（The Equity Project），发表《惩戒的肤色》（*The Color of Discipline*）等里程碑报告；担任美国心理学会（APA）零容忍政策特别工作组联合主席；多次受邀前往国会山向[[House Committee on Education and the Workforce\|众议院教育与劳动力委员会]]作证。
 > - **2015–至今** 积极推动全美各州废除对幼儿及小学生的停学处分，主导全美多层级行为支持（PBIS）与恢复性司法干预试验，并被 [[Argument_Serpell_2020_EducPsychol\|Serpell (2020)]] 等学者作为政策转化成功范例写入研究者导航框架。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 45)]]
 

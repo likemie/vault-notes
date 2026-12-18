@@ -6,7 +6,7 @@ aliases:
 summary: "对长期目标的持久热情与坚韧努力的非认知心理特质，在教育心理学中展现出对长期成就的预测力，在实证微观计量中被视作驱动高产与资助获取的典型不可观测混杂变量"
 type: concept
 domain: "educational-psychology"
-related_count: 20
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[Homework]]"
   - "[[Professional Interest]]"
+  - "[[Student Attitude]]"
   - "[[Executive Function]]"
   - "[[Areas of Knowledge]]"
   - "[[Scientific Productivity]]"
@@ -39,13 +40,14 @@ related_persons:
   - "[[Angela Duckworth]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
-related_facts: []
+related_facts:
+  - "[[SAT]]"
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-19
 ---
 
 ---
@@ -74,7 +76,7 @@ updated: 2026-11-11
 > | 维度 | 坚毅（Grit） | 尽责性（Conscientiousness） | 自我控制（Self-Control） |
 > |---|---|---|---|
 > | **时间跨度** | 跨越数年或数十年的长周期目标追求 | 日常行为模式与日常习惯履职 | 秒级至天级的即时冲动抑制与诱惑抵御 |
-> | **核心驱动** | 明确的长期[[Professional Interest\|志趣]]与百折不挠的抗挫力 | 对规则秩序的服从与认真负责的态度 | 抑制主导反应以服从短期目标的[[Executive Function\|执行功能]] |
+> | **核心驱动** | 明确的长期[[Professional Interest\|志趣]]与百折不挠的抗挫力 | 对规则秩序的服从与认真负责的[[Student Attitude\|态度]] | 抑制主导反应以服从短期目标的[[Executive Function\|执行功能]] |
 > | **典型失效场景** | 遭遇重大失败或停滞时中途放弃目标 | 缺乏严密规程时出现拖延或马虎 | 面对高诱惑环境时屈服于即刻满足感 |
 
 ---
@@ -99,7 +101,7 @@ updated: 2026-11-11
 > **非认知技能与长期成就预测** 探讨为何在认知水平相当的高智力群体中，对目标的坚韧努力构成了最终成就分化的核心动因。
 
 > [!claim] Duckworth et al. (2007)
-> **双维度坚毅量表对精英群体胜出概率的预测** 达克沃思等针对西点军校学员夏季严苛集训与全美拼字大赛选手的大样本追踪表明，坚毅水平能够有效预测严酷淘汰中的生存概率，且其解释力超越了学术能力评估测试（SAT）分数与智商指标。在排除初始天赋差异后，对长期愿景的持续努力是驱动个体攀登专业顶峰的关键动因。（Duckworth et al., 2007）
+> **双维度坚毅量表对精英群体胜出概率的预测** 达克沃思等针对西点军校学员夏季严苛集训与全美拼字大赛选手的大样本追踪表明，坚毅水平能够有效预测严酷淘汰中的生存概率，且其解释力超越了学术能力评估测试（[[SAT]]）分数与智商指标。在排除初始天赋差异后，对长期愿景的持续努力是驱动个体攀登专业顶峰的关键动因。（Duckworth et al., 2007）
 
 ---
 

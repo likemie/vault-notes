@@ -5,7 +5,7 @@ aliases:
 summary: "针对标准化考试格式、答题时间分配与作答策略开展的专项辅导与应试训练；Hattie and Donoghue (2016) 在表层巩固阶段汇总 11 项元分析测得 d = 0.27，Visible Learning MetaX 汇总 12 项元分析测得 d = 0.31，对高利害入学测验的直接提分幅度有限。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -30,19 +30,20 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[SAT]]"
   - "[[Visible Learning Meta-X]]"
 related_arguments:
   - "[[Argument_Hattie_2016_npjSL]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 ---
 
 > [!def] Teaching Test Taking and Coaching
-> **应试技巧训练（Teaching Test Taking and Coaching）** 指专门针对考试作答程序、题型熟悉度、时间分配、排除法及减压策略开展的指导或考前辅导（如 SAT 备考辅导与一般应试技巧训练）。在[[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]]提出的[[Learning Strategies|学习策略]]模型中，应试技巧训练归属于“[[Surface and Deep Learning|表层学习]]巩固”阶段（$d = 0.27$），主要作用在于降低考试程序性失误并帮助学习者稳定发挥已有知识水平。
+> **应试技巧训练（Teaching Test Taking and Coaching）** 指专门针对考试作答程序、题型熟悉度、时间分配、排除法及减压策略开展的指导或考前辅导（如 [[SAT]] 备考辅导与一般应试技巧训练）。在[[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]]提出的[[Learning Strategies|学习策略]]模型中，应试技巧训练归属于“[[Surface and Deep Learning|表层学习]]巩固”阶段（$d = 0.27$），主要作用在于降低考试程序性失误并帮助学习者稳定发挥已有知识水平。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 聚焦测验格式适应与作答策略优化的考前专项训练。

@@ -9,9 +9,9 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "2014 年至今"
 initiator_organization: "Foundation for the National Institutes of Health"
@@ -33,6 +33,7 @@ related_persons:
   - "[[Michael Kratsios]]"
 related_facts:
   - "[[National Institutes of Health]]"
+  - "[[Food and Drug Administration]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[Science A New Golden Age 2026]]"
 related_arguments:
@@ -40,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-10-22
+updated: 2026-12-19
 ---
 
 ---
@@ -48,7 +49,7 @@ updated: 2026-10-22
 > [!fact-profile] 计划核心档案
 > - **计划全称** 加速药物伙伴关系（Accelerating Medicines Partnership, AMP）
 > - **管理运营主体** [[National Institutes of Health|美国国立卫生研究院]]基金会（Foundation for the National Institutes of Health, FNIH）
-> - **公共资助核心** 美国国立卫生研究院（NIH）、美国食品药品监督管理局（FDA）
+> - **公共资助核心** 美国国立卫生研究院（NIH）、[[Food and Drug Administration|美国食品药品监督管理局]]（FDA）
 > - **产业参与主体** 跨国制药企业（如百时美施贵宝、礼来、葛兰素史克、强生、辉瑞、赛诺菲等）、生物技术企业及非营利患者倡导组织
 > - **核心使命** 汇聚政府、产业与非营利机构的资源与数据，在临床前和早期临床阶段联合验证疾病生物学靶点，加速转化救命新疗法并大幅降低新药开发的高失败率风险。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 42)]]
 

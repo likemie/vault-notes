@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 112
+fact_related_count: 116
 fact_related_level: 11
 fact_related_stars: "💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Epistemic Agency]]"
   - "[[Output-Oriented Governance]]"
+  - "[[Global Education]]"
   - "[[International Education]]"
   - "[[International Schools]]"
   - "[[Knowledge Production]]"
@@ -76,8 +77,10 @@ related_theories:
   - "[[Dependency Theory]]"
   - "[[Pluri-Scalar Governance]]"
   - "[[Beech's Model of Discourse Circulation]]"
+  - "[[Convergence Theory in Comparative Education]]"
 related_methods:
   - "[[Classroom Observation]]"
+  - "[[Inference to the Best Explanation]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Ideology Critique]]"
 related_instruments:
@@ -143,10 +146,11 @@ related_arguments:
   - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Santos_Silova_2026_Discourse]]"
+  - "[[Argument_Cowen_2023_CE]]"
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-10
+updated: 2026-12-19
 ---
 
 > [!claim] 核心定位
@@ -216,7 +220,7 @@ updated: 2026-12-10
 > [!actor-grid] 组织治理架构
 > - **决策机构（大会 / 执行局）** 大会（General Conference）为最高审议中枢，每两年召开一次，全体成员国实行“一国一票”平等表决权；执行局（Executive Board）由 58 名当选成员国代表组成，负责监督经常预算与战略执行。
 > - **执行机构（总干事 / 教育助理总干事）** 秘书处设在巴黎，由总干事统率，教育助理总干事（Assistant Director-General for Education，ADG/ED）直接主管教育部门，统筹未来学习、[[Lifelong Learning|终身学习]]、包容与技术职业教育等常设处室。
-> - **专家与审议委员会** [[Global Education Monitoring Report|全球教育监测报告]]（Global Education Monitoring Report，GEMR）独立专家顾问委员会、教科文组织教席网络（UNESCO Chairs Network）以及下设的一类机构管委会（[[International Institute for Educational Planning|IIEP]]、[[UNESCO Institute for Statistics|UIS]]、[[International Education|国际教育]]局（International Bureau of Education，IBE）、终身学习研究所（UNESCO Institute for Lifelong Learning，UIL）等）。
+> - **专家与审议委员会** [[Global Education Monitoring Report|全球教育监测报告]]（[[Global Education]] Monitoring Report，GEMR）独立专家顾问委员会、教科文组织教席网络（UNESCO Chairs Network）以及下设的一类机构管委会（[[International Institute for Educational Planning|IIEP]]、[[UNESCO Institute for Statistics|UIS]]、[[International Education|国际教育]]局（International Bureau of Education，[[Inference to the Best Explanation|IBE]]）、终身学习研究所（UNESCO Institute for Lifelong Learning，UIL）等）。
 > - **会员与外部利益相关者** 拥有极具特色的“国家委员会”（National Commissions for UNESCO）系统，深度联结各主权国教育部、外交部、高校学术界与民间公民社会团体。
 
 > [!pathways] 业务运行机制
@@ -398,4 +402,4 @@ updated: 2026-12-10
 > - [[Argument_King_2007_CE|King (2007)]] — 考证教科文组织达喀尔六大目标在千年峰会遭遇二次窄化以及设立全球监测报告抗衡世行的历程。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合联合国教科文组织《全民教育全球监测报告》（UNESCO, 2006）与统计研究所（UIS）官员反思，揭示宏观扫盲指标的跨国不可比性及国际机构还原主义统计偏好对地方情境的遮蔽。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 访谈在教科文组织等任职的 23 位芬兰教育专家并分析政策文本，解构全球学习危机话语的技术官僚倾向与[[White Saviour Mentality|白人救世主心态]]。
-> - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 将教科文组织早期科学理念（Lauwerys, 1957）归入趋同理论谱系，并评述 Elfert (2023) 对 UNESCO 与 OECD 背离人文主义与民主承诺的警示（pp. 332, 334）。
+> - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 将教科文组织早期科学理念（Lauwerys, 1957）归入[[Convergence Theory in Comparative Education|趋同理论]]谱系，并评述 Elfert (2023) 对 UNESCO 与 OECD 背离人文主义与民主承诺的警示（pp. 332, 334）。

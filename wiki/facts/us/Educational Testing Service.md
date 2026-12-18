@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 42
+fact_related_count: 44
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Instrument Constituencies]]"
   - "[[Standardized Tests]]"
+  - "[[Achievement Gap]]"
   - "[[Reliability]]"
   - "[[Examination-Oriented Education]]"
   - "[[Alienation]]"
@@ -63,6 +64,7 @@ related_persons: []
 related_facts:
   - "[[American Council on Education]]"
   - "[[College Board]]"
+  - "[[SAT]]"
   - "[[National Assessment of Educational Progress]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Voluntary System of Accountability]]"
@@ -75,7 +77,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-27
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -96,7 +98,7 @@ updated: 2026-12-18
 >
 >   承接三大发起机构测验资产，奠定标准化心理测量学工业化流水线规程，确立高校选拔标准的垄断地位。
 >
->   - **1947** ETS 在普林斯顿挂牌创立，整合 SAT 与研究生入学测试运营。
+>   - **1947** ETS 在普林斯顿挂牌创立，整合 [[SAT]] 与研究生入学测试运营。
 >   - **1950 年代** 开拓现代心理测量学理论与[[Multiple-Choice Questions|客观选择题]]阅卷机器研发，推动[[Item Response Theory|项目反应理论]]（IRT）前身模型的应用。
 >
 > - **1960–1990 年代** **政府采购绑定与全球业务网络扩张**
@@ -156,7 +158,7 @@ updated: 2026-12-18
 > > 批判学者深入反思测验外包机构在政策维系中所扮演的利益集团角色。
 > >
 > > - **批判学者立场（[[Argument_Verger_2019_Discourse|Verger et al., 2019]]）** 维格等学者指出，ETS 与培生（Pearson）等大型测验生产机构构成了教育政策生态中的“共生支持群体”（Pro-[[Instrument Constituencies|instrument Constituencies]]）。这些机构通过向政府部门提供测评外包服务获取巨额财政资金，并建立深厚的专业与政治人脉网络。当大量学术实证研究揭示高利害统考存在窄化课程、加剧应试与损害教育公平等严重弊端时，拥有强大政治与经济定位的测验承包商持续游说政策层，推动测验指标向学前、高教等新领域层叠扩张，阻断了对测验政策的反思与废止，成为导致高利害问责体系发生制度锁定（Lock-in effects）的关键推手。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 252, 260)]]
-> > - **机构辩护立场** ETS 强调其非营利法人的中立属性，坚称客观[[Standardized Tests|标准化测验]]是消除主观偏见、识别学业差距与保障资源公平分配的最具成本效益的技术机制。
+> > - **机构辩护立场** ETS 强调其非营利法人的中立属性，坚称客观[[Standardized Tests|标准化测验]]是消除主观偏见、识别[[Achievement Gap|学业差距]]与保障资源公平分配的最具成本效益的技术机制。
 >
 > > [!axis] 客观测量技术对复杂教育价值的窄化批评
 > > 学界批评标准化考试过度追求心理测量学的可比性与统计[[Reliability|信度]]，诱发了系统性的[[Examination-Oriented Education|应试教育]][[Alienation|异化]]。

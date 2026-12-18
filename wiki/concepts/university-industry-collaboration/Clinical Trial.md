@@ -10,7 +10,7 @@ aliases:
 summary: "以人为研究对象、按预设试验方案分阶段评估新药、医疗器械或前沿疗法安全性、有效性与风险收益比的前瞻性干预研究。在产学合作中构成生物医药领域资金体量最大、规制约束最严苛的转化载体；当代规制科学正通过接受真实世界证据、推行单项高统计效力确证性研究、设立受控监管沙盒以及搭建公私伙伴加速平台重塑临床试验范式。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 53
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[External Validity]]"
   - "[[Document]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Side Effects]]"
 related_theories:
   - "[[Developmental Network State]]"
   - "[[Complex Systems Model of Evidence]]"
@@ -66,23 +67,26 @@ related_persons:
   - "[[Albert-László Barabási]]"
   - "[[Michael Kratsios]]"
 related_facts:
+  - "[[Food and Drug Administration]]"
   - "[[Accelerating Medicines Partnership]]"
   - "[[National Institutes of Health]]"
   - "[[Bayh-Dole Act of 1980]]"
   - "[[ClinicalTrials.gov]]"
   - "[[Clinical Trials Transformation Initiative]]"
+  - "[[United States Congress]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[Science A New Golden Age 2026]]"
 related_arguments:
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Block_2008_PS]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit10]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Lin_2023_SciData]]"
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -90,7 +94,7 @@ updated: 2026-12-18
 > [!def] Clinical Trial
 > **临床试验（Clinical Trial，亦称临床研究 Clinical Study）** 是以人为研究对象，按照严密预设的研究方案分阶段[[Evaluation Research|评估研究]]性药物、医疗器械、生物制品、细胞与基因疗法之安全性、疗效和风险收益比的前瞻性[[Intervention Research|干预研究]]活动。
 >
-> 随机双盲临床试验（Randomized [[Blinding|double-blind]] Clinical Trial）历来被公认为确立因果疗效证据的“黄金标准”，也是新疗法获取国家监管机构（如美国食品药品监督管理局，FDA）上市批准的法定[[Necessary and Sufficient Conditions|必要条件]]。在跨界[[University-Industry Collaboration|产学合作]]生态中，临床试验构成了生物医药与生命科学领域资金规模最大、规制要求最严苛的转化载体。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 38)]]
+> 随机双盲临床试验（Randomized [[Blinding|double-blind]] Clinical Trial）历来被公认为确立因果疗效证据的“黄金标准”，也是新疗法获取国家监管机构（如[[Food and Drug Administration|美国食品药品监督管理局]]，FDA）上市批准的法定[[Necessary and Sufficient Conditions|必要条件]]。在跨界[[University-Industry Collaboration|产学合作]]生态中，临床试验构成了生物医药与生命科学领域资金规模最大、规制要求最严苛的转化载体。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 38)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **核心功能** 充当基础生物医学发现与临床患者安全用药之间的因果验证闸门，将实验室细胞与动物模型转化为经统计学确证的人体治疗方案。
@@ -183,7 +187,7 @@ updated: 2026-12-18
 
 > [!dev-timeline] 临床试验制度与规制演进历程
 > - **1937–1938 — 磺胺酏剂灾难与上市前安全性立法** 1937 年马森吉尔制药公司未作毒性检验将二甘醇用作溶剂制成液态磺胺酏剂，致逾百名美国人死亡；惨剧推动美国签署《1938 年食品、药品和化妆品法案》，首次强制药企在上市前提供安全性科学证明。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 53–55)]]
-> - **1940s–1960s — [[Randomised Controlled Trials|随机对照试验]]金标准与有效性立法确立** 英国医学研究理事会（[[Meta-Representational Competence|MRC]]）链霉素试验确立 RCT 方法论；1950 至 1960 年代沙利度胺在全球致逾万名婴儿畸形，FDA 审评官弗朗西丝·凯尔西（Frances O. Kelsey）依据 1938 年法案挡下美国上市申请，推动 1962 年美国国会全票通过《1962 年药品修正案》（即科夫弗-哈里斯修正案），首次法定要求新药上市前同时提供临床有效性证据。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 55–56)]]
+> - **1940s–1960s — [[Randomised Controlled Trials|随机对照试验]]金标准与有效性立法确立** 英国医学研究理事会（[[Meta-Representational Competence|MRC]]）链霉素试验确立 RCT 方法论；1950 至 1960 年代沙利度胺在全球致逾万名婴儿畸形，FDA 审评官弗朗西丝·凯尔西（Frances O. Kelsey）依据 1938 年法案挡下美国上市申请，推动 1962 年[[United States Congress|美国国会]]全票通过《1962 年药品修正案》（即科夫弗-哈里斯修正案），首次法定要求新药上市前同时提供临床有效性证据。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 55–56)]]
 > - **1970s–1990s — 分期标准与伦理规范制度化** 《贝尔蒙报告》（Belmont Report）确立[[Informed Consent|知情同意]]与受试者保护伦理准则；国际人用药品注册技术协调会（ICH）出台临床试验管理规范（GCP），确立 I–IV 期标准开发路径。
 > - **2000–2005 — 强制预注册与顶刊出版准入联动** 面对制药企业隐匿负面结果的挑战，2000 年 ClinicalTrials.gov 设立；2005 年国际医学期刊编辑委员会（ICMJE）实行铁律，对未预先公开注册的临床试验严格拒收后续三期报告，树立了前置防范发表偏倚的制度标杆。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 228–229)]]
 > - **2000s–2010s — 产学网络扩张与 [[Contract Research Organization|CRO]] 全球化崛起** [[Academic Medical Center|学术医学中心]]与合同研究组织（CRO）形成庞大外包生态；[[Clinical Trials Transformation Initiative]]（CTTI）等跨界联盟成立，发布 30 余套提升试验质量与启动效率的循证框架。
@@ -242,4 +246,4 @@ updated: 2026-12-18
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室国家战略报告，系统剖析临床试验审批迟滞导致的创新外流与成本攀升，提出 FDA 接受真实世界证据、推行单项高功效确证试验、设立[[Regulatory Sandbox|监管沙盒]]与推进 [[Accelerating Medicines Partnership|AMP]] [[Public-Private Partnership|公私伙伴关系]]的改革蓝图。
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 跨领域对比公共卫生与教育的政策循证演进，剖析过度依赖临床试验因果阶梯造成的医师专业判断弱化、样本内置不平等及对健康社会决定因素的漠视，论证公共治理向复杂系统证据模型的转型。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit10|Wang & Barabási (2021)]] — 阐释临床试验领域通过 ClinicalTrials.gov 平台与 ICMJE 强制预注册准入铁律破解文件抽屉效应的历史经验，为跨学科科学发现治理提供规制范例。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 追溯磺胺酏剂与沙利度胺灾难催生 1938 与 1962 年美国药品安全及疗效法规的历史，以辉瑞终止托彻普临床试验等案例说明全周期副作用监测的价值（pp. 53–58）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 追溯磺胺酏剂与沙利度胺灾难催生 1938 与 1962 年美国药品安全及疗效法规的历史，以辉瑞终止托彻普临床试验等案例说明全周期[[Side Effects|副作用]]监测的价值（pp. 53–58）。

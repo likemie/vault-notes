@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 24
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -53,13 +53,14 @@ related_facts:
   - "[[Follow-Through Study]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
+  - "[[Food and Drug Administration]]"
   - "[[Every Student Succeeds Act]]"
 related_arguments:
   - "[[Argument_Johnson_2023_CritEduc]]"
 confidence: high
 status: draft
 created: "2026-10-16"
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
@@ -91,7 +92,7 @@ updated: 2026-12-07
 ---
 
 > [!claim] 核心思想
-> 卡宁认为，教育实践长期落后于工业与医疗领域的根本原因，在于教育界过度迷信所谓的专业自主性，允许教师依靠未经严格科学检验的个人感觉、直觉和故事开展教学。他主张建立类似于美国食品药品监督管理局（FDA）的刚性证据准入机制，要求课堂教学必须严格对照经过实验证明的标准操作规程运行；教师的职责是准确、忠实地执行被证实有效的结构化干预方案。自由反思与主观创造，是他反对的做法。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–29)]]
+> 卡宁认为，教育实践长期落后于工业与医疗领域的根本原因，在于教育界过度迷信所谓的专业自主性，允许教师依靠未经严格科学检验的个人感觉、直觉和故事开展教学。他主张建立类似于[[Food and Drug Administration|美国食品药品监督管理局]]（FDA）的刚性证据准入机制，要求课堂教学必须严格对照经过实验证明的标准操作规程运行；教师的职责是准确、忠实地执行被证实有效的结构化干预方案。自由反思与主观创造，是他反对的做法。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–29)]]
 
 > [!citation-card] 将教学比附为外科手术的争议修辞
 > [[John Hattie|哈蒂]]直接承袭卡宁的逻辑，将教育从业者对量化清单的迟疑批评为职业不成熟，并主张教学应当向外科手术与高山救援看齐。这一比附在批判学者看来不仅极为荒谬，更从根本上抹杀了教学在师生互动、人格塑造与人际伦理关怀中的复杂人文属性。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 29)]]

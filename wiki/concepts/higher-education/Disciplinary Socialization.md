@@ -8,7 +8,7 @@ aliases:
 summary: "高等教育中的认知涵化机制，指大学生在进入特定院系专业后，逐步内化该学科独特的认识论范式、话语体系、思维习惯与价值规范的过程，与入学前的自我选择效应共同驱动学科间的认知分化。"
 type: concept
 domain: "higher-education"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -35,12 +35,13 @@ related_persons:
   - "[[Ulrich Trautwein]]"
 related_facts:
   - "[[TOSCA]]"
+  - "[[Gymnasium]]"
 related_arguments:
   - "[[Argument_Trautwein_2007_CEP]]"
 confidence: high
 status: active
 created: 2026-08-19
-updated: 2026-11-03
+updated: 2026-12-19
 ---
 
 ---
@@ -119,7 +120,7 @@ updated: 2026-11-03
 >
 > > [!axis] 自我选择与社会化的因果循环争议
 > > 高中阶段的自我选择是否本身就是更早期中学选修课社会化的产物？
-> > - **[[Argument_Trautwein_2007_CEP\|Trautwein and Lüdtke (2007)]]** 指出在德国文理中学高年级，学生已选修高级课程（Leistungskurs），中学的学科选课既是自我选择也是早期社会化，二者在整个生命历程中构成动态循环。
+> > - **[[Argument_Trautwein_2007_CEP\|Trautwein and Lüdtke (2007)]]** 指出在德国[[Gymnasium|文理中学]]高年级，学生已选修高级课程（Leistungskurs），中学的学科选课既是自我选择也是早期社会化，二者在整个生命历程中构成动态循环。
 
 > [!warning] 适用局限
 > - **宏观学科门类掩盖微观院系[[Heterogeneity\|异质性]]** 将工程或理科视为同质整体可能忽视具体院系或导师实验室微观微环境的差异。

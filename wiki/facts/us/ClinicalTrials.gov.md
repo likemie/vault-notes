@@ -11,9 +11,9 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 28
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 31
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "2000–至今"
 initiator_organization: "National Library of Medicine (NLM), National Institutes of Health (NIH) / Food and Drug Administration (FDA)"
@@ -29,6 +29,7 @@ tags:
 related_concepts:
   - "[[Clinical Trial]]"
   - "[[Preregistration]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Data Infrastructure]]"
   - "[[Publication Bias]]"
   - "[[Side Effects]]"
@@ -37,6 +38,7 @@ related_concepts:
   - "[[Falsification]]"
   - "[[Hypothesis]]"
   - "[[Statistical Analysis Plan]]"
+  - "[[Horizontal Coordination]]"
   - "[[Document]]"
   - "[[Academic Medical Center]]"
   - "[[Construct]]"
@@ -54,6 +56,7 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[National Institutes of Health]]"
+  - "[[Food and Drug Administration]]"
   - "[[United States Congress]]"
   - "[[SciSciNet]]"
   - "[[Dimensions]]"
@@ -64,13 +67,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-12-01
+updated: 2026-12-19
 ---
 
 ---
 
 > [!claim] 项目定位
-> ClinicalTrials.gov 是由[[National Institutes of Health|美国国立卫生研究院]]（NIH）下属国家医学图书馆（National Library of Medicine, NLM）与美国食品药品监督管理局（Food and Drug Administration, FDA）联合建立的全球规模最大的临床研究公开注册与结果汇报平台。该数据库依法强制要求由公共资金或商业药企赞助的人体受试者介入性[[Clinical Trial|临床试验]]在开展前必须完成方案[[Preregistration|预注册]]并分配唯一识别编号（NCT 号），是循证医学、跨学科生命科学与科学学追踪基础科学成果向临床转化应用的核心公共[[Data Infrastructure|数据基础设施]]。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]; [[Argument_Liu_2023_NHB|(Liu et al., 2023)]]
+> ClinicalTrials.gov 是由[[National Institutes of Health|美国国立卫生研究院]]（NIH）下属国家医学图书馆（National Library of Medicine, NLM）与[[Food and Drug Administration|美国食品药品监督管理局]]（Food and Drug Administration, FDA）联合建立的全球规模最大的临床研究公开注册与结果汇报平台。该数据库依法强制要求由公共资金或商业药企赞助的人体受试者介入性[[Clinical Trial|临床试验]]在开展前必须完成方案[[Preregistration|预注册]]并分配唯一识别编号（NCT 号），是[[Evidence-Based Medicine|循证医学]]、跨学科生命科学与科学学追踪基础科学成果向临床转化应用的核心公共[[Data Infrastructure|数据基础设施]]。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]; [[Argument_Liu_2023_NHB|(Liu et al., 2023)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 依据[[United States Congress|美国国会]] 1997 年通过的《食品药品监督管理局现代化法案》（FDA Modernization Act of 1997, FDAMA）第 113 条立项，于 2000 年 2 月正式上线，常态化增量运营至今。
@@ -117,7 +120,7 @@ updated: 2026-12-01
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 依托网络协议注册系统（Protocol Registration and Results System, PRS）向全球申办方提供标准化表单与质量审核指南，人工初审员核验是否存在虚假宣传或合规漏洞。
-> - **横向跨部门协同** 与世界卫生组织国际临床试验注册平台（WHO ICTRP）保持数据镜像互认，支持跨国多中心试验的编号对齐与去重。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 与世界卫生组织国际临床试验注册平台（WHO ICTRP）保持数据镜像互认，支持跨国多中心试验的编号对齐与去重。
 > - **动态反馈与调整** 通过向未按时提交结果的申办方发出官方违规通告信（Notice of Noncompliance）并依法处以每日民事罚款，促使临床证据真实透明公开。
 
 ---

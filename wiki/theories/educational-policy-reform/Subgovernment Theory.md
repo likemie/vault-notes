@@ -9,7 +9,7 @@ aliases:
 summary: "阐释政策制定由国会专门委员会、行政官僚机构与特定利益集团三方紧密结盟所垄断的政治学分析框架，揭示封闭铁三角对专业话语、科研资助与法定标准的排他性支配"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 23
+theory_related_count: 24
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Scientific Paradigm]]"
   - "[[Epistemology]]"
   - "[[Whole Language]]"
+  - "[[Science of Reading]]"
   - "[[Research Question]]"
   - "[[Technical Rationality]]"
   - "[[Homophily]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-24
-updated: 2026-11-11
+updated: 2026-12-19
 ---
 
 ---
@@ -112,7 +113,7 @@ updated: 2026-11-11
 > 次政府维系其政策支配地位的关键技术是建立统一标准。通过将特定受资助科研团队的研究界定为唯一受法律认可的客观有效知识，次政府不仅使公帑持续回流至同盟内部的研究人员手中，还将秉持其他[[Epistemology|认识论]]取向（如[[Qualitative Research|质性研究]]、批判读写、[[Whole Language|全语言]]）的学者与教师剥离于政策资源之外，巩固其利益合法性。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 8–10)]]
 
 > [!example|notitle]
-> NICHD 扶植的特定心理学与医学研究学者（如 Marilyn Adams 与 Barbara Foorman）持续主导联邦专家委员会并起草国家阅读报告，借由联邦法律对科学本位阅读研究的强制规范，将其他教育学院学者边缘化，并压制关于阅读社会文化维度的多元学术讨论。
+> NICHD 扶植的特定心理学与医学研究学者（如 Marilyn Adams 与 Barbara Foorman）持续主导联邦专家委员会并起草国家阅读报告，借由联邦法律对[[Science of Reading|科学本位阅读研究]]的强制规范，将其他教育学院学者边缘化，并压制关于阅读社会文化维度的多元学术讨论。
 
 ---
 

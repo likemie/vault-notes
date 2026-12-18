@@ -7,7 +7,7 @@ title: "Argument_Wang_Liang_Chen_2025_CES"
 argument_key: "Argument_Wang_Liang_Chen_2025_CES"
 argument_display_title: "High-level open cooperation in vocational education: Purpose, criteria and pathways—Observations on Chinese-ASEAN cooperation in vocational education"
 argument_kind: "journal-article"
-argument_related_count: 36
+argument_related_count: 38
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Document]]"
   - "[[Community of Shared Future for Mankind]]"
+  - "[[Global Perspectives]]"
   - "[[Alienation]]"
   - "[[Automaticity]]"
   - "[[Empiricism]]"
@@ -51,6 +52,7 @@ related_concepts:
   - "[[Education Going Global]]"
   - "[[Computer Simulation]]"
   - "[[Massive Open Online Courses]]"
+  - "[[Intercultural Competence]]"
   - "[[Emergent Talents]]"
   - "[[Competitiveness]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -80,7 +82,7 @@ sources:
 status: draft
 confidence: medium
 created: 2026-10-22
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 ---
 
@@ -164,7 +166,7 @@ updated: 2026-12-12
 
 > [!sub-claim] 2. 建设职教强国必须打破本土封闭思维，转向对接跨国产业链的复合育人
 
-建设现代职业教育强国的核心在于培育具有全球视野的高技能人才。高水平对外开放要求职业教育走出本土产业的单一局限，主动适应区域产业合作需要。
+建设现代职业教育强国的核心在于培育具有[[Global Perspectives|全球视野]]的高技能人才。高水平对外开放要求职业教育走出本土产业的单一局限，主动适应区域产业合作需要。
 
 > [!dimension] 职教强国导向下人才培养模式重塑的三重视角
 > - **重塑人才培养视野**
@@ -301,7 +303,7 @@ updated: 2026-12-12
 > - **打造数字教育跨国共享枢纽** 依托数字丝绸之路建设（Min & Zaoming, 2023, 2024），建设中国—东盟职业教育数字资源中心、跨国[[Computer Simulation|虚拟仿真]]实训基地与远程多语种[[Massive Open Online Courses|慕课]]空间。
 > - **推广中文+职业技能集成标准** 联合东盟行业组织共同研制工程工艺技术规范与岗位培训标准，推动中国职业资格标准进入东盟国家职业资历框架。
 
-> [!sub-claim] 3. 聚焦数字化与跨文化能力培养[[Emergent Talents|新质人才]]，形成校企双向共赢生态
+> [!sub-claim] 3. 聚焦数字化与[[Intercultural Competence|跨文化能力]]培养[[Emergent Talents|新质人才]]，形成校企双向共赢生态
 
 高水平对外开放最终要落实到人才培养的质量上。面对产业数字化与智能化转型，必须面向区域全产业链培育具备国际[[Competitiveness|竞争力]]的新型技能骨干。
 

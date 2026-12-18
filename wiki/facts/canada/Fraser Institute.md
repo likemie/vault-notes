@@ -10,7 +10,7 @@ subtype: organization
 region: canada
 fact_region: "canada"
 fact_kind: "organization"
-fact_related_count: 13
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -41,12 +41,13 @@ related_persons:
   - "[[Tim Cain]]"
 related_facts:
   - "[[Centre for Policy Studies]]"
+  - "[[Center on Education Policy]]"
 related_arguments:
   - "[[Argument_Verger_2019_Discourse]]"
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-19
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-11-19
 > [!actor-grid] 组织治理架构
 > - **理事会（Board of Trustees）** 由加拿大金融界高管、工业界领袖与资深学者组成，把控宏观研究方针与财务独立性。
 > - **执行管理层** 设执行总裁（CEO）与执行副总裁，下设教育[[Centre for Policy Studies|政策研究中心]]、财政税收中心及健康政策中心。
-> - **教育政策中心（Center for Education Policy）** 专门配备计量统计学家、教育经济学者与法务专员，专责学校报告卡数据的清洗与算法标定。
+> - **[[Center on Education Policy|教育政策中心]]（Center for Education Policy）** 专门配备计量统计学家、教育经济学者与法务专员，专责学校报告卡数据的清洗与算法标定。
 
 > [!pathways] 业务运行机制
 > - **信息自由申请动用（FOI Strategy）** 针对省教育部门不发布排位表的政策阻力，智库常态化向省政府提交《信息自由与隐私保护法》（FOI）行政申请，合法强制获取全省学校级别的基础测试数据。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]

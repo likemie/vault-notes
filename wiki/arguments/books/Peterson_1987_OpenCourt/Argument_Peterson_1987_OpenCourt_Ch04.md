@@ -10,9 +10,9 @@ title: "Argument_Peterson_1987_OpenCourt_Ch04"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch04"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch04"
 argument_kind: "book-chapter"
-argument_related_count: 56
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 book_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges"
 publication_place: "La Salle, IL"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Research Scope]]"
   - "[[International Understanding]]"
   - "[[International Education]]"
+  - "[[Internationalism]]"
   - "[[Professional Judgment]]"
   - "[[Language Skills]]"
   - "[[Criterion-Referenced Test]]"
@@ -85,7 +86,10 @@ related_persons:
 related_facts:
   - "[[UNESCO]]"
   - "[[International School of Geneva]]"
+  - "[[Ford Foundation]]"
   - "[[United World Colleges]]"
+  - "[[United Nations International School]]"
+  - "[[SAT]]"
   - "[[Gymnasium]]"
   - "[[Singapore-Cambridge GCE Ordinary Level]]"
   - "[[Gesamtschule]]"
@@ -96,7 +100,7 @@ sources:
 part_of: "[[Argument_Peterson_1987_OpenCourt]]"
 status: draft
 created: 2026-08-23
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 ---
 
@@ -156,7 +160,7 @@ updated: 2026-12-13
 > - **1967–1968 年　明确试验分歧并建立行政基础** 塞夫尔会议授权六年有限试验后，理事会在研究型小样本和服务型扩展之间作出选择。1968 年办公室从[[International School of Geneva\|日内瓦国际学校]]迁往科洛尼，吉姆·塞拉斯加入考试行政；[[Alec Peterson\|亚历克·皮特森]]（Alec Peterson）以兼职总干事身份连接日内瓦、牛津和学校网络（pp. 61–67）。
 > - **1969–1970 年　从试考转入正式资格** 1969 年提供完整试考，1970 年举行首届具有大学承认承诺的正式考试。大西洋学院暂时保留英国普通教育证书高级程度考试（General Certificate of Education Advanced Level，GCE A-level），联合国[[International Schools\|国际学校]]暂时保留[[Advanced Placement Program\|大学先修课程]]（[[Advanced Placement Program\|Advanced Placement]]，AP）作为风险缓冲，但两校继续参与试验（p. 67）。
 > - **1968–1973 年　承认网络与学校类型同时扩展** 英美自治大学以逐校决定的方式承认 IB；法国、德国、瑞典等集中体系通过法令、等值或特殊程序有限承认。学校网络从收费国际学校扩展到国家实验学校、双语学校、[[Further Education\|继续教育]]学院及非洲、亚洲、拉丁美洲学校（pp. 68–82）。
-> - **1970–1973 年　基金会资助支撑启动，成本控制成为核心** 福特基金会（Ford Foundation）、二十世纪基金（Twentieth Century Fund）、[[Pramoedya Ananta Toer|杜尔]]弗顿信托（Dulverton Trust）、卡洛斯特·古尔本基安基金会（Calouste Gulbenkian Foundation）等提供阶段性资金；[[International Baccalaureate|IBO]] 同时实行紧缩预算、依赖无偿或低偿劳动，并探索把考试行政从高成本日内瓦分散到英国（pp. 83–87）。
+> - **1970–1973 年　基金会资助支撑启动，成本控制成为核心** [[Ford Foundation|福特基金会]]（Ford Foundation）、二十世纪基金（Twentieth Century Fund）、[[Pramoedya Ananta Toer|杜尔]]弗顿信托（Dulverton Trust）、卡洛斯特·古尔本基安基金会（Calouste Gulbenkian Foundation）等提供阶段性资金；[[International Baccalaureate|IBO]] 同时实行紧缩预算、依赖无偿或低偿劳动，并探索把考试行政从高成本日内瓦分散到英国（pp. 83–87）。
 > - **1973–1975 年　全球经济危机迫使项目制度化** 通货膨胀、汇率错配和国际公益资金枯竭叠加业务扩展，使志愿者式项目难以维持。IBO 部分转移语言考试业务、建立学校加入费和年费，并取得美国国务院等新支持；十所核心学校一度同意把年费提高至四倍以避免组织停摆（pp. 87–94）。
 > - **1976 年　海牙会议结束试验期** 十五国及 [[UNESCO]] 代表讨论长期结构，多数支持继续寻求 UNESCO 合作，九国表示愿为 1977–1978 年考试活动提供经费，并同意让出资国进入理事会。会议把 IB 从私人基金会支持的有限实验推向政府共同支持的国际资格服务（pp. 94–97）。
 > - **1978 年　独立组织路径得到确认** UNESCO 最终拒绝整合方案，成员国支持却没有随之消失。伦敦会议建立政府常设会议，由其提名三分之一理事；IBO 保留瑞士法律身份，形成独立组织与政府支持相结合的治理结构（p. 97）。
@@ -231,7 +235,7 @@ updated: 2026-12-13
 > **学校网络** ⇄ **家庭信任** ⇄ **大学承认** ⇄ **连续行政** ⇄ **经费基础**
 >
 > - **扩[[Grandes Ecoles|大学校]]网络** 组织首先要增加采用 IB 的学校数量，同时扩大地域分布和学校类型，才能证明资格满足真实需求而非只适用于少数创始学校。
-> - **降低家庭风险** 日内瓦国际学校和联合国国际学校等走读学校希望把 IB 作为唯一的大学预备课程，因此必须说服仍然犹豫的家长相信，学生不会因参加未经验证的试验而失去升学机会。
+> - **降低家庭风险** 日内瓦国际学校和[[United Nations International School|联合国国际学校]]等走读学校希望把 IB 作为唯一的大学预备课程，因此必须说服仍然犹豫的家长相信，学生不会因参加未经验证的试验而失去升学机会。
 > - **扩大大学承认** 更广泛的大学接受能够直接降低家长风险；没有承认，课程和考试即使在教育上成立，也不能完成公共服务功能。
 > - **建立连续行政** 六年内持续命题、考试、阅卷、沟通和记录，需要超出临时志愿网络的组织结构；资格的可信度取决于服务能否按期重复交付。
 > - **形成经费基础** 扩校、承认与行政都需要资金，而足够的参与规模又影响考试收入和财务可行性。大学的积极回应可以安定家长，学校的参与热情又能增强筹资说服力，几项任务因此构成相互强化而非线性完成的闭环（p. 65）。
@@ -256,7 +260,7 @@ updated: 2026-12-13
 > | **关键限定语** | “所有主要语言与文化都应进入” | 反复使用“尽可能”（as far as possible）作为执行边界（pp. 62–63） |
 
 > [!warrant]- 为什么“尽可能”既是必要条件，也是持续争议的来源
-> IBO 若等待语言、文化和地区完全均衡后才运行，就无法及时解决流动学生的升学问题；但如果只依据现有需求扩展，英语学校和欧洲网络的初始优势又会决定后续人员、试卷和会议结构。“尽可能”使组织能够在不放弃国际主义目标的情况下先行动，却没有提供一个客观尺度来判断何时已经“足够国际”。语言政策因此不断在规范承诺与可交付能力之间协商，而不是一次性完成原则选择（pp. 62–63, 65）。
+> IBO 若等待语言、文化和地区完全均衡后才运行，就无法及时解决流动学生的升学问题；但如果只依据现有需求扩展，英语学校和欧洲网络的初始优势又会决定后续人员、试卷和会议结构。“尽可能”使组织能够在不放弃[[Internationalism|国际主义]]目标的情况下先行动，却没有提供一个客观尺度来判断何时已经“足够国际”。语言政策因此不断在规范承诺与可交付能力之间协商，而不是一次性完成原则选择（pp. 62–63, 65）。
 
 > [!feature] 语言制度被拆成四个不同层级
 > - **组织工作语言** 日内瓦办公室、理事会材料和正式文件以英语、法语为基本语言。双语在这里服务于组织治理和跨国协作，不等于所有参与者都能以母语进入行政过程。
@@ -495,7 +499,7 @@ updated: 2026-12-13
 > **案例意义** 这条路径实现的是程序平等而非录取优惠：IB 消除的是“没有合格离校证书而不能应试”的障碍，并不免除学生与本国申请者竞争（pp. 68–69）。
 
 > [!case] 美国承认主要发生在录取之后
-> **时间错位** 美国大学通常依据 SAT 和其他材料在年初完成录取，而 IB 考试在之后举行。因此，当届实际考试成绩往往来不及成为主要录取依据；随着项目知名度提高，修读完整 IB 课程本身才逐渐可能影响申请判断。
+> **时间错位** 美国大学通常依据 [[SAT]] 和其他材料在年初完成录取，而 IB 考试在之后举行。因此，当届实际考试成绩往往来不及成为主要录取依据；随着项目知名度提高，修读完整 IB 课程本身才逐渐可能影响申请判断。
 >
 > **成绩用途** 学生入学后，大学主要利用 IB 成绩进行课程分班，或免除内容相近的一年级课程。承认的核心单位常是具体科目，而不一定是完整文凭整体。
 >

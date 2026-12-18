@@ -8,7 +8,7 @@ aliases:
 summary: "一种强调在保留事后结果问责前提下，允许建造者先试先建、敏捷试错，而非在研发每一阶段申请前置行政许可的科技规制立场；核心主张在安全决策中同步权衡停滞与延宕的隐性代价，并通过监管沙盒、法定许可时限与开放公共试验场，打破防范假设性风险导致的原子世界规制瘫痪。"
 type: concept
 domain: "science-policy"
-related_count: 15
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ tags:
   - region/us
   - theme/innovation-policy
 related_concepts:
+  - "[[Brain Drain]]"
   - "[[Regulatory Sandbox]]"
   - "[[Pull Mechanisms for Innovation]]"
   - "[[Alienation]]"
@@ -36,13 +37,14 @@ related_persons:
 related_facts:
   - "[[Nuclear Regulatory Reform Executive Orders 2025]]"
   - "[[Science A New Golden Age 2026]]"
+  - "[[Food and Drug Administration]]"
   - "[[Office of Science and Technology Policy]]"
 related_arguments:
   - "[[Argument_Kratsios_2026_OSTP]]"
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-19
 ---
 
 ---
@@ -52,7 +54,7 @@ updated: 2026-11-15
 
 > [!concept-lens] 概念透镜
 > - **核心含义** 调整监管体系的“默认答案”——由“未经官僚批准不得试验”转向“除明确违禁外允许自由验证原型”。
-> - **制度功能** 消除新进入者与小团队面临的高额行政交易成本，防止由于长达数年的预审批程序导致高机会成本拔尖人才流失。
+> - **制度功能** 消除新进入者与小团队面临的高额行政交易成本，防止由于长达数年的预审批程序导致高机会成本拔尖[[Brain Drain|人才流失]]。
 > - **治理边界** 有别于取消政府监管或放任安全失控；无许可创新主张通过**受控试验场与[[Regulatory Sandbox|监管沙盒]]（Regulatory Sandboxes）** 在真实世界中积累一手实证数据，从而制定出真正匹配新兴技术特性的高质量精准规则。
 
 > [!citation-card] [[Michael Kratsios|克拉齐奥斯]]论停滞的代价与行动的风险
@@ -109,7 +111,7 @@ updated: 2026-11-15
 > [!example] 典型实践场景
 > - **先进核能与小型模块化反应堆（SMRs）** 依托 2025 年核改革命令，建立针对已测试反应堆的快速通道，将设计认证与联合执照审议周期从 10 年以上压缩至 18 个月以内。
 > - **地方与州级[[Regulatory Sandbox|监管沙盒]]立法** 犹他州 2021 年通过全美首部综合性监管沙盒法案；亚利桑那州向无人驾驶汽车全面开放公共道路测试床，以此为契机成功吸引了数千亿美元半导体与先进制造投资；怀俄明州为区块链与数字资产设立专门法定框架。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 45)]]
-> - **食品药品监督管理局（FDA）临床审批现代化** 放宽对传统两项大型[[Clinical Trial|临床试验]]（[[Clinical Trial|临床试验]]）的僵化要求，允许以一项具有充分统计效力的确证试验结合真实世界证据（RWE）进行替代评估，加速突破性疗法入市。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 37)]]
+> - **[[Food and Drug Administration|食品药品监督管理局]]（FDA）临床审批现代化** 放宽对传统两项大型[[Clinical Trial|临床试验]]（[[Clinical Trial|临床试验]]）的僵化要求，允许以一项具有充分统计效力的确证试验结合真实世界证据（RWE）进行替代评估，加速突破性疗法入市。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 37)]]
 
 ---
 

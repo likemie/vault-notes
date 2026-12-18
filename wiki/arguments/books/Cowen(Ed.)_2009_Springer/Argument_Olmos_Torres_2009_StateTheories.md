@@ -57,6 +57,8 @@ related_concepts:
   - "[[Policy Conditionalities]]"
   - "[[Popular Education]]"
   - "[[Conscientization]]"
+  - "[[Natural Order]]"
+  - "[[Instrumental Rationality]]"
   - "[[Bureaucracy]]"
   - "[[Creativity]]"
   - "[[Typicality]]"
@@ -119,14 +121,14 @@ sources:
 part_of: "[[books/Cowen(Ed.)_2009_Springer/Cowen(Ed.)_2009_Springer|Cowen(Ed.)_2009_Springer]]"
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-19
 subtype: book-chapter
 publication_type: book-chapter
 title: "Argument_Olmos_Torres_2009_StateTheories"
 argument_key: "Argument_Olmos_Torres_2009_StateTheories"
 argument_display_title: "Theories of the state, educational expansion, development, and globalizations: Marxian and critical approaches"
 argument_kind: "book-chapter"
-argument_related_count: 87
+argument_related_count: 89
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -378,7 +380,7 @@ issuing_organization: ""
 资本主义全球化的统治秩序并不是铁板一块，其内在的不平衡性为反抗提供了契机。
 
 > [!critique-logic] 全球化不可逆神话的解构
-> 新自由主义全球化并不是不可逆转的客观自然法则，而是资本主义为了消解全球工人抵抗而推行的政治统治方案。正因为新自由主义在中心国家与外围国家的发展节律不同步，才为外围社会的大众抵抗提供了历史空间。（pp. 84–85）
+> 新自由主义全球化并不是不可逆转的客观[[Natural Order|自然法则]]，而是资本主义为了消解全球工人抵抗而推行的政治统治方案。正因为新自由主义在中心国家与外围国家的发展节律不同步，才为外围社会的大众抵抗提供了历史空间。（pp. 84–85）
 
 > [!claim] 核心判断：全球化的本质是资本跨国流动并全方位压制劳工反抗
 > 所谓全球化绝非单纯的商品交换技术便利，而是跨国资本维持自身统治的强制机制。它的制度架构完全建立在三大支柱之上：（pp. 84–85）
@@ -410,7 +412,7 @@ issuing_organization: ""
 ---
 
 > [!citation-card] [[Joel Samoff|萨莫夫]]论[[World Bank|世界银行]]的智识霸权
-> 世界银行是追求知识与专门技能跨国化的金融与智识复合体中的核心参与者，它利用受雇专家共同体，使研究与教育融资形成强力合流。世界银行在全球教育权力与决策网络中扮演着枢纽角色，通过长周期[[Categorical Funding|委托研究]]、巨额预算资助以及捍卫技术官僚工具理性，深刻形塑着发展中国家的教育政策与国际学术[[Discourse|话语]]。（pp. 80–81）
+> 世界银行是追求知识与专门技能跨国化的金融与智识复合体中的核心参与者，它利用受雇专家共同体，使研究与教育融资形成强力合流。世界银行在全球教育权力与决策网络中扮演着枢纽角色，通过长周期[[Categorical Funding|委托研究]]、巨额预算资助以及捍卫技术官僚[[Instrumental Rationality|工具理性]]，深刻形塑着发展中国家的教育政策与国际学术[[Discourse|话语]]。（pp. 80–81）
 >
 > *Samoff argues persuasively that the World Bank is a major player in an intellectual and financial complex pursuing the transnationalization of knowledge and expertise, using a community of experts for hire in a process where there is a strong confluence of research and educational financing. The world is seen as having a pivotal role in the network of power and decision making in education worldwide, influencing in peculiar ways research and policy-making in developing countries as well as influencing the international discourse in education by different means.*
 

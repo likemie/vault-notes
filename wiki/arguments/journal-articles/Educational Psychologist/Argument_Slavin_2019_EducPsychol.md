@@ -9,7 +9,7 @@ title: "Argument_Slavin_2019_EducPsychol"
 argument_key: "Argument_Slavin_2019_EducPsychol"
 argument_display_title: "How evidence-based reform will transform research and practice in education"
 argument_kind: "journal-article"
-argument_related_count: 106
+argument_related_count: 107
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -110,6 +110,7 @@ related_facts:
   - "[[What Works Clearinghouse]]"
   - "[[Best Evidence Encyclopedia]]"
   - "[[Evidence for ESSA]]"
+  - "[[Food and Drug Administration]]"
   - "[[Institute of Education Sciences]]"
   - "[[Center for Research and Reform in Education]]"
   - "[[National Diffusion Network]]"
@@ -143,7 +144,7 @@ related_persons:
   - "[[Nancy Madden]]"
 status: draft
 created: 2026-05-01
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 ---
 
@@ -224,7 +225,7 @@ updated: 2026-12-18
 > [!row-contrast] 跨行业实证累积机制演进对比
 > | 行业领域 | 关键制度转折与准入标准 | 核心因果验证机制 | 实践产出发展轨迹 |
 > |---|---|---|---|
-> | **现代医学** | 1910 年《弗莱克斯纳报告》与美国食品药品监督管理局（Food and Drug Administration, FDA）药物准入制度 | 多期随机临床对照试验（[[Randomised Controlled Trials\|RCT]]） | 摆脱放血疗法等经验教条，实现阶梯式确定性进步 |
+> | **现代医学** | 1910 年《弗莱克斯纳报告》与[[Food and Drug Administration\|美国食品药品监督管理局]]（Food and Drug Administration, FDA）药物准入制度 | 多期随机临床对照试验（[[Randomised Controlled Trials\|RCT]]） | 摆脱放血疗法等经验教条，实现阶梯式确定性进步 |
 > | **现代农业** | 联邦农业试验站与推广站网络建设 | 田间对照试验与良种筛选 | 半个世纪内农作物单产实现成倍增长 |
 > | **传统教育** | 缺乏基于严格对照实验的循证准入机制 | 依靠人际口碑、商业营销与行政指令 | 陷入[[Whole Language\|全语言]]与自然拼读、开放与传统讲授的时尚钟摆 |
 
