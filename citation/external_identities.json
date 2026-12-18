@@ -1359,6 +1359,7 @@
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
         "wiki/concepts/competency-and-assessment/Scientific Literacy.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md",
         "wiki/concepts/research-methodology/Heterogeneity.md"
       ],
       "title": "Forms of inquiry-based science instruction and their relations with learning outcomes: Evidence from high and low-performing education systems"
@@ -4697,7 +4698,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
-        "wiki/concepts/educational-technology/Computer Simulation.md"
+        "wiki/concepts/educational-technology/Computer Simulation.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -16697,6 +16699,14 @@
       ],
       "title": "Schooling in Capitalist America: Educational Reform and the Contradictions of Economic Life"
     },
+    "Bowles & Gintis, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "The Origins of Human Cooperation"
+    },
     "Bowman, 1992": {
       "datasets": [
         "eef-ey:extra-hours"
@@ -24454,7 +24464,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
-        "wiki/concepts/competency-and-assessment/Scientific Literacy.md"
+        "wiki/concepts/competency-and-assessment/Scientific Literacy.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -32436,6 +32447,7 @@
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
         "wiki/concepts/instruction-pedagogy/Control of Variables Strategy.md",
         "wiki/concepts/instruction-pedagogy/Discovery Learning.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Productive Failure.md",
         "wiki/persons/us/David Klahr.md"
       ],
@@ -46553,7 +46565,8 @@
       "doi": "https://doi.org/10.1016/j.amepre.2012.11.023",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": "Video game-based exercise, Latino children's physical health, and academic achievement"
     },
@@ -73151,14 +73164,6 @@
       ],
       "title": "Soziales Feld, Macht und kulturelle Praxis"
     },
-    "Krajcik et al., 2014": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
-      ],
-      "title": ""
-    },
     "Kramarski, 1997": {
       "datasets": [
         "eef:metacognition-and-self-regulation"
@@ -80180,18 +80185,11 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/STEM Education.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md",
         "wiki/concepts/research-methodology/Business as Usual.md",
         "wiki/facts/us/Web-based Inquiry Science Environment.md",
         "wiki/persons/us/Marcia C. Linn.md",
         "wiki/theories/instruction-pedagogy/Knowledge Integration.md"
-      ],
-      "title": ""
-    },
-    "Linn et al., 2014": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -80640,7 +80638,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -89434,6 +89433,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md",
         "wiki/facts/us/eMINTS.md"
       ],
       "title": ""
@@ -123261,14 +123261,6 @@
       ],
       "title": "Technology-rich inquiry science in urban classrooms: What are the barriers to inquiry pedagogy?"
     },
-    "Songer et al., 2009": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
-      ],
-      "title": ""
-    },
     "Sonmark et al., 2017": {
       "doi": "",
       "isbn": "",
@@ -144264,7 +144256,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -145246,7 +145239,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -146794,6 +146788,22 @@
       ],
       "title": ""
     },
+    "于伟, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "儿童的意蕴与率性教育"
+    },
+    "于伟, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "儒家的濡化与国民性问题再思"
+    },
     "五项原则, 1992": {
       "doi": "",
       "isbn": "",
@@ -147045,6 +147055,14 @@
         "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
       ],
       "title": "直面教育非实证研究"
+    },
+    "刘晓东, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "儿童精神哲学"
     },
     "刘欣, 2003": {
       "doi": "10.19934/j.cnki.shxyj.2003.06.003",
@@ -147311,6 +147329,14 @@
       ],
       "title": "论科学和艺术"
     },
+    "卢梭, 1985": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "爱弥儿"
+    },
     "卢梭, 2007": {
       "doi": "",
       "isbn": "",
@@ -147335,6 +147361,22 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch27.md"
       ],
       "title": ""
+    },
+    "史宁中, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "数学的抽象"
+    },
+    "史宁中, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "试论教育的本原"
     },
     "史密斯, 2000": {
       "doi": "",
@@ -147367,6 +147409,14 @@
         "wiki/theories/science-policy/Hot Hand Fallacy.md"
       ],
       "title": ""
+    },
+    "吉登斯, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "社会的构成"
     },
     "名古屋, 1939": {
       "doi": "",
@@ -147712,6 +147762,14 @@
       ],
       "title": ""
     },
+    "孙希旦, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "礼记集解"
+    },
     "孟照海, 2024": {
       "doi": "",
       "isbn": "",
@@ -147751,6 +147809,14 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "超越可见的教学:教学的本质与专家型教师的成长———兼评OECD《解锁高质量教学》报告"
+    },
+    "宋健, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "人性兽性：科考人本"
     },
     "官方与改革派, 2016": {
       "doi": "",
@@ -147878,6 +147944,14 @@
       ],
       "title": ""
     },
+    "布迪厄和华康德, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "反思社会学导引"
+    },
     "布雷彻等, 2000": {
       "doi": "",
       "isbn": "",
@@ -147936,6 +148010,14 @@
       ],
       "title": ""
     },
+    "庄子, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "庄子"
+    },
     "库尔蒂, 2025": {
       "doi": "",
       "isbn": "",
@@ -147975,6 +148057,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md",
         "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
       ],
       "title": "论教育学"
@@ -148749,6 +148832,14 @@
       ],
       "title": "“读书无用”与“读无用书”——观“新读书无用论”的背后"
     },
+    "朱熹, 1983": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "四书章句集注"
+    },
     "李军, 2018": {
       "doi": "",
       "isbn": "",
@@ -149214,6 +149305,14 @@
       ],
       "title": ""
     },
+    "爱因斯坦, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "爱因斯坦文集（第三卷）"
+    },
     "牛新春, 2018": {
       "doi": "10.14186/j.cnki.1001-4519.2018.01.011",
       "isbn": "",
@@ -149305,6 +149404,14 @@
         "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
       ],
       "title": "论中国教育学自主知识体系建构的根本问题"
+    },
+    "王鸿霖, 1936": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "动的教学法之尝试"
     },
     "班斯立场, 2020": {
       "doi": "",
@@ -149565,6 +149672,14 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md"
       ],
       "title": ""
+    },
+    "经济合作与发展组织, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "理解脑——新的学习科学的诞生"
     },
     "编辑团队, 1971": {
       "doi": "",
@@ -150036,6 +150151,14 @@
       ],
       "title": ""
     },
+    "达尔文, 1983": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "人类的由来"
+    },
     "迈耶等, 1997": {
       "doi": "",
       "isbn": "",
@@ -150091,6 +150214,14 @@
         "wiki/concepts/political-economy-geopolitics/Culture War.md"
       ],
       "title": ""
+    },
+    "郑玄和孔颖达, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "礼记正义"
     },
     "郑辉与李路路, 2009": {
       "doi": "",
@@ -150212,6 +150343,14 @@
       ],
       "title": ""
     },
+    "陈元晖, 2001": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "中国教育学史遗稿"
+    },
     "陈向明, 2000": {
       "doi": "",
       "isbn": "",
@@ -150254,6 +150393,14 @@
         "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md"
       ],
       "title": "盘点20世纪德国教育理论的经典"
+    },
+    "陈鹤琴, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "陈鹤琴全集（第二卷）"
     },
     "雷云和文香兰, 2025": {
       "doi": "",
@@ -150302,6 +150449,22 @@
         "wiki/persons/australia/Anthony Welch.md"
       ],
       "title": "The limits of regionalism in Indonesian higher education"
+    },
+    "马克思和恩格斯, 1995": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "马克思恩格斯全集（第30卷）"
+    },
+    "马克思和恩格斯, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "马克思恩格斯文集（第1卷）"
     },
     "马奥尼与希伦, 2009": {
       "doi": "",

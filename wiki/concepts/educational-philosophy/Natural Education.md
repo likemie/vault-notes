@@ -8,7 +8,7 @@ aliases:
 summary: "卢梭在爱弥儿中提出的现代教育理念，以自然状态假设为基础，主张在专制社会中通过远离腐化影响的私人教育培养独立自主的自然人。"
 type: concept
 domain: "educational-philosophy"
-related_count: 13
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Social Regime]]"
   - "[[From Status to Contract]]"
   - "[[Progressive Education]]"
+  - "[[Free-spirited Education]]"
   - "[[Liberal Education]]"
   - "[[Democratic Education]]"
   - "[[Freedom of the Learner]]"
@@ -36,6 +37,7 @@ related_facts:
   - "[[New Education Movement]]"
 related_arguments:
   - "[[Argument_Peng_2009_GEO]]"
+  - "[[Argument_Yu_2017_EDR]]"
 confidence: medium
 status: active
 created: 2026-12-18
@@ -89,7 +91,7 @@ updated: 2026-12-18
 > - **18世纪中叶 — 爱弥儿幻象确立** [[Jean-Jacques Rousseau|卢梭]]提出自然教育思想，首次将教育界定为培养主体性的人，激励了[[Immanuel Kant|康德]]（[[Immanuel Kant]]）、裴斯塔洛齐与[[Johann Friedrich Herbart|赫尔巴特]]的教育思考。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 > - **18–19世纪 — 德欧教育运动扩散** 推动德国泛爱教育运动与浪漫主义教育运动兴起，成为欧洲[[New Education Movement|新教育运动]]的重要思想源头。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 > - **20世纪 — 进步主义与自由学校实践** 进一步影响美国[[Progressive Education|进步主义教育运动]]，并直接激励亚历山大·萨瑟兰·尼尔（A. S. Neill）创办夏山学校，信任儿童本善与自我管理能力。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
-> - **21世纪 — 与中国“率性教育”的跨文化对话** 于伟（[[Argument_Yu_2017_EDR|于伟, 2017]]）将卢梭的自然人与“归于自然”思想同《中庸》“率性之谓道”传统相衔接，在保护儿童天性的同时补入现代社会性与公民意识培养，试图化解自然教育中个体与社会的张力。
+> - **21世纪 — 与中国“[[Free-spirited Education|率性教育]]”的跨文化对话** 于伟（[[Argument_Yu_2017_EDR|于伟, 2017]]）将卢梭的自然人与“归于自然”思想同《中庸》“率性之谓道”传统相衔接，在保护儿童天性的同时补入现代社会性与公民意识培养，试图化解自然教育中个体与社会的张力。
 
 ---
 

@@ -1,6 +1,7 @@
 ---
 citation: "于伟. (2017). “率性教育”：建构与探索. 教育研究, (5), 23–32."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Yu_2017_EDR]]"
 processed_date: 2026-12-18
 ---
 

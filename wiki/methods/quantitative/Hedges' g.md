@@ -8,9 +8,9 @@ summary: "在科恩 d 基础上引入小样本偏差校正因子的标准化均�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 20
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 35
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -18,25 +18,40 @@ tags:
   - method/quantitative
   - method/statistical
 related_concepts:
+  - "[[Dependent Variable]]"
   - "[[Academic Achievement]]"
+  - "[[Student Attitude]]"
+  - "[[Unit of Analysis]]"
+  - "[[Construct Validity]]"
   - "[[Reliability]]"
   - "[[Causality]]"
+  - "[[Homophily]]"
+  - "[[School Effectiveness]]"
+  - "[[Variable]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
   - "[[Meta-analysis]]"
+  - "[[Experimental Research]]"
+  - "[[Sample Size Determination]]"
+  - "[[Analysis of Variance]]"
   - "[[Standard Error]]"
   - "[[Inverse-Variance Weighting]]"
   - "[[Random Assignment]]"
   - "[[Effect Size Conversion]]"
+  - "[[Meta-meta-analysis]]"
   - "[[Confidence Interval]]"
   - "[[Fixed-Effect Model]]"
   - "[[Random-Effects Model]]"
   - "[[Cluster Randomized Trials]]"
   - "[[Pretest-Posttest Control Group Design]]"
   - "[[Intraclass Correlation Coefficient]]"
+  - "[[Covariate Adjustment]]"
+  - "[[Cluster Sampling]]"
+  - "[[Pre-test and Post-test]]"
   - "[[Baseline Standardized Mean Difference]]"
   - "[[Common Language Effect Size]]"
+  - "[[Random Sampling]]"
 related_instruments: []
 related_persons:
   - "[[Gene Glass]]"
@@ -56,10 +71,10 @@ updated: 2026-12-18
 > 赫奇斯 $g$（Hedges' $g$）是一种经过小样本偏差校正的标准化均值差[[Effect Size|效应量]]统计量。它以实验组与对照组均值之差除以合并样本标准差得到的未校正[[Effect Size|效应量]]为基础，再乘以仅依赖自由度的小样本校正因子 $J(\nu)$，输出近似无偏的总体标准化均值差估计值，主要用于[[Meta-analysis|元分析]]及小样本实验比较。[[Argument_Hattie_1992_AJE|(Hattie, 1992, p. 6)]]; Hedges (1981)
 
 > [!method-scope] 方法范围
-> - **测量或估计对象** 两组独立样本在连续结果变量上的标准化均值差异（如[[Academic Achievement|学业成就]]或态度得分），属于[[Effect Size|效应量]]的核心指标之一。
+> - **测量或估计对象** 两组独立样本在连续[[Dependent Variable|结果变量]]上的标准化均值差异（如[[Academic Achievement|学业成就]]或[[Student Attitude|态度]]得分），属于[[Effect Size|效应量]]的核心指标之一。
 > - **问题类型** 组间差异比较、干预效果量测度与跨研究定量合成。
-> - **分析单位** 单个实验研究（用于计算单研究效应量）或跨研究合成数据集（用于[[Meta-analysis|元分析]]汇总）。
-> - **输入数据** 实验组与对照组的样本均值（$M_e, M_c$）、样本标准差（$s_e, s_c$）及各自样本量（$n_e, n_c$）；或由 $t$ 检验、方差分析（ANOVA）及重复测量统计量转换而来的等效参数。
+> - **[[Unit of Analysis|分析单位]]** 单个[[Experimental Research|实验研究]]（用于计算单研究效应量）或跨研究合成数据集（用于[[Meta-analysis|元分析]]汇总）。
+> - **输入数据** 实验组与对照组的样本均值（$M_e, M_c$）、样本标准差（$s_e, s_c$）及各自[[Sample Size Determination|样本量]]（$n_e, n_c$）；或由 $t$ 检验、[[Analysis of Variance|方差分析]]（ANOVA）及重复测量统计量转换而来的等效参数。
 > - **输出形式** 无量纲连续实数估计值 $g$（常配套输出抽样方差 $\operatorname{Var}(g)$ 与[[Standard Error|标准误]] $SE(g)$）。
 
 > [!citation-card] 统计学定义与偏差校正公式
@@ -70,9 +85,9 @@ updated: 2026-12-18
 ---
 
 > [!method-position] 方法定位
-> - **构念效度** 反映两组均值在合并标准差尺度上的相对分离幅度，消除原始量表单位差异；但该指标本身不区分测量工具的[[Reliability|信度]]衰减或分布偏态。
+> - **[[Construct Validity|构念效度]]** 反映两组均值在合并标准差尺度上的相对分离幅度，消除原始量表单位差异；但该指标本身不区分测量工具的[[Reliability|信度]]衰减或分布偏态。
 > - **研究者判断** 需由研究者选定合并标准差形式（两组等方差假设下的合并标准差，或仅用对照组标准差）、自由度口径以及校正因子采用精确伽马函数还是封闭近似式。
-> - **有效性标准** 估计量在小样本下的无偏性、抽样方差的准确性，以及是否配合逆方差加权（[[Inverse-Variance Weighting|Inverse-Variance Weighting]]）进入高阶合成。
+> - **有效性标准** 估计量在小样本下的无偏性、抽样方差的准确性，以及是否配合[[Inverse-Variance Weighting|逆方差加权]]（[[Inverse-Variance Weighting|Inverse-Variance Weighting]]）进入高阶合成。
 > - **不声称回答的问题** 标准化均值差仅量化组间差异幅度，无法单独确立[[Causality|因果关系]]（因果推断取决于[[Random Assignment|随机分组]]或准实验识别设计），亦不能直接等同于成本效益优劣。
 
 > [!method-stack] 方法层级
@@ -84,8 +99,8 @@ updated: 2026-12-18
 
 > [!dev-timeline] 方法演变
 > - **1977–1981 — 揭示小样本正偏误并提出 $J$ 因子校正** 针对[[Gene Glass|吉恩·格拉斯]]（Glass, 1977）及科恩（Cohen, 1977）标准化均值差在小样本下因样本标准差有偏而系统高估总体效应量的问题，拉里·赫奇斯（Larry V. Hedges）推导出精确伽马校正因子与封闭近似式，确立近似无偏估计量 $g$。Hedges (1981)
-> - **1985 — 系统化融入元分析统计体系** 赫奇斯与英格拉姆·奥尔金（Ingram Olkin）系统阐述 $g$ 的渐近抽样方差、加权合成与同质性检验，使其成为教育与社会科学元分析的标准指标之一。Hedges and Olkin (1985, p. 79)
-> - **1992 — 应用于教育二阶元分析连续体** [[John Hattie|约翰·哈蒂]]在构建涵盖 134 项元分析的学校效能连续体时，显式采用 Hedges and Olkin (1985) 纠偏公式界定效应量标尺。[[Argument_Hattie_1992_AJE|(Hattie, 1992, p. 6)]]
+> - **1985 — 系统化融入元分析统计体系** 赫奇斯与英格拉姆·奥尔金（Ingram Olkin）系统阐述 $g$ 的渐近抽样方差、加权合成与[[Homophily|同质性]]检验，使其成为教育与社会科学元分析的标准指标之一。Hedges and Olkin (1985, p. 79)
+> - **1992 — 应用于教育[[Meta-meta-analysis|二阶元分析]]连续体** [[John Hattie|约翰·哈蒂]]在构建涵盖 134 项元分析的[[School Effectiveness|学校效能]]连续体时，显式采用 Hedges and Olkin (1985) 纠偏公式界定效应量标尺。[[Argument_Hattie_1992_AJE|(Hattie, 1992, p. 6)]]
 
 ---
 
@@ -167,13 +182,13 @@ updated: 2026-12-18
 
 > [!method-stack] 数据口径
 > - **方差口径** 标准公式假定实验组与对照组总体方差齐性；当两组方差严重不等时，需改用对照组标准差（Glass's $\Delta$）或调整自由度。
-> - **设计类型转换** 整群随机试验（[[Cluster Randomized Trials|Cluster Randomized Trials]]）或前后测控制组设计（[[Pretest-Posttest Control Group Design|Pretest-Posttest Control Group Design]]）须考虑组内相关系数（[[Intraclass Correlation Coefficient|Intraclass Correlation Coefficient]]）或基线协变量调整，避免直接套用简单独立样本方差公式低估标准误。
+> - **设计类型转换** [[Cluster Randomized Trials|整群随机试验]]（[[Cluster Randomized Trials|Cluster Randomized Trials]]）或[[Pretest-Posttest Control Group Design|前后测控制组设计]]（[[Pretest-Posttest Control Group Design|Pretest-Posttest Control Group Design]]）须考虑[[Intraclass Correlation Coefficient|组内相关系数]]（[[Intraclass Correlation Coefficient|Intraclass Correlation Coefficient]]）或基线[[Covariate Adjustment|协变量调整]]，避免直接套用简单独立样本方差公式低估标准误。
 
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 比较两组连续变量均值的实验与准实验研究，尤其在单组样本量较小（如 $n < 20$）或开展跨研究[[Meta-analysis|元分析]]合成时。[[Argument_Hattie_1992_AJE|(Hattie, 1992, p. 6)]]; Hedges (1981)
-> - **谨慎使用** 两组样本方差差异悬殊、结果变量严重偏态，或涉及整群抽样与重复测量却未校正设计效应的情形。
+> - **适合使用** 比较两组连续[[Variable|变量]]均值的实验与准实验研究，尤其在单组样本量较小（如 $n < 20$）或开展跨研究[[Meta-analysis|元分析]]合成时。[[Argument_Hattie_1992_AJE|(Hattie, 1992, p. 6)]]; Hedges (1981)
+> - **谨慎使用** 两组样本方差差异悬殊、结果变量严重偏态，或涉及[[Cluster Sampling|整群抽样]]与重复测量却未校正设计效应的情形。
 > - **不适合使用** 仅报告二分类发生率（宜改用优势比或风险比）或研究间比较的是相关系数而非组间均值差的情形。
 
 > [!ref-table]- 参照基准与阈值
@@ -188,7 +203,7 @@ updated: 2026-12-18
 > [!method-limits] 方法局限
 > - **方差齐性与正态性依赖** 合并标准差默认两组总体分布近似正态且方差相等；偏态分布或极端异常值会扭曲分母估计。
 > - **小样本下的自由度敏感性** 封闭近似式 $1 - \frac{3}{4\nu - 1}$ 在极小样本（如总样本 $N \le 6$）下与精确伽马因子存在轻微误差。
-> - **跨设计混合风险** 将仅控制基线的前后测差值效应量与仅后测比较的效应量直接混合合成，会导致分母标准差口径不一致。
+> - **跨设计混合风险** 将仅控制基线的前[[Pre-test and Post-test|后测]]差值效应量与仅后测比较的效应量直接混合合成，会导致分母标准差口径不一致。
 > - **补救方式** 极小样本采用精确伽马函数计算 $J(\nu)$；在元分析中统一标准差计算口径，并通过敏感性分析检验离群研究或不同校正方式对汇总结果的影响。
 
 ---
@@ -201,7 +216,7 @@ updated: 2026-12-18
 > | [[Meta-analysis]] | 应用场景 | 元分析合成连续结果变量时最常用的标准化效应量指标。 |
 > | [[Inverse-Variance Weighting]] | 配套方法 | 依靠 $\operatorname{Var}(g)$ 为各独立研究分配合成权重。 |
 > | [[Baseline Standardized Mean Difference]] | 相关方法 | 专门用于量化干预前基线组间均衡度的标准化均值差指标。 |
-> | [[Common Language Effect Size]] | 替代解释 | 将标准化均值差转化为随机抽样优胜概率的直观表达方式。 |
+> | [[Common Language Effect Size]] | 替代解释 | 将标准化均值差转化为[[Random Sampling\|随机抽样]]优胜概率的直观表达方式。 |
 > | [[John Hattie]] | 相关学者 | 在教育二阶元分析中采用该纠偏公式构建 $d = 0.40$ 学业基准[[Argument_Hattie_1992_AJE\|（Hattie, 1992）]]。 |
 
 ---

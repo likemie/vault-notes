@@ -3789,7 +3789,9 @@
     "Bowker & Star (1999)": "Bowker & Star, 1999",
     "Bowker & Star, 1999": "Bowker & Star, 1999",
     "Bowles & Gintis (1976)": "Bowles & Gintis, 1976",
+    "Bowles & Gintis (2003)": "Bowles & Gintis, 2003",
     "Bowles & Gintis, 1976": "Bowles & Gintis, 1976",
+    "Bowles & Gintis, 2003": "Bowles & Gintis, 2003",
     "Bowman (1992)": "Bowman, 1992",
     "Bowman (2010)": "Bowman, 2010",
     "Bowman, 1992": "Bowman, 1992",
@@ -16651,8 +16653,6 @@
     "Kraft, 2020": "Kraft, 2020",
     "Krais (1989)": "Krais, 1989",
     "Krais, 1989": "Krais, 1989",
-    "Krajcik et al. (2014)": "Krajcik et al., 2014",
-    "Krajcik et al., 2014": "Krajcik et al., 2014",
     "Kramarski (1997)": "Kramarski, 1997",
     "Kramarski (2001)": "Kramarski, 2001",
     "Kramarski (2002a)": "Kramarski, 2002a",
@@ -18253,10 +18253,8 @@
     "Linn (2015)": "Linn, 2015",
     "Linn (2016)": "Linn, 2016",
     "Linn et al. (2006)": "Linn et al., 2006",
-    "Linn et al. (2014)": "Linn et al., 2014",
     "Linn et al. (2023)": "Linn et al., 2023",
     "Linn et al., 2006": "Linn et al., 2006",
-    "Linn et al., 2014": "Linn et al., 2014",
     "Linn et al., 2023": "Linn et al., 2023",
     "Linn, 1993": "Linn, 1993",
     "Linn, 2000": "Linn, 2000",
@@ -28060,9 +28058,7 @@
     "Songer & Linn (1991)": "Songer & Linn, 1991",
     "Songer & Linn, 1991": "Songer & Linn, 1991",
     "Songer et al. (2002)": "Songer et al., 2002",
-    "Songer et al. (2009)": "Songer et al., 2009",
     "Songer et al., 2002": "Songer et al., 2002",
-    "Songer et al., 2009": "Songer et al., 2009",
     "Sonmark et al. (2017)": "Sonmark et al., 2017",
     "Sonmark et al., 2017": "Sonmark et al., 2017",
     "Sontag (1969)": "Sontag, 1969",
@@ -33459,6 +33455,10 @@
     "习近平, 2024": "习近平, 2024",
     "二维空间与过程导向治理范式 (2020)": "二维空间与过程导向治理范式, 2020",
     "二维空间与过程导向治理范式, 2020": "二维空间与过程导向治理范式, 2020",
+    "于伟 (2015)": "于伟, 2015",
+    "于伟 (2016)": "于伟, 2016",
+    "于伟, 2015": "于伟, 2015",
+    "于伟, 2016": "于伟, 2016",
     "五项原则 (1992)": "五项原则, 1992",
     "五项原则, 1992": "五项原则, 1992",
     "亨廷顿 (2005)": "亨廷顿, 2005",
@@ -33521,6 +33521,8 @@
     "刘妍希和刘昌明, 2025": "刘妍希和刘昌明, 2025",
     "刘庆昌 (2025)": "刘庆昌, 2025",
     "刘庆昌, 2025": "刘庆昌, 2025",
+    "刘晓东 (1999)": "刘晓东, 1999",
+    "刘晓东, 1999": "刘晓东, 1999",
     "刘欣 (2003)": "刘欣, 2003",
     "刘欣 (2021)": "刘欣, 2021",
     "刘欣, 2003": "刘欣, 2003",
@@ -33576,13 +33578,19 @@
     "卢曼与肖尔 (1979)": "卢曼与肖尔, 1979",
     "卢曼与肖尔, 1979": "卢曼与肖尔, 1979",
     "卢梭 (1963)": "卢梭, 1963",
+    "卢梭 (1985)": "卢梭, 1985",
     "卢梭 (2007)": "卢梭, 2007",
     "卢梭, 1963": "卢梭, 1963",
+    "卢梭, 1985": "卢梭, 1985",
     "卢梭, 2007": "卢梭, 2007",
     "厄尔克斯 (1991)": "厄尔克斯, 1991",
     "厄尔克斯, 1991": "厄尔克斯, 1991",
     "发布了 (2006)": "发布了, 2006",
     "发布了, 2006": "发布了, 2006",
+    "史宁中 (2008)": "史宁中, 2008",
+    "史宁中 (2009)": "史宁中, 2009",
+    "史宁中, 2008": "史宁中, 2008",
+    "史宁中, 2009": "史宁中, 2009",
     "史密斯 (2000)": "史密斯, 2000",
     "史密斯, 2000": "史密斯, 2000",
     "叶晓梅与马莉萍 (2022)": "叶晓梅与马莉萍, 2022",
@@ -33591,6 +33599,8 @@
     "叶澜, 2021": "叶澜, 2021",
     "吉洛维奇与特沃斯基 (1985)": "吉洛维奇与特沃斯基, 1985",
     "吉洛维奇与特沃斯基, 1985": "吉洛维奇与特沃斯基, 1985",
+    "吉登斯 (2016)": "吉登斯, 2016",
+    "吉登斯, 2016": "吉登斯, 2016",
     "名古屋 (1939)": "名古屋, 1939",
     "名古屋, 1939": "名古屋, 1939",
     "后期幻灭 (2008)": "后期幻灭, 2008",
@@ -33675,6 +33685,8 @@
     "大阪, 1931": "大阪, 1931",
     "委员会与进步主义决策者 (1994)": "委员会与进步主义决策者, 1994",
     "委员会与进步主义决策者, 1994": "委员会与进步主义决策者, 1994",
+    "孙希旦 (1989)": "孙希旦, 1989",
+    "孙希旦, 1989": "孙希旦, 1989",
     "孟照海 (2024)": "孟照海, 2024",
     "孟照海, 2024": "孟照海, 2024",
     "学生用书 (2003)": "学生用书, 2003",
@@ -33686,6 +33698,8 @@
     "安德森, 2016": "安德森, 2016",
     "安桂清 (2025)": "安桂清, 2025",
     "安桂清, 2025": "安桂清, 2025",
+    "宋健 (2015)": "宋健, 2015",
+    "宋健, 2015": "宋健, 2015",
     "官方与改革派 (2016)": "官方与改革派, 2016",
     "官方与改革派, 2016": "官方与改革派, 2016",
     "官方提案 (2012)": "官方提案, 2012",
@@ -33719,6 +33733,8 @@
     "布洛克, 2008": "布洛克, 2008",
     "布迪厄 (1999)": "布迪厄, 1999",
     "布迪厄, 1999": "布迪厄, 1999",
+    "布迪厄和华康德 (2015)": "布迪厄和华康德, 2015",
+    "布迪厄和华康德, 2015": "布迪厄和华康德, 2015",
     "布雷彻等 (2000)": "布雷彻等, 2000",
     "布雷彻等, 2000": "布雷彻等, 2000",
     "布雷钦卡 (2008)": "布雷钦卡, 2008",
@@ -33733,6 +33749,8 @@
     "帕维特, 1984": "帕维特, 1984",
     "平克 (2011)": "平克, 2011",
     "平克, 2011": "平克, 2011",
+    "庄子 (2007)": "庄子, 2007",
+    "庄子, 2007": "庄子, 2007",
     "库尔蒂 (2025)": "库尔蒂, 2025",
     "库尔蒂, 2025": "库尔蒂, 2025",
     "库恩 (1962)": "库恩, 1962",
@@ -33936,6 +33954,8 @@
     "朱丽, 2021": "朱丽, 2021",
     "朱永新 (2008)": "朱永新, 2008",
     "朱永新, 2008": "朱永新, 2008",
+    "朱熹 (1983)": "朱熹, 1983",
+    "朱熹, 1983": "朱熹, 1983",
     "李军 (2018)": "李军, 2018",
     "李军, 2018": "李军, 2018",
     "李子腾和柳海民 (2020)": "李子腾和柳海民, 2020",
@@ -34050,6 +34070,8 @@
     "熊彼特, 1942": "熊彼特, 1942",
     "熊静和余秀兰 (2015)": "熊静和余秀兰, 2015",
     "熊静和余秀兰, 2015": "熊静和余秀兰, 2015",
+    "爱因斯坦 (2013)": "爱因斯坦, 2013",
+    "爱因斯坦, 2013": "爱因斯坦, 2013",
     "牛新春 (2018)": "牛新春, 2018",
     "牛新春, 2018": "牛新春, 2018",
     "牛新春和郑雅君 (2018)": "牛新春和郑雅君, 2018",
@@ -34072,6 +34094,8 @@
     "王志强, 2010": "王志强, 2010",
     "王鉴 (2024)": "王鉴, 2024",
     "王鉴, 2024": "王鉴, 2024",
+    "王鸿霖 (1936)": "王鸿霖, 1936",
+    "王鸿霖, 1936": "王鸿霖, 1936",
     "班斯立场 (2020)": "班斯立场, 2020",
     "班斯立场, 2020": "班斯立场, 2020",
     "理学硕士 (1935)": "理学硕士, 1935",
@@ -34137,6 +34161,8 @@
     "经合组织 (2006)": "经合组织, 2006",
     "经合组织, 1961": "经合组织, 1961",
     "经合组织, 2006": "经合组织, 2006",
+    "经济合作与发展组织 (2014)": "经济合作与发展组织, 2014",
+    "经济合作与发展组织, 2014": "经济合作与发展组织, 2014",
     "编辑团队 (1971)": "编辑团队, 1971",
     "编辑团队, 1971": "编辑团队, 1971",
     "罗宾逊等 (2008)": "罗宾逊等, 2008",
@@ -34253,6 +34279,8 @@
     "转述佩蒂, 2009": "转述佩蒂, 2009",
     "边康尼与巴拉巴西 (2001)": "边康尼与巴拉巴西, 2001",
     "边康尼与巴拉巴西, 2001": "边康尼与巴拉巴西, 2001",
+    "达尔文 (1983)": "达尔文, 1983",
+    "达尔文, 1983": "达尔文, 1983",
     "迈耶等 (1997)": "迈耶等, 1997",
     "迈耶等, 1997": "迈耶等, 1997",
     "运用 (2000)": "运用, 2000",
@@ -34267,6 +34295,8 @@
     "邓莉等, 2016": "邓莉等, 2016",
     "邦内尔 (2009)": "邦内尔, 2009",
     "邦内尔, 2009": "邦内尔, 2009",
+    "郑玄和孔颖达 (2008)": "郑玄和孔颖达, 2008",
+    "郑玄和孔颖达, 2008": "郑玄和孔颖达, 2008",
     "郑辉与李路路 (2009)": "郑辉与李路路, 2009",
     "郑辉与李路路, 2009": "郑辉与李路路, 2009",
     "郝文武 (2024)": "郝文武, 2024",
@@ -34297,6 +34327,8 @@
     "陆根书和胡文静, 2015": "陆根书和胡文静, 2015",
     "陈丹枫 (2017)": "陈丹枫, 2017",
     "陈丹枫, 2017": "陈丹枫, 2017",
+    "陈元晖 (2001)": "陈元晖, 2001",
+    "陈元晖, 2001": "陈元晖, 2001",
     "陈向明 (2000)": "陈向明, 2000",
     "陈向明, 2000": "陈向明, 2000",
     "陈桂生 (2009)": "陈桂生, 2009",
@@ -34307,6 +34339,8 @@
     "陈沁涵, 2020": "陈沁涵, 2020",
     "陈洪捷 (2009)": "陈洪捷, 2009",
     "陈洪捷, 2009": "陈洪捷, 2009",
+    "陈鹤琴 (1989)": "陈鹤琴, 1989",
+    "陈鹤琴, 1989": "陈鹤琴, 1989",
     "雷云和文香兰 (2025)": "雷云和文香兰, 2025",
     "雷云和文香兰, 2025": "雷云和文香兰, 2025",
     "雷尼 (1959)": "雷尼, 1959",
@@ -34319,6 +34353,10 @@
     "霍耐特, 2008": "霍耐特, 2008",
     "韦尔奇 (2012)": "韦尔奇, 2012",
     "韦尔奇, 2012": "韦尔奇, 2012",
+    "马克思和恩格斯 (1995)": "马克思和恩格斯, 1995",
+    "马克思和恩格斯 (2009)": "马克思和恩格斯, 2009",
+    "马克思和恩格斯, 1995": "马克思和恩格斯, 1995",
+    "马克思和恩格斯, 2009": "马克思和恩格斯, 2009",
     "马奥尼与希伦 (2009)": "马奥尼与希伦, 2009",
     "马奥尼与希伦, 2009": "马奥尼与希伦, 2009",
     "马毅飞和谭可 (2015)": "马毅飞和谭可, 2015",
@@ -36688,6 +36726,7 @@
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
         "wiki/concepts/competency-and-assessment/Scientific Literacy.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md",
         "wiki/concepts/research-methodology/Heterogeneity.md"
       ],
       "title": "Forms of inquiry-based science instruction and their relations with learning outcomes: Evidence from high and low-performing education systems"
@@ -42311,7 +42350,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
-        "wiki/concepts/educational-technology/Computer Simulation.md"
+        "wiki/concepts/educational-technology/Computer Simulation.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -62552,6 +62592,21 @@
       ],
       "title": "Schooling in Capitalist America: Educational Reform and the Contradictions of Economic Life"
     },
+    "Bowles & Gintis, 2003": {
+      "aliases": [
+        "Bowles & Gintis, 2003",
+        "Bowles & Gintis (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bowles & Gintis, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "The Origins of Human Cooperation"
+    },
     "Bowman, 1992": {
       "aliases": [
         "Bowman, 1992",
@@ -75615,7 +75670,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
-        "wiki/concepts/competency-and-assessment/Scientific Literacy.md"
+        "wiki/concepts/competency-and-assessment/Scientific Literacy.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -89083,6 +89139,7 @@
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
         "wiki/concepts/instruction-pedagogy/Control of Variables Strategy.md",
         "wiki/concepts/instruction-pedagogy/Discovery Learning.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Productive Failure.md",
         "wiki/persons/us/David Klahr.md"
       ],
@@ -112894,7 +112951,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": "Video game-based exercise, Latino children's physical health, and academic achievement"
     },
@@ -157588,21 +157646,6 @@
       ],
       "title": "Soziales Feld, Macht und kulturelle Praxis"
     },
-    "Krajcik et al., 2014": {
-      "aliases": [
-        "Krajcik et al., 2014",
-        "Krajcik et al. (2014)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Krajcik et al., 2014"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
-      ],
-      "title": ""
-    },
     "Kramarski, 1997": {
       "aliases": [
         "Kramarski, 1997",
@@ -169235,25 +169278,11 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/STEM Education.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md",
         "wiki/concepts/research-methodology/Business as Usual.md",
         "wiki/facts/us/Web-based Inquiry Science Environment.md",
         "wiki/persons/us/Marcia C. Linn.md",
         "wiki/theories/instruction-pedagogy/Knowledge Integration.md"
-      ],
-      "title": ""
-    },
-    "Linn et al., 2014": {
-      "aliases": [
-        "Linn et al., 2014",
-        "Linn et al. (2014)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Linn et al., 2014"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -170017,7 +170046,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -184690,6 +184720,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md",
         "wiki/facts/us/eMINTS.md"
       ],
       "title": ""
@@ -241768,21 +241799,6 @@
       ],
       "title": "Technology-rich inquiry science in urban classrooms: What are the barriers to inquiry pedagogy?"
     },
-    "Songer et al., 2009": {
-      "aliases": [
-        "Songer et al., 2009",
-        "Songer et al. (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Songer et al., 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
-      ],
-      "title": ""
-    },
     "Sonmark et al., 2017": {
       "aliases": [
         "Sonmark et al., 2017",
@@ -276829,7 +276845,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -278452,7 +278469,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
       ],
       "title": ""
     },
@@ -280962,6 +280980,36 @@
       ],
       "title": ""
     },
+    "于伟, 2015": {
+      "aliases": [
+        "于伟, 2015",
+        "于伟 (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "于伟, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "儿童的意蕴与率性教育"
+    },
+    "于伟, 2016": {
+      "aliases": [
+        "于伟, 2016",
+        "于伟 (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "于伟, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "儒家的濡化与国民性问题再思"
+    },
     "五项原则, 1992": {
       "aliases": [
         "五项原则, 1992",
@@ -281431,6 +281479,21 @@
       ],
       "title": "直面教育非实证研究"
     },
+    "刘晓东, 1999": {
+      "aliases": [
+        "刘晓东, 1999",
+        "刘晓东 (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "刘晓东, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "儿童精神哲学"
+    },
     "刘欣, 2003": {
       "aliases": [
         "刘欣, 2003",
@@ -281892,6 +281955,21 @@
       ],
       "title": "论科学和艺术"
     },
+    "卢梭, 1985": {
+      "aliases": [
+        "卢梭, 1985",
+        "卢梭 (1985)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "卢梭, 1985"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "爱弥儿"
+    },
     "卢梭, 2007": {
       "aliases": [
         "卢梭, 2007",
@@ -281937,6 +282015,36 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch27.md"
       ],
       "title": ""
+    },
+    "史宁中, 2008": {
+      "aliases": [
+        "史宁中, 2008",
+        "史宁中 (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "史宁中, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "数学的抽象"
+    },
+    "史宁中, 2009": {
+      "aliases": [
+        "史宁中, 2009",
+        "史宁中 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "史宁中, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "试论教育的本原"
     },
     "史密斯, 2000": {
       "aliases": [
@@ -281997,6 +282105,21 @@
         "wiki/theories/science-policy/Hot Hand Fallacy.md"
       ],
       "title": ""
+    },
+    "吉登斯, 2016": {
+      "aliases": [
+        "吉登斯, 2016",
+        "吉登斯 (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "吉登斯, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "社会的构成"
     },
     "名古屋, 1939": {
       "aliases": [
@@ -282636,6 +282759,21 @@
       ],
       "title": ""
     },
+    "孙希旦, 1989": {
+      "aliases": [
+        "孙希旦, 1989",
+        "孙希旦 (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "孙希旦, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "礼记集解"
+    },
     "孟照海, 2024": {
       "aliases": [
         "孟照海, 2024",
@@ -282710,6 +282848,21 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "超越可见的教学:教学的本质与专家型教师的成长———兼评OECD《解锁高质量教学》报告"
+    },
+    "宋健, 2015": {
+      "aliases": [
+        "宋健, 2015",
+        "宋健 (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "宋健, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "人性兽性：科考人本"
     },
     "官方与改革派, 2016": {
       "aliases": [
@@ -282942,6 +283095,21 @@
       ],
       "title": ""
     },
+    "布迪厄和华康德, 2015": {
+      "aliases": [
+        "布迪厄和华康德, 2015",
+        "布迪厄和华康德 (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "布迪厄和华康德, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "反思社会学导引"
+    },
     "布雷彻等, 2000": {
       "aliases": [
         "布雷彻等, 2000",
@@ -283049,6 +283217,21 @@
       ],
       "title": ""
     },
+    "庄子, 2007": {
+      "aliases": [
+        "庄子, 2007",
+        "庄子 (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "庄子, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "庄子"
+    },
     "库尔蒂, 2025": {
       "aliases": [
         "库尔蒂, 2025",
@@ -283123,6 +283306,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md",
         "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
       ],
       "title": "论教育学"
@@ -284562,6 +284746,21 @@
       ],
       "title": "“读书无用”与“读无用书”——观“新读书无用论”的背后"
     },
+    "朱熹, 1983": {
+      "aliases": [
+        "朱熹, 1983",
+        "朱熹 (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "朱熹, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "四书章句集注"
+    },
     "李军, 2018": {
       "aliases": [
         "李军, 2018",
@@ -285426,6 +285625,21 @@
       ],
       "title": ""
     },
+    "爱因斯坦, 2013": {
+      "aliases": [
+        "爱因斯坦, 2013",
+        "爱因斯坦 (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "爱因斯坦, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "爱因斯坦文集（第三卷）"
+    },
     "牛新春, 2018": {
       "aliases": [
         "牛新春, 2018",
@@ -285594,6 +285808,21 @@
         "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
       ],
       "title": "论中国教育学自主知识体系建构的根本问题"
+    },
+    "王鸿霖, 1936": {
+      "aliases": [
+        "王鸿霖, 1936",
+        "王鸿霖 (1936)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "王鸿霖, 1936"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "动的教学法之尝试"
     },
     "班斯立场, 2020": {
       "aliases": [
@@ -286078,6 +286307,21 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md"
       ],
       "title": ""
+    },
+    "经济合作与发展组织, 2014": {
+      "aliases": [
+        "经济合作与发展组织, 2014",
+        "经济合作与发展组织 (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "经济合作与发展组织, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "理解脑——新的学习科学的诞生"
     },
     "编辑团队, 1971": {
       "aliases": [
@@ -286948,6 +287192,21 @@
       ],
       "title": ""
     },
+    "达尔文, 1983": {
+      "aliases": [
+        "达尔文, 1983",
+        "达尔文 (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "达尔文, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "人类的由来"
+    },
     "迈耶等, 1997": {
       "aliases": [
         "迈耶等, 1997",
@@ -287052,6 +287311,21 @@
         "wiki/concepts/political-economy-geopolitics/Culture War.md"
       ],
       "title": ""
+    },
+    "郑玄和孔颖达, 2008": {
+      "aliases": [
+        "郑玄和孔颖达, 2008",
+        "郑玄和孔颖达 (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "郑玄和孔颖达, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "礼记正义"
     },
     "郑辉与李路路, 2009": {
       "aliases": [
@@ -287278,6 +287552,21 @@
       ],
       "title": ""
     },
+    "陈元晖, 2001": {
+      "aliases": [
+        "陈元晖, 2001",
+        "陈元晖 (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "陈元晖, 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "中国教育学史遗稿"
+    },
     "陈向明, 2000": {
       "aliases": [
         "陈向明, 2000",
@@ -287355,6 +287644,21 @@
         "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md"
       ],
       "title": "盘点20世纪德国教育理论的经典"
+    },
+    "陈鹤琴, 1989": {
+      "aliases": [
+        "陈鹤琴, 1989",
+        "陈鹤琴 (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "陈鹤琴, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "陈鹤琴全集（第二卷）"
     },
     "雷云和文香兰, 2025": {
       "aliases": [
@@ -287445,6 +287749,36 @@
         "wiki/persons/australia/Anthony Welch.md"
       ],
       "title": "The limits of regionalism in Indonesian higher education"
+    },
+    "马克思和恩格斯, 1995": {
+      "aliases": [
+        "马克思和恩格斯, 1995",
+        "马克思和恩格斯 (1995)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "马克思和恩格斯, 1995"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "马克思恩格斯全集（第30卷）"
+    },
+    "马克思和恩格斯, 2009": {
+      "aliases": [
+        "马克思和恩格斯, 2009",
+        "马克思和恩格斯 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "马克思和恩格斯, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+      ],
+      "title": "马克思恩格斯文集（第1卷）"
     },
     "马奥尼与希伦, 2009": {
       "aliases": [

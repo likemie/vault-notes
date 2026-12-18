@@ -45,6 +45,7 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Sustainability Education]]"
   - "[[Discourse]]"
+  - "[[Free-spirited Education]]"
   - "[[Problematisation]]"
   - "[[Instrumental Rationality]]"
 related_theories:
@@ -75,14 +76,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Wen_2025_JESHNU"
 argument_key: "Argument_Wen_2025_JESHNU"
 argument_display_title: "德国现代教育学知识体系三种范式的论争与融合"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -292,7 +293,7 @@ issuing_organization: ""
 
 > [!dimension] 中国教育学自主概念与理论体系的三重任务
 > - **提炼标识性与普适性概念**
->   以教育现实为出发点，摆脱对其他学科的知识依赖并捍卫教育学自身逻辑。一方面从中国教育实践和传统教育文化中提炼“兴发”（刘铁芳和罗典, 2025）、“教天地人事，育生命自觉”、“率性教育”等实践相关概念；另一方面立足人类世重大问题，从世界经典与当代教育话语中探寻普适性概念，注重概念要素结构化与逻辑厘清，形成多源流、强共识的概念体系。
+>   以教育现实为出发点，摆脱对其他学科的知识依赖并捍卫教育学自身逻辑。一方面从中国教育实践和传统教育文化中提炼“兴发”（刘铁芳和罗典, 2025）、“教天地人事，育生命自觉”、“[[Free-spirited Education|率性教育]]”等实践相关概念；另一方面立足人类世重大问题，从世界经典与当代教育话语中探寻普适性概念，注重概念要素结构化与逻辑厘清，形成多源流、强共识的概念体系。
 > - **确立三重知识特性**
 >   以文化自觉与实践自觉发展具备理论解释力和实践回应力的理论系统，结合理解、经验与批判视角，使中国教育学理论体系同时具备规范性、经验性与批判性。
 > - **重建问题史逻辑与自身学理结构**
