@@ -82,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -182,7 +182,8 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 临床试验制度与规制演进历程
-> - **1940s–1960s — [[Randomised Controlled Trials|随机对照试验]]金标准奠定** 英国医学研究理事会（[[Meta-Representational Competence|MRC]]）链霉素试验确立 RCT 方法论；1962 年美国《科夫弗-哈里斯修正案》（Kefauver-Harris Amendment）首次法定要求新药上市前必须提供“充分且良好受控”的临床有效性证据。
+> - **1937–1938 — 磺胺酏剂灾难与上市前安全性立法** 1937 年马森吉尔制药公司未作毒性检验将二甘醇用作溶剂制成液态磺胺酏剂，致逾百名美国人死亡；惨剧推动美国签署《1938 年食品、药品和化妆品法案》，首次强制药企在上市前提供安全性科学证明。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 53–55)]]
+> - **1940s–1960s — [[Randomised Controlled Trials|随机对照试验]]金标准与有效性立法确立** 英国医学研究理事会（[[Meta-Representational Competence|MRC]]）链霉素试验确立 RCT 方法论；1950 至 1960 年代沙利度胺在全球致逾万名婴儿畸形，FDA 审评官弗朗西丝·凯尔西（Frances O. Kelsey）依据 1938 年法案挡下美国上市申请，推动 1962 年美国国会全票通过《1962 年药品修正案》（即科夫弗-哈里斯修正案），首次法定要求新药上市前同时提供临床有效性证据。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 55–56)]]
 > - **1970s–1990s — 分期标准与伦理规范制度化** 《贝尔蒙报告》（Belmont Report）确立[[Informed Consent|知情同意]]与受试者保护伦理准则；国际人用药品注册技术协调会（ICH）出台临床试验管理规范（GCP），确立 I–IV 期标准开发路径。
 > - **2000–2005 — 强制预注册与顶刊出版准入联动** 面对制药企业隐匿负面结果的挑战，2000 年 ClinicalTrials.gov 设立；2005 年国际医学期刊编辑委员会（ICMJE）实行铁律，对未预先公开注册的临床试验严格拒收后续三期报告，树立了前置防范发表偏倚的制度标杆。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 228–229)]]
 > - **2000s–2010s — 产学网络扩张与 [[Contract Research Organization|CRO]] 全球化崛起** [[Academic Medical Center|学术医学中心]]与合同研究组织（CRO）形成庞大外包生态；[[Clinical Trials Transformation Initiative]]（CTTI）等跨界联盟成立，发布 30 余套提升试验质量与启动效率的循证框架。
@@ -241,3 +242,4 @@ updated: 2026-12-08
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室国家战略报告，系统剖析临床试验审批迟滞导致的创新外流与成本攀升，提出 FDA 接受真实世界证据、推行单项高功效确证试验、设立[[Regulatory Sandbox|监管沙盒]]与推进 [[Accelerating Medicines Partnership|AMP]] [[Public-Private Partnership|公私伙伴关系]]的改革蓝图。
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 跨领域对比公共卫生与教育的政策循证演进，剖析过度依赖临床试验因果阶梯造成的医师专业判断弱化、样本内置不平等及对健康社会决定因素的漠视，论证公共治理向复杂系统证据模型的转型。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit10|Wang & Barabási (2021)]] — 阐释临床试验领域通过 ClinicalTrials.gov 平台与 ICMJE 强制预注册准入铁律破解文件抽屉效应的历史经验，为跨学科科学发现治理提供规制范例。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 追溯磺胺酏剂与沙利度胺灾难催生 1938 与 1962 年美国药品安全及疗效法规的历史，以辉瑞终止托彻普临床试验等案例说明全周期副作用监测的价值（pp. 53–58）。

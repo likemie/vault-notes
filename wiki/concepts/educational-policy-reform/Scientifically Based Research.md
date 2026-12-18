@@ -259,7 +259,7 @@ updated: 2026-12-18
 > > [!axis] 单向有效性资助与副作用盲区及创新抑制
 > > 争论以科学本位研究为唯一拨款门槛是否会遗漏干预副作用并扼杀面向未来的教育创新。
 > >
-> > - **副作用与创新抑制批判（[[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao, 2018]]）** [[Yong Zhao|赵勇（Yong Zhao）]]指出，NCLB 全文逾百次强调科学本位研究并借用医学随机对照试验，却忽视了医学关于不良反应监测的另一重准则；同时，该资助机制只支持过去在最狭窄测验分数上有效的做法，主动抑制了公民素养、全球胜任力、创造力与创业思维等未来关键能力的研发探索，导致美国教育错失逾十年创新机遇（pp. 17, 26, 39）。
+> > - **副作用与创新抑制批判（[[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao, 2018, Ch. 1]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]]）** [[Yong Zhao|赵勇（Yong Zhao）]]指出，NCLB 全文 110 次强调科学本位研究并借用医学随机对照试验，却遗漏了医学关于不良反应监测的另一重准则；该资助机制只支持过去在最狭窄测验分数上有效的做法，抑制了公民素养、全球胜任力、创造力与创业思维的研发探索（pp. 17, 26, 39）。作为该标准的旗舰实践，阅读优先依托国家阅读委员会的排他性实验筛网（将逾十万项阅读研究缩减至约 500 项，排斥阅读动机、兴趣、口语发展与写作），虽在课堂忠实落实五大核心要素，却未能对一至三年级阅读理解产生统计显著影响，暴露出偏倚科学筛选与忽视副作用的系统盲区（pp. 44–52）。
 
 ---
 
@@ -296,5 +296,5 @@ updated: 2026-12-18
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 比较 NCLB 笼统 SBR 与 ESSA 四级操作化证据标准，阐述联邦证据治理的分级转型。
 > - [[Argument_Revai_2022_ChangingLandscape|Révai (2022)]] — 审视 SBR 等自上而下实证规制对多元教育研究生态与教师实践知识的挤压。
 > - [[Argument_Burns_Schuller_2022_BrokerageAgencies|Burns and Schuller (2022)]] — 评析联邦立法绑定量化实验标准如何通过中介机构重塑教育科研生产格局。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 批判 NCLB 科学本位研究资助机制遗漏医学副作用原则，并因只支持窄域测验分数证据而抑制教育创新逾十年（pp. 17, 26, 39）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]] — 批判 NCLB 科学本位研究遗漏医学副作用准则并抑制创新，续以阅读优先与 NRP 实验筛网案例揭示偏倚筛选导致理解无效（pp. 17, 26, 39, 44–52）。
 

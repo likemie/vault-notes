@@ -3598,5 +3598,27 @@
       "sentence": "*Testing creates significant stress for students, teachers and parents.",
       "target": "wiki/facts/eu/CREATES Project.md"
     }
+  ],
+  "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch02.md": [
+    {
+      "sentence": "**对象** 2002 至 2008 年美国联邦阅读优先项目、国家阅读委员会（NRP）的文献筛选规程与争议，以及 1937 年以来美国现代医学药物安全与疗效监管史。",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "借用现代医学收益与风险不可分割的准则重读阅读优先的官方评估数据，揭示干预可能在部分站点、解码技能或四年级成绩上见效的同时，在另一部分学生、阅读兴趣或高年级表现上造成潜在损害。",
+      "target": "wiki/concepts/educational-philosophy/Decodification.md"
+    },
+    {
+      "sentence": "布什政府当时立志将教育带出黑暗时代，NCLB 全文共 110 次写入科学本位研究（U.S.",
+      "target": "wiki/concepts/chinese-philosophy/Establishing One's Will.md"
+    },
+    {
+      "sentence": "**无视早期预警与万余畸形婴儿** 上市不久便陆续出现头晕、平衡障碍、低血压、记忆减退、便秘、震颤、宿醉感与过敏反应等副作用报告，但药企如同在临床试验中一样对早期警报置若罔闻。",
+      "target": "wiki/concepts/educational-philosophy/Aesthetic Shock.md"
+    },
+    {
+      "sentence": "*From the beginning, the Panel chose to conceptualize and review the field narrowly, in accordance with the philosophical orientation and the research interests of the majority of its members.",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    }
   ]
 }

@@ -265,7 +265,7 @@ updated: 2026-12-18
 > - **与[[Evidence-Informed Practice|证据知情实践]]（EIP）** 属于最紧密的邻近概念。EBE 将证据作为行动决策的指令性核心；EIP 则将证据定位为多种互补信息之一，通过教师专业反思与地方情境深度融通。[[Argument_Nelson_2017_EducRes|Nelson and Campbell (2017)]]
 > - **与循证医学（EBM）的[[Ontology|本体论]]错位** 循证医学是 EBE 的历史母本与核心修辞来源。然而医学试验建立在成熟的生理病理因果机制理论之上，教育 RCT 往往跳过发生机制而沦为黑箱测量；更关键的是，医学研究对象（人体生理机制）具有较高的[[External Validity|可推广性]]，而教育科学面对的是高度情境化、多层嵌套且充满主体反思的教育实践（Bildungspraxis），这一本体论差异限制了机械套用医学模式的合法性。[[Argument_Wrigley_2018_BERJ|Wrigley (2018, p. 11)]]; [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019, p. 11)]]
 > - **与[[Local Knowledge in Evidence-Based Policy|地方知识]]（Local Knowledge）的互补** 地方知识源于实践者长期扎根具体时空的默会经验，是 EBE 顶层设计中常被排斥却决定干预生死成败的必要认知维度。
-> - **与干预[[Side Effects|副作用]]（[[Side Effects]]）的反思** EBE 片面借鉴了医学对主要疗效的度量，却系统性忽视了对副作用的检验与风险警示披露；NCLB 全文逾百次提及科学本位研究并推动教育借用随机对照试验，却遗漏了“是药三分毒”的医学原则，任何教育干预在提升特定指标的同时均可能因时间恒定、资源有限、目标冲突与个体差异引发未预期的负向代价。[[Argument_Zhao_2017_JEC|Zhao (2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, pp. 15, 17–18)]]
+> - **与干预[[Side Effects|副作用]]（[[Side Effects]]）的反思** EBE 片面借鉴了医学对主要疗效的度量，却系统性忽视了对副作用的检验与风险警示披露；NCLB 全文逾百次提及科学本位研究并推动教育借用随机对照试验，却遗漏了现代医学历经磺胺酏剂与沙利度胺灾难才确立的全周期安全监测传统。任何教育干预在提升特定指标的同时均可能因时间恒定、资源有限、目标冲突与个体差异引发未预期的负向代价，阅读优先忠实实施却无显著阅读理解收益便是典型例证。[[Argument_Zhao_2017_JEC|Zhao (2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, pp. 15, 17–18)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, pp. 49–58)]]
 
 ---
 
@@ -566,7 +566,7 @@ updated: 2026-12-18
 > - [[Argument_Dedering_2009_EERJ|Dedering (2009)]] — 追踪德国四个联邦州教育部循证政策实践，展现数据使用从政治合法化应对向行政常规的演化过程。
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 记录 EBE 与可见学习理念在澳新两国的政策采纳轨迹与[[Paradigm|范式]]争鸣。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 论证循证教育从医学借鉴了 RCT 却系统忽视了对干预[[Side Effects|副作用]]的检验。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 以 NCLB 为例说明循证教育单向借用医学随机试验却遗漏副作用警示原则，进而造成学生、教师与教育文化三层长期损害（pp. 15–41）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]] — 以 NCLB 与阅读优先及现代医学制药监管史为例，指出循证教育单向借用 RCT 却遗漏整体长期的副作用监测原则（pp. 15–58）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 批判循证教育对循证医学萨克特三维模型的窄化，论证大样本统计均值的极高离散度制约行政干预，确立一线教师在本土课堂的个案探究与反思性实验主体地位。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 结合[[David Berliner|伯林纳]]三重复杂性界定教育元分析的描述与探索定位，通过[[Homework|家庭作业]]与[[Direct Instruction|直接教学]]案例揭示统计简化及二阶无加权敏感性，倡导打破元分析的证据垄断（pp. 134–145）。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 剖析美国 ESSA 循证审查在[[Counterfactual|反事实]]强度、[[Implementation Fidelity|实施保真度]]与决策实用信息上的缺口，结合 STAT 案例论证价值排序如何改写复杂改革证据的解读。
