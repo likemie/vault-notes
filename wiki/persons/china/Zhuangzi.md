@@ -10,57 +10,76 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 5
+person_related_count: 0
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
 born: "c. 369 BCE"
 died: "286 BCE"
 lifespan: "c. 369 BCE – 286 BCE"
-tags: ["region/china", "theory/taoism", "field/chinese-philosophy"]
-related_concepts:
-  - "[[Refined Mastery]]"
-  - "[[Learning Virtues]]"
+tags:
+  - region/china
+  - theory/taoism
+  - field/chinese-philosophy
+related_concepts: []
 related_theories: []
 related_methods: []
-related_persons:
-  - "[[Mencius]]"
-  - "[[Confucius]]"
+related_instruments: []
+related_persons: []
 related_facts: []
-related_arguments:
-  - "[[Argument_Li_2012_Cambridge]]"
+related_arguments: []
 confidence: medium
-status: draft
+status: active
 created: 2026-05-25
-updated: 2026-10-22
+updated: 2026-12-18
 ---
 
-
+---
 
 > [!person-profile] 人物档案
-> - **身份位置** 庄子（约369-286 BCE），名周，战国时期道家思想家，与[[Mencius\|孟子]]同时代。其著作《庄子》以丰富的寓言和生动的故事阐发道家哲学思想，对后世东亚文化中的学习观和技艺观产生了深远影响([[Argument_Li_2012_Cambridge\|Li, 2012, p.134]])。
+> - **身份位置** 战国时期道家思想家（约前 369–前 286），名周，与[[Mencius|孟子]]同时代。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 134)]]
+> - **核心角色** 以丰富寓言阐发道家自然之道与技艺哲学，其通过长期专注实践超越感官与技巧本身、达到与对象融为一体的思想，深刻塑造了东亚学习传统对精熟与创造的理解。
+> - **代表贡献** 著《庄子》，通过庖丁解牛等寓言提出[[Refined Mastery|精通（Refined Mastery）]]的境界论，为东亚熟能生巧、精进不懈的学习观念提供哲学基石。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–136)]]
 
-> [!tip] 核心思想
-> 庄子思想中最直接与学习过程相关的贡献，在于他通过"庖丁解牛"等寓言，阐发了通过长期专注的实践达到"[[Refined Mastery\|精通]]"（refined/perfected mastery, 精）的理念。这种精通不是机械的重复所能达到的，而是练习者与对象之间的深度融合——一种"以神遇而不以目视"的境界([[Argument_Li_2012_Cambridge\|Li, 2012, pp.134-135]])。
+> [!citation-card] 人物定位的关键来源
+> 庄子通过庖丁解牛等寓言阐发了通过长期专注实践达到精通（精）的理念，这种精通体现为练习者与对象之间“以神遇而不以目视”的深度融合境界。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]
+>
+> *Zhuangzi illustrates the ideal of refined mastery through parables such as Cook Ding, portraying a state of deep integration with the object of practice—encountering it with the spirit rather than merely looking with the eyes.*
 
-> [!example] 庖丁解牛
-> 庄子讲述了一个关于"[[Refined Mastery\|精通]]"的经典寓言：
+---
 
-魏惠王的厨师庖丁在解牛时，每一个手的动作、肩膀的倾斜、脚步的移动、膝盖的按压，都像舞者一样精准而有节奏。国王惊叹道："我从未想过解牛可以达到如此境界。"
+> [!work-line] 主要著作
+> - **战国时期 — 《庄子》** 以寓言与故事阐述道家哲学，其中《养生主》庖丁解牛等篇目成为东亚学习与技艺修养传统的核心思想资源。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]
 
-庖丁放下刀回答说："我所爱好的是道，已经超越了解牛的技艺。刚开始解牛时，我眼中看到的是整头牛。三年之后，我不再看见整头牛，而是一个已经自然分割的整体。现在，我不再用眼睛去看，而是以心神去感知。感官停止运作，但心神仍在运行。我的刀自然地顺着牛体的纹理，滑入自然的缝隙，找到自然的空隙。"
+---
 
-庖丁继续说："好的厨子一年换一次刀——刀刃已经磨损。普通的厨子一个月换一次——刀已经断裂。我这把刀已经用了十九年，解了几千头牛，但刀刃仍然像刚磨出来的一样。因为牛的关节之间总有空隙，而刀刃没有厚度——以无厚入有间，刀自然游刃有余。"
+> [!person-thesis] 主张一｜长期专注实践能够超越机械重复，达到“以神遇而不以目视”的精通境界
+> 庄子在学习与技艺过程上提出[[Refined Mastery|精通（Refined Mastery, 精）]]的境界论。机械重复无法通达真正的精通；唯有经历从看见整体、局部拆解到超越感官依赖的长期专注修习，练习者才能顺应事物自然纹理与空隙，实现主体心神与实践对象的深度融合。这种将技艺升华为“道”的理念，与儒家强调勤奋温习的[[Learning Virtues|学习美德]]相互补充，共同塑造了东亚文化中“精”与“熟能生巧”的价值取向。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–136)]]
+>
+> > [!thesis-quote] 《庄子·养生主》庖丁解牛（Li, 2012 转引）
+> > 魏惠王的厨师庖丁在解牛时动作精准而有节奏，他向魏惠王解释说：自己所爱好的是道，已经超越了解牛技艺；最初眼中只见全牛，三年后不再见全牛，如今则以心神感知，使刀顺着牛体自然纹理与空隙游刃而入，一把刀用了十九年、解牛数千头而刀刃仍如新磨。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–135)]]
 
-([[Argument_Li_2012_Cambridge|Li, 2012, pp.134-135]])
+---
 
-> [!success] 影响
-- 庖丁解牛的故事中"游刃有余"（the knife can surely find plenty of room）这一成语至今仍在日常中文中广泛使用，表达"以高超技艺轻松完成任务"之意([[Argument_Li_2012_Cambridge|Li, 2012, p.135]])。
-- 庄子通过这则寓言传达的核心理念——通过长期专注的实践可以达到超越技巧本身的"道"的境界——为东亚学习传统中"熟能生巧""精进不懈"的观念提供了哲学基础([[Argument_Li_2012_Cambridge|Li, 2012, pp.134-136]])。
-- 庄子所描绘的[[Refined Mastery|精通]]状态（与对象融为一体、不用感官而用精神去感知）与儒家以[[Learning Virtues|学习美德]]为导向的精通过程（如勤奋练习、反复温习以求新知）形成了互补，共同塑造了东亚对"精"（refined mastery）的文化理解([[Argument_Li_2012_Cambridge|Li, 2012, p.134]])。
+> [!influence-path] 影响路径
+> - **文化与语言路径** 庖丁解牛故事衍生出“游刃有余”这一高频日常成语，用以形容以高超技艺轻松胜任复杂任务。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 135)]]
+> - **学习传统路径** 与儒家勤勉练习、温故知新的[[Learning Virtues|学习美德]]形成互补，共同奠定了东亚文化中“熟能生巧”与精进不懈的哲学基础。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 134–136)]]
 
-> [!quote] 格言／关键表述
-> "以无厚入有间，恢恢乎其于游刃必有余地矣" — 出自《庄子·养生主》，"庖丁解牛"([[Argument_Li_2012_Cambridge\|Li, 2012, p.135引述]])
+---
 
-> [!quote|notitle]
-> "知者不言，言者不知" — 老子（Lao Tzu）的名言。Li指出庄子与老子在这一点上与[[Confucius\|孔子]]一致，都认为真正的智慧远大于言说([[Argument_Li_2012_Cambridge\|Li, 2012, p.53]])。庄子在其著作中同样表达了对话语表达局限性的深刻认识。
+> [!person-network] 关系网络
+> - **同时代思想家** [[Mencius|孟子]] — 同处于战国时期，各自代表道家与儒家对人性、学习与修养路径的阐发。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 134)]]
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 贡献 |
+> |---|---|---|
+> | [[Refined Mastery]] | 概念 | 庄子通过庖丁解牛寓言确立的超越感官与技巧的最高精通境界（[[Argument_Li_2012_Cambridge\|Li, 2012, pp. 134–135]]）。 |
+> | [[Learning Virtues]] | 概念 | 儒家学习美德与庄子技艺求道观在东亚学习传统中形成互补（[[Argument_Li_2012_Cambridge\|Li, 2012, p. 134]]）。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Li_2012_Cambridge|Li (2012)]] — 以《庄子》庖丁解牛寓言为核心案例，剖析东亚学习传统中通过长期专注实践达致“精”（Refined Mastery）的哲学根源（pp. 134–136）。

@@ -10,53 +10,79 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 9
+person_related_count: 0
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
 born: "c. 310 BCE"
 died: "238 BCE"
 lifespan: "c. 310 BCE – 238 BCE"
-tags: ["region/china", "theory/confucianism", "field/chinese-philosophy"]
-related_concepts:
-  - "[[Four Sprouts]]"
-  - "[[Learning Virtues]]"
-  - "[[Discourse]]"
-  - "[[Student Attitude]]"
-related_theories:
-  - "[[Confucian Learning Tradition]]"
-  - "[[Neo-Confucianism]]"
+tags:
+  - region/china
+  - theory/confucianism
+  - field/chinese-philosophy
+related_concepts: []
+related_theories: []
 related_methods: []
-related_persons:
-  - "[[Confucius]]"
-  - "[[Mencius]]"
+related_instruments: []
+related_persons: []
 related_facts: []
-related_arguments:
-  - "[[Argument_Li_2012_Cambridge]]"
+related_arguments: []
 confidence: medium
-status: draft
+status: active
 created: 2026-05-25
-updated: 2026-10-22
+updated: 2026-12-18
 ---
 
-
+---
 
 > [!person-profile] 人物档案
-> - **身份位置** 荀子（约325-235 BCE），名况，战国末期儒家思想家。他与[[Confucius\|孔子]]、[[Mencius\|孟子]]并列为早期儒家的三位代表人物([[Argument_Li_2012_Cambridge\|Li, 2012, p.17]])。荀子以"性恶论"著称，与孟子的"性善论"形成鲜明对比，为[[Confucian Learning Tradition\|儒家学习传统]]提供了另一种人性论基础。
+> - **身份位置** 战国末期儒家思想家（约前 310–前 238），名况，与[[Confucius|孔子]]、[[Mencius|孟子]]并列为早期儒家三位核心代表人物。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 17)]]
+> - **核心角色** 在[[Confucian Learning Tradition|儒家学习传统]]中创立性恶论的人性论进路，把礼义教化与后天学习确立为改造人性、人之为人的根本条件。
+> - **代表贡献** 著《荀子》（尤以《劝学篇》为代表），提出“化性起伪”与“锲而不舍，金石可镂”的持久学习理念，与孟子性善论共同构成儒家学习必要性的双重要义支柱。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 42–43, 142)]]
 
-> [!tip] 核心思想
-> 与[[Mencius\|孟子]]主张人性本善、人有"[[Four Sprouts]]"（四端）不同，荀子主张人性本恶，认为人的自然倾向是追求私利与感官满足。但荀子并不因此走向悲观——他恰恰由此论证了学习的绝对必要性：正是通过后天的礼义教化与持续学习，人性才得以改造和完善。
+> [!citation-card] 人物定位的关键来源
+> 荀子主张人性本恶，强调唯有依托后天礼义教化与持久学习才能改造人性；其《劝学篇》名言“锲而不舍，金石可镂”成为中文传统中表达坚持不懈学习美德的经典格言。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 17, 142)]]
+>
+> *Xunzi argued that human nature tends toward self-interest and requires sustained learning and moral cultivation to transform; his dictum "Keep on carving unflaggingly, and metal and stone will be engraved" exemplifies perseverance as a core learning virtue.*
 
-> [!abstract|notitle]
-> 荀子的这一主张在逻辑上为[[Confucian Learning Tradition\|儒家学习传统]]提供了与孟子不同但同样有力的论证：如果人性本善，学习的任务是"保养"与"发展"先天萌芽；如果人性本恶，学习的任务则是"改造"与"重塑"——学习不是锦上添花，而是人之为人的根本条件。
+---
 
-> [!quote|notitle]
-> 荀子最著名的文章《劝学篇》（Advice on Learning），在1970年代被收入中国中学统一教材，毛泽东本人也欣赏荀子的文章。Li回忆说，在她的成长年代，学生被要求背诵这篇名作([[Argument_Li_2012_Cambridge\|Li, 2012, p.17]])。
+> [!work-line] 主要著作
+> - **战国末期 — 《荀子·劝学》** 系统论证学习的必要性、积累效应与专一持久的学习态度，在 1970 年代亦曾被收入中国中学统一语文教材。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 17)]]
 
-> [!quote] 格言／关键表述
-> "锲而不舍，金石可镂"（Keep on carving unflaggingly, and metal and stone will be engraved）—— 荀子。这条格言强调坚持不懈的[[Learning Virtues\|学习美德]]，至今仍是中文中表达"持之以恒"的经典表述([[Argument_Li_2012_Cambridge\|Li, 2012, p.142]])。
+---
 
-> [!success] 影响
-- 荀子的性恶论与[[Mencius|孟子]]的性善论共同构成了[[Confucian Learning Tradition|儒家学习传统]]的两大理论支柱，分别从不同角度论证了学习的必要性([[Argument_Li_2012_Cambridge|Li, 2012, pp.42-43]])。
-- 荀子对"诚意"（sincerity）和"坚持"（perseverance）等[[Learning Virtues|学习美德]]的强调，在后世[[Neo-Confucianism|宋明理学]]（[[Neo-Confucianism]]）中得到了进一步发展和系统化([[Argument_Li_2012_Cambridge|Li, 2012, p.140]])。
-- "锲而不舍"的精神至今仍是东亚教育文化中劝学励志的经典[[Discourse|话语]]，影响了无数学习者的[[Student Attitude|学习态度]]([[Argument_Li_2012_Cambridge|Li, 2012, p.142]])。
+> [!person-thesis] 主张一｜人性趋于自利，因此后天礼义教化与持久学习构成改造人性的根本条件
+> 与[[Mencius|孟子]]主张人性本善、人先天具备“[[Four Sprouts|四端]]”的进路相异，荀子认为人的自然倾向在于追求私利与感官满足。荀子由此推导出学习的绝对必要性：正因为先天本性趋恶，后天礼义教化与持续学习成为改造和完善人性的必由之路。若按孟子性善论，学习的使命在于保养与扩充先天萌芽；按荀子性恶论，学习的使命则在于改造与重塑人性本身。两者从相反的人性起点共同证成了学习的根本价值。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 42–43)]]
+>
+> > [!thesis-quote] 《荀子·劝学》（Li, 2012 转引）
+> > 锲而不舍，金石可镂。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 142)]]
+> >
+> > *Keep on carving unflaggingly, and metal and stone will be engraved.*
+
+---
+
+> [!influence-path] 影响路径
+> - **思想传统路径** 荀子的性恶论与[[Mencius|孟子]]的性善论共同构成[[Confucian Learning Tradition|儒家学习传统]]的两大理论支柱，从不同人性前提论证了终身学习的必要性。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 42–43)]]
+> - **当代课程与美德路径** 《劝学篇》长期作为汉语文言经典入选现代中学教材，其“锲而不舍”精神持续塑造中文语境下对持之以恒[[Learning Virtues|学习美德]]的认同。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 17, 142)]]
+
+---
+
+> [!person-network] 关系网络
+> - **学派先驱与同侪** [[Confucius|孔子]]、[[Mencius|孟子]] — 同属早期儒家三大代表人物，荀子在人性论上与孟子形成鲜明对话。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 17, 42–43)]]
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 贡献 |
+> |---|---|---|
+> | [[Four Sprouts]] | 概念 | 孟子性善论核心概念，与荀子性恶论构成儒家学习必要性论证的对照两极（[[Argument_Li_2012_Cambridge\|Li, 2012, pp. 42–43]]）。 |
+> | [[Learning Virtues]] | 概念 | 荀子“锲而不舍，金石可镂”奠定了持之以恒学习美德的经典表述（[[Argument_Li_2012_Cambridge\|Li, 2012, p. 142]]）。 |
+> | [[Confucian Learning Tradition]] | 理论 | 荀子与孟子共同为其提供“改造人性”与“扩充善端”的双重理论支柱（[[Argument_Li_2012_Cambridge\|Li, 2012, pp. 42–43]]）。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Li_2012_Cambridge|Li (2012)]] — 梳理荀子性恶论与《劝学篇》在儒家学习传统中的地位，分析其如何与孟子性善论共同证成学习美德（pp. 17, 42–43, 142）。
