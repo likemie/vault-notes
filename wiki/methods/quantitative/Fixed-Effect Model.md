@@ -10,7 +10,7 @@ summary: "假定所有纳入研究共享同一个恒定真实效应的统计合�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 41
+method_related_count: 42
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -70,10 +70,11 @@ related_arguments:
   - "[[Argument_Simpson_2017_JEdPolicy]]"
   - "[[Argument_Abrami_2015_RER]]"
   - "[[Argument_Liu_2023_NHB]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: completed
 created: 2026-06-08
-updated: 2026-12-06
+updated: 2026-12-18
 ---
 
 ---
@@ -240,3 +241,4 @@ updated: 2026-12-06
 > - [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]] — 批判在异质性教育干预中机械套用固定效应模型导致的[[Confidence Interval|置信区间]]虚窄与假阳性检验膨胀。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 阐明固定效应虽能控制时间恒定的个体特征，但无法完全消除不可测混杂，仍需实验设计支持严格因果识别（p. 248）。
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 将固定效应模型列为科学学[[Causality|因果推断]]的基础计量策略，用于吸收个体与机构层面的不随时间变化的不可测混杂特征，辅助识别学术资助与团队机制的因果效应（pp. 341–350）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在中美数学教育技术元分析中对比固定效应（美国 $+0.09$、中国 $+0.25$）与[[Random-Effects Model|随机效应模型]]，并依显著 $Q$ 检验弃用固定效应假定。

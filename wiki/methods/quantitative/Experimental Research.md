@@ -10,7 +10,7 @@ summary: "通过主动操纵自变量并随机分配处理组与对照组以严�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 76
+method_related_count: 77
 method_related_level: 7
 method_related_stars: "💎💎⭐"
 method_related_color: "#dcfce7"
@@ -102,10 +102,11 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch12]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-05-30
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -210,5 +211,6 @@ updated: 2026-12-08
 > - [[Argument_Slavin_2002_ER|Slavin (2002, pp. 16–20)]] — 剖析短时实验室实验与整学年可复制项目评估的鸿沟，按选择偏差层级界定随机实验与严格匹配实验分工，论证每年大规模实验的小步累积改进路径。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021, pp. 110–113, 120–122)]] — 剖析严格实验证据难以转化为学区采购实践的原因，指出补充性教育技术的检出力困境、大型教育 RCT 微弱平均效应及实施成本信息缺口。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 剖析政策主导型实验复兴如何通过[[Bureaucracy|官僚制]]委托偏好获得制度韧性，同时在方法议程上窄化为课堂可操纵变量而回避宏观资源与制度性因素。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 对比中美数学教育技术实验研究，揭示中国实验设计以准实验为主（32/36 项）、[[Random Assignment|随机分配]]稀缺（4/36 项）导致平均效应量虚高的问题。
 
 

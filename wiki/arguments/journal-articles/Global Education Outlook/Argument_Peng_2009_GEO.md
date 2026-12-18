@@ -19,22 +19,24 @@ tags:
 related_concepts:
   - "[[Pragmatic Paradigm]]"
   - "[[Creativity]]"
+  - "[[Noble Lie]]"
   - "[[Natural Education]]"
   - "[[Democratic Education]]"
   - "[[Inclusive Education]]"
   - "[[Instrumental Rationality]]"
+  - "[[From Status to Contract]]"
   - "[[Enlightenment]]"
   - "[[Alienation]]"
   - "[[Progressive Education]]"
   - "[[Ways of Knowing]]"
   - "[[Grand Theory]]"
-  - "[[Student Attitude]]"
   - "[[Language Skills]]"
   - "[[Multiculturalism]]"
   - "[[International Education]]"
   - "[[Document]]"
   - "[[Scientific Method]]"
   - "[[Benevolence]]"
+  - "[[Student Attitude]]"
 related_theories:
   - "[[Phenomenology]]"
   - "[[Postmodernism]]"
@@ -78,7 +80,7 @@ title: "Argument_Peng_2009_GEO"
 argument_key: "Argument_Peng_2009_GEO"
 argument_display_title: "高贵的幻象:教育理想的历史考察"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -114,7 +116,7 @@ issuing_organization: ""
 > | **社会正义观转型**<br>（[[John Rawls\|罗尔斯]]） | 勾勒西方社会正义从等级正义、最大多数人利益正义向“利于处境不利人群”正义的演变，为全纳教育提供规范定位。 |
 
 > [!warrant]- 理论如何支撑论证
-> 尼采的保护性幻象概念构成整个思想史考察的元视角，说明缺乏理想支撑的教育如同“干瘪的橘子”，一旦旧幻象耗尽潜力，人类必然寻求新的理想牵引（尼采, 2007, pp. 131–240）；梅因“从身份到契约”与笛卡尔—康德的主体哲学解释了现代教育何以告别柏拉图等级秩序而转向自由契约主体；法兰克福学派与后现代哲学对理性主体对象化倾向的诊断，阐明了科学性民主教育为何难以穿透现代科层社会的五重隔离；罗尔斯的正义观则将全纳教育定位为当代社会正义向实质平等与处境不利群体倾斜的制度体现。
+> 尼采的保护性幻象概念构成整个思想史考察的元视角，说明缺乏理想支撑的教育如同“干瘪的橘子”，一旦旧幻象耗尽潜力，人类必然寻求新的理想牵引（尼采, 2007, pp. 131–240）；梅因“[[From Status to Contract|从身份到契约]]”与笛卡尔—康德的主体哲学解释了现代教育何以告别柏拉图等级秩序而转向自由契约主体；法兰克福学派与后现代哲学对理性主体对象化倾向的诊断，阐明了科学性民主教育为何难以穿透现代科层社会的五重隔离；罗尔斯的正义观则将全纳教育定位为当代社会正义向实质平等与处境不利群体倾斜的制度体现。
 
 ---
 
@@ -238,7 +240,7 @@ issuing_organization: ""
 > - **整体性[[Grand Theory|元叙事]]（[[Jean-François Lyotard|利奥塔]]）** [[Jean-François Lyotard|利奥塔]]将启蒙主体斥为压抑差异的整体性叙事与元叙事，与上述学者共同致力于消解主客、心物、价值与事实的二元对立，走向互为主体（主体间性）。
 
 > [!example] 现代对象化认知方式在班级与学校中的日常排斥机制
-> 启蒙主体极端强调工具理性与对象化思维，把他人、他物乃至自我中的“非我”部分当作占有、衡量与控制的对象。这种非关联的认知方式在校园早期经历中营造出不安全感、焦虑感与隔离感：在班级与学校里，孩子们很快敏锐察觉“谁在圈子内，谁在圈子外”，随着同伴交往展开而形成排斥性小集团，部分学生因能力、[[Student Attitude|态度]]、行为、外表、家庭背景甚至身上有虱子等细微缘由遭到集体排斥，最终酿成道德与教育的双重失败。
+> 启蒙主体极端强调工具理性与对象化思维，把他人、他物乃至自我中的“非我”部分当作占有、衡量与控制的对象。这种非关联的认知方式在校园早期经历中营造出不安全感、焦虑感与隔离感：在班级与学校里，孩子们很快敏锐察觉“谁在圈子内，谁在圈子外”，随着同伴交往展开而形成排斥性小集团，部分学生因能力、态度、行为、外表、家庭背景甚至身上有虱子等细微缘由遭到集体排斥，最终酿成道德与教育的双重失败。
 
 > [!sub-claim] 2. 全纳教育把学校改革的重心转向处境不利儿童
 
@@ -304,7 +306,7 @@ issuing_organization: ""
 > 从我的门下出去，我承认，他既不是文官，也不是武人，也不是僧侣；他首先是一个人：一个人应该怎样做人，他就知道怎样做人，他在紧急关头，而且不论对谁，都能尽到做人的本分；命运无法使他改变地位，他始终将处在他的地位上。（卢梭, 2007, p. 6）
 
 > [!citation-card] 《萨拉曼卡宣言》论全纳普通学校的使命
-> 以全纳为导向的普通学校是反对歧视态度，创造受人欢迎的社会，建立全纳社会以及实现全面教育的最有效途径。（黄志成, 2008, p. 559）
+> 以全纳为导向的普通学校是反对歧视[[Student Attitude|态度]]，创造受人欢迎的社会，建立全纳社会以及实现全面教育的最有效途径。（黄志成, 2008, p. 559）
 
 ---
 

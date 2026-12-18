@@ -8,9 +8,9 @@ summary: "推断统计中用于判定样本观察差异是否足以拒绝零假�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 27
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 30
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -44,16 +44,19 @@ related_methods:
   - "[[Qualitative Research]]"
   - "[[Case Study]]"
   - "[[Meta-analysis]]"
+  - "[[Vote Counting]]"
 related_persons: []
 related_arguments:
   - "[[Argument_Allerup_2015_Paideia]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -145,4 +148,5 @@ updated: 2026-12-09
 > - [[Argument_Allerup_2015_Paideia|Allerup (2015)]] — 推导显著性检验量与效应量在给定样本量下的代数关联，指出显著性受制于样本规模的数学机制。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 强调统计显著性仅说明结果不属于随机噪音，不能直接等同于教育实践的重要程度。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 分析 141 项大型教育 RCT 发现仅 23% 达到统计显著，反思严格[[Evidence Standards|证据标准]]对项目采纳的过度约束。
-- [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 以志愿辅导[[Meta-analysis|元分析]]（20 项小样本研究均值仅 41 人、仅 3 项单独显著但合并效应量达 0.30）为例，说明在教育研究中单靠统计显著性计票容易低估干预成效，主张以标准化均值差[[Effect Size|效应量]]摆脱[[Sample Size Determination|样本量]]对显著性检验的混杂（pp. 239, 246）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 以志愿辅导[[Meta-analysis|元分析]]（20 项均值 41 人、仅 3 项显著但合并效应达 0.30）为例，说明单靠统计[[Vote Counting|显著性计票]]易低估成效，主张以[[Effect Size|效应量]]摆脱[[Sample Size Determination|样本量]]混杂（pp. 239, 246）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 指出中国小样本数学教育技术研究（$N \le 200$）需产生更大效应量才能达到统计显著，进而与[[Publication Bias|发表偏倚]]共同推高了合并效应量（$+0.44$）。

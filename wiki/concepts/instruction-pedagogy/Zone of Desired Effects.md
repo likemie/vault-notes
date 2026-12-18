@@ -9,7 +9,7 @@ aliases:
 summary: "John Hattie 在《可见的学习》中设定的 d>=0.40 期望效应区阈值，将所有影响因素的简单算术均值假托为一年自然学业成长基准，被批判为缺乏物理实体基准与比率尺度属性的伪科学假象及政策规训工具。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 93
+related_count: 95
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -20,9 +20,9 @@ tags:
   - scientism
   - education-policy
 related_concepts:
+  - "[[Teacher Expectations]]"
   - "[[Visible Learning]]"
   - "[[School Leadership]]"
-  - "[[Teacher Expectations]]"
   - "[[Variable]]"
   - "[[Heterogeneity]]"
   - "[[Critical Thinking]]"
@@ -64,6 +64,7 @@ related_concepts:
   - "[[Direct Instruction]]"
   - "[[Teacher as Activator]]"
   - "[[Effective Factor Bundle]]"
+  - "[[Business as Usual]]"
   - "[[Empirische Unterrichtsforschung]]"
   - "[[Problem Solving]]"
   - "[[Problem-Based Learning]]"
@@ -107,6 +108,7 @@ related_arguments:
   - "[[Argument_Hattie_2015_Paideia]]"
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Eacott_2017_SLM]]"
+  - "[[Argument_Hattie_1992_AJE]]"
   - "[[Argument_Higgins_2016_ROE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
@@ -126,7 +128,7 @@ updated: 2026-12-18
 ---
 
 > [!def] Zone of Desired Effects
-> **期望效应区（Zone of Desired Effects）** 是新西兰学者[[John Hattie|约翰·哈蒂]]（John Hattie）在《[[Visible Learning|可见的学习]]》中构建的核心量化分界标准，指教育干预或影响因素的[[Effect Size|效应量]]达到或超过 $d \ge 0.40$ 的区间。哈蒂将 $d = 0.40$ 设定为**铰接点（Hinge Point）**，假托其代表学生在一整年中不加额外特殊干预时的典型学业成长与常态教师教学的复合平均进展，并以此作为甄别教育策略是否真正具备推广价值的刚性门槛。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 26)]]
+> **[[Teacher Expectations|期望效应]]区（Zone of Desired Effects）** 是新西兰学者[[John Hattie|约翰·哈蒂]]（John Hattie）在《[[Visible Learning|可见的学习]]》中构建的核心量化分界标准，指教育干预或影响因素的[[Effect Size|效应量]]达到或超过 $d \ge 0.40$ 的区间。哈蒂将 $d = 0.40$ 设定为**铰接点（Hinge Point）**，假托其代表学生在一整年中不加额外特殊干预时的典型学业成长与常态教师教学的复合平均进展，并以此作为甄别教育策略是否真正具备推广价值的刚性门槛。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 26)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向依据[[Meta-meta-analysis|二阶元分析]]二分化剪裁教育干预措施的实证量化截断阈值。
@@ -325,7 +327,7 @@ updated: 2026-12-18
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 134 项元分析确立学业成就典型效应基准 $d = 0.40$（$SD = 0.13$），并分解为成熟（$0.10$）、常态教学（$0.14$）与创新（$0.16$）。
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 134 项元分析确立学业成就典型效应基准 $d = 0.40$（$SD = 0.13$），并分解为成熟（$0.10$）、[[Business as Usual|常态教学]]（$0.14$）与创新（$0.16$）。
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 奠定 $d=0.40$ 关节点“相对有效性”判准的系统阐述，主张高于该阈值的干预方具有超越常规教学的增值意义（pp. 16–19）。
 > - [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] — 结合澳大利亚 NAPLAN 小学与中学自然增幅差异，修正将 $d=0.40$ 视为绝对戒律的解读，将其重新定位为比较讨论的起点。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 确认 1,600 余项元分析均值仍为 $d=0.40$，但警示不可脱离结果广度、干预成本与实施难度机械套用，仅将其作为相对零假设的基准（pp. 13–14）。

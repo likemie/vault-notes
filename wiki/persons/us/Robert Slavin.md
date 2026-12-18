@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 50
+person_related_count: 53
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -57,11 +57,13 @@ related_methods:
   - "[[Random Assignment]]"
   - "[[Ethnography]]"
   - "[[Meta-meta-analysis]]"
+  - "[[Pre-test and Post-test]]"
 related_instruments: []
 related_persons:
   - "[[Nancy Madden]]"
   - "[[Alan C. K. Cheung]]"
   - "[[Tengteng Zhuang]]"
+  - "[[Ben Levin]]"
   - "[[Gert Biesta]]"
   - "[[Robert Cowen]]"
 related_facts:
@@ -82,11 +84,12 @@ related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
   - "[[Argument_Slavin_2021_ECNUROE]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
   - "[[Argument_Biesta_2010_SPE]]"
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -167,6 +170,7 @@ updated: 2026-12-08
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] — 合作学者[[Alan C. K. Cheung\|张志强]]等严格沿用 Slavin 的样本量（$n \ge 15$）与基线等效（$d < 0.25$）准入规程开展生成式 AI [[Meta-analysis\|元分析]]，证实了教育技术在剔除虚假高估后的真实基准效应。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 以斯[[Ben Levin|莱文]]的循证教育改革四环节框架及教育技术元分析纳入标准（[[Pre-test and Post-test|前测]]等价、$\ge 12$ 周、每组至少 2 名教师、排除自编测验）为分析工具，对比中美中小学数学教育技术实证质量。
 
 ---
 

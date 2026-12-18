@@ -47,14 +47,13 @@ related_concepts:
   - "[[Homework]]"
   - "[[Gamification]]"
   - "[[Blended Learning]]"
-  - "[[Shape-Shifting]]"
   - "[[Concept Mapping]]"
   - "[[Cooperative Learning]]"
   - "[[Technology Infusion]]"
   - "[[Formative Assessment]]"
   - "[[Automaticity]]"
   - "[[Personalized Learning]]"
-  - "[[Study Abroad]]"
+  - "[[Shape-Shifting]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Study Population and Sample]]"
 related_theories: []
@@ -105,7 +104,7 @@ title: "Argument_Xie_2021_ECNUROE"
 argument_key: "Argument_Xie_2021_ECNUROE"
 argument_display_title: "What can China learn from evidence-based educational reform? A comparative review of educational technology programs' effects on mathematics achievement"
 argument_kind: "journal-article"
-argument_related_count: 68
+argument_related_count: 67
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -202,7 +201,7 @@ journal: "ECNU Review of Education"
 > | 维度 | 先行者布局与早期宽松标准 | 严格筛选标准与保守基准 |
 > |---|---|---|
 > | **制度与资金基础设施** | 医学、农业与技术领域已证明循证政策与大型随机试验的价值（Haskins, 2014; Kolada, 2013; Ghebreyesus, 2020）；美英通过[[Investing in Innovation Program\|创新投资计划]]（Investing in Innovation, i3）、[[Education Innovation and Research\|教育创新与研究计划]]（Education Innovation and Research, EIR）、[[Institute of Education Sciences\|教育科学研究院]]（Institute of Education Sciences, IES）与[[Education Endowment Foundation\|教育捐赠基金会]]（Education Endowment Foundation, EEF）资助项目研发评估。 | 依托[[What Works Clearinghouse\|有效干预清算中心]]（What Works Clearinghouse, WWC）、[[Best Evidence Encyclopedia\|最佳证据百科全书]]（Best-Evidence Encyclopedia, BEE）与 [[Evidence for ESSA]] 向学校推荐成熟方案；美国 2015 年 [[Every Student Succeeds Act\|ESSA]] 更以联邦法律将证据等级与经费拨付直接挂钩。 |
-> | **教育技术数学元分析纳入标准** | 已有 20 多项元分析给出 +0.10 到 +0.54 不等的效应量（Xie et al., 2020）；早期综述（Bangert-Drowns et al., 1985; Kulik et al., 1985）仅要求真实课堂、设对照组、测验公平和低流失率。 | 斯[[Ben Levin\|莱文]]团队（Cheung & Slavin, 2013; Pellegrini et al., 2018; Xie et al., 2020）增设前测基线等价、至少持续 12 周、每组至少两名教师（防止把教师个人水平误算成技术效果）三道硬门槛，并剔除偏袒实验组的测验与自编测验，得出更为稳健保守的效应量。 |
+> | **教育技术数学元分析纳入标准** | 已有 20 多项元分析给出 +0.10 到 +0.54 不等的效应量（Xie et al., 2020）；早期综述（Bangert-Drowns et al., 1985; Kulik et al., 1985）仅要求真实课堂、设对照组、测验公平和低流失率。 | 斯莱文团队（Cheung & Slavin, 2013; Pellegrini et al., 2018; Xie et al., 2020）增设前测基线等价、至少持续 12 周、每组至少两名教师（防止把教师个人水平误算成技术效果）三道硬门槛，并剔除偏袒实验组的测验与自编测验，得出更为稳健保守的效应量。 |
 
 > [!sub-claim] 2. 中国大陆研究晚了近二十年，平均效应量却高出两倍
 
@@ -268,7 +267,7 @@ journal: "ECNU Review of Education"
 > | **美国 · ST Math** | Promising | .08 | Rutherford et al. (2014) | 补充性在线视觉动画谜题课程 |
 > | **中国大陆 · [[Rural Education Action Program\|REAP]]** | Strong | .18 | Lai et al. (2015); Mo et al. (2013); Mo, Zhang, Luo, et al. (2014); Mo, Zhang, Wang, et al. (2014) | 课余双人共机动画数学游戏补救辅导 |
 > | **中国大陆 · 计算机辅助探究学习** | Moderate | .44 | Gao (2013); Liu (2012); Yuan (2012); Zheng (2014) | 问题情境创设与软件探究实验 |
-> | **中国大陆 · 几何画板辅助教学** | Moderate | .42 | He (2015); Liu (2013) | 动态几何软件演示图[[Shape-Shifting\|形变]]换 |
+> | **中国大陆 · 几何画板辅助教学** | Moderate | .42 | He (2015); Liu (2013) | 动态几何软件演示图形变换 |
 > | **中国大陆 · 博客与[[Concept Mapping\|概念图]]辅助[[Cooperative Learning\|合作学习]]** | Moderate | .61 | Dai (2011) | 团队概念图构建与博客互评 |
 > | **中国大陆 · 平板电脑教学** | Moderate | .38 | Zhang (2017) | 1:1 平板微课预习、课中互动与回放 |
 > | **中国大陆 · 发展性作业** | Moderate | .36 | Cheng (2011) | 基于 Moodle 的五类分层在线作业 |
@@ -286,9 +285,9 @@ journal: "ECNU Review of Education"
 > [!sub-claim] 3. 中国大陆只有 REAP 适合推广，其余 5 项还停留在单校两班试验
 
 > [!case] 中国大陆有效教育技术数学项目案例（2010 年后，Strong 1 项 / Moderate 5 项）
-> - **[[Rural Education Action Program|REAP]] 计算机辅助数学补救辅导（强证据，ES = .18）** 中国大陆唯一获评强证据的项目（Lai et al., 2015; Mo et al., 2013; Mo, Zhang, Luo, et al., 2014; Mo, Zhang, Wang, et al., 2014）。实验组学生在午休或放学后参加每周两次、每次 40 分钟的强制性上机辅导，由督导教师负责考勤。每次课上两名学生共用一台电脑游玩动画数学游戏，复习练习常规课堂当周所学的教材基础知识。该项目完整保[[Study Abroad|留学]]校常规课程，且不依赖学科教师授课，无需额外师资培训投入，具有较高成本效益与规模化资助价值。
+> - **[[Rural Education Action Program|REAP]] 计算机辅助数学补救辅导（强证据，ES = .18）** 中国大陆唯一获评强证据的项目（Lai et al., 2015; Mo et al., 2013; Mo, Zhang, Luo, et al., 2014; Mo, Zhang, Wang, et al., 2014）。实验组学生在午休或放学后参加每周两次、每次 40 分钟的强制性上机辅导，由督导教师负责考勤。每次课上两名学生共用一台电脑游玩动画数学游戏，复习练习常规课堂当周所学的教材基础知识。该项目完整保留学校常规课程，且不依赖学科教师授课，无需额外师资培训投入，具有较高成本效益与规模化资助价值。
 > - **计算机辅助探究学习（中等证据，ES = .44）** 教师创设问题情境并明确探究任务，学生利用几何画板、交互白板或多媒体课件开展实验求解，随后与同伴及教师交流发现，并在教师引导下归纳数学知识（Gao, 2013; Liu, 2012; Yuan, 2012; Zheng, 2014）。
-> - **几何画板辅助教学（中等证据，ES = .42）** 采用 Z+Z 智能教育平台（Super's Sketchpad；He, 2015）或几何画板（Geometer's Sketchpad；Liu, 2013）辅助讲授式教学，通过绘制可测量图形、演示图形变换与运动过程来突破几何难点、提高教学效率。
+> - **几何画板辅助教学（中等证据，ES = .42）** 采用 Z+Z 智能教育平台（Super's Sketchpad；He, 2015）或几何画板（Geometer's Sketchpad；Liu, 2013）辅助讲授式教学，通过绘制可测量图形、演示图[[Shape-Shifting|形变]]换与运动过程来突破几何难点、提高教学效率。
 > - **博客与概念图辅助合作学习（中等证据，ES = .61）** 教师课前制作概念图主干并在课堂讲授核心知识；学生小组课后协作补全概念图并发布至博客，组间相互观摩评论，最后结合教师与同伴意见修订完善，由教师对学习过程与作品进行终结性评价（Dai, 2011）。
 > - **平板电脑教学（中等证据，ES = .38）** 师生人手一台平板电脑；学生课前观看 5 分钟微视频并完成预习作业，教师实时接收学情数据；课中师生依托平板展示内容并互动；课后学生与家长可回放教学视频（Zhang, 2017）。
 > - **发展性作业（中等证据，ES = .36）** 依托 Moodle 课程平台运行，设计预习、复习、拓展、欣赏与口头交流五类作业，平台主要承担学习资料共享、在线作业布置与优秀作业展示功能（Cheng, 2011）。
@@ -308,7 +307,7 @@ journal: "ECNU Review of Education"
 > - **大力资助国际交流与合作** 鉴于国内这一领域起步较晚，应支持本地学者走出去合作研究，更快赶上国际水准。
 
 > [!warrant]- 为何外部经验必须以具体项目而非抽象特征的形式引入？
-> 美国强证据项目分别体现了教师专业发展赋能（eMINTS、ASSISTments）与自适应个性化学习（Carnegie Learning、DreamBox）两条有效路径。然而，依据罗伯特·斯莱文（Slavin, 2020）对循证教育改革的界定，单纯传播有效实践的通用原则难以在课堂中产生实质改变，改革依赖的是经实验证明有效且可复制的具体项目。跨文化移植时，研究团队可针对参与学校与学生的需求微调项目局部环节，但即使在国外获评强证据的项目，进入中国学校后仍须经本土高质量实验重新检验其有效性；而受现有项目局部特征启发所拼装出的新方案，在未经独立实验评估前不能被视作拥有实证基础。
+> 美国强证据项目分别体现了教师专业发展赋能（eMINTS、ASSISTments）与自适应个性化学习（Carnegie Learning、DreamBox）两条有效路径。然而，依据罗伯特·斯[[Ben Levin|莱文]]（Slavin, 2020）对循证教育改革的界定，单纯传播有效实践的通用原则难以在课堂中产生实质改变，改革依赖的是经实验证明有效且可复制的具体项目。跨文化移植时，研究团队可针对参与学校与学生的需求微调项目局部环节，但即使在国外获评强证据的项目，进入中国学校后仍须经本土高质量实验重新检验其有效性；而受现有项目局部特征启发所拼装出的新方案，在未经独立实验评估前不能被视作拥有实证基础。
 
 > [!implication]- 对后发国家与学校决策的延伸启示
 > 学校或学区在遴选干预方案时，应按 ESSA 分级优先检索与自身生源、情境匹配度高的强证据项目（适合获得规模化推广资助），次选具备中等证据的项目并配套更严格的效果检验，在二者均缺位时才考虑探索有前景项目（同时资助进一步验证）。对于中国及其他尚处观望阶段的教育体系而言，建立科学评估试点效果的实验与测验基础设施，是实现《[[China's Education Modernization 2035|中国教育现代化 2035]]》系统推进目标的关键前提。

@@ -8,21 +8,31 @@ aliases:
 summary: "柏拉图在理想国中提出的政治与教育神话，通过大地母亲与灵魂金属禀赋将个体理性能力与城邦三阶层等级秩序绑定，并借此维系哲学王统治下的教育筛选与社会稳定。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/educational-philosophy
   - theme/educational-ideal
   - theme/political-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Enlightenment]]"
+  - "[[From Status to Contract]]"
+  - "[[Natural Education]]"
+  - "[[Democratic Education]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Plato]]"
+  - "[[Friedrich Nietzsche]]"
+  - "[[Socrates]]"
+  - "[[Jean-Jacques Rousseau]]"
+  - "[[John Dewey]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Peng_2009_GEO]]"
 confidence: medium
 status: active
 created: 2026-12-18
@@ -37,13 +47,13 @@ updated: 2026-12-18
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以具有凝聚力和秩序感的神圣出身叙事，将先天理性禀赋与社会阶层及教育角色绑定。
 > - **用途** 用于剖析前现代等级制教育理想的合法化机制，揭示教育如何从属于城邦政治秩序与目的论等级体系。
-> - **边界** 预设人的可塑性受制于先天灵魂等级，与现代启蒙运动以平等理性主体和契约自由为基础的教育理想形成历史断裂。
+> - **边界** 预设人的可塑性受制于先天灵魂等级，与现代[[Enlightenment|启蒙运动]]以平等理性主体和契约自由为基础的教育理想形成历史断裂。
 
 > [!citation-card|notitle] 柏拉图论高贵的假话
 > 现在我们或许可以用什么方法说一个那样的高贵的假话，使统治者自己相信（如果可能的话），或者至少使城邦里其他的人相信（如果不能使统治者相信的话）。（柏拉图, 1995, p. 127; 引自 [[Argument_Peng_2009_GEO|彭正梅, 2009]]）
 
 > [!boundary]- 概念边界
-> - **不同于普通政治欺骗** 高贵的谎言在柏拉图体系中服务于建立正义城邦与防止哲学真理教育者遭民众杀害的公共目的，具有尼采意义上的保护性幻象功能。
+> - **不同于普通政治欺骗** 高贵的谎言在柏拉图体系中服务于建立正义城邦与防止哲学真理教育者遭民众杀害的公共目的，具有[[Friedrich Nietzsche|尼采]]意义上的保护性幻象功能。
 > - **不同于现代平等教育理想** 在该理念下，人的发展空间受先天金属等级限制，教育作为城邦与政治的工具而存在，缺乏现代意义上的个人自由与平等前提。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 
 ---
@@ -75,7 +85,7 @@ updated: 2026-12-18
 > [!dev-timeline] 历史演变脉络
 > - **古希腊时期 — 哲学建构** [[Plato|柏拉图]]在《理想国》中提出灵魂金属神话与洞喻，确立服务于等级城邦的教育理想。
 > - **欧洲中世纪 — 基督教改造与延续** 这一教育幻象被基督教加以改造，成为古希腊罗马之后欧洲中世纪的教育理想，牵引西方社会、政治与教育发展八百余年。
-> - **现代开启 — 历史消退与替代** 随着“从身份到契约”的现代转型开启，该理念耗尽历史活力而退入审美经验之中，被[[Jean-Jacques Rousseau|卢梭]]的[[Natural Education|自然教育]]与[[John Dewey|杜威]]的[[Democratic Education|民主教育]]所取代。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
+> - **现代开启 — 历史消退与替代** 随着“[[From Status to Contract|从身份到契约]]”的现代转型开启，该理念耗尽历史活力而退入审美经验之中，被[[Jean-Jacques Rousseau|卢梭]]的[[Natural Education|自然教育]]与[[John Dewey|杜威]]的[[Democratic Education|民主教育]]所取代。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]
 
 ---
 

@@ -284,7 +284,7 @@ Total entries: **538**
 
 > [!index-list]- Australian Journal of Education (2)
 > - [[Argument_Cole_2015_AJE]] — 以 IB DP 的 ToK 课程为案例，通过三阶段会聚式混合方法研究，检验显性批判性思维独立课程在澳大利亚学校的效果，发现 ToK 学生的批判性思维技能随年级显著增长，DP 毕业生在大学学术表现和批判性思维倾向上优于非 DP 毕业生。
-> - [[Argument_Hattie_1992_AJE]] — 综合 134 项元分析确立以 d = 0.40 为基准的学校教育效应连续体，揭示反馈与教师可控教学过程对学业成就的主导作用。
+> - [[Argument_Hattie_1992_AJE]] — 综合 134 项元分析（22,155 个效应量）确立 d = 0.40 学业基准与 d = 0.22 情感基准，分解成熟与创新净效应，论证反馈及教师可控课堂过程对学业的主导作用，并以参照点错位解释教育评价分歧。
 
 > [!index-list]- Australian Journal of Language and Literacy (1)
 > - [[Argument_OConnor_2020_AJLL]] — 以《可见的学习》（Visible Learning，VL）全语言评估为案例的方法论细读，揭示哈蒂在元元分析中的分类错误、非对称审查与选择性排除，论证预设偏见如何驱动数据剪裁与新自由主义教育政策。

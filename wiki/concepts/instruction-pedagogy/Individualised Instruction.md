@@ -8,7 +8,7 @@ aliases:
 summary: "围绕学生差异动态调整教学进度、内容难度与支架强度的微观教学组织形式。元分析显示其孤立效应微弱，其实质成效高度依赖教师认知结构的持续在场与小班额等组织条件的交互支撑；在跨国教育治理中亦被提炼为兼顾卓越与公平的可移植政策处方（Grek, 2009）。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 74
+related_count: 76
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -72,6 +72,7 @@ related_methods:
   - "[[Meta-meta-analysis]]"
 related_persons:
   - "[[Ivan Snook]]"
+  - "[[Per Fibæk Laursen]]"
   - "[[John Hattie]]"
   - "[[Sotiria Grek]]"
   - "[[Nicholas Hans]]"
@@ -98,6 +99,7 @@ related_arguments:
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
+  - "[[Argument_Hattie_1992_AJE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
 related_instruments:
   - "[[Framework for Teaching]]"
@@ -154,7 +156,7 @@ updated: 2026-12-18
 > [!concept-proposition] 命题一｜个别化教学的有效性取决于教师持续[[Scaffolding|认知支架]]的供给，而非将学习责任下放给学生独立摸索
 > **教师认知在场与支持连续性** 教学个别化的核心标志体现为教师针对学生认知断点所提供的专业支持密度。
 
-> [!claim] Håkansson; Laursen, P. F.
+> [!claim] Håkansson; [[Per Fibæk Laursen|Laursen, P. F.]]
 > **反对“责任外包式”伪个别化** 瑞典与丹麦的课堂实证追踪揭示，很多以“个性化”为名的改革实质上导致了[[Teacher Support for Students|教师支持]]的撤退。当学生被要求独立规划周计划、自选练习册并在遇到困难时自行寻找资源时，学习成效不仅没有提高，反而造成了普遍的课堂焦虑与目标迷失。高品质的个别化教学必须以明确的教学目标、持续的理解检查与及时的形成性解释为绝对前提；若缺少教师的显性支架，开放的个别化安排反而在客观上构成了对教学责任的推卸。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, p. 38)]]; (Håkansson, 2015, pp. 586–587, 594–595)
 
 ---

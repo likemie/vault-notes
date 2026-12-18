@@ -7,7 +7,7 @@ summary: "通过明确的纳入标准和系统搜索策略识别、筛选与评�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 101
+method_related_count: 104
 method_related_level: 10
 method_related_stars: "💎💎💎⭐"
 method_related_color: "#dbeafe"
@@ -83,6 +83,8 @@ related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Critical Review]]"
   - "[[Narrative Synthesis]]"
+  - "[[Experimental Research]]"
+  - "[[Sample Size Determination]]"
 related_persons:
   - "[[Nicholas Hans]]"
 related_arguments:
@@ -106,6 +108,7 @@ related_arguments:
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
   - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_Volmari_2025_CE]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 related_facts:
   - "[[EPPI-Centre]]"
   - "[[Education Resources Information Center]]"
@@ -130,7 +133,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 ---
@@ -272,3 +275,4 @@ updated: 2026-12-09
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 联合 WoS 与 Scopus 篇名检索、多轮前后向引文滚雪球追踪及替代词补检测试，从 2,917 篇去重记录中筛选 54 篇英语一手实证研究开展 Gioia 归纳编码（pp. 1045–1047, 1059–1060）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 剖析系统综述事前检索协议作为官僚防偏见过滤机制的制度吸引力，指出其在缺乏机制理论时仍受制于检索裁量与跨人群外推局限。
 > - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 剖析系统综述难以影响教育政策与实践的六项症结及多阶段证据流失风险，提出[[Beyond Synthesis Impact Chain|超越综合影响链]]以强化实践相关性与定向传播。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 按统一[[Experimental Research|实验设计]]、时长与[[Sample Size Determination|样本量]]门槛跨库检索中美数学教育技术文献（纳入美国 78 项、中国 36 项），用于对比两国实证证据质量差异。

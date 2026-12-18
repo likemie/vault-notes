@@ -110,7 +110,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 > [!def] Learning Strategies
@@ -243,6 +243,7 @@ updated: 2026-12-17
 > - **1970 年代 — 信息加工理论兴起与策略界定** 认知心理学将人脑类比为信息加工系统，理查德·迈耶（[[Richard E. Mayer|Richard Mayer]]）与克莱尔·温斯坦（Claire Weinstein）系统界定复述、[[Elaboration and Organization|精细加工与组织]]等认知策略。
 > - **1980 年代 — 元认知理论与深度策略整合** 约翰·弗拉维尔（John Flavell）提出元认知[[Construct|构念]]；[[John Biggs|约翰·比格斯]]（John Biggs）开发学习过程[[Questionnaire|问卷]]（SPQ），确立表层策略与深层策略的经典二元框架。
 > - **1990 年代 — [[Self-Regulated Learning|自主调节学习]]理论（SRL）成熟** 保罗·宾特里奇（Paul Pintrich）开发动机与学习策略问卷（[[Motivated Strategies for Learning Questionnaire Critical Thinking Subscale|MSLQ]]），巴里·齐默曼（Barry Zimmerman）构建自主调节循环模型，学习策略被拓展为涵盖动机、情感与环境管理的综合系统。
+> - **1992 年 — 早期二阶元分析确立学习策略高效应量** [[Argument_Hattie_1992_AJE|Hattie (1992)]] 汇总 12 项元分析（714 项研究、783 个效应量），得出学习策略平均效应量达 $d = 0.61$（$SD = 0.36$），在七大教育影响领域中居首。
 > - **2009 年 — 可见学习元分析确立策略教学核心地位** 约翰·哈蒂（John Hattie）在《[[Visible Learning|可见的学习]]》中综合数十项元分析，确立教授学习策略具有 $d = 0.72$ 的显著加速效应。
 > - **2013 年 — 结构方程实证确证与应试制度挤压揭示** [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] 基于大规模中小学课堂编码与 SEM 建模，实证确证共同调节学习策略对教师理解性教学的强[[Path Dependence|路径依赖]]（$\beta = .73 \sim .77$），同时量化揭示了高利害考试对高阶策略的现实挤压。
 > - **2014 — 合作学习中的方法与元认知策略协同阐释，以及个别化与历史教学中的策略自觉** [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 梳理德译本中元认知策略（$d = 0.67$）作为激活型教学的核心位置；[[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 127, 129)]] 将“引导觉察实际运用的学习策略”纳入[[Individualised Instruction|个别化教学]]专属脚手架，并倡导借助简短元教学对话激发策略自觉；[[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, pp. 80, 82–86)]] 系统论证学习策略能力既是合作学习的四大目标维度之一，也是决定小组合作超越表面喧闹的关键机制；[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014, pp. 113–114)]] 则结合[[History Didactics|历史教学论]]指出练习唯有嵌入情境化学习策略才具实效，呼吁打破教法套路陷阱并补齐历史学科练习效果研究空白。
@@ -316,6 +317,7 @@ updated: 2026-12-17
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无[[Effect Size\|效应量]]） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | 12 项元分析（714 项研究、783 个效应量），主要源自美澳英语国家 | 二阶[[Meta-meta-analysis\|元综合]] | 强化、先行组织者、行为目标、补救与反馈 | 总体平均效应量 $d = 0.61$（$SD = 0.36$）；强化 $1.13$；先行组织者 $0.37$；补救与反馈 $0.35$；行为目标 $0.12$ | 未报告正式异质性检验与置信区间 | 仅针对学业成就；在七大领域中居首，但各子类目效应差异悬殊 |
 > | Hattie (2009); Dignath et al. (2008) | 国际中小学学生群体 | 元分析[[Literature Review\|文献综述]] | 学习策略与自我调节策略训练 | 综合加权平均效应量 $d = 0.70 \sim 0.74$（复合适用于认知+元认知策略训练） | — | 见上方 MetaX 22 项一阶元分析细目；复合策略显著优于孤立技巧 |
 > | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] | 新加坡中小学核心学科大规模课堂调查与编码 | 大规模问卷与课堂编码及结构方程模型（SEM） | 理解性教学、共同调节学习策略（CRLS）、步骤操练、探究研讨、自主调节与互评 | 理解性教学对 CRLS 直接路径系数 $\beta = 0.73 \sim 0.77$；步骤操练均分 $3.65\text{–}3.69$；探究研讨均分 $2.87\text{–}2.97$；自主调节与互评均分 $2.80\text{–}2.92$ | SEM 路径高显著 | 高利害考试问责生态显著挤压高阶学习策略的课堂出现频次 |
 > | [[Argument_Hattie_2016_npjSL\|Hattie and Donoghue (2016)]] | 4 个元分析库，228 项元分析（18,956 项研究，1,100 万–2,000 万名学生） | 二阶[[Meta-meta-analysis\|元综合]] | 各学习模型阶段的策略效应量（成功标准、表层/深层习得与巩固、迁移、输入与环境） | 总体平均效应量 $0.53$（301 项效应）；迁移 $1.09$；技能 $0.75$；表层习得 $0.63$；表层巩固 $0.57$；深层习得 $0.57$；成功标准 $0.55$；深层巩固 $0.53$；意愿 $0.48$；热情 $0.34$；环境 $0.17$ | 仅报告各维度均值与部分[[Standard Error\|标准误]]，未报告统一[[Heterogeneity\|异质性]]检验 | 仅针对学业成就产出；同一策略在不同学习阶段效应差异显著 |
@@ -346,6 +348,7 @@ updated: 2026-12-17
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 12 项元分析（714 项研究、783 个效应量）确立学习策略在七大领域中效应最高（$d = 0.61, SD = 0.36$），并揭示反馈与强化是核心驱动因素。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 检验共同调节学习策略的结构方程路径，证实深层策略高度依附于理解性教学支架并受高利害考试挤压（pp. 88–103）。
 > - [[Argument_Greene_2018_JEP|Greene et al. (2018)]] — 元分析考察认知策略在[[Epistemological Beliefs|认识论信念]]与学业成就之间的中介作用，确立深层策略对概念性成就的特异预测力。
 > - [[Argument_Cartiff_2021_JEP|Cartiff et al. (2021)]] — 元分析证实[[Epistemology|认识论]]干预通过改变学生求真策略显著促进高阶论证能力，在机械做题速度任务上无增益。

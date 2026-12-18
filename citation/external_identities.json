@@ -9626,6 +9626,14 @@
       ],
       "title": ""
     },
+    "Barr & Dreeben, 1983": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": "How schools work"
+    },
     "Barr & Low, 2005": {
       "doi": "10.1080/14631360500226599",
       "isbn": "",
@@ -12105,9 +12113,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch29.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch29.md",
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
-      "title": ""
+      "title": "Teaching styles and pupil progress"
     },
     "Bennett, 1982": {
       "datasets": [
@@ -14706,7 +14715,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
       "title": "Human Characteristics and School Learning"
     },
     "Bloom, 1984": {
@@ -18191,7 +18202,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
-      "title": ""
+      "title": "The uses of schooling"
     },
     "Brown & Hesketh, 2004": {
       "doi": "10.1093/acprof:oso/9780199269549.001.0001",
@@ -20931,9 +20942,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
+        "wiki/concepts/research-methodology/Business as Usual.md"
       ],
-      "title": ""
+      "title": "A between-grade-levels approach to the investigation of the absolute effects of schooling on achievement"
     },
     "Cahoon et al., 2022": {
       "datasets": [
@@ -22634,9 +22646,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/concepts/educational-leadership-administration/Extending School Time.md"
       ],
-      "title": ""
+      "title": "A model of school learning"
     },
     "Carroll, 1993": {
       "doi": "",
@@ -27067,6 +27080,14 @@
       "seen_in": [],
       "title": "An investigation of the effectiveness of certain scheduling procedures on mathematical achievement of junior high school pupils."
     },
+    "Cohen, 1977": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": "Statistical power analysis for the social sciences"
+    },
     "Cohen, 1980": {
       "datasets": [
         "metax:S1624"
@@ -27126,7 +27147,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
-      "title": ""
+      "title": "Things I have learned (so far)"
     },
     "Cohen, 1992": {
       "doi": "",
@@ -27290,7 +27311,7 @@
         "wiki/facts/us/Coleman Report 1966.md",
         "wiki/theories/sociology-of-education/Refraction Framework.md"
       ],
-      "title": ""
+      "title": "Equality of educational opportunity"
     },
     "Coleman, 1988": {
       "doi": "",
@@ -29494,6 +29515,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The Dynamics of Educational Effectiveness"
+    },
+    "Creemers & Scheerens, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": "Developments in school effectiveness research"
     },
     "Cremin, 1957": {
       "doi": "",
@@ -42840,6 +42869,14 @@
       ],
       "title": ""
     },
+    "Fitzgerald et al., 1986": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": "Computer applications in Australian classrooms"
+    },
     "Fitzgerald, 1996": {
       "datasets": [
         "metax:S0043"
@@ -48807,7 +48844,7 @@
         "wiki/concepts/instruction-pedagogy/Visible Learning.md",
         "wiki/persons/us/Gene Glass.md"
       ],
-      "title": ""
+      "title": "Meta-analysis of research on class size and achievement"
     },
     "Glass & Smith, 1979a": {
       "datasets": [
@@ -48831,6 +48868,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
         "wiki/methods/quantitative/Meta-analysis.md",
@@ -48868,9 +48906,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
-      "title": ""
+      "title": "Integrating findings: The meta-analysis of research"
     },
     "Glass, 1987": {
       "doi": "",
@@ -55998,6 +56037,14 @@
       "seen_in": [],
       "title": "Physical activity is not related to performance at school"
     },
+    "Hattie & Fitzgerald, 1987": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": "Computers and sexism"
+    },
     "Hattie & Hamilton, 2019": {
       "doi": "",
       "isbn": "",
@@ -56183,7 +56230,7 @@
         "wiki/persons/us/Robert Glaser.md",
         "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
       ],
-      "title": ""
+      "title": "Identifying the salient facets of a model of student learning: A synthesis of meta-analyses"
     },
     "Hattie, 1999": {
       "doi": "",
@@ -58255,9 +58302,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
+        "wiki/concepts/competency-and-assessment/Academic Achievement.md"
       ],
-      "title": ""
+      "title": "The effects of primary-school quality on academic achievement across twenty-nine high- and low-income countries"
     },
     "Heyneman, 1999": {
       "doi": "",
@@ -64622,7 +64670,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
-      "title": ""
+      "title": "Inequality: A reassessment of the effect of family and schooling in America"
     },
     "Jencks, 1972": {
       "doi": "",
@@ -65887,9 +65935,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
+        "wiki/concepts/research-methodology/Business as Usual.md"
       ],
-      "title": ""
+      "title": "Focusing the new design: The NAEP 1988 technical report: The nation's report card"
     },
     "Johnson et al., 1981": {
       "datasets": [
@@ -77225,7 +77274,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
-      "title": ""
+      "title": "A multilevel model of the social distribution of high school achievement"
     },
     "Lee & Burkam, 2002": {
       "doi": "",
@@ -78366,7 +78415,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
-      "title": ""
+      "title": "A cost-effectiveness analysis of computer-assisted instruction"
     },
     "Levin et al., 2007": {
       "doi": "",
@@ -96532,7 +96581,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
-      "title": ""
+      "title": "Statistical methods for educational and psychological research"
     },
     "Novitasri et al., 2022": {
       "datasets": [
@@ -111741,7 +111790,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
-      "title": ""
+      "title": "Content, time, and direct instruction"
     },
     "Rosenshine, 1986": {
       "doi": "",
@@ -113073,6 +113122,14 @@
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md"
       ],
       "title": ""
+    },
+    "Rutter et al., 1979": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+      ],
+      "title": "Fifteen thousand hours"
     },
     "Rutter et al., 2017": {
       "doi": "",
@@ -136603,7 +136660,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
       ],
-      "title": ""
+      "title": "A psychological theory of educational productivity"
     },
     "Walberg, 1982": {
       "datasets": [

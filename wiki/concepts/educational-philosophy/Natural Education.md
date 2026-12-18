@@ -8,7 +8,7 @@ aliases:
 summary: "卢梭在爱弥儿中提出的现代教育理念，以自然状态假设为基础，主张在专制社会中通过远离腐化影响的私人教育培养独立自主的自然人。"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ tags:
 related_concepts:
   - "[[Alienation]]"
   - "[[Social Regime]]"
+  - "[[From Status to Contract]]"
   - "[[Progressive Education]]"
   - "[[Liberal Education]]"
   - "[[Democratic Education]]"
@@ -77,7 +78,7 @@ updated: 2026-12-18
 ---
 
 > [!concept-proposition] 命题一｜自然教育以隔离社会异化作为保全个体主体自由的过渡策略
-> **现代主体性觉醒的教育表达** 在“从身份到契约”的现代转型初期，自然教育把个体自由确立为教育的首要目的，抵御专制社会对人性的奴役。
+> **现代主体性觉醒的教育表达** 在“[[From Status to Contract|从身份到契约]]”的现代转型初期，自然教育把个体自由确立为教育的首要目的，抵御专制社会对人性的奴役。
 
 > [!claim] [[Argument_Peng_2009_GEO|彭正梅 (2009)]]
 > **专制社会中公民教育的不可能性迫使教育退回自然人培养** 人类从自然状态进入社会状态虽使理性和道德获得发展可能，却在现实专制制度下让人堕入异己的奴役状态，相应的社会教育沦为培养奴才或暴君的工具。由于专制国家缺乏真正的共和国基础，卢梭判断现实世界无法培养积极公民，因而只能退而求其次，通过私人自然教育守护儿童的天赋自由与判断力，由此开启了以主体性为核心的现代教育传统。[[Argument_Peng_2009_GEO|(彭正梅, 2009)]]

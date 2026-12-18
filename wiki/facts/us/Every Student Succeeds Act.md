@@ -16,7 +16,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 46
+fact_related_count: 49
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -71,6 +71,8 @@ related_facts:
   - "[[Education Innovation and Research]]"
   - "[[United States Department of Education]]"
   - "[[Institute of Education Sciences]]"
+  - "[[National Institute of Education]]"
+  - "[[Center for Research and Reform in Education]]"
   - "[[Success for All]]"
   - "[[Investing in Innovation Program]]"
   - "[[Strategic School Improvement Fund]]"
@@ -81,11 +83,12 @@ related_arguments:
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
   - "[[Argument_Wolf_2020_JREE]]"
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 related_instruments: []
 confidence: high
 status: stable
 created: 2026-09-16
-updated: 2026-11-15
+updated: 2026-12-18
 ---
 
 ---
@@ -143,18 +146,18 @@ updated: 2026-11-15
 > - **2016 年 — 联邦证据指南出台** 联邦教育部发布 ESSA 循证规定非约束性实施指南，明确界定 TIER 1–4 的统计与设计门槛，确立 强效清算中心（[[What Works Clearinghouse]], WWC） 与 [[Evidence for ESSA]] 等平台作为国家证据判定中枢。
 > - **2017 年 — 国会种族分层成绩数据收集规则博弈** 国会保守派议员发起立法动议，试图废除奥巴马政府在 ESSA 规章中强制要求各州收集并报告按种族细分的学生[[Academic Achievement\|学业成就]]数据的条款；该动议遭到教育科研界与民权团体的强力抵制，生动展现了弱势群体实证数据本身就是政策政治博弈的核心焦点。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, pp. 41–42)]]; Schultz (2017)
 > - **2017–2018 年 — 州级综合计划审批与标准扩围** 各州陆续提交 ESSA 州级实施计划。亚利桑那州、路易斯安那州、明尼苏达州、马里兰州、内华达州、北卡罗来纳州与罗德岛州等主动将[[Evidence Standards\|证据标准]]扩展至**州级自有教育财政拨款**与项目采购目录。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 25)]]; [[Argument_Wolf_2020_JREE\|(Wolf et al., 2020, p. 428)]]
-> - **2019 年至今 — 循证常态化治理与产业链成熟** 推动全美形成由大学智库、第三方评估机构、学区与课程出版商构成的[[Evidence-Based Education\|循证教育]]产业链，倒逼服务商主动开展大样本第三方[[Randomised Controlled Trials\|随机对照试验]]。
+> - **2019 年至今 — 循证常态化治理与产业链成熟** 推动全美形成由大学智库、第三方评估机构、学区与课程出版商构成的[[Evidence-Based Education\|循证教育]]产业链，促使服务商主动开展大样本第三方[[Randomised Controlled Trials\|随机对照试验]]。
 
 ---
 
 > [!actor-grid] 实施角色分工
-> - **发布与统筹主体** [[United States Department of Education|美国联邦教育部]]（ED）及所属[[Institute of Education Sciences\|教育科学研究院]]（Institute of Education Sciences, IES），负责制定政策实施指南与证据评级规范。
+> - **发布与统筹主体** [[United States Department of Education|美国联邦教育部]]（ED）及所属[[Institute of Education Sciences\|教育科学研究院]]（[[National Institute of Education|Institute of Education]] Sciences, IES），负责制定政策实施指南与证据评级规范。
 > - **州级管理主体** 各州教育厅（SEAs），负责制定州级问责方案、划拨 7% [[Title I of the Elementary and Secondary Education Act\|Title I]] 改进基金及编制州级合规干预目录。
 > - **地方执行主体** 地方学区（LEAs）与公立学校，负责针对薄弱学校挑选并高保真实施符合 TIER 1–3 标准的阅读、数学及全校改革方案。
-> - **方案研发与评估方** 大学研究中心（如 JHU CRRE）、独立科研咨询机构与教育出版商，承担项目研发与第三方独立因果评估。
+> - **方案研发与评估方** 大学研究中心（如 JHU [[Center for Research and Reform in Education|CRRE]]）、独立科研咨询机构与教育出版商，承担项目研发与第三方独立因果评估。
 
 > [!pathways] 实施路径与机制传导
-> - **自上而下的财政杠杆驱动** 联邦通过 Title I 改进基金（Section 1003）与 Title II 教师专业发展竞争性加分，建立强有力的财政激励杠杆。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 25)]]
+> - **自上而下的财政激励驱动** 联邦通过 Title I 改进基金（Section 1003）与 Title II 教师专业发展竞争性加分，建立强有力的财政激励机制。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 25)]]
 > - **独立第三方转译平台降低搜索成本** 依托 [[Evidence for ESSA]] 与 [[What Works Clearinghouse\|WWC]] 平台，提供瓷砖卡片式直观证据展示，打通学区决策者与学术证据之间的转译壁垒。
 > - **地方高保真落地与教师自主赋权** 通过教师民主投票准入机制（如 [[Success for All\|SFA]] 需 80% 教师赞成票）与常态化在岗教练指导，确保方案在薄弱学校落地时的[[Implementation Fidelity\|实施保真度]]。
 > - **基层微观合规中的单项研究依赖与采购惯性** 大型学区的实证审计表明，在政策执行中，学区倾向于采取文牍主义合规策略，仅凭单项合格研究为既有人事编制与商业供应商合同背书，使超过 95% 的资金在不重组既有支出的前提下轻松跨过法定红线。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 174–177)]]
@@ -170,7 +173,7 @@ updated: 2026-11-15
 > 1. **确立全球最高标准的法定证据绑定[[Paradigm\|范式]]** 斯[[Ben Levin|莱文]]（[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019]]）与戈拉德（[[Argument_Gorard_2020_ROE\|Gorard et al., 2020]]）均指出，ESSA 在全球首次以国家核心立法形式确立了公共财政拨款必须与因果实证等级硬性绑定的治理机制，打破了以往凭直觉与商业推销采购无效项目的积弊。
 > 2. **激发大规模高质量因果实验供给** 促使联邦 [[Institute of Education Sciences\|IES]] 和第三方基金会资助数百项大型教育 [[Randomised Controlled Trials\|RCT]]，推动全美形成约 100 个达到强与中等[[Evidence Standards\|证据标准]]的 K-12 阅读与数学方案库，使学校在采购时拥有充足的可靠方案选择。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 23–25)]]
 > 3. **赋能处境不利学生学业保障** 确保联邦学校改进资金精准投向经实验证明切实有效的方案，为处境最不利的高危学生提供确定性的学业托底。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 29)]]
-> 4. **立法落地未促发地方资金分配的实质重构** 大型城市学区三年追踪审计证实，在 ESSA 证据要求正式生效前后，投向循证实践的资金比重仅发生 1 至 4 个百分点的微弱波动（56%–60%），法律规约未能有效破除学区既有师资人事编制与商业软件采购的锁定惯性。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 175–176)]]
+> 4. **立法落地未促发地方资金分配的实质重构** 大型城市学区三年追踪审计证实，在 ESSA 证据要求正式生效前后，投向循证实践的资金比重仅发生 1 至 4 个百分点的微弱波动（56%–60%），法律条款未能有效破除学区既有师资人事编制与商业软件采购的锁定惯性。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 175–176)]]
 
 > [!stat-cards]- 核心数据
 > - **7%** 各州必须设立的 Title I 基础教育学校改进专项基金法定最低比例（Section 1003）。
@@ -227,4 +230,5 @@ updated: 2026-11-15
 > - [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024)]] — 对大型城市学区开展 2.88 亿美元 [[Title I of the Elementary and Secondary Education Act\|Title I]] 资金审计，揭示 ESSA 单项合格研究门槛导致的名义合规与全量证据实质有效性之间的结构性断层。
 > - [[Argument_Gorard_2020_ROE\|Gorard et al. (2020)]] — 对比英美[[Evidence Standards\|证据标准]]，剖析 ESSA 证据层级在因果推论中的优势与潜在漏洞。
 > - [[Argument_Wolf_2020_JREE\|Wolf et al. (2020)]] — 实证检验各州在执行 ESSA 证据标准过程中的政策扩围与地方创新。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 以 ESSA 强/中/有前景三级证据标准为标尺，清点 2010 年后中美中小学数学教育技术达标项目（美国强证据 4 项 vs. 中国仅 1 项）。
 \n

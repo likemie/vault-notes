@@ -520,6 +520,7 @@ updated: 2026-12-18
 > | [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.71"><span class="b14"></span></span>0.71 | [0.52, 0.90] | Cohen's $d$ / 随机效应模型经典逆方差加权 | $M = 11$；$E = 12$；$k = —$；$N = —$（全数据集总 $k = 403$） | 结果变量：[[Cooperative Learning\|合作学习]]对学业成就（Academic Achievement）的干预效应 | 全集 $Q(22) = 349.48, p < .01, I^2 = 93.70\%, \tau^2 = 0.13$；95% PI 未报告 | 涵盖语言、数学、社科与自然科学多学科，效应量稳健中等，但学科间样本分布不均衡 |
 > | [[Argument_Erdem_2026_SHE\|Erdem et al. (2026)]] | <span class="mx-bar ef-bar" title="SMD 0.59"><span class="b12"></span></span>0.59 | [0.37, 0.81] | 标准化均差（SMD）/ [[Random-Effects Model\|随机效应模型]] | $M = 20$；$E = 15$（理论性知识亚组）；$k = 469$；$N = —$ | 结果变量：高等教育 [[Problem-Based Learning\|问题本位学习]]（PBL）对理论性知识的促进效应 | 全集 $Q(46) = 730.67, p < .001, I^2 = 93.70\%$；95% PI 未报告 | 理论性知识为知识获取类结果，与学业成就相关但不完全等同；高等教育情境 |
 > | [[Argument_Unal_2026_JECR\|Ünal et al. (2026)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.68"><span class="b14"></span></span>0.68 | [0.48, 0.87] | Cohen's $d$ / 随机效应模型经典逆方差加权 | $M = 19$（总体）；$E = 8$（学业成就亚组）；$k = —$；$N = 58,702$（总体） | 结果变量：AI 教育应用对学业成就的促进效应（8 项一阶元分析（First-Order Meta-analysis, FOM）亚组结果） | 全集 $Q(18) = 118.26, p < .001, I^2 = 84.78\%, \tau^2 = .05$；95% PI 未报告 | 检索 2020–2025 年 AIEd 元分析，仅限英语文献；AI 类型与成果类型亚组间无显著差异；教育阶段和学科领域存在显著调节效应 |
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.40"><span class="b8"></span></span>0.40 | — | Hedges & Olkin 纠偏标准化均值差 $d$；二阶简单算术平均 | $M = 134$；$E = 22,155$；$k = 7,827$；$N = 500\text{万–}1,500\text{万}$ | 结果变量：过去三十年学校教育与教学创新对学业成就的总体二阶基准 | $SD = 0.13$；95% PI 未报告 | 排除特殊群体与狭义任务（如词义回忆）；主要源自美澳英语国家研究，不直接外推至低收入非英语国家（Heyneman & Loxley, 1983） |
 > | [[Argument_Terhart_2011_JCS\|Terhart (2011, p. 428)]]（审查 Hattie, 2009） | <span class="mx-bar ef-bar" title="Cohen's d 0.40"><span class="b8"></span></span>0.40 | — | Cohen's $d$ / 二阶简单算术加权 | $M = 816$；$E = 146,626$；$k = 52,649$；$N = 83,033,433$ | 结果变量：影响学生学业成就（Academic Achievement）的全球二阶元分析巨型综合 | 未报告 $Q$ 与 $I^2$；将 $d = 0.40$ 设为期望效应门槛 | 涵盖 138 个影响因素；缺乏初级研究纳入质控标准；未对原始研究异质性进行模型加权调整；底层[[Document\|文献]]发表年份多集中于 1980–1990 年代 |
 
 > [!ma-table]- 亚组与调节分析
@@ -606,6 +607,7 @@ updated: 2026-12-18
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 综合 134 项元分析确立学业成就典型效应基准 $d = 0.40$（$SD = 0.13$），论证教师可控课堂过程（$0.62$）高于家庭社会因素（$0.38$）。
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 确立了学业成就的六大方差源分解（教师占系统内最大可控核心），揭示宏观资源投入与 [[National Assessment of Educational Progress|NAEP]] 成绩脱节悖论，并依托 [[Assessment Tools for Teaching and Learning|asTTle]] 系统推动基于[[Learning Progression|学业进阶]]与形成性反馈的评价模式。
 > - [[Argument_Lodewyk_2007_EducPsych|Lodewyk (2007)]] — 通过大样本调查与组内平衡任务实验，揭示了中学生长期总体学业成就（EOAA）的[[Epistemology|认识论]]预测源，实证确立了[[Task Structure|任务结构]]（良构 vs 劣构）对学业表现认识论制约效应的调节作用，并提供了[[Gender Differences in Academic Achievement|学业成就性别差异]]与效标锚定的关键证据。
 > - [[Argument_Greene_2018_JEP|Greene et al. (2018)]] — 通过大规模[[Meta-analysis|元分析]]系统考察了[[Epistemic Cognition|认识论认知]]对不同类型学业成就的预测力，确立了认知加工深度[[Matching|匹配法]]则（概念性/论证 vs 程序性）以及测试客观性[[Measurement Alignment|对齐法则]]。

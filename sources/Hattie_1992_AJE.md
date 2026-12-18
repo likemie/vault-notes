@@ -1,6 +1,7 @@
 ---
 citation: "Hattie, J. (1992). Measuring the effects of schooling. Australian Journal of Education, 36(1), 5–13."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Hattie_1992_AJE]]"
 processed_date: 2026-12-18
 ---
 

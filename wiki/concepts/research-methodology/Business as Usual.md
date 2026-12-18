@@ -73,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-14
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 ---
@@ -248,6 +248,7 @@ updated: 2026-12-12
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- |
+> | [[Argument_Hattie_1992_AJE\|Hattie (1992)]]（引述 Johnson & Zwick, 1990; Cahen & Davis, 1987） | 美国 [[National Assessment of Educational Progress\|NAEP]] 六科 9、13、17 岁每两年追踪样本，对比 134 项元分析 | 跨年级追踪与二阶元分析基线分解 | 非创新常规学校年均效应量、自然成熟效应、刻意创新净增量 | NAEP 常规学校年均效应 $d = 0.24$；扣除自然成熟效应 $0.10$ 后常规教学净增益 $0.14$；对比创新均值 $0.40$ 的额外创新增量为 $0.16$ | — | 揭示常态教学基线（$0.24$）与刻意创新（$0.40$）之间的层级差，用于解释教师与研究者对创新效果的感知落差 |
 > | Linn et al. (2006)（引自 [[Argument_DeJong_2023_ERR\|De Jong et al., 2023, pp. 5–6]]） | 逾 8,000 名初中生，6 门独立理科课程 | [[Web-based Inquiry Science Environment\|WISE]] 技术增强探究课程 vs 常态传统课程（BAU） | 科学[[Academic Achievement\|学业成就]]（总体与学科） | 探究组在总体成就与 4 门课程中优于对照组 | $p < .05$ | 宏观课程准实验；对照组为资深教师实施的常态直接讲授，证实探究能超越熟练常态基线 |
 
 ---
@@ -279,6 +280,7 @@ updated: 2026-12-12
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_1992_AJE\|Hattie (1992)]] — 依据 NAEP 常态学校年均增量（$d = 0.24$）与成熟效应（$0.10$）拆解 $d = 0.40$ 创新基准，确立常规教学净效应（$0.14$）的实证参照。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 阐发常态教学高水准基线假说，论证证明干预无法超越常态教学对保护公共财政与防止商业营销绑架的重要治理价值。
 > - [[Argument_Simpson_2017_JEdPolicy\|Simpson (2017)]] — 深入剖析教育实验中未界定的常态教学黑箱对[[Counterfactual\|反事实]][[Causality\|因果推断]]可解释性与[[External Validity\|外部效度]]的严重损害。
 > - [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] — 系统辩护真实学校宏观课程实验的对照效度，指出常态教学由资深教师熟练实施[[Direct Instruction\|直接讲授]]，超越或打平该基线具备极高[[Ecological Validity\|生态效度]]。

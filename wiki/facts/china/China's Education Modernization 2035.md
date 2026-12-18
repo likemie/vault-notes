@@ -12,7 +12,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 28
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -59,10 +59,11 @@ related_facts:
   - "[[International Collaborative Education Exemplary Zone]]"
 related_arguments:
   - "[[Argument_Qu_2024_IJED]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-18
 ---
 
 ---
@@ -81,7 +82,7 @@ updated: 2026-11-10
 > [!policy-design] 政策设计
 > - **政策目标** 经过十余年努力，总体实现教育现代化，使我国成为学习大国、人力资源强国和人才强国，教育综合实力和国际影响力迈入世界前列。
 > - **适用对象** 全国各级各类学校、地方各级人民政府、教育行政部门及参与国家科教创新的企事业单位。
-> - **政策工具** 国家财政性教育经费支出占国内生产总值比例一般不低于 4% 的刚性约束、教育现代化监测评估指标体系、国家[[School Inspection|教育督导]]体制机制、“双一流”动态支持专项资金及教育对外开放先行试验区特许授权。
+> - **政策工具** 国家财政性教育经费支出占国内生产总值比例一般不低于 4% 的法定下限要求、教育现代化监测评估指标体系、国家[[School Inspection|教育督导]]体制机制、“双一流”动态支持专项资金及教育对外开放先行试验区特许授权。
 > - **约束机制** 强化省、市、县级人民政府履行教育职责督导评价，将教育现代化目标落实情况纳入各级政府绩效考核，定期向社会公开发布国家教育现代化监测评估报告。
 
 > [!citation-card] 《中国教育现代化2035》开创教育对外开放新格局
@@ -168,3 +169,4 @@ updated: 2026-11-10
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 考证《中国教育现代化 2035》作为中国高等教育由生源输出国转向国际教育枢纽的上位国家纲领，实证分析其对长三角、大湾区与海南自贸港三大教育枢纽建设的优先赋权与机制驱动作用（pp. 2, 3）。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 围绕该规划“先试点、再系统推进”的改革路径，对比中美数学教育技术干预证据质量，指出中国落地该路径需补齐实验评估与标准化测验短板。

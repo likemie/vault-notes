@@ -11,7 +11,7 @@ summary: "将受试对象按概率均等原则分派至不同实验处理条件�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 75
+method_related_count: 78
 method_related_level: 7
 method_related_stars: "💎💎⭐"
 method_related_color: "#dcfce7"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Paradigm]]"
 related_theories:
+  - "[[Critical Race Theory]]"
   - "[[Critical Realism]]"
 related_methods:
   - "[[Experimental Research]]"
@@ -87,6 +88,7 @@ related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[MDRC]]"
   - "[[Success for All]]"
+  - "[[Rural Education Action Program]]"
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
@@ -103,10 +105,11 @@ related_arguments:
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Wrigley_2019_ERE]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: active
 created: '2026-05-31'
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 ---
@@ -150,7 +153,7 @@ updated: 2026-12-08
 > - **不声称观察的问题** 无法直接揭示干预“为什么”起作用的深层微观机制，亦无法消除受试者能动性（Agency）在非双盲情境下的交互干扰。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, pp. 6, 8)]]
 
 > [!method-stack] 方法层级
-> - **研究设计** [[True Experimental Design|真实验设计]]（如[[Pre-test and Post-test|前测]]-后测对照组设计、[[Posttest-Only Control Group Design|仅后测对照组设计]]、集群随机化设计 CRT）。
+> - **研究设计** [[True Experimental Design|真实验设计]]（如[[Pre-test and Post-test|前测]]-后测对照组设计、[[Posttest-Only Control Group Design|仅后测对照组设计]]、集群随机化设计 [[Critical Race Theory|CRT]]）。
 > - **数据收集** 前后测标准化测验、[[Questionnaire|问卷]]量表、行政数据、基金评审得分记录。
 > - **分析方法** 组间独立样本 t 检验、[[Analysis of Variance|方差分析]]（ANOVA）、[[Analysis of Covariance|协方差分析]]（ANCOVA）、[[Hierarchical Linear Model|多水平模型]]（HLM）及 Hedges' g [[Effect Size|效应量]]计算。
 > - **辅助技术** 伪随机数发生器、分层随机化（Stratified Randomisation）、区组随机化（Block Randomisation）、最小化法（Minimisation）。
@@ -255,4 +258,5 @@ updated: 2026-12-08
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 综述科学学中以双盲简历实验检验招聘性别偏见、以田野 RCT（Boudreau et al., 2017）和部分随机化资助评估科研机制成效的因果实验[[Paradigm|范式]]（pp. 333–350）。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 对比医学与教育实验指出，学校班级多为预先编成且无法剔除学生多元背景，真正的个体随机分配在教育现场罕见（pp. 113–114）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 论证随机分配在实验室之外虽能隔离局部因果效应，却仅能提供特定时空人群的局部无偏估计，且其方法边界导致宏观教育制度与资源议题被排除出循证议程。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 统计中美数学教育技术研究中的随机分配比例（美国 31/78 项 vs. 中国 4/36 项），说明[[Rural Education Action Program|农村教育行动计划]]是 2010 年后中国唯一达标项目。
 

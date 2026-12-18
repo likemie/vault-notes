@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: canada
 person_region: "canada"
-person_related_count: 11
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Operationalization]]"
   - "[[System-Wide Improvement]]"
+  - "[[Learning Strategies]]"
   - "[[Professional Accountability]]"
   - "[[Instructional Core]]"
 related_theories: []
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-18
 ---
 
 ---
@@ -58,7 +59,7 @@ updated: 2026-11-10
 > [!citation-card] 莱文论全系统教育改进的实质
 > [[System-Wide Improvement|教育系统改进]]是指在整个教育体系中实现具有实质意义的学生成果积极变化。改革的决定性挑战是建立能够进入具体教室内部师生互动的常态化机制，通过扎根现场的情境化学习支持教师持续改善教学实践。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 480, 490, 493)]]
 >
-> *Levin defines educational improvement as achieving 'significant positive change in student outcomes across an entire education system'... highlights the need for learning in context and stress the need for a continuous learning strategy through research and data that allow the system to learn from its performance.*
+> *Levin defines educational improvement as achieving 'significant positive change in student outcomes across an entire education system'... highlights the need for learning in context and stress the need for a continuous [[Learning Strategies|learning strategy]] through research and data that allow the system to learn from its performance.*
 
 ---
 
@@ -82,8 +83,13 @@ updated: 2026-11-10
 
 ---
 
-> [!claim] 核心思想
-> 莱文主张，全系统教育改进必须建立在对实践复杂性与行政机制真实运行规律的务实认知之上。单纯依赖法律颁布、行政命令或外部惩戒无法改变教室内真实的教学活动；有效的系统提质依赖于三大核心支柱：设定少而精的清晰目标（聚焦早期读写与算术基础），避免因目标泛化导致资源耗散；推行情境化的现场能力建设，将专业支持直接送到课堂教学交付一线；构建跨层级的双向沟通与实施反馈环，让系统依据常态化测评数据持续反思并动态微调政策。
+> [!person-thesis] 主张一｜全系统教育改进依赖少而精的目标、情境化能力建设与实施反馈环
+> 莱文主张，全系统教育改进必须建立在对实践复杂性与行政机制真实运行规律的务实认知之上。单纯依赖法律颁布、行政命令或外部惩戒无法改变教室内真实的教学活动；有效的系统提质依赖于三大核心支柱：设定少而精的清晰目标（聚焦早期读写与算术基础），避免因目标泛化导致资源耗散；推行情境化的现场能力建设，将专业支持直接送到课堂教学交付一线；构建跨层级的双向沟通与实施反馈环，让系统依据常态化测评数据持续反思并动态微调政策。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 480, 490, 493)]]
+>
+> > [!thesis-quote] Barrenechea et al. 转述《如何改变 5000 所学校》（2008）
+> > 教育系统改进是在整个教育体系中实现具有实质意义的学生成果积极变化；为此必须推进基于现场的情境化学习，并依托研究与数据建立持续学习策略，使系统能够从自身表现中不断修正。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 480, 490, 493)]]
+> >
+> > *Levin defines educational improvement as achieving 'significant positive change in student outcomes across an entire education system'... highlights the need for learning in context and stress the need for a continuous learning strategy through research and data that allow the system to learn from its performance.*
 
 ---
 
@@ -101,7 +107,7 @@ updated: 2026-11-10
 
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 关系 |
+> | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[System-Wide Improvement]] | 概念 | 莱文给出该领域基准操作化定义，并提供安大略省大规模系统提质的实证经验。 |
 > | [[Knowledge Mobilisation]] | 概念 | 莱文作为核心倡导者与实践者，创立多伦多大学应用知识网络推进证据向教学现场的动员转化。 |

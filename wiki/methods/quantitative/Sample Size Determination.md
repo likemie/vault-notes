@@ -10,7 +10,7 @@ summary: "研究设计中确定样本大小的决策过程，权衡统计功效�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 41
+method_related_count: 47
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -31,13 +31,16 @@ related_concepts:
   - "[[Variable]]"
   - "[[Paradigm]]"
   - "[[Purpose Statement]]"
+  - "[[Selection Bias]]"
   - "[[Reliability]]"
+  - "[[Response Bias]]"
   - "[[Study Population and Sample]]"
   - "[[Effective Sample Size]]"
+  - "[[Preregistration]]"
   - "[[Independent Variable]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Visible Learning]]"
-  - "[[Preregistration]]"
+  - "[[Learning Strategies]]"
 related_theories: []
 related_methods:
   - "[[Confidence Interval]]"
@@ -45,16 +48,18 @@ related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Sampling Frame]]"
+  - "[[Random Sampling]]"
   - "[[Survey Research]]"
   - "[[Experimental Research]]"
+  - "[[Quantitative Research]]"
   - "[[Power Analysis]]"
   - "[[Cluster Randomized Trials]]"
   - "[[Intraclass Correlation Coefficient]]"
-  - "[[Random Sampling]]"
   - "[[Multiple Regression]]"
   - "[[Standard Error]]"
   - "[[Questionnaire]]"
   - "[[Quasi-Experimental Designs]]"
+  - "[[Meta-regression]]"
   - "[[Multi-phase Sampling]]"
   - "[[Cohort Study]]"
   - "[[Exploratory Factor Analysis]]"
@@ -62,13 +67,14 @@ related_methods:
   - "[[Snowball Sampling]]"
   - "[[Research Synthesis]]"
   - "[[Inverse-Variance Weighting]]"
-  - "[[Quantitative Research]]"
 related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-06-21
@@ -98,12 +104,12 @@ updated: 2026-12-18
 
 > [!method-position] 方法定位
 > - **统计功效平衡** 样本量确定是在 I 型错误率（$\alpha$）与 II 型错误率（$\beta$）之间进行理性权衡，防范因样本过小导致统计检出力不足（Underpowered Studies），亦防范盲目超大样本使微弱差异呈现伪显著。
-> - **代表性与规模关系** 样本绝对规模本身不自动保证代表性；缺乏良好[[Sampling Frame|抽样框架]]的大样本难以克服选择偏差，而在分层严谨的条件下，中小规模概率样本仍能提供稳健推断。
+> - **代表性与规模关系** 样本绝对规模本身不自动保证代表性；缺乏良好[[Sampling Frame|抽样框架]]的大样本难以克服[[Selection Bias|选择偏差]]，而在分层严谨的条件下，中小规模概率样本仍能提供稳健推断。
 > - **二阶综合中的[[Reliability|信度]]锚点** 在宏观[[Meta-meta-analysis|二阶元分析]]中，报告的样本量是判定一阶证据规模真实性的客观依据；主观估算或缺失样本量会削弱证据透明度与可审计性。
-> - **不声称回答的问题** 数学公式计算所得的样本下限不能替代概率抽样框设计，亦无法自动校正系统性无回应偏差。
+> - **不声称回答的问题** 数学公式计算所得的样本下限不能替代[[Random Sampling|概率抽样]]框设计，亦无法自动校正系统性[[Response Bias|无回应偏差]]。
 
 > [!method-stack] 方法层级
-> - **上位方法** [[Survey Research]]、[[Experimental Research]]与量化研究设计前期规划。
+> - **上位方法** [[Survey Research]]、[[Experimental Research]]与[[Quantitative Research|量化研究]]设计前期规划。
 > - **前置步骤** 界定[[Study Population and Sample|目标总体]]与[[Sampling Frame|抽样框]]、开展[[Power Analysis|统计功效分析]]并预设容许误差与[[Confidence Interval|置信水平]]。
 > - **变体与扩展** 有限总体 Krejcie-Morgan 公式、多元模型自由度比例法则以及[[Cluster Randomized Trials|集群随机试验]]下的[[Effective Sample Size|有效样本量]]校正（基于 [[Intraclass Correlation Coefficient|ICC]]）。
 
@@ -112,7 +118,7 @@ updated: 2026-12-18
 > 2. **设定统计与误差参数** 确定名义显著性水平（$\alpha$）、统计功效（$1-\beta$）、容许边际误差 $d$ 及预设预测[[Variable|变量]]数 $k$。
 > 3. **测算基准样本下限** 依据研究类型套用有限总体公式、功效模型或多元模型变量比准则计算理论下限 $n$。
 > 4. **冗余与集群设计校正** 结合预期回收率、20%–50% 流失冗余及集群 ICC 上调实际发放规模。
-> 5. **留存审计口径与预注册** 在研究方案与元分析提取中显式记录样本量计算依据及有效样本口径。
+> 5. **留存审计口径与[[Preregistration|预注册]]** 在研究方案与元分析提取中显式记录样本量计算依据及有效样本口径。
 
 ---
 
@@ -166,7 +172,7 @@ updated: 2026-12-18
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 实证调查抽样设计、实验与[[Quasi-Experimental Designs|准实验设计]]的统计功效（Power）前置规划、多元统计模型（多元回归、因子分析）的最低观测样本量论证。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08|(Cohen et al., 2011, pp. 143–145)]]
+> - **适合使用** 实证调查抽样设计、实验与[[Quasi-Experimental Designs|准实验设计]]的统计功效（Power）前置规划、多元统计模型（多[[Meta-regression|元回归]]、因子分析）的最低观测样本量论证。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08|(Cohen et al., 2011, pp. 143–145)]]
 > - **谨慎使用** 集群抽样与[[Multi-phase Sampling|多阶段抽样]]（需结合群内相关系数校正有效样本量，避免直接套用简单随机抽样公式）；存在预期高流失率的长期[[Cohort Study|追踪研究]]（需预留充分冗余）。
 > - **不适合使用** 未界定[[Study Population and Sample|目标总体]]与抽样框架时盲目套用公式；将样本绝对规模等同于代表性（缺乏科学抽样框架的偏差大样本无法通过增加数量弥补系统性偏差）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08|(Cohen et al., 2011, p. 144)]]
 
@@ -203,5 +209,6 @@ updated: 2026-12-18
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08|Cohen, Manion & Morrison (2011, Ch. 8)]] — 经典[[Quantitative Research|量化研究]]设计指南，系统论述样本量规划的多重制约、Krejcie-Morgan 公式及经验法则。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 首个全库[[Preregistration|预注册]][[Metascience|元科学]]质量审计，穷尽核对 301 项宏观影响因素的一阶受试样本量与[[Effect Size|效应量]]，实证揭露 72% 的伴随样本量提取错误，确立了样本量透明度与可复现性审计标准。
-> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在学习策略二阶元分析中采用剔除 700 万人极端离群值后按其余研究均值（13,300 人）推算缺失样本量的做法。
+> - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在[[Learning Strategies|学习策略]]二阶元分析中采用剔除 700 万人极端离群值后按其余研究均值（13,300 人）推算缺失样本量的做法。
+> - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 统计中美数学教育技术研究的样本量分布，揭示中国样本量偏小（$N \le 200$ 效应量达 $+0.44$，而 $N > 1,000$ 仅 $+0.17$）对平均效应量的推高作用。
 
