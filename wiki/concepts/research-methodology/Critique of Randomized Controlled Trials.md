@@ -9,7 +9,7 @@ aliases:
 summary: "对随机对照试验（RCT）作为证据本位教育‘黄金标准’的多维度批评体系，涵盖复杂系统认识论悖论、真实学校操作与效度困境，以及政策治理异化与法定单项合格门槛下的合规假象。"
 type: concept
 domain: "research-methodology"
-related_count: 100
+related_count: 103
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -99,11 +99,13 @@ related_persons:
   - "[[Louis Cohen]]"
   - "[[Lawrence Manion]]"
   - "[[David Berliner]]"
+  - "[[Yong Zhao]]"
   - "[[Robert Slavin]]"
 related_facts:
   - "[[Chinese Academy of Sciences]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[What Works Clearinghouse]]"
+  - "[[Reading First]]"
   - "[[World Bank]]"
   - "[[Every Student Succeeds Act]]"
   - "[[Institute of Education Sciences]]"
@@ -120,6 +122,7 @@ related_arguments:
   - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Zhao_2017_JEC]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Kraft_2023_ER]]"
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
@@ -207,7 +210,7 @@ updated: 2026-12-18
 > [!claim] Ginsburg, A., & Smith, M. S. (2016)
 > **权威清算中心高评分 RCT 的十二项致命威胁** 在细读审查 27 项获得有效教育清算所（[[What Works Clearinghouse\|WWC]]）高评级的数学课程 RCT 后，发现 26 项存在多重严重缺陷：课程开发者利益关联、常态对照组课程未界定、干预组获得额外教学时间、评估工具系统性偏袒自身课程内容等。单一威胁引入的偏倚幅度往往已超过干预本身的平均[[Effect Size\|效应量]]。[[Argument_Wrigley_2019_ERE\|(Wrigley & McCusker, 2019, p. 115; Ginsburg & Smith, 2016)]]
 
-> [!claim] Zhao, Y. (2017, 2018)
+> [!claim] [[Yong Zhao|Zhao, Y.]] (2017, 2018)
 > **医学工具借用中的[[Side Effects|副作用]]与不良反应盲点** 教育研究引进了医学的 RCT 试验[[Paradigm\|范式]]，却系统性遗漏了美国食品药品监督管理局（Food and Drug Administration, FDA）强制要求的“不良反应与副作用全周期监测机制”。随机对照试验作为技术工具能够保障证据的无偏、有效、可靠、可重复与可推广，却无法自行决定应当测量哪些结果变量，也无法消除干预对复杂有机系统不同部位和不同个体的差异化伤害；在[[Reading First|阅读优先]]等项目中，仅围绕狭隘结局开展实验评估，导致干预对学生阅读动机、兴趣、[[Creativity\|创造力]]、心理负担或非考科目的系统性附带损害长期处于盲区。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 42–44)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02\|(Zhao, 2018, pp. 49–53, 58)]]
 
 > [!claim] Edovald, F., & Nevill, C. (2021) & Kraft, M. A. (2023)

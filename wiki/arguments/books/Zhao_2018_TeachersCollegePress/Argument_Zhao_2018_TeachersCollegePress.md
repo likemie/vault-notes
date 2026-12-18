@@ -1,6 +1,6 @@
 ---
 authors:
-  - "Zhao, Y."
+  - "[[Yong Zhao|Zhao, Y.]]"
 source_language: en
 summary: "赵勇通过教育政策与课堂教学案例，说明教育干预即使改善了预期指标，也可能损害其他教育目标或给部分学生带来不利影响。他主张在研究、实施和评价中同时考察预期成效与副作用。"
 type: argument
@@ -10,9 +10,9 @@ title: "Argument_Zhao_2018_TeachersCollegePress"
 argument_key: "Argument_Zhao_2018_TeachersCollegePress"
 argument_display_title: "What Works May Hurt: Side Effects in Education"
 argument_kind: "book"
-argument_related_count: 0
-argument_related_level: 0
-argument_related_stars: "☆"
+argument_related_count: 13
+argument_related_level: 1
+argument_related_stars: "⭐"
 argument_related_color: "#ede9fe"
 book_title: "What Works May Hurt: Side Effects in Education"
 publication_place: "New York"
@@ -26,7 +26,26 @@ citation_aliases:
 tags:
   - theme/evidence-based-education
   - theme/side-effects
-sources: []
+sources:
+  - "[[books/Zhao_2018_TeachersCollegePress/Zhao_2018_TeachersCollegePress|Zhao_2018_TeachersCollegePress]]"
+related_concepts:
+  - "[[Side Effects]]"
+  - "[[Direct Instruction]]"
+  - "[[Creativity]]"
+  - "[[Visible Learning]]"
+  - "[[Academic Achievement]]"
+  - "[[School Vouchers]]"
+  - "[[Document]]"
+related_methods:
+  - "[[Randomised Controlled Trials]]"
+related_persons:
+  - "[[Yong Zhao]]"
+related_facts:
+  - "[[No Child Left Behind Act 2001]]"
+  - "[[Reading First]]"
+related_arguments:
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
 status: draft
 created: 2026-12-18
 updated: 2026-12-18
@@ -35,7 +54,7 @@ updated: 2026-12-18
 ## 全书定位
 
 > [!monograph-profile] 研究对象
-> 赵勇（Yong Zhao）考察教育政策与教学干预带来的[[Side Effects|副作用]]，借用医学同时调查疗效与不良反应的做法，审视教育研究如何识别和报告损害。（pp.15–20）
+> [[Yong Zhao|赵勇]]（Yong Zhao）考察教育政策与教学干预带来的[[Side Effects|副作用]]，借用医学同时调查疗效与不良反应的做法，审视教育研究如何识别和报告损害。（pp.15–20）
 
 ## 研究问题与核心主张
 
@@ -53,16 +72,16 @@ updated: 2026-12-18
 > | 章节 | 内容概要 | 主要关联条目 |
 > |---|---|---|
 > | 章节 | 阅读线索 | 本地文件 |
-> | [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|第 1 章 · When Risks Outweigh Benefits: The Effectiveness, Effects, and Side Effects of NCLB（pp.14–41，含导言）]] | 以《不让一个孩子掉队法案》为例，比较政策预期收益与实施后出现的损害。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch01_NCLB.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch01_NCLB.txt) |
-> | [[Argument_Zhao_2018_TeachersCollegePress_Ch02\|第 2 章 · The Missed Lesson from Medical Research for Education: Why Randomized Controlled Trials (RCT) Couldn’t Cure Reading First（pp.42–58）]] | 以 Reading First 项目与现代医学药物监管史说明，为何用随机对照试验检验目标成效之外还需要调查副作用。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch02_ReadingFirst.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch02_ReadingFirst.txt) |
-> | 第 3 章 · Unproductive Successes and Productive Failures: Direct Instruction and Classroom Side Effects（pp.59–79，另附 p.228 尾注） | 以直接教学为例，区分课堂干预的目标成效及其可能伴随的副作用。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.txt) |
-> | 第 4 章 · At What Cost: Side Effects at the System Level in East Asia（pp.80–103） | 并列考察东亚教育体系的国际测验成绩与学生福祉、创造力方面的代价。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.txt) |
-> | 第 5 章 · The Rabbit Hole of Visible Learning: Invisible Side Effects Lurk Ahead（pp.104–121） | 用可见的学习说明，追求学业成绩可能影响其他教育目标。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch05_VisibleLearning.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch05_VisibleLearning.txt) |
-> | 第 6 章 · From When Is It Effective to Who Gets Hurt: When Vouchers Don’t Work（pp.122–141） | 用教育券说明同一干预的效果和副作用可能因学生及其处境而异。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch06_SchoolVouchers.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch06_SchoolVouchers.txt) |
+> | [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|第 1 章 · When Risks Outweigh Benefits: The Effectiveness, Effects, and Side Effects of NCLB（pp.14–41，含导言）]] | 以《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》为例，比较政策预期收益与实施后出现的损害。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch01_NCLB.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch01_NCLB.txt) |
+> | [[Argument_Zhao_2018_TeachersCollegePress_Ch02\|第 2 章 · The Missed Lesson from Medical Research for Education: Why Randomized Controlled Trials (RCT) Couldn’t Cure Reading First（pp.42–58）]] | 以 [[Reading First]] 项目与现代医学药物监管史说明，为何用[[Randomised Controlled Trials\|随机对照试验]]检验目标成效之外还需要调查[[Side Effects\|副作用]]。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch02_ReadingFirst.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch02_ReadingFirst.txt) |
+> | 第 3 章 · Unproductive Successes and Productive Failures: [[Direct Instruction]] and Classroom Side Effects（pp.59–79，另附 p.228 尾注） | 以直接教学为例，区分课堂干预的目标成效及其可能伴随的副作用。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.txt) |
+> | 第 4 章 · At What Cost: Side Effects at the System Level in East Asia（pp.80–103） | 并列考察东亚教育体系的国际测验成绩与学生福祉、[[Creativity\|创造力]]方面的代价。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.txt) |
+> | 第 5 章 · The Rabbit Hole of [[Visible Learning]]: Invisible Side Effects Lurk Ahead（pp.104–121） | 用可见的学习说明，追求[[Academic Achievement\|学业成绩]]可能影响其他教育目标。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch05_VisibleLearning.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch05_VisibleLearning.txt) |
+> | 第 6 章 · From When Is It Effective to Who Gets Hurt: When Vouchers Don’t Work（pp.122–141） | 用[[School Vouchers\|教育券]]说明同一干预的效果和副作用可能因学生及其处境而异。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch06_SchoolVouchers.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch06_SchoolVouchers.txt) |
 > | 第 7 章 · The Futile Quest for Panacea: Wars, Pendulum Swings, and Snake Oil in Education（pp.142–160） | 结合阅读教学与数学教学争论，讨论忽视副作用如何使改革反复转向。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch07_EducationWars.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch07_EducationWars.txt) |
 > | 第 8 章 · Study Side Effects Now: A Call to Action（pp.161–179） | 提出研究与报告副作用的行动，并讨论这些行动可能增加的负担。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch08_CallToAction.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch08_CallToAction.txt) |
 
-全书参考文献（pp.180–203） · [PDF](../../../../books/Zhao_2018_TeachersCollegePress/References.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/References.txt)
+全书参考[[Document|文献]]（pp.180–203） · [PDF](../../../../books/Zhao_2018_TeachersCollegePress/References.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/References.txt)
 
 ## 来源
 

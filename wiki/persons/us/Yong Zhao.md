@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 18
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 31
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1965"
 died: ""
 lifespan: "1965–至今"
@@ -24,16 +24,28 @@ tags:
   - critique/pisa
 related_concepts:
   - "[[Side Effects]]"
+  - "[[Examination-Oriented Education]]"
+  - "[[Technological Catch-up]]"
+  - "[[Normal School]]"
+  - "[[International Large-Scale Assessments]]"
+  - "[[Test-Based Accountability]]"
+  - "[[High-Stakes Testing]]"
+  - "[[Creativity]]"
+  - "[[Evidence-Based Education]]"
   - "[[Direct Instruction]]"
+  - "[[Curriculum Narrowing]]"
+  - "[[Achievement Gap]]"
+  - "[[Heterogeneity]]"
   - "[[Critique of PISA]]"
   - "[[Attitude Towards Content Domains]]"
-  - "[[Evidence-Based Education]]"
-  - "[[Curriculum Narrowing]]"
-  - "[[Test-Based Accountability]]"
-  - "[[Achievement Gap]]"
+  - "[[Epistemic Governance]]"
+  - "[[Educational Privatisation]]"
+  - "[[Epistemology]]"
 related_theories: []
 related_methods:
+  - "[[Analytic Framework]]"
   - "[[Randomised Controlled Trials]]"
+  - "[[Trend Study]]"
 related_persons: []
 related_facts:
   - "[[PISA]]"
@@ -41,11 +53,12 @@ related_facts:
   - "[[Every Student Succeeds Act]]"
   - "[[TIMSS]]"
   - "[[OECD]]"
+  - "[[National Assessment of Educational Progress]]"
 related_arguments:
+  - "[[Argument_Zhao_2020_JEC]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
   - "[[Argument_Zhao_2017_JEC]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress]]"
-  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
-  - "[[Argument_Zhao_2020_JEC]]"
 confidence: high
 status: active
 created: 2026-05-04
@@ -56,8 +69,8 @@ updated: 2026-12-18
 
 > [!person-profile] 人物档案
 > - **身份位置** 赵勇（Yong Zhao），华裔比较教育学者，堪萨斯大学教育学院讲席教授（Foundation Distinguished Professor）。
-> - **核心角色** 长期从事教育政策、比较教育、教育创新与教育[[Side Effects|副作用]]研究，将医学副作用监测框架系统引入教育干预与政策评估，并对国际学生评估项目（Programme for International Student Assessment, [[PISA]]）展开系统性批评，揭示标准化问责与国际测评窄化教育目的及忽视负面后果的制度盲区。
-> - **代表贡献** [[Side Effects|教育副作用]]分析框架、对《不让一个孩子掉队法案》（No Child Left Behind Act, [[No Child Left Behind Act 2001|NCLB]]）的医学处方—副作用诊断，以及[[Critique of PISA|对 PISA 的系统性批评]]。
+> - **核心角色** 长期从事教育政策、比较教育、教育创新与教育[[Side Effects|副作用]]研究，将医学副作用监测框架系统引入教育干预与政策评估，并对[[PISA|国际学生评估项目]]（Programme for International Student Assessment, [[PISA]]）展开系统性批评，揭示标准化问责与国际测评窄化教育目的及忽视负面后果的制度盲区。
+> - **代表贡献** 教育副作用[[Analytic Framework|分析框架]]、对《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act, [[No Child Left Behind Act 2001|NCLB]]）的医学处方—副作用诊断，以及对 PISA 的系统性批评。
 
 > [!citation-card] 赵勇论揭露国际测评缺陷的学术责任
 > 批评的无效并不构成放弃揭露 PISA 作为一个具有误导教育巨大力量的有缺陷企业的理由。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
@@ -67,11 +80,11 @@ updated: 2026-12-18
 ---
 
 > [!timeline] 生平与职涯
-> - **早年经历** 成长于中国应试教育环境，切身经历高利害考试对学生、家长与教师身心健康及教育公平的深层影响，构成其日后以“饮鸩止渴”批判美国测验问责改革的经验起点。
+> - **早年经历** 成长于中国[[Examination-Oriented Education|应试教育]]环境，切身经历高利害考试对学生、家长与教师身心健康及教育公平的深层影响，构成其日后以“饮鸩止渴”批判美国测验问责改革的经验起点。
 > - **任职经历** 任美国堪萨斯大学教育学院讲席教授（Foundation Distinguished Professor），研究领域涵盖教育政策、比较教育、教育创新与教育副作用。
-> - **2009** 出版 *Catching Up or Leading the Way: American Education in the Age of Globalization*，针对 NCLB 推动的标准化问责与应试化倾向发出长期损害预警。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, p. 16)]]
-> - **2017–2018** 先后在 *Journal of Educational Change* 发表教育副作用研究（[[Argument_Zhao_2017_JEC|Zhao, 2017]]），并于哥伦比亚大学师范学院出版社出版专著 *What Works May Hurt: Side Effects in Education*（[[Argument_Zhao_2018_TeachersCollegePress|Zhao, 2018]]），系统阐发副作用四项常识机制并全面解剖 NCLB 与《每个学生成功法案》（Every Student Succeeds Act, [[Every Student Succeeds Act|ESSA]]）。
-> - **2020** 发表 PISA 二十年批评综述（[[Argument_Zhao_2020_JEC|Zhao, 2020]]），从教育观、实施与解释三维度对国际大规模评估展开系统性批判。
+> - **2009** 出版 *[[Technological Catch-up|Catching Up]] or Leading the Way: American Education in the Age of Globalization*，针对 NCLB 推动的标准化问责与应试化倾向发出长期损害预警。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, p. 16)]]
+> - **2017–2018** 先后在 *Journal of Educational Change* 发表教育副作用研究（[[Argument_Zhao_2017_JEC|Zhao, 2017]]），并于哥伦比亚大学[[Normal School|师范学院]]出版社出版专著 *What Works May Hurt: Side Effects in Education*（[[Argument_Zhao_2018_TeachersCollegePress|Zhao, 2018]]），系统阐发副作用四项常识机制并全面解剖 NCLB 与《[[Every Student Succeeds Act|每个学生成功法]]案》（Every Student Succeeds Act, [[Every Student Succeeds Act|ESSA]]）。
+> - **2020** 发表 PISA 二十年批评综述（[[Argument_Zhao_2020_JEC|Zhao, 2020]]），从教育观、实施与解释三维度对[[International Large-Scale Assessments|国际大规模评估]]展开系统性批判。
 
 ---
 
@@ -83,25 +96,25 @@ updated: 2026-12-18
 > - **2017–2018 — 教育副作用分析框架的建构与专著化** 将医学“诊断—处方—疗效—副作用”框架系统引入教育政策与循证研究，揭示教育界照搬[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）却遗漏副作用披露制度的结构盲区。
 >   - **代表著作** "What works may hurt: Side effects in education"（*Journal of Educational Change*, 2017）；*What Works May Hurt: Side Effects in Education*（2018，哥伦比亚大学师范学院出版社）。[[Argument_Zhao_2017_JEC|(Zhao, 2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 14–41)]]
 >   - **关键概念／方法** [[Side Effects]]、[[Evidence-Based Education]]、[[Direct Instruction]]、[[Curriculum Narrowing]]、[[Achievement Gap]]。
->   - **阶段转向** 从批评单一政策弊端升级为一般性教育评估方法论，确立副作用的四项常识机制（收益与伤害共生、个体异质性、收益不抵代价、无疗效亦可致害），并以 NCLB 十二年实证说明忽视副作用导致 ESSA 延续错误处方。
+>   - **阶段转向** 从批评单一政策弊端升级为一般性教育评估方法论，确立副作用的四项常识机制（收益与伤害共生、个体[[Heterogeneity|异质性]]、收益不抵代价、无疗效亦可致害），并以 NCLB 十二年实证说明忽视副作用导致 ESSA 延续错误处方。
 > - **2020 — PISA 系统性批评** 从单一国家政策干预的副作用分析扩展至国际大规模测评体系，综合近二十年学术与技术批评，剖析 PISA 的结构性缺陷及批评难以撼动其全球影响力的制度困境。
 >   - **代表著作** "Two decades of havoc: A synthesis of criticism against PISA"（*Journal of Educational Change*, 2020）。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 >   - **关键概念／方法** [[Critique of PISA]]、[[Attitude Towards Content Domains]]。
->   - **阶段转向** 将副作用视角与跨国知识治理批判合流，揭示经济主义教育观如何通过国际排名挤压多元育人目标。
+>   - **阶段转向** 将副作用视角与跨国[[Epistemic Governance|知识治理]]批判合流，揭示经济主义教育观如何通过国际排名挤压多元育人目标。
 
 ---
 
 > [!person-thesis] 主张一｜教育干预的有效性与副作用具有内生不可分离性，缺乏副作用监测会令改革陷入循环试错
-> 教育研究在推进[[Evidence-Based Education|循证教育]]时借鉴了医学的 RCT 等因果检验工具，却遗漏了与临床疗效并行的副作用强制披露与监测制度。正如药物遵循“是药三分毒”规律，任何教育干预都可能同时产生收益与伤害、因群体异质性而利此害彼、付出大于收益的代价，甚至在未达成预期疗效时直接制造严重损害。以美国 NCLB 为例，该法案既未能兑现缩小[[Achievement Gap|学业差距]]与实现全民达标的承诺，反而诱发了[[Curriculum Narrowing|课程窄化]]、作弊丑闻、排斥弱势学生、教师士气受挫与教育私有化加速；由于决策者未能将这些后果识别为测验问责的内生副作用，2015 年的 ESSA 仍全盘延续了 NCLB 的基本处方。因此，教育领域亟须建立类似药品审批的副作用评估与报告机制。[[Argument_Zhao_2017_JEC|(Zhao, 2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 15–17, 30–41)]]
+> 教育研究在推进[[Evidence-Based Education|循证教育]]时借鉴了医学的 RCT 等因果检验工具，却遗漏了与临床疗效并行的副作用强制披露与监测制度。正如药物遵循“是药三分毒”规律，任何教育干预都可能同时产生收益与伤害、因群体异质性而利此害彼、付出大于收益的代价，甚至在未达成预期疗效时直接制造严重损害。以美国 NCLB 为例，该法案既未能兑现缩小[[Achievement Gap|学业差距]]与实现全民达标的承诺，反而诱发了[[Curriculum Narrowing|课程窄化]]、作弊丑闻、排斥弱势学生、教师士气受挫与[[Educational Privatisation|教育私有化]]加速；由于决策者未能将这些后果识别为测验问责的内生副作用，2015 年的 ESSA 仍全盘延续了 NCLB 的基本处方。因此，教育领域亟须建立类似药品审批的副作用评估与报告机制。[[Argument_Zhao_2017_JEC|(Zhao, 2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 15–17, 30–41)]]
 
-> [!person-thesis] 主张二｜PISA 在认识论前提、文化立场与测量实施上存在三重根本缺陷
-> PISA 存在三项结构性问题：其一是捏造的主张（Made-up Claim），宣称测量未来生活所需基本技能却缺乏实证依据，且结果与国际数学和科学趋势研究（Trends in International Mathematics and Science Study, [[TIMSS]]）等传统评估高度相关；其二是单一教育观（Monolithic View of Education），将经济合作与发展组织（Organisation for Economic Co-operation and Development, [[OECD]]）成员国的西方假设强加于全球近 200 个国家；其三是扭曲的教育观（Distorted View of Education），把经济增长作为教育唯一目的，挤压公民身份、好奇心与同理心等育人目标。此外，PISA 高分还与学生兴趣、幸福感及创业信心呈负相关，并伴随抽样偏差、评估偏倚与 Rasch 模型适用性争议。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
+> [!person-thesis] 主张二｜PISA 在[[Epistemology|认识论]]前提、文化立场与测量实施上存在三重根本缺陷
+> PISA 存在三项结构性问题：其一是捏造的主张（Made-up Claim），宣称测量未来生活所需基本技能却缺乏实证依据，且结果与国际数学和科学[[Trend Study|趋势研究]]（[[TIMSS|Trends in International Mathematics and Science Study]], [[TIMSS]]）等传统评估高度相关；其二是单一教育观（Monolithic View of Education），将[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, [[OECD]]）成员国的西方假设强加于全球近 200 个国家；其三是扭曲的教育观（Distorted View of Education），把经济增长作为教育唯一目的，挤压公民身份、好奇心与同理心等育人目标。此外，PISA 高分还与学生兴趣、幸福感及创业信心呈负相关，并伴随抽样偏差、评估偏倚与 Rasch 模型适用性争议。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 构建以医学“诊断—处方—疗效—副作用”为原型的教育副作用分析框架，为反思单一成效导向的[[Evidence-Based Education|循证教育]]与[[Test-Based Accountability|测验问责]]提供系统概念工具。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 15–17)]]
-> - **政策路径** 通过对 NCLB 十二年全国教育进展评估（National Assessment of Educational Progress, NAEP）成绩与副作用证据的系统梳理，揭示高利害测验未能缩小差距却重塑教育文化与助推私有化的历史教训，并反思 ESSA 的路径延续。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 26–41)]]
+> - **理论路径** 构建以医学“诊断—处方—疗效—副作用”为原型的教育副作用分析框架，为反思单一成效导向的[[Evidence-Based Education|循证教育]]与测验问责提供系统概念工具。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 15–17)]]
+> - **政策路径** 通过对 NCLB 十二年[[National Assessment of Educational Progress|全国教育进展评估]]（National Assessment of Educational Progress, NAEP）成绩与副作用证据的系统梳理，揭示高利害测验未能缩小差距却重塑教育文化与助推私有化的历史教训，并反思 ESSA 的路径延续。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 26–41)]]
 > - **跨国传播** 借由对 PISA 与 TIMSS 跨国数据的副作用分析揭示东亚高分低信悖论，并将分散于技术报告中的 PISA 批评整合为非技术性综合框架，服务于全球标准化改革的公共辩论。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 
 ---

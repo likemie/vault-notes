@@ -12,7 +12,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 31
+fact_related_count: 36
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -32,6 +32,8 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Socioeconomic Status]]"
   - "[[Social Economy]]"
+  - "[[Achievement Gap]]"
+  - "[[Curriculum Narrowing]]"
   - "[[Alienation]]"
   - "[[Data Infrastructure]]"
   - "[[Test-Based Accountability]]"
@@ -44,6 +46,7 @@ related_methods:
   - "[[Matrix Sampling]]"
   - "[[Item Response Theory]]"
   - "[[Sample Size Determination]]"
+  - "[[Effect Size]]"
 related_instruments: []
 related_persons:
   - "[[Ralph W. Tyler]]"
@@ -63,6 +66,8 @@ related_facts:
 related_arguments:
   - "[[Argument_McDonnell_2013_AmJE]]"
   - "[[Argument_Verger_2019_Discourse]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
+  - "[[Argument_Hattie_1992_AJE]]"
 confidence: high
 status: completed
 created: 2026-09-26
@@ -121,7 +126,7 @@ updated: 2026-12-18
 > [!indicators] 评估指标体系
 > - **投入与覆盖指标** 联邦国会经常性预算拨款额、全美各州公立与私立学校抽样[[Sample Size Determination|样本量]]（通常覆盖数十万学生）。
 > - **过程与测量质控指标** 矩阵抽样完成率、IRT 跨期等值参数稳定性、自适应机考实施依从度。
-> - **产出与学业指标** 四年级、八年级与十二年级阅读与数学平均分尺度分（0–500 分）、三级成就水平（基础级、熟练级、高级）达标比例、各种族与[[Social Economy|社会经济]]阶层学业差距变动趋势。
+> - **产出与学业指标** 四年级、八年级与十二年级阅读与数学平均分尺度分（0–500 分）、三级成就水平（基础级、熟练级、高级）达标比例、各种族与[[Social Economy|社会经济]]阶层[[Achievement Gap|学业差距]]变动趋势。
 
 > [!finding-cards] 核心实证结论
 > - **击穿虚假及格率的“诚信鸿沟（Honesty Gap）”** 2007 年 NCES 映射研究成为打响全国标准改革的第一枪：田纳西州自评有高达 90% 的学生阅读合格，但在 NAEP 统一公尺下仅有 28% 达到熟练水平；各州为了逃避 [[No Child Left Behind Act 2001|NCLB]] 惩罚而展开的竞相向下沉沦被公之于众。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 9–10, 17–18)]]
@@ -149,7 +154,7 @@ updated: 2026-12-18
 > > - **心理测量团队反驳** 矩阵题本设计大幅降低了学生作答疲劳，大样本常模统计分析证实群体聚合数据具有高度稳健性。
 
 > [!lessons] 经验教训与启示
-> - **实施教训** 抽样测评虽能有效防范一线学校因高利害奖惩而采取的刷题舞弊与课程窄化[[Alienation|异化]]，但若缺乏与学校改进资源的有效衔接，单纯的宏观数据发布难以直接转化为课堂微观教学变革。
+> - **实施教训** 抽样测评虽能有效防范一线学校因高利害奖惩而采取的刷题舞弊与[[Curriculum Narrowing|课程窄化]][[Alienation|异化]]，但若缺乏与学校改进资源的有效衔接，单纯的宏观数据发布难以直接转化为课堂微观教学变革。
 > - **对未来改革的启示** 确立独立、稳健且不受短期政治选举干扰的客观[[Data Infrastructure|数据基础设施]]（Data Infrastructure），是衡量国家教育公平与诊断真实学业差距的根本基石。
 
 ---
@@ -170,7 +175,7 @@ updated: 2026-12-18
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 依据 Johnson and Zwick (1990) 报告的 NAEP 六科（9/13/17 岁）年均效应量 $d = 0.24$，将其作为无刻意创新下的常规学校基准参照。
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 依据 Johnson and Zwick (1990) 报告的 NAEP 六科（9/13/17 岁）年均[[Effect Size|效应量]] $d = 0.24$，将其作为无刻意创新下的常规学校基准参照。
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 深度剖析 NCES 的 NAEP 映射报告如何被[[Policy Entrepreneur|政策企业家]]转化为议程工具的研究。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 将 NAEP 界定为美国问责体制中与全员统考互为对照的低利害国家抽样基准的论著。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 运用 2015 年 NAEP 4、8、12 年级分族裔阅读与数学熟练率数据及因果归因争论（Dee & Jacob, 2010; Ladd, 2017），检验 NCLB 十二年预期疗效（pp. 27–29）。

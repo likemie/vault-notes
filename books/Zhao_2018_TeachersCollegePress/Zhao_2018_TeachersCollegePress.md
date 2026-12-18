@@ -2,6 +2,8 @@
 citation: "Zhao, Y. (2018). What works may hurt: Side effects in education. Teachers College Press."
 extracted_to:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
 processed_date: 2026-12-18
 ---
 

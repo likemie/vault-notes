@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 14
+person_related_count: 18
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,8 @@ tags:
 related_concepts:
   - "[[Standardized Tests]]"
   - "[[School Choice]]"
+  - "[[Educational Privatisation]]"
+  - "[[Achievement Gap]]"
   - "[[Critique of PISA]]"
 related_theories: []
 related_methods: []
@@ -41,9 +43,11 @@ related_facts:
   - "[[2014 Open Letter on PISA]]"
   - "[[Pearson Inc]]"
   - "[[PISA]]"
+  - "[[No Child Left Behind Act 2001]]"
   - "[[OECD]]"
 related_arguments:
   - "[[Argument_Sjøberg_2015_EJMSTE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
 confidence: medium
 status: active
 created: 2026-12-07
@@ -66,8 +70,8 @@ updated: 2026-12-18
 
 > [!timeline] 生平与职涯
 > - **1990s–2000s 初** 先后获美国总统乔治·H·W·布什（George H. W. Bush）与比尔·克林顿（Bill Clinton）任命为美国助理教育部长，早年大力支持以标准化测验与市场化竞争为核心的教育改革政策。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, p. 124)]]
-> - **2011** 出版代表性著作 *The Death and Life of the Great American School System: How Testing and Choice Are Undermining Education*（2010 年初版），在目睹《不让一个孩子掉队法案》（No Child Left Behind Act, [[No Child Left Behind Act 2001|NCLB]]）对公立学校造成的破坏后，彻底转向并批判其早年笃信的测试问责与择校政策。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124, 127)]]
-> - **2012–2015** 在《华盛顿邮报》撰文警示培生集团与 [[OECD]] 合作扩张对公共教育的威胁（2012 年 5 月 7 日）；2013 年出版 *Reign of Error* 系统揭露教育私有化运动；2014 年参与支持全球学者联署致施莱歇尔的 PISA 公开信；2015 年评估指出若严格执行 NCLB 法条，几乎所有公立学校都将面临关闭或移交私营管理。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124–125)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 38–39)]]
+> - **2011** 出版代表性著作 *The Death and Life of the Great American School System: How Testing and Choice Are Undermining Education*（2010 年初版），在目睹《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act, [[No Child Left Behind Act 2001|NCLB]]）对公立学校造成的破坏后，彻底转向并批判其早年笃信的测试问责与择校政策。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124, 127)]]
+> - **2012–2015** 在《华盛顿邮报》撰文警示培生集团与 [[OECD]] 合作扩张对公共教育的威胁（2012 年 5 月 7 日）；2013 年出版 *Reign of Error* 系统揭露[[Educational Privatisation|教育私有化]]运动；2014 年参与支持全球学者联署致施莱歇尔的 PISA 公开信；2015 年评估指出若严格执行 NCLB 法条，几乎所有公立学校都将面临关闭或移交私营管理。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 124–125)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 38–39)]]
 
 ---
 
