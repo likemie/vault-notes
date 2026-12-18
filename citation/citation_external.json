@@ -4065,8 +4065,6 @@
     "Briggs, 2014": "Briggs, 2014",
     "Bright (2011)": "Bright, 2011",
     "Bright, 2011": "Bright, 2011",
-    "Brigitte Scheer (1997)": "Brigitte Scheer, 1997",
-    "Brigitte Scheer, 1997": "Brigitte Scheer, 1997",
     "Brigman (1999)": "Brigman, 1999",
     "Brigman (2003a)": "Brigman, 2003a",
     "Brigman (2003b)": "Brigman, 2003b",
@@ -7421,6 +7419,7 @@
     "Dean & Kuhn (2007)": "Dean & Kuhn, 2007",
     "Dean & Kuhn, 2007": "Dean & Kuhn, 2007",
     "Dean (1990)": "Dean, 1990",
+    "Dean (2007)": "Dean, 2007",
     "Dean (2009)": "Dean, 2009",
     "Dean (2011)": "Dean, 2011",
     "Dean (2015)": "Dean, 2015",
@@ -7429,6 +7428,7 @@
     "Dean et al. (2011)": "Dean et al., 2011",
     "Dean et al., 2011": "Dean et al., 2011",
     "Dean, 1990": "Dean, 1990",
+    "Dean, 2007": "Dean, 2007",
     "Dean, 2009": "Dean, 2009",
     "Dean, 2011": "Dean, 2011",
     "Dean, 2015": "Dean, 2015",
@@ -55617,6 +55617,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/facts/us/Follow-Through Study.md",
+        "wiki/persons/canada/Carl Bereiter.md",
         "wiki/persons/us/Siegfried Engelmann.md"
       ],
       "title": "A constructive look at Follow Through results"
@@ -55664,6 +55665,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/persons/canada/Carl Bereiter.md",
         "wiki/persons/us/Siegfried Engelmann.md"
       ],
       "title": "Does direct instruction cause delinquency?"
@@ -64888,21 +64890,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "A Meta-Analysis of the Effects of Grade Retention of K-6 Students on Student Achievement, 1990-2010"
-    },
-    "Brigitte Scheer, 1997": {
-      "aliases": [
-        "Brigitte Scheer, 1997",
-        "Brigitte Scheer (1997)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Brigitte Scheer, 1997"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Ersatz Religion.md"
-      ],
-      "title": ""
     },
     "Brigman, 1999": {
       "aliases": [
@@ -89683,7 +89670,8 @@
         "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Productive Failure.md",
         "wiki/concepts/learning-science-cognitive-science/Unproductive Success.md",
-        "wiki/persons/us/David Klahr.md"
+        "wiki/persons/us/David Klahr.md",
+        "wiki/persons/us/Deanna Kuhn.md"
       ],
       "title": "Direct instruction vs. discovery: The long view"
     },
@@ -89730,6 +89718,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Peer tutoring in French  Improving performance amongst low achievers"
+    },
+    "Dean, 2007": {
+      "aliases": [
+        "Dean, 2007",
+        "Dean (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dean, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/us/Deanna Kuhn.md"
+      ],
+      "title": ""
     },
     "Dean, 2009": {
       "aliases": [
@@ -114862,9 +114865,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch06.md"
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch06.md",
+        "wiki/concepts/educational-philosophy/Ersatz Religion.md"
       ],
-      "title": ""
+      "title": "Zeit-Bilder: Zur Soziologie und Ästhetik der modernen Malerei"
     },
     "Gehring et al., 2005": {
       "aliases": [
@@ -124596,9 +124600,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch06.md"
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch06.md",
+        "wiki/concepts/educational-philosophy/The Interesting.md"
       ],
-      "title": ""
+      "title": "Pleasure and Knowledge in Schopenhauer's Aesthetics"
     },
     "Guyon et al., 2012": {
       "aliases": [
@@ -127540,7 +127545,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Ersatz Religion.md",
         "wiki/persons/germany/Arthur Schopenhauer.md",
         "wiki/theories/educational-philosophy/Schopenhauer's Aesthetics.md"
       ],
@@ -137338,6 +137342,7 @@
         "wiki/concepts/educational-policy-reform/Evaluation Research.md",
         "wiki/concepts/research-methodology/Replication in Education Research.md",
         "wiki/facts/us/Follow-Through Study.md",
+        "wiki/persons/us/Gene Glass.md",
         "wiki/persons/us/Siegfried Engelmann.md"
       ],
       "title": "No simple answer: Critique of follow through evaluation"
@@ -148996,9 +149001,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Principium Individuationis.md",
-        "wiki/concepts/educational-philosophy/Principle of Sufficient Reason.md",
-        "wiki/concepts/educational-philosophy/The Interesting.md",
         "wiki/theories/educational-philosophy/Schopenhauer's Aesthetics.md"
       ],
       "title": ""
@@ -212553,9 +212555,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch06.md"
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch06.md",
+        "wiki/concepts/educational-philosophy/Principle of Sufficient Reason.md"
       ],
-      "title": ""
+      "title": "Die eigentlich metaphysische Tätigkeit: Über Schopenhauers Ästhetik und ihre Anwendung durch Samuel Beckett"
     },
     "Potter & Wetherell, 1987": {
       "aliases": [
@@ -231173,9 +231176,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch06.md"
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch06.md",
+        "wiki/concepts/educational-philosophy/Ersatz Religion.md"
       ],
-      "title": ""
+      "title": "Einführung in die philosophische Ästhetik"
     },
     "Scheerens & Bosker, 1997": {
       "aliases": [
@@ -261665,8 +261669,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Poiesis.md",
-        "wiki/concepts/educational-philosophy/Principle of Sufficient Reason.md"
+        "wiki/concepts/educational-philosophy/Poiesis.md"
       ],
       "title": ""
     },

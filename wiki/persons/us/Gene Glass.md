@@ -73,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-06-08"
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 > [!person-profile] 人物档案
@@ -93,6 +93,7 @@ updated: 2026-12-08
 > - **1965 年** 获得威斯康星大学[[James Madison|麦迪逊]]分校（University of Wisconsin-Madison）教育心理学博士学位，师从统计学专家从事量化测量研究。
 > - **1975–1976 年** 当选美国教育研究协会（[[American Educational Research Association|AERA]]）主席；在 1976 年主席就职演说中首次创造“[[Meta-analysis|元分析]]”一词，将其界定为“对大量个别研究的统计分析结果进行再分析，以整合其实证发现”。
 > - **1977 年** 与玛丽·李·史密斯（Mary Lee Smith）合作发表关于心理治疗效果的里程碑元分析，发现治疗组平均[[Effect Size|效应量]]为 0.6 个标准差（$d=0.60$），有力反驳了 Hans Eysenck 所谓心理治疗无效的学术垄断共识。[[Argument_Higgins_2016_ROE|(Higgins, 2016, pp. 36–37)]]
+> - **1978 年** 应[[Ford Foundation|福特基金会]]（Ford Foundation）委托，与欧内斯特·豪斯（Ernest House）、莱斯利·麦克莱恩（Leslie McLean）及德克尔·沃克（Decker Walker）组成独立专家组，重新审查[[Follow-Through Study|跟进计划]]（Project Follow Through）全国官方评估报告（House et al., 1978），指出跨站点、教师与社区变异远大于教学模型间差异，并对原报告的测量范围、工具敏感度与统计处理提出四项方法学批评。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, p. 67)]]
 > - **1979 年** 与玛丽·李·史密斯联合发表关于[[Class Size|班级规模]]与[[Academic Achievement|学业成就]]关系的开创性元分析，绘制出班额缩减对学生[[Academic Achievement|学业成绩]]非线性提升的经典斜率曲线。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|(Cohen et al., 2011, Ch. 17)]]; [[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 32)]]
 > - **2000 年** 发表名篇 *Meta-analysis at 25*，回顾元分析诞生四分之一世纪的成就与[[Alienation|异化]]，严厉批评后继者将丰富多维的元分析退化为追求单一均值排行的工具主义倾向。
 
@@ -205,3 +206,4 @@ updated: 2026-12-08
 > | [[Incommensurability]] | 概念 | 理论警示：跨指标混用（$\Delta$ 对比 $d$）与跨范畴合并破坏了效应量度量衡的通约性。 |
 > | [[Jacob Cohen]] | 人物 | 测度对照：科恩主张以合并标准差为除数的 Cohen's $d$，与格拉斯的 Glass's $\Delta$ 构成量化综合的两大除数传统。 |
 > | [[John Hattie]] | 人物 | 演变对照：进一步将元分析推广至政策大众层面，但在操作中走向了格拉斯所反对的均值排行。 |
+> | [[Follow-Through Study]] | 项目 | 独立审查：1978 年作为福特基金会独立专家组成员重审该联邦实验官方评估，指出站点与社区变异远超模型差异（House et al., 1978；[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, p. 67]]）。 |

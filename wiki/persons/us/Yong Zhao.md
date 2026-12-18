@@ -94,9 +94,9 @@ updated: 2026-12-19
 >   - **关键概念／方法** [[Test-Based Accountability]]、[[High-Stakes Testing]]、[[Creativity]]。
 >   - **阶段转向** 从个案经验直觉走向跨国制度比较，指出高利害考试在实践中固化不平等，难以缩小差距。
 > - **2017–2018 — 教育副作用分析框架的建构与专著化** 将医学“诊断—处方—疗效—副作用”框架系统引入教育政策与循证研究，揭示教育界照搬[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）却遗漏副作用披露制度的结构盲区。
->   - **代表著作** "What works may hurt: Side effects in education"（*Journal of Educational Change*, 2017）；*What Works May Hurt: Side Effects in Education*（2018，哥伦比亚大学师范学院出版社）。[[Argument_Zhao_2017_JEC|(Zhao, 2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 14–41)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 42–58)]]
->   - **关键概念／方法** [[Side Effects]]、[[Evidence-Based Education]]、[[Direct Instruction]]、[[Curriculum Narrowing]]、[[Achievement Gap]]、[[Reading First]]。
->   - **阶段转向** 从批评单一政策弊端升级为一般性教育评估方法论，确立副作用的四项常识机制（收益与伤害共生、个体[[Heterogeneity|异质性]]、收益不抵代价、无疗效亦可致害），并以 NCLB 十二年实证及[[Reading First|阅读优先]]评估悖论阐明 RCT 仅是证据质量工具，教育研究须补上现代医学历经制药灾难确立的全周期副作用监测一课。
+>   - **代表著作** "What works may hurt: Side effects in education"（*Journal of Educational Change*, 2017）；*What Works May Hurt: Side Effects in Education*（2018，哥伦比亚大学师范学院出版社）。[[Argument_Zhao_2017_JEC|(Zhao, 2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 14–41)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 42–58)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, Ch. 3, pp. 59–79)]]
+>   - **关键概念／方法** [[Side Effects]]、[[Evidence-Based Education]]、[[Direct Instruction]]、[[Unproductive Success]]、[[Curriculum Narrowing]]、[[Achievement Gap]]、[[Reading First]]。
+>   - **阶段转向** 从批评单一政策弊端升级为一般性教育评估方法论，确立副作用的四项常识机制（收益与伤害共生、个体[[Heterogeneity|异质性]]、收益不抵代价、无疗效亦可致害），并以 NCLB 十二年实证、[[Reading First|阅读优先]]评估悖论以及[[Direct Instruction|直接教学]]在短期成效与长期好奇心、创造力、社会适应及迁移上的权衡，论证教育研究须区分有效性与效应并补上全周期副作用监测一课。
 > - **2020 — PISA 系统性批评** 从单一国家政策干预的副作用分析扩展至国际大规模测评体系，综合近二十年学术与技术批评，剖析 PISA 的结构性缺陷及批评难以撼动其全球影响力的制度困境。
 >   - **代表著作** "Two decades of havoc: A synthesis of criticism against PISA"（*Journal of Educational Change*, 2020）。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 >   - **关键概念／方法** [[Critique of PISA]]、[[Attitude Towards Content Domains]]。
@@ -132,7 +132,8 @@ updated: 2026-12-19
 > | [[Critique of PISA]] | 概念 | 汇总近二十年对 PISA 教育观、测量实施与结果解释的系统性批评。[[Argument_Zhao_2020_JEC\|(Zhao, 2020)]] |
 > | [[Evidence-Based Education]] | 概念 | 揭示循证干预忽视负面后果与挤压多元教育目标的制度盲区。[[Argument_Zhao_2017_JEC\|(Zhao, 2017)]] |
 > | [[Curriculum Narrowing]] | 概念 | 将非考科目被压缩、弱势学校课程缩水界定为高利害测验的核心学生层副作用。[[Argument_Zhao_2018_TeachersCollegePress_Ch01\|(Zhao, 2018, Ch. 1, pp. 30–32)]] |
-> | [[Direct Instruction]] | 概念 | 作为“有效但可能伴随副作用”的典型教学干预案例加以剖析。[[Argument_Zhao_2017_JEC\|(Zhao, 2017)]] |
+> | [[Direct Instruction]] | 概念 | 剖析其作为“有效但伴随副作用”的典型教学干预，区分有效性与效应并整合高瞻追踪、好奇心实验与非生产性成功证据。[[Argument_Zhao_2017_JEC\|(Zhao, 2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03\|(Zhao, 2018, Ch. 3, pp. 59–79)]] |
+> | [[Unproductive Success]] | 概念 | 借卡普尔概念揭示直接教学在短期良构解题上的高分如何伴随深层理解、多解法生成与延迟迁移不足。[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|(Zhao, 2018, Ch. 3, pp. 76–79)]] |
 > | [[Randomised Controlled Trials]] | 方法 | 界分其作为证据质量保障工具的技术边界与风险权衡哲学，批评教育学借用 RCT 却未同步建立副作用报告制度。[[Argument_Zhao_2017_JEC\|(Zhao, 2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02\|(Zhao, 2018, Ch. 2, pp. 49–53)]] |
 > | [[Reading First]] | 事实 | 复盘其年投约 10 亿美元忠实落地却未显著提升阅读理解的实证悖论，以医学隐喻重读站点分化与潜在副作用。[[Argument_Zhao_2018_TeachersCollegePress_Ch02\|(Zhao, 2018, Ch. 2, pp. 43–52, 58)]] |
 > | [[PISA]] | 事实 | 系统批判其技能宣称、西方单一假设与经济主义教育观。[[Argument_Zhao_2020_JEC\|(Zhao, 2020)]] |

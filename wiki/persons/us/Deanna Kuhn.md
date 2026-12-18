@@ -42,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-16
-updated: 2026-11-15
+updated: 2026-12-19
 ---
 
 ---
@@ -54,13 +54,16 @@ updated: 2026-11-15
 
 ---
 
-> [!claim] 核心思想
-> Kuhn 认为，真正成熟的认知不仅是获得知识或解决问题，更在于掌握对知识进行[[Metacognition\|元认知]]反思和论辩的能力。她提出[[Epistemological Understanding\|认识论理解]]（即人们如何看待“知识是什么”以及“知识是如何被辩护的”）是[[Critical Thinking\|批判性思维]]发展的基础，其发展路径必须经历“客观绝对化”（绝对论）到“主观相对化”（多元论），最终达到“主客观协调”（评价论）的辩证过程。而且，这一发展不是一蹴而就的，而是高度依赖于具体的判断领域（如事实 vs. 价值）。
-
-> [!citation-card] 关键表述
-> 我们提出，成熟认识论理解发展的本质，是对认知的主观维度和客观维度进行协调。[[Argument_Kuhn_2000_CD\|(Kuhn et al., 2000, p. 310)]]
+> [!person-thesis] 主张一｜成熟认识论理解的本质在于协调认知的主观维度与客观维度，并呈现领域特殊性
+> Kuhn 认为，成熟认知超越单纯的知识获取或问题解答，关键在于掌握对知识进行[[Metacognition|元认知]]反思与论辩的能力。她将[[Epistemological Understanding|认识论理解]]（人们对知识本质及辩护依据的看法）界定为[[Critical Thinking|批判性思维]]发展的基础，并提出其发展依次经历客观绝对化（[[Absolutist|绝对论]]）、主观相对化（[[Multiplist|多元论]]）与主客观协调（[[Evaluativist|评价论]]）三个阶段。这一发展呈渐进演进，且高度依赖于具体的判断领域（如事实判断与价值判断）。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, p. 310)]]
 >
-> *We propose that the developmental task that underlies the achievement of mature epistemological understanding is the coordination of the subjective and objective [[Dimensions|dimensions]] of knowing.*
+> > [!thesis-quote] *The Development of Epistemological Understanding*（[[Argument_Kuhn_2000_CD|Kuhn et al., 2000, p. 310]]）
+> > 我们提出，成熟认识论理解发展的本质，是对认知的主观维度和客观维度进行协调。[[Argument_Kuhn_2000_CD|(Kuhn et al., 2000, p. 310)]]
+> >
+> > *We propose that the developmental task that underlies the achievement of mature epistemological understanding is the coordination of the subjective and objective dimensions of knowing.*
+
+> [!person-thesis] 主张二｜直接教学在科学推理中的短期成功以延迟迁移衰减为代价，发现学习具有长期保持优势
+> 与戴维·迪恩（David Dean Jr.）合作沿用[[David Klahr|戴维·克拉尔]]（David Klahr）与米莱娜·尼加姆（Milena Nigam）的小学科学[[Control of Variables Strategy|变量控制策略]]（Control of Variables Strategy, CVS）实验设计，将追踪周期延长至数月（Dean & Kuhn, 2007, p. 394）。结果显示，简短的[[Direct Instruction|直接教学]]虽能在课后立即产出显著正确表现，但至第 11 周效应开始消退，且在第 11 周与第 17 周的真实情境迁移测试中，直接教学组显著落后于[[Discovery Learning|发现学习]]对照组；发现学习最终能达到同等掌握水平并维持更稳固的长期迁移。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 77–78)]]
 
 ---
 
@@ -78,3 +81,6 @@ updated: 2026-11-15
 > | [[Absolutist]] | 概念 | 提出并界定其为认知客观维度的绝对主导阶段。 |
 > | [[Multiplist]] | 概念 | 提出并界定其为主观性崛起、排斥客观标准的中间阶段。 |
 > | [[Evaluativist]] | 概念 | 提出并界定其为主客观标准重新统合的成熟阶段。 |
+> | [[Control of Variables Strategy]] | 概念 | 与 Dean (2007) 开展数月延迟追踪，检验直接教学与发现学习在科学变量控制迁移上的长期差异（[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, pp. 77–78]]）。 |
+> | [[Discovery Learning]] | 概念 | 实证揭示发现学习在延迟保持与真实情境迁移上优于简短直接教学（Dean & Kuhn, 2007；[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, pp. 77–78]]）。 |
+> | [[David Klahr]] | 人物 | 沿用其 2004 年实验范式延长追踪周期至第 11 周与第 17 周，推翻学习路径不影响迁移的结论（[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, pp. 77–78]]）。 |

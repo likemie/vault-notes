@@ -68,19 +68,19 @@ updated: 2026-12-19
 > [!person-profile] 人物档案
 > - **身份位置** 美国俄勒冈大学（University of Oregon）教育学荣休教授，[[Direct Instruction|直接教学]]法（Direct Instruction, DI）的代表性领军人物与[[Evidence-Based Education|循证教育]]倡导者。
 > - **核心角色** 在当代教育循证规范与[[Neo-Taylorism|新泰勒主义]]技术治理网络中担任激进技术主义者角色；因极力主张教育全面效仿现代医学、严厉斥责传统教学经验为非科学而成为美国教育界争议的核心人物。
-> - **代表贡献** 与齐格弗里德·恩格尔曼（Siegfried Engelmann）共同奠定直接教学法的结构化教材系统；2000 年为保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]撰写里程碑式政策报告《为什么教育专家抵制有效做法》。
+> - **代表贡献** 与[[Siegfried Engelmann|齐格弗里德·恩格尔曼]]（Siegfried Engelmann）共同奠定直接教学法的结构化教材系统；2000 年为保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]撰写政策报告《为什么教育专家抵制有效做法》。
 
 > [!citation-card] 卡宁将教学定性为不成熟职业的原始表述
 > 卡宁在福特汉姆研究所的报告中断言，教育学目前仍处于类似于 19 世纪现代医学诞生前夕的蒙昧阶段，是一门极度不成熟的职业（immature profession）；一线教师主要依靠战地传闻与轶事（war stories and anecdotes）开展工作，唯有全面建立类似外科手术与抗生素试验般严密量化的外部实验规范，教育才能摆脱落后。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–29, citing Carnine, 2000)]]
 >
-> *Carnine argued that education remains an 'immature profession' reliant on 'war stories and anecdotes,' asserting that teaching must emulate modern medicine and surgery through strict empirical standardization to [[Achieve]] genuine efficacy.*
+> *Carnine argued that education remains an 'immature profession' reliant on 'war stories and anecdotes,' asserting that teaching must emulate modern medicine and surgery through strict empirical standardization to achieve genuine efficacy.*
 
 ---
 
 > [!timeline] 生平与职涯
 > - **1970–1980 年代** 在俄勒冈大学与恩格尔曼密切合作，深度参与美国历史上规模最大的联邦教育对比追踪实验关注项目（[[Follow-Through Study|Project Follow Through]]），奠定了[[Direct Instruction|直接教学]]法的实证优势地位。
 > - **1990 年代** 投身全美基础教育识字与数学标准改革，积极推动《不让一个孩子掉队》（[[No Child Left Behind Act 2001|NCLB]]）法案中[[Scientifically Based Research|基于科学研究]]的阅读教学立法。
-> - **2000 年** 受保守派智库[[Thomas B. Fordham Institute|福特汉姆基金会]]资助，发表极具轰动效应与争议性的报告《为什么教育专家抵制有效做法：怎样才能让教育更像医学》，系统提出医学模式改造教育的整套纲领。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]
+> - **2000 年** 受保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]资助，发表报告《为什么教育专家抵制有效做法：怎样才能让教育更像医学》，系统提出以医学模式改造教育的纲领，并斥责教育界在跟进计划之后依然深陷儿童自然学习的浪漫观念而轻视实证证据。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, p. 65)]]
 > - **2009 年后** 其关于教学属于不成熟职业和抵制战地传闻的激进表述被[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》正文中大篇幅引用，成为全球推行清单式教学策略（如 [[Victorian HITS and Literacy Toolkit|HITS]]）的重要理论武器。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–29)]]
 
 ---
@@ -91,13 +91,13 @@ updated: 2026-12-19
 
 ---
 
-> [!claim] 核心思想
-> 卡宁认为，教育实践长期落后于工业与医疗领域的根本原因，在于教育界过度迷信所谓的专业自主性，允许教师依靠未经严格科学检验的个人感觉、直觉和故事开展教学。他主张建立类似于[[Food and Drug Administration|美国食品药品监督管理局]]（FDA）的刚性证据准入机制，要求课堂教学必须严格对照经过实验证明的标准操作规程运行；教师的职责是准确、忠实地执行被证实有效的结构化干预方案。自由反思与主观创造，是他反对的做法。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–29)]]
-
-> [!citation-card] 将教学比附为外科手术的争议修辞
-> [[John Hattie|哈蒂]]直接承袭卡宁的逻辑，将教育从业者对量化清单的迟疑批评为职业不成熟，并主张教学应当向外科手术与高山救援看齐。这一比附在批判学者看来不仅极为荒谬，更从根本上抹杀了教学在师生互动、人格塑造与人际伦理关怀中的复杂人文属性。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 29)]]
+> [!person-thesis] 主张一｜教育界因固守浪漫观念与个人经验而停留在不成熟职业阶段，必须引入医学式证据准入与标准操作规程
+> 卡宁认为，教育实践长期落后于工业与医疗领域的原因，在于教育界深陷儿童能自然学习的浪漫观念，过度迷信未经严格科学检验的个人感觉、观点与意识形态。他主张建立类似于[[Food and Drug Administration|美国食品药品监督管理局]]（FDA）的刚性证据准入机制，要求课堂教学对照经过实验证明的标准操作规程运行；教师的职责在于准确、忠实地执行被证实有效的结构化干预方案。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–29)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Carnine, 2000, p. 8; 引自 Zhao, 2018, p. 65)]]
 >
-> *Hattie echoed Carnine in disparaging skepticism toward checklists as professional immaturity, insisting teaching should emulate surgery and alpine rescue, thereby erasing the humane, complex relational nature of classroom pedagogy.*
+> > [!thesis-quote] 约翰逊与詹森评述卡宁医学比附对哈蒂的影响（2023, p. 29）
+> > [[John Hattie|哈蒂]]直接承袭卡宁的逻辑，将教育从业者对量化清单的迟疑批评为职业不成熟，并主张教学应当向外科手术与高山救援看齐。这一比附在批判学者看来极为荒谬，从根本上抹杀了教学在师生互动、人格塑造与人际伦理关怀中的复杂人文属性。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 29)]]
+> >
+> > *Hattie echoed Carnine in disparaging skepticism toward checklists as professional immaturity, insisting teaching should emulate surgery and alpine rescue, thereby erasing the humane, complex relational nature of classroom pedagogy.*
 
 ---
 
@@ -109,9 +109,9 @@ updated: 2026-12-19
 ---
 
 > [!person-network] 关系网络
-> - **思想合作伙伴** Siegfried Engelmann — [[Direct Instruction|直接教学]]法的创立伙伴。
+> - **思想合作伙伴** [[Siegfried Engelmann]] — [[Direct Instruction|直接教学]]法的创立伙伴。
 > - **思想借用者** [[John Hattie]] — 在《可见学习》核心章节引用其论断，将教学定性为不成熟职业，为主导式循证技术辩护。
-> - **学术批判者** [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]]; [[Stephen Ball]] — 严厉批判其比附医学的虚妄性，揭示其贬低基层[[Teacher Professional Agency|教师专业自主权]]的[[Deprofessionalisation|去专业化]]后果。
+> - **学术批判者** [[Stephen Ball]] — 与约翰逊、詹森（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）一道批判将教学比附医学的逻辑，揭示其贬低基层[[Teacher Professional Agency|教师专业自主权]]的[[Deprofessionalisation|去专业化]]后果。
 
 ---
 
