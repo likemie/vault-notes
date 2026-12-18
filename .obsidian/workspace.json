@@ -4,22 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "e620ef6acd71bab5",
+        "id": "994eddccd950691a",
         "type": "tabs",
         "children": [
           {
-            "id": "f5377429f599b9d0",
+            "id": "5b19bfbbfa3be82b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/06 叔本华.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "06 叔本华"
+              "title": "新标签页"
             }
           }
         ]
@@ -239,9 +234,11 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "f5377429f599b9d0",
+  "active": "5b19bfbbfa3be82b",
   "lastOpenFiles": [
     "output/~$智能时代的科研范式变革与人文社会科学的未来.docx",
+    "output/文科何为？——人工智能时代的科研范式变革与价值重估.md",
+    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/06 叔本华.md",
     "output/赋权与挑战：人工智能时代教育研究的元方法论审思_祁占勇.pdf",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch01-fa0032be/batch-005/result.json",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch01-fa0032be/batch-004/result.json",
@@ -254,7 +251,6 @@
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch01-fa0032be/batch-010/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch01-fa0032be/batch-009/prompt.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch01-fa0032be/batch-009/batch-result.schema.json",
-    "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch01-fa0032be/batch-008/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch01-fa0032be/batch-008/prompt.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch01-fa0032be/batch-007/prompt.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch01-fa0032be/batch-006/prompt.md",
@@ -270,7 +266,6 @@
     "wiki/concepts/educational-policy-reform/Achievement Gap.md",
     "output/高等教育高质量发展战略支点与突破性政策调研报告.md",
     "output/文科何为？——人工智能时代的科研范式变革与价值重估（原稿精修版）.md",
-    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/06 叔本华.md",
     "output/智体科研的兴起与教育学的未来_演讲稿.md",
     "wiki/persons/china/Yu Wei.md",
     "wiki/concepts/educational-philosophy/Principle of Natural Adaptability.md",
@@ -279,7 +274,6 @@
     "books/Zhao_2018_TeachersCollegePress/Zhao_2018_TeachersCollegePress.md",
     "tmp/pdfs/zhao-2018-chapter-openings.png",
     "output/related-updates/Argument_Yu_2017_EDR-ee1ebc0f/batch-009/prompt.md",
-    "output/related-updates/Argument_Yu_2017_EDR-ee1ebc0f/batch-008/prompt.md",
     "sources/Hattie_2016_npjSL/figures/Hattie_2016_npjSL_Fig2_Effect_Size_Distribution.jpg",
     "sources/Hattie_2016_npjSL/figures/Hattie_2016_npjSL_Fig1_Model_of_Learning.jpg",
     "sources/McPhail_2023_JCS/figures/McPhail_2023_JCS_Fig1_Understand_Know_Do_Model.jpg",
