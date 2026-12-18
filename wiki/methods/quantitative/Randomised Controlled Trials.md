@@ -388,7 +388,7 @@ updated: 2026-12-19
 > [!method-fit] 适用判断
 > - **适合使用** 评估界定清晰、可标准化交付的教学干预、课程包、技术辅助工具或结构化辅导的因果效能（如面向阅读障碍儿童、按统一标准全国推行的窄域标准化阅读辅导方案；[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 144–145]]）；尤其在课后辅导、暑期学校、资优教育等存在严重学生个体[[Selection Bias|自选择偏差]]的项目中，从符合条件的候选池实施随机分配几乎没有替代方案，借助免费供给与延迟处理对照组可有效克服招募阻力（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 17–18]]）；当[[Research Ethics|研究伦理]]允许[[Random Assignment|随机分配]]、[[Sample Size Determination|样本量]]足以保证统计功效（MDES）、且能在班级或学校层面控制干预污染时（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021, pp. 54–56]]; [[Argument_Kraft_2023_ER|Kraft, 2023, p. 185]]）。
 > - **谨慎使用** 复杂组织变革或系统性政策评估（如学区重组、教师编制改革、高中排课作息调整），极易遭遇学校拒斥导致招募流产或高流失率；存在强同伴互动与溢出效应的微观课堂（违背 [[Stable Unit Treatment Value Assumption\|SUTVA]] 假设）；从高度受控的小规模[[Efficacy Trial\|效力试验]]向[[Business as Usual\|常态教学]]推广的大规模[[Effectiveness Trial\|实效试验]]阶段（需防范[[Effect Size\|效应量]]断崖式衰减与[[Implementation Fidelity\|实施保真度]]稀释）（[[Argument_Berk_2011_EvalRev\|Berk, 2011, p. 195]]; [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]; [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al., 2024, pp. 11–13]]）。
-> - **不适合使用** 探索性理论建构、深层意义诠释与质性文化生态研究；涉及剥夺基础受教育权益或已知救济措施的伦理禁区；宏观历史变迁、制度演化与政治经济结构性制约分析（如财政紧缩、种族隔离制度演变），将此类系统性问题强行降维为微观隔离[[Variable\|变量]]的 RCT 会造成严重的[[Epistemology\|认识论]]屏蔽（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, pp. 28–30]]; [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024, p. 548]]）。
+> - **不适合使用** 探索性理论建构、深层意义诠释与质性文化生态研究；涉及剥夺基础受教育权益或已知救济措施的伦理禁区；宏观历史变迁、制度演化与政治经济结构性制约分析（如财政紧缩、种族隔离制度演变），以及难以随机分配的国家教育体系级长期副作用检验（如东亚应试体制对自信、身心福祉、人才多样性与创造力的长期影响；[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao, 2018, Ch. 4, pp. 93, 97, 101]]），将此类系统性问题强行降维为微观隔离[[Variable\|变量]]的 RCT 会造成严重的[[Epistemology\|认识论]]屏蔽（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, pp. 28–30]]; [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024, p. 548]]）。
 
 ---
 
@@ -481,4 +481,4 @@ updated: 2026-12-19
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以 [[Head Start]] 家长行为调适、田纳西 STAR 与加州缩班对比及[[Tracking|能力分组]]师资混淆为例，论证 RCT 结论必然局部且临时。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 从批判实在论开放系统观出发，剖析医学 RCT 移植至教育场景时因抽离语境与机制而导致的因果失真（pp. 110–115）。
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 统计中美中小学数学教育技术实验研究，揭示中国合格 RCT 仅 4 项（占美国 31 项的 13%），且 2010 年后仅[[Rural Education Action Program|农村教育行动计划]]（REAP）符合 ESSA 强证据的随机分配门槛。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 界分随机对照试验作为证据质量保障工具的技术边界与风险权衡哲学，结合美国[[Reading First|阅读优先]]评估盲区与现代医学药品监管史，论证教育循证研究须配套整体长期的[[Side Effects|副作用]]监测机制（pp. 49–53, 56–58）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 界分 RCT 证据边界并结合药品监管倡导副作用监测（pp. 49–58），另指出东亚系统级副作用尚无大规模 RCT 验证，须结合历史与宏观证据审视（pp. 93, 97, 101）。

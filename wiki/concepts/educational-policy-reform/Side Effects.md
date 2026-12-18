@@ -161,6 +161,9 @@ updated: 2026-12-19
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]]
 > **系统层面的双生代价与亚洲方案的机制同源性** 赵勇将副作用分析从政策与课堂扩展至国家教育体系层面，指出东亚教育体系在 [[PISA]] 与 [[TIMSS]] 中持续领跑的六大要素（尊教文化、家长高投入、学生刻苦、集中标准化课程、[[High-Stakes Testing|高利害测验]]以及源于儒家等级观与[[Civil Service Examination|科举]]传统的[[Manufactured Scarcity|人为稀缺]]）构成了极具威力的亚洲方案。赞美者寻找的成功秘诀与批评者指认的弊端根源完全重合：同一套推高核心科目测验分数的制度组合，同步诱发了学科自信与学习兴趣丧失（呈现体系层面跨国负相关与体系内部个体正相关的鲜明反差）、身心健康与生活满意度受损（含高度近视、[[Academic Anxiety|学业焦虑]]、低[[Sense of School Belonging|学校归属感]]与自杀意念）、[[Talent Diversity|人才多样性]]萎缩以及[[Creativity|创造力]]受压四大系统副作用。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 85–103)]]
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
+> **教育结果间的生态关系与单维学业导向的三重副作用** 赵勇借用生态学种间关系框架（Odum, 1997），将学生视作多重预期素养交互共存的生态系统，把不同教育结果间的关系划分为竞争（争夺固定时间与资源的输赢关系）、捕食（一方增长以另一方衰减为前提的输赢关系）、偏利共生（单向受益而无损于另一方）与互利共生（双向增益的正向副作用）四类，其中两类必然诱发负面副作用。以[[John Hattie|约翰·哈蒂]]（John Hattie）的《[[Visible Learning|可见的学习]]》为靶点，即使暂不计统计方法争议，决策者与实践者普遍忽略其仅关注学业成绩的限定声明，把单维效应量榜单等同于完整教育体验。狭隘追逐学业成绩沿三重结构张力制造代价：一是以高均值与低标准差衡量有效性的同质化逻辑诱发[[Talent Suppression|人才压制]]与人才多样性流失；二是短期测验提分损害更难恢复的长期好奇心、创造力、学科兴趣、自信与社会情感适应；三是排他性强化认知应试侵蚀[[Noncognitive Skills|非认知技能]]。单凭学业效应量推广高分干预（如直接教学）或舍弃低分实践（如[[Student Control over Learning|学生学习控制权]]）均隐藏着严峻的结果间权衡风险。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 108–121)]]
+
 ---
 
 > [!concept-proposition] 命题二｜[[Evidence-Based Education|循证教育]]的良性治理依赖公共卫生类比下的副作用双重监测与实践者专业赋权
@@ -240,6 +243,9 @@ updated: 2026-12-19
 > | [[Unproductive Success]] | 概念 | 课堂教学在短期[[Task Structure\|良构任务]]中高效提分却伴随深层理解与迁移受损的典型副作用形态。 |
 > | [[Manufactured Scarcity]] | 概念 | 东亚教育体系通过机会人为稀缺驱动高强度应试并同步诱发系统副作用的深层机制。 |
 > | [[Talent Diversity]] | 概念 | 标准化同质化教育体系追求测验高分时最易遭受隐性损耗的群体潜能结构。 |
+| [[Talent Suppression]] | 概念 | 同质化提分干预通过恒定时间挤占、消除变异与文凭筛选压抑非规定学科潜能的典型副作用机制。 |
+| [[Noncognitive Skills]] | 概念 | 排他性追求标准化认知测验分数时易受侵蚀的自信、兴趣、自主性与社会情感素养集合。 |
+| [[Visible Learning]] | 概念 | 仅聚焦单一学业成绩维度却被广泛当作通用处方的典型案例，凸显忽略结果间副作用的风险。 |
 > | [[Goodhart's Law]] | 概念 | 指标一旦成为考核目标便丧失评价价值，揭示测试副作用的控制论根源。 |
 > | [[Teacher Professional Agency]] | 概念 | 实践者缓冲、审议并因地制宜化解自上而下政策副作用的核心能力载体。 |
 > | [[Institutional Distrust]] | 概念 | 催生无视教学副作用的机械达标考核与标准化管制的治理根源。 |
@@ -250,5 +256,5 @@ updated: 2026-12-19
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 在《教育变革杂志》系统奠定教育副作用的理论架构，结合直接教学、东亚 PISA 表现与 NCLB 案例剖析“什么有效可能同时有害”，提出 6 项治理行动准则。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Ch. 3]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 借 NCLB、[[Reading First|阅读优先]]、直接教学与东亚教育体系论证政策、课堂与系统层面的副作用机制（pp. 15–103）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Ch. 3]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 借 NCLB、[[Reading First|阅读优先]]、直接教学、东亚体系与可见的学习论证政策、课堂、系统与多维结果间的副作用（pp. 15–121）。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 系统综合 109 项研究，引入萨尔伯格公共卫生类比，论证循证教育治理必须尊重教师对教学副作用的审慎警惕并赋能专业裁量权。

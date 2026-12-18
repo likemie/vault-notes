@@ -256,7 +256,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 > [!claim] 核心定位
@@ -384,6 +384,7 @@ updated: 2026-12-18
 > - **主权国家法定行政转化中的中介垄断** 在国家教育改革从议程设置迈向官方行政立法或颁行阶段时，OECD 的[[Policy Brokerage\|政策中介]]工具与指标表现出极强的排他性垄断力。实证研究显示，在挪威能力课程改革中，尽管前期咨询吸纳了 464 篇多元[[Document|文献]]，但教育部最终颁布的官方行政法规中仅保留 22 篇参考文献，其中高达 20 篇被经合组织审查组垄断（涵盖[[Definition and Selection of Competencies\|能力界定与选择]]（Definition and Selection of Competencies，DeSeCo）项目框架及 OECD 挪威教育政策审查报告），印证了经合组织在主权国家行政决策出台阶段无与伦比的[[Discourse|话语]]权威。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]
 > - **跨国课程趋同与政治合法化背书** 尽管北欧国家（丹麦、芬兰、挪威）在推进基础教育改革时极力强调本国改革植根于独特的本土情境，但在核心课程设计上均全面吸纳经合组织 21 世纪技能与素养框架（如挪威[[Ludvigsen Commission|卢德维格森委员会]]赴巴黎总部实地考察并直接采纳其模型）；跨国比较证据主要被执政者用作宣示改革前沿性与科学化的政治背书，服从于政治合法化诉求。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 531, 542–544)]]
 > - **跨期纵向提质度量与系统改进研究催化（[[Argument_Barrenechea_2023_JEC|Barrenechea et al., 2023]]）** 经合组织主导的大型跨国测评（PISA）不仅重塑了横向空间排名，更确立了跨越时空的通用度量标尺，被比较学者定性为“全球教育定位系统”（Novoa & Yariv-Mashal, 2014）；它促使[[System-Wide Improvement|全系统改进]]研究进入“后大型国际评估时代”，使基于跨期增量数据捕捉长周期提质系统（如 2003–2018 年间爱沙尼亚、葡萄牙与波兰）并总结互锁驱动架构成为可能。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 3, 11)]]
+> - **东亚高分体系的非认知与福祉代价证据（OECD, 2011–2017）** 经合组织多轮报告亦揭示了高分背后的投入与心理代价：2011 年报告显示亚洲学生周均作业时长约为 OECD 均值两倍（13.7 小时对 7 小时），校外补习约为 2.5 倍（17 小时对 7.8 小时；OECD, 2011）；2013 与 2017 年报告则显示东亚学生数学担忧比例逾 70%、生活满意度低于 OECD 均值 7.31、学业焦虑指数均高于均值 0（新加坡 0.6 最高），且科学分数与科学自我效能在体系层面负相关（OECD, 2013, 2016, 2017；引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 88, 93–95, 97)]]）。
 
 ---
 
@@ -570,3 +571,4 @@ updated: 2026-12-18
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 结合 [[World Yearbook of Education|WYB]] 2006 与 2002 年哈萨克斯坦现场考察，揭示 OECD 通过指标与预期故事推进的[[Soft Power|软权力]]治理（pp. 444–447）。
 > - [[Argument_Bunnell_2019_Emerald_Ch04|Bunnell (2019, Ch. 4)]] — 指出 OECD 将 PISA 测评重心拓展至全球胜任力（2018）与创造性思维（2021）提升了国际课程的示范价值，进而催化发展中国家设立公立[[International Schools|国际学校]]（pp. 112–113）。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 将经合组织 PISA（含 2018 年全球胜任力框架）定性为系统级象征性[[Transnational Accreditation|准跨国认证]]，剖析国家如何借其为公立教育体系背书（pp. 595, 601–605）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 整合 OECD 2011–2017 多份报告中的作业补习时长、数学担忧、生活满意度与焦虑指数，剖析东亚高分背后的系统级副作用（pp. 88, 93–97）。

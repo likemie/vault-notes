@@ -256,7 +256,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -348,6 +348,7 @@ updated: 2026-12-18
 > - **国内[[Policy Borrowing|政策借用]]中的[[Externalization|策略性外在化]]与[[Multi-Level Governance|多层治理]]机制（[[Argument_Grek_2009_JEdPolicy|Grek, 2009]]; [[Argument_Niemann_Martens_2018_GSP|Niemann & Martens, 2018]]）** 参测国面对评估呈现出显著的体制反应[[Heterogeneity|异质性]]，普遍将跨国数据作为国内政策合法化的“外在化”资源。量化硬事实在重塑国内政治博弈中发挥了不对称支持作用：诉求与经合组织一致的经济部门与雇主协会获得客观化实证支撑，而抵制标准化问责的教师工会与地方利益群体因缺乏对等量化证据而弱化了辩驳筹码，使政策制定者得以绕过议会审议、平息党派分歧并打破宪制分权僵局。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 28–32, 34–35)]]; [[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, pp. 274–278)]]
 > - **测评盛誉的商业转译与[[Education Export|教育出口]]资本化（[[Argument_Kuortti_2025_JEdPolicy|Kuortti, 2025]]）** 突破了传统“政策指引 vs 政策背书”的二[[Meta-analysis|元分析]]框架，揭示主权国家政策精英利用 PISA 测评盛誉开辟出第三种治理功能——将国家在义务教育阶段积累的测评公信力作为[[Nation Branding|国家品牌]]与营销工具，通过后结构话语将跨国考察兴趣等同于全球商业需求，构建教育出口的商业理由；并在治理实践中完成跨学段错位挪用，以[[Gesamtschule|综合学校]]的 PISA 盛誉为由推动高等教育收取高额学费、解除公立机构设立营利子公司的法律限制，反向向国内公立系统施加创收压力。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 387–388)]]
 > - **时空度量标尺与绩效主义反思（[[Argument_Barrenechea_2023_JEC|Barrenechea et al., 2023]]）** PISA 确立了跨越国界与时空的通用度量标尺，促成[[System-Wide Improvement|全系统改进]]研究进入以识别提质加速度为特征的分析阶段，为捕捉跨时间取得显著增量的教育系统（如 2003–2018 年间爱沙尼亚、葡萄牙与波兰）提供了实证依据；但系统改进研究过度依赖大规模标准化测验作为评判基准，容易陷入绩效主义偏差，相对忽视教育可及性与全人发展等多元价值。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 3, 11)]]
+> - **东亚高分体系的非认知与心理福祉反向关联（PISA 2012/2015）** 2012 年 PISA 中，韩、台、新、越、沪及港地区逾 70% 学生担忧数学考差，西方多国（奥、美、德、丹、瑞、荷）比例低于 50%（OECD, 2013）。2015 年 PISA 福祉报告显示，东亚体系生活满意度均值低于 OECD 均值 7.31（中国 6.83、日本 6.80、澳门与台湾 6.59、香港 6.48、韩国 6.36；芬兰 7.89、荷兰 7.83、美国 7.36），学业焦虑指数均高于均值 0（新加坡 0.6、澳门与台湾 0.4、日本与香港 0.3、中国 0.2、韩国 0.1），学校归属感位居末列（OECD, 2017）；同时科学分数与科学自我效能、创业自信及意愿在体系层面呈负相关（OECD, 2016; Zhao, 2012a；引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 93–95, 97)]]）。
 
 > [!row-contrast] 全球典型教育系统在 PISA 中的表现特征、政策机制与治理经验
 > 
@@ -508,3 +509,4 @@ updated: 2026-12-18
 > - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 将 PISA 归入以教育效率测量为核心的“结果导向”比较教育理解形式，指出其抽空文化理解与学术复杂性，服务于新自由主义经济定义与特定世界秩序（pp. 332–333）。
 > - [[Argument_Bunnell_2019_Emerald_Ch04|Bunnell (2019, Ch. 4)]] — 指出 PISA 2018 纳入全球胜任力及 2021 年拟纳入创造性思维提升了国际课程的示范价值，催化发展中国家设立公立[[International Schools|国际学校]]以回应跨国测评竞争（pp. 112–113）。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 将 PISA 与 IB [[Transnational Accreditation|跨国认证]]对比，把 PISA（含 2018 年全球胜任力）定性为系统级象征性准跨国认证（pp. 595, 601–605）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 整合 PISA 2012/2015 数学担忧、生活满意度、学业焦虑与科学自我效能负相关数据，分析东亚高分的系统级代价（pp. 93–97）。

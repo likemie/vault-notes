@@ -3590,6 +3590,19 @@
     ]
   },
   {
+    "title": "Noncognitive Skills",
+    "type": "concept",
+    "path": "wiki/concepts/competency-and-assessment/Noncognitive Skills.md",
+    "aliases": [
+      "非认知技能",
+      "非认知特质",
+      "非认知结果",
+      "noncognitive outcomes",
+      "noncognitive qualities",
+      "non-cognitive skills"
+    ]
+  },
+  {
     "title": "Norm-Referenced Test",
     "type": "concept",
     "path": "wiki/concepts/competency-and-assessment/Norm-Referenced Test.md",
@@ -10322,6 +10335,16 @@
       "才能多样性",
       "diversity of human talents",
       "diversity of talents"
+    ]
+  },
+  {
+    "title": "Talent Suppression",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Talent Suppression.md",
+    "aliases": [
+      "人才压制",
+      "才能压制",
+      "天赋压制"
     ]
   },
   {
@@ -61705,6 +61728,11 @@
     "title": "Argument_Zhao_2018_TeachersCollegePress_Ch04",
     "type": "argument",
     "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+  },
+  {
+    "title": "Argument_Zhao_2018_TeachersCollegePress_Ch05",
+    "type": "argument",
+    "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
   },
   {
     "title": "Argument_Zheng_2023_ShanghaiSanlian",

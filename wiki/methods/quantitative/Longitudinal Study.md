@@ -125,7 +125,7 @@ updated: 2026-12-19
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 需要建立[[Causality|因果关系]]与个体层面行为动态分析（Ruspini, 2002, p. 71）；需要观察时间序列上的[[Emergence|涌现]]模式、识别典型发展轨迹并区分真实变化与偶然事件；需要结合数值与质性数据构建复杂行为模型，或通过控制先前成绩与学校分轨层级来检验双变量[[Meta-analysis|元分析]]可能掩盖的因果反转（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138–139]]）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13|(Cohen et al., 2011, Ch. 13, pp. 268–272)]]
+> - **适合使用** 需要建立[[Causality|因果关系]]与个体层面行为动态分析（Ruspini, 2002, p. 71）；需要观察时间序列上的[[Emergence|涌现]]模式、识别典型发展轨迹并区分真实变化与偶然事件；需要结合数值与质性数据构建复杂行为模型，或通过控制先前成绩与学校分轨层级来检验双变量[[Meta-analysis|元分析]]可能掩盖的因果反转（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138–139]]）；在评估教育体系级长期副作用（如应试体制对自信、兴趣与创造力的潜在损耗）时，横截面相关仅能提供初步证据，确立因果机制同样有赖于大规模纵向追踪（[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao, 2018, Ch. 4, pp. 95, 101]]）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13|(Cohen et al., 2011, Ch. 13, pp. 268–272)]]
 > - **谨慎使用** 时间框架与预算有限的项目（纵向研究耗时且昂贵）；[[Attrition|样本流失]]风险极高的流动或弱势群体；需要快速产出结论的政策评估。
 > - **不适合使用** 仅需总体单一时刻快照的描述性研究（[[Cross-sectional Study|横截面研究]]更合适）；无法维持多轮连续追踪或测量标准在时间上难以保持一致的情境。
 
@@ -155,3 +155,4 @@ updated: 2026-12-19
 > - [[Argument_Trautwein_2007_CEP|Trautwein and Lüdtke (2007)]] — 采用两波前瞻性面板追踪，分离[[Epistemological Beliefs|认识论信念]]发展中的自我选择与[[Disciplinary Socialization|学科社会化]]效应。
 > - [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|The Royal Society (2026, Ch. 1)]]；[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06|Ch. 6]] — 分别依托SET多轮监测与三轮趋势调查追踪科学实验频率及[[Public Engagement with Science|公众科学参与]]变化。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 以 Trautwein et al. (2009) 瑞士多层纵向研究对照 Cooper et al. (2006) [[Homework|家庭作业]]元分析，证实控制学校轨道与先前成绩可揭示双变量汇总掩盖的层级混淆与因果反转（pp. 138–139）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 明确东亚教育对自信、兴趣与创造力的潜在损耗尚未经大规模纵向研究证实因果，凸显纵向追踪对检验长期副作用的必要性（pp. 95, 101）。

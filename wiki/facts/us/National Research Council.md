@@ -80,13 +80,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-26
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
 
 > [!claim] 核心定位
-> 美国国家科学研究委员会（National Research Council, NRC）是[[National Academy of Sciences|美国国家科学院]]（National Academy of Sciences, NAS）、国家工程院（[[Swedish National Agency for Education|NAE]]）和国家医学院（NAM）三大学术院联合设立的主导常设运营中枢与国家最高科学咨询实体。该机构遵循[[United States Congress|美国国会]]法定特许状运作，以出具具有[[The Sublime|崇高]]学术公信力、超越两党政治偏见的独立同行评审[[Research Synthesis|证据综合]]报告著称；在教育政策领域，NRC 既在[[Common Core State Standards|共同核心州立标准]]（Common Core State Standards, CCSS）运动初期系统审查全美基于标准的问责制实证[[Document|文献]]并确立顶层科学合法性（[[Argument_McDonnell_2013_AmJE|McDonnell & Weatherford, 2013]]），又在 2012 年里程碑报告《公共政策中的科学[[Research Utilization|证据使用]]》中系统提炼出学者介入[[Output-Oriented Governance|循证治理]]面临的结构性两难。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 8–10)]]; [[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, p. 654)]]
+> 美国国家科学研究委员会（National Research Council, NRC）是[[National Academy of Sciences|美国国家科学院]]（National Academy of Sciences, NAS）、国家工程院（NAE）和国家医学院（NAM）三大学术院联合设立的主导常设运营中枢与国家最高科学咨询实体。该机构遵循[[United States Congress|美国国会]]法定特许状运作，以出具具有[[The Sublime|崇高]]学术公信力、超越两党政治偏见的独立同行评审[[Research Synthesis|证据综合]]报告著称；在教育政策领域，NRC 既在[[Common Core State Standards|共同核心州立标准]]（Common Core State Standards, CCSS）运动初期系统审查全美基于标准的问责制实证[[Document|文献]]并确立顶层科学合法性（[[Argument_McDonnell_2013_AmJE|McDonnell & Weatherford, 2013]]），又在 2012 年里程碑报告《公共政策中的科学[[Research Utilization|证据使用]]》中系统提炼出学者介入[[Output-Oriented Governance|循证治理]]面临的结构性两难。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 8–10)]]; [[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, p. 654)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 创立于 1916 年。由时任美国总统伍德罗·威尔逊（Woodrow Wilson）倡议成立，旨在将全美顶尖科学家与技术专家的智力资源组织化，为联邦政府及各州在重大公共危机与战略决策中提供独立、客观且经严格同行评审的科学咨询。
@@ -118,7 +118,7 @@ updated: 2026-12-18
 >   - **2002** 发布《教育中的科学研究》（*Scientific Research in Education*），界定教育科学研究的规范原则与多元方法标准；[[David Berliner|大卫·伯林纳]]（David C. Berliner）评述并支持该报告仿照自然科学设立权威学术辩论专家组、通过公开审议凝聚教育研究共识的建议。[[Argument_Berliner_2002_ER|(Berliner, 2002, pp. 18, 20)]]
 >   - **2007–2008** 应北卡罗来纳州前州长詹姆斯·B·亨特（James B. Hunt Jr.）请求，NRC 连续主办两次高规格全国证据研讨会，产出《教育领导力蓝图》（*Blueprint for Education Leadership*）与《K-12 教育通用标准：考量实证证据》（2008），为 [[Common Core State Standards|CCSS]] 运动提供了学术立论基石。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 8–10)]]
 >   - **2012** 出版标志性综合报告《公共政策中的科学证据使用》（*Using Science as Evidence in Public Policy*），系统剖析科学证据在政策过程中的政治化、象征性挪用与学者面临的伦理焦虑。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, p. 654)]]
-  - **2012** 发布《K-12 科学教育框架》（*A Framework for K–12 Science Education*），为[[Next Generation Science Standards|新一代科学教育标准]]（NGSS）设定三维框架基础，明确不将核心学科概念作为供学习者直接消费的解释，并将孤立[[Variable|变量]]以识别因果效应的心理学受控研究排除在证据基础之外。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022, p. 1160)]]
+>   - **2012** 发布《K-12 科学教育框架》（*A Framework for K–12 Science Education*），为[[Next Generation Science Standards|新一代科学教育标准]]（NGSS）设定三维框架基础，明确不将核心学科概念作为供学习者直接消费的解释，并将孤立[[Variable|变量]]以识别因果效应的心理学受控研究排除在证据基础之外。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022, p. 1160)]]
 
 ---
 
@@ -131,7 +131,7 @@ updated: 2026-12-18
 > [!pathways] 业务运行机制
 > - **议程设置与选题确立** 接受国会法定授权、联邦行政部门委托或基金会定向资助，确保课题切中重大国家战略需求与政策前沿。
 > - **实证证据精细梳理与转译** 在 [[Common Core State Standards|CCSS]] 研讨中，NRC 重点聚焦两大实证研究线索：一是[[Andrew Porter|安德鲁·波特]]（Andrew Porter）团队对全美 31 个州课程标准的精细微观比对，揭露各州大纲在[[Knowledge Extent|知识广度]]与深度上的巨大混乱；二是将各州及格标准映射到[[National Assessment of Educational Progress|全国教育进展评估]]（[[National Assessment of Educational Progress|NAEP]]）上的实证研究。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 10)]]
-> - **质量控制与透明度保障** 执行严格的利益申报公开、委员会构成平衡审查、独立同行评议以及审查意见强制答辩机制，确[[Recommendation-Based Graduate Admission System|保研]]究过程免受资助方意志干预。
+> - **质量控制与透明度保障** 执行严格的利益申报公开、委员会构成平衡审查、独立同行评议以及审查意见强制答辩机制，确保研究过程免受资助方意志干预。
 
 ---
 

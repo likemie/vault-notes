@@ -290,7 +290,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -1017,6 +1017,7 @@ updated: 2026-12-18
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 丹麦政策辩论，指出 Qvortrup 的系统论辩护与 Visible Learningplus 机械专营培训的落地现实明显脱节。
 > - [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] — [[Critical Realism|批判实在论]]三级聚合审计，揭示从 RCT 到元-元分析的逐层简化，批评 0.40 阈值忽视干预时长、年龄与课程广度。
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — [[Philosophical Analysis in Education|哲学分析]]，揭示形而上学认识论矛盾、评价理论压缩形成的[[Research Cage|研究牢笼]]、[[Radical Constructivism|激进建构主义]]双重瓦解与控制悖论。
+- [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 揭示政策界忽视可见学习仅限学业成绩的声明，借结果间生态隐喻剖析单维提分引发的[[Talent Suppression|人才压制]]与非认知副作用（pp. 105–121）。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — [[Phenomenology|现象学]]与教化批判，剖析 20% 可见性自反陷阱、世俗化神学监控、神经还原论与陶冶之镜，重申[[Participatory Sense-Making|参与式意义建构]]与教化的[[Ontology|本体论]]地位。
 > - [[Argument_Simpson_2019_ERE|Simpson (2019)]] — 以匈牙利语 *oktatás* 思想实验说明“反馈”与“元认知”高排位主要反映受控实验的测量清晰度，澄清其与真实影响力的[[Category Mistake|范畴错误]]。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 跨级均值审查，追踪 [[Education Endowment Foundation|EEF]] 与 VL 二阶/三阶平均如何掩盖异质性并挤压多元课程与民主教育讨论。
@@ -1034,7 +1035,7 @@ updated: 2026-12-18
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 欧洲多国实证比较，记录苏格兰与德国[[School Leadership|学校领导]]如何凭[[Practitioner Enquiry|实践者探究]]与教研协同对 VL 等流行标签去魅（pp. 13–14, 20–21）。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — [[Preregistration|预注册]]全量[[Metascience|元科学]]审计，以 19% [[PICO Framework|PICO]] 合规率与不足 1% 数据复现率证实其不可作为决策依据。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 基于 109 项研究[[Framework Synthesis|框架综合]]批评个体归因与工具问责，指出学校研究使用需转向信任、可持续结构与[[Third Voice|第三声音]]整合。
-> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 梳理日本 2019 年学会论战中[[Kazuo Mori|守一熊]]等学者对方法与数据准确性的质疑，以及[[Yong Zhao|赵勇]]（Zhao, 2018）关于挤占好奇心的[[Side Effects|副作用]]批判。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 梳理日本 2019 年学会论战中[[Kazuo Mori|守一熊]]等学者对方法与数据准确性的质疑，以及[[Yong Zhao|赵勇]]（[[Argument_Zhao_2018_TeachersCollegePress|Zhao, 2018]]）关于挤占好奇心的[[Side Effects|副作用]]批判。
 
 ---
 

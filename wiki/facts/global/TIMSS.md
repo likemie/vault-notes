@@ -92,7 +92,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -161,6 +161,7 @@ updated: 2026-12-18
 > - **微观治理指导效力不足** 定性跟踪研究表明，教育官员清醒认识到 TIMSS 仅具宏观参考价值；由于其依赖抽样、概括性强且解释空间过大，无法直接指导单体学校的教学微调与薄弱校干预，其实际治理价值显著低于覆盖全量学校的[[Vergleichsarbeiten|校际比较测试]]（VERA）与过程性[[School Inspection|学校督导]]。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, pp. 494–495)]]
 > - **作为学业自然成长基准的纵向实证功能** 德国实证教育研究者（Roppelt et al., 2013; Köller, 2012; [[Argument_Wecker_2016_ZfE|Wecker et al., 2016, p. 33]]）指出，TIMSS 与 PISA 的跨期纵向跟踪为评估教学干预成效提供了客观的常态成长标尺：在学校真实情境下，一学年的平均学业能力进展仅在 $0.20–0.40$ 个标准差之间（每学期约 $0.15–0.20$）。这一基准有力纠正了宏观[[Research Synthesis|证据综合]]中脱离现实将 $d = 0.40$ 设为不可逾越“基线”的偏误，确立了 $0.20–0.30$ [[Effect Size|效应量]]在数理与科学教育中的实质政策价值。
 > - **课程体制集权度与学业一致性比较（Cogan et al., 2001; [[Argument_Barrenechea_2023_JEC|Barrenechea et al., 2023]]）** 基于 TIMSS 对 54 个教育系统的课程轨迹比较证实，具备中央集权型课程体制且能够有效对齐各阶段课程流转的系统，往往能达成更高的学生学业一致性；国家依靠富有活力的制度中枢与统一教科书等中介工具规范学习轨迹，能显著降低系统内部的学业离散度。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 8)]]
+> - **系统内正相关与跨国负相关的自信悖论（TIMSS 1995/2003/2011）** 同一教育体系内部，TIMSS 成绩与学生数学自信、态度呈正相关；但在体系间横向比较中，2003 年数学平均分与数学自信（4 年级 *r* = −.59，8 年级 *r* = −.64）及愉悦感（4 年级 *r* = −.67，8 年级 *r* = −.76）均显著负相关（Loveless, 2006a）。2011 年成绩发布后，[[Singapore Ministry of Education|新加坡教育部]]与香港地区协调学者梁贯成均对高分伴随低自信、低兴趣表示担忧（Li, 2013; Singapore Ministry of Education, 2012；引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 93–96)]]）。
 
 > [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="fact-other-empirical-table-marker" aria-hidden="true"></span>
@@ -171,6 +172,7 @@ updated: 2026-12-18
 > | [[Argument_Dedering_2009_EERJ\|Dedering (2009, pp. 494–495)]] | 德国教育行政科层官员访谈 | 追踪定性访谈与政策分析 | 国际测评在各州教育治理中的功能认知 | 官员普遍认同 TIMSS 具备宏观定位功能，但明确指出其无法直接推导微观改进举措 | — | 确立[[International Large-Scale Assessments\|国际大规模评估]]主要发挥宏观方位导向而非微观教学指导功能 |
 > | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016, p. 33)]]（引述 Roppelt et al., 2013; Köller, 2012） | 德国大规模数理学业追踪与[[Meta-analysis\|元分析]]基准对比 | 宏观学业成长实证追踪与方法学审计 | 学期与学年常态能力成长幅度（$d$） | 证实学生全学年常态数理能力增长通常仅在 $0.20–0.40$ 个标准差（每学期 $0.15–0.20$） | 跨大规模评估稳定重现 | 击碎了哈蒂将 $d = 0.40$ 设定为排他性一学年成长基准的虚构神话，为客观评价教学法效应提供了现实依据 |
 > | [[Argument_Barrenechea_2023_JEC\|Barrenechea et al. (2023, p. 8)]]（引述 Cogan et al., 2001） | 54 个教育系统的数理课程轨迹 | 跨国课程比较与学业产出对齐分析 | 课程集权度、流转对齐度与学业一致性 | 证实具备中央集权型课程体制且各阶段[[Curriculum Alignment\|课程对齐]]良好的系统，学生学业一致性显著更高 | 54 系统跨国比较 | 揭示国家制度中枢依靠统一教材规范学习轨迹对保障学业均质性的制度价值 |
+> | [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao (2018, Ch. 4, p. 95)]]（引述 Loveless, 2006a） | TIMSS 2003 参测教育体系（4、8 年级） | 跨国体系层面相关分析 | 体系平均数学分与数学自信、愉悦感的相关系数 | 数学分与自信：4 年级 *r* = −.59，8 年级 *r* = −.64；数学分与愉悦感：4 年级 *r* = −.67，8 年级 *r* = −.76 | 显著负相关 | 横截面体系层面关联，反映制度比较效应，不等同于个体层面负相关 |
 
 > [!stat-cards]- 关键实证数据
 > - **4** （年）为固定周期的常态化全球测评跨度。
@@ -254,3 +256,4 @@ updated: 2026-12-18
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 记录 TIMSS 作为德国在 1960 年代后长期孤立政策下少数参与的国际测评之一，及其在[[Empirische Unterrichtsforschung|实证教学研究]]取代传统普通教学论过程中充当技术诊断工具的定位。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 援引 TIMSS 视频研究（Stigler et al., 1999）中日本课堂以[[Problem Solving|问题解决]]和多元解法展示为核心的高效模式，对照论证数学课堂深层教学的价值（p. 93）。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综合基于 TIMSS 与 PISA 跨国数据的多变量相关研究，指出学生主导探究活动频率与科学成绩之间呈现一致的负向关联（pp. 1161–1163）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 借助 TIMSS 1995/2003/2011 跨国负相关与新加坡、香港官方反思，论证东亚高分伴随学科自信与兴趣低落（pp. 93–96）。

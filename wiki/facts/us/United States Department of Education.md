@@ -78,23 +78,23 @@ updated: 2026-12-19
 
 ---
 
-> [!finding-cards] 核心职能与代表性产出
-> - **[[Gesamtschule|综合学校]]改革（CSR）与《[[Elementary and Secondary Education Act of 1965|ESEA]]》证据指南** 1999 年在 CSR 指南中将“经证实”界定为基于标准测验的实验-对照比较；2002 年 6 月更新草案收紧了“经证实”与“综合”界定，但评审提案的州官员仍保留广泛自由裁量权。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 15)]]
-> - **早期儿童随机评估招标与 75% [[Random Assignment|随机分配]]战略规划** 2002 年教育部下属 [[Office of Educational Research and Improvement|OERI]] 发布革新性招标书，邀请学前项目接受第三方采集数据的随机评估；同年《2002–2007 年战略规划》将教育界“靠意识形态与专业共识运转、易受风潮左右”同医学、农业和工业生产作对比，设定到 2004 年将 75% 因果研究的资助转为随机分配（2002 年当时不足 5%）。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–16)]]; [[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, p. 49)]]
-> - **[[Reading First|阅读优先]]项目与官方影响评估** 2002 至 2008 年间依托 [[No Child Left Behind Act 2001|NCLB]] 每年拨款约 10 亿美元推行阅读优先，覆盖逾 150 万名弱势学校儿童；期间因教材采购偏袒引发教育部督察长办公室（Office of Inspector General, OIG）调查与国会听证，2008 年发布的五年期 3,500 万美元官方影响评估证实五大阅读要素在课堂得到忠实落实，但对一至三年级阅读理解成绩无统计显著影响（Gamse, Jacob, et al., 2008）。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 43, 45–47, 58)]]
-> - **有效干预清算中心** 累计向有效干预清算中心（What Works [[Educational Evidence Clearinghouses|Clearinghouse]], WWC）投入逾 1 亿美元，支撑常设技术审查委员会与持续迭代的技术手册。[[Argument_Wadhwa_2024_RER|(Wadhwa et al., 2024)]]
-> - **[[U.S. Department of Education International Strategy|国际教育战略]]与先修课程专项资助** 2003 年与 2006 年分别拨款 117 万美元和每年 108 万美元（共三年），支持弱势社区对口初中改造及[[International Baccalaureate|国际文凭组织]]北美地区办公室（[[International Baccalaureate North America]]，IBNA）为 50 所 [[Title I of the Elementary and Secondary Education Act|Title I]] 公立校提供服务；2012 年 11 月颁布《[[U.S. Department of Education International Strategy|美国教育部国际战略]] 2012–2016》，2018 年修订并提出培养所有学生的[[Global Competence|全球和文化素养]]。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]
-> - **[[Every Student Succeeds Act|ESSA]] 证据指南** 2016 年发布关于全量证据体的非约束性指南。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024)]]
-> - **高等教育问责** 2006 年《[[Spellings Report|斯佩林斯报告]]》推动全美建立[[Voluntary System of Accountability|自愿问责体系]]。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023)]]
-
----
-
 > [!dev-timeline] 发展历程
 > - **1980** 联邦教育部开始运行。
 > - **1999–2002** 发布 CSR 证据指南并推进学前项目第三方随机评估招标，在《2002–2007 年战略规划》中将 2004 年因果研究随机分配占比目标定为 75%；同年组建 IES 并启动 WWC。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–16)]]; [[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003)]]
 > - **2006** 发布《斯佩林斯报告》。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023)]]
 > - **2012–2018** 颁布并修订《[[U.S. Department of Education International Strategy|美国教育部国际战略]]》，确立加强美国教育与推进国际优先地位双重目标，提出培养所有学生的全球和文化素养。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]
 > - **2016** 发布 ESSA [[Research Utilization|证据使用]]指南。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024)]]
+
+---
+
+> [!finding-cards] 核心职能与代表性产出
+> - **综合学校改革（CSR）与《[[Elementary and Secondary Education Act of 1965|ESEA]]》证据指南** 1999 年在 CSR 指南中将“经证实”界定为基于标准测验的实验-对照比较；2002 年 6 月更新草案收紧了“经证实”与“综合”界定，但评审提案的州官员仍保留广泛自由裁量权。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 15)]]
+> - **早期儿童随机评估招标与 75% [[Random Assignment|随机分配]]战略规划** 2002 年教育部下属 [[Office of Educational Research and Improvement|OERI]] 发布革新性招标书，邀请学前项目接受第三方采集数据的随机评估；同年《2002–2007 年战略规划》将教育界“靠意识形态与专业共识运转、易受风潮左右”同医学、农业和工业生产作对比，设定到 2004 年将 75% 因果研究的资助转为随机分配（2002 年当时不足 5%）。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–16)]]; [[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, p. 49)]]
+> - **[[Reading First|阅读优先]]项目与官方影响评估** 2002 至 2008 年间依托 [[No Child Left Behind Act 2001|NCLB]] 每年拨款约 10 亿美元推行阅读优先，覆盖逾 150 万名弱势学校儿童；期间因教材采购偏袒引发教育部督察长办公室（Office of Inspector General, OIG）调查与国会听证，2008 年发布的五年期 3,500 万美元官方影响评估证实五大阅读要素在课堂得到忠实落实，但对一至三年级阅读理解成绩无统计显著影响（Gamse, Jacob, et al., 2008）。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 43, 45–47, 58)]]
+> - **有效干预清算中心** 累计向有效干预清算中心（What Works [[Educational Evidence Clearinghouses|Clearinghouse]], WWC）投入逾 1 亿美元，支撑常设技术审查委员会与持续迭代的技术手册。[[Argument_Wadhwa_2024_RER|(Wadhwa et al., 2024)]]
+> - **[[U.S. Department of Education International Strategy|国际教育战略]]与先修课程专项资助** 2003 年与 2006 年分别拨款 117 万美元和每年 108 万美元（共三年），支持弱势社区对口初中改造及[[International Baccalaureate|国际文凭组织]]北美地区办公室（[[International Baccalaureate North America]]，IBNA）为 50 所 [[Title I of the Elementary and Secondary Education Act|Title I]] 公立校提供服务；2012 年 11 月颁布《[[U.S. Department of Education International Strategy|美国教育部国际战略]] 2012–2016》，2018 年修订并提出培养所有学生的[[Global Competence|全球和文化素养]]。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]
+> - **[[Every Student Succeeds Act|ESSA]] 证据指南** 2016 年发布关于全量证据体的非约束性指南。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024)]]
+> - **高等教育问责** 2006 年《[[Spellings Report|斯佩林斯报告]]》推动全美建立[[Voluntary System of Accountability|自愿问责体系]]。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023)]]
 
 ---
 

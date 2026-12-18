@@ -3757,6 +3757,72 @@
     {
       "sentence": "**上海三科夺冠与京沪苏浙续居前列** 中国大陆于 2009 年首次参加大规模国际教育评估，以最发达城市上海作为代表参测，在数学、阅读与科学全部三个领域均超越全球所有体系，并在 2012 年再次包揽三科第一；2015 年参测范围扩展至北京、上海、江苏、浙江四省市后，虽未蝉联榜首，数理表现依然突出。",
       "target": "wiki/concepts/higher-education/International Education.md"
+    },
+    {
+      "sentence": "东亚教育体系凭借国际数学和科学趋势研究（Trends in International Mathematics and Science Study, TIMSS）与国际学生评估项目（Program for International Student Assessment, PISA）连续二十余年的顶尖测验排名成为英美等西方国家争相效仿的对象，而东亚本土教育界却对西方的突然崇拜倍感震惊，并长期试图彻底改革同一体制、反向西方取经。",
+      "target": "wiki/methods/quantitative/Trend Study.md"
+    },
+    {
+      "sentence": "1995 年第三次国际数学和科学研习覆盖逾 40 个体系；2003 年更名为国际数学和科学趋势研究，延续至 2007、2011、2015 年",
+      "target": "wiki/methods/quantitative/Trend Study.md"
+    }
+  ],
+  "wiki/persons/us/Marc Tucker.md": [
+    {
+      "sentence": "**身份位置** 美国著名教育政策研究专家与智库领袖，美国国家教育与经济中心（National Center on Education and the Economy, NCEE）创始人兼荣休总裁与首席执行官。",
+      "target": "wiki/facts/us/National Center for Education Evaluation and Regional Assistance.md"
+    },
+    {
+      "sentence": "**1988** 创立非营利智库美国国家教育与经济中心（NCEE），长期担任主席兼总裁。",
+      "target": "wiki/facts/us/National Center for Education Evaluation and Regional Assistance.md"
+    },
+    {
+      "sentence": "**2020s** 退休并担任 NCEE 荣休主席，持续就教育系统设计与教师专业化发表演讲与咨询。",
+      "target": "wiki/facts/us/National Center for Education Evaluation and Regional Assistance.md"
+    }
+  ],
+  "wiki/persons/us/Steve Jobs.md": [
+    {
+      "sentence": "**1984年** 推出具有里程碑意义的 Macintosh 电脑，并发布由雷德利·斯科特（Ridley Scott）执导的经典《1984》超级碗电视广告，宣示 17 磅便携微机对集权老大哥与 IBM 垄断体制的颠覆。",
+      "target": "wiki/persons/us/James C. Scott.md"
+    }
+  ],
+  "wiki/facts/singapore/Singapore Ministry of Education.md": [
+    {
+      "sentence": "新加坡教育部（Ministry of Education, MOE）是主管新加坡全国教育政策制定、国家课程大纲研制、学校行政监管与教育经费统筹分配的政府内阁行政机关。",
+      "target": "wiki/facts/china/Ministry of Education of the People's Republic of China.md"
+    },
+    {
+      "sentence": "**2000** 引入学校卓越模型（SEM），构建基于全面质量管理的学校督导评估体系。",
+      "target": "wiki/methods/quantitative/Causal Modeling.md"
+    },
+    {
+      "sentence": "**新加坡教育目标（Desired Outcomes of Education, DOE）** 统领新加坡基础教育四大学段的整全素养指标体系，明确自信人、自主学习者、积极贡献者与热心公民四大特质。",
+      "target": "wiki/facts/us/Department of Energy.md"
+    },
+    {
+      "sentence": "**2005** 推行“少教多学”（TLLM）教改倡议，削减统一课程大纲并扩大学校探究教学留白。",
+      "target": "wiki/concepts/higher-education/Grandes Ecoles.md"
+    },
+    {
+      "sentence": "教育部在教学微观层面推动差异化探究与课程减负的核心方案。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    }
+  ],
+  "wiki/facts/us/National Research Council.md": [
+    {
+      "sentence": "美国国家科学研究委员会（National Research Council, NRC）是美国国家科学院（National Academy of Sciences, NAS）、国家工程院（NAE）和国家医学院（NAM）三大学术院联合设立的主导常设运营中枢与国家最高科学咨询实体。",
+      "target": "wiki/facts/sweden/Swedish National Agency for Education.md"
+    },
+    {
+      "sentence": "**质量控制与透明度保障** 执行严格的利益申报公开、委员会构成平衡审查、独立同行评议以及审查意见强制答辩机制，确保研究过程免受资助方意志干预。",
+      "target": "wiki/facts/china/Recommendation-Based Graduate Admission System.md"
+    }
+  ],
+  "wiki/facts/us/United States Department of Education.md": [
+    {
+      "sentence": "**综合学校改革（CSR）与《ESEA》证据指南** 1999 年在 CSR 指南中将“经证实”界定为基于标准测验的实验-对照比较；2002 年 6 月更新草案收紧了“经证实”与“综合”界定，但评审提案的州官员仍保留广泛自由裁量权。",
+      "target": "wiki/facts/germany/Gesamtschule.md"
     }
   ]
 }

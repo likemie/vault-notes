@@ -107,7 +107,7 @@ updated: 2026-12-19
 > - **1986–1993** 在[[IEA\|国际教育成就评价协会]]（[[IEA]]）担任数据分析主管，主导阅读素养调查（[[Research Literacy Scale for Teachers\|RLS]]）并参与第三次国际数学与科学研究（[[TIMSS]]）先期取样与统计规程设计。
 > - **1994–2001** 加入[[OECD\|经合组织]]（[[OECD]]），担任[[Performance Indicators\|教育指标]]与分析处副处长，推动[[International Indicators of Education Systems\|国际教育指标项目]]（[[International Indicators of Education Systems\|INES]]）制度化，并构思启动[[PISA\|国际学生评估项目]]（[[PISA]]）的跨文化素养测量框架。
 > - **2002–2012** 担任经合组织教育指标与分析处处长兼 PISA 项目特别顾问，主导 PISA 历次三年期全球放榜，将测评对象由成员国大幅扩展至非成员国及全球南方发展中经济体（[[PISA for Development]]）。
-> - **2012–至今** 升任经合组织教育与技能司司长兼秘书长教育政策特别顾问，全面掌舵经合组织教育旗舰矩阵；2014 年直接面对全球 83 位学者联合发起的公开抗议信并发表官方辩护。[[Argument_Grey_2018_CE\|(Grey & Morris, 2018, p. 123)]]; [[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 547)]]
+> - **2012–至今** 升任经合组织教育与技能司司长兼秘书长教育政策特别顾问，全面掌舵经合组织教育旗舰矩阵；2012 年在接受英国广播公司（British Broadcasting Corporation, BBC）采访谈及中国 PISA 表现时称中国教育体系正在赶超许多西方国家（Coughlan, 2012；引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, p. 84)]]）；2014 年直接面对全球 83 位学者联合发起的公开抗议信并发表官方辩护；2016 年在美国有线电视新闻网（Cable News Network, CNN）发表评论《亚洲学校能教给世界其他地区什么》（Schleicher, 2016），向美国受众推介中、新、韩、日等 2015 年 PISA 领先体系的经验（[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, p. 81)]]）。[[Argument_Grey_2018_CE|(Grey & Morris, 2018, p. 123)]]; [[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 547)]]
 
 ---
 
@@ -119,35 +119,34 @@ updated: 2026-12-19
 
 ---
 
-> [!person-thesis] 主张一｜国家教育质量不能由输入性课时决定，而必须通过跨国量化测评驱动输出导向治理
-> 施莱歇尔秉持“无测量即无改进”的实证治理哲学。他坚信在全球化[[Knowledge-Based Economy\|知识经济]]时代，国家教育[[Competitiveness|竞争力]]不再由输入性的课时、经费或[[Rote Learning\|死记硬背]]的教学大纲所决定，而取决于学生面对未知未来情境时外推与创新运用知识的实际能力。他主张国际组织应扮演超越主权狭隘视野的“[[Policy Brokerage\|政策中介]]镜鉴”，通过严格标定的跨国横向比较（Peer Referencing），向决策者提供无可辩驳的实证硬事实，驱动公共教育体制向结果导向的高效问责生态演进。(Schleicher, 2018)
+> [!person-thesis] 主张一｜国家教育质量应通过跨国量化测评驱动输出导向治理
+> 施莱歇尔秉持“无测量即无改进”的实证治理哲学。他认为在全球化[[Knowledge-Based Economy|知识经济]]时代，国家教育[[Competitiveness|竞争力]]取决于学生面对未知未来情境时外推与创新运用知识的实际能力，超过了输入性课时、经费或[[Rote Learning|死记硬背]]大纲的决定作用。他主张国际组织应扮演超越主权狭隘视野的“[[Policy Brokerage|政策中介]]镜鉴”，通过严格标定的跨国横向比较（Peer Referencing），向决策者提供可比实证数据，驱动公共教育体制向结果导向问责生态演进。(Schleicher, 2018)
 >
 > > [!thesis-quote] 《世界级：如何构建21世纪的学校体系》（2018）
-> > 过去教育由国家规定教什么与学什么；但在今天，全球经济奖励的是个体运用所学知识解决实际问题的实践能力，超越了单纯掌握静态知识事实的传统导向。大规模国际测评的核心价值不仅体现在激发竞争意识，更在于让政策制定者看到全球其他体系达到的高水准标杆，从而激发系统性改革意志，建立面向未来的世界级学校体系。(Schleicher, 2018)
+> > 过去教育由国家规定教什么与学什么；但在今天，全球经济奖励的是个体运用所学知识解决实际问题的实践能力，超越了单纯掌握静态知识事实的传统导向。大规模国际测评的核心价值体现在激发竞争意识之外，更让政策制定者看到全球其他体系达到的高水准标杆，从而激发系统性改革意志，建立面向未来的世界级学校体系。(Schleicher, 2018)
 > >
 > > *The world economy no longer pays you for what you know; Google knows everything. The world economy pays you for what you can do with what you know... PISA shows what is possible in education.*
 
 ---
 
-> [!influence-path] 影响路径
-> - **方法路径** 将复杂[[Matrix Sampling|矩阵抽样]]、[[Item Response Theory\|项目反应理论]]（IRT）与多重填补技术标准化运用于跨国大规模教育测评，确立了全球学生素养量化测量的技术[[Paradigm\|范式]]。
-> - **政策路径** 依托三年一度的 [[PISA]] 放榜在全球掀起“PISA 冲击（[[PISA Shock]]）”，促使德国、日本、挪威等主权国家重构国家[[21st Century Skills and Competencies Discourse|核心素养]]框架与输出导向治理逻辑；在德国后 PISA 论争中，施莱歇尔作为国际协调员直接介入体制辩论，明确指出德国教育成就差距根源于十岁过早分轨，力陈单纯提高技术标准无法解决结构性不平等，力主推行[[Gesamtschule|综合中学]]体制变革（[[Argument_Ertl_2006_ORE|Ertl, 2006, pp. 627–628]]）。
-> - **全球治理路径** 亲手缔造了[[OECD\|经合组织]]在全球教育治理中的“软法与硬事实帝国”，将原本不具有任何教育法定管辖权的经济组织，打造成超越联合国专门机构的全球首要教育[[Policy Brokerage\|政策中介]]枢纽。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 547)]]
-
-> [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 系统解构施莱歇尔与经合组织塑造的“新加坡作为亚洲成功样板”叙事，揭示 PISA 评估如何将高绩效归因于普适改革处方，同时遮蔽了东亚制度历史、高利害考试反拨与微观课堂实践的复杂真实。
-> - [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]] — 权威援引其[[Document|文献]]，揭示其作为 PISA 总设计师如何超越短期媒体轰动，将经合组织建构成规制全球公共政策的标准设定中枢。
-> - [[Argument_Grey_2018_CE\|Grey and Morris (2018)]] — 系统解构施莱歇尔在媒体发布会上使用的 147 张演示幻灯片，揭示其迎合传媒逻辑、推销[[Neoliberalism|新自由主义治理]]愿景的技术修辞。
-> - [[Argument_Zhao_2020_JEC\|Zhao (2020)]] — 批判其利用东方威权[[Examination-Oriented Education\|应试教育]]体系的“自我谴责”特质粉饰 PISA 排名，进而误导西方教育政策改革。
-> - [[Argument_Larsen_2019_EducSci\|Larsen (2019)]] — 批判施莱歇尔与经合组织在 2018 年哥本哈根会议提出的 21 世纪技能[[Discourse|话语]]，揭示其如何将教育简化为不可预测未来的适应性伺服工具，遮蔽了德意志教化传统的规范性自主追求。
-> - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 记录其作为国际 PISA 协调员直接介入德国学制论争，指出十岁早期分轨是导致不平等根源并主张综合中学体制改革。
+> [!citation-card] 施泰纳-哈姆西等论 [[PISA]] 总设计师与全球知识枢纽
+> 比较教育政策研究往往局限于议程设定阶段，强调国际参照（尤其是对[[OECD|经合组织]]知识产品及 PISA 衍生产品的参照）在唤醒问题意识、构建联盟与动员学校改革资金方面的积极作用。然而，大规模跨国测评的设计者所渴望施加的影响，绝不仅仅是在每隔几年发布成绩时制造公众舆论的欢呼或抗议。正如经合组织 PISA 总设计师施莱歇尔及其同事所指出：经合组织为数据与分析、经验交流、最佳实践共享以及公共政策建议和国际标准制定提供了一个独特的平台与知识枢纽。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 547)]]
+>
+> *In comparative education policy studies, there is a tendency to focus on agenda setting and point out the salutary effects of international references, such as references to OECD knowledge products (in particular PISA-related products), for creating problem awareness, coalition building, and mobilizing financial resources for school reform. However, the architects of [[International Large-Scale Assessments|ILSAs]] desire to exert a much bigger impact than merely creating public uproars or celebrations every few years when the results are released. According to Schleicher, the chief architect of OECD’s PISA, and his associates: [T]he organisation [OECD] provides a unique forum and knowledge hub for data and analysis, exchange of experiences, best-practice sharing, and advice on public policies and international standard-setting.*
 
 ---
 
-> [!citation-card] 施泰纳-哈姆西等论 [[PISA]] 总设计师与全球知识枢纽
-> 比较教育政策研究往往局限于议程设定阶段，强调国际参照（尤其是对[[OECD\|经合组织]]知识产品及 PISA 衍生产品的参照）在唤醒问题意识、构建联盟与动员学校改革资金方面的积极作用。然而，大规模跨国测评的设计者所渴望施加的影响，绝不仅仅是在每隔几年发布成绩时制造公众舆论的欢呼或抗议。正如经合组织 PISA 总设计师施莱歇尔及其同事所指出：经合组织为数据与分析、经验交流、最佳实践共享以及公共政策建议和国际标准制定提供了一个独特的平台与知识枢纽。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 547)]]
->
-> *In comparative education policy studies, there is a tendency to focus on agenda setting and point out the salutary effects of international references, such as references to OECD knowledge products (in particular PISA-related products), for creating problem awareness, coalition building, and mobilizing financial resources for school reform. However, the architects of [[International Large-Scale Assessments\|ILSAs]] desire to exert a much bigger impact than merely creating public uproars or celebrations every few years when the results are released. According to Schleicher, the chief architect of OECD’s PISA, and his associates: [T]he organisation [OECD] provides a unique forum and knowledge hub for data and analysis, exchange of experiences, best-practice sharing, and advice on public policies and international standard-setting.*
+> [!influence-path] 影响路径
+> - **方法路径** 将复杂[[Matrix Sampling|矩阵抽样]]、[[Item Response Theory|项目反应理论]]（IRT）与多重填补技术标准化运用于跨国大规模教育测评，确立了全球学生素养量化测量的技术[[Paradigm|范式]]。
+> - **政策路径** 依托三年一度的 [[PISA]] 放榜在全球掀起“PISA 冲击（[[PISA Shock]]）”，促使德国、日本、挪威等主权国家重构国家[[21st Century Skills and Competencies Discourse|核心素养]]框架与输出导向治理逻辑；在德国后 PISA 论争中，施莱歇尔作为国际协调员直接介入体制辩论，明确指出德国教育成就差距根源于十岁过早分轨，力陈单纯提高技术标准无法解决结构性不平等，力主推行[[Gesamtschule|综合中学]]体制变革（[[Argument_Ertl_2006_ORE|Ertl, 2006, pp. 627–628]]）。
+> - **跨国／跨领域传播** 借助主流国际媒体背书东亚高分体系，将 2012 年中国弱势学生测试表现评价为足以令任何西方国家羡慕（Coughlan, 2012），并于 2016 年在 CNN 撰文呼吁美国学习东亚学校经验（Schleicher, 2016），强化了跨国政策话语对东亚模式的推崇。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 81, 84)]]
+> - **全球治理路径** 将原本缺乏教育法定管辖权的经济组织[[OECD|经合组织]]，打造为超越联合国专门机构的全球首要教育[[Policy Brokerage|政策中介]]枢纽。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 547)]]
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 系统解构施莱歇尔与经合组织塑造的新加坡成功样板叙事，揭示 PISA 归因如何遮蔽东亚制度历史、高利害考试与课堂实践的复杂性。
+> - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 援引其[[Document|文献]]，揭示 PISA 总设计师如何将经合组织建构成规制全球公共政策的标准设定中枢。
+> - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 分析施莱歇尔与经合组织在 2018 年哥本哈根会议提出的 21 世纪技能[[Discourse|话语]]，揭示其如何将教育转向适应不可预测未来的工具取向。
+> - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 记录其作为国际 PISA 协调员介入德国学制论争，指出十岁早期分轨造成不平等并主张综合中学改革。
 
 ---
 
@@ -174,9 +173,8 @@ updated: 2026-12-19
 > > - **社会学学者（[[Argument_Grey_2018_CE\|Grey & Morris, 2018]]）** 揭示经合组织深度迎合[[Media Logic\|媒体逻辑]]与商业出版巨头利益，通过“命名与羞辱”制造制度恐慌，以此推介以绩效挂钩与私营介入为特征的标准化治理处方。
 
 > [!critique] 批评索引
-> - [[2014 Open Letter on PISA]] — 83 位全球顶尖学者联名抗议其推行的大规模测验引发短期应试修补并侵蚀[[Teacher Professional Agency\|教师专业自主权]]。
-> - [[Argument_Grey_2018_CE\|Grey and Morris (2018)]] — 揭露其在伦敦发布会运用极度迎合媒体传播的简报技术，将高度不确定的统计相关性包装为确定性的因果改革处方。
-> - [[Argument_Zhao_2020_JEC\|Zhao (2020)]] — 批评其将东亚高应试表现归因于学生自我谴责，掩盖了高利害测评对学生心理健康与[[Creativity\|创造力]]的深远负面损害。
+> - [[2014 Open Letter on PISA]] — 83 位全球顶尖学者联名抗议其推行的大规模测验引发短期应试修补并侵蚀[[Teacher Professional Agency|教师专业自主权]]。
+> - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 批评其将东亚高应试表现归因于学生自我谴责，掩盖了高利害测评对学生心理健康与[[Creativity|创造力]]的深远负面损害。
 
 > [!warning] 未解问题与边界
 > 纸笔与机考测评在测量非认知能力（如[[Social-Emotional Learning\|社会情感学习]]、同理心、道德判断与深层创造力）时面临难以克服的[[Construct Validity\|构念效度]]瓶颈；施莱歇尔推崇的数据驱动治理容易在基层诱发测评扭曲教学的[[Teaching to the Test|应试教学]][[Alienation|异化]]实践。
@@ -187,7 +185,7 @@ updated: 2026-12-19
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[PISA]] | 政策事实 / 工具 | 亲手设计并主导其实施二十余年，奠定全球大规模学生测评标准。 |
+> | [[PISA]] | 政策事实 / 工具 | 主持设计并主导其实施二十余年，确立全球大规模学生测评标准。 |
 > | [[OECD]] | 国际组织 | 推动该组织完成从经济智库向全球教育知识枢纽与[[Policy Brokerage\|政策中介]]的转型。 |
 > | [[Policy Brokerage]] | 概念 | 将政策中介在教育领域的运作制度化为集数据、报告与咨询于一体的知识平台。 |
 > | [[Soft Power by Hard Facts]] | 概念 | 践行以可比硬事实指标对主权国家实施非强制性软治理的核心代表人物。 |

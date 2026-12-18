@@ -1003,6 +1003,8 @@
     "Anderson & Schunn, 2000": "Anderson & Schunn, 2000",
     "Anderson & Shannon (1988)": "Anderson & Shannon, 1988",
     "Anderson & Shannon, 1988": "Anderson & Shannon, 1988",
+    "Anderson & Sosniak (1994)": "Anderson & Sosniak, 1994",
+    "Anderson & Sosniak, 1994": "Anderson & Sosniak, 1994",
     "Anderson & Spencer (2002)": "Anderson & Spencer, 2002",
     "Anderson & Spencer, 2002": "Anderson & Spencer, 2002",
     "Anderson (1958)": "Anderson, 1958",
@@ -1017,9 +1019,11 @@
     "Anderson (2006b)": "Anderson, 2006b",
     "Anderson (2011)": "Anderson, 2011",
     "Anderson (2012)": "Anderson, 2012",
+    "Anderson et al. (2001)": "Anderson et al., 2001",
     "Anderson et al. (2003)": "Anderson et al., 2003",
     "Anderson et al. (2016)": "Anderson et al., 2016",
     "Anderson et al. (2019)": "Anderson et al., 2019",
+    "Anderson et al., 2001": "Anderson et al., 2001",
     "Anderson et al., 2003": "Anderson et al., 2003",
     "Anderson et al., 2016": "Anderson et al., 2016",
     "Anderson et al., 2019": "Anderson et al., 2019",
@@ -1491,6 +1495,8 @@
     "Askew & Wiliam, 1995": "Askew & Wiliam, 1995",
     "Asmussen & Creswell (1995)": "Asmussen & Creswell, 1995",
     "Asmussen & Creswell, 1995": "Asmussen & Creswell, 1995",
+    "Aspen Institute (2012)": "Aspen Institute, 2012",
+    "Aspen Institute, 2012": "Aspen Institute, 2012",
     "Asrizal et al. (2023)": "Asrizal et al., 2023",
     "Asrizal et al., 2023": "Asrizal et al., 2023",
     "Association of Internet Researchers (2002)": "Association of Internet Researchers, 2002",
@@ -1894,6 +1900,7 @@
     "Baker (1996)": "Baker, 1996",
     "Baker (1998)": "Baker, 1998",
     "Baker (2000)": "Baker, 2000",
+    "Baker (2007)": "Baker, 2007",
     "Baker (2013)": "Baker, 2013",
     "Baker (2014)": "Baker, 2014",
     "Baker (2015)": "Baker, 2015",
@@ -1919,6 +1926,7 @@
     "Baker, 1996": "Baker, 1996",
     "Baker, 1998": "Baker, 1998",
     "Baker, 2000": "Baker, 2000",
+    "Baker, 2007": "Baker, 2007",
     "Baker, 2013": "Baker, 2013",
     "Baker, 2014": "Baker, 2014",
     "Baker, 2015": "Baker, 2015",
@@ -2635,9 +2643,11 @@
     "Beghetto & Kaufman (2010)": "Beghetto & Kaufman, 2010",
     "Beghetto & Kaufman, 2010": "Beghetto & Kaufman, 2010",
     "Beghetto (2013)": "Beghetto, 2013",
+    "Beghetto (2017)": "Beghetto, 2017",
     "Beghetto et al. (2016)": "Beghetto et al., 2016",
     "Beghetto et al., 2016": "Beghetto et al., 2016",
     "Beghetto, 2013": "Beghetto, 2013",
+    "Beghetto, 2017": "Beghetto, 2017",
     "Behar-Horenstein & Niu (2011)": "Behar-Horenstein & Niu, 2011",
     "Behar-Horenstein & Niu, 2011": "Behar-Horenstein & Niu, 2011",
     "Behavioural Insights Team (2011)": "Behavioural Insights Team, 2011",
@@ -3382,8 +3392,10 @@
     "Bloom (1984)": "Bloom, 1984",
     "Bloom (1987)": "Bloom, 1987",
     "Bloom (1989)": "Bloom, 1989",
+    "Bloom et al. (1956)": "Bloom et al., 1956",
     "Bloom et al. (2008)": "Bloom et al., 2008",
     "Bloom et al. (2020)": "Bloom et al., 2020",
+    "Bloom et al., 1956": "Bloom et al., 1956",
     "Bloom et al., 2008": "Bloom et al., 2008",
     "Bloom et al., 2020": "Bloom et al., 2020",
     "Bloom, 1956": "Bloom, 1956",
@@ -6021,6 +6033,8 @@
     "Clarke, 2017b": "Clarke, 2017b",
     "Clarke, 2020": "Clarke, 2020",
     "Clarke, 2022": "Clarke, 2022",
+    "Claro et al. (2016)": "Claro et al., 2016",
+    "Claro et al., 2016": "Claro et al., 2016",
     "Classen et al. (2007)": "Classen et al., 2007",
     "Classen et al., 2007": "Classen et al., 2007",
     "Claus H. Carstensen (2011)": "Claus H. Carstensen, 2011",
@@ -6596,6 +6610,8 @@
     "Costigan, 2016": "Costigan, 2016a",
     "Costigan, 2016a": "Costigan, 2016b",
     "Costigan, 2016b": "Costigan, 2016b",
+    "Cotter et al. (2016)": "Cotter et al., 2016",
+    "Cotter et al., 2016": "Cotter et al., 2016",
     "Cottrell et al. (2014)": "Cottrell et al., 2014",
     "Cottrell et al., 2014": "Cottrell et al., 2014",
     "Couch (2018)": "Couch, 2018",
@@ -7191,6 +7207,8 @@
     "Darnowski, 1968": "Darnowski, 1968",
     "Daro et al. (2011)": "Daro et al., 2011",
     "Daro et al., 2011": "Daro et al., 2011",
+    "Darren Evans (2012)": "Darren Evans, 2012",
+    "Darren Evans, 2012": "Darren Evans, 2012",
     "Dasen & Heron (1981)": "Dasen & Heron, 1981",
     "Dasen & Heron, 1981": "Dasen & Heron, 1981",
     "Dasen (1975)": "Dasen, 1975",
@@ -8266,6 +8284,8 @@
     "Duckworth & Duckworth, 2016": "Duckworth & Duckworth, 2016",
     "Duckworth & Seligman (2005)": "Duckworth & Seligman, 2005",
     "Duckworth & Seligman, 2005": "Duckworth & Seligman, 2005",
+    "Duckworth & Yeager (2015)": "Duckworth & Yeager, 2015",
+    "Duckworth & Yeager, 2015": "Duckworth & Yeager, 2015",
     "Duckworth et al. (2007)": "Duckworth et al., 2007",
     "Duckworth et al., 2007": "Duckworth et al., 2007",
     "Dudley & Burden (2019)": "Dudley & Burden, 2019",
@@ -8413,10 +8433,12 @@
     "Dweck (1986)": "Dweck, 1986",
     "Dweck (1999)": "Dweck, 1999",
     "Dweck (2002)": "Dweck, 2002",
+    "Dweck (2006)": "Dweck, 2006",
     "Dweck (2012)": "Dweck, 2012",
     "Dweck, 1986": "Dweck, 1986",
     "Dweck, 1999": "Dweck, 1999",
     "Dweck, 2002": "Dweck, 2002",
+    "Dweck, 2006": "Dweck, 2006",
     "Dweck, 2012": "Dweck, 2012",
     "Dwiggins (2015)": "Dwiggins, 2015",
     "Dwiggins, 2015": "Dwiggins, 2015",
@@ -9195,6 +9217,8 @@
     "Eugene Bardach & Robert Kagan, 1982": "Eugene Bardach & Robert Kagan, 1982",
     "Eugene Belisle (1944)": "Eugene Belisle, 1944",
     "Eugene Belisle, 1944": "Eugene Belisle, 1944",
+    "Eugene Odum (1997)": "Eugene Odum, 1997",
+    "Eugene Odum, 1997": "Eugene Odum, 1997",
     "Euler (2013)": "Euler, 2013",
     "Euler, 2013": "Euler, 2013",
     "European Commission (1993a)": "European Commission, 1993a",
@@ -9939,7 +9963,9 @@
     "Florida & Kenney (1992)": "Florida & Kenney, 1992",
     "Florida & Kenney, 1992": "Florida & Kenney, 1992",
     "Florida (2002)": "Florida, 2002",
+    "Florida (2012)": "Florida, 2012",
     "Florida, 2002": "Florida, 2002",
+    "Florida, 2012": "Florida, 2012",
     "Florio et al. (2018)": "Florio et al., 2018",
     "Florio et al., 2018": "Florio et al., 2018",
     "Flynn (2009)": "Flynn, 2009",
@@ -11385,6 +11411,8 @@
     "Goldston, 2000": "Goldston, 2000",
     "Goldthorpe (2007)": "Goldthorpe, 2007",
     "Goldthorpe, 2007": "Goldthorpe, 2007",
+    "Goleman (1995)": "Goleman, 1995",
+    "Goleman, 1995": "Goleman, 1995",
     "Golke (2009)": "Golke, 2009",
     "Golke, 2009": "Golke, 2009",
     "Gollwitzer & Sheeran (2006)": "Gollwitzer & Sheeran, 2006",
@@ -15127,8 +15155,10 @@
     "John Swales, 1990": "John Swales, 1990",
     "John W. Kingdon (1984)": "John W. Kingdon, 1984",
     "John W. Kingdon, 1984": "John W. Kingdon, 1984",
+    "John et al. (2008)": "John et al., 2008",
     "John et al. (2012)": "John et al., 2012",
     "John et al. (2013)": "John et al., 2013",
+    "John et al., 2008": "John et al., 2008",
     "John et al., 2012": "John et al., 2012",
     "John et al., 2013": "John et al., 2013",
     "John, 2015": "John, 2015",
@@ -16846,8 +16876,10 @@
     "Krasner, 1984": "Krasner, 1984",
     "Krassel (2014)": "Krassel, 2014",
     "Krassel, 2014": "Krassel, 2014",
+    "Krathwohl (2002)": "Krathwohl, 2002",
     "Krathwohl et al. (1964)": "Krathwohl et al., 1964",
     "Krathwohl et al., 1964": "Krathwohl et al., 1964",
+    "Krathwohl, 2002": "Krathwohl, 2002",
     "Kratochwill & Levin (2014)": "Kratochwill & Levin, 2014",
     "Kratochwill & Levin, 2014": "Kratochwill & Levin, 2014",
     "Kratochwill et al. (2010)": "Kratochwill et al., 2010",
@@ -20810,6 +20842,8 @@
     "Mischel et al. (1989)": "Mischel et al., 1989",
     "Mischel et al., 1989": "Mischel et al., 1989",
     "Mischel, 1968": "Mischel, 1968",
+    "Mishkind (2014)": "Mishkind, 2014",
+    "Mishkind, 2014": "Mishkind, 2014",
     "Mishler (1990)": "Mishler, 1990",
     "Mishler (1991)": "Mishler, 1991",
     "Mishler, 1990": "Mishler, 1990",
@@ -21769,6 +21803,8 @@
     "Nehamas, 1985": "Nehamas, 1985",
     "Neier (1979)": "Neier, 1979",
     "Neier, 1979": "Neier, 1979",
+    "Neil Brown (2013)": "Neil Brown, 2013",
+    "Neil Brown, 2013": "Neil Brown, 2013",
     "Neil Chamberlain (1969)": "Neil Chamberlain, 1969",
     "Neil Chamberlain, 1969": "Neil Chamberlain, 1969",
     "Neil Smelser (1976)": "Neil Smelser, 1976",
@@ -22532,6 +22568,8 @@
     "Odabas & Kahramanoglu, 2023": "Odabas & Kahramanoglu, 2023",
     "Odo (2021)": "Odo, 2021",
     "Odo, 2021": "Odo, 2021",
+    "Odum (1997)": "Odum, 1997",
+    "Odum, 1997": "Odum, 1997",
     "Odumosu & Vinsel (2013)": "Odumosu & Vinsel, 2013",
     "Odumosu & Vinsel, 2013": "Odumosu & Vinsel, 2013",
     "Oelkers (1991)": "Oelkers, 1991",
@@ -23181,7 +23219,9 @@
     "Partanen (2019)": "Partanen, 2019",
     "Partanen, 2015": "Partanen, 2015",
     "Partanen, 2019": "Partanen, 2019",
+    "Partnership for 21st Century Skills (2007)": "Partnership for 21st Century Skills, 2007",
     "Partnership for 21st Century Skills (2009)": "Partnership for 21st Century Skills, 2009",
+    "Partnership for 21st Century Skills, 2007": "Partnership for 21st Century Skills, 2007",
     "Partnership for 21st Century Skills, 2009": "Partnership for 21st Century Skills, 2009",
     "Parviainen et al. (2017)": "Parviainen et al., 2017",
     "Parviainen et al., 2017": "Parviainen et al., 2017",
@@ -24235,6 +24275,8 @@
     "Preston (2007)": "Preston, 2007",
     "Preston, 1997": "Preston, 1997",
     "Preston, 2007": "Preston, 2007",
+    "Pretz & Kaufman (2015)": "Pretz & Kaufman, 2015",
+    "Pretz & Kaufman, 2015": "Pretz & Kaufman, 2015",
     "Prevoo et al. (2016)": "Prevoo et al., 2016",
     "Prevoo et al., 2016": "Prevoo et al., 2016",
     "Prewett (2020)": "Prewett, 2020",
@@ -25298,6 +25340,8 @@
     "Robert F. Arnove, 2009": "Robert F. Arnove, 2009",
     "Robert F. Eberle (1971)": "Robert F. Eberle, 1971",
     "Robert F. Eberle, 1971": "Robert F. Eberle, 1971",
+    "Robert Gagné (1968)": "Robert Gagné, 1968",
+    "Robert Gagné, 1968": "Robert Gagné, 1968",
     "Robert Glaser (1963)": "Robert Glaser, 1963",
     "Robert Glaser, 1963": "Robert Glaser, 1963",
     "Robert H. Ennis & Eric Weir (1985)": "Robert H. Ennis & Eric Weir, 1985",
@@ -26027,7 +26071,9 @@
     "Rutter et al., 2017": "Rutter et al., 2017",
     "Rutter, 1979": "Rutter, 1979",
     "Ryan & Deci (2000)": "Ryan & Deci, 2000",
+    "Ryan & Deci (2017)": "Ryan & Deci, 2017",
     "Ryan & Deci, 2000": "Ryan & Deci, 2000",
+    "Ryan & Deci, 2017": "Ryan & Deci, 2017",
     "Ryan & Louie (2005)": "Ryan & Louie, 2005",
     "Ryan & Louie (2007)": "Ryan & Louie, 2007",
     "Ryan & Louie, 2005": "Ryan & Louie, 2005",
@@ -31973,8 +32019,10 @@
     "Wentling, 1973": "Wentling, 1973",
     "Wentworth et al. (2017)": "Wentworth et al., 2017",
     "Wentworth et al., 2017": "Wentworth et al., 2017",
+    "Wentzel (1991)": "Wentzel, 1991",
     "Wentzel et al. (2018)": "Wentzel et al., 2018",
     "Wentzel et al., 2018": "Wentzel et al., 2018",
+    "Wentzel, 1991": "Wentzel, 1991",
     "Wenz-Gross (2018)": "Wenz-Gross, 2018",
     "Wenz-Gross, 2018": "Wenz-Gross, 2018",
     "Werdiningsih et al. (2024)": "Werdiningsih et al., 2024",
@@ -33386,6 +33434,7 @@
     "Zhao & Wang, 2018": "Zhao & Wang, 2018",
     "Zhao (2003a)": "Zhao, 2003a",
     "Zhao (2003b)": "Zhao, 2003b",
+    "Zhao (2006)": "Zhao, 2006",
     "Zhao (2009)": "Zhao, 2009",
     "Zhao (2012a)": "Zhao, 2012a",
     "Zhao (2012b)": "Zhao, 2012b",
@@ -33408,6 +33457,7 @@
     "Zhao, 2003": "Zhao, 2003a",
     "Zhao, 2003a": "Zhao, 2003b",
     "Zhao, 2003b": "Zhao, 2003b",
+    "Zhao, 2006": "Zhao, 2006",
     "Zhao, 2009": "Zhao, 2009",
     "Zhao, 2012": "Zhao, 2012b",
     "Zhao, 2012a": "Zhao, 2012a",
@@ -42032,6 +42082,21 @@
       ],
       "title": ""
     },
+    "Anderson & Sosniak, 1994": {
+      "aliases": [
+        "Anderson & Sosniak, 1994",
+        "Anderson & Sosniak (1994)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Anderson & Sosniak, 1994"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
+    },
     "Anderson & Spencer, 2002": {
       "aliases": [
         "Anderson & Spencer, 2002",
@@ -42044,6 +42109,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Central Phenomenon.md"
+      ],
+      "title": ""
+    },
+    "Anderson et al., 2001": {
+      "aliases": [
+        "Anderson et al., 2001",
+        "Anderson et al. (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Anderson et al., 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
       ],
       "title": ""
     },
@@ -45682,6 +45762,21 @@
       ],
       "title": ""
     },
+    "Aspen Institute, 2012": {
+      "aliases": [
+        "Aspen Institute, 2012",
+        "Aspen Institute (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Aspen Institute, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
+    },
     "Asrizal et al., 2023": {
       "aliases": [
         "Asrizal et al., 2023",
@@ -48803,6 +48898,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "When Less May Be More  A 2-year Longitudinal Evaluation of a Volunteer Tutoring Program Requiring Minimal Training"
+    },
+    "Baker, 2007": {
+      "aliases": [
+        "Baker, 2007",
+        "Baker (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Baker, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/competency-and-assessment/Noncognitive Skills.md"
+      ],
+      "title": ""
     },
     "Baker, 2013": {
       "aliases": [
@@ -54219,6 +54330,21 @@
       ],
       "title": "Killing ideas softly? The promise and perils of creativity in the classroom"
     },
+    "Beghetto, 2017": {
+      "aliases": [
+        "Beghetto, 2017",
+        "Beghetto (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Beghetto, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
+    },
     "Behar-Horenstein & Niu, 2011": {
       "aliases": [
         "Behar-Horenstein & Niu, 2011",
@@ -56134,6 +56260,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md",
         "wiki/arguments/journal-articles/Kultura i Wychowanie/Argument_Sarbiewska_2019_KiW.md"
       ],
@@ -59783,6 +59910,21 @@
       ],
       "title": "Critical discourse analysis"
     },
+    "Bloom et al., 1956": {
+      "aliases": [
+        "Bloom et al., 1956",
+        "Bloom et al. (1956)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bloom et al., 1956"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
+    },
     "Bloom et al., 2008": {
       "aliases": [
         "Bloom et al., 2008",
@@ -60884,6 +61026,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/concepts/competency-and-assessment/Creativity.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
@@ -66163,6 +66306,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/higher-education/Economy of Experience.md",
         "wiki/concepts/higher-education/Employability.md"
@@ -66556,7 +66700,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/competency-and-assessment/Creativity.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/competency-and-assessment/Creativity.md",
+        "wiki/concepts/competency-and-assessment/Noncognitive Skills.md"
       ],
       "title": "The effect of noncognitive skills and personality traits on labour market outcomes"
     },
@@ -67463,6 +67609,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/concepts/competency-and-assessment/Creativity.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
@@ -76885,7 +77032,8 @@
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
         "wiki/concepts/comparative-education/Manufactured Scarcity.md",
         "wiki/concepts/competency-and-assessment/Test Cheating.md",
-        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/facts/china/Civil Service Examination.md"
       ],
       "title": "Shanghai: How a big city in a developing country leaped to the head of the class"
     },
@@ -79412,6 +79560,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "Examining the impact of a first grade whole number intervention by group size"
+    },
+    "Claro et al., 2016": {
+      "aliases": [
+        "Claro et al., 2016",
+        "Claro et al. (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Claro et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/competency-and-assessment/Noncognitive Skills.md"
+      ],
+      "title": ""
     },
     "Classen et al., 2007": {
       "aliases": [
@@ -83654,6 +83818,21 @@
       "seen_in": [],
       "title": "High-intensity interval training on cognitive and mental health in adolescents"
     },
+    "Cotter et al., 2016": {
+      "aliases": [
+        "Cotter et al., 2016",
+        "Cotter et al. (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cotter et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
+    },
     "Cottrell et al., 2014": {
       "aliases": [
         "Cottrell et al., 2014",
@@ -83711,7 +83890,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/persons/germany/Andreas Schleicher.md"
       ],
       "title": "China: The world’s cleverest country?"
     },
@@ -88085,6 +88265,21 @@
         "wiki/concepts/curriculum/College and Career Readiness.md",
         "wiki/concepts/curriculum/Epistemic Ascent.md",
         "wiki/concepts/curriculum/Learning Progression.md"
+      ],
+      "title": ""
+    },
+    "Darren Evans, 2012": {
+      "aliases": [
+        "Darren Evans, 2012",
+        "Darren Evans (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Darren Evans, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
       ],
       "title": ""
     },
@@ -96050,6 +96245,22 @@
       ],
       "title": ""
     },
+    "Duckworth & Yeager, 2015": {
+      "aliases": [
+        "Duckworth & Yeager, 2015",
+        "Duckworth & Yeager (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Duckworth & Yeager, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/competency-and-assessment/Noncognitive Skills.md"
+      ],
+      "title": ""
+    },
     "Duckworth et al., 2007": {
       "aliases": [
         "Duckworth et al., 2007",
@@ -96061,6 +96272,8 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/competency-and-assessment/Noncognitive Skills.md",
         "wiki/concepts/educational-psychology/Grit.md",
         "wiki/concepts/learning-science-cognitive-science/Self-control.md"
       ],
@@ -97097,7 +97310,9 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Frontiers in Psychology/Argument_Song_Choi_2026_FPSYG.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/arguments/journal-articles/Frontiers in Psychology/Argument_Song_Choi_2026_FPSYG.md",
+        "wiki/concepts/educational-policy-reform/Talent Suppression.md"
       ],
       "title": ""
     },
@@ -97114,6 +97329,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Cole_2015_AJE.md",
         "wiki/theories/curriculum/Explicit Critical Thinking Instruction.md"
+      ],
+      "title": ""
+    },
+    "Dweck, 2006": {
+      "aliases": [
+        "Dweck, 2006",
+        "Dweck (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dweck, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
       ],
       "title": ""
     },
@@ -102952,6 +103182,21 @@
       ],
       "title": ""
     },
+    "Eugene Odum, 1997": {
+      "aliases": [
+        "Eugene Odum, 1997",
+        "Eugene Odum (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Eugene Odum, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
+    },
     "Euler, 2013": {
       "aliases": [
         "Euler, 2013",
@@ -103558,6 +103803,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md"
       ],
       "title": "He’s not the Messiah. Interview with John Hattie"
@@ -108453,6 +108699,23 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
       ],
       "title": "The rise of the creative class … and how it’s transforming work, leisure, community & everyday life"
+    },
+    "Florida, 2012": {
+      "aliases": [
+        "Florida, 2012",
+        "Florida (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Florida, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/concepts/educational-policy-reform/Talent Suppression.md"
+      ],
+      "title": ""
     },
     "Florio et al., 2018": {
       "aliases": [
@@ -114215,7 +114478,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/concepts/educational-policy-reform/Talent Suppression.md",
         "wiki/concepts/learning-science-cognitive-science/Differentiated Instruction.md"
       ],
       "title": "Frames of mind: The theory of multiple intelligences"
@@ -119142,6 +119407,22 @@
       ],
       "title": ""
     },
+    "Goleman, 1995": {
+      "aliases": [
+        "Goleman, 1995",
+        "Goleman (1995)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Goleman, 1995"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/competency-and-assessment/Noncognitive Skills.md"
+      ],
+      "title": ""
+    },
     "Golke, 2009": {
       "aliases": [
         "Golke, 2009",
@@ -121068,7 +121349,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/facts/uk/PISA Response in England.md"
+        "wiki/facts/uk/PISA Response in England.md",
+        "wiki/persons/uk/Michael Gove.md"
       ],
       "title": "My revolution for culture in classroom: Why we must raise education standards so children can compete with rest of the world"
     },
@@ -130397,6 +130679,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/Kultura i Wychowanie/Argument_Sarbiewska_2019_KiW.md",
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2009_NZJES.md",
@@ -146929,6 +147212,22 @@
       ],
       "title": ""
     },
+    "John et al., 2008": {
+      "aliases": [
+        "John et al., 2008",
+        "John et al. (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "John et al., 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/educational-policy-reform/Talent Suppression.md"
+      ],
+      "title": ""
+    },
     "John et al., 2012": {
       "aliases": [
         "John et al., 2012",
@@ -150613,6 +150912,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/concepts/competency-and-assessment/Creativity.md",
         "wiki/concepts/competency-and-assessment/Problem Solving.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md",
@@ -153900,6 +154200,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/facts/us/Terman Life Cycle Study of Children with High Ability.md"
       ],
@@ -159521,6 +159822,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-psychology/Affective Outcomes.md"
+      ],
+      "title": ""
+    },
+    "Krathwohl, 2002": {
+      "aliases": [
+        "Krathwohl, 2002",
+        "Krathwohl (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Krathwohl, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
       ],
       "title": ""
     },
@@ -168202,8 +168518,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/concepts/competency-and-assessment/Creativity.md",
+        "wiki/concepts/competency-and-assessment/Noncognitive Skills.md",
         "wiki/concepts/instruction-pedagogy/Instructional Core.md"
       ],
       "title": "Mother-Child Joint Writing and Storybook Reading and their Effects on Kindergartners' Literacy  An Intervention Study"
@@ -169463,7 +169781,8 @@
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch06.md",
         "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/educational-psychology/Attitude Towards Content Domains.md",
-        "wiki/concepts/educational-psychology/Student Attitude.md"
+        "wiki/concepts/educational-psychology/Student Attitude.md",
+        "wiki/facts/global/TIMSS.md"
       ],
       "title": "Rural Students’ Experiences in a Chinese Elite University: Capital, Habitus and Practices"
     },
@@ -173432,7 +173751,8 @@
         "wiki/concepts/comparative-education/International Large-Scale Assessments.md",
         "wiki/concepts/competency-and-assessment/Self-Efficacy.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
-        "wiki/concepts/educational-psychology/Attitude Towards Content Domains.md"
+        "wiki/concepts/educational-psychology/Attitude Towards Content Domains.md",
+        "wiki/facts/global/TIMSS.md"
       ],
       "title": "How well are American students learning?"
     },
@@ -177754,6 +178074,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md"
       ],
       "title": ""
@@ -188579,6 +188900,21 @@
       ],
       "title": ""
     },
+    "Mishkind, 2014": {
+      "aliases": [
+        "Mishkind, 2014",
+        "Mishkind (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mishkind, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
+    },
     "Mishler, 1990": {
       "aliases": [
         "Mishler, 1990",
@@ -195604,6 +195940,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/facts/china/Civil Service Examination.md",
         "wiki/theories/political-economy-geopolitics/Human Capital Theory.md"
       ],
       "title": "Science and civilisation in China"
@@ -195699,6 +196036,21 @@
       "seen_in": [
         "wiki/facts/us/Skokie Free Speech Case.md",
         "wiki/persons/us/Aryeh Neier.md"
+      ],
+      "title": ""
+    },
+    "Neil Brown, 2013": {
+      "aliases": [
+        "Neil Brown, 2013",
+        "Neil Brown (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Neil Brown, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
       ],
       "title": ""
     },
@@ -200781,7 +201133,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
-        "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md"
+        "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
+        "wiki/facts/global/OECD.md"
       ],
       "title": "Lessons from PISA for the United States, Strong Performers and Successful Reformers in Education"
     },
@@ -200849,7 +201202,9 @@
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/concepts/comparative-education/Critique of PISA.md",
         "wiki/concepts/comparative-education/International Large-Scale Assessments.md",
-        "wiki/concepts/university-industry-collaboration/Social Innovation Ecosystem.md"
+        "wiki/concepts/university-industry-collaboration/Social Innovation Ecosystem.md",
+        "wiki/facts/global/OECD.md",
+        "wiki/facts/global/PISA.md"
       ],
       "title": "Regions and Innovation: Collaborating across Borders"
     },
@@ -200897,7 +201252,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
-        "wiki/concepts/competency-and-assessment/Self-Efficacy.md"
+        "wiki/concepts/competency-and-assessment/Self-Efficacy.md",
+        "wiki/facts/global/PISA.md"
       ],
       "title": "PISA 2015 results (Volume II): Policies and Practices for Successful Schools"
     },
@@ -200918,7 +201274,9 @@
         "wiki/concepts/comparative-education/Critique of PISA.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/concepts/educational-psychology/Student Well-being.md",
-        "wiki/concepts/instruction-pedagogy/Sense of School Belonging.md"
+        "wiki/concepts/instruction-pedagogy/Sense of School Belonging.md",
+        "wiki/facts/global/PISA.md",
+        "wiki/facts/singapore/Singapore Ministry of Education.md"
       ],
       "title": "PISA Results 2015 (Volume III): Students' Wellbeing"
     },
@@ -201441,6 +201799,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "Examining the influence of English songs on English L2 lexical learning: a quantitative meta-analytic review."
+    },
+    "Odum, 1997": {
+      "aliases": [
+        "Odum, 1997",
+        "Odum (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Odum, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/educational-policy-reform/Side Effects.md"
+      ],
+      "title": ""
     },
     "Odumosu & Vinsel, 2013": {
       "aliases": [
@@ -206200,6 +206574,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Longitudinal Outcomes of An Individualized And Intensive Reading Intervention For Third Grade Students"
+    },
+    "Partnership for 21st Century Skills, 2007": {
+      "aliases": [
+        "Partnership for 21st Century Skills, 2007",
+        "Partnership for 21st Century Skills (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Partnership for 21st Century Skills, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
     },
     "Partnership for 21st Century Skills, 2009": {
       "aliases": [
@@ -214076,6 +214465,21 @@
       ],
       "title": "Student-centered versus teacher-centered mathematics instruction: A meta-analysis"
     },
+    "Pretz & Kaufman, 2015": {
+      "aliases": [
+        "Pretz & Kaufman, 2015",
+        "Pretz & Kaufman (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pretz & Kaufman, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
+    },
     "Prevoo et al., 2016": {
       "aliases": [
         "Prevoo et al., 2016",
@@ -219081,7 +219485,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/concepts/educational-policy-reform/Talent Suppression.md"
       ],
       "title": "Multifaceted nature of intrinsic motivation: The theory of 16 basic desires"
     },
@@ -220623,7 +221029,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/concepts/educational-policy-reform/Talent Suppression.md"
       ],
       "title": "Nature via nurture: Genes, experience, and what makes us human"
     },
@@ -221947,6 +222355,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/SCAMPER.md"
+      ],
+      "title": ""
+    },
+    "Robert Gagné, 1968": {
+      "aliases": [
+        "Robert Gagné, 1968",
+        "Robert Gagné (1968)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robert Gagné, 1968"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
       ],
       "title": ""
     },
@@ -224706,8 +225129,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md",
-        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/concepts/educational-policy-reform/Talent Suppression.md"
       ],
       "title": "The end of average: How to succeed in a world that values sameness"
     },
@@ -227379,6 +227804,22 @@
       "seen_in": [
         "wiki/concepts/learning-science-cognitive-science/Differentiated Instruction.md",
         "wiki/theories/educational-psychology/Self-Determination Theory.md"
+      ],
+      "title": ""
+    },
+    "Ryan & Deci, 2017": {
+      "aliases": [
+        "Ryan & Deci, 2017",
+        "Ryan & Deci (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ryan & Deci, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/competency-and-assessment/Noncognitive Skills.md"
       ],
       "title": ""
     },
@@ -232739,7 +233180,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/persons/germany/Andreas Schleicher.md"
       ],
       "title": "Opinion: What Asian schools can teach the rest of us"
     },
@@ -240744,7 +241186,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/facts/global/TIMSS.md"
       ],
       "title": "International studies affirm Singapore students’ strengths in reading, mathematics & science"
     },
@@ -241236,6 +241679,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/concepts/educational-psychology/Student Attitude.md"
       ],
       "title": "PISA: Politics, fundamental problems and intriguing results"
@@ -248173,7 +248617,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/concepts/educational-policy-reform/Talent Suppression.md"
       ],
       "title": "The triarchic mind: A new theory of human intelligence"
     },
@@ -257085,7 +257531,9 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
+        "wiki/concepts/competency-and-assessment/Noncognitive Skills.md",
         "wiki/concepts/university-industry-collaboration/Competitiveness.md"
       ],
       "title": "Rankings of international achievement test performance and economic strength: Correlation or conjecture?"
@@ -267086,6 +267534,7 @@
       "isbn": "9780465002290",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
         "wiki/arguments/journal-articles/Current Issues in Language Planning/Argument_Chua_2011_CILP.md"
       ],
       "title": "The global achievement gap: Why even our best schools don’t teach the new survival skills our children—and what we can do about it"
@@ -267100,7 +267549,9 @@
         "Wagner, 2012"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
       "title": "Evaluation of an Intervention Program to Foster Self-Regulated Learning and Academic Achievement in Latin Instruction"
     },
     "Waiksnis, 2014": {
@@ -271070,6 +271521,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Do friendships afford academic benefits? A meta-analytic study"
+    },
+    "Wentzel, 1991": {
+      "aliases": [
+        "Wentzel, 1991",
+        "Wentzel (1991)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wentzel, 1991"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
     },
     "Wenz-Gross, 2018": {
       "aliases": [
@@ -279448,7 +279914,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/comparative-education/Manufactured Scarcity.md"
+        "wiki/concepts/comparative-education/Manufactured Scarcity.md",
+        "wiki/facts/china/Civil Service Examination.md"
       ],
       "title": "The rise of the meritocracy, 1870–2033: An essay on education and equality"
     },
@@ -281352,6 +281819,21 @@
       "seen_in": [],
       "title": "Recent Developments in Technology and Language Learning: A Literature Review and Meta-analysis"
     },
+    "Zhao, 2006": {
+      "aliases": [
+        "Zhao, 2006",
+        "Zhao (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Zhao, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+      ],
+      "title": ""
+    },
     "Zhao, 2009": {
       "aliases": [
         "Zhao, 2009",
@@ -281379,7 +281861,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/facts/global/PISA.md"
       ],
       "title": "Flunking innovation and creativity"
     },
@@ -281411,7 +281895,9 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md",
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/competency-and-assessment/Test Cheating.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/competency-and-assessment/Test Cheating.md",
+        "wiki/facts/china/Civil Service Examination.md"
       ],
       "title": "Who’s afraid of the big bad dragon: Why China has the best (and worst) education system in the world"
     },
@@ -281441,7 +281927,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/concepts/educational-policy-reform/Talent Suppression.md"
       ],
       "title": "Lessons that matter: What we should learn from Asian school systems"
     },
@@ -281457,6 +281946,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/concepts/competency-and-assessment/Noncognitive Skills.md",
         "wiki/concepts/educational-psychology/Attitude Towards Content Domains.md"
       ],
       "title": "Counting what counts: Reframing education outcomes"
