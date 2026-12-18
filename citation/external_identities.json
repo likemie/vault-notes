@@ -1099,7 +1099,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
       "title": "Research on Direct Instruction: 20 Years Beyond DISTAR"
     },
     "Adams & Farrell, 1967": {
@@ -4912,7 +4914,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
       ],
       "title": "Early warning! Why reading by the end of third grade matters"
     },
@@ -8726,7 +8729,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch02.md",
-        "wiki/facts/us/Food and Drug Administration.md"
+        "wiki/facts/us/Elixir Sulfanilamide Disaster.md",
+        "wiki/facts/us/Food and Drug Administration.md",
+        "wiki/facts/us/Food, Drug, and Cosmetic Act of 1938.md"
       ],
       "title": "Taste of raspberries, taste of death: The 1937 elixir sulfanilamide incident"
     },
@@ -11060,6 +11065,14 @@
       ],
       "title": ""
     },
+    "Becker & Gersten, 1982": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Becker & Park, 2011": {
       "datasets": [
         "metax:S0952"
@@ -12378,6 +12391,16 @@
       ],
       "title": "Greetings from advisory board members"
     },
+    "Bereiter & Kurland, 1981": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/facts/us/Follow-Through Study.md",
+        "wiki/persons/us/Siegfried Engelmann.md"
+      ],
+      "title": ""
+    },
     "Bereiter & Scardamalia, 2005": {
       "doi": "",
       "isbn": "",
@@ -12394,6 +12417,15 @@
         "wiki/concepts/learning-science-cognitive-science/Transfer Strategies.md"
       ],
       "title": "Knowledge Creation in Education"
+    },
+    "Bereiter, 1986": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/persons/us/Siegfried Engelmann.md"
+      ],
+      "title": ""
     },
     "Bereiter, 2002": {
       "doi": "",
@@ -15392,7 +15424,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-policy-reform/Side Effects.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/concepts/educational-policy-reform/Side Effects.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
       "title": ""
     },
@@ -17564,6 +17598,14 @@
       ],
       "title": ""
     },
+    "Brent & DiObilda, 1993": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Bresnahan & Greenstein, 1996": {
       "doi": "",
       "isbn": "",
@@ -19255,6 +19297,16 @@
         "wiki/concepts/sociology-of-education/Intersectional Stratification in Higher Education.md"
       ],
       "title": "Education and Stratification in Developing Countries: A Review of Theories and Research"
+    },
+    "Buchsbaum et al., 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/concepts/educational-policy-reform/Side Effects.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
+      ],
+      "title": ""
     },
     "Buchsbauma et al., 2011": {
       "doi": "",
@@ -22365,10 +22417,19 @@
       ],
       "title": ""
     },
+    "Carnine et al., 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Carnine, 2000": {
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/concepts/educational-philosophy/Disciplina and Doctrina.md",
         "wiki/concepts/educational-philosophy/Scientism.md",
         "wiki/concepts/instruction-pedagogy/Effective Teaching.md",
@@ -30359,6 +30420,14 @@
       ],
       "title": ""
     },
+    "Cummins, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Cunningham & Carlsen, 2014": {
       "doi": "",
       "isbn": "",
@@ -32543,11 +32612,15 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
+        "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/concepts/instruction-pedagogy/Control of Variables Strategy.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md",
         "wiki/concepts/instruction-pedagogy/Discovery Learning.md",
         "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Productive Failure.md",
+        "wiki/concepts/learning-science-cognitive-science/Unproductive Success.md",
         "wiki/persons/us/David Klahr.md"
       ],
       "title": ""
@@ -39100,6 +39173,16 @@
       "isbn": "",
       "seen_in": [],
       "title": "Fostering scientific reasoning in education – meta-analytic evidence from intervention studies"
+    },
+    "Engelmann, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/facts/us/Follow-Through Study.md",
+        "wiki/persons/us/Siegfried Engelmann.md"
+      ],
+      "title": ""
     },
     "Engeström & Sannino, 2010": {
       "doi": "10.1016/j.edurev.2009.12.002",
@@ -47928,6 +48011,14 @@
       "seen_in": [],
       "title": "Teaching expressive writing to students with learning disabilities: A meta-analysis"
     },
+    "Gersten & Keating, 1987": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Gersten et al., 2009": {
       "datasets": [
         "metax:S0908"
@@ -52913,6 +53004,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effect of drama based learning applied in Turkey on success of mathematics: A meta-analysis study"
+    },
+    "Gunn et al., 2000": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
     },
     "Gunn, 2000": {
       "datasets": [
@@ -60821,10 +60920,13 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
         "wiki/concepts/educational-philosophy/Hard-to-Do Science.md",
         "wiki/concepts/educational-policy-reform/Evaluation Research.md",
-        "wiki/concepts/research-methodology/Replication in Education Research.md"
+        "wiki/concepts/research-methodology/Replication in Education Research.md",
+        "wiki/facts/us/Follow-Through Study.md",
+        "wiki/persons/us/Siegfried Engelmann.md"
       ],
       "title": "No simple answer: Critique of follow through evaluation"
     },
@@ -64590,7 +64692,11 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch02.md",
-        "wiki/facts/us/Food and Drug Administration.md"
+        "wiki/facts/global/Thalidomide Tragedy.md",
+        "wiki/facts/us/Drug Amendments of 1962.md",
+        "wiki/facts/us/Elixir Sulfanilamide Disaster.md",
+        "wiki/facts/us/Food and Drug Administration.md",
+        "wiki/facts/us/Food, Drug, and Cosmetic Act of 1938.md"
       ],
       "title": "The story of the laws behind the labels"
     },
@@ -68294,7 +68400,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md",
+        "wiki/concepts/learning-science-cognitive-science/Productive Failure.md",
+        "wiki/concepts/learning-science-cognitive-science/Unproductive Success.md"
       ],
       "title": "Designing for productive failure"
     },
@@ -68325,14 +68435,25 @@
       ],
       "title": ""
     },
+    "Kapur, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
+      ],
+      "title": ""
+    },
     "Kapur, 2016": {
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2017_JEC.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
-        "wiki/concepts/learning-science-cognitive-science/Productive Failure.md"
+        "wiki/concepts/learning-science-cognitive-science/Productive Failure.md",
+        "wiki/concepts/learning-science-cognitive-science/Unproductive Success.md"
       ],
       "title": ""
     },
@@ -68772,6 +68893,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Smith_2026_SPE.md"
+      ],
+      "title": ""
+    },
+    "Kathy L. Watkins, 1995": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
       ],
       "title": ""
     },
@@ -69987,6 +70116,15 @@
       ],
       "title": ""
     },
+    "Kennedy, 1978": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/facts/us/Follow-Through Study.md"
+      ],
+      "title": ""
+    },
     "Kennedy, 1982b": {
       "doi": "",
       "isbn": "",
@@ -70254,6 +70392,15 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03.md"
+      ],
+      "title": ""
+    },
+    "Kern & Friedman, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/concepts/educational-policy-reform/Side Effects.md"
       ],
       "title": ""
     },
@@ -71854,6 +72001,7 @@
       "doi": "10.1111/j.0956-7976.2004.00737.x",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
@@ -71862,6 +72010,7 @@
         "wiki/concepts/instruction-pedagogy/Control of Variables Strategy.md",
         "wiki/concepts/instruction-pedagogy/Discovery Learning.md",
         "wiki/concepts/instruction-pedagogy/Lecturing.md",
+        "wiki/concepts/learning-science-cognitive-science/Unproductive Success.md",
         "wiki/persons/us/David Klahr.md"
       ],
       "title": "The equivalence of learning paths in early science instruction: Effects of direct instruction and discovery learning"
@@ -74878,6 +75027,14 @@
       "seen_in": [],
       "title": "A study of a reduced class size program, grades 1 & 2, 1999/2000"
     },
+    "Kurland, 1981": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Kurlantzick, 2007": {
       "doi": "",
       "isbn": "",
@@ -75368,6 +75525,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Methodological explanations for the modest effects of feedback from student ratings"
+    },
+    "L. A. Meyer, 1984": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
     },
     "LGE, 1970": {
       "doi": "",
@@ -80284,6 +80449,14 @@
       ],
       "title": "Meta-Analysen als Wegweiser? Zur Rezeption der Studie von Hattie in der Politik"
     },
+    "Linda Meyer, 1984": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Linda Zagzebski, 1996": {
       "doi": "",
       "isbn": "",
@@ -84924,6 +85097,14 @@
       ],
       "title": ""
     },
+    "Margaret Kern & Howard S. Friedman, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Margaret Mead, 1928": {
       "doi": "",
       "isbn": "",
@@ -85790,6 +85971,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch02.md",
+        "wiki/facts/us/Elixir Sulfanilamide Disaster.md",
         "wiki/facts/us/Food and Drug Administration.md"
       ],
       "title": "Elixir: The American tragedy of a deadly drug"
@@ -85976,6 +86158,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md"
+      ],
+      "title": ""
+    },
+    "Mary Kennedy, 1978": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/Follow-Through Study.md"
       ],
       "title": ""
     },
@@ -94875,6 +95065,14 @@
       ],
       "title": ""
     },
+    "National Institute for Direct Instruction, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "National Institute for Education Policy, 2019": {
       "doi": "",
       "isbn": "",
@@ -96368,6 +96566,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The association between neighborhoods and educational achievement,: A systematic review and meta-analysis."
+    },
+    "Nigam, 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
     },
     "Nightingale & Scott, 2007": {
       "doi": "",
@@ -102509,6 +102715,14 @@
       ],
       "title": "Teacher Dependent Discourse Patterns: Variations in Student Discourse Roles in an International Baccalaureate School: A Mathematics Focus"
     },
+    "Penelope L. Peterson, 1979": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Penfield et al., 2014": {
       "doi": "",
       "isbn": "",
@@ -103382,8 +103596,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2017_JEC.md",
-        "wiki/concepts/educational-policy-reform/Side Effects.md"
+        "wiki/concepts/educational-policy-reform/Side Effects.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
       "title": ""
     },
@@ -111538,6 +111754,14 @@
       ],
       "title": ""
     },
+    "Roehler & Duffy, 1982": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Rogde et al., 2019": {
       "datasets": [
         "metax:S1208"
@@ -112420,6 +112644,14 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md"
       ],
       "title": "Teaching functions"
+    },
+    "Rosenshine, 1978": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
     },
     "Rosenshine, 1979": {
       "doi": "",
@@ -115648,6 +115880,14 @@
       "seen_in": [],
       "title": "How well centrality measures capture student achievement in computer-supported collaborative learning?–A systematic review and meta-analysis."
     },
+    "Sara Tarver, 1998": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Sara W. Littell, 2000": {
       "doi": "",
       "isbn": "",
@@ -118105,6 +118345,24 @@
       ],
       "title": ""
     },
+    "Schweinhart & Weikart, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
+      ],
+      "title": ""
+    },
+    "Schweinhart et al., 1986": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
+      ],
+      "title": ""
+    },
     "Schweinhart et al., 2005": {
       "doi": "",
       "isbn": "",
@@ -118139,6 +118397,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Santos_Silova_2026_Discourse.md",
         "wiki/concepts/educational-policy-reform/Foundational Literacy and Numeracy.md"
+      ],
+      "title": ""
+    },
+    "Schwerdt & Wuppermann, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
       ],
       "title": ""
     },
@@ -120959,6 +121225,22 @@
       ],
       "title": ""
     },
+    "Siegfried Engelmann, 1996": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
+    "Siegfried Engelmann, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Siegler, 2008": {
       "datasets": [
         "eef-ey:early-numeracy-approaches"
@@ -122565,6 +122847,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/persons/us/Robert Slavin.md"
       ],
@@ -125336,6 +125619,15 @@
       "seen_in": [],
       "title": "A meta-analysis of adventure therapy program outcomes."
     },
+    "Stebbins, 1977": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/facts/us/Follow-Through Study.md"
+      ],
+      "title": ""
+    },
     "Stecher & Bohrnstedt, 2002": {
       "doi": "",
       "isbn": "",
@@ -126012,6 +126304,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch02.md",
+        "wiki/facts/global/Thalidomide Tragedy.md",
         "wiki/facts/us/Food and Drug Administration.md"
       ],
       "title": "Dark remedy: The impact of thalidomide and its revival as a vital medicine"
@@ -126067,6 +126360,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch02.md",
+        "wiki/concepts/instruction-pedagogy/Reading Wars.md",
         "wiki/concepts/instruction-pedagogy/Science of Reading.md",
         "wiki/facts/us/Reading First.md",
         "wiki/facts/us/Thomas B. Fordham Institute.md",
@@ -126539,6 +126833,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effectiveness of direct instruction curricula: A meta-analysis of a half century of research."
+    },
+    "Stockard, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
     },
     "Stoeger et al., 2019": {
       "doi": "",
@@ -128035,6 +128337,14 @@
       "seen_in": [],
       "title": "Social skills and learning disabilities: A meta-analysis of the literature"
     },
+    "Swanson & Sachse-Lee, 2000": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
+    },
     "Swanson et al., 1996": {
       "datasets": [
         "metax:S2062"
@@ -128722,6 +129032,14 @@
         "wiki/theories/instruction-pedagogy/Inquiry Cycle.md"
       ],
       "title": "Scaffolds for scientific discovery learning"
+    },
+    "T. Kim & Axelrod, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
+      ],
+      "title": ""
     },
     "TEP, 1992": {
       "doi": "",
@@ -129485,6 +129803,14 @@
       "seen_in": [
         "wiki/arguments/books/Creswell_2022_SAGE/Argument_Creswell_2022_SAGE.md",
         "wiki/concepts/academic-writing/Narrative Thought Types.md"
+      ],
+      "title": ""
+    },
+    "Tarver, 1998": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
       ],
       "title": ""
     },
@@ -136649,6 +136975,15 @@
       "seen_in": [],
       "title": "Examining the Effect of Explicit Instruction on Vocabulary Learning and on Receptive-Productive Gap  An Experimental Study"
     },
+    "Vinovskis, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/facts/us/Follow-Through Study.md"
+      ],
+      "title": ""
+    },
     "Violato & Russell, 2000": {
       "datasets": [
         "metax:S0582"
@@ -138735,6 +139070,15 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/sociology-of-education/Cooperative Competition.md"
+      ],
+      "title": ""
+    },
+    "Watkins, 1995": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md",
+        "wiki/facts/us/Follow-Through Study.md"
       ],
       "title": ""
     },
@@ -144066,7 +144410,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch02.md",
-        "wiki/concepts/instruction-pedagogy/Science of Reading.md"
+        "wiki/concepts/instruction-pedagogy/Science of Reading.md",
+        "wiki/persons/us/Joanne Yatvin.md"
       ],
       "title": "Minority view"
     },

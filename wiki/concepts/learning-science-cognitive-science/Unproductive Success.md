@@ -6,18 +6,32 @@ aliases:
   - unproductive successes
 summary: "学习科学与教学研究中的概念，指短期内最大化学生记忆任务或良构问题解题表现、却未能同步促成深层概念理解与长程情境迁移的教学干预结果，用以揭示课堂教学的即时成效与长期发展之间的张力。"
 type: concept
+domain: "learning-science-cognitive-science"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - learning-science
   - instructional-design
   - direct-instruction
   - theme/side-effects
-related_concepts: []
+related_concepts:
+  - "[[Direct Instruction]]"
+  - "[[Side Effects]]"
+  - "[[Productive Failure]]"
+  - "[[Discovery Learning]]"
+  - "[[Control of Variables Strategy]]"
+  - "[[Creativity]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Deanna Kuhn]]"
+  - "[[David Klahr]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
 confidence: medium
 status: active
 created: 2026-12-19
@@ -87,4 +101,4 @@ updated: 2026-12-19
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 援引 Kapur (2016)、Kapur and Bielaczyc (2012) 与 Dean and Kuhn (2007)，以非生产性成功统摄直接教学短期高分与深层理解、延迟迁移受损的课堂副作用（pp. 76–79）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 援引 Kapur (2016)、Kapur and Bielaczyc (2012) 与 Dean and Kuhn (2007)，以非生产性成功概括直接教学短期高分与深层理解、延迟迁移受损的课堂副作用（pp. 76–79）。

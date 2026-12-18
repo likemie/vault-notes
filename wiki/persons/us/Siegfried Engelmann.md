@@ -7,21 +7,32 @@ summary: "美国教育学者、直接教学（Direct Instruction）与 DISTAR �
 type: person
 cssclasses:
   - person-page
-nationality: United States
-born: ""
-died: ""
-lifespan: ""
+nationality: us
+person_region: "us"
+person_related_count: 6
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
+born: "1931"
+died: "2019"
+lifespan: "1931–2019"
 tags:
   - person/educator
   - region/us
   - theme/direct-instruction
-related_concepts: []
+related_concepts:
+  - "[[Direct Instruction]]"
+  - "[[Side Effects]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Carl Bereiter]]"
+related_facts:
+  - "[[Follow-Through Study]]"
+  - "[[Ford Foundation]]"
+related_arguments:
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
 confidence: medium
 status: active
 created: 2026-12-19
@@ -38,7 +49,7 @@ updated: 2026-12-19
 ---
 
 > [!timeline] 生平与职涯
-> - **1968** 与合作者推出的 DISTAR 模型作为 22 种教学模型之一进入美国联邦政府资助的[[Follow-Through Study|跟进计划]]（Project Follow Through）实验，面向处境不利儿童检验教学成效。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, p. 62)]]
+> - **1968** 与贝克尔等人共同推出的 DISTAR 模型作为 22 种教学模型之一进入美国联邦政府资助的[[Follow-Through Study|跟进计划]]（Project Follow Through）实验，面向处境不利儿童检验教学成效。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, p. 62)]]
 > - **1977** 跟进计划官方全国评估报告发布后，因联邦项目未宣布 DI 为唯一有效模式且在国家推广网络（National Diffusion Network）逾 200 所获批推广学校中仅 3 所为 DI 学校，恩格尔曼与团队向项目主任致信抗议并联系俄勒冈州参议员鲍勃·帕克伍德（Bob Packwood）介入。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 63–64)]]
 > - **1996** 与加里·亚当斯（Gary Adams）合著 *Research on Direct Instruction: 25 Years Beyond DISTAR*，系统梳理直接教学研究并试图反驳关于 DI 扼杀创造力、助长被动学习等八项质疑。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Adams & Engelmann, 1996; 引自 Zhao, 2018, p. 71)]]
 > - **2007** 出版专著回顾 DI 在跟进计划中的表现，指责美国联邦教育署（Office of Education）与[[Ford Foundation|福特基金会]]（Ford Foundation）存在压制 DI 推广的共谋。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007; 引自 Zhao, 2018, pp. 62–65)]]
@@ -60,7 +71,7 @@ updated: 2026-12-19
 > > *"For the first time in the history of compensatory education, DI showed that long-range, stable, replicable, and highly positive results were possible with at-risk children of different types and in different settings," wrote Engelmann (2007, p. 229), asserting that all instructional programs before DI were "a phantom" and their effectiveness "a function of fortuitous happenings, a measurement artifact, or a hoax" (p. 229).*
 
 > [!person-thesis] 主张二｜直接教学未能获得全国推广源于教育体制对儿童中心理念的固守与机构压制
-> 面对跟进计划官方评估未宣布 DI 为唯一赢家以及 1977 年贝克尔论文发表后学界反响寥寥的局面，恩格尔曼将 DI 未能进入全美课堂归咎于机构共谋与意识形态排斥。他指控负责管理跟进计划的联邦教育署在后续资助决策中拒绝承认 DI 的头名地位，并点名[[Ford Foundation|福特基金会]]因委托独立专家小组（House et al., 1978）重新审查并批评原始评估而充当共谋。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007, pp. 231, 252; 引自 Zhao, 2018, pp. 63–65)]]
+> 面对跟进计划官方评估未宣布 DI 为唯一赢家以及 1977 年贝克尔文章在《哈佛教育评论》发表后学界反响寥寥的局面，恩格尔曼将 DI 未能进入全美课堂归咎于机构共谋与意识形态排斥。他指控负责管理跟进计划的联邦教育署在后续资助决策中拒绝承认 DI 的头名地位，并点名[[Ford Foundation|福特基金会]]因委托独立专家小组（House et al., 1978）重新审查并批评原始评估而充当共谋。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007, pp. 231, 252; 引自 Zhao, 2018, pp. 63–65)]]
 >
 > > [!thesis-quote] 恩格尔曼 2007 年著作（p. 252）
 > > 恩格尔曼指控负责管理跟进计划的联邦教育署犯有“共谋散布谎言与智识诡辩”之罪，因为该机构拒绝承认 DI 是跟进计划发现的最有效模型，也未在后续拨款决策中按此标准加以推广。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007, p. 252; 引自 Zhao, 2018, p. 65)]]
@@ -70,7 +81,7 @@ updated: 2026-12-19
 ---
 
 > [!person-network] 关系网络
-> - **合作者** [[Carl Bereiter]] — 早期在伊利诺伊大学厄巴纳-香槟分校与恩格尔曼共同开发直接教学，此后在跟进计划数据重分析（Bereiter & Kurland, 1981）及回应高瞻学前追踪研究（Bereiter, 1986）中持续为 DI 辩护。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 68, 73)]]
+> - **共同研发者** [[Carl Bereiter]] — 早期在伊利诺伊大学厄巴纳-香槟分校与恩格尔曼共同开发直接教学，此后在跟进计划数据重分析（Bereiter & Kurland, 1981）及回应高瞻学前追踪研究（Bereiter, 1986）中持续为 DI 辩护。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 68, 73)]]
 
 ---
 

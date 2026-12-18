@@ -8,7 +8,7 @@ aliases:
 summary: "教育干预在达成预期教学或测验效果的同时伴随引发的非意图负面代价或长远损害；作为对“什么有效”单维评价逻辑的核心认识论与方法论反思，主张将副作用监测制度化为教育政策与循证干预的必备规程。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 47
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Phronesis]]"
   - "[[Alienation]]"
   - "[[School Choice]]"
+  - "[[Unproductive Success]]"
   - "[[Evidence-Based Education]]"
   - "[[Test Cheating]]"
   - "[[Operationalization]]"
@@ -71,6 +72,7 @@ related_arguments:
   - "[[Argument_Zhao_2017_JEC]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
 confidence: high
 status: active
@@ -137,6 +139,9 @@ updated: 2026-12-19
 
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018)]]
 > **教育副作用产生的四重常识机制** 赵勇进一步将教育干预产生负面副作用的根源归纳为四项基本机制：第一，时间恒定，投入某一学科或任务的时间必然挤占艺术、音乐等其他学习活动；第二，资源有限，将经费与精力集中于少数测验科目或统一标准会边缘化促进学生长期成长的活动；第三，教育目标之间可能存在内在冲突，追求整齐划一的劳动力与知识灌输往往损害好奇心、自信心与创造力；第四，同一干预对不同个体与情境的作用存在差异，犹如青霉素引发个体过敏，直接教学或[[School Choice|择校]]政策在惠及部分群体的同时可能损害另一部分学生。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 17–18)]]
+
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]
+> **有效性（effectiveness）与效应（effects）的概念区分及课堂副作用** 赵勇在剖析[[Direct Instruction|直接教学]]论争时区分了“有效性”与“效应”：前者衡量干预达成既定目标结果的程度，后者指干预实际产生的全部后果。教育界长期把两类概念混为一谈，导致支持者用基础技能的高有效性反驳对手对其他维度的担忧；然而在目标存在冲突的情境下，干预越有效，越可能强力诱发非预期负面效应。无论是特曼高能力儿童生命周期研究中早期阅读与长期教育成就、社会情绪适应的负相关（Kern & Friedman, 2009），还是直接教学在提升短期成绩的同时限制儿童探索假设、抑制好奇心与创造力并削弱延迟迁移的实证发现（Peterson, 1979; Bonawitz et al., 2011; Buchsbaum et al., 2011; Kapur, 2016; Dean & Kuhn, 2007），均表明课堂教学的即时成功可能演变为[[Unproductive Success|非生产性成功]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 60–61, 66, 74–79)]]
 
 ---
 
@@ -211,6 +216,7 @@ updated: 2026-12-19
 > |:-----|:-----|:-----|
 > | [[Evidence-Based Education]] | 概念 | 副作用是反思证据本位教育片面追求“有效性”崇拜的核心认识论透镜。 |
 > | [[Direct Instruction]] | 概念 | 在[[Standardized Tests\|标准化测验]]上高度有效但可能伴随抑制自发探究副作用的典型教学法。 |
+| [[Unproductive Success]] | 概念 | 课堂教学在短期良构任务中高效提分却伴随深层理解与迁移受损的典型副作用形态。 |
 > | [[Goodhart's Law]] | 概念 | 指标一旦成为考核目标便丧失评价价值，揭示测试副作用的控制论根源。 |
 > | [[Teacher Professional Agency]] | 概念 | 实践者缓冲、审议并因地制宜化解自上而下政策副作用的核心能力载体。 |
 > | [[Institutional Distrust]] | 概念 | 催生无视教学副作用的机械达标考核与标准化管制的治理根源。 |
@@ -221,5 +227,5 @@ updated: 2026-12-19
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 在《教育变革杂志》系统奠定教育副作用的理论架构，结合直接教学、东亚 PISA 表现与 NCLB 案例剖析“什么有效可能同时有害”，提出 6 项治理行动准则。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]] — 提出四项副作用机制并剖析 NCLB 多层损害，续以[[Reading First|阅读优先]]案例与医学制药史论证 RCT 须配合整体长期的副作用监测（pp. 15–58）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Ch. 3]] — 提出副作用机制，借 NCLB、[[Reading First|阅读优先]]、医学史与[[Direct Instruction|直接教学]]论证监测副作用及区分有效性与效应的必要（pp. 15–79）。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 系统综合 109 项研究，引入萨尔伯格公共卫生类比，论证循证教育治理必须尊重教师对教学副作用的审慎警惕并赋能专业裁量权。

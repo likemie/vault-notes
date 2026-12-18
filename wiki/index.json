@@ -14614,6 +14614,16 @@
     ]
   },
   {
+    "title": "Reading Wars",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Reading Wars.md",
+    "aliases": [
+      "阅读战争",
+      "阅读教学之争",
+      "Reading War"
+    ]
+  },
+  {
     "title": "Reciprocal Peer Questioning",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Reciprocal Peer Questioning.md",
@@ -16192,6 +16202,16 @@
       "无指导合作",
       "无中心合作",
       "自发性合作"
+    ]
+  },
+  {
+    "title": "Unproductive Success",
+    "type": "concept",
+    "path": "wiki/concepts/learning-science-cognitive-science/Unproductive Success.md",
+    "aliases": [
+      "非生产性成功",
+      "无益的成功",
+      "unproductive successes"
     ]
   },
   {
@@ -42613,6 +42633,16 @@
     ]
   },
   {
+    "title": "Joanne Yatvin",
+    "type": "person",
+    "path": "wiki/persons/us/Joanne Yatvin.md",
+    "aliases": [
+      "乔安妮·亚特温",
+      "亚特温",
+      "Yatvin, J."
+    ]
+  },
+  {
     "title": "Joel Samoff",
     "type": "person",
     "path": "wiki/persons/us/Joel Samoff.md",
@@ -43784,6 +43814,15 @@
       "Eddy, S.",
       "宣夏德",
       "谢伍德·埃迪"
+    ]
+  },
+  {
+    "title": "Siegfried Engelmann",
+    "type": "person",
+    "path": "wiki/persons/us/Siegfried Engelmann.md",
+    "aliases": [
+      "Engelmann, S.",
+      "齐格弗里德·恩格尔曼"
     ]
   },
   {
@@ -49289,6 +49328,17 @@
       "斯坦福监狱实验",
       "Stanford Prison Experiment (SPE)",
       "Zimbardo Prison Experiment"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Thalidomide Tragedy",
+    "type": "fact",
+    "path": "wiki/facts/global/Thalidomide Tragedy.md",
+    "aliases": [
+      "沙利度胺悲剧",
+      "沙利度胺灾难",
+      "反应停事件"
     ],
     "subtype": "event"
   },
@@ -56401,6 +56451,17 @@
     "subtype": "event"
   },
   {
+    "title": "Elixir Sulfanilamide Disaster",
+    "type": "fact",
+    "path": "wiki/facts/us/Elixir Sulfanilamide Disaster.md",
+    "aliases": [
+      "磺胺酏剂灾难",
+      "1937 年磺胺酏剂灾难",
+      "磺胺酏剂中毒案"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "First Look SoCal",
     "type": "fact",
     "path": "wiki/facts/us/First Look SoCal.md",
@@ -58516,6 +58577,17 @@
     "subtype": "policy"
   },
   {
+    "title": "Drug Amendments of 1962",
+    "type": "fact",
+    "path": "wiki/facts/us/Drug Amendments of 1962.md",
+    "aliases": [
+      "1962 年药品修正案",
+      "基福弗-哈里斯修正案",
+      "Kefauver-Harris Amendments"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Education for the Age of Science 1959",
     "type": "fact",
     "path": "wiki/facts/us/Education for the Age of Science 1959.md",
@@ -58595,6 +58667,17 @@
       "FASA",
       "FASA 1994",
       "Federal Acquisition Streamlining Act"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Food, Drug, and Cosmetic Act of 1938",
+    "type": "fact",
+    "path": "wiki/facts/us/Food, Drug, and Cosmetic Act of 1938.md",
+    "aliases": [
+      "1938 年食品、药品和化妆品法案",
+      "1938 年食品药品化妆品法案",
+      "FD&C Act of 1938"
     ],
     "subtype": "policy"
   },
@@ -61426,6 +61509,11 @@
     "title": "Argument_Zhao_2018_TeachersCollegePress_Ch02",
     "type": "argument",
     "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch02.md"
+  },
+  {
+    "title": "Argument_Zhao_2018_TeachersCollegePress_Ch03",
+    "type": "argument",
+    "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch03.md"
   },
   {
     "title": "Argument_Zheng_2023_ShanghaiSanlian",

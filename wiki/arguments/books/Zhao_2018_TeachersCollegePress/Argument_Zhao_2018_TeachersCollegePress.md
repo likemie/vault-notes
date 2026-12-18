@@ -10,7 +10,7 @@ title: "Argument_Zhao_2018_TeachersCollegePress"
 argument_key: "Argument_Zhao_2018_TeachersCollegePress"
 argument_display_title: "What Works May Hurt: Side Effects in Education"
 argument_kind: "book"
-argument_related_count: 13
+argument_related_count: 15
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ sources:
 related_concepts:
   - "[[Side Effects]]"
   - "[[Direct Instruction]]"
+  - "[[Unproductive Success]]"
   - "[[Creativity]]"
   - "[[Visible Learning]]"
   - "[[Academic Achievement]]"
@@ -46,9 +47,10 @@ related_facts:
 related_arguments:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
 status: draft
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ## 全书定位
@@ -74,7 +76,7 @@ updated: 2026-12-18
 > | 章节 | 阅读线索 | 本地文件 |
 > | [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|第 1 章 · When Risks Outweigh Benefits: The Effectiveness, Effects, and Side Effects of NCLB（pp.14–41，含导言）]] | 以《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》为例，比较政策预期收益与实施后出现的损害。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch01_NCLB.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch01_NCLB.txt) |
 > | [[Argument_Zhao_2018_TeachersCollegePress_Ch02\|第 2 章 · The Missed Lesson from Medical Research for Education: Why Randomized Controlled Trials (RCT) Couldn’t Cure Reading First（pp.42–58）]] | 以 [[Reading First]] 项目与现代医学药物监管史说明，为何用[[Randomised Controlled Trials\|随机对照试验]]检验目标成效之外还需要调查[[Side Effects\|副作用]]。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch02_ReadingFirst.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch02_ReadingFirst.txt) |
-> | 第 3 章 · Unproductive Successes and Productive Failures: [[Direct Instruction]] and Classroom Side Effects（pp.59–79，另附 p.228 尾注） | 以直接教学为例，区分课堂干预的目标成效及其可能伴随的副作用。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.txt) |
+> | [[Argument_Zhao_2018_TeachersCollegePress_Ch03\|第 3 章 · Unproductive Successes and Productive Failures: Direct Instruction and Classroom Side Effects（pp.59–79，另附 p.228 尾注）]] | 以[[Direct Instruction\|直接教学]]与跟进计划争议区分有效性与效应，结合追踪与认知实验说明课堂干预的[[Unproductive Success\|非生产性成功]]与创造力[[Side Effects\|副作用]]。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch03_DirectInstruction.txt) |
 > | 第 4 章 · At What Cost: Side Effects at the System Level in East Asia（pp.80–103） | 并列考察东亚教育体系的国际测验成绩与学生福祉、[[Creativity\|创造力]]方面的代价。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.txt) |
 > | 第 5 章 · The Rabbit Hole of [[Visible Learning]]: Invisible Side Effects Lurk Ahead（pp.104–121） | 用可见的学习说明，追求[[Academic Achievement\|学业成绩]]可能影响其他教育目标。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch05_VisibleLearning.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch05_VisibleLearning.txt) |
 > | 第 6 章 · From When Is It Effective to Who Gets Hurt: When Vouchers Don’t Work（pp.122–141） | 用[[School Vouchers\|教育券]]说明同一干预的效果和副作用可能因学生及其处境而异。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch06_SchoolVouchers.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch06_SchoolVouchers.txt) |

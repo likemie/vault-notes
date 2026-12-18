@@ -7,7 +7,7 @@ aliases:
 summary: "学习科学与教学设计中的前置探究时序模型，指在正式直接讲授前让学生先行尝试解决复杂的劣构问题，通过挫折激活先验图式并暴露认知盲区，为后续显性讲授创设最佳认知准备状态，进而促进深层概念理解与长效远迁移"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[Control of Variables Strategy]]"
   - "[[Learner Autonomy]]"
+  - "[[Unproductive Success]]"
   - "[[Task Complexity]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
@@ -67,10 +68,11 @@ related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Lazonder_2016_RER]]"
   - "[[Argument_Zhang_2022_EPR]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 ## 定义
@@ -294,6 +296,7 @@ updated: 2026-12-12
 > | [[Scaffolding]] | 概念 | 教师在探索后提供的显性统整以及探索中的自适应提示构成了核心教学支架。 |
 > | [[Epistemic Agency]] | 概念 | 允许学生试错并自主生成解法，极大地赋权了学生的认识能动性。 |
 > | [[Control of Variables Strategy]] | 概念 | 变量控制策略的长期保持实验是验证前置探索优于显性[[Rote Learning\|死记硬背]]的典型案例。 |
+| [[Unproductive Success]] | 概念 | 同一框架下与生产性失败相对的教学结果形态，指短期任务表现最大化却缺乏深层理解与长程迁移。 |
 > | [[Cognitive Load Theory]] | 理论 | 生产性失败对传统认知负荷理论提出了建设性挑战与时序修正。 |
 
 ---
@@ -302,3 +305,4 @@ updated: 2026-12-12
 > - [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] — 援引 Kapur（2016）、Schwartz and Bransford（1998）等研究，将生产性失败与未来学习准备视为探究与[[Direct Instruction\|直接教学]]的时序协同，并以延迟测试说明其长效优势。
 > - [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] — 援引 Kapur and Rummel (2012) 的表现与学习不对等机制，解释高具体性探究指导仅提升任务期即时产出而在事后[[Learning Outcomes|学习成果]]上与其他指导等效的[[Meta-analysis|元分析]]结果。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综述 Kapur (2008, 2010) 等“先探索后直接教学”研究并引述 Loibl et al. (2017) 元分析与 Ashman et al. (2020) [[Task Complexity|任务复杂度]]视角，指出前置探索仅在后续直接且明确解释解决方案、且任务复杂度较低时才有效，确认显性直接教学不可或缺（p. 1167）。
+- [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 援引 Kapur (2014, 2016) 与 Kapur and Bielaczyc (2012)，将生产性失败与[[Unproductive Success|非生产性成功]]对照，说明直接教学虽提升良构题初测表现却在深层理解上落后（pp. 76–77）。
