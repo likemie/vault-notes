@@ -149,7 +149,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 ---
@@ -321,6 +321,7 @@ updated: 2026-12-17
 > >
 > > - **实验方法学派** 坚守内部效度优先原则，强调因果关系不清的研究无法提供任何有效实践指导([[Argument_Hitchcock_2015_JBE|Hitchcock et al., 2015, p. 461]])。
 > > - **复杂系统学派** 批评社会系统具有[[Open-Mindedness|开放性]]与[[Emergence|涌现]]性（Emergence），过度隔离混杂可能脱离真实情境脉络([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al., 2011, Ch. 16, p. 319]])。
+> > - **系统层面副作用取证视角** 国家教育体系层面的长期副作用（如东亚应试体制对自信、身心福祉、人才多样性与创造力的损害）缺乏大规模随机对照实验或直接纵向研究确立严格因果；此类情形下学者转而整合跨国相关、历史比较与机制研究形成初步假说，同时明确区分体系内个体正相关与跨国系统负相关，保留因果待验限定。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 93–95, 97, 101)]]
 >
 > > [!axis] 平均处理效应（ATE） vs [[Heterogeneity|异质性]]因果效应（HTE）
 > > 争论宏观平均[[Effect Size|效应量]]是否会掩盖弱势群体中的差[[Alienation|异化]]因果反应（如高能力与低能力学生的完全相反表现）。
@@ -385,3 +386,4 @@ updated: 2026-12-17
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判循证教学试验隐含的经验主义因果观，指出单靠重复关联与效应量均值无法建立教育开放系统的因果机制（pp. 116–118, 122）。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 以双系统结构耦合与教育技术赤字反驳机械因果论指控，说明量化关联只能提供统计概率并须结合情境相对因果计划。
 > - [[Argument_Benner_2024_JECNUES|底特里希·本纳 (2024)]] — 区分特定社会条件影响与教育支持下的三重转变因果性（教育、教化与独立转换学习），批判单一经验关联评估难以捕捉社会工作职业内涵。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 明确东亚教育系统副作用尚缺乏大规模随机对照实验与长期纵向因果验证，展示结合跨国相关、历史比较与机制推论提出待验假说的边界（pp. 93–95, 97, 101）。

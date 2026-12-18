@@ -9,10 +9,10 @@ aliases:
 summary: "阿尔伯特·班杜拉提出的社会认知动机核心构念，指个体对自身在特定任务情境中组织并执行必要行动以达成特定目标的胜任信念；通过预期、努力持久度与目标设定调节学习与教学，并在支架式探究与认识论实践中作为亲历掌握经验塑造的学科胜任信念与科学知者身份认同关键成果。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 58
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 63
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/motivation
   - theme/self-belief
@@ -47,8 +47,10 @@ related_concepts:
   - "[[Epistemic Agency]]"
   - "[[Multiculturalism]]"
   - "[[Lifelong Learning]]"
+  - "[[Student Attitude]]"
   - "[[Differentiated Instruction]]"
   - "[[Learner Autonomy]]"
+  - "[[Side Effects]]"
   - "[[Learning Strategies]]"
   - "[[Classroom Management]]"
   - "[[Educational Science Communication]]"
@@ -72,9 +74,11 @@ related_methods:
 related_persons:
   - "[[Albert Bandura]]"
   - "[[Sotiria Grek]]"
+  - "[[Yong Zhao]]"
 related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
+  - "[[TIMSS]]"
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Bergeron_2015_TeachingTOK]]"
@@ -82,12 +86,13 @@ related_arguments:
   - "[[Argument_Besa_2024_UW]]"
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Kelly_Licona_2018_EpistemicPractices]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Hattie_2016_npjSL]]"
 confidence: high
 status: completed
 created: 2026-05-23
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 ---
@@ -188,6 +193,14 @@ updated: 2026-12-17
 
 ---
 
+> [!concept-proposition] 命题六｜高分应试体系在跨国系统层面伴生科学自我效能感与学业成绩负相关的悖论
+> **个体层面与系统层面的效能悖论** 阐明教育体系层面的等级排序与应试筛选如何令高分国家整体呈现出低自我效能感与低学科自信，与单个体系内部高分者更自信的日常预期形成反差。
+
+> [!claim] [[Yong Zhao|Zhao, Y.]]
+> **高分体系自我效能低迷的系统机制** 综合国际测评结果可见，同一教育体系内部成绩更高的学生往往更自信、[[Student Attitude|态度]]更积极（Loveless, 2006a），但跨国体系层面却出现相反走势：2015 年 [[PISA]] 跨国数据显示科学自我效能感与科学得分呈显著负相关（OECD, 2016），邻近指标上东亚体系在 [[TIMSS]] 数学自信与愉悦感以及 PISA 数学差成绩担忧中也持续处于全球低位（需要注意任务特定自我效能感与更宽泛的学科自信及焦虑存在概念边界）。导致这一悖论的机制至少有三条：渗透性等级思维与无休止排名使学生始终觉得不够好；聚焦考试削弱学科内在乐趣与价值感；单一分数标准使非应试特长缺乏认可渠道。由于缺乏大规模纵向实验验证，这些机制仍属有初步证据支撑的待验假说。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 93–95)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
@@ -196,6 +209,7 @@ updated: 2026-12-17
 > | **社会认知动机调控命题** | 自我效能感通过预期塑造、任务选择与努力坚持支配深度学习与抱负达成 | 学业动机激发、二语习得与[[Learner Autonomy\|自主学习]]能力培养 | [[Argument_Li_2012_Cambridge\|Li (2012)]]; Bandura (1997) |
 > | **科学探究与认识论动因命题** | 支架式探究与微观话语实践通过提供亲历掌握经验与知者身份，在自我效能感与认识论动因上展现出独特育人价值 | 科学探究教学法、多元文化包容课堂、非认知素养测评与科学身份建构 | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]; [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]] |
 > | **非认知指标制度化命题** | 大规模跨国测评将学生自我效能感与自主规制策略操作化为跨国可比的非认知胜任力指标 | 跨国教育治理、政策指标建构、[[Lifelong Learning\|终身学习]]倾向测评与知识经济人力资本评估 | Grek |
+> | **系统层面负相关悖论命题** | 应试与等级筛选体系在跨国系统层面可能伴生科学自我效能感与学业高分负相关的反常现象 | 东亚高绩效教育体系评估、跨国测评非认知[[Side Effects\|副作用]]分析 | [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao (2018, Ch. 4)]] |
 
 ---
 
@@ -311,4 +325,5 @@ updated: 2026-12-17
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 阐明经合组织（OECD）如何通过 PISA 将自我效能感制度化为跨国可比的非认知素养指标，将其作为衡量未来生活通用胜任力与自主规制学习能力的关键政策基准（p. 27）。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 将班杜拉的自我效能期望（Bandura, 1977）归入现代认知社会[[Behaviorism|行为主义]]条件化循环，反驳批评者对《[[Visible Learning|可见的学习]]》机械刺激—反应论的误读（p. 4）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在学习意志（The Will）维度下汇报自我效能感效应量居首（$d = 0.90$，5 项[[Meta-analysis|元分析]]、140 项研究），指出提升信心有助于降低焦虑并释放学业认知资源。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 揭示 PISA 2015 跨国科学自我效能感与科学得分负相关，并区分体系内正相关与跨国负相关，提出等级排序与应试筛选削弱效能信心的三条待验机制（pp. 93–95）。
 

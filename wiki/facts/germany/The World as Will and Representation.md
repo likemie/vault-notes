@@ -52,7 +52,7 @@ updated: 2026-12-19
 ---
 
 > [!indicators] 历史影响维度
-> - **现代文艺界的深远共鸣** 叔本华借该书对艺术家本人、其自我认知与艺术创作产生了艺术哲学史上罕见的深远影响，波及克里斯蒂安·弗里德里希·黑贝尔（Christian Friedrich Hebbel）、奥古斯特·斯特林堡（August Strindberg）、托马斯·哈代（Thomas Hardy）、埃米尔·左拉（Émile Zola）、马塞尔·普鲁斯特（Marcel Proust）、[[Thomas Mann|托马斯·曼]]（Thomas Mann）、萨缪尔·贝克特（Samuel Beckett）、豪尔赫·路易斯·博尔赫斯（Jorge Luis Borges）等文学家，画家欧仁·德拉克罗瓦（Eugène Delacroix），以及[[Richard Wagner|理查德·瓦格纳]]（Richard Wagner）、阿诺德·勋伯格（Arnold Schönberg）等作曲家。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 111)]]
+> - **现代文艺界的深远共鸣** 叔本华借该书对艺术家本人、其自我认知与艺术创作产生了艺术哲学史上罕见的深远影响，波及克里斯蒂安·弗里德里希·黑贝尔（Christian Friedrich Hebbel）、奥古斯特·斯特林堡（August Strindberg）、托马斯·哈代（Thomas Hardy）、埃米尔·左拉（Émile Zola）、马塞尔·普鲁斯特（Marcel Proust）、[[Thomas Mann|托马斯·曼]]（Thomas Mann）、萨缪尔·贝克特（Samuel Beckett）、豪尔赫·路易斯·博尔赫斯（Jorge Luis Borges）等文学家，画家欧仁·德拉克罗瓦（Eugène Delacroix），以及[[Richard Wagner|理查德·瓦格纳]]（Richard Wagner）、阿诺德·勋伯格（Arnold Schönberg）等作曲家。
 > - **学院哲学界的边缘处境与尼采承接** 在主流哲学美学史上，该书长期处于相对孤立的边缘位置；唯独[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）作为自成一格、另有抱负的独创评注者延续并改写了其思想脉络。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 111)]]
 > - **理论先于实践的罕见先声** 该书将个人审美体验置于艺术作品与客观现实之上，成为美学理论立场早于艺术实践潮流的罕见例证，其绘画主观化倾向直到 19 世纪下半叶的印象派艺术中才成为明确信条。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 126)]]
 
@@ -69,7 +69,7 @@ updated: 2026-12-19
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Arthur Schopenhauer]] | Person | 该书的创作者，以 1818 年首版为基础终生修订扩充其核心体系。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 111–112)]] |
+> | [[Arthur Schopenhauer]] | Person | 1818 年首版并终生修订扩充该书核心体系的德国哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 111–112)]] |
 > | [[Schopenhauer's Aesthetics]] | Theory | 该书第三编系统建构了叔本华美学的全部核心命题与艺术等级体系。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 112, 117–125)]] |
 > | [[Thing-in-Itself]] | Concept | 书中借身体体验打破康德禁令，将自在之物识别为盲目意志。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 113–115)]] |
 > | [[Aesthetic Contemplation]] | Concept | 书中将无意志静观界定为穿透摩耶之幕、直觉理念的核心审美机制。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 117–121)]] |

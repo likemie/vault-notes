@@ -135,7 +135,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-12-15
+updated: 2026-12-19
 ---
 
 > [!def] Lifelong Learning
@@ -308,6 +308,10 @@ updated: 2026-12-15
 > > 探讨终身学习在理念倡导与实际获得之间的结构性断裂。
 > > - **修辞盛宴与资源贫瘠的断层** 各国官方文件高调宣示终身学习愿景，但公共财政中用于成人非正规教育和校外科技场馆的经费屡遭削减。
 > > - **[[Science Capital|科学资本]]自选与阶层固化壁垒** 高端终身学习项目常被高[[Socioeconomic Status|社会经济地位]]人群垄断，欠发达地区与低技能群体因时间贫困与经济门槛面临实质性排斥。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch02|(The Royal Society, 2026, p. 48)]]
+>
+> > [!axis] 外在应试驱动的高分表现 vs 考后终身学习兴趣续航
+> > 探讨东亚应试体制能否在不保护内在学习兴趣的前提下支撑毕业后的终身学习。
+> > - **香港 [[TIMSS]] 协调人视角（[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao, 2018, p. 96]]）** 香港大学学者梁贯成援引本地报道指出，香港学生擅长考取高分，但缺乏学科兴趣令人担忧；在倡导终身学习的当下，若学生缺乏兴趣，一旦不再有考试便会停止学习（Li, 2013）。
 
 > [!warning|limits] 适用局限
 > 终身学习概念在运用于政策规划时，容易受到新自由主义工具主义的窄化，将劳动力市场动荡与技术折旧风险单向转嫁为个体受教者的自我投资责任，从而消解国家在公共教育与社会保障基础设施方面的兜底责任。[[Argument_Yan_2025_JCS|(Yan & Morris, 2025, p. 487)]]; [[Argument_Larsen_2019_EducSci|(Larsen, 2019, pp. 7–10)]]
@@ -355,3 +359,4 @@ updated: 2026-12-15
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 阐明经合组织（OECD）如何通过 PISA 测评将终身学习机制前置至 15 岁基础教育阶段，将学习动机与自我效能感等非认知自主规制倾向转化为跨国可比的政策指标，推动欧洲教育空间治理（pp. 26–27, 35）。
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合福柯权力-规训理论揭示欧盟如何通过“知识欧洲”与开放协调法将终身学习重塑为全景敞视式软法监控建筑（pp. 483, 492–493）。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 通过 2009 年北欧研讨会记忆工作与 WYB 2013 重读，揭示欧洲化终身学习政策对专业教育、职场尊严与女性学术劳动者的挤压（pp. 446–448）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 转述香港学者梁贯成警示，指出东亚学生擅长应试高分却缺乏兴趣，考试结束后恐脱离持续学习，构成终身学习隐患（p. 96）。

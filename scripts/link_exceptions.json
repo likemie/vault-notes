@@ -3748,5 +3748,15 @@
       "sentence": "**3 / >200** 经国家推广网络核准推广的逾 200 所学校中，直接教学学校仅占 3 所；NIFDI 2015 年有效性书目长达 102 页（每页约 12 条文献）。",
       "target": "wiki/facts/uk/Teaching Schools.md"
     }
+  ],
+  "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md": [
+    {
+      "sentence": "Meyer & Benavot, 2013; National Research Council, 1999; Nelson, 2002; OECD, 2011; Schleicher, 2013; Schmidt, 1999; Tucker, 2011, 2014；另见《新国际主义者》（*New Internationalist*）2017 年文章《致命吸引》（*Fatal attraction*，pp.",
+      "target": "wiki/concepts/comparative-education/Internationalism.md"
+    },
+    {
+      "sentence": "**上海三科夺冠与京沪苏浙续居前列** 中国大陆于 2009 年首次参加大规模国际教育评估，以最发达城市上海作为代表参测，在数学、阅读与科学全部三个领域均超越全球所有体系，并在 2012 年再次包揽三科第一；2015 年参测范围扩展至北京、上海、江苏、浙江四省市后，虽未蝉联榜首，数理表现依然突出。",
+      "target": "wiki/concepts/higher-education/International Education.md"
+    }
   ]
 }

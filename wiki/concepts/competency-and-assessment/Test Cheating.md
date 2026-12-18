@@ -67,6 +67,7 @@ updated: 2026-12-19
 > [!boundary]- 概念边界
 > - 不等于 [[Teaching to the Test]] — 应试教学通过聚焦考点与操练技巧在规则允许范围内追求提分；测验舞弊直接违背考务规范，涉及篡改答案或违规协助学生作答。
 > - 不等于 [[Discriminating Attention]] — 选择性关注通过调整资源分配或操控入学与升[[Grade Retention|留级]]资格改变参考群体构成；测验舞弊直接介入考试作答与评分结果本身。
+> - 区别于学生端文凭功利驱动的考试作弊 — 当教育体系以获取文凭而非实际学习为核心目标时，也会在学生层面诱发普遍的考试作弊现象（Cheng, 2011; Zhao, 2014）；该现象与教师和管理者端受问责制裁驱动的测验舞弊共享外在功利激励逻辑，但行动主体不同。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, p. 102)]]
 
 ---
 
@@ -148,5 +149,5 @@ updated: 2026-12-19
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 援引 Nichols and Berliner (2007) 与亚特兰大丑闻，将约 10% 自陈舞弊界定为 NCLB 侵蚀专业伦理的核心副作用（pp. 36–37）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 以 NCLB 约 10% 自陈舞弊说明问责重压侵蚀教师伦理（pp. 36–37），另指出东亚文凭功利导向同样助长学生端考试作弊（p. 102）。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 将 NCLB 诱发的标准化测验舞弊作为论证教育政策副作用不可忽视的典型实证案例（pp. 13–15）。

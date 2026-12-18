@@ -235,6 +235,7 @@ updated: 2026-12-19
 > >
 > > - **显性讲授优先派** 依据[[Cognitive Load Theory|认知负荷理论]]主张先显性讲授概念与程序内容以减轻[[Working Memory|工作记忆]]负荷（[[Argument_Zhang_2022_EPR|L. Zhang et al., 2022]]），并结合新加坡在 PISA 2012 复杂问题解决中的表现肯定以[[Direct Instruction|直接讲授]]为基础的[[Hybrid Pedagogy|混合教学模式]]（[[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]）。
 > > - **探索与先试后教派** 援引佩内洛普·彼得森（Penelope L. Peterson）对 200 余项研究的综述（Peterson, 1979）指出，直接教学虽在学业[[Achievement and Aptitude Tests|成就测验]]上略占优势，但开放式教学在创造力与问题解决等抽象思维测验上表现更优；[[Manu Kapur|马努·卡普尔]]（Manu Kapur）的数学准实验（Kapur, 2014; Kapur & Bielaczyc, 2012）显示，先受直接讲授的学生倾向仅产出所授标准解法、初期解决良构问题更成功，但最终在深层概念理解与多解法生成上落后于先尝试解复杂问题再听讲的[[Productive Failure|生产性失败]]组（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 74–78]]）。
+> > - **系统层面的良构与非结构化分化** 在东亚应试体制中，高度奖励标准答案与既定套路的训练使学生极其擅长边界清晰、有范例可循的良构问题，但在缺乏常规程序与公式的非结构化情境中面临较大困难，更难提出全新解法或自主发明新问题（[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao, 2018, p. 102]]）。
 
 > [!warning|limits] 适用局限
 > 纸笔[[Standardized Tests|标准化测验]]往往只能测查静态的陈述性推导，难以有效评估动态复杂问题解决（[[Creative Problem Solving|CPS]]）中的自适应调控能力与物理排障手艺；高阶表现性测验（如 [[Collegiate Learning Assessment|CLA+]] 任务）评分成本高昂，且易受被试作答动机波动影响。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 12–14)]]
@@ -280,4 +281,4 @@ updated: 2026-12-19
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室战略报告，强调现场排障（Troubleshooting）手艺与默会[[Phronesis|实践智慧]]在现代科研与工程体系中的不可替代性。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 结合新加坡在 PISA 2012 复杂问题解决测评中位列全球第一的实证表现，阐释以[[Direct Instruction|直接讲授]]为基础、结合形成性反馈的[[Hybrid Pedagogy|混合教学模式]]对复杂问题解决能力的支撑作用。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 依据[[Cognitive Load Theory|认知负荷理论]]指出自主问题解决会加重[[Working Memory|工作记忆]]负荷，质疑科学课程标准对通用问题解决技能自动迁移的预设，主张先显性讲授概念与程序内容。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018)]] — 综合 Peterson (1979) 综述与 Kapur (2014, 2016) 数学准实验，指出直接教学虽提升短期良构解题，但抑制多解法生成、问题解决与深层概念理解（Ch. 3, pp. 74–78）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 综合 Peterson (1979) 与 Kapur (2014, 2016) 说明直接教学抑制多解法与深层理解（pp. 74–78），并指出东亚应试擅长有套路的良构题、面对非结构化问题与新问题提出则受困（p. 102）。

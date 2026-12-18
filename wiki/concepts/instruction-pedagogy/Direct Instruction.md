@@ -7,7 +7,7 @@ aliases:
 summary: "由教师主动主导、以明确目标说明、分步示范、有指导练习、理解检查与即时反馈为核心的高结构化教学模式，在程序性知识与基础技能教学中成效显著，但在高阶思维培养中需与情境探究结合以避免教育副作用"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 112
+related_count: 117
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -55,6 +55,7 @@ related_concepts:
   - "[[Divergent Thinking]]"
   - "[[Standardized Tests]]"
   - "[[Unproductive Success]]"
+  - "[[Literature Review]]"
   - "[[Didaktik]]"
   - "[[Positivism]]"
   - "[[Paradigm]]"
@@ -78,6 +79,8 @@ related_concepts:
   - "[[Scaling Up]]"
   - "[[Interaction Effect]]"
   - "[[Document]]"
+  - "[[External Validity]]"
+  - "[[Task Structure]]"
   - "[[Infusion Approach]]"
   - "[[Lesson Study]]"
 related_theories:
@@ -97,9 +100,11 @@ related_methods:
   - "[[Questionnaire]]"
   - "[[Classroom Observation]]"
   - "[[Confirmatory Factor Analysis]]"
+  - "[[Random Assignment]]"
 related_instruments:
   - "[[Framework for Teaching]]"
 related_persons:
+  - "[[Siegfried Engelmann]]"
   - "[[John Hattie]]"
   - "[[Olaf Köller]]"
   - "[[Hilbert Meyer]]"
@@ -109,7 +114,6 @@ related_persons:
   - "[[Hans Anand Pant]]"
   - "[[John Sweller]]"
   - "[[Deanna Kuhn]]"
-  - "[[Siegfried Engelmann]]"
 related_facts:
   - "[[Follow-Through Study]]"
   - "[[Every Student Succeeds Act]]"
@@ -129,6 +133,7 @@ related_arguments:
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
@@ -149,7 +154,7 @@ updated: 2026-12-19
 > 直接教学（Direct Instruction, DI）是指一种由教师主动规划、高度结构化且循序渐进的显性教学模式。其核心教学流程包括：明确阐述学习目标、小步子分步示范（Modeling）、提供有指导的练习（Guided Practice）、高频检查理解并给予即时矫正性反馈，最终过渡到学生的独立练习与[[Automaticity|自动化]]巩固。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, p. 7)]]; [[Argument_Abrami_2015_RER\|(Abrami et al., 2015, pp. 280–281)]]
 >
 > 在学术传统中，直接教学存在广义与狭义之分：
-> 1. **狭义的大写 DI（Direct Instruction）** 专指 Siegfried Engelmann 与 Wes Becker 开发的高度脚本化（Scripted）、基于精细行为分析与快速口头响应的标准化课程补救项目（如美国 [[Follow-Through Study|Project Follow Through]] 研究）；
+> 1. **狭义的大写 DI（Direct Instruction）** 专指 [[Siegfried Engelmann]] 与 Wes Becker 开发的高度脚本化（Scripted）、基于精细行为分析与快速口头响应的标准化课程补救项目（如美国 [[Follow-Through Study|Project Follow Through]] 研究）；
 > 2. **广义的小写 di（direct instruction / explicit instruction）** 泛指以 Barak Rosenshine 的教学原则为代表的、以教师清晰讲解和显性结构为特征的一般性教学取向。在当代教育综合研究与循证改革实践中，多在此广义框架下探讨。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 7–8)]]; [[Argument_Terhart_2011_JCS\|(Terhart, 2011, p. 433)]]; [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 24)]]
 
 > [!concept-lens|notitle] 概念透镜
@@ -238,7 +243,10 @@ updated: 2026-12-19
 > **短期测验获益与创造力、自主性被抑制的教育副作用** 任何强效教育干预都伴随着副作用。直接教学在拼写、计算等基础技能上得分极高，但在衡量高阶[[Problem Solving\|问题解决]]与自主探究倾向时往往落后。长期接受严格直接教学的学生容易形成依赖标准答案的被动服从习惯，削弱其创造力冒险精神、不确定性耐受力与好奇心。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 7–10)]]
 
 > [!claim] [[Yong Zhao\|Zhao, Y.]]
-> **有效性（effectiveness）与效应（effects）的分离及非生产性成功** [[Yong Zhao|赵勇]]进一步区分“有效性”（衡量预期结果达成程度）与“效应”（干预实际产生的全部结果），指出直接教学支持者常以基础技能的高有效性否认其他维度的负面效应。当干预越高效地促成既定目标时，也可能越强力地制造非预期代价。结合学前纵向追踪（Schweinhart et al., 1986; Schweinhart & Weikart, 1997）、开放教学与传统教学文献综述（Peterson, 1979）、学前儿童玩具探索实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）以及数学与科学迁移研究（Kapur & Bielaczyc, 2012; Kapur, 2014, 2016; Dean & Kuhn, 2007），直接教学虽能快速高效地传递目标知识与基础技能，却可能同步收窄儿童提出假设与搜寻新异解法的范围，压制好奇心与[[Creativity|创造力]]，并在缺乏长程迁移支持时演变为[[Unproductive Success|非生产性成功]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|(Zhao, 2018, pp. 66, 72–79)]]
+> **有效性（effectiveness）与效应（effects）的分离及[[Unproductive Success|非生产性成功]]** [[Yong Zhao|赵勇]]进一步区分“有效性”（衡量预期结果达成程度）与“效应”（干预实际产生的全部结果），指出直接教学支持者常以基础技能的高有效性否认其他维度的负面效应。当干预越高效地促成既定目标时，也可能越强力地制造非预期代价。结合学前纵向追踪（Schweinhart et al., 1986; Schweinhart & Weikart, 1997）、开放教学与传统教学[[Literature Review|文献综述]]（Peterson, 1979）、学前儿童玩具探索实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）以及数学与科学迁移研究（Kapur & Bielaczyc, 2012; Kapur, 2014, 2016; Dean & Kuhn, 2007），直接教学虽能快速高效地传递目标知识与基础技能，却可能同步收窄儿童提出假设与搜寻新异解法的范围，压制好奇心与[[Creativity|创造力]]，并在缺乏长程迁移支持时演变为[[Unproductive Success|非生产性成功]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|(Zhao, 2018, pp. 66, 72–79)]]
+
+> [!claim] [[Yong Zhao|Zhao, Y.]]
+> **东亚应试课堂中的直接教学与创造力软杀伤** 东亚课堂在追逐测验高分时普遍采用更高比例的直接教学。此类高结构讲授虽在灌输规定知识与提高测验成绩方面效率突出，但受制于考点进度与应试目标，教师往往在学生提出新异想法时立即予以否决或跳过，缺乏延迟性的深度追问与探索性互动（Gajda et al., 2017）。贝盖托（Ronald Beghetto）将迅速丢弃学生新点子且不加探究的做法称为创造力的软杀伤（soft killing；Beghetto, 2013）。直接教学在考纲掌握上的高效与对发散创意的抑制在同一课堂互动结构中并行发生。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 102–103)]]
 
 > [!claim] [[Ewald Terhart|Terhart, E.]]
 > **[[Didaktik\|欧陆教学论]]视角对直接教学泛化倾向的批判** 批评英美[[Positivism\|实证主义]]将教学简化为单一的直接教学技术主义。教学不仅是行为技能的快速复制，更是学习者在文化与意义世界中的自主建构；若将直接教学视作万能良药，将抹杀课堂探究的复杂性与学生主体性。[[Argument_Terhart_2011_JCS\|(Terhart, 2011, pp. 433–435)]]
@@ -280,7 +288,7 @@ updated: 2026-12-19
 > |---|---|---|---|
 > | **认知负荷与技能精熟** | 小步子示范与指导练习优化认知负荷，在师资训练中潜能开发较充分，需配套深层脚手架且基础知识与程序技能效应量显著（$d \approx 0.59$） | 基础教育入门、数学计算、语法规则、技能补救 | Rosenshine (1986); [[John Sweller\|Sweller (2006)]]; [[John Hattie\|Hattie (2009)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]]; [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]] |
 > | **高阶思维工具箱定位** | 显性直接传授思维准则是高阶思维形成的重要基石，但须与情境探究融合成混合模式 | 批判性思维课程、创造力培训、跨学科综合探究 | [[Argument_Abrami_2015_RER\|Abrami et al. (2015)]]; [[Argument_Park_2026_TSC\|Park et al. (2026)]] |
-> | **教育副作用与生态代价** | 长期依赖高控制直接教学可能压制学生的创造性探索、好奇心与自我调节能力 | 教学政策评估、全人发展与长周期教育追踪 | [[Argument_Zhao_2017_JEC\|Zhao (2017)]]; [[Argument_Terhart_2011_JCS\|Terhart (2011)]] |
+> | **教育副作用与生态代价** | 长期依赖高控制直接教学可能压制学生的创造性探索、好奇心与自我调节能力，并在东亚应试课堂中借迅速终结讨论软杀新想法 | 教学政策评估、全人发展、东亚课堂互动与长周期教育追踪 | [[Argument_Zhao_2017_JEC\|Zhao (2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao (2018, Ch. 3)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Ch. 4]]; [[Argument_Terhart_2011_JCS\|Terhart (2011)]] |
 > | **时序协同与长效保持** | 单一直接教学长效迁移受限，与探究实践前后衔接（如生产性失败与即时支架）方能实现深层概念内化 | 科学概念转变、延迟学业保持与跨情境迁移 | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]; [[Deanna Kuhn\|Dean & Kuhn (2007)]] |
 > | **宏观不可通约与权重扭曲** | 直接教学作为全学年宏观方案与瞬时实验不可通约（德甲联赛隐喻），且在宏观综合中因伪造标准误权重缩水 53.5% | 宏观[[Research Synthesis\|证据综合]]、干预时长比较、教学法组合决策 | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]] |
 
@@ -309,7 +317,7 @@ updated: 2026-12-19
 > > [!axis] 短期学业提分 vs 长期[[Creativity\|创造力]]与好奇心损失
 > > 探讨高结构化直接教学是否存在不可忽视的非认知隐性代价。
 > >
-> > - **实证反思（[[Argument_Zhao_2017_JEC\|Zhao, 2017]]）** 揭示强效直接教学在基础技能高分的同时，往往伴随着冒险精神、不确定性耐受力与好奇心的系统性抑制。
+> > - **实证反思（[[Argument_Zhao_2017_JEC\|Zhao, 2017]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, Ch. 3]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Ch. 4]]）** 揭示强效直接教学在基础技能高分的同时，往往伴随着冒险精神、不确定性耐受力与好奇心的系统性抑制；东亚应试课堂更因追求进度而迅速否决新想法，诱发创造力软杀伤（pp. 102–103）。
 >
 > > [!axis] 绝对普遍优越论 vs 领域与时序协同论
 > > 争论直接教学是否全面优于[[Inquiry-Based Learning\|探究学习]]，抑或二者属于互补的教学时序要素。
@@ -376,7 +384,7 @@ updated: 2026-12-19
 > | [[Argument_DeJong_2023_ERR\|Dean & Kuhn (2007, cited in De Jong et al., 2023, p. 3)]] | 六年级学生 | [[Control of Variables Strategy\|变量控制策略]]教学：直接教学组 vs. 直接教学+探究组 vs. 纯探究组 | 13 周延迟保持测验成绩 | 直接教学组保持率 31%；直接+探究组保持率 83%；纯探究组保持率 78% | 组间差异显著（$p < .05$） | 纵向对比实验；证实直接教学若脱离自主探究练习，长效保持率发生显著退化 |
 > | [[Argument_DeJong_2023_ERR\|Strand-Cary & Klahr (2008, cited in De Jong et al., 2023, p. 3)]] | 小学三、四年级学生 | 变量控制策略教学：显性直接教学 vs. 探究式主动发现 | 即时掌握率与跨情境迁移测验 | 即时与延迟测验两组得分高度均等（Equivalence） | 差异无统计学显著性 | 受控实验；表明直接教学并未展现出压倒[[Inquiry-Based Learning\|探究式学习]]的绝对优势 |
 > | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] | 新加坡全国 39 所中学 101 个中三班级（英语 51 班，数学 50 班），918 位教师 | 大规模[[Questionnaire\|问卷调查]]、[[Classroom Observation\|课堂观察]]与[[Confirmatory Factor Analysis\|验证性因子分析]] | 显性直接教学实施知觉均值及因子载荷 | 英语直接教学 $M = 3.47$ ($SD = 0.57$)，数学 $M = 3.60$ ($SD = 0.52$)；示范解题因子载荷 $\lambda = .868$–$.897$；模型拟合良好（RMSEA $= .047$, CFI $= .989$） | $p < .001$ | 确证直接教学在高绩效课堂中作为高频主干且连接传统讲授与理解探究的中介定位（pp. 77, 91–94） |
-> | Schweinhart et al. (1986); Schweinhart and Weikart (1997)（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, pp. 73–74]]） | 美国密歇根州伊普西兰蒂 68 名 3–4 岁贫困儿童（22 岁追踪样本 $N = 52$） | 分层随机分配纵向追踪（高瞻课程 vs 直接教学 vs 传统幼儿园，干预 1–2 年） | 5 岁智商、15 岁社区不当行为与 22 岁生活质量、情绪障碍及犯罪记录 | 5 岁时 DI 组平均智商高于传统幼儿园组；15 岁时 DI 组自报不当行为数量达高瞻组的 2.5 倍；22 岁时 DI 组重罪逮捕、财产犯罪逮捕、停职及情绪障碍识别年数均高于对照组，志愿活动更少 | — | 样本量小（每组约 23 人）且研究者为高瞻课程发起人与基金会主席，存在明显利益冲突，外部效度受限 |
+> | Schweinhart et al. (1986); Schweinhart and Weikart (1997)（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, pp. 73–74]]） | 美国密歇根州伊普西兰蒂 68 名 3–4 岁贫困儿童（22 岁追踪样本 $N = 52$） | 分层[[Random Assignment\|随机分配]]纵向追踪（高瞻课程 vs 直接教学 vs 传统幼儿园，干预 1–2 年） | 5 岁智商、15 岁社区不当行为与 22 岁生活质量、情绪障碍及犯罪记录 | 5 岁时 DI 组平均智商高于传统幼儿园组；15 岁时 DI 组自报不当行为数量达高瞻组的 2.5 倍；22 岁时 DI 组重罪逮捕、财产犯罪逮捕、停职及情绪障碍识别年数均高于对照组，志愿活动更少 | — | 样本量小（每组约 23 人）且研究者为高瞻课程发起人与基金会主席，存在明显利益冲突，[[External Validity\|外部效度]]受限 |
 
 ---
 
@@ -388,7 +396,7 @@ updated: 2026-12-19
 > | [[Inquiry-Based Learning]] | 概念 | 与直接教学构成互补的时序关系，二者结合保障长效保持与概念内化。 |
 > | [[Critical Thinking]] | 概念 | 显性直接指导与学科探究相结合的混合模式最能促进批判性思维。 |
 > | [[Three Basic Forms of Instruction]] | 概念 | 迈耶将直接教学与合作学习、个别化教学并列为须保持三分均等格局的教学三大支柱。 |
-> | [[Unproductive Success]] | 概念 | 刻画直接教学在短期良构任务中高效提分、却伴随深层理解不足与延迟迁移衰减的典型课堂后果。 |
+> | [[Unproductive Success]] | 概念 | 刻画直接教学在短期[[Task Structure\|良构任务]]中高效提分、却伴随深层理解不足与延迟迁移衰减的典型课堂后果。 |
 > | [[Cognitive Load Theory]] | 理论 | 为直接教学提供认知科学机理解释，强调降低初学者工作记忆负荷。 |
 > | [[John Hattie]] | 人物 | 在可见学习综合中确立直接教学的高效应量（$d = 0.59$）与激活者地位。 |
 > | [[Siegfried Engelmann]] | 人物 | 脚本化直接教学（DI / DISTAR）共同发明者，长期以跟进计划数据倡导直接教学的普遍有效性（[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, pp. 62–67]]）。 |
@@ -400,7 +408,7 @@ updated: 2026-12-19
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] — 评估独立直接教学与[[Infusion Approach|学科融入模式]]在[[Critical Thinking|批判性思维]]培养中的相对效应，揭示显性混合模式的最优性。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 从教育副作用视角深度反思直接教学与 Hattie [[Effect Size|效应量]]崇拜背后的生态代价。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 借跟进计划争议区分有效性（effectiveness）与效应（effects），综合多项追踪与实验证据剖析直接教学抑制好奇心、创造力与延迟迁移的课堂副作用（pp. 59–79）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 借跟进计划区分有效性与效应并剖析抑制创造力与迁移的副作用（pp. 59–79），继而以东亚应试课堂阐明直接教学配合迅速终结讨论如何软杀新想法（pp. 102–103）。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 对比英美[[Positivism|实证主义]]直接教学论与欧陆经典教学论（[[Didaktik]]）的[[Paradigm|范式]]差异。
 > - [[Argument_Park_2026_TSC|Park et al. (2026)]] — 多水平[[Meta-analysis|元分析]]证实显性直接教学在[[Creativity Training|创造力干预]]中的关键效能。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 比较[[Australian Curriculum|澳大利亚课程]]体系中显性教学与隐性期望对批判性思维的差异化影响。

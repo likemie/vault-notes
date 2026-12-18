@@ -5730,6 +5730,16 @@
     ]
   },
   {
+    "title": "Aesthetic Philistine",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Aesthetic Philistine.md",
+    "aliases": [
+      "审美庸人",
+      "浪漫派庸人观",
+      "Philister"
+    ]
+  },
+  {
     "title": "Aesthetic Representation",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Aesthetic Representation.md",
@@ -6632,6 +6642,17 @@
       "关爱伦理",
       "ethic of care",
       "care ethics"
+    ]
+  },
+  {
+    "title": "Ethics of Compassion",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Ethics of Compassion.md",
+    "aliases": [
+      "同情伦理",
+      "伦理同情",
+      "Mitleid",
+      "Schopenhauerian Compassion"
     ]
   },
   {
@@ -37501,6 +37522,17 @@
     ]
   },
   {
+    "title": "Jakob Böhme",
+    "type": "person",
+    "path": "wiki/persons/germany/Jakob Böhme.md",
+    "aliases": [
+      "雅各布·伯梅",
+      "Jacob Böhme",
+      "Jakob Boehme",
+      "伯梅"
+    ]
+  },
+  {
     "title": "Johann Friedrich Herbart",
     "type": "person",
     "path": "wiki/persons/germany/Johann Friedrich Herbart.md",
@@ -37539,6 +37571,17 @@
       "约翰·戈特利布·费希特",
       "费希特",
       "Fichte, J. G."
+    ]
+  },
+  {
+    "title": "Johann Jakob Wilhelm Heinse",
+    "type": "person",
+    "path": "wiki/persons/germany/Johann Jakob Wilhelm Heinse.md",
+    "aliases": [
+      "约翰·雅各布·威廉·海因泽",
+      "J. J. W. Heinse",
+      "Wilhelm Heinse",
+      "海因泽"
     ]
   },
   {
@@ -48185,6 +48228,18 @@
       "美学理论",
       "Ästhetische Theorie",
       "审美理论"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Critique of Judgment",
+    "type": "fact",
+    "path": "wiki/facts/germany/Critique of Judgment.md",
+    "aliases": [
+      "判断力批判",
+      "Kritik der Urteilskraft",
+      "第三批判",
+      "Critique of the Power of Judgment"
     ],
     "subtype": "event"
   },

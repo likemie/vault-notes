@@ -60,7 +60,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-16
+updated: 2026-12-19
 ---
 
 ---
@@ -108,6 +108,13 @@ updated: 2026-12-16
 
 ---
 
+> [!contrast-table] 所有命题归纳
+> | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
+> |---|---|---|---|
+> | **理想与务实张力** | 全球化推动国际主义教育由和平理想转向兼顾跨文化工具与市场竞争的务实妥协 | 国际学校、国际文凭（IB）课程及跨国精英升学体系 | [[Argument_Chiu_2012_JCST\|邱玉蟾 (2012)]]; [[Argument_Bunnell_2010_Discourse\|Bunnell (2010)]] |
+
+---
+
 > [!dev-timeline] 概念演变
 > - **19 世纪中叶至 1920 年代 — 第一次全球化与国际主义学校萌芽** 在民族国家大众教育兴起的背景下，1866 年英国设立斯普林格罗夫学校（运作至 1889 年），随后 1910 年代至 1920 年代美、印、丹麦与日内瓦陆续设立具有鲜明和平主义色彩的国际学校（Sylvester, 2002）。
 > - **二战后与冷战时期 — 联合国倡议与 UWC 建立** 联合国推动和平运动催生[[United Nations International School|纽约联合国国际学校]]，冷战期间 13 所国际学校共同创办 UWC，代表接近意识形态型的国际主义实践。
@@ -135,4 +142,4 @@ updated: 2026-12-16
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 剖析国际文凭在国际主义和平议程与全球化商业议程间的互补妥协，指出纯粹国际主义难以单独支撑全球扩张。
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 梳理国际主义自 19 世纪反民族主义兴起、依托国际学校制度化，至全球化时代转向市场实用取向的完整脉络。
-- [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 对比冷战时期国际主义理想模式与 2006 年后由商业资本与本地中产主导的[[Post-ideal Mode|后理想主义模式]]，揭示和平使命在 [[Globalised English Medium of Instruction Schools|GEMIS]] 扩张中的萎缩（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 35–40]]）。
+> - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 对比冷战时期国际主义理想模式与 2006 年后由商业资本与本地中产主导的[[Post-ideal Mode|后理想主义模式]]，揭示和平使命在 [[Globalised English Medium of Instruction Schools|GEMIS]] 扩张中的萎缩（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1, pp. 35–40]]）。

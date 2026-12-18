@@ -11516,7 +11516,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
-        "wiki/concepts/competency-and-assessment/Creativity.md"
+        "wiki/concepts/competency-and-assessment/Creativity.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
       "title": "Killing ideas softly? The promise and perils of creativity in the classroom"
     },
@@ -24994,6 +24995,7 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
         "wiki/concepts/comparative-education/Manufactured Scarcity.md",
+        "wiki/concepts/competency-and-assessment/Test Cheating.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md"
       ],
       "title": "Shanghai: How a big city in a developing country leaped to the head of the class"
@@ -42057,6 +42059,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
+        "wiki/concepts/comparative-education/International Large-Scale Assessments.md",
         "wiki/facts/global/McKinsey Education Reports.md"
       ],
       "title": "How not to reason with PISA data: An ironic investigation"
@@ -46589,7 +46592,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/competency-and-assessment/Creativity.md"
+        "wiki/concepts/competency-and-assessment/Creativity.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
       "title": "Exploring creative learning in the classroom: A multi-method approach"
     },
@@ -61407,7 +61411,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/concepts/comparative-education/Policy Borrowing.md"
       ],
       "title": "Making math lessons as easy as 1, pause, 2, pause …"
     },
@@ -61947,7 +61952,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/educational-policy-reform/Side Effects.md"
+        "wiki/concepts/educational-policy-reform/Side Effects.md",
+        "wiki/concepts/educational-psychology/Student Well-being.md"
       ],
       "title": "Diaocha: 13.3% Zhejiang zhongxiao xueshen cheng jihua zisha [Study: 13.3% students in Zhejian considered suicide]"
     },
@@ -64066,6 +64072,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/concepts/comparative-education/Policy Borrowing.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md"
       ],
       "title": "True lessons of East Asian education"
@@ -64141,7 +64148,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md",
-        "wiki/facts/china/Civil Service Examination.md"
+        "wiki/facts/china/Civil Service Examination.md",
+        "wiki/theories/political-economy-geopolitics/Human Capital Theory.md"
       ],
       "title": "Needham puzzle, Weber question and China’s miracle: Long-term performance since the Sung Dynasty"
     },
@@ -66171,6 +66179,14 @@
       ],
       "title": ""
     },
+    "Jochen Schmidt, 1985": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-philosophy/Aesthetic Philistine.md"
+      ],
+      "title": ""
+    },
     "Joel Samoff, 1990": {
       "doi": "",
       "isbn": "",
@@ -67795,7 +67811,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/concepts/educational-psychology/Attitude Towards Content Domains.md",
+        "wiki/concepts/educational-psychology/Student Attitude.md"
       ],
       "title": "An international comparsion of Korean student achievement on the PISA and TIMSS"
     },
@@ -74155,7 +74173,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2020_JEC.md",
-        "wiki/concepts/comparative-education/Critique of PISA.md"
+        "wiki/concepts/comparative-education/Critique of PISA.md",
+        "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
       ],
       "title": "Analyses of model fit and robustness. A new look at the PISA scaling model underlying ranking of countries according to reading literacy"
     },
@@ -80042,7 +80061,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch06.md"
+        "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch06.md",
+        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
+        "wiki/concepts/educational-psychology/Attitude Towards Content Domains.md",
+        "wiki/concepts/educational-psychology/Student Attitude.md"
       ],
       "title": "Rural Students’ Experiences in a Chinese Elite University: Capital, Habitus and Practices"
     },
@@ -82441,7 +82463,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/educational-policy-reform/Side Effects.md"
+        "wiki/concepts/comparative-education/International Large-Scale Assessments.md",
+        "wiki/concepts/competency-and-assessment/Self-Efficacy.md",
+        "wiki/concepts/educational-policy-reform/Side Effects.md",
+        "wiki/concepts/educational-psychology/Attitude Towards Content Domains.md"
       ],
       "title": "How well are American students learning?"
     },
@@ -82466,7 +82491,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
       ],
       "title": "PISA’s China problem continues: A response to Schleicher, Zhang, and Tucker"
     },
@@ -93079,7 +93105,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2020_JEC.md"
+        "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2020_JEC.md",
+        "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
       ],
       "title": "Pisa 2012 major flaw exposed"
     },
@@ -95602,7 +95629,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/theories/political-economy-geopolitics/Human Capital Theory.md"
       ],
       "title": "Science and civilisation in China"
     },
@@ -98709,6 +98737,7 @@
         "wiki/arguments/journal-articles/Industry and Higher Education/Argument_Natario_2025_IndHE.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/concepts/comparative-education/Critique of PISA.md",
+        "wiki/concepts/comparative-education/International Large-Scale Assessments.md",
         "wiki/concepts/university-industry-collaboration/Social Innovation Ecosystem.md"
       ],
       "title": "Regions and Innovation: Collaborating across Borders"
@@ -98760,7 +98789,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/concepts/competency-and-assessment/Self-Efficacy.md"
       ],
       "title": "PISA 2015 results (Volume II): Policies and Practices for Successful Schools"
     },
@@ -98773,7 +98803,8 @@
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Windle_2019_Discourse.md",
         "wiki/concepts/comparative-education/Critique of PISA.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
-        "wiki/concepts/educational-psychology/Student Well-being.md"
+        "wiki/concepts/educational-psychology/Student Well-being.md",
+        "wiki/concepts/instruction-pedagogy/Sense of School Belonging.md"
       ],
       "title": "PISA Results 2015 (Volume III): Students' Wellbeing"
     },
@@ -107379,7 +107410,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/concepts/comparative-education/Policy Borrowing.md"
       ],
       "title": "Britain turns to Chinese textbooks to improve its math scores"
     },
@@ -122610,7 +122642,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/concepts/educational-psychology/Student Attitude.md"
       ],
       "title": "PISA: Politics, fundamental problems and intriguing results"
     },
@@ -127113,7 +127146,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
       ],
       "title": "Is Pisa fundamentally flawed?"
     },
@@ -130711,7 +130745,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/concepts/comparative-education/Policy Borrowing.md"
       ],
       "title": "Half of primary school pupils to follow Chinese style of learning maths with focus on whole-class teaching"
     },
@@ -140615,7 +140650,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/concepts/comparative-education/Policy Borrowing.md"
       ],
       "title": "Why are schools in China looking west for lessons in creativity?"
     },
@@ -143757,8 +143793,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Argument_Li_2012_Cambridge.md",
-        "wiki/concepts/comparative-education/Learning Gap.md"
+        "wiki/arguments/books/Argument_Li_2012_Cambridge.md"
       ],
       "title": ""
     },
@@ -146719,7 +146754,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/concepts/educational-psychology/Attitude Towards Content Domains.md"
       ],
       "title": "Counting what counts: Reframing education outcomes"
     },

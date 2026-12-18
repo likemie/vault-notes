@@ -7,9 +7,9 @@ aliases:
 summary: "教育改革选择性参照外部政策经验并在本地重新解释、合法化和变形的过程，是比较教育分析跨国改革流动的核心概念"
 type: concept
 domain: "comparative-education"
-related_count: 144
-related_level: 14
-related_stars: "💎💎💎💎⭐⭐"
+related_count: 154
+related_level: 15
+related_stars: "💎💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - policy-borrowing
@@ -39,6 +39,11 @@ related_concepts:
   - "[[Policy Learning]]"
   - "[[High-Performing Education Systems]]"
   - "[[Document]]"
+  - "[[Side Effects]]"
+  - "[[International Large-Scale Assessments]]"
+  - "[[Manufactured Scarcity]]"
+  - "[[Talent Diversity]]"
+  - "[[Creativity]]"
   - "[[Scholiocentric Approach]]"
   - "[[Mediatised Governance]]"
   - "[[Performance Pay]]"
@@ -114,6 +119,9 @@ related_persons:
   - "[[Eleftherios Klerides]]"
   - "[[Zongyi Deng]]"
   - "[[Saravanan Gopinathan]]"
+  - "[[Yong Zhao]]"
+  - "[[Andreas Schleicher]]"
+  - "[[Michael Gove]]"
   - "[[Gita Steiner-Khamsi]]"
   - "[[Andreas Kazamias]]"
   - "[[Calvin Stowe]]"
@@ -130,13 +138,14 @@ related_persons:
   - "[[Iveta Silova]]"
 related_facts:
   - "[[Sputnik Shock 1957]]"
-  - "[[OECD]]"
+  - "[[TIMSS]]"
   - "[[PISA]]"
+  - "[[Common Core State Standards]]"
+  - "[[OECD]]"
   - "[[European Commission]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[Institute for Educational Quality Improvement]]"
   - "[[Vergleichsarbeiten]]"
-  - "[[TIMSS]]"
   - "[[Office of Special Inquiries and Reports]]"
   - "[[Bologna Process]]"
   - "[[EU]]"
@@ -157,6 +166,7 @@ related_arguments:
   - "[[Argument_Amos_2022_Springer]]"
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Mitter_2009_Europe]]"
@@ -172,7 +182,7 @@ related_arguments:
 confidence: high
 status: stable
 created: '2026-05-01'
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 ---
@@ -283,6 +293,9 @@ updated: 2026-12-18
 > [!claim] [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]]
 > **去情境化输入要素借用与[[Policy Learning|政策学习]]转向** [[Zongyi Deng|邓宗怡]]与[[Saravanan Gopinathan|高平纳坦]]批判了围绕[[High-Performing Education Systems|卓越表现教育系统]]构建的跨国政策借用[[Document|文献]]。该类文献将复杂的系统绩效还原为师资准入门槛、领导力培训与问责标准等可任意挑选的输入要素，完全忽略了这些要素深嵌其中的社会文化、考试分流体制与本土教学规程。任何脱离制度生态与课堂教学实际的政策拼贴均难以在借入国复制成效；跨国借鉴必须以结合源系统历史文化实证审视的“政策学习（Policy Learning）”取代去情境化的浅层借用。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 463–464)]]
 
+> [!claim] [[Yong Zhao|Zhao, Y.]]
+> **东亚与西方双向政策借用中的错位与[[Side Effects|副作用]]盲区** 2000 年后[[International Large-Scale Assessments|国际大规模评估]]（[[TIMSS]] 与 [[PISA]]）驱动英美展开新一轮对东亚教育的密集政策借用，典型举措包括英国计划在约半数小学（约 8,000 所）推行香港、新加坡与上海数学教学法并成套引进中国数学教材（Telegraph Reporters, 2016; Qin, 2017），美国多地引入新加坡数学教材及策略（Hu, 2010），以及《[[Common Core State Standards|共同核心州立标准]]》（Common Core State Standards, CCSS）在国际对标中大量参照东亚课标特征（National Governors Association Center for Best Practices & Council of Chief State School Officers, 2010）。这种借用呈现出明显的双向错位：西方将东亚测验高分视作可跨国移植的解方（如[[Andreas Schleicher|施莱歇尔]]、邓肯与[[Michael Gove|戈夫]]的公开倡导），而近代学校制度本就仿自西方的东亚教育界对此倍感意外，并正忙于向西方取经以改革本土应试体制（J. Kim & Kim, 2014; West-Knights, 2017）。原因在于西方仰慕者仅抽取了推高分数的显性构件，却忽略了驱动这些构件的[[Manufactured Scarcity|人为稀缺]]与等级竞争底色，以及同一体制伴生的信心兴趣低迷、身心福祉受损、[[Talent Diversity|人才多样性]]萎缩与[[Creativity|创造力]]受压等系统副作用。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 81–86, 103)]]
+
 ---
 
 > [!concept-proposition] 命题二｜政策借用本质上是一种外化修辞策略，旨在通过全球话语为争议性本土决策提供正当性
@@ -382,7 +395,7 @@ updated: 2026-12-18
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **工具性借用与情境冲突** | 地缘竞争焦虑驱动工具性借鉴，常因本土历史文化防护引发体制排异 | 地缘危机恐慌期或赶超式改革语境 | Sadler; Klerides; [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]] |
+> | **工具性借用与情境冲突** | 地缘竞争焦虑驱动工具性借鉴，常因本土历史文化防护引发体制排异或忽略源系统隐性副作用 | 地缘危机恐慌期、国际测评驱动的赶超式改革或双向错位借用语境 | Sadler; Klerides; [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao (2018, Ch. 4)]] |
 > | **外部化合法化与政治修辞** | 操纵国际高声望话语进行外化论证，以合法化既有的本土政治议程 | 内部争议性大、需要寻求外部共识背书的决策 | Steiner-Khamsi; Klerides; Kaloyannaki & Kazamias; Grey & Morris; [[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a)]]; [[Argument_Grek_2009_JEdPolicy\|Grek (2009)]] |
 > | **流动转译与形态变异** | 政策元素在转移中必然经历本地转译，在微观权力作用下产生实践变形 | 跨国政策移植的落地与实施阶段 | Cowen; Schriewer; Klerides |
 > | **合法化功能与行政强力边界** | 借用话语作为合法化策略，在政府拥有绝对命令权力的语境下面临失效 | 政治环境剧变、强制性行政权力接管时期 | Yan & Morris |
@@ -519,3 +532,4 @@ updated: 2026-12-18
 > - [[Argument_Klerides_2023_CE|Klerides (2023)]] — 将国际关系三大思想传统（现实主义、理性主义和革命主义）引入政策流动研究，系统解构政策借用背后的地缘政治与生存焦虑底色。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 结合后社会主义中东欧与欧亚转型经验，批判政策借用中的权力不对称与新自由主义跨国指标规制对本土教育主权的侵蚀（pp. 27–29）。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 系统剖析德国在 PISA 震荡后对英、加、芬等六国国家标准与测评技术的深度考察，揭示官方如何通过选择性借用技术工具来规避中等教育三轨分流的结构性改革（pp. 624–626, 630–631）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 记录英美在 PISA 与 TIMSS 后引进东亚数学教法、教材与课标的政策借用浪潮，剖析西方借用与东亚反向求变的双向错位及其忽视系统副作用的盲区（pp. 81–86, 103）。
