@@ -32621,6 +32621,17 @@
     ]
   },
   {
+    "title": "Hedges' g",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Hedges' g.md",
+    "aliases": [
+      "Hedges' 𝑔",
+      "Hedges g",
+      "赫奇斯 g",
+      "无偏标准化均值差"
+    ]
+  },
+  {
     "title": "Hierarchical Linear Model",
     "type": "method",
     "path": "wiki/methods/quantitative/Hierarchical Linear Model.md",

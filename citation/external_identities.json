@@ -27086,7 +27086,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
-        "wiki/methods/quantitative/Effect Size.md"
+        "wiki/methods/quantitative/Effect Size.md",
+        "wiki/methods/quantitative/Hedges' g.md"
       ],
       "title": "Statistical power analysis for the social sciences"
     },
@@ -48913,7 +48914,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
-        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md"
+        "wiki/arguments/journal-articles/Australian Journal of Education/Argument_Hattie_1992_AJE.md",
+        "wiki/methods/quantitative/Hedges' g.md"
       ],
       "title": "Integrating findings: The meta-analysis of research"
     },
@@ -57096,6 +57098,7 @@
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Effect Size.md",
+        "wiki/methods/quantitative/Hedges' g.md",
         "wiki/methods/quantitative/Meta-analysis.md"
       ],
       "title": "Statistical methods for meta-analysis"
@@ -57143,13 +57146,14 @@
       "title": ""
     },
     "Hedges, 1981": {
-      "doi": "",
+      "doi": "10.3102/10769986006002107",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
+        "wiki/methods/quantitative/Hedges' g.md",
         "wiki/methods/quantitative/Meta-analysis.md"
       ],
-      "title": ""
+      "title": "Distribution theory for Glass's estimator of effect size and related estimators"
     },
     "Hedges, 1983": {
       "doi": "",
@@ -121701,8 +121705,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Cheung_2021_ECNUROE.md",
-        "wiki/persons/china/Chen Xie.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Cheung_2021_ECNUROE.md"
       ],
       "title": ""
     },
@@ -121962,7 +121965,8 @@
       "doi": "10.1080/10824669.2017.1334560",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/persons/china/Chen Xie.md"
       ],
       "title": "Evidence-based reform in education"
     },
@@ -142681,8 +142685,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Cheung_2021_ECNUROE.md",
-        "wiki/persons/china/Chen Xie.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Cheung_2021_ECNUROE.md"
       ],
       "title": ""
     },

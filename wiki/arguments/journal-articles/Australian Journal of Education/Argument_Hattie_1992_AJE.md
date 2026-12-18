@@ -47,6 +47,8 @@ related_concepts:
   - "[[Computer-Assisted Instruction]]"
   - "[[Homework]]"
   - "[[School Effectiveness]]"
+  - "[[Tutoring Interventions]]"
+  - "[[Learning Hierarchies Approach]]"
   - "[[Co-Teaching]]"
   - "[[Advance Organizers]]"
   - "[[Feedback]]"
@@ -55,6 +57,7 @@ related_concepts:
   - "[[Peer-Supported Learning]]"
   - "[[Cooperative Learning]]"
   - "[[Tracking]]"
+  - "[[School Desegregation]]"
   - "[[Creativity]]"
   - "[[Socioeconomic Status]]"
   - "[[Teacher Quality]]"
@@ -72,10 +75,16 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Herbert Walberg]]"
+  - "[[Gene Glass]]"
   - "[[Jacob Cohen]]"
+  - "[[James S. Coleman]]"
+  - "[[Anthony Bryk]]"
+  - "[[Michael Rutter]]"
+  - "[[Stephen P. Heyneman]]"
 related_facts:
   - "[[Education Resources Information Center]]"
   - "[[National Assessment of Educational Progress]]"
+  - "[[Coleman Report 1966]]"
 related_arguments: []
 sources:
   - "[[sources/Hattie_1992_AJE|Hattie_1992_AJE]]"
@@ -132,7 +141,7 @@ updated: 2026-12-18
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **文献检索与筛选**<br>Literature Search & Screening | 检索 *Psychological Abstracts*、*Dissertation Abstracts* 与教育资源信息中心（[[Education Resources Information Center\|Education Resources Information Center, ERIC]]）数据库，纳入与学校学业成就相关的元分析；排除特殊群体（资优生或特殊班级）、狭义任务（词义回忆、辨别学习、应试辅导）及少于 10 项成就研究的元分析。 |
-> | **效应量计算与纠偏**<br>Effect Size Calculation | 依据 Glass (1977) 与 Glass et al. (1981) 从 $t$ 检验、方差分析与重复测量等统计量换算效应量的方法，采用拉里·赫奇斯（Larry Hedges）与英格拉姆·奥尔金（Ingram Olkin）（Hedges & Olkin, 1985, p. 79）的偏差校正标准化均值差公式 $\frac{M_e - M_c}{s}\left(1 - \frac{3}{4N - 9}\right)$ 合成结果。 |
+> | **效应量计算与纠偏**<br>Effect Size Calculation | 依据[[Gene Glass|吉恩·格拉斯]]（Glass, 1977; Glass et al., 1981）从 $t$ 检验、方差分析与重复测量等统计量换算效应量的方法，采用拉里·赫奇斯（Larry Hedges）与英格拉姆·奥尔金（Ingram Olkin）（Hedges & Olkin, 1985, p. 79）的[[Hedges' g|赫奇斯 g（Hedges' g）]]偏差校正标准化均值差公式 $\frac{M_e - M_c}{s}\left(1 - \frac{3}{4N - 9}\right)$ 合成结果。 |
 > | **[[Meta-meta-analysis\|二阶元分析]]汇总与分解**<br>Meta-meta-analysis | 对纳入元分析按七大领域与细分项计算平均效应量与标准差，并与[[National Assessment of Educational Progress\|全国教育进展评估（National Assessment of Educational Progress, NAEP）]]年均增量（Johnson & Zwick, 1990）及成熟效应（Cahen & Davis, 1987）交叉分解。 |
 
 > [!sample-panel]- 样本与材料快照
@@ -217,8 +226,8 @@ updated: 2026-12-18
 > | 模拟与游戏 | 2 | 151 | 111 | 0.34 | 0.01 |
 > | 计算机辅助教学（CAI） | 11 | 557 | 566 | 0.31 | 0.14 |
 > | [[Programmed Instruction\|程序教学]]（Programmed instruction） | 4 | 285 | 220 | 0.18 | 0.10 |
-> | 辅导 | 2 | 218 | 125 | 0.50 | 0.12 |
-> | 学习层级（Learning hierarchies） | 1 | 15 | 24 | 0.19 | 0.00 |
+> | [[Tutoring Interventions\|辅导]] | 2 | 218 | 125 | 0.50 | 0.12 |
+> | [[Learning Hierarchies Approach\|学习层级]]（Learning hierarchies） | 1 | 15 | 24 | 0.19 | 0.00 |
 > | [[Mastery Learning\|掌握学习]]（Mastery learning） | 3 | 106 | 104 | 0.50 | 0.08 |
 > | [[Co-Teaching\|协同教学]]（Team teaching） | 1 | 41 | 41 | 0.06 | 0.00 |
 > | [[Homework\|家庭作业]] | 2 | 44 | 110 | 0.43 | 0.08 |
@@ -256,8 +265,8 @@ updated: 2026-12-18
 > [!sub-claim] 2. 教师在课堂上的教学过程（0.62）比家庭社会因素（0.38）影响更大
 
 > [!evidence-grid] 学校效能争论的实证脉络
-> - **传统投入产出研究的局限** 过去三十年间，Coleman et al. (1966) 与 Jencks et al. (1972) 等研究曾提出学校和教师对提升学业成效有限的论断。
-> - **多层模型与学校过程证据** Lee and Bryk (1989) 与 Raudenbush (1988, 1989) 通过[[Hierarchical Linear Model|多层线性模型]]指出此类研究忽视了学校的嵌套层级结构，证实社会阶层在不同聚合层级上效应各异，高中的学术组织方式与[[School Climate Effects|学校氛围]]显著影响学业社会分布；Barr and Dreeben (1983)、Bennett (1976)、Creemers and Scheerens (1989) 及 Rutter et al. (1979) 亦系统揭示了学校内部运作产生效能的具体路径。
+> - **传统投入产出研究的局限** 过去三十年间，[[James S. Coleman|詹姆斯·科尔曼]]等人主导的《[[Coleman Report 1966|教育机会均等报告]]》（Coleman et al., 1966）与 Jencks et al. (1972) 等研究曾提出学校和教师对提升学业成效有限的论断。
+> - **多层模型与学校过程证据** 李与[[Anthony Bryk|安东尼·布赖克]]（Lee & Bryk, 1989）以及 Raudenbush (1988, 1989) 通过[[Hierarchical Linear Model|多层线性模型]]指出此类研究忽视了学校的嵌套层级结构，证实社会阶层在不同聚合层级上效应各异，高中的学术组织方式与[[School Climate Effects|学校氛围]]显著影响学业社会分布；Barr and Dreeben (1983)、Bennett (1976)、Creemers and Scheerens (1989) 及[[Michael Rutter|迈克尔·拉特]]等人（Rutter et al., 1979）亦系统揭示了学校内部运作产生效能的具体路径。
 
 > [!stat-cards] 宏观归类效应量对比
 > - **0.62** 教师通常可控的学习过程或呈现方式
@@ -282,14 +291,14 @@ updated: 2026-12-18
 > | [[Tracking\|能力分组]] | 0.16 | 低效应 |
 > | 开放与传统班级对比 | 0.12 | 低效应 |
 > | 计算机辅助教学（CAI） | 0.05 | 低效应 |
-> | 取消种族隔离（Desegregation） | 0.01 | 接近零效应 |
+> | [[School Desegregation\|取消种族隔离]]（Desegregation） | 0.01 | 接近零效应 |
 > | [[Class Size\|班级规模]] | -0.09 | 微弱负效应 |
 > | [[Programmed Instruction\|程序教学]]（Programmed instruction） | -0.14 | 负效应 |
 
 > [!feature] 连续体解释的三重边界警示
 > - **非线性与边际递减律** 成就提升不遵循简单线性累加，而遵循沃尔伯格（Walberg, 1981）引入的柯布—道格拉斯函数，初期快速增长后迅速趋于平缓；知识亦常通过构建高阶结构来重新解释旧信息与吸纳新信息（辨识知识模式胜过百科全书式堆砌）。具体案例呈明显阈值非线性：每日看电视 10 小时以内与学业呈微弱正相关，超过 10 小时则逐步负向（Graue et al., 1983; Paschal et al., 1984）；[[Class Size|班级规模]]从数百人降至 25 人呈线性微增，降至 15 人以下则呈指数级增长（Glass & Smith, 1979）。
 > - **教育目的的多维性** 社会常以布劳迪（Broudy, 1988）所称的复制性（replicative）与应用性（applicative）标准以及就业队列筛选功能评价学校，而忽视联想性（associative）与解释性（interpretive）运用、[[Creativity|创造力]]、减压、社会化与热爱学习等生产性育人功能。
-> - **跨国适用边界** 美澳研究结论高度一致，但 Heyneman and Loxley (1983) 基于 29 国 52,252 名小学生、12,085 名教师与 2,710 个班级的研究表明，低收入国家的学业成就受学生[[Socioeconomic Status|社会经济地位]]影响更大，受学校与[[Teacher Quality|教师质量]]影响更小，因此连续体结论不可直接外推至欠发达非英语国家。
+> - **跨国适用边界** 美澳研究结论高度一致，但[[Stephen P. Heyneman|斯蒂芬·海涅曼]]与洛克斯利（Heyneman & Loxley, 1983）基于 29 国 52,252 名小学生、12,085 名教师与 2,710 个班级的研究表明，低收入国家的学业成就受学生[[Socioeconomic Status|社会经济地位]]影响更大，受学校与[[Teacher Quality|教师质量]]影响更小，因此连续体结论不可直接外推至欠发达非英语国家。
 
 ---
 
