@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 27
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -56,11 +56,12 @@ related_facts:
 related_methods: []
 related_persons:
   - "[[Clark A. Chinn]]"
+  - "[[Manu Kapur]]"
   - "[[Ton de Jong]]"
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-12-12
 > - **1998–2013** 任教于罗格斯大学（Rutgers University），与[[Clark A. Chinn\|克拉克·钦]]等密切合作，深耕科学课堂中的复杂系统因果表征与探究支架。
 > - **2007** 与 Ravit Golan Duncan、Clark A. Chinn 联名在《教育心理学家》（*Educational Psychologist*）发表文章，系统反驳 Kirschner, Sweller, & Clark (2006) 关于最小指导教学失败的论调，成为当代学习科学发展史的代表性[[Document|文献]]。
 > - **2014–至今** 加盟印第安纳大学担任杰出教授，当选国际学习科学学会（ISLS）主席，主持多项 [[National Science Foundation\|NSF]] 资助的人工智能协作探究项目。
-> - **2018** 与马努·卡普尔等联合提炼基于[[Problem Solving\|问题解决]]与[[Productive Failure\|生产性失败]]的时序教学模型。
+> - **2018** 与[[Manu Kapur|马努·卡普尔]]等联合提炼基于[[Problem Solving\|问题解决]]与[[Productive Failure\|生产性失败]]的时序教学模型。
 > - **2023** 与 [[Ton de Jong]] 等联合发表《Let’s talk evidence》，共同参与整合探究与[[Direct Instruction\|直接教学]]协同[[Paradigm\|范式]]。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023)]]
 
 ---

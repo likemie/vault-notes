@@ -10,10 +10,10 @@ aliases:
 summary: "认知心理学与教学设计中的自主建构范式，由杰罗姆·布鲁纳系统提出，主张让学生通过自主探究概念例证领悟学科基本结构；经 Alfieri et al. 元分析解构，确立无指导纯发现成效低下而辅以支架的增强型引导式发现优于传统直接讲授"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 36
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - instructional-design
   - learning-science
@@ -58,13 +58,17 @@ related_methods:
   - "[[Pre-test and Post-test]]"
 related_instruments: []
 related_persons:
+  - "[[Jerome Bruner]]"
   - "[[Richard E. Mayer]]"
   - "[[Ton de Jong]]"
   - "[[Deanna Kuhn]]"
+  - "[[Yong Zhao]]"
   - "[[David Klahr]]"
-related_facts: []
+related_facts:
+  - "[[HighScope Preschool Curriculum Comparison Study]]"
 related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
 confidence: high
 status: active
 created: 2026-09-21
@@ -74,7 +78,7 @@ updated: 2026-12-19
 ---
 
 > [!def] Discovery Learning
-> **发现学习（Discovery Learning）** 是认知心理学与现代[[Instructional Design|教学设计]]中的[[Constructivist Paradigm|建构主义]]教学取向，由认知心理学家杰罗姆·布鲁纳（Jerome S. Bruner）在 1960 年代系统提出。该取向主张学习者通过自主操纵材料、探索案例、提出假设与反思归纳，自发领悟概念规律或学科基本结构，认为深刻的内化源于学习者运用归纳推理自主发现概念的过程，区别于被动接受外界讲授。经半个多世纪的理论论争与实验检验，学界将其严格区分为两类[[Paradigm|范式]]：
+> **发现学习（Discovery Learning）** 是认知心理学与现代[[Instructional Design|教学设计]]中的[[Constructivist Paradigm|建构主义]]教学取向，由认知心理学家[[Jerome Bruner|杰罗姆·布鲁纳]]（Jerome S. Bruner）在 1960 年代系统提出。该取向主张学习者通过自主操纵材料、探索案例、提出假设与反思归纳，自发领悟概念规律或学科基本结构，认为深刻的内化源于学习者运用归纳推理自主发现概念的过程，区别于被动接受外界讲授。经半个多世纪的理论论争与实验检验，学界将其严格区分为两类[[Paradigm|范式]]：
 > 1. **无指导纯发现学习（Unassisted / Pure Discovery Learning）** 教师不提供外部提示、解释或程序约束，放任学生在开放情境中自发试错摸索；
 > 2. **增强型引导式发现（Assisted / Guided Discovery Learning）** 教师或教学系统提供结构化情境、[[Scaffolding|脚手架]]提示与关键解释，引导学生在约束边界内经历自主归纳与验证（Alfieri et al., 2011；[[Argument_DeJong_2023_ERR|De Jong et al., 2023, pp. 4–5]]）。
 
@@ -250,4 +254,4 @@ updated: 2026-12-19
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_DeJong_2023_ERR|De Jong et al. (2023)]] — 反驳[[Direct Instruction|直接教学]]垄断论，评析 Alfieri et al. (2011) 的[[Meta-analysis|元分析]]与 Mayer (2004)，区分无指导与有指导发现，确立有支架的发现学习在概念建构上的优势。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 结合高瞻学前追踪（Schweinhart & Weikart, 1997）与科学 CVS 迁移追踪（Dean & Kuhn, 2007），说明发现学习在长期适应与延迟迁移上优于直接教学（pp. 72–79）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 结合[[HighScope Preschool Curriculum Comparison Study|高瞻学前追踪]]（Schweinhart & Weikart, 1997）与科学 CVS 迁移追踪（Dean & Kuhn, 2007），说明发现学习在长期适应与延迟迁移上优于直接教学（pp. 72–79）。

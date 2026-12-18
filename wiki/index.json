@@ -5647,6 +5647,17 @@
     ]
   },
   {
+    "title": "Aesthetic Contemplation",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Aesthetic Contemplation.md",
+    "aliases": [
+      "审美静观",
+      "无意志静观",
+      "纯粹静观",
+      "Will-less Contemplation"
+    ]
+  },
+  {
     "title": "Aesthetic Education",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Aesthetic Education.md",
@@ -7591,6 +7602,16 @@
     ]
   },
   {
+    "title": "Platonic Ideas",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Platonic Ideas.md",
+    "aliases": [
+      "柏拉图理念",
+      "柏拉图式理念",
+      "Platonic Idea"
+    ]
+  },
+  {
     "title": "Play Drive",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Play Drive.md",
@@ -8209,6 +8230,16 @@
       "戏剧之善",
       "舞台道德自律",
       "theatralisch gut"
+    ]
+  },
+  {
+    "title": "Thing-in-Itself",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Thing-in-Itself.md",
+    "aliases": [
+      "自在之物",
+      "物自体",
+      "Ding an sich"
     ]
   },
   {
@@ -39192,6 +39223,16 @@
     ]
   },
   {
+    "title": "Manu Kapur",
+    "type": "person",
+    "path": "wiki/persons/switzerland/Manu Kapur.md",
+    "aliases": [
+      "Kapur, M.",
+      "马努·卡普尔",
+      "卡普尔"
+    ]
+  },
+  {
     "title": "Norberto Bottani",
     "type": "person",
     "path": "wiki/persons/switzerland/Norberto Bottani.md",
@@ -48340,6 +48381,17 @@
       "Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit",
       "The Work of Art in the Age of Mechanical Reproduction",
       "机械复制时代的艺术品"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "The World as Will and Representation",
+    "type": "fact",
+    "path": "wiki/facts/germany/The World as Will and Representation.md",
+    "aliases": [
+      "Die Welt als Wille und Vorstellung",
+      "作为意志和表象的世界",
+      "WWR"
     ],
     "subtype": "event"
   },
@@ -57566,6 +57618,16 @@
     "subtype": "organization"
   },
   {
+    "title": "HighScope Educational Research Foundation",
+    "type": "fact",
+    "path": "wiki/facts/us/HighScope Educational Research Foundation.md",
+    "aliases": [
+      "High/Scope Educational Research Foundation",
+      "高瞻教育研究基金会"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Homebrew Computer Club",
     "type": "fact",
     "path": "wiki/facts/us/Homebrew Computer Club.md",
@@ -57946,6 +58008,17 @@
       "美国全国州长协会",
       "全美州长协会",
       "NGA"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "National Institute for Direct Instruction",
+    "type": "fact",
+    "path": "wiki/facts/us/National Institute for Direct Instruction.md",
+    "aliases": [
+      "国家直接教学研究所",
+      "直接教学国家研究所",
+      "NIFDI"
     ],
     "subtype": "organization"
   },
@@ -59440,6 +59513,17 @@
     "subtype": "program"
   },
   {
+    "title": "DISTAR",
+    "type": "fact",
+    "path": "wiki/facts/us/DISTAR.md",
+    "aliases": [
+      "Direct Instruction System for Teaching Arithmetic and Reading",
+      "算术及阅读直接教学系统",
+      "Reading Mastery"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "DreamBox Learning",
     "type": "fact",
     "path": "wiki/facts/us/DreamBox Learning.md",
@@ -59681,6 +59765,19 @@
     "aliases": [
       "开端计划",
       "Head Start Program"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "HighScope Preschool Curriculum Comparison Study",
+    "type": "fact",
+    "path": "wiki/facts/us/HighScope Preschool Curriculum Comparison Study.md",
+    "aliases": [
+      "High/Scope Preschool Curriculum Comparison Study",
+      "高瞻学前课程比较研究",
+      "伊普西兰蒂高瞻学前课程追踪研究",
+      "高瞻学前追踪",
+      "Ypsilanti Preschool Curriculum Comparison Study"
     ],
     "subtype": "program"
   },
@@ -60445,6 +60542,18 @@
       "STAR Project",
       "Project STAR",
       "田纳西学生教师成就比项目"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Terman Life Cycle Study of Children with High Ability",
+    "type": "fact",
+    "path": "wiki/facts/us/Terman Life Cycle Study of Children with High Ability.md",
+    "aliases": [
+      "特曼高能力儿童生命周期研究",
+      "特曼生命周期研究",
+      "Terman Life Cycle Study",
+      "Terman Study"
     ],
     "subtype": "program"
   },

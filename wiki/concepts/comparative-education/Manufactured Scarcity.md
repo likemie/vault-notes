@@ -45,7 +45,7 @@ updated: 2026-12-19
 ---
 
 > [!def] Manufactured Scarcity
-> **人为稀缺（Manufactured Scarcity）** 在比较教育语境中特指理想社会机会的人为稀缺及其分配机制，即通过文化传统、社会等级秩序与选拔制度将“值得追求的职业、学校与地位”限定在极少数顶层位置，从而在全社会激发持续的[[Zero-Sum Competition|零和竞争]]。[[Yong Zhao|赵勇]]（Yong Zhao）指出，这一结构源自东亚数千年的儒家传统与[[Civil Service Examination|科举制度]]遗产，是驱动家长高度重视并重金投入教育、学生高强度学习、集中标准化课程与[[High-Stakes Testing|高利害测验]]体系运转的深层动力。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 90–92)]]
+> **人为稀缺（Manufactured Scarcity）** 在比较教育语境中特指理想社会机会的人为稀缺及其分配机制，即通过文化传统、社会等级秩序与选拔制度将值得追求的职业、学校与地位限定在极少数顶层位置，从而在全社会激发持续的[[Zero-Sum Competition|零和竞争]]。[[Yong Zhao|赵勇]]（Yong Zhao）指出，这一结构源自东亚数千年的儒家传统与[[Civil Service Examination|科举制度]]遗产，是驱动家长高度重视并重金投入教育、学生高强度学习、集中标准化课程与[[High-Stakes Testing|高利害测验]]体系运转的深层动力。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 90–92)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向将社会成功定义为攀登单一金字塔顶端的文化与制度构造，使所有人追逐有限的优质职位、重点学校与顶尖大学。
@@ -55,7 +55,7 @@ updated: 2026-12-19
 > [!citation-card] 赵勇论东亚教育动员的深层动力
 > 这一要素源自数千年的儒家传统与科举制度：理想机会的人为稀缺及其分配机制。儒家传统使人们相信只有一类职位值得追求，且获得该职位的唯一途径是通过考试。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, p. 90)]]
 >
-> *This ingredient is a legacy from the thousands of years of Confucianism and the Imperial Exam: the manufactured scarcity of desirable opportunities and the mechanism to distribute them. The Confucian tradition convinced people that there is only one type of position worth pursuing and the only way to [[Achieve|achieve]] the position is through passing exams.*
+> *This ingredient is a legacy from the thousands of years of Confucianism and the Imperial Exam: the manufactured scarcity of desirable opportunities and the mechanism to distribute them. The Confucian tradition convinced people that there is only one type of position worth pursuing and the only way to achieve the position is through passing exams.*
 
 > [!boundary]- 概念边界
 > - 区别于 客观资源匮乏：即便当代社会高回报职业种类已大幅扩展，只要文化观念仍将体面成功绑定于少数顶尖职业与名校，人为稀缺依然持续运作。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, p. 91)]]
@@ -64,9 +64,9 @@ updated: 2026-12-19
 ---
 
 > [!feature] 人为稀缺的制度与文化构件
-> - **窄化的理想职业观** 传统儒家文化将官职同时绑定于权力、物质财富与社会声望，当代社会虽已职业多元化，但“唯有少数职业值得追求”的观念依然延续，导致大量人群涌向同一窄道。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 90–91)]]
-> - **渗透性等级思维（Hierarchical Thinking）** 儒家文化中的等级排序深入权力、收入乃至日常座次与消费选择，使人们认为不存在具有内在价值的位置，自我价值只能通过超越他人、攀升下一层级来确认。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, p. 91)]]
-> - **努力胜于能力的科举公平信念** 科举制度被视为透明、客观的贤能选拔机制（Young, 1958），塑造了“无论出身与天赋，只要足够刻苦便可通过考试改变命运”的普遍信念，将教育塑造成向上社会流动的唯一通道（Cheng, 2011; Stevenson & Stigler, 1994）。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 91–92)]]
+> - **窄化的理想职业观** 传统儒家文化将官职同时绑定于权力、物质财富与社会声望，当代社会虽已职业多元化，但唯有少数职业值得追求的观念依然延续，导致大量人群涌向同一窄道。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 90–91)]]
+> - **渗透性等级思维** 儒家文化中的等级排序深入权力、收入乃至饭桌座次、时尚品牌、餐馆、旅游景点与学校选择，使人们认为不存在具有内在价值的位置，自我价值只能通过超越他人、攀升下一层级来确认。
+> - **努力胜于能力的科举公平信念** 科举制度被视为透明、客观的贤能选拔机制（Young, 1958），塑造了无论出身与天赋、只要足够刻苦便可通过考试改变命运的普遍信念，将教育塑造成“向上社会流动的唯一路径与个人未来的唯一希望”（Cheng, 2011, p. 24; Stevenson & Stigler, 1994）。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 91–92)]]
 
 ---
 

@@ -10,7 +10,7 @@ aliases:
 summary: "教学与学习任务在目标清晰度、操作算法、信息充分性与评价标准上的规范化程度。任务沿良构到劣构的连续谱分布，调节着学生的认识论信念与自我调节学习；微观任务结构与师生对话质量构成了超越宏观教学方法粗暴标签化的实质决定机理。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 33
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -42,10 +42,13 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Paradigm]]"
   - "[[Wicked Problem]]"
+  - "[[Unproductive Success]]"
+  - "[[Productive Failure]]"
   - "[[Dialogue in Education]]"
   - "[[Variable]]"
   - "[[Metacognition]]"
   - "[[Operationalization]]"
+  - "[[Side Effects]]"
 related_theories: []
 related_methods:
   - "[[Experimental Research]]"
@@ -54,11 +57,13 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Nicholas Hans]]"
+  - "[[Manu Kapur]]"
 related_facts:
   - "[[Independent Schools Initiative]]"
 related_arguments:
   - "[[Argument_Lodewyk_2007_EducPsych]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
 confidence: high
 status: active
 created: 2026-08-19
@@ -176,7 +181,7 @@ updated: 2026-12-19
 > > 探讨教学应遵循从明确规则到开放探究的线性阶梯，还是以真实[[Wicked Problem|劣构问题]]解决激活深层概念重构。
 > >
 > > - **先良构讲授派** 强调先行提供标准算法与明确规则，以快速提升学生初期在良构任务上的程序解题成功率并控制认知负荷（[[Argument_Lodewyk_2007_EducPsych|Lodewyk, 2007, pp. 311, 324]]）。
-> > - **先复杂探索后讲授派** 援引马努·卡普尔（Manu Kapur）等人的数学准实验（Kapur, 2014, 2016; Kapur & Bielaczyc, 2012）指出，直接教学组虽在初期解决良构问题时表现更佳，却出现[[Unproductive Success|非生产性成功]]，倾向仅产出所授标准解法；先尝试解决复杂数学问题再听讲的[[Productive Failure|生产性失败]]组在解法多样性与深层概念理解任务上最终反超（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 76–78]]）。
+> > - **先复杂探索后讲授派** 援引[[Manu Kapur|马努·卡普尔]]（Manu Kapur）等人的数学准实验（Kapur, 2014, 2016; Kapur & Bielaczyc, 2012）指出，直接教学组虽在初期解决良构问题时表现更佳，却出现[[Unproductive Success|非生产性成功]]，倾向仅产出所授标准解法；先尝试解决复杂数学问题再听讲的[[Productive Failure|生产性失败]]组在解法多样性与深层概念理解任务上最终反超（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 76–78]]）。
 
 > [!warning|limits] 适用局限
 > 任务结构的划分具有相对性与情境依赖性；面对复杂综合课题，良构子任务常嵌套于劣构母任务之中。若脱离教师具体的[[Dialogue in Education|课堂对话]]质量与过程性支架，单纯分析纸面任务文本的结构化程度无法完全解释学生的实际认知参与深度。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 44–45)]]
@@ -213,7 +218,7 @@ updated: 2026-12-19
 > | [[Advance Organizers]] | 概念 | 良构任务常通过先行组织者提供清晰框架以降低理解难度。 |
 > | [[Scoring Rubrics]] | 概念 | 量规透明度是区分良构任务与劣构任务的关键[[Operationalization\|操作化]]维度。 |
 > | [[Productive Failure]] | 概念 | 先置复杂劣构任务探索再讲授的教学序列，对照先讲授良构任务的深层迁移差异。 |
-> | [[Unproductive Success]] | 概念 | 直接教学在良构任务上取得短期高分却伴随深层概念理解不足的典型副作用。 |
+> | [[Unproductive Success]] | 概念 | 直接教学在良构任务上取得短期高分却伴随深层概念理解不足的典型[[Side Effects\|副作用]]。 |
 
 ---
 

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: canada
 person_region: "canada"
-person_related_count: 30
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -34,29 +34,36 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Community of Inquiry]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Visible Learning]]"
   - "[[Surface and Deep Learning]]"
   - "[[Evidence-Based Education]]"
+  - "[[SOLO Taxonomy]]"
   - "[[Objective Spirit]]"
   - "[[Problem Solving]]"
   - "[[Bildung]]"
   - "[[Metacognition]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Learning Strategies]]"
-  - "[[SOLO Taxonomy]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Popper's Three Worlds Theory]]"
-related_methods: []
+related_methods:
+  - "[[Cohort Study]]"
 related_persons:
   - "[[Karl Popper]]"
   - "[[James Madison]]"
+  - "[[Siegfried Engelmann]]"
   - "[[Marlene Scardamalia]]"
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
-related_facts: []
+related_facts:
+  - "[[Ford Foundation]]"
+  - "[[HighScope Preschool Curriculum Comparison Study]]"
+  - "[[Follow-Through Study]]"
 related_arguments:
   - "[[Argument_Rømer_2018_EPT]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Qvortrup_2015_Paideia]]"
 confidence: high
@@ -84,7 +91,7 @@ updated: 2026-12-19
 > - **1959** 获得美国威斯康星大学[[James Madison|麦迪逊]]分校心理学博士学位。
 > - **1960s** 早期在伊利诺伊大学厄巴纳-香槟分校（University of Illinois at Urbana-Champaign, UIUC）投身于学前弱势儿童的补偿教育研究，与[[Siegfried Engelmann|齐格弗里德·恩格尔曼]]（Siegfried Engelmann）合作提出高结构化的早期[[Direct Instruction|直接教学]]方案。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, p. 68)]]
 > - **1969–2000s** 加入多伦多大学安大略教育研究院（OISE），与玛琳·斯卡达马利亚（[[Marlene Scardamalia]]）展开长期科研合作，系统研究书面语表达的认知过程，并联合开发计算机支持的有意学习环境（CSILE）。
-> - **1981–1986** 与米迪安·库兰德（Midian Kurland）重新分析[[Follow-Through Study|跟进计划]]数据，反驳官方报告与福特基金会独立审查组的结论，主张模型间存在显著差异且直接教学与行为分析均为学业分测验赢家（Bereiter & Kurland, 1981）；此后亦撰文回应高瞻学前追踪研究对直接教学的质疑（Bereiter, 1986）。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 68, 73)]]
+> - **1981–1986** 与米迪安·库兰德（Midian Kurland）重新分析跟进计划数据，反驳官方报告与[[Ford Foundation|福特基金会]]独立审查组的结论，主张模型间存在显著差异且直接教学与行为分析均为学业分测验赢家（Bereiter & Kurland, 1981）；此后亦撰文回应[[HighScope Preschool Curriculum Comparison Study|高瞻学前追踪]]研究对直接教学的质疑（Bereiter, 1986）。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Zhao, 2018, pp. 68, 73)]]
 > - **2002** 出版标志性学术专著《知识时代的教育与心智》（*Education and Mind in the Knowledge Age*），系统吸收[[Popper's Three Worlds Theory|波普尔三世界理论]]，确立[[Knowledge Building Theory|知识建构]]的[[Epistemology|认识论]]基础。
 > - **2000s 后** 从 OISE 荣休，作为国际知识建构与创新技术研究所（IKIT）核心学者，持续推动知识建构共同体在全球课堂的教学实验。
 
@@ -118,7 +125,7 @@ updated: 2026-12-19
 
 > [!influence-path] 影响路径
 > - **理论路径** 与斯卡达马利亚共同创立[[Knowledge Building Theory|知识建构理论]]，深刻影响了学习科学（Learning Sciences）的学术议程，确立了以学习共同体、观点改善与概念[[Artefact|人工制品]]为核心的现代[[Constructivist Paradigm|建构主义范式]]。
-> - **循证教学论中介** 贝莱特对[[Popper's Three Worlds Theory|波普尔三世界理论]]的引介直接启发了[[John Hattie|约翰·哈蒂]]（Hattie, 2009）在《[[Visible Learning|可见的学习]]》中的理论建构。哈蒂沿用了贝莱特的分析进路，将[[Surface and Deep Learning|表层学习]]对应于世界一物理信息、深层学习对应于世界二心理加工、建构性理解对应于世界三概念理论建构。
+> - **[[Evidence-Based Teaching|循证教学论]]中介** 贝莱特对[[Popper's Three Worlds Theory|波普尔三世界理论]]的引介直接启发了[[John Hattie|约翰·哈蒂]]（Hattie, 2009）在《[[Visible Learning|可见的学习]]》中的理论建构。哈蒂沿用了贝莱特的分析进路，将[[Surface and Deep Learning|表层学习]]对应于世界一物理信息、深层学习对应于世界二心理加工、建构性理解对应于世界三概念理论建构。
 > - **课程哲学批判审议** 贝莱特对波普尔哲学的教育学移植，成为当代[[Didaktik|欧陆教学论]]与批判教育哲学家（[[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Rømer_2018_EPT|Rømer, 2018]]）剖析[[Evidence-Based Education|循证教育]]去内容化困境与[[Epistemology|认识论]]偏差的核心参照。
 
 > [!evidence-grid-a] 相关研究索引
@@ -127,7 +134,7 @@ updated: 2026-12-19
 ---
 
 > [!person-network] 关系网络
-> - **早期直接教学搭档** [[Siegfried Engelmann|齐格弗里德·恩格尔曼]] — 早期在伊利诺伊大学厄巴纳-香槟分校共同研发直接教学方案的搭档，此后贝赖特仍在跟进计划数据重分析与回应高瞻追踪研究中为直接教学辩护（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 68, 73]]）。
+> - **早期直接教学搭档** [[Siegfried Engelmann|齐格弗里德·恩格尔曼]] — 早期在伊利诺伊大学厄巴纳-香槟分校共同研发直接教学方案的搭档，此后贝赖特仍在跟进计划数据重分析与回应高瞻[[Cohort Study|追踪研究]]中为直接教学辩护（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 68, 73]]）。
 > - **长期科研搭档** 玛琳·斯卡达马利亚（[[Marlene Scardamalia]]）— 长期科研搭档，共同发展[[Knowledge Building Theory|知识建构理论]]与国际知识建构联盟。
 > - **科学哲学渊源** [[Karl Popper|卡尔·波普尔]]（Karl Popper）— 批判理性主义哲学家，其[[Popper's Three Worlds Theory|三世界理论]]与客观知识演化观为贝莱特后期思想提供了哲学支撑。
 > - **循证教学引述者** [[John Hattie|约翰·哈蒂]]（John Hattie）— 在可见学习中直接采纳贝莱特对波普尔三世界与容器意识理论的解说，构建其认知分层教学模型。

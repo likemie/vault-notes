@@ -7,7 +7,7 @@ aliases:
 summary: "学习科学与教学设计中的前置探究时序模型，指在正式直接讲授前让学生先行尝试解决复杂的劣构问题，通过挫折激活先验图式并暴露认知盲区，为后续显性讲授创设最佳认知准备状态，进而促进深层概念理解与长效远迁移"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 43
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -61,6 +61,7 @@ related_methods:
   - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Manu Kapur]]"
   - "[[Marcia C. Linn]]"
   - "[[Cindy E. Hmelo-Silver]]"
 related_facts: []
@@ -80,7 +81,7 @@ updated: 2026-12-19
 在学习科学与现代[[Instructional Design|教学设计]]领域，“生产性失败”（Productive Failure, PF），亦称有成效的失败或启发式失败，指一种先于正式概念讲授而让学生自主探索解决复杂、[[Wicked Problem|劣构问题]]（Ill-structured Problems）的时序教学[[Paradigm|范式]]。
 
 > [!def] Productive Failure
-> 生产性失败由马努·卡普尔（Manu Kapur）系统提出，并在丹尼尔·施瓦茨（Daniel L. Schwartz）与约翰·布兰斯福德（John D. Bransford）关于“未来学习准备”（Preparation for Future Learning, PFL）理论的基础上发展成熟。该模式主张：在向学习者系统讲授标准科学定理、公式或规范算法之前，首先设计具有认知挑战性的复杂任务让学生尝试解决；即便学生在初期探索中无法独立得出正确答案并遭遇策略受挫，这种真实的试错体验能够有效激活个体的先验知识图式、暴露出既有朴素直觉的认知盲区与边界，进而催生出强烈的认识求知欲与[[Metacognition\|元认知]]反思；随后由教师适时跟进显性[[Direct Instruction\|直接教学]]，完成核心概念的系统统整与模型升华（Kapur, 2016；[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 8]]）。
+> 生产性失败由[[Manu Kapur|马努·卡普尔]]（Manu Kapur）系统提出，并在丹尼尔·施瓦茨（Daniel L. Schwartz）与约翰·布兰斯福德（John D. Bransford）关于“未来学习准备”（Preparation for Future Learning, PFL）理论的基础上发展成熟。该模式主张：在向学习者系统讲授标准科学定理、公式或规范算法之前，首先设计具有认知挑战性的复杂任务让学生尝试解决；即便学生在初期探索中无法独立得出正确答案并遭遇策略受挫，这种真实的试错体验能够有效激活个体的先验知识图式、暴露出既有朴素直觉的认知盲区与边界，进而催生出强烈的认识求知欲与[[Metacognition\|元认知]]反思；随后由教师适时跟进显性[[Direct Instruction\|直接教学]]，完成核心概念的系统统整与模型升华（Kapur, 2016；[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 8]]）。
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向“先探索生成、后讲授统整”的时序学习机制，它是将受挫转化为深层认知重组的[[Scaffolding\|脚手架]]，有别于放任学生盲目失败。
@@ -162,7 +163,7 @@ updated: 2026-12-19
 > [!concept-proposition] 命题一｜前置[[Wicked Problem|劣构问题]]探究通过激活先验图式与暴露直觉盲区为后续显性讲授创设最佳认知准备状态
 > **认识准备与图式激活维度** 探讨探索与讲授的时序因果逻辑，阐明为何“先探索后讲授”能促成比“单纯[[Direct Instruction\|直接讲授]]”更深的概念理解。
 
-> [!claim] Kapur, M.
+> [!claim] [[Manu Kapur|Kapur, M.]]
 > **探索前置对深层认知架构的激活功能** 当学生在掌握正式概念前先行解决复杂问题时，他们不仅在尝试解题，更在积极构建对问题深层结构的心理表征。即便学生提出的解法在数学或物理上不成熟，这一生成过程使他们能够辨明问题的关键[[Variable\|变量]]及其相互关系。当教师随后提供标准讲解时，学生能够将科学概念直接与自身探索中体会到的概念维度进行精准对接，从而促成深层概念整合。（Kapur, 2016；引自 [[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 8]]）
 
 > [!claim] Schwartz, D. L. & Bransford, J. D.
@@ -207,7 +208,7 @@ updated: 2026-12-19
 
 > [!dev-timeline] 概念演变
 > - **1998 — 未来学习准备（PFL）与“适当时机”理论提出** 施瓦茨与布兰斯福德发表经典文章《讲述的适当时机》（A Time for Telling），通过认知心理学实验首次论证：在显性讲授前让学生分析数据并对比案例，能极大促进后续讲授的吸收效率与远迁移。（Schwartz & Bransford, 1998）
-> - **2008–2012 — 生产性失败（Productive Failure）概念正式创立** 马努·卡普尔在新加坡数学与物理教学中开展系列现场[[Randomised Controlled Trials\|随机对照试验]]，正式提出“生产性失败”概念，实证确立“先探究解决[[Wicked Problem|劣构问题]] ➔ 后显性讲授”在概念理解上显著超越“先直接讲授 ➔ 后练习巩固”。（Kapur, 2008, 2012）
+> - **2008–2012 — 生产性失败（Productive Failure）概念正式创立** [[Manu Kapur|马努·卡普尔]]在新加坡数学与物理教学中开展系列现场[[Randomised Controlled Trials\|随机对照试验]]，正式提出“生产性失败”概念，实证确立“先探究解决[[Wicked Problem|劣构问题]] ➔ 后显性讲授”在概念理解上显著超越“先直接讲授 ➔ 后练习巩固”。（Kapur, 2008, 2012）
 > - **2016 — 认知与情感整合机制的理论集大成** 卡普尔在《教育心理学家》（Educational Psychologist）发表权威综述，系统解构生产性失败在激活先验知识、暴露直觉缺陷、激发认识驱动力以及重组概念表征四个认知维度的运行规律。（Kapur, 2016）
 > - **2018–2021 — 跨学科扩散与数字化自适应拓展** 生产性失败被广泛引入物理、化学、生物学及计算机科学教育，研究者开始利用[[Computer Simulation\|计算机模拟]]平台与人工智能技术为学生在前置探索阶段提供动态支架，防止过度挫败。（Hmelo-Silver, Kapur, & Hamstra, 2018）
 > - **2023 — 全面化解探究与直接教学二元对立的循证基石** De Jong et al. 在《教育研究评论》（ERR）发表里程碑综述，将生产性失败作为连接[[Inquiry-Based Learning\|探究式学习]]与直接教学的核心时序[[Paradigm\|范式]]，系统反驳直接教学绝对优越论，确立了两种取向功能互补的现代[[Instructional Design|教学设计]]框架。（[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, pp. 8–10]]）
@@ -254,8 +255,8 @@ updated: 2026-12-19
 > > [!metax-ma]- 3 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Keith & Frese (2008) | Productive failure | 24 | 2,183 | 24 | 0.44 |  |
-> > | Sinha & Kapur (2021) | Problem solving then instruction | 53 | NA | 166 | 0.36 |  |
+> > | Keith and Frese (2008) | Productive failure | 24 | 2,183 | 24 | 0.44 |  |
+> > | Sinha and Kapur (2021) | Problem solving then instruction | 53 | NA | 166 | 0.36 |  |
 > > | Darabi et al. (2018) | Productive failure | 12 | NA | 23 | 0.43 |  |
 
 > [!empirical-divider]

@@ -7,7 +7,7 @@ aliases:
 summary: "学习科学与教学研究中的概念，指短期内最大化学生记忆任务或良构问题解题表现、却未能同步促成深层概念理解与长程情境迁移的教学干预结果，用以揭示课堂教学的即时成效与长期发展之间的张力。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -32,6 +32,7 @@ related_methods:
   - "[[Experimental Research]]"
 related_instruments: []
 related_persons:
+  - "[[Manu Kapur]]"
   - "[[Deanna Kuhn]]"
   - "[[David Klahr]]"
   - "[[Yong Zhao]]"
@@ -47,7 +48,7 @@ updated: 2026-12-19
 ---
 
 > [!def] Unproductive Success
-> 非生产性成功（Unproductive Success）由瑞士苏黎世联邦理工学院学习科学与高等教育教授马努·卡普尔（Manu Kapur）提出，用以刻画一类在短期内最大化学生任务表现、却未能同步最大化长期学习的教学干预结果。学生可以在记忆任务或程序化解题中展现高水平表现，却对自身所执行的操作缺乏相应的深层理解；此外，短期内快速习得的知识与技能也可能难以迁移至真实情境。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Kapur, 2016, p. 290; 引自 Zhao, 2018, pp. 77–78)]]
+> 非生产性成功（Unproductive Success）由瑞士苏黎世联邦理工学院学习科学与高等教育教授[[Manu Kapur|马努·卡普尔]]（Manu Kapur）提出，用以刻画一类在短期内最大化学生任务表现、却未能同步最大化长期学习的教学干预结果。学生可以在记忆任务或程序化解题中展现高水平表现，却对自身所执行的操作缺乏相应的深层理解；此外，短期内快速习得的知识与技能也可能难以迁移至真实情境。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Kapur, 2016, p. 290; 引自 Zhao, 2018, pp. 77–78)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向课堂教学中的即时表现与长程学习分离的现象，即短期测验得分或任务完成度较高，但深层概念理解、新异方案探索与延迟迁移表现相对薄弱。

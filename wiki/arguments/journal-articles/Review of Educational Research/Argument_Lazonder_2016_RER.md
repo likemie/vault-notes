@@ -72,7 +72,9 @@ related_instruments: []
 related_persons:
   - "[[Ton de Jong]]"
   - "[[David Klahr]]"
+  - "[[Manu Kapur]]"
   - "[[John Dewey]]"
+  - "[[Jerome Bruner]]"
   - "[[Deanna Kuhn]]"
   - "[[Paul A. Kirschner]]"
   - "[[John Sweller]]"
@@ -89,14 +91,14 @@ sources:
 part_of:
 status: active
 created: 2026-11-28
-updated: 2026-12-12
+updated: 2026-12-19
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lazonder_2016_RER"
 argument_key: "Argument_Lazonder_2016_RER"
 argument_display_title: "Meta-analysis of inquiry-based learning: Effects of guidance"
 argument_kind: "journal-article"
-argument_related_count: 57
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -128,7 +130,7 @@ issuing_organization: ""
 > | **探究学习指导类型学（Typology of Inquiry Learning Guidance）**<br>[[Scaffolding]] | 依据托恩·[[Ton de Jong\|德容]]（Ton de Jong）与阿德·拉宗德（Ard W. Lazonder）的分类框架（T. De Jong & Lazonder, 2014），按具体性由低到高划分过程约束、状态概览、提示、启发线索、脚手架与解释六类指导，将命名混杂的干预统一映射至单一维度以检验具体性调节假设。 |
 > | **双空间搜索科学发现模型（Scientific Discovery as Dual Search, SDDS）**<br>[[Scientific Reasoning]] | 依据[[David Klahr\|大卫·克拉尔]]（David Klahr）与凯文·邓巴（Kevin Dunbar）的模型（Klahr & Dunbar, 1988），将科学推理拆解为假设生成、实验设计与证据评估三个迭代过程，刻画各年龄段学习者的推理能力基线与指导需求。 |
 > | **[[Cognitive Load Theory\|认知负荷理论]]与工作记忆限制**<br>[[Cognitive Load Theory]] | 解释无指导探究为何易耗尽[[Working Memory\|工作记忆]]容量而阻碍长时记忆编码（Kirschner et al., 2006），并构成检验高具体性指导是否必然带来更大促学效应这一隐含假设的理论对照。 |
-> | **表现与学习的不对等（Incommensurability between Learning and Performance）**<br>[[Productive Failure]] | 援引马努·卡普尔（Manu Kapur）与尼古拉·鲁梅尔（Nikol Rummel）的区分（Kapur & Rummel, 2012），解释为何高具体性指导能即时提升探究任务期的产品表现，却在撤除教学情境后的事后测验中未能转化为更高的长期学习优势。 |
+> | **表现与学习的不对等（Incommensurability between Learning and Performance）**<br>[[Productive Failure]] | 援引[[Manu Kapur\|马努·卡普尔]]（Manu Kapur）与尼古拉·鲁梅尔（Nikol Rummel）的区分（Kapur & Rummel, 2012），解释为何高具体性指导能即时提升探究任务期的产品表现，却在撤除教学情境后的事后测验中未能转化为更高的长期学习优势。 |
 
 > [!warrant]- 理论如何支撑论证
 > 发展心理学关于[[Scientific Reasoning|科学推理]]的证据显示，儿童自 5 岁起即具备基础探究准备度，但青少年乃至成人在高阶推理环节仍存明显短板，从而引出三项递进假设：第一，有指导探究在学习活动、表现成功度与学习成果上整体优于无指导探究；第二，呼应认知负荷观点，更高具体性的指导预期带来更大效应；第三，结合指导类型学的受众设定，低龄学习者预期更受益于脚手架与解释等高具体性指导，而高龄学习者预期更受益于过程约束等低具体性支持。三维度元分析呈现出具体性仅调节即时表现、不调节学习成果与跨年龄效应的分化格局，表现与学习不对等机制为这一实证结果提供了直接解释。
@@ -211,7 +213,7 @@ issuing_organization: ""
 >
 > - **1960 年代：[[Discovery Learning|发现学习]]运动聚焦科学内容习得**
 >
->   受杰罗姆·布鲁纳（Jerome S. Bruner）影响（Bruner, 1961; Bruner et al., 1956），探究方法在发现学习运动中得到大规模推广，当时主要被视作习得学科概念内容的有效途径。
+>   受[[Jerome Bruner|杰罗姆·布鲁纳]]（Jerome S. Bruner）影响（Bruner, 1961; Bruner et al., 1956），探究方法在发现学习运动中得到大规模推广，当时主要被视作习得学科概念内容的有效途径。
 >
 > - **2000 年代以来：科学过程技能培养重新居于核心**
 >

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 31
+person_related_count: 36
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Evidence-Based Education]]"
   - "[[Direct Instruction]]"
+  - "[[Unproductive Success]]"
   - "[[Curriculum Narrowing]]"
   - "[[Achievement Gap]]"
   - "[[Heterogeneity]]"
@@ -51,6 +52,8 @@ related_facts:
   - "[[PISA]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Every Student Succeeds Act]]"
+  - "[[Reading First]]"
+  - "[[Thalidomide Tragedy]]"
   - "[[TIMSS]]"
   - "[[OECD]]"
   - "[[National Assessment of Educational Progress]]"
@@ -59,6 +62,8 @@ related_arguments:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
   - "[[Argument_Zhao_2017_JEC]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
 confidence: high
 status: active
 created: 2026-05-04
@@ -105,7 +110,7 @@ updated: 2026-12-19
 ---
 
 > [!person-thesis] 主张一｜教育干预的有效性与副作用具有内生不可分离性，缺乏副作用监测会令改革陷入循环试错
-> 教育研究在推进[[Evidence-Based Education|循证教育]]时借鉴了医学的 RCT 等因果检验工具，却遗漏了与临床疗效并行的副作用强制披露与监测制度。正如药物遵循“是药三分毒”规律，任何教育干预都可能同时产生收益与伤害、因群体异质性而利此害彼、付出大于收益的代价，甚至在未达成预期疗效时直接制造严重损害。以美国 NCLB 为例，该法案既未能兑现缩小[[Achievement Gap|学业差距]]与实现全民达标的承诺，反而诱发了[[Curriculum Narrowing|课程窄化]]、作弊丑闻、排斥弱势学生、教师士气受挫与[[Educational Privatisation|教育私有化]]加速；由于决策者未能将这些后果识别为测验问责的内生副作用，2015 年的 ESSA 仍全盘延续了 NCLB 的基本处方。在联邦[[Reading First|阅读优先]]项目的复盘中，赵勇进一步界分了 RCT 作为证据质量保障工具的技术边界与整体长期的副作用评估哲学，并借 1937 年磺胺酏剂与沙利度胺灾难催生现代医学全周期监管的历史，论证教育领域亟须建立类似药品审批的副作用评估与报告机制。[[Argument_Zhao_2017_JEC|(Zhao, 2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 15–17, 30–41)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 49–58)]]
+> 教育研究在推进[[Evidence-Based Education|循证教育]]时借鉴了医学的 RCT 等因果检验工具，却遗漏了与临床疗效并行的副作用强制披露与监测制度。正如药物遵循“是药三分毒”规律，任何教育干预都可能同时产生收益与伤害、因群体异质性而利此害彼、付出大于收益的代价，甚至在未达成预期疗效时直接制造严重损害。以美国 NCLB 为例，该法案既未能兑现缩小[[Achievement Gap|学业差距]]与实现全民达标的承诺，反而诱发了[[Curriculum Narrowing|课程窄化]]、作弊丑闻、排斥弱势学生、教师士气受挫与[[Educational Privatisation|教育私有化]]加速；由于决策者未能将这些后果识别为测验问责的内生副作用，2015 年的 ESSA 仍全盘延续了 NCLB 的基本处方。在联邦[[Reading First|阅读优先]]项目的复盘中，赵勇进一步界分了 RCT 作为证据质量保障工具的技术边界与整体长期的副作用评估哲学，并借 1937 年磺胺酏剂与[[Thalidomide Tragedy|沙利度胺灾难]]催生现代医学全周期监管的历史，论证教育领域亟须建立类似药品审批的副作用评估与报告机制。[[Argument_Zhao_2017_JEC|(Zhao, 2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 15–17, 30–41)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 49–58)]]
 >
 > > [!thesis-quote] *What Works May Hurt: Side Effects in Education*（2018, Ch. 2）
 > > 随机对照试验是把控证据质量的工具，用来确保证据无偏、有效、可靠、可重复、可推广。它能帮我们确认疗效证据靠不靠谱，却决定不了治疗本身会带来什么后果。人体是个复杂的有机生命系统，一种疗法可能在改善身体某一部位的同时，伤及另一部位。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 49–50)]]

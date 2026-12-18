@@ -10,10 +10,10 @@ title: "Argument_Anderson_2016_Verso_Ch04"
 argument_key: "Argument_Anderson_2016_Verso_Ch04"
 argument_display_title: "Imagined Communities: Reflections on the Origin and Spread of Nationalism · Ch04"
 argument_kind: "book-chapter"
-argument_related_count: 43
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: "Imagined Communities: Reflections on the Origin and Spread of Nationalism"
 publisher: "Verso"
 year: 2016
@@ -33,19 +33,24 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Political Baptism of the Lower Classes]]"
   - "[[Falsification]]"
+  - "[[Student Attitude]]"
   - "[[Horizontal Comradeship]]"
   - "[[Enlightenment]]"
   - "[[Uti Possidetis]]"
+  - "[[Alienation]]"
   - "[[Print-Language]]"
   - "[[Administrative Vernacular]]"
+  - "[[Bureaucracy]]"
   - "[[Colonial Militia]]"
   - "[[Climatic Determinism]]"
   - "[[National Character]]"
   - "[[Brazilian Exceptionalism]]"
   - "[[Printer-Journalist]]"
+  - "[[Causality]]"
   - "[[Epistemology]]"
   - "[[Champ]]"
   - "[[Print-Capitalism]]"
+  - "[[World Spirit]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
@@ -59,6 +64,7 @@ related_persons:
   - "[[José de San Martín]]"
   - "[[Alexandre Pétion]]"
   - "[[Carlos III]]"
+  - "[[Manu Kapur]]"
   - "[[Jean-Jacques Rousseau]]"
   - "[[Johann Gottfried von Herder]]"
   - "[[Marquis of Pombal]]"
@@ -67,6 +73,7 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts:
   - "[[Bourbon Reforms]]"
+  - "[[Schulen im Team]]"
   - "[[Túpac Amaru Rebellion]]"
   - "[[Haitian Revolution]]"
   - "[[Dunmore's Proclamation]]"
@@ -79,7 +86,7 @@ sources:
 part_of: "[[Argument_Anderson_2016_Verso]]"
 status: draft
 created: 2026-11-11
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
@@ -131,10 +138,10 @@ updated: 2026-12-07
 
 > [!sub-claim] 2. 白人地主抢先夺权首要在于防范黑奴与原住民起义
 
-> [!citation-card] 现代民族主义与下层阶级的政治受洗
+> [!citation-card] 现代民族主义与[[Political Baptism of the Lower Classes|下层阶级的政治受洗]]
 > 真正现代意义上的民族主义的到来，是与下层阶级的政治受洗紧密相连的……尽管民族主义运动有时敌视民主，但它们在视野上无一例外都具有民粹主义色彩，并试图将下层阶级引入政治生活。其最典型的形式是：焦躁不安的中产阶级和知识分子领袖，试图唤醒并引导大众阶级的能量，以支持新建国家。（pp. 49–50）
 >
-> *The arrival of nationalism in a distinctively modern sense was tied to the political baptism of the lower classes . . . Although sometimes hostile to democracy, nationalist movements have been invariably populist in outlook and sought to induct lower classes into political life. In its most typical version, this assumed the shape of a restless middle-class and intellectual leadership trying to sit up and channel popular class energies into support for the new states.*
+> *The arrival of nationalism in a distinctively modern sense was tied to the political baptism of the lower classes . . . Although sometimes hostile to democracy, nationalist movements have been invariably populist in outlook and sought to induct lower classes into political life. In its most typical version, this assumed the shape of a restless middle-class and intellectual leadership trying to [[Schulen im Team|sit]] up and channel popular class energies into support for the new states.*
 
 > [!warrant] 平民政治受洗假说与克里奥尔寡头自保机制的理论对立
 > 英国学者[[Tom Nairn|汤姆·内恩]]提出过著名的[[Political Baptism of the Lower Classes|平民受洗说]]。他借用洗礼的宗教比喻，认为现代民族主义之所以出现，是因为新兴中产阶级和知识分子面对外部资本主义的压力，必须借助通俗语言动员下层民众。他们把广大底层平民“邀请进入历史”，赋予大众国民身份与政治权利，把平民的能量化为抵抗帝国的力量。
@@ -160,10 +167,10 @@ updated: 2026-12-07
 > **理论解读** 这一连串历史节点证实，西属美洲独立运动从开端起就带有鲜明的阶层自保性质。土生白人精英在宗主国军队无法提供安全庇护后，为了防止既有社会秩序和庄园私产被底层起义推翻，抢先建立了独立政权（pp. 50–51）。
 
 > [!timeline] 玻利瓦尔废奴曲折与[[José de San Martín|圣马丁]]塑造国民政治修辞（1810–1821）
-> 独立运动领袖面对底层群体时态度复杂多变。这一过程说明平民并未自动获得公民地位，但也展现了政治口号如何塑造跨阶级的国家认同：
+> 独立运动领袖面对底层群体时[[Student Attitude|态度]]复杂多变。这一过程说明平民并未自动获得公民地位，但也展现了政治口号如何塑造跨阶级的国家认同：
 > - **1810 开明私德与投身独立** 加拉加斯建立自治政府宣布独立。[[Simón Bolívar|西蒙·玻利瓦尔]]率先释放自家奴隶，但并未触动整个社会的庄园奴隶制（p. 51, n. 12）。
-> - **1814–1816 阶级反噬与阵地沦陷** 西班牙王室军许诺“投奔国王即可换取自由”，策动黑奴反扑。独立军惨败，原住民与黑奴大量倒向保皇军。玻利瓦尔慨叹黑人起义比西班牙军队危险千倍，被迫流亡海地（pp. 50–51）。
-> - **1816–1818 外力借重与战时承诺** 为获得海地总统[[Alexandre Pétion|亚历山大·佩蒂翁（Alexandre Pétion）]]援助的军舰与枪械，玻利瓦尔立下全面废奴的誓言。1818年重返加拉加斯后，他兑现战时承诺，号召黑奴参军换取自由（p. 51, n. 12）。
+> - **1814–1816 奴隶反扑与阵地沦陷** 西班牙王室军许诺“投奔国王即可换取自由”，策动黑奴反扑。独立军惨败，原住民与黑奴大量倒向保皇军。玻利瓦尔慨叹黑人起义比西班牙军队危险千倍，被迫流亡海地（pp. 50–51）。
+> - **1816–1818 外力借重与战时承诺** 为获得海地总统[[Alexandre Pétion|亚历山大·佩蒂翁]]（Alexandre Pétion）援助的军舰与枪械，玻利瓦尔立下全面废奴的誓言。1818年重返加拉加斯后，他兑现战时承诺，号召黑奴参军换取自由（p. 51, n. 12）。
 > - **1821 寡头自保与立法退缩** 当选大哥伦比亚共和国总统后，面对白人庄园主阶层的激烈反对，玻利瓦尔只能退让妥协，仅让国会通过了一部温和法令，规定奴隶新生子女成年后享有自由，避免全面废除奴隶制（p. 51, n. 12）。
 > - **1821 圣马丁重塑原住民为秘鲁公民** [[José de San Martín|何塞·德·圣马丁]]率军攻克利马后颁发法令，宣布“今后土著不得被称为印第安人，统称为秘鲁人”；当目睹西班牙工头殴打原住民苦力时，他勃然大怒。在底层大众大多不识字的情况下，圣马丁用这种政治号召，把原住民拉入了[[Horizontal Comradeship|横向同志情谊]]的共同体想象中（pp. 51–52, 65）。
 > 
@@ -190,7 +197,7 @@ updated: 2026-12-07
 > [!sub-claim] 2. 险恶交通与直航贸易禁令将各辖区封锁为孤立空间
 
 > [!warrant] 地理险阻与专卖禁令把各辖区封锁为彼此孤立的经济岛屿
-> 西属美洲领土极其辽阔，在工业革命之前的交通条件下，跨区域往来极其艰难。从布宜诺斯艾利斯坐船到阿卡普尔科要漂泊四个多月，走陆路去波哥大要走整整九个月。西班牙王室推行的专卖政策更严厉禁止美洲各辖区之间直接通商，所有货物必须先运到西班牙本土港口转口。这一制度强行把各个管区切成互不往来的经济孤岛，加深了彼此的封闭与疏离（pp. 54–55）。
+> 西属美洲领土极其辽阔，在工业革命之前的交通条件下，跨区域往来极其艰难。从布宜诺斯艾利斯坐船到阿[[Manu Kapur|卡普尔]]科要漂泊四个多月，走陆路去波哥大要走整整九个月。西班牙王室推行的专卖政策更严厉禁止美洲各辖区之间直接通商，所有货物必须先运到西班牙本土港口转口。这一制度强行把各个管区切成互不往来的经济孤岛，加深了彼此的封闭与[[Alienation|疏离]]（pp. 54–55）。
 
 > [!row-contrast] 殖民时代西属美洲主要中心城市间的交通周期与空间阻隔
 > | 旅行路线 | 交通方式 | 正常耗时 | 地理与制度阻隔机制 |
@@ -204,7 +211,7 @@ updated: 2026-12-07
 > 1810年独立战争爆发后，拉美革命领袖共同确立了[[Uti Possidetis|保持占有]]状态原则（uti possidetis），规定新国家的合法领土以1810年西班牙各总督区与检审法院辖区为界。这一原则让殖民管区顺理成章地变成了现代国界，但也注定了早期大型联邦的解体命运。玻利瓦尔苦心维系的大哥伦比亚共和国仅仅维持了十几年，就顺着旧总督辖区的边界，迅速分裂为委内瑞拉、哥伦比亚与厄瓜多尔三国；南方的拉普拉塔联合省同样碎裂为今天的阿根廷、乌拉圭、巴拉圭与玻利维亚。这表明殖民时期长期形成的行政边界，在土生白人心中拥有远比宏大政治联邦更深厚的认同（pp. 54–55）。
 
 > [!case] 巴拉圭瓜拉尼语印刷与耶稣会教化区的历史遗产
-> 在西属美洲各国中，巴拉圭是一个非常特殊的例子。17世纪初，耶稣会士在拉普拉塔河流域建立了高度自治的[[Jesuit Reductions|巴拉圭耶稣会教化区]]，保护瓜拉尼原住民不受殖民地庄园主的劳役盘剥。耶稣会士为瓜拉尼语创制了拉丁拼音，印制双语读物，使瓜拉尼语罕见地获得了[[Print-Language|印刷语言]]的地位。1767年西班牙王室颁布[[Expulsion of the Jesuits 1767|西属美洲驱逐耶稣会令]]，强行将这片区域划归拉普拉塔总督区管辖；但此时距独立战争只剩下一代人的时间，短短几十年的行政合并无法磨灭巴拉圭独特的语言与社会传统。拉美独立后，巴拉圭迅速脱离布宜诺斯艾利斯自立门户，形成了一个以双语印刷和闭关自守为特色的独特国家（p. 66, n. 52）。
+> 在西属美洲各国中，巴拉圭是一个非常特殊的例子。17世纪初，耶稣会士在拉普拉塔河流域建立了高度自治的[[Jesuit Reductions|巴拉圭耶稣会教化区]]，保护瓜拉尼原住民不受殖民地庄园主的劳役盘剥。耶稣会士为瓜拉尼语创制了拉丁拼音，印制双语读物，使瓜拉尼语罕见地获得了[[Print-Language|印刷语言]]的地位。1767年西班牙王室颁布[[Expulsion of the Jesuits 1767|西属美洲驱逐耶稣会]]令，强行将这片区域划归拉普拉塔总督区管辖；但此时距独立战争只剩下一代人的时间，短短几十年的行政合并无法磨灭巴拉圭独特的语言与社会传统。拉美独立后，巴拉圭迅速脱离布宜诺斯艾利斯自立门户，形成了一个以双语印刷和闭关自守为特色的独特国家（p. 66, n. 52）。
 
 > [!sub-claim] 3. 单纯的经济市场与行政划界无法自发催生神圣的国家忠诚
 
@@ -239,7 +246,7 @@ updated: 2026-12-07
 > [!sub-claim] 3. 垂直与横向调任的双重封锁将土生官员禁锢为本土命运共同体
 
 > [!warrant] 升迁天花板与出生宿命：局限的巡游孕育出同胞纽带
-> 现代官僚制度在美洲殖民地被扭曲变样。西班牙王室极度戒备美洲土生白人：在1813年之前的170任总督中，只有4个是美洲出生的白人；独立前夕墨西哥的土生白人人口是半岛人的70倍，却只有1名土生白人主教。土生白人面临着双重封锁：既不能升官去马德里中央任职（垂直封锁），也不能调往其他殖民管区当差（横向封锁）。来自西班牙本土的半岛官员可以在马德里、利马、卡塔赫纳甚至各省之间跨大洋调动，而美洲土生官员的最高顶点只能是出生的本省首府。这种狭小的官场流动，让土生官员在身边共事的同僚身上，体会到一种共同的宿命：无论在语言、宗教还是教养上与欧洲人多么一致，只要降生在美洲，就注定成不了“真正的西班牙人”；而反过来，半岛出生的官员也就成不了“真正的美洲人”。除了文官调动，18世纪后半叶推行的[[Colonial Militia|殖民地民兵制]]也起到了类似的作用。西班牙王室养不起庞大的跨洋常备军，只能在美洲当地招募土生白人担任民兵军官。这种守土保乡的军事经历，不仅培育出了玻利瓦尔等独立军事领袖，更直接为后来的各个共和国组建了军队骨干。原先冰冷的行政辖区，就这样被赋予了守卫家园的情感（pp. 58–60, n. 35）。
+> 现代[[Bureaucracy|官僚制]]度在美洲殖民地被扭曲变样。西班牙王室极度戒备美洲土生白人：在1813年之前的170任总督中，只有4个是美洲出生的白人；独立前夕墨西哥的土生白人人口是半岛人的70倍，却只有1名土生白人主教。土生白人面临着双重封锁：既不能升官去马德里中央任职（垂直封锁），也不能调往其他殖民管区当差（横向封锁）。来自西班牙本土的半岛官员可以在马德里、利马、卡塔赫纳甚至各省之间跨大洋调动，而美洲土生官员的最高顶点只能是出生的本省首府。这种狭小的官场流动，让土生官员在身边共事的同僚身上，体会到一种共同的宿命：无论在语言、宗教还是教养上与欧洲人多么一致，只要降生在美洲，就注定成不了“真正的西班牙人”；而反过来，半岛出生的官员也就成不了“真正的美洲人”。除了文官调动，18世纪后半叶推行的[[Colonial Militia|殖民地民兵制]]也起到了类似的作用。西班牙王室养不起庞大的跨洋常备军，只能在美洲当地招募土生白人担任民兵军官。这种守土保乡的军事经历，不仅培育出了玻利瓦尔等独立军事领袖，更直接为后来的各个共和国组建了军队骨干。原先冰冷的行政辖区，就这样被赋予了守卫家园的情感（pp. 58–60, n. 35）。
 
 > [!sub-claim] 4. 宗主国捏造气候退化与血统污染学说，为制度性歧视提供合法借口
 
@@ -253,7 +260,7 @@ updated: 2026-12-07
 > 18世纪的政治实践展现出复杂的思想矛盾。葡萄牙首相[[Marquis of Pombal|庞巴尔侯爵]]在推行[[Pombaline Reforms|庞巴尔改革]]期间（1755–1777年），一方面驱逐耶稣会，另一方面立法禁止用带有种族蔑视的字眼侮辱有色人种臣民。庞巴尔为这项法令辩护时直接援引古罗马帝国的普世公民权传统，绕开了当时启蒙思想界关于自然权利的新潮学说。在官场社会中，更流行的反倒是把卢梭与赫尔德关于气候影响[[National Character|国民性格]]的学说简单化：殖民官员认定，降生在美洲热带环境中的土生白人，即便父母都是欧洲贵族，心智与道德也必然退化堕落，根本无法胜任高级官职。这种歪曲而来的理论偏见，成了宗主国长期把美洲土生白人排斥在权力中枢之外的借口（pp. 62–63, n. 42, n. 43）。
 
 > [!case] 葡属巴西维持统一的制度根基：[[Brazilian Exceptionalism|巴西例外论]]与王室南渡
-> 巴西在拉美独立浪潮中保持庞大版图完整、甚至维持了世袭君主制，与西属美洲的分裂形成了强烈反差。历史学家德卡瓦略指出了[[Brazilian Exceptionalism|巴西例外论]]背后的制度原因：第一是高等教育与印刷的长期垄断。西班牙在美洲殖民地建了23所大学，分散在十几个省份，并且早早设立印刷所，使各省精英形成了本地化的知识圈子；葡萄牙在巴西的三百年里严禁设立任何大学，连印刷机也一概查禁。巴西庄园主子弟要想考取法学学位，必须横跨大西洋到葡萄牙本土的科英布拉大学念书。这批年轻人在同一所大学同窗共读，建立起覆盖全巴西的同学人脉网络，毕业后形成了维护统一的精英集团。第二是土生精英受到宗主国的待遇相对宽容，并未像西属美洲那样遭遇全盘排斥。第三是葡萄牙王室避难南渡：1808年为了躲避拿破仑大军，葡萄牙布拉干萨王室全员迁居里约热内卢，直接把巴西升格为联合王国的首都统治了13年。国王回国时留下王储，加冕为巴西帝国皇帝[[Pedro I of Brazil|佩德罗一世（Pedro I of Brazil）]]。欧洲正统君主制直接扎根巴西，避免了西属美洲群雄割据、各自立国的结局（p. 53, n. 19）。
+> 巴西在拉美独立浪潮中保持庞大版图完整、甚至维持了世袭君主制，与西属美洲的分裂形成了强烈反差。历史学家德卡瓦略指出了[[Brazilian Exceptionalism|巴西例外论]]背后的制度原因：第一是高等教育与印刷的长期垄断。西班牙在美洲殖民地建了23所大学，分散在十几个省份，并且早早设立印刷所，使各省精英形成了本地化的知识圈子；葡萄牙在巴西的三百年里严禁设立任何大学，连印刷机也一概查禁。巴西庄园主子弟要想考取法学学位，必须横跨大西洋到葡萄牙本土的科英布拉大学念书。这批年轻人在同一所大学同窗共读，建立起覆盖全巴西的同学人脉网络，毕业后形成了维护统一的精英集团。第二是土生精英受到宗主国的待遇相对宽容，并未像西属美洲那样遭遇全盘排斥。第三是葡萄牙王室避难南渡：1808年为了躲避拿破仑大军，葡萄牙布拉干萨王室全员迁居里约热内卢，直接把巴西升格为联合王国的首都统治了13年。国王回国时留下王储，加冕为巴西帝国皇帝[[Pedro I of Brazil|佩德罗一世]]（Pedro I of Brazil）。欧洲正统君主制直接扎根巴西，避免了西属美洲群雄割据、各自立国的结局（p. 53, n. 19）。
 
 > [!row-contrast] 西属美洲与葡属巴西在精英培养、行政结构与独立走向上的制度对比
 > | 制度考察维度 | 西班牙属美洲殖民地 | 葡萄牙属巴西殖民地 |
@@ -272,15 +279,15 @@ updated: 2026-12-07
 > [!sub-claim] 1. 北美印刷商与邮政官员联手结盟开拓了大众新闻市场
 
 > [!mechanism] 报业商人和邮政局长联手开拓大众新闻市场
-> 印刷术早在16世纪就传入了新西班牙（墨西哥），但长期被王室和教会垄断，只用来印经书神学。直到18世纪印刷商发现办报纸是赚钱的好生意，报业才在北美迅速爆发。[[Benjamin Franklin|本杰明·富兰克林（Benjamin Franklin）]]就是这种既开印刷所又写稿办报的典型代表（[[Printer-Journalist|印书人兼新闻记者]]）。为了把报纸卖到各地，报人与邮政局长紧密结盟（甚至自己兼任邮长），使印刷所成为北美城镇居民日常议事和交流思想的核心场所（pp. 63–64）。
+> 印刷术早在16世纪就传入了新西班牙（墨西哥），但长期被王室和教会垄断，只用来印经书神学。直到18世纪印刷商发现办报纸是赚钱的好生意，报业才在北美迅速爆发。[[Benjamin Franklin|本杰明·富兰克林]]（Benjamin Franklin）就是这种既开印刷所又写稿办报的典型代表（[[Printer-Journalist|印书人兼新闻记者]]）。为了把报纸卖到各地，报人与邮政局长紧密结盟（甚至自己兼任邮长），使印刷所成为北美城镇居民日常议事和交流思想的核心场所（pp. 63–64）。
 
 > [!sub-claim] 2. 地方报纸将船期物价与官府政令并置，拼贴出同舟共济的共同世界
 
 > [!warrant] 报纸排版与定期发行：市场与政令并列创造出的共同体
-> 早期的美洲报纸起初只是商业市场的附属品。除了转摘欧洲母国的消息，地方小报主要刊登货船什么时候进出港口、本地码头的农产品现货价格，以及总督府的人事任免、本地富商的婚丧嫁娶。在现实生活中，某一艘货船的靠岸跟某一位富商的婚礼没有任何因果关系；但报纸把它们印在同一张纸上，让大家在同一天阅读。加拉加斯的读者在读报时，会自然而然地觉得这些船只、商品、官员和新郎新娘，都属于“我们自己的世界”。正是这种共同阅读的日常体验，悄然催生出了[[Imagined Community|想象的共同体]]（pp. 64–65）。
+> 早期的美洲报纸起初只是商业市场的附属品。除了转摘欧洲母国的消息，地方小报主要刊登货船什么时候进出港口、本地码头的农产品现货价格，以及总督府的人事任免、本地富商的婚丧嫁娶。在现实生活中，某一艘货船的靠岸跟某一位富商的婚礼没有任何[[Causality|因果关系]]；但报纸把它们印在同一张纸上，让大家在同一天阅读。加拉加斯的读者在读报时，会自然而然地觉得这些船只、商品、官员和新郎新娘，都属于“我们自己的世界”。正是这种共同阅读的日常体验，悄然催生出了[[Imagined Community|想象的共同体]]（pp. 64–65）。
 
 > [!case] 加拉加斯报纸的版面拼贴与“我们美洲人”的认同投射
-> 18世纪后期西属美洲的地方报纸，展现了独特的认知构造（[[Epistemology|认识论]]）。一份典型的加拉加斯地方报，版面上排着西班牙国王的最新诏令、加的斯货船的到港日期与可可豆现货价格，旁边还印着本地大庄园主的婚讯和总督府新任命的税吏名单。现实中这艘货船与那场婚礼毫无瓜葛，但报纸把它们拼在同一个版面上，每天送到读者手中。加拉加斯的读者在翻阅这些日常琐事时，直观确认了属于本地的社会生活范围（[[Champ|场域]]）。这种认同有着鲜明的属地特征：住在同一条街上的半岛西班牙官员不屑于读加拉加斯的报纸，而土生白人地主即便去读马德里的报纸，也只会发现宗主国对美洲的死活漠不关心。与此同时，墨西哥城、布宜诺斯艾利斯和波哥大的读者读着各自的地方报纸，心里也清楚在千里之外还有一群境遇相同的读者。早期墨西哥爱国者自称[[Nosotros los Americanos|“我们美洲人”（nosotros los Americanos）]]，把这片大陆称为“我们的美洲”，反映了土生白人对自身美洲出生宿命的共同体认（pp. 64–65, n. 48, n. 49）。
+> 18世纪后期西属美洲的地方报纸，展现了独特的认知构造（[[Epistemology|认识论]]）。一份典型的加拉加斯地方报，版面上排着西班牙国王的最新诏令、加的斯货船的到港日期与可可豆现货价格，旁边还印着本地大庄园主的婚讯和总督府新任命的税吏名单。现实中这艘货船与那场婚礼毫无瓜葛，但报纸把它们拼在同一个版面上，每天送到读者手中。加拉加斯的读者在翻阅这些日常琐事时，直观确认了属于本地的社会生活范围（[[Champ|场域]]）。这种认同有着鲜明的属地特征：住在同一条街上的半岛西班牙官员不屑于读加拉加斯的报纸，而土生白人地主即便去读马德里的报纸，也只会发现宗主国对美洲的死活漠不关心。与此同时，墨西哥城、布宜诺斯艾利斯和波哥大的读者读着各自的地方报纸，心里也清楚在千里之外还有一群境遇相同的读者。早期墨西哥爱国者自称“我们美洲人”（nosotros los Americanos），把这片大陆称为“我们的美洲”，反映了土生白人对自身美洲出生宿命的共同体认（pp. 64–65, n. 48, n. 49）。
 
 > [!sub-claim] 3. 地方报刊赋予土生白人既认同美洲大陆又深植本省的双重意识
 
@@ -328,7 +335,7 @@ updated: 2026-12-07
 > *In the first place, whether we think of Brazil, the USA, or the former colonies of Spain, language was not an element that differentiated them from their respective imperial metropoles. All, including the USA, were creole states, formed and led by people who shared a common language and common descent with those against whom they fought. Indeed, it is fair to say that language was never even an issue in these early struggles for national liberation.*
 
 > [!citation-card] 拉美独立运动防范底层动员的阶级动因
-> 与引导下层阶级融入政治生活相去甚远，在委内瑞拉、墨西哥和秘鲁等重要案例中，最初激发脱离马德里独立的决定性因素之一，是对下层阶级政治动员的恐惧，即对印第安人或黑奴起义的恐惧。（当[[Georg Wilhelm Friedrich Hegel|黑格尔]]所谓的世界精神代理人在1808年征服西班牙时，这种恐惧急剧上升，因为土生白人失去了紧急关头的半岛军事后盾。）……解放者[[Simón Bolívar|玻利瓦尔]]本人曾断言，一场黑人起义比西班牙军队入侵危险千倍。（pp. 50–51）
+> 与引导下层阶级融入政治生活相去甚远，在委内瑞拉、墨西哥和秘鲁等重要案例中，最初激发脱离马德里独立的决定性因素之一，是对下层阶级政治动员的恐惧，即对印第安人或黑奴起义的恐惧。（当[[Georg Wilhelm Friedrich Hegel|黑格尔]]所谓的[[World Spirit|世界精神]]代理人在1808年征服西班牙时，这种恐惧急剧上升，因为土生白人失去了紧急关头的半岛军事后盾。）……解放者[[Simón Bolívar|玻利瓦尔]]本人曾断言，一场黑人起义比西班牙军队入侵危险千倍。（pp. 50–51）
 >
 > *Far from seeking to 'induct the lower classes into political life,' one key factor initially spurring the drive for independence from Madrid, in such important cases as Venezuela, Mexico and Peru, was the fear of 'lower-class' political mobilizations: to wit, Indian or Negro-slave uprisings. . . . The Liberator Bolívar himself once opined that a Negro revolt was 'a thousand times worse than a Spanish invasion.'*
 
