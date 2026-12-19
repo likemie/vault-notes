@@ -5,7 +5,7 @@ aliases:
   - 新熊彼特经济学
   - Neo-Schumpeterian Economics
   - Schumpeterian Economics
-summary: "以 Nelson & Winter（1982）为奠基的经济学流派，将经济变迁视为多样性变异、组织惯例学习、路径依赖与动态选择的演化过程；批判新古典静态均衡假设，为技术轨迹、创新系统、公共动态能力与引领和学习范式提供底层理论基石"
+summary: "以 Nelson & Winter（1982）为代表的经济学流派，将经济变迁视为多样性变异、组织惯例学习、路径依赖与动态选择的演化过程；批判新古典静态均衡假设，为技术轨迹、创新系统、公共动态能力与引领和学习范式提供底层理论基石"
 type: theory
 theory_field: "political-economy-geopolitics"
 theory_related_count: 70
@@ -109,21 +109,21 @@ updated: 2026-12-20
 > - **知识位置** 承接[[Joseph Schumpeter|熊彼特]]创新理论与西蒙[[Bounded Rationality|有限理性]]假说，是Pavitt 产业分类法、[[Technological Trajectories|技术轨迹]]理论、国家[[Systems of Innovation|创新系统理论]]以及现代[[Market Shaping and Creating|市场塑造]]、[[Public Dynamic Capabilities|公共动态能力]]与使命导向政策的底层基石。
 
 > [!claim] 核心判断
-> 经济系统本质上是一个充满多样性（Variety）、持续[[Heterogeneity|异质性]]（Heterogeneity）、路径依赖与累积性学习（Cumulative Learning）的动态演化复杂网络。市场绝非先验给定的自发均衡实体，而是由公共制度、企业策略与社会需求共同演化塑造的结果；公共政策的根本使命不是被动修补[[Market Failure|市场失灵]]，而是主动设定战略方向、培育公共探索与动态能力，推动治理从被动的“支持与衡量”向主动的“[[Lead-and-Learn Paradigm|引领与学习]]”[[Paradigm|范式]]转变。[[Argument_Bogliacino_Pianta_2016_EconPol|(Bogliacino & Pianta, 2016, pp. 153–156)]]; [[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–808)]]; [[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 787–790)]]
+> 经济系统本质上是一个充满多样性（Variety）、持续[[Heterogeneity|异质性]]（Heterogeneity）、路径依赖与累积性学习（Cumulative Learning）的动态演化复杂网络。市场由公共制度、企业策略与社会需求共同演化塑造；公共政策的根本使命在于主动设定战略方向、培育公共探索与动态能力，推动治理从被动的“支持与衡量”向主动的“[[Lead-and-Learn Paradigm|引领与学习]]”[[Paradigm|范式]]转变。[[Argument_Bogliacino_Pianta_2016_EconPol|(Bogliacino & Pianta, 2016, pp. 153–156)]]; [[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–808)]]; [[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 787–790)]]
 
 ---
 
 > [!theory-origin] 理论渊源与思想演进
 > - **理论先驱** [[Friedrich List|弗里德里希·李斯特]]（Friedrich List, 1841）对古典物质资本观的批判奠定了演化经济学关于无形[[Intellectual Capital|智力资本]]跨代积累与国家生产力思想的深层先声；[[Joseph Schumpeter|约瑟夫·熊彼特]]（Joseph Schumpeter）的“[[Creativity|创造性]]破坏”（[[Creative Destruction]]）理论奠定了创新作为资本主义动态引擎的核心地位；[[Herbert A. Simon|赫伯特·西蒙]]（[[Herbert A. Simon|Herbert Simon]]）的[[Bounded Rationality|有限理性]]（Bounded Rationality）理论打破了完全理性的最大化假设；生物演化论提供了“变异–选择–保留”（Variation-Selection-Retention）的演化隐喻。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 5–6)]]
-> - **奠基著作** [[Richard Nelson|理查德·纳尔逊]]与西德尼·温特（Nelson & Winter, 1982）出版里程碑著作《经济变迁的演化理论》（*An Evolutionary Theory of Economic Change*），系统确立了以“组织惯例（Organizational Routines）”替代边际最优、以“市场选择”替代均衡出清的微观–中观演化[[Paradigm|范式]]。
+> - **代表著作** [[Richard Nelson|理查德·纳尔逊]]与西德尼·温特（Nelson & Winter, 1982）出版里程碑著作《经济变迁的演化理论》（*An Evolutionary Theory of Economic Change*），系统确立了以“组织惯例（Organizational Routines）”替代边际最优、以“市场选择”替代均衡出清的微观–中观演化[[Paradigm|范式]]。
 > - **中观拓展与技术范式** 乔瓦尼·多西（Dosi, 1982, 1988）提出技术[[Paradigm|范式]]（Technological Paradigms）与[[Technological Trajectories|技术轨迹]]（Technological Trajectories），基思·帕维特（[[Argument_Pavitt_1984_RP|Pavitt, 1984]]）构建了产业创新分类学，将演化逻辑[[Operationalization|操作化]]为中观产业分析工具。
 > - **技术差距与后发赶超模型** 波斯纳（Posner, 1961）、弗里曼（Freeman, 1963, 1965）与法格伯格（Fagerberg, 1987, 1988）构建技术差距（Technology Gaps）与[[Mimesis|模仿]]滞后模型，证明跨国增长分化取决于本土知识积累，打破了新古典要素禀赋自发趋同假说。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 5–8)]]
 > - **宏观系统与治理转向** [[Chris Freeman|克里斯·弗里曼]]（Freeman, 1987, 1995）与[[Bengt-Åke Lundvall|本格特-奥克·伦德瓦尔]]（Lundvall, 1992）将演化视角拓展至国家[[Systems of Innovation|创新系统]]与长波技术–经济范式调适；[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（[[Argument_Mazzucato_2018_ICC|Mazzucato, 2018]]）与[[Rainer Kattel|莱纳·卡特尔]]（[[Argument_Kattel_Mazzucato_2018_ICC|Kattel & Mazzucato, 2018]]）进一步将其推进为融合韦伯国家能力与熊彼特企业双元能力的主动[[Market Shaping and Creating|市场塑造]]、[[Public Dynamic Capabilities|公共动态能力]]与[[Lead-and-Learn Paradigm|引领与学习范式]]。
 
 > [!dev-timeline] 演化经济学思想演化脉络
 > - **1841/1995 — 思想史先声与李斯特传统** 李斯特批判古典物质资本观，确立国家智力资本与教育培训积累的演化追赶逻辑。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 5–7)]]
-> - **1911/1942 — 熊彼特奠基** 提出创新与企业家精神是打破循环流转的动态力量，阐述创造性破坏机制。
-> - **1982 — 演化经济学正式成型** Nelson and Winter（1982）发表奠基作，建立基于有限理性、搜寻规则与组织惯例的微观演化建模体系。
+> - **1911/1942 — 熊彼特开创** 提出创新与企业家精神是打破循环流转的动态力量，阐述创造性破坏机制。
+> - **1982 — 演化经济学正式成型** Nelson and Winter（1982）发表开创性著作，建立基于有限理性、搜寻规则与组织惯例的微观演化建模体系。
 > - **1984–1988 — 技术范式与产业分类学确立** [[Argument_Pavitt_1984_RP|Pavitt (1984)]] 提出创新模式分类；Dosi（1982, 1988）确立技术范式与技术轨迹理论。
 > - **1987/1995 — [[National Innovation System|国家创新系统]]与长波范式演进** Freeman（1987, 1995）与 Lundvall 将演化视角注入国家与[[Regional Innovation System|区域创新系统]]；[[Argument_Freeman_1995_CJE|Freeman (1995)]]系统论证[[General Purpose Technology|通用技术]]范式引发的制度滞后，确立制度多样性试错避免路径锁定的演化价值。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 17–19)]]
 > - **2016 — 跨国经验微观[[Heterogeneity|异质性]]再验证** [[Argument_Bogliacino_Pianta_2016_EconPol|Bogliacino and Pianta (2016)]] 利用大样本微观数据证实产业间与产业内部持久存在的异质性规律。
@@ -146,7 +146,7 @@ updated: 2026-12-20
 > - **市场与制度选择环境（Selection Environment）**
 >   市场竞争机制与公共规制政策共同构成的筛选压力，决定了不同惯例与技术方案的生存、扩散或淘汰。
 > - **[[Path Dependence|路径依赖]]与技术锁定（Path Dependency & Lock-in）**
->   历史沉淀的前期决策、网络外部性与累积性学习使得技术演进具有强烈的历史依赖特征，易陷入次优锁定。
+>   历史积累的前期决策、网络外部性与累积性学习使得技术演进具有强烈的历史依赖特征，易陷入次优锁定。
 
 > [!contrast-table] 演化经济学 vs 新古典经济学核心范式对照
 > | 比较维度 | 新古典经济学（Neoclassical Economics） | 演化经济学（Evolutionary Economics） |
@@ -191,7 +191,7 @@ updated: 2026-12-20
 ### 命题二　技术轨迹与创新模式差异塑造了产业中观结构的演化规律
 
 > [!concept-lens] 中观分类与技术[[Paradigm|范式]]
-> 产业层面的创新规律并非杂乱无章，而是受制于底层[[Source of Knowledge|知识来源]]与技术机会的轨迹约束。
+> 产业层面的创新规律具有内在结构，受制于底层[[Source of Knowledge|知识来源]]与技术机会的轨迹约束。
 
 > [!claim] Pavitt & Dosi
 > **[[Technological Trajectories|技术轨迹]]决定命题** 产业之间的创新模式差异源于其所处的技术范式与技术轨迹约束。科学基础型产业沿“科学驱动”轨迹演进，供应商主导型产业沿“外部技术采用”轨迹演进；Pavitt 产业分类法在“假定所有行业同质”与“为每个企业单独建模”之间构建了极具解释力的中观[[Operationalization|操作化]]分析工具。[[Argument_Pavitt_1984_RP|(Pavitt, 1984, pp. 343–373)]]; [[Argument_Bogliacino_Pianta_2016_EconPol|(Bogliacino & Pianta, 2016, pp. 155–156)]]
@@ -201,7 +201,7 @@ updated: 2026-12-20
 ### 命题三　技术创新处于极端不确定性之中且具有强烈的路径依赖特征
 
 > [!concept-lens] 激进不确定性与历史锁定
-> 创新活动面对的不是可以进行概率计算的风险，而是无法预知结果的奈特式激进不确定性。
+> 创新活动主要面对无法预知结果的奈特式激进不确定性（区别于可计算概率的风险）。
 
 > [!claim] Nelson & Winter & Mazzucato
 > **激进不确定性与[[Path Dependence|路径依赖]]命题** 颠覆性技术突破充满内在认知盲区与极端失败概率，其发展受制于既有认知结构与沉没成本的路径依赖。单纯依靠私人市场的短期分散投资极易导致技术锁定于既有次优轨道或因风险规避而出现严重投资不足，必须依赖公共部门提供跨周期的[[Patient Capital|耐性资本]]与长期战略方向引导。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–808)]]
@@ -214,11 +214,11 @@ updated: 2026-12-20
 > 彻底解构自由市场自发最优的教条，确立国家在经济演化中的主动建构者地位。
 
 > [!claim] Mazzucato, M.
-> **主动市场塑造与共创命题** 在演化经济学视角下，市场从来不是脱离社会规制的自然产物，而是由国家法律、公共采购、战略性研发资助与企业组织战略共同演化塑造的结果。公共机构通过在早期前沿领域承担高风险、明确未来产业方向，能够有效稳定企业预期，实现对私人资本的战略“挤入”（Crowding in），从而引领经济走向包容性与可持续性转型。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–808)]]
+> **主动市场塑造与共创命题** 在演化经济学视角下，市场由国家法律、公共采购、战略性研发资助与企业组织战略共同演化塑造。公共机构通过在早期前沿领域承担高风险、明确未来产业方向，能够有效稳定企业预期，实现对私人资本的战略“挤入”（Crowding in），从而引领经济走向包容性与可持续性转型。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–808)]]
 
 ---
 
-### 命题五　将企业双元动态能力拓展至公共部门是推动演化经济学迈向“引领与学习”治理范式的必然跃迁
+### 命题五　将企业双元动态能力拓展至公共部门是推动演化经济学迈向“引领与学习”治理范式的必然转向
 
 > [!concept-lens] 演化选择环境与[[Public Dynamic Capabilities|公共动态能力]]
 > 传统演化经济学主要关注企业在既定市场环境中的微观惯例变异与试错，忽视了公共部门自身同样具有演化能力，能够主动开辟搜索空间并重构选择环境。
@@ -246,7 +246,7 @@ updated: 2026-12-20
 > | **激进不确定性与路径依赖** | 揭示颠覆性创新在技术与制度空间中的历史锁定与失败必然性 | 国家重大科技专项论证、清洁能源转型与风险投资管理 | 纳尔逊–温特演化学派; [[Argument_Mazzucato_2018_ICC\|Mazzucato (2018)]] |
 > | **主动市场塑造与共创命题** | 论证国家作为前瞻引领者和市场共创者在推动系统转型中的关键角色 | [[Mission-Oriented Innovation Policy\|使命导向创新政策]]、公共开发性金融投资与公私合作契约设计 | [[Mariana Mazzucato\|马祖卡托（市场塑造理论）]]; Perez (2002) |
 > | **公共动态能力与引领学习** | 综合熊彼特双元动态能力与韦伯国家能力，以三层能力矩阵驱动制度进化 | 突破[[Complexity Paradox\|复杂性悖论]]、国家创新机构改革与敏捷数字化转型 | [[Argument_Kattel_Mazzucato_2018_ICC\|Kattel and Mazzucato (2018)]] |
-> | **长波范式转型与制度多样性** | 阐明通用技术颠覆引发的制度滞后，确立制度多样性试错避免路径锁定的演化价值 | 通用技术范式跃迁、[[National Innovation System\|国家创新体系]]长周期制度重构与宏观政策试验 | [[Argument_Freeman_1995_CJE\|Freeman (1995)]]; Freeman and Perez (1988) |
+> | **长波范式转型与制度多样性** | 阐明通用技术颠覆引发的制度滞后，确立制度多样性试错避免路径锁定的演化价值 | 通用技术范式转型、[[National Innovation System\|国家创新体系]]长周期制度重构与宏观政策试验 | [[Argument_Freeman_1995_CJE\|Freeman (1995)]]; Freeman and Perez (1988) |
 
 ---
 
@@ -273,7 +273,7 @@ updated: 2026-12-20
 > > 演化经济学赋予国家在市场塑造中极其积极的主导角色，受到[[Public Choice Theory|公共选择学派]]与自由主义经济学家的强烈质疑，担忧政府方向设定演化为行政垄断与权力寻租。
 > >
 > > - **Buchanan (2003)** 认为任何偏离自由市场的垂直干预都会沦为利益集团游说的温床。
-> > - **[[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]** 主张以重大社会挑战为靶向“[[Picking the Willing|挑选意愿者]]”、构建分散化探索型公共机构与风险收益对称契约以化解寻租弊端。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–810)]]
+> > - **[[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]** 主张围绕重大社会挑战“[[Picking the Willing|挑选意愿者]]”、构建分散化探索型公共机构与风险收益对称契约以化解寻租弊端。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–810)]]
 >
 > > [!axis] [[New Public Management|新公共管理]]的静态控制 vs 演化动态能力的容错学习
 > > 新公共管理坚持事前[[Cost-Benefit Analysis|成本收益分析]]与防错问责，与演化经济学强调的不确定性探索和组织试错产生激烈冲突。

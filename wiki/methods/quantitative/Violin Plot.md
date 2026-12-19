@@ -59,7 +59,7 @@ updated: 2026-12-20
 > - **[[Unit of Analysis\|分析单位]]** 观测值、被试得分、[[Meta-analysis\|元分析]]效应量、[[Document|文献]]提取指标或模型参数。
 > - **输出形式** 水平或垂直排列的多组对称密度外轮廓，内部内嵌微型箱线图、中位数标记点或散点抖动（Jitter）。
 
-> [!citation-card] 小提琴图的视觉统合逻辑
+> [!citation-card] 小提琴图的视觉整合逻辑
 > 小提琴图将箱线图的汇总统计优势与核密度估计对复杂分布形态的敏感性结合在一起。它能够在一幅图形中清晰揭示被传统五数概括法所掩盖的双峰、多峰与聚类特征，使跨组分布对比更为严密与直观。(Hintze & Nelson, 1998; [[Argument_Jansen_2026_EPR\|Jansen et al., 2026]])
 >
 > *"The violin plot combines the box plot with a rotated kernel density plot to create a visualization that shows the density shape of the data. It is particularly useful when comparing multimodal distributions across multiple categories where a standard box plot would hide clustering features."*

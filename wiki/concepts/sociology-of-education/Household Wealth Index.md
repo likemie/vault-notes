@@ -129,7 +129,7 @@ updated: 2026-12-20
 ---
 
 > [!dev-timeline] 概念演变
-> - **2001 — 资产指数方法的奠基** Filmer 与 Pritchett 在《美国经济评论》（American Economic Review）实证论证利用主成分分析合成家庭资产指数能够替代消费支出，有效估计教育财富差距。
+> - **2001 — 资产指数方法的确立** Filmer 与 Pritchett 在《美国经济评论》（American Economic Review）实证论证利用主成分分析合成家庭资产指数能够替代消费支出，有效估计教育财富差距。
 > - **2004 — DHS 财富指数方法学规范确立** Rutstein 与 Johnson 在《DHS 比较研究报告》中发布标准计算指南，确立了涵盖城市与农村双重权重校正的标准资产五等分编制流程。
 > - **2010s–至今 — 全球大型微观调查全面采纳** [[UNICEF|联合国儿童基金会]]多指标聚类调查（MICS）、[[UNESCO|联合国教科文组织]][[Global Education Monitoring Report|全球教育监测报告]]（GEM Report）及[[World Bank|世界银行]]等机构全面以家庭财富五等分作为教育公平监测的核心分层指标。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 7–8]]）
 

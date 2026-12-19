@@ -81,7 +81,7 @@ updated: 2026-12-20
 > - **软件与通信** 编写了超过 50 万行汇编指令的实时操作系统与防空应用软件；研发专用调制解调器通过电话专线实现数百公里跨节点雷达数据数字传输。
 > - **人机交互接口** 研发带有光笔（Light Gun）与字符生成器的阴极射线管（[[Critical Race Theory|CRT]]）交互显示控制台，操作员可直接在屏幕上圈定雷达目标并下发拦截指令。
 
-> [!citation-card] Mowery 论 [[Sage]] 对计算产业的奠基作用
+> [!citation-card] Mowery 论 [[Sage]] 对计算产业的基础作用
 > SAGE 工程不仅代表了冷战时期国防采购对硬件制造能力的巨额注资，更构成了战后计算机软件开发与实时在线操作系统的发源地；它为 IBM 提供了无与伦比的[[Scaling Up|规模化]]工程制造与复杂系统集成经验。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 174–176)]]
 >
 > *The SAGE project was one of the largest military R&D programs of the Cold War... It provided IBM with enormous manufacturing and engineering experience, while establishing the foundation for real-time computing and software engineering.*
@@ -117,7 +117,7 @@ updated: 2026-12-20
 > [!indicators] 评估指标体系
 > - **国防与工程产出** 制造并部署了 56 台 AN/FSQ-7 双机系统，实现了全美领空长达 25 年的全天候自动化防空雷达监视。
 > - **产业溢出与经济效益** 孵化了磁芯内存、调制解调器、阴极射线管人机交互界面三大核心[[General Purpose Technology|通用技术]]，推动 IBM 成为全球计算机制造产业巨头。
-> - **软件人才生态奠基** [[System Development Corporation|SDC]] 为全美信息产业培养了第一代数千名软件系统架构师与程序员，奠定了美国独立软件产业的人才蓄水池。
+> - **软件人才生态初建** [[System Development Corporation|SDC]] 为全美信息产业培养了第一代数千名软件系统架构师与程序员，奠定了美国独立软件产业的人才蓄水池。
 
 > [!finding-cards] 核心实证结论
 > - **军品极端采购推动新兴通用技术跨越“[[Valley of Death|死亡之谷]]”** [[Sage]] 工程证明，在商业市场尚未显现的前沿技术萌芽期，国防部门作为单一先导首发用户支付巨额性能溢价，能有效分摊高昂的固定研发成本并驱动制造良率爬坡与[[Learning by Doing|干中学]]。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 174–176)]]
@@ -144,11 +144,11 @@ updated: 2026-12-20
 > > SAGE 的防空软件开发经验究竟局限于特定军工系统，还是孵化了整个软件产业的共性范式？
 > >
 > > - **特定军品论** 早期许多军用汇编指令专为电子管硬件定制，难以直接移植到后续晶体管或集成电路商业设备。
-> > - **共性工程奠基论** [[System Development Corporation|SDC]] 在 SAGE 中建立的代码版本控制、模块化分工、程序测试标准以及数千名受训程序员的跨企流动，构成了全美独立软件产业（Software Industry）诞生的组织摇篮。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, p. 29)]]
+> > - **共性工程起步论** [[System Development Corporation|SDC]] 在 SAGE 中建立的代码版本控制、模块化分工、程序测试标准以及数千名受训程序员的跨企流动，构成了全美独立软件产业（Software Industry）诞生的组织摇篮。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, p. 29)]]
 
 > [!lessons] 经验教训与启示
 > - **需求侧战略工程对基础[[General Purpose Technology|通用技术]]的重塑力** 明确且极具雄心的国家战略采购能够突破传统渐进式创新的局限，催生横跨硬件、通信与软件的层叠式互补突破。
-> - **跨部门技术外溢依赖下游企业的[[Co-invention|共同发明]]** 军事超级工程的成果不会自发转化为民用生产力，唯有当下游商业企业具备敏锐的技术[[Absorptive Capacity|吸收能力]]与业务流程重构意愿时，技术溢出方能完成向通用目的技术的收敛。
+> - **跨部门技术外溢依赖下游企业的[[Co-invention|共同发明]]** 军事超级工程的成果不会自发转化为民用生产力，唯有当下游商业企业具备敏锐的技术[[Absorptive Capacity|吸收能力]]与业务流程重构意愿时，技术溢出方能完成向通用目的技术的转化。
 
 ---
 

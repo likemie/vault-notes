@@ -48,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-05
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 > [!def] Learning Outcomes
@@ -79,6 +79,7 @@ updated: 2026-12-17
 > - **目标群体定位** 始终指向受教育的目标群体（多为中小学生或大学生）自身发生的状态改变，而非教师行为、机构投入或研究者结论。
 > - **变化与稳定双重形态** 既包括预期的正向增益或能力提升，也包括既有知识、态度与技能的保持和稳定状态。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 158)]]
 > - **认知与非认知双维结构** 概念外延涵盖读写数理等学科认知学习成就，以及自我调节、协作与交往等方法、个人及社会能力；但实证综合常因数据可得性而偏重前者。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 152–153, 158)]]
+> - **宏观跨国代理测度** 在教育经济学与比较教育宏观研究中，常通过跨国锚定折换整合国际与区域成绩测试分数（如 TIMSS、PIRLS、PISA 等），将学习结果作为国家或地区教育质量与世界教育中心的代理指标（Pritchett, 2001; Hanushek & Woessmann, 2008; Angrist et al., 2021）。[[Argument_Liu_Qiu_2026_JECNUES|(刘骥和丘霖, 2026)]]
 
 ---
 
@@ -116,3 +117,4 @@ updated: 2026-12-17
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 辨析《可见的学习》对 `outcomes` 的双义混用，依据影响导向评估词典确立其操作定义，并以家庭作业与暑期案例说明学科认知测度对非认知成果的遮蔽（pp. 152–153, 158）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 将学业技能、学习意愿与学习热情同列为学校教育的独立学习成果，同时指出既有元分析数据仍局限于技能产出。
+> - [[Argument_Liu_Qiu_2026_JECNUES|刘骥和丘霖 (2026)]] — 整合 TIMSS、PIRLS、PISA 等 8 项国际与区域成绩测试构建统一口径教育指数，将学生学习结果用作衡量 168 个国家或地区教育质量的代理变量。
