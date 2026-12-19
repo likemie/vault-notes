@@ -76,7 +76,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 ---
@@ -256,16 +256,16 @@ updated: 2026-12-08
 ---
 
 > [!entry-map] 条目关联
-
-| 条目 | 类型 | 关系 |
-|:-----|:-----|:-----|
-| [[Student Involvement\|学生涉入]] | 概念 | Astin 的涉入理论奠定了“学生精力投入直接决定产出成效”的基础因果假设。 |
-| [[Academic and Social Integration\|学业与社会融入]] | 概念 | Tinto 的融入理论聚焦心理层面的归属感，与 Kuh 的可观察行为投入构成微观与中观互补。 |
-| [[Cultural Capital\|文化资本]] | 概念 | 家庭文化资本与阶层习性深刻塑造学生能否确立具有前瞻性的策略性投入方向。 |
-| [[Epistemic Agency\|认识主体性]] | 概念 | 现代认识性投入的核心诉求是让学生在[[Man-Computer Symbiosis\|人机协同]]中牢牢掌握评价证据与主张的自主权。 |
-| [[Epistemic Friction\|思维摩擦]] | 概念 | 面对[[Scientific Uncertainty\|认知不确定性]]与探究阻力带来的思维摩擦，是促发深层认知与认识性投入的前提。 |
-| [[College Process Model\|大学过程分析框架]] | 理论 | 学生投入理论构成该框架第二层“投入过程”的行为操作化基础。 |
-| [[Yajun Zheng\|郑雅君]] | 人物 | 拓展投入的方向性维度，并实证揭示精英高校中目标掌控与直觉依赖两类投入模式的学者。 |
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Student Involvement\|学生涉入]] | 概念 | Astin 的涉入理论奠定了“学生精力投入直接决定产出成效”的基础因果假设。 |
+> | [[Academic and Social Integration\|学业与社会融入]] | 概念 | Tinto 的融入理论聚焦心理层面的归属感，与 Kuh 的可观察行为投入构成微观与中观互补。 |
+> | [[Cultural Capital\|文化资本]] | 概念 | 家庭文化资本与阶层习性深刻塑造学生能否确立具有前瞻性的策略性投入方向。 |
+> | [[Epistemic Agency\|认识主体性]] | 概念 | 现代认识性投入的核心诉求是让学生在[[Man-Computer Symbiosis\|人机协同]]中牢牢掌握评价证据与主张的自主权。 |
+> | [[Epistemic Friction\|思维摩擦]] | 概念 | 面对[[Scientific Uncertainty\|认知不确定性]]与探究阻力带来的思维摩擦，是促发深层认知与认识性投入的前提。 |
+> | [[College Process Model\|大学过程分析框架]] | 理论 | 学生投入理论构成该框架第二层“投入过程”的行为操作化基础。 |
+> | [[Yajun Zheng\|郑雅君]] | 人物 | 拓展投入的方向性维度，并实证揭示精英高校中目标掌控与直觉依赖两类投入模式的学者。 |
 
 ---
 

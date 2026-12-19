@@ -55,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-12-13
+updated: 2026-12-19
 ---
 
 ---
@@ -180,11 +180,11 @@ updated: 2026-12-13
 > | [[Mentorship]] | 概念 | 导师通过言传身教与学术生态呵护受训者的深层专业志趣。 |
 > | [[Scientific Mobility]] | 概念 | 专业志趣驱动学者在研究生关键期融入全球学术中心。 |
 > | [[EST Integrated Development]] | 概念 | 拔尖创新人才专业志趣培育是教育科技人才一体化发展的微观心理根基。 |
-> | [[Curriculum Vitae Analysis]] | 方法 | 提取学者专业志趣形成关键时序节点的核心计量分析工具。 |
 > | [[Original Innovation Capability]] | 概念 | 学术志趣是驱动青年人才耐住寂寞实现从 0 到 1 原始创新的核心心理资本。 |
 > | [[Continuous Research Funding]] | 概念 | 延续性资助有效保护学者对核心科学难题的持久探究志趣，抵御短期量化[[Alienation\|异化]]。 |
 > | [[Goal-Controlled Mode]] | 概念 | 目标掌控者在高中阶段即建立起清晰的专业志趣，并将其转化为大学长程规划的核心动力。 |
 > | [[Intuition-Dependent Mode]] | 概念 | 直觉依赖者常因缺乏前期志趣探索机会，在专业选择与学业投入中陷入志趣脱节。 |
+> | [[Curriculum Vitae Analysis]] | 方法 | 提取学者专业志趣形成关键时序节点的核心计量分析工具。 |
 
 ---
 
