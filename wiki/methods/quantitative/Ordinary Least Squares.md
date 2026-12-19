@@ -80,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -257,3 +257,4 @@ updated: 2026-11-11
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 肖（ZhiMin Xiao）等用英格兰 NPD 数据复算 17 项试验：基线[[Pre-test and Post-test\|前测]] OLS 可提升功效，但忽略聚类会低估[[Standard Error\|标准误]]，并推动英国试验统计指南出台。
+> - [[Argument_Liu_Qiu_2026_JECNUES|刘骥和丘霖 (2026)]] — 在控制收入水平、地理特征与人口特征后运用 OLS 回归估计 168 个国家或地区人才指数对人均 GDP（0.041**）、科技指数（0.054***）和教育指数（0.013***）的影响。

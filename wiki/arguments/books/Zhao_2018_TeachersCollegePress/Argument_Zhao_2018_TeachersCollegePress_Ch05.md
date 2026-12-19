@@ -10,7 +10,7 @@ title: "Argument_Zhao_2018_TeachersCollegePress_Ch05"
 argument_key: "Argument_Zhao_2018_TeachersCollegePress_Ch05"
 argument_display_title: "What Works May Hurt: Side Effects in Education · Ch05"
 argument_kind: "book-chapter"
-argument_related_count: 55
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Talent Diversity]]"
   - "[[Creativity]]"
   - "[[Noncognitive Skills]]"
+  - "[[Ecological Metaphor of Educational Outcomes]]"
   - "[[Aptitude-treatment Interactions]]"
   - "[[Grit]]"
   - "[[Direct Instruction]]"
@@ -45,36 +46,34 @@ related_concepts:
   - "[[Productive Failure]]"
   - "[[College and Career Readiness]]"
   - "[[School Leadership]]"
+  - "[[Zone of Desired Effects]]"
   - "[[Self-reported Grades]]"
   - "[[Formative Assessment]]"
   - "[[Grade Retention]]"
-  - "[[Type I and Type II Errors]]"
+  - "[[Critiques of Visible Learning]]"
   - "[[Student Attitude]]"
   - "[[Critical Thinking]]"
   - "[[Problem Solving]]"
   - "[[Social-Emotional Learning]]"
   - "[[Classroom Breaks]]"
+  - "[[Educational Homogenization]]"
   - "[[Heterogeneity]]"
   - "[[Interaction Effect]]"
-  - "[[Student Engagement]]"
-  - "[[Professional Interest]]"
   - "[[Homework]]"
   - "[[Standardized Tests]]"
   - "[[Mimesis]]"
+  - "[[Epistemic Curiosity]]"
   - "[[Extracurricular Activities]]"
-  - "[[Decodification]]"
   - "[[Self-control]]"
   - "[[Rote Learning]]"
-  - "[[Strategic Compliance]]"
+  - "[[Student Engagement]]"
 related_theories:
   - "[[Bloom's Taxonomy]]"
   - "[[Growth Mindset]]"
+  - "[[Self-Determination Theory]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
-  - "[[Analytic Framework]]"
-  - "[[Research Synthesis]]"
-  - "[[Trend Study]]"
   - "[[Meta-meta-analysis]]"
   - "[[Longitudinal Study]]"
 related_instruments: []
@@ -82,19 +81,22 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
   - "[[Ivan Snook]]"
+  - "[[Pierre-Jérôme Bergeron]]"
 related_facts:
   - "[[PISA]]"
   - "[[TIMSS]]"
   - "[[No Child Left Behind Act 2001]]"
+  - "[[Visible Learning Branding and Global Influences]]"
   - "[[Adequate Yearly Progress]]"
   - "[[SAT]]"
 related_arguments:
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Hattie_2015_SOTLP]]"
+  - "[[Argument_Bergeron_2017_MJE]]"
 status: active
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -115,8 +117,8 @@ updated: 2026-12-19
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |---|---|
-> | **教育中的副作用**<br>[[Side Effects]] | 将有效与有害同源的[[Analytic Framework\|分析框架]]推进至多元教育结果权衡层面，揭示单维追逐学业指标对其他育人维度的隐性损耗。（pp. 108, 112–113, 121） |
-> | **结果间生态隐喻** | 借鉴生态学种间交互分类（Odum, 1997），将单个学生视作多维素养共存的生态系统，据此区分竞争、捕食、偏利共生与互利共生四类结果关系。（pp. 110–113） |
+> | **教育中的副作用**<br>[[Side Effects]] | 将有效与有害同源的分析框架推进至多元教育结果权衡层面，揭示单维追逐学业指标对其他育人维度的隐性损耗。（pp. 108, 112–113, 121） |
+> | **结果间生态隐喻**<br>[[Ecological Metaphor of Educational Outcomes]] | 借鉴生态学种间交互分类（Odum, 1997），将单个学生视作多维素养共存的生态系统，据此区分竞争、捕食、偏利共生与互利共生四类结果关系。（pp. 110–113） |
 > | **人才压制与人才多样性**<br>[[Talent Suppression]] / [[Talent Diversity]] | 结合效应量公式对个体变异的压缩、恒定时间约束与[[Aptitude-treatment Interactions\|能力倾向—处理交互作用]]（Aptitude-Treatment Interaction, ATI），剖析同质化提分如何扼杀非规定学科潜能。（pp. 114–117） |
 > | **非认知技能**<br>[[Noncognitive Skills]] | 界定[[Grit\|坚毅]]、自信、好奇心、自我决定等与终身经济、心理及生理福祉强相关的个人特质集合，揭示排他性认知应试对其造成的隐性侵蚀。（pp. 119–120） |
 > | **学业成就**<br>[[Academic Achievement]] | 以规定课程知识与技能掌握度界定学业成绩（参照[[Bloom's Taxonomy\|布鲁姆教育目标分类学]]与加涅学习层次），拆解其同质化、短期化与认知化三重结构属性。（pp. 114–120） |
@@ -132,7 +134,7 @@ updated: 2026-12-19
 > | **媒体与学术话语梳理** | 梳理英国《泰晤士报教育副刊》（*Times Education Supplement*, TES）对《可见的学习》的追踪报道（Mansell, 2008; Evans, 2012）、哈蒂 2008–2015 年系列综合与因素榜单，以及跨国方法学批评文献（[[Argument_Snook_2009_NZJES\|Snook et al., 2009]]; [[Argument_Terhart_2011_JCS\|Terhart, 2011]]; Brown, 2013; Bergeron, 2017）。 |
 > | **跨学科生态类比建模** | 援引生态学家尤金·奥德姆（Eugene Odum）关于生物种间五类互动关系的分类（Odum, 1997），将其转译为教育目标间竞争、捕食、偏利共生与互利共生四类关系并配以损益矩阵（图 5-1）。 |
 > | **统计指标结构解构** | 解构[[Effect Size\|效应量]]计算公式（图 5-2）及[[PISA\|国际学生评估项目]]（Programme for International Student Assessment, PISA）、[[TIMSS\|国际数学和科学趋势研究]]（Trends in International Mathematics and Science Study, TIMSS）的高均值与低变异评价标准，结合人类能力参差剖面（Gardner, 1983, 1993; Sternberg, 1988; Rose, 2016）与 ATI 文献推演同质化副作用。 |
-> | **跨领域实证[[Research Synthesis\|证据综合]]** | 整合认知发展实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）、长期纵向追踪（Kern & Friedman, 2009）、创造力与录取[[Trend Study\|预测研究]]（Pretz & Kaufman, 2015; Cotter et al., 2016）、TIMSS 与 PISA 跨国负相关数据（Sjøberg, 2012; Zhao, 2012a, 2012b）、[[Productive Failure\|生产性失败]]研究（Kapur, 2014, 2016）及非认知技能研究（Duckworth & Yeager, 2015; Brunello & Schlotter, 2010; Levin, 2012）。 |
+> | **跨领域实证证据综合** | 整合认知发展实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）、长期纵向追踪（Kern & Friedman, 2009）、创造力与录取预测研究（Pretz & Kaufman, 2015; Cotter et al., 2016）、TIMSS 与 PISA 跨国负相关数据（Sjøberg, 2012; Zhao, 2012a, 2012b）、[[Productive Failure\|生产性失败]]研究（Kapur, 2014, 2016）及非认知技能研究（Duckworth & Yeager, 2015; Brunello & Schlotter, 2010; Levin, 2012）。 |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
@@ -165,12 +167,12 @@ updated: 2026-12-19
 > [!case] 英国教育杂志和各国政府把哈蒂捧成圣杯（pp. 105–106）
 > - **教育圣杯的媒体加冕** 2008 年，沃里克·曼塞尔（Warwick Mansell）在创刊百年的英国教育杂志《泰晤士报教育副刊》（*TES*）撰文称，教师与教育学者数千年来一直追问“如果只能改变学校体系运转方式的一件事，你会改什么”，而这项据称史上最大规模的教育研究（覆盖逾 **8,000 万名**学生、汇集逾 **5 万项**较小研究）给出了答案，堪称教育界寻找的圣杯乃至“生命、宇宙和万事万物的答案”（Mansell, 2008）。
 > - **叙事初衷与处方化接收的错位** 这部被誉为教学圣杯的著作即当时任教于新西兰奥克兰大学的[[John Hattie|约翰·哈蒂]]出版的《可见的学习：800 余项学业成就相关元分析的综合》（Hattie, 2008）。尽管哈蒂在书中声称希望提供“一个解释性故事，而非一份‘什么有效’的处方”（p. 3），但许多读者与决策者仍将其视作教育领域什么有效或什么最有效的排序清单（Bergeron, 2017）。
-> - **迎合万能药饥渴并席卷全球** 在一个迷信教育万能药的领域里，哈蒂的作品凭借海量数字、对复杂问题的简洁回答以及极具冲击力的呈现方式，精准契合了政策制定者、[[School Leadership|学校领导]]与一线实践者的期待，迅速如野火般传遍全球。四年后，达伦·埃文斯（Darren Evans）在同一份《泰晤士报教育副刊》写道：“他称不上救世主，但对许多政策制定者而言已相去无几。约翰·哈蒂或许是全球最具影响力的教育学者，深受各国政府倚重”（Evans, 2012）。
+> - **迎合万能药饥渴并席卷全球** 在一个迷信教育万能药的领域里，哈蒂的作品凭借海量数字、对复杂问题的简洁回答以及极具冲击力的呈现方式，精准契合了政策制定者、[[School Leadership|学校领导]]与一线实践者的期待，引发[[Visible Learning Branding and Global Influences|可见的学习品牌化与全球影响]]，迅速如野火般传遍全球。四年后，达伦·埃文斯（Darren Evans）在同一份《泰晤士报教育副刊》写道：“他称不上救世主，但对许多政策制定者而言已相去无几。约翰·哈蒂或许是全球最具影响力的教育学者，深受各国政府倚重”（Evans, 2012）。
 
 > [!ref-table] 《可见的学习》排了哪些因素、哪些最高哪些最低（pp. 105–106）
 > | 维度 | 具体内容与数值 | 说明与边界 |
 > |---|---|---|
-> | **方法定位与枢纽点** | 对既有元分析再做元分析（[[Meta-meta-analysis\|元-元分析]]）；全部干预平均效应量 **$d = 0.40$** 设为枢纽点（hinge point） | 跨领域常被视为提炼共同科学真理的统计汇总工具；哈蒂据各因素效应量排序生成最有效干预列表 |
+> | **方法定位与枢纽点** | 对既有元分析再做元分析（[[Meta-meta-analysis\|元-元分析]]）；全部干预平均效应量 **$d = 0.40$** 设为[[Zone of Desired Effects\|枢纽点]]（hinge point） | 跨领域常被视为提炼共同科学真理的统计汇总工具；哈蒂据各因素效应量排序生成最有效干预列表 |
 > | **因素规模持续扩充** | 2008 年《可见的学习》**138 项**（Hattie, 2008） → 2012 年《教师的可见学习》**150 项**（Hattie, 2012） → 2015 年高等教育研究《可见的学习对高等教育的适用性》**195 项**（[[Argument_Hattie_2015_SOTLP\|Hattie, 2015a]]） | 完整影响因素与效应量榜单发布于 Visible Learning 交互式网站 |
 > | **六大归类与筛选口径** | 归入**学生、家庭、学校、课程、教师、教与学方法**六大领域；其中**教师**效应最大 | 因哈蒂声明无意考察学校无法影响的因素（Hattie, 2008, p. viii），聚焦学校和教师可以改变的促学因素 |
 > | **最有效前三项** | 1. [[Self-reported Grades\|自我报告成绩]]；2. 皮亚杰式项目；3. 提供[[Formative Assessment\|形成性评价]] | 位于效应量榜单最顶端 |
@@ -180,9 +182,9 @@ updated: 2026-12-19
 > [!sub-claim] 2. 统计方法本就争议重重，更要命的是大家忘了它只管学业成绩
 
 > [!critique-method] 三位学者批哈蒂算错了账，甚至斥之为伪科学（p. 107）
-> - **跨研究平均效应量混淆苹果与橘子** 伦敦国王学院计算教育研究者尼尔·布朗（Neil Brown）指出，哈蒂的效应量计算存在诸多方法漏洞，跨越不同研究与不同干预直接平均和比较效应量并不妥当，实质上是把苹果与橘子混为一谈（Brown, 2013）。
+> - **跨研究平均效应量混淆苹果与橘子** 围绕[[Critiques of Visible Learning|可见的学习批评]]首先集中于统计与汇总方法：伦敦国王学院计算教育研究者尼尔·布朗（Neil Brown）指出，哈蒂的效应量计算存在诸多方法漏洞，跨越不同研究与不同干预直接平均和比较效应量并不妥当，实质上是把苹果与橘子混为一谈（Brown, 2013）。
 > - **未能找到学校与教学研究的圣杯** 德国明斯特大学教授[[Ewald Terhart|埃瓦尔德·特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]], p. 436）审读后得出结论：“显而易见，哈蒂实际上并未找到关于学校教育、教学与教师研究的圣杯。”新西兰学者[[Ivan Snook|伊万·斯努克]]等（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）亦从多角度提出严厉批评。
-> - **违背转换前提与伪科学指控** 加拿大渥太华大学统计学家皮埃尔-热罗姆·伯杰龙（Bergeron, 2017）在题为《如何用真实数据从事伪科学：一位统计学家对约翰·哈蒂〈可见的学习〉论证的批评》一文中指认了多项动摇结论根基的[[Type I and Type II Errors|统计错误]]：指出哈蒂的方法在统计学上并不严谨，会在不理解有效前提条件的情况下套用公式将相关系数换算为 Cohen's $d$，犯下诸多错误，并断言“约翰·哈蒂及其团队既不具备开展有效统计分析所需的知识，也不具备相应能力；任何人都不应复制这套方法，因为我们绝不能接受伪科学”。
+> - **违背转换前提与伪科学指控** 加拿大渥太华大学统计学家[[Pierre-Jérôme Bergeron|皮埃尔-热罗姆·贝热隆]]（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017]]）在题为《如何用真实数据从事伪科学：一位统计学家对约翰·哈蒂〈可见的学习〉论证的批评》一文中指认了多项动摇结论根基的统计计算错误：指出哈蒂的方法在统计学上并不严谨，会在不理解有效前提条件的情况下套用公式将相关系数换算为 Cohen's $d$，犯下诸多错误，并断言“约翰·哈蒂及其团队既不具备开展有效统计分析所需的知识，也不具备相应能力；任何人都不应复制这套方法，因为我们绝不能接受伪科学”。
 
 > [!warrant]- 就算数字全对，只看考分也漏掉了副作用（p. 108）
 > 无论《可见的学习》最终被定性为教育圣杯还是伪科学，其在全球教育政策与实践中的广泛且持续增长的影响力，都迫使学界正视一个更为根本的问题：对学业成绩之外其他教育结果的副作用。哈蒂本人在原著开篇明确列出关键附带条款，声明学校教育拥有[[Student Attitude|态度]]、体能结果、归属感、尊重、公民素养与热爱学习等诸多结果，而该综述仅聚焦学生学业成绩（Hattie, 2008, p. 6）。据此，即便榜单数值完全有效，也只反映对学业结果的作用，根本无从得知高效应因素会否伤害热爱学习等目标，也无从得知负效应因素会否增进归属感与公民素养。然而，政策制定者与实践者普遍错过了这份免责声明，把只关乎单一结果的《可见的学习》等同于必须实现多元目标的完整教育体验，对必然伴随的负面副作用毫无防备。
@@ -225,7 +227,7 @@ updated: 2026-12-19
 > - **竞争关系：恒定时间下的学科挤出** 不同学科持续争夺恒定的时间、教学资源与学生注意力。一名学生无法在同一时刻既学音乐又学数学，一所学校也不可能在增加数学或阅读课时的同时不从其他活动中抽走时间。正如《[[No Child Left Behind Act 2001|NCLB]]》的实施后果所示，学校增加数学与阅读课时后，不得不削减社会研究、科学、艺术、音乐乃至[[Classroom Breaks|课间休息]]的时间。
 > - **捕食关系：顺从与学业应试对创造力的压制** 某些预期结果的增长直接以另一结果的减少为前提。例如，顺从与服从水平的提高依赖于质疑现状和权威或表达独立见解意愿的下降，个体无法在同一时刻既顺从又富有创造力。学业表现通常反映遵从指令与提供预设答案的意愿，而创造力更多反映质疑现状与表达自我观点的信心和勇气；因此聚焦提升学业表现的教学策略可能捕食创造性表达；实证研究（Pretz & Kaufman, 2015）表明，高中班级排名所代表的高学业表现可能以牺牲创造自信为代价。
 > - **偏利共生关系：坚毅与成长型思维对学业的单向助益** 某些结果的改善单向依赖于另一些结果的增长而无反向作用。实证证据表明，[[Grit|坚毅]]与成长型思维能够提升学业结果（Claro et al., 2016; Duckworth et al., 2007），但鲜有证据显示学业结果会提高或降低坚毅或成长型思维。
-> - **互利共生关系：自我决定与心理福祉的双向增强** 某些品质在交互中彼此获益，构成正向副作用。例如，自我决定与情绪福祉可能相互促进：当个体获得更多自主体验时，其心理福祉随之提升（Ryan & Deci, 2017）。
+> - **互利共生关系：自我决定与心理福祉的双向增强** 某些品质在交互中彼此获益，构成正向副作用。例如，按照[[Self-Determination Theory|自我决定理论]]，自我决定与情绪福祉可能相互促进：当个体获得更多自主体验时，其心理福祉随之提升（Ryan & Deci, 2017）。
 
 > [!implication]- 现有研究大多只测一项结果，根本看不见另一头吃亏（pp. 112–113）
 > 四类关系中，仅互利共生带来正向副作用，偏利共生无副作用，而竞争与捕食两类均意味着提升甲结果的干预会损害乙结果的发展。由此显见，个体无法同等成功地达成全部目标，单一干预也不可能对所有结果均产生正向效应。然而，教育领域长期忽视潜在负面副作用，导致绝大多数既有证据（涵盖《可见的学习》、直接教学及各类教学策略与政策研究）仅测量干预对单一结果的效应或无效，学界对负相关结果的受损程度几乎缺乏确凿数据。即便如此，结果关系的逻辑分析叠加新兴证据已足以敲响警钟：不断扩张的结果清单是否应当适用于所有学生？学校是否应为实现全部结果承担问责？更为关键的是，如果非学业结果对人生成功更加重要，政策与实践的价值是否应当至少在学业结果之外、甚至替代学业结果来结合其他维度加以评判？
@@ -242,15 +244,15 @@ updated: 2026-12-19
 >
 > $$\text{Effect Size} = \frac{[\text{Mean of experimental group}] - [\text{Mean of control group}]}{\text{Standard Deviation}}$$
 >
-> 效应量同时取决于提升幅度（实验组与对照组的均值差）与学生间的变异程度（标准差）；若某项干预仅让部分学生取得极为显著的进步，均值差虽可观，庞大的组内变异却会把效应量拉低，因此干预要被判定为有效，就必须致力于消除个体差异。无论干预尺度大小（从教授乘法口诀的微观策略、提升阅读的直接教学项目，到 NCLB 这类大型法案乃至东亚国家教育体系），其学业有效性都遵循同一套同质化标尺；PISA 与 TIMSS 等国际测评同样结合阅读和数学的平均分与离散度评判体系优劣，产出更高均值与更小变异的体系被视为更优秀、更有效。
+> 效应量同时取决于提升幅度（实验组与对照组的均值差）与学生间的变异程度（标准差）；若某项干预仅让部分学生取得极为显著的进步，均值差虽可观，庞大的组内变异却会把效应量拉低，因此干预要被判定为有效，就必须致力于消除个体差异。无论干预尺度大小（从教授乘法口诀的微观策略、提升阅读的直接教学项目，到 NCLB 这类大型法案乃至东亚国家教育体系），其学业有效性都遵循同一套[[Educational Homogenization|教育同质化]]标尺；PISA 与 TIMSS 等国际测评同样结合阅读和数学的平均分与离散度评判体系优劣，产出更高均值与更小变异的体系被视为更优秀、更有效。
 
 > [!figure]- 图5-2：效应量计算公式
 > ![](https://img.mylikemie.icu/books/Zhao_2018_TeachersCollegePress/figures/Figure_5-2_Effect_Size_Formula.jpg)
 
 > [!chain-link] 追求效应量高分，怎么一步步压掉孩子的天赋（pp. 115–117）
 > 1. **人类禀赋、动机与处理反应的天然[[Heterogeneity|异质性]]** 先天与后天交互（Ridley, 2003）使个体在多维度高度分化：拥有不同的天赋与技能（Gardner, 1983, 1993; Sternberg, 1988）及跨领域参差不齐的能力剖面（jagged profile; Rose, 2016），具备各异的动机与兴趣（Reiss, 2004）、人格与心智模式（Dweck, 1999; John et al., 2008）以及特定学科知识基础；能力倾向—处理[[Interaction Effect|交互作用]]（ATI）研究亦证实，不同学生对同一教学处理的反应并不相同。
-> 2. **恒定时间约束下的顺从挤压与失败标签** 追求学业提分的干预在设计上要求所有儿童把同一规定科目学得一样好，迫使缺乏该科天赋、兴趣或动机的[[Student Engagement|学生投入]]更多时间补齐短板。由于时间恒定，愿意顺从的学生只能抽走原本用于发展自身天赋与兴趣的时间，不愿顺从的学生则被贴上学业失败标签并被剥夺后续机会。
-> 3. **窄化课程下的发现盲区与文凭社会机会剥夺** 高度擅长在狭窄学科提分的学校很少提供探索规定科目之外领域的空间，令非学业特长生从未有机会发现自己擅长和热爱什么，只反复确认自己不擅长什么；同时学业成绩主导大学与研究生升学及社会资源分配，使他们在重视文凭的社会中难以获得资源与通道去培育自身天赋，最终导致天赋被压制、[[Professional Interest|志趣]]被扼杀（[[Talent Suppression|人才压制]]）。
+> 2. **恒定时间约束下的顺从挤压与失败标签** 追求学业提分的干预在设计上要求所有儿童把同一规定科目学得一样好，迫使缺乏该科天赋、兴趣或动机的学生投入更多时间补齐短板。由于时间恒定，愿意顺从的学生只能抽走原本用于发展自身天赋与兴趣的时间，不愿顺从的学生则被贴上学业失败标签并被剥夺后续机会。
+> 3. **窄化课程下的发现盲区与文凭社会机会剥夺** 高度擅长在狭窄学科提分的学校很少提供探索规定科目之外领域的空间，令非学业特长生从未有机会发现自己擅长和热爱什么，只反复确认自己不擅长什么；同时学业成绩主导大学与研究生升学及社会资源分配，使他们在重视文凭的社会中难以获得资源与通道去培育自身天赋，最终导致天赋被压制、志趣被扼杀（[[Talent Suppression|人才压制]]）。
 > 4. **个体潜能剥夺与智能时代社会繁荣受损** 人才压制在个体层面剥夺了非学业特长儿童实现潜能的机会，在社会层面则削弱现代社会繁荣所需的[[Talent Diversity|人才多样性]]；随着智能机器日益接管需要同质化知识与技能的工作岗位，社会对人才多样性的需求愈发迫切（Florida, 2012; Page, 2007; Rose, 2016; Zhao, 2015a），狭隘追逐同质化学业成绩的代价随之放大。
 
 > [!case] 越擅长在少数科目提分，人才压制就越狠（pp. 116–117）
@@ -268,9 +270,9 @@ updated: 2026-12-19
 
 > [!evidence-grid] 短期提分伤到长期发展的四组实证证据（pp. 118–119）
 > - **早期识字与长期生活质量负相关** 霍华德·弗里德曼（Howard Friedman）团队的长期纵向研究发现，早期识字与长期社会情感福祉及生活适应等关键生活质量指标呈负相关（Kern & Friedman, 2009），说明短期学业领先并不必然带来更高的长期生活质量。
-> - **直接教学与高中排名压制好奇心与创造力** 学前认知实验表明，促进高效信息获取或[[Mimesis|模仿]]的教学干预会抑制幼儿的好奇心与创造力（Bonawitz et al., 2011; Buchsbaum et al., 2011）；单次直接教学虽不大可能造成终身伤害，长期反复施用则会累积损害（Zhao, 2014）。实证研究还发现，高中班级排名与学生提出创意的信心显著负相关（Pretz & Kaufman, 2015），而[[Extracurricular Activities|课外活动]]比学术能力评估测试（[[SAT|Scholastic Assessment Test]], SAT）分数或高中排名更能预测大学申请者的创造性表达（Cotter et al., 2016）。
+> - **直接教学与高中排名压制好奇心与创造力** 学前认知实验表明，促进高效信息获取或[[Mimesis|模仿]]的教学干预会抑制幼儿的[[Epistemic Curiosity|学习好奇心]]与创造力（Bonawitz et al., 2011; Buchsbaum et al., 2011）；单次直接教学虽不大可能造成终身伤害，长期反复施用则会累积损害（Zhao, 2014）。实证研究还发现，高中班级排名与学生提出创意的信心显著负相关（Pretz & Kaufman, 2015），而[[Extracurricular Activities|课外活动]]比学术能力评估测试（[[SAT|Scholastic Assessment Test]], SAT）分数或高中排名更能预测大学申请者的创造性表达（Cotter et al., 2016）。
 > - **国际测评高分与学科兴趣自信的跨国负相关** TIMSS 与其他国际测评反复呈现出耐人寻味的跨国负相关：测验得分越高的教育体系，学生在受测学科上报告的兴趣、愉悦感与自信反而越低；类似模式同样出现在 PISA 数据中（Sjøberg, 2012; Zhao, 2012a, 2012b）。
-> - **短期学业提分损害长期学业发展** 某些在短期内提升学业表现的干预甚至会伤害长期学业结果：研究表明教授[[Decodification|解码]]技能并不能改善阅读理解，却挤占了真正阅读的时间与精力；侧重记忆事实的策略虽能立竿见影，却可能磨掉儿童对学科的兴趣，并阻碍他们形成深层概念理解（Kapur, 2014, 2016）。
+> - **短期学业提分损害长期学业发展** 某些在短期内提升学业表现的干预甚至会伤害长期学业结果：研究表明教授解码技能并不能改善阅读理解，却挤占了真正阅读的时间与精力；侧重记忆事实的策略虽能立竿见影，却可能磨掉儿童对学科的兴趣，并阻碍他们形成深层概念理解（Kapur, 2014, 2016）。
 
 > [!sub-claim] 3. 光盯着考分和排名，会伤到真正决定一辈子的非认知品质
 
@@ -285,7 +287,7 @@ updated: 2026-12-19
 > [!case] 公开排名和[[Rote Learning|死记硬背]]，怎么磨掉自信和兴趣（p. 120）
 > 在标准化测验高分压力下排他性聚焦认知技能，会对非认知品质造成直接伤害：
 > - **中国学校的考分公开排名** 许多中国学校依据考试成绩公开给学生排名，这种做法固然能够激励学生争取更高分数，却同时拉低了绝大多数学生的能力自信，除站在最顶端的一小撮学生之外，绝大多数学生因此自我感觉更差。
-> - **死记硬背与直接教学的兴趣损耗** [[Rote Learning|死记硬背]]与直接教学或许能带来测验分数的短期提升，却不可避免地把学科教得比原本枯燥得多，进而导致学生丧失对学科的兴趣与学习投入度。
+> - **死记硬背与直接教学的兴趣损耗** [[Rote Learning|死记硬背]]与直接教学或许能带来测验分数的短期提升，却不可避免地把学科教得比原本枯燥得多，进而导致学生丧失对学科的兴趣与[[Student Engagement|学习投入]]度。
 
 ---
 
@@ -327,7 +329,7 @@ updated: 2026-12-19
 > [!citation-card] 有些教育目标就像捕食关系，一个涨，另一个就得跌
 > 教育目标之间存在捕食关系，因为某些本事涨上去，得靠另一些本事掉下来。比如，要人更听话、更顺从，他就得少质疑现状和权威，少说自己的想法。一个人不可能同时又特别听话、又很有创造力。（p. 111）
 >
-> *A predatory relationship exists among educational outcomes because the growth of some outcomes depends on the decrease of others. For example, an increased level of obedience and [[Strategic Compliance|compliance]] relies on a reduction in willingness to question the status quo and authority or to express one's own thoughts and opinions. An individual cannot be compliant and creative at the same time.*
+> *A predatory relationship exists among educational outcomes because the growth of some outcomes depends on the decrease of others. For example, an increased level of obedience and compliance relies on a reduction in willingness to question the status quo and authority or to express one's own thoughts and opinions. An individual cannot be compliant and creative at the same time.*
 
 > [!citation-card] 死盯考分，必然压制天赋、磨掉人才多样性
 > 一门心思盯着想要把人教齐的学业成绩，压制天赋、磨掉人才多样性就是躲不开的副作用。（p. 117）

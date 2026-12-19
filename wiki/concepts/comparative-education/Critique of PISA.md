@@ -8,7 +8,7 @@ aliases:
 summary: "对经合组织国际学生评估项目（PISA）的系统性学术反思与理论批判，涵盖未来技能构念拟制与增长神话证伪、统计等值空间对本体效度的消解、“数字即政策”的去政治化规训、单一西方中心主义与狭隘经济主义扭曲、高分低趣低幸福感悖论、美化威权教育机制、比较教育学科航海隐喻侵蚀及本土政治罗生门推诿。"
 type: concept
 domain: "comparative-education"
-related_count: 112
+related_count: 113
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Navigation Metaphor in Comparative Education]]"
   - "[[Competitiveness]]"
   - "[[Neoliberalism]]"
+  - "[[Educational Homogenization]]"
   - "[[Policy Borrowing]]"
   - "[[Alienation]]"
   - "[[Analytical Stance]]"
@@ -142,7 +143,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -168,7 +169,7 @@ updated: 2026-12-19
 > [!boundary]- 概念边界
 > - 不等于单纯技术层面的测量误差校准 — [[Differential Item Functioning|题目功能差异]]（DIF）修正或抽样加权属于统计修补；对 PISA 的批判指向其教育哲学前设、认识论霸权与[[Neoliberalism|新自由主义]]政策动员机制。
 > - 不等于笼统反对[[Quantitative Research|量化研究]] — 批判阵营大量运用高级心理测量与多层统计建模（如解构探究教学负相关表象、检验双向翻译时间压力偏差与 Rasch 模型失配），通过更严谨的计量对质揭露 PISA 报告的技术偏颇。
-> - 不等于单一国别的应激性政治抱怨 — 区别于政客因本国排位下滑引发的自利性攻讦，该学理批判体系聚焦于全球教育同质化、[[Policy Borrowing|政策借用]][[Alienation|异化]]与民主审议赤字。
+> - 不等于单一国别的应激性政治抱怨 — 区别于政客因本国排位下滑引发的自利性攻讦，该学理批判体系聚焦于全球[[Educational Homogenization|教育同质化]]、[[Policy Borrowing|政策借用]][[Alienation|异化]]与民主审议赤字。
 
 ---
 

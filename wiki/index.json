@@ -8849,6 +8849,17 @@
     ]
   },
   {
+    "title": "Ecological Metaphor of Educational Outcomes",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Ecological Metaphor of Educational Outcomes.md",
+    "aliases": [
+      "教育结果间生态关系",
+      "教育结果的生态隐喻",
+      "结果间生态隐喻",
+      "Educational Outcome Relationships"
+    ]
+  },
+  {
     "title": "Educational Brokerage Agency",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
@@ -8879,6 +8890,16 @@
       "教育证据信息交流所",
       "教育证据交流所",
       "循证教育证据库"
+    ]
+  },
+  {
+    "title": "Educational Homogenization",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Educational Homogenization.md",
+    "aliases": [
+      "教育同质化",
+      "学业同质化",
+      "Academic Homogenization"
     ]
   },
   {
@@ -22475,6 +22496,16 @@
     ]
   },
   {
+    "title": "Scientific and Technical Human Capital",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Scientific and Technical Human Capital.md",
+    "aliases": [
+      "科技人力资本",
+      "科学与技术人力资本",
+      "STHC"
+    ]
+  },
+  {
     "title": "Scientific Creativity",
     "type": "concept",
     "path": "wiki/concepts/science-policy/Scientific Creativity.md",
@@ -32834,6 +32865,16 @@
     ]
   },
   {
+    "title": "Granger Causality Test",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Granger Causality Test.md",
+    "aliases": [
+      "格兰杰因果检验",
+      "格兰杰因果分析",
+      "Granger Causality"
+    ]
+  },
+  {
     "title": "h-alpha Index",
     "type": "method",
     "path": "wiki/methods/quantitative/h-alpha Index.md",
@@ -32877,6 +32918,16 @@
       "MLM",
       "Multilevel Model",
       "Multilevel Linear Model"
+    ]
+  },
+  {
+    "title": "hm-Index",
+    "type": "method",
+    "path": "wiki/methods/quantitative/hm-Index.md",
+    "aliases": [
+      "修正h指数",
+      "hm指数",
+      "Schreiber hm-index"
     ]
   },
   {
@@ -33134,6 +33185,15 @@
       "影响因子",
       "Impact Factor",
       "JIF"
+    ]
+  },
+  {
+    "title": "Kernel Density Estimation",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Kernel Density Estimation.md",
+    "aliases": [
+      "核密度估计",
+      "KDE"
     ]
   },
   {
@@ -33775,6 +33835,15 @@
       "前后测对照组设计",
       "pretest-posttest control-group design",
       "pre-test-post-test control group design"
+    ]
+  },
+  {
+    "title": "Principal Component Analysis",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Principal Component Analysis.md",
+    "aliases": [
+      "主成分分析",
+      "PCA"
     ]
   },
   {
@@ -62646,6 +62715,11 @@
     "title": "Argument_Benner_2024_JECNUES",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
+  },
+  {
+    "title": "Argument_Liu_Qiu_2026_JECNUES",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md"
   },
   {
     "title": "Argument_Bown_2024_JEconPersp",

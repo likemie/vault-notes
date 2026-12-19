@@ -79,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-09
-updated: 2026-12-15
+updated: 2026-12-20
 ---
 
 ---
@@ -190,5 +190,6 @@ updated: 2026-12-15
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合 [[COACTIV]] 与 [[PISA]] 追踪等大规模纵向队列数据（如 Ehmke et al., 2010 留级生追踪），为[[Meta-meta-analysis|二阶元分析]]提供德语区本土基准校验，证实真实学年成长常模为 $d = 0.30 \sim 0.50$（pp. 25, 28）。
 > - [[Argument_Arnove_2009_WorldSystems|Arnove (2009)]] — 评析克里斯蒂娜（Christina, 2001, 2006）在约旦河西岸的追踪研究（cohort study），展示如何通过对模范非政府组织进行跨越政治周期的多阶段追踪，解构民间幼教在西方捐助指标、自治政府控制与本土伊斯兰文化之间的策略协商。（p. 112）
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析桑德斯与里弗斯（Sanders & Rivers, 1996）依托[[Tennessee Value-Added Assessment System|田纳西增值评价系统]]开展的大样本追踪研究，揭示排名前 20% 与后 20% 教师对学生学业进阶的巨大分流效应与数年后依然存在的残余负面影响（p. 18）。
+> - [[Argument_Liu_Qiu_2026_JECNUES|刘骥和丘霖 (2026)]] — 将 1930—2019 年 204,643 名科学家按首次发表科研成果年份每 10 年划分为九个队列，追踪人才指数与人均 GDP、教育指数和科技指数相关性的历时演变。
 
 ---

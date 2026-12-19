@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 1
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 32
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "c. 1942"
 died: ""
 lifespan: "c. 1942–至今"
@@ -24,10 +24,46 @@ tags:
   - region/uk
 related_arguments:
   - "[[Argument_Arnove_2009_WorldSystems]]"
+related_concepts:
+  - "[[European Education Space]]"
+  - "[[Paradigm]]"
+  - "[[State Educational Sovereignty]]"
+  - "[[Neoliberalism]]"
+  - "[[Quasi-market]]"
+  - "[[Nominalism]]"
+  - "[[Scale in Higher Education]]"
+  - "[[Determinism]]"
+  - "[[Methodological Nationalism]]"
+  - "[[Nationalism]]"
+  - "[[Unit of Analysis]]"
+  - "[[Lifelong Learning]]"
+  - "[[Geopolitics]]"
+  - "[[Transnational Education]]"
+  - "[[Educational Homogenization]]"
+  - "[[Policy Borrowing]]"
+related_theories:
+  - "[[World Society Theory]]"
+  - "[[Globally Structured Agenda for Education]]"
+  - "[[Pluri-Scalar Governance]]"
+  - "[[Structural Functionalism]]"
+  - "[[World-Systems Theory]]"
+related_methods:
+  - "[[Analytic Framework]]"
+related_persons:
+  - "[[Stanford School]]"
+  - "[[Susan L. Robertson]]"
+  - "[[Robert Arnove]]"
+  - "[[John W. Meyer]]"
+related_facts:
+  - "[[EU]]"
+  - "[[GATS and Trade in Education Services]]"
+  - "[[World Trade Organization]]"
+  - "[[Bologna Process]]"
+  - "[[Web of Science]]"
 confidence: high
 status: draft
 created: '2026-09-29'
-updated: 2026-12-09
+updated: 2026-12-20
 ---
 
 > [!person-profile] 人物档案
@@ -63,7 +99,7 @@ updated: 2026-12-09
 ---
 
 > [!person-thesis] 主张一｜全球化通过高度结构化的跨国议程与八大非传统机制重塑国家教育主权
-> 戴尔认为，全球化对教育的影响通过高度结构化的跨国资本主义议程与多重空间尺度的权力重置而展开。民族国家教育职能被重新分配到超国家、国家与次国家等不同标度之上；外部影响是由一系列具体机制中介的动态过程，研究者必须区分借用、学习、调和、传播、标准化、依存、强加与条件限制等八种非传统机制，才能破除全球化[[Determinism|决定论]]，准确揭示外部力量如何穿透国家教育体制（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009, pp. 110–111]]）。
+> 戴尔认为，全球化对教育的影响通过高度结构化的跨国资本主义议程与多重[[Scale in Higher Education|空间尺度]]的权力重置而展开。民族国家教育职能被重新分配到超国家、国家与次国家等不同标度之上；外部影响是由一系列具体机制中介的动态过程，研究者必须区分借用、学习、调和、传播、标准化、依存、强加与条件限制等八种非传统机制，才能破除全球化[[Determinism|决定论]]，准确揭示外部力量如何穿透国家教育体制（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009, pp. 110–111]]）。
 >
 > > [!thesis-quote] 《借助全球化界定比较教育》（1999，阿诺夫 2009 转述）
 > > 戴尔（1999）提炼出影响国家政策的八种机制：借用（borrowing）、学习（learning）、调和（harmonisation）、传播（dissemination）、标准化（standardisation）、依存（installing interdependence）、强加（imposition）与条件限制（conditionality），为拆解全球化影响国家政策的外部效应提供了精细的操作框架（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009, p. 110]]）。
@@ -94,7 +130,7 @@ updated: 2026-12-09
 > > [!axis] [[Globally Structured Agenda for Education|全球结构化议程]] vs 共同世界文化
 > > 全球趋同究竟是自愿的启蒙理性扩散，还是外在资本主义政治经济力量的强加。
 > >
-> > - **戴尔立场（批判现实主义）** 坚持全球结构化议程，认为教育同质化源于资本积累危机与跨国经贸规则的硬性约束（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009, pp. 110–111]]）。
+> > - **戴尔立场（批判现实主义）** 坚持全球结构化议程，认为[[Educational Homogenization|教育同质化]]源于资本积累危机与跨国经贸规则的硬性约束（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009, pp. 110–111]]）。
 > > - **[[Stanford School|斯坦福学派]]立场（新制度主义）** 认为教育普及与课程同形主要由跨国[[Web of Science|科学网]]络与普适性文化合法性神话所驱动（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009, pp. 102–104]]）。
 
 ---

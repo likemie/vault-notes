@@ -7,7 +7,7 @@ aliases:
 summary: "围绕 John Hattie Visible Learning 展开的批评谱系，集中讨论效应量排名、元-元分析、教学理论、教育哲学、可见性政治和商业化政策扩张等争议。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 263
+related_count: 269
 related_level: 26
 related_stars: "💎💎💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -81,6 +81,7 @@ related_concepts:
   - "[[Research Tool]]"
   - "[[Predictive Validity]]"
   - "[[Ableism]]"
+  - "[[Curriculum Narrowing]]"
   - "[[Floor and Ceiling Effects]]"
   - "[[Developer-Made Measures]]"
   - "[[Standardized Tests]]"
@@ -127,6 +128,7 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Cult of the Guru]]"
   - "[[Cult of Efficiency]]"
+  - "[[Achievement Gap]]"
   - "[[School Effectiveness]]"
   - "[[Performance Pay]]"
   - "[[Peer-Supported Learning]]"
@@ -154,9 +156,11 @@ related_concepts:
   - "[[History Didactics]]"
   - "[[Democratic Education]]"
   - "[[Fade-out Effect]]"
+  - "[[Ecological Metaphor of Educational Outcomes]]"
+  - "[[Talent Suppression]]"
+  - "[[Side Effects]]"
   - "[[School Leadership]]"
   - "[[Third Voice]]"
-  - "[[Side Effects]]"
   - "[[Epistemic Governance]]"
 related_theories:
   - "[[Radical Constructivism]]"
@@ -282,7 +286,9 @@ related_arguments:
   - "[[Argument_Hogan_2013_ROE]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
   - "[[Argument_Wu_2026_ICE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress]]"
   - "[[Argument_Jansen_2026_EPR]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
@@ -290,7 +296,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -587,7 +593,7 @@ updated: 2026-12-19
 > - **依附特定文化政治** 整体框架与新自由主义绩效问责、[[Ableism|能力主义]]及性别偏见存在隐蔽的意识形态契合。
 
 > [!critique-method] 三级聚合失真、范围限制与实验清晰度谬误（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]]; [[Argument_Wrigley_2018_BERJ|Wrigley, 2018]]; [[Argument_Simpson_2019_ERE|Simpson, 2019]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]]）
-> - **三级聚合逐层失真与课程窄化** 里格利指出，循证排名从一阶 [[Randomised Controlled Trials|RCT]]（缺少安慰剂对照、对照组界定含糊）、二阶元分析（违背格拉斯“应展示结果变异而非只报均值”的警示，硬把“反馈”下的异质研究合在一起）到三阶元-元分析，经历了三重统计失真。哈蒂的 $d=0.40$ 分界点忽视干预时长（短期密集干预往往高于长期项目）、学生年龄递减趋势和对照组差异，结果诱导学校把重心挪向容易量化测验的科目。
+> - **三级聚合逐层失真与[[Curriculum Narrowing|课程窄化]]** 里格利指出，循证排名从一阶 [[Randomised Controlled Trials|RCT]]（缺少安慰剂对照、对照组界定含糊）、二阶元分析（违背格拉斯“应展示结果变异而非只报均值”的警示，硬把“反馈”下的异质研究合在一起）到三阶元-元分析，经历了三重统计失真。哈蒂的 $d=0.40$ 分界点忽视干预时长（短期密集干预往往高于长期项目）、学生年龄递减趋势和对照组差异，结果诱导学校把重心挪向容易量化测验的科目。
 > - **排行榜的三大系统偏差** 辛普森剖析工具包偏差时指出：零干预对照会系统抬高效应量；样本局限于窄化特异人群（范围限制，[[Floor and Ceiling Effects|range restriction]]）会压小分母标准差，人为放大 $d$ 值；[[Developer-Made Measures|开发者自编测验]]测出的效应量大约是第三方[[Standardized Tests|标准化测验]]的两倍。
 > - **混淆实验清晰度（experimental clarity）与教育影响力** 辛普森在后续测量论研究中设计了匈牙利语词汇 *oktatás* 的思想实验，说明同一教学活动只要改变分组设计、噪声控制和[[Measurement Alignment|测量对齐]]程度，效应量就能从 $0$ 变到无穷大。反馈和[[Metacognition|元认知]]之所以高居榜首，主要因为它们在低噪声短周期实验里更容易做出高信噪比；把实验清晰度直接等同于真实课堂中的教育影响力，属于[[Category Mistake|范畴错误]]。
 
@@ -841,7 +847,7 @@ updated: 2026-12-19
 #### 排除社会结构不平等，为财政紧缩提供掩护
 
 > [!critique-logic] 还原主义教学观为回避结构不平等提供借口（[[Argument_Grace_2010_NZJES|Grace, 2010, pp. 90–91]]）
-> 哈蒂自称将阶级、贫困、家庭资源和健康营养等非学校因素排除在分析之外，由此形成一种还原且天真的看法：单靠改进校内教学技巧就能弥合学业差距。这让决策者得以顺理成章地绕开深层贫困与经济不平等。Grace 援引[[Basil Bernstein|伯恩斯坦]]（Basil Bernstein）“教育无法弥补社会缺陷”的经典论断，强调严肃研究必须把社会结构因素置于分析核心。
+> 哈蒂自称将阶级、贫困、家庭资源和健康营养等非学校因素排除在分析之外，由此形成一种还原且天真的看法：单靠改进校内教学技巧就能弥合[[Achievement Gap|学业差距]]。这让决策者得以顺理成章地绕开深层贫困与经济不平等。Grace 援引[[Basil Bernstein|伯恩斯坦]]（Basil Bernstein）“教育无法弥补社会缺陷”的经典论断，强调严肃研究必须把社会结构因素置于分析核心。
 
 > [!critique-method] 方差分解研究拆解“教师是最大影响因素”的神话（[[Argument_Snook_2009_NZJES|Snook et al., 2009, pp. 98–99]]）
 > [[Ivan Snook|斯努克]]等学者梳理国际多层[[School Effectiveness|学校效能]]研究后指出，哈蒂混淆了两类截然不同的研究范式：
@@ -1017,7 +1023,7 @@ updated: 2026-12-19
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 丹麦政策辩论，指出 Qvortrup 的系统论辩护与 Visible Learningplus 机械专营培训的落地现实明显脱节。
 > - [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] — [[Critical Realism|批判实在论]]三级聚合审计，揭示从 RCT 到元-元分析的逐层简化，批评 0.40 阈值忽视干预时长、年龄与课程广度。
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — [[Philosophical Analysis in Education|哲学分析]]，揭示形而上学认识论矛盾、评价理论压缩形成的[[Research Cage|研究牢笼]]、[[Radical Constructivism|激进建构主义]]双重瓦解与控制悖论。
-- [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 揭示政策界忽视可见学习仅限学业成绩的声明，借结果间生态隐喻剖析单维提分引发的[[Talent Suppression|人才压制]]与非认知副作用（pp. 105–121）。
+- [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 揭示政策界忽视可见学习仅限学业成绩的声明，借[[Ecological Metaphor of Educational Outcomes|结果间生态隐喻]]剖析单维提分引发的[[Talent Suppression|人才压制]]与非认知[[Side Effects|副作用]]（pp. 105–121）。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — [[Phenomenology|现象学]]与教化批判，剖析 20% 可见性自反陷阱、世俗化神学监控、神经还原论与陶冶之镜，重申[[Participatory Sense-Making|参与式意义建构]]与教化的[[Ontology|本体论]]地位。
 > - [[Argument_Simpson_2019_ERE|Simpson (2019)]] — 以匈牙利语 *oktatás* 思想实验说明“反馈”与“元认知”高排位主要反映受控实验的测量清晰度，澄清其与真实影响力的[[Category Mistake|范畴错误]]。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 跨级均值审查，追踪 [[Education Endowment Foundation|EEF]] 与 VL 二阶/三阶平均如何掩盖异质性并挤压多元课程与民主教育讨论。

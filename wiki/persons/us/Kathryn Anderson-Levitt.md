@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 18
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[High-Stakes Testing]]"
   - "[[Alienation]]"
   - "[[Rich and Thick Description]]"
+  - "[[Educational Homogenization]]"
 related_theories:
   - "[[World Society Theory]]"
   - "[[Convergence Theory in Comparative Education]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-29
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 
 ---
@@ -80,7 +81,7 @@ updated: 2026-11-15
 >   - **代表著作** "Behind closed doors: Teachers and the role of the state in France" (1996); "Teaching reading in France and the United States" (2001)。
 >   - **关键概念／方法** 课堂[[Ethnography|民族志]]、[[Rich and Thick Description|深描]]。
 >   - **阶段转向** 从单一地点田野拓展至跨国多地点比较民族志，聚焦教师专业主观能动性。
-> - **2000s–至今 — [[World Society Theory|世界文化理论]]批判与双重视野建构** 引入人类学文化观与中介理论，解构抽象的全球教育同质化迷思。
+> - **2000s–至今 — [[World Society Theory|世界文化理论]]批判与双重视野建构** 引入人类学文化观与中介理论，解构抽象的全球[[Educational Homogenization|教育同质化]]迷思。
 >   - **代表著作** *Local Meanings, Global Schooling: Anthropology and World Culture Theory* (2003); *Anthropologies of Education: A Global Guide to Ethnographic Studies of Learning and Education* (2012)。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–109, 116)]]
 >   - **关键概念／理论** 全球与本土辩证法、双重视野（Double Vision）、文化翻译。
 >   - **阶段转向** 既不全盘否定全球规范的客观存在，又坚决反对机械的趋同结论，主张在日常学校生活与宏观历史结构之间架设桥梁。
@@ -88,17 +89,17 @@ updated: 2026-11-15
 ---
 
 > [!claim] 核心思想
-> 全球化在教育中的发生绝非自上而下的同质化复制，而是一个不断被地方文化、国家传统与微观行动者“翻译”与“中介”的复杂过程。[[World Society Theory|世界文化理论]]所观察到的制度趋同，往往停留在国家政策文本与课程大纲的形式表象；一旦深入到真实的教室门后，教师受制于具体的[[Class Size|班额]]规模、物质资源与文化信念，始终在主动调整、抵制并重塑全球教育规范。研究者必须同时保持宏观跨国透镜与微观田野透镜的“双重视野”。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–109)]]
+> 全球化在教育中的运作超越自上而下的同质化复制，是一个不断被地方文化、国家传统与微观行动者“翻译”与“中介”的复杂过程。[[World Society Theory|世界文化理论]]所观察到的制度趋同，往往停留在国家政策文本与课程大纲的形式表象；一旦深入到真实的教室门后，教师受制于具体的[[Class Size|班额]]规模、物质资源与文化信念，始终在主动调整、抵制并重塑全球教育规范。研究者必须同时保持宏观跨国透镜与微观田野透镜的“双重视野”。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–109)]]
 
 > [!citation-card] 安德森-莱维特论双重视野分析[[Paradigm|范式]]
-> 比较教育学者应当具备一种“双重视野”：一方面承认全球性力量确实在深刻介入并塑造着学校日常运转的制度环境；另一方面也必须深刻洞察到，学校与教室内部的生活绝非全球模式的直接产物，地方教师在应对本土挑战时始终展现出强大的文化中介与意义创生能力。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–109)]]
+> 比较教育学者应当具备一种“双重视野”：一方面承认全球性力量确实在深刻介入并塑造着学校日常运转的制度环境；另一方面也必须深刻洞察到，学校与教室内部的生活并不只是全球模式的直接产物，地方教师在应对本土挑战时始终展现出强大的文化中介与意义创生能力。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–109)]]
 >
 > *She proposes a "double vision," one that recognizes the play of global forces within the daily realities of school and classroom life, while also recognizing that classroom practice is never a mere reflection of global models.*
 
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 成为人类学介入比较教育宏观理论对话的奠基性学者，极大修正了新制度主义世界文化论的激进普适[[Convergence Theory in Comparative Education|趋同论]]调。
+> - **理论路径** 成为人类学介入比较教育宏观理论对话的代表性学者，极大修正了新制度主义世界文化论的激进普适[[Convergence Theory in Comparative Education|趋同论]]调。
 > - **方法路径** 确立了跨国多地点比较[[Ethnography|民族志]]（Multi-sited Comparative Ethnography）的操作规范，为比较教育[[Qualitative Research|质性研究]]树立了典范。
 > - **学科对话路径** 搭建起教育人类学与比较政治经济学之间的理论桥梁，推动学者重视教师日常劳动的微观政治。
 
