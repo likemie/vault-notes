@@ -44,6 +44,7 @@ related_methods:
   - "[[Bibliometric Analysis]]"
   - "[[Knowledge Entropy]]"
   - "[[Cognitive Extent]]"
+  - "[[Principal Component Analysis]]"
   - "[[Experimental Research]]"
   - "[[Multiple Regression]]"
 related_facts:
@@ -60,15 +61,15 @@ title: "Argument_Hao_2026_Nature"
 argument_key: "Argument_Hao_2026_Nature"
 argument_display_title: "Artificial intelligence tools expand scientists’ impact but contract science’s focus"
 argument_kind: "journal-article"
-argument_related_count: 29
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 30
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: "Nature"
 sources:
   - "[[sources/Hao_2026_Nature/Hao_2026_Nature|Hao_2026_Nature]]"
 created: 2026-11-08
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -167,7 +168,7 @@ updated: 2026-12-12
 > - **成果发文份额激增** 1980 至 2025 年间，AI 成果在各学科总发文中占比激增 10.70 倍（地质学，$Z = 348.60, p < .001$）至 51.89 倍（生物学，$Z = 1388.70, p < .001$；临床医学 7.00 倍，$Z = 277.60$；物理学 5.60 倍；化学 5.10 倍；材料科学 4.90 倍）。
 > - **采纳学者队伍扩张更剧** 引入 AI 工具的科研人员比例膨胀幅度更为迅猛，从地质学的 135.46 倍（$Z = 546.81, p < .001$）飙升至物理学的 362.16 倍（$Z = 2237.51, p < .001$）。
 > - **三大时代跨代增长提速** 从传统机器学习时代、深度学习时代到生成式大模型时代，各学科 AI 成果与采用学者的年均复合增长率呈现逐级陡峭爬升趋势。
-> - **主流算法范式演化更迭** 高频算法重心从早期的支持向量机（Support Vector Machine, SVM）与主成分分析（Principal Component Analysis, PCA），演进至卷积神经网络（Convolutional Neural Network, CNN）与生成对抗网络（Generative Adversarial Network, GAN），并快速过渡至 Transformer 架构的大型语言模型（Large Language Model, LLM）。
+> - **主流算法范式演化更迭** 高频算法重心从早期的支持向量机（Support Vector Machine, SVM）与[[Principal Component Analysis|主成分分析]]（Principal Component Analysis, PCA），演进至卷积神经网络（Convolutional Neural Network, CNN）与生成对抗网络（Generative Adversarial Network, GAN），并快速过渡至 Transformer 架构的大型语言模型（Large Language Model, LLM）。
 
 > [!phase] 人工智能在自然科学研究中的三阶段范式演进
 > - **传统机器学习阶段（1980s–2010s）**

@@ -7,7 +7,7 @@ aliases:
 summary: "由 Dosi 与 Pavitt 奠基的演化经济学核心理论，指技术变迁沿特定范式方向进行累积性、不可逆与路径依赖的演进；阐明技术来源、需求与专有性塑造产业异质性，以及军工首发采购、反垄断规制与嵌入型网络治理如何引导并协同新兴通用技术轨道的跨国分叉与起飞。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 62
+theory_related_count: 63
 theory_related_level: 6
 theory_related_stars: "💎💎"
 theory_related_color: "#fef3c7"
@@ -57,6 +57,7 @@ related_theories:
   - "[[Bounded Rationality]]"
 related_methods:
   - "[[Analytic Framework]]"
+  - "[[Principal Component Analysis]]"
   - "[[Case Study]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Statistical Process Control]]"
@@ -88,7 +89,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-11
-updated: 2026-12-08
+updated: 2026-12-20
 ---
 
 ---
@@ -116,7 +117,7 @@ updated: 2026-12-08
 > - **1989/1993 — [[Path Dependence|路径依赖]]与技术锁定理论深化** 阿瑟（W. Brian Arthur, 1989）与纳尔逊（Nelson, 1993）揭示技术轨迹因收益递增和网络外部性极易形成“技术锁定”（Lock-in），即使存在更优技术路线也难以自发替代劣质成熟技术。
 > - **1998 — 产业技术轨迹分化与架构创新演进** 杰弗里·T·马歇尔、戴维·C·莫厄里与戴维·A·霍奇斯（[[Argument_Macher_1998_CMR|Macher et al., 1998]]）实证剖析了全球半导体产业技术轨迹的分叉演进：日本厂商在“重资产、大宗存储器良率微缩（DRAM）”轨道上确立制造优势，而美国厂商则开辟并引领了“微处理器架构（MPU）、定制逻辑芯片与[[Vertical Disintegration|垂直专业化分工]]”的新兴轨迹，证明技术范式突破能从根本上重塑国际产业竞争格局。
 > - **2010 — [[Vertical Disintegration|纵向碎片化产业]]中嵌入型网络对技术轨道的引导** [[Erica Fuchs|埃丽卡·福克斯]]（[[Argument_Fuchs_2010_RP|Fuchs, 2010]]）深化了技术轨迹理论在纵向碎片化产业情境下的微观机制，实证证明公共部门代理人（如 [[DARPA]] 项目经理）可通过调动“[[Network Plasticity|网络可塑性]]”与五大非正式机制，在不挑选单一赢家的前提下，主动识别、播撒并重塑共性技术轨道（如硅锗、应变硅、3D 封装与光互连）。
-> - **2016 — 跨国定量操作化与检验** 博利亚奇诺与皮安塔（[[Argument_Bogliacino_Pianta_2016_EconPol|Bogliacino & Pianta, 2016]]）基于欧洲创新调查（CIS）数据库，通过主成分分析将四大技术轨迹操作化为“技术[[Competitiveness|竞争力]]”与“成本竞争力”两个正交轴线，完成跨国大样本定量检验。
+> - **2016 — 跨国定量操作化与检验** 博利亚奇诺与皮安塔（[[Argument_Bogliacino_Pianta_2016_EconPol|Bogliacino & Pianta, 2016]]）基于欧洲创新调查（CIS）数据库，通过[[Principal Component Analysis|主成分分析]]将四大技术轨迹操作化为“技术[[Competitiveness|竞争力]]”与“成本竞争力”两个正交轴线，完成跨国大样本定量检验。
 > - **2018 — 使命导向与技术轨迹主动重塑** [[Mariana Mazzucato|马祖卡托]]（[[Argument_Mazzucato_2018_ICC|Mazzucato, 2018]]）指出，面对气候危机与生态极限，创新政策不能仅被动适应既有技术轨迹，而必须依托 ROAR 治理框架设定国家战略使命，主动打破传统高碳技术轨迹的锁定，培育全新的绿色与可持续技术轨道。
 > - **2018 — 三代使命演进与跨部门轨迹协同** [[Rainer Kattel|莱纳·卡特尔]]与[[Mariana Mazzucato|马祖卡托]]（[[Argument_Kattel_Mazzucato_2018_ICC|Kattel & Mazzucato, 2018]]）系统梳理后发追赶（骆驼）、[[Big Science|大科学]]攻坚（狮子）到社会–技术挑战（儿童）三代使命轨迹治理形态，指出应对 21 世纪棘手挑战必须依托敏捷实验与三层[[Public Dynamic Capabilities|公共动态能力]]化解[[Complexity Paradox|复杂性悖论]]。
 > - **2021 — 传统技术轨迹边际递减与基础科学非耗竭性** [[Dashun Wang|王大顺]]与[[Albert-László Barabási|巴拉巴西]]基于跨学科[[Document|文献]]与研发人力大数据指出，成熟工业研发与具体技术轨道因物理边界限制呈现出研发团队膨胀与人均突破效能下降的边际收益递减（如维持摩尔定律芯片密度翻倍需要 18 倍于早期的研发人力）；但基础科学探索以思想为动力，思想具有非消耗性与繁衍乘数效应，通过学科交叉与范式重组能够持续开拓全新的探索领域与技术轨道。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 172–173)]]

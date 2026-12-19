@@ -7,9 +7,9 @@ aliases:
 summary: "将教育与技能投资视为提升劳动生产率与驱动内生经济增长的核心生产性投资之经济学理论；二战后经舒尔茨与贝克尔奠定微观与宏观基础，在冷战地缘博弈中成为经合组织（OECD）推行人力规划与世界银行构建跨国放贷指标帝国的理论支柱；尼曼与马滕斯（2018）等实证揭示其在当代被转化为 PISA 量化硬事实以确立经合组织全球认知权威与软治理机制"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 139
-theory_related_level: 13
-theory_related_stars: "💎💎💎💎⭐"
+theory_related_count: 142
+theory_related_level: 14
+theory_related_stars: "💎💎💎💎⭐⭐"
 theory_related_color: "#fef3c7"
 tags:
   - economics-of-education
@@ -95,6 +95,7 @@ related_concepts:
   - "[[Instrumental Rationality]]"
   - "[[Polymath]]"
   - "[[Scientific Paradigm]]"
+  - "[[Scientific and Technical Human Capital]]"
   - "[[Curriculum Ideologies]]"
   - "[[Social Economy]]"
   - "[[Globalised English Medium of Instruction Schools]]"
@@ -140,6 +141,7 @@ related_facts:
   - "[[Fairchild Semiconductor]]"
   - "[[CHIPS and Science Act]]"
   - "[[MDRC]]"
+  - "[[Civil Service Examination]]"
 related_arguments:
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Mattheou_2009_ScientificParadigm]]"
@@ -160,6 +162,7 @@ related_arguments:
   - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Forestier_2017_Compare]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
   - "[[Argument_Li_2025_HSSC]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Dustmann_2017_EconJ]]"
@@ -168,7 +171,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-08
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -421,7 +424,7 @@ updated: 2026-12-19
 > - **区位竞争工具化与人文教养瓦解** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示经合组织跨国专家网络以国家区位竞争为由将人力资本范式绝对化，将课程解构为短期通用技能模块，既瓦解了以全人发展为旨趣的文化教养底蕴，又加剧了弱势群体边缘化与师生过度负荷。
 > - **人力资本梯队规划的阶层分化与社会凝聚代价** [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] 揭示，即使发展型国家能够通过精密行政规划成功定制各级人力资本以匹配外向型工业升级，但过度依赖[[Educational Meritocracy|唯才是用]]早期分流与人力资本[[Instrumental Rationality|工具理性]]，使得顶尖分流通道被优势阶层捕获，引发文凭主义恶性竞争与社会阶层固化，削弱了国家赖以维系社会凝聚的政治合法性基石（pp. 67–69）。
 > - **国际测评分数与国家人力资本存量的脱节** [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] 梳理针对 [[PISA]] 经济效率预设的批判研究指出，人力资本源自生理、心理、经济与社会等多重生活面向，超出正规学校单一产出（Sellar & Lingard, 2013）；东亚经济增长植根于复杂历史与制度因素，难以归结为劳动力测验成绩（Ramirez et al., 2006）。跨国企业在全球用工中同时寻求廉价劳动力与超越读、数、科的跨文化沟[[Polymath|通才]]能（Lauder, 2015），且高学业成就须以学校技能契合经济结构与吸纳能力为前提（Kamens, 2015），动摇了以三科测验分数表征国家人力资本存量与经济竞争力的因果假设（pp. 363, 365–366）。
-> - **统一选拔考试对创新人力资本的分流与错配** 援引李约瑟（Needham, 1954）与林毅夫（J. Y. Lin, 2006, pp. 5, 12–13）的历史考证，14 世纪明初中国已具备 18 世纪英国工业革命的主要要素，却因科举制度将富有好奇心的天才吸引至经典应试、使其远离数学学习与受控实验，未能积累现代科学革命所需的关键人力资本，自然发现因而停留在零星经验观察层面。该案例揭示人力资本的配置方向与制度激励同样决定创新转化，单纯的高强度考试选拔反而可能耗散关键创新人力资本。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, pp. 97–99)]]
+> - **统一选拔考试对创新人力资本的分流与错配** 援引李约瑟（Needham, 1954）与林毅夫（J. Y. Lin, 2006, pp. 5, 12–13）的历史考证，14 世纪明初中国已具备 18 世纪英国工业革命的主要要素，却因[[Civil Service Examination|科举制度]]将富有好奇心的天才吸引至经典应试、使其远离数学学习与受控实验，未能积累现代科学革命所需的关键人力资本，自然发现因而停留在零星经验观察层面。该案例揭示人力资本的配置方向与制度激励同样决定创新转化，单纯的高强度考试选拔反而可能耗散关键创新人力资本。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, pp. 97–99)]]
 
 ---
 
@@ -436,7 +439,7 @@ updated: 2026-12-19
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 梳理[[OECD|经合组织]]与[[World Bank|世界银行]]七十五年历时制度演变，揭示冷战[[Sputnik Shock 1957|斯普特尼克冲击]]后国际组织如何将人力资本理论、控制论规划与教育收益率数据库工具化，打造出跨国放贷与指标治理帝国的历史轨迹。
 > - [[Argument_Schnee_1978_RP|Schnee (1978)]] — 系统剖析美国半导体与计算机产业发展史，揭示重大公共战略工程如何培育高技术专门工程人力资本，并通过企业间衍生创业网络与企业内部跨部门平移双重机制驱动民用产业升级。
 > - [[Argument_Bown_2024_JEconPersp|Bown and Wang (2024)]] — 从[[Modern Industrial Policy|现代产业政策]]与大国半导体竞争视角，阐明高科技先进制程对高密度专门工程劳动力池的刚性依赖、跨国战略人才招募竞争，以及补贴法案中[[Workforce Development|劳动力发展]]（IMEC 产学模式与托儿服务配套）的制度设计。
-> - [[Argument_Fabrizio_Mowery_2005_REI|Fabrizio and Mowery (2005)]] — 实证阐明战后美国国防科研对大学计算机系所的长期资助如何孵化新兴科技人力资本，并通过受训研究生的跨界流动构筑信息技术向产业界转移的核心载体。
+> - [[Argument_Fabrizio_Mowery_2005_REI|Fabrizio and Mowery (2005)]] — 实证阐明战后美国国防科研对大学计算机系所的长期资助如何孵化新兴[[Scientific and Technical Human Capital|科技人力资本]]，并通过受训研究生的跨界流动构筑信息技术向产业界转移的核心载体。
 > - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — [[Learning Crisis|全球学习危机]]与教师教学质量观察工具手册，揭示初等教育入学率扩张与实质人力资本积累脱节的“学习贫困”机制，确立微观课堂[[Effective Teaching|有效教学]]行为对打破发展中国家学业鸿沟的核心决定作用。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 考察世行等国际组织如何以人力资本理论及社会收益率测算为无可替代的理论正统，将教学有效性窄化为成本效益，引发[[UNESCO|教科文组织]]人本主义反弹。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 结合奥古斯丁神学目光的世俗化演进与全景视差分析，批判将教育异化为新自由主义人力资本积累与[[Lifelong Learning|终身学习]]经济规训的眼球中心主义范式。

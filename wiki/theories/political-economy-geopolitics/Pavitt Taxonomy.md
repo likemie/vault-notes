@@ -8,7 +8,7 @@ aliases:
 summary: "Keith Pavitt 于 1984 年提出的产业创新模式分类框架，将制造业分为科学基础型、专业供应商型、规模密集型、供应商主导型四类，2016 年由 Bogliacino and Pianta 修订扩展至服务业和信息通信技术行业"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 13
+theory_related_count: 14
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ related_theories:
   - "[[Technological Trajectories]]"
   - "[[Systems of Innovation]]"
 related_methods:
+  - "[[Principal Component Analysis]]"
   - "[[Analytic Framework]]"
 related_persons: []
 related_facts:
@@ -38,7 +39,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-10
-updated: 2026-10-22
+updated: 2026-12-20
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-10-22
 > 内部研发能力较弱，创新主要由设备和材料的供应商引入。创新多为流程改进而非产品创新。典型行业包括纺织、服装、食品和木材加工。企业以小企业为主。
 
 > [!abstract] 修订版 Pavitt 分类法（2016）
-> [[Argument_Bogliacino_Pianta_2016_EconPol\|Bogliacino and Pianta (2016)]]基于对欧洲七个国家（德国、法国、意大利、荷兰、葡萄牙、西班牙、英国）和挪威的三轮社区创新调查（社区创新调查（[[Community Innovation Survey]]，CIS） 2、3、4）数据——整合为 Urbino 大学的[[Sectoral Innovation Database\|部门创新数据库]]（Sectoral Innovation Database, SID）——对 Pavitt 分类法进行了系统的实证检验和扩展。[[Research Utilization\|研究使用]]主成分分析和回归分析检验了替代性行业分组在创新来源、目标、投入和产出维度上的稳定性（pp.160-165）。
+> [[Argument_Bogliacino_Pianta_2016_EconPol\|Bogliacino and Pianta (2016)]]基于对欧洲七个国家（德国、法国、意大利、荷兰、葡萄牙、西班牙、英国）和挪威的三轮社区创新调查（社区创新调查（[[Community Innovation Survey]]，CIS） 2、3、4）数据——整合为 Urbino 大学的[[Sectoral Innovation Database\|部门创新数据库]]（Sectoral Innovation Database, SID）——对 Pavitt 分类法进行了系统的实证检验和扩展。[[Research Utilization\|研究使用]][[Principal Component Analysis|主成分分析]]和回归分析检验了替代性行业分组在创新来源、目标、投入和产出维度上的稳定性（pp.160-165）。
 
 > [!success] 修订版的主要贡献
 > - **保留原始四类的核心结构** 实证检验确认 Pavitt 的四个类别在不同国家和时间段仍然稳健，能够解释产业间创新模式的主要差异

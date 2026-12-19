@@ -9,7 +9,7 @@ summary: "基于个人建构理论的研究工具，通过元素与构念的交�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 17
+method_related_count: 18
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#fef3c7"
@@ -39,6 +39,7 @@ related_methods:
   - "[[Questionnaire]]"
   - "[[Laddering]]"
   - "[[Pyramiding]]"
+  - "[[Principal Component Analysis]]"
   - "[[Cluster Analysis]]"
   - "[[Analytic Framework]]"
 related_arguments:
@@ -46,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-28
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-11-11
 > [!method-stack] 方法层级
 > - **研究设计** 个别化[[Case Study\|案例研究]]、前[[Pre-test and Post-test\|后测]]比较设计、组间比较（使用提供元素/构念时）、[[Mixed Methods Research\|混合方法]]（grid + 访谈 + 观察）。
 > - **数据收集** 一对一访谈施测、团体施测、[[Questionnaire\|问卷]]式施测、计算机施测（Webgrid 5, Idiogrid）；构念引发技术包括三元比较法、对立面方法、[[Laddering\|阶梯法]]、[[Pyramiding\|金字塔法]]。
-> - **分析方法** 构念间相关与平均相关（认知复杂性/简单性指数）；主成分分析 / 奇异值分解；层次[[Cluster Analysis\|聚类分析]]；聚焦法；自认同图分析；社会网格（Sociogrids）和社会网络（Socionets）分析。
+> - **分析方法** 构念间相关与平均相关（认知复杂性/简单性指数）；[[Principal Component Analysis|主成分分析]] / 奇异值分解；层次[[Cluster Analysis\|聚类分析]]；聚焦法；自认同图分析；社会网格（Sociogrids）和社会网络（Socionets）分析。
 > - **辅助技术** 构念对齐（偏好极点法、理想自我法、自动反转法）；偏斜性处理；中点评分与缺失数据处理；GRIDSTAT、Idiogrid、Rep 5 等软件。
 
 ---

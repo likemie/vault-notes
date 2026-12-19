@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -25,7 +25,9 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Variable]]"
   - "[[Educational Level]]"
+  - "[[Household Wealth Index]]"
   - "[[Research Question]]"
+  - "[[Horizontal Coordination]]"
   - "[[Counterpart Funds]]"
   - "[[Heterogeneity]]"
   - "[[Survivorship Bias]]"
@@ -37,6 +39,7 @@ related_methods:
   - "[[Cluster Sampling]]"
   - "[[Stage Sampling]]"
   - "[[Questionnaire]]"
+  - "[[Principal Component Analysis]]"
   - "[[Fieldwork]]"
   - "[[Sampling Frame]]"
   - "[[Linear Probability Model]]"
@@ -45,6 +48,7 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[International Development Targets]]"
+  - "[[Prueba de Selección Universitaria]]"
   - "[[UN Sustainable Development Goals]]"
   - "[[Multiple Indicator Cluster Surveys]]"
   - "[[CORE Education]]"
@@ -53,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-12-01
+updated: 2026-12-20
 ---
 
 > [!claim] 项目定位
@@ -72,12 +76,12 @@ updated: 2026-12-01
 
 > [!policy-design] 方案设计
 > - **项目目标** 采集标准化微观数据，测查生育率、妇幼健康状况、受教育程度及家庭经济状况，服务于国家政策评估与[[International Development Targets|国际发展目标]]监测。[[Argument_Phyo_2025_SocSci|(Phyo & Ilie, 2025, pp. 6–7)]]
-> - **覆盖对象** 基于国家人口普查主样本开展二[[Stage Sampling|阶段抽样]]，第一阶段随机抽取初级抽样单元（Primary Sampling Units, PSU），第二阶段系统抽选住户，样本经抽样权重校正后具备严格的全国代表性。[[Argument_Phyo_2025_SocSci|(Phyo & Ilie, 2025, p. 7)]]
+> - **覆盖对象** 基于国家人口普查主样本开展二[[Stage Sampling|阶段抽样]]，第一阶段随机抽取初级抽样单元（Primary Sampling Units, [[Prueba de Selección Universitaria|PSU]]），第二阶段系统抽选住户，样本经抽样权重校正后具备严格的全国代表性。[[Argument_Phyo_2025_SocSci|(Phyo & Ilie, 2025, p. 7)]]
 > - **干预措施** 实施统一模块化[[Questionnaire|问卷]]，采集受访者最高[[Educational Level|受教育水平]]、出生年份、性别、居住地城乡属性以及车辆、电视、供水等家庭财产信息。
 > - **实施控制** 依托计算机辅助个人面访与严格的现场质检规程，公开发布去标识化微观数据库，支持研究者跨国横向比对与队列回溯分析。
 
 > [!citation-card] DHS 微观数据在教育公平研究中的实证价值
-> 调查虽非专属教育调研，但其记录了个体最高教育程度、性别、出生年份及家庭资产财富指数，凭借极高的全国代表性与规范统一的抽样权重，成为回溯跨期教育获得差距的理想数据来源。[[Argument_Phyo_2025_SocSci|(Phyo & Ilie, 2025, pp. 6–7)]]
+> 调查虽非专属教育调研，但其记录了个体最高教育程度、性别、出生年份及家庭[[Household Wealth Index|资产财富指数]]，凭借极高的全国代表性与规范统一的抽样权重，成为回溯跨期教育获得差距的理想数据来源。[[Argument_Phyo_2025_SocSci|(Phyo & Ilie, 2025, pp. 6–7)]]
 >
 > *First, although they are not educational surveys, they include variables relevant to our [[Research Question|research questions]], including highest educational level achieved, gender, and wealth background (a wealth index), as well as further demographic characteristics such as year of birth. Second, they provide good coverage of the populations of the Southeast Asian countries in our study, allowing for cross-country comparisons.*
 
@@ -85,7 +89,7 @@ updated: 2026-12-01
 
 > [!dev-timeline] 项目推进历程
 > - **1984–1997 年 — 调查体系建立与健康指标拓展期（DHS-I 至 DHS-III）** 建立全球通用的标准化问卷框架，重点收集妇幼卫生、避孕与人口出生数据。
-> - **1997–2010 年 — 财富资产指数引入与社会分层监测期（DHS-IV 至 DHS-V）** 引入基于主成分分析的家庭财富五等分指数（Wealth Index），使家庭经济分层测量摆脱了单纯依赖货币收入的局限。[[Argument_Phyo_2025_SocSci|(Phyo & Ilie, 2025, p. 8)]]
+> - **1997–2010 年 — 财富资产指数引入与社会分层监测期（DHS-IV 至 DHS-V）** 引入基于[[Principal Component Analysis|主成分分析]]的家庭财富五等分指数（Wealth Index），使家庭经济分层测量摆脱了单纯依赖货币收入的局限。[[Argument_Phyo_2025_SocSci|(Phyo & Ilie, 2025, p. 8)]]
 > - **2010 年至今 — 跨国教育公平与发展目标追踪期（DHS-VI 至 DHS-8）** 成为全球评估[[UN Sustainable Development Goals|联合国可持续发展目标]]（SDG 4）教育获得平等进程的支柱数据库，与 [[Multiple Indicator Cluster Surveys|MICS]] 构成发展中国家微观民生测查的双重基石。
 
 ---
@@ -98,7 +102,7 @@ updated: 2026-12-01
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** ICF 派遣资深技术专家开展标准化[[Fieldwork|田野调查]]员培训，实行统一的抽样地图绘制、试访与电子化采集核验规程。
-> - **横向跨部门协同** 协同受测国统计部门与卫生、教育部门，利用国家最新人口普查名册建立两阶段[[Sampling Frame|抽样框]]，保障各省区样本代表性。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 协同受测国统计部门与卫生、教育部门，利用国家最新人口普查名册建立两阶段[[Sampling Frame|抽样框]]，保障各省区样本代表性。
 > - **动态反馈与调整** 在数据录入环节实施双轨一致性检验与现场质控回访，及时纠偏系统性测量误差与漏访偏差。
 
 ---

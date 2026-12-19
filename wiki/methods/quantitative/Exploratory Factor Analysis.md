@@ -8,7 +8,7 @@ summary: "一种无监督或半监督的多变量统计降维技术，用于在�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 26
+method_related_count: 28
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Variable]]"
   - "[[Construct]]"
+  - "[[Student Attitude]]"
   - "[[Unit of Analysis]]"
   - "[[School Leadership]]"
   - "[[Epistemology]]"
@@ -37,6 +38,7 @@ related_methods:
   - "[[Confirmatory Factor Analysis]]"
   - "[[Scale Development]]"
   - "[[Survey Research]]"
+  - "[[Principal Component Analysis]]"
   - "[[Cluster Analysis]]"
   - "[[Multiple Regression]]"
   - "[[Internal Consistency]]"
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-17
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -64,7 +66,7 @@ updated: 2026-11-11
 > **探索性因子分析（Exploratory Factor Analysis, EFA）** 是一种用于识别多[[Variable\|变量]]数据底层结构的多元统计降维技术。它在未预先指定具体测量题项与潜在维度一一对应关系的探索性前提下，通过对一组观测[[Variable\|变量]]之间的协方差或相关矩阵进行分解，将原始变量分解为少数几个共同解释大部分协方差的**潜在公共因子（Common Factors）** 与各个变量特有的**独特性方差与测量误差（Unique Factors）**，从而揭示潜藏于可观测数据背后的理论[[Construct\|构念]]维度。[[Argument_Altrichter_2019_ZfB\|(Altrichter et al., 2019, p. 24)]]
 
 > [!method-scope] 方法范围
-> - **研究对象** 新开发的态度与行为[[Likert Scale\|李克特量表]][[Questionnaire\|问卷]]数据、尚未确立成熟维度结构的测评指标体系、多重连续或类别观测变量。
+> - **研究对象** 新开发的[[Student Attitude|态度]]与行为[[Likert Scale\|李克特量表]][[Questionnaire\|问卷]]数据、尚未确立成熟维度结构的测评指标体系、多重连续或类别观测变量。
 > - **问题类型** 回答海量观测题项背后潜藏着几个独立或相关的实质特质维度，每个题项在各维度上的贡献强度与归属分布，以及如何精简变量集合以作为后续分类或[[Causal Modeling\|因果建模]]的输入特征。
 > - **[[Unit of Analysis\|分析单位]]** 个体行动者（如教师、校长、学生）、学校组织或区域测量单元。
 > - **输出形式** 因子提取数量、特征值（Eigenvalues）、方差贡献率、碎石图（Scree Plot）、因子载荷矩阵（Factor Loadings Matrix）、因子间相关矩阵（Factor Correlation Matrix）以及标准化因子得分（Factor Scores）。
@@ -85,7 +87,7 @@ updated: 2026-11-11
 > [!method-stack] 方法层级与技术谱系
 > - **研究设计** [[Scale Development\|量表开发]]、实证[[Survey Research\|调查研究]]、潜在维度挖掘。
 > - **数据收集** 多维度态度[[Questionnaire\|问卷]]、大规模测验背景问卷。
-> - **提取方法** 主轴因子法（Principal Axis Factoring, PAF，注重公共方差，对非多元正态数据较为稳健）、最大似然法（Maximum Likelihood, ML，允许模型显著性检验，要求多元正态分布）、主成分法（PCA，严格意义上为数学降维而非因子分析）。
+> - **提取方法** 主轴因子法（Principal Axis Factoring, PAF，注重公共方差，对非多元正态数据较为稳健）、最大似然法（Maximum Likelihood, ML，允许模型显著性检验，要求多元正态分布）、主成分法（[[Principal Component Analysis|PCA]]，严格意义上为数学降维而非因子分析）。
 > - **旋转方法** 正交旋转（Varimax，假定因子间严格不相关）、斜交旋转（Promax / Direct Oblimin，允许因子间存在现实理论相关，在社会与教育科学中更为吻合实际）。
 > - **下游衔接** 计算因子得分后，可直接作为[[Cluster Analysis\|聚类分析]]（构建人群类型学）或[[Multiple Regression\|多元回归]]/结构方程模型的连续前置变量。
 

@@ -7,7 +7,7 @@ aliases:
 summary: "教育、科技与人才三个子系统协同演进的一体化发展战略构想，以系统论和协同论为理论基础，强调教育的基础支撑、科技的动力牵引与人才的核心驱动之间的协同协调机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 20
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Heterogeneity]]"
   - "[[Champ]]"
+  - "[[Horizontal Coordination]]"
   - "[[Variable]]"
   - "[[Scientific Mobility]]"
   - "[[Professional Interest]]"
@@ -37,12 +38,17 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Effect Size]]"
+  - "[[Kernel Density Estimation]]"
+  - "[[Principal Component Analysis]]"
+  - "[[Ordinary Least Squares]]"
+  - "[[Granger Causality Test]]"
 related_instruments: []
 related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Fan_Song_Zhai_2024_RSEE]]"
   - "[[Argument_Zhang_Zhao_2026_EDR]]"
+  - "[[Argument_Liu_Qiu_2026_JECNUES]]"
 confidence: high
 status: active
 created: 2026-06-12
@@ -149,7 +155,7 @@ updated: 2026-12-20
 > > [!axis] 行政主导统筹 vs 生态自组织演化
 > > 探讨一体化发展主要依靠政府职能部门合并统筹，还是依靠产学研微观主体间的协同活力。
 > >
-> > - **行政统筹论** 主张健全跨部门协同治理机制，破除教育与科技主管部门的行政壁垒。
+> > - **行政统筹论** 主张健全[[Horizontal Coordination|跨部门协同]]治理机制，破除教育与科技主管部门的行政壁垒。
 > > - **生态自组论** 强调给予高校科研人员与企业创新的自主权，通过健全创新共同体生态实现内生协同。
 
 > [!warning|limits] 适用局限
@@ -164,8 +170,8 @@ updated: 2026-12-20
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Fan_Song_Zhai_2024_RSEE\|Fan et al. (2024)]] | 2001—2022 年中国 31 个省份面板数据 | 综合评价指数、核密度估计与空间马尔可夫链 | EST 一体化水平及子系统增幅、空间关联模式（$SC$） | 2001—2022 年整体上升，东部教育增幅（127%）高于人才（76%）与科技（62%）；80.2% 省份空间关联类型保持锁定 | $SC = 0.849, p = 0.089$ | 基于省级面板宏观指标测度，未涵盖地市及微观高校内部机制 |
-> | [[Argument_Liu_Qiu_2026_JECNUES\|刘骥和丘霖 (2026)]] | 168 个国家或地区及 204,643 名科学家（1930—2019 年 9 个队列） | 相关分析、主成分分析（PCA）、OLS 回归、格兰杰因果检验与核密度估计 | 教育指数、科技指数、人才指数及人均 GDP | 人均 GDP 与三指数相关：$r=0.704$（教育）、$0.690$（科技）、$0.484$（人才）；PCA 人才指数权重 68.18%（特征值 3.018，方差贡献率 60.38%）；OLS 回归人才指数系数：人均 GDP $0.041$（$R^2=0.890$）、科技 $0.054$（$R^2=0.634$）、教育 $0.013$（$R^2=0.599$） | 相关均 $p<0.05$；PCA Bartlett $=357.177, p<0.001$；OLS 分别为 $p<0.05$、$p<0.01$、$p<0.01$ | 宏观国别代理变量与队列截面相关无法完全排除未观测混杂因素，青年队列（1990—2019 年）效应尚处于累积期 |
+> | [[Argument_Fan_Song_Zhai_2024_RSEE\|Fan et al. (2024)]] | 2001—2022 年中国 31 个省份面板数据 | 综合评价指数、[[Kernel Density Estimation\|核密度估计]]与空间马尔可夫链 | EST 一体化水平及子系统增幅、空间关联模式（$SC$） | 2001—2022 年整体上升，东部教育增幅（127%）高于人才（76%）与科技（62%）；80.2% 省份空间关联类型保持锁定 | $SC = 0.849, p = 0.089$ | 基于省级面板宏观指标测度，未涵盖地市及微观高校内部机制 |
+> | [[Argument_Liu_Qiu_2026_JECNUES\|刘骥和丘霖 (2026)]] | 168 个国家或地区及 204,643 名科学家（1930—2019 年 9 个队列） | 相关分析、[[Principal Component Analysis\|主成分分析]]（PCA）、[[Ordinary Least Squares\|OLS]] 回归、[[Granger Causality Test\|格兰杰因果检验]]与核密度估计 | 教育指数、科技指数、人才指数及人均 GDP | 人均 GDP 与三指数相关：$r=0.704$（教育）、$0.690$（科技）、$0.484$（人才）；PCA 人才指数权重 68.18%（特征值 3.018，方差贡献率 60.38%）；OLS 回归人才指数系数：人均 GDP $0.041$（$R^2=0.890$）、科技 $0.054$（$R^2=0.634$）、教育 $0.013$（$R^2=0.599$） | 相关均 $p<0.05$；PCA Bartlett $=357.177, p<0.001$；OLS 分别为 $p<0.05$、$p<0.01$、$p<0.01$ | 宏观国别代理变量与队列截面相关无法完全排除未观测混杂因素，青年队列（1990—2019 年）效应尚处于累积期 |
 
 ---
 

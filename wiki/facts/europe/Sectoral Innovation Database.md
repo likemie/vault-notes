@@ -9,7 +9,7 @@ subtype: event
 region: europe
 fact_region: "europe"
 fact_kind: "event"
-fact_related_count: 8
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -25,7 +25,8 @@ related_concepts:
   - "[[Public-Private Partnership]]"
 related_theories:
   - "[[Pavitt Taxonomy]]"
-related_methods: []
+related_methods:
+  - "[[Principal Component Analysis]]"
 related_persons: []
 related_facts:
   - "[[Community Innovation Survey]]"
@@ -35,7 +36,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-10
-updated: 2026-10-22
+updated: 2026-12-20
 ---
 
 ---
@@ -69,4 +70,4 @@ updated: 2026-10-22
 ---
 
 > [!note] 研究应用
-> SID 已被用于多项创新经济学研究。[[Argument_Bogliacino_Pianta_2016_EconPol\|Bogliacino and Pianta (2016)]]使用 SID 数据系统检验了修订版 [[Pavitt Taxonomy]] 的有效性，通过主成分分析和回归分析验证了四类创新模式——科学基础型（Science Based，SB）、专业供应商型（Specialized Suppliers，SS）、规模与信息密集型（Scale and Information Intensive，SII）、供应商主导型（Supplier Dominated，SD）——在八个国家和三轮调查中的稳健性。其他应用包括创新与就业关系（Bogliacino & Pianta, 2010）和创新与生产率关系（Bogliacino & Pianta, 2011）的跨行业分析。
+> SID 已被用于多项创新经济学研究。[[Argument_Bogliacino_Pianta_2016_EconPol\|Bogliacino and Pianta (2016)]]使用 SID 数据系统检验了修订版 [[Pavitt Taxonomy]] 的有效性，通过[[Principal Component Analysis|主成分分析]]和回归分析验证了四类创新模式——科学基础型（Science Based，SB）、专业供应商型（Specialized Suppliers，SS）、规模与信息密集型（Scale and Information Intensive，SII）、供应商主导型（Supplier Dominated，SD）——在八个国家和三轮调查中的稳健性。其他应用包括创新与就业关系（Bogliacino & Pianta, 2010）和创新与生产率关系（Bogliacino & Pianta, 2011）的跨行业分析。

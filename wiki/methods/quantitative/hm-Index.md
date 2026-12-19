@@ -8,7 +8,7 @@ summary: "由施赖伯提出的合著校正版 h 指数，通过按作者数量�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 0
+method_related_count: 5
 method_related_level: 0
 method_related_stars: "☆"
 method_related_color: "#dcfce7"
@@ -17,13 +17,18 @@ cssclasses:
 tags:
   - method/quantitative
   - method/indicator
-related_concepts: []
+related_concepts:
+  - "[[Unit of Analysis]]"
+  - "[[Big Science]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[h-Index]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Jorge E. Hirsch]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Liu_Qiu_2026_JECNUES]]"
 confidence: medium
 status: draft
 created: 2026-12-20
@@ -33,12 +38,12 @@ updated: 2026-12-20
 ---
 
 > [!def] hm-Index
-> 修正 h 指数（$h_m$-index，由 Michael Schreiber 于 2008 年提出）是对传统 [[h-Index|h 指数]]的合著校正指标。该方法依据论文的作者总数对被引或论文计数进行分数分配，再求解满足累计有效分数阈值的最大整数或有效等级，以减少多作者合作论文中个人贡献被重复完整计算造成的膨胀（Schreiber, 2008）。[[Argument_Liu_Qiu_2026_JECNUES|(刘骥和丘霖, 2026)]]
+> 修正 h 指数（$h_m$-index，由 Michael Schreiber 于 2008 年提出）是对传统 h 指数的合著校正指标。该方法依据论文的作者总数对被引或论文计数进行分数分配，再求解满足累计有效分数阈值的最大整数或有效等级，以减少多作者合作论文中个人贡献被重复完整计算造成的膨胀（Schreiber, 2008）。[[Argument_Liu_Qiu_2026_JECNUES|(刘骥和丘霖, 2026)]]
 
 > [!method-scope] 方法范围
 > - **测量或估计对象** 考虑合著规模校正后的学者个体累积学术产出与引用影响力。
 > - **问题类型** 学者绩效测度、跨合著模式比较与复合引文指标构建。
-> - **分析单位** 单个科研人员及其发表论文集合。
+> - **[[Unit of Analysis|分析单位]]** 单个科研人员及其发表论文集合。
 > - **输入数据** 学者每篇论文的被引次数及该论文的作者数量。
 > - **输出形式** 实数型修正 h 指数值（作为复合人才指数的核心子指标之一）。
 
@@ -51,7 +56,7 @@ updated: 2026-12-20
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 大科学时代多作者合作普遍、需要避免将百人合作论文的全部引文等同归功于单一学者的评价场景。[[Argument_Liu_Qiu_2026_JECNUES|(刘骥和丘霖, 2026)]]
+> - **适合使用** [[Big Science|大科学]]时代多作者合作普遍、需要避免将百人合作论文的全部引文等同归功于单一学者的评价场景。[[Argument_Liu_Qiu_2026_JECNUES|(刘骥和丘霖, 2026)]]
 > - **谨慎使用** 不同学科的署名惯例与作者排序规则差异显著，跨学科比较仍需辅以标准化或复合指标。
 
 ---

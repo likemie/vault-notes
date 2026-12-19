@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 13
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -37,6 +37,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Tony Tether]]"
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[National Science Foundation]]"
   - "[[DARPA]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-04
-updated: 2026-11-02
+updated: 2026-12-20
 ---
 
 ---
@@ -74,7 +75,7 @@ updated: 2026-11-02
 > [!actor-grid] 组织治理架构
 > - **决策机构（董事会）** 由全美大学计算机系讲席教授、学术带头人以及工业界（如微软研究院、IBM、谷歌）研发领袖选举产生的 20 余名董事组成。
 > - **专业委员会网络** 下设负责政策倡导的政府事务委员会、负责前沿愿景的计算社区联盟（CCC）、负责多元包容的 CRA-Widening Participation 委员会。
-> - **会员与学术网络** 覆盖卡内基梅隆大学（CMU）、麻省理工学院（MIT）、斯坦福大学、加州大学伯克利分校等全美几乎所有卡内基 R1 级顶尖计算研究大学。
+> - **会员与学术网络** 覆盖卡内基梅隆大学（CMU）、麻省理工学院（MIT）、斯坦福大学、加州大学[[Edmund Burke|伯克]]利分校等全美几乎所有卡内基 R1 级顶尖计算研究大学。
 
 > [!pathways] 业务运行机制
 > - **政策议程设置** 密切追踪国会国防授权法案（NDAA）与 [[National Science Foundation|NSF]] 拨款，系统监测联邦机构在大学基础科研上的经费分配趋势。

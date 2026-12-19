@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 23
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -34,7 +34,9 @@ related_concepts:
   - "[[Absorptive Capacity]]"
   - "[[Demand-side Innovation Policy]]"
   - "[[Big Science]]"
+  - "[[Scientific and Technical Human Capital]]"
 related_theories:
+  - "[[Critical Race Theory]]"
   - "[[Technological Trajectories]]"
   - "[[Human Capital Theory]]"
 related_methods: []
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -77,7 +79,7 @@ updated: 2026-12-12
 > - **项目目标** 建立实时（Real-time）雷达数据处理系统，实现对全美领空不明飞行物体的秒级自动识别、连续航迹跟踪与拦截方案最优解算。
 > - **硬件架构** 每座方向控制中心（Direction Center）配备双冗余的 IBM AN/FSQ-7 计算机（每台包含 55,000 支电子管，占地 2,000 平方米，重达 250 吨，是有史以来建造的最大离散组件计算机）。
 > - **软件与通信** 编写了超过 50 万行汇编指令的实时操作系统与防空应用软件；研发专用调制解调器通过电话专线实现数百公里跨节点雷达数据数字传输。
-> - **人机交互接口** 研发带有光笔（Light Gun）与字符生成器的阴极射线管（CRT）交互显示控制台，操作员可直接在屏幕上圈定雷达目标并下发拦截指令。
+> - **人机交互接口** 研发带有光笔（Light Gun）与字符生成器的阴极射线管（[[Critical Race Theory|CRT]]）交互显示控制台，操作员可直接在屏幕上圈定雷达目标并下发拦截指令。
 
 > [!citation-card] Mowery 论 [[Sage]] 对计算产业的奠基作用
 > SAGE 工程不仅代表了冷战时期国防采购对硬件制造能力的巨额注资，更构成了战后计算机软件开发与实时在线操作系统的发源地；它为 IBM 提供了无与伦比的[[Scaling Up|规模化]]工程制造与复杂系统集成经验。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 174–176)]]
@@ -163,7 +165,7 @@ updated: 2026-12-12
 > | [[Cold War University]] | Concept | MIT 设立林肯实验室主导 SAGE 研发，是冷战大学服务国防[[Big Science\|大科学工程]]的原型。 |
 > | [[Learning by Doing]] | Concept | IBM 在 AN/FSQ-7 制造与 [[System Development Corporation\|SDC]] 在软件编写中通过干中学完成了工程能力爬坡。 |
 > | [[Technological Trajectories]] | Theory | SAGE 开辟了从批处理向实时在线交互与分布式组网演进的技术新轨道。 |
-> | [[Human Capital Theory]] | Theory | SDC 通过 SAGE 项目为全美培养了首批系统架构师与程序员，奠定了高科技人力资本基础。 |
+> | [[Human Capital Theory]] | Theory | SDC 通过 SAGE 项目为全美培养了首批系统架构师与程序员，奠定了高[[Scientific and Technical Human Capital\|科技人力资本]]基础。 |
 
 ---
 

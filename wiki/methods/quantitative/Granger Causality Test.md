@@ -8,7 +8,7 @@ summary: "基于时间序列预测增量的统计检验方法，通过检验变�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 0
+method_related_count: 7
 method_related_level: 0
 method_related_stars: "☆"
 method_related_color: "#dcfce7"
@@ -18,13 +18,20 @@ tags:
   - method/quantitative
   - method/statistical
   - method/econometrics
-related_concepts: []
+related_concepts:
+  - "[[Causality]]"
+  - "[[Variable]]"
+  - "[[Unit of Analysis]]"
+  - "[[Counterfactual]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Statistical Significance]]"
+  - "[[Ordinary Least Squares]]"
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Liu_Qiu_2026_JECNUES]]"
 confidence: medium
 status: draft
 created: 2026-12-20
@@ -34,14 +41,14 @@ updated: 2026-12-20
 ---
 
 > [!def] Granger Causality Test
-> 格兰杰因果检验（Granger Causality Test）是一种针对时间序列或带时序滞后结构面板数据的预测性因果检验方法。该方法通过检验变量 $X$ 的滞后值在控制变量 $Y$ 自身滞后信息后能否显著改善对 $Y$ 当前值的预测，判断是否存在统计意义上的格兰杰领先关系，并常用于在基准回归存在时序惯性与双向关联风险时检验参数估计的稳健性。[[Argument_Liu_Qiu_2026_JECNUES|(刘骥和丘霖, 2026)]]
+> 格兰杰因果检验（Granger [[Causality]] Test）是一种针对时间序列或带时序滞后结构面板数据的预测性因果检验方法。该方法通过检验[[Variable|变量]] $X$ 的滞后值在控制变量 $Y$ 自身滞后信息后能否显著改善对 $Y$ 当前值的预测，判断是否存在统计意义上的格兰杰领先关系，并常用于在基准回归存在时序惯性与双向关联风险时检验参数估计的稳健性。[[Argument_Liu_Qiu_2026_JECNUES|(刘骥和丘霖, 2026)]]
 
 > [!method-scope] 方法范围
 > - **测量或估计对象** 变量之间在时间维度上的先后预测关系与滞后影响系数。
 > - **问题类型** 时序领先关系检验、内生性与双向因果风险排查、基准回归稳健性检验。
-> - **分析单位** 国家、地区或系统在多期时间序列中的观测值。
+> - **[[Unit of Analysis|分析单位]]** 国家、地区或系统在多期时间序列中的观测值。
 > - **输入数据** 平稳时间序列或通过单位根检验确认平稳性后的面板数据。
-> - **输出形式** 滞后项联合显著性检验统计量（$F$ 或 Wald 统计量）、$p$ 值及滞后期回归系数。
+> - **输出形式** 滞后项联合[[Statistical Significance|显著性检验]]统计量（$F$ 或 Wald 统计量）、$p$ 值及滞后期回归系数。
 
 ---
 
@@ -69,7 +76,7 @@ updated: 2026-12-20
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Ordinary Least Squares]] | 配合方法 | 基准 OLS 回归后常以滞后期模型与格兰杰因果检验核验内生性稳健程度。 |
-> | [[Causality]] | 概念 | 格兰杰因果检验刻画统计预测意义上的时序领先，不等同于反事实结构因果。 |
+> | [[Causality]] | 概念 | 格兰杰因果检验刻画统计预测意义上的时序领先，不等同于[[Counterfactual\|反事实]]结构因果。 |
 
 ---
 

@@ -19,7 +19,6 @@ tags:
   - region/southeast-asia
   - method/quantitative
 related_concepts:
-  - "[[Affirmative Action in Higher Education]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Cultural Capital]]"
   - "[[Intersectional Stratification in Higher Education]]"
@@ -31,6 +30,8 @@ related_concepts:
   - "[[Household Wealth Index]]"
   - "[[Reverse Gender Disparity in Higher Education]]"
   - "[[Interaction Effect]]"
+  - "[[Achievement Gap]]"
+  - "[[Regionness]]"
   - "[[Credential Inflation]]"
   - "[[Research Universities]]"
   - "[[Academic Achievement]]"
@@ -44,8 +45,9 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Cluster Sampling]]"
   - "[[Linear Probability Model]]"
-  - "[[Statistical Significance]]"
   - "[[Covariate Adjustment]]"
+  - "[[Fixed-Effect Model]]"
+  - "[[Statistical Significance]]"
   - "[[Sample Size Determination]]"
   - "[[Questionnaire]]"
 related_instruments: []
@@ -54,14 +56,13 @@ related_facts:
   - "[[UN Sustainable Development Goals]]"
   - "[[Demographic and Health Surveys]]"
   - "[[Multiple Indicator Cluster Surveys]]"
+  - "[[Gymnasium]]"
   - "[[Universal Access to Quality Tertiary Education Act]]"
   - "[[Expanded Students' Grant-in-Aid Program for Poverty Alleviation]]"
   - "[[Bidikmisi Scholarship Program]]"
-  - "[[Indonesian Law No. 12 of 2012]]"
   - "[[ADIK Papua 3T Program]]"
   - "[[Special Priority Scholarship Program]]"
   - "[[8888 Uprising]]"
-  - "[[Private College Act of 1969]]"
   - "[[ASEAN]]"
 related_arguments: []
 sources:
@@ -69,16 +70,16 @@ sources:
 part_of:
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Phyo_2025_SocSci"
 argument_key: "Argument_Phyo_2025_SocSci"
 argument_display_title: "Toward 2030: Inequities in higher education access in Southeast Asia"
 argument_kind: "journal-article"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Social Sciences"
 book_title: ""
@@ -90,7 +91,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 伴随联合国 2030 [[UN Sustainable Development Goals|可持续发展目标]]（Sustainable Development Goals, SDG，此处指目标 4.3）的倡议推进，东南亚各国高等教育规模历经数十年的迅猛扩张 (Altbach et al., 2019; McCowan, 2007; Wu & Hawkins, 2018)；然而系统总容量的膨胀是否自发带来了入学机会的实质均等 (Carpentier & Unterhalter, 2011; Salmi, 2023)，家庭财富、性别与城乡区位如何在半个世纪的出生队列演进中交叉塑造微观入学机会 (Byun et al., 2012; Ilie et al., 2021)，以及各国推行的免学费、专项助学与[[Affirmative Action in Higher Education|平权行动配额]]政策为何难以平抑阶层鸿沟。
+> 伴随联合国 2030 [[UN Sustainable Development Goals|可持续发展目标]]（Sustainable Development Goals, SDG，此处指目标 4.3）的倡议推进，东南亚各国高等教育规模历经数十年的迅猛扩张 (Altbach et al., 2019; McCowan, 2007; Wu & Hawkins, 2018)；然而系统总容量的膨胀是否自发带来了入学机会的实质均等 (Carpentier & Unterhalter, 2011; Salmi, 2023)，家庭财富、性别与城乡区位如何在半个世纪的出生队列演进中交叉塑造微观入学机会 (Byun et al., 2012; Ilie et al., 2021)，以及各国推行的免学费、专项助学与平权行动配额政策为何难以平抑阶层鸿沟。
 
 > [!claim] 核心主张
 > 东南亚八国半个世纪的历史演进表明，高等教育总体规模扩张严格遵循最大限度维持不平等（[[Maximally Maintained Inequality]], MMI）假说：新增入学机会优先被富裕阶层垄断，导致贫富群体间的绝对入学率差距跨期持续走阔；与此同时，城乡高教机会差距高度集中于优势阶层，身处农村的相对富裕家庭受制于偏远区位的基础教育赤字，难以像城市富裕家庭一样将经济资本顺利转化为升学结果；未触及基础教育学业准备分化的供给端学费减免与配额政策，无法自发打破多维交叉的阶层壁垒。
@@ -143,7 +144,7 @@ issuing_organization: ""
 > $$Y_{ir} = \alpha + \boldsymbol{\beta}_1 \cdot \text{wealth}_{ir} + u_r + \varepsilon_{ir}$$
 > 仅引入家庭财富五等分虚拟变量向量 $\text{wealth}_{ir}$（以最贫困五分之一 Q1 为基准组），估计未控制人口学特征时各财富阶层相对基准组的高等教育获得原始概率差距。
 >
-> **协变量控制模型（Model 2 · 主效应估计）**
+> **[[Covariate Adjustment|协变量控制]]模型（Model 2 · 主效应估计）**
 > $$Y_{ir} = \alpha + \boldsymbol{\beta}_1 \cdot \text{wealth}_{ir} + \boldsymbol{\beta}_2 \cdot \mathbf{X}_i + u_r + \varepsilon_{ir}$$
 > 在财富基准上纳入人口学与空间区位协变量向量 $\mathbf{X}_i$（性别：女性 = 1，男性 = 0 基准组；区位：农村 = 1，城市 = 0 基准组），检验控制基本背景特征后财富边际概率效应的稳定性。
 >
@@ -155,7 +156,7 @@ issuing_organization: ""
 > - $Y_{ir}$：个体 $i$ 在次级行政区划 $r$ 中是否曾进入高等教育的二元指示变量；
 > - $\alpha$：常数截距项；
 > - $\boldsymbol{\beta}_1$ 至 $\boldsymbol{\beta}_4$：待估参数向量；
-> - $u_r$：次级行政区划区域固定效应；
+> - $u_r$：次级行政区划区域[[Fixed-Effect Model|固定效应]]；
 > - $\varepsilon_{ir}$：随机扰动项。
 
 > [!sample-panel]- 跨国调查样本与微观教育程度分布（表 1 与表 2）
@@ -185,7 +186,7 @@ issuing_organization: ""
 > | **小学阶段** | 41.89% | 20.77% | 36.54% | 44.65% | 26.45% | 40.71% | 21.06% | 42.30% |
 > | **中等教育（全阶段）** | 29.91% | 30.63% | 44.24% | 28.27% | 37.13% | — | — | — |
 > | **初级中学** | — | — | — | — | — | 17.42% | 32.69% | 13.98% |
-> | **高级中学** | — | — | — | — | — | 6.79% | 16.73% | 13.01% |
+> | **[[Gymnasium\|高级中学]]** | — | — | — | — | — | 6.79% | 16.73% | 13.01% |
 > | **中等后非高等教育** | — | — | — | — | — | 5.13% | 3.72% | 3.23% |
 > | **高等教育** | **7.71%** | **10.16%** | **14.24%** | **4.79%** | **34.10%** | **8.84%** | **13.42%** | **22.14%** |
 > | **有效样本总量** | 27,694 | 23,096 | 102,320 | 43,721 | 65,099 | 48,290 | 27,629 | 61,424 |
@@ -370,29 +371,29 @@ issuing_organization: ""
 > - **制度出台背景** 菲律宾于 2017 年正式颁布《[[Universal Access to Quality Tertiary Education Act|优质高等教育普惠法]]》（Universal Access to Quality Tertiary Education Act），规定所有在公立州立大学与学院（State Universities and Colleges, SUCs）攻读首个本科学位的学生免缴全部学杂费。(Gerona & Villaruz, 2023)
 > - **微观运行机制** 菲律宾长期以来由私立高等教育主导大众化进程（2018 年私立院校毕业生占比达 53%），但以菲律宾大学迪里曼分校（University of the Philippines Diliman, UP Diliman）为代表的公立名校享有远高于私立高校的学术声誉与就业回报。(Tullao & Ruiz, 2022)
 > - **政策扭曲与再分配悖论** 免学费政策出台后，来自城市富裕阶层家庭的学生凭借在私立优质中小学积累的高学术成绩与备考优势，在严苛的公立大学入学选拔中大幅胜出并占据绝大多数免费席位；原本面向大众的公立资源转化为对富裕阶层的财政补贴，底层学生依然因高昂的生活与机会成本被阻隔在大学门槛之外。(Marginson, 2016)
-> - **精准助学兜底干预** 为防范免学费福利被城市优势生源完全垄断，菲律宾此前已针对性推行[[Expanded Students' Grant-in-Aid Program for Poverty Alleviation|扶贫拔尖助学金计划（Expanded Students' Grant-in-Aid Program for Poverty Alleviation, ESGP-PA）]]，严格锁定 4Ps 极贫家庭学子并全额包揽学杂费与生活津贴，有效支撑了年轻世代中农村中下阶层升学率的韧性。(Olapane et al., 2025; Ramirez Yee, 2024)
+> - **精准助学兜底干预** 为防范免学费福利被城市优势生源完全垄断，菲律宾此前已针对性推行扶贫拔尖助学金计划（[[Expanded Students' Grant-in-Aid Program for Poverty Alleviation]], ESGP-PA），严格锁定 4Ps 极贫家庭学子并全额包揽学杂费与生活津贴，有效支撑了年轻世代中农村中下阶层升学率的韧性。(Olapane et al., 2025; Ramirez Yee, 2024)
 
-> [!sub-claim] 2. 助学金资格屡遭虚报冒领，弱势学生因基础学业差距难以按期读完
+> [!sub-claim] 2. 助学金资格屡遭虚报冒领，弱势学生因基础[[Achievement Gap|学业差距]]难以按期读完
 
-> [!case] 案例二｜印度尼西亚：第 12/2012 号法案[[Affirmative Action in Higher Education|平权配额]]与 [[Bidikmisi Scholarship Program|Bidikmisi 奖学金]]机制
-> - **法定干预架构** [[Indonesian Law No. 12 of 2012|印尼 2012 年第 12 号《高等教育法》（Law 12/2012）]]强制要求全国公立大学（Perguruan Tinggi Negeri, PTN）必须将至少 20% 的招生席位保留给来自经济困难家庭或农村偏远地区的优秀学生。(Brewis, 2019)
-> - **专项资助工具** 同步推进[[Bidikmisi Scholarship Program|Bidikmisi 奖学金项目]]，向经济困难学生全额提供学费资助与生活津贴；针对巴布亚及边境偏远落后地区实施[[ADIK Papua 3T Program|高等教育平权计划（Afirmasi Pendidikan Tinggi, ADIK Papua/3T）]]，下调录取分数线并提供全额补贴。
+> [!case] 案例二｜印度尼西亚：第 12/2012 号法案平权配额与 [[Bidikmisi Scholarship Program|Bidikmisi 奖学金]]机制
+> - **法定干预架构** 印尼 2012 年第 12 号《高等教育法》（Law 12/2012）强制要求全国公立大学（Perguruan Tinggi Negeri, PTN）必须将至少 20% 的招生席位保留给来自经济困难家庭或农村偏远地区的优秀学生。(Brewis, 2019)
+> - **专项资助工具** 同步推进Bidikmisi 奖学金项目，向经济困难学生全额提供学费资助与生活津贴；针对巴布亚及边境偏远落后地区实施高等教育平权计划（[[ADIK Papua 3T Program|Afirmasi Pendidikan Tinggi]], ADIK Papua/3T），下调录取分数线并提供全额补贴。
 > - **实施阻碍与制度张力** 在选拔过程中，由于家庭收入核查机制薄弱，出现部分优势家庭伪造经济困难证明以争夺名额的资格失真现象；更为根本的是，偏远地区薄弱的基础教育质量使得受助学生进入大学后难以适应学术要求，暴露出单纯大学入口端配额无法补足前期[[Human Capital Theory|人力资本]]赤字的根本缺陷。
 
 > [!case] 案例三｜柬埔寨：历史制度动荡与特别优先奖学金的资源约束
 > - **历史创伤背景** 20 世纪 70 年代中叶红色高棉统治期间，柬埔寨高等教育系统遭遇毁灭性冲击，大学关闭且知识阶层遭到严酷清肃，造成长达数十年的人才断代与制度崩塌。(Kheir, 2021a)
-> - **公平资助探索** 2008 年柬埔寨政府启动[[Special Priority Scholarship Program|特别优先奖学金（Special Priority Scholarship Program, SPP）]]，面向金边与农村地区的低收入学生提供学费减免和生活补助；2014 年进一步推出涵盖学业优异、孤儿、原住民及低收入的综合奖学金方案。(Hun, 2024)
+> - **公平资助探索** 2008 年柬埔寨政府启动特别优先奖学金（[[Special Priority Scholarship Program]], SPP），面向金边与农村地区的低收入学生提供学费减免和生活补助；2014 年进一步推出涵盖学业优异、孤儿、原住民及低收入的综合奖学金方案。(Hun, 2024)
 > - **落地瓶颈** 由于国家财政拨款总额受限，SPP 难以维持广覆盖；加之申报家庭经济状况时存在甄别失误，优势阶层往往通过虚报信息截留助学名额，导致最边缘群体的获益极为有限。(Bhatta et al., 2024)
 
 > [!sub-claim] 3. 维稳分散办学导致高校文凭贬值，反向卡女性分数扭曲教育公平
 
 > [!case] 案例四｜缅甸：8888 运动后高校空间驱散与反向性别门槛
-> - **政治维稳驱动的空间布局** 缅甸在 1988 年学生主导的[[8888 Uprising|8888 民主运动（8888 Uprising）]]后经历长期的大学停课与复课震荡。军政府为防范青年学生在中心城市集聚抗议，采取了大规模建立区域性大学与开放远程函授教育的政策，将学生分流驱散至各偏远省邦。(Heslop, 2019; Lall, 2021)
+> - **政治维稳驱动的空间布局** 缅甸在 1988 年学生主导的[[8888 Uprising|8888 民主运动]]（8888 Uprising）后经历长期的大学停课与复课震荡。军政府为防范青年学生在中心城市集聚抗议，采取了大规模建立[[Regionness|区域性]]大学与开放远程函授教育的政策，将学生分流驱散至各偏远省邦。(Heslop, 2019; Lall, 2021)
 > - **质量空心化与文凭贬值** 这种出于政治控制目的设立的区域高校严重缺乏合格师资与教学科研设施，虽然在统计口径上推高了形式入学率，但农村生源获取的文凭在劳动力市场上面临严峻的[[Credential Inflation|文凭通胀]]与就业壁垒。
 > - **反向性别干预机制** 针对教育系统中出现的女性学业优势现象，缅甸官方在高校录取中实施了反向性别门槛政策，强制要求女性申请者在大学预科入学考试（Matriculation Exam）中取得显著高于男性的录取分数线方能入读特定专业。(Maber, 2014) 这种机械干预完全忽视了教育系统内部深层存在的其他男性偏好结构，扭曲了真正的机会均等。
 
 > [!case] 案例五｜泰国与老挝：私立化承接与省级少数民族定向录取
-> - **泰国的私立化大众化路径** 泰国在 1969 年颁布[[Private College Act of 1969|《私立学院法》（Private College Act of 1969）]]，允许并鼓励社会资本办学以缓解公办名额紧缺。(Crocco, 2018) 尽管私立高校数量占比接近半数，但社会声望和就业认可依然牢固附着于老牌公立[[Research Universities|研究型大学]]，导致私立大学沦为支付能力不足阶层的次优选择。(Kheir, 2021b; Punyasavatsut, 2013) 类似的高等教育公私二元质量层化格局在东帝汶等国亦有体现 (Ximenes, 2024)。
+> - **泰国的私立化大众化路径** 泰国在 1969 年颁布《私立学院法》（Private College Act of 1969），允许并鼓励社会资本办学以缓解公办名额紧缺。(Crocco, 2018) 尽管私立高校数量占比接近半数，但社会声望和就业认可依然牢固附着于老牌公立[[Research Universities|研究型大学]]，导致私立大学沦为支付能力不足阶层的次优选择。(Kheir, 2021b; Punyasavatsut, 2013) 类似的高等教育公私二元质量层化格局在东帝汶等国亦有体现 (Ximenes, 2024)。
 > - **老挝的省级配额制** 老挝针对多民族与偏远山区分散的人口结构，推行按省份分配大学入学配额的制度，硬性保留名额给各省的高中优秀毕业生，重点倾斜女童和少数民族。(Jeong & Hardy, 2025; Siharath, 2010) 然而基础教育资源的极度不均使得偏远省份分配名额难以全部转化为有效升学率。
 
 ---

@@ -7,7 +7,7 @@ title: "Argument_Bogliacino_Pianta_2016_EconPol"
 argument_key: "Argument_Bogliacino_Pianta_2016_EconPol"
 argument_display_title: "The Pavitt Taxonomy, revisited: patterns of innovation in manufacturing and services"
 argument_kind: "journal-article"
-argument_related_count: 21
+argument_related_count: 22
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -45,6 +45,7 @@ related_theories:
   - "[[Technological Trajectories]]"
   - "[[Systems of Innovation]]"
 related_methods:
+  - "[[Principal Component Analysis]]"
   - "[[Analytic Framework]]"
 related_persons: []
 related_facts:
@@ -59,7 +60,7 @@ sources:
 part_of:
 status: draft
 created: 2026-06-10
-updated: 2026-10-26
+updated: 2026-12-20
 ---
 ---
 > [!question]
@@ -67,7 +68,7 @@ updated: 2026-10-26
 
 > [!feature] 一页读懂
 > - **对象** 三轮社区创新调查（[[Community Innovation Survey]]，CIS 2、3、4），覆盖 7 个欧洲国家和挪威，22 个制造业和 17 个服务业两位数 NACE 行业
-> - **方法** 主成分分析 + 回归分析，检验替代性行业分组的稳定性
+> - **方法** [[Principal Component Analysis|主成分分析]] + 回归分析，检验替代性行业分组的稳定性
 > - **结论** Pavitt 的四类核心结构稳健成立；服务业可按相同逻辑归类；原"规模密集型"应修订为"规模与信息密集型"以纳入 ICT 维度
 
 ---
