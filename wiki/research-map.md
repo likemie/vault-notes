@@ -12,11 +12,11 @@ related_methods: []
   </div>
 
   <div class="research-map-stats" aria-label="Wiki 规模概览">
-    <a href="/bases/concepts"><span>概念</span><strong>2439</strong></a>
-    <a href="/bases/arguments"><span>论证</span><strong>546</strong></a>
+    <a href="/bases/concepts"><span>概念</span><strong>2441</strong></a>
+    <a href="/bases/arguments"><span>论证</span><strong>547</strong></a>
     <a href="/bases/facts"><span>事实</span><strong>1398</strong></a>
     <a href="/bases/persons"><span>人物</span><strong>891</strong></a>
-    <a href="/bases/theories"><span>理论</span><strong>355</strong></a>
+    <a href="/bases/theories"><span>理论</span><strong>356</strong></a>
     <a href="/bases/methods"><span>方法</span><strong>418</strong></a>
     <a href="/bases/instruments"><span>测量工具</span><strong>86</strong></a>
   </div>

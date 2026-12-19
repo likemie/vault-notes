@@ -7416,6 +7416,17 @@
     ]
   },
   {
+    "title": "Non-Utilitarian Orientation",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Non-Utilitarian Orientation.md",
+    "aliases": [
+      "非功利导向",
+      "非功利机制",
+      "非功利育人机制",
+      "非功利探索"
+    ]
+  },
+  {
     "title": "Nonsense Literature",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Nonsense Literature.md",
@@ -9000,6 +9011,17 @@
       "证据工程化",
       "engineering evidence for use",
       "engineered evidence-use"
+    ]
+  },
+  {
+    "title": "Engineering-Oriented Cultivation Paradigm",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Engineering-Oriented Cultivation Paradigm.md",
+    "aliases": [
+      "工程化培养范式",
+      "工程化培养",
+      "工程化人才培养范式",
+      "筛选精英范式"
     ]
   },
   {
@@ -27691,6 +27713,18 @@
       "归因理论",
       "Weiner's attribution theory",
       "维纳归因理论"
+    ]
+  },
+  {
+    "title": "Binary-Gated Growth Dynamics",
+    "type": "theory",
+    "path": "wiki/theories/educational-psychology/Binary-Gated Growth Dynamics.md",
+    "aliases": [
+      "二值门控成长动力学",
+      "BGD",
+      "BGD框架",
+      "二值门控成长动力学框架",
+      "短板门控机制"
     ]
   },
   {
@@ -62315,6 +62349,11 @@
     "title": "Argument_Rickinson_2022_EducRes",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md"
+  },
+  {
+    "title": "Argument_Wu_Li_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
   },
   {
     "title": "Argument_Yu_2017_EDR",

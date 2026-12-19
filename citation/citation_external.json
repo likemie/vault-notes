@@ -1011,6 +1011,7 @@
     "Anderson & Spencer, 2002": "Anderson & Spencer, 2002",
     "Anderson (1958)": "Anderson, 1958",
     "Anderson (1961)": "Anderson, 1961",
+    "Anderson (1972)": "Anderson, 1972",
     "Anderson (1977)": "Anderson, 1977",
     "Anderson (1983)": "Anderson, 1983",
     "Anderson (1990)": "Anderson, 1990",
@@ -1031,6 +1032,7 @@
     "Anderson et al., 2019": "Anderson et al., 2019",
     "Anderson, 1958": "Anderson, 1958",
     "Anderson, 1961": "Anderson, 1961",
+    "Anderson, 1972": "Anderson, 1972",
     "Anderson, 1977": "Anderson, 1977",
     "Anderson, 1983": "Anderson, 1983",
     "Anderson, 1990": "Anderson, 1990",
@@ -5092,6 +5094,8 @@
     "Carlos Alberto Torres, 1999": "Carlos Alberto Torres, 1999",
     "Carlota Perez (1983)": "Carlota Perez, 1983",
     "Carlota Perez, 1983": "Carlota Perez, 1983",
+    "Carlson & Doyle (2002)": "Carlson & Doyle, 2002",
+    "Carlson & Doyle, 2002": "Carlson & Doyle, 2002",
     "Carlson (1975)": "Carlson, 1975",
     "Carlson (2005)": "Carlson, 2005",
     "Carlson et al. (1992)": "Carlson et al., 1992",
@@ -7084,12 +7088,14 @@
     "Dahrendorf (1965)": "Dahrendorf, 1965",
     "Dahrendorf, 1965": "Dahrendorf, 1965",
     "Dai (2011)": "Dai, 2011",
+    "Dai (2017)": "Dai, 2017",
     "Dai et al. (2024a)": "Dai et al., 2024a",
     "Dai et al. (2024b)": "Dai et al., 2024b",
     "Dai et al., 2024": "Dai et al., 2024a",
     "Dai et al., 2024a": "Dai et al., 2024b",
     "Dai et al., 2024b": "Dai et al., 2024b",
     "Dai, 2011": "Dai, 2011",
+    "Dai, 2017": "Dai, 2017",
     "Daily Telegraph (2016)": "Daily Telegraph, 2016",
     "Daily Telegraph, 2016": "Daily Telegraph, 2016",
     "Dakowska (2020)": "Dakowska, 2020",
@@ -9111,6 +9117,8 @@
     "Erickson, 1973": "Erickson, 1973",
     "Erickson, 1992": "Erickson, 1992",
     "Erickson, 2013": "Erickson, 2013",
+    "Ericsson et al. (1993)": "Ericsson et al., 1993",
+    "Ericsson et al., 1993": "Ericsson et al., 1993",
     "Eriksen (2022)": "Eriksen, 2022",
     "Eriksen, 2022": "Eriksen, 2022",
     "Erikson (1967)": "Erikson, 1967",
@@ -12251,6 +12259,8 @@
     "Gülderen & Uysal, 2020": "Gülderen & Uysal, 2020",
     "Güler et al. (2021)": "Güler et al., 2021",
     "Güler et al., 2021": "Güler et al., 2021",
+    "Güllich et al. (2025)": "Güllich et al., 2025",
+    "Güllich et al., 2025": "Güllich et al., 2025",
     "Gülmezoglu et al. (2007)": "Gülmezoglu et al., 2007",
     "Gülmezoglu et al., 2007": "Gülmezoglu et al., 2007",
     "Gürdogan-Bayir & Bozkurt (2018)": "Gürdogan-Bayir & Bozkurt, 2018",
@@ -14840,6 +14850,8 @@
     "Jason, 1994": "Jason, 1994",
     "Jaspers (1988)": "Jaspers, 1988",
     "Jaspers, 1988": "Jaspers, 1988",
+    "Jauk et al. (2013)": "Jauk et al., 2013",
+    "Jauk et al., 2013": "Jauk et al., 2013",
     "Jauss (1970)": "Jauss, 1970",
     "Jauss, 1970": "Jauss, 1970",
     "Javadi et al. (2017)": "Javadi et al., 2017",
@@ -15141,6 +15153,9 @@
     "John Flavell, 1976": "John Flavell, 1976",
     "John Gargani (2019)": "John Gargani, 2019",
     "John Gargani, 2019": "John Gargani, 2019",
+    "John H. Holland (1990)": "John H. Holland, 1990",
+    "John H. Holland, 1990": "John H. Holland, 1990",
+    "John H. Holland, 1990s": "John H. Holland, 1990",
     "John Hattie (2003)": "John Hattie, 2003",
     "John Hattie (2005)": "John Hattie, 2005",
     "John Hattie (2008)": "John Hattie, 2008",
@@ -16941,7 +16956,9 @@
     "Krejcie & Morgan, 1970": "Krejcie & Morgan, 1970",
     "Krejsler & Moos (2021)": "Krejsler & Moos, 2021",
     "Krejsler & Moos, 2021": "Krejsler & Moos, 2021",
+    "Kremer (1993)": "Kremer, 1993",
     "Kremer (2000)": "Kremer, 2000",
+    "Kremer, 1993": "Kremer, 1993",
     "Kremer, 2000": "Kremer, 2000",
     "Kreps (1966)": "Kreps, 1966",
     "Kreps, 1966": "Kreps, 1966",
@@ -18771,8 +18788,10 @@
     "Lortie-Forgues & Inglis, 2019": "Lortie-Forgues & Inglis, 2019",
     "Losinski et al. (2019)": "Losinski et al., 2019",
     "Losinski et al., 2019": "Losinski et al., 2019",
+    "Lotka (1926)": "Lotka, 1926",
     "Lotka's Law (1926)": "Lotka's Law, 1926",
     "Lotka's Law, 1926": "Lotka's Law, 1926",
+    "Lotka, 1926": "Lotka, 1926",
     "Lotowycz (1984)": "Lotowycz, 1984",
     "Lotowycz, 1984": "Lotowycz, 1984",
     "Lott (1983)": "Lott, 1983",
@@ -24348,7 +24367,9 @@
     "Priem et al., 2010": "Priem et al., 2010",
     "Priestley & Sinnema (2014)": "Priestley & Sinnema, 2014",
     "Priestley & Sinnema, 2014": "Priestley & Sinnema, 2014",
+    "Prigogine & Stengers (1984)": "Prigogine & Stengers, 1984",
     "Prigogine & Stengers (1985)": "Prigogine & Stengers, 1985",
+    "Prigogine & Stengers, 1984": "Prigogine & Stengers, 1984",
     "Prigogine & Stengers, 1985": "Prigogine & Stengers, 1985",
     "Prime et al. (2023)": "Prime et al., 2023",
     "Prime et al., 2023": "Prime et al., 2023",
@@ -25039,6 +25060,8 @@
     "Rensis Likert, 1932": "Rensis Likert, 1932",
     "Renzetti & Lee (1993)": "Renzetti & Lee, 1993",
     "Renzetti & Lee, 1993": "Renzetti & Lee, 1993",
+    "Renzulli (2011)": "Renzulli, 2011",
+    "Renzulli, 2011": "Renzulli, 2011",
     "Requa (2022)": "Requa, 2022",
     "Requa, 2022": "Requa, 2022",
     "Resaland (2016)": "Resaland, 2016",
@@ -27891,10 +27914,12 @@
     "Simonton (1989)": "Simonton, 1989",
     "Simonton (1991)": "Simonton, 1991",
     "Simonton (1997)": "Simonton, 1997",
+    "Simonton (2003)": "Simonton, 2003",
     "Simonton, 1988": "Simonton, 1988",
     "Simonton, 1989": "Simonton, 1989",
     "Simonton, 1991": "Simonton, 1991",
     "Simonton, 1997": "Simonton, 1997",
+    "Simonton, 2003": "Simonton, 2003",
     "Simpfendorfer (2014)": "Simpfendorfer, 2014",
     "Simpfendorfer, 2014": "Simpfendorfer, 2014",
     "Simpkins (2009)": "Simpkins, 2009",
@@ -29226,6 +29251,10 @@
     "Su, 2018": "Su, 2018",
     "Subedi & Daza (2008)": "Subedi & Daza, 2008",
     "Subedi & Daza, 2008": "Subedi & Daza, 2008",
+    "Subotnik et al. (2011)": "Subotnik et al., 2011",
+    "Subotnik et al. (2023)": "Subotnik et al., 2023",
+    "Subotnik et al., 2011": "Subotnik et al., 2011",
+    "Subotnik et al., 2023": "Subotnik et al., 2023",
     "Sucena (2021)": "Sucena, 2021",
     "Sucena, 2021": "Sucena, 2021",
     "Suci & Tannenbaum (1957)": "Suci & Tannenbaum, 1957",
@@ -31602,6 +31631,7 @@
     "Walker & Warfa, 2017b": "Walker & Warfa, 2017b",
     "Walker (1980)": "Walker, 1980",
     "Walker (1986)": "Walker, 1986",
+    "Walker (1992)": "Walker, 1992",
     "Walker (1998)": "Walker, 1998",
     "Walker (2000)": "Walker, 2000",
     "Walker (2004)": "Walker, 2004",
@@ -31614,6 +31644,7 @@
     "Walker et al., 2019": "Walker et al., 2019",
     "Walker, 1980": "Walker, 1980",
     "Walker, 1986": "Walker, 1986",
+    "Walker, 1992": "Walker, 1992",
     "Walker, 1998": "Walker, 1998",
     "Walker, 2000": "Walker, 2000",
     "Walker, 2004": "Walker, 2004",
@@ -33595,6 +33626,8 @@
     "Zichermann & Cunningham, 2011": "Zichermann & Cunningham, 2011",
     "Zief (2005)": "Zief, 2005",
     "Zief, 2005": "Zief, 2005",
+    "Ziegler et al. (2025)": "Ziegler et al., 2025",
+    "Ziegler et al., 2025": "Ziegler et al., 2025",
     "Ziehe (1989)": "Ziehe, 1989",
     "Ziehe (2003)": "Ziehe, 2003",
     "Ziehe, 1989": "Ziehe, 1989",
@@ -33974,8 +34007,12 @@
     "共和主义平权论, 2005": "共和主义平权论, 2005",
     "军事防空 (2003)": "军事防空, 2003",
     "军事防空, 2003": "军事防空, 2003",
+    "冯生尧和李敏 (2025)": "冯生尧和李敏, 2025",
+    "冯生尧和李敏, 2025": "冯生尧和李敏, 2025",
     "凯利与利科纳 (2018)": "凯利与利科纳, 2018",
     "凯利与利科纳, 2018": "凯利与利科纳, 2018",
+    "刘云杉 (2021)": "刘云杉, 2021",
+    "刘云杉, 2021": "刘云杉, 2021",
     "刘妍希和刘昌明 (2025)": "刘妍希和刘昌明, 2025",
     "刘妍希和刘昌明, 2025": "刘妍希和刘昌明, 2025",
     "刘庆昌 (2025)": "刘庆昌, 2025",
@@ -34028,6 +34065,8 @@
     "卡普与扎米斯卡, 2025": "卡普与扎米斯卡, 2025",
     "卡门斯与贝纳沃特 (1992)": "卡门斯与贝纳沃特, 1992",
     "卡门斯与贝纳沃特, 1992": "卡门斯与贝纳沃特, 1992",
+    "卢晓东 (2025)": "卢晓东, 2025",
+    "卢晓东, 2025": "卢晓东, 2025",
     "卢曼 (1995)": "卢曼, 1995",
     "卢曼 (1997)": "卢曼, 1997",
     "卢曼 (2012)": "卢曼, 2012",
@@ -34064,10 +34103,14 @@
     "名古屋, 1939": "名古屋, 1939",
     "后期幻灭 (2008)": "后期幻灭, 2008",
     "后期幻灭, 2008": "后期幻灭, 2008",
+    "吕素香 (2015)": "吕素香, 2015",
+    "吕素香, 2015": "吕素香, 2015",
     "吕鹏与范晓光 (2016)": "吕鹏与范晓光, 2016",
     "吕鹏与范晓光, 2016": "吕鹏与范晓光, 2016",
     "吕鹏和范晓光 (2016)": "吕鹏和范晓光, 2016",
     "吕鹏和范晓光, 2016": "吕鹏和范晓光, 2016",
+    "吴玲 (2018)": "吴玲, 2018",
+    "吴玲, 2018": "吴玲, 2018",
     "周刊 (1986)": "周刊, 1986",
     "周刊, 1986": "周刊, 1986",
     "周怡 (2004)": "周怡, 2004",
@@ -34114,6 +34157,8 @@
     "哲学学士, 1951": "哲学学士, 1951",
     "哲学硕士与博士 (1955)": "哲学硕士与博士, 1955",
     "哲学硕士与博士, 1955": "哲学硕士与博士, 1955",
+    "喻聪舟和温恒福 (2025)": "喻聪舟和温恒福, 2025",
+    "喻聪舟和温恒福, 2025": "喻聪舟和温恒福, 2025",
     "团队 (1999)": "团队, 1999",
     "团队, 1999": "团队, 1999",
     "国际关系与批判学者 (2023)": "国际关系与批判学者, 2023",
@@ -34240,12 +34285,18 @@
     "弗里曼 (1995)": "弗里曼, 1995",
     "弗里曼, 1987": "弗里曼, 1987",
     "弗里曼, 1995": "弗里曼, 1995",
+    "张剑等 (2010)": "张剑等, 2010",
+    "张剑等, 2010": "张剑等, 2010",
     "张华峰等 (2017)": "张华峰等, 2017",
     "张华峰等, 2017": "张华峰等, 2017",
+    "张君弟 (2005)": "张君弟, 2005",
+    "张君弟, 2005": "张君弟, 2005",
     "张娟与赵祥辉 (2026)": "张娟与赵祥辉, 2026",
     "张娟与赵祥辉, 2026": "张娟与赵祥辉, 2026",
     "张景焕等 (2012)": "张景焕等, 2012",
     "张景焕等, 2012": "张景焕等, 2012",
+    "张永安和李晨光 (2010)": "张永安和李晨光, 2010",
+    "张永安和李晨光, 2010": "张永安和李晨光, 2010",
     "张玉婷 (2016)": "张玉婷, 2016",
     "张玉婷, 2016": "张玉婷, 2016",
     "强世功 (2010)": "强世功, 2010",
@@ -34389,6 +34440,8 @@
     "普勒茨, 2022": "普勒茨, 2022",
     "普渡大学 (2016)": "普渡大学, 2016",
     "普渡大学, 2016": "普渡大学, 2016",
+    "景安磊等 (2024)": "景安磊等, 2024",
+    "景安磊等, 2024": "景安磊等, 2024",
     "曼纳斯 (2002)": "曼纳斯, 2002",
     "曼纳斯, 2002": "曼纳斯, 2002",
     "曼迪 (1998)": "曼迪, 1998",
@@ -34417,12 +34470,16 @@
     "朱晶和姜雪峰, 2024": "朱晶和姜雪峰, 2024",
     "朱永新 (2008)": "朱永新, 2008",
     "朱永新, 2008": "朱永新, 2008",
+    "朱浩 (2015)": "朱浩, 2015",
+    "朱浩, 2015": "朱浩, 2015",
     "朱熹 (1983)": "朱熹, 1983",
     "朱熹, 1983": "朱熹, 1983",
     "李军 (2018)": "李军, 2018",
     "李军, 2018": "李军, 2018",
     "李子腾和柳海民 (2020)": "李子腾和柳海民, 2020",
     "李子腾和柳海民, 2020": "李子腾和柳海民, 2020",
+    "李文烨和吕林海 (2025)": "李文烨和吕林海, 2025",
+    "李文烨和吕林海, 2025": "李文烨和吕林海, 2025",
     "李涛和邬志辉 (2015)": "李涛和邬志辉, 2015",
     "李涛和邬志辉, 2015": "李涛和邬志辉, 2015",
     "李瑾 (2012)": "李瑾, 2012",
@@ -34443,6 +34500,8 @@
     "杜威, 1907": "杜威, 1907",
     "杜威, 2005": "杜威, 2005",
     "杜威, 2009": "杜威, 2009",
+    "杜玲玲和方中雄 (2026)": "杜玲玲和方中雄, 2026",
+    "杜玲玲和方中雄, 2026": "杜玲玲和方中雄, 2026",
     "杨善华和孙飞宇 (2005)": "杨善华和孙飞宇, 2005",
     "杨善华和孙飞宇, 2005": "杨善华和孙飞宇, 2005",
     "杨小微等 (2019)": "杨小微等, 2019",
@@ -34531,6 +34590,8 @@
     "澳大利亚 (2019)": "澳大利亚, 2019",
     "澳大利亚, 2005": "澳大利亚, 2005",
     "澳大利亚, 2019": "澳大利亚, 2019",
+    "熊丙奇 (2025)": "熊丙奇, 2025",
+    "熊丙奇, 2025": "熊丙奇, 2025",
     "熊彼特 (1942)": "熊彼特, 1942",
     "熊彼特, 1942": "熊彼特, 1942",
     "熊静和余秀兰 (2015)": "熊静和余秀兰, 2015",
@@ -34547,6 +34608,8 @@
     "特哈特, 2012": "特哈特, 2012",
     "特赖曼 (1970)": "特赖曼, 1970",
     "特赖曼, 1970": "特赖曼, 1970",
+    "王亚楠和孟繁华 (2026)": "王亚楠和孟繁华, 2026",
+    "王亚楠和孟繁华, 2026": "王亚楠和孟繁华, 2026",
     "王伟宜和刘秀娟 (2016)": "王伟宜和刘秀娟, 2016",
     "王伟宜和刘秀娟, 2016": "王伟宜和刘秀娟, 2016",
     "王卫东 (2019)": "王卫东, 2019",
@@ -34557,6 +34620,8 @@
     "王小虎等, 2017": "王小虎等, 2017",
     "王志强 (2010)": "王志强, 2010",
     "王志强, 2010": "王志强, 2010",
+    "王磊 (2016)": "王磊, 2016",
+    "王磊, 2016": "王磊, 2016",
     "王鉴 (2024)": "王鉴, 2024",
     "王鉴, 2024": "王鉴, 2024",
     "王鸿霖 (1936)": "王鸿霖, 1936",
@@ -34594,6 +34659,8 @@
     "祁占勇和桑晓鑫, 2024": "祁占勇和桑晓鑫, 2024",
     "科恩等人 (2011)": "科恩等人, 2011",
     "科恩等人, 2011": "科恩等人, 2011",
+    "程妙婷和靳玉乐 (2025)": "程妙婷和靳玉乐, 2025",
+    "程妙婷和靳玉乐, 2025": "程妙婷和靳玉乐, 2025",
     "程猛和康永久 (2016)": "程猛和康永久, 2016",
     "程猛和康永久, 2016": "程猛和康永久, 2016",
     "程飞亚 (2025)": "程飞亚, 2025",
@@ -34638,6 +34705,8 @@
     "罗宾逊等, 2008": "罗宾逊等, 2008",
     "罗清旭等 (2001)": "罗清旭等, 2001",
     "罗清旭等, 2001": "罗清旭等, 2001",
+    "罗瑞志和徐学福 (2026)": "罗瑞志和徐学福, 2026",
+    "罗瑞志和徐学福, 2026": "罗瑞志和徐学福, 2026",
     "罗默 (2018)": "罗默, 2018",
     "罗默, 2018": "罗默, 2018",
     "美国起源 (1990)": "美国起源, 1990",
@@ -34742,6 +34811,10 @@
     "赵勇, 2020": "赵勇, 2020",
     "赵春艳和刘志彪 (2025)": "赵春艳和刘志彪, 2025",
     "赵春艳和刘志彪, 2025": "赵春艳和刘志彪, 2025",
+    "赵磊磊 (2026)": "赵磊磊, 2026",
+    "赵磊磊, 2026": "赵磊磊, 2026",
+    "赵祥辉和程飞亚 (2025)": "赵祥辉和程飞亚, 2025",
+    "赵祥辉和程飞亚, 2025": "赵祥辉和程飞亚, 2025",
     "起草团队与支持派专家 (2010)": "起草团队与支持派专家, 2010",
     "起草团队与支持派专家, 2010": "起草团队与支持派专家, 2010",
     "转述佩蒂 (2009)": "转述佩蒂, 2009",
@@ -34782,6 +34855,8 @@
     "阎光才 (2024)": "阎光才, 2024",
     "阎光才, 2001": "阎光才, 2001",
     "阎光才, 2024": "阎光才, 2024",
+    "阎琨等 (2026)": "阎琨等, 2026",
+    "阎琨等, 2026": "阎琨等, 2026",
     "阿德科亚 (2023)": "阿德科亚, 2023",
     "阿德科亚, 2023": "阿德科亚, 2023",
     "阿施 (1951)": "阿施, 1951",
@@ -34859,7 +34934,9 @@
     "黄志成 (2008)": "黄志成, 2008",
     "黄志成, 2008": "黄志成, 2008",
     "默里 (2002)": "默里, 2002",
-    "默里, 2002": "默里, 2002"
+    "默里, 2002": "默里, 2002",
+    "齐善鸿等 (2006)": "齐善鸿等, 2006",
+    "齐善鸿等, 2006": "齐善鸿等, 2006"
   },
   "items": {
     "14.1 Adelman et al., 1980": {
@@ -42304,6 +42381,21 @@
       ],
       "title": "Methodology of comparative education"
     },
+    "Anderson, 1972": {
+      "aliases": [
+        "Anderson, 1972",
+        "Anderson (1972)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Anderson, 1972"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Anderson, 1977": {
       "aliases": [
         "Anderson, 1977",
@@ -48674,6 +48766,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
         "wiki/concepts/competency-and-assessment/Incubation.md"
       ],
       "title": ""
@@ -72857,6 +72950,21 @@
       ],
       "title": ""
     },
+    "Carlson & Doyle, 2002": {
+      "aliases": [
+        "Carlson & Doyle, 2002",
+        "Carlson & Doyle (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Carlson & Doyle, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Carlson et al., 1992": {
       "aliases": [
         "Carlson et al., 1992",
@@ -87500,6 +87608,21 @@
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
         "wiki/concepts/instruction-pedagogy/Concept Mapping.md",
         "wiki/concepts/instruction-pedagogy/Cooperative Learning.md"
+      ],
+      "title": ""
+    },
+    "Dai, 2017": {
+      "aliases": [
+        "Dai, 2017",
+        "Dai (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dai, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": ""
     },
@@ -102475,6 +102598,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Examining a decade of reading and mathematics student achievement among primary and secondary traditional public school and charter school students: A meta-analytic investigation"
+    },
+    "Ericsson et al., 1993": {
+      "aliases": [
+        "Ericsson et al., 1993",
+        "Ericsson et al. (1993)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ericsson et al., 1993"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
     },
     "Eriksen, 2022": {
       "aliases": [
@@ -125713,6 +125851,21 @@
       "seen_in": [],
       "title": "Does a flipped classroom model work in mathematics education? A meta-analysis."
     },
+    "Güllich et al., 2025": {
+      "aliases": [
+        "Güllich et al., 2025",
+        "Güllich et al. (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Güllich et al., 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Gülmezoglu et al., 2007": {
       "aliases": [
         "Gülmezoglu et al., 2007",
@@ -145096,6 +145249,21 @@
       ],
       "title": ""
     },
+    "Jauk et al., 2013": {
+      "aliases": [
+        "Jauk et al., 2013",
+        "Jauk et al. (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jauk et al., 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Jauss, 1970": {
       "aliases": [
         "Jauss, 1970",
@@ -147211,6 +147379,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Steiner-Khamsi_2024_UNESCO.md"
+      ],
+      "title": ""
+    },
+    "John H. Holland, 1990": {
+      "aliases": [
+        "John H. Holland, 1990",
+        "John H. Holland (1990)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "John H. Holland, 1990s"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": ""
     },
@@ -160419,6 +160602,21 @@
         "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md"
       ],
       "title": "What works in Nordic school policies?"
+    },
+    "Kremer, 1993": {
+      "aliases": [
+        "Kremer, 1993",
+        "Kremer (1993)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kremer, 1993"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
     },
     "Kremer, 2000": {
       "aliases": [
@@ -173754,6 +173952,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
         "wiki/concepts/educational-philosophy/Determinism.md"
       ],
       "title": ""
@@ -173837,6 +174036,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Wang_Barabasi_2021_Cambridge/Argument_Wang_Barabasi_2021_Cambridge_Unit01.md"
+      ],
+      "title": ""
+    },
+    "Lotka, 1926": {
+      "aliases": [
+        "Lotka, 1926",
+        "Lotka (1926)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lotka, 1926"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": ""
     },
@@ -178573,6 +178787,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
         "wiki/persons/us/Gustavo Manso.md"
       ],
       "title": ""
@@ -178924,6 +179139,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Chen_2025_HSSC.md",
         "wiki/arguments/journal-articles/Industrial and Corporate Change/Argument_Kattel_Mazzucato_2018_ICC.md",
         "wiki/concepts/science-policy/Exploration-Exploitation in Science.md",
@@ -215146,6 +215362,21 @@
       ],
       "title": "Downgraded curriculum? An analysis of knowledge in new curricula in Scotland and New Zealand"
     },
+    "Prigogine & Stengers, 1984": {
+      "aliases": [
+        "Prigogine & Stengers, 1984",
+        "Prigogine & Stengers (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Prigogine & Stengers, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Prigogine & Stengers, 1985": {
       "aliases": [
         "Prigogine & Stengers, 1985",
@@ -220259,6 +220490,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Sensitive Research.md"
+      ],
+      "title": ""
+    },
+    "Renzulli, 2011": {
+      "aliases": [
+        "Renzulli, 2011",
+        "Renzulli (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Renzulli, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": ""
     },
@@ -241529,6 +241775,21 @@
       ],
       "title": "Creative productivity: A predictive and explanatory model of career trajectories and landmarks"
     },
+    "Simonton, 2003": {
+      "aliases": [
+        "Simonton, 2003",
+        "Simonton (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Simonton, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Simpfendorfer, 2014": {
       "aliases": [
         "Simpfendorfer, 2014",
@@ -251284,6 +251545,36 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": "The possibilities of post-colonial praxis in education"
+    },
+    "Subotnik et al., 2011": {
+      "aliases": [
+        "Subotnik et al., 2011",
+        "Subotnik et al. (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Subotnik et al., 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
+    "Subotnik et al., 2023": {
+      "aliases": [
+        "Subotnik et al., 2023",
+        "Subotnik et al. (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Subotnik et al., 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
     },
     "Sucena, 2021": {
       "aliases": [
@@ -268654,6 +268945,21 @@
       ],
       "title": ""
     },
+    "Walker, 1992": {
+      "aliases": [
+        "Walker, 1992",
+        "Walker (1992)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Walker, 1992"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Walker, 1998": {
       "aliases": [
         "Walker, 1998",
@@ -283031,6 +283337,21 @@
       "seen_in": [],
       "title": "A mixed -methods study of the impacts and processes of an after -school program for urban elementary youth"
     },
+    "Ziegler et al., 2025": {
+      "aliases": [
+        "Ziegler et al., 2025",
+        "Ziegler et al. (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ziegler et al., 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Ziehe, 1989": {
       "aliases": [
         "Ziehe, 1989",
@@ -285707,6 +286028,21 @@
       ],
       "title": ""
     },
+    "冯生尧和李敏, 2025": {
+      "aliases": [
+        "冯生尧和李敏, 2025",
+        "冯生尧和李敏 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "冯生尧和李敏, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "凯利与利科纳, 2018": {
       "aliases": [
         "凯利与利科纳, 2018",
@@ -285719,6 +286055,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/curriculum/Ways of Knowing.md"
+      ],
+      "title": ""
+    },
+    "刘云杉, 2021": {
+      "aliases": [
+        "刘云杉, 2021",
+        "刘云杉 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "刘云杉, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": ""
     },
@@ -286153,6 +286504,21 @@
       ],
       "title": ""
     },
+    "卢晓东, 2025": {
+      "aliases": [
+        "卢晓东, 2025",
+        "卢晓东 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "卢晓东, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "卢曼, 1995": {
       "aliases": [
         "卢曼, 1995",
@@ -286424,6 +286790,21 @@
       ],
       "title": ""
     },
+    "吕素香, 2015": {
+      "aliases": [
+        "吕素香, 2015",
+        "吕素香 (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "吕素香, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "吕鹏与范晓光, 2016": {
       "aliases": [
         "吕鹏与范晓光, 2016",
@@ -286453,6 +286834,21 @@
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch05.md"
       ],
       "title": "中国精英地位代际再生产的双轨路径（1978—2010）"
+    },
+    "吴玲, 2018": {
+      "aliases": [
+        "吴玲, 2018",
+        "吴玲 (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "吴玲, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
     },
     "周刊, 1986": {
       "aliases": [
@@ -286804,6 +287200,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/Donald A. Schön.md"
+      ],
+      "title": ""
+    },
+    "喻聪舟和温恒福, 2025": {
+      "aliases": [
+        "喻聪舟和温恒福, 2025",
+        "喻聪舟和温恒福 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "喻聪舟和温恒福, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": ""
     },
@@ -287735,6 +288146,21 @@
       ],
       "title": ""
     },
+    "张剑等, 2010": {
+      "aliases": [
+        "张剑等, 2010",
+        "张剑等 (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "张剑等, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "张华峰等, 2017": {
       "aliases": [
         "张华峰等, 2017",
@@ -287749,6 +288175,21 @@
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch06.md"
       ],
       "title": "促进家庭第一代大学生参与高影响力教育活动的研究"
+    },
+    "张君弟, 2005": {
+      "aliases": [
+        "张君弟, 2005",
+        "张君弟 (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "张君弟, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
     },
     "张娟与赵祥辉, 2026": {
       "aliases": [
@@ -287778,6 +288219,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/instruments/questionnaires/Creative Achievement Questionnaire.md"
+      ],
+      "title": ""
+    },
+    "张永安和李晨光, 2010": {
+      "aliases": [
+        "张永安和李晨光, 2010",
+        "张永安和李晨光 (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "张永安和李晨光, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": ""
     },
@@ -288839,6 +289295,21 @@
       ],
       "title": ""
     },
+    "景安磊等, 2024": {
+      "aliases": [
+        "景安磊等, 2024",
+        "景安磊等 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "景安磊等, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "曼纳斯, 2002": {
       "aliases": [
         "曼纳斯, 2002",
@@ -289049,6 +289520,21 @@
       ],
       "title": "“读书无用”与“读无用书”——观“新读书无用论”的背后"
     },
+    "朱浩, 2015": {
+      "aliases": [
+        "朱浩, 2015",
+        "朱浩 (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "朱浩, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "朱熹, 1983": {
       "aliases": [
         "朱熹, 1983",
@@ -289094,6 +289580,21 @@
         "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
       ],
       "title": "教育学知识生产的现代性危机及其后现代重构"
+    },
+    "李文烨和吕林海, 2025": {
+      "aliases": [
+        "李文烨和吕林海, 2025",
+        "李文烨和吕林海 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "李文烨和吕林海, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
     },
     "李涛和邬志辉, 2015": {
       "aliases": [
@@ -289246,6 +289747,21 @@
         "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md"
       ],
       "title": "民主·经验·教育"
+    },
+    "杜玲玲和方中雄, 2026": {
+      "aliases": [
+        "杜玲玲和方中雄, 2026",
+        "杜玲玲和方中雄 (2026)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "杜玲玲和方中雄, 2026"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
     },
     "杨善华和孙飞宇, 2005": {
       "aliases": [
@@ -289913,6 +290429,21 @@
       ],
       "title": ""
     },
+    "熊丙奇, 2025": {
+      "aliases": [
+        "熊丙奇, 2025",
+        "熊丙奇 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "熊丙奇, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "熊彼特, 1942": {
       "aliases": [
         "熊彼特, 1942",
@@ -290037,6 +290568,21 @@
       ],
       "title": ""
     },
+    "王亚楠和孟繁华, 2026": {
+      "aliases": [
+        "王亚楠和孟繁华, 2026",
+        "王亚楠和孟繁华 (2026)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "王亚楠和孟繁华, 2026"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "王伟宜和刘秀娟, 2016": {
       "aliases": [
         "王伟宜和刘秀娟, 2016",
@@ -290112,6 +290658,21 @@
         "wiki/concepts/curriculum/Advanced Placement Program.md"
       ],
       "title": "《2009美国复苏与再投资法案》教育项目解读"
+    },
+    "王磊, 2016": {
+      "aliases": [
+        "王磊, 2016",
+        "王磊 (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "王磊, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
     },
     "王鉴, 2024": {
       "aliases": [
@@ -290381,6 +290942,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/educational-philosophy/Postmodernism.md"
+      ],
+      "title": ""
+    },
+    "程妙婷和靳玉乐, 2025": {
+      "aliases": [
+        "程妙婷和靳玉乐, 2025",
+        "程妙婷和靳玉乐 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "程妙婷和靳玉乐, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": ""
     },
@@ -290715,6 +291291,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/instruments/tests/California Critical Thinking Skills Test.md"
+      ],
+      "title": ""
+    },
+    "罗瑞志和徐学福, 2026": {
+      "aliases": [
+        "罗瑞志和徐学福, 2026",
+        "罗瑞志和徐学福 (2026)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "罗瑞志和徐学福, 2026"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": ""
     },
@@ -291496,6 +292087,36 @@
       ],
       "title": ""
     },
+    "赵磊磊, 2026": {
+      "aliases": [
+        "赵磊磊, 2026",
+        "赵磊磊 (2026)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "赵磊磊, 2026"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
+    "赵祥辉和程飞亚, 2025": {
+      "aliases": [
+        "赵祥辉和程飞亚, 2025",
+        "赵祥辉和程飞亚 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "赵祥辉和程飞亚, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "起草团队与支持派专家, 2010": {
       "aliases": [
         "起草团队与支持派专家, 2010",
@@ -291793,9 +292414,25 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md"
       ],
       "title": "学校教育与创新人才培养——基于心智结构的视角"
+    },
+    "阎琨等, 2026": {
+      "aliases": [
+        "阎琨等, 2026",
+        "阎琨等 (2026)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "阎琨等, 2026"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+      ],
+      "title": ""
     },
     "阿德科亚, 2023": {
       "aliases": [
@@ -292385,6 +293022,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/Fiona Murray.md"
+      ],
+      "title": ""
+    },
+    "齐善鸿等, 2006": {
+      "aliases": [
+        "齐善鸿等, 2006",
+        "齐善鸿等 (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "齐善鸿等, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": ""
     }
