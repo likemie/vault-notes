@@ -61,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-29"
-updated: 2026-11-26
+updated: 2026-12-20
 ---
 
 ---
@@ -238,3 +238,4 @@ updated: 2026-11-26
 > - [[Argument_Wang_Barabasi_2021_Cambridge|Wang and Barabási (2021)]] — 阐释 h 指数的定义、增长模型与预测效度，并通过诺奖预测 ROC 竞赛与同行实验揭示其单调累积性在捕捉质量稀释上的局限。
 > - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 将 h 指数集成入 SciSciNet 学者档案总表（1.34 亿行）与机构表（2.7 万行），与 C10、产出总量及地理坐标融合，提供开箱即用的大规模影响力评价基准。
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 警示 h 指数的单调累积性偏差对[[Early-Career Researchers|青年学者]]潜力评估的虚假信号与扭曲风险，倡导校正学术年资并结合多元维度开展客观科技评价。（p. 5）
+> - [[Argument_Liu_Qiu_2026_JECNUES|刘骥和丘霖 (2026)]] — 参照 Ioannidis et al. (2016) 将剔除自引后的 h 指数纳入六维复合人才指数，用于测度 204,643 名科学家的学术贡献。

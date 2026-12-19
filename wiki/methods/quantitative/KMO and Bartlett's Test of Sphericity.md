@@ -123,3 +123,4 @@ updated: 2026-12-20
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|Kazancı Tınmaz & Sezgin (2023)]] — 在样本 1（$N=310$）执行 EFA 前，检验并报告 KMO $= .92$ 且 Bartlett 球形检验达到极显著水平（$\chi^2 = 3450.21, p < .001$），确立因子分析的充分合法性。
 > - [[Argument_Lodewyk_2007_EducPsych\|Lodewyk (2007)]] — 在中学生科学[[Epistemological Beliefs\|认识论信念]][[Questionnaire\|问卷]]（[[Schommer's Modified Epistemological Questionnaire\|SMEQ]]）因子分析前，通过 KMO 与 Bartlett 检验确立[[Epistemology\|认识论]] 3 维度的提取前提。
+> - [[Argument_Liu_Qiu_2026_JECNUES\|刘骥和丘霖 (2026)]] — 在 168 个国家或地区样本执行主成分分析前，检验并报告 KMO $= 0.811$、Bartlett 球形检验近似卡方 $= 357.177$（$df = 10, p < 0.001$），确认适合提取主成分。

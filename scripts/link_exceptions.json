@@ -3884,5 +3884,11 @@
       "sentence": "**身份位置** 哈罗德·史蒂文森（Harold W.",
       "target": "wiki/persons/france/Alexandre de Rhodes.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md": [
+    {
+      "sentence": "**适配性检验** KMO 值为 0.811，巴特利特（Bartlett）球形检验近似卡方为 357.177（自由度为 10，$p < 0.001$），数据适合提取主成分。",
+      "target": "wiki/persons/us/Lesley Bartlett.md"
+    }
   ]
 }
