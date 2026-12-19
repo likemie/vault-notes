@@ -21,8 +21,24 @@
               "icon": "lucide-file",
               "title": "07 克尔凯郭尔，尼采"
             }
+          },
+          {
+            "id": "eb8b77bc454c8602",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/methods/quantitative/Confirmatory Factor Analysis.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Confirmatory Factor Analysis"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -239,8 +255,14 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "5b19bfbbfa3be82b",
+  "active": "eb8b77bc454c8602",
   "lastOpenFiles": [
+    "wiki/assets/geogebra/cfa_implied_correlation_srmr.ggb",
+    "wiki/methods/quantitative/Confidence Interval.md",
+    "wiki/methods/quantitative/Composite Reliability.md",
+    "wiki/methods/quantitative/Complier Average Causal Effect.md",
+    "wiki/methods/quantitative/Common Language Effect Size.md",
+    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/07 克尔凯郭尔，尼采.md",
     "output/~$智能时代的科研范式变革与人文社会科学的未来.docx",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-012/result.json",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-011/result.json",
@@ -261,7 +283,6 @@
     "wiki/persons/germany/Johann Jakob Wilhelm Heinse.md",
     "wiki/concepts/educational-philosophy/Aesthetic Philistine.md",
     "wiki/concepts/educational-philosophy/Ethics of Compassion.md",
-    "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-003/result.json",
     "wiki/facts/us/HighScope Educational Research Foundation.md",
     "wiki/facts/us/National Institute for Direct Instruction.md",
     "wiki/facts/us/DISTAR.md",
@@ -274,11 +295,6 @@
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-011/prompt.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-010/prompt.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-009/prompt.md",
-    "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-007/prompt.md",
-    "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-008/prompt.md",
-    "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-005/prompt.md",
-    "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-006/prompt.md",
-    "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch04-476e23ec/batch-004/prompt.md",
     "books/Zhao_2018_TeachersCollegePress/figures/Figure_1-2_2015_NAEP_Math_Proficiency.jpg",
     "books/Zhao_2018_TeachersCollegePress/figures/Figure_1-1_2015_NAEP_Reading_Proficiency.jpg",
     "tmp/pdfs/zhao-2018-chapter-openings.png",
