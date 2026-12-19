@@ -275,7 +275,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 ---
@@ -518,6 +518,7 @@ updated: 2026-12-18
 > - [[Argument_Simpson_2019_ERE|Simpson, 2019]] — 匈牙利语 *oktatás* 思想实验：论证榜首效应量反映低噪声实验清晰度，澄清信噪比与真实教育影响力的范畴混淆。
 > - [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]] — 统计聚合跨级失真审查：追踪 EEF 与 VL 均值如何掩盖内部异质性并挤压多元课程与[[Democratic Education|民主教育]]讨论。
 > - [[Argument_Zhao_2017_JEC|Zhao, 2017]] — 直接教学（DI）效应量证据背后的创造力抑制与非生产性成功副作用。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 指出政策界忽略《可见的学习》仅测学业成绩的开篇限定，借生态学交互隐喻与效应量公式解构其同质化人才压制、短期损害长期与认知侵蚀非认知三条副作用链条（pp. 105–121）。
 > - [[Argument_Rømer_2018_EPT|Rømer, 2018]] — 五线哲学批判：评价理论篡位教育、激进[[Constructivist Paradigm|建构主义]]消解教学与[[Dependent Variable|因变量]]不清。
 > - [[Argument_Larsen_2019_EducSci|Larsen, 2019]] — [[Phenomenology|现象学]]与自由哲学视角的“盲视”（Blindness）框架批判与 Bildung 替代。
 > - [[Argument_Golovchin_2019_ESC|Golovchin, 2019]] — 变差系数过高与数据集极端不均匀性批评。

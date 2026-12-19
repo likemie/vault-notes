@@ -76,9 +76,9 @@ related_arguments:
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
 confidence: high
-status: completed
+status: active
 created: 2026-09-26
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -104,7 +104,7 @@ updated: 2026-12-19
 >   4. **安全港条款（Safe Harbor）** 若某亚群未达绝对标准，但该亚群未达标学生比例比前一年减少 10% 以上，且在其他学术指标上取得进步，可视为达标。
 > - **阶梯式制裁梯级**
 >   - **连续 2 年未达标** 判定为“需改进学校”（School Improvement），必须允许本校学生转入同区达标公立学校，并动员联邦资金提供交通补贴。
->   - **连续 3 年未达标** 必须动员 [[Title I of the Elementary and Secondary Education Act|Title I]] 经费向低收入学生免费提供课外“补充教育服务”（Supplemental Educational Services, [[Socioeconomic Status|SES]]，如私立辅导机构）。
+>   - **连续 3 年未达标** 必须动员 [[Title I of the Elementary and Secondary Education Act|Title I]] 经费向低收入学生免费提供课外“补充教育服务”（Supplemental Educational Services, SES，如私立辅导机构）。
 >   - **连续 4 年未达标** 实施“纠正措施”（Corrective Action），包括更换核心课程、削减管理层权限或延长学日。
 >   - **连续 5 年未达标** 制定“学校重组计划”（Restructuring Plan）。
 >   - **连续 6 年未达标** 强制执行重组：转为[[Charter Schools|特许学校]]（Charter School）、更换全部校长教师、由州教育厅直接接管或彻底关闭。[[Argument_Zhao_2017_JEC|(Zhao, 2017, pp. 13–15)]]; [[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 254)]]
@@ -196,14 +196,14 @@ updated: 2026-12-19
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[No Child Left Behind Act 2001]] | 母体法案 | 确立 AYP 考核规程与阶梯制裁细则的联邦法定基础。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 22–23)]] |
-> | [[Title I of the Elementary and Secondary Education Act]] | 关联政策 | AYP 行政与财务制裁所直接约束绑定的联邦专项财政中枢。 |
-> | [[Common Core State Standards]] | 政策事实 | 借助 AYP 诱发的各州及格线下沉危机而兴起并取而代之的国家学术标准。[[Argument_McDonnell_2013_AmJE\|(McDonnell & Weatherford, 2013, pp. 8–9)]] |
-> | [[Every Student Succeeds Act]] | 替代法案 | 2015 年终结并正式废除 AYP 联邦统一公式的替代性法规。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 109)]] |
-> | [[Test-Based Accountability]] | 核心概念 | AYP 属于全球基于测试的问责制中最极端刚性的典型制度案例。[[Argument_Verger_2019_Discourse\|(Verger et al., 2019, pp. 253–254)]] |
-> | [[Race to the Top]] | 关联政策 | 借助 AYP 危机设立灵活性豁免，推动各州采纳 CCSS 与教师增值评估的联邦计划。[[Argument_Verger_2019_Discourse\|(Verger et al., 2019, pp. 256–257)]] |
-> | [[Student Mobility\|学生流动性]] | 核心概念 | 在 AYP 问责体系下被学校管理者编码为“漂泊”失范与未达标的核心免责借口。[[Argument_Sobe_Fischer_2009_MobilityMigration\|(Sobe & Fischer, 2009, pp. 361–362)]] |
-> | [[Spatial Governmentality]] | 上位理论 | 阐释 AYP 如何通过空间圈禁与指标达标将流动学童排斥为边缘异类的治理技术。 |
+> | [[No Child Left Behind Act 2001]] | 政策 | 确立 AYP 考核规程与阶梯制裁细则的联邦法定基础。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 22–23)]] |
+> | [[Title I of the Elementary and Secondary Education Act]] | 政策 | AYP 行政与财务制裁所直接约束绑定的联邦专项财政中枢。 |
+> | [[Common Core State Standards]] | 政策 | 借助 AYP 诱发的各州及格线下沉危机而兴起并取而代之的国家学术标准。[[Argument_McDonnell_2013_AmJE\|(McDonnell & Weatherford, 2013, pp. 8–9)]] |
+> | [[Every Student Succeeds Act]] | 政策 | 2015 年终结并正式废除 AYP 联邦统一公式的替代性法规。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 109)]] |
+> | [[Race to the Top]] | 政策 | 借助 AYP 危机设立灵活性豁免，推动各州采纳 CCSS 与教师增值评估的联邦计划。[[Argument_Verger_2019_Discourse\|(Verger et al., 2019, pp. 256–257)]] |
+> | [[Test-Based Accountability]] | 概念 | AYP 属于全球基于测试的问责制中最极端刚性的典型制度案例。[[Argument_Verger_2019_Discourse\|(Verger et al., 2019, pp. 253–254)]] |
+> | [[Student Mobility\|学生流动性]] | 概念 | 在 AYP 问责体系下被学校管理者编码为“漂泊”失范与未达标的核心免责借口。[[Argument_Sobe_Fischer_2009_MobilityMigration\|(Sobe & Fischer, 2009, pp. 361–362)]] |
+> | [[Spatial Governmentality]] | 理论 | 阐释 AYP 如何通过空间圈禁与指标达标将流动学童排斥为边缘异类的治理技术。 |
 
 ---
 

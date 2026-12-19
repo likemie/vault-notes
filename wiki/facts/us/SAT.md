@@ -5,7 +5,7 @@ aliases:
   - Scholastic Aptitude Test
   - 学术能力评估测验
   - 美国大学入学测验
-summary: "由美国大学理事会于 1926 年创设并主持的全国性标准化大学入学测验，早期定位为测量长期形成的大学学习能力而非规定高中课程大纲；当代承担向高校与雇主传递学科胜任力信号的筛选职能，但其分数持续呈现显著族裔差距且难以全面测度创造力、好奇心与大学适应要素。"
+summary: "由美国大学理事会于 1926 年创设并主持的全国性标准化大学入学测验，早期定位为测量长期形成的大学学习能力而不规定高中课程大纲；当代承担向高校与雇主传递学科胜任力信号的筛选职能，但其分数持续呈现显著族裔差距且难以全面测度创造力、好奇心与大学适应要素。"
 type: fact
 subtype: program
 region: us
@@ -52,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -69,7 +69,7 @@ updated: 2026-12-19
 ---
 
 > [!claim] 核心测评假说
-> SAT 将其所测对象界定为在多种因素影响下长期形成的大学学习能力（aptitude），有别于规定特定知识大纲的学科成就考试；其制度设计侧重提供广泛适用的高校入学筛选接口，而非直接规范高中高年级的学科课程内容。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, pp. 135–136)]]
+> SAT 将其所测对象界定为在多种因素影响下长期形成的大学学习能力（aptitude），有别于规定特定知识大纲的学科成就考试；其制度设计侧重提供广泛适用的高校入学筛选接口，并不直接规范高中高年级的学科课程内容。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, pp. 135–136)]]
 
 > [!policy-design] 方案设计
 > - **测评定位** 侧重评估长期发展的学术能力与推理表现，不与特定高中课程大纲硬性绑定。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, p. 135)]]
@@ -77,7 +77,7 @@ updated: 2026-12-19
 > - **招生时序位置** 美国自治大学通常依据 SAT 成绩及其他申请材料在年初完成录取决定，早于[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）等高中末期统一外部学科考试。[[Argument_Peterson_1987_OpenCourt_Ch04|(Peterson, 1987, Ch. 4)]]
 
 > [!citation-card] 彼得森论 SAT 对短期备考作用的界定
-> SAT 把所测能力界定为在多种尚未充分理解的因素影响下长期发展，因此否认高中末期突击复习能够显著改变表现；这一测量立场强化了它作为筛选工具、而非高年级课程框架的功能。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, p. 135)]]
+> SAT 把所测能力界定为在多种尚未充分理解的因素影响下长期发展，因此否认高中末期突击复习能够显著改变表现；这一测量立场强化了它作为筛选工具且不充当高年级课程框架的功能。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, p. 135)]]
 >
 > *Students cannot, late in high school, hope to improve their performance on the SAT by studying for it.*
 
@@ -93,7 +93,7 @@ updated: 2026-12-19
 > [!finding-cards] 核心实证结论
 > - **对高中末期课程牵引有限与“[[Twelfth-Grade Slump|十二年级滑坡]]”** 由于 SAT 刻意保持与具体课程剥离并否认末期突击复习有效，叠加许多学生在 12 年级前已修满毕业学分，单纯扩大 SAT 覆盖率仅改善高校筛选接口，未能激励高中最后两年追求更高学术水平。[[Argument_Peterson_1987_OpenCourt_Ch06|(Peterson, 1987, Ch. 6, pp. 135–136)]]
 > - **显著且持续的族裔均分鸿沟** 布鲁金斯学会对 2015 年 SAT 成绩的分析显示，非裔学生均分（428）与拉丁裔学生均分（457）显著低于白人（534）与亚裔（598），与[[National Assessment of Educational Progress|全国教育进展评估]]（National Assessment of Educational Progress, NAEP）等测评一道印证美国[[Achievement Gap|学业差距]]的长期存在（Reeves & Halikias, 2017）。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, p. 23)]]
-> - **非认知与[[Adjustment to College|大学适应]]维度测量盲区** 作为当代[[High-Stakes Testing|高利害测验]]信号，SAT 难以精确测度学习能力、好奇心、归属感与外部支持等[[Adjustment to College|大学适应]]要素（[[Argument_Hattie_Hamilton_2018_Corwin|Hattie & Hamilton, 2018, p. 37]]）；引入三[[Meta-meta-analysis|元综合]]能力补充测度的彩虹项目与万花筒项目可有效预测大学学业潜能并提高生源多元化（[[Argument_Bouckaert_2023_OECD|Bouckaert, 2023]]）。
+> - **非认知与[[Adjustment to College|大学适应]]维度测量盲区** 作为当代[[High-Stakes Testing|高利害测验]]信号，SAT 难以精确测度学习能力、好奇心、归属感与外部支持等[[Adjustment to College|大学适应]]要素（[[Argument_Hattie_Hamilton_2018_Corwin|Hattie & Hamilton, 2018, p. 37]]）；引入三元能力补充测度的彩虹项目与万花筒项目可有效预测大学学业潜能并提高生源多元化（[[Argument_Bouckaert_2023_OECD|Bouckaert, 2023]]）。此外，针对大学申请者的实证研究发现，[[Extracurricular Activities|课外活动]]比 SAT 分数或高中排名更能预测创造性表达（Cotter et al., 2016; [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao, 2018, Ch. 5, p. 119]]）。
 
 > [!stat-cards]- 关键实证数据
 > - **428 / 457** 2015 年 SAT 非裔与拉丁裔学生平均分（Reeves & Halikias, 2017）。
@@ -118,4 +118,4 @@ updated: 2026-12-19
 > - [[Argument_Peterson_1987_OpenCourt_Ch06|Peterson (1987, Ch. 6)]] — 考证 SAT 自 1926 年推出及 1950–1960 年覆盖扩张的历史，剖析其仅作筛选接口而无力规范高中课程并诱发十二年级滑坡的制度局限（pp. 135–136）。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 将 SAT 置于高利害测试的跨文化信号史中，指出其难以精确测度学习能力、好奇心与大学适应要素（p. 37）。
 > - [[Argument_Bouckaert_2023_OECD|Bouckaert (2023)]] — 以彩虹项目与万花筒项目为例，说明补充性三元能力测度如何超越传统 SAT 偏误并提升高校招生多元化。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 援引 2015 年布鲁金斯学会 SAT 族裔均分分析（Reeves & Halikias, 2017），将其作为美国结构性学业差距长期存在的实证表征（p. 23）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 援引 2015 年布鲁金斯学会 SAT 族裔均分分析揭示学业差距（p. 23），并引述 Cotter et al. (2016) 说明课外活动比 SAT 更能预测大学申请者的创造性表达（p. 119）。
