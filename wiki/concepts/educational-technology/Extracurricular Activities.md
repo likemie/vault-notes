@@ -58,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -93,7 +93,7 @@ updated: 2026-12-19
 
 > [!feature] 核心要素
 > - **多元[[Heterogeneity|异质性]]与自主选择空间** 涵盖科研训练、学生组织、社团文艺、体育竞技与校外实习，为学生提供宽广的自主探索与交往舞台（[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|郑雅君, 2023, pp. 82–83]]）。
-> - **非认知素养与社会资本涵育** 促进同伴互动、领导力锻炼、情绪韧性与团队合作，提升个体对教育机构的归属感与心理健康。
+> - **非认知素养与社会资本涵育** 促进同伴互动、领导力锻炼、情绪韧性与团队合作，提升个体对教育机构的归属感与心理健康；实证研究亦发现，课外活动比学术能力评估测试（Scholastic Assessment Test, SAT）分数或高中班级排名更能预测大学申请者的创造性表达（Cotter et al., 2016；引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao, 2018, p. 119]]）。
 > - **评价标准的双重脱节风险** 校园内部活动侧重思想德性与学术情怀引导，其正向评价往往与外部市场化求职的刚性技能需求缺乏直接重合（[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|郑雅君, 2023, p. 83]]）。
 
 > [!logic-map]- 要素关系
@@ -169,7 +169,7 @@ updated: 2026-12-19
 ---
 
 > [!entry-map] 条目关联
-> >
+>
 > | 条目 | 类型 | 关系 |
 > | :--- | :--- | :--- |
 > | [[Academic Achievement]] | 概念 | 课外活动在元分析实证中对其展现出微弱但稳健的正向促进效应（d = 0.13）。 |
@@ -209,4 +209,4 @@ updated: 2026-12-19
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] — 剖析大学课外活动与职场选拔标准的结构性脱节（[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|第一章]]），并在[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|第四章]]实证解构课外活动在表现性资本锻造与文化语码排斥上的阶层分化。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Lewis (2004) 与 Shulruf (2010) 揭示课外活动研究中的自选择偏差与因果证据匮乏问题（pp. 120–122）。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 揭示东亚高利害应试体系禁止无助于提分的体育、社交及课外阅读，造成学生身心福祉受损的排他性挤压代价（pp. 92, 96）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 揭示东亚应试体系挤压体育与课外活动造成身心代价（pp. 92, 96），并援引 Cotter et al. (2016) 说明课外活动比 SAT 或排名更能预测大学申请者创造力（p. 119）。

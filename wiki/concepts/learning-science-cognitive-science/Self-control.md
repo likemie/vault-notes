@@ -84,10 +84,8 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-12-19
+updated: 2026-12-20
 ---
-
-（自我控制）
 
 ---
 
@@ -117,7 +115,7 @@ updated: 2026-12-19
 > | **分析对象** | 个体抵御冲动与维持目标的心智能力 | 整合认知、动机与[[Metacognition\|元认知]]的[[Learner Autonomy\|自主学习]]系统 | 大脑前额叶控制认知加工的高阶神经机制 | 外部课堂组织制度与行为守则系统 |
 > | **核心机制** | 优势[[Inhibitory Control\|反应抑制]]、延迟满足与情绪自抑 | 目标设定、策略选择、自我监控与反思修正 | [[Working Memory\|工作记忆]]刷新、抑制控制与[[Cognitive Flexibility\|认知灵活性]] | 奖惩规范、规则内化与教师权威导向 |
 > | **调控方向** | 内部冲动制动与注意聚焦 | 内部全周期学习任务规划与推进 | 神经认知层面的基础信息处理调度 | 外部行为合规与课堂秩序维持 |
-> | **在学习中的功能** | 提供抗干扰与克服拖延的底层非认知保障 | 赋能学生成为独立高效的[[Lifelong Learning\|终身学习]]者 | 支撑复杂思维推理的底层认知硬件 | 营造安全有序的集体授课物理与社会环境 |
+> | **在学习中的功能** | 提供抗干扰与克服拖延的底层非认知保障 | 支持学生成为独立高效的[[Lifelong Learning\|终身学习]]者 | 支撑复杂思维推理的底层认知硬件 | 营造安全有序的集体授课物理与社会环境 |
 
 ---
 
@@ -205,7 +203,7 @@ updated: 2026-12-19
 > |---|---|---|---|
 > | **元认知基石命题** | 自我控制是元认知策略调用的底层非认知支撑，驱动长远学业成功（$+7$ 个月效应）。 | 课堂深度学习、元认知干预、长期追踪评估 | Edovald & Nevill; Higgins et al.; Mischel et al. |
 > | **测量效度稀释命题** | 非学业自控测量易受自陈偏误与主观期待污染，亟须效标锚定与多模态三角互证。 | 教育干预评估、非认知素养测评、量化工具开发 | Edovald & Nevill; Wigelsworth; Kennett et al. |
-> | **习得资源可塑命题** | 自我控制是可训练的习得性资源感，其向学术情境迁移依赖显性教学支架支持。 | 社会情感学习（SEL）、行为干预工坊、心理赋能研究 | Rosenbaum; van Poortvliet et al.; Creswell & Creswell |
+> | **习得资源可塑命题** | 自我控制是可训练的习得性资源感，其向学术情境迁移依赖显性教学支架支持。 | 社会情感学习（SEL）、行为干预工坊、心理支持研究 | Rosenbaum; van Poortvliet et al.; Creswell & Creswell |
 > | **性别社会化调节命题** | 女生在课堂自控上具备显著优势（$d = -0.42$），并通过行为中介降低阻碍学习行为。 | 性别与学业差异研究、早期儿童行为干预 | Lekhal; Creswell & Creswell |
 
 ---
@@ -227,10 +225,10 @@ updated: 2026-12-19
 > > - **特质派（Duckworth et al., 2007）** 强调[[Grit|坚毅]]（Grit）与自我控制是高度稳定的跨情境特质，能够持久预测学业与职业成就。
 > > - **自我损耗资源派（Baumeister et al., 1998）** 认为自我控制依赖有限的心智能量储备（Ego Depletion），连续高强度的自控会导致后续任务中的自律崩溃，需要休息与糖分补充。
 >
-> > [!axis] 自主能动性赋能 vs [[Neoliberalism|新自由主义]]行为规训
+> > [!axis] 自主能动性培养 vs [[Neoliberalism|新自由主义]]行为规训
 > > 探讨在公立教育中推行自我控制干预的价值导向。
 > >
-> > - **发展赋能立场（van Poortvliet et al., 2019）** 认为自我控制为弱势背景学生提供了克服逆境与自主掌控人生的关键心理工具，缩小了不平等差距。
+> > - **发展支持立场（van Poortvliet et al., 2019）** 认为自我控制为弱势背景学生提供了克服逆境与自主掌控人生的关键心理工具，缩小了不平等差距。
 > > - **批判规训立场（Kohn, 2014）** 批判过度推崇自我控制是将结构性教育不平等个体化、病理化的意识形态修辞，把学生培养为顺从学校权威与劳动力市场规训的工具人。
 
 > [!critique] 外部批评与方法学反思
@@ -238,7 +236,7 @@ updated: 2026-12-19
 > - **约翰·亨利主义（John Henryism）风险** 针对少数族裔与弱势学童的研究警示，在系统性资源极度匮乏的环境中，过度依靠高度自我控制和意志力强行逆天改命，极易引发慢性高皮质醇分泌，导致生理代谢紊乱与身心透支。
 
 > [!warning] 适用局限
-> - **无法替代基础教育资源供给与教学质量** 自我控制是学习的催化剂而非替代品；若缺乏优秀的教师、[[Structured Teaching\|结构化教学]]与充足学习资源，单纯提升学生的自制力无法凭空带来优异[[Academic Achievement\|学业成就]]。
+> - **无法替代基础教育资源供给与教学质量** 自我控制对学习起催化作用，无法替代基础教学；若缺乏优秀的教师、[[Structured Teaching\|结构化教学]]与充足学习资源，单纯提升学生的自制力无法凭空带来优异[[Academic Achievement\|学业成就]]。
 > - **在急性创伤情境下的暂时失效** 遭遇重大变故、极端贫困或神经发育障碍（如 ADHD）的儿童，其[[Prefrontal Cortex\|前额叶皮层]][[Inhibitory Control\|抑制功能]]受损，单纯要求其行使意志控制不仅无效，反而会加剧挫败感与心理创伤。
 
 ---
@@ -275,16 +273,7 @@ updated: 2026-12-19
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- |
-> | [[Argument_Creswell_2022_SAGE\|Kennett et al. (2008; Creswell & Creswell, 2022, pp. 69–70)]] | 慢性疼痛患者与对照群体（解释性顺序[[Mixed Methods Research\|混合方法]]） | 习得性资源感对自我管理支持干预 | 自我控制能力（Rosenbaum SCS 量表）与日常应对策略 | 干预后 SCS 评分显著提高，[[Qualitative Interview\|质性访谈]]证实个体发展出深层认知重构与行为自我管理技巧 | $p < .05$ | 解释性顺序混合方法研究，证实自我控制属于包含具体技能库的习得性资源感，可通过系统训练赋能 |
-
----
-
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 详述英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）2014 年起将评价范围拓展至自我控制与韧性等非学业产出（Non-attainment outcomes），并揭示非认知测量工具的信效度赤字与 [[Social-Emotional Learning\|SEL]] 实践指南演化。
-> - [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]] — 引用 Kennett et al.（2008）的[[Mixed Methods Research\|混合方法研究]]，说明 Rosenbaum 自我控制理论与习得性资源感如何支持行为自我管理，并引述 Lekhal（2015）的性别差异证据。
-> - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 汇总 Hattie 教学策略[[Meta-analysis|元分析]]数据，指出孤立的课外干扰自我控制其学业[[Effect Size|效应量]]仅为 =0.04$，实证印证了自控力必须与教学情境及外部支持协同方能发挥效能。
-> - Duckworth and Seligman (2005) — 经典纵向追踪实证，证实自我控制对青少年[[Academic Achievement\|学业表现]]的预测力超越智商（IQ）。
-> - van Poortvliet et al. (2019) — EEF 官方实践指南，系统提炼在小学课堂中系统落地社会情感学习（SEL）与自我控制策略的循证建议。
+> | [[Argument_Creswell_2022_SAGE\|Kennett et al. (2008; Creswell & Creswell, 2022, pp. 69–70)]] | 慢性疼痛患者与对照群体（解释性顺序[[Mixed Methods Research\|混合方法]]） | 习得性资源感对自我管理支持干预 | 自我控制能力（Rosenbaum SCS 量表）与日常应对策略 | 干预后 SCS 评分显著提高，[[Qualitative Interview\|质性访谈]]证实个体发展出深层认知重构与行为自我管理技巧 | $p < .05$ | 解释性顺序混合方法研究，证实自我控制属于包含具体技能库的习得性资源感，可通过系统训练习得 |
 
 ---
 
@@ -300,4 +289,13 @@ updated: 2026-12-19
 > | [[Discipline-Based Theory]] | 概念 | 理论归属；自我控制理论属于心理学领域的典型学科理论。 |
 > | [[Education Endowment Foundation]] | 事实 | 资助与评价旗舰；将自我控制纳入非学业评价与工具箱策略的先锋机构。 |
 > | [[EEF Teaching and Learning Toolkit]] | 事实 | 落地转译载体；元认知与自控策略带来 $+7$ 个月额外学业增益的循证平台。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 详述英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）2014 年起将评价范围拓展至自我控制与韧性等非学业产出（Non-attainment outcomes），并揭示非认知测量工具的信效度赤字与 [[Social-Emotional Learning\|SEL]] 实践指南演化。
+> - [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]] — 引用 Kennett et al.（2008）的[[Mixed Methods Research\|混合方法研究]]，说明 Rosenbaum 自我控制理论与习得性资源感如何支持行为自我管理，并引述 Lekhal（2015）的性别差异证据。
+> - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 汇总 Hattie 教学策略[[Meta-analysis|元分析]]数据，指出孤立的课外干扰自我控制其学业[[Effect Size|效应量]]仅为 $d = 0.04$，实证印证了自控力必须与教学情境及外部支持协同方能发挥效能。
+> - Duckworth and Seligman (2005) — 经典纵向追踪实证，证实自我控制对青少年[[Academic Achievement\|学业表现]]的预测力超越智商（IQ）。
+> - van Poortvliet et al. (2019) — EEF 官方实践指南，系统提炼在小学课堂中系统落地社会情感学习（SEL）与自我控制策略的循证建议。
 

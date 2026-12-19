@@ -74,7 +74,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 ---
@@ -88,7 +88,7 @@ updated: 2026-12-17
 > - **边界** 必须严格区分纯粹为记忆而记忆的机械死记，与以追求深层理解为终极导向的“温故知新”式重复性内化；同时不能借反对死记硬背而走向极端[[Constructivist Paradigm\|建构主义]]，否定学科系统概念知识的传承价值。
 
 > [!citation-card] 跨文化视界下的记忆与理解
-> 西方观察者长期将[[Chinese Learner\|中国学习者]]表现出的重复、背诵和抄写行为等同于缺乏理解的死记硬背。但深入研究揭示，中国学习者的记忆行为是通往理解的路径——他们通过“先记忆、后理解”的方式，将记忆作为深度印象建立的第一步，随后在反复接触中逐步发展理解，有别于理解的替代品。
+> 西方观察者长期将[[Chinese Learner\|中国学习者]]表现出的重复、背诵和抄写行为等同于缺乏理解的死记硬背。但深入研究揭示，中国学习者的记忆行为是通往理解的路径：他们通过“先记忆、后理解”的方式，将记忆作为深度印象建立的第一步，随后在反复接触中逐步发展理解，有别于理解的替代品。
 >
 > *I would argue that the understanding that is observable within a class or a given activity in a limited time (e.g., a class period of fifty minutes) is a low level of understanding that is quite possibly not very worth pursuing because it does not require deep thinking and dedication over time.*（[[Argument_Li_2012_Cambridge\|Li, 2012, p. 138]]）
 
@@ -147,7 +147,7 @@ updated: 2026-12-17
 > 4. **错误预设理解必须即时展现** 认定一节课 50 分钟内必须观察到理解，其实即时呈现的往往只是浅层见解，真正厚重的深层理解（如庖丁解牛）必须经过长周期反思与反刍。
 
 > [!claim] Marton, F. et al.
-> **[[Phenomenology\|现象学]]证据与递进重复机制** 现象学质性证据证实，东亚学生并不把记忆当作终点，是作为通往理解的初始台阶。香港受访学生明确指出“每一次重复都能产生新的理解与见解”，印证了重复是认知深化的递进过程；跨国对比进一步显示，越南学生的重复性学习与[[Surface and Deep Learning\|深层学习]]策略呈现强正相关，而德国学生中该关联完全缺失，证实重复性记忆在东亚文化中具有积极的认知中介功能。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 138–139)]]
+> **[[Phenomenology\|现象学]]证据与递进重复机制** 现象学质性证据证实，东亚学生将记忆作为通往理解的初始台阶，区别于将其当作终点。香港受访学生明确指出“每一次重复都能产生新的理解与见解”，印证了重复是认知深化的递进过程；跨国对比进一步显示，越南学生的重复性学习与[[Surface and Deep Learning\|深层学习]]策略呈现强正相关，而德国学生中该关联完全缺失，证实重复性记忆在东亚文化中具有积极的认知中介功能。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 138–139)]]
 
 ---
 
@@ -174,7 +174,7 @@ updated: 2026-12-17
 > **课程改革中的知识虚无化与批判反思** 批判极端[[Constructivist Paradigm\|建构主义]]与[[Outcomes-based Education\|结果导向教育]]将学科实体知识贬损为死记硬背的虚无主义倾向，捍卫系统概念知识的教育权。
 
 > [!claim] [[Argument_McPhail_2023_JCS\|McPhail et al. (2023)]]
-> **[[Social Realism\|社会实在论]]对知识等同于死记硬背的反驳** 在[[Outcomes-based Education\|结果导向教育]]（Outcomes-Based Education, OBE）与激进[[Constructivist Paradigm\|建构主义]]话语影响下，学科知识本身遭遇系统性边缘化，常被贬损为对孤立事实信息的机械死记硬背。[[Social Realism\|社会实在论]]学者发起强力辩护，指出经过教育[[Recontextualization\|再脉络化]]的学科知识是高度结构化的概念性意义系统，有别于死记硬背清单。剥夺弱势群体接触系统学科知识的权利，反而会加剧教育不平等；科学教育改革应当反对的是缺乏意义协商的机械死记，而非学科知识本体。
+> **[[Social Realism\|社会实在论]]对知识等同于死记硬背的反驳** 在[[Outcomes-based Education\|结果导向教育]]（Outcomes-Based Education, OBE）与激进[[Constructivist Paradigm\|建构主义]]话语影响下，学科知识本身遭遇系统性边缘化，常被贬损为对孤立事实信息的机械死记硬背。[[Social Realism\|社会实在论]]学者发起强力辩护，指出经过教育[[Recontextualization\|再脉络化]]的学科知识是高度结构化的概念性意义系统，有别于死记硬背清单。剥夺弱势群体接触系统学科知识的权利，反而会加剧教育不平等；科学教育改革应当摒弃缺乏意义协商的机械死记，同时捍卫学科知识本体。
 
 ---
 
@@ -209,7 +209,7 @@ updated: 2026-12-17
 > > - **[[Social Realism\|社会实在论]]反思** 警惕以反对死记硬背为名剥夺学生的学科知识权，指出没有坚实的概念知识支撑，所谓[[Critical Thinking\|批判性思维]]将沦为空洞口号。[[Argument_McPhail_2023_JCS\|(McPhail et al., 2023)]]
 
 > [!warning] 适用局限与真实危害
-> 脱离理解追求的纯粹机械死记硬背具有公认的认知危害：它导致[[Working Memory\|工作记忆]]被碎片化事实占据，极易引发迅速遗忘和跨情境迁移失败；同时在[[Epistemology\|认识论]]层面固化盲从权威答案的依赖心理，严重阻碍学习者行使[[Epistemic Agency\|认识能动性]]与开展独立科学探究。
+> 脱离理解追求的纯粹机械死记硬背具有公认的认知与情感危害：它导致[[Working Memory\|工作记忆]]被碎片化事实占据，极易引发迅速遗忘和跨情境迁移失败；同时在[[Epistemology\|认识论]]层面固化盲从权威答案的依赖心理，阻碍学习者行使[[Epistemic Agency\|认识能动性]]与开展独立科学探究；此外，死记硬背与直接教学虽可能带来测验分数的短期提升，却会把学科教得枯燥乏味，磨蚀学生对学科的兴趣与学习投入度（[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao, 2018, p. 120]]）。
 
 ---
 
@@ -258,5 +258,6 @@ updated: 2026-12-17
 > - **[[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]]** — [[Epistemology\|认识论]]干预[[Meta-analysis\|元分析]]证实，认识论教学主要促进论证与概念理解，对考查死记硬背的[[Procedural Knowledge\|程序性知识]]无效；常规考卷聚焦机械记忆是导致测量不敏感的根源。
 > - **[[Argument_Greene_2018_JEP\|Greene et al. (2018)]]** — 大规模元分析确立[[Epistemological Beliefs\|认识论信念]]对概念与论证的显著预测力，实证证实其与底层程序性记忆的脱钩。
 > - **[[Argument_McPhail_2023_JCS\|McPhail et al. (2023)]]** — 从[[Social Realism\|社会实在论]]视角批判课程改革将学科实体知识等同于过时死记硬背的虚无主义倾向，捍卫系统概念知识的教育价值。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 指出死记硬背虽能带来测验分数的短期提升，却会把学科教得枯燥并损耗学生的学科兴趣与投入度（p. 120）。
 
 

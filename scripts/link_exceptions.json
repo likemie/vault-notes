@@ -3849,6 +3849,26 @@
     {
       "sentence": "**直接教学与高中排名压制好奇心与创造力** 学前认知实验表明，促进高效信息获取或模仿的教学干预会抑制幼儿的好奇心与创造力（Bonawitz et al., 2011; Buchsbaum et al., 2011）；单次直接教学虽不大可能造成终身伤害，长期反复施用则会累积损害（Zhao, 2014）。",
       "target": "wiki/concepts/educational-philosophy/Mimesis.md"
+    },
+    {
+      "sentence": "**短期学业提分损害长期学业发展** 某些在短期内提升学业表现的干预甚至会伤害长期学业结果：研究表明教授解码技能并不能改善阅读理解，却挤占了真正阅读的时间与精力；侧重记忆事实的策略虽能立竿见影，却可能磨掉儿童对学科的兴趣，并阻碍他们形成深层概念理解（Kapur, 2014, 2016）。",
+      "target": "wiki/concepts/educational-philosophy/Decodification.md"
+    },
+    {
+      "sentence": "For example, an increased level of obedience and compliance relies on a reduction in willingness to question the status quo and authority or to express one's own thoughts and opinions.",
+      "target": "wiki/concepts/political-economy-geopolitics/Strategic Compliance.md"
+    },
+    {
+      "sentence": "将有效与有害同源的分析框架推进至多元教育结果权衡层面，揭示单维追逐学业指标对其他育人维度的隐性损耗。",
+      "target": "wiki/methods/qualitative/Analytic Framework.md"
+    },
+    {
+      "sentence": "**跨领域实证证据综合**",
+      "target": "wiki/methods/quantitative/Research Synthesis.md"
+    },
+    {
+      "sentence": "整合认知发展实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）、长期纵向追踪（Kern & Friedman, 2009）、创造力与录取预测研究（Pretz & Kaufman, 2015; Cotter et al., 2016）、TIMSS 与 PISA 跨国负相关数据（Sjøberg, 2012; Zhao, 2012a, 2012b）、生产性失败研究（Kapur, 2014, 2016）及非认知技能研究（Duckworth & Yeager, 2015; Brunello & Schlotter, 2010; Levin, 2012）。",
+      "target": "wiki/methods/quantitative/Trend Study.md"
     }
   ],
   "wiki/facts/us/National Governors Association.md": [
