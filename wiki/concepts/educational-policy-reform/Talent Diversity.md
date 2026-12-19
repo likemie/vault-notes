@@ -48,7 +48,7 @@ updated: 2026-12-19
 > **人才多样性（Talent Diversity）** 是指个体基于不同的先天禀赋与需求，在与后天经验持续交互后所形成的参差不齐、各具特长的能力与兴趣分布格局（Gardner, 1983, 1993; Reiss, 2004, 2008; Ridley, 2003; Rose, 2016; Sternberg, 1988）。[[Yong Zhao|赵勇]]（Yong Zhao）将该概念置于教育系统[[Side Effects|副作用]][[Analytic Framework|分析框架]]中，指出以统一标准和同质化为取向的教育制度虽然擅长提升少数核心科目的平均测验分数，却会系统性地削减人群中的人才多样性，进而削弱社会产生科学发现与技术创新所需的异质人才基础。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 97–101)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 强调个体潜能天然呈现多维且不均衡的“参差剖面”（jagged profiles），社会创新需要容纳愿意偏离常规、挑战既有秩序的多元人才。
+> - **含义** 强调个体潜能天然呈现多维且不均衡的“锯齿状剖面”（jagged profiles；又称参差剖面，汇总自 Gardner, 1983, 1993; Reiss, 2004, 2008; Ridley, 2003; Rose, 2016; Sternberg, 1988），无法用单一平均数或单一考试维度概括；社会创新需要容纳愿意偏离常规、挑战既有秩序的多元人才。
 > - **用途** 诊断集中统一课程、高频高利害考试与整齐划一教学在提升平均学业分数之外所造成的隐性人才结构损耗。
 > - **边界** 区别于人口统计学意义上的族群或性别多样性；该概念聚焦于认知专长、兴趣取向与[[Creativity|创造潜能]]的分布宽度。
 
@@ -64,10 +64,10 @@ updated: 2026-12-19
 ---
 
 > [!feature] 同质化教育体系削减人才多样性的四重机制
-> - **集中标准化课程的接触限制** 强制统一的课程框架将学生暴露于有限的既定知识与技能之中，使其缺乏直接接触自然与体验社会的机会（Cheng, 2011, p. 34），难以发掘自身优势与兴趣；即便偶然发现特长，严格执行的课程也缺乏进一步发展的空间。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, p. 99)]]
+> - **集中标准化课程的接触限制** 强制统一的课程框架将学生暴露于有限的既定知识与技能之中，使其缺乏直接接触自然与体验社会的机会（[[Kai-Ming Cheng|Cheng, 2011, p. 34]]），难以发掘自身优势与兴趣；即便偶然发现特长，严格执行的课程也缺乏进一步发展的空间。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, p. 99)]]
 > - **高频高利害考试的单一筛选** 充当关卡与检查点的[[High-Stakes Testing|高利害测验]]确保学生只学必考内容，仅认可擅长应试与必考科目的个体，将其他领域的特长者压制或淘汰出体系。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 99–100)]]
 > - **统一教学进度与[[Homework|作业]]挤占** 严格遵循国家课程的教师以相同进度、相同顺序和相同教材面向全体学生授课，并通过繁重作业与备考任务主动压制学生对非考试知识的探索。
-> - **学生的自我审查（Self-Censorship）** 为迎合或避免激怒家长与教师，在非规定科目上拥有天赋和兴趣的儿童不得不隐藏、压抑乃至放弃自身特长；寄望于[[Gaokao|高考]]之后再发展兴趣往往已错失关键成长期。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, p. 100)]]
+> - **学生的自我审查（Self-Censorship）** 为讨好或避免激怒家长与教师，在非规定科目上拥有天赋和兴趣的儿童不得不隐藏、压抑乃至彻底放弃自身特长；师长常以“[[Gaokao|高考]]后再追寻兴趣”加以安抚，但届时许多学生往往已失去兴趣或错过关键培养时机。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, p. 100)]]
 
 ---
 
@@ -75,7 +75,7 @@ updated: 2026-12-19
 > **同质化与创新潜力的结构冲突** 从历史与当代双重维度阐明，服务于稳定顺从或测验高分的同质化制度如何排斥偏离常规的异质人才。
 
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]]; J. Y. Lin (2006)
-> **[[Civil Service Examination|科举]]遗产与现代东亚体系的人才筛选偏差** 赵勇援引李约瑟（Joseph Needham）24 卷《中国科学技术史》（Needham, 1954）与林毅夫（Justin Yifu Lin）对古代中国早在 14 世纪明朝初年已具备工业革命主要要素却未能率先开启工业革命的考证指出（J. Y. Lin, 2006, pp. 5, 12–13），[[Civil Service Examination|科举制度]]虽在农业帝国时期高效塑造了顺从且同质化的臣民以维持稳定，却将富有好奇心的天才从数学与受控实验领域分流至经典应试，阻断了经验观察向现代科学的升级。当代东亚亚洲方案延续了这一同质化逻辑：集中课程、高频考试、同步教学与学生自我审查协同运转，在提升 [[PISA]] 与 [[TIMSS]] 表现的同时系统过滤掉不适应标准路径的异质人才，正如金正圭（Jung-kyu Kim）与金容沃（Young-oak Kim）指出爱因斯坦难以在韩国升学与三星名校就业体系中立足（J. Kim & Kim, 2014），乔布斯若生于中国难以成为乔布斯（Zhao, 2012a），以及史蒂夫·沃兹尼亚克（Steve Wozniak）认为苹果公司难以在新加坡诞生。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 97–101)]]
+> **[[Civil Service Examination|科举]]遗产与现代东亚体系的人才筛选偏差** 赵勇援引李约瑟（Joseph Needham）24 卷《中国科学技术史》（Needham, 1954）与林毅夫（Justin Yifu Lin）对[[Needham Puzzle|李约瑟难题]]及古代中国早在 14 世纪明朝初年已具备工业革命主要要素却未能率先开启工业革命的考证指出（J. Y. Lin, 2006, pp. 5, 12–13），[[Civil Service Examination|科举制度]]虽在农业帝国时期高效塑造了顺从且同质化的臣民以维持稳定，却将富有好奇心的天才从数学与受控实验领域分流至经典应试，阻断了经验观察向现代科学的升级。当代东亚亚洲方案延续了这一同质化逻辑：集中课程、高频考试、同步教学与学生自我审查协同运转，在提升 [[PISA]] 与 [[TIMSS]] 表现的同时系统过滤掉不适应标准路径的异质人才，正如金正圭（Jung-kyu Kim）与金容沃（Young-oak Kim）指出爱因斯坦难以在韩国升学与三星名校就业体系中立足（J. Kim & Kim, 2014），乔布斯若生于中国难以成为乔布斯（Zhao, 2012a），以及史蒂夫·沃兹尼亚克（Steve Wozniak）认为苹果公司难以在新加坡诞生。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 97–101)]]
 
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
 > **效应量同质化导向与智能时代对人才多样性的递增需求** 赵勇进一步从量化评估指标切入指出，用于评判学业干预有效性的[[Effect Size|效应量]]公式（均值差除以标准差）与 [[PISA]]、[[TIMSS]] 的高均值加低变异评价标准，在统计设计上即奖励消除个体差异。结合[[Aptitude-treatment Interactions|能力倾向—处理交互作用]]（Aptitude-Treatment Interaction, ATI）与恒定时间约束，强迫全体学生攻克少数规定学科必然制造[[Talent Suppression|人才压制]]，令非学业领域特长者丧失探索机会与文凭上升通道。随着智能机器不断接管需要同质化知识与技能的岗位，现代社会繁荣对人才多样性的需求持续上升（Florida, 2012; Page, 2007; Rose, 2016; Zhao, 2015a），狭隘追逐学业同质化的代价随之加剧。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 114–117)]]
@@ -92,7 +92,7 @@ updated: 2026-12-19
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Side Effects]] | 概念 | 人才多样性流失是东亚教育体系在获取国际测验高分之外引发的四大系统副作用之一。[[Argument_Zhao_2018_TeachersCollegePress_Ch04\|(Zhao, 2018, pp. 97–101)]] |
-| [[Talent Suppression]] | 概念 | 同质化提分干预通过恒定时间挤占、消除个体变异与文凭筛选持续压抑潜能，是造成人才多样性流失的直接机制。[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|(Zhao, 2018, pp. 114–117)]] |
+> | [[Talent Suppression]] | 概念 | 同质化提分干预通过恒定时间挤占、消除个体变异与文凭筛选持续压抑潜能，是造成人才多样性流失的直接机制。[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|(Zhao, 2018, pp. 114–117)]] |
 > | [[Manufactured Scarcity]] | 概念 | 机会人为稀缺与等级思维驱动全社会沿单一赛道竞争，构成挤压人才多样性的制度背景。[[Argument_Zhao_2018_TeachersCollegePress_Ch04\|(Zhao, 2018, pp. 90–92, 99–100)]] |
 > | [[High-Stakes Testing]] | 概念 | 高利害测验只承认必考科目与应试能力，直接淘汰其他领域的异质人才。[[Argument_Zhao_2018_TeachersCollegePress_Ch04\|(Zhao, 2018, pp. 99–100)]] |
 > | [[Creativity]] | 概念 | 人才多样性萎缩与创造力受压相互强化，共同制约社会的原始科学发现与技术创新。[[Argument_Zhao_2018_TeachersCollegePress_Ch04\|(Zhao, 2018, pp. 99–103)]] |

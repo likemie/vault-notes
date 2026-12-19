@@ -8,10 +8,10 @@ aliases:
 summary: "在高利害标准化测验问责压力下，学校与教师将学科教学收缩至必考知识点，并进一步专门训练答题技巧与应试套路的行为异化现象；常导致州级高利害统考与低利害全国测评分数背离，且对处境不利学生与英语学习者冲击尤甚。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 17
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/instruction-pedagogy
   - theme/high-stakes-testing
@@ -28,6 +28,8 @@ related_concepts:
   - "[[Champ]]"
   - "[[Side Effects]]"
   - "[[Discriminating Attention]]"
+  - "[[Creativity]]"
+  - "[[Direct Instruction]]"
 related_theories: []
 related_methods:
   - "[[Classroom Observation]]"
@@ -41,6 +43,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 confidence: high
 status: active
 created: 2026-12-19
@@ -123,6 +126,7 @@ updated: 2026-12-19
 > [!dev-timeline] 概念演变
 > - **2002–2010 年代初 — NCLB 时代应试教学的制度化与实证记录** 随着 NCLB 推行 3–8 年级年度统考与严厉问责制裁，学界通过纵向数据与英语学习者[[Classroom Observation|课堂观察]]，系统记录了应试教学在弱势学校的蔓延及对真实学业的零增益（Menken, 2006; Reback et al., 2010）。
 > - **2013–2018 年 — 纳入高利害测验副作用综合框架** 黛安·[[Diane Ravitch|拉维奇]]（Ravitch, 2013）、Ladd（2017）与赵勇（[[Argument_Zhao_2018_TeachersCollegePress|Zhao, 2018]]）将应试教学与课程窄化、[[Discriminating Attention|选择性关注]]并列为测验问责剥夺学生完整教育的核心内生副作用，并以州考与 NAEP 分数落差作为其诊断标志。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, Ch. 1, pp. 33–34)]]
+> - **2018 年 — 东亚应试变体与[[Creativity|创造力]]“软杀伤”** 赵勇进一步刻画东亚课堂中的应试教学特征：教学聚焦母语、数学、英语和科学等必考科目，偏重寻找出题者预期的标准答案而疏于理解知识本身，并因[[Direct Instruction|直接讲授]]迅速舍弃新奇想法而对创造力构成“软杀伤”（soft killing; Beghetto, 2013）。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, pp. 92–93, 102–103)]]
 
 ---
 
@@ -145,4 +149,4 @@ updated: 2026-12-19
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 综合 Ravitch (2013)、Ladd (2017)、Menken (2006) 与 Reback et al. (2010)，区分学科内考点收缩与教考试本身，将应试教学界定为 NCLB 剥夺弱势学生完整教育体验的核心副作用（pp. 33–34）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1, 4)]] — 区分学科内考点收缩与教考试本身，将应试教学界定为 NCLB 副作用（Ch. 1, pp. 33–34），并剖析东亚只教必考科、背标准答案与舍弃新奇想法的课堂变体（Ch. 4, pp. 92–93, 102–103）。

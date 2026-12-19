@@ -8,10 +8,10 @@ aliases:
 summary: "以标准化高利害考试成绩为教育质量与个体价值核心衡量指标的制度化教学与评价体系。在中国根植于科举文化传统并由高考多层问责机制维持；在当代全球语境下表现为与教育计算机化对齐的模式识别与公式套路化规训，前置性造成未成年学习者的成长性认识不正义。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - region/china
   - theme/examination
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Rote Learning]]"
   - "[[Academic Achievement]]"
   - "[[High-Stakes Testing]]"
+  - "[[Extracurricular Activities]]"
   - "[[Learner-Centred Education]]"
   - "[[Epistemic Malformation]]"
   - "[[Reliability]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Cult of Efficiency]]"
   - "[[Variable]]"
   - "[[Critical Pedagogy]]"
+  - "[[Creativity]]"
 related_theories:
   - "[[Formative Epistemic Injustice]]"
   - "[[Epistemic Injustice]]"
@@ -62,10 +64,11 @@ related_arguments:
   - "[[Argument_Wang_2025_CE]]"
   - "[[Argument_Smith_2026_SPE]]"
   - "[[Argument_Schulte_2009_EncuentrosEducacion]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-11-25
+updated: 2026-12-19
 ---
 
 （应试教育 / 考试驱动型教育）
@@ -109,6 +112,7 @@ updated: 2026-11-25
 > [!feature] 核心要素与支撑支柱
 > - **课堂教学考点化** 教学内容严格局限于考试大纲与常考题型，讲授与做题强化占据绝对主导；区域统考成绩逐校、逐班、逐题拆解，驱动备课与教学反思全面紧扣分数提升。
 > - **多层行政问责链条** 教育行政部门向学校下达中[[Gaokao|高考]]指标，校长评价与学校生源直接绑定升学率；升学指标再向下分解至年级与任课教师，形成刚性绩效考核约束。
+> - **关口考试的逐级向下传导** 东亚大学入学考试对下游学段形成层层传导压力，使中学、小学乃至幼儿园入学筛选均带有高利害性质；师生与家长将全部资源集中于母语、数学、英语和科学等必考科目与应试技巧，并排除与分数无关的阅读、运动及[[Extracurricular Activities|课外活动]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, pp. 89–90, 92–93)]]
 > - **家校共谋与道德责任内化** 家长在激烈的阶层再生产焦虑下坚决支持应试提分；教师亦将帮助寒门学子考取优异成绩、改变人生前途视作无可推卸的专业道德义务。
 > - **模式识别与公式化思维规训** 教学将具有主观灵性的人文探究异化为寻找关键词、套用答题模板与标准化踩点得分，驱逐歧义与个性思考。
 
@@ -224,7 +228,8 @@ updated: 2026-11-25
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wang_2025_CE\|Wang and McLaughlin (2025)]] — 运用[[Third Generation Activity Theory|活动理论]]系统剖析中国学校应试教育系统的协调性机制、多层问责网络与教师道德认同，揭示应试底线对 [[Learner-Centred Education|LCE]] 改革的制约。
 > - [[Argument_Smith_2026_SPE\|Smith (2026)]] — 结合读写教育史与[[Critical Pedagogy|批判教育学]]，揭示高利害应试体系催生的[[Computerization of Education|教育计算机化]]与公式套路写作，如何在生成式 AI 时代前置并加剧[[Formative Epistemic Injustice|成长性认识不正义]]。
-> - [[Argument_Schulte_2009_EncuentrosEducacion\|Schulte (2009)]] — 深入分析中国官方与学术[[Discourse|话语]]中应试教育与[[Quality Education|素质教育]]的二元建构及其在政策实践中的模糊性与复杂性。
+> - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 深入分析中国官方与学术[[Discourse|话语]]中应试教育与[[Quality Education|素质教育]]的二元建构及其在政策实践中的模糊性与复杂性。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 剖析东亚关口考试自大学入学向幼儿园逐级传导的机制，以及应试导向对外在文凭动机、作弊和[[Creativity|创造力]]压制的影响（pp. 89–90, 92–93, 99–102）。
 
 ---
 

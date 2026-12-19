@@ -9,10 +9,10 @@ aliases:
 summary: "指在开放或不良结构情境中主动识别、界定、重构与提出潜在创造性问题的认知加工过程，是创造过程的前端核心驱动力。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 32
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - field/educational-psychology
   - theme/creativity
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Creativity Assessment]]"
   - "[[Domain Specificity]]"
   - "[[Cognitive Flexibility]]"
+  - "[[Typicality]]"
   - "[[Ecological Validity]]"
   - "[[Heterogeneity]]"
   - "[[Construct]]"
@@ -48,15 +49,17 @@ related_methods:
   - "[[Prediction Interval]]"
   - "[[Meta-regression]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Yong Zhao]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Runco_2026_CRJ]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
   - "[[Argument_Volmari_2025_CE]]"
 confidence: medium
 status: draft
 created: 2026-08-24
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 ---
@@ -135,6 +138,7 @@ updated: 2026-12-07
 > [!dev-timeline] 概念演变
 > - **1976 — 艺术创造中的问题发现开创** 盖泽尔斯与希克森特米哈伊（Getzels & Csikszentmihalyi, 1976）基于对美术专业学生的长期[[Cohort Study|追踪研究]]，首次将问题发现确立为区别于常规问题解答的独立高阶认知过程。
 > - **1988–1993 — 认知测量与任务[[Paradigm|范式]]拓展** 伦科与奥库达（Runco & Okuda, 1988）开发出显性问题发现测验，证实问题发现与观念评价能够显著提升[[Divergent Thinking|发散思维]]测验的[[Predictive Validity|预测效度]]。
+> - **2018 — 东亚应试训练对不良结构问题发现的抑制** [[Yong Zhao|赵勇]]指出，高利害考试奖励在良结构情境下沿既定套路给出预期正确答案，致使东亚学生擅长处理有范例可循的确定性问题，却在缺乏常规与公式的不良结构情境中难以提出全新方案或发掘未被提出的问题。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, p. 102)]]
 > - **2020 — 一阶[[Meta-analysis|元分析]]实证整合** 阿卜杜拉等（Abdulla et al., 2020）对 84 项[[Effect Size|效应量]]进行一阶元分析，证实问题发现任务与[[Creativity|创造性]]表现存在中等偏强的显著正相关（$r = 0.35$）。
 > - **2025 — 政策证据利用中的问题界定与方案选择知识二分** [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] 将问题界定拓展至公共政策与比较治理领域，实证揭示北欧决策者如何将研究知识区分为立足本国体制痛点的“问题界定知识”与外部借用的“解决方案知识”，阐明问题界定在政策合法化中的中枢功能（pp. 535–538）。
 > - **2026 — 创造过程多维[[Meta-meta-analysis|二阶元分析]]确证** [[Argument_Runco_2026_CRJ|Runco et al. (2026)]] 跨 52 项一阶元分析开展大规模二阶元分析，证实整合问题发现的综合创造过程效应量（$r = 0.27$）显著超越单一发散思维测验，确立其作为[[Creativity Assessment|创造力测量]]核心构件的地位。
@@ -147,7 +151,7 @@ updated: 2026-12-07
 > > 争论问题发现能力属于通用的发散启发式策略，还是依赖于具体学科领域的深层专业知识储备。
 > >
 > > - **领域一般性立场** 认为问题发现依赖于通用的注意广度、好奇心、[[Cognitive Flexibility|认知灵活性]]与发散联想，其核心策略可跨学科迁移。
-> > - **领域特殊性立场** 强调问题发现高度依赖于深厚的领域专门知识；若缺乏对特定领域基本规律的深刻洞察，个体无法准确识别出哪些问题具有真实的科学突破价值。
+> > - **领域[[Typicality|特殊性]]立场** 强调问题发现高度依赖于深厚的领域专门知识；若缺乏对特定领域基本规律的深刻洞察，个体无法准确识别出哪些问题具有真实的科学突破价值。
 
 > [!warning|limits] 适用局限
 > 问题发现任务在[[Ecological Validity|生态效度]]与评分客观性上存在局限：人工主观评分存在[[Inter-Rater Reliability|评分者信度]]波动，且高度受限于被试的语言表达流畅性与特定领域的专业前备经验。
@@ -181,3 +185,4 @@ updated: 2026-12-07
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Runco_2026_CRJ|Runco et al. (2026)]] — 跨 52 项一阶[[Meta-analysis|元分析]]实施大规模[[Meta-meta-analysis|二阶元分析]]与[[Meta-regression|元回归]]，确立涵盖问题发现的综合创造过程相较于单一[[Divergent Thinking|发散思维]]测验具有显著更强的效标预测力（pp. 3–8）。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 实证揭示教育决策者将研究区分为诊断本国体制痛点的“问题界定”知识与外部借用的“解决方案”因果证据，阐明问题界定在政策合法化中的中枢功能（pp. 535–538）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 剖析东亚高利害考试如何强化良构解题能力，同时制约学生在不良结构情境中发明新方案与提出新问题的能力（p. 102）。

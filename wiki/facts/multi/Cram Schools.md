@@ -19,7 +19,7 @@ subtype: event
 region: multi
 fact_region: "multi"
 fact_kind: "event"
-fact_related_count: 27
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -59,15 +59,17 @@ related_facts:
   - "[[Thinking Schools, Learning Nation]]"
   - "[[Teach Less, Learn More]]"
   - "[[Primary School Leaving Examination]]"
+  - "[[OECD]]"
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Hardy_2023_CE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
   - "[[Argument_Lim_2013_APJE]]"
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-12-12
+updated: 2026-12-19
 ---
 
 ---
@@ -134,6 +136,9 @@ updated: 2026-12-12
 > - **>90%** 新加坡官方推行减负课改后，在校小学生参加校外补习机构的比例。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 457)]]
 > - **50%** 台湾学龄儿童常态化参加课外补习班的比例基准。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 68)]]
 > - **10%–20%** 新加坡官方统筹削减的学科考纲比例，该留白空间迅速被校外补习产业填补。
+> - **>85% / S\$820M** 香港逾 85% 中学生接受私人补习；新加坡家庭 2008 年校外补习总支出约 8.2 亿新元（Bray & Lykins, 2012）。
+> - **93% / 88% / 82% / 75%** 汇丰银行 2017 年调查显示，中国大陆 93%、香港 88%、新加坡 82%、台湾 75% 的家长为子女付费补习，高于全球均值 63%（美国 46%、加拿大 31%、澳大利亚 30%、英国 23%）（HSBC, 2017；上述两项均引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao, 2018, Ch. 4, p. 87]]）。
+> - **13.7h / 17h** 上海学生每周家庭作业时长达 13.7 小时（[[OECD]] 均值 7 小时，约 2 倍），校外学业学习达 17 小时（OECD 均值 7.8 小时，Zhao 称约为 2.5 倍）。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, p. 88)]]
 
 ---
 
@@ -190,4 +195,5 @@ updated: 2026-12-12
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 实证揭示新加坡高利害统考（PSLE）如何导致逾九成小学生参加课外补习，抵消官方课程大纲减负实效（p. 457）。
 > - [[Argument_Lim_2013_APJE|Lim (2013)]] — 论述新加坡小学教育审查改革通过单班制校内托管建立免费课后看护与学业支持，试图平抑商业补习对工薪家庭带来的不利影响。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 通过孟加拉国与新加坡的实地亲历，揭示怕输主义与功绩制下支撑校外补习的金融景观如何将补习延伸至两岁幼童，并指出独立私人补习教师缺乏资质监管（pp. 7, 11–12）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 汇总港新补习规模（Bray & Lykins, 2012）、汇丰 2017 跨国付费率与上海校外学习时长，论证影子教育与高利害考试的内生联动（pp. 87–88）。
 

@@ -2,27 +2,69 @@
 title: Parental Involvement in Education
 aliases:
   - 家长教育参与
-summary: "Visible Learning MetaX 因素父母期望、家长参与、家长参与作业、家长读写项目、家长项目、家长／成人辅导的条目，归属家庭 › 家庭环境；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "父母通过高期望、家庭辅导、财务投入、校外补习安排与个人时间牺牲等方式介入子女教育的行为集合；MetaX 与 EEF 汇总显示一般性家长参与与期待具正向学业关联，而侵入式作业干预呈负向关联，东亚家庭投入强度远高于欧美。"
 type: concept
 domain: "sociology-of-education"
-related_count: 0
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
   - eef
-related_concepts: []
+related_concepts:
+  - "[[Homework]]"
+  - "[[Academic Achievement]]"
+  - "[[Home Environment]]"
+  - "[[Champ]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
+  - "[[Effect Size]]"
+  - "[[Questionnaire]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Yong Zhao]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-12-19
+---
+
+---
+
+> [!def] Parental Involvement in Education
+> **家长教育参与（Parental Involvement in Education）** 指父母及其他家庭照护者为促进子女学业与成长所投入的期望设定、居家学习支持、家校沟通、[[Homework|作业]]辅导、校外补习付费与个人时间让渡等活动集合。跨国[[Meta-analysis|元分析]]显示，家长参与的学业效应因参与形态而异：高期望、读写共读与支持性陪伴通常呈现正向效应，侵入式或控制型作业监督则往往呈负向关联。在东亚高利害考试社会中，家庭投入表现出强烈的财务与时间牺牲特征，成为推高国际测评成绩的关键外部支柱。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, pp. 86–87)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 覆盖期望观念、家庭读写活动、课后作业协助与教育经费及校外补习投入等多维家庭实践。
+> - **用途** 解释学生[[Academic Achievement|学业成就]]的[[Home Environment|家庭环境]]差异，辨析支持性参与和高压控制性干预之间的效果分化，并揭示高分教育体系对家庭私人资源转移的依赖。
+> - **边界** 区别于正规学校教学本身，侧重家庭[[Champ|场域]]及校外付费选择中的资源配置与亲子互动。
+
+---
+
+> [!concept-proposition] 命题一｜高利害考试竞争驱动东亚家庭作出远超西方的财务与个人时间牺牲
+> **家庭私人投入与应试体系的共生** 阐明东亚儒家尊教传统与升学筛选压力如何共同动员家庭经费、校外补习开支及父母闲暇让渡。
+
+> [!claim] [[Yong Zhao|Zhao, Y.]]
+> **家庭投入作为东亚学业成绩的隐性支柱** 赵勇（[[Yong Zhao|Yong Zhao]]）指出，东亚社会对教育的高度重视转化为父母在子女教育上的极高投入强度。在中国义务教育阶段，即使名义上免费，家庭教育支出仍接近甚至超过政府投入水平（Tu & Lin, 2009）；在韩国，家庭与政府投入亦几乎相当。与西方家长相比，东亚家长更普遍地为子女支付校外私人补习费用，也更倾向于削减或彻底停止自身休闲度假与个人时间。这种家庭动员既支撑了优异的考试分数，也意味着高绩效体系的成本在很大程度上由家庭私人承受。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, pp. 86–87)]]
+
+---
+
+> [!empirical-divider]
+
+> [!ref-table]- 东亚与西方家庭教育投入及个人牺牲跨国调查数据
+> <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
+>
+> | 研究与来源 | 地区与样本 | 投入维度 | 原始统计结果（无[[Effect Size\|效应量]]） | 解释边界 |
+> |---|---|---|---|---|
+> | J. Wu (2015)（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao, 2018, Ch. 4, p. 87]]） | 中国家庭（2015 年） | 年度子女教育开支占比 | 近半数家庭超 6,000 元人民币（约 1,000 美元），30% 超 10,000 元；同期城镇家庭年均收入约 31,000 元 | 独生子女结构放大了单孩教育支出集中度 |
+> | Southgate (2009)（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao, 2018, Ch. 4, p. 87]]） | 韩国 | 家庭与政府教育支出比例 | 0.8 : 1 | 跨国财政口径比较需兼顾课外私教计入方式 |
+> | HSBC (2017)（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao, 2018, Ch. 4, p. 87]]） | 全球多地区家长调查 | 付费补习与闲暇牺牲 | 付费补习比例：中国大陆 93%、香港 88%、新加坡 82%、台湾 75%，全球均值 63%（美国 46%、加拿大 31%、澳大利亚 30%、英国 23%）；香港、台湾、中国大陆最常减少或放弃休闲度假，香港、马来西亚、印度尼西亚最常放弃个人时间 | 银行跨国[[Questionnaire\|问卷调查]]，反映样本家长的自报行为与主观投入意愿 |
+
 ---
 
 > [!metax-divider]
@@ -391,3 +433,8 @@ updated: 2026-10-26
 > > [!eef-errata] 2 条
 > > - ∑ **自动核算 · 研究数不一致** 页面“How secure is the evidence?”一节称纳入 94 项研究；参考文献列表为 76 条效应量，来自 66 项研究，合并效应量据后者计算。
 > > - ∑ **自动核算 · 权重不闭合** 各研究权重合计 84.4%，应为 100%。
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 汇总中韩与汇丰跨国数据，揭示东亚家长在教育经费、校外补习与个人休闲时间上的高强度牺牲（pp. 86–87）。

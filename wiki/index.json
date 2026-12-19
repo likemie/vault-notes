@@ -2102,6 +2102,17 @@
     ]
   },
   {
+    "title": "Needham Puzzle",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Needham Puzzle.md",
+    "aliases": [
+      "李约瑟难题",
+      "李约瑟之谜",
+      "Needham's Grand Question",
+      "Needham Question"
+    ]
+  },
+  {
     "title": "Nomadic Education",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Nomadic Education.md",
@@ -16144,7 +16155,8 @@
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Student Control over Learning.md",
     "aliases": [
-      "学生学习控制权"
+      "学生学习控制权",
+      "学生学习自主权"
     ]
   },
   {
@@ -36297,6 +36309,16 @@
     "path": "wiki/persons/china/Jiang Shigong.md",
     "aliases": [
       "强世功"
+    ]
+  },
+  {
+    "title": "Kai-Ming Cheng",
+    "type": "person",
+    "path": "wiki/persons/china/Kai-Ming Cheng.md",
+    "aliases": [
+      "程介明",
+      "Cheng, K.",
+      "Cheng, K.-M."
     ]
   },
   {

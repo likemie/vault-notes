@@ -3824,5 +3824,37 @@
       "sentence": "**综合学校改革（CSR）与《ESEA》证据指南** 1999 年在 CSR 指南中将“经证实”界定为基于标准测验的实验-对照比较；2002 年 6 月更新草案收紧了“经证实”与“综合”界定，但评审提案的州官员仍保留广泛自由裁量权。",
       "target": "wiki/facts/germany/Gesamtschule.md"
     }
+  ],
+  "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md": [
+    {
+      "sentence": "**媒体与学术话语梳理**",
+      "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "**多元教育目标文献**",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    }
+  ],
+  "wiki/facts/us/National Governors Association.md": [
+    {
+      "sentence": "**《迈向成功的基准》旗舰政策报告** 2008 年联合 CCSSO 与 Achieve 发布《迈向成功的基准：确保美国学生获得世界一流教育》（*Benchmarking for Success*），动员 PISA 与 TIMSS 等跨国数据为制定全美学术标准立论；其 2010 年 CCSS 国际对标论证亦大量依据东亚教育体系的课程标准特征。",
+      "target": "wiki/concepts/educational-philosophy/Philosophical Aesthetics.md"
+    },
+    {
+      "sentence": "Barrett, the chairman of the Intel Corporation board, the report drew heavily on research using data from the Programme for International Student Assessment (PISA) and Trends in International Mathematics and Science Study (TIMSS).* (McDonnell & Weatherford, 2013, pp.",
+      "target": "wiki/facts/us/Using Data Intervention.md"
+    }
+  ],
+  "wiki/concepts/educational-psychology/Student Depression.md": [
+    {
+      "sentence": "区域性横断面调查，未控制家庭与个体混杂因素",
+      "target": "wiki/concepts/political-economy-geopolitics/Regionness.md"
+    }
+  ],
+  "wiki/persons/us/Stevenson and Stigler.md": [
+    {
+      "sentence": "**身份位置** 哈罗德·史蒂文森（Harold W.",
+      "target": "wiki/persons/france/Alexandre de Rhodes.md"
+    }
   ]
 }

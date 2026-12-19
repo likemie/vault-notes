@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 26
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -55,10 +55,11 @@ related_facts:
   - "[[Comparative and International Education Society]]"
 related_arguments:
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-12-16
+updated: 2026-12-19
 ---
 
 ---
@@ -89,6 +90,7 @@ updated: 2026-12-16
 > - **1995 — *Levels of comparison in educational studies: Different perspectives on similar issues*** 与托马斯合著，确立地理尺度、人口维度与社会要素的三维分析立方体。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
 > - **1999 — *The shadow education system: Private tutoring and its implications for planners*** 联合国教科文组织出版，首次在国际政策视野下系统界定与分析校外补习现象。
 > - **2007 — *Comparative education research: Approaches and methods*** 统领多位学者系统梳理比较教育的概念、[[Paradigm|范式]]、测量与多尺度研究路径。
+> - **2012 — *Shadow Education: Private Supplementary Tutoring and Its Implications for Policy Makers in Asia*（与 C. Lykins 合著）** 记录香港逾 85% 中学生接受私人补习，以及新加坡家庭 2008 年校外补习支出约 8.2 亿新元等影子教育规模数据。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, p. 87)]]
 
 ---
 
@@ -112,6 +114,7 @@ updated: 2026-12-16
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 系统评估布雷-托马斯多层分析模型在打破单一国家尺度中的贡献，并指明其静态空间嵌套局限，以此论证垂直[[Case Study|个案研究]]的[[Epistemology|认识论]]必要性。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 援引 Bray and Lykins (2012) 关于香港与新加坡校外私人补习普及率与支出的统计数据（p. 87）。
 
 ---
 

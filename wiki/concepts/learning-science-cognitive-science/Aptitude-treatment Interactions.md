@@ -7,7 +7,7 @@ aliases:
 summary: "学习者个体先在特质（性向）与特定教学处理方式之间的交互效应；在教育心理学与元分析中常被用于追问不同干预对何种学生有效，但跨情境稳健成立的普适交互规律在实证汇总中较为稀缺。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 13
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,6 +24,10 @@ related_concepts:
   - "[[Variable]]"
   - "[[Visible Learning]]"
   - "[[Heterogeneity]]"
+  - "[[Talent Suppression]]"
+  - "[[Academic Achievement]]"
+  - "[[Student Engagement]]"
+  - "[[Side Effects]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
@@ -33,13 +37,15 @@ related_instruments: []
 related_persons:
   - "[[John Hattie]]"
   - "[[Arran Hamilton]]"
+  - "[[Yong Zhao]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 ---
@@ -65,6 +71,9 @@ updated: 2026-12-08
 > [!claim] [[John Hattie|Hattie, J.]], & Hamilton, A.
 > **在可见的学习中持续追问调节边界** [[John Hattie|约翰·哈蒂]]与[[Arran Hamilton|阿兰·汉密尔顿]]指出，教育研究很少以单一干预适合所有学生为前提；尽管总体平均数上难以提炼普遍调节律，在具体干预实施中仍须持续追问受影响人群、作用方式、原因、时机与幅度，避免均值掩盖局部差异（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, Appendix, pp. 7–8]]）。
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
+> **同质化提分干预与性向-处理差异的冲突诱发[[Talent Suppression|人才压制]]** [[Yong Zhao|赵勇]]（Yong Zhao）援引性向-处理交互作用指出，不同学生在天赋、兴趣、动机及对同一教学处理的反应上天然分化；而旨在提升[[Academic Achievement|学业成绩]]的干预在设计上要求全体学生以相近进度掌握同一规定科目，迫使缺乏该科天赋或兴趣的[[Student Engagement|学生投入]]额外时间。在恒定时间约束下，顺从者只能挤占发展自身优势与兴趣的时间，不顺从者则被贴上学业失败标签，由此形成[[Talent Suppression|人才压制]]这一严重[[Side Effects|副作用]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 115–116)]]
+
 ---
 
 > [!entry-map] 条目关联
@@ -74,6 +83,7 @@ updated: 2026-12-08
 > | [[Interaction Effect]] | 概念 | 性向-处理交互作用在统计学与[[Experimental Research\|实验设计]]上表现为学生特质与干预条件的交互效应。 |
 > | [[Differentiated Instruction]] | 概念 | 性向-处理交互作用试图为差异化教学匹配提供实证依据。 |
 > | [[Visible Learning]] | 概念 | 数据库在总体均值之外将调节变量稀缺定位为与 ATI 传统一致的经验现实。 |
+> | [[Talent Suppression]] | 概念 | 忽视学生对同一教学处理的差异化反应、强求全员攻克同一规定科目所诱发的潜能压制副作用（[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|Zhao, 2018, pp. 115–116]]）。 |
 > | [[Meta-analysis]] | 方法 | 调节分析是元分析检验不同群体间性向-处理交互差异的主要路径。 |
 
 > [!metax-divider]
@@ -94,4 +104,5 @@ updated: 2026-12-08
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 援引 Cronbach 与 Snow (1977) 阐明《可见的学习》中通用调节变量稀缺与 ATI 研究传统的一致性（Appendix, pp. 7–8）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 结合 ATI 与恒定时间约束，论证强求全员掌握同一规定科目的同质化干预如何诱发人才压制副作用（pp. 115–116）。
 

@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -45,10 +45,11 @@ related_facts:
   - "[[National Education Association]]"
 related_arguments:
   - "[[Argument_McDonnell_2013_AmJE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-11-11
+updated: 2026-12-19
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-11-11
 ---
 
 > [!dev-timeline] 组织发展历程
-> - **1927–1960年代 — 州级行政官僚协调奠基期** 早期致力于统一各州学籍统计口径、协助落实联邦职业教育法规；1965 年《[[Elementary and Secondary Education Act of 1965|初等与中等教育法]]》（ESEA）出台后，成为州教育厅争取联邦 [[Title I of the Elementary and Secondary Education Act|Title I]] 拨款自主权的核心代言人。
+> - **1927–1960年代 — 州级行政官僚协调形成期** 早期致力于统一各州学籍统计口径、协助落实联邦职业教育法规；1965 年《[[Elementary and Secondary Education Act of 1965|初等与中等教育法]]》（ESEA）出台后，成为州教育厅争取联邦 [[Title I of the Elementary and Secondary Education Act|Title I]] 拨款自主权的核心代言人。
 > - **1970年代–1990年代 — 测评体系与教育问责专业化** 深度参与各州标准化统考与基于标准的改革潮流，设立州[[Performance Indicators|教育指标]]合作项目，推动各州自建课程标准。
 > - **2000年代–至今 — 主导[[Common Core State Standards|共同核心标准]]运动与实践深化** 在执行主任吉恩·威洛伊特（Gene Wilhoit）的带领下，鉴于各州自设标准下出现的虚假达标率，联合[[National Governors Association|全国州长协会]]（National Governors Association, NGA）发起通用标准动议；主导聘任数学与语文起草团队，开创了跨州学术基准统一部署的现代体制。
 
@@ -88,10 +89,10 @@ updated: 2026-11-11
 > - **[[Common Core State Standards|共同核心州立标准]]（CCSS 共同版权持有与实施指南）** 联合 [[National Governors Association|NGA]] 拥有 CCSS 版权，组织编制各学科附录（如附录 A：支持标准核心要素的实证研究）。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 13–14)]]
 > - **跨州新型测评联盟孵化** 在奥巴马政府资助下，协调各州分流组建[[College and Career Readiness|大学与职业就绪]]评估联盟（PARCC）与更聪明平衡测评联盟（Smarter Balanced, SBAC），研发全计算机化自适应测评题库。
 > - **国家教师奖（National Teacher of the Year）评选** 自 1952 年起长期独家主持全美最负盛名的国家特级教师表彰项目，并在白宫举行年度总统颁奖典礼。
-> - **《迈向成功的基准》联合报告** 2008 年与 NGA 及[[Achieve|阿奇夫]]共同发布，奠定了通用标准的理论与国际对比依据。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 10)]]
+> - **《迈向成功的基准》联合报告** 2008 年与 NGA 及[[Achieve|阿奇夫]]共同发布，确立了通用标准的理论与国际对比依据；其 2010 年与 NGA 最佳实践中心共同推进的 CCSS 国际对标论证大量参照东亚课程标准特征。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 10)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, p. 82)]]
 
 > [!citation-card] 诉诸科学证据以拒绝政治博弈
-> 过去的标准制定往往受制于个人主观裁量。当允许个人偏好决定哪些知识进入或剔除出国家标准时，整个过程就会蜕变为无休止的政治讨价还价，而非真正去反思实证研究揭示出的中小学学习经验与未来升学就业成功之间的真实因果链条。CCSSO 坚决致力于打破这种政治协商模式，要求所有标准条文均须受制于研究证据的检验。
+> 过去的标准制定往往受制于个人主观裁量。当允许个人偏好决定哪些知识进入或剔除出国家标准时，整个过程就会演变为无休止的政治讨价还价，而非真正去反思实证研究揭示出的中小学学习经验与未来升学就业成功之间的真实因果链条。CCSSO 坚决致力于打破这种政治协商模式，要求所有标准条文均须受制于研究证据的检验。
 >
 > *In the past, standards were largely based on personal judgment. By allowing personal judgment to determine what concepts are in or out of standards, the process often becomes a negotiation, rather than a reflection on what the evidence and research tells us about the connection between K–12 experiences and success in higher education and promising careers.* [[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 13)]]
 
@@ -124,3 +125,4 @@ updated: 2026-11-11
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 详细记录 CCSSO 如何动员专业经验与去政治化防卫完成标准定稿的研究。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 指出 CCSSO 与 NGA 最佳实践中心（2010）在《共同核心州立标准》国际对标中大量参考东亚课程标准特征（p. 82）。

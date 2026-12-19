@@ -10,7 +10,7 @@ title: "Argument_Zhao_2018_TeachersCollegePress_Ch05"
 argument_key: "Argument_Zhao_2018_TeachersCollegePress_Ch05"
 argument_display_title: "What Works May Hurt: Side Effects in Education · Ch05"
 argument_kind: "book-chapter"
-argument_related_count: 57
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -42,9 +42,7 @@ related_concepts:
   - "[[Grit]]"
   - "[[Direct Instruction]]"
   - "[[Student Control over Learning]]"
-  - "[[Discourse]]"
   - "[[Productive Failure]]"
-  - "[[Document]]"
   - "[[College and Career Readiness]]"
   - "[[School Leadership]]"
   - "[[Self-reported Grades]]"
@@ -131,7 +129,7 @@ updated: 2026-12-19
 > [!method-panel] 研究设计
 > | 模块 | 材料与处理方式 |
 > |---|---|
-> | **媒体与学术[[Discourse\|话语]]梳理** | 梳理英国《泰晤士报教育副刊》（*Times Education Supplement*, TES）对《可见的学习》的追踪报道（Mansell, 2008; Evans, 2012）、哈蒂 2008–2015 年系列综合与因素榜单，以及跨国方法学批评文献（[[Argument_Snook_2009_NZJES\|Snook et al., 2009]]; [[Argument_Terhart_2011_JCS\|Terhart, 2011]]; Brown, 2013; Bergeron, 2017）。 |
+> | **媒体与学术话语梳理** | 梳理英国《泰晤士报教育副刊》（*Times Education Supplement*, TES）对《可见的学习》的追踪报道（Mansell, 2008; Evans, 2012）、哈蒂 2008–2015 年系列综合与因素榜单，以及跨国方法学批评文献（[[Argument_Snook_2009_NZJES\|Snook et al., 2009]]; [[Argument_Terhart_2011_JCS\|Terhart, 2011]]; Brown, 2013; Bergeron, 2017）。 |
 > | **跨学科生态类比建模** | 援引生态学家尤金·奥德姆（Eugene Odum）关于生物种间五类互动关系的分类（Odum, 1997），将其转译为教育目标间竞争、捕食、偏利共生与互利共生四类关系并配以损益矩阵（图 5-1）。 |
 > | **统计指标结构解构** | 解构[[Effect Size\|效应量]]计算公式（图 5-2）及[[PISA\|国际学生评估项目]]（Programme for International Student Assessment, PISA）、[[TIMSS\|国际数学和科学趋势研究]]（Trends in International Mathematics and Science Study, TIMSS）的高均值与低变异评价标准，结合人类能力参差剖面（Gardner, 1983, 1993; Sternberg, 1988; Rose, 2016）与 ATI 文献推演同质化副作用。 |
 > | **跨领域实证[[Research Synthesis\|证据综合]]** | 整合认知发展实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）、长期纵向追踪（Kern & Friedman, 2009）、创造力与录取[[Trend Study\|预测研究]]（Pretz & Kaufman, 2015; Cotter et al., 2016）、TIMSS 与 PISA 跨国负相关数据（Sjøberg, 2012; Zhao, 2012a, 2012b）、[[Productive Failure\|生产性失败]]研究（Kapur, 2014, 2016）及非认知技能研究（Duckworth & Yeager, 2015; Brunello & Schlotter, 2010; Levin, 2012）。 |
@@ -140,7 +138,7 @@ updated: 2026-12-19
 > | 样本层面 | 构成 |
 > |---|---|
 > | **核心剖析对象** | 哈蒂《可见的学习》系列二阶综合（2008 年 800 余项元分析、逾 5 万项原始研究、逾 8,000 万名学生、138 项因素；2012 年《教师的可见学习》扩展至 150 项；2015 年高等教育研究扩展至 195 项）。（pp. 105–106） |
-> | **多元教育目标[[Document\|文献]]** | 美国[[College and Career Readiness\|大学与职业准备]]五类框架（Mishkind, 2014）、21 世纪技能合作组织（Partnership for 21st Century Skills, 2007）提出的四项核心能力（Communication, Collaboration, Critical Thinking, and Creativity, 4C）框架、创新创业研究（Wagner, 2008, 2012; Aspen Institute, 2012）、不确定性创造应对（Beghetto, 2017）、成长型思维（Dweck, 2006）与社会情感胜任力（Wentzel, 1991）。（pp. 109–110） |
+> | **多元教育目标文献** | 美国[[College and Career Readiness\|大学与职业准备]]五类框架（Mishkind, 2014）、21 世纪技能合作组织（Partnership for 21st Century Skills, 2007）提出的四项核心能力（Communication, Collaboration, Critical Thinking, and Creativity, 4C）框架、创新创业研究（Wagner, 2008, 2012; Aspen Institute, 2012）、不确定性创造应对（Beghetto, 2017）、成长型思维（Dweck, 2006）与社会情感胜任力（Wentzel, 1991）。（pp. 109–110） |
 > | **经验案例与跨国数据** | 美国《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》（No Child Left Behind Act, NCLB）课时挤占与年度充分进步（Adequate Yearly Progress, AYP）问责、东亚系统及中国学校考分公开排名实践、TIMSS 与 PISA 跨国分数与态度数据、学前儿童探索实验及早期识字纵向追踪。（pp. 111, 116–120） |
 
 ---

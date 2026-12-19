@@ -11,7 +11,7 @@ aliases:
 summary: "个体或群体在特定情境中综合调动认知、情绪与环境资源生成新颖且适切成果的心理能力与综合表现，在教育与心理学中兼具预测变量与发展结果的双重属性；在科学学与创新政策视阈下，个体科学创造力呈现显著的早年黄金生命周期，易受学术评价增量偏好与共识评审的体制性抑制。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 145
+related_count: 149
 related_level: 14
 related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -87,6 +87,8 @@ related_concepts:
   - "[[Critical Pedagogy]]"
   - "[[Side Effects]]"
   - "[[Direct Instruction]]"
+  - "[[Examination-Oriented Education]]"
+  - "[[Noncognitive Skills]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Jigsaw]]"
   - "[[Cooperative Integrated Reading and Composition]]"
@@ -153,10 +155,11 @@ related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Zhao_2017_JEC]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Bouckaert_2023_OECD]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
-  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 related_theories:
   - "[[Virtue Epistemology]]"
   - "[[Creative Problem Solving]]"
@@ -170,6 +173,7 @@ related_facts:
   - "[[National Institutes of Health]]"
   - "[[Asch Conformity Experiment]]"
   - "[[Milgram Obedience Experiment]]"
+  - "[[SAT]]"
   - "[[Microsoft Academic Graph]]"
   - "[[OECD]]"
 confidence: high
@@ -455,7 +459,7 @@ updated: 2026-12-19
 > > 争论以高频测试与外显指令为主导的教学模式是有利于夯实认知基础，还是压制了学生的自主探索与创造力空间。
 > >
 > > - **可见学习与显性教学倡导者（Hattie, 2009）** 主张教师激活与显性指导能够最大化促进学业成就增长。
-> > - **[[Critical Pedagogy|批判教育学]]与教育[[Side Effects|副作用]]立场（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]; [[Argument_Zhao_2017_JEC|Zhao, 2017]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 74–77, 79]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4, pp. 101–103]]）** 指出以高频测试与外显指令为主导的[[Direct Instruction|直接教学]]模式具有技术官僚主义与生产主义色彩，实质上压缩了学生的自主探索空间并抑制创造潜能；跨研究综述（Peterson, 1979）、学前儿童玩具探索实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）与数学教学实验（Kapur, 2014）表明成人显性示范会收窄儿童提出假设与搜寻新异解法的范围，即便长期累积暴露的后果仍有待追踪检验；系统层面上，东亚应试教育亦通过挤占非认知技能培养时间（Brunello & Schlotter, 2010; Levin, 2012）、奖励顺从权威、功利动机取代内在热情，以及指令性、迅速终结讨论的课堂互动造成创造力“软杀伤”（Beghetto, 2013; Gajda et al., 2017），压制学生的创新表现。
+> > - **[[Critical Pedagogy|批判教育学]]与教育[[Side Effects|副作用]]立场（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]; [[Argument_Zhao_2017_JEC|Zhao, 2017]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 74–77, 79]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4, pp. 101–103]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5, pp. 111, 118–119]]）** 指出以高频测试与外显指令为主导的[[Direct Instruction|直接教学]]模式具有技术官僚主义与生产主义色彩，实质上压缩了学生的自主探索空间并抑制创造潜能；跨研究综述（Peterson, 1979）、学前儿童玩具探索实验（Bonawitz et al., 2011; Buchsbaum et al., 2011）与数学教学实验（Kapur, 2014）表明成人显性示范会收窄儿童提出假设与搜寻新异解法的范围，长期反复施用可能造成持续伤害（Zhao, 2014）；系统层面上，东亚[[Examination-Oriented Education|应试教育]]亦通过挤占[[Noncognitive Skills|非认知技能]]培养时间（Brunello & Schlotter, 2010; Levin, 2012）、奖励顺从权威、功利动机取代内在热情，以及指令性、迅速终结讨论的课堂互动造成创造力软杀伤（Beghetto, 2013; Gajda et al., 2017）。从教育结果生态关系看，顺从与学业表现对创造力构成捕食关系（Pretz & Kaufman, 2015 显示高中班级排名与创造自信显著负相关，Cotter et al., 2016 显示课外活动比 [[SAT]] 与班级排名更能预测大学申请者的创造性表达），且创造力与好奇心一旦因短期提分而丧失，远比学业知识更难恢复。
 
 ---
 
@@ -577,4 +581,4 @@ updated: 2026-12-19
 > - [[Argument_Naeem_2026_Episteme|Naeem (2026)]] — 界定创造力为[[Epistemic Virtues and Vices|理智美德]]，揭示过度依赖 AI 导致的[[Cognitive Deskilling|去技能化]]风险，提出[[Counterfactual|反事实]]设问与经验图式交织的支架路径。
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 系统批判当代学术体制量化考核与雇佣不稳定对科学创造力的结构性抑制，确立创造力作为支持性生态环境系统涌现属性的宏观理论框架。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 批判强[[Developmental State|发展型国家]]在[[Knowledge-Based Economy|知识经济]]转型中对创造力的技术化理解，揭示统一升学统考刚性对真正创造潜能与发散思维的制度性抑制。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 结合直接教学实验与东亚应试体系，说明收窄假设空间、挤占非认知时间、功利动机与迅速终结讨论的课堂互动如何抑制创造力（pp. 74–79, 101–103）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 结合直接教学实验、东亚应试与结果生态捕食关系，说明顺从与短期提分如何压制并难以逆转地损伤创造力（pp. 74–79, 101–103, 111–119）。

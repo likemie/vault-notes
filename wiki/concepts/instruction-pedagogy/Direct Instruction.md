@@ -7,9 +7,9 @@ aliases:
 summary: "由教师主动主导、以明确目标说明、分步示范、有指导练习、理解检查与即时反馈为核心的高结构化教学模式，在程序性知识与基础技能教学中成效显著，但在高阶思维培养中需与情境探究结合以避免教育副作用"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 117
-related_level: 11
-related_stars: "💎💎💎⭐⭐"
+related_count: 120
+related_level: 12
+related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - direct-instruction
@@ -56,6 +56,8 @@ related_concepts:
   - "[[Standardized Tests]]"
   - "[[Unproductive Success]]"
   - "[[Literature Review]]"
+  - "[[Rote Learning]]"
+  - "[[Student Control over Learning]]"
   - "[[Didaktik]]"
   - "[[Positivism]]"
   - "[[Paradigm]]"
@@ -134,6 +136,7 @@ related_arguments:
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
@@ -248,6 +251,9 @@ updated: 2026-12-19
 > [!claim] [[Yong Zhao|Zhao, Y.]]
 > **东亚应试课堂中的直接教学与创造力软杀伤** 东亚课堂在追逐测验高分时普遍采用更高比例的直接教学。此类高结构讲授虽在灌输规定知识与提高测验成绩方面效率突出，但受制于考点进度与应试目标，教师往往在学生提出新异想法时立即予以否决或跳过，缺乏延迟性的深度追问与探索性互动（Gajda et al., 2017）。贝盖托（Ronald Beghetto）将迅速丢弃学生新点子且不加探究的做法称为创造力的软杀伤（soft killing；Beghetto, 2013）。直接教学在考纲掌握上的高效与对发散创意的抑制在同一课堂互动结构中并行发生。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 102–103)]]
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
+> **长期重复施用的累积损耗与单维效应量裁决风险** 赵勇进一步区分单次施用与长期重复施用：单次直接教学干预不大可能对好奇心或创造力造成终身伤害，长期反复施用则会累积损害（Zhao, 2014）；且与[[Rote Learning|死记硬背]]相似，直接教学虽能带来短期测验提分，却容易消解学科本身的趣味，导致学习兴趣与投入度流失。以可见学习榜单对照直接教学与[[Student Control over Learning|学生学习控制权]]可见，单凭学业成绩效应量推广高分教学法存在显著的跨结果权衡风险。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 118, 120–121)]]
+
 > [!claim] [[Ewald Terhart|Terhart, E.]]
 > **[[Didaktik\|欧陆教学论]]视角对直接教学泛化倾向的批判** 批评英美[[Positivism\|实证主义]]将教学简化为单一的直接教学技术主义。教学不仅是行为技能的快速复制，更是学习者在文化与意义世界中的自主建构；若将直接教学视作万能良药，将抹杀课堂探究的复杂性与学生主体性。[[Argument_Terhart_2011_JCS\|(Terhart, 2011, pp. 433–435)]]
 
@@ -317,7 +323,7 @@ updated: 2026-12-19
 > > [!axis] 短期学业提分 vs 长期[[Creativity\|创造力]]与好奇心损失
 > > 探讨高结构化直接教学是否存在不可忽视的非认知隐性代价。
 > >
-> > - **实证反思（[[Argument_Zhao_2017_JEC\|Zhao, 2017]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, Ch. 3]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Ch. 4]]）** 揭示强效直接教学在基础技能高分的同时，往往伴随着冒险精神、不确定性耐受力与好奇心的系统性抑制；东亚应试课堂更因追求进度而迅速否决新想法，诱发创造力软杀伤（pp. 102–103）。
+> > - **实证反思（[[Argument_Zhao_2017_JEC\|Zhao, 2017]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, Ch. 3]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Ch. 4]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|Ch. 5]]）** 揭示强效直接教学在基础技能高分的同时，往往伴随着冒险精神、不确定性耐受力、学习兴趣与好奇心的系统性抑制；东亚应试课堂更因追求进度而迅速否决新想法，诱发创造力软杀伤，且单凭高学业效应量推广直接教学会忽视跨结果副作用（pp. 102–103, 118–121）。
 >
 > > [!axis] 绝对普遍优越论 vs 领域与时序协同论
 > > 争论直接教学是否全面优于[[Inquiry-Based Learning\|探究学习]]，抑或二者属于互补的教学时序要素。
@@ -408,7 +414,7 @@ updated: 2026-12-19
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] — 评估独立直接教学与[[Infusion Approach|学科融入模式]]在[[Critical Thinking|批判性思维]]培养中的相对效应，揭示显性混合模式的最优性。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 从教育副作用视角深度反思直接教学与 Hattie [[Effect Size|效应量]]崇拜背后的生态代价。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 借跟进计划区分有效性与效应并剖析抑制创造力与迁移的副作用（pp. 59–79），继而以东亚应试课堂阐明直接教学配合迅速终结讨论如何软杀新想法（pp. 102–103）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 借跟进计划、东亚课堂与可见学习榜单对照，剖析直接教学在提分之外压制创造力、消解兴趣的累积副作用（pp. 59–79, 102–103, 118–121）。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 对比英美[[Positivism|实证主义]]直接教学论与欧陆经典教学论（[[Didaktik]]）的[[Paradigm|范式]]差异。
 > - [[Argument_Park_2026_TSC|Park et al. (2026)]] — 多水平[[Meta-analysis|元分析]]证实显性直接教学在[[Creativity Training|创造力干预]]中的关键效能。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 比较[[Australian Curriculum|澳大利亚课程]]体系中显性教学与隐性期望对批判性思维的差异化影响。

@@ -10,10 +10,10 @@ title: "Argument_Zhao_2018_TeachersCollegePress_Ch04"
 argument_key: "Argument_Zhao_2018_TeachersCollegePress_Ch04"
 argument_display_title: "What Works May Hurt: Side Effects in Education · Ch04"
 argument_kind: "book-chapter"
-argument_related_count: 46
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
+argument_related_color: "#fecdd3"
 book_title: "What Works May Hurt: Side Effects in Education"
 publication_place: "New York"
 publisher: "Teachers College Press"
@@ -40,35 +40,47 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[Learning Gap]]"
   - "[[Self-Efficacy]]"
+  - "[[Needham Puzzle]]"
+  - "[[Noncognitive Skills]]"
   - "[[International Large-Scale Assessments]]"
-  - "[[Internationalism]]"
+  - "[[Reference Society]]"
   - "[[Problem Solving]]"
-  - "[[International Education]]"
   - "[[Academic Achievement]]"
+  - "[[Confucian Heritage Cultures]]"
+  - "[[Parental Involvement in Education]]"
   - "[[Homework]]"
+  - "[[Curriculum Alignment]]"
   - "[[College and Career Readiness]]"
+  - "[[Zero-Sum Competition]]"
+  - "[[Examination-Oriented Education]]"
   - "[[Student Well-being]]"
   - "[[Extracurricular Activities]]"
+  - "[[Teaching to the Test]]"
   - "[[Student Attitude]]"
   - "[[Attitude Towards Content Domains]]"
   - "[[Lifelong Learning]]"
+  - "[[Student Depression]]"
   - "[[Academic Anxiety]]"
   - "[[Sense of School Belonging]]"
+  - "[[Talent Suppression]]"
   - "[[Grit]]"
+  - "[[Problem Finding]]"
   - "[[Test Cheating]]"
   - "[[Normal School]]"
   - "[[Causality]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
-  - "[[Trend Study]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Longitudinal Study]]"
 related_instruments: []
 related_persons:
   - "[[Andreas Schleicher]]"
   - "[[Michael Gove]]"
+  - "[[Stevenson and Stigler]]"
   - "[[Marc Tucker]]"
+  - "[[Mark Bray]]"
+  - "[[Kai-Ming Cheng]]"
   - "[[Steve Jobs]]"
 related_facts:
   - "[[TIMSS]]"
@@ -78,8 +90,10 @@ related_facts:
   - "[[Singapore Ministry of Education]]"
   - "[[National Research Council]]"
   - "[[Common Core State Standards]]"
+  - "[[Council of Chief State School Officers]]"
   - "[[United States Department of Education]]"
   - "[[Sputnik Shock 1957]]"
+  - "[[Cram Schools]]"
   - "[[Gaokao]]"
   - "[[World Bank]]"
 related_arguments: []
@@ -91,7 +105,7 @@ updated: 2026-12-19
 ---
 
 > [!question]
-> 东亚教育体系凭借国际数学和科学[[Trend Study|趋势研究]]（[[TIMSS|Trends in International Mathematics and Science Study]], TIMSS）与[[PISA|国际学生评估项目]]（Program for International Student Assessment, PISA）连续二十余年的顶尖测验排名成为英美等西方国家争相效仿的对象，而东亚本土教育界却对西方的突然崇拜倍感震惊，并长期试图彻底改革同一体制、反向西方取经。究竟是哪些文化与制度要素驱动东亚教育在国际测验中取得卓越成效，同一套机制又在国家教育系统层面制造了哪些被西方仰慕者忽视的隐性[[Side Effects|副作用]]代价？（pp. 81–86, 103）
+> 东亚教育体系凭借国际数学和科学趋势研究（[[TIMSS|Trends in International Mathematics and Science Study]], TIMSS）与[[PISA|国际学生评估项目]]（Program for International Student Assessment, PISA）连续二十余年的顶尖测验排名成为英美等西方国家争相效仿的对象，而东亚本土教育界却对西方的突然崇拜倍感震惊，并长期试图彻底改革同一体制、反向西方取经。究竟是哪些文化与制度要素驱动东亚教育在国际测验中取得卓越成效，同一套机制又在国家教育系统层面制造了哪些被西方仰慕者忽视的隐性[[Side Effects|副作用]]代价？（pp. 81–86, 103）
 
 > [!claim] 核心主张
 > 东亚教育体系在少数核心学科测验中取得卓越表现的亚洲方案由尊教文化、家长重金投入、学生高强度学习、集中标准化课程、[[High-Stakes Testing|高利害测验]]以及源于儒家等级观与[[Civil Service Examination|科举]]遗产的[[Manufactured Scarcity|人为稀缺]]六项要素扣合而成。仰慕者所追寻的成功秘诀与批评者所指认的体制祸根同出一源：同一套以同质化与应试选拔为导向的制度组合，在推高测验分数的同时系统性诱发了学科自信与兴趣丧失、学生福祉受损、[[Talent Diversity|人才多样性]]萎缩以及[[Creativity|创造力]]受压四大系统副作用，互为同一枚硬币的两面，政策制定者与实践者必须严肃评估其收益是否足以抵消代价。（pp. 85–86, 92–103）
@@ -121,9 +135,9 @@ updated: 2026-12-19
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **跨国学业与福祉数据二次综合**<br>Secondary Synthesis of International Assessments | 汇总 1995–2015 年五轮 TIMSS、2000–2015 年六轮 PISA 测验排名，TIMSS 2003 国家层面成绩与自信及愉悦感相关（Loveless, 2006a），PISA 2012 数学焦虑、PISA 2015 科学[[Self-Efficacy\|自我效能]]与学生福祉报告（OECD, 2013, 2016, 2017），以及全球银行汇丰（Hongkong and Shanghai Banking Corporation, HSBC）家庭教育支出、补习与家长牺牲调查（HSBC, 2017）。 |
-> | **历史比较与制度机制分析**<br>Historical-Comparative & Institutional Analysis | 结合李约瑟（Joseph Needham）24 卷《中国科学技术史》（Needham, 1954）与林毅夫（Justin Yifu Lin）对古代中国科举制阻断工业革命的历史考证（J. Y. Lin, 2006），对照现代东亚集中课程、高利害关卡、同步教学与学生自我审查的同质化运作机制。 |
+> | **历史比较与制度机制分析**<br>Historical-Comparative & Institutional Analysis | 结合李约瑟（Joseph Needham）24 卷《中国科学技术史》（Needham, 1954）与林毅夫（Justin Yifu Lin）对[[Needham Puzzle\|李约瑟难题]]与古代中国科举制阻断工业革命的历史考证（J. Y. Lin, 2006），对照现代东亚集中课程、高利害关卡、同步教学与学生自我审查的同质化运作机制。 |
 > | **跨国政策话语与本土反思对照**<br>Cross-National Policy & Discourse Comparison | 梳理西方政要、国际组织负责人与政策顾问（[[Andreas Schleicher\|施莱歇尔]]、邓肯、奥巴马、[[Michael Gove\|戈夫]]、塔克）推崇东亚教育及落地英美政策借用的记录，对照东亚本土官方机构与学者（[[Singapore Ministry of Education\|新加坡教育部]]、韩国与香港学者、金正圭与金容沃）对低自信、低兴趣与创新乏力的批评。 |
-> | **身心健康与创造力研究整合**<br>Health & Creativity Evidence Integration | 汇总东亚青少年近视率与沪京浙学生自杀意念流行病学报告（Carey, 2015; 北京大学与浙江研究），并结合非认知技能职场研究（Brunello & Schlotter, 2010; Levin, 2012）与师生课堂互动研究（Beghetto & Kaufman, 2010; Beghetto, 2013; Gajda et al., 2017）解析创造力受压路径。 |
+> | **身心健康与创造力研究整合**<br>Health & Creativity Evidence Integration | 汇总东亚青少年近视率与沪京浙学生自杀意念流行病学报告（Carey, 2015; 北京大学与浙江研究），并结合[[Noncognitive Skills\|非认知技能]]职场研究（Brunello & Schlotter, 2010; Levin, 2012）与师生课堂互动研究（Beghetto & Kaufman, 2010; Beghetto, 2013; Gajda et al., 2017）解析创造力受压路径。 |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
@@ -153,32 +167,32 @@ updated: 2026-12-19
 > [!sub-claim] 1. 英美照搬东亚做法，东亚反而向西方取经
 
 > [!tension] 东西方看对方的眼光正好相反（pp. 81–83）
-> - **西方崇拜并照搬做法（蓝方）** OECD 教育与技能司司长、PISA 负责人[[Andreas Schleicher|安德烈亚斯·施莱歇尔]]（Andreas Schleicher）于 2016 年在美国有线电视新闻网（Cable News Network, CNN）发表评论《亚洲学校能教给世界其他地区什么》（Schleicher, 2016），劝美国人向 2015 年 PISA 逾 70 个体系中居首的中、新、韩、日学习。大量学者、政策顾问与记者涌向东亚，把东亚当作[[Reference Society|参照社会]]，在政策、课程、学校管理、教师与教学领域写出海量赞美文章与改革建议（Bieber & Martens, 2011; Darling-Hammond & Lieberman, 2012; Figazzolo, 2009; Jensen, 2012; Lamb & Fullarton, 2002; H.-D. Meyer & Benavot, 2013; [[National Research Council]], 1999; Nelson, 2002; OECD, 2011; Schleicher, 2013; Schmidt, 1999; Tucker, 2011, 2014；另见《新[[Internationalism|国际主义]]者》（*New Internationalist*）2017 年文章《致命吸引》（*Fatal attraction*，pp. 24–25））。
+> - **西方崇拜并照搬做法（蓝方）** OECD 教育与技能司司长、PISA 负责人[[Andreas Schleicher|安德烈亚斯·施莱歇尔]]（Andreas Schleicher）于 2016 年在美国有线电视新闻网（Cable News Network, CNN）发表评论《亚洲学校能教给世界其他地区什么》（Schleicher, 2016），劝美国人向 2015 年 PISA 逾 70 个体系中居首的中、新、韩、日学习。大量学者、政策顾问与记者涌向东亚，把东亚当作[[Reference Society|参照社会]]，在政策、课程、学校管理、教师与教学领域写出海量赞美文章与改革建议（Bieber & Martens, 2011; Darling-Hammond & Lieberman, 2012; Figazzolo, 2009; Jensen, 2012; Lamb & Fullarton, 2002; H.-D. Meyer & Benavot, 2013; [[National Research Council]], 1999; Nelson, 2002; OECD, 2011; Schleicher, 2013; Schmidt, 1999; Tucker, 2011, 2014；另见《新国际主义者》（*New Internationalist*）2017 年文章《致命吸引》（*Fatal attraction*，pp. 24–25））。
 > - **东亚感到意外并反向学习（红方）** 除 18 世纪前欧洲曾短暂迷恋中华文明外（Pak, 1974），整个近代东亚一直在主动或被迫向西方学习，当代东亚教育虽保留文化底色，其学校组织、授课方式与课程内容的核心特征均仿自西方。《大平等社会：儒学、中国与 21 世纪》合著者金正圭（Jung-kyu Kim）与金容沃（Young-oak Kim）直言：“真要相互学，也该反过来，东亚有很多地方要向美国学校学”（J. Kim & Kim, 2014）；《金融时报》记者伊莫金·韦斯特-奈茨（Imogen West-Knights）报道称，西方挑这时候迷上中国教育，让中国教育界大感意外（West-Knights, 2017），因为包括中国在内的整个东亚地区正忙着向西方取经、改造自己（Zhao, 2015a; Zhao & Wang, 2018）。
 
 > [!case] 英美引进东亚教育的四个做法（p. 82）
 > - **英国半数小学推行东亚数学教学法** 英国政府鉴于香港、新加坡与上海在国际测验中的突出表现，决定让全国约半数小学（约 **8,000 所**）采用三地的数学教学方法（Telegraph Reporters, 2016）。
 > - **英国直接引进中国数学教材** 英国进一步决定成套引进中国数学教科书投入本土课堂（Qin, 2017）。
 > - **美国学校引入新加坡数学** 美国多地学校直接采用新加坡数学教材与配套教学策略（Hu, 2010）。
-> - **美国国家课程标准的东亚对标** 美国《[[Common Core State Standards|共同核心州立标准]]》（Common Core State Standards, CCSS）关于国际对标的核心论证，在很大程度上以东亚教育体系的课程标准特征为蓝本（[[National Governors Association|National Governors Association Center for Best Practices]] & [[Council of Chief State School Officers]], 2010）。
+> - **美国国家课程标准的东亚对标** 美国《[[Common Core State Standards|共同核心州立标准]]》（Common Core State Standards, CCSS）关于国际对标的核心论证，在很大程度上以东亚教育体系的课程标准特征为蓝本（National Governors Association Center for Best Practices & [[Council of Chief State School Officers]], 2010）。
 
 > [!sub-claim] 2. 国际测验成绩确实领先，上海夺冠震动英美
 
 > [!row-contrast] 东亚成绩领先的三组跨国数据（pp. 83–84）
 > | 证据来源与周期 | 覆盖规模与测验对象 | 东亚核心表现记录 | 政策与舆论影响 |
 > |---|---|---|---|
-> | **《学习差距》**<br>[[Stevenson and Stigler|Stevenson and Stigler]] (1994) | 密歇根大学研究者比较中国、日本与美国学生 | 系统呈现中日学生在数学与阅读上的显著学业优势，并提炼美国学校应向中日借鉴的改革教训 | 构成西方系统收集东亚学业优势证据的首批极具影响力的代表作 |
-> | **TIMSS 1995–2015**<br>（五轮持续领跑） | 1995 年第三次国际数学和科学研习覆盖逾 40 个体系；2003 年更名为国际数学和科学[[Trend Study\|趋势研究]]，延续至 2007、2011、2015 年 | 1995 年新、韩、日、港包揽四、八年级数学前四；四年级科学韩日居前二，八年级科学新、日、韩居第一、三、四；2003 年起新、港、韩、日、台在数理两科持续位居全球顶尖（Mullis et al., 1997, 2008, 2012, 2016; National Center for Education Statistics, 1999） | 提供更具系统性与跨周期稳定性的国际数理成就证据 |
+> | **《学习差距》**<br>[[Stevenson and Stigler\|Stevenson and Stigler]] (1994) | 密歇根大学研究者比较中国、日本与美国学生 | 系统呈现中日学生在数学与阅读上的显著学业优势，并提炼美国学校应向中日借鉴的改革教训 | 构成西方系统收集东亚学业优势证据的首批极具影响力的代表作 |
+> | **TIMSS 1995–2015**<br>（五轮持续领跑） | 1995 年第三次国际数学和科学研习覆盖逾 40 个体系；2003 年更名为国际数学和科学趋势研究，延续至 2007、2011、2015 年 | 1995 年新、韩、日、港包揽四、八年级数学前四；四年级科学韩日居前二，八年级科学新、日、韩居第一、三、四；2003 年起新、港、韩、日、台在数理两科持续位居全球顶尖（Mullis et al., 1997, 2008, 2012, 2016; National Center for Education Statistics, 1999） | 提供更具系统性与跨周期稳定性的国际数理成就证据 |
 > | **PISA 2000–2015**<br>（六轮全面占优） | 巴黎 OECD 主持，每三年评估 15 岁学生数学、阅读、科学（偶含[[Problem Solving\|问题解决]]），2015 年达约 70 个国家和地区 | 2000、2003、2006、2009、2012、2015 六轮始终居首；2015 年数学前七全为东亚（新加坡、香港、澳门、台湾、日本、中国、韩国），科学前十占七席（新加坡、日本、台湾、澳门、越南、香港、中国）（OECD, 2011, 2014, 2016; PISA, 2003, 2007） | 正式奠定东亚世界最佳教育体系声望，并将中国大陆推入全球聚光灯中心 |
 
 > [!case] 上海夺冠后英美政界的强烈反应（pp. 84–85）
-> - **上海三科夺冠与京沪苏浙续居前列** 中国大陆于 2009 年首次参加大规模[[International Education|国际教育]]评估，以最发达城市上海作为代表参测，在数学、阅读与科学全部三个领域均超越全球所有体系，并在 2012 年再次包揽三科第一；2015 年参测范围扩展至北京、上海、江苏、浙江四省市后，虽未蝉联榜首，数理表现依然突出。
-> - **美国政界的卫星时刻焦虑** 《纽约时报》报道称中国学生的表现震惊了美国专家与政治领袖（Dillion, 2010）；[[United States Department of Education|美国教育部]]长阿恩·邓肯（Arne Duncan）称之为“绝对的警钟”，将其喻为总统巴拉克·奥巴马（Barack Obama）的又一个“卫星时刻”（[[Sputnik Shock 1957|Sputnik]] moment），触发[[PISA Shock in the United States|美国 PISA 震荡]]，意指中国在教育上击败美国恰如前苏联率先发射人造卫星进入太空。
+> - **上海三科夺冠与京沪苏浙续居前列** 中国大陆于 2009 年首次参加大规模国际教育评估，以最发达城市上海作为代表参测，在数学、阅读与科学全部三个领域均超越全球所有体系，并在 2012 年再次包揽三科第一；2015 年参测范围扩展至北京、上海、江苏、浙江四省市后，虽未蝉联榜首，数理表现依然突出。
+> - **美国政界的卫星时刻焦虑** 《纽约时报》报道称中国学生的表现震惊了美国专家与政治领袖（Dillion, 2010）；[[United States Department of Education|美国教育部]]长阿恩·邓肯（Arne Duncan）称之为“绝对的警钟”，将其喻为总统巴拉克·奥巴马（Barack Obama）的又一个“卫星时刻”（[[Sputnik Shock 1957|Sputnik]] moment），触发美国 PISA 震荡，意指中国在教育上击败美国恰如前苏联率先发射人造卫星进入太空。
 > - **英国广播公司与施莱歇尔的盛赞** 英国广播公司（British Broadcasting Corporation, BBC）记者肖恩·考夫兰（Sean Coughlan）发表《中国：世界上最聪明的国家？》（Coughlan, 2012），转述施莱歇尔对中国教育的极高评价：中国处境不利学生的测验表现足以令任何西方国家艳羡，整体而言“结果表明中国拥有一个正在超越众多西方国家的教育体系”。
 > - **英国教育大臣戈夫的长征宣言** 2010 年 12 月，英国教育大臣迈克尔·戈夫（Michael Gove）访问中国与新加坡后在《每日电讯报》发表热情洋溢的评论，回忆自己在北京一所学校获赠一本全由该校学生撰写并出版的研究论文集时的惊叹，断言“远东学校正在培养出处于完全更高水准的学生”，呼吁英国“像中国那样开展一场文化大革命”，并在文末宣告“像毛泽东主席一样，我们已经踏上了改革我国教育体制的长征”（Gove, 2010）。
 
 > [!boundary]- 测验方法与抽样争议的边界（p. 85）
-> 尽管部分批评者质疑 PISA 与 TIMSS 的测评方法信效度（Feniger & Lefstein, 2014; Kreiner & Christensen, 2014; Morrison, 2013; Stewart, 2013）或参测抽样代表性（Loveless, 2014），这些[[Critique of PISA|对 PISA 的批判]]所指出的技术问题尚不足以推翻东亚体系的优异[[Academic Achievement|学业表现]]：若将测验分数视为教育质量的衡量尺度，东亚教育确实出类拔萃。
+> 尽管部分批评者质疑 PISA 与 TIMSS 的测评方法信效度（Feniger & Lefstein, 2014; Kreiner & Christensen, 2014; Morrison, 2013; Stewart, 2013）或参测抽样代表性（Loveless, 2014），这些对 PISA 的批判所指出的技术问题尚不足以推翻东亚体系的优异[[Academic Achievement|学业表现]]：若将测验分数视为教育质量的衡量尺度，东亚教育确实出类拔萃。
 
 ---
 
@@ -220,7 +234,7 @@ updated: 2026-12-19
 > 相比前述五项常被讨论的要素，最关键却最少被提及的第六项要素才是让整套机器运转起来的源头：缺少它，家长不会如此重金投入，学生不会如此高强度苦学，集中课程与高利害测验体系也无从催生。这一要素源自数千年的儒家传统与[[Civil Service Examination|科举制度]]遗产，即理想机会的[[Manufactured Scarcity|人为稀缺]]及其分配机制（Cheng, 2011; Zhao, 2014）：
 > - **窄化的理想职业观引发剧烈竞争** 数千年来儒家传统将官职塑造成唯一集权力、物质财富与社会地位为一体的值得追求的工作，并确立考试为唯一进阶通道。即便当代高回报职业种类已大幅扩展，唯有少数职业值得追求的信念依然延续，当众人追逐同一批有限席位时，激烈竞争成为必然。
 > - **渗透性等级思维消解内在价值感** 虽然所有社会都呈金字塔结构，但儒家文化的等级观念更为无孔不入且具心理支配力：从权力收入到饭桌座次、时尚品牌、餐馆、旅游景点、工作乃至学校，凡做选择必问是否位居顶尖。长期的等级浸泡使人相信不存在具有内在价值的位置，自我价值唯有通过攀上更高一级来证明，优秀等同于胜过他人，由此陷入对更少顶层席位的[[Zero-Sum Competition|零和竞争]]。
-> - **科举贤能制塑造努力至上的唯一流动希望** 科举被视作透明、公平、客观的贤能制（[[Educational Meritocracy|meritocracy]]; Young, 1958），给所有人提供无论出身与天赋、只要足够刻苦通过考试便可获得权力与地位的希望，从而在东亚塑造出普遍的努力胜于能力信念（Cheng, 2011; Stevenson & Stigler, 1994）。当教育被视作“向上社会流动的唯一路径与个人未来的唯一希望”（Cheng, 2011, p. 24），东亚语境中的教育便实质等同于[[Examination-Oriented Education|应试教育]]准备，动员师生与家长彼此超越。
+> - **科举贤能制塑造努力至上的唯一流动希望** 科举被视作透明、公平、客观的贤能制（meritocracy; Young, 1958），给所有人提供无论出身与天赋、只要足够刻苦通过考试便可获得权力与地位的希望，从而在东亚塑造出普遍的努力胜于能力信念（Cheng, 2011; Stevenson & Stigler, 1994）。当教育被视作“向上社会流动的唯一路径与个人未来的唯一希望”（Cheng, 2011, p. 24），东亚语境中的教育便实质等同于[[Examination-Oriented Education|应试教育]]准备，动员师生与家长彼此超越。
 
 ---
 
@@ -270,7 +284,7 @@ updated: 2026-12-19
 
 > [!sub-claim] 1. 科举当年稳住了王朝，却挡住了中国开启科学革命
 
-> [!case] 林毅夫怎么解释中国没率先爆发工业革命（Needham, 1954; J. Y. Lin, 2006; Zhao, 2014；pp. 97–99）
+> [!case] 林毅夫怎么解释[[Needham Puzzle|李约瑟难题]]与中国没率先爆发工业革命（Needham, 1954; J. Y. Lin, 2006; Zhao, 2014；pp. 97–99）
 > - **工业革命前夕的全面领先** 剑桥大学汉学家李约瑟在其 24 卷巨著《中国科学技术史》（*Science and Civilisation in China*）中系统记录并证实，在工业革命前中国长期是全球最先进、最富裕且技术创新遥遥领先的国家（Needham, 1954）。[[World Bank|世界银行]]前副行长、北京大学经济学教授林毅夫指出，多数学者认为早在 14 世纪明朝初年，中国便已具备 18 世纪英国工业革命所需的全部主要要素，比英国早了整整 400 年，但工业革命却发生在英国，中国经济随即被西方迅速超越（J. Y. Lin, 2006, p. 5）。
 > - **排除经济政治假说并锁定科举制度** 在逐一系统检验人地比例与政治压抑等既有经济与政治假说后，林毅夫（J. Y. Lin, 2006, pp. 12–13）将真正的症结归因于[[Civil Service Examination|科举制度]]：这一曾助力中国成为强盛先进古代帝国的伟大发明，将富有好奇心的天才从学习数学与开展受控实验中分流至经典应试，使其无法积累现代科学革命所需的关键[[Human Capital Theory|人力资本]]，导致自然发现停留在零星经验观察层面而未能升级为建立在数学与受控实验之上的现代科学。
 > - **农业稳定需求与科学创新需求的根本冲突** 从副作用角度看，科举制度极其有效地达成了维护稳定的目标：它把人口培养得整齐顺从，满足了传统农业帝国需要不偏离、不挑战权威的臣民的需求；然而，科学发现与技术创新恰恰需要愿意偏离常规、挑战既有秩序的多元化人才。
@@ -281,7 +295,7 @@ updated: 2026-12-19
 > 人类生来各有所长，天赋加上后天经历，会让人长成各不相同的参差能力剖面（Gardner, 1983, 1993; Reiss, 2004, 2008; Ridley, 2003; Rose, 2016; Sternberg, 1988），而一心追求整齐划一的东亚教育体系正着力削弱这种[[Talent Diversity|人才多样性]]。
 
 > [!feature] 磨平个体特长的四个做法（pp. 99–100）
-> - **统编课标挡住了发现特长的机会** 强制统一的课程把学生限制在既定内容里；香港大学教育学教授（Cheng, 2011, p. 34）观察上海学生后说：“他们平时很少直接接触自然，也很少真正体验社会。”于是东亚普遍出现一个难题：很多学生根本不知道自己擅长什么、喜欢什么，到了填大学志愿时一头雾水；就算偶尔发现特长，死板的课程也没留出发展空间。
+> - **统编课标挡住了发现特长的机会** 强制统一的课程把学生限制在既定内容里；香港大学教育学教授[[Kai-Ming Cheng|程介明]]（Cheng, 2011, p. 34）观察上海学生后说：“他们平时很少直接接触自然，也很少真正体验社会。”于是东亚普遍出现一个难题：很多学生根本不知道自己擅长什么、喜欢什么，到了填大学志愿时一头雾水；就算偶尔发现特长，死板的课程也没留出发展空间。
 > - **高频考试只认应试本事** 塔克（Tucker, 2011）夸赞的各类关卡考试，逼着家长和老师严禁孩子碰考纲以外的东西；更关键的是，考试只认可擅长必考科和会答题的人，有别的才能或不爱读规定科目的孩子，往往遭遇[[Talent Suppression|人才压制]]或直接被刷掉（Zhao, 2009, 2014, 2015b）。
 > - **统一进度和大把作业压住了探索** 训练有素的老师按同一本教材、同一套顺序、同一个节奏教所有人，几乎顾不上个人兴趣和学习方式；为了提分，老师不但劝阻考试用不上的爱好，还用成堆作业和刷题把探索课外知识的时间挤干（Zhao, 2009）。
 > - **孩子为了顺心自己把爱好藏起来** 为了讨大人欢心或怕惹他们生气，在考试外有天赋和兴趣的孩子，往往只好把特长藏起、压下甚至彻底放弃；大人总安慰说“考上大学再玩爱好”，可对不少孩子来说，到那时兴趣早就冷了，机会也错过了。
@@ -300,7 +314,7 @@ updated: 2026-12-19
 > [!factors] 东亚课堂压制创造力的四个原因（pp. 101–103）
 > 1. **备考挤干了培养性格和软技能的时间** 创造力靠的不光是脑子，还包括自信、韧性、[[Grit|毅力]]、心态、性格、社交能力和动机等[[Noncognitive Skills|非认知技能]]（Zhao, 2012a），职场研究已证实它们至少和认知技能一样要紧（Brunello & Schlotter, 2010; Levin, 2012）。学生把所有时间都砸在备考上，几乎没空打磨这些特质。
 > 2. **奖励听话交标准答案，一遇开放难题就卡壳** 考试只奖赏照着考官心思、按标准套路交答案的人，实质上就是顺从权威。可创造力恰恰要求想出新解法、提出没人问过的新问题。所以东亚学生解有规则、有范例的常规题特别厉害，一旦碰到没有套路和公式的开放问题，就很容易束手无策：会照老路子解旧题，却很难另辟蹊径或完成[[Problem Finding|问题发现]]。
-> 3. **为了文凭硬学，把兴趣和热情熬没了** 这套体系以外在功利动机替代[[Intrinsic vs Extrinsic Motivation|内在动机]]，把求知变成了冲着文凭和好处的功利买卖，学生关心的是怎么向大人交差、拿到证书，真学到了什么反而成了次要的，这也难怪[[Test Cheating|考试作弊]]屡禁不止（Cheng, 2011; Zhao, 2014）。学生哪怕毫无兴趣，靠刷题也能把基础技能硬练出来；可要是没有兴趣和热情，绝对逼不出创造力。
+> 3. **为了文凭硬学，把兴趣和热情熬没了** 这套体系以外在功利动机替代内在动机，把求知变成了冲着文凭和好处的功利买卖，学生关心的是怎么向大人交差、拿到证书，真学到了什么反而成了次要的，这也难怪[[Test Cheating|考试作弊]]屡禁不止（Cheng, 2011; Zhao, 2014）。学生哪怕毫无兴趣，靠刷题也能把基础技能硬练出来；可要是没有兴趣和热情，绝对逼不出创造力。
 > 4. **快讲快过、打断新想法会软杀创造力** 教师行为研究证实，老师怎么教直接决定创造力是长起来还是憋回去（Beghetto & Kaufman, 2010; Gajda et al., 2017）：肯往深里追问、带着讨论的互动能滋养创意，命令式、急着收尾的互动则把创意憋死。学生一冒出新点子就被立刻否决、得不到追问，罗纳德·贝盖托（Ronald Beghetto）称之为创造力的“软杀伤”（soft killing；Beghetto, 2013）。为了抢分数，东亚课堂普遍采用[[Direct Instruction|直接教学]]，知识点灌得又快又准，可因为怕耽误考点进度，也把学生冒出的新想法顺手抹掉了。
 
 > [!conclusion] 考分和代价是一枚硬币的两面（p. 103）

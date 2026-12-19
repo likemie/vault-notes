@@ -6,7 +6,7 @@ aliases:
 summary: "对长期目标的持久热情与坚韧努力的非认知心理特质，在教育心理学中展现出对长期成就的预测力，在实证微观计量中被视作驱动高产与资助获取的典型不可观测混杂变量"
 type: concept
 domain: "educational-psychology"
-related_count: 22
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,10 +27,12 @@ related_concepts:
   - "[[Executive Function]]"
   - "[[Areas of Knowledge]]"
   - "[[Scientific Productivity]]"
+  - "[[Noncognitive Skills]]"
   - "[[Document]]"
   - "[[Credibility Revolution]]"
   - "[[Construct]]"
-related_theories: []
+related_theories:
+  - "[[Growth Mindset]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Random Assignment]]"
@@ -38,12 +40,14 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Angela Duckworth]]"
+  - "[[Yong Zhao]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
 related_facts:
   - "[[SAT]]"
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
 confidence: high
 status: draft
 created: 2026-10-22
@@ -98,10 +102,13 @@ updated: 2026-12-19
 ---
 
 > [!concept-proposition] 命题一｜坚毅作为非认知心理特征对长期高阶成就具备超越传统智力的预测效能
-> **非认知技能与长期成就预测** 探讨为何在认知水平相当的高智力群体中，对目标的坚韧努力构成了最终成就分化的核心动因。
+> **[[Noncognitive Skills|非认知技能]]与长期成就预测** 探讨为何在认知水平相当的高智力群体中，对目标的坚韧努力构成了最终成就分化的核心动因。
 
 > [!claim] Duckworth et al. (2007)
 > **双维度坚毅量表对精英群体胜出概率的预测** 达克沃思等针对西点军校学员夏季严苛集训与全美拼字大赛选手的大样本追踪表明，坚毅水平能够有效预测严酷淘汰中的生存概率，且其解释力超越了学术能力评估测试（[[SAT]]）分数与智商指标。在排除初始天赋差异后，对长期愿景的持续努力是驱动个体攀登专业顶峰的关键动因。（Duckworth et al., 2007）
+
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
+> **坚毅与学业成绩之间的单向偏利共生关系** [[Yong Zhao|赵勇]]（Yong Zhao）借生态学种间关系隐喻剖析多元教育结果间的交互，将坚毅与[[Growth Mindset|成长型思维]]同[[Academic Achievement|学业成就]]的关系界定为典型的偏利共生（赢—中性）：已有实证表明坚毅能够单向改善学业表现（Duckworth et al., 2007; Claro et al., 2016），但鲜有证据表明提升学业分数本身能够反向提高或降低学生的坚毅品质。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 112, 120)]]
 
 ---
 
@@ -146,6 +153,7 @@ updated: 2026-12-19
 > | [[Academic Achievement]] | 概念 | 坚毅在教育心理学中被视为预测长期学业成就的非认知品质。 |
 > | [[Self-control]] | 概念 | 侧重即时冲动抑制的邻近心理构念，时间跨度短于坚毅。 |
 > | [[Causality]] | 概念 | 不可观测的坚毅特质在观察性数据中构成典型的内生混杂挑战。 |
+> | [[Noncognitive Skills]] | 概念 | 坚毅属于与个体长期福祉密切相关的核心非认知个人特质之一（[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|Zhao, 2018, p. 120]]）。 |
 > | [[Regression Discontinuity Design]] | 方法 | 可在资助线附近平衡不可测坚毅特质、识别净因果效应的准实验方法。 |
 > | [[Angela Duckworth]] | 人物 | 界定坚毅双因子结构并开发坚毅量表的研究者。 |
 > | [[Dashun Wang]] | 人物 | 在科学学因果推断中以坚毅说明遗漏变量偏误的学者。 |
@@ -170,3 +178,4 @@ updated: 2026-12-19
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 阐发微观计量经济学因果推断框架，将坚毅作为未观测个体特质的典型案例，剖析其在资助有效性分析中的内生性混淆威胁（pp. 248–249）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 将坚毅与学业成绩归入生态隐喻下的单向偏利共生关系，说明坚毅可促学业而学业鲜能反向增进坚毅（pp. 112, 120）。

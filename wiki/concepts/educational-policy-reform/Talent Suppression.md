@@ -7,7 +7,7 @@ aliases:
 summary: "以提升少数规定学科学业成绩为目标的同质化教育干预，通过恒定时间挤占、消除个体变异与文凭机会筛选，压抑或扼杀学生在非学业领域潜在天赋与兴趣的严重副作用机制。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 12
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Talent Diversity]]"
   - "[[Interaction Effect]]"
   - "[[Aptitude-treatment Interactions]]"
+  - "[[Homework]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
@@ -35,6 +36,7 @@ related_facts:
   - "[[TIMSS]]"
 related_arguments:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 confidence: medium
 status: active
 created: 2026-12-19
@@ -65,7 +67,8 @@ updated: 2026-12-19
 > [!feature] 人才压制的四重运行机制
 > - **评估指标内置的同质化导向** [[Effect Size|效应量]]由组间均值差除以学生间标准差构成，若某项干预仅让部分学生大幅进步而拉大群体离散度，其效应量反而偏小；国际评估如[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）与国际数学和科学[[Trend Study|趋势研究]]（[[TIMSS|Trends in International Mathematics and Science Study]], TIMSS）同样以高均值加低变异界定高效体系，从而在统计设计层面激励消除个体差异。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 114–115)]]
 > - **恒定时间约束与顺从代价** 依据能力倾向—处理[[Interaction Effect|交互作用]]（Aptitude-Treatment Interaction, [[Aptitude-treatment Interactions|ATI]]）研究，不同学生对同一教学处理的反应存在差异，天赋、兴趣与动机各不相同。当干预要求全体学生掌握同一规定学科时，缺乏该科天赋或兴趣的学生被迫投入更多时间补齐短板；由于时间恒定，顺从者只能牺牲发展自身优势与兴趣的时间，不顺从者则被贴上学业失败标签。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 115–116)]]
-> - **窄化课程下的潜能发现盲区** 高效聚焦于少数核心学科的学校很少为课程范围之外的天赋提供探索空间，致使拥有非规定学科特长的学生从未有机会发掘自身擅长和热爱之物，只反复确认自己不擅长什么。
+> - **窄化课程下的潜能发现盲区** 高效聚焦于少数核心学科的学校很少为课程范围之外的天赋提供探索空间，致使拥有非规定学科特长的学生从未有机会发掘自身擅长和热爱之物，只反复确认自己不擅长什么。在东亚体系中，集中化标准课程限制学生接触自然与社会（[[Kai-Ming Cheng|Cheng, 2011, p. 34]]），高频关口考试阻止考纲外探索，统一进度与繁重[[Homework|作业]]挤占个人兴趣，形成结构性潜能盲区。
+> - **学生的自我审查（Self-Censorship）** 在强规训与高利害筛选氛围下，为讨好或避免激怒家长与教师，非规定学科有天赋或兴趣的学生往往主动隐藏、压抑乃至彻底放弃自身特长；尽管师长常许诺“考上大学后再发展兴趣”，但届时部分学生已丧失原有兴趣或错过培养时机。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, pp. 99–100)]]
 > - **文凭社会中的机会剥夺** 当学业成绩主导高等教育升学、深造机会与社会资源分配时，非学业领域的特长者因学业分数偏低而被挡在大学与后续培养通道之外，在重视文凭的社会中难以获得发展自身才能的资源。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, p. 116)]]
 
 ---
@@ -91,4 +94,4 @@ updated: 2026-12-19
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 从效应量同质化公式、恒定时间、ATI 与文凭筛选四重机制剖析人才压制，并指出其对个体与智能时代社会的双重损害（pp. 114–117）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 4–5)]] — 在东亚体系剖析集中课程、关口考试、统一进度与自我审查四重机制（Ch. 4, pp. 99–100），并从效应量同质化公式、恒定时间、ATI 与文凭筛选论证人才压制（Ch. 5, pp. 114–117）。

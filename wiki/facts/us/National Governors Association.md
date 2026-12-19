@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 16
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -25,7 +25,6 @@ tags:
   - governance
   - federalism
 related_concepts:
-  - "[[Philosophical Aesthetics]]"
   - "[[College and Career Readiness]]"
   - "[[Scaling Up]]"
   - "[[Paradigm]]"
@@ -42,15 +41,15 @@ related_facts:
   - "[[Council of Chief State School Officers]]"
   - "[[PISA]]"
   - "[[TIMSS]]"
-  - "[[Using Data Intervention]]"
   - "[[Race to the Top]]"
   - "[[National Assessment of Educational Progress]]"
 related_arguments:
   - "[[Argument_McDonnell_2013_AmJE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 ---
@@ -67,7 +66,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 组织发展历程
-> - **1908–1960年代 — 创设与州际协调奠基期** 最初作为州长协商自然资源、州际税收与交通设施的松散论坛；二战后随着联邦政府在社会福利与民权领域的介入，逐步制度化为捍卫州权、协商联邦拨款规则的常设游说代表。
+> - **1908–1960年代 — 创设与州际协调形成期** 最初作为州长协商自然资源、州际税收与交通设施的松散论坛；二战后随着联邦政府在社会福利与民权领域的介入，逐步制度化为捍卫州权、协商联邦拨款规则的常设游说代表。
 > - **1970年代–1990年代 — 教育卓越峰会与基于标准的改革兴起** 1989 年，时任总统乔治·H·W·布什（George H. W. Bush）与阿肯色州州长比尔·克林顿（Bill Clinton）联合全美州长在夏洛茨维尔召开具有里程碑意义的“国家教育峰会”，明确提出设立国家教育目标；1996 年第二次峰会促成了智库机构[[Achieve|阿奇夫]]（Achieve）的设立，奠定了跨州标准的体制雏形。
 > - **2000年代–至今 — 主导[[Common Core State Standards|共同核心标准]]运动与去政治化挑战** 面对《不让一个孩子掉队法》（[[No Child Left Behind Act 2001|NCLB]]）执行中的各州及格线虚假繁荣，NGA 联合[[Council of Chief State School Officers|州首席教育官理事会]]（Council of Chief State School Officers, CCSSO）发起[[Common Core State Standards|共同核心州立标准]]（Common Core State Standards, CCSS）动议；此后在面对基层政治极化反弹时，持续致力于平衡全国教育质量基准与地方行政自主权。
 
@@ -88,14 +87,14 @@ updated: 2026-12-08
 
 > [!finding-cards] 核心产品与业务矩阵
 > - **[[Common Core State Standards|共同核心州立标准]]（CCSS 共同版权方）** 与 [[Council of Chief State School Officers|CCSSO]] 联合拥有 CCSS 的知识产权与官方发布权，主导了英语语言艺术与数学标准的研制、发布与推广。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 1)]]
-> - **《迈向成功的基准》旗舰政策报告** 2008 年联合 CCSSO 与 [[Achieve]] 发布《迈向成功的基准：确保美国学生获得世界一流教育》（*Benchmarking for Success*），动员 [[PISA]] 与 [[TIMSS]] 等跨国数据为制定全[[Philosophical Aesthetics|美学]]术标准立论。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 10)]]
+> - **《迈向成功的基准》旗舰政策报告** 2008 年联合 CCSSO 与 [[Achieve]] 发布《迈向成功的基准：确保美国学生获得世界一流教育》（*Benchmarking for Success*），动员 [[PISA]] 与 [[TIMSS]] 等跨国数据为制定全美学术标准立论；其 2010 年 [[Common Core State Standards|CCSS]] 国际对标论证亦大量依据东亚教育体系的课程标准特征。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 10)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, p. 82)]]
 > - **全美州长教育峰会** 周期性召开由各州州长、大企业高管与高校领袖参与的最高规格政策会议，重塑跨期教育改革议程。
 > - **各州政策实施技术简报** 针对课程过渡、测试转换与教师培训发布大量实操性操作规程。
 
 > [!citation-card] 跨州标准的自愿联合定性
 > 共同标准的合理性在全美州长协会（NGA）、州首席教育官理事会（CCSSO）以及阿奇夫（Achieve）联合发布的报告中得以明确阐发。由当时担任亚利桑那州州长的纳波利塔诺、佐治亚州州长珀杜以及英特尔公司董事会主席克雷格·巴雷特共同主持的国际基准咨询小组，将国际对标的立论基础深植于关于 TIMSS 的跨国实证研究。
 >
-> *The case for common standards was crystallized in a report published by the National Governors Association (NGA), the Council of Chief State School Officers (CCSSO), and Achieve (NGA et al. 2008). Authored by an International Benchmarking Advisory Group, chaired by then-Governor Janet Napolitano (AZ), then-Governor Sonny Perdue (GA), and Craig R. Barrett, the chairman of the Intel Corporation board, the report drew heavily on research [[Using Data Intervention|Using Data]] from the Programme for International Student Assessment (PISA) and Trends in International Mathematics and Science Study (TIMSS).* [[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 10–11)]]
+> *The case for common standards was crystallized in a report published by the National Governors Association (NGA), the Council of Chief State School Officers (CCSSO), and Achieve (NGA et al. 2008). Authored by an International Benchmarking Advisory Group, chaired by then-Governor Janet Napolitano (AZ), then-Governor Sonny Perdue (GA), and Craig R. Barrett, the chairman of the Intel Corporation board, the report drew heavily on research using data from the Programme for International Student Assessment (PISA) and Trends in International Mathematics and Science Study (TIMSS).* [[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 10–11)]]
 
 ---
 
@@ -125,3 +124,4 @@ updated: 2026-12-08
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 系统剖析 NGA 在政策生命周期中动员研究证据打破[[Punctuated Equilibrium Theory|政策垄断]]的[[Process Tracing|过程追踪研究]]。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 指出 NGA 最佳实践中心与 CCSSO（2010）在《共同核心州立标准》国际对标论证中大量依据东亚课程标准特征（p. 82）。

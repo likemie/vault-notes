@@ -13,7 +13,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 32
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#fef3c7"
@@ -62,10 +62,11 @@ related_persons:
 related_arguments:
   - "[[Argument_Zhao_2020_JEC]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-12-15
+updated: 2026-12-19
 ---
 
 ---
@@ -100,7 +101,7 @@ updated: 2026-12-15
 > [!dev-timeline] 事件推进历程
 > - **2007–2010 — 危机动员与高层政治共振**
 >   - 2007 年国会通过《[[America COMPETES Act|美国竞争法案]]》，PISA 数据首次作为国家竞争力危机的立法背书工具。
->   - 2010-12 [[OECD|经合组织]]公布 [[PISA]] 2009 结果；《纽约时报》等主流媒体密集刊发《上海学校在国际测评中震动美国》头条报道。
+>   - 2010-12 [[OECD|经合组织]]公布 [[PISA]] 2009 结果；《纽约时报》等主流媒体密集刊发《上海学校在国际测评中震动美国》头条报道（Dillion, 2010，引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao, 2018, Ch. 4, p. 84]]）。
 >   - 奥巴马总统发表国情演讲，将[[International Education|国际教育]]竞争列为维持美国二十一世纪领先地位的最高优先级国家任务。
 > - **2011–2014 — [[Policy Window|政策窗口]]打开与跨州标准闪电采纳**
 >   - 联邦教育部将采纳面向[[College and Career Readiness|大学与职业就绪]]的国际基准标准确立为获取 [[Race to the Top|RTTT]] 拨款的刚性前置条件。
@@ -146,3 +147,4 @@ updated: 2026-12-15
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 深度解构美国政治领袖如何将上海在 [[PISA]] 中的高分曲解为威权模式的胜利，并在本土策略性制造危机以推销违背教育本质的标准化规训。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 揭示美国作为超级大国如何凭借地缘资本缓冲超国家规制，将 PISA 数据作为第四象限局部政策背书工具推行《美国竞争法案》与国家标准的深层机制。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 援引《纽约时报》（Dillion, 2010）与阿恩·邓肯“新卫星时刻”表述，说明上海 PISA 表现如何强化西方对东亚教育体系的效仿热潮（p. 84）。
