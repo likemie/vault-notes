@@ -164,6 +164,7 @@ updated: 2026-12-19
 > - **2010年代至今 — 全系统改进实证综合应用** Barrenechea 等学者在系统改进综述中将其提炼为解释加州长滩、南非豪登等系统成功跨周期提质的关键宏微观治理机制。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 492, 495)]]
 > - **2013 — 双重对齐悖论与微观教学约束实证** 霍根等（[[Argument_Hogan_2013_ROE|Hogan et al., 2013]]）发表新加坡课堂大规模多[[Variable|变量]]建模，实证提出高利害统考驱动的“双重对齐”现象：微观教学与考卷题集的超强对齐构成了高绩效基石，但同时切断了以探究为导向的渐进式大纲改革的落实空间。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 58–60)]]
 > - **2016 — 东亚高绩效系统的集中化对齐模式** [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] 揭示新加坡通过国家课程大纲、[[Curriculum Development Institute of Singapore|课程发展署]]（CDIS）教材、国家统一考试与国立教育学院（[[National Institute of Education|NIE]]）师资培训四位一体的高度对齐，构建起高绩效系统的制度基石。
+> - **2018 — 东亚严密对齐的副作用反思** [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] 引述[[Marc Tucker|马克·塔克]]《超越上海》中对“标准 → 课程 → 教材教辅 → 考试 → 职前师训”四重对齐的总结（Tucker, 2011, p. 175），指出这种集中强制的严密对齐在保障高分的同时，压缩了学生探索考纲外兴趣与特长的空间（pp. 88–89, 99）。
 
 ---
 
@@ -199,3 +200,4 @@ updated: 2026-12-19
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 对 43 篇全系统改进实证[[Document|文献]]的质性综合将课程对齐确定为连接宏观治理与微观教学的核心机制。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 系统剖析新加坡国家大纲、统编教材（CDIS）、国家统考与统一师训（NIE）之间严密的课程对齐机制，揭示其作为东亚高绩效系统制度基石的运转逻辑。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 通过对新加坡中学课堂的大规模[[Causal Modeling|结构方程建模]]，揭示统考与微观直接教学超强对齐所带来的双重效应：保障了扎实的基础学科掌握，但对探究式课程改革形成了强有力的制度约束。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 援引塔克（Tucker, 2011, p. 175）的东亚四重对齐描述，剖析强制对齐机制如何限制学生接触并发展非考试领域特长（pp. 88–89, 99）。

@@ -84,6 +84,9 @@ updated: 2026-12-19
 > [!concept-proposition] 命题一｜排他性追求标准化认知测验高分会系统性损伤学生的非认知特质
 > **认知应试与非认知发展的代价关系** 探讨当学校教育把资源与评价重心过度集中于认知学业分数时，具体教学与管理实践如何侵蚀自信、学习兴趣与投入度。
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]]
+> **应试时间挤占削弱创造力所需的非认知根基** 创造力高度依赖自信、韧性、[[Grit|坚毅]]、心态、性格、社交与动机等非认知特质（Zhao, 2012a），职场研究证实它们至少与认知技能同等重要（Brunello & Schlotter, 2010; Levin, 2012）。东亚教育体系迫使学生将几乎全部时间投入备考，几乎没有留出涵养这些品质的空间；跨国评估亦显示高分体系在自信、兴趣、生活满意度与创业意愿上普遍偏低。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, pp. 95, 101–102)]]
+
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
 > **高利害认知排位与机械教学对非认知素养的损耗** [[Yong Zhao|赵勇]]（Yong Zhao）援引既有实证研究（Duckworth & Yeager, 2015; Brunello & Schlotter, 2010; Levin, 2012）指出，非认知特质与个体经济、心理及生理福祉高度相关，这也是单纯的测验分数无法可靠预测个人与国家未来成功的原因（Baker, 2007; Goleman, 1995; Tienken, 2008; Zhao, 2016a）。由于非认知品质深受学校体验与价值导向塑造，在标准化测验压力下排他性追求认知技能会对其造成直接损害：例如中国许多学校按考分公开排名的做法虽能刺激刷分动机，却令除少数顶尖学生外的绝大多数学生自信受损；同样，[[Rote Learning|死记硬背]]与[[Direct Instruction|直接教学]]即便带来短期测验提分，也会因削弱学科本身的[[The Interesting|趣味性]]而导致学习兴趣与投入度流失。此外，从结果间的生态关系看，坚毅与成长型思维虽能单向促进学业成绩（Claro et al., 2016; Duckworth et al., 2007），学业成绩提升本身却缺少反向增进这类特质的证据。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 112, 119–120)]]
 
@@ -103,4 +106,4 @@ updated: 2026-12-19
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 界定非认知结果的构成与终身预测价值，并分析公开排名、死记硬背与直接教学对自信和学习兴趣的副作用（pp. 112, 119–120）。
+> - [[Argument_Zhao_2018_TeachersCollegePress|Zhao (2018)]] — 指出应试备考挤占创造力所需的非认知特质培养（[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4, pp. 101–102]]），并分析公开排名、死记硬背与直接教学对自信和兴趣的副作用（[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5, pp. 112, 119–120]]）。

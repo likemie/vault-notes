@@ -2828,6 +2828,8 @@
     "Bent, 1969": "Bent, 1969",
     "Bentivoglio et al. (2006)": "Bentivoglio et al., 2006",
     "Bentivoglio et al., 2006": "Bentivoglio et al., 2006",
+    "Bentler & Bonett (1980)": "Bentler & Bonett, 1980",
+    "Bentler & Bonett, 1980": "Bentler & Bonett, 1980",
     "Bentley (2013)": "Bentley, 2013",
     "Bentley, 2013": "Bentley, 2013",
     "Benton (1968)": "Benton, 1968",
@@ -55707,6 +55709,21 @@
       ],
       "title": ""
     },
+    "Bentler & Bonett, 1980": {
+      "aliases": [
+        "Bentler & Bonett, 1980",
+        "Bentler & Bonett (1980)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bentler & Bonett, 1980"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/quantitative/Confirmatory Factor Analysis.md"
+      ],
+      "title": ""
+    },
     "Bentley, 2013": {
       "aliases": [
         "Bentley, 2013",
@@ -77228,6 +77245,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/methods/quantitative/Confirmatory Factor Analysis.md",
         "wiki/methods/quantitative/Measurement Invariance.md"
       ],
       "title": ""
@@ -130666,6 +130684,7 @@
         "wiki/concepts/competency-and-assessment/Within-School Variance.md",
         "wiki/concepts/instruction-pedagogy/Effective Teaching.md",
         "wiki/concepts/instruction-pedagogy/Peer-Supported Learning.md",
+        "wiki/concepts/instruction-pedagogy/Visible Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Learning Styles.md",
         "wiki/concepts/teacher-education/Teacher Knowledge Base.md",
         "wiki/persons/china/Alan C. K. Cheung.md",
@@ -138417,6 +138436,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/methods/quantitative/Confirmatory Factor Analysis.md",
         "wiki/methods/quantitative/Model Fit Indices in SEM and CFA.md"
       ],
       "title": ""

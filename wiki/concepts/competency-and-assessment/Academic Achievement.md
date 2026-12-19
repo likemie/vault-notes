@@ -404,6 +404,9 @@ updated: 2026-12-19
 > [!claim] [[Yong Zhao|Zhao, Y.]]
 > **有限科目高分与教育质量整体尺度的界限** 若仅以国际测验分数衡量教育质量，东亚体系在数学、科学与阅读等少数核心科目上确实表现突出（即使既有研究质疑 PISA 与 TIMSS 的信效度与抽样，亦不足以推翻该高分事实）。然而，当学生、家长与学校将全部时间投入少数必考科目与标准答案操练，同时排斥非考内容、课外阅读与体育社交时，同一套推高学业分数的体制也会同步削弱学科自信、学习兴趣、身心福祉、人才多样性与创造力。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 85, 92–103)]]
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
+> **学业成绩的三重结构属性与跨结果副作用** [[Yong Zhao|赵勇]]（Yong Zhao）借生态学竞争与捕食关系剖析学业成绩与多元育人目标之间的冲突，指出以课程标准掌握度界定的学业成绩内含三重属性：第一，同质化取向，衡量有效性的[[Effect Size|效应量]]公式（均值差除以标准差）与国际测评均奖励高均值与低变异，在恒定时间、[[Aptitude-treatment Interactions|能力倾向—处理交互作用]]与文凭筛选下诱发[[Talent Suppression|人才压制]]与[[Talent Diversity|人才多样性]]流失；第二，短期化取向，周测、期末考与年度问责主导决策，却损害比知识更难恢复的长期好奇心、创造力、学科兴趣、社会情感适应与深层理解；第三，认知化取向，高利害应试、公开排名与[[Rote Learning|死记硬背]]排斥并侵蚀决定个体终身福祉的[[Noncognitive Skills|非认知技能]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 114–121)]]
+
 ---
 
 > [!concept-proposition] 命题八｜结构化分层[[Evidence-Based Teaching|循证教学]]与针对性密集辅导能够系统性缩小薄弱学校的学业成就差距
@@ -489,7 +492,7 @@ updated: 2026-12-19
 > - **自编测验紧密性虚高与[[Trim and Fill Method|剪补法]]校正反思** 生成式 AI [[Intervention Research|干预研究]]中普遍存在使用[[Developer-Made Measures|研究者自编测验]]的倾向，其效应量显著高于标准化量表。更为重要的是，经剪补法校正[[Publication Bias|发表偏倚]]后，学业成绩效应大幅缩水，这有力证明脱离标准化效标的自编测验极易把即时工具助答效果误读为学生的真实学术能力内化。[[Argument_Chen_Cheung_2025_ERR|(Chen & Cheung, 2025, pp. 12, 14)]]
 > - **大规模因果试验中首要测量指标的敏感度陷阱与非学业素养拓展** 在大规模教育因果干预评估中，单纯追求客观标准测验可能落入测量敏感度陷阱：部分商业化学科测验因题型区分度缺陷引发[[Floor and Ceiling Effects|地板效应]]或天花板效应，遮蔽了干预在学业上的真实微观进展。与此同时，将学业成就作为唯一首要产出指标易导致评价窄化，忽视了[[Self-control|自我控制]]、情绪调节与[[Social-Emotional Learning|社会情感学习]]等对长期学业成功至关重要但测度难度更高的非学业素养。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021)]]
 > - **均质综合制的形式平等修辞与学业成就平庸化陷阱** 政策制定者常宣称推迟普职分流、统一步调的义务教育大纲能够保障教育公平与全员学业达标；然而比较教育实证反思表明，忽视禀赋差异的机械均质化极易诱发均值下移与两极恶化：既无法阻止大量学生陷入学业失败与学业抗拒，又以牺牲卓越生培养为代价，导致学业成就分布整体滑向系统性平庸。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 330–332)]]
-> - **测度可量化偏倚与非认知育人维度的系统性排除** 循证综合为了追求大样本统整，倾向于将学业成就操作化为便于量化测验的技术指标。然而，这种窄化以牺牲道德判断、公民参与、人际合作以及发散[[Creativity|创造力]]等关键育人目标为代价。片面追逐纸笔测验分数的提升容易诱发高强度的机械应试刷题，对学生的探索热情与长远创造潜质产生附带损害。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 95–96, 149)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 85, 92–103)]]
+> - **测度可量化偏倚与非认知育人维度的系统性排除** 循证综合为了追求大样本统整，倾向于将学业成就操作化为便于量化测验的技术指标。然而，这种窄化以牺牲道德判断、公民参与、人际合作以及发散[[Creativity|创造力]]等关键育人目标为代价。片面追逐纸笔测验分数的提升容易诱发高强度的机械应试刷题，对学生的探索热情与长远创造潜质产生附带损害，且效应量公式内置的同质化标准会在恒定时间与文凭筛选下诱发人才压制并侵蚀非认知品质。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 95–96, 149)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 85, 92–103)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 114–120)]]
 > - **学科产出测度对四维能力目标的覆盖盲区** [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] 指出，以[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》（Hattie, 2013, p. 36）为代表的二阶汇总将研究重心置于认知学业成果（Leistungs-Outcomes），虽能显性捕捉[[Cooperative Learning|合作学习]]培养的学科能力，却只能顺带触及社会能力、沟通能力与方法能力三维，因而在仅看学业成绩统计时容易低估合作学习的整体育人效力（pp. 78–79, 81–82）。
 > - **认知学习进步偏倚对情感、社会与民主学习的排挤** [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 121–124]]）指出，面对[[Quantitative Research|定量研究]]者对数字的固着，《[[Visible Learning|可见的学习]]》绝大多数底层研究只测查了认知层面的学习进步（kognitive Lernfortschritte），致使情感学习、社会性学习与民主学习等核心育人议题遭到边缘化；迈耶同时结合[[Class Size|班级规模]]与[[Multi-Grade Classes|复式班级]]案例阐明，抽离课堂情境的学业成效均值仅反映既成实态（Ist-Stand），无从据此推导未获激活的教学潜能。
 > - **[[Dependent Variable|因变量]]操作化断裂与循环自指牢笼** 罗默（[[Argument_Rømer_2018_EPT|Rømer, 2018]]）揭示宏观元分析综合中核心因[[Variable|变量]]学业成就的双重效度危机：其一，理论上的高阶建构性认知与实证测量的表层纸笔测验严重断裂，使学业成就退化为狭隘标准化测验的代名词；其二，元分析将大量本身属于学业成就构成要素的变量混同为[[Independent Variable|自变量]]，导致因变量与自变量形成循环互证，在经验上构筑起脱离具身学校实践的[[Research Cage|封闭研究牢笼]]。[[Argument_Rømer_2018_EPT|(Rømer, 2018, pp. 5–6)]]
@@ -605,6 +608,8 @@ updated: 2026-12-19
 > | [[Task Structure]] | 概念 | 良构与劣构任务结构调节认识论信念对微观学业表现的制约机制。 |
 > | [[Visible Learning]] | 概念 | 围绕学业成就效应量构建的宏观证据库，引发测量窄化与因果链争议。 |
 > | [[Cooperative Learning]] | 概念 | 兼顾学科、社会、沟通与方法四维能力的教学结构，单维学业成绩测度易低估其整体育人效力（[[Argument_Kremers_2014_CooperativeLearning\|Kremers, 2014, pp. 78–82]]）。 |
+> | [[Talent Suppression]] | 概念 | 追求高均值、低变异的同质化学业干预在恒定时间与文凭筛选下压抑非规定学科潜能的典型副作用（[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|Zhao, 2018, pp. 114–117]]）。 |
+> | [[Noncognitive Skills]] | 概念 | 与终身福祉强相关的个人与社会情感特质集合，排他性追求认知测验分数易对其造成侵蚀（[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|Zhao, 2018, pp. 119–120]]）。 |
 > | [[PISA]] | 事实 | 衡量国家宏观学业成就的国际大规模评估项目，常被政治化转译为危机修辞。 |
 > | [[National Pupil Database]] | 事实 | 英格兰官方学业档案数据库，为因果干预评估提供低损耗客观基准。 |
 > | [[John Hattie]] | 人物 | 提出学业成就方差分解模型与可见学习二阶综合体系的学者。 |
@@ -651,4 +656,4 @@ updated: 2026-12-19
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出教育学已积累逾 1,500 项聚焦学业成就的一级元分析，但结果指标过于单一，尚待整合动机、情绪、健康与[[Student Engagement|学习投入]]等多元结果（pp. 45–46, 50）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 整合 228 项元分析（301 项效应汇总、18,956 项研究）评估各类学习策略对学业成就的总体影响（$d = 0.53$），并确立先备学业成就（$d = 0.77$）与分阶段策略适配对后续成就的决定作用。
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 对比中美教育技术项目对 K–12 数学学业成就的元分析效应（$+0.13$ vs. $+0.39$），揭示中国大陆地方统考在常模参照与测验等值上的局限对效应估计的影响。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 肯定东亚在少数核心科目测验上的领先成绩，但警示若将测验分数视作教育质量整体尺度，容易忽略同一机制诱发的自信兴趣、福祉、多样性与创造力代价（pp. 85, 92–103）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 剖析东亚高分体制与单维追逐学业成绩的同质化、短期化、认知化三重属性，揭示其诱发的人才压制与非认知副作用（pp. 85–121）。

@@ -305,7 +305,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 > [!tip] 知识网络与子条目维护分流指引
@@ -537,6 +537,7 @@ updated: 2026-12-18
 > - **[[Cargo Cult Science|货物崇拜科学]]与政治经济学** 约翰逊与詹森系统解构其方法论不透明、简单算术平均与政商旋转门机制。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023)]]
 > - **文化政治、性别与[[Ableism|能力主义]]批判** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）指出其视觉隐喻结盟新自由主义全景监控、男性化凝视与强制健全主义，通过多平台资本主义将教师智慧商品化后回售，并在[[Ontology|本体论]]与认识论上抹除视障师生与[[Ethics of Care|关怀伦理]]。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 32–42)]]
 > - **数据与文化局限** 原始元分析主要基于英语国家历史文献，直接跨语境迁移到非英语国家或不同社会文化体制中存在显著适应性障碍。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 232)]]
+> - **单维学业结果限定与跨结果副作用盲区** [[Yong Zhao|赵勇]]（Yong Zhao）指出，即便暂且搁置统计与方法论争议，决策者与实践者普遍忽略了哈蒂在开篇写明的“仅聚焦学生学业成绩”附带条款（Hattie, 2008, p. 6）；借生态学竞争与捕食关系审视，单凭学业效应量推广高分干预（如直接教学 $d = 0.60$ 压制创造力与好奇心）或弃用低分实践（如[[Student Control over Learning|学生学习控制权]] $d = 0.01$ 有助长期自主与自信），均隐藏着严峻的跨结果[[Side Effects|副作用]]风险。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 105–108, 121)]]
 
 > [!warning|limits] 适用局限
 > 元分析所汇总的[[Standardized Tests|标准化测验]]多偏向于测量表层知识与常规技能，对深层[[Critical Thinking|批判性思维]]、概念建构与非认知福祉的测量覆盖度存在天然局限；同时全库 27% 存在组间、组内与[[Correlational Research|相关设计]]的违规混并，加权缺失进一步放大了极端偏倚。[[Argument_Qvortrup_2015_Paideia|(Qvortrup, 2015, p. 29)]]; [[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025, p. 16)]]
@@ -653,4 +654,5 @@ updated: 2026-12-18
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 考察可见的学习作为英美实证传统与德国[[Scientific Method|经验科学]]转型交汇产物的建构逻辑、三层证据评价、双循环转化机制及概率性[[Theory of Knowledge|知识论]]辩护。
 > - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 梳理认知教育公司（Cognition Education）在新西兰商业化推广可见的学习升级版（Visible Learning Plus），并于2018年随国际化进程将该产品线出售给科文出版社（Corwin）的商业运作路径。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 综合四源二阶元分析（328 项元分析、逾 1.89 万项研究），将可见的学习从静态因素排名推进至涵盖技能、意愿、热情与三阶段六层次的动态学习策略模型。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 揭示政策界遗漏可见学习仅限学业成绩的限定声明，借生态隐喻剖析单维效应量榜单引发的[[Talent Suppression|人才压制]]与跨结果副作用（pp. 105–121）。
 
