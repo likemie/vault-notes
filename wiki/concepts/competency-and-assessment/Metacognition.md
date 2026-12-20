@@ -142,7 +142,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-07-01
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 > [!def] Metacognition
@@ -330,7 +330,7 @@ updated: 2026-12-17
 >
 > | rate | ma | k | n | m | d | du | rob |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | ★★★★ 显著加速 | 22 | 839 | 124,768 | 1,952 | 0.59 | 0.68 | ●●●●● |
+> | ★★★☆ 加速 | 22 | 839 | 124,768 | 1,952 | 0.59 | 0.68 | ●●●●● |
 >
 > > [!metax-ma]- 22 项
 > > | ref | var | k | n | m | d | e |

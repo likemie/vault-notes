@@ -26,7 +26,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-20
 ---
 
 > [!def] Audiovisual Instruction
@@ -61,7 +61,7 @@ updated: 2026-12-07
 >
 > | rate | ma | k | n | m | d | du | rob |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | ★★★☆ 加速 | 9 | 487 | 5,135 | 359 | 0.29 | 0.41 | ●●●○○ |
+> | ★★☆☆ 正向影响 | 9 | 487 | 5,135 | 359 | 0.29 | 0.41 | ●●●○○ |
 >
 > > [!metax-ma]- 9 项
 > > | ref | var | k | n | m | d | e |

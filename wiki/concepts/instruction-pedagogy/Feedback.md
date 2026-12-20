@@ -135,7 +135,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 > [!def] Feedback
@@ -267,7 +267,7 @@ updated: 2026-12-18
 >
 > | rate | ma | k | n | m | d | du | rob |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | ★★★★ 显著加速 | 10 | 1,116 | 14,049 | 3,433 | 0.50 | 0.61 | ●●●●● |
+> | ★★★☆ 加速 | 10 | 1,116 | 14,049 | 3,433 | 0.50 | 0.61 | ●●●●● |
 >
 > > [!metax-ma]- 10 项
 > > | ref | var | k | n | m | d | e |

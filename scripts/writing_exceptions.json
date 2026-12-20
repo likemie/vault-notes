@@ -192,6 +192,28 @@
   "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md": [
     "0c4cc8997cf779ff"
   ],
+  "wiki/arguments/journal-articles/Education and Economy/Argument_Zong_Fan_Wang_2026_EduEcon.md": [
+    "1b878e411b47a2d4",
+    "fbdb7c68a9affd5c",
+    "69b360d4043e69ac",
+    "ff7836bc71fb9dd7",
+    "5651be1979f23b63",
+    "91c5687d5f46a176",
+    "9b11e51a87687987",
+    "5f56e03d2fd79be4",
+    "2a45a35272942303",
+    "c3f5d613cc2e3572",
+    "e200a13d07bdf4c5",
+    "6fa6958d217b364c",
+    "9e93b0690f21899b",
+    "7dba82702e594e7d",
+    "1cd66c4773c28871",
+    "ad41e1ba2a35b024",
+    "e0146152d757f5d6",
+    "55f418ecbaf8aeec",
+    "25adf31b2e256283",
+    "de9fe71eefa5fb3c"
+  ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md": [
     "876813a7896201ff"
   ],
@@ -242,6 +264,17 @@
     "16ff8822e57ec1c5",
     "503121e81a30fa8a",
     "db139a2a72636e35"
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md": [
+    "e78d4b8b58f68f6d",
+    "7fb4a3dd2de1bede",
+    "7b2842d2767d741e",
+    "59c760792d64f7b4",
+    "1b3a2c5be325389a",
+    "91ae7f53b4ef1827",
+    "21b62f065caf0431",
+    "fc625cd7191fa7ed",
+    "ceb2444e2996bb8a"
   ],
   "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md": [
     "4eb5a07b5ff2af1b",
@@ -535,6 +568,9 @@
   "wiki/concepts/comparative-education/Severability of Politics and Pedagogy.md": [
     "beab3bdcbd3e44e5"
   ],
+  "wiki/concepts/competency-and-assessment/Self-Directed Learning.md": [
+    "eaa0be3842dc1228"
+  ],
   "wiki/concepts/curriculum/Advanced Placement Program.md": [
     "e14b335bdf153ffd"
   ],
@@ -745,6 +781,9 @@
   "wiki/concepts/political-economy-geopolitics/New Geopolitics.md": [
     "5daff250c13396e0"
   ],
+  "wiki/concepts/political-economy-geopolitics/New Quality Productive Forces.md": [
+    "9ffaf70d7acfa9f6"
+  ],
   "wiki/concepts/political-economy-geopolitics/Total Factor Productivity.md": [
     "08a40b5df6260298"
   ],
@@ -783,6 +822,13 @@
   ],
   "wiki/facts/china/Double First-Class Initiative.md": [
     "1014c8dd216e91c1"
+  ],
+  "wiki/facts/china/Title System Reform Opinion 2017.md": [
+    "edf568d18d3a26ba",
+    "1be47b243b325b71",
+    "49b27ba827d04ef2",
+    "9f683d1a7779c860",
+    "32be8b446a894386"
   ],
   "wiki/facts/eu/European Research Area.md": [
     "abddafb12d7e3d9e",
@@ -884,6 +930,9 @@
     "e04c5c8d2ae65d1b",
     "f6beb5fa76f2eae8"
   ],
+  "wiki/methods/quantitative/Entropy Weight Method.md": [
+    "932f9bff2bd6534b"
+  ],
   "wiki/methods/quantitative/Fixed-Effect Model.md": [
     "017f5dda68936e89"
   ],
@@ -918,6 +967,9 @@
   "wiki/methods/quantitative/Patent-Paper Pairs.md": [
     "934ae0abc11df053",
     "8335e5f45d56c601"
+  ],
+  "wiki/methods/quantitative/Pearson Product-Moment Correlation.md": [
+    "77939825313fc2c6"
   ],
   "wiki/methods/quantitative/Random-Effects Model.md": [
     "6d38c988ef70f264",
@@ -1185,6 +1237,10 @@
     "75f503745951f307",
     "279cdc1c43cc1bc6"
   ],
+  "wiki/theories/political-economy-geopolitics/New Growth Theory.md": [
+    "60a9bc103599d1b3",
+    "3910eb4ca994953e"
+  ],
   "wiki/theories/science-policy/Cycle of Credit.md": [
     "4b8c3cf3067c9b12"
   ],
@@ -1216,58 +1272,5 @@
     "6f3e0f54b256e054",
     "0bd889ba81cc4763",
     "2340cd28640ddacb"
-  ],
-  "wiki/methods/quantitative/Entropy Weight Method.md": [
-    "932f9bff2bd6534b"
-  ],
-  "wiki/facts/china/Title System Reform Opinion 2017.md": [
-    "edf568d18d3a26ba",
-    "1be47b243b325b71",
-    "49b27ba827d04ef2",
-    "9f683d1a7779c860",
-    "32be8b446a894386"
-  ],
-  "wiki/methods/quantitative/Pearson Product-Moment Correlation.md": [
-    "77939825313fc2c6"
-  ],
-  "wiki/arguments/journal-articles/Education and Economy/Argument_Zong_Fan_Wang_2026_EduEcon.md": [
-    "1b878e411b47a2d4",
-    "fbdb7c68a9affd5c",
-    "69b360d4043e69ac",
-    "ff7836bc71fb9dd7",
-    "5651be1979f23b63",
-    "91c5687d5f46a176",
-    "9b11e51a87687987",
-    "5f56e03d2fd79be4",
-    "2a45a35272942303",
-    "c3f5d613cc2e3572",
-    "e200a13d07bdf4c5",
-    "6fa6958d217b364c",
-    "9e93b0690f21899b",
-    "7dba82702e594e7d",
-    "1cd66c4773c28871",
-    "ad41e1ba2a35b024",
-    "e0146152d757f5d6",
-    "55f418ecbaf8aeec",
-    "25adf31b2e256283",
-    "de9fe71eefa5fb3c"
-  ],
-  "wiki/concepts/political-economy-geopolitics/New Quality Productive Forces.md": [
-    "9ffaf70d7acfa9f6"
-  ],
-  "wiki/theories/political-economy-geopolitics/New Growth Theory.md": [
-    "60a9bc103599d1b3",
-    "3910eb4ca994953e"
-  ],
-  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md": [
-    "e78d4b8b58f68f6d",
-    "7fb4a3dd2de1bede",
-    "7b2842d2767d741e",
-    "59c760792d64f7b4",
-    "1b3a2c5be325389a",
-    "91ae7f53b4ef1827",
-    "21b62f065caf0431",
-    "fc625cd7191fa7ed",
-    "ceb2444e2996bb8a"
   ]
 }

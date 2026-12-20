@@ -21,7 +21,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-20
 ---
 
 > [!metax-divider]
@@ -31,7 +31,7 @@ updated: 2026-10-22
 >
 > | rate | ma | k | n | m | d | du | rob |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | ★★★☆ 加速 | 4 | 130 | 108,660 | 130 | 0.61 | 0.42 | ●●●○○ |
+> | ★★★★ 显著加速 | 4 | 130 | 108,660 | 130 | 0.61 | 0.42 | ●●●○○ |
 >
 > > [!metax-ma]- 4 项
 > > | ref | var | k | n | m | d | e |

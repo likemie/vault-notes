@@ -19569,6 +19569,16 @@
     ]
   },
   {
+    "title": "Diminishing Marginal Effect",
+    "type": "concept",
+    "path": "wiki/concepts/research-methodology/Diminishing Marginal Effect.md",
+    "aliases": [
+      "边际递减效应",
+      "边际回报递减",
+      "Diminishing Marginal Returns"
+    ]
+  },
+  {
     "title": "Directional and Non-directional Hypotheses",
     "type": "concept",
     "path": "wiki/concepts/research-methodology/Directional and Non-directional Hypotheses.md",
@@ -32172,6 +32182,17 @@
     ]
   },
   {
+    "title": "Bootstrap Resampling",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Bootstrap Resampling.md",
+    "aliases": [
+      "自助抽样法",
+      "自主抽样法",
+      "自助法",
+      "Bootstrap"
+    ]
+  },
+  {
     "title": "Campbell and Stanley Notation System",
     "type": "method",
     "path": "wiki/methods/quantitative/Campbell and Stanley Notation System.md",
@@ -33385,6 +33406,17 @@
     ]
   },
   {
+    "title": "Likelihood Ratio Test",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Likelihood Ratio Test.md",
+    "aliases": [
+      "似然比检验",
+      "似然比函数",
+      "LR 检验",
+      "LR Test"
+    ]
+  },
+  {
     "title": "Likert Scale",
     "type": "method",
     "path": "wiki/methods/quantitative/Likert Scale.md",
@@ -33527,6 +33559,16 @@
       "McDonald omega",
       "McDonald's ω",
       "Omega reliability"
+    ]
+  },
+  {
+    "title": "Mean Centering",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Mean Centering.md",
+    "aliases": [
+      "均值中心化",
+      "中心化处理",
+      "变量中心化"
     ]
   },
   {
@@ -34315,6 +34357,16 @@
       "共时引文分析",
       "Synchronous Citation Analysis",
       "Citation From Approach"
+    ]
+  },
+  {
+    "title": "Robust Standard Error",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Robust Standard Error.md",
+    "aliases": [
+      "稳健标准误",
+      "异方差稳健标准误",
+      "Robust SE"
     ]
   },
   {
@@ -35400,6 +35452,16 @@
       "伦科观念行为量表",
       "观念行为量表",
       "RIBS"
+    ]
+  },
+  {
+    "title": "Support for Creativity Assessment in Learning Environments",
+    "type": "instrument",
+    "path": "wiki/instruments/scales/Support for Creativity Assessment in Learning Environments.md",
+    "aliases": [
+      "SCALE 量表",
+      "创造性课堂环境量表",
+      "SCALE Creative Learning Environment Scale"
     ]
   },
   {
@@ -46332,6 +46394,16 @@
     "subtype": "policy"
   },
   {
+    "title": "Compulsory Education Curriculum Scheme 2022",
+    "type": "fact",
+    "path": "wiki/facts/china/Compulsory Education Curriculum Scheme 2022.md",
+    "aliases": [
+      "义务教育课程方案（2022 年版）",
+      "义务教育课程方案"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Double First-Class Initiative",
     "type": "fact",
     "path": "wiki/facts/china/Double First-Class Initiative.md",
@@ -46342,6 +46414,16 @@
       "Double First Class",
       "Double World-Class Initiative",
       "World-Class Universities and First-Class Disciplines"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Double Reduction Policy",
+    "type": "fact",
+    "path": "wiki/facts/china/Double Reduction Policy.md",
+    "aliases": [
+      "双减政策",
+      "双减"
     ],
     "subtype": "policy"
   },
@@ -46365,6 +46447,15 @@
       "GBA",
       "Greater Bay Area",
       "大湾区"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Guidelines for Science Education in Primary and Secondary Schools",
+    "type": "fact",
+    "path": "wiki/facts/china/Guidelines for Science Education in Primary and Secondary Schools.md",
+    "aliases": [
+      "中小学科学教育工作指南"
     ],
     "subtype": "policy"
   },
@@ -46480,6 +46571,16 @@
       "新时期教育对外开放意见",
       "2016年教育对外开放意见",
       "Opinions on Education Opening-up in the New Era"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Outline of Building a Leading Education Nation 2024-2035",
+    "type": "fact",
+    "path": "wiki/facts/china/Outline of Building a Leading Education Nation 2024-2035.md",
+    "aliases": [
+      "教育强国建设规划纲要（2024—2035 年）",
+      "教育强国建设规划纲要"
     ],
     "subtype": "policy"
   },

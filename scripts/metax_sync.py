@@ -432,6 +432,20 @@ def zh_table() -> dict:
     return load_json(ZH_JSON, {})
 
 
+def impact_from_d(d) -> str:
+    if d is None:
+        return ""
+    if d >= 0.60:
+        return "Potential to considerably accelerate"
+    if d >= 0.40:
+        return "Potential to accelerate"
+    if d >= 0.20:
+        return "Likely to have positive impact"
+    if d >= 0.00:
+        return "Likely to have a small positive impact"
+    return "Likely to have a negative impact"
+
+
 def impact_cell(impact: str, zh: dict) -> str:
     info = (zh.get("impact") or {}).get(impact)
     if not info:
@@ -535,7 +549,7 @@ def render_influence(iid: str, inf: dict, studies: dict, errata: list, args_meta
     lines.append("> | rate | ma | k | n | m | d | du | rob |")
     lines.append("> | --- | --- | --- | --- | --- | --- | --- | --- |")
     cells = [
-        flag("impact", impact_cell(inf.get("impact", ""), zh)),
+        flag("impact", impact_cell(impact_from_d(inf.get("d")), zh)),
         flag("ma", fmt_int(inf.get("ma"))),
         flag("k", fmt_int(inf.get("k"))),
         flag("n", fmt_int(inf.get("n"))),
@@ -1036,7 +1050,7 @@ def cmd_domains(args) -> int:
                     name = (zh.get("influences") or {}).get(i, v["name"])
                     ent = (v.get("entries") or [None])[0]
                     cell = f"[[{titles[ent]}\\|{name}]]" if ent in titles else name
-                    lines.append(f"> | {cell} | {impact_cell(v.get('impact', ''), zh)} | {fmt_int(v.get('ma'))} | {fmt_int(v.get('k'))} | "
+                    lines.append(f"> | {cell} | {impact_cell(impact_from_d(v.get('d')), zh)} | {fmt_int(v.get('ma'))} | {fmt_int(v.get('k'))} | "
                                  f"{bar(v['d']) if v['d'] is not None else ''}{fmt_d(v.get('d')).replace('-', '−')} | {rob_cell(v.get('rob'))} |")
                 print()
                 print("\n".join(lines))

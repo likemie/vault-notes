@@ -37,7 +37,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 > [!def] Co-Teaching
@@ -82,7 +82,7 @@ updated: 2026-12-18
 >
 > | rate | ma | k | n | m | d | du | rob |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | ★★☆☆ 正向影响 | 9 | 355 | 28,419 | 522 | 0.18 | 0.29 | ●●●○○ |
+> | ★☆☆☆ 微弱正向 | 9 | 355 | 28,419 | 522 | 0.18 | 0.29 | ●●●○○ |
 >
 > > [!metax-ma]- 9 项
 > > | ref | var | k | n | m | d | e |

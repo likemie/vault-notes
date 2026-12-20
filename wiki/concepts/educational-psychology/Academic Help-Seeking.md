@@ -60,7 +60,7 @@ related_arguments:
   - "[[Argument_Chen_Cheung_2025_ERR]]"
   - "[[Argument_Li_2012_Cambridge]]"
 created: 2026-09-22
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 ---
@@ -173,7 +173,7 @@ updated: 2026-12-18
 >
 > | rate | ma | k | n | m | d | du | rob |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | ★★★★ 显著加速 | 4 | 207 | 44,438 | 233 | 0.41 | 0.67 | ●●●○○ |
+> | ★★★☆ 加速 | 4 | 207 | 44,438 | 233 | 0.41 | 0.67 | ●●●○○ |
 >
 > > [!metax-ma]- 4 项
 > > | ref | var | k | n | m | d | e |

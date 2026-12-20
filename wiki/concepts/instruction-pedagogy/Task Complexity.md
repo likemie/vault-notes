@@ -25,7 +25,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-20
 ---
 
 > [!def] Task Complexity
@@ -38,7 +38,7 @@ updated: 2026-12-07
 >
 > | rate | ma | k | n | m | d | du | rob |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | ★★★☆ 加速 | 3 | 331 | 2,845 | 352 | 0.62 | 0.40 | ●●●○○ |
+> | ★★★★ 显著加速 | 3 | 331 | 2,845 | 352 | 0.62 | 0.40 | ●●●○○ |
 >
 > > [!metax-ma]- 3 项
 > > | ref | var | k | n | m | d | e |

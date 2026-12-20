@@ -172,3 +172,4 @@ updated: 2026-12-20
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, pp. 445–446)]] — 分析[[OECD|经合组织]]如何借用内生新增长理论重塑[[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]，推动教育目的向操作技能全面转移。
 > - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 援引 Romer (1990) 与 Vandenbussche et al. (2006) 的内生增长框架，以省级面板数据验证创新型经济下单一高教人力资本存量难以直接驱动[[New Quality Productive Forces|新质生产力]]，须依托教育科技人才三元互补释放效率。
+> - [[Argument_Zhao_Liu_2026_EDR|赵红霞和刘畅 (2026)]] — 依托 Romer (1990) 技术进步内生化传统推导教育科技人才协同推动中国式现代化的主效应（$0.297^{**}$），并证实全要素生产率对协同效应的正向调节（$0.188^{**}$）。

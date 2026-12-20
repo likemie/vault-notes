@@ -35,7 +35,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-08-24
-updated: 2026-10-25
+updated: 2026-12-20
 ---
 
 > [!def] Self-Directed Learning
@@ -44,7 +44,7 @@ updated: 2026-10-25
 > [!concept-lens] 概念透镜
 > - **含义** SDL 把学习责任从教师转移到学习者，强调学习者的主动性与自我调节。
 > - **用途** 用于理解 PBL 何以培养[[Lifelong Learning\|终身学习]]能力，也用于设计促进学生[[Learner Autonomy\|自主学习]]与反思的课程。
-> - **边界** SDL 依赖学习者的自我调节技能；并非所有学生都具备充分的 SDL 能力，短时干预可能难以观测其效果。
+> - **边界** SDL 依赖学习者的自我调节技能；部分学生尚未具备充分的 SDL 能力，短时干预可能难以观测其效果。
 
 > [!boundary]- 概念边界
 > - **与[[Metacognition\|元认知]]的关系** SDL 依赖目标设定、策略选择与目标评价等元认知过程，学生监控自身学习进程（Gijselaers, 1996）。（pp. 952–953）
@@ -72,7 +72,7 @@ updated: 2026-10-25
 >
 > | rate | ma | k | n | m | d | du | rob |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | ★★★☆ 加速 | 2 | 104 | 34,601 | 223 | 0.60 | 0.59 | ●●●○○ |
+> | ★★★★ 显著加速 | 2 | 104 | 34,601 | 223 | 0.60 | 0.59 | ●●●○○ |
 >
 > > [!metax-ma]- 2 项
 > > | ref | var | k | n | m | d | e |
@@ -87,7 +87,7 @@ updated: 2026-10-25
 >
 > | 一阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]] | 关键解释边界 | k / N |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | Smith (2003) 博士论文（1977–2002，见 [[Argument_Erdem_2026_SHE\|Erdem et al. (2026, Table 1)]]） | <span class="mx-bar ef-bar" title="SMD 0.47"><span class="b9"></span></span>0.47 | [0.39, 0.55] | 标准化均差（SMD）；模型未报告 | [[Dependent Variable\|结果变量]]：[[Problem-Based Learning\|PBL]] 对自我导向学习的促进效应（高等教育） | 未报告 | 单一[[Effect Size\|效应量]]；论文未将 SDL 单列为调节亚组，此数据来自纳入 FOM 的原始结果 | k = 19 / N 未报告 |
+> | Smith (2003) 博士论文（1977–2002，见 [[Argument_Erdem_2026_SHE\|Erdem et al. (2026, Table 1)]]） | <span class="mx-bar ef-bar" title="SMD 0.47"><span class="b9"></span></span>0.47 | [0.39, 0.55] | 标准化均差（SMD）；模型未报告 | [[Dependent Variable\|结果变量]]：[[Problem-Based Learning\|PBL]] 对自我导向学习的促进效应（高等教育） | 未报告 | 单一[[Effect Size\|效应量]]；该研究未将 SDL 单列为调节亚组，此数据来自纳入 FOM 的原始结果 | k = 19 / N 未报告 |
 
 ---
 

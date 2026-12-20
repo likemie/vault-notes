@@ -71,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 ---
@@ -191,7 +191,7 @@ updated: 2026-12-18
 >
 > | rate | ma | k | n | m | d | du | rob |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | ★★☆☆ 正向影响 | 2 | 133 | 4,668 | 133 | 0.57 | 0.37 | ●●●○○ |
+> | ★★★☆ 加速 | 2 | 133 | 4,668 | 133 | 0.57 | 0.37 | ●●●○○ |
 >
 > > [!metax-ma]- 2 项
 > > | ref | var | k | n | m | d | e |

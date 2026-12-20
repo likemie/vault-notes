@@ -82,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 
 > [!def] Formative Assessment
@@ -213,7 +213,7 @@ updated: 2026-12-13
 >
 > | rate | ma | k | n | m | d | du | rob |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | ★★★☆ 加速 | 8 | 331 | 239,553 | 980 | 0.39 | 0.41 | ●●●●○ |
+> | ★★☆☆ 正向影响 | 8 | 331 | 239,553 | 980 | 0.39 | 0.41 | ●●●●○ |
 >
 > > [!metax-ma]- 8 项
 > > | ref | var | k | n | m | d | e |

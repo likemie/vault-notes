@@ -103,10 +103,10 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 在科教兴国、人才强国与[[National Innovation-Driven Development Strategy|创新驱动发展战略]]，以及《教育强国建设规划纲要（2024—2035 年）》《中小学科学教育工作指南》强调激发好奇心、想象力与探求欲的背景下，中国学生在 2018 年[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）[[Scientific Literacy|科学素养]]测评中居 79 个参测国家和地区首位，但[[Creativity|创造性思维]]能力仍受质疑（耿超等, 2020）。面对“高成绩”与“高创新”不同步的现实困境，亟需从教育结果与教育过程双重视角检验：科学成绩能否正向预测学生创新能力？该效应在不同学段与创新能力分位点上是否分化？[[Student-Teacher Relationship|师生关系]]、[[Creative Classroom Environment|创造性课堂环境]]与[[Homework|作业]]负担如何调节转化过程？阅读与数学成绩是否存在起效或加速门槛？
+> 在科教兴国、人才强国与[[National Innovation-Driven Development Strategy|创新驱动发展战略]]，以及《[[Outline of Building a Leading Education Nation 2024-2035|教育强国建设规划纲要（2024—2035 年）]]》《[[Guidelines for Science Education in Primary and Secondary Schools|中小学科学教育工作指南]]》强调激发好奇心、想象力与探求欲的背景下，中国学生在 2018 年[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）[[Scientific Literacy|科学素养]]测评中居 79 个参测国家和地区首位，但[[Creativity|创造性思维]]能力仍受质疑（耿超等, 2020）。面对“高成绩”与“高创新”不同步的现实困境，亟需从教育结果与教育过程双重视角检验：科学成绩能否正向预测学生创新能力？该效应在不同学段与创新能力分位点上是否分化？[[Student-Teacher Relationship|师生关系]]、[[Creative Classroom Environment|创造性课堂环境]]与[[Homework|作业]]负担如何调节转化过程？阅读与数学成绩是否存在起效或加速门槛？
 
 > [!claim] 核心主张
-> 扎实的科学知识基础是创新能力发展的必要前提，但高科学成绩不会自动转化为高创新能力。科学成绩对学生创新能力的正向预测存在边际递减与学段反转（义务教育显著为正，高中显著为负），其转化效能受良好的师生关系、创造性课堂环境正向调节并受过重作业负担负向削弱，同时须以阅读与数学成绩突破特定门槛为先决条件。
+> 扎实的科学知识基础是创新能力发展的必要前提，但高科学成绩不会自动转化为高创新能力。科学成绩对学生创新能力的正向预测存在[[Diminishing Marginal Effect|边际递减]]与学段反转（义务教育显著为正，高中显著为负），其转化效能受良好的师生关系、创造性课堂环境正向调节并受过重作业负担负向削弱，同时须以阅读与数学成绩突破特定门槛为先决条件。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2024 年“学生创新能力发展水平调查项目”采集的某省 43 所学校 131 个班级 2,871 名学生（小学四年级 395 人、初中二年级 1,903 人、高中一年级 573 人）与家长、教师及期末成绩匹配数据。
@@ -168,9 +168,9 @@ issuing_organization: ""
 
 > [!feature] 关键量表题项、赋值口径与心理测量指标
 > - **创新能力量表** 借鉴 Baer and Oldham (2006) 基于大五人格量表修改，典型题项包括“我对许多不同的事物感到好奇”“我有时能找到别人找不到的解决办法”“我的想象力很丰富”；采用 5 点[[Likert Scale|李克特量表]]（1 = 完全不符合，5 = 完全符合），加总求均值后离差标准化乘以 100，[[Cronbach's Alpha|Cronbach's α]] $= 0.855$。
-> - **科学成绩口径** 参照《义务教育课程方案（2022 年版）》学科划分，小学为科学学科成绩，初二（尚未开设化学）为物理与生物均分，高一为物理、生物与化学均分，取上一学期期末成绩做百分制归一化。
+> - **科学成绩口径** 参照《[[Compulsory Education Curriculum Scheme 2022|义务教育课程方案（2022 年版）]]》学科划分，小学为科学学科成绩，初二（尚未开设化学）为物理与生物均分，高一为物理、生物与化学均分，取上一学期期末成绩做百分制归一化。
 > - **师生关系赋值** 由科学教师就“我与学生相处融洽”陈述作答（1 = 非常不同意，5 = 非常同意），数值越大表示师生关系越好，属于单题项教师自评指标。
-> - **创造性课堂环境量表** 借鉴 Richardson and Mishra (2018) 开发的 SCALE 量表并经多轮专家验证，题项包含“给予学生解释想法的机会”“组织学生进行小组讨论”“教师讨论学生提出的问题”“鼓励学生向班里其他同学做展示”，采用“从不”至“总是”1–5 赋值并加总；[[Confirmatory Factor Analysis|验证性因子分析]]（Confirmatory Factor Analysis, CFA）显示近似误差均方根（Root Mean Square Error of Approximation, [[Model Fit Indices in SEM and CFA|RMSEA]]）$= 0.096$、比较拟合指数（Comparative Fit Index, CFI）$= 0.980$、塔克-刘易斯指数（Tucker-Lewis Index, TLI）$= 0.939$、标准化残差均方根（Standardized Root Mean Square Residual, SRMR）$= 0.021$，所有标准化因子载荷 $> 0.8$，$\text{Cronbach's } \alpha = 0.901$，[[KMO and Bartlett's Test of Sphericity|Kaiser-Meyer-Olkin]]（KMO）检验值 $= 0.828$。
+> - **创造性课堂环境量表** 借鉴 Richardson and Mishra (2018) 开发的 [[Support for Creativity Assessment in Learning Environments|SCALE 量表]]并经多轮专家验证，题项包含“给予学生解释想法的机会”“组织学生进行小组讨论”“教师讨论学生提出的问题”“鼓励学生向班里其他同学做展示”，采用“从不”至“总是”1–5 赋值并加总；[[Confirmatory Factor Analysis|验证性因子分析]]（Confirmatory Factor Analysis, CFA）显示近似误差均方根（Root Mean Square Error of Approximation, [[Model Fit Indices in SEM and CFA|RMSEA]]）$= 0.096$、比较拟合指数（Comparative Fit Index, CFI）$= 0.980$、塔克-刘易斯指数（Tucker-Lewis Index, TLI）$= 0.939$、标准化残差均方根（Standardized Root Mean Square Residual, SRMR）$= 0.021$，所有标准化因子载荷 $> 0.8$，$\text{Cronbach's } \alpha = 0.901$，[[KMO and Bartlett's Test of Sphericity|Kaiser-Meyer-Olkin]]（KMO）检验值 $= 0.828$。
 > - **作业负担编码** 分别测量周一至周五与周末每天课外写科学作业时长，对“不花时间”“1 小时以内”“1～2 小时”“2～3 小时”“3～4 小时”“4 小时以上”取组中值后求两题均值，形成 `[0, 4.5]` 小时连续变量。
 > - **控制变量构建** 家庭社会经济地位整合父母最高受教育水平、父母最高职业得分、家庭年收入及父母是否为党员 4 项指标，以特征值 $> 1$ 提取主成分因子并归一化至 `[0, 100]`；心理健康基于广泛性焦虑量表与健康[[Questionnaire|问卷]]抑郁症状群量表询问过去七天“沮丧、抑郁、不快乐、生活没意思、悲伤”五项感受（1–5 分均值，分越高越差），$\text{Cronbach's } \alpha = 0.947$。
 
@@ -181,8 +181,8 @@ issuing_organization: ""
 > |---|---|
 > | **基准估计与稳健性检验** | 先采用[[Ordinary Least Squares\|普通最小二乘法]]（OLS）识别科学成绩对创新能力的条件均值影响；针对个体嵌套于 131 个班级的层级结构，建立[[Hierarchical Linear Model\|多层线性模型]]（HLM）零模型计算组内相关系数（Intraclass Correlation Coefficient, ICC）并拟合随机截距模型检验稳健性。 |
 > | **分布与学段异质性** | 在整体样本及义务教育、高中两个子样本中分别运行[[Quantile Regression\|条件分位数回归]]（10～90 分位），刻画边际递减趋势与学段内部效应分化。 |
-> | **教育过程调节** | 为降低多重共线性，将解释变量与调节变量中心化处理后，依次在 OLS 中引入科学成绩与师生关系、创造性课堂环境、作业负担的交乘项检验调节机制。 |
-> | **跨学科非线性门槛** | 分别以阅读和数学成绩为门槛变量，运用[[Threshold Regression Model\|门槛回归模型]]经自助抽样法（Bootstrap 300 次）顺序检验单一与双重门槛，并用 95% 置信区间下的似然比（Likelihood Ratio, LR）函数图验证门槛值有效性。 |
+> | **教育过程调节** | 为降低多重共线性，将解释变量与调节变量[[Mean Centering\|中心化处理]]后，依次在 OLS 中引入科学成绩与师生关系、创造性课堂环境、作业负担的交乘项检验调节机制。 |
+> | **跨学科非线性门槛** | 分别以阅读和数学成绩为门槛变量，运用[[Threshold Regression Model\|门槛回归模型]]经[[Bootstrap Resampling\|自助抽样法]]（Bootstrap 300 次）顺序检验单一与双重门槛，并用 95% 置信区间下的[[Likelihood Ratio Test\|似然比]]（Likelihood Ratio, LR）函数图验证门槛值有效性。 |
 > | **测量效度校验** | 对改编的[[Creative Classroom Environment\|创造性课堂环境]]量表执行[[Confirmatory Factor Analysis\|验证性因子分析]]（CFA）与 KMO 检验，并对多题项量表统一报告 Cronbach's α。 |
 
 > [!sample-panel]- 样本与材料快照
@@ -261,7 +261,7 @@ issuing_organization: ""
 > | $N$ | 2,871 | 2,871 | 2,298 | 573 |
 > | $R^2$ | 0.204 | — | 0.212 | 0.122 |
 >
-> **注** 括号内为稳健性标准误；`***`、`* *`、`*` 分别表示在 1%、5%、10% 统计水平下显著。HLM 零模型中 $\text{[[Intraclass Correlation Coefficient|ICC]]}(1) = 0.177$、$\text{ICC}(2) = 0.998$，班级间差异解释创新能力总差异的 17.7%，验证多层建模必要性。
+> **注** 括号内为[[Robust Standard Error|稳健性标准误]]；`***`、`* *`、`*` 分别表示在 1%、5%、10% 统计水平下显著。HLM 零模型中 $\text{[[Intraclass Correlation Coefficient|ICC]]}(1) = 0.177$、$\text{ICC}(2) = 0.998$，班级间差异解释创新能力总差异的 17.7%，验证多层建模必要性。
 
 > [!sub-claim] 2. 高分位增益递减，高中中等生出现负效应
 
@@ -353,7 +353,7 @@ issuing_organization: ""
 > 围绕教育过程调节、能力分位与学段异质性以及基础学科门槛三组实证结论，实践改革需同步覆盖课堂微观互动、人才梯度生态与大科学跨学科格局。
 
 > [!pathways] 三大实践转型路径
-> 1. **激活科学教育过程转化机制** 塑造包容性强且互动性高的师生关系，鼓励教师主动倾听奇思妙想、尊重非常规思维路径，营造敢想、敢问、敢质疑的心理安全环境；革新教学方式，由单向传授转向开放式、探究式、情境化与问题导向教学；落实“双减”政策压减重复性作业总量与时长，开发知识、能力、实践结合的多样化作业体系。
+> 1. **激活科学教育过程转化机制** 塑造包容性强且互动性高的师生关系，鼓励教师主动倾听奇思妙想、尊重非常规思维路径，营造敢想、敢问、敢质疑的心理安全环境；革新教学方式，由单向传授转向开放式、探究式、情境化与问题导向教学；落实“[[Double Reduction Policy|双减]]”政策压减重复性作业总量与时长，开发知识、能力、实践结合的多样化作业体系。
 > 2. **打造梯度化教育生态实现从筑基到拔尖** 面向人人实施体系化科学教育，尊重个体创新禀赋差异；实施[[Differentiated Instruction|差异化教学]]，对创新能力较弱群体侧重系统知识与思维训练以夯实基础，对较强群体提供跨学科项目、探究课题、开放任务与竞赛机会；把握义务教育关键转化期，在高中阶段强化探究实践以缓解应试阻滞；改革评价模式，摒弃将智力超常或成绩优异直接等同创新人才，建立动态学生创新能力发展档案。
 > 3. **推进人文、基础学科与科学教育的跨学科融合** 合理配置科学、人文与基础学科课时占比并优化资源分配，防止重科学轻人文；在科学课程中嵌入科学史、科技伦理等模块，以[[Project-Based Learning|项目式学习]]和主题式课程开发文理交叉[[Integrated Programme|综合课程]]；依托科技节、人文讲坛、创新创业大赛与跨学科社团活动营造多学科交融的校园环境。
 
