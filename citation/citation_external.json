@@ -1673,6 +1673,8 @@
     "Aydin et al., 2021": "Aydin et al., 2021",
     "Aygün (2022)": "Aygün, 2022",
     "Aygün, 2022": "Aygün, 2022",
+    "Ayre & Scally (2014)": "Ayre & Scally, 2014",
+    "Ayre & Scally, 2014": "Ayre & Scally, 2014",
     "Ayres (2000)": "Ayres, 2000",
     "Ayres (2008)": "Ayres, 2008",
     "Ayres, 2000": "Ayres, 2000",
@@ -17815,6 +17817,8 @@
     "Lawrence et al., 2009": "Lawrence et al., 2009",
     "Lawrence et al., 2011": "Lawrence et al., 2011",
     "Lawrence et al., 2013": "Lawrence et al., 2013",
+    "Lawshe (1975)": "Lawshe, 1975",
+    "Lawshe, 1975": "Lawshe, 1975",
     "Lawson (1999)": "Lawson, 1999",
     "Lawson et al. (2003)": "Lawson et al., 2003",
     "Lawson et al. (2018)": "Lawson et al., 2018",
@@ -24228,6 +24232,8 @@
     "Poli, 2018": "Poli, 2018",
     "Polit & Beck (2006)": "Polit & Beck, 2006",
     "Polit & Beck, 2006": "Polit & Beck, 2006",
+    "Polit et al. (2007)": "Polit et al., 2007",
+    "Polit et al., 2007": "Polit et al., 2007",
     "Politécnico de Coimbra (2023)": "Politécnico de Coimbra, 2023",
     "Politécnico de Coimbra, 2023": "Politécnico de Coimbra, 2023",
     "Pollack (1994)": "Pollack, 1994",
@@ -32682,9 +32688,11 @@
     "Wilson (2015)": "Wilson, 2015",
     "Wilson (2020)": "Wilson, 2020",
     "Wilson et al. (2006)": "Wilson et al., 2006",
+    "Wilson et al. (2012)": "Wilson et al., 2012",
     "Wilson et al. (2018)": "Wilson et al., 2018",
     "Wilson et al. (2019)": "Wilson et al., 2019",
     "Wilson et al., 2006": "Wilson et al., 2006",
+    "Wilson et al., 2012": "Wilson et al., 2012",
     "Wilson et al., 2018": "Wilson et al., 2018",
     "Wilson et al., 2019": "Wilson et al., 2019",
     "Wilson, 1978": "Wilson, 1978",
@@ -34198,6 +34206,8 @@
     "凯利与利科纳, 2018": "凯利与利科纳, 2018",
     "刘云杉 (2021)": "刘云杉, 2021",
     "刘云杉, 2021": "刘云杉, 2021",
+    "刘云等 (2023)": "刘云等, 2023",
+    "刘云等, 2023": "刘云等, 2023",
     "刘妍希和刘昌明 (2025)": "刘妍希和刘昌明, 2025",
     "刘妍希和刘昌明, 2025": "刘妍希和刘昌明, 2025",
     "刘宝存和庞若洋 (2024)": "刘宝存和庞若洋, 2024",
@@ -34410,6 +34420,8 @@
     "姚怡帆和许正中, 2024": "姚怡帆和许正中, 2024",
     "姜澄和郑刚 (2025)": "姜澄和郑刚, 2025",
     "姜澄和郑刚, 2025": "姜澄和郑刚, 2025",
+    "孙喜和宋丹 (2025)": "孙喜和宋丹, 2025",
+    "孙喜和宋丹, 2025": "孙喜和宋丹, 2025",
     "孙希旦 (1989)": "孙希旦, 1989",
     "孙希旦, 1989": "孙希旦, 1989",
     "孙景昊和姜朝晖 (2025)": "孙景昊和姜朝晖, 2025",
@@ -34941,6 +34953,8 @@
     "王志强, 2010": "王志强, 2010",
     "王文泽 (2024)": "王文泽, 2024",
     "王文泽, 2024": "王文泽, 2024",
+    "王海燕等 (2024)": "王海燕等, 2024",
+    "王海燕等, 2024": "王海燕等, 2024",
     "王淑佳等 (2021)": "王淑佳等, 2021",
     "王淑佳等, 2021": "王淑佳等, 2021",
     "王珏 (2024)": "王珏, 2024",
@@ -35285,6 +35299,8 @@
     "陈元晖, 2001": "陈元晖, 2001",
     "陈劲和陈书洁 (2024)": "陈劲和陈书洁, 2024",
     "陈劲和陈书洁, 2024": "陈劲和陈书洁, 2024",
+    "陈劲等 (2019)": "陈劲等, 2019",
+    "陈劲等, 2019": "陈劲等, 2019",
     "陈向明 (2000)": "陈向明, 2000",
     "陈向明, 2000": "陈向明, 2000",
     "陈思丞和孟庆国 (2016)": "陈思丞和孟庆国, 2016",
@@ -47656,6 +47672,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effect of social-emotional learning program on social-emotional skills, academic achievement and classroom climate"
+    },
+    "Ayre & Scally, 2014": {
+      "aliases": [
+        "Ayre & Scally, 2014",
+        "Ayre & Scally (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ayre & Scally, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/quantitative/Content Validity Index.md"
+      ],
+      "title": ""
     },
     "Ayres, 2000": {
       "aliases": [
@@ -77149,7 +77180,6 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
         "wiki/concepts/research-methodology/Central Phenomenon.md",
         "wiki/concepts/research-methodology/Saturation.md",
-        "wiki/methods/qualitative/Constructivist Grounded Theory.md",
         "wiki/methods/qualitative/Grounded Theory.md",
         "wiki/persons/us/John W. Creswell.md"
       ],
@@ -167435,6 +167465,21 @@
       ],
       "title": "Institutional Work: Current Research, New Directions and Overlooked Issues"
     },
+    "Lawshe, 1975": {
+      "aliases": [
+        "Lawshe, 1975",
+        "Lawshe (1975)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lawshe, 1975"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/quantitative/Content Validity Index.md"
+      ],
+      "title": ""
+    },
     "Lawson et al., 2003": {
       "aliases": [
         "Lawson et al., 2003",
@@ -214784,6 +214829,21 @@
       "doi": "",
       "identity_keys": [
         "Polit & Beck, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/quantitative/Content Validity Index.md"
+      ],
+      "title": ""
+    },
+    "Polit et al., 2007": {
+      "aliases": [
+        "Polit et al., 2007",
+        "Polit et al. (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Polit et al., 2007"
       ],
       "isbn": "",
       "seen_in": [
@@ -277072,6 +277132,21 @@
       ],
       "title": ""
     },
+    "Wilson et al., 2012": {
+      "aliases": [
+        "Wilson et al., 2012",
+        "Wilson et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wilson et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/quantitative/Content Validity Index.md"
+      ],
+      "title": ""
+    },
     "Wilson et al., 2018": {
       "aliases": [
         "Wilson et al., 2018",
@@ -287970,6 +288045,21 @@
       ],
       "title": "拔尖的陷阱"
     },
+    "刘云等, 2023": {
+      "aliases": [
+        "刘云等, 2023",
+        "刘云等 (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "刘云等, 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "刘妍希和刘昌明, 2025": {
       "aliases": [
         "刘妍希和刘昌明, 2025",
@@ -289613,6 +289703,21 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
       ],
       "title": "教育、科技、人才一体化：中国式现代化的战略选择——纪念“科教兴国”战略提出30周年"
+    },
+    "孙喜和宋丹, 2025": {
+      "aliases": [
+        "孙喜和宋丹, 2025",
+        "孙喜和宋丹 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "孙喜和宋丹, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md"
+      ],
+      "title": ""
     },
     "孙希旦, 1989": {
       "aliases": [
@@ -293585,6 +293690,21 @@
       ],
       "title": "以智能制造作为新质生产力支撑引领现代化产业体系建设"
     },
+    "王海燕等, 2024": {
+      "aliases": [
+        "王海燕等, 2024",
+        "王海燕等 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "王海燕等, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "王淑佳等, 2021": {
       "aliases": [
         "王淑佳等, 2021",
@@ -296161,6 +296281,21 @@
         "wiki/arguments/journal-articles/Education and Economy/Argument_Zong_Fan_Wang_2026_EduEcon.md"
       ],
       "title": "教育、科技、人才一体化加快新质生产力发展：关键问题、现实逻辑与主要路径"
+    },
+    "陈劲等, 2019": {
+      "aliases": [
+        "陈劲等, 2019",
+        "陈劲等 (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "陈劲等, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md"
+      ],
+      "title": ""
     },
     "陈向明, 2000": {
       "aliases": [

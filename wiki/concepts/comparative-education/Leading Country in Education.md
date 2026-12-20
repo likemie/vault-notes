@@ -34,7 +34,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -115,9 +115,11 @@ updated: 2026-12-20
 > | [[Important World Education Center]] | 概念 | 教育强国是世界重要教育中心的必要非充分条件，前者提供国内综合实力基础，后者体现全球教育网络中的关系性中心实现。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026, p. 35)]] |
 > | [[Necessary and Sufficient Conditions]] | 概念 | 必要非充分条件构成了界定教育强国与世界重要教育中心逻辑边界的核心分析工具。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026, p. 35)]] |
 > | [[Network Centrality]] | 概念 | 网络中心性揭示了世界重要教育中心超越教育强国内向属性评价的关系性测度转向。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026, pp. 34–36)]] |
+> | [[Innovation-Driven Science-Technology Support System]] | 概念 | 构建创新牵引的科技支撑体系是教育强国支撑科技强国与高水平科技自立自强的关键战略部署。[[Argument_Ren_2026_EDR\|(任少波, 2026, p. 4)]] |
 > | [[Outline of Building a Leading Education Nation 2024-2035]] | 政策 | 该规划纲要明确提出到 2035 年建成教育强国的战略部署，并与 2027 年重要教育中心建设目标协同推进。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026, p. 34)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Ding_Gu_2026_EDR|丁瑞常和顾明远 (2026)]] — 界定教育强国作为评价性概念的内涵与六维能力构成，阐明其与世界重要教育中心之间能力基础与关系实现的必要非充分关系。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 阐明教育强国与科技强国、人才强国在演进时序上具有同构性与一体化特征，并通过构建创新牵引的科技支撑体系实现教育强向科技强的现实转化。

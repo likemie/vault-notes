@@ -45,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -123,7 +123,7 @@ updated: 2026-12-15
 > - **1790 — 康德确立先验自然立法说** 康德在《判断力批判》第 46 节正式提出“自然借天才给艺术立法”，解决人工构作与自然外观的审美悖论。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 35–36)]]
 > - **1800 — 谢林结合技艺与无意识恩典** 谢林在《先验唯心论体系》中将天才规定为意识技艺与无意识诗意恩典的交融，确立艺术美高于自然美的新秩序。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 71–73)]]
 > - **1818 — 叔本华提出纯客观认知说** 叔本华在《作为意志和表象的世界》中将天才视为脱离欲望意志的纯粹认知主体。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 120–121)]]
-> - **1878 — 尼采破除天才神话** [[Friedrich Nietzsche|尼采]]在《人性的，太人性的》（§§146–147）的实证主义阶段，将艺术家对“天才奇迹”的狂热崇拜批判为心智停滞的宗教迷信。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 145)]]
+> - **1878 — 尼采破除天才奇迹迷信** [[Friedrich Nietzsche|尼采]]在《人性的，太人性的》第一卷第四章《出自艺术家与作家的心灵》（§§146–147）的实证主义阶段，批评艺术家沉溺于迷信“天才奇迹”，指出其“一生都停留在孩童或少年时期”。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 144–145)]]
 > - **1935 — 海德格尔拒斥天才表现论** [[Martin Heidegger|马丁·海德格尔]]在《艺术作品的本源》中清理以艺术家为中心的天才论，强调作品真理的自我澄明。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 184–185)]]
 
 ---
@@ -150,4 +150,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 梳理天才论嬗变：[[Argument_Hammermeister_2002_Cambridge_Ch01|第 1 章]]析规则与天才诗学演进；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]析康德自然立法说；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]析谢林技艺与恩典融合；[[Argument_Hammermeister_2002_Cambridge_Ch06|第 6 章]]析叔本华纯直观说。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1]]、[[Argument_Hammermeister_2002_Cambridge_Ch02|2]]、[[Argument_Hammermeister_2002_Cambridge_Ch04|4]]、[[Argument_Hammermeister_2002_Cambridge_Ch06|6]]、[[Argument_Hammermeister_2002_Cambridge_Ch07|7]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|9 章]]依次梳理规则诗学、康德自然立法、谢林技艺与恩典、叔本华纯直观、尼采破除天才迷信及海德格尔拒斥天才论。

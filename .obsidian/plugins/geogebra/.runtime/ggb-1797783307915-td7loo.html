@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GeoGebra</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #fff;
+  }
+  #ggb-host, #ggb {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+  }
+</style>
+<script src="https://www.geogebra.org/apps/deployggb.js"></script>
+</head>
+<body>
+<div id="ggb-host">
+  <div id="ggb"></div>
+</div>
+<script>
+(function () {
+  function fail(msg) {
+    document.body.textContent = msg;
+    document.body.style.padding = "16px";
+    document.body.style.fontFamily = "sans-serif";
+    document.body.style.color = "#b00020";
+  }
+  function hostSize() {
+    var host = document.getElementById("ggb-host");
+    var w = host ? host.clientWidth : 0;
+    var h = host ? host.clientHeight : 0;
+    return {
+      w: Math.max(Math.floor(w || window.innerWidth || 622), 100),
+      h: Math.max(Math.floor(h || window.innerHeight || 640), 100)
+    };
+  }
+  function applySize(api) {
+    var s = hostSize();
+    try {
+      if (api && typeof api.setSize === "function") api.setSize(s.w, s.h);
+      else if (window.ggbApplet && typeof window.ggbApplet.setSize === "function") {
+        window.ggbApplet.setSize(s.w, s.h);
+      }
+    } catch (e) {}
+  }
+  function applyUi(api) {
+    if (!api) return;
+    try {
+      if (typeof api.enableRightClick === "function") {
+        api.enableRightClick(false);
+      }
+    } catch (e) {}
+    var algebraView = "auto";
+    if (algebraView === "show" || algebraView === "hide") {
+      try {
+        if (typeof api.setPerspective === "function") {
+          api.setPerspective(algebraView === "show" ? "+A" : "-A");
+        } else if (typeof api.evalCommand === "function") {
+          api.evalCommand(algebraView === "show" ? 'SetPerspective("+A")' : 'SetPerspective("-A")');
+        }
+      } catch (e) {}
+    }
+  }
+  try {
+    var params = {"appName":"classic","width":622,"height":640,"showToolBar":true,"showAlgebraInput":true,"showMenuBar":false,"allowStyleBar":true,"enableRightClick":false,"enableShiftDragZoom":true,"enableLabelDrags":true,"showResetIcon":false,"errorDialogsActive":true,"language":"zh","preventFocus":false,"autoHeight":false,"ggbBase64":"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"};
+    var initial = hostSize();
+    params.width = Math.max(initial.w, 622);
+    params.height = Math.max(initial.h, 640);
+    params.appletOnLoad = function (api) {
+      applyUi(api);
+      applySize(api);
+      window.setTimeout(function () { applyUi(api); applySize(api); }, 0);
+      window.setTimeout(function () { applyUi(api); applySize(api); }, 250);
+      document.documentElement.setAttribute("data-ggb-ready", "1");
+    };
+    if (typeof GGBApplet !== "function") {
+      fail("无法加载 GeoGebra 引擎，请检查网络是否能访问 geogebra.org");
+      return;
+    }
+    var applet = new GGBApplet(params, true);
+    applet.inject("ggb");
+    window.addEventListener("resize", function () { applySize(window.ggbApplet); });
+    if (typeof ResizeObserver === "function") {
+      var ro = new ResizeObserver(function () { applySize(window.ggbApplet); });
+      var host = document.getElementById("ggb-host");
+      if (host) ro.observe(host);
+    }
+  } catch (err) {
+    fail(String(err && err.message ? err.message : err));
+  }
+})();
+</script>
+</body>
+</html>

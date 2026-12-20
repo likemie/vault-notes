@@ -37,7 +37,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -83,3 +83,4 @@ updated: 2026-12-20
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 以国家实验室、全国重点实验室、重大科技基础设施与先进技术研究院为样本，系统分析高校有组织科研嵌入该体系时的制度优势、三维博弈与治理进路。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 将高水平研究型大学定位为国家战略科技力量的重要组成部分，阐明其通过以人才培养为基础的创新策源网络支撑[[Innovation-Driven Science-Technology Support System|创新牵引的科技支撑体系]]。

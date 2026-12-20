@@ -22066,6 +22066,15 @@
     ]
   },
   {
+    "title": "Innovation-Driven Science-Technology Support System",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Innovation-Driven Science-Technology Support System.md",
+    "aliases": [
+      "创新牵引的科技支撑体系",
+      "创新牵引科技支撑体系"
+    ]
+  },
+  {
     "title": "Institutionalising Social Learning",
     "type": "concept",
     "path": "wiki/concepts/science-policy/Institutionalising Social Learning.md",
@@ -22308,6 +22317,15 @@
       "国家战略科技力量体系",
       "国家战略科技力量",
       "National Strategic Science and Technology Strength"
+    ]
+  },
+  {
+    "title": "National Strategic Talent Force",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/National Strategic Talent Force.md",
+    "aliases": [
+      "国家战略人才力量",
+      "Strategic Talent Force"
     ]
   },
   {
@@ -30886,7 +30904,8 @@
     "type": "method",
     "path": "wiki/methods/qualitative/Constructivist Grounded Theory.md",
     "aliases": [
-      "建构主义扎根理论"
+      "建构主义扎根理论",
+      "建构型扎根理论"
     ]
   },
   {
@@ -63082,6 +63101,11 @@
     "title": "Argument_Qian_Cao_2026_EDR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+  },
+  {
+    "title": "Argument_Ren_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md"
   },
   {
     "title": "Argument_Wu_Li_2026_EDR",

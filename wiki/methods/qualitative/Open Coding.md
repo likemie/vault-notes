@@ -71,7 +71,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-08
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -264,3 +264,4 @@ updated: 2026-12-12
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30\|Cohen et al. (2011, Ch. 30)]] — 系统阐述开放编码的微观切片程序、范畴属性与维度连续统解构，并梳理 Flick 11 设问矩阵与认知负荷控制原则（pp. 560–561）。
 > - [[Argument_Creswell_2022_SAGE\|Creswell & Creswell (2022, Ch. 9)]] — 阐释质性数据初筛与编码归并流程，提出精简编码至 5–7 个核心主题的[[Operationalization\|操作化]]指引（pp. 207–209）。
 > - [[Argument_DeJong_2026_SHE\|de Jong (2026)]] — 依据 Strauss and Corbin (1998) 在 NVivo 12 中对 22 份[[Professional Support Staff|专业支持人员]]访谈[[Transcription in Qualitative Research|转录]]文本开展开放编码，提炼资源管理及转化发生、内容、转化率与速度四个子主题（pp. 1244–1245）。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 对 32 位受访者约 50 万字访谈文本开展逐句开放式编码，聚焦载体对嵌入过程的感知与回应，提炼 196 个初始概念与 75 个初始范畴（p. 108）。

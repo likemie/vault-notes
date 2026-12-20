@@ -51,7 +51,7 @@ related_facts:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -79,7 +79,7 @@ updated: 2026-12-17
 > | **[[Novalis\|诺瓦利斯]]《基督教世界或欧洲》（1799）** | 预言天主教基督教信仰迎来复兴（严格说来虽非神话，却承担同类凝聚功能） | 超越民族主义分裂，在“教会万千成员”中重塑普遍个性与新人类共同体 [[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 76–77)]] |
 > | **[[Friedrich Wilhelm Joseph Schelling\|谢林]]《先验唯心论体系》（1800）** | 寄望“凝聚如一、宛如化作同一位诗人的新生世代”共同创造新神话 | 引导哲学与各门科学回归诗之海洋，消除科学知识与诗意知识的鸿沟 [[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 75)]] |
 > | **[[Friedrich Schlegel\|施莱格尔]]《神话演讲》（1800）** | 未区分诗与神话，主张[[Epoché\|搁置]]理性思维常规法则、重返幻想的优美混沌与古代诸神群像 | 借由绝对者的审美确信团结全人类 [[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 76–77)]] |
-> | **[[Friedrich Nietzsche\|尼采]]《悲剧的诞生》（1872）** | 借从巴赫、贝多芬到[[Richard Wagner\|理查德·瓦格纳]]（Richard Wagner）总体艺术作品的德国音乐孕育新神话（§23） | 重演 1800 年前后浪漫派文化再生方案，数年后即与瓦格纳决裂并斥其为文化颓废 [[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 138, 141–142)]] |
+> | **[[Friedrich Nietzsche\|尼采]]《悲剧的诞生》（1872）** | 借从巴赫、贝多芬到[[Richard Wagner\|理查德·瓦格纳]]（Richard Wagner）“整体艺术作品”（*Gesamtkunstwerk*）的德国音乐传统孕育新神话（§23） | 重续 1800 年前后谢林与浪漫派旧题，数年后因《帕西法尔》与瓦格纳决裂并斥其置身文化颓废（*décadence*） [[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 138, 141–142)]] |
 
 ---
 
@@ -122,4 +122,4 @@ updated: 2026-12-17
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — 第 4 章对比 1800 年前后新神话诸版本（pp. 75–77）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]析黑格尔拒斥未来新神话之三段式重构（p. 99）；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采对瓦格纳新神话的挪用与决裂（pp. 141–142）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]对比 1800 年前后新神话诸版本（pp. 75–77）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]析黑格尔拒斥未来新神话之三段式重构（p. 99）；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采借瓦格纳重续新神话及决裂（pp. 138, 141–142）。

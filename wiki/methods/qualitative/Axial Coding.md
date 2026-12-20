@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-08
-updated: 2026-11-17
+updated: 2026-12-21
 ---
 
 ---
@@ -213,3 +213,4 @@ updated: 2026-11-17
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 将主轴编码定位为系统化质性分析中连接开放编码范畴与叙事故事线解释的核心分析步骤（Ch. 9）。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 遵循扎根理论三级编码程序，在第二阶段对自由概念编码进行属性聚类形成轴心编码，最终提炼出解释系统提质的四大核心驱动要素（p. 5）。
 > - [[Argument_Zheng_2023_ShanghaiSanlian_Ch05|Zheng (2023)]] — 对 70 份名校毕业生访谈材料的 216 处编码参考点进行轴心编码归纳，提炼出解释工作意义建构的三大文化图式及其张力三角结构（Ch. 5）。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 依据内在逻辑关联对 75 个初始范畴实施主轴编码聚类（如将政策授权与制度授权归并为外部合法性建构），提炼出 18 个次要范畴（p. 108）。

@@ -161,7 +161,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -299,3 +299,4 @@ updated: 2026-12-20
 > - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 整合[[Relational Space|关系性空间]]、[[Social Topology|社会拓扑学]]与[[Spatial-Temporalities|空间-时间性]]构建三维分析框架，用于比较[[Visible Learning|可见的学习]]在八个国家及地区的三种全球迁移模式与重构机制。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 通过扎根理论编码两所 IB 学校 20 名学生的日志与访谈，构建整合存在、归属与生成三维哲学视角及六类情境因素的分析框架。
 > - [[Argument_Ding_Gu_2026_EDR|丁瑞常和顾明远 (2026)]] — 整合[[World-Systems Theory|世界体系理论]]、[[Network Centrality|社会网络中心性]]与[[Soft Power|软实力]]理论，构建以国际影响力为核心的三维递进、三层嵌套[[Important World Education Center|世界重要教育中心]]评价分析框架（pp. 36–38）。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 将[[Institutional Work|制度工作理论]]的创建、维持与挑战三维度转化为准入、规则与目标博弈分析框架，剖析高校[[Organized Scientific Research|有组织科研]]嵌入国家战略科技力量体系的制度过程（pp. 107–108）。

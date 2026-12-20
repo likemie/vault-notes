@@ -74,7 +74,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-01
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
@@ -195,3 +195,4 @@ updated: 2026-12-07
 > - [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] — 采用目的性抽样结合追踪设计，分阶段选取 62 名不同阶层背景的名校大学生探究[[Cultural Capital|文化资本]]与生涯决策。
 > - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 采用最大变异目的性抽样（Purposeful Maximal Sampling），对比选取一所主流公立邻里中学与一所顶尖独立精英高中，探究思维课程形态的阶层再生产机制。
 > - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 阶段一目的性选取三套互补知识管理胜任力框架提炼 29 项高校活动指标（p. 11），阶段二结合目的与[[Snowball Sampling|滚雪球抽样]]经科研管理协会招募 119 名从业者（p. 13）。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 目的性选取国家实验室、全国重点实验室、国家重大科技基础设施与先进技术研究院 4 类共 8 个典型载体，并按参与程度、学科背景与职称层级选取 32 位受访者（p. 108）。

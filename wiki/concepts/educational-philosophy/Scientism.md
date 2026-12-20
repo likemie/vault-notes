@@ -99,7 +99,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-14
-updated: 2026-12-10
+updated: 2026-12-21
 ---
 
 ---
@@ -111,6 +111,21 @@ updated: 2026-12-10
 > - **含义** 科学主义是一种排他性的认识论立场与意识形态，它将自然科学的经验观察、量化测定与受控实验神化为唯一合法的求真法则，否认诠释、批判、伦理与审美等其他[[Ways of Knowing|认知方式]]的独立合法性。
 > - **用途** 帮助研究者识别教育政策制定、学校绩效问责与课程评估中以科学之名推行的还原主义与量化霸权，厘清“运用[[Scientific Method|科学方法]]”与“陷入科学主义迷思”的[[Epistemology|认识论]]界限。
 > - **边界** 科学主义不等于科学本身，亦非所有实证研究的对立面。反对科学主义是反对将具体方法层级越界上升为普遍价值层级，有别于否定实证研究的局部效用。在教育探究中，运用[[Randomised Controlled Trials|随机对照试验]]（RCT）或[[Meta-analysis|元分析]]本身并不构成科学主义；唯有当这些方法被赋予绝对认识论特权、粗暴排斥其他认知方式时，才构成科学主义。
+
+> [!citation-card] 霍克海默与[[Jürgen Habermas|哈贝马斯]]论科学主义的自我神化与工具理性危机
+> [[Positivism|实证主义]]是对自然概念的数学化，而科学主义则是科学对自身的盲目崇拜，深信科学是开展研究与解释现象的唯一方式。科学心态已被提升至几乎不容置疑的霸权地位，近乎成为当代西方社会的新宗教（科学主义），成为唯一合法的[[Epistemology|认识论]]。在此视角下，一切知识皆被等同于实证科学知识，粗暴剥离了诠释学、[[Philosophical Aesthetics|美学]]、批判、道德与[[Creativity|创造性]]认知形式，使人类行为退化为纯粹的技术操控。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Horkheimer, 1972; Habermas, 1972, cited in Cohen et al., 2011, p. 115)]]
+>
+> *Positivism is the mathematization of concepts about nature, and scientism is science's belief in itself as the only way of conducting research and explaining phenomena... The scientific mentality has been elevated to an almost unassailable position – almost to the level of a religion (scientism) – as being the only epistemology of the west. In this view all knowledge becomes equated with scientific knowledge. This neglects hermeneutic, aesthetic, critical, moral, creative and other forms of knowledge. It reduces behaviour to technicism.*
+
+> [!citation-card] 约翰逊与詹岑论企业研发体制、[[Cargo Cult Science|草包族科学]]与教师专业直觉的恐吓
+> 科学主义往往孕育出伪科学，即把不科学的方法包装成科学呈现出来。著名物理学家理查德·费曼称之为‘草包族科学’，看起来像科学、感觉像科学，却缺乏真正科学所具备的认识论良知……费曼指出：‘我认为普通人被这种伪科学吓住了。一位对如何教孩子阅读很有见地的教师，却被学校系统强迫采用另外一种方式，甚至被学校系统愚弄，误以为自己的方法必定不够好。’费曼当年对伪科学的警示，完全适用于当代的可见学习产品以及其他教育万灵丹。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 34–35)]]
+>
+> *Scientism often begets pseudoscience, the presentation of unscientific approaches as if they were scientific... The famous physicist Richard Feynman called this "cargo-cult" science; something that looks and feels like science but lacks the epistemic conscientiousness of true science... Feynman continues: "I think ordinary people with commonsense ideas are intimidated by this pseudoscience. A teacher who has some good idea of how to teach her children to read is forced by the school system to do it some other way – or is even fooled by the school system into thinking that her method is not necessarily a good one." Feynman's words from the past could easily apply to [[Visible Learning]] products (and many other educational "magic bullets").*
+
+> [!citation-card] 菲利普斯论物理学实验模型在教育情境中的[[Ecological Validity|生态效度]]破产
+> 菲利普斯（Phillips, 2014）指出，物理科学的惊人进步源于其能够做出精确预测并接受经验检验或反驳。然而，物理实验室的方法根本无法转移到学校课堂的多[[Variable|变量]]环境中。在物理科学中变量可以被严格控制，但在学校环境中，这些变量具有巨大的育人与人文意义，在这里进行人为控制将彻底剥夺生态效度的所有表象，有别于烦人的杂质。学生在身份、历史和社会背景上是多元的，这使得课堂教学本质上是一项复杂的人际互动。[[Argument_Johnson_2023_CritEduc|(Phillips, 2014, p. 10, cited in Johnson & Janzen, 2023, p. 35)]]
+>
+> *Phillips (2014) argues that the astounding progress of the physical sciences has come by the fact that they make "...precise predictions that can then be subjected to empirical verification or refutation" (p. 10). Unfortunately, the methods of a physics laboratory do not transfer to the multivariate educational environment of a classroom... in the physical sciences variables can be controlled, but in school settings, these variables are "not nuisances but are of great human and educational significance—control here removes all semblance of ecological validity".*
 
 > [!boundary]- 概念边界
 > - **不等于科学方法（Scientific Method）** 科学方法是用于经验探究的工具体系，科学主义则是将该工具体系上升为唯一真理源泉与价值判准的意识形态。
@@ -188,7 +203,7 @@ updated: 2026-12-10
 > **量化盲从与学术探究的去个性化[[Alienation|异化]]** 特里·扬斯指出，当代社会科学对定量计算与高级统计模型的狂热迷信，实质上构成了抹杀个体[[Heterogeneity|异质性]]的集体主义控制。量化技术本身固然能为经验观察提供辅助工具，但当其反客为主升格为研究终极目的时，社会科学便沦为冷漠数学的一个应用分支，彻底背弃了其深入探索与阐明人类艰难生存困境的人道天职，带来了普遍的去个性化（depersonalization）危机。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
 
 > [!claim] Wittgenstein (1974)
-> **科学疆界与生命根本问题的永恒未及** [[Martin Luther|路德]]维希·维特根斯坦的哲学箴言揭示了科学主义狂妄全能幻觉的[[Epistemology|认识论]]局限：即便自然科学解答了所有能够被经验陈述的科学问题，人类存在的核心困惑、生命意义与伦理抉择却依然丝毫未被触及。科学主义企图用测量数据终结关于教育价值与生命追求的探索，属于根本性的范畴错置。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
+> **科学疆界与生命根本问题的永恒未及** 路德维希·维特根斯坦的哲学箴言揭示了科学主义狂妄全能幻觉的[[Epistemology|认识论]]局限：即便自然科学解答了所有能够被经验陈述的科学问题，人类存在的核心困惑、生命意义与伦理抉择却依然丝毫未被触及。科学主义企图用测量数据终结关于教育价值与生命追求的探索，属于根本性的范畴错置。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
 
 ---
 
@@ -223,6 +238,7 @@ updated: 2026-12-10
 ---
 
 > [!dev-timeline] 概念演变
+> - **19 世纪末 — 支配自然的科学主义与尼采美学的隐秘合流** [[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）虽在晚期抨击 19 世纪科学主义，但其以人为中心、以权力感为依归的美感定义彻底排斥了[[Natural Beauty|自然美]]，反而暴露出与沉醉于征服自然的 19 世纪科学主义共享同一种支配逻辑。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 149)]]
 > - **1940s — 自由主义早期系统清算** 弗里德里希·哈耶克（Hayek, 1942–1944）系统反思科学主义倾向，论证人类行动的自由意志无法被机械还原为自然物理铁律。
 > - **1960s — 比较学科实证科学化狂热与跨学科反思** 诺亚与埃克斯坦（Noah & Eckstein, 1969）出版《迈向比较教育科学》，试图通过跨国假设检验建立实证科学主义垄断；贝雷迪（Bereday, 1964）与[[Ursula Springer|施普林格]]则倡导综合人文与社会科学视角，抵制量化科学主义对历史制度文脉的抽离与降维。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]
 > - **1970s — 法兰克福学派与人本主义批判** [[Jürgen Habermas|哈贝马斯]]（Habermas, 1972）与霍克海默（Horkheimer, 1972）确立社会[[Critical Theory|批判理论]]框架，揭示科学主义作为西方新宗教的技术极权危险；费曼（Feynman, 1974）提出[[Cargo Cult Science|草包族科学]]以警示缺乏[[Epistemology|认识论]]诚实性的伪科学。
@@ -263,35 +279,6 @@ updated: 2026-12-10
 
 ---
 
-> [!citation-card] 霍克海默与[[Jürgen Habermas|哈贝马斯]]论科学主义的自我神化与工具理性危机
-> [[Positivism|实证主义]]是对自然概念的数学化，而科学主义则是科学对自身的盲目崇拜——深信科学是开展研究与解释现象的唯一方式。科学心态已被提升至几乎不容置疑的霸权地位，近乎成为当代西方社会的新宗教（科学主义），成为唯一合法的[[Epistemology|认识论]]。在此视角下，一切知识皆被等同于实证科学知识，粗暴剥离了诠释学、[[Philosophical Aesthetics|美学]]、批判、道德与[[Creativity|创造性]]认知形式，使人类行为退化为纯粹的技术操控。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Horkheimer, 1972; Habermas, 1972, cited in Cohen et al., 2011, p. 115)]]
->
-> *Positivism is the mathematization of concepts about nature, and scientism is science's belief in itself as the only way of conducting research and explaining phenomena... The scientific mentality has been elevated to an almost unassailable position – almost to the level of a religion (scientism) – as being the only epistemology of the west. In this view all knowledge becomes equated with scientific knowledge. This neglects hermeneutic, aesthetic, critical, moral, creative and other forms of knowledge. It reduces behaviour to technicism.*
-
-> [!citation-card] 约翰逊与詹岑论企业研发体制、[[Cargo Cult Science|草包族科学]]与教师专业直觉的恐吓
-> 科学主义往往孕育出伪科学，即把不科学的方法包装成科学呈现出来。著名物理学家理查德·费曼称之为‘草包族科学’——看起来像科学、感觉像科学，但却缺乏真正科学所具备的认识论良知……费曼指出：‘我认为普通人被这种伪科学吓住了。一位对如何教孩子阅读很有见地的教师，却被学校系统强迫采用另外一种方式——甚至被学校系统愚弄，误以为自己的方法必定不够好。’费曼当年对伪科学的警示，完全适用于当代的可见学习产品以及其他教育万灵丹。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 34–35)]]
->
-> *Scientism often begets pseudoscience, the presentation of unscientific approaches as if they were scientific... The famous physicist Richard Feynman called this "cargo-cult" science; something that looks and feels like science but lacks the epistemic conscientiousness of true science... Feynman continues: "I think ordinary people with commonsense ideas are intimidated by this pseudoscience. A teacher who has some good idea of how to teach her children to read is forced by the school system to do it some other way – or is even fooled by the school system into thinking that her method is not necessarily a good one." Feynman's words from the past could easily apply to [[Visible Learning]] products (and many other educational "magic bullets").*
-
-> [!citation-card] 菲利普斯论物理学实验模型在教育情境中的[[Ecological Validity|生态效度]]破产
-> 菲利普斯（Phillips, 2014）指出，物理科学的惊人进步源于其能够做出精确预测并接受经验检验或反驳。然而，物理实验室的方法根本无法转移到学校课堂的多[[Variable|变量]]环境中。在物理科学中变量可以被严格控制，但在学校环境中，这些变量是具有巨大的育人与人文意义——在这里进行人为控制将彻底剥夺生态效度的所有表象，有别于烦人的杂质。学生在身份、历史和社会背景上是多元的，这使得课堂教学本质上是一项复杂的人际互动。[[Argument_Johnson_2023_CritEduc|(Phillips, 2014, p. 10, cited in Johnson & Janzen, 2023, p. 35)]]
->
-> *Phillips (2014) argues that the astounding progress of the physical sciences has come by the fact that they make "...precise predictions that can then be subjected to empirical verification or refutation" (p. 10). Unfortunately, the methods of a physics laboratory do not transfer to the multivariate educational environment of a classroom... in the physical sciences variables can be controlled, but in school settings, these variables are "not nuisances but are of great human and educational significance—control here removes all semblance of ecological validity".*
-
----
-
-> [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Silova_2009_EE|Silova (2009)]] — 考证战后比较教育学会与专业期刊发展史，阐释贝雷迪与施普林格如何克服量化科学主义与纯粹历史主义的两极割裂（pp. 22–25）。
-> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al. (2011, Ch. 1)]] — 在经典研究方法教科书中系统梳理了法兰克福学派[[Jürgen Habermas|哈贝马斯]]与霍克海默、扬斯及维特根斯坦对科学主义与量化迷思的批判脉络。
-> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 结合二战后企业研发管理体制与费曼[[Cargo Cult Science|草包族科学]]理论，深入解构以《[[Visible Learning|可见的学习]]》为代表的测量中心主义与[[Ecological Validity|生态效度]]丧失危机。
-> - [[Argument_Zemplen_2007_SciEduc|Zemplén (2007)]] — 以 IB [[Theory of Knowledge|TOK]] 课程为解剖对象，揭示科学主义如何通过课程评价框架与评分细则实施隐性[[Paradigm|范式]]规训。
-> - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 梳理比较教育学自 1960 年代追求科学化的历程，分析自然情境与[[Dissimilar Units|非同质单位]]带来的[[Epistemology|认识论]]约束，实证展示单一科学主义向[[Pluralism|健康多元主义]]转型的知识轨迹。
-> - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 阐明科学主义批判的高度情境依赖性，揭示科学在不同地缘文明与历史时期的权力[[Heterogeneity|异质性]]。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister (2002, Ch. 8)]] — 析[[Ernst Cassirer|卡西尔]]以艺术集中强化制衡科学主义穷尽、支配实在的僭妄（pp. 154–155）。
-> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 论证人类世气候紧急状况削弱了科学对[[Knowledge Production|知识生产]]的独占地位，并推动跨学科认知协同（pp. 437–438, 452）。
-
----
-
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
@@ -307,3 +294,15 @@ updated: 2026-12-10
 > | [[Karl Popper\|卡尔·波普尔]] | 人物 | 波普尔强调可证伪性与猜想试错，其理论常被循证学者断章取义用作科学主义包装。 |
 > | [[Max Horkheimer\|马克斯·霍克海默]] | 人物 | 法兰克福学派开创者之一，深刻批判实证主义对自然概念的数学化与科学对自身的盲目崇拜。 |
 > | [[Jürgen Habermas\|尤尔根·哈贝马斯]] | 人物 | 揭示科学主义将人类知识窄化为实证科学、扼杀伦理与价值理性审议的认识论危机。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Silova_2009_EE|Silova (2009)]] — 考证战后比较教育学会与专业期刊发展史，阐释贝雷迪与施普林格如何克服量化科学主义与纯粹历史主义的两极割裂（pp. 22–25）。
+> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al. (2011, Ch. 1)]] — 在经典研究方法教科书中系统梳理了法兰克福学派[[Jürgen Habermas|哈贝马斯]]与霍克海默、扬斯及维特根斯坦对科学主义与量化迷思的批判脉络。
+> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 结合二战后企业研发管理体制与费曼[[Cargo Cult Science|草包族科学]]理论，深入解构以《[[Visible Learning|可见的学习]]》为代表的测量中心主义与[[Ecological Validity|生态效度]]丧失危机。
+> - [[Argument_Zemplen_2007_SciEduc|Zemplén (2007)]] — 以 IB [[Theory of Knowledge|TOK]] 课程为解剖对象，揭示科学主义如何通过课程评价框架与评分细则实施隐性[[Paradigm|范式]]规训。
+> - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 梳理比较教育学自 1960 年代追求科学化的历程，分析自然情境与[[Dissimilar Units|非同质单位]]带来的[[Epistemology|认识论]]约束，实证展示单一科学主义向[[Pluralism|健康多元主义]]转型的知识轨迹。
+> - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 阐明科学主义批判的高度情境依赖性，揭示科学在不同地缘文明与历史时期的权力[[Heterogeneity|异质性]]。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]揭尼采排斥自然美与 19 世纪支配自然的科学主义共享支配逻辑（p. 149）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析[[Ernst Cassirer|卡西尔]]以艺术制衡科学主义僭妄（pp. 154–155）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 论证人类世气候紧急状况削弱了科学对[[Knowledge Production|知识生产]]的独占地位，并推动跨学科认知协同（pp. 437–438, 452）。
