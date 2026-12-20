@@ -27,6 +27,7 @@ related_concepts:
   - "[[Institutional Competition]]"
   - "[[Little Science]]"
   - "[[Alienation]]"
+  - "[[Champ]]"
   - "[[Knowledge Production]]"
   - "[[Scientific Paradigm]]"
   - "[[Institutional Maintenance]]"
@@ -89,7 +90,7 @@ title: "Argument_Huang_Pan_2026_EDR"
 argument_key: "Argument_Huang_Pan_2026_EDR"
 argument_display_title: "制度博弈：高校有组织科研如何嵌入国家战略科技力量体系"
 argument_kind: "journal-article"
-argument_related_count: 51
+argument_related_count: 52
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -122,10 +123,19 @@ issuing_organization: ""
 > | **国际比较研究** | 发达国家研究型大学科研组织模式引介 (黄亚婷和刘子涵, 2024; 余晖, 2024) | 梳理美法等国高校有组织科研的多样化嵌入路径与运作经验 | 偏重国外模式整体引介，对本土制度情境与摩擦机制挖掘不够 |
 > | **实证研究** | 国家重点实验室等单一典型场域调研 (周森等, 2023; 王超等, 2023) | 考察多学科参与机理与高校教师参与意愿的影响因素 | 囿于笼统的高校科研主体或单一机构类型，缺乏跨载体系统比较 |
 
-> [!timeline] 有组织科研的思想渊源与演进
-> - **源头：计划科学** 布哈林提出计划科学思想，构成有组织科研的早期概念起点 (Graham, 1967, p. 57)。
-> - **成型：规划科学** 贝尔纳阐发规划科学理念，推动有组织科研思想成型 (贝尔纳, 2023, pp. 484–485)。
-> - **典范：[[Manhattan Project|曼哈顿计划]]** 第二次世界大战期间确立了跨学科、建制化集体攻关的实践典范，此后在大科学时代以高校为主要场域持续深化。
+> [!phase] 有组织科研的思想渊源与演进
+>
+> - **计划科学（思想源头）**
+>
+>   布哈林提出计划科学思想，构成有组织科研的早期概念起点 (Graham, 1967, p. 57)。
+>
+> - **规划科学（理念成型）**
+>
+>   贝尔纳阐发规划科学理念，推动有组织科研思想成型 (贝尔纳, 2023, pp. 484–485)。
+>
+> - **[[Manhattan Project|曼哈顿计划]]（实践典范）**
+>
+>   第二次世界大战期间确立了跨学科、建制化集体攻关的实践典范，此后在大科学时代以高校为主要[[Champ|场域]]持续深化。
 
 > [!dimension] 高校有组织科研的三维学理界定
 > - **高校的场域属性（建构逻辑）**

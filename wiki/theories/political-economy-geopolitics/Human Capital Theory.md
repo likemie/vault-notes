@@ -7,7 +7,7 @@ aliases:
 summary: "将教育与技能投资视为提升劳动生产率与驱动内生经济增长的核心生产性投资之经济学理论；二战后经舒尔茨与贝克尔奠定微观与宏观基础，在冷战地缘博弈中成为经合组织（OECD）推行人力规划与世界银行构建跨国放贷指标帝国的理论支柱；尼曼与马滕斯（2018）等实证揭示其在当代被转化为 PISA 量化硬事实以确立经合组织全球认知权威与软治理机制"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 145
+theory_related_count: 148
 theory_related_level: 14
 theory_related_stars: "💎💎💎💎⭐⭐"
 theory_related_color: "#fef3c7"
@@ -67,6 +67,7 @@ related_concepts:
   - "[[Knowledge Transfer]]"
   - "[[Social Reproduction]]"
   - "[[Policy Borrowing]]"
+  - "[[Motivation Crowding-Out Effect]]"
   - "[[Effective Teaching]]"
   - "[[Determinism]]"
   - "[[Tacit Knowledge]]"
@@ -100,6 +101,7 @@ related_concepts:
   - "[[Social Economy]]"
   - "[[Globalised English Medium of Instruction Schools]]"
   - "[[New Quality Productive Forces]]"
+  - "[[Overeducation]]"
 related_theories:
   - "[[New Growth Theory]]"
   - "[[Panopticism]]"
@@ -171,10 +173,11 @@ related_arguments:
   - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
   - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
+  - "[[Argument_Zhang_Wei_2026_EDR]]"
 confidence: high
 status: completed
 created: 2026-09-08
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -328,7 +331,7 @@ updated: 2026-12-20
 > | 边际生产力提升命题 (Schultz, 1961; Bowen, 1964) | **生产力与收入溢价维度** 教育与技能投资是否实质性提升了边际生产率并带来可持续的收入溢价？ | 个体受教育年限、职业技能培训时长、明瑟收入回归系数、全要素生产率数据。 | 显著的文凭收益溢价支持人力资本积累解释；但若收入差距完全受制于家庭背景与文凭筛选，则提示存在信号理论或[[Social Reproduction\|社会再生产]]机制。 |
 > | 人力需求与规划合法化命题 (Parnes, 1962; [[Argument_Mattheou_2009_ScientificParadigm\|Mattheou, 2009]]) | **公共预算与规划合法化维度** 国家与决策者如何动员人力资本预测作为追加公共预算与推行制度重组的正当性工具？ | 国家教育五年规划文本、财政教育支出账目、议会听证辩论记录、人力预测模型报告。 | 决策者频繁援引潜在人才库短缺或经济腾飞指标，表明实证模型充当了推卸行政责任与掩盖价值决断的合法化借口。 |
 > | 跨国组织指标规制与软治理命题 ([[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]; [[Argument_Niemann_Martens_2018_GSP\|Niemann & Martens, 2018]]; [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon\|Pasias & Roussakis, 2009]]) | **指标帝国与硬事实软治理维度** 国际组织与超国家机构如何将教育过程简化为人力资本指标，并依托量化硬事实与无形投资话语行使跨国治理？ | 经合组织 PISA 测评量表、世行教育政策文件、欧盟里斯本战略指标与基准线报告、跨国[[Policy Borrowing\|政策借用]]文本。 | 国际组织将学生能力编码为知识经济生产要素并借排名激发本土改革联盟，或将教育支出重构为个体化无形资本投资，支持以硬事实与软法施展超国家治理的解释；但无法解释具有深厚人文教化传统的本土抵抗。 |
-> | 战略工程与实体流动网络命题 ([[Argument_Schnee_1978_RP\|Schnee, 1978]]; [[Argument_Fabrizio_Mowery_2005_REI\|Fabrizio & Mowery, 2005]]) | **专门工程人力资本流动维度** 重大战略项目与基础科研如何通过高素质科研人员的跨界实体流动驱动高技术产业优势？ | 空间/国防重大工程参与人员档案、大学科研课题受训研究生流向、企业间离职创业与专利流动数据。 | 关键人才高频由公共项目流向民用新兴产业，支持流动网络驱动产业竞争力的微观机理；若人才过度锁闭于保密系统，则提示存在挤出效应。 |
+> | 战略工程与实体流动网络命题 ([[Argument_Schnee_1978_RP\|Schnee, 1978]]; [[Argument_Fabrizio_Mowery_2005_REI\|Fabrizio & Mowery, 2005]]) | **专门工程人力资本流动维度** 重大战略项目与基础科研如何通过高素质科研人员的跨界实体流动驱动高技术产业优势？ | 空间/国防重大工程参与人员档案、大学科研课题受训研究生流向、企业间离职创业与专利流动数据。 | 关键人才高频由公共项目流向民用新兴产业，支持流动网络驱动产业竞争力的微观机理；若人才过度锁闭于保密系统，则提示存在[[Motivation Crowding-Out Effect\|挤出效应]]。 |
 > | 学习贫困与教学质量反思命题 ([[Argument_WorldBank_2019_Teach\|World Bank Group, 2019]]) | **微观课堂教学转化维度** 正规学校就学年限是否切实转化为一线课堂的高质量认知与学习产出？ | 教师课堂教学行为观察量表（如 Teach 工具）、基础识字与算术达标率、生均在校年限与真实学习年限偏差。 | 存在高入学率但大面积学习贫困，证实单纯外在硬件与年限投入无法自动转化为人力资本，支持微观[[Effective Teaching\|有效教学]]行为[[Determinism\|决定论]]。 |
 
 ---
@@ -457,3 +460,4 @@ updated: 2026-12-20
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出国家层面的传统人力资本理论回报预期在多国逐渐失效，促使新兴中产转向一级 [[Globalised English Medium of Instruction Schools|GEMIS]] 寻求更稳妥的升学与就业通道（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 92–93]]）。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 援引林毅夫（J. Y. Lin, 2006）科举考证，说明统一选拔考试如何将天才分流出数学与受控实验，阻断科学革命所需关键人力资本的积累（pp. 97–99）。
 > - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 基于 2012—2022 年中国 31 省面板数据发现，总体高等教育人力资本存量对[[New Quality Productive Forces|新质生产力]]无显著直接效应（$0.173$），唯研究生层次显著（$1.620$），须与教育及科技投入形成三元协同方能释放生产力增益。
+> - [[Argument_Zhang_Wei_2026_EDR|张炜和魏丽娜 (2026)]] — 将人力资本理论作为高等教育“度”的中观分析支柱，阐明人力资本积累须结合产业吸纳能力、全要素生产率与全生命周期非货币收益加以评价，不能仅以短期岗位匹配判定[[Overeducation|过度教育]]。
