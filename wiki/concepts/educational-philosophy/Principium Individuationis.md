@@ -30,7 +30,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -69,10 +69,10 @@ updated: 2026-12-19
 ---
 
 > [!concept-proposition] 命题二｜[[Friedrich Nietzsche|尼采]]在《悲剧的诞生》中借[[Apollonian and Dionysian|阿波罗与狄奥尼索斯]]之争重构个体化原理的防御功能与越界消解
-> **幻象防御与狂醉复归** 弗里德里希·尼采（Friedrich Nietzsche）承袭叔本华的个体化原理界定[[Apollonian and Dionysian|日神与酒神]]对立：阿波罗原则代表个体化秩序与抵御生存恐怖的防御梦境，狄奥尼索斯原则则在狂醉中撕破摩耶之幕，使个体如浪尖泡沫般消散并复归太一。
+> **梦境防御与迷醉复归** 弗里德里希·尼采（Friedrich Nietzsche）承袭叔本华的个体化原理界定[[Apollonian and Dionysian|阿波罗与狄奥尼索斯]]对立：阿波罗原则代表个体化秩序与抵御生存恐怖的防御性梦境，狄奥尼索斯原则则在迷醉中撕裂摩耶之幕，使个体如浪尖浮沫般消散并回归“太一”。
 
 > [!claim] Hammermeister, K.
-> **悲剧对个体化原理的仪式化驯服** 哈默迈斯特指出，尼采将雕塑、史诗等阿波罗艺术视为个体化幻象的最高表达，而希腊悲剧则通过音乐歌队与英雄梦境的张力在仪式中驯服酒神的毁灭性狂醉，使个体既能承受存在的恐怖又能复归存在统一体。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 139–141)]]
+> **悲剧对个体化原理的仪式化驯服** 哈默迈斯特指出，尼采将雕塑、史诗等阿波罗艺术视为礼赞个体凯旋的美丽幻象，而希腊悲剧则通过不分彼此的酒神歌队与阿波罗悲剧英雄形象的张力驯服酒神冲动，使人在英雄毁灭中重归万物为一的永恒本源而获形而上学慰藉。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 139–141)]]
 
 ---
 
@@ -80,7 +80,7 @@ updated: 2026-12-19
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **自我克服与主体转换** | 说明摆脱个体化幻象如何成为审美与同情的前提，并揭示个体与世界意志的分有断层 | 叔本华意志形而上学与解脱论分析 | [[Arthur Schopenhauer\|Schopenhauer]]; Hammermeister |
-> | **幻象防御与狂醉复归** | 阐明悲剧如何在阿波罗个体化秩序与狄奥尼索斯狂醉消解之间建立仪式化张力 | 尼采《悲剧的诞生》与早期悲剧美学 | [[Friedrich Nietzsche\|Nietzsche]]; Hammermeister |
+> | **梦境防御与迷醉复归** | 阐明悲剧如何在阿波罗个体化秩序与狄奥尼索斯迷醉消解之间建立仪式化张力 | 尼采《悲剧的诞生》与早期悲剧美学 | [[Friedrich Nietzsche\|Nietzsche]]; Hammermeister |
 
 ---
 
@@ -91,11 +91,11 @@ updated: 2026-12-19
 > | [[Veil of Maya]] | 概念 | 叔本华借印度哲学“摩耶之幕”比喻由个体化原理与时空因果织就的现象幻觉。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, p. 114)]] |
 > | [[Methexis]] | 概念 | 叔本华未能说明个体意志如何“分有”单一世界意志，重演了亚里士多德针对柏拉图分有说的经典诘难。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 114–115)]] |
 > | [[Asceticism]] | 概念 | 禁欲退隐是彻底否定意志、打破个体化幻象的终极途径，但仅极少数人可企及。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, p. 117)]] |
-> | [[Apollonian and Dionysian]] | 概念 | 尼采借个体化原理界定阿波罗梦境秩序，以狄奥尼索斯狂醉描绘个体化界限的撕裂。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 139–141)]] |
+> | [[Apollonian and Dionysian]] | 概念 | 尼采借个体化原理界定阿波罗梦境秩序，以狄奥尼索斯迷醉描绘个体化界限的撕裂。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 139–141)]] |
 > | [[Arthur Schopenhauer]] | 人物 | 将个体化原理确立为利己欲望、争战与存在痛苦的形而上学根源。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 114–117)]] |
 > | [[Friedrich Nietzsche]] | 人物 | 在《悲剧的诞生》中承袭并重构个体化原理，用以阐释希腊悲剧的审美张力。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 139–141)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch06|Hammermeister (2002)]] — 第 6 章析叔本华个体化原理、解脱三路径与“分有”断层；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采《悲剧的诞生》日神/酒神对该原理的重构（pp. 114–118, 139–141）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch06|第 6 章]]析叔本华个体化原理、解脱三路径与“分有”断层；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采《悲剧的诞生》阿波罗与狄奥尼索斯对该原理的重构（pp. 114–118, 139–141）。

@@ -40,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -79,10 +79,10 @@ updated: 2026-12-19
 ---
 
 > [!concept-proposition] 命题二｜克尔凯郭尔揭示唯美主义沉溺瞬间心境、将世界素材化并摧毁悲剧共同体根基
-> **瞬间依赖与他者敬意丧失** 审美主体拒绝作出伦理抉择而停留于中性心境，将他人与世界贬低为诗意建构的素材库，最终导致人格碎片化、孤独与悲剧艺术的消亡。
+> **瞬间依赖与他者敬意丧失** 审美主体拒绝作出伦理抉择而停留于中立状态与瞬间心境，将他人与世界缩减为诗意构设的素材库，最终导致人格支离破碎、孤独与悲剧艺术的消亡。
 
 > [!claim] Hammermeister, K.
-> **自我创造对悲剧艺术的瓦解** [[Søren Kierkegaard|索伦·克尔凯郭尔]]（Søren Kierkegaard）在《非此即彼》中批判审美生活方式让人完全陷入当下心境，阻断统觉统一性与德性习惯，使审美自由排斥尊重与义务；当现代个体丧失家庭、国家与族群纽带而“成为自身创造者”时，苦痛只剩个人悔恨，作为生活模式的唯美主义反而摧毁了作为[[Kunstformen|艺术形式]]的悲剧，同时与晚期[[Friedrich Nietzsche|尼采]]的“自我审美化”遥相呼应。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 132–135, 147)]]
+> **自我创造对悲剧艺术的瓦解** [[Søren Kierkegaard|索伦·克尔凯郭尔]]（Søren Kierkegaard）在《非此即彼》中批判审美生活方式让人竭力沉溺于当下心境，违背康德统觉统一性并令德性习惯失效，正如“审美自由排斥敬意，因为敬意意味着义务与约束”；当现代个体丧失家庭、国家与族群等实体性范畴而成为“自己的造物主”时，悲剧性罪责便萎缩为私人的罪过与懊悔，作为生活模式的唯美主义反而摧毁了作为艺术形式的悲剧，同时与晚期[[Friedrich Nietzsche|尼采]]的“自我审美化”遥相呼应。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 132–135, 147)]]
 
 ---
 
@@ -109,4 +109,4 @@ updated: 2026-12-19
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch06|Hammermeister (2002)]] — 第 6 章析叔本华唯美主义转向（pp. 126–127）；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析克尔凯郭尔审美批判与尼采自我审美化（pp. 132–135, 147）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]述卢卡奇批判祛魅社会的唯美主义者（p. 161）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch06|第 6 章]]析叔本华唯美主义转向（pp. 126–127）；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析克尔凯郭尔审美批判与尼采自我审美化（pp. 132–135, 147）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]述卢卡奇批判祛魅社会的唯美主义者（p. 161）。

@@ -45,7 +45,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-03
+updated: 2026-12-20
 ---
 
 ---
@@ -150,6 +150,7 @@ updated: 2026-11-03
 > - **日本自民党阻挠选举区重划（代议民主漂移典范）** 战后日本经历急剧的城市化与人口大规模向都市圈迁移，自民党为维持其传统农村基本盘，故意阻挠议会根据人口普查重新划分众议院选区；结果造成一人一票价值出现极度失衡（农村选票权重实质扩大数倍），在选举法文本未改的情形下实现对政权的超额掌控。[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, p. 17)]]
 > - **美国职业安全与劳工法律执行弹性（行政规制漂移典范）** 联邦《职业安全与健康法》（OSHA）与劳工关系法文本在长周期内保持不变，但保守派总统通过拒绝为监管机构追加预算、迟滞关键委员会空缺任命、发布内部裁量指引放松检查频次，任由通胀与新产业危险侵蚀既有标准，使劳工保护效力发生实质衰变。[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, p. 21)]]
 > - **肯尼亚土地凭证文书登记与骗徒悲剧（产权信用漂移典范）** 肯尼亚独立后建立现代土地登记凭证制度，但投机者与政客利用公众对官方盖章文件的盲信伪造地契；政治精英不仅不修补法律防伪漏洞，反而将提供司法保护作为政治寻租筹码，导致土地制度信用体系整体瓦解，演变为骗徒的悲剧。[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, pp. 13, 25)]]
+> - **17 世纪帕多瓦大学改革官制度的治理漂移（高等教育治理漂移案例）** 旨在整合资源、提升效率的大学改革官制度在 17 世纪发生明显漂移：[[University of Padua|帕多瓦大学]]掌握书籍出版与关键决策权的改革官常驻威尼斯且身兼要职、政务缠身，无暇深入了解校务实际，导致大学治理僵化与应对迟滞，加速意大利高等教育中心地位衰落。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
 ---
 
@@ -175,4 +176,5 @@ updated: 2026-11-03
 > - [[Argument_Streeck_Thelen_2005_OUP|Streeck and Thelen (2005)]] — 首次系统界定漂移机制，分析刻意疏于维护如何导致正式规则与现实世界发生脱节并引发实质侵蚀。（pp. 24–26）
 > - [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney and Thelen (2009)]] — 提出[[Theory of Gradual Institutional Change|渐进制度变迁理论]]，界定制度漂移在强否决与高裁量权语境下的生成机制与[[Symbionts|共生者]]行动逻辑。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 结合[[Historical Institutionalism|历史制度主义]]与[[Policy Instrumentation Theory|政策工具社会学]]，分析教育评估与问责工具如何在旧规则形式维持不变的情境下发生政策漂移。（pp. 251–252）
+> - [[Argument_Liu_Liu_2026_EDR|刘尧和刘宝存 (2026)]] — 以 17 世纪帕多瓦大学改革官常驻威尼斯、政务缠身脱离校务为例，揭示高校管理制度漂移如何导致治理僵化与应对迟滞。
 

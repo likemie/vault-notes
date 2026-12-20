@@ -37,7 +37,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 ---
@@ -81,24 +81,22 @@ updated: 2026-12-17
 ---
 
 > [!contrast-table] 所有命题归纳
-> | 命题 | 核心论点 | 关键机制与依据 | 理论旨趣 |
+> | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **命题一｜历史与逻辑的统一** | 说明艺术形式随精神阶段与媒介物质性递减而演变 | 精神自我认识进程决定象征、古典与浪漫形态的更迭（Hegel; [[Argument_Hammermeister_2002_Cambridge_Ch05\|Hammermeister, 2002]]） | 宏观艺术史分期与门类等级确立 |
-
----
-
-> [!critique|notitle] 外部批评
-> - **巅峰置中违背辩证上升律** 黑格尔弟子与[[Vittorio Hösle|赫斯勒]]（Vittorio Hösle, 1987）指出，把巅峰放在中间的古典型而让浪漫型沦为衰落，违背了辩证法不断上升的逻辑，且体系几乎略去 15 世纪后的文艺复兴与巴洛克艺术，因此主张把文艺复兴补充为真正的第三合题阶段。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 99, 101)]]
-> - **门类归并牵强与诗歌特权** 哈默迈斯特与赫斯勒指出，把诗歌抽离历史分期赋予全能地位会使古典雕塑与诗歌争夺最高荣誉，而把绘画与音乐、诗歌强行归为一类也割裂了视觉艺术的自然分组；赫斯勒据此建议重组为视觉艺术（客观）、音乐（主观）与诗歌戏剧（主体间性）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 101)]]
+> | **历史与逻辑的统一** | 说明艺术形式随精神自我认识阶段与媒介物质性递减而演变 | 宏观艺术史分期与门类等级确立 | Hegel, G. W. F.; Hammermeister, K. |
 
 ---
 
 > [!dev-timeline] 概念演变
-> - **1818–1829** — [[Georg Wilhelm Friedrich Hegel|黑格尔]]在柏林大学讲授美学，构建象征型、古典型与浪漫型三大艺术形式与门类物质性递减的平行双轴体系。
-> - **1830 年代** — [[Christian Hermann Weisse|魏塞]]（[[Christian Hermann Weisse]]）等学者对三段式展开修正，质疑巅峰置于古典时期的退化论偏向。
-> - **1987** — 赫斯勒（Vittorio Hösle）系统批判黑格尔三形态对 15 世纪后艺术的忽略与门类归并的牵强，提出以主体间性重组门类。
+> - **1818–1829 — 柏林美学讲演确立双轴体系** [[Georg Wilhelm Friedrich Hegel|黑格尔]]在柏林大学讲授美学，构建象征型、古典型与浪漫型三大艺术形式与门类物质性递减的平行双轴体系。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 97–101)]]
+> - **1830 年代 — 黑格尔学派的三段式修正** [[Christian Hermann Weisse|魏塞]]（Christian Hermann Weisse）等学者对三段式展开修正，质疑巅峰置于古典时期的退化论偏向。
+> - **1987 — 赫斯勒的门类与分期重构** [[Vittorio Hösle|赫斯勒]]（Vittorio Hösle）系统批判黑格尔三形态对 15 世纪后艺术的忽略与门类归并的牵强，提出以主体间性重组门类。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 99, 101)]]
 
 ---
+
+> [!critique|notitle] 外部批评
+> - **巅峰置中违背辩证上升律** 黑格尔弟子与赫斯勒（Vittorio Hösle, 1987）指出，把巅峰放在中间的古典型而让浪漫型沦为衰落，违背了辩证法不断上升的逻辑，且体系几乎略去 15 世纪后的文艺复兴与巴洛克艺术，因此主张把文艺复兴补充为真正的第三合题阶段。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 99, 101)]]
+> - **门类归并牵强与诗歌特权** 哈默迈斯特与赫斯勒指出，把诗歌抽离历史分期赋予全能地位会使古典雕塑与诗歌争夺最高荣誉，而把绘画与音乐、诗歌强行归为一类也割裂了视觉艺术的自然分组；赫斯勒据此建议重组为视觉艺术（客观）、音乐（主观）与诗歌戏剧（主体间性）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 101)]]
 
 > [!warning|limits] 适用局限
 > - **历史叙事的时代断裂与欧洲中心主义** 黑格尔的三段式高度依赖特定哲学预设，对古代东方艺术带有前艺术的进化论偏见，且跳过了文艺复兴至巴洛克时期的重要艺术实践。

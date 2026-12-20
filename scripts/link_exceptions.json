@@ -4067,6 +4067,34 @@
     {
       "sentence": "**高校的场域属性（建构逻辑）**",
       "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "**顶尖人才高密度涌现** 加州大学伯克利分校代管的劳伦斯伯克利国家实验室自 1931 年成立以来培养出 17 位诺贝尔奖得主 (Berkeley Lab, 2026)，剑桥大学卡文迪许实验室自 1871 年筹建至今涌现出 36 位诺贝尔奖得主 (Cavendish Laboratory, 2025)，均依托大任务牵引、大团队协同、大平台支撑的生态。",
+      "target": "wiki/concepts/educational-philosophy/Emergence.md"
+    },
+    {
+      "sentence": "**双重制度优势并存** 高校有组织科研嵌入国家战略科技力量体系同时具备战略响应、持续攻坚与成果转化的战略支撑功能，以及促进原始创新与顶尖人才涌现的人才涵育功能。",
+      "target": "wiki/concepts/educational-philosophy/Emergence.md"
+    },
+    {
+      "sentence": "**17 / 36** 劳伦斯伯克利国家实验室与剑桥大学卡文迪许实验室累计涌现的诺贝尔奖得主人数",
+      "target": "wiki/concepts/educational-philosophy/Emergence.md"
+    },
+    {
+      "sentence": "研究问题、战略科学家与组织平台本应形成以题定人、以人建平台的协同关系，落地时却割裂为攻克具体方向或技术（Q14）、院士或大团队“自己出题、自己答题”（X4）以及行政搭架子抱团争大项目（Q12, Q6）三条彼此抵触的路径。",
+      "target": "wiki/concepts/research-methodology/Research Question.md"
+    },
+    {
+      "sentence": "模仿既有成熟制度的惯性使一线实践滑向两类误读：一类将“有组织”等同于把大任务切碎再合编材料的还原论式的计划科研（G3, G6），忽视高校学科多样性；另一类以为聚齐人才、挂好牌子就能自动出成果（Q13），以建制外观替代实质组织功能。",
+      "target": "wiki/concepts/educational-philosophy/Mimesis.md"
+    },
+    {
+      "sentence": "case] 案例深描：告别计划科研误读，走向“鱼塘”式治理",
+      "target": "wiki/concepts/research-methodology/Rich and Thick Description.md"
+    },
+    {
+      "sentence": "case] 案例深描：实验室与学院如何拉锯与妥协",
+      "target": "wiki/concepts/research-methodology/Rich and Thick Description.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md": [
@@ -4077,6 +4105,36 @@
     {
       "sentence": "280）：尼古拉·哥白尼（Nicolaus Copernicus）先后求学博洛尼亚与帕多瓦并在费拉拉获法学博士学位；德西德里乌斯·伊拉斯谟（Desiderius Erasmus）于都灵大学获神学学位并访学多所意校。",
       "target": "wiki/facts/eu/Erasmus Programme.md"
+    }
+  ],
+  "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md": [
+    {
+      "sentence": "阐明古希腊悲剧的孕育机制与艺术门类谱系，追踪晚期向迷醉生理学与刚健自律伦理的话语转向（pp.",
+      "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "**反讽造成的疏离、孤独与排斥敬意** 审美人格否定外部世界向人提出的真实诉求，将世界缩减为仅供诗意构设的素材库，正如克尔凯郭尔在硕士学位论文《论反讽概念》（1841）中严厉抨击的浪漫派反讽态度。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "作为一种生活方式的审美，最终摧毁了作为崇高艺术形式的悲剧；欲复兴悲剧，现代人必须舍弃审美生活，在虔敬中重新从家庭与族群的母体诞育（pp.",
+      "target": "wiki/concepts/educational-philosophy/The Sublime.md"
+    },
+    {
+      "sentence": "作为一种生活方式的审美，最终摧毁了作为崇高艺术形式的悲剧；欲复兴悲剧，现代人必须舍弃审美生活，在虔敬中重新从家庭与族群的母体诞育（pp.",
+      "target": "wiki/concepts/educational-philosophy/Kunstformen.md"
+    },
+    {
+      "sentence": "**阿波罗原则（日神精神）** 象征日光、个体、理性与秩序，在生活中体现为亚里士多德所说的节制与谦抑（*sophrosyne*），外化为绘画的“素描造型”（*disegno*）、雕塑与史诗，受个体化原理支配而令个人在众人之中卓然自立。",
+      "target": "wiki/concepts/chinese-philosophy/Humility.md"
+    },
+    {
+      "sentence": "**阿波罗原则（日神精神）** 象征日光、个体、理性与秩序，在生活中体现为亚里士多德所说的节制与谦抑（*sophrosyne*），外化为绘画的“素描造型”（*disegno*）、雕塑与史诗，受个体化原理支配而令个人在众人之中卓然自立。",
+      "target": "wiki/concepts/comparative-education/Externalization.md"
+    },
+    {
+      "sentence": "希腊悲剧正是驯服酒神冲动的精妙创造：始于不分彼此的酒神歌队，歌队在阿波罗的形象世界中反复宣泄自我而孕育出悲剧英雄，英雄的毁灭则令人重归万物为一的永恒本源而获形而上学慰藉。",
+      "target": "wiki/concepts/educational-philosophy/Emergence.md"
     }
   ]
 }

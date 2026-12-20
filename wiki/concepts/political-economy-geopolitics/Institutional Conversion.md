@@ -56,7 +56,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-03
+updated: 2026-12-20
 ---
 
 ---
@@ -160,6 +160,7 @@ updated: 2026-11-03
 > - **19 世纪末德国手工业公会[[Apprenticeship|学徒培训]]制度的工业化转用（技能体系转换典范）** [[Kathleen Thelen|凯瑟琳·希伦]]（Thelen, 2004）考证表明，传统封建手工业同业公会培训制度在工业革命中得以完整保留，并被新兴机械与高端制造业资本家策略性转用，改造为现代[[German Dual Education System|德国双元制职业教育]]培训体系的基石。
 > - **法国 1981 年《奥鲁改革法》的资方反向转用（劳资博弈转换典范）** 密特朗左翼政府为强化工会车间地位颁布法律，但资方利用法律对员工表达权规定的模糊缝隙，成立直接向管理层汇报的内部车间委员会，反向架空了激进工会的垄断谈判权。[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, p. 27)]]
 > - **教育质量监测工具向市场问责与改制惩戒的功能转换（教育治理工具转换典范）** 安东尼·维格等（[[Argument_Verger_2019_Discourse|Verger et al., 2019, pp. 251, 253]]）考证表明，[[National Large-Scale Assessments|国家大规模评估]]（NLSA）最初在立法和行政规章中多以中立的“教学诊断”、“学情监测”与“校本支持”为法定宗旨；但在[[New Public Management|新公共管理]]改革推进中，在未修改测评成文规章的前提下，政策制定者策略性重新部署该工具，将其转用于家长[[School Choice|择校]]排位、[[Performance Pay|绩效工资]]挂钩与学校关停接管等强问责目标。在美国《不让一个孩子掉队》法案（[[No Child Left Behind Act 2001|NCLB]]）实践中，学业不达标学校的测验规程甚至被转用于撬动公立学校改制为[[Charter Schools|特许学校]]（Charter Schools），展现了政策工具在成文规则未改之下的深层制度转换。
+> - **15 至 17 世纪意大利大学聘任与要点教学的功能转换（高等教育史转换案例）** 15 世纪末起，博洛尼亚与锡耶纳等城市国家大学的师资聘任由公开延聘名师转向低薪且与地方贵族关系密切的本地教师并呈现世袭化倾向（锡耶纳 90% 教师为本地人）；17 世纪，原本保障教学进度与内容完整的要点教学退化为仅讲规定内容乃至仅作考点说明，最终在[[University of Padua|帕多瓦大学]]于 1664 年演化为官方要点讲授教师制度。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
 ---
 
@@ -176,10 +177,9 @@ updated: 2026-11-03
 
 ---
 
----
-
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Streeck_Thelen_2005_OUP|Streeck and Thelen (2005)]] — 首次系统界定转换机制，阐明行动者如何利用[[Rule Ambiguity|规则模糊性]]与情境变迁将既有制度转用于全新目标。（pp. 26–28）
 > - [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney and Thelen (2009)]] — 提出[[Theory of Gradual Institutional Change|渐进制度变迁理论]]，界定制度转换在弱否决与高裁量权语境下的生成机制与[[Opportunists|机会主义者]]策略逻辑。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 结合[[Historical Institutionalism|历史制度主义]]与[[Policy Instrumentation Theory|政策工具社会学]]，揭示[[National Large-Scale Assessments|国家大规模评估]]工具如何经历制度转换，由最初的教学诊断支持转变为市场化生源竞争与学校改制惩戒的治理机制。
+> - [[Argument_Liu_Liu_2026_EDR|刘尧和刘宝存 (2026)]] — 剖析 15 至 17 世纪意大利大学聘任制度向本地世袭垄断转换及要点教学向考点说明退化，揭示制度转换如何侵蚀学术活力。
 

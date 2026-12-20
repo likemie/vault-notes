@@ -78,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-11
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 > [!def] Institutional Layering
@@ -209,6 +209,7 @@ updated: 2026-12-17
 > - **智利基于测验问责体系的连续性制度层叠（教育治理工具分层累加案例）** 智利在[[Neoliberalism|新自由主义]]教育券体制之上，自 1988 年创设教育质量测度系统（[[SIMCE]]）起，历经 1995 年公开发布成绩单、1996 年叠加[[SNED|国家学校绩效评估系统]]（SNED）教师奖金挂钩，至 2008 年《[[Ley SEP|优惠学校补贴法]]》（SEP）进一步叠加针对弱势学生的学业改善协议与关停接管惩戒；三十年间在保留既有市场体制核心的前提下，通过在旧规则顶端不断层叠高利害绩效细则与规制工具，最终完成了由国家主导的强问责表现主义治理重塑。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 251, 257–258)]]
 > - **德国双元制职教系统在工业4.0下的规制修补与平台外挂** 德国在保持1969年《联邦职业培训法》法团主义全科职业原则不变的前提下，在联邦层面层叠附加标准化数字化资格模块与数字媒体指南，同时在传统学校与企业外层叠设立工业4.0能力中心与跨企业培训中心，通过边际增量吸收前沿技术实训需求并维系制度整体存续。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022, pp. 10–12)]]
 > - **荷兰住房法建筑规制执行史（多维时空感知）** 展现微观建筑承包商感知到的剧烈突变、中观部门长达二十年的渐进谈判与宏观百年法理框架的边际微调，证明变迁定性取决于主体的制度位置与时间跨度。[[Argument_VanDerHeijden_2011_Politics|(Van der Heijden, 2011, pp. 10–11)]]
+> - **文艺复兴至 17 世纪意大利大学的学科增设与规制叠加（高等教育治理层叠案例）** 面对人文主义新知，博洛尼亚等城市国家大学在评注法学既得利益护持下仅于既有体系旁侧增设少量人文讲席（1470–1471 学年人文 8 位对比法学 46 位），未触动核心治理结构；16 至 17 世纪，教皇皮乌斯四世在学术资格上叠加 1564 年天主教宣誓审查挤压非天主教生源，而威尼斯 1614 年禁考点说明与博洛尼亚 1586 年禁学期私教等叠加禁令则在需求压力下失效妥协。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
 > [!critique] 反面概念辨析案例：被当代学者误读为“制度层叠”的制度再生产与[[Path Dependence|路径依赖]]
 > - **互联网[[Composite-Standard Model|复合标准模型]]（Boas, 2007 概念错置案例）** 泰勒·博阿斯虽借用 Thelen 的层叠概念描述在 TCP/IP 核心之上累加 SMTP、HTTP、P2P 等应用层标准，但[[Jeroen van der Heijden|范德海登]]（[[Argument_VanDerHeijden_2011_Politics|Van der Heijden, 2011, pp. 13–14]]）明确指出这属于典型的概念泛化与错置——外围应用协议的繁荣不仅没有改变或侵蚀底层核心，反而通过网络外部性极大地推高了转换成本、死锁了技术核心。这一机制本质属于 **[[Path Dependence|路径依赖]]、制度再生产与制度加固（Institutional Reproduction & Reinforcement）**，与带来规则质变的制度层叠存在本质区别。
@@ -255,3 +256,4 @@ updated: 2026-12-17
 > - [[Argument_VanDerHeijden_2011_Politics|Van der Heijden (2011)]] — 跨学科审视 60 年间 166 篇期刊文献中层叠概念的演变传统，提炼行动者增厚、[[Regulatory Ratchet|规制棘轮]]与双重叠加三类演化支脉，并反思当代应用混淆变迁与再生产的边界偏误。
 > - [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney and Thelen (2009)]] — 将制度层叠定位于强[[Veto Possibilities|否决可能性]]与低[[Enforcement Discretion|执行裁量权]]制度语境，揭示[[Subversives|颠覆者]]在不触动旧规则前提下通过附加新规累积重塑体制逻辑。
 > - [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] — 运用制度层叠概念解释德国双元制职业教育系统在工业4.0冲击下的适应机制，揭示联邦政府通过增量层叠数字化附加资格与平行实训中心维系法团主义框架存续的[[Institutional Logics|制度逻辑]]（pp. 10–12）。
+> - [[Argument_Liu_Liu_2026_EDR|刘尧和刘宝存 (2026)]] — 揭示 15 至 17 世纪意大利大学以制度叠加增设少量人文讲席、附加 1564 年天主教宣誓审查及叠加私教与考点禁令，却未能阻止体制僵化与中心衰落。
