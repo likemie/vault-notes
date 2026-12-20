@@ -58,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -121,3 +121,4 @@ updated: 2026-12-12
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 深入剖析[[OECD|经合组织]]如何通过不断将[[Creativity|创造力]]、全球胜任力等前沿[[Construct|构念]]纳入 [[PISA]] 产品线，实现跨国评价帝国的自我再生产与治理[[Discourse|话语]]扩张。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 以中国学生在 PISA 科学素养居首但创造性思维受质疑为问题起点（耿超等, 2020），并援引 PISA 2022 发现说明阅读和数学素养是创造性思维发展的必要前提（徐瑾劼和施莱歇尔, 2024）。
