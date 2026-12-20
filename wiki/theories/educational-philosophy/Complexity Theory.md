@@ -8,7 +8,7 @@ aliases:
 summary: "一种将教育系统视为复杂适应系统的新兴研究范式，以非线性和整体论取代简单的线性因果模型，强调反馈、涌现、连接性和自组织等核心概念"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 60
+theory_related_count: 62
 theory_related_level: 6
 theory_related_stars: "💎💎"
 theory_related_color: "#fef3c7"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[School Inspection]]"
   - "[[Recontextualization]]"
   - "[[Total War]]"
+  - "[[Talent Diversity]]"
   - "[[Research Question]]"
   - "[[Rich and Thick Description]]"
   - "[[External Validity]]"
@@ -79,13 +80,14 @@ related_arguments:
   - "[[Argument_Torres_2022_KMModels]]"
   - "[[Argument_Torres_2022_BarriersMechanisms]]"
   - "[[Argument_Manitius_vanHolt_2019_BzS]]"
+  - "[[Argument_Wu_Li_2026_EDR]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 
 ---
@@ -122,6 +124,7 @@ updated: 2026-12-13
 > - **1990s — 复杂适应系统（CAS）与秩序[[Emergence|涌现]]** Waldrop (1992)、Lewin (1993)、Kauffman (1995) 与 Bak (1996) 将重心转向自组织、高阶涌现与自组织临界性。
 > - **2000s — 教育研究范式建构与方法论深化** 莫里森（Morrison, 2002a, 2008）将复杂性理论引入教育学；Kuhn (2007, pp. 172–173) 提出复杂性研究五大公理；Phelps 与 Graham (2010) 论证其与[[Action Research|行动研究]]的九处深度契合[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, p. 351)]]。
 > - **2010s 至今 — 计算模拟与多层级教育治理拓展** [[Agent-based Modelling|基于主体的建模]]（ABM）与[[Network Analysis|网络分析]]拓展检验路径；Best and Holmes (2010)、Burns & Köster (2016)、Mason (2016) 与 [[Argument_Torres_2022_KMModels|Torres (2022b)]]、[[Argument_Torres_2022_BarriersMechanisms|Torres (2022a)]] 将复杂适应系统确立为[[Knowledge Mobilisation|知识动员]]与跨国证据生态（[[OECD]] 37 个系统）的元透镜；[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019)]] 结合 Honig (2006) 剖析德语区中层机构界面阻滞与学校[[Absorptive Capacity|吸收能力]]制约。
+> - **2026 — 拔尖创新人才培养的跨领域应用** [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]] 引入约翰·霍兰（John H. Holland）的复杂适应系统视角，将拔尖创新人才成长界定为具有非线性、滞后性与生态依赖性的高阶涌现过程，提出“做大分母”的生态冗余逻辑，并据此推导出二元门控成长动力学框架。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 44–45)]]
 
 ---
 
@@ -155,6 +158,12 @@ updated: 2026-12-13
 
 > [!example|notitle]
 > 德国二十年教育监测[[Total War|总体战]]略（[[Gesamtstrategie zum Bildungsmonitoring|KMK Gesamtstrategie]]）与全州学业统测（[[Vergleichsarbeiten|VERA]]）在单体学校层面出现成效缺失（mangelnde Effekte），反证脱离中层机构界面协调与学校内部吸收能力建设的线性数据治理难以转化为课堂改进[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9–11)]]。
+
+> [!theory-proposition] 命题四｜拔尖创新人才成长遵循复杂适应系统的非线性、滞后性与生态依赖机制，须以“做大分母”的冗余生态替代单一线性筛选
+> 务凯和李永鑫援引约翰·霍兰（John H. Holland）的复杂适应系统理论指出，拔尖创新人才的能力生成呈现显著的非线性与时间滞后性，早期标准化成绩难以可靠预测成年后的原创突破，且系统演化对初始条件与环境交互高度敏感。在功利化“掐尖”与单一轨道筛选下，过早压缩[[Talent Diversity|人才多样性]]与探索缓冲会破坏创新涌现所需的生态冗余；唯有坚持非功利取向、在更广覆盖面上扩大自由探索群体基数（“做大分母”），方能提升高阶原创突破跨过临界相变的总体概率。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 44–45)]]
+
+> [!example|notitle]
+> 在拔尖创新人才培养实践中，若长期依赖小学至高中阶段的竞赛与分数分层筛选并集中资源加速训练，虽能提高阶段性考试表现，却可能将思维发散、大器晚成者在早期排除在外；相反，保留宽松的跨学科探索空间与多元容错生态，才能为后期非线性相变提供持续的群体基础[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 43–45)]]。
 
 ---
 
@@ -221,3 +230,4 @@ updated: 2026-12-13
 > - [[Argument_Torres_2022_BarriersMechanisms|Torres (2022a, pp. 118–119)]] — 结合经合组织 37 个教育系统实证调查，论证复杂系统思维在破除机制孤岛中的作用并反思实证赤字。
 > - [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019, pp. 9–12)]] — 引入政策执行复杂性理论（Honig, 2006），分析德语区监测治理中研训督导界面与学校吸收能力的非线性互动，关联 [[Transfer Science]]。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021, pp. 111–112, 121–122)]] — 援引教育复杂系统视角解释全学区技术改革（[[Baltimore County Public Schools|BCPS]] [[Students and Teachers Accessing Tomorrow|STAT]]）穿越多重组织过滤器的非线性动态与形成性反馈价值。
+> - [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026, pp. 44–45)]] — 运用霍兰的复杂适应系统视角阐释拔尖创新人才成长的非线性、滞后性与“做大分母”生态冗余逻辑，为二元门控成长动力学与非功利取向提供元理论依据。

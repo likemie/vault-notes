@@ -4,13 +4,13 @@ aliases:
   - 自我决定理论
   - 自决理论
   - SDT
-summary: "当代人类动机与人格的核心宏观理论，主张个体具有追求自主性、胜任感与归属感三大基本心理需求的内在成长倾向，构筑了从无动机、外在动机到内在动机的自决连续体，广泛应用于教育环境设计与人机协同学习赋能。"
+summary: "当代人类动机与人格的核心宏观理论，主张个体具有追求自主性、胜任感与归属感三大基本心理需求的内在成长倾向，构筑了从无动机、外在动机到内在动机的自决连续体，广泛用于解释教育环境支持、人机协同学习动机与功利化评价的动机挤出效应。"
 type: theory
 theory_field: "educational-psychology"
-theory_related_count: 34
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 40
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/educational-psychology
   - motivation
@@ -18,31 +18,36 @@ tags:
   - autonomous-motivation
   - educational-technology
 related_concepts:
+  - "[[Creativity]]"
   - "[[Paradigm]]"
   - "[[Surface and Deep Learning]]"
   - "[[Student Motivation]]"
   - "[[Academic Achievement]]"
   - "[[Affective Outcomes]]"
   - "[[Student Engagement]]"
-  - "[[Self-Efficacy]]"
+  - "[[Intrinsic vs Extrinsic Motivation]]"
   - "[[Causality]]"
+  - "[[Man-Computer Symbiosis]]"
+  - "[[Engineering-Oriented Cultivation Paradigm]]"
+  - "[[Self-Efficacy]]"
   - "[[Academic Engagement]]"
-  - "[[Scaffolding]]"
-  - "[[AI Agent in Education]]"
-  - "[[Learner Autonomy]]"
-  - "[[Epistemic Stances]]"
-  - "[[Ontology]]"
-  - "[[Epistemology]]"
-  - "[[Metacognition]]"
-  - "[[Intelligent Tutoring Systems]]"
-  - "[[Independent Variable]]"
+  - "[[Literature Review]]"
+  - "[[Research Question]]"
+  - "[[The Interesting]]"
   - "[[Variable]]"
+  - "[[Intelligent Tutoring Systems]]"
+  - "[[Unit of Analysis]]"
+  - "[[Learning Strategies]]"
+  - "[[Metacognition]]"
+  - "[[Non-Utilitarian Orientation]]"
+  - "[[Academic Anxiety]]"
+  - "[[AI Agent in Education]]"
+  - "[[Scaffolding]]"
+  - "[[Learner Autonomy]]"
+  - "[[Academic Procrastination]]"
   - "[[Alienation]]"
   - "[[Working Memory]]"
-  - "[[Intrinsic vs Extrinsic Motivation]]"
-  - "[[Man-Computer Symbiosis]]"
-  - "[[Champ]]"
-  - "[[Generative Artificial Intelligence]]"
+  - "[[Operationalization]]"
   - "[[Cultural Relativism]]"
 related_theories:
   - "[[Behaviorism]]"
@@ -50,71 +55,83 @@ related_theories:
   - "[[Cognitive Load Theory]]"
 related_methods:
   - "[[Meta-analysis]]"
+  - "[[Effect Size]]"
   - "[[Questionnaire]]"
   - "[[Qualitative Interview]]"
-  - "[[Effect Size]]"
 related_instruments: []
 related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Chen_Cheung_2025_ERR]]"
+  - "[[Argument_Wu_Li_2026_EDR]]"
 confidence: high
-status: draft
+status: active
 created: '2026-09-05'
-updated: 2026-11-15
+updated: 2026-12-20
 ---
-
-（自我决定理论）
 
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** 人类行为的内在驱动力、心理成长动机，以及环境支持对个体健康、高阶认知投入与积极学业体验的促进与阻碍机制。
-> - **理论问题** 克服[[Behaviorism|行为主义]]刺激-反应论将人视为被动受赏罚驱动的局限，阐明内在自发动力如何萌发，以及外在规约如何内化为自决行为。
+> - **解释对象** 人类行为的内在驱动力、心理成长动机，以及社会与技术环境对个体自主投入、高阶认知参与、[[Creativity|创造性]]表达与心理健康的促进或阻抑机制。
+> - **理论问题** 克服[[Behaviorism|行为主义]]刺激—反应论将人视为被动受赏罚驱动的局限，阐明内在自发动力如何萌发、外部要求如何内化为自决行为，以及控制型外在奖惩为何会削弱既有内在兴趣。
 > - **理论类型** 宏观动机心理学与人格发展理论（Macro-theory of Human Motivation and Personality）。
-> - **知识位置** 由 Edward L. Deci 和 Richard M. Ryan 于 20 世纪 70–80 年代确立，是当代教育心理学、学习科学与教育技术领域最具影响力的动机[[Paradigm\|范式]]之一。
+> - **知识位置** 由爱德华·德西（Edward L. Deci）与理查德·瑞安（Richard M. Ryan）于 20 世纪 70–80 年代确立，是当代教育心理学、学习科学与教育技术领域最具影响力的动机[[Paradigm|范式]]之一，常与[[Control-Value Theory|控制-价值理论]]及[[Cognitive Load Theory|认知负荷理论]]形成互补。
 
-> [!claim] 核心主张
-> 自我决定理论主张，人是具有整合性自我发展潜能的主动有机体；其高质量的行为投入、[[Surface and Deep Learning\|深层学习]]与心理繁荣，取决于社会或技术环境在多大程度上支持其**自主性（Autonomy）**、**胜任感（Competence）** 与**归属感（Relatedness）** 这三大基本心理需求；在教育技术情境中，当工具从外在控制转向提供自适应选择、即时正向反馈与无评判交互时，学生的[[Student Motivation|学习动机]]便能沿自决连续体内化为强大的自主投入。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 2, 16)]]
+> [!claim] 核心判断
+> 自我决定理论主张，人是具有整合性成长倾向的主动有机体，其高质量的行动投入、[[Surface and Deep Learning|深层学习]]与创造性表现，取决于外部社会或技术环境能否满足**自主性（Autonomy）**、**胜任感（Competence）** 与**归属感（Relatedness）** 三大基本心理需求；当教育情境提供自主选择、结构化反馈与低威胁支持时，[[Student Motivation|学习动机]]可沿自决连续体内化为持久的自主投入，反之若长期施加控制型外部奖惩与功利化考核，则会抬升外在因果知觉、挤出内在动机并诱发意义感枯竭。[[Argument_Chen_Cheung_2025_ERR|(Chen & Cheung, 2025, pp. 2, 16)]]; [[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, p. 43)]]
 
 > [!citation-card] 关键表述
-> 这一对[[Academic Achievement\|学业成绩]]和[[Affective Outcomes\|情感动机]]维度的显著促学效应，有力支持了自我决定理论与[[Control-Value Theory\|控制-价值理论]]，凸显了生成式 AI 如何满足学习者的基本心理需求（即自主性、胜任感与归属感）并促进[[Student Engagement\|学习投入]]。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, p. 16)]]
+> 这一对[[Academic Achievement|学业成绩]]和[[Affective Outcomes|情感动机]]维度的显著促学效应，有力支持了自我决定理论与[[Control-Value Theory|控制-价值理论]]，凸显了生成式 AI 如何满足学习者的基本心理需求（即自主性、胜任感与归属感）并促进[[Student Engagement|学习投入]]。[[Argument_Chen_Cheung_2025_ERR|(Chen & Cheung, 2025, p. 16)]]
 >
 > *First, the pronounced effects on academic achievement and affective-motivational outcomes support self-determination theory and control-VALUE theory, while highlighting how Gen-AI satisfies learners' psychological needs (i.e., autonomy, competence and relatedness) and fosters engagement (Guay, 2022; Pekrun, 2006).*
 
 ---
 
-> [!entry-map] 关键概念与理论构件
->
-> | 构件 | 类型 | 在理论中的功能 |
-> |:-----|:-----|:--------------|
-> | **基本心理需求（Basic Psychological Needs）** | 概念 | 理论的核心内核；设定了自主性（自我决定感）、胜任感（[[Self-Efficacy\|自我效能]]与掌握感）与归属感（人际连接与心理安全）作为人类动机与健康发展的必需养分。 |
-> | **自决连续体（Self-Determination Continuum）** | 分类 | 构筑行为动机的谱系；沿自决程度从左至右依次划分为：无动机（Amotivation） $\to$ 外在调节 $\to$ 内摄调节 $\to$ 认同调节 $\to$ 整合调节 $\to$ 内在动机（Intrinsic Motivation）。 |
-> | **认知评价子理论（CET）** | 机制 | 阐述外部奖赏、反馈与评价事件如何通过影响个体的胜任感和感知因果轨迹（Perceived Locus of [[Causality]], PLOC）来促进或破坏内在动机。 |
-> | **有机整合子理论（OIT）** | 机制 | 解释学习者如何将原本乏味但有价值的外在学业规范与任务要求逐步内化为自我认同的一部分。 |
-> | **基本心理需求量表（BPNS）** | 方法 | 心理测量工具；在教育中用于定量评估课堂、教师行为或数字化学习环境对三项心理需求的满足程度。 |
+> [!theory-origin] 提出者如何形成理论
+> - **提出者与原始文本** 爱德华·德西（Edward L. Deci）于 1971 年在索玛立方块实验中发现外部金钱奖励会削弱内在动机，随后与理查德·瑞安（Richard M. Ryan）在 1985 年合著 *[[Intrinsic vs Extrinsic Motivation|Intrinsic Motivation]] and Self-Determination in Human Behavior* 系统确立自我决定理论，并于 2000 年在 *American Psychologist* 形成经典综合框架（转引自 [[Argument_Chen_Cheung_2025_ERR|Chen & Cheung, 2025]] 与 [[Argument_Wu_Li_2026_EDR|务凯, 李永鑫, 2026, p. 43]]）。
+> - **原初问题** 行为主义强化理论预设外部奖赏总会稳定增强目标行为频率，却无法解释为何对本就充满兴趣的活动施加物质奖赏或严格监控后，个体在奖励撤除时反而丧失继续参与的意愿。
+> - **理论资源与材料** 整合有机体发展心理学、归因与感知因果轨迹（Perceived Locus of [[Causality]], PLOC）研究，以及一系列实验室行为实验与跨学段课堂干预实证。
+> - **形成路径** 由外部奖励破坏内在动机的“认知评价”实验发现起步，逐步扩展出涵盖有机整合、因果定向与基本心理需求的多子理论体系，将动机分析由“数量强弱”转向“自主与控制的质量谱系”。
+
+> [!dev-timeline] 理论版本与贡献
+> - **1971–1975 — 认知评价子理论萌芽** Deci 通过索玛立方块实验揭示外部物质奖赏对内在动机的破坏作用，提出感知因果轨迹转移机制。
+> - **1985 — 宏观理论体系确立** Deci 与 Ryan 出版 *Intrinsic Motivation and Self-Determination in Human Behavior*，将内在动机、外在动机内化与人格发展整合为统一框架。
+> - **2000 — 教育与跨领域综合扩展** Ryan and Deci (2000) 在 *American Psychologist* 系统界定三大基本心理需求与自决连续体，推动 SDT 广泛进入课堂教学与心理健康研究。
+> - **2024–2025 — [[Man-Computer Symbiosis|人机协同]]与生成式 AI 教育应用** [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025)]] 通过高等教育[[Meta-analysis|元分析]]证实，生成式 AI 对大学生[[Affective Outcomes|情感动机]]具有中到大[[Effect Size|效应量]]（$g^+ = 0.617$），说明低评判、自适应的[[Man-Computer Symbiosis|人机协同]]环境能够有效满足三项基本心理需求。[[Argument_Chen_Cheung_2025_ERR|(Chen & Cheung, 2025, pp. 10, 16)]]
+> - **2026 — 拔尖创新人才培养中的动机挤出机制应用** [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]] 运用 SDT 剖析[[Engineering-Oriented Cultivation Paradigm|工程化培养范式]]下功利化评价对内在动机的系统性挤压，指出外部控制性考核在奖励消失后易诱发“空心病”与高校“大二低潮”，并将其纳入二元门控成长动力学的内在动机阈值约束。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 43, 47, 49)]]
 
 ---
 
-> [!proposition-chain] 核心命题一｜环境对三大基本心理需求的满足直接决定了个体动机的高质量激发与维持
-> - **前提一** 人类天生具有探索环境、掌握技能和发展统整自我的主动倾向，但这并非无条件发生，而需要特定的环境滋养。
->   > [!evidence-grid]- 证据
->   > - **经典实证证据** Deci and Ryan (2000) 跨文化与跨学段[[Meta-analysis\|元分析]]证实，自主支持型教学环境显著提高学生的[[Academic Engagement\|学业投入]]与概念理解深度。
->   > - **AI 促学元分析实证** [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] 证实生成式 AI 对大学生[[Affective Outcomes\|情感动机]]状态产生中到大效应（$g^+ = 0.617$），即时自适应互动显著满足了学习自主性与胜任感。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 10, 16)]]
-> - **前提二** 自主性（体验行为出自自我意志）、胜任感（体验应对挑战的能力）与归属感（体验被理解与接纳）构成了人类不可或缺的三大心理维生素。
-> - **推导** ① 外部环境支持自主、胜任与归属 $\to$ ② 学习者的基本心理需求得到满足 $\to$ ③ 激发出由内在兴趣驱动的自主机能（Autonomous Functioning），从而达成深层认知与持久学业投入。
+> [!theory-constructs] 关键概念与理论构件
+>
+> | 构件 | 类型 | 在理论中的功能 |
+> |:-----|:-----|:--------------|
+> | **基本心理需求（Basic Psychological Needs）** | 概念 | 理论的中心概念；设定自主性（自我决定感）、胜任感（[[Self-Efficacy\|自我效能]]与掌握感）与归属感（人际连接与心理安全）作为人类动机与健康发展的必需心理养分。 |
+> | **自决连续体（Self-Determination Continuum）** | 分类 | 构筑行为动机的质量谱系；沿自决程度由低到高依次划分为无动机（Amotivation）、外在调节、内摄调节、认同调节、整合调节与[[Intrinsic vs Extrinsic Motivation\|内在动机]]。 |
+> | **认知评价子理论（CET）** | 机制 | 阐述外部奖赏、反馈与评价事件如何通过改变个体的胜任感体验与感知因果轨迹（PLOC），进而增强或削弱内在动机。 |
+> | **有机整合子理论（OIT）** | 机制 | 解释学习者如何将原本缺乏直接趣味但具长远价值的外部任务要求逐步内化为自我认同的一部分。 |
+> | **基本心理需求量表（BPNS）** | 方法 | 心理测量工具；在教育实证研究中用于定量评估课堂、教师行为或数字化学习环境对三项心理需求的满足与挫败程度。 |
 
-> [!proposition-chain] 核心命题二｜外在动机能够通过社会化认同与内化过程转化为高度自决的自主调节
-> - **前提一** 绝大多数学校教育任务并非完全由纯粹的“乐趣”驱动，必须包含外在的价值规范与纪律要求。
-> - **前提二** 个体具有将外部价值标准吸纳为自我构成部分的内在同化机制（Organismic Integration）。
->   > [!evidence-grid]- 证据
->   > - **内化梯度模型** Ryan and Deci (2000) 实验表明，在解释任务重要性、承认学习困难并给予选择权时，外在动机成功跃迁为认同调节与整合调节。
-> - **推导** ① 外部规约在富有共情与支持的环境中被传达 $\to$ ② 学习者理解任务对个人长远发展的工具性价值（认同调节） $\to$ ③ 行为规约与个人核心价值观彻底融合（整合调节） $\to$ ④ 形成等同于内在动机的强劲学习动能。
+---
 
-> [!proposition-chain] 核心命题三｜控制型外部压力会削弱感知因果轨迹并诱发认知退缩或防御性妥协
-> - **前提一** 当个体感到行为由外部奖惩、监督或权威意志强迫控制时，其感知因果轨迹由内部转向外部（External PLOC）。
-> - **前提二** 外部控制破坏了自决感与[[Self-Efficacy\|自我效能感]]，导致个体将注意力由任务本身的理解转向逃避惩罚或追求外部符号。
-> - **推导** ① 教师中心的高权力控制或惩罚性考核 $\to$ ② 挫伤学习者的自主性与归属感 $\to$ ③ 诱发表面顺从、应试套路甚至抵触退缩；反之，在人机交互中，低评判威胁界面打破了传统控制壁垒。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 13, 18)]]
+> [!theory-proposition] 命题一｜社会与技术环境对自主性、胜任感与归属感的满足直接决定自主型动机的生成与维持
+> 自我决定理论采取有机体辩证观（Organismic-Dialectic Perspective），认为个体天生具有探索环境、掌握技能与整合自我的成长倾向，但这一倾向必须依托特定社会文化或技术环境的持续滋养才能转化为现实行为。当环境同时支持自主性（体验行为出自自我意志）、胜任感（在适度挑战中获得有效掌握反馈）与归属感（体验被理解、尊重与心理安全）时，学习者更容易形成由内在兴趣驱动的自主机能，进而促进深层概念理解与持续[[Academic Engagement|学业投入]]。[[Argument_Chen_Cheung_2025_ERR|(Chen & Cheung, 2025, pp. 10, 16)]]
+
+> [!example|notitle]
+> [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025)]] 的高等教育元分析显示，生成式 AI 对大学生[[Affective Outcomes|情感动机]]产出具有中到大效应（$g^+ = 0.617$）：学生可自主决定提问主题与交互节奏、借助即时分步反馈建立胜任感，并在无评判压力的对话中获得安全体验，从而显著提升[[Student Engagement|学习投入]]。[[Argument_Chen_Cheung_2025_ERR|(Chen & Cheung, 2025, pp. 10, 16, 18)]]
+
+> [!theory-proposition] 命题二｜外在动机可在共情与自主支持环境中通过认同调节与整合调节内化为高度自决的行动动力
+> 学校教育中的大量学习任务源于课程标准与社会规范，难以完全依靠即时的纯粹趣味维持。有机整合子理论指出，个体具备将外部价值标准吸纳为自我结构的内化潜能：当教师或制度环境在共情理解的前提下阐明任务的个人意义、承认学习困难并保留适度选择空间时，学习者会逐步从被动服从的外在调节过渡到理解工具价值的认同调节，直至将行为要求与核心价值观融为一体的整合调节，从而获得接近内在动机的持久投入质量。
+
+> [!example|notitle]
+> 示例：在高校研究方法必修课中，若教师仅以期末扣分强制要求学生完成[[Literature Review|文献综述]]，学生多停留在外在调节与应付状态；若教师结合学生自选的真实[[Research Question|研究问题]]说明方法训练的长远价值，并提供选题与进度自主权，学生更易将写作要求内化为认同调节或整合调节。
+
+> [!theory-proposition] 命题三｜控制型外部奖惩与功利化评价会抬升外在因果知觉、挤出内在动机，并诱发意义感缺失与心理退缩
+> 认知评价子理论指出，内在动机源于活动本身的挑战性与[[The Interesting|趣味性]]，并与创造性呈正相关；当外部环境高度依赖控制型奖惩、高利害排序或权威监督时，个体的感知因果轨迹会由内部转向外部（External PLOC），自主感与创造性随之受损，原有内在动机被外部功利目标持续挤出。一旦外部奖励或升学目标消失，缺乏内在支撑的动力系统容易迅速崩解，表现为表面顺从、应试套路、意义感缺失乃至“空心病”与学业倦怠。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 43, 47, 49)]]; [[Argument_Chen_Cheung_2025_ERR|(Chen & Cheung, 2025, pp. 13, 18)]]
+
+> [!example|notitle]
+> [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]] 在分析拔尖创新人才培养的[[Engineering-Oriented Cultivation Paradigm|工程化培养范式]]时指出，基础教育阶段持续的分数排行与竞赛功利激励会不断挤出学生的内在探究兴趣，导致部分高分学生在进入大学、外部高利害目标暂时撤除后出现意义感枯竭的“空心病”与“大二低潮”；在二元门控成长动力学中，这一挤出过程直接体现为内在动机[[Variable|变量]] $X_C(t)$ 跌破临界阈值而锁死创新增长。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 43, 47, 49)]]
 
 > [!mechanism-map]- 机制图
 > ```mermaid
@@ -141,62 +158,58 @@ updated: 2026-11-15
 >   C1 --> C2 & C3
 > ```
 
-> [!exegesis]- 教育研究例子
-> 在生成式 AI 介入的高校语言学习中，学生面对传统教师纠错往往产生强烈的评价焦虑与胜任感挫败（控制型环境）。当引入 ChatGPT 充当学习同伴时：
-> 1. **自主性赋能** 学生自定提问主题、对话轮次与探索节奏，摆脱了班级固定进度的束缚；
-> 2. **胜任感构建** AI 针对复杂的语法错误提供分步[[Scaffolding\|脚手架]]与即时改写建议，让学生体验到“微小进阶（Micro-success）”；
-> 3. **归属感与心理安全** 面对无情绪偏见、无打分压力的[[AI Agent in Education\|智能体]]，学生敢于暴露真实的语言缺陷（$g^+ = 0.617$ 的情感动机跃升）。这一教育情境完美印证了基本心理需求满足对[[Learner Autonomy\|自主学习]]动机的激活机制。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 16, 18)]]
+---
+
+> [!theory-use] 框架入口
+> - **研究问题** 适合回答课堂教学、评价制度、[[Intelligent Tutoring Systems|智能辅导系统]]或生成式 AI 环境为何提升或侵蚀学习者的持续投入、情绪体验与创造性表达，以及外在激励在何种条件下触发内化或动机挤出。
+> - **分析对象与单位** 以个体学习者的主观动机质量及其所处的课堂、师生/人机互动与制度评价情境为[[Unit of Analysis|分析单位]]，兼顾单次任务干预与跨学段纵向追踪。
+> - **需要的材料** 自决指数量表与基本心理需求量表（BPNS）等量化[[Questionnaire|问卷]]、自主支持型与控制型情境对比实验数据、师生或人机交互记录，以及深入学习体验的[[Qualitative Interview|质性访谈]]。
+> - **解释目标** 识别动机类型在自决连续体上的位置及三项需求的满足/挫败机制，避免将动机简单二元化为“有或无”；若要进一步推断高阶认知成效，仍需结合[[Learning Strategies|认知策略]]与学业表现证据。
+
+> [!theory-framework] 命题如何转化为分析维度
+>
+> | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
+> |:---------|:---------------|:-----------------|:-----------------|
+> | 基本心理需求满足机制（命题一）<br>[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 10, 16)]] | **三项需求支持度** 教学或技术环境是否提供选择空间、适度挑战反馈与低威胁互动？ | BPNS 量表得分、课堂/平台交互日志、学习者访谈中关于自主感、掌握感与安全感的表述 | 三项需求同时获得支持且伴随情感动机与持续投入提升，支持自主支持解释；高动机本身不能自动推出高阶[[Metacognition\|元认知]]调控 |
+> | 自决连续体与内化机制（命题二） | **动机质量与内化层级** 学习者参与任务是源于外部奖惩、愧疚压力，还是基于价值认同与内在兴趣？ | 自决调节分量表（外在/内摄/认同/整合/内在）、任务意义阐释记录、无监督情境下的持续参与行为 | 观察到外部要求在共情支持下转向认同或整合调节，支持有机整合解释；需区分表面顺从与真实价值认同 |
+> | 控制型评价与动机挤出机制（命题三）<br>[[Argument_Wu_Li_2026_EDR\|(务凯, 李永鑫, 2026, pp. 43, 47, 49)]] | **外部控制强度与挤出风险** 奖惩、排序与高利害考核是否抬升外在因果知觉并压缩[[Non-Utilitarian Orientation\|非功利]]探索空间？ | 评价制度文本、外部激励撤除后的学习行为变化、倦怠或“空心病”/“大二低潮”纵向追踪记录 | 若外部奖励撤除后探究意愿骤降且伴随控制感上升，支持动机挤出解释；需核查任务难度过载或资源匮乏等替代解释 |
+
+> [!exegesis]- 从理论到材料的一次完整分析
+> - **现象与问题** 在高校语言学习中，面对教师公开纠错与打分压力，学生常因[[Academic Anxiety|评价焦虑]]与胜任感挫败而回避表达；引入生成式 AI 作为对话伙伴后，其学习投入与情绪体验为何显著改善？
+> - **维度与材料** 结合 [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025)]] 的高等教育元分析结果，从三项心理需求切入观察：在自主性维度，学生自主决定提问主题、对话轮次与探索节奏；在胜任感维度，[[AI Agent in Education|智能体]]针对语法错误提供分步[[Scaffolding|脚手架]]与即时改写建议，帮助学生获得连续微成功；在归属感与心理安全维度，无情绪偏见、无打分威胁的交互降低了暴露语言缺陷的心理成本。
+> - **综合判读** 三项需求协同满足推动大学生[[Affective Outcomes|情感动机]]达到中到大效应（$g^+ = 0.617$），印证了低控制交互对[[Learner Autonomy|自主学习]]动机的激活作用。[[Argument_Chen_Cheung_2025_ERR|(Chen & Cheung, 2025, pp. 16, 18)]]
+> - **结论强度** 该分析能有力解释情感与动机状态的改善，但同一元分析也提示，若工具过度代劳而缺乏显性思维阻力，高情感动机并不能单独保证深层元认知监控的形成。
 
 ---
 
-> [!theory-stance] [[Epistemic Stances\|认识论立场]]
-> - **[[Ontology\|本体论]]** 采取有机体辩证观（Organismic-Dialectic Perspective）：人是具有主动整合倾向的生命系统，但其健康潜能的实现严格受制于外部社会文化语境的滋养或阻抑。
-> - **[[Epistemology\|认识论]]** 强调主观心理体验的客观真实性与实证可测性；拒绝将动机还原为单一外在行为频次，聚焦动机背后的质性结构（自决程度）。
-> - **方法含义** 倡导量化[[Questionnaire\|问卷]]（如自决指数量表、需求满足量表）、实验干预（控制型 vs 自主支持型指导语）与[[Qualitative Interview\|质性访谈]]相结合的混合研究取向。
-> - **不能直接推出的东西** 需求满足不能自动转化为认知策略的正确使用；高自主动机并不等于自发掌握了高级思维与[[Metacognition\|元认知监控]]（例如 [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025)]] 揭示的高动机并不能阻止元认知惰性）。
-
-> [!theory-use] 如何用于研究
-> - **作为理论框架** 评估课堂环境、教学干预、[[Intelligent Tutoring Systems\|智能辅导系统]]（ITS）或生成式 AI 工具的“动机激励质量”，将自主、胜任、归属作为[[Independent Variable\|自变量]]或中介[[Variable\|变量]]。
-> - **作为分析工具** 在教育实证研究中充当机制解释链条，解释为何某种教学法能显著拉升[[Affective Outcomes\|非认知产出]]（AMS）。
-> - **作为批判视角** 揭示过度依赖外部代币奖励、严酷排行考核、高压惩罚所导致的深层动机腐蚀（Overjustification Effect）与学习[[Alienation|异化]]。
-> - **报告方式** 必须区分“外在动机的内化类型”，避免将动机简单二元对立为“有 vs 无”。
-
----
-
-> [!theory-boundary] 适用边界
-> - **适合解释** [[Student Engagement\|学习投入]]度、拖延行为、课程满意度、[[Self-Efficacy\|自我效能感]]、自适应学习环境设计、师生互动质量。
-> - **谨慎使用** 极端匮乏生存资源或重度认知障碍环境，需优先保障基础生理安全与认知负荷承载。
-> - **不适合解释** 纯粹的认知加工速度、[[Working Memory\|工作记忆]]容量限制、客观逻辑推理算法或知识表征结构（需结合[[Cognitive Load Theory\|认知负荷理论]]）。
-> - **常见误用** 误以为“支持自主就是完全放任自流（Laissez-faire）”；忽视了胜任感需要清晰的规则与结构化[[Scaffolding\|脚手架]]（Structure）作为支撑。
-
----
-
-> [!dev-timeline] 发展脉络
-> - **1971–1975 — 认知评价理论萌芽** Deci 发表经典索玛立方块实验，发现外部金钱奖励破坏了学生的内在动机，开启对自我决定机制的探索。
-> - **1985 — SDT 正式创立** Deci & Ryan 出版里程碑专著 *[[Intrinsic vs Extrinsic Motivation\|intrinsic motivation]] and Self-Determination in Human Behavior*，确立六大子理论体系。
-> - **2000 — 教育与健康领域大繁荣** Ryan & Deci 在 *American Psychologist* 发表当代经典综述，SDT 全面席卷教育心理学课堂动机研究。
-> - **2024–2025 — [[Man-Computer Symbiosis|人机协同]]与 AI 时代的新拓展** 扩展至人机协同学习[[Champ\|场域]]；[[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] 在 *Educational Research Review* 通过[[Meta-analysis\|元分析]]证实 [[Generative Artificial Intelligence\|GenAI]] 对大学生[[Affective Outcomes\|情感动机]]的大[[Effect Size\|效应量]]（$g^+ = 0.617$），实证确立了 SDT 在智能教育环境中的解释力。
+> [!theory-boundary] 局限性与适用边界
+> - **适合分析** [[Student Engagement|学习投入]]、[[Academic Procrastination|学业拖延]]、课程满意度、[[Self-Efficacy|自我效能感]]、师生互动质量、自适应人机学习环境设计，以及功利化考核引发的动机[[Alienation|异化]]。
+> - **成立条件** 需要获取学习者对环境控制性或支持性的主观感知数据，并结合具体任务与评价语境区分动机的质性调节类型。
+> - **解释不足** 不适合单独解释纯粹的认知加工速度、[[Working Memory|工作记忆]]容量限制、逻辑推理机制或知识表征结构，在复杂认知任务中需与[[Cognitive Load Theory|认知负荷理论]]联合使用；在极端生存资源匮乏或重度认知障碍情境下，也需优先保障基础生理安全与认知承载条件。
+> - **转化困难** 外部事件究竟被知觉为“控制性施压”还是“信息性反馈”，高度依赖个体既有经验与文化语境，跨情境测量与[[Operationalization|操作化]]易出现偏差。
+> - **不能直接推出** 心理需求满足与高自主动机不能自动等同于掌握高阶认知策略与[[Metacognition|元认知]]监控（如 [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025)]] 揭示的高情感动机与元认知惰性并存现象）；同时应避免将“自主支持”误解为放任自流（Laissez-faire），胜任感仍依赖清晰规则与结构化[[Scaffolding|脚手架]]。
 
 ---
 
 > [!debates] 理论争议
 >
 > > [!axis] 三大心理需求的跨文化普适性 vs [[Cultural Relativism|文化相对主义]]
-> > 争论西方个人主义文化中的“自主性”是否适用于集体主义东亚文化。
+> > 争论源于西方个人主义语境的“自主性”需求是否适用于强调关系和谐与集体义务的东亚文化。
 > >
-> > - **文化相对主义学者（Markus & Kitayama, 1991）** 认为集体主义社会更看重服从、义务与社会关系和谐，自主性并非首要需求。
-> > - **SDT 学者（Chirkov, Ryan et al.）** 澄清“自主（Autonomy）”不等于“独立（Independence）”；只要个体发自内心认同集体规范，集体主义行为同样是高度自决的。
+> > - **文化相对主义学者（Markus & Kitayama, 1991）** 认为集体主义文化更重视角色义务、社会和谐与相互依存，个人自主性居于次要位置。
+> > - **SDT 学者（Chirkov, Ryan et al.）** 区分“自主（Autonomy）”与“独立（Independence）”，主张只要个体发自内心认同集体规范，遵循集体期待同样属于高度自决的行动。
 >
-> > [!axis] 外部奖励与奖学金是“破坏动机”还是“提供信息”
-> > 争论[[Behaviorism|行为主义]]强化手段在教育系统中的合法性。
+> > [!axis] 外部奖励与奖学金是“挤出动机”还是“提供能力信息”
+> > 争论[[Behaviorism|行为主义]]强化手段在教育评价与激励体系中的合理边界。
 > >
-> > - **严格自决派** 警告外在控制性奖励会侵蚀长期的自发学习兴趣。
-> > - **功能强化派（Eisenberger et al.）** 认为与绩效水平挂钩的奖励能传达高胜任感信息，从而增强动机。
+> > - **严格自决派** 警告与任务完成强绑定的控制型奖励会转移因果知觉，侵蚀长期自发探索兴趣与创造性。
+> > - **功能强化派（Eisenberger et al.）** 认为与高绩效标准挂钩的奖励能够传递正向胜任感信息，在特定条件下反而增强动机。
 
 > [!critique] 批评索引
-> - [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025)]] — 实证指出，生成式 AI 虽然大幅满足了[[Affective Outcomes\|情感动机]]与自主感，但若缺乏显性思维阻力，高动机并不足以自发转化为高阶[[Metacognition\|元认知]]调控。
+> - [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025)]] — 实证指出，生成式 AI 虽然显著改善学习者的[[Affective Outcomes|情感动机]]与自主体验，但若缺乏显性思维阻力，高动机并不足以自发转化为高阶[[Metacognition|元认知]]调控。
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] — 在高等教育生成式 AI [[Meta-analysis\|元分析]]中运用自我决定理论，解释[[AI Agent in Education\|智能体]]作为平等人机伙伴如何通过满足学生的自主性、胜任感与低焦虑归属感，驱动大学生[[Affective Outcomes\|情感动机]]状态（$g^+ = 0.617$）的大幅跃升。
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025, pp. 2, 10, 16, 18)]] — 在高等教育生成式 AI [[Meta-analysis|元分析]]中运用自我决定理论，解释[[AI Agent in Education|智能体]]作为平等人机伙伴如何通过满足自主性、胜任感与低焦虑归属感，推动大学生[[Affective Outcomes|情感动机]]达到中到大效应（$g^+ = 0.617$）。
+> - [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026, pp. 43, 47, 49)]] — 运用自我决定理论的动机挤出机制，剖析功利化外部控制评价如何削弱自主感与创造性、诱发“空心病”与“大二低潮”，并以此支撑二元门控成长动力学中的内在动机门控变量 $X_C(t)$。

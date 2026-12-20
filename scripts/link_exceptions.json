@@ -3949,6 +3949,10 @@
     {
       "sentence": "**跨学科文献综合**",
       "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "BGD 框架综合四大代表性国际模型，并吸收顶级人才渐进发展、跨领域实践与个体—领域匹配研究启示 (Güllich et al., 2025)，提炼出五个开放可修正的关键变量。",
+      "target": "wiki/methods/qualitative/Framework Synthesis.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md": [
@@ -3979,6 +3983,20 @@
     {
       "sentence": "**推进人文、基础学科与科学教育的跨学科融合** 合理配置科学、人文与基础学科课时占比并优化资源分配，防止重科学轻人文；在科学课程中嵌入科学史、科技伦理等模块，以项目式学习和主题式课程开发文理交叉综合课程；依托科技节、人文讲坛、创新创业大赛与跨学科社团活动营造多学科交融的校园环境。",
       "target": "wiki/facts/singapore/Integrated Programme.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md": [
+    {
+      "sentence": "既有关于中国式现代化驱动力的文献偏重单一要素的线性作用，而教育科技人才一体化研究多停留在理论逻辑阐释阶段，缺少基于大样本面板数据的量化识别。",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "各地区研究与试验发展（Research and Development, R&D）人员全时当量",
+      "target": "wiki/concepts/comparative-education/Area Studies.md"
+    },
+    {
+      "sentence": "**实施区域差异化精准政策**",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
     }
   ]
 }

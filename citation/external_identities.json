@@ -9956,6 +9956,14 @@
       "seen_in": [],
       "title": "It’s time to learn  School institutions and returns to instruction time"
     },
+    "Barro & Lee, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "A new data set of educational attainment in the world, 1950-2010"
+    },
     "Barron, 1993": {
       "datasets": [
         "eef:extending-school-time"
@@ -14504,6 +14512,14 @@
         "wiki/arguments/journal-articles/The Economic Journal/Argument_Dustmann_2017_EconJ.md"
       ],
       "title": "Too Young to Leave the Nest: The Effects of School Starting Age"
+    },
+    "Black, 1966": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "The dynamics of modernization: A study in comparative history"
     },
     "Black, 1996": {
       "datasets": [
@@ -33179,14 +33195,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effect of creative drama based instruction on seventh grade students’ achievement in ratio and proportion concepts and attitudes toward mathematics."
-    },
-    "Deci & Ryan, 2000": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-psychology/Self-Determination Theory.md"
-      ],
-      "title": ""
     },
     "Decroly, 1929": {
       "doi": "",
@@ -81703,6 +81711,14 @@
       ],
       "title": "Scientist impact factor (SIF): A new metric for improving scientists' evaluation?"
     },
+    "Lipset, 1959": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "Some social requisites of democracy: Economic development and political legitimacy"
+    },
     "Lipsey & Hurley, 2009": {
       "doi": "",
       "isbn": "",
@@ -113249,6 +113265,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Education and Economy/Argument_Zong_Fan_Wang_2026_EduEcon.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md",
         "wiki/concepts/university-industry-collaboration/Learning Economy.md",
         "wiki/theories/political-economy-geopolitics/Human Capital Theory.md",
         "wiki/theories/political-economy-geopolitics/New Growth Theory.md"
@@ -149550,6 +149567,14 @@
       ],
       "title": "浙江与粤苏科技创新能力的比较及提升对策"
     },
+    "何玲, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "制度型开放与中国式现代化：基于创新要素配置与国内国际双循环联动的中介作用"
+    },
     "余婧然与谢爱磊, 2025": {
       "doi": "",
       "isbn": "",
@@ -149760,13 +149785,13 @@
       ],
       "title": "儿童精神哲学"
     },
-    "刘晓光与龚斌磊, 2022": {
+    "刘晓光和龚斌磊, 2022": {
       "doi": "",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
       ],
-      "title": ""
+      "title": "面向高质量发展的新增长分析框架、TFP测度与驱动因素"
     },
     "刘欣, 2003": {
       "doi": "10.19934/j.cnki.shxyj.2003.06.003",
@@ -149792,6 +149817,14 @@
         "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md"
       ],
       "title": "我国拔尖创新人才选拔与培养的路径研究——基于36所高校“强基计划”招生简章的文本分析"
+    },
+    "刘秉镰和高子茗, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "构建高水平社会主义市场经济体制保障中国式现代化的理论机理与实践路径"
     },
     "刘精明, 2006": {
       "doi": "10.15992/j.cnki.31-1123/c.2006.03.007",
@@ -150552,6 +150585,14 @@
       ],
       "title": ""
     },
+    "姜澄和郑刚, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "教育、科技、人才一体化：中国式现代化的战略选择——纪念“科教兴国”战略提出30周年"
+    },
     "孙希旦, 1989": {
       "doi": "",
       "isbn": "",
@@ -150567,6 +150608,14 @@
         "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md"
       ],
       "title": "基础学科拔尖人才思想政治教育的成效、问题与对策研究——以浙江大学强基计划为例"
+    },
+    "孙雨洁等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "教育、科技、人才一体化：理论逻辑与测度体系"
     },
     "孟照海, 2024": {
       "doi": "",
@@ -151029,6 +151078,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": "复杂适应系统应用领域研究展望"
+    },
+    "张炜等, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "教育、科技、人才一体化统筹推进中国式现代化的科学内涵与多重逻辑"
     },
     "张牧扬等, 2022": {
       "doi": "",
@@ -151654,6 +151711,14 @@
       ],
       "title": "推进拔尖创新人才的一体化选育"
     },
+    "曲永义, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "以科技创新引领新质生产力发展建设现代化产业体系"
+    },
     "曼纳斯, 2002": {
       "doi": "",
       "isbn": "",
@@ -151807,6 +151872,14 @@
       ],
       "title": "教育学知识生产的现代性危机及其后现代重构"
     },
+    "李成刚, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "绿色金融对经济高质量发展的影响"
+    },
     "李文烨和吕林海, 2025": {
       "doi": "",
       "isbn": "",
@@ -151889,6 +151962,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Li_2026_EDR.md"
       ],
       "title": "研究生教育在创新驱动经济增长中的作用"
+    },
+    "李靖华等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "区域创新系统视角下的区域重构研究：以长三角G60科创走廊为例"
     },
     "杜威, 1907": {
       "doi": "",
@@ -152354,6 +152435,14 @@
       ],
       "title": "如何完善拔尖创新人才发现和培养机制"
     },
+    "熊兴等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "中国式现代化水平测度、区域差异及动态演进：学习贯彻党的二十届三中全会精神"
+    },
     "熊彼特, 1942": {
       "doi": "",
       "isbn": "",
@@ -152479,6 +152568,14 @@
       ],
       "title": "《2009美国复苏与再投资法案》教育项目解读"
     },
+    "王文泽, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "以智能制造作为新质生产力支撑引领现代化产业体系建设"
+    },
     "王淑佳等, 2021": {
       "doi": "",
       "isbn": "",
@@ -152544,6 +152641,14 @@
         "wiki/persons/us/William W. Brickman.md"
       ],
       "title": ""
+    },
+    "甘泗群, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "数字经济、新型工业化与中国式现代化"
     },
     "用斯塔克, 1995": {
       "doi": "",
@@ -152943,6 +153048,14 @@
       ],
       "title": ""
     },
+    "胡湘永和廖文和, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "新质生产力视角下产学研深度融合人才培养的创新模式与协同机制"
+    },
     "胡瑞文等, 2014": {
       "doi": "",
       "isbn": "",
@@ -153141,6 +153254,14 @@
       ],
       "title": "直博生的就读体验与学业适应研究"
     },
+    "薛卉, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "教育、科技、人才一体化推进现代化的国际经验及其对中国的启示"
+    },
     "行为经济, 2024": {
       "doi": "",
       "isbn": "",
@@ -153180,6 +153301,22 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Li_2026_EDR.md"
       ],
       "title": "中国式现代化进程中教育、科技、人才的集成功能探析"
+    },
+    "解安和侯启缘, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "新发展阶段下的共同富裕探析：理论内涵、指标测度及三大逻辑关系"
+    },
+    "解永庆, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "区域创新系统的空间组织模式研究：以杭州城西科创大走廊为例"
     },
     "詹姆逊, 1991": {
       "doi": "",
@@ -153371,6 +153508,14 @@
       ],
       "title": "“诺奖”人才是如何涌现的——基于卡文迪许实验室组织发展史的研究"
     },
+    "赵红霞和朱惠, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "教育人力资本结构高级化促进经济增长了吗：基于产业结构升级的门槛效应分析"
+    },
     "赵腾和苏强, 2023": {
       "doi": "",
       "isbn": "",
@@ -153378,6 +153523,14 @@
         "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md"
       ],
       "title": "“强基计划”政策执行与效应实证研究——基于公共政策的创新和实施视角"
+    },
+    "赵若男和克甝, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "数字鸿沟与中国式现代化：理论分析与实证检验"
     },
     "起草团队与支持派专家, 2010": {
       "doi": "",
@@ -153474,6 +153627,14 @@
         "wiki/concepts/political-economy-geopolitics/Culture War.md"
       ],
       "title": ""
+    },
+    "郑刚和宋晓波, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "自觉内生型：中国教育现代化的新特征"
     },
     "郑玄和孔颖达, 2008": {
       "doi": "",
@@ -153858,6 +154019,14 @@
       ],
       "title": "世界教育强国的形成与发展——以英、法、德、美为例"
     },
+    "高婷和周巍, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
+      ],
+      "title": "数字中国建设对中国式现代化的影响研究"
+    },
     "高谢, 2000": {
       "doi": "",
       "isbn": "",
@@ -153951,7 +154120,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md"
+        "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
       ],
       "title": "教育-科技-人才耦合协调度研究——基于30个省级区域的实证分析"
     },
