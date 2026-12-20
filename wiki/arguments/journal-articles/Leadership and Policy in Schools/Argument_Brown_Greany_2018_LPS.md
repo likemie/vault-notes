@@ -26,7 +26,7 @@ title: "Argument_Brown_Greany_2018_LPS"
 argument_key: "Argument_Brown_Greany_2018_LPS"
 argument_display_title: "The evidence-informed school system in England: Where should school leaders be focusing their efforts? Leadership and Policy in Schools, 17(1), 115–137"
 argument_kind: "journal-article"
-argument_related_count: 61
+argument_related_count: 62
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -62,6 +62,7 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Epistemology]]"
   - "[[Paradigm]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Teaching to the Test]]"
   - "[[Curriculum Narrowing]]"
   - "[[Strategic Compliance]]"
@@ -103,7 +104,7 @@ related_theories:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 ---
 
@@ -251,7 +252,7 @@ updated: 2026-12-19
 这种双轨制度设计使学校领导者陷入了自主探究与行政问责的深层博弈之中。
 
 > [!tension] 自主改进诉求与高压问责机制的制度张力
-> - **自我改进系统的前提假设** 国际组织与学者强调，高自主权必须与高问责及高能力建设协同配套方能奏效（OECD, 2011, 2015; Ehren et al., 2014），学校唯有拥有充裕的时间、容错空间与信任机制，才能开展深层[[Reflective Thinking\|反思性探究]]。
+> - **自我改进系统的前提假设** 国际组织与学者强调，高自主权必须与高问责及高能力建设协同配套方能奏效（OECD, 2011, 2015; Ehren et al., 2014），学校唯有拥有充裕的时间、[[Institutional Tolerance for Failure|容错空间]]与信任机制，才能开展深层[[Reflective Thinking\|反思性探究]]。
 > - **高压问责现实的负面效应** 严苛的绩效评价体系极大压缩了学校的创新与试错空间，诱发[[Teaching to the Test|应试教学]]、[[Curriculum Narrowing|课程窄化]]与抢夺生源等[[Strategic Compliance|策略性合规]]行为（Cappon, 2015; Lubienski, 2009）；终结性测评数据压倒了一切形成性研究证据，阻碍了教学实践的实质改进（Karr et al., 2006; Supovitz, 2015）。
 
 > [!warrant]- 步骤一的推理桥梁

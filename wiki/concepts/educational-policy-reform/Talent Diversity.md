@@ -8,7 +8,7 @@ aliases:
 summary: "人群在先天禀赋、后天经验与志趣交互作用下形成的差异化能力谱系；在教育政策与拔尖创新人才培养分析中，该概念既用于衡量同质化教育体系对个体独特潜能的压制损耗，也从复杂适应系统与生态冗余视角说明做大分母、保护多样性对提升顶尖创新涌现概率的必要性。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -19,6 +19,9 @@ tags:
   - region/east-asia
 related_concepts:
   - "[[Side Effects]]"
+  - "[[Ecological Redundancy]]"
+  - "[[Innovation Ecosystem]]"
+  - "[[Emergence]]"
   - "[[Creativity]]"
   - "[[High-Stakes Testing]]"
   - "[[Homework]]"
@@ -27,11 +30,9 @@ related_concepts:
   - "[[Aptitude-treatment Interactions]]"
   - "[[Talent Suppression]]"
   - "[[Educational Homogenization]]"
+  - "[[Engineering-Oriented Cultivation Paradigm]]"
   - "[[Manufactured Scarcity]]"
   - "[[Academic Achievement]]"
-  - "[[Emergence]]"
-  - "[[Innovation Ecosystem]]"
-  - "[[Engineering-Oriented Cultivation Paradigm]]"
 related_theories:
   - "[[Complexity Theory]]"
 related_methods:
@@ -47,8 +48,8 @@ related_facts:
   - "[[TIMSS]]"
 related_arguments:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
-  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
   - "[[Argument_Wu_Li_2026_EDR]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
 confidence: medium
 status: active
 created: 2026-12-19
@@ -58,7 +59,7 @@ updated: 2026-12-20
 ---
 
 > [!def] Talent Diversity
-> **人才多样性（Talent Diversity）** 是指个体基于不同的先天禀赋与需求，在与后天经验持续交互后所形成的参差不齐、各具特长的能力与兴趣分布格局（Gardner, 1983, 1993; Reiss, 2004, 2008; Ridley, 2003; Rose, 2016; Sternberg, 1988）。[[Yong Zhao|赵勇]]（Yong Zhao）将该概念置于教育系统[[Side Effects|副作用]][[Analytic Framework|分析框架]]中，指出以统一标准和同质化为取向的教育制度虽然擅长提升少数核心科目的平均测验分数，却会系统性地削减人群中的人才多样性，进而削弱社会产生科学发现与技术创新所需的异质人才基础。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 97–101)]] 务凯和李永鑫进一步从复杂适应系统与生态冗余视角指出，人才多样性构成创新生态的宝贵冗余，唯有通过普惠性高质量教育做大潜在创新人才分母并保护多样性，才能提升顶尖创新人才[[Emergence|涌现]]的概率。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026, p. 45)]]
+> **人才多样性（Talent Diversity）** 是指个体基于不同的先天禀赋与需求，在与后天经验持续交互后所形成的参差不齐、各具特长的能力与兴趣分布格局（Gardner, 1983, 1993; Reiss, 2004, 2008; Ridley, 2003; Rose, 2016; Sternberg, 1988）。[[Yong Zhao|赵勇]]（Yong Zhao）将该概念置于教育系统[[Side Effects|副作用]][[Analytic Framework|分析框架]]中，指出以统一标准和同质化为取向的教育制度虽然擅长提升少数核心科目的平均测验分数，却会系统性地削减人群中的人才多样性，进而削弱社会产生科学发现与技术创新所需的异质人才基础。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 97–101)]] 务凯和李永鑫进一步从[[Complexity Theory|复杂适应系统]]与[[Ecological Redundancy|生态冗余]]视角指出，人才多样性构成[[Innovation Ecosystem|创新生态]]的宝贵冗余，唯有通过普惠性高质量教育做大潜在创新人才分母并保护多样性，才能提升顶尖创新人才[[Emergence|涌现]]的概率。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026, p. 45)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 强调个体潜能天然呈现多维且不均衡的“锯齿状剖面”（jagged profiles；又称参差剖面，汇总自 Gardner, 1983, 1993; Reiss, 2004, 2008; Ridley, 2003; Rose, 2016; Sternberg, 1988），无法用单一平均数或单一考试维度概括；社会创新需要容纳愿意偏离常规、挑战既有秩序的多元人才。

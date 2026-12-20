@@ -75,5 +75,6 @@ updated: 2026-11-17
 
 > [!example] 使用此方法的研究
 > - [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] — 在[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|第二章]]中阐释建构主义扎根理论分析设计，通过两阶段 62 名名校毕业生追踪个案，循环比对经验与理论猜想，提炼出目标掌控模式与直觉依赖模式实践图式（pp. 58–60）。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 对 4 类国家战略科技力量载体的 32 位受访者约 50 万字访谈文本开展开放式、主轴、选择性与理论编码，归纳出高校[[Organized Scientific Research|有组织科研]]嵌入过程的准入、规则与目标博弈框架。
 >
 

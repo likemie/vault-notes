@@ -8,7 +8,7 @@ aliases:
 summary: "一种将教育系统视为复杂适应系统的新兴研究范式，以非线性和整体论取代简单的线性因果模型，强调反馈、涌现、连接性和自组织等核心概念"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 62
+theory_related_count: 63
 theory_related_level: 6
 theory_related_stars: "💎💎"
 theory_related_color: "#fef3c7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Epistemic Governance]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Absorptive Capacity]]"
+  - "[[Ecological Redundancy]]"
   - "[[Feedback]]"
   - "[[Unit of Analysis]]"
   - "[[Teacher-as-Researcher]]"
@@ -124,7 +125,7 @@ updated: 2026-12-20
 > - **1990s — 复杂适应系统（CAS）与秩序[[Emergence|涌现]]** Waldrop (1992)、Lewin (1993)、Kauffman (1995) 与 Bak (1996) 将重心转向自组织、高阶涌现与自组织临界性。
 > - **2000s — 教育研究范式建构与方法论深化** 莫里森（Morrison, 2002a, 2008）将复杂性理论引入教育学；Kuhn (2007, pp. 172–173) 提出复杂性研究五大公理；Phelps 与 Graham (2010) 论证其与[[Action Research|行动研究]]的九处深度契合[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, p. 351)]]。
 > - **2010s 至今 — 计算模拟与多层级教育治理拓展** [[Agent-based Modelling|基于主体的建模]]（ABM）与[[Network Analysis|网络分析]]拓展检验路径；Best and Holmes (2010)、Burns & Köster (2016)、Mason (2016) 与 [[Argument_Torres_2022_KMModels|Torres (2022b)]]、[[Argument_Torres_2022_BarriersMechanisms|Torres (2022a)]] 将复杂适应系统确立为[[Knowledge Mobilisation|知识动员]]与跨国证据生态（[[OECD]] 37 个系统）的元透镜；[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019)]] 结合 Honig (2006) 剖析德语区中层机构界面阻滞与学校[[Absorptive Capacity|吸收能力]]制约。
-> - **2026 — 拔尖创新人才培养的跨领域应用** [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]] 引入约翰·霍兰（John H. Holland）的复杂适应系统视角，将拔尖创新人才成长界定为具有非线性、滞后性与生态依赖性的高阶涌现过程，提出“做大分母”的生态冗余逻辑，并据此推导出二元门控成长动力学框架。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 44–45)]]
+> - **2026 — 拔尖创新人才培养的跨领域应用** [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]] 引入约翰·霍兰（John H. Holland）的复杂适应系统视角，将拔尖创新人才成长界定为具有非线性、滞后性与生态依赖性的高阶涌现过程，提出“做大分母”的[[Ecological Redundancy|生态冗余]]逻辑，并据此推导出二元门控成长动力学框架。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 44–45)]]
 
 ---
 

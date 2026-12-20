@@ -10,10 +10,10 @@ aliases:
 summary: "在短期量化考评、同行评审偏好与就业不稳定压力倒逼下，科研人员（特别是青年学者）为维持学术生涯生存，理性选择迎合既有主流范式、追逐流行热点词汇并主动规避高风险探索的制度化学术适应策略。"
 type: concept
 domain: "higher-education"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/higher-education
   - theme/science-policy
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Transnational Education]]"
   - "[[Document]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Academic Precarity]]"
   - "[[Scientific Creativity]]"
   - "[[New Managerialism]]"
@@ -42,13 +43,14 @@ related_methods:
   - "[[Effect Size]]"
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[Recommendation-Based Graduate Admission System]]"
 related_arguments:
   - "[[Argument_Haubrock_2026_NHB]]"
 confidence: high
 status: active
 created: 2026-11-03
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 
 ---
@@ -134,7 +136,7 @@ updated: 2026-11-15
 ---
 
 > [!tension|notitle] 核心张力
-> - **范式规范与学术协作效能（蓝方）** 强调顺应既有理论范式与学科标准能够降低学术交流成本，确保研究成果具备可比性与方法学合规性。
+> - **范式规范与学术协作效能（蓝方）** 强调顺应既有理论范式与学科标准能够降低学术交流成本，确[[Recommendation-Based Graduate Admission System|保研]]究成果具备可比性与方法学合规性。
 > - **策略依从与学术平庸固化（红方）** 指出制度性强化的策略性依从诱发学术同质化与避险风气，扼杀了高风险探索与批判性质审。[[Argument_Haubrock_2026_NHB|(Haubrock et al., 2026)]]
 
 > [!warning|limits] 适用局限
@@ -149,7 +151,7 @@ updated: 2026-11-15
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Haubrock_2026_NHB\|Haubrock et al. (2026)]] | [[Transnational Education\|跨国高等教育]]机构与科研资助系统多源数据 | 综合[[Document\|文献]]证据与科学政策统计考察 | 高风险研究资助受挫率、行政文书负担与学术退出风险 | 包含高新颖性假说的高风险研究资助申请受挫率达 42%；项目书撰写与行政事务侵蚀科研人员约 35% 的工作时间；早期立项微弱落选导致学者永久退出学术界的风险增加 10% 以上 | 多国同行实证与官方报告汇编 | 证实了资助与考评体制中容错空间匮乏是逼迫学者选择策略性依从的关键客观约束 |
+> | [[Argument_Haubrock_2026_NHB\|Haubrock et al. (2026)]] | [[Transnational Education\|跨国高等教育]]机构与科研资助系统多源数据 | 综合[[Document\|文献]]证据与科学政策统计考察 | 高风险研究资助受挫率、行政文书负担与学术退出风险 | 包含高新颖性假说的高风险研究资助申请受挫率达 42%；项目书撰写与行政事务侵蚀科研人员约 35% 的工作时间；早期立项微弱落选导致学者永久退出学术界的风险增加 10% 以上 | 多国同行实证与官方报告汇编 | 证实了资助与考评体制中[[Institutional Tolerance for Failure\|容错空间]]匮乏是逼迫学者选择策略性依从的关键客观约束 |
 
 ---
 

@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: italy
 person_region: "italy"
-person_related_count: 8
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "c. 480"
 died: "548"
 lifespan: "c. 480–548"
@@ -31,11 +31,13 @@ related_concepts:
   - "[[Technological Republic]]"
   - "[[Document]]"
   - "[[Procedural Piety]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Scapegoat Mechanism]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Herman Nohl]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
 related_facts: []
@@ -44,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-10-30
+updated: 2026-12-20
 ---
 
 ---
@@ -62,7 +64,7 @@ updated: 2026-10-30
 ---
 
 > [!timeline] 生平与职涯
-> - **c. 480** 出生于意大利努西亚（Nursia，今诺尔恰）贵族家庭，青年时期赴罗马学习文学与修辞学。
+> - **c. 480** 出生于意大利努西亚（Nursia，今[[Herman Nohl|诺尔]]恰）贵族家庭，青年时期赴罗马学习文学与修辞学。
 > - **c. 500** 目睹罗马帝国解体后社会的道德沦丧与政治腐败，放弃世俗学业，隐居苏比亚科（Subiaco）洞穴修行。
 > - **c. 510–528** 在苏比亚科建立 12 座修道院社区；期间遭到当地嫉妒其声望的祭司弗洛伦蒂乌斯（Florentius）的严酷迫害（包括投毒面包与派遣裸女诱惑门徒破坏修会纯洁），本笃选择和平避让而非政治复仇。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 188–189)]]
 > - **529** 率众前往卡西诺山（Monte Cassino），建立著名的卡西诺山修道院，撰写《圣本笃会规》。
@@ -88,7 +90,7 @@ updated: 2026-10-30
 
 > [!influence-path] 影响路径
 > - **西方制度文明路径** 建立的修道院制度在蛮族入侵与帝国瓦解的黑暗时代保存了古典学术典籍、农业工程技术与理性法治火种，被史学界视为重构中世纪欧洲文明秩序的组织中枢。
-> - **政治伦理与现代治理批判路径** 在现代公共治理与技术政治语境中，圣本笃的道德自律成为批判“取消文化（Cancel Culture）”、网络暴力与[[Procedural Piety|程序虔敬]]猎巫的重要伦理资源；告诫治国者必须克制对争议实干家落井下石的冲动，为复杂人性的开拓者保留制度容错与救赎空间。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 188–189)]]
+> - **政治伦理与现代治理批判路径** 在现代公共治理与技术政治语境中，圣本笃的道德自律成为批判“取消文化（Cancel Culture）”、网络暴力与[[Procedural Piety|程序虔敬]]猎巫的重要伦理资源；告诫治国者必须克制对争议实干家落井下石的冲动，为复杂人性的开拓者保留[[Institutional Tolerance for Failure|制度容错]]与救赎空间。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 188–189)]]
 
 ---
 

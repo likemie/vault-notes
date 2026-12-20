@@ -10,7 +10,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
   - policy/workforce-development
 related_concepts:
   - "[[Competitiveness]]"
+  - "[[Ecological Redundancy]]"
   - "[[Berufsprinzip]]"
   - "[[Document]]"
   - "[[Apprenticeship]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-12-16
+updated: 2026-12-20
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-12-16
 >   完成原东德地区职业培训规程转轨，系统开发信息通信技术（ICT）等新兴现代服务业职业档案。
 >
 >   - **1999** 总部由柏林整体迁至波恩，扩大应用性实证监测与劳动力供需普查业务。
->   - **2005** 配合《联邦职业教育法》全面修订，精简培训规程更新程序，撤销研究所内部的联邦州委员会（Länder Committee）以消除审批冗余层级，建立针对新兴与快速变革行业的规程快速响应机制。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 254–255)]]
+>   - **2005** 配合《联邦职业教育法》全面修订，精简培训规程更新程序，撤销研究所内部的联邦州委员会（Länder Committee）以消除审批[[Ecological Redundancy|冗余层]]级，建立针对新兴与快速变革行业的规程快速响应机制。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 254–255)]]
 >
 > - **2011–至今** **工业 4.0 与数字化转型调适**
 >

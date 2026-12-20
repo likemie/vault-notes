@@ -22610,7 +22610,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-policy-reform/Ecological Redundancy.md"
       ],
       "title": "Complexity and robustness"
     },
@@ -54142,6 +54143,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-policy-reform/Top-Notch Innovative Talent.md",
         "wiki/concepts/learning-science-cognitive-science/Deliberate Practice.md"
       ],
       "title": "Recent discoveries on the acquisition of the highest levels of human performance"
@@ -82872,6 +82874,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
         "wiki/concepts/educational-philosophy/Determinism.md",
+        "wiki/concepts/educational-policy-reform/Ecological Redundancy.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md"
       ],
       "title": "Deterministic nonperiodic flow"
@@ -82934,7 +82937,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
-        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
+        "wiki/concepts/educational-policy-reform/Ecological Redundancy.md",
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md",
+        "wiki/concepts/educational-policy-reform/Top-Notch Innovative Talent.md"
       ],
       "title": "The frequency distribution of scientific productivity"
     },
@@ -85765,6 +85770,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-policy-reform/Institutional Tolerance for Failure.md",
         "wiki/persons/us/Gustavo Manso.md"
       ],
       "title": "Motivating innovation"
@@ -85974,6 +85980,7 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Chen_2025_HSSC.md",
         "wiki/arguments/journal-articles/Industrial and Corporate Change/Argument_Kattel_Mazzucato_2018_ICC.md",
+        "wiki/concepts/educational-policy-reform/Ecological Redundancy.md",
         "wiki/concepts/science-policy/Exploration-Exploitation in Science.md",
         "wiki/concepts/science-policy/Institutionalising Social Learning.md",
         "wiki/concepts/science-policy/Organizational Ambidexterity.md",
@@ -107462,7 +107469,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-philosophy/Negative Entropy.md"
       ],
       "title": "Order out of chaos: Man's new dialogue with nature"
     },
@@ -123125,7 +123133,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-policy-reform/Institutional Tolerance for Failure.md"
       ],
       "title": "Scientific creativity as constrained stochastic behavior: The integration of product, person, and process perspectives"
     },
@@ -139425,6 +139434,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-policy-reform/Ecological Redundancy.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md"
       ],
       "title": "Biodiversity and ecological redundancy"
@@ -149757,6 +149767,14 @@
       ],
       "title": ""
     },
+    "冯定国和吴江, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
+    },
     "冯树辉和周亚虹, 2024": {
       "doi": "",
       "isbn": "",
@@ -149877,6 +149895,14 @@
         "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md"
       ],
       "title": "兴发:一个教育学的中国概念"
+    },
+    "刘顺等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
     },
     "创刊背景与学术孤立反思, 2006": {
       "doi": "",
@@ -150235,7 +150261,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/higher-education/Sophomore Slump.md"
       ],
       "title": "大二低潮现象原因与对策"
     },
@@ -150267,7 +150294,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-psychology/Hollow Heart Disease.md",
+        "wiki/concepts/educational-psychology/Motivation Crowding-Out Effect.md"
       ],
       "title": "现代性视角下中国青年“空心病”的诊断与治疗"
     },
@@ -150622,6 +150651,14 @@
       ],
       "title": ""
     },
+    "姚怡帆和许正中, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
+    },
     "姜澄和郑刚, 2025": {
       "doi": "",
       "isbn": "",
@@ -150637,6 +150674,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
       ],
       "title": "礼记集解"
+    },
+    "孙景昊和姜朝晖, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
     },
     "孙棋和周鑫鹏, 2024": {
       "doi": "",
@@ -151055,7 +151100,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-psychology/Motivation Crowding-Out Effect.md"
       ],
       "title": "促进工作动机的有效路径：自我决定理论的观点"
     },
@@ -151153,6 +151199,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/china/Jiang Shigong.md"
+      ],
+      "title": ""
+    },
+    "彭小兵和彭洋, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
       "title": ""
     },
@@ -151894,6 +151948,14 @@
       ],
       "title": "政府—企业间人才配置与经济增长——基于中国地级市数据的经验研究"
     },
+    "李佳霖和董嘉昌, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
+    },
     "李军, 2018": {
       "doi": "",
       "isbn": "",
@@ -152072,6 +152134,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/china/Alan C. K. Cheung.md"
+      ],
+      "title": ""
+    },
+    "杨志和曹现强, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
       "title": ""
     },
@@ -152769,6 +152839,22 @@
       ],
       "title": ""
     },
+    "眭依凡等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
+    },
+    "瞿振元, 2026": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
+    },
     "石中英, 2017": {
       "doi": "",
       "isbn": "",
@@ -152953,6 +153039,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/educational-policy-reform/Nutley's Four-Dimension Framework for Research Uptake.md"
+      ],
+      "title": ""
+    },
+    "练宏, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
       "title": ""
     },
@@ -153733,6 +153827,14 @@
       ],
       "title": "中小学生作业负担如何影响创造性发展——基于SSES调查数据的实证分析"
     },
+    "钱春琳等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
+    },
     "钱晓烨等, 2010": {
       "doi": "",
       "isbn": "",
@@ -153886,6 +153988,14 @@
       ],
       "title": ""
     },
+    "陈思丞和孟庆国, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
+    },
     "陈景华等, 2020": {
       "doi": "",
       "isbn": "",
@@ -153992,6 +154102,14 @@
         "wiki/persons/australia/Anthony Welch.md"
       ],
       "title": "The limits of regionalism in Indonesian higher education"
+    },
+    "顾帅等, 2026": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
     },
     "马克思和恩格斯, 1995": {
       "doi": "",
@@ -154184,7 +154302,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-philosophy/Negative Entropy.md"
       ],
       "title": "基于熵与自组织理论的突发事件分析模型"
     }

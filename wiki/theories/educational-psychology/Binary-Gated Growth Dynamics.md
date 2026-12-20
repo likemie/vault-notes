@@ -9,7 +9,7 @@ aliases:
 summary: "基于复杂适应系统视角构建的拔尖创新人才成长分析框架，通过天赋、动机、健康、生态与机遇五类异质变量的阈值门控与协同涌现机制，揭示高竞争情境下风险置换如何诱发阈值击穿与高分低创。"
 type: theory
 theory_field: "educational-psychology"
-theory_related_count: 23
+theory_related_count: 26
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -23,15 +23,18 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Paradigm]]"
   - "[[Engineering-Oriented Cultivation Paradigm]]"
+  - "[[Qian Xuesen's Question]]"
   - "[[Variable]]"
   - "[[Non-Utilitarian Orientation]]"
-  - "[[Flow]]"
+  - "[[Ecological Redundancy]]"
+  - "[[Institutional Tolerance for Failure]]"
+  - "[[Diminishing Marginal Effect]]"
+  - "[[Threshold Hypothesis]]"
   - "[[Creativity]]"
   - "[[Open-Mindedness]]"
   - "[[Academic Achievement]]"
   - "[[Research Question]]"
   - "[[Student Motivation]]"
-  - "[[Threshold Hypothesis]]"
   - "[[Problem Finding]]"
   - "[[Homework]]"
   - "[[Student Engagement]]"
@@ -70,7 +73,7 @@ updated: 2026-12-20
 
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 务凯与李永鑫于 2026 年在《教育研究》发表《非功利的必然：拔尖创新人才的涌现逻辑与培养[[Paradigm|范式]]重构》，正式提出二值门控成长动力学（Binary-Gated Growth Dynamics, BGD）分析框架。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
-> - **原初问题** 基础教育与高等教育拔尖创新人才培养实践中，长期占主导的[[Engineering-Oriented Cultivation Paradigm|工程化培养范式]]以标准化筛选、强化训练和功利化评价为核心，造成学生身心耗损与探索动力萎缩，使钱学森之问与高分低创困境反复出现。
+> - **原初问题** 基础教育与高等教育拔尖创新人才培养实践中，长期占主导的[[Engineering-Oriented Cultivation Paradigm|工程化培养范式]]以标准化筛选、强化训练和功利化评价为核心，造成学生身心耗损与探索动力萎缩，使[[Qian Xuesen's Question|钱学森之问]]与高分低创困境反复出现。
 > - **理论资源与材料** 该[[Framework Synthesis|框架综合]]三类理论资源：一是约翰·霍兰（John H. Holland）阐释的复杂适应系统理论关于开放系统、非线性演化与整体[[Emergence|涌现]]的基本认识；二是国际人才发展研究的生态转向，包括约瑟夫·伦祖利（Joseph S. Renzulli）的三环理论、戴耘（David Yun Dai）的演化复杂性理论、瑞娜·苏博特尼克（Rena F. Subotnik）等提出的人才发展综合模型以及阿尔伯特·齐格勒（Albert Ziegler）等提出的资源导向路径；三是迈克尔·克雷默（Michael Kremer）的O型环理论关于高度互补复杂系统受制于最薄弱环节的生产函数直觉。
 > - **形成路径** 围绕高压竞争情境下创新过程何以发生连锁失稳这一核心问题，框架摒弃认知与非认知因素的静态二分，按系统运行功能提炼出五个连续状态[[Variable|变量]]，并引入二值阈值门控函数与协同涌现函数的乘积结构，将多因素相互制约与时间维度上的衰减过程直观表达出来。
 
@@ -85,7 +88,7 @@ updated: 2026-12-20
 > | 协同涌现函数 $\varphi(\cdot)$ | 机制 | 刻画全部关键条件保持于基本阈值之上时，五类变量相互作用所形成的整体创新潜能与协同[[Emergence\|涌现]]水平。 |
 > | 动力学变量四分法 | 分类 | 按系统功能将五个变量区分为累积型变量（$G$）、阈值型变量（$C$、$H$）、支撑型变量（$E$）与触发型变量（$O$），揭示不同条件对创新生成的异质作用。 |
 > | 阈值击穿与短板门控 | 机制 | 描述关键条件在长期高压与功利激励下逐步衰减并跌破 $\theta_i$，进而通过连乘结构使整体创新活动受阻或中断的动力学过程。 |
-> | [[Non-Utilitarian Orientation\|非功利导向]] | 机制 | 充当系统的冗余层、制度性容错机制与负熵来源，防止门控变量在短期绩效压力下持续受压并跌破阈值。 |
+> | [[Non-Utilitarian Orientation\|非功利导向]] | 机制 | 充当系统的[[Ecological Redundancy\|冗余层]]、[[Institutional Tolerance for Failure\|制度性容错]]机制与负熵来源，防止门控变量在短期绩效压力下持续受压并跌破阈值。 |
 
 ---
 
@@ -95,8 +98,8 @@ updated: 2026-12-20
 > [!example|notitle]
 > 在高度竞争的应试与竞赛轨道中，部分学生在逻辑推理与学科知识积累（$X_G$）上保持显著领先，但长期高负荷刷题与外部奖惩使其好奇心（$X_C$）和睡眠与情绪健康（$X_H$）持续下降并跌破基本阈值，结果外显分数依旧亮眼，却出现探究耐心下降、意义感流失、风险回避加剧与原创探索中断，呈现典型的高分低创与早慧衰减状态。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
 
-> [!theory-proposition] 命题二｜五类关键条件承担异质动力学功能，盲目加码累积型变量边际回报递减
-> 框架依据系统运行中的作用方式区分四类变量：以天赋潜能与知识积累为核心的累积型变量最易被标准化测评捕捉，但依据心理学阈值假说，智力达到一定水平后与[[Creativity|创造力]]的相关性迅速减弱，沿同一维度持续加码的边际收益显著下降；内在动机与好奇心以及身心健康构成阈值型变量，分别提供探索启动与维持的心理能量及认知活动的生物学前提，跌破阈值即触发门控失效；教育生态作为支撑型变量决定[[Open-Mindedness|开放性]]、多样性与容错空间；机遇触发作为触发型变量决定个体潜能能否在特定时点与具体问题或平台实现匹配激活，具有显著的时序敏感性。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
+> [!theory-proposition] 命题二｜五类关键条件承担异质动力学功能，盲目加码累积型变量[[Diminishing Marginal Effect|边际回报递减]]
+> 框架依据系统运行中的作用方式区分四类变量：以天赋潜能与知识积累为核心的累积型变量最易被标准化测评捕捉，但依据心理学[[Threshold Hypothesis|阈值假说]]，智力达到一定水平后与[[Creativity|创造力]]的相关性迅速减弱，沿同一维度持续加码的边际收益显著下降；内在动机与好奇心以及身心健康构成阈值型变量，分别提供探索启动与维持的心理能量及认知活动的生物学前提，跌破阈值即触发门控失效；教育生态作为支撑型变量决定[[Open-Mindedness|开放性]]、多样性与容错空间；机遇触发作为触发型变量决定个体潜能能否在特定时点与具体问题或平台实现匹配激活，具有显著的时序敏感性。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
 
 > [!example|notitle]
 > 示例：两所中学均开设拔尖创新实验班，甲校持续增加超前课程与高难度题海训练，试图单向拉高累积型变量；乙校在保障基础学科深度的同时，留出跨学科探究时间、心理恢复缓冲与开放课题平台。面对同一高阶科研实践机会（触发型变量），甲校学生因长期疲惫与动机耗竭难以投入开放问题，乙校学生因阈值型与支撑型条件保持稳健而更易激活原创探索轨迹。

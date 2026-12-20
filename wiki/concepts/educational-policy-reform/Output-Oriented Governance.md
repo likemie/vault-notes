@@ -12,7 +12,7 @@ aliases:
 summary: "指以最终实质成效与产出为核心裁判尺度的现代治理范式。在教育领域，表现为以国家质量标准、系统成效监测与数据反馈为核心，强调路径自主而非目标自主的调控模式；在国家战略与公共治理领域，表现为以物理世界实质成果（如建造战略重器、攻克疾病、消除犯罪）为最高衡量基准，反对以程序合规和道德表演替代实质战功的防卫型官僚主义。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 63
+related_count: 64
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Evidence-Based School Development]]"
   - "[[School Inspection]]"
   - "[[Praxis]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Knowledge Transfer]]"
   - "[[Operationalization]]"
   - "[[Sage]]"
@@ -96,7 +97,7 @@ related_theories:
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 ---
@@ -212,7 +213,7 @@ updated: 2026-12-18
 > **国家能力与战略产出裁判探讨** 探讨现代官僚体制为何容易滑入“重程序合规、轻实质产出”的虚妄虔敬，以及为何国家重大战略突破必须确立以物理世界成果为核心的实效优先治理。
 
 > [!claim] Karp, A. & Zamiska, N.; [[Lee Kuan Yew|Lee, K. Y.]]; Rickover, H.
-> **国家战略实效判准与[[Procedural Piety|程序虔敬]]批判** [[Alexander Karp|亚历山大·卡普]]与[[Nicholas Zamiska|尼古拉斯·扎米斯卡]]指出，西方公共治理深陷系统性功能障碍，核心在于领导者脱离了他们本应推进的实际成果。体制过度崇尚看似无可指摘的程序正义、透明性与形式合规，导致官员以“道德表演”掩盖深层战略无能，甚至借由微小合规瑕疵将海曼·里克弗（[[Hyman Rickover]]）这样的战略工程功臣打成替罪羊。卡普与扎米斯卡明确提出：产出导向治理必须坚守功利主义与实效主义底线，以建造潜艇、攻克绝症、消减犯罪与消除贫困等物理世界真实成果作为最高裁判尺度；必须借鉴[[Lee Kuan Yew|李光耀]]（Lee Kuan Yew）在新加坡确立的权责对称激励与实效考核，打破将公职人员视作苦行僧的圣徒迷思，为实干领袖提供充足的攻坚空间与制度容错，以此奠定[[Technological Republic|技术共和国]]的治理基石。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 181–183, 187–189)]]
+> **国家战略实效判准与[[Procedural Piety|程序虔敬]]批判** [[Alexander Karp|亚历山大·卡普]]与[[Nicholas Zamiska|尼古拉斯·扎米斯卡]]指出，西方公共治理深陷系统性功能障碍，核心在于领导者脱离了他们本应推进的实际成果。体制过度崇尚看似无可指摘的程序正义、透明性与形式合规，导致官员以“道德表演”掩盖深层战略无能，甚至借由微小合规瑕疵将海曼·里克弗（[[Hyman Rickover]]）这样的战略工程功臣打成替罪羊。卡普与扎米斯卡明确提出：产出导向治理必须坚守功利主义与实效主义底线，以建造潜艇、攻克绝症、消减犯罪与消除贫困等物理世界真实成果作为最高裁判尺度；必须借鉴[[Lee Kuan Yew|李光耀]]（Lee Kuan Yew）在新加坡确立的权责对称激励与实效考核，打破将公职人员视作苦行僧的圣徒迷思，为实干领袖提供充足的攻坚空间与[[Institutional Tolerance for Failure|制度容错]]，以此奠定[[Technological Republic|技术共和国]]的治理基石。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 181–183, 187–189)]]
 
 ---
 

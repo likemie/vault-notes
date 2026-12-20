@@ -12,7 +12,7 @@ subtype: policy
 region: russia
 fact_region: "russia"
 fact_kind: "policy"
-fact_related_count: 5
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -21,6 +21,7 @@ tags:
   - "policy/funding"
   - "region/russia"
 related_concepts:
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Early-Career Researchers]]"
   - "[[Scientific Autarky]]"
 related_facts:
@@ -32,7 +33,7 @@ related_persons:
 confidence: medium
 status: draft
 created: '2026-06-26'
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-11-11
 
 > [!pathways] 实施路径
 > - **行政整合** 官方宣称此举消除冗余、精简行政支出并整合科研规划，从而能更有力地保障重点学科的发展。
-> - **学术界的防御与适应** 随着多元资助渠道的合流，高校和研究所在科研立项中丧失了试错和容错空间，研究方向的评价极大程度受单一机构意图的控制。([[Argument_Dezhina_2022_ECO\|Dezhina & Egerev, 2022, p. 47]])
+> - **学术界的防御与适应** 随着多元资助渠道的合流，高校和研究所在科研立项中丧失了试错和[[Institutional Tolerance for Failure|容错空间]]，研究方向的评价极大程度受单一机构意图的控制。([[Argument_Dezhina_2022_ECO\|Dezhina & Egerev, 2022, p. 47]])
 
 ---
 

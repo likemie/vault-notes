@@ -12,7 +12,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Sunset Provisions]]"
   - "[[Paradigm]]"
   - "[[Little Science]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[University-Industry Collaboration]]"
   - "[[University-Based Research Center]]"
 related_persons:
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-11-19
 > [!debates] 核心争议与组织张力
 >
 > > [!axis] [[Big Science|大科学]]中心对[[Little Science|小科学]]个人自由探索的经费挤压争议
-> > 与 [[Engineering Research Centers|ERC]] 设立时类似，STC 在基础科学界同样引发激烈争辩：许多纯基础科学家批评，大额中心资助会将原本属于个人科学家自由探索的常规课题经费集中化，降低科学探索的多样性与容错空间。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 365–366)]]
+> > 与 [[Engineering Research Centers|ERC]] 设立时类似，STC 在基础科学界同样引发激烈争辩：许多纯基础科学家批评，大额中心资助会将原本属于个人科学家自由探索的常规课题经费集中化，降低科学探索的多样性与[[Institutional Tolerance for Failure|容错空间]]。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 365–366)]]
 >
 > > [!axis] 十年日落机制与基础研究漫长积累周期的张力
 > > 十年[[Sunset Provisions|日落条款]]迫使中心走向自筹自足，但在难以短期商业化的纯基础科学领域，中心在联邦资助终止后往往面临较工程类中心更为严峻的造血与维系挑战。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 369, 374)]]

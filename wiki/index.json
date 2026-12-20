@@ -7372,6 +7372,17 @@
     ]
   },
   {
+    "title": "Negative Entropy",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Negative Entropy.md",
+    "aliases": [
+      "负熵",
+      "负熵流",
+      "教育负熵",
+      "negentropy"
+    ]
+  },
+  {
     "title": "New Mythology",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/New Mythology.md",
@@ -10516,6 +10527,17 @@
     ]
   },
   {
+    "title": "Top-Notch Innovative Talent",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Top-Notch Innovative Talent.md",
+    "aliases": [
+      "拔尖创新人才",
+      "顶尖创新人才",
+      "杰出创新人才",
+      "top-notch innovative talents"
+    ]
+  },
+  {
     "title": "Transparency Bypass",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Transparency Bypass.md",
@@ -11136,6 +11158,16 @@
     ]
   },
   {
+    "title": "Hollow Heart Disease",
+    "type": "concept",
+    "path": "wiki/concepts/educational-psychology/Hollow Heart Disease.md",
+    "aliases": [
+      "空心病",
+      "价值观缺陷所致心理障碍",
+      "existential emptiness in youth"
+    ]
+  },
+  {
     "title": "IKEA Effect",
     "type": "concept",
     "path": "wiki/concepts/educational-psychology/IKEA Effect.md",
@@ -11247,6 +11279,17 @@
       "控制源",
       "内外控",
       "internal vs external control"
+    ]
+  },
+  {
+    "title": "Motivation Crowding-Out Effect",
+    "type": "concept",
+    "path": "wiki/concepts/educational-psychology/Motivation Crowding-Out Effect.md",
+    "aliases": [
+      "动机挤出效应",
+      "挤出效应",
+      "内在动机挤出",
+      "overjustification effect"
     ]
   },
   {
@@ -13568,6 +13611,16 @@
       "soft-money positions",
       "soft money faculty",
       "软经费教职"
+    ]
+  },
+  {
+    "title": "Sophomore Slump",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Sophomore Slump.md",
+    "aliases": [
+      "大二低潮",
+      "大二现象",
+      "大二低谷"
     ]
   },
   {

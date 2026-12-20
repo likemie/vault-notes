@@ -61,6 +61,7 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Tacit Knowledge]]"
   - "[[Literature Review]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Transnational Education]]"
   - "[[Output-Oriented Governance]]"
   - "[[Performativity]]"
@@ -98,14 +99,14 @@ sources:
 part_of:
 status: completed
 created: 2026-10-23
-updated: 2026-12-12
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Campbell_2026_JPCC"
 argument_key: "Argument_Campbell_2026_JPCC"
 argument_display_title: "Research and evidence use in education policy: supranational discourses, systemic conditions and implications for decision-making communities"
 argument_kind: "journal-article"
-argument_related_count: 61
+argument_related_count: 62
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -276,7 +277,7 @@ issuing_organization: ""
 
 > [!tension] 个体胜任力培训 vs 制度使能环境建设
 > - **胜任力进路（蓝方）** 将政策转化困难归结为公务员方法论素养不足，强调个人获取、评估、解读与转译证据的专业技能链条。
-> - **制度使能进路（红方）** 指出繁杂紧迫的政务日程、政党政治问责压力以及容错空间缺失才是决定证据利用成败的深层体制屏障。
+> - **制度使能进路（红方）** 指出繁杂紧迫的政务日程、政党政治问责压力以及[[Institutional Tolerance for Failure|容错空间]]缺失才是决定证据利用成败的深层体制屏障。
 
 > [!sub-claim] 3. 核心案例深度解构：全球实证霸权与地方行政现实的碰撞
 

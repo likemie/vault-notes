@@ -1,0 +1,69 @@
+---
+title: National Strategic Sci-Tech Strength System
+aliases:
+  - 国家战略科技力量体系
+  - 国家战略科技力量
+  - National Strategic Science and Technology Strength
+summary: "以提升国家创新体系整体效能为核心任务的多元建制化科研组织体系，涵盖国家实验室、全国重点实验室、重大科技基础设施与技术研究院等载体"
+type: concept
+tags:
+  - theme/science-policy
+  - level/higher-education
+  - region/china
+  - policy/science-and-technology
+related_concepts: []
+related_theories: []
+related_methods: []
+related_instruments: []
+related_persons: []
+related_facts: []
+related_arguments: []
+confidence: medium
+status: active
+created: 2026-12-20
+updated: 2026-12-20
+---
+
+---
+
+> [!def] National Strategic Sci-Tech Strength System
+> 国家战略科技力量体系（National Strategic Sci-Tech Strength System）是指中国以提升国家创新体系整体效能为核心任务、集中体现国家战略意志的多元建制化科研组织体系。在大国科技竞争与新一轮科技革命背景下，高校作为该体系的重要组成部分与制度枢纽，依托国家实验室、全国重点实验室、国家重大科技基础设施及先进技术研究院等组织载体推进[[Organized Scientific Research|有组织科研]]的体系化嵌入。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 面向国家重大战略需求与关键核心技术攻关的多主体、多层级复合科研组织体系，承担高水平科技自立自强的核心支撑功能。
+> - **用途** 构成考察中国高校[[Organized Scientific Research|有组织科研]]嵌入既有科研体制及新旧制度博弈的关键本土场域。
+> - **边界** 强调国家战略意志集中与建制化组织协同，区别于高校内部以单一院系和个体兴趣为边界的常规自由探索体系。
+
+---
+
+> [!feature] 四大高校嵌入组织载体
+> - **国家实验室（National Laboratories）** 高校主要以网点或教师双聘形式嵌入国家战略科技力量体系的关键载体，承担信息与通信工程、临床医学等重大战略领域攻关。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026)]]
+> - **全国重点实验室（National Key Laboratories）** 重组后成为中国高校履行国家使命、承担国家重大战略任务的核心机构，覆盖计算机、机械制造、生物医药与动力工程等关键学科。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026)]]
+> - **[[Megascience Installations|国家重大科技基础设施]]（Major National Science and Technology Infrastructure）** 由高校牵头建设的大型科研平台，为其面向学术前沿与产业需求开展体系化技术研发与集成攻关提供硬件支撑。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026)]]
+> - **先进技术研究院（Advanced Technology Research Institutes）** 聚焦国防军工及关键核心技术领域，是高校在自由探索之外践行“大兵团作战”范式的重要组织单元。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026)]]
+
+---
+
+> [!concept-proposition] 命题一｜高校在国家战略科技力量体系中承担衔接与整合多元组织载体的制度枢纽职能
+> **高校的制度枢纽角色** 高校既是国家战略科技力量的组成部分，也是贯通不同战略载体的核心衔接节点。
+
+> [!claim] 黄亚婷和潘仁同 (2026)
+> **多元载体的复合嵌套特性** 国家战略科技力量体系具有载体多元、国家意志集中的复合特征，而高校自身属于[[Loosely Coupled Systems|松散结合系统]]；当高校依托四大载体嵌入该体系时，须在学校、学院与载体之间建立清晰的职责边界、跨单位契约机制与非零和资源共享网络，方能将分散的学术资源转化为体系化的战略响应能力。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026)]]
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Organized Scientific Research]] | 概念 | 高校嵌入国家战略科技力量体系的核心科研组织方式。 |
+> | [[Big Science]] | 概念 | 国家战略科技力量体系是大科学范式在国家创新体系层面的制度化呈现。 |
+> | [[Megascience Installations]] | 概念 | 国家重大科技基础设施是高校嵌入国家战略科技力量体系的四类基本载体之一。 |
+> | [[Loosely Coupled Systems]] | 理论 | 解释高校组织特性与国家战略科技力量复合体系在制度对接中的结构张力。 |
+> | [[Opinions on Strengthening Organized Scientific Research in Universities]] | 事实 | 提出以强化国家战略科技力量建设作为加强高校有组织科研的首要任务。 |
+> | [[Double First-Class Initiative]] | 事实 | 政策建议将高校有组织科研嵌入国家战略科技力量体系的成效纳入“双一流”监测评估。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 以国家实验室、全国重点实验室、重大科技基础设施与先进技术研究院为样本，系统分析高校有组织科研嵌入该体系时的制度优势、三维博弈与治理进路。

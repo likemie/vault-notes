@@ -8,7 +8,7 @@ aliases:
 summary: "以标准化识别、分层分流、强化训练与节点考核为核心逻辑的人才培养取向，虽具操作便利性却与拔尖创新人才的复杂涌现规律存在深层张力。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,8 @@ related_concepts:
   - "[[Deliberate Practice]]"
   - "[[Emergence]]"
   - "[[Alienation]]"
+  - "[[Institutional Tolerance for Failure]]"
+  - "[[Qian Xuesen's Question]]"
   - "[[Language Skills]]"
   - "[[Innovation Ecosystem]]"
   - "[[Variable]]"
@@ -82,11 +84,11 @@ updated: 2026-12-20
 > **评价[[Alienation|异化]]与条件挤出** 功利化评价驱动学生、家长与学校结成以分数为硬通货的竞争共同体，通过动机异化、思维固化与时间剥夺三条路径削弱创新生成前提。
 
 > [!claim] [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]]
-> **动机挤出、范式陷阱与闲暇剥夺** 依据[[Self-Determination Theory|自我决定理论]]，控制性评价与外在奖惩提高外在因果知觉、削弱自主感，导致内在动机被挤出，外部奖励消失后极易出现意义感缺失与空心病；同时，围绕标准答案的重复训练固化既有解题范式，将错误视为须纠正惩罚的偏差，压缩创新必需的试错容错空间；此外，填满日程的学业竞争剥夺学生睡眠、心理闲暇与思维留白，削减问题酝酿与经验重组的冗余时间，阻碍从 0 到 1 的原创突破。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
+> **动机挤出、范式陷阱与闲暇剥夺** 依据[[Self-Determination Theory|自我决定理论]]，控制性评价与外在奖惩提高外在因果知觉、削弱自主感，导致内在动机被挤出，外部奖励消失后极易出现意义感缺失与空心病；同时，围绕标准答案的重复训练固化既有解题范式，将错误视为须纠正惩罚的偏差，压缩创新必需的试错[[Institutional Tolerance for Failure|容错空间]]；此外，填满日程的学业竞争剥夺学生睡眠、心理闲暇与思维留白，削减问题酝酿与经验重组的冗余时间，阻碍从 0 到 1 的原创突破。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
 
 ---
 
-> [!concept-proposition] 命题二｜工程化培养的制度错位构成钱学森之问长期难解的结构根源
+> [!concept-proposition] 命题二｜工程化培养的制度错位构成[[Qian Xuesen's Question|钱学森之问]]长期难解的结构根源
 > **制度运行与成长规律错位** 拔尖人才培养中的困境源于评价方式、培养节奏与组织机制三个维度上的系统性错位，使长周期开放探索让位于短期显性绩效。
 
 > [!claim] [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]]

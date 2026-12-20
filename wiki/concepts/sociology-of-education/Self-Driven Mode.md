@@ -7,7 +7,7 @@ aliases:
 summary: "毕业出路产生机制中的精英类型，以高策略能力与强价值信念结合为特征，既善于规划行动又具备深层自洽意义感支撑，倾向自主确立非工具性生涯目标。"
 type: concept
 domain: "sociology-of-education"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Creativity]]"
   - "[[Extracurricular Activities]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Multiculturalism]]"
   - "[[Adjustment to College]]"
   - "[[Self-Authorship]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-09
-updated: 2026-12-14
+updated: 2026-12-20
 ---
 
 ---
@@ -118,7 +119,7 @@ updated: 2026-12-14
 > **试错容错条件与批判性自主** 阐明家庭支持下的早期广泛试错与认知反思如何促成行动者的自我确立。
 
 > [!claim] Zheng, Y.
-> **社会性投入驱动的主体性形成** 郑雅君研究发现，自主驱动者的价值信念源于大学期间的主动探索与密集试错。优势家庭赋予的容错空间使其在低年级就能展开丰富的跨界实习与人际交往，尽早完成自我探寻；同时，面对学校宣导的主流价值观，他们保持批判性省思，从[[Multiculturalism|多元文化]]图式中汲取思想资源以构建自洽的个人哲学。这种早期的社会性投入与认知独立，为其毕业前夕从容笃定地做出长远规划奠定了坚实基础。[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|(Zheng, 2023, pp. 280–282)]]
+> **社会性投入驱动的主体性形成** 郑雅君研究发现，自主驱动者的价值信念源于大学期间的主动探索与密集试错。优势家庭赋予的[[Institutional Tolerance for Failure|容错空间]]使其在低年级就能展开丰富的跨界实习与人际交往，尽早完成自我探寻；同时，面对学校宣导的主流价值观，他们保持批判性省思，从[[Multiculturalism|多元文化]]图式中汲取思想资源以构建自洽的个人哲学。这种早期的社会性投入与认知独立，为其毕业前夕从容笃定地做出长远规划奠定了坚实基础。[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|(Zheng, 2023, pp. 280–282)]]
 
 ---
 

@@ -76,6 +76,7 @@ updated: 2026-11-26
 > - **2009–2013 — 反英雄叙事反思与非高层行动者转向** Lawrence et al.（2009, p. 5）批评将个体描绘成不受约束推进变革的英雄式叙事；Willmott（2011）强调日常惯例与制度创业的区别；Lawrence et al.（2013）呼吁关注非高层执行者的制度工作（据二手文献整理）。
 > - **2020 — 高校[[Technology Transfer|技术转移]]情境实证应用** 萨皮尔（Sapir, 2020）通过访谈将制度工作引入大学[[Professional Support Staff|专业支持人员]]研究，揭示技术转移官员在创设市场逻辑的同时开展维护工作以保护学术专业逻辑（据二手[[Literature Review|文献综述]]）。
 > - **2022–2024 — 边缘群体精英化与[[Knowledge Production|知识生产]]网络整合** 莫德尔（Modell, 2022）指出制度工作能揭示边缘行动者如何转变为能够强制推行自身规范的新精英，并支撑以过程和贡献为导向的影响力评估；[[Argument_DeJong_2024_SHE|de Jong & del Junco (2024, p. 1057)]]据此构建结合日常互动观察、战略草案追踪与[[Network Analysis|社会网络分析]]的高教研究议程。
+> - **2026 — 中国高校有组织科研嵌入式博弈扩展** [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]将制度创建、维持与挑战三维度转化为准入博弈、规则博弈与目标博弈分析框架，用于解释大科学范式嵌入中国高校传统小科学体制的动态过程。
 
 ---
 
@@ -137,3 +138,4 @@ updated: 2026-11-26
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 梳理 54 篇高校专业支持人员实证文献后指出仅 Sapir（2020）采用了制度工作框架，并系统设计结合日常互动观察、战略草案追踪与社会网络分析的[[Cumulative Innovation|后续研究]]路径。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 运用制度创建、维持与挑战三维框架，剖析中国高校[[Organized Scientific Research|有组织科研]]嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]过程中的准入、规则与目标博弈。

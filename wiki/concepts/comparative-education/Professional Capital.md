@@ -6,7 +6,7 @@ aliases:
 summary: "由安迪·哈格里夫斯和迈克尔·富兰提出的教师专业发展构念，整合人类资本、社会资本与决策资本三重视角，并在跨国政策扩散与新自由主义治理中被用于重塑教师自主、管理与网络化运作能力。"
 type: concept
 domain: "comparative-education"
-related_count: 41
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,7 +24,9 @@ related_concepts:
   - "[[Educational Level]]"
   - "[[Professional Judgment]]"
   - "[[Performance Pay]]"
+  - "[[Teacher Subject Matter Knowledge]]"
   - "[[Peer-Supported Learning]]"
+  - "[[Instructional Design]]"
   - "[[Technical Rationality]]"
   - "[[Paradigm]]"
   - "[[Epistemic Governance]]"
@@ -34,6 +36,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Performance Indicators]]"
   - "[[Competitiveness]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Creativity]]"
   - "[[New Public Management]]"
   - "[[Competition State]]"
@@ -53,6 +56,7 @@ related_methods:
   - "[[Thematic Synthesis]]"
 related_instruments: []
 related_persons:
+  - "[[Andy Hargreaves]]"
   - "[[Michael Fullan]]"
 related_facts:
   - "[[OECD]]"
@@ -64,13 +68,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
 
 > [!def] Professional Capital
-> 专业资本（Professional Capital）是指教师与教学专业团队所具备的复合型专业资产，由安迪·哈格里夫斯（Andy Hargreaves）与[[Michael Fullan|迈克尔·富兰]]（Michael Fullan）于 2012 年系统提出。该概念整合了人类资本（个体学科素养与教学专长）、社会资本（同行合作与集体信任网络）以及决策资本（在复杂不确定情境中做出专业裁量的长期经验积累）。在[[Transnational Education|跨国教育]]政策扩散与全球治理语境中，该[[Construct|构念]]被超国家组织与比较教育研究用于超越单一维度的传统[[Human Capital Theory|人力资本]]视角，将教师专业性解构并[[Operationalization|操作化]]为专业自主、专业管理与网络协作三大治理维度。[[Argument_Huang_2020_APJE|(Huang & Kan, 2020, p. 423)]]; [[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 8–9)]]
+> 专业资本（Professional Capital）是指教师与教学专业团队所具备的复合型专业资产，由[[Andy Hargreaves|安迪·哈格里夫斯]]（Andy Hargreaves）与[[Michael Fullan|迈克尔·富兰]]（Michael Fullan）于 2012 年系统提出。该概念整合了人类资本（个体学科素养与教学专长）、社会资本（同行合作与集体信任网络）以及决策资本（在复杂不确定情境中做出专业裁量的长期经验积累）。在[[Transnational Education|跨国教育]]政策扩散与全球治理语境中，该[[Construct|构念]]被超国家组织与比较教育研究用于超越单一维度的传统[[Human Capital Theory|人力资本]]视角，将教师专业性解构并[[Operationalization|操作化]]为专业自主、专业管理与网络协作三大治理维度。[[Argument_Huang_2020_APJE|(Huang & Kan, 2020, p. 423)]]; [[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 8–9)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向教师专业实践与专业身份的综合资本结构，涵盖个体资质、团队协作网络与情境决策反思能力。
@@ -99,10 +103,10 @@ updated: 2026-11-19
 ---
 
 > [!feature] 专业资本的构成与政策操作域
-> - **人类资本（Human Capital）** 教师个体的专业素养、学科内容知识、教学法专长及对学生认知规律的理解储备。
+> - **人类资本（Human Capital）** 教师个体的专业素养、[[Teacher Subject Matter Knowledge|学科内容知识]]、教学法专长及对学生认知规律的理解储备。
 > - **社会资本（[[Social Capital Theory|Social Capital]]）** 教师群体之间的专业信任、合作网络、集体备课与[[Peer-Supported Learning|同伴互助]]反思机制。
 > - **决策资本（Decisional Capital）** 教师在日常复杂且不可预测的课堂情境中，经长期实践锤炼形成的[[Professional Judgment|专业判断力]]与审慎裁量权。
-> - **专业自主（Autonomy）** 在跨国政策扩散中被[[Operationalization|操作化]]为教师在课程实施、评估方式与教学设计上的专业裁量自由度。[[Argument_Huang_2020_APJE|(Huang & Kan, 2020, p. 423)]]
+> - **专业自主（Autonomy）** 在跨国政策扩散中被[[Operationalization|操作化]]为教师在课程实施、评估方式与[[Instructional Design|教学设计]]上的专业裁量自由度。[[Argument_Huang_2020_APJE|(Huang & Kan, 2020, p. 423)]]
 > - **专业管理（Management）** 强调对教学质量、教师评估和专业发展支持系统的制度化设计与治理保障。
 > - **网络协作（Networking）** 跨校与跨区域平台上教师[[Communities of Practice|实践社群]]的协同合作及专业知识流动。
 
@@ -159,7 +163,7 @@ updated: 2026-11-19
 > > [!axis] 专业自主裁量与标准化管理控制
 > > 探讨专业资本中的自主性与质量管理之间是否存在无法调和的治理张力。
 > >
-> > - **专业自主倡导者（Hargreaves & Fullan, 2012）** 强调决策资本需要充裕的专业裁量自由度与容错空间，过度标准化问责会扼杀教学[[Creativity|创造力]]。
+> > - **专业自主倡导者（Hargreaves & Fullan, 2012）** 强调决策资本需要充裕的专业裁量自由度与[[Institutional Tolerance for Failure|容错空间]]，过度标准化问责会扼杀教学[[Creativity|创造力]]。
 > > - **[[New Public Management|新公共管理]]效能论者** 主张专业资本必须被嵌入清晰的管理规程与量化质量指标中，通过标准化监控保障公共教育底线。
 >
 > > [!axis] 公共育人伦理与商业企业技能

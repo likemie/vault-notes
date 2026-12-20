@@ -7,7 +7,7 @@ aliases:
 summary: "大学教师与学生在追求学术真理、传播思想、开展科研以及自主决定教学与学业评价方式上享有的不受非学术干预的法定与制度化自主权。既是知识生产开放渗透性的基石，也是产学合作知识产权博弈、国家高教政策转译以及发展型国家战略导向的核心制度交汇点。"
 type: concept
 domain: "higher-education"
-related_count: 102
+related_count: 103
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -60,6 +60,7 @@ related_concepts:
   - "[[Research Security]]"
   - "[[Return on Investment]]"
   - "[[Performance Indicators]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Cosmopolitanism]]"
   - "[[Value Neutrality]]"
   - "[[Social Class]]"
@@ -129,7 +130,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-26
-updated: 2026-12-14
+updated: 2026-12-20
 ---
 
 ---
@@ -275,7 +276,7 @@ updated: 2026-12-14
 > > [!axis] 高教治理调控张力：公帑绩效问责审计 vs 学术共同体专业自治
 > > 争论公共资金资助下的大学是否应接受强[[Performance Indicators|绩效指标]]问责，还是应当维持高度的专业自治。
 > >
-> > - **学术自治与专业防御立场（[[Argument_Kickert_1995_Governance|Kickert, 1995]]）** 坚守教学与学业评价的微观自主权，抵制资助机构与行政官僚的微观干预、量化指标审计与[[Red Tape|繁文缛节]]，维护自由探索所需的容错空间。
+> > - **学术自治与专业防御立场（[[Argument_Kickert_1995_Governance|Kickert, 1995]]）** 坚守教学与学业评价的微观自主权，抵制资助机构与行政官僚的微观干预、量化指标审计与[[Red Tape|繁文缛节]]，维护自由探索所需的[[Institutional Tolerance for Failure|容错空间]]。
 > > - **公帑绩效问责与规制立场（[[Argument_Bouckaert_2023_OECD|Bouckaert, 2023]]）** 坚持公共资金必须向纳税人负责，反对将学术自由作为掩盖教学平庸、抵制改革或抗拒期中淘汰的特权挡箭牌。
 >
 > > [!axis] 全球科研秩序博弈：[[Cosmopolitanism|世界主义]]开放科学 vs 国家战略[[Securitization of Technology|技术安全化]]

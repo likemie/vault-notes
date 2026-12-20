@@ -9,7 +9,7 @@ aliases:
 summary: "指在科学技术研究职业生涯中，由于非终身轨短期聘用合同主导的制度设计，科研人员在面临偶发性成果产出间歇时所遭遇的学术生涯突然且难以逆转的意外终结；科学学生涯复杂系统动力学模型揭示，竞争性时间尺度的冲突是引发学者生产力剧烈波动与学术淘汰的核心机制（Petersen et al., 2012; Fortunato et al., 2018）。"
 type: concept
 domain: "science-policy"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Postdoctoral Pileup]]"
   - "[[Early-Career Researchers]]"
   - "[[Soft-Money Faculty Model]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Research Universities]]"
   - "[[Externalization]]"
   - "[[New Public Management]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-03
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 
 ---
@@ -71,7 +72,7 @@ updated: 2026-11-15
 > | 维度 | 本概念（学术生涯猝死） | [[Postdoctoral Pileup]] | [[Soft-Money Faculty Model]] |
 > |------|--------|----------------|----------------|
 > | 分析对象 | 短期合同科研人员在产出间歇期面临的职业终结 | 青年学者滞留于多轮博士后岗位的劳动力过剩 | 依靠竞争性科研课题间接费维持薪资的教师模式 |
-> | 核心机制 | 复杂系统内竞争性时间尺度冲突与制度容错缺失 | 独立终身教职空缺有限与博士培养规模扩张 | 医学院与[[Research Universities\|研究型大学]]将专任教师薪资[[Externalization\|外部化]]至基金 |
+> | 核心机制 | 复杂系统内竞争性时间尺度冲突与[[Institutional Tolerance for Failure\|制度容错]]缺失 | 独立终身教职空缺有限与博士培养规模扩张 | 医学院与[[Research Universities\|研究型大学]]将专任教师薪资[[Externalization\|外部化]]至基金 |
 > | 适用范围 | 青年教师“非升即走”与合同制研究员聘期考核 | 博士后阶段科研人员向独立研究员的晋升瓶颈 | 全职科研人员的薪资财务结构与制度脆弱性 |
 
 ---

@@ -10,7 +10,7 @@ aliases:
 summary: "系统低阶组成部分遵循简单局部规则相互作用时自发产生高阶全局秩序与新结构的非线性动力学过程；整体大于部分之和且无法向下机械还原，广泛存在于生态系统、社会组织、科学引文网络、质性探究设计及万亿参数大模型认知智能演化之中。"
 type: concept
 domain: "educational-philosophy"
-related_count: 71
+related_count: 73
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Scientific Productivity]]"
   - "[[Social Brain]]"
   - "[[Document]]"
+  - "[[Ecological Redundancy]]"
   - "[[Unit of Analysis]]"
   - "[[Positivism]]"
   - "[[Causality]]"
@@ -47,6 +48,7 @@ related_concepts:
   - "[[Coauthorship Network]]"
   - "[[Scientific Creativity]]"
   - "[[Non-Utilitarian Orientation]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Stochastic Parrot]]"
   - "[[Rich and Thick Description]]"
   - "[[Recommendations for Practice]]"
@@ -185,7 +187,7 @@ updated: 2026-12-20
 > **合作网络拓扑相变与宏观普适标度律的自发涌现** 桑托·福图纳托等指出，现代科学系统是由学者、论著与构想交织而成的自组织复杂网络；在微观层面，学者探索局限于一至两步的近邻拓扑，但随着学科成熟与规范确立，合作网络发生拓扑相变自发涌现出巨连通分量；经相对标准化后微观异质引文轨迹在宏观层面自组织坍缩至统一的普适对数正态主曲线，印证了复杂学术生态中宏观有序结构从去中心化局部行为中的自发涌现。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, pp. 1–2, 4–5)]]
 
 > [!claim] [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]]
-> **拔尖创新人才在开放教育生态中的相变涌现与阈值门控** 务凯与李永鑫基于复杂适应系统视角论证，拔尖创新人才的生成具有非线性、迟滞性与初始条件敏感性，无法依靠早期精准筛选与线性强化训练机械制造；犹如系统相变依赖环境条件跨越临界点，创新涌现高度依赖开放、多元、高容错的教育生态与生态冗余。其提出的[[Binary-Gated Growth Dynamics|二值门控成长动力学]]进一步将个体创新涌现刻画为天赋潜能、内在动机与好奇心、身心健康、教育生态与机遇触发五类条件均维持在基本阈值之上的协同涌现结果，一旦任一条件受功利压力损耗跌破阈值，整体创新过程便会收缩或中断。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
+> **拔尖创新人才在开放教育生态中的相变涌现与阈值门控** 务凯与李永鑫基于复杂适应系统视角论证，拔尖创新人才的生成具有非线性、迟滞性与初始条件敏感性，无法依靠早期精准筛选与线性强化训练机械制造；犹如系统相变依赖环境条件跨越临界点，创新涌现高度依赖开放、多元、高容错的教育生态与[[Ecological Redundancy|生态冗余]]。其提出的[[Binary-Gated Growth Dynamics|二值门控成长动力学]]进一步将个体创新涌现刻画为天赋潜能、内在动机与好奇心、身心健康、教育生态与机遇触发五类条件均维持在基本阈值之上的协同涌现结果，一旦任一条件受功利压力损耗跌破阈值，整体创新过程便会收缩或中断。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
 
 ---
 
@@ -245,7 +247,7 @@ updated: 2026-12-20
 > - **2021 — 科学学引文网络与去中心化集体智慧涌现** 王大顺与巴拉巴西将涌现动力学引入科学学，论证宏观学术影响力是成千上万研究者去中心化微观引证决策自发涌现的集体智慧共识，为客观量化科学价值提供了复杂网络依据。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 182–183)]]
 > - **2020s — 深度学习与大语言模型认知智能涌现** 随着万亿参数大模型与多模态 Transformer 模型的崛起，计算科学证实超大规模高维隐空间中能够自组织涌现出世界模型与跨模态常识推理能力，重塑[[Artificial General Intelligence|通用人工智能]]与人机关系范式（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|Karp & Zamiska, 2025]]）。
 > - **2026 — [[Scientific Creativity|科学创造力]]系统生态涌现** 豪布罗克等在《自然-人类行为》发文，将[[Scientific Creativity|科学创造力]]正式界定为支持性学术生态系统的系统涌现属性，突破个体能力论假设。[[Argument_Haubrock_2026_NHB|(Haubrock et al., 2026)]]
-> - **2026 — 拔尖创新人才培养的生态涌现与二值门控框架** 务凯与李永鑫将复杂适应系统涌现逻辑引入拔尖创新人才培养研究，构建[[Binary-Gated Growth Dynamics|二值门控成长动力学]]框架，论证[[Non-Utilitarian Orientation|非功利导向]]作为生态冗余、制度容错与负熵来源对维系创新涌现的系统必然性。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
+> - **2026 — 拔尖创新人才培养的生态涌现与二值门控框架** 务凯与李永鑫将复杂适应系统涌现逻辑引入拔尖创新人才培养研究，构建[[Binary-Gated Growth Dynamics|二值门控成长动力学]]框架，论证[[Non-Utilitarian Orientation|非功利导向]]作为生态冗余、[[Institutional Tolerance for Failure|制度容错]]与负熵来源对维系创新涌现的系统必然性。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
 
 ---
 

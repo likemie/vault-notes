@@ -9,7 +9,7 @@ aliases:
 summary: "指教师在宏观课程框架指引下，对教学法选择、探究实验设计、本土化课程开发与评价方式拥有充分的专业决策权与自主行动空间，并在遭遇新泰勒制规训与政策博弈时具备批判性审议与多阵线民主行动能力"
 type: concept
 domain: "teacher-education"
-related_count: 61
+related_count: 62
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Performativity]]"
   - "[[Open-Mindedness]]"
   - "[[Differentiated Instruction]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Paradigm]]"
   - "[[Curricular Form]]"
   - "[[Social Economy]]"
@@ -90,7 +91,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 ---
@@ -136,7 +137,7 @@ updated: 2026-12-17
 
 > [!feature] 教师专业自主权的核心支撑支柱
 > - **教学法与探究设计自主（Pedagogical Freedom）** 教师根据学生的认知规律与本土资源，自主选择教学流派、调配进度并设计[[Open-Mindedness|开放性]]探究方案。
-> - **制度信任与去微观规制（Institutional Trust & De-regulation）** 消除僵化的逐课教案考核与高利害问责枷锁，为教师因地制宜展开[[Differentiated Instruction|差异化教学]]提供制度容错空间。
+> - **制度信任与去微观规制（Institutional Trust & De-regulation）** 消除僵化的逐课教案考核与高利害问责枷锁，为教师因地制宜展开[[Differentiated Instruction|差异化教学]]提供[[Institutional Tolerance for Failure|制度容错]]空间。
 > - **全周期学科持续专业发展（Subject-Specific Continuing Professional Development, CPD）** 依托高水平专业学习网络，持续更新前沿学科知识与前瞻教学法，为自主裁量提供扎实的专业底气。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, p. 36)]]
 > - **情境实践智慧与共同体建构（Relational Wisdom & Community Building）** 教学超越了冰冷的技术清单执行，立足于在具体的社区和充满差异的班级中建设有凝聚力的学习共同体，依赖深层的人际交往、同理心与专业直觉（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 29]]）。
 > - **批判性政策素养与集体行动力（Critical Policy Literacy & Collective Advocacy）** 能够看清国家立法与商业推广背后的政商利益同盟，依托专业学会与公众联盟共同抵制外源性机械管制。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 11–14)]]

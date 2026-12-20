@@ -34,6 +34,8 @@ related_concepts:
   - "[[Citation Distribution]]"
   - "[[Document]]"
   - "[[Effective Sample Size]]"
+  - "[[Institutional Tolerance for Failure]]"
+  - "[[Knowledge Spillover]]"
   - "[[Hypothesis]]"
   - "[[Heterogeneity]]"
 related_theories:
@@ -64,14 +66,14 @@ sources:
 part_of:
 status: active
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Azoulay_2011_RJE"
 argument_key: "Argument_Azoulay_2011_RJE"
 argument_display_title: "Incentives and creativity: evidence from the academic life sciences"
 argument_kind: "journal-article"
-argument_related_count: 32
+argument_related_count: 34
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -261,7 +263,7 @@ issuing_organization: ""
 > [!result-reading]- 选题更迭与高风险探索机制解读
 > 这一微观证据澄清了竞争性假说。若高被引源自马太效应或声望光环，学者的所有发表均应被普遍抬高，不应出现低被引试错成果的异常集聚；唯有曼索模型所刻画的高风险探索能够合理解释这种峰值突破与底部试错同时增加的双向分化形态。
 
-> [!sub-claim] 2. 摆脱繁杂申请释放了精力，同等经费对照证实关键在于制度容错
+> [!sub-claim] 2. 摆脱繁杂申请释放了精力，同等经费对照证实关键在于[[Institutional Tolerance for Failure|制度容错]]
 
 > [!matrix-table] 入选 HHMI 对学者 NIH 资助依赖与申请行为的替代效应估计矩阵
 > | 行为解释维度 | 普通最小二乘法（OLS） | 平均处理效应（[[Advanced Technological Education\|ATE]]） | 处理组平均处理效应（ATT） | 基础双重差分（DID） | 半参数双重差分（SDD） |
@@ -279,7 +281,7 @@ issuing_organization: ""
 > 1. **极端引文长尾强力拉升** 宽容早期失败并以人为资助单元的契约结构系统性提升了突破性创新产出，HHMI 学者产出全球排名前 1% 高被引成果的相对发生率提升了逾六成。
 > 2. **探索伴随高方差试错代价** HHMI 科学家在斩获重磅突破的同时产出了更多低被引乃至零被引论著，展现出典型的高风险试错探索特征。
 > 3. **研究方向实质性转向未知前沿** 获得自主权的科学家显著加快了科学主题词的新陈代谢，其采用新主题词的速率更高且历史词汇重叠度大幅收缩。
-> 4. **知识溢出穿透学科传统壁垒** 宽松长程资助催生的研究成果被更多领域的异质学术期刊所引用，显示出开创性科学突破具备更深远的跨界学术辐射力。
+> 4. **[[Knowledge Spillover|知识溢出]]穿透学科传统壁垒** 宽松长程资助催生的研究成果被更多领域的异质学术期刊所引用，显示出开创性科学突破具备更深远的跨界学术辐射力。
 
 > [!stat-cards]- 核心数据
 > - **417** 位纳入最终微观计量检验的顶尖生命科学家总样本规模（73 位处理组学者与 344 位优质对照组学者）。

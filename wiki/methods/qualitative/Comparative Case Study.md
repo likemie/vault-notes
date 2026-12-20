@@ -217,3 +217,4 @@ updated: 2026-12-13
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 采用比较案例研究设计，系统对比中国长三角、[[Guangdong-Hong Kong-Macau Greater Bay Area|粤港澳大湾区]]与海南自贸港三个国际教育枢纽的办学形态、产学政合作机制与区域经济转型路径。
 > - [[Argument_Maassen_Stensaker_2019_HEQ|Maassen and Stensaker (2019)]] — 采用国际比较案例研究设计，深度对比 5 国领先[[Research Universities|研究型大学]]中 4 个学科院系的内部治理与管理实践，实证揭示科层强化下行政专门化与学术活动之间的脱钩机制（pp. 459–460）。
 > - [[Argument_Ryttberg_Geschwind_2021_TEM|Ryttberg and Geschwind (2021)]] — 基于相似性原则选取荷兰与挪威各一所研究型大学开展比较案例研究，在稳定财政与 [[New Public Management|NPM]] 契约治理背景下对比两校专业支持服务的集权重组路径（pp. 50–51）。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 采用探索性多案例比较研究，目的性选取国家实验室、全国重点实验室、国家重大科技基础设施与先进技术研究院共 8 个载体，剖析高校[[Organized Scientific Research|有组织科研]]嵌入中的多维制度博弈。

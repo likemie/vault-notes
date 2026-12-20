@@ -8,7 +8,7 @@ aliases:
 summary: "指源自高科技创业生态与国家战略工程实践的组织治理范式；其核心特征在于确立权责对称与切身利益担当（Skin in the Game），破除公职禁欲主义与程序合规迷思，倡导以物理世界实质战略产出（如建造潜艇、降低疾病、消除犯罪）为最高判准，被卡普与扎米斯卡视为重塑公共治理、打破创新荒漠与重建技术共和国的核心制度手段。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 38
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Social Regime]]"
   - "[[Alienation]]"
   - "[[Entrepreneurial Ecosystem]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Hard Power]]"
   - "[[Asceticism]]"
   - "[[Scaling Up]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-08
+updated: 2026-12-20
 ---
 
 ---
@@ -157,7 +158,7 @@ updated: 2026-12-08
 
 ---
 
-> [!concept-proposition] 命题三｜公共部门创始人文化必须破除圣徒道德迷思与[[Procedural Piety|程序虔敬]]，通过激励对称与容错空间吸引具有极端担当力的实干家
+> [!concept-proposition] 命题三｜公共部门创始人文化必须破除圣徒道德迷思与[[Procedural Piety|程序虔敬]]，通过激励对称与[[Institutional Tolerance for Failure|容错空间]]吸引具有极端担当力的实干家
 > **激励对称与战略容错机制探讨** 探讨为何将公职预设为禁欲圣职会导致人才逆向淘汰，以及为何重大战略突破依赖对非常规实干天才的包容与权责对称激励。
 
 > [!claim] [[Lee Kuan Yew|Lee, K. Y.]]; Rickover, H.; Karp, A. & Zamiska, N.

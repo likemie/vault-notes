@@ -28,12 +28,14 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Cognitive Activation]]"
   - "[[Hypothesis]]"
+  - "[[Diminishing Marginal Effect]]"
   - "[[Variable]]"
   - "[[Socioeconomic Status]]"
   - "[[Educational Level]]"
   - "[[Academic Achievement]]"
   - "[[Divergent Thinking]]"
   - "[[Scientific Creativity]]"
+  - "[[Qian Xuesen's Question]]"
   - "[[Dependent Variable]]"
   - "[[Interaction Effect]]"
   - "[[Literature Review]]"
@@ -43,7 +45,6 @@ related_concepts:
   - "[[Project-Based Learning]]"
   - "[[Foundational Literacy and Numeracy]]"
   - "[[Construct]]"
-  - "[[Alienation]]"
   - "[[Causality]]"
 related_theories:
   - "[[Ecological Systems Theory]]"
@@ -54,28 +55,33 @@ related_methods:
   - "[[Hierarchical Linear Model]]"
   - "[[Quantile Regression]]"
   - "[[Threshold Regression Model]]"
+  - "[[Bootstrap Resampling]]"
   - "[[Likert Scale]]"
   - "[[Cronbach's Alpha]]"
   - "[[Confirmatory Factor Analysis]]"
   - "[[Model Fit Indices in SEM and CFA]]"
   - "[[KMO and Bartlett's Test of Sphericity]]"
   - "[[Questionnaire]]"
+  - "[[Mean Centering]]"
+  - "[[Likelihood Ratio Test]]"
   - "[[Meta-analysis]]"
   - "[[Standard Error]]"
   - "[[Intraclass Correlation Coefficient]]"
   - "[[Confidence Interval]]"
   - "[[Statistical Significance]]"
-  - "[[Pre-test and Post-test]]"
-related_instruments: []
+related_instruments:
+  - "[[Support for Creativity Assessment in Learning Environments]]"
 related_persons:
-  - "[[Francis Bacon]]"
   - "[[John Hattie]]"
-  - "[[Bronwyn Davies]]"
+  - "[[Francis Bacon]]"
 related_facts:
   - "[[National Innovation-Driven Development Strategy]]"
+  - "[[Outline of Building a Leading Education Nation 2024-2035]]"
+  - "[[Guidelines for Science Education in Primary and Secondary Schools]]"
   - "[[PISA]]"
+  - "[[Compulsory Education Curriculum Scheme 2022]]"
   - "[[Gaokao]]"
-  - "[[Integrated Programme]]"
+  - "[[Double Reduction Policy]]"
 related_arguments: []
 sources:
   - "[[sources/Qian_Cao_2026_EDR/Qian_Cao_2026_EDR|Qian_Cao_2026_EDR]]"
@@ -89,7 +95,7 @@ title: "Argument_Qian_Cao_2026_EDR"
 argument_key: "Argument_Qian_Cao_2026_EDR"
 argument_display_title: "如何从“高成绩”走向“高创新”——科学成绩对学生创新能力的影响探究"
 argument_kind: "journal-article"
-argument_related_count: 51
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -106,7 +112,7 @@ issuing_organization: ""
 > 在科教兴国、人才强国与[[National Innovation-Driven Development Strategy|创新驱动发展战略]]，以及《[[Outline of Building a Leading Education Nation 2024-2035|教育强国建设规划纲要（2024—2035 年）]]》《[[Guidelines for Science Education in Primary and Secondary Schools|中小学科学教育工作指南]]》强调激发好奇心、想象力与探求欲的背景下，中国学生在 2018 年[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）[[Scientific Literacy|科学素养]]测评中居 79 个参测国家和地区首位，但[[Creativity|创造性思维]]能力仍受质疑（耿超等, 2020）。面对“高成绩”与“高创新”不同步的现实困境，亟需从教育结果与教育过程双重视角检验：科学成绩能否正向预测学生创新能力？该效应在不同学段与创新能力分位点上是否分化？[[Student-Teacher Relationship|师生关系]]、[[Creative Classroom Environment|创造性课堂环境]]与[[Homework|作业]]负担如何调节转化过程？阅读与数学成绩是否存在起效或加速门槛？
 
 > [!claim] 核心主张
-> 扎实的科学知识基础是创新能力发展的必要前提，但高科学成绩不会自动转化为高创新能力。科学成绩对学生创新能力的正向预测存在[[Diminishing Marginal Effect|边际递减]]与学段反转（义务教育显著为正，高中显著为负），其转化效能受良好的师生关系、创造性课堂环境正向调节并受过重作业负担负向削弱，同时须以阅读与数学成绩突破特定门槛为先决条件。
+> 扎实的科学知识基础是创新能力发展的必要前提，但高科学成绩不会自动转化为高创新能力。科学成绩对学生创新能力的正向预测存在边际递减与学段反转（义务教育显著为正，高中显著为负），其转化效能受良好的师生关系、创造性课堂环境正向调节并受过重作业负担负向削弱，同时须以阅读与数学成绩突破特定门槛为先决条件。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2024 年“学生创新能力发展水平调查项目”采集的某省 43 所学校 131 个班级 2,871 名学生（小学四年级 395 人、初中二年级 1,903 人、高中一年级 573 人）与家长、教师及期末成绩匹配数据。
@@ -124,19 +130,19 @@ issuing_organization: ""
 > | **跨学科[[Knowledge Integration\|知识整合]]视角** | 说明创新能力依托各学科独特贡献与跨学科知识连接；孤立的科学教学会使知识脱离真实情境，而阅读与数学提供理解概念与抽象推理的功能性工具。 |
 
 > [!warrant]- 理论如何支撑论证
-> 知识基础理论与托马斯·亨利·赫胥黎（Thomas Henry Huxley）（Huxley, 2004）关于科学训练心智的论述共同推导出主效应假设 H1（科学成绩正向预测创新能力）；发展阶段差异（Camp, 1994; 张景焕等, 2020; 林崇德等, 2009; Muradoğlu et al., 2022）与边际递减规律（Hu & Adey, 2002）推导出学段与能力分位[[Heterogeneity|异质性]]假设 H2；生态系统模型与教育过程观推导出师生关系（情感支持与[[Cognitive Activation|认知激活]]）、创造性课堂环境（张亚星等, 2024; Eroğlu & Bektaş, 2022; Yang et al., 2019）正向调节以及作业负担（Fan et al., 2022; 钱佳等, 2025）负向调节假设 H3；跨学科知识整合视角（Vincent-Lancrin et al., 2019; 徐瑾劼和施莱歇尔, 2024）与罗杰·[[Francis Bacon|培根]]（Roger Bacon）（Bacon, 1928）关于数学为科学大门与钥匙的观点共同推导出阅读与数学成绩门槛假设 H4。
+> 知识基础理论与托马斯·亨利·赫胥黎（Thomas Henry Huxley）（Huxley, 2004）关于科学训练心智的论述共同推导出主效应假设 H1（科学成绩正向预测创新能力）；发展阶段差异（Camp, 1994; 张景焕等, 2020; 林崇德等, 2009; Muradoğlu et al., 2022）与边际递减规律（Hu & Adey, 2002）推导出学段与能力分位[[Heterogeneity|异质性]]假设 H2；生态系统模型与教育过程观推导出师生关系（情感支持与[[Cognitive Activation|认知激活]]）、创造性课堂环境（张亚星等, 2024; Eroğlu & Bektaş, 2022; Yang et al., 2019）正向调节以及作业负担（Fan et al., 2022; 钱佳等, 2025）负向调节假设 H3；跨学科知识整合视角（Vincent-Lancrin et al., 2019; 徐瑾劼和施莱歇尔, 2024）与罗杰·培根（Roger Bacon）（Bacon, 1928）关于数学为科学大门与钥匙的观点共同推导出阅读与数学成绩门槛假设 H4。
 
 > [!index-table] [[Hypothesis|研究假设]]与检验结果对照表
 > | 假设编号 | 假设内容 | 理论依据 | 检验模型 | 核心结果 | 检验结论 |
 > |---|---|---|---|---|---|
 > | **H1** | 科学成绩对学生创新能力具有显著的正向预测作用 | 知识基础理论、认知心理学 | [[Ordinary Least Squares\|普通最小二乘法]]（Ordinary Least Squares, OLS）与[[Hierarchical Linear Model\|多层线性模型]]（Hierarchical Linear Model, HLM）随机截距 | OLS `0.066**`（`0.027`）；HLM `0.057*`（`0.031`） | 支持 |
 > | **H2-1** | 科学成绩对学生创新能力的影响在低学段中更加显著 | 创新能力发展阶段差异 | 分学段 OLS 回归 | 义务教育 `0.073**`（`0.030`）；高中 `-0.122**`（`0.062`） | 支持（后文编号误作 H2-2） |
-> | **H2-2** | 科学成绩对学生创新能力的影响在创新能力较弱的学生中更加显著 | 边际递减效应、应试结构矛盾 | 整体与分学段[[Quantile Regression\|条件分位数回归]] | 整体 10～60 分位显著为正，70 分位及以后不显著 | 支持（后文编号误作 H2-1） |
+> | **H2-2** | 科学成绩对学生创新能力的影响在创新能力较弱的学生中更加显著 | [[Diminishing Marginal Effect\|边际递减效应]]、应试结构矛盾 | 整体与分学段[[Quantile Regression\|条件分位数回归]] | 整体 10～60 分位显著为正，70 分位及以后不显著 | 支持（后文编号误作 H2-1） |
 > | **H3-1** | 师生关系正向调节科学成绩对学生创新能力的影响 | 情感支持与认知激活双机制 | 中心化 OLS 交互项（表 3 模型 1） | 交互项 `0.043*`（`0.026`），主效应 `1.062*` | 支持 |
 > | **H3-2** | 创造性课堂环境正向调节科学成绩对学生创新能力的影响 | 生态系统模型、氛围与策略路径 | 中心化 OLS 交互项（表 3 模型 2） | 交互项 `0.014**`（`0.007`），主效应 `0.042` 不显著 | 支持 |
 > | **H3-3** | 作业负担负向调节科学成绩对学生创新能力的影响 | 倒 U 形曲线、时间挤占与焦虑 | 中心化 OLS 交互项（表 3 模型 3） | 交互项 `-0.029*`（`0.015`），主效应 `-0.231` 不显著 | 支持 |
 > | **H4-1** | 科学成绩对学生创新能力的影响存在阅读成绩门槛 | 跨学科知识整合、功能性素养 | Bootstrap 300 [[Threshold Regression Model\|门槛回归]] | 单一门槛 `47.873`（`F = 4.682**`），突破后 `0.068***` | 支持 |
-> | **H4-2** | 科学成绩对学生创新能力的影响存在数学成绩门槛 | 跨学科知识整合、逻辑建模工具 | Bootstrap 300 门槛回归 | 双重门槛 `49.074`/`74.537`（高段 `0.099***`） | 支持 |
+> | **H4-2** | 科学成绩对学生创新能力的影响存在数学成绩门槛 | 跨学科知识整合、逻辑建模工具 | [[Bootstrap Resampling\|Bootstrap]] 300 门槛回归 | 双重门槛 `49.074`/`74.537`（高段 `0.099***`） | 支持 |
 >
 > **注** 除 H2-1 与 H2-2 编号前后互换外，8 条经验预期均获统计支持。
 
@@ -170,7 +176,7 @@ issuing_organization: ""
 > - **创新能力量表** 借鉴 Baer and Oldham (2006) 基于大五人格量表修改，典型题项包括“我对许多不同的事物感到好奇”“我有时能找到别人找不到的解决办法”“我的想象力很丰富”；采用 5 点[[Likert Scale|李克特量表]]（1 = 完全不符合，5 = 完全符合），加总求均值后离差标准化乘以 100，[[Cronbach's Alpha|Cronbach's α]] $= 0.855$。
 > - **科学成绩口径** 参照《[[Compulsory Education Curriculum Scheme 2022|义务教育课程方案（2022 年版）]]》学科划分，小学为科学学科成绩，初二（尚未开设化学）为物理与生物均分，高一为物理、生物与化学均分，取上一学期期末成绩做百分制归一化。
 > - **师生关系赋值** 由科学教师就“我与学生相处融洽”陈述作答（1 = 非常不同意，5 = 非常同意），数值越大表示师生关系越好，属于单题项教师自评指标。
-> - **创造性课堂环境量表** 借鉴 Richardson and Mishra (2018) 开发的 [[Support for Creativity Assessment in Learning Environments|SCALE 量表]]并经多轮专家验证，题项包含“给予学生解释想法的机会”“组织学生进行小组讨论”“教师讨论学生提出的问题”“鼓励学生向班里其他同学做展示”，采用“从不”至“总是”1–5 赋值并加总；[[Confirmatory Factor Analysis|验证性因子分析]]（Confirmatory Factor Analysis, CFA）显示近似误差均方根（Root Mean Square Error of Approximation, [[Model Fit Indices in SEM and CFA|RMSEA]]）$= 0.096$、比较拟合指数（Comparative Fit Index, CFI）$= 0.980$、塔克-刘易斯指数（Tucker-Lewis Index, TLI）$= 0.939$、标准化残差均方根（Standardized Root Mean Square Residual, SRMR）$= 0.021$，所有标准化因子载荷 $> 0.8$，$\text{Cronbach's } \alpha = 0.901$，[[KMO and Bartlett's Test of Sphericity|Kaiser-Meyer-Olkin]]（KMO）检验值 $= 0.828$。
+> - **[[Support for Creativity Assessment in Learning Environments|创造性课堂环境量表]]** 借鉴 Richardson and Mishra (2018) 开发的 [[Support for Creativity Assessment in Learning Environments|SCALE 量表]]并经多轮专家验证，题项包含“给予学生解释想法的机会”“组织学生进行小组讨论”“教师讨论学生提出的问题”“鼓励学生向班里其他同学做展示”，采用“从不”至“总是”1–5 赋值并加总；[[Confirmatory Factor Analysis|验证性因子分析]]（Confirmatory Factor Analysis, CFA）显示近似误差均方根（Root Mean Square Error of Approximation, [[Model Fit Indices in SEM and CFA|RMSEA]]）$= 0.096$、比较拟合指数（Comparative Fit Index, CFI）$= 0.980$、塔克-刘易斯指数（Tucker-Lewis Index, TLI）$= 0.939$、标准化残差均方根（Standardized Root Mean Square Residual, SRMR）$= 0.021$，所有标准化因子载荷 $> 0.8$，$\text{Cronbach's } \alpha = 0.901$，[[KMO and Bartlett's Test of Sphericity|Kaiser-Meyer-Olkin]]（KMO）检验值 $= 0.828$。
 > - **作业负担编码** 分别测量周一至周五与周末每天课外写科学作业时长，对“不花时间”“1 小时以内”“1～2 小时”“2～3 小时”“3～4 小时”“4 小时以上”取组中值后求两题均值，形成 `[0, 4.5]` 小时连续变量。
 > - **控制变量构建** 家庭社会经济地位整合父母最高受教育水平、父母最高职业得分、家庭年收入及父母是否为党员 4 项指标，以特征值 $> 1$ 提取主成分因子并归一化至 `[0, 100]`；心理健康基于广泛性焦虑量表与健康[[Questionnaire|问卷]]抑郁症状群量表询问过去七天“沮丧、抑郁、不快乐、生活没意思、悲伤”五项感受（1–5 分均值，分越高越差），$\text{Cronbach's } \alpha = 0.947$。
 
@@ -238,7 +244,7 @@ issuing_organization: ""
 
 > [!tension] 知识筑基效应 vs 应试抑制效应
 > - **基础积累路径（蓝方）** 科学教育通过系统化概念体系建构与事实归纳训练强化心智与原创性思考，对于初始创新能力较弱的低学段学生具有显著知识补齐与补偿价值。
-> - **应试定势路径（红方）** 与“钱学森之问”相呼应，我国学生创新能力呈现均值高而方差小特征（柯政和梁灿, 2023），机械重复训练与唯一标准答案导向压缩了高能力、高学段学生的发散探索空间。
+> - **应试定势路径（红方）** 与“[[Qian Xuesen's Question|钱学森之问]]”相呼应，我国学生创新能力呈现均值高而方差小特征（柯政和梁灿, 2023），机械重复训练与唯一标准答案导向压缩了高能力、高学段学生的发散探索空间。
 
 > [!challenges]- 既往研究的三重缺口
 > 1. **重结果轻过程** 既往研究多聚焦成绩这一[[Dependent Variable|结果变量]]，忽视教育过程中的创新能力转化路径。
@@ -261,7 +267,7 @@ issuing_organization: ""
 > | $N$ | 2,871 | 2,871 | 2,298 | 573 |
 > | $R^2$ | 0.204 | — | 0.212 | 0.122 |
 >
-> **注** 括号内为[[Robust Standard Error|稳健性标准误]]；`***`、`* *`、`*` 分别表示在 1%、5%、10% 统计水平下显著。HLM 零模型中 $\text{[[Intraclass Correlation Coefficient|ICC]]}(1) = 0.177$、$\text{ICC}(2) = 0.998$，班级间差异解释创新能力总差异的 17.7%，验证多层建模必要性。
+> **注** 括号内为稳健性标准误；`***`、`* *`、`*` 分别表示在 1%、5%、10% 统计水平下显著。HLM 零模型中 $\text{[[Intraclass Correlation Coefficient|ICC]]}(1) = 0.177$、$\text{ICC}(2) = 0.998$，班级间差异解释创新能力总差异的 17.7%，验证多层建模必要性。
 
 > [!sub-claim] 2. 高分位增益递减，高中中等生出现负效应
 
@@ -299,7 +305,7 @@ issuing_organization: ""
 > [!factors] 三重教育过程调节变量
 > - **[[Student-Teacher Relationship|师生关系]]正向调节（0.043\*）** 情感支持维度营造包容、信任与心理安全感，使学生敢于提出非常规构想并承担试错风险；认知激活维度通过高频深度互动与因材施教提供个性化启发，促使科学知识深度加工、重构与迁移（主效应亦显著为正：`1.062*`）。
 > - **[[Creative Classroom Environment|创造性课堂环境]]正向调节（0.014\*\*）** 开放民主的课堂氛围与合作探究、情境化教学策略支持学生自信质疑、平等参与和交流展示；[[John Hattie|约翰·哈蒂]]（John Hattie）和格雷戈里·耶茨（Gregory C. R. Yates）（哈蒂和耶茨, 2018）强调学习离不开结构性指导，课堂支持使科学知识得以有效转化为创新实践。
-> - **作业负担负向调节（-0.029\*）** 从时间视角看，丹·[[Bronwyn Davies|戴维斯]]（Dan Davies）等学者指出灵活可用的时空是创新环境关键特征（Davies et al., 2013），过重作业迫使学生耗尽闲暇时间、挤压自主探索；从心理视角看，负担加重会诱发焦虑、抑郁情绪并削弱内在动机与好奇心（周金燕, 2025），削弱科学成绩向创新能力的转化。
+> - **作业负担负向调节（-0.029\*）** 从时间视角看，丹·戴维斯（Dan Davies）等学者指出灵活可用的时空是创新环境关键特征（Davies et al., 2013），过重作业迫使学生耗尽闲暇时间、挤压自主探索；从心理视角看，负担加重会诱发焦虑、抑郁情绪并削弱内在动机与好奇心（周金燕, 2025），削弱科学成绩向创新能力的转化。
 
 > [!warrant]- 为什么创造性课堂环境与作业负担主效应不显著而交互项显著
 > 在中心化模型中，创造性课堂环境主效应（`0.042`，标准误（Standard Error, SE）`= 0.163`）与作业负担主效应（`-0.231`，`SE = 0.416`）均未达统计显著，但各自与科学成绩的交乘项均显著（`0.014**` 与 `-0.029*`）。这一模式说明：脱离学科知识基座的孤立课堂活动或单纯缩减作业，难以独自拉高学生创新能力；二者在本样本中主要扮演转化催化剂与耗损阻尼器的角色，调节科学知识向创新能力转化的边际斜率。
@@ -336,10 +342,10 @@ issuing_organization: ""
 
 > [!chain-link] 基础学科素养如何决定科学知识的创新转化效力
 > - **起点条件：科学理解高度依赖阅读与数学工具素养**
->   阅读素养支撑学生准确[[Decodification|解码]]科学概念、专业术语与复杂问题情境；数学素养提供逻辑推理、抽象思维与模型构建工具，印证罗杰·培根“数学是科学大门与钥匙”的判断（Bacon, 1928）。
+>   阅读素养支撑学生准确解码科学概念、专业术语与复杂问题情境；数学素养提供逻辑推理、抽象思维与模型构建工具，印证罗杰·[[Francis Bacon|培根]]“数学是科学大门与钥匙”的判断（Bacon, 1928）。
 > - **跨门槛机制：素养未达底线会阻断科学知识向创新迁移**
->   当阅读成绩 $\le 47.873$ 或数学成绩 $\le 49.074$ 时，科学成绩对创新能力的回归系数分别为 `0.009`（`t = 0.23`）和 `0.024`（`t = 0.78`），均不显著；知识在缺乏解码与推理工具时无法激活高阶重构。
-> - **加速强化：高数学基础放[[Big Science|大科学]]教育的边际创新回报**
+>   当阅读成绩 $\le 47.873$ 或数学成绩 $\le 49.074$ 时，科学成绩对创新能力的回归系数分别为 `0.009`（`t = 0.23`）和 `0.024`（`t = 0.78`），均不显著；知识在缺乏[[Decodification|解码]]与推理工具时无法激活高阶重构。
+> - **加速强化：高数学基础放大科学教育的边际创新回报**
 >   一旦阅读越过 `47.873` 分，系数升至 `0.068***`（`p < 0.01`）；数学越过 `49.074` 分后系数增至 `0.065***`，再越过 `74.537` 分后进一步升至 `0.099***`（`t = 4.47`），呈现显著的加速门槛效应。
 > - **推理结论：孤立强化科学课程无法破解转化瓶颈**
 >   因而，推进科学教育必须与人文阅读及数学等基础学科协同联动，通过跨学科整合释放创新潜能。
@@ -350,12 +356,12 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤五　要靠课堂改革、分层培养和跨学科协同促进转化
-> 围绕教育过程调节、能力分位与学段异质性以及基础学科门槛三组实证结论，实践改革需同步覆盖课堂微观互动、人才梯度生态与大科学跨学科格局。
+> 围绕教育过程调节、能力分位与学段异质性以及基础学科门槛三组实证结论，实践改革需同步覆盖课堂微观互动、人才梯度生态与[[Big Science|大科学]]跨学科格局。
 
 > [!pathways] 三大实践转型路径
 > 1. **激活科学教育过程转化机制** 塑造包容性强且互动性高的师生关系，鼓励教师主动倾听奇思妙想、尊重非常规思维路径，营造敢想、敢问、敢质疑的心理安全环境；革新教学方式，由单向传授转向开放式、探究式、情境化与问题导向教学；落实“[[Double Reduction Policy|双减]]”政策压减重复性作业总量与时长，开发知识、能力、实践结合的多样化作业体系。
 > 2. **打造梯度化教育生态实现从筑基到拔尖** 面向人人实施体系化科学教育，尊重个体创新禀赋差异；实施[[Differentiated Instruction|差异化教学]]，对创新能力较弱群体侧重系统知识与思维训练以夯实基础，对较强群体提供跨学科项目、探究课题、开放任务与竞赛机会；把握义务教育关键转化期，在高中阶段强化探究实践以缓解应试阻滞；改革评价模式，摒弃将智力超常或成绩优异直接等同创新人才，建立动态学生创新能力发展档案。
-> 3. **推进人文、基础学科与科学教育的跨学科融合** 合理配置科学、人文与基础学科课时占比并优化资源分配，防止重科学轻人文；在科学课程中嵌入科学史、科技伦理等模块，以[[Project-Based Learning|项目式学习]]和主题式课程开发文理交叉[[Integrated Programme|综合课程]]；依托科技节、人文讲坛、创新创业大赛与跨学科社团活动营造多学科交融的校园环境。
+> 3. **推进人文、基础学科与科学教育的跨学科融合** 合理配置科学、人文与基础学科课时占比并优化资源分配，防止重科学轻人文；在科学课程中嵌入科学史、科技伦理等模块，以[[Project-Based Learning|项目式学习]]和主题式课程开发文理交叉综合课程；依托科技节、人文讲坛、创新创业大赛与跨学科社团活动营造多学科交融的校园环境。
 
 ---
 
@@ -393,7 +399,7 @@ issuing_organization: ""
 ---
 
 > [!warning] 自述局限
-> 1. **[[Construct|构念]]维度局限** 创新能力涵盖创造性知识、思维与行为等多维度，受数据可得性限制，当[[Pre-test and Post-test|前测]]量主要集中于基于大五人格改编的创新人格维度，未细分科学成绩对不同维度的差[[Alienation|异化]]影响。
+> 1. **[[Construct|构念]]维度局限** 创新能力涵盖创造性知识、思维与行为等多维度，受数据可得性限制，当前测量主要集中于基于大五人格改编的创新人格维度，未细分科学成绩对不同维度的差异化影响。
 > 2. **因果时序局限** 尽管采用上一学期成绩匹配随后时点的创新能力，但仅两个时间点的数据难以揭示科学成绩与创新能力之间的动态双向[[Causality|因果关系]]，未来需多期面板数据检验。
 > 3. **样本覆盖范围** 数据仅来自中国某省中小学生，尚缺乏全国层面的代表性调查数据验证外推性。
 

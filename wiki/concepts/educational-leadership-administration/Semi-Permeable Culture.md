@@ -8,7 +8,7 @@ aliases:
 summary: "指在学校组织生态中，既具备维系教育核心价值与心理安全感的制度稳定性，又保持充分的认知灵活性与开放度，以接纳外部学术研究证据对既有实践惯例展开批判性反思与建设性挑战的组织文化动态平衡状态。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Professional Learning Community]]"
   - "[[Central Phenomenon]]"
   - "[[New Public Management]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[School Climate Effects]]"
   - "[[Necessary and Sufficient Conditions]]"
 related_theories:
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-07
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -155,7 +156,7 @@ updated: 2026-11-11
 > > - **组织生态学与实践自主论者（Kvernbekk, 2016; [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al., 2026]]）** 强调完全开放会导致学校丧失主体性，组织必须保持半透性过滤，由教师依据专业伦理与情境学情自主筛选并调和外部证据。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR|(Hagevold et al., 2026, pp. 10, 18)]]
 
 > [!warning|limits] 适用局限
-> 半透性组织文化有效运行的前提是学校在宏观教育治理体系中拥有一定的管理自主权与教研弹性。在高度集权、视导考核极其严苛且缺乏容错空间的教育环境中，学校管理者往往迫于问责压力选择教条式行政合规，阻断任何可能引发波动的前沿探索；在此类环境中，半透性文化极易退化为表面顺从与内部防卫的割裂状态。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR|(Hagevold et al., 2026, pp. 10–13, 19)]]
+> 半透性组织文化有效运行的前提是学校在宏观教育治理体系中拥有一定的管理自主权与教研弹性。在高度集权、视导考核极其严苛且缺乏[[Institutional Tolerance for Failure|容错空间]]的教育环境中，学校管理者往往迫于问责压力选择教条式行政合规，阻断任何可能引发波动的前沿探索；在此类环境中，半透性文化极易退化为表面顺从与内部防卫的割裂状态。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR|(Hagevold et al., 2026, pp. 10–13, 19)]]
 
 ---
 

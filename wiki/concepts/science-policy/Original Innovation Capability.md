@@ -10,7 +10,7 @@ aliases:
 summary: "指科研人员尤其是基础研究人才在探索自然科学本质、发现新规律与创立新原理过程中，实现从0到1根本性与源头性突破的创新素养与产出潜能；该构念强调开拓新方向或颠覆既有范式，与聚焦已有技术路径局部改良或成果转化的渐进性创新相对立，受微观个体特征、中观组织设计与宏观政策环境等多层生态系统要素协同塑造。"
 type: concept
 domain: "science-policy"
-related_count: 36
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,10 +25,12 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Construct]]"
   - "[[Paradigm]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Combinatorial Novelty]]"
   - "[[Scientific Uncertainty]]"
   - "[[Academic Freedom]]"
   - "[[Continuous Research Funding]]"
+  - "[[Ecological Redundancy]]"
   - "[[Grit]]"
   - "[[Engineering-Oriented Cultivation Paradigm]]"
   - "[[Non-Utilitarian Orientation]]"
@@ -71,7 +73,7 @@ updated: 2026-12-20
 ---
 
 > [!def] Original Innovation Capability
-> 原始创新能力（Original Innovation Capability）是指科研人员尤其是从事基础研究的[[Early-Career Researchers|青年学者]]，在揭示自然[[Nature of Science|科学本质]]、发现客观新规律与创立科学新原理过程中，实现从 0 到 1 源头突破的[[Creativity|创造力]]素养、认知特质与产出潜能。该[[Construct|构念]]的核心在于开辟全新科学认知边界、提出非共识科学问题或开创独特[[Paradigm|研究范式]]，与针对已有理论、技术路径进行边际修补或成果推广的渐进性创新（Incremental Innovation）形成鲜明区隔；在拔尖创新人才长周期培养中，原始创新能力的孕育同样依赖基础教育与高等教育阶段对内在好奇心、思维留白、容错空间与身心健康的持续守护。[[Argument_Mo_2026_BNSFC|(莫申江等, 2026)]]; [[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
+> 原始创新能力（Original Innovation Capability）是指科研人员尤其是从事基础研究的[[Early-Career Researchers|青年学者]]，在揭示自然[[Nature of Science|科学本质]]、发现客观新规律与创立科学新原理过程中，实现从 0 到 1 源头突破的[[Creativity|创造力]]素养、认知特质与产出潜能。该[[Construct|构念]]的核心在于开辟全新科学认知边界、提出非共识科学问题或开创独特[[Paradigm|研究范式]]，与针对已有理论、技术路径进行边际修补或成果推广的渐进性创新（Incremental Innovation）形成鲜明区隔；在拔尖创新人才长周期培养中，原始创新能力的孕育同样依赖基础教育与高等教育阶段对内在好奇心、思维留白、[[Institutional Tolerance for Failure|容错空间]]与身心健康的持续守护。[[Argument_Mo_2026_BNSFC|(莫申江等, 2026)]]; [[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向科技人员与创新后备人才探索未知本质、发现新原理与开创新方向的源头创新素养与突破性产出特征。
@@ -104,7 +106,7 @@ updated: 2026-12-20
 > - **充足稳定的组织资源支持** 科研院所提供满足基本科研需求的实验设备、保障性经费与[[Academic Freedom|学术自由]]空间，降低研究人员对短期经费的生计依赖。
 > - **大团队与资深专家点拨引领** 战略科学家与资深学科专家在关键节点帮助青年学者把握战略需求、凝练核心科学问题，并提供探索非共识想法的容错环境。
 > - **宽松宽容的政策环境与[[Continuous Research Funding|延续性资助]]** 科技资助机构建立容忍探索失败、注重同行过程性评估、长周期动态滚动的资助体系，保障研究方向的持续深耕；上述个体、组织与政策五项要素共同构成基础研究青年人才原始创新培育体系。[[Argument_Mo_2026_BNSFC|(莫申江等, 2026)]]
-> - **非功利生态冗余与思维留白** 在基础教育与高等教育衔接阶段保留跨界探索空间、心理闲暇与制度性容错，防范短期功利考核挤压好奇心与身心健康阈值。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
+> - **非功利[[Ecological Redundancy|生态冗余]]与思维留白** 在基础教育与高等教育衔接阶段保留跨界探索空间、心理闲暇与制度性容错，防范短期功利考核挤压好奇心与身心健康阈值。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
 
 > [!logic-map]- 原始创新能力培育生态系统模型
 > ```mermaid

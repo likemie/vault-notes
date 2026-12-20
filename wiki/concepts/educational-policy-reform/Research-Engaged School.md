@@ -8,10 +8,10 @@ aliases:
 summary: "指以自觉的战略性与发展性取向，在全校教职工中系统培育证据知情实践与文化的组织形态；其判定标准不仅在于具体决策是否参考研究，更在于学校在组织层面是否具备使用证据的意图、意愿与能力，并建立起支撑反思性探究的制度化生态。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 43
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - field/educational-policy-reform
   - theme/evidence-informed-practice
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Recontextualization]]"
   - "[[Activity Traps]]"
   - "[[Boundary Spanner]]"
+  - "[[Institutional Tolerance for Failure]]"
   - "[[Paradigm]]"
   - "[[Scaffolding]]"
   - "[[Tacit Knowledge]]"
@@ -44,12 +45,15 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Construct]]"
+  - "[[Teacher Expectations]]"
   - "[[Discourse]]"
   - "[[Variable]]"
+  - "[[Student Attitude]]"
 related_theories:
   - "[[Quality Use of Research Evidence Framework]]"
   - "[[Organizational Culture]]"
   - "[[TRIZ]]"
+  - "[[Multi-Level Governance]]"
   - "[[Ecosystem for Research-Engaged Schools]]"
   - "[[Inquiry Cycle]]"
 related_methods:
@@ -69,7 +73,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -123,7 +127,7 @@ updated: 2026-11-11
 
 > [!theory-components] [[Quality Use of Research Evidence Framework\|QURE]] 框架视域下组织使能的三大支柱（[[Argument_Rickinson_2022_EducRes\|Rickinson, Cirkony, et al., 2022, pp. 143–144]]）
 > - **榜样型领导力与中介赋权（Leadership as Intermediary & Exemplar）** 校级领导明确规划愿景并亲身垂范研究应用，赋权教研骨干推行分布式领导，扮演连接学术界与一线的[[Boundary Spanner\|知识中介者]]角色（Coldwell et al., 2017; Cain, 2019）。
-> - **反思性[[Organizational Culture\|组织文化]]与容错空间（Culture of Reflection & Risk-taking）** 将证据知情上升为全校制度规范与发展规划，营造鼓励教师批判反思、宽容试验风险并倡导协同探究的心理安全氛围（Hanscomb & MacBeath, 2003; [[Argument_Brown_2017_EducRes\|Brown et al., 2017]]）。
+> - **反思性[[Organizational Culture\|组织文化]]与[[Institutional Tolerance for Failure|容错空间]]（Culture of Reflection & Risk-taking）** 将证据知情上升为全校制度规范与发展规划，营造鼓励教师批判反思、宽容试验风险并倡导协同探究的心理安全氛围（Hanscomb & MacBeath, 2003; [[Argument_Brown_2017_EducRes\|Brown et al., 2017]]）。
 > - **制度化基础架构与资源保障（Institutionalised Infrastructure）** 在日常排程中刚性保障研讨时间与空间，配置专项预算与校内研究协调员（Research Champions），建立顺畅的外部学术支持渠道与研习规程（Cain, 2019; Tripney et al., 2018）。
 
 > [!logic-map]- 研究参与学校的组织生态系统
@@ -192,7 +196,7 @@ updated: 2026-11-11
 > |---|---|---|---|
 > | **[[Organizational Culture\|组织文化]]转型** | 从寻找现成课堂技巧转向建立以[[Reflective Thinking\|反思性探究]]为核心的组织学习文化 | 寻求深层教学变革与专业生态重塑的学校 | Godfrey (2014); Handscomb and MacBeath (2014); Stoll et al. (2006) |
 > | **实证机制断裂** | 高认同表象下普遍缺失假设反思与成效评价，极易诱发活动陷阱 | 开展循证教研但缺乏结构化探究规程的学校 | [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]]; Katz and Dack (2013); Datnow and Hubbard (2015) |
-> | **多层治理支持** | 依托领导力四维干预弥合短板，并诉求外部高压问责与督导框架改革 | 处于去中心化与严格绩效考核双轨体制中的学校系统 | Brown & Greany; Ehren et al. (2014) |
+> | **[[Multi-Level Governance\|多层治理]]支持** | 依托领导力四维干预弥合短板，并诉求外部高压问责与督导框架改革 | 处于去中心化与严格绩效考核双轨体制中的学校系统 | Brown & Greany; Ehren et al. (2014) |
 > | **双核质量提升** | 超越二元参与达标，将组织使能支柱与适切证据及审慎实施深度咬合 | 推进高质量循证教研与防范形式主义的学校 | [[Argument_Rickinson_2022_EducRes\|Rickinson, Cirkony, et al. (2022)]]; Nutley et al. (2013) |
 
 ---
@@ -223,7 +227,7 @@ updated: 2026-11-11
 > > - **质量探究取向（[[Argument_Rickinson_2022_EducRes\|Rickinson, Cirkony, et al., 2022]]）** 强调研究参与学校的核心标志在于教师对证据适切性、实践审议审慎度以及教学转化有效性保持持久的好奇与深层探究。
 
 > [!warning] 适用局限
-> - **取向与能力的测量主观性** 概念基于“意图、意愿与能力”等组织[[Construct\|构念]]，实务评估高度依赖自陈量表，容易受到社会期望效应与表面合规[[Discourse|话语]]的干扰。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 117)]]
+> - **取向与能力的测量主观性** 概念基于“意图、意愿与能力”等组织[[Construct\|构念]]，实务评估高度依赖自陈量表，容易受到社会[[Teacher Expectations|期望效应]]与表面合规[[Discourse|话语]]的干扰。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 117)]]
 > - **样本学段与自选偏差** 现有严谨实证数据多来自自愿参与干预的小学样本（如 [[Research Learning Communities\|RLC]] 项目学校），对资源匮乏学校或中等教育阶段的组织适用性仍需谨慎检验。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 132–133)]]
 
 ---
@@ -238,7 +242,7 @@ updated: 2026-11-11
 > | [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]] | 英格兰 79 所小学，696 名教师与[[School Leadership\|学校领导]]者 | 横断面基线调查（14 题项，5 级[[Likert Scale\|李克特量表]]） | (1) 研究信息在指导教学实践中发挥重要作用 | 非常同意 20%、同意 56%、不确定 21%、不同意 3%、非常不同意 1%（合计同意率 76%） | — | 超过四分之三高度认同研究的指导价值，确立了良好的认知起点 |
 > | 同上 | 同上 | 同上 | (2) 发现研究信息在课堂应用新教学方法时很有用 | 非常同意 26%、同意 60%、不确定 13%、不同意 2%、非常不同意 0%（合计同意率 86%） | — | 高达 86% 肯定研究的实践功用，与评价流程的缺失形成鲜明落差 |
 > | 同上 | 同上 | 同上 | (3) 学校设有评价项目或教学实践成效的正式流程（n = 694） | 非常同意 17%、同意 50%、不确定 20%、不同意 8%、非常不同意 5%（合计同意率 67%） | — | 确认率降至 67%（13% 明确持否定态度），显示[[Inquiry Cycle\|探究循环]]中评价环节最薄弱 |
-> | 同上 | 同上 | 同上 | (4) 不支持在缺乏研究支撑时推行全校性变革 | 非常同意 13%、同意 37%、不确定 38%、不同意 12%、非常不同意 1%（合计同意率 50%） | — | 50%（正文按未坚定支持计为 61%）持不确定或赞成态度，表明学校极易盲从未经检验的变革风口 |
+> | 同上 | 同上 | 同上 | (4) 不支持在缺乏研究支撑时推行全校性变革 | 非常同意 13%、同意 37%、不确定 38%、不同意 12%、非常不同意 1%（合计同意率 50%） | — | 50%（正文按未坚定支持计为 61%）持不确定或赞成[[Student Attitude\|态度]]，表明学校极易盲从未经检验的变革风口 |
 > | 同上 | 同上 | 同上 | (8) 学校经常讨论可能影响关键决策的底层假设（n = 694） | 非常同意 11%、同意 44%、不确定 30%、不同意 10%、非常不同意 4%（合计同意率 55%） | — | 全卷 14 项最低分，与乐于尝试新方法（82%）形成鲜明反差，为[[Activity Traps\|活动陷阱]]的核心表征 |
 > | 同上 | 同上 | 同上 | (13) 学校建有供教职工分享与研讨信息的正式论坛（n = 694） | 非常同意 14%、同意 47%、不确定 21%、不同意 10%、非常不同意 7%（合计同意率 61%） | — | 仅 61% 确认建有正式论坛，与 82% 曾有非正式讨论对照，提示缺乏制度化交流平台 |
 
