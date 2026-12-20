@@ -10,7 +10,7 @@ title: "Argument_Zhao_2018_TeachersCollegePress_Ch03"
 argument_key: "Argument_Zhao_2018_TeachersCollegePress_Ch03"
 argument_display_title: "What Works May Hurt: Side Effects in Education · Ch03"
 argument_kind: "book-chapter"
-argument_related_count: 42
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -70,18 +70,21 @@ related_persons:
   - "[[Yong Zhao]]"
 related_facts:
   - "[[Follow-Through Study]]"
+  - "[[DISTAR]]"
   - "[[Terman Life Cycle Study of Children with High Ability]]"
   - "[[HighScope Preschool Curriculum Comparison Study]]"
   - "[[Ford Foundation]]"
+  - "[[National Institute for Direct Instruction]]"
   - "[[Head Start]]"
   - "[[Coleman Report 1966]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Reading First]]"
   - "[[Thomas B. Fordham Institute]]"
+  - "[[HighScope Educational Research Foundation]]"
 related_arguments: []
 status: active
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -93,7 +96,7 @@ updated: 2026-12-19
 > 教育界围绕直接教学的数十年僵局，源于混淆了衡量目标达成度的有效性（effectiveness）与指向干预实际全部后果的效应（effects）。多项纵向追踪与受控认知实验表明，直接教学虽能快速高效地传授既定知识与基础技能，却同步限制儿童提出假设与搜寻新异解法的空间，压制好奇心与[[Creativity|创造力]]，并在延迟迁移与深层概念理解中落于下风，演变为[[Unproductive Success|非生产性成功]]；唯有并行考察预期成效与副作用，方能终结零和论战并为教育消费者提供知情决策依据。（pp. 66, 74–79）
 
 > [!concept-lens] 阅读透镜
-> - **对象** 特曼高能力儿童生命周期追踪、美国联邦跟进计划（[[Follow-Through Study|Project Follow Through]]）评估与重分析史、脚本化直接教学即算术及阅读直接教学系统（[[DISTAR|Direct Instruction System for Teaching Arithmetic and Reading, DISTAR]]）的迷思辩护文本，以及检验直接教学对社会行为、创造力、好奇心、概念理解与科学迁移影响的实证研究。
+> - **对象** 特曼高能力儿童生命周期追踪、美国联邦跟进计划（[[Follow-Through Study|Project Follow Through]]）评估与重分析史、脚本化直接教学即[[DISTAR|算术及阅读直接教学系统]]（Direct Instruction System for Teaching Arithmetic and Reading, DISTAR）的迷思辩护文本，以及检验直接教学对社会行为、创造力、好奇心、概念理解与科学迁移影响的实证研究。
 > - **张力** 教育研究把成效窄化为短期掌握既定技能，却忽视课堂干预在长远生活质量、非认知适应、创造性探索与真实迁移上的隐性代价。
 > - **贡献** 以有效性与效应的概念区分破解跟进计划争议，逐一核查直接教学辩护文献的先验推理与内部矛盾，综合学前追踪与四组认知/课堂实验阐明非生产性成功的作用机制，并将研究议程转向消费者知情选择与长期累积暴露评估。
 

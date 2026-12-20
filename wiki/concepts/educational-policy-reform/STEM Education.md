@@ -8,7 +8,7 @@ aliases:
 summary: "涵盖科学、技术、工程与数学四大学科的跨学科融合教育范式与国家战略，主张打破传统分科壁垒，依托真实情境问题解决、工程设计与探究实践培养综合创新与认识论素养；在教学论上面向指导式探究与直接讲授的时序整合，并尊重各子学科的特异性认识论规程。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 60
+related_count: 61
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Innovation Ecosystem]]"
   - "[[Instructional Design]]"
+  - "[[Organized Scientific Research]]"
   - "[[Pilot Scale Platform]]"
   - "[[Scientific Attitude]]"
   - "[[Competitiveness]]"
@@ -89,7 +90,7 @@ related_methods:
 confidence: high
 status: completed
 created: 2026-06-05
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 
 > [!def] STEM Education
@@ -196,7 +197,7 @@ updated: 2026-12-13
 > | **指导探究整合命题** | STEM 教学应破除直接讲授与探究对立，实施基于时序编排的受指导探究 | 跨学科课程[[Instructional Design\|教学设计]]、理科教学法改革、认知负荷调控 | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]; Klahr and Nigam (2004) |
 > | **学科规程异质性命题** | STEM 内部探究科学、工程设计与社会议题遵循异质性认识论规范与评价标准 | K-12 课程标准研制、跨学科项目化学习、工程与科学融合教学 | [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]]; Cunningham and Carlsen (2014) |
 > | **技术中介知识整合命题** | 数字化仿真与微世界交互平台能有效降低认知负荷并促进跨学科概念整合 | 虚拟实验平台开发、技术增强科学探究、微世界参数建模 | 同上（De Jong et al.）; Linn et al. (2006); Wieman et al. (2008) |
-> | **战略人才再生产命题** | 地缘产业竞争促使国家通过立法干预 STEM 教育并重塑大学有组织科研生态 | 国家产业政策评估、战略人才池动员、高校微观学者工作坊迭代 | [[Argument_Brint_2023_IHE\|Brint (2023)]]; [[Argument_Murphy_2026_JTS\|Murphy Jr. et al. (2026)]] |
+> | **战略人才再生产命题** | 地缘产业竞争促使国家通过立法干预 STEM 教育并重塑大学[[Organized Scientific Research\|有组织科研]]生态 | 国家产业政策评估、战略人才池动员、高校微观学者工作坊迭代 | [[Argument_Brint_2023_IHE\|Brint (2023)]]; [[Argument_Murphy_2026_JTS\|Murphy Jr. et al. (2026)]] |
 > | **中试硬件赋能与纵向贯通命题** | 国家级中试基线与劳动力卓越中心贯通从 K-12 到博士全谱系，实现软硬件深度赋能 | 微电子创新生态、产教[[Pilot Scale Platform\|中试平台]]实战、全包式弱势群体教育支持 | [[Argument_NIST_2023_NSTC\|NIST (2023)]] |
 
 ---

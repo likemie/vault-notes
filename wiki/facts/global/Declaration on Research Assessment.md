@@ -11,7 +11,7 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -40,6 +40,7 @@ related_methods:
   - "[[Journal Impact Factor]]"
   - "[[Peer Debriefing]]"
   - "[[Bibliometric Analysis]]"
+  - "[[Coefficient of Variation]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-12-03
+updated: 2026-12-20
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-03
 > [!policy-design] 政策设计
 > - **政策目标** 打破“以刊评文”的量化评价垄断，恢复学术评价的定性[[Peer Debriefing|同行审议]]与多元价值取向，激励具有实质性突破、跨学科探索以及产业落地潜力的学术实践。
 > - **适用对象** 承担教师招聘、职称评定与终身教职审查的高校与科研院所；分配竞争性研发资金的公共与慈善科研资助机构；学术期刊编辑部与出版商；以及各类[[Bibliometric Analysis|文献计量分析]]机构。
-> - **政策工具** 倡议签署与自愿自律准则、叙述性简历（Narrative CV）、多元学术产出分类标准，以及要求期刊停止将 JIF 作为市场营销的主要指标。
+> - **政策工具** 倡议签署与自愿自律准则、叙述性简历（Narrative [[Coefficient of Variation|CV]]）、多元学术产出分类标准，以及要求期刊停止将 JIF 作为市场营销的主要指标。
 > - **约束机制** 依托跨国学术共同体声誉激励，以及高校与科研资助机构签署践诺后在内部基金申请与职称评审指南中建立强制性合规审查。
 
 > [!citation-card] 宣言普遍总原则

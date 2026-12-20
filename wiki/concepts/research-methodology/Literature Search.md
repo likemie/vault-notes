@@ -8,7 +8,7 @@ aliases:
 summary: "运用系统策略与数据库工具从多元渠道定位、筛选和获取相关研究文献的操作性环节（Creswell & Creswell, 2022; Cohen et al., 2011）；服务于理论框架构建与信效度支撑，数字化搜索与平衡前沿经典的知识热点架构显著拓宽了学术共同体记忆并促进重大突破（Wang & Barabási, 2021）。"
 type: concept
 domain: "research-methodology"
-related_count: 113
+related_count: 114
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Informationalization]]"
   - "[[Intelligent Tutoring Systems]]"
   - "[[Normal School]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Inclusive Education]]"
   - "[[Distance Education]]"
   - "[[Sage]]"
@@ -139,7 +140,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 ---
@@ -325,7 +326,7 @@ updated: 2026-12-18
 > | [现代远距离教育](https://navi.cnki.net/knavi/journals/YUAN/detail) | 黑龙江开放大学主办，远程开放教育与终身学习理论 |
 > | [学前教育研究](https://navi.cnki.net/knavi/journals/XQJY/detail) | 中国学前教育研究会、长沙[[Normal School\|师范学院]]主办，幼儿教育学术期刊 |
 > | [学位与研究生教育](https://navi.cnki.net/knavi/journals/XWYY/detail) | 国务院学位委员会主办，研究生教育管理与学科建设研究 |
-> | [研究生教育研究](https://navi.cnki.net/knavi/journals/JIAO/detail) | 中国学位与研究生教育学会、中国科学技术大学主办，拔尖创新人才培养研究 |
+> | [研究生教育研究](https://navi.cnki.net/knavi/journals/JIAO/detail) | 中国学位与研究生教育学会、中国科学技术大学主办，[[Top-Notch Innovative Talent\|拔尖创新人才]]培养研究 |
 > | [远程教育杂志](https://navi.cnki.net/knavi/journals/YCJY/detail) | 浙江开放大学主办，开放教育技术与数字化教学前沿 |
 > | [中国大学教学](https://navi.cnki.net/knavi/journals/JXCY/detail) | 高等教育出版社主办，高校本科教学改革与专业课程建设 |
 > | [中国电化教育](https://navi.cnki.net/knavi/journals/ZDJY/detail) | 中央电化教育馆主办，教育信息化推进与智能教学应用 |

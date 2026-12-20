@@ -12,7 +12,7 @@ summary: "运用数学与统计学方法对学术文献外部特征、引文网�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 43
+method_related_count: 44
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -47,6 +47,7 @@ related_methods:
   - "[[Systematic Review]]"
   - "[[Record Linkage]]"
   - "[[Journal Impact Factor]]"
+  - "[[Coefficient of Variation]]"
   - "[[Network Analysis]]"
   - "[[Survey Research]]"
   - "[[Questionnaire]]"
@@ -76,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-08
+updated: 2026-12-20
 ---
 
 ---
@@ -122,7 +123,7 @@ updated: 2026-12-08
 > [!method-stack] 数据与[[Variable|变量]]
 > - **数据结构** 纵向时间序列文献题录数据、非对称引文有向网络、对称共引/共词无向加权网络。
 > - **样本与单位** 经检索式筛选的全部目标成果记录；分析单位为单篇论著、学者、机构或关键词。
-> - **变量或测量** 历年发文量、发文年均复合增长率、被引频次、十年被引窗口指标 $c_{10}$、相对引文[[Journal Impact Factor|影响因子]]、参考文献平均年龄 $\langle T \rangle$、年龄离散系数 $\sigma_T$、节点度中心度、中介中心度、模块度（Modularity $Q$ 值）。
+> - **变量或测量** 历年发文量、发文年均复合增长率、被引频次、十年被引窗口指标 $c_{10}$、相对引文[[Journal Impact Factor|影响因子]]、参考文献平均年龄 $\langle T \rangle$、年龄[[Coefficient of Variation|离散系数]] $\sigma_T$、节点度中心度、中介中心度、模块度（Modularity $Q$ 值）。
 
 ---
 

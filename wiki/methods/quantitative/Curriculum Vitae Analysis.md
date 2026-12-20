@@ -10,7 +10,7 @@ summary: "采集科研人员结构化职业经历与学术产出记录，运用�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 21
+method_related_count: 22
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Academic Inbreeding]]"
 related_theories: []
 related_methods:
+  - "[[Coefficient of Variation]]"
   - "[[Triangulation]]"
   - "[[Sampling Frame]]"
   - "[[Qualitative Codebook]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-11-11
 > 简历分析法（Curriculum Vitae Analysis）指通过系统采集科研人员、学术精英或专业技术群体的履历记录（包括教育背景、任职机构、职务晋升、科研课题、发表论著与学术荣誉等），将其转化为微观纵向面板数据或事件史数据，进而对职业发展轨迹、[[Scientific Mobility|学术流动]]模式、学科转向、师承关系及[[Scientific Productivity|科研生产力]]展开量化分析的实证研究方法。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 30)]]
 
 > [!method-scope] 方法范围
-> - **研究对象** 学术履历表（CV）、学者个人主页归档、博士毕业档案致谢、机构人事名录与官方年鉴。
+> - **研究对象** 学术履历表（[[Coefficient of Variation|CV]]）、学者个人主页归档、博士毕业档案致谢、机构人事名录与官方年鉴。
 > - **问题类型** 学术职业轨迹的阶段性特征、跨机构流动方向与频率、跨学科转换规律、学制年限与晋升时距、学术谱系传承测度。
 > - **[[Unit of Analysis|分析单位]]** 个体学者、学者职业事件（如单次学历转换、单次机构跳槽）、特定出生或毕业队列（世代）。
 > - **输出形式** 时长均值与分布、流动转移矩阵、交叉频数与占比、网络中心度指标、生存分析风险比或离散事件史回归系数。

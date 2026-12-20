@@ -9,7 +9,7 @@ aliases:
 summary: "国家主导颠覆性科技创新的组织与管理范式。以防范战略技术突袭为使命，赋予顶尖项目经理（PMs）高度自由裁量权，通过广泛领域资助公告（BAA）与海尔迈耶问卷筛选高风险方案。Fuchs（2010）实证论证其核心本质既非表层采办合同亦非组织文化，是项目经理依托微观非正式制度重塑研发网络拓扑、引导国家技术轨道的嵌入型网络治理机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 31
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Other Transaction Authority]]"
   - "[[Embedded Network Governance]]"
+  - "[[Mimesis]]"
   - "[[Corporate Venture Capital]]"
   - "[[Return on Investment]]"
   - "[[Network Plasticity]]"
@@ -47,6 +48,7 @@ related_facts:
   - "[[DARPA]]"
   - "[[National Science Foundation]]"
   - "[[Ministry of International Trade and Industry]]"
+  - "[[Zhongkao]]"
   - "[[ARPANET]]"
   - "[[Mansfield Amendment 1969]]"
   - "[[Sematech]]"
@@ -59,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-11-13
+updated: 2026-12-20
 ---
 
 ---
@@ -73,7 +75,7 @@ updated: 2026-11-13
 > - **组织特征** 机构规模极小（数百人）、无自建实验室、项目经理实行 3–5 年严格轮换淘汰制、不采用自下而上的同行评议委员会投票。
 
 > [!citation-card] DARPA 模式的本质：嵌入型网络治理而非形式合同
-> 全球模仿者究竟应当学习 DARPA 模式的什么？这一研究证明，在采办条规与领导风格剧烈变迁的背后，DARPA 跨越半个世纪维系技术领先的核心，在于项目经理之间稳定传承的一套非正式网络治理制度；项目经理充当网络架构重塑者与乐队指挥家，引导了全美关键技术轨道。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, pp. 1134–1135, 1144)]]
+> 全球[[Mimesis|模仿]]者究竟应当学习 DARPA 模式的什么？这一研究证明，在采办条规与领导风格剧烈变迁的背后，DARPA 跨越半个世纪维系技术领先的核心，在于项目经理之间稳定传承的一套非正式网络治理制度；项目经理充当网络架构重塑者与乐队指挥家，引导了全美关键技术轨道。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, pp. 1134–1135, 1144)]]
 >
 > *What is the DARPA model that its imitators should be copying? The roots of DARPA's success lie not in formal procurement rules or organizational culture, but in a set of micro-level informal institutions of embedded network governance practiced by its program managers.*
 
@@ -92,7 +94,7 @@ updated: 2026-11-13
 > [!feature] [[DARPA]] 模式四大制度支柱
 > - **支柱一：赋权且流动的项目经理（Empowered PMs with Term Limits）** 选拔处于学术与产业巅峰期的顶级学者或工程师担任 PM，赋予数千万美元完全独立的立项发包权；实行 3–5 年刚性轮换制度，防止官僚化与利益锁定。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, p. 1135)]]
 > - **支柱二：问题导向的柔性发包工具（[[Broad Agency Announcement|BAA]] 机制）** 仅发布重大前沿挑战与愿景，不预设具体工艺路线，吸引全社会异质方案竞争。
-> - **支柱三：严苛问责的立项与验收框架（海尔迈耶准则）** 每一个立项必须经受海尔迈耶八问的严苛检验，设定客观中试“期中考试”里程碑，不达标坚决止损退出。
+> - **支柱三：严苛问责的立项与验收框架（海尔迈耶准则）** 每一个立项必须经受海尔迈耶八问的严苛检验，设定客观中试“期[[Zhongkao|中考]]试”里程碑，不达标坚决止损退出。
 > - **支柱四：微观[[Embedded Network Governance|嵌入型网络治理]]（[[Embedded Network Governance|嵌入型网络治理]]）** PM 深入学术与产业网络，调动[[Network Plasticity|网络可塑性]]，通过闭门研讨会强制打破[[Star Scientists|明星科学家]]与制造厂的壁垒，提供权威背书促成全行业协同。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, pp. 1144–1145)]]
 
 > [!logic-map]- DARPA 模式运行全景拓扑

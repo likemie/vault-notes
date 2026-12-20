@@ -7,7 +7,7 @@ aliases:
 summary: "教育、科技与人才三个子系统协同演进的一体化发展战略构想，以系统论和协同论为理论基础，强调教育的基础支撑、科技的动力牵引与人才的核心驱动之间的协同协调机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 43
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -19,6 +19,7 @@ tags:
 related_concepts:
   - "[[National Innovation System]]"
   - "[[Paradigm]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Regional Innovation System]]"
   - "[[Unit of Analysis]]"
   - "[[Educational Level]]"
@@ -54,9 +55,12 @@ related_methods:
   - "[[Propensity Score Matching]]"
   - "[[System GMM]]"
   - "[[Moderator Analysis]]"
+  - "[[Anchored Correlation Explanation]]"
+  - "[[Network Analysis]]"
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[20th National Congress Report 2022]]"
   - "[[Strengthening Basic Disciplines Program]]"
 related_arguments:
   - "[[Argument_Fan_Song_Zhai_2024_RSEE]]"
@@ -66,6 +70,7 @@ related_arguments:
   - "[[Argument_Zhao_Liu_2026_EDR]]"
   - "[[Argument_Liu_Qiu_2026_JECNUES]]"
   - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
+  - "[[Argument_Wei_2026_JSHE]]"
 confidence: high
 status: active
 created: 2026-06-12
@@ -75,7 +80,7 @@ updated: 2026-12-20
 ---
 
 > [!def] EST Integrated Development
-> 教育科技人才一体化发展（Education-Science and Technology-Talent Integrated Development）指在[[National Innovation System|国家创新体系]]与现代化治理战略框架下，教育、科技与人才三个子系统遵循系统论与协同演化机制所构建的高效互动格局。在这一超系统中，教育子系统发挥基础功能，作为知识传播与人力资源蓄积的主渠道；科技子系统发挥动力功能，驱动生产力变革与教育[[Paradigm|范式]]更新；人才子系统发挥核心功能，作为知识探索与技术创新的主体能动性载体。三者通过协同联动共同支撑高质量发展与拔尖创新人才自主培养。[[Argument_Fan_Song_Zhai_2024_RSEE|(Fan et al., 2024, pp. 62–64)]]; [[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 29)]]
+> 教育科技人才一体化发展（Education-Science and Technology-Talent Integrated Development）指在[[National Innovation System|国家创新体系]]与现代化治理战略框架下，教育、科技与人才三个子系统遵循系统论与协同演化机制所构建的高效互动格局。在这一超系统中，教育子系统发挥基础功能，作为知识传播与人力资源蓄积的主渠道；科技子系统发挥动力功能，驱动生产力变革与教育[[Paradigm|范式]]更新；人才子系统发挥核心功能，作为知识探索与技术创新的主体能动性载体。三者通过协同联动共同支撑高质量发展与[[Top-Notch Innovative Talent|拔尖创新人才]]自主培养。[[Argument_Fan_Song_Zhai_2024_RSEE|(Fan et al., 2024, pp. 62–64)]]; [[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 29)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 强调教育体系、科技创新网络与学术人才梯队之间的系统联动与深层协同，破除过去部门分割与单项突进的碎片化治理。
@@ -155,7 +160,7 @@ updated: 2026-12-20
 ---
 
 > [!dev-timeline] 概念演变
-> - **2022 — 国家重大战略确立** 党的二十大报告首次将教育、科技、人才整合为一个独立部分统筹部署，确立了三者协同推进的顶层战略定位。
+> - **2022 — 国家重大战略确立** [[20th National Congress Report 2022|党的二十大报告]]首次将教育、科技、人才整合为一个独立部分统筹部署，确立了三者协同推进的顶层战略定位。
 > - **2024 — 系统论与计量建模** 学界引入系统论与系统协同[[Analytic Framework|分析框架]]，构建综合测度指标体系，系统量化省际空间协同演化格局。[[Argument_Fan_Song_Zhai_2024_RSEE|(Fan et al., 2024, pp. 62–64)]]
 > - **2026 — 微观人才培养机制深化** 科学学与高等教育学界将一体化战略深化至微观育人[[Champ|场域]]，对标百年诺贝尔奖得主成长数据，揭示长周期受教育时长、学术中心深度嵌入与实验室微观生态对拔尖人才自主培养的规律性支撑。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 29–38)]]
 > - **2026 — 跨国经济增长检验与 2035 预测** 研究拓展至 162 个国家 1995–2020 年面板数据，构建 24 项三级指标测度教育科技人才耦合协调度，实证检验其经由[[Total Factor Productivity|全要素生产率]]促进经济增长的作用机制、收入组异质性，并对 2021–2035 年演进趋势开展[[Grey Prediction Model|GM(1,1)]]预测。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]

@@ -8,7 +8,7 @@ aliases:
 summary: "当代学业情绪与学习动机的核心认知-评价理论，主张个体对学习活动及其结果的控制感评价与价值感评价是激发和调节成就情绪（如享受、希望、焦虑、无聊等）的决定性认知中介，进而深远影响认知策略、自我调节与学业产出。"
 type: theory
 theory_field: "educational-psychology"
-theory_related_count: 32
+theory_related_count: 34
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -20,8 +20,8 @@ tags:
   - control-value-theory
   - educational-technology
 related_concepts:
-  - "[[Pride in Learning]]"
   - "[[Academic Engagement]]"
+  - "[[Learning Strategies]]"
   - "[[International Education]]"
   - "[[Academic Emotions]]"
   - "[[Paradigm]]"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Affective Outcomes]]"
   - "[[Self-Efficacy]]"
+  - "[[Pride in Learning]]"
   - "[[Academic Anxiety]]"
   - "[[Self-Regulated Learning]]"
   - "[[Working Memory]]"
@@ -42,6 +43,7 @@ related_concepts:
   - "[[Metacognitive Laziness]]"
   - "[[Heterogeneity]]"
   - "[[Metacognition]]"
+  - "[[The Interesting]]"
   - "[[Document]]"
   - "[[AI Agent in Education]]"
 related_theories:
@@ -61,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-09-05'
-updated: 2026-10-30
+updated: 2026-12-20
 ---
 
 （控制-价值理论）
@@ -69,7 +71,7 @@ updated: 2026-10-30
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** 学习者在教育情境中所体验到的成就情绪（Achievement Emotions，包括希望、[[Pride in Learning\|自豪]]、享受、焦虑、羞愧、绝望、无聊等）的前因、内在认知评价机制及其对[[Academic Engagement\|学业投入]]、认知策略与成就结果的深层作用。
+> - **解释对象** 学习者在教育情境中所体验到的成就情绪（Achievement Emotions，包括希望、自豪、享受、焦虑、羞愧、绝望、无聊等）的前因、内在认知评价机制及其对[[Academic Engagement\|学业投入]]、[[Learning Strategies|认知策略]]与成就结果的深层作用。
 > - **理论问题** 克服以往动机与认知研究长期忽视“情绪（Affect）”维度的弊病，阐释情绪并非不可捉摸的非理性副产品，而是由特定的情境线索与认知评价系统决定的、具有高度结构化功能的动力中介。
 > - **理论类型** 中层认知-动机-情绪整合理论（Integrative Cognitive-Motivational Theory of Emotion）。
 > - **知识位置** 由德国教育心理学家 Reinhard Pekrun 于 2000 年代初系统提出并完善（Pekrun, 2000, 2006, 2014），是[[International Education\|国际教育]]研究、课堂教学与智能学习技术[[Domain Analysis\|领域分析]][[Academic Emotions|学业情绪]]与心理状态的首要[[Paradigm\|范式]]。
@@ -162,7 +164,7 @@ updated: 2026-10-30
 > - **适合解释** 考试焦虑、课堂无聊、技术采纳动机、学习倦怠、自适应教学系统的心理体验评价。
 > - **谨慎使用** 幼儿与低龄儿童阶段（因其[[Metacognition\|元认知]]与归因评价尚未成熟，情绪更多受直接感官刺激驱动）。
 > - **不适合解释** 无关成就目标的纯人际依恋、突发创伤应激反应或神经生理病理层面的严重抑郁症。
-> - **常见误用** 将控制感混同于客观环境的绝对自由（实际上是主观的可预测度与效能信念）；误以为提高趣味性（单纯的外在声光刺激）就能自动提升内在价值评价。
+> - **常见误用** 将控制感混同于客观环境的绝对自由（实际上是主观的可预测度与效能信念）；误以为提高[[The Interesting|趣味性]]（单纯的外在声光刺激）就能自动提升内在价值评价。
 
 ---
 

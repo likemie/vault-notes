@@ -11,7 +11,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 0
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -20,6 +20,19 @@ tags:
   - region/china
   - policy/national-strategy
   - theme/innovation-policy
+related_concepts:
+  - "[[Alienation]]"
+  - "[[EST Integrated Development]]"
+  - "[[Construct]]"
+related_theories:
+  - "[[Attention-Based View]]"
+related_methods:
+  - "[[Coefficient of Variation]]"
+  - "[[Anchored Correlation Explanation]]"
+related_facts:
+  - "[[20th National Congress Report 2022]]"
+related_arguments:
+  - "[[Argument_Wei_2026_JSHE]]"
 confidence: medium
 status: draft
 created: 2026-12-20
@@ -37,7 +50,7 @@ updated: 2026-12-20
 ---
 
 > [!claim] 政策核心
-> “十五五”规划将基本形成[[EST Integrated Development|教育科技人才一体发展]]格局纳入核心目标任务，要求省级政府统筹配置教育发展、科技创新与人才引育资源，并在地方规划纲要中转化为具体的量化指标、项目布局与制度安排。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
+> “十五五”规划将基本形成教育科技人才一体发展格局纳入核心目标任务，要求省级政府统筹配置教育发展、科技创新与人才引育资源，并在地方规划纲要中转化为具体的量化指标、项目布局与制度安排。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 基本形成教育、科技、人才一体发展格局，重塑区域发展动能与治理体系。
@@ -48,14 +61,14 @@ updated: 2026-12-20
 ---
 
 > [!timeline] 政策时间线
-> - 2022 党的二十大报告首次将教育、科技、人才作为整体统筹部署，提出科技是第一生产力、人才是第一资源、创新是第一动力。
+> - 2022 [[20th National Congress Report 2022|党的二十大报告]]首次将教育、科技、人才作为整体统筹部署，提出科技是第一生产力、人才是第一资源、创新是第一动力。
 > - 2025-10 党的二十届四中全会审议通过《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》，将教育科技人才一体发展格局基本形成纳入“十五五”时期目标任务。
-> - 2026 全国 31 个省（自治区、直辖市）公开发布“十五五”规划和 2035 年远景目标纲要，呈现差异化的省域主题与注意力配置格局。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
+> - 2026 全国 31 个省（自治区、直辖市）公开发布“十五五”规划和 2035 年远景目标纲要，呈现差[[Alienation|异化]]的省域主题与注意力配置格局。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
 
 ---
 
 > [!finding-cards] 实施文本特征与评价
-> - **主题全要素分化** 基于 31 个省份纲要提取的 25 个政策主题变异系数均在 0.650 及以上，工具类与人才类主题平均变异系数并列最高（1.375），未出现强共识主题。
+> - **主题全要素分化** 基于 31 个省份纲要提取的 25 个政策主题[[Coefficient of Variation|变异系数]]均在 0.650 及以上，工具类与人才类主题平均变异系数并列最高（1.375），未出现强共识主题。
 > - **教育枢纽偏弱** 教育类主题在主题共现网络中的平均度中心性低于科技和人才类主题，部分教育主题（人才培养原则 T05、学术伦理培育 T22）成为孤立节点。
 > - **区域均衡度非线性** 三维度配置均衡度与经济发展水平呈非线性关系，青海（0.000056）、江苏（0.173110）、宁夏（0.173205）高度均衡，山东（1.728069）、辽宁（1.145499）等经济体量较大省份出现明显偏向。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
 
@@ -65,7 +78,7 @@ updated: 2026-12-20
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[EST Integrated Development]] | 概念 | “十五五”规划中教育、科技、人才统筹部署的核心政策构念。 |
+> | [[EST Integrated Development]] | 概念 | “十五五”规划中教育、科技、人才统筹部署的核心政策[[Construct\|构念]]。 |
 > | [[Attention-Based View]] | 理论 | 用于分析省级政府在规划纲要编制中如何权衡和配置三维度注意力。 |
 > | [[Anchored Correlation Explanation]] | 方法 | 对 31 份省级规划纲要开展主题建模并构建综合指数的核心工具。 |
 

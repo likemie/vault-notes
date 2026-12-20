@@ -26,15 +26,16 @@ title: "Argument_Zhang_Zhao_2026_EDR"
 argument_key: "Argument_Zhang_Zhao_2026_EDR"
 argument_display_title: "高等教育如何塑造卓越学术人才——基于1901—2025年诺贝尔奖得主的动态异质性分析"
 argument_kind: "journal-article"
-argument_related_count: 29
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 31
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: "Educational Research (China)"
 sources:
   - "[[sources/Zhang_Zhao_2026_EDR/Zhang_Zhao_2026_EDR|Zhang_Zhao_2026_EDR]]"
 related_concepts:
   - "[[EST Integrated Development]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Scientific Mobility]]"
   - "[[Professional Interest]]"
   - "[[Knowledge Production]]"
@@ -62,6 +63,7 @@ related_theories:
   - "[[Center and Periphery in Higher Education]]"
   - "[[Organizational Culture]]"
 related_methods:
+  - "[[Coefficient of Variation]]"
   - "[[Curriculum Vitae Analysis]]"
   - "[[Analytic Framework]]"
   - "[[Randomised Controlled Trials]]"
@@ -77,13 +79,13 @@ updated: 2026-12-20
 ---
 
 > [!question]
-> 在推进[[EST Integrated Development|教育科技人才一体化发展]]与拔尖创新人才自主培养的战略背景下，高等教育如何全方位塑造以诺贝尔奖得主为代表的卓越学术人才？其在受教育时长、[[Scientific Mobility|学术流动]]轨迹、跨学科培养、导师指导模式、[[Professional Interest|专业志趣]]养成与博士阶段科研基础等关键维度发挥了何种机制作用？这些机制在跨越 125 年的历史进程中经历了怎样的世代演化，并在不同学科[[Knowledge Production|知识生产]][[Paradigm|范式]]下呈现出何种[[Heterogeneity|异质性]]特征？
+> 在推进[[EST Integrated Development|教育科技人才一体化发展]]与[[Top-Notch Innovative Talent|拔尖创新人才]]自主培养的战略背景下，高等教育如何全方位塑造以诺贝尔奖得主为代表的卓越学术人才？其在受教育时长、[[Scientific Mobility|学术流动]]轨迹、跨学科培养、导师指导模式、[[Professional Interest|专业志趣]]养成与博士阶段科研基础等关键维度发挥了何种机制作用？这些机制在跨越 125 年的历史进程中经历了怎样的世代演化，并在不同学科[[Knowledge Production|知识生产]][[Paradigm|范式]]下呈现出何种[[Heterogeneity|异质性]]特征？
 
 > [!claim] 核心主张
 > 卓越学术人才的高等教育塑造体现为长周期、高强度、渐进式的系统科研训练过程，突破了早入学、快毕业的加速预设；[[Scientific Mobility|学术流动]]的塑造力取决于个体在研究生关键阶段进入全球学术中心的高质量嵌入；跨学科教育经历遵循知识可衔接、方法可迁移的近缘转换规律；导师指导的核心机制在于提供浓厚的科研文化濡染、稳定的学术自主空间与扎实的方法训练；[[Professional Interest|专业志趣]]定型虽在自然科学领域呈现向基础教育阶段前移的趋势，但高等教育依然是其深化与定型的关键[[Champ|场域]]；博士学位成果在当代同时承载创新基石与训练载体双重角色，兼具直接奠定突破性成就的产品价值与规范学术心智的过程价值。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 1901—2025 年间 757 位物理学、化学、生理学或医学以及经济学诺贝尔奖得主的完整结构化个人简历（Curriculum Vitae, CV）与传记、自传、受访实录及回忆录文本。
+> - **对象** 1901—2025 年间 757 位物理学、化学、生理学或医学以及经济学诺贝尔奖得主的完整结构化个人简历（Curriculum Vitae, [[Coefficient of Variation|CV]]）与传记、自传、受访实录及回忆录文本。
 > - **张力** 拔尖创新人才培养中长期存在功利化学制压缩、单纯依赖引才指标锦标赛、盲目推进远缘学科交叉以及迷信导师顶尖名望光环的制度倾向；跨越一个多世纪的实证数据与多学科比较表明，上述培养预设与顶尖科学家的实际成长轨迹存在显著背离。
 > - **贡献** 突破以往偏重宏观计量而忽视微观受教育历程的局限，融合[[Curriculum Vitae Analysis|简历分析法]]与传记研究法，构建涵盖时长、过程与结果的三维[[Analytic Framework|分析框架]]，系统揭示长周期培养、中心嵌入、[[Near-field Interdisciplinarity|近缘跨界]]、文化濡染、志趣定型与学位攻读基础规律，为完善拔尖创新人才自主培养机制提供实证基准。
 

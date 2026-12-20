@@ -12,7 +12,7 @@ summary: "在心理学与教育学中开发和验证测量不可直接观测潜�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 55
+method_related_count: 56
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dcfce7"
@@ -65,10 +65,11 @@ related_methods:
   - "[[Analysis of Variance]]"
   - "[[Multivariate Analysis of Variance]]"
   - "[[Imputation Methods]]"
+  - "[[Bootstrap Resampling]]"
   - "[[Standard Error]]"
   - "[[Pilot Testing]]"
-  - "[[KMO and Bartlett's Test of Sphericity]]"
   - "[[Model Fit Indices in SEM and CFA]]"
+  - "[[KMO and Bartlett's Test of Sphericity]]"
   - "[[Cronbach's Alpha]]"
   - "[[Internal Consistency]]"
   - "[[McDonald's Omega]]"
@@ -87,7 +88,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-12-06
+updated: 2026-12-20
 ---
 
 ---
@@ -118,7 +119,7 @@ updated: 2026-12-06
 > - **研究设计** 心理测量工具开发设计、两阶段双独立样本横断面调查设计。
 > - **数据收集** 专家[[Delphi Technique\|德尔菲法]]、认知访谈预试、大规模纸笔或在线[[Questionnaire\|问卷调查]]。
 > - **分析方法** [[Item Analysis\|项目分析]]（Item Analysis）、[[Exploratory Factor Analysis|探索性因子分析]]（EFA）、验证性因子分析（CFA）、多组验证性因子分析（MG-CFA）、多[[Variable\|变量]][[Analysis of Variance\|方差分析]]（[[Multivariate Analysis of Variance\|MANOVA]]）。
-> - **辅助技术** 期望极大化（EM）算法[[Imputation Methods\|缺失值插补]]、马氏距离多变量离群值筛查、Bootstrap 稳健[[Standard Error\|标准误]]估计、方差最大正交旋转（Varimax）与斜交旋转（Promax）。
+> - **辅助技术** 期望极大化（EM）算法[[Imputation Methods\|缺失值插补]]、马氏距离多变量离群值筛查、[[Bootstrap Resampling|Bootstrap]] 稳健[[Standard Error\|标准误]]估计、方差最大正交旋转（Varimax）与斜交旋转（Promax）。
 
 ---
 
@@ -130,7 +131,7 @@ updated: 2026-12-06
 > 5. **[[Exploratory Factor Analysis\|探索性因子分析]]（EFA）与维度提炼** 检验 KMO 与 Bartlett 球形检验，采用主轴因子提取法（PAF）与方差最大正交旋转，依据载荷 $> .32$ 且跨载荷差 $> .10$ 精简题项。
 > 6. **独立样本 2 施测与[[Confirmatory Factor Analysis\|验证性因子分析]]（CFA）** 收集独立样本 2（$N \ge 200\sim300$），拟合并对比单因子、一阶多因子与二阶因子模型，评估拟合指数（$\chi^2/df, \text{RMSEA}, \text{CFI}$）。
 > 7. **[[Construct Validity\|构念效度]]与[[Composite Reliability\|复合信度]]电池检验** 计算各因子的[[Average Variance Extracted\|平均方差抽取量]]（AVE $\ge .50$）与组合[[Reliability\|信度]]（CR $\ge .70$），验证 Fornell-Larcker [[Convergent and Discriminant Validity\|区分效度]]准则，报告 Cronbach's $\alpha$ 与 McDonald's $\omega$。
-> 8. **跨群体[[Measurement Invariance\|多组测量等值性]]检验与实证应用** 阶梯检验形态、弱、强与严格等值性（$|\Delta\text{CFI}| \le .010$），结合[[Analysis of Variance\|方差分析]]（[[Multivariate Analysis of Variance\|MANOVA]]）探索背景[[Variable\|变量]]的赋能效应。
+> 8. **跨群体[[Measurement Invariance\|多组测量等值性]]检验与实证应用** 阶梯检验形态、弱、强与严格等值性（$|\Delta\text{[[Model Fit Indices in SEM and CFA|CFI]]}| \le .010$），结合[[Analysis of Variance\|方差分析]]（[[Multivariate Analysis of Variance\|MANOVA]]）探索背景[[Variable\|变量]]的赋能效应。
 
 > [!proc]- 量表编制八步标准操作规程
 > ```mermaid

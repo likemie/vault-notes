@@ -8,7 +8,7 @@ aliases:
 summary: "组织社会学分析视角，将制度逻辑界定为塑造行动者物质实践、预设、价值与意义建构的历史性社会模式，用于解释高校内多重逻辑竞争如何驱动组织转型与学术知识发展"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 18
+theory_related_count: 19
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -38,14 +38,15 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Questionnaire]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[William Ocasio]]"
 related_facts: []
 related_arguments:
   - "[[Argument_DeJong_2024_SHE]]"
 confidence: medium
 status: draft
 created: 2026-11-26
-updated: 2026-12-14
+updated: 2026-12-20
 ---
 
 ---
@@ -54,7 +55,7 @@ updated: 2026-12-14
 > - **解释对象** 组织与个体在历史性社会结构中如何形成思考、行为模式与意义体系，以及多元规范如何在组织内部并存、竞争并触发制度转型。
 > - **理论问题** 解答宏观社会制度秩序（如市场、专业共同体与国家）如何具体渗透到组织内部决策与个体日常实践中，以及外部背景变化如何重塑组织优先序。
 > - **理论类型** 社会学新制度主义元理论与多层次组织[[Analytic Framework|分析框架]]。
-> - **知识位置** 植根于组织社会学与制度理论传统，由帕特里夏·桑顿（Patricia H. Thornton）、威廉·奥卡西奥（William Ocasio）和迈克尔·朗斯伯里（Michael Lounsbury）系统阐述，与[[Institutional Work|制度工作]]（Institutional Work）理论在微观能动与宏观模式之间形成互补。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1055–1056)]]
+> - **知识位置** 植根于组织社会学与制度理论传统，由帕特里夏·桑顿（Patricia H. Thornton）、[[William Ocasio|威廉·奥卡西奥]]（William Ocasio）和迈克尔·朗斯伯里（Michael Lounsbury）系统阐述，与[[Institutional Work|制度工作]]（Institutional Work）理论在微观能动与宏观模式之间形成互补。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1055–1056)]]
 
 > [!claim] 核心判断
 > 制度逻辑是经由社会建构而成的历史性模式，包含物质实践、隐含预设、价值观、信念与规则，人们据此生产并再生产物质生活、组织时空并赋予社会现实以意义；竞争性制度逻辑的并存与博弈为组织转型提供了动力基础。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024)]]

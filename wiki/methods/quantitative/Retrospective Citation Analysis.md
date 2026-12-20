@@ -11,7 +11,7 @@ summary: "科学计量学中测度引文时间维度的截面分析方法；以�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 17
+method_related_count: 18
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -34,6 +34,7 @@ related_concepts:
 related_theories: []
 related_methods:
   - "[[Bibliometric Analysis]]"
+  - "[[Coefficient of Variation]]"
   - "[[Prospective Citation Analysis]]"
   - "[[Relative Citation Normalization]]"
 related_instruments: []
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -63,7 +64,7 @@ updated: 2026-11-11
 > - **问题类型** 描述学术引文的年龄分布结构、分析数字化检索工具与同行评议对历史文献引证偏好的重塑、测算学科引用记忆的时序演变。
 > - **[[Unit of Analysis|分析单位]]** 单篇学术文献的参考文献清单、特定期刊同年度全量发表文献集群、学科领域年度出版全集。
 > - **输入数据** 包含标准出版年份与参考文献题录列表的引文数据库记录（如 [[Web of Science]] 或 [[Scopus]]）。
-> - **输出形式** 参考文献年龄概率分布密度直方图、平均参考文献年龄 $\langle \tau \rangle$、离散系数 $\sigma_\tau$ 及知识热点象限分布。
+> - **输出形式** 参考文献年龄概率分布密度直方图、平均参考文献年龄 $\langle \tau \rangle$、[[Coefficient of Variation|离散系数]] $\sigma_\tau$ 及知识热点象限分布。
 
 > [!citation-card] [[Dashun Wang|王大顺]]与[[Albert-László Barabási|巴拉巴西]]论回溯引文分析的测度视角
 > 回溯法考察特定年份出版文献所引用的参考文献，分析这些引文向过去追溯的年龄分布。这种方法量化了研究者在引用早期工作时向后回看的距离，刻画了该论著的引用记忆。研究显示，由于施引文献固定且无需长周期追踪，2000 年之前的文献计量学研究大多依赖回溯法展开。[[Argument_Wang_Barabasi_2021_Cambridge_Unit09|(Wang & Barabási, 2021, pp. 204–205)]]

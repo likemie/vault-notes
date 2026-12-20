@@ -9,9 +9,9 @@ summary: "一种允许研究者通过设定锚定词注入领域知识的半监�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 0
-method_related_level: 0
-method_related_stars: "☆"
+method_related_count: 15
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -20,6 +20,25 @@ tags:
   - method/model
   - theme/text-mining
   - theme/policy-analysis
+related_concepts:
+  - "[[Unit of Analysis]]"
+  - "[[Construct Validity]]"
+  - "[[Content Validity]]"
+  - "[[Convergent and Discriminant Validity]]"
+  - "[[Variable]]"
+  - "[[Automaticity]]"
+  - "[[Document]]"
+  - "[[Discourse]]"
+  - "[[EST Integrated Development]]"
+related_theories:
+  - "[[Attention-Based View]]"
+related_methods:
+  - "[[Content Analysis]]"
+  - "[[Coefficient of Variation]]"
+  - "[[Pearson Product-Moment Correlation]]"
+  - "[[Network Analysis]]"
+related_arguments:
+  - "[[Argument_Wei_2026_JSHE]]"
 confidence: medium
 status: draft
 created: 2026-12-20
@@ -34,27 +53,27 @@ updated: 2026-12-20
 > [!method-scope] 方法范围
 > - **测量或估计对象** 政策文本或大型语料库中的潜在主题结构、议题权重及政府注意力分布。
 > - **问题类型** 探索性主题识别、内容分布描述与跨单元议题强度比较。
-> - **分析单位** 政策文本、章节段落或文档集合（如省级规划纲要）。
+> - **[[Unit of Analysis|分析单位]]** 政策文本、章节段落或文档集合（如省级规划纲要）。
 > - **输入数据** 经分词、去停用词与专业词表处理后的纯文本语料库及层级锚定词集。
 > - **输出形式** 主题关键词列表（按互信息排序）、文档—主题归一化概率矩阵以及基于权重聚合的综合指数。
 
 ---
 
 > [!method-position] 方法定位
-> - **构念效度** 锚定词引导模型聚焦与理论框架高度契合的子议题，减少无监督模型易产生的语义混杂主题；其效度依赖锚定词集的理论覆盖面与人工核验。
+> - **[[Construct Validity|构念效度]]** 锚定词引导模型聚焦与理论框架高度契合的子议题，减少无监督模型易产生的语义混杂主题；其效度依赖锚定词集的理论覆盖面与人工核验。
 > - **研究者判断** 主题数量（K）、锚定词层级设计、锚定强度参数以及停用词表均需研究者结合领域知识设定并开展敏感性检验。
-> - **有效性标准** 总相关量随主题数增加的边际收益变化、不同锚定强度下主题核心词的稳定性、多次随机初始化的收敛一致性，以及内容效度与区分效度。
-> - **不声称回答的问题** 仅能反映文本层面的议题分布与关联特征，无法直接识别政策执行效果或变量间的因果效应。
+> - **有效性标准** 总相关量随主题数增加的边际收益变化、不同锚定强度下主题核心词的稳定性、多次随机初始化的收敛一致性，以及[[Content Validity|内容效度]]与[[Convergent and Discriminant Validity|区分效度]]。
+> - **不声称回答的问题** 仅能反映文本层面的议题分布与关联特征，无法直接识别政策执行效果或[[Variable|变量]]间的因果效应。
 
 > [!method-stack] 方法层级
-> - **上位方法** 自动化文本内容分析与概率/信息论主题建模。
+> - **上位方法** [[Automaticity|自动化]]文本[[Content Analysis|内容分析]]与概率/信息论主题建模。
 > - **前置步骤** 格式清洗、中文分词（如 `jieba`）、领域专业词表构建及停用词过滤（如哈工大停用词表补充高频政策动词）。
-> - **后续分析** 可衔接词频—逆文档频率（Term Frequency-Inverse Document Frequency, TF-IDF）关键术语提取、变异系数（Coefficient of Variation, CV）分化测度及基于皮尔逊相关系数的[[Network Analysis|主题共现网络分析]]。
+> - **后续分析** 可衔接词频—逆文档频率（Term Frequency-Inverse [[Document]] Frequency, TF-IDF）关键术语提取、[[Coefficient of Variation|变异系数]]（Coefficient of Variation, CV）分化测度及基于[[Pearson Product-Moment Correlation|皮尔逊相关]]系数的主题共现[[Network Analysis|网络分析]]。
 
 ---
 
 > [!method-stack] 变量与诊断
-> - **锚定词层级设计** 采用“一级核心概念、二级政策子议题、三级高频特色表述”的多层锚定词结构，兼顾理论引导与政策话语覆盖；可由多名研究人员独立核对以确保代表性。
+> - **锚定词层级设计** 采用“一级核心概念、二级政策子议题、三级高频特色表述”的多层锚定词结构，兼顾理论引导与政策[[Discourse|话语]]覆盖；可由多名研究人员独立核对以确保代表性。
 > - **主题数量选择** 通过计算总相关量随主题数变化的边际收益确定拐点（如主题数由 15 增至 25 时增幅较大，超过 25 后趋于平缓，故选取 25 个主题）。
 > - **锚定强度敏感性** 将锚定强度设为基准值（如 1.0），在 0.5 至 2.0 范围内检验核心关键词结构是否保持一致。
 > - **稀疏约束与稳健性** 施加稀疏连接约束使每个词语归属于单一主题，并通过多次随机初始化验证模型收敛稳定性。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]

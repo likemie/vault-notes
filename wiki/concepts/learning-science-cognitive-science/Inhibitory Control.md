@@ -9,7 +9,7 @@ aliases:
 summary: "执行功能的核心下属成分，指个体有意识地抑制内在优势冲动反应、抵御无关刺激干扰并将注意集中于当前目标的能力，在复杂数字化探究与科学模拟学习中起决定性信息过滤与调节作用"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Independent Variable]]"
   - "[[Interaction Effect]]"
   - "[[Instructional Design]]"
+  - "[[Achievement Gap]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
 related_arguments:
@@ -54,7 +55,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 > [!def] Inhibitory Control
@@ -118,7 +119,7 @@ updated: 2026-12-17
 > | 教学环境设计 | 高抑制控制学生表现 | 低抑制控制学生表现 | 教学设计对策 |
 > |---|---|---|---|
 > | **完全开放探究（Open Discovery）** | 表现优异：能自主过滤环境噪音，合理分配[[Working Memory\|工作记忆]]带宽。 | 严重挫败：认知负荷超载，被无关界面要素分流注意，探究失败。 | 杜绝向低抑制控制学生提供纯自主开放微世界。 |
-> | **强结构化支架探究（Guided [[Scaffolding]]）** | 持续稳健表现；可能对过细的机械约束产生厌烦。 | **显著逆转** 外在过程约束与即时启发提示充当了外置抑制器，成绩差距大幅抹平。 | 采用动态自适应支架，随学生自我调节能力的提升逐步淡化支架。 |
+> | **强结构化支架探究（Guided [[Scaffolding]]）** | 持续稳健表现；可能对过细的机械约束产生厌烦。 | **显著逆转** 外在过程约束与即时启发提示充当了外置抑制器，[[Achievement Gap\|成绩差距]]大幅抹平。 | 采用动态自适应支架，随学生自我调节能力的提升逐步淡化支架。 |
 
 ---
 

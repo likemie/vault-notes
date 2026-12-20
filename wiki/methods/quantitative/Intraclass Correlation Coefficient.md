@@ -11,9 +11,9 @@ summary: "用于度量多层嵌套或集群数据中同组观测值之间相似�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 48
-method_related_level: 4
-method_related_stars: "💎⭐"
+method_related_count: 51
+method_related_level: 5
+method_related_stars: "💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -49,6 +49,7 @@ related_methods:
   - "[[Standard Error]]"
   - "[[Inter-Rater Reliability]]"
   - "[[Sample Size Determination]]"
+  - "[[Likelihood Ratio Test]]"
   - "[[Random Assignment]]"
   - "[[Statistical Significance]]"
   - "[[Ordinary Least Squares]]"
@@ -60,6 +61,7 @@ related_methods:
   - "[[Random-Effects Model]]"
   - "[[Confidence Interval]]"
   - "[[Pre-test and Post-test]]"
+  - "[[Coefficient of Variation]]"
   - "[[Random Sampling]]"
   - "[[Generalized Estimating Equations]]"
   - "[[Experimental Research]]"
@@ -77,6 +79,7 @@ related_arguments:
   - "[[Argument_Wadhwa_2024_RER]]"
   - "[[Argument_Jansen_2026_EPR]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
+  - "[[Argument_Qian_Cao_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-09-15
@@ -92,7 +95,7 @@ updated: 2026-12-20
 > - **研究对象** 分层嵌套于学校、班级、学区、家庭或研究机构内部的个体[[Academic Achievement\|学业成绩]]、心理测量得分或行为观察数据；亦用于评估多名评分者之间的跨评价者一致性（[[Inter-Rater Reliability]]）。
 > - **问题类型** 数据群聚性诊断（回答“数据是否必须使用多层模型”）、试验[[Sample Size Determination\|样本量]]与统计功效前置规划、集群随机试验聚类标准误校正。
 > - **[[Unit of Analysis\|分析单位]]** 包含微观个体（Level 1）与宏观集群（Level 2）的多层级系统。
-> - **输出形式** ICC 点估计值（介于 0 到 1 之间）、基于 $F$ 分布或似然比检验的显著性 $p$ 值、设计效应（Design Effect）及修正有效样本量。
+> - **输出形式** ICC 点估计值（介于 0 到 1 之间）、基于 $F$ 分布或[[Likelihood Ratio Test|似然比检验]]的显著性 $p$ 值、设计效应（Design Effect）及修正有效样本量。
 
 > [!citation-card] 组内相关系数校正在教育试验审查中的刚性门槛（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]; [[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024]]）
 > 在[[International Education\|国际教育]][[Educational Evidence Clearinghouses\|证据清算中心]]（如美国 [[What Works Clearinghouse\|WWC]] 与英国 [[Education Endowment Foundation\|EEF]]）的证据安全评级中，未校正组内相关系数（ICC）被确立为导致试验降级的致命缺陷。教育现场中[[Random Assignment\|随机化]]往往发生在学校层面，若不校正学校间 ICC（英国中小学校际考分 ICC 通常介于 0.10 至 0.20 之间），常规统计模型会将同校学生的共有变异错误视作独立观察自由度，导致标准误被系统性低估 30%–60%，制造大量的伪阳性虚假显著性。杜伦大学对 17 项 EEF 试验的二次复算推动英国全面确立了《EEF 评估统计分析指南》（*Statistical Analysis Guidance for EEF Evaluations*; The EEF, 2018），强制要求所有整群试验主效应分析必须显式建模 ICC 并校正聚类标准误。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 52–53)]]; [[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 8–10)]]
@@ -136,7 +139,7 @@ updated: 2026-12-20
 > - **核心变量**
 >   - 产出变量 $Y_{ij}$：第 $j$ 所学校第 $i$ 名学生的[[Pre-test and Post-test\|后测]]标准化成绩。
 >   - 集群标识符 $\text{ClusterID}_j$：学校或班级的唯一分类编码。
-> - **诊断与检验** 集群规模变异系数（CV of Cluster Size）检验、极端异常集群影响诊断。
+> - **诊断与检验** 集群规模[[Coefficient of Variation|变异系数]]（CV of Cluster Size）检验、极端异常集群影响诊断。
 
 > [!formula-step] 公式步骤　空模型方差分解与 ICC 定义式
 > $$Y_{ij} = \gamma_{00} + u_{0j} + \varepsilon_{ij}$$

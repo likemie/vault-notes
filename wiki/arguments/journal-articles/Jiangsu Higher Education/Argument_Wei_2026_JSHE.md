@@ -7,7 +7,7 @@ title: "Argument_Wei_2026_JSHE"
 argument_key: "Argument_Wei_2026_JSHE"
 argument_display_title: "省级政府教育科技人才注意力配置差异与治理逻辑研究——基于31个省份的“十五五”规划文本分析"
 argument_kind: "journal-article"
-argument_related_count: 26
+argument_related_count: 27
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -32,9 +32,7 @@ tags:
   - method/model
 related_concepts:
   - "[[EST Integrated Development]]"
-  - "[[Discriminating Attention]]"
   - "[[Research Universities]]"
-  - "[[Champ]]"
   - "[[Heterogeneity]]"
   - "[[Content Validity]]"
   - "[[Convergent and Discriminant Validity]]"
@@ -56,12 +54,15 @@ related_methods:
   - "[[Network Analysis]]"
   - "[[Content Analysis]]"
   - "[[Analytic Framework]]"
-  - "[[Internal Consistency]]"
+  - "[[Coefficient of Variation]]"
   - "[[Descriptive Analysis]]"
+  - "[[Internal Consistency]]"
 related_instruments: []
 related_persons:
   - "[[Herbert A. Simon]]"
-related_facts: []
+  - "[[William Ocasio]]"
+related_facts:
+  - "[[20th National Congress Report 2022]]"
 related_arguments: []
 sources:
   - "[[sources/Wei_2026_JSHE/Wei_2026_JSHE|Wei_2026_JSHE]]"
@@ -73,7 +74,7 @@ updated: 2026-12-20
 ---
 
 > [!question]
-> 党的二十大报告将教育、科技、人才整合部署，党的二十届四中全会进一步将一体发展格局基本形成纳入“十五五”时期目标任务（习近平, 2022；新华网, 2025）。面对有限政策资源与多元发展目标，全国 31 个省份在“十五五”规划纲要中究竟关注哪些议题？三类领域的注意力配置呈现怎样的内容分布、网络位置与区域差异，背后的治理逻辑与调适路径又是什么？
+> [[20th National Congress Report 2022|党的二十大报告]]将教育、科技、人才整合部署，党的二十届四中全会进一步将一体发展格局基本形成纳入“十五五”时期目标任务（习近平, 2022；新华网, 2025）。面对有限政策资源与多元发展目标，全国 31 个省份在“十五五”规划纲要中究竟关注哪些议题？三类领域的注意力配置呈现怎样的内容分布、网络位置与区域差异，背后的治理逻辑与调适路径又是什么？
 
 > [!claim] 核心主张
 > 省级政府在[[EST Integrated Development|教育科技人才一体化发展]]议题上的注意力配置呈现全要素显著分化、教育类主题网络枢纽功能偏弱以及均衡度与经济发展水平非线性反差的格局；上述差异由人才议题的跨领域联结功能、制度约束强度差异和地方战略适应三重治理逻辑共同塑造。推进三者一体化需要从追求比例均衡转向强化教育对创新与人才体系的支撑功能，建立分类推进的治理机制。
@@ -87,7 +88,7 @@ updated: 2026-12-20
 
 > [!line-a] 既有研究脉络一：公共政策注意力配置的两条路径
 > - **纵向央地关系与传导机制** 从组织社会学与公共行政视角追踪注意力流动与竞争，包括职能部门借助党委政府权威推动工作的戴帽竞争（练宏, 2016）、基于省级领导人批示的历时分析（陈思丞和孟庆国, 2016）以及高位推动与府际政策扩散框架（杨志和曹现强, 2024）。
-> - **政策文本挖掘量化测度** 依托大样本政策文本，结合潜在狄利克雷分配（Latent Dirichlet Allocation, LDA）模型、[[Network Analysis|社会网络分析]]与[[Content Analysis|内容分析法]]，揭示体育政策（刘顺等, 2025）、人才政策（顾帅等, 2026）、乡村振兴（彭小兵和彭洋, 2022）、数据治理（姚怡帆和许正中, 2024）与企业创新（李佳霖和董嘉昌, 2023）中的[[Discriminating Attention|选择性关注]]规律。
+> - **政策文本挖掘量化测度** 依托大样本政策文本，结合潜在狄利克雷分配（Latent Dirichlet Allocation, LDA）模型、[[Network Analysis|社会网络分析]]与[[Content Analysis|内容分析法]]，揭示体育政策（刘顺等, 2025）、人才政策（顾帅等, 2026）、乡村振兴（彭小兵和彭洋, 2022）、数据治理（姚怡帆和许正中, 2024）与企业创新（李佳霖和董嘉昌, 2023）中的选择性关注规律。
 
 > [!line-b] 既有研究脉络二：教育科技人才一体化的三重面向
 > - **理论逻辑与历史演进** 涵盖教育—人才—科技自然逻辑与科技—人才—教育逆向整合路径（瞿振元, 2026），以及从平行部署、恢复调整到战略形成与全面推进的阶段嬗变（孙景昊和姜朝晖, 2025）。
@@ -100,12 +101,12 @@ updated: 2026-12-20
 > | 理论工具 | 解释功能 |
 > |---|---|
 > | **有限理性**<br>[[Bounded Rationality]] | 赫伯特·西蒙（[[Herbert A. Simon]]）指出决策者注意力属于稀缺资源，信息过载与认知限制使决策者只能选择性关注部分问题（Simon, 1947；西蒙, 1982）。 |
-> | **注意力基础观**<br>[[Attention-Based View]] | 威廉·奥卡西奥（Ocasio, 1997）阐明组织注意力分布受议题在组织结构中的位置及关联程度影响，为解释人才议题集聚提供机制依据。 |
-> | **制度同构**<br>[[Institutional Isomorphism]] | DiMaggio and Powell（1983）指出制度约束越强，组织[[Champ\|场域]]越趋同；约束较弱、地方自主空间较大时，[[Heterogeneity\|异质性]]更加突出。 |
+> | **注意力基础观**<br>[[Attention-Based View]] | [[William Ocasio\|威廉·奥卡西奥]]（Ocasio, 1997）阐明组织注意力分布受议题在组织结构中的位置及关联程度影响，为解释人才议题集聚提供机制依据。 |
+> | **制度同构**<br>[[Institutional Isomorphism]] | DiMaggio and Powell（1983）指出制度约束越强，组织场域越趋同；约束较弱、地方自主空间较大时，[[Heterogeneity\|异质性]]更加突出。 |
 > | **间断均衡理论**<br>[[Punctuated Equilibrium Theory]] | Baumgartner and Jones（1993）说明认知负荷限制下政策注意力呈现议程进入与议题界定的非均匀调整；布赖恩·琼斯（琼斯, 2010）据此阐释有限资源下的战略选择。 |
 
 > [!warrant]- 理论如何支撑论证
-> 三层次[[Analytic Framework|分析框架]]从语义内容、空间差异逐层推向治理机理。借助有限理性与注意力基础观，规划文本的主题权重转化为省级政府稀缺注意力的分配强度，主题共现网络中的度中心性衡量议题的结构联结能力；制度同构理论将各领域的变异系数梯度归因于中央约束强弱与地方自主权之差；间断均衡理论与琼斯的注意力稀缺观点共同说明各省如何在统一战略框架下围绕比较优势或现实需求作出适应性回应。
+> 三层次[[Analytic Framework|分析框架]]从语义内容、空间差异逐层推向治理机理。借助有限理性与注意力基础观，规划文本的主题权重转化为省级政府稀缺注意力的分配强度，主题共现网络中的度中心性衡量议题的结构联结能力；制度同构理论将各领域的[[Coefficient of Variation|变异系数]]梯度归因于中央约束强弱与地方自主权之差；间断均衡理论与琼斯的注意力稀缺观点共同说明各省如何在统一战略框架下围绕比较优势或现实需求作出适应性回应。
 
 > [!figure]- 图1：教育科技人才注意力配置的三层次分析模型
 > ![](https://img.mylikemie.icu/sources/Wei_2026_JSHE/figures/Wei_2026_JSHE_Fig1_Three_Level_Framework.jpg)
@@ -177,7 +178,7 @@ updated: 2026-12-20
 > | T20 | 全面, 科教, 共建 | 科教融合 | 协同指数 |
 > | T21 | 激活, 活力, 供给 | 创新活力激发 | 工具指数 |
 > | T22 | 互动, 良性, 伦理 | 学术伦理培育 | 教育指数 |
-> | T23 | 赋予, [[Comparative Education as a Cross-Sectional Area\|交叉学科]], 育人 | 交叉学科建设 | 教育指数 |
+> | T23 | 赋予, 交叉学科, 育人 | [[Comparative Education as a Cross-Sectional Area\|交叉学科]]建设 | 教育指数 |
 > | T24 | 集聚, [[Scientific Literacy\|科学素养]], 青少年 | 科学素养培育 | 教育指数 |
 > | T25 | 规划, 社会, 衔接 | 区域协调发展 | 愿景指数 |
 
@@ -242,7 +243,7 @@ updated: 2026-12-20
 ---
 
 > [!claim|step] 论证步骤二　科技指数分化最重，经济好不等于配置均衡
-> 在综合指数层面，省际分化以科技指数最突出、教育次之、人才相对较低；四大板块在注意力重心与[[Internal Consistency|内部一致性]]上差异鲜明，而均衡度排名前后省份打破了经济实力直接决定均衡程度的线性预期。
+> 在综合指数层面，省际分化以科技指数最突出、教育次之、人才相对较低；四大板块在注意力重心与内部一致性上差异鲜明，而均衡度排名前后省份打破了经济实力直接决定均衡程度的线性预期。
 
 > [!sub-claim] 1. 科技指数省际差距最大，领先省份分布分散
 
@@ -303,7 +304,7 @@ updated: 2026-12-20
 > - **东部板块**
 >   在教育（1.8409）、人才（1.9559）、协同（1.2687）与工具（1.3700）四项指数上的标准差居四大板块之首，反映内部省份发展路径分化最突出；愿景标准差最小（0.3162），区域协调共识较高。
 > - **中部板块**
->   各维度标准差普遍较低，尤其协同（0.5477）与工具（0.9831）内部一致性较强；人才指数均值（4.0000）与教育指数均值（2.6715）居四大板块之首。
+>   各维度标准差普遍较低，尤其协同（0.5477）与工具（0.9831）[[Internal Consistency|内部一致性]]较强；人才指数均值（4.0000）与教育指数均值（2.6715）居四大板块之首。
 > - **西部板块**
 >   科技指数均值（1.9177）居四大板块之首，但愿景指数标准差偏大（0.5222），表明西部各省在长期发展目标取向上存在显著分化。
 > - **东北板块**

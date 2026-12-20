@@ -38,8 +38,7 @@ related_theories:
   - "[[Institutional Logics]]"
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Edmund Burke]]"
+related_persons: []
 related_facts:
   - "[[Cavendish Laboratory]]"
   - "[[Manhattan Project]]"
@@ -91,7 +90,7 @@ updated: 2026-12-20
 > **制度优势的双重功能** 高校有组织科研通过建制化组织形态，同时服务国家重大战略攻关与高校知识生产、人才培养的本源使命。
 
 > [!claim] [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]
-> **战略支撑与使命涵育并行** 在外部战略层面，高校有组织科研通过整合性力量重塑战略响应机制、以持续性攻坚突破常规项目周期限制、借产业链融合打通实验室成果转化通道；在内部使命层面，大任务牵引、大团队协同与大平台支撑的生态为原始创新与杰出人才[[Emergence|涌现]]提供制度条件，如劳伦斯[[Edmund Burke|伯克]]利国家实验室与[[Cavendish Laboratory|剑桥大学卡文迪许实验室]]的长期产出所示。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026)]]
+> **战略支撑与使命涵育并行** 在外部战略层面，高校有组织科研通过整合性力量重塑战略响应机制、以持续性攻坚突破常规项目周期限制、借产业链融合打通实验室成果转化通道；在内部使命层面，大任务牵引、大团队协同与大平台支撑的生态为原始创新与杰出人才[[Emergence|涌现]]提供制度条件，如劳伦斯伯克利国家实验室与[[Cavendish Laboratory|剑桥大学卡文迪许实验室]]的长期产出所示。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026)]]
 
 ---
 

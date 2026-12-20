@@ -10,9 +10,9 @@ aliases:
 summary: "以学习者自主生成新知、依托经验证据推论、行使认识能动性并参与共同体批判协商为核心的教学取向，在适切支架与指导协同下对促进概念理解与远迁移显著优于单一直接讲授"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 96
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 101
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - concept/pedagogy
@@ -59,9 +59,13 @@ related_concepts:
   - "[[Performance Indicators]]"
   - "[[Technology Infusion]]"
   - "[[Project-Based Learning]]"
+  - "[[Dependent Variable]]"
+  - "[[Evidence Standards]]"
+  - "[[Super-realisation Bias]]"
   - "[[Heterogeneity]]"
   - "[[Automaticity]]"
-  - "[[Dependent Variable]]"
+  - "[[Source Evaluation]]"
+  - "[[Constructivist Instruction]]"
   - "[[Literature Review]]"
   - "[[Scaling Up]]"
   - "[[Causality]]"
@@ -81,10 +85,12 @@ related_methods:
   - "[[Effect Size]]"
   - "[[Standard Error]]"
   - "[[Inverse-Variance Weighting]]"
+  - "[[Covariate Adjustment]]"
   - "[[Prediction Interval]]"
   - "[[Random-Effects Model]]"
   - "[[Systematic Review]]"
   - "[[Quasi-Experimental Designs]]"
+  - "[[Confidence Interval]]"
   - "[[Intervention Research]]"
   - "[[Classroom Observation]]"
 related_instruments:
@@ -105,10 +111,9 @@ related_facts:
   - "[[Teach Less, Learn More]]"
   - "[[Baltimore County Public Schools]]"
   - "[[Students and Teachers Accessing Tomorrow]]"
-  - "[[TIMSS]]"
-  - "[[Web-based Inquiry Science Environment]]"
   - "[[eMINTS]]"
   - "[[Every Student Succeeds Act]]"
+  - "[[Web-based Inquiry Science Environment]]"
 related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Lazonder_2016_RER]]"
@@ -118,16 +123,16 @@ related_arguments:
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
+  - "[[Argument_Xie_2021_ECNUROE]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Zhang_2022_SE]]"
   - "[[Argument_Zhang_2022_EPR]]"
-  - "[[Argument_Hattie_2016_npjSL]]"
-  - "[[Argument_Xie_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 > [!def] Inquiry-Based Learning
@@ -292,10 +297,10 @@ updated: 2026-12-18
 > [!effect-table]- 原始研究结果
 > <span class="concept-effect-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 效应指标 | 效应值 | 显著性或不确定性 | 比较或干预 | 结果变量 | 分析样本 | 组别统计 | 设计与解释边界 |
+> | 研究 | 效应指标 | 效应值 | 显著性或不确定性 | 比较或干预 | [[Dependent Variable\|结果变量]] | 分析样本 | 组别统计 | 设计与解释边界 |
 > |---|---|---|---|---|---|---|---|---|
-> | Meyers et al. (2016)，引自 [[Argument_Xie_2021_ECNUROE\|Xie (2021)]] | ES（协变量调整后标准化均值差） | <span class="mx-bar ef-bar" title="ES 0.15"><span class="b3"></span></span>0.15 | — | 美国 [[eMINTS]] 探究式教学专业发展与 1:1 硬件环境 vs. 对照组 | 数学[[Academic Achievement\|学业成就]] | 美国初中样本（具体 $N$ 未报告） | — | 满足 [[Every Student Succeeds Act\|ESSA]] 强证据标准（RCT 或严谨准实验，干预时长 $\ge 12$ 周且具前测等价性） |
-> | Gao (2013); Liu (2012); Yuan (2012); Zheng (2014)，引自 [[Argument_Xie_2021_ECNUROE\|Xie (2021)]] | ES（协变量调整后标准化均值差） | <span class="mx-bar ef-bar" title="ES 0.44"><span class="b9"></span></span>0.44 | — | 中国大陆计算机辅助探究学习（几何画板/交互白板/多媒体情境创设与探究实验）vs. 常规教学 | 数学[[Academic Achievement\|学业成就]] | 4 项研究（各单校两班） | — | 满足 ESSA 中等证据标准（准实验）；均限于单校两班小样本试验，易受超实现偏倚影响且缺乏专职推广机构 |
+> | Meyers et al. (2016)，引自 [[Argument_Xie_2021_ECNUROE\|Xie (2021)]] | ES（[[Covariate Adjustment\|协变量调整]]后标准化均值差） | <span class="mx-bar ef-bar" title="ES 0.15"><span class="b3"></span></span>0.15 | — | 美国 [[eMINTS]] 探究式教学专业发展与 1:1 硬件环境 vs. 对照组 | 数学[[Academic Achievement\|学业成就]] | 美国初中样本（具体 $N$ 未报告） | — | 满足 [[Every Student Succeeds Act\|ESSA]] 强证据标准（RCT 或严谨准实验，干预时长 $\ge 12$ 周且具前测等价性） |
+> | Gao (2013); Liu (2012); Yuan (2012); Zheng (2014)，引自 [[Argument_Xie_2021_ECNUROE\|Xie (2021)]] | ES（协变量调整后标准化均值差） | <span class="mx-bar ef-bar" title="ES 0.44"><span class="b9"></span></span>0.44 | — | 中国大陆计算机辅助探究学习（几何画板/交互白板/多媒体情境创设与探究实验）vs. 常规教学 | 数学[[Academic Achievement\|学业成就]] | 4 项研究（各单校两班） | — | 满足 ESSA 中等[[Evidence Standards\|证据标准]]（准实验）；均限于单校两班小样本试验，易受[[Super-realisation Bias\|超实现偏倚]]影响且缺乏专职推广机构 |
 
 > [!ma-table]- 一阶[[Meta-analysis\|元分析]]总体结果
 > <span class="concept-meta-analysis-table-marker" aria-hidden="true"></span>
@@ -319,10 +324,10 @@ updated: 2026-12-18
 > |  |  | 学生自主探究（Student-led） |  | — | <span class="mx-bar ef-bar" title="Hedges' g 0.25"><span class="b5"></span></span>0.25 | — | — |
 > | [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] | 成果焦点（学习成果） | 探究技能（Inquiry skills） | 无偏标准化均数差 $d$ | 18 | <span class="mx-bar ef-bar" title="SMD 0.78"><span class="b16"></span></span>0.78 | [0.56, 1.00] | $Q_b(1) = 9.43, p = .002, I^2 = 89.39\%$ |
 > |  |  | 领域知识（Domain knowledge） |  | 42 | <span class="mx-bar ef-bar" title="SMD 0.37"><span class="b7"></span></span>0.37 | [0.23, 0.52] | — |
-> | [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] | 教学框架 | 指导式探究 | Cohen's $d$ | 7 | <span class="mx-bar ef-bar" title="Cohen's d 0.808"><span class="b16"></span></span>0.808 | [0.313, 1.302] | $Q_b(5) = 17.491, p < .01$ |
-> |  |  | 信源评估 |  | 2 | <span class="mx-bar ef-bar" title="Cohen's d 0.800"><span class="b16"></span></span>0.800 | [0.625, 0.974] | — |
+> | [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] | [[Framework for Teaching\|教学框架]] | 指导式探究 | Cohen's $d$ | 7 | <span class="mx-bar ef-bar" title="Cohen's d 0.808"><span class="b16"></span></span>0.808 | [0.313, 1.302] | $Q_b(5) = 17.491, p < .01$ |
+> |  |  | [[Source Evaluation\|信源评估]] |  | 2 | <span class="mx-bar ef-bar" title="Cohen's d 0.800"><span class="b16"></span></span>0.800 | [0.625, 0.974] | — |
 > |  |  | 认知与元认知支架 |  | 4 | <span class="mx-bar ef-bar" title="Cohen's d 0.663"><span class="b13"></span></span>0.663 | [0.228, 1.098] | — |
-> |  |  | 建构主义教学 |  | 3 | <span class="mx-bar ef-bar" title="Cohen's d 0.479"><span class="b10"></span></span>0.479 | [0.082, 0.877] | — |
+> |  |  | [[Constructivist Instruction\|建构主义教学]] |  | 3 | <span class="mx-bar ef-bar" title="Cohen's d 0.479"><span class="b10"></span></span>0.479 | [0.082, 0.877] | — |
 >
 > - **Alfieri et al. (2011)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 4)]] · 指导支持度** 证实探究教学的有效性取决于是否提供认知支架，无辅助纯发现劣于显性教学，而辅助式探究优于显性教学
 > - **Furtak et al. (2012)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, pp. 4–5)]] · 指导主导方** 证实教师在探究过程中的显性引导与脚手架搭建能产生更高的教学效益
@@ -346,9 +351,9 @@ updated: 2026-12-18
 > | Minner et al. (2010)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 4)]] | 138 项包含探究要素的实证研究（42 项严格受控比较研究） | [[Systematic Review\|系统综述]]与受控实验亚组分析 | 概念知识习得与探究饱和度 | 全样本中 51% 报告正向效应，仅 2% 为负向；42 项受控研究中 55% 证实高探究饱和度显著优于低探究，仅 1 项（2%）低探究占优 | 具有统计学显著性 | 跨越数十年理科实证研究，反驳了直接教学在概念知识上普遍优于探究的断言 |
 > | Smetana and Bell (2012)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, pp. 4–5)]] | 61 项[[Computer Simulation\|计算机模拟]]探究与讲授/实验对比研究 | 系统[[Literature Review\|文献综述]] | 科学理解与概念掌握 | 49 项研究（80%）表明计算机模拟探究组具有明显学业优势 | 定性实证梳理 | 强调计算机模拟必须配套高质量支持结构方能充分发挥探究效能 |
 > | d'Angelo et al. (2014)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, pp. 4–5, 9)]] | 59 篇文章（128 个效应量） | 元分析：标准化均数差（SMD），随机效应模型 | 干预措施：评估[[Computer Simulation\|计算机模拟]]探究教学对比非模拟传统教学的学效 | 内容知识（$k=96$）、探究推理技能（$k=17$）及非认知结果（$k=15$）均呈显著正效应 | 实验与[[Quasi-Experimental Designs\|准实验设计]]效应无显著差异 | 综述未报告具体合并效应值；证实带支持的仿真探究显著优于非仿真教学，且有支架组优于无支架组 |
-> | Schwichow et al. (2016)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 4)]] | 72 项[[Control of Variables Strategy\|变量控制策略]]（CVS）干预研究 | 元分析亚组比较（Hedges' $g$） | 显性讲授 CVS 规则 vs. 未显性讲授规则的实验探究 | 显性规则教学组 $g = 0.58$（$95\%\text{ CI } [0.46, 0.70]$）；未显性讲授探究组 $g = 0.65$（$95\%\text{ CI } [0.51, 0.79]$） | 两组置信区间高度重叠，无统计学显著差异 | 综述仅引述两组亚组效应及 CI 而未报告总体合并值；推翻了显性讲授在 CVS 习得上具普遍优势的断言 |
+> | Schwichow et al. (2016)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 4)]] | 72 项[[Control of Variables Strategy\|变量控制策略]]（CVS）干预研究 | 元分析亚组比较（Hedges' $g$） | 显性讲授 CVS 规则 vs. 未显性讲授规则的实验探究 | 显性规则教学组 $g = 0.58$（$95\%\text{ CI } [0.46, 0.70]$）；未显性讲授探究组 $g = 0.65$（$95\%\text{ CI } [0.51, 0.79]$） | 两组[[Confidence Interval\|置信区间]]高度重叠，无统计学显著差异 | 综述仅引述两组亚组效应及 CI 而未报告总体合并值；推翻了显性讲授在 CVS 习得上具普遍优势的断言 |
 > | Dean and Kuhn (2007)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 3)]] | 小学科学课堂变量控制策略（CVS）干预追踪实验 | 纵向对照实验（含 13 周延迟后测） | CVS 策略延迟保持率与向复杂任务迁移 | 13 周后测保持率：直接教学组降至 31%，自主探究与整合练习组保持 78%–83% | 探究组显著高于直接教学组 | 揭示单一直接讲授虽能促成短期规则记忆，但长期保持与迁移显著逊于持续探究练习 |
-> | Linn et al. (2006)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 6)]] | 逾 8,000 名中学生，涵盖 6 门独立理科课程，两轮大型队列对比 | 课程级准实验与全校对照（[[Web-based Inquiry Science Environment\|WISE]] 平台） | 2–10 天结构化技术增强探究课程 vs. 常规传统课程 | 探究队列总体科学成就显著占优，在 6 门课程中的 4 门取得统计显著优势 | 跨队列效应稳健 | 证实结构化技术增强探究课程在真实学校规模化教学中的可行性与学业优势 |
+> | Linn et al. (2006)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 6)]] | 逾 8,000 名中学生，涵盖 6 门独立理科课程，两轮大型队列对比 | 课程级准实验与全校对照（[[Web-based Inquiry Science Environment\|WISE]] 平台） | 2–10 天结构化技术增强探究课程 vs. 常规传统课程 | 探究队列总体科学成就显著占优，在 6 门课程中的 4 门取得统计显著优势 | 跨队列效应稳健 | 证实结构化技术增强探究课程在真实学校[[Scaling Up\|规模化]]教学中的可行性与学业优势 |
 > | Aditomo and Klieme (2020)，引自 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 6)]] | [[PISA\|国际学生评估项目]]（PISA）2015 表现最高与最低的 20 个国家和地区（逾 15 万名学生、5,000 余所学校） | 大规模跨国分层相关分析 | 教师指导式探究 vs. 学生独立无指导探究与科学成绩 | 无指导探究在全部 20 个地区均与成绩呈负相关；在全部 16 个有效实施教师指导式探究的地区均与科学成绩呈显著正相关 | 具有统计学显著性 | 揭示仅统计“探究频次”而不区分是否具备教师指导会掩盖探究教学的真实效能；结合 Chen et al. (2017) 与 Teig (2022) 显示探究频次呈倒 U 型曲线 |
 > | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016, p. 30)]] | 方法学审计：《[[Visible Learning\|可见的学习]]》对探究式教学元分析[[Standard Error\|标准误]]的计算审查 | [[Meta-meta-analysis\|二级元分析]]算法审计 | 汇总[[Standard Error\|标准误]]计算准确性 | 报告的标准误 $0.092$ 系两项一阶元分析标准误 $0.154$ 与 $0.030$ 的未加权简单算术均值 $(0.154+0.030)/2$ | 比高精度子研究误差虚假放大 3 倍以上 | 揭露二级综合严重违反样本聚合提高精度的公理，证实粗放平均对探究教学统计精度的扭曲 |
 > | [[Argument_Sahlgren_2015_CPS\|Sahlgren (2015)]] | 芬兰全国初中综合评估样本（Kupiainen et al., 2014）与 PISA 跨国微观数据 | 历史制度考证与多层回归实证分析 | 学生主导的开放探究与信息检索频次 vs 教师高结构讲授 | PISA 2006–2012 芬兰数学降 29 分、阅读降 23 分、科学降 18 分；初中一般认知能力国内抽样跌幅达 46 分；国内评估与 PISA 均证实学生主导探究频次与认知表现显著负相关 | 具有统计学显著性（$p < .05$） | 提供了宏观国家基础教育因盲目转向学生中心探究教学引发大规模认知表现滑坡的实证案例（pp. 58–63） |

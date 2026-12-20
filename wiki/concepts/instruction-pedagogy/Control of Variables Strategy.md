@@ -8,10 +8,10 @@ aliases:
 summary: "科学探究与实验设计中的核心过程技能，指在检验因果假设时仅系统改变一个焦点自变量并保持其他所有潜在混杂变量恒定，以确立无混淆因果推论。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 34
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/inquiry-skill
   - theme/science-education
@@ -21,18 +21,24 @@ related_concepts:
   - "[[Variable]]"
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
+  - "[[Scientific Reasoning]]"
+  - "[[Instructional Design]]"
   - "[[Direct Instruction]]"
   - "[[Inquiry-Based Learning]]"
+  - "[[Instructional Psychology]]"
   - "[[Counterfactual]]"
   - "[[Interaction Effect]]"
   - "[[Working Memory]]"
-  - "[[Scaffolding]]"
-  - "[[Problem Solving]]"
-  - "[[Reflexivity]]"
   - "[[Discovery Learning]]"
+  - "[[Scaffolding]]"
+  - "[[Document]]"
+  - "[[Problem Solving]]"
+  - "[[Mimesis]]"
+  - "[[Reflexivity]]"
   - "[[Causality]]"
   - "[[Emergence]]"
   - "[[Heterogeneity]]"
+  - "[[Unproductive Success]]"
 related_theories: []
 related_methods:
   - "[[Experimental Research]]"
@@ -48,13 +54,14 @@ related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
   - "[[Argument_Lazonder_2016_RER]]"
   - "[[Argument_Zhang_2022_EPR]]"
   - "[[Argument_Zhang_2022_SE]]"
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -63,12 +70,12 @@ updated: 2026-12-19
 > [[Variable\|变量]]控制策略（Control of Variables Strategy, CVS）指在科学实验与实证探究中，为了确定某一因素对结果的因果效应，学习者或研究者仅系统操纵单一焦点[[Independent Variable\|自变量]]（Focal Variable），同时保持所有其他可能产生影响的外部变量（Extraneous Variables）严格恒定的程序性策略。该策略旨在消除实验中的混淆因素（Confounding），从而使观察到的[[Dependent Variable\|因变量]]变化能够被唯一地归因于目标自变量。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 4)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 指向科学推理与[[Experimental Research|实验设计]]中最基本的因果分离程序，即通过成对对比消除竞争性解释。
-> - **用途** 帮助教学设计者诊断学习者在科学探究中的逻辑推理水平，并作为[[Direct Instruction\|直接教学]]与[[Inquiry-Based Learning\|探究式学习]]相对效能争论的关键基准任务。
+> - **含义** 指向[[Scientific Reasoning|科学推理]]与[[Experimental Research|实验设计]]中最基本的因果分离程序，即通过成对对比消除竞争性解释。
+> - **用途** 帮助[[Instructional Design|教学设计]]者诊断学习者在科学探究中的逻辑推理水平，并作为[[Direct Instruction\|直接教学]]与[[Inquiry-Based Learning\|探究式学习]]相对效能争论的关键基准任务。
 > - **边界** 仅适用于能够进行正交变量分离的良构实验系统，难以直接套用于高度复杂、多变量非线性交互或非实验性的社会观察领域。
 
 > [!citation-card] 变量控制策略的核心内涵
-> 掌握变量控制策略是学生从直觉探索走向系统科学探究的里程碑。然而，是否必须通过显性规则讲授来习得该策略，长期以来是教学心理学的重要分歧。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 4–5)]]
+> 掌握变量控制策略是学生从直觉探索走向系统科学探究的里程碑。然而，是否必须通过显性规则讲授来习得该策略，长期以来是[[Instructional Psychology|教学心理学]]的重要分歧。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 4–5)]]
 >
 > *Acquiring CVS can be accomplished well in the context of experimentation, especially with regard to long-term effects. Studies that explicitly taught a CVS rule had effect sizes no different from studies in which CVS rules were not explicitly taught.*
 
@@ -122,7 +129,7 @@ updated: 2026-12-19
 > **前置规则指导与过程中支架的等价性** 在学生开展科学探究之前显性讲授变量控制策略，与在探究进行过程中通过系统[[Scaffolding\|脚手架]]（如提示卡、引导性提问与即时反馈）引导学生发现并维持变量控制，对最终的探究技能发展具有完全同等的促进效果。教学设计的关键在于探究全周期中是否获得了精准的认知支持，有别于是否“前置讲授”。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 9)]]
 
 > [!claim] [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]]
-> **变量控制指导的具体性层级与跨年龄适用性** 在探究学习指导类型学中，克拉尔团队的变量控制策略直接教学（教师示范、样例剖析与引导练习，效果可持续长达 3 年；Klahr & Li, 2005; Strand-Cary & Klahr, 2008）及其嵌入式软件导师变体（Siler et al., 2009）是最高具体性“解释”类指导的典型代表，且在儿童与年长学习者中均显现促学效果；同时，探究中提醒学生使用变量控制策略的指导在文献中被混称为机制线索、提示、启发法与暗示，凸显了按指导具体性统一编码的必要性。[[Argument_Lazonder_2016_RER\|(Lazonder & Harmsen, 2016)]]
+> **变量控制指导的具体性层级与跨年龄适用性** 在探究学习指导类型学中，克拉尔团队的变量控制策略直接教学（教师示范、样例剖析与引导练习，效果可持续长达 3 年；Klahr & Li, 2005; Strand-Cary & Klahr, 2008）及其嵌入式软件导师变体（Siler et al., 2009）是最高具体性“解释”类指导的典型代表，且在儿童与年长学习者中均显现促学效果；同时，探究中提醒学生使用变量控制策略的指导在[[Document|文献]]中被混称为机制线索、提示、启发法与暗示，凸显了按指导具体性统一编码的必要性。[[Argument_Lazonder_2016_RER\|(Lazonder & Harmsen, 2016)]]
 
 ---
 
@@ -138,7 +145,7 @@ updated: 2026-12-19
 > [!debates] 学术争议
 >
 > > [!axis] [[Direct Instruction\|直接教学]]倡导者与[[Inquiry-Based Learning\|探究学习]]学派关于 CVS 习得机制的争论
-> > 直接教学派（如 Klahr et al. 早期研究）主张[[Variable\|变量]]控制策略是高度不透明的人为规则，儿童无法自发发现，必须由教师直接讲授并示范；而探究派与认知发展学者（如 Kuhn et al.）认为过早灌输规则会导致表层仪式性模仿，剥夺学生在认知冲突中进行[[Reflexivity\|反思性]]概括的机会。
+> > 直接教学派（如 Klahr et al. 早期研究）主张[[Variable\|变量]]控制策略是高度不透明的人为规则，儿童无法自发发现，必须由教师直接讲授并示范；而探究派与认知发展学者（如 Kuhn et al.）认为过早灌输规则会导致表层仪式性[[Mimesis|模仿]]，剥夺学生在认知冲突中进行[[Reflexivity\|反思性]]概括的机会。
 > >
 > > - **Klahr and Nigam (2004) / [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]]** 主张直接教学在让儿童快速习得变量控制策略方面显著快于[[Discovery Learning\|纯发现学习]]且能产生迁移；[[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] 亦援引 Schwichow et al. (2016) 的 72 项研究指出尚无证据表明探索型探究更有利于变量控制策略学习。
 > > - **[[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]** 指出 Klahr et al. 研究所采用的“直接教学”是包含了让学生主动设计、评估实验并获得针对性反馈的探究要素，有别于仅是单向讲读；大规模[[Meta-analysis\|元分析]]已证明显性规则教学并无普遍优越性。（p. 4）

@@ -32466,6 +32466,16 @@
     ]
   },
   {
+    "title": "Coefficient of Variation",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Coefficient of Variation.md",
+    "aliases": [
+      "变异系数",
+      "CV",
+      "离散系数"
+    ]
+  },
+  {
     "title": "Cognitive Extent",
     "type": "method",
     "path": "wiki/methods/quantitative/Cognitive Extent.md",
@@ -38720,6 +38730,16 @@
       "瓦迪·哈达德",
       "Wadi D. Haddad",
       "Haddad, W. D."
+    ]
+  },
+  {
+    "title": "William Ocasio",
+    "type": "person",
+    "path": "wiki/persons/global/William Ocasio.md",
+    "aliases": [
+      "威廉·奥卡西奥",
+      "Ocasio, W.",
+      "Ocasio"
     ]
   },
   {
@@ -46468,6 +46488,17 @@
       "2020 年内蒙古双语教育改革",
       "Inner Mongolia bilingual education policy 2020",
       "内蒙古双语教育改革"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "20th National Congress Report 2022",
+    "type": "fact",
+    "path": "wiki/facts/china/20th National Congress Report 2022.md",
+    "aliases": [
+      "党的二十大报告",
+      "中国共产党第二十次全国代表大会报告",
+      "20th CPC National Congress Report"
     ],
     "subtype": "policy"
   },

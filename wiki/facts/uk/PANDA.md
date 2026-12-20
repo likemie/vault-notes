@@ -13,7 +13,7 @@ subtype: program
 region: "uk"
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Free School Meals]]"
   - "[[Paradigm]]"
   - "[[Performance Indicators]]"
+  - "[[Social Economy]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Data Infrastructure]]"
   - "[[Test-Based Accountability]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 > [!claim] 项目定位
@@ -102,7 +103,7 @@ updated: 2026-11-19
 
 > [!indicators] 评估指标体系
 > - **数据细分精细度** 报告支持按性别、族群、贫困程度（FSM）、特教需求等交叉切片分析的细分维度数。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 256)]]
-> - **情境化增值百分位** 学校在控制生源先赋性社会经济[[Variable|变量]]后的学业净增益全国分布排名。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 256)]]
+> - **情境化增值百分位** 学校在控制生源先赋性[[Social Economy|社会经济]][[Variable|变量]]后的学业净增益全国分布排名。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 256)]]
 > - **数据驱动教学改进率** [[School Leadership|学校领导]]层在制定年度发展规划中明确采纳报告诊断建议的比例。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 256)]]
 
 > [!finding-cards] 核心实证结论

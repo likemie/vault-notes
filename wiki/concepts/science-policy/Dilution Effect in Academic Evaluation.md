@@ -9,7 +9,7 @@ aliases:
 summary: "学术同行评审与人才评价中违背传统单调累积指标的认知决策现象；指在顶尖代表作清单之后增补中低层级正规成果，未能提升学者综合声望反而招致同行专家显著降分惩罚的心理学效应；由 Powdthavee et al.（2018）对全球排名前 10% 大学经济学知名教授的双盲实地实验所证实（短简历仅含顶刊平均得分 8.1 分，长简历增发次级刊物后评分下滑至 7.6 分）；揭示出顶尖专家在评价人才时遵循基于均值卓越的 Q 因子逻辑，而非单纯追求篇数累加的工分逻辑。"
 type: concept
 domain: "science-policy"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,6 +29,7 @@ related_concepts:
 related_theories:
   - "[[Q-Model]]"
 related_methods:
+  - "[[Coefficient of Variation]]"
   - "[[Q-Factor]]"
   - "[[h-Index]]"
   - "[[Receiver Operating Characteristic Analysis]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -59,7 +60,7 @@ updated: 2026-11-11
 > [!citation-card] 经济学家简历实验中平庸成果引发的降分惩罚
 > 在虚构简历的随机实地实验中，向全球排名前 10% 的知名经济学教授展示学术简历并打分。短简历仅包含发表于顶级期刊的成果，平均得分为 8.1 分；长简历包含了完全相同的顶级成果，但增补了若干发表于中低档但正规受尊敬期刊的论著，平均评分却显著下滑至 7.6 分。包括普通发表不仅未能增强履历，反而降低了同行学者的评价。[[Argument_Wang_Barabasi_2021_Cambridge_Unit03|(Wang & Barabási, 2021, p. 69)]]
 >
-> *Would including publications from well-known, respected, but lower-ranked journals alongside papers from higher-ranked ones make a CV stronger? ... The short CVs received an average score of 8.1. The long CVs scored an average of 7.6... Including lower-rated publications didn’t make the CV stronger – it made it worse.*
+> *Would including publications from well-known, respected, but lower-ranked journals alongside papers from higher-ranked ones make a [[Coefficient of Variation|CV]] stronger? ... The short CVs received an average score of 8.1. The long CVs scored an average of 7.6... Including lower-rated publications didn’t make the CV stronger – it made it worse.*
 
 > [!boundary]- 概念边界
 > - 不等于负面学术污名（Academic Stigma）：学术污名源于撤稿、学术造假或违背学术道德；稀释效应中的增补成果完全合规且属于受尊敬的正常发表，降分纯粹源于成果质量均值的统计稀释。

@@ -7,7 +7,7 @@ aliases:
 summary: "基于开放互操作数据标准与加密验证机制的数字化终身技能档案，系统记录个人在正规学历教育、企业学徒制、非正规职业培训及微证书中所获得的真实技能与胜任力凭证。在战略性新兴产业与劳动力市场治理中，LER 突破了传统单一文凭主义的筛选盲区，与产业胜任力模型及全国微证书标准紧密对接，成为实现基于技能的精准招聘、促进多元群体跨部门职业流动与缓解高科技制造业技能人才赤字的新一代人力资本基础设施。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 6
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -20,7 +20,8 @@ related_concepts:
   - "[[Apprenticeship]]"
   - "[[Discipline-Based Theory]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Coefficient of Variation]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -32,7 +33,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-10-22
+updated: 2026-12-20
 ---
 
 ---
@@ -52,7 +53,7 @@ updated: 2026-10-22
 
 > [!boundary]- 概念边界
 > - **不等于传统大学学位证书（Traditional Degree）** 传统学位是对几年制系统性学科教育的宏观合格证明，缺乏对具体细分技能的粒度化描述；LER 能够容纳从短期微证书到全日制学位的全谱系已验证技能。
-> - **不等于自陈式求职简历（Resume / CV）** 传统简历由个人主观撰写且难以防伪；LER 由发证机构（大学、培训中心、雇主）数字签名加密，具有不可篡改的公信力。
+> - **不等于自陈式求职简历（Resume / [[Coefficient of Variation|CV]]）** 传统简历由个人主观撰写且难以防伪；LER 由发证机构（大学、培训中心、雇主）数字签名加密，具有不可篡改的公信力。
 
 ---
 
