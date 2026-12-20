@@ -1490,6 +1490,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md",
+        "wiki/facts/denmark/Either Or.md",
         "wiki/theories/educational-philosophy/Kierkegaard's Aesthetics.md"
       ],
       "title": "Kierkegaard: Konstruktion des Ästhetischen"
@@ -47129,9 +47130,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch02.md"
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch02.md",
+        "wiki/concepts/educational-philosophy/Judgment of Taste.md"
       ],
-      "title": ""
+      "title": "Wahrheit und Methode"
     },
     "Gadd, 2004": {
       "doi": "https://doi.org/10.1177/1466802504048656",
@@ -54697,6 +54699,7 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md",
         "wiki/concepts/educational-philosophy/Aestheticization of Philosophy.md",
+        "wiki/concepts/educational-philosophy/Aesthetics of Terror.md",
         "wiki/concepts/epistemology/Perspectivism.md",
         "wiki/theories/educational-philosophy/Luhmann's Systems Theory.md",
         "wiki/theories/educational-philosophy/Nietzsche's Aesthetics.md"
@@ -58500,9 +58503,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md"
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md",
+        "wiki/concepts/educational-philosophy/Disinterested Pleasure.md",
+        "wiki/concepts/educational-philosophy/Physiological Aesthetics.md"
       ],
-      "title": ""
+      "title": "Nietzsches Auseinandersetzung mit der 'Kritik der Urteilskraft'"
     },
     "Heid, 2003": {
       "doi": "",
@@ -58536,6 +58541,8 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md",
         "wiki/concepts/educational-philosophy/Aestheticization of Philosophy.md",
+        "wiki/concepts/educational-philosophy/Disinterested Pleasure.md",
+        "wiki/concepts/educational-philosophy/Physiological Aesthetics.md",
         "wiki/concepts/epistemology/Perspectivism.md",
         "wiki/theories/educational-philosophy/Nietzsche's Aesthetics.md"
       ],
@@ -76972,6 +76979,14 @@
       ],
       "title": "An elusive science: The troubling history of education research"
     },
+    "Lagrange, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Lai & Schildkamp, 2013": {
       "doi": "",
       "isbn": "",
@@ -77576,6 +77591,23 @@
       "isbn": "",
       "seen_in": [],
       "title": "Pragmatic Language Skills of Students with Language and/or Learning Disabilities: A Quantitative Synthesis"
+    },
+    "Laplace, 1966": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
+    "Laplane et al., 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md",
+        "wiki/theories/educational-philosophy/Philosophical Drive Model.md"
+      ],
+      "title": ""
     },
     "Lapping, 2004": {
       "doi": "",
@@ -98845,6 +98877,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md",
+        "wiki/facts/germany/The Birth of Tragedy.md",
+        "wiki/persons/us/Martha Nussbaum.md",
         "wiki/theories/educational-philosophy/Nietzsche's Aesthetics.md"
       ],
       "title": "The Transfiguration of Intoxication: Nietzsche, Schopenhauer, and Dionysus"
@@ -123020,6 +123054,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md",
+        "wiki/facts/germany/The Birth of Tragedy.md",
         "wiki/theories/educational-philosophy/Nietzsche's Aesthetics.md"
       ],
       "title": "Nietzsche on Tragedy"
@@ -149925,6 +149960,14 @@
       ],
       "title": ""
     },
+    "丹皮尔, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "丹麦, 2000": {
       "doi": "",
       "isbn": "",
@@ -150087,6 +150130,14 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "哪些因素对学业成就的影响最大——基于对“哈蒂排名”和PISA-TALIS的分析"
+    },
+    "休谟, 1996": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
     },
     "会长, 1997": {
       "doi": "",
@@ -151161,6 +151212,14 @@
       ],
       "title": ""
     },
+    "培根, 1986": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "培生集团, 2013": {
       "doi": "",
       "isbn": "",
@@ -151296,6 +151355,14 @@
         "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md"
       ],
       "title": "基础学科拔尖人才思想政治教育的成效、问题与对策研究——以浙江大学强基计划为例"
+    },
+    "孙烈等, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
     },
     "孙益, 2019": {
       "doi": "",
@@ -151634,6 +151701,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-philosophy/Postpositivism.md"
+      ],
+      "title": ""
+    },
+    "库恩, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
       ],
       "title": ""
     },
@@ -153172,6 +153247,14 @@
       ],
       "title": ""
     },
+    "沃森, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "沈怡, 1915": {
       "doi": "",
       "isbn": "",
@@ -153237,6 +153320,22 @@
       ],
       "title": ""
     },
+    "海德格尔, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
+    "海涅, 1974": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "涂端午等, 2024": {
       "doi": "",
       "isbn": "",
@@ -153276,6 +153375,14 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "回归教育本身:循证教育改革背景、模式与反思"
+    },
+    "潘教峰等, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
     },
     "潘昆峰和刘佳辰, 2018": {
       "doi": "",
@@ -153386,6 +153493,14 @@
       ],
       "title": ""
     },
+    "牛顿, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "特哈特, 2012": {
       "doi": "",
       "isbn": "",
@@ -153399,6 +153514,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/sociology-of-education/Modernization Theory.md"
+      ],
+      "title": ""
+    },
+    "狄德罗, 1992": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
+    "王世岳和汪霞, 2026": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
       ],
       "title": ""
     },
@@ -153768,6 +153899,14 @@
       ],
       "title": "批判与实践:论哈贝马斯的批判理论"
     },
+    "笛卡尔, 1986": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "第五阶段, 2023": {
       "doi": "",
       "isbn": "",
@@ -153946,6 +154085,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": "从培优模式到创新生态系统：拔尖创新人才选培范式演进张力及路径优化"
+    },
+    "罗素, 1982": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
     },
     "罗默, 2018": {
       "doi": "",
@@ -154150,6 +154297,15 @@
       "seen_in": [
         "wiki/persons/belgium/Dirk Van Damme.md",
         "wiki/persons/us/Vivian Tseng.md"
+      ],
+      "title": ""
+    },
+    "莫基尔, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md",
+        "wiki/concepts/science-policy/Yuasa Phenomenon.md"
       ],
       "title": ""
     },
@@ -154636,6 +154792,14 @@
       ],
       "title": ""
     },
+    "道尔顿, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "邓桂英, 2017": {
       "doi": "",
       "isbn": "",
@@ -154977,6 +155141,14 @@
       ],
       "title": "福音派基督徒：茶党未死，仍在发出保守右翼的愤怒"
     },
+    "陈洪捷, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "陈洪捷, 2009": {
       "doi": "",
       "isbn": "",
@@ -155041,6 +155213,14 @@
         "wiki/persons/australia/Anthony Welch.md"
       ],
       "title": "The limits of regionalism in Indonesian higher education"
+    },
+    "韩芳等, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
+      ],
+      "title": ""
     },
     "顾帅等, 2026": {
       "doi": "",
@@ -155242,6 +155422,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ding_Gu_2026_EDR.md",
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md",
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md"
       ],
       "title": "建设具有全球影响力的重要教育中心：演进逻辑与实践路径"

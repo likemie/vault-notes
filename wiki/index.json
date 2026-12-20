@@ -5860,6 +5860,16 @@
     ]
   },
   {
+    "title": "Aesthetics of Terror",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Aesthetics of Terror.md",
+    "aliases": [
+      "恐怖美学",
+      "美学专制",
+      "Despotism of Aesthetics"
+    ]
+  },
+  {
     "title": "Aesthetics of Ugliness",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Aesthetics of Ugliness.md",
@@ -6201,6 +6211,16 @@
       "认知脱钩",
       "事实与价值分离",
       "事实与价值剥离"
+    ]
+  },
+  {
+    "title": "Cognitive Principle",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Cognitive Principle.md",
+    "aliases": [
+      "认知法则",
+      "哲学的认知法则",
+      "构成性哲学预设"
     ]
   },
   {
@@ -7701,6 +7721,18 @@
     ]
   },
   {
+    "title": "Physiological Aesthetics",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Physiological Aesthetics.md",
+    "aliases": [
+      "生理学美学",
+      "应用生理学",
+      "Applied Physiology",
+      "Physiology of Art",
+      "艺术生理学"
+    ]
+  },
+  {
     "title": "Platonic Ideas",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Platonic Ideas.md",
@@ -8339,6 +8371,18 @@
       "自在之物",
       "物自体",
       "Ding an sich"
+    ]
+  },
+  {
+    "title": "Three Stages of Existence",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Three Stages of Existence.md",
+    "aliases": [
+      "生存三境界",
+      "存在三阶段",
+      "生存三阶段",
+      "Three Spheres of Existence",
+      "人生三境界（克尔凯郭尔）"
     ]
   },
   {
@@ -12872,6 +12916,8 @@
     "aliases": [
       "双重聘任制",
       "教师双重聘任",
+      "双聘",
+      "教师双聘",
       "Dual Appointments",
       "双重编制",
       "跨学科兼聘制",
@@ -23191,6 +23237,17 @@
     ]
   },
   {
+    "title": "Yuasa Phenomenon",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Yuasa Phenomenon.md",
+    "aliases": [
+      "汤浅现象",
+      "世界科学中心转移",
+      "全球科技中心周期性迁移",
+      "世界科技中心迁移"
+    ]
+  },
+  {
     "title": "Ableism",
     "type": "concept",
     "path": "wiki/concepts/sociology-of-education/Ableism.md",
@@ -27304,6 +27361,16 @@
     "path": "wiki/theories/educational-philosophy/Phenomenology.md",
     "aliases": [
       "现象学"
+    ]
+  },
+  {
+    "title": "Philosophical Drive Model",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Philosophical Drive Model.md",
+    "aliases": [
+      "哲学驱动模型",
+      "哲学驱动理论模型",
+      "哲学驱动"
     ]
   },
   {
@@ -43648,6 +43715,7 @@
     "aliases": [
       "约瑟夫·本·戴维",
       "本·戴维",
+      "本-戴维",
       "Ben-David, J."
     ]
   },
@@ -47386,6 +47454,17 @@
     "subtype": "program"
   },
   {
+    "title": "Either Or",
+    "type": "fact",
+    "path": "wiki/facts/denmark/Either Or.md",
+    "aliases": [
+      "Either/Or",
+      "非此即彼",
+      "Enten-Eller"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Hattie på dansk",
     "type": "fact",
     "path": "wiki/facts/denmark/Hattie på dansk.md",
@@ -49377,6 +49456,18 @@
       "System des transzendentalen Idealismus",
       "先验唯心论体系",
       "The System of Transcendental Idealism"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "The Birth of Tragedy",
+    "type": "fact",
+    "path": "wiki/facts/germany/The Birth of Tragedy.md",
+    "aliases": [
+      "悲剧的诞生",
+      "悲剧从音乐精神中诞生",
+      "Die Geburt der Tragödie",
+      "Die Geburt der Tragödie aus dem Geiste der Musik"
     ],
     "subtype": "event"
   },
@@ -63244,6 +63335,11 @@
     "title": "Argument_Liu_Liu_2026_EDR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md"
+  },
+  {
+    "title": "Argument_Peng_Zhang_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
   },
   {
     "title": "Argument_Qian_Cao_2026_EDR",

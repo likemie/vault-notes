@@ -3,6 +3,8 @@ title: Dual Appointment
 aliases:
   - 双重聘任制
   - 教师双重聘任
+  - 双聘
+  - 教师双聘
   - Dual Appointments
   - 双重编制
   - 跨学科兼聘制
@@ -10,7 +12,7 @@ aliases:
 summary: "研究型大学中教师同时在传统学科院系与跨学科研究中心持有正式聘任的矩阵式人事治理制度；旨在防止多学科中心脱离大学育人主体，但也导致学者面临双重工作负荷及中心主任缺乏终身教职评审权的结构性治理张力。"
 type: concept
 domain: "higher-education"
-related_count: 13
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -27,6 +29,8 @@ related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[University-Based Research Center]]"
   - "[[Engineering Education]]"
+  - "[[Organized Scientific Research]]"
+  - "[[Institutional Competition]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -37,12 +41,15 @@ related_facts:
   - "[[National Science Foundation]]"
   - "[[Engineering Research Centers]]"
   - "[[Science and Technology Centers]]"
+  - "[[Chinese National Laboratories]]"
+  - "[[State Key Laboratories]]"
 related_arguments:
   - "[[Argument_Bozeman_2004_JTT]]"
+  - "[[Argument_Huang_Pan_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -110,13 +117,16 @@ updated: 2026-12-17
 > [!claim] Bozeman, B. & Boardman, C.
 > **双重工作负荷与软性激励困境** 实证访谈揭示，双重聘任导致学者陷入“一份薪水承担两份全职工作（Double Load）”的高压状态，极易诱发学术倦怠；更为严峻的是，中心主任手中没有任何等同于院系主任的终身教职晋升权力，只能依托经费资助与实验设施等物质奖励（“大胡萝卜与小木棒”）艰难协调跨院系教师的协作意愿。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 373–374)]]
 
+> [!claim] [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]
+> **跨单位规制冲突与“两头卡”困境** 在中国高校依托[[Chinese National Laboratories|国家实验室]]与[[State Key Laboratories|全国重点实验室]]推进[[Organized Scientific Research|有组织科研]]的实践中，教师双聘因缺乏跨组织政策授权与契约保障，常陷入外部规制直接冲突——例如国家实验室要求双聘教师每年在室工作不少于 9 个月，而高校对教师校外兼职的规定为每周不多于 1 天；同时，校内青年人才往往须先落编学院再双聘入室，主聘单位与经费归属错位既削弱全职投入意愿，也造成顶层靠双聘聚拢而一线与中坚力量薄弱的结构失衡。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 107, 110, 113)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **组织防脱嵌与教育锚定** | 强制院系编制确保前沿[[Big Science\|大科学]]研发反哺大学常规人才培养 | 多学科大学研究中心（MMURC）、产学协同中心治理 | Bloch, E. |
-> | **双重负荷与评价权不对称** | 揭示院系终身制壁垒下学者的角色超载与中心主任的治理困境 | 跨学院科研平台管理、矩阵式高校人事考核 | Bozeman, B.; Boardman, C. |
+> | **双重负荷与评价权不对称** | 揭示院系终身制壁垒下学者的角色超载、跨单位规制冲突与中心治理困境 | 跨学院科研平台管理、高校与国家实验室矩阵式双聘治理 | Bozeman, B.; Boardman, C.; 黄亚婷和潘仁同 |
 
 ---
 
@@ -141,6 +151,7 @@ updated: 2026-12-17
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Bozeman_2004_JTT|Bozeman and Boardman (2004)]] — 通过布洛赫口述访谈与多所 [[Engineering Research Centers|ERC]] 主任调研，系统分析了双重聘任制在多学科大学中心运作中的制度必要性与微观治理困境。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026, pp. 107, 110, 113)]] — 揭示中国高校教师双聘嵌入国家实验室与全国重点实验室时面临的跨单位时间规制冲突（“两头卡”）、落编学院与经费归属错位及顶层双聘下的一线力量薄弱问题。
 
 ---
 
@@ -150,6 +161,10 @@ updated: 2026-12-17
 > |:-----|:-----|:-----|
 > | [[University-Based Research Center]] | Concept | 双重聘任制赖以实施的核心多学科多资源组织载体。 |
 > | [[Engineering Education]] | Concept | 双重聘任教师在中心依托动手实践平台开展高等工程教育与人才培养。 |
+> | [[Organized Scientific Research]] | Concept | 双聘机制在中国高校有组织科研跨界聚才中的本土应用场景。 |
+> | [[Institutional Competition]] | Concept | 跨单位双聘规制冲突与校内双聘经费归属错位是准入与规则博弈的典型表现。 |
 > | [[Engineering Research Centers]] | Fact (Program) | 1984 年确立中心教师必须在院系持有终身教职原则的标志性联邦计划。 |
 > | [[Science and Technology Centers]] | Fact (Program) | 同样全面贯彻双重聘任机制的 [[National Science Foundation\|NSF]] 基础科学旗舰中心计划。 |
+> | [[Chinese National Laboratories]] | Fact (Organization) | 高校以教师双聘形式嵌入并凸显跨单位时间规制冲突的核心战略载体。 |
+> | [[State Key Laboratories]] | Fact (Organization) | 校内青年人才先落编学院再双聘入室并引发经费归属摩擦的典型载体。 |
 > | [[Erich Bloch]] | Person | 坚持将双重聘任作为中心基本规则、同时猛烈批判传统 19 世纪学术院系弊端的制度掌舵者。 |

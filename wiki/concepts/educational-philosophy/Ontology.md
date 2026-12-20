@@ -88,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -258,6 +258,7 @@ updated: 2026-12-17
 > | [[Nominalism]] | 概念 | 主观主义本体论极，主张范畴与实在全赖人类语言与认知建构。 |
 > | [[Emergence]] | 概念 | 复杂系统本体论核心，描述非线性高阶特性的自组织生成。 |
 > | [[Assemblage]] | 概念 | 关系性本体论构型，描述异质实体与网络动态纠缠生成的社会实在。 |
+> | [[Creative Literacy]] | 概念 | 依托实践思维取代实体思维重构其本体论定位，视之为在创新实践中生成的实践性存在。 |
 
 ---
 
@@ -271,4 +272,5 @@ updated: 2026-12-17
 > - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 批判循证教育的机械论本体论预设，将教育界定为开放递归符号系统并揭示效力缺陷与[[Complexity Reduction|复杂性化简]]的政治属性（pp. 496–498）。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 依据批判实在论区分物理、生物与社会实在层级及三层本体域，批判[[Evidence-Based Teaching|循证教学]]以低层级实验方法研究开放教育系统的还原论谬误（pp. 112–113, 117）。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 区分本体论真理预设与认识论观察位置，论证统计概率回应了师生互动的独特性并与[[Qualitative Observation|质性观察]]形成互补。
+> - [[Argument_Zhang_Xiao_2026_EDR|张良和肖昕 (2026)]] — 借用实体思维与实践思维的本体论区分，揭示将[[Creative Literacy|创新素养]]预设为独立实体的局限，重构在实践中生成的实践取向本体论定位（pp. 99–100, 102）。
 

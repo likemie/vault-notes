@@ -39,6 +39,10 @@ related_concepts:
   - "[[Zero-Sum Competition]]"
   - "[[Scientific Credit]]"
   - "[[Creativity]]"
+  - "[[Institutional Competition]]"
+  - "[[Strategic Scientists]]"
+  - "[[Dual Appointment]]"
+  - "[[Strategic Compliance]]"
 related_theories:
   - "[[Institutional Logics]]"
   - "[[Institutional Work]]"
@@ -59,13 +63,15 @@ related_instruments: []
 related_persons:
   - "[[Robert K. Merton]]"
   - "[[Anthony Giddens]]"
-  - "[[Edmund Burke]]"
+  - "[[Joseph Ben-David]]"
 related_facts:
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Opinions on Strengthening Organized Scientific Research in Universities]]"
   - "[[Manhattan Project]]"
   - "[[Cavendish Laboratory]]"
   - "[[Double First-Class Initiative]]"
+  - "[[Chinese National Laboratories]]"
+  - "[[State Key Laboratories]]"
 related_arguments: []
 sources:
   - "[[sources/Huang_Pan_2026_EDR/Huang_Pan_2026_EDR|Huang_Pan_2026_EDR]]"
@@ -79,7 +85,7 @@ title: "Argument_Huang_Pan_2026_EDR"
 argument_key: "Argument_Huang_Pan_2026_EDR"
 argument_display_title: "制度博弈：高校有组织科研如何嵌入国家战略科技力量体系"
 argument_kind: "journal-article"
-argument_related_count: 41
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -96,10 +102,10 @@ issuing_organization: ""
 > 当今世界科技强国竞争，比拼的是[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]] (习近平, 2021)。2022 年[[Ministry of Education of the People's Republic of China|中华人民共和国教育部]]印发《[[Opinions on Strengthening Organized Scientific Research in Universities|关于加强高校有组织科研推动高水平自立自强的若干意见]]》后，高校[[Organized Scientific Research|有组织科研]]迅速从政策号召走向制度实践。然而，当使命导向的[[Big Science|大科学]][[Paradigm|范式]]进入以学院为单元、学科为边界、个人自由探索为底色的传统科研体制时，一线实践频现边界模糊、协同受阻与成效不显等困境。既有研究多停留在静态结构归因、国外模式引介或单一载体考察，缺乏对本土多类型载体动态嵌入过程的系统解剖。核心问题在于：高校有组织科研如何依托多元载体嵌入国家战略科技力量体系？嵌入全过程经历了哪些维度的制度博弈？又该如何通过制度调适释放组织效能？
 
 > [!claim] 核心主张
-> 高校有组织科研嵌入国家战略科技力量体系兼具战略支撑与人才涵育双重优势，但落地普遍受阻，根源在于大科学范式与传统[[Little Science|小科学]]格局之间的多维制度博弈：起点的准入博弈表现为内外合法性不足，过程的规则博弈表现为多元[[Institutional Logics|制度逻辑]]冲突，成效的目标博弈表现为战略支撑与人才培养双重价值流失。唯有补齐政策授权与边界调适、建构兼容规则与非零和资源机制、重塑三层价值坐标，才能在持续演化中激活制度效能。
+> 高校有组织科研嵌入国家战略科技力量体系兼具战略支撑与人才涵育双重优势，但落地普遍受阻，根源在于大科学范式与传统[[Little Science|小科学]]格局之间的多维[[Institutional Competition|制度博弈]]：起点的准入博弈表现为内外合法性不足，过程的规则博弈表现为多元[[Institutional Logics|制度逻辑]]冲突，成效的目标博弈表现为战略支撑与人才培养双重价值流失。唯有补齐政策授权与边界调适、建构兼容规则与非零和资源机制、重塑三层价值坐标，才能在持续演化中激活制度效能。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 中国高校依托国家实验室、全国重点实验室、国家重大科技基础设施与先进技术研究院 4 类共 8 个载体嵌入国家战略科技力量体系的动态过程。
+> - **对象** 中国高校依托[[Chinese National Laboratories|国家实验室]]、[[State Key Laboratories|全国重点实验室]]、国家重大科技基础设施与先进技术研究院 4 类共 8 个载体嵌入国家战略科技力量体系的动态过程。
 > - **张力** 国家战略牵引的建制化大科学逻辑，与植根于学院科学惯性的学科壁垒、学术声望选聘及个人竞争评价之间的深层碰撞。
 > - **贡献** 突破静态结构归因与国外模式整体引介的局限，将[[Institutional Work|制度工作理论]]转化为本土情境下的准入博弈—规则博弈—目标博弈[[Analytic Framework|分析框架]]，为大科学时代高校科研组织变革提供中国经验解释。
 
@@ -209,8 +215,8 @@ issuing_organization: ""
 
 > [!evidence-grid] 国际科学中心与人才涵育的经验证据
 > - **原始知识产出效能** 美国高校与国家实验室的深度协作孕育出 22 种新元素等颠覆性成果 (U.S. Department of Energy, 2018)，表明契合科学规律的建制化空间能持续激发基础突破。
-> - **顶尖人才高密度涌现** 加州大学[[Edmund Burke|伯克]]利分校代管的劳伦斯伯克利国家实验室自 1931 年成立以来培养出 17 位诺贝尔奖得主 (Berkeley Lab, 2026)，剑桥大学[[Cavendish Laboratory|卡文迪许实验室]]自 1871 年筹建至今涌现出 36 位诺贝尔奖得主 (Cavendish Laboratory, 2025)，均依托大任务牵引、大团队协同、大平台支撑的生态。
-> - **世界科学中心演进规律** 本-戴维指出[[World Higher Education Center|世界高等教育中心]]与世界科学中心高度相关 (Ben-David, 2017, p. 5)；科学中心本质上是组织中心，创新高地背后是制度高地，依托建制化科研模式以更优结构与保障嵌入国家战略科技力量体系 (赵兰香等, 2024; 任少波, 2024)。
+> - **顶尖人才高密度涌现** 加州大学伯克利分校代管的劳伦斯伯克利国家实验室自 1931 年成立以来培养出 17 位诺贝尔奖得主 (Berkeley Lab, 2026)，剑桥大学[[Cavendish Laboratory|卡文迪许实验室]]自 1871 年筹建至今涌现出 36 位诺贝尔奖得主 (Cavendish Laboratory, 2025)，均依托大任务牵引、大团队协同、大平台支撑的生态。
+> - **世界科学中心演进规律** [[Joseph Ben-David|本-戴维]]指出[[World Higher Education Center|世界高等教育中心]]与世界科学中心高度相关 (Ben-David, 2017, p. 5)；科学中心本质上是组织中心，创新高地背后是制度高地，依托建制化科研模式以更优结构与保障嵌入国家战略科技力量体系 (赵兰香等, 2024; 任少波, 2024)。
 
 ---
 
@@ -225,7 +231,7 @@ issuing_organization: ""
 > - **中间推论：一线组织主体缺少行动依据与权责边界**
 >   载体管理者普遍困惑于“政策只说要干，但怎么干、怎么干好”（G6），并坦言“没有政策，只凭领导组织那肯定组织不起来”（S2）。
 > - **机制：配套制度供给不足并引发跨单位规制冲突**
->   跨组织、跨学科协同缺少学校背书的制度契约与争议仲裁机制（Q3, X2），协同深度受制于制度保障层级；教师双聘缺乏跨单位授权，且在工作时间要求上直接冲突（G3）。
+>   跨组织、跨学科协同缺少学校背书的制度契约与争议仲裁机制（Q3, X2），协同深度受制于制度保障层级；教师[[Dual Appointment|双聘]]缺乏跨单位授权，且在工作时间要求上直接冲突（G3）。
 > - **结论：智力资源在准入阶段陷入两头卡与协同停滞**
 >   外部规制基础薄弱，使高校与国家战略载体之间难以建立稳定接口，直接压缩了科研人员跨界投入的制度空间。
 
@@ -270,7 +276,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 学术声望主导、编制固化和单一通道卡住了跨界聚才
 
 > [!challenges] 人才选聘的三重梗阻
-> 1. **战略科学家选聘沿袭学术声望逻辑** 实践持续巩固院士头衔与重大项目首席等声望符号 (阎光才, 2023)，演化为“谁声音大、谁资源多，谁就是帅才”（X3）以及大课题组负责人（Principal Investigator，PI）带小 PI 完成业绩指标的权力依附，重大基础设施或研究院甚至沦为个别课题组的专属资源与“有组织的资源集散中心”（Q2, S2, X4）。
+> 1. **[[Strategic Scientists|战略科学家]]选聘沿袭学术声望逻辑** 实践持续巩固院士头衔与重大项目首席等声望符号 (阎光才, 2023)，演化为“谁声音大、谁资源多，谁就是帅才”（X3）以及大课题组负责人（Principal Investigator，PI）带小 PI 完成业绩指标的权力依附，重大基础设施或研究院甚至沦为个别课题组的专属资源与“有组织的资源集散中心”（Q2, S2, X4）。
 > 2. **人才流动受制于定编定岗固化机制** 编制与岗位评聘固化阻碍科研人员按战略任务动态流通（Q13），形成顶层依靠双聘聚拢而一线专家与中间层严重匮乏的结构失衡（Q16），出身与学术轨迹高度相近进一步诱发重复性、同质化内卷（Q14）。
 > 3. **跨界人才引进受限于单一学者通道** 招聘评价沿用纯学者标准，排斥具备产业与工业界产品全周期经验但学术履历不标准的跨界人才，工程师、项目经理等支撑型岗位普遍缺编且缺乏制度保障（Q3, Q18, X3）。
 
@@ -288,7 +294,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四　目标博弈导致科研流于指标应付、青年人才发展受阻
-> 准入缺口与规则冲突层层累积，使部分载体始终未明晰核心攻关问题，滑向与传统纵向课题无异的运作模式（Q17, Q14）；在多重考核压力下，行动者转向隐蔽合规的策略应对，战略支撑与人才培养双重价值同步流失。
+> 准入缺口与规则冲突层层累积，使部分载体始终未明晰核心攻关问题，滑向与传统纵向课题无异的运作模式（Q17, Q14）；在多重考核压力下，行动者转向[[Strategic Compliance|隐蔽合规]]的策略应对，战略支撑与人才培养双重价值同步流失。
 
 > [!sub-claim] 1. 考核压力催生指标化、“悬浮”式与防守型科研应对
 

@@ -132,7 +132,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 ---
@@ -379,3 +379,4 @@ updated: 2026-12-14
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 剖析哈蒂追求价值中立统计分析的表面姿态下隐含的规范导向，重申经验事实无法直接推导教育应然规范（pp. 118, 121）。
 > - [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]] — 基于美国国会山立法沉浸反思，揭示立法决策的价值主导本质，批判学术界固守“中立平衡”与免责声明导致证据被政治家弃置的“中立陷阱”，论证研究者必须将实证证据融入立法者的价值体系。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp & Zamiska (2025, Ch. 7)]] — 专著第7章，深度剖析当代公共与学术文化混淆描述性事实与规范性评价的[[Epistemology|认识论]]危机，阐发独立评估事实真伪的“[[Cognitive Decoupling|认知脱钩]]”能力对维护战略理性的重要意义。
+> - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 论证逻辑实证主义价值中立主张暗含价值预设，强调哲学价值论在确立求知动机、资源优先级与前沿科技伦理边界中的引领作用。

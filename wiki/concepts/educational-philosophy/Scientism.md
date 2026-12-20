@@ -246,6 +246,7 @@ updated: 2026-12-21
 > - **2007 — 课程评估层面的隐性规训揭示** 赞普伦（[[Argument_Zemplen_2007_SciEduc|Zemplén, 2007]]）揭示科学主义已从粗放的量化指标下沉至[[Critical Thinking|批判性思维]]与认识论课程的细部评估规程中。
 > - **2023 — 企业研发模式与草包族循证清算** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）追溯二战后企业 R&D 管理主义对教育的侵蚀，结合费曼草包族科学与菲利普斯物理实验局限，对《[[Visible Learning|可见的学习]]》等循证商业产品的科学主义伪装展开全面批判。
 > - **2023 — 人类世危机与科学独占地位的松动** [[Terri Seddon|塞登]]（[[Argument_Seddon_2023_CE|Seddon, 2023]]）在[[Anthropocene Educational Space|人类世教育空间]]讨论中指出，自然气候紧急状况正打破科学在“我们如何认识”上的独占地位，促使[[Epistemology|认识论]]向气候学、地球物理科学与文化知识协同演进（p. 452）。
+> - **2026 — 科学自足论批判与哲学的本体论立宪** [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] 剖析斯宾塞（Spencer, 1867）“科学自足论”这一典型科学主义立场，指出科学无法自我证明自然齐一性与因果律等前提，科学自足论本身即是未经检视的哲学立场。
 
 ---
 
@@ -306,3 +307,4 @@ updated: 2026-12-21
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 阐明科学主义批判的高度情境依赖性，揭示科学在不同地缘文明与历史时期的权力[[Heterogeneity|异质性]]。
 > - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]揭尼采排斥自然美与 19 世纪支配自然的科学主义共享支配逻辑（p. 149）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析[[Ernst Cassirer|卡西尔]]以艺术制衡科学主义僭妄（pp. 154–155）。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 论证人类世气候紧急状况削弱了科学对[[Knowledge Production|知识生产]]的独占地位，并推动跨学科认知协同（pp. 437–438, 452）。
+> - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 借休谟怀疑论与哲学本体论立宪驳斥斯宾塞“科学自足论”，论证科学无法自证自然齐一性等形而上学前提。

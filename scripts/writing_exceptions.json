@@ -101,7 +101,7 @@
   ],
   "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md": [
     "33a3190d2becff3e",
-    "bf0c60e0aa7e8440"
+    "4662ee561c2f8e7f"
   ],
   "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic.md": [
     "5dda7cd11aec8919",
@@ -814,6 +814,9 @@
     "dba1eb37b0d89b6d",
     "bd9e9d5cb017e14a"
   ],
+  "wiki/concepts/science-policy/Open Science.md": [
+    "4a69490de25d0545"
+  ],
   "wiki/concepts/university-industry-collaboration/Foreground IP.md": [
     "87de07696e1705a4"
   ],
@@ -985,8 +988,8 @@
     "6fdb285b37afe6c9"
   ],
   "wiki/methods/quantitative/Patent-Paper Pairs.md": [
-    "934ae0abc11df053",
-    "8335e5f45d56c601"
+    "8335e5f45d56c601",
+    "283c5c0fc6a0e775"
   ],
   "wiki/methods/quantitative/Pearson Product-Moment Correlation.md": [
     "77939825313fc2c6"
@@ -1296,7 +1299,10 @@
     "0bd889ba81cc4763",
     "2340cd28640ddacb"
   ],
-  "wiki/concepts/science-policy/Open Science.md": [
-    "4a69490de25d0545"
+  "wiki/concepts/educational-philosophy/Three Stages of Existence.md": [
+    "93cd31c6392134ba"
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md": [
+    "20c89275bd92747e"
   ]
 }
