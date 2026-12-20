@@ -20150,20 +20150,20 @@ body .callout.callout.callout[data-callout][data-callout="metax-domain"] > .call
 /* 总表不换行：列宽按最长表头与“技术、学校与校外策略”计算，窄屏横向滚动而不是折行 */
 body .callout.callout.callout[data-callout][data-callout="metax-domain"] > .callout-content :is(table):has(th:nth-child(6)) { min-width: 820px !important; }
 body .callout.callout.callout[data-callout][data-callout="metax-domain"] > .callout-content :is(table):has(th:nth-child(6)) :is(th, td) { white-space: nowrap !important; }
-body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(1) { width: 26% !important; }
+body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(1) { width: 28% !important; }
 body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(1)::before { content: "子领域"; }
-body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(2) { width: 8% !important; }
+body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(2) { width: 10% !important; }
 body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(2)::before { content: "因素"; }
-body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(3) { width: 24% !important; }
+body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(3) { width: 20% !important; }
 body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(3)::before { content: "等权 d（算术平均）"; }
-body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(4) { width: 14% !important; }
+body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(4) { width: 16% !important; }
 body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(4)::before { content: "按研究数加权 d"; }
-body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(5) { width: 20% !important; }
+body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(5) { width: 18% !important; }
 body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(5)::before { content: "范围"; }
 body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(6) { width: 8% !important; }
 body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(6)::before { content: "负向"; }
-/* 等权平均 d：条形轨道 + 数值，左对齐；其余对照列次要色 */
-body .callout.callout.callout[data-callout][data-callout="metax-domain"] > .callout-content :is(table):has(th:nth-child(6)) :is(td, th):nth-child(4), body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) :is(td, th):nth-child(3) { text-align: left; font-weight: 600; }
+/* 等权平均 d：条形轨道 + 数值，左对齐并增加左侧间距避免与前一列右对齐数字贴紧；其余对照列次要色 */
+body .callout.callout.callout[data-callout][data-callout="metax-domain"] > .callout-content :is(table):has(th:nth-child(6)) :is(td, th):nth-child(4), body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) :is(td, th):nth-child(3) { text-align: left; font-weight: 600; padding-left: 20px !important; }
 body .callout.callout.callout[data-callout][data-callout="metax-domain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(4)::before, body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) th:nth-child(3)::before { text-align: left; }
 body .callout.callout.callout[data-callout][data-callout="metax-domain"] > .callout-content :is(table):has(th:nth-child(6)) td:nth-child(n+5):nth-child(-n+8), body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) td:nth-child(5) { color: var(--ac-muted, var(--text-muted)); }
 body .callout.callout.callout[data-callout][data-callout="metax-domain"] > .callout-content :is(table):has(th:nth-child(6)) td:nth-child(5), body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) td:nth-child(4) { color: var(--text-normal); }
@@ -20224,6 +20224,9 @@ body .callout.callout.callout[data-callout]:is([data-callout="metax-domain"], [d
 body .callout.callout.callout[data-callout]:is([data-callout="metax-domain"], [data-callout="metax-subdomain"]) > .callout-content :is(table):has(th:nth-child(6)) td,
 body .callout.callout.callout[data-callout]:is([data-callout="metax-domain"], [data-callout="metax-subdomain"]) > .callout-content :is(table):has(th:nth-child(6)) td * { font-size: 11px !important; line-height: 16px !important; }
 body .callout.callout.callout[data-callout]:is([data-callout="metax-domain"], [data-callout="metax-subdomain"]) > .callout-content :is(table):has(th:nth-child(6)) td .mx-bar { font-size: 0 !important; }
+/* 13g · 左对齐的等权 d 列与前一列右对齐数字拉开间距 */
+body .callout.callout.callout[data-callout][data-callout="metax-domain"] > .callout-content :is(table):has(th:nth-child(6)) :is(th, td):nth-child(4),
+body .callout.callout.callout[data-callout][data-callout="metax-subdomain"] > .callout-content :is(table):has(th:nth-child(6)) :is(th, td):nth-child(3) { padding-left: 22px !important; }
 
 /* ── 14 · [!metax-chips] 小号数值标签行（如《可见的学习》2009 六领域均值） ── */
 .callout[data-callout="metax-chips"] { --callout-color: 15, 118, 110; --callout-icon: lucide-tags; }
