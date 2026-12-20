@@ -7,7 +7,7 @@ aliases:
 summary: "将知识积累、技术创新与人力资本投资从传统外生假定转变为经济系统内生核心引擎的经济学理论。论证创意与知识具有非竞争性与收益递增特征，打破资本边际报酬递减规律；驱动全球教育治理向学习型经济、实用操作技能与终身学习全面转向。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 35
+theory_related_count: 39
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Learning by Doing]]"
   - "[[Social Impact Investing]]"
+  - "[[Knowledge Spillover]]"
   - "[[Paradigm]]"
   - "[[Discourse]]"
   - "[[Knowledge Production]]"
@@ -34,6 +35,7 @@ related_concepts:
   - "[[Procedural Knowledge]]"
   - "[[Congressional Earmarks]]"
   - "[[Competitiveness]]"
+  - "[[Student Attitude]]"
   - "[[Problem Solving]]"
   - "[[STEM Education]]"
   - "[[Theoretical Knowledge]]"
@@ -44,6 +46,7 @@ related_concepts:
   - "[[National Competitive Advantage]]"
   - "[[Academic Freedom]]"
   - "[[Intellectual Capital]]"
+  - "[[New Quality Productive Forces]]"
 related_theories:
   - "[[Evolutionary Economics]]"
   - "[[Human Capital Theory]]"
@@ -59,10 +62,11 @@ related_facts:
   - "[[World Bank]]"
 related_arguments:
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
+  - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
@@ -85,7 +89,7 @@ updated: 2026-11-19
 > - **形成路径** 提出者通过将生产要素严格区分为“对象”（Objects，具有竞争性的物质资源）与“创意”（Ideas，具有非竞争性与部分排他性的知识代码），论证创意可以被无限次复制与共享，从而带来整体经济的规模收益递增。
 
 > [!dev-timeline] 理论版本与贡献
-> - **1986 — 罗默原初干中学与外部性模型** 将知识积累视作全[[Social Impact Investing|社会投资]]的副产品，以知识外溢性解释规模收益递增。
+> - **1986 — 罗默原初干中学与外部性模型** 将知识积累视作全[[Social Impact Investing|社会投资]]的副产品，以[[Knowledge Spillover|知识外溢]]性解释规模收益递增。
 > - **1990 — 研发驱动的内生技术变革模型** 罗默明确将专门的研发部门与[[Human Capital Theory|人力资本]]存量引入生产函数，奠定当代内生技术理论[[Paradigm|范式]]。
 > - **1996 — 跨国政策[[Discourse|话语]]延伸与学习型经济构建** [[OECD|经合组织]]（OECD, 1996c）与学者多米尼克·弗雷（[[Dominique Foray]]）及本特-奥克·隆德瓦尔（Bengt-Åke Lundvall, 1996）将内生增长理论转化为[[Knowledge-Based Economy|知识经济]]与学习型经济的行动纲领，将教育系统确立为[[Knowledge Production|知识生产]]转化的核心枢纽。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 445–446)]]
 > - **2000 — 豪伊特与熊彼特主义增长融合** 豪伊特在《内生增长与跨国收入差异》中融合创新淘汰与产业更替，深入阐述研发部门人员素质对跨国[[Total Factor Productivity|全要素生产率]]分流的决定性作用。
@@ -111,7 +115,7 @@ updated: 2026-11-19
 > 各国政府对高技术产业研发集群提供税收抵免与[[Congressional Earmarks|科研专项拨款]]，旨在通过扩大知识公共积累诱发私营部门的持续创新与跨行业溢出效应。
 
 > [!theory-proposition] 命题二｜[[Human Capital Theory|人力资本]]升级与创新转化能力直接决定国家在全球市场中的竞争优势
-> 在内生增长的分析架构下，物质资本与自然资源的禀赋地位显著下降，而掌握高技能知识与创新能力的人力资本成为[[Competitiveness|国家竞争力]]的决定性约束条件。[[OECD|经合组织]]（OECD, 1996c）据此提出，[[Knowledge-Based Economy|知识经济]]要求全社会劳动力不仅要掌握先进信息通信技术，更必须具备持续适应变革的文化态度、批判性[[Problem Solving|问题解决能力]]以及团队协作素养；一个经济体的实际增长绩效，取决于其能否源源不断地培养出能够将前沿科研成果商业化、工业化落地的复合型知识工人。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
+> 在内生增长的分析架构下，物质资本与自然资源的禀赋地位显著下降，而掌握高技能知识与创新能力的人力资本成为[[Competitiveness|国家竞争力]]的决定性约束条件。[[OECD|经合组织]]（OECD, 1996c）据此提出，[[Knowledge-Based Economy|知识经济]]要求全社会劳动力不仅要掌握先进信息通信技术，更必须具备持续适应变革的文化[[Student Attitude|态度]]、批判性[[Problem Solving|问题解决能力]]以及团队协作素养；一个经济体的实际增长绩效，取决于其能否源源不断地培养出能够将前沿科研成果商业化、工业化落地的复合型知识工人。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
 
 > [!example|notitle]
 > 经合组织成员国通过大幅扩充高等教育普及率、推进[[STEM Education|STEM]]（科学、技术、工程与数学）教育振兴计划，以防范因劳动力技能断层而陷入增长停滞。
@@ -142,7 +146,7 @@ updated: 2026-11-19
 
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 解释工业化国家在面临传统制造业外流时，如何通过升级高科技研发、知识密集型服务业与高等教育扩招来重塑[[National Competitive Advantage|国家竞争优势]]。
-> - **成立条件** 依赖于健全的知识产权保护、高效的风险资本市场、灵活的劳动力制度以及高水平的基础科学教育底座。
+> - **成立条件** 依赖于健全的知识产权保护、高效的风险资本市场、灵活的劳动力制度以及高水平的基础科学教育基础。
 > - **解释不足** 忽视了知识过度商品化对[[Academic Freedom|学术自由]]与基础理论研究的挤压；对全球数字知识垄断与知识帝国主义剥夺发展中国家的机制缺乏批判自省。
 > - **转化困难** 知识存量与外溢效应在经验实证中极难精确测度，易导致政策制定者以文凭扩张和短期项目产出简单替代真正的[[Intellectual Capital|智力资本]]积累。
 > - **不能直接推出** 理论证明了知识投资对长期经济增长的必要性，但不能直接推导出“教育系统的一切活动都必须屈从于商业利润与市场效率”。
@@ -167,3 +171,4 @@ updated: 2026-11-19
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, pp. 445–446)]] — 分析[[OECD|经合组织]]如何借用内生新增长理论重塑[[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]，推动教育目的向操作技能全面转移。
+> - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 援引 Romer (1990) 与 Vandenbussche et al. (2006) 的内生增长框架，以省级面板数据验证创新型经济下单一高教人力资本存量难以直接驱动[[New Quality Productive Forces|新质生产力]]，须依托教育科技人才三元互补释放效率。

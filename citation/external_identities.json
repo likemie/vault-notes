@@ -2074,7 +2074,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
       "title": "Creativity and academic achievement: A meta-analysis"
     },
     "Akpur, 2024": {
@@ -3917,7 +3919,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Creativity in Context"
     },
     "Amabile, 2019": {
       "doi": "",
@@ -7789,6 +7791,14 @@
       "seen_in": [],
       "title": "Beitrag der Berufsbildung zu Innovation"
     },
+    "Bacon, 1928": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "The Opus Majus of Roger Bacon"
+    },
     "Bad Pharma, 2014": {
       "doi": "",
       "isbn": "",
@@ -7903,6 +7913,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The role of experience in spatial test performance: A meta-analysis"
+    },
+    "Baer & Oldham, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "The Curvilinear Relation Between Experienced Creative Time Pressure and Creativity: Moderating Effects of Openness to Experience and Support for Creativity"
     },
     "Baer, 2012": {
       "doi": "",
@@ -11603,6 +11621,14 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
       ],
       "title": "Nurturing creativity in the classroom"
+    },
+    "Beghetto & Kaufman, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "Classroom Contexts for Creativity"
     },
     "Beghetto et al., 2016": {
       "doi": "",
@@ -21831,6 +21857,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effect of web-based instruction on achievement: A meta-analysis study"
+    },
+    "Camp, 1994": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "A Longitudinal Study of Correlates of Creativity"
     },
     "Campbell & Fiske, 1959": {
       "doi": "",
@@ -32423,7 +32457,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Creative Learning Environments in Education—A Systematic Literature Review"
     },
     "Davies, 1997": {
       "doi": "",
@@ -40319,6 +40353,12 @@
       "seen_in": [],
       "title": "A cognitive-ecological approach to preventing aggression in urban settings  Initial outcomes for high-risk children."
     },
+    "Eroğlu & Bektaş, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [],
+      "title": "The Effect of 5E-Based STEM Education on Academic Achievement, Scientific Creativity, and Views on the Nature of Science"
+    },
     "Erpenbeck et al., 2017": {
       "doi": "",
       "isbn": "",
@@ -41734,6 +41774,14 @@
       ],
       "title": ""
     },
+    "Fan et al., 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "Effects of Homework Creativity on Academic Achievement and Creativity Disposition: Evidence from Comparisons with Homework Time and Completion Based on Two Independent Chinese Samples"
+    },
     "Fan et al., 2025": {
       "doi": "",
       "isbn": "",
@@ -42271,7 +42319,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Creativity: A Knowledge Base, Metacognitive Skills, and Personality Factors"
     },
     "Feldman, 1989": {
       "doi": "",
@@ -46965,6 +47013,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md",
         "wiki/concepts/competency-and-assessment/Creativity.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
@@ -61777,10 +61826,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md",
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Park_2026_TSC.md",
         "wiki/concepts/educational-psychology/Domain Specificity.md"
       ],
-      "title": ""
+      "title": "A Scientific Creativity Test for Secondary School Students"
     },
     "Hu & Bentler, 1999": {
       "doi": "",
@@ -61961,9 +62011,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Current Psychology/Argument_Gungor_2026_CP.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md",
         "wiki/arguments/journal-articles/Journal of Educational Psychology/Argument_Cartiff_2021_JEP.md"
       ],
-      "title": ""
+      "title": "The Relative Influence of Domain Knowledge and Domain-General Divergent Thinking on Scientific Creativity and Mathematical Creativity"
     },
     "Huang et al., 2020": {
       "datasets": [
@@ -62867,6 +62918,14 @@
         "wiki/persons/uk/Julian Huxley.md"
       ],
       "title": ""
+    },
+    "Huxley, 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "科学与教育"
     },
     "Hvidt, 2011": {
       "doi": "",
@@ -73596,6 +73655,14 @@
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md"
       ],
       "title": "The development of scientific reasoning in elementary school age: Understanding theories, designing experiments, interpreting data"
+    },
+    "Koestler, 1964": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "The Act of Creation"
     },
     "Kofahi & Husain, 2025": {
       "doi": "",
@@ -94634,6 +94701,12 @@
       "seen_in": [],
       "title": "The effects of a Question and Action strategy on the mathematical word problem -solving skills of students with learning problems in mathematics"
     },
+    "Muradoğlu et al., 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [],
+      "title": "Innovativeness in Science Education: An Examination of Secondary School Students' Perceptions"
+    },
     "Muralidharan & Sundararaman, 2011": {
       "doi": "",
       "isbn": "",
@@ -111022,6 +111095,14 @@
       ],
       "title": ""
     },
+    "Richardson & Mishra, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "Learning Environments that Support Student Creativity: Developing the SCALE"
+    },
     "Richardson et al., 2012": {
       "datasets": [
         "metax:S0283"
@@ -113169,7 +113250,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Education and Economy/Argument_Zong_Fan_Wang_2026_EduEcon.md",
         "wiki/concepts/university-industry-collaboration/Learning Economy.md",
-        "wiki/theories/political-economy-geopolitics/Human Capital Theory.md"
+        "wiki/theories/political-economy-geopolitics/Human Capital Theory.md",
+        "wiki/theories/political-economy-geopolitics/New Growth Theory.md"
       ],
       "title": "Endogenous technological change"
     },
@@ -120962,6 +121044,14 @@
       "seen_in": [],
       "title": "Can research design explain variation in Head Start research results? A meta-analysis"
     },
+    "Shahbazloo & Mirzaie, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "Investigating the Effect of 5E-Based STEM Education in Solar Energy Context on Creativity and Academic Achievement of Female Junior High School Students"
+    },
     "Shahjahan & Morgan, 2016": {
       "doi": "",
       "isbn": "",
@@ -127528,6 +127618,14 @@
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Park_2026_TSC.md"
       ],
       "title": ""
+    },
+    "Sternberg & Lubart, 1991": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "An Investment Theory of Creativity and Its Development"
     },
     "Sternberg & Lubart, 1998": {
       "doi": "",
@@ -137443,7 +137541,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Education and Economy/Argument_Zong_Fan_Wang_2026_EduEcon.md",
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Li_2026_EDR.md",
+        "wiki/theories/political-economy-geopolitics/New Growth Theory.md"
       ],
       "title": "Growth, Distance to Frontier and Composition of Human Capital"
     },
@@ -138222,10 +138321,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/instruments/rubrics/VALUE Rubrics.md"
       ],
-      "title": ""
+      "title": "Fostering Students' Creativity and Critical Thinking: What It Means in School"
     },
     "Vincy, 2020": {
       "datasets": [
@@ -145493,9 +145593,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Slavin_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Slavin_2021_ECNUROE.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Exploring the Significant Predictors of Convergent and Divergent Scientific Creativities"
     },
     "Yang et al., 2020": {
       "datasets": [
@@ -145817,7 +145918,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
       ],
-      "title": ""
+      "title": "The Interactive Influences of Three Ecological Systems on R&D Employees' Technological Creativity"
     },
     "Yeh, 2013": {
       "doi": "",
@@ -149561,6 +149662,14 @@
       ],
       "title": ""
     },
+    "公钦正和秦惠民, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "教育强国视域下拔尖创新人才自主培养的范式迭代"
+    },
     "共和主义平权论, 2005": {
       "doi": "",
       "isbn": "",
@@ -150107,6 +150216,14 @@
       ],
       "title": ""
     },
+    "周金燕, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "“双减”政策利于儿童创新能力发展吗？——一项兼顾学业成绩分析的追踪研究"
+    },
     "哈蒂, 1987": {
       "doi": "",
       "isbn": "",
@@ -150201,6 +150318,14 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "教育的目的:“可见的学习”对话录"
+    },
+    "哈蒂和耶茨, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "可见的学习与学习科学"
     },
     "哈蒂和齐雷尔, 2022": {
       "doi": "",
@@ -150814,6 +150939,14 @@
       ],
       "title": ""
     },
+    "张亚星等, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "课堂环境如何影响学生创新能力发展——作用机制与异质性探索"
+    },
     "张剑等, 2010": {
       "doi": "",
       "isbn": "",
@@ -150862,6 +150995,14 @@
         "wiki/instruments/questionnaires/Creative Achievement Questionnaire.md"
       ],
       "title": ""
+    },
+    "张景焕等, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "小学高年级学生创造力的发展：性别差异及学校支持的作用"
     },
     "张永安和李晨光, 2010": {
       "doi": "",
@@ -151011,6 +151152,14 @@
       ],
       "title": ""
     },
+    "徐瑾劼和施莱歇尔, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "全球15岁学生创造力发展水平及培养路径——基于PISA2022学生创造性思维表现结果的洞察"
+    },
     "徐芳和何勤, 2024": {
       "doi": "",
       "isbn": "",
@@ -151106,6 +151255,14 @@
         "wiki/theories/educational-philosophy/Davies' Subjectification Theory.md"
       ],
       "title": ""
+    },
+    "戴耘, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "拔尖创新人才培养的理论基础和实践思路"
     },
     "扎普, 2022": {
       "doi": "",
@@ -151796,6 +151953,14 @@
       ],
       "title": "比较教育的意义、目的、研究类型与方法策略"
     },
+    "林崇德等, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "创新人才与教育创新研究"
+    },
     "柏拉图, 1995": {
       "doi": "",
       "isbn": "",
@@ -151804,6 +151969,14 @@
         "wiki/concepts/educational-philosophy/Noble Lie.md"
       ],
       "title": "理想国"
+    },
+    "柯政和梁灿, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "论应试教育与学生创造力培养之间的关系"
     },
     "柳学智, 1991": {
       "doi": "",
@@ -152313,6 +152486,14 @@
       ],
       "title": "学科能力构成及其表现研究——基于学习理解、应用实践与迁移创新导向的多维整合模型"
     },
+    "王素和浦小松, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "异质性、教育发展与国家创新能力——基于面板分位数模型的研究"
+    },
     "王鉴, 2024": {
       "doi": "",
       "isbn": "",
@@ -152465,6 +152646,14 @@
         "wiki/theories/educational-philosophy/Postmodernism.md"
       ],
       "title": ""
+    },
+    "秦玉友等, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "谁的非智力负担更重——中小学生课业不感兴趣程度、期望压力与焦虑水平调查研究"
     },
     "程妙婷和靳玉乐, 2025": {
       "doi": "",
@@ -152695,6 +152884,14 @@
       ],
       "title": ""
     },
+    "耿超等, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "PISA2021创造性思维测试的分析与思考"
+    },
     "聚焦哈蒂, 2009": {
       "doi": "",
       "isbn": "",
@@ -152702,6 +152899,14 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md"
       ],
       "title": ""
+    },
+    "胡卫平和韩葵葵, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "青少年科学创造力的理论研究与实践探索"
     },
     "胡嘉康等, 2025": {
       "doi": "",
@@ -153104,6 +153309,14 @@
       ],
       "title": "高等教育、人力资本质量对“本地-邻地”经济增长的影响"
     },
+    "赵利曼等, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "拔尖创新人才培养背景下学生如何从“高成绩”走向“高创新”"
+    },
     "赵勇, 2020": {
       "doi": "",
       "isbn": "",
@@ -153292,6 +153505,14 @@
         "wiki/concepts/comparative-education/OECD-fication.md"
       ],
       "title": ""
+    },
+    "钱佳等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
+      ],
+      "title": "中小学生作业负担如何影响创造性发展——基于SSES调查数据的实证分析"
     },
     "钱晓烨等, 2010": {
       "doi": "",

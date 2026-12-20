@@ -7,7 +7,7 @@ aliases:
 summary: "将教育与技能投资视为提升劳动生产率与驱动内生经济增长的核心生产性投资之经济学理论；二战后经舒尔茨与贝克尔奠定微观与宏观基础，在冷战地缘博弈中成为经合组织（OECD）推行人力规划与世界银行构建跨国放贷指标帝国的理论支柱；尼曼与马滕斯（2018）等实证揭示其在当代被转化为 PISA 量化硬事实以确立经合组织全球认知权威与软治理机制"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 142
+theory_related_count: 145
 theory_related_level: 14
 theory_related_stars: "💎💎💎💎⭐⭐"
 theory_related_color: "#fef3c7"
@@ -99,6 +99,7 @@ related_concepts:
   - "[[Curriculum Ideologies]]"
   - "[[Social Economy]]"
   - "[[Globalised English Medium of Instruction Schools]]"
+  - "[[New Quality Productive Forces]]"
 related_theories:
   - "[[New Growth Theory]]"
   - "[[Panopticism]]"
@@ -110,6 +111,7 @@ related_methods:
   - "[[Regression Discontinuity Design]]"
 related_instruments: []
 related_persons:
+  - "[[Theodore Schultz]]"
   - "[[George Psacharopoulos]]"
   - "[[Georg Friedrich Meier]]"
   - "[[Torsten Husén]]"
@@ -168,6 +170,7 @@ related_arguments:
   - "[[Argument_Dustmann_2017_EconJ]]"
   - "[[Argument_Bunnell_2019_Emerald]]"
   - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
 confidence: high
 status: completed
 created: 2026-09-08
@@ -180,7 +183,7 @@ updated: 2026-12-20
 > - **解释对象** 教育与技能投资转化为个人终身收益、劳动生产率提升与国家宏观经济增长的内生因果机制。
 > - **理论问题** 破解新古典生产函数中物质资本与非技能劳动力无法完全解释的“索洛余值”，将人类后天习得的知识与能力资本化；在战后政策中为国家追加教育公共预算、推行中央教育规划与实施跨国技术援助提供理论正当性。
 > - **理论类型** 宏观与中层经济学理论、机制模型、教育规划[[Paradigm|范式]]。
-> - **知识位置** 芝加哥学派新古典经济学（Theodore W. Schultz, Gary S. Becker, Jacob Mincer）与战后教育经济学；在比较教育学学术史中，该理论构成战后第三代“新[[Scientism|科学主义]]运动”（neo-scientific comparative education）的核心支柱，与“方法论[[Empiricism|经验主义]]”（methodological empiricism）深度结合，构筑了“教育-发展-现代化”[[Developmentalism|工具性发展主义范式]]（instrumental-developmental paradigm）（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）。在比较教育与发展教育领域的核心代表包括 William G. Bowen（1964）、Frederick Harbison 与 Charles A. Myers（1964）、Herbert S. Parnes（1962）、Don Adams 与 Robert Bjork（1971）、[[George Psacharopoulos]]（1981, 1987）。
+> - **知识位置** 芝加哥学派新古典经济学（[[Theodore Schultz|Theodore W. Schultz]], Gary S. Becker, Jacob Mincer）与战后教育经济学；在比较教育学学术史中，该理论构成战后第三代“新[[Scientism|科学主义]]运动”（neo-scientific comparative education）的核心支柱，与“方法论[[Empiricism|经验主义]]”（methodological empiricism）深度结合，构筑了“教育-发展-现代化”[[Developmentalism|工具性发展主义范式]]（instrumental-developmental paradigm）（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）。在比较教育与发展教育领域的核心代表包括 William G. Bowen（1964）、Frederick Harbison 与 Charles A. Myers（1964）、Herbert S. Parnes（1962）、Don Adams 与 Robert Bjork（1971）、[[George Psacharopoulos]]（1981, 1987）。
 
 > [!claim] 核心判断
 > 人力资本理论主张，教育与技能培训是对蕴含于劳动者体内生产性知识与能力的资本投资，而非单纯的消费性福利开支；这种投资通过提升劳动者的边际生产率内生驱动宏观经济持续增长，并为国家通过科学的人力需求预测发掘社会潜在人才库、推动社会流动与经济起飞提供了必然性与合法性背书。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 64, 67–68)]]
@@ -453,3 +456,4 @@ updated: 2026-12-20
 > - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 从[[Curriculum Ideologies|课程意识形态]]切入，将 [[PISA]] 界定为狭义[[Social Economy|社会经济]]效率取向的人力资本实践，并综合跨国企业用工与东亚增长研究，批判将三科测验分数等同于国家人力资本存量与未来经济竞争力的因果预设（pp. 361–366）。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 指出国家层面的传统人力资本理论回报预期在多国逐渐失效，促使新兴中产转向一级 [[Globalised English Medium of Instruction Schools|GEMIS]] 寻求更稳妥的升学与就业通道（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 92–93]]）。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 援引林毅夫（J. Y. Lin, 2006）科举考证，说明统一选拔考试如何将天才分流出数学与受控实验，阻断科学革命所需关键人力资本的积累（pp. 97–99）。
+> - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 基于 2012—2022 年中国 31 省面板数据发现，总体高等教育人力资本存量对[[New Quality Productive Forces|新质生产力]]无显著直接效应（$0.173$），唯研究生层次显著（$1.620$），须与教育及科技投入形成三元协同方能释放生产力增益。

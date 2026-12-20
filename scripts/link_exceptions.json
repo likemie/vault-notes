@@ -3927,6 +3927,28 @@
     {
       "sentence": "自动化设备水平",
       "target": "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
+    },
+    {
+      "sentence": "**新质劳动资料（次强）** 三元交互项系数为 0.245***（$SE=0.08$），高教劳动力占比主效应 8.389*，显著推动自动化设备、专利、技术市场与数据资产革新。",
+      "target": "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
+    },
+    {
+      "sentence": "按“高端战略科学家 → 领军科技人才 → 青年拔尖人才 → 高技能应用型人才”四级梯队设计差异化政策。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**单要素存量效应不显著** 控制省份与年份固定效应及社会经济变量后，总体高等教育劳动力占比对新质生产力无显著直接效应（0.173，$SE=0.13$）。",
+      "target": "wiki/concepts/economics/Social Economy.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md": [
+    {
+      "sentence": "非功利导向是维持创新生态开放性、探索性与可演化性的必要运行机制，承担系统冗余、制度性容错与负熵输入三重功能，要求拔尖创新人才培养由筛选精英转向守护成长，通过能力发展、过程支持、组织运行与机会配置四维联动重构育人体系。",
+      "target": "wiki/concepts/educational-psychology/Open-Mindedness.md"
+    },
+    {
+      "sentence": "**跨学科文献综合**",
+      "target": "wiki/concepts/research-methodology/Document.md"
     }
   ]
 }

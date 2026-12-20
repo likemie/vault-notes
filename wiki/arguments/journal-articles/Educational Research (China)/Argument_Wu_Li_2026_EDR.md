@@ -26,12 +26,11 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Non-Utilitarian Orientation]]"
   - "[[Innovation Ecosystem]]"
-  - "[[Open-Mindedness]]"
   - "[[Variable]]"
   - "[[Original Innovation Capability]]"
-  - "[[Document]]"
   - "[[Threshold Hypothesis]]"
   - "[[Deliberate Practice]]"
+  - "[[Open-Mindedness]]"
   - "[[Alienation]]"
   - "[[Creativity]]"
   - "[[Heterogeneity]]"
@@ -41,6 +40,7 @@ related_concepts:
   - "[[Talent Diversity]]"
   - "[[Interaction Effect]]"
   - "[[Academic Achievement]]"
+  - "[[Necessary and Sufficient Conditions]]"
   - "[[Learning Strategies]]"
   - "[[Zero-Sum Competition]]"
   - "[[Problem Finding]]"
@@ -54,10 +54,12 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Cohort Study]]"
+  - "[[Framework Synthesis]]"
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[Cavendish Laboratory]]"
+  - "[[Strengthening Basic Disciplines Program]]"
 related_arguments: []
 sources:
   - "[[sources/Wu_Li_2026_EDR/Wu_Li_2026_EDR|Wu_Li_2026_EDR]]"
@@ -71,7 +73,7 @@ title: "Argument_Wu_Li_2026_EDR"
 argument_key: "Argument_Wu_Li_2026_EDR"
 argument_display_title: "非功利的必然：拔尖创新人才的涌现逻辑与培养范式重构"
 argument_kind: "journal-article"
-argument_related_count: 33
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -88,7 +90,7 @@ issuing_organization: ""
 > 在推进[[EST Integrated Development|教育科技人才一体化发展]]与着力造就拔尖创新人才的战略背景下，为何以早期识别、分层筛选、强化训练与功利化评价为核心的[[Engineering-Oriented Cultivation Paradigm|工程化培养范式]]容易使拔尖培养收缩为拔高成绩，并反复诱发高分低创、早慧衰减与高校大二低潮？在高竞争、高负荷与低容错环境中，关键成长条件如何在持续高压下逐步受损，进而阻滞创新活动展开？拔尖创新人才培养又应如何围绕创新[[Emergence|涌现]]规律推进制度[[Paradigm|范式]]重构？
 
 > [!claim] 核心主张
-> 拔尖创新人才成长遵循[[Complexity Theory|复杂适应系统]]的涌现逻辑与[[Binary-Gated Growth Dynamics|二值门控成长动力学]]（Binary-Gated Growth Dynamics, BGD）机制，依赖天赋潜能、内在动机与好奇心、身心健康、教育生态和机遇触发五个关键条件在时间维度上的协同维系；功利化评价追逐可测量优势的代价是挤压难以量化却至关重要的成长条件，诱发阈值击穿与创新中断。[[Non-Utilitarian Orientation|非功利导向]]是维持[[Innovation Ecosystem|创新生态]][[Open-Mindedness|开放性]]、探索性与可演化性的必要运行机制，承担系统冗余、制度性容错与负熵输入三重功能，要求拔尖创新人才培养由筛选精英转向守护成长，通过能力发展、过程支持、组织运行与机会配置四维联动重构育人体系。
+> 拔尖创新人才成长遵循[[Complexity Theory|复杂适应系统]]的涌现逻辑与[[Binary-Gated Growth Dynamics|二值门控成长动力学]]（Binary-Gated Growth Dynamics, BGD）机制，依赖天赋潜能、内在动机与好奇心、身心健康、教育生态和机遇触发五个关键条件在时间维度上的协同维系；功利化评价追逐可测量优势的代价是挤压难以量化却至关重要的成长条件，诱发阈值击穿与创新中断。[[Non-Utilitarian Orientation|非功利导向]]是维持[[Innovation Ecosystem|创新生态]]开放性、探索性与可演化性的必要运行机制，承担系统冗余、制度性容错与负熵输入三重功能，要求拔尖创新人才培养由筛选精英转向守护成长，通过能力发展、过程支持、组织运行与机会配置四维联动重构育人体系。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 中国基础教育与高等教育衔接背景下的拔尖创新人才培养[[Institutional Logics|制度逻辑]]、评价体系与个体创新成长动力学机制。
@@ -116,7 +118,7 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
 > | **理论建构与概念辨析** | 围绕基础教育[[Original Innovation Capability\|原始创新]]诉求与量化成绩评价的结构张力，系统界定工程化培养范式、创新涌现逻辑与非功利机制，通过跨学科理论整合构建 BGD 启发式分析框架。 |
-> | **跨学科[[Document\|文献]]综合** | 综合教育学、心理学、复杂系统科学、生态学、热力学与经济学经典及前沿文献（含科学产出偏斜分布、混沌系统初始敏感性、智力与创造力[[Threshold Hypothesis\|阈值假说]]、[[Deliberate Practice\|刻意练习]]与[[Cavendish Laboratory\|卡文迪许实验室]]组织史等证据）支撑五步理论推演。 |
+> | **跨学科文献综合** | 综合教育学、心理学、复杂系统科学、生态学、热力学与经济学经典及前沿文献（含科学产出偏斜分布、混沌系统初始敏感性、智力与创造力[[Threshold Hypothesis\|阈值假说]]、[[Deliberate Practice\|刻意练习]]与[[Cavendish Laboratory\|卡文迪许实验室]]组织史等证据）支撑五步理论推演。 |
 
 ---
 
@@ -132,13 +134,13 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　工程化培养以分数替代创新，持续损耗创新前提
-> 区别于一般教育规划与项目实施，以标准化识别、分层分流、高强度训练与节点考核为核心的工程化培养范式，借由功利化评价使拔尖培养收缩为拔高成绩，在挤压内在动机、思维开放性与心理闲暇的同时，暴露出单一评价、短期绩效与行政刚性三大制度错位。
+> 区别于一般教育规划与项目实施，以标准化识别、分层分流、高强度训练与节点考核为核心的工程化培养范式，借由功利化评价使拔尖培养收缩为拔高成绩，在挤压内在动机、思维[[Open-Mindedness|开放性]]与心理闲暇的同时，暴露出单一评价、短期绩效与行政刚性三大制度错位。
 
 > [!sub-claim] 1. 早期标准化筛选难以预测成年期巅峰创新
 
 > [!proc] 工程化培养的运行流程
 > 1. **早期标准化识别** 自小学阶段起借助智力测试、奥数竞赛与特长班选拔所谓好苗子，隐含将天赋视作早期即可稳定测量的静态特质 (熊丙奇, 2025)。
-> 2. **分层轨道资源集中** 将通过早期识别的学生纳入重点校、实验班或强基计划等高强度轨道，借由资源倾斜与超前加速训练延续既有优势。
+> 2. **分层轨道资源集中** 将通过早期识别的学生纳入重点校、实验班或[[Strengthening Basic Disciplines Program|强基计划]]等高强度轨道，借由资源倾斜与超前加速训练延续既有优势。
 > 3. **高利害节点筛选分流** 在关键学段节点依托纸笔考试分数、升学率与竞赛成绩层层分流淘汰，以维持培养通道的可控性与区分度 (罗瑞志和徐学福, 2026)。
 
 > [!warrant]- 早期筛选难以预测成年巅峰的原因
@@ -201,7 +203,7 @@ issuing_organization: ""
 > 承接国际人才发展理论的生态转向，BGD 框架将创新生成刻画为五类关键条件的短板门控过程，揭示高负荷功利筛选如何以健康与兴趣换取分数，逐步诱发阈值击穿与创新中断。
 
 > [!sub-claim] 1. 创新生成由天赋、动机、健康、生态与机遇五条件共同支撑
-> 国际人才发展研究已逐步走出早期偏重静态天赋与高智力预测的范式 (Subotnik et al., 2011)，转向强调动态发展、复杂系统与生态支持的理论脉络。BGD 框架综合四大代表性国际模型，并吸收顶级人才渐进发展、跨领域实践与个体—领域匹配研究启示 (Güllich et al., 2025)，提炼出五个开放可修正的关键变量。
+> 国际人才发展研究已逐步走出早期偏重静态天赋与高智力预测的范式 (Subotnik et al., 2011)，转向强调动态发展、复杂系统与生态支持的理论脉络。BGD [[Framework Synthesis|框架综合]]四大代表性国际模型，并吸收顶级人才渐进发展、跨领域实践与个体—领域匹配研究启示 (Güllich et al., 2025)，提炼出五个开放可修正的关键变量。
 
 > [!row-contrast] 国际四大人才理论对 BGD 五变量的支撑
 > | 代表理论与学者 | 核心理论主张 | 对 BGD 五变量提炼的启示 |
@@ -257,7 +259,7 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤四　非功利导向是维系创新生态开放演化的必要条件
+> [!claim|step] 论证步骤四　非功利导向是维系创新生态开放演化的[[Necessary and Sufficient Conditions|必要条件]]
 > 在 BGD 框架下，非功利机制为[[Systems of Innovation|创新系统]]提供缓冲冗余、试错心理安全感与持续开放的负熵输入，是防范教育系统在长期竞争压力下封闭僵化与门控失活的必然制度机制。
 
 > [!sub-claim] 1. 非功利探索构成系统冗余层，防止过度优化引发脆性失效

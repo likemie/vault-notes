@@ -6,10 +6,10 @@ aliases:
 summary: "源于系统论的多子系统协同发展理论，认为若干相互关联的子系统通过要素流动形成耦合关系，系统整体发展取决于耦合强度与综合发展水平的协调程度，并通过修正模型与十级标尺支持跨区域与跨国比较。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 18
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 20
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 tags:
   - theory/systems-theory
   - theme/education-economics
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Spatial Sortings]]"
   - "[[Research Question]]"
   - "[[Dependent Variable]]"
+  - "[[New Quality Productive Forces]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
@@ -38,6 +39,7 @@ related_facts: []
 related_arguments:
   - "[[Argument_Fan_Song_Zhai_2024_RSEE]]"
   - "[[Argument_Zhao_Li_2026_EDR]]"
+  - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
 confidence: medium
 status: active
 created: 2026-06-12
@@ -139,3 +141,4 @@ updated: 2026-12-20
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Fan_Song_Zhai_2024_RSEE|Fan et al. (2024)]] — 以耦合协调理论为框架，构建教育—科技—人才三系统评价体系并结合时空分析刻画中国省际一体化发展分异规律。
 > - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 采用修正的耦合协调度公式与十级标尺测度 1995–2020 年 162 个国家协调度，并实证检验其经由全要素生产率促进经济增长的效应与收入异质性。
+> - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 对比“教育—人才”（$0.518$）、“科技—人才”（$0.235$）二元协调与“教育—科技—人才”三元协同指数（$0.658$）对省级[[New Quality Productive Forces|新质生产力]]的回归效应，证实三元一体化优于二元局部协调。
