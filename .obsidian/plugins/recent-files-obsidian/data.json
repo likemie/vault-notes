@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Content Validity Index",
+      "path": "wiki/methods/quantitative/Content Validity Index.md"
+    },
+    {
+      "basename": "Contemporary h-Index",
+      "path": "wiki/methods/quantitative/Contemporary h-Index.md"
+    },
+    {
       "basename": "08 卡西尔，卢卡奇",
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md"
     },
@@ -23,10 +31,6 @@
     {
       "basename": "EST Integrated Development",
       "path": "wiki/concepts/political-economy-geopolitics/EST Integrated Development.md"
-    },
-    {
-      "basename": "Contemporary h-Index",
-      "path": "wiki/methods/quantitative/Contemporary h-Index.md"
     },
     {
       "basename": "Confirmatory Factor Analysis",
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Wang_2026_EPR",
       "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
-    },
-    {
-      "basename": "21st Century Skills and Competencies Discourse",
-      "path": "wiki/concepts/educational-policy-reform/21st Century Skills and Competencies Discourse.md"
     }
   ],
   "omittedPaths": [],
