@@ -22116,6 +22116,16 @@
     ]
   },
   {
+    "title": "Institutional Competition",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Institutional Competition.md",
+    "aliases": [
+      "制度博弈",
+      "Institutional Competitions",
+      "新旧制度博弈"
+    ]
+  },
+  {
     "title": "Institutionalising Social Learning",
     "type": "concept",
     "path": "wiki/concepts/science-policy/Institutionalising Social Learning.md",
@@ -22967,6 +22977,16 @@
       "自选双盲悖论",
       "Prestige Bias in Peer Review",
       "Optional Double-Blind Paradox"
+    ]
+  },
+  {
+    "title": "Strategic Scientists",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Strategic Scientists.md",
+    "aliases": [
+      "战略科学家",
+      "Strategic Scientist",
+      "科技帅才"
     ]
   },
   {
@@ -46523,6 +46543,17 @@
     "subtype": "organization"
   },
   {
+    "title": "Chinese National Laboratories",
+    "type": "fact",
+    "path": "wiki/facts/china/Chinese National Laboratories.md",
+    "aliases": [
+      "中国国家实验室",
+      "国家实验室",
+      "National Laboratories (China)"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Institute of South-South Cooperation and Development",
     "type": "fact",
     "path": "wiki/facts/china/Institute of South-South Cooperation and Development.md",
@@ -46579,6 +46610,18 @@
       "老挝苏大",
       "Soochow University Laos",
       "SUL"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "State Key Laboratories",
+    "type": "fact",
+    "path": "wiki/facts/china/State Key Laboratories.md",
+    "aliases": [
+      "全国重点实验室",
+      "国家重点实验室",
+      "National Key Laboratories",
+      "重组后全国重点实验室"
     ],
     "subtype": "organization"
   },

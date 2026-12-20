@@ -817,6 +817,15 @@
         "CAS"
       ]
     },
+    "Chinese National Laboratories": {
+      "path": "wiki/facts/china/Chinese National Laboratories.md",
+      "names": [
+        "Chinese National Laboratories",
+        "中国国家实验室",
+        "国家实验室",
+        "National Laboratories (China)"
+      ]
+    },
     "Clarendon Schools": {
       "path": "wiki/facts/uk/Clarendon Schools.md",
       "names": [
@@ -3352,6 +3361,16 @@
         "斯坦福研究园",
         "Stanford Industrial Park",
         "SRP"
+      ]
+    },
+    "State Key Laboratories": {
+      "path": "wiki/facts/china/State Key Laboratories.md",
+      "names": [
+        "State Key Laboratories",
+        "全国重点实验室",
+        "国家重点实验室",
+        "National Key Laboratories",
+        "重组后全国重点实验室"
       ]
     },
     "Subcommittee on Microelectronics Leadership": {
