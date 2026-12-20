@@ -106,7 +106,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-22
-updated: 2026-12-15
+updated: 2026-12-20
 ---
 
 ---
@@ -259,3 +259,4 @@ updated: 2026-12-15
 > - [[Argument_Custer_2021_AidData|Custer et al. (2021)]] — 抓取南亚与中亚 12 国 1,864 名政商学界精英与 115 个中国官方媒体及外交官的 Twitter 互动网络，运用 Louvain 社区发现算法、度中心度与中介中心度分析跨国社交信息扩散，揭示官方媒体作为前沿推送方与外交官作为守门人的结构特征。
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 综合运用超图知识网络与跨学科合著网络分析，揭示生物医药实体关联局限于近邻节点的拓扑[[Path Dependence|路径依赖]]，并通过网络随机游走演化模型精准复现新兴学科合作巨连通分支相变与生产力分布。（pp. 2–3）
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 提出结合调查与 LinkedIn 数据测绘高校专业支持人员跨界[[Structural Holes|结构洞]]及高阶关联网络，并联合日常互动观察与连续政策草案追踪制度逻辑扩散（pp. 1056–1057）。
+> - [[Argument_Wei_2026_JSHE|魏韵等 (2026)]] — 基于 31 个省份“十五五”规划纲要的 25 个主题权重向量计算皮尔逊相关系数（阈值 $|r|>0.3$）构建主题共现网络，以度中心性识别政策议题枢纽与孤立节点。

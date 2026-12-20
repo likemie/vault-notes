@@ -27278,6 +27278,18 @@
     ]
   },
   {
+    "title": "Attention-Based View",
+    "type": "theory",
+    "path": "wiki/theories/educational-policy-reform/Attention-Based View.md",
+    "aliases": [
+      "注意力基础观",
+      "注意力配置理论",
+      "Attention Allocation Theory",
+      "ABV",
+      "企业注意力基础观"
+    ]
+  },
+  {
     "title": "Backward Mapping",
     "type": "theory",
     "path": "wiki/theories/educational-policy-reform/Backward Mapping.md",
@@ -32052,6 +32064,17 @@
       "Analysis of Variance (ANOVA)",
       "F-test",
       "F检验"
+    ]
+  },
+  {
+    "title": "Anchored Correlation Explanation",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Anchored Correlation Explanation.md",
+    "aliases": [
+      "锚定相关解释模型",
+      "A-CorEx",
+      "Anchored CorEx",
+      "锚定主题模型"
     ]
   },
   {
@@ -46271,6 +46294,18 @@
       "ZJNU"
     ],
     "subtype": "organization"
+  },
+  {
+    "title": "15th Five-Year Plan",
+    "type": "fact",
+    "path": "wiki/facts/china/15th Five-Year Plan.md",
+    "aliases": [
+      "十五五规划",
+      "第十五个五年规划",
+      "中共中央关于制定国民经济和社会发展第十五个五年规划的建议",
+      "15th Five-Year Plan Outlines"
+    ],
+    "subtype": "policy"
   },
   {
     "title": "1904 Educational System",
@@ -63151,6 +63186,11 @@
     "title": "Argument_Murray_Moxon-Browne_2013_JCMS",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/JCMS Journal of Common Market Studies/Argument_Murray_Moxon-Browne_2013_JCMS.md"
+  },
+  {
+    "title": "Argument_Wei_2026_JSHE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
   },
   {
     "title": "Argument_Hitchcock_2015_JBE",

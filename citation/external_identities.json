@@ -10790,6 +10790,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
         "wiki/arguments/journal-articles/Politics/Argument_VanDerHeijden_2011_Politics.md",
         "wiki/concepts/educational-policy-reform/Policy Image.md",
         "wiki/concepts/political-economy-geopolitics/Insurrectionaries.md",
@@ -19243,6 +19244,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Comparative education, area studies, and the disciplines"
+    },
+    "Bryan D. Jones, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
     },
     "Bryant & Charmaz, 2010": {
       "doi": "",
@@ -34553,6 +34562,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Hartmann_2022_CorporateEducation.md",
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md",
         "wiki/arguments/journal-articles/Teachers College Record/Argument_Munch_2014_TCR.md",
         "wiki/concepts/educational-policy-reform/Policy Mobility.md",
@@ -47114,6 +47124,14 @@
       ],
       "title": "Emotional self-efficacy moderates anxiety-related impairments in math performance in elementary school-age youth"
     },
+    "Gallagher et al., 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/quantitative/Anchored Correlation Explanation.md"
+      ],
+      "title": ""
+    },
     "Gallagher, 2002": {
       "doi": "",
       "isbn": "",
@@ -58905,6 +58923,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/instruments/inventories/Problem Solving Inventory.md"
+      ],
+      "title": ""
+    },
+    "Herbert A. Simon, 1947": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/educational-policy-reform/Attention-Based View.md"
       ],
       "title": ""
     },
@@ -142938,6 +142964,15 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
+      ],
+      "title": ""
+    },
+    "William Ocasio, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
+        "wiki/theories/educational-policy-reform/Attention-Based View.md"
       ],
       "title": ""
     },

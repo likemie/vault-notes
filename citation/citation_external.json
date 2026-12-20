@@ -4368,6 +4368,8 @@
     "Brush, 1997": "Brush, 1997",
     "Brustein (2006)": "Brustein, 2006",
     "Brustein, 2006": "Brustein, 2006",
+    "Bryan D. Jones (2010)": "Bryan D. Jones, 2010",
+    "Bryan D. Jones, 2010": "Bryan D. Jones, 2010",
     "Bryant & Charmaz (2010)": "Bryant & Charmaz, 2010",
     "Bryant & Charmaz, 2010": "Bryant & Charmaz, 2010",
     "Bryant & Trabasso (1971)": "Bryant & Trabasso, 1971",
@@ -10728,6 +10730,8 @@
     "Galla & Wood (2012)": "Galla & Wood, 2012",
     "Galla & Wood, 2012": "Galla & Wood, 2012",
     "Gallagher (2002)": "Gallagher, 2002",
+    "Gallagher et al. (2017)": "Gallagher et al., 2017",
+    "Gallagher et al., 2017": "Gallagher et al., 2017",
     "Gallagher, 2002": "Gallagher, 2002",
     "Galland et al. (2015)": "Galland et al., 2015",
     "Galland et al., 2015": "Galland et al., 2015",
@@ -13359,6 +13363,8 @@
     "Heppner & Petersen, 1982": "Heppner & Petersen, 1982",
     "Heppner et al. (2004)": "Heppner et al., 2004",
     "Heppner et al., 2004": "Heppner et al., 2004",
+    "Herbert A. Simon (1947)": "Herbert A. Simon, 1947",
+    "Herbert A. Simon, 1947": "Herbert A. Simon, 1947",
     "Herbert Altrichter (2005)": "Herbert Altrichter, 2005",
     "Herbert Altrichter, 2005": "Herbert Altrichter, 2005",
     "Herbert Parnes (1962)": "Herbert Parnes, 1962",
@@ -32513,6 +32519,8 @@
     "William Mehrens & Elizabeth Kaminski, 1989": "William Mehrens & Elizabeth Kaminski, 1989",
     "William Niskanen (1968)": "William Niskanen, 1968",
     "William Niskanen, 1968": "William Niskanen, 1968",
+    "William Ocasio (1997)": "William Ocasio, 1997",
+    "William Ocasio, 1997": "William Ocasio, 1997",
     "William S. Robinson (1950)": "William S. Robinson, 1950",
     "William S. Robinson, 1950": "William S. Robinson, 1950",
     "William Sanders (2000)": "William Sanders, 2000",
@@ -53445,6 +53453,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
         "wiki/arguments/journal-articles/Politics/Argument_VanDerHeijden_2011_Politics.md",
         "wiki/concepts/educational-policy-reform/Policy Image.md",
         "wiki/concepts/political-economy-geopolitics/Insurrectionaries.md",
@@ -67725,6 +67734,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Comparative education, area studies, and the disciplines"
+    },
+    "Bryan D. Jones, 2010": {
+      "aliases": [
+        "Bryan D. Jones, 2010",
+        "Bryan D. Jones (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bryan D. Jones, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": ""
     },
     "Bryant & Charmaz, 2010": {
       "aliases": [
@@ -93524,6 +93548,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Hartmann_2022_CorporateEducation.md",
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md",
         "wiki/arguments/journal-articles/Teachers College Record/Argument_Munch_2014_TCR.md",
         "wiki/concepts/educational-policy-reform/Policy Mobility.md",
@@ -114730,6 +114755,21 @@
       ],
       "title": "Emotional self-efficacy moderates anxiety-related impairments in math performance in elementary school-age youth"
     },
+    "Gallagher et al., 2017": {
+      "aliases": [
+        "Gallagher et al., 2017",
+        "Gallagher et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gallagher et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/quantitative/Anchored Correlation Explanation.md"
+      ],
+      "title": ""
+    },
     "Gallagher, 2002": {
       "aliases": [
         "Gallagher, 2002",
@@ -134481,6 +134521,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/instruments/inventories/Problem Solving Inventory.md"
+      ],
+      "title": ""
+    },
+    "Herbert A. Simon, 1947": {
+      "aliases": [
+        "Herbert A. Simon, 1947",
+        "Herbert A. Simon (1947)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Herbert A. Simon, 1947"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/educational-policy-reform/Attention-Based View.md"
       ],
       "title": ""
     },
@@ -275632,6 +275687,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
+      ],
+      "title": ""
+    },
+    "William Ocasio, 1997": {
+      "aliases": [
+        "William Ocasio, 1997",
+        "William Ocasio (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "William Ocasio, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
+        "wiki/theories/educational-policy-reform/Attention-Based View.md"
       ],
       "title": ""
     },
