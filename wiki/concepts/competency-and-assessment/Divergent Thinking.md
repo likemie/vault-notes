@@ -88,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-12-13
+updated: 2026-12-21
 ---
 
 （发散思维 / 发散性认知加工）
@@ -314,3 +314,4 @@ updated: 2026-12-13
 > - [[Argument_Zhao_2025_JIntell\|Zhao et al. (2025)]] — [[Meta-analysis\|元分析]]显示生成式 AI 对创造力与发散思维的效应为 g = 0.444，易使构想同质化；8–16 周干预与高自我调节能力起保护作用。
 > - [[Argument_Li_2026_CEAI\|Li et al. (2026)]] — [[Systematic Review\|系统综述]] 67 项高等教育实证研究，揭示生成式 AI 作为发散思维催化剂（$n=31$）与构想惰性风险源（$n=20$）的双向作用机制。
 > - [[Argument_Smith_2026_SPE\|Smith (2026)]] — 结合写作学与社会[[Epistemology|认识论]]，解构灵感生成与[[Brainstorming|头脑风暴]]中的发散思维机制，揭示 AI 构想均质化与非具身空想如何诱发未成年求知者的[[Formative Epistemic Injustice|成长性认识不正义]]。
+> - [[Argument_Zhang_Xiao_2026_EDR\|张良和肖昕 (2026)]] — 援引 TTCT 50 年追踪研究指出静态发散思维测验分数仅与个体成就略微相关、与公共成就无显著关系，反对据此线性推断创新实践成就（p. 103）。

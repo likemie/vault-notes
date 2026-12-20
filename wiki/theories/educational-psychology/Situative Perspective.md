@@ -65,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-19
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -165,3 +165,4 @@ updated: 2026-12-12
 > - [[Argument_Sandoval_2016_RRE|Sandoval et al. (2016)]] — 系统梳理情境主义与[[Constructivist Paradigm|建构主义]]在[[Epistemic Cognition|认识论认知]]领域的[[Ontology|本体论]]与方法论断层，主张走向[[Integrative Pluralism|整合多元主义]]与[[Mixed Methods Research|混合方法]]。
 > - [[Argument_Murphy_2026_JTS|Murphy Jr. et al. (2026)]] — 以高校应对《[[CHIPS and Science Act|芯片与科学法案]]》的半导体工作坊为案例，实证检验情境学习理论与合法边缘性参与机制在孵化跨学科战略科研[[Communities of Practice|实践共同体]]中的关键效用，并揭示线下面对面交流相比混合模式在建立学术信任上的不可替代性（pp. 2–3, 6）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合布罗德富特（Broadfoot, 1999）的情境观，论证微观地方情境知识对检验宏观政策命题与确立生态效度的不可替代性。
+> - [[Argument_Zhang_Xiao_2026_EDR|张良和肖昕 (2026)]] — 援引具身认知、情境认知与分布式认知等第二代认知科学进展，论证[[Creative Literacy|创新素养]]在主体与任务、工具及社会文化环境的动态互动中生成，有别于先于实践的静态心理实体（pp. 100, 102–103）。
