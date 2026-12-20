@@ -42,7 +42,7 @@ updated: 2026-12-20
 ---
 
 > [!def] Critical Junctures
-> **关键节点（Critical Junctures）** 是传统[[Historical Institutionalism|历史制度主义]]“间断—均衡”（punctuated equilibrium）模式中的核心分析概念，指历史进程中既有结构性约束趋于松弛的特定时期；在此期间，行动者能够突破原有制度结构的束缚，通过策略选择重塑制度，并使所形成的制度结果在此后经由正反馈效应得以再生产，最终演变为难以逆转的[[Path Dependence|路径依赖]]。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> **关键节点（Critical Junctures）** 是传统[[Historical Institutionalism|历史制度主义]]间断—均衡（punctuated equilibrium）模式中的核心分析概念，指历史进程中既有结构性约束趋于松弛的特定时期；在此期间，行动者能够突破原有制度结构的束缚，通过策略选择重塑制度，并使所形成的制度结果在此后经由正反馈效应得以再生产，最终演变为难以逆转的[[Path Dependence|路径依赖]]。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 刻画结构松动与能动选择交汇的历史窗口期，说明新制度如何在特定时序下生成并锁定后续发展轨道。
@@ -61,9 +61,9 @@ updated: 2026-12-20
 ---
 
 > [!feature] 核心要素
-> - **许可性条件（Permissive Conditions）** 松动原有结构束缚、开启变革机会窗口的前提因素，既包括政治权威更迭或经济格局变动等环境外生冲击，也包括不同历史时期[[Heterogeneity|异质性]][[Institutional Logics|制度逻辑]]并存所引发的内生张力。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
-> - **机会窗口（Window of Opportunity）** 由外生冲击与内生张力叠加打开的历史开放区间，此时既有规则的约束力暂时弱化，多种制度演进方向具备现实可能。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
-> - **生成性条件（Productive Conditions）** 在机会窗口开启后实际塑造最终制度结果的因素，集中体现为关键行动者（如城市国家或区域国家政府）围绕合法性与资源配置展开的制度选择。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> - **许可性条件** 松动原有结构束缚、开启变革机会窗口的前提因素，既包括政治权威更迭或经济格局变动等环境外生冲击，也包括不同历史时期[[Heterogeneity|异质性]][[Institutional Logics|制度逻辑]]并存所引发的内生张力。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> - **机会窗口** 由外生冲击与内生张力叠加打开的历史开放区间，此时既有规则的约束力暂时弱化，多种制度演进方向具备现实可能。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> - **生成性条件** 在机会窗口开启后实际塑造最终制度结果的因素，集中体现为关键行动者（如城市国家或区域国家政府）围绕合法性与资源配置展开的制度选择。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 > - **制度再生产与正反馈** 关键节点确立的制度结果若能为行动者带来递增收益，便会通过正反馈效应不断强化自身稳定性与可持续性，进入[[Path Dependence|路径依赖]]轨道。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
 > [!logic-map]- 关键节点因果链条
@@ -94,7 +94,7 @@ updated: 2026-12-20
 > | [[World Higher Education Center]] | 概念 | 关键节点机制用于解释 14 至 16 世纪意大利大学制度重构及其世界高等教育中心地位的确立与内部格局重组。[[Argument_Liu_Liu_2026_EDR\|(刘尧和刘宝存, 2026)]] |
 > | [[Historical Institutionalism]] | 理论 | 关键节点是历史制度主义解释制度起源与结构性转折的核心概念工具。[[Argument_Liu_Liu_2026_EDR\|(刘尧和刘宝存, 2026)]] |
 > | [[Path Dependence]] | 理论 | 关键节点塑造的制度结果通过递增收益与正反馈进入路径依赖的自我强化阶段。[[Argument_Liu_Liu_2026_EDR\|(刘尧和刘宝存, 2026)]] |
-> | [[Punctuated Equilibrium Theory]] | 理论 | 传统历史制度主义以“间断—均衡”刻画长期稳定与关键节点突变交替的演进节律。[[Argument_Liu_Liu_2026_EDR\|(刘尧和刘宝存, 2026)]] |
+> | [[Punctuated Equilibrium Theory]] | 理论 | 传统历史制度主义以间断—均衡刻画长期稳定与关键节点突变交替的演进节律。[[Argument_Liu_Liu_2026_EDR\|(刘尧和刘宝存, 2026)]] |
 > | [[Theory of Gradual Institutional Change]] | 理论 | 弥补关键节点模式偏重外生突变的不足，共同构成长时段制度演进的整合分析框架。[[Argument_Liu_Liu_2026_EDR\|(刘尧和刘宝存, 2026)]] |
 
 ---

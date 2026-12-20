@@ -10,7 +10,7 @@ aliases:
 summary: "指科研人员尤其是基础研究人才在探索自然科学本质、发现新规律与创立新原理过程中，实现从0到1根本性与源头性突破的创新素养与产出潜能；该构念强调开拓新方向或颠覆既有范式，与聚焦已有技术路径局部改良或成果转化的渐进性创新相对立，受微观个体特征、中观组织设计与宏观政策环境等多层生态系统要素协同塑造。"
 type: concept
 domain: "science-policy"
-related_count: 41
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -38,6 +38,9 @@ related_concepts:
   - "[[Non-Utilitarian Orientation]]"
   - "[[Negative Entropy]]"
   - "[[Emergence]]"
+  - "[[Organized Scientific Research]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
+  - "[[Knowledge Production]]"
   - "[[Professional Interest]]"
   - "[[Epistemology]]"
   - "[[Adaptive Expertise]]"
@@ -67,6 +70,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Mo_2026_BNSFC]]"
   - "[[Argument_Wu_Li_2026_EDR]]"
+  - "[[Argument_Huang_Pan_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-11-04
@@ -156,6 +160,12 @@ updated: 2026-12-20
 > [!claim] [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]]
 > **功利评价挤出与非功利阈值守护** 务凯与李永鑫基于[[Binary-Gated Growth Dynamics|二值门控成长动力学]]指出，[[Engineering-Oriented Cultivation Paradigm|工程化培养范式]]借由标准化刷题与高利害节点筛选固化既有解题路径、剥夺心理闲暇并挤压内在动机与身心健康，使学生深陷既有知识轨道而难以产生从 0 到 1 的颠覆性创新；唯有通过[[Non-Utilitarian Orientation|非功利导向]]保留系统冗余、制度性容错与多元[[Negative Entropy|负熵]]输入，才能长期守护原始创新[[Emergence|涌现]]的底层条件。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
 
+> [!concept-proposition] 命题四｜[[Organized Scientific Research|高校有组织科研]]载体中的规则错配与三重压力会将原始创新置换为渐进式“总结式突破”
+> **制度博弈下的原创目标偏移** 剖析高校科研载体在嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]过程中，战略攻坚使命与传统个体评价规则失配如何导致原创探索让位于稳妥增量。
+>
+> > [!claim] [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]
+> > **策略性[[Knowledge Production|知识生产]]与原创突破流失** 依托大任务与大平台生态开展[[Organized Scientific Research|有组织科研]]并嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]，本可同步催生原始创新与拔尖人才；然而，当功能、政治与社会三重压力叠加而组织、人事与“五唯”个体评价规则尚未同步转型时，一线研究者普遍采取指标化参与、“悬浮”式适应与防守型应对，将高风险原始探索置换为既有知识体系内“性能仍是老的、只是外观翻新”的渐进式“总结式突破”，造成原创突破价值持续流失。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 108–109, 113–115)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -164,14 +174,16 @@ updated: 2026-12-20
 > | **个体特征驱动命题** | 好奇心、探索[[Professional Interest\|志趣]]与长期目标导向是支撑从 0 到 1 源头创新的核心内驱力 | 基础研究职业早期青年科研人员的创新探索 | [[Argument_Mo_2026_BNSFC\|莫申江等 (2026)]] |
 > | **生态系统协同命题** | 稳定组织资源供给、资深专家方向点拨与长周期延续性资助构成制度保障 | 高风险、慢热型基础科学前沿与跨学科攻坚 | [[Argument_Mo_2026_BNSFC\|莫申江等 (2026)]] |
 > | **培养生态守护命题** | 工程化功利考核挤压好奇心与留白阻碍从 0 到 1 创新，须以非功利机制守护成长阈值 | 基础教育与高等教育拔尖创新人才培养衔接 | [[Argument_Wu_Li_2026_EDR\|务凯和李永鑫 (2026)]] |
+> | **有组织科研原创偏移命题** | 规则错配与三重压力诱发策略性应对，将高风险原始创新置换为渐进式“总结式突破” | 高校有组织科研载体嵌入国家战略科技力量体系 | [[Argument_Huang_Pan_2026_EDR\|黄亚婷和潘仁同 (2026)]] |
 
 ---
 
 > [!dev-timeline] 概念演变
 > - **1980 年代 — 国家科技体制改革发轫** 伴随国家自然科学基金设立与重大基础科学计划实施，原始性创新逐步上升为国家科技自立自强的战略命题。
 > - **2000 年代 — 基础研究评价从数量向源头质量转型** 科技界逐步反思以[[Web of Science|科学引文索引]]（Science Citation Index, SCI）发文数量为导向的评价倾向，确立重视从 0 到 1 重大突破的评价导向。
-> - **2026 — 青年基础研究人才生态系统研究** [[Argument_Mo_2026_BNSFC|莫申江等 (2026)]]基于[[Mixed Methods Research|混合方法研究]]，系统揭示了制约青年人才原始创新能力的六股结构性张力，确立了涵盖个体、组织与政策的三层生态影响因素体系。[[Argument_Mo_2026_BNSFC|(莫申江等, 2026)]]
-> - **2026 — 原始创新诉求向基础教育拔尖培养前端延伸** [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]]指出基础教育阶段对原始创新所要求的长期探索、开放试错与心理闲暇在功利化分数竞争中被持续边缘化，提出以二值门控成长动力学与非功利机制重构培养范式。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
+> - **2026 — 青年基础研究人才生态系统研究** [[Argument_Mo_2026_BNSFC|莫申江等 (2026)]]基于[[Mixed Methods Research|混合方法研究]]，系统揭示了制约青年人才原始创新能力的六股结构性张力，确立了涵盖个体、组织与政策的三层生态影响因素体系。
+> - **2026 — 原始创新诉求向基础教育拔尖培养前端延伸** [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]]指出基础教育阶段对原始创新所要求的长期探索、开放试错与心理闲暇在功利化分数竞争中被持续边缘化，提出以二值门控成长动力学与非功利机制重构培养范式。
+> - **2026 — 高校有组织科研嵌入中的原始创新偏移剖析** [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026, pp. 108–109, 113–115)]] 揭示高校有组织科研在嵌入国家战略科技力量体系时，规则错配与三重压力促使研究者转向策略性应付，致使高风险原始创新滑向渐进式“总结式突破”。
 
 ---
 
@@ -215,6 +227,7 @@ updated: 2026-12-20
 > | [[Continuous Research Funding]] | 概念 | 延续性资助为原始创新能力的持续发挥提供长周期、抗风险的制度保障。 |
 > | [[Non-Utilitarian Orientation]] | 概念 | 通过生态冗余、制度容错与负熵输入守护从 0 到 1 原始创新生成条件的运行机制。[[Argument_Wu_Li_2026_EDR\|(务凯和李永鑫, 2026)]] |
 > | [[Engineering-Oriented Cultivation Paradigm]] | 概念 | 以标准化刷题与短期考核压缩思维留白与容错空间，系统性阻滞原始创新能力的早期孕育。[[Argument_Wu_Li_2026_EDR\|(务凯和李永鑫, 2026)]] |
+> | [[Organized Scientific Research]] | 概念 | 大任务与大平台生态本可催生原始创新，但规则错配下易诱发策略性科研行为导致原创突破流失。 |
 > | [[Ecological Systems Theory]] | 理论 | 为解析微观个体特质、中观组织设计与宏观资助政策如何协同塑造原始创新能力提供系统[[Analytic Framework\|分析框架]]。 |
 > | [[Challenge-Hindrance Stressor Framework]] | 理论 | 解释科研竞争压力如何作为挑战性压力源促进原始创新，而行政干扰如何作为阻碍性压力源抑制创新。 |
 > | [[Binary-Gated Growth Dynamics]] | 理论 | 刻画好奇心、健康、生态与机遇等条件跌破阈值如何阻断从高分走向原始创新的动力学框架。[[Argument_Wu_Li_2026_EDR\|(务凯和李永鑫, 2026)]] |
@@ -226,3 +239,4 @@ updated: 2026-12-20
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Mo_2026_BNSFC|莫申江等 (2026)]] — 结合[[In-depth Interview|深度访谈]]与 4,569 份全国青年科技人才调查，揭示基础研究青年人才面临的六大结构性张力，并从个体、组织与政策三维生态系统实证确立原始创新能力的关键影响因素与协同治理路径。
 > - [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]] — 从基础教育与高等教育拔尖培养衔接视角剖析功利化分数竞争如何挤压从 0 到 1 原始创新所需的长期探索、容错空间与心理闲暇，并提出基于二值门控成长动力学与非功利导向的育人范式重构路径。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 揭示高校有组织科研嵌入国家战略体系时，规则错配与三重压力催生策略性科研行为，将原始创新置换为渐进式“总结式突破”（pp. 108–109, 113–115）。

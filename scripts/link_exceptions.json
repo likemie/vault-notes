@@ -4068,5 +4068,15 @@
       "sentence": "**高校的场域属性（建构逻辑）**",
       "target": "wiki/concepts/sociology-of-education/Champ.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md": [
+    {
+      "sentence": "佛罗伦萨虽孕育了达·芬奇（Leonardo da Vinci）与米开朗琪罗（Michelangelo Buonarroti）等艺术巨匠，但政府忽视大学建设，导致其管辖的比萨大学始终处于二流地位。",
+      "target": "wiki/facts/eu/Leonardo da Vinci Programme.md"
+    },
+    {
+      "sentence": "280）：尼古拉·哥白尼（Nicolaus Copernicus）先后求学博洛尼亚与帕多瓦并在费拉拉获法学博士学位；德西德里乌斯·伊拉斯谟（Desiderius Erasmus）于都灵大学获神学学位并访学多所意校。",
+      "target": "wiki/facts/eu/Erasmus Programme.md"
+    }
   ]
 }

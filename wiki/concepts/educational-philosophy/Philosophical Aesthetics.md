@@ -7,9 +7,9 @@ aliases:
 summary: "以感性认识、美与艺术的本体论、认识论及实践功能为研究对象的独立哲学分支，18世纪中期由鲍姆加登在德国首次命名并开创体系。"
 type: concept
 domain: "educational-philosophy"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 104
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - field/philosophy
@@ -40,11 +40,13 @@ related_concepts:
   - "[[Aesthetics of Ugliness]]"
   - "[[Ersatz Religion]]"
   - "[[Principle of Sufficient Reason]]"
+  - "[[Platonic Ideas]]"
   - "[[Aestheticism]]"
   - "[[Aestheticization of Philosophy]]"
   - "[[Student Attitude]]"
   - "[[Apollonian and Dionysian]]"
   - "[[Positivism]]"
+  - "[[Perspectivism]]"
   - "[[Natural Beauty]]"
   - "[[Animal Symbolicum]]"
   - "[[Alienation]]"
@@ -60,8 +62,8 @@ related_concepts:
   - "[[The Nonidentical]]"
   - "[[Instrumental Rationality]]"
   - "[[Voluntarism]]"
-  - "[[Perspectivism]]"
   - "[[The Sublime]]"
+  - "[[Thing-in-Itself]]"
   - "[[Phronesis]]"
   - "[[Play Drive]]"
   - "[[Principium Individuationis]]"
@@ -103,6 +105,7 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
   - "[[Phenomenology]]"
@@ -119,11 +122,13 @@ related_theories:
 related_facts:
   - "[[System of Transcendental Idealism]]"
   - "[[Philosophy of Art]]"
+  - "[[The World as Will and Representation]]"
   - "[[Aesthetic Theory]]"
+  - "[[Critique of Judgment]]"
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -211,18 +216,18 @@ updated: 2026-12-19
 ---
 
 > [!concept-proposition] 命题五｜[[Arthur Schopenhauer|叔本华]]以盲目意志形而上学与个人主义转向开启了对德国唯心主义哲学美学传统的怀疑论拆解
-> **唯心主义传统的三重背离** 尽管《作为意志和表象的世界》首版问世早于[[Hegel's Aesthetics|黑格尔美学]]讲演，叔本华已在哲学美学中从共同体、认识论与实践维度全面逆转德国唯心主义传统。
+> **唯心主义传统的三重背离** 尽管《[[The World as Will and Representation|作为意志和表象的世界]]》首版问世早于[[Hegel's Aesthetics|黑格尔美学]]讲演，叔本华已在哲学美学中从共同体、认识论与实践维度全面逆转德国唯心主义传统。
 
 > [!claim] Hammermeister, K.
-> **从共同体参与转向避世[[Ersatz Religion|替代性宗教]]** 叔本华将审美体验从康德与黑格尔的共同体视野剥离为孤立个体的私人慰藉，一方面宣称独立于[[Principle of Sufficient Reason|充足理由律]]之外的艺术静观能直达柏拉图理念并赋予音乐直接客体化意志的最高位阶，另一方面又以意志工具论贬低理性与知性，从而在反理性形而上学与认知主义美学之间陷入认知官能空白的僵局；其个人主义转向将主观体验置于艺术作品之上，使审美沦为逃离现实的[[Aestheticism|唯美主义]]避难所与替代性宗教，在学术哲学界长期孤悬一隅，对现代艺术创作却影响至深。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–113, 118–127)]]
+> **从共同体参与转向避世[[Ersatz Religion|替代性宗教]]** 叔本华将审美体验从康德与黑格尔的共同体视野剥离为孤立个体的私人慰藉，一方面宣称独立于[[Principle of Sufficient Reason|充足理由律]]之外的艺术静观能直达[[Platonic Ideas|柏拉图理念]]并赋予音乐直接客体化意志的最高位阶，另一方面又以意志工具论贬低理性与知性，从而在反理性形而上学与认知主义美学之间陷入认知官能空白的僵局；其个人主义转向将主观体验置于艺术作品之上，使审美沦为逃离现实的[[Aestheticism|唯美主义]]避难所与替代性宗教，在学术哲学界长期孤悬一隅，对现代艺术创作却影响至深。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–113, 118–127)]]
 
 ---
 
-> [!concept-proposition] 命题六｜克尔凯郭尔与[[Friedrich Nietzsche|尼采]]在反抗德国唯心论美学中回溯感性知觉或生理学，分别导致审美降格或全面[[Aestheticization of Philosophy|哲学审美化]]
-> **存在主义与生命哲学的双向拆解** 克尔凯郭尔与尼采均试图越过德国唯心论体系，将美学重新建立在感性知觉（*aisthesis*）或身体生理学之上，却分别走向把审美降格为初级生存阶段与把美学扩张为取代形而上学的第一哲学。
+> [!concept-proposition] 命题六｜克尔凯郭尔与[[Friedrich Nietzsche|尼采]]在反抗德国唯心主义美学中回溯感官知觉或生理学，分别导致审美降格或全面[[Aestheticization of Philosophy|哲学审美化]]
+> **生存论与生命哲学的双向拆解** 克尔凯郭尔与尼采均试图越过德国唯心主义体系，将美学重新安立于感官知觉（*aisthesis*）或身体生理学之上，却分别走向把审美降格为须由伦理扬弃的初级生存阶段，以及把美学扩张为取代形而上学的第一哲学。
 
 > [!claim] Hammermeister, K.
-> **回溯前唯心论的理论代价与“恐怖美学”** [[Søren Kierkegaard|索伦·克尔凯郭尔]]（Søren Kierkegaard）将审美拆分为超历史古典艺术与受瞬间心境支配的感官生活[[Student Attitude|态度]]，虽揭示了自我创造摧毁悲剧共同体根基的困境，却因将感性窄化为情欲而丧失感性认知功能，在论证深度上不及[[Friedrich Schiller|席勒]]。[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）历经《悲剧的诞生》[[Apollonian and Dionysian|日神与酒神]]美学及[[Positivism|实证主义]]插曲后，在 1880 年代借古希腊广义制作（*techne*）概念把美学还原为应用生理学并推向全部哲学根基，却因排斥[[Natural Beauty|自然美]]与理性尺度而滑向拒绝承认他者视角的“恐怖美学”，直接激起新康德主义与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）的双重反弹。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 128–150)]]
+> **回溯前唯心主义的理论代价与“恐怖美学”** [[Søren Kierkegaard|索伦·克尔凯郭尔]]（Søren Kierkegaard）将审美拆分为超历史古典艺术与受瞬间心境（*Gestimmtheit*）支配的感官生活[[Student Attitude|态度]]，虽揭示了自我创造摧毁悲剧共同体根基的困境，却因将感性窄化为情欲而丢失了莱布尼茨—沃尔夫传统固有的[[Sensual Cognition|感性认知]]要素，亦未阐明艺术与伦理的和解之道，在论证精密程度上远逊于[[Friedrich Schiller|席勒]]。[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）历经《悲剧的诞生》[[Apollonian and Dionysian|阿波罗与狄奥尼索斯]]美学及[[Positivism|实证主义]]插曲后，在 1880 年代借古希腊广义技艺（*techne*）概念将美学还原为应用生理学，并以[[Perspectivism|视角主义]]与趣味流转推向取代形而上学的哲学“王者之道”（*via regia*），却因废除理性尺度并排斥[[Natural Beauty|自然美]]而滑向拒绝承认他者视角的“恐怖美学”，在 20 世纪激起新康德主义与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）的双重反击。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 128–150)]]
 
 ---
 
@@ -258,7 +263,7 @@ updated: 2026-12-19
 > | **审美认识论至上与浪漫派转向** | 艺术由哲学体系顶点回落至理念映象，建立起认识论主导、实践性退场的浪漫派美学范式 | 后康德唯心论、早期浪漫派与现代存在论美学源流 | [[Friedrich Wilhelm Joseph Schelling\|Schelling, F. W. J.]]; [[Friedrich Schlegel\|Schlegel, F.]]; Hammermeister, K. |
 > | **客观唯心论与艺术历史化** | 艺术受限于感性显现而低于哲学概念，同时在起源与功能上全面历史化 | 德国古典唯心论终结、艺术史确立与艺术终结论 | Hegel, G. W. F.; Hammermeister, K. |
 > | **[[Voluntarism\|唯意志论]]逆转与唯美主义转向** | 艺术脱离共同体、理性与现实实践，转为个体摆脱欲望痛苦的暂时安慰 | 德国唯心论拆解、[[Schopenhauer's Aesthetics\|叔本华美学]]与现代唯美主义 | [[Arthur Schopenhauer\|Schopenhauer, A.]]; Hammermeister, K. |
-> | **反唯心论回溯与哲学审美化** | 克尔凯郭尔以存在论贬抑审美并丧失感性认知，尼采以应用生理学与[[Perspectivism\|视角主义]]扩张美学至全哲学并滑向“恐怖美学” | 存在主义美学批判、尼采哲学审美化与 20 世纪双向反弹 | Kierkegaard, S.; Nietzsche, F.; Hammermeister, K. |
+> | **反唯心主义回溯与哲学审美化** | 克尔凯郭尔以生存论贬抑审美并丢失感性认知，尼采以应用生理学、[[Perspectivism\|视角主义]]与趣味扩张美学至全哲学并滑向“恐怖美学” | 存在主义美学批判、尼采哲学审美化与 20 世纪双向反击 | Kierkegaard, S.; Nietzsche, F.; Hammermeister, K. |
 > | **20 世纪古典范式重演** | 卡西尔重铸康德符号自律美学，卢卡奇与马尔库塞以社会历史与冲动理论重启席勒式美育解放议题 | 新康德主义美学、新马克思主义美学与[[Critical Theory\|批判理论]]过渡 | [[Ernst Cassirer\|Cassirer, E.]]; [[Georg Lukács\|Lukács, G.]]; [[Herbert Marcuse\|Marcuse, H.]]; Hammermeister, K. |
 > | **存在论守护与诠释学消融** | 海德格尔以真理事件逆转物性本体论，伽达默尔以游戏、视域融合与秩序模仿将美学并入哲学诠释学 | 20 世纪现象学艺术哲学与哲学诠释学美学 | [[Martin Heidegger\|Heidegger, M.]]; [[Hans-Georg Gadamer\|Gadamer, H.-G.]]; Hammermeister, K. |
 > | **非同一性真理与超验转向** | 阿多诺以内外双重视角捍卫艺术作为非同一性真理器官，当代美学在日常生活审美化与自律虚无中亟需重联形而上学维度 | 批判理论美学、现代主义艺术辩护与当代美学困境反思 | [[Theodor Adorno\|Adorno, T. W.]]; Hammermeister, K. |
@@ -269,12 +274,12 @@ updated: 2026-12-19
 > - **1735 — 学科命名** 鲍姆加登在《关于诗的若干哲学沉思》中首次提出“美学（aesthetics）”作为独立哲学学科的名称，意指感性知觉理论。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 4)]]
 > - **1750–1758 — 体系创立** 鲍姆加登出版《美学》，将其界定为感性认识科学和自由艺术理论；其学生[[Georg Friedrich Meier|迈尔]]于 1748 年率先以德文出版讲义使之广为传播。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 6–7)]]
 > - **1755–1761 — 情感与心理转向** 门德尔松发表《论情感的书信》与《狂想曲》，将美学从认识论转向主体愉悦、[[The Sublime|崇高]]与审美教育。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14–19)]]
-> - **1781–1790 — 语义定型与独立学科确立** [[Immanuel Kant|康德]]在《纯粹理性批判》（1781）“先验感性论”中沿用感性经验先验条件之旧义，而在 1790 年《判断力批判》中正式将其转为关于鉴赏、美与艺术的哲学（同时区分哲学的“批判”即可能性条件探究与[[Johann Gottfried von Herder|约翰·戈特弗里德·赫尔德]]（Johann Gottfried Herder）、[[Gotthold Ephraim Lessing|莱辛]]的艺术批评），借由论证美独立于理论与道德两方面的概念知识，首次将哲学美学确立为一门独立学科，开启以形式主义、主观化及脱离认知与道德为特征的首个强美学范式；奥多·马夸德（Odo Marquard）将 18 世纪哲学美学的兴起解释为科学理性无法把握现实总体（物自体不可知）与[[Phronesis|实践理性]]脱离善的具体存在之双重挫折下的居间调停。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 23–24, 39–41, 219 n.2)]]
+> - **1781–1790 — 语义定型与独立学科确立** [[Immanuel Kant|康德]]在《纯粹理性批判》（1781）“先验感性论”中沿用感性经验先验条件之旧义，而在 1790 年《[[Critique of Judgment|判断力批判]]》中正式将其转为关于鉴赏、美与艺术的哲学（同时区分哲学的“批判”即可能性条件探究与[[Johann Gottfried von Herder|约翰·戈特弗里德·赫尔德]]（Johann Gottfried Herder）、[[Gotthold Ephraim Lessing|莱辛]]的艺术批评），借由论证美独立于理论与道德两方面的概念知识，首次将哲学美学确立为一门独立学科，开启以形式主义、主观化及脱离认知与道德为特征的首个强美学范式；奥多·马夸德（Odo Marquard）将 18 世纪哲学美学的兴起解释为科学理性无法把握现实总体（[[Thing-in-Itself|物自体]]不可知）与[[Phronesis|实践理性]]脱离善的具体存在之双重挫折下的居间调停。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 23–24, 39–41, 219 n.2)]]
 > - **1795 — 历史化与人类学转向** [[Friedrich Schiller|席勒]]在《[[Aesthetic Education|审美教育]]书简》中批判康德美学的主观与非历史局限，引入历史维度、[[Schiller's Theory of Drives|冲动学说]]与[[Play Drive|游戏冲动]]，将美学重塑为应对现代性分裂与通向道德共同体的中介桥梁，开启从先验唯心论向[[Georg Wilhelm Friedrich Hegel|黑格尔]]客观唯心论的过渡。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 42–44, 51–54)]]
 > - **1800–1807 — 浪漫派美学与认识论中心主义** 谢林在《先验唯心论体系》（1800）中以[[Aesthetic Intuition|审美直观]]确立艺术高于概念哲学的地位，随后在《艺术哲学》（1802–1805）转向[[Neoplatonic Aesthetics|新柏拉图主义]]，将艺术品界定为永恒理念的感官映象并交由哲学阐释；浪漫派将艺术认识论功能绝对化的范式深远启发了海德格尔与阿多诺，并引发黑格尔对哲学地位的反转。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–66, 74–86)]]
 > - **1817–1835 — 绝对精神体系与历史化转向** [[Georg Wilhelm Friedrich Hegel|黑格尔]]在《哲学科学百科全书》与《美学讲演录》中将美界定为理念的感性显现，把艺术安置在[[Absolute Spirit|绝对精神]]的初级环节，反转浪漫派“艺术高于哲学”的秩序，并以历史三阶段与媒介谱系启发了现代艺术史学科。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 87–95, 97–103)]]
 > - **1818 — 唯意志论逆转与唯美主义先声** [[Arthur Schopenhauer|阿图尔·叔本华]]（Arthur Schopenhauer）在《作为意志和表象的世界》中以非理性盲目意志取代理性本原，将艺术静观界定为短暂摆脱[[Principium Individuationis|个体化原理]]痛苦与观照理念的慰藉通道，并把跳过理念直接显现意志的音乐推至艺术顶端，由此开启对德国唯心主义美学的怀疑论拆解与避世转向。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–127)]]
-> - **1843–1889 — 反唯心论的存在论降格与哲学审美化** 克尔凯郭尔在《非此即彼》等著述中越过唯心论回到 *aisthesis*，将审美生活定位于须由伦理扬弃的初级阶段；[[Friedrich Nietzsche|尼采]]则从《悲剧的诞生》与实证主义批判走向 1880 年代的应用生理学与全面哲学审美化，将美学推上取代形而上学的第一哲学位置。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 128–150)]]
+> - **1843–1889 — 反唯心主义的生存论降格与哲学审美化** 克尔凯郭尔在《非此即彼》等著述中越过唯心主义回到感官知觉（*aisthesis*），将审美生活定位于须由伦理扬弃的初级生存阶段；[[Friedrich Nietzsche|尼采]]则从《悲剧的诞生》与实证主义批判走向 1880 年代的应用生理学与全面哲学审美化，将美学推上取代形而上学的第一哲学位置。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 128–150)]]
 > - **1920s–1944 — 新康德主义符号美学复兴** [[Ernst Cassirer|卡西尔]]以[[Animal Symbolicum|符号动物]]重铸康德艺术自律原则，在《人论》（1944）及文化科学研究院演讲中提出艺术对现实的集中强化与形式净化，但面临非历史性与纯形式真理连接困境。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–158)]]
 > - **1930s–1963 — 马克思主义现实主义美学体系化** [[Georg Lukács|卢卡奇]]在《审美的特性》（1963）等著述中以[[Typicality|典型性]]、党性与理性[[Catharsis|卡塔西斯]]重构[[Mimesis|摹仿]]论，试图通过艺术克服现代[[Alienation|异化]]，却因外部理论认知特权引发艺术自主性悖论。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160–169)]]
 > - **1966–1978 — 批判理论与伟大艺术否定性回调** [[Herbert Marcuse|马尔库塞]]从《论解放》（1969）的反艺术去升华转向《反革命与造反》（1972）与《审美之维》（1978），在[[Repressive Tolerance|压抑性容忍]]体制下重申自律伟大艺术改造意识与冲动、抗衡死亡本能的永恒否定力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 169–172)]]
@@ -288,7 +293,7 @@ updated: 2026-12-19
 > [!debates|notitle] 哲学美学的核心争议
 >
 > > [!axis] 感性认识的自律独立性 vs 理性主义形而上学附庸
-> > 争论美学究竟是享有独立认知法则与真理标准的自主学科，还是辅助逻辑理性认识的下级认识论工具。
+> > 争论美学究竟是享有独立认知法则与真理标准的自主学科，还是辅助逻辑理性认识的低级认识论工具。
 > >
 > > - **理性从属论（莱布尼茨、沃尔夫学派）** 将感性知觉界定为混乱模糊的低阶认知，美学充其量作为通往清晰理性概念的过渡桥梁。
 > > - **感性自律论（鲍姆加登、康德、席勒）** 论证感性拥有不可被抽象逻辑穷尽的自身完美性，美学是守护人类经验完整性的独立学科。
@@ -327,7 +332,7 @@ updated: 2026-12-19
 > | [[The Nonidentical]] | 概念 | 阿多诺美学中艺术通过自律形式守护的非同一性真理维度。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 194–196)]] |
 > | [[Aura]] | 概念 | 本雅明提出并由阿多诺在现代主义艺术经验中重构的光晕概念。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 197–200)]] |
 > | [[Natural Beauty]] | 概念 | 阿多诺在黑格尔之后重新确立其对抗技术理性的非同一性痕迹地位。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, p. 206)]] |
-> | [[Kierkegaard's Aesthetics]] | 理论 | 克尔凯郭尔存在境界层级与审美批判理论。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 128–135)]] |
+> | [[Kierkegaard's Aesthetics]] | 理论 | 克尔凯郭尔生存三境界层级与审美批判理论。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 128–135)]] |
 > | [[Nietzsche's Aesthetics]] | 理论 | 尼采跨越悲剧美学、实证批判与哲学审美化的三阶段美学纲领。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 136–150)]] |
 > | [[Cassirer's Aesthetics]] | 理论 | 新康德主义符号美学分支，以形式集中强化与情感转化捍卫艺术自律。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 154–158)]] |
 > | [[Lukács's Aesthetics]] | 理论 | 马克思主义现实主义美学分支，围绕艺术摹仿、典型性与克服异化展开。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 163–169)]] |
@@ -340,7 +345,7 @@ updated: 2026-12-19
 > | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 在《体系》中将艺术推为哲学最高工具，后于《艺术哲学》转向新柏拉图主义，将艺术品界定为理念的感官映象。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 62, 74–82)]] |
 > | [[Georg Wilhelm Friedrich Hegel]] | 人物 | 在绝对精神体系中历史化哲学美学并反转浪漫派艺术观的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 87–92)]] |
 > | [[Arthur Schopenhauer]] | 人物 | 以盲目意志形而上学拆解德国唯心论美学传统并开启避世唯美主义的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 111–113, 126–127)]] |
-> | [[Søren Kierkegaard]] | 人物 | 将审美降格为初级存在阶段并在感性论回溯中丧失认知功能的思想家。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 128–135)]] |
+> | [[Søren Kierkegaard]] | 人物 | 将审美降格为初级生存阶段并在感官知觉回溯中丢失认知要素的思想家。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 128–135)]] |
 > | [[Friedrich Nietzsche]] | 人物 | 将美学转化为应用生理学并推上第一哲学地位的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 136–150)]] |
 > | [[Ernst Cassirer]] | 人物 | 以符号动物人类学复兴康德自律美学的新康德主义哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 153–158)]] |
 > | [[Georg Lukács]] | 人物 | 构建以典型性、党性与理性卡塔西斯为核心的马克思主义现实主义美学体系。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 160–169)]] |
@@ -350,4 +355,4 @@ updated: 2026-12-19
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 系统梳理从鲍姆加登、康德、黑格尔到海德格尔与[[Argument_Hammermeister_2002_Cambridge_Ch10|阿多诺]]的德国美学演进（pp. 1–216）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 系统梳理从[[Argument_Hammermeister_2002_Cambridge_Ch01|鲍姆加登]]、康德、黑格尔、[[Argument_Hammermeister_2002_Cambridge_Ch07|克尔凯郭尔与尼采]]到海德格尔与[[Argument_Hammermeister_2002_Cambridge_Ch10|阿多诺]]的德国美学演进（pp. 1–216）。
