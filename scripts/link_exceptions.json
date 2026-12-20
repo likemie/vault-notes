@@ -4011,6 +4011,10 @@
     {
       "sentence": "赋予, 交叉学科, 育人",
       "target": "wiki/concepts/comparative-education/Comparative Education as a Cross-Sectional Area.md"
+    },
+    {
+      "sentence": "在综合指数层面，省际分化以科技指数最突出、教育次之、人才相对较低；四大板块在注意力重心与内部一致性上差异鲜明，而均衡度排名前后省份打破了经济实力直接决定均衡程度的线性预期。",
+      "target": "wiki/methods/quantitative/Internal Consistency.md"
     }
   ]
 }

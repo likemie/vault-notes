@@ -105,12 +105,12 @@ updated: 2026-12-20
 > - **形成路径** 通过对[[United States Congress|美国国会]]听证会记录、总统国情咨文与主流媒体报道长达半个世纪的大规模纵向时间序列[[Content Analysis|内容分析]]，归纳出政策议题从边缘压抑到爆发性扩散的非线性动力学模型。
 
 > [!dev-timeline] 理论版本与贡献
-> - **1993 年 — 原初奠基** 鲍姆加特纳与琼斯系统确立政策垄断、[[Policy Image|政策形象]]与制度场所三大核心构件，解释美国国内政策子系统的稳态与破裂。
+> - **1993 年 — 原初提出** 鲍姆加特纳与琼斯系统确立政策垄断、[[Policy Image|政策形象]]与制度场所三大核心构件，解释美国国内政策子系统的稳态与破裂。
 > - **2005 年 — 跨国比较议程项目（[[Industry Affiliate Program|CAP]]）扩展** 琼斯与鲍姆加特纳等人将研究推向比较议程项目（Comparative Agendas Project, CAP），在西欧多国检验间断均衡的普遍性，证实信息处理摩擦是导致所有民主体制预算与立法呈现厚尾分布（Kurtosis）与间断跳跃的根本成因。
 > - **2005 年 — 比较政治经济学的二元批判（[[Argument_Streeck_Thelen_2005_OUP|Streeck & Thelen, 2005]]）** [[Wolfgang Streeck|施特雷克]]与希伦系统审视了间断均衡模型将制度演进二元划分为静态适应与外生突变的偏误，提出过程维度（渐进与突变）与结果维度（连续与非连续）交叉的变迁矩阵，论证渐进内生演化同样能够带来根本性的系统转型，突破了间断均衡论对制度稳态的机械设定。
 > - **2011 年 — [[Epistemology|认识论]]审视与微观机制桥接** [[Jeroen van der Heijden|范德海登]]（[[Argument_VanDerHeijden_2011_Politics|Van der Heijden, 2011]]）系统反思间断均衡论缺乏客观变迁幅度与时间尺度标尺的局限，论证宏观外生危机要落地为持久制度现实必须依赖微观新行动者与新规制工具的层叠，确立分层作为弥合突变论与渐进论鸿沟的关键桥梁。[[Argument_VanDerHeijden_2011_Politics|(Van der Heijden, 2011, pp. 10, 16)]]
 > - **2013 年 — 教育政策生命周期应用** 洛兰·M·麦克唐奈（Lorraine M. McDonnell）与 M·斯蒂芬·韦瑟福德（M. Stephen Weatherford）将理论引入全美[[Common Core State Standards|共同核心州立标准]]（Common Core State Standards, CCSS）运动研究，阐明[[Policy Entrepreneur|政策企业家]]如何在政策生命周期中将实证差距指标与两党规范价值相结合，摧毁各州分散割裂的百年政策垄断。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 3–5, 8–10)]]
-> - **2018 年至今 — 科技与产业创新[[Paradigm|范式]]拓展** 间断均衡逻辑被广泛引入科技创新政策研究，解释二战后主流“[[Market Failure|市场失灵]]修补/研发税收减免”政策垄断如何在气候危机与地缘竞争冲击下被打破，进而间断式跃升为[[Mission-Oriented Innovation Policy|使命导向创新政策]]（Frame 3 范式）。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 803–805)]]
+> - **2018 年至今 — 科技与产业创新[[Paradigm|范式]]拓展** 间断均衡逻辑被广泛引入科技创新政策研究，解释二战后主流“[[Market Failure|市场失灵]]修补/研发税收减免”政策垄断如何在气候危机与地缘竞争冲击下被打破，进而间断式转向[[Mission-Oriented Innovation Policy|使命导向创新政策]]（Frame 3 范式）。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 803–805)]]
 
 ---
 
@@ -133,7 +133,7 @@ updated: 2026-12-20
 > 美国长期以来各州自主制定课程标准的格局：1990 年代联邦自上而下推行国家标准的尝试遭遇惨败，保守派指责其侵蚀州权，自由派指责其加剧考试不公，促使分散割裂的各州标准垄断进一步固化。
 
 > [!theory-proposition] 命题二｜政策形象的负面重构能够击穿制度防线并唤醒宏观政治注意力
-> 瓦解政策垄断的前提并非单纯等待客观危机的降临，而是[[Policy Entrepreneur|政策企业家]]策略性地重新界定议题形象。企业家通过动员具有震撼力的实证指标与宏观核心价值叙事，将原本象征正面价值的现状重构为引发公众恐慌的治理灾难。当政策形象发生根本翻转时，长期对该领域保持冷漠的高层政治领袖（如州长、总统、跨党派领袖）将分配宏观注意力，从而瓦解垄断子系统的封闭防御。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 4–5, 9–11)]]
+> 瓦解政策垄断依赖[[Policy Entrepreneur|政策企业家]]策略性地重新界定议题形象，单纯等待客观危机降临难以奏效。企业家通过动员具有震撼力的实证指标与宏观核心价值叙事，将原本象征正面价值的现状重构为引发公众恐慌的治理灾难。当政策形象发生根本翻转时，长期对该领域保持冷漠的高层政治领袖（如州长、总统、跨党派领袖）将分配宏观注意力，从而瓦解垄断子系统的封闭防御。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 4–5, 9–11)]]
 
 > [!example|notitle]
 > 在 [[Common Core State Standards|CCSS]] 议程设置中，政策企业家动员[[National Center for Education Statistics|美国国家教育统计中心]]（National Center for Education Statistics, NCES, 2007）实证映射研究，揭露各州为应付统考考核竞相调低及格切分点（Race to the bottom）的丑闻，并援引 [[TIMSS]] 跨国数据批判美国课程“宽一英里、深一英寸”，成功将“各州地方自主”的正向形象摧毁并重塑为“削弱全美[[Knowledge-Based Economy|知识经济]]国际[[Competitiveness|竞争力]]与拉大社会阶层不平等”的危机叙事。
@@ -142,13 +142,13 @@ updated: 2026-12-20
 > 当既有决策场所由保守势力把持且充斥否决点时，政策企业家会主动开展场所转换（Venue Shopping），在传统管辖边界之外开辟具有替代性裁决权的新制度通道。新场所往往带来不同的参与规则、利益相关者构成与选民压力，从而绕过垄断联盟的阻挠，在极短时间内推动系统性政策突变。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 5–6, 8–9, 16–18)]]
 
 > [!example|notitle]
-> 面对联邦国会立法场所的政治死局，CCSS 倡导者将行动阵地战略性地转移至[[National Governors Association|全国州长协会]]（National Governors Association, NGA）与[[Council of Chief State School Officers|州首席教育官理事会]]（Council of Chief State School Officers, CCSSO）构成的横向州际自愿联盟这一全新场所；随后更借助联邦教育部[[Race to the Top|力争上游计划]]（Race to the Top, RTTT）43.5 亿美元竞争性资助杠杆，迫使各州教育委员会在数月内打破分散垄断，促成 45 个州的历史性跨越。
+> 面对联邦国会立法场所的政治死局，CCSS 倡导者将行动阵地战略性地转移至[[National Governors Association|全国州长协会]]（National Governors Association, NGA）与[[Council of Chief State School Officers|州首席教育官理事会]]（Council of Chief State School Officers, CCSSO）构成的横向州际自愿联盟这一全新场所；随后更借助联邦教育部[[Race to the Top|力争上游计划]]（Race to the Top, RTTT）43.5 亿美元竞争性资助激励，迫使各州教育委员会在数月内打破分散垄断，促成 45 个州采纳统一标准。
 
 > [!theory-proposition] 命题四｜制度摩擦与有限注意力导致政策产出呈现厚尾与非线性跳跃
 > 政府系统的信息处理能力高度受制于认知与制度摩擦（Institutional Friction）。由于决策者无法对环境中所有的微小信号做出连续边际调整，政策压力在子系统中长期积累直至压垮制度门槛；一旦宏观注意力被外部危机或颠覆性叙事激活，政策系统将迅速从完全不反应（Under-reaction）切换为过度反应（Over-reaction），在实证分布上呈现出显著的尖峰厚尾特征（Leptokurtosis）与间断跳跃。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 3–5)]]；[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 803–805)]]
 
 > [!example|notitle]
-> 创新政策在长达四十年间深陷新古典“[[Market Failure|市场失灵]]/研发税收间接激励”的修补垄断；然而面对气候变化危机与清洁能源转型挑战，宏观注意力迅速转向，推动欧美在数年内出台《欧洲绿色协议》（European Green Deal）与《[[Inflation Reduction Act|通胀削减法案]]》（Inflation Reduction Act），实现向[[Mission-Oriented Innovation Policy|使命导向创新政策]]（Frame 3）的间断跃升。
+> 创新政策在长达四十年间深陷新古典“[[Market Failure|市场失灵]]/研发税收间接激励”的修补垄断；然而面对气候变化危机与清洁能源转型挑战，宏观注意力迅速转向，推动欧美在数年内出台《欧洲绿色协议》（European Green Deal）与《[[Inflation Reduction Act|通胀削减法案]]》（Inflation Reduction Act），转向[[Mission-Oriented Innovation Policy|使命导向创新政策]]（Frame 3）。
 
 ---
 
@@ -164,13 +164,13 @@ updated: 2026-12-20
 > |:---|:---|:---|:---|
 > | **命题一**<br>政策垄断维系机制 | **子系统封闭度与主导形象**<br>既有政策体制由哪些核心利益集团掌控？其制度防卫依赖何种法理与正向价值话语？ | 现行法律条文管辖权归属、行业协会与行政部门人事重叠度、官方宣传的核心价值符号。 | 若核心管辖权固定在单一委员会且[[Discourse\|话语]]高度正向，表明政策垄断处于均衡稳态。 |
 > | **命题二**<br>政策形象解构与重构 | **指标动员与危机话语塑造**<br>改革倡导者动员了何种量化实证指标？如何将技术问题上升为两党根本价值关切？ | 全国测评差距数据、国际比较报告、媒体社论、国会听证中的危机修辞。 | 观察负面实证指标是否成功激发原本中立政治领袖的高频表态与政治介入。 |
-> | **命题三**<br>场所转换与正反馈突变 | **制度场所寻租与外部杠杆动员**<br>政策企业家开辟了哪些非传统决策渠道？动员了何种外生资源（财政激励/行政特权）撬动决策？ | 跨部门联席机制设立、非营利组织协同备忘录、竞争性专项拨款细则。 | 观察决策是否绕过了传统否决点，并在时间跨度上出现断崖式加速。 |
-> | **命题四**<br>制度摩擦与厚尾突变 | **压力积累与注意力非线性跃迁**<br>政策系统长期压抑了哪些外部异常信号？宏观注意力被激活后触发了何种级联政策变动？ | 长期未立项提案积累量、媒体突发性爆炸报道指数、危机后重磅法案集中出台周期。 | 观察政策产出是否偏离正态分布，呈现长期滞后与短期巨幅集中的厚尾特征。 |
+> | **命题三**<br>场所转换与正反馈突变 | **制度场所转换与外部资源动员**<br>政策企业家开辟了哪些非传统决策渠道？动员了何种外生资源（财政激励/行政特权）推动决策？ | 跨部门联席机制设立、非营利组织协同备忘录、竞争性专项拨款细则。 | 观察决策是否绕过了传统否决点，并在时间跨度上出现断崖式加速。 |
+> | **命题四**<br>制度摩擦与厚尾突变 | **压力积累与注意力非线性突变**<br>政策系统长期压抑了哪些外部异常信号？宏观注意力被激活后触发了何种级联政策变动？ | 长期未立项提案积累量、媒体突发性爆炸报道指数、危机后重磅法案集中出台周期。 | 观察政策产出是否偏离正态分布，呈现长期滞后与短期巨幅集中的厚尾特征。 |
 
 ---
 
 > [!theory-boundary] 局限性与适用边界
-> - **适合分析** 宏观国家尺度或州/省尺度的立法重大转折、打破历史垄断的制度破局与跨阶段议程设置动力学。
+> - **适合分析** 宏观国家尺度或州/省尺度的立法重大转折、打破历史垄断的制度转型与跨阶段议程设置动力学。
 > - **成立条件** 需要决策系统具备多元制度场所的可选性，以及存在具备高度政治敏锐度的[[Policy Entrepreneur|政策企业家]]群体。
 > - **解释不足** 理论擅长解释宏观议程设置与政策采纳的“突变时刻”，但对政策通过后的微观学区与课堂日常实施（Implementation）解释力较弱；无法推演基层教师在面对激进标准时的实践阻力。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 7, 20)]]
 > - **不能直接推出** 打破政策垄断与实现[[Policy Mobility|快速政策]]采纳，绝不自动等于教育教学质量与学生实际学业产出的改善。
@@ -211,12 +211,12 @@ updated: 2026-12-20
 > | [[Historical Institutionalism]] | Theory | 政治制度主义同源[[Paradigm\|范式]]，既为间断均衡提供理论资源，又共同受到渐进制度变迁理论的检省与反思。 |
 > | [[Multiple Streams Framework]] | Theory | 另一经典政策过程理论，与间断均衡理论在[[Policy Window\|政策窗口]]、问题流与政治流动态上形成深度互补。 |
 > | [[Six-Stage Model of Policymaking]] | Theory | 提供政策生命周期的阶段分析标尺，间断均衡理论侧重解释议程设置与政策采纳阶段的突变动力学。 |
-> | [[Innovation Policy Paradigms]] | Theory | 创新政策从[[Market Failure\|市场失灵]]修补（Frame 1/2）向使命导向塑造（Frame 3）跃迁是间断均衡理论在科技政策中的生动展现。 |
+> | [[Innovation Policy Paradigms]] | Theory | 创新政策从[[Market Failure\|市场失灵]]修补（Frame 1/2）转向使命导向塑造（Frame 3）是间断均衡理论在科技政策中的生动展现。 |
 > | [[Policy Entrepreneur]] | Concept | 间断均衡理论中负责重构政策形象、捕捉注意力与开展[[Venue Shopping\|制度场所转换]]的核心行动主体。 |
 > | [[Theories of Policy Change]] | Concept | 间断均衡理论所属的宏观政策变迁理论家族。 |
 > | [[Institutional Layering]] | Concept | 历史制度主义解释渐进变迁的代表性机制，与间断均衡理论的外生突变模型形成互补并由行动者/工具[[Variable\|变量]]形成桥接。 |
 > | [[Mission-Oriented Innovation Policy]] | Concept | 依靠颠覆性议程重构与跨部门治理场所开辟突破传统研发税收垄断的新政策形态。 |
-> | [[Common Core State Standards]] | Fact (Policy) | 间断均衡理论在当代教育研究中最为经典的实证案例之一，展现各州标准垄断的破局过程。 |
-> | [[Race to the Top]] | Fact (Program) | 政策倡导者开展场所转换与动员外生财政杠杆、将采纳进程急剧压缩为间断突变的核心国家工程。 |
+> | [[Common Core State Standards]] | Fact (Policy) | 间断均衡理论在当代教育研究中的典型实证案例之一，展现打破各州分散标准垄断的过程。 |
+> | [[Race to the Top]] | Fact (Program) | 政策倡导者开展场所转换与动员外生财政激励、将采纳进程压缩为间断突变的核心国家工程。 |
 > | [[American Federation of Teachers]] | Fact (Organization) | 方案制定阶段行使把关权、影响政策垄断重塑的重要专业利益共同体。 |
 
