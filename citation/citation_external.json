@@ -25043,6 +25043,8 @@
     "Reeves et al. (2017)": "Reeves et al., 2017",
     "Reeves et al., 2017": "Reeves et al., 2017",
     "Reeves, 2019": "Reeves, 2019",
+    "Referring to Soifer's (2012)": "Referring to Soifer's, 2012",
+    "Referring to Soifer's, 2012": "Referring to Soifer's, 2012",
     "Regelski (2021)": "Regelski, 2021",
     "Regelski, 2021": "Regelski, 2021",
     "Register (2004)": "Register, 2004",
@@ -28469,6 +28471,8 @@
     "Soh & Subramanian, 2014": "Soh & Subramanian, 2014",
     "Sohn (2015)": "Sohn, 2015",
     "Sohn, 2015": "Sohn, 2015",
+    "Soifer (2012)": "Soifer, 2012",
+    "Soifer, 2012": "Soifer, 2012",
     "Soja (1996)": "Soja, 1996",
     "Soja, 1996": "Soja, 1996",
     "Sojourner (2014)": "Sojourner, 2014",
@@ -220788,6 +220792,21 @@
       "seen_in": [],
       "title": "Feasibility and Evaluation of Talk Boost KS2  A School-Based Programme for Oral Language Skills in Children with Low-Average Communication Skills in Key Stage 2"
     },
+    "Referring to Soifer's, 2012": {
+      "aliases": [
+        "Referring to Soifer's, 2012",
+        "Referring to Soifer's (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Referring to Soifer's, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/political-economy-geopolitics/Critical Junctures.md"
+      ],
+      "title": ""
+    },
     "Regelski, 2021": {
       "aliases": [
         "Regelski, 2021",
@@ -246173,6 +246192,21 @@
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
       "title": "Nonrobustness of the carryover effects of small classes in Project STAR"
+    },
+    "Soifer, 2012": {
+      "aliases": [
+        "Soifer, 2012",
+        "Soifer (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Soifer, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/political-economy-geopolitics/Critical Junctures.md"
+      ],
+      "title": ""
     },
     "Soja, 1996": {
       "aliases": [

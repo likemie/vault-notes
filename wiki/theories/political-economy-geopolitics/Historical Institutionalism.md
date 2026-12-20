@@ -198,3 +198,4 @@ updated: 2026-12-17
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 将历史制度主义渐进变迁机制（制度分层、[[Institutional Conversion|制度转换]]与[[Institutional Drift|制度漂移]]）应用于全球教育治理与国家大尺度测评（[[National Large-Scale Assessments|NLSA]]）扩散研究，解释全球测评问责[[Discourse|话语]]如何与不同国家行政传统发生折射。（pp. 250–252, 262–263）
 > - [[Argument_Murray_Moxon-Browne_2013_JCMS|Murray and Moxon-Browne (2013)]] — 结合历史制度主义比较战后欧洲主权危机与东南亚后殖民建国历程，阐释区域组织对不同历史路径的制度依赖与规范锁闭（pp. 524–527）。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 运用历史制度主义视角阐释新加坡五十年教育演进，揭示宏观集权考试分流制度对微观[[Pedagogical Hybridity|教学杂糅]]的支撑、规范与约束机制。（pp. 450–454, 460–464）
+> - [[Argument_Liu_Liu_2026_EDR|刘尧和刘宝存 (2026)]] — 融合间断均衡[[Critical Junctures|关键节点]]与渐进制度变迁机制，剖析 14 至 17 世纪意大利大学制度经历重构、分化与固化三阶段并引致[[World Higher Education Center|世界高等教育中心]]兴衰的内在逻辑。

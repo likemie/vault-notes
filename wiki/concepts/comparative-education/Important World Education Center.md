@@ -70,7 +70,7 @@ updated: 2026-12-20
 ---
 
 > [!contrast-table|notitle] 概念辨析
-> | 维度 | 世界重要教育中心 | 教育强国 | [[International Education Hubs\|国际教育枢纽]] |
+> | 维度 | 世界重要教育中心 | [[Leading Country in Education\|教育强国]] | [[International Education Hubs\|国际教育枢纽]] |
 > |------|--------|----------------|----------------|
 > | **判断逻辑** | 关系性概念，以全球教育网络中的中心性与国际影响力为准 | 评价性概念，以本国教育体系综合实力与现代化支撑能力为准 | 空间集聚概念，以跨境学生、人才与知识创新的区域汇聚为准 |
 > | **[[Unit of Analysis\|分析单元]]** | 以国家为基本单元，城市、大学与区域集群作为承载载体 | 主要以主权国家为统计与评估单元 | 国家或特定城市、示范区与跨境办学集群 |
@@ -133,10 +133,13 @@ updated: 2026-12-20
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
+> | [[Leading Country in Education]] | 概念 | 教育强国聚焦国内综合实力与现代化支撑功能，是世界重要教育中心的必要非充分条件与能力基础。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026, p. 35)]] |
+> | [[Network Centrality]] | 概念 | 度中心性、接近中心性与中介中心性三类网络中心性为世界重要教育中心的三维国际影响力提供中观测度框架。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026, p. 36)]] |
 > | [[International Education Hubs]] | 概念 | 城市或区域尺度的教育枢纽构成国家级世界重要教育中心的重要空间载体。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026)]] |
 > | [[Transnational Education]] | 概念 | 海外办学机构与跨境教育项目是衡量辐射力维度供给与扩散的核心观测对象。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026)]] |
 > | [[Soft Power]] | 概念 | 软实力通过文化吸引与价值认同将教育交流转化为制度化话语权。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026)]] |
 > | [[Educational Soft Power]] | 概念 | 教育领域的软实力运作机制支撑着中心地位由跨境流量迈向规则认可。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026)]] |
+> | [[World Higher Education Center]] | 概念 | 世界高等教育中心聚焦高等教育体系作为龙头与世界科学中心、人才中心重合的历史中心转移规律，与当代世界重要教育中心建设互为参照。[[Argument_Liu_Liu_2026_EDR\|(刘尧和刘宝存, 2026)]] |
 > | [[World-Systems Theory]] | 理论 | 在宏观层面揭示中心、半边缘与边缘结构分工及中心地位的制度性维持机制。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026)]] |
 > | [[Network Analysis]] | 方法 | 社会网络分析中的度中心性、接近中心性与中介中心性为三维国际影响力提供中观测度框架。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026)]] |
 > | [[Outline of Building a Leading Education Nation 2024-2035]] | 政策 | 该规划纲要明确提出 2027 年具有全球影响力的重要教育中心建设迈上新台阶的阶段目标。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026)]] |
@@ -145,3 +148,4 @@ updated: 2026-12-20
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Ding_Gu_2026_EDR|丁瑞常和顾明远 (2026)]] — 界定世界重要教育中心的关系性中心地位，构建以国际影响力为核心的三维递进、三层嵌套评价框架与指标矩阵。
+> - [[Argument_Liu_Liu_2026_EDR|刘尧和刘宝存 (2026)]] — 从[[Historical Institutionalism|历史制度主义]]视角考察意大利作为首个[[World Higher Education Center|世界高等教育中心]]的兴衰，为当代教育强国建设与具有全球影响力的重要教育中心培育提供制度镜鉴。

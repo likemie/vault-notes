@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/07 克尔凯郭尔，尼采.md",
+                "file": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "07 克尔凯郭尔，尼采"
+              "title": "08 卡西尔，卢卡奇"
             }
           },
           {
@@ -271,6 +271,14 @@
   },
   "active": "5b19bfbbfa3be82b",
   "lastOpenFiles": [
+    "wiki/concepts/comparative-education/Leading Country in Education.md",
+    "wiki/concepts/science-policy/Network Centrality.md",
+    "wiki/facts/italy/University of Padua.md",
+    "wiki/facts/italy/University of Bologna.md",
+    "wiki/concepts/political-economy-geopolitics/Critical Junctures.md",
+    "wiki/concepts/higher-education/World Higher Education Center.md",
+    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/07 克尔凯郭尔，尼采.md",
+    "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-017/result.json",
     "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-016/result.json",
     "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-015/result.json",
     "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-014/result.json",
@@ -280,8 +288,6 @@
     "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-010/result.json",
     "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-009/result.json",
     "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-008/result.json",
-    "output/related-updates/Argument_Huang_Pan_2026_EDR-8d7fe40e/batch-001/result.json",
-    "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-007/result.json",
     "output/related-updates/Argument_Huang_Pan_2026_EDR-8d7fe40e/batch-014/prompt.md",
     "output/related-updates/Argument_Huang_Pan_2026_EDR-8d7fe40e/batch-013/prompt.md",
     "output/related-updates/Argument_Huang_Pan_2026_EDR-8d7fe40e/batch-012/prompt.md",
@@ -301,12 +307,6 @@
     "wiki/methods/quantitative/Latent Dirichlet Allocation.md",
     "wiki/methods/quantitative/Term Frequency-Inverse Document Frequency.md",
     "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-017/prompt.md",
-    "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-016/prompt.md",
-    "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-015/prompt.md",
-    "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-014/prompt.md",
-    "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-013/prompt.md",
-    "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-012/prompt.md",
-    "output/related-updates/Argument_Ding_Gu_2026_EDR-eace75c8/batch-011/prompt.md",
     "sources/Ding_Gu_2026_EDR/figures/Ding_Gu_2026_EDR_Fig1_Three_Dimensional_Three_Tier_Framework.jpg",
     "sources/Huang_Pan_2026_EDR/figures/Huang_Pan_2026_EDR_Fig1_Institutional_Competitions.jpg",
     "sources/Wei_2026_JSHE/figures/Wei_2026_JSHE_Fig2_Typical_Provinces_Comparison.jpg",

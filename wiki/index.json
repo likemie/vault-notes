@@ -1843,6 +1843,15 @@
     ]
   },
   {
+    "title": "Leading Country in Education",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Leading Country in Education.md",
+    "aliases": [
+      "教育强国",
+      "Leading Education Nation"
+    ]
+  },
+  {
     "title": "Learning Gap",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Learning Gap.md",
@@ -13775,6 +13784,16 @@
     ]
   },
   {
+    "title": "World Higher Education Center",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/World Higher Education Center.md",
+    "aliases": [
+      "世界高等教育中心",
+      "WHEC",
+      "World Higher Education Centers"
+    ]
+  },
+  {
     "title": "Active Learning",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Active Learning.md",
@@ -16930,6 +16949,16 @@
     "aliases": [
       "危机认识论",
       "危机认识论视角"
+    ]
+  },
+  {
+    "title": "Critical Junctures",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Critical Junctures.md",
+    "aliases": [
+      "关键节点",
+      "Critical Juncture",
+      "历史关键节点"
     ]
   },
   {
@@ -22302,6 +22331,19 @@
       "反驳性引用",
       "Critical Citation",
       "Negative Citations in Science"
+    ]
+  },
+  {
+    "title": "Network Centrality",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Network Centrality.md",
+    "aliases": [
+      "网络中心性",
+      "社会网络中心性",
+      "Social Network Centrality",
+      "度中心性",
+      "接近中心性",
+      "中介中心性"
     ]
   },
   {
@@ -52590,6 +52632,29 @@
       "意大利国家教育培训系统评估研究院",
       "意大利国家教育评估院",
       "Istituto Nazionale per la Valutazione del Sistema Educativo di Istruzione e di Formazione"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "University of Bologna",
+    "type": "fact",
+    "path": "wiki/facts/italy/University of Bologna.md",
+    "aliases": [
+      "博洛尼亚大学",
+      "Alma Mater Studiorum",
+      "学问之母",
+      "Studio Bolognese"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "University of Padua",
+    "type": "fact",
+    "path": "wiki/facts/italy/University of Padua.md",
+    "aliases": [
+      "帕多瓦大学",
+      "Università di Padova",
+      "文艺复兴科学中心"
     ],
     "subtype": "organization"
   },
