@@ -89,21 +89,23 @@ related_facts:
   - "[[Luban Workshop]]"
   - "[[China Scholarship Council]]"
   - "[[Study in China]]"
+  - "[[Group of Seven]]"
   - "[[Build Back Better World]]"
   - "[[17+1 Cooperation]]"
   - "[[Confucius Institute]]"
   - "[[Fudan University Budapest Campus]]"
   - "[[Sino-Soviet Educational Cooperation]]"
+  - "[[1952 Reorganization of Chinese Universities]]"
 status: active
 created: 2026-10-19
-updated: 2026-12-13
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Woo_2023_HEP"
 argument_key: "Argument_Woo_2023_HEP"
 argument_display_title: "Narrating the Belt and Road education policy: A critical policy discourse analysis"
 argument_kind: "journal-article"
-argument_related_count: 71
+argument_related_count: 73
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -315,14 +317,14 @@ sources:
 > - **经济补贴的功利性依附**
 >   [[Study Abroad|留学]]生的跨国流入高度寄生于[[China Scholarship Council|国家留学基金管理委员会]]统筹的中国政府全额奖学金倾斜与“[[Study in China|留学中国]]”（Study in China）计划提供的经济资助，以及未来在华企的就业收益，纯粹的学术与文化吸引力相对有限，极易随经济周期波动发生逆转。
 > - **大国地缘对抗与脱钩冲击**
->   中美战略博弈加剧导致科技教育交流政治化；西方大国相继推出反制机制，如七国集团启动“[[Build Back Better World|重建更美好世界]]”（Build Back Better World, B3W）倡议对抗一带一路基建与知识布局；中东欧多国关系亦现裂痕，立陶宛于2021年宣布退出“17+1”合作（[[17+1 Cooperation]]）机制；同时西方多国加紧针对中国公派学者的立法审查，瑞典更在2020年全面关停境内的[[Confucius Institute|孔子学院]]与[[Confucius|孔子]]课堂，阻断了中国从西方获取关键前沿技术知识的渠道，进而削弱其作为全球[[Knowledge Production|知识生产]]中心的引领力。
+>   中美战略博弈加剧导致科技教育交流政治化；西方大国相继推出反制机制，如[[Group of Seven|七国集团]]启动“[[Build Back Better World|重建更美好世界]]”（Build Back Better World, B3W）倡议对抗一带一路基建与知识布局；中东欧多国关系亦现裂痕，立陶宛于2021年宣布退出“17+1”合作（[[17+1 Cooperation]]）机制；同时西方多国加紧针对中国公派学者的立法审查，瑞典更在2020年全面关停境内的[[Confucius Institute|孔子学院]]与[[Confucius|孔子]]课堂，阻断了中国从西方获取关键前沿技术知识的渠道，进而削弱其作为全球[[Knowledge Production|知识生产]]中心的引领力。
 > - **合作国草根社群的抵抗与反弹**
 >   依赖自上而下的政府间签约推进，忽视合作国本土公民社会的利益诉求与透明度呼声，容易引发关于债务陷阱、主权侵蚀与意识形态渗透的草根抗议，典型例证为布达佩斯市民针对[[Fudan University Budapest Campus|复旦大学布达佩斯分校]]建设引发的大规模街头示威。
 
 二十世纪中期的历史经验生动揭示了跨国人文与教育交流依附于高层政治互信的脆弱本质。
 
 > [!lessons] 历史镜像启示：[[Sino-Soviet Educational Cooperation|中苏教育科技合作]]骤然瓦解的教训
-> - **中苏蜜月期的大规模学术技术合作** 1950年代，在[[Sino-Soviet Educational Cooperation|中苏教育科技合作]]推进期间，苏联向中国派出约13,000名苏联专家，深度介入中国工程建设、高等院校院系调整与科研院所建立；1949至1959年间，中国选派了38,000名优秀学生赴苏联大学深造。
+> - **中苏蜜月期的大规模学术技术合作** 1950年代，在[[Sino-Soviet Educational Cooperation|中苏教育科技合作]]推进期间，苏联向中国派出约13,000名苏联专家，深度介入中国工程建设、高等院校[[1952 Reorganization of Chinese Universities|院系调整]]与科研院所建立；1949至1959年间，中国选派了38,000名优秀学生赴苏联大学深造。
 > - **意识形态分歧引发的双边合作迅速解体** 1960年随着中苏两党意识形态决裂与外交对抗加剧，苏联单方面撤走全部在华专家并撕毁数百项合作合同，留下大量停滞工程与教学断层。历史证明，单纯的青年流动与技术援助若缺乏稳定的地缘共识，极易在外部大国关系恶化时瓦解。
 
 在当代的欧洲实践中，自上而下的政府间教育合作同样遭遇了合作国本土市民社会的坚决抵制。

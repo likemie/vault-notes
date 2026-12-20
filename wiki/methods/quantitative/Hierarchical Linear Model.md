@@ -85,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-12-05
+updated: 2026-12-20
 ---
 
 ---
@@ -270,4 +270,5 @@ updated: 2026-12-05
 > - [[Argument_Song_Choi_2026_FPSYG\|Song and Choi (2026)]] — 运用三层多层线性模型架构将[[Meta-analysis\|元分析]]总变异分解为[[Sampling Error\|抽样误差]]、研究内[[Effect Size\|效应量]]变异与[[Heterogeneity\|研究间异质性]]三层方差。
 > - [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] — 论证学校层级干预必须强制采用 HLM 进行[[Cluster Analysis\|聚类分析]]，阐明纳入 40–50 所学校的多层试验在消除聚类假阳性（[[Internal Validity\|内部效度]]）的同时大幅平滑了单个学校异质性（[[External Validity\|外部效度]]）。
 > - [[Argument_Pant_2014_VisibleEvidence\|Pant (2014)]] — 以 Trautwein et al. (2009) 的瑞士[[Homework\|家庭作业]]纵向多层分析反证 Cooper et al. (2006) 双变量元分析，揭示班级学校轨道混淆与学生先备成绩导致的层级反转（pp. 138–139）。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 针对 131 个班级嵌套学生数据计算零模型（$\text{ICC}(1)=0.177$、$\text{ICC}(2)=0.998$），以随机截距 HLM 模型检验科学成绩预测创新能力的稳健性（0.057*）。
 

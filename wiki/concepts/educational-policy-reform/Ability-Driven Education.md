@@ -9,7 +9,7 @@ aliases:
 summary: "新加坡教育政策研究核心概念。指新加坡教育部自1997年起推行的宏观教育治理范式转型，旨在从注重标准化淘汰与劳动力均质供给的“效率驱动型教育”转向承认个体天赋差异、拓宽多元才干赛道与激发个性潜能的“能力驱动型教育”；该范式推动了跨学科专题研习、直通车学制与弹性选修架构，但因其深植于“才能早期定型且须差异化开发”的精英主义前设，在实践中引发了加剧阶层优势代际传递的学术批评。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 35
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Tracking]]"
 related_theories:
   - "[[Developmental State]]"
+  - "[[Institutional Logics]]"
   - "[[Human Capital Theory]]"
 related_methods:
   - "[[Causal Modeling]]"
@@ -47,7 +48,6 @@ related_persons:
   - "[[Saravanan Gopinathan]]"
 related_facts:
   - "[[Singapore Ministry of Education]]"
-  - "[[Integrated Programme]]"
   - "[[Direct School Admission]]"
   - "[[Skills Toward Employment and Productivity]]"
   - "[[Primary School Leaving Examination]]"
@@ -57,14 +57,16 @@ related_facts:
   - "[[Independent Schools Initiative]]"
   - "[[Teach Less, Learn More]]"
   - "[[School Excellence Model]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
   - "[[Thinking Schools, Learning Nation]]"
+  - "[[Integrated Programme]]"
 related_arguments:
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Deng_2016_CE]]"
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-12-01
+updated: 2026-12-20
 ---
 
 ---
@@ -74,7 +76,7 @@ updated: 2026-12-01
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 揭示强[[Developmental State|发展型国家]]在后工业知识经济转型中，主动将人才规格由单一工业流水线技术工转向差[[Alienation|异化]]创新英才的教育顶层哲学。
-> - **用途** 用于解构新加坡新世纪以来推行[[Integrated Programme|直通车课程]]（IP）、设立专科特色学校、推行直接招生（[[Direct School Admission|DSA]]）及科目编班（SBB）的底层制度逻辑。
+> - **用途** 用于解构新加坡新世纪以来推行直通车课程（IP）、设立专科特色学校、推行直接招生（[[Direct School Admission|DSA]]）及科目编班（SBB）的底层[[Institutional Logics|制度逻辑]]。
 > - **边界** 聚焦于国家主导的系统性学制重组与多元分流框架，不指涉完全脱离国家大纲要求的个体非正式自由学习。
 
 > [!citation-card|notitle] 能力驱动课程的进步与制度局限
@@ -126,7 +128,7 @@ updated: 2026-12-01
 > [!debates|notitle] 学术争议
 >
 > > [!axis] 潜能充分释放 vs 阶层隔离加剧
-> > 政策支持者盛赞能力驱动范式打破了均质平庸主义，让各领域资优生获得量身定制的孵化环境；批判社会学者（[[Argument_Gopinathan_2007_GSE|Gopinathan, 2007, pp. 67–68]]；Tan, 1996）指出，多轨化与自主招生实质上瓦解了公立教育作为社会阶层熔炉的功能，拔尖轨道的高昂就读成本与文化门槛制造了日益加深的阶级隔离。
+> > 政策支持者盛赞能力驱动范式打破了均质平庸主义，让各领域资优生获得量身定制的孵化环境；批判社会学者（[[Argument_Gopinathan_2007_GSE|Gopinathan, 2007, pp. 67–68]]；Tan, 1996）指出，多轨化与[[Autonomous Admissions Reform Pilot|自主招生]]实质上瓦解了公立教育作为社会阶层熔炉的功能，拔尖轨道的高昂就读成本与文化门槛制造了日益加深的阶级隔离。
 >
 > > [!axis] 创新思维诉求 vs 高利害统考的制度锁死
 > > 宏观政策呼唤敢于冒险与批判质疑的创新型公民，但微观选拔依然紧紧锚定在小六离校会考（PSLE）与剑桥 A 水准终结大考的分数排位之上；这种制度断裂使得能力培养在一线教学中常被策略性扭曲为应试新技巧。

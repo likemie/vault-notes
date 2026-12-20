@@ -41,6 +41,7 @@ related_persons: []
 related_facts:
   - "[[Prueba de Selección Universitaria]]"
   - "[[Pruebas de Acceso a la Universidad]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
   - "[[Florida International Baccalaureate Schools]]"
 related_arguments: []
 sources:
@@ -48,16 +49,16 @@ sources:
 part_of:
 status: active
 created: 2026-12-14
-updated: 2026-12-17
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Resnik_2019_CSE"
 argument_key: "Argument_Resnik_2019_CSE"
 argument_display_title: "Struggling for recognition: Access to higher education through the International Baccalaureate"
 argument_kind: "journal-article"
-argument_related_count: 19
-argument_related_level: 1
-argument_related_stars: "⭐"
+argument_related_count: 20
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
 journal: "Critical Studies in Education"
 book_title: ""
@@ -207,7 +208,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四　美加分权体制使 IB 得以通过留存率数据与州级游说招募高校盟友
-> 在大学自主招生且省州拥有立法权的北美分权体制中，IB 行动者得以多点突破，用数据说服高校并靠游说推动州级立法承认。
+> 在大学[[Autonomous Admissions Reform Pilot|自主招生]]且省州拥有立法权的北美分权体制中，IB 行动者得以多点突破，用数据说服高校并靠游说推动州级立法承认。
 
 > [!sub-claim] 1. 加拿大依托不列颠哥伦比亚大学留存率图表取得突破，安大略省因缺乏游说资金停滞
 

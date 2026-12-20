@@ -11,7 +11,7 @@ aliases:
 summary: "将标准化考试成绩作为衡量个人能力与努力的客观标尺，并据此进行课程分流、高等教育选拔与社会经济地位分配的制度与意识形态安排，在为社会流动提供形式平等合法性的同时，深层加剧阶层优势再生产并固化应试教学体制"
 type: concept
 domain: "sociology-of-education"
-related_count: 36
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Hybrid Pedagogy]]"
   - "[[Curricular Form]]"
   - "[[Knowledge Production]]"
+  - "[[Manufactured Scarcity]]"
   - "[[Discourse]]"
   - "[[Kiasuism]]"
   - "[[High-Stakes Testing]]"
@@ -46,12 +47,15 @@ related_arguments:
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Lim_2015_CurricInq]]"
   - "[[Argument_Lim_2013_APJE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
   - "[[Argument_Xie_2017_PKUER]]"
   - "[[Argument_Hardy_2023_CE]]"
 related_facts:
   - "[[Cram Schools]]"
   - "[[Primary School Leaving Examination]]"
+  - "[[Civil Service Examination]]"
   - "[[Research in Schools Evaluation]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
   - "[[Gaokao]]"
   - "[[Primary Education Review and Implementation]]"
 related_theories:
@@ -61,11 +65,10 @@ related_persons:
   - "[[Saravanan Gopinathan]]"
   - "[[Michael W. Apple]]"
   - "[[Leonel Lim]]"
-  - "[[Michael Young]]"
 confidence: high
 status: draft
 created: 2026-11-18
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -136,7 +139,7 @@ updated: 2026-12-19
 > **均等与精英张力及才干范畴拓宽的再固化** 莱昂·林（[[Leonel Lim]]）指出，唯才是用制内在贯穿着均等主义（程序公平、前程向才能开放）与精英主义（功利选拔领导层、最大化社会效益）的双重张力。在缺乏平权起跑线的前提下，唯才实践往往退化为为资源分配不公辩护的不平等意识形态。即便政策试图通过将才干范畴从学术成绩拓宽至体育、艺术与领导力等领域以实现均等，优势阶层亦能迅速借助雄厚的经济与闲暇资本购买高端专门辅导，反而在新赛道建立垄断，使旨在均等化的改革反向加固了精英主义对教育成功的垄断。[[Argument_Lim_2013_APJE|(Lim, 2013, pp. 3–5, 10–11)]]
 
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]]
-> **科举贤能制遗产与努力胜于能力的东亚信念** [[Civil Service Examination|科举制度]]在东亚长期被视为透明、公平、客观的贤能制（meritocracy; Young, 1958），赋予普通人依靠刻苦应考改变命运的希望，由此培育出努力重于天赋的普遍信念（Cheng, 2011; Stevenson & Stigler, 1994）。当教育被视为社会向上流动的唯一路径（Cheng, 2011, p. 24），这一信念与[[Manufactured Scarcity|人为稀缺]]及等级观念结合，将东亚教育动员为全民争逐顶层席位的应试竞赛。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 90–92)]]
+> **[[Civil Service Examination|科举]]贤能制遗产与努力胜于能力的东亚信念** [[Civil Service Examination|科举制度]]在东亚长期被视为透明、公平、客观的贤能制（meritocracy; Young, 1958），赋予普通人依靠刻苦应考改变命运的希望，由此培育出努力重于天赋的普遍信念（Cheng, 2011; Stevenson & Stigler, 1994）。当教育被视为社会向上流动的唯一路径（Cheng, 2011, p. 24），这一信念与[[Manufactured Scarcity|人为稀缺]]及等级观念结合，将东亚教育动员为全民争逐顶层席位的应试竞赛。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 90–92)]]
 
 > [!claim] [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]]
 > **学业受挫的个别化与道德化转嫁** 谢爱磊指出，主流社会[[Discourse|话语]]深嵌于教育唯才是用制意识形态之中，将严重依赖家庭阶层资本的学业竞争包装为纯粹基于个人天赋与后天努力的中立竞争。当农村底层学生在客观资源匮乏与制度壁垒面前遭遇学业淘汰时，唯才论话语将结构性不平等造成的竞争失败个别化与道德化，指责行动者自身缺乏进取心或抱持反智的“读书无用论”，借由制度形式公平掩盖深层阶层再生产并完成对底层受害者的污名化转嫁。[[Argument_Xie_2017_PKUER|(谢爱磊, 2017, pp. 93–95)]]
@@ -152,7 +155,7 @@ updated: 2026-12-19
 ---
 
 > [!dev-timeline] 概念演变
-> - **1958 — 讽刺性反乌托邦起源** 英国社会学家迈克尔·邓禄普·杨（Michael Dunlop Young，非课程社会学家 Michael F. D. Young）发表《唯才是用制的崛起》（*The Rise of the Meritocracy*），提出才能等于智商（Intelligence Quotient, IQ）加努力的讽刺性公式，警示以智力测验为基础的技术官僚统治导致道德优越感与新阶级固化。
+> - **1958 — 讽刺性反乌托邦起源** 英国社会学家迈克尔·邓禄普·杨（Michael Dunlop Young，非课程社会学家 Michael F. D. Young）发表《唯才是用制的崛起》（*The [[Research in Schools Evaluation|Rise]] of the Meritocracy*），提出才能等于智商（Intelligence Quotient, IQ）加努力的讽刺性公式，警示以智力测验为基础的技术官僚统治导致道德优越感与新阶级固化。
 > - **1965–1980s — 发展型国家的立国实践** 新加坡等东亚经济体将唯才是用转化为国家核心治理哲学，依托统一中英文双语大纲与全国统考打破族群壁垒，驱动社会阶层流动与经济腾飞。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 453–455)]]
 > - **2013 — 均等与精英张力批判与才能拓宽悖论** [[Argument_Lim_2013_APJE|Lim (2013)]] 剖析新加坡初等教育政策中唯才制的内在断裂，指出拓宽才能评价维度容易被优势家庭的文化资本与影子教育再次俘获，揭示了唯才制如何以平等之名掩盖阶层再生产的不平等意识形态。
 > - **2015 — 课程形式与才能误认批判** [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] 揭示官方思维技能改革通过差异化的微观课程形态（弱控制 vs. 强控制）赋予不同阶层学生截然不同的知识理性，将结构性的阶级再生产误认为个人才能差异，揭露了唯才是用制的意识形态遮蔽功能。
@@ -178,7 +181,7 @@ updated: 2026-12-19
 ---
 
 > [!warning|limits] 适用局限
-> 该概念有效解释了依靠集中化标准化考试选拔人才的制度系统，但不直接涵盖高校自主招生、综合素质评价或分散多元录取机制下的权力运作逻辑；对于低竞争度或去中心化的办学形态解释力有限。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 460)]]
+> 该概念有效解释了依靠集中化标准化考试选拔人才的制度系统，但不直接涵盖高校[[Autonomous Admissions Reform Pilot|自主招生]]、综合素质评价或分散多元录取机制下的权力运作逻辑；对于低竞争度或去中心化的办学形态解释力有限。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 460)]]
 
 ---
 

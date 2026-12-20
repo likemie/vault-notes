@@ -9,7 +9,7 @@ summary: "通过线性变换将数值指标按最小值与最大值映射到统�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 0
+method_related_count: 8
 method_related_level: 0
 method_related_stars: "☆"
 method_related_color: "#dcfce7"
@@ -19,13 +19,21 @@ tags:
   - method/quantitative
   - method/statistical
   - theme/data-preprocessing
-related_concepts: []
+related_concepts:
+  - "[[Unit of Analysis]]"
+  - "[[Variable]]"
+  - "[[Dependent Variable]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Principal Component Analysis]]"
+  - "[[Data Transformation]]"
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[UNESCO Institute for Statistics]]"
+related_arguments:
+  - "[[Argument_Liu_Qiu_2026_JECNUES]]"
+  - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
 confidence: medium
 status: draft
 created: 2026-12-20
@@ -40,7 +48,7 @@ updated: 2026-12-20
 > [!method-scope] 方法范围
 > - **测量或估计对象** 具有不同量纲、单位或数量级的连续型数值指标。
 > - **问题类型** 数据预处理、量纲统一、特征缩放与综合评价指数构建。
-> - **分析单位** 国家、地区、机构或个体观测记录。
+> - **[[Unit of Analysis|分析单位]]** 国家、地区、机构或个体观测记录。
 > - **输入数据** 至少包含两个不同取值的数值型指标序列。
 > - **输出形式** 落入 $[0, 1]$（或指定目标区间 $[a, b]$）的无量纲标准化得分。
 
@@ -79,9 +87,10 @@ updated: 2026-12-20
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Principal Component Analysis]] | 搭配方法 | 降维与赋权前通常先进行标准化以消除量纲影响。 |
-> | [[Data Transformation]] | 上位方法 | 离差标准化属于数值变量变换与预处理技术。 |
+> | [[Data Transformation]] | 上位方法 | 离差标准化属于数值[[Variable\|变量]]变换与预处理技术。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Liu_Qiu_2026_JECNUES|刘骥和丘霖 (2026)]] — 整合 WGI、UIS 与世界信息通信技术指标构建科技指数（$STI$）时，采用离差标准化法处理异质指标并配合高相关降权（$|r| > 0.95$ 赋权 0.5）加权合成。
+> - [[Argument_Liu_Qiu_2026_JECNUES|刘骥和丘霖 (2026)]] — 整合 WGI、[[UNESCO Institute for Statistics|UIS]] 与世界信息通信技术指标构建科技指数（$STI$）时，采用离差标准化法处理异质指标并配合高相关降权（$|r| > 0.95$ 赋权 0.5）加权合成。
+> - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 在构建省级教育科技人才一体化指标时采用极差归一化处理 15 项正向指标（式 1），并在稳健性检验中改用等权重离差标准化重测[[Dependent Variable|因变量]]（表 6 列 4）。

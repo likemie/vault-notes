@@ -24,6 +24,7 @@ related_concepts:
   - "[[Metascience]]"
   - "[[Construct]]"
   - "[[Document]]"
+  - "[[Social Economy]]"
   - "[[Data Infrastructure]]"
   - "[[Causality]]"
   - "[[Variable]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Streetlight Effect]]"
   - "[[Cumulative Innovation]]"
   - "[[Publication Bias]]"
+  - "[[Regionness]]"
   - "[[Heterogeneity]]"
   - "[[Negative Citation]]"
   - "[[Author Contribution Disclosures]]"
@@ -54,6 +56,7 @@ related_concepts:
   - "[[Team Diversity]]"
   - "[[Research Impact]]"
   - "[[Retraction Penalty]]"
+  - "[[Knowledge Spillover]]"
   - "[[Star Scientists]]"
   - "[[Internal Validity]]"
   - "[[Research Universities]]"
@@ -73,6 +76,7 @@ related_methods:
   - "[[Propensity Score Matching]]"
   - "[[Experimental Research]]"
   - "[[Disruption Index]]"
+  - "[[Placebo Test]]"
   - "[[Supervised Learning]]"
   - "[[Matching]]"
   - "[[Instrumental Variables]]"
@@ -100,16 +104,16 @@ sources:
 part_of:
 status: active
 created: 2026-11-02
-updated: 2026-11-15
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Liu_2023_NHB"
 argument_key: "Argument_Liu_2023_NHB"
 argument_display_title: "Data, measurement and empirical methods in the science of science"
 argument_kind: "journal-article"
-argument_related_count: 68
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 72
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Nature Human Behaviour"
 book_title: ""
@@ -124,7 +128,7 @@ issuing_organization: ""
 > 科学学（[[Metascience|Science of Science]], SciSci）如何整合多源大数据、微观测量[[Construct|构念]]与跨学科实证方法，打破不同学科传统之间的割裂壁垒，系统揭示科学系统的微观运行规律并为科技政策评估与机制设计提供严谨证据？
 
 > [!claim] 核心主张
-> 科学学正由传统单一[[Document|文献]]计量向整合上游研发资助、中游科研团队与下游社会经济产出的多源大[[Data Infrastructure|数据基础设施]]演进；通过有机贯通经验统计规律、生成机制模型、高维机器学习表征以及[[Causality|因果推断]]框架（匹配、[[Fixed-Effect Model|固定效应]]、准实验与[[Randomised Controlled Trials|随机对照试验]]），科学学确立了兼备宏观模式发现、微观机制解释与政策因果评估效力的方法学全景体系。
+> 科学学正由传统单一[[Document|文献]]计量向整合上游研发资助、中游科研团队与下游[[Social Economy|社会经济]]产出的多源大[[Data Infrastructure|数据基础设施]]演进；通过有机贯通经验统计规律、生成机制模型、高维机器学习表征以及[[Causality|因果推断]]框架（匹配、[[Fixed-Effect Model|固定效应]]、准实验与[[Randomised Controlled Trials|随机对照试验]]），科学学确立了兼备宏观模式发现、微观机制解释与政策因果评估效力的方法学全景体系。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 跨越多个学科门类的大规模科技文献、资助拨款、科研人员生涯发展轨迹、学术团队协作网络、专利发明以及下游政策与临床转化大数据。
@@ -198,7 +202,7 @@ issuing_organization: ""
 > [!challenges] 既有文献数据库的四大系统性偏差
 > 1. **[[Streetlight Effect|街灯效应]]（Streetlight Effect）** 数据库偏向收录成熟与易发表议题，诱导[[Cumulative Innovation|后续研究]]过度聚焦于已知领域，忽视高风险探索。
 > 2. **抽屉效应（File Drawer Problem）** 阴性结果与失败实验极少被录用发表，导致知识库呈现系统性正向[[Publication Bias|发表偏倚]]。
-> 3. **非英语覆盖盲区** 主流引文库中超过 90% 为英语出版物，对区域性母语学术期刊与非西方科学贡献的覆盖严重不足。
+> 3. **非英语覆盖盲区** 主流引文库中超过 90% 为英语出版物，对[[Regionness|区域性]]母语学术期刊与非西方科学贡献的覆盖严重不足。
 > 4. **商业数据壁垒** 头部商业引文数据库依赖昂贵的订阅与授权费用，加剧了全球学术机构之间的数据获取不平等。
 
 ---
@@ -244,7 +248,7 @@ issuing_organization: ""
 
 > [!case] 经典实证案例 · 颠覆性创新与学者职业生涯动力学
 > - **大团队深耕与小团队颠覆 (Wu et al., 2019)** 分析跨越 60 年的 6500 万篇科研文献、专利与软件代码库，运用巩固-颠覆指数（Consolidation-[[Disruption Index]], CD 指数）量化成果是颠覆还是巩固既有范式。实证表明：1–3 人小团队倾向于引入全新概念并颠覆传统范式（高频引发后续文献直接引用自己而不引用参考文献）；数十人以上大团队则系统性倾向于延续并巩固成熟范式（高频同时引用该成果及其前置参考文献）。
-> - **随机影响法则与学者能力平稳性 ([[Argument_Sinatra_2016_Science|Sinatra et al., 2016]])** 针对 2.8 万余名长周期学者的全部发表序列开展随机置换检验，证实学者最具代表性的最高引成果在发表序列中服从均匀分布；建立双因子乘积模型（$Q$ 模型），证实选题价值潜力 $p$ 与个人能力参数 $Q$ 相互独立，且个人能力参数在学术生涯全程保持平稳。
+> - **随机影响法则与学者能力平稳性 ([[Argument_Sinatra_2016_Science|Sinatra et al., 2016]])** 针对 2.8 万余名长周期学者的全部发表序列开展[[Placebo Test|随机置换检验]]，证实学者最具代表性的最高引成果在发表序列中服从均匀分布；建立双因子乘积模型（$Q$ 模型），证实选题价值潜力 $p$ 与个人能力参数 $Q$ 相互独立，且个人能力参数在学术生涯全程保持平稳。
 > - **早期科研挫折对长期职业成就的强化效应 (Wang et al., 2019)** 追踪 NIH 独立研究员科研项目基金（Research Project Grant, R01）申请人，将评审打分刚好落在线下（惜败）与刚好越过上线（险胜）的学者进行长达 10 年的队列对比。实证表明，经历早期资助挫折但坚持科研的申请人，其在随后 10 年内产出 Top 5% 高引代表作的概率反而比险胜资助的对照组高出 6.1%。
 
 > [!sub-claim] 2. 传统回归能够有效检验变量关联，但难以进行样本外预测
@@ -322,7 +326,7 @@ issuing_organization: ""
 > - **匹配对照组** *NR* ==O₃== ~~·~~ ==O₄==
 
 > [!case] 经典实证案例 · 科学学准实验因果识别三大范式
-> - **双重差分法：学术巨星猝逝与合作同行知识溢出效应 (Azoulay et al., 2010)**
+> - **双重差分法：学术巨星猝逝与合作同行[[Knowledge Spillover|知识溢出]]效应 (Azoulay et al., 2010)**
 >   - **外生冲击** 追踪 112 位生命科学领域在学术巅峰期意外猝逝的顶尖[[Star Scientists|明星科学家]]。
 >   - **双重差分对比** 处理组为 1303 位与猝逝学者长期紧密协作的同行学者；对照组为运用精确匹配技术挑选出的、与未经历猝逝的同等明星学者合作的同代学者。
 >   - **识别检验** 严格验证事前平行趋势假定；实证显示巨星猝逝后，合作同行的年均发文量与引文表现出现 5%–8% 的持久性断崖式下滑，且该损失在高度依赖巨星专业知识的紧密合作群体中尤为显著，确立了学术明星对知识溢出的真实因果贡献。

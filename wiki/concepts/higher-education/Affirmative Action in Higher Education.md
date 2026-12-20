@@ -10,38 +10,50 @@ aliases:
 summary: "国家或高校在招生录取与资源分配中为处于社会经济、族群、地域或性别劣势的特定弱势群体设立法定保留名额、降分录取或优先资助的制度化纠偏机制，旨在补偿历史累积不平等并拓展处境不利学生的升学通道。"
 type: concept
 domain: "higher-education"
-related_count: 6
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 18
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept
   - theme/higher-education
   - theme/educational-equity
   - theme/stratification
 related_concepts:
+  - "[[Social Economy]]"
+  - "[[Alienation]]"
+  - "[[Study Abroad]]"
+  - "[[Regionness]]"
+  - "[[Credential Inflation]]"
+  - "[[Academic Achievement]]"
+  - "[[Cultural Capital]]"
+  - "[[Mentorship]]"
+  - "[[Habitus]]"
   - "[[Higher Education Access]]"
   - "[[Household Wealth Index]]"
 related_theories:
+  - "[[Human Capital Theory]]"
   - "[[Maximally Maintained Inequality]]"
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[ADIK Papua 3T Program]]"
   - "[[Bidikmisi Scholarship Program]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
   - "[[Indonesian Law No. 12 of 2012]]"
 related_arguments:
   - "[[Argument_Phyo_2025_SocSci]]"
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
 
 > [!def] Affirmative Action in Higher Education
-> 高等教育平权行动指国家政府或高等教育机构在招生选拔、学额分配与财政资助等环节，通过法定招生配额、降分录取线、定向生源倾斜及配套全额奖助学金等纠偏性制度安排，优先保障遭受历史边缘化、社会经济困境、族群劣势或边远地理区位阻隔的弱势群体获取高等教育机会的政策机制。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 2, 5–6]]）
+> 高等教育平权行动指国家政府或高等教育机构在招生选拔、学额分配与财政资助等环节，通过法定招生配额、降分录取线、定向生源倾斜及配套全额奖助学金等纠偏性制度安排，优先保障遭受历史边缘化、[[Social Economy|社会经济]]困境、族群劣势或边远地理区位阻隔的弱势群体获取高等教育机会的政策机制。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 2, 5–6]]）
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向国家公共权力与院校选拔机制对自由竞争性招生选拔的矫正性干预，打破单纯按标准化考试成绩排队的单一选拔规则。
@@ -54,7 +66,7 @@ updated: 2026-11-19
 > *Missing in these affirmative action initiatives which are grounded in a meritocratic approach is the acknowledgment of how disparities in the quality and accessibility of prior schooling means that the target groups do not enter university on an equal footing.*
 
 > [!boundary]- 概念边界
-> - 不等于形式机会均等（Formal Equality of Opportunity）：形式均等仅保障所有申请者面对相同的考试标准与录取规则，平权行动则通过差异化准入门槛实现补偿性实质正义。
+> - 不等于形式机会均等（Formal Equality of Opportunity）：形式均等仅保障所有申请者面对相同的考试标准与录取规则，平权行动则通过差[[Alienation|异化]]准入门槛实现补偿性实质正义。
 > - 不等于普惠式免费高等教育（Universal Free Higher Education）：普惠免学费向全体学生免收学费，往往被优质基础教育培育出的优势家庭优先占有；平权行动针对明确的目标受助阶层实行精准学额锁定。
 > - 不适用于解释自发市场调节驱动下的高等教育自发大众化现象。
 
@@ -71,7 +83,7 @@ updated: 2026-11-19
 
 > [!feature] 核心要素
 > - **目标群体法定界定** 依据宪法、法律或国家法规严格识别受益对象，包括低收入家庭、少数民族、边境偏远落后地区生源及特定性别群体。
-> - **差异化准入门槛与名额锁定** 设立法定保留比例（如印尼公立大学强制保留 20% 弱势生源）或降分录取机制（如老挝省级优秀生配额与印尼 ADIK 计划）。
+> - **差异化准入门槛与名额锁定** 设立法定保留比例（如印尼公立大学强制保留 20% 弱势生源）或降分录取机制（如老挝省级优秀生配额与印尼 [[ADIK Papua 3T Program|ADIK 计划]]）。
 > - **配套财政与生活成本兜底** 将录取名额与全额免学费、按月生活津贴（如印尼 [[Bidikmisi Scholarship Program|Bidikmisi 奖学金]]与柬埔寨特别优先奖学金 SPP）绑定，抵消就学的直接成本与机会成本。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 5–6]]）
 
 > [!logic-map]- 要素关系
@@ -87,10 +99,10 @@ updated: 2026-11-19
 ---
 
 > [!concept-proposition] 命题一｜基于功绩主义的平权配额无法自发对冲前期学业准备差距
-> **累积劣势传导机制** 聚焦高校入口端政策干预与学前及中小学阶段累积人力资本赤字之间的矛盾。学者一致指出，如果在中小学阶段弱势群体遭受了严重的办学质量与师资短缺剥夺，单纯在大学入学端施加名额配额，弱势学生依然难以跨越实质学业门槛或在入学后按期完成学业。
+> **累积劣势传导机制** 聚焦高校入口端政策干预与学前及中小学阶段累积[[Human Capital Theory|人力资本]]赤字之间的矛盾。学者一致指出，如果在中小学阶段弱势群体遭受了严重的办学质量与师资短缺剥夺，单纯在大学入学端施加名额配额，弱势学生依然难以跨越实质学业门槛或在入学后按期完成学业。
 >
 > > [!claim] [[Argument_Phyo_2025_SocSci|Phyo and Ilie (2025)]]
-> > **基础教育准备赤字对平权实效的制约** 许多东南亚国家（如老挝按省配额制、印尼公立大学 20% 弱势保留学额制）虽在入口端确立了平权倾斜，但因忽视基础教育在质量与可及性上的深层鸿沟，导致目标受助群体无法平等地转化为合格大学生；贫困家庭学生面临严重的累积学术准备劣势，使得单纯大学门槛的行政调整无法实质打破教育阶层固化。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 6, 18]]）
+> > **基础教育准备赤字对平权实效的制约** 许多东南亚国家（如老挝按省配额制、印尼公立大学 20% 弱势保[[Study Abroad|留学]]额制）虽在入口端确立了平权倾斜，但因忽视基础教育在质量与可及性上的深层鸿沟，导致目标受助群体无法平等地转化为合格大学生；贫困家庭学生面临严重的累积学术准备劣势，使得单纯大学门槛的行政调整无法实质打破教育阶层固化。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 6, 18]]）
 
 ---
 
@@ -98,7 +110,7 @@ updated: 2026-11-19
 > **交叉结构扭曲机制** 考察平权政策在族群、性别、区域与阶层交叉作用下的非意图后果。当平权政策仅针对单一维度（如性别或空间维稳）进行机械干预，而未考量整体阶层与劳动力市场结构时，易引发政策扭曲与社会逆向排斥。
 >
 > > [!claim] [[Argument_Phyo_2025_SocSci|Phyo and Ilie (2025)]]
-> > **反向门槛与空间驱散对教育公平的侵蚀** 缅甸为应对女性入学比例走高的现象，在高校选拔中推行反向性别门槛，强行抬高女性在大学预科入学考试中的录取分数线；同时出于政治维稳目的向偏远省邦驱散设立低质量区域性院校与函授教育。这种干预在纸面上增加了弱势与农村生源的高校文凭，却因缺乏合格师资与科研配套导致严重的文凭通胀，未能在实质上改善弱势阶层的社会流动机会。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 6, 18–19]]）
+> > **反向门槛与空间驱散对教育公平的侵蚀** 缅甸为应对女性入学比例走高的现象，在高校选拔中推行反向性别门槛，强行抬高女性在大学预科入学考试中的录取分数线；同时出于政治维稳目的向偏远省邦驱散设立低质量[[Regionness|区域性]]院校与函授教育。这种干预在纸面上增加了弱势与农村生源的高校文凭，却因缺乏合格师资与科研配套导致严重的[[Credential Inflation|文凭通胀]]，未能在实质上改善弱势阶层的社会流动机会。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 6, 18–19]]）
 
 ---
 
@@ -122,17 +134,17 @@ updated: 2026-11-19
 > > [!axis] 功绩主义准入与矫正正义的价值冲突
 > > 招生选拔应当坚持纯粹基于个体学业测验分数的择优原则，还是应当承载国家矫正历史与阶层结构不公的社会责任。
 > >
-> > - **功绩主义立场** 强调按学业成就无差别择优选拔是保证学术卓越、大学声誉与个体程序公平的基础，降分与配额会伤害更努力的优势生源。
-> > - **矫正正义立场** 强调考试分数本身是家庭阶层资源与文化资本的函数，不加校正的形式功绩主义实质上再生产了社会不平等。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 6, 18]]）
+> > - **功绩主义立场** 强调按[[Academic Achievement|学业成就]]无差别择优选拔是保证学术卓越、大学声誉与个体程序公平的基础，降分与配额会伤害更努力的优势生源。
+> > - **矫正正义立场** 强调考试分数本身是家庭阶层资源与[[Cultural Capital|文化资本]]的函数，不加校正的形式功绩主义实质上再生产了社会不平等。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 6, 18]]）
 >
 > > [!axis] 入口端数量指标与全流程学业支持的有效性
 > > 平权行动是否应将重心放在硬性指标划拨，还是放在后期的学术帮扶与融合支持上。
 > >
 > > - **配额优先论** 认为必须有刚性法律指标作为突破口，否则高校在自主竞争中会本能排斥弱势生源。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, p. 5]]）
-> > - **全过程融合论** 强调缺乏导师制、学业辅导与心理融合的硬性配额会导致受助学生高挂科率与边缘化体验。
+> > - **全过程融合论** 强调缺乏[[Mentorship|导师制]]、学业辅导与心理融合的硬性配额会导致受助学生高挂科率与边缘化体验。
 
 > [!warning|limits] 适用局限
-> 高等教育平权政策通常作用于公立与政府资助系统的高等院校入口端，难以直接约束私立营利性大学的自主招生行为；同时该政策无法自动消除劳动力市场中基于社会关系网络、名校标签与阶层惯习的就业歧视。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 6, 19]]）
+> 高等教育平权政策通常作用于公立与政府资助系统的高等院校入口端，难以直接约束私立营利性大学的[[Autonomous Admissions Reform Pilot|自主招生]]行为；同时该政策无法自动消除劳动力市场中基于社会关系网络、名校标签与阶层[[Habitus|惯习]]的就业歧视。（[[Argument_Phyo_2025_SocSci|Phyo & Ilie, 2025, pp. 6, 19]]）
 
 ---
 

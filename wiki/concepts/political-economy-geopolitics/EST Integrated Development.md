@@ -7,10 +7,10 @@ aliases:
 summary: "教育、科技与人才三个子系统协同演进的一体化发展战略构想，以系统论和协同论为理论基础，强调教育的基础支撑、科技的动力牵引与人才的核心驱动之间的协同协调机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/education-economics
   - theme/innovation-policy
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Total Factor Productivity]]"
   - "[[Horizontal Coordination]]"
   - "[[Variable]]"
+  - "[[New Quality Productive Forces]]"
   - "[[Scientific Mobility]]"
   - "[[Professional Interest]]"
 related_theories:
@@ -61,6 +62,7 @@ related_arguments:
   - "[[Argument_Zhao_Li_2026_EDR]]"
   - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
   - "[[Argument_Liu_Qiu_2026_JECNUES]]"
+  - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
 confidence: high
 status: active
 created: 2026-06-12
@@ -188,6 +190,7 @@ updated: 2026-12-20
 > | [[Argument_Liu_Qiu_2026_JECNUES\|刘骥和丘霖 (2026)]] | 168 个国家或地区及 204,643 名科学家（1930—2019 年 9 个队列） | 相关分析、[[Principal Component Analysis\|主成分分析]]（PCA）、[[Ordinary Least Squares\|OLS]] 回归、[[Granger Causality Test\|格兰杰因果检验]]与核密度估计 | 教育指数、科技指数、人才指数及人均 GDP | 人均 GDP 与三指数相关：$r=0.704$（教育）、$0.690$（科技）、$0.484$（人才）；PCA 人才指数权重 68.18%（特征值 3.018，方差贡献率 60.38%）；OLS 回归人才指数系数：人均 GDP $0.041$（$R^2=0.890$）、科技 $0.054$（$R^2=0.634$）、教育 $0.013$（$R^2=0.599$） | 相关均 $p<0.05$；PCA Bartlett $=357.177, p<0.001$；OLS 分别为 $p<0.05$、$p<0.01$、$p<0.01$ | 宏观国别代理变量与队列截面相关无法完全排除未观测混杂因素，青年队列（1990—2019 年）效应尚处于累积期 |
 > | [[Argument_Zhao_Li_2026_EDR\|赵心慧和李志明 (2026)]] | 162 个国家跨国面板（1995–2020 年，基准回归 $N=2{,}759$）；44 个经济体国际比较（1999–2020 年）；25 位专家访谈 | 修正[[Coupling Coordination Model\|耦合协调度模型]]、双向[[Fixed-Effect Model\|固定效应模型]]、异方差[[Instrumental Variables\|工具变量]]、系统 GMM、中介效应与[[Grey Prediction Model\|GM(1,1)]]灰色预测 | 教育—科技—人才耦合协调度、对数人均 GDP、传统与福利相关[[Total Factor Productivity\|TFP]] | 基准双向固定效应系数 $0.524$（$SE=0.126, R^2=0.993$）；异方差 IV $1.686$（$SE=0.281$）；缩尾 $0.557$；传统耦合协调模型 $0.641$；系统 GMM $0.108$；中介效应占比传统 TFP $47.1\%$、福利相关 TFP $33.6\%$；分收入组：低收入 $0.356$、中低收入 $0.800$、中高收入 $2.168$、高收入 $0.013$；中国协调度 1999 年 $0.280$（第 31 位）升至 2020 年 $0.535$（第 8 位），预测 2033 年达 $0.8$ 以上、2035 年达 $0.856$ | 基准、IV、缩尾、传统模型与 GMM 均 $p<0.01$；中低与中高收入 $p<0.01$；低与高收入不显著；传统 TFP 中介 $0.247$（$p<0.01$），福利相关 TFP 中介 $0.176$（$p<0.1$） | 跨国统计数据存在滞后与口径差异，佩恩表仅更新至 2019 年；GM(1,1) 外推假设参数稳定，未纳入突发结构冲击 |
 > | [[Argument_He_Zhang_Wang_2026_EduEcon\|何勤等 (2026)]] | 2016—2023 年中国 30 个省市面板（剔除西藏及港澳台，$N=240$） | 熵权法综合测度、[[Difference-in-Differences\|双重差分法]]（DID）、[[Instrumental Variables\|2SLS]] 与 [[Propensity Score Matching\|PSM-DID]] | 三维 15 项指标教育科技人才一体化得分、强基计划试点（首批 36 校） | 年均增速 $16.97\%$（2016—2019 年 $15.06\%$，2020—2023 年 $20.78\%$）；基准 DID 系数 $0.086$（$SE=0.022$），资源支撑 $0.092$、协同转化 $0.071$、产出效能 $0.097$；2SLS 为 $0.318$（$SE=0.079$）；PSM-DID 为 $0.111$（$SE=0.026$）；东部 $0.117$ 高于中西部 $0.045$ | 基准、资源支撑、产出效能、2SLS 与 PSM-DID 均 $p<0.01$；协同转化、东部与中西部及组间差异（$0.072$）均 $p<0.05$ | 省级面板仅纳入首批 36 校，仍难完全剥离宏观经济周期与区域产业政策混杂 |
+> | [[Argument_Zong_Fan_Wang_2026_EduEcon\|宗晓华等 (2026)]] | 2012—2022 年中国大陆 31 个省市面板（$N=341$，2SLS $N=339$） | 双向固定效应、三元交互项、耦合协调度替换与历史 IV（2SLS） | 高等教育劳动力占比、生均经费、政府科技投入及三类耦合协调度（对[[New Quality Productive Forces\|新质生产力]]） | 控二元项后三元交互净效应 $0.230$（$SE=0.08$）；三元耦合协调度 $0.658$（$SE=0.13$）高于“教育—人才” $0.518$ 与“科技—人才” $0.235$；2SLS 三元交互 $0.045$（$SE=0.01$）；分学历三元交互研究生 $0.132$ 高于本科 $0.043$ 与专科 $0.041$ | 上述三元交互与三类耦合协调度均 $p<0.01$；2SLS 四方程第一阶段 $F=13.23\text{–}36.25$ | 省级宏观面板未涵盖高校内部治理与产学研微观转化机制 |
 
 ---
 
@@ -208,3 +211,4 @@ updated: 2026-12-20
 - [[Argument_Liu_Qiu_2026_JECNUES|刘骥和丘霖 (2026)]] — 构建覆盖 168 个国家或地区与 204,643 名科学家的数据库，证实世界教育、科技、人才三大中心围绕科学家联动且演变具有时空一致性。
 - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 基于 1995–2020 年 162 个国家面板数据证实教育科技人才耦合协调度经由全要素生产率促进经济增长，并测算中国 2020 年排名第 8、预计 2033 年达到良好协调。
 - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 从资源支撑、协同转化与产出效能三维度测算 2016—2023 年中国省级一体化得分，证实强基计划显著提升整体及各维度表现并揭示三条传导机制。
+- [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 基于 2012—2022 年省级面板数据对比二元与三元协同模式，证实教育科技人才一体化对新质生产力的促进作用优于任一二元协调且在研究生层次增益最强。

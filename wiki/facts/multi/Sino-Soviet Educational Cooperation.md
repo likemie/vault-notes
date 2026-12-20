@@ -14,7 +14,7 @@ subtype: program
 region: multi
 fact_region: "multi"
 fact_kind: "program"
-fact_related_count: 11
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -37,17 +37,19 @@ related_theories:
   - "[[Human Capital Theory]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Karl Marx]]"
 related_facts:
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Chinese Academy of Sciences]]"
+  - "[[1952 Reorganization of Chinese Universities]]"
   - "[[Belt and Road Initiative]]"
 related_arguments:
   - "[[Argument_Woo_2023_HEP]]"
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -69,7 +71,7 @@ updated: 2026-11-11
 > [!policy-design] 方案设计
 > - **项目目标** 建立高度匹配苏联式重工业经济计划的专门化高等工业教育体系，自主培养大规模工程师与科学家队伍。
 > - **覆盖对象** 全国百余所高等院校骨干教师、科研骨干以及选派赴苏联各大学与科研机构的中国优秀留学生。
-> - **干预措施** 涵盖按苏联专业学院模式展开的1952年全国高校院系调整、聘请苏联顾问协助清华与哈工大等重点高校建立新型工程教研室与实验室、翻译出版数千种苏联大学统编教材，以及每年由国家全额资助成批派遣青年学子留苏。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 693)]]
+> - **干预措施** 涵盖按苏联专业学院模式展开的1952年[[1952 Reorganization of Chinese Universities|全国高校院系调整]]、聘请苏联顾问协助清华与哈工大等重点高校建立新型工程教研室与实验室、翻译出版数千种苏联大学统编教材，以及每年由国家全额资助成批派遣青年学子留苏。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 693)]]
 > - **实施控制** 设立专门的留学生预备部与外事接待机构，推行严格的政治审查、学业档案跟踪与归国统一分配制度。
 
 > [!citation-card] 中苏教育合作盛衰的历史镜像（[[Argument_Woo_2023_HEP|Woo, 2023]]; Li, 2017）
@@ -103,7 +105,7 @@ updated: 2026-11-11
 > > [!axis] 意识形态同盟与大国国家主权利益的冲突
 > > 历史学者与政治学家长期探讨中苏教育科技合作骤然中断的根源。
 > >
-> > - **意识形态派生论** 认为中苏对马克思列宁主义教条解释的激进化分歧直接阻断了国家间合作的道义合法性。
+> > - **意识形态派生论** 认为中苏对[[Karl Marx|马克思]]列宁主义教条解释的激进化分歧直接阻断了国家间合作的道义合法性。
 > > - **国家[[Strategic Autonomy|战略自主]]论** 强调中国对国家主权与国防自主权的坚守，与苏联大党大国沙文主义和要求掌控中国军事科技的意图产生不可调和的矛盾。
 >
 > > [!axis] 对当代[[Belt and Road Initiative|一带一路]]跨国[[Education Going Global|教育出海]]的历史镜鉴

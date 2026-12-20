@@ -11,7 +11,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 13
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -40,6 +40,7 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[Ministry of Education of the People's Republic of China]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
   - "[[Top-Notch Students Training Program]]"
 related_arguments:
   - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
@@ -55,7 +56,7 @@ updated: 2026-12-20
 > 强基计划（Strengthening Basic Disciplines Program），正式名称为基础学科招生改革试点，是[[Ministry of Education of the People's Republic of China|中国教育部]]于 2020 年 1 月启动的高等学校招生与培养改革项目，旨在选拔培养有志于服务国家重大战略需求、综合素质优秀或基础学科拔尖的学生，突出基础学科支撑作用。[[Argument_He_Zhang_Wang_2026_EduEcon|(何勤等, 2026)]]
 
 > [!program-context] 项目背景
-> - **立项时间与依据** 2020 年 1 月，教育部印发《关于在部分高校开展基础学科招生改革试点工作的意见》（教学〔2020〕1 号），试点高校自此停止原有的自主招生方式。
+> - **立项时间与依据** 2020 年 1 月，教育部印发《关于在部分高校开展基础学科招生改革试点工作的意见》（教学〔2020〕1 号），试点高校自此停止原有的[[Autonomous Admissions Reform Pilot|自主招生]]方式。
 > - **发起主体** [[Ministry of Education of the People's Republic of China|中华人民共和国教育部]]统筹部署并推动多部门资源与数据共享。
 > - **覆盖规模** 2020 年首批纳入 36 所试点高校，2022 年新增东北大学、湖南大学和西北农林科技大学 3 所高校，试点高校总数达 39 所。
 > - **制度前序** 在 2003 年高校自主选拔录取改革试点、2009 年基础学科拔尖学生培养试验计划和 2018 年[[Top-Notch Students Training Program|基础学科拔尖学生培养计划]] 2.0 基础上推出，针对自主招生中学科重点不够集中、招生与培养衔接不足的问题调整制度设计。[[Argument_He_Zhang_Wang_2026_EduEcon|(何勤等, 2026)]]

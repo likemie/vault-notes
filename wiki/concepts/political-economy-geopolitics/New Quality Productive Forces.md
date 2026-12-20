@@ -6,22 +6,34 @@ aliases:
 summary: "指以创新为主导、以高科技、高效能、高质量为特征的先进生产力质态，以全要素生产率提升为标志，要求重塑技术技能人才素养结构与产教协同网络。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 5
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 14
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - economics/productivity
   - region/china
   - policy/innovation
 related_concepts:
   - "[[Total Factor Productivity]]"
+  - "[[Variable]]"
   - "[[Industry-Education Integration Community]]"
 related_arguments:
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
+  - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
   - "[[Argument_Zhao_Li_2026_EDR]]"
 related_facts:
   - "[[ASEAN]]"
+related_theories:
+  - "[[Human Capital Theory]]"
+related_methods:
+  - "[[Effect Size]]"
+  - "[[Entropy Weight Method]]"
+  - "[[Fixed-Effect Model]]"
+  - "[[Coupling Coordination Model]]"
+  - "[[Instrumental Variables]]"
+related_persons:
+  - "[[Karl Marx]]"
 confidence: medium
 status: draft
 created: 2026-06-05
@@ -31,7 +43,7 @@ updated: 2026-12-20
 ---
 
 > [!def] New Quality Productive Forces
-> 新质生产力（New Quality Productive Forces）是指以创新为主导、以高科技、高效能、高质量为特征，由技术革命性突破、生产要素创新性配置与产业深度转型升级催生的先进生产力质态。该概念深化了马克思主义生产力理论，以[[Total Factor Productivity|全要素生产率]]大幅提升为核心标志；在教育与人力资源开发领域，它要求打破传统的单一工种技能培训惯性，转向培育兼具前沿数字化技术应用能力与现场工艺革新素养的高技能复合型人才。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 286, 300)]]
+> 新质生产力（New Quality Productive Forces）是指以创新为主导、以高科技、高效能、高质量为特征，由技术革命性突破、生产要素创新性配置与产业深度转型升级催生的先进生产力质态。该概念深化了[[Karl Marx|马克思]]主义生产力理论，以[[Total Factor Productivity|全要素生产率]]大幅提升为核心标志；在教育与人力资源开发领域，它要求打破传统的单一工种技能培训惯性，转向培育兼具前沿数字化技术应用能力与现场工艺革新素养的高技能复合型人才。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 286, 300)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指涉由颠覆性技术突破、要素优化组合与新型产业生态构成的先进生产力系统及其对劳动者素养的全新要求。
@@ -103,6 +115,18 @@ updated: 2026-12-20
 
 ---
 
+> [!empirical-divider]
+
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
+> <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
+>
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> |---|---|---|---|---|---|---|
+> | [[Argument_Zong_Fan_Wang_2026_EduEcon\|宗晓华等 (2026)]] | 2012—2022 年中国大陆 31 个省级行政单位面板数据（基准 $N=341$，2SLS $N=339$） | [[Entropy Weight Method\|熵权法]]综合指数、省份与年份双向[[Fixed-Effect Model\|固定效应模型]]、[[Coupling Coordination Model\|耦合协调度模型]]与历史[[Instrumental Variables\|工具变量法]]（2SLS） | 生产力三要素 13 项三级指标合成指数（放大 100 倍）、高等教育劳动力占比、生均经费与政府科技投入 | 指数由 2012 年 $5.35$ 升至 2022 年 $18.19$（均值 $9.88, SD=8.21$）；单要素高教占比 $0.173$（$SE=0.13$）；控二元项后三元交互净效应 $0.230$（$SE=0.08$）；三元耦合协调度 $0.658$（$SE=0.13$）高于“教育—人才” $0.518$ 与“科技—人才” $0.235$；分要素回归三元交互对新质劳动对象 $0.484$、新质劳动资料 $0.245$、新质劳动者 $0.035$；分学历单要素研究生 $1.620$（专科 $-0.091$、本科 $0.206$），三元交互研究生 $0.132$（专科 $0.041$、本科 $0.043$） | 单要素总体与新质劳动者不显著；三元交互净效应、耦合协调度、劳动对象、劳动资料与研究生系数均 $p<0.01$；2SLS 四方程第一阶段 $F=13.23\text{–}36.25$ | 少量缺失值以插值法补齐；全文未单独报告新质劳动者中介效应表 |
+
+---
+
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 结合中国与[[ASEAN|东盟]]职业教育合作，剖析新质生产力对跨国复合技术技能人才素养规格的重构要求，论证从封闭式技能培训迈向[[Industry-Education Integration Community|跨区域产教共生生态圈]]的治理路径。
 > - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在讨论教育科技人才一体发展以筑牢新质生产力基础性、战略性支撑的背景下，实证检验其通过提升[[Total Factor Productivity|全要素生产率]]（传统与福利相关口径分别承担 47.1% 与 33.6% 中介效应）驱动经济增长的机制。
+> - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 依据马克思生产力三要素构建 2012—2022 年省级新质生产力熵权指数，证实单纯高教[[Human Capital Theory|人力资本]]无显著直接效应，须依托教育科技人才三元协同并跨越研究生门槛方能显著驱动新质劳动对象与劳动资料发展。

@@ -11,7 +11,7 @@ summary: "利用满足相关性与排他性约束的外生工具变量阻断反�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 33
+method_related_count: 36
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -51,17 +51,20 @@ related_methods:
   - "[[Regression Discontinuity Design]]"
   - "[[Shift-Share Instrument]]"
   - "[[Confidence Interval]]"
+  - "[[Placebo Test]]"
   - "[[Experimental Research]]"
   - "[[Randomised Controlled Trials]]"
 related_instruments: []
 related_persons:
   - "[[Abraham Wald]]"
 related_facts:
+  - "[[1952 Reorganization of Chinese Universities]]"
   - "[[Strengthening Basic Disciplines Program]]"
 related_arguments:
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Zhao_Li_2026_EDR]]"
   - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
+  - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
 confidence: high
 status: completed
 created: 2026-11-02
@@ -135,7 +138,7 @@ updated: 2026-12-20
 > 2. **筛选外生工具变量并论证排他性约束** 界定不受个体能力与主观动机操纵的准随机外生冲击（如突发极端气候、法定制度断层），从逻辑与制度脉络论述该变量只能通过处理变量影响最终产出。
 > 3. **运行第一阶段回归与弱工具检验** 拟合第一阶段方程，检验系数显著性，核查一阶段回归有效 $F$ 统计量是否达到经验阈值（通常要求 $F > 10$ 或通过 Stock-Yogo 弱工具检验临界值）。
 > 4. **拟合第二阶段模型并报告 2SLS 系数** 代入一阶段预测值拟合主模型，采用聚类稳健标准误报告因果系数大小与[[Confidence Interval|置信区间]]。
-> 5. **开展全套排他性证伪与敏感性检验** 检验工具变量对基线可测协变量的平衡性；进行安慰剂检验（Placebo Test）确认工具变量在处理发生前对结果变量无预测力。
+> 5. **开展全套排他性证伪与敏感性检验** 检验工具变量对基线可测协变量的平衡性；进行[[Placebo Test|安慰剂检验]]（Placebo Test）确认工具变量在处理发生前对结果变量无预测力。
 
 ---
 
@@ -184,4 +187,5 @@ updated: 2026-12-20
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 将工具变量法确立为科学学因果推断三大准实验支柱之一，以拓扑图阐释排他性约束，综述利用多云天气识别望远镜时间因果效应、二战政治清洗识别同行溢出及委员会性别构成的经典实证应用（pp. 341–350）。
 > - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在稳健性检验中采用异方差构造的工具变量法缓解教育科技人才耦合协调度与经济增长之间的反向因果和遗漏变量问题（系数 $1.686, p<0.01$；Cragg–Donald Wald $F=77.676$，Hansen–$J$ $p=0.343$）。
-> - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 以 1952 年院系调整各省迁入 985 院系数量与当年国家财政性教育经费对数的交乘项作为[[Strengthening Basic Disciplines Program|强基计划]]工具变量，通过两阶段最小二乘法（$F=18.37$）处理内生性。
+> - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 以 1952 年[[1952 Reorganization of Chinese Universities|院系调整]]各省迁入 985 院系数量与当年国家财政性教育经费对数的交乘项作为[[Strengthening Basic Disciplines Program|强基计划]]工具变量，通过两阶段最小二乘法（$F=18.37$）处理内生性。
+> - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 分别选取 1990–2000 年人口出生率、1953 年高校净搬迁数、1901–1920 年民国新式小学数及其三元交互项作为高教劳动力、高教经费、科技投入与一体化交互项的工具变量，开展两阶段最小二乘法估计（第一阶段 $F=13.23\text{–}36.25$）。

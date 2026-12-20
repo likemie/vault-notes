@@ -11,7 +11,7 @@ summary: "在无法实现随机分配的真实教育情境中通过非等对控�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 103
+method_related_count: 105
 method_related_level: 10
 method_related_stars: "💎💎💎⭐"
 method_related_color: "#dcfce7"
@@ -91,8 +91,10 @@ related_methods:
   - "[[Matching]]"
   - "[[Analysis of Covariance]]"
   - "[[Hierarchical Linear Model]]"
+  - "[[Placebo Test]]"
   - "[[Inverse Probability of Treatment Weighting]]"
   - "[[Fixed-Effect Model]]"
+  - "[[Parallel Trends Test]]"
   - "[[Standard Error]]"
   - "[[Meta-analysis]]"
   - "[[Qualitative Research]]"
@@ -136,7 +138,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 ---
@@ -169,7 +171,7 @@ updated: 2026-12-18
 > - **数据结构** 重复截面数据、面板数据（Panel Data）、多时间点追踪序列、多层嵌套行政数据（学生-班级-学校）。
 > - **设计形态** 非等对控制组前后测设计、[[Time Series Design|间断时间序列设计]]（Interrupted Time Series, [[Intelligent Tutoring Systems|ITS]]）、[[Regression Discontinuity Design|断点回归设计]]（Regression Discontinuity Design, RDD）、轮换对等设计。
 > - **统计控制工具** [[Propensity Score Matching\|倾向得分匹配]]（Propensity Score [[Matching]], PSM）、[[Difference-in-Differences\|双重差分]]模型（DID）、[[Analysis of Covariance\|协方差分析]]（Analysis of Covariance, ANCOVA）、[[Hierarchical Linear Model\|多层线性模型]]（Hierarchical Linear Model, HLM）。
-> - **辅助技术** 熵平衡（Entropy Balancing）、合成控制法（Synthetic Control）、断点局域多项式平滑、安慰剂检验（Placebo Tests）。
+> - **辅助技术** 熵平衡（Entropy Balancing）、合成控制法（Synthetic Control）、断点局域多项式平滑、[[Placebo Test|安慰剂检验]]（Placebo Tests）。
 
 ---
 
@@ -233,7 +235,7 @@ updated: 2026-12-18
 >   - Python：`linearmodels`（面板与双重差分）、`causalinference`（因果匹配与平衡性检验）。
 > - **标准流程**
 >   1. 数据清洗并检查基线前测平衡性（计算 $\text{SMD}_{\text{baseline}}$ 并绘制平衡性图）；
->   2. 检验平行趋势假设（绘制事件研究法 Event-Study 动态滞后与超前系数图）；
+>   2. 检验平行趋势假设（绘制[[Parallel Trends Test|事件研究法]] Event-Study 动态滞后与超前系数图）；
 >   3. 估计核心处理效应并引入聚类稳健[[Standard Error\|标准误]]（Cluster-Robust Standard Errors at school/class level）；
 >   4. 开展安慰剂检验（伪断点检验、提前干预检验）与协变量替换敏感性测试。
 

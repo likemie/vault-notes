@@ -9,9 +9,9 @@ summary: "利用自然界、历史事件、政策突变或制度行政划分产�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 27
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 31
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -37,9 +37,11 @@ related_theories: []
 related_methods:
   - "[[Random Assignment]]"
   - "[[Randomised Controlled Trials]]"
+  - "[[Parallel Trends Test]]"
   - "[[Difference-in-Differences]]"
   - "[[Regression Discontinuity Design]]"
   - "[[Instrumental Variables]]"
+  - "[[Placebo Test]]"
   - "[[Quasi-Experimental Designs]]"
   - "[[Experimental Research]]"
 related_instruments: []
@@ -51,9 +53,11 @@ related_facts:
   - "[[National Institutes of Health]]"
   - "[[Bayh-Dole Act of 1980]]"
   - "[[Howard Hughes Medical Institute]]"
+  - "[[Strengthening Basic Disciplines Program]]"
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
+  - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
 confidence: high
 status: active
 created: 2026-11-02
@@ -86,7 +90,7 @@ updated: 2026-12-20
 
 > [!method-stack] 方法层级
 > - **研究设计** 依托制度突变、行政界线或不可抗力事件构建的自然准实验。
-> - **前置步骤** 检验外生冲击的有效性、平行趋势检验或阈值连续性检验、混杂协变量平衡性诊断。
+> - **前置步骤** 检验外生冲击的有效性、[[Parallel Trends Test|平行趋势检验]]或阈值连续性检验、混杂协变量平衡性诊断。
 > - **核心估计技术** [[Difference-in-Differences|双重差分]]（DID）、[[Regression Discontinuity Design|断点回归设计]]（RDD）、[[Instrumental Variables|工具变量法]]（IV）。
 
 ---
@@ -96,7 +100,7 @@ updated: 2026-12-20
 > 2. 定义处理组与未受干预的对照组，检验两组在冲击发生前的先验特征平衡性与平行演化趋势。
 > 3. 收集冲击前后的微观面板数据或断点邻域样本。
 > 4. 运用双重差分或断点回归模型估计局部平均处理效应。
-> 5. 进行安慰剂检验、敏感性分析与带宽敏感性检验，排除替代性竞争假说。
+> 5. 进行[[Placebo Test|安慰剂检验]]、敏感性分析与带宽敏感性检验，排除替代性竞争假说。
 
 > [!method-stack] 数据与变量
 > - **数据结构** 微观追踪面板数据、行政审批全量底表、断点截面微观数据。

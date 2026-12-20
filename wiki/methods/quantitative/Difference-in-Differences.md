@@ -11,7 +11,7 @@ summary: "一种用于评估公共政策或教育干预因果效应的准实验�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 53
+method_related_count: 55
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dcfce7"
@@ -57,10 +57,12 @@ related_methods:
   - "[[Propensity Score Matching]]"
   - "[[Regression Discontinuity Design]]"
   - "[[Matching]]"
+  - "[[Parallel Trends Test]]"
   - "[[Pre-test and Post-test]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Natural Experiment]]"
   - "[[Fixed-Effect Model]]"
+  - "[[Placebo Test]]"
   - "[[Multiple Regression]]"
   - "[[Effect Size]]"
   - "[[Ordinary Least Squares]]"
@@ -109,7 +111,7 @@ updated: 2026-12-20
 > [!method-position] [[Epistemology\|认识论]]与因果识别定位
 > - **知识观** 遵循[[Counterfactual\|反事实]][[Causality\|因果推断]]框架。认为虽然非实验数据中存在不可忽视的遗漏[[Variable\|变量]]偏误，但只要未观测的混杂因素在时间维度上保持恒定（Time-Invariant Unobserved [[Heterogeneity]]），便可通过组间横向差异与组内时间纵向差异的代数正交消除偏误。
 > - **核心识别假定** **平行趋势假定（Parallel Trends Assumption）**，即反事实假设：在未发生政策干预的情形下，处理组的[[Dependent Variable\|结果变量]]将沿着与对照组完全相同的轨迹演进。
-> - **有效性标准** [[Internal Validity\|内部效度]]取决于平行趋势检验（Pre-trend Testing）与政策外生性；统计推断效度需严谨校正群聚[[Standard Error\|标准误]]（Cluster-Robust Standard Errors）。
+> - **有效性标准** [[Internal Validity\|内部效度]]取决于[[Parallel Trends Test|平行趋势检验]]（Pre-trend Testing）与政策外生性；统计推断效度需严谨校正群聚[[Standard Error\|标准误]]（Cluster-Robust Standard Errors）。
 > - **不声称回答的问题** DID 不能直接消除随时间动态变化的未观测混杂偏误（Time-Varying Confounders），亦不能在缺乏前[[Pre-test and Post-test\|后测]]数据的横截面中推断因果。
 
 > [!contrast-table] 因果识别策略对比：DID vs [[Randomised Controlled Trials\|RCT]] vs [[Regression Discontinuity Design\|RDD]] vs [[Propensity Score Matching\|PSM]]
@@ -124,7 +126,7 @@ updated: 2026-12-20
 > - **研究设计** [[Natural Experiment|自然实验]]（Natural Experiments）、[[Quasi-Experimental Designs\|准实验设计]]（[[Quasi-Experimental Designs\|QED]]）、多期交错采纳设计（Staggered Adoption Design）。
 > - **数据收集** 行政普查大数据（如英国[[National Pupil Database\|国家学生数据库]]）、学校历年督导报告、区域长期学业追踪数据。
 > - **分析方法** 双向[[Fixed-Effect Model\|固定效应模型]]（TWFE）、事件研究法（Event Study）、合成双重差分（Synthetic DID）、群组聚合估计（Callaway & Sant'Anna, 2021）。
-> - **辅助技术** 安慰剂检验（Placebo Test）、反事实合成匹配、组聚标准误调整（Wild Cluster Bootstrap）。
+> - **辅助技术** [[Placebo Test|安慰剂检验]]（Placebo Test）、反事实合成匹配、组聚标准误调整（Wild Cluster Bootstrap）。
 
 ---
 

@@ -14030,6 +14030,16 @@
     ]
   },
   {
+    "title": "Creative Classroom Environment",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Creative Classroom Environment.md",
+    "aliases": [
+      "创造性课堂环境",
+      "支持创造力的课堂环境",
+      "Creative Learning Environment"
+    ]
+  },
+  {
     "title": "Critiques of Visible Learning",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
@@ -28787,6 +28797,15 @@
     ]
   },
   {
+    "title": "New Supply Theory",
+    "type": "theory",
+    "path": "wiki/theories/political-economy-geopolitics/New Supply Theory.md",
+    "aliases": [
+      "新供给理论",
+      "新供给经济学"
+    ]
+  },
+  {
     "title": "Orientalism",
     "type": "theory",
     "path": "wiki/theories/political-economy-geopolitics/Orientalism.md",
@@ -33781,6 +33800,17 @@
     ]
   },
   {
+    "title": "Parallel Trends Test",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Parallel Trends Test.md",
+    "aliases": [
+      "平行趋势检验",
+      "事件研究法",
+      "Event Study",
+      "事前趋势检验"
+    ]
+  },
+  {
     "title": "Parallel-Forms Reliability",
     "type": "method",
     "path": "wiki/methods/quantitative/Parallel-Forms Reliability.md",
@@ -33862,6 +33892,16 @@
       "pilot study",
       "field testing",
       "实地测试"
+    ]
+  },
+  {
+    "title": "Placebo Test",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Placebo Test.md",
+    "aliases": [
+      "安慰剂检验",
+      "虚假政策检验",
+      "随机置换检验"
     ]
   },
   {
@@ -33989,6 +34029,17 @@
       "Individual Q-Factor",
       "Ability Parameter Q",
       "个体能力参数"
+    ]
+  },
+  {
+    "title": "Quantile Regression",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Quantile Regression.md",
+    "aliases": [
+      "分位数回归",
+      "条件分位数回归",
+      "Conditional Quantile Regression",
+      "QR"
     ]
   },
   {
@@ -34612,6 +34663,18 @@
       "Multilevel Meta-analysis",
       "3层元分析",
       "三水平元分析"
+    ]
+  },
+  {
+    "title": "Threshold Regression Model",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Threshold Regression Model.md",
+    "aliases": [
+      "门槛回归",
+      "门槛回归模型",
+      "门槛效应模型",
+      "Threshold Effect Model",
+      "Hansen Threshold Model"
     ]
   },
   {
@@ -45757,6 +45820,18 @@
     "subtype": "program"
   },
   {
+    "title": "1952 Reorganization of Chinese Universities",
+    "type": "fact",
+    "path": "wiki/facts/china/1952 Reorganization of Chinese Universities.md",
+    "aliases": [
+      "1952年院系调整",
+      "全国高校院系调整",
+      "院系调整",
+      "1952 年全国高校院系调整"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "2009 China Inclusive Education Conference",
     "type": "fact",
     "path": "wiki/facts/china/2009 China Inclusive Education Conference.md",
@@ -46171,6 +46246,17 @@
     "subtype": "policy"
   },
   {
+    "title": "Autonomous Admissions Reform Pilot",
+    "type": "fact",
+    "path": "wiki/facts/china/Autonomous Admissions Reform Pilot.md",
+    "aliases": [
+      "高等学校自主选拔录取改革试点",
+      "自主招生",
+      "高校自主招生改革"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Belt and Road Education Action Plan",
     "type": "fact",
     "path": "wiki/facts/china/Belt and Road Education Action Plan.md",
@@ -46385,6 +46471,17 @@
     "subtype": "policy"
   },
   {
+    "title": "Pilot Reform of Long-Term Use Rights for Scientific and Technological Achievements",
+    "type": "fact",
+    "path": "wiki/facts/china/Pilot Reform of Long-Term Use Rights for Scientific and Technological Achievements.md",
+    "aliases": [
+      "长期使用权改革",
+      "赋予科研人员职务科技成果所有权或长期使用权试点实施方案",
+      "职务科技成果赋权改革"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Quota Allocation Scheme",
     "type": "fact",
     "path": "wiki/facts/china/Quota Allocation Scheme.md",
@@ -46560,6 +46657,17 @@
       "Big Fund",
       "国家大基金",
       "National Integrated Circuit Industry Investment Fund"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "China Provincial Marketization Index",
+    "type": "fact",
+    "path": "wiki/facts/china/China Provincial Marketization Index.md",
+    "aliases": [
+      "中国分省份市场化指数",
+      "分省份市场化指数",
+      "中国分省份市场化指数报告（2021）"
     ],
     "subtype": "program"
   },
@@ -62461,6 +62569,11 @@
     "path": "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md"
   },
   {
+    "title": "Argument_Zong_Fan_Wang_2026_EduEcon",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Education and Economy/Argument_Zong_Fan_Wang_2026_EduEcon.md"
+  },
+  {
     "title": "Argument_Edmondson_2005_EPAA",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Education Policy Analysis Archives/Argument_Edmondson_2005_EPAA.md"
@@ -62539,6 +62652,11 @@
     "title": "Argument_Rickinson_2022_EducRes",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md"
+  },
+  {
+    "title": "Argument_Qian_Cao_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md"
   },
   {
     "title": "Argument_Wu_Li_2026_EDR",

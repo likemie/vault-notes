@@ -10,7 +10,7 @@ summary: "科学计量学与创新经济学中用于因果识别正式知识产�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 36
+method_related_count: 37
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -48,6 +48,7 @@ related_methods:
   - "[[Record Linkage]]"
   - "[[Journal Impact Factor]]"
   - "[[Genetic Matching]]"
+  - "[[Parallel Trends Test]]"
   - "[[Author Name Disambiguation]]"
   - "[[Matching]]"
 related_instruments: []
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-04
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -142,7 +143,7 @@ updated: 2026-12-12
 > - **数据结构** 专利配对面板数据（Panel Data），包含干预前至少两期的逐年被引记录。
 > - **[[Dependent Variable|因变量]]** 成果在各年份获得的同行学术前向引用频次（严格剔除合作研究者自引）。
 > - **[[Independent Variable|自变量]]** 专利状态变动哑变量（如专利授权、达成排他许可或非排他许可）。
-> - **关键诊断** 政策干预前被引增长率（斜率）的平行趋势检验。
+> - **关键诊断** 政策干预前被引增长率（斜率）的[[Parallel Trends Test|平行趋势检验]]。
 
 ---
 

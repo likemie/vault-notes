@@ -30,14 +30,17 @@ related_concepts:
   - "[[Innovation Hub]]"
   - "[[Construct]]"
   - "[[Operationalization]]"
+  - "[[School Autonomy]]"
   - "[[Early-Career Researchers]]"
   - "[[Innovation Ecosystem]]"
   - "[[Null Hypothesis]]"
   - "[[Heterogeneity]]"
 related_theories:
   - "[[Triple Helix]]"
+  - "[[New Supply Theory]]"
 related_methods:
   - "[[Natural Experiment]]"
+  - "[[Placebo Test]]"
   - "[[Instrumental Variables]]"
   - "[[Propensity Score Matching]]"
   - "[[Matching]]"
@@ -47,6 +50,7 @@ related_methods:
   - "[[Fixed-Effect Model]]"
   - "[[Entropy Weight Method]]"
   - "[[Standard Error]]"
+  - "[[Parallel Trends Test]]"
   - "[[Random Assignment]]"
   - "[[Confidence Interval]]"
 related_instruments: []
@@ -56,6 +60,10 @@ related_facts:
   - "[[Gaokao]]"
   - "[[Top-Notch Students Training Program]]"
   - "[[Ministry of Education of the People's Republic of China]]"
+  - "[[1952 Reorganization of Chinese Universities]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
+  - "[[Pilot Reform of Long-Term Use Rights for Scientific and Technological Achievements]]"
+  - "[[China Provincial Marketization Index]]"
 related_arguments: []
 sources:
   - "[[sources/He_Zhang_Wang_2026_EduEcon/He_Zhang_Wang_2026_EduEcon|He_Zhang_Wang_2026_EduEcon]]"
@@ -69,9 +77,9 @@ title: "Argument_He_Zhang_Wang_2026_EduEcon"
 argument_key: "Argument_He_Zhang_Wang_2026_EduEcon"
 argument_display_title: "基础学科招生改革对教育科技人才一体化的影响——基于“强基计划”的经验证据"
 argument_kind: "journal-article"
-argument_related_count: 28
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 36
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: "Education and Economy"
 book_title: ""
@@ -86,7 +94,7 @@ issuing_organization: ""
 > 党的二十大首次统筹部署教育、科技与人才三位一体发展，而既有关于[[Strengthening Basic Disciplines Program|强基计划]]的文献集中于选拔公平性、学生报考偏好与政策文本分析，宏观战略效应的实证识别几乎空白。以 2020 年基础学科招生改革试点作为[[Natural Experiment|准自然实验]]，能否证实该项改革在省级层面显著推动[[EST Integrated Development|教育科技人才一体化发展]]？面对部分高校报考遇冷的现实，这项改革通过哪些渠道发挥作用，在不同经济发展水平、市场化程度和区域的省份效果又有何差异？
 
 > [!claim] 核心主张
-> 基础学科招生改革在省级层面显著提升了教育科技人才一体化总体水平及资源支撑、协同转化、产出效能三个分维度表现；这一促进作用经平行趋势、安慰剂检验、[[Instrumental Variables|两阶段最小二乘法]]（Two-Stage Least Squares, 2SLS）、[[Propensity Score Matching|倾向得分匹配]]（Propensity Score [[Matching]], PSM）与[[Difference-in-Differences|双重差分法]]（Difference-in-Differences, DID）及排除同期政策干扰后依然稳健，在东部地区、人均国内生产总值（Gross Domestic Product, GDP）较高和市场化程度较高的省份更强，并主要通过优化人才供给结构、加快科技成果转化和重新配置教科资源三条渠道发挥作用。
+> 基础学科招生改革在省级层面显著提升了教育科技人才一体化总体水平及资源支撑、协同转化、产出效能三个分维度表现；这一促进作用经平行趋势、[[Placebo Test|安慰剂检验]]、[[Instrumental Variables|两阶段最小二乘法]]（Two-Stage Least Squares, 2SLS）、[[Propensity Score Matching|倾向得分匹配]]（Propensity Score [[Matching]], PSM）与[[Difference-in-Differences|双重差分法]]（Difference-in-Differences, DID）及排除同期政策干扰后依然稳健，在东部地区、人均国内生产总值（Gross Domestic Product, GDP）较高和市场化程度较高的省份更强，并主要通过优化人才供给结构、加快科技成果转化和重新配置教科资源三条渠道发挥作用。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2016—2023 年中国 30 个省市（剔除西藏、香港、澳门和台湾）省级平衡面板（$N=240$），覆盖 2020 年首批 36 所强基计划试点高校及强度检验中纳入的 2022 年新增 3 所高校。
@@ -114,7 +122,7 @@ issuing_organization: ""
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **[[Triple Helix\|三重螺旋理论]]**<br>（Triple Helix Model） | 强调大学、产业和政府在履行本职功能之外通过内嵌互动承担其他主体部分职能（Etzkowitz & Leydesdorff, 1995），用以解释强基计划打破单线培养壁垒、实现三方协同并提升一体化的总机制（H1）。 |
-> | **新供给理论**<br>（New Supply Theory） | 针对萨伊定律难以解释的结构性供需错配，主张通过更新供给结构、引导新供给创造新需求实现高质量发展，用以推导强基计划扩大理工农医与紧缺人文社科人才供给的机制（H2）。 |
+> | **[[New Supply Theory\|新供给理论]]**<br>（New Supply Theory） | 针对萨伊定律难以解释的结构性供需错配，主张通过更新供给结构、引导新供给创造新需求实现高质量发展，用以推导强基计划扩大理工农医与紧缺人文社科人才供给的机制（H2）。 |
 > | **科技成果转化逻辑** | 围绕信息不对称、市场机制不完善与产权界定不清所导致的效率损失，推导校研平台共享降低转化损耗并促进技术合同转移的机制（H3）。 |
 > | **教科资源再配置逻辑** | 从校际协同、政策协同与学研协同出发，说明试点高校依托外溢效应牵引教科资源向科研机构与非试点高校流动并放大一体化成效的机制（H4）。 |
 
@@ -190,7 +198,7 @@ issuing_organization: ""
 > |------|----------------|
 > | **熵权法综合评价**<br>Entropy Weight Method | 基于极差归一化、信息熵值与信息冗余度客观赋权，合成 2016—2023 年省级一体化总得分及资源支撑、协同转化、产出效能分维度得分。 |
 > | **双向固定效应双重差分**<br>[[Difference-in-Differences]] | 以 2020 年强基计划首批 36 所试点高校为外生冲击，控制经济、财政、教育协变量与省份、年份双向固定效应，采用省份层面聚类稳健标准误。 |
-> | **因果识别检验**<br>[[Instrumental Variables]] & [[Propensity Score Matching]] | 实施平行趋势检验、500 次随机省份—时间安慰剂检验、1952 年院系调整迁入 985 院系数与国家财政性教育经费对数交乘项 2SLS 估计，以及 1:1 近邻匹配 PSM-DID。 |
+> | **因果识别检验**<br>[[Instrumental Variables]] & [[Propensity Score Matching]] | 实施[[Parallel Trends Test\|平行趋势检验]]、500 次随机省份—时间安慰剂检验、1952 年[[1952 Reorganization of Chinese Universities\|院系调整]]迁入 985 院系数与国家财政性教育经费对数交乘项 2SLS 估计，以及 1:1 近邻匹配 PSM-DID。 |
 > | **竞争性政策排除与替代测度**<br>Robustness Checks | 纳入[[Top-Notch Students Training Program\|拔尖计划 2.0]] 基地入选变量与 2020 年长期使用权改革试点变量；改用等权重离差标准化测度因变量，并以强基计划强度（试点高校数）替代二元处理变量。 |
 > | **异质性与机制分析**<br>Heterogeneity & Mechanism Analysis | 按人均 GDP 与市场化指数（王小鲁等, 2021）构造中心化交乘项，按东部与中西部开展分组回归及 200 次自抽样组间系数差异检验；通过两步中介回归验证 H2–H4。 |
 
@@ -231,11 +239,11 @@ issuing_organization: ""
 > [!claim|step] 论证步骤一　强基计划是一次面向国家战略的准自然实验
 > 基础学科招生改革延续了高校综合评价与拔尖人才培养的探索脉络，同时以国家重大战略需求重塑学科布局与培养模式，为宏观因果评估提供了明确的外生政策节点。
 
-> [!phase] 从自主招生到强基计划的制度演进
+> [!phase] 从[[Autonomous Admissions Reform Pilot|自主招生]]到强基计划的制度演进
 >
 > - **自主选拔录取改革试点（2003 年）**
 >
->   教育部印发《关于做好高等学校自主选拔录取改革试点工作的通知》（教学厅〔2003〕2 号），在 22 所高校开展自主招生试点，在探索综合评价与破解“唯分数论”方面取得积极成效，但逐渐暴露学科重点不集中、招生与培养衔接不足等挑战。
+>   教育部印发《关于做好高等[[School Autonomy|学校自主]]选拔录取改革试点工作的通知》（教学厅〔2003〕2 号），在 22 所高校开展自主招生试点，在探索综合评价与破解“唯分数论”方面取得积极成效，但逐渐暴露学科重点不集中、招生与培养衔接不足等挑战。
 >
 > - **基础学科拔尖学生培养试验计划（2009 年）**
 >
@@ -349,7 +357,7 @@ issuing_organization: ""
 > [!sub-claim] 4. 换样本、控政策和换指标后结论不变
 
 > [!ref-table] 稳健性检验结果
-> | 变量 | (1) PSM-DID | (2) 拔尖计划 2.0 | (3) 长期使用权改革 | (4) 离差标准化 | (5) 强基计划强度 |
+> | 变量 | (1) PSM-DID | (2) 拔尖计划 2.0 | (3) [[Pilot Reform of Long-Term Use Rights for Scientific and Technological Achievements\|长期使用权改革]] | (4) 离差标准化 | (5) 强基计划强度 |
 > |---|---|---|---|---|---|
 > | Reform | 0.111\*\*\* (0.026) | 0.071\*\*\* (0.021) | 0.072\*\*\* (0.023) | 5.573\*\*\* (1.331) | 0.028\*\*\* (0.008) |
 > | 控制变量 / 省份与年份固定效应 | √ / √ / √ | √ / √ / √ | √ / √ / √ | √ / √ / √ | √ / √ / √ |
@@ -360,7 +368,7 @@ issuing_organization: ""
 > [!feature] 五项稳健性检验设定细节
 > - **PSM-DID 1:1 近邻匹配** 选取人均 GDP、科学技术支出、地方教育经费与人口数量（均取对数）作为协变量实施匹配以缓解样本选择偏误；匹配后有效样本为 141，系数为 0.111（1% 水平显著）。
 > - **排除拔尖计划 2.0 干扰** 拔尖计划 2.0 于 2019 与 2020 年分两批公布 104 个与 95 个基地；纳入省份是否有基地入选这一控制变量后，强基计划系数仍为 0.071（1% 水平显著）。
-> - **排除长期使用权改革干扰** 2020 年 5 月科技部等 9 部门印发《赋予科研人员职务科技成果所有权或长期使用权试点实施方案》（国科发区〔2020〕128 号）；加入试点省份虚拟变量后，系数为 0.072（1% 水平显著）。
+> - **排除[[Pilot Reform of Long-Term Use Rights for Scientific and Technological Achievements|长期使用权改革]]干扰** 2020 年 5 月科技部等 9 部门印发《赋予科研人员职务科技成果所有权或长期使用权试点实施方案》（国科发区〔2020〕128 号）；加入试点省份虚拟变量后，系数为 0.072（1% 水平显著）。
 > - **更换被解释变量测度方法** 改用等权重离差标准化重新加总 15 项二级指标以检验对熵权法单一赋权口径的敏感性，系数为 5.573（1% 水平显著）。
 > - **替换核心解释变量为强度指标** 以各省试点高校数量（纳入 2022 年新增 3 校，例如北京有 8 所试点高校）替代二元变量，每增加一所强基计划试点高校可推动一体化水平提升 0.028（1% 水平显著）。
 
@@ -386,7 +394,7 @@ issuing_organization: ""
 
 > [!factors] 地区差距从何而来
 > - **省份经济发展水平** 按人均 GDP 均值二分并中心化构造交互项（交乘项 0.117，1% 水平显著）。高发展水平省份在财政教育投入上更充裕，企业和政府维持竞争优势时对基础学科创新人才的需求更旺盛，且产学研用协同制度环境更成熟。
-> - **省份市场化程度** 采用《中国分省份市场化指数报告（2021）》指数中心化交互（王小鲁等, 2021; 交乘项 0.040，1% 水平显著）。强基计划依托在校生与毕业生跟踪调查及成长数据库动态反馈培养方案，本身具市场化对接属性；在高市场化省份，较低的流动壁垒让基础学科人才能够在高校与企业间自由流动，缓解协同转化短板。
+> - **省份市场化程度** 采用《[[China Provincial Marketization Index|中国分省份市场化指数报告（2021）]]》指数中心化交互（王小鲁等, 2021; 交乘项 0.040，1% 水平显著）。强基计划依托在校生与毕业生跟踪调查及成长数据库动态反馈培养方案，本身具市场化对接属性；在高市场化省份，较低的流动壁垒让基础学科人才能够在高校与企业间自由流动，缓解协同转化短板。
 > - **东中西部区位差异** 东部地区效应（0.117）明显高于中西部地区（0.045），组间差异 0.072 在 5% 水平显著。强基计划试点高校在东中西部的不均衡分布，叠加基础教育资源、人才流动活跃度、科研创新与成果转化能力的梯度差距，共同放大了区位分化。
 
 ---

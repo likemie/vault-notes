@@ -8,7 +8,7 @@ aliases:
 summary: "Pierre Bourdieu 的核心概念，指个体通过家庭社会化与教育获得并在特定场域中具有交换价值的文化资源（具身化、客体化和制度化）。在大规模教育实证研究中常操作化为家庭藏书量等资源，实证表明其既直接提升学业表现，又通过培育批判性认识论信念间接促进高阶成就。"
 type: concept
 domain: "sociology-of-education"
-related_count: 72
+related_count: 73
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -81,6 +81,7 @@ related_facts:
   - "[[Recommendation-Based Graduate Admission System]]"
   - "[[PISA]]"
   - "[[TOSCA]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
   - "[[TIMSS]]"
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
@@ -102,7 +103,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-08
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 ---
@@ -233,7 +234,7 @@ updated: 2026-12-18
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **教育再生产命题** | 教育系统默认以优势阶层的文化资源为基础，将社会不平等合法化为个人天赋 | 精英高校与正规学术选拔系统 | [[Pierre Bourdieu\|Bourdieu]]; [[Argument_Zheng_2023_ShanghaiSanlian\|郑雅君 (2023)]]; [[Argument_Xie_2017_PKUER\|谢爱磊 (2017)]] |
-> | **市场化择校命题** | 高知家庭运用信息扫描和文化惯习优势，通过面试和选拔占领优质学位 | 包含面试与自主招生的市场化择校环境 | Reay; Bereményi & Carrasco |
+> | **市场化择校命题** | 高知家庭运用信息扫描和文化惯习优势，通过面试和选拔占领优质学位 | 包含面试与[[Autonomous Admissions Reform Pilot\|自主招生]]的市场化择校环境 | Reay; Bereményi & Carrasco |
 > | **县域政策化择校命题** | 选拔程序极简化导致文化技术失效，必须让位于社会资本的关系比拼 | 中国县域及小城市城镇化教育迁移 | [[Argument_Teng_2025_CE\|Teng and Wang (2025)]] |
 > | **认识论中介促进命题** | 家庭文化资本通过提供智力刺激、降低教条确定性信念进而提升高阶学业表现 | 大规模量化追踪、家庭文化环境与认知中介分析 | [[Argument_Trautwein_2007_CEP\|Trautwein and Lüdtke (2007)]] |
 

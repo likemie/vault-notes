@@ -14,7 +14,7 @@ subtype: policy
 region: brazil
 fact_region: "brazil"
 fact_kind: "policy"
-fact_related_count: 34
+fact_related_count: 35
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -63,13 +63,14 @@ related_facts:
   - "[[OECD]]"
   - "[[World Bank]]"
   - "[[UNESCO]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
 related_arguments:
   - "[[Argument_Beech_2009_CE]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
 confidence: high
 status: active
 created: 2026-06-09
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 > [!policy-context] 政策背景
@@ -145,7 +146,7 @@ updated: 2026-12-17
 > | 维度 | 支持联盟（国际多边组织与联邦技术官僚） | 调适与阻抗联盟（地方公立大学、师范界与一线教师） |
 > |:---|:---|:---|
 > | 核心行动者 | 巴西联邦教育部（MEC）、国家教育委员会（CNE）、[[World Bank\|世界银行]]、跨国智库顾问 | 州立公立高中教师、综合性大学教授、师范进修学院学者 |
-> | 资源基础 | 国际金融资本、联邦行政立法权、国家统考（ENEM）设计权 | 课堂教学自由度、高校自主招生考卷（Vestibular）命题权、师范实训既有经验 |
+> | 资源基础 | 国际金融资本、联邦行政立法权、国家统考（ENEM）设计权 | 课堂教学自由度、高校[[Autonomous Admissions Reform Pilot\|自主招生]]考卷（Vestibular）命题权、师范实训既有经验 |
 > | 利益框架 | 强调全球经济[[Competitiveness\|竞争力]]、灵活性与去分科的通用能力建构 | 强调学科严密逻辑、基础知识完整性与地方教学负荷现实 |
 > | 主要策略 | 制定《指南》三大领域框架、宣传跨学科工作口号 | 固守 14 门独立学科知识要点、抵制超负荷[[Praxeology\|实践学]]时推挤 |
 >

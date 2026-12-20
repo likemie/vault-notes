@@ -8,7 +8,7 @@ aliases:
 summary: "比较教育学与国家治理理论核心概念，主要由高平纳坦系统阐发并经东亚教育政策研究拓展。该构念指强发展型国家在面对新自由主义全球化与知识经济冲击时，主动吸收学校自主办学、有限私立准入、教育券机制、大学公司化及绩效排名等市场竞争工具，将其作为国家驾驭全球资本、增强经济竞争力与提升体制灵活性的战略管理战术；国家在策略性引入市场机制的同时，始终牢固掌控核心财政命脉、公民意识形态认同与高利害制度问责权。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -44,6 +44,7 @@ related_facts:
   - "[[School Cluster System]]"
   - "[[School Excellence Model]]"
   - "[[Integrated Programme]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
 related_arguments:
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Lim_2015_CurricInq]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-18
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
@@ -109,7 +110,7 @@ updated: 2026-11-19
 > | [[Steering at a Distance]] | 概念 | 战术性市场化在行政治理层面的核心操作技术，替代垂直微观干预。 |
 > | [[Quasi-market]] | 概念 | 作为制度对比参照系，辨析东亚强国家操盘与英美凭单竞争的机制差异。 |
 > | [[State Educational Sovereignty]] | 概念 | 战术性市场化在全球化浪潮中坚决捍卫的国家核心利益底线。 |
-> | [[Integrated Programme]] | 事实 | 战术性市场化在资优教育学制分轨与自主招生层面的典型政策载体。 |
+> | [[Integrated Programme]] | 事实 | 战术性市场化在资优教育学制分轨与[[Autonomous Admissions Reform Pilot\|自主招生]]层面的典型政策载体。 |
 > | [[School Excellence Model]] | 事实 | 战术性市场化在学校绩效问责与远距离审计层面的关键技术支柱。 |
 
 ---

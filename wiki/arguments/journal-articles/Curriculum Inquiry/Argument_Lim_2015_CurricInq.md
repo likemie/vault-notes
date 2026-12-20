@@ -65,6 +65,7 @@ related_persons:
   - "[[Leonel Lim]]"
   - "[[Michael W. Apple]]"
   - "[[Basil Bernstein]]"
+  - "[[Émile Durkheim]]"
   - "[[Matthew Lipman]]"
   - "[[Richard Paul]]"
   - "[[Karl Popper]]"
@@ -72,6 +73,7 @@ related_facts:
   - "[[Independent Schools Initiative]]"
   - "[[Singapore Ministry of Education]]"
   - "[[Gifted Education Programme]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
   - "[[Hauptschule]]"
 related_arguments:
   - "[[Argument_Gopinathan_2007_GSE]]"
@@ -80,17 +82,17 @@ sources:
 part_of:
 status: completed
 created: 2026-11-18
-updated: 2026-12-15
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lim_2015_CurricInq"
 argument_key: "Argument_Lim_2015_CurricInq"
 argument_display_title: "Elite rationalities and curricular form: “Meritorious” class reproduction in the elite thinking curriculum in Singapore"
 argument_kind: "journal-article"
-argument_related_count: 48
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Curriculum Inquiry"
 book_title: ""
 publication_place: ""
@@ -116,7 +118,7 @@ issuing_organization: ""
 > |----------|----------|
 > | **伯恩斯坦教学代码理论**<br>[[Bernstein's Theory of Pedagogic Codes]] | 运用分类（Classification, C）与框架（Framing, F）矩阵分析学校课程形态的结构绝缘与控制权分配，揭示宏观权力关系如何通过代码转化为微观认知结构 (Bernstein, 1977, 1990)。 |
 > | **课程形态构念**<br>[[Curricular Form]] | 区分显性的课程知识内容与底层的课程组织形式，阐明知识的组合与传递语法构成阶级再生产的关键中介 (MacDonald, 1977; Young, 1971)。 |
-> | **神圣与世俗知识范畴**<br>Sacred and Profane Knowledge | 运用埃米尔·涂尔干 (Durkheim, 1915) 与伯恩斯坦的知识社会学区分，解析精英教育对知识内在自主性的神圣崇奉，与主流教育对市场交换价值的世俗迎合 (Beck, 2002; Bernstein, 2000)。 |
+> | **神圣与世俗知识范畴**<br>Sacred and Profane Knowledge | 运用[[Émile Durkheim\|埃米尔·涂尔干]] (Durkheim, 1915) 与伯恩斯坦的知识社会学区分，解析精英教育对知识内在自主性的神圣崇奉，与主流教育对市场交换价值的世俗迎合 (Beck, 2002; Bernstein, 2000)。 |
 > | **官方知识与文化政治理论**<br>[[Official Knowledge]] | 解析国家如何通过国家课程大纲与新自由主义经济目标重组教育[[Discourse\|话语]]，维系主导群体的政治合法性 (Apple, 1993/2014, 2004)。 |
 
 > [!warrant]- 理论如何支撑论证
@@ -169,7 +171,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 官方普及思维的政策修辞掩盖了学校制度分层的现实
 
 > [!policy-context] 官方普遍化修辞与高度科层分轨的制度生态
-> [[Singapore Ministry of Education|新加坡教育部]]（Ministry of Education, MOE）强调面向全体学生普及批判性思维，视其为应对全球[[Knowledge-Based Economy|知识经济]]的核心举措 (Heng, 2011; Ministry of Education, 1997, 2013b)。然而该国教育体系具有高度科层分轨属性 (Barr & Skrbis, 2008; Chua, 1995; [[Argument_Gopinathan_2007_GSE|Gopinathan, 2007]]; Tan, 2008)。在初等教育阶段，排名前 1% 的顶尖生源即通过[[Gifted Education Programme|天才教育计划]]（Gifted Education Programme, GEP）进入加速培育轨道 (Ministry of Education, 2011a)；占四分之三的主流邻里公立学校受制于学区督导与全国统考大纲，学生主要来自工薪阶层 (Luke, 2003; Tan, 2011)；而享有特殊地位的独立学校由社会要人组成的理事会自主掌舵，享有充沛经费、尖端设施与自主招生权 (Ministry of Education, 2011a, 2011b; Tan, 1993)。统一的思维课程口号在实践中被置入了两套截然不同的学校生态。
+> [[Singapore Ministry of Education|新加坡教育部]]（Ministry of Education, MOE）强调面向全体学生普及批判性思维，视其为应对全球[[Knowledge-Based Economy|知识经济]]的核心举措 (Heng, 2011; Ministry of Education, 1997, 2013b)。然而该国教育体系具有高度科层分轨属性 (Barr & Skrbis, 2008; Chua, 1995; [[Argument_Gopinathan_2007_GSE|Gopinathan, 2007]]; Tan, 2008)。在初等教育阶段，排名前 1% 的顶尖生源即通过[[Gifted Education Programme|天才教育计划]]（Gifted Education Programme, GEP）进入加速培育轨道 (Ministry of Education, 2011a)；占四分之三的主流邻里公立学校受制于学区督导与全国统考大纲，学生主要来自工薪阶层 (Luke, 2003; Tan, 2011)；而享有特殊地位的独立学校由社会要人组成的理事会自主掌舵，享有充沛经费、尖端设施与[[Autonomous Admissions Reform Pilot|自主招生]]权 (Ministry of Education, 2011a, 2011b; Tan, 1993)。统一的思维课程口号在实践中被置入了两套截然不同的学校生态。
 
 > [!row-contrast] 办学制度与宏观背景横向对比
 > | 比较维度 | 主流邻里中学（Valley Point Secondary） | 顶尖独立精英高中（Queen's High） |

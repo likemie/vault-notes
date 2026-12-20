@@ -29,6 +29,7 @@ related_concepts:
   - "[[Interaction Effect]]"
   - "[[Absorptive Capacity]]"
   - "[[Source of Knowledge]]"
+  - "[[Typicality]]"
   - "[[Counterfactual]]"
   - "[[Competitiveness]]"
   - "[[Return on Investment]]"
@@ -41,6 +42,7 @@ related_methods:
   - "[[Shift-Share Instrument]]"
   - "[[Instrumental Variables]]"
   - "[[Ordinary Least Squares]]"
+  - "[[Placebo Test]]"
   - "[[Standard Error]]"
   - "[[Cost-Benefit Analysis]]"
 related_persons: []
@@ -51,14 +53,14 @@ sources:
 part_of:
 status: draft
 created: 2026-06-26
-updated: 2026-11-11
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Glitz_2020_AmEconRev"
 argument_key: "Argument_Glitz_2020_AmEconRev"
 argument_display_title: "Industrial Espionage and Productivity"
 argument_kind: "journal-article"
-argument_related_count: 23
+argument_related_count: 25
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -178,7 +180,7 @@ issuing_organization: ""
 > [!chain-link] 证据到判断
 > - **基线 OLS 结果** 在控制行业和时间固定效应、专利差距和初始 TFP 差距后，情报流入变量的系数为 −0.052（p=0.011），即一年标准差的额外情报流入（1.40 条/百万欧元产出）使 log TFP 差距缩小 7.3 个百分点。
 > - **内生性担忧** 三个潜在偏误来源 (1) 西德技术创新增加 → 同时扩大 TFP 差距和情报可得量 → 衰减偏误，(2) 东德可能在预期落后的行业加强间谍活动 → 高估因果效应，(3) 情报流入和 TFP 增长的分母均含行业产出 → 机械负相关。
-> - **安慰剂检验** 1,000 次随机重排情报流入的安慰剂估计分布中心在 0 附近（均值 0.0002，标准差 0.0013），排除了分母相同的机械相关性。
+> - **[[Placebo Test|安慰剂检验]]** 1,000 次随机重排情报流入的安慰剂估计分布中心在 0 附近（均值 0.0002，标准差 0.0013），排除了分母相同的机械相关性。
 
 > [!warrant]- 推理桥梁
 > OLS 已经通过行业固定效应吸收时不变行业特征、通过时间固定效应吸收共同冲击、通过专利差距控制创新活动。但斯塔西可能策略性地在预期技术落后的行业增派线人，导致低估；也可能因为西德创新更多自然带来更多可窃取信息，导致高估。IV 策略利用不受斯塔西当期策略控制的变异来源来解决这些内生性问题。
@@ -231,7 +233,7 @@ issuing_organization: ""
 > - **进口壁垒** 按进口强度差距四分位数未发现异质性——间谍在贸易开放和贸易受限行业中效用相似（Figure 6 Panel B）。
 
 > [!warrant]- 推理桥梁
-> 高质量信息的巨大效应和前沿距离的[[Interaction Effect\|交互效应]]共同指向一个关键机制——工业间谍的效果取决于接收方的[[Absorptive Capacity]]。接近前沿的行业拥有更强的吸收能力，能够将获取的技术知识转化为实际生产率增长。前沿距离效应与传统 R&D 文献相反，进一步说明间谍情报作为[[Source of Knowledge\|知识来源]]的特殊性。
+> 高质量信息的巨大效应和前沿距离的[[Interaction Effect\|交互效应]]共同指向一个关键机制——工业间谍的效果取决于接收方的[[Absorptive Capacity]]。接近前沿的行业拥有更强的吸收能力，能够将获取的技术知识转化为实际生产率增长。前沿距离效应与传统 R&D 文献相反，进一步说明间谍情报作为[[Source of Knowledge\|知识来源]]的[[Typicality|特殊性]]。
 
 ---
 

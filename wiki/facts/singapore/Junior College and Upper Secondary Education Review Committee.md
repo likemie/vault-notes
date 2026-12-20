@@ -14,7 +14,7 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 25
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -47,8 +47,8 @@ related_persons:
 related_facts:
   - "[[Singapore Ministry of Education]]"
   - "[[Ministry of Education of the People's Republic of China]]"
+  - "[[Gymnasium]]"
   - "[[Thinking Schools, Learning Nation]]"
-  - "[[Global Campaign for Education]]"
   - "[[Singapore-Cambridge GCE Ordinary Level]]"
   - "[[Goh Report]]"
   - "[[Integrated Programme]]"
@@ -56,20 +56,21 @@ related_facts:
   - "[[National Education]]"
   - "[[Direct School Admission]]"
   - "[[Independent Schools Initiative]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
 related_arguments:
   - "[[Argument_Gopinathan_2007_GSE]]"
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
 
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 2002 年 4 月由[[Singapore Ministry of Education|新加坡教育部]]（Ministry of Education, [[Ministry of Education of the People's Republic of China|MOE]]）委任成立，时任教育部高级政务部长尚达曼（Tharman Shanmugaratnam）担任主席，于 2002 年 10 月正式向内阁呈交最终检讨报告。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 61–63)]]
-> - **适用地区 / 对象** 新加坡全国公立初中、高级中学、初级学院（Junior College, JC）及相关升学轨道的全体拔尖中学生。
-> - **问题背景** 1997 年“[[Thinking Schools, Learning Nation|思考型学校，学习型国家]]”（TSLN）改革虽然推行了微观课堂思维技能与信息[[Technology Infusion|技术整合]]，但中等与高中教育宏观学制结构依然高度刚性，两年制初级学院大纲内容过载、高度分科且完全围绕剑桥高级水准（[[Global Campaign for Education|GCE]] A-Level）统一考试运转；学生在初中阶段花费大量时间机械复习剑桥普通水准（[[Singapore-Cambridge GCE Ordinary Level|GCE O-Level]]）统考，压抑了跨学科探究素养与创新活力的孕育。
+> - **适用地区 / 对象** 新加坡全国公立初中、[[Gymnasium|高级中学]]、初级学院（Junior College, JC）及相关升学轨道的全体拔尖中学生。
+> - **问题背景** 1997 年“[[Thinking Schools, Learning Nation|思考型学校，学习型国家]]”（TSLN）改革虽然推行了微观课堂思维技能与信息[[Technology Infusion|技术整合]]，但中等与高中教育宏观学制结构依然高度刚性，两年制初级学院大纲内容过载、高度分科且完全围绕剑桥高级水准（GCE A-Level）统一考试运转；学生在初中阶段花费大量时间机械复习剑桥普通水准（[[Singapore-Cambridge GCE Ordinary Level|GCE O-Level]]）统考，压抑了跨学科探究素养与创新活力的孕育。
 > - **制度位置** 承接 1997 年 TSLN 的顶层设计，打破 1979 年《[[Goh Report|吴庆瑞报告]]》确立的单一分轨统考格局，成为新世纪新加坡高中学制多元化与课程结构弹性的顶层政策母体。
 
 ---
@@ -124,7 +125,7 @@ updated: 2026-11-19
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Integrated Programme]] | 事实 | 委员会检讨报告直接批准并催生的六年一贯制旗舰学制改革。 |
-> | [[Direct School Admission]] | 事实 | 配合委员会拓宽生源选拔标准建议而设立的高中与初中自主招生工具。 |
+> | [[Direct School Admission]] | 事实 | 配合委员会拓宽生源选拔标准建议而设立的高中与初中[[Autonomous Admissions Reform Pilot\|自主招生]]工具。 |
 > | [[Independent Schools Initiative]] | 事实 | 承接委员会各项直通车与特色课程试点的主要制度载体与试验田。 |
 > | [[Thinking Schools, Learning Nation]] | 事实 | 委员会改革构成了 TSLN 宏观构想在中等与高中学段落地推进的深化阶段。 |
 > | [[Tactical Marketisation]] | 概念 | 委员会批准私立学校入场与引入择校选择权体现了国家战术性市场化的调控逻辑。 |

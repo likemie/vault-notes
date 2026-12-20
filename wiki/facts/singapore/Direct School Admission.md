@@ -46,24 +46,24 @@ related_facts:
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Independent Schools Initiative]]"
   - "[[Primary School Leaving Examination]]"
-  - "[[Global Campaign for Education]]"
   - "[[Singapore-Cambridge GCE Ordinary Level]]"
   - "[[Thinking Schools, Learning Nation]]"
   - "[[Integrated Programme]]"
+  - "[[Autonomous Admissions Reform Pilot]]"
 related_arguments:
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Lim_2013_APJE]]"
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
 
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 2002 年底由初级学院及高中教育审查委员会提出构想，[[Singapore Ministry of Education|新加坡教育部]]（Ministry of Education, [[Ministry of Education of the People's Republic of China|MOE]]）于 2004 年正式启动中学直接招生试点，2005 年全面推行至中学与初级学院学段。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, p. 63)]]
-> - **适用地区 / 对象** 新加坡全国公立初中、开办直通车课程的[[Independent Schools Initiative|独立学校]]、自主学校以及提供高中课程的初级学院；主要面向即将参加[[Primary School Leaving Examination|小学离校考试]]（Primary School Leaving Examination, PSLE）的小六学生及剑桥普通水准（[[Global Campaign for Education|GCE]] [[Singapore-Cambridge GCE Ordinary Level|O-Level]]）备考学生。
+> - **适用地区 / 对象** 新加坡全国公立初中、开办直通车课程的[[Independent Schools Initiative|独立学校]]、自主学校以及提供高中课程的初级学院；主要面向即将参加[[Primary School Leaving Examination|小学离校考试]]（Primary School Leaving Examination, PSLE）的小六学生及剑桥普通水准（GCE [[Singapore-Cambridge GCE Ordinary Level|O-Level]]）备考学生。
 > - **问题背景** 长期以来新加坡中等教育选拔完全由统一笔试成绩单一决定，学生必须依据统考总分参与全国电脑集中派位，导致基础教育阶段机械刷题与应试高压盛行，非学术特长与多元潜能难以在升学环节获得制度性认可。
 > - **制度位置** 属于“[[Thinking Schools, Learning Nation|思考型学校，学习型国家]]”（TSLN）愿景下构建[[Ability-Driven Education|能力驱动型教育]]体制的配套支柱，与[[Integrated Programme|直通车计划]]（Integrated Programme, IP）和独立学校政策深度协同，构成国家拓宽才干认定口径的代表性举措。
 
@@ -86,7 +86,7 @@ updated: 2026-11-19
 ---
 
 > [!timeline] 政策时间线
-> - 2002 初级学院与高中教育检讨委员会发布报告，建议赋予学校适度自主招生空间，打破单一分数筛选模式。
+> - 2002 初级学院与高中教育检讨委员会发布报告，建议赋予学校适度[[Autonomous Admissions Reform Pilot|自主招生]]空间，打破单一分数筛选模式。
 > - 2004 教育部正式试行中学直接招生计划（DSA-Sec），首批重点应用于开办六年制直通车课程（IP）的顶尖名校。
 > - 2005 直接招生机制扩展至高中学段（DSA-JC），允许初级学院提前自主招收具有特殊才能的应届中学毕业生。
 > - 2008 教育部进一步放宽限额，将非独立学校的直接招生学额上限由 5% 调高至 10%，鼓励邻里学校打造专长领域项目。

@@ -10,7 +10,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 14
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Convergence Research]]"
   - "[[Knowledge Production]]"
 related_facts:
+  - "[[1952 Reorganization of Chinese Universities]]"
   - "[[National Science Foundation]]"
   - "[[National Natural Science Foundation of China]]"
   - "[[Project 211]]"
@@ -40,10 +41,12 @@ related_facts:
   - "[[Academic Ranking of World Universities]]"
 related_arguments:
   - "[[Argument_Atkinson_2008_TIS]]"
+related_theories:
+  - "[[Institutional Logics]]"
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-10-30
+updated: 2026-12-20
 ---
 
 ---
@@ -65,7 +68,7 @@ updated: 2026-10-30
 >   依据苏联科学院[[Paradigm|范式]]，国家研发资金与高级科研设备高度向中科院倾斜。
 >
 >   - **1949** 整合前代学术科研机构，在北京挂牌建立中国科学院。
->   - **1952** 全国高等学校院系调整将大学拆解为专科性教学机构（如北京大学偏重文理、清华大学偏重工科），大学整体处于国家科研边缘。
+>   - **1952** 全国高等学校[[1952 Reorganization of Chinese Universities|院系调整]]将大学拆解为专科性教学机构（如北京大学偏重文理、清华大学偏重工科），大学整体处于国家科研边缘。
 >
 > - **1978–1985** **科教恢复与研究生院创设**
 >
@@ -135,4 +138,4 @@ updated: 2026-10-30
 > | [[China S&T Innovation Policy Evolution]] | Fact (Policy) | 梳理中国建国以来科技体制、科研院所改革与高水平大学演进的历史脉络。 |
 > | [[National Science Foundation]] | Fact (Organization) | [[National Natural Science Foundation of China\|中国国家自然科学基金委员会]]（NSFC）所效仿的美国同行评议资助机构原型。 |
 > | [[Academic Ranking of World Universities]] | Fact (Policy) | 反映中国顶尖高校在科研体量激增背景下向世界一流冲刺的全球指标参照。 |
-> | [[Knowledge Production]] | Concept | 苏联模式与现代大学模式下不同知识生产制度逻辑的分析范畴。 |
+> | [[Knowledge Production]] | Concept | 苏联模式与现代大学模式下不同知识生产[[Institutional Logics\|制度逻辑]]的分析范畴。 |

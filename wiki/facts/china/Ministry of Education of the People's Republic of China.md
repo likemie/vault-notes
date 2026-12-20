@@ -12,7 +12,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 37
+fact_related_count: 38
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -51,6 +51,7 @@ related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[1952 Reorganization of Chinese Universities]]"
   - "[[Project 211]]"
   - "[[Project 985]]"
   - "[[China Basic Education Curriculum Reform]]"
@@ -74,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-26
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
@@ -96,7 +97,7 @@ updated: 2026-11-19
 >   建立中央集权型计划教育管理体制，开展全国高校院系大调整，确立以专业技术人才培养为重心的专科性高校与综合性大学分工体系。
 >
 >   - **1949** 中央人民政府教育部成立，统一接收并改造旧有公私立学校与教会院校。
->   - **1952** 实施全国高校院系调整，参照苏联模式强化工科、师范与农医等单科性专门学院建设。
+>   - **1952** 实施[[1952 Reorganization of Chinese Universities|全国高校院系调整]]，参照苏联模式强化工科、师范与农医等单科性专门学院建设。
 >
 > - **1978–2012** **体制转轨、科教兴国战略与九年义务教育普及**
 >

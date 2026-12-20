@@ -8,7 +8,7 @@ summary: "一种基于系统论的多子系统协同发展水平测度方法，�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 12
+method_related_count: 14
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Content Validity]]"
   - "[[Causality]]"
   - "[[Variable]]"
+  - "[[New Quality Productive Forces]]"
 related_theories:
   - "[[Coupling Coordination Theory]]"
 related_methods:
@@ -36,6 +37,7 @@ related_facts: []
 related_arguments:
   - "[[Argument_Fan_Song_Zhai_2024_RSEE]]"
   - "[[Argument_Zhao_Li_2026_EDR]]"
+  - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
 confidence: medium
 status: draft
 created: 2026-06-12
@@ -245,3 +247,4 @@ updated: 2026-12-20
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Fan_Song_Zhai_2024_RSEE|Fan et al. (2024)]] — 使用耦合协调模型测度中国 30 个省份教育-科技-人才一体化发展水平，并结合[[LISA Time Path\|LISA时空路径]]和LISA[[LISA Spatiotemporal Transition|时空转移]]分析时空格局演变。
 > - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 采用修正的耦合协调度模型（并以传统模型作稳健性对照）测度 1995–2020 年 162 个国家教育、科技、人才三子系统的协调发展水平并划分为十个等级。
+> - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 在稳健性检验中分别测算“教育—人才”“科技—人才”二元与“教育—科技—人才”三元耦合协调度，比较不同创新要素协同模式对[[New Quality Productive Forces|新质生产力]]的影响。

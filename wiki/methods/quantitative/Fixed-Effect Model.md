@@ -10,7 +10,7 @@ summary: "假定所有纳入研究共享同一个恒定真实效应的统计合�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 42
+method_related_count: 49
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -37,7 +37,9 @@ related_concepts:
   - "[[Web-Based Learning]]"
   - "[[Critical Thinking]]"
   - "[[Causality]]"
-related_theories: []
+  - "[[New Quality Productive Forces]]"
+related_theories:
+  - "[[Human Capital Theory]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Research Synthesis]]"
@@ -55,13 +57,15 @@ related_methods:
   - "[[Cochran's Q Test]]"
   - "[[I-squared Statistic]]"
   - "[[Robust Variance Estimation]]"
+  - "[[Difference-in-Differences]]"
 related_instruments: []
 related_persons:
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
   - "[[Christof Wecker]]"
   - "[[John Hattie]]"
-related_facts: []
+related_facts:
+  - "[[Strengthening Basic Disciplines Program]]"
 related_arguments:
   - "[[Argument_Higgins_2016_ROE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17]]"
@@ -71,6 +75,9 @@ related_arguments:
   - "[[Argument_Abrami_2015_RER]]"
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Xie_2021_ECNUROE]]"
+  - "[[Argument_Zhao_Li_2026_EDR]]"
+  - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
+  - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
 confidence: high
 status: completed
 created: 2026-06-08
@@ -243,4 +250,5 @@ updated: 2026-12-20
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 将固定效应模型列为科学学[[Causality|因果推断]]的基础计量策略，用于吸收个体与机构层面的不随时间变化的不可测混杂特征，辅助识别学术资助与团队机制的因果效应（pp. 341–350）。
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 在中美数学教育技术元分析中对比固定效应（美国 $+0.09$、中国 $+0.25$）与[[Random-Effects Model|随机效应模型]]，并依显著 $Q$ 检验弃用固定效应假定。
 > - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在 1995–2020 年 162 个国家面板回归中采用国家与年份双向固定效应模型控制非时变国别特征与共同时间冲击，检验教育科技人才耦合协调度对对数人均 GDP 的影响（系数 $0.524, p<0.01$）。
-> - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 在 2016–2023 年中国 30 个省面板双重差分回归中控制省份与年份双向固定效应，评估强基计划对省级教育科技人才一体化的因果影响（基准系数 $0.086, p<0.01$）。
+> - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 在 2016–2023 年中国 30 个省面板[[Difference-in-Differences|双重差分]]回归中控制省份与年份双向固定效应，评估[[Strengthening Basic Disciplines Program|强基计划]]对省级教育科技人才一体化的因果影响（基准系数 $0.086, p<0.01$）。
+> - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 在 2012–2022 年中国 31 个省级面板回归中采用省份与年份双向固定效应模型，检验高等教育[[Human Capital Theory|人力资本]]及教育科技人才三元交互项对[[New Quality Productive Forces|新质生产力]]的影响（三元净效应 $0.230, p<0.01$）。

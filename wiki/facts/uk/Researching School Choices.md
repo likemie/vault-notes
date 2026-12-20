@@ -11,7 +11,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 34
+fact_related_count: 36
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -56,6 +56,8 @@ related_methods:
   - "[[Difference-in-Differences]]"
   - "[[Propensity Score Matching]]"
   - "[[Matching]]"
+  - "[[Parallel Trends Test]]"
+  - "[[Placebo Test]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -70,7 +72,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 > [!claim] 项目定位
@@ -116,7 +118,7 @@ updated: 2026-11-19
 > [!actor-grid] 实施协同矩阵
 > - **顶层设计与资助方** 英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF） — 甄选具有全局价值的宏观组织变革议题，协调跨部门数据使用权。
 > - **[[Data Infrastructure\|数据基础设施]]提供方** 英国教育部统计处（DfE NPD 团队） — 提供覆盖英格兰全体学龄儿童的纵向微观考分、学校特征与家庭背景数据库。
-> - **准实验评估学者** 计量经济学、定量社会学与教育[[Centre for Policy Studies|政策研究中心]] — 建立[[Counterfactual\|反事实]]匹配模型、执行平行趋势检验与安慰剂检验。
+> - **准实验评估学者** 计量经济学、定量社会学与教育[[Centre for Policy Studies|政策研究中心]] — 建立[[Counterfactual\|反事实]]匹配模型、执行[[Parallel Trends Test|平行趋势检验]]与[[Placebo Test|安慰剂检验]]。
 > - **受益决策群体** 中小学校长、地方多学院信托（MAT）CEO 与教育决策者 — 获取关于编班体制、到校时间等制度安排的无偏经验证据。
 
 ---
