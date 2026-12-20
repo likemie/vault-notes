@@ -82,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-26
-updated: 2026-12-15
+updated: 2026-12-20
 ---
 
 ---
@@ -199,6 +199,7 @@ updated: 2026-12-15
 > - [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]] — 探讨[[Mission-Oriented Innovation Policy|使命导向创新政策]]如何打破传统新古典[[Market Failure|市场失灵]]垄断并重塑国家能力的代表性文献。
 > - [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney and Thelen (2009)]] — 批判间断均衡理论将常规历史简化为静态稳态的教条，建构解释长周期累积质变的渐进演化模型。
 > - [[Argument_VanDerHeijden_2011_Politics|Van der Heijden (2011)]] — 评述[[Institutional Layering|制度层叠]]概念并论证其在行动者与工具[[Variable|变量]]层面弥合间断均衡与渐进演变理论分歧的分析文献。
+> - [[Argument_Wei_2026_JSHE|魏韵等 (2026)]] — 运用间断均衡理论与有限注意力视角阐释 31 个省份在“十五五”规划框架下围绕自身比较优势与紧迫需求所作的适应性议题分化。
 
 ---
 
