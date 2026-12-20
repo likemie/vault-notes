@@ -89,7 +89,7 @@ title: "Argument_Huang_Pan_2026_EDR"
 argument_key: "Argument_Huang_Pan_2026_EDR"
 argument_display_title: "制度博弈：高校有组织科研如何嵌入国家战略科技力量体系"
 argument_kind: "journal-article"
-argument_related_count: 52
+argument_related_count: 51
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"

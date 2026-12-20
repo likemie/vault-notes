@@ -7,7 +7,7 @@ aliases:
 summary: "高校通过变革科研组织范式、构建建制化集体攻关体系以对接国家重大战略需求并涵育多元创新人才的新型科研组织模式，体现大科学范式嵌入传统高校小科学体制的制度转型。"
 type: concept
 domain: "higher-education"
-related_count: 24
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
