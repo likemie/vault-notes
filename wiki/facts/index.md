@@ -352,7 +352,7 @@ Total entries: **1414**
 > - [[Non-State Education Promotion Law]] — 中国规范民办教育办学与资本准入的核心法律；2018 年 8 月公布的修订草案限制私营企业收购公办学校并禁止外资控制 K–9 义务教育阶段学校，引发香港上市内地民办教育集团股价大幅下跌。
 > - [[Open Competition Mechanism]] — 中国在重大科技攻关中推行的一种新型科研项目组织管理制度；坚持以产业需求和关键核心问题为导向，打破科研人员身份、职称、学历与单位所有制壁垒，通过发榜、揭榜、赛马竞争与成果评阅等机制遴选优势创新主体，常与赛马制、业主制配套实施。
 > - [[Opinions on Properly Conducting the Education Opening-up Work of the New Era]] — 2016年由中共中央办公厅、国务院办公厅联合印发的中国教育对外开放顶层纲领性文件。文件确立了“扩大开放、做强主场、提质增效、服务大局”方针，首次在党和国家顶层设计层面明确鼓励高等学校和职业院校“走出去”开展境外办学，为中国大学在海外设立实体分校与输出教育软实力提供了关键的制度合法性与政策指引。
-> - [[Opinions on Strengthening Organized Scientific Research in Universities]] — 2022年8月中国教育部印发的高校科研体制改革政策文件，部署高校发挥新型举国体制优势、推进有组织科研并嵌入国家战略科技力量体系
+> - [[Opinions on Strengthening Organized Scientific Research in Universities]] — 2022 年 8 月中国教育部印发的高校科研组织改革专门政策文件，以强化国家战略科技力量建设为首要任务，部署高校发挥新型举国体制优势推进有组织科研。
 > - [[Outline of Building a Leading Education Nation 2024-2035]] — 面向 2024—2035 年的中国教育中长期发展规划纲要，锚定完善拔尖创新人才发现和培养机制与着力加强创新能力培养的任务，突出创新人才培养的战略地位。
 > - [[Pilot Reform of Long-Term Use Rights for Scientific and Technological Achievements]] — 2020 年 5 月由中国科技部等 9 部门联合印发的产权激励试点政策（国科发区〔2020〕128 号），通过赋予科研人员职务科技成果所有权或长期使用权促进科技成果转化。
 > - [[Quota Allocation Scheme]] — 中国中考改革中针对优质公办普通高中的招生均衡政策，通过强制将重点高中 50%–80% 以上招生名额按毕业生人数定向分配至区域内各初中并允许降分录取，旨在抑制义务教育择校热；但在微观执行中，进入优质高中的农村薄弱校定向生面临因缺乏影子教育导致的学业脱节、县城陪读成本沉重与缺乏亲职陪伴的三重次级淘汰。

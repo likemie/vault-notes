@@ -3998,5 +3998,15 @@
       "sentence": "**实施区域差异化精准政策**",
       "target": "wiki/concepts/educational-philosophy/Alienation.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md": [
+    {
+      "sentence": "DiMaggio and Powell（1983）指出制度约束越强，组织场域越趋同；约束较弱、地方自主空间较大时，异质性更加突出。",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "**政策文本挖掘量化测度** 依托大样本政策文本，结合潜在狄利克雷分配（Latent Dirichlet Allocation, LDA）模型、社会网络分析与内容分析法，揭示体育政策（刘顺等, 2025）、人才政策（顾帅等, 2026）、乡村振兴（彭小兵和彭洋, 2022）、数据治理（姚怡帆和许正中, 2024）与企业创新（李佳霖和董嘉昌, 2023）中的选择性关注规律。",
+      "target": "wiki/concepts/educational-policy-reform/Discriminating Attention.md"
+    }
   ]
 }
