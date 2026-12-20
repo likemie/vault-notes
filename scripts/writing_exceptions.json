@@ -200,6 +200,49 @@
     "85cb2f3734fdd33e",
     "fe2ae2746f540135"
   ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Li_2026_EDR.md": [
+    "fb3ccf3d4fd51b77",
+    "72b8a073e96aeb59",
+    "e783d7b34e553071",
+    "3ca9693a098ce4be",
+    "549b9160038944f8",
+    "bbc88dbf0d169298",
+    "7239e47468867f89",
+    "6d68188e79a94f9c",
+    "a3c40dd0a0183925",
+    "076a5fd6f4705352",
+    "e11bcd2fc38339eb",
+    "5e25d4b23fd40bf4",
+    "ae7cc232bd6f0bea",
+    "03fd8131398904db",
+    "53c1a56d3f274ab1",
+    "e304c2daf1396240",
+    "68fb2bec856d4bb5",
+    "16ff8822e57ec1c5",
+    "87a1100b2ad2f6e0",
+    "e7786445f47a7f3c",
+    "fe07d59b6f5cc31c",
+    "925ce45c287910c5",
+    "1cb169fa2fe12082",
+    "e7d89b682c82fe73",
+    "a3758da4d18b29a8",
+    "41b5e76fe39f854b",
+    "90cfc043c15e78c6",
+    "398dcd815085511a",
+    "a4e80382bb8bb344",
+    "7ba1667dd1071e9d",
+    "17298d819f7ccedb",
+    "01732948907860fc",
+    "63a5dcdeb23a2d71",
+    "bf103c66517e7964",
+    "165e80df0f0b6c6a",
+    "d5b49c33d2cfaad6",
+    "faf6a5b048d6c0f3",
+    "92024cc9148f6370",
+    "5be6e708188a98a4",
+    "80b7292b9e55a5d3",
+    "33513345c2d897de"
+  ],
   "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md": [
     "4eb5a07b5ff2af1b",
     "ae62f6099869a53d"
@@ -699,9 +742,15 @@
   "wiki/concepts/political-economy-geopolitics/New Geopolitics.md": [
     "5daff250c13396e0"
   ],
+  "wiki/concepts/political-economy-geopolitics/Total Factor Productivity.md": [
+    "08a40b5df6260298"
+  ],
   "wiki/concepts/research-methodology/Critique of Effect Size.md": [
     "c477eabf661c6c3c",
     "0af310dd431b6679"
+  ],
+  "wiki/concepts/research-methodology/Heterogeneity.md": [
+    "09566f5cdaa44638"
   ],
   "wiki/concepts/research-methodology/Literature Search.md": [
     "de63985d7c750051",
@@ -728,6 +777,9 @@
   ],
   "wiki/facts/australia/BHP Foundation.md": [
     "af1eb9ac6d6d59e1"
+  ],
+  "wiki/facts/china/Double First-Class Initiative.md": [
+    "1014c8dd216e91c1"
   ],
   "wiki/facts/eu/European Research Area.md": [
     "abddafb12d7e3d9e",
@@ -807,10 +859,45 @@
     "80e3e0b3622e5d32",
     "8029b01f02cabe7c"
   ],
+  "wiki/methods/quantitative/Coupling Coordination Model.md": [
+    "2fd979b5006ace5a",
+    "f93cb3063e0667e4",
+    "94aa9146fa710745",
+    "fa46e448d6ceab7d",
+    "d831c3d07be7d844",
+    "09671528bdca1d8f",
+    "a3d406afc5bf2192",
+    "c3551c7432bcf4f0",
+    "79db2063b5cf7992",
+    "990457159534534f",
+    "82ca96d5a63c48f0",
+    "321ad0d62439b4fe",
+    "5e691518913a6c91",
+    "f1810a0234b36faa",
+    "6deccd8696ccad24",
+    "f6fbd505e35c06a4",
+    "6d6f53c0fdb3cc98",
+    "13a598a76eccf90b"
+  ],
+  "wiki/methods/quantitative/Fixed-Effect Model.md": [
+    "017f5dda68936e89"
+  ],
+  "wiki/methods/quantitative/Grey Prediction Model.md": [
+    "08a5ca676563d34f",
+    "0a73bd63f8b60568",
+    "0376148f6ef6b281",
+    "e38abf7a9e36c455",
+    "466c27ec4b858a05",
+    "7a65b2dd4043cfb6",
+    "811a50987e1a815e"
+  ],
   "wiki/methods/quantitative/Hierarchical Linear Model.md": [
     "3f804b4aab157707",
     "93544e134f5540dd",
     "206177defd103a47"
+  ],
+  "wiki/methods/quantitative/Instrumental Variables.md": [
+    "1f191f76ab6a5545"
   ],
   "wiki/methods/quantitative/LISA Time Path.md": [
     "dc5a1f5efd947a59",
@@ -1074,6 +1161,25 @@
     "29a7129e4e90f54d",
     "62ce8cabcb92152f"
   ],
+  "wiki/theories/political-economy-geopolitics/Coupling Coordination Theory.md": [
+    "64cea14eec3909bb",
+    "526076af4249d5a7",
+    "b237ad89689b10b1",
+    "dcc40e0e6a77b02f",
+    "3681d38b397d259c",
+    "1fecc38df971a024",
+    "b8f4850f2735abb7",
+    "b655fce7b4279634",
+    "9b93317ecc8cb3e2",
+    "449027e81ed6aa2c",
+    "77739da892434449",
+    "73ddef5387c5f1db",
+    "280b0ef8e9c6caac",
+    "2678b3f13d237f34",
+    "bb6e5768894e5d26",
+    "75f503745951f307",
+    "279cdc1c43cc1bc6"
+  ],
   "wiki/theories/science-policy/Cycle of Credit.md": [
     "4b8c3cf3067c9b12"
   ],
@@ -1105,108 +1211,5 @@
     "6f3e0f54b256e054",
     "0bd889ba81cc4763",
     "2340cd28640ddacb"
-  ],
-  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Li_2026_EDR.md": [
-    "fb3ccf3d4fd51b77",
-    "72b8a073e96aeb59",
-    "e783d7b34e553071",
-    "3ca9693a098ce4be",
-    "549b9160038944f8",
-    "bbc88dbf0d169298",
-    "7239e47468867f89",
-    "6d68188e79a94f9c",
-    "a3c40dd0a0183925",
-    "076a5fd6f4705352",
-    "e11bcd2fc38339eb",
-    "5e25d4b23fd40bf4",
-    "ae7cc232bd6f0bea",
-    "03fd8131398904db",
-    "53c1a56d3f274ab1",
-    "e304c2daf1396240",
-    "68fb2bec856d4bb5",
-    "16ff8822e57ec1c5",
-    "87a1100b2ad2f6e0",
-    "e7786445f47a7f3c",
-    "fe07d59b6f5cc31c",
-    "925ce45c287910c5",
-    "1cb169fa2fe12082",
-    "e7d89b682c82fe73",
-    "a3758da4d18b29a8",
-    "41b5e76fe39f854b",
-    "90cfc043c15e78c6",
-    "398dcd815085511a",
-    "a4e80382bb8bb344",
-    "7ba1667dd1071e9d",
-    "17298d819f7ccedb",
-    "01732948907860fc",
-    "63a5dcdeb23a2d71",
-    "bf103c66517e7964",
-    "165e80df0f0b6c6a",
-    "d5b49c33d2cfaad6",
-    "faf6a5b048d6c0f3",
-    "92024cc9148f6370",
-    "5be6e708188a98a4",
-    "80b7292b9e55a5d3",
-    "33513345c2d897de"
-  ],
-  "wiki/concepts/political-economy-geopolitics/Total Factor Productivity.md": [
-    "08a40b5df6260298"
-  ],
-  "wiki/methods/quantitative/Grey Prediction Model.md": [
-    "08a5ca676563d34f",
-    "0a73bd63f8b60568",
-    "0376148f6ef6b281",
-    "e38abf7a9e36c455",
-    "466c27ec4b858a05",
-    "7a65b2dd4043cfb6",
-    "811a50987e1a815e"
-  ],
-  "wiki/methods/quantitative/Instrumental Variables.md": [
-    "1f191f76ab6a5545"
-  ],
-  "wiki/concepts/research-methodology/Heterogeneity.md": [
-    "09566f5cdaa44638"
-  ],
-  "wiki/theories/political-economy-geopolitics/Coupling Coordination Theory.md": [
-    "64cea14eec3909bb",
-    "526076af4249d5a7",
-    "b237ad89689b10b1",
-    "dcc40e0e6a77b02f",
-    "3681d38b397d259c",
-    "1fecc38df971a024",
-    "b8f4850f2735abb7",
-    "b655fce7b4279634",
-    "9b93317ecc8cb3e2",
-    "449027e81ed6aa2c",
-    "77739da892434449",
-    "73ddef5387c5f1db",
-    "280b0ef8e9c6caac",
-    "2678b3f13d237f34",
-    "bb6e5768894e5d26",
-    "75f503745951f307",
-    "279cdc1c43cc1bc6"
-  ],
-  "wiki/methods/quantitative/Coupling Coordination Model.md": [
-    "2fd979b5006ace5a",
-    "f93cb3063e0667e4",
-    "94aa9146fa710745",
-    "fa46e448d6ceab7d",
-    "d831c3d07be7d844",
-    "09671528bdca1d8f",
-    "a3d406afc5bf2192",
-    "c3551c7432bcf4f0",
-    "79db2063b5cf7992",
-    "990457159534534f",
-    "82ca96d5a63c48f0",
-    "321ad0d62439b4fe",
-    "5e691518913a6c91",
-    "f1810a0234b36faa",
-    "6deccd8696ccad24",
-    "f6fbd505e35c06a4",
-    "6d6f53c0fdb3cc98",
-    "13a598a76eccf90b"
-  ],
-  "wiki/facts/china/Double First-Class Initiative.md": [
-    "1014c8dd216e91c1"
   ]
 }
