@@ -51,7 +51,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-20
-updated: 2026-12-08
+updated: 2026-12-20
 ---
 
 ---
@@ -188,3 +188,4 @@ updated: 2026-12-08
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|Cohen et al. (2011, Ch. 20)]] — 详述李克特量表的六类格式、单维性基石、十七项系统使用警示（设计、认知、措辞与伦理层面）及六点量表聚合失真案例（pp. 127–143）。
 > - [[Argument_Brown_Greany_2018_LPS|Brown and Greany (2018)]] — 全卷 14 题统一采用五级李克特量表（含第 4 题反向表述），并以逐题应答比例呈现教师循证实践准备度分布。
 > - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 采用五点重要性李克特量表测评 29 项[[Knowledge Management|知识管理]]活动，聚合均分后因数据非正态与序数特征而选用非参数检验（pp. 12–13）。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 对创新能力、师生关系、创造性课堂环境与心理健康均采用 1–5 五点李克特量表施测并做均值或加总归一化处理。

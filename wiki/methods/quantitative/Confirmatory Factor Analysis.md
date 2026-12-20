@@ -56,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-15
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -303,3 +303,4 @@ updated: 2026-12-19
 > - [[Argument_Greene_2010_JEP\|Greene et al. (2010)]] — 以 CFA 和校正卡方差值检验比较 EOCQ 的领域特定与领域一般模型，前者拟合更好。
 > - [[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|Kazancı Tınmaz and Sezgin (2023)]] — 以 258 名教师比较单因子、一阶与二阶模型，确立四因子二阶结构，并以多组 CFA 检验跨性别等值。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 以高阶 CFA 检验新加坡中三数学与英语课堂四类教学策略的测量模型。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 对改编的创造性课堂环境量表执行 CFA 检验，报告全部标准化因子载荷均大于 $0.8$（$\text{CFI} = 0.980$、$\text{SRMR} = 0.021$、$\text{RMSEA} = 0.096$）。

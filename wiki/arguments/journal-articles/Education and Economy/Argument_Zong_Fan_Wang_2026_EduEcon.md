@@ -102,7 +102,7 @@ issuing_organization: ""
 > | **[[Human Capital Theory\|人力资本理论]]**<br>[[Human Capital Theory]] | 界定高等教育通过人才培养积累知识技能并作用于[[Total Factor Productivity\|全要素生产率]]与创新型经济增长的基本路径，同时为辨析高教存量扩张的边际局限提供起点。 |
 > | **[[New Growth Theory\|内生增长理论]]**<br>[[New Growth Theory]] | 突破新古典增长理论将技术进步视为外生变量的假设，将创新内生化为人力资本与研发投入的函数（Romer, 1990; Vandenbussche et al., 2006），衔接新质生产力对[[Total Factor Productivity\|全要素生产率]]与[[Creative Destruction\|创造性破坏]]的强调。 |
 > | **马克思主义生产力三要素理论**<br>[[Karl Marx]] | 依据劳动过程由有目的的劳动本身、劳动对象与劳动资料构成的原理，确立新质生产力 13 项测度指标的一级维度划分及作用机制分解依据。 |
-> | **资本—技能互补视角** | 揭示高等教育人力资本须与相匹配的物质资本、[[Intellectual Capital\|知识资本]]及组织任务结构结合才能释放生产率收益，据此推导教育与科技投入对人才的调节机制。 |
+> | **[[Capital-Skill Complementarity\|资本—技能互补理论]]**<br>[[Capital-Skill Complementarity]] | 揭示高等教育人力资本须与相匹配的物质资本、[[Intellectual Capital\|知识资本]]及组织任务结构结合才能释放生产率收益，据此推导教育与科技投入对人才的调节机制。 |
 > | **[[Coupling Coordination Theory\|耦合协调理论]]**<br>[[Coupling Coordination Theory]] | 通过系统关联度 $C$ 与协调发展指数 $T$ 量化“教育—人才”“科技—人才”二元与“教育—科技—人才”三元子系统的一致程度，替代交互项开展稳健性复验。 |
 
 > [!warrant]- 理论如何支撑论证

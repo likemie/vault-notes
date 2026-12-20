@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-07
+updated: 2026-12-20
 ---
 
 ---
@@ -287,3 +287,4 @@ updated: 2026-12-07
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 在二级元分析中推导逆方差联合置信区间公式，批判文献重叠导致虚假狭窄区间的致命统计缺陷（pp. 25, 29–30）。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]] — 探讨英美 141 项现场 RCT 中置信区间过宽的争议，反思证据中介在严谨 CI 呈现与直观转化之间的张力（pp. 56–58）。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit05|Wang & Barabási (2021)]] — 跨学术期刊论著、专利与软件三大领域展示团队规模与颠覆性关系的 95% 置信区间带，揭示小团队颠覆度与大团队引用量的稳健分化（p. 131）。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 在门槛回归中报告阅读单一门槛（`[3.297, 97.585]`）与数学双重门槛（`[1.163, 98.765]`、`[1.163, 95.765]`）的 95% 置信区间，几乎覆盖 `[0, 100]` 全量程，提示点估计不宜被机械当作刚性划断线。

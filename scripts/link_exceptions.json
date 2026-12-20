@@ -3950,5 +3950,23 @@
       "sentence": "**跨学科文献综合**",
       "target": "wiki/concepts/research-methodology/Document.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Qian_Cao_2026_EDR.md": [
+    {
+      "sentence": "阅读素养支撑学生准确解码科学概念、专业术语与复杂问题情境；数学素养提供逻辑推理、抽象思维与模型构建工具，印证罗杰·培根“数学是科学大门与钥匙”的判断（Bacon, 1928）。",
+      "target": "wiki/concepts/educational-philosophy/Decodification.md"
+    },
+    {
+      "sentence": "**加速强化：高数学基础放大科学教育的边际创新回报**",
+      "target": "wiki/concepts/science-policy/Big Science.md"
+    },
+    {
+      "sentence": "**构念维度局限** 创新能力涵盖创造性知识、思维与行为等多维度，受数据可得性限制，当前测量主要集中于基于大五人格改编的创新人格维度，未细分科学成绩对不同维度的差异化影响。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**构念维度局限** 创新能力涵盖创造性知识、思维与行为等多维度，受数据可得性限制，当前测量主要集中于基于大五人格改编的创新人格维度，未细分科学成绩对不同维度的差异化影响。",
+      "target": "wiki/methods/quantitative/Pre-test and Post-test.md"
+    }
   ]
 }

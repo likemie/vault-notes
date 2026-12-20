@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-29
-updated: 2026-12-06
+updated: 2026-12-20
 ---
 
 ---
@@ -192,3 +192,4 @@ updated: 2026-12-06
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|Kazancı Tınmaz & Sezgin (2023)]] — 在[[Research Literacy Scale for Teachers\|教师研究素养量表]]开发中，报告 20 题 RLS 总量表 Cronbach's $\alpha = .94$，4 个分维度 $\alpha$ 介于 $.83 \sim .90$，矫正题总相关介于 $.48 \sim .72$。
 > - [[Argument_Creswell_2022_SAGE\|Creswell & Creswell (2022, Ch. 11)]] — 详述量化调查与[[Scale Development\|量表编制]]中[[Internal Consistency\|内部一致性]] Cronbach's $\alpha$ 的评估基准与题项净化规程。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 报告三套核心多题项量表的 Cronbach's $\alpha$ 信度系数：创新能力量表 $0.855$、创造性课堂环境量表 $0.901$、心理健康量表 $0.947$。

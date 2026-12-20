@@ -127,3 +127,4 @@ updated: 2026-10-26
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Brint_2023_IHE|Brint (2023)]] — 敏锐揭示《中国制造2025》吸纳美国先进制造与市场机制优势，与美国反向仿效中国国家直接投资做法所形成的极具历史讽刺意味的“机制倒置”现象。
 > - [[Argument_Partaken_2022_Springer|Partaken (2022)]] — 从[[Geopolitics of Knowledge|知识地缘政治]]学角度分析《中国制造2025》对硬科技的大规模国家赞助如何深刻重塑大学[[Knowledge Production|知识生产]]的优先级结构。
+> - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 引用国际半导体产业协会（SEMI）数据显示 2025 年我国集成电路芯片自给率不足 30%，对照《中国制造 2025》设定的 70% 目标揭示高等教育规模扩张与战略产业突破之间的落差。

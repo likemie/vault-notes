@@ -58,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-12-07
+updated: 2026-12-20
 ---
 
 ---
@@ -67,7 +67,7 @@ updated: 2026-12-07
 > - **解释对象** 解释人类个体（包括处于发展阶段的儿童青少年、从业人员及学术科研人员）如何在与其所处的多层嵌套物理、人际、制度与文化社会环境的持续互惠互动中，实现认知、情感、心理韧性与[[Creativity|创造性]]实践的动态演化。
 > - **理论问题** 克服 20 世纪传统心理学将受试者与自然生活情境割裂、抽离情境的人工控制局限（即“[[Ecological Validity|生态效度]]危机”），为理解人类复杂成长过程与创新行为提供整体系统[[Analytic Framework|分析框架]]。
 > - **理论类型** 宏观综合理论与发展系统分析模型（Developmental Systems Framework），后期深化为近端过程驱动的“过程—个体—情境—时间”（PPCT）生物生态学模型。
-> - **知识位置** 发展心理学与教育生态学奠基之作，由[[Urie Bronfenbrenner|尤里·布朗芬布伦纳]]于 1970 年代奠定（Bronfenbrenner, 1979），并在 1990 年代与斯蒂芬·J·塞西（Stephen J. Ceci）发展出整合历时系统的成熟模型（Bronfenbrenner & Ceci, 1994）。在教育政策领域被拓展为[[Policymaking Chronosystem|政策制定时间系统]]分析（[[Argument_Serpell_2020_EducPsychol|Serpell, 2020]]）；在科技治理领域被拓展为青年科技人才成长的三层生态模型（[[Argument_Mo_2026_BNSFC|莫申江等, 2026]]）。
+> - **知识位置** 发展心理学与教育生态学的代表理论，由[[Urie Bronfenbrenner|尤里·布朗芬布伦纳]]于 1970 年代奠定（Bronfenbrenner, 1979），并在 1990 年代与斯蒂芬·J·塞西（Stephen J. Ceci）发展出整合历时系统的成熟模型（Bronfenbrenner & Ceci, 1994）。在教育政策领域被拓展为[[Policymaking Chronosystem|政策制定时间系统]]分析（[[Argument_Serpell_2020_EducPsychol|Serpell, 2020]]）；在科技治理领域被拓展为青年科技人才成长的三层生态模型（[[Argument_Mo_2026_BNSFC|莫申江等, 2026]]）。
 
 > [!claim] 核心判断
 > 人类发展与创新创造力生成植根于成长中的主动个体与其所栖居的多维嵌套环境系统之间持续不断的互惠性[[Interaction Effect|交互作用]]过程。该环境系统包含微系统（Microsystem）、中系统（Mesosystem）、外系统（Exosystem）、宏系统（Macrosystem）以及支配所有系统历史演进节律的历时系统（Chronosystem）；唯有多层生态协同，才能实现潜在潜能向现实卓越成就的平稳转化。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, p. 42)]]; [[Argument_Mo_2026_BNSFC|(莫申江等, 2026, p. 19)]]
@@ -81,7 +81,7 @@ updated: 2026-12-07
 > - **形成路径** 从拓扑学同心圆结构出发，将人类发展环境解构为由内向外多层嵌套的系统，并逐步将理论重心由静态的“层级环境分类”深化为动态的“近端过程（Proximal Processes）”与主体生物特征的互动。
 
 > [!dev-timeline] 理论版本与贡献
-> - **1979 年 — 经典生态系统理论奠基** Bronfenbrenner (1979) 提出微系统、中系统、外系统与宏系统四层嵌套拓扑模型，确立生态效度准则。
+> - **1979 年 — 经典生态系统理论形成** Bronfenbrenner (1979) 提出微系统、中系统、外系统与宏系统四层嵌套拓扑模型，确立生态效度准则。
 > - **1994 年 — 历时系统与生物生态学转向** Bronfenbrenner and Ceci (1994) 引入历时系统（Chronosystem），将微观生命周期转折与宏观社会历史事件纳入时间维度，提出基因潜能向现实能力兑现的近端过程假说。
 > - **2000 年 — PPCT 分析模型成熟** Bronfenbrenner (2000) 形式化“过程—个体—情境—时间”（Process-Person-Context-Time）生物生态学分析框架，明确近端过程为发展的主要引擎。
 > - **2020 年 — 宏观教育政策制定时间系统拓展** [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]] 借鉴历时系统思想，构建政策制定时间生态模型，揭示突发重大社会危机重组立法议程的机制。（p. 42）
@@ -89,7 +89,7 @@ updated: 2026-12-07
 
 ---
 
-> [!entry-map] 关键概念与理论构件
+> [!theory-constructs] 关键概念与理论构件
 >
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
@@ -206,3 +206,4 @@ updated: 2026-12-07
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]] — 借鉴历时系统思想，跨学科构建教育政策制定时间生态模型，剖析突发社会事件如何开启政策时间窗口重组国家立法议程。（p. 42）
 > - [[Argument_Mo_2026_BNSFC|莫申江等 (2026)]] — 将人才发展生态系统理论运用于中国基础研究青年人才成长研究，系统建构微观个体、中观组织与宏观政策三层生态模型，揭示多层协同驱动原始创新的实证机制。（p. 19）
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 借用创新能力发展生态系统模型（Yeh, 2004）检验微观课堂环境调节作用，证实包容师生关系（$0.043^*$）与创造性课堂环境（$0.014^{**}$）正向调节科学成绩对学生创新能力的预测。

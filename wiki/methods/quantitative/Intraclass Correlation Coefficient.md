@@ -80,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-11-02
+updated: 2026-12-20
 ---
 
 ---
@@ -107,7 +107,7 @@ updated: 2026-11-02
 >   1. **作为依赖性度量** 在模型构建前作为“门禁指标”（[[Gatekeepers\|gatekeeper]]），判定群聚结构是否不可忽略（当 $\text{ICC} > 0.05$ 时，强行使用平面 [[Ordinary Least Squares\|OLS]] 会导致严重的统计结论效度危机）；
 >   2. **作为功效校正系数** 在试验规划阶段通过设计效应膨胀因子直接放大所需[[Sample Size Determination\|样本量]]。
 > - **有效性标准** ICC 的精确估计依赖于空模型（Null Model）的未受干扰性；点估计的稳定性强烈依赖于二级集群数量（学校数 $J$）。
-> - **不声称回答的问题** ICC 本身不是因果[[Effect Size\|效应量]]，不反映干预对个体的净增益，仅描述总变异的层级结构分布。
+> - **不声称回答的问题** ICC 仅描述总变异的层级结构分布，无法用于估计因果[[Effect Size\|效应量]]或干预对个体的净增益。
 
 > [!contrast-table] ICC 在不同应用场景中的类型与含义对比
 > | 应用场景 | 方差分解结构 | 计算公式重点 | 核心关注目的 | 典型应用范例 |
@@ -261,3 +261,4 @@ updated: 2026-11-02
 > - [[Argument_Wadhwa_2024_RER\|Wadhwa et al. (2024)]] — 详析全球 12 所[[Educational Evidence Clearinghouses\|证据清算中心]]在[[Cluster Randomized Trials\|集群随机试验]]审查中的分歧，批判了忽视 ICC 校正与[[Unit of Analysis\|分析单位]]错位导致虚假显著性的普遍现象。
 > - [[Argument_Jansen_2026_EPR\|Jansen et al. (2026)]] — 采用双向[[Random-Effects Model|随机效应]]绝对一致性单评分者模型 ICC(2,1) 评估大语言模型与人类专家在 156 项教育[[Meta-analysis\|元分析]]数据提取中的准确性与评分者间一致性（LLMs $\text{ICC} = 0.96–0.97$）。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 招募来自瑞典、丹麦与美国的 5 位[[International Education|国际教育]]学与量化方法资深学者对 322 个宏观影响因素开展盲审，采用组内相关系数（ICC = 0.60, 95% CI [0.53, 0.67]）检验专家评审团在教学实践相关度判定上的高度评定一致性。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 在 131 个班级嵌套 2,871 名学生的零模型中计算 $\text{ICC}(1) = 0.177$ 与 $\text{ICC}(2) = 0.998$，证实班级间差异解释创新能力总差异的 17.7% 并确立多层线性模型适用性。

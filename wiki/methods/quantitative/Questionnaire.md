@@ -100,7 +100,7 @@ related_theories: []
 confidence: medium
 status: active
 created: 2026-07-20
-updated: 2026-12-15
+updated: 2026-12-20
 ---
 
 ---
@@ -207,3 +207,4 @@ updated: 2026-12-15
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 批评在元分析中缺乏质量评价门槛，将宽泛粗疏的问卷调查与严密控制的实验干预混同计算，引发底层证据库严重的方法学质量异质性（p. 14）。
 > - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 将抽象[[Knowledge Management|知识管理胜任力]]转化为 29 项具体日常活动题项，经预试优化后以网络问卷调查 119 名欧洲高校[[Research Administrator|科研管理者]]（pp. 12–13）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 在澳大利亚与印度洋岛国两所 IB 学校向每校 60 名高年级志愿学生发放 25 题半结构化问卷，收集其对认同、[[International-mindedness|国际情怀]]与[[Global Citizenship|全球公民]]的理解。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 在 43 所学校 131 个班级采集学生、家长与教师三类问卷并与学生期末成绩匹配，形成 2,871 人有效样本。

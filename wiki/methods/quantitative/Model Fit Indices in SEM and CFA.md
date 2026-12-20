@@ -49,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-29
-updated: 2026-11-18
+updated: 2026-12-20
 ---
 
 ---
@@ -144,3 +144,4 @@ updated: 2026-11-18
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 运用 CFI、TLI、RMSEA 与 SRMR 拟合指标检验新加坡中三数学与英语教学策略高阶测量模型，证实四因子结构具备优良的模型拟合优度（CFI: .94–.95; RMSEA: .04）（p. 91）。
 > - [[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|Kazancı Tınmaz & Sezgin (2023)]] — 在独立样本（N = 258）中比较三种因子模型的拟合指数，确立教师[[Research Literacy\|研究素养]]的二阶因子结构。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 报告改编创造性课堂环境量表的 CFA 拟合指标（$\text{RMSEA} = 0.096$、$\text{CFI} = 0.980$、$\text{TLI} = 0.939$、$\text{SRMR} = 0.021$）。
