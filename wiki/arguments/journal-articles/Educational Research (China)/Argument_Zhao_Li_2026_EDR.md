@@ -83,7 +83,7 @@ title: "Argument_Zhao_Li_2026_EDR"
 argument_key: "Argument_Zhao_Li_2026_EDR"
 argument_display_title: "教育科技人才一体发展何以促进经济增长"
 argument_kind: "journal-article"
-argument_related_count: 40
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"

@@ -12,7 +12,7 @@ summary: "测量两个连续变量间双变量线性关联强度与方向的推�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 41
+method_related_count: 43
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -77,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
