@@ -4192,5 +4192,19 @@
       "sentence": "warning] 论证边界与专题文献的悬置",
       "target": "wiki/concepts/educational-philosophy/Epoché.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md": [
+    {
+      "sentence": "**科学与工程研究类** 以重大科技基础设施与全国重点实验室为代表，由国家统筹规划并依托高水平高校和科研机构组建，定位于突破国家安全与发展全局的战略性科学问题、前沿交叉领域与具有颠覆性意义的核心技术难题。",
+      "target": "wiki/concepts/comparative-education/Comparative Education as a Cross-Sectional Area.md"
+    },
+    {
+      "sentence": "作为科学精神人格化、中国化与时代化的体现（万长松和程磊, 2022），包含规范人与社会关系的爱国与奉献精神、规范人与自然关系的创新与求实精神，以及理顺人与人关系的协同与育人精神。",
+      "target": "wiki/concepts/political-economy-geopolitics/Sinicisation.md"
+    },
+    {
+      "sentence": "**强化战略动员与组织能力** 避免以刚性指令替代自下而上涌现，通过梯度化激励场域引导不同禀赋主体适配响应，借助共享机制与定向投入将高势能资源匹配至高势能主体，破解分散封闭与交叉重复。",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    }
   ]
 }

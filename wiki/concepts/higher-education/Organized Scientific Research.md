@@ -49,7 +49,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -150,3 +150,4 @@ updated: 2026-12-20
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 界定高校有组织科研的学理内涵，并基于 8 个国家战略科技力量载体 32 位受访者的质性资料揭示其嵌入过程中的准入、规则与目标制度博弈。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出通过开放包容的文化氛围协调自由探索与有组织科研的关系，推动大学从松散学术共同体转型为有组织创新策源地。

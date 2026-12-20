@@ -218,7 +218,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-10
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -589,3 +589,4 @@ updated: 2026-12-20
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 揭示大学专业支持人员通过调控资源转化并嵌入信用循环机制，在四个维度上直接推动学术知识生产与跨学科整合（pp. 1244–1250）。
 > - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 剖析[[Global Evidence-Based Educational Governance|全球循证教育治理]]中技术化证据生产对[[Local Knowledge in Evidence-Based Policy|地方知识]]的边缘化，以及跨国出版企业主导教育知识商品化的交换逻辑。
 > - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 揭示高校有组织科研嵌入国家战略体系时的规则错配如何诱发指标化参与、“悬浮”式适应与防守型应对三类策略性知识生产（pp. 113–115）。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 阐述知识生产模式转型下高水平大学从知识传递者向创新生态建构者转变的逻辑，并提出以开放科学机制破除知识生产空间壁垒。

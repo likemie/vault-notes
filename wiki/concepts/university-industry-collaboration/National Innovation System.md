@@ -255,11 +255,11 @@ updated: 2026-12-21
 ---
 
 > [!dev-timeline] 概念演变
-> - **1841 — 思想史奠基** [[Friedrich List|弗里德里希·李斯特]]发表《政治经济学的国家系统》，批判古典经济学仅关注物质资本，提出国家通过公共教育、技术传习与产业保护培育生产力的国家系统思想。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 5–7)]]
+> - **1841 — 思想史确立** [[Friedrich List|弗里德里希·李斯特]]发表《政治经济学的国家系统》，批判古典经济学仅关注物质资本，提出国家通过公共教育、技术传习与产业保护培育生产力的国家系统思想。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 5–7)]]
 > - **1982/1987 — 概念正式确立** [[Chris Freeman|克里斯·弗里曼]]在关于日本经济赶超的研究报告中首次正式提出“国家[[Systems of Innovation|创新系统]]”术语，系统提炼日本[[Ministry of International Trade and Industry|通产省]]、终身雇佣制、企业研发网络与技术集成的独特制度架构。[[Argument_Freeman_1995_CJE|(Freeman, 1995, p. 5)]]
 > - **1992 — [[Bengt-Åke Lundvall|伦德瓦尔]]互动学习模型** 本特-奥克·伦德瓦尔（Bengt-Åke Lundvall）主编《国家创新系统：迈向创新与互动学习的理论》，从微观[[User-Producer Interaction|用户—生产者互动]]与[[Tacit Knowledge|隐性知识]]流动深化了概念内涵。
 > - **1993 — 跨国制度比较实证大典** [[Richard Nelson|理查德·纳尔逊]]（Richard R. Nelson）主编《国家创新系统：比较分析》，系统考察 15 个发达与发展中国家的科研体制、大学角色与企业结构。
-> - **1995 — 弗里曼长周期历史辩护** 弗里曼在《剑桥经济学杂志》发表奠基[[Document|文献]]，结合李斯特考证与日苏、韩巴长周期比较，有力回击全球化导致民族国家过时的神话，确立跨学科权威地位。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 5–24)]]
+> - **1995 — 弗里曼长周期历史辩护** 弗里曼在《剑桥经济学杂志》发表开创性[[Document|文献]]，结合李斯特考证与日苏、韩巴长周期比较，有力回击全球化导致民族国家过时的神话，确立跨学科权威地位。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 5–24)]]
 > - **1997 — 政策建制化与 [[OECD]] 采纳** 经济合作与发展组织（OECD）正式发布《国家创新系统》报告，推动该概念成为全球主要工业化国家制定科技政策的标准分析工具。
 > - **2008 — 网络转型与隐藏国家形态解析** [[Fred Block|弗雷德·布洛克]]（Fred Block）在《政治与社会》发表里程碑文章，证实美国国家创新系统已从大企业封闭垄断转向以联邦机构为枢纽的去中心化协作网络，并首次系统揭示[[Market Fundamentalism|市场原教旨主义]]对国家创新系统造成的制造脱节与劳工技能赤字等隐形病理。[[Argument_Block_2008_PS|(Block, 2008, pp. 169–188)]]
 > - **2018 至今 — 使命导向与[[Transformative Change|变革转型]]拓展** [[Mariana Mazzucato|马祖卡托]]（[[Argument_Mazzucato_2018_ICC|Mazzucato, 2018]]）与肖特等（Schot & Steinmueller, 2018）反思传统 NIS 局限于修补系统失灵的缺陷，推动国家创新系统转向具有明确绿色与社会方向性的主动[[Market Shaping and Creating|市场塑造]]。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 804–806)]]; [[Argument_Ulrichsen_2025_UIR_Evolution|(Ulrichsen, 2025, pp. 32–34)]]
