@@ -7,6 +7,11 @@ aliases:
   - World Education Center
 summary: "指在全球教育网络中占据关键节点位置、能够持续汇聚国际优质教育要素并对外扩散理念规范与塑造治理规则的教育强国，用于区隔教育本体实力评价与全球关系性中心地位评价。"
 type: concept
+domain: "comparative-education"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/global-education-governance
   - theme/educational-evaluation

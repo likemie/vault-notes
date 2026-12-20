@@ -1633,6 +1633,17 @@
     ]
   },
   {
+    "title": "Important World Education Center",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Important World Education Center.md",
+    "aliases": [
+      "世界重要教育中心",
+      "世界教育中心",
+      "Important World Education Centers",
+      "World Education Center"
+    ]
+  },
+  {
     "title": "Influences Across Cultures",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Influences Across Cultures.md",
@@ -62916,6 +62927,11 @@
     "title": "Argument_Rickinson_2022_EducRes",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md"
+  },
+  {
+    "title": "Argument_Ding_Gu_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ding_Gu_2026_EDR.md"
   },
   {
     "title": "Argument_Huang_Pan_2026_EDR",

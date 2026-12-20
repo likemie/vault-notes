@@ -1,6 +1,4 @@
 ---
-title: "Argument_Ding_Gu_2026_EDR"
-argument_display_title: "以国际影响力为核心的世界重要教育中心评价：理论框架与指标设计"
 summary: "以关系性中心地位重估世界重要教育中心概念，整合世界体系理论、社会网络中心性与软实力理论，构建围绕吸引力、辐射力与话语权展开的三维递进、三层嵌套评价框架及三位九格核心指标矩阵，提出结构化诊断与不可替代性战略路径。"
 type: argument
 authors:
@@ -35,6 +33,14 @@ created: 2026-12-20
 updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
+title: "Argument_Ding_Gu_2026_EDR"
+argument_key: "Argument_Ding_Gu_2026_EDR"
+argument_display_title: "以国际影响力为核心的世界重要教育中心评价：理论框架与指标设计"
+argument_kind: "journal-article"
+argument_related_count: 0
+argument_related_level: 0
+argument_related_stars: "☆"
+argument_related_color: "#dbeafe"
 journal: "Educational Research (China)"
 book_title: ""
 publication_place: ""
