@@ -85,7 +85,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-06-10
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -239,6 +239,7 @@ updated: 2026-12-08
 > - [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]] — 深刻阐释国家在跨越技术创新死亡之谷中的引领投资角色、公共开发金融与[[Patient Capital|耐心资本]]机制。
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 深度剖析美国[[Research Universities|研究型大学]]通过 300 毫米晶圆中试线与空间共置跨越半导体制造转化断层的微观与中观机制。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 阐释共享试验台、[[National Nanotechnology Coordinated Infrastructure|NNCI]] 共享洁净室与小时级计费对深科技初创企业跨越死亡之谷的赋能机制。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出通过明晰多方转化贡献度与权益边界、按贡献分配收益及政府引导基金风险共担，打通实验室成果跨越死亡之谷的制度路径。
 
 ---
 

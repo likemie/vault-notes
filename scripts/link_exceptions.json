@@ -4115,6 +4115,10 @@
     {
       "sentence": "树立长期主义科研价值观以抵御指标化、“悬浮”式与防守型应对诱惑，超越单兵作战惯习，尊重配角贡献并珍视集体成果，在成就集体中成就自我。",
       "target": "wiki/concepts/sociology-of-education/Habitus.md"
+    },
+    {
+      "sentence": "**产业链融合打通转化通道** 建立从实验室原创成果向产业转化的组织机制，如托马斯·杰斐逊国家加速器设施依托多主体转化网络成为区域经济引擎 (Jefferson Lab, 2019)。",
+      "target": "wiki/persons/us/Thomas Jefferson.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md": [
@@ -4179,6 +4183,14 @@
     {
       "sentence": "希腊悲剧正是驯服酒神冲动的精妙创造：始于不分彼此的酒神歌队，歌队在阿波罗的形象世界中反复宣泄自我而孕育出悲剧英雄，英雄的毁灭则令人重归万物为一的永恒本源而获形而上学慰藉。",
       "target": "wiki/concepts/educational-philosophy/Emergence.md"
+    },
+    {
+      "sentence": "warning] 论证边界与专题文献的悬置",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "warning] 论证边界与专题文献的悬置",
+      "target": "wiki/concepts/educational-philosophy/Epoché.md"
     }
   ]
 }

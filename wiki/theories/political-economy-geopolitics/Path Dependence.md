@@ -9,7 +9,7 @@ aliases:
 summary: "由 David 与 Arthur 提出、经 Pierson 扩展至制度分析的演化经济学与制度主义核心理论；阐明历史偶然事件在规模报酬递增、自我强化机制、网络外部性与高转换成本驱动下，如何将技术轨道、产业标准或组织制度锁定于特定均衡；在半导体与高教领域，揭示高校通过“教育即标准”将开源架构内生化为全球产业生态路径依赖的微观机制。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 46
+theory_related_count: 48
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Rule Ambiguity]]"
   - "[[Alienation]]"
+  - "[[World Higher Education Center]]"
 related_theories:
   - "[[Technological Trajectories]]"
   - "[[Evolutionary Economics]]"
@@ -72,10 +73,11 @@ related_arguments:
   - "[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change]]"
   - "[[Argument_Murray_Moxon-Browne_2013_JCMS]]"
   - "[[Argument_Thrupp_2020_JEAH]]"
+  - "[[Argument_Liu_Liu_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -233,3 +235,4 @@ updated: 2026-12-20
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 揭示国家行政传统（如英美新公共管理传统与欧洲大陆新韦伯主义传统）对全球教育测验问责政策折射的路径依赖效应，表明历史行政遗产锁定国家差异，抑制了全球均质化趋同。（pp. 250, 262–263）
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 运用路径依赖理论与开源标准锁定机制，阐释美国[[Research Universities|研究型大学]]如何通过科教融合将 RISC-V 指令集嵌入工程人才梯队，形成全球半导体产业生态的主导权。
 > - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 揭示新西兰长期教育外包与财政紧缩如何掏空公共行政与研究能力，形成政党轮替后仍难以逆转的私营路径依赖。
+> - [[Argument_Liu_Liu_2026_EDR|刘尧和刘宝存 (2026)]] — 结合历史制度主义关键节点与路径依赖视角，阐明 14 至 17 世纪意大利大学制度如何依托正反馈稳固[[World Higher Education Center|世界高等教育中心]]地位，又因长期路径依赖固化既得利益并阻滞改革，最终促成中心衰落。

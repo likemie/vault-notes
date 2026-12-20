@@ -126,7 +126,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -330,6 +330,7 @@ updated: 2026-12-12
 > - [[Argument_Moisio_2022_Springer|Moisio (2022)]] — 从[[Cultural Political Economy|文化政治经济学]]与[[Geopolitics|地缘政治学]]视角审视国家创新系统，揭示[[Knowledge-Based Economization|知识经济化]]如何将国家创新系统重构为大国构筑技术主权的地缘竞争工具。
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 系统剖析全球产业链重组下美国[[Research Universities|研究型大学]]在国家半导体体系中的四维角色重构、[[Pilot Scale Platform|中试平台]]共置及[[Securitization of Technology|技术安全化]]制度张力。
 > - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演进视角，系统阐述国家战略科技力量建设如何推动国家创新体系转向关键技术能力掌控，剖析国家实验室与大学的分化生态。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出通过人才、平台、资金与文化四要素及政府、企业、高校三类主导结构提升国家创新体系整体效能的分析框架。
 
 ---
 

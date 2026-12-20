@@ -85,7 +85,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -290,3 +290,4 @@ updated: 2026-12-08
 > - [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]] — 奠定当代[[Mission-Oriented Innovation Policy|使命导向创新政策]]中耐心资本供给机制、ROAR [[Analytic Framework|分析框架]]与风险收益共享理论的核心文献。
 > - [[Argument_OxfordUIDP_2019_UIPartnerships|Oxford and UIDP (2019)]] — 论证[[University-Industry Collaboration|产学合作]]中长周期战略伙伴关系如何依托耐心资本跨越成果转化的[[Valley of Death|死亡之谷]]。
 > - [[Argument_Macher_1998_CMR|Macher et al. (1998)]] — 实证反思 1980 年代日美半导体竞争中的耐心资本假设，指出重资产大宗制造对长期资本的锁定风险，并揭示风险资本与纵向分工在敏捷架构创新中的制衡作用。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 将耐心资本界定为科技支撑体系资金要素的长期成长性支柱，阐明其容忍长周期高风险与资金占用的战略功能。

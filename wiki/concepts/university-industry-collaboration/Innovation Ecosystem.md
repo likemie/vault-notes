@@ -138,7 +138,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -427,4 +427,5 @@ updated: 2026-12-12
 > - [[Argument_Lester_2005_MIT|Lester (2005)]] — 提出[[Research Universities|研究型大学]]根据本地产业生命周期提供差异化创新支撑的适配分类法。
 > - [[Argument_Fuchs_2010_RP|Fuchs (2010)]] — 分析 [[DARPA]] 在塑造军民两用高技术生态与 Sematech 催化资助中的国家发展型网络功能。
 > - [[Argument_Natario_2025_IndHE|Natário and Oliveira (2025)]] — 考察葡萄牙中部理工学院依托 [[Open Innovation|开放式创新]]与社会经济协同在非大都市及外围区域催化创新生态的双轨路径。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 将创新生态系统定位为创新 3.0 形态，阐明政府元治理功能与高水平大学作为创新生态建构者的网络枢纽作用。
 

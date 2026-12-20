@@ -80,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-14
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -113,7 +113,7 @@ updated: 2026-11-19
 ---
 
 > [!thought-timeline] 思想发展
-> - **1970s — [[Positivism|实证主义]]批判与[[Double Hermeneutic|双重诠释]]奠基阶段** 深入梳理古典社会学传统（涂尔干、韦伯、[[Karl Marx|马克思]]），系统清理实证主义在社会科学中的方法论神话。
+> - **1970s — [[Positivism|实证主义]]批判与[[Double Hermeneutic|双重诠释]]创立阶段** 深入梳理古典社会学传统（涂尔干、韦伯、[[Karl Marx|马克思]]），系统清理实证主义在社会科学中的方法论神话。
 >   - **代表著作** 《资本主义与现代社会理论》（1971）、《实证主义与社会学》（1975）、《社会学方法的新规则》（1976）、《社会理论的核心问题》（1979）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, pp. 7, 18)]]
 >   - **关键概念／方法** 方法论统一假定、产出同构假定、主体-主体关系、前诠释世界（Pre-interpreted World）、[[Double Hermeneutic|双重诠释]]（Double Hermeneutic）。
 >   - **阶段转向** 论证社会科学不能套用自然科学的主体-客体机械[[Paradigm|范式]]，确立行动者的反思能力与意图理解为社会探究的核心。
@@ -128,18 +128,28 @@ updated: 2026-11-19
 
 ---
 
-> [!claim] 核心思想
-> 社会科学面对的是由具备反思意识、语言交往与自我监控能力的行动者共同编织的前诠释世界，不同于外在于人类意志的机械客体。自然科学处理的是无意识的主体-客体关系，社会科学则深嵌于交互理解的主体-主体关系之中；因此，社会理论与[[Qualitative Research|质性研究]]必然陷入[[Double Hermeneutic|双重诠释]]，即研究者的[[Construct|理论构念]]叠合在参与者对生活世界的常识诠释之上，并且社会学理论会反向渗透回日常实践之中重构现实。在[[Ontology|本体论]]层面，社会结构表现为行动者在日常实践中运用规则与资源的结构二重性：结构既是行动的媒介，也是行动的产物。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, pp. 7, 18)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch28|(Cohen et al., 2011, Ch. 28, p. 538)]]
-
-> [!citation-card] [[Positivism|实证主义]]社会学的两大核心假定
-> 实证主义建立在两大紧密相连的前提假定之上（Giddens, 1975）：第一，自然科学的方法论程序可以直接应用于社会科学，这意味着社会科学家被定位为外在的客观观察者；第二，社会科学探究的最终产出，在表述形式上必须与自然科学平行，即必须表述为类似于自然规律的法则或类法则概括，这意味着社会科学家被定位为其研究材料的定律性解释者。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, p. 7)]]
+> [!person-thesis] 主张一｜实证主义社会学以方法论统一与产出同构假定遮蔽了人类的自我阐释能力
+> 吉登斯指出，[[Positivism|实证主义]]社会学默认社会科学家可以作为外在客观观察者，直接沿用自然科学的程序，并将社会研究产出表述为类似自然规律的普遍法则，从而忽视了人类构建自我与世界理论并据此行动的独特能力。
 >
-> *This includes the following connected suppositions, identified by Giddens (1975). First, the methodological procedures of natural science may be directly applied to the social sciences... Second, the end-product of investigations by social scientists can be formulated in terms parallel to those of natural science. This means that their analyses must be expressed in laws or law-like generalizations...*
+> > [!thesis-quote] 《实证主义与社会学》（1975），Cohen et al. 转述
+> > 实证主义建立在两大紧密相连的前提假定之上（Giddens, 1975）：第一，自然科学的方法论程序可以直接应用于社会科学，这意味着社会科学家被定位为外在的客观观察者；第二，社会科学探究的最终产出，在表述形式上必须与自然科学平行，即必须表述为类似于自然规律的法则或类法则概括，这意味着社会科学家被定位为其研究材料的定律性解释者。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, p. 7)]]
+> >
+> > *This includes the following connected suppositions, identified by Giddens (1975). First, the methodological procedures of natural science may be directly applied to the social sciences... Second, the end-product of investigations by social scientists can be formulated in terms parallel to those of natural science. This means that their analyses must be expressed in laws or law-like generalizations...*
 
-> [!citation-card] 社会科学的主体间性与前诠释世界
-> 实证主义社会科学未能认识到人类诠释自身经验并向自己表征这些经验的独特能力；人类能够且确实在构建关于自己与世界的理论，并据此采取行动。社会科学与自然科学存在本质区别：社会科学与它的研究领域处于主体-主体而非主体-客体的关系之中，且运作于一个前诠释世界之中，主体的意义赋予正是其世界建构的有机组成部分（Giddens, 1976）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, p. 18)]]
+> [!person-thesis] 主张二｜社会科学运作于前诠释世界的主体-主体关系之中，必然呈现双重诠释与结构二重性
+> 社会科学面对的是由具备反思意识、语言交往与自我监控能力的行动者共同编织的前诠释世界，不同于外在于人类意志的机械客体。因此，社会理论与[[Qualitative Research|质性研究]]必然处于[[Double Hermeneutic|双重诠释]]之中，研究者的[[Construct|理论构念]]叠合在参与者对生活世界的常识诠释之上，并反向渗透回日常实践重构现实；在[[Ontology|本体论]]层面，社会结构表现为行动者在日常实践中运用规则与资源的结构二重性，既是行动的媒介，也是行动的产物。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch28|(Cohen et al., 2011, Ch. 28, p. 538)]]
 >
-> *Social science, unlike natural science, stands in a subject-subject rather than a subject-object relation to its [[Champ|field]] of study, and works in a preinterpreted world in the sense that the meanings that subjects hold are part of their construction of the world (Giddens, 1976).*
+> > [!thesis-quote] 《社会学方法的新规则》（1976），Cohen et al. 转述
+> > 实证主义社会科学未能认识到人类诠释自身经验并向自己表征这些经验的独特能力；人类能够且确实在构建关于自己与世界的理论，并据此采取行动。社会科学与自然科学存在本质区别：社会科学与它的研究领域处于主体-主体而非主体-客体的关系之中，且运作于一个前诠释世界之中，主体的意义赋予正是其世界建构的有机组成部分（Giddens, 1976）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, p. 18)]]
+> >
+> > *Social science, unlike natural science, stands in a subject-subject rather than a subject-object relation to its field of study, and works in a preinterpreted world in the sense that the meanings that subjects hold are part of their construction of the world (Giddens, 1976).*
+
+---
+
+> [!citation-card] [[Jürgen Habermas|哈贝马斯]]论[[Double Hermeneutic|双重诠释学]]
+> [[Interpretive Paradigm|诠释范式]]本质上是一种双重诠释学：人们在一个已经被诠释过的世界中进行诠释与行动；研究者持有自身的价值观、视界与解释，而其研究对象亦在依据自身的理解而行动（Habermas, 1984, pp. 109–110; Giddens, 1976）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, Ch. 2, pp. 23–25)]]
+>
+> *Habermas (1984: 109–110), echoing Giddens (1976), describes this latter as a 'double hermeneutic', where people strive to interpret and operate in an already interpreted world; researchers have their own values, views and interpretations, and these affect their research, and, indeed that which they are researching is a world in which other people act on their own interpretations and views.*
 
 ---
 
@@ -151,13 +161,6 @@ updated: 2026-11-19
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhang_2022_SE|Zhang et al. (2022, pp. 893–894)]] — 将吉登斯结构化理论与结构二重性创造性迁移至小学科学探究课堂，系统建构[[Reflective Structuration|反思性结构化]]理论与四维共享探究架构。
-
----
-
-> [!citation-card] [[Jürgen Habermas|哈贝马斯]]论[[Double Hermeneutic|双重诠释学]]
-> [[Interpretive Paradigm|诠释范式]]本质上是一种双重诠释学：人们在一个已经被诠释过的世界中进行诠释与行动；研究者持有自身的价值观、视界与解释，而其研究对象亦在依据自身的理解而行动（Habermas, 1984, pp. 109–110; Giddens, 1976）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, Ch. 2, pp. 23–25)]]
->
-> *Habermas (1984: 109–110), echoing Giddens (1976), describes this latter as a 'double hermeneutic', where people strive to interpret and operate in an already interpreted world; researchers have their own values, views and interpretations, and these affect their research, and, indeed that which they are researching is a world in which other people act on their own interpretations and views.*
 
 ---
 

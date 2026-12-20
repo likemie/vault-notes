@@ -152,7 +152,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -417,3 +417,4 @@ updated: 2026-12-20
 > - [[Argument_Heinze_2009_RP|Heinze et al. (2009)]] — 比较重大突破中大学实验室与独立院所的生态差异，揭示大学在技师配置与项目考核上的约束，阐明稳定基线资助对前沿探索的保护价值（pp. 614, 619–620）。
 > - [[Argument_Maassen_Stensaker_2019_HEQ|Maassen and Stensaker (2019)]] — 追踪 5 所欧洲公立旗舰研究型大学治理转型，揭示纵向科层强化与行政专门化如何与基层教学科研活动发生横向脱钩，提炼脱钩型[[Tullock's Bureaucracy Theory|官僚制理论]]模型（pp. 465–466）。
 > - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 以强基计划首批 36 所试点研究型大学为准自然实验，证实研究型大学通过校地协同及研发经费外溢显著提升省级教育科技人才一体化水平。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出高水平研究型大学作为[[Innovation-Driven Science-Technology Support System|创新牵引科技支撑体系]]的创新策源网络核心，从松散学术共同体转型为有组织创新策源地。
