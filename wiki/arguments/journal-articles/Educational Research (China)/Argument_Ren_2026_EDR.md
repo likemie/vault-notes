@@ -52,8 +52,6 @@ related_concepts:
   - "[[Mutual Learning]]"
   - "[[Early-Career Researchers]]"
   - "[[Community of Shared Future for Mankind]]"
-  - "[[Automaticity]]"
-  - "[[Social Economy]]"
   - "[[Computational Thinking]]"
   - "[[Regional Innovation System]]"
 related_theories:
@@ -86,7 +84,7 @@ title: "Argument_Ren_2026_EDR"
 argument_key: "Argument_Ren_2026_EDR"
 argument_display_title: "构建创新牵引的科技支撑体系——“教育强”与“科技强”的现实通路"
 argument_kind: "journal-article"
-argument_related_count: 49
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -302,7 +300,7 @@ issuing_organization: ""
 > [!sub-claim] 5. 人工智能推动科研从经验试错转向数据驱动
 
 > [!proc] 人工智能驱动科研范式向数据驱动转型的四步演进
-> 1. **[[Automaticity|自动化]]多维数据采集** 依托传感器网络、智能监测设备与数字化平台，实时捕获从微观分子运动轨迹、材料性能参数到宏观[[Social Economy|社会经济]]指标与环境变化趋势的海量信息。
+> 1. **自动化多维数据采集** 依托传感器网络、智能监测设备与数字化平台，实时捕获从微观分子运动轨迹、材料性能参数到宏观社会经济指标与环境变化趋势的海量信息。
 > 2. **智能分析与知识图谱提炼** 运用机器学习与深度学习算法对原始数据进行深度挖掘与知识提炼，推理发现隐藏模式、关联与规律，将碎片化信息转化为超越直觉的结构化知识图谱。
 > 3. **数字仿真推演与精准设计** 构建高精度虚拟模型模拟复杂系统演化路径，在数字空间中预演科研假设结果，大幅降低实验成本与试错风险，推动科研转向海量搜索与精准设计。
 > 4. **组织、能力与文化体系重构** 建设跨学科数字化创新中心与智能实验室，培养科研人员的数字素养、[[Computational Thinking|算法思维]]与数据管理能力，培育基于数据证据决策与开放迭代的学术生态，促成大学向有组织创新策源地转型。

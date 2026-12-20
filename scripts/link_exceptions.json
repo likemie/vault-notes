@@ -4227,6 +4227,14 @@
     {
       "sentence": "全书前十五节聚焦文化史与日神酒神二元原则，后十节（§§16–25）转而探讨悲剧重生、欧洲精神复兴与德国使命；行文已远离正统学院规范，材料回环重申、不屑细加论证，并屡屡以“我们”“志趣相投的朋友”拉近与读者的距离（p.",
       "target": "wiki/concepts/higher-education/Professional Interest.md"
+    },
+    {
+      "sentence": "**历史定性的偏颇与专题研究边界** 尼采在《悲剧的诞生》中将欧里庇得斯与苏格拉底斥为终结希腊悲剧的罪魁，这一历史评判既失之公允，亦不符史实（Nussbaum, 1998; Silk & Stern, 1981；关于书中激进认识论怀疑与规范性话语之可能间的张力参见 Rampley, 2000；关于席勒与尼采早期美学的比较参见 Martin, 1996）（p.",
+      "target": "wiki/concepts/research-methodology/Research Scope.md"
+    },
+    {
+      "sentence": "*The aesthetic view takes account of the personality in its relation to the environment, and the expression for this relation in its repercussion upon the individual is pleasure.",
+      "target": "wiki/methods/qualitative/Accounts.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md": [
@@ -4253,6 +4261,14 @@
     {
       "sentence": "技术成熟度、可靠性与市场潜力",
       "target": "wiki/concepts/research-methodology/Reliability.md"
+    },
+    {
+      "sentence": "**自动化多维数据采集** 依托传感器网络、智能监测设备与数字化平台，实时捕获从微观分子运动轨迹、材料性能参数到宏观社会经济指标与环境变化趋势的海量信息。",
+      "target": "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
+    },
+    {
+      "sentence": "**自动化多维数据采集** 依托传感器网络、智能监测设备与数字化平台，实时捕获从微观分子运动轨迹、材料性能参数到宏观社会经济指标与环境变化趋势的海量信息。",
+      "target": "wiki/concepts/economics/Social Economy.md"
     }
   ]
 }
