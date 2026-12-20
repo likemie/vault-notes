@@ -7,6 +7,11 @@ aliases:
 summary: "信息检索与文本挖掘中用于评估词语在单篇文档内重要程度的加权指标，结合词频与逆文档频率提取区分度较高的关键术语；在政策文本分析中常与主题建模联合使用。"
 type: method
 method_type: quantitative
+method_family: "quantitative"
+method_related_count: 0
+method_related_level: 0
+method_related_stars: "☆"
+method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
 tags:

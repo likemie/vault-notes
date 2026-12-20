@@ -58,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-12-16
+updated: 2026-12-20
 ---
 
 ---
@@ -189,6 +189,7 @@ updated: 2026-12-16
 > | [[Study Abroad]] | 概念 | 跨境教育谱系中以人员跨国物理流动为特征的第一代基线模式。 |
 > | [[Internationalization of Higher Education]] | 概念 | 大学实施跨境合作办学与引入国际前沿课程的机构战略。 |
 > | [[Student Mobility]] | 概念 | 跨国教育提供免于物理出国的替代方案所针对的人员流动基础。 |
+> | [[Important World Education Center]] | 概念 | 海外办学机构与跨境教育项目在读学生规模是测度世界重要教育中心辐射力维度的核心观测点。[[Argument_Ding_Gu_2026_EDR\|(丁瑞常和顾明远, 2026)]] |
 > | [[GATS and Trade in Education Services]] | 事实 | 服务贸易总协定为跨国教育确立了全球多边贸易的法律与制度框架。 |
 > | [[Higher Education Act of 1965]] | 事实 | 各国高等教育基本法对离岸跨境办学与有偿授课设置了基础公法边界。 |
 > | [[Finnish Education Evaluation Centre]] | 事实 | KARVI 负责对芬兰参与跨境教育的机构与课程颁发质量认证标签。 |
@@ -199,3 +200,4 @@ updated: 2026-12-16
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 辨析跨国教育（TNE）与芬兰教育出口的学理范畴，指出官方战略如何将 TNE 突破性泛化至学前、基础与职业教育等全学段集成交付。
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 提出中国跨境教育三代演化理论，阐述以中外合作办学为特征的第二代跨国教育如何向第三代国际教育枢纽集群演进（pp. 1–11）。
 > - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 从[[Epistemology|认识论]]去殖民化视阈剖析跨国教育在东南亚的运作机制，揭示外部强权借助 TNE 进行软实力投射与文凭创收的依附结构（pp. 6–7）。
+> - [[Argument_Ding_Gu_2026_EDR|丁瑞常和顾明远 (2026)]] — 将海外办学机构数量层次与跨境教育项目在读学生规模纳入世界重要教育中心辐射力维度的核心观测指标。

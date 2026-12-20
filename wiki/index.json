@@ -8604,6 +8604,14 @@
     ]
   },
   {
+    "title": "Cap-Wearing Competition",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Cap-Wearing Competition.md",
+    "aliases": [
+      "戴帽竞争"
+    ]
+  },
+  {
     "title": "Catalytic Philanthropy",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Catalytic Philanthropy.md",
@@ -33542,6 +33550,16 @@
     ]
   },
   {
+    "title": "Latent Dirichlet Allocation",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Latent Dirichlet Allocation.md",
+    "aliases": [
+      "LDA",
+      "潜在狄利克雷分配",
+      "潜在狄利克雷分配模型"
+    ]
+  },
+  {
     "title": "Leave-One-Out Sensitivity Analysis",
     "type": "method",
     "path": "wiki/methods/quantitative/Leave-One-Out Sensitivity Analysis.md",
@@ -34856,6 +34874,16 @@
     ]
   },
   {
+    "title": "Term Frequency-Inverse Document Frequency",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Term Frequency-Inverse Document Frequency.md",
+    "aliases": [
+      "TF-IDF",
+      "词频—逆文档频率",
+      "词频-逆文档频率"
+    ]
+  },
+  {
     "title": "Test-Retest Reliability",
     "type": "method",
     "path": "wiki/methods/quantitative/Test-Retest Reliability.md",
@@ -34988,6 +35016,17 @@
       "显著性计票",
       "Vote-Counting",
       "显著性计数法"
+    ]
+  },
+  {
+    "title": "Z-Score Standardization",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Z-Score Standardization.md",
+    "aliases": [
+      "Z-score 标准化",
+      "Z-score",
+      "Z 分数标准化",
+      "标准分数标准化"
     ]
   },
   {

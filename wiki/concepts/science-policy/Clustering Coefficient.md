@@ -40,7 +40,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-03
+updated: 2026-12-20
 ---
 
 ---
@@ -120,14 +120,9 @@ updated: 2026-11-03
 
 ---
 
-> [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Wang_Barabasi_2021_Cambridge_Unit04|Wang & Barabási (2021)]] — 第 10 章第 10.2 节测算合著网络集聚系数，探讨小世界拓扑与百老汇音乐剧倒 U 形创新机制。
-
----
-
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 贡献 |
+> | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Coauthorship Network]] | 概念 | 集聚系数度量所依托的科研合著者无向图载体。 |
 > | [[Giant Component]] | 概念 | 与集聚系数共同构成小世界网络全局拓扑骨架。 |
@@ -135,3 +130,8 @@ updated: 2026-11-03
 > | [[Six Degrees of Separation]] | 概念 | 与高集聚系数并列作为小世界网络判定的两大核心准则。 |
 > | [[Small-World Collaboration Model]] | 理论 | 将高集聚与短距离整合为团队合作动力学模型的理论框架。 |
 > | [[Network Analysis]] | 方法 | 计算节点三元闭包与全网平均集聚系数的基础图论分析工具。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Wang_Barabasi_2021_Cambridge_Unit04|Wang & Barabási (2021)]] — 第 10 章第 10.2 节测算合著网络集聚系数，探讨小世界拓扑与百老汇音乐剧倒 U 形创新机制。

@@ -7,6 +7,11 @@ aliases:
 summary: "无监督概率主题建模方法，将每篇文档视作若干潜在主题的混合分布、每个主题视作词语的概率分布，广泛用于大样本政策文本的主题识别与注意力时空演进测度。"
 type: method
 method_type: quantitative
+method_family: "quantitative"
+method_related_count: 0
+method_related_level: 0
+method_related_stars: "☆"
+method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
 tags:

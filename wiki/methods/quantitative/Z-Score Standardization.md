@@ -8,6 +8,11 @@ aliases:
 summary: "通过减去均值并除以标准差将数据转化为无量纲标准分数的预处理方法，用于消除不同综合指数在主题数量或量纲上的差异以支持横向省域比较。"
 type: method
 method_type: quantitative
+method_family: "quantitative"
+method_related_count: 0
+method_related_level: 0
+method_related_stars: "☆"
+method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
 tags:

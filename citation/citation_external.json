@@ -34639,6 +34639,8 @@
     "昆士兰, 2013": "昆士兰, 2013",
     "是由 (2009)": "是由, 2009",
     "是由, 2009": "是由, 2009",
+    "是练宏 (2016)": "是练宏, 2016",
+    "是练宏, 2016": "是练宏, 2016",
     "普勒茨 (2022)": "普勒茨, 2022",
     "普勒茨, 2022": "普勒茨, 2022",
     "普渡大学 (2016)": "普渡大学, 2016",
@@ -179642,7 +179644,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
+        "wiki/methods/quantitative/Term Frequency-Inverse Document Frequency.md"
       ],
       "title": "Introduction to Information Retrieval"
     },
@@ -287681,7 +287684,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
+        "wiki/methods/quantitative/Latent Dirichlet Allocation.md"
       ],
       "title": "府际协同视域下我国“三大球”政策注意力配置：基于LDA和SNA模型的分析"
     },
@@ -291226,6 +291230,21 @@
       ],
       "title": ""
     },
+    "是练宏, 2016": {
+      "aliases": [
+        "是练宏, 2016",
+        "是练宏 (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "是练宏, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-policy-reform/Cap-Wearing Competition.md"
+      ],
+      "title": ""
+    },
     "普勒茨, 2022": {
       "aliases": [
         "普勒茨, 2022",
@@ -293735,7 +293754,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
+        "wiki/concepts/educational-policy-reform/Cap-Wearing Competition.md"
       ],
       "title": "注意力竞争——基于参与观察与多案例的组织学分析"
     },
@@ -295812,7 +295832,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
+        "wiki/methods/quantitative/Latent Dirichlet Allocation.md"
       ],
       "title": "我国体育人才政策的体系廓清、问题检视及优化策略——基于LDA模型的政策文本量化分析"
     },

@@ -177,9 +177,9 @@ updated: 2026-12-20
 
 > [!concept-proposition] 命题三｜国际大规模评估以社会拓扑、同步时空与超越人类基础设施重塑教育治理空间
 > **跨尺度[[Space Production|空间生产]]与[[Time-Space Compression|时空压缩]]效应** 围绕 ILSAs 如何绕过传统民族国家疆界、同步全球比较节律并作为非人类行动要素维系跨国网络展开。
->
-> > [!claim] [[Argument_Beech_2025_CE|Beech et al. (2025)]]
-> > **[[Topological Spatialisation|拓扑治理]]空间、同步比较时空与基础设施联结** 从空间理论三重视角剖析可见：第一，在[[Social Topology|社会拓扑学]]维度，[[PISA for Schools]] 等项目构建了超越文化与国界的测量比较拓扑空间，使学校和地方机构能够直接绕过民族国家政府接入全球参照序列，在绩效机制上与国家体系实现拓扑区分（Lewis, 2020; Lewis & Lingard, 2023; Lewis et al., 2016）；第二，在[[Spatial-Temporalities|空间-时间性]]维度，世界不同地区学生在相同日期参加测验、分数同步发布且分析逐步趋近实时运作，压缩出高度同步的跨国比较“时空”（timespace）（Lingard & Thompson, 2017, p. 10）；第三，在[[Beyond-Human Spatialities|超越人类的空间性]]维度，国际大规模评估与全球指标充当联结人类行动者与宽广时空的非人类要素，并与[[Data Infrastructure|数据基础设施]]及[[Epistemic Infrastructure|认知基础设施]]共同维系跨国[[Policy Network|政策网络]]（Piattoeva, 2018, p. 114）。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 187–188, 192)]]
+
+> [!claim] [[Argument_Beech_2025_CE|Beech et al. (2025)]]
+> **[[Topological Spatialisation|拓扑治理]]空间、同步比较时空与基础设施联结** 从空间理论三重视角剖析可见：第一，在[[Social Topology|社会拓扑学]]维度，[[PISA for Schools]] 等项目构建了超越文化与国界的测量比较拓扑空间，使学校和地方机构能够直接绕过民族国家政府接入全球参照序列，在绩效机制上与国家体系实现拓扑区分（Lewis, 2020; Lewis & Lingard, 2023; Lewis et al., 2016）；第二，在[[Spatial-Temporalities|空间-时间性]]维度，世界不同地区学生在相同日期参加测验、分数同步发布且分析逐步趋近实时运作，压缩出高度同步的跨国比较“时空”（timespace）（Lingard & Thompson, 2017, p. 10）；第三，在[[Beyond-Human Spatialities|超越人类的空间性]]维度，国际大规模评估与全球指标充当联结人类行动者与宽广时空的非人类要素，并与[[Data Infrastructure|数据基础设施]]及[[Epistemic Infrastructure|认知基础设施]]共同维系跨国[[Policy Network|政策网络]]（Piattoeva, 2018, p. 114）。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 187–188, 192)]]
 
 ---
 

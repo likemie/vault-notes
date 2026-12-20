@@ -5,6 +5,10 @@ aliases:
 summary: "组织社会学视角下中国政府职能部门在纵向注意力流动中的竞争策略，指部门倾向于借助党委与政府的权威地位推动本领域工作进入政策议程。"
 type: concept
 domain: "educational-policy-reform"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/attention-allocation
   - theme/governance

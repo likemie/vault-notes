@@ -49,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-07
+updated: 2026-12-20
 ---
 
 ---
@@ -107,17 +107,17 @@ updated: 2026-12-07
 
 > [!concept-proposition] 命题一｜中外合作办学作为本土高等教育跨越式现代化的制度加速器
 > **制度红利与质量溢出** 中外合作办学突破了单向派遣师生赴外求学的传统高成本流动模式，通过成建制吸纳世界高水平学科规范，直接为本土大学注入国际同行评审标准、全英文双语教学法与跨学科前沿课程，加速本土高校向高水平[[Research Universities|研究型大学]]演进。
->
-> > [!claim] Qu, L. & Dai, Y.
-> > **三螺旋视域下的创新能力驱动** 论证了中外合作办学不仅体现在校内双语课程引进，更在于其通过“1+N”联合学院体系或区域高教集群，将国际顶尖高校的生命健康与先进工程学科直接嫁接至地方主导产业链，促使本土高校快速形成世界前沿科研协作网络。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 3, 4, 8)]]
+
+> [!claim] Qu, L. & Dai, Y.
+> **三螺旋视域下的创新能力驱动** 中外合作办学既体现在校内双语课程引进，更通过“1+N”联合学院体系或区域高教集群，将国际顶尖高校的生命健康与先进工程学科直接嫁接至地方主导产业链，促使本土高校快速形成世界前沿科研协作网络。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 3, 4, 8)]]
 
 ---
 
 > [!concept-proposition] 命题二｜中外合作办学从单体点状扩张向区域[[International Education Hubs|国际教育枢纽]]集群转型
 > **空间组织与治理升级** 中外合作办学从早期的单校点对点项目合作，逐步演进为在国家重大战略区域（如长三角样板区、[[Guangdong-Hong Kong-Macau Greater Bay Area|大湾区]]示范区、海南创新试验区）通过集约化物理空间共享与集群式办学，构筑兼具学生集聚、拔尖人才引育与协同研发功能的现代化[[International Education Hubs|国际教育枢纽]]。
->
-> > [!claim] Qu, L. & Dai, Y.
-> > **区域枢纽形态的三种制度实践** 实证揭示了中外合作办学在中国的三大新型组织形态：长三角依托本土高水平大学链接多家世界名校的单核“1+N”联合学院模式；粤港澳大湾区在[[One Country, Two Systems|一国两制]]下依托港澳高水平大学设立的多核合作办学集群；以及海南陵水试验区推行“大共享加小学院”多校物理集约共享模式。中外合作办学已成为中国塑造全球高教枢纽版图的支柱机制。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 4, 6, 8)]]
+
+> [!claim] Qu, L. & Dai, Y.
+> **区域枢纽形态的三种制度实践** 实证揭示了中外合作办学在中国的三大新型组织形态：长三角依托本土高水平大学链接多家世界名校的单核“1+N”联合学院模式；粤港澳大湾区在[[One Country, Two Systems|一国两制]]下依托港澳高水平大学设立的多核合作办学集群；以及海南陵水试验区推行“大共享加小学院”多校物理集约共享模式。中外合作办学已成为中国塑造全球高教枢纽版图的支柱机制。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 4, 6, 8)]]
 
 ---
 
@@ -153,9 +153,19 @@ updated: 2026-12-07
 
 ---
 
-> [!entry-map] 相关概念／理论
-> - 上位概念：[[Transnational Education]]（跨境高等教育）
-> - 制度法规：[[Regulations on Chinese-Foreign Cooperation in Running Schools]]（中外合作办学条例）
-> - 协同概念：[[Internationalization at Home]]（在地国际化）、[[International Education Hubs]]（国际教育枢纽）
-> - 容易混淆概念：[[Cooperative Education]]（工学交替合作教育）
-> - 典型实践载体：[[International Collaborative Education Exemplary Zone]]（浙江大学海宁样板区）、[[Hainan International Education Innovation Pilot Zone]]（海南黎安创新试验区）
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Transnational Education]] | 概念 | 跨境高等教育作为上位概念，中外合作办学是其在中国法域下的主要制度实践形态。 |
+> | [[Internationalization at Home]] | 概念 | 中外合作办学通过在地引入国际课程与双学位体系支撑本土学生的在地国际化。[[Argument_Qu_2024_IJED\|(Qu & Dai, 2024, p. 3)]] |
+> | [[International Education Hubs]] | 概念 | 中外合作办学由单体项目向区域集群演进形成的高阶空间治理载体。[[Argument_Qu_2024_IJED\|(Qu & Dai, 2024, pp. 4–8)]] |
+> | [[Cooperative Education]] | 概念 | 国际高教中特指工学交替的产教融合模式，与跨国校际联合办学容易发生中文译名混淆。 |
+> | [[Regulations on Chinese-Foreign Cooperation in Running Schools]] | 政策 | 2003 年颁布的专门行政法规，确立中外合作办学的法人层级、审批与主权监管框架。 |
+> | [[International Collaborative Education Exemplary Zone]] | 事实 | 浙江大学海宁国际校区依托单核“1+N”联合学院集群推进中外合作办学的典型试验区。[[Argument_Qu_2024_IJED\|(Qu & Dai, 2024, p. 4)]] |
+> | [[Hainan International Education Innovation Pilot Zone]] | 事实 | 海南陵水黎安推行多校共享物理空间与境外独资破冰的中外合作办学创新试验区。[[Argument_Qu_2024_IJED\|(Qu & Dai, 2024, p. 8)]] |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 系统考察中国中外合作办学的机构与项目层级及法人双轨架构，阐明其如何作为第二代跨境教育向长三角、大湾区与海南第三代教育枢纽集群演进（pp. 3–8）。
