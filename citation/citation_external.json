@@ -34038,8 +34038,10 @@
     "九州, 1911": "九州, 1911",
     "也未体现 (2020)": "也未体现, 2020",
     "也未体现, 2020": "也未体现, 2020",
+    "习近平 (2021)": "习近平, 2021",
     "习近平 (2022)": "习近平, 2022",
     "习近平 (2024)": "习近平, 2024",
+    "习近平, 2021": "习近平, 2021",
     "习近平, 2022": "习近平, 2022",
     "习近平, 2024": "习近平, 2024",
     "二维空间与过程导向治理范式 (2020)": "二维空间与过程导向治理范式, 2020",
@@ -34667,6 +34669,10 @@
     "李成刚, 2023": "李成刚, 2023",
     "李文烨和吕林海 (2025)": "李文烨和吕林海, 2025",
     "李文烨和吕林海, 2025": "李文烨和吕林海, 2025",
+    "李月军 (2007)": "李月军, 2007",
+    "李月军, 2007": "李月军, 2007",
+    "李汉林等 (2005)": "李汉林等, 2005",
+    "李汉林等, 2005": "李汉林等, 2005",
     "李涛和邬志辉 (2015)": "李涛和邬志辉, 2015",
     "李涛和邬志辉, 2015": "李涛和邬志辉, 2015",
     "李瑾 (2012)": "李瑾, 2012",
@@ -55694,7 +55700,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Centers of Learning: Britain, France, Germany, United States"
     },
     "Benavides-Varela, 2020": {
       "aliases": [
@@ -57136,7 +57142,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "A Legacy of Excellence"
     },
     "Berkeley et al., 2009": {
       "aliases": [
@@ -75629,7 +75635,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Nobel Prizes and Cavendish Professors"
     },
     "Caviola et al., 2021": {
       "aliases": [
@@ -76985,7 +76991,7 @@
         "wiki/methods/qualitative/Grounded Theory.md",
         "wiki/persons/us/John W. Creswell.md"
       ],
-      "title": ""
+      "title": "Constructing Grounded Theory: A Practical Guide Through Qualitative Analysis"
     },
     "Charon, 2009": {
       "aliases": [
@@ -82164,7 +82170,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Social Stratification in Science"
     },
     "Cole & Engeström, 1993": {
       "aliases": [
@@ -122996,9 +123002,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
         "wiki/concepts/higher-education/Organized Scientific Research.md"
       ],
-      "title": ""
+      "title": "The Soviet Academy of Sciences and the Communist Party, 1927-1932"
     },
     "Graham, 1990": {
       "aliases": [
@@ -129230,7 +129237,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Structural Inertia and Organizational Change"
     },
     "Hannan, 1985": {
       "aliases": [
@@ -146344,7 +146351,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "SURA Releases Jefferson Lab Economic Impact Study"
     },
     "Jeffes, 2013": {
       "aliases": [
@@ -167036,7 +167043,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Institutional Work: Refocusing Institutional Studies of Organization"
     },
     "Lawrence et al., 2013": {
       "aliases": [
@@ -264120,7 +264127,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "75 Breakthroughs by America's National Laboratories"
     },
     "U.S. Government Accountability Office, 2013": {
       "aliases": [
@@ -286646,6 +286653,21 @@
       ],
       "title": ""
     },
+    "习近平, 2021": {
+      "aliases": [
+        "习近平, 2021",
+        "习近平 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "习近平, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": "在中国科学院第二十次院士大会、中国工程院第十五次院士大会、中国科协第十次全国代表大会上的讲话"
+    },
     "习近平, 2022": {
       "aliases": [
         "习近平, 2022",
@@ -286795,7 +286817,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "发挥高等教育龙头作用 促进教育强国建设"
     },
     "伍兹, 1979": {
       "aliases": [
@@ -286977,7 +286999,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "学科交叉型组织：法国高校有组织科研的一种微观模式"
     },
     "余秀兰, 2010": {
       "aliases": [
@@ -287429,7 +287451,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "共生理论视角下高校有组织科研的理论逻辑、风险题域与推进策略"
     },
     "刘海燕等, 2021": {
       "aliases": [
@@ -288101,7 +288123,7 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
       ],
-      "title": "社会的构成"
+      "title": "社会的构成：结构化理论纲要"
     },
     "名古屋, 1939": {
       "aliases": [
@@ -288254,7 +288276,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "高校的有组织科研与多学科研究：以国家重点实验室为例"
     },
     "周洪宇和李宇阳, 2024": {
       "aliases": [
@@ -288315,7 +288337,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "组织社会学十讲"
     },
     "哈蒂, 1987": {
       "aliases": [
@@ -291393,6 +291415,36 @@
       ],
       "title": "情绪驱动下的拔尖潜能：深度学习与批判性思维的成长机制"
     },
+    "李月军, 2007": {
+      "aliases": [
+        "李月军, 2007",
+        "李月军 (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "李月军, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": "以行动者为中心的制度主义——基于转型政治体系的思考"
+    },
+    "李汉林等, 2005": {
+      "aliases": [
+        "李汉林等, 2005",
+        "李汉林等 (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "李汉林等, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": "组织和制度变迁的社会过程——一种拟议的综合分析"
+    },
     "李涛和邬志辉, 2015": {
       "aliases": [
         "李涛和邬志辉, 2015",
@@ -291544,7 +291596,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "制度工作：研究回顾与展望"
     },
     "李靖华等, 2025": {
       "aliases": [
@@ -292043,7 +292095,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "有组织科研——历史演进与理论逻辑"
     },
     "段易含和刘桂芝, 2024": {
       "aliases": [
@@ -292497,7 +292549,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "高校有组织科研的集体行动困境及化解策略"
     },
     "熊静和余秀兰, 2015": {
       "aliases": [
@@ -292711,7 +292763,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "不确定的科学与有组织的科研"
     },
     "王志强, 2010": {
       "aliases": [
@@ -292819,7 +292871,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "高校教师有组织科研参与意愿的影响因素研究——计划行为理论和规范激活理论的视角"
     },
     "王鉴, 2024": {
       "aliases": [
@@ -294377,9 +294429,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
         "wiki/concepts/higher-education/Organized Scientific Research.md"
       ],
-      "title": ""
+      "title": "科学的社会功能"
     },
     "贝雷迪, 1964": {
       "aliases": [
@@ -294500,7 +294553,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "建制化科研：概念提出与发展逻辑"
     },
     "赵冉和杜育红, 2020": {
       "aliases": [
@@ -294563,7 +294616,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "有组织科研中集体行动的逻辑、困境与策略选择"
     },
     "赵春艳和刘志彪, 2025": {
       "aliases": [
@@ -295060,7 +295113,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "高校有组织科研与科学英才的独特作用——兼及拔尖创新人才的培育议题"
     },
     "阎光才, 2024a": {
       "aliases": [
@@ -295785,7 +295838,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "何以跨界融合：美国研究型大学有组织科研的创新机制"
     },
     "黄宝印和陈建伟, 2025": {
       "aliases": [
@@ -295892,7 +295945,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
-      "title": ""
+      "title": "十七世纪英格兰的科学、技术与社会"
     },
     "齐善鸿等, 2006": {
       "aliases": [
