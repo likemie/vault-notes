@@ -9,7 +9,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 2
+fact_related_count: 3
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -24,17 +24,18 @@ related_concepts:
 related_theories: []
 related_methods: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[Land-Grant Colleges]]"
 related_arguments:
   - "[[Argument_Boyadjieva_2022_Springer]]"
 confidence: medium
 status: draft
 created: '2026-05-11'
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 > [!info] 背景
-> 肯塔基大学（University of Kentucky）是一所公立赠地大学（land-grant institution），成立于 1865 年，传统上提供农业、工程、采矿和通识文科教育。本世纪初，肯塔基州立法机构指令该大学在 2020 年前达到美国公立大学 Top-20 的排名目标([[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, pp.125–126]])。
+> 肯塔基大学（University of Kentucky）是一所公立[[Land-Grant Colleges|赠地大学]]（land-grant institution），成立于 1865 年，传统上提供农业、工程、采矿和通识文科教育。本世纪初，肯塔基州立法机构指令该大学在 2020 年前达到美国公立大学 Top-20 的排名目标([[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, pp.125–126]])。
 
 ---
 

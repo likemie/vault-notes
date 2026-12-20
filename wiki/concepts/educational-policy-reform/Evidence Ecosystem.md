@@ -9,7 +9,7 @@ aliases:
 summary: "指由研究生产者、政策制定者、教育实践者、中介机构与资助方等多方行动者共同构成，通过评价、综合、翻译、中介动员与实践应用等多向交互与动态反馈回路，驱动研究证据协同演化的复杂自适应系统。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 104
+related_count: 105
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -61,6 +61,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Scientism]]"
+  - "[[Communicative Rationality]]"
   - "[[Technical Rationality]]"
   - "[[Embedded Researcher]]"
   - "[[Habitus]]"
@@ -134,7 +135,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -323,7 +324,7 @@ updated: 2026-12-12
 > **证据应用场景技术化与政学信任赤字** 围绕公职人员心智模式与证据应用功能的分化展开。实证表明，高调的[[Scientism\|科学主义]]理念掩盖了深层的政学信任赤字。
 
 > [!claim] Hill, D.
-> **交易型信息采购阻断交往理性** 决策官员普遍缺乏自主评估实证数据的专业培训，高度依附熟人网络口头转译与定向委托课题，将研究证据狭隘局限于闭门调试方案与诊断问题等[[Technical Rationality\|技术理性]]环节。证据极少被用于利益相关方的深度审议辩论、化解政治分歧或赢得长效社会信任，导致政学互动退化为短视的信息采买关系，剥离了证据生态促进民主协商的催化功能。[[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022, pp. 92–96)]]
+> **交易型信息采购阻断[[Communicative Rationality|交往理性]]** 决策官员普遍缺乏自主评估实证数据的专业培训，高度依附熟人网络口头转译与定向委托课题，将研究证据狭隘局限于闭门调试方案与诊断问题等[[Technical Rationality\|技术理性]]环节。证据极少被用于利益相关方的深度审议辩论、化解政治分歧或赢得长效社会信任，导致政学互动退化为短视的信息采买关系，剥离了证据生态促进民主协商的催化功能。[[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022, pp. 92–96)]]
 
 ---
 

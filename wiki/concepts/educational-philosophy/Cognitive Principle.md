@@ -7,22 +7,42 @@ aliases:
 summary: "为特定科学范式的产生与接受提供可能性条件与合法性根基的构成性哲学预设，通过本体论、方法论与价值论三重维度在逻辑上先行划定科学探索的疆域、有效推理标准与求知意义方向，并借助教育体系完成社会化与代际传承。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/philosophy-of-science
   - theme/epistemology
   - theme/higher-education
   - theme/science-policy
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Scientific Paradigm]]"
+  - "[[Ontology]]"
+  - "[[Axiology]]"
+  - "[[Paradigm]]"
+  - "[[Discourse]]"
+  - "[[Yuasa Phenomenon]]"
+  - "[[Determinism]]"
+  - "[[Emergence]]"
+  - "[[Causality]]"
+  - "[[Research Universities]]"
+  - "[[Scientism]]"
+  - "[[Value Neutrality]]"
+related_theories:
+  - "[[Philosophical Drive Model]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[René Descartes]]"
+  - "[[Aristotle]]"
+  - "[[Francis Bacon]]"
+  - "[[Thomas Kuhn]]"
+related_facts:
+  - "[[Civil Service Examination]]"
+  - "[[Land-Grant Colleges]]"
+related_arguments:
+  - "[[Argument_Peng_Zhang_2026_EDR]]"
 confidence: medium
 status: active
 created: 2026-12-21
@@ -32,20 +52,20 @@ updated: 2026-12-21
 ---
 
 > [!def] Cognitive Principle
-> 认知法则（Cognitive Principle）指为特定[[Scientific Paradigm|科学范式]]的产生与接受提供可能性条件与合法性根基的构成性哲学预设。它通过本体论预设、方法论信条与价值论导向，在逻辑上先于具体科学实践而运作，筛选可被探索的现象、界定有效推理的方式并确立求知的根本方向，构成孕育并约束科学范式的哲学母体。[[Argument_Peng_Zhang_2026_EDR|(彭道林和张雨瑶, 2026)]]
+> 认知法则（Cognitive Principle）指为特定[[Scientific Paradigm|科学范式]]的产生与接受提供可能性条件与合法性根基的构成性哲学预设。它通过[[Ontology|本体论]]预设、方法论信条与[[Axiology|价值论]]导向，在逻辑上先于具体科学实践而运作，筛选可被探索的现象、界定有效推理的方式并确立求知的根本方向，构成孕育并约束科学[[Paradigm|范式]]的哲学母体。[[Argument_Peng_Zhang_2026_EDR|(彭道林和张雨瑶, 2026)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 内在于科学活动之中的根本性哲学预设架构，类似语法规则对话语合法性的构成作用，以及宪法对一般法律的正当性授权作用。
+> - **含义** 内在于科学活动之中的根本性哲学预设架构，类似语法规则对[[Discourse|话语]]合法性的构成作用，以及宪法对一般法律的正当性授权作用。
 > - **用途** 用于超越经济、制度与文化等外围协同因素的局部归因，从文明深层观念结构解释科学革命与[[Yuasa Phenomenon|全球科技中心周期性迁移]]的根本动力，并定位教育体系在观念传承中的枢纽作用。
-> - **边界** 认知法则与科学实践的关系属于逻辑先在的构成性支配，有别于简单的时间先后因果或机械决定论，也不同于外在于科学活动的抽象思辨。
+> - **边界** 认知法则与科学实践的关系属于逻辑先在的构成性支配，有别于简单的时间先后因果或机械[[Determinism|决定论]]，也不同于外在于科学活动的抽象思辨。
 
 > [!citation-card|notitle] 关键表述
 > 所谓“认知法则”，乃是为特定科学范式的产生与接受提供可能性条件与合法性根基的构成性哲学预设。它通过本体论预设、方法论信条与价值论导向，根本性地规范并约束着一个时代科学活动的深层结构，筛选着可被探索的现象、界定着有效推理的方式、驱动着求知的根本方向。[[Argument_Peng_Zhang_2026_EDR|(彭道林和张雨瑶, 2026)]]
 >
-> *The "cognitive principle" refers to the constitutive philosophical presuppositions that provide the conditions of possibility and the foundation of legitimacy for the emergence and acceptance of a specific scientific paradigm.*
+> *The "cognitive principle" refers to the constitutive philosophical presuppositions that provide the conditions of possibility and the foundation of legitimacy for the [[Emergence|emergence]] and acceptance of a specific scientific paradigm.*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Paradigm|科学范式]] — 科学范式规定科学共同体在特定领域如何正确开展日常研究，属于实践纲领；认知法则先行回答何种研究属于科学、何种知识属于真理，属于更具逻辑优先性的前提架构。
+> - 不等于 科学范式 — 科学范式规定科学共同体在特定领域如何正确开展日常研究，属于实践纲领；认知法则先行回答何种研究属于科学、何种知识属于真理，属于更具逻辑优先性的前提架构。
 > - 不等于外围社会条件 — 资本积累、市场需求、专利制度与工匠精神等经济社会与制度因素属于在既定认知框架内发挥作用的协同性力量，唯有在世界可知与理性有效的哲学预设下才能被激活为科学动因。
 
 ---
@@ -88,7 +108,7 @@ updated: 2026-12-21
 > **哲学母体与构成性支配** 阐明认知法则在科学活动中的先验条件地位，以及它如何从内部构成科学实践的基本形态。
 
 > [!claim] [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]]
-> **宪法式前提授权与深层语法支配** 认知法则如同文法规则构成话语可理解的条件，在逻辑上先于具体科学活动而确立前提、划定边界并赋予意义。对比[[Thomas Kuhn|托马斯·库恩（Thomas Samuel Kuhn）]]提出的科学范式，范式规范常规科学的操作程式，而认知法则决定范式本身得以成立的合法性基础；历史上的科学革命本质上都以哲学前提架构的先行重构为源头，通过重新定义自然、运动与因果性为新范式开辟概念空间。[[Argument_Peng_Zhang_2026_EDR|(彭道林和张雨瑶, 2026)]]
+> **宪法式前提授权与深层语法支配** 认知法则如同文法规则构成话语可理解的条件，在逻辑上先于具体科学活动而确立前提、划定边界并赋予意义。对比[[Thomas Kuhn|托马斯·库恩]]（Thomas Samuel Kuhn）提出的科学范式，范式规范常规科学的操作程式，而认知法则决定范式本身得以成立的合法性基础；历史上的科学革命本质上都以哲学前提架构的先行重构为源头，通过重新定义自然、运动与[[Causality|因果性]]为新范式开辟概念空间。[[Argument_Peng_Zhang_2026_EDR|(彭道林和张雨瑶, 2026)]]
 
 ---
 
@@ -96,7 +116,7 @@ updated: 2026-12-21
 > **观念社会化与代际传承** 揭示哲学预设从精英思辨走向科学共同体持续实践的制度转化通道。
 
 > [!claim] [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]]
-> **从思想源头到共同体心智的制度转化** 哲学界定的值得追求的知识与理想求知者人格，必须借助教育体系的根本理念、知识架构与评价体制才能实现社会化与代际传递。无论是古希腊学园的辩证训练、中国古代官学与[[Civil Service Examination|科举制度]]对经世致用的强化，还是意大利人文主义学园、苏格兰启蒙大学、法国工程师学院、德国[[Humboldtian Model of Higher Education|洪堡研究型大学]]与美国赠地学院，教育机构始终承担着将主导哲学转化为集体探索能力的枢纽功能。[[Argument_Peng_Zhang_2026_EDR|(彭道林和张雨瑶, 2026)]]
+> **从思想源头到共同体心智的制度转化** 哲学界定的值得追求的知识与理想求知者人格，必须借助教育体系的根本理念、知识架构与评价体制才能实现社会化与代际传递。无论是古希腊学园的辩证训练、中国古代官学与[[Civil Service Examination|科举制度]]对经世致用的强化，还是意大利人文主义学园、苏格兰启蒙大学、法国工程师学院、德国洪堡[[Research Universities|研究型大学]]与美国[[Land-Grant Colleges|赠地学院]]，教育机构始终承担着将主导哲学转化为集体探索能力的枢纽功能。[[Argument_Peng_Zhang_2026_EDR|(彭道林和张雨瑶, 2026)]]
 
 ---
 

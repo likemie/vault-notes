@@ -6,7 +6,7 @@ aliases:
 summary: "劳动力市场中获取与维持就业的可雇用性构念；涵盖求职者的绝对专业能力与大众化文凭通胀下的相对排序竞争，并在超国家空间治理与技能话语中被重构为融合跨国流动弹性与自我企业家精神的个体化规训机制。"
 type: concept
 domain: "higher-education"
-related_count: 57
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Soft Power]]"
   - "[[Alienation]]"
+  - "[[Higher Education Massification]]"
   - "[[Cultural Capital]]"
   - "[[Academicity]]"
   - "[[Goal-Controlled Mode]]"
@@ -83,7 +84,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-08'
-updated: 2026-11-25
+updated: 2026-12-21
 ---
 
 > [!def] Employability
@@ -120,7 +121,7 @@ updated: 2026-11-25
 
 ---
 
-> [!concept-proposition] 命题一｜高等教育大众化驱动就业能力由绝对专业积累向相对排位竞争与履历包装异化
+> [!concept-proposition] 命题一｜[[Higher Education Massification|高等教育大众化]]驱动就业能力由绝对专业积累向相对排位竞争与履历包装异化
 > **文凭贬值与排位博弈** 当高等教育普及化打破了稀缺学位的天然阶层区隔，大学文凭的交换价值随之缩水；求职竞争的重心不可逆转地向简历呈现、社会性实习与微观[[Cultural Capital|文化资本]]转移。
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] & Brown and Hesketh (2004)

@@ -9,7 +9,7 @@ title: "Argument_Boyadjieva_2022_Springer"
 argument_key: "Argument_Boyadjieva_2022_Springer"
 argument_display_title: "(Un)avoidable clash: Higher education at the altar of its missions and rankings"
 argument_kind: "book"
-argument_related_count: 32
+argument_related_count: 34
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Methexis]]"
   - "[[Employability]]"
   - "[[Critical Thinking]]"
+  - "[[Higher Education Massification]]"
   - "[[Corporate University]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Competitiveness]]"
@@ -59,6 +60,7 @@ related_persons:
 related_facts:
   - "[[Academic Ranking of World Universities]]"
   - "[[Quacquarelli Symonds]]"
+  - "[[Land-Grant Colleges]]"
   - "[[UN Sustainable Development Goals]]"
   - "[[Web of Science]]"
   - "[[Scopus]]"
@@ -68,7 +70,7 @@ sources:
 part_of: "[[Argument_Parreira do Amaral_2022_Springer]]"
 status: draft
 created: 2026-05-11
-updated: 2026-12-17
+updated: 2026-12-21
 year: 2022
 doi: ""
 citation_aliases:
@@ -171,7 +173,7 @@ citation_aliases:
 
 Boyadjieva 梳理了催生排名的八股社会趋势，这些趋势互相关联、互相加强(pp.130–131)：
 
-> 1. **高等教育大众化** 全球大学生数量在过去二十年翻了一倍多。当只有 5% 的人上大学时，大家大致知道"好大学"是哪些；当 50% 的人都要上大学时，就需要一个"说明书"来比较几百所院校了。
+> 1. **[[Higher Education Massification|高等教育大众化]]** 全球大学生数量在过去二十年翻了一倍多。当只有 5% 的人上大学时，大家大致知道"好大学"是哪些；当 50% 的人都要上大学时，就需要一个"说明书"来比较几百所院校了。
 > 2. **国内国际竞争加剧** 大学之间争夺生源、师资、经费的竞争越来越激烈——而且现在不仅要和隔壁城市的大学比，还要和地球另一端的大学比。
 > 3. **国际化与学术劳动力市场的全球化** 一个在印度拿博士学位的学者可能去英国找工作——英国大学怎么判断这个博士学位的"含金量"？排名提供了一个粗糙但方便的参考。
 > 4. **商业化与市场机制的引入** 当教育被视为一种可以买卖的服务时，"消费者"（学生和家长）自然想要一个"性价比排行榜"。
@@ -226,7 +228,7 @@ Boyadjieva 梳理了催生排名的八股社会趋势，这些趋势互相关联
 > [!example|notitle]
 > 这是 Boyadjieva (2022) 从头到尾贯穿的核心案例，也是最有力的证据(pp.125–126)：
 >
-> 肯塔基大学是一所公立赠地大学，成立于 1865 年。作为"赠地大学"，它的法定使命是"为弱势群体增加教育机会，并坚定致力于区域和州经济发展"(DeYoung & Baas, 2012, p.82)。这意味着它必须招收大量低收入家庭学生、少数族裔学生和非传统学生——这些学生统计学上的毕业概率较低，需要更多的学术支持和经济资助。
+> 肯塔基大学是一所公立[[Land-Grant Colleges|赠地大学]]，成立于 1865 年。作为"赠地大学"，它的法定使命是"为弱势群体增加教育机会，并坚定致力于区域和州经济发展"(DeYoung & Baas, 2012, p.82)。这意味着它必须招收大量低收入家庭学生、少数族裔学生和非传统学生——这些学生统计学上的毕业概率较低，需要更多的学术支持和经济资助。
 >
 > 本世纪初，肯塔基州立法机构给这所大学下了一个指令：在 2020 年前达到美国公立大学 Top-20。大学照做了——制定战略计划，修订使命声明，投入资源。结果呢？2010 年 USNWR 排名揭晓：肯塔基大学排在第 **129** 名。
 >

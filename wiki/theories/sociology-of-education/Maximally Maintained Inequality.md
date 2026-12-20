@@ -9,7 +9,7 @@ aliases:
 summary: "拉夫特里与豪特提出的教育分层经典理论，主张在某一层级的教育供给达到优势阶层完全饱和之前，教育扩张带来的入学机会优先被优势阶层吸纳，阶层间的相对教育差距保持稳定；唯有在优势阶层达到饱和之后，进一步扩张方能带来阶层不平等的实质收缩。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 12
+theory_related_count: 13
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -21,6 +21,7 @@ tags:
   - quantitative-sociology
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Higher Education Massification]]"
   - "[[Credential Inflation]]"
   - "[[Saturation]]"
   - "[[Cultural Capital]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-11-19
 > - **1993 年 — 奠基性假说确立** Raftery & Hout 基于爱尔兰实证数据正式确立 MMI 假说与对数比值比检验[[Paradigm|范式]]。
 > - **2001 年 — 质性区隔视角拓展（EMI）** Samuel R. Lucas 提出有效维持的不平等假说，指出 MMI 仅刻画了数量获得的饱和逻辑，而一旦数量饱和达成，优势阶层将转向教育内部的质量区隔（学校层级、学科专业与分轨）。
 > - **2006 年 — 理论边界深化与比较** Michael Hout 发表专题研究，系统辨析 MMI 与 EMI 的解释分工，强调 MMI 适用于解释大众化初期的门槛跨越与数量垄断机制。
-> - **2023 年 — 中国高校扩招背景下的本土应用** [[Yajun Zheng|郑雅君]]在《金榜题名之后》中将 MMI 与 EMI 引入当代中国高等教育大众化语境，分析大学扩招导致[[Credential Inflation|文凭通胀]]后，重点高校与优势出路竞争机制的演变历程。[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|(郑雅君, 2023, p. 75)]]
+> - **2023 年 — 中国高校扩招背景下的本土应用** [[Yajun Zheng|郑雅君]]在《金榜题名之后》中将 MMI 与 EMI 引入当代中国[[Higher Education Massification|高等教育大众化]]语境，分析大学扩招导致[[Credential Inflation|文凭通胀]]后，重点高校与优势出路竞争机制的演变历程。[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|(郑雅君, 2023, p. 75)]]
 > - **2025 年 — 东南亚跨国实证检验与交叉性拓展** Lin Wai Phyo 与 Sonia Ilie 基于东南亚八国微观调查数据，证实半个世纪的高等教育扩张伴随着贫富入学鸿沟的显著扩大，MMI 假说在发展中国家高教大众化进程中得到系统验证。[[Argument_Phyo_2025_SocSci|(Phyo & Ilie, 2025, pp. 10–13)]]
 
 ---

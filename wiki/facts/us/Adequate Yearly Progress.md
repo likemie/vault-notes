@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 44
+fact_related_count: 45
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -55,6 +55,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Yong Zhao]]"
+  - "[[Andrew Feenberg]]"
 related_facts:
   - "[[No Child Left Behind Act 2001]]"
   - "[[United States Department of Education]]"
@@ -78,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-26
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-12-20
 >   4. **安全港条款（Safe Harbor）** 若某亚群未达绝对标准，但该亚群未达标学生比例比前一年减少 10% 以上，且在其他学术指标上取得进步，可视为达标。
 > - **阶梯式制裁梯级**
 >   - **连续 2 年未达标** 判定为“需改进学校”（School Improvement），必须允许本校学生转入同区达标公立学校，并动员联邦资金提供交通补贴。
->   - **连续 3 年未达标** 必须动员 [[Title I of the Elementary and Secondary Education Act|Title I]] 经费向低收入学生免费提供课外“补充教育服务”（Supplemental Educational Services, SES，如私立辅导机构）。
+>   - **连续 3 年未达标** 必须动员 [[Title I of the Elementary and Secondary Education Act|Title I]] 经费向低收入学生免费提供课外“补充教育服务”（Supplemental Educational Services, [[Socioeconomic Status|SES]]，如私立辅导机构）。
 >   - **连续 4 年未达标** 实施“纠正措施”（Corrective Action），包括更换核心课程、削减管理层权限或延长学日。
 >   - **连续 5 年未达标** 制定“学校重组计划”（Restructuring Plan）。
 >   - **连续 6 年未达标** 强制执行重组：转为[[Charter Schools|特许学校]]（Charter School）、更换全部校长教师、由州教育厅直接接管或彻底关闭。[[Argument_Zhao_2017_JEC|(Zhao, 2017, pp. 13–15)]]; [[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 254)]]
@@ -136,7 +137,7 @@ updated: 2026-12-20
 > - **各州及格线的自利性调降** 由于 [[No Child Left Behind Act 2001|NCLB]] 允许各州自行决定何为“熟练”，各州面临巨大的政治恐慌：标准定得越高，未达标被制裁的学校越多；州政府因此普遍采取下调难度与切分点的防御策略，造成全美 50 州标准严重割裂。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 8–9)]]
 > - **“临界生”（[[Educational Triage|Bubble Kids]]）应试战术** 学校管理层发现资源平均分配无法改善达标率，因而将最优质教学资源集中倾斜给成绩处于及格线边缘的学生（即努力一把即可过关的临界生），同时放弃离及格线过于遥远的深度后进生与高分拔尖生。
 > - **挤压弱势群体的排异策略** [[Yong Zhao|赵勇]]（[[Argument_Zhao_2017_JEC|Zhao, 2017]]）指出，部分学区为确保亚群达标率，系统性地将成绩低下的特殊需求学生推向免考通道、促使其退学转校或施加严苛惩戒，引发坎贝尔定律（Campbell's Law）视角下的严重道德危机。[[Argument_Zhao_2017_JEC|(Zhao, 2017, pp. 13–15)]]
-> - **[[Student Mobility|学生流动]]的病态化编码与未达标免责推诿** 在严苛的 AYP 达标考核高压下，学校管理者将学年中途转入或转出的流动学生（[[Student Mobility|学生流动性]]）在学校报告卡中标记为破坏教学秩序的“漂泊”（[[Transiency]]）。迈克尔·奥芬伯格（Michael Offenberg, 2004）针对费城公立学校的实证研究确证，学校管理层普遍将学生高流动率作为未能达成 AYP 的核心免责辩解借口（Mitigating Factor），进而诱发学校对频繁转校的贫困学生与流动学童产生制度性防御与冷漠排斥。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 361–362)]]
+> - **[[Student Mobility|学生流动]]的病态化编码与未达标免责推诿** 在严苛的 AYP 达标考核高压下，学校管理者将学年中途转入或转出的流动学生（[[Student Mobility|学生流动性]]）在学校报告卡中标记为破坏教学秩序的“漂泊”（[[Transiency]]）。迈克尔·奥[[Andrew Feenberg|芬伯格]]（Michael Offenberg, 2004）针对费城公立学校的实证研究确证，学校管理层普遍将学生高流动率作为未能达成 AYP 的核心免责辩解借口（Mitigating Factor），进而诱发学校对频繁转校的贫困学生与流动学童产生制度性防御与冷漠排斥。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 361–362)]]
 
 ---
 

@@ -7,7 +7,7 @@ aliases:
 summary: "以知识、创新、高等教育、研发与高阶思维技能作为价值创造与全球竞争核心要素的经济形态；在技术自动化与AI浪潮下，其战略重心从静态专业知识转向高阶认知能力，但面临宏观政策宣示与微观学业评价滞后的深层制度悖论。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 124
+related_count: 125
 related_level: 12
 related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Employability]]"
   - "[[Self-Entrepreneur]]"
   - "[[Alienation]]"
+  - "[[Higher Education Massification]]"
   - "[[Social Engagement]]"
   - "[[Learning Gain]]"
   - "[[Constructive Alignment]]"
@@ -234,7 +235,7 @@ updated: 2026-12-21
 > **[[21st Century Skills and Competencies Discourse|21世纪技能]]话语是KBE在个体层面的[[Operationalization|操作化]]机制** KBE 逻辑将知识界定为增长源泉，而 21 世纪技能话语（Skills and Competencies Discourse, [[Single-Case Design|SCD]]）则将宏观经济需求转化为个体必须终身获取的技能清单；知识生命周期的缩短驱动了[[Further Education|继续教育]]与企业培训的常态化，将劳动者规训为对自身[[Employability|就业力]]负全责的“[[Self-Entrepreneur|自我企业家]]”。[[Argument_Zelinka_2022_SCD_subjectivity|(Zelinka, 2022, pp. 259–260)]]; [[Argument_Hartmann_2022_CorporateEducation|(Hartmann, 2022, p. 179)]]
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|Zheng, Y.]] & Brown and Hesketh (2004)
-> **文凭贬值与相对就业力排位[[Alienation|异化]]** [[Yajun Zheng|郑雅君]]（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]，引 Brown & Hesketh, 2004）指出，在知识经济与高等教育大众化背景下，高校毕业证书在劳动力市场中退化为基准门槛；雇主筛选不可逆地转向对求职者软技能、经历包装与自我呈现的相对排序竞争，促使大学生将精力大规模从课程学习转向课外[[Social Engagement|社会性投入]]与履历积累。
+> **文凭贬值与相对就业力排位[[Alienation|异化]]** [[Yajun Zheng|郑雅君]]（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]，引 Brown & Hesketh, 2004）指出，在知识经济与[[Higher Education Massification|高等教育大众化]]背景下，高校毕业证书在劳动力市场中退化为基准门槛；雇主筛选不可逆地转向对求职者软技能、经历包装与自我呈现的相对排序竞争，促使大学生将精力大规模从课程学习转向课外[[Social Engagement|社会性投入]]与履历积累。
 
 ---
 

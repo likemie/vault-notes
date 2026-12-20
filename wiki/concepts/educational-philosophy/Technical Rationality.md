@@ -10,7 +10,7 @@ aliases:
 summary: "将专业实践与教育治理窄化为手段-目的因果计算与去情境化技术控制的实证主义模型；在微观教学中剥夺教师专业判断，在宏观政策与比较教育中将教育退化为劳动力技能规训并侵蚀全人教化"
 type: concept
 domain: "educational-philosophy"
-related_count: 163
+related_count: 168
 related_level: 16
 related_stars: "💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -100,9 +100,11 @@ related_concepts:
   - "[[Tacit Knowledge]]"
   - "[[Output-Oriented Governance]]"
   - "[[Effective Teaching]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Causality]]"
   - "[[Champ]]"
   - "[[Classroom Debate]]"
+  - "[[Communicative Rationality]]"
   - "[[School Inspection]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Global Evidence-Based Educational Governance]]"
@@ -116,6 +118,8 @@ related_theories:
   - "[[Quality Use of Research Evidence Framework]]"
   - "[[Critical Theory]]"
   - "[[Navigational Framework for Educational Researchers]]"
+  - "[[Path Dependence]]"
+  - "[[Critical Theory of Technology]]"
   - "[[Policy Instrumentation Theory]]"
   - "[[Governing at a Distance]]"
 related_methods:
@@ -184,6 +188,7 @@ related_arguments:
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Volmari_2025_CE]]"
+  - "[[Argument_Zhao_2026_EDR]]"
   - "[[Argument_Gough_2022_EvidenceOnEIPP]]"
   - "[[Argument_Hill_2022_FacilitatingActors]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
@@ -193,7 +198,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 ---
@@ -396,6 +401,7 @@ updated: 2026-12-19
 > - **去情境化有效性追求的合法化悖论** 越是以技术理性手段追求去情境化的“[[Effective Teaching|有效教学]]”，越容易削弱师生的内在认同，诱发职业倦怠与意义危机。
 > - **对比较教育人文科学属性的系统剥离** 卡扎米亚斯针砭指出技术官僚理性抹杀了历史深度与文化脉络，使比较研究退化为无[[Reflexivity|反思性]]的官僚测量工具。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 56–57)]]
 > - **[[Epistemological Break|认识论断裂]]与逆向合法化工具** 忽视科研转化中的情境衰减，使技术理性退化为服务于既定政治议程的合理化外壳。[[Argument_Helgetun_2022_JEdPolicy|(Helgetun & Menter, 2022, p. 96)]]
+- **智能人才选拔中的历史[[Path Dependence|路径依赖]]与同质化锁定** 在人工智能辅助[[Top-Notch Innovative Talent|拔尖创新人才]]选拔中，过度追求评价指标可控性与效率至上，使算法通过反馈循环自我复制既有精英范式并排斥非典型创新者。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, pp. 153–154)]]
 
 > [!warning] 适用局限
 > 技术理性仅适用于具有高度可预测性、[[Causality|因果关系]]清晰且价值目标完全预设的技术工程领域；在面对包含多元价值冲突、动态情境生成与师生生命成长的真实教育[[Champ|场域]]中，技术理性存在根本性的[[Epistemology|认识论]]盲区。
@@ -430,8 +436,10 @@ updated: 2026-12-19
 > | [[Governing by Numbers]] | 概念 | 技术理性在宏观政策与超国家治理中的数字测量与监控操作形态。 |
 > | [[New Public Management]] | 概念 | 以量化绩效、产出控制与[[External Auditor\|外部审计]]为核心的管理主义治理范式。 |
 > | [[Tacit Knowledge]] | 概念 | 教师与决策者在复杂情境中的默会知识，突破线性技术理性模型。 |
+| [[Communicative Rationality]] | 概念 | 倡导主体间对话与跨界评议以制衡技术理性对生活世界侵蚀的理性形态（[[Argument_Zhao_2026_EDR\|赵磊磊, 2026]]）。 |
 > | [[Legitimation Crisis]] | 理论 | 技术理性指标合成在遭遇政策失败与社会阻抗时充当合法化防御掩体。 |
 > | [[Human Capital Theory]] | 理论 | 将教育降格为经济技能要素的理论范式，为技术理性提供合法性支持。 |
+| [[Critical Theory of Technology]] | 理论 | 将技术理性纳入社会理性批判向度，剖析智能教育评价中的效率压制与人机协同重构（[[Argument_Zhao_2026_EDR\|赵磊磊, 2026]]）。 |
 > | [[Donald A. Schön]] | 人物 | 提出技术理性概念并系统倡导反思性实践作为替代认识论的哲学家。 |
 
 ---
@@ -461,6 +469,7 @@ updated: 2026-12-19
 > - Habermas (1976) — 阐明技术理性作为晚期资本主义治理媒介对生活世界的侵蚀与合法化危机生成机制。
 > - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 剖析系统综述背后的技术理性假设，指出其忽视研究受控抽象与实践杂乱情境的差异，导致综述结论难以落地。
 > - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 论证可见的学习在全球重构中依靠科学合法性与技术理性维持拓扑不变性，并揭示[[Global Evidence-Based Educational Governance|全球循证教育治理]]对[[Local Knowledge in Evidence-Based Policy|地方知识]]的边缘化效应。
+- [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] — 从技术批判视角剖析人工智能时代拔尖创新人才选拔中的工具理性僭越，揭示效率至上诱发历史路径依赖、评价指标窄化与反馈循环同质化陷阱的机制。
 
 
 

@@ -9,7 +9,7 @@ aliases:
 summary: "围绕教育数据的去情境化抽取、算法通约折算与选择性再呈现而动态装配的社会-技术网络；是充斥算法选择性与即兴调配的实验性系统，深陷简化、通约、时效、公开与博弈五维张力，通过次级代表表象生产分布式治理权力。"
 type: concept
 domain: "sociology-of-education"
-related_count: 76
+related_count: 77
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Assemblage]]"
   - "[[Recontextualization]]"
   - "[[Discourse]]"
+  - "[[Technical Code]]"
   - "[[Publication Bias]]"
   - "[[Ontology]]"
   - "[[Commensuration]]"
@@ -113,7 +114,7 @@ updated: 2026-12-21
 > 数据基础设施（Data Infrastructure），在批判性数据研究中常被界定为数据汇聚体（Data [[Assemblage]]），指围绕教育数据的去情境化与[[Recontextualization|再情境化]]过程所动态装配的技术、政治、社会与经济网络（Kitchin, 2014; Williamson, 2017）。它是由采集摄取、质检校验、算法建模、数据库存储、可视化呈现与政策报告等偶发性、关系性的物质[[Discourse|话语]]实践持续建构的社会-技术系统，不同于中立客观或静态不变的信息仓储，其核心功能在于将分散微观的学校活动转化为具备行动导向的治理知识。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, pp. 2–3)]]; [[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 32–35)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 指向支撑数据生成、流转与赋权的整个社会-技术生态，强调技术代码、算法逻辑与制度实践的深度互构。
+> - **含义** 指向支撑数据生成、流转与赋权的整个社会-技术生态，强调[[Technical Code|技术代码]]、算法逻辑与制度实践的深度互构。
 > - **用途** 破除将数字化系统视为纯粹客观中立黑箱的预设，揭示算法过滤、单一事实设定背后的权力运作；同时为科学循证提供独立于商业出版的全量实证数据基础。
 > - **三维面向** 包含三大功能范畴：其一为**行政监测型数据基础设施**，服务于学区监控、资源配置与[[Governing at a Distance|远程治理]][[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019)]]；其二为**科学证据型数据基础设施**，独立于商业学术出版，通过中央证据数据库（Zentrale Datenbank）强制归档原始统计矩阵，阻断[[Publication Bias|发表偏倚]]并支撑动态一级[[Meta-analysis|元分析]]（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）；其三为**超国家协调型数据基础设施**，在宪制立法权缺失下通过跨机构资金与数据共生，以跨国可比指标协调超国家政策空间（[[Argument_Grek_2009_JEdPolicy|Grek, 2009]]）。
 > - **边界** 区别于物理服务器与数据库等单一硬件设备；数据基础设施聚焦由多元行动者、制度规则、数据业务逻辑与社会实践共同构成的动态装配网络。

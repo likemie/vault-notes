@@ -34,7 +34,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Socioeconomic Status]]"
   - "[[Further Education]]"
-  - "[[Philosophical Aesthetics]]"
+  - "[[Higher Education Massification]]"
   - "[[Knowledge Production]]"
   - "[[Competitiveness]]"
   - "[[Research Universities]]"
@@ -44,6 +44,7 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Min-Max Normalization]]"
+  - "[[Composite Index Construction]]"
 related_instruments: []
 related_persons:
   - "[[Martin Trow]]"
@@ -54,7 +55,9 @@ related_facts:
   - "[[National Center for Education Statistics]]"
   - "[[Outline of Building a Leading Education Nation 2024-2035]]"
   - "[[15th Five-Year Plan]]"
+  - "[[China Family Panel Studies]]"
   - "[[No Child Left Behind Act 2001]]"
+  - "[[Land-Grant Colleges]]"
 related_arguments: []
 sources:
   - "[[sources/Zhang_Wei_2026_EDR/Zhang_Wei_2026_EDR|Zhang_Wei_2026_EDR]]"
@@ -68,9 +71,9 @@ title: "Argument_Zhang_Wei_2026_EDR"
 argument_key: "Argument_Zhang_Wei_2026_EDR"
 argument_display_title: "高等教育与国家发展的适配性——基于高等教育“度”的分析"
 argument_kind: "journal-article"
-argument_related_count: 29
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 32
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: "Educational Research (China)"
 book_title: ""
@@ -134,7 +137,7 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **跨国与历时统计比较** | 对比 OECD 成员国、美国（[[National Center for Education Statistics\|美国国家教育统计中心（National Center for Education Statistics, NCES）]]《教育统计摘要》及高校综合教育数据系统（Integrated Postsecondary Education Data System, IPEDS）数据）与中国人口普查、教育部统计公报中的劳动人口学历构成、过度教育比例、教师学历结构、年收入分布及本硕博学位授予比例。 |
-> | **多指标综合指数构建** | 依据四维 14 项指标体系，分别采用[[Min-Max Normalization\|极差标准化]]（正向）、反向处理（负向）、理想结构偏离度（偏差型）及区间最优法（动态适度型）消除量纲，结合目标参照值与样本极值标准化后等权加权合成。 |
+> | **[[Composite Index Construction\|多指标综合指数构建]]** | 依据四维 14 项指标体系，分别采用[[Min-Max Normalization\|极差标准化]]（正向）、反向处理（负向）、理想结构偏离度（偏差型）及区间最优法（动态适度型）消除量纲，结合目标参照值与样本极值标准化后等权加权合成。 |
 > | **阶段划分与雷达图结构分析** | 依据 2000—2023 年适配度综合指数的增长幅度、变化速度与波动特征划分为四个时期，并选取 2000、2008、2018、2023 年四个代表年份绘制四维度雷达图。 |
 
 > [!sample-panel]- 样本与材料快照
@@ -195,7 +198,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 测度方法不同导致结果悬殊，跨国数据也不支持高学历必然引发过度教育
 >
 > > [!evidence-grid] 测度口径分歧与跨国统计反证
-> > - **中美测度口径敏感性** 在个体层面测量中（McGuinness, 2006），均值法、众数法、客观法与主观法对同一群体结论悬殊（马浚锋和胡阳光, 2022; 范皑皑, 2013; 文东茅, 2005）。基于中国家庭追踪调查（China Family Panel Studies, CFPS）2014—2020 年数据，均值加标准差法、主观评价法与客观法测得中国大学毕业生过度教育比例分别为 46.6%、46.1% 与 36.9%（Jones et al., 2025）；美国研究估计区间亦在 38%–49% 之间（周敏丹, 2021; Abel & Deitz, 2014, pp. 1–8），国内既往研究同样分歧明显（罗润东和彭明明, 2010; 刘璐宁, 2016）。
+> > - **中美测度口径敏感性** 在个体层面测量中（McGuinness, 2006），均值法、众数法、客观法与主观法对同一群体结论悬殊（马浚锋和胡阳光, 2022; 范皑皑, 2013; 文东茅, 2005）。基于[[China Family Panel Studies|中国家庭追踪调查]]（China Family Panel Studies, CFPS）2014—2020 年数据，均值加标准差法、主观评价法与客观法测得中国大学毕业生过度教育比例分别为 46.6%、46.1% 与 36.9%（Jones et al., 2025）；美国研究估计区间亦在 38%–49% 之间（周敏丹, 2021; Abel & Deitz, 2014, pp. 1–8），国内既往研究同样分歧明显（罗润东和彭明明, 2010; 刘璐宁, 2016）。
 > > - **OECD 跨国低相关与负相关** 2011 年 OECD 成员国平均过度教育比例为 25%，教育不足为 1%–5%（Kampelmann & Rycx, 2012）；2018 年 OECD 与 NCES 数据（OECD, 2019, pp. 41–42）显示，6 国 25–64 岁劳动人口副学士及以上占比与过度教育比例的相关系数仅为 0.115，而硕士及以上占比与过度教育的相关系数为 -0.287，说明国民受教育程度提高并不意味着高等教育发展过度。
 
 > [!row-contrast] 表1：过度教育与劳动人口最高学历占比的关系
@@ -248,13 +251,13 @@ issuing_organization: ""
 > [!sub-claim] 1. 欧美历史与中国扩招数据表明规模扩大并未直接恶化整体就业
 >
 > > [!evidence-grid] 欧美历史演进、中国扩招就业与受教育存量对比
-> > - **欧美历史经验** 18 世纪中叶工业革命催生赠地学院与两年制学院；19 世纪初社会分工深化推动法学、医学进入美国高校；19 世纪中后期“入职前需专业训练”观念普及后各行业普遍提高专业门槛（Rudolph, 2021, p. 181）；20 世纪 60 年代欧洲高等教育急速扩张打破精英主义，随后因人口膨胀结束与经济衰退而停止增长（阿特巴赫, 2024, pp. 1–12）。全球在校大学生在 1975 年达到约 3800 万人（为 1950 年的 6.03 倍）（薛焕玉, 1986），2010—2015 年由 1.81 亿增至 2.12 亿（别敦荣和易梦春, 2018）；尽管过度扩张的担忧一直伴随扩张过程，停滞则意味着剥夺公民的受教育权利（Trow, 2005, pp. 243–280）。
+> > - **欧美历史经验** 18 世纪中叶工业革命催生[[Land-Grant Colleges|赠地学院]]与两年制学院；19 世纪初社会分工深化推动法学、医学进入美国高校；19 世纪中后期“入职前需专业训练”观念普及后各行业普遍提高专业门槛（Rudolph, 2021, p. 181）；20 世纪 60 年代欧洲高等教育急速扩张打破精英主义，随后因人口膨胀结束与经济衰退而停止增长（阿特巴赫, 2024, pp. 1–12）。全球在校大学生在 1975 年达到约 3800 万人（为 1950 年的 6.03 倍）（薛焕玉, 1986），2010—2015 年由 1.81 亿增至 2.12 亿（别敦荣和易梦春, 2018）；尽管过度扩张的担忧一直伴随[[Higher Education Massification|高等教育大众化与普及化]]过程，停滞则意味着剥夺公民的受教育权利（Trow, 2005, pp. 243–280）。
 > > - **中国扩招就业验证** 1998 年中国高校毕业生一次就业率为 62.6%（专科 38.8%、本科 73.3%）；经历高校扩招后，2003 届普通本、专科毕业生人数分别为 1998 年的 2.30 倍和 2.23 倍，而整体一次就业率仅微降 2.1 个百分点至 60.5%（专科 35.3%），本科一次就业率反而上升 1.8 个百分点至 75.1%（文东茅, 2005）；2020 年普通本专科毕业生达 797 万人、研究生近 73 万人，总体就业率仍超过 90%（欧媚, 2021）。
 > > - **受教育存量国际差距** 全国人口普查显示，中国每十万人受大专以上教育人口由 1990 年的 1422 人增至 2000 年的 3611 人、2010 年的 8930 人、2020 年的 15467 人（年均增长 8.52%），但大专及以上受教育人口占比（16.51%）仍明显低于 OECD 平均水平（41.2%）；2020 年 15 岁及以上人口平均受教育年限为 9.91 年，距《纲要》提出的劳动年龄人口 11.7 年目标仍有持续提升空间。
 
 > [!sub-claim] 2. 统计偏误、低生产率行业吸纳不足与中国研究生占比偏低说明问题在于结构失衡
 >
-> > [!feature] 结构失衡的生成机制与中[[Philosophical Aesthetics|美学]]位层次对比
+> > [!feature] 结构失衡的生成机制与中国与美国学位层次对比
 > > - **观测偏误与职业结构升级** 雇主提高入职门槛会将低学历失业者排除在在职样本之外，制造过度教育的观测偏误；美国 1910—1992 年高技能职业占比显著上升而低技能岗位大幅下降（李锋亮, 2006），表明职业结构升级本身会持续抬升教育需求。
 > > - **垄断行业 TFP 与“被低配”** TFP 是影响学历门槛与过度教育的关键因素，垄断行业生产率越低，高学历劳动者越容易因组织吸纳能力不足而被低配（李勇等, 2021）。
 > > - **专科层次规模庞大** 中国对专科毕业生不授学位，2023 年职业专科（553.29 万人）、成人专科（168.38 万人）与网络专科（153.29 万人）合计 874.96 万人，约为美国 2022—2023 学年副学士授予量（95.94 万人）的 9.1 倍。

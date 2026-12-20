@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -36,13 +36,14 @@ related_persons:
   - "[[Margaret Spellings]]"
 related_facts:
   - "[[United States Department of Education]]"
+  - "[[Land-Grant Colleges]]"
   - "[[Voluntary System of Accountability]]"
 related_arguments:
   - "[[Argument_Bouckaert_2023_OECD]]"
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 ---
@@ -61,7 +62,7 @@ updated: 2026-12-19
 > [!policy-design] 政策设计与问责杠杆
 > - **核心诊断** 美国大学在评估学生真实认知增益与学习产出方面处于“问责真空”，缺乏跨院校可比标准。
 > - **建议措施** 建立全美统一的学生[[Learning Outcomes|学习成果]]数据公开报告平台；倡导高校采用标准化能力测验测量新生到毕业生的增值。
-> - **政策反拨** 促使公立与赠地大学协会（APLU）与州立大学与学院协会（AASCU）主动联合成立[[Voluntary System of Accountability\|美国自愿问责体系]]（VSA），以行业自律抵御联邦强制干预。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 25)]]
+> - **政策反拨** 促使公立与[[Land-Grant Colleges|赠地大学]]协会（APLU）与州立大学与学院协会（AASCU）主动联合成立[[Voluntary System of Accountability\|美国自愿问责体系]]（VSA），以行业自律抵御联邦强制干预。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 25)]]
 
 ---
 

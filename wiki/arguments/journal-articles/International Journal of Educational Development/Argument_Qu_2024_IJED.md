@@ -33,6 +33,7 @@ related_concepts:
   - "[[Scientific Mobility]]"
   - "[[Education Export]]"
   - "[[Sino-Foreign Cooperation in Running Schools]]"
+  - "[[Higher Education Massification]]"
   - "[[Paradigm]]"
   - "[[Research Universities]]"
   - "[[Competitiveness]]"
@@ -41,11 +42,13 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Cooperative Education]]"
   - "[[Performance Indicators]]"
+  - "[[Knowledge Spillover]]"
   - "[[Innovation Park]]"
   - "[[Tokyo Bay Area]]"
   - "[[San Francisco Bay Area]]"
   - "[[Multiculturalism]]"
   - "[[Heterogeneity]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Normal School]]"
   - "[[Pilot Scale Platform]]"
   - "[[Regional Innovation System]]"
@@ -79,17 +82,17 @@ sources:
 part_of:
 status: draft
 created: 2026-11-10
-updated: 2026-12-14
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Qu_2024_IJED"
 argument_key: "Argument_Qu_2024_IJED"
 argument_display_title: "Education hubs in a globalized world: The emergence of China"
 argument_kind: "journal-article"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 52
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "International Journal of Educational Development"
 book_title: ""
 publication_place: ""
@@ -156,7 +159,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　中国已从留学生输出国成长为全球主要的高教集聚枢纽
-> 伴随高等教育大众化与现代化的加速推进，中国高等教育在规模扩张与内涵发展中重塑了国际化[[Paradigm|范式]]，从以往以人员外流为主的生源输出国，逐步成长为亚洲首要、全球前列的留学目的国与区域教育枢纽。
+> 伴随[[Higher Education Massification|高等教育大众化]]与现代化的加速推进，中国高等教育在规模扩张与内涵发展中重塑了国际化[[Paradigm|范式]]，从以往以人员外流为主的生源输出国，逐步成长为亚洲首要、全球前列的留学目的国与区域教育枢纽。
 
 > [!sub-claim] 1. 大规模高校扩招让中国建成世界最大高教体系并支撑国际化转型
 
@@ -233,7 +236,7 @@ issuing_organization: ""
 
 > [!figure]- 图4：浙大国际联合学院校区层面与学院层面治理架构
 > ![](https://img.mylikemie.icu/sources/Qu_2024_IJED/figures/Qu_2024_IJED_Fig4_iZJU_Governance_Model.jpg)
-> *左侧展示了浙大八校区网络对海宁校区的知识溢出；右侧展示了联合管理委员会（Joint Management Committee, JMC）与国际顾问委员会（International Advisory Board, IAB）的双层伙伴治理架构。*
+> *左侧展示了浙大八校区网络对海宁校区的[[Knowledge Spillover|知识溢出]]；右侧展示了联合管理委员会（Joint Management Committee, JMC）与国际顾问委员会（International Advisory Board, IAB）的双层伙伴治理架构。*
 
 > [!feature] 浙大国际联合学院[[Sino-Foreign Cooperation in Running Schools|中外合作办学]]机构名录
 > - **浙江大学爱丁堡大学联合学院（Zhejiang University-University of Edinburgh Institute, ZJE）**
@@ -325,7 +328,7 @@ issuing_organization: ""
 > - **中国传媒大学考文垂学院**
 >   位于陵水黎安，由中国传媒大学与英国考文垂大学于 2022 年合作设立，重点培养智能媒体技术与工业设计人才。
 > - **北京邮电大学玛丽女王海南学院**
->   位于陵水黎安，由北京邮电大学与英国伦敦玛丽女王大学于 2022 年合作设立，重点培养信息与计算科学拔尖创新人才。
+>   位于陵水黎安，由北京邮电大学与英国伦敦玛丽女王大学于 2022 年合作设立，重点培养信息与计算科学[[Top-Notch Innovative Talent|拔尖创新人才]]。
 > - **中央民族大学密德萨斯学院**
 >   位于陵水黎安，由中央民族大学与英国密德萨斯大学于 2023 年合作设立，开设视觉传达设计与音乐科技等特色专业。
 > - **北京体育大学阿尔伯塔国际休闲体育与旅游学院**

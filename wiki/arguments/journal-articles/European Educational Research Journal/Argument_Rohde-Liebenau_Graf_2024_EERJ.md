@@ -24,26 +24,50 @@ tags:
   - method/qualitative
   - method/process-tracing
 related_concepts:
+  - "[[Apprenticeship]]"
   - "[[Experimentalist Governance]]"
+  - "[[Heterogeneity]]"
   - "[[Government to Governance Shift]]"
   - "[[Decentralised Cooperation]]"
+  - "[[Pragmatism in China]]"
+  - "[[Operationalization]]"
+  - "[[Causal Processes]]"
+  - "[[Inclusive Education]]"
   - "[[Academisation]]"
   - "[[Work-Based Learning]]"
+  - "[[Higher Education Massification]]"
+  - "[[Open Method of Coordination]]"
+  - "[[Further Education]]"
+  - "[[Discourse]]"
+  - "[[Policy Borrowing]]"
+  - "[[Alienation]]"
+  - "[[Paradigm]]"
 related_theories:
   - "[[Multi-Level Governance]]"
   - "[[Collective Skill Formation]]"
+  - "[[Neo-Weberian State]]"
 related_methods:
   - "[[Process Tracing]]"
+  - "[[Analytic Framework]]"
   - "[[Elite Interview]]"
+  - "[[In-depth Interview]]"
+  - "[[Triangulation]]"
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[European Alliance for Apprenticeships]]"
   - "[[Alliance for Initial and Further Training]]"
+  - "[[EU]]"
   - "[[German Dual Education System]]"
   - "[[National Pact for Training and Young Skilled Staff]]"
+  - "[[European Commission]]"
+  - "[[EU Skills Agenda]]"
   - "[[Federal Institute for Vocational Education and Training]]"
+  - "[[Federal Ministry of Education and Research]]"
+  - "[[Council of Europe]]"
+  - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[German Office for International Cooperation in Vocational Education and Training]]"
+  - "[[Alliance for Southern California Innovation]]"
   - "[[Pact for Skills]]"
 related_arguments: []
 sources:
@@ -51,16 +75,16 @@ sources:
 part_of:
 status: draft
 created: 2026-11-20
-updated: 2026-12-07
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Rohde-Liebenau_Graf_2024_EERJ"
 argument_key: "Argument_Rohde-Liebenau_Graf_2024_EERJ"
 argument_display_title: "Two instruments, one melody: The parallel evolvement of European and German alliances for apprenticeships"
 argument_kind: "journal-article"
-argument_related_count: 16
-argument_related_level: 1
-argument_related_stars: "⭐"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "European Educational Research Journal"
 book_title: ""
@@ -72,15 +96,15 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 在缺乏强制性跨国立法权的传统主权敏感领域，何种因果机制促成了欧洲学徒制联盟（2013 年启动）与德国职前与继续培训联盟（2014 年签约）在时间序列与组织形态上的高度同步与平行演进？
+> 在缺乏强制性跨国立法权的传统主权敏感领域，何种因果机制促成了[[European Alliance for Apprenticeships|欧洲学徒制联盟]]（2013 年启动）与[[Alliance for Initial and Further Training|德国职前与继续培训联盟]]（2014 年签约）在时间序列与组织形态上的高度同步与平行演进？
 
 > [!claim] 核心主张
-> 两大学徒制联盟的平行演化根植于欧盟与德国分别应对跨界宏观治理危机的独立政策创新，外部挑战驱动机制在多层治理变革中发挥了决定性作用。以自愿承诺、议程编排与中介平台为特征的实验主义治理架构为跨情境经验互鉴提供了制度载体；国家间制度传统的异质性决定了外部最佳实践在落地时必须通过情境化混合吸纳，消解了单一范本机械单向移植的可能。
+> 两大[[Apprenticeship|学徒制]]联盟的平行演化根植于[[EU|欧盟]]与德国分别应对跨界宏观治理危机的独立政策创新，外部挑战驱动机制在[[Multi-Level Governance|多层治理]]变革中发挥了决定性作用。以自愿承诺、议程编排与中介平台为特征的[[Experimentalist Governance|实验主义治理架构]]为跨情境经验互鉴提供了制度载体；国家间制度传统的[[Heterogeneity|异质性]]决定了外部最佳实践在落地时必须通过情境化混合吸纳，消解了单一范本机械单向移植的可能。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 欧洲联盟（European Union, EU）层面的[[European Alliance for Apprenticeships|欧洲学徒制联盟]]（European Alliance for Apprenticeships, EAfA）与德国国家层面的[[Alliance for Initial and Further Training|职前与继续培训联盟]]（Allianz für Aus- und Weiterbildung, AAW）在 2004 至 2021 年间的制度演进。
+> - **对象** 欧洲联盟（European Union, EU）层面的[[European Alliance for Apprenticeships|欧洲学徒制联盟]]（European Alliance for Apprenticeships, EAfA）与德国国家层面的职前与继续培训联盟（Allianz für Aus- und Weiterbildung, AAW）在 2004 至 2021 年间的制度演进。
 > - **张力** 经验现象上两大多边联盟在一年之内相继问世且组织结构高度同构，传统政策转移理论在解释这一现象时陷入了德国模式单向输出与欧盟自上而下软协调规制的经验对立与实证脱节。
-> - **贡献** 引入[[Experimentalist Governance|实验主义治理]]理论并构建四维驱动因果分析网格，运用过程追踪法打开了多层职业技能形成治理变革的因果黑箱，确立了外部治理危机作为分散化政策创新原生动力的理论定位。
+> - **贡献** 引入[[Experimentalist Governance|实验主义治理]]理论并构建四维驱动因果分析网格，运用[[Process Tracing|过程追踪法]]打开了多层职业技能形成治理变革的因果黑箱，确立了外部治理危机作为分散化政策创新原生动力的理论定位。
 
 ---
 
@@ -92,22 +116,22 @@ issuing_organization: ""
 > | **多层治理驱动机制分析框架**<br>[[Government to Governance Shift]] | 确立四种竞争性假说作为分析坐标：德国驱动假说（自下而上输出）、欧盟驱动假说（自上而下推进）、相互借鉴假说（双向水平互学）与外部驱动假说（跨界宏观危机驱动）（Euler, 2013; Pollack, 1994; Steiner-Khamsi, 2004）。 |
 
 > [!warrant]- 理论如何支撑论证
-> [[Multi-Level Governance|多层治理理论]]（Multi-Level Governance）与[[Experimentalist Governance|实验主义治理]]理论为剖析跨越超国家与国家边界的职业教育多边平台提供了核心分析框架（Marks & Hooghe, 2003; Sabel & Zeitlin, 2012b）。传统科层命令无法跨越欧盟与成员国之间的教育主权壁垒，纯粹的自由市场又无法解决[[Collective Skill Formation|集体技能形成体制]]（Collective Skill Formation）中企业投资通用技能面临的搭便车困境（Busemeyer & Trampusch, 2012; Thelen, 2014）。依赖行业商会与工会共治的[[Decentralised Cooperation|去中心化合作]]（Decentralised Cooperation）构成了集体产品的制度微观基础（Culpepper, 2003）。实验主义架构通过中介平台设立、自愿承诺认领与同行基准互学，在维系国家自主权的同时创造了政策创新与经验交流空间。通过构建包含单向输出、自上而下传导、水平互学与外部冲击的多层四维因果分析网格，多层治理理论被操作化为可检验的实证机制，支撑过程追踪法对竞争性假说的经验裁决。
+> [[Multi-Level Governance|多层治理理论]]（Multi-Level Governance）与[[Experimentalist Governance|实验主义治理]]理论为剖析跨越超国家与国家边界的职业教育多边平台提供了核心[[Analytic Framework|分析框架]]（Marks & Hooghe, 2003; Sabel & Zeitlin, 2012b）。传统科层命令无法跨越欧盟与成员国之间的教育主权壁垒，纯粹的自由市场又无法解决[[Collective Skill Formation|集体技能形成体制]]（Collective Skill Formation）中企业投资通用技能面临的搭便车困境（Busemeyer & Trampusch, 2012; Thelen, 2014）。依赖行业商会与工会共治的[[Decentralised Cooperation|去中心化合作]]（Decentralised Cooperation）构成了集体产品的制度微观基础（Culpepper, 2003）。[[Pragmatism in China|实验主义]]架构通过中介平台设立、自愿承诺认领与同行基准互学，在维系国家自主权的同时创造了政策创新与经验交流空间。通过构建包含单向输出、自上而下传导、水平互学与外部冲击的多层四维因果分析网格，多层治理理论被[[Operationalization|操作化]]为可检验的实证机制，支撑过程追踪法对竞争性假说的经验裁决。
 
 ---
 
 > [!method-panel] 研究设计
 > | 模块 | 材料与处理方式 |
 > |---|---|
-> | **路径案例与嵌套子案例过程追踪**<br>[[Process Tracing]] | 采用路径案例与双嵌套案例比较设计，运用实践追踪与因果过程观察（Beach & Pedersen, 2013; Collier, 2011; Pouliot, 2015），对四种理论化驱动假说进行严格的案例内经验检验与排他性裁决。 |
-> | **精英深度访谈**<br>[[Elite Interview]] | 于 2019 年底至 2021 年底期间，对 8 位直接参与或主管欧洲学徒制联盟与德国联盟事务的高级文官实施半结构化深度访谈（Littig, 2009; Tavory, 2020），挖掘组织演化轨迹与内部决策考量。 |
-> | **跨期政策档案考证与质性主题编码** | 系统搜集并编码 2004 至 2021 年间欧盟指令、2018 年《高质量和有效学徒制欧洲框架》（European Framework for Quality and Effective Apprenticeships, EFQEA）理事会建议书、公报及德国国家培训公约、联盟协议文本与官方评估白皮书，实现口述实录与公开档案的三角互证。 |
+> | **路径案例与嵌套子案例过程追踪**<br>[[Process Tracing]] | 采用路径案例与双嵌套案例比较设计，运用实践追踪与[[Causal Processes\|因果过程]]观察（Beach & Pedersen, 2013; Collier, 2011; Pouliot, 2015），对四种理论化驱动假说进行严格的案例内经验检验与排他性裁决。 |
+> | **精英深度访谈**<br>[[Elite Interview]] | 于 2019 年底至 2021 年底期间，对 8 位直接参与或主管欧洲学徒制联盟与德国联盟事务的高级文官实施半结构化[[In-depth Interview\|深度访谈]]（Littig, 2009; Tavory, 2020），挖掘组织演化轨迹与内部决策考量。 |
+> | **跨期政策档案考证与质性主题编码** | 系统搜集并编码 2004 至 2021 年间欧盟指令、2018 年《高质量和有效学徒制欧洲框架》（European Framework for Quality and Effective Apprenticeships, EFQEA）理事会建议书、公报及[[National Pact for Training and Young Skilled Staff\|德国国家培训公约]]、联盟协议文本与官方评估白皮书，实现口述实录与公开档案的[[Triangulation\|三角互证]]。 |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |---|---|
-> | **文本样本** | 涵盖 2004 至 2021 年间欧盟委员会 2012 年《重新思考教育》公报、2013 年莱比锡联合宣言、2018 年《高质量和有效学徒制欧洲框架》（EFQEA）理事会建议书、2020 年《欧洲技能议程》；德国 2004 至 2014 年《国家培训与青年专业人才公约》、2014 与 2019 年两轮《职前与继续培训联盟协议》及德国联邦职业教育研究所（Federal Institute for Vocational Education and Training, BIBB）年度数据白皮书。 |
-> | **访谈样本** | 8 位核心决策高级文官：德国层面 3 位（Interview_1, Interview_2, Interview_4，涵盖德国联邦经济事务与气候行动部（Federal Ministry for Economic Affairs and Climate Action, BMWK）、德国联邦教育与研究部（Federal Ministry of Education and Research, BMBF））；双重治理层面 3 位（Interview_3, Interview_5, Interview_6）；欧盟层面 2 位（Interview_7, Interview_8，涵盖欧洲委员会就业、社会事务与包容总司（Directorate-General for Employment, Social Affairs and Inclusion, DG EMPL））。 |
+> | **文本样本** | 涵盖 2004 至 2021 年间[[European Commission\|欧盟委员会]] 2012 年《重新思考教育》公报、2013 年莱比锡联合宣言、2018 年《高质量和有效学徒制欧洲框架》（EFQEA）理事会建议书、2020 年《[[EU Skills Agenda\|欧洲技能议程]]》；德国 2004 至 2014 年《国家培训与青年专业人才公约》、2014 与 2019 年两轮《职前与继续培训联盟协议》及德国[[Federal Institute for Vocational Education and Training\|联邦职业教育研究所]]（Federal Institute for Vocational Education and Training, BIBB）年度数据白皮书。 |
+> | **访谈样本** | 8 位核心决策高级文官：德国层面 3 位（Interview_1, Interview_2, Interview_4，涵盖德国联邦经济事务与气候行动部（Federal Ministry for Economic Affairs and Climate Action, BMWK）、[[Federal Ministry of Education and Research\|德国联邦教育与研究部]]（Federal Ministry of Education and Research, BMBF））；双重治理层面 3 位（Interview_3, Interview_5, Interview_6）；欧盟层面 2 位（Interview_7, Interview_8，涵盖[[Council of Europe\|欧洲委员会]]就业、社会事务与包容总司（Directorate-General for Employment, Social Affairs and [[Inclusive Education\|Inclusion]], DG EMPL））。 |
 > | **材料情境** | 德英双语档案考证与匿名访谈实录，重点结合非公开谈判脉络与政策修辞进行三角核验，有效排除受访者事后合理化与公关说辞干扰。 |
 
 ---
@@ -152,12 +176,12 @@ flowchart TD
 > |---|---|---|
 > | **正式启动时点** | 2013 年 7 月（莱比锡世界技能大赛宣布成立，2020 年深化更新） | 2014 年 12 月（联合声明签署成立，承接 2004–2014 年国家培训公约） |
 > | **协调统筹中枢** | 欧洲委员会就业总司（DG EMPL）充当议程编排者 | 德国联邦经济部（BMWK）牵头主持，联邦教育部（BMBF）协同推动 |
-> | **核心参与主体** | 欧洲委员会、理事会主席国，以及欧洲工会联合会（European Trade Union Confederation, ETUC）、欧洲雇主协会（BusinessEurope）、欧洲公共雇主协会（European Centre of Employers and Enterprises providing Public Services, CEEP）、欧洲手工业与中小企业联合会（European Association of Craft, Small and Medium-sized Enterprises, UEAPME）等欧洲社会伙伴 | 联邦经济部、联邦教育部、联邦劳动部，德国各州文教部长联席会议（Standing Conference of the Ministers of Education and Cultural Affairs, KMK），德国雇主协会联合会（Confederation of German Employers' Associations, BDA）、德国工商大会（Association of German Chambers of Industry and Commerce, DIHK）、德国手工业中央协会（German Confederation of Skilled Crafts, ZDH），以及德国工会联合会（German Trade Union Confederation, DGB） |
+> | **核心参与主体** | 欧洲委员会、理事会主席国，以及欧洲工会联合会（European Trade Union Confederation, ETUC）、欧洲雇主协会（BusinessEurope）、欧洲公共雇主协会（European Centre of Employers and Enterprises providing Public Services, CEEP）、欧洲手工业与中小企业联合会（European Association of Craft, Small and Medium-sized Enterprises, UEAPME）等欧洲社会伙伴 | 联邦经济部、联邦教育部、联邦劳动部，德国各州文教部长联席会议（[[Standing Conference of the Ministers of Education and Cultural Affairs]], KMK），德国雇主协会联合会（Confederation of German Employers' Associations, BDA）、德国工商大会（Association of German Chambers of Industry and Commerce, DIHK）、德国手工业中央协会（German Confederation of Skilled Crafts, ZDH），以及德国工会联合会（German Trade Union Confederation, DGB） |
 > | **纵向多层结构** | 超国家欧盟中枢连接 37 个成员国政府承诺及地方企业、商会、职校 | 联邦全国性联盟全面对接全德 16 个联邦州设立的州级学徒制联盟 |
 > | **核心治理工具** | 37 项国家行动承诺与 362 项利益相关者自愿认领承诺 | 联合决议政治承诺、带辅助的学徒培训（Assistierte Ausbildung, AsA）一对一辅导、跨企业培训中心（Überbetriebliche Berufsbildungsstätten, ÜBS）现代化升级 |
 > | **科学监测依托** | 欧洲职业培训发展中心（European Centre for the Development of Vocational Training, Cedefop）与学徒制支持服务体系 | 德国联邦职业教育研究所（BIBB）年度数据白皮书 |
 > | **战略议程演进** | 从最初应对欧债危机青年高失业，转向 2018 年 EFQEA 质量框架与 2020 年绿色数字双重转型 | 从解决学徒岗位短缺，转向治理岗位错配、学术化学历膨胀、移民融入及 2019 年《国家继续培训战略》 |
-> | **跨国借鉴特征** | 推崇双元制工作本位学习为欧洲基准，成员国依本国体制发生深度混合化重塑 | 借用欧洲联盟倡议的政治标签，借助欧盟多边平台展示德国双元制标杆权威 |
+> | **跨国借鉴特征** | 推崇双元制[[Work-Based Learning\|工作本位学习]]为欧洲基准，成员国依本国体制发生深度混合化重塑 | 借用欧洲联盟倡议的政治标签，借助欧盟多边平台展示德国双元制标杆权威 |
 
 ---
 
@@ -175,12 +199,12 @@ flowchart TD
 > [!evidence-scope] 排除德国驱动假说的实证档案与访谈证据
 > - **莱比锡启动的借势公关性质** 欧盟委员会受访官员证实，2013 年 7 月选在德国莱比锡世界技能大赛宣布成立联盟，本质上是各方借势扩大宣传的公关契机，事前并未规划明确的后续制度安排。
 > - **官方文件中的零游说痕迹** 德国官方政策文本（BMBF, 2013a）与欧盟理事会结论（Council of the European Union, 2013）均表明，德国在欧盟决策层保持低调，未就联盟机制开展积极游说或强推特定方案。欧洲委员会自主设定议程并统筹协调各项事务。
-> - **对外职教合作的双边传统路径** 德国对外国别职业教育合作长期依托[[Federal Institute for Vocational Education and Training|德国联邦职业教育研究所]]（BIBB）下设的[[German Office for International Cooperation in Vocational Education and Training|德国职业教育国际合作办公室]]（GOVET）开展双边协作与“学徒制出口”，未在欧盟多边论坛强推其整体制度（BIBB, 2015; BMBF, 2013b, 2017; Euler, 2013）。
+> - **对外职教合作的双边传统路径** 德国对外国别职业教育合作长期依托德国联邦职业教育研究所（BIBB）下设的[[German Office for International Cooperation in Vocational Education and Training|德国职业教育国际合作办公室]]（GOVET）开展双边协作与“学徒制出口”，未在欧盟多边论坛强推其整体制度（BIBB, 2015; BMBF, 2013b, 2017; Euler, 2013）。
 
 > [!citation-card] 欧洲联盟初创时期的多方主体认知
 > 一位受访的欧盟高级官员指出，社会伙伴声称是他们发起了联盟，内部同事也坚称是自身发起。德国等各方确实利用了 2013 年莱比锡世界技能大赛的机会来启动联盟，但这在当时实际上是一场尚未规划后续跟进步骤的发布活动。
 >
-> *An EU official interviewed argued that 'social partners say they initiated it, a colleague also says she initiated it. Germany and others have used [the] WorldSkills [competition in 2013] in Leipzig, the opportunity, to initiate the Alliance. That [Leipzig’s WorldSkills] was in fact a launch event without having planned a follow-up' (Interview_6).*
+> *An EU official interviewed argued that 'social partners say they initiated it, a colleague also says she initiated it. Germany and others have used [the] WorldSkills [competition in 2013] in Leipzig, the opportunity, to initiate [[Alliance for Southern California Innovation|the Alliance]]. That [Leipzig’s WorldSkills] was in fact a launch event without having planned a follow-up' (Interview_6).*
 
 ---
 
@@ -189,7 +213,7 @@ flowchart TD
 德国学徒制联盟虽然在时间上紧随欧洲联盟之后建立，但其重组动力源于国内劳资协商失衡的内生调整，独立于欧盟超国家软法协调。
 
 > [!mechanism] 德国重组学徒制联盟的内生动力机制
-> - **十年国家培训公约的历史承续** 德国早在 2004 年便设立了职能相近的[[National Pact for Training and Young Skilled Staff|《国家培训与青年技术人才公约》]]（Nationaler Pakt für Ausbildung und Fachkräftenachwuchs），并持续运行十年，构成本土实践根基。
+> - **十年国家培训公约的历史承续** 德国早在 2004 年便设立了职能相近的《国家培训与青年技术人才公约》（Nationaler Pakt für Ausbildung und Fachkräftenachwuchs），并持续运行十年，构成本土实践根基。
 > - **纠正排斥工会的制度失衡** 早期公约主要由政府与雇主商会签署，工会被边缘化；2014 年更名为联盟的核心实质，在于吸纳工会共治以化解协商失衡，重新回归传统的四方社团主义协商架构（Busemeyer, 2015; Thelen, 2014）。
 > - **借用欧洲修辞标签的自主演变** 德国借用欧洲新倡议的联盟表述仅为政治标签借用，政策实质遵循本土技能形成体制的自主演进轨道。
 
@@ -208,7 +232,7 @@ flowchart TD
 > [!challenges] 冲击职业技能形成体系的四大跨界宏观治理危机
 > 1. **欧债危机与青年失业剧增** 2008 年金融危机与欧债危机导致欧洲外围国家（如西班牙、希腊）青年失业率超过 50%，形成全欧性社会震荡，迫切需要超越常规政策工具的紧急干预（European Commission, 2012）。
 > 2. **劳动力市场结构性供需错配** 伴随技术变革与人口结构老龄化，企业岗位空置与青年求职困难并存，由最初的纯粹岗位短缺迅速演变为全欧中高级专业技能的结构性断层。
-> 3. **高等教育大众化与[[Academisation|学术化]]浪潮侵蚀** 综合大学入学人数历史性超过双元制学徒招募总数，实体工业面临技能工人社会声望流失与生源枯竭的严峻挑战（Baethge & Wolter, 2015; Graf, 2018）。
+> 3. **[[Higher Education Massification|高等教育大众化]]与[[Academisation|学术化]]浪潮侵蚀** 综合大学入学人数历史性超过双元制学徒招募总数，实体工业面临技能工人社会声望流失与生源枯竭的严峻挑战（Baethge & Wolter, 2015; Graf, 2018）。
 > 4. **绿色与数字化双重转型对技能持续更新的紧迫需求** 工业 4.0 与欧盟绿色协议迫使职业教育跳出青年初次就学范畴，对全生命周期的在职培训与技能重塑提出系统性要求（European Commission, 2020a）。
 
 ---
@@ -228,7 +252,7 @@ flowchart TD
 在高度不确定的经济转型压力下，单一行政层级与刚性立法手段无法调和劳资分歧，实验主义中介平台成为双边的理性选择。
 
 > [!policy-design] 德欧多层实验主义协商平台的制度架构
-> - **欧盟层面的自愿认领质押平台** 欧洲委员会依托[[Multi-Level Governance|多层治理]]架构与开放协调法（OMC）经验，搭建以自愿认领承诺为核心的中介网络，动员 37 个成员国政府与 360 余家企业及工会提交阶段性行动承诺（European Commission, 2017a, 2021b）。
+> - **欧盟层面的自愿认领质押平台** 欧洲委员会依托[[Multi-Level Governance|多层治理]]架构与[[Open Method of Coordination|开放协调法]]（OMC）经验，搭建以自愿认领承诺为核心的中介网络，动员 37 个成员国政府与 360 余家企业及工会提交阶段性行动承诺（European Commission, 2017a, 2021b）。
 > - **德国国内的四方政治共治联盟** 联邦政府依托经济部建立涵盖联邦部门、各州文教部长联席会议（KMK）、行业雇主商会（BDA、DIHK、ZDH）与工会（DGB）的四方联盟，以[[Decentralised Cooperation|去中心化合作]]重塑岗位供需平衡，捍卫了[[Collective Skill Formation|集体技能形成体制]]的制度根基（AAW, 2019; Culpepper, 2003）。
 > - **风险共担与政策迭代机制** 双边平台均通过宽泛目标设定、同行基准比对与去中心化行动，将外部经济不确定性转化为多元主体的共同治理责任（Sabel & Zeitlin, 2012b）。
 
@@ -256,13 +280,13 @@ flowchart TD
 >
 >   欧盟制定《高质量和有效学徒制欧洲框架》（EFQEA），建立学徒制支持服务体系；德国聚焦应对难民与移民群体融入，创设带辅助的学徒培训（AsA）与职业定向方案。
 >
-> - **2020 至今 · 技能重塑与终身继续教育拓展期**
+> - **2020 至今 · 技能重塑与终身[[Further Education|继续教育]]拓展期**
 >
->   欧盟将学徒制联盟正式纳入[[Pact for Skills|《欧洲技能协议》]]，主攻成年劳动力技能提升与绿色数字双重转型；德国签署《国家继续培训战略》（Nationale Weiterbildungsstrategie, NWS），推动学徒制与应用型双元制高等教育（Duales Studium）的衔接贯通。
+>   欧盟将学徒制联盟正式纳入《[[Pact for Skills|欧洲技能协议]]》，主攻成年劳动力技能提升与绿色数字双重转型；德国签署《国家继续培训战略》（Nationale Weiterbildungsstrategie, [[Neo-Weberian State|NWS]]），推动学徒制与应用型双元制高等教育（Duales Studium）的衔接贯通。
 
 ---
 
-> [!sub-claim] 联盟将双元制树立为全欧标杆，德国借此扩大国际政策话语权
+> [!sub-claim] 联盟将双元制树立为全欧标杆，德国借此扩大国际政策[[Discourse|话语]]权
 
 常态化运作的中介平台拓宽了经验流动通道，确立了[[Work-Based Learning|工作本位学习]]的欧洲典范。
 
@@ -296,7 +320,7 @@ flowchart TD
 > [!implication]- 理论与政策意涵
 > - **扩展实验主义治理分析疆界** 将实验主义治理理论从传统的食品安全、环境或金融监管等技术性规制领域，推向主权敏感且具有高度制度黏性的职业教育与国家技能形成领域。
 > - **修正欧洲化单向趋同假说** 打破自上而下政策趋同与自下而上利益游说的二元框架，揭示出共同外部挑战下多层治理体系各自独立进行同构性创新的第三种路径。
-> - **深化比较教育政策借用批判** 阐明跨国最佳实践经由实验主义平台的经验解构，在受体母国实现差异化的情境混合与制度重构。
+> - **深化比较教育[[Policy Borrowing|政策借用]]批判** 阐明跨国最佳实践经由实验主义平台的经验解构，在受体母国实现差[[Alienation|异化]]的情境混合与制度重构。
 
 ---
 
@@ -304,7 +328,7 @@ flowchart TD
 > 德欧两大学徒制联盟的演进历程推进了对比较教育学与超国家治理的三重理论认识：
 >
 > - **拓展实验主义治理的经验疆界** 证实实验主义中介平台不仅适用于食品安全、环境监管等传统技术性规制领域（Sabel & Zeitlin, 2012a, 2012b），在主权高度敏感、缺乏强制立法权的职业技能形成领域同样能够有效协调多元主体并实现政策迭代。
-> - **破除欧洲化单向趋同的二元范式** 揭示了外部宏观危机驱动的双轨平行创新路径，证明超国家实体与民族国家面对共同危机时，能够在各自管辖边界内独立采纳同构性的柔性协调架构，超越了自上而下政策趋同与自下而上利益上传的简化对立。
+> - **破除欧洲化单向趋同的二元[[Paradigm|范式]]** 揭示了外部宏观危机驱动的双轨平行创新路径，证明超国家实体与民族国家面对共同危机时，能够在各自管辖边界内独立采纳同构性的柔性协调架构，超越了自上而下政策趋同与自下而上利益上传的简化对立。
 > - **深化比较教育政策借用的混合认知** 阐明跨国最佳实践在多边平台中被解构为局部制度构件，通过差异化混合融入各国教育母体（Phillips, 2004; Steiner-Khamsi, 2004），生动诠释了全球教育治理中同一旋律下多声部乐器合奏的特征。
 
 ---

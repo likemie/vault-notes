@@ -9,10 +9,10 @@ aliases:
 summary: "阿特巴赫开创的高等教育政治社会学与比较教育学理论，揭示全球知识生产与大学体系存在结构性的中心—边缘层级；极少数核心国家的研究型大学垄断着科学前沿范式、资源与学术声誉，主导着全球学术流动与人才深层嵌入。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 18
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 20
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 related_count: 8
 related_level: 0
 related_stars: "☆"
@@ -28,7 +28,9 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Paradigm]]"
   - "[[Study Abroad]]"
+  - "[[Scientific Hegemony]]"
   - "[[Student Mobility]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Tacit Knowledge]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Research Question]]"
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -73,9 +75,9 @@ updated: 2026-11-19
 > - **形成路径** 将宏观国际政治经济学的中心—边缘架构引入大学与科学知识生产领域，确立了学术中心（主要为美、英、法、德少数顶尖研究型大学）与外围/半外围大学的分析模型。
 
 > [!dev-timeline] 理论版本与贡献
-> - **1981 — 理论初创** 阿特巴赫提出高等教育中心—边缘模型，重点解构跨国学术霸权与依附机制。（Altbach, 1981）
+> - **1981 — 理论初创** 阿特巴赫提出高等教育中心—边缘模型，重点解构跨国[[Scientific Hegemony|学术霸权]]与依附机制。（Altbach, 1981）
 > - **1990s — 知识新殖民主义深化** 拓展至跨国学术劳动力市场、国际留[[Student Mobility|学生流动]]与学术出版语言（英语帝国主义）的结构性不平等分析。
-> - **2020s — 拔尖创新人才嵌入规律实证确立** 张娟与赵祥辉（2026）结合诺贝尔奖得主全景履历数据检验该理论，证实顶尖学者学术成长高度依附于少数学术中心国家与一流大学，推动学术流动认知由“经历导向”转向“中心深层嵌入导向”。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 33)]]
+> - **2020s — [[Top-Notch Innovative Talent|拔尖创新人才]]嵌入规律实证确立** 张娟与赵祥辉（2026）结合诺贝尔奖得主全景履历数据检验该理论，证实顶尖学者学术成长高度依附于少数学术中心国家与一流大学，推动学术流动认知由“经历导向”转向“中心深层嵌入导向”。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 33)]]
 
 ---
 

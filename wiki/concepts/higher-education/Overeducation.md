@@ -9,7 +9,7 @@ aliases:
 summary: "指劳动者所受教育程度超过其实际工作岗位客观或主观要求的状态，常以均值法、众数法、客观岗位对接法或主观评价法测度，在高等教育宏观评价中易受产业结构、经济周期、用人门槛上移与滞后社会回报的影响。"
 type: concept
 domain: "higher-education"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[National Innovation System]]"
   - "[[Socioeconomic Status]]"
   - "[[Further Education]]"
+  - "[[Higher Education Massification]]"
   - "[[Knowledge Production]]"
   - "[[Variable]]"
 related_theories:
@@ -93,7 +94,7 @@ updated: 2026-12-21
 > **长周期功能检验** 这一命题区分个体毕业初期的职业匹配状况与高等教育体系的长期社会功能，强调全生命周期收益与[[National Innovation System|国家创新体系]]支撑作用。
 
 > [!claim] [[Argument_Zhang_Wei_2026_EDR|张炜和魏丽娜 (2026)]]
-> **延迟回报与普及化阶段的功能转型** 在控制智力、[[Socioeconomic Status|社会经济地位]]与工作经验后，高学历者在整个职业生涯中仍保持显著的收入优势与非货币收益，且更频繁参与[[Further Education|继续教育]]与非正式学习。进入高等教育普及化阶段后，高等教育承担着[[Knowledge Production|知识生产]]、基础研究与社会能力更新的战略任务，短期起薪或岗位错配不足以否定其长期合理性。[[Argument_Zhang_Wei_2026_EDR|(张炜和魏丽娜, 2026)]]
+> **延迟回报与普及化阶段的功能转型** 在控制智力、[[Socioeconomic Status|社会经济地位]]与工作经验后，高学历者在整个职业生涯中仍保持显著的收入优势与非货币收益，且更频繁参与[[Further Education|继续教育]]与非正式学习。进入[[Higher Education Massification|高等教育普及化]]阶段后，高等教育承担着[[Knowledge Production|知识生产]]、基础研究与社会能力更新的战略任务，短期起薪或岗位错配不足以否定其长期合理性。[[Argument_Zhang_Wei_2026_EDR|(张炜和魏丽娜, 2026)]]
 
 ---
 

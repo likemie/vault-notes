@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 36
+fact_related_count: 37
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -46,6 +46,7 @@ related_persons:
   - "[[Fred Block]]"
   - "[[Paula Stephan]]"
 related_facts:
+  - "[[Land-Grant Colleges]]"
   - "[[ASEAN Credit Transfer System]]"
   - "[[National Defense Education Act of 1958]]"
   - "[[Higher Education Act of 1965]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-26
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-12-20
 > [!org-evolution] 组织发展历程
 > - **1789–1940s** **宪政创立与联邦有限介入期**
 >
->   严格遵循联邦分权原则，教育与民事科研主要由各州自治与私人慈善资助，国会仅在赠地大学法案（Morrill [[ASEAN Credit Transfer System|Acts]]）等少数[[Critical Junctures|关键节点]]提供联邦土地与专项支持。
+>   严格遵循联邦分权原则，教育与民事科研主要由各州自治与私人慈善资助，国会仅在[[Land-Grant Colleges|赠地大学]]法案（Morrill [[ASEAN Credit Transfer System|Acts]]）等少数[[Critical Junctures|关键节点]]提供联邦土地与专项支持。
 >
 >   - **1789** 第一届国会正式召开，确立两院议事规则与常设委员会制度。
 >   - **1862** 通过《首部莫里尔土地赠与法案》，开创联邦资助各州建立农工学院的先例。

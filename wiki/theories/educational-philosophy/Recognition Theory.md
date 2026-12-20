@@ -9,7 +9,7 @@ aliases:
 summary: "由法兰克福学派第三代核心学者阿克塞尔·霍耐特提出，主张人类健全人格与能动主体性深植于爱、权利与社会尊严三位一体的主体间相互承认之中，否定或剥夺承认将导致社会异化与物化，为批判当代量化教育规训对师生主体意向性的消解提供了规范哲学基础"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 46
+theory_related_count: 47
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Pedagogical Relation]]"
   - "[[Ontology]]"
   - "[[Instrumental Rationality]]"
+  - "[[Communicative Rationality]]"
   - "[[Pride in Learning]]"
   - "[[Pedagogical Subject]]"
   - "[[Visible Learning]]"
@@ -76,7 +77,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 （承认理论）
@@ -96,7 +97,7 @@ updated: 2026-12-17
 
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** [[Axel Honneth|阿克塞尔·霍耐特]]（[[Axel Honneth]], 1992/1996）出版代表作《承认的斗争：论社会冲突的道德语法》（*The Struggle for Recognition: The Moral Grammar of Social Conflicts*），并在《物化：承认理论的重构》（*Reification: A New Look at an Old Idea*, 2008）中系统阐发承认的原初[[Ontology|本体论]]地位。
-> - **原初问题** 法兰克福学派早期[[Critical Theory|批判理论]]（[[Max Horkheimer|霍克海默]]、[[Theodor Adorno|阿多诺]]）陷入[[Instrumental Rationality|工具理性]]批判的文化绝望，而[[Jürgen Habermas|哈贝马斯]]的交往理性又过度倚重形式化的理想商谈程序；霍耐特致力于寻找一种植根于日常生活道德体验、能够解释人类为何会因受到屈辱与蔑视而发起抗争的实质性规范基础。
+> - **原初问题** 法兰克福学派早期[[Critical Theory|批判理论]]（[[Max Horkheimer|霍克海默]]、[[Theodor Adorno|阿多诺]]）陷入[[Instrumental Rationality|工具理性]]批判的文化绝望，而[[Jürgen Habermas|哈贝马斯]]的[[Communicative Rationality|交往理性]]又过度倚重形式化的理想商谈程序；霍耐特致力于寻找一种植根于日常生活道德体验、能够解释人类为何会因受到屈辱与蔑视而发起抗争的实质性规范基础。
 > - **理论资源与材料** 吸收[[Georg Wilhelm Friedrich Hegel|黑格尔]]《精神[[Phenomenology|现象学]]》关于自我意识必须在对立主体的相互承认中确立的哲学论述、[[George Herbert Mead|乔治·赫伯特·米德]]关于“我”（I）与“客我”（Me）在社会镜照中生成的社会心理学模型，以及唐纳德·温尼科特（Donald Winnicott）关于母婴客体关系与原初信任的精神分析经验观察。
 > - **形成路径** 霍耐特确立了“原初承认先于客体认知”的本体论命题：主体间在情感上的相互倾听与接纳是人类理解客观世界的前置条件；据此提炼出爱、权利与社会尊严三大不可化约的承认维度，并将对这三种承认的剥夺（身体虐待、权利剥夺、侮辱蔑视）界定为社会冲突与道德抗争的根本动力。
 

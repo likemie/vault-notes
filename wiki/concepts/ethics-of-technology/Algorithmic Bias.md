@@ -10,7 +10,7 @@ aliases:
 summary: "算法系统基于历史数据进行训练与参数拟合时，系统性学习、放大并在制度层面固化人类社会既有偏倚、歧视与结构不平等的现象；在人员招聘、司法量刑、信贷审批及同行评审与科研资助分配中展现出显著的放大效应与黑箱治理风险。"
 type: concept
 domain: "ethics-of-technology"
-related_count: 12
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -27,6 +27,9 @@ related_concepts:
   - "[[Status Bias in Peer Review]]"
   - "[[Epistemic Friction]]"
   - "[[Class Size]]"
+  - "[[Technical Code]]"
+  - "[[Enframing]]"
+  - "[[Top-Notch Innovative Talent]]"
 related_theories: []
 related_methods:
   - "[[Supervised Learning]]"
@@ -39,10 +42,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit10]]"
   - "[[Argument_Hardy_2023_CE]]"
+  - "[[Argument_Zhao_2026_EDR]]"
 confidence: high
 status: draft
 created: 2026-11-02
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -126,6 +130,7 @@ updated: 2026-12-12
 > - **2018 — 工业界黑箱招聘折戟** 亚马逊废止基于十年历史数据训练的人工智能招聘系统，确证深度学习算法自动惩罚女性履历，使算法偏倚成为人工智能伦理审查的核心议题。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 239–240)]]
 > - **2020 — 英国全国统考应急评分算法争议** 新冠疫情取消英格兰普通教育高级程度证书统考后，英国资格监管办公室采用的预测算法因纳入学校历史成绩与班级规模参数而偏袒选拔性私立学校（Wakefield, 2020），将既有社会特权延续至未来成绩并迫使政府公开撤回原案。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 7, 13)]]
 > - **2021 — 科学学评价因果转向** 汪大胜与巴拉巴西在科学学体系中系统阐明算法偏倚机制，警告同行评审与科研资助自动化必须警惕指标黑箱化，确立了科学治理工具因果检验与伦理校准的研究方向。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, p. 240)]]
+- **2026 — 人工智能拔尖人才选拔的算法精英主义批判** [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] 剖析机器学习模型（如美国得克萨斯大学曾用于评估博士申请者的 GRADE 算法）与黑箱[[Technical Code|技术代码]]如何将名校标签、性别、地域及阶层偏见编码为选拔规则，导致对非典型成长轨迹人才的隐性排斥。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, pp. 152–154)]]
 
 ---
 
@@ -142,3 +147,4 @@ updated: 2026-12-12
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit10|Wang & Barabási (2021)]] — 结合亚马逊人工智能招聘案例，阐明算法对人类历史偏见的级联放大机制，并系统论述科学学评价工具必须坚持因果分析与伦理校准。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 以 2020 年英格兰疫情统考评分算法争议为例，剖析以学校历史成绩和小班规模为参数的应急模型如何偏袒私立学校并延续既有教育不平等（pp. 7, 13）。
+- [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] — 从技术代码与[[Enframing|数字集置]]视角剖析人工智能辅助[[Top-Notch Innovative Talent|拔尖创新人才]]选拔中的算法精英主义、历史成功模板依赖与数据监管真空，阐明算法偏见传播与追责路径断裂风险。

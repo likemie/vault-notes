@@ -6,7 +6,7 @@ aliases:
 summary: "社会学家 Phillip Brown 提出的核心概念，指在文凭通胀与就业力相对化背景下，大学生将课外活动、实习与自我展示进行精细投资和战略管理以积累相对竞争优势的微观行动机制。"
 type: concept
 domain: "higher-education"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -17,6 +17,7 @@ tags:
   - cultural-capital
   - level/higher-ed
 related_concepts:
+  - "[[Higher Education Massification]]"
   - "[[Credential Inflation]]"
   - "[[Extracurricular Activities]]"
   - "[[Soft Power]]"
@@ -49,13 +50,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-12-13
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Economy of Experience
-> 履历经济学（Economy of Experience，亦称履历资本投资）是英国社会学家[[Phillip Brown|菲利普·布朗]]（Phillip Brown）提出的概念，描述在高等教育大众化与[[Credential Inflation|文凭通胀]]背景下，大学生为了在求职市场中建立相对排位优势，必须有意地、持续地反思和管理自己的大学生活，将课余实践（企业实习、学生工作、志愿服务、海外游学等）进行精细投资、战略布局与系统包装，使之转化为简历上可兑换为雇主认可的履历资本的行动逻辑（Brown, 2013; Brown & Hesketh, 2004; [[Argument_Zheng_2023_ShanghaiSanlian_Ch01|郑雅君, 2023, pp. 76–78]]）。
+> 履历经济学（Economy of Experience，亦称履历资本投资）是英国社会学家[[Phillip Brown|菲利普·布朗]]（Phillip Brown）提出的概念，描述在[[Higher Education Massification|高等教育大众化]]与[[Credential Inflation|文凭通胀]]背景下，大学生为了在求职市场中建立相对排位优势，必须有意地、持续地反思和管理自己的大学生活，将课余实践（企业实习、学生工作、志愿服务、海外游学等）进行精细投资、战略布局与系统包装，使之转化为简历上可兑换为雇主认可的履历资本的行动逻辑（Brown, 2013; Brown & Hesketh, 2004; [[Argument_Zheng_2023_ShanghaiSanlian_Ch01|郑雅君, 2023, pp. 76–78]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** [[Extracurricular Activities|课外实践]]经历的资本化与战略管理，体现为大学生将大学生活全面重塑为致力于简历增值的投资过程。

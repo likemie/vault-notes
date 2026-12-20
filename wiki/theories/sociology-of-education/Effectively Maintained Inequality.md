@@ -9,7 +9,7 @@ aliases:
 summary: "美国社会学家卢卡斯（Lucas）提出的教育分层理论，指出当某一教育阶段的数量普及使优势阶层接近饱和时，不平等将由数量获得差距转向学校声望与学科专业的定性质量分化，从而有效维持阶层优势。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 24
+theory_related_count: 25
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -19,6 +19,7 @@ tags:
   - social-mobility
   - higher-education
 related_concepts:
+  - "[[Higher Education Massification]]"
   - "[[Tracking]]"
   - "[[Educational Level]]"
   - "[[Differentiated Instruction]]"
@@ -52,13 +53,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** 高等教育大众化与普及化进程中教育不平等的动态维系与结构转移机制。
+> - **解释对象** [[Higher Education Massification|高等教育大众化与普及化]]进程中教育不平等的动态维系与结构转移机制。
 > - **理论问题** 回应教育规模扩张必然促进社会流动与机会均等化的[[Modernization Theory|技术功能主义]]预期，解释为何在高校扩招背景下阶层差距未发生实质消解。
 > - **理论类型** 中观社会分层与教育机会流动解释理论。
 > - **知识位置** 承接拉夫特里与豪特（Raftery and Hout）的最大化维持不平等假说（[[Maximally Maintained Inequality]], MMI），构成当代教育社会学解释教育转型期阶层再生产的核心分析支柱。

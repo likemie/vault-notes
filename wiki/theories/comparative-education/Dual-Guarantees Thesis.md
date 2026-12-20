@@ -7,7 +7,7 @@ aliases:
 summary: "特里斯坦·邦内尔提出的国际教育扩张解释模型，主张全球化英语授课学校（GEMIS）在 2017 至 2027 年间的预期翻倍增长，源自需求侧家庭对资本积累与社会区分的“保障”预期与供给侧投资者对低风险收益及国家对经济增长“保障”预期的精准咬合，但这一建立在主观感知之上的基础具有概念弱化与地缘政治脆弱性。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 30
+theory_related_count: 31
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Global Competence]]"
   - "[[Sovereign Wealth Funds]]"
   - "[[GIAC Zone]]"
+  - "[[Higher Education Massification]]"
   - "[[Overeducation]]"
 related_theories:
   - "[[World Society Theory]]"
@@ -123,7 +124,7 @@ updated: 2026-12-21
 > - **适合分析** 解释 2014 年以来非英语国家营利性英语国际学校市场为何在宏观经济波动中持续吸引家庭支付高额学费并吸引跨国金融资本涌入。
 > - **解释不足** 该模型在第一章主要作为全书的宏观理论框架提出，关于需求侧家长心理机制与供给侧私募基金退出周期的具体经验细节尚待后续章节展开；此外，布迪厄源自 1960 年代法国/阿尔及利亚社会的理论工具在套用于英美主导的跨国商业学校时存在潜在的语境张力。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, p. 49)]]
 > - **不能直接推出** 模型的“保障”一词指行动者的主观预期而非客观必然性，不能据此推断所有 GEMIS 投资或升学路径在 2027 年之后均具备长期可持续性。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 44, 47–48)]]
-> - **长期断裂机制** 即使短期供需咬合强劲，该平台仍面临三重结构性动摇风险：其一，“国际学校”概念持续模糊使投资者与缅甸等进口国难以辨识投资标的；其二，[[GIAC Zone|GIAC 地带]]高度暴露于油价冲击、2017 年卡塔尔危机等地缘动荡及中国城乡教育鸿沟引发的潜在社会怨恨；其三，高端毕业生高度集中流向巴斯大学等少数西方名校，而名校本科招生放缓遇上生源翻倍预期，叠加高等教育大众化下的“精英过剩”（Turchin, 2016）与[[Overeducation|过度教育]]现象（Mok, 2016; Ge et al., 2017），可能瓦解“入读即可稳获名校与体面工作”的升学承诺。[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, pp. 122–123, 128–129)]]
+> - **长期断裂机制** 即使短期供需咬合强劲，该平台仍面临三重结构性动摇风险：其一，“国际学校”概念持续模糊使投资者与缅甸等进口国难以辨识投资标的；其二，[[GIAC Zone|GIAC 地带]]高度暴露于油价冲击、2017 年卡塔尔危机等地缘动荡及中国城乡教育鸿沟引发的潜在社会怨恨；其三，高端毕业生高度集中流向巴斯大学等少数西方名校，而名校本科招生放缓遇上生源翻倍预期，叠加[[Higher Education Massification|高等教育大众化]]下的“精英过剩”（Turchin, 2016）与[[Overeducation|过度教育]]现象（Mok, 2016; Ge et al., 2017），可能瓦解“入读即可稳获名校与体面工作”的升学承诺。[[Argument_Bunnell_2019_Emerald_Ch05|(Bunnell, 2019, Ch. 5, pp. 122–123, 128–129)]]
 
 ---
 

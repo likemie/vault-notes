@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 8
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 18
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1933"
 died: "2018"
 lifespan: "1933–2018"
@@ -23,9 +23,17 @@ tags:
   - school/frankfurt-school
   - region/germany
 related_concepts:
-  - "[[Aesthetic Idea]]"
+  - "[[Epistemology]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[Aesthetic Intuition]]"
+  - "[[Positivism]]"
+  - "[[Aesthetic Idea]]"
+  - "[[Creativity]]"
+  - "[[Discourse]]"
+  - "[[Communicative Rationality]]"
 related_theories:
+  - "[[Critical Theory]]"
+  - "[[Post-structuralism]]"
   - "[[Adorno's Aesthetics]]"
 related_methods: []
 related_instruments: []
@@ -34,21 +42,23 @@ related_persons:
   - "[[Jürgen Habermas]]"
   - "[[Immanuel Kant]]"
 related_facts:
+  - "[[Philosophy of Art]]"
   - "[[Aesthetic Theory]]"
+  - "[[Critique of Judgment]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 德国当代哲学家，法兰克福学派第二代核心思想家之一，曾先后任教于康斯坦茨大学、新社会研究学院与柏林自由大学。
-> - **核心角色** 作为阿多诺与哈贝马斯的学术助手与直接继承者，韦尔默在认识论、语言哲学与后形而上学美学领域架起了批判理论与英美分析哲学、后结构主义对话的桥梁。
-> - **代表贡献** 深入阐发批判社会理论与科学哲学关系，并在 1983 年法兰克福国际阿多诺大会上提出关于审美直观与哲学阐释互补性的经典理论诊断。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 205, 243 n.25)]]
+> - **核心角色** 作为[[Theodor Adorno|阿多诺]]与[[Jürgen Habermas|哈贝马斯]]的学术助手与直接继承者，韦尔默在[[Epistemology|认识论]]、语言哲学与后形而上学[[Philosophical Aesthetics|美学]]领域架起了[[Critical Theory|批判理论]]与英美分析哲学、[[Post-structuralism|后结构主义]]对话的桥梁。
+> - **代表贡献** 深入阐发批判社会理论与科学哲学关系，并在 1983 年法兰克福国际阿多诺大会上提出关于[[Aesthetic Intuition|审美直观]]与哲学阐释互补性的经典理论诊断。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 205, 243 n.25)]]
 
 > [!citation-card] 韦尔默论审美直观与哲学思想的辩证中介
 > 正如盲目附着于缺乏理性的审美直观，空洞亦附着于脱离直观的哲学思想中介；艺术阐释既揭示真理，又完整守护着作品永恒的谜题特征。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Wellmer, 1983 / Hammermeister, 2002, p. 205, 243 n.25)]]
@@ -60,18 +70,18 @@ updated: 2026-12-07
 > [!timeline] 生平与学术历程
 > - **1933** 出生于德国贝尔格施莱斯维希，早年学习数学与物理学，后转向哲学与社会学研究。
 > - **1966** 在法兰克福大学获得哲学博士学位，曾担任[[Theodor Adorno|阿多诺]]与[[Jürgen Habermas|哈贝马斯]]的研究助手。
-> - **1969** 出版《批判社会理论与实证主义》，反思实证主义方法论对社会批判维度的遮蔽。
+> - **1969** 出版《批判社会理论与[[Positivism|实证主义]]》，反思实证主义方法论对社会批判维度的遮蔽。
 > - **1983** 在法兰克福阿多诺大会发表《真理、假象与和解：阿多诺对现代性的审美救赎》，系统重估法兰克福学派美学遗产。
-> - **1990–2001** 担任柏林自由大学哲学系讲座教授，拓展后现代性伦理学与艺术哲学研究。
+> - **1990–2001** 担任柏林自由大学哲学系讲座教授，拓展后现代性伦理学与[[Philosophy of Art|艺术哲学]]研究。
 > - **2018** 逝世于德国柏林。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 205, 243 n.25)]]
 
 ---
 
 > [!work-line] 主要代表著作
 > - **1969 — *Kritische Gesellschaftstheorie und Positivismus***（《批判社会理论与实证主义》） 探讨法兰克福学派方法论，批判实证主义对社会批判潜能的规训。
-> - **1983 — *Wahrheit, Schein, Versöhnung: Adornos ästhetische Rettung der Moderne***（《真理、假象与和解：阿多诺对现代性的审美救赎》） 阐明阿多诺真理内容学说对康德审美理念的创造性继承与当代转化。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 205, 243 n.25)]]
-> - **1986 — *Zur Dialektik von Moderne und Postmoderne***（《论现代与后现代的辩证法》） 探讨现代性批判话语与交往理性视域下的后现代美学。
-> - **1993 — *Endspiele: Die Versöhnung von Vernunft und Einbildungskraft***（《终局：理性与想象力的和解》） 集中建构其关于艺术自律、语言游戏与民主商谈的当代美学理论。
+> - **1983 — *Wahrheit, Schein, Versöhnung: Adornos ästhetische Rettung der Moderne***（《真理、假象与和解：阿多诺对现代性的审美救赎》） 阐明阿多诺真理内容学说对[[Immanuel Kant|康德]][[Aesthetic Idea|审美理念]]的[[Creativity|创造性]]继承与当代转化。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 205, 243 n.25)]]
+> - **1986 — *Zur Dialektik von Moderne und Postmoderne***（《论现代与后现代的辩证法》） 探讨现代性批判[[Discourse|话语]]与[[Communicative Rationality|交往理性]]视域下的后现代美学。
+> - **1993 — *Endspiele: Die Versöhnung von Vernunft und Einbildungskraft***（《终局：理性与想象力的和解》） 集中建构其关于艺术自律、语言游戏与民主商谈的当代[[Aesthetic Theory|美学理论]]。
 
 ---
 
@@ -92,8 +102,8 @@ updated: 2026-12-07
 ---
 
 > [!person-network] 理论关系网络
-> - **学术导师** [[Theodor Adorno|西奥多·阿多诺]]、[[Jürgen Habermas|于尔根·哈贝马斯]] — 批判理论第一代领袖与第二代理论领航人，韦尔默思想的培育者与深度学术同道。
-> - **思想渊源** [[Immanuel Kant|伊曼努尔·康德]] — 激活其《判断力批判》中的审美理念与无概念直观，修正阿多诺可能滑向的概念独断论。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 205)]]
+> - **学术导师** [[Theodor Adorno|西奥多·阿多诺]]、于尔根·哈贝马斯 — 批判理论第一代领袖与第二代理论领航人，韦尔默思想的培育者与深度学术同道。
+> - **思想渊源** [[Immanuel Kant|伊曼努尔·康德]] — 激活其《[[Critique of Judgment|判断力批判]]》中的审美理念与无概念直观，修正阿多诺可能滑向的概念独断论。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 205)]]
 
 ---
 

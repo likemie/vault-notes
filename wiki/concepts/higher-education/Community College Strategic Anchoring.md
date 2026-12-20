@@ -10,7 +10,7 @@ aliases:
 summary: "指将覆盖大众的高等教育与社区学院网络深度嵌入区域重大先进制造产业集聚区，通过设备共建、定制实训与学分互认构筑国家战略技能基底的发展模式。"
 type: concept
 domain: "higher-education"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ tags:
   - regional-economics
 related_concepts:
   - "[[Industrial Commons]]"
+  - "[[Higher Education Massification]]"
   - "[[University-Industry Collaboration]]"
   - "[[Research Universities]]"
   - "[[Curriculum Alignment]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -51,7 +52,7 @@ updated: 2026-12-08
 > **社区学院战略产业锚定模式（Community College Strategic Anchoring / Regional Skill Hub Model）** 是指将覆盖广泛大众的公立社区学院与地方高等教育网络，深度嵌合于国家战略性先进制造基地与区域高科技产业集群的发展路径；通过引入产业端先进制造设备捐赠、校企联合开发开放式模块化技术员课程，以及打通短期资格培训与学位教育的学分立交桥，将地方教育机构重塑为支撑国家[[Industrial Commons|产业公地]]与技术供应链的区域技能枢纽。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 53–55)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 指向高等教育大众化机构（社区学院）与区域战略性资本密集型产业之间的空间集聚与功能共生机制。
+> - **含义** 指向[[Higher Education Massification|高等教育大众化]]机构（社区学院）与区域战略性资本密集型产业之间的空间集聚与功能共生机制。
 > - **用途** 帮助理解如何激活占全美本科生 40% 的社区学院存量资源，弥补先进制造领域高技能技术员（Technician）的巨大供给缺口。
 > - **边界** 聚焦于战略性物理制造与工程技能领域，强调实体设备与车间实操，不同于单纯以通识转学为导向的传统社区学院文理教育模式。
 

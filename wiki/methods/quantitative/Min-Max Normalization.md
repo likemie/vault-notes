@@ -9,7 +9,7 @@ summary: "通过线性变换将数值指标按最小值与最大值映射到统�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 11
+method_related_count: 12
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Socioeconomic Status]]"
 related_theories: []
 related_methods:
+  - "[[Composite Index Construction]]"
   - "[[Principal Component Analysis]]"
   - "[[Data Transformation]]"
 related_instruments: []
@@ -50,7 +51,7 @@ updated: 2026-12-21
 
 > [!method-scope] 方法范围
 > - **测量或估计对象** 具有不同量纲、单位或数量级的连续型数值指标。
-> - **问题类型** 数据预处理、量纲统一、特征缩放与综合评价指数构建。
+> - **问题类型** 数据预处理、量纲统一、特征缩放与[[Composite Index Construction|综合评价指数构建]]。
 > - **[[Unit of Analysis|分析单位]]** 国家、地区、机构或个体观测记录。
 > - **输入数据** 至少包含两个不同取值的数值型指标序列。
 > - **输出形式** 落入 $[0, 1]$（或指定目标区间 $[a, b]$）的无量纲标准化得分。

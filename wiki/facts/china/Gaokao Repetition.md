@@ -14,9 +14,9 @@ subtype: event
 region: "china"
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 6
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 12
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
 tags:
   - fact/event
@@ -26,34 +26,40 @@ tags:
   - social-stratification
   - rural-education
 related_concepts:
+  - "[[Higher Education Massification]]"
   - "[[Credential Inflation]]"
   - "[[Opportunity Structure]]"
+  - "[[Educational Level]]"
   - "[[Hopelessness in Schooling]]"
   - "[[Examination-Oriented Education]]"
+  - "[[Phronesis]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Fieldwork]]"
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[Gaokao]]"
+  - "[[Higher Education Expansion in China 1999]]"
+  - "[[Double First-Class Initiative]]"
 related_arguments:
   - "[[Argument_Xie_2017_PKUER]]"
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
 
 > [!claim] 核心定性
-> 高考复读是中国高等教育大众化与严苛文凭分层格局下，由高利害选拔体制衍生出的制度化应试再竞争实践。考生在当年高考录取结果不理想时主动放弃就读，通过付出一年额外时间、心理压力与经济成本重温高三课程以博取更高层级的大学文凭；在县域社会中，复读进一步组织化为规模庞大的专门高考复读学校。[[Argument_Xie_2017_PKUER|(谢爱磊, 2017, pp. 98, 103)]]
+> [[Gaokao|高考]]复读是中国[[Higher Education Massification|高等教育大众化]]与严苛文凭分层格局下，由高利害选拔体制衍生出的制度化应试再竞争实践。考生在当年高考录取结果不理想时主动放弃就读，通过付出一年额外时间、心理压力与经济成本重温高三课程以博取更高层级的大学文凭；在县域社会中，复读进一步组织化为规模庞大的专门高考复读学校。[[Argument_Xie_2017_PKUER|(谢爱磊, 2017, pp. 98, 103)]]
 
 > [!event-context] 事件背景
-> - **时间跨度 / 地理范围** 贯穿 1977 年高考恢复以来的整个现代教育史，并在 1999 年高校大扩招后演变为高度产业化、县域集聚化的全国性现象，尤其在中西部高考生源大省（安徽、河南、四川、江西等）尤为突出。
+> - **时间跨度 / 地理范围** 贯穿 1977 年高考恢复以来的整个现代教育史，并在 1999 年[[Higher Education Expansion in China 1999|高校大扩招]]后演变为高度产业化、县域集聚化的全国性现象，尤其在中西部高考生源大省（安徽、河南、四川、江西等）尤为突出。
 > - **核心当事群体** 高考考分处于公办本科与民办三本、大专交界处的学生及其家庭，专门从事复读培训的民办学校或借壳办学的公立高中教师团队。
 > - **深层制度背景** 中国高等教育分层体系下公办优质院校与民办独立学院在财政拨款、社会声誉及就业准入门槛上的巨大鸿沟；民办三本与高职每年高达上万元的学杂费远超底层家庭年收入承受极限。
-> - **劳动力市场驱动** 劳动力市场中对第一学历（“双一流”、全日制公办本科）的刚性把关，导致缺乏关系资本的普通文凭持有者面临严重的毕业失业风险。
+> - **劳动力市场驱动** 劳动力市场中对第一学历（“[[Double First-Class Initiative|双一流]]”、全日制公办本科）的刚性把关，导致缺乏关系资本的普通文凭持有者面临严重的毕业失业风险。
 
 ---
 
@@ -61,7 +67,7 @@ updated: 2026-11-19
 > - **1977** 高考恢复初期，允许往届生、知识青年与应届生同台竞争，确立了高考复读的合法性基础。
 > - **1999** 高等教育扩招启动，高校录取率大幅攀升的同时拉开了本科与专科、公办与民办之间的文凭阶梯级差。
 > - **2002** 教育部发文严禁全国公办普通高中举办复读班或招收复读生，促使复读生源迅速向少数专门复读学校或民办性质的补习基地集中。
-> - **2015** 谢爱磊中县田野调查记录表明，全县 5,300 名本科上线考生中，单单一所专门高考复读学校贡献了 2,200 人（占比高达 41.5%），展现出惊人的县域复读集聚效应。[[Argument_Xie_2017_PKUER|(谢爱磊, 2017, p. 98)]]
+> - **2015** 谢爱磊中县[[Fieldwork|田野调查]]记录表明，全县 5,300 名本科上线考生中，单单一所专门高考复读学校贡献了 2,200 人（占比高达 41.5%），展现出惊人的县域复读集聚效应。[[Argument_Xie_2017_PKUER|(谢爱磊, 2017, p. 98)]]
 > - **2020 至今** 新高考赋分制改革与各省进一步严管公办学校占用公共资源招收复读生，但复读学校依然在激烈的高考升学率竞争中占据核心席位。
 
 ---
@@ -101,11 +107,11 @@ updated: 2026-11-19
 > |:-----|:-----|:-----|
 > | [[Gaokao]] | 事实 | 高考全国统一制度构成了复读行为发生与循环的上位制度母体。 |
 > | [[Credential Inflation]] | 概念 | 普通本专科文凭严重贬值促使考生放弃当年录取、转向复读冲刺名校。 |
-> | [[Opportunity Structure]] | 概念 | 复读是底层家庭在高等教育阶梯化与就业门槛严苛的客观机会结构下的能动防御策略。 |
+> | [[Opportunity Structure]] | 概念 | 复读是底层家庭在高等[[Educational Level\|教育阶梯]]化与就业门槛严苛的客观机会结构下的能动防御策略。 |
 > | [[Hopelessness in Schooling]] | 概念 | 放弃就读高昂民办高校选择复读，体现了底层行动者对就学沉没风险的主动防范。 |
 > | [[Examination-Oriented Education]] | 概念 | 复读学校的封闭集训体现了应试教育模式在组织形态与行为规训上的极端延伸。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 提供中县专门高考复读学校贡献全县 41.5% 本科上线的田野数据，并结合单亲父亲（FM14）的求学账本，论证高考复读作为农村弱势群体对冲高额学费与文凭贬值风险的防御性实践理性（pp. 98, 103）。
+> - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 提供中县专门高考复读学校贡献全县 41.5% 本科上线的田野数据，并结合单亲父亲（FM14）的求学账本，论证高考复读作为农村弱势群体对冲高额学费与文凭贬值风险的防御性[[Phronesis|实践理性]]（pp. 98, 103）。

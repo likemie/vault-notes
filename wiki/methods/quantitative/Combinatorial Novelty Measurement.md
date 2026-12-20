@@ -10,7 +10,7 @@ summary: "由 Brian Uzzi et al. (2013) 开创的文献计量学量化测度方�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 24
+method_related_count: 25
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Construct Validity]]"
   - "[[Heterogeneity]]"
   - "[[Convergent and Discriminant Validity]]"
+  - "[[Technical Code]]"
   - "[[Typicality]]"
   - "[[Creativity]]"
   - "[[Paradigm]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-12-13
+updated: 2026-12-21
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-12-13
 > [!method-stack] 方法层级
 > - **上位方法** [[Bibliometric Analysis|文献计量学]]与复杂[[Network Analysis|网络分析]]方法。
 > - **前置步骤** 期刊名称规范化与消歧、全库二部图网络构建、年度随机重连（degree-preserving bipartite randomization）。
-> - **变体与扩展** 关键词组合新颖性测度（基于申请书或摘要关键词共现）、专利技术代码分类对（CPC/IPC co-occurrence）组合测度。
+> - **变体与扩展** 关键词组合新颖性测度（基于申请书或摘要关键词共现）、专利[[Technical Code|技术代码]]分类对（CPC/IPC co-occurrence）组合测度。
 
 > [!dev-timeline] 方法演变
 > - **2001 — 技术专利发明组合测度初探** [[Lee Fleming|弗莱明]]（Lee Fleming）利用[[United States Patent and Trademark Office|美国专利局]]技术分类号的首次组合频度，初步测定发明专利的重组不确定性。[[Argument_Wang_Barabasi_2021_Cambridge_Unit08|(Wang & Barabási, 2021, p. 191)]]

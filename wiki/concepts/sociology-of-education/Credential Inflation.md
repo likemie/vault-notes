@@ -7,7 +7,7 @@ aliases:
 summary: "社会学家 Randall Collins 提出的核心概念，指高等教育规模扩张导致文凭总量过剩后，文凭作为兑换职业地位的通货价值发生萎缩，推动雇主筛选标准向更高学历层级与软实力包装转移的宏观机制。"
 type: concept
 domain: "sociology-of-education"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Employability]]"
   - "[[Social Engagement]]"
   - "[[Performance Capital]]"
+  - "[[Higher Education Massification]]"
   - "[[Educational Expectations]]"
   - "[[Paradigm]]"
   - "[[Hopelessness in Schooling]]"
@@ -142,7 +143,7 @@ updated: 2026-12-21
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **通货萎缩命题** | 文凭供给过量导致文凭作为职业通货的交换价值萎缩，引发用人门槛水涨船高 | 高等教育大众化扩张、劳动力市场学历溢价缩水 | Randall Collins (1979); 胡瑞文等 (2014) |
+> | **通货萎缩命题** | 文凭供给过量导致文凭作为职业通货的交换价值萎缩，引发用人门槛水涨船高 | [[Higher Education Massification\|高等教育大众化]]扩张、劳动力市场学历溢价缩水 | Randall Collins (1979); 胡瑞文等 (2014) |
 > | **质性转移命题（EMI）** | 数量普及促使优势阶层将竞争重心转移至院校声望与更高学位层级 | 重点高校溢价、推免与考研热潮、专业壁垒 | Samuel R. Lucas (2001); [[Argument_Zheng_2023_ShanghaiSanlian_Ch01\|郑雅君 (2023)]] |
 > | **防御性退守命题** | 文凭通胀与沉没成本促使缺乏社会资本的底层群体调低[[Educational Expectations\|教育期望]]并及早退出 | 农村底层家庭、普通高校文凭贬值与教育投资风险权衡 | [[Argument_Xie_2017_PKUER\|谢爱磊 (2017)]] |
 

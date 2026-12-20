@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 13
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -36,6 +36,7 @@ related_instruments:
   - "[[ETS Proficiency Profile]]"
 related_persons: []
 related_facts:
+  - "[[Land-Grant Colleges]]"
   - "[[United States Department of Education]]"
   - "[[Spellings Report]]"
   - "[[Council for Aid to Education]]"
@@ -45,13 +46,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
 
 > [!policy-context] 政策背景
-> - **发布时间 / 发布主体** 2007 年由美国公立与赠地大学协会（APLU）与美国州立大学与学院协会（AASCU）联合发布。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 25)]]
+> - **发布时间 / 发布主体** 2007 年由美国公立与[[Land-Grant Colleges|赠地大学]]协会（APLU）与美国州立大学与学院协会（AASCU）联合发布。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 25)]]
 > - **适用地区 / 对象** 全美公立四年制高等院校、大学本科生与社会公众。
 > - **问题背景** 2006 年[[United States Department of Education|美国联邦教育部]]发布《[[Spellings Report\|斯佩林斯报告]]》（Spellings Report），猛烈抨击高等教育缺乏透明度与质量问责，要求高校向公众证明本科教育的真实“增值（VALUE-Added）”。
 > - **制度位置** 高校主动发起以抵御联邦政府强制刚性问责干预的行业自律与透明化行动。

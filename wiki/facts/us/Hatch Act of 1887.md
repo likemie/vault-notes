@@ -9,7 +9,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 5
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -25,6 +25,7 @@ related_methods: []
 related_persons: []
 related_facts:
   - "[[Morrill Land-Grant Act of 1862]]"
+  - "[[Land-Grant Colleges]]"
   - "[[Smith Lever Act of 1914]]"
   - "[[Bayh-Dole Act of 1980]]"
 related_arguments:
@@ -32,11 +33,11 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-27
-updated: 2026-10-30
+updated: 2026-12-21
 ---
 
 > [!info] 内容
-Hatch Act of 1887 是美国联邦立法，在 [[Morrill Land-Grant Act of 1862|Morrill Act]]（1862）建立的赠地大学体系中进一步设立了农业实验站（agricultural experiment stations），直接服务于农场和食品加工者（farms and food processors）（[[Argument_Boccanfuso_Hall_2025_OrgStrategy|Boccanfuso & Hall, 2025b, p.51]]）。
+Hatch Act of 1887 是美国联邦立法，在 [[Morrill Land-Grant Act of 1862|Morrill Act]]（1862）建立的[[Land-Grant Colleges|赠地大学]]体系中进一步设立了农业实验站（agricultural experiment stations），直接服务于农场和食品加工者（farms and food processors）（[[Argument_Boccanfuso_Hall_2025_OrgStrategy|Boccanfuso & Hall, 2025b, p.51]]）。
 
 Hatch Act 的意义在于：它比 [[Morrill Land-Grant Act of 1862|Morrill Act]]（赠地大学的实践教育使命）更进一步，在大学内部建立了直接面向产业需求的制度化研发机构。如果说 Morrill Act 的核心是"教"，Hatch Act 的核心是"研"——而且是直接服务于农业和制造业现代化的应用研究。
 

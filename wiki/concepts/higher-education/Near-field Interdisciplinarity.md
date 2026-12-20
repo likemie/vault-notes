@@ -10,10 +10,10 @@ aliases:
 summary: "学者在认知范畴、概念工具与研究方法具有高度亲和性的邻近学科之间开展转轨与交叉融合的创新模式；以方法迁移与工具外溢为核心驱动力，构成重大原始创新的主导跨学科形态。"
 type: concept
 domain: "higher-education"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/higher-education
   - theme/interdisciplinarity
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Champ]]"
   - "[[Paradigm]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Big Science]]"
   - "[[Original Innovation Capability]]"
   - "[[Commensuration]]"
@@ -48,13 +49,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-14
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Near-field Interdisciplinarity
-> 邻近学科交叉（Near-[[Champ|field]] Interdisciplinarity，亦称近缘跨界或近场交叉）指科研人员在概念体系、思维[[Paradigm|范式]]或实验技术具有紧密关联性与认知亲和性的相邻学科门类之间开展的研究转向与知识融合活动。在拔尖创新人才培养与科学突破机制中，跨学科实践严格遵循知识可联通、方法可迁移的近缘演进规律，表现出深度的认知亲和性与工具依赖性；研究者依靠在母学科淬炼的严密方法论工具向相邻学科未知前沿领域渗透，从而孕育出重[[Big Science|大科学]]突破。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 33–34)]]
+> 邻近学科交叉（Near-[[Champ|field]] Interdisciplinarity，亦称近缘跨界或近场交叉）指科研人员在概念体系、思维[[Paradigm|范式]]或实验技术具有紧密关联性与认知亲和性的相邻学科门类之间开展的研究转向与知识融合活动。在[[Top-Notch Innovative Talent|拔尖创新人才]]培养与科学突破机制中，跨学科实践严格遵循知识可联通、方法可迁移的近缘演进规律，表现出深度的认知亲和性与工具依赖性；研究者依靠在母学科淬炼的严密方法论工具向相邻学科未知前沿领域渗透，从而孕育出重[[Big Science|大科学]]突破。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 33–34)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 强调跨学科转轨的知识基础依赖于学科间的认知邻近性（Cognitive Proximity），以硬核方法论技术向邻近问题的溢出渗透为特征。

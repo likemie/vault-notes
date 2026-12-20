@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 25
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Credential Inflation]]"
   - "[[Hypothesis]]"
+  - "[[Higher Education Massification]]"
   - "[[Social Engagement]]"
   - "[[Academic Achievement]]"
   - "[[Student Engagement]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -92,7 +93,7 @@ updated: 2026-11-19
 ---
 
 > [!person-thesis] 主张一｜知识经济时代的就业力是建立在比较与排序之上的相对概念，而非个体的绝对技术禀赋
-> 布朗批判主流人力资本理论将就业能力视作个体单向技术储备的假定，论证高等教育普及化使得文凭发生普遍贬值，沦为求职中的基准敲门砖。毕业生的实际就业机会取决于其在竞争队列中的相对位次；面对海量持有同等学历的竞争者，雇主转向考核求职者对过往经历、性格特质与自我认同的个性化管理与战略性呈现。[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(Brown & Hesketh, 2004；郑雅君, 2023, 第四章)]]
+> 布朗批判主流人力资本理论将就业能力视作个体单向技术储备的假定，论证[[Higher Education Massification|高等教育普及化]]使得文凭发生普遍贬值，沦为求职中的基准敲门砖。毕业生的实际就业机会取决于其在竞争队列中的相对位次；面对海量持有同等学历的竞争者，雇主转向考核求职者对过往经历、性格特质与自我认同的个性化管理与战略性呈现。[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(Brown & Hesketh, 2004；郑雅君, 2023, 第四章)]]
 >
 > > [!thesis-quote] 《人才管理的误区》（2004）
 > > 在知识经济和高等教育大众化的时代背景下，高校毕业生的就业力成了一个建立在比较和排序之上的相对概念。毕业证书只是就业中的敲门砖，求职者还需要对自己的过往经历、个人品质、甚至性格和自我认同进行一系列管理和展现，才能获得雇主的青睐。[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(Brown & Hesketh, 2004；引自 郑雅君, 2023, 第四章)]]

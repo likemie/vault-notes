@@ -10,9 +10,9 @@ aliases:
 summary: "18世纪欧洲以理性批判、经验科学、世俗化与普遍人权为核心的现代性开创运动，主张摆脱未成熟状态，将公共教育确立为培育自主公民、重构公共领域与推进立宪法权的本体机制；同时通过消解神权王权合法性催生世俗主权想象，当代延伸至科学实践的理性证据协商与实质伦理重构。"
 type: concept
 domain: "educational-philosophy"
-related_count: 74
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 88
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/enlightenment
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Emergence]]"
   - "[[The Sublime]]"
   - "[[Dynastic Realm]]"
+  - "[[Instrumental Rationality]]"
   - "[[Epistemology]]"
   - "[[Scientific Method]]"
   - "[[Grand Theory]]"
@@ -53,11 +54,15 @@ related_concepts:
   - "[[Scientific Literacy]]"
   - "[[General Education]]"
   - "[[Discourse]]"
+  - "[[Communicative Rationality]]"
   - "[[Practical Epistemology]]"
+  - "[[Technopole]]"
   - "[[State Educational Sovereignty]]"
   - "[[Bildung]]"
   - "[[Modular Nationalism]]"
   - "[[Creole Nationalism]]"
+  - "[[Geisteswissenschaftliche Pädagogik]]"
+  - "[[Allgemeine Pädagogik]]"
 related_persons:
   - "[[Marc-Antoine Jullien]]"
   - "[[Immanuel Kant]]"
@@ -72,12 +77,17 @@ related_persons:
   - "[[Andreas Kazamias]]"
   - "[[John Rawls]]"
   - "[[Lee Kuan Yew]]"
+  - "[[Max Horkheimer]]"
   - "[[Theodor Adorno]]"
   - "[[Stanford School]]"
   - "[[Immanuel Wallerstein]]"
   - "[[Robert Arnove]]"
   - "[[John W. Meyer]]"
   - "[[Alexander Karp]]"
+  - "[[Wilhelm Dilthey]]"
+  - "[[Herman Nohl]]"
+  - "[[Johann Friedrich Herbart]]"
+  - "[[Wilhelm Flitner]]"
 related_arguments:
   - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
   - "[[Argument_Kelly_Licona_2018_EpistemicPractices]]"
@@ -87,6 +97,8 @@ related_arguments:
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
+  - "[[Argument_Seddon_2023_CE]]"
+  - "[[Argument_Peng_2024_JES]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
 related_theories:
   - "[[Postmodernism]]"
@@ -101,10 +113,12 @@ related_methods:
   - "[[Observation Method]]"
 related_facts:
   - "[[Common School Movement]]"
+  - "[[Dialectic of Enlightenment]]"
+  - "[[German Movement]]"
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -128,7 +142,7 @@ updated: 2026-12-17
 > *The nation is imagined as sovereign because the concept was born in an age in which Enlightenment and Revolution were destroying the legitimacy of the divinely-ordained, hierarchical [[Dynastic Realm|dynastic realm]].*
 
 > [!boundary]- 概念边界
-> - 不等于工具理性绝对膨胀（Instrumental Rationality） — 工具理性将理性降格为追求功利效率的技术算计；启蒙理性包含价值反思、道德自律、普遍人权与批判自由的实质规范维度。
+> - 不等于[[Instrumental Rationality|工具理性]]绝对膨胀（Instrumental Rationality） — 工具理性将理性降格为追求功利效率的技术算计；启蒙理性包含价值反思、道德自律、普遍人权与批判自由的实质规范维度。
 > - 不等于虚无主义的激进暴动 — 启蒙运动追求依托宪政法治与理性教育建设良好社会秩序；教育必须成为暴力冲突与野蛮战争的理性替代方案。
 > - 不等于包揽全人类的无界乌托邦 — 启蒙理性虽主张普遍人权与永久和平，但在政治形态上催生的是有限且享有主权的民族国家共同体，而非无边界的全球统一帝国。
 
@@ -247,9 +261,9 @@ updated: 2026-12-17
 > - **18世纪末 — 神权王朝解体与世俗连续性追寻** 启蒙运动消解了神圣王朝统治的形而上学合法性与宗教救赎，促使政治合法性向世俗主权转移，并催生将必死宿命转化为国家政治命运的民族想象。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, p. 7)]][[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, pp. 10–12)]] 与此同时，18世纪末欧陆启蒙自然哲学催生了人种与气候退化偏见，而美洲土生白人统治精英则高度工具化地筛选吸收启蒙自由主权[[Discourse|话语]]，借法理平权消除黑奴与从属阶级暴动威胁。[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, pp. 47–49, 58–60)]]
 > - **1790s–1830s — 大革命法制试验与比较教育现代主义发端** 孔多塞与塔列朗起草国民公学法案；朱利安发表《比较教育工作计划》（1817），将启蒙理性转化为准[[Observation Method|科学观察]]表与[[Perpetual Peace|永久和平]]蓝图；普鲁士聚芬草案（1819）与法国基佐法案（1833）将启蒙教育权法典化；奠定比较教育第一代的启蒙哲学地基。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 11–14, 26–29)]]；[[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a, pp. 139–141)]]
 > - **1830s–1860s — 北美[[Common School Movement|公学运动]]与世俗公民体制确立** [[Horace Mann|霍勒斯·曼]]领导马萨诸塞州公学运动，将启蒙理性落地为公共税收维持、面向全体平民的非宗派世俗公立学校。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 31–34)]]
-> - **20世纪中叶 — 启蒙辩证法反思与极权主义批判** 霍克海默与[[Theodor Adorno|阿多诺]]在《启蒙辩证法》（1947）中深刻反思工具理性异化，指出盲目崇拜技术算计与控制自然会导致启蒙走向神话反面。
+> - **20世纪中叶 — [[Dialectic of Enlightenment|启蒙辩证法]]反思与极权主义批判** [[Max Horkheimer|霍克海默]]与[[Theodor Adorno|阿多诺]]在《启蒙辩证法》（1947）中深刻反思工具理性异化，指出盲目崇拜技术算计与控制自然会导致启蒙走向神话反面。
 > - **20世纪后半叶 — 启蒙理性的世界文化扩散与世界体系批判** [[Stanford School|斯坦福新制度主义学派]]（Meyer et al., 1997）将战后全球大众教育普及与公民权扩展追溯至源自启蒙理性的普遍[[Cultural Models|文化模型]]扩散；而[[Immanuel Wallerstein|沃勒斯坦]]与[[Robert Arnove|阿诺夫]]（1980, 2009）等现实主义学者则批判其掩盖了资本主义世界经济中核心对边缘的剩余剥削与依附固化。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 101–106)]]
-> - **20世纪末 — [[Jürgen Habermas|哈贝马斯]]坚守交往理性与未完成的现代性工程** 哈贝马斯提出交往行动理论与宪政爱国主义，主张通过主体间无强迫的理性商谈守护启蒙的批判解放潜能，坚守现代性是一项未完成的崇高工程。
+> - **20世纪末 — [[Jürgen Habermas|哈贝马斯]]坚守[[Communicative Rationality|交往理性]]与未完成的现代性工程** 哈贝马斯提出交往行动理论与宪政爱国主义，主张通过主体间无强迫的理性商谈守护启蒙的批判解放潜能，坚守现代性是一项未完成的崇高工程。
 > - **21世纪初 — 科学[[Practical Epistemology|实践认识论]]与公共民主审议素养** [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] 结合当代科学实践研究，将启蒙理性的公共运用落实到科学教育视阈中以证据评估与理性说服为核心的微观[[Epistemic Practices|认识论实践]]，服务于现代民主公共生活。
 > - **2020年代 — 科技共和国视阈下的启蒙反思与实质美德重铸** [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|Karp & Zamiska (2025)]] 结合列奥·施特劳斯政治哲学，批判启蒙科学中立在当代异化为[[Technological Agnosticism|技术不可知论]]与文化虚无主义，倡导以儒家[[Junzi|君子]]美德与国民[[Civic Rituals|公民仪式]]重铸现代技术文明的价值锚桩（pp. 214–218）。
 > - **2023 年 — 人类世对启蒙人类例外论的反思** [[Argument_Seddon_2023_CE|Seddon (2023)]] 批判启蒙现代性中关于最佳路径与追求最优的例外论假设将人类置于其他有情生命之上并分裂集体行动主体，主张在人类世转向融合科学、人文与传播的行星认识论与支持他者（pp. 437, 439, 452–453）。
@@ -260,7 +274,7 @@ updated: 2026-12-17
 >
 > > [!axis] 理性解放潜能 vs 工具理性统治与启蒙辩证异化
 > > - **启蒙捍卫派（Kant; Habermas）** 坚定理性是人类克服专制压迫与摆脱蒙昧的唯一可靠工具，主张通过健全的公共领域交往商谈修复现代性缺陷。
-> > - **[[Critical Theory|批判理论]]与法兰克福学派（Horkheimer & Adorno）** 深刻警示启蒙理性极易退化为纯粹手段-目的的工具理性，沦为官僚统治、资本宰制与科技极权操纵人性的冷酷机器。
+> > - **[[Critical Theory|批判理论]]与法兰克福学派（Horkheimer & Adorno）** 深刻警示启蒙理性极易退化为纯粹手段-目的的工具理性，沦为官僚统治、资本宰制与[[Technopole|科技极]]权操纵人性的冷酷机器。
 >
 > > [!axis] 启蒙理性共识神话 vs 资本主义世界体系依附与分层剥削
 > > 争论全球教育的大规模扩张是启蒙理性主义与人权文化的普世胜利，还是跨国资本积累在全球边缘地带维系统治与阶级再生产的道义掩护。
@@ -326,4 +340,4 @@ updated: 2026-12-17
 > - [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] — 阐释科学教育中以证据与理性说服为核心的[[Epistemic Practices|认识论实践]]，作为启蒙民主理性在课堂中的微观实现（pp. 147–148）。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic|Karp and Zamiska (2025)]] — 结合列奥·施特劳斯哲学警示，反思启蒙科学中立导致的现代虚无主义，倡导以实质伦理重铸[[Technological Republic|技术共和国]]。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 批判比较教育延续启蒙人类例外论与追求最优假设，主张在人类世转向支持他者与三重行星认识论（pp. 437, 439, 452–453）。
-> - [[Argument_Peng_2024_JES|彭正梅 (2024)]] — 剖析狄尔泰与诺尔如何将德意志运动定位为对抗启蒙理性分裂的新时代，并对比赫尔巴特启蒙《普通教育学》的“明朗”与弗利特纳文化《普通教育学》的“深邃”（pp. 3–4, 12–14）。
+> - [[Argument_Peng_2024_JES|彭正梅 (2024)]] — 剖析[[Wilhelm Dilthey|狄尔泰]]与[[Herman Nohl|诺尔]]如何将德意志运动定位为对抗启蒙理性分裂的新时代，并对比[[Johann Friedrich Herbart|赫尔巴特]]启蒙《[[Allgemeine Pädagogik|普通教育学]]》的“明朗”与[[Wilhelm Flitner|弗利特纳]]文化《普通教育学》的“深邃”（pp. 3–4, 12–14）。

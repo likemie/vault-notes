@@ -9,10 +9,10 @@ aliases:
 summary: "教育社会学与教育政策改革的重要构念，由戴维·贝克、曼弗雷德·贝特格、卢卡斯·格拉夫等学者系统发展。构念描述在知识社会与文凭主义驱动下，青年群体就学偏好、家庭教育期望及公共政策资源系统性向第三级学术型高等教育倾斜，导致传统职业教育生源流失、岗位匹配危机（Passungsprobleme）与职教文凭相对贬值的结构性变迁现象；德国与欧盟通过创设学徒制联盟、贯通双元制高等教育（Duales Studium）以应对学术化对传统集体技能体制的挤压。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/educational-policy-reform
   - theme/vocational-education
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Apprenticeship]]"
+  - "[[Higher Education Massification]]"
   - "[[Institutional Drift]]"
   - "[[Mimesis]]"
   - "[[Research Universities]]"
@@ -77,7 +78,7 @@ updated: 2026-12-21
 > *Despite being a role-model VET system, Germany's traditional decentralised mode of governance is also increasingly being challenged... struggling with migrant integration, the provision of general analytical skills and its attractiveness in the face of academisation. Increasing the permeability between VET and higher education... are of paramount importance.*
 
 > [!boundary]- 概念边界
-> - 不等于高等教育大众化（Massification）：大众化仅描述高等教育入学率规模的绝对数值攀升；学术化则进一步强调学术文凭对职业资格证书社会地位的相对侵蚀，以及教育阶层再生产逻辑向大学轨道的全面转移。
+> - 不等于[[Higher Education Massification|高等教育大众化]]（Massification）：大众化仅描述高等教育入学率规模的绝对数值攀升；学术化则进一步强调学术文凭对职业资格证书社会地位的相对侵蚀，以及教育阶层再生产逻辑向大学轨道的全面转移。
 > - 不等于学术漂移（Academic [[Institutional Drift|Drift]]）：学术漂移特指应用技术型院校（如专科学校、多科技术学院）单向[[Mimesis|模仿]]传统[[Research Universities|研究型大学]]升格为综合性大学的机构行为；学术化涵盖了从个体就学意愿、企业用人偏好到国家财政倾斜的整套宏观系统演变。
 
 ---

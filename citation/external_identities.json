@@ -723,6 +723,14 @@
       ],
       "title": "The prodigal tongue: Dispatches from the future of English"
     },
+    "Aboodi, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "Inauthentic Value Shifts Induced by AI Decision-Support? A Weird Concern"
+    },
     "Aboud, 2006": {
       "datasets": [
         "eef-ey:earlier-starting-age"
@@ -28331,7 +28339,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
+        "wiki/methods/quantitative/Composite Index Construction.md"
       ],
       "title": "The Next Frontier: Human Development and the Anthropocene: UNDP Human Development Report 2020"
     },
@@ -35923,6 +35932,14 @@
       "seen_in": [],
       "title": "The Effects of Home Literacy Environment on Children's Reading Comprehension Development: A Meta-Analysis"
     },
+    "Donadel, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "These Schools Are Pioneering AI in Student Recruitment"
+    },
     "Donahue, 2011": {
       "datasets": [
         "eef:teaching-assistant-interventions"
@@ -42454,6 +42471,23 @@
       "isbn": "",
       "seen_in": [],
       "title": "A randomized controlled design investigating the effects of classroom-based physical activity on children’s fluid intelligence and achievement"
+    },
+    "Feenberg, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md",
+        "wiki/theories/educational-philosophy/Critical Theory of Technology.md"
+      ],
+      "title": "Transforming Technology"
+    },
+    "Feenberg, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "技术批判理论"
     },
     "Feenstra et al., 2015": {
       "doi": "",
@@ -58600,6 +58634,14 @@
       ],
       "title": "Being and time"
     },
+    "Heidegger, 1977": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "The Question Concerning Technology, and Other Essays"
+    },
     "Heidegger, 1996": {
       "doi": "",
       "isbn": "",
@@ -61763,6 +61805,14 @@
         "wiki/persons/france/Auguste Comte.md"
       ],
       "title": ""
+    },
+    "Horkheimer, 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "Eclipse of Reason"
     },
     "Horn & Packard, 1985": {
       "datasets": [
@@ -67790,7 +67840,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
+        "wiki/methods/quantitative/Composite Index Construction.md"
       ],
       "title": "Handbook on Constructing Composite Indicators: Methodology and User Guide"
     },
@@ -67886,7 +67937,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
+        "wiki/facts/china/China Family Panel Studies.md"
       ],
       "title": "Overeducation, Earnings and Job Satisfaction Among Graduates in China"
     },
@@ -74176,6 +74228,14 @@
       ],
       "title": ""
     },
+    "Koivunen et al., 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "Pitfalls and Tensions in Digitalizing Talent Acquisition: An Analysis of HRM Professionals' Considerations Related to Digital Ethics"
+    },
     "Kolada, 2013": {
       "doi": "",
       "isbn": "",
@@ -76270,6 +76330,14 @@
         "wiki/concepts/instruction-pedagogy/Structured Teaching.md"
       ],
       "title": ""
+    },
+    "Kuppler, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "Predicting the Future Impact of Computer Science Researchers: Is There a Gender Bias?"
     },
     "Kurecka, 2000": {
       "datasets": [
@@ -78413,6 +78481,14 @@
         "wiki/concepts/instruction-pedagogy/Lecturing.md"
       ],
       "title": ""
+    },
+    "Law & Liang, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "Sociotechnical Co-evolution of an E-Learning Innovation Network"
     },
     "Law & Singleton, 2005": {
       "doi": "",
@@ -86579,7 +86655,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
-        "wiki/arguments/journal-articles/Social Sciences/Argument_Phyo_2025_SocSci.md"
+        "wiki/arguments/journal-articles/Social Sciences/Argument_Phyo_2025_SocSci.md",
+        "wiki/concepts/higher-education/Higher Education Massification.md"
       ],
       "title": "Global Stratification in Higher Education"
     },
@@ -98734,6 +98811,14 @@
       ],
       "title": "Wissensorientierte Unternehmensführung. Wertschöpfung durch Wissen"
     },
+    "Northwestern University, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "Online Learning at CTD"
+    },
     "Norton, 1973": {
       "datasets": [
         "eef:arts-participation"
@@ -101756,6 +101841,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "School-based mental health programming for children with inattentive and disruptive behavior problems  First-year treatment outcome"
+    },
+    "Oxford University, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "Oxford Scholars Programme"
     },
     "Oxford, 2010": {
       "doi": "",
@@ -107784,6 +107877,14 @@
       ],
       "title": "Challenges facing the educational system"
     },
+    "PrepScholar, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "The Complete Guide to the Coalition Application"
+    },
     "Pressman & Wildavsky, 1975": {
       "doi": "",
       "isbn": "",
@@ -112002,6 +112103,14 @@
       ],
       "title": ""
     },
+    "Rinn et al., 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "2018-2019 State of the States in Gifted Education"
+    },
     "Rinne, 2008": {
       "doi": "",
       "isbn": "",
@@ -115614,6 +115723,14 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rust_2009_Reflections.md"
       ],
       "title": ""
+    },
+    "Rust, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "Code the Code: Surveillance Capitalism, Education, and the Critical Theory of Technology"
     },
     "Rustambekov et al., 2025": {
       "doi": "",
@@ -127354,6 +127471,14 @@
       ],
       "title": "Meta-analytic relations between personality and cognitive ability."
     },
+    "Stanford Report, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "Researchers Develop AI Approach with Human Decision-Makers in Mind"
+    },
     "Stangneth, 2014": {
       "doi": "",
       "isbn": "",
@@ -132629,6 +132754,14 @@
       ],
       "title": "Evaluation of the Texas technology immersion pilot: Outcomes for the third year (2006-07)"
     },
+    "Texas Standard, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "UT Ends Use of Algorithm to Evaluate Computer Science PhD Applicants"
+    },
     "Thacker, 1987": {
       "datasets": [
         "eef:setting-and-streaming"
@@ -135531,7 +135664,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
+        "wiki/concepts/higher-education/Higher Education Massification.md"
       ],
       "title": "Problems in the Transition from Elite to Mass Higher Education"
     },
@@ -135547,7 +135681,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
+        "wiki/concepts/higher-education/Higher Education Massification.md"
       ],
       "title": "From Mass Higher Education to Universal Access: The American Advantage"
     },
@@ -150389,6 +150524,14 @@
       ],
       "title": "制度型开放与中国式现代化：基于创新要素配置与国内国际双循环联动的中介作用"
     },
+    "何迪, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "人与自然的双向救赎——马尔库塞生态批判的逻辑重构"
+    },
     "余婧然与谢爱磊, 2025": {
       "doi": "",
       "isbn": "",
@@ -150697,6 +150840,14 @@
       ],
       "title": "我国拔尖创新人才选拔与培养的路径研究——基于36所高校“强基计划”招生简章的文本分析"
     },
+    "刘清华, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "美国研究型大学的拔尖创新人才选拔"
+    },
     "刘璐宁, 2016": {
       "doi": "",
       "isbn": "",
@@ -150720,6 +150871,14 @@
         "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md"
       ],
       "title": "高等教育扩展与入学机会差异: 1978～2003"
+    },
+    "刘绪等, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "人工智能大语言模型如何影响拔尖创新人才培养"
     },
     "刘铁芳和罗典, 2025": {
       "doi": "",
@@ -151011,6 +151170,14 @@
       ],
       "title": "新质生产力发展水平、区域差异与提升路径"
     },
+    "卫才胜, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "技术代码：芬伯格技术批判理论体系构建的基石"
+    },
     "厄尔克斯, 1991": {
       "doi": "",
       "isbn": "",
@@ -151167,6 +151334,14 @@
       ],
       "title": ""
     },
+    "周序等, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "人才选拔的关键在于选拔理念与技术的统一——“强基计划”面临的技术困境及破解思路"
+    },
     "周怡, 2004": {
       "doi": "",
       "isbn": "",
@@ -151182,6 +151357,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
       "title": "人力资本供给、工作技能需求与过度教育"
+    },
+    "周文等, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "新文科建设背景下经济学拔尖创新人才选拔路径探索——以中国人民大学“中国特色经济学”实验班为例"
     },
     "周森等, 2023": {
       "doi": "",
@@ -151376,6 +151559,22 @@
       ],
       "title": ""
     },
+    "哈贝马斯, 1994": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "交往行动理论（第一卷）——行动的合理性和社会合理化"
+    },
+    "哈贝马斯, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "作为“意识形态”的技术与科学"
+    },
     "哲学学士, 1951": {
       "doi": "",
       "isbn": "",
@@ -151525,6 +151724,14 @@
         "wiki/concepts/comparative-education/The Curse of Success.md"
       ],
       "title": ""
+    },
+    "复旦大学, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "“举重”前行，培养“干细胞”式拔尖创新人才"
     },
     "大前研一, 1990": {
       "doi": "",
@@ -152206,6 +152413,14 @@
       ],
       "title": "乡村振兴中地方政府的注意力配置差异与治理逻辑研究——基于410份政策文本的扎根分析"
     },
+    "彭术连等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "科技强国视域下人工智能赋能拔尖创新人才培养的理论逻辑与实践进路"
+    },
     "彭正梅, 2011": {
       "doi": "",
       "isbn": "",
@@ -152828,7 +153043,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
       ],
       "title": "推进拔尖创新人才的一体化选育"
     },
@@ -152984,6 +153200,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Li_2026_EDR.md"
       ],
       "title": "政府—企业间人才配置与经济增长——基于中国地级市数据的经验研究"
+    },
+    "李佑发等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "美国高校创新人才选拔培养协同机制及其启示"
     },
     "李佳霖和董嘉昌, 2023": {
       "doi": "",
@@ -153627,6 +153851,14 @@
       ],
       "title": ""
     },
+    "海德格尔, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "演讲与论文集"
+    },
     "海德格尔, 2018": {
       "doi": "",
       "isbn": "",
@@ -153921,6 +154153,14 @@
       ],
       "title": "以智能制造作为新质生产力支撑引领现代化产业体系建设"
     },
+    "王新凤, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "我国高校拔尖创新人才选拔政策变迁与机制优化"
+    },
     "王海燕等, 2024": {
       "doi": "",
       "isbn": "",
@@ -154202,7 +154442,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
+        "wiki/facts/china/China Family Panel Studies.md"
       ],
       "title": "非认知能力能否缓解过度教育的收入惩罚效应？——基于CFPS2018的实证分析"
     },
@@ -154891,6 +155132,14 @@
       ],
       "title": ""
     },
+    "谢忆静, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "高中拔尖创新人才档案库的构建与成效"
+    },
     "谢永红, 2023": {
       "doi": "",
       "isbn": "",
@@ -155034,13 +155283,14 @@
       ],
       "title": ""
     },
-    "赵磊磊, 2026": {
+    "赵瑜, 2024": {
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md",
+        "wiki/concepts/educational-philosophy/Enframing.md"
       ],
-      "title": "人工智能时代拔尖创新人才选拔的技术批判与审思"
+      "title": "技术、主体性与存在之思——从技术批判看海德格尔对主体性哲学的克服和超越"
     },
     "赵祥辉和程飞亚, 2025": {
       "doi": "",
@@ -155602,6 +155852,14 @@
       ],
       "title": "教育强国的战略图景与世界重要教育中心建设的中国路径"
     },
+    "马克思, 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "资本论（第一卷）"
+    },
     "马克思和恩格斯, 1995": {
       "doi": "",
       "isbn": "",
@@ -155625,6 +155883,22 @@
         "wiki/persons/us/James Mahoney.md"
       ],
       "title": ""
+    },
+    "马尔库塞, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "单向度的人：发达工业社会意识形态研究"
+    },
+    "马尔库塞等, 1982": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+      ],
+      "title": "工业社会和新左派"
     },
     "马毅飞和谭可, 2015": {
       "doi": "",

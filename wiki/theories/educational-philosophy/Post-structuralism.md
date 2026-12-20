@@ -4,7 +4,7 @@ aliases: [后结构主义, post-structuralist, poststructuralism]
 summary: "对结构功能主义决定论的反驳，强调个体能动性与内在矛盾主体，将数据与人工制品视为表演性话语与文本，主张通过解构揭示多重意义层次与意义特权化机制。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 35
+theory_related_count: 39
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Epistemology]]"
   - "[[Performativity]]"
+  - "[[Communicative Rationality]]"
   - "[[Operationalization]]"
   - "[[Reflective Thinking]]"
   - "[[Scale of Measurement]]"
@@ -34,6 +35,7 @@ related_concepts:
   - "[[Teacher Questioning]]"
   - "[[Reflexivity]]"
   - "[[Variable]]"
+  - "[[Alienation]]"
   - "[[Paradigm]]"
   - "[[Grand Theory]]"
   - "[[Interpretive Paradigm]]"
@@ -44,11 +46,13 @@ related_theories:
   - "[[Critical Realism]]"
   - "[[Postmodernism]]"
   - "[[Complexity Theory]]"
+  - "[[Beyond-Human Spatialities]]"
 related_persons:
   - "[[Friedrich Nietzsche]]"
   - "[[Jürgen Habermas]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
+  - "[[Argument_Beech_2025_CE]]"
 related_methods:
   - "[[Discourse Analysis]]"
   - "[[Transcription in Qualitative Research]]"
@@ -57,7 +61,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-09
+updated: 2026-12-21
 ---
 
 ---
@@ -81,7 +85,7 @@ updated: 2026-12-09
 
 > [!dev-timeline] 理论演变历程
 > - **1960s–1970s — 哲学确立** 德里达提出延异与解构，福柯确立话语机制与微观权力学说，标志着反本质主义与文本转向的形成。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, pp. 28–29)]]
-> - **1987 — 理性论辩** 于尔根·[[Jürgen Habermas|哈贝马斯]]（Jürgen Habermas）在《现代性的哲学话语》中指责后结构主义陷入总体化怀疑与表演性自相矛盾，捍卫交往理性规范性。
+> - **1987 — 理性论辩** 于尔根·[[Jürgen Habermas|哈贝马斯]]（Jürgen Habermas）在《现代性的哲学话语》中指责后结构主义陷入总体化怀疑与表演性自相矛盾，捍卫[[Communicative Rationality|交往理性]]规范性。
 > - **1990s — 教育研究质性转向** 伯曼与帕克（Burman & Parker, 1993）推进[[Discourse Analysis|话语分析]][[Operationalization|操作化]]，教育社会学广泛运用后结构视角分析学校规训、性别表演与政策文本。
 > - **2010s — 多重视角网络与方法论整合** 弗朗西斯（Francis, 2010）与 [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al. (2011)]] 将后结构主义系统阐释为连接参与者、研究者、受众与读者的[[Reflective Thinking|反思性探究]]框架。
 

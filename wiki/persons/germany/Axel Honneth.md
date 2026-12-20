@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 28
+person_related_count: 29
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Ontology]]"
   - "[[Paradigm]]"
+  - "[[Communicative Rationality]]"
   - "[[Multiculturalism]]"
   - "[[Dialogue in Education]]"
   - "[[Evidence-Based Policy-Making]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 （阿克塞尔·霍耐特）
@@ -111,7 +112,7 @@ updated: 2026-12-14
 ---
 
 > [!influence-path] 影响路径
-> - **[[Critical Theory|批判理论]][[Paradigm|范式]]转型** 霍耐特成功完成了批判理论从[[Jürgen Habermas|哈贝马斯]]偏重抽象语言交往理性向关注微观情感体验、道德伤害与心理承认的“承认转向”（Recognition Turn）。
+> - **[[Critical Theory|批判理论]][[Paradigm|范式]]转型** 霍耐特成功完成了批判理论从[[Jürgen Habermas|哈贝马斯]]偏重抽象语言[[Communicative Rationality|交往理性]]向关注微观情感体验、道德伤害与心理承认的“承认转向”（Recognition Turn）。
 > - **当代政治哲学与[[Multiculturalism|多元文化]]论** [[Recognition Theory|承认理论]]深刻重塑了国际上关于身份认同政治、性别平等、种族平权与少数族裔正义的学术范式。
 > - **教育哲学与[[Critical Pedagogy|批判教育学]]应用** 尼尔森（[[Klaus Nielsen]]）等学者将承认理论引入教育社会[[Ontology|本体论]]，指出真正的[[Dialogue in Education|教育对话]]建立在相互承认基础之上；该理论为批判[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》将学生物化为刺激—反应控制终端提供了最深层的哲学批判武器。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 14–15)]]
 

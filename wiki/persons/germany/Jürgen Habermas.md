@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 55
+person_related_count: 58
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Epistemology]]"
   - "[[Ideal Speech Situation]]"
+  - "[[Communicative Rationality]]"
   - "[[Enlightenment]]"
   - "[[Scientism]]"
   - "[[Paradigm]]"
@@ -78,6 +79,7 @@ related_persons:
   - "[[Victor Cousin]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
+  - "[[Friedrich Nietzsche]]"
   - "[[Manfred Frank]]"
   - "[[Jean-François Lyotard]]"
 related_facts:
@@ -90,6 +92,7 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 confidence: high
 status: completed
 created: 2026-06-13
@@ -101,7 +104,7 @@ updated: 2026-12-21
 > [!person-profile] 人物档案
 > - **身份位置** 尤尔根·哈贝马斯（Jürgen Habermas, 1929– ），德国哲学家与社会理论家，法兰克福大学哲学与社会学荣休教授，法兰克福学派（Frankfurt School）第二代的核心领袖，当代[[Critical Theory|批判理论]]的集大成者与战后欧洲公共知识分子的典范。
 > - **核心角色** 连接[[Immanuel Kant|康德]]启蒙理性遗产、法兰克福批判社会理论与现代国家治理反思的关键枢纽；为诊断[[Positivism|实证主义]]霸权、[[Instrumental Rationality|工具理性]][[Alienation|异化]]以及现代民主制度的[[Legitimation Crisis|合法化危机]]提供基础性的批判框架。
-> - **代表贡献** 知识构成性兴趣三分法（技术、实践、解放），奠定批判社会科学与[[Emancipatory Action Research|解放性行动研究]]的[[Epistemology|认识论]]根基；交往行动理论与[[Ideal Speech Situation|理想言说情境]]，以无强制的交往理性抵御系统对生活世界的殖民；现代性作为未完成的工程，以及晚期资本主义[[Legitimation Crisis|合法化危机]]的[[Analytic Framework|分析框架]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 8–9, 11)]]
+> - **代表贡献** 知识构成性兴趣三分法（技术、实践、解放），奠定批判社会科学与[[Emancipatory Action Research|解放性行动研究]]的[[Epistemology|认识论]]根基；交往行动理论与[[Ideal Speech Situation|理想言说情境]]，以无强制的[[Communicative Rationality|交往理性]]抵御系统对生活世界的殖民；现代性作为未完成的工程，以及晚期资本主义[[Legitimation Crisis|合法化危机]]的[[Analytic Framework|分析框架]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 8–9, 11)]]
 
 > [!citation-card] 现代性工程与理性公共领域
 > 哈贝马斯指出，西方文明向现代转型的核心在于以理性组织日常生活，并重建理性得以彰显的公共领域，以及发展客观科学与普遍的道德和法律；而国民公共教育的理性组织，正是现代国家重建公共领域与塑造现代公民的根本前提。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, pp. 24–25; Habermas, 2007)]]

@@ -7,7 +7,7 @@ title: "Argument_OxfordUIDP_2019_UIPartnerships"
 argument_key: "Argument_OxfordUIDP_2019_UIPartnerships"
 argument_display_title: "Developing university-industry partnerships fit for the future: Report of the inaugural Oxford UIDP Summit 2019"
 argument_kind: "report"
-argument_related_count: 57
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -89,6 +89,7 @@ related_facts:
   - "[[OECD]]"
   - "[[Netherlands Top-sector Policy]]"
   - "[[League of European Research Universities]]"
+  - "[[Land-Grant Colleges]]"
   - "[[Public Impact-Focused Research]]"
 related_arguments: []
 sources:
@@ -474,7 +475,7 @@ RTO 的经验表明，其工作通常与相对邻近的伙伴进行，因此在�
 > [!abstract] 公共沟通：重建大学研究的公众价值认知
 > 峰会上表达了担忧——作为社区，没有做出足够努力来展示大学及其与产业建立的伙伴关系如何帮助改善人类条件并贡献于社会福祉。一个显著挑战是研究的影响——特别是更基础性研究的影响——可能需要多年甚至数十年才能实现。在此漫长时期内，积累的知识可能一直留在学术界内部，之后才进入更广泛的经济和社会。
 >
-> 在美国，公立与赠地大学协会（Association of Public and Land-grant Universities，APLU）创建了[[Public Impact-Focused Research\|公共影响导向研究]]（Public Impact-Focused Research，PIR）倡议，旨在为各种社会响应型研究倡议创建统一的概念框架。PIR 认识到"基础"和"应用"研究的区分已经过时——问题常常不是研究是否会产生影响，而是何时产生影响。其核心目标包括：发展共同术语和框架来描述和展示关键倡议及其社会影响；鼓励大学扩展公共影响研究组合；识别和传播最佳实践；识别和缓解此类活动的障碍。这些目标需要在加强和整合基础研究支持的背景下实现（pp.40–41）。
+> 在美国，公立与[[Land-Grant Colleges|赠地大学]]协会（Association of Public and Land-grant Universities，APLU）创建了[[Public Impact-Focused Research\|公共影响导向研究]]（Public Impact-Focused Research，PIR）倡议，旨在为各种社会响应型研究倡议创建统一的概念框架。PIR 认识到"基础"和"应用"研究的区分已经过时——问题常常不是研究是否会产生影响，而是何时产生影响。其核心目标包括：发展共同术语和框架来描述和展示关键倡议及其社会影响；鼓励大学扩展公共影响研究组合；识别和传播最佳实践；识别和缓解此类活动的障碍。这些目标需要在加强和整合基础研究支持的背景下实现（pp.40–41）。
 
 ---
 

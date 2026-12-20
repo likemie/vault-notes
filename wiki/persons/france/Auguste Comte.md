@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: "france"
 person_region: "france"
-person_related_count: 37
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 41
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1798"
 died: "1857"
 lifespan: "1798–1857"
@@ -39,8 +39,11 @@ related_concepts:
   - "[[International Education]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Scientism]]"
+  - "[[Communicative Rationality]]"
   - "[[Interpretive Paradigm]]"
   - "[[Paradigm Wars]]"
+  - "[[Instrumental Rationality]]"
+  - "[[Technopole]]"
   - "[[Alienation]]"
   - "[[Self Explanation]]"
   - "[[Emergence]]"
@@ -57,6 +60,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Peter Thiel]]"
+  - "[[Émile Durkheim]]"
   - "[[Marc-Antoine Jullien]]"
   - "[[Søren Kierkegaard]]"
   - "[[Jürgen Habermas]]"
@@ -69,7 +73,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-13
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ## 简介
@@ -170,7 +174,7 @@ updated: 2026-11-15
 孔德的思想构成 19 世纪中叶以来全球社会科学与教育现代化进程中最为坚固的[[Epistemology|认识论]]基石之一。
 
 > [!influence-path] 影响路径
-> - **理论路径** 孕育了以爱弥尔·涂尔干（Émile Durkheim）为代表的法国社会学学派，确立了“将社会事实作为物来考察”的[[Objectivism\|客观主义]]传统；深刻滋养了 20 世纪[[Structural Functionalism|结构功能主义]]、逻辑[[Positivism\|实证主义]]与[[Behaviorism|行为主义]]的因果预测传统。
+> - **理论路径** 孕育了以爱弥尔·[[Émile Durkheim|涂尔干]]（Émile Durkheim）为代表的法国社会学学派，确立了“将社会事实作为物来考察”的[[Objectivism\|客观主义]]传统；深刻滋养了 20 世纪[[Structural Functionalism|结构功能主义]]、逻辑[[Positivism\|实证主义]]与[[Behaviorism|行为主义]]的因果预测传统。
 > - **方法路径** 首次系统确立了观察、实验、比较和历史演进的社会探究方法论四分法，将自然科学的标准程序引入人类现象探究，为后世的大规模[[Questionnaire\|问卷调查]]（[[Survey Research\|调查研究]]）与[[Quantitative Research\|量化研究]][[Paradigm\|范式]]铺平了道路。
 > - **现代性教育科学化路径** 启蒙现代性时期的教育改革者深受孔德实证精神感召。比较教育学奠基人[[Marc-Antoine Jullien\|马克-安托万·朱利安]]与孔德遥相呼应，将教育确立为“整个社会大厦的真正基石”，主张以严谨的分析式问题表与比较观察表诊断各国教育缺陷，确立了通过客观经验调查医治社会道德危机、实现全人教化与社会改良（[[Educational Meliorism]]）的古典现代主义范式。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki & Kazamias, 2009, pp. 13–14]]
 > - **跨国与跨领域传播** 在英国，其思想受到古典自由主义思想家约翰·斯图尔特·密尔（J. S. Mill）的高度推崇与批判性转化；在拉丁美洲，其实证哲学成为 19 世纪末巴西、墨西哥等国世俗精英推翻封建神权与建设现代化国家的官方指导思想，巴西国旗上的名言“秩序与进步”（Ordem e Progresso）即直接镌刻着孔德的实证格言。
@@ -190,10 +194,10 @@ updated: 2026-11-15
 > [!person-network] 关系网络
 > - **思想先行者／早期伙伴** 亨利·德·圣西门（Henri de Saint-Simon） 法国空想社会主义者，早年与孔德深度合作探讨实证社会改造，启发了孔德对实证产业秩序的关注，后因学术路线分歧决裂。
 > - **同时代教育科学呼应者** [[Marc-Antoine Jullien]] 共享将自然科学经验方法投射至人类社会事务病理诊断的现代性信念，致力于通过实证数据采集实现全人教化与[[International Education\|国际教育]]改良。
-> - **学术继承者与改造者** 爱弥尔·涂尔干（Émile Durkheim） 继承并改造了孔德的社会学独立学科诉求，摒弃其晚期先验宗教色彩，以经验统计与实证功能主义彻底完成社会学的[[Disciplinary Institutionalization|学科制度化]]。
+> - **学术继承者与改造者** 爱弥尔·[[Émile Durkheim|涂尔干]]（Émile Durkheim） 继承并改造了孔德的社会学独立学科诉求，摒弃其晚期先验宗教色彩，以经验统计与实证功能主义彻底完成社会学的[[Disciplinary Institutionalization|学科制度化]]。
 > - **英国呼应者与批判者** 约翰·斯图尔特·密尔（John Stuart Mill） 积极在英语世界译介孔德的前期实证哲学体系，但在孔德晚期创立极权化实证政治体系与人道教后与之保持明确思想界限。
 > - **反实证存在主义论敌** [[Søren Kierkegaard]] 激烈抨击[[Positivism\|实证主义]]将普遍冷酷法则强加于人、试图抹杀人类主观存在与生存体验的“客观性幻觉”。
-> - **法兰克福学派批判者** [[Jürgen Habermas]] 深入解构实证主义的[[Scientism\|科学主义]]迷思，批判孔德以来的实证论将所有知识等同于技术控制工具、彻底放逐了人类的交往理性与批判反思。
+> - **法兰克福学派批判者** [[Jürgen Habermas]] 深入解构实证主义的[[Scientism\|科学主义]]迷思，批判孔德以来的实证论将所有知识等同于技术控制工具、彻底放逐了人类的[[Communicative Rationality|交往理性]]与批判反思。
 
 ---
 
@@ -203,8 +207,8 @@ updated: 2026-11-15
 
 > [!debates] 学术争议
 > 
-> > [!axis] 经验理性的启蒙解放 vs 工具理性的[[Scientism\|科学主义]]殖民
-> > 争论焦点在于：将[[Scientific Method\|科学方法]]推广至全人类领域，究竟是对神权迷信与主观武断的理性解放，还是确立了一种剥夺人类价值维度的新型技术极权？
+> > [!axis] 经验理性的启蒙解放 vs [[Instrumental Rationality|工具理性]]的[[Scientism\|科学主义]]殖民
+> > 争论焦点在于：将[[Scientific Method\|科学方法]]推广至全人类领域，究竟是对神权迷信与主观武断的理性解放，还是确立了一种剥夺人类价值维度的新型[[Technopole|技术极]]权？
 > > 
 > > - **孔德与古典实证派** 坚信经验观察与法则发现是人类摆脱神学狂热与形而上学教条的唯一可靠路径，唯有依靠实证法则才能建立真正稳定有序、理性进步的现代文明。
 > > - **法兰克福学派（Habermas, 1972; Horkheimer, 1972）** 批评[[Positivism\|实证主义]]已将科学心态[[Alienation|异化]]为一种不容置疑的新宗教（[[Scientism\|科学主义]]），将全部人类知识等同于经验科学知识，导致工具理性对生活世界的彻底统治，造就了“没有良知的社会”。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1, pp. 17–18]]

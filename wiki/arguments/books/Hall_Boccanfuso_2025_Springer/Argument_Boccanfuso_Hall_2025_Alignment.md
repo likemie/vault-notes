@@ -53,6 +53,7 @@ related_facts:
   - "[[Advanced Manufacturing Research Centre]]"
   - "[[Morrill Land-Grant Act of 1862]]"
   - "[[Smith Lever Act of 1914]]"
+  - "[[Land-Grant Colleges]]"
   - "[[California Master Plan for Higher Education]]"
   - "[[Manhattan Project]]"
   - "[[MIT Radiation Laboratory]]"
@@ -67,14 +68,14 @@ related_instruments:
   - "[[Heilmeier Catechism]]"
 status: draft
 created: 2026-05-26
-updated: 2026-12-20
+updated: 2026-12-21
 subtype: book-chapter
 publication_type: book
 title: "Argument_Boccanfuso_Hall_2025_Alignment"
 argument_key: "Argument_Boccanfuso_Hall_2025_Alignment"
 argument_display_title: "Alignment, engagement, and public benefits"
 argument_kind: "book"
-argument_related_count: 44
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -229,7 +230,7 @@ citation_aliases:
 美国大学体系为何特别有利于产学合作？几个[[Critical Junctures|关键节点]](pp.11–12)：
 
 - **1862 年 [[Morrill Land-Grant Act of 1862|Morrill Act]]（赠地法案）** 将高等教育从精英的"精修学校"扩展为面向更多人的实践教育，专业教育成为明确目标，工程技术类大学得以建立。公共高等教育由各州主导、联邦支持的结构由此确立。
-- **1914 年 [[Smith Lever Act of 1914|Smith Lever Act]]** 在赠地大学建立农业推广服务（extension services），直接支持美国农业产业，建立起了连接研究与实际应用的制度桥梁。
+- **1914 年 [[Smith Lever Act of 1914|Smith Lever Act]]** 在[[Land-Grant Colleges|赠地大学]]建立农业推广服务（extension services），直接支持美国农业产业，建立起了连接研究与实际应用的制度桥梁。
 - **1920 年前** 美国大学的核心特征——博士教育（受德国大学启发）、专业学位项目、产学互动以及作为制度价值的学术自由与客观性——已基本确立。
 
 与欧洲国家不同，美国从未采用国立大学体系，公共大学由各州负责，独立私立大学同时繁荣发展。Hollingsworth and Hollingsworth（2011, p.27）指出："现代社会中持续高水平的激进创新需要组织形式的多样性、组织结构的[[Heterogeneity|异质性]]和思想的多样性"——这些正是美国体系的特征(p.12)。

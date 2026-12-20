@@ -7,7 +7,7 @@ title: "Argument_Hill_2022_FacilitatingActors"
 argument_key: "Argument_Hill_2022_FacilitatingActors"
 argument_display_title: "Who is facilitating research use in education systems? In N"
 argument_kind: "book-chapter"
-argument_related_count: 54
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Knowledge Mobilisation]]"
   - "[[Discourse]]"
   - "[[Paradigm]]"
+  - "[[Student Attitude]]"
   - "[[Document]]"
   - "[[Research Utilization]]"
   - "[[Embedded Researcher]]"
@@ -57,6 +58,7 @@ related_concepts:
   - "[[Evidence-Based Policy-Making]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Heterogeneity]]"
+  - "[[Inclusive Education]]"
   - "[[Knowledge Production]]"
   - "[[Alienation]]"
   - "[[Knowledge Co-production]]"
@@ -67,6 +69,7 @@ related_concepts:
   - "[[Primary and Secondary Documents]]"
   - "[[Dialogue in Education]]"
   - "[[Champ]]"
+  - "[[Communicative Rationality]]"
   - "[[Research Scope]]"
   - "[[Self-report Bias]]"
   - "[[Causality]]"
@@ -95,7 +98,7 @@ related_facts:
   - "[[Public Sector PhD Scheme]]"
 status: draft
 created: 2026-09-13
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 ---
 
@@ -117,7 +120,7 @@ updated: 2026-11-15
 > |---|---|
 > | **系统论思维与三代模型**<br>Best and Holmes (2010) | 将教育知识应用从早期的线性推送（第一代）与人际关系网络（第二代）推进至[[Complexity Theory\|复杂适应系统]]视角（第三代），强调研究生产、转化与使用各节点之间的反馈回路、[[Organizational Culture\|组织文化]]及整体激活。（p.75） |
 > | **[[Evidence Ecosystem\|证据生态系统]]框架**<br>Gough et al. (2011); Global Commission on Evidence (2022) | 打破研究者与使用者的二元对立，将行动者划分为研究生产型中介（Research-producing intermediaries）与非研究生产型中介（Non-research producing intermediaries），用于系统解构多元组织的媒介职能。（pp.76–77） |
-> | **[[Quality Use of Research Evidence Framework\|高质量研究使用框架]]**<br>Rickinson et al. (2020) | 关注个体层面的信任、共享理解、心智模式、专业文化与人际网络，解释个体态度与协作行为如何塑造组织与系统层面的证据吸收深度。（pp.75, 77–78, 92） |
+> | **[[Quality Use of Research Evidence Framework\|高质量研究使用框架]]**<br>Rickinson et al. (2020) | 关注个体层面的信任、共享理解、心智模式、专业文化与人际网络，解释个体[[Student Attitude\|态度]]与协作行为如何塑造组织与系统层面的证据吸收深度。（pp.75, 77–78, 92） |
 
 > [!warrant]- 理论如何支撑论证
 > 经典[[Document|文献]]常假设建立网络即可促进创新。然而，系统论与高质量[[Research Utilization\|研究使用]]透镜表明，单纯增加网络节点无法保证知识流动；唯有深入测度组织互动的频率、强度、中介属性以及个体间的信任、激励与互动性质（深度审议辩论 vs 浅层工具交易），才能揭示系统运转不畅的内在体制机制。（pp.75, 77–78, 95–96）
@@ -376,7 +379,7 @@ updated: 2026-11-15
 为了培育兼具一线体认与学术洞察的跨界复合型人才，部分先锋国家探索了将学术训练与职业生涯深度整合的博士培养机制。（pp.88–90）
 
 > [!case] 案例聚焦：将研究生产与使用深度整合的博士联合培养模式
-> - **[[Public Sector PhD Scheme\|挪威公共部门博士培养计划]]（OFFPHD）** 挪威研究理事会设立，仅向公共部门常任雇员开放。旨在扩大行政机构内部研究活动，为公共部门储备高层次骨干并强化政学制度纽带。已资助国家课程方案、全纳教育、学校治理与领导力等 10 项重大课题，实现行政思维与学术理性的深度嵌合。（pp.88–89）
+> - **[[Public Sector PhD Scheme\|挪威公共部门博士培养计划]]（OFFPHD）** 挪威研究理事会设立，仅向公共部门常任雇员开放。旨在扩大行政机构内部研究活动，为公共部门储备高层次骨干并强化政学制度纽带。已资助国家课程方案、[[Inclusive Education|全纳教育]]、学校治理与领导力等 10 项重大课题，实现行政思维与学术理性的深度嵌合。（pp.88–89）
 > - **[[Doctoral Grant for Teachers\|荷兰教师博士资助计划]]（NWO）** 荷兰科学研究组织自 2010 年常态化实施，面向学前至高等职业教育全学段在岗一线教师开放，选题由教师基于课堂痛点自主确定。核心突破在于解决科研时间冲突：专项拨款全额承担代课聘用成本，保障教师在最长 5 年内享有最高 0.4 全职当量的法定带薪科研时间。累计资助近 500 个一线教师博士项目，打破大学对[[Knowledge Production\|知识生产]]的垄断。（pp.89–90）
 
 > [!sub-claim] 2. 研究全生命周期中的权力失衡与实践者被动工具化[[Alienation|异化]]
@@ -518,7 +521,7 @@ updated: 2026-11-15
 > | **[[Technical Rationality\|技术理性]]环节** | 用于方案设计与政策制定<br>用于识别教育系统问题<br>用于评估既有政策成效 | 70% 的系统高频采用<br>65% 的系统采用<br>61% 的系统采用 |
 > | **关系审议与政治维度** | 用于激发利益相关方[[Dialogue in Education\|对话]]与协作<br>用于赢得同行与公众信任<br>用于撬动政治影响力与政治议程 | 47% 的系统采用<br>42% 的系统采用<br>仅 33% 的系统采用 |
 >
-> - **对照解析与病理诊断** 对比凸显出政策过程中技术修补逻辑对民主审议逻辑的压倒性替代：研究成果被当作闭门调试方案的现成配件，而极少在利益多元的公共政治[[Champ\|场域]]中发挥促进平等对话与化解价值冲突的交往理性功能。
+> - **对照解析与病理诊断** 对比凸显出政策过程中技术修补逻辑对民主审议逻辑的压倒性替代：研究成果被当作闭门调试方案的现成配件，而极少在利益多元的公共政治[[Champ\|场域]]中发挥促进平等对话与化解价值冲突的[[Communicative Rationality|交往理性]]功能。
 
 这一深层分化表明，当前政学人际网络的实质退化为一种短视的信息采购关系。（pp.94, 96）
 

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 15
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Novelty Paradox]]"
   - "[[Nature of Innovation]]"
+  - "[[Technical Code]]"
   - "[[Creativity]]"
   - "[[Patent Citation]]"
   - "[[Operationalization]]"
@@ -34,6 +35,7 @@ related_methods:
   - "[[Combinatorial Novelty Measurement]]"
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Bronwyn Davies]]"
   - "[[Joseph Schumpeter]]"
   - "[[Brian Uzzi]]"
@@ -45,13 +47,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-11-25
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国技术创新管理学家与计量科学家，加州大学伯克利分校（UC Berkeley）工业工程与运筹学系教授、冯氏工程领导力研究所（Coleman Fung Institute for Engineering Leadership）主任，曾任哈佛商学院（Harvard Business School）工商管理学教授。
+> - **身份位置** 美国技术创新管理学家与计量科学家，加州大学[[Edmund Burke|伯克]]利分校（UC Berkeley）工业工程与运筹学系教授、冯氏工程领导力研究所（Coleman Fung Institute for Engineering Leadership）主任，曾任哈佛商学院（Harvard Business School）工商管理学教授。
 > - **核心角色** 组合创新理论与专利重组计量领域的开创者；首次将技术分类代码的重组搜索形式化，实证揭示了跨学科合作导致成果价值方差急剧扩大的统计分布规律。
 > - **代表贡献** 奠定 [[Combinatorial Novelty|组合新颖性]] 的技术重组理论根基，推动 组合新颖性测度 [[Paradigm|范式]]建立，揭示 [[Novelty Paradox|新颖性悖论]] 背后的高方差试错机制。
 
@@ -88,7 +90,7 @@ updated: 2026-11-25
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 确立了技术代码重组理论，将[[Joseph Schumpeter|熊彼特]]的“[[Creativity|创造性]]重组”概念量化为可在海量[[Patent Citation|专利引文]]网络中[[Operationalization|操作化]]的微观分析框架。
+> - **理论路径** 确立了[[Technical Code|技术代码]]重组理论，将[[Joseph Schumpeter|熊彼特]]的“[[Creativity|创造性]]重组”概念量化为可在海量[[Patent Citation|专利引文]]网络中[[Operationalization|操作化]]的微观分析框架。
 > - **方法路径** 开创基于专利类别（Class/Subclass）配对频次构建随机零模型的方法，直接启发了乌兹（[[Brian Uzzi]]）等学者后续基于期刊共引对测度科学新颖性的标准范式。
 > - **政策路径** 促使科技管理机构反思对跨学科合作的考核方式，认识到不能仅凭平均产出评估交叉团队，应建立包容试错失败、追求肥尾重大突破的容错机制。
 

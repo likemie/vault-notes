@@ -9,7 +9,7 @@ aliases:
 summary: "对高等教育机构进行比较性评估和排序的量化工具系统，已成为驱动大学竞争、政策调整和全球高教分层的重要基础设施。"
 type: concept
 domain: "higher-education"
-related_count: 68
+related_count: 69
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Study Abroad]]"
   - "[[Student Mobility]]"
+  - "[[Higher Education Massification]]"
   - "[[Heterogeneity]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Scientific Mobility]]"
@@ -96,7 +97,7 @@ related_arguments:
 confidence: medium
 status: stable
 created: '2026-05-11'
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -148,7 +149,7 @@ updated: 2026-12-15
 
 > [!factors] 全球大学排名兴起的动力结构
 > 排名在 20 世纪下半叶以来的迅猛崛起是多重结构性转型的交汇产物（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 130–131]]）：
-> - **高等教育大众化与学生多元化**
+> - **[[Higher Education Massification|高等教育大众化]]与学生多元化**
 >   学生群体的急剧扩张和生源[[Heterogeneity|异质性]]，催生了跨国界比较质量信息的高涨需求。
 > - **国内与国际市场竞争加剧**
 >   高校在国家和国际层面争夺顶尖生源、领军师资与外部科研经费。

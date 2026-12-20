@@ -8,7 +8,7 @@ cssclasses:
   - person-page
 nationality: italy
 person_region: "italy"
-person_related_count: 14
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -32,6 +32,7 @@ related_theories: []
 related_methods:
   - "[[Confidence Interval]]"
   - "[[Accounts]]"
+  - "[[Composite Index Construction]]"
   - "[[Standard Error]]"
 related_instruments: []
 related_persons: []
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -63,7 +64,7 @@ updated: 2026-11-15
 
 > [!timeline] 生平与职涯
 > - **1953** 出生于意大利。
-> - **1980年代–2010年代** 长期在欧盟委员会联合研究中心（JRC）领导应用统计与计量经济学研究团队，主持复合指标构建与不确定性量化规范研制。
+> - **1980年代–2010年代** 长期在欧盟委员会联合研究中心（JRC）领导应用统计与计量经济学研究团队，主持[[Composite Index Construction|复合指标构建]]与不确定性量化规范研制。
 > - **2004–2008** 出版学术专著《实践中的敏感性分析》（*Sensitivity Analysis in Practice*）与《全局敏感性分析：入门指南》（*Global Sensitivity Analysis: The Primer*），奠定全局敏感性分析的数理统计基础。
 > - **2016** 合作出版反思专著《危机中的科学》（*Science on the Verge*），剖析当代科研与政策中对量化指标的盲目依赖与[[Reproducibility Crisis|可重复性危机]]。
 > - **2017** 在 *The Conversation* 发表《国际 PISA 测试揭示循证政策如何误入歧途》（*The International PISA tests show how [[Evidence-Based Policy-Making|evidence-based policy]] can go wrong*），指出 PISA 未提供系统敏感性分析，易误导国家教育决策（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 123]]）。

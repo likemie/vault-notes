@@ -13,7 +13,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 2
+fact_related_count: 3
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -28,16 +28,17 @@ related_theories: []
 related_methods: []
 related_persons: []
 related_facts:
+  - "[[Land-Grant Colleges]]"
   - "[[Smith Lever Act of 1914]]"
 related_arguments: []
 confidence: medium
 status: draft
 created: 2026-05-26
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 > [!info] 背景
-在美国内战之前，高等教育主要是精英的"精修学校"（finishing school）。哈佛大学虽可追溯到 17 世纪，但美国大学在内战之后才真正成为现代意义上的大学。Veysey（1965）追溯了美国小型学院向综合性大学的转型过程，其中包括研究生教育和学术研究的引入、Johns Hopkins 作为美国第一个博士学位授予机构的出现，以及赠地大学体系的建立（p.11）。
+在美国内战之前，高等教育主要是精英的"精修学校"（finishing school）。哈佛大学虽可追溯到 17 世纪，但美国大学在内战之后才真正成为现代意义上的大学。Veysey（1965）追溯了美国小型学院向综合性大学的转型过程，其中包括研究生教育和学术研究的引入、Johns Hopkins 作为美国第一个博士学位授予机构的出现，以及[[Land-Grant Colleges|赠地大学]]体系的建立（p.11）。
 
 > [!note] 内容
 Morrill Act of 1862 要求受资助的大学"促进工业阶层的自由和实践教育，涵盖多种人生追求和职业"（"promote the liberal and practical education of the industrial classes in the several pursuits and professions in life"）（p.11）。

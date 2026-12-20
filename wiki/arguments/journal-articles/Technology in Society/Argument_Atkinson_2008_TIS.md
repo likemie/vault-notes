@@ -68,6 +68,7 @@ related_facts:
   - "[[Academic Ranking of World Universities]]"
   - "[[National Science Foundation]]"
   - "[[EU]]"
+  - "[[Land-Grant Colleges]]"
   - "[[University of Padua]]"
   - "[[The Royal Society]]"
   - "[[American Physical Society]]"
@@ -102,14 +103,14 @@ sources:
 part_of:
 status: completed
 created: 2026-10-02
-updated: 2026-12-20
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Atkinson_2008_TIS"
 argument_key: "Argument_Atkinson_2008_TIS"
 argument_display_title: "Research universities: Core of the US science and technology system"
 argument_kind: "journal-article"
-argument_related_count: 72
+argument_related_count: 73
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -183,7 +184,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　大学职能的历史转向与二战前美国科研生态的边缘状态
-> 大学在欧洲起源后的漫长历史中仅承担既有知识的传授职能；德国[[Humboldtian Model of Higher Education|洪堡模式]]与美国赠地学院开创了教学与科研相结合的制度雏形，但截至二战前夕，美国学术科研仍高度受限于微薄的捐赠基金与州财政，在全国研发系统中处于边缘地位。
+> 大学在欧洲起源后的漫长历史中仅承担既有知识的传授职能；德国[[Humboldtian Model of Higher Education|洪堡模式]]与美国[[Land-Grant Colleges|赠地学院]]开创了教学与科研相结合的制度雏形，但截至二战前夕，美国学术科研仍高度受限于微薄的捐赠基金与州财政，在全国研发系统中处于边缘地位。
 
 > [!sub-claim] 1. 欧洲大学长期局限于既有知识传授而将科学发现排斥在体制之外
 

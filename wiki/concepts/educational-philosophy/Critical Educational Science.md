@@ -8,7 +8,7 @@ aliases:
 summary: "20 世纪 60 年代末受学生运动与法兰克福学派批判理论促发而兴起的德国教育学范式，以意识形态批判为方法论、以人的解放为核心概念，旨在揭示教育制度背后的社会结构与权力关系。"
 type: concept
 domain: "educational-philosophy"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Geisteswissenschaftliche Pädagogik]]"
+  - "[[Communicative Rationality]]"
   - "[[Empirical Educational Science]]"
   - "[[Pedagogical Relation]]"
   - "[[Allgemeine Pädagogik]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -52,7 +53,7 @@ updated: 2026-12-17
 > **批判教育科学（Critical Educational Science）**，德文作 *Kritische Erziehungswissenschaft*，是在 20 世纪 60 年代末德国学生运动和法兰克福学派[[Critical Theory|批判理论]]促发下形成的重要教育学[[Paradigm|范式]]。它源自[[Geisteswissenschaftliche Pädagogik|精神科学教育学]]内部对自身传统进行批判反思后的“批判转向”，以[[Ideology Critique|意识形态批判]]为方法论、以“解放”（Emanzipation）为核心概念，将教育置于更宏大的社会政治与经济结构之中加以考察，旨在使主体从限制其理性与社会行动的制度条件中解放出来，进而推动教育实践改善与社会变革。[[Argument_Wen_2025_JESHNU|(温辉等, 2025)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 将教育视为与社会政治、经济结构相互依存的社会行动领域，主张通过意识形态批判与交往理性培养人的批判与解放能力。
+> - **含义** 将教育视为与社会政治、经济结构相互依存的社会行动领域，主张通过意识形态批判与[[Communicative Rationality|交往理性]]培养人的批判与解放能力。
 > - **用途** 揭示传统教育概念、制度与媒介背后的权力关系与意识形态前提，弥补精神科学教育学与[[Empirical Educational Science|经验教育科学]]对社会历史条件的忽视。
 > - **边界** 过分强化解放导向与政治批判时，容易混淆教育与政治的界限、疏于经验验证或脱离具体的教育教学实践。
 

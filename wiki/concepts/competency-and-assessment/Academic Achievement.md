@@ -10,9 +10,9 @@ aliases:
 summary: "衡量学生在特定学习阶段、特定学科或特定学术任务中知识、技能与高阶思维掌握程度的多维结果指标。在教育心理学中通常通过课程加权总评成绩（Official Academic Achievement, OAA）、预估总评成绩（Estimated Overall Academic Achievement, EOAA）、标准化测试及良构与劣构任务表现进行操作化测度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 211
-related_level: 21
-related_stars: "💎💎💎💎💎💎💎"
+related_count: 220
+related_level: 22
+related_stars: "💎💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/academic-achievement
@@ -70,7 +70,15 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Hybrid Pedagogy]]"
   - "[[Direct Instruction]]"
+  - "[[Talent Diversity]]"
+  - "[[Creativity]]"
+  - "[[Side Effects]]"
+  - "[[Interaction Effect]]"
+  - "[[Talent Suppression]]"
+  - "[[Rote Learning]]"
+  - "[[Noncognitive Skills]]"
   - "[[Evidence-Based Teaching]]"
+  - "[[Achievement Gap]]"
   - "[[Scaling Up]]"
   - "[[Effective Teaching]]"
   - "[[Cooperative Learning]]"
@@ -78,6 +86,7 @@ related_concepts:
   - "[[Class Size]]"
   - "[[Heterogeneity]]"
   - "[[Student Motivation]]"
+  - "[[Higher Education Massification]]"
   - "[[Social Engagement]]"
   - "[[Employability]]"
   - "[[Credential Inflation]]"
@@ -92,7 +101,6 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Self-Regulated Learning]]"
   - "[[Deficit Model of Science Communication]]"
-  - "[[Creativity]]"
   - "[[Visible Learning]]"
   - "[[Champ]]"
   - "[[Research Cage]]"
@@ -117,7 +125,6 @@ related_concepts:
   - "[[Problem-Based Learning]]"
   - "[[Document]]"
   - "[[Achievement and Aptitude Tests]]"
-  - "[[Rote Learning]]"
   - "[[Tutoring Interventions]]"
   - "[[Socioeconomic Status]]"
   - "[[Gender Differences in Academic Achievement]]"
@@ -125,7 +132,6 @@ related_concepts:
   - "[[Engineered Evidence]]"
   - "[[Predictive Validity]]"
   - "[[Research Scope]]"
-  - "[[Interaction Effect]]"
   - "[[Policy Borrowing]]"
   - "[[Learnification]]"
   - "[[Student Engagement]]"
@@ -165,6 +171,7 @@ related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
 related_persons:
   - "[[Ewald Terhart]]"
+  - "[[Yong Zhao]]"
   - "[[Yajun Zheng]]"
   - "[[José Luis García Garrido]]"
   - "[[Robert Arnove]]"
@@ -216,6 +223,8 @@ related_arguments:
   - "[[Argument_Grace_2010_NZJES]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
   - "[[Argument_Garcia_Garrido_2009_SpainEU]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
   - "[[Argument_Hattie_2010_NZJES]]"
@@ -239,7 +248,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-15
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 ---
@@ -402,14 +411,14 @@ updated: 2026-12-19
 > **[[Hybrid Pedagogy|混合教学法]]规程对标准化测验解题成绩的强力预测** 新加坡大规模课堂教学研究表明（CRPP 数据；Hogan et al., 2013; Hogan, 2014），微观课堂教学行为对学生测验表现具有决定性影响。在多变量回归分析中，以全班[[Direct Instruction|直接讲授]]、大纲知识点全覆盖与应试操练为主干，并工具性吸纳形成性反馈的混合教学法规程，对学生在标准化测验中的学术成就具有最强且最稳健的预测力。扎实的基本功操练与严密审题算法训练，使学生在应对 PISA 与 [[TIMSS]] 等高度结构化的纸笔测评时展现出卓越的解题效能。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 458–460)]]
 
 > [!claim] [[Yong Zhao|Zhao, Y.]]
-> **有限科目高分与教育质量整体尺度的界限** 若仅以国际测验分数衡量教育质量，东亚体系在数学、科学与阅读等少数核心科目上确实表现突出（即使既有研究质疑 PISA 与 TIMSS 的信效度与抽样，亦不足以推翻该高分事实）。然而，当学生、家长与学校将全部时间投入少数必考科目与标准答案操练，同时排斥非考内容、课外阅读与体育社交时，同一套推高学业分数的体制也会同步削弱学科自信、学习兴趣、身心福祉、人才多样性与创造力。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 85, 92–103)]]
+> **有限科目高分与教育质量整体尺度的界限** 若仅以国际测验分数衡量教育质量，东亚体系在数学、科学与阅读等少数核心科目上确实表现突出（即使既有研究质疑 PISA 与 TIMSS 的信效度与抽样，亦不足以推翻该高分事实）。然而，当学生、家长与学校将全部时间投入少数必考科目与标准答案操练，同时排斥非考内容、课外阅读与体育社交时，同一套推高学业分数的体制也会同步削弱学科自信、学习兴趣、身心福祉、[[Talent Diversity|人才多样性]]与[[Creativity|创造力]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 85, 92–103)]]
 
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
-> **学业成绩的三重结构属性与跨结果副作用** [[Yong Zhao|赵勇]]（Yong Zhao）借生态学竞争与捕食关系剖析学业成绩与多元育人目标之间的冲突，指出以课程标准掌握度界定的学业成绩内含三重属性：第一，同质化取向，衡量有效性的[[Effect Size|效应量]]公式（均值差除以标准差）与国际测评均奖励高均值与低变异，在恒定时间、[[Aptitude-treatment Interactions|能力倾向—处理交互作用]]与文凭筛选下诱发[[Talent Suppression|人才压制]]与[[Talent Diversity|人才多样性]]流失；第二，短期化取向，周测、期末考与年度问责主导决策，却损害比知识更难恢复的长期好奇心、创造力、学科兴趣、社会情感适应与深层理解；第三，认知化取向，高利害应试、公开排名与[[Rote Learning|死记硬背]]排斥并侵蚀决定个体终身福祉的[[Noncognitive Skills|非认知技能]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 114–121)]]
+> **学业成绩的三重结构属性与跨结果[[Side Effects|副作用]]** [[Yong Zhao|赵勇]]（Yong Zhao）借生态学竞争与捕食关系剖析学业成绩与多元育人目标之间的冲突，指出以课程标准掌握度界定的学业成绩内含三重属性：第一，同质化取向，衡量有效性的[[Effect Size|效应量]]公式（均值差除以标准差）与国际测评均奖励高均值与低变异，在恒定时间、能力倾向—处理[[Interaction Effect|交互作用]]与文凭筛选下诱发[[Talent Suppression|人才压制]]与[[Talent Diversity|人才多样性]]流失；第二，短期化取向，周测、期末考与年度问责主导决策，却损害比知识更难恢复的长期好奇心、创造力、学科兴趣、社会情感适应与深层理解；第三，认知化取向，高利害应试、公开排名与[[Rote Learning|死记硬背]]排斥并侵蚀决定个体终身福祉的[[Noncognitive Skills|非认知技能]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 114–121)]]
 
 ---
 
-> [!concept-proposition] 命题八｜结构化分层[[Evidence-Based Teaching|循证教学]]与针对性密集辅导能够系统性缩小薄弱学校的学业成就差距
+> [!concept-proposition] 命题八｜结构化分层[[Evidence-Based Teaching|循证教学]]与针对性密集辅导能够系统性缩小薄弱学校的[[Achievement Gap|学业成就差距]]
 > **针对薄弱学校学业落后的因果干预与分层阻断机制** 探讨高贫困薄弱学校学生的学业落后是否属于不可逆转的背景宿命，阐明如何通过分层循证教学干预与针对性微观辅导实现学业成就差距的[[Scaling Up|规模化]]缩减。
 
 > [!claim] [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]]
@@ -428,7 +437,7 @@ updated: 2026-12-19
 
 ---
 
-> [!concept-proposition] 命题十｜高等教育大众化与文凭贬值情境下学业成就退化为基准初赛门槛
+> [!concept-proposition] 命题十｜[[Higher Education Massification|高等教育大众化]]与文凭贬值情境下学业成就退化为基准初赛门槛
 > **高等教育筛选与位置博弈维度** 探讨学业表现（GPA）在精英大学劳动力市场选拔中的功能变迁，揭示绝对学业成绩向基准资格的退化，以及课外[[Social Engagement|社会性投入]]在相对[[Employability|就业力]]排位中的决定性作用。
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|Zheng, Y.]]

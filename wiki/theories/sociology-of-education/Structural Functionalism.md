@@ -9,10 +9,10 @@ aliases:
 summary: "二战后盛行于英美社会学与比较教育学的核心宏观理论范式，将社会视为由相互依存的子系统构成的有机均衡系统，强调教育承担着社会化、人才选拔与劳动力分流的客观功能，以价值共识、社会整合与适应性演进维系现代功绩制民主社会。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 27
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 30
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 tags:
   - subject/sociology-of-education
   - subject/comparative-education
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Academic Achievement]]"
   - "[[Differentiated Instruction]]"
+  - "[[Higher Education Massification]]"
   - "[[Research Question]]"
   - "[[Cultural Capital]]"
   - "[[Hidden Curriculum]]"
@@ -41,10 +42,12 @@ related_methods:
   - "[[Questionnaire]]"
 related_instruments: []
 related_persons:
+  - "[[Émile Durkheim]]"
   - "[[Talcott Parsons]]"
   - "[[C. Arnold Anderson]]"
   - "[[Philip Foster]]"
   - "[[Robert K. Merton]]"
+  - "[[James S. Coleman]]"
   - "[[Rolland Paulston]]"
   - "[[Michael Sadler]]"
 related_facts:
@@ -55,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-01
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -64,7 +67,7 @@ updated: 2026-11-11
 > - **解释对象** 阐释教育制度与经济、政治、家庭等社会子系统之间的结构关联，揭示学校教育在个体社会化、劳动力分选、社会地位分配以及维系社会整体秩序中的客观功能。
 > - **理论问题** 旨在克服早前历史主义与哲学思辨缺乏经验规律和预测效力的局限，寻求跨越国界与具体时空的恒常社会发展规律，为战后国家现代性规划与人力资源配置提供[[Scientific Explanation|科学解释]]基准。
 > - **理论类型** 宏观实证解释理论、社会系统功能主义[[Analytic Framework|分析框架]]。
-> - **知识位置** 承袭涂尔干有机团结论与英国结构功能人类学传统，经由[[Talcott Parsons|塔尔科特·帕森斯]]（Talcott Parsons）升华为主流社会学理论，在 20 世纪 50 至 60 年代成为英美教育社会学与比较教育学芝加哥学派的统治性[[Paradigm|范式]]。
+> - **知识位置** 承袭[[Émile Durkheim|涂尔干]]有机团结论与英国结构功能人类学传统，经由[[Talcott Parsons|塔尔科特·帕森斯]]（Talcott Parsons）升华为主流社会学理论，在 20 世纪 50 至 60 年代成为英美教育社会学与比较教育学芝加哥学派的统治性[[Paradigm|范式]]。
 
 > [!claim] 核心判断
 > 结构功能主义将社会视为一个由相互关联、分工协作的子系统构成的自组织均衡有机体；学校教育作为现代社会实现代际社会化（内化核心价值）与客观地位分流（依据才能与努力分配社会角色）的核心制度中枢，其良性运行是保障现代社会稳定、适应性演进与功绩制公平的基石。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 146–147)]]
@@ -80,7 +83,7 @@ updated: 2026-11-11
 > [!dev-timeline] 理论版本与贡献
 > - **1957 — 中层功能分析与越轨功能修正** 罗伯特·金·[[Robert K. Merton|默顿]]（Robert K. Merton）提出显功能（Manifest Functions）、潜功能（Latent Functions）与功能失调（Dysfunctions）概念，打破了早期帕森斯体系绝对功能不可替代的先验教条。
 > - **1960s — 比较教育芝加哥学派的操作化** 安德森与福斯特将功能主义引入比较教育，主张超越历史个案白描，运用大规模跨国实证统计检验学校教育对劳动力市场选拔与社会流动的客观恒常规律。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 146–147)]]
-> - **1965 — 跨国政治发展与教育功能整合** 詹姆斯·S·科尔曼（James S. Coleman）在《教育与政治发展》（*Education and Political Development*）中将功能主义扩展至政治社会化与现代国家构建研究，强调教育对政治一体化的支撑作用。
+> - **1965 — 跨国政治发展与教育功能整合** [[James S. Coleman|詹姆斯·S·科尔曼]]（James S. Coleman）在《教育与政治发展》（*Education and Political Development*）中将功能主义扩展至政治社会化与现代国家构建研究，强调教育对政治一体化的支撑作用。
 > - **1970s — 激进冲突[[Paradigm|范式]]的全面解构** 激进批判学者与[[Dependency Theory|依附理论]]学者揭露结构功能主义的保守主义意识形态底色，证明其假定的公平功绩制本质上是资产阶级维系不平等的合法化外衣。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 152–154)]]
 
 ---
@@ -102,7 +105,7 @@ updated: 2026-11-11
 > 社会是一个高度整合的有机系统，教育体系的形态与规模与经济生产模式、劳动分工精细化程度以及政治民主化进程保持紧密的动态结构适应。任何一个子系统的剧烈变动都会引发教育系统的适应性调整，反之教育结构的失调也会对整体社会均衡产生冲击。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 146–147)]]
 
 > [!example|notitle]
-> 在工业化与后工业化转型期，现代经济对高阶技术与管理专家的需求激增，驱动中等教育普及化与高等教育大众化，高校根据劳动力市场产业升级自发重构学科结构。
+> 在工业化与后工业化转型期，现代经济对高阶技术与管理专家的需求激增，驱动中等教育普及化与[[Higher Education Massification|高等教育大众化]]，高校根据劳动力市场产业升级自发重构学科结构。
 
 > [!theory-proposition] 命题二｜现代学校教育承担着道德社会化与客观社会分流的双重核心功能
 > 学校班级不仅向年轻一代传授知识技能，更关键的是培育现代公民所必需的社会规范、时间观念与国家认同（社会化）；同时，学校以统一的学业测验与学术评价为基准，对学生的认知潜能进行客观筛选与分等，从而将不同才能的个体输送到各级各类职业岗位上，保障现代社会分工的高效运作。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 147)]]

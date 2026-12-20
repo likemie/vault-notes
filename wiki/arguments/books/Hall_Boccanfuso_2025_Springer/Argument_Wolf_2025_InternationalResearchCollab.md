@@ -41,6 +41,7 @@ related_methods:
 related_persons: []
 related_facts:
   - "[[Inspired Group]]"
+  - "[[Land-Grant Colleges]]"
   - "[[University Industry Demonstration Partnership]]"
   - "[[African Orphan Crops Consortium]]"
   - "[[Innovation Institute for Food and Health]]"
@@ -63,7 +64,7 @@ title: "Argument_Wolf_2025_InternationalResearchCollab"
 argument_key: "Argument_Wolf_2025_InternationalResearchCollab"
 argument_display_title: "International research collaborations between universities and industry"
 argument_kind: "book"
-argument_related_count: 33
+argument_related_count: 34
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
@@ -92,7 +93,7 @@ citation_aliases:
 
 > [!info] 研究方法
 > 采用实践导向的综述与案例分析，非实证研究。方法包括：
-> - 对国际 UI 合作[[Document|文献]]和行业报告（美国公立与赠地大学协会 APLU、[[University Industry Demonstration Partnership\|大学产业示范伙伴关系]]（University Industry Demonstration Partnership, UIDP）、Elsevier 等）的综合梳理
+> - 对国际 UI 合作[[Document|文献]]和行业报告（美国公立与[[Land-Grant Colleges|赠地大学]]协会 APLU、[[University Industry Demonstration Partnership\|大学产业示范伙伴关系]]（University Industry Demonstration Partnership, UIDP）、Elsevier 等）的综合梳理
 > - 一手实践经验来源于 Mars（Wolf and Stevenson 所属机构）与 UC Davis（Siegel 所属机构）四十年的合作积累
 > - 三个[[Case Study\|案例研究]]：水稻干湿交替灌溉（Alternate Wetting and Drying, AWD）、[[African Orphan Crops Consortium\|非洲孤儿作物联盟]]（African Orphan Crops Consortium, AOCC）、[[Innovation Institute for Food and Health\|食品与健康创新研究所]]（Innovation Institute for Food and Health, IIFH）
 
@@ -115,7 +116,7 @@ citation_aliases:
 ### 第二步：五重挑战呈现出层层嵌套的递进结构
 
 > [!warning] 第一层：目标与激励对齐（Strategy/Alignment）
-> 大学与产业对合作价值的理解存在系统性偏差。美国公立与赠地大学协会(Association of Public and Land-Grant Universities, APLU, 2022)的访谈发现，大学寻求"在产生产业价值的领域进行科学发现"的伙伴，而产业则以[[Return on Investment\|投资回报]]率（Return on Investment, ROI）评估合作。这种偏差"更多来自感知而非现实"(p.311–312)，但感知差异足以阻碍合作的启动。
+> 大学与产业对合作价值的理解存在系统性偏差。美国公立与[[Land-Grant Colleges|赠地大学]]协会(Association of Public and Land-Grant Universities, APLU, 2022)的访谈发现，大学寻求"在产生产业价值的领域进行科学发现"的伙伴，而产业则以[[Return on Investment\|投资回报]]率（Return on Investment, ROI）评估合作。这种偏差"更多来自感知而非现实"(p.311–312)，但感知差异足以阻碍合作的启动。
 >
 > 目标对齐是所有后续问题的前提。没有对齐的目标，就不存在进一步讨论 IP、[[Geopolitics|地缘政治]]或沟通策略的基础。反过来看，一个能成功对齐目标的合作，已经跨过了最根本的门槛，后续挑战更多是执行层面的。
 

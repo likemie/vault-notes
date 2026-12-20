@@ -1,6 +1,7 @@
 ---
 citation: "彭道林, 张雨瑶. (2026). 全球科技中心周期性迁移的哲学驱动与时空印鉴. 教育研究, 47(6), 16–28."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Peng_Zhang_2026_EDR]]"
 processed_date: 2026-12-21
 ---
 

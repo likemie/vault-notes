@@ -2266,6 +2266,16 @@
         "KSU"
       ]
     },
+    "Land-Grant Colleges": {
+      "path": "wiki/facts/us/Land-Grant Colleges.md",
+      "names": [
+        "Land-Grant Colleges",
+        "赠地学院",
+        "赠地大学",
+        "Land-Grant Universities",
+        "Land-Grant Colleges and Universities"
+      ]
+    },
     "Latin American Campaign for the Right to Education": {
       "path": "wiki/facts/latin-america/Latin American Campaign for the Right to Education.md",
       "names": [
@@ -4136,7 +4146,7 @@
         "wiki/facts/us/Voluntary System of Accountability.md"
       ]
     },
-    "Association of Public and Land-grant Universities (APLU)": {
+    "Association of Public and": {
       "seen_in": [
         "wiki/facts/us/Public Impact-Focused Research.md"
       ]

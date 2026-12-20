@@ -9,7 +9,7 @@ aliases:
 summary: "指父母双方均未接受过高等教育的大学生群体，在高等教育社会分层中常作为家庭文化资本匮乏与制度熟悉度断裂的核心操作化指标，在精英大学中面临多维弱势累积。"
 type: concept
 domain: "higher-education"
-related_count: 52
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Self-Efficacy]]"
   - "[[Heterogeneity]]"
+  - "[[Higher Education Massification]]"
   - "[[Variable]]"
   - "[[Socioeconomic Status]]"
   - "[[Academic and Social Integration]]"
@@ -80,7 +81,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: "2026-11-17"
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -218,7 +219,7 @@ updated: 2026-12-15
 > - **标签化与[[Heterogeneity|异质性]]遮蔽** 将所有第一代大学生笼统归为同质弱势群体，容易掩盖城市工薪家庭与贫困乡村学生之间的巨大经验鸿沟。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(郑雅君, 2023, pp. 50–51)]]
 
 > [!warning|limits] 适用局限
-> - **代际教育普及背景下的边际效应变化** 随着高等教育大众化与普及化推进，第一代大学生的比例持续下降，单纯以父母学历作为弱势代理[[Variable|变量]]的边际区分力在新时期可能趋于减弱。
+> - **代际教育普及背景下的边际效应变化** 随着[[Higher Education Massification|高等教育大众化与普及化]]推进，第一代大学生的比例持续下降，单纯以父母学历作为弱势代理[[Variable|变量]]的边际区分力在新时期可能趋于减弱。
 
 ---
 

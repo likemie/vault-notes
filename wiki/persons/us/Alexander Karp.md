@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 41
+person_related_count: 42
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Soft Belief]]"
   - "[[Epistemology]]"
   - "[[Alienation]]"
+  - "[[Communicative Rationality]]"
   - "[[Edge Autonomy]]"
   - "[[Consumer Internet]]"
   - "[[Paradigm]]"
@@ -110,7 +111,7 @@ updated: 2026-12-21
 > [!thought-timeline] 思想发展
 > - **1990s–2002 — 批判社会理论与法兰克福学派训练阶段** 深入研读社会学、政治哲学与[[Epistemology|认识论]]，在[[Jürgen Habermas|哈贝马斯]]指导下反思现代性、合理化与官僚[[Alienation|异化]]问题。
 >   - **代表成果** 法兰克福大学博士研究（关于侵略性与社会理论中的生活世界）。
->   - **关键概念／方法** [[Critical Theory|批判理论]]、现代性反思、交往理性。
+>   - **关键概念／方法** [[Critical Theory|批判理论]]、现代性反思、[[Communicative Rationality|交往理性]]。
 >   - **阶段转向** 从纯粹欧陆哲学与社会批判转向具体的法律制度与高科技产业实践。
 > - **2003–2015 — 防务软件实战与反从众工程文化奠基阶段** 在阿富汗战场、反恐情报与复杂实体数据治理中锤炼企业架构。
 >   - **代表成果** 创立 [[Palantir Technologies|Palantir]] Gotham 与 Foundry 平台；在公司内部制度化践行[[Five Whys|五问法]]（Five Whys）与[[Edge Autonomy|边缘自治]]。

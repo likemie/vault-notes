@@ -11,7 +11,7 @@ aliases:
 summary: "将硕士与博士阶段统筹衔接、取消中间硕士学位硬性答辩与再选拔的研究生培养制度；通过连贯长周期的学术场域支持高风险创新深耕，呈现出自然科学普遍采纳与人文社科依赖分段训练的显著学科分化。"
 type: concept
 domain: "higher-education"
-related_count: 20
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,27 +21,31 @@ tags:
   - theme/talent-cultivation
   - theme/graduate-education
 related_concepts:
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Champ]]"
   - "[[Evaluation Research]]"
   - "[[Professional Interest]]"
   - "[[Knowledge Production]]"
   - "[[Early-Career Researchers]]"
+  - "[[Social Economy]]"
   - "[[Paradigm]]"
   - "[[Research Topic]]"
   - "[[Big Science]]"
   - "[[Research Universities]]"
+  - "[[Lost Mode]]"
+  - "[[Discourse]]"
   - "[[Variable]]"
   - "[[Doctoral Dissertation]]"
   - "[[Mentorship]]"
   - "[[Educational Level]]"
   - "[[Scientific Mobility]]"
-  - "[[Lost Mode]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
   - "[[Experimental Research]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Yajun Zheng]]"
 related_facts:
   - "[[Recommendation-Based Graduate Admission System]]"
 related_arguments:
@@ -50,13 +54,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-17
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Continuous Doctoral Training
-> 贯通式博士培养（Continuous Doctoral Training，亦称一体化培养、直博或硕博连读）指将硕士与博士研究生培养阶段实行一体化整体设计的制度模式。该模式取消中间硕士学位的强制性答辩与毕业再选拔程序，使受训者自本科毕业后即直接进入长周期的连续性博士训练阶段。在拔尖创新人才培养中，贯通式培养通过消除阶段性考核阻滞、维持连贯实验室微观学术[[Champ|场域]]并提供充足的学术试错时间，为挑战前沿高风险前沿科学命题提供制度保障。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 31–33)]]
+> 贯通式博士培养（Continuous Doctoral Training，亦称一体化培养、直博或硕博连读）指将硕士与博士研究生培养阶段实行一体化整体设计的制度模式。该模式取消中间硕士学位的强制性答辩与毕业再选拔程序，使受训者自本科毕业后即直接进入长周期的连续性博士训练阶段。在[[Top-Notch Innovative Talent|拔尖创新人才]]培养中，贯通式培养通过消除阶段性考核阻滞、维持连贯实验室微观学术[[Champ|场域]]并提供充足的学术试错时间，为挑战前沿高风险前沿科学命题提供制度保障。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 31–33)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 贯通式培养通过一体化课程设置与长周期课题设计，打破本硕博阶段性制度壁垒，为复杂科学探究提供持续稳定的科研环境。
@@ -117,7 +121,7 @@ updated: 2026-11-17
 > **阶段化反思与多重情境感知机制** 人文社会科学知识生产依赖对复杂社会制度现象的长期观察与抽象反思，分段式训练更有助于学者拓展学术视野。
 
 > [!claim] 张娟、赵祥辉
-> **社会科学阶段化训练与问题意识深化** 经济学诺奖得主更多接受分段式培养，比例达到 59.79%，整体高等教育培养周期长达 9.18 年。经济学专业兴趣与理论建构需要扎实的数学基础与广泛的现实社会经济体验相互结合，分段式培养带来的阶段化学术训练与多机构流动，有助于青年学者在不同理论学派与[[Paradigm|研究范式]]之间展开对比反思，从而确立深邃的[[Research Topic|研究主题]]。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 32)]]
+> **社会科学阶段化训练与问题意识深化** 经济学诺奖得主更多接受分段式培养，比例达到 59.79%，整体高等教育培养周期长达 9.18 年。经济学专业兴趣与理论建构需要扎实的数学基础与广泛的现实[[Social Economy|社会经济]]体验相互结合，分段式培养带来的阶段化学术训练与多机构流动，有助于青年学者在不同理论学派与[[Paradigm|研究范式]]之间展开对比反思，从而确立深邃的[[Research Topic|研究主题]]。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 32)]]
 
 ---
 
@@ -146,7 +150,7 @@ updated: 2026-11-17
 
 > [!warning|limits] 适用局限
 > - **制度层面** 贯通式培养高度依赖导师高尚的学术声誉、严密的指导责任与充足的科研经费保障；若缺乏动态科学的分流退出机制，极易沦为导师课题组锁定廉价劳动力的制度温床。
-> - **微观决策层面** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|2023, 第五章]]）实证发现，在缺乏明晰学术志趣与求职策略时，部分名校毕业生（如迷失无从者）往往在同辈升学潮流与求职焦虑下仓促选择“直博”，事后借用家国奉献话语为被动选择进行心理自圆其说，极易在进入长周期博士培养后陷入持续的学业倦怠与方向迷茫。[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|(Zheng, 2023, pp. 277–278, 285–288)]]
+> - **微观决策层面** [[Yajun Zheng|郑雅君]]（[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|2023, 第五章]]）实证发现，在缺乏明晰学术志趣与求职策略时，部分名校毕业生（如[[Lost Mode|迷失无从者]]）往往在同辈升学潮流与求职焦虑下仓促选择“直博”，事后借用家国奉献[[Discourse|话语]]为被动选择进行心理自圆其说，极易在进入长周期博士培养后陷入持续的学业倦怠与方向迷茫。[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|(Zheng, 2023, pp. 277–278, 285–288)]]
 
 ---
 

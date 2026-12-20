@@ -6,7 +6,7 @@ aliases:
 summary: "由薇薇安·施密特（Vivien A. Schmidt）系统确立的制度主义分析范式，将理念与话语置于制度解释的核心，区分实质内容（认知性理念与规范性理念）与互动语境（协调性话语与交流性话语），结合理念权力（通过、支配与内置理念之权力），阐明行动者如何在既有制度结构中协商、重塑或维系制度权威与政策议程。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 26
+theory_related_count: 28
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -22,12 +22,14 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Ideational Power]]"
   - "[[Cumulative Innovation]]"
+  - "[[Communicative Rationality]]"
   - "[[Paradigm]]"
   - "[[Variable]]"
   - "[[Global Regionalisms]]"
   - "[[Lifelong Learning]]"
   - "[[Champ]]"
   - "[[Research Question]]"
+  - "[[Institutional Maintenance]]"
   - "[[Rule Ambiguity]]"
   - "[[Geopolitics]]"
 related_theories:
@@ -52,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-28
-updated: 2026-11-18
+updated: 2026-12-21
 ---
 
 ---
@@ -71,7 +73,7 @@ updated: 2026-11-18
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 政治学者薇薇安·施密特（Vivien A. Schmidt）于 2008 年发表《话语制度主义：新制度主义中的第四流派》（*Discursive Institutionalism: The Fourth 'New Institutionalism'?*），并在[[Cumulative Innovation|后续研究]]中与马丁·卡斯滕森（Martin B. Carstensen）联合拓展理念权力分类学（Carstensen & Schmidt, 2016）。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 856–857)]]
 > - **原初问题** 欧洲一体化进程与各国福利国家改革中频繁出现制度形式未改而实质政策重点剧烈变动的经验事实，既有理性主义或结构主义模型难以解释这种“无制度剧变的观念演变”。
-> - **理论资源与材料** 吸收[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）的交往理性与沟通行动理论、米歇尔·福柯（Michel Foucault）的话语权力洞见，以及比较政治经济学中关于政策[[Paradigm|范式]]转移的实证案例。
+> - **理论资源与材料** 吸收[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）的[[Communicative Rationality|交往理性]]与沟通行动理论、米歇尔·福柯（Michel Foucault）的话语权力洞见，以及比较政治经济学中关于政策[[Paradigm|范式]]转移的实证案例。
 > - **形成路径** 将理念按功能划分为认知维度与规范维度，将话语按互动场景划分为协调性与交流性维度，进而在 2016 年整合结构与能动视角，提出涵盖三个权力向度的理念权力模型。
 
 > [!dev-timeline] 理论版本与贡献
@@ -118,7 +120,7 @@ updated: 2026-11-18
 > - **[[Research Question|研究问题]]** 政策议程如何形成？为什么某些改革倡议被广泛采纳而另一些方案遭遇流产？多边组织中权力与话语如何博弈？
 > - **分析对象与单位** 政策文件链条、官僚机构间的往来备忘录、决策[[Elite Interview|精英访谈]]实录与制度协商过程。
 > - **需要的材料** 官方政策白皮书、法案决议修订草案、会议纪要与针对核心决策者的深入访谈[[Transcription in Qualitative Research|转录]]资料。
-> - **解释目标** 揭示政策变迁背后思想主张与权力结构的深层互动，剖析制度维持或渐进转型的观念驱动力。
+> - **解释目标** 揭示政策变迁背后思想主张与权力结构的深层互动，剖析[[Institutional Maintenance|制度维持]]或渐进转型的观念驱动力。
 
 > [!theory-framework] 命题如何转化为分析维度
 >

@@ -8,10 +8,10 @@ aliases:
 summary: "将社会理解为由自创生沟通构成的功能分化系统，严格区分社会系统与个体心理系统，以操作封闭、系统结构联结与盲点机制揭示观察界限与自适应生态演化。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 39
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 40
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/systems-theory
   - educational-philosophy
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Research Question]]"
   - "[[Technical Rationality]]"
+  - "[[Communicative Rationality]]"
   - "[[Evidence-Based Education]]"
   - "[[Interpretation Community]]"
 related_theories:
@@ -64,7 +65,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 （[[Niklas Luhmann|卢曼]]系统理论）
@@ -203,7 +204,7 @@ updated: 2026-12-18
 > > - **辩护性应用（[[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019]]）** 依据[[Structural Coupling|结构耦合]]论为可见学习辩护，主张量化证据作为概率信息刺激教师[[Professional Judgment|专业判断]]展开情境化审议。
 
 > [!critique] 批评索引
-> - Habermas (1985) — 《现代性的哲学[[Discourse|话语]]》第十二章集中批判卢曼系统论对交往理性的消解。
+> - Habermas (1985) — 《现代性的哲学[[Discourse|话语]]》第十二章集中批判卢曼系统论对[[Communicative Rationality|交往理性]]的消解。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 调动[[Blind Spot in Observation|观察盲点]]理论，全面解构实证测量主义的眼球中心主义幻象。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 结合系统论与专业判断模型，反思[[Evidence-Based Education|循证教育]]中机械因果套用的危险。
 

@@ -8,7 +8,7 @@ aliases:
 summary: "处于科学、技术与人文发展分布尾端、具备持续开展“从 0 到 1”原始创新与突破性问题建构能力的杰出人才群体；其成长遵循复杂适应系统的非线性、迟滞性与多条件阈值门控涌现逻辑，须以“守护成长”的开放生态替代单一线性筛选。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 32
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -36,6 +36,9 @@ related_concepts:
   - "[[Non-Utilitarian Orientation]]"
   - "[[Institutional Tolerance for Failure]]"
   - "[[Negative Entropy]]"
+  - "[[Man-Computer Symbiosis]]"
+  - "[[Enframing]]"
+  - "[[Alienation]]"
   - "[[Champ]]"
   - "[[Creative Literacy]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -43,6 +46,8 @@ related_concepts:
 related_theories:
   - "[[Complexity Theory]]"
   - "[[Binary-Gated Growth Dynamics]]"
+  - "[[Critical Theory of Technology]]"
+  - "[[Critical Theory]]"
 related_methods:
   - "[[Cohort Study]]"
   - "[[Analytic Framework]]"
@@ -55,6 +60,7 @@ related_facts:
   - "[[Cavendish Laboratory]]"
 related_arguments:
   - "[[Argument_Wu_Li_2026_EDR]]"
+  - "[[Argument_Zhao_2026_EDR]]"
   - "[[Argument_Zhang_Xiao_2026_EDR]]"
 confidence: high
 status: active
@@ -145,6 +151,7 @@ updated: 2026-12-21
 > - **2009–2020 — 国家专项培养项目陆续启动** 中国先后实施基础学科拔尖学生培养试验计划、拔尖计划 2.0 与[[Strengthening Basic Disciplines Program|强基计划]]，推动拔尖创新人才培养由局部试验走向制度化探索。
 > - **2022 至今 — 教育科技人才一体化战略部署** 党的二十大将提高人才自主培养质量、着力造就拔尖创新人才置于[[EST Integrated Development|教育科技人才一体化发展]]战略高度，推动讨论向基础教育与高等教育全学段衔接延伸。
 > - **2026 — 复杂适应系统与“守护成长”范式确立** [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]] 整合国际人才发展生态模型群与复杂适应系统理论，提出 BGD 框架与四维“守护成长”路径，系统界定拔尖创新人才的涌现逻辑与非功利培养前提。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 42, 46, 51–53)]]
+- **2026 — 人工智能时代选拔的技术批判与[[Man-Computer Symbiosis|人机协同]]审思** [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] 立足[[Critical Theory of Technology|技术批判理论]]剖析智能选拔中的算法精英主义、[[Enframing|数字集置]][[Alienation|异化]]、考核窄化与系统殖民隐忧，提出构建数字画像驱动的潜力识别与人才涌现、退出[[Man-Computer Symbiosis|人机协同]]决策体系。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, pp. 148–157)]]
 
 ---
 
@@ -167,8 +174,10 @@ updated: 2026-12-21
 > | [[Non-Utilitarian Orientation]] | 概念 | 维系拔尖创新人才持续涌现所需的开放生态、冗余、容错与负熵运行机制。 |
 > | [[Qian Xuesen's Question]] | 概念 | 集中拷问中国教育体系为何难以持续孕育拔尖创新人才的标志性问题命题。 |
 > | [[EST Integrated Development]] | 概念 | 当代中国统筹推进拔尖创新人才自主培养的宏观国家战略框架。 |
+| [[Man-Computer Symbiosis]] | 概念 | 人工智能时代实现拔尖创新人才动态涌现与有序退出评议的决策协同机制（[[Argument_Zhao_2026_EDR\|赵磊磊, 2026]]）。 |
 > | [[Binary-Gated Growth Dynamics]] | 理论 | 以五类条件的阈值门控与协同涌现刻画拔尖创新人才成长与受阻机理的[[Analytic Framework\|分析框架]]。 |
 > | [[Complexity Theory]] | 理论 | 阐明拔尖创新人才成长具有非线性、迟滞性与生态相变涌现属性的元理论基础。 |
+| [[Critical Theory of Technology]] | 理论 | 揭示人工智能赋能拔尖创新人才选拔中社会权力编码与工具理性僭越的批判分析框架（[[Argument_Zhao_2026_EDR\|赵磊磊, 2026]]）。 |
 > | [[Top-Notch Students Training Program]] | 事实 | 中国面向高校基础学科拔尖创新人才培养的代表性[[Targeted Admissions Scheme\|国家专项计划]]。 |
 > | [[Strengthening Basic Disciplines Program]] | 事实 | 中国聚焦国家重大战略与基础学科选拔培养拔尖人才的招生改革试点项目。 |
 > | [[Cavendish Laboratory]] | 事实 | 以高度自主与跨学科协作生态持续孕育世界级拔尖创新人才的经典机构案例。 |
@@ -178,3 +187,4 @@ updated: 2026-12-21
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026, pp. 42–53)]] — 从复杂适应系统与二值门控成长动力学视角系统阐释拔尖创新人才的涌现逻辑，论证非功利机制的必然性，并提出由“筛选精英”转向“守护成长”的四维制度重构方案。
 > - [[Argument_Zhang_Xiao_2026_EDR|张良和肖昕 (2026, pp. 96–109)]] — 从创新素养观视角反思基础教育早期培养中先学会创新再创新的实体逻辑，论证以“学用创一体化”与包容[[Neurodiversity|神经多样性]]生态支持拔尖创新人才涌现的路径。
+- [[Argument_Zhao_2026_EDR|赵磊磊 (2026, pp. 148–159)]] — 基于技术[[Critical Theory|批判理论]]构建人工智能时代拔尖创新人才选拔逻辑框架，揭示算法精英主义、数据治理失范、效率至上与系统殖民四重隐忧并提出人机协同应对路径。

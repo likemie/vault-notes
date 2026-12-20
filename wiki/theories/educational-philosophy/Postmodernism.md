@@ -7,10 +7,10 @@ aliases:
 summary: "反抗启蒙现代性与实证主义决定论的思想思潮；在教育研究中解构宏大元叙事，肯定断裂、差异与本土微观情境，揭示知识的社会建构性与权力纽带，并以变色龙般的亲和性连接诠释范式、复杂性理论与批判理论。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 48
-theory_related_level: 4
-theory_related_stars: "💎⭐"
-theory_related_color: "#fce7f3"
+theory_related_count: 54
+theory_related_level: 5
+theory_related_stars: "💎⭐⭐"
+theory_related_color: "#ffedd5"
 tags:
   - paradigm/postmodern
   - theme/epistemology
@@ -37,11 +37,15 @@ related_concepts:
   - "[[Variable]]"
   - "[[Rich and Thick Description]]"
   - "[[Reflexivity]]"
+  - "[[Pluriverse]]"
   - "[[International Education]]"
   - "[[Mimesis]]"
+  - "[[Scientific Hegemony]]"
   - "[[Research Question]]"
   - "[[Policy Borrowing]]"
   - "[[Analytical Stance]]"
+  - "[[Communicative Rationality]]"
+  - "[[Inclusive Education]]"
 related_theories:
   - "[[Legitimation Crisis]]"
   - "[[Post-structuralism]]"
@@ -65,15 +69,17 @@ related_persons:
   - "[[Stephen Ball]]"
   - "[[Karl Marx]]"
   - "[[Jürgen Habermas]]"
+  - "[[Martin Heidegger]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Rust_2009_Reflections]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
+  - "[[Argument_Peng_2009_GEO]]"
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -137,7 +143,7 @@ updated: 2026-12-18
 ---
 
 > [!theory-proposition] 命题一｜宏大[[Grand Theory|元叙事]]的终结引发科学知识合法性危机，教育探究必然走向局部微观[[Knowledge Production|知识生产]]
-> 利奥塔（1979）与詹姆逊（1991）指出，任何声称揭示全人类教育普遍铁律或单一发展阶段论的宏大理论（如经典[[Positivism|实证主义]]因果律、机械[[Human Capital Theory|人力资本]]投资模型或正统现代化阶段论）在后现代视域下均告破产。多元世界的[[Heterogeneity|异质性]]无法被装入同一套理论容器。教育研究放弃构筑包罗万象的宏大理论大厦，转向关注地方性的、情境化的局部知识生产（Local Knowledge），为不同文化与弱势群体赋予发声空间。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 27)]]
+> 利奥塔（1979）与詹姆逊（1991）指出，任何声称揭示全人类教育普遍铁律或单一发展阶段论的宏大理论（如经典[[Positivism|实证主义]]因果律、机械[[Human Capital Theory|人力资本]]投资模型或正统现代化阶段论）在后现代视域下均告破产。[[Pluriverse|多元世界]]的[[Heterogeneity|异质性]]无法被装入同一套理论容器。教育研究放弃构筑包罗万象的宏大理论大厦，转向关注地方性的、情境化的局部知识生产（Local Knowledge），为不同文化与弱势群体赋予发声空间。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 27)]]
 
 > [!example|notitle]
 > 在[[International Education|国际教育]]援助与发展研究中，战后“现代化理论”将西方发达国家学校形态树立为亚非拉国家必须依次[[Mimesis|模仿]]演进的普遍终点。后现代主义批判彻底摧毁了这一线性元叙事，推动当代比较教育学者转向深入非洲、拉美原住民社区探究其内生性的知识传承模式，确立了多元现代性与本土教育实践的正当性。
@@ -152,7 +158,7 @@ updated: 2026-12-18
 > 福柯与后现代学者阐明，科学知识不可能超然于政治与利益之外，它始终深嵌于知识-权力纽带（Knowledge-Power Nexus）之中。研究者对现象的解释不再享有先验神圣的“客观仲裁权”，其理论本身就是特定权力网络的生产物。后现代主义要求研究者放下全知全能的权威姿态，将自身置于与受访者平等的对话网络中，对自身的学术偏见与权力涉入进行持续的反身性（Reflexivity）审视，进而为边缘声音赋权。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, pp. 28–29)]]
 
 > [!example|notitle]
-> 在学校[[Ethnography|民族志研究]]中，传统实证学者往往以专家自居，将受访学生和教师单向客体化为被分析的数据提供者。后现代研究者则采取合作性叙事与同伴审查，不仅在报告中保留多重乃至相互冲突的学生原声，更在引言中公开披露研究者自身的阶级背景与情感偏向，打破了学术霸权对真实经验的单向垄断。
+> 在学校[[Ethnography|民族志研究]]中，传统实证学者往往以专家自居，将受访学生和教师单向客体化为被分析的数据提供者。后现代研究者则采取合作性叙事与同伴审查，不仅在报告中保留多重乃至相互冲突的学生原声，更在引言中公开披露研究者自身的阶级背景与情感偏向，打破了[[Scientific Hegemony|学术霸权]]对真实经验的单向垄断。
 
 ---
 
@@ -191,7 +197,7 @@ updated: 2026-12-18
 > > - **[[Critical Theory|批判理论]]与[[Karl Marx|马克思]]主义学者（Habermas, 1987; Apple, 1996）** 批评彻底的相对主义抹杀了真理与谎言、进步与倒退的客观界限；若一切都是相对的，则反抗教育不公的政治集体行动将丧失规范性道德基底。
 >
 > > [!axis] 后现代相对主义 vs [[Jürgen Habermas|哈贝马斯]]现代性未竟工程
-> > 争论启蒙理性项目应当被彻底埋葬，还是通过交往理性予以修复和完成。
+> > 争论启蒙理性项目应当被彻底埋葬，还是通过[[Communicative Rationality|交往理性]]予以修复和完成。
 > >
 > > - **后现代激进阵营** 认为启蒙理性本质上已沦为极权统治与技术规训工具，必须彻底解构。
 > > - **[[Jürgen Habermas|尤尔根·哈贝马斯]]（1987）** 坚称后现代主义在哲学上是“自我挫败的”，指斥其为一种新的保守主义（neo-conservatism），主张通过主体间交往行为与理性辩论完成现代性启蒙工程。
@@ -204,4 +210,4 @@ updated: 2026-12-18
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al. (2011, Ch. 1, pp. 27–29)]] — 解构詹姆逊后现代主义 11 项特征在教育探究中的[[Epistemology|认识论]]体现，及其与[[Post-structuralism|后结构主义]]的同盟；全书亦论及其对[[Reflexivity|反思性]][[Ethnography|民族志]]的启示。
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009, pp. 131–132, 136)]] — 考证比较教育学理论演进历程，揭示后现代主义作为 26 种核心[[Paradigm|范式]]之一，在打破战后西方现代化[[Grand Theory|宏大叙事]]垄断、推动多元理论共存中的关键地位。
-> - [[Argument_Peng_2009_GEO|彭正梅 (2009)]] — 梳理海德格尔、福柯、哈贝马斯、德里达与利奥塔对理性主体的批判，阐明反主客二元论与互为主体性如何催生[[Inclusive Education|全纳教育]]理想。
+> - [[Argument_Peng_2009_GEO|彭正梅 (2009)]] — 梳理[[Martin Heidegger|海德格尔]]、福柯、哈贝马斯、德里达与利奥塔对理性主体的批判，阐明反主客二元论与互为主体性如何催生[[Inclusive Education|全纳教育]]理想。

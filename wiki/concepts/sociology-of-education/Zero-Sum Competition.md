@@ -8,7 +8,7 @@ aliases:
 summary: "将竞争情境感知为一方所得必然建立在另一方所失之上的结构或文化信念。在西方学校同伴文化中，学生将有限考试名次理解为排他性排位，诱发对学术拔尖者的怨恨骚扰；在高等教育与劳动力市场中，文凭通胀则驱动求职竞争转化为围绕相对就业力的位置博弈。"
 type: concept
 domain: "sociology-of-education"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Nerd]]"
   - "[[Credential Inflation]]"
   - "[[Paradigm]]"
+  - "[[Higher Education Massification]]"
   - "[[Tall Poppy Syndrome]]"
   - "[[Social Economy]]"
   - "[[Self-Cultivation]]"
@@ -59,7 +60,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-05-24
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-12-19
 > [!citation-card] 李锦论零和竞争文化与同伴排斥
 > 美国儿童认为竞争最不愉快、最不喜欢。他们将竞争视为零和博弈：如果一个人领先并获胜，其余人必然落后并失败。其概念关键在于竞争无法使双方都成为赢家。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 95–96; 引述 Fülöp 研究)]]
 >
-> 高等教育大众化使得名校文凭仅构成进入筛选池的基本资格，无法单独提供排他性竞争优势。[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(引 Brown et al., 2003; 郑雅君, 2023, 第四章)]]
+> [[Higher Education Massification|高等教育大众化]]使得名校文凭仅构成进入筛选池的基本资格，无法单独提供排他性竞争优势。[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(引 Brown et al., 2003; 郑雅君, 2023, 第四章)]]
 
 > [!boundary]- 概念边界
 > - 不等于 普遍竞争行为（Universal Competition） — 竞争行为在各人类社会与教育体系中普遍存在；零和竞争特指将竞争结果编码为排他性得失判定、否认多方共赢可能性的特定文化建构。

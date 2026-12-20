@@ -11,7 +11,7 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 47
+fact_related_count: 49
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[Paradigm]]"
   - "[[Research Universities]]"
+  - "[[Higher Education Massification]]"
   - "[[Science and Technology Studies]]"
   - "[[Emergence]]"
   - "[[Document]]"
@@ -66,6 +67,7 @@ related_facts:
   - "[[National Institutes of Health]]"
   - "[[Ministry of Education, Culture, Sports, Science and Technology]]"
   - "[[CNRS]]"
+  - "[[Land-Grant Colleges]]"
   - "[[OECD]]"
   - "[[OECD AHELO Project]]"
   - "[[EU]]"
@@ -78,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-11
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -89,7 +91,7 @@ updated: 2026-12-12
 > [!event-context] 事件背景
 > - **时间跨度与空间地理** 2003 年初次由中国上海交通大学高等教育研究所正式公开发布，随后逐年迭代并向全球扩散。
 > - **核心当事主体** 上海交通大学高等教育研究所研究团队（刘念才团队，后独立为上海软科教育信息咨询有限公司）；全球顶尖[[Research Universities|研究型大学]]治理层；各国科技教育决策部门。
-> - **深层制度与社会背景** 20 世纪末至 21 世纪初，全球高等教育大众化迅猛推进、国际学术劳动力流动加速，以及全球审计社会（Audit Society）问责风潮兴起，对跨国可比的教育质量信息产生了迫切需求；同时中国推行“[[Project 985|985工程]]”等世界一流大学建设工程，亟须寻找客观的国际学术对标标尺。
+> - **深层制度与社会背景** 20 世纪末至 21 世纪初，全球[[Higher Education Massification|高等教育大众化]]迅猛推进、国际学术劳动力流动加速，以及全球审计社会（Audit Society）问责风潮兴起，对跨国可比的教育质量信息产生了迫切需求；同时中国推行“[[Project 985|985工程]]”等世界一流大学建设工程，亟须寻找客观的国际学术对标标尺。
 > - **直接触发契机** 各国既有大学评价系统普遍局限于本国国界且深受主观声誉[[Questionnaire|问卷]]争议影响，缺乏基于公开可验证科研硬数据的跨国横向比较工具。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 130–131)]]
 
 ---
@@ -158,7 +160,7 @@ updated: 2026-12-12
 > > 制度史学家与科技政策学者将 ARWU 视作战后去中心化科研体制在全球优选中的真实生产力映照；而批判社会学者则认为其以片面量化指标虚构了唯一的“世界一流大学”标准，掩盖了深层制度不公。
 > >
 > > - **制度效能与竞争优势视角** Atkinson & Blanpied 强调，ARWU 排名不仅未夸大美国实力，反而客观呈现了美国[[Research Universities|研究型大学]]因师生紧密互动、分散竞争性同行评审资助与跨校争夺学术人才所迸发出的巨大创新优势，而欧亚各国中央集权高教体系的平均主义支持未能产生同等质量的突破。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 41–43)]]
-> > - **估值社会学与使命剥夺视角** Boyadjieva 指出，ARWU 假定了一种未被清晰界定的单一“高等教育质量”，通过赋予自然科学与精英奖项极高权重，严重惩罚了以社会融合与多元教学为导向的公立赠地大学，将[[Heterogeneity|异质性]]的公共机构[[Alienation|异化]]为同质化的科研竞赛机器。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 132–136)]]
+> > - **估值社会学与使命剥夺视角** Boyadjieva 指出，ARWU 假定了一种未被清晰界定的单一“高等教育质量”，通过赋予自然科学与精英奖项极高权重，严重惩罚了以社会融合与多元教学为导向的公立[[Land-Grant Colleges|赠地大学]]，将[[Heterogeneity|异质性]]的公共机构[[Alienation|异化]]为同质化的科研竞赛机器。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 132–136)]]
 >
 > > [!axis] 教学成果测量的有效性困境
 > > 排名界关于是否能够以及如何测量高等教育本质质量的长久论战。

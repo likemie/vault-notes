@@ -5,7 +5,7 @@ aliases:
 summary: "跨越单一国家教育边界组织人员、共同生活、课程、评价与资格承认的教育实践和制度。既包含以跨文化理解为目的的教育计划，也包含全球化推动的流动市场扩张，以及当代发展型国家依托地缘战略资助推进南南合作的新型治理形态。"
 type: concept
 domain: "higher-education"
-related_count: 103
+related_count: 104
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Structural Adjustment Programs]]"
   - "[[International Education Hubs]]"
   - "[[Sino-Foreign Cooperation in Running Schools]]"
+  - "[[Higher Education Massification]]"
   - "[[Geopolitics]]"
   - "[[Innovation Ecosystem]]"
   - "[[Champ]]"
@@ -127,7 +128,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-16
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 
 ---
@@ -232,7 +233,7 @@ updated: 2026-12-16
 > **跨国教育代际演进与在地集群化维度** 国际教育从以师生跨境单向流动为特征的第一代模式，演进为以机构与项目跨境流动为特征的第二代跨国教育（TNE），进而在国家战略驱动下转向以[[International Education Hubs|国际教育枢纽]]为核心的第三代集群化本土国际化模式。
 
 > [!claim] [[Argument_Qu_2024_IJED|Qu and Dai (2024)]]
-> **三代跨境教育演化与在地化枢纽布局** 屈琼斐与戴德生（[[Argument_Qu_2024_IJED|Qu & Dai, 2024]]）指出，中国国际教育经历了从第一代师生跨境流动（如学生出境留学与来华留学）、第二代跨国教育（[[Sino-Foreign Cooperation in Running Schools|中外合作办学机构与项目]]）向第三代国际教育枢纽的演化。面对高等教育大众化（2020 年毛入学率达 58.4%）与复杂[[Geopolitics|地缘政治]]格局，中国采取三轨并行的国际教育策略：支持学生出境与来华留学（2020 年为全球第四大留学目的地，2019 年为亚洲第一）、在本土推进国际化（引入境外课程与评估框架）、并在特定试验区设立教育枢纽集群，推动教育、科研与产业[[Innovation Ecosystem|创新生态]]深度融合。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2–3, 8–10)]]
+> **三代跨境教育演化与在地化枢纽布局** 屈琼斐与戴德生（[[Argument_Qu_2024_IJED|Qu & Dai, 2024]]）指出，中国国际教育经历了从第一代师生跨境流动（如学生出境留学与来华留学）、第二代跨国教育（[[Sino-Foreign Cooperation in Running Schools|中外合作办学机构与项目]]）向第三代国际教育枢纽的演化。面对[[Higher Education Massification|高等教育大众化]]（2020 年毛入学率达 58.4%）与复杂[[Geopolitics|地缘政治]]格局，中国采取三轨并行的国际教育策略：支持学生出境与来华留学（2020 年为全球第四大留学目的地，2019 年为亚洲第一）、在本土推进国际化（引入境外课程与评估框架）、并在特定试验区设立教育枢纽集群，推动教育、科研与产业[[Innovation Ecosystem|创新生态]]深度融合。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2–3, 8–10)]]
 
 ---
 

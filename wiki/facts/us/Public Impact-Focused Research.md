@@ -11,7 +11,7 @@ fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
-issuing_organization: "Association of Public and Land-grant Universities (APLU)"
+issuing_organization: "Association of Public and [[Land-Grant Colleges|Land-grant Universities (APLU)]]"
 tags:
   - region/us
   - policy/research-policy
@@ -32,7 +32,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-10
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 ---

@@ -2,7 +2,7 @@
 summary: "演化经济学与科技政策的核心本体论概念，指创新具有根本不确定性、存量知识重组、累积路径依赖、集体分布式共创及非中性方向性，属于非线性的复杂系统演化过程；构成了超越新古典市场失灵假说与确立现代使命导向治理的理论原点。"
 type: concept
 domain: "science-policy"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -14,6 +14,7 @@ tags:
   - theme/transformative-change
   - theme/combinatorial-innovation
 related_concepts:
+  - "[[Social Economy]]"
   - "[[Ontology]]"
   - "[[Market Failure]]"
   - "[[Agile Governance]]"
@@ -32,6 +33,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Patient Capital]]"
   - "[[Directionality of Innovation]]"
+  - "[[Technical Code]]"
   - "[[Creativity]]"
   - "[[Tilting the Playing Field]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
@@ -63,7 +65,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-11
+updated: 2026-12-21
 title: Nature of Innovation
 aliases:
   - 创新本质
@@ -75,7 +77,7 @@ aliases:
 ---
 
 > [!def] Nature of Innovation
-> 创新的本质（Nature of Innovation / 创新本质）是指科技变迁与社会经济系统中创新活动所固有的[[Ontology|本体论]]特征与演化规律。在[[Evolutionary Economics|演化经济学]]与现代科学学中，创新被界定为一种非线性的、充满根本不确定性的、高度依赖存量构件重组与集体共创的复杂系统突变过程（Nelson & Winter, 1982; [[Argument_Wang_Barabasi_2021_Cambridge|Wang & Barabási, 2021]]）。它打破了传统新古典经济学将创新视为已知生产函数外生平移或静态研发要素线性转化的机械假设。[[Rainer Kattel|莱纳·卡特尔]]（Rainer Kattel）与[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）强调，深刻理解创新的演化本质是公共部门摆脱修补[[Market Failure|市场失灵]]教条、构建具备[[Agile Governance|敏捷试错]]能力的[[Public Dynamic Capabilities|公共部门动态能力]]的基础前提。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 787–792)]]
+> 创新的本质（Nature of Innovation / 创新本质）是指科技变迁与[[Social Economy|社会经济]]系统中创新活动所固有的[[Ontology|本体论]]特征与演化规律。在[[Evolutionary Economics|演化经济学]]与现代科学学中，创新被界定为一种非线性的、充满根本不确定性的、高度依赖存量构件重组与集体共创的复杂系统突变过程（Nelson & Winter, 1982; [[Argument_Wang_Barabasi_2021_Cambridge|Wang & Barabási, 2021]]）。它打破了传统新古典经济学将创新视为已知生产函数外生平移或静态研发要素线性转化的机械假设。[[Rainer Kattel|莱纳·卡特尔]]（Rainer Kattel）与[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）强调，深刻理解创新的演化本质是公共部门摆脱修补[[Market Failure|市场失灵]]教条、构建具备[[Agile Governance|敏捷试错]]能力的[[Public Dynamic Capabilities|公共部门动态能力]]的基础前提。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 787–792)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 确立了对创新现象的演化世界观：创新源于对既有技术构件的[[Combinatorial Novelty|非典型组合]]与试错实验，属于充满不确定性的系统质变。
@@ -134,7 +136,7 @@ aliases:
 
 ---
 
-> [!concept-proposition] 命题二｜科技创新的微观本质是对存量知识要素与技术代码的非典型重组
+> [!concept-proposition] 命题二｜科技创新的微观本质是对存量知识要素与[[Technical Code|技术代码]]的非典型重组
 > **组合创新机制与大数据计量证据** 探讨科学发现与技术发明的微观构架，论证创新主要源于对既有构件的跨界重构而非凭空突发。
 
 > [!claim] [[Argument_Wang_Barabasi_2021_Cambridge_Unit08|Wang, D. & Barabási, A.-L.]]

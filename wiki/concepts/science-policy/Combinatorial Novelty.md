@@ -10,7 +10,7 @@ aliases:
 summary: "通过将既有不同知识领域或技术构件进行非传统重组而产生新构想的创新机制；在带来高学术影响概率的同时伴随着极高的产出方差与同行评审偏见，唯有深植于成熟常规知识之上的非典型组合方能系统性放大科学突破概率。"
 type: concept
 domain: "science-policy"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Nature of Innovation]]"
   - "[[Document]]"
+  - "[[Technical Code]]"
   - "[[Assemblage]]"
   - "[[Paradigm]]"
   - "[[Heterogeneity]]"
@@ -71,7 +72,7 @@ updated: 2026-12-21
 > - **边界** 区别于单点突发式的无源孤立发明；组合新颖性强调新构想必然依托于既有知识存量，属于存量知识网络上的拓扑跳跃。
 
 > [!citation-card|notitle] 关键表述
-> 科学[[Document|文献]]与专利发明中的新思想多是对既有知识的原创性综合。例如蒸汽船结合了帆船与蒸汽机，第一辆汽车结合了自行车、马车与内燃机；当代 90% 的美国专利结合了至少两个技术代码，证实发明本质上是一个组合过程。在学术论著中，将罕见共同出现的跨领域期刊引文对进行[[Assemblage|组装]]，标志着对前人知识的非典型组合。[[Argument_Wang_Barabasi_2021_Cambridge_Unit08|(Wang & Barabási, 2021, pp. 189–191)]]
+> 科学[[Document|文献]]与专利发明中的新思想多是对既有知识的原创性综合。例如蒸汽船结合了帆船与蒸汽机，第一辆汽车结合了自行车、马车与内燃机；当代 90% 的美国专利结合了至少两个[[Technical Code|技术代码]]，证实发明本质上是一个组合过程。在学术论著中，将罕见共同出现的跨领域期刊引文对进行[[Assemblage|组装]]，标志着对前人知识的非典型组合。[[Argument_Wang_Barabasi_2021_Cambridge_Unit08|(Wang & Barabási, 2021, pp. 189–191)]]
 >
 > *New ideas typically synthesize existing knowledge... invention is increasingly a combinatorial process. If a paper cites a pair of journals that are rarely brought together, it may suggest that the paper introduces a novel combination of prior work.*
 

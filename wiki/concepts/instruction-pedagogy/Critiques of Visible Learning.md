@@ -7,9 +7,9 @@ aliases:
 summary: "围绕 John Hattie Visible Learning 展开的批评谱系，集中讨论效应量排名、元-元分析、教学理论、教育哲学、可见性政治和商业化政策扩张等争议。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 269
-related_level: 26
-related_stars: "💎💎💎💎💎💎💎💎⭐⭐"
+related_count: 270
+related_level: 27
+related_stars: "💎💎💎💎💎💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - visible-learning
@@ -114,6 +114,7 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Teacher as Activator]]"
   - "[[Champ]]"
+  - "[[Communicative Rationality]]"
   - "[[Value Neutrality]]"
   - "[[Big Science]]"
   - "[[Intentionality]]"
@@ -296,7 +297,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -738,7 +739,7 @@ updated: 2026-12-20
 > 哈蒂的体系根植于[[Positivism|实证主义]]的技术理性（Schön, 1983）。技术理性信奉手段—目的式的工程控制思维（Means-ends thinking），把复杂的育人活动简化为按单抓药的机械操作，从而为现代国家应对教育合法化危机提供了一套现成的技术治理方案。
 
 > [!proc] 现代学校合法化基础的变迁与系统殖民（Habermas 模型）
-> 1. **传统共识基础** 课程与文化规范原本立足于生活世界中公民的交往理性与价值认同（Ziehe, 1989）。
+> 1. **传统共识基础** 课程与文化规范原本立足于生活世界中公民的[[Communicative Rationality|交往理性]]与价值认同（Ziehe, 1989）。
 > 2. **晚期现代性的合法化危机** 市场需要适应经济竞争的劳动力，公众期待符合民主价值的育人目标。面对两者的张力，行政系统转向看似[[Value Neutrality|价值中立]]的技术专家逻辑来平息争议（Habermas, 1976）。
 > 3. **系统殖民生活世界** 行政系统以权力和金钱为媒介，不断从生活世界抽离价值以合理化市场导向的干预，侵蚀了师生参与学校的共同价值根基。
 

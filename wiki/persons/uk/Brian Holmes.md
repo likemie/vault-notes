@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 68
+person_related_count: 69
 person_related_level: 6
 person_related_stars: "💎💎"
 person_related_color: "#fef3c7"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Development Education]]"
   - "[[Scientific Reasoning]]"
   - "[[Transnational Education]]"
+  - "[[Higher Education Massification]]"
   - "[[National Character]]"
   - "[[Variable]]"
   - "[[Positivism]]"
@@ -101,7 +102,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-07
-updated: 2026-12-09
+updated: 2026-12-21
 ---
 
 ---
@@ -167,7 +168,7 @@ updated: 2026-12-09
 > > *Normative laws are man-made and can be accepted, rejected or changed by man... On the other hand, sociological laws... are hypothetical, and if they are to be scientific, should be refutable... sociological laws are not universally valid: they are contingent, in the sense that... they are dependent on the conditions under which they are to be applied.*
 
 > [!person-thesis] 主张三｜比较研究应围绕共同面临的政策问题展开多国体制对质
-> 霍姆斯在指导《西欧教育》学术设计时强调，比较教育不能停留于静态国别描述或抽象观念漫游，必须直面欧洲各国共同面临的技术性与体制性政策问题（如中等教育综合化、学术中学与现代中学分流、高等教育大众化扩张）。研究者应当将各项教育改革方案形式化为待检验的假说，系统审查各国的文化规范模式与客观机构初始条件，通过严密的情境逻辑推演预期后果与非意图制度阻滞；围绕政策问题的多国体制对照是检验社会学假设并指导审慎决策的最佳科学路径。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–20)]]; (Holmes, 1969)
+> 霍姆斯在指导《西欧教育》学术设计时强调，比较教育不能停留于静态国别描述或抽象观念漫游，必须直面欧洲各国共同面临的技术性与体制性政策问题（如中等教育综合化、学术中学与现代中学分流、[[Higher Education Massification|高等教育大众化]]扩张）。研究者应当将各项教育改革方案形式化为待检验的假说，系统审查各国的文化规范模式与客观机构初始条件，通过严密的情境逻辑推演预期后果与非意图制度阻滞；围绕政策问题的多国体制对照是检验社会学假设并指导审慎决策的最佳科学路径。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–20)]]; (Holmes, 1969)
 >
 > > [!thesis-quote] 霍姆斯论比较研究中的政策问题对质（1969）
 > > 比较教育研究应当将不同国家并置于共同面临的现实政策挑战面前，通过严谨审查各国的特定初始情境，推演改革方案的实际效果与潜在体制摩擦。

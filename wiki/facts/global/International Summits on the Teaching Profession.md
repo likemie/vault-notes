@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 24
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Research Utilization]]"
   - "[[Dialogue in Education]]"
+  - "[[Communicative Rationality]]"
 related_theories: []
 related_methods:
   - "[[Research Synthesis]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -154,4 +155,4 @@ updated: 2026-11-15
 > | [[Centre for Educational Research and Innovation]] | Fact (Organization) | 为 ISTP 峰会历届研讨议题提供循证政策简报与理论框架支撑的智库中心。 |
 > | [[Teaching and Learning International Survey]] | Fact (Program) | 为峰会提供教师工作环境与教学认知数据的核心跨国调查，其量表亦受峰会成果反哺。 |
 > | [[Research Utilization]] | Concept | 峰会所体现的实证研究直接嵌入宏观高层政策议程协商的典型机制。 |
-> | [[Dialogue in Education]] | Concept | 峰会运行的核心理论基础，通过多边平等交往理性化解教育政治利益分歧。 |
+> | [[Dialogue in Education]] | Concept | 峰会运行的核心理论基础，通过多边平等[[Communicative Rationality\|交往理性]]化解教育政治利益分歧。 |

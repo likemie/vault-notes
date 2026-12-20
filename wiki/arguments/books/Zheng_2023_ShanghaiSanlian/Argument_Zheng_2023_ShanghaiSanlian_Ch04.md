@@ -10,9 +10,9 @@ title: "Argument_Zheng_2023_ShanghaiSanlian_Ch04"
 argument_key: "Argument_Zheng_2023_ShanghaiSanlian_Ch04"
 argument_display_title: "金榜题名之后：大学生出路分化之谜"
 argument_kind: "book-chapter"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 61
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 book_title: "金榜题名之后：大学生出路分化之谜"
 publisher: "上海三联书店"
@@ -55,9 +55,11 @@ related_concepts:
   - "[[Performance Capital]]"
   - "[[Student Involvement]]"
   - "[[Narrative Capital]]"
+  - "[[Higher Education Massification]]"
   - "[[Zero-Sum Competition]]"
   - "[[Academic Achievement]]"
   - "[[Continuous Doctoral Training]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Economy of Experience]]"
   - "[[Cultural Capital]]"
   - "[[Professional Interest]]"
@@ -98,7 +100,7 @@ related_facts:
   - "[[Gaokao]]"
 status: draft
 created: 2026-11-17
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -174,7 +176,7 @@ updated: 2026-12-17
 
 > [!chain-link] 劳动力市场相对就业力的筛选传导链条
 > - **前提：文凭通胀导致毕业证书退化为初筛敲门砖**
->   高等教育大众化使得名校文凭仅构成进入筛选池的基本资格，无法单独提供[[Zero-Sum Competition|排他性竞争]]优势（Brown et al., 2003）。
+>   [[Higher Education Massification|高等教育大众化]]使得名校文凭仅构成进入筛选池的基本资格，无法单独提供[[Zero-Sum Competition|排他性竞争]]优势（Brown et al., 2003）。
 > - **机制：雇主筛选转向过往经历包装与为人处事**
 >   在知识经济背景下，雇主更看重求职者的综合素养、抗压能力与团队合作等[[Soft Power|软实力]]指标（Brown & Hesketh, 2004）。
 > - **分化：社会性投入成为打造差[[Alienation|异化]]简历的关键**
@@ -210,7 +212,7 @@ updated: 2026-12-17
 
 > [!case] 海文与钦凯的差异化投入实践
 > - **海文（北方大学工科 · 笃志[[Continuous Doctoral Training|直博]]科研）**
->   - *志在科研全情投入* 明确以学术科研为终身志业，大二主动联系专业教师加入课题组，入选拔尖创新人才培养计划。
+>   - *志在科研全情投入* 明确以学术科研为终身志业，大二主动联系专业教师加入课题组，入选[[Top-Notch Innovative Talent|拔尖创新人才]]培养计划。
 >   - *高强度实战产出* 主持大学生研究训练计划（Student Research Training, SRT）课题并参与新疆能源规划实战，大四直博并即将赴瑞典顶尖机构交流访问。
 > - **钦凯（南方大学化学系 · 上海优渥家庭）**
 >   - *先赋技能储备从容应对* 高中阶段托福成绩已轻松破百，化学实验动手娴熟，在近 30 个学分实验操作课中稳拿 A 等级，即使经常缺席公共英语课仍保持 3.6 以上绩点。

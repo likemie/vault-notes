@@ -9,9 +9,9 @@ aliases:
 summary: "以经验观察、受控检验与假设证伪为基础的系统性探究程序；传统实证主义将其预设为贯通自然与社会的普适法则，当代科学哲学与科学教育将其重构为多元情境化的社会认识论实践，而在跨国治理中其亦被超国家机构包装为客观中立的科学决策品牌以推行去政治化协调。"
 type: concept
 domain: "educational-philosophy"
-related_count: 118
-related_level: 11
-related_stars: "💎💎💎⭐⭐"
+related_count: 121
+related_level: 12
+related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - theme/research-methodology
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Epistemic Practices]]"
   - "[[Ontology]]"
   - "[[Technical Rationality]]"
+  - "[[Communicative Rationality]]"
   - "[[Instrumental Rationality]]"
   - "[[Evidence-Based Education]]"
   - "[[Deprofessionalisation]]"
@@ -68,6 +69,7 @@ related_concepts:
   - "[[Epistemological Beliefs]]"
   - "[[Creativity]]"
   - "[[Evidence-Based Teaching]]"
+  - "[[Folk-View of Science]]"
   - "[[Big Science]]"
   - "[[Visible Learning]]"
   - "[[Web-Based Learning]]"
@@ -103,6 +105,7 @@ related_methods:
   - "[[Random Assignment]]"
   - "[[Natural Experiment]]"
   - "[[Analytic Framework]]"
+  - "[[Inference to the Best Explanation]]"
 related_instruments: []
 related_persons:
   - "[[Anthony Giddens]]"
@@ -147,7 +150,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
@@ -249,7 +252,7 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题三｜将科学方法窄化为去情境的技术操作会导致[[Scientism|科学主义]]迷思与教育[[Ontology|本体论]]遮蔽
-> **[[Scientism|科学主义]]批判与教育[[Ontology|本体论]]遮蔽** 该维度聚焦现代性[[Technical Rationality|技术理性]]膨胀对人类主体能动性、复杂交往理性与教育本质属性的消解。
+> **[[Scientism|科学主义]]批判与教育[[Ontology|本体论]]遮蔽** 该维度聚焦现代性[[Technical Rationality|技术理性]]膨胀对人类主体能动性、复杂[[Communicative Rationality|交往理性]]与教育本质属性的消解。
 
 > [!claim] [[Jürgen Habermas|Habermas, J.]]
 > **实证主义科学主义对生活世界的[[Instrumental Rationality|工具理性]]殖民** 当实证主义将科学方法垄断为人类真理的唯一标准时，它便异化为一种霸权性的[[Scientism|科学主义]]意识形态；这种思维将所有人类知识窄化为追求技术控制的工具理性，不仅抹杀了人文审美、道德反思与批判解放的知识形式，更是将活生生的人类行动者贬低为受机械规律摆布的被动物体。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, pp. 437–440)]]
@@ -336,7 +339,7 @@ updated: 2026-12-07
 
 > [!critique|notitle] 对科学教育中“配方式实验规程”的认识论批判
 > - **僵化学生的[[Epistemological Beliefs|认识论信念]]** 中小学科学教育长期将科学方法教条化为“一步步执行的实验室步骤”。这导致学生发展出了极为幼稚的[[Formal Epistemology|形式认识论]]——他们误以为做实验就是“为了证明预设是正确的”，把理论视为“不需要证据的猜测”，完全忽视了科学方法背后的[[Creativity|创造性]]、暂定性与模型建构的复杂本质。[[Argument_Sandoval_2005_SE|(Sandoval, 2005, p. 642)]]; [[Argument_Kelly_Licona_2018_EpistemicPractices|(Kelly & Licona, 2018, pp. 144–145)]]
-> - **[[Evidence-Based Teaching|循证教学]]的“民间科学观”误读** 循证教学倡导者将科学方法简化为受控实验确证阶段，忽视观察、建模、猜想与直觉在天文学、气象学、流行病学及重[[Big Science|大科学]]发现中的核心作用，并将无理论支撑的五步实验公式强加于开放教育系统。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 110–112, 117–118)]]
+> - **[[Evidence-Based Teaching|循证教学]]的“[[Folk-View of Science|民间科学观]]”误读** 循证教学倡导者将科学方法简化为受控实验确证阶段，忽视观察、建模、猜想与直觉在天文学、气象学、流行病学及重[[Big Science|大科学]]发现中的核心作用，并将无理论支撑的五步实验公式强加于开放教育系统。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 110–112, 117–118)]]
 
 > [!warning|limits] 适用局限与休谟鸿沟
 > 科学方法擅长揭示现象之间的经验相关与因果机制，但无法跨越逻辑上的“休谟鸿沟”（自然主义谬误）——实然经验数据无法直接推导出应然伦理价值判断；若将教育政策的价值取向完全交由所谓“实证数据”裁决，必然滑向技术统治论与价值虚无主义。
@@ -389,4 +392,4 @@ updated: 2026-12-07
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 从两级[[Fixed-Effect Model|固定效应]]数学公理推导出宏观[[Research Synthesis|证据综合]]的六项方法论要求，运用数据基础批判、内部合规批判与外部认识论批判三层次框架，实证解构《[[Visible Learning|可见的学习]]》借用科学方法外衣却违背基础计量规范引发的排名虚真，提出建设中央标准化证据数据库。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 剖析德国应对 PISA 冲击过程中，以量化可测胜任力为导向的经验科学研究对德意志人文学派普通教学论传统的范式替代历程。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 援引费曼、布里奇曼与梅达沃界定科学独立于单一方法，批评 [[No Child Left Behind Act 2001|NCLB]] 将随机实验等同于科学，主张教育研究采用多元方法并开展自由辩论。
-> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 解构循证教学对科学方法的“民间观点”误读，论证非实验科学在观察、建模与最佳解释推理中的方法多元性（pp. 110–112, 117–118）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 解构循证教学对科学方法的“民间观点”误读，论证非实验科学在观察、建模与[[Inference to the Best Explanation|最佳解释推理]]中的方法多元性（pp. 110–112, 117–118）。

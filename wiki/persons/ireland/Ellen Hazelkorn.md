@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: ireland
 person_region: "ireland"
-person_related_count: 7
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Geopolitics of Higher Education]]"
   - "[[Geopolitics]]"
   - "[[Geopolitics of Knowledge]]"
+  - "[[Higher Education Massification]]"
 related_theories: []
 related_methods:
   - "[[Analytic Framework]]"
@@ -38,7 +39,7 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-11'
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 > [!person-profile] 人物档案
@@ -70,7 +71,7 @@ updated: 2026-10-22
 ---
 
 > [!tip] 核心思想
-> Hazelkorn 的核心理论贡献包括：（1）排名是"[[Geopolitics of Higher Education\|高等教育地缘政治]]的隐喻"——它们通过测量有限领域的基础研究，为"受益于数十年甚至数世纪积累的财富和投资"的精英大学和国家提供系统性竞争优势（Hazelkorn, 2018, p.10）；（2）"排名已成为必然"——尽管持续受到批评，排名的出现是高等教育大众化、市场化和全球化的结构性后果；（3）排名的驱动力取决于指标选择——"排名无疑驱动行为……但驱动力向何方取决于指标的选择"（Hazelkorn, 2019, p.9）([[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, pp.126, 130, 132]])。
+> Hazelkorn 的核心理论贡献包括：（1）排名是"[[Geopolitics of Higher Education\|高等教育地缘政治]]的隐喻"——它们通过测量有限领域的基础研究，为"受益于数十年甚至数世纪积累的财富和投资"的精英大学和国家提供系统性竞争优势（Hazelkorn, 2018, p.10）；（2）"排名已成为必然"——尽管持续受到批评，排名的出现是[[Higher Education Massification|高等教育大众化]]、市场化和全球化的结构性后果；（3）排名的驱动力取决于指标选择——"排名无疑驱动行为……但驱动力向何方取决于指标的选择"（Hazelkorn, 2019, p.9）([[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, pp.126, 130, 132]])。
 
 > [!quote|notitle]
 > "rankings are here to stay" 和 "nowhere to hide"（Hazelkorn, 2014, p.23, cited in [[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, p.130]]）

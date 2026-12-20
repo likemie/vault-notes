@@ -12,7 +12,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 44
+fact_related_count: 47
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Study Abroad]]"
   - "[[Grandes Ecoles]]"
   - "[[International Branch Campus]]"
+  - "[[Higher Education Massification]]"
   - "[[Knowledge-Based Economy]]"
   - "[[International Education Hubs]]"
   - "[[Transnational Education]]"
@@ -64,6 +65,8 @@ related_facts:
   - "[[Guangdong-Hong Kong-Macau Greater Bay Area]]"
   - "[[Belt and Road Education Action Plan]]"
   - "[[Opinions on Strengthening Organized Scientific Research in Universities]]"
+  - "[[Chinese National Laboratories]]"
+  - "[[State Key Laboratories]]"
   - "[[Hainan International Education Innovation Pilot Zone]]"
   - "[[Institute of Education Sciences]]"
   - "[[China Scholarship Council]]"
@@ -122,7 +125,7 @@ updated: 2026-12-21
 >   - **2016** 印发《[[Belt and Road Education Action Plan|推进共建“一带一路”教育行动]]》，系统布局教育互联互通与人才联合培养丝路合作网络。[[Argument_Woo_2023_HEP|(Woo, 2023)]]
 >   - **2017** 联合财政部、国家发改委印发《统筹推进世界一流大学和一流学科建设实施办法（暂行）》，全面启动首轮“双一流”建设。
 >   - **2019** 联合广东省人民政府推进粤港澳大湾区[[International Education|国际教育]]示范区建设，特许批准香港高水平大学在大湾区内地设立合作大学（如香港中文大学（深圳）、香港科技大学（广州））。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 6–7)]]; [[Argument_Cai_Gao_Liu_2025_HE|(Cai et al., 2025, pp. 7–8)]]
->   - **2022** 印发《[[Opinions on Strengthening Organized Scientific Research in Universities|关于加强高校有组织科研推动高水平自立自强的若干意见]]》，推动高校依托新型举国体制加强[[Organized Scientific Research|有组织科研]]并对接[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]；但研究指出，针对高校依托国家实验室与全国重点实验室嵌入的具体操作细则仍显不足。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 105, 110)]]
+>   - **2022** 印发《[[Opinions on Strengthening Organized Scientific Research in Universities|关于加强高校有组织科研推动高水平自立自强的若干意见]]》，推动高校依托新型举国体制加强[[Organized Scientific Research|有组织科研]]并对接[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]；但研究指出，针对高校依托[[Chinese National Laboratories|国家实验室]]与[[State Key Laboratories|全国重点实验室]]嵌入的具体操作细则仍显不足。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 105, 110)]]
 >   - **2023** 联合海南省人民政府发布《境外高等教育机构在海南自由贸易港办学暂行规定》，允许境外理工农医类顶尖高校在[[Hainan International Education Innovation Pilot Zone|陵水黎安国际教育创新试验区]]独立全资办学，打破三十年来必须由中方高校对等合作办学的法定刚性门槛。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2, 7, 10)]]
 
 ---
@@ -155,7 +158,7 @@ updated: 2026-12-21
 
 > [!indicators] 影响力维度与指标
 > - **全国教育体量与规模覆盖** 统筹规制覆盖全国各级各类学校 51.8 万余所，管理在校学生近 3 亿人，专业专任教师 1,800 余万人，维持着全球最大规模的国家[[National Education|国民教育]]体系。
-> - **高等教育普及化推进程度** 推动中国高等教育毛入学率自 1990 年的 3% 攀升至 2020 年的 58%，进入高等教育普及化阶段，成为支撑国家[[Knowledge-Based Economy|知识经济]]与[[International Education Hubs|国际教育枢纽]]建设的人力资源基座。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 3–4)]]
+> - **[[Higher Education Massification|高等教育普及化]]推进程度** 推动中国高等教育毛入学率自 1990 年的 3% 攀升至 2020 年的 58%，进入高等教育普及化阶段，成为支撑国家[[Knowledge-Based Economy|知识经济]]与[[International Education Hubs|国际教育枢纽]]建设的人力资源基座。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 3–4)]]
 > - **[[Transnational Education|跨境教育]]与涉外办学矩阵** 截至 2023 年，在全国特许批准依法设立的中外合作办学机构与项目超过 2,400 个，在校生超过 60 万人，并在海南陵水设立独立办学校区试点。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2, 7)]]
 
 > [!finding-cards] 关键成效与辐射影响

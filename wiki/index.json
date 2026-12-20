@@ -6224,6 +6224,15 @@
     ]
   },
   {
+    "title": "Communicative Rationality",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Communicative Rationality.md",
+    "aliases": [
+      "交往理性",
+      "交往合理性"
+    ]
+  },
+  {
     "title": "Complexity Reduction",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Complexity Reduction.md",
@@ -6561,6 +6570,17 @@
       "艺术终结论",
       "艺术的过去性特征",
       "Vergangenheitscharakter der Kunst"
+    ]
+  },
+  {
+    "title": "Enframing",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Enframing.md",
+    "aliases": [
+      "集置",
+      "技术集置",
+      "数字集置",
+      "Gestell"
     ]
   },
   {
@@ -8274,6 +8294,14 @@
       "意会知识",
       "默会之知",
       "tacit dimension"
+    ]
+  },
+  {
+    "title": "Technical Code",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Technical Code.md",
+    "aliases": [
+      "技术代码"
     ]
   },
   {
@@ -13136,6 +13164,18 @@
       "高等教育准入",
       "高等教育入学机会",
       "HE Access"
+    ]
+  },
+  {
+    "title": "Higher Education Massification",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Higher Education Massification.md",
+    "aliases": [
+      "高等教育大众化",
+      "高等教育普及化",
+      "高等教育大众化与普及化",
+      "Mass Higher Education",
+      "Universal Higher Education"
     ]
   },
   {
@@ -27162,6 +27202,15 @@
     ]
   },
   {
+    "title": "Critical Theory of Technology",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Critical Theory of Technology.md",
+    "aliases": [
+      "技术批判理论",
+      "技术批判视角"
+    ]
+  },
+  {
     "title": "Davies' Subjectification Theory",
     "type": "theory",
     "path": "wiki/theories/educational-philosophy/Davies' Subjectification Theory.md",
@@ -32838,6 +32887,18 @@
       "复合引文指标",
       "c-score",
       "复合引用指标"
+    ]
+  },
+  {
+    "title": "Composite Index Construction",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Composite Index Construction.md",
+    "aliases": [
+      "综合指数法",
+      "综合评价指数构建",
+      "复合指标构建",
+      "Composite Indicator",
+      "Composite Index"
     ]
   },
   {
@@ -41941,6 +42002,16 @@
     ]
   },
   {
+    "title": "Andrew Feenberg",
+    "type": "person",
+    "path": "wiki/persons/us/Andrew Feenberg.md",
+    "aliases": [
+      "安德鲁·芬伯格",
+      "芬伯格",
+      "Feenberg, A."
+    ]
+  },
+  {
     "title": "Andrew G. Walder",
     "type": "person",
     "path": "wiki/persons/us/Andrew G. Walder.md",
@@ -47296,6 +47367,16 @@
       "丝绸之路经济带和21世纪海上丝绸之路",
       "Belt and Road",
       "One Belt One Road"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "China Family Panel Studies",
+    "type": "fact",
+    "path": "wiki/facts/china/China Family Panel Studies.md",
+    "aliases": [
+      "中国家庭追踪调查",
+      "CFPS"
     ],
     "subtype": "program"
   },
@@ -58960,6 +59041,18 @@
     "subtype": "organization"
   },
   {
+    "title": "Land-Grant Colleges",
+    "type": "fact",
+    "path": "wiki/facts/us/Land-Grant Colleges.md",
+    "aliases": [
+      "赠地学院",
+      "赠地大学",
+      "Land-Grant Universities",
+      "Land-Grant Colleges and Universities"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Loan Programs Office",
     "type": "fact",
     "path": "wiki/facts/us/Loan Programs Office.md",
@@ -63427,6 +63520,11 @@
     "title": "Argument_Zhang_Zhao_2026_EDR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Zhao_2026_EDR.md"
+  },
+  {
+    "title": "Argument_Zhao_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
   },
   {
     "title": "Argument_Zhao_Li_2026_EDR",

@@ -11,7 +11,7 @@ aliases:
 summary: "19世纪初由威廉·冯·洪堡在创办柏林大学时确立的现代大学制度原型；确立了教学与科研相统一、学术自由与寂寞独处的现代高教三大核心原则，首次打破了中世纪与启蒙时代欧洲大学不从事科研的传统，成为现代研究型大学的奠基母本与全球高等教育转型的制度源头。"
 type: concept
 domain: "higher-education"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Shopping Mall Model of Research Universities]]"
   - "[[Grandes Ecoles]]"
 related_facts:
+  - "[[Land-Grant Colleges]]"
   - "[[Morrill Land-Grant Act of 1862]]"
   - "[[The Royal Society]]"
   - "[[Max Planck Society]]"
@@ -43,7 +44,7 @@ related_persons: []
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-02
+updated: 2026-12-21
 ---
 
 ---
@@ -54,7 +55,7 @@ updated: 2026-11-02
 > [!concept-lens] 概念透镜
 > - **制度突破** 打破长达数百年将科学发现排斥在大学体制之外、仅依托私人赞助或外部王室科学院的旧格局，使大学一跃成为国家知识生产的中心。
 > - **核心隐喻** 大学是师生共同在无功利探索氛围中追求真理的“研究共同体”，有别于机械传授现成定论的“学校”。
-> - **适用边界** 原生于 19 世纪欧陆哲学背景，强调纯粹精神涵育（[[Bildung]]）；在跨国移植过程中衍生出强调产业应用与社会服务的实用型变体（如美国赠地大学与现代研究型大学）。
+> - **适用边界** 原生于 19 世纪欧陆哲学背景，强调纯粹精神涵育（[[Bildung]]）；在跨国移植过程中衍生出强调产业应用与社会服务的实用型变体（如美国[[Land-Grant Colleges|赠地大学]]与现代研究型大学）。
 
 ---
 

@@ -10,7 +10,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 108
+fact_related_count: 109
 fact_related_level: 10
 fact_related_stars: "💎💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -88,6 +88,7 @@ related_persons:
   - "[[Eric Hanushek]]"
   - "[[Robert Slavin]]"
   - "[[David Berliner]]"
+  - "[[Andrew Feenberg]]"
 related_facts:
   - "[[United States Congress]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
@@ -141,7 +142,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -159,7 +160,7 @@ updated: 2026-12-20
 > NCLB 强制要求各州建立统一学术标准与 3–8 年级全员年度测试问责体系，确立[[Adequate Yearly Progress|学年充分进展]]（[[Adequate Yearly Progress|AYP]]）阶梯制裁，并将全文 110 次提及的“[[Scientifically Based Research|科学本位研究]]”（SBR）作为联邦教育拨款与采购的法定准入门槛。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 16)]]; [[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 253–254)]]
 
 > [!policy-design] 政策设计
-> - **政策目标** 确保所有儿童接受公平、高质量教育，消除基于种族、贫困和特殊需求的[[Academic Achievement|学业成就]]差距，要求到 2013–2014 学年全美学生 100% 达到州立标准的“熟练”（proficient）水平。
+> - **政策目标** 确保所有儿童接受公平、高质量教育，消除基于种族、贫困和特殊需求的[[Academic Achievement|学业成就]]差距，要求到 2013–2014 学年全[[Philosophical Aesthetics|美学]]生 100% 达到州立标准的“熟练”（proficient）水平。
 > - **适用对象** 全美各州教育厅、学区公立中小学校、K–12 教师及在读学生。
 > - **政策工具** 借助联邦 [[Elementary and Secondary Education Act of 1965|ESEA]] 专项拨款（整体拨款因法案增长 18%），重点嵌入以下核心项目：
 >   - **[[Title I of the Elementary and Secondary Education Act|Title I]]** 为高贫困学校提供补充教育资金；
@@ -292,7 +293,7 @@ updated: 2026-12-20
 > > 联邦政府借助财政拨款限制对教育研究范式进行行政规制，引发[[Knowledge Production|知识生产]]生态的深层失衡。
 > >
 > > - **[[Argument_Revai_2022_ChangingLandscape|Révai (2022)]] & Fazekas and Burns (2012)** NCLB 作为国家立法强行规定教育研究议程的典型案例，通过财政拨款限制（funding restrictions）将研究资助严苛绑定于特定实证方法（尤其是大规模量化 [[Randomised Controlled Trials|RCT]]），对国家教育科研生产方式进行强力规训。
-> > - **[[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003, pp. 31–34)]] 的制度功能分野剖析** 指出学界早期对 NCLB 的抗议往往将其与整个联邦教育科研体系（如 ESRA 2002 与 IES）混为一谈；NCLB 的法定定义本质上是服务支出法案（Service Statute）下的财务合规门槛，用于要求受助学区证明联邦公帑采购方案的有效性，因此必然偏向控制论下的严格实验假设检验；但如果将这种服务支出标准误用为全域科学研究的唯一准则，则会严重扼杀探索性与理论性研究。后续 [[Education Sciences Reform Act 2002|ESRA 2002]] 在国会听证与专业质证下确立“方法契合[[Research Question|研究问题]]”，正是对 NCLB 单一实验垄断的制度纠偏。
+> > - **[[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003, pp. 31–34)]] 的制度功能分野剖析** 指出学界早期对 NCLB 的抗议往往将其与整个联邦教育科研体系（如 ESRA 2002 与 IES）混为一谈；NCLB 的法定定义本质上是服务支出法案（Service Statute）下的财务合规门槛，用于要求受助学区证明联邦公帑采购方案的有效性，因此必然偏向控制论下的严格实验假设检验；但如果将这种服务支出[[Standard Error|标准误]]用为全域科学研究的唯一准则，则会严重扼杀探索性与理论性研究。后续 [[Education Sciences Reform Act 2002|ESRA 2002]] 在国会听证与专业质证下确立“方法契合[[Research Question|研究问题]]”，正是对 NCLB 单一实验垄断的制度纠偏。
 > > - **[[Argument_Burns_Schuller_2022_BrokerageAgencies|Burns and Schuller (2022, pp. 60–65)]]** 尽管这种以单一[[Causality|因果推断]]为核心的标准保障了 [[What Works Clearinghouse|WWC]] 的高[[Internal Validity|内部效度]]并赢得了制度化预算，但其严苛门槛导致干预方案筛选通过率畸低，且在制度上排斥了本土[[Phronesis|实践智慧]]与质性证据，甚至使“证据知情”标签容易沦为商业利益集团的营销工具。这种方法学垄断危机直接促使后续 ESSA (2015) 走向包容性更强的四级[[Operationalization|操作化]]分级框架。
 > > - **[[David Berliner|大卫·伯林纳]]（[[Argument_Berliner_2002_ER|Berliner, 2002, pp. 18, 20]]）的[[Scientific Method|科学方法]]论批判** 指出 NCLB 全文逾百次提及“循证实践”与“科学研究”，实质上将其作为随机实验的代名词，混淆了特定研究方法与科学探究目标，属于方法论上的迷信思维；在教育情境充满地方[[Heterogeneity|异质性]]与高阶交互的条件下，联邦政府一边将随机实验奉为唯一合法标准，一边却无视既有明确实证证据（如小班化与高质量早期教育的有效性，以及[[Grade Retention|留级]]、[[Out-of-Field Teaching|非专业对口教学]]与窄化课程的[[High-Stakes Testing|高利害测验]]的危害）。
 > > - **知识生态扭曲效应** 这种方法学垄断压制了非[[Experimental Research|实验研究]]、质性探索与理论建构空间，忽视了复杂教育情境中不同类型知识的互补性，导致教育研究成果与一线复杂的实践生态脱节。
@@ -300,7 +301,7 @@ updated: 2026-12-20
 > > [!axis] 争议四：空间流动性的病态化编码与“漂泊”问责推诿
 > > 联邦法律预设稳定定居为正常状态，将学生跨区流动技术化编码为“漂泊”，引发空间治理学与弱势家庭生存策略的深刻冲突。
 > >
-> > - **奥芬伯格（Offenberg, 2004）** 证明学校管理层将高流动率转化为未能达成 [[Adequate Yearly Progress|AYP]] 的规避借口，使流动学生沦为学校免责的制度替罪羊。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 362)]]
+> > - **奥[[Andrew Feenberg|芬伯格]]（Offenberg, 2004）** 证明学校管理层将高流动率转化为未能达成 [[Adequate Yearly Progress|AYP]] 的规避借口，使流动学生沦为学校免责的制度替罪羊。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 362)]]
 > > - **伦伯格（Rumberger, 2003）与科博等（Kerbow et al., 2003）** 实证表明 60% 的转校由居住变动诱发，低收入家庭往往主动通过流动逃离暴力与失败学校，而 NCLB 的固定空间圈禁惩罚了弱势家庭的自救行动。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 363)]]
 > > - **索贝与菲舍尔（[[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe & Fischer, 2009]]）** 批评 NCLB 的学校报告卡通过将空间流动病态化为“漂泊”（[[Transiency]]），再生产了空间围堵与人口分类治理，与欧洲将流动视为积极公民资本的政策形成鲜明对比。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 361–362)]]
 

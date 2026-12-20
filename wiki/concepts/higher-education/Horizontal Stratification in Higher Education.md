@@ -7,7 +7,7 @@ aliases:
 summary: "指高等教育规模扩张后，不平等焦点由是否接受高等教育的“纵向获得”转移至院校层级、学科专业与文凭声望等质的“横向差异”的社会学构念。"
 type: concept
 domain: "higher-education"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Credential Inflation]]"
   - "[[Research Universities]]"
+  - "[[Higher Education Massification]]"
   - "[[Cultural Capital]]"
 related_theories: []
 related_methods: []
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-17
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-12-20
 > |------|------------------|--------------|--------------------------------------|
 > | 分析对象 | 同一高等教育阶段内部的院校声望与专业区隔 | 不同学段（初中、高中、大学）之间的受教育年限增长 | 劳动力市场中既有文凭的购买力与筛选门槛变动 |
 > | 核心机制 | 优势阶层向顶尖[[Research Universities\|研究型大学]]与高回报专业集聚 | 阶层背景决定个体在特定分流节点的升学概率 | 供给过剩驱使雇主抬高准入门槛，诱发学历再竞争 |
-> | 适用阶段 | 高等教育大众化与普及化成熟期 | 基础教育普及期与高等教育精英化早期 | 高等教育大规模扩招引发市场供求失衡期 |
+> | 适用阶段 | [[Higher Education Massification\|高等教育大众化与普及化]]成熟期 | 基础教育普及期与高等教育精英化早期 | 高等教育大规模扩招引发市场供求失衡期 |
 
 ---
 

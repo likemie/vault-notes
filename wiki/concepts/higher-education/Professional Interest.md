@@ -8,10 +8,10 @@ aliases:
 summary: "个体对特定学科专业领域长期稳定的内在价值认同、深层探究热情与求知定向，兼具超越情境刺激的认知坚守与学术抱负，构成拔尖创新人才从事深层次知识创造的核心内在动力。"
 type: concept
 domain: "higher-education"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 33
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/higher-education
   - theme/academic-talent
@@ -19,10 +19,13 @@ tags:
   - theme/learning-interest
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Champ]]"
   - "[[Commensuration]]"
   - "[[Document]]"
   - "[[Research Question]]"
+  - "[[Strategic Scientists]]"
+  - "[[Goal-Controlled Mode]]"
   - "[[Knowledge Production]]"
   - "[[Heterogeneity]]"
   - "[[Early-Career Researchers]]"
@@ -34,16 +37,18 @@ related_concepts:
   - "[[Original Innovation Capability]]"
   - "[[Continuous Research Funding]]"
   - "[[Alienation]]"
-  - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
+  - "[[Academic Engagement]]"
 related_theories: []
 related_methods:
+  - "[[Progressive Focussing]]"
   - "[[Effect Size]]"
   - "[[Curriculum Vitae Analysis]]"
   - "[[In-depth Interview]]"
   - "[[Questionnaire]]"
 related_instruments: []
 related_persons:
+  - "[[Yajun Zheng]]"
   - "[[John Dewey]]"
 related_facts: []
 related_arguments:
@@ -55,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 ---
@@ -64,7 +69,7 @@ updated: 2026-12-19
 > 专业志趣（Professional Interest）指学者或受教育者在学术发展历程中形成的对特定学科领域、核心科学问题与理论[[Paradigm|范式]]兼具长期稳定性、深层探究热情、学术抱负与价值承诺的内在动力系统。它超越了自发而短暂的情境性好奇，表现为在面临实验挫折、研究瓶颈与长期不确定性时依然坚持深度钻研的认知定向与心智投入。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 36)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 强调专业抱负、稳定探究好奇与专业学术活动规范化实践的深度结合，是拔尖创新人才实现自主知识创造的心理底色。
+> - **含义** 强调专业抱负、稳定探究好奇与专业学术活动规范化实践的深度结合，是[[Top-Notch Innovative Talent|拔尖创新人才]]实现自主知识创造的心理底色。
 > - **用途** 用于解释科学精英在学术生涯早期如何确立毕生深耕的学术方向，评估高等教育课程、实验室实践与导师引导在学生学术心智塑造中的实质功效。
 > - **边界** 不等于单一课程的浅层情境兴趣，亦不等于追求功利声望的职业升迁诉求；它始终以深层学术问题为中心。
 
@@ -94,7 +99,7 @@ updated: 2026-12-19
 > - **内在价值认同与探究执念** 个体对学科深层知识结构与未解之谜产生不可动摇的敬畏与好奇，确立长程学术生涯锚点。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 36)]]
 > - **前沿科学实践与环境浸润** 本科或研究生早期的实验室助研经历、前沿[[Document|文献]]研读与真实科研课题参与，将模糊好奇转化为具体专业[[Research Question|研究问题]]。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 36)]]
 > - **跨学科通约与方法迁移** 广泛涉猎相邻学科，通过跨学科阅读领悟方法共通性，从而激发深层专业志趣。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 36)]]
-> - **学术志趣与国家需求对接** 基础研究攻坚要求学者将求知好奇心与国家战略需求紧密结合，依托战略科学家领航与产业一线实战打破闭门探索局限。[[Argument_Mo_2026_BNSFC|(莫申江等, 2026)]]
+> - **学术志趣与国家需求对接** 基础研究攻坚要求学者将求知好奇心与国家战略需求紧密结合，依托[[Strategic Scientists|战略科学家]]领航与产业一线实战打破闭门探索局限。[[Argument_Mo_2026_BNSFC|(莫申江等, 2026)]]
 
 > [!logic-map]- 专业志趣形成动力结构
 > ```mermaid
@@ -114,7 +119,7 @@ updated: 2026-12-19
 > **本科阶段作为专业志趣定型的关键窗口** 1901—2025 年 757 位诺贝尔奖得主的履历与传记分析证实，近半数（49.31%）诺奖得主在本科阶段确立专业志趣，16.07% 在研究生阶段定型，二者合计达 65.38%；本科阶段的课程学习、实验室兼职助研、名师讲座与师生互动构成了学术志趣形成的最关键情境。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 36)]]
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|Zheng, Y.]]
-> **实践探寻中的逐步聚焦与试错淘汰机制** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）揭示，大学生的专业志趣与职业理想是行动者主动投身课外社会性实践后的反思产物，超越了先验给定的静态心理禀赋假定。目标掌控者在大学期间发展出两类典型志趣建构机制：一是依托科研课题与专业社团“顺藤摸瓜”逐步聚焦深层学术志趣；二是通过多重跨界实习与竞赛试错，在排除不适配方向后以“排除法”淘汰锁定职业志趣。
+> **实践探寻中的[[Progressive Focussing|逐步聚焦]]与试错淘汰机制** [[Yajun Zheng|郑雅君]]（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）揭示，大学生的专业志趣与职业理想是行动者主动投身课外社会性实践后的反思产物，超越了先验给定的静态心理禀赋假定。[[Goal-Controlled Mode|目标掌控]]者在大学期间发展出两类典型志趣建构机制：一是依托科研课题与专业社团“顺藤摸瓜”逐步聚焦深层学术志趣；二是通过多重跨界实习与竞赛试错，在排除不适配方向后以“排除法”淘汰锁定职业志趣。
 
 ---
 
@@ -147,7 +152,7 @@ updated: 2026-12-19
 > > [!axis] 先天早熟神童论 vs 制度化系统浸润论
 > > 争论顶尖科学家的学术志向是幼年早慧的天赋自然展现，还是在规范化高等教育制度中逐步淬炼定型。
 > >
-> > - **早熟天赋论** 强调部分科学[[Genius|天才]]童年时期展现的过人好奇心与自学能力。
+> > - **早熟天赋论** 强调部分科学天才童年时期展现的过人好奇心与自学能力。
 > > - **制度浸润论** 实证表明六成以上学者在大学及之后完成志趣定型，系统的专业训练、前沿课程与学术共同体浸润是不可逾越的制度载体。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 36)]]
 >
 > > [!axis] 过早专业定向 vs 宽口径通识探索
@@ -183,7 +188,7 @@ updated: 2026-12-19
 > | [[Original Innovation Capability]] | 概念 | 学术志趣是驱动青年人才耐住寂寞实现从 0 到 1 原始创新的核心心理资本。 |
 > | [[Continuous Research Funding]] | 概念 | 延续性资助有效保护学者对核心科学难题的持久探究志趣，抵御短期量化[[Alienation\|异化]]。 |
 > | [[Goal-Controlled Mode]] | 概念 | 目标掌控者在高中阶段即建立起清晰的专业志趣，并将其转化为大学长程规划的核心动力。 |
-> | [[Intuition-Dependent Mode]] | 概念 | 直觉依赖者常因缺乏前期志趣探索机会，在专业选择与学业投入中陷入志趣脱节。 |
+> | [[Intuition-Dependent Mode]] | 概念 | 直觉依赖者常因缺乏前期志趣探索机会，在专业选择与[[Academic Engagement\|学业投入]]中陷入志趣脱节。 |
 > | [[Curriculum Vitae Analysis]] | 方法 | 提取学者专业志趣形成关键时序节点的核心计量分析工具。 |
 
 ---

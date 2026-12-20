@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 13
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Alienation]]"
   - "[[Bildung]]"
+  - "[[Communicative Rationality]]"
   - "[[Determinism]]"
   - "[[Visible Learning]]"
 related_theories:
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-18
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-11-15
 
 > [!person-network] 关系网络
 > - **思想对话与继承** [[Friedrich Nietzsche]] — 承袭尼采对基督教道德谱系的冷峻解构，注重生命肯定与自我超越的身体艺术。
-> - **理论对手** [[Jürgen Habermas]] — 围绕《人类动物园的规则》与后人文主义技术反思，同哈贝马斯的交往理性传统发生长达数十年的思想论辩。
+> - **理论对手** [[Jürgen Habermas]] — 围绕《人类动物园的规则》与后人文主义技术反思，同哈贝马斯的[[Communicative Rationality|交往理性]]传统发生长达数十年的思想论辩。
 > - **教育批判应用** [[Steen Nepper Larsen]] — 拉森借鉴其神学凝视世俗化理论，批判当代教育测评与可见学习[[Paradigm|范式]]。
 
 ---

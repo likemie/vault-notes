@@ -9,7 +9,7 @@ aliases:
 summary: "攻读博士学位阶段学术训练的终结性成果与独立研究载体；在卓越科学人才成长中兼具直接奠定突破性成果的“创新基石”（产品卓越）与形塑问题意识、方法规范的“训练载体”（过程底色）双重属性。"
 type: concept
 domain: "higher-education"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Big Science]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Literature Review]]"
   - "[[Application Engineering]]"
   - "[[Document]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-21
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-11-04
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 博士学位专著是长周期高强度科研训练的结构化物化产物，既承载着对特定学术领域知识边疆实质性推进的学术期待，也承担着塑造学者严谨问题意识、研究规范与智识自主性的育人功能。
-> - **用途** 用于解析高等教育在顶尖创新人才源头构建中的奠基机制，反思研究生学位评价标准在“产品卓越导向”（追逐突破性发现与高被引指标）与“过程规范导向”（强调扎实学术规范与方法训练底色）之间的制度平衡。
+> - **用途** 用于解析高等教育在[[Top-Notch Innovative Talent|顶尖创新人才]]源头构建中的奠基机制，反思研究生学位评价标准在“产品卓越导向”（追逐突破性发现与高被引指标）与“过程规范导向”（强调扎实学术规范与方法训练底色）之间的制度平衡。
 > - **边界** 博士学位成果超越单篇学术期刊成果的离散发表，必须具备完整的问题论证逻辑架构与受训者实质性的独立智识贡献；亦不能退化为导师大课题中缺乏自主思考的单纯技术拼装。
 
 > [!citation-card|notitle] 学位攻读成果的“产品—过程”双重属性
