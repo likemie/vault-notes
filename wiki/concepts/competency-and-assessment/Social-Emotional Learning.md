@@ -9,7 +9,7 @@ aliases:
 summary: "个体获取并有效应用理解与管理情绪、确立积极目标、展现同理心、建立正向关系以及作出负责任决策所需的认知、情感与行为素养框架。在全球教育治理中，经历从心理卫生与全人教育起源，到联合国儿童基金会（UNICEF）将其开辟为危机保护与脆弱儿童政策中介新赛道，再到经合组织（OECD）与教科文组织跨界将其量化为跨国比较评价指标（如 SSES 测评）的制度演变，引发了关于非认知能力标准化与文化情境性的深刻争鸣。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,7 @@ tags:
   - metax
   - eef
 related_concepts:
+  - "[[Student Attitude]]"
   - "[[Counseling Effects]]"
   - "[[Soft Power]]"
   - "[[Critical Thinking]]"
@@ -55,26 +56,26 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
 
 > [!def] Social-Emotional Learning
-> 社会情感学习（Social-Emotional Learning，SEL）是个体在终身发展过程中，系统习得并协调应用自我意识、自我管理、社会意识、人际交往技能以及作出负责任决策所需的认知、情感、态度与行为素养的综合建构。在全球教育治理视阈下，SEL 已从早期的微观[[Counseling Effects|心理辅导]]转译为跨国多边组织开拓全新规制领域、争夺全球规范制定权与慈善资本的核心中介议题。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
+> **社会情感学习（Social-Emotional Learning，SEL）** 是个体在终身发展过程中，系统习得并协调应用自我意识、自我管理、社会意识、人际交往技能以及作出负责任决策所需的认知、情感、[[Student Attitude|态度]]与行为素养的综合建构。在全球教育治理视阈下，SEL 已从早期的微观[[Counseling Effects|心理辅导]]转译为跨国多边组织开拓全新规制领域、争夺全球规范制定权与慈善资本的核心中介议题。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向个体在社会交往与复杂危机情境中调节心理状态、维系社会连接并实现亲社会适应的非认知能力集群。
-> - **用途** 帮助研究者透视国际组织如何在传统认知测验（读写算）市场饱和之后，通过开辟非认知心理素养新赛道以实现组织领地扩张与[[Soft Power\|软权力]]规制。
+> - **用途** 帮助研究者透视国际组织如何在传统认知测验（读写算）市场饱和之后，通过开辟非认知心理素养新赛道以实现组织领地扩张与[[Soft Power|软权力]]规制。
 > - **边界** 不等于单一的心理健康临床治疗，亦非空洞的道德说教，是可融入学校正规课程与多边指标监测的系统性素养框架。
 
 > [!citation-card] 国际组织开辟全新政策议题确立比较优势
-> 国际组织之间围绕全球规范制定与政策影响力的角逐，究竟意味着什么？它不仅在于识别那些前沿且尚未被触碰的政策重点议题——例如社会情感学习（Social-Emotional Learning，SEL），该议程最早由[[UNICEF\|联合国儿童基金会]]（[[UNICEF]]）倡导开辟，如今也已相继被[[OECD\|经合组织]]（[[OECD]]）和[[UNESCO\|联合国教科文组织]]（[[UNESCO]]）吸纳推进；更在于通过与公民社会联盟、教育企业及私人慈善基金会建立战略伙伴关系，扩大其实质政策影响力与财政资源储备。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
+> 国际组织之间围绕全球规范制定与政策影响力的角逐，究竟意味着什么？它不仅在于识别那些前沿且尚未被触碰的政策重点议题——例如社会情感学习（Social-Emotional Learning，SEL），该议程最早由[[UNICEF|联合国儿童基金会]]（[[UNICEF]]）倡导开辟，如今也已相继被[[OECD|经合组织]]（[[OECD]]）和[[UNESCO|联合国教科文组织]]（[[UNESCO]]）吸纳推进；更在于通过与公民社会联盟、教育企业及私人慈善基金会建立战略伙伴关系，扩大其实质政策影响力与财政资源储备。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
 >
 > *What exactly does the race over global norm setting and policy impact entail for IOs? Is it about identifying new, untapped thematic priorities, such as social-emotional learning (first promoted by UNICEF, and now also by OECD and UNESCO), increasing impact, and in some instances financial resources, by establishing partnerships with civil society, EDU businesses and philanthropic foundations?*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Critical Thinking\|批判性思维]] — 批判性思维聚焦于认知层面的逻辑推理与求真评估，而 SEL 深入情绪调节、共情与社会人际关系协同。
+> - 不等于 [[Critical Thinking|批判性思维]] — 批判性思维聚焦于认知层面的逻辑推理与求真评估，而 SEL 深入情绪调节、共情与社会人际关系协同。
 > - 不适用于 — 脱离文化伦理脉络而强行对学生主观情感品质进行跨国高利害排名奖惩的功利主义考核情境。
 
 ---
@@ -93,7 +94,7 @@ updated: 2026-11-19
 > - **自我管理（Self-Management）** 在面对挫折、诱惑与高压情境时，有效调节自身情绪、管理冲动并确立韧性目标的能力。
 > - **社会意识（Social Awareness）** 理解并同理不同文化与社会背景他人的处境，展现慈悲心与共情倾向的能力。
 > - **人际关系技能（Relationship Skills）** 建立并维持健康正向的人际联系，有效沟通、倾听、团队协作与化解冲突的能力。
-> - **负责任的决策（Responsible Decision-Making）** 基于伦理规范、安全考量与他人福祉，对个人行为及社会交往作出建设性审慎选择的能力。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
+> - **负责任的决策（Responsible Decision-Making）** 基于伦理规范、安全考量与他人福祉，对个人行为及社会交往作出建设性审慎选择的能力。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -111,18 +112,18 @@ updated: 2026-11-19
 > **个体心理与认知发展的非认知协同机制** 围绕非认知心理技能如何作为支架促进学校学业产出、缓解心理健康危机展开。
 
 > [!claim] Durlak et al. (2011)
-> **多维协同增益效应** 严密的实验与准实验[[Meta-analysis\|元分析]]实证证实，参与正规校本社会情感学习方案的学生，其在情感调节与亲社会行为方面展现出中等[[Effect Size\|效应量]]增益，且这种心理层面的改善能够强劲溢出至传统学业考试之中，促成[[Academic Achievement\|学业表现]]高达 11 个百分点的显著提升。
+> **多维协同增益效应** 严密的实验与准实验[[Meta-analysis|元分析]]实证证实，参与正规校本社会情感学习方案的学生，其在情感调节与亲社会行为方面展现出中等[[Effect Size|效应量]]增益，且这种心理层面的改善能够强劲溢出至传统学业考试之中，促成[[Academic Achievement|学业表现]]高达 11 个百分点的显著提升。
 
-> [!claim] Steiner-Khamsi et al.
-> **危机保护与边缘群体的适应性屏障** 在战乱、贫困与重大公共卫生危机情境下，针对最脆弱儿童群体的社会情感干预构成了抵御创伤应激反应、阻断辍学链条的核心人道主义生存技能。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
+> [!claim] [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]]
+> **危机保护与边缘群体的适应性屏障** 在战乱、贫困与重大公共卫生危机情境下，针对最脆弱儿童群体的社会情感干预构成了抵御创伤应激反应、阻断辍学链条的核心人道主义生存技能。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
 
 ---
 
 > [!concept-proposition] 命题二｜新兴政策议题的开拓构成了国际组织抢占全球规范主导权与慈善资本的核心生态利基
 > **全球多边治理市场的组织间竞争与议题殖民** 围绕国际组织如何通过制造新颖政策议题来防御地盘萎缩、争夺外部私人资助展开。
 
-> [!claim] Steiner-Khamsi et al.
-> **组织利基开辟与多边跟进内卷** [[Global Education Governing Complex\|全球教育治理复合体]]内部存在高度白热化的地盘争夺；当[[UNICEF\|儿童基金会]]凭借 SEL 成功占据弱势关怀道德高地并撬动乐高、盖茨等私人基金会巨额赠款后，[[OECD\|经合组织]]与[[UNESCO\|教科文组织]]迅速通过将其标准化与测验化实施跨界殖民，将原本具有批判人道色彩的议题重新编码为服务于自身多边中介权力的量化指标。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, pp. 544–545)]]
+> [!claim] [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]]
+> **组织利基开辟与多边跟进内卷** [[Global Education Governing Complex|全球教育治理复合体]]内部存在高度白热化的地盘争夺；当[[UNICEF|儿童基金会]]凭借 SEL 成功占据弱势关怀道德高地并撬动乐高、盖茨等私人基金会巨额赠款后，[[OECD|经合组织]]与[[UNESCO|教科文组织]]迅速通过将其标准化与测验化实施跨界殖民，将原本具有批判人道色彩的议题重新编码为服务于自身多边中介权力的量化指标。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 544–545)]]
 
 ---
 
@@ -135,30 +136,30 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 概念演变
-> - **1994 年 — [[Collaborative for Academic Social and Emotional Learning Guide\|CASEL]] 创立与概念框架奠基** 丹尼尔·戈尔曼等学者在美国创立学术、社会与情感学习协作会（CASEL），正式确立 SEL 五大[[21st Century Skills and Competencies Discourse\|核心素养]]构架。
-> - **2000–2015 年 — [[UNICEF\|儿童基金会]]与人道援助情境拓殖** 联合国儿童基金会（UNICEF）将 SEL 引入全球南方战乱与灾后紧急教育，构建儿童心理[[Social Support|社会支持]]（PSS）操作指南。
-> - **2015 年至今 — [[OECD\|经合组织]]测评化与全球多边内卷** 经合组织（OECD）启动“社会与情感能力调查”（SSES），[[UNESCO\|教科文组织]]设立圣雄甘地和平与[[Sustainability Education\|可持续发展教育]]研究所（MGIEP）推广 SEL，使该概念全面卷入全球量化规制网络。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
+> - **1994 年 — [[Collaborative for Academic Social and Emotional Learning Guide|CASEL]] 创立与概念框架确立** 丹尼尔·戈尔曼等学者在美国创立学术、社会与情感学习协作会（CASEL），正式确立 SEL 五大[[21st Century Skills and Competencies Discourse|核心素养]]构架。
+> - **2000–2015 年 — [[UNICEF|儿童基金会]]与人道援助情境拓殖** 联合国儿童基金会（UNICEF）将 SEL 引入全球南方战乱与灾后紧急教育，构建儿童心理[[Social Support|社会支持]]（PSS）操作指南。
+> - **2015 年至今 — [[OECD|经合组织]]测评化与全球多边内卷** 经合组织（OECD）启动“社会与情感能力调查”（SSES），[[UNESCO|教科文组织]]设立圣雄甘地和平与[[Sustainability Education|可持续发展教育]]研究所（MGIEP）推广 SEL，使该概念全面卷入全球量化规制网络。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
-> > [!axis] 主观情感与道德经验的跨国量化[[Commensuration\|通约]]性争鸣
-> > 批判人类学者质疑[[OECD\|经合组织]]试图用标准化量表对儿童内心世界打分的合法性。
+> > [!axis] 主观情感与道德经验的跨国量化[[Commensuration|通约]]性争鸣
+> > 批判人类学者质疑[[OECD|经合组织]]试图用标准化量表对儿童内心世界打分的合法性。
 > >
 > > - **批判学者** 批评将同理心、情绪适应等深度嵌入本土宗教、家族与社群文化的复杂体验，还原为西方心理学维度的点状分数，是心理测量学在[[Neoliberalism|新自由主义治理]]下的粗暴扩张。
-> > - **经合组织立场** 辩护称科学的三角测量[[Questionnaire\|问卷]]与情境判断测验（SJT）能够有效排除文化偏误，为国家制定反[[School Bullying|校园欺凌]]与促进学生心理健康政策提供严谨循证依据。
+> > - **经合组织立场** 辩护称科学的三角测量[[Questionnaire|问卷]]与情境判断测验（SJT）能够有效排除文化偏误，为国家制定反[[School Bullying|校园欺凌]]与促进学生心理健康政策提供严谨循证依据。
 >
 > > [!axis] 自我负责的情绪管治 vs 制度性不公的遮蔽
 > > 批判社会学指出 SEL 潜藏着将社会结构问题内化为个体心理缺陷的道德风险。
 > >
-> > - **社会批判学派** 指责过度宣扬情绪[[Self-control\|自控]]实质上在教导弱势底层儿童“顺从与忍耐”，将资源匮乏与制度压迫所致的痛苦归咎于儿童“韧性不足”，扮演了新自由主义统治维稳的精神镇静剂。
+> > - **社会批判学派** 指责过度宣扬情绪[[Self-control|自控]]实质上在教导弱势底层儿童“顺从与忍耐”，将资源匮乏与制度压迫所致的痛苦归咎于儿童“韧性不足”，扮演了新自由主义统治维稳的精神镇静剂。
 > > - **SEL 支持者** 强调自我调节恰恰是弱势儿童克服逆境、发展行动主体性并争取社会流动必不可少的内在心理资本。
 
 > [!critique] 外部批评
-> - **议程商业化与私人资本俘获** 批判学者指出，SEL 的急剧全球流行深度迎合了私人科技巨头与慈善资本推销情绪监测软件、冥想课程包的商业利益，带来了严重的[[Educational Privatisation\|教育私有化]]风险。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
+> - **议程商业化与私人资本俘获** 批判学者指出，SEL 的急剧全球流行深度迎合了私人科技巨头与慈善资本推销情绪监测软件、冥想课程包的商业利益，带来了严重的[[Educational Privatisation|教育私有化]]风险。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > SEL 的成效高度依赖全校支持性文化与师生信任关系；若将其作为孤立的离散课程或单纯以测验分数进行高利害问责，将导致学生的策略性表演与虚伪伪装。
 
 > [!metax-divider]
@@ -345,8 +346,22 @@ updated: 2026-11-19
 
 ---
 
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Academic Achievement]] | 概念 | 社会情感能力干预对情绪调节与亲社会行为的改善可溢出至学业成绩提升。 |
+> | [[Global Education Governing Complex]] | 概念 | 国际组织围绕社会情感学习展开议题开辟与全球规范主导权争夺的制度场域。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, pp. 544–545)]] |
+> | [[Policy Brokerage]] | 概念 | 跨国机构借助社会情感学习议题联结慈善基金会与教育企业，扩展政策中介影响力。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]] |
+> | [[Commensuration]] | 概念 | 经合组织通过 SSES 等跨国量表将情境化情感体验转化为可比较量化指标的通约过程。 |
+> | [[Educational Privatisation]] | 概念 | 情绪监测软件与商业课程包借助社会情感学习议程进入学校体系的私有化风险。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]] |
+> | [[Gita Steiner-Khamsi]] | 人物 | 剖析国际组织围绕社会情感学习展开规范制定权与资助竞争的代表学者。 |
+> | [[UNICEF]] | 事实 | 最早倡导并在危机保护与脆弱儿童援助中开辟社会情感学习议程的国际组织。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]] |
+> | [[OECD]] | 事实 | 通过社会与情感能力调查（SSES）将社会情感学习标准化并纳入跨国测评体系。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]] |
+> | [[UNESCO]] | 事实 | 依托圣雄甘地和平与可持续发展教育研究所等机制跟进推广社会情感学习议程。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]] |
+> | [[Collaborative for Academic Social and Emotional Learning Guide]] | 事实 | 确立自我意识、自我管理、社会意识、人际关系技能与负责任决策五大素养框架的经典指南。 |
+
 ---
 
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]] — 揭示[[UNICEF\|联合国儿童基金会]]率先开辟社会情感学习新赛道，并引发[[OECD\|经合组织]]与[[UNESCO\|教科文组织]]跨界跟进争夺全球规制权与私人资金的组织生态学案例。
-
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 揭示[[UNICEF|联合国儿童基金会]]率先开辟社会情感学习新赛道，并引发[[OECD|经合组织]]与[[UNESCO|教科文组织]]跨界跟进争夺全球规制权与私人资金的组织生态学案例（pp. 544–545）。

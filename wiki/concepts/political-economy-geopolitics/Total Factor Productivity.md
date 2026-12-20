@@ -9,10 +9,10 @@ aliases:
 summary: "衡量产出增长中扣除资本与劳动等要素投入贡献后的剩余部分，反映技术进步、组织效率与知识积累的综合生产率指标；在增长核算中作为索洛残差度量技术差距，在现代产业与演化经济学中，先进制造业被视为全社会全要素生产率增长与技术外溢的核心引擎，现代产业战略旨在通过重振先进制造扭转长期生产率增长放缓。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/economics
   - productivity
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[Creative Destruction]]"
   - "[[Big Idea Famine]]"
+  - "[[EST Integrated Development]]"
   - "[[National Competitive Advantage]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -56,6 +57,7 @@ related_arguments:
   - "[[Argument_Bogliacino_Pianta_2016_EconPol]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch04]]"
   - "[[Argument_Zhao_Li_2026_EDR]]"
+  - "[[Argument_Zhao_Liu_2026_EDR]]"
 related_instruments: []
 confidence: high
 status: active
@@ -212,6 +214,7 @@ updated: 2026-12-20
 > | 冷战时期东德重点制造业 | 依靠外来科技情报（工业间谍）推动制程改造 | 关键部门情报流入显著缩小行业对数 TFP 差距达数个百分点 | 证明后发经济体能够依托外部工艺[[Technology Transfer\|技术转移]]加速 TFP 汇合 | [[Argument_Glitz_2020_AmEconRev\|(Glitz & Meyersson, 2020, pp. 1075–1078)]] |
 > | 欧洲多国制造与服务业微观企业 | 科学驱动型与专业供应商型产业具备最高 TFP 增速 | 企业间 TFP 差距达 2–9 倍，[[Heterogeneity\|异质性]]贯穿整个经济周期 | 证实创新模式与[[Technological Trajectories\|技术轨迹]]对企业生产率分化的决定性作用 | [[Argument_Bogliacino_Pianta_2016_EconPol\|(Bogliacino & Pianta, 2016, pp. 153–156)]] |
 > | 162 个国家宏观面板（1995–2019 年，机制样本 $N=2{,}119\text{–}2{,}133$） | 佩恩表 10.01 版传统 TFP 与福利相关 TFP（基于国内吸收计算） | 教育科技人才耦合协调度提升传统 TFP（$0.262, p<0.01$）与福利相关 TFP（$0.110, p<0.1$）；纳入基准回归后二者对数人均 GDP 系数分别为 $0.607$ 与 $0.787$（均 $p<0.01$） | Sobel–Goodman 中介效应占比传统 TFP 达 $47.1\%$（$p<0.01$），福利相关 TFP 达 $33.6\%$（$p<0.1$），表明创新驱动的 TFP 提升是教育科技人才一体发展拉动经济增长的重要渠道 | [[Argument_Zhao_Li_2026_EDR\|(赵心慧和李志明, 2026)]] |
+> | 中国 31 个省份面板（2017—2022 年，$N=186$） | 以 DEA-Malmquist 指数法测算的 TFP 表征经济增长质量（调节变量） | 主效应 $\beta = -0.036$（$t = -0.724$），与[[EST Integrated Development\|教育科技人才一体化]]的交互项 $\beta = 0.188$（$t = 3.185, p < 0.01$），调整后 $R^2 = 0.776$ | 表明经济增长质量越高，教育科技人才一体化对中国式现代化的正向促进效应越强，效率与技术存量构成创新要素转化的关键边界条件 | [[Argument_Zhao_Liu_2026_EDR\|(赵红霞和刘畅, 2026)]] |
 
 ---
 
@@ -236,3 +239,4 @@ updated: 2026-12-20
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch04|Karp & Zamiska (2025)]] — 援引[[Robert J. Gordon|罗伯特·J. 戈登]]的百年 TFP 增长实证序列，批判当代硅谷向浅层消费与广告算法退缩造成的[[Big Idea Famine|科技野心衰退]]与生产率长期停滞。
 > - [[Argument_Bogliacino_Pianta_2016_EconPol|Bogliacino and Pianta (2016)]] — 基于跨国微观数据证实企业全要素生产率与创新强度的微观[[Heterogeneity|异质性]]，构建基于 Pavitt 产业分类的动态[[Analytic Framework|分析框架]]。
 > - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 采用佩恩表 10.01 版传统 TFP 与福利相关 TFP 开展跨国中介效应检验，证实二者分别承担教育科技人才一体发展促进经济增长效应的 47.1% 与 33.6%。
+> - [[Argument_Zhao_Liu_2026_EDR|赵红霞和刘畅 (2026)]] — 采用 DEA-Malmquist 指数法测算省级 TFP 以表征经济增长质量，证实其正向调节教育科技人才一体化对中国式现代化的促进作用（交互项 $\beta=0.188, p<0.01$）。

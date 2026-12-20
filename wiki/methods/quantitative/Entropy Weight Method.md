@@ -9,9 +9,9 @@ summary: "一种基于信息熵离散程度的客观赋权方法，通过标准�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 19
-method_related_level: 1
-method_related_stars: "⭐"
+method_related_count: 20
+method_related_level: 2
+method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -46,6 +46,7 @@ related_arguments:
   - "[[Argument_Zhao_Li_2026_EDR]]"
   - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
   - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
+  - "[[Argument_Zhao_Liu_2026_EDR]]"
 confidence: medium
 status: active
 created: 2026-12-20
@@ -192,3 +193,4 @@ updated: 2026-12-20
 > - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 对 1995–2020 年 162 个国家 24 项教育、科技、人才三级指标采用客观熵值法计算信息熵与权重（如高技术出口额权重 `0.257`、知识产权使用费收入权重 `0.278`），为修正耦合协调度测算提供基础得分。
 > - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 对 2016–2023 年中国 30 个省 15 项正向指标采用客观熵权法确定权重，合成教育科技人才一体化总得分及资源支撑、协同转化、产出效能分维度得分。
 > - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 对 2012–2022 年中国 31 个省级行政单位[[New Quality Productive Forces|新质生产力]]三要素三级指标（含光缆密度、工业污染排放负向指标等合成）采用熵权法赋权并放大 100 倍构造综合指数。
+> - [[Argument_Zhao_Liu_2026_EDR|赵红霞和刘畅 (2026)]] — 对 2017–2022 年中国 31 个省份的 24 项中国式现代化三级指标与 12 项教育科技人才一体化二级指标采用客观熵权法赋权，合成综合评价指数（全国中国式现代化均值由 0.283 升至 0.344）。

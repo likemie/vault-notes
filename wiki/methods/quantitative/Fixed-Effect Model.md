@@ -10,9 +10,9 @@ summary: "假定所有纳入研究共享同一个恒定真实效应的统计合�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 49
-method_related_level: 4
-method_related_stars: "💎⭐"
+method_related_count: 50
+method_related_level: 5
+method_related_stars: "💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -78,6 +78,7 @@ related_arguments:
   - "[[Argument_Zhao_Li_2026_EDR]]"
   - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
   - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
+  - "[[Argument_Zhao_Liu_2026_EDR]]"
 confidence: high
 status: completed
 created: 2026-06-08
@@ -252,3 +253,4 @@ updated: 2026-12-20
 > - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在 1995–2020 年 162 个国家面板回归中采用国家与年份双向固定效应模型控制非时变国别特征与共同时间冲击，检验教育科技人才耦合协调度对对数人均 GDP 的影响（系数 $0.524, p<0.01$）。
 > - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 在 2016–2023 年中国 30 个省面板[[Difference-in-Differences|双重差分]]回归中控制省份与年份双向固定效应，评估[[Strengthening Basic Disciplines Program|强基计划]]对省级教育科技人才一体化的因果影响（基准系数 $0.086, p<0.01$）。
 > - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 在 2012–2022 年中国 31 个省级面板回归中采用省份与年份双向固定效应模型，检验高等教育[[Human Capital Theory|人力资本]]及教育科技人才三元交互项对[[New Quality Productive Forces|新质生产力]]的影响（三元净效应 $0.230, p<0.01$）。
+> - [[Argument_Zhao_Liu_2026_EDR|赵红霞和刘畅 (2026)]] — 在 2017–2022 年 31 省面板（$N=186$）中采用双向固定效应识别一体化对中国式现代化的净效应（$0.297^{**}$），并以交互固定效应（$0.333^{*}$）作稳健性检验。

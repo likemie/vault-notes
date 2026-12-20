@@ -7,9 +7,9 @@ summary: "元分析中识别和检验研究间效果变异来源的统计方法�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 31
-method_related_level: 3
-method_related_stars: "💎"
+method_related_count: 41
+method_related_level: 4
+method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -33,6 +33,10 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[Measurement Alignment]]"
   - "[[Epistemic Cognition]]"
+  - "[[Student-Teacher Relationship]]"
+  - "[[Creative Classroom Environment]]"
+  - "[[Homework]]"
+  - "[[Total Factor Productivity]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
@@ -45,6 +49,8 @@ related_methods:
   - "[[Random Assignment]]"
   - "[[Triangulation]]"
   - "[[Research Synthesis]]"
+  - "[[Ordinary Least Squares]]"
+  - "[[Fixed-Effect Model]]"
 related_instruments:
   - "[[Framework for Teaching]]"
 related_persons:
@@ -54,8 +60,12 @@ related_persons:
 related_arguments:
   - "[[Argument_Higgins_2016_ROE]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
+  - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Cartiff_2021_JEP]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
+  - "[[Argument_Qian_Cao_2026_EDR]]"
+  - "[[Argument_Zhao_Liu_2026_EDR]]"
 confidence: high
 status: active
 created: '2026-06-08'
@@ -141,4 +151,5 @@ updated: 2026-12-20
 > - [[Argument_Park_2026_TSC|Park et al. (2026)]] — 在三水平元分析中通过元回归检验测量类型、学段、年龄、地区与发表年份对[[Creativity|创造力]]与[[Critical Thinking|批判性思维]]相关的调节作用。
 > - [[Argument_Cartiff_2021_JEP|Cartiff et al. (2021)]] — 运用 [[Cochran's Q Test|Q 检验]]比较[[Framework for Teaching|教学框架]]、理论模型、[[Measurement Alignment|测量对齐]]程度与学段对[[Epistemic Cognition|认识论认知]]干预效应的调节差异。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 强调元分析须引入调节变量检验跨年龄、学科与国别差异，并在效应量存在实质性离散时深入检索调节变量以提高分析精度（pp. 45–47）。
-> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 对解释变量与调节变量中心化后构建 OLS 交互项，检验师生关系（0.043*）、创造性课堂环境（0.014**）与作业负担（-0.029*）对科学成绩转化创新能力的调节效应。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 对解释变量与调节变量中心化后构建 [[Ordinary Least Squares|OLS]] 交互项，检验[[Student-Teacher Relationship|师生关系]]（0.043*）、[[Creative Classroom Environment|创造性课堂环境]]（0.014**）与[[Homework|作业]]负担（-0.029*）对科学成绩转化创新能力的调节效应。
+> - [[Argument_Zhao_Liu_2026_EDR|赵红霞和刘畅 (2026)]] — 在双向[[Fixed-Effect Model|固定效应模型]]中引入一体化与[[Total Factor Productivity|全要素生产率]]及区域虚拟变量的交互项，证实正向调节（$0.188^{**}$）及东部（$0.679^{*}$）、中部（$0.340^{**}$）与西部不显著的异质性。
