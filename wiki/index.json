@@ -8872,6 +8872,17 @@
     ]
   },
   {
+    "title": "Ecological Redundancy",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Ecological Redundancy.md",
+    "aliases": [
+      "生态冗余",
+      "系统冗余",
+      "冗余层",
+      "functional redundancy"
+    ]
+  },
+  {
     "title": "Educational Brokerage Agency",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
@@ -9444,6 +9455,17 @@
     ]
   },
   {
+    "title": "Institutional Tolerance for Failure",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Institutional Tolerance for Failure.md",
+    "aliases": [
+      "制度性容错",
+      "容错空间",
+      "制度容错",
+      "institutional error tolerance"
+    ]
+  },
+  {
     "title": "Instrument Constituencies",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Instrument Constituencies.md",
@@ -9933,6 +9955,16 @@
       "Push-Pull Models of Knowledge Mobilisation",
       "Push and Pull Models",
       "知识动员推拉模型"
+    ]
+  },
+  {
+    "title": "Qian Xuesen's Question",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Qian Xuesen's Question.md",
+    "aliases": [
+      "钱学森之问",
+      "钱学森世纪之问",
+      "Qian Xuesen Question"
     ]
   },
   {
