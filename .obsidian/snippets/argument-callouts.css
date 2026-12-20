@@ -24576,9 +24576,6 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   & > .callout-title:hover .callout-fold { background: color-mix(in srgb, var(--ex-accent) 16%, transparent); border-color: var(--ex-accent); transform: scale(1.08); }
  }
 
- @container (max-width: 560px) {
-  & > .callout-content > :is(ul, ol) { grid-template-columns: 1fr !important; }
- }
  @container (max-width: 420px) {
   & > .callout-title .callout-title-inner { padding-right: 0 !important; }
   & > .callout-title .callout-title-inner::after { display: none !important; }
@@ -24795,9 +24792,6 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   }
  }
 
- @container (max-width: 560px) {
-  & > .callout-content > :is(ul, ol) { grid-template-columns: 1fr !important; }
- }
  @container (max-width: 420px) {
   & > .callout-title .callout-title-inner { padding-right: 0 !important; }
   & > .callout-title .callout-title-inner::after { display: none !important; }

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 13
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,8 @@ related_concepts:
   - "[[Research Translation]]"
   - "[[Professional Judgment]]"
   - "[[Evidence-Informed Practice]]"
+  - "[[Critical Junctures]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Engagement in and with Research]]"
   - "[[Research Utilization]]"
   - "[[Educational Brokerage Agency]]"
@@ -36,6 +38,7 @@ related_persons:
   - "[[Julie Nelson]]"
   - "[[David Gough]]"
 related_facts:
+  - "[[National Institute of Education]]"
   - "[[Education Endowment Foundation]]"
 related_arguments:
   - "[[Argument_Nelson_2017_EducRes]]"
@@ -43,13 +46,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-02
-updated: 2026-10-16
+updated: 2026-12-20
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 英国教育学者、[[Knowledge Mobilisation\|知识动员]]专家，伦敦大学学院教育学院（UCL Institute of Education）教授，英国[[Education Endowment Foundation\|教育捐赠基金会]]（[[Education Endowment Foundation\|EEF]]）资深顾问。
+> - **身份位置** 英国教育学者、[[Knowledge Mobilisation\|知识动员]]专家，伦敦大学学院教育学院（UCL [[National Institute of Education|Institute of Education]]）教授，英国[[Education Endowment Foundation\|教育捐赠基金会]]（[[Education Endowment Foundation\|EEF]]）资深顾问。
 > - **核心角色** 英国证据知情教育与[[Research Translation|知识转译]]运动的核心理论家与实践推动者，主张超越生硬的医学证据本位模式，推动研究证据与教师[[Professional Judgment\|专业判断]]的深度融合。
 > - **代表贡献** 提出被国际学界广泛引用的[[Evidence-Informed Practice\|证据知情实践]]经典定义（Sharples, 2013）；主持设计 EEF 教学工具包的学校转译与实践落地指南。
 
@@ -60,10 +63,10 @@ updated: 2026-10-16
 
 ---
 
-> [!timeline] 生平与关键节点
+> [!timeline] 生平与[[Critical Junctures|关键节点]]
 > - **2010s 前期** 担任英国有效证据联盟（Alliance for Useful Evidence）资深研究员，致力于跨公共服务领域的[[Knowledge Mobilisation\|知识动员]]理论建设。
 > - **2013** 发表奠基性报告《Evidence for the Frontline》，系统厘清了证据在专业一线实践中的定位与边界。
-> - **2014 至今** 加入 UCL 伦敦大学学院教育学院与 [[Education Endowment Foundation\|EEF]]，深度参与英格兰数千所中小学的循证教学干预项目设计与评估。
+> - **2014 至今** 加入 UCL 伦敦大学学院教育学院与 [[Education Endowment Foundation\|EEF]]，深度参与英格兰数千所中小学的[[Evidence-Based Teaching|循证教学]]干预项目设计与评估。
 > - **2017** 与 [[Julie Nelson]] 等联合开展教师研究参与度测查工具研发（Nelson, Sharples et al., 2017）。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 132)]]
 > - **2018–2022** 与[[David Gough\|戴维·高夫]]（[[David Gough]]）等深度合作，系统考察全英有效性中心，撰写 EEF 旗舰指南《Putting Evidence to Work: A School's Guide to Implementation》（Sharples et al., 2019），并从行为科学出发探索知识动员与中介机构自我循证标准。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 150, 152)]]
 

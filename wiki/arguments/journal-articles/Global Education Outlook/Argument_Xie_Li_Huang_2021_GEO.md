@@ -51,6 +51,7 @@ related_concepts:
   - "[[Public-Private Partnership]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Comparative Turn in Education Policy]]"
+  - "[[Leading Country in Education]]"
   - "[[Student Attitude]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[New Public Management]]"
@@ -151,14 +152,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-26
-updated: 2026-12-18
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Xie_Li_Huang_2021_GEO"
 argument_key: "Argument_Xie_Li_Huang_2021_GEO"
 argument_display_title: "全球药方还是特洛伊木马? PISA的教育政策效应批判——一份基于教育政策社会学视角的文献报告"
 argument_kind: "journal-article"
-argument_related_count: 118
+argument_related_count: 119
 argument_related_level: 11
 argument_related_stars: "💎💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -285,7 +286,7 @@ issuing_organization: ""
 > PISA 的推广标志着相对自主的全球教育政策场域（[[Global Educational Policy Field]]）全面成型。经合组织热衷宣传放之四海而皆准的 PISA 冲击波，但实际经验表明，各参测国具有鲜明的主观能动性。依据成绩落差、政治体制与文化传统，各国政策反应清晰分化为以改革指引重塑国内制度，或以政策背书为既定政治立场辩护。
 
 > [!taxonomy] 国际比较测评的三类感知反应（Steiner-Khamsi, 2003）
-> - **丑闻化（Scandalization）** 传统教育强国遭遇意外挫败，大众媒介与政界将低迷排名渲染为国家危机。
+> - **丑闻化（Scandalization）** 传统[[Leading Country in Education|教育强国]]遭遇意外挫败，大众媒介与政界将低迷排名渲染为国家危机。
 > - **荣誉化（Glorification）** 优异表现国家将高排位树立为国家自豪感来源，证明既有路线的正确性。
 > - **无动于衷（Indifference）** 部分主权国家因国内政治生态、文化自足或教育共识，对跨国排名采取冷处理或脱敏[[Student Attitude|态度]]。
 

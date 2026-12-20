@@ -56,6 +56,7 @@ related_concepts:
   - "[[Interaction Effect]]"
   - "[[Epistemic Community]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Leading Country in Education]]"
   - "[[Nordic Model of Education]]"
   - "[[Champ]]"
   - "[[Source of Knowledge]]"
@@ -108,14 +109,14 @@ sources:
 part_of:
 status: draft
 created: 2026-07-05
-updated: 2026-12-07
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Li_2025_HSSC"
 argument_key: "Argument_Li_2025_HSSC"
 argument_display_title: "The effects of PISA on global basic education reform: A systematic literature review"
 argument_kind: "journal-article"
-argument_related_count: 73
+argument_related_count: 74
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -317,7 +318,7 @@ issuing_organization: ""
 
 > [!factors] 第二层：国家层面
 > - **两个关键触发条件**
->   Martens and Niemann（2013）指出 PISA 影响教育改革需要两个条件同时满足：（1）PISA 评估内容在国家话语中被赋予足够权重；（2）国家自我认知与实证结果之间存在巨大差距。德国的案例展示了这两个条件同时满足时的政策冲击效应：PISA 揭示了德国作为教育强国的自我形象与实际表现之间的鸿沟。瑞士和挪威（教育体系被视为欧洲最佳之一，但 PISA 分数低于国家预期）同样经历了因认知落差而引发的改革压力。
+>   Martens and Niemann（2013）指出 PISA 影响教育改革需要两个条件同时满足：（1）PISA 评估内容在国家话语中被赋予足够权重；（2）国家自我认知与实证结果之间存在巨大差距。德国的案例展示了这两个条件同时满足时的政策冲击效应：PISA 揭示了德国作为[[Leading Country in Education|教育强国]]的自我形象与实际表现之间的鸿沟。瑞士和挪威（教育体系被视为欧洲最佳之一，但 PISA 分数低于国家预期）同样经历了因认知落差而引发的改革压力。
 > - **文化传统与政治制度的转译框架**
 >   各国的社会文化传统和政治制度背景构成了外部影响推动国内政策回应的转译（translation）框架。不同国家对同一 PISA 结果的解读和政策回应因其翻译机制不同而呈现显著差异（Xie et al., 2022）。
 > - **挪威案例** [[Nordic Model of Education\|北欧模式]]的文化背景因素强调[[Education for All\|全民教育]]（Education for All）和包容，与 PISA 框架一致；挪威语中缺乏 accountability 一词，加之国家对学校和市政自治的传统支持影响了其政策回应特征（Baird et al., 2016）。

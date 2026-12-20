@@ -11,7 +11,7 @@ title: "Argument_Thompson_2022_Promising_Student"
 argument_key: "Argument_Thompson_2022_Promising_Student"
 argument_display_title: "Fostering the 'promising student' at the outset: The digitization and management of student success in the competitive university"
 argument_kind: "book"
-argument_related_count: 26
+argument_related_count: 29
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
@@ -36,13 +36,16 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Document]]"
   - "[[Competitiveness]]"
+  - "[[Critical Junctures]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Performativity of Measurement]]"
   - "[[Student Satisfaction]]"
   - "[[Academic Attrition]]"
+  - "[[Natural Order]]"
   - "[[Learning Analytics]]"
   - "[[Digital Self]]"
   - "[[Digital Optimum]]"
+  - "[[Summer Vacation Length]]"
   - "[[Social Imaginary]]"
   - "[[Bildung]]"
   - "[[Constructed Knowledge]]"
@@ -64,7 +67,7 @@ sources:
 part_of: "[[Argument_Parreira do Amaral_2022_Springer]]"
 status: draft
 created: 2026-05-19
-updated: 2026-10-30
+updated: 2026-12-20
 year: 2022
 doi: ""
 citation_aliases:
@@ -93,7 +96,7 @@ citation_aliases:
 
 ### 第一步：观察——竞争性大学如何定义"好学生"
 
-当前高等教育政策[[Discourse|话语]]中一个显著模式是：从"大学 4.0"愿景到各类政策文本，学生被描绘为大学[[Competitiveness|竞争力]]和创新驱动的关键节点。"The Future of Universities Thoughtbook"(FUT, 2018)提供的愿景是典型代表——大学被视为知识驱动发展的网络枢纽，"学术人员和学生"被描绘为大学的驱动力(pp.217–218)。
+当前高等教育政策[[Discourse|话语]]中一个显著模式是：从"大学 4.0"愿景到各类政策文本，学生被描绘为大学[[Competitiveness|竞争力]]和创新驱动的[[Critical Junctures|关键节点]]。"The Future of Universities Thoughtbook"(FUT, 2018)提供的愿景是典型代表——大学被视为知识驱动发展的网络枢纽，"学术人员和学生"被描绘为大学的驱动力(pp.217–218)。
 
 但这里有一个不对称：大学吸引"最好的研究人员"的策略相对明确——研究经费、实验室、薪资——而吸引"最好的学生"则不同。学生的选择会影响他们自身的表现：大学需要找到的不是已经证明自己优秀的学生，而是"最有潜力的"（promising）学生——即那些被期望在**未来**表现出色的学生(p.218)。
 
@@ -119,7 +122,7 @@ OSA 在德国大学政策话语中具有三种战略功能(pp.222–224)：
 
 OSA 不能被简化为一种"限制入学"的方法——它通过"匹配"和"和谐"的承诺重新定义了"学习的场所"（location of study）。大学被呈现为"完美的环境"，能够帮助学生实现他们的潜力(p.223)。
 
-> 例：传统上，选择大学就像买一本书——你看封面、读目录、翻几页，然后决定是否购买。OSA 将这个过程变成了一个互动式的"试阅"体验：你不仅是看大学提供什么，更是在测试**你自己**是否配得上这本书。Saxion 大学的案例(pp.222–223)最清晰地展示了这一点——这项检查"不是入学考试，不影响录取"，但视频最后用一个木制形状分类玩具来展示结果，暗示着一种"对号入座"的自然秩序。
+> 例：传统上，选择大学就像买一本书——你看封面、读目录、翻几页，然后决定是否购买。OSA 将这个过程变成了一个互动式的"试阅"体验：你不仅是看大学提供什么，更是在测试**你自己**是否配得上这本书。Saxion 大学的案例(pp.222–223)最清晰地展示了这一点——这项检查"不是入学考试，不影响录取"，但视频最后用一个木制形状分类玩具来展示结果，暗示着一种"对号入座"的[[Natural Order|自然秩序]]。
 
 ### 第四步：数据化与主体建构——数字自我与数字最优
 
@@ -130,7 +133,7 @@ OSA 运作的技术-主体机制如下(pp.224–226)：
 - **[[Digital Optimum|数字最优]]的生成** 算法理性在持续应用于评估环境的同时，也优化和标准化了评估过程——产生一个"数字最优"（digital optimum），即"完美起点"的理想形象(p.226)
 - **差异驱动的治理** 数字自我与数字最优之间的差距形成了一种**差异**，这种差异施加着算法治理(algorithmic governance, Beer, 2016)。学生面对 OSA 结果，被要求管理自己的"学习组合"——例如，如果 OSA 显示外语经历不足，就主动弥补。这是一种通过数据进行的"质询"（interpellation of data），呼唤风险管理和自我优化(p.226)
 
-> 例：一位高中生对小语种感兴趣，完成了一所大学的 OSA。结果显示她的"外语经历"得分较低（因为她只在课堂上学过英语），但在"文化兴趣"维度上得分很高。系统给出的建议是："你的文化兴趣与本专业高度匹配，但在外语经历方面，你需要额外投入。建议你在入学前参加语言交换项目或暑期语言班。"这位学生可能会接受这个建议——不是因为大学强迫她，而是因为 OSA 的逻辑让她**自己觉得**这是合理的。这就是权力通过自我技术运作的典型机制：不是"你必须做 X"，而是"根据你的数据，X 对你来说是有益的"。
+> 例：一位高中生对小语种感兴趣，完成了一所大学的 OSA。结果显示她的"外语经历"得分较低（因为她只在课堂上学过英语），但在"文化兴趣"维度上得分很高。系统给出的建议是："你的文化兴趣与本专业高度匹配，但在外语经历方面，你需要额外投入。建议你在入学前参加语言交换项目或[[Summer Vacation Length|暑期]]语言班。"这位学生可能会接受这个建议——不是因为大学强迫她，而是因为 OSA 的逻辑让她**自己觉得**这是合理的。这就是权力通过自我技术运作的典型机制：不是"你必须做 X"，而是"根据你的数据，X 对你来说是有益的"。
 
 ### 第五步：结论——高等教育在竞争性治理中的损失
 

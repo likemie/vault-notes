@@ -13,9 +13,9 @@ aliases:
 summary: "跨国大规模学生评估结果公布后，参测国因客观表现远低于传统自我预期而引发的全国性教育政策危机动员与制度范式翻转现象；在比较教育政策社会学视阈下，该概念揭示了外部量化数据如何被作为突破国内宪制分权、既得利益壁垒与意识形态僵局的‘外部化’资源，驱动教育治理向产出导向、国家标准与循证监测体系重组。"
 type: concept
 domain: "comparative-education"
-related_count: 109
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 110
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - pisa
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Data Infrastructure]]"
   - "[[Policy Window]]"
   - "[[Paradigm]]"
+  - "[[Leading Country in Education]]"
   - "[[Competitiveness]]"
   - "[[Construct]]"
   - "[[Aura]]"
@@ -143,7 +144,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-07-05
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 ---
@@ -157,7 +158,7 @@ updated: 2026-12-18
 > - **边界** 特指国家教育政治话语高度重视跨国数据、且存在显著心理预期落差时引发的系统性震荡；若一国对国际比较保持脱敏或无实证合法化协商诉求，则排位落后仅表现为技术性波动，不构成制度震荡。
 
 > [!citation-card] 施泰纳-哈姆西论比较测评感知的丑闻化机制（Steiner-Khamsi, 2003）
-> 国际比较评估在参测国引发的感知反应清晰分化为丑闻化、荣誉化与无动于衷三类形态。当传统教育强国遭遇出人意料的排名挫败时，大众媒介与政治精英迅速将低迷排位构建为关乎国家生存[[Competitiveness|竞争力]]的系统性危机，通过丑闻化（Scandalization）动员全民焦虑，为借用外部模范社会的政策方案制造不可逆的政治合法性。
+> 国际比较评估在参测国引发的感知反应清晰分化为丑闻化、荣誉化与无动于衷三类形态。当传统[[Leading Country in Education|教育强国]]遭遇出人意料的排名挫败时，大众媒介与政治精英迅速将低迷排位构建为关乎国家生存[[Competitiveness|竞争力]]的系统性危机，通过丑闻化（Scandalization）动员全民焦虑，为借用外部模范社会的政策方案制造不可逆的政治合法性。
 >
 > *Cross-national assessments trigger three distinct perception modes: scandalization, glorification, and indifference. When traditional educational strongholds suffer unexpected ranking setbacks, mass media and political elites rapidly [[Construct|construct]] the mediocre ranking into a systemic crisis of national competitiveness, mobilizing public anxiety through scandalization to generate irreversible legitimacy for borrowing policy models from external reference societies.*
 

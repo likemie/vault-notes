@@ -42,6 +42,7 @@ related_concepts:
   - "[[Regionness]]"
   - "[[Heterogeneity]]"
   - "[[Negative Citation]]"
+  - "[[Network Centrality]]"
   - "[[Author Contribution Disclosures]]"
   - "[[Alienation]]"
   - "[[Salami Publishing]]"
@@ -111,7 +112,7 @@ title: "Argument_Liu_2023_NHB"
 argument_key: "Argument_Liu_2023_NHB"
 argument_display_title: "Data, measurement and empirical methods in the science of science"
 argument_kind: "journal-article"
-argument_related_count: 72
+argument_related_count: 73
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -215,7 +216,7 @@ issuing_organization: ""
 > [!feature] 引文测度的多重[[Heterogeneity|异质性]]与构念偏差
 > - **声誉与权力调节** 引用行为受到学术共同体声誉结构与权威分布的调节，高引成果常伴随声望累积的马太效应，不能直接等同于内在知识价值。
 > - **批评与反驳混杂** 引用动机高度异质，被引频次无法区分实质性知识继承、礼节性提及与批评[[Negative Citation|反驳性引用]]。
-> - **语境与拓扑缺失** 单纯计数忽视了施引期刊的声望权重与引文语境（Citation Context），需结合全文自然语言处理与网络中心性算法（如 PageRank）还原真实知识流动轨迹。
+> - **语境与拓扑缺失** 单纯计数忽视了施引期刊的声望权重与引文语境（Citation Context），需结合全文自然语言处理与[[Network Centrality|网络中心性]]算法（如 PageRank）还原真实知识流动轨迹。
 
 > [!sub-claim] 2. 个人指数遮蔽非发表贡献，合著名单掩盖了真实的分工差异
 

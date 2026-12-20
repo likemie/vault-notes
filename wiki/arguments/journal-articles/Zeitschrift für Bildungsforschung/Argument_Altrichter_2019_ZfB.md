@@ -37,6 +37,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Learning Outcomes]]"
   - "[[School Autonomy]]"
+  - "[[Leading Country in Education]]"
   - "[[PISA Shock]]"
   - "[[Evidence-Based School Development]]"
   - "[[Determinism]]"
@@ -73,14 +74,14 @@ sources:
 part_of:
 status: draft
 created: 2026-09-18
-updated: 2026-12-05
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Altrichter_2019_ZfB"
 argument_key: "Argument_Altrichter_2019_ZfB"
 argument_display_title: "Schulleitungen und evidenzbasierte Bildungsreform im Schulwesen"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -180,7 +181,7 @@ issuing_organization: ""
 > [!phase] 德语区学校系统治理现代化的三阶段演进
 > - **阶段一：1990 年代中叶的[[School Autonomy\|学校自主权]]（Schulautonomie）** 逐步放宽中央对规范性投入的过细限制，允许单校在课程微调、校舍出租、赞助获取等事务上拥有自决权。这一阶段确立了[[Helmut Fend\|赫尔穆特·芬德]]（Helmut Fend）自 1980 年代倡导的单校自主发展（Einzelschulentwicklung）理念，督导部门逐渐淡出日常微观干预，从规则稽查者逐步转向后台支持。
 > - **阶段二：1990 年代后期的校长赋权与校本质量协调工具** 确立校长作为校内行政与专业领导中枢的地位，普遍引入学校发展规划（Schulprogramme）、自我评估与校本质量管理框架，同时上级行政部门通过发布示范题库与试探性统考为自主单校标定发展方向。这一阶段实现了从行政管辖向质量意识的柔性过渡。
-> - **阶段三：2000 年代以来的产出导向与循证监控成型** 2000 年[[PISA\|国际学生评估项目]]（Programme for International Student Assessment, PISA）跨国测试公布后，德国与奥地利因实际成绩与传统教育强国自我认知之间出现严重落差，爆发了波及整个公共政策领域的PISA 冲击（[[PISA Shock]]）（德文：PISA-Schock）。正是这场政策震荡瓦解了投入即保证质量的传统科层惯性，驱动德语区全面转向以国家教育标准（Bildungsstandards）、全域标准化测评、新[[School Inspection\|学校督导]]（Neue Schulinspektion）与国家教育报告为主轴的产出导向治理体制。奥地利推行普通学校质量保障体系（德文：[[Schulqualität Allgemeinbildung]]，缩写为 SQA），以督导与学校间的成效与目标协定对话（Bilanz- und Zielvereinbarungsgespräche）驱动单校改进。
+> - **阶段三：2000 年代以来的产出导向与循证监控成型** 2000 年[[PISA\|国际学生评估项目]]（Programme for International Student Assessment, PISA）跨国测试公布后，德国与奥地利因实际成绩与传统[[Leading Country in Education|教育强国]]自我认知之间出现严重落差，爆发了波及整个公共政策领域的PISA 冲击（[[PISA Shock]]）（德文：PISA-Schock）。正是这场政策震荡瓦解了投入即保证质量的传统科层惯性，驱动德语区全面转向以国家教育标准（Bildungsstandards）、全域标准化测评、新[[School Inspection\|学校督导]]（Neue Schulinspektion）与国家教育报告为主轴的产出导向治理体制。奥地利推行普通学校质量保障体系（德文：[[Schulqualität Allgemeinbildung]]，缩写为 SQA），以督导与学校间的成效与目标协定对话（Bilanz- und Zielvereinbarungsgespräche）驱动单校改进。
 
 在制度逻辑上，这一变革确立了目标的统一设定与路径的自主探索原则（Autonomie der Wege, nicht der Ziele; Heid, 2003）：中央收拢了教育目标的界定权，但将实现目标的具体教学法与组织调控权让渡给单校。这种双重重组使校长成为连接宏观政策与微观实践的核心纽带。
 

@@ -8,7 +8,7 @@ aliases:
 summary: "表征新兴大国高等教育国际化战略由被动引进西方经验向主动对外输出模式、提供公共产品与重塑治理规则转变的理论构念，以境外办学、教育对外援助与战略性留学生招生为支柱，并以多边大学联盟为制度化载体。"
 type: concept
 domain: "higher-education"
-related_count: 32
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -20,6 +20,7 @@ tags:
   - soft-power
 related_concepts:
   - "[[Internationalization of Higher Education]]"
+  - "[[Education Internationalization]]"
   - "[[Geopolitics of Higher Education]]"
   - "[[Construct]]"
   - "[[Paradigm]]"
@@ -29,6 +30,7 @@ related_concepts:
   - "[[South-South Cooperation]]"
   - "[[Cultural Diplomacy]]"
   - "[[Epistemic Governance]]"
+  - "[[Mimesis]]"
   - "[[Transnational Education]]"
   - "[[Normalization through Knowledge Cooperation]]"
   - "[[Knowledge Power]]"
@@ -60,13 +62,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-20
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
 
 > [!def] Outward-Oriented Internationalization
-> 外向型[[Internationalization of Higher Education|高等教育国际化]]（Outward-Oriented Higher Education Internationalization）是由吴菡/吴林（Wu, 2019a, 2019b）提出、并在[[Geopolitics of Higher Education|高等教育地缘政治]]研究中得到广泛引用的[[Construct|理论构念]]。该概念特指新兴国家（尤其是中国）的高等教育国际化战略发生根本性[[Paradigm|范式]]转向：由改革开放初期至 2000 年代以“向西方先进模式取经、大规模选派公派[[Study Abroad|留学]]生、引进海外原版课程与聘请外国专家”为主导的**内向型阶段（Inward-Oriented Phase）**，转向以“主动向海外输出高等教育机构与项目、提供高教对外发展援助、实施政府主导的大规模国际留学生吸纳工程”为特征的**外向型战略布局**。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1696–1697)]]
+> 外向型[[Internationalization of Higher Education|高等教育国际化]]（Outward-Oriented Higher [[Education Internationalization]]）是由吴菡/吴林（Wu, 2019a, 2019b）提出、并在[[Geopolitics of Higher Education|高等教育地缘政治]]研究中得到广泛引用的[[Construct|理论构念]]。该概念特指新兴国家（尤其是中国）的高等教育国际化战略发生根本性[[Paradigm|范式]]转向：由改革开放初期至 2000 年代以“向西方先进模式取经、大规模选派公派[[Study Abroad|留学]]生、引进海外原版课程与聘请外国专家”为主导的**内向型阶段（Inward-Oriented Phase）**，转向以“主动向海外输出高等教育机构与项目、提供高教对外发展援助、实施政府主导的大规模国际留学生吸纳工程”为特征的**外向型战略布局**。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1696–1697)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 标识高等教育国际化由单向接收与依附学习转变为主动赋形全球治理、提供跨国公共产品与争夺学术[[Discourse|话语]]权的发展阶段。
@@ -90,7 +92,7 @@ updated: 2026-11-11
 > |------|----------------------|----------------------|----------------------|
 > | **战略核心驱动** | 国家地缘战略与全球[[Epistemic Governance\|知识治理]]责任 | 弥补国内办学短板与接轨国际先进水平 | 寻求跨国学费盈余与[[GATS and Trade in Education Services\|教育服务贸易]]扩展 |
 > | **主要流动方向** | 教育制度、机构、师资与资金主动向外投射 | 人才向外选派学习，优质教育资源向内引进 | 欧美大学向亚洲/中东建立离岸分校吸引生源 |
-> | **伙伴合作逻辑** | 突出[[South-South Cooperation\|南南合作]]、对等互惠与共同发展 | 模仿并追赶欧美中心大学的办学标准 | 买方与卖方的跨境高等教育市场契约 |
+> | **伙伴合作逻辑** | 突出[[South-South Cooperation\|南南合作]]、对等互惠与共同发展 | [[Mimesis\|模仿]]并追赶欧美中心大学的办学标准 | 买方与卖方的跨境高等教育市场契约 |
 > | **典型代表形态** | [[University Alliance of the Silk Road\|丝路大学联盟]]、[[Asian Universities Alliance\|亚洲大学联盟]]、[[Confucius Institute\|孔子学院]] | 公派留美计划、引进麻省理工模式、原版教材引进 | 诺丁汉大学宁波校区、纽约大学阿布扎比分校 |
 
 ---

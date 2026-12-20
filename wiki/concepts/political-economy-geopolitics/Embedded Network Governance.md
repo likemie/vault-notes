@@ -8,7 +8,7 @@ aliases:
 summary: "公共代理人凭借专业认知与网络中心地位，通过识别方向、播撒共同主题、组建跨界攻关团队、搭建同行研讨与权威背书主动重塑研发社会网络，引导关键技术轨道并避免长期财政依赖的科技创新治理范式。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 41
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Network Plasticity]]"
   - "[[Vertical Disintegration]]"
+  - "[[Critical Junctures]]"
   - "[[Boundary Spanner]]"
   - "[[Star Scientists]]"
   - "[[Funding Exit Mechanism]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-11-25
+updated: 2026-12-20
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-11-25
 > [!concept-lens] 概念透镜
 > - **含义** 公共管理者利用立项权力与关系资本，主动施加能动性改变研发共同体的网络拓扑结构（[[Network Plasticity|网络可塑性]]），促进原本互相孤立甚至互有竞争的行动者之间实现跨机构协同与知识流动。
 > - **用途** 用于解释国家如何在高度不确定、[[Vertical Disintegration|纵向碎片化]]（Vertically fragmented）且研发周期漫长的现代硬科技产业生态中，跨越基础科学发现与大规模工程应用之间的转化鸿沟。
-> - **边界** 嵌入型网络治理不追求永久性的产业保护与财政托底；公共代理人致力于在早期关键节点促成技术突破与产业共识，随后通过适时断乳交由商业市场或防务采办独立承接。
+> - **边界** 嵌入型网络治理不追求永久性的产业保护与财政托底；公共代理人致力于在早期[[Critical Junctures|关键节点]]促成技术突破与产业共识，随后通过适时断乳交由商业市场或防务采办独立承接。
 
 > [!citation-card] 福克斯论嵌入型网络治理的理论核心
 > 我们必须在科技政策制定中增添一个全新选项——嵌入型网络治理。在这一范式中，嵌入于专业环境的政府代理人主动重塑研发者之间的社会网络，以此识别并引导美国的新技术方向。这种治理既不同于计划科层的指定赢家，也超越了单纯提供税收补贴的市场中立模式。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, p. 1133)]]

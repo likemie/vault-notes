@@ -9,7 +9,7 @@ subtype: policy
 region: "china"
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 3
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -19,15 +19,21 @@ tags:
   - theme/talent-cultivation
   - theme/creativity
 related_concepts:
+  - "[[Top-Notch Innovative Talent]]"
+  - "[[Leading Country in Education]]"
+  - "[[Important World Education Center]]"
   - "[[Creativity]]"
   - "[[Scientific Literacy]]"
+  - "[[Heterogeneity]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[National Innovation-Driven Development Strategy]]"
-related_arguments: []
+related_arguments:
+  - "[[Argument_Qian_Cao_2026_EDR]]"
+  - "[[Argument_Ding_Gu_2026_EDR]]"
 confidence: medium
 status: draft
 created: 2026-12-20
@@ -37,13 +43,13 @@ updated: 2026-12-20
 ---
 
 > [!policy-context] 政策背景
-> - **适用地区 / 对象** 中国各级各类教育体系与拔尖创新人才培养工作（规划周期 2024—2035 年）。
+> - **适用地区 / 对象** 中国各级各类教育体系与[[Top-Notch Innovative Talent|拔尖创新人才]]培养工作（规划周期 2024—2035 年）。
 > - **制度位置** 在深入实施科教兴国战略、人才强国战略与[[National Innovation-Driven Development Strategy|创新驱动发展战略]]背景下，将教育、科技、人才作为系统支撑的规划纲要。[[Argument_Qian_Cao_2026_EDR|(钱佳和曹义兰, 2026)]]
 
 ---
 
 > [!claim] 政策核心
-> 《教育强国建设规划纲要（2024—2035 年）》锚定完善拔尖创新人才发现和培养机制、着力加强创新能力培养两大任务，凸显创新人才培养在国家战略中的核心地位。[[Argument_Qian_Cao_2026_EDR|(钱佳和曹义兰, 2026)]] 在全球教育战略布局方面，纲要进一步提出到 2027 年具有全球影响力的[[Important World Education Center|世界重要教育中心]]建设迈上新台阶，到 2035 年建成教育强国，将重要教育中心建设深度融入国家整体发展战略。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026)]]
+> 《[[Leading Country in Education|教育强国]]建设规划纲要（2024—2035 年）》锚定完善拔尖创新人才发现和培养机制、着力加强创新能力培养两大任务，凸显创新人才培养在国家战略中的核心地位。[[Argument_Qian_Cao_2026_EDR|(钱佳和曹义兰, 2026)]] 在全球教育战略布局方面，纲要进一步提出到 2027 年具有全球影响力的[[Important World Education Center|世界重要教育中心]]建设迈上新台阶，到 2035 年建成教育强国，将重要教育中心建设深度融入国家整体发展战略。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026)]]
 
 > [!citation-card] 关键条文
 > 完善拔尖创新人才发现和培养机制，着力加强创新能力培养。[[Argument_Qian_Cao_2026_EDR|(钱佳和曹义兰, 2026)]]
@@ -64,5 +70,5 @@ updated: 2026-12-20
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 援引该纲要作为检验科学成绩影响学生创新能力作用机制与群体异质性的国家政策背景。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 援引该纲要作为检验科学成绩影响学生创新能力作用机制与群体[[Heterogeneity|异质性]]的国家政策背景。
 > - [[Argument_Ding_Gu_2026_EDR|丁瑞常和顾明远 (2026)]] — 援引该纲要 2027 年与 2035 年建设目标作为构建世界重要教育中心评价框架的战略起点。

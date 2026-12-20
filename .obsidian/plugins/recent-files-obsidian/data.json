@@ -5,12 +5,20 @@
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md"
     },
     {
-      "basename": "07 克尔凯郭尔，尼采",
-      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/07 克尔凯郭尔，尼采.md"
-    },
-    {
       "basename": "Argument_Wu_Li_2026_EDR",
       "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+    },
+    {
+      "basename": "Little Science",
+      "path": "wiki/concepts/science-policy/Little Science.md"
+    },
+    {
+      "basename": "人工智能时代的科研范式变革与人文社会科学的未来",
+      "path": "output/人工智能时代的科研范式变革与人文社会科学的未来.md"
+    },
+    {
+      "basename": "07 克尔凯郭尔，尼采",
+      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/07 克尔凯郭尔，尼采.md"
     },
     {
       "basename": "EST Integrated Development",
@@ -109,10 +117,6 @@
       "path": "output/论文修改/张玉娴 知识论作为元课程：AI时代课程重构的一种设想（修改稿）.md"
     },
     {
-      "basename": "人工智能时代的科研范式变革与人文社会科学的未来",
-      "path": "output/人工智能时代的科研范式变革与人文社会科学的未来.md"
-    },
-    {
       "basename": "Argument_Peng_2023_TJE",
       "path": "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "21st Century Skills and Competencies Discourse",
       "path": "wiki/concepts/educational-policy-reform/21st Century Skills and Competencies Discourse.md"
-    },
-    {
-      "basename": "跨境高等教育国际规则框架的三维制度建构_马佳妮",
-      "path": "output/高水平教育对外开放/跨境高等教育国际规则框架的三维制度建构_马佳妮.md"
     }
   ],
   "omittedPaths": [],

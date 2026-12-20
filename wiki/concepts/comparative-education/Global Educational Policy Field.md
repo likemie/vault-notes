@@ -7,7 +7,7 @@ aliases:
 summary: "教育政策社会学借助皮埃尔·布迪厄场域理论构建的分析构念，指由超国家组织、跨国政策网络与主权国家共同构成的相对自主跨国社会空间，通过统计等值空间、专家认知资本与标准化比较指标构建横向规训秩序，并与民族国家内部政策场域发生持续折冲。"
 type: concept
 domain: "comparative-education"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Competitiveness]]"
   - "[[Geopolitics]]"
+  - "[[Critical Junctures]]"
   - "[[Performance Indicators]]"
   - "[[Externalization]]"
   - "[[Document]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-26
-updated: 2026-12-15
+updated: 2026-12-20
 ---
 
 ---
@@ -111,7 +112,7 @@ updated: 2026-12-15
 > **跨国治理资本转化** 探讨无行政强制权的国际官僚机构如何依托心理测量指标与数据库建设，将专业知识转化为支配主权国家政策议程的象征权力。
 
 > [!claim] [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]]
-> **统计与认知资本转化机制** [[OECD|经合组织]]（OECD）自身定位为跨政府网络中的关键节点，缺乏直接颁布法律的法定规制工具，亦无在成员国内部推行决策的强制性财政支助机制。该机构通过长周期运作[[Performance Indicators|教育指标]]体系与 [[PISA]] 国际测评项目，系统地将自身塑造为全球唯一的政策知识与比较数据中枢。依靠专业技术官僚资源、数据汇聚能力与过去成功治理经验，OECD 成功地将心理测量分数转化为指导国家教育改革的认知标准与规范压力，在此基础上重构了全球教育政策场域的合法性规则。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021)]]
+> **统计与认知资本转化机制** [[OECD|经合组织]]（OECD）自身定位为跨政府网络中的[[Critical Junctures|关键节点]]，缺乏直接颁布法律的法定规制工具，亦无在成员国内部推行决策的强制性财政支助机制。该机构通过长周期运作[[Performance Indicators|教育指标]]体系与 [[PISA]] 国际测评项目，系统地将自身塑造为全球唯一的政策知识与比较数据中枢。依靠专业技术官僚资源、数据汇聚能力与过去成功治理经验，OECD 成功地将心理测量分数转化为指导国家教育改革的认知标准与规范压力，在此基础上重构了全球教育政策场域的合法性规则。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021)]]
 
 ---
 

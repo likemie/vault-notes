@@ -10,10 +10,10 @@ aliases:
 summary: "行动者网络理论与后结构主义哲学的核心概念，指异质性的人类与非人类行动者（符号、文本、技术、法律与耐用客体）在动态关联中临时聚合形成的社会-物质网络。它打破结构先验论与本质主义，强调关系物质性、耐用材料的秩序化策略、转译过程与黑箱化，并在断裂与重构中展现权力的生成性。"
 type: concept
 domain: "comparative-education"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 61
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - social-theory
   - actor-network-theory
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Problematisation]]"
   - "[[Doxa]]"
   - "[[Value Neutrality]]"
+  - "[[Critical Junctures]]"
   - "[[Habitus]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Venture Philanthropy]]"
@@ -84,10 +85,11 @@ related_arguments:
   - "[[Argument_Rowe_2023_ECNUROE]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Resnik_2019_CSE]]"
 confidence: high
 status: stable
 created: 2026-06-07
-updated: 2026-12-14
+updated: 2026-12-20
 ---
 
 ---
@@ -128,7 +130,7 @@ updated: 2026-12-14
 > - **耐用材料与关系物质性（Relational Materiality）** 口头言语与思想短暂易逝，社会关系必须具身于立法文本、组织章程、硬件技术或审计规程等耐用材料中，网络才能获得跨越时空的持久稳定形态。（Law, 1992; [[Argument_Rowe_2022_IJER\|Rowe, 2022]]）
 > - **外在性关系（Relations of Exteriority）** 组装各构件具备自主性与相对独立性，同一构件（如某项因果证据量规或某项法案条款）可从特定装配中剥离并嵌入全新的[[Policy Network\|政策网络]]中运转。（DeLanda, 2006）
 > - **转译与黑箱化机制（Translation & Black-boxing）** 异质行动者通过[[Problematisation|问题化]]、利益化与动员被吸纳进装配；装配一旦稳固运转，其内部冲突与妥协便被隐藏，呈现为[[Doxa\|不言自明]]的客观事实或[[Value Neutrality\|价值中立]]实体。（Callon, 1986; Law, 1992）
-> - **脆断性与再装配潜力（Deterritorialisation & Fragility）** 组装具有动态暂定性，任何关键节点的失灵（如服务器宕机、断电、审计漏洞被揭穿或关键人事更迭）都可能导致装配网络瞬间脆断并引发重组。
+> - **脆断性与再装配潜力（Deterritorialisation & Fragility）** 组装具有动态暂定性，任何[[Critical Junctures|关键节点]]的失灵（如服务器宕机、断电、审计漏洞被揭穿或关键人事更迭）都可能导致装配网络瞬间脆断并引发重组。
 
 > [!logic-map]- 组装运作与权力生成拓扑
 > ```mermaid

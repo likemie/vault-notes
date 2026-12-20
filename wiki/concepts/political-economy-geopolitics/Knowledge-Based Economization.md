@@ -5,7 +5,7 @@ aliases:
 summary: "指知识密集型资本主义的物质过程如何通过想象、指标和社会实践被话语建构并制度化的过程。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 51
+related_count: 52
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Praxis]]"
   - "[[Innovation Ecosystem]]"
   - "[[Doxa]]"
+  - "[[Critical Junctures]]"
   - "[[Knowledge Production]]"
   - "[[Datafication of Education]]"
   - "[[Epistemology]]"
@@ -76,7 +77,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-07'
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 
 > [!info] 定义
@@ -149,7 +150,7 @@ Polanyi 提供了一个关键的方法论启示：**要理解经济，必须分�
 - 话语（如[[Knowledge-Based Economy|知识经济]]需要创新人才）→ 驱动物质实践（如大学设立创业课程、改造图书馆为 makerspace）
 - 物质实践（如大学空间被改造）→ 强化话语的真实性（改造后的空间使得大学是创新基础设施看起来是[[Doxa|不言自明]]的事实）
 
-这种相互强化的循环是知识经济化得以持续运作的核心机制。Moisio 指出，诸如各种排名表和指数——通过测量国家、城市、区域和大学的[[Competitiveness|竞争力]]——将这些实体物化为**全球竞争的真实单位**，是话语-物质相互构成的关键节点([[Argument_Moisio_2022_Springer|Moisio, 2022, pp.25–26]])。
+这种相互强化的循环是知识经济化得以持续运作的核心机制。Moisio 指出，诸如各种排名表和指数——通过测量国家、城市、区域和大学的[[Competitiveness|竞争力]]——将这些实体物化为**全球竞争的真实单位**，是话语-物质相互构成的[[Critical Junctures|关键节点]]([[Argument_Moisio_2022_Springer|Moisio, 2022, pp.25–26]])。
 
 ---
 

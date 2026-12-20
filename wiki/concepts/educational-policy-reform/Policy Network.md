@@ -12,9 +12,9 @@ aliases:
 summary: "由政府部门、中介组织、智库、高校与私有资本等多元行动者交织构成的网状治理结构。在批判政策社会学中揭示国家作为市场缔造者与私营中介协同重构再分配与理念编排的异层治理，在实证治理中测度政务网络规模与互动深度的非线性脱节。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 96
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 104
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - educational-policy-reform
@@ -62,16 +62,21 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Initial Teacher Training]]"
   - "[[Education Export]]"
+  - "[[International Large-Scale Assessments]]"
   - "[[Deductible Gift Recipient]]"
   - "[[Going Native]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Research Universities]]"
+  - "[[Critical Junctures]]"
   - "[[Visible Learning]]"
   - "[[Theoretical Standpoint]]"
   - "[[Analytical Stance]]"
   - "[[Professional Judgment]]"
   - "[[Epistemic Coloniality]]"
   - "[[Scaling Up]]"
+  - "[[Policy Mobility]]"
+  - "[[Governing by Numbers]]"
+  - "[[Performance Indicators]]"
   - "[[Research Impact]]"
   - "[[South-South Cooperation]]"
 related_theories:
@@ -79,6 +84,8 @@ related_theories:
   - "[[Path Dependence]]"
   - "[[Pluralism]]"
   - "[[Neocorporatism]]"
+  - "[[Beyond-Human Spatialities]]"
+  - "[[Actor-Network Theory]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Network Analysis]]"
@@ -124,11 +131,12 @@ related_arguments:
   - "[[Argument_Helgetun_2022_JEdPolicy]]"
   - "[[Argument_Stone_2020_PolSoc]]"
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
+  - "[[Argument_Beech_2025_CE]]"
   - "[[Argument_Revai_2022_ChangingLandscape]]"
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-09
+updated: 2026-12-20
 ---
 
 ---
@@ -371,7 +379,7 @@ updated: 2026-12-09
 
 > [!ref-table]- 表六：新西兰教育政策网络中的连锁董事治理联盟与跨国学术商业特许网络（[[Argument_ONeill_2016_Report\|O'Neill et al., 2016, pp. 49–54, 65–70]]）
 > 
-> | 政策网络形态 | 核心机构与关键节点行动者 | 跨界穿梭与网络联结机制 | 政策突破与商业运作实态 |
+> | 政策网络形态 | 核心机构与[[Critical Junctures\|关键节点]]行动者 | 跨界穿梭与网络联结机制 | 政策突破与商业运作实态 |
 > |---|---|---|---|
 > | **替代性教师培训倡导网络（[[Teach First New Zealand\|TFNZ]] 治理联盟）** | 为新西兰而教（Teach First NZ, TFNZ）；教育部前高级官员 Fiona McTavish、对冲基金合伙人 Alistair Nicholson、萨奇广告 CEO David Glover、地方信托 CEO Bernadine Vester | 跨越政府官僚、金融对冲资本、商业公关营销与地方社区慈善的高管，密集交叉出任信托董事与咨询委员会理事 | 绕过公立大学教育学院的繁琐审批程序与传统教师资格认证阻力，直接通过高层游说获得内阁定向财政支持与法规破例特许（pp. 49–54） |
 > | **全球实证商标商业特许网络（[[Visible Learning]] 商业帝国）** | 奥克兰大学教授 [[John Hattie]]；新西兰最大 EMO [[Cognition Education\|认知教育集团]]；澳大利亚传媒科技公司 Ai-Media；跨国出版巨头 Corwin / Macmillan | 学者提供学术声誉与评估指标背书；[[Educational Management Organisation\|EMO]] 独家注册运营 “[[Visible Learning Branding and Global Influences\|Visible Learningplus]]” 商业商标；出版巨头垄断国际图书与数字化量规版权代理 | 在全球 35 个国家建立咨询、培训、评估工具与认证特许加盟网络；形成学者获取巨额个人版税（仅 Cognition 即支付 86.9 万新西兰元）与中介垄断国家采购的利益格局（pp. 65–70） |
@@ -432,7 +440,7 @@ updated: 2026-12-09
 > | [[Assemblage]] | 概念 | 揭示政策网络如何依托法律条文、公司注册与因果量规等耐用客体固化运行（[[Argument_Rowe_2022_IJER\|Rowe, 2022]]） |
 > | [[Venture Philanthropy]] | 概念 | 跨国商业资本与慈善基金会深度嵌入并主导政策网络议程的关键行动机制（[[Argument_Rowe_2023_ECNUROE\|Rowe, 2023]]） |
 > | [[International Large-Scale Assessments]] | 概念 | 作为超越人类行动要素联结并维系跨国政策网络的技术与指标工具（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
-> | [[Governing by Numbers]] | 概念 | 政策网络依托量化绩效指标替代科层指令实施远距离规训的核心方式 |
+> | [[Governing by Numbers]] | 概念 | 政策网络依托量化[[Performance Indicators\|绩效指标]]替代科层指令实施远距离规训的核心方式 |
 > | [[Network Governance]] | 概念 | 强调去中心化多理性主体的协商、激励与间接调控而非单边垂直命令 |
 > | [[Beyond-Human Spatialities]] | 理论 | 将政策网络的维系主体从人类行动者拓展至测评工具与指标等超越人类要素（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[Actor-Network Theory]] | 理论 | 为理解人机及物质载体在跨国政策网络中的对称性作用提供理论基础 |

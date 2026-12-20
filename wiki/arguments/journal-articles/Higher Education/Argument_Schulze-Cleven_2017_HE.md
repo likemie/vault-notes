@@ -12,10 +12,10 @@ title: "Argument_Schulze-Cleven_2017_HE"
 argument_key: "Argument_Schulze-Cleven_2017_HE"
 argument_display_title: "The new political economy of higher education: between distributional conflicts and discursive stratification"
 argument_kind: "journal-article"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: Higher Education
 citation: "Schulze-Cleven, T., Reitz, T., Maesse, J., & Angermuller, J. (2017). The new political economy of higher education: between distributional conflicts and discursive stratification. Higher Education, 73(6), 795–812."
 tags:
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Entrepreneurial University]]"
   - "[[Research Universities]]"
   - "[[Global Universities Rankings]]"
+  - "[[Critical Junctures]]"
   - "[[Import Substitution Industrialisation]]"
   - "[[Performativity]]"
   - "[[Matthew Effect in Academia]]"
@@ -89,7 +90,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-06-01
-updated: 2026-12-12
+updated: 2026-12-20
 year: 2017
 doi: ""
 citation_aliases:
@@ -175,7 +176,7 @@ Slaughter and Leslie(1997)和 Slaughter and Rhoades(2004)的 [[Academic Capitali
 
 **线索 A：市场化（Marketization）**
 
-美国和英国在 1980 年代至 2000 年代之间采取了一系列政策，将高等教育推向更接近市场经济的方向。关键节点包括：美国 [[Bayh-Dole Act of 1980]] 允许大学对联邦资助的研究成果申请专利并商业化；英国 1998 年引入学费制度，此后学费上限持续上调。这些政策催生了高等教育的金融化，大学的借贷和投资策略日益金融化，学生贷款成为大型金融市场，营利性高等教育快速扩张。
+美国和英国在 1980 年代至 2000 年代之间采取了一系列政策，将高等教育推向更接近市场经济的方向。[[Critical Junctures|关键节点]]包括：美国 [[Bayh-Dole Act of 1980]] 允许大学对联邦资助的研究成果申请专利并商业化；英国 1998 年引入学费制度，此后学费上限持续上调。这些政策催生了高等教育的金融化，大学的借贷和投资策略日益金融化，学生贷款成为大型金融市场，营利性高等教育快速扩张。
 
 > [!info] 金融化的具体机制
 > Eaton et al.(2016)提供了一组关键数据：2003 至 2012 年间，美国高等教育中"机构债务利息、营利性运营利润和学生贷款利息的综合实际成本"增加了一倍以上，而这些"上升的金融成本远远超过了增加的金融回报"(Eaton et al., 2016, p.2, p.23f)。换句话说，金融系统从高等教育中抽取的财富，超过了金融投资为高等教育创造的回报，这场"金融化"不是双赢，而是财富从学生和公立院校向金融部门的净转移。

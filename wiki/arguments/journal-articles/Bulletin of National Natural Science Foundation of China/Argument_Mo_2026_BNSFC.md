@@ -34,6 +34,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Effective Sample Size]]"
   - "[[Business as Usual]]"
+  - "[[Critical Junctures]]"
   - "[[Cumulative Innovation]]"
 related_theories:
   - "[[Ecological Systems Theory]]"
@@ -62,14 +63,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-04
-updated: 2026-12-13
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Mo_2026_BNSFC"
 argument_key: "Argument_Mo_2026_BNSFC"
 argument_display_title: "基础研究青年人才原始创新能力提升的现实挑战、影响因素及应对策略"
 argument_kind: "journal-article"
-argument_related_count: 30
+argument_related_count: 31
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -328,7 +329,7 @@ journal: "Bulletin of National Natural Science Foundation of China"
 ---
 
 > [!citation-card] 青年学者科研资助的精准适配
-> 给青年人才太多经费不一定是好事；相较而言，宽松的科研环境更为重要。连续性资助对于内在动机强烈、研究方向明确的青年人才能够发挥最大效能。科研资助问题的核心在于实现资源配置的精准性与适配度，超越单纯的数量供给竞争。对于内在动机明确、研究方向清晰的青年人才，延续性资助能够起到重要的助推作用；而对于尚处于方向摸索阶段的青年人才，过早过度资源供给反而可能削弱其创新动力。因此，未来资助政策应当更加注重分类支持、因才施策，让有限资源真正流向最能产生原始创新突破的关键节点和关键人群。
+> 给青年人才太多经费不一定是好事；相较而言，宽松的科研环境更为重要。连续性资助对于内在动机强烈、研究方向明确的青年人才能够发挥最大效能。科研资助问题的核心在于实现资源配置的精准性与适配度，超越单纯的数量供给竞争。对于内在动机明确、研究方向清晰的青年人才，延续性资助能够起到重要的助推作用；而对于尚处于方向摸索阶段的青年人才，过早过度资源供给反而可能削弱其创新动力。因此，未来资助政策应当更加注重分类支持、因才施策，让有限资源真正流向最能产生原始创新突破的[[Critical Junctures|关键节点]]和关键人群。
 
 > [!citation-card] 学科领军者的战略点拨与学术特区
 > 应用研究学科如果缺少打开局面的人可能会使所有人都很低迷；需要真正有战略眼光的学科引领者的战略指导和提前布局。导师给予我充分时间和空间，允许我探索一些原创想法，建立人才特区。此外，前往企业一线参与国情考察的经历，快速帮助我打开视野，使我真正理解了需求牵引的内涵，并促使我考虑将其与自身研究紧密结合。

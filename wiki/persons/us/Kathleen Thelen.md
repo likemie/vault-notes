@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 39
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 41
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1956"
 lifespan: "1956–至今"
 tags:
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Liberalization]]"
   - "[[Paradigm]]"
   - "[[Variable]]"
+  - "[[Critical Junctures]]"
   - "[[Insurrectionaries]]"
   - "[[Subversives]]"
   - "[[Symbionts]]"
@@ -57,6 +58,7 @@ related_methods:
   - "[[Critical Review]]"
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Wolfgang Streeck]]"
   - "[[James Mahoney]]"
   - "[[Peter A. Hall]]"
@@ -72,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 
 ---
@@ -91,7 +93,7 @@ updated: 2026-11-15
 
 > [!timeline] 生平与职涯
 > - **1956** 出生于美国堪萨斯州。
-> - **1979–1987** 获得堪萨斯大学政治学学士学位，随后于加州大学伯克利分校（University of California, Berkeley）获得政治学硕士与博士学位，深受比较政治经济学与欧洲劳工政治研究训练。
+> - **1979–1987** 获得堪萨斯大学政治学学士学位，随后于加州大学[[Edmund Burke|伯克]]利分校（University of California, Berkeley）获得政治学硕士与博士学位，深受比较政治经济学与欧洲劳工政治研究训练。
 > - **1992** 与斯温·施泰因莫（Sven Steinmo）等合编出版《构建政治：比较分析中的[[Historical Institutionalism|历史制度主义]]》（*Structuring Politics*），确立历史制度主义作为独立学术流派的理论地位。
 > - **1990s–2000s** 先后执教于普林斯顿大学与西北大学，系统考察发达工业化国家的技能形成、雇主组织与劳资关系协调机制。
 > - **2004** 出版专著《制度如何演化》（*How Institutions Evolve*），荣获美国政治学会伍德罗·威尔逊基金会奖（Woodrow Wilson Foundation Award）与马泰·多根奖（Mattei Dogan Award）。
@@ -108,7 +110,7 @@ updated: 2026-11-15
 >   - **代表著作** *Structuring Politics: Historical Institutionalism in Comparative Analysis* (1992); *Union of Parts: Labor Politics in Postwar Germany* (1991)。
 >   - **关键概念／方法** 历史制度主义、制度结构性、比较历史分析。
 >   - **阶段转向** 从具体的劳资协调制度考察，上升为对制度主义一般方法论与历史时间性的系统建构。
-> - **2000年代初 — 渐进变迁理论构建与技能体系演化** 突破历史制度主义早期将制度视为自我强化稳态、变迁全依赖关键节点（Critical Junctures）的理论瓶颈，提出在制度缝隙中的边际重塑理论。
+> - **2000年代初 — 渐进变迁理论构建与技能体系演化** 突破历史制度主义早期将制度视为自我强化稳态、变迁全依赖[[Critical Junctures|关键节点]]（Critical Junctures）的理论瓶颈，提出在制度缝隙中的边际重塑理论。
 >   - **代表著作** *How Institutions Evolve: The Political Economy of Skills in Germany, Britain, the United States, and Japan* (2004); *Beyond Continuity* (2005, with W. Streeck)。[[Argument_VanDerHeijden_2011_Politics|(Van der Heijden, 2011, pp. 11–12)]]
 >   - **关键概念／方法** [[Institutional Layering|制度层叠]]（Layering）、[[Institutional Conversion|制度转换]]（Conversion）、修正案赞助。
 >   - **阶段转向** 吸纳埃里克·希克勒（Eric Schickler, 2001）对[[United States Congress|美国国会]]委员会制度演化的研究（[[Disjointed Pluralism|脱节多元主义]]），将制度理解为多元妥协与碎片并存的历史复合物。

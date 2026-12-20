@@ -10,7 +10,7 @@ subtype: event
 region: france
 fact_region: "france"
 fact_kind: "event"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[International Schools]]"
   - "[[Variable]]"
   - "[[Open-Mindedness]]"
+  - "[[Critical Junctures]]"
 related_theories: []
 related_methods:
   - "[[Action Research]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-17
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 ---
@@ -120,6 +121,6 @@ updated: 2026-12-17
 > |:---|:---|:---|
 > | [[International Schools Examination Syndicate]] | 组织 | 会议方案的提交、学校检查和试验治理主体。 |
 > | [[International Baccalaureate]] | 概念 | 会议确认其课程、考试及资格承认的早期制度框架。 |
-> | [[Founding of the International Baccalaureate]] | 事件 | 塞夫尔会议是创立过程从课程开发转向资格验证的关键节点。 |
+> | [[Founding of the International Baccalaureate]] | 事件 | 塞夫尔会议是创立过程从课程开发转向资格验证的[[Critical Junctures\|关键节点]]。 |
 > | [[Action Research]] | 方法 | 六年有限试验以真实实施检验制度可行性。 |
 > | [[Gerard Renaud]] | 人物 | A 委员会课程顾问和早期课程架构者。 |

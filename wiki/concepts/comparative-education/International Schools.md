@@ -6,7 +6,7 @@ aliases:
 summary: "跨越单一国家教育体系、服务跨国流动家庭或本地国际课程需求的学校类型。从早期侨民通道发展出跨国资格协调、市场化连锁与国家调控规制形态。"
 type: concept
 domain: "comparative-education"
-related_count: 82
+related_count: 83
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -19,6 +19,7 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Transnational Education]]"
   - "[[International Understanding]]"
+  - "[[Critical Junctures]]"
   - "[[Boarding Schools]]"
   - "[[International Branch Campus]]"
   - "[[Charter Schools]]"
@@ -107,7 +108,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-16
+updated: 2026-12-20
 ---
 
 ---
@@ -121,7 +122,7 @@ updated: 2026-12-16
 > - **边界** 国际课程采用、[[United World Colleges|联合世界书院]]（UWC）成员资格、国家公共财政资助与[[International Understanding|国际理解]]教育各属独立范畴，互不必然包含或担保。
 
 > [!citation-card] Peterson 与 Beech 论国际学校的功能演变
-> 战后大学选拔竞争加剧，促使多国学生汇聚的国际学校必须打破重复配置的多套母国升学轨道，通过创制跨国统一认证的国际文凭（IB）解决教学消耗与学生国籍分隔；而在 21 世纪，以 [[GEMS Education|GEMS]] 和[[Nord Anglia Education|诺德安达]]为代表的跨国教育财团崛起，使国际学校转变为培育全球精英并将私立市场逻辑输入国家政策咨询的关键节点。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–22)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 343–344)]]
+> 战后大学选拔竞争加剧，促使多国学生汇聚的国际学校必须打破重复配置的多套母国升学轨道，通过创制跨国统一认证的国际文凭（IB）解决教学消耗与学生国籍分隔；而在 21 世纪，以 [[GEMS Education|GEMS]] 和[[Nord Anglia Education|诺德安达]]为代表的跨国教育财团崛起，使国际学校转变为培育全球精英并将私立市场逻辑输入国家政策咨询的[[Critical Junctures|关键节点]]。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–22)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 343–344)]]
 
 > [!boundary]- 概念边界
 > - 不等于 **海外[[Boarding Schools|寄宿学校]]（[[Boarding Schools]]）** 寄宿学校通常位于办学母国，海外学生需跨境流动前往就读；国际学校设立在学生家庭常住国，就地为跨国或多国共同体提供教育服务。

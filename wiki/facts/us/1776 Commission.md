@@ -9,9 +9,9 @@ subtype: organization
 region: "us"
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
 org_type: "总统咨询委员会"
 headquarters: "Washington, D.C., USA"
@@ -23,6 +23,7 @@ tags:
   - theme/patriotic-education
 related_concepts:
   - "[[Patriotic Education]]"
+  - "[[Critical Junctures]]"
   - "[[Multiculturalism]]"
   - "[[American Exceptionalism]]"
   - "[[International Baccalaureate]]"
@@ -40,7 +41,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-20
 ---
 
 ---
@@ -55,7 +56,7 @@ updated: 2026-12-15
 
 ---
 
-> [!timeline] 组织存续与关键节点
+> [!timeline] 组织存续与[[Critical Junctures|关键节点]]
 > - **2020-11-02** 特朗普签署第 13958 号行政命令，正式成立总统咨询 1776 委员会。
 > - **2021-01-18** 委员会在[[Martin Luther|马丁·路德]]·金纪念日发布 45 页的《1776 报告》（*The 1776 Report*），重申《独立宣言》建国理念并猛烈抨击身份政治与进步主义史观。
 > - **2021-01-20** 总统乔·拜登（Joe Biden）就职首日签署行政命令撤销第 13958 号行政命令，解散 1776 委员会并废止《1776 报告》。

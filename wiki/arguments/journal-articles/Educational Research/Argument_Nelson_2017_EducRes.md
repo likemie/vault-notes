@@ -7,7 +7,7 @@ title: "Argument_Nelson_2017_EducRes"
 argument_key: "Argument_Nelson_2017_EducRes"
 argument_display_title: "Evidence-informed practice in education: meanings and applications"
 argument_kind: "journal-article"
-argument_related_count: 60
+argument_related_count: 61
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[School Enquiry Cycle]]"
   - "[[Persuasive Communication in Education]]"
   - "[[Research-Practice Partnership]]"
+  - "[[Critical Junctures]]"
   - "[[Technical Rationality]]"
   - "[[Evidence Standards]]"
   - "[[Discourse]]"
@@ -105,7 +106,7 @@ sources:
 part_of: ""
 status: draft
 created: "2026-05-01"
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 ---
 
@@ -182,7 +183,7 @@ updated: 2026-12-17
 > [!claim] 长期推进诉求与系统推进困境
 > 推动[[Evidence-Informed Practice\|证据知情实践]]（EIP）并非近期的新鲜议题，其理论探索与政策实验已延续数十年（Weiss, 1979; Hargreaves, 1996）；尽管国际上实施了大量旨在提升证据质量、可理解性与教学影响的专业项目，但在系统层面全面实现 EIP 依然极具挑战（Bryk et al., 2011; Durbin & Nelson, 2014）。
 
-> [!timeline] EIP 发展的制度脉络与关键节点
+> [!timeline] EIP 发展的制度脉络与[[Critical Junctures|关键节点]]
 > - **1979 — [[Research Utilization\|研究利用]]理论奠基** Weiss (1979) 提出研究利用的多元模式，打破研究必然直接指导决策的[[Technical Rationality\|技术理性]]设想，为理解证据如何进入教育实践提供早期理论基石。
 > - **1996 — 教学作为研究本位专业** Hargreaves (1996) 发表演讲，倡导将教学重塑为由研究支撑的专业，引发英美等国关于教育证据角色的大规模政策论争。
 > - **2000s–2010s — 国际系统化改革与研究计划** 英国启动“教学与学习研究计划”（[[Teaching and Learning Research Programme]], TLRP）（Parsons & Burkey, 2011; Pollard, 2011）；美国推行强化教育问责与严格因果[[Evidence Standards\|证据标准]]的联邦政策（Slavin, 2004; Easton, 2010）；加拿大安大略省实施全面的教育研究与评估战略（Campbell, 2014）。

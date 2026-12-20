@@ -11,7 +11,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -30,20 +30,24 @@ tags:
   - theme/academic-talent
 related_concepts:
   - "[[Big Science]]"
+  - "[[Top-Notch Innovative Talent]]"
+  - "[[Grandes Ecoles]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Research Universities]]"
   - "[[Paradigm]]"
+  - "[[Critical Junctures]]"
   - "[[Research Topic]]"
+  - "[[Knowledge Spillover]]"
   - "[[Champ]]"
   - "[[Early-Career Researchers]]"
   - "[[Scientific Paradigm]]"
   - "[[Knowledge Production]]"
+  - "[[Innovation Ecosystem]]"
+  - "[[Non-Utilitarian Orientation]]"
   - "[[Mentorship]]"
   - "[[Team Science]]"
   - "[[Scientific Mobility]]"
   - "[[Emergence]]"
-  - "[[Innovation Ecosystem]]"
-  - "[[Non-Utilitarian Orientation]]"
 related_theories:
   - "[[Center and Periphery in Higher Education]]"
 related_methods: []
@@ -64,10 +68,10 @@ updated: 2026-12-20
 ---
 
 > [!claim] 核心定位
-> 卡文迪许实验室（Cavendish Laboratory）是英国剑桥大学物理系的核心科研与教学实体，建于 1874 年，被公认为世界近代实验物理学的策源圣殿与现代[[Big Science|大科学]]研究组织的重要标杆。自创建以来，该实验室走出了近 30 位诺贝尔奖得主，不仅孕育了电子发现、中子发现、晶体 X 射线衍射以及 DNA 双螺旋结构等划时代突破，更树立了以自制精密仪器、茶歇学术研讨、导师平权引领与鼓励自由探索为特征的拔尖创新人才培育生态。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 40)]]
+> 卡文迪许实验室（Cavendish Laboratory）是英国剑桥大学物理系的核心科研与教学实体，建于 1874 年，被公认为世界近代实验物理学的策源圣殿与现代[[Big Science|大科学]]研究组织的重要标杆。自创建以来，该实验室走出了近 30 位诺贝尔奖得主，不仅孕育了电子发现、中子发现、晶体 X 射线衍射以及 DNA 双螺旋结构等划时代突破，更树立了以自制精密仪器、茶歇学术研讨、导师平权引领与鼓励自由探索为特征的[[Top-Notch Innovative Talent|拔尖创新人才]]培育生态。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 40)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 1874 年由剑桥大学校长第七代德文郡公爵威廉·卡文迪许（William Cavendish）捐资设立，旨在打破剑桥大学传统数学与古典文学的经院传统，开创以实验物理为核心的现代自然科学探究体系。
+> - **成立时间 / 创设背景** 1874 年由剑桥[[Grandes Ecoles|大学校]]长第七代德文郡公爵威廉·卡文迪许（William Cavendish）捐资设立，旨在打破剑桥大学传统数学与古典文学的经院传统，开创以实验物理为核心的现代自然科学探究体系。
 > - **总部地点 / 业务辐射** 英国剑桥；历史上位于自由学校巷（Free School Lane），1974 年迁至剑桥西区新址，面向全球物理学与[[Comparative Education as a Cross-Sectional Area|交叉学科]]开展前沿基础研究。
 > - **法人属性与经费基础** 公立[[Research Universities|研究型大学]]学术系所实体；依托英国政府研究理事会拨款、大学基金、慈善基金会以及产学研合作项目资助。
 > - **核心宗旨与法定职责** 探索物质世界最深层次物理规律，研制开拓性实验仪器，培养具备国际学术领导力的物理学拔尖创新人才。
@@ -96,7 +100,7 @@ updated: 2026-12-20
 >
 > - **1970s–至今 — 综合交叉大科学与前沿物理重塑**
 >
->   迁至西剑桥新址，向凝聚态物理、量子光学、半导体物理与天体物理综合拓展，持续担当全球学术中心关键节点。
+>   迁至西剑桥新址，向凝聚态物理、量子光学、半导体物理与天体物理综合拓展，持续担当全球学术中心[[Critical Junctures|关键节点]]。
 
 ---
 
@@ -108,7 +112,7 @@ updated: 2026-12-20
 
 > [!pathways] 业务运行机制
 > - **自由宽松的实验室微观生态** 打破繁琐行政考核壁垒，允许学者长期沉潜于具有极高失败风险的重大未知科学命题。
-> - **下午茶学术研讨文化（Tea Club）** 坚持每日茶歇学术研讨传统，为不同课题组、不同代际学者提供平权交锋、思想碰撞与跨学科知识外溢的低焦虑非正式交流[[Champ|场域]]。
+> - **下午茶学术研讨文化（Tea Club）** 坚持每日茶歇学术研讨传统，为不同课题组、不同代际学者提供平权交锋、思想碰撞与跨学科[[Knowledge Spillover|知识外溢]]的低焦虑非正式交流[[Champ|场域]]。
 > - **实验仪器自主研制传统** 强调“手脑并用”，鼓励[[Early-Career Researchers|青年学者]]亲手设计、调试实验装备，通过掌握独一无二的仪器技术构筑核心研究壁垒。
 
 ---

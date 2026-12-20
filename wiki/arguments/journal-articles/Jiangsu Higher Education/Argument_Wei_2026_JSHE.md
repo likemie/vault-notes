@@ -7,9 +7,9 @@ title: "Argument_Wei_2026_JSHE"
 argument_key: "Argument_Wei_2026_JSHE"
 argument_display_title: "省级政府教育科技人才注意力配置差异与治理逻辑研究——基于31个省份的“十五五”规划文本分析"
 argument_kind: "journal-article"
-argument_related_count: 27
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 32
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 source_language: zh
 authors:
@@ -32,8 +32,10 @@ tags:
   - method/model
 related_concepts:
   - "[[EST Integrated Development]]"
+  - "[[Cap-Wearing Competition]]"
   - "[[Research Universities]]"
   - "[[Heterogeneity]]"
+  - "[[Network Centrality]]"
   - "[[Content Validity]]"
   - "[[Convergent and Discriminant Validity]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
@@ -51,10 +53,13 @@ related_theories:
   - "[[Path Dependence]]"
 related_methods:
   - "[[Anchored Correlation Explanation]]"
+  - "[[Latent Dirichlet Allocation]]"
   - "[[Network Analysis]]"
   - "[[Content Analysis]]"
   - "[[Analytic Framework]]"
   - "[[Coefficient of Variation]]"
+  - "[[Term Frequency-Inverse Document Frequency]]"
+  - "[[Z-Score Standardization]]"
   - "[[Descriptive Analysis]]"
   - "[[Internal Consistency]]"
 related_instruments: []
@@ -106,7 +111,7 @@ updated: 2026-12-20
 > | **间断均衡理论**<br>[[Punctuated Equilibrium Theory]] | Baumgartner and Jones（1993）说明认知负荷限制下政策注意力呈现议程进入与议题界定的非均匀调整；布赖恩·琼斯（琼斯, 2010）据此阐释有限资源下的战略选择。 |
 
 > [!warrant]- 理论如何支撑论证
-> 三层次[[Analytic Framework|分析框架]]从语义内容、空间差异逐层推向治理机理。借助有限理性与注意力基础观，规划文本的主题权重转化为省级政府稀缺注意力的分配强度，主题共现网络中的度中心性衡量议题的结构联结能力；制度同构理论将各领域的[[Coefficient of Variation|变异系数]]梯度归因于中央约束强弱与地方自主权之差；间断均衡理论与琼斯的注意力稀缺观点共同说明各省如何在统一战略框架下围绕比较优势或现实需求作出适应性回应。
+> 三层次[[Analytic Framework|分析框架]]从语义内容、空间差异逐层推向治理机理。借助有限理性与注意力基础观，规划文本的主题权重转化为省级政府稀缺注意力的分配强度，主题共现网络中的[[Network Centrality|度中心性]]衡量议题的结构联结能力；制度同构理论将各领域的[[Coefficient of Variation|变异系数]]梯度归因于中央约束强弱与地方自主权之差；间断均衡理论与琼斯的注意力稀缺观点共同说明各省如何在统一战略框架下围绕比较优势或现实需求作出适应性回应。
 
 > [!figure]- 图1：教育科技人才注意力配置的三层次分析模型
 > ![](https://img.mylikemie.icu/sources/Wei_2026_JSHE/figures/Wei_2026_JSHE_Fig1_Three_Level_Framework.jpg)

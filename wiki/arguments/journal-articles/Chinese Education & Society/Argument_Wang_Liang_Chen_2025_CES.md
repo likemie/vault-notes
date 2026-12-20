@@ -7,7 +7,7 @@ title: "Argument_Wang_Liang_Chen_2025_CES"
 argument_key: "Argument_Wang_Liang_Chen_2025_CES"
 argument_display_title: "High-level open cooperation in vocational education: Purpose, criteria and pathways—Observations on Chinese-ASEAN cooperation in vocational education"
 argument_kind: "journal-article"
-argument_related_count: 38
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Document]]"
   - "[[Community of Shared Future for Mankind]]"
+  - "[[Leading Country in Education]]"
   - "[[Global Perspectives]]"
   - "[[Alienation]]"
   - "[[Automaticity]]"
@@ -82,7 +83,7 @@ sources:
 status: draft
 confidence: medium
 created: 2026-10-22
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 ---
 
@@ -166,7 +167,7 @@ updated: 2026-12-19
 
 > [!sub-claim] 2. 建设职教强国必须打破本土封闭思维，转向对接跨国产业链的复合育人
 
-建设现代职业教育强国的核心在于培育具有[[Global Perspectives|全球视野]]的高技能人才。高水平对外开放要求职业教育走出本土产业的单一局限，主动适应区域产业合作需要。
+建设现代职业[[Leading Country in Education|教育强国]]的核心在于培育具有[[Global Perspectives|全球视野]]的高技能人才。高水平对外开放要求职业教育走出本土产业的单一局限，主动适应区域产业合作需要。
 
 > [!dimension] 职教强国导向下人才培养模式重塑的三重视角
 > - **重塑人才培养视野**

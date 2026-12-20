@@ -13,7 +13,7 @@ subtype: organization
 region: multi
 fact_region: "multi"
 fact_kind: "organization"
-fact_related_count: 26
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ tags:
 related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Student Mobility]]"
+  - "[[Critical Junctures]]"
   - "[[Virtual University]]"
   - "[[Champ]]"
   - "[[Scientific Mobility]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-12-16
+updated: 2026-12-20
 ---
 
 ---
@@ -78,7 +79,7 @@ updated: 2026-12-16
 
 ---
 
-> [!dev-timeline] 组织发展与关键节点
+> [!dev-timeline] 组织发展与[[Critical Junctures|关键节点]]
 > - **2012** 第一届东盟与中日韩教育部长会议（APT EMM）在印度尼西亚日惹召开，倡议设立跨区域质保与流动专门磋商机制。
 > - **2013** 工作组正式建立并在日本召开首届全体会议，由日本政府[[Ministry of Education, Culture, Sports, Science and Technology|文部科学省]]主导推动制定合作行动计划。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, p. 8)]]
 > - **2016** 审议并通过《东盟与中日韩学生流动与学分互认指南》，建立学分转换与评估机构跨国互信基准。

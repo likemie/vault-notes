@@ -34,6 +34,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Homework]]"
   - "[[International Education]]"
+  - "[[Leading Country in Education]]"
   - "[[Scientific Literacy]]"
   - "[[Free School Meals]]"
   - "[[Student Attitude]]"
@@ -49,7 +50,6 @@ related_methods:
   - "[[Documentary Analysis]]"
   - "[[Case Study]]"
   - "[[Comparative Case Study]]"
-  - "[[Trend Study]]"
 related_instruments: []
 related_persons:
   - "[[Pasi Sahlberg]]"
@@ -75,7 +75,7 @@ sources:
 part_of:
 status: active
 created: 2026-11-10
-updated: 2026-12-15
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Yang_2023_ICE"
@@ -194,7 +194,7 @@ issuing_organization: ""
 > 这一系列反常识表述构成了芬兰教育品牌的微观个性标签，成为全球教育界人士竞相讨论与膜拜的核心叙事。
 
 > [!case] 亚非拉欠发达地区教育合作与难民援助的理想顾客定位
-> 依据 2017 年芬兰教育与文化部《全球教育品牌芬兰行动计划》报告披露，芬兰官方将[[International Education|国际教育]]援助的重心明确投向教育基础脆弱的欠发达区域。芬兰先后在埃塞俄比亚、尼泊尔、莫桑比克、缅甸、巴勒斯坦与阿富汗等国开展长期双边与多边教育发展合作；同时与[[UNICEF|联合国儿童基金会]]（United Nations International Children's Emergency Fund, UNICEF）、[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）等非政府组织深度结网，在土耳其、黎巴嫩、约旦及叙利亚境内系统推进叙利亚难民儿童教育支持计划。这种理想顾客定位不仅向全球展现了芬兰教育解决现实危机的高效能力，更以无私援助的情感利益强化了其负责任教育强国的国际形象。
+> 依据 2017 年芬兰教育与文化部《全球教育品牌芬兰行动计划》报告披露，芬兰官方将[[International Education|国际教育]]援助的重心明确投向教育基础脆弱的欠发达区域。芬兰先后在埃塞俄比亚、尼泊尔、莫桑比克、缅甸、巴勒斯坦与阿富汗等国开展长期双边与多边教育发展合作；同时与[[UNICEF|联合国儿童基金会]]（United Nations International Children's Emergency Fund, UNICEF）、[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）等非政府组织深度结网，在土耳其、黎巴嫩、约旦及叙利亚境内系统推进叙利亚难民儿童教育支持计划。这种理想顾客定位不仅向全球展现了芬兰教育解决现实危机的高效能力，更以无私援助的情感利益强化了其负责任[[Leading Country in Education|教育强国]]的国际形象。
 
 ---
 
@@ -208,7 +208,7 @@ issuing_organization: ""
 > - **多项测评数据的持续验证** 除 PISA 外，芬兰官方与研究机构亦系统借势[[PIRLS|国际阅读素养进展研究]]（Progress in International Reading Literacy Study, PIRLS）第二名与[[TIMSS|国际数学与科学趋势研究]]（Trends in International Mathematics and Science Study, TIMSS）科学第三名等成绩，在政府报告中持续强化芬兰教育位居一流的客观认知。
 
 > [!case] 于韦斯屈莱大学借势 PIRLS 与 TIMSS 的测评事件营销
-> 2012 年 12 月 11 日，芬兰[[Finnish Institute for Educational Research|于韦斯屈莱大学教育研究所]]面向全球媒体发布题为《芬兰学生的学习能力位居世界前列》的专题新闻通报。报告指出，芬兰教育卓越的证据不仅限于 PISA 成绩，在多项独立国际测试中均保持顶尖水准：在 2011 年国际阅读素养进展研究（PIRLS）中，芬兰在 45 个参测国中荣获总分第二名；在同年国际数学与科学[[Trend Study|趋势研究]]（TIMSS）中，芬兰八年级学生的[[Scientific Literacy|科学素养]]在 50 个参测国中位列全球第三，且校际间与学生间的成绩落差为全样本最小。于韦斯屈莱大学借助测评放榜时机开展事件营销，将复杂的教学质量指标转化为直观的国际排行榜单，有力巩固了芬兰教育品牌客观卓越的公信力。
+> 2012 年 12 月 11 日，芬兰[[Finnish Institute for Educational Research|于韦斯屈莱大学教育研究所]]面向全球媒体发布题为《芬兰学生的学习能力位居世界前列》的专题新闻通报。报告指出，芬兰教育卓越的证据不仅限于 PISA 成绩，在多项独立国际测试中均保持顶尖水准：在 2011 年国际阅读素养进展研究（PIRLS）中，芬兰在 45 个参测国中荣获总分第二名；在同年国际数学与科学趋势研究（TIMSS）中，芬兰八年级学生的[[Scientific Literacy|科学素养]]在 50 个参测国中位列全球第三，且校际间与学生间的成绩落差为全样本最小。于韦斯屈莱大学借助测评放榜时机开展事件营销，将复杂的教学质量指标转化为直观的国际排行榜单，有力巩固了芬兰教育品牌客观卓越的公信力。
 
 > [!sub-claim] 2. 接待各国使团实地考察，把教育知识打包为跨境收费产业并绑定多边援助
 

@@ -8,7 +8,7 @@ subtype: organization
 region: australia
 fact_region: "australia"
 fact_kind: "organization"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Progressive Education]]"
   - "[[Initial Teacher Training]]"
   - "[[Document]]"
+  - "[[Critical Junctures]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
 related_methods: []
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-11-19
 > [!actor-grid] 评论视角图
 > - **智库自我包装视角** 将自身定位为捍卫教育科学真理、反对教育学界“低效进步主义教学法”的科学推动者，致力于在学校和教师培训中确立“基于认知科学的高效教学”。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 9]])
 > - **学术与教师教育者视角** 声讨 CIS 生产的报告根本不是同行评审的学术研究，而是带有党派游说偏见的手册，其被强加为法律必修教材严重侵犯了大学教师的学术自主权。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, pp. 9–10]])
-> - **批判政策社会学视角** 揭示了 CIS 作为[[Policy Network\|政策网络]]（Policy Network）中的关键节点，展示了新自由主义异层治理下，私人资本和游说利益如何通过“证据”包装实现自我隐身。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 11]])
+> - **批判政策社会学视角** 揭示了 CIS 作为[[Policy Network\|政策网络]]（Policy Network）中的[[Critical Junctures|关键节点]]，展示了新自由主义异层治理下，私人资本和游说利益如何通过“证据”包装实现自我隐身。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 11]])
 
 > [!tension] 争议焦点
 > - **私人利益的法定制式消费** [[Initial Teacher Training\|ITE]] 职前教师在学习《强劲开端》附录D大纲时，被迫学习由保守智库出资并撰写的 Sweller (2021) 报告，这在“科学循证”的掩护下强行让公共大学学生消费右翼智库的产品，构成学术客观性的道德冲突。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, pp. 9–10]])

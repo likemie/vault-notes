@@ -7,7 +7,7 @@ title: "Argument_Cai_Gao_Liu_2025_HE"
 argument_key: "Argument_Cai_Gao_Liu_2025_HE"
 argument_display_title: "Constructing a Guangdong-Hong Kong-Macau Greater Bay Area social space: Cross-sectoral experiences of key node university faculties"
 argument_kind: "journal-article"
-argument_related_count: 11
+argument_related_count: 14
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
@@ -30,13 +30,16 @@ tags:
   - region/china
   - source/journal-article
 related_concepts:
+  - "[[Critical Junctures]]"
   - "[[Structural Holes]]"
   - "[[Space Production]]"
+  - "[[Educational Space]]"
   - "[[STEM Education]]"
   - "[[Research Question]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
 related_theories:
   - "[[Lefebvre's Spatial Triad]]"
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Semi-structured Interview]]"
   - "[[Purposeful Sampling]]"
@@ -51,11 +54,11 @@ sources:
 part_of:
 status: draft
 created: 2026-06-11
-updated: 2026-10-23
+updated: 2026-12-20
 ---
 ---
 > [!question]
-> [[Guangdong-Hong Kong-Macau Greater Bay Area\|粤港澳大湾区]]高等教育是否已经产生了属于自己的空间？大学教师——特别是那些具有桥接学术、产业和政府网络经验的关键节点（key nodes）——如何感知、构想和活生生地体验 GBA 空间？已有研究主要从基础设施和政策文件层面分析 GBA，但"构想空间的主导地位对活生生空间中的人类能动性毫无公正"（Lefebvre, 1991, p. 54）。本研究聚焦于最未被充分研究的维度——**活生生空间（lived space）**。
+> [[Guangdong-Hong Kong-Macau Greater Bay Area\|粤港澳大湾区]]高等教育是否已经产生了属于自己的空间？大学教师——特别是那些具有桥接学术、产业和政府网络经验的[[Critical Junctures|关键节点]]（key nodes）——如何感知、构想和活生生地体验 GBA 空间？已有研究主要从基础设施和政策文件层面分析 GBA，但"构想空间的主导地位对活生生空间中的人类能动性毫无公正"（Lefebvre, 1991, p. 54）。本研究聚焦于最未被充分研究的维度——**活生生空间（lived space）**。
 
 > [!feature] 一页读懂
 > - **对象** 39 名大学教师，来自深圳、广州、香港、澳门四城，30 人确认为具有跨部门经验的关键节点
@@ -105,7 +108,7 @@ updated: 2026-10-23
 > Lefebvre 的核心命题是：空间不是中性的容器，而是由社会关系和实践主动**生产**出来的。如果 [[Guangdong-Hong Kong-Macau Greater Bay Area\|GBA]] 空间仅停留在政策文件和物理连接层面，它就只是一个"意识形态上层建筑"或"政治装置"（Lefebvre, 1991, p. 54）。空间要获得"真实"存在，必须通过使用者的日常实践——即活生生空间——来完成。
 
 > [!note] GBA 空间的经验基础：感知维度
-> 对大多数受访者而言，GBA 高等教育空间最初被本能地理解为现有和新兴场所的**集群**——这些场所随着持续的投资、制度化、网络和流动而发展。具体表现包括三个层次：
+> 对大多数受访者而言，GBA 高等[[Educational Space|教育空间]]最初被本能地理解为现有和新兴场所的**集群**——这些场所随着持续的投资、制度化、网络和流动而发展。具体表现包括三个层次：
 > - **战略合作区** 横琴（Hengqin）和河套（Hetao）等合作区，具有实验性的制度形式、优惠政策，以及不断扩展的研发基础设施
 > - **科学园区** 承载跨境企业和联合实验室，提供物质性的合作平台
 > - **机构网络** 将战略焦点和实际资源注入学术跨部门活动和创业的体制安排
@@ -134,7 +137,7 @@ updated: 2026-10-23
 Burt 的结构洞理论为理解关键节点教师的角色提供了社会网络层面的精确解释。Cai et al.（2025）的核心理论贡献在于将结构洞理论从传统的社会[[Network Analysis|网络分析]]扩展到**空间维度**。在 GBA 的三重空间维度之间以及三个管辖区之间，存在大量的结构性空洞——跨境资金无法互认、设备无法共享、学者缺乏信任和身份认同。
 
 > [!line-a] 信息桥接（Information Brokering）
-> 将来自不同部门的知识和信息翻译为对方可理解的语言。例如，将产业需求转化为学术[[Research Question\|研究问题]]，或将政策目标转化为可操作的合作项目。关键节点教师充当了跨部门知识流动的翻译器和管道，降低了不同制度逻辑之间的沟通成本。在 GBA 语境中，这种翻译不仅涉及专业术语的转换，还涉及不同管辖区法律和行政语言的互译。
+> 将来自不同部门的知识和信息翻译为对方可理解的语言。例如，将产业需求转化为学术[[Research Question\|研究问题]]，或将政策目标转化为可操作的合作项目。关键节点教师充当了跨部门知识流动的翻译器和管道，降低了不同[[Institutional Logics|制度逻辑]]之间的沟通成本。在 GBA 语境中，这种翻译不仅涉及专业术语的转换，还涉及不同管辖区法律和行政语言的互译。
 
 > [!line-a] 信任建设（Trust Building）
 > 在缺乏正式制度保障的跨区域合作中，个人层面的信任成为合作的替代性基础。多位受访者强调关系在 GBA 语境中的持续重要性——在跨境联合实验室无法获得正式法律保障时，个人信任使合作得以继续；在资助政策未覆盖跨区域项目时，基于信任的非正式协议填补了制度空白。信任建设的核心机制是反复的成功合作经历——每一次成功的跨境项目都为下一轮合作积累了信用。

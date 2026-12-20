@@ -10,7 +10,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[STEM Education]]"
   - "[[Competitiveness]]"
+  - "[[Critical Junctures]]"
   - "[[Innovation Ecosystem]]"
   - "[[Advanced Placement Program]]"
   - "[[International Baccalaureate]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-15
+updated: 2026-12-20
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-15
 ---
 
 > [!finding-cards] 关键历史后果
-> - **续接战后科学政策与三螺旋传统** 在由《科学：无尽的前沿》延伸至[[National Science Foundation|美国国家科学基金会]]（National Science Foundation，NSF）及政府、大学与企业互动构成的三螺旋政策谱系中，《迎接风暴》成为 21 世纪初重申基础与开放式研究战略地位的关键节点，推动了联邦研发投资与[[Innovation Ecosystem|创新生态系统]]政策讨论。[[Argument_Boccanfuso_Hall_2025_Alignment|(Boccanfuso & Hall, 2025a, p. 13)]]
+> - **续接战后科学政策与三螺旋传统** 在由《科学：无尽的前沿》延伸至[[National Science Foundation|美国国家科学基金会]]（National Science Foundation，NSF）及政府、大学与企业互动构成的三螺旋政策谱系中，《迎接风暴》成为 21 世纪初重申基础与开放式研究战略地位的[[Critical Junctures|关键节点]]，推动了联邦研发投资与[[Innovation Ecosystem|创新生态系统]]政策讨论。[[Argument_Boccanfuso_Hall_2025_Alignment|(Boccanfuso & Hall, 2025a, p. 13)]]
 > - **确立面向 AP 与 IB 的三项基础教育行动倡议** 报告指出，参与美国[[Advanced Placement Program|大学先修课程]]（Advanced Placement，AP）或[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）的学生更易为大学学习做好准备并在未来竞争中脱颖而出，主张在自愿参与原则下向所有学生扩大开放，并提出三项具体方案：（1）提供四年奖学金，每年至少吸引 1 万名优秀大学毕业生任教，重点培养数学与科学教师输送至 AP、IB 及中学项目；（2）举办[[Summer Vacation Length|暑期]]研修班，每年让 25 万名教师参加教育硕士及 AP、IB 培训以提升教学技能；（3）拓宽通道，让更多学生参加 AP 或 IB 科学课程（Augustine, 2007, pp. 3–29）。[[Argument_Zhang_2021_SFE|(转引自张玉娴等, 2021)]]
 > - **推动《美国竞争法》立法并纳入联邦竞争力主线** 报告所提师资与先修课程方案直接转化为 2007 年《美国竞争法》的授权条款，成为美国联邦以提升全球竞争力为导向支持公立学校开设 AP 与 IB 课程的标志性政策起点。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]
 

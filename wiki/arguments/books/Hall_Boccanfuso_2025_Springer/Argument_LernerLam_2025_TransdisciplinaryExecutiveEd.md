@@ -18,6 +18,7 @@ tags:
 related_concepts:
   - "[[Executive Education]]"
   - "[[Epistemology]]"
+  - "[[Critical Junctures]]"
   - "[[Emergence]]"
   - "[[Geopolitics]]"
   - "[[Communities of Practice]]"
@@ -39,14 +40,14 @@ sources:
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-05-30
-updated: 2026-10-22
+updated: 2026-12-20
 subtype: book-chapter
 publication_type: book
 title: "Argument_LernerLam_2025_TransdisciplinaryExecutiveEd"
 argument_key: "Argument_LernerLam_2025_TransdisciplinaryExecutiveEd"
 argument_display_title: "Innovating for curricular complexity: Executive education for transdisciplinary challenges"
 argument_kind: "book"
-argument_related_count: 13
+argument_related_count: 14
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#ede9fe"
@@ -96,7 +97,7 @@ citation_aliases:
 5. **维度一：学科内容的复杂性**。跨学科（transdisciplinary）需要在不同的学科知识之间建立网络化关联（a network of linkages），这些关联超越了学科特定的[[Epistemology|认识论]]规范(pp.158-159)。多学科是多位专家各自贡献视角，跨学科则要求在不同学科交叉点上建立逻辑连接。课程设计面临双重挑战：教师需要识别并讲授自己学科与其他学科的交叉点，而非只讲自己领域的内容；课程管理者需要建立一个跨学科教师领导核心团队，负责整体课程逻辑的设计。
 
 > [!example|notitle]
-> 一门面向企业管理者的气候课程至少整合四个学科层面。大气科学研究什么在变暖、幅度多快、哪些地区最敏感。工程学分析哪些减排技术已经存在、成本曲线如何下降。经济学估计碳定价的分配效应和绿色溢价的收敛时间。法学家解释各国排放承诺的法律约束力、国内立法与巴黎协定的异同。四位教授不是每人各自讲两小时，而是共同设计一套逻辑链，从科学输入到政策响应再到商业决策，每个环节标注出"不理解这个学科就无法理解下一个学科"的关键节点。
+> 一门面向企业管理者的气候课程至少整合四个学科层面。大气科学研究什么在变暖、幅度多快、哪些地区最敏感。工程学分析哪些减排技术已经存在、成本曲线如何下降。经济学估计碳定价的分配效应和绿色溢价的收敛时间。法学家解释各国排放承诺的法律约束力、国内立法与巴黎协定的异同。四位教授不是每人各自讲两小时，而是共同设计一套逻辑链，从科学输入到政策响应再到商业决策，每个环节标注出"不理解这个学科就无法理解下一个学科"的[[Critical Junctures|关键节点]]。
 
 6. **维度二：实践的广泛适用性**。学员参加高管教育的主要动机是提升技能、应对当前或可预期的工作职责变化(p.159)。跨学科主题通常无法直接映射到学员的日常工作任务。课程设计需要解决一个核心张力：学员想要"回办公室就能用的工具"，但课程目标在于帮助学员形成对复杂问题的系统性认识，这种能力无法在短期内打包成操作手册。
 

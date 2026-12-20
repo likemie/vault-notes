@@ -12,9 +12,9 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 38
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 40
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
 org_type: government-agency
 headquarters: "北京（中国）"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Sino-Foreign Cooperation in Running Schools]]"
   - "[[Research Universities]]"
   - "[[Quality Education]]"
+  - "[[Leading Country in Education]]"
   - "[[International Education]]"
   - "[[School Inspection]]"
   - "[[Alienation]]"
@@ -63,6 +64,7 @@ related_facts:
   - "[[Hainan International Education Innovation Pilot Zone]]"
   - "[[Institute of Education Sciences]]"
   - "[[China Scholarship Council]]"
+  - "[[Compulsory Education Curriculum Scheme 2022]]"
   - "[[Belt and Road Initiative]]"
   - "[[National Education]]"
   - "[[Forum on China-Africa Cooperation]]"
@@ -109,7 +111,7 @@ updated: 2026-12-20
 >   - **2001** 印发《[[China Basic Education Curriculum Reform|基础教育课程改革纲要]]（试行）》，全面推行[[Quality Education|素质教育]]，启动三级课程管理体制改革。[[Argument_Ryan_2010_ChineseLearner|(Ryan, 2010)]]
 >   - **2003** 国务院颁布《[[Regulations on Chinese-Foreign Cooperation in Running Schools|中华人民共和国中外合作办学条例]]》，教育部随后印发实施办法，正式确立中外合作办学准入评估规程。
 >
-> - **2012–至今** **教育强国战略、“[[Double First-Class Initiative|双一流]]”建设与制度型对外开放**
+> - **2012–至今** **[[Leading Country in Education|教育强国]]战略、“[[Double First-Class Initiative|双一流]]”建设与制度型对外开放**
 >
 >   聚焦高质量教育体系建设，统筹推进“双一流”建设动态监测与分类评价，深化[[Gaokao|高考]]综合改革；并在海南自贸港、[[Guangdong-Hong Kong-Macau Greater Bay Area|粤港澳大湾区]]设立国家教育开放试验区，探索境外高校独立办学等突破性体制试点。[[Argument_Woo_2023_HEP|(Woo, 2023)]]; [[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2, 7, 10)]]
 >
@@ -127,7 +129,7 @@ updated: 2026-12-20
 > - **跨部门与部省协同网络** 依托国务院[[School Inspection|教育督导]]委员会机制统筹跨部委督导执法；与各省、自治区、直辖市人民政府签署省部共建协议，协同推进高校与重大产业园区布局。
 
 > [!pathways] 业务运行机制
-> - **战略规划与标准制定** 牵头编制教育事业发展五年规划纲要，研制国家本科专业类教学质量国家标准、义务教育课程方案与各学科学业质量标准。
+> - **战略规划与标准制定** 牵头编制教育事业发展五年规划纲要，研制国家本科专业类教学质量国家标准、[[Compulsory Education Curriculum Scheme 2022|义务教育课程方案]]与各学科学业质量标准。
 > - **行政特许与质量评估准入** 负责高等学校的设立、分立、合并与撤销审批；严格实施中外合作办学机构与项目的资格审查、专家实地核查与定期合格评估，建立涉外办学信息监管平台。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2, 7)]]
 > - **重大工程动态管理与差[[Alienation|异化]]资源倾斜** 实施“双一流”建设动态调整与绩效评价，避免身份固化；设立国家专项支持中西部高等教育振兴与乡村教师专业发展。
 

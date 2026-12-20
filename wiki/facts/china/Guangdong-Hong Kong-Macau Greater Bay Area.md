@@ -11,7 +11,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 28
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Research Universities]]"
   - "[[Megascience Installations]]"
+  - "[[Critical Junctures]]"
   - "[[Structural Holes]]"
   - "[[International Branch Campus]]"
   - "[[Pilot Scale Platform]]"
@@ -100,7 +101,7 @@ updated: 2026-12-20
 > - **顶层领导与政策供给主体** 粤港澳大湾区建设领导小组、教育部与广东省人民政府，负责国家宏观战略统筹、跨境规制协同与试点政策授权。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 4)]]
 > - **建设推进与落地主体** 广东省九市地方人民政府与港澳特区政府，负责校区土地划拨、配套财政投入与产业园区空间共建。[[Argument_Cai_Gao_Liu_2025_HE|(Cai et al., 2025, p. 3)]]
 > - **办学与科研实施主体** 港澳顶尖研究型大学与内地合作高校（如港中大（深圳）、港科大（广州）），负责学科规划、引进国际前沿师资与组织跨界攻关。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 7–8)]]
-> - **中介联结关键行动者** 活跃于高校、高新企业与政府部门之间的关键节点学者（boundary-spanning academics），负责跨越[[Structural Holes|结构性空洞]]并促成实质性项目合作。[[Argument_Cai_Gao_Liu_2025_HE|(Cai et al., 2025, pp. 11–13)]]
+> - **中介联结关键行动者** 活跃于高校、高新企业与政府部门之间的[[Critical Junctures|关键节点]]学者（boundary-spanning academics），负责跨越[[Structural Holes|结构性空洞]]并促成实质性项目合作。[[Argument_Cai_Gao_Liu_2025_HE|(Cai et al., 2025, pp. 11–13)]]
 
 > [!pathways] 实施路径
 > - **多核驱动的空间网络拓扑** 构建多中心功能分工网络：广州立足高校底蕴充当高教中心，深圳凭借高科技产业集群充当创新转化中心，香港依托金融与基础科研充当国际引智平台，澳门聚焦中葡商贸与特色文旅，形成跨区域多核协作链条。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 4, 7)]]

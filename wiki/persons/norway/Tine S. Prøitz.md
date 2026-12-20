@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: norway
 person_region: "norway"
-person_related_count: 36
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ tags:
 related_concepts:
   - "[[Evaluation Research]]"
   - "[[Research-Practice Partnership]]"
+  - "[[Critical Junctures]]"
   - "[[Third Space Discourse]]"
   - "[[Discourse]]"
   - "[[International Education]]"
@@ -73,14 +74,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-12-05
+updated: 2026-12-20
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 挪威教育科学家；东南挪威大学（University of South-Eastern Norway, USN）教育、人文与体育学院教育科学系正教授；北欧教育政策与实践[[Evaluation Research\|评估研究]]中心核心领军学者。
-> - **核心角色** 北欧教育改革评估与长效[[Research-Practice Partnership\|研究-实践伙伴关系]]（RPP）理论化关键节点；受瑞典国家委托领衔评估瑞典 ULF 国家试点工程（覆盖 25 所高校与 150 余市镇）；在国际学界确立了超越二元对立的[[Third Space Discourse\|第三空间话语]]协作模型。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 216–220)]]
+> - **核心角色** 北欧教育改革评估与长效[[Research-Practice Partnership\|研究-实践伙伴关系]]（RPP）理论化[[Critical Junctures|关键节点]]；受瑞典国家委托领衔评估瑞典 ULF 国家试点工程（覆盖 25 所高校与 150 余市镇）；在国际学界确立了超越二元对立的[[Third Space Discourse\|第三空间话语]]协作模型。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 216–220)]]
 > - **代表贡献** 提炼并构建 RPP 运行的六项结构性主张与第三空间[[Discourse|话语]]体系；系统剖析校本科研防范向纯事务性改进退化的“发展性漂移”防线；明确确立一线教师作为实践审议把关专家而非初级科研工人的分工准则。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 217–219)]]
 
 > [!citation-card] 人物定位的关键来源

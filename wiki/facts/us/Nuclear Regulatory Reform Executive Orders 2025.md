@@ -10,7 +10,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Liberalization]]"
   - "[[Paradigm]]"
+  - "[[Critical Junctures]]"
   - "[[Permissionless Innovation]]"
   - "[[Horizontal Coordination]]"
   - "[[Clinical Trial]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-12-19
 
 ---
 
-> [!timeline] 政策推进与实施关键节点
+> [!timeline] 政策推进与实施[[Critical Junctures|关键节点]]
 > - **第一任期** 推动并支持国会通过两党立法，开启核管理委员会现代化的早期机制探索。
 > - **2025 年 5 月** 总统正式签署四项核监管改革行政令，确立 18 个月修规倒计时。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 37)]]
 > - **2025 年末–2026 年** 能源部启动先进反应堆加速试验区，配合国防部微堆计划（Project Pele）开展模块化部署验证。

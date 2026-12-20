@@ -12,7 +12,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ tags:
   - academic-labor
 related_concepts:
   - "[[Research Universities]]"
+  - "[[Critical Junctures]]"
   - "[[Early-Career Researchers]]"
   - "[[PhD Overproduction in Science]]"
   - "[[Soft-Money Faculty Model]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 
 ---
@@ -73,7 +74,7 @@ updated: 2026-11-15
 
 ---
 
-> [!timeline] 法案演进关键节点
+> [!timeline] 法案演进[[Critical Junctures|关键节点]]
 > - **1969** [[National Institutes of Health|NIH]] 资助的研究生培训规模达到历史巅峰（逾 16,000 名学员）。[[Argument_Stephan_2013_NBER|(Stephan, 2013, p. 18)]]
 > - **1972–1973** 尼克松政府提出财政预算重组，试图切断联邦对大学博士研究生的直接奖助学金支持。
 > - **1974** 国会以压倒性立法挫败行政削减，正式通过《国家研究服务奖法案》。

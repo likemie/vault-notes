@@ -8,17 +8,19 @@ aliases:
 summary: "指在全球教育网络中占据关键节点位置的教育强国，以持续汇聚国际优质教育要素、对外扩散理念规范与塑造全球教育治理规则为标志；该关系性概念将中心地位评价与国内教育实力排名区隔开来，为多中心格局下的国际比较诊断与特色化战略布局提供分析基准。"
 type: concept
 domain: "comparative-education"
-related_count: 17
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 23
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/global-education-governance
   - theme/educational-evaluation
   - theme/internationalization
   - region/global
 related_concepts:
+  - "[[Critical Junctures]]"
   - "[[Open-Mindedness]]"
+  - "[[Leading Country in Education]]"
   - "[[International Education]]"
   - "[[Global Education]]"
   - "[[Necessary and Sufficient Conditions]]"
@@ -27,12 +29,15 @@ related_concepts:
   - "[[International Education Hubs]]"
   - "[[Unit of Analysis]]"
   - "[[Transnational Education]]"
+  - "[[Network Centrality]]"
   - "[[Discourse]]"
   - "[[Dependent Variable]]"
   - "[[Soft Power]]"
   - "[[Educational Soft Power]]"
+  - "[[World Higher Education Center]]"
 related_theories:
   - "[[World-Systems Theory]]"
+  - "[[Historical Institutionalism]]"
 related_methods:
   - "[[Network Analysis]]"
 related_instruments: []
@@ -41,6 +46,7 @@ related_facts:
   - "[[Outline of Building a Leading Education Nation 2024-2035]]"
 related_arguments:
   - "[[Argument_Ding_Gu_2026_EDR]]"
+  - "[[Argument_Liu_Liu_2026_EDR]]"
 confidence: medium
 status: active
 created: 2026-12-20
@@ -50,11 +56,11 @@ updated: 2026-12-20
 ---
 
 > [!def] Important World Education Center
-> **世界重要教育中心（Important World Education Center）** 指在全球教育网络中取得中心位置的关键节点国家，能够持续汇聚国际优质教育要素，向外扩散教育理念与制度规范，并对全球教育议题与制度规则产生重要影响。该概念以关系性中心地位为判断基准，强调通过跨境流动展现[[Open-Mindedness|开放性]]能力，并在多中心全球教育格局中承认多元节点共存。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026)]]
+> **世界重要教育中心（Important World Education Center）** 指在全球教育网络中取得中心位置的[[Critical Junctures|关键节点]]国家，能够持续汇聚国际优质教育要素，向外扩散教育理念与制度规范，并对全球教育议题与制度规则产生重要影响。该概念以关系性中心地位为判断基准，强调通过跨境流动展现[[Open-Mindedness|开放性]]能力，并在多中心全球教育格局中承认多元节点共存。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向一国教育体系在全球教育网络中的结构位置及其通过跨境要素流动、知识扩散与规则塑造所转化的外部效能。
-> - **用途** 帮助研究者跳出静态规模排名与教育强国同质化评价逻辑，诊断不同国家在[[International Education|国际教育]]网络中的结构特征与比较优势。
+> - **用途** 帮助研究者跳出静态规模排名与[[Leading Country in Education|教育强国]]同质化评价逻辑，诊断不同国家在[[International Education|国际教育]]网络中的结构特征与比较优势。
 > - **边界** 区别于仅衡量本国教育普及与综合实力的教育强国概念，也不以单一垄断型全球中心为前提。
 
 > [!citation-card|notitle] 关键表述
@@ -79,7 +85,7 @@ updated: 2026-12-20
 ---
 
 > [!feature] 核心要素
-> - **三维递进结构** 以国际影响力为评价核心，分解为吸引力（对应度中心性，衡量全球优质教育要素汇聚能力）、辐射力（对应接近中心性，衡量教育理念与制度规范对外扩散能力）以及[[Discourse|话语]]权（对应中介中心性，衡量全球教育规则与议程塑造能力），三者构成由资源集聚向制度优势演化的递进关系。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026)]]
+> - **三维递进结构** 以国际影响力为评价核心，分解为吸引力（对应[[Network Centrality|度中心性]]，衡量全球优质教育要素汇聚能力）、辐射力（对应接近中心性，衡量教育理念与制度规范对外扩散能力）以及[[Discourse|话语]]权（对应中介中心性，衡量全球教育规则与议程塑造能力），三者构成由资源集聚向制度优势演化的递进关系。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026)]]
 > - **三层嵌套机制** 每一维度内部设置基础支撑层（影响力生成的条件性因素）、核心表征层（可直接观测的跨境流动与结果）与战略延伸层（向科技、人才、外交与全球治理的外溢效应），借此区分条件变量、[[Dependent Variable|结果变量]]与效应变量。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026)]]
 > - **多尺度与多中心属性** 既体现为国家层面的全球影响，也依托城市、顶尖高校与区域集群发挥枢纽功能，并在多中心弥散型格局中表现为多个关键节点并存。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026)]]
 > - **结构与动态类型谱系** 按三维结构特征可区分为集聚型节点、扩散型节点、治理型节点与综合枢纽型节点；按时间序列均值、波动率与增长斜率可区分为制度型中心、流量型中心与新兴节点。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026)]]

@@ -7,7 +7,7 @@ title: "Argument_Edovald_Nevill_2021_ECNUROE"
 argument_key: "Argument_Edovald_Nevill_2021_ECNUROE"
 argument_display_title: "Working out what works: The case of the Education Endowment Foundation in England"
 argument_kind: "journal-article"
-argument_related_count: 145
+argument_related_count: 147
 argument_related_level: 14
 argument_related_stars: "💎💎💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Evaluation Research]]"
   - "[[Publication Bias]]"
   - "[[Statistical Analysis Plan]]"
+  - "[[Critical Junctures]]"
   - "[[Seed Funding]]"
   - "[[Attrition]]"
   - "[[The Sublime]]"
@@ -93,6 +94,7 @@ related_concepts:
   - "[[Dialogue in Education]]"
   - "[[Scientific Reasoning]]"
   - "[[School Inspection]]"
+  - "[[Achievement Gap]]"
   - "[[Evidence Standards]]"
   - "[[Scientific Uncertainty]]"
   - "[[Causal Processes]]"
@@ -186,7 +188,7 @@ sources:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 ---
 
@@ -255,7 +257,7 @@ updated: 2026-12-18
 > - **伦理禁忌假定** 传统学界断言对未成年学生进行[[Random Assignment\|随机分配]]存在伦理禁忌，公立学校绝无可能自愿配合严格的对照试验。
 > - **对照组受挫脱落** 学校被随机分配至无干预对照组后受挫感强烈，早期平均流失率高达 24%，严重侵蚀基线平衡与统计功效。
 
-> [!dev-timeline] EEF 创设与学校动员关键节点
+> [!dev-timeline] EEF 创设与学校动员[[Critical Junctures|关键节点]]
 > - **2010 — 动议提出** 英国教育大臣[[Michael Gove\|迈克尔·戈夫]]（Michael Gove）受美国奥巴马政府“[[Race to the Top|争向顶峰]]”计划启发，宣布设立独立基金会以改善英格兰处境不利学校。
 > - **2011 — 竞标创设与[[Seed Funding|种子基金]]** [[Sutton Trust\|萨顿信托]]联合[[Impetus\|动力信托]]（Impetus）在 14 家竞标机构中胜出，依托[[Department for Education|英国教育部]] 1.25 亿英镑初始捐赠创设 EEF，规划 15 年法定运营期并撬动超 2 亿英镑资助，由萨顿信托创始人[[Peter Lampl\|彼得·兰普尔爵士]]（Sir Peter Lampl）出任创始理事会主席以确立独立治理架构。
 > - **2013 — 国家有效机构认定** 英国政府正式将 EEF 与萨顿信托联合认定为英国教育领域的有效机构，纳入覆盖超 2,500 亿英镑公共支出的国家[[What Works Network\|有效性网络]]（What Works Network）。
@@ -484,7 +486,7 @@ RCT 具有明确的适用边界，强推随机化在特定决策层级面临坚�
 
 > [!case] 效力试验到实效试验的断崖式衰减：“[[Thinking, Doing, Talking Science\|思考、动手、对话科学]]”（Thinking, Doing, Talking Science, TDTS）的大规模复制危机（Hanley et al., 2015 vs Kitmitto et al., 2018）
 > - **小规模效力试验的显著提振** 在第一阶段由资助方与牛津布鲁克斯大学等开发团队紧密配合开展的效力试验中，“思考、动手、对话科学”（TDTS）针对小学五年级科学课堂，通过探究性实验操作与高阶[[Dialogue in Education|对话教学]]激发学生的[[Scientific Reasoning|科学思维]]。该试验覆盖牛津郡 42 所小学，开发团队原研发者亲自全程驻场提供密集的[[School Inspection\|教学督导]]与即时反馈。最终评估显示：TDTS 带来了显著的学业提升，干预组五年级学生的科学统考成绩相当于额外获得了约 3 个月的学习进展（效应量 $ES = +0.22, p < .05$），在享受免费学校午餐（FSM）的贫困弱势学生中，学业增益更是高达约 5 个月，展现出巨大的转化潜力。
-> - **大规模效果试验的断崖式失效** 鉴于效力试验的喜人成果，EEF 迅速资助开展了第二阶段的大规模效果试验，委托美国研究学会进行跨多区域独立评估（Kitmitto et al., 2018）。为了满足大样本统计功效诉求，试验规模急速扩张至全英近 200 所小学与近万名学生。然而，评估报告公布的最终量化结果令人震惊：在全样本常态化落地中，五年级学生在关键科学测试上的学业进展净值为零个月（$ES = +0.03, p > .05$），弱势学生的学业差距同样丝毫未获改善，前期效力试验中报告的高额积极效应在大规模复制中彻底消失。
+> - **大规模效果试验的断崖式失效** 鉴于效力试验的喜人成果，EEF 迅速资助开展了第二阶段的大规模效果试验，委托美国研究学会进行跨多区域独立评估（Kitmitto et al., 2018）。为了满足大样本统计功效诉求，试验规模急速扩张至全英近 200 所小学与近万名学生。然而，评估报告公布的最终量化结果令人震惊：在全样本常态化落地中，五年级学生在关键科学测试上的学业进展净值为零个月（$ES = +0.03, p > .05$），弱势学生的[[Achievement Gap|学业差距]]同样丝毫未获改善，前期效力试验中报告的高额积极效应在大规模复制中彻底消失。
 > - **规模化脆弱性与递送稀释的机制反思** 结合实施与过程评估（IPE）的深度追踪，成效归零的深层结构性动因在于：在大样本统计功效要求与现场实施保真度之间存在不可回避的内在对抗。在小规模效力阶段，核心研发专家与少量参试教师保持高频互动，方案的精髓规程得以百分之百保真落地；但当项目在短时间内强行铺开至数百所学校时，提供方被迫在外部匆忙招募大量缺乏成熟经验的新培训师，采用多级“瀑布式”递送模式。培训信息层层衰减，加之基层学校日常繁杂行政事务的干扰，一线教师在常态课堂中严重简化了原本要求极高的深度对话与反思环节，干预退化为走形式的常规活动。世界卫生组织（WHO）与 ExpandNet 网络在《卫生服务创新规模化实用指南》（Practical Guidance for Scaling up Health Service Innovations; WHO & ExpandNet, 2009）中阐述的理论在此得到了残酷印证：规模化实质是一场伴随着严重稀释风险的微观生态脆弱重构，远超出简单的学校数量乘法累加。
 
 规模化复制危机表明教育干预高度依赖复杂学校生态，资助机构必须反思对单一显著性指标的机械崇拜，建立包容统计不确定性的审慎传播框架。

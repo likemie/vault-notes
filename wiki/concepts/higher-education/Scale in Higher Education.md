@@ -8,7 +8,7 @@ aliases:
 summary: "用于分析高等教育活动与比较研究中人类实践如何在世界、全球、区域、国家、地方和个体等多重空间尺度上同时展开并相互作用的关系性分析工具，主张尺度具有社会建构性与不可化约性，反对方法论民族主义与单一尺度机械决定论。"
 type: concept
 domain: "higher-education"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Structural Adjustment Programs]]"
   - "[[Heterogeneity]]"
   - "[[Alienation]]"
+  - "[[Leading Country in Education]]"
   - "[[International Education]]"
   - "[[Relational Space]]"
   - "[[Ontology]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-13
-updated: 2026-12-14
+updated: 2026-12-20
 ---
 
 ---
@@ -157,7 +158,7 @@ updated: 2026-12-14
 > **国家与全球尺度协同的模式分化** 揭示不同主权国家在整合本国高等教育系统与全球学术网络时所采取的差[[Alienation|异化]]协同路径。
 
 > [!claim] [[Argument_Marginson_2025_ECNUROE|Marginson (2025)]]
-> **四种国家-全球尺度协同机制判定** 马金森系统剖析了主要高等教育强国在连接国家尺度与全球尺度时的制度模式差异：美国主要依托其在全球学术劳动力市场中的中心地位实施国际人才虹吸；英国依靠吸引全球国际学生支付高额学费以替代削减的国内公共财政拨款；澳大利亚将[[International Education|国际教育]]出口收益作为支撑本土大学科研活动的生命线；中国则依托强有力的国家战略财政投资，在深度融入全球科学合作网络的同时强化国家科技自主能力。这表明不同国家系统在面对全球尺度时，通过差异化的资源交换与制度安排建构出独特的尺度协同网络。[[Argument_Marginson_2025_ECNUROE|(Marginson, 2025, pp. 17–20)]]
+> **四种国家-全球尺度协同机制判定** 马金森系统剖析了主要高等[[Leading Country in Education|教育强国]]在连接国家尺度与全球尺度时的制度模式差异：美国主要依托其在全球学术劳动力市场中的中心地位实施国际人才虹吸；英国依靠吸引全球国际学生支付高额学费以替代削减的国内公共财政拨款；澳大利亚将[[International Education|国际教育]]出口收益作为支撑本土大学科研活动的生命线；中国则依托强有力的国家战略财政投资，在深度融入全球科学合作网络的同时强化国家科技自主能力。这表明不同国家系统在面对全球尺度时，通过差异化的资源交换与制度安排建构出独特的尺度协同网络。[[Argument_Marginson_2025_ECNUROE|(Marginson, 2025, pp. 17–20)]]
 
 ---
 

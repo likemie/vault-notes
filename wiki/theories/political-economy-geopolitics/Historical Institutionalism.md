@@ -7,10 +7,10 @@ aliases:
 summary: "当代政治学与社会学核心制度分析范式；主张制度是承载权力分配后果的持久组织安排，强调历史时间性、路径依赖与关键节点；早期侧重外生危机冲击下的间断均衡，后经施特雷克、马奥尼与希伦发展，将制度重构为包含第三方强制力与执行缝隙的社会规制，全面转向常态历史时期的内生渐进演变分析。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 57
-theory_related_level: 5
-theory_related_stars: "💎⭐⭐"
-theory_related_color: "#ffedd5"
+theory_related_count: 60
+theory_related_level: 6
+theory_related_stars: "💎💎"
+theory_related_color: "#fef3c7"
 tags:
   - theory/institutionalism
   - theory/historical-institutionalism
@@ -19,6 +19,7 @@ tags:
 related_concepts:
   - "[[Social Class]]"
   - "[[Paradigm]]"
+  - "[[Critical Junctures]]"
   - "[[Heterogeneity]]"
   - "[[Veto Possibilities]]"
   - "[[Enforcement Discretion]]"
@@ -47,6 +48,7 @@ related_concepts:
   - "[[National Large-Scale Assessments]]"
   - "[[Discourse]]"
   - "[[Pedagogical Hybridity]]"
+  - "[[World Higher Education Center]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Pluralism]]"
@@ -80,10 +82,11 @@ related_arguments:
   - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_VanDerHeijden_2011_Politics]]"
   - "[[Argument_Murray_Moxon-Browne_2013_JCMS]]"
+  - "[[Argument_Liu_Liu_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-10-11
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 ---
@@ -95,7 +98,7 @@ updated: 2026-12-17
 > - **知识位置** 与理性选择制度主义及社会学制度主义共同构成新制度主义三大学派；学派内部经历了从早期强调外生危机与刚性稳态的结构[[Path Dependence|路径依赖]]阶段，向强调权力博弈、社会规制与规则缝隙的内生渐变演化阶段的深层转型。
 
 > [!claim] 核心判断
-> 制度不仅是协调行动的技术规范或共享认知，本质上更是承载不对称权力偏向的社会规制体系；行动者的利益偏好与身份认同在历史制度互动中被内生塑造；历史具有不可逆的时间性、序列敏感性与报酬递增效应；当面对变迁时，制度不仅会在外生危机冲击的关键节点发生断裂重组，更会在常规历史时期借助成文规则与基层执行的结构性缝隙发生深层的内生渐进演变。[[Argument_Streeck_Thelen_2005_OUP|(Streeck & Thelen, 2005, pp. 8–16)]]; [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, pp. 4–10)]]
+> 制度不仅是协调行动的技术规范或共享认知，本质上更是承载不对称权力偏向的社会规制体系；行动者的利益偏好与身份认同在历史制度互动中被内生塑造；历史具有不可逆的时间性、序列敏感性与报酬递增效应；当面对变迁时，制度不仅会在外生危机冲击的[[Critical Junctures|关键节点]]发生断裂重组，更会在常规历史时期借助成文规则与基层执行的结构性缝隙发生深层的内生渐进演变。[[Argument_Streeck_Thelen_2005_OUP|(Streeck & Thelen, 2005, pp. 8–16)]]; [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, pp. 4–10)]]
 
 ---
 

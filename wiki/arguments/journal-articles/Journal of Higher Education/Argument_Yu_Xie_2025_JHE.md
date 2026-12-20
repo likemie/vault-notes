@@ -68,6 +68,7 @@ related_concepts:
   - "[[Instructional Design]]"
   - "[[Pedagogical Relation]]"
   - "[[Knowledge Power]]"
+  - "[[Network Centrality]]"
   - "[[Transnational Education]]"
   - "[[Policy Network]]"
   - "[[Community of Shared Future for Mankind]]"
@@ -119,14 +120,14 @@ sources:
 part_of:
 status: draft
 created: 2026-06-26
-updated: 2026-12-17
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Yu_Xie_2025_JHE"
 argument_key: "Argument_Yu_Xie_2025_JHE"
 argument_display_title: "空间、权力与高等教育：地缘政治视角下的高等教育研究"
 argument_kind: "journal-article"
-argument_related_count: 92
+argument_related_count: 93
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -461,7 +462,7 @@ journal: "Journal of Higher Education"
 >   3. 面向东南亚，与周边其他国家竞争生源
 > 跨境高等教育合作为马来西亚在这些不同但交叠的领域施展地缘政治影响提供了重要支撑（p.12; Mok, 2022）。
 
-> [!case] 新加坡：可信节点策略与网络中心性
+> [!case] 新加坡：可信节点策略与[[Network Centrality|网络中心性]]
 > 新加坡国土面积较小，其策略是打造泛亚[[Transnational Education|跨境教育]]合作网络中的节点，志在以占据网络中心性而非靠空间规模取胜。新加坡采取了双重策略：
 > - 致力于通过打造法律中立、文化兼容与制度可信的国家形象，把自身建构为一个全球与亚洲间要素流动的可信节点（trusted node）
 > - 高校及教育机构积极以跨境学研合作、官员培训与园区共建等方式输出新加坡配方，将跨境教育合作关系转化为议程设定、资格与课程标准的扩散，以此塑造合作方的政策能力与治理范式，在区域价值链与[[Policy Network\|政策网络]]中获得长期的议程影响力

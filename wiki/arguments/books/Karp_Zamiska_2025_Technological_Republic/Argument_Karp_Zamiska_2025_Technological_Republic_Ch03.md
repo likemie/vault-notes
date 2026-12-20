@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch03"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch03"
 argument_display_title: "The winner's fallacy"
 argument_kind: "book-chapter"
-argument_related_count: 35
+argument_related_count: 38
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -36,12 +36,15 @@ related_concepts:
   - "[[Technological Republic]]"
   - "[[AI Deterrence]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[Alienation]]"
   - "[[Paradigm]]"
   - "[[Grand Theory]]"
   - "[[Research Translation]]"
   - "[[Perpetual Peace]]"
   - "[[Soft Power]]"
   - "[[Necessary and Sufficient Conditions]]"
+  - "[[Critical Junctures]]"
+  - "[[Student Attitude]]"
   - "[[Innovation Park]]"
 related_theories:
   - "[[End of History Thesis]]"
@@ -76,7 +79,7 @@ sources:
 part_of: "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
 status: draft
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 ---
 
@@ -93,7 +96,7 @@ updated: 2026-11-15
 >
 >   批判[[Francis Fukuyama|弗朗西斯·福山]]（Francis Fukuyama）在柏林墙倒塌前夕提出的[[End of History Thesis|历史终结论]]，指出自由民主制度的维系不仅需要道义感召，更需要以软件为核心的硬实力支撑；援引博弈论学者[[Thomas Schelling|托马斯·谢林]]（Thomas Schelling）的[[Strategic Bargaining Theory|战略博弈论]]现实主义命题，阐明伤害能力即谈判筹码、战争本质是流动的讨价还价过程（pp. 31–32）。
 >
-> - **硅谷道德疏离、认知脱节与契约背叛**
+> - **硅谷道德[[Alienation|疏离]]、认知脱节与契约背叛**
 >
 >   系统梳理2018年谷歌员工联名抗议并退出[[Department of Defense|美国国防部]][[Project Maven|梅文项目]]（Project Maven）以及2019年微软员工抗议陆军头显合同等典型事件，揭露科技精英乐于优化社交广告算法却拒绝为前线士兵编写代码的道德洁癖；指出科技新贵沉溺于无代价的安全错觉，背叛了为其提供法治、资本与教育庇护的国家契约（pp. 32–35）。
 >
@@ -168,7 +171,7 @@ updated: 2026-11-15
 > 著名经济学家、诺贝尔经济学奖得主[[Thomas Schelling|托马斯·谢林]]（Thomas Schelling）在《武器与影响》（*Arms and Influence*, 1966/2020）中系统阐明，暴力若要产生强制效能就必须事先被对手明确预期（To be coercive, violence has to be anticipated），施加实质伤害的能力就是谈判的核心筹码（The power to hurt is bargaining power），而战争在本质上始终是一种流动的讨价还价过程（War is always a bargaining process）。谢林现实主义的深刻之处在于，它不带道德感伤地将道义评判与战略筹码清晰区分开来：在评价一项政策的道德是非之前，必须首先认清己方在谈判或武装冲突中是否拥有能够让对手承受实质伤害的相对强制优势（p. 32）。
 
 > [!example|notitle]
-> 在现代大国危机外交中，若一方仅拥有道义宣言而缺乏能在几分钟内识别并摧毁敌方关键节点的前沿软件与算法系统，其外交警告在对手眼中将毫无威慑力；反之，具备压倒性精准打击能力的一方才能迫使对手回到谈判桌前达成稳定协议。
+> 在现代大国危机外交中，若一方仅拥有道义宣言而缺乏能在几分钟内识别并摧毁敌方[[Critical Junctures|关键节点]]的前沿软件与算法系统，其外交警告在对手眼中将毫无威慑力；反之，具备压倒性精准打击能力的一方才能迫使对手回到谈判桌前达成稳定协议。
 
 这两种截然不同的权力认知，展现了自由主义道义空想与现实主义博弈之间的根本分歧。
 
@@ -190,7 +193,7 @@ updated: 2026-11-15
 > | 比较维度 | 商业消费软件研发取向 | 国家安全防务软件研发取向 |
 > |:---|:---|:---|
 > | **日常核心工作** | 优化社交媒体广告点击率、最大化用户屏幕停留时间 | 编写战场情报实时解析算法、军用无人协同作战系统 |
-> | **工程师参与态度** | 毫无保留地投入全部职业精力与智力创造 | 签署联名公开信抗议，甚至以离职相要挟拒绝参与 |
+> | **工程师参与[[Student Attitude\|态度]]** | 毫无保留地投入全部职业精力与智力创造 | 签署联名公开信抗议，甚至以离职相要挟拒绝参与 |
 > | **所持道德修辞** | 视为技术中立、自由市场与合法的商业创新 | 抨击为协助政府军事监控、充当战争帮凶与制造杀戮 |
 > | **对国家安全的实质影响** | 加剧信息茧房与消费沉溺，无助于提升国家硬实力 | 决定前线士兵的态势感知能力与生存几率，维系大国战略均势 |
 

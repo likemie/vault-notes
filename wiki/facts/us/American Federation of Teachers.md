@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Instructional Design]]"
   - "[[Professional Judgment]]"
   - "[[Abstract]]"
+  - "[[Critical Junctures]]"
   - "[[Learning Progression]]"
   - "[[Alienation]]"
   - "[[Discourse]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-26
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-12-19
 > [!indicators] 影响力维度与指标
 > - **组织规模与代表性** 活跃会员超 170 万人，公立中小学教师与教辅人员占比逾 60%，构成美国教育公共政策不可逾越的把关阵营。
 > - **政治与游说渗透力** 设立专门的政治行动委员会（AFT COPE），在总统大选、国会立法与各州州长选举中具有强大的选举动员和法案游说能量。
-> - **课程标准把关权重** 在国家级教育标准从草案迈向法定采纳的关键节点，工会的背书或反对直接决定了改革草案在基层的合法性生死。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 15, 18)]]
+> - **课程标准把关权重** 在国家级教育标准从草案迈向法定采纳的[[Critical Junctures|关键节点]]，工会的背书或反对直接决定了改革草案在基层的合法性生死。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 15, 18)]]
 
 > [!finding-cards] 关键成效与辐射影响
 > - **方案研制阶段行使实质性专业把关** 2009 至 2010 年间，AFT 组织全美骨干一线教师对 [[Common Core State Standards|CCSS]] 数学草案审查 4 次、对英语语言艺术草案审查 3 次，为起草团队提供了极为稀缺的一线实践证据。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 22)]]

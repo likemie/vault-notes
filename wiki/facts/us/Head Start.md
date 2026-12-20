@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Counterfactual]]"
+  - "[[Critical Junctures]]"
   - "[[Fade-out Effect]]"
   - "[[Preschool Education Programs]]"
   - "[[Causality]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-20
 ---
 
 ---
@@ -59,7 +60,7 @@ updated: 2026-12-07
 
 ---
 
-> [!dev-timeline] 项目推进与评估关键节点
+> [!dev-timeline] 项目推进与评估[[Critical Junctures|关键节点]]
 > - **1964–1965 — 联邦项目设计定型与启动** [[Urie Bronfenbrenner]] 与 Edward Zigler 等学者共同起草方案蓝图，确立面向贫困家庭儿童的生态化早期干预方向并由联邦政府落地实施。
 > - **1960s–1970s — 早期追踪确立认知[[Fade-out Effect|效应衰退]]现象** 针对项目与同期学前干预的长期随访发现，参与儿童获得的智商与阅读提升在进入小学三年级后逐渐消退，促使学界提出[[Fade-out Effect|效应衰退]]（Fade-out Effect）概念。
 > - **随机对照评估时期 — 对照组替代效应暴露** 经济学家詹姆斯·赫克曼（James Heckman）指出，在项目随机对照评估中，因无法对家庭实施盲法，许多落入对照组的家长在外部自行寻找托幼机构，部分甚至获得了质量高于开端计划的托幼服务，从而改变了对照组的实际条件。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 5)]]

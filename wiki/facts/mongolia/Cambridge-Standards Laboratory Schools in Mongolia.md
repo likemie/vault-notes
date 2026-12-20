@@ -9,9 +9,9 @@ subtype: program
 region: "mongolia"
 fact_region: "mongolia"
 fact_kind: "program"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2014–至今"
 initiator_organization: "Ministry of Education and Science of Mongolia"
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[International Education]]"
   - "[[International Schools]]"
+  - "[[Critical Junctures]]"
   - "[[School Choice]]"
   - "[[School Vouchers]]"
   - "[[Critical Thinking]]"
@@ -49,13 +50,13 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-16
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 ---
 
 > [!claim] 项目定位
-> 蒙古剑桥标准实验学校（Cambridge-Standards Laboratory Schools）是蒙古国教育与科学部依托[[Cambridge Assessment International Education|剑桥国际考评部]]（Cambridge Assessment [[International Education]], CAIE）技术援助设立的公立改革枢纽型[[International Schools|国际学校]]项目，旨在将能力本位课程、教学技术与关键节点测评引入公立体系并向全国扩散（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 601–602]]）。
+> 蒙古剑桥标准实验学校（Cambridge-Standards Laboratory Schools）是蒙古国教育与科学部依托[[Cambridge Assessment International Education|剑桥国际考评部]]（Cambridge Assessment [[International Education]], CAIE）技术援助设立的公立改革枢纽型[[International Schools|国际学校]]项目，旨在将能力本位课程、教学技术与[[Critical Junctures|关键节点]]测评引入公立体系并向全国扩散（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, pp. 601–602]]）。
 
 > [!program-context] 项目背景
 > - **立项与规模调整** 蒙古政府最初计划参照剑桥[[International General Certificate of Secondary Education|国际普通中等教育证书]]（International General Certificate of Secondary Education, IGCSE）设立 20 所实验学校；2014 年迫于公民社会压力，新任教育与科学部长将数量缩减至首都乌兰巴托的 3 所学校（[[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi & Dugonjić-Rodwin, 2018, p. 601]]）。

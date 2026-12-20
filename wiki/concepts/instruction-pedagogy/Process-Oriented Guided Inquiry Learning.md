@@ -7,10 +7,10 @@ aliases:
 summary: "源自大学化学教育并广泛扩散至 K-12 阶段的小组合作探究教学法，依托探索、概念形成与应用三阶段学习环，结合结构化团队角色分配与引导式活动材料，元分析证实其能显著降低课程挂科率并大幅提高学业通过优势比"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - instructional-design
   - inquiry-based-learning
@@ -27,8 +27,10 @@ related_concepts:
   - "[[Cooperative Learning]]"
   - "[[Problem-Based Learning]]"
   - "[[Discovery Learning]]"
+  - "[[Critical Junctures]]"
   - "[[Direct Instruction]]"
   - "[[Document]]"
+  - "[[College Retention]]"
   - "[[Scientific Reasoning]]"
   - "[[Working Memory]]"
   - "[[STEM Education]]"
@@ -66,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -93,7 +95,7 @@ updated: 2026-12-12
 > [!boundary]- 概念边界
 > - 不等于 传统的自由[[Cooperative Learning\|合作学习]]（Unstructured Group Work） — 自由合作容易出现“一人包办、全组搭便车”；POGIL 实行强约束的四重角色分工，杜绝责任分散。
 > - 不等于 [[Problem-Based Learning\|基于问题的学习]]（PBL） — PBL 通常围绕宏观劣构的真实世界开放问题展开；POGIL 紧密锚定标准课程大纲中的核心学科概念，活动材料具有高度聚焦的微观汇合性。
-> - 不等于 [[Discovery Learning\|纯发现学习]]（Pure Discovery） — POGIL 材料中先行提供精心编排的数据表、分子结构图或模型（Model），并在关键节点提供概念名称定义，属于典型的强支架指导式探究。
+> - 不等于 [[Discovery Learning\|纯发现学习]]（Pure Discovery） — POGIL 材料中先行提供精心编排的数据表、分子结构图或模型（Model），并在[[Critical Junctures|关键节点]]提供概念名称定义，属于典型的强支架指导式探究。
 
 ---
 
@@ -157,7 +159,7 @@ POGIL 的成功运作依赖于“学习环认知进阶”与“合作角色互�
 
 ---
 
-围绕 POGIL 在提升科学课程保留率、降低外在负荷以及促进深层理解上的实证效力，学界确立了三项理论命题。
+围绕 POGIL 在提升科学课程[[College Retention|保留率]]、降低外在负荷以及促进深层理解上的实证效力，学界确立了三项理论命题。
 
 ---
 

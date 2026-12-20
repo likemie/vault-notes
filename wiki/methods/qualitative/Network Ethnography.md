@@ -8,7 +8,7 @@ summary: "一种追踪全球化与网络化治理背景下政策流动的质性�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 36
+method_related_count: 37
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Discourse]]"
   - "[[Co-affiliation]]"
+  - "[[Critical Junctures]]"
   - "[[Epistemology]]"
   - "[[Constructivist Paradigm]]"
   - "[[Reliability]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-11-19
 > - **研究对象** 跨国与国家[[Policy Network\|政策网络]]、[[Educational Brokerage Agency\|教育中介机构]]、[[Venture Philanthropy\|风险慈善]]基金会、企业顾问、政府官员、立法文本、公司注册档案、资金流向及会议交往[[Champ\|场域]]。
 > - **问题类型** 政策如何在异质网络中被构想、转译、游说并合法化为制度实体；非正式关系与企业资本如何重塑国家教育决策。
 > - **[[Unit of Analysis\|分析单位]]** 政策流动轨迹、行动者节点（人物与机构）、关系连接（互任董事、共同资助）、网络事件（峰会、工作坊）与中介[[Discourse|话语]]。
-> - **输出形式** 政策网络拓扑图、行动者[[Co-affiliation\|共同从属]]矩阵、制度沿革时间轴、关键节点深度个案叙事与权力机制批判阐释。
+> - **输出形式** 政策网络拓扑图、行动者[[Co-affiliation\|共同从属]]矩阵、制度沿革时间轴、[[Critical Junctures|关键节点]]深度个案叙事与权力机制批判阐释。
 
 > [!citation-card] 政策网络成员的流动性本质
 > 政策网络是社会结构与关系过程……网络成员在不同地点之间、在私营与公共部门之间移动。他们在国家内部和国家之间穿梭。许多人同时或相继担任多重职务。（Ball & Exley, 2010, p. 155; [[Argument_Rowe_2022_IJER\|Rowe, 2022, p. 8]]）

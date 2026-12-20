@@ -6,7 +6,7 @@ aliases:
 summary: "Gerald F. Davis（2009）与 Erica Fuchs（2010）提出的组织社会学与科技政策概念，指社会与组织网络的拓扑结构是能够被具备资源与权威的能动行动者策略性修剪、重织与主动重构的动态属性，有别于固化给定的外部约束。在前沿创新治理中，公共代理人依托网络可塑性打破学科与产业壁垒，引导国家战略技术轨道。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Vertical Disintegration]]"
   - "[[Paradigm]]"
   - "[[Ontology]]"
+  - "[[Critical Junctures]]"
   - "[[Star Scientists]]"
   - "[[Network Governance]]"
   - "[[Construct]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-11-03
+updated: 2026-12-20
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-11-03
 > |:---|:---|:---|:---|
 > | **网络拓扑[[Ontology\|本体论]]** | 刚性客观给定的外在约束结构 | 历史[[Path Dependence\|路径依赖]]形成的社会关系积累 | 具备高度弹性与可重构性的动态社会技术网络 |
 > | **行动者行为角色** | 被动适应者、受制于网络中心度 | 嵌入于既有关系信任中的[[Bounded Rationality\|有限理性]]人 | **[[Embedded Network Governance\|网络架构重塑]]者**、乐队指挥家与系统集成者 |
-> | **网络断裂（[[Structural Holes\|结构洞]]）** | 长期存在的客观分割与信息壁垒 | 跨群体沟通成本高昂的社会阻隔 | 可被公共代理人强制搭桥、封闭与消除的关键节点 |
+> | **网络断裂（[[Structural Holes\|结构洞]]）** | 长期存在的客观分割与信息壁垒 | 跨群体沟通成本高昂的社会阻隔 | 可被公共代理人强制搭桥、封闭与消除的[[Critical Junctures\|关键节点]] |
 > | **政策与管理意涵** | 只能依据既有网络位置制定被动策略 | 依赖非正式人脉与历史声誉进行润滑 | **主动调动资金与技术背书重织网络，引导[[Technological Trajectories\|技术轨道]]** |
 
 ---

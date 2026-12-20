@@ -10,7 +10,7 @@ aliases:
 summary: "利用人工智能算法对学习者认知状态、知识掌握与解题步骤（以及科学探究过程）进行细致建模并提供自适应个性化教学指导的计算机系统，涵盖良构问题解题分步支架与探究式智能导师系统（Inq-ITS），由领域模型、学生模型、教学模型与交互界面四大经典构件组成。"
 type: concept
 domain: "educational-technology"
-related_count: 66
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Feedback]]"
   - "[[Gamification]]"
   - "[[Attitude Towards Content Domains]]"
+  - "[[Critical Junctures]]"
   - "[[Working Memory]]"
   - "[[Problem Solving]]"
   - "[[Task Structure]]"
@@ -95,7 +96,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-25
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 > [!def] Intelligent Tutoring Systems
@@ -183,7 +184,7 @@ updated: 2026-12-18
 ---
 
 > [!concept-proposition] 命题一｜步骤级自适应诊断与逐级线索[[Scaffolding|脚手架]]能有效降低外在认知负荷并促进[[Procedural Skill|程序技能]]内化
-> **认知负荷调控与解题步骤支持** 该命题探讨智能导师系统如何打破传统课件一次性终结评判的局限，通过在解题推导的关键节点实时接入分步线索，防止学习者[[Working Memory\|工作记忆]]资源耗竭，从而优化[[Procedural Skill\|程序性技能]]的习得效率。
+> **认知负荷调控与解题步骤支持** 该命题探讨智能导师系统如何打破传统课件一次性终结评判的局限，通过在解题推导的[[Critical Junctures|关键节点]]实时接入分步线索，防止学习者[[Working Memory\|工作记忆]]资源耗竭，从而优化[[Procedural Skill\|程序性技能]]的习得效率。
 
 > [!claim] Liu et al.
 > **步骤级自适应线索对程序性技能建构的促进机制** 智能导师系统通过将领域知识分解为细粒度认知产生式规则，能够实时捕获学习者在每一个运算或推导步骤上的中间状态。当系统检测到停顿或错误时，并不直接抛出终极答案，是在学习者的[[Zone of Proximal Development\|最近发展区]]内动态提供逐级递进的定向线索（Hints），使学习者能够自主维持[[Problem Solving\|问题解决]]的问题空间，显著减轻外在认知负荷，实现对解题程序性技能的深度内化。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 2, 6–7)]]

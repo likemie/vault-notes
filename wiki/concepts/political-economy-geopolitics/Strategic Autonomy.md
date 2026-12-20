@@ -8,7 +8,7 @@ aliases:
 summary: "国家或区域性政治联盟在国际地缘对抗与全球价值链断链风险下，通过强化本土关键制造产能、多元化供应链供应来源、管控核心技术流失以及减少对外部单一主导力量的非对称依赖，确保自主制定政策与防范外部经济胁迫的战略能力。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Discourse]]"
   - "[[Modern Industrial Policy]]"
+  - "[[Critical Junctures]]"
   - "[[Import Substitution Industrialisation]]"
   - "[[Policy Conditionalities]]"
 related_facts:
@@ -37,7 +38,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-06
-updated: 2026-11-26
+updated: 2026-12-20
 ---
 
 ---
@@ -64,7 +65,7 @@ updated: 2026-11-26
 > [!contrast-table] 战略自主与相关安全战略模式对比
 > | 维度 | 战略自主（Strategic Autonomy） | 经济自给自足（Economic Autarky） | 友岸外包（Friendshoring） |
 > |---|---|---|---|
-> | **基本理念** | 保持对外开放同时消除关键节点脆弱性 | 完全脱离外部市场实现全盘自给 | 仅在具有共同价值观的盟友圈内组织分工 |
+> | **基本理念** | 保持对外开放同时消除[[Critical Junctures\|关键节点]]脆弱性 | 完全脱离外部市场实现全盘自给 | 仅在具有共同价值观的盟友圈内组织分工 |
 > | **治理工具** | 针对性产业补贴、跨国联合研发、应急管制 | 普遍高额关税、外汇管制与[[Import Substitution Industrialisation\|进口替代]] | 盟友间排他性贸易协定与投资准入限制 |
 > | **典型局限** | 依赖高额财政投入与跨国协调机制 | 割裂全球研发分工导致技术落后与低效 | 盟友间同样存在产业竞争与利益摩擦 |
 

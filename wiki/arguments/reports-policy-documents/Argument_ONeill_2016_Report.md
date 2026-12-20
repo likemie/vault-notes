@@ -11,7 +11,7 @@ title: "Argument_ONeill_2016_Report"
 argument_key: "Argument_ONeill_2016_Report"
 argument_display_title: "Charities, philanthropists, policy entrepreneurs, international companies and state schooling in Aotearoa New Zealand"
 argument_kind: "report"
-argument_related_count: 60
+argument_related_count: 61
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Dual-Entity Legal Structure]]"
   - "[[Visible Learning]]"
+  - "[[Critical Junctures]]"
   - "[[Teacher Qualifications]]"
   - "[[Standardized Tests]]"
   - "[[Education Export]]"
@@ -95,7 +96,7 @@ related_instruments:
   - "[[Visible Classroom]]"
 status: active
 created: '2026-05-04'
-updated: 2026-12-18
+updated: 2026-12-20
 year: 2016
 doi: ""
 citation_aliases:
@@ -284,7 +285,7 @@ citation_aliases:
 
 [[Policy Network|政策网络]]不仅运作商业培训，还深度介入教育政策制定。以由[[Business Roundtable|商业圆桌会]]议演变而来、汇聚数十家跨国企业资助的亲市场智库[[New Zealand Initiative|新西兰倡议]]（NZI），以及引进美英模式的新西兰先行者教育（TFNZ）为例，这些实体高度依赖跨界董事与企业资本网络推动政策突破与立法游说。（pp.52–55, 70–74）
 
-> [!person-network] 新西兰先行者教育（TFNZ）治理网络的四大关键节点
+> [!person-network] 新西兰先行者教育（TFNZ）治理网络的四大[[Critical Junctures|关键节点]]
 > - **政府行政网络** 前教育部教师队伍总经理（Fiona McTavish），协调政策准入与[[Teacher Qualifications|教师资格]]认证支持。（p.74）
 > - **金融资本网络** 海外对冲基金创始人兼合伙人（Alistair Nicholson），主导商业化运营与财务结构设计。（p.74）
 > - **商业营销网络** 跨国广告公司前首席执行官（David Glover），负责公共品牌传播与企业募资筹划。（p.73）

@@ -6,7 +6,7 @@ aliases:
 summary: "纳拉亚纳穆尔提等人提出的创新过程理论，以发现与发明两类互动循环替代基础/应用研究二分法，强调多时间尺度、非线性的创新网络。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 25
+theory_related_count: 29
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -22,13 +22,17 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Long-Term Public Utility]]"
   - "[[Knowledge Production]]"
+  - "[[Natural Order]]"
   - "[[Epistemology]]"
+  - "[[Knowledge Spillover]]"
+  - "[[Critical Junctures]]"
   - "[[Research Question]]"
   - "[[Unit of Analysis]]"
   - "[[Research Tool]]"
   - "[[Market Failure]]"
   - "[[National Innovation System]]"
   - "[[Market Fundamentalism]]"
+  - "[[Motivation Crowding-Out Effect]]"
   - "[[Theoretical Standpoint]]"
 related_theories:
   - "[[Pasteur's Quadrant]]"
@@ -49,7 +53,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-02
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -93,13 +97,13 @@ updated: 2026-11-11
 ---
 
 > [!theory-proposition] 命题一｜发现与发明构成对称互促的双向循环网络，工程发明是重[[Big Science|大科学]]突破的前提载体
-> 传统单向线性模型认为技术发明只是基础科学理论的被动下游产物。纳拉亚纳穆尔提等人在 2013 年提出，工程发明不仅能够从前序技术中独立演进，更关键的是，它直接为科学家提供了探测未知物理世界的全新极端实验平台与工程载体。若无高度精密的工艺发明作为物理使能条件，许多颠覆性的自然法则根本无法被人类观测和发现。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 33–35)]]
+> 传统单向线性模型认为技术发明只是基础科学理论的被动下游产物。纳拉亚纳穆尔提等人在 2013 年提出，工程发明不仅能够从前序技术中独立演进，更关键的是，它直接为科学家提供了探测未知物理世界的全新极端实验平台与工程载体。若无高度精密的工艺发明作为物理使能条件，许多颠覆性的[[Natural Order|自然法则]]根本无法被人类观测和发现。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 33–35)]]
 
 > [!example|notitle]
 > [[Bell Labs|贝尔实验室]]的研究者将阿尔费罗夫等人发明的半导体异质结构与先进晶体生长工艺相结合，制造出极高纯度的二维电子系统；正是利用这一工程发明平台，崔琦和斯特默才得以观测到分数量子化现象，进而促成劳克林对全新量子流体的理论发现（1998 年诺贝尔物理学奖）。
 
 > [!theory-proposition] 命题二｜颠覆性创新的知识价值唯有在 30 至 50 年的宏观历史长周期中方能显现
-> 依据立项时研究者的个人即时动机（纯求知还是纯实用）对科研进行定性，是一种严重的[[Epistemology|认识论]]狭隘。颠覆性创新的内在潜能往往在短期内被严重低估，其真正的知识溢出效应需要经历跨越半个世纪的反复迭代、交叉迁移与网络重组才能完全释放；任何局限于三至五年的短期考评机制都会扭曲创新的自然节律。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 32–35)]]
+> 依据立项时研究者的个人即时动机（纯求知还是纯实用）对科研进行定性，是一种严重的[[Epistemology|认识论]]狭隘。颠覆性创新的内在潜能往往在短期内被严重低估，其真正的[[Knowledge Spillover|知识溢出]]效应需要经历跨越半个世纪的反复迭代、交叉迁移与网络重组才能完全释放；任何局限于三至五年的短期考评机制都会扭曲创新的自然节律。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 32–35)]]
 
 > [!example|notitle]
 > 1947 年晶体管的发明与晶体管效应的发现，在此后五十年间持续激发了激光、集成电路、量子霍尔效应、超纯光纤材料与电荷耦合器件（Charge-Coupled Device, CCD）的诞生，其长远价值无法在早期通过短期效益指标予以预见。
@@ -108,7 +112,7 @@ updated: 2026-11-11
 > 创新体系的生命力在于知识流转的通畅度。当基础科学探索者与工程工艺专家在体制上被分置于互不往来的孤岛时，创新循环就会陷入停滞。因此，政府研发资助的正当性不在于项目是否属于私人资本不愿涉足的“纯基础研究”，而在于该项目是否聚焦关乎国家长远福祉的战略方向，以及能否有效疏通[[Innovation Ecosystem|创新生态]]中的结构性堵点。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 35–36)]]
 
 > [!example|notitle]
-> [[Department of Energy|美国能源部]]（Department of Energy, DOE）资助前沿清洁能源技术时，不应因某项探索属于工程装置开发而推给市场，也不应因其属于材料物理机理研究而推给国家科学基金会，而应依据国家能源安全与气候转型的长远公共效用，对全链条关键节点提供持续公共支持。
+> [[Department of Energy|美国能源部]]（Department of Energy, DOE）资助前沿清洁能源技术时，不应因某项探索属于工程装置开发而推给市场，也不应因其属于材料物理机理研究而推给国家科学基金会，而应依据国家能源安全与气候转型的长远公共效用，对全链条[[Critical Junctures|关键节点]]提供持续公共支持。
 
 ---
 
@@ -149,7 +153,7 @@ updated: 2026-11-11
 > > [!axis] 创新网络论 vs. [[Market Fundamentalism|市场原教旨主义]]：公共资金的边界争议
 > > 传统新古典经济学主张政府资助仅限于纯粹[[Market Failure|市场失灵]]的公共品领域（即无法专有化的基础科学）；循环理论则要求政府深入支持具有长远效用的关键发明与工程工艺。
 > >
-> > - **新古典经济学立场** 政府资助工程开发必然面临挑选赢家（picking winners）的寻租风险与挤出效应，应用开发应由市场竞争检验。
+> > - **新古典经济学立场** 政府资助工程开发必然面临挑选赢家（picking winners）的寻租风险与[[Motivation Crowding-Out Effect|挤出效应]]，应用开发应由市场竞争检验。
 > > - **循环[[Theoretical Standpoint|理论立场]]** 大量根本性工艺与硬件工具具有极高的基础性和战略外部性，私营企业由于回收周期过长无力独自承担；若公共财政缺位，将导致整个国家的创新网络发生系统性断裂。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, p. 36)]]
 
 ---

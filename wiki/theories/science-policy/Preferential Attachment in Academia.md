@@ -10,7 +10,7 @@ aliases:
 summary: "由 Derek de Solla Price (1965) 与 Albert-László Barabási (1999) 发展的网络演化动力学理论；指出学术网络中节点的增长具有富者愈富的累积附着规律。在引文网络中，成果获取新增引用的速率与既有被引基数成正比（dc/dt ∝ c），且在越过声望跨越阈值后由内在学术价值接管；在合著网络中，新晋研究者在起步阶段倾向于与高连通度的资深导师联合署名，驱动网络呈现重尾度分布并催生超级学术中枢。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 28
+theory_related_count: 29
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Emergence]]"
   - "[[Research Question]]"
+  - "[[Network Centrality]]"
   - "[[Literature Search]]"
   - "[[Discourse]]"
 related_theories:
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-29"
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 
 ---
@@ -134,7 +135,7 @@ updated: 2026-11-15
 > - **[[Research Question|研究问题]]** 诊断学术评价体制中的马太效应与引文偏倚，评估青年科技人才的网络接入路径与科研团队的组织拓扑结构。
 > - **分析对象与单位** 跨时段文献引文网络、学科合著网络、学者终身合作网络矩阵与不同学科门类拓扑。
 > - **需要的材料** 文献分年度被引频次序列、学者历年发表署名数据、科研伙伴度分布统计与学科分类属性。
-> - **解释目标** 量化初始学术声望对成果传播的暂态红利，测定引文跨越门槛，识别合作网络中的度中心性集聚与结构性区隔，为人才发展支持政策提供网络动力学判读依据。
+> - **解释目标** 量化初始学术声望对成果传播的暂态红利，测定引文跨越门槛，识别合作网络中的[[Network Centrality|度中心性]]集聚与结构性区隔，为人才发展支持政策提供网络动力学判读依据。
 
 > [!theory-framework] 学术优先连接理论分析维度与判读矩阵
 >

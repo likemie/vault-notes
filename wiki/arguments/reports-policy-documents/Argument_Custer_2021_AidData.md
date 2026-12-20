@@ -7,7 +7,7 @@ title: "Argument_Custer_2021_AidData"
 argument_key: "Argument_Custer_2021_AidData"
 argument_display_title: "Corridors of Power: How Beijing uses economic, social, and network ties to exert influence along the Silk Road"
 argument_kind: "report"
-argument_related_count: 46
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dcfce7"
@@ -63,6 +63,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Educational Assistance Modalities]]"
   - "[[English-Medium Instruction in Higher Education]]"
+  - "[[Critical Junctures]]"
   - "[[Turnkey Project]]"
   - "[[Student Mobility]]"
   - "[[Automaticity]]"
@@ -98,7 +99,7 @@ related_theories:
   - "[[Cumulative Inequality Theory]]"
 status: draft
 created: 2026-10-22
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 ---
 
@@ -189,7 +190,7 @@ updated: 2026-12-12
 
 > [!sub-claim] 1. 教育援助项目总量持续增长，资金重点流向走廊沿线国家
 
-> [!program-context] 教育援助项目总体规模与关键节点
+> [!program-context] 教育援助项目总体规模与[[Critical Junctures|关键节点]]
 > 2000 至 2017 年间，中国官方在南亚与中亚 12 国累计支持了 251 项教育援助项目，涵盖约 66 亿美元资金及大规模设备、物资与技术支持。项目总数随时间呈现显著递增，并在国际金融危机（2008 年）与“一带一路”倡议（2013 年）两大时间节点后发生重心转移。（pp. 14–15）
 
 > [!figure]- 图3：中国对南亚与中亚教育援助项目数量地理分布（2000–2017）

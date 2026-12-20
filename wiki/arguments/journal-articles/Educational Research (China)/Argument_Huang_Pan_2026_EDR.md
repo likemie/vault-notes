@@ -24,11 +24,10 @@ related_concepts:
   - "[[Organized Scientific Research]]"
   - "[[Big Science]]"
   - "[[Paradigm]]"
-  - "[[Scientific Paradigm]]"
   - "[[Little Science]]"
   - "[[Alienation]]"
-  - "[[Champ]]"
   - "[[Knowledge Production]]"
+  - "[[Scientific Paradigm]]"
   - "[[Institutional Maintenance]]"
   - "[[Constructivist Paradigm]]"
   - "[[Reliability]]"
@@ -36,6 +35,7 @@ related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[Original Innovation Capability]]"
   - "[[Emergence]]"
+  - "[[World Higher Education Center]]"
   - "[[Research Question]]"
   - "[[Mimesis]]"
   - "[[Rich and Thick Description]]"
@@ -69,6 +69,7 @@ related_persons:
   - "[[Robert K. Merton]]"
   - "[[Anthony Giddens]]"
   - "[[Thomas Jefferson]]"
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Opinions on Strengthening Organized Scientific Research in Universities]]"
@@ -89,7 +90,7 @@ title: "Argument_Huang_Pan_2026_EDR"
 argument_key: "Argument_Huang_Pan_2026_EDR"
 argument_display_title: "制度博弈：高校有组织科研如何嵌入国家战略科技力量体系"
 argument_kind: "journal-article"
-argument_related_count: 51
+argument_related_count: 52
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -106,7 +107,7 @@ issuing_organization: ""
 > 当今世界科技强国竞争，比拼的是[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]] (习近平, 2021)。2022 年[[Ministry of Education of the People's Republic of China|中华人民共和国教育部]]印发《[[Opinions on Strengthening Organized Scientific Research in Universities|关于加强高校有组织科研推动高水平自立自强的若干意见]]》后，高校[[Organized Scientific Research|有组织科研]]迅速从政策号召走向制度实践。然而，当使命导向的[[Big Science|大科学]][[Paradigm|范式]]进入以学院为单元、学科为边界、个人自由探索为底色的传统科研体制时，一线实践频现边界模糊、协同受阻与成效不显等困境。既有研究多停留在静态结构归因、国外模式引介或单一载体考察，缺乏对本土多类型载体动态嵌入过程的系统解剖。核心问题在于：高校有组织科研如何依托多元载体嵌入国家战略科技力量体系？嵌入全过程经历了哪些维度的制度博弈？又该如何通过制度调适释放组织效能？
 
 > [!claim] 核心主张
-> 高校有组织科研嵌入国家战略科技力量体系兼具战略支撑与人才涵育双重优势，但落地普遍受阻，根源在于大[[Scientific Paradigm|科学范式]]与传统[[Little Science|小科学]]格局之间的多维制度博弈：起点的准入博弈表现为内外合法性不足，过程的规则博弈表现为多元[[Institutional Logics|制度逻辑]]冲突，成效的目标博弈表现为战略支撑与人才培养双重价值流失。唯有补齐政策授权与边界调适、建构兼容规则与非零和资源机制、重塑三层价值坐标，才能在持续演化中激活制度效能。
+> 高校有组织科研嵌入国家战略科技力量体系兼具战略支撑与人才涵育双重优势，但落地普遍受阻，根源在于大科学范式与传统[[Little Science|小科学]]格局之间的多维制度博弈：起点的准入博弈表现为内外合法性不足，过程的规则博弈表现为多元[[Institutional Logics|制度逻辑]]冲突，成效的目标博弈表现为战略支撑与人才培养双重价值流失。唯有补齐政策授权与边界调适、建构兼容规则与非零和资源机制、重塑三层价值坐标，才能在持续演化中激活制度效能。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 中国高校依托国家实验室、全国重点实验室、国家重大科技基础设施与先进技术研究院 4 类共 8 个载体嵌入国家战略科技力量体系的动态过程。
@@ -125,13 +126,13 @@ issuing_organization: ""
 > [!timeline] 有组织科研的思想渊源与演进
 > - **源头：计划科学** 布哈林提出计划科学思想，构成有组织科研的早期概念起点 (Graham, 1967, p. 57)。
 > - **成型：规划科学** 贝尔纳阐发规划科学理念，推动有组织科研思想成型 (贝尔纳, 2023, pp. 484–485)。
-> - **典范：[[Manhattan Project|曼哈顿计划]]** 第二次世界大战期间确立了跨学科、建制化集体攻关的实践典范，此后在大科学时代以高校为主要[[Champ|场域]]持续深化。
+> - **典范：[[Manhattan Project|曼哈顿计划]]** 第二次世界大战期间确立了跨学科、建制化集体攻关的实践典范，此后在大科学时代以高校为主要场域持续深化。
 
 > [!dimension] 高校有组织科研的三维学理界定
-> - **高校的[[Champ|场域]]属性（建构逻辑）**
+> - **高校的场域属性（建构逻辑）**
 >   对外服务国家战略，对内植根于[[Knowledge Production|知识生产]]模式转型与学术探索传统 (王建华, 2023)，要求兼顾国家战略需求与科学演进规律。
 > - **有组织的方法特性（运行机制）**
->   对应小科学范式的大科学组织方式，通过目标整合、资源统筹与行动协同，把分散的个体研究凝聚为建制化攻关力量。
+>   对应小[[Scientific Paradigm|科学范式]]的大科学组织方式，通过目标整合、资源统筹与行动协同，把分散的个体研究凝聚为建制化攻关力量。
 > - **科研的活动本质（价值尺度）**
 >   高校科研是知识创造与人才培养的统一过程，同时承载战略实现的工具价值与立德树人的育人价值。
 
@@ -219,8 +220,8 @@ issuing_organization: ""
 
 > [!evidence-grid] 国际科学中心与人才涵育的经验证据
 > - **原始知识产出效能** 美国高校与国家实验室的深度协作孕育出 22 种新元素等颠覆性成果 (U.S. Department of Energy, 2018)，表明契合科学规律的建制化空间能持续激发基础突破。
-> - **顶尖人才高密度[[Emergence|涌现]]** 加州大学伯克利分校代管的劳伦斯伯克利国家实验室自 1931 年成立以来培养出 17 位诺贝尔奖得主 (Berkeley Lab, 2026)，剑桥大学[[Cavendish Laboratory|卡文迪许实验室]]自 1871 年筹建至今涌现出 36 位诺贝尔奖得主 (Cavendish Laboratory, 2025)，均依托大任务牵引、大团队协同、大平台支撑的生态。
-> - **世界科学中心演进规律** 本-戴维指出世界高等教育中心与世界科学中心高度相关 (Ben-David, 2017, p. 5)；科学中心本质上是组织中心，创新高地背后是制度高地，依托建制化科研模式以更优结构与保障嵌入国家战略科技力量体系 (赵兰香等, 2024; 任少波, 2024)。
+> - **顶尖人才高密度[[Emergence|涌现]]** 加州大学[[Edmund Burke|伯克]]利分校代管的劳伦斯伯克利国家实验室自 1931 年成立以来培养出 17 位诺贝尔奖得主 (Berkeley Lab, 2026)，剑桥大学[[Cavendish Laboratory|卡文迪许实验室]]自 1871 年筹建至今涌现出 36 位诺贝尔奖得主 (Cavendish Laboratory, 2025)，均依托大任务牵引、大团队协同、大平台支撑的生态。
+> - **世界科学中心演进规律** 本-戴维指出[[World Higher Education Center|世界高等教育中心]]与世界科学中心高度相关 (Ben-David, 2017, p. 5)；科学中心本质上是组织中心，创新高地背后是制度高地，依托建制化科研模式以更优结构与保障嵌入国家战略科技力量体系 (赵兰香等, 2024; 任少波, 2024)。
 
 ---
 

@@ -13,7 +13,7 @@ aliases:
 summary: "指科技资助机构对展现出持久学术内驱力、明确研究方向和原创突破潜能的科研人员，突破基于短期量化指标的一次性竞争评审，通过结题分级评价、长期成长跟踪和阶段性深度问诊，提供长周期、动态衔接的接续性科研经费资助制度；旨在缓解青年人才的短期生存焦虑，保障高风险、慢热型基础科学前沿选题的持续深耕。"
 type: concept
 domain: "science-policy"
-related_count: 16
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[Original Innovation Capability]]"
+  - "[[Critical Junctures]]"
   - "[[Academic Start-up Packages]]"
   - "[[Block Grants]]"
   - "[[Interaction Effect]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-04
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-11-11
 > - **边界** 聚焦基础前沿探索的持续深入，不适用于结题即终止的工程交付类项目或短平快委托咨询课题。
 
 > [!citation-card|notitle] 延续资助与资源配置适配
-> 连续性资助能够对内在动机强烈、研究方向明确的青年人才发挥显著效能。科研资助的核心在于实现资源配置的精准性与适配度，让有限资源流向最能产生[[Original Innovation Capability|原始创新突破]]的关键节点与人群。[[Argument_Mo_2026_BNSFC|(莫申江等, 2026)]]
+> 连续性资助能够对内在动机强烈、研究方向明确的青年人才发挥显著效能。科研资助的核心在于实现资源配置的精准性与适配度，让有限资源流向最能产生[[Original Innovation Capability|原始创新突破]]的[[Critical Junctures|关键节点]]与人群。[[Argument_Mo_2026_BNSFC|(莫申江等, 2026)]]
 
 > [!boundary]- 概念边界
 > - 不等于 [[Academic Start-up Packages|高校科研启动配套金]] 启动资金主要用于新入职教研人员的基本设备购置与初期实验室搭建，属于一次性门槛支持；延续性资助是基于前期探索潜力的滚动接续支持。

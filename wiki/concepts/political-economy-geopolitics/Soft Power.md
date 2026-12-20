@@ -7,7 +7,7 @@ aliases:
 summary: "约瑟夫·奈（Joseph S. Nye）提出的国际关系与地缘政治核心概念，指行为体通过文化吸引力、政治价值观感召与具有合法性的对外政策来塑造他者偏好而非诉诸军事或经济强制的能力。在当代全球教育治理与跨国比较中，软实力演进为“以硬事实施展软权力”（Soft Power by Hard Facts），国际组织通过探究模式与调解模式输出量化指标、跨国测评排名与最佳实践工具箱，对主权国家教育体系实施远处规制与政策趋同。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 95
+related_count: 98
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -68,9 +68,11 @@ related_concepts:
   - "[[Center of Calculation]]"
   - "[[Policy Conditionalities]]"
   - "[[Transnational Education]]"
+  - "[[Important World Education Center]]"
   - "[[Rich and Thick Description]]"
   - "[[Paradigm]]"
   - "[[Reference Society]]"
+  - "[[Network Centrality]]"
 related_theories:
   - "[[Educational Soft Power Framework]]"
   - "[[Cultural Political Economy]]"
@@ -121,6 +123,7 @@ related_arguments:
   - "[[Argument_Zhu_Yang_2023_HEP]]"
   - "[[Argument_Seddon_2023_CE]]"
   - "[[Argument_Zhu_Yang_2025_HE]]"
+  - "[[Argument_Ding_Gu_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-06-29
@@ -352,4 +355,4 @@ updated: 2026-12-20
 > - [[Argument_Custer_2021_AidData|Custer et al. (2021)]] — 系统测度南亚与中亚多维公共外交，阐明软实力在次国家层面的空间聚焦与权力转化困境，揭示民众好感与精英认同的分流特征。
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022, pp. 76–86)]] — 系统梳理中国高等教育软实力战略，阐释“软实力”（防御性/文化主权）与“软权力”（进取性对外塑造）的概念分野，结合留学生规模、海外分校与孔子学院剖析教育外交在东南亚的推进路径与地缘安全转化阻滞。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 以 2002 年哈萨克斯坦 PISA 推介与《世界教育年鉴》重读为例，揭示软治理通过社会化建构运作并在本土语言抵抗下受阻（pp. 444–446）。
-> - [[Argument_Ding_Gu_2026_EDR|丁瑞常和顾明远 (2026)]] — 整合软实力理论与社会网络中心性，阐明教育交流经由吸引与认同将吸引力与辐射力转化为世界重要教育中心的制度化话语权。
+> - [[Argument_Ding_Gu_2026_EDR|丁瑞常和顾明远 (2026)]] — 整合软实力理论与[[Network Centrality|社会网络中心性]]，阐明教育交流经由吸引与认同将吸引力与辐射力转化为世界重要教育中心的制度化话语权。

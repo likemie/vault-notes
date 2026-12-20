@@ -7,10 +7,10 @@ title: "Argument_Segerholm_Lindgren_Novak_2022_SJER"
 argument_key: "Argument_Segerholm_Lindgren_Novak_2022_SJER"
 argument_display_title: "Evidence-based governing? Educational research in the service of the Swedish Schools Inspectorate"
 argument_kind: "journal-article"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 52
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Scandinavian Journal of Educational Research"
 authors:
   - "Segerholm, C."
@@ -48,7 +48,9 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Juridification of Education]]"
   - "[[Document]]"
+  - "[[Critical Junctures]]"
   - "[[Positivism]]"
+  - "[[Student Attitude]]"
   - "[[Unit of Analysis]]"
   - "[[Forensic Style of Inspection]]"
   - "[[Discourse]]"
@@ -57,6 +59,7 @@ related_concepts:
   - "[[Horizontal Knowledge Structure]]"
   - "[[Theoretical Perspective]]"
   - "[[Epistemology]]"
+  - "[[Scientific Reasoning]]"
   - "[[Research Translation]]"
   - "[[Confidentiality]]"
   - "[[Hawthorne Effect]]"
@@ -92,7 +95,7 @@ sources:
 part_of:
 status: draft
 created: 2026-10-20
-updated: 2026-12-07
+updated: 2026-12-20
 ---
 ---
 
@@ -185,7 +188,7 @@ updated: 2026-12-07
 面对这一无法落地的困境，中途受邀加盟该组的国家官员与高校教育学者提出了关键构想：既然法律没有规定教学细节，不如直接查阅外部实证文献，看看办学优异的成功学校究竟在抓什么。
 
 > [!citation-card] 工作组转向成功学校研究的历史契机
-> 一位受访国家官员生动回溯了这一扭转僵局的关键节点：当时是我们主动提议，应当换个思路去看成功学校。让我们查阅瑞典以及世界其他地区的研究，看看那些运转良好、取得优异成绩的学校究竟都在做些什么。
+> 一位受访国家官员生动回溯了这一扭转僵局的[[Critical Junctures|关键节点]]：当时是我们主动提议，应当换个思路去看成功学校。让我们查阅瑞典以及世界其他地区的研究，看看那些运转良好、取得优异成绩的学校究竟都在做些什么。
 >
 > *And it was actually we who said that we should look at successful schools instead. Let us look at research from Sweden and from other parts of the world and check schools that are doing well and achieving good results—what do they do? (National Officer)*
 
@@ -252,7 +255,7 @@ updated: 2026-12-07
 >
 > *What we did, my research colleague and me, was to talk a lot about teachers’ situation. We talked a lot about teachers’ working conditions … In that way we made ourselves spokespersons for teachers’ experience. (Researcher 2)*
 
-这一冲突在关于新课程实施的草案研讨中达到了顶峰：面对项目主管指责一线教师缺乏信心与配合态度的质疑，学者直接将批判矛头引向了国家顶层政策文本的不成熟。
+这一冲突在关于新课程实施的草案研讨中达到了顶峰：面对项目主管指责一线教师缺乏信心与配合[[Student Attitude|态度]]的质疑，学者直接将批判矛头引向了国家顶层政策文本的不成熟。
 
 > [!exegesis]- 参考组交锋：从指责教师态度转向反思课程文本缺陷
 > 在审议报告初稿的闭门会议上，项目主管提出困惑：为何大批教师在面对新课程大纲时表现得毫无信心、甚至充满抵触？一名学者当场严词反诘：面对一份尚未修订定型、内容晦涩的国家课程文本，全瑞典究竟有谁能真正参透？这场发生在践行知识层面的激烈交锋，成功将责任视角从指责基层教师个体心态，扭转为对国家宏观课程文本设计缺陷的深刻反思，并促使项目主管同意在草案中纳入这一情境化解释。
@@ -350,7 +353,7 @@ updated: 2026-12-07
 > [!framework-table] 经典[[Theoretical Perspective|理论视角]]对“当前知识状态”稳定性的批判解构
 > | 理论家 | 核心理论命题与[[Epistemology\|认识论]]反思 |
 > |--------|--------------------------|
-> | **[[Jean Piaget\|让·皮亚杰]]（Jean Piaget, 1971）** | “当前知识状态”属于历史进程中的特定瞬间，其演化速度超越以往；科学思维本质上是一个持续建构与重组的动态演进过程，难以凝固为静态实体。 |
+> | **[[Jean Piaget\|让·皮亚杰]]（Jean Piaget, 1971）** | “当前知识状态”属于历史进程中的特定瞬间，其演化速度超越以往；[[Scientific Reasoning\|科学思维]]本质上是一个持续建构与重组的动态演进过程，难以凝固为静态实体。 |
 > | **[[Thomas Kuhn\|托马斯·库恩]]（Thomas S. Kuhn, 1970）** | 社会科学属于充满主张、反向论点以及针对根本前提展开持续论辩的学术传统，不同于单向经验积累的自然科学。 |
 > | **[[Basil Bernstein\|巴兹尔·伯恩斯坦]]（Basil Bernstein, 2000）** | 教育学属于典型的“弱语法”（weak grammar）社会科学，其专业语言缺乏高度精确的概念句法，既无法产生绝对精准的经验描述，亦无法对经验关系构建严密的普遍形式模型。 |
 

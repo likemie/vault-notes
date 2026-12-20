@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 23
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -48,13 +48,14 @@ related_facts:
   - "[[Recent Curriculum Developments in France, West Germany and Italy 1969]]"
   - "[[Comparative and International Education Society]]"
   - "[[M.E. Sharpe]]"
+  - "[[University of Bologna]]"
   - "[[Ford Foundation]]"
 related_arguments:
   - "[[Argument_Silova_2009_EE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-12-16
+updated: 2026-12-20
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-12-16
 ---
 
 > [!timeline] 生平与职涯
-> - **1950s** 先后在柏林大学、博洛尼亚大学与慕尼黑大学接受高等教育，后赴美进入哥伦比亚大学师范学院深造，师从[[George Bereday|乔治·贝雷迪]]（George Bereday）获比较教育学博士学位。[[Argument_Silova_2009_EE|(Silova, 2009, p. 24, Note 5)]]
+> - **1950s** 先后在柏林大学、[[University of Bologna|博洛尼亚大学]]与慕尼黑大学接受高等教育，后赴美进入哥伦比亚大学师范学院深造，师从[[George Bereday|乔治·贝雷迪]]（George Bereday）获比较教育学博士学位。[[Argument_Silova_2009_EE|(Silova, 2009, p. 24, Note 5)]]
 > - **1960s** 任教于纽约市立大学布鲁克林学院，并在哥伦比亚大学与贝雷迪合开比较与国际教育课程；主持受美国联邦政府与[[Ford Foundation|福特基金会]]资助的战后欧洲中等教育课程改革重大跨国实证课题。
 > - **1969** 结合跨国实证研究出版专著《法国、西德与意大利的近期课程发展》；同年创办学术期刊《西欧教育》并担任创刊主编；出任[[Comparative and International Education Society|比较与国际教育学会]]（CIES）理事会成员（1969–1971）。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 24–25, Note 5)]]
 > - **1970–1976** 持续主持《西欧教育》编辑工作，确立同题多案例比较架构与一手[[Document|文献]]系统英译规范，随后由[[William W. Brickman|威廉·W·布里克曼]]（William W. Brickman）接任主编。[[Argument_Silova_2009_EE|(Silova, 2009, p. 26)]]

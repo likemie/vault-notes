@@ -7,7 +7,7 @@ title: "Argument_Chou_Demiryol_2024_HE"
 argument_key: "Argument_Chou_Demiryol_2024_HE"
 argument_display_title: "Knowledge power or diplomacy? University alliances and the Belt and Road Initiative"
 argument_kind: "journal-article"
-argument_related_count: 33
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -37,12 +37,14 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Developmentalism]]"
   - "[[Normalization through Knowledge Cooperation]]"
+  - "[[Educational Space]]"
   - "[[Tacit Knowledge]]"
   - "[[Ontology]]"
   - "[[Policy Science in Comparative Education]]"
   - "[[Engineering Education]]"
   - "[[Research Universities]]"
   - "[[Discourse]]"
+  - "[[Scientific Hegemony]]"
   - "[[Paradigm]]"
   - "[[Mutual Learning]]"
   - "[[Theoretical Perspective]]"
@@ -73,7 +75,7 @@ sources:
 part_of:
 status: draft
 created: 2026-10-19
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 ---
 
@@ -86,7 +88,7 @@ updated: 2026-11-11
 > [!concept-lens] 阅读透镜
 > - **对象** 一带一路框架下由中国高水平大学发起创建的跨国大学联盟，聚焦由西安交通大学发起的[[University Alliance of the Silk Road|丝绸之路大学联盟]]（University Alliance of the Silk Road, UASR）与由清华大学发起的[[Asian Universities Alliance|亚洲大学联盟]]（Asian Universities Alliance, AUA）的组织制度与运行实践。
 > - **张力** 国际关系[[Geopolitics|地缘政治]]叙事（追求纵向不对称影响力的知识权力）与[[Developmentalism|发展主义叙事]]（追求横向互利共赢的知识外交）之间的理论张力；排他性精英控制与开放包容连接之间的制度张力。
-> - **贡献** 超越国际关系与高等教育研究中将国家动机二元对立的分析局限，提出通过多对多网络连接实现[[Normalization through Knowledge Cooperation|网络中心性常态化]]的理论命题，并引入[[Tianxia Heuristic|天下启发式框架]]（tianxia heuristic）作为解析后西方全球高等教育空间治理的非西方认识论工具。
+> - **贡献** 超越国际关系与高等教育研究中将国家动机二元对立的分析局限，提出通过多对多网络连接实现[[Normalization through Knowledge Cooperation|网络中心性常态化]]的理论命题，并引入[[Tianxia Heuristic|天下启发式框架]]（tianxia heuristic）作为解析后西方全球高等[[Educational Space|教育空间]]治理的非西方认识论工具。
 
 ---
 
@@ -189,7 +191,7 @@ updated: 2026-11-11
 ---
 
 > [!claim|step] 论证步骤二　既有理论将两种联盟模式割裂为知识权力与知识外交的二元对立
-> [[Geopolitics|地缘政治视角]]将 AUA 的精英架构视作挑战西方学术霸权、行使[[Knowledge Power|知识权力]]的战略工具，而[[Developmentalism|发展主义叙事]]则将 UASR 的开放平台视作对等互惠、践行[[Knowledge Diplomacy|知识外交]]的合作典范；主流理论的二元划分无法解释两种逻辑在同一国家战略中的长期共存。
+> [[Geopolitics|地缘政治视角]]将 AUA 的精英架构视作挑战西方[[Scientific Hegemony|学术霸权]]、行使[[Knowledge Power|知识权力]]的战略工具，而[[Developmentalism|发展主义叙事]]则将 UASR 的开放平台视作对等互惠、践行[[Knowledge Diplomacy|知识外交]]的合作典范；主流理论的二元划分无法解释两种逻辑在同一国家战略中的长期共存。
 
 > [!sub-claim] 1. 地缘政治视角将精英联盟视作争夺国际规则主导权的知识权力载体
 

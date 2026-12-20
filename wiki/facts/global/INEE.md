@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Teacher Support for Students]]"
   - "[[Social Support]]"
   - "[[Development Education]]"
+  - "[[Critical Junctures]]"
   - "[[Policy Network]]"
 related_theories: []
 related_methods: []
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-11-02
+updated: 2026-12-20
 ---
 
 ---
@@ -82,7 +83,7 @@ updated: 2026-11-02
 
 > [!indicators] 全球证据生态中的实证地位
 > - **极高的实操调阅粘性** 在 Steiner-Khamsi et al.（2024）对全球 103 国政策利益相关者的调查中，INEE 在受访者**认知知名度榜单中位居全球第 6 位（仅次于教科文组织、[[World Bank|世行]]、儿基会、[[OECD|经合组织]]等庞大官僚实体）**；在**日常高频调阅榜单中稳居第 8 位**。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 22–24)]]
-> - **跨部门协作的公共枢纽** 网络成功打破了联合国国际机构与草根非政府组织之间的沟通壁垒，成为全球教育证据拓扑中央大群中极少数由专题网络主导的关键节点。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 22–24)]]
+> - **跨部门协作的公共枢纽** 网络成功打破了联合国国际机构与草根非政府组织之间的沟通壁垒，成为全球教育证据拓扑中央大群中极少数由专题网络主导的[[Critical Junctures|关键节点]]。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 22–24)]]
 
 ---
 

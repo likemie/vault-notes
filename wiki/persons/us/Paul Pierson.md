@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 24
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Strategic Compliance]]"
   - "[[Institutional Drift]]"
   - "[[Neoliberalism]]"
+  - "[[Critical Junctures]]"
   - "[[Habitus Hysteresis]]"
   - "[[Variable]]"
   - "[[Causality]]"
@@ -43,6 +44,7 @@ related_methods:
   - "[[Process Tracing]]"
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Jacob S. Hacker]]"
   - "[[Wolfgang Streeck]]"
   - "[[Theda Skocpol]]"
@@ -56,13 +58,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国历史政治学家与比较政治经济学家，加州大学伯克利分校（University of California, Berkeley）约翰·格罗斯政治学讲席教授（John Gross Professor of Political Science），美国文理科学院（[[American Association for the Advancement of Science|AAAS]]）院士，当代[[Historical Institutionalism|历史制度主义]]与[[Path Dependence|路径依赖理论]]头号集大成者。
+> - **身份位置** 美国历史政治学家与比较政治经济学家，加州大学[[Edmund Burke|伯克]]利分校（University of California, Berkeley）约翰·格罗斯政治学讲席教授（John Gross Professor of Political Science），美国文理科学院（[[American Association for the Advancement of Science|AAAS]]）院士，当代[[Historical Institutionalism|历史制度主义]]与[[Path Dependence|路径依赖理论]]头号集大成者。
 > - **核心角色** 在现代政治科学关于“时间、历史性与制度因果”的理论网络中担任枢纽奠基人；系统将经济学中的规模报酬递增概念引入政治学，出版里程碑专著《时间中的政治》（*Politics in Time*，2004），将历史时间性、次序敏感性与自强化过程确立为实证政治分析的核心[[Paradigm|范式]]；其关于福利国家因制度锁定而难以削减的经典论断，直接作为理论对话靶子促成了施特雷克与希伦（2005）对“连续性偏误”的批判与渐进变迁形态学的诞生；在渐进演化机制中，皮尔逊[[Creativity|创造性]]地提出并命名了[[Subversives|颠覆者]]所依托的**地下室白蚁机制（Termites in the Basement）**。
 > - **代表贡献** 发表学科经典论文《报酬递增、路径依赖与政治学研究》（*Increasing Returns, Path Dependence, and the Study of Politics*，2000）；出版专著《拆解福利国家？》（*Dismantling the Welfare State?*，1994）；出版《时间中的政治》（*Politics in Time*，2004）；与[[Jacob S. Hacker|雅各布·S·哈克]]合著《赢家通吃的政治》（2010）。
 
@@ -95,7 +97,7 @@ updated: 2026-11-19
 >   - **阶段转向** 论证削减福利远比扩张福利艰难，福利制度本身在运转中培育了庞大的受惠阶层与配套组织，产生强大的自我强化锁定效应；该观点随后成为施特雷克与希伦（2005）反思“连续性偏误”的经典理论靶子。
 > - **2000年代 — 时间性分析与[[Historical Institutionalism|历史制度主义]]方法论系统化** 克服[[Rational Action Theory|理性选择理论]]的无时间性与静态均衡缺陷，确立历史时间性因果法则。
 >   - **代表著作** *Increasing Returns, Path Dependence, and the Study of Politics* (2000); *Politics in Time* (2004)。
->   - **关键概念／方法** [[Path Dependence|路径依赖]]、报酬递增、关键节点、反应序列、[[Habitus Hysteresis|滞后效应]]、累积渐变。
+>   - **关键概念／方法** [[Path Dependence|路径依赖]]、报酬递增、[[Critical Junctures|关键节点]]、反应序列、[[Habitus Hysteresis|滞后效应]]、累积渐变。
 >   - **阶段转向** 系统提炼慢动因产生大结果、时间次序塑造政治结果的非线性动态因果律，奠定当代历史政治学核心方法论支柱。
 > - **2010年代至今 — 有组织利益垄断与美国两极分化根源** 转向美国宏观政治经济学批判，追踪商业游说集团与金融资本如何利用漂移等机制重塑制度。
 >   - **代表著作** *Winner-Take-All Politics* (2010, with J. Hacker); *Let Them Eat Tweets* (2020, with J. Hacker)。

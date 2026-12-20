@@ -8,7 +8,7 @@ aliases:
 summary: "历史制度主义的核心中观理论，由沃尔夫冈·施特雷克、凯瑟琳·希伦与詹姆斯·马奥尼先后奠定；突破传统间断均衡模型将制度视为静态稳态的偏误，将制度界定为具有权力分配后果的社会规制；基于成文规则与基层执行之间的内生缝隙，系统建构置换、分层、漂移、转换与耗竭五大变迁形态，并通过否决门槛、执行裁量权与微观行动者联盟动力学，解释常态历史时期的颠覆性质变。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 48
+theory_related_count: 49
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -72,10 +72,11 @@ related_arguments:
   - "[[Argument_Thelen_2007_RegGov]]"
   - "[[Argument_VanDerHeijden_2011_Politics]]"
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
+  - "[[Argument_Liu_Liu_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-10-11
-updated: 2026-12-16
+updated: 2026-12-20
 ---
 
 ---
@@ -213,4 +214,4 @@ updated: 2026-12-16
 > - [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney and Thelen (2009)]] — 渐进制度变迁理论[[Causal Modeling|因果建模]]里程碑，建构双维情境矩阵与四类变革行动者微观博弈模型。（pp. 1–37）
 > - [[Argument_VanDerHeijden_2011_Politics|Van der Heijden (2011)]] — 检验[[Institutional Layering|制度分层]]概念在六十年期刊文献中的应用，反思渐进变迁与制度再生产的边界划分。
 > - [[Argument_Thelen_2007_RegGov|Thelen (2007)]] — 运用渐进制度变迁视角实证考察 2005 年德国《联邦职业教育法》改革，揭示双元制体系如何通过模块化选修、现场实操考核与校本学分折算实现内生制度适应与持续维护。（pp. 248–250, 254–257）
-> - [[Argument_Liu_Liu_2026_EDR|刘尧和刘宝存 (2026)]] — 运用[[Institutional Displacement|制度替换]]、[[Institutional Layering|制度叠加]]、[[Institutional Drift|制度漂移]]与[[Institutional Conversion|制度转换]]机制，解释 15 至 17 世纪意大利大学在师资聘任、课程增设、要点教学与改革官治理中走向封闭僵化的过程。
+> - [[Argument_Liu_Liu_2026_EDR|刘尧和刘宝存 (2026)]] — 运用制度替换、[[Institutional Layering|制度叠加]]、[[Institutional Drift|制度漂移]]与[[Institutional Conversion|制度转换]]机制，解释 15 至 17 世纪意大利大学在师资聘任、课程增设、要点教学与改革官治理中走向封闭僵化的过程。

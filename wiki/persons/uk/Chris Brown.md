@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 21
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[School Enquiry Cycle]]"
   - "[[School Leadership]]"
   - "[[Evidence-Informed Practice]]"
+  - "[[Critical Junctures]]"
   - "[[Research Utilization]]"
   - "[[Unit of Analysis]]"
   - "[[Document]]"
@@ -44,6 +45,7 @@ related_persons:
 related_facts:
   - "[[Research Learning Communities]]"
   - "[[Achieve]]"
+  - "[[Independent Schools Initiative]]"
 related_arguments:
   - "[[Argument_Brown_2017_EducRes]]"
   - "[[Argument_Brown_Greany_2018_LPS]]"
@@ -53,7 +55,7 @@ related_instruments:
 confidence: medium
 status: draft
 created: 2026-09-02
-updated: 2026-10-30
+updated: 2026-12-20
 ---
 
 ---
@@ -70,8 +72,8 @@ updated: 2026-10-30
 
 ---
 
-> [!timeline] 生平与关键节点
-> - **2010s 前期** 任教于 UCL 伦敦大学学院教育学院学习与领导力系，专注研究英格兰自主学校体系中的[[Research Utilization\|研究利用]]机制与[[Research Learning Communities\|研究学习共同体]]（RLC）实践。
+> [!timeline] 生平与[[Critical Junctures|关键节点]]
+> - **2010s 前期** 任教于 UCL 伦敦大学学院教育学院学习与领导力系，专注研究英格兰[[Independent Schools Initiative|自主学校]]体系中的[[Research Utilization\|研究利用]]机制与[[Research Learning Communities\|研究学习共同体]]（RLC）实践。
 > - **2015** 主编出版经典著作《Leading the Use of Research & Evidence in Schools》，奠定其在循证[[School Leadership\|学校领导力]]领域的权威地位。
 > - **2017** 与 [[Kim Schildkamp]] 及 Mireille D. Hubers 合作在《Educational Research》发表理论奠基论文，提出整合校本数据与研究证据的“证据知情学校与教师改进”（[[School Enquiry Cycle\|ESTI]]）模型。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, pp. 154–172)]]
 > - **2020 至今** 担任杜伦大学教育学教授，领导多项跨国关于教师网络与证据知情政策的大规模[[Experimental Research\|实验研究]]。

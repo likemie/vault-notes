@@ -21,20 +21,21 @@ tags:
   - theme/educational-evaluation
 related_concepts:
   - "[[Important World Education Center]]"
+  - "[[Leading Country in Education]]"
   - "[[Evaluation Research]]"
-  - "[[Discourse]]"
   - "[[Unit of Analysis]]"
   - "[[Paradigm]]"
+  - "[[Network Centrality]]"
   - "[[Soft Power]]"
+  - "[[Discourse]]"
   - "[[Public Diplomacy]]"
   - "[[Variable]]"
   - "[[Literature Search]]"
-  - "[[Regionness]]"
   - "[[Transnational Education]]"
   - "[[Document]]"
-  - "[[Global Educational Discourse]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[International Education]]"
+  - "[[Critical Junctures]]"
   - "[[Instrumental Rationality]]"
   - "[[Study Abroad]]"
   - "[[Technology Transfer]]"
@@ -43,22 +44,21 @@ related_concepts:
   - "[[Student Mobility]]"
   - "[[International Branch Campus]]"
   - "[[Clustering Coefficient]]"
-  - "[[Global Education]]"
-  - "[[Academicity]]"
   - "[[International Large-Scale Assessments]]"
   - "[[International Education Hubs]]"
   - "[[Knowledge Production]]"
+  - "[[Global Education]]"
   - "[[Alienation]]"
 related_theories:
   - "[[World-Systems Theory]]"
   - "[[Path Dependence]]"
 related_methods:
-  - "[[Combined Weighting AHP-EWM]]"
   - "[[Network Analysis]]"
   - "[[Delphi Technique]]"
   - "[[Entropy Weight Method]]"
   - "[[Analytic Framework]]"
   - "[[Case Study]]"
+  - "[[Combined Weighting AHP-EWM]]"
 related_instruments: []
 related_persons:
   - "[[Immanuel Wallerstein]]"
@@ -74,7 +74,6 @@ related_facts:
   - "[[Quacquarelli Symonds]]"
   - "[[Times Higher Education World University Rankings]]"
   - "[[Academic Ranking of World Universities]]"
-  - "[[Education International]]"
   - "[[Dimensions]]"
   - "[[EU]]"
   - "[[Scopus]]"
@@ -83,7 +82,6 @@ related_facts:
   - "[[UNESCO UNEVOC]]"
   - "[[Erasmus Programme]]"
   - "[[Global Partnership for Education]]"
-  - "[[Kendall Square]]"
   - "[[PISA]]"
   - "[[European Commission]]"
   - "[[Development Assistance Committee]]"
@@ -103,7 +101,7 @@ title: "Argument_Ding_Gu_2026_EDR"
 argument_key: "Argument_Ding_Gu_2026_EDR"
 argument_display_title: "以国际影响力为核心的世界重要教育中心评价：理论框架与指标设计"
 argument_kind: "journal-article"
-argument_related_count: 65
+argument_related_count: 63
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -117,15 +115,15 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 在全球教育格局加速重构、大国战略博弈日趋激烈的背景下，2023 年 5 月中共中央政治局第五次集体学习明确提出“有效利用世界一流教育资源和创新要素，使我国成为具有强大影响力的[[Important World Education Center|世界重要教育中心]]”（习近平, 2025, p. 221）；《[[Outline of Building a Leading Education Nation 2024-2035|教育强国建设规划纲要（2024—2035 年）]]》进一步确立到 2027 年具有全球影响力的[[Important World Education Center|世界重要教育中心]]建设迈上新台阶、到 2035 年建成教育强国的阶段目标，要求世界重要教育中心建设与国家整体发展战略深度融合，发挥教育支撑科技自立自强、经济高质量发展与国家外交大局的衍生功能（顾明远, 2025, p. 4）。既有[[Evaluation Research|评价研究]]却普遍与教育强国评价高度雷同，将指标视作孤立静态清单，默认单一趋同的最优标准，并忽视教育的外部战略价值。核心问题在于：世界重要教育中心区别于教育强国的学理本质是什么？如何以国际影响力为核心构建揭示影响力生成机制的理论框架与核心指标体系，使其承担国际比较诊断、多尺度战略布局与政策牵引监测功能？
+> 在全球教育格局加速重构、大国战略博弈日趋激烈的背景下，2023 年 5 月中共中央政治局第五次集体学习明确提出“有效利用世界一流教育资源和创新要素，使我国成为具有强大影响力的[[Important World Education Center|世界重要教育中心]]”（习近平, 2025, p. 221）；《[[Outline of Building a Leading Education Nation 2024-2035|教育强国建设规划纲要（2024—2035 年）]]》进一步确立到 2027 年具有全球影响力的[[Important World Education Center|世界重要教育中心]]建设迈上新台阶、到 2035 年建成[[Leading Country in Education|教育强国]]的阶段目标，要求世界重要教育中心建设与国家整体发展战略深度融合，发挥教育支撑科技自立自强、经济高质量发展与国家外交大局的衍生功能（顾明远, 2025, p. 4）。既有[[Evaluation Research|评价研究]]却普遍与教育强国评价高度雷同，将指标视作孤立静态清单，默认单一趋同的最优标准，并忽视教育的外部战略价值。核心问题在于：世界重要教育中心区别于教育强国的学理本质是什么？如何以国际影响力为核心构建揭示影响力生成机制的理论框架与核心指标体系，使其承担国际比较诊断、多尺度战略布局与政策牵引监测功能？
 
 > [!claim] 核心主张
-> 世界重要教育中心本质上是在全球教育网络中取得中心位置的教育强国，其评价重心应从衡量本国综合实力的强转向考察全球网络关系形态的中心性。围绕国际影响力构建由吸引力、辐射力与[[Discourse|话语]]权递进展开，且每维内设基础支撑层、核心表征层与战略延伸层的三维递进、三层嵌套评价框架及三位九格核心指标矩阵，配合分层乘数合成、战略递进赋权、[[Combined Weighting AHP-EWM|主客观组合赋权]]与时间序列动态校准，能够摒弃简单的总分较量与全面领先思维，为中国在多中心全球教育格局中建设具有不可替代性的特色化世界重要教育中心提供理论工具与政策参考。
+> 世界重要教育中心本质上是在全球教育网络中取得中心位置的教育强国，其评价重心应从衡量本国综合实力的强转向考察全球网络关系形态的中心性。围绕国际影响力构建由吸引力、辐射力与话语权递进展开，且每维内设基础支撑层、核心表征层与战略延伸层的三维递进、三层嵌套评价框架及三位九格核心指标矩阵，配合分层乘数合成、战略递进赋权、主客观组合赋权与时间序列动态校准，能够摒弃简单的总分较量与全面领先思维，为中国在多中心全球教育格局中建设具有不可替代性的特色化世界重要教育中心提供理论工具与政策参考。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 以主权国家为基本[[Unit of Analysis|分析单元]]（城市、顶尖高校与区域教育集群作为重要载体）的世界重要教育中心评价[[Paradigm|范式]]、理论框架与指标矩阵。
 > - **张力** 传统教育强国内向化规模排名与单线趋同逻辑，与多中心全球教育网络中以跨境要素流动、理念制度扩散和规则议程塑造为核心的关系性中心评价逻辑之间的范式分歧。
-> - **贡献** 整合[[World-Systems Theory|世界体系理论]]、社会网络中心性框架与[[Soft Power|软实力]]理论，提出三维递进、三层嵌套中层分析模型、四项指标遴选原则、三位九格核心指标矩阵以及四类结构节点与三类动态中心诊断谱系。
+> - **贡献** 整合[[World-Systems Theory|世界体系理论]]、[[Network Centrality|社会网络中心性]]框架与[[Soft Power|软实力]]理论，提出三维递进、三层嵌套中层分析模型、四项指标遴选原则、三位九格核心指标矩阵以及四类结构节点与三类动态中心诊断谱系。
 
 ---
 
@@ -134,7 +132,7 @@ issuing_organization: ""
 > |----------|----------|
 > | **世界体系理论**<br>[[World-Systems Theory]] | 从宏观层面揭示中心、半边缘与边缘的地理及职能劳动分工，说明中心优势源于国家机器、垄断权力与有利贸易条件所保障的制度能力，借此推动资源从边缘流向中心并维持支配地位（Wallerstein, 2011, pp. 15–16, 349–350）。 |
 > | **世界城市与贸易网络中心观**<br>World City & Trade Network Centrality | 将结构中心分析下沉至城市节点控制职能、交错节点跨境连接与国际贸易网络桥梁作用，证实中心地位取决于主体与外部系统的跨境关系形态（Friedmann, 1986; Taylor, 2001; De Benedictis & Tajoli, 2011）。 |
-> | **社会网络中心性框架**<br>[[Network Analysis]] | 在中观层面将抽象中心性转化为度中心性、接近中心性与中介中心性三类可观测测度，分别锚定世界教育中心的吸引力、辐射力与话语权（Freeman, 1978）。 |
+> | **社会网络中心性框架**<br>[[Network Analysis]] | 在中观层面将抽象中心性转化为度中心性、接近中心性与中介中心性三类可观测测度，分别锚定世界教育中心的吸引力、辐射力与[[Discourse\|话语]]权（Freeman, 1978）。 |
 > | **软实力理论**<br>[[Soft Power]] | 在功能层面将软实力界定为依托文化、政治价值观与外交政策吸引他者、塑造他者偏好的能力，说明教育交流作为[[Public Diplomacy\|公共外交]]第三维度如何将跨境流量转化为规则化、合法化的制度性话语权（Nye, 2008）。 |
 
 > [!warrant]- 理论如何支撑论证
@@ -153,7 +151,7 @@ issuing_organization: ""
 > [!sample-panel]- 评价对象、文献检索与数据库快照
 > | 维度 | 构成与范围 |
 > |------|------------|
-> | **分析单元与尺度** | 以主权国家为基本评价单元；城市、大学与[[Regionness\|区域性]]教育集群作为国家形成全球教育影响力的重要载体，支持国家—城市—大学多尺度诊断。 |
+> | **分析单元与尺度** | 以主权国家为基本评价单元；城市、大学与区域性教育集群作为国家形成全球教育影响力的重要载体，支持国家—城市—大学多尺度诊断。 |
 > | **文献检索范围** | 选取世界重要教育中心、全球教育枢纽、教育国际影响力、教育中心评价指标等关键词，检索中文社会科学引文索引（Chinese Social Sciences Citation Index, CSSCI）期刊及 [[Web of Science]] 核心合集文献。 |
 > | **核心公开数据源** | 涵盖[[UNESCO\|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）统计研究所与[[Global Education Monitoring Report\|全球教育监测报告]]、[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）[[Education at a Glance\|教育概览]]与债权人报告系统、科睿唯安、爱思唯尔、[[OpenAlex]]、世界知识产权组织（World Intellectual Property Organization, WIPO）、联合国贸易和发展会议（United Nations Conference on Trade and Development, UNCTAD）、[[Transnational Education\|跨境教育]]研究团队（Cross-Border Education Research Team, C-BERT）等权威公开平台。 |
 > | **论证校准机制** | 围绕理论框架与指标集开展三轮专家研讨论证，形成开放式、方向性核心指标框架。 |
@@ -184,7 +182,7 @@ issuing_organization: ""
 > | 研究路径 | 代表[[Document\|文献]] | 核心关注与指标偏好 | 遗留的共性局限 |
 > |---|---|---|---|
 > | **功能主义资源实力视角** | 刘宝存和庞若洋 (2024)；高书国 (2025)；黄宝印和原珂 (2025) | 聚焦教育系统自身运行逻辑，强调教育规模、质量与直接贡献，多采用经济学与科技统计类硬指标 | 维度孤立静态，未揭示指标间动态交互，且与教育强国评价模型高度雷同 |
-> | **规则制定与话语权视角** | 涂端午等 (2024)；王定华 (2025) | 跳出单纯资源比较框架，关注国际规则制定能力与[[Global Educational Discourse\|全球教育话语]]权核心价值 | 仍默认单一趋同最优模板，对教育服务国家外交与全球治理的外部战略衍生价值刻画不足 |
+> | **规则制定与话语权视角** | 涂端午等 (2024)；王定华 (2025) | 跳出单纯资源比较框架，关注国际规则制定能力与全球教育话语权核心价值 | 仍默认单一趋同最优模板，对教育服务国家外交与全球治理的外部战略衍生价值刻画不足 |
 
 > [!example] 指标错配反例：毛入学率何以偏离中心性测度
 > 既有世界重要教育中心评价模型普遍纳入毛入学率指标。从测度本质看，毛入学率衡量的是一国国内教育的普及程度，反映本国公民接受教育的机会规模，属于典型的内向化指标，与该国教育体系对国际社会的吸引力缺乏直接关联。将其纳入中心评价模型，会导致评价结果退化为一般意义上的国内教育发展水平排名，难以真实捕捉世界重要教育中心的跨境关系特征。
@@ -218,7 +216,7 @@ issuing_organization: ""
 > [!case] 概念辨析案例：芬兰反例、民族国家型中心与多中心历史转向
 > - **芬兰反例（能力基础与关系实现的分离）** 芬兰以优质均衡的教育体系著称，称之为教育强国并无争议，却因未在全球教育网络中形成大规模跨国要素汇聚与规则引领地位，难以被称为世界重要教育中心。该反例直接印证教育强国与世界重要教育中心属于必要非充分关系。
 > - **民族国家型中心的同频共时特征** 民族国家型世界教育中心的形成具备国家规划引领与加速赶超两大特征，同本国经济中心、科技中心与人才中心的形成保持同频共时（徐辉等, 2026, p. 6）。以国家为基本分析单元考察教育中心，须跳出教育系统内部与单纯[[International Education|国际教育]]交往，追踪其如何充当连接国内教育体系与全球科技、人才及治理网络的战略枢纽。
-> - **从单中心垄断向多中心弥散的历史转向** 区别于 19 世纪至 20 世纪初全球高等教育高度集中于少数西方国家的单中心垄断形态，当代世界教育格局呈现显著的多中心化、网络化与区域化趋势，整体由单中心垄断型向多中心弥散型演变（徐辉等, 2026, p. 3）。不同国家与城市可在不同领域、区域与层级并行扮演重要教育中心角色，这既贴合全球教育网络现实，也为中国在多中心体系中争取关键节点位置预留了理论空间。
+> - **从单中心垄断向多中心弥散的历史转向** 区别于 19 世纪至 20 世纪初全球高等教育高度集中于少数西方国家的单中心垄断形态，当代世界教育格局呈现显著的多中心化、网络化与区域化趋势，整体由单中心垄断型向多中心弥散型演变（徐辉等, 2026, p. 3）。不同国家与城市可在不同领域、区域与层级并行扮演重要教育中心角色，这既贴合全球教育网络现实，也为中国在多中心体系中争取[[Critical Junctures|关键节点]]位置预留了理论空间。
 
 > [!feature] 世界重要教育中心界定的三项核心判据
 > - **关系性位置** 评价焦点锁定在全球教育网络中的结构位置，超越对本国教育成就的孤立盘点。
@@ -304,7 +302,7 @@ issuing_organization: ""
 > |---|---|---|---|
 > | **顶尖教育平台支撑力** | 世界顶尖高校加权规模 | [[Quacquarelli Symonds\|夸夸雷利·西蒙兹]]（Quacquarelli Symonds, QS）世界大学排名、[[Times Higher Education World University Rankings\|泰晤士世界大学排名]]、软科[[Academic Ranking of World Universities\|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）等及细分指标得分 | 基于高校在顶尖区间的分布，根据排名位置赋予递减权重后进行加权求和 |
 > | **顶尖教育平台支撑力** | 世界顶尖学科加权规模 | QS 世界大学学科排名、软科世界一流学科排名（Global Ranking of Academic Subjects, GRAS）、基本科学指标数据库（Essential Science Indicators, ESI）学科排名 | 统计各国进入顶尖区间的学科数量，对排名更靠前的学科赋予更高权重进行求和 |
-> | **国际高端要素汇聚度** | 国际学生占有规模与来源国多样性 | UNESCO 统计研究所、OECD《教育概览》、[[Education International\|国际教育协会]]（Institute of International Education, IIE）《门户开放：国际教育交流报告》 | 规模：国际学生数除以全球国际学生总数，可按攻读学位层级加权；多样性：香农熵测算 |
+> | **国际高端要素汇聚度** | 国际学生占有规模与来源国多样性 | UNESCO 统计研究所、OECD《教育概览》、国际教育协会（Institute of International Education, IIE）《门户开放：国际教育交流报告》 | 规模：国际学生数除以全球国际学生总数，可按攻读学位层级加权；多样性：香农熵测算 |
 > | **国际高端要素汇聚度** | 国际顶尖学者占有规模与来源国多样性 | 科睿唯安高被引科学家（Highly Cited Researchers, HCR）、斯坦福大学全球前 2% 顶尖科学家、OpenAlex 作者或作品数据库、各国科学院外籍院士名单 | 规模：该国顶尖学者数除以全球顶尖学者总数；多样性：香农熵测算 |
 > | **国际高端要素汇聚度** | 境外教育投资流入规模 | UNCTAD、各国央行或统计局、国际金融数据库、OECD 外国直接投资（Foreign Direct Investment, FDI）数据库 | 教育领域的境外直接投资流入额 |
 > | **国际高端要素汇聚度** | 国际科研合作项目流入金额 | [[Dimensions]] 科研资助数据库、Web of Science 基金资助索引数据库 | 获得境外政府、国际组织及跨国企业科研资助总额 |
@@ -328,9 +326,9 @@ issuing_organization: ""
 > | 理论指标 | 观测点 | 可及数据源 | 可参考的计算方法 |
 > |---|---|---|---|
 > | **全球教育治理知识储备力** | 主要国际组织旗舰教育报告参与撰写情况 | 各报告目录页（作者及职务列）、致谢与专家名单、OECD/UNESCO 专家顾问组技术咨询组成员名单、领英职业档案 | 从报告中提取主要作者与致谢专家名单，根据附属机构所在国判定国别归属，按国别统计参与人次，可根据在团队中的影响力加权 |
-> | **全球教育治理知识储备力** | 主要国际组织旗舰教育报告引用该国研究成果情况 | OECD 在线图书馆、UNESCO《全球教育监测报告》（[[Global Education]] Monitoring Report, GEM Report）系列、[[Google Scholar\|谷歌学术]]/Scopus 逆向检索与身份核实 | 提取报告中所有[[Academicity\|学术性]]参考文献（剔除统计数据库引用），按 DOI 或标题匹配作者国别，计算一国被引作者人次及其在研究型引用中的占比 |
+> | **全球教育治理知识储备力** | 主要国际组织旗舰教育报告引用该国研究成果情况 | OECD 在线图书馆、UNESCO《全球教育监测报告》（Global Education Monitoring Report, GEM Report）系列、[[Google Scholar\|谷歌学术]]/Scopus 逆向检索与身份核实 | 提取报告中所有学术性参考文献（剔除统计数据库引用），按 DOI 或标题匹配作者国别，计算一国被引作者人次及其在研究型引用中的占比 |
 > | **全球教育治理知识储备力** | 拥有国际组织教育部门正式技术伙伴与协作机构数量 | UNESCO 全球教育联盟（Global Education Coalition, GEC）成员名单、UNESCO 国际职业技术教育与培训中心（UNESCO [[UNESCO UNEVOC\|International Centre for Technical and Vocational Education and Training]], UNESCO-UNEVOC）网络名录、世界数字教育联盟（World Digital Education Alliance, WDEA）、大学结对与联网计划（University Twinning and Networking Programme, UNITWIN）数据库、UNESCO 教席计划数据库、伊拉斯谟＋计划（[[Erasmus Programme\|Erasmus+]]）等区域性伙伴数据库、[[Global Partnership for Education\|全球教育伙伴关系]]（Global Partnership for Education, GPE）年报 | 正式技术伙伴规模为一国参与上述联盟或网络中正式机构的绝对数量；伙伴多样性按研究机构、企业、非政府组织与多边组织分类统计；全球占比为该国机构数占网络全球总机构数百分比 |
-> | **规则共制与关键岗位任职度** | 在主要国际组织教育部门中担任高级职务人次 | 联合国系统行政首长协调理事会（United Nations System Chief Executives Board for Coordination, CEB）人力资源统计、纽约大学国际合作中心（Center on International Cooperation, [[Kendall Square\|CIC]]）发布的联合国高层人事任命概览、各组织官网高级管理团队页及新闻稿 | 从官方来源提取高级职员名单，根据国籍判定国别归属，按国别统计人次，可根据管理职级加权 |
+> | **规则共制与关键岗位任职度** | 在主要国际组织教育部门中担任高级职务人次 | 联合国系统行政首长协调理事会（United Nations System Chief Executives Board for Coordination, CEB）人力资源统计、纽约大学国际合作中心（Center on International Cooperation, CIC）发布的联合国高层人事任命概览、各组织官网高级管理团队页及新闻稿 | 从官方来源提取高级职员名单，根据国籍判定国别归属，按国别统计人次，可根据管理职级加权 |
 > | **规则共制与关键岗位任职度** | 在国际评估框架、质量保障标准、学历资格框架中担任主要起草工作人次 | OECD 在线图书馆报告附录、[[International Large-Scale Assessments\|国际大规模评估]]门户（International Large-Scale Assessment Gateway, ILSA-Gateway）、[[PISA\|国际学生评估项目]]（Programme for International Student Assessment, PISA）专家库、欧洲职业培训发展中心（European Centre for the Development of Vocational Training, Cedefop）官网、[[European Commission\|欧盟委员会]]专家库 | 提取技术报告起草专家组或顾问团名单，根据所在机构国别判定归属，按国别统计人次，可根据在团队中的影响力加权 |
 > | **规则共制与关键岗位任职度** | 承载主要国际教育组织秘书处、全球数据库、国际教育治理平台或长期技术中心数量 | 国际协会联盟（Union of International Associations, UIA）《国际组织年鉴》、UNITWIN、UNESCO 教席计划、UNESCO-UNEVOC 网络名录、GPE 数据、OECD 中心列表 | 统计一国境内承载的主要国际教育组织秘书处、全球数据库、长期技术中心或治理平台数量 |
 > | **全球教育议题塑造与公共产品供给度** | 教育领域官方发展援助的年度支出总额及受援国覆盖面 | OECD 债权人报告系统（Creditor Reporting System, CRS）数据库（项目级援助）、UNESCO GEM Report 援助表格 | 按援助国筛选教育官方发展援助（Official Development Assistance, ODA）拨款总额，统计有实际拨款的受援国数量，计算该国 ODA 占[[Development Assistance Committee\|发展援助委员会]]（Development Assistance Committee, DAC）总教育援助比例 |
@@ -390,7 +388,7 @@ issuing_organization: ""
 
 > [!finding-cards] 核心发现
 > 1. **从强到中心的概念重估** 世界重要教育中心是在全球教育网络中取得中心位置的教育强国，教育强国是其必要非充分条件，评价焦点须由国内综合实力转向跨境网络关系形态与外部效能。
-> 2. **三维递进、三层嵌套框架与三位九格指标矩阵** 整合世界体系理论、社会网络三类中心性与软实力理论，围绕吸引力、辐射力与话语权内嵌基础支撑、核心表征与战略延伸三层，以四项优先原则、立体乘数合成、主客观组合赋权与时间序列校准克服静态清单与短期流量失真。
+> 2. **三维递进、三层嵌套框架与三位九格指标矩阵** 整合世界体系理论、社会网络三类中心性与软实力理论，围绕吸引力、辐射力与话语权内嵌基础支撑、核心表征与战略延伸三层，以四项优先原则、立体乘数合成、[[Combined Weighting AHP-EWM|主客观组合赋权]]与时间序列校准克服静态清单与短期流量失真。
 > 3. **结构化诊断与不可替代性战略路径** 通过四类结构节点与三类动态中心诊断谱系取代总分排名竞赛，发挥国际比较诊断、多尺度仪表盘与跨部门政策牵引功能，指引中国以高端循环、外溢导向公共产品供给与特色学科集群建设不可替代的世界重要教育中心。
 
 ---
@@ -398,15 +396,15 @@ issuing_organization: ""
 > [!citation-card] 世界重要教育中心的关系性本质
 > 世界重要教育中心，本质上是在全球教育网络中取得中心位置的教育强国。评价世界重要教育中心，关键在于考察其在全球教育网络中形成的关系形态，评估其在全球教育体系中的“中心性”。
 >
-> *An important world education center is essentially a leading country in education that has secured a central position in the global education network. The key to evaluating such a center lies in exploring the relationships it has developed in the global education network and assessing its "centrality" in the global education system.*
+> *An important world education center is essentially a leading country in education that has secured a central position in the [[Global Education|global education]] network. The key to evaluating such a center lies in exploring the relationships it has developed in the global education network and assessing its "centrality" in the global education system.*
 
 > [!citation-card] 话语权的制度化升级与隐性结构影响
 > 话语权的本质是制度性影响，不能简单等同为“机构性参与”。即便一国在某些时期退出部分政府间组织或减少多边平台参与，只要其持续塑造着全球教育议程的基础架构，其话语权便依然存在甚至可能以更隐蔽、更结构化的方式发挥作用。
 >
 > *The essence of discourse power is institutional influence and cannot be simply equated with institutional participation. Even if a country withdraws from certain intergovernmental organizations or reduces multilateral participation during certain periods, its discourse power persists—and may operate in more subtle and structural ways—so long as it continues to shape the underlying architecture of the global education agenda.*
 
-> [!citation-card] 从总分较量转向差[[Alienation|异化]]不可替代性
-> 该评价指标体系可发挥国际比较诊断、多尺度战略布局与政策牵引监测等功能，但应摒弃简单的“总分较量”和“全面领先”战略思维，而更加关注评价对象在具体维度上的差异化结构特征，进而为中国在多中心格局中建设具有不可替代性的特色化世界重要教育中心提供理论工具与政策参考。
+> [!citation-card] 从总分较量转向差异化不可替代性
+> 该评价指标体系可发挥国际比较诊断、多尺度战略布局与政策牵引监测等功能，但应摒弃简单的“总分较量”和“全面领先”战略思维，而更加关注评价对象在具体维度上的差[[Alienation|异化]]结构特征，进而为中国在多中心格局中建设具有不可替代性的特色化世界重要教育中心提供理论工具与政策参考。
 >
 > *This evaluation indicator system can help to perform functions, such as international comparison diagnosis, multi-scale strategic layout, and policy guidance monitoring, but we should abandon a simplistic idea of "competition over total scores" and the strategic mindset of "comprehensive leadership," and pay more attention to the differentiated structures of evaluated entities in specific dimensions, thereby providing theoretical tools and a policy reference for China's building a distinctive and irreplaceable important world education center in a multi-center landscape.*
 

@@ -11,7 +11,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 8
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -22,6 +22,7 @@ tags:
   - theme/innovation-policy
 related_concepts:
   - "[[Alienation]]"
+  - "[[Network Centrality]]"
   - "[[EST Integrated Development]]"
   - "[[Construct]]"
 related_theories:
@@ -69,7 +70,7 @@ updated: 2026-12-20
 
 > [!finding-cards] 实施文本特征与评价
 > - **主题全要素分化** 基于 31 个省份纲要提取的 25 个政策主题[[Coefficient of Variation|变异系数]]均在 0.650 及以上，工具类与人才类主题平均变异系数并列最高（1.375），未出现强共识主题。
-> - **教育枢纽偏弱** 教育类主题在主题共现网络中的平均度中心性低于科技和人才类主题，部分教育主题（人才培养原则 T05、学术伦理培育 T22）成为孤立节点。
+> - **教育枢纽偏弱** 教育类主题在主题共现网络中的平均[[Network Centrality|度中心性]]低于科技和人才类主题，部分教育主题（人才培养原则 T05、学术伦理培育 T22）成为孤立节点。
 > - **区域均衡度非线性** 三维度配置均衡度与经济发展水平呈非线性关系，青海（0.000056）、江苏（0.173110）、宁夏（0.173205）高度均衡，山东（1.728069）、辽宁（1.145499）等经济体量较大省份出现明显偏向。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
 
 ---

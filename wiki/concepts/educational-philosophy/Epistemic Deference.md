@@ -11,7 +11,7 @@ aliases:
 summary: "社会认识论、认知伦理学与人机协同核心概念，指认知主体将外部行动者或技术系统的判断视为比自身判断更具权威性与可信度，单凭来源属性而放弃自主审思与反常证据权衡的认识论让渡状态。"
 type: concept
 domain: "educational-philosophy"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Defeater]]"
   - "[[Epistemic Friction]]"
+  - "[[Critical Junctures]]"
   - "[[Construct]]"
   - "[[Epistemic Responsibility]]"
 related_theories: []
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-22
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 （[[Epistemology|认识论]]顺从 / 认知让渡）
@@ -122,7 +123,7 @@ updated: 2026-12-12
 
 > [!claim] Veluwenkamp and Buijsman (2025); [[Argument_Jovchevski_2026_PT|Jovchevski et al. (2026)]]
 > **以反思摩擦打破无条件顺从** 破除操作人员对系统的认识论顺从，不能单靠操作人员个人意愿，必须在技术交互界面嵌入结构化的[[Epistemic Friction|认识论摩擦]]：
-> 1. **反思机器（Reflection Machines）** 在关键节点引入[[Socrates|苏格拉底]]式自适应对话，迫使操作人员阐明判定依据，重塑审思所有权；
+> 1. **反思机器（Reflection Machines）** 在[[Critical Junctures|关键节点]]引入[[Socrates|苏格拉底]]式自适应对话，迫使操作人员阐明判定依据，重塑审思所有权；
 > 2. **[[Defeater|反驳型击败者]]（Rebutting Defeaters）** 主动呈现冲突数据与对立诊断，赋予操作人员直接质疑系统提示的证据手段，从架构层面恢复操作人员的认识权威与可抗辩性（Contestability）。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, pp. 20–25)]]
 
 ---

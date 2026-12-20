@@ -30,6 +30,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Summer Vacation Length]]"
   - "[[Technology Transfer Office]]"
+  - "[[Critical Junctures]]"
   - "[[Heterogeneity]]"
   - "[[San Francisco Bay Area]]"
   - "[[Technology Transfer]]"
@@ -66,14 +67,14 @@ related_instruments:
   - "[[Heilmeier Catechism]]"
 status: draft
 created: 2026-05-26
-updated: 2026-12-19
+updated: 2026-12-20
 subtype: book-chapter
 publication_type: book
 title: "Argument_Boccanfuso_Hall_2025_Alignment"
 argument_key: "Argument_Boccanfuso_Hall_2025_Alignment"
 argument_display_title: "Alignment, engagement, and public benefits"
 argument_kind: "book"
-argument_related_count: 43
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -225,7 +226,7 @@ citation_aliases:
 
 **步骤 10：美国大学的独特遗产——历史解释**
 
-美国大学体系为何特别有利于产学合作？几个关键节点(pp.11–12)：
+美国大学体系为何特别有利于产学合作？几个[[Critical Junctures|关键节点]](pp.11–12)：
 
 - **1862 年 [[Morrill Land-Grant Act of 1862|Morrill Act]]（赠地法案）** 将高等教育从精英的"精修学校"扩展为面向更多人的实践教育，专业教育成为明确目标，工程技术类大学得以建立。公共高等教育由各州主导、联邦支持的结构由此确立。
 - **1914 年 [[Smith Lever Act of 1914|Smith Lever Act]]** 在赠地大学建立农业推广服务（extension services），直接支持美国农业产业，建立起了连接研究与实际应用的制度桥梁。

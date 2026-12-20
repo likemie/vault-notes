@@ -26,7 +26,7 @@ title: "Argument_Zhang_Zhao_2026_EDR"
 argument_key: "Argument_Zhang_Zhao_2026_EDR"
 argument_display_title: "高等教育如何塑造卓越学术人才——基于1901—2025年诺贝尔奖得主的动态异质性分析"
 argument_kind: "journal-article"
-argument_related_count: 31
+argument_related_count: 32
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Effective Sample Size]]"
   - "[[Research Universities]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[Critical Junctures]]"
   - "[[Commensuration]]"
   - "[[Liberal Education]]"
   - "[[Mentorship]]"
@@ -241,7 +242,7 @@ updated: 2026-12-20
 > - **马里奥·莫利纳（Mario J. Molina）** 化学诺奖得主，博士期间的跨机构学术训练拓展了学科知识结构，促使其转换研究范式并建立独立原创研究的信心。
 
 > [!implication]- 政策启示
-> [[Internationalization of Higher Education|高等教育国际化]]政策重心宜由经历导向转向嵌入导向，关注流动的关键节点、去向层次及深度参与高水平团队与国际学术共同体的效果；同时需把本土自主培养能力置于基础位置，增强国内高校的知识生产与人才集聚能力。
+> [[Internationalization of Higher Education|高等教育国际化]]政策重心宜由经历导向转向嵌入导向，关注流动的[[Critical Junctures|关键节点]]、去向层次及深度参与高水平团队与国际学术共同体的效果；同时需把本土自主培养能力置于基础位置，增强国内高校的知识生产与人才集聚能力。
 
 > [!matrix-table] 表 2　诺奖得主的高等教育阶段学术流动性描述
 > | 阶段（学科） | 跨国学习（人数%）：未曾跨国 | 跨国学习（人数%）：跨国学习 | 跨国阶段（人次%）：本科跨 | 跨国阶段（人次%）：研究生跨 | 跨校学习（人数%）：未曾跨校 | 跨校学习（人数%）：跨校学习 | 跨校阶段（人次%）：本科跨 | 跨校阶段（人次%）：研究生跨 |

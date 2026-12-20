@@ -9,10 +9,10 @@ aliases:
 summary: "18至19世纪主导欧美教育哲学的心理学学说，主张心灵由注意力、比较力、推理力等先天官能构成，通过有秩序的心智训练实现全人智德协调发展与通识教养"
 type: concept
 domain: "educational-psychology"
-related_count: 26
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - subject/educational-philosophy
   - paradigm/humanism
@@ -20,14 +20,18 @@ tags:
   - theme/epistemology
 related_concepts:
   - "[[Epistemology]]"
+  - "[[Natural Order]]"
   - "[[General Education]]"
   - "[[Culture Générale]]"
   - "[[Empiricism]]"
   - "[[Domain Specificity]]"
+  - "[[Typicality]]"
+  - "[[Critical Junctures]]"
   - "[[Metacognition]]"
   - "[[Problem Solving]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Concept Mapping]]"
+  - "[[Instructional Psychology]]"
   - "[[Operationalization]]"
   - "[[Rote Learning]]"
   - "[[Pragmatic Paradigm]]"
@@ -48,13 +52,14 @@ related_persons:
   - "[[Victor Cousin]]"
   - "[[Johann Heinrich Pestalozzi]]"
   - "[[John Locke]]"
-related_facts: []
+related_facts:
+  - "[[Gymnasium]]"
 related_arguments:
   - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 
 ---
@@ -64,7 +69,7 @@ updated: 2026-11-15
 心灵官能心理学（Faculty Psychology），又称官能心理学或心智能力说，是 18 世纪末至 19 世纪在欧洲与北美占据主导地位的心理学与[[Epistemology|认识论]]学说。该学说假定人类的心灵（mind/soul）由若干先天的、相对分立的“官能（faculties）”（如感觉、注意力、记忆力、比较力、想象力、推理力、意志与道德情感）所构成。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 16–17, 30)]]
 
 > [!def] Faculty Psychology
-> 官能心理学主张教育的根本旨趣在于顺应心灵的自然法则，对各项心理官能展开有秩序的系统训练与陶冶（心智训练，*mental discipline*），有别于机械灌输具体的实用知识技能。它构成了 19 世纪前期比较教育先驱（如[[Marc-Antoine Jullien\|马克-安托万·朱利安]]与[[Victor Cousin\|维克多·库森]]）设计比较观察指标、规划[[General Education\|通识教育]]课程（[[Culture Générale\|普通文化]]，*culture générale*）以及追求全人体智德协调发展的心理学与认识论底色。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 16–18, 30)]]
+> 官能心理学主张教育的根本旨趣在于顺应心灵的[[Natural Order|自然法则]]，对各项心理官能展开有秩序的系统训练与陶冶（心智训练，*mental discipline*），有别于机械灌输具体的实用知识技能。它构成了 19 世纪前期比较教育先驱（如[[Marc-Antoine Jullien\|马克-安托万·朱利安]]与[[Victor Cousin\|维克多·库森]]）设计比较观察指标、规划[[General Education\|通识教育]]课程（[[Culture Générale\|普通文化]]，*culture générale*）以及追求全人体智德协调发展的心理学与认识论底色。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 16–18, 30)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指称将人类认知与道德发展理解为特定先天心智官能循序渐进觉醒与强化的心理学传统。
@@ -80,13 +85,13 @@ updated: 2026-11-15
 
 > [!boundary]- 概念边界
 > - 不等于极端感觉论[[Empiricism\|经验主义]]（Radical Sensationalism） — 感觉论（如孔狄亚克早期极端口径）倾向于将全部心智还原为单纯感觉的被动复合；而官能心理学（如拉罗米吉埃）强调注意力、比较力与推理力是心灵主动介入的主体机能。
-> - 不等于现代认知科学的[[Domain Specificity\|领域特殊性]]模块论（Domain-Specific Modularity） — 官能心理学预设官能是跨领域的“一般心智肌肉”，通过练习古典语磨练出的推理力能自由迁移至其他生活领域；而现代认知科学高度强调认知机制的领域特殊性与情境依赖性。
+> - 不等于现代认知科学的[[Domain Specificity\|领域特殊性]]模块论（Domain-Specific Modularity） — 官能心理学预设官能是跨领域的“一般心智肌肉”，通过练习古典语磨练出的推理力能自由迁移至其他生活领域；而现代认知科学高度强调认知机制的领域[[Typicality|特殊性]]与情境依赖性。
 
 ---
 
 ## 概念辨析
 
-官能心理学在思想史上处于从近代经院哲学向现代科学心理学过渡的关键节点：
+官能心理学在思想史上处于从近代经院哲学向现代科学心理学过渡的[[Critical Junctures|关键节点]]：
 
 > [!contrast-table] 概念辨析
 > | 维度 | 心灵官能心理学（Faculty Psychology） | [[Empiricism\|经验主义]]联想论（Associationism） | 现代[[Cognitive Constructivism\|认知建构主义]]（Cognitive Constructivism） |
@@ -105,7 +110,7 @@ updated: 2026-11-15
 > [!feature] 核心要素
 > - **心智官能的三元层级结构** 以法国哲学家拉罗米吉埃（Pierre Laromiguière）的体系为代表，确立理解力的三大核心基石：作为诸官能之母的首要动力**注意力（attention）**、辨别异同的**比较力（comparison/simile）**，以及进行推演判断的**推理力（reasoning）**。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, pp. 16–17)]]
 > - **心智训练与一般能力迁移原则（Mental Discipline）** 坚信特定具有高度严密形式逻辑的学科（如希腊文、拉丁文文法、欧几里得几何）能够对心智施加最强有力的“操练”，所培养出的坚韧专注与推理习惯能够无障碍地迁移至任何事务中。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, p. 30)]]
-> - **循序渐进的教学心理学秩序** 儿童心智有别于一蹴而就，教学必须由浅入深：先通过直观感觉启发注意力，进而引导其进行事物间对比与分类，最终升华至抽象推理与道德自律。
+> - **循序渐进的[[Instructional Psychology|教学心理学]]秩序** 儿童心智有别于一蹴而就，教学必须由浅入深：先通过直观感觉启发注意力，进而引导其进行事物间对比与分类，最终升华至抽象推理与道德自律。
 > - **身、心、灵三位一体的全人教化理念** 官能心理学不仅关照智力，更统领身体与道德情感；朱利安明确指出人由“身体、心灵（心智）与灵魂（道德）”三部分构成，三者之谐调开发是实现幸福与社会善治的唯一途径。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, p. 18)]]
 
 > [!logic-map]- 官能心理学[[Epistemology\|认识论]]架构与课程实践
@@ -147,7 +152,7 @@ updated: 2026-11-15
 > **课程哲学与精英心智陶冶** 阐明官能心理学如何为超越狭隘职业主义与陈旧古典经院主义的中等通识课程改革提供强有力的法哲学与课程论辩护。
 
 > [!claim] [[Victor Cousin\|Cousin, V.]]
-> **[[Culture Générale\|普通文化]]文理融通命题** 维克多·库森在考察普鲁士文理中学后论证：古典语文学与古代经典是对探究人类本性最高阶心智维度的本体磨砺，而现代自然科学与数学则是对逻辑推理与经验分析官能的最佳锻炼。因此，中等学校课程必须将古典人文学科与现代科学有机整合，以文理融通的“普通文化（*culture générale*）”全面陶冶国家官僚精英阶层的心智肌肉。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, p. 30)]]；引自 Brewer (1971:91–92)
+> **[[Culture Générale\|普通文化]]文理融通命题** 维克多·库森在考察普鲁士[[Gymnasium|文理中学]]后论证：古典语文学与古代经典是对探究人类本性最高阶心智维度的本体磨砺，而现代自然科学与数学则是对逻辑推理与经验分析官能的最佳锻炼。因此，中等学校课程必须将古典人文学科与现代科学有机整合，以文理融通的“普通文化（*culture générale*）”全面陶冶国家官僚精英阶层的心智肌肉。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, p. 30)]]；引自 Brewer (1971:91–92)
 
 > [!claim] Halls, W. D.
 > **心智训练奠定法兰西精英教育传统** 霍尔斯指出，库森基于官能心理学对中等教育课程的构想，深刻摆脱了单纯[[Pragmatic Paradigm\|实用主义]]功利诉求，将“心智训练”升华为衡量受教育者的终极文化尺度，塑造了主导法国乃至欧陆中等教育长达一个多世纪的精英主义课程[[Paradigm\|范式]]。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009, p. 30)]]；引自 Halls (1965:2)

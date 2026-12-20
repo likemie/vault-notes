@@ -6,18 +6,43 @@ aliases:
   - World Higher Education Centers
 summary: "指在特定历史时期于全球高等教育体系中居于引领地位的国家或区域集群，通常与世界科学中心和人才中心高度重合；该概念揭示大学制度演进、政府战略主导与路径依赖僵化共同塑造高等教育中心确立、分化与转移的内在机制。"
 type: concept
+domain: "higher-education"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - level/higher-education
   - theme/global-education-governance
   - theme/institutional-change
   - region/global
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Paradigm]]"
+  - "[[Knowledge Production]]"
+  - "[[Important World Education Center]]"
+  - "[[Lifelong Learning]]"
+  - "[[Discourse]]"
+  - "[[Leading Country in Education]]"
+  - "[[Research Universities]]"
+  - "[[Critical Junctures]]"
+  - "[[Alienation]]"
+  - "[[Institutional Drift]]"
+related_theories:
+  - "[[Path Dependence]]"
+  - "[[Center and Periphery in Higher Education]]"
+  - "[[Historical Institutionalism]]"
+  - "[[Theory of Gradual Institutional Change]]"
+  - "[[Institutional Logics]]"
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[University of Padua]]"
+  - "[[University of Bologna]]"
+  - "[[Outline of Building a Leading Education Nation 2024-2035]]"
+  - "[[15th Five-Year Plan]]"
+related_arguments:
+  - "[[Argument_Liu_Liu_2026_EDR]]"
 confidence: medium
 status: active
 created: 2026-12-20
@@ -27,20 +52,20 @@ updated: 2026-12-20
 ---
 
 > [!def] World Higher Education Center
-> **世界高等教育中心（World Higher Education Center, WHEC）** 指在特定历史时期内率先形成高密度大学网络、引领学科知识范式演进、汇聚跨国师生人才并对外扩散大学制度模板的国家或区域。国际历史经验显示，世界高等教育中心经历了从意大利、英国、法国、德国到美国的转移序列，且与世界科学中心、人才中心存在内在关联与高度重合，构成撬动教育、科技与人才一体化协同发展的战略支点。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> **世界高等教育中心（World Higher Education Center, WHEC）** 指在特定历史时期内率先形成高密度大学网络、引领学科知识[[Paradigm|范式]]演进、汇聚跨国师生人才并对外扩散大学制度模板的国家或区域。国际历史经验显示，世界高等教育中心经历了从意大利、英国、法国、德国到美国的转移序列，且与世界科学中心、人才中心存在内在关联与高度重合，构成撬动教育、科技与人才一体化协同发展的战略支点。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 指向高等教育系统在长时段历史演进中形成的全球知识生产枢纽、国际人才汇聚高地与大学制度输出源头。
+> - **含义** 指向高等教育系统在长时段历史演进中形成的全球[[Knowledge Production|知识生产]]枢纽、国际人才汇聚高地与大学制度输出源头。
 > - **用途** 帮助研究者跨越单一院校史或静态国别排名，从制度变迁机制解释高等教育中心确立、内部重组与衰落转移的历史规律。
 > - **边界** 历史上早期世界高等教育中心（如中世纪晚期的意大利）的辐射范围以欧洲为主，其“世界”含义带有特定历史时期的文明圈边界；当代建设语境下则与更具综合性的[[Important World Education Center|世界重要教育中心]]形成衔接。
 
 > [!citation-card|notitle] 世界高等教育中心兴衰的三重历史启示
-> 世界高等教育中心的建成需要外部冲击与制度张力相叠加的许可性条件为制度重构打开机会窗口；机会窗口开启之际，政府作为核心行动者的能动介入，是将结构性潜力转化为制度现实的关键；而路径依赖长期积累导致的制度僵化，则是中心衰败的重要诱因。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> 世界高等教育中心的建成需要外部冲击与制度张力相叠加的许可性条件为制度重构打开机会窗口；机会窗口开启之际，政府作为核心行动者的能动介入，是将结构性潜力转化为制度现实的关键；而[[Path Dependence|路径依赖]]长期积累导致的制度僵化，则是中心衰败的重要诱因。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 >
 > *Historical experience shows that the windows of opportunity opened by external shocks and institutional tensions serve as important preconditions for the building of a WHEC; the proactive leadership of the government is the key to transforming developmental potentials into institutional and educational advantages; and the institutional rigidity resulting from long-term path dependence is a major cause of the WHEC's decline.*
 
 > [!boundary]- 概念边界
-> - 区别于 [[Important World Education Center|世界重要教育中心]]：世界重要教育中心涵盖基础教育、职业教育、高等教育及终身学习在内的整体教育国际影响力与全球教育治理话语权；世界高等教育中心聚焦大学体系、学科范式创新与高层次科研人才流动，在国家教育强国战略中承担龙头作用。
+> - 区别于 [[Important World Education Center|世界重要教育中心]]：世界重要教育中心涵盖基础教育、职业教育、高等教育及[[Lifelong Learning|终身学习]]在内的整体教育国际影响力与全球教育治理[[Discourse|话语]]权；世界高等教育中心聚焦大学体系、学科范式创新与高层次科研人才流动，在国家[[Leading Country in Education|教育强国]]战略中承担龙头作用。
 > - 区别于 单纯的院校数量集聚：高校数量与经济繁荣属于结构性潜力，若缺乏稳定的财政保障、开放的师资竞争机制与学术制度创新，难以自动转化为世界高等教育中心地位。
 
 ---
@@ -49,7 +74,7 @@ updated: 2026-12-20
 > | 维度 | 世界高等教育中心 | [[Important World Education Center\|世界重要教育中心]] | [[Center and Periphery in Higher Education\|高等教育中心—边缘结构]] |
 > |------|--------|----------------|----------------|
 > | **分析重心** | 高等教育中心的历史兴衰与转移机制 | 当代全球教育网络中的综合国际影响力评价 | 全球学术体系中的不平等分工与依附关系 |
-> | **核心载体** | 大学制度、学科范式、跨国师生网络与学位体系 | 国家教育体系、城市集群、跨境办学与国际规则议程 | 顶尖研究型大学、国际学术期刊与语言霸权 |
+> | **核心载体** | 大学制度、学科范式、跨国师生网络与学位体系 | 国家教育体系、城市集群、跨境办学与国际规则议程 | 顶尖[[Research Universities\|研究型大学]]、国际学术期刊与语言霸权 |
 > | **时间维度** | 长时段历史演进与中心转移序列 | 多中心弥散格局下的动态监测与战略布局 | 殖民遗产与当代全球化下的结构再生产 |
 
 ---
@@ -79,10 +104,10 @@ updated: 2026-12-20
 ---
 
 > [!concept-proposition] 命题三｜路径依赖积累与既得利益固化引发的渐进性制度僵化导致世界高等教育中心衰落
-> **正反馈逆转与中心衰败** 阐明曾经维系中心地位的制度安排如何在长时段运行中异化为排斥创新的阻力，最终丧失知识生产与人才吸引优势。
+> **正反馈逆转与中心衰败** 阐明曾经维系中心地位的制度安排如何在长时段运行中[[Alienation|异化]]为排斥创新的阻力，最终丧失知识生产与人才吸引优势。
 
 > [!claim] 刘尧、刘宝存
-> **多维渐进变迁与封闭化危机** 制度确立后的递增收益与正反馈在稳固中心地位的同时，也孕育着利益固化风险。16 世纪下半叶至 17 世纪，面对大西洋贸易转移、政治分裂、印刷术普及以及科学学院与耶稣会学校打破知识与学位垄断的冲击，意大利大学在师资聘任上转向低成本本地化与资历递补，在课堂教学上滑向“要点教学”应试化与私教盛行，在行政管理上叠加宗教审查并出现大学改革官制度漂移。当博士会等既得利益群体坚决抵制治理改革时，大学既无力回应新知识生产需求，又难以留住顶尖学者与国际生源，首个世界高等教育中心由此走向衰落。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> **多维渐进变迁与封闭化危机** 制度确立后的递增收益与正反馈在稳固中心地位的同时，也孕育着利益固化风险。16 世纪下半叶至 17 世纪，面对大西洋贸易转移、政治分裂、印刷术普及以及科学学院与耶稣会学校打破知识与学位垄断的冲击，意大利大学在师资聘任上转向低成本本地化与资历递补，在课堂教学上滑向“要点教学”应试化与私教盛行，在行政管理上叠加宗教审查并出现大学改革官[[Institutional Drift|制度漂移]]。当博士会等既得利益群体坚决抵制治理改革时，大学既无力回应新知识生产需求，又难以留住顶尖学者与国际生源，首个世界高等教育中心由此走向衰落。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
 ---
 
@@ -112,4 +137,4 @@ updated: 2026-12-20
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Liu_Liu_2026_EDR|刘尧和刘宝存 (2026)]] — 基于历史制度主义考察 14 至 17 世纪意大利大学制度重构、分化与固化三阶段，揭示首个世界高等教育中心确立、震荡与衰落的制度逻辑及当代启示。
+> - [[Argument_Liu_Liu_2026_EDR|刘尧和刘宝存 (2026)]] — 基于历史制度主义考察 14 至 17 世纪意大利大学制度重构、分化与固化三阶段，揭示首个世界高等教育中心确立、震荡与衰落的[[Institutional Logics|制度逻辑]]及当代启示。

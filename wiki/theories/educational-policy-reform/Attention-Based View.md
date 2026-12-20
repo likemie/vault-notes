@@ -9,7 +9,7 @@ aliases:
 summary: "由 William Ocasio 在有限理性基础上提出的组织决策理论，主张决策者注意力属于稀缺资源，其分布受议题在组织结构中的位置、关联程度及制度环境塑造，并进而决定组织策略与政策议程结果。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 18
+theory_related_count: 19
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Policy Network]]"
   - "[[Discourse]]"
+  - "[[Network Centrality]]"
   - "[[Research Question]]"
   - "[[Spatial Sortings]]"
   - "[[Socioeconomic Status]]"
@@ -81,7 +82,7 @@ updated: 2026-12-20
 > 组织注意力的分布受议题在组织结构中所处位置及其关联程度影响；跨越多个子系统或政策链条的议题天然具备[[Discourse|话语]]整合功能，容易成为政策关注枢纽。在教育、科技与人才系统中，人才既是教育链条的产出，又是科技活动的启动资源，因而更容易成为省级规划文本中的注意力集聚点。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
 
 > [!example|notitle]
-> 全国 31 个省份“十五五”规划纲要的 25 个政策主题中，人才指数涵盖 8 个主题（占比 32.0%），且技能型人才培养（T10）度中心性达 0.476，高于教育类主题平均网络中心性；教育主题中 T05（人才培养原则）与 T22（学术伦理培育）度中心性为 0，处于孤立位置。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
+> 全国 31 个省份“十五五”规划纲要的 25 个政策主题中，人才指数涵盖 8 个主题（占比 32.0%），且技能型人才培养（T10）[[Network Centrality|度中心性]]达 0.476，高于教育类主题平均网络中心性；教育主题中 T05（人才培养原则）与 T22（学术伦理培育）度中心性为 0，处于孤立位置。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
 
 > [!theory-proposition] 命题二｜注意力配置的均衡程度受战略适应与资源约束共同塑造
 > 在资源有限约束下，政策制定者倾向于围绕最具比较优势或现实需求的领域集中配置注意力，致使注意力均衡度与经济发展水平呈现非线性关系。经济总量大但创新布局偏重的地区可能出现结构性失衡，而资源相对受限地区则可能维持较高的三维度均衡布局。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]

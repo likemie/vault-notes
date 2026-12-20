@@ -11,7 +11,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 14
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Grade Retention]]"
   - "[[Nationalism]]"
   - "[[Educational Level]]"
+  - "[[Critical Junctures]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-12-14
+updated: 2026-12-20
 ---
 
 ---
@@ -130,7 +131,7 @@ updated: 2026-12-14
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Uno Cygnaeus]] | 人物 | 起草 1866 年国民学校法令奠定学校硬件基础，1921 年法案完成了其未竟的强制就读法制化。 |
-> | [[Educational Level]] | 概念 | 1921 年法案是推动芬兰国民受教育年限从自发文盲消除迈向现代正规学校体系的关键节点。 |
+> | [[Educational Level]] | 概念 | 1921 年法案是推动芬兰国民受教育年限从自发文盲消除迈向现代正规学校体系的[[Critical Junctures\|关键节点]]。 |
 > | [[Kansankynttilä]] | 概念 | 义务教育法案的落实依赖大量扎根边远乡村的国民学校教师发挥文明引路人作用。 |
 > | [[Comprehensive School Reform in Finland]] | 事实 | 1970 年代综合学校改革终结了 1921 年法案奠定的六年初等与分流格局，实现了义务教育年限的延长与统一。 |
 > | [[Fennoman Movement]] | 事实 | 芬诺曼民族运动所倡导的普及母语教育理念构成了 1921 年法案的核心政治推动力。 |

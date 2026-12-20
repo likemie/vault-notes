@@ -9,7 +9,7 @@ aliases:
 summary: "周孟萱（Meng-Hsuan Chou）与托尔加·德米尔约尔（Tolga Demiryol）于2024年提出的理论构念，指新兴大国摆脱传统核心-外围依附格局，通过织密多对多跨国知识多边网络，使其在全球学术体系中的中心协调者与领军者地位实现物质实体与理念话语双重常态化的过程。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 14
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,14 +20,17 @@ tags:
   - knowledge-diplomacy
   - belt-and-road
 related_concepts:
+  - "[[Network Centrality]]"
   - "[[Construct]]"
   - "[[Discourse]]"
   - "[[Knowledge Production]]"
   - "[[Knowledge Power]]"
   - "[[Knowledge Diplomacy]]"
   - "[[Total War]]"
+  - "[[Mimesis]]"
   - "[[Heterogeneity]]"
   - "[[Outward-Oriented Internationalization]]"
+  - "[[Regionness]]"
   - "[[Counterpart Funds]]"
 related_theories:
   - "[[World-Systems Theory]]"
@@ -43,13 +46,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-20
-updated: 2026-11-03
+updated: 2026-12-20
 ---
 
 ---
 
 > [!def] Normalization through Knowledge Cooperation
-> 知识合作常态化（Normalization through Knowledge Cooperation，或称网络中心性常态化 Normalization of Network Centrality）是由周孟萱（Meng-Hsuan Chou）与托尔加·德米尔约尔（Tolga Demiryol）在解析中国外向型高等教育多边联盟战略时提出的[[Construct|理论构念]]。该概念指新兴国家摆脱传统中心-外围依附地位，通过构建并织密跨国多对多大学合作网络，使其在实体物质层面（高校的全天候在场）与理念[[Discourse|话语]]层面（以世界为中心的治理模式认同）成为全球[[Knowledge Production|知识生产]]版图中不可或缺的日常中心枢纽的过程。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1704)]]
+> 知识合作常态化（Normalization through Knowledge Cooperation，或称[[Network Centrality|网络中心性]]常态化 Normalization of Network Centrality）是由周孟萱（Meng-Hsuan Chou）与托尔加·德米尔约尔（Tolga Demiryol）在解析中国外向型高等教育多边联盟战略时提出的[[Construct|理论构念]]。该概念指新兴国家摆脱传统中心-外围依附地位，通过构建并织密跨国多对多大学合作网络，使其在实体物质层面（高校的全天候在场）与理念[[Discourse|话语]]层面（以世界为中心的治理模式认同）成为全球[[Knowledge Production|知识生产]]版图中不可或缺的日常中心枢纽的过程。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1704)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向大国通过多元多边高等教育联盟积累网络连接密度，从而消解其地缘边缘属性并巩固中心地位的动态机制。
@@ -72,7 +75,7 @@ updated: 2026-11-03
 > |------|----------------|--------------|--------------|
 > | **网络拓扑结构** | 多对多（Many-to-Many）交叠网状拓扑 | 一对多（Hub-and-Spoke）放射状辐射 | 外围向单一西方核心单向连接 |
 > | **权力运作方式** | 实体在场与关系网络密度积累 | 规则垄断与制裁威胁 | 被动采纳核心规则与模式 |
-> | **多样性容纳度** | 允许开放大众化与精英排他模式并存 | 强制推行同质化制度规范 | 机械模仿中心国家的评级体系 |
+> | **多样性容纳度** | 允许开放大众化与精英排他模式并存 | 强制推行同质化制度规范 | 机械[[Mimesis\|模仿]]中心国家的评级体系 |
 > | **最终结构形态** | 多中心全球知识网络中的日常核心枢纽 | 单一主导国家中心主义秩序 | 巩固核心-外围结构依附地位 |
 
 ---
@@ -111,7 +114,7 @@ updated: 2026-11-03
 ---
 
 > [!theory-boundary] 理论局限与适用边界
-> - **适合分析** 新兴经济体通过多边机制推动的高等教育[[Outward-Oriented Internationalization|外向型国际化]]、区域性科研合作联盟演进与多边学术网络扩张。
+> - **适合分析** 新兴经济体通过多边机制推动的高等教育[[Outward-Oriented Internationalization|外向型国际化]]、[[Regionness|区域性]]科研合作联盟演进与多边学术网络扩张。
 > - **成立条件** 发起国拥有充裕的科研[[Counterpart Funds|配套资金]]与外向型政策支持，伙伴院校具备自主参与跨国合作的学术意愿与法定资质。
 > - **解释不足** 案头[[Documentary Analysis|文献分析]]难以直接测度各成员高校对“常态化”中心地位的真实心理认同度与微观抵触情绪；对突发性地缘对抗（如制裁断联）对多边网络密度的冲击缺乏长期追踪。
 > - **不能直接推出** 不能据此断定网络中心性的常态化必然转化为国际学术规则的主导权，从网络节点在场到实质性学术引领仍取决于基础研究的原创突破水平。

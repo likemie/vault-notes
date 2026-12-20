@@ -11,7 +11,7 @@ title: "Argument_McPhail_2023_JCS"
 argument_key: "Argument_McPhail_2023_JCS"
 argument_display_title: "Knowledge and the New Zealand curriculum ‘refresh’"
 argument_kind: "journal-article"
-argument_related_count: 48
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -54,6 +54,7 @@ related_concepts:
   - "[[Community of Inquiry]]"
   - "[[Ways of Knowing]]"
   - "[[Construct]]"
+  - "[[Critical Junctures]]"
 related_theories:
   - "[[Curriculum Design Coherence Model]]"
   - "[[Social Realism]]"
@@ -81,7 +82,7 @@ sources:
 part_of: ''
 status: draft
 created: 2026-06-06
-updated: 2026-12-17
+updated: 2026-12-20
 year: 2023
 doi: "https://doi.org/10.1080/00220272.2023.2256010"
 citation_aliases:
@@ -291,7 +292,7 @@ citation_aliases:
 ---
 
 > [!warning] 自述局限
-> - **改革尚未完结** 截至 2023 年课程改革仍在进行中，多个学科文件尚未出台；虽已有充分证据评估知识转向程度，但实证细部仅以十年级末（中学第二年关键节点）的进度成果为样本。
+> - **改革尚未完结** 截至 2023 年课程改革仍在进行中，多个学科文件尚未出台；虽已有充分证据评估知识转向程度，但实证细部仅以十年级末（中学第二年[[Critical Junctures|关键节点]]）的进度成果为样本。
 > - **分析焦点的选择性** 既有考察重在揭示 *Te Mātaiaho* 中持续存在的折衷取向与认识论张力，未对全部再情境化原则展开穷尽式考察；亦主要汲取 [[Curriculum Design Coherence Model|CDCM]] 的核心认识论原则，未全面检视其具体教学设计细节。
 > - **待观察的实施问题** 后续仍有三项关键问题待检验：课程改革最终能否确立公认的知识理论根基 (Muller, 2009; Ryle, 1946; Winch, 2013)；市场新自由主义与工具主义的影响是否被实质削弱；以及在学校实施层面，地方化与国家化究竟何者占据主导。
 

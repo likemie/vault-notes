@@ -8,7 +8,7 @@ aliases:
 summary: "源于生态学与复杂系统科学的概念，指系统为维系长期稳健性、缓冲外部冲击与保留演化潜能而维持的多样化非最优化组分与备用路径；在拔尖创新人才培养中体现为“做大分母”、非指向性探索、跨学科阅读与思维留白。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -18,6 +18,7 @@ tags:
   - theory/complex-adaptive-systems
   - policy/education-reform
 related_concepts:
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Emergence]]"
   - "[[Innovation Ecosystem]]"
   - "[[Talent Diversity]]"
@@ -27,6 +28,7 @@ related_concepts:
   - "[[Learning Strategies]]"
   - "[[Variable]]"
   - "[[Non-Utilitarian Orientation]]"
+  - "[[Critical Junctures]]"
   - "[[Document]]"
   - "[[Operationalization]]"
   - "[[Heterogeneity]]"
@@ -54,7 +56,7 @@ updated: 2026-12-20
 ---
 
 > [!def] Ecological Redundancy
-> 生态冗余（Ecological Redundancy，在复杂系统语境中亦称系统冗余或冗余层）源于生态学与系统科学，指系统在短期最优效率之外保留的多样化功能组分、备用路径与缓冲资源，用以抵御外部扰动、防止级联失效并支撑长期演化。引入拔尖创新人才培养研究后，该概念指向看似与考试分数和升学指标缺乏直接关联的兴趣探索、跨学科阅读、非指向性学习以及面向广覆盖群体的“做大分母”培养布局，是提升顶尖创新人才[[Emergence|涌现]]概率与维系门控条件长期稳定的结构性资源。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 45, 50)]]
+> 生态冗余（Ecological Redundancy，在复杂系统语境中亦称系统冗余或冗余层）源于生态学与系统科学，指系统在短期最优效率之外保留的多样化功能组分、备用路径与缓冲资源，用以抵御外部扰动、防止级联失效并支撑长期演化。引入[[Top-Notch Innovative Talent|拔尖创新人才]]培养研究后，该概念指向看似与考试分数和升学指标缺乏直接关联的兴趣探索、跨学科阅读、非指向性学习以及面向广覆盖群体的“做大分母”培养布局，是提升顶尖创新人才[[Emergence|涌现]]概率与维系门控条件长期稳定的结构性资源。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, pp. 45, 50)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向[[Innovation Ecosystem|创新生态]]中超越即时绩效目标的缓冲层与多样性储备，涵盖群体层面的广基数潜能分布与个体层面的非指向性认知探索空间。
@@ -113,7 +115,7 @@ updated: 2026-12-20
 > **系统稳健性与探索冗余** 围绕局部效率最优化与长期演化韧性之间的矛盾，论证教育系统中压缩[[Non-Utilitarian Orientation|非功利探索]]为何会削弱创新生态的适应力与知识重组潜能。
 
 > [!claim] 务凯、李永鑫
-> **冗余层防范级联失效并促成意外组合** 复杂系统研究表明，过度优化并剔除冗余的结构往往高度脆弱，一旦关键节点受压便因缺乏缓冲而发生级联失效（Carlson & Doyle, 2002）。在教育生态中，持续压缩与短期绩效无直接关联的兴趣探索与跨学科阅读，虽可提升局部应试效率，却会诱发路径依赖与功能固着；相反，充分的冗余层使个体在低约束、高自由度探索中保持问题领域与认知策略的可切换性，显著增加知识重组、跨域迁移与突破性思想生成的概率（March, 1991）。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, p. 50)]]
+> **冗余层防范级联失效并促成意外组合** 复杂系统研究表明，过度优化并剔除冗余的结构往往高度脆弱，一旦[[Critical Junctures|关键节点]]受压便因缺乏缓冲而发生级联失效（Carlson & Doyle, 2002）。在教育生态中，持续压缩与短期绩效无直接关联的兴趣探索与跨学科阅读，虽可提升局部应试效率，却会诱发路径依赖与功能固着；相反，充分的冗余层使个体在低约束、高自由度探索中保持问题领域与认知策略的可切换性，显著增加知识重组、跨域迁移与突破性思想生成的概率（March, 1991）。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, p. 50)]]
 
 ---
 

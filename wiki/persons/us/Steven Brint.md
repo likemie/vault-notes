@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 15
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Modern Industrial Policy]]"
   - "[[Neoliberalism]]"
+  - "[[Critical Junctures]]"
   - "[[STEM Education]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Knowledge Production]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-11-19
 
 ---
 
-> [!timeline] 学术轨迹与关键节点
+> [!timeline] 学术轨迹与[[Critical Junctures|关键节点]]
 > - **1970s–1980s** 获得哈佛大学社会学博士学位，专注于专业社会学与教育制度理论研究。
 > - **1990s** 出版经典著作《分裂的知识分子》（*In an Age of Experts*）与《发散的道路》（*Divergent Paths*），奠定在高等教育分层与职业教育制度变迁领域的权威地位。
 > - **2000s–2010s** 任职于加利福尼亚大学河滨分校副教务长及社会学杰出教授；发起“Colleges & Universities 2000 Project”，大规模量化追踪全美四年制大学在学科设置、科研重点与组织治理上的长周期变迁。

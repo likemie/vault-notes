@@ -12,7 +12,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 30
+fact_related_count: 31
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Buen Vivir]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Leading Country in Education]]"
   - "[[School Inspection]]"
   - "[[Study Abroad]]"
   - "[[Competitiveness]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-12-18
+updated: 2026-12-20
 ---
 
 ---
@@ -78,7 +79,7 @@ updated: 2026-12-18
 ---
 
 > [!claim] 政策核心
-> 《中国教育现代化 2035》确立了到 2035 年总体实现教育现代化、迈入教育强国行列的总战略目标，以德育为先、全面发展、面向人人、终身学习、因材施教、知行合一、融合发展与共建共享为基本理念，全面部署了十项面向未来的战略性全局任务，并开创以重点区域先行先试为牵引的教育对外开放新格局。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 3)]]
+> 《中国教育现代化 2035》确立了到 2035 年总体实现教育现代化、迈入[[Leading Country in Education|教育强国]]行列的总战略目标，以德育为先、全面发展、面向人人、终身学习、因材施教、知行合一、融合发展与共建共享为基本理念，全面部署了十项面向未来的战略性全局任务，并开创以重点区域先行先试为牵引的教育对外开放新格局。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 3)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 经过十余年努力，总体实现教育现代化，使我国成为学习大国、人力资源强国和人才强国，教育综合实力和国际影响力迈入世界前列。

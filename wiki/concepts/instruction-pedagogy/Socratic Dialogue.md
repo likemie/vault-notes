@@ -10,7 +10,7 @@ aliases:
 summary: "以连续提问、澄清假设、呈现反例与暴露认知矛盾为核心的启发式教学对话策略，在哲学思辨与理科探究中作为关键言语支架促进概念重构与批判性思维发展。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 40
+related_count: 41
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Operationalization]]"
+  - "[[Critical Junctures]]"
   - "[[Epistemic Deference]]"
   - "[[Heterogeneity]]"
   - "[[Artificial Intelligence in Education]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-25
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 
 ---
@@ -176,7 +177,7 @@ updated: 2026-11-15
 > - **20 世纪中期 — 现代实践体系建构** Leonard Nelson 与 Gustav Heckmann 将苏格拉底问答改造为规范的小组研讨法，从具体生活经验出发归纳普遍原则。
 > - **1990s — 科学探究教学中的物理教育革命** Lillian McDermott 及其团队创立《物理探究》（Physics by Inquiry）模式，将苏格拉底对话[[Operationalization\|操作化]]为引导学生动手实验、破除物理迷思的核心[[Scaffolding\|教学支架]]。
 > - **2010s 至今 — [[Critical Thinking\|批判性思维]][[Meta-analysis\|元分析]]与循证指导确立** [[Argument_Abrami_2015_RER\|Abrami et al. (2015)]] 通过元分析确证其促进批判性思维的[[Effect Size\|效应量]]；[[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] 将其与在线支架并列，确立为理科[[Inquiry-Based Learning\|指导式探究]]中不可或缺的循证指导[[Paradigm\|范式]]。
-> - **2026 — 智能决策系统中的苏格拉底反思机器与[[Epistemic Friction|认识论摩擦]]** [[Argument_Jovchevski_2026_PT|Jovchevski et al. (2026)]] 提出将大语言模型配置为苏格拉底式追问[[AI Agent in Education|智能体]]（Reflection Machines），在人机决策关键节点发起不可预测的探究性追问，通过主动注入生产性[[Epistemic Friction|认识论摩擦]]抵御[[Automation Bias|自动化偏差]]与[[Epistemic Deference|认识论顺从]]，确立苏格拉底对话在现代人机认知安全防护中的核心架构价值。
+> - **2026 — 智能决策系统中的苏格拉底反思机器与[[Epistemic Friction|认识论摩擦]]** [[Argument_Jovchevski_2026_PT|Jovchevski et al. (2026)]] 提出将大语言模型配置为苏格拉底式追问[[AI Agent in Education|智能体]]（Reflection Machines），在人机决策[[Critical Junctures|关键节点]]发起不可预测的探究性追问，通过主动注入生产性[[Epistemic Friction|认识论摩擦]]抵御[[Automation Bias|自动化偏差]]与[[Epistemic Deference|认识论顺从]]，确立苏格拉底对话在现代人机认知安全防护中的核心架构价值。
 
 ---
 

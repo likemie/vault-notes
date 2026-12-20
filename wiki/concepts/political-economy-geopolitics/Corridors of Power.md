@@ -7,7 +7,7 @@ aliases:
 summary: "由 AidData 提出的空间地缘公共外交概念，指大国外交、教育援助与文化交流高度依附于关键实体基础设施、战略能源通道及经济特区，在次国家特定枢纽城市与省份形成高密度网络集聚。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Study Abroad]]"
   - "[[Transnational Education]]"
+  - "[[Critical Junctures]]"
   - "[[Unit of Analysis]]"
   - "[[Paradigm]]"
   - "[[Soft Power]]"
@@ -42,7 +43,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-12-12
 > **次国家认知分化与地缘风险** 探讨走廊高度集聚对受援国国内政治平衡与对外认知产生的反向冲击。
 
 > [!claim] Custer et al.
-> **大都市集聚与利益摩擦** 公共外交资源过度集中于首都与少数沿线枢纽大都市，导致内陆腹地与边远非走廊社区无法分享教育与经贸红利；在瓜达尔等走廊关键节点，重大基础设施推进与技能学校建设未能消除本地渔民对水资源分配和生计被边缘化的疑虑，次国家层面的利益分配不均反而使走廊前沿成为民意反弹与地缘政治博弈的高发区。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 34–36, 45–47, 73–75)]]
+> **大都市集聚与利益摩擦** 公共外交资源过度集中于首都与少数沿线枢纽大都市，导致内陆腹地与边远非走廊社区无法分享教育与经贸红利；在瓜达尔等走廊[[Critical Junctures|关键节点]]，重大基础设施推进与技能学校建设未能消除本地渔民对水资源分配和生计被边缘化的疑虑，次国家层面的利益分配不均反而使走廊前沿成为民意反弹与地缘政治博弈的高发区。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 34–36, 45–47, 73–75)]]
 
 ---
 

@@ -6,7 +6,7 @@ aliases:
 summary: "美学批判范畴，指在叔本华美学中通过刺激欲望或悬念迫使主体意志作出反应的经验属性，因扰动无意志的纯粹静观而被判定为对美感的破坏。"
 type: concept
 domain: "educational-philosophy"
-related_count: 5
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -16,6 +16,7 @@ tags:
 related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Epoché]]"
+  - "[[Aesthetic Contemplation]]"
   - "[[Disinterested Pleasure]]"
 related_persons:
   - "[[Arthur Schopenhauer]]"
@@ -24,7 +25,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-15
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -34,7 +35,7 @@ updated: 2026-12-19
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 迫使主体作出反应、向意志施压并打断无利害静观的刺激性属性。
-> - **用途** 划定纯粹审美静观与世俗好奇、功利兴趣及情感挑逗之间的界线。
+> - **用途** 划定纯粹[[Aesthetic Contemplation|审美静观]]与世俗好奇、功利兴趣及情感挑逗之间的界线。
 > - **边界** 叔本华在后文定义美时重又引入“某些对象甚至强迫我们进行客观静观”的说法，与先前对“趣味性”的排斥形成体系内自相矛盾。
 
 > [!boundary]- 概念边界

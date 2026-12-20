@@ -6,19 +6,31 @@ aliases:
 summary: "以一国教育体系综合实力及其支撑国家现代化与世界强国建设的功能为判断标准的评价性概念；聚焦教育投入、普及、人才培养、科技创新、公平与内部治理等内向能力基础，构成世界重要教育中心的必要非充分条件，二者呈能力基础与关系实现之别。"
 type: concept
 domain: "comparative-education"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/educational-evaluation
   - theme/global-education-governance
   - theme/educational-policy
   - region/china
   - region/global
-related_concepts: []
+related_concepts:
+  - "[[Important World Education Center]]"
+  - "[[Necessary and Sufficient Conditions]]"
+  - "[[Discourse]]"
+  - "[[Critical Junctures]]"
+  - "[[Network Centrality]]"
+  - "[[International Education]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[Outline of Building a Leading Education Nation 2024-2035]]"
+related_arguments:
+  - "[[Argument_Ding_Gu_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-12-20
@@ -28,7 +40,7 @@ updated: 2026-12-20
 ---
 
 > [!def] Leading Country in Education
-> **教育强国（Leading Country in Education）** 指以一国教育体系的综合实力以及支撑本国现代化、助推国家成为世界强国的功能性能力为核心评判标准的评价性概念。该概念主要以主权国家为统计与评估单元，着眼于教育投入、教育普及、人才培养、科技创新、教育公平和治理能力等内部存量与运行品质，是建设[[Important World Education Center|世界重要教育中心]]的[[Necessary and Sufficient Conditions|必要非充分条件]]。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026, pp. 34–35)]]
+> **教育强国（Leading Country in Education）** 指以一国教育体系的综合实力以及支撑本国现代化、助推国家成为世界强国的功能性能力为核心评判标准的评价性概念。该概念主要以主权国家为统计与评估单元，着眼于教育投入、教育普及、人才培养、科技创新、教育公平和治理能力等内部存量与运行品质，是建设[[Important World Education Center|世界重要教育中心]]的必要非[[Necessary and Sufficient Conditions|充分条件]]。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026, pp. 34–35)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向一国教育系统自身具备的综合资源实力、国民受教育机会质量以及服务本国现代化建设的整体功能效能。
@@ -41,7 +53,7 @@ updated: 2026-12-20
 > *A leading country in education is an evaluative concept judged by strength, centered on whether a nation's education system possesses robust comprehensive capacity to support national modernization and propel the country into a world power. It constitutes a necessary but insufficient condition for an important world education center, reflecting the distinction between capability foundation and relational realization.*
 
 > [!boundary]- 概念边界
-> - 区别于[[Important World Education Center|世界重要教育中心]]：教育强国侧重考察一国教育体系自身拥有什么以及对本国现代化的支撑能力；世界重要教育中心则考察教育实力在国际关系网络中转化形成的跨境吸引力、辐射力与话语权。
+> - 区别于[[Important World Education Center|世界重要教育中心]]：教育强国侧重考察一国教育体系自身拥有什么以及对本国现代化的支撑能力；世界重要教育中心则考察教育实力在国际关系网络中转化形成的跨境吸引力、辐射力与[[Discourse|话语]]权。
 > - 区别于国际中心自动转化假设：优质均衡的国内教育实力本身不会自动转化为全球中心地位，例如芬兰具备教育强国特征，却因缺乏全球尺度的要素汇聚与规则主导地位而难以归为世界重要教育中心。
 > - 区别于多尺度空间枢纽：教育强国主要以主权国家为统计单元，世界重要教育中心则同时呈现出国家全球影响与城市、大学、区域集群等多尺度枢纽形态。
 
@@ -52,9 +64,9 @@ updated: 2026-12-20
 > |------|--------|----------------|
 > | **概念属性** | 以综合实力与现代化支撑功能为准的评价性概念 | 以全球教育网络位置与国际影响力为准的关系性概念 |
 > | **核心关注** | 教育体系自身拥有何种投入、普及、质量与公平基础 | 教育实力在跨境互动中转化为何种外部效能与规则地位 |
-> | **逻辑关系** | 能力基础，构成世界重要教育中心的必要非充分条件 | 关系实现，依托强国能力基础并在全球网络中形成关键节点 |
+> | **逻辑关系** | 能力基础，构成世界重要教育中心的必要非充分条件 | 关系实现，依托强国能力基础并在全球网络中形成[[Critical Junctures\|关键节点]] |
 > | **统计与分析尺度** | 主要以主权国家为统计与评估单元 | 以国家为基本单元，兼具城市、大学与区域集群的多尺度载体 |
-> | **典型指标示例** | 毛入学率、国内教育投入、教育公平与内部治理指标 | 国际学生学者净流入、国际学术合著中介中心性、全球治理话语权 |
+> | **典型指标示例** | 毛入学率、国内教育投入、教育公平与内部治理指标 | 国际学生学者净流入、国际学术合著[[Network Centrality\|中介中心性]]、全球治理话语权 |
 
 ---
 
@@ -62,7 +74,7 @@ updated: 2026-12-20
 > - **功能性评判准则** 遵循褚宏启提出的功能关系视角，将助推本国成为世界强国作为教育强国建设的根本评判标准，强调教育系统服务国家现代化与综合国力提升的整体支撑作用。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026, p. 35)]]
 > - **六维内部实力构成** 教育强国评价聚焦教育体系自身具备的能力存量，具体涵盖教育投入、教育普及、人才培养、科技创新、教育公平和治理能力六个核心方面。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026, p. 35)]]
 > - **内向化统计特征** 常用指标多为衡量本国公民受教育机会与系统内部运行品质的内向化指标，例如毛入学率直接反映一国教育普及程度，与该国教育对国际社会的跨境吸引力缺乏直接对应关系。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026, p. 34)]]
-> - **国家战略时间锚点** 中国[[Outline of Building a Leading Education Nation 2024-2035|《教育强国建设规划纲要（2024—2035 年）》]]将到 2035 年建成教育强国确立为长期战略目标，并与到 2027 年具有全球影响力的重要教育中心建设迈上新台阶的阶段部署形成政策衔接。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026, p. 34)]]
+> - **国家战略时间锚点** 中国《[[Outline of Building a Leading Education Nation 2024-2035|教育强国建设规划纲要]]（2024—2035 年）》将到 2035 年建成教育强国确立为长期战略目标，并与到 2027 年具有全球影响力的重要教育中心建设迈上新台阶的阶段部署形成政策衔接。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026, p. 34)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -77,7 +89,7 @@ updated: 2026-12-20
 ---
 
 > [!concept-proposition] 命题一｜教育强国构成世界重要教育中心的必要非充分条件
-> **能力基础与关系实现的区分** 针对既有国际教育中心评价体系与教育强国评价高度雷同的问题，界定内部实力与外部网络位置之间的理论边界。
+> **能力基础与关系实现的区分** 针对既有[[International Education|国际教育]]中心评价体系与教育强国评价高度雷同的问题，界定内部实力与外部网络位置之间的理论边界。
 
 > [!claim] 丁瑞常、顾明远
 > **内部强与外部中心的非等价性** 既有评价常将毛入学率等内向化普及指标直接纳入世界重要教育中心模型，导致中心评价退化为一般意义上的教育实力排名。教育强国着眼于本国教育体系的综合实力与现代化支撑功能，构成了迈向世界重要教育中心的重要基础，但实力本身不会自动产生全球中心地位。芬兰拥有优质均衡的基础与高等教育体系，堪为教育强国，却因缺乏全球规模的要素汇聚、辐射扩散与规则塑造能力而难以归入世界重要教育中心。[[Argument_Ding_Gu_2026_EDR|(丁瑞常和顾明远, 2026, pp. 34–35)]]

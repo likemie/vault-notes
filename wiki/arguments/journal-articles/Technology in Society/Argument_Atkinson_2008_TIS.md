@@ -58,6 +58,8 @@ related_persons:
   - "[[Vannevar Bush]]"
   - "[[Harry S. Truman]]"
   - "[[Franklin D. Roosevelt]]"
+  - "[[Edmund Burke]]"
+  - "[[Marcel Mauss]]"
   - "[[Dwight D. Eisenhower]]"
   - "[[Richard C. Atkinson]]"
 related_facts:
@@ -66,6 +68,7 @@ related_facts:
   - "[[Academic Ranking of World Universities]]"
   - "[[National Science Foundation]]"
   - "[[EU]]"
+  - "[[University of Padua]]"
   - "[[The Royal Society]]"
   - "[[American Physical Society]]"
   - "[[American Association for the Advancement of Science]]"
@@ -99,16 +102,16 @@ sources:
 part_of:
 status: completed
 created: 2026-10-02
-updated: 2026-11-15
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Atkinson_2008_TIS"
 argument_key: "Argument_Atkinson_2008_TIS"
 argument_display_title: "Research universities: Core of the US science and technology system"
 argument_kind: "journal-article"
-argument_related_count: 69
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 72
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Technology in Society"
 book_title: ""
@@ -188,7 +191,7 @@ issuing_organization: ""
 
 > [!phase] 近代科学探索中心的历史变迁与组织依托
 > - **16–17 世纪科学革命：大学体制外的个体探索**
->   哥白尼长期担任波兰大教堂教士；第谷·布拉赫依靠丹麦国王与神圣罗马帝国皇帝的宫廷资助建立私人天文台；开普勒继承其职位成为皇家天文学家；伽利略在帕多瓦大学教授几何学与天文学，但主要研究成果多以宫廷学者身份完成；牛顿在剑桥大学虽设立数学讲席，但其力学与光学成果主要通过伦敦[[The Royal Society|皇家学会]]（1660 年成立）进行交流发表。大学在科学革命中并非[[Knowledge Production|知识生产]]的中心。
+>   哥白尼长期担任波兰大教堂教士；第谷·布拉赫依靠丹麦国王与神圣罗马帝国皇帝的宫廷资助建立私人天文台；开普勒继承其职位成为皇家天文学家；伽利略在[[University of Padua|帕多瓦大学]]教授几何学与天文学，但主要研究成果多以宫廷学者身份完成；牛顿在剑桥大学虽设立数学讲席，但其力学与光学成果主要通过伦敦[[The Royal Society|皇家学会]]（1660 年成立）进行交流发表。大学在科学革命中并非[[Knowledge Production|知识生产]]的中心。
 > - **18 世纪启蒙时代：皇家学术学会与科学院兴起**
 >   科学研究与探索的主要阵地逐步转移至享有国家特许的专门机构，如巴黎皇家科学院（1666）与柏林科学院（1700）；美洲大陆亦由本杰明·[[Michael Fullan|富兰]]克林于 1743 年创立美国哲学会（American Philosophical Society, [[American Physical Society|APS]]），约翰·亚当斯于 1780 年创立美国艺术与科学院（American Academy of Arts and Sciences, [[American Association for the Advancement of Science|AAAS]]），为科学家与社会贤达提供研讨平台。
 > - **19 世纪初普鲁士改革：洪堡模式确立教学与科研统一原则**
@@ -233,7 +236,7 @@ issuing_organization: ""
 1940 年 6 月[[Franklin D. Roosevelt|罗斯福总统]]设立国家国防研究委员会（National Defense Research Committee, NDRC），并在 1941 年升格为[[Office of Scientific Research and Development|战时科学研究与开发办公室]]（[[Office of Scientific Research and Development|OSRD]]），由万尼瓦尔·布什领衔，哈佛[[Grandes Ecoles|大学校]]长科南特、麻省理工学院（Massachusetts Institute of Technology, MIT）校长康普顿及贝尔实验室总裁朱厄特协同执掌。
 
 > [!proc] 战时科研动员向常态科研体系转化的机制推进
-> 1. **开创联邦政府与大学科研合同资助机制** [[Office of Scientific Research and Development|OSRD]] 改变了以往政府自建实验室的旧规，直接与大学签订研发合同，设立MIT [[MIT Radiation Laboratory|辐射实验室]]（Rad Lab，雷达攻关）与芝加哥大学冶金实验室（原子核链式反应），加利福尼亚大学伯克利分校主持洛斯阿拉莫斯实验室研发原子弹。
+> 1. **开创联邦政府与大学科研合同资助机制** [[Office of Scientific Research and Development|OSRD]] 改变了以往政府自建实验室的旧规，直接与大学签订研发合同，设立MIT [[MIT Radiation Laboratory|辐射实验室]]（Rad Lab，雷达攻关）与芝加哥大学冶金实验室（原子核链式反应），加利福尼亚大学[[Edmund Burke|伯克]]利分校主持洛斯阿拉[[Marcel Mauss|莫斯]]实验室研发原子弹。
 > 2. **战时知识储备消耗倒逼自主基础研究供给** 战前美国工业界主要依赖欧洲学界的理论成果进行应用转化；欧洲在二战中的严重破坏促使美国决策层认识到必须依托本土大学建立基础研究供给源泉。
 > 3. **[[Pool of Knowledge|知识池隐喻]]确立基础研究的公共品属性** 布什提出[[Pool of Knowledge|知识池理论]]（Pool of Knowledge）：基础科学如同知识蓄水池，为工业创新提供活水；企业因研究成果具有公开性与非排他性而缺乏投资动力，必须由联邦政府作为公共品予以全额资助。
 

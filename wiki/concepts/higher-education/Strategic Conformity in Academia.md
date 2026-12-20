@@ -10,7 +10,7 @@ aliases:
 summary: "在短期量化考评、同行评审偏好与就业不稳定压力倒逼下，科研人员（特别是青年学者）为维持学术生涯生存，理性选择迎合既有主流范式、追逐流行热点词汇并主动规避高风险探索的制度化学术适应策略。"
 type: concept
 domain: "higher-education"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[Paradigm]]"
+  - "[[Critical Junctures]]"
   - "[[Creativity]]"
   - "[[Critical Thinking]]"
   - "[[Academic Risk Aversion]]"
@@ -64,7 +65,7 @@ updated: 2026-12-20
 > - **边界** 聚焦于生存压力驱动的策略性伪装与选题保守化，有别于出于学术信念对成熟范式正常展开的常规解谜研究。
 
 > [!citation-card|notitle] 豪布罗克等论策略性依从作为理性选择
-> 在此高压环境下，策略性依从成为了理性的职业道路。这种取向恰恰在科学独立性最当破土萌发的关键节点上，扼杀了[[Creativity|创造力]]与[[Critical Thinking|批判性思维]]。因此，青年科研人员做出实质性学术贡献的可能性正在逐步降低，而顶尖人才可能进一步逃离学术界，抑或高度集聚于极少数资源充裕的机构与国家体系之中。[[Argument_Haubrock_2026_NHB|(Haubrock et al., 2026)]]
+> 在此高压环境下，策略性依从成为了理性的职业道路。这种取向恰恰在科学独立性最当破土萌发的[[Critical Junctures|关键节点]]上，扼杀了[[Creativity|创造力]]与[[Critical Thinking|批判性思维]]。因此，青年科研人员做出实质性学术贡献的可能性正在逐步降低，而顶尖人才可能进一步逃离学术界，抑或高度集聚于极少数资源充裕的机构与国家体系之中。[[Argument_Haubrock_2026_NHB|(Haubrock et al., 2026)]]
 >
 > *"In this environment, we contend that strategic conformity becomes a rational career path. This risks suppressing creativity and critical thinking precisely at the stage when scientific independence could otherwise emerge. Consequently, the probability of substantive contributions by early-career researchers is declining, while talent may increasingly abandon academia or cluster within a limited number of well-resourced institutions and national systems."*
 

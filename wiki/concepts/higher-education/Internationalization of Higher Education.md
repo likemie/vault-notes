@@ -6,7 +6,7 @@ aliases:
 summary: "高等教育系统在办学宗旨、教学、科研与治理中整合跨国维度的制度化过程，经历从二战后发展主义、新自由主义市场化到大国再国家化安全规训、外向型多边地缘网络重塑与第三代跨境教育枢纽集聚的历史演进。"
 type: concept
 domain: "higher-education"
-related_count: 61
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Discourse]]"
   - "[[Student Mobility]]"
+  - "[[Network Centrality]]"
   - "[[Endogenous Privatisation]]"
   - "[[New Public Management]]"
   - "[[Nationalism]]"
@@ -39,13 +40,17 @@ related_concepts:
   - "[[Public Diplomacy]]"
   - "[[Internationalization at Home]]"
   - "[[Public Value]]"
+  - "[[Intercultural Understanding]]"
+  - "[[Deglobalization]]"
   - "[[Study Abroad]]"
   - "[[Multiplicity]]"
+  - "[[Internationalism]]"
   - "[[Knowledge Diplomacy]]"
   - "[[Knowledge Power]]"
   - "[[Soft Power]]"
   - "[[Educational Diplomacy]]"
   - "[[Alumnus Effect]]"
+  - "[[Regionness]]"
   - "[[Regional Innovation System]]"
   - "[[Multi-University]]"
   - "[[Academic Freedom]]"
@@ -87,7 +92,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-10'
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
@@ -124,7 +129,7 @@ updated: 2026-11-19
 > [!feature] 核心要素
 > - **驱动理性的历史演进** 涵盖从早期[[Developmentalism|发展主义]]（能力建设与现代化援助）、市场理性（全额学费创收与出口贸易）到地缘战略理性（制度[[Discourse|话语]]权与治理规则重塑）的多重目标体系。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 96–97)]]；[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1696–1697)]]
 > - **跨境流动与要素配置** 依托[[Student Mobility|跨国学生流动]]、学者学术驻留以及校际联合培养项目，实现国际学术资本、智力资源与财政收益的高效流动与配置。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 95–96)]]；[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 5–6)]]
-> - **多边联盟与网络中心性构建** 通过主动发起设立跨国大学联盟、专业学科子网络与高层政策论坛，从传统的双向点对点交流拓展为多对多的高密度网络协同，确立常态化的网络枢纽地位。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1699–1704)]]
+> - **多边联盟与[[Network Centrality|网络中心性]]构建** 通过主动发起设立跨国大学联盟、专业学科子网络与高层政策论坛，从传统的双向点对点交流拓展为多对多的高密度网络协同，确立常态化的网络枢纽地位。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1699–1704)]]
 > - **[[Endogenous Privatisation|内生私有化]]与新自由主义运作** 国际学生学费成为公立高校抵御财政削减的核心收入来源，推动高校全面采纳企业化运作模式与[[New Public Management|新公共管理]]技术。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 97–98)]]
 > - **再国家化与边界安全审查** 在大国竞争加剧与技术[[Nationalism|民族主义]]抬头的背景下，国家安全与出口管制逻辑深刻渗透至签证配额、敏感领域审查及跨境学术合作审核中。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 5–10)]]
 > - **国家战略外交使命对接** [[Developmental State|发展型国家]]将大学国际化与涉外办学定位为外交战略支柱，依托政府高额奖学金、实体[[International Branch Campus|海外分校]]与文化交流网络协同推进区域[[Public Diplomacy|公共外交]]。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 79–85)]]
@@ -150,10 +155,10 @@ updated: 2026-11-19
 > **国际化驱动理性的演变脉络** 聚焦驱动高等教育跨国行动的底层逻辑演变，揭示全球政治经济结构与大国博弈如何重塑国际化的政策目标与办学实践。
 
 > [!claim] [[Argument_Rizvi_2022_Springer|Rizvi (2022)]]
-> **市场理性挤出教育[[Public Value|公共价值]]与加剧制度脆弱性** 战后国际化早期基于促进跨文化理解与发展中国家制度建设的[[Developmentalism|发展主义]]理性，自20世纪末期逐步被新自由主义市场逻辑取代。高等教育被视作服务贸易与出口创收部门，国际学生演变为教育消费客户，促使公立大学深陷[[Endogenous Privatisation|内生私有化]]变革。这种高度依赖亚洲中产阶级学费的商业模式在遭遇突发全球危机时展现出极高的系统性脆弱性。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 96–102)]]
+> **市场理性挤出教育[[Public Value|公共价值]]与加剧制度脆弱性** 战后国际化早期基于促进[[Intercultural Understanding|跨文化理解]]与发展中国家制度建设的[[Developmentalism|发展主义]]理性，自20世纪末期逐步被新自由主义市场逻辑取代。高等教育被视作服务贸易与出口创收部门，国际学生演变为教育消费客户，促使公立大学深陷[[Endogenous Privatisation|内生私有化]]变革。这种高度依赖亚洲中产阶级学费的商业模式在遭遇突发全球危机时展现出极高的系统性脆弱性。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 96–102)]]
 
 > [!claim] [[Argument_Marginson_2025_ECNUROE|Marginson (2025)]]
-> **全球霸权式扩张走向部分去全球化反弹** 1990至2015年间，美国依托冷战后的政治经济主导权推行霸权式全球化，英语大学通过[[International Branch Campus|海外分校]]、科研合作网络与[[Study Abroad|留学]]生招募确立主导地位，将国际化等同于西方化。2015年以来，由于全球[[Multiplicity|多重性]]增长与西方内部民粹政治抬头，规范性的国际主义框架瓦解，高等教育跨境连接遭遇严重的本土主义反弹。[[Argument_Marginson_2025_ECNUROE|(Marginson, 2025, pp. 15–23)]]
+> **全球霸权式扩张走向部分[[Deglobalization|去全球化]]反弹** 1990至2015年间，美国依托冷战后的政治经济主导权推行霸权式全球化，英语大学通过[[International Branch Campus|海外分校]]、科研合作网络与[[Study Abroad|留学]]生招募确立主导地位，将国际化等同于西方化。2015年以来，由于全球[[Multiplicity|多重性]]增长与西方内部民粹政治抬头，规范性的[[Internationalism|国际主义]]框架瓦解，高等教育跨境连接遭遇严重的本土主义反弹。[[Argument_Marginson_2025_ECNUROE|(Marginson, 2025, pp. 15–23)]]
 
 > [!claim] Yu and Xie (2025)
 > **国家安全逻辑强化高等教育的再国家化与再边界化** 21世纪以来，大国战略竞争、技术民族主义与跨国流动安全化共同驱动高等教育深陷[[Geopolitics|地缘政治]]旋涡。敏感领域的科研合作受阻，理工科师生跨境流动面临严格审查，大学行政人员被卷入边境监管责任，国际化日益演变为主权国家谋求地缘战略优势的工具性政策。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 5–10)]]
@@ -175,7 +180,7 @@ updated: 2026-11-19
 > **总体外交战略绑定与地缘转化边界** 探讨后发国家如何将高等教育国际化作为服务国家大国外交与[[Soft Power|软实力]]的制度化工具，以及该模式在面对区域地缘安全争议时遭遇的转化困境。
 
 > [!claim] [[Argument_Velasco_2022_CSJ|Velasco (2022)]]
-> **[[Educational Diplomacy|高教外交]]使命整合与东南亚实体投射三大支柱** Velasco 考察中国面向东南亚的高等教育国际化战略指出，中国高校的跨国实践与西方大学自治传统存在制度分野：国家将大学深度整编为服务对外战略的智识引擎，赋予其明确的外交使命。在实践中，高教国际化依托三大实体支柱协同推进：一是依托政府奖学金体系定向招揽[[ASEAN|东盟]]学生（2018 年逾 8 万人），并利用“[[Alumnus Effect|校友效应]]”向母国社会传递正向国家形象；二是在马来西亚和老挝等国设立境外独立分校（如[[Xiamen University Malaysia|厦门大学马来西亚分校]]），构筑区域性优质教育与人文交流阵地；三是在大学建制内嵌入[[Confucius Institute|孔子学院]]，承担语言文化传播与次外交网络联络职能。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 79–85)]]
+> **[[Educational Diplomacy|高教外交]]使命整合与东南亚实体投射三大支柱** Velasco 考察中国面向东南亚的高等教育国际化战略指出，中国高校的跨国实践与西方大学自治传统存在制度分野：国家将大学深度整编为服务对外战略的智识引擎，赋予其明确的外交使命。在实践中，高教国际化依托三大实体支柱协同推进：一是依托政府奖学金体系定向招揽[[ASEAN|东盟]]学生（2018 年逾 8 万人），并利用“[[Alumnus Effect|校友效应]]”向母国社会传递正向国家形象；二是在马来西亚和老挝等国设立境外独立分校（如[[Xiamen University Malaysia|厦门大学马来西亚分校]]），构筑[[Regionness|区域性]]优质教育与人文交流阵地；三是在大学建制内嵌入[[Confucius Institute|孔子学院]]，承担语言文化传播与次外交网络联络职能。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 79–85)]]
 
 > [!claim] [[Argument_Velasco_2022_CSJ|Velasco (2022)]]
 > **地缘安全焦虑与领土争端对国际化软实力的转化阻滞** Velasco 进一步论证，由国家战略强力驱动的高等教育国际化存在显著的地缘转化边界。尽管中国高校在国际排名、科研产出（2020 年达 195 万篇）与生源规模（2018 年外国留学生达 49.2 万人）上实现大幅跨越，但在面对东南亚持续发酵的南海主权争端与历史安全焦虑时，高教交流累积的文化吸引力极易被硬性地缘政治互信赤字所对冲，暴露出发展型国家涉外教育投射面临的脆弱性瓶颈。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 85–86)]]

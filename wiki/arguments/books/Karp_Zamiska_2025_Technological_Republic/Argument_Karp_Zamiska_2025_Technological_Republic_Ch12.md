@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch12"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch12"
 argument_display_title: "“The Disapproval of the Crowd”"
 argument_kind: "book-chapter"
-argument_related_count: 26
+argument_related_count: 27
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Institutional Review Board]]"
   - "[[Emergence]]"
+  - "[[Critical Junctures]]"
   - "[[Creativity]]"
   - "[[Screening Off]]"
   - "[[Innovation Desert]]"
@@ -68,7 +69,7 @@ related_arguments: []
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 ---
 
@@ -215,7 +216,7 @@ updated: 2026-11-15
 > ```
 
 > [!claim] 某种程度的社交失聪非但不是缺陷，反而是抵御世俗平庸共识、构建颠覆性软件的自适应竞争优势
-> 在构建复杂软件与前沿技术的过程中，某种可以被称为 **[[Social Deafness|社交失聪]]（Social Deafness）** 的特质极具生产力。不愿或无力随波逐流于周围人群的眼色，拒绝顺从主流社会所兜售的各种评判规范与社交暗示，在技术创新领域是一种不可替代的竞争优势。在特定演化关键节点选择主动从世俗舆论中撤退、拒绝随外界喧嚣起舞的坚定意志，构成了[[Palantir Technologies|帕兰提尔]]在过去二十年风雨中砥砺成长的核心立身之本（pp. 136–137）。
+> 在构建复杂软件与前沿技术的过程中，某种可以被称为 **[[Social Deafness|社交失聪]]（Social Deafness）** 的特质极具生产力。不愿或无力随波逐流于周围人群的眼色，拒绝顺从主流社会所兜售的各种评判规范与社交暗示，在技术创新领域是一种不可替代的竞争优势。在特定演化[[Critical Junctures|关键节点]]选择主动从世俗舆论中撤退、拒绝随外界喧嚣起舞的坚定意志，构成了[[Palantir Technologies|帕兰提尔]]在过去二十年风雨中砥砺成长的核心立身之本（pp. 136–137）。
 
 > [!case] 艺术与音乐史上感官局限向[[Creativity|创造力]]奇迹的跨界升华
 > - **克劳德·莫奈（Claude Monet）与抽象表现主义的诞生** 1922 年 9 月，莫奈被诊断出严重白内障，左眼视力骤降至十分之一，世界在其眼中轮番呈现刺眼的橙色与蓝色色偏。然而，正如艺术史论家所指出的，其晚期力作《垂柳》（*Weeping Willow*）中粗犷律动的笔触将具象图景彻底模糊化并推向抽象，直接孕育了战后抽象表现主义画派的崛起（p. 137）。

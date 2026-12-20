@@ -5,7 +5,7 @@ aliases:
 summary: "Knight 界定的分析概念，指通过高等教育、科学研究与创新合作建立国家间互信互惠关系，超越零和博弈以协同应对全球共同危机。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 41
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Engineering Education]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[Network Centrality]]"
   - "[[De-risking]]"
   - "[[China Competence]]"
   - "[[Research Security]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-29
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 
 ---
@@ -171,7 +172,7 @@ updated: 2026-12-13
 > - **2023 — 政策[[Discourse|话语]]工具化批判**
 >   吴（[[Argument_Woo_2023_HEP|Woo, 2023]]）批判性解构一带一路跨国高教政策，揭示互利共赢修辞背后深层依附于国家[[Hard Power|硬实力]]的工具化张力。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 691–692)]]
 > - **2024 — 超越二元对立与天下框架拓展**
->   周孟萱（Meng-Hsuan Chou）与托尔加·德米尔约尔（Tolga Demiryol）深入对比丝绸之路大学联盟与[[Asian Universities Alliance|亚洲大学联盟]]，提出超越二元割裂，在天下秩序观下阐释知识外交与知识权力的共生与网络中心性机制。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1702–1705)]]
+>   周孟萱（Meng-Hsuan Chou）与托尔加·德米尔约尔（Tolga Demiryol）深入对比丝绸之路大学联盟与[[Asian Universities Alliance|亚洲大学联盟]]，提出超越二元割裂，在天下秩序观下阐释知识外交与知识权力的共生与[[Network Centrality|网络中心性]]机制。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1702–1705)]]
 > - **2025 — 微观工程案例实证与政产学四方协同机制**
 >   刘伟（Wei Liu）等学者将简·奈特（Jane Knight）的知识外交五要素框架拓展至高校微观实证，系统呈现中亚油气、东南亚水电与非洲交通基建中校企协同的定向培养模式，确立了知识外交与国家长期经济利益的共生机制。[[Argument_Liu_2025_IndHE|(Liu et al., 2025, pp. 190–195)]]
 > - **2025 — 知识外交与[[Neo-Tributary Perspective|新朝贡视角]]的范式整合**

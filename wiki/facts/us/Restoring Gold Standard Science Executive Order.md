@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 25
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Technology-Oriented Social Contract]]"
   - "[[Document]]"
   - "[[Academic Freedom]]"
+  - "[[Critical Junctures]]"
   - "[[Paradigm]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Horizontal Coordination]]"
@@ -58,7 +59,7 @@ related_methods: []
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -104,7 +105,7 @@ updated: 2026-12-12
 
 ---
 
-> [!timeline] 政策演进关键节点
+> [!timeline] 政策演进[[Critical Junctures|关键节点]]
 > - **2025 年 05 月 23 日** 总统签署《恢复黄金标准的科学》行政令，确立行政审计、数据公开与方法复核要求。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1062)]]
 > - **2025 年 07 月** 联邦预算与科学管理部门启动跨部门合规清查，与涉嫌特定争议领域的资助扣留（Impoundment）联动推进。
 > - **2026 年 01 月** [[Office of Science and Technology Policy|白宫科学技术政策办公室]]（OSTP）发布《特朗普政府科学技术一年亮点》（*Highlights of the First Year*），将该行政令列为重构科学问责机制与捍卫国家利益的核心政绩。

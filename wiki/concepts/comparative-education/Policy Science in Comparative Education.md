@@ -7,7 +7,7 @@ aliases:
 summary: "比较教育学中主张学科本质应作为政策科学服务国家治理决策的理解形式与知识取向；由 Cowen 系统梳理并由 Holmes 和 King 等人倡导，政治上寻求与自由民主国家权力的显性联盟，但面临消解学术反思批判力并异化为官僚规划合法化借口的双重张力。"
 type: concept
 domain: "comparative-education"
-related_count: 40
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Neoliberalism]]"
   - "[[Social Science as Legitimation Alibi]]"
+  - "[[Critical Junctures]]"
   - "[[Alienation]]"
   - "[[Knowledge Diplomacy]]"
   - "[[Transnational Education]]"
@@ -57,6 +58,7 @@ related_facts:
   - "[[IEA]]"
   - "[[OECD]]"
   - "[[World Bank]]"
+  - "[[World Yearbook of Education]]"
 related_arguments:
   - "[[Argument_Cowen_2023_CE]]"
   - "[[Argument_Mattheou_2009_ScientificParadigm]]"
@@ -66,7 +68,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-06-06
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
@@ -105,7 +107,7 @@ updated: 2026-11-19
 > [!feature] 核心要素
 > - **[[Epistemology|认识论]]定位：学科即政策科学（Discipline as Policy Science）** 主张比较教育的合理存在形态在于面向实际政策问题，通过跨国比较分析提炼切实可行的改革方案。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 333)]]
 > - **政治结盟：与国家权力的显性联盟（Alliance with Power）** 默认自由民主国家体制的善意与理性，将比较学者的智识生产与国家机器的治理议程深度绑定。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 333)]]
-> - **决策时刻介入：关键节点的智囊咨询（Consultancy at Critical Points）** 强调在国家面临重大教育转折或体系危机的时刻，由比较专家提供危机化解策略与政策工具选择。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 333)]]
+> - **决策时刻介入：[[Critical Junctures|关键节点]]的智囊咨询（Consultancy at Critical Points）** 强调在国家面临重大教育转折或体系危机的时刻，由比较专家提供危机化解策略与政策工具选择。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 333)]]
 > - **功能[[Alienation|异化]]：官僚规划的[[Social Science as Legitimation Alibi|合法化借口]]（Legitimation Alibi）** 在战后国家规划体制与国际援助中，实证量化取向的政策科学容易沦为官僚机构推行预设教育扩张、转嫁决策政治责任的“科学硬事实”借口。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 67–68)]]
 > - **制度投射：组织架构与政策工具的选择关联（Institutional Design & Policy Instruments）** 在跨国治理与[[Knowledge Diplomacy|知识外交]]分析中，公共行政与政策科学学者指出，组织结构与治理工具的制度设计直接映射了政策制定者的深层战略意图与权力配置逻辑。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1697–1698)]]
 
@@ -163,7 +165,7 @@ updated: 2026-11-19
 > - **19 世纪初至 20 世纪初 — 实用借鉴与科学预测萌芽** 朱利安（Jullien, 1817）提出通过科学化表格比较预测教育改良，[[Michael Sadler|萨德勒]]（Sadler, 1900）主张从外国教育中提取实用价值，奠定了比较教育面向政策应用的最初传统。
 > - **1960 年代 — 科学化大论战与战后国家规划体制深度结盟** 政策科学理解形式达到鼎盛。霍姆斯（Holmes, 1984）倡导以[[Problem Approach|问题法]]服务政策预测，美国实证派学者则与国家五年计划、[[Human Capital Theory|人力资本]]扩张及国际机构技术援助深度绑定，使政策科学上升为学科主流形态。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 64, 67–68)]]
 > - **1970 年代中期 — 规划承诺破产与学科多元批判转向** 随着量化政策科学在促进社会平等方面承诺的落空，包罗万象的普遍政策科学神话破裂，促使学科走向情境化、历史社会学与批判[[Paradigm|范式]]。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, p. 68)]]
-> - **2010 年代至今 — 绩效管理主义合流与应用形式回潮** [[Argument_Cowen_2023_CE|考恩（Cowen, 2023）]]指出，政策科学取向在《世界教育年鉴》等平台以及大学绩效考核体系中重现，与要求学术研究产出“即时政策影响”（Impact statement）的管理主义[[Discourse|话语]]形成深度共振。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 332–333)]]
+> - **2010 年代至今 — 绩效管理主义合流与应用形式回潮** [[Argument_Cowen_2023_CE|考恩（Cowen, 2023）]]指出，政策科学取向在《[[World Yearbook of Education|世界教育年鉴]]》等平台以及大学绩效考核体系中重现，与要求学术研究产出“即时政策影响”（Impact statement）的管理主义[[Discourse|话语]]形成深度共振。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 332–333)]]
 > - **2024 年 — 政策工具视角向跨国[[Epistemic Governance|知识治理]]与[[Geopolitics|地缘政治]]拓展** [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024)]] 将政策科学中的制度工具设计视角引入全球高等教育与[[Knowledge Diplomacy|知识外交]]分析，展示了政策科学分析工具在透视新型跨国大学网络中的应用潜力。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1697–1698)]]
 
 ---

@@ -10,7 +10,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 25
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Knowledge Production]]"
   - "[[Scientific Attitude]]"
+  - "[[Critical Junctures]]"
 related_theories: []
 related_methods:
   - "[[Research Synthesis]]"
@@ -44,6 +45,7 @@ related_instruments: []
 related_persons:
   - "[[Derek de Solla Price]]"
   - "[[Francis Bacon]]"
+  - "[[Thomas Stamford Raffles]]"
 related_facts:
   - "[[American Association for the Advancement of Science]]"
   - "[[EngineeringUK]]"
@@ -59,7 +61,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-26
-updated: 2026-10-31
+updated: 2026-12-20
 ---
 
 ---
@@ -88,7 +90,7 @@ updated: 2026-10-31
 >
 >   从业余学者俱乐部转向专业化的国家科学院，资助前沿基础研究并见证文献爆炸。
 >
->   - **1949** 新加坡莱佛士学院接收自 1662 年创刊以来的完整《哲学汇刊》过刊，普赖斯在整理堆叠卷册时首次通过物理厚度测定科学文献的指数级激增规律，为现代科学学奠定经验基石。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Price, 1961, cited in Wang & Barabási, 2021, pp. 161–162)]]
+>   - **1949** 新加坡[[Thomas Stamford Raffles|莱佛士]]学院接收自 1662 年创刊以来的完整《哲学汇刊》过刊，普赖斯在整理堆叠卷册时首次通过物理厚度测定科学文献的指数级激增规律，为现代科学学奠定经验基石。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Price, 1961, cited in Wang & Barabási, 2021, pp. 161–162)]]
 >
 > - **2000s–至今** **[[Output-Oriented Governance|循证治理]]、公众参与与科学教育战略转型**
 >
@@ -143,7 +145,7 @@ updated: 2026-10-31
 > > [!axis] 科学建言独立性与政府资助依存张力
 > > 学会核心运营受议会拨款支持，在面对争议性公共卫生或产业技术政策时，其科学建言是否能完全超脱行政官僚诉求的讨论。
 > >
-> > - **第三方观察** 学会通过多来源捐赠与透明审议程序在绝大多数关键节点维持了独立学术共同体的立场。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch05|(The Royal Society, 2026)]]
+> > - **第三方观察** 学会通过多来源捐赠与透明审议程序在绝大多数[[Critical Junctures|关键节点]]维持了独立学术共同体的立场。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch05|(The Royal Society, 2026)]]
 
 ---
 

@@ -10,9 +10,9 @@ title: "Argument_Zhou_2024_CE"
 argument_key: "Argument_Zhou_2024_CE"
 argument_display_title: "A fragmentation of Dewey: Dewey in the political and educational reforms of China, 1910s–1920s"
 argument_kind: "journal-article"
-argument_related_count: 27
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 31
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: Comparative Education
 citation: "Zhou, Y. & Westberg, J. (2024). A fragmentation of Dewey: Dewey in the political and educational reforms of China, 1910s–1920s. Comparative Education, 60(4), 609–625."
@@ -41,7 +41,10 @@ related_concepts:
   - "[[Document]]"
   - "[[Praxis]]"
   - "[[Normal School]]"
+  - "[[Student Attitude]]"
+  - "[[Critical Junctures]]"
   - "[[Lecturing]]"
+  - "[[Global Perspectives]]"
 related_theories: []
 related_methods:
   - "[[Discourse Analysis]]"
@@ -56,6 +59,7 @@ related_facts:
   - "[[New Culture Movement]]"
   - "[[May Fourth Movement]]"
   - "[[Skills Toward Employment and Productivity]]"
+  - "[[Integrated Programme]]"
 related_arguments:
   - "[[Argument_Cowen_2009_CE]]"
 sources:
@@ -63,7 +67,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-26
-updated: 2026-11-11
+updated: 2026-12-20
 year: 2024
 doi: "10.1080/03050068.2024.2346654"
 citation_aliases:
@@ -213,7 +217,7 @@ citation_aliases:
 > | 比较维度 | 《新教育》（Xin Jiaoyu, 1919–1925） | 《新教育评论》（Xin Jiaoyu Pinglun, 1925–1928） |
 > |----------|------------------------------------|------------------------------------------------|
 > | **主导人物** | [[Jiang Menglin\|蒋梦麟]]（Jiang Menglin） | [[Tao Xingzhi\|陶行知]]（Tao Xingzhi）、赵乃传、查良钊 |
-> | **核心原则** | **民主教育（Democracy）** | **科学态度（Scientific Attitude）** |
+> | **核心原则** | **民主教育（Democracy）** | **科学[[Student Attitude\|态度]]（Scientific Attitude）** |
 > | **战略目标** | 追赶世界潮流，建立理想国度 | 适合中国国情，解决眼下实际生存问题 |
 > | **实施路径** | 激进重建，学校与社会隔离 | 实验精神（Experimental spirit），渐进积累 |
 > | **变革重心** | 学制结构与美式课程移植 | 平民教育、乡村教育、学校与社会互通 |
@@ -250,7 +254,7 @@ citation_aliases:
 > | 阵营与行动者 | 抽取杜威的哪一部分碎片 | 赋予的本土政治/教育功能 | 显现的主要阶段 |
 > |--------------|-----------------------|-------------------------|----------------|
 > | **激进重建派**（蒋梦麟等） | 民主教育目标、儿童中心立场 | 论证彻底推翻旧体系的合理性，用新教育造就新国家 | Transfer, Translation |
-> | **制度推行者**（1922委员会） | 学制弹性、课程整合理念 | 制定七项标准，推行美式综合课程与学分制 | Translation |
+> | **制度推行者**（1922委员会） | 学制弹性、课程整合理念 | 制定七项标准，推行美式[[Integrated Programme\|综合课程]]与学分制 | Translation |
 > | **温和实验派**（陶行知、赵乃传） | 实验主义、渐进方法、[[Scientific Attitude\|科学态度]] | 批评激进空想，强调立足国情、开展调查与乡村试验 | Transformation |
 > | **民族主义者**（高氏、孟氏等） | 学校与社会相连、教育即生活 | 论证教育必须服务于统一民族国家建设与救亡 | Transformation |
 
@@ -276,7 +280,7 @@ citation_aliases:
 > 5. **从民主到科学态度的[[Paradigm\|范式]]转向** 1923年后《新教育评论》取代《新教育》，标志着教育范式从激进追赶美式民主转向立足国情、注重调查与实验的科学态度。
 > 6. **跨国[[Knowledge Transfer\|知识转移]]的普遍规律** 证实了 Cowen [[Transfer Translation Transformation|3T 框架]]的解释力：接收国政治[[Champ\|场域]]的裂隙与危机，决定了外来复合学术思想被拆解、选择性吸收与本土化的必然轨迹。
 
-> [!stat-cards]- 核心历史数据与关键节点
+> [!stat-cards]- 核心历史数据与[[Critical Junctures|关键节点]]
 > - **200+** （场） 杜威1919–1921年在华巡回11省发表的演讲总数。
 > - **7** （标准） 1922年《学校系统改革案》取代1912年旧宗旨的灵活标准数量。
 > - **2** （核心刊物） 1919–1925年《新教育》（[[Jiang Menglin\|蒋梦麟]]主编）与1925–1928年《新教育评论》（[[Tao Xingzhi\|陶行知]]主编）构成的代际与范式更替。
@@ -303,7 +307,7 @@ citation_aliases:
 > [!warning] 作者自述的研究局限
 > - **碎片化概念隐含的未检前提** 碎片化（fragmentation）在逻辑上预设了碎片前存在一个完整整体。但论文未充分论证：在一个完全缺乏民主前提的社会中，完整接受[[John Dewey\|杜威]]是否在客观上具备任何可能性？如果整体概念本身即是不可能的空想，那么碎片化究竟是接受者的缺陷，还是跨国[[Knowledge Transfer\|知识转移]]的标准常态？
 > - **二[[Meta-analysis\|元分析]]框架的历史简化风险** 论文采用激进派 vs. 温和派的二元结构组织全篇论证，清晰高效。然而历史人物的实际立场往往具有流动性与复合性（如[[Jiang Menglin\|蒋梦麟]]亦曾强调中国文化根基，[[Tao Xingzhi\|陶行知]]始终未放弃教育改造社会的终极理想）。将复杂的历史言论硬性归入二元对立，存在一定程度的历史简化风险。
-> - **缺乏与其他非西方国家的跨国比较** 论文虽然在结论中提到了全球视角，但正文仅聚焦于中国案例，未与同时期同样大规模引入杜威的其他国家（如日本、土耳其、墨西哥、苏联）进行横向比较。这使得论文无法完全断定杜威的碎片化究竟是民国中国的特例，还是所有非西方国家在引入西方理论时的普遍规律。
+> - **缺乏与其他非西方国家的跨国比较** 论文虽然在结论中提到了[[Global Perspectives|全球视角]]，但正文仅聚焦于中国案例，未与同时期同样大规模引入杜威的其他国家（如日本、土耳其、墨西哥、苏联）进行横向比较。这使得论文无法完全断定杜威的碎片化究竟是民国中国的特例，还是所有非西方国家在引入西方理论时的普遍规律。
 
 ---
 

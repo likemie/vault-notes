@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 32
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1946"
 died: ""
 lifespan: "1946–至今"
@@ -27,6 +27,9 @@ related_concepts:
   - "[[Evidence-Based Policy-Making]]"
   - "[[Seed Funding]]"
   - "[[Academic Achievement]]"
+  - "[[Critical Junctures]]"
+  - "[[Achievement Gap]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Evidence Ecosystem]]"
   - "[[Evidence-Based Education]]"
   - "[[Causality]]"
@@ -62,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-11-19
+updated: 2026-12-20
 ---
 
 ---
@@ -79,13 +82,13 @@ updated: 2026-11-19
 
 ---
 
-> [!timeline] 生平与关键节点
+> [!timeline] 生平与[[Critical Junctures|关键节点]]
 > - **1946** 出生于英国约克郡韦克菲尔德（Wakefield），后就读于牛津大学科珀斯克里斯蒂学院（Corpus Christi College, Oxford），获自然科学学士及硕士学位，随后在伦敦商学院获 MBA 学位。
 > - **1970s–1990s** 在美国和欧洲从事国际管理咨询（波士顿咨询集团）与私人股本投资，创立投资公司 Sutton Company，积累了深厚的商业与资本运作经验。
 > - **1997** 捐资出资创办[[Sutton Trust\|萨顿信托]]（The Sutton Trust），确立“通过改善低收入家庭儿童教育机会以促进社会流动性”的慈善宗旨，资助牛津、剑桥等顶尖高校夏季大学体验项目。
 > - **2000s** 资助开展一系列开创性实证研究，揭示英国顶尖行业（法律、金融、医学、政界）中私立公学毕业生的过度垄断现状；推动英国引入并制度化面向处境不利学生的“[[Pupil Premium\|学生溢价]]”（Pupil Premium）政策。
 > - **2010–2011** 联合[[Impetus\|动力信托]]（Impetus）代表萨顿信托参与英国教育部面向全国举办的公开招标，在 14 家机构竞争中脱颖而出，获得 1.25 亿英镑法定[[Seed Funding|种子基金]]创办[[Education Endowment Foundation\|教育捐赠基金会]]（EEF），出任 EEF 创始理事会主席。
-> - **2011–2013** 资助杜伦大学团队将《补救学业差距的循证教学工具包》升级为《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》；2013 年推动萨顿信托与 EEF 被英国政府内阁办公厅官方指定为英国教育领域的“有效机构”（What Works Centre for Education）。
+> - **2011–2013** 资助杜伦大学团队将《补救[[Achievement Gap|学业差距]]的[[Evidence-Based Teaching|循证教学]]工具包》升级为《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》；2013 年推动萨顿信托与 EEF 被英国政府内阁办公厅官方指定为英国教育领域的“有效机构”（What Works Centre for Education）。
 > - **2018–2020** 推动 EEF 拓展全球合作伙伴网络，吸纳[[BHP Foundation\|必和必拓基金会]]等跨国资金，在澳大利亚和拉丁美洲建设全球教学[[Evidence Ecosystem\|证据生态系统]]，累计推动全英过半数公立学校参与前沿科研。
 
 ---

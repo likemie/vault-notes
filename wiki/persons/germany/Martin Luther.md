@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 6
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -26,6 +26,8 @@ tags:
 related_concepts:
   - "[[Print-Language]]"
   - "[[Print-Capitalism]]"
+  - "[[Discourse]]"
+  - "[[Critical Junctures]]"
   - "[[Truth-Language]]"
 related_theories: []
 related_methods: []
@@ -39,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-12-07
+updated: 2026-12-20
 ---
 
 ---
@@ -78,7 +80,7 @@ updated: 2026-12-07
 > 路德提出“因信称义”（Sola Fide）与“唯独圣经”（Sola Scriptura）神学原则，消解罗马教廷作为上帝与信徒之间唯一中介的垄断特权。他主张普通信众须能够凭借母语直接阅读与领受圣经文本，由此将神学教义从教会拉丁文的封闭垄断中解放出来，并在翻译实践中要求以市井日常口语为准绳。
 >
 > > [!thesis-quote] 《论翻译的公开信》（*Sendbrief vom Dolmetschen*，1530）
-> > 必须向家中的母亲、街巷上的孩童以及集市上的普通人请教，注视他们的嘴唇如何说话，并据此进行翻译；唯有如此，他们才能理解你的话语，并意识到你正在用德语同他们交谈。
+> > 必须向家中的母亲、街巷上的孩童以及集市上的普通人请教，注视他们的嘴唇如何说话，并据此进行翻译；唯有如此，他们才能理解你的[[Discourse|话语]]，并意识到你正在用德语同他们交谈。
 > >
 > > *Man muss nicht die Buchstaben in der lateinischen Sprache fragen, wie man soll Deutsch reden... sondern man muss die Mutter im Hause, die Kinder auf der Gasse, den gemeinen Mann auf dem Markt darum fragen, und denselbigen auf das Maul sehen, wie sie reden, und darnach dolmetschen; so verstehen sie es denn und merken, dass man deutsch mit ihnen redet.*
 
@@ -93,7 +95,7 @@ updated: 2026-12-07
 > - **政治与制度路径** 打破罗马大一统神权教会秩序，促使世俗诸侯掌握地方教会控制权，推动欧洲政治格局由普世教廷向主权领地国家转变。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Anderson_2016_Verso_Ch03|Anderson (2016)]] — 将马丁·路德视作印刷资本主义与宗教改革结盟的关键节点，论证大众方言出版战如何动摇教会霸权并孕育大众读者群（pp. 40–42）。
+> - [[Argument_Anderson_2016_Verso_Ch03|Anderson (2016)]] — 将马丁·路德视作印刷资本主义与宗教改革结盟的[[Critical Junctures|关键节点]]，论证大众方言出版战如何动摇教会霸权并孕育大众读者群（pp. 40–42）。
 
 ---
 

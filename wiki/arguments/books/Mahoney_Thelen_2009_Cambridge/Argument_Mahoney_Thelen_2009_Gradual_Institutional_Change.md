@@ -7,7 +7,7 @@ title: "Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change"
 argument_key: "Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change"
 argument_display_title: "A theory of gradual institutional change"
 argument_kind: "book-chapter"
-argument_related_count: 47
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Veto Possibilities]]"
   - "[[Enforcement Discretion]]"
   - "[[Document]]"
+  - "[[Critical Junctures]]"
   - "[[Institutional Maintenance]]"
   - "[[Ontology]]"
   - "[[Strategic Compliance]]"
@@ -87,7 +88,7 @@ related_facts:
   - "[[1997 Asian Financial Crisis]]"
 status: draft
 created: 2026-10-11
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 ---
 
@@ -161,7 +162,7 @@ updated: 2026-12-17
 > [!critique] 传统制度主义三大流派的静态稳态偏误
 > - **社会学制度主义的认知[[Determinism|决定论]]** 将制度界定为不假思索遵循的文化认知模板，假定行动者完全无意识地照章行事，导致既无法解释行动者在缺乏外部冲击时的内生异议，也无法解释日常遵从中的策略性偏离。（pp. 4–5）
 > - **理性选择制度主义的均衡自足论** 将制度预设为博弈均衡与可信承诺结构，假定违规惩罚与遵从激励已经内生于行动者的收益预期，从而将规则遵从预设为静态既定事实，将变迁退化为外生偶发事态。（pp. 5–6）
-> - **早期[[Historical Institutionalism|历史制度主义]]的断裂[[Path Dependence|路径依赖]]** 过度依赖报酬递增与沉没成本机制（如[[Paul Pierson|保罗·皮尔逊]]（Paul Pierson）关于时间性与自强化的论述），倾向于认为制度一旦跨过关键节点就会陷入刚性自我强化锁定，最终将历史机械割裂为漫长无变化的惰性期与剧烈的外生危机断裂。（pp. 6–7）
+> - **早期[[Historical Institutionalism|历史制度主义]]的断裂[[Path Dependence|路径依赖]]** 过度依赖报酬递增与沉没成本机制（如[[Paul Pierson|保罗·皮尔逊]]（Paul Pierson）关于时间性与自强化的论述），倾向于认为制度一旦跨过[[Critical Junctures|关键节点]]就会陷入刚性自我强化锁定，最终将历史机械割裂为漫长无变化的惰性期与剧烈的外生危机断裂。（pp. 6–7）
 
 三大流派因而在解释逻辑上共同陷入了平时绝对静止、危机剧烈突变的间断均衡假设，无法透视常规历史时期正在悄然发生的深层演变。
 

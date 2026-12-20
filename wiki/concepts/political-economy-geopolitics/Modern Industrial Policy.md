@@ -9,7 +9,7 @@ aliases:
 summary: "现代产业政策区别于20世纪以纠正市场失灵与追求经济效率为单一导向的传统产业政策；它深度交织了国家安全、地缘政治对抗、供应链韧性与去风险目标，综合运用巨额直接补贴、前置研发资助、投资审查、单边及多边出口管制、友岸外包、制度化附加条件与战略矿产反制等全方位政策工具包。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 64
+related_count: 65
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[De-risking]]"
   - "[[Technological Catch-up]]"
   - "[[Vertical Disintegration]]"
+  - "[[Critical Junctures]]"
   - "[[Electronic Design Automation]]"
   - "[[Market Shaping and Creating]]"
   - "[[Policy Conditionalities]]"
@@ -93,7 +94,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -112,7 +113,7 @@ updated: 2026-12-12
 > *The potential role for governments to use industrial policy to address market imperfections such as agglomeration externalities, [[Learning by Doing]], and technological leadership remains relevant. But today's officials have other motives that are not driven by economic efficiency: promoting geographic diversification, blunting China's ability to make technological gains, and limiting the spread of the most advanced chips (especially those potentially involved in national security issues).*
 
 > [!boundary]- 概念边界
-> - **不等于 传统赶超型产业政策（Traditional Catch-up Industrial Policy）** 传统产业政策（如日本 1970 年代的 [[VLSI Project|超大规模集成电路项目]]）以培育具有规模经济的纵向一体化国家领军企业并打入国际市场为单一目标，而现代产业政策则在高度 [[Vertical Disintegration|纵向离散]] 的全球化网络中寻求关键节点控制与韧性保障。
+> - **不等于 传统赶超型产业政策（Traditional Catch-up Industrial Policy）** 传统产业政策（如日本 1970 年代的 [[VLSI Project|超大规模集成电路项目]]）以培育具有规模经济的纵向一体化国家领军企业并打入国际市场为单一目标，而现代产业政策则在高度 [[Vertical Disintegration|纵向离散]] 的全球化网络中寻求[[Critical Junctures|关键节点]]控制与韧性保障。
 > - **不等于 普通自由市场竞争政策（Competition Policy）** 现代产业政策明确以地缘政治边界和国家安全为导向，愿意承受补贴带来的生产冗余、规模经济损失以及纳税人成本。
 > - **不等于 单纯关税贸易保护（Tariff Protectionism）** 关税工具在纵向离散多阶段跨国网络中因中间品重复征税而极易损害本土下游企业，现代政策主要转向非关税的技术出口管制、资本直接补贴与友岸协作。
 

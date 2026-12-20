@@ -9,7 +9,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 30
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -33,10 +33,13 @@ related_concepts:
   - "[[People-to-People Connectivity]]"
   - "[[Student Mobility]]"
   - "[[Scale Enlargement]]"
+  - "[[Network Centrality]]"
   - "[[Normalization through Knowledge Cooperation]]"
   - "[[Summer School]]"
   - "[[Grandes Ecoles]]"
+  - "[[Summer Vacation Length]]"
   - "[[Scientific Mobility]]"
+  - "[[Global Perspectives]]"
   - "[[Early-Career Researchers]]"
   - "[[Paradigm]]"
   - "[[South-South Cooperation]]"
@@ -64,7 +67,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-19
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -95,7 +98,7 @@ updated: 2026-11-11
 >   - **2018 年** 成员高校[[Scale Enlargement|规模扩充]]至130余所，成为[[Belt and Road Initiative|一带一路]]倡议下涵盖地域最广的综合性大学多边网络。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 680)]]
 >   - **2019 年** 协同落实《高等学校科技创新服务“一带一路”倡议行动计划》，在先进制造、新材料与能源化工等领域设立跨国联合实验室。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 685–686)]]
 >
-> - **2021–至今** **制度化深耕与网络中心性构建**
+> - **2021–至今** **制度化深耕与[[Network Centrality|网络中心性]]构建**
 >
 >   深化常态化学科子联盟协同、跨国夏令营与双边多边学分互认，成为考察后西方全球高等教育治理与[[Normalization through Knowledge Cooperation|网络中心性常态化]]的核心实证案例。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1702–1705)]]
 
@@ -117,11 +120,11 @@ updated: 2026-11-11
 > [!finding-cards] 核心产品与业务矩阵
 > - **专业学科子联盟矩阵** 建立覆盖工、理、医、管、法等领域的11个跨国学科协同网络，成为高水平学科对接的实体工作平台。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1701–1702)]]
 > - **丝绸之路[[Grandes Ecoles|大学校]]长论坛** 形成常态化的高端政策研讨平台，定期发布多边合作共识宣言，协调区域高等教育合作议程。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 680)]]
-> - **暑期国际研习营与夏令营** 每年举办面向青年学生的暑期研修项目，单届营地规模达150至237人，覆盖14至18所成员高校。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, p. 1701)]]
+> - **[[Summer Vacation Length|暑期]]国际研习营与夏令营** 每年举办面向青年学生的暑期研修项目，单届营地规模达150至237人，覆盖14至18所成员高校。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, p. 1701)]]
 > - **跨国工程科研示范基地** 围绕交通运输、清洁能源与生态环境保护等沿线重大现实课题共建联合研发中心。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 685–686)]]
 
 > [!citation-card] 《西安宣言》核心主张（2015）
-> 丝绸之路大学联盟致力于构建开放、包容的国际高等教育合作网络，推动不同文明互鉴与青年[[Scientific Mobility|学术流动]]，共同培养具备全球视野的未来领导人才。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 680)]]
+> 丝绸之路大学联盟致力于构建开放、包容的国际高等教育合作网络，推动不同文明互鉴与青年[[Scientific Mobility|学术流动]]，共同培养具备[[Global Perspectives|全球视野]]的未来领导人才。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 680)]]
 >
 > *The University Alliance of the Silk Road is dedicated to building an open and inclusive international higher education network, promoting mutual learning among civilizations and youth mobility.*
 

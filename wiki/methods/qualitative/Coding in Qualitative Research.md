@@ -8,7 +8,7 @@ summary: "质性数据分析中将文本、图像及多模态数据拆解分段�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 82
+method_related_count: 83
 method_related_level: 8
 method_related_stars: "💎💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Rich and Thick Description]]"
   - "[[Professional Judgment]]"
   - "[[Ecological Validity]]"
+  - "[[Critical Junctures]]"
   - "[[Informed Consent]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Operationalization]]"
@@ -110,7 +111,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -281,7 +282,7 @@ updated: 2026-12-12
 > > 田野研发经验表明，若要求观察员机械统计教师提问次数、表扬次数等微观频次，会引发严重的认知超载，反而导致关键深层互动被漏记；采用“外显行为质量锚点”实施质性模式匹配，能够在控制认知负荷的同时显著提升编码的[[Ecological Validity|生态效度]]与稳定性。
 
 > [!software-impl] 计算机辅助质性分析（[[Qualitative Computer Software\|CAQDAS]]）与多模态扩展
-> - **CAQDAS 编码机制** 计算机辅助质性分析软件（如 NVivo、MAXQDA、ATLAS.ti、Dedoose）将编码定义为描述文本数据的词或短短语，把编码组织为层级树（hierarchical trees）与关键节点（nodes），支持挂载编码备忘录（[[Memos\|analytic memos]]）并开展复杂的布尔逻辑检索。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch28\|(Cohen et al., 2011, 28.4)]]
+> - **CAQDAS 编码机制** 计算机辅助质性分析软件（如 NVivo、MAXQDA、ATLAS.ti、Dedoose）将编码定义为描述文本数据的词或短短语，把编码组织为层级树（hierarchical trees）与[[Critical Junctures|关键节点]]（nodes），支持挂载编码备忘录（[[Memos\|analytic memos]]）并开展复杂的布尔逻辑检索。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch28\|(Cohen et al., 2011, 28.4)]]
 > - **视觉与多模态数据编码** [[Visual Data\|视觉数据]]（照片、视频、电影、手绘图等）在质性研究中广泛应用。编码视觉数据面临多重挑战：图像更易反映宏观文化定型而非个体主观视角；面部与物理场景导致匿名性难以保证；必须严格落实[[Informed Consent\|知情同意]]与版权许可。[[Argument_Creswell_2022_SAGE\|(Creswell & Creswell, 2022, Ch. 9)]]
 
 > [!method-panel] 大语言模型（LLM）辅助质性编码与[[Meaningful Human Control|人在回路]]（HITL）

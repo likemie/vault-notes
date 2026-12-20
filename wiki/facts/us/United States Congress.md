@@ -10,9 +10,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 16
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 36
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
 org_type: legislature
 headquarters: "Washington, D.C., United States"
@@ -23,21 +23,41 @@ tags:
   - theme/educational-policy
   - theme/innovation-policy
 related_concepts:
+  - "[[Knowledge Production]]"
+  - "[[Critical Junctures]]"
+  - "[[Output-Oriented Governance]]"
+  - "[[Big Science]]"
+  - "[[Research Translation]]"
   - "[[Congressional Earmarks]]"
-  - "[[Early-Career Researchers]]"
-  - "[[Research Universities]]"
-  - "[[Policy Window]]"
+  - "[[Evidence-Based Education]]"
   - "[[Development Turn in Comparative Education]]"
-related_theories: []
+  - "[[Research Universities]]"
+  - "[[Technology Transfer Office]]"
+  - "[[Evidence Standards]]"
+  - "[[Technology Transfer]]"
+  - "[[Early-Career Researchers]]"
+  - "[[Policy Window]]"
+  - "[[Workforce Development]]"
+related_theories:
+  - "[[Developmental State]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Fred Block]]"
+  - "[[Paula Stephan]]"
 related_facts:
-  - "[[House Committee on Education and the Workforce]]"
+  - "[[ASEAN Credit Transfer System]]"
   - "[[National Defense Education Act of 1958]]"
+  - "[[Higher Education Act of 1965]]"
+  - "[[Elementary and Secondary Education Act of 1965]]"
   - "[[Bayh-Dole Act of 1980]]"
+  - "[[National Institutes of Health]]"
   - "[[Every Student Succeeds Act]]"
   - "[[CHIPS and Science Act]]"
+  - "[[House Committee on Education and the Workforce]]"
+  - "[[National Science Foundation]]"
+  - "[[No Child Left Behind Act 2001]]"
+  - "[[Advanced Technology Program]]"
 related_arguments:
   - "[[Argument_Block_2008_PS]]"
   - "[[Argument_Silova_2009_EE]]"
@@ -48,13 +68,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-26
-updated: 2026-12-07
+updated: 2026-12-20
 ---
 
 ---
 
 > [!claim] 核心定位
-> 美国国会（United States Congress）是美国联邦最高立法机构。在科技与教育政策史中，国会充当了联邦研发体制与国家知识生产格局的顶层制度设计者，通过国防防务授权、专项科研预算拨款与关键法案立法，深刻规制着美国高等教育、基础研究与产学研协同转化。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]; [[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–21)]]
+> 美国国会（United States Congress）是美国联邦最高立法机构。在科技与教育政策史中，国会充当了联邦研发体制与国家[[Knowledge Production|知识生产]]格局的顶层制度设计者，通过国防防务授权、专项科研预算拨款与关键法案立法，深刻规制着美国高等教育、基础研究与产学研协同转化。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]; [[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–21)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1789 年依据《美利坚合众国宪法》第一条设立，取代原邦联条例下的单院制邦联议会，建立参众两院制联邦立法中枢。
@@ -67,7 +87,7 @@ updated: 2026-12-07
 > [!org-evolution] 组织发展历程
 > - **1789–1940s** **宪政创立与联邦有限介入期**
 >
->   严格遵循联邦分权原则，教育与民事科研主要由各州自治与私人慈善资助，国会仅在赠地大学法案（Morrill Acts）等少数关键节点提供联邦土地与专项支持。
+>   严格遵循联邦分权原则，教育与民事科研主要由各州自治与私人慈善资助，国会仅在赠地大学法案（Morrill [[ASEAN Credit Transfer System|Acts]]）等少数[[Critical Junctures|关键节点]]提供联邦土地与专项支持。
 >
 >   - **1789** 第一届国会正式召开，确立两院议事规则与常设委员会制度。
 >   - **1862** 通过《首部莫里尔土地赠与法案》，开创联邦资助各州建立农工学院的先例。
@@ -76,17 +96,17 @@ updated: 2026-12-07
 >
 >   在人造卫星危机冲击下，国会以国家安全为宪政依托打破地方教育主权禁忌，开启大规模联邦财政支持大学科研与高教大众化的黄金时期。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 11–12)]]
 >
->   - **1958** 通过《1958年国防教育法案》（NDEA），将科研与教育绑定于国家安全目标，设立国家直接学生贷款与拔尖研究生奖学金。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–21)]]
->   - **1965** 通过《1965年高等教育法案》（HEA）与《中小学教育法案》（ESEA），确立普惠性联邦助学体系与弱势生支持网络。
+>   - **1958** 通过《[[National Defense Education Act of 1958|1958年国防教育法]]案》（NDEA），将科研与教育绑定于国家安全目标，设立国家直接学生贷款与拔尖研究生奖学金。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–21)]]
+>   - **1965** 通过《[[Higher Education Act of 1965|1965年高等教育法]]案》（HEA）与《中小学教育法案》（[[Elementary and Secondary Education Act of 1965|ESEA]]），确立普惠性联邦助学体系与弱势生支持网络。
 >
-> - **1980s–至今** **科技转化重构、循证治理与大科学立法**
+> - **1980s–至今** **科技转化重构、[[Output-Oriented Governance|循证治理]]与[[Big Science|大科学]]立法**
 >
->   密集出台技术转化立法重构产学研合作规则，并在基础教育立法中确立严苛的循证证据等级，主导半导体与战略大科学拨款。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
+>   密集出台[[Research Translation|技术转化]]立法重构产学研合作规则，并在基础教育立法中确立严苛的循证证据等级，主导半导体与战略大科学拨款。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
 >
->   - **1980** 通过《拜杜法案》（Bayh-Dole Act），允许大学保留联邦资助科研成果的专利权。
->   - **1998–2002** 实施国立卫生研究院（NIH）预算五年翻倍计划。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 27–28)]]
->   - **2015** 通过《每一个学生成功法》（ESSA），依法确立分级循证实践标准。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 2–4)]]
->   - **2022** 通过《芯片与科学法案》（CHIPS and Science Act），强化国家关键战略技术供应链与大科学投入。
+>   - **1980** 通过《[[Bayh-Dole Act of 1980|拜杜法案]]》（Bayh-Dole Act），允许大学保留联邦资助科研成果的专利权。
+>   - **1998–2002** 实施国立卫生研究院（[[National Institutes of Health|NIH]]）预算五年翻倍计划。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 27–28)]]
+>   - **2015** 通过《[[Every Student Succeeds Act|每一个学生成功法]]》（ESSA），依法确立分级循证实践标准。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 2–4)]]
+>   - **2022** 通过《[[CHIPS and Science Act|芯片与科学法案]]》（CHIPS and Science Act），强化国家关键战略技术供应链与大科学投入。
 
 ---
 
@@ -98,15 +118,15 @@ updated: 2026-12-07
 
 > [!pathways] 业务运行机制
 > - **立法审议与听证转化** 议员引入法案草案，通过常设委员会公开听证会征询科学家、学者与智库专家的实证证词，将研究证据转化为立法文本。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, pp. 3–5)]]
-> - **年度综合拨款程序** 经由预算决议与十二项常规拨款法案，审批联邦教育署、国家科学基金会（NSF）及国家卫生研究院（NIH）的年度资金流。
-> - **国会专项拨款分配** 通过国会专款（[[Congressional Earmarks|Congressional Earmarks]]）直接为特定大学科研设施、地方学区项目定向注入建设资金。[[Argument_Block_2008_PS|(Block, 2008, p. 175)]]
+> - **年度综合拨款程序** 经由预算决议与十二项常规拨款法案，审批联邦教育署、国家科学基金会（[[National Science Foundation|NSF]]）及国家卫生研究院（NIH）的年度资金流。
+> - **[[Congressional Earmarks|国会专项拨款]]分配** 通过国会专款（[[Congressional Earmarks|Congressional Earmarks]]）直接为特定大学科研设施、地方学区项目定向注入建设资金。[[Argument_Block_2008_PS|(Block, 2008, p. 175)]]
 
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
 > - **科技转化一揽子立法** 通过《拜杜法案》《小企业创新发展法》《国家合作研究法》等法案，确立了联邦研发专利许可与产学研合作的法定规则。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
 > - **国家安全防务教育立法** 通过《国防教育法案》（NDEA），资助中小学数理教材革新、战略语言研究中心与拔尖博士生培养。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–21)]]
-> - **循证教育标准与问责法案** 通过《不让一个孩子掉队法》（NCLB）与《每一个学生成功法》（ESSA），用法定条款约束地方学区采用严谨实证证据。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 2–4)]]
+> - **[[Evidence-Based Education|循证教育]]标准与问责法案** 通过《不让一个孩子掉队法》（[[No Child Left Behind Act 2001|NCLB]]）与《每一个学生成功法》（ESSA），用法定条款约束地方学区采用严谨实证证据。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 2–4)]]
 > - **微电子与关键战略授权** 在国防授权法（NDAA）与《芯片与科学法》中确立国家微电子研发战略与技术生态资助框架。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 1–5)]]
 
 > [!citation-card] 代表性章程／使命宣言
@@ -118,19 +138,19 @@ updated: 2026-12-07
 
 > [!indicators] 影响力维度与指标
 > - **财政资源调配规模** 掌管数万亿美元联邦年度预算，直接调配数百亿美元联邦教育与民事研发支出。
-> - **学术研究与学科重塑** NDEA 专款与外语中心资助促成比较教育发生发展转向，引导整整一代跨国研究学者转向战略对抗区域。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–21)]]
-> - **高校制度与人事影响** NIH 预算翻倍与科研拨款极大推动了全美研究型大学扩建实验室并扩大博士生招生规模。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 27–28)]]
+> - **学术研究与学科重塑** NDEA 专款与外语中心资助促成比较教育发生[[Development Turn in Comparative Education|发展转向]]，引导整整一代跨国研究学者转向战略对抗区域。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–21)]]
+> - **高校制度与人事影响** NIH 预算翻倍与科研拨款极大推动了全美[[Research Universities|研究型大学]]扩建实验室并扩大博士生招生规模。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 27–28)]]
 
 > [!finding-cards] 关键成效与辐射影响
-> - **重构国家研发与知识产权制度** 通过《拜杜法案》等一揽子立法，打破联邦资助成果无法商业化的死结，推动大学建立技术转移办公室，加速基础研究走向市场。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
+> - **重构国家研发与知识产权制度** 通过《拜杜法案》等一揽子立法，打破联邦资助成果无法商业化的死结，推动大学建立[[Technology Transfer Office|技术转移办公室]]，加速基础研究走向市场。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
 > - **驱动联邦教育资助体系大众化** 从 NDEA 直接贷款演变为佩尔助学金与联邦直接学生资助网络，推动了战后美国高等教育由精英向大众化普及。
-> - **确立联邦循证实践治理规范** 在 ESSA 等法案中将循证研究等级直接与联邦教育经费使用挂钩，重塑了全美各州教育政策制定的证据标准。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 2–4)]]
+> - **确立联邦循证实践治理规范** 在 ESSA 等法案中将循证研究等级直接与联邦教育经费使用挂钩，重塑了全美各州教育政策制定的[[Evidence Standards|证据标准]]。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 2–4)]]
 
 > [!stat-cards]- 核心规模数据
 > - **535** 参众两院拥有表决权的国会议员总人数（参议员 100 人，众议员 435 人）。
 > - **$1B** 1958 年通过 NDEA 初次批准的四年期联邦教育专项预算总额。[[Argument_Silova_2009_EE|(Silova, 2009, p. 19)]]
 > - **2X** 1998 至 2002 年间国会立法促成的国立卫生研究院（NIH）年度科研预算翻倍增幅。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 27–28)]]
-> - **1980** 通过标志性《拜杜法案》重塑全美大学技术转移体系的立法年份。[[Argument_Block_2008_PS|(Block, 2008, p. 171)]]
+> - **1980** 通过标志性《拜杜法案》重塑全美[[Technology Transfer|大学技术转移]]体系的立法年份。[[Argument_Block_2008_PS|(Block, 2008, p. 171)]]
 
 ---
 
@@ -139,17 +159,17 @@ updated: 2026-12-07
 > > [!axis] 隐性产业政策 vs 自由市场正统
 > > 围绕国会是否应当运用联邦资金扶持特定战略产业与民用技术的两党博弈。
 > >
-> > - **隐性国家主义通道（Block 分析）** 弗雷德·布洛克（Fred Block）指出，国会保守派迫于自由市场意识形态压力公开反对显性产业政策，却通过国防采购、能源部专项与国会专项拨款（Earmarks）暗中构建了庞大的隐性国家发展体制。[[Argument_Block_2008_PS|(Block, 2008, pp. 173–175)]]
-> > - **党派政治冲击** 1990 年代共和党控制国会后，连年削减商务部先进技术计划（ATP）预算，最终于 2007 年将其撤销。[[Argument_Block_2008_PS|(Block, 2008, p. 174)]]
+> > - **隐性国家主义通道（Block 分析）** [[Fred Block|弗雷德·布洛克]]（Fred Block）指出，国会保守派迫于自由市场意识形态压力公开反对显性产业政策，却通过国防采购、能源部专项与国会专项拨款（Earmarks）暗中构建了庞大的隐性国家发展体制。[[Argument_Block_2008_PS|(Block, 2008, pp. 173–175)]]
+> > - **党派政治冲击** 1990 年代共和党控制国会后，连年削减商务部[[Advanced Technology Program|先进技术计划]]（ATP）预算，最终于 2007 年将其撤销。[[Argument_Block_2008_PS|(Block, 2008, p. 174)]]
 >
 > > [!axis] 预算短期翻倍与学术劳动力市场错配
 > > 国会大幅增加生物医学科研预算引发的科研生态失衡反思。
 > >
 > > - **政策立法初衷** 国会跨党派力推 NIH 预算翻倍，旨在攻克重大疾病并保持美国生物医药技术绝对领先。[[Argument_Stephan_2013_NBER|(Stephan, 2013, p. 27)]]
-> > - **经济学生态批评** 保拉·斯蒂芬（Paula Stephan）指出，预算短期暴增促使大学大肆借贷兴建研究大楼并超量扩招研究生，当预算增速放缓时，青年学者（Early-Career Researchers）面临严峻的学术职位短缺与资助成功率断崖式下滑。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 27–28)]]
+> > - **经济学生态批评** [[Paula Stephan|保拉·斯蒂芬]]（Paula Stephan）指出，预算短期暴增促使大学大肆借贷兴建研究大楼并超量扩招研究生，当预算增速放缓时，[[Early-Career Researchers|青年学者]]（Early-Career Researchers）面临严峻的学术职位短缺与资助成功率断崖式下滑。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 27–28)]]
 
 > [!citation-card] 代表性评论
-> 针对国会立法的政策史研究表明，美国不仅拥有一个发展型国家网络，而且国会构建的这一网络在 1980 年代后发挥了极强的作用；然而保守派的政治修辞使得这种国家介入必须隐藏在国防采购与分散立法之后。[[Argument_Block_2008_PS|(Block, 2008, pp. 170, 175)]]
+> 针对国会立法的政策史研究表明，美国不仅拥有一个[[Developmental State|发展型国家]]网络，而且国会构建的这一网络在 1980 年代后发挥了极强的作用；然而保守派的政治修辞使得这种国家介入必须隐藏在国防采购与分散立法之后。[[Argument_Block_2008_PS|(Block, 2008, pp. 170, 175)]]
 >
 > *The United States has had a developmental state, and this state has played a critical role in innovation... but political realities forced these initiatives to be hidden within national defense and decentralized appropriations.*
 
@@ -168,7 +188,7 @@ updated: 2026-12-07
 > | [[Bayh-Dole Act of 1980]] | 事实 | 国会 1980 年通过的允许大学保留联邦资助专利权的成果转化法案。[[Argument_Block_2008_PS\|(Block, 2008, p. 171)]] |
 > | [[Every Student Succeeds Act]] | 事实 | 国会 2015 年通过的将联邦经费使用与严谨循证证据挂钩的基础教育法。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 2–4)]] |
 > | [[CHIPS and Science Act]] | 事实 | 国会 2022 年通过的统筹前沿科学投资与半导体产业补贴的法案。 |
-> | [[House Committee on Education and the Workforce]] | 事实 | 众议院负责审议国家教育与劳动力发展立法的常设专门委员会。 |
+> | [[House Committee on Education and the Workforce]] | 事实 | 众议院负责审议国家教育与[[Workforce Development\|劳动力发展]]立法的常设专门委员会。 |
 
 ---
 

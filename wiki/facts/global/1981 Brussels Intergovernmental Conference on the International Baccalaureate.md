@@ -10,9 +10,9 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 8
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
 tags:
   - region/global
@@ -21,11 +21,13 @@ tags:
   - theme/educational-governance
 related_concepts:
   - "[[International Baccalaureate]]"
+  - "[[Critical Junctures]]"
   - "[[Transnational Education]]"
   - "[[International Education]]"
 related_persons:
   - "[[John Goormaghtigh]]"
 related_facts:
+  - "[[British Council]]"
   - "[[1976 Hague Intergovernmental Conference on the International Baccalaureate]]"
   - "[[Standing Conference of Governments of the International Baccalaureate]]"
   - "[[1985 Trieste Intergovernmental Conference on the International Baccalaureate]]"
@@ -34,17 +36,17 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-04
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
 
 > [!claim] 政府参与从临时支持转为常设治理
-> 1981 年布鲁塞尔会议是[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）公共身份制度化的关键节点。会议没有把 IBO 改造成政府间组织，而是以年度出资、理事席位和常设协调机构，把政府责任嵌入原有独立组织。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 161–162)]]
+> 1981 年布鲁塞尔会议是[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization, IBO）公共身份制度化的[[Critical Junctures|关键节点]]。会议没有把 IBO 改造成政府间组织，而是以年度出资、理事席位和常设协调机构，把政府责任嵌入原有独立组织。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 161–162)]]
 
 > [!event-context] 事件背景
 > - **时间与地点** 1981 年 2 月，比利时布鲁塞尔，由比利时教育部长主持。
-> - **关键主体** 六国教育部长出席，另有二十余国政府代表；英国文化协会、英联邦秘书处和欧洲经济共同体派观察员参加。
+> - **关键主体** 六国教育部长出席，另有二十余国政府代表；[[British Council|英国文化协会]]、英联邦秘书处和欧洲经济共同体派观察员参加。
 > - **制度背景** 1976 年海牙会议和 1978 年伦敦会议已接受政府支持国际文凭（International Baccalaureate, IB）的原则，但政府参与仍需稳定的章程、会费和代表机制。
 > - **直接任务** 审议十年发展计划，并决定政府如何持续参与 IBO 的财政和国际理事会。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 161–162)]]
 

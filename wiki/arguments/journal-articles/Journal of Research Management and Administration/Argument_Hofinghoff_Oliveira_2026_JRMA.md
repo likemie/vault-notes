@@ -30,6 +30,7 @@ related_concepts:
   - "[[Mode 2 Knowledge Production]]"
   - "[[Third Mission]]"
   - "[[Projectification of Research]]"
+  - "[[Learning Organization]]"
   - "[[VUCA]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Variable]]"
@@ -93,14 +94,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-02
-updated: 2026-12-06
+updated: 2026-12-20
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hofinghoff_Oliveira_2026_JRMA"
 argument_key: "Argument_Hofinghoff_Oliveira_2026_JRMA"
 argument_display_title: "Knowledge management competences for research managers in European higher education: A mixed-methods study and alignment with RM Comp"
 argument_kind: "journal-article"
-argument_related_count: 62
+argument_related_count: 63
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -142,7 +143,7 @@ issuing_organization: ""
 > | **[[European Research Area\|欧洲研究区]]政策与胜任力标准治理** | 结合[[European Research Area\|欧洲研究区]]（European Research Area, ERA）一体化进程（Groeninx van Zoelen, 2023, p. 80）、2022–2024 年及 2025–2027 年 ERA 政策议程（Council of the European Union, 2020, p. 20; 2025, p. 21）、高校战略议程与框架计划扩张（European Commission, 2021, pp. 1–2; 2022, p. 1; Kerridge et al., 2023a, p. 1; Kerridge et al., 2023b, p. 802; Ritchie et al., 2023, p. 177; Labuschagne, 2024, p. 1）以及 RM Comp（European Commission, 2025; O'Regan & Zsár, 2024, pp. 3–8, 20–21, 25ff），揭示能力标准如何塑造职业承认与培训走向。 |
 
 > [!warrant]- 理论如何连接现实困境与研究设计
-> 在学术资本主义、新公共管理绩效问责与大学[[Third Mission|第三使命]]推进下，高校科研日益以临时性、跨学科、外部资助的项目组织运转，即所谓[[Projectification of Research|科研项目化]]（Schützenmeister, 2010, pp. 10–11; Besio, 2012, pp. 257–258）。项目制虽然增强了组织响应与协作弹性，却使科学知识与程序经验分散于孤立的短期团队与院系壁垒之间，周期结束或人员流动极易引发学习断层与知识流失（Kasvi et al., 2003, pp. 571–572; Sokhanvar et al., 2014, p. 1826; Kezar, 2005; Prelipcean & Bejinaru, 2016, pp. 469ff）。依据知识管理与学习型组织理论，大学必须依托跨项目机制维系在易变、不确定、复杂且模糊（Volatile, Uncertain, Complex, and Ambiguous, [[VUCA]]）环境下的组织记忆（Kidwell et al., 2000, pp. 31–33; Gourova et al., 2013; Galgotia & Lakshmi, 2022, p. 1）；但以往高教知识管理研究多聚焦专任教师、教学技术或图书馆员，较少关注科研支持群体（Quarchioni et al., 2020, pp. 304–305; Baptista Nunes et al., 2017, p. 6; Asiedu et al., 2022, p. 13; Hoq & Akter, 2012, pp. 92ff）。引入第三空间与边界跨越视角可见，科研管理者虽在成果转化与[[Knowledge Mobilisation|知识动员]]等领域已承担核心衔接职能（Santos & Poli, 2025, pp. 2–4; Zsár et al., 2024, pp. 23–24; Zsár et al., 2025），其日常工作在理论与框架层面仍未被纳入知识管理体系予以界定。将成熟的知识管理胜任力模型转化为高校科研管理工作清单，既可实证检验从业者对各类知识协调能力的优先排序，也能系统审视 RM Comp 是否赋予这套劳动以应有的概念可见度。
+> 在学术资本主义、新公共管理绩效问责与大学[[Third Mission|第三使命]]推进下，高校科研日益以临时性、跨学科、外部资助的项目组织运转，即所谓[[Projectification of Research|科研项目化]]（Schützenmeister, 2010, pp. 10–11; Besio, 2012, pp. 257–258）。项目制虽然增强了组织响应与协作弹性，却使科学知识与程序经验分散于孤立的短期团队与院系壁垒之间，周期结束或人员流动极易引发学习断层与知识流失（Kasvi et al., 2003, pp. 571–572; Sokhanvar et al., 2014, p. 1826; Kezar, 2005; Prelipcean & Bejinaru, 2016, pp. 469ff）。依据知识管理与[[Learning Organization|学习型组织]]理论，大学必须依托跨项目机制维系在易变、不确定、复杂且模糊（Volatile, Uncertain, Complex, and Ambiguous, [[VUCA]]）环境下的组织记忆（Kidwell et al., 2000, pp. 31–33; Gourova et al., 2013; Galgotia & Lakshmi, 2022, p. 1）；但以往高教知识管理研究多聚焦专任教师、教学技术或图书馆员，较少关注科研支持群体（Quarchioni et al., 2020, pp. 304–305; Baptista Nunes et al., 2017, p. 6; Asiedu et al., 2022, p. 13; Hoq & Akter, 2012, pp. 92ff）。引入第三空间与边界跨越视角可见，科研管理者虽在成果转化与[[Knowledge Mobilisation|知识动员]]等领域已承担核心衔接职能（Santos & Poli, 2025, pp. 2–4; Zsár et al., 2024, pp. 23–24; Zsár et al., 2025），其日常工作在理论与框架层面仍未被纳入知识管理体系予以界定。将成熟的知识管理胜任力模型转化为高校科研管理工作清单，既可实证检验从业者对各类知识协调能力的优先排序，也能系统审视 RM Comp 是否赋予这套劳动以应有的概念可见度。
 
 ### 核心变量与操作化编码表
 

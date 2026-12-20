@@ -10,10 +10,10 @@ aliases:
 summary: "以教师口头言语系统阐述、解释与结构化呈现学科知识为核心的传统教学方法。在微观认知层面为初学者提供低认知负荷的外部认知支架；在实证元分析中常因单纯被动倾听而在主动学习对比中呈现负向效应，但在高度结构化与精准反馈的直接教学结合下仍构成学科基础知识高效传递的关键基石。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - instruction-pedagogy
   - teaching-methods
@@ -70,6 +70,7 @@ related_persons:
   - "[[John Dewey]]"
 related_facts:
   - "[[PISA]]"
+  - "[[University of Bologna]]"
   - "[[Gesamtschule]]"
 related_arguments:
   - "[[Argument_Sahlgren_2015_CPS]]"
@@ -78,7 +79,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-22
-updated: 2026-12-17
+updated: 2026-12-20
 ---
 
 ---
@@ -160,7 +161,7 @@ updated: 2026-12-17
 ---
 
 > [!dev-timeline] 概念演变
-> - **古代与中世纪起源** 作为口传知识的主要形态，讲授法成为欧洲中世纪大学（如巴黎大学、博洛尼亚大学）经院哲学文本研读与诠释的核心教学模式。
+> - **古代与中世纪起源** 作为口传知识的主要形态，讲授法成为欧洲中世纪大学（如巴黎大学、[[University of Bologna|博洛尼亚大学]]）经院哲学文本研读与诠释的核心教学模式。
 > - **19 世纪 — 班级授课制确立** 夸美纽斯与[[Johann Friedrich Herbart|赫尔巴特]]学派将讲授法系统化为班级授课的核心技术，强调通过教师规范讲解与板书实现知识的大规模普及。
 > - **20 世纪中叶 — [[Progressive Education|进步主义教育]]批判** [[John Dewey|杜威]][[Pragmatic Paradigm|实用主义]]与早期建构主义猛烈批评传统讲授法压抑学生主动性，倡导儿童中心与做中学。
 > - **2000 年代 — 认知负荷理论复兴** 斯韦勒（Sweller）、基什内尔（Kirschner）与克拉克（Clark, 2006）发表经典[[Document|文献]]，从[[Human Cognitive Architecture|人类认知架构]]角度有力论证了直接指导与讲授在知识图式建构中的不可替代性。

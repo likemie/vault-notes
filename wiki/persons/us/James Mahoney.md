@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 35
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Institutional Drift]]"
   - "[[Institutional Conversion]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Critical Junctures]]"
   - "[[Insurrectionaries]]"
   - "[[Subversives]]"
   - "[[Symbionts]]"
@@ -57,6 +58,7 @@ related_methods:
   - "[[Typological Analysis]]"
 related_persons:
   - "[[Kathleen Thelen]]"
+  - "[[Edmund Burke]]"
   - "[[Theda Skocpol]]"
   - "[[Paul Pierson]]"
   - "[[Wolfgang Streeck]]"
@@ -66,7 +68,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 
 ---
@@ -85,7 +87,7 @@ updated: 2026-11-15
 
 > [!timeline] 生平与职涯
 > - **1968** 出生于美国。
-> - **1997** 于加州大学伯克利分校（University of California, Berkeley）获得政治学博士学位，受教于戴维·科利尔（David Collier）等定性方法大家。
+> - **1997** 于加州大学[[Edmund Burke|伯克]]利分校（University of California, Berkeley）获得政治学博士学位，受教于戴维·科利尔（David Collier）等定性方法大家。
 > - **2000** 发表里程碑论文《历史社会学中的[[Path Dependence|路径依赖]]》（*Path Dependence in Historical Sociology*），系统区分自我强化序列与反应序列，奠定现代路径依赖因果分析标准。
 > - **2001** 出版专著《自由主义的遗产：中美洲的[[Path Dependence|路径依赖]]与政治政权》（*The Legacies of Liberalism: Path Dependence and Political Regimes in Central America*），获美国政治学会与美国社会学会多项最佳著作奖。
 > - **2003** 与迪特里希·吕施迈耶（Dietrich Rueschemeyer）合编出版《社会科学中的比较历史分析》（*Comparative Historical Analysis in the Social Sciences*），奠定当代比较历史分析的规范方法论地位。
@@ -101,7 +103,7 @@ updated: 2026-11-15
 > [!thought-timeline] 思想发展
 > - **1990年代末–2003 — [[Path Dependence|路径依赖]]因果机制与比较历史分析规范化** 聚焦发展政治学与政权演进，反思经典历史社会学因果链条模糊的缺陷，建立清晰形式化因果概念。
 >   - **代表著作** *The Legacies of Liberalism* (2001); *Comparative Historical Analysis in the Social Sciences* (2003, with D. Rueschemeyer); *Path Dependence in Historical Sociology* (2000)。
->   - **关键概念／方法** [[Path Dependence|路径依赖]]、关键节点（Critical Junctures）、反应序列（Reactive Sequences）、比较历史分析。
+>   - **关键概念／方法** [[Path Dependence|路径依赖]]、[[Critical Junctures|关键节点]]（Critical Junctures）、反应序列（Reactive Sequences）、比较历史分析。
 >   - **阶段转向** 从拉美政权演化的具体[[Case Study|案例研究]]，升华为对历史时间性、报酬递增与锁定机制的因果机制提炼，奠立小样本比较历史分析的分析规范。
 > - **2004–2010 — 殖民遗产长程比较与[[Theory of Gradual Institutional Change|渐进制度变迁理论]]** 突破传统[[Historical Institutionalism|历史制度主义]]过度强调制度刚性稳态的局限，探索常规政治中行动者如何通过边际策略推动深层结构转型。
 >   - **代表著作** *Explaining Institutional Change: Ambiguity, Agency, and Power* (2009, with K. Thelen); *Colonialism and Postcolonial Development* (2010)。[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, pp. 1–37)]]

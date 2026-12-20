@@ -10,9 +10,9 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
 tags:
   - region/uk
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Class Size]]"
   - "[[Education Export]]"
+  - "[[Critical Junctures]]"
   - "[[Algorithmic Bias]]"
   - "[[Academic Achievement]]"
   - "[[Competitiveness]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-12-12
 
 ---
 
-> [!dev-timeline] 关键节点
+> [!dev-timeline] [[Critical Junctures|关键节点]]
 > - **2020 年疫情期间 — 取消统考与委任算法** 新冠疫情大流行迫使英格兰取消全国性 GCE A-level 考试；英国教育部随后决定实施标准化预测评分体制，由英国资格监管办公室负责算法设计与部署。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, p. 7)]]
 > - **2020 年放榜阶段 — [[Algorithmic Bias|算法偏差]]触发不公后果** 算法将学校既往历史考试表现（超越学生个体实际学业水平）与班级规模纳入权重，使拥有小班教学优势和优良历史成绩纪录的选拔性私立学校显著受益，公立学校考生遭遇不公平降级。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 7, 13)]]
 > - **2020 年舆论风暴 — 媒体揭露与政策逆转** 英国广播公司（British Broadcasting Corporation，BBC）以作弊算法正在接受审查为题公开报道争议（Wakefield, 2020）；面对广泛批评与学生利益受损事实，政府最终撤回原定算法结果，形成公开且难堪的政策逆转。

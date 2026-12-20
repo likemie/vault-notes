@@ -12,7 +12,7 @@ aliases:
 summary: "托马斯·谢林奠基的战略博弈与强制议价理论，主张伤害能力即为谈判筹码、战争本质是流动的讨价还价过程，并在大国竞争中延伸为由算法与软件硬实力决定的新型威慑；经帕特南与卡斯特罗扩展至国际政治经济学与超国家治理领域，揭示跨国制度谈判是一场国际技术理性与国内政治可行性之间的双层博弈，主权借款国常将外部苛刻条件策略性转化为化解本土政治阻力的博弈筹码。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 31
+theory_related_count: 32
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Technological Republic]]"
   - "[[Variable]]"
   - "[[Scapegoat Mechanism]]"
+  - "[[Critical Junctures]]"
   - "[[Automaticity]]"
   - "[[Multilateral Development Bank]]"
   - "[[Policy Conditionalities]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-07
-updated: 2026-12-12
+updated: 2026-12-20
 ---
 
 ---
@@ -119,7 +120,7 @@ updated: 2026-12-12
 > 谢林指出，军事武力的最大效用往往在于作为未使用的潜在威胁在谈判桌上产生心理强制，超越了单纯在战场上直接歼灭敌人的物理效用。在缺乏中央权威的国际无政府状态下，任何严肃的外交协议与和平妥协，其底线均由各方承受与施加实质伤害的相对能力所划定。
 
 > [!example|notitle]
-> 在现代大国危机外交中，若一方仅拥有道义宣言而缺乏能在几分钟内识别并摧毁敌方关键节点的前沿软件与算法系统，其外交警告在对手眼中将毫无威慑力；反之，具备压倒性精准打击能力的一方才能迫使对手回到谈判桌前达成稳定协议。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|(Karp & Zamiska, 2025, p. 32)]]
+> 在现代大国危机外交中，若一方仅拥有道义宣言而缺乏能在几分钟内识别并摧毁敌方[[Critical Junctures|关键节点]]的前沿软件与算法系统，其外交警告在对手眼中将毫无威慑力；反之，具备压倒性精准打击能力的一方才能迫使对手回到谈判桌前达成稳定协议。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|(Karp & Zamiska, 2025, p. 32)]]
 
 > [!theory-proposition] 命题二｜暴力的强制效力取决于对手的事先明确预期
 > 暴力若要产生威慑或强迫效能，就不能作为毫无预兆的非理性宣泄，而必须让对手清晰知道：若采取某种特定敌对行为，必将触发确定性且不可承受的反击；若停止敌对行为，则可免受打击。

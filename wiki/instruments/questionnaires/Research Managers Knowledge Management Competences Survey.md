@@ -7,9 +7,9 @@ aliases:
 summary: "面向欧洲高等教育机构科研管理者编制的 29 题标准化自陈调查问卷，围绕战略与管理、技术与内容及学习与文化促进三大知识管理胜任力簇，采用 5 点李克特标尺评估日常知识协调活动的重要度。"
 type: instrument
 instrument_type: questionnaire
-instrument_related_count: 13
-instrument_related_level: 1
-instrument_related_stars: "⭐"
+instrument_related_count: 20
+instrument_related_level: 2
+instrument_related_stars: "⭐⭐"
 instrument_related_color: "#fef3c7"
 part_of: ""
 developers:
@@ -30,17 +30,24 @@ tags:
 related_concepts:
   - "[[Research Administrator]]"
   - "[[Knowledge Management]]"
+  - "[[Operationalization]]"
+  - "[[Construct]]"
   - "[[Intellectual Capital]]"
   - "[[Communities of Practice]]"
   - "[[Knowledge Mediation]]"
+  - "[[Strategic Compliance]]"
+  - "[[Boundary Spanner]]"
+  - "[[Creativity]]"
 related_theories:
   - "[[Organizational Culture]]"
 related_methods:
   - "[[Questionnaire]]"
+  - "[[Internet-based Survey]]"
   - "[[Likert Scale]]"
   - "[[Pilot Testing]]"
   - "[[Cronbach's Alpha]]"
   - "[[Internal Consistency]]"
+  - "[[Descriptive Analysis]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -50,16 +57,16 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-20
 ---
 
 ---
 
-> [!instrument-profile] Research Managers Knowledge Management Competences Survey
+> [!instrument-profile] [[Research Administrator|Research Managers]] [[Knowledge Management|Knowledge Management Competences]] Survey
 > - **工具类型** 标准化自陈式调查[[Questionnaire|问卷]]，面向高等教育机构[[Research Administrator|科研管理者]]开展[[Knowledge Management|知识管理]]（Knowledge Management, KM）实践重要度调查。
-> - **开发者与年份** 约安娜·赫芬霍夫（Joanna Höfinghoff）与克里斯蒂娜·奥利维拉（Cristina Oliveira）（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。本工具综合三套既有知识管理胜任力框架（TFPL, 1999; Saito, 2007, pp. 55–56; Mittelmann et al., 2024）操作化研制，问卷、码本、操作化矩阵与数据集公开存档于奥地利克雷姆斯多瑙大学机构知识库 DOOR（DOI: `10.48341/5z71-v589`）。
-> - **测量目的** 将抽象知识管理构念转译为高校科研支持情境下的可观察实践活动，量化评估三类胜任力簇的感知重要度，检验职业资历、组织位置与院校规模造成的分化，并支撑后续与[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（European Competence Framework for Research Managers, RM Comp）的映射对齐分析。
-> - **实施方式** 标准化计算机辅助网络调查（Computer Assisted Web Interviewing, CAWI）自陈填报，结合封闭式[[Likert Scale|李克特量表]]题项、职业背景采集项与情境开放式补充题。
+> - **开发者与年份** 约安娜·赫芬霍夫（Joanna Höfinghoff）与克里斯蒂娜·奥利维拉（Cristina Oliveira）（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。本工具综合三套既有知识管理胜任力框架（TFPL, 1999; Saito, 2007, pp. 55–56; Mittelmann et al., 2024）[[Operationalization|操作化]]研制，问卷、码本、操作化矩阵与数据集公开存档于奥地利克雷姆斯多瑙大学机构知识库 DOOR（DOI: `10.48341/5z71-v589`）。
+> - **测量目的** 将抽象知识管理[[Construct|构念]]转译为高校科研支持情境下的可观察实践活动，量化评估三类胜任力簇的感知重要度，检验职业资历、组织位置与院校规模造成的分化，并支撑后续与[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（European Competence Framework for Research Managers, RM Comp）的映射对齐分析。
+> - **实施方式** 标准化计算机辅助[[Internet-based Survey|网络调查]]（Computer Assisted Web Interviewing, CAWI）自陈填报，结合封闭式[[Likert Scale|李克特量表]]题项、职业背景采集项与情境开放式补充题。
 
 ---
 
@@ -146,7 +153,7 @@ updated: 2026-12-04
 
 ### Höfinghoff and Oliveira (2026)
 
-> [!ref-table]- 分簇与分题项描述统计明细（SPSS 输出，$N = 114\text{–}119$）
+> [!ref-table]- 分簇与分题项[[Descriptive Analysis|描述统计]]明细（SPSS 输出，$N = 114\text{–}119$）
 > <span class="instrument-study-table-marker" aria-hidden="true"></span>
 >
 > | 维度与题号 | 题项核心内容 | $N$ | 最小值 | 最大值 | 均值 ($M$) | 标准差 ($SD$) |
@@ -163,7 +170,7 @@ updated: 2026-12-04
 > | **Q5.8** | Interpreting organizational culture | 118 | 1 | 5 | 3.29 | 1.185 |
 > | **Q6.1** | Understanding institutional knowledge and information processes | 119 | 1 | 5 | 4.53 | 0.734 |
 > | **Q6.2** | Applying basic knowledge management methods | 117 | 1 | 5 | 3.73 | 1.005 |
-> | **Q6.10** | Addressing ethical, legal, and compliance aspects | 119 | 1 | 5 | 3.71 | 1.231 |
+> | **Q6.10** | Addressing ethical, legal, and [[Strategic Compliance\|compliance]] aspects | 119 | 1 | 5 | 3.71 | 1.231 |
 > | **Q6.6** | Organizing institutional knowledge (policies, guidelines) | 116 | 1 | 5 | 3.66 | 1.202 |
 > | **Q6.4** | Capturing and preserving expertise | 117 | 1 | 5 | 3.62 | 1.252 |
 > | **Q6.7** | Setting up and maintaining digital systems | 117 | 1 | 5 | 3.48 | 1.134 |
@@ -172,9 +179,9 @@ updated: 2026-12-04
 > | **Q6.9** | Migrating, contextualizing, and transforming data | 114 | 1 | 5 | 3.24 | 1.229 |
 > | **Q6.3** | Supporting publication and dissemination of research results | 118 | 1 | 5 | 3.14 | 1.316 |
 > | **Q7.5** | Providing training, coaching, and learning opportunities | 118 | 1 | 5 | 4.29 | 0.907 |
-> | **Q7.7** | Acting as a knowledge broker by connecting people | 119 | 1 | 5 | 4.08 | 1.018 |
+> | **Q7.7** | Acting as a [[Boundary Spanner\|knowledge broker]] by connecting people | 119 | 1 | 5 | 4.08 | 1.018 |
 > | **Q7.1** | Promoting a culture of open and responsible knowledge sharing | 118 | 1 | 5 | 4.05 | 0.986 |
-> | **Q7.6** | Encouraging creativity, innovation, and continuous learning | 118 | 1 | 5 | 3.97 | 1.139 |
+> | **Q7.6** | Encouraging [[Creativity\|creativity]], innovation, and continuous learning | 118 | 1 | 5 | 3.97 | 1.139 |
 > | **Q7.2** | Ensuring respect for IP rights and academic integrity | 118 | 1 | 5 | 3.92 | 1.026 |
 > | **Q7.8** | Creating/supporting cross-functional teams | 119 | 1 | 5 | 3.82 | 1.127 |
 > | **Q7.9** | Promoting inclusive knowledge sharing across different backgrounds | 117 | 1 | 5 | 3.71 | 1.099 |

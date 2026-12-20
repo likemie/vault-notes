@@ -7,7 +7,7 @@ aliases:
 summary: "将空间理解为社会网络、制度安排与耐用材料构成的动态拓扑构型而非静态领土容器；在教育政策研究中用于解构全球与国家二元对立，透视政策网络中的策略性外在化以及耐用客体构建的异层支配秩序。"
 type: concept
 domain: "comparative-education"
-related_count: 56
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -52,6 +52,8 @@ related_concepts:
   - "[[Document]]"
   - "[[Co-affiliation]]"
   - "[[Venture Philanthropy]]"
+  - "[[Visible Learning]]"
+  - "[[Critical Junctures]]"
 related_theories:
   - "[[Actor-Network Theory]]"
   - "[[Lefebvre's Spatial Triad]]"
@@ -79,10 +81,11 @@ related_arguments:
   - "[[Argument_Rowe_2022_IJER]]"
   - "[[Argument_Rowe_2023_ECNUROE]]"
   - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Wu_2026_ICE]]"
 confidence: high
 status: stable
 created: 2026-06-07
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 
 ---
@@ -248,6 +251,6 @@ updated: 2026-12-13
 > - [[Argument_Rowe_2022_IJER\|Rowe (2022)]] — 结合社会-物质理论与关系空间视角，揭示澳大利亚国家教育科研组织如何借由耐用客体与公私董事网络构筑排他性证据空间。
 > - [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]] — 运用关系性空间与政策装配视角，剖析由 [[Social Ventures Australia\|SVA]] 辐射的澳大利亚[[Venture Philanthropy\|风险慈善]]网络如何跨越行政边界并重塑国家实践。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 承接 2014 年关系性空间倡议，将其拓展至[[Social Topology|社会拓扑学]]、[[Spatial-Temporalities|空间-时间性]]与[[Beyond-Human Spatialities|超越人类的空间性]]，分析平台化治理与全球危机。
-> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 将五种关系性空间框架应用于可见的学习全球迁移分析，指出跨国教育公司绕开民族国家成为五种空间之外的关键节点。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 将五种关系性空间框架应用于[[Visible Learning|可见的学习]]全球迁移分析，指出跨国教育公司绕开民族国家成为五种空间之外的[[Critical Junctures|关键节点]]。
 
 

@@ -8,7 +8,7 @@ aliases:
 summary: "历史制度主义渐进变迁理论中的四类变革行动者之一，长期谋求彻底推翻旧制度，短期采取公开违规与正面对抗策略；在弱否决可能性与低解释执行裁量权下驱动制度置换，在联盟博弈中必须拉拢摇摆的机会主义者跨过临界阈值以实现突破"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 22
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -19,15 +19,18 @@ tags:
   - historical-institutionalism
   - institutional-displacement
 related_concepts:
+  - "[[Institutional Maintenance]]"
   - "[[Veto Possibilities]]"
   - "[[Enforcement Discretion]]"
   - "[[Institutional Displacement]]"
   - "[[Opportunists]]"
   - "[[Subversives]]"
   - "[[Symbionts]]"
+  - "[[Critical Junctures]]"
   - "[[Institutional Layering]]"
   - "[[Institutional Drift]]"
   - "[[Institutional Conversion]]"
+  - "[[Student Attitude]]"
   - "[[Zone of Discretion]]"
   - "[[Paradigm]]"
   - "[[Avatar]]"
@@ -49,13 +52,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-03
+updated: 2026-12-20
 ---
 
 ---
 
 > [!def] Insurrectionaries
-> 起义者（Insurrectionaries）是[[James Mahoney|詹姆斯·马奥尼]]（James Mahoney）与[[Kathleen Thelen|凯瑟琳·希伦]]（Kathleen Thelen）（2009）[[Theory of Gradual Institutional Change|渐进制度变迁理论]]中界定的四类制度变革行动者之一。该类型通过脱钩行动者的长期制度维系目标与短期策略遵从行为确立，特指长期目标明确寻求废除或推翻既有制度（不追求制度维系）、短期在日常博弈中采取公开违规与公然抵制策略（不遵守规则）的政治主体。在守旧阵营缺乏强力否决点且规则边界刚性清晰（弱[[Veto Possibilities|否决可能性]] + 低解释[[Enforcement Discretion|执行裁量权]]）的制度情境下，起义者主导驱动外生或双轨排他性新体系的建立，成为推动[[Institutional Displacement|制度置换]]的核心力量；在联盟政治中，起义者绝不与制度支持者结盟，必须在体制挑战者阵营中寻求广泛联合，并致力于向摇摆的[[Opportunists|机会主义者]]传递不可逆变革信号以触发级联突破（[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney & Thelen, 2009, pp. 23–24, 28, 30–31]]）。
+> 起义者（Insurrectionaries）是[[James Mahoney|詹姆斯·马奥尼]]（James Mahoney）与[[Kathleen Thelen|凯瑟琳·希伦]]（Kathleen Thelen）（2009）[[Theory of Gradual Institutional Change|渐进制度变迁理论]]中界定的四类制度变革行动者之一。该类型通过脱钩行动者的长期[[Institutional Maintenance|制度维系]]目标与短期策略遵从行为确立，特指长期目标明确寻求废除或推翻既有制度（不追求制度维系）、短期在日常博弈中采取公开违规与公然抵制策略（不遵守规则）的政治主体。在守旧阵营缺乏强力否决点且规则边界刚性清晰（弱[[Veto Possibilities|否决可能性]] + 低解释[[Enforcement Discretion|执行裁量权]]）的制度情境下，起义者主导驱动外生或双轨排他性新体系的建立，成为推动[[Institutional Displacement|制度置换]]的核心力量；在联盟政治中，起义者绝不与制度支持者结盟，必须在体制挑战者阵营中寻求广泛联合，并致力于向摇摆的[[Opportunists|机会主义者]]传递不可逆变革信号以触发级联突破（[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney & Thelen, 2009, pp. 23–24, 28, 30–31]]）。
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向对既有体制合法性持有根本否定立场、以推翻旧规则为长远诉求、并采取正面突破与拒不遵从策略的激进变革主体。
@@ -63,7 +66,7 @@ updated: 2026-11-03
 > - **边界** 区别于体制内隐蔽潜伏、伪装合规的[[Subversives|颠覆者]]，自身利益依附于旧体制的[[Symbionts|共生者]]，以及对体制存续持模糊偏好的[[Opportunists|机会主义者]]。
 
 > [!citation-card] 起义者的行为特征与置换导向
-> 制度创新者中的起义者类型已被广泛理论化，并代表了许多制度主义者在解释急剧变迁模式时对变革行动者的典型构想。事实上，当起义者在冲突中占据上风时，他们可能主导关键节点时期，推动制度现状迅速瓦解并代之以激进的新规则。因此，起义者尤其与直接置换的模式相联系。此外，迅速置换制度正是他们的目标。如果置换是渐进发生的，很可能是因为起义者无法如愿推进快速变迁。[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, p. 24)]]
+> 制度创新者中的起义者类型已被广泛理论化，并代表了许多制度主义者在解释急剧变迁模式时对变革行动者的典型构想。事实上，当起义者在冲突中占据上风时，他们可能主导[[Critical Junctures|关键节点]]时期，推动制度现状迅速瓦解并代之以激进的新规则。因此，起义者尤其与直接置换的模式相联系。此外，迅速置换制度正是他们的目标。如果置换是渐进发生的，很可能是因为起义者无法如愿推进快速变迁。[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, p. 24)]]
 >
 > *The insurrectionary variety of institutional innovator is widely theorized and represents the way that many institutionalists think about change agents when explaining abrupt patterns of change. Indeed, when insurrectionaries prevail in conflicts, they may lead critical-juncture periods that see the rapid overturning of the institutional status quo in favor of radically new rules. Insurrectionaries, therefore, may be especially linked to patterns of outright displacement. Moreover, the rapid displacement of institutions is precisely their goal. If displacement occurs gradually, it is likely because insurrectionaries are unable to make things change as quickly as they would like.*
 
@@ -85,7 +88,7 @@ updated: 2026-11-03
 ---
 
 > [!feature] 核心维度与行动特征
-> - **长远反体制目标（Anti-system goals）** 对现存制度的价值基础与资源分配格局持彻底否定态度，拒绝承认其长期合法性，明确以终结或替代该制度为根本目标（[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney & Thelen, 2009, pp. 23–24]]）。
+> - **长远反体制目标（Anti-system goals）** 对现存制度的价值基础与资源分配格局持彻底否定[[Student Attitude|态度]]，拒绝承认其长期合法性，明确以终结或替代该制度为根本目标（[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney & Thelen, 2009, pp. 23–24]]）。
 > - **短期公开不依从策略（Open noncompliance）** 拒绝在既有制度框架内进行细枝末节的游说或隐蔽妥协，采取公开打破规则、正面对抗或动员体制外平行动员的行为模式。
 > - **弱否决与低裁量情境的制度匹配** 在政治体制缺乏有效否决权且法律条文缺乏自由裁量缝隙的语境下，起义者成为最具因果优势的变革主体：守旧派无法阻挡修法，而规则刚性使内部转用失效，唯有全面替代。
 > - **渐进置换与急进置换的双轨性** 起义者的原初诉求始终是快速推翻体制；当出现渐进置换时，是受限于资源劣势，被迫采取引入双轨竞争机制逐步蚕食旧体制的耐力战（[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney & Thelen, 2009, p. 24]]），有别于起义者放弃了激进意图。

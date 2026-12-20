@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: denmark
 person_region: "denmark"
-person_related_count: 34
+person_related_count: 35
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ tags:
   - stance/critique
 related_concepts:
   - "[[Positivism]]"
+  - "[[Critical Junctures]]"
   - "[[Scientism]]"
   - "[[Ontology]]"
   - "[[Epistemology]]"
@@ -34,12 +35,12 @@ related_concepts:
   - "[[Objectivism]]"
   - "[[Dehumanization]]"
   - "[[Alienation]]"
-  - "[[Interpretive Paradigm]]"
   - "[[Variable]]"
+  - "[[Romantic Irony]]"
+  - "[[Interpretive Paradigm]]"
   - "[[Anthropomorphic Model]]"
   - "[[Critical Pedagogy]]"
   - "[[Paradigm]]"
-  - "[[Romantic Irony]]"
   - "[[Indirect Communication]]"
   - "[[Scientific Method]]"
   - "[[Instrumental Rationality]]"
@@ -60,21 +61,21 @@ related_facts:
   - "[[Protestant Pietism]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
-  - "[[Argument_Hammermeister_2002_Cambridge]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 confidence: high
 status: active
 created: "2026-06-13"
-updated: "2026-12-15"
+updated: 2026-12-20
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 丹麦哲学家、神学家、思想家，19世纪欧陆反[[Georg Wilhelm Friedrich Hegel\|黑格尔]]理性主义体系的核心代表，被公认为存在主义（Existentialism）哲学的先驱与开创者。
-> - **核心角色** 在探究哲学与方法论批判网络中，承担着从生存论维度解构[[Positivism\|实证主义]]“客观性神话”的关键节点功能；提出“主观性即真理”，为反思[[Scientism\|科学主义]]与量化霸权提供了坚实的[[Ontology\|本体论]]与[[Epistemology\|认识论]]防线。
+> - **核心角色** 在探究哲学与方法论批判网络中，承担着从生存论维度解构[[Positivism\|实证主义]]“客观性神话”的[[Critical Junctures|关键节点]]功能；提出“主观性即真理”，为反思[[Scientism\|科学主义]]与量化霸权提供了坚实的[[Ontology\|本体论]]与[[Epistemology\|认识论]]防线。
 > - **代表贡献** 提出个体生存的不可概念化命题；反思客观性幻觉并倡导恢复“主观性的能力”；揭示大众群众心态与[[Technical Rationality\|技术理性]]导致的个体去人化危机。
 
 > [!citation-card] Warnock 论真理的主观性之光
@@ -127,7 +128,7 @@ updated: "2026-12-15"
 > >
 > > *This realization of a person’s potential was for him the meaning of existence which he saw as ‘concrete and individual, unique and irreducible, not amenable to conceptualization’.*
 
-> [!person-thesis] 主张三｜浪漫反讽使诗人自封为凌驾理念与现象之上的主宰，瓦解人类生存的严肃与谦卑
+> [!person-thesis] 主张三｜[[Romantic Irony|浪漫反讽]]使诗人自封为凌驾理念与现象之上的主宰，瓦解人类生存的严肃与谦卑
 > 在《论反讽概念》（1841）中，克尔凯郭尔严厉批判以[[Friedrich Schlegel|弗里德里希·施莱格尔]]为代表的[[Romantic Irony|浪漫反讽]]，指出浪漫诗人将自己置于凌驾理念与现象之上的绝对主宰地位，随心捆绑与松绑，令[[Socrates|苏格拉底]]反讽原有的严肃、感恩与谦卑从人类生存中消逝，暴露出过度膨胀之自我的狂妄以及共同体伦理根基的失落。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 84–85)]]
 
 ---

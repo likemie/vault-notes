@@ -12,7 +12,7 @@ summary: "运用数学与统计学方法对学术文献外部特征、引文网�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 44
+method_related_count: 45
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Literature Review]]"
   - "[[Causality]]"
   - "[[Knowledge Hotspots]]"
+  - "[[Critical Junctures]]"
   - "[[Variable]]"
   - "[[Survivorship Bias]]"
   - "[[Research Utilization]]"
@@ -117,7 +118,7 @@ updated: 2026-12-20
 > 2. **数据清洗与规范化** 去除重复记录，合并同义关键词与同名异义学者姓名，清洗参考文献缩写歧义，建立停用词表。
 > 3. **基础计量特征统计** 测算发文时序增长趋势、发文国家与机构分布、核心期刊离散度，识别核心学者与高影响力文献。
 > 4. **引文与共现网络建模** 提取文献共被引矩阵或关键词共现矩阵，设定节点连接与共引阈值，剔除孤立节点与微弱连接。
-> 5. **聚类提取与拓扑分析** 应用网络社团结构探测算法划分知识子群，计算关键节点的中心度指标，识别桥接不同聚类的枢纽节点。
+> 5. **聚类提取与拓扑分析** 应用网络社团结构探测算法划分知识子群，计算[[Critical Junctures|关键节点]]的中心度指标，识别桥接不同聚类的枢纽节点。
 > 6. **质性研读与理论阐释** 调取各聚类中的高被引文献展开精读，结合学科制度史对量化图谱揭示的学派分化与演进机制进行实质阐述。
 
 > [!method-stack] 数据与[[Variable|变量]]

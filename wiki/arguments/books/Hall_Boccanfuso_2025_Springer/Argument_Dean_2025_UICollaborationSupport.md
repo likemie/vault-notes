@@ -12,9 +12,9 @@ title: "Argument_Dean_2025_UICollaborationSupport"
 argument_key: "Argument_Dean_2025_UICollaborationSupport"
 argument_display_title: "Gaining support within universities for collaboration"
 argument_kind: "books"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#e5e7eb"
 citation: "Dean, C. B., Milligan, I., Yu, A., Szarka, M., Hannon, A., & Carroll-Dee, A. (2025). Gaining support within universities for collaboration. In R. Hall & A. Boccanfuso (Eds.), University-industry collaboration: Innovation at the interface (pp. 241–256). Springer."
 tags: ["theme/university-industry-collaboration", "theme/faculty-engagement", "theme/research-assessment", "region/canada"]
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Cooperative Education]]"
   - "[[Document]]"
   - "[[Technology Transfer]]"
+  - "[[Student Attitude]]"
   - "[[Academic Freedom]]"
   - "[[Technology Transfer Office]]"
   - "[[STEM Education]]"
@@ -43,6 +44,7 @@ related_concepts:
   - "[[Co-Design]]"
   - "[[Research Problem]]"
   - "[[Knowledge Mobilisation]]"
+  - "[[Critical Junctures]]"
   - "[[Knowledge Production]]"
   - "[[Incubation]]"
   - "[[Boundary Spanner]]"
@@ -67,7 +69,7 @@ sources:
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-06-03
-updated: 2026-11-15
+updated: 2026-12-20
 year: 2025
 doi: ""
 citation_aliases:
@@ -105,7 +107,7 @@ citation_aliases:
 > [!info] 前提：两类障碍——为什么教师不合作
 > Bruneel、D'Este and Salter(2010)将产学合作的障碍分为两类(p.245)：
 
-**第一类：产学取向差异（differences in UI orientation）**。大学与企业在使命、文化和价值观上存在系统性差异。滑铁卢大学的六个学院（艺术、环境、健康、工程、数学、科学）各自有不同的合作文化：工程学院的文化期待教师从事应用研究，产学合作几乎被视为常态；文学院的研究伙伴关系则更多面向非营利组织和政府机构，合作体量较低，行政支持资源也相应较少(pp.246–247)。即使在工程学院，部分教师对产学合作仍持保留态度，担心[[Academic Freedom|学术自由]]受限、研究成果无法自由发表、以及被产业议程绑架(pp.247–248)。然而 Sjöo & Hellström(2019)指出，没有证据表明这些担忧与实际合作能力之间存在关联，担忧更多来自信息不对称而非实质性障碍(p.248)。
+**第一类：产学取向差异（differences in UI orientation）**。大学与企业在使命、文化和价值观上存在系统性差异。滑铁卢大学的六个学院（艺术、环境、健康、工程、数学、科学）各自有不同的合作文化：工程学院的文化期待教师从事应用研究，产学合作几乎被视为常态；文学院的研究伙伴关系则更多面向非营利组织和政府机构，合作体量较低，行政支持资源也相应较少(pp.246–247)。即使在工程学院，部分教师对产学合作仍持保留[[Student Attitude|态度]]，担心[[Academic Freedom|学术自由]]受限、研究成果无法自由发表、以及被产业议程绑架(pp.247–248)。然而 Sjöo & Hellström(2019)指出，没有证据表明这些担忧与实际合作能力之间存在关联，担忧更多来自信息不对称而非实质性障碍(p.248)。
 
 **第二类：交易相关障碍（transaction-related barriers）**。即使教师有意愿合作，复杂的合同谈判也足以让许多教师望而却步，尤其是知识产权归属和保密条款。研究合同涉及大学内部多方（教师项目负责人、院系、合同与拨款部门、[[Technology Transfer Office|技术许可办公室]]）和企业内部多方（研究伙伴、管理层、法务部门），协调成本极高(pp.247–248)。
 
@@ -238,7 +240,7 @@ citation_aliases:
 
 28. RIA 的[[Knowledge Mobilisation|知识动员]]网络是其区别于典型大学研究机构的最显著特征。传统大学研究中，研究成果通过期刊论文进入学术社区，再（如果幸运的话）在若干年后间接影响实践。RIA 的知识动员机制完全颠覆了这一模式(p.253)：
 
-> **Schlegel 功能性体适能评估方案（Schlegel Functional Fitness Assessment）** 是这一机制的关键节点。新入住 Schlegel Villages 退休住宅的居民可以参与该评估，评估聚焦于身体和运动能力，并据此给出由注册运动学家（Registered Kinesiologist，每个 Schlegel Village 都配有一名）指导的体育活动建议。
+> **Schlegel 功能性体适能评估方案（Schlegel Functional Fitness Assessment）** 是这一机制的[[Critical Junctures|关键节点]]。新入住 Schlegel Villages 退休住宅的居民可以参与该评估，评估聚焦于身体和运动能力，并据此给出由注册运动学家（Registered Kinesiologist，每个 Schlegel Village 都配有一名）指导的体育活动建议。
 
 > RIA 开发的新技术可以直接嵌入这一评估方案。具体案例：**脑血管健康生物标志物（cerebrovascular health biomarkers）** 的新检测方法被添加到功能性体适能评估中，使新诊断技术对老龄化人群的研究影响加速扩散(p.253)。
 

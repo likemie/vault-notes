@@ -5,7 +5,7 @@ aliases:
 summary: "行动者通过动员科技与隐性知识、建立知识领导力并重塑全球治理关系与制度语境的行动能力。在高等教育地缘政治中体现为国家依托多边学术联盟辐射知识治理模式，在跨国政策流动中展现为全球南方源于本土扎根与道义团结的代表性知识对北方技术专长垄断的挑战与反向扩散。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 32
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,15 +29,18 @@ related_concepts:
   - "[[Scientific Mobility]]"
   - "[[Epistemic Governance]]"
   - "[[Research Universities]]"
+  - "[[Network Centrality]]"
   - "[[Representational Knowledge]]"
   - "[[Policy Mobility]]"
   - "[[Critical Pedagogy]]"
   - "[[Conditional Cash Transfers]]"
   - "[[Policy Ambassador]]"
+  - "[[Regionness]]"
   - "[[Outward-Oriented Internationalization]]"
   - "[[Construct]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Paradigm]]"
+  - "[[Internationalism]]"
 related_theories:
   - "[[Tianxia Heuristic]]"
 related_methods: []
@@ -58,7 +61,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-19
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -110,7 +113,7 @@ updated: 2026-11-11
 ---
 
 > [!concept-proposition] 命题二｜知识权力与[[Knowledge Diplomacy|知识外交]]在外向型战略中呈现功能互补
-> **复合型外向战略逻辑** 该命题探讨新兴大国在构建跨国学术网络时，如何协同运用不同类型的多边机制加速全球网络中心性确立。
+> **复合型外向战略逻辑** 该命题探讨新兴大国在构建跨国学术网络时，如何协同运用不同类型的多边机制加速全球[[Network Centrality|网络中心性]]确立。
 
 > [!claim] Chou, M.-H. and Demiryol, T.
 > **双轨并行加速网络中心性确立** 新兴大国在构建跨国学术网络时并行采纳两种逻辑，依靠开放型网络扩大连接广度，依靠精英型联盟深化规则主导权，共同加速其全球网络中心地位的常态化确立。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1702–1705)]]
@@ -128,7 +131,7 @@ updated: 2026-11-11
 > [!contrast-table] 知识权力核心命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **制度载体论** | 依托排他性旗舰联盟设定议程，实现区域性知识治理模式辐射 | 区域高水平研究型大学闭门多边合作 | [[Argument_Chou_Demiryol_2024_HE\|Chou and Demiryol (2024)]] |
+> | **制度载体论** | 依托排他性旗舰联盟设定议程，实现[[Regionness\|区域性]]知识治理模式辐射 | 区域高水平研究型大学闭门多边合作 | [[Argument_Chou_Demiryol_2024_HE\|Chou and Demiryol (2024)]] |
 > | **功能互补论** | 开放型外交与精英型权力协同，加速全球知识网络中心化 | 新兴大国[[Outward-Oriented Internationalization\|外向型高等教育国际化]]战略推进 | [[Argument_Chou_Demiryol_2024_HE\|Chou and Demiryol (2024)]] |
 > | **代表性知识权力论** | 源于本土扎根与道义团结的代表性知识反向流动，打破北方技术官僚专长的单向垄断 | 国际发展援助、南南政策循环与全球南方批判思想反向扩散 | [[Argument_Stone_2020_PolSoc\|Stone et al. (2020, pp. 2–6)]] |
 
@@ -148,7 +151,7 @@ updated: 2026-11-11
 
 > [!critique] 理论局限与概念反思
 > - **二元分类的解释限度** 将跨国学术合作截然划分为地缘博弈取向的知识权力或利他互惠取向的[[Knowledge Diplomacy|知识外交]]，易割裂复杂的现实政策实践，遮蔽行动者在具体项目中的多元诉求与灵活调试。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1702–1705)]]
-> - **西方中心主义价值预设** 传统权力与外交概念深植于战后北美自由国际主义传统；引入包容等级与平等的[[Tianxia Heuristic|天下启发式]]视角（Tianxia heuristic），有助于更加契合非西方大国在网络互联中的空间治理逻辑。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1704)]]
+> - **西方中心主义价值预设** 传统权力与外交概念深植于战后北美自由[[Internationalism|国际主义]]传统；引入包容等级与平等的[[Tianxia Heuristic|天下启发式]]视角（Tianxia heuristic），有助于更加契合非西方大国在网络互联中的空间治理逻辑。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1704)]]
 
 ---
 

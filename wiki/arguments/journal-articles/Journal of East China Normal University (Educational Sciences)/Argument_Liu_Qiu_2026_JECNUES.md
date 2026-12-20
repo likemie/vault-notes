@@ -19,12 +19,16 @@ tags:
   - theme/academic-talent
   - method/quantitative
 related_concepts:
+  - "[[Important World Education Center]]"
   - "[[Big Science]]"
   - "[[EST Integrated Development]]"
   - "[[Epistemology]]"
   - "[[Operationalization]]"
   - "[[International Education Hubs]]"
   - "[[Scientific and Technical Human Capital]]"
+  - "[[Knowledge Diplomacy]]"
+  - "[[Technopole]]"
+  - "[[Knowledge Spillover]]"
   - "[[Scientific Mobility]]"
   - "[[Variable]]"
   - "[[Construct]]"
@@ -46,8 +50,11 @@ related_theories:
 related_methods:
   - "[[Principal Component Analysis]]"
   - "[[Kernel Density Estimation]]"
+  - "[[Education Index Conversion Factor]]"
+  - "[[Min-Max Normalization]]"
   - "[[h-Index]]"
   - "[[hm-Index]]"
+  - "[[Composite Citation Indicator]]"
   - "[[KMO and Bartlett's Test of Sphericity]]"
   - "[[Ordinary Least Squares]]"
   - "[[Granger Causality Test]]"
@@ -57,10 +64,13 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Jane Knight]]"
+  - "[[Theodore Schultz]]"
   - "[[Harriet Zuckerman]]"
+  - "[[Manuel Castells]]"
   - "[[Jorge E. Hirsch]]"
-  - "[[Lesley Bartlett]]"
+  - "[[Joseph Ben-David]]"
 related_facts:
+  - "[[Group of Seven]]"
   - "[[TIMSS]]"
   - "[[PIRLS]]"
   - "[[PISA]]"
@@ -68,11 +78,14 @@ related_facts:
   - "[[PASEC]]"
   - "[[LLECE]]"
   - "[[PILNA]]"
+  - "[[EGRA]]"
   - "[[World Bank]]"
   - "[[UNESCO Institute for Statistics]]"
   - "[[UNESCO]]"
   - "[[Scopus]]"
+  - "[[Google Scholar]]"
   - "[[Web of Science]]"
+  - "[[University of Bologna]]"
   - "[[The Royal Society]]"
   - "[[United States Congress]]"
   - "[[CHIPS and Science Act]]"
@@ -90,9 +103,9 @@ title: "Argument_Liu_Qiu_2026_JECNUES"
 argument_key: "Argument_Liu_Qiu_2026_JECNUES"
 argument_display_title: "世界教育、科技、人才中心演变的一致性：基于20万名科学家的队列分析"
 argument_kind: "journal-article"
-argument_related_count: 53
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 66
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Journal of East China Normal University (Educational Sciences)"
 book_title: ""
@@ -104,7 +117,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 在新一轮科技革命与产业变革重构全球创新版图、各国围绕科技制高点与高端人才激烈竞争的背景下，世界教育中心、科技中心与人才中心的周期性转移遵循何种客观规律？科学家在三大中心联动演进中居于何种位置，对经济增长、教育发展与科技进步具有多大的统计促进效应？跨越 1930—2019 年九个科学家队列与主要发达经济体（七国集团成员国）及中国的长期分布动态，是否支持三大中心演变具有时空一致性的判断？
+> 在新一轮科技革命与产业变革重构全球创新版图、各国围绕科技制高点与高端人才激烈竞争的背景下，[[Important World Education Center|世界教育中心]]、科技中心与人才中心的周期性转移遵循何种客观规律？科学家在三大中心联动演进中居于何种位置，对经济增长、教育发展与科技进步具有多大的统计促进效应？跨越 1930—2019 年九个科学家队列与主要发达经济体（[[Group of Seven|七国集团]]成员国）及中国的长期分布动态，是否支持三大中心演变具有时空一致性的判断？
 
 > [!claim] 核心主张
 > 科学家位居世界教育、科技、人才三大中心演变的核心交汇位置，其复合学术影响力显著促进经济增长、科技进步与教育发展；横跨 1930—2019 年九个队列的相关性轨迹以及[[Group of Seven|七国集团]]（Group of Seven, G7）与中国 150,049 名科学家的非参数分布表明，三大中心的演变呈现时空一致性。在[[Big Science|大科学]]时代推进[[EST Integrated Development|教育科技人才一体化发展]]，需在[[Epistemology|认识论]]上明确科学家的头雁地位、缩短科学家战略价值转化的时间差，并发挥国家选才育才的战略引领作用。
@@ -138,8 +151,8 @@ issuing_organization: ""
 > [!index-table] 核心[[Variable|变量]]操作化定义与编码规程
 > | [[Variable\|变量]]维度与分类 | [[Construct\|理论构念]]与操作化定义 | 核心指标、测量工具与处理规则 |
 > |---|---|---|
-> | **教育指数**<br>（Education Index, Edu） | 以学生[[Learning Outcomes\|学习结果]]作为世界教育中心的代理变量（Pritchett, 2001）。 | 整合近三十年 8 项国际与区域学生成绩测试：国际数学与科学趋势研究（[[TIMSS]]）、国际阅读能力进展研究（[[PIRLS]]）、国际学生评估项目（[[PISA]]）、南非和东非教育质量监测联盟项目（[[SACMEQ]]）、法语国家教育系统分析项目（[[PASEC]]）、拉丁美洲教育质量评估实验室项目（[[LLECE]]）、太平洋岛屿识字和识数评估项目（[[PILNA]]）与[[EGRA|低年级阅读评估项目]]（Early Grade Reading Assessment, EGRA）；参照 Hanushek and Woessmann (2008) 与 Angrist et al. (2021) 以[[Education Index Conversion Factor|锚定测试公约折换率]]统一 2000 年以来口径并取对数。 |
-> | **科技指数**<br>（Science and Technology Index, STI） | 作为世界科技中心的代理变量，涵盖创新投入、科创环境与科技产出三个维度（Makkonen & van der Have, 2013; Shantal et al., 2023）。 | 整合[[World Bank\|世界银行]]全球治理指标（Worldwide Governance Indicators, WGI）、[[UNESCO Institute for Statistics\|联合国教科文组织统计研究所]]数据库（[[UNESCO]] Institute for Statistics, UIS）与世界信息通信技术指标（World Information and Communication Technology Indicators, World ICT Indicators）。纳入全职科创研发人员数（每百万人）、政府科创支出（%）、政府风险投资（%）、校企科创合作情况（分）、知识密集型岗位（%）、带宽速度（Mbps）、专利合作条约（Patent Cooperation Treaty, PCT）专利数（个）、高科技出口额（百万美元）与知识产权出口额（百万美元）。为防止多重共线性，绝对相关性超 0.95 的子指标赋权 0.5，其余赋权 1，经[[Min-Max Normalization|离差标准化法]]（Min-Max normalization）处理异常值后加权求均值并取对数。 |
+> | **教育指数**<br>（Education Index, Edu） | 以学生[[Learning Outcomes\|学习结果]]作为世界教育中心的代理变量（Pritchett, 2001）。 | 整合近三十年 8 项国际与区域学生成绩测试：国际数学与科学趋势研究（[[TIMSS]]）、国际阅读能力进展研究（[[PIRLS]]）、国际学生评估项目（[[PISA]]）、南非和东非教育质量监测联盟项目（[[SACMEQ]]）、法语国家教育系统分析项目（[[PASEC]]）、拉丁美洲教育质量评估实验室项目（[[LLECE]]）、太平洋岛屿识字和识数评估项目（[[PILNA]]）与[[EGRA\|低年级阅读评估项目]]（Early Grade Reading Assessment, EGRA）；参照 Hanushek and Woessmann (2008) 与 Angrist et al. (2021) 以[[Education Index Conversion Factor\|锚定测试公约折换率]]统一 2000 年以来口径并取对数。 |
+> | **科技指数**<br>（Science and Technology Index, STI） | 作为世界科技中心的代理变量，涵盖创新投入、科创环境与科技产出三个维度（Makkonen & van der Have, 2013; Shantal et al., 2023）。 | 整合[[World Bank\|世界银行]]全球治理指标（Worldwide Governance Indicators, WGI）、[[UNESCO Institute for Statistics\|联合国教科文组织统计研究所]]数据库（[[UNESCO]] Institute for Statistics, UIS）与世界信息通信技术指标（World Information and Communication Technology Indicators, World ICT Indicators）。纳入全职科创研发人员数（每百万人）、政府科创支出（%）、政府风险投资（%）、校企科创合作情况（分）、知识密集型岗位（%）、带宽速度（Mbps）、专利合作条约（Patent Cooperation Treaty, PCT）专利数（个）、高科技出口额（百万美元）与知识产权出口额（百万美元）。为防止多重共线性，绝对相关性超 0.95 的子指标赋权 0.5，其余赋权 1，经[[Min-Max Normalization\|离差标准化法]]（Min-Max normalization）处理异常值后加权求均值并取对数。 |
 > | **人才指数**<br>（Talent Index, TI） | 作为世界人才中心的代理变量，度量高水平科学家的复合学术贡献（Lippi & Mattiuzzi, 2017; Ioannidis et al., 2016）。 | 选自摘要与引文数据库（[[Scopus]]）、[[Google Scholar\|谷歌学术]]（Google Scholar）、科睿唯安（Clarivate Analytics）与科学引文索引数据库（[[Web of Science]]），剔除自引数据。合并 1996—2022 年总引用数（$NC$）、独著被引数（$NCS$）、独著或第一作者被引数（$NCSF$）、独著或第一作者或最后作者被引数（$NCSFL$）、[[Jorge E. Hirsch\|Hirsch]]（2005）提出的 [[h-Index\|h 指数]]（$H$）以及 Schreiber（2008）提出的 [[hm-Index\|修正 h 指数]]（$H_m$），按[[Composite Citation Indicator\|复合引文指标]]对六项标准化对数项求和并取几何平均值。 |
 > | **国家或地区特征** | 刻画宏观经济发展水平与人口、地理背景条件。 | 以人均国内生产总值（Gross Domestic Product, GDP，2024 年计价美元，取对数）作为经济发展水平代理变量，并控制人口增长率（%）、收入水平与地理特征。 |
 >
@@ -230,7 +243,7 @@ issuing_organization: ""
 > [!phase] 世界教育、科技、人才中心的历史转移序列
 >
 > - **16 世纪意大利：文艺复兴与中世纪大学兴起**
->   依托文艺复兴与科学革命，意大利凭借博洛尼亚大学等中世纪大学及经济文化吸引力聚集欧洲高水平教育、科学与人才要素，成为世界最早一批教育与科学中心（周洪宇和李宇阳, 2024; 黄宝印和陈建伟, 2025）。
+>   依托文艺复兴与科学革命，意大利凭借[[University of Bologna|博洛尼亚大学]]等中世纪大学及经济文化吸引力聚集欧洲高水平教育、科学与人才要素，成为世界最早一批教育与科学中心（周洪宇和李宇阳, 2024; 黄宝印和陈建伟, 2025）。
 >
 > - **17 世纪英国：[[The Royal Society|皇家学会]]与制度化科学共同体**
 >   伴随早期城镇化与工业化，英国成立[[The Royal Society|英国皇家学会]]，建立起制度化的科学共同体，科学家群体相继在经典力学、电磁学与进化生物学等领域取得突破，形成具有组织规模的世界中心（高书国, 2023）。
@@ -282,7 +295,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 人才解释了六成以上的数据差异
 
 > [!evidence-grid] 主成分分析关键检验与权重
-> - **适配性检验** KMO 值为 0.811，[[Lesley Bartlett|巴特利特]]（Bartlett）球形检验近似卡方为 357.177（自由度为 10，$p < 0.001$），数据适合提取主成分。
+> - **适配性检验** KMO 值为 0.811，巴特利特（Bartlett）球形检验近似卡方为 357.177（自由度为 10，$p < 0.001$），数据适合提取主成分。
 > - **人才指数主导** 人才指数特征值最大（3.018），单独解释 60.38% 的方差差异。
 > - **三指数权重对比** 人才指数权重（68.18%）远高于科技指数（19.90%）和教育指数（11.92%）。
 
@@ -317,7 +330,7 @@ issuing_organization: ""
 > **注** 括号内为[[Standard Error|标准误]]；*、**、*** 分别表示在 10%、5% 和 1% 水平上显著。
 
 > [!warrant]- 人才指数影响经济、教育与科技的三条作用渠道
-> - **经济增长渠道（+4.1%）** [[Original Innovation Capability|原始创新]]型科学家创造的[[Intellectual Capital|知识资本]]通过技术扩散与知识外溢转化为社会收益，一方面提高[[Total Factor Productivity|全要素生产率]]与社会边际生产率，另一方面提升社会平均人力资本水平并改善福利（[[New Growth Theory\|新增长理论]]；Jones & Romer, 2010）。
+> - **经济增长渠道（+4.1%）** [[Original Innovation Capability|原始创新]]型科学家创造的[[Intellectual Capital|知识资本]]通过技术扩散与知识外溢转化为社会收益，一方面提高[[Total Factor Productivity|全要素生产率]]与社会边际生产率，另一方面提升社会平均人力资本水平并改善福利（新增长理论；Jones & Romer, 2010）。
 > - **教育发展渠道（+1.3%）** 科学家通过传递科研过程、澄清学科概念、解构科学模型、参与科教研究与培养科学教师深度参与科学教育，衔接科学实践与教学资源（朱晶和姜雪峰, 2024）。
 > - **科技进步渠道（+5.4%）** 人才弹性在三者中最高；科学家兼具异质互补的科学知识与产业知识，其区域集聚促进学术与技术融合并产生聚集效应，为技术创新提供动能（Lee et al., 2018; 侯纯光等, 2025）。
 

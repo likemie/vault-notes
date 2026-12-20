@@ -9,7 +9,7 @@ title: "Argument_Cowen_2023_CE"
 argument_key: "Argument_Cowen_2023_CE"
 argument_display_title: "Comparative education: and now? Comparative Education, 59(3), 326–340"
 argument_kind: "journal-article"
-argument_related_count: 78
+argument_related_count: 79
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Major Silences]]"
   - "[[Grand Theory]]"
   - "[[Policy Science in Comparative Education]]"
+  - "[[Critical Junctures]]"
   - "[[Solutions-Comparative-Education]]"
   - "[[Agendas of Attention]]"
   - "[[Politics of Knowledge]]"
@@ -106,7 +107,7 @@ related_arguments:
   - "[[Argument_Cowen_2019_ERE]]"
 status: draft
 created: 2026-06-06
-updated: 2026-12-17
+updated: 2026-12-20
 year: 2023
 doi: "https://doi.org/10.1080/03050068.2023.2240207"
 citation_aliases:
@@ -243,7 +244,7 @@ sources:
 > |---|---|---|---|---|
 > | **历史与情境比较**<br>（求同存异） | 以历史和情境解释社会与教育异同；源起 Sadler，经 [[Isaac Kandel]] 延续至 [[Andreas Kazamias]] 与 [[Nicholas Hans]]。 | 历史（文化入口）、情境（差异原因之所在）。 | 表面保持政治中立，拒绝从理想或现实的国家概念出发。 | 倾向忽视法西斯主义、弥赛亚国家与国家社会主义等极端政治。 |
 > | **[[Convergence Theory in Comparative Education\|趋同理论]]**<br>（Convergence Theory） | 假定各国教育随科学理性、全球趋势或工业化走向趋同；涵盖联合国教科文组织（[[UNESCO\|United Nations Educational, Scientific and Cultural Organization]]，UNESCO）科学理念（Lauwerys, 1957）、国际教育局（International Bureau of Education，IBE）国际教育趋势（Pedro Rosselló；见 Cowen, 1981, 1983）、技术趋同论（Halsey et al., 1965）、现代性理论（Alex Inkeles）及当代新制度主义。 | 同构（isomorphisms）、涌现、发生、成形等温和且主体模糊的动词。 | 表面中性，将新同构描绘为自然、正常且良性的过程。 | 掩盖促成同构背后的具体权力施动者与政治强加机制。 |
-> | **[[Policy Science in Comparative Education\|政策科学]]**<br>（Policy Science） | 认定比较教育的本质属性与正当功能就是成为政策科学；代表学者有布莱恩·霍姆斯（[[Brian Holmes]]；见 Holmes, 1984）与 [[Edmund King]]，以及 2010 年代后部分世界教育年鉴。 | 决策关键节点（critical points of decision）、政策建议。 | 毫不中立，主动与自由民主国家中的民主权力结盟。 | 假定决策者理性求教，将学科限定为权力建制的政策顾问。 |
+> | **[[Policy Science in Comparative Education\|政策科学]]**<br>（Policy Science） | 认定比较教育的本质属性与正当功能就是成为政策科学；代表学者有布莱恩·霍姆斯（[[Brian Holmes]]；见 Holmes, 1984）与 [[Edmund King]]，以及 2010 年代后部分世界教育年鉴。 | 决策[[Critical Junctures\|关键节点]]（critical points of decision）、政策建议。 | 毫不中立，主动与自由民主国家中的民主权力结盟。 | 假定决策者理性求教，将学科限定为权力建制的政策顾问。 |
 > | **结果导向**<br>（Outcomes） | 早期为 Lauwerys (1965) 对英、美、法、苏受教育身份理想模型的文化理解（Verstehen）；后期转为 IEA 与 PISA 国际测试驱动的教育效率测量。 | 教育产出、测量技术细节、[[Solutions-Comparative-Education\|解决方案比较教育]]（Cowen, 2014b）。 | 彻底融入在全球确立新自由主义经济定义与特定世界秩序的政治斗争。 | 抽空文化理解与学术复杂性，沦为服务效率运动的社会温度计。 |
 
 > [!sub-claim] 2. 大学靠应用项目养活纯学术，却把学者锁进绩效指标的牢笼

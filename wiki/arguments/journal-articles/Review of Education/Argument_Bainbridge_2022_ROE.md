@@ -11,7 +11,7 @@ title: "Argument_Bainbridge_2022_ROE"
 argument_key: "Argument_Bainbridge_2022_ROE"
 argument_display_title: "Responding to research evidence in Parliament: A case study on selective education policy"
 argument_kind: "journal-article"
-argument_related_count: 21
+argument_related_count: 23
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -31,10 +31,12 @@ related_concepts:
   - "[[Comprehensive Education]]"
   - "[[Literature Review]]"
   - "[[Document]]"
+  - "[[Student Attitude]]"
   - "[[Free School Meals]]"
   - "[[Open-Mindedness]]"
   - "[[Research Scope]]"
   - "[[Internal and External Generalizability]]"
+  - "[[Critical Junctures]]"
   - "[[Falsification]]"
 related_theories:
   - "[[Van Leeuwen's Legitimation Theory]]"
@@ -55,7 +57,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-07'
-updated: 2026-11-21
+updated: 2026-12-20
 year: 2022
 doi: ""
 citation_aliases:
@@ -112,7 +114,7 @@ citation_aliases:
 1. **[[Literature Review|文献综述]]三阶段** 审查政府与学术界对"证据"的不同理解 → 综述证据在政策制定中使用的[[Document|文献]] → 提供选择性教育研究证据与政党宣言概述
 2. **[[Descriptive Analysis|描述统计]]分析（Findings 1）** 以 NVivo 编码议会辩论，识别主题频率和党派分布，发现"好学校"[[Discourse|话语]]的主导地位——164 次提及，保守党 125 vs 工党 30
 3. **轶事分析（Findings 2）** 识别议会辩论中轶事证据的使用模式——保守党使用[[Grammar School|文法学校]]轶事的频率是工党两倍以上（18 vs 8）；31/67 次轶事直接关涉文法学校
-4. **[[Carnivalesque Analysis|嘉年华式分析]]（Findings 3）** 以玩味态度外推政策逻辑——若所有 [[Ofsted]] 评级 good/outstanding 学校均获同等扩展资金，总预算将超 £84 亿
+4. **[[Carnivalesque Analysis|嘉年华式分析]]（Findings 3）** 以玩味[[Student Attitude|态度]]外推政策逻辑——若所有 [[Ofsted]] 评级 good/outstanding 学校均获同等扩展资金，总预算将超 £84 亿
 5. **单场辩论深度分析（Findings 4）** 对 2016 年"教育与社会流动性"辩论进行详细论证分析，追踪证据被接受、回避或道德侧步的具体机制
 6. **讨论与结论** 识别出"建构型道德侧步"——Ofsted 评级被混同为研究证据，构造"文法学校 = 好学校 = 道德上善"的话语链；证据并非完全无效——当社会流动性委员会报告提供了强有力的"内部证据"后，"文法学校促进社会流动"的论述在后续辩论中显著减少
 
@@ -234,7 +236,7 @@ citation_aliases:
 
 **[[Research Scope|研究范围]]极小** 聚焦于一项仅影响少数地方当局的短暂政策（SSEF）和一个国家（英国）的议会辩论，[[Internal and External Generalizability|外部推广性]]有限。但作者论证小案例为分析更大现象提供了"肥沃土壤"。
 
-**时间滞后** 数据来源于 2015–2019 年，论文发表时许多政治角色已变动。但作者指出该辩论处于"关键节点"——[[Grammar School|文法学校]]的社会流动性承诺正被鼓吹、辩论并最终被[[Falsification|证伪]]的时刻。
+**时间滞后** 数据来源于 2015–2019 年，论文发表时许多政治角色已变动。但作者指出该辩论处于"[[Critical Junctures|关键节点]]"——[[Grammar School|文法学校]]的社会流动性承诺正被鼓吹、辩论并最终被[[Falsification|证伪]]的时刻。
 
 **[[Descriptive Analysis|描述统计]]的局限** "未被说出的东西无法被计数"。统计只能捕捉被言说的主题，无法捕捉被系统性沉默的内容。例如，未被评为"good"的学校（隐性"坏学校"）如何在此[[Discourse|话语]]中被剥夺资源和能动性——这一点未被深入探讨。
 

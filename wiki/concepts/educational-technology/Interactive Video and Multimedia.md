@@ -6,23 +6,30 @@ aliases:
 summary: "交互视频与多媒体（Interactive Video and Multimedia）指在知识讲解视频或多媒体环境中嵌入交互式提问与分支反馈的教学媒介，Visible Learning MetaX 综合 9 项元分析显示其对学业成就的效应量为 d = 0.54。"
 type: concept
 domain: "educational-technology"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Feedback]]"
+  - "[[Critical Junctures]]"
+  - "[[Flow]]"
+  - "[[Visible Learning]]"
+  - "[[Academic Achievement]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Effect Size]]"
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Wu_2021_OER]]"
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 
 （交互视频与多媒体）
@@ -32,10 +39,10 @@ updated: 2026-12-13
 > [!def] Interactive Video and Multimedia
 > 交互视频与多媒体指在数字视频或多媒体学习材料中嵌入交互式问题、暂停节点与分支反馈机制的教学媒介，使学习者在观看过程中根据作答结果获得即时或路径分化的指导信息（Fisher et al., 2020；引自 [[Argument_Wu_2021_OER|伍绍杨和彭正梅, 2021]]）。
 
-> [!feature] 教学反馈机制与技术演进
-> - **穿插提问与分支反馈** 在知识讲解视频的关键节点插入测验或思考题，依据学习者的作答触发不同分支的解释与纠错提示，模拟真实课堂的即时交互。
+> [!feature] [[Feedback|教学反馈]]机制与技术演进
+> - **穿插提问与分支反馈** 在知识讲解视频的[[Critical Junctures|关键节点]]插入测验或思考题，依据学习者的作答触发不同分支的解释与纠错提示，模拟真实课堂的即时交互。
 > - **与虚拟现实（Virtual Reality, VR）融合** 结合虚拟现实技术后，交互视频能够提供更高自由度的[[Flow|沉浸体验]]与情境化反馈环境（Fisher et al., 2020；引自 [[Argument_Wu_2021_OER|伍绍杨和彭正梅, 2021]]）。
-> - **实证效应量** 在《[[Visible Learning|可见的学习]]》研究中，互动性视频对学业成就的平均[[Effect Size|效应量]]为 $d = 0.54$，超过 $0.40$ 基准线（Fisher et al., 2020）。
+> - **实证[[Effect Size|效应量]]** 在《[[Visible Learning|可见的学习]]》研究中，互动性视频对[[Academic Achievement|学业成就]]的平均[[Effect Size|效应量]]为 $d = 0.54$，超过 $0.40$ 基准线（Fisher et al., 2020）。
 
 > [!metax-divider]
 
