@@ -3918,5 +3918,15 @@
       "sentence": "**按经济发展与市场化水平制定差异化区域路径** 东部经济发达、市场化程度高的地区依托产业基础以科技创新引领资源配置与人才激励；中西部欠发达地区持续加大教育财政投入、完善硬件设施，并同步推进科技体制市场化改革、优化人才发展环境，分区域分阶段推进一体化建设。",
       "target": "wiki/concepts/educational-philosophy/Alienation.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Education and Economy/Argument_Zong_Fan_Wang_2026_EduEcon.md": [
+    {
+      "sentence": "揭示高等教育人力资本须与相匹配的物质资本、知识资本及组织任务结构结合才能释放生产率收益，据此推导教育与科技投入对人才的调节机制。",
+      "target": "wiki/concepts/instruction-pedagogy/Task Structure.md"
+    },
+    {
+      "sentence": "自动化设备水平",
+      "target": "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
+    }
   ]
 }

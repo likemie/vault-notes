@@ -5,6 +5,10 @@
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/07 克尔凯郭尔，尼采.md"
     },
     {
+      "basename": "EST Integrated Development",
+      "path": "wiki/concepts/political-economy-geopolitics/EST Integrated Development.md"
+    },
+    {
       "basename": "Argument_Wu_Li_2026_EDR",
       "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "2026年文献逐篇核查报告",
       "path": "output/2026年文献逐篇核查报告.md"
-    },
-    {
-      "basename": "深化科教融汇创新实践__推进教育科技人才一体发展_吴衍涛",
-      "path": "output/一体推进教育科技人才发展/深化科教融汇创新实践__推进教育科技人才一体发展_吴衍涛.md"
     }
   ],
   "omittedPaths": [],
