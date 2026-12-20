@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -137,3 +137,4 @@ updated: 2026-11-11
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 阐释自然实验在科学学因果识别中的方法论逻辑，并结合 NIH 青年基金及格线自然实验展示因果识别实证（pp. 249–250）。
 > - [[Argument_Sahlgren_2015_CPS|Sahlgren (2015)]] — 利用芬兰境内瑞典语少数族裔学校构建制度内自然实验，在同等大纲与经费下剥离家庭背景混杂，因果揭示师资选拔门槛对学业产出的决定性影响（pp. 25–29）。
+> - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 将 2020 年[[Strengthening Basic Disciplines Program|强基计划]]首批 36 所试点高校视为准自然实验，结合省级面板数据识别基础学科招生改革对教育科技人才一体化的影响。

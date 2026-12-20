@@ -3904,5 +3904,19 @@
       "sentence": "*The synergy among the three policy systems enhanced the quality of education's supply of scientific and technological talent, technology's leading support for talent development, and talent's driving role for education and technology, providing institutional safeguards for the steady rise in coupling coordination.*",
       "target": "wiki/facts/uk/Research in Schools Evaluation.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md": [
+    {
+      "sentence": "党的二十大首次统筹部署教育、科技与人才三位一体发展，而既有关于强基计划的文献集中于选拔公平性、学生报考偏好与政策文本分析，宏观战略效应的实证识别几乎空白。",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "教育部印发《关于做好高等学校自主选拔录取改革试点工作的通知》（教学厅〔2003〕2 号），在 22 所高校开展自主招生试点，在探索综合评价与破解“唯分数论”方面取得积极成效，但逐渐暴露学科重点不集中、招生与培养衔接不足等挑战。",
+      "target": "wiki/concepts/educational-policy-reform/School Autonomy.md"
+    },
+    {
+      "sentence": "**按经济发展与市场化水平制定差异化区域路径** 东部经济发达、市场化程度高的地区依托产业基础以科技创新引领资源配置与人才激励；中西部欠发达地区持续加大教育财政投入、完善硬件设施，并同步推进科技体制市场化改革、优化人才发展环境，分区域分阶段推进一体化建设。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    }
   ]
 }
