@@ -6254,6 +6254,14 @@
       ],
       "title": ""
     },
+    "Arrow, 1973": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Arroyo, 2010": {
       "datasets": [
         "eef:individualised-instruction"
@@ -119664,6 +119672,14 @@
       ],
       "title": ""
     },
+    "Schultz, 1988": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Schultz, 2008a": {
       "doi": "",
       "isbn": "",
@@ -128192,7 +128208,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md",
-        "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md"
+        "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
+        "wiki/theories/educational-psychology/Investment Theory of Creativity.md"
       ],
       "title": "Domain-generality versus domain-specificity of creativity"
     },
@@ -138187,7 +138204,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md",
+        "wiki/concepts/educational-psychology/Neurodiversity.md"
       ],
       "title": "Creative talent as emergent event: A neurodiversity perspective"
     },
@@ -152384,6 +152402,14 @@
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
       "title": "关于做好2019年普通中小学招生入学工作的通知"
+    },
+    "教育部, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": "关于加强高校有组织科研推动高水平自立自强的若干意见"
     },
     "教育部与官方政策话语, 2016": {
       "doi": "",

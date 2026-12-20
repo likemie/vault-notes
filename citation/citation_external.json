@@ -1440,9 +1440,11 @@
     "Arrizabalaga (1994)": "Arrizabalaga, 1994",
     "Arrizabalaga, 1994": "Arrizabalaga, 1994",
     "Arrow (1962)": "Arrow, 1962",
+    "Arrow (1973)": "Arrow, 1973",
     "Arrow et al. (2000)": "Arrow et al., 2000",
     "Arrow et al., 2000": "Arrow et al., 2000",
     "Arrow, 1962": "Arrow, 1962",
+    "Arrow, 1973": "Arrow, 1973",
     "Arroyo (2010)": "Arroyo, 2010",
     "Arroyo, 2010": "Arroyo, 2010",
     "Arsenault & Anderson (1998)": "Arsenault & Anderson, 1998",
@@ -27208,12 +27210,14 @@
     "Schuler et al., 1990": "Schuler et al., 1990",
     "Schultz (1961)": "Schultz, 1961",
     "Schultz (1963)": "Schultz, 1963",
+    "Schultz (1988)": "Schultz, 1988",
     "Schultz (2008a)": "Schultz, 2008a",
     "Schultz (2008b)": "Schultz, 2008b",
     "Schultz (2014)": "Schultz, 2014",
     "Schultz (2017)": "Schultz, 2017",
     "Schultz, 1961": "Schultz, 1961",
     "Schultz, 1963": "Schultz, 1963",
+    "Schultz, 1988": "Schultz, 1988",
     "Schultz, 2008a": "Schultz, 2008a",
     "Schultz, 2008b": "Schultz, 2008b",
     "Schultz, 2014": "Schultz, 2014",
@@ -34720,9 +34724,11 @@
     "教育局及建制评论人, 2021": "教育局及建制评论人, 2021",
     "教育部 (2011)": "教育部, 2011",
     "教育部 (2019)": "教育部, 2019",
+    "教育部 (2022)": "教育部, 2022",
     "教育部, 2011": "教育部, 2011",
     "教育部, 2019": "教育部, 2019",
     "教育部, 2019a": "教育部, 2019",
+    "教育部, 2022": "教育部, 2022",
     "教育部与官方政策话语 (2016)": "教育部与官方政策话语, 2016",
     "教育部与官方政策话语, 2016": "教育部与官方政策话语, 2016",
     "数据 (2011)": "数据, 2011",
@@ -46074,6 +46080,21 @@
         "wiki/concepts/university-industry-collaboration/Innovation Policy Paradigms.md",
         "wiki/concepts/university-industry-collaboration/Learning Economy.md",
         "wiki/theories/science-policy/Tragedy of the Anticommons.md"
+      ],
+      "title": ""
+    },
+    "Arrow, 1973": {
+      "aliases": [
+        "Arrow, 1973",
+        "Arrow (1973)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Arrow, 1973"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
       "title": ""
     },
@@ -237132,6 +237153,21 @@
       ],
       "title": ""
     },
+    "Schultz, 1988": {
+      "aliases": [
+        "Schultz, 1988",
+        "Schultz (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Schultz, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Schultz, 2008a": {
       "aliases": [
         "Schultz, 2008a",
@@ -251381,7 +251417,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md",
-        "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md"
+        "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
+        "wiki/theories/educational-psychology/Investment Theory of Creativity.md"
       ],
       "title": "Domain-generality versus domain-specificity of creativity"
     },
@@ -268091,7 +268128,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md",
+        "wiki/concepts/educational-psychology/Neurodiversity.md"
       ],
       "title": "Creative talent as emergent event: A neurodiversity perspective"
     },
@@ -292074,6 +292112,21 @@
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
       "title": "关于做好2019年普通中小学招生入学工作的通知"
+    },
+    "教育部, 2022": {
+      "aliases": [
+        "教育部, 2022",
+        "教育部 (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "教育部, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": "关于加强高校有组织科研推动高水平自立自强的若干意见"
     },
     "教育部与官方政策话语, 2016": {
       "aliases": [

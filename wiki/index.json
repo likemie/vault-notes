@@ -11386,6 +11386,16 @@
     ]
   },
   {
+    "title": "Neurodiversity",
+    "type": "concept",
+    "path": "wiki/concepts/educational-psychology/Neurodiversity.md",
+    "aliases": [
+      "神经多样性",
+      "神经多样性理论",
+      "neurodiversity perspective"
+    ]
+  },
+  {
     "title": "Open-Mindedness",
     "type": "concept",
     "path": "wiki/concepts/educational-psychology/Open-Mindedness.md",
@@ -13400,6 +13410,18 @@
       "外向型高等教育国际化",
       "外向型高教国际化",
       "Outward-Oriented Higher Education Internationalization"
+    ]
+  },
+  {
+    "title": "Overeducation",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Overeducation.md",
+    "aliases": [
+      "过度教育",
+      "over-education",
+      "教育过度",
+      "教育错配",
+      "Educational Mismatch"
     ]
   },
   {
@@ -28203,6 +28225,16 @@
     "aliases": [
       "整合的多元主义",
       "整合多元主义"
+    ]
+  },
+  {
+    "title": "Investment Theory of Creativity",
+    "type": "theory",
+    "path": "wiki/theories/educational-psychology/Investment Theory of Creativity.md",
+    "aliases": [
+      "创造力投资理论",
+      "创造力汇合理论",
+      "Confluence Theory of Creativity"
     ]
   },
   {
@@ -46915,6 +46947,16 @@
     "subtype": "policy"
   },
   {
+    "title": "Guangdong Compulsory Education Innovation Curriculum Guidelines 2024",
+    "type": "fact",
+    "path": "wiki/facts/china/Guangdong Compulsory Education Innovation Curriculum Guidelines 2024.md",
+    "aliases": [
+      "广东省义务教育阶段学校创新教育课程指导纲要（试行）",
+      "广东省创新教育课程指导纲要"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Guangdong-Hong Kong-Macau Greater Bay Area",
     "type": "fact",
     "path": "wiki/facts/china/Guangdong-Hong Kong-Macau Greater Bay Area.md",
@@ -47129,6 +47171,16 @@
       "农村学校布局调整",
       "rural school closure",
       "school merger in rural China"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Shandong Opinion on Creative Literacy Cultivation 2021",
+    "type": "fact",
+    "path": "wiki/facts/china/Shandong Opinion on Creative Literacy Cultivation 2021.md",
+    "aliases": [
+      "山东省关于加强新时代学生创新素养培育体系建设的意见",
+      "山东省创新素养培育体系建设意见"
     ],
     "subtype": "policy"
   },
@@ -63360,6 +63412,11 @@
     "title": "Argument_Yu_2017_EDR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+  },
+  {
+    "title": "Argument_Zhang_Wei_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
   },
   {
     "title": "Argument_Zhang_Xiao_2026_EDR",
