@@ -11,9 +11,9 @@ summary: "利用满足相关性与排他性约束的外生工具变量阻断反�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 29
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 31
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Internal Validity]]"
   - "[[Falsification]]"
   - "[[External Validity]]"
+  - "[[Knowledge Spillover]]"
   - "[[Grit]]"
   - "[[Geopolitics]]"
   - "[[Heterogeneity]]"
@@ -58,10 +59,11 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Liu_2023_NHB]]"
+  - "[[Argument_Zhao_Li_2026_EDR]]"
 confidence: high
 status: completed
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -97,7 +99,7 @@ updated: 2026-11-11
 > | **核心识别假定** | **相关性与排他性约束**（无直接作用通道） | **平行趋势假定**（无时变遗漏变量） | **阈值局部平滑连续性**（不可精确操纵） |
 > | **外生变异来源** | 自然扰动、政策规则或地缘突发冲击 | 外生政策出台或突发历史事件 | 连续驱动变量上的刚性行政切分门槛 |
 > | **估计参数性质** | 顺从者局部平均处理效应（Complier LATE） | 总体平均处理效应（ATT） | 阈值切分点邻域局部平均效应（LATE） |
-> | **科学学代表案例** | 天文多云天气；二战种族清洗解聘 | 顶尖明星学者突发猝逝知识溢出 | 青年科研基金资助打分线马太效应 |
+> | **科学学代表案例** | 天文多云天气；二战种族清洗解聘 | 顶尖明星学者突发猝逝[[Knowledge Spillover\|知识溢出]] | 青年科研基金资助打分线马太效应 |
 
 > [!method-stack] 方法层级
 > - **上位方法** 计量经济学准实验因果推断框架（[[Quasi-Experimental Designs]]）。

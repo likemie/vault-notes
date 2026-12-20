@@ -9,7 +9,7 @@ aliases:
 summary: "衡量产出增长中扣除资本与劳动等要素投入贡献后的剩余部分，反映技术进步、组织效率与知识积累的综合生产率指标；在增长核算中作为索洛残差度量技术差距，在现代产业与演化经济学中，先进制造业被视为全社会全要素生产率增长与技术外溢的核心引擎，现代产业战略旨在通过重振先进制造扭转长期生产率增长放缓。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 27
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Educational Level]]"
   - "[[Heterogeneity]]"
   - "[[Modern Industrial Policy]]"
+  - "[[Knowledge Spillover]]"
   - "[[Dependent Variable]]"
   - "[[Creative Destruction]]"
   - "[[Big Idea Famine]]"
@@ -54,6 +55,7 @@ related_arguments:
   - "[[Argument_Reynolds_2024_JICT]]"
   - "[[Argument_Bogliacino_Pianta_2016_EconPol]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch04]]"
+  - "[[Argument_Zhao_Li_2026_EDR]]"
 related_instruments: []
 confidence: high
 status: active
@@ -144,7 +146,7 @@ updated: 2026-12-20
 > **产业结构与长期生产率动力** 探讨制造业在国民经济全要素生产率增长中的特殊地位，论证去工业化为何导致生产率停滞与区域衰退。
 
 > [!claim] [[Argument_Reynolds_2024_JICT|Reynolds (2024)]]
-> **先进制造对国家生产率的战略支柱作用** 制造业是驱动全要素生产率增长的根本引擎，有别于普通经济部门。先进制造业集中了全美 55% 以上的研发投入与绝大部分工程专利；其生产过程中的工艺复杂性、良率爬坡与[[Learning by Doing|干中学]]效应能够产生极强的知识溢出，带动上下游产业链整体效率提升。过去数十年的过度外包与去工业化切断了研发与生产的反馈回路，直接导致美国整体生产率增长放缓；拜登政府现代产业战略通过重振半导体与清洁能源制造，旨在从供给侧重建国家长期的全要素生产率增长基础。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 1–3, 14–15)]]
+> **先进制造对国家生产率的战略支柱作用** 制造业是驱动全要素生产率增长的根本引擎，有别于普通经济部门。先进制造业集中了全美 55% 以上的研发投入与绝大部分工程专利；其生产过程中的工艺复杂性、良率爬坡与[[Learning by Doing|干中学]]效应能够产生极强的[[Knowledge Spillover|知识溢出]]，带动上下游产业链整体效率提升。过去数十年的过度外包与去工业化切断了研发与生产的反馈回路，直接导致美国整体生产率增长放缓；拜登政府现代产业战略通过重振半导体与清洁能源制造，旨在从供给侧重建国家长期的全要素生产率增长基础。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 1–3, 14–15)]]
 
 ---
 
@@ -167,7 +169,7 @@ updated: 2026-12-20
 ---
 
 > [!dev-timeline] 概念演变
-> - **1950年代 — 新古典增长核算奠基** 罗伯特·索洛（Robert Solow, 1957）与摩西·阿布拉莫维茨（Moses Abramovitz, 1956）建立总量生产函数与索洛残差[[Analytic Framework|分析框架]]，确立全要素生产率在经济增长理论中的核心地位。
+> - **1950年代 — 新古典增长核算确立** 罗伯特·索洛（Robert Solow, 1957）与摩西·阿布拉莫维茨（Moses Abramovitz, 1956）建立总量生产函数与索洛残差[[Analytic Framework|分析框架]]，确立全要素生产率在经济增长理论中的核心地位。
 > - **1980–1990年代 — [[New Growth Theory|内生增长理论]]与研发模型** 保罗·罗默（Paul Romer, 1986, 1990）与阿吉翁-霍伊特（Aghion & Howitt, 1992）将 TFP 内生化为企业研发投资、知识积累与[[Creative Destruction|创造性破坏]]的结果。
 > - **2010年代 — 企业微观[[Heterogeneity|异质性]]与演化分析** [[Argument_Bogliacino_Pianta_2016_EconPol|Bogliacino and Pianta (2016)]] 利用跨国微观数据证实行业内持久存在 2–9 倍的 TFP 差距，打破代表性企业假设，揭示创新模式与[[Technological Trajectories|技术轨迹]]对 TFP 演化的决定作用。
 > - **2020年代 — 现代产业战略与供给侧 TFP 重建** 伊丽莎白·雷诺兹（[[Argument_Reynolds_2024_JICT|Reynolds, 2024]]）等学者将全要素生产率置于大国产业转型核心，强调通过国家[[Modern Industrial Policy|现代产业政策]]重塑先进制造产能、攻克核心供应链瓶颈，从供给侧恢复长期 TFP 增长动能。

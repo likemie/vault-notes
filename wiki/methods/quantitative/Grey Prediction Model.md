@@ -10,9 +10,9 @@ summary: "一种适用于小样本、信息不完全系统的时间序列预测�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 6
-method_related_level: 0
-method_related_stars: "☆"
+method_related_count: 10
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -21,16 +21,20 @@ tags:
   - method/model
   - method/forecasting
 related_concepts:
-  - "[[EST Integrated Development]]"
   - "[[Variable]]"
+  - "[[EST Integrated Development]]"
+  - "[[Unit of Analysis]]"
+  - "[[Construct Validity]]"
+  - "[[Construct]]"
 related_theories:
   - "[[Coupling Coordination Theory]]"
 related_methods:
-  - "[[Coupling Coordination Model]]"
   - "[[Ordinary Least Squares]]"
+  - "[[Coupling Coordination Model]]"
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[World Bank]]"
 related_arguments:
   - "[[Argument_Zhao_Li_2026_EDR]]"
 confidence: medium
@@ -42,26 +46,26 @@ updated: 2026-12-20
 ---
 
 > [!def] Grey Prediction Model
-> 灰色预测模型（Grey Prediction Model，常见形式为 GM(1,1)）是一种面向数据量较少、不确定性较高的复杂系统的单变量时间序列预测方法。该方法先对非负原始历史序列 $X^{(0)}$ 执行一次累加生成（Accumulated Generating Operation, AGO）得到趋势更平滑的序列 $X^{(1)}$，再基于白化微分方程 $dx^{(1)}/dt + ax^{(1)} = b$ 以[[Ordinary Least Squares|最小二乘法]]估计发展系数 $a$ 与灰色作用量 $b$，求解时间响应式后通过累减还原得到原始尺度的预测值。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]
+> 灰色预测模型（Grey Prediction Model，常见形式为 GM(1,1)）是一种面向数据量较少、不确定性较高的复杂系统的单[[Variable|变量]]时间序列预测方法。该方法先对非负原始历史序列 $X^{(0)}$ 执行一次累加生成（Accumulated Generating Operation, AGO）得到趋势更平滑的序列 $X^{(1)}$，再基于白化微分方程 $dx^{(1)}/dt + ax^{(1)} = b$ 以[[Ordinary Least Squares|最小二乘法]]估计发展系数 $a$ 与灰色作用量 $b$，求解时间响应式后通过累减还原得到原始尺度的预测值。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]
 
 > [!method-scope] 方法范围
-> - **测量或估计对象** 存在内在演化趋势但观测期较短或存在局部波动的系统综合指标时间序列，例如国家层面的教育科技人才[[Coupling Coordination Model|耦合协调度]]（[[EST Integrated Development]]）。
+> - **测量或估计对象** 存在内在演化趋势但观测期较短或存在局部波动的系统综合指标时间序列，例如国家层面的教育科技人才耦合协调度（[[EST Integrated Development]]）。
 > - **问题类型** 中短期趋势拟合与前瞻性数值预测。
-> - **分析单位** 单一国家、地区或系统在连续等间隔年份上的时间序列观测值。
+> - **[[Unit of Analysis|分析单位]]** 单一国家、地区或系统在连续等间隔年份上的时间序列观测值。
 > - **输入数据** 非负、等间隔的历史时间序列 $X^{(0)} = \{x^{(0)}(1), x^{(0)}(2), \dots, x^{(0)}(n)\}$。
 > - **输出形式** 拟合值序列、未来若干期预测值序列、发展系数 $a$ 与灰色作用量 $b$。
 
 ---
 
 > [!method-position] 方法定位
-> - **构念效度** 仅反映历史序列自身的指数型演化外推规律，难以直接纳入外部突发政策冲击、结构性制度变革或宏观周期断点。
+> - **[[Construct Validity|构念效度]]** 仅反映历史序列自身的指数型演化外推规律，难以直接纳入外部突发政策冲击、结构性制度变革或宏观周期断点。
 > - **研究者判断** 历史基准期起止年份、异常年份剔除规则以及预测步长均由研究者根据数据完整性与研究目标设定。
 > - **有效性标准** 通常需结合历史拟合曲线与原始观测值的贴合程度以及残差误差进行评估。
 > - **不声称回答的问题** 灰色预测属于时间趋势外推模型，无法识别驱动指标上升或下降的因果机制。
 
 > [!method-stack] 方法层级
 > - **上位方法** 灰色系统理论预测建模框架。
-> - **前置步骤** 等间隔时间序列整理、缺失值填补（例如线性插值）及指标综合测算（如[[Coupling Coordination Model|耦合协调度模型]]）。
+> - **前置步骤** 等间隔时间序列整理、缺失值填补（例如线性插值）及指标综合测算（如耦合协调度模型）。
 > - **变体与扩展** 残差修正 GM(1,1)、新陈代谢 GM(1,1) 及多变量灰色模型 GM(1,N)。
 
 ---
@@ -123,7 +127,7 @@ updated: 2026-12-20
 > > | 注意 | 误差累积 | 预测步长越长，假设条件（参数 $a, b$ 恒定不变）越容易受政策与技术突变影响。 |
 
 > [!software-impl] 软件实现
-> - **数据来源** 宏观面板数据库（如世界银行等）测算出的等间隔年度综合指数序列。
+> - **数据来源** 宏观面板数据库（如[[World Bank|世界银行]]等）测算出的等间隔年度综合指数序列。
 > - **核心包或命令** Python 中可用 `numpy` 实现矩阵最小二乘求解，R 或 MATLAB 亦可编写数行矩阵脚本直接运算。
 > - **实现流程** 校验序列非负与等间隔、计算累加序列 $X^{(1)}$、构造背景值矩阵并用最小二乘法估计 $(a, b)^T$、计算时间响应式并累减还原、绘制原始值/拟合值/预测值对比图。
 > - **报告标准** 报告建模样本时间窗、各期原始值、拟合值与预测值，以及预测对象在样本末期的基数特征。
@@ -174,7 +178,7 @@ updated: 2026-12-20
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[EST Integrated Development]] | 测量对象 | 用于预测多国及中国未来教育科技人才一体发展水平的核心构念。 |
+> | [[EST Integrated Development]] | 测量对象 | 用于预测多国及中国未来教育科技人才一体发展水平的核心[[Construct\|构念]]。 |
 > | [[Coupling Coordination Theory]] | 理论 | 为教育科技人才协调度序列的系统演化趋势提供理论解释。 |
 > | [[Coupling Coordination Model]] | 前置方法 | 产出用于 GM(1,1) 时间序列预测的耦合协调度指标序列 $D_t$。 |
 > | [[Ordinary Least Squares]] | 核心算法 | 在白化方程参数估计阶段用于求解发展系数 $a$ 与灰色作用量 $b$。 |
