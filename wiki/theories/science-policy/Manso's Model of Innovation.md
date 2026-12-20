@@ -8,10 +8,10 @@ aliases:
 summary: "契约理论与创新经济学中的数理激励模型，由古斯塔沃·曼索于 2011 年提出；该模型在探索（试错未知新途径）与利用（重复成熟已知技术）权衡框架下证明：传统短期绩效考核只能诱发渐进式利用行为，激励代理人从事高风险探索的最优契约结构必须兼备对早期失败的实质宽容、对长期成功的超额奖励以及及时的绩效反馈。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 16
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 20
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 tags:
   - theory/science-policy
   - theory/economics-of-science
@@ -27,6 +27,9 @@ related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[Research Question]]"
   - "[[Corporate R&D Labs]]"
+  - "[[Institutional Tolerance for Failure]]"
+  - "[[Non-Utilitarian Orientation]]"
+  - "[[Top-Notch Innovative Talent]]"
 related_theories: []
 related_methods:
   - "[[Reinforcement Learning]]"
@@ -41,10 +44,11 @@ related_facts:
   - "[[National Science Foundation]]"
 related_arguments:
   - "[[Argument_Azoulay_2011_RJE]]"
+  - "[[Argument_Wu_Li_2026_EDR]]"
 confidence: high
 status: completed
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -67,8 +71,9 @@ updated: 2026-11-11
 > - **形成路径** 将创新过程形式化为多臂老虎机（multi-armed bandit）实验决策：行动分为“已知臂”（利用，收益分布已知且稳定）与“未知臂”（探索，早期失败率极高但蕴含高潜力新知）；通过构建两阶段动态契约证明，委托人必须对早期未能产出成果的探索者提供安全网，才能打破风险规避者的利用锁定。
 
 > [!dev-timeline] 理论版本与贡献
-> - **2011 — 基础契约模型奠基** 曼索在《金融学杂志》建立标准两阶段动态委托代理模型，形式化证明容忍失败与奖励长程成功的非对称契约能够诱发探索。
+> - **2011 — 基础契约模型确立** 曼索在《金融学杂志》建立标准两阶段动态委托代理模型，形式化证明容忍失败与奖励长程成功的非对称契约能够诱发探索。
 > - **2011 — 科研资助机制拓展与微观实证检验** 阿祖莱等将模型拓展至学术生命科学资助生态，对比了 [[Howard Hughes Medical Institute|HHMI]]（资助人、容忍早期失败、五年长周期）与 [[National Institutes of Health|NIH]]（资助项目、短期预定考核、严控方向）的制度成效；通过准实验[[Difference-in-Differences|双重差分]]证实，HHMI 模式促使学者显著转向全新探索领域（引入新关键词数量翻倍），并在[[Citation Distribution|引文分布]]顶端（前 1% 突破提升至 $0.678$）与底端（低引试错翻倍）同时呈现非线性分化，为曼索契约推论提供了首个微观计量证据。[[Argument_Azoulay_2011_RJE|(Azoulay et al., 2011, pp. 531–533, 545–548)]]
+> - **2026 — 拔尖创新人才培养生态的跨领域拓展** 务凯和李永鑫将曼索关于制度层面容纳失败与偏离常规探索的核心洞见引入[[Top-Notch Innovative Talent|拔尖创新人才]]培养分析，指出[[Non-Utilitarian Orientation|非功利导向]]通过弱化即时成果交换约束来落实[[Institutional Tolerance for Failure|制度性容错]]，为高风险原创探索提供持续心理安全感。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026, pp. 50–51)]]
 
 ---
 
@@ -145,3 +150,4 @@ updated: 2026-11-11
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Azoulay_2011_RJE|Azoulay et al. (2011)]] — 将曼索模型拓展至科研资助体制，依托 HHMI 与 NIH 面板数据检验跨期契约推论，证实宽容早期失败与长期重奖促使学者转向高风险探索，在引文顶端（前 1% 突破）与底端试错同时呈现非线性分化。
+> - [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026, pp. 50–51)]] — 援引曼索模型关于制度容错与偏离常规探索的机理，论证[[Non-Utilitarian Orientation|非功利导向]]在[[Top-Notch Innovative Talent|拔尖创新人才]]培养中承担[[Institutional Tolerance for Failure|制度性容错]]功能，支撑高风险原创探索的持续累积涌现。

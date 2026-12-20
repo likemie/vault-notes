@@ -6,6 +6,11 @@ aliases:
   - National Strategic Science and Technology Strength
 summary: "以提升国家创新体系整体效能为核心任务的多元建制化科研组织体系，涵盖国家实验室、全国重点实验室、重大科技基础设施与技术研究院等载体"
 type: concept
+domain: "science-policy"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/science-policy
   - level/higher-education
@@ -47,7 +52,7 @@ updated: 2026-12-20
 > [!concept-proposition] 命题一｜高校在国家战略科技力量体系中承担衔接与整合多元组织载体的制度枢纽职能
 > **高校的制度枢纽角色** 高校既是国家战略科技力量的组成部分，也是贯通不同战略载体的核心衔接节点。
 
-> [!claim] 黄亚婷和潘仁同 (2026)
+> [!claim] [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]
 > **多元载体的复合嵌套特性** 国家战略科技力量体系具有载体多元、国家意志集中的复合特征，而高校自身属于[[Loosely Coupled Systems|松散结合系统]]；当高校依托四大载体嵌入该体系时，须在学校、学院与载体之间建立清晰的职责边界、跨单位契约机制与非零和资源共享网络，方能将分散的学术资源转化为体系化的战略响应能力。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026)]]
 
 ---

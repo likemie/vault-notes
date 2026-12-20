@@ -7,6 +7,12 @@ summary: "2022年8月中国教育部印发的高校科研体制改革政策文�
 type: fact
 subtype: policy
 region: china
+fact_region: "china"
+fact_kind: "policy"
+fact_related_count: 0
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dbeafe"
 issuing_organization: "[[Ministry of Education of the People's Republic of China]]"
 tags:
   - policy/higher-education
@@ -64,10 +70,10 @@ updated: 2026-12-20
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Organized Scientific Research]] | 概念 | 本文件所部署和推动的核心科研组织模式。 |
+> | [[Organized Scientific Research]] | 概念 | 该意见所部署和推动的核心科研组织模式。 |
 > | [[National Strategic Sci-Tech Strength System]] | 概念 | 文件将强化国家战略科技力量建设确立为加强高校有组织科研的首要任务。 |
-> | [[Ministry of Education of the People's Republic of China]] | 事实 | 本文件的制定与发布主体。 |
-> | [[Double First-Class Initiative]] | 事实 | 学者建议将本文件推动的有组织科研嵌入成效纳入“双一流”监测评估体系。 |
+> | [[Ministry of Education of the People's Republic of China]] | 事实 | 该意见的制定与发布主体。 |
+> | [[Double First-Class Initiative]] | 事实 | 学者建议将该意见推动的有组织科研嵌入成效纳入“双一流”监测评估体系。 |
 
 ---
 

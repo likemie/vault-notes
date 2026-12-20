@@ -10796,7 +10796,7 @@
         "wiki/concepts/political-economy-geopolitics/Insurrectionaries.md",
         "wiki/theories/educational-policy-reform/Punctuated Equilibrium Theory.md"
       ],
-      "title": ""
+      "title": "Agendas and Instability in American Politics"
     },
     "Baumrind, 1964": {
       "doi": "",
@@ -12061,6 +12061,14 @@
       ],
       "title": "US science in international perspective"
     },
+    "Ben-David, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Benavides-Varela, 2020": {
       "datasets": [
         "metax:S1893"
@@ -12873,6 +12881,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Critique of Effect Size.md"
+      ],
+      "title": ""
+    },
+    "Berkeley Lab, 2026": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
       "title": ""
     },
@@ -19245,14 +19261,6 @@
       "seen_in": [],
       "title": "Comparative education, area studies, and the disciplines"
     },
-    "Bryan D. Jones, 2010": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
-      ],
-      "title": ""
-    },
     "Bryant & Charmaz, 2010": {
       "doi": "",
       "isbn": "",
@@ -23850,6 +23858,14 @@
       ],
       "title": ""
     },
+    "Cavendish Laboratory, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "Caviola et al., 2021": {
       "datasets": [
         "metax:S0046"
@@ -24682,6 +24698,7 @@
       "seen_in": [
         "wiki/arguments/books/Creswell_2022_SAGE/Argument_Creswell_2022_SAGE.md",
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch02.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
         "wiki/concepts/research-methodology/Central Phenomenon.md",
         "wiki/concepts/research-methodology/Saturation.md",
         "wiki/methods/qualitative/Constructivist Grounded Theory.md",
@@ -27785,6 +27802,14 @@
         "wiki/facts/uk/Ofsted.md",
         "wiki/persons/new-zealand/John Hattie.md",
         "wiki/theories/educational-policy-reform/Van Leeuwen's Legitimation Theory.md"
+      ],
+      "title": ""
+    },
+    "Cole & Cole, 1973": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
       "title": ""
     },
@@ -47129,9 +47154,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
         "wiki/methods/quantitative/Anchored Correlation Explanation.md"
       ],
-      "title": ""
+      "title": "Anchored Correlation Explanation: Topic Modeling With Minimal Domain Knowledge"
     },
     "Gallagher, 2002": {
       "doi": "",
@@ -51961,6 +51987,14 @@
       "seen_in": [],
       "title": "A meta-analysis of writing treatments for students in grades 6–12."
     },
+    "Graham, 1967": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/Organized Scientific Research.md"
+      ],
+      "title": ""
+    },
     "Graham, 1990": {
       "doi": "",
       "isbn": "",
@@ -52784,6 +52818,14 @@
         "wiki/theories/educational-policy-reform/Four Generations of Research Use.md"
       ],
       "title": ""
+    },
+    "Grimmer & Stewart, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": "Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts"
     },
     "Grimshaw et al., 2012": {
       "doi": "10.1186/1748-5908-7-50",
@@ -55670,6 +55712,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Attitudinal study  The interaction of students taking calculus and prerequisite courses while participating in peer tutorials"
+    },
+    "Hannan & Freeman, 1984": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": ""
     },
     "Hannan, 1985": {
       "doi": "",
@@ -58925,14 +58975,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/instruments/inventories/Problem Solving Inventory.md"
-      ],
-      "title": ""
-    },
-    "Herbert A. Simon, 1947": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-policy-reform/Attention-Based View.md"
       ],
       "title": ""
     },
@@ -65742,6 +65784,14 @@
         "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": "Transforming schools: Creativity, critical reflection, communication, collaboration"
+    },
+    "Jefferson Lab, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": ""
     },
     "Jeffes, 2013": {
       "datasets": [
@@ -78126,6 +78176,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md",
         "wiki/theories/sociology-of-education/Institutional Work.md"
       ],
@@ -78157,6 +78208,14 @@
         "wiki/theories/sociology-of-education/Institutional Work.md"
       ],
       "title": "Introduction: Theorizing and Studying Institutional Work"
+    },
+    "Lawrence et al., 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": ""
     },
     "Lawrence et al., 2013": {
       "doi": "10.1177/0170840613495305",
@@ -82936,7 +82995,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
         "wiki/concepts/educational-policy-reform/Ecological Redundancy.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md",
         "wiki/concepts/educational-policy-reform/Top-Notch Innovative Talent.md"
@@ -85689,6 +85747,14 @@
       ],
       "title": ""
     },
+    "Manning et al., 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": "Introduction to Information Retrieval"
+    },
     "Manning et al., 2010": {
       "datasets": [
         "metax:S0469"
@@ -85769,7 +85835,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
         "wiki/concepts/educational-policy-reform/Institutional Tolerance for Failure.md",
         "wiki/persons/us/Gustavo Manso.md"
       ],
@@ -85977,7 +86042,6 @@
       "doi": "10.1287/orsc.2.1.71",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Chen_2025_HSSC.md",
         "wiki/arguments/journal-articles/Industrial and Corporate Change/Argument_Kattel_Mazzucato_2018_ICC.md",
         "wiki/concepts/educational-policy-reform/Ecological Redundancy.md",
@@ -99791,6 +99855,15 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md"
       ],
       "title": ""
+    },
+    "Ocasio, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
+        "wiki/theories/educational-policy-reform/Attention-Based View.md"
+      ],
+      "title": "Towards an Attention-based View of the Firm"
     },
     "Ocean & Dongwei, 2020": {
       "datasets": [
@@ -122987,9 +123060,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
+        "wiki/theories/educational-policy-reform/Attention-Based View.md",
         "wiki/theories/political-economy-geopolitics/Tullock's Bureaucracy Theory.md"
       ],
-      "title": ""
+      "title": "Administrative Behavior: A Study of Decision-making Processes in Administrative Organization"
     },
     "Simon, 1978": {
       "doi": "",
@@ -135900,6 +135975,14 @@
       ],
       "title": ""
     },
+    "U.S. Department of Energy, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "U.S. Government Accountability Office, 2013": {
       "doi": "",
       "isbn": "",
@@ -142977,15 +143060,6 @@
       ],
       "title": ""
     },
-    "William Ocasio, 1997": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
-        "wiki/theories/educational-policy-reform/Attention-Based View.md"
-      ],
-      "title": ""
-    },
     "William S. Robinson, 1950": {
       "doi": "",
       "isbn": "",
@@ -149475,6 +149549,14 @@
       ],
       "title": ""
     },
+    "习近平, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": "高举中国特色社会主义伟大旗帜为全面建设社会主义现代化国家而团结奋斗——在中国共产党第二十次全国代表大会上的报告"
+    },
     "习近平, 2024": {
       "doi": "",
       "isbn": "",
@@ -149773,7 +149855,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "教育科技人才体制机制一体改革的政府治理路向"
     },
     "冯树辉和周亚虹, 2024": {
       "doi": "",
@@ -149902,7 +149984,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "府际协同视域下我国“三大球”政策注意力配置：基于LDA和SNA模型的分析"
     },
     "创刊背景与学术孤立反思, 2006": {
       "doi": "",
@@ -150237,6 +150319,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
       ],
       "title": "社会的构成"
@@ -150657,7 +150740,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "地方政府数据治理的注意力配置差异与内在逻辑——基于发展与安全“孰轻孰重”的视角"
     },
     "姜澄和郑刚, 2025": {
       "doi": "",
@@ -150681,7 +150764,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "从“单一推进”到“深度融合”：教育科技人才体制机制一体改革的历史嬗变及路径优化"
     },
     "孙棋和周鑫鹏, 2024": {
       "doi": "",
@@ -151208,7 +151291,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "乡村振兴中地方政府的注意力配置差异与治理逻辑研究——基于410份政策文本的扎根分析"
     },
     "彭正梅, 2011": {
       "doi": "",
@@ -151713,6 +151796,14 @@
       ],
       "title": ""
     },
+    "新华网, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": "中国共产党第二十届中央委员会第四次全体会议公报"
+    },
     "新西兰, 2008": {
       "doi": "",
       "isbn": "",
@@ -151954,7 +152045,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "地方政府注意力配置对企业创新活动的影响研究"
     },
     "李军, 2018": {
       "doi": "",
@@ -152143,7 +152234,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "高位推动、注意力配置与中国政策扩散模式——基于三个典型案例的比较分析"
     },
     "杨振东等, 2019": {
       "doi": "",
@@ -152750,6 +152841,14 @@
       ],
       "title": ""
     },
+    "琼斯, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": "再思民主政治中的决策制定：注意力、选择和公共政策"
+    },
     "甘泗群, 2024": {
       "doi": "",
       "isbn": "",
@@ -152845,7 +152944,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "研究型大学“教育科技人才一体化”之内在逻辑及时代变易"
     },
     "瞿振元, 2026": {
       "doi": "",
@@ -152853,7 +152952,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "统筹推进教育、科技、人才一体发展的体制机制改革初探"
     },
     "石中英, 2017": {
       "doi": "",
@@ -153048,7 +153147,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "注意力竞争——基于参与观察与多案例的组织学分析"
     },
     "经合组织, 1961": {
       "doi": "",
@@ -153435,6 +153534,14 @@
       ],
       "title": "中国式现代化进程中教育、科技、人才的集成功能探析"
     },
+    "西蒙, 1982": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": "管理决策新科学"
+    },
     "解安和侯启缘, 2022": {
       "doi": "",
       "isbn": "",
@@ -153533,6 +153640,14 @@
       ],
       "title": ""
     },
+    "贝尔纳, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/Organized Scientific Research.md"
+      ],
+      "title": ""
+    },
     "贝雷迪, 1964": {
       "doi": "",
       "isbn": "",
@@ -153587,6 +153702,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Zhou_2024_CE.md",
         "wiki/concepts/educational-policy-reform/Scientific Attitude.md"
+      ],
+      "title": ""
+    },
+    "赵兰香等, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
       "title": ""
     },
@@ -153833,7 +153956,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "中国教育、科技、人才融合发展的驱动路径探析——基于制度组态视角"
     },
     "钱晓烨等, 2010": {
       "doi": "",
@@ -153994,7 +154117,15 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "领导人注意力变动机制探究——基于毛泽东年谱中2614段批示的研究"
+    },
+    "陈振明, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+      ],
+      "title": "政策科学"
     },
     "陈景华等, 2020": {
       "doi": "",
@@ -154109,7 +154240,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
       ],
-      "title": ""
+      "title": "我国体育人才政策的体系廓清、问题检视及优化策略——基于LDA模型的政策文本量化分析"
     },
     "马克思和恩格斯, 1995": {
       "doi": "",
@@ -154295,6 +154426,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/Fiona Murray.md"
+      ],
+      "title": ""
+    },
+    "默顿, 2000": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
       ],
       "title": ""
     },

@@ -84,9 +84,9 @@ title: "Argument_Wu_Li_2026_EDR"
 argument_key: "Argument_Wu_Li_2026_EDR"
 argument_display_title: "非功利的必然：拔尖创新人才的涌现逻辑与培养范式重构"
 argument_kind: "journal-article"
-argument_related_count: 37
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 46
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Educational Research (China)"
 book_title: ""

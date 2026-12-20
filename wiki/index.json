@@ -13287,6 +13287,16 @@
     ]
   },
   {
+    "title": "Organized Scientific Research",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Organized Scientific Research.md",
+    "aliases": [
+      "有组织科研",
+      "高校有组织科研",
+      "University Organized Scientific Research"
+    ]
+  },
+  {
     "title": "Outward-Oriented Internationalization",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Outward-Oriented Internationalization.md",
@@ -22240,6 +22250,16 @@
       "学者成果自恋偏误",
       "自身成果偏爱",
       "成果自恋效应"
+    ]
+  },
+  {
+    "title": "National Strategic Sci-Tech Strength System",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/National Strategic Sci-Tech Strength System.md",
+    "aliases": [
+      "国家战略科技力量体系",
+      "国家战略科技力量",
+      "National Strategic Science and Technology Strength"
     ]
   },
   {
@@ -46695,6 +46715,16 @@
     "subtype": "policy"
   },
   {
+    "title": "Opinions on Strengthening Organized Scientific Research in Universities",
+    "type": "fact",
+    "path": "wiki/facts/china/Opinions on Strengthening Organized Scientific Research in Universities.md",
+    "aliases": [
+      "关于加强高校有组织科研推动高水平自立自强的若干意见",
+      "高校有组织科研若干意见"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Outline of Building a Leading Education Nation 2024-2035",
     "type": "fact",
     "path": "wiki/facts/china/Outline of Building a Leading Education Nation 2024-2035.md",
@@ -62886,6 +62916,11 @@
     "title": "Argument_Rickinson_2022_EducRes",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md"
+  },
+  {
+    "title": "Argument_Huang_Pan_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
   },
   {
     "title": "Argument_Qian_Cao_2026_EDR",

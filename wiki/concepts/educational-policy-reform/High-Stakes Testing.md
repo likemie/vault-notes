@@ -9,10 +9,10 @@ aliases:
 summary: "测验结果对受试者、教师或学校产生重大后果的评估情境，风险程度与不伦理行为发生率正相关，表现为从回冲效应到直接泄题的准备方式连续体；在读写教育中诱发套路化公式写作并驱逐主观阐释，与生成式人工智能合谋加剧成长性认识不正义。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 64
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/assessment
   - theme/ethics
@@ -54,10 +54,14 @@ related_concepts:
   - "[[Teacher Identity]]"
   - "[[Standardized Tests]]"
   - "[[Creativity]]"
+  - "[[Engineering-Oriented Cultivation Paradigm]]"
+  - "[[Motivation Crowding-Out Effect]]"
+  - "[[Incubation]]"
 related_theories:
   - "[[Formative Epistemic Injustice]]"
   - "[[Path Dependence]]"
   - "[[Epistemic Injustice]]"
+  - "[[Binary-Gated Growth Dynamics]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch24]]"
   - "[[Argument_Smith_2026_SPE]]"
@@ -69,6 +73,7 @@ related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
+  - "[[Argument_Wu_Li_2026_EDR]]"
 related_methods:
   - "[[Knowledge Extent]]"
   - "[[Effect Size]]"
@@ -87,7 +92,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-07-25
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 ---
@@ -189,6 +194,7 @@ updated: 2026-12-19
 > - **1990s–2000s — 回冲效应与社会正义反思** Haladyna et al. (1991) 与 [[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011)]] 深入剖析高利害测验在学校层面的回冲效应，揭示其诱发课程严重窄化、应试技能崇拜以及对低表现学生的歧视性排除。
 > - **2013 — 课堂微观锁定与[[Pedagogical Hybridity|教学杂糅]]实证** [[David Hogan]] 领衔团队通过对新加坡课堂的大规模实证研究，证实全国统考如何作为绝对制度引力场，将微观教学锁定于大纲覆盖与直接教学，阻遏探究式改革。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 58–60)]]
 > - **2020s — 读写教学异化与生成式 AI 合谋批判** Learned et al. (2020) 实证揭示公式化写作对人文阐释的驱逐；[[Argument_Smith_2026_SPE|Smith (2026)]] 论证高利害测验与生成式 AI 深度协同引发成长性认识不正义的哲学机理。[[Argument_Smith_2026_SPE|(Smith, 2026)]]
+> - **2026 — 拔尖创新人才培养中的门控损耗与阈值击穿分析** 务凯和李永鑫基于[[Binary-Gated Growth Dynamics|二值门控成长动力学]]剖析[[Engineering-Oriented Cultivation Paradigm|工程化培养范式]]如何依托关键学段高利害考试实施层层分流淘汰，诱发分数竞争、内在[[Motivation Crowding-Out Effect|动机挤出]]、思维范式固化与[[Incubation|思维留白]]剥夺。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026, pp. 43–44, 50)]]
 
 ---
 
@@ -242,3 +248,4 @@ updated: 2026-12-19
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 系统阐明以小六会考（[[Primary School Leaving Examination|PSLE]]）与剑桥 O/A 水准为代表的高利害考试体系如何作为终极制度锚点，强力规训微观课堂教学并驱动庞大的校外补习产业，解释了新加坡在国际测验中持续名列前茅的制度动力。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 将高利害测评定位为粗粒度的“星光航海”代理指标，论证单日总分若缺乏起点控制、增值测算与题目级数据，无法归因至教师或教育产品成效（pp. 15–16）。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 借美国 NCLB 与东亚高考逐级下渗剖析高利害测验诱发的焦虑、参考池操控、舞弊及对[[Talent Diversity|人才多样性]]与[[Creativity|创造力]]的压制（pp. 34–37, 89–102）。
+> - [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026, pp. 43–44, 50)]] — 剖析[[Engineering-Oriented Cultivation Paradigm|工程化培养范式]]下高利害节点考试如何驱动分数军备竞赛，引发内在[[Motivation Crowding-Out Effect|动机挤出]]、解题范式固化、心理闲暇剥夺与风险回避，进而损耗拔尖创新涌现的关键门控条件。
