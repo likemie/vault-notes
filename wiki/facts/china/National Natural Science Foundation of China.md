@@ -52,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-15
+updated: 2026-12-20
 ---
 
 ---
@@ -69,7 +69,7 @@ updated: 2026-11-15
 ---
 
 > [!org-evolution] 组织发展历程
-> - **1981–1986** **孕育创立与科学基金制奠基**
+> - **1981–1986** **孕育创立与科学基金制确立**
 >
 >   打破传统科研院所行政全额划拨经费模式，探索竞争性同行评审资助模式。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, p. 43)]]
 >

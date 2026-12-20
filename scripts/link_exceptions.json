@@ -3967,6 +3967,14 @@
     {
       "sentence": "**构念维度局限** 创新能力涵盖创造性知识、思维与行为等多维度，受数据可得性限制，当前测量主要集中于基于大五人格改编的创新人格维度，未细分科学成绩对不同维度的差异化影响。",
       "target": "wiki/methods/quantitative/Pre-test and Post-test.md"
+    },
+    {
+      "sentence": "知识基础理论与托马斯·亨利·赫胥黎（Thomas Henry Huxley）（Huxley, 2004）关于科学训练心智的论述共同推导出主效应假设 H1（科学成绩正向预测创新能力）；发展阶段差异（Camp, 1994; 张景焕等, 2020; 林崇德等, 2009; Muradoğlu et al., 2022）与边际递减规律（Hu & Adey, 2002）推导出学段与能力分位异质性假设 H2；生态系统模型与教育过程观推导出师生关系（情感支持与认知激活）、创造性课堂环境（张亚星等, 2024; Eroğlu & Bektaş, 2022; Yang et al., 2019）正向调节以及作业负担（Fan et al., 2022; 钱佳等, 2025）负向调节假设 H3；跨学科知识整合视角（Vincent-Lancrin et al., 2019; 徐瑾劼和施莱歇尔, 2024）与罗杰·培根（Roger Bacon）（Bacon, 1928）关于数学为科学大门与钥匙的观点共同推导出阅读与数学成绩门槛假设 H4。",
+      "target": "wiki/persons/uk/Francis Bacon.md"
+    },
+    {
+      "sentence": "**作业负担负向调节（-0.029\\*）** 从时间视角看，丹·戴维斯（Dan Davies）等学者指出灵活可用的时空是创新环境关键特征（Davies et al., 2013），过重作业迫使学生耗尽闲暇时间、挤压自主探索；从心理视角看，负担加重会诱发焦虑、抑郁情绪并削弱内在动机与好奇心（周金燕, 2025），削弱科学成绩向创新能力的转化。",
+      "target": "wiki/persons/australia/Bronwyn Davies.md"
     }
   ]
 }

@@ -27821,6 +27821,8 @@
     "Sidhu et al. (2021)": "Sidhu et al., 2021",
     "Sidhu et al., 2011": "Sidhu et al., 2011",
     "Sidhu et al., 2021": "Sidhu et al., 2021",
+    "Sidiropoulos et al. (2007)": "Sidiropoulos et al., 2007",
+    "Sidiropoulos et al., 2007": "Sidiropoulos et al., 2007",
     "Sieber & Stanley (1988)": "Sieber & Stanley, 1988",
     "Sieber & Stanley, 1988": "Sieber & Stanley, 1988",
     "Sieber (1992)": "Sieber, 1992",
@@ -241258,6 +241260,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md"
+      ],
+      "title": ""
+    },
+    "Sidiropoulos et al., 2007": {
+      "aliases": [
+        "Sidiropoulos et al., 2007",
+        "Sidiropoulos et al. (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sidiropoulos et al., 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/quantitative/Contemporary h-Index.md"
       ],
       "title": ""
     },
