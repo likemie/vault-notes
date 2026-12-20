@@ -23,7 +23,6 @@ tags:
   - method/quantitative
   - method/difference-in-differences
 related_concepts:
-  - "[[Document]]"
   - "[[EST Integrated Development]]"
   - "[[Variable]]"
   - "[[Research Universities]]"
@@ -31,12 +30,10 @@ related_concepts:
   - "[[Innovation Hub]]"
   - "[[Construct]]"
   - "[[Operationalization]]"
-  - "[[School Autonomy]]"
   - "[[Early-Career Researchers]]"
   - "[[Innovation Ecosystem]]"
   - "[[Null Hypothesis]]"
   - "[[Heterogeneity]]"
-  - "[[Alienation]]"
 related_theories:
   - "[[Triple Helix]]"
 related_methods:
@@ -48,6 +45,7 @@ related_methods:
   - "[[In-depth Interview]]"
   - "[[Network Ethnography]]"
   - "[[Fixed-Effect Model]]"
+  - "[[Entropy Weight Method]]"
   - "[[Standard Error]]"
   - "[[Random Assignment]]"
   - "[[Confidence Interval]]"
@@ -55,6 +53,7 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[Strengthening Basic Disciplines Program]]"
+  - "[[Gaokao]]"
   - "[[Top-Notch Students Training Program]]"
   - "[[Ministry of Education of the People's Republic of China]]"
 related_arguments: []
@@ -70,7 +69,7 @@ title: "Argument_He_Zhang_Wang_2026_EduEcon"
 argument_key: "Argument_He_Zhang_Wang_2026_EduEcon"
 argument_display_title: "基础学科招生改革对教育科技人才一体化的影响——基于“强基计划”的经验证据"
 argument_kind: "journal-article"
-argument_related_count: 29
+argument_related_count: 28
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -84,7 +83,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 党的二十大首次统筹部署教育、科技与人才三位一体发展，而既有关于[[Strengthening Basic Disciplines Program|强基计划]]的[[Document|文献]]集中于选拔公平性、学生报考偏好与政策文本分析，宏观战略效应的实证识别几乎空白。以 2020 年基础学科招生改革试点作为[[Natural Experiment|准自然实验]]，能否证实该项改革在省级层面显著推动[[EST Integrated Development|教育科技人才一体化发展]]？面对部分高校报考遇冷的现实，这项改革通过哪些渠道发挥作用，在不同经济发展水平、市场化程度和区域的省份效果又有何差异？
+> 党的二十大首次统筹部署教育、科技与人才三位一体发展，而既有关于[[Strengthening Basic Disciplines Program|强基计划]]的文献集中于选拔公平性、学生报考偏好与政策文本分析，宏观战略效应的实证识别几乎空白。以 2020 年基础学科招生改革试点作为[[Natural Experiment|准自然实验]]，能否证实该项改革在省级层面显著推动[[EST Integrated Development|教育科技人才一体化发展]]？面对部分高校报考遇冷的现实，这项改革通过哪些渠道发挥作用，在不同经济发展水平、市场化程度和区域的省份效果又有何差异？
 
 > [!claim] 核心主张
 > 基础学科招生改革在省级层面显著提升了教育科技人才一体化总体水平及资源支撑、协同转化、产出效能三个分维度表现；这一促进作用经平行趋势、安慰剂检验、[[Instrumental Variables|两阶段最小二乘法]]（Two-Stage Least Squares, 2SLS）、[[Propensity Score Matching|倾向得分匹配]]（Propensity Score [[Matching]], PSM）与[[Difference-in-Differences|双重差分法]]（Difference-in-Differences, DID）及排除同期政策干扰后依然稳健，在东部地区、人均国内生产总值（Gross Domestic Product, GDP）较高和市场化程度较高的省份更强，并主要通过优化人才供给结构、加快科技成果转化和重新配置教科资源三条渠道发挥作用。
@@ -100,7 +99,7 @@ issuing_organization: ""
 > | 研究脉络 | 典型视角与方法 | 代表主题 | 既有局限 |
 > |---|---|---|---|
 > | **政策自身设计** | 社会正义与公共政策视角；规范分析与案例梳理 | 选拔方式、动态进出机制的科学性与公平性（赵腾和苏强, 2023; 梁鹏, 2023; 陈枫和钟秉林, 2024） | 集中于政策内部设计，缺少与国家重大战略需求的宏观对接 |
-> | **学生政策客体** | [[In-depth Interview\|深度访谈]]、半结构式访谈与[[Network Ethnography\|网络民族志]] | 学生报考动机，强基生与统招生在高考成绩、综合素质、专业兴趣与生涯规划上的差异（崔海丽等, 2021; 崔海丽等, 2022; 万芮, 2024; 吴宇川等, 2024; 马莉萍等, 2024） | 高校特色学科与改革方式差异大，定性结论难以推广到所有高校与地区 |
+> | **学生政策客体** | [[In-depth Interview\|深度访谈]]、半结构式访谈与[[Network Ethnography\|网络民族志]] | 学生报考动机，强基生与统招生在[[Gaokao\|高考]]成绩、综合素质、专业兴趣与生涯规划上的差异（崔海丽等, 2021; 崔海丽等, 2022; 万芮, 2024; 吴宇川等, 2024; 马莉萍等, 2024） | 高校特色学科与改革方式差异大，定性结论难以推广到所有高校与地区 |
 > | **人才选育效应** | 政策文本分析、模拟分析与个案探索 | 拔尖创新人才选拔培养成效、现实困境及优化策略（刘海燕等, 2021; 黄露菡, 2024; 孙棋和周鑫鹏, 2024） | 改革内涵难以精确测度，测量误差引发的内生性使因果效应检验几近空白 |
 > | **宏观战略因果评估** | 准自然实验双重差分与三维综合指标测度 | 关键领域基础学科建设、产学研协同融合与教育科技人才一体化总体及分维度效应 | 回应强基计划遇冷讨论，补齐因果识别与机制检验证据 |
 
@@ -151,7 +150,7 @@ issuing_organization: ""
 > | **产出效能**<br>（经济效能产出） | 技术市场成交额 | 万元，正向（+） |
 > | **产出效能**<br>（经济效能产出） | 高技术企业生产工业总产值 | 千元，正向（+） |
 >
-> **图表解读** 既有指标测度常局限于各子系统独立状态或简单“投入—产出”框架（盛晓娟, 2012; 何晓柯, 2024; 黄永春等, 2024），忽略中间转化环节。参照《中国创新人才发展报告（2024）》的“投入—转化—产出”三维度结构（徐芳和何勤, 2024），并衔接 2023—2024 年政策导向，表 1 从源头要素供给、中间产业孵化转化到最终科技与经济产出覆盖全过程；全部 15 项指标均为正向指标，采用客观熵权法确定权重。
+> **图表解读** 既有指标测度常局限于各子系统独立状态或简单“投入—产出”框架（盛晓娟, 2012; 何晓柯, 2024; 黄永春等, 2024），忽略中间转化环节。参照《中国创新人才发展报告（2024）》的“投入—转化—产出”三维度结构（徐芳和何勤, 2024），并衔接 2023—2024 年政策导向，表 1 从源头要素供给、中间产业孵化转化到最终科技与经济产出覆盖全过程；全部 15 项指标均为正向指标，采用客观[[Entropy Weight Method|熵权法]]确定权重。
 
 > [!formula-set]- 熵权法赋权与双重差分计量模型（式 1–7）
 > **一、熵权法综合测度（式 1–5）** 面向 $m=15$ 项正向指标与 8 年跨度，先消除量纲并依据各指标传递的信息量确定客观权重，避免专家主观赋权偏差：
@@ -236,7 +235,7 @@ issuing_organization: ""
 >
 > - **自主选拔录取改革试点（2003 年）**
 >
->   教育部印发《关于做好高等[[School Autonomy|学校自主]]选拔录取改革试点工作的通知》（教学厅〔2003〕2 号），在 22 所高校开展自主招生试点，在探索综合评价与破解“唯分数论”方面取得积极成效，但逐渐暴露学科重点不集中、招生与培养衔接不足等挑战。
+>   教育部印发《关于做好高等学校自主选拔录取改革试点工作的通知》（教学厅〔2003〕2 号），在 22 所高校开展自主招生试点，在探索综合评价与破解“唯分数论”方面取得积极成效，但逐渐暴露学科重点不集中、招生与培养衔接不足等挑战。
 >
 > - **基础学科拔尖学生培养试验计划（2009 年）**
 >
@@ -445,7 +444,7 @@ issuing_organization: ""
 > [!pathways] 三条政策建议
 > - **立足基础学科全门类长周期培育并强化政策协同** 面对局部报考遇冷仍需坚定推进改革，兼顾理工农医与人文基础学科选拔培养；针对本科阶段难见直接产出、人文周期更长的规律，完善公正选拔、精细培养与长期追踪的全链条管理，动态调整专业布局，推动强基计划与英才计划、拔尖计划 2.0 联动衔接。
 > - **打通科教转化堵点并深化产学研常态协同** 试点高校应加深与专业科研院所、行业龙头企业协作，围绕关键领域开展联合攻关与产教融合平台共建，依托一线生产场景补齐学生实践应用短板，减少信息不对称和合作分散问题，畅通原创科研成果转化渠道。
-> - **按经济发展与市场化水平制定差[[Alienation|异化]]区域路径** 东部经济发达、市场化程度高的地区依托产业基础以科技创新引领资源配置与人才激励；中西部欠发达地区持续加大教育财政投入、完善硬件设施，并同步推进科技体制市场化改革、优化人才发展环境，分区域分阶段推进一体化建设。
+> - **按经济发展与市场化水平制定差异化区域路径** 东部经济发达、市场化程度高的地区依托产业基础以科技创新引领资源配置与人才激励；中西部欠发达地区持续加大教育财政投入、完善硬件设施，并同步推进科技体制市场化改革、优化人才发展环境，分区域分阶段推进一体化建设。
 
 ---
 

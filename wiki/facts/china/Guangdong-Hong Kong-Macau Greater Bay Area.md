@@ -11,7 +11,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 27
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -50,6 +50,7 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[National Innovation-Driven Development Strategy]]"
   - "[[Regulations on Chinese-Foreign Cooperation in Running Schools]]"
   - "[[Hainan International Education Innovation Pilot Zone]]"
 related_arguments:
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-11
-updated: 2026-11-10
+updated: 2026-12-20
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-11-10
 > - **发布时间 / 发布主体** 2019 年 2 月中共中央、国务院印发《粤港澳大湾区发展规划纲要》；2020 年教育部与广东省人民政府联合印发《推进粤港澳大湾区高等教育合作发展规划》。[[Argument_Cai_Gao_Liu_2025_HE|(Cai et al., 2025, pp. 2–4)]]; [[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 4, 7)]]
 > - **适用地区 / 对象** 涵盖广东省广州、深圳、珠海、佛山、惠州、东莞、中山、江门、肇庆九市以及香港特别行政区与澳门特别行政区，面向区域内高等院校、科研机构、高新科技企业与跨界学者群体。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 4)]]
 > - **问题背景** 珠三角传统制造业面临低附加值代工瓶颈与要素成本攀升制约，亟须向高附加值知识与服务驱动转型；同时大湾区内部存在“[[One Country, Two Systems|一国两制]]、三个独立关税区、三种法律与货币体系”的制度[[Heterogeneity|异质性]]隔阂，阻碍创新要素跨界自由流动。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 4, 7)]]
-> - **制度位置** 该战略衔接国家创新驱动发展战略与新一代[[International Education Hubs|国际教育枢纽]]建设规划，定位于打造具有全球影响力的国际科技[[Innovation Hub|创新中心]]与高水平人才高地。[[Argument_Cai_Gao_Liu_2025_HE|(Cai et al., 2025, pp. 2–3)]]
+> - **制度位置** 该战略衔接国家[[National Innovation-Driven Development Strategy|创新驱动发展战略]]与新一代[[International Education Hubs|国际教育枢纽]]建设规划，定位于打造具有全球影响力的国际科技[[Innovation Hub|创新中心]]与高水平人才高地。[[Argument_Cai_Gao_Liu_2025_HE|(Cai et al., 2025, pp. 2–3)]]
 
 ---
 

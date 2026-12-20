@@ -25,6 +25,7 @@ related_concepts:
   - "[[EST Integrated Development]]"
   - "[[Total Factor Productivity]]"
   - "[[Document]]"
+  - "[[New Quality Productive Forces]]"
   - "[[Variable]]"
   - "[[Innovation Ecosystem]]"
   - "[[Operationalization]]"
@@ -48,11 +49,17 @@ related_methods:
   - "[[Expert Interview]]"
   - "[[Coupling Coordination Model]]"
   - "[[Fixed-Effect Model]]"
+  - "[[Entropy Weight Method]]"
+  - "[[Pearson Product-Moment Correlation]]"
+  - "[[Exploratory Factor Analysis]]"
   - "[[Instrumental Variables]]"
+  - "[[System GMM]]"
+  - "[[Sobel-Goodman Mediation Test]]"
   - "[[Sample Size Determination]]"
   - "[[Standard Error]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Theodore Schultz]]"
 related_facts:
   - "[[OECD]]"
   - "[[World Bank]]"
@@ -61,7 +68,8 @@ related_facts:
   - "[[Education at a Glance]]"
   - "[[UN Sustainable Development Goals]]"
   - "[[Double First-Class Initiative]]"
-  - "[[Research in Schools Evaluation]]"
+  - "[[National Innovation-Driven Development Strategy]]"
+  - "[[Title System Reform Opinion 2017]]"
 related_arguments: []
 sources:
   - "[[sources/Zhao_Li_2026_EDR/Zhao_Li_2026_EDR|Zhao_Li_2026_EDR]]"
@@ -75,9 +83,9 @@ title: "Argument_Zhao_Li_2026_EDR"
 argument_key: "Argument_Zhao_Li_2026_EDR"
 argument_display_title: "教育科技人才一体发展何以促进经济增长"
 argument_kind: "journal-article"
-argument_related_count: 36
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Educational Research (China)"
 book_title: ""
@@ -97,7 +105,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 1995–2020 年 162 个国家跨国面板数据、1999–2020 年 44 个主要经济体（[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）成员国、金砖国家及新加坡）比较样本、12 个国家 2021–2035 年预测序列，以及 25 位领域资深实践者与政策研究者的[[In-depth Interview|深度访谈]]。
 > - **张力** 既有实证[[Document|文献]]多单独评估教育、科技或人才某一要素对经济增长的回报（如许长青, 2013; Akcigit et al., 2025; Grossman et al., 2017），或局限于两两协同效应检验（杜育红和赵冉, 2018; Galor & Tsiddon, 1997; 李世刚和尹恒, 2017），忽略了三者互促联动对估计偏误的影响，同时缺乏跨国定位与面向 2035 年的前瞻性趋势预测（车明佳和马晓强, 2025）。
-> - **贡献** 将修正的三子系统耦合协调度模型嵌入跨国经济增长因果识别框架，区分传统 TFP 与福利相关 TFP 两条创新驱动通道，并结合量化预测与[[Qualitative Interview|质性访谈]]剖析 2035 年战略目标下的体制瓶颈。
+> - **贡献** 将修正的三子系统耦合协调度模型嵌入跨国经济增长因果识别框架，区分传统 TFP 与福利相关 TFP 两条创新驱动通道，并结合量化预测与[[Qualitative Interview|质性访谈]]剖析 2035 年战略目标下的体制瓶颈，回应筑牢[[New Quality Productive Forces|新质生产力]]基础性、战略性支撑的政策议程。
 
 > [!feature] 四项边际贡献
 > - **因果与机制检验** 基于跨国面板数据检验一体发展对经济增长的净效应，揭示其经由提升 TFP 驱动增长的机制及不同收入水平国家的异质性。
@@ -112,7 +120,7 @@ issuing_organization: ""
 > |---|---|
 > | **新古典增长理论**<br>Solow (1957); Mankiw et al. (1992) | 阐明资本、劳动投入与技术进步驱动经济增长的基准机制；扩展版本进一步指出[[Human Capital Theory\|人力资本]]投资可缓解物质资本边际收益递减，为长期增长提供新动力。 |
 > | **内生增长理论**<br>[[New Growth Theory]] | 将技术进步内生化，指出可持续经济增长主要由知识积累驱动（Romer, 1986），为创新驱动本质是 TFP 提升提供理论根基（张心悦和马莉萍, 2022）。 |
-> | **人力资本理论**<br>[[Human Capital Theory]] | 证实教育形成的人力资本对经济增长的回报率超过物质资本（Schultz, 1961），直接支撑教育子系统与人才子系统的指标选取。 |
+> | **人力资本理论**<br>[[Human Capital Theory]] | 证实教育形成的人力资本对经济增长的回报率超过物质资本（[[Theodore Schultz\|Schultz]], 1961），直接支撑教育子系统与人才子系统的指标选取。 |
 > | **创新生态系统理论**<br>[[Innovation Ecosystem]] | 将科技创新刻画为覆盖资源投入、知识产出到经济价值实现的全过程网络（Carayannis & Campbell, 2009; Granstrand & Holgersson, 2020），指导科技维度投入、产出、收益三环节设计。 |
 > | **耦合协调理论**<br>[[Coupling Coordination Theory]] | 从系统一致性与相互支撑出发，解释优质教育支撑前沿科技、科技牵引教育变革、高素质人才驱动技术突破的互促关系，将三者量化为十级协调状态。 |
 
@@ -137,10 +145,10 @@ issuing_organization: ""
 > [!method-panel] 研究设计
 > | 模块 | 材料与处理方式 |
 > |---|---|
-> | **综合评价指标构建**<br>Entropy-Weighted Index | 经文献梳理与专家访谈形成 35 个备选指标，剔除缺失率超 20% 或关键国家严重缺失的指标后保留 24 项；用 Pearson 相关系数与因子分析检验质量，再用客观熵值法赋权避免主观偏差。 |
+> | **综合评价指标构建**<br>[[Entropy Weight Method]] | 经文献梳理与专家访谈形成 35 个备选指标，剔除缺失率超 20% 或关键国家严重缺失的指标后保留 24 项；用 [[Pearson Product-Moment Correlation\|Pearson 相关系数]]与[[Exploratory Factor Analysis\|因子分析]]检验质量，再用客观[[Entropy Weight Method\|熵值法]]赋权避免主观偏差。 |
 > | **修正耦合协调度测算**<br>[[Coupling Coordination Model]] | 采用王淑佳等（2021）修正的三子系统耦合度公式克服传统模型对极端值敏感与区分度不足的缺陷，合成 $D = \sqrt{C \times T}$ 并划分为失调与协调两大区间共十个等级。 |
-> | **双向固定效应与稳健性检验**<br>[[Fixed-Effect Model]] / [[Instrumental Variables]] | 设定含国家固定效应 $\varphi_s$ 与年份固定效应 $\pi_t$ 的面板模型；通过异方差构造工具变量法（Instrumental Variables, IV）、1% 分位缩尾、传统耦合协调模型替换与动态面板系统广义矩估计（Generalized Method of Moments, GMM）检验稳健性。 |
-> | **中介与收入异质性检验**<br>Sobel–Goodman 检验与分组回归 | 采用 Sobel–Goodman 检验测算传统 TFP 与福利相关 TFP 的中介效应值与占比；按 WB 2020 年国别收入分组标准（低、中低、中高、高收入）执行分组回归。 |
+> | **双向固定效应与稳健性检验**<br>[[Fixed-Effect Model]] / [[Instrumental Variables]] / [[System GMM]] | 设定含国家固定效应 $\varphi_s$ 与年份固定效应 $\pi_t$ 的面板模型；通过异方差构造工具变量法（Instrumental Variables, IV）、1% 分位缩尾、传统耦合协调模型替换与动态面板[[System GMM\|系统广义矩估计]]（Generalized Method of Moments, GMM）检验稳健性。 |
+> | **中介与收入异质性检验**<br>[[Sobel-Goodman Mediation Test]] 与分组回归 | 采用 [[Sobel-Goodman Mediation Test\|Sobel–Goodman 检验]]测算传统 TFP 与福利相关 TFP 的中介效应值与占比；按 WB 2020 年国别收入分组标准（低、中低、中高、高收入）执行分组回归。 |
 > | **趋势预测与质性阐释**<br>[[Grey Prediction Model]] / 深度访谈 | 对 2020 年达到勉强协调及以上等级的 12 个国家开展 2021–2035 年 GM(1,1) 灰色预测；结合 25 位教育、科技、人才领域专家深度访谈剖析量化趋势背后的制度情境。 |
 
 > [!sample-panel]- 样本与材料快照
@@ -178,8 +186,8 @@ issuing_organization: ""
 > [!proc] 指标体系构建与赋权四阶段程序
 > 1. **备选指标凝练** 立足人力资本理论与创新[[Ecological Systems Theory|生态系统理论]]，借鉴 OECD《[[Education at a Glance|教育概览]]》（Education at a Glance）、世界银行[[Performance Indicators|教育指标]]体系、[[UN Sustainable Development Goals|联合国可持续发展目标]]（Sustainable Development Goals），以及全球创新指数（Global Innovation Index）与欧洲创新记分牌（European Innovation Scoreboard），经文献梳理与专家访谈形成 35 个备选三级指标。
 > 2. **跨国面板筛选** 匹配 162 个国家 1995–2020 年面板数据，剔除缺失率超 20% 或关键国家严重缺失的指标，保留 24 个有效三级指标。
-> 3. **质量统计检验** 通过 Pearson 相关系数与因子分析验证指标的代表性与结构质量。
-> 4. **客观熵值赋权** 基于客观熵值法计算各指标信息熵与权重系数，避免主观赋权偏差。
+> 3. **质量统计检验** 通过 [[Pearson Product-Moment Correlation|Pearson 相关系数]]与[[Exploratory Factor Analysis|因子分析]]验证指标的代表性与结构质量。
+> 4. **客观熵值赋权** 基于客观[[Entropy Weight Method|熵值法]]计算各指标信息熵与权重系数，避免主观赋权偏差。
 
 > [!dimension] 三大子系统与九个二级指标的功能定位
 > - **教育维度（投入 / 公平 / 结果）**
@@ -404,8 +412,8 @@ issuing_organization: ""
 > - **子系统演进轨迹（1999–2020）** 整体耦合协调度由 $0.280$ 升至 $0.535$；教育维度始终居首，由 $0.187$ 升至 $0.502$；科技维度增幅最快，由 $0.069$ 升至 $0.437$（于 2004 年前后超越人才维度）；人才维度相对滞后，由 $0.106$ 缓升至 $0.238$。
 > - **2017 年临界突破** 中国耦合协调度在 2017 年达到 $0.502$，实现从濒临失调向勉强协调的制度性跨越。这一拐点与三项顶层政策形成的协同合力高度吻合：
 >   - **教育领域** “[[Double First-Class Initiative|双一流]]”建设配套文件《统筹推进世界一流大学和一流学科建设实施办法（暂行）》突出人才培养核心，强化与产业发展、社会需求及科技前沿衔接，深化产教融合。
->   - **科技领域** 《国家创新驱动发展战略纲要》提出实施更加积极的创新创业人才激励和吸引政策，把科学精神、创新思维、创造能力与社会责任感培养贯穿教育全过程。
->   - **人才领域** 《关于深化职称制度改革的意见》推行专业技术人才分类评价，突出创新能力导向，探索以专利成果、项目报告等多种形式替代单一论文要求。
+>   - **科技领域** 《[[National Innovation-Driven Development Strategy|国家创新驱动发展战略纲要]]》提出实施更加积极的创新创业人才激励和吸引政策，把科学精神、创新思维、创造能力与社会责任感培养贯穿教育全过程。
+>   - **人才领域** 《[[Title System Reform Opinion 2017|关于深化职称制度改革的意见]]》推行专业技术人才分类评价，突出创新能力导向，探索以专利成果、项目报告等多种形式替代单一论文要求。
 > - **制度合力机制** 三大政策体系协同提高了教育对科技人才的供给质量、科技对人才发展的支撑力度，以及人才对教育科技的推动作用，保障耦合协调度稳步上升。
 
 > [!figure]- 图1：中国教育—科技—人才耦合协调度及其各维度变化趋势（1999—2020年）
@@ -481,7 +489,7 @@ issuing_organization: ""
 > [!citation-card] 2017 年政策协同与勉强协调突破
 > 三大政策体系的协同，提升了教育对科技人才的供给质量、科技对人才发展的引领支撑以及人才对教育科技的驱动赋能，为耦合协调度稳步上升提供了制度保障。
 >
-> *The synergy among the three policy systems enhanced the quality of education's supply of scientific and technological talent, technology's leading support for talent development, and talent's driving role for education and technology, providing institutional safeguards for the steady [[Research in Schools Evaluation|rise]] in coupling coordination.*
+> *The synergy among the three policy systems enhanced the quality of education's supply of scientific and technological talent, technology's leading support for talent development, and talent's driving role for education and technology, providing institutional safeguards for the steady rise in coupling coordination.*
 
 > [!citation-card] 从“追赶式协调”迈向“引领式协调”
 > 教育系统在学科结构动态调整、评价体系优化等环节仍有提升空间，一定程度上影响了其支撑科技创新和人才发展的基础性作用。因此，未来需持续深化教育科技人才体制机制一体改革，加速实现从“追赶式协调”迈向“引领式协调”的根本性转变。

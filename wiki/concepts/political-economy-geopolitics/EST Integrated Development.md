@@ -7,7 +7,7 @@ aliases:
 summary: "教育、科技与人才三个子系统协同演进的一体化发展战略构想，以系统论和协同论为理论基础，强调教育的基础支撑、科技的动力牵引与人才的核心驱动之间的协同协调机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -40,6 +40,7 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Grey Prediction Model]]"
   - "[[Natural Experiment]]"
+  - "[[Entropy Weight Method]]"
   - "[[Difference-in-Differences]]"
   - "[[Effect Size]]"
   - "[[Kernel Density Estimation]]"
@@ -153,7 +154,7 @@ updated: 2026-12-20
 > - **2024 — 系统论与计量建模** 学界引入系统论与系统协同[[Analytic Framework|分析框架]]，构建综合测度指标体系，系统量化省际空间协同演化格局。[[Argument_Fan_Song_Zhai_2024_RSEE|(Fan et al., 2024, pp. 62–64)]]
 > - **2026 — 微观人才培养机制深化** 科学学与高等教育学界将一体化战略深化至微观育人[[Champ|场域]]，对标百年诺贝尔奖得主成长数据，揭示长周期受教育时长、学术中心深度嵌入与实验室微观生态对拔尖人才自主培养的规律性支撑。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 29–38)]]
 > - **2026 — 跨国经济增长检验与 2035 预测** 研究拓展至 162 个国家 1995–2020 年面板数据，构建 24 项三级指标测度教育科技人才耦合协调度，实证检验其经由[[Total Factor Productivity|全要素生产率]]促进经济增长的作用机制、收入组异质性，并对 2021–2035 年演进趋势开展[[Grey Prediction Model|GM(1,1)]]预测。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]
-> - **2026 — “资源支撑—协同转化—产出效能”测度与政策[[Natural Experiment|准自然实验]]** 研究引入中间转化维度构建 15 项二级指标体系，采用熵权法测算 2016—2023 年中国省级面板（年均增速 16.97%），并以[[Strengthening Basic Disciplines Program|强基计划]]为准自然实验开展[[Difference-in-Differences|双重差分]]因果识别。[[Argument_He_Zhang_Wang_2026_EduEcon|(何勤等, 2026)]]
+> - **2026 — “资源支撑—协同转化—产出效能”测度与政策[[Natural Experiment|准自然实验]]** 研究引入中间转化维度构建 15 项二级指标体系，采用[[Entropy Weight Method|熵权法]]测算 2016—2023 年中国省级面板（年均增速 16.97%），并以[[Strengthening Basic Disciplines Program|强基计划]]为准自然实验开展[[Difference-in-Differences|双重差分]]因果识别。[[Argument_He_Zhang_Wang_2026_EduEcon|(何勤等, 2026)]]
 
 ---
 

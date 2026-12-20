@@ -19,6 +19,7 @@ related_concepts:
   - "[[Industry-Education Integration Community]]"
 related_arguments:
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
+  - "[[Argument_Zhao_Li_2026_EDR]]"
 related_facts:
   - "[[ASEAN]]"
 confidence: medium
@@ -104,3 +105,4 @@ updated: 2026-11-03
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 结合中国与[[ASEAN|东盟]]职业教育合作，剖析新质生产力对跨国复合技术技能人才素养规格的重构要求，论证从封闭式技能培训迈向[[Industry-Education Integration Community|跨区域产教共生生态圈]]的治理路径。
+> - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在讨论教育科技人才一体发展以筑牢新质生产力基础性、战略性支撑的背景下，实证检验其通过提升[[Total Factor Productivity|全要素生产率]]（传统与福利相关口径分别承担 47.1% 与 33.6% 中介效应）驱动经济增长的机制。

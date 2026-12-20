@@ -32779,6 +32779,17 @@
     ]
   },
   {
+    "title": "Entropy Weight Method",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Entropy Weight Method.md",
+    "aliases": [
+      "熵值法",
+      "熵权法",
+      "客观熵值法",
+      "EWM"
+    ]
+  },
+  {
     "title": "Ex Post Facto Research",
     "type": "method",
     "path": "wiki/methods/quantitative/Ex Post Facto Research.md",
@@ -34417,6 +34428,17 @@
     ]
   },
   {
+    "title": "Sobel-Goodman Mediation Test",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Sobel-Goodman Mediation Test.md",
+    "aliases": [
+      "Sobel–Goodman 中介效应检验",
+      "Sobel-Goodman 检验",
+      "Sobel Test",
+      "Sobel 检验"
+    ]
+  },
+  {
     "title": "Sociometry",
     "type": "method",
     "path": "wiki/methods/quantitative/Sociometry.md",
@@ -34532,6 +34554,18 @@
       "调查法",
       "问卷调查研究",
       "survey design"
+    ]
+  },
+  {
+    "title": "System GMM",
+    "type": "method",
+    "path": "wiki/methods/quantitative/System GMM.md",
+    "aliases": [
+      "系统GMM",
+      "系统广义矩估计",
+      "动态面板系统广义矩估计",
+      "System Generalized Method of Moments",
+      "SYS-GMM"
     ]
   },
   {
@@ -46306,6 +46340,17 @@
     "subtype": "policy"
   },
   {
+    "title": "National Innovation-Driven Development Strategy",
+    "type": "fact",
+    "path": "wiki/facts/china/National Innovation-Driven Development Strategy.md",
+    "aliases": [
+      "国家创新驱动发展战略纲要",
+      "创新驱动发展战略",
+      "Outline of the National Strategy of Innovation-Driven Development"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Non-State Education Promotion Law",
     "type": "fact",
     "path": "wiki/facts/china/Non-State Education Promotion Law.md",
@@ -46415,6 +46460,17 @@
       "三好学生",
       "Students with Three Excellences",
       "san hao sheng"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Title System Reform Opinion 2017",
+    "type": "fact",
+    "path": "wiki/facts/china/Title System Reform Opinion 2017.md",
+    "aliases": [
+      "关于深化职称制度改革的意见",
+      "深化职称制度改革",
+      "Opinion on Deepening the Reform of the Professional Title System"
     ],
     "subtype": "policy"
   },

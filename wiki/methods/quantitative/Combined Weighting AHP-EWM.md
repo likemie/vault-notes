@@ -8,7 +8,7 @@ summary: "一种综合主观层次分析法（AHP）与客观熵权法（EWM）�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 3
+method_related_count: 9
 method_related_level: 0
 method_related_stars: "☆"
 method_related_color: "#dcfce7"
@@ -21,10 +21,16 @@ tags:
   - method/composite-index
   - method/decision-analysis
 related_concepts:
+  - "[[Unit of Analysis]]"
+  - "[[Construct Validity]]"
+  - "[[Causality]]"
   - "[[Reliability]]"
+  - "[[Variable]]"
 related_theories: []
 related_methods:
+  - "[[Entropy Weight Method]]"
   - "[[Coupling Coordination Model]]"
+  - "[[Min-Max Normalization]]"
 related_instruments: []
 related_persons: []
 related_facts: []
@@ -33,18 +39,18 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-12
-updated: 2026-11-22
+updated: 2026-12-20
 ---
 
 ---
 
 > [!def] Combined Weighting AHP-EWM
-> AHP-熵权法组合赋权（Combined Weighting AHP-EWM）是一种将主观赋权和客观赋权相结合的多指标权重确定方法。它分别采用层次分析法（Analytic Hierarchy Process, AHP）获取基于专家判断的主观权重，采用熵权法（Entropy Weight Method, EWM）获取基于数据变异程度的客观权重，再通过最小二乘决策（Least Square Decision, LSD）模型求解综合权重，使综合权重与两种来源权重的总偏差最小。输入为标准化后的指标数据矩阵与专家两两比较判断，输出为满足 $\sum f_j = 1, f_j \geq 0$ 的综合权重向量 $f$，可进一步用于加权合成子系统有序度。[[Argument_Fan_Song_Zhai_2024_RSEE\|(Fan et al., 2024, pp. 66–67)]]
+> AHP-[[Entropy Weight Method|熵权法]]组合赋权（Combined Weighting AHP-EWM）是一种将主观赋权和客观赋权相结合的多指标权重确定方法。它分别采用层次分析法（Analytic Hierarchy Process, AHP）获取基于专家判断的主观权重，采用熵权法（Entropy Weight Method, EWM）获取基于数据变异程度的客观权重，再通过最小二乘决策（Least Square Decision, LSD）模型求解综合权重，使综合权重与两种来源权重的总偏差最小。输入为标准化后的指标数据矩阵与专家两两比较判断，输出为满足 $\sum f_j = 1, f_j \geq 0$ 的综合权重向量 $f$，可进一步用于加权合成子系统有序度。[[Argument_Fan_Song_Zhai_2024_RSEE\|(Fan et al., 2024, pp. 66–67)]]
 
 > [!method-scope] 方法范围
 > - **测量或估计对象** 综合评价指标体系中各指标的相对重要性。
 > - **问题类型** 评价与测度，为综合指数或 [[Coupling Coordination Model]] 提供权重输入。
-> - **分析单位** 指标；被评价对象可为地区、年份或系统。
+> - **[[Unit of Analysis|分析单位]]** 指标；被评价对象可为地区、年份或系统。
 > - **输入数据** $m$ 个评价对象在 $n$ 项指标上的观测矩阵 $X_{ij}$，以及专家对指标的两两重要性判断。
 > - **输出形式** 主观权重向量 $v$、客观权重向量 $g$ 与综合权重向量 $f$。
 
@@ -56,15 +62,15 @@ updated: 2026-11-22
 ---
 
 > [!method-position] 方法定位
-> - **构念效度** AHP 权重反映专家对指标重要性的判断，EWM 权重反映指标在样本中的离散程度；两者都只是指标真实重要性的近似。EWM 可能赋予实际不重要但变异大的指标过高权重，AHP 结果则依赖专家背景和判断质量。
+> - **[[Construct Validity|构念效度]]** AHP 权重反映专家对指标重要性的判断，EWM 权重反映指标在样本中的离散程度；两者都只是指标真实重要性的近似。EWM 可能赋予实际不重要但变异大的指标过高权重，AHP 结果则依赖专家背景和判断质量。
 > - **研究者判断** 专家人选与打分标度、指标正负向设定、标准化方式，以及 LSD 中对主客观偏差的惩罚设定。
 > - **有效性标准** AHP 判断矩阵的一致性、权重对专家组成与样本时段的敏感性，以及综合指数结果的稳健性。
-> - **不声称回答的问题** 权重只表示指标在合成时的相对贡献，不能说明指标之间的因果关系。
+> - **不声称回答的问题** 权重只表示指标在合成时的相对贡献，不能说明指标之间的[[Causality|因果关系]]。
 
 > [!method-stack] 方法层级
 > - **上位方法** 多准则决策分析与综合评价方法。
-> - **前置步骤** 指标体系构建与极差标准化。
-> - **变体与扩展** 子模块可替换为其他主观赋权法或客观赋权法；LSD 也可改为对主客观偏差设置不等权重的组合模型，用于处理两类权重可靠性不等的情形。
+> - **前置步骤** 指标体系构建与[[Min-Max Normalization|极差标准化]]。
+> - **变体与扩展** 子模块可替换为其他主观赋权法或客观赋权法；LSD 也可改为对主客观偏差设置不等权重的组合模型，用于处理两类权重[[Reliability|可靠性]]不等的情形。
 
 ---
 
@@ -216,7 +222,7 @@ updated: 2026-11-22
 > print(lsd_weights(v, g))  # [0.35 0.4  0.25]
 > ```
 
-> [!method-stack] 变量与诊断
+> [!method-stack] [[Variable|变量]]与诊断
 > - **数据结构** 横截面或面板指标矩阵（$m$ 个对象 × $n$ 项指标）。
 > - **变量** 正向与负向评价指标；输出为指标权重与加权合成的有序度。
 > - **识别假设** 指标体系完整覆盖评价对象；指标重要性在研究时段内不变；主客观两类权重同等可靠。

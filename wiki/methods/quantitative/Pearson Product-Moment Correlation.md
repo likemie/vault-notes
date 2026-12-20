@@ -62,6 +62,7 @@ related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Sample Size Determination]]"
   - "[[Effect Size Conversion]]"
+  - "[[Exploratory Factor Analysis]]"
 related_instruments: []
 related_persons:
   - "[[Karl Pearson]]"
@@ -72,6 +73,7 @@ related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Runco_2026_CRJ]]"
+  - "[[Argument_Zhao_Li_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-05-31
@@ -272,3 +274,4 @@ updated: 2026-11-11
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 规范了量化设计中依据[[Variable|变量]]数目与分布形态选择 Pearson 相关的决策矩阵。
 > - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 揭示了将皮尔逊相关换算为均值差时的极值发散风险与方差解释度虚增问题。
 > - [[Argument_Runco_2026_CRJ|Runco et al. (2026)]] — 在[[Creativity|创造力]][[Meta-analysis|元分析]]中将各实证研究的一阶效应指标统一转换为皮尔逊 $r$ 并执行 Fisher's $z$ 变换。
+> - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在教育—科技—人才综合评价指标筛选第三阶段，与[[Exploratory Factor Analysis|因子分析]]配合检验 24 项跨国面板指标的质量与相关性。

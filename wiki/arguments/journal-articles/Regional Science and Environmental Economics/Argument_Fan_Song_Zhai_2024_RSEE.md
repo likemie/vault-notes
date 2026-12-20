@@ -7,7 +7,7 @@ title: "Argument_Fan_Song_Zhai_2024_RSEE"
 argument_key: "Argument_Fan_Song_Zhai_2024_RSEE"
 argument_display_title: "Education, science and technology, and talent integrated development: Evidence from China"
 argument_kind: "journal-article"
-argument_related_count: 17
+argument_related_count: 19
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
@@ -36,12 +36,14 @@ related_concepts:
   - "[[Spatial Sortings]]"
   - "[[Causality]]"
   - "[[Cumulative Innovation]]"
+  - "[[Scale in Higher Education]]"
   - "[[Document]]"
 related_theories:
   - "[[Coupling Coordination Theory]]"
   - "[[Path Dependence]]"
 related_methods:
   - "[[Coupling Coordination Model]]"
+  - "[[Entropy Weight Method]]"
   - "[[LISA Time Path]]"
   - "[[LISA Spatiotemporal Transition]]"
   - "[[Combined Weighting AHP-EWM]]"
@@ -56,7 +58,7 @@ sources:
 part_of:
 status: draft
 created: 2026-06-12
-updated: 2026-12-06
+updated: 2026-12-20
 ---
 ---
 > [!question]
@@ -64,7 +66,7 @@ updated: 2026-12-06
 
 > [!feature] 一页读懂
 > - **对象** 中国30个省份（22省+4直辖市+4自治区），2001-2022年
-> - **方法** AHP+熵权法组合赋权 → 耦合协调模型 → [[LISA Time Path\|LISA时空路径]] → [[LISA Spatiotemporal Transition\|空间转移矩阵]]
+> - **方法** AHP+[[Entropy Weight Method|熵权法]]组合赋权 → 耦合协调模型 → [[LISA Time Path\|LISA时空路径]] → [[LISA Spatiotemporal Transition\|空间转移矩阵]]
 > - **核心发现** EST整体上升，东部教育增127%、中部人才增57%、西部科技增71%。东中西梯度递减，空间格局高度锁定
 
 ---
@@ -363,7 +365,7 @@ updated: 2026-12-06
 ---
 
 > [!warning] 自述局限
-> 研究采用省级面板数据，未能深入更精细空间尺度。评价指标体系可能遗漏某些维度。本质上是一项描述性综合评价，未做[[Causality\|因果推断]]。
+> 研究采用省级面板数据，未能深入更精细[[Scale in Higher Education|空间尺度]]。评价指标体系可能遗漏某些维度。本质上是一项描述性综合评价，未做[[Causality\|因果推断]]。
 > 
 ---
 

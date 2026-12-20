@@ -6,7 +6,7 @@ aliases:
 summary: "源于系统论的多子系统协同发展理论，认为若干相互关联的子系统通过要素流动形成耦合关系，系统整体发展取决于耦合强度与综合发展水平的协调程度，并通过修正模型与十级标尺支持跨区域与跨国比较。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 17
+theory_related_count: 18
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -32,6 +32,7 @@ related_methods:
   - "[[Coupling Coordination Model]]"
   - "[[LISA Spatiotemporal Transition]]"
   - "[[Fixed-Effect Model]]"
+  - "[[Entropy Weight Method]]"
 related_persons: []
 related_facts: []
 related_arguments:
@@ -131,7 +132,7 @@ updated: 2026-12-20
 > > 传统耦合度模型对极端值敏感、区分度偏弱，王淑佳等（2021）提出修正模型以拉开状态差异；跨国回归检验中，替换传统模型后核心方向保持稳健（系数 $0.641$ vs $0.524$）。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]
 >
 > > [!axis] 赋权与指标选择的主观性争议
-> > 等权设定（如三系统各取 $1/3$）隐含“同等重要”的规范假设，客观熵值法虽可减少主观偏差，但仍受样本分布与指标纳入范围约束。[[Argument_Fan_Song_Zhai_2024_RSEE|(Fan et al., 2024, pp. 67–68)]]
+> > 等权设定（如三系统各取 $1/3$）隐含“同等重要”的规范假设，[[Entropy Weight Method|客观熵值法]]虽可减少主观偏差，但仍受样本分布与指标纳入范围约束。[[Argument_Fan_Song_Zhai_2024_RSEE|(Fan et al., 2024, pp. 67–68)]]
 
 ---
 
