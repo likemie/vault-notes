@@ -63,17 +63,17 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 弗里德里希·威廉·尼采（Friedrich Wilhelm Nietzsche，1844–1900），19 世纪德国著名哲学家、古典语文学家、诗人与现代文化批判家；西方现代哲学、存在主义与后现代思潮的奠基者之一。
+> - **身份位置** 弗里德里希·威廉·尼采（Friedrich Wilhelm Nietzsche，1844–1900），19 世纪德国著名哲学家、古典语文学家、诗人与现代文化批判家，西方现代哲学、存在主义与后现代思潮的重要先驱。
 > - **核心角色** 24 岁受聘为瑞士巴塞尔大学古典语文学正教授；通过《悲剧的诞生》《查拉图斯特拉如是说》《善恶的彼岸》与《论道德的谱系》等经典著作，对西方形而上学理性主义、传统道德秩序与现代性虚无主义展开系统批判。
 > - **代表贡献** 提出精神三变、视角主义（Perspectivism）、重估一切价值（Revaluation of all values）、权力意志（Will to Power）与超人（Übermensch）哲学；其学说重塑了现代认识论，深刻启发了现代社会学（如[[Max Weber|马克斯·韦伯]]的价值多元论）、教化批判哲学（[[Bildung]]）以及当代创新政策中的使命演进模型。
 
-> [!citation-card] 人物定位的关键来源：精神三变与创造性突破
+> [!citation-card] Kattel 与 Mazzucato 论精神三变与创造性突破
 > 思想解放要求主体经历精神的三重演进：从背负既定规则与历史重荷的“骆驼”，成长为敢于向旧法则宣战的“狮子”，最终进化为象征自我开创、[[Free Play|自由游戏]]、[[Agile Governance|敏捷试错]]与全新价值创造的“儿童”。这一哲学寓言构成了突破体制僵化、实现创造性演化的经典元模型。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, p. 792)]]
 >
 > *Nietzsche's allegory of the three metamorphoses of the spirit—camel, lion, and child—captures the evolutionary breakthrough toward autonomous creativity and new value creation.*
@@ -96,19 +96,21 @@ updated: 2026-12-07
 > [!work-line] 主要著作
 > | 年份 | 著作 | 核心贡献与问题意识 | 关联条目 |
 > |---|---|---|---|
-> | 1872 | *Die Geburt der Tragödie* [悲剧的诞生] | 提出日神阿波罗与酒神狄奥尼索斯二元艺术冲动，批判[[Socrates\|苏格拉底]]理性主义对希腊生命本能的压制。 | [[Bildung]] |
+> | 1872 | *Die Geburt der Tragödie* [悲剧的诞生] | 提出日神阿波罗与酒神狄奥尼索斯二元艺术冲动，批判[[Socrates\|苏格拉底]]理性主义对希腊生命本能的压制。 | [[Apollonian and Dionysian]]；[[Bildung]] |
 > | 1873–1876 | *Unzeitgemäße Betrachtungen* [不合时宜的沉思] | 包含《历史的用途与滥用》，批评大学经院主义与历史狂热对现实生命[[Creativity\|创造力]]的束缚。 | [[Geisteswissenschaften]] |
-> | 1882 | *Die fröhliche Wissenschaft* [快乐的科学] | 宣告传统形而上学神圣根基的瓦解，提出永恒轮回学说。 | [[Epistemology]] |
+> | 1878 | *Menschliches, Allzumenschliches* [人性的，太人性的] | 以[[Positivism\|实证主义]]科学启蒙清算纯艺术迷信，剥离音乐直通[[Thing-in-Itself\|自在之物]]的特权，宣告狭义艺术哲学落幕。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 144–145)]] | [[Positivism]]；[[Nietzsche's Aesthetics]] |
+> | 1882 | *Die fröhliche Wissenschaft* [快乐的科学] | 宣告传统形而上学神圣根基的瓦解，提出永恒轮回、“成为自己生命的诗人”与普遍趣味推动哲学前行。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 146–148)]] | [[Epistemology]]；[[Aestheticization of Philosophy]] |
 > | 1883–1885 | *Also sprach Zarathustra* [查拉图斯特拉如是说] | 提出精神三变（骆驼–狮子–儿童）、超人理想与权力意志，确立主体创造性哲学。 | [[Creativity]]；[[Three Generations of Mission-Oriented Policy]] |
-> | 1886 | *Jenseits von Gut und Böse* [善恶的彼岸] | 系统阐述视角主义认识论，解构传统道德与绝对客观真理神话。 | [[Epistemology]]；[[Postmodernism]] |
+> | 1886 | *Jenseits von Gut und Böse* [善恶的彼岸] | 系统阐述视角主义认识论，解构传统道德与绝对客观真理神话。 | [[Perspectivism]]；[[Postmodernism]] |
 > | 1887 | *Zur Genealogie der Moral* [论道德的谱系] | 创立道德谱系学方法，追溯道德戒律的历史起源，启发后现代权力知识分析。 | [[Critical Pedagogy]] |
+> | 1889 | *Götzen-Dämmerung* [偶像的黄昏] | 将日神与酒神统一为克服沉重感的迷醉形态，主张以人为中心的美的观念（“没有什么是美的，只有人是美的”）。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 146, 149)]] | [[Nietzsche's Aesthetics]]；[[Natural Beauty]] |
 
 ---
 
 > [!person-thesis] 主张一｜思想解放要求主体完成精神三变，由盲从戒律走向创造性自我开创
 > 真正的思想解放要求主体经历精神的三重转变：从背负既定教条与历史重荷的“骆驼”，成长为敢于向既成权威宣战的“狮子”，最终进化为象征自我开创、自由游戏、敏捷试错与全新价值创造的“儿童”。个体与组织唯有在第三阶段重获本真创造力，才能突破旧有体制的僵化束缚，实现真正自主的生命肯定与制度创新。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, p. 792)]]
 >
-> > [!thesis-quote]
+> > [!thesis-quote] 《查拉图斯特拉如是说》（1883–1885）
 > > 精神如何成为骆驼，骆驼如何成为狮子，最后狮子如何成为儿童。骆驼负重前行，承载着‘你应当’的历史戒律；狮子渴望在沙漠中夺取自由，以‘我要’对抗旧龙；而儿童则是天真的开始与遗忘，是一场自发的运动、一个神圣的肯定与自由的游戏。
 > >
 > > *How the spirit became a camel, the camel a lion, and the lion at last a child. The camel bears heavy burdens... the lion fights for freedom... the child is innocence and forgetting, a new beginning, a game, a self-propelling wheel, a sacred "Yes".*
@@ -116,10 +118,18 @@ updated: 2026-12-07
 > [!person-thesis] 主张二｜人类认识立足于具体生命情境的视角主义，否定超越视角的绝对客观真理
 > 人类一切认识都深深植根于具体生命情境与生存关切之中，属于视角主义（Perspectivism）范畴。不存在超越具体视角与解释框架的绝对客观真理；所谓的“客观性”实则是多种不同观察视角的交汇与丰富。教育教养（[[Bildung]]）必须摆脱技术主义与工具化测量的束缚，回归滋养生命独特性与批判反思力的本质。
 >
-> > [!thesis-quote]
+> > [!thesis-quote] 《论道德的谱系》（1887）
 > > 只有一种视角的看，只有一种视角的认识；我们用来观察该事物的不同角度越多，我们对该事物的概念与理解就越完备。
 > >
 > > *There is only a perspective seeing, only a perspective "knowing"; and the more affects we allow to speak about one thing, the more eyes, different eyes we can use to observe one thing, the more complete will our concept of this thing be.*
+
+> [!person-thesis] 主张三｜晚期将哲学全面审美化并归结为应用生理学，以趣味变迁取代逻辑论证
+> 经历《人性的，太人性的》的实证主义清算后，晚期尼采重返古希腊广义技艺（*techne*）传统，将本体论、宇宙论、伦理学与认识论尽数审美化，奉美学为取代形而上学的第一哲学。他把美界定为力量的增长与身体迷醉，以“美学无非是应用生理学”对抗康德的无利害静观，并宣称推动哲学前行的力量在于普遍趣味的变迁，一切论证与反驳不过是趣味已然改变后的症候。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 145–148)]]
+>
+> > [!thesis-quote] 《尼采反瓦格纳》（1888）
+> > 我反对[[Richard Wagner|瓦格纳]]音乐的理由皆是生理学的理由：何必将它们掩藏在美学的套语之下？美学无非是应用生理学。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 147)]]
+> >
+> > *My arguments against Wagner's music are physiological arguments: why hide them under aesthetic formula? Aesthetics is nothing but applied physiology.*
 
 ---
 
@@ -129,10 +139,17 @@ updated: 2026-12-07
 > - **美学理论演进** 尼采在《悲剧的诞生》中确立日神与酒神二元框架，后期转向以生理学和生命力刺激为基准的美学，引发[[Ernst Cassirer|卡西尔]]对全面审美化的警惕，以及[[Theodor Adorno|阿多诺]]在现代美学理论中对其反启蒙辩证视角的吸收。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 136–150)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–154)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 195–200)]]
 > - **德意志教化传统批判** 欧陆批判教育学者援引尼采对庸俗现代性与教育功利化的批判，抵制将学习单纯降维为即时测量的实证主义风潮。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 8)]]
 
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Kattel_Mazzucato_2018_ICC|Kattel and Mazzucato (2018)]] — 动用尼采精神三变隐喻阐释三代使命导向创新政策的组织能力演进。
+> - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 援引尼采对现代性庸俗化与教养工具化的批判，抵抗将教育降维为量化测量的实证主义风潮。
+
+---
+
 > [!person-network] 关系网络
-> - **思想渊源** 叔本华、瓦格纳 — 早期深受叔本华[[Voluntarism|唯意志论]]与瓦格纳悲剧美学启迪，成熟期展开决裂与反思。
-> - **学术继承与对话** [[Max Weber|马克斯·韦伯]] — 吸收其价值冲突论与现代性诊断；米歇尔·福柯 — 继承并拓展其谱系学分析方法。
-> - **美学传统交锋** 席勒、[[Johann Wolfgang von Goethe|歌德]] — 尼采在重构素朴诗与无目的游戏概念时对话席勒，后期则将日神与酒神统一于激发生命力的迷醉状态。
+> - **思想渊源** [[Arthur Schopenhauer|叔本华]]、[[Richard Wagner|瓦格纳]] — 早期深受叔本华[[Voluntarism|唯意志论]]与瓦格纳整体艺术作品构想启迪，成熟期因反对避世美学与基督教救赎色彩而彻底决裂。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 138, 141–142, 146)]]
+> - **学术继承与对话** [[Max Weber|马克斯·韦伯]] — 吸收其价值冲突论与现代性诊断；米歇尔·福柯 — 继承并拓展其谱系学分析方法与自我审美化母题。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 132, 147)]]
+> - **美学传统交锋** [[Friedrich Schiller|席勒]]、[[Johann Wolfgang von Goethe|歌德]]、[[Immanuel Kant|康德]] — 尼采在颠覆古典静穆与吸纳无目的游戏时对话席勒，晚期猛烈抨击康德无利害静观却在应用生理学中延续了主体反应进路。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 138–139, 142–143, 146–147)]]
+> - **批评者与论敌** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Ernst Cassirer|恩斯特·卡西尔]]、[[Theodor Adorno|西奥多·阿多诺]] — 分别从社会历史美学、符号形式理性与否定的辩证法立场反击尼采全面审美化与非理性主义倾向。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 149–150)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–154)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 195–200)]]
 
 ---
 
@@ -144,19 +161,18 @@ updated: 2026-12-07
 > > - **贵族主义解读** 关注其对卓越个体的推崇与对大众平庸状态的尖锐抨击。
 > > - **批判解放解读** 强调其思想旨在唤醒每个人突破盲从、实现独特[[Creativity|创造力]]的潜能，反抗现代技术官僚体制的同质化驯服。
 >
-> > [!axis] 全面审美化 vs 理性知识边界（卡西尔之辨）
-> > 争论尼采将科学、道德与认识全面还原为艺术创造是否瓦解了理性基础。
+> > [!axis] 全面审美化 vs 理性知识边界与社会历史维度
+> > 争论尼采将科学、道德与认识全面还原为艺术创造与生理迷醉是否瓦解了理性尺度与社会维度。
 > >
-> > - **尼采生命美学立场** 认为生命本质需要审美幻象的庇护，唯有艺术作为刺激生命力的原动力才能救赎现代人的虚无感。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 140–145)]]
+> > - **尼采生命美学立场** 认为生命本质需要审美幻象的庇护，唯有艺术作为刺激生命力的原动力才能救赎现代人的虚无感，美学因此成为取代形而上学的第一哲学。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 140–148)]]
 > > - **卡西尔符号形式哲学批判** 指出将真理与道德完全溶解为审美虚构会动摇人类文化的普遍理性与伦理责任。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–154)]]
+> > - **哈贝马斯与卢卡奇批判** [[Jürgen Habermas|哈贝马斯]]指出彻底摒弃理性便丧失评判理性失败的尺度；[[Georg Lukács|卢卡奇]]则批判自我审美化抹除艺术的社会维度，以席勒式社会历史美学反击“恐怖美学”。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 148–150)]]
 
 > [!critique] 批评索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch08|Cassirer (1944)]] — 批评尼采将科学、认识与道德全面审美化，导致客观知识基础与理性启蒙价值的消解。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch07|Lukács (1954)]] — 在《理性的毁灭》中批评尼采的激进非理性主义立场。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch10|Adorno (1970)]] — 批评尼采对虚无主义的激进反抗存在滑向唯意志论权力的风险，主张在审美非同一性中保留批判距离。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch10|Adorno (1970)]] — 批评尼采对虚无主义的激进反抗存在滑向唯意志论权力的风险，主张在审美非同一性中保留批判距离（pp. 195–200）。
 
 > [!warning] 未解问题与边界
-> 尼采的视角主义在解构绝对真理神话的同时，面临陷入相对主义怀疑论的理论张力；澄清其思想中的生命创造意涵与防止其被极权意识形态歪曲，构成了学术界的持久课题。
+> 尼采的视角主义在解构绝对真理神话的同时，面临陷入相对主义怀疑论与自我指涉悖论的理论张力；晚期以权力感界定美、排斥[[Natural Beauty|自然美]]并取消理性尺度，易滑向拒斥他者视角的“恐怖美学”，在 20 世纪引发新康德主义与马克思主义美学的双向纠偏（[[Argument_Hammermeister_2002_Cambridge_Ch07|Hammermeister, 2002, pp. 148–150]]）。澄清其生命创造意涵并防止其被极权意识形态歪曲，仍是学界持久课题。
 
 ---
 
@@ -168,15 +184,9 @@ updated: 2026-12-07
 > | [[Mission-Oriented Innovation Policy]] | 概念 | 尼采关于儿童形态自我创造的论述为现代使命政策的敏捷实验[[Paradigm\|范式]]提供了隐喻支撑。 |
 > | [[Apollonian and Dionysian]] | 概念 | 《悲剧的诞生》确立的双重艺术与自然原力，晚期统一为刺激生命力的迷醉形态。 |
 > | [[Perspectivism]] | 概念 | 尼采拒绝单一客观真理、主张认识源自个体生命视角的认识论立场。 |
+> | [[Aestheticization of Philosophy]] | 概念 | 晚期将本体论、伦理学与认识论尽数审美化，以美学取代形而上学作为第一哲学。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 145–148)]] |
+> | [[Natural Beauty]] | 概念 | 晚期主张以人为中心的美的观念（“没有什么是美的，只有人是美的”），将自然美排斥在外。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, p. 149)]] |
 > | [[Three Generations of Mission-Oriented Policy]] | 理论 | 尼采精神三变隐喻是该理论划分三代使命形态的核心哲学工具。 |
 > | [[Postmodernism]] | 理论 | 尼采的视角主义与重估一切价值构成了后现代主义思想的重要先声。 |
 > | [[Nietzsche's Aesthetics]] | 理论 | 涵盖其悲剧美学、实证主义批判与晚期哲学审美化三阶段演进。 |
 > | [[Max Weber]] | 人物 | 韦伯的价值多元论与现代性反思深受尼采哲学思想的深刻启迪。 |
-> | 巴塞尔大学 | 组织 | 早年任教并形成突破性哲学思想的重要学术基地。 |
-
-> [!evidence-grid-a|notitle]
-> - [[Argument_Kattel_Mazzucato_2018_ICC|Kattel and Mazzucato (2018)]] — 动用尼采精神三变隐喻阐释三代使命导向创新政策的组织能力演进。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch07|Hammermeister (2002, Ch. 7)]] — 梳理尼采美学三阶段演进、日神与酒神二元论及哲学审美化向视角主义的转向（pp. 136–150）。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister (2002, Ch. 8)]] — 评述卡西尔抵制尼采将科学与道德全面审美化的倾向（pp. 153–154）。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch10|Hammermeister (2002, Ch. 10)]] — 探讨阿多诺在批判现代文化工业与启蒙辩证法中对尼采激进文化批判的吸收与改造（pp. 195–200）。
-> - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 援引尼采对现代性庸俗化与教养工具化的批判，抵抗将教育降维为量化测量的实证主义风潮。

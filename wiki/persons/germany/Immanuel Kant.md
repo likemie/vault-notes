@@ -89,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -97,12 +97,12 @@ updated: 2026-12-17
 > [!person-profile] 人物档案
 > - **身份位置** 德国哲学家（1724–1804），[[Enlightenment|启蒙运动]]集大成者与德国古典哲学开创者，终身执教于柯尼斯堡大学。
 > - **核心角色** 在西方哲学史上发动[[Epistemology|认识论]]的“哥白尼式革命”，提出先天范畴论终结先天论与[[Empiricism|经验论]]的千年论争；确立理性自律伦理学；在[[Philosophical Aesthetics|哲学美学]]中开启[[Paradigm|范式]]时代；在国际政治理论中开创[[Revolutionism|革命主义]]传统；在教育哲学中确立启蒙自主性与理性成人命题。
-> - **代表贡献** 创立三大批判体系（《纯粹理性批判》《[[Phronesis|实践理性]]批判》《判断力批判》）；发表《答复这个问题：什么是启蒙？》（1784）与《论[[Perpetual Peace|永久和平]]》（1795）；其思想深刻启迪了现代比较教育学始祖朱利安。
+> - **代表贡献** 创立三大批判体系（《纯粹理性批判》《实践理性批判》《判断力批判》）；发表《答复这个问题：什么是启蒙？》（1784）与《论[[Perpetual Peace|永久和平]]》（1795）；其思想深刻启迪了现代比较教育学始祖朱利安。
 
-> [!citation-card] 人物定位的关键来源：启蒙即公开运用理性的自由
-> 康德指出，启蒙就是人从自我招致的未成熟状态中走出来。公众实现自我启蒙的可能性极高，只要赋予其自由——即在所有事务中公开运用自己理性的自由。在启蒙哲学中，教育学、政治学与国家建构自始至终紧密交织。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, p. 20)]]；引自 Kant (1784)
+> [!citation-card] Kaloyannaki 与 Kazamias 论启蒙即公开运用理性的自由
+> 康德指出，启蒙就是人从自我招致的未成熟状态中走出来。公众实现自我启蒙的可能性极高，只要赋予其自由，即在所有事务中公开运用自己理性的自由。在启蒙哲学中，教育学、政治学与国家建构自始至终紧密交织。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, p. 20)]]；引自 Kant (1784)
 >
-> *According to Kant, 'Enlightenment is man's [[Emergence|emergence]] from his self-incurred immaturity. There is more chance of an entire public enlightening itself ... if only the public concerned is left in freedom ... freedom to make public use of one's reason in all matters.' ... in the philosophy of the Enlightenment, education, pedagogy, 'politics' and 'nation-building' were closely related.*
+> *According to Kant, 'Enlightenment is man's emergence from his self-incurred immaturity. There is more chance of an entire public enlightening itself ... if only the public concerned is left in freedom ... freedom to make public use of one's reason in all matters.' ... in the philosophy of the Enlightenment, education, pedagogy, 'politics' and 'nation-building' were closely related.*
 
 ---
 
@@ -170,10 +170,8 @@ updated: 2026-12-17
 > - **比较教育学启蒙纽带** 其启蒙自主性与永久和平论断启发了学科始祖朱利安，推动比较教育学走向和平治理范式。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 20, 22–24)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2 章]]析康德确立先验美学强范式与[[Aesthetic Truth|艺术真理]][[Epoché|悬置]]；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析[[Friedrich Nietzsche|尼采]]对康德美学的批判回响。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2 章]]析康德确立先验美学强范式与[[Aesthetic Truth|艺术真理]][[Epoché|悬置]]；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析[[Friedrich Nietzsche|尼采]]抨击无利害却在应用生理学中延续康德主体反应进路，以及新康德主义对“恐怖美学”的科学规范回应（pp. 146–147, 149–150）。
 > - [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009)]] — 考证康德启蒙哲学如何直接催生朱利安比较教育的永久和平蓝图。
-> - [[Argument_Klerides_2023_CE|Klerides (2023)]] — 阐释怀特国际理论框架中的康德革命主义传统及其道德世界主义影响。
-> - [[Argument_Li_2012_Cambridge|Li (2012)]] — 在西方知识确定性传统中剖析康德范畴论对调和唯理论与经验论的贡献。
 
 ---
 
@@ -188,7 +186,7 @@ updated: 2026-12-17
 
 > [!debates] 学术争议
 >
-> > [!axis] 心智范畴的跨文化普遍性 vs 文化具身[[Typicality|特殊性]]
+> > [!axis] 心智范畴的跨文化普遍性 vs 文化具身特殊性
 > > 争论 12 先验范畴是全人类不变的认识论硬件，抑或深受古希腊印欧语言与西方求真探究传统的历史塑造。
 > >
 > > - **普遍先验论立场** 主张人类理性具有跨越时空的统一结构，为科学规律与普遍道德提供本体立足点。
@@ -200,12 +198,8 @@ updated: 2026-12-17
 > > - **道德世界主义立场** 赞赏其消除全人类苦难、实现永久和平的激进人道主义伦理。
 > > - **现实主义批评派** 警惕其将世界划分为忠于秩序者与阻碍进步者的绝对[[Moral Dualism|道德二元论]]，指出这一冲动在历史上容易[[Alienation|异化]]为自命正义的霸权干涉。[[Argument_Klerides_2023_CE|(Klerides, 2023, pp. 418–419)]]
 
----
-
 > [!critique] 批评索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — 第 5 章析黑格尔对康德美学主观主义的批判，同时指出[[Hegel's Aesthetics|黑格尔美学]]仍须借重康德审美理念方能保持生命力（pp. 91–94）。
-
----
 
 > [!warning] 未解问题与边界
 > 康德严格划分因果必然性支配的现象界与自由意志支配的本体界，导致实证科学规律与道德自由意志在认识论上处于永久张力；如何跨越物自体与现象界的鸿沟，成为后康德哲学持续探索的核心课题。

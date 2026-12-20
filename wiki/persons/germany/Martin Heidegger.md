@@ -55,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-16"
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -111,12 +111,16 @@ updated: 2026-12-15
 > - **理论路径** 直接启发伽达默尔创立[[Philosophical Hermeneutics|哲学诠释学]]与[[Aesthetic Nondifferentiation|审美无区分]]概念，并在[[Theodor Adorno|阿多诺]][[Aesthetic Negativity|否定美学]]中激发出既对立又呼应的理论张力。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 179, 182, 189)]]
 > - **跨学科传播** 其关于科学依赖预先敞开之存在视域的论断，与库恩及费耶阿本德的[[Scientific Paradigm|科学范式]]理论形成广泛的跨学科共鸣。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 186–187)]]
 
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 借用海德格尔此在（Dasein）与不在家（not-at-home）视角作为核心分析透镜，剖析第三文化孩子在西方中心国际学校中的存在、归属与生成。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch07|Hammermeister (2002, Ch. 7)]] — 指出[[Søren Kierkegaard|克尔凯郭尔]]“心境”概念对《存在与时间》现身情态剖析的启发，并引述海德格尔对晚期[[Friedrich Nietzsche|尼采]]艺术观与[[Perspectivism|视角主义]]的阐释（pp. 133, 145–148）。
+
 ---
 
 > [!person-network] 关系网络
 > - **学生与继承者** [[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]] — 承接海德格尔的事实性诠释学与艺术真理论，将其发展为普遍哲学诠释学。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 179, 189)]]
-> - **隐性思想渊源** 谢林、[[Immanuel Kant|康德]] — 延续了谢林艺术作为真理器官的浪漫主义范式，以及康德[[Aesthetic Idea|审美理念]]不可穷尽的思辨内涵。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 179, 182, 185–189)]]
-> - **诗学与批判对照** [[Friedrich Hölderlin|荷尔德林]]、[[Friedrich Nietzsche|弗里德里希·尼采]] — 荷尔德林提供语言通过诗人说话的诗学资源；尼采则被海德格尔定位为将美学消解为生理学并终结西方传统美学的代表。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 174–175, 185)]]
+> - **隐性思想渊源** 谢林、[[Immanuel Kant|康德]]、[[Søren Kierkegaard|索伦·克尔凯郭尔]] — 延续了谢林艺术作为真理器官的浪漫主义范式、康德[[Aesthetic Idea|审美理念]]不可穷尽的思辨内涵，并在《存在与时间》关于现身情态与情调的剖析中深受克尔凯郭尔“心境”（*Gestimmtheit*）概念启发。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 133)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 179, 182, 185–189)]]
+> - **诗学与批判对照** [[Friedrich Hölderlin|荷尔德林]]、[[Friedrich Nietzsche|弗里德里希·尼采]] — 荷尔德林提供语言通过诗人说话的诗学资源；在尼采讲座中，海德格尔主张立足《权力意志》遗稿理解晚期尼采艺术观，指出其对康德无利害的抨击实则剑指叔本华，并将其定位为以生理学美学终结西方传统美学的代表。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 145–148)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 174–175, 185)]]
 
 ---
 
@@ -134,16 +138,10 @@ updated: 2026-12-15
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[World and Earth\|世界与大地]] | 概念 | 用以阐释艺术作品中敞开与遮蔽争执的[[Central Phenomenon\|核心范畴]]对。 |
+> | [[World and Earth\|世界与大地]] | 概念 | 用以阐释艺术作品中敞开与遮蔽争执的核心范畴对。 |
 > | [[Aesthetic Idea\|审美理念]] | 概念 | 其大地概念延续了康德审美理念引发无限思索而无概念可对应的特征。 |
 > | [[Aesthetic Truth\|审美真理]] | 概念 | 将艺术确立为非命题性的存在真理自行置入事件。 |
 > | [[Heidegger's Aesthetics\|海德格尔美学]] | 理论 | 承载其对传统物性美学反思与存在论守护学说的理论体系。 |
 > | [[Schelling's Aesthetics\|谢林美学]] | 理论 | 重续谢林将艺术置于科学命题正确性之上的真理器官范式。 |
 > | [[Philosophical Hermeneutics\|哲学诠释学]] | 理论 | 其事实性诠释学直接滋养伽达默尔哲学诠释学的创立。 |
 > | [[Hans-Georg Gadamer\|汉斯-格奥尔格·伽达默尔]] | 人物 | 门下弟子，全面继承其艺术真理论并推进为哲学诠释学。 |
-
----
-
-> [!evidence-grid-a|notitle]
-> - [[Argument_Hammermeister_2002_Cambridge_Ch09|Hammermeister (2002, Ch. 9, pp. 173–189)]] — 专章剖析海德格尔艺术哲学对传统美学的反思、世界与大地之争及真理与科学之分。
-> - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 借用海德格尔此在（Dasein）与不在家（not-at-home）视角作为核心分析透镜，剖析第三文化孩子在西方中心国际学校中的存在、归属与生成。

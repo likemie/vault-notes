@@ -89,7 +89,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-17
-updated: 2026-12-02
+updated: 2026-12-21
 ---
 
 ---
@@ -297,6 +297,7 @@ updated: 2026-12-02
 > | [[Epistemological Beliefs]] | 概念 | 领域特异性核心研究对象，个体对知识性质与认知过程的信念深度内嵌于具体学科。 |
 > | [[Critical Thinking]] | 概念 | 长期争议其是否为跨领域通用技能，元分析确证显性混合模式为最佳教学路径。 |
 > | [[Creativity]] | 概念 | 表现出高度的领域特异性，其测量依赖特定产品产出且易受任务技能重叠干扰。 |
+| [[Creative Literacy]] | 概念 | 兼具领域一般性基础与学科实践载体中的领域特殊性表征，并在跨学科学习中实现双向迁移。 |
 > | [[Epistemic Resources]] | 概念 | 认识论微观资源理论，批判宏观学科细节尺度过大并主张情境特异的按需激活。 |
 > | [[Areas of Knowledge]] | 概念 | 知识领域的认识论分类，不同知识领域具有相异的真理检验与证据评价标准。 |
 > | [[Big Science]] | 概念 | 极端大科学协作呈现独特的组织生态，构成科学学生产力与创造力规律的重要学科泛化边界。 |
@@ -318,3 +319,4 @@ updated: 2026-12-02
 > - [[Argument_Park_2026_TSC\|Park et al. (2026)]] — 指出[[Creativity\|创造力]]与批判性思维均具领域特殊性，[[Creativity Assessment\|创造力测量]]依赖领域特定产出（发散流畅、自陈、领域产品），并提示任务特异技能重叠会抬高两[[Construct\|构念]]间的观察相关。
 > - [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] — 认识论干预元分析，检验了干预与测验的特异性层级调节效应，证实主题特定与领域通用干预的“两极优势”，并揭示了[[Intervention Research\|干预研究]]在理工科上的过度集中。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从[[History Didactics|历史教学论]]警示仓促宣称单一学科领域特异性的风险，强调人文学科共享的学科性以及 1995 年以来领域特异性发展心理学对历史师资培养的意义（pp. 108, 111–112）。
+- [[Argument_Zhang_Xiao_2026_EDR|张良和肖昕 (2026)]] — 探讨[[Creative Literacy|创新素养]]在领域一般性与领域特殊性之间的融合发展，主张以领域一般性品质为基础、以学科实践为载体培育领域特殊性素养，并通过跨学科任务实现双向迁移（pp. 106–107）。

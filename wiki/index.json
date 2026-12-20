@@ -3271,6 +3271,17 @@
     ]
   },
   {
+    "title": "Creative Literacy",
+    "type": "concept",
+    "path": "wiki/concepts/competency-and-assessment/Creative Literacy.md",
+    "aliases": [
+      "创新素养",
+      "实践取向创新素养观",
+      "实体取向创新素养观",
+      "Innovation Literacy"
+    ]
+  },
+  {
     "title": "Creative Self-Efficacy",
     "type": "concept",
     "path": "wiki/concepts/competency-and-assessment/Creative Self-Efficacy.md",
@@ -28035,6 +28046,17 @@
     ]
   },
   {
+    "title": "Five A's Framework of Creativity",
+    "type": "theory",
+    "path": "wiki/theories/educational-psychology/Five A's Framework of Creativity.md",
+    "aliases": [
+      "创造力五A框架",
+      "五A框架",
+      "5A框架",
+      "Five A's Framework"
+    ]
+  },
+  {
     "title": "Four P Model of Creativity",
     "type": "theory",
     "path": "wiki/theories/educational-psychology/Four P Model of Creativity.md",
@@ -28044,6 +28066,17 @@
       "Rhodes' 4P Model",
       "Four Ps of Creativity",
       "4P创造力理论"
+    ]
+  },
+  {
+    "title": "Four-C Model of Creativity",
+    "type": "theory",
+    "path": "wiki/theories/educational-psychology/Four-C Model of Creativity.md",
+    "aliases": [
+      "4C创造力模型",
+      "创造力4C模型",
+      "Four-C Model",
+      "4C Model"
     ]
   },
   {
@@ -63158,6 +63191,11 @@
     "title": "Argument_Yu_2017_EDR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+  },
+  {
+    "title": "Argument_Zhang_Xiao_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md"
   },
   {
     "title": "Argument_Zhang_Zhao_2026_EDR",
