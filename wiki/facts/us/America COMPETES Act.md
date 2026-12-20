@@ -12,9 +12,9 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[United States Congress]]"
 start_year: "2007"
@@ -29,7 +29,9 @@ tags:
 related_concepts:
   - "[[Research Universities]]"
   - "[[STEM Education]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Early-Career Researchers]]"
+  - "[[Disruptive Innovation]]"
   - "[[Competitiveness]]"
   - "[[Externalization]]"
 related_theories: []
@@ -54,7 +56,7 @@ related_methods: []
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -71,7 +73,7 @@ updated: 2026-11-11
 > 《美国竞争法案》（America COMPETES Act）以“为有意义地促进卓越技术、教育与科学创造机会”为宗旨，通过法律授权将国家科学基金会、能源部科学办公室及国家标准与技术研究院的科研预算在十年内翻番，并全方位资助 [[STEM Education|STEM]] 教师培养与跨学科前沿探索；但受制于两阶段财政体制，面临严重的拨款落空风险。[[Argument_Brint_2023_IHE|(Brint, 2023, pp. 9–10)]]
 
 > [!policy-design] 政策设计
-> - **政策目标** 巩固美国在前沿物理科学与工程领域的全球领导地位，充盈国家基础科研知识池，扩充高层次理工科拔尖创新人才梯队。[[Argument_Brint_2023_IHE|(Brint, 2023, p. 9)]]
+> - **政策目标** 巩固美国在前沿物理科学与工程领域的全球领导地位，充盈国家基础科研知识池，扩充高层次理工科[[Top-Notch Innovative Talent|拔尖创新人才]]梯队。[[Argument_Brint_2023_IHE|(Brint, 2023, p. 9)]]
 > - **适用对象** 联邦资助机构主管、[[Research Universities|研究型大学]]科研人员、K-12 理科教师及 STEM 领域研究生。[[Argument_Brint_2023_IHE|(Brint, 2023, pp. 9–10)]]
 > - **政策工具** 设立预算倍增轨道（Budget Doubling Path）、创建高级能源研究计划署（[[DARPA|ARPA]]-E）、设立国家数学与科学教师奖学金（Robert Noyce 奖学金）并资助大学[[Early-Career Researchers|青年学者]]早期职业发展（CAREER 奖项）。[[Argument_Brint_2023_IHE|(Brint, 2023, pp. 9–10)]]
 > - **约束机制** 建立[[National Science and Technology Council|国家科学技术委员会]]（NSTC）跨部门统筹与绩效问责，要求政府问责局（GAO）定期实施项目执行审计。[[Argument_Brint_2023_IHE|(Brint, 2023, p. 10)]]
@@ -111,7 +113,7 @@ updated: 2026-11-11
 > - **结果指标** ARPA-E 等少数前沿机构成功建立，但 28 项新设政策中仅有 1 项获得全额拨款落实。[[Argument_Brint_2023_IHE|(Brint, 2023, p. 10)]]
 
 > [!finding-cards] 效果与评价
-> - **制度创新的深远遗产** 成功推动设立了高级能源研究计划署（[[DARPA|ARPA]]-E），为美国探索去中心化高风险绿色前沿颠覆性创新提供了制度原型。[[Argument_Brint_2023_IHE|(Brint, 2023, pp. 9–10)]]
+> - **制度创新的深远遗产** 成功推动设立了高级能源研究计划署（[[DARPA|ARPA]]-E），为美国探索去中心化高风险绿色前沿[[Disruptive Innovation|颠覆性创新]]提供了制度原型。[[Argument_Brint_2023_IHE|(Brint, 2023, pp. 9–10)]]
 > - **授权与实际拨付的严重脱节** 法案确立的预算十年翻番目标在实际预算周期中基本落空；由于遭遇 2008 年金融危机后的财政紧缩与《预算控制法案》的强制减赤支出上限，国会拨款委员会未能按授权额度足额拨付资金。[[Argument_Brint_2023_IHE|(Brint, 2023, p. 10)]]
 > - **边界条件** 联邦科技与教育战略法案的落实成效高度取决于宏观财政环境及国会年度拨款委员会的政治博弈；在缺乏法定强制拨款保护时，单纯的自由裁量授权法案极易沦为象征性承诺。[[Argument_Brint_2023_IHE|(Brint, 2023, p. 10)]]
 

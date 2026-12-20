@@ -14,7 +14,7 @@ aliases:
 summary: "科学社会学与学术出版政治经济学中的劳动异化概念；指全球科研人员作为同行审稿人，长期向学术期刊与商业出版商免费提供手稿审查、专业鉴定与修改指导等高强度智力劳动的制度化现象；商业学术出版集团无偿占有这一由公共财政供养的专业劳动，转而通过高昂的订阅费与文章处理费（APC）获取暴利；无偿审稿加剧了一线学者的工作过载与时间碎片化，诱发审稿疲倦并加剧保守的质量把关倾向。"
 type: concept
 domain: "science-policy"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Slow Science]]"
   - "[[New Managerialism]]"
+  - "[[Disruptive Innovation]]"
   - "[[Paradigm]]"
   - "[[Diamond Open Access]]"
   - "[[Variable]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -117,7 +118,7 @@ updated: 2026-11-15
 
 ---
 
-> [!concept-proposition] 命题二｜无偿审稿过载与激励匮乏削弱了同行评议识别颠覆性创新的质量把关机能
+> [!concept-proposition] 命题二｜无偿审稿过载与激励匮乏削弱了同行评议识别[[Disruptive Innovation|颠覆性创新]]的质量把关机能
 > **审稿生态退化与保守化** 考察疲倦和缺乏激励如何促使审稿流程走向平庸保守。
 
 > [!claim] Emanuele and Minoretti (2024)

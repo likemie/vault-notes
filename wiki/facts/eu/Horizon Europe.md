@@ -11,7 +11,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 38
+fact_related_count: 39
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Academic Freedom]]"
   - "[[Paradigm]]"
   - "[[Distributed Agency]]"
+  - "[[Open Science]]"
   - "[[Citizen Science]]"
   - "[[Alienation]]"
   - "[[Epistemology]]"
@@ -73,7 +74,7 @@ related_methods: []
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -116,7 +117,7 @@ updated: 2026-11-15
 > [!feature] “地平线欧洲”的三大治理[[Paradigm|范式]]突破
 > - **战略性政策使命（[[Horizon Europe Missions|EU Missions]]）的建制化落地** 依据马祖卡托（2018）提出的解构模型，将[[UN Sustainable Development Goals|联合国可持续发展目标]]（SDGs）解构为具有清晰可测指标与严格时限的五大旗舰行动，设立跨领域“使命委员会”（Mission Boards）统筹全过程治理。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 809–812)]]
 > - **欧洲创新理事会（EIC）的[[Patient Capital|耐性资本]]与催化机制** 借鉴美国[[DARPA]]的敏捷项目经理人机制（Program Managers），结合补助金与股权混合投资（Blended Finance），克服商业资本规避长周期技术风险的局限。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 807–808)]]
-> - **[[Distributed Agency|分布式主体]]与公民共创参与（[[Distributed Agency|分布式主体]]）** 在设计与监督全流程中引入开放科学机制，通过公民陪审团、众包监测与[[Citizen Science|公民科学]]项目，使公众从被动技术受众转变为政策共创者。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 795–796)]]
+> - **[[Distributed Agency|分布式主体]]与公民共创参与（[[Distributed Agency|分布式主体]]）** 在设计与监督全流程中引入[[Open Science|开放科学]]机制，通过公民陪审团、众包监测与[[Citizen Science|公民科学]]项目，使公众从被动技术受众转变为政策共创者。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 795–796)]]
 
 ---
 

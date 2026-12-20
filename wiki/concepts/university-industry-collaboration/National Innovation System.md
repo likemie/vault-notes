@@ -10,9 +10,9 @@ aliases:
 summary: "指由国家公共教育与培训体系、企业专职研发实验室、产业网络、前竞争技术联合体、实体制造公地、政府协调规制以及承接战略使命并贯通中试研发的研究型大学所构成的制度网络，是解释跨国技术赶超、无形知识积累与经济长期分化的核心分析单位。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 98
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 102
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/innovation
@@ -60,6 +60,7 @@ related_concepts:
   - "[[Market Shaping and Creating]]"
   - "[[Nature of Innovation]]"
   - "[[Academic Freedom]]"
+  - "[[Open Science]]"
   - "[[Discourse]]"
   - "[[Social Economy]]"
   - "[[Total Factor Productivity]]"
@@ -67,6 +68,7 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Knowledge-Based Economization]]"
   - "[[Pilot Scale Platform]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Membership-based Research Consortium]]"
   - "[[Valley of Death]]"
   - "[[Directionality of Innovation]]"
@@ -79,6 +81,7 @@ related_theories:
   - "[[Triple Helix]]"
 related_methods:
   - "[[Effect Size]]"
+  - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
   - "[[Chris Freeman]]"
@@ -123,6 +126,7 @@ related_arguments:
   - "[[Argument_Ulrichsen_2025_UIR_Evolution]]"
   - "[[Argument_Fabrizio_Mowery_2005_REI]]"
   - "[[Argument_Moisio_2022_Springer]]"
+  - "[[Argument_Ren_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-10-05
@@ -282,7 +286,7 @@ updated: 2026-12-21
 > > - **[[Vannevar Bush|万尼瓦尔·布什]]（Bush, 1945）** 主张基础科学是技术进步的源头活水，只要增加基础研发经费投入，商业应用与经济繁荣将自然产生。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 9–10)]]
 > > - **弗里曼与现代创新学者** 论证高额研发投入若脱离企业车间工程、用户反馈和制造公地，将产生严重的体制性阻滞（如前苏联教训与制造空心化危机），[[Nature of Innovation|创新本质]]上是非线性的互动学习与生产实践循环。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 10–13)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 48, 54)]]
 >
-> > [!axis] [[Academic Freedom|学术自由]]与全球开放科学 vs. [[Securitization of Technology|技术安全化]]与国家主权防御
+> > [!axis] [[Academic Freedom|学术自由]]与全球[[Open Science|开放科学]] vs. [[Securitization of Technology|技术安全化]]与国家主权防御
 > > 争论国家创新系统的技术安全化动员是否会挤压大学学术自由与国际科学合作网络。
 > >
 > > - **自由探索与开放科学支持者** 强调基础研究的繁荣依赖全球学者的无国界交流与去中心化自由探索，过度的排他性国家安全审查可能导致科研生态内卷封闭。
@@ -329,8 +333,8 @@ updated: 2026-12-21
 > - [[Argument_Fabrizio_Mowery_2005_REI|Fabrizio and Mowery (2005)]] — 历史制度分析美国战后国防采购与联邦研发投资体系，揭示政府先导采购与第二货源机制如何孵化微电子国家创新系统。
 > - [[Argument_Moisio_2022_Springer|Moisio (2022)]] — 从[[Cultural Political Economy|文化政治经济学]]与[[Geopolitics|地缘政治学]]视角审视国家创新系统，揭示[[Knowledge-Based Economization|知识经济化]]如何将国家创新系统重构为大国构筑技术主权的地缘竞争工具。
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 系统剖析全球产业链重组下美国[[Research Universities|研究型大学]]在国家半导体体系中的四维角色重构、[[Pilot Scale Platform|中试平台]]共置及[[Securitization of Technology|技术安全化]]制度张力。
-> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演进视角，系统阐述国家战略科技力量建设如何推动国家创新体系转向关键技术能力掌控，剖析国家实验室与大学的分化生态。
-> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出通过人才、平台、资金与文化四要素及政府、企业、高校三类主导结构提升国家创新体系整体效能的分析框架。
+> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演进视角，系统阐述[[National Strategic Sci-Tech Strength System|国家战略科技力量]]建设如何推动国家创新体系转向关键技术能力掌控，剖析国家实验室与大学的分化生态。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出通过人才、平台、资金与文化四要素及政府、企业、高校三类主导结构提升国家创新体系整体效能的[[Analytic Framework|分析框架]]。
 
 ---
 

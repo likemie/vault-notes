@@ -8,7 +8,7 @@ aliases:
 summary: "假定现代信息通信技术的普及将彻底消除地理空间对知识生产与协作阻碍的理论假说；科学学大数据实证表明该假说并不成立：虽然跨机构与跨国合作带来了显著的引用溢价，但学术合作频率仍随物理距离呈严格的幂律衰减，面对面交流与地理邻近集聚依然是驱动深度知识创新的关键粘性要素。"
 type: concept
 domain: "science-policy"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Informationalization]]"
   - "[[Knowledge Production]]"
+  - "[[Disruptive Innovation]]"
   - "[[Response to Intervention]]"
   - "[[Tacit Knowledge]]"
   - "[[Agglomeration Externalities]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-11-11
 > - **边界** 否定“距离之死”并不否认跨校国际合作的蓬勃兴起；实证核心在于指出物理距离对日常高频学术互动依然保持着强烈的引力阻碍效应。
 
 > [!citation-card] 地理距离对科研合作的持久引力约束
-> 远程通信技术的飞速进步曾让许多观察家预言地理距离即将走向消亡。然而对海量科学出版物地理坐标的实证计量揭示，物理距离对科研人员之间的合作概率依然施加着极具威力的衰减制约。同一园区、同一走廊内的偶遇与即兴交流，始终是催化颠覆性创新的重要催化剂。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 91–92)]]
+> 远程通信技术的飞速进步曾让许多观察家预言地理距离即将走向消亡。然而对海量科学出版物地理坐标的实证计量揭示，物理距离对科研人员之间的合作概率依然施加着极具威力的衰减制约。同一园区、同一走廊内的偶遇与即兴交流，始终是催化[[Disruptive Innovation|颠覆性创新]]的重要催化剂。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 91–92)]]
 >
 > *Advances in telecommunication led many to predict the ‘death of distance.’ Yet empirical evidence shows that physical distance still imposes a powerful decay on the probability of scientific collaboration.*
 

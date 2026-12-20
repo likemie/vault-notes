@@ -8,7 +8,7 @@ aliases:
 summary: "指在颠覆性科学突破与国家重大战略工程中掌握不可编码隐性专有知识（自然知识资本）并享有崇高学术声望的极少数领军学者。该理论揭示了明星科学家在技术早期倾向于构建专有壁垒、需公共代理人网络撮合；在成熟期易形成注意力锁定与范式垄断；同时在国家战略史上构成了技术共和国政权与科学界深度结盟的核心中枢。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 52
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Knowledge Transfer]]"
   - "[[Network Governance]]"
   - "[[Creativity]]"
+  - "[[Disruptive Innovation]]"
   - "[[Document]]"
   - "[[Construct]]"
   - "[[Embedded Network Governance]]"
@@ -81,7 +82,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-04
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -174,7 +175,7 @@ updated: 2026-12-20
 ---
 
 > [!concept-proposition] 命题四｜明星科学家主导的资助与评审网络易引发注意力锁定，去中心化资助与青年学者独立能打破[[Paradigm|范式]]垄断
-> **科学学与学术代际治理维度** 探讨成熟学术领域中资助过度集中于资深明星科学家对青年学者[[Creativity|创造力]]与颠覆性创新的抑制机制及治理对策。
+> **科学学与学术代际治理维度** 探讨成熟学术领域中资助过度集中于资深明星科学家对青年学者[[Creativity|创造力]]与[[Disruptive Innovation|颠覆性创新]]的抑制机制及治理对策。
 
 > [!claim] Azoulay et al.; Chu & Evans; Kratsios
 > **打破明星科学家垄断与支持青年科学家独立** 科学计量与科学学研究表明，海量成果发表并未加速学术经典的更新换代，学术界的引用注意力反而持续固化在资深明星科学家的既有成果上（Chu & Evans, 2021）。明星科学家及其学术网络主导的同行评议体制客观上排斥异端[[Paradigm|范式]]；其实证证据表现为明星科学家意外过世后，局外人与青年学者迅速涌入并发表标志性突破（Azoulay et al., 2019）。当前美国联邦科研资助中，PI 获得首笔主要资助的平均年龄从 36 岁推迟至 42 岁以上，使青年学者在其[[Creativity|创造力]]峰值期沦为明星团队的从属附庸。破解这一固化需推行“一票赞成制（Golden Tickets）”、双盲/抽签资助试验，并大幅扩大直接面向青年学者个体的便携式独立奖学金（如 GRFP），打破明星科学家的守门垄断。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 16–17)]]

@@ -6,10 +6,10 @@ aliases:
 summary: "纳拉亚纳穆尔提等人提出的创新过程理论，以发现与发明两类互动循环替代基础/应用研究二分法，强调多时间尺度、非线性的创新网络。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 29
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 30
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 tags:
   - theme/science-policy
   - theme/innovation
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Long-Term Public Utility]]"
   - "[[Knowledge Production]]"
   - "[[Natural Order]]"
+  - "[[Disruptive Innovation]]"
   - "[[Epistemology]]"
   - "[[Knowledge Spillover]]"
   - "[[Critical Junctures]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-02
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -102,7 +103,7 @@ updated: 2026-12-20
 > [!example|notitle]
 > [[Bell Labs|贝尔实验室]]的研究者将阿尔费罗夫等人发明的半导体异质结构与先进晶体生长工艺相结合，制造出极高纯度的二维电子系统；正是利用这一工程发明平台，崔琦和斯特默才得以观测到分数量子化现象，进而促成劳克林对全新量子流体的理论发现（1998 年诺贝尔物理学奖）。
 
-> [!theory-proposition] 命题二｜颠覆性创新的知识价值唯有在 30 至 50 年的宏观历史长周期中方能显现
+> [!theory-proposition] 命题二｜[[Disruptive Innovation|颠覆性创新]]的知识价值唯有在 30 至 50 年的宏观历史长周期中方能显现
 > 依据立项时研究者的个人即时动机（纯求知还是纯实用）对科研进行定性，是一种严重的[[Epistemology|认识论]]狭隘。颠覆性创新的内在潜能往往在短期内被严重低估，其真正的[[Knowledge Spillover|知识溢出]]效应需要经历跨越半个世纪的反复迭代、交叉迁移与网络重组才能完全释放；任何局限于三至五年的短期考评机制都会扭曲创新的自然节律。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 32–35)]]
 
 > [!example|notitle]

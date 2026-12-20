@@ -6,10 +6,10 @@ aliases:
 summary: "大学与产业、政府及广泛社会之间通过多元双向机制进行知识流动的交互过程。涵盖合同研究、人员流动、联合研发、设施共享及隐性知识外溢，超越了传统单向线性的技术转移范式；在产业政策与创新地理视角下，知识交流高度依赖高密度专业劳动力池与实体集聚外部性。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/university-industry-collaboration
   - theme/innovation
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Tacit Knowledge]]"
   - "[[Third Mission]]"
   - "[[Learning by Doing]]"
+  - "[[Knowledge Spillover]]"
   - "[[Mutual Learning]]"
   - "[[Modern Industrial Policy]]"
   - "[[Problem Solving]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[General Education]]"
   - "[[Curiosity-Driven Research]]"
   - "[[Public Value]]"
+  - "[[Open Science]]"
   - "[[Innovation Ecosystem]]"
   - "[[Vertical Disintegration]]"
   - "[[Market Failure]]"
@@ -64,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-27
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -74,7 +76,7 @@ updated: 2026-12-15
 
 > [!concept-lens|notitle]
 > - **含义** 指向超越单向商业化买卖的多元、非线性、交互式知识流动与协同创造网络。
-> - **用途** 在高等教育政策中作为评估与激励大学履行“[[Third Mission|第三使命]]”（Third Mission）的治理框架；在产业创新政策中作为解释硅谷式技术集聚与[[Learning by Doing|干中学]]（Learning-by-Doing）知识溢出的微观机制。
+> - **用途** 在高等教育政策中作为评估与激励大学履行“[[Third Mission|第三使命]]”（Third Mission）的治理框架；在产业创新政策中作为解释硅谷式技术集聚与[[Learning by Doing|干中学]]（Learning-by-Doing）[[Knowledge Spillover|知识溢出]]的微观机制。
 > - **边界** 区别于单向的知识输出或纯粹的科学普及，KE 强调知识供需双方在多轮互动中的[[Mutual Learning|相互学习]]与共同演进；且高度依存于面对面交互与地理邻近性，跨区域行政性人为割裂易导致知识交流效率显著稀释。
 
 > [!citation-card|notitle]
@@ -174,7 +176,7 @@ updated: 2026-12-15
 > > 在科技战与出口管制背景下，跨国知识交流应保持学术无国界还是服从于国家技术封锁？
 > >
 > > - **安全防范与学术审查派** 认为关键战略领域的知识交流可能导致高敏感技术向地缘对手扩散，必须对跨国联合研究与人员交流施加严格安全审查。
-> > - **开放科学与创新效率派（[[Argument_Bown_2024_JEconPersp|Bown & Wang, 2024]]）** 科学进步极度依赖全球开放交流与思想碰撞；将安全审查泛化至常规学术合作将扼杀内生创新活力并损害本土[[Innovation Ecosystem|创新生态]]。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 98–103)]]
+> > - **[[Open Science|开放科学]]与创新效率派（[[Argument_Bown_2024_JEconPersp|Bown & Wang, 2024]]）** 科学进步极度依赖全球开放交流与思想碰撞；将安全审查泛化至常规学术合作将扼杀内生创新活力并损害本土[[Innovation Ecosystem|创新生态]]。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 98–103)]]
 
 > [!warning|limits] 适用局限
 > 知识交流高度依赖于稳定的制度资金供给、高密度产业人才集聚与校内专职支持协调。短期竞争性补贴往往迫使高校追逐急功近利的合同交易，而地缘政治推动的地理分散则稀释本地默会知识交流外部性；此外，部分研究型大学支持人员虽能促成外联协作与公共传播，但在缺乏制度批判意识时亦可能无意中将商业化竞争价值植入学术共同体（[[Argument_Ulrichsen_2025_UIR_Evolution|Ulrichsen, 2025, pp. 42–44]]；[[Argument_Bown_2024_JEconPersp|Bown & Wang, 2024, pp. 102–103]]；[[Argument_DeJong_2026_SHE|de Jong, 2026, p. 1250]]）。

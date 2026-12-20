@@ -7,7 +7,7 @@ title: "Argument_OxfordUIDP_2019_UIPartnerships"
 argument_key: "Argument_OxfordUIDP_2019_UIPartnerships"
 argument_display_title: "Developing university-industry partnerships fit for the future: Report of the inaugural Oxford UIDP Summit 2019"
 argument_kind: "report"
-argument_related_count: 53
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -30,6 +30,7 @@ tags:
   - source/report
 related_concepts:
   - "[[Technology Transfer]]"
+  - "[[Social Economy]]"
   - "[[University-Industry Collaboration]]"
   - "[[Innovation Ecosystem]]"
   - "[[Dialogue in Education]]"
@@ -53,12 +54,15 @@ related_concepts:
   - "[[Knowledge Transfer]]"
   - "[[University Spin-Out]]"
   - "[[Research Question]]"
+  - "[[Student Attitude]]"
   - "[[Responsible Innovation]]"
   - "[[Competitiveness]]"
   - "[[Liberalization]]"
   - "[[Research and Technology Organisation]]"
   - "[[Problem Solving]]"
   - "[[Research Universities]]"
+  - "[[Open Science]]"
+  - "[[Open Innovation]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Professors of Practice]]"
   - "[[Literature Review]]"
@@ -92,11 +96,11 @@ sources:
 part_of:
 status: draft
 created: 2026-06-10
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 ---
 > [!question]
-> 政府、大学和企业之间的合作关系正受到前所未有的关注。各国面临如何将大学产生的知识通过[[Technology Transfer\|技术转移]]和产业合作转化为经济与社会价值的共同挑战。与此同时，全球、技术和社会经济格局的持续变化要求[[University-Industry Collaboration\|产学合作]]社区不断理解最新趋势、新兴问题以及建立有效伙伴关系的经验。2019 年，牛津大学与大学-产业示范伙伴关系（University-Industry Demonstration Partnership，[[University Industry Demonstration Partnership\|UIDP]]）联合举办了首届 [[Oxford UIDP Summit 2019\|Oxford UIDP Summit]]，汇集了来自英国、美国、欧洲及其他地区的 149 名大学、企业和政府高层，旨在识别新的、更好的合作方式并明确需要解决的关键议题。
+> 政府、大学和企业之间的合作关系正受到前所未有的关注。各国面临如何将大学产生的知识通过[[Technology Transfer\|技术转移]]和产业合作转化为经济与社会价值的共同挑战。与此同时，全球、技术和[[Social Economy|社会经济]]格局的持续变化要求[[University-Industry Collaboration\|产学合作]]社区不断理解最新趋势、新兴问题以及建立有效伙伴关系的经验。2019 年，牛津大学与大学-产业示范伙伴关系（University-Industry Demonstration Partnership，[[University Industry Demonstration Partnership\|UIDP]]）联合举办了首届 [[Oxford UIDP Summit 2019\|Oxford UIDP Summit]]，汇集了来自英国、美国、欧洲及其他地区的 149 名大学、企业和政府高层，旨在识别新的、更好的合作方式并明确需要解决的关键议题。
 
 > [!feature] 一页读懂
 > - **对象** 149 名来自大学（76 人）、产业（41 人）、政府（16 人）和界面组织（16 人）的高层代表，英国 74 人、美国 45 人、欧洲其他 24 人、世界其他 6 人。
@@ -152,7 +156,7 @@ updated: 2026-11-11
 四项相互关联的变化正在重塑[[University-Industry Collaboration|产学合作]]的环境。
 
 > [!info] 全球社会挑战
-> 人口老龄化和气候变化加剧，民粹主义兴起使社会变得更加不可预测，对既有社会经济和政治制度的功能和合法性提出质疑（p.4）。
+> 人口老龄化和气候变化加剧，民粹主义兴起使社会变得更加不可预测，对既有[[Social Economy|社会经济]]和政治制度的功能和合法性提出质疑（p.4）。
 
 > [!info] 数字技术
 > 数字技术同时在两个层面重塑产学合作的基础：
@@ -365,7 +369,7 @@ updated: 2026-11-11
 > - 提出针对新型创新挑战的[[Research Question\|研究问题]]
 > - 解锁新的工作和学习方式
 
-然而，大学作为通常庞大且复杂的组织，可能对尝试新方式持风险规避态度——往往缺乏充分理解这些工具可能带来的多样性收益和风险的领导层人员。任何系统性变革都可能缓慢而繁琐（p.28）。
+然而，大学作为通常庞大且复杂的组织，可能对尝试新方式持风险规避[[Student Attitude|态度]]——往往缺乏充分理解这些工具可能带来的多样性收益和风险的领导层人员。任何系统性变革都可能缓慢而繁琐（p.28）。
 
 > [!tension] AI 驱动的伙伴关系创造的新型障碍
 > - 如何获取和共享高度敏感数据，同时保护法律和伦理义务
@@ -449,10 +453,10 @@ RTO 的经验表明，其工作通常与相对邻近的伙伴进行，因此在�
 >
 > LERU 研究识别了推动非学术职业路径增长的关键经济变化：
 > - 许多行业越来越由知识资产和创新驱动，创新对企业生存至关重要
-> - 企业越来越多地参与协作研究和创新，向"开放科学"的趋势发展
+> - 企业越来越多地参与协作研究和创新，向"[[Open Science|开放科学]]"的趋势发展
 > - 新的知识和[[Technology Transfer\|技术转移]]扩散方式正在开发中
 > - 企业越来越需要通过博士过程和博士后研究经验所培养的研究和分析技能
-> - 博士后是产学合作研究活动的核心资源，他们正在获得跨组织边界合作的经验——这是开放创新世界中的[[21st Century Skills and Competencies Discourse\|关键能力]]（pp.37–38）
+> - 博士后是产学合作研究活动的核心资源，他们正在获得跨组织边界合作的经验——这是[[Open Innovation|开放创新]]世界中的[[21st Century Skills and Competencies Discourse\|关键能力]]（pp.37–38）
 >
 > 然而研究发现早期职业研究者对转向私营或公共部门工作存在抵触，且典型的在职训练已不再足够。LERU 提出了六项变革愿景：大学和研究机构最高层承诺改善研究者职业吸引力；确保追求多样性深植于招聘、晋升和职业发展程序；外部雇主参与技能培训项目开发并讨论消除流动障碍；导师和主要研究者采用更广泛的职业路径视角；博士和博士后主动利用专业发展机会获取可迁移技能、专业技能和软技能；利益相关者共同消除对"离开实验室"参加培训的文化矛盾心理——大学和研究机构承诺每年提供合理时间（如十天）用于个人和职业发展活动（pp.37–39）。
 

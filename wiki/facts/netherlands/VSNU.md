@@ -12,7 +12,7 @@ subtype: organization
 region: "netherlands"
 fact_region: "netherlands"
 fact_kind: "organization"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ tags:
 related_concepts:
   - "[[Research Universities]]"
   - "[[Grandes Ecoles]]"
+  - "[[Open Science]]"
   - "[[Steering at a Distance]]"
   - "[[Academic Freedom]]"
   - "[[Document]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-12
-updated: 2026-10-30
+updated: 2026-12-21
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-10-30
 > - **1985 — 联合会创立与法团协商转型** 伴随《[[Higher Education Autonomy and Quality|高等教育自主与质量]]》（HOAK）白皮书发布，全荷公立大学联合重组成 VSNU，迅速确立为部委首要的[[Neocorporatism|法团主义]]对话伙伴。[[Argument_Kickert_1995_Governance|(Kickert, 1995, p. 147)]]
 > - **1986–1989 — 主导预算紧缩自组织平衡与同行巡视创制** 在 1986 年“任务分配与集中”（TVC）操作中，VSNU 统筹各校自组织平衡各学科布局，平稳消化 10% 预算削减；同时首创全国学科同行外部巡视委员会（Visiting Committees）体系，接管国家教学与科研质量评估。[[Argument_Kickert_1995_Governance|(Kickert, 1995, pp. 147, 150)]]
 > - **1992–2000 — [[Higher Education and Research Act 1992|WHW]] 法案确立为法定对话支柱** 1992 年《高等教育与科研法》（WHW）生效后，VSNU 正式成为两年一度《[[Higher Education and Research Plan|高等教育与科研规划]]》（HOOP）的国家法定协商主体。[[Argument_Kickert_1995_Governance|(Kickert, 1995, p. 146)]]
-> - **2021 — 品牌升级与现代治理拓展** 正式更名为“荷兰大学联合会（Universiteiten van Nederland, UNL）”，聚焦开放科学、国际化战略及跨大学交叉科研平台共建。
+> - **2021 — 品牌升级与现代治理拓展** 正式更名为“荷兰大学联合会（Universiteiten van Nederland, UNL）”，聚焦[[Open Science|开放科学]]、国际化战略及跨大学交叉科研平台共建。
 
 ---
 

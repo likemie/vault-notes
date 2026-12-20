@@ -8,7 +8,7 @@ aliases:
 summary: "解释当代科学中团队规模分布从经典泊松分布向重尾幂律分布演进的双重生成模型；区分随机招募成员的小型核心团队与依赖高产学者声誉累积优势快速聚集成员的扩展团队，揭示两类团队在长期存续性与知识生产中的互补分工。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 27
+theory_related_count: 28
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Guest Authorship]]"
   - "[[Early-Career Researchers]]"
+  - "[[Disruptive Innovation]]"
   - "[[Innovation Ecosystem]]"
   - "[[Creativity]]"
 related_theories: []
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -152,7 +153,7 @@ updated: 2026-11-15
 > > - **学术劳动异化批评** 指出巨型团队容易滋生荣誉性挂名与学术流水线装配工现象，掩盖了[[Early-Career Researchers|青年学者]]的真实智力贡献，导致个体学术能动性被庞大官僚建制所稀释。
 >
 > > [!axis] 资助偏好大团队对科学颠覆力的生态挤出
-> > 围绕科技政策大额支持大团队是否危及颠覆性创新展开争论。
+> > 围绕科技政策大额支持大团队是否危及[[Disruptive Innovation|颠覆性创新]]展开争论。
 > >
 > > - **规模集中派** 认为大团队资源利用率高、产出高被引成果的概率更为稳定，符合重大科技竞争的国家战略诉求。
 > > - **生态平衡派（Wu et al., 2019; [[Argument_Wang_Barabasi_2021_Cambridge_Unit05|Wang & Barabási, 2021]]）** 证实大团队倾向于发展既有[[Paradigm|范式]]，而小团队主导开拓全新概念领域；若政策单一偏爱大团队，将造成科学[[Innovation Ecosystem|创新生态]]的源头活水枯竭。

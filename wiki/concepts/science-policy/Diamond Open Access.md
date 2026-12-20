@@ -13,7 +13,7 @@ aliases:
 summary: "学术出版与科学传播中由学术机构、学会或公共基金直接出资维护的非商业性学术交流范式；其核心特征是发文无须缴纳高昂文章处理费（APC），阅读亦无须支付订阅费或打破付费墙；通过将学术出版基础设施重归公共学术共同体托管，旨在根除商业出版寡头通过 APC 转移公共科研经费的暴利寻租，消除低资源地区与青年学者面临的经济发表壁垒。"
 type: concept
 domain: "science-policy"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,6 +24,7 @@ tags:
   - theme/academic-publishing
   - theme/science-policy
 related_concepts:
+  - "[[Open Science]]"
   - "[[Paradigm]]"
   - "[[Knowledge Production]]"
   - "[[Alienation]]"
@@ -31,6 +32,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Public Value]]"
   - "[[Knowledge Exchange]]"
+  - "[[Regionness]]"
   - "[[Junkification of Research]]"
   - "[[Slow Science]]"
 related_theories:
@@ -47,13 +49,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Diamond Open Access
-> 指在学术成果公开发表过程中，由大学、科研院所、学术学会或公共基金会直接承担出版平台运营成本，对研究团队免收任何文章处理费（Article Processing Charges, APC），同时对全球读者完全免费开放全文阅读的非商业化开放科学出版模式；该[[Paradigm|范式]]将学术交流重新定位为公共知识产品，旨在阻断商业出版集团对公共财政的暴利寻租与发文排他性经济门槛。[[Argument_Haubrock_2026_NHB|(Haubrock et al., 2026, p. 6)]]
+> 指在学术成果公开发表过程中，由大学、科研院所、学术学会或公共基金会直接承担出版平台运营成本，对研究团队免收任何文章处理费（Article Processing Charges, APC），同时对全球读者完全免费开放全文阅读的非商业化[[Open Science|开放科学]]出版模式；该[[Paradigm|范式]]将学术交流重新定位为公共知识产品，旨在阻断商业出版集团对公共财政的暴利寻租与发文排他性经济门槛。[[Argument_Haubrock_2026_NHB|(Haubrock et al., 2026, p. 6)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 双向免除出版费与订阅费、由学术共同体直接统筹运营的公益性学术出版体系。
@@ -114,7 +116,7 @@ updated: 2026-11-15
 > **学术主权回归与[[Public Value|公共价值创造]]** 考察非商业开源期刊网络对科学[[Knowledge Exchange|知识交流]]生态的重构潜能。
 
 > [!claim] Bosman et al. (2021)
-> **钻石期刊生态系统规模与制度韧性** 杰罗恩·博斯曼（Jeroen Bosman）等主持的全球钻石开放获取研究调查表明，全球活跃着数万家由学会和大学托管的钻石期刊，承担了大量多语种与区域性知识传播任务；通过建立联合资金池与共享技术架构，钻石模式能够以远低于商业出版的成本实现高质量科研审阅。
+> **钻石期刊生态系统规模与制度韧性** 杰罗恩·博斯曼（Jeroen Bosman）等主持的全球钻石开放获取研究调查表明，全球活跃着数万家由学会和大学托管的钻石期刊，承担了大量多语种与[[Regionness|区域性]]知识传播任务；通过建立联合资金池与共享技术架构，钻石模式能够以远低于商业出版的成本实现高质量科研审阅。
 
 ---
 

@@ -8,7 +8,7 @@ aliases:
 summary: "纳拉亚纳穆尔提等人在批判战后基础/应用二分法时提出的联邦科研资助最高战略准绳，主张国家财政介入的正当性不应取决于立项当下课题属于纯科学还是工程技术，而应取决于其是否在数十年尺度上服务于国家长远战略福祉并致力于化解阻碍创新循环的系统性底层瓶颈。"
 type: concept
 domain: "science-policy"
-related_count: 24
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,6 +21,8 @@ related_concepts:
   - "[[Market Failure]]"
   - "[[Return on Investment]]"
   - "[[Curiosity-Driven Research]]"
+  - "[[Student Attitude]]"
+  - "[[Disruptive Innovation]]"
   - "[[Patient Capital]]"
   - "[[Competitiveness]]"
   - "[[Network Governance]]"
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-03
+updated: 2026-12-21
 ---
 
 ---
@@ -79,14 +81,14 @@ updated: 2026-11-03
 > |:---|:---|:---|
 > | **资助准入判据** | 是否属于不计实用的“纯[[Curiosity-Driven Research\|基础研究]]” | 是否在数十年尺度上具备明确长远公共战略价值 |
 > | **近期成果形态要求** | 仅限于发表于学术期刊的基础科学定律 | 对称支持基础科学发现与新型工程工具／工艺发明 |
-> | **对待工程硬件发明的态度** | 视为工业界市场自发投资事务，政府予以排斥 | 视为科学突破的必要物理载体，公共财政予以全额托底 |
+> | **对待工程硬件发明的[[Student Attitude\|态度]]** | 视为工业界市场自发投资事务，政府予以排斥 | 视为科学突破的必要物理载体，公共财政予以全额托底 |
 > | **绩效考核时间跨度** | 3–5 年短期同行文章发表周期 | 10 年以上的长周期技术演化与系统瓶颈攻克 |
 > | **干预目标定位** | 填补纯学术知识蓄水池 | 疏通[[Discovery-Invention Cycle\|发现-发明循环]]网络中的结构性卡点 |
 
 ---
 
 > [!feature] 核心要素
-> - **长周期时间尺度（Long Time Horizon）** 承认颠覆性创新从原型孕育到社会重塑往往需要 30 到 50 年的演化网络，资助必须建立在超越选举政治与短期商业考评的[[Patient Capital|耐心资本]]之上。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 35–36)]]
+> - **长周期时间尺度（Long Time Horizon）** 承认[[Disruptive Innovation|颠覆性创新]]从原型孕育到社会重塑往往需要 30 到 50 年的演化网络，资助必须建立在超越选举政治与短期商业考评的[[Patient Capital|耐心资本]]之上。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, pp. 35–36)]]
 > - **系统瓶颈疏通导向（Bottleneck-Clearing Orientation）** 政策干预的正当性取决于课题是否致力于攻克制约国家前沿学科与战略产业整体发展的底层技术堵点，而非课题表面的学科归属。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, p. 35)]]
 > - **产出形态的中立对称性（Neutrality to Output Form）** 破除对文章探索的高贵迷信与对工艺动手的文化偏见，将实验装备研制、极端材料提纯与抽象物理定律确立置于完全平等的公共资助位阶。[[Argument_Narayanamurti_2013_IST|(Narayanamurti et al., 2013, p. 36)]]
 

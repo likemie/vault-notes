@@ -5,7 +5,7 @@ aliases:
 summary: "在研究开始前公开登记研究设计、结果测量和分析计划的做法，用于减少事后调整、选择性报告和可疑研究实践。"
 type: concept
 domain: "research-methodology"
-related_count: 68
+related_count: 69
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Reproducibility Crisis]]"
   - "[[Structural Adjustment Programs]]"
   - "[[Document]]"
+  - "[[Open Science]]"
   - "[[Counterfactual]]"
   - "[[Variable]]"
   - "[[External Validity]]"
@@ -94,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -125,7 +126,7 @@ updated: 2026-12-18
 
 ---
 
-> [!contrast-table] 预注册及相关开放科学规程的对比辨析
+> [!contrast-table] 预注册及相关[[Open Science|开放科学]]规程的对比辨析
 > | 维度 | 常规科学预注册（如 [[Open Society Institute\|OSF]]） | 教育评估注册（如 REES） | 国际临床与试验注册（如 [[ISRCTN]]） | 期刊注册报告（Registered Reports） |
 > |---|---|---|---|---|
 > | **登记时点** | 数据收集或分析前自由提交 | 干预与评估启动前强制备案 | 临床或教育试验招募前登记 | 研究设计阶段提交同行评审 |

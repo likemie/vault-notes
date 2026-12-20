@@ -7,7 +7,7 @@ title: "Argument_Wei_2026_JSHE"
 argument_key: "Argument_Wei_2026_JSHE"
 argument_display_title: "省级政府教育科技人才注意力配置差异与治理逻辑研究——基于31个省份的“十五五”规划文本分析"
 argument_kind: "journal-article"
-argument_related_count: 32
+argument_related_count: 33
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Scientific Literacy]]"
   - "[[Discourse]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Innovation Ecosystem]]"
   - "[[Competitiveness]]"
   - "[[Top-Notch Innovative Talent]]"
@@ -73,7 +74,7 @@ sources:
   - "[[sources/Wei_2026_JSHE/Wei_2026_JSHE|Wei_2026_JSHE]]"
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -349,7 +350,7 @@ updated: 2026-12-20
 > [!sub-claim] 2. 约束越松，各省差异越大
 
 > [!warrant]- 制度约束与地方自主性的权衡机制
-> 科技指数变异系数最高（0.6587），根源于规划纲要对创新平台、技术攻关项目提出了高度依赖地方科教存量、产业基础与[[Innovation Ecosystem|创新生态]]的量化要求，地方自主配置空间极大，符合制度同构理论关于约束较弱时异质性增强的判断。教育领域虽受基本公共服务制度约束，但财政能力与人口结构差异仍在具体项目与学位供给上引发较大分化（CV=0.6292）。这一格局反映出间断均衡理论所揭示的动态适应机制：省际分化属于地方政府在国家统一战略框架下的适应性回应。
+> 科技指数变异系数最高（0.6587），根源于规划纲要对[[Science and Technology Innovation Platform|创新平台]]、技术攻关项目提出了高度依赖地方科教存量、产业基础与[[Innovation Ecosystem|创新生态]]的量化要求，地方自主配置空间极大，符合制度同构理论关于约束较弱时异质性增强的判断。教育领域虽受基本公共服务制度约束，但财政能力与人口结构差异仍在具体项目与学位供给上引发较大分化（CV=0.6292）。这一格局反映出间断均衡理论所揭示的动态适应机制：省际分化属于地方政府在国家统一战略框架下的适应性回应。
 
 > [!sub-claim] 3. 各省按自身条件决定集中投入还是求均衡
 

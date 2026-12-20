@@ -8,7 +8,7 @@ aliases:
 summary: "美国《联邦技术转移法》（1986）确立的公私研发合作机制；允许联邦政府直属国家实验室与私营企业、大学在不适用联邦政府采购法规（FAR）的前提下，共享人员、设备设施、实验装置与知识产权，通过联合攻关将国家级前沿科研能力与大科学装置向民间创新生态深度开放；但因缺乏利润分享与定价规制，亦面临公共研发成果私人垄断与财政可持续性张力。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Competitiveness]]"
   - "[[Regulatory Sandbox]]"
+  - "[[Open Science]]"
   - "[[Open Innovation]]"
   - "[[Technology Transfer Office]]"
   - "[[General Purpose Technology]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -169,7 +170,7 @@ updated: 2026-12-08
 > > - **[[Argument_Block_2008_PS|Block (2008)]]** 论证指出，CRADA 缺乏利润分享机制和定价规制是隐蔽[[Developmental State|发展型国家]]制度设计的根本缺陷，导致纳税人既承担前期高风险研发成本又承担终端垄断高价，应当立法设立 5% 左右的收益反哺基金或实施合理定价条款。
 > > - **自由市场激励与产业界代表** 坚持认为任何利润提取或价格管制要求都会严重削弱私营企业签署 CRADA 的商业意愿，迫使其放弃对国家实验室不确定性技术的后续工程转化，最终导致科研成果沉睡在实验室。
 >
-> > [!axis] 国家安全出口管制 vs 开放科学跨国合作
+> > [!axis] 国家安全出口管制 vs [[Open Science|开放科学]]跨国合作
 > > 探讨在国家实验室高精尖仪器合作中，如何平衡前沿技术的跨国人才参与和防范敏感技术外溢。
 > >
 > > - **技术封锁安全派** 主张对 CRADA 合作方的资本背景与雇员国籍进行严格审查，防止关键技术流失。

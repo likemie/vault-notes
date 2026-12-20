@@ -21753,6 +21753,16 @@
     ]
   },
   {
+    "title": "Disruptive Innovation",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Disruptive Innovation.md",
+    "aliases": [
+      "颠覆性创新",
+      "颠覆式创新",
+      "disruptive innovations"
+    ]
+  },
+  {
     "title": "Distributed Agency",
     "type": "concept",
     "path": "wiki/concepts/science-policy/Distributed Agency.md",
@@ -22435,6 +22445,15 @@
     ]
   },
   {
+    "title": "Open Science",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Open Science.md",
+    "aliases": [
+      "开放科学",
+      "开放科学合作"
+    ]
+  },
+  {
     "title": "Organizational Ambidexterity",
     "type": "concept",
     "path": "wiki/concepts/science-policy/Organizational Ambidexterity.md",
@@ -22750,6 +22769,17 @@
       "Autonomous Laboratory System",
       "自主实验室系统",
       "科学发现机器人"
+    ]
+  },
+  {
+    "title": "Science and Technology Innovation Platform",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Science and Technology Innovation Platform.md",
+    "aliases": [
+      "科技创新平台",
+      "科研创新平台",
+      "创新平台",
+      "S&T Innovation Platform"
     ]
   },
   {

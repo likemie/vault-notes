@@ -13,7 +13,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 34
+fact_related_count: 35
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[General Purpose Technology]]"
   - "[[Research Universities]]"
   - "[[Academic Freedom]]"
+  - "[[Disruptive Innovation]]"
   - "[[Innovation Hub]]"
   - "[[Scaling Up]]"
   - "[[Scientific Autarky]]"
@@ -69,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-26
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-12-08
 >
 >   卫星危机促使国防部剥离部分民用与空间基础研究，创立高级研究计划局（后更名为 DARPA）专司高风险颠覆性技术突破；同时推行竞争性采购改革，重塑产业生态。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999)]]; [[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 37)]]
 >
->   - **1958** 设立高级研究计划局（ARPA / DARPA），开创非同行评议、项目经理主导的敏捷颠覆式创新机制。
+>   - **1958** 设立高级研究计划局（ARPA / DARPA），开创非同行评议、项目经理主导的敏捷[[Disruptive Innovation|颠覆式创新]]机制。
 >   - **1960 年代初** 推行竞争性公开招标，取消单一来源议价合同，促使[[Fairchild Semiconductor|仙童半导体]]等企业转向民用市场。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999)]]
 >   - **1987** 面对国际半导体竞争，通过 DARPA 与半导体企业联合设立半导体制造技术联合体（[[Sematech]]）。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024)]]; [[Argument_Logar_2014_Minerva|(Logar et al., 2014)]]
 >

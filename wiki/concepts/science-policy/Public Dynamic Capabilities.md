@@ -9,10 +9,10 @@ aliases:
 summary: "指公共机构在面对高度不确定性与重大社会挑战时，识别前沿方向、协调跨部门资源、进行实验试错并实现制度化反思学习的组织能力；强调建立内部专业研判能力以抵御外部咨询机构带来的去能力化风险。"
 type: concept
 domain: "science-policy"
-related_count: 37
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 42
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/governance
   - theme/public-administration
@@ -20,6 +20,7 @@ tags:
   - theme/innovation-policy
   - theme/organizational-learning
 related_concepts:
+  - "[[Horizontal Coordination]]"
   - "[[New Public Management]]"
   - "[[Market Shaping and Creating]]"
   - "[[Consultocracy]]"
@@ -27,7 +28,9 @@ related_concepts:
   - "[[Public Value]]"
   - "[[Wicked Problem]]"
   - "[[Reflexivity]]"
+  - "[[Student Attitude]]"
   - "[[Source of Knowledge]]"
+  - "[[De-risking]]"
   - "[[Areas of Knowledge]]"
   - "[[Embedded Autonomy]]"
   - "[[Market Failure]]"
@@ -40,6 +43,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Paradigm]]"
   - "[[Mission-Oriented Innovation Policy]]"
+  - "[[Disruptive Innovation]]"
   - "[[Document]]"
 related_theories:
   - "[[Technological Trajectories]]"
@@ -54,6 +58,7 @@ related_persons:
 related_facts:
   - "[[DARPA]]"
   - "[[Investing in Innovation Program]]"
+  - "[[McKinsey & Company]]"
   - "[[National Aeronautics and Space Administration]]"
   - "[[National Institutes of Health]]"
 related_arguments:
@@ -65,13 +70,13 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Public Dynamic Capabilities
-> **公共部门动态能力（Public Sector Dynamic Capabilities / Public Dynamic Capabilities）** 是指公共机构（包括政府部门、国家战略资助机构、公立大学与科研管理部门）在直面高度技术与社会不确定性时，主动识别宏观战略转型方向、调动跨部门协同资源、开展敏捷实验与风险组合管理，并在持续试错中实现制度化吸收与组织学习（Institutional Learning）的系统性组织能力。该概念由[[Rainer Kattel|莱纳·卡特尔]]（Rainer Kattel）与玛丽安娜·[[Mariana Mazzucato|马祖卡托]]（Mariana Mazzucato）系统提出，旨在打破[[New Public Management|新公共管理]]（New Public Management, NPM）将政府仅视为被动采购者与外包监管者的局限，确立公共部门作为创新第一推动者与[[Market Shaping and Creating|市场共创]]者的能力底座。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, p. 808)]]
+> **公共部门动态能力（Public Sector Dynamic Capabilities / Public Dynamic Capabilities）** 是指公共机构（包括政府部门、国家战略资助机构、公立大学与科研管理部门）在直面高度技术与社会不确定性时，主动识别宏观战略转型方向、调动[[Horizontal Coordination|跨部门协同]]资源、开展敏捷实验与风险组合管理，并在持续试错中实现制度化吸收与组织学习（Institutional Learning）的系统性组织能力。该概念由[[Rainer Kattel|莱纳·卡特尔]]（Rainer Kattel）与玛丽安娜·[[Mariana Mazzucato|马祖卡托]]（Mariana Mazzucato）系统提出，旨在打破[[New Public Management|新公共管理]]（New Public Management, NPM）将政府仅视为被动采购者与外包监管者的局限，确立公共部门作为创新第一推动者与[[Market Shaping and Creating|市场共创]]者的能力底座。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, p. 808)]]
 
 > [!concept-lens] 概念透镜
 > - **微观组织视阈** 强调公共机构内部必须建立高水平的专有技术研判、风险容忍与里程碑管理能力，摒弃过度依赖外部私营咨询公司（[[Consultocracy|顾问统治]]）所导致的[[Cognitive Deskilling|去技能化]]（De-skilling）。
@@ -86,9 +91,9 @@ updated: 2026-11-15
 > |:---|:---|:---|
 > | **核心治理目标** | 遵从行政规程、合规防错、追求短期财政节约与微观效率。 | 确立宏观变革方向、塑造并共创新市场、解决[[Wicked Problem\|复杂社会难题]]。 |
 > | **组织运作模式** | 条块分割的孤岛式科层结构，依靠静态[[Cost-Benefit Analysis\|成本收益分析]]（Cost-Benefit Analysis, CBA）决策。 | 去中心化探索网络、敏捷项目经理制、全流程动态[[Reflexivity\|反思性]]评估。 |
-> | **对失败与风险态度** | 零容忍风险，将单点项目失败视为行政失职与财政浪费。 | 遵循[[Investing in Innovation Program\|创新投资]]组合（Portfolio）规律，将试错视为组织学习的必要成本。 |
-> | **专业[[Source of Knowledge\|知识来源]]** | 核心战略规划与评估广泛外包给私营管理咨询公司（McKinsey 等）。 | 在公共机构内部系统培养和保留高水平科研、技术与管理复合型专家。 |
-> | **与私营部门关系** | 简单的买卖采购关系或单向去风险补贴（De-risking）。 | 风险共担与收益对等共享的长期战略共创伙伴关系。 |
+> | **对失败与风险[[Student Attitude\|态度]]** | 零容忍风险，将单点项目失败视为行政失职与财政浪费。 | 遵循[[Investing in Innovation Program\|创新投资]]组合（Portfolio）规律，将试错视为组织学习的必要成本。 |
+> | **专业[[Source of Knowledge\|知识来源]]** | 核心战略规划与评估广泛外包给私营管理咨询公司（[[McKinsey & Company\|McKinsey]] 等）。 | 在公共机构内部系统培养和保留高水平科研、技术与管理复合型专家。 |
+> | **与私营部门关系** | 简单的买卖采购关系或单向[[De-risking\|去风险]]补贴（De-risking）。 | 风险共担与收益对等共享的长期战略共创伙伴关系。 |
 
 > [!feature] 公共部门动态能力的三层演化矩阵（[[Argument_Kattel_Mazzucato_2018_ICC|Kattel & Mazzucato, 2018, pp. 796–798]]）
 >
@@ -146,7 +151,7 @@ updated: 2026-11-15
 > | [[Mission-Oriented Innovation Policy]] | Concept | 公共部门动态能力是实施新一代使命导向政策不可或缺的制度前提与行政引擎。 |
 > | [[Absorptive Capacity]] | Concept | 机构吸收能力是公共部门动态能力中识别、消化与应用外部复杂知识的底层机制。 |
 > | [[Consultocracy]] | Concept | 公共动态能力理论所批判的对立面，揭示过度依赖私营咨询机构对国家能力的侵蚀。 |
-> | [[DARPA]] | Fact (Org) | 展现卓越公共部门动态能力、依托项目经理制引领颠覆性创新的标杆机构。 |
+> | [[DARPA]] | Fact (Org) | 展现卓越公共部门动态能力、依托项目经理制引领[[Disruptive Innovation\|颠覆性创新]]的标杆机构。 |
 > | [[Rainer Kattel]] | Person | 联合[[Mariana Mazzucato\|马祖卡托]]系统建构公共部门动态能力[[Analytic Framework\|理论分析框架]]的核心学者。 |
 > | [[Mariana Mazzucato]] | Person | 正式建构公共部门动态能力理论并将其应用于全球创新治理转型的核心学者。 |
 

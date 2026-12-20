@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 37
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -66,10 +66,11 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -133,10 +134,8 @@ updated: 2026-12-17
 > - **理论路径** 创立当代哲学诠释学，深刻重塑了人文学科方法论、法学解释学、文学批评理论与宗教诠释学。
 > - **美学与艺术史路径** 其游戏理论、审美无区分与视域融合说，成为接受美学（姚斯、伊瑟尔）与当代艺术史解释学的核心思想基石；其对“再现”（representation）古罗马法律代理原意的考据，亦被哈默迈斯特用以阐明[[Schelling's Aesthetics|谢林美学]]中艺术如何作为缺席与在场的中介象征[[The Absolute|绝对者]]。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
 
----
-
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 评析[[Gadamer's Aesthetics|伽达默尔美学]]：[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]论批康德；[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论析席勒二元鸿沟；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论再现代理原意；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论黑格尔对话原则；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]论诠释学美学。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]论批康德；[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论析席勒二元鸿沟；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论再现代理原意；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论黑格尔对话原则；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]引其趣味概念史考察（p. 148）。
 
 ---
 
@@ -156,12 +155,8 @@ updated: 2026-12-17
 > > - **哈贝马斯立场** 批评伽达默尔低估了语言背后的权力扭曲与制度压迫，主张必须借助意识形态批判跳出传统前见的禁锢。
 > > - **伽达默尔立场** 坚称一切批判反思自身均内嵌于历史传统与语言视域之中，不存在超脱传统的前见豁免权。
 
----
-
 > [!critique] 批评索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 评析伽达默尔将美学完全消融于诠释学的激进进路，指出其借助视域融合取消审美经验对实在世界的超越性距离，可能削弱自律艺术对现存秩序所持有的激进否定锋芒（[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]）。
-
----
+> - [[Argument_Hammermeister_2002_Cambridge_Ch09|Hammermeister (2002, Ch. 9)]] — 评析伽达默尔将美学完全消融于诠释学的激进进路，指出其借助视域融合取消审美经验对实在世界的超越性距离，可能削弱自律艺术对现存秩序所持有的激进否定锋芒。
 
 > [!warning] 未解问题与边界
 > 伽达默尔将艺术经验严格锚定于历史传统的视域融合与理性对话之中，虽然成功克服了康德式的主观主义孤立审美意识，但在面对现代主义先锋派具有攻击性、非和解性与创伤性的断裂体验时显现出同化与调和的局限；此外，其对语言前见普遍性的坚守，在面对结构性权力扭曲时持续引发关于批判维度的质疑。

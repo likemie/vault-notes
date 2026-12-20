@@ -5,6 +5,10 @@
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md"
     },
     {
+      "basename": "Manhattan Project",
+      "path": "wiki/facts/us/Manhattan Project.md"
+    },
+    {
       "basename": "Content Validity Index",
       "path": "wiki/methods/quantitative/Content Validity Index.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Intelligent Tutoring Systems",
       "path": "wiki/concepts/educational-technology/Intelligent Tutoring Systems.md"
-    },
-    {
-      "basename": "Argument_Wang_2026_EPR",
-      "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
     }
   ],
   "omittedPaths": [],

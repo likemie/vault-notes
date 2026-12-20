@@ -11,7 +11,7 @@ aliases:
 summary: "高等教育心理学与科研人员心理健康研究中的系统性病理概念；指高校研究生与早期科研学者在高压竞争、频繁拒稿与职业不稳定的学术建制中，普遍产生的认知失调与自我怀疑心理；学者倾向将过往成就归因于运气、偶然或评价漏洞，长期恐惧自身能力不足被外界识破；该现象深植于学术锦标赛体制、超竞争资助博弈与长期负向筛选反馈之中，反映了高压科研环境诱发的结构性职业创伤。"
 type: concept
 domain: "educational-psychology"
-related_count: 15
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[Humility]]"
+  - "[[Student Attitude]]"
   - "[[Self-Efficacy]]"
   - "[[Creativity]]"
   - "[[Scientific Creativity]]"
@@ -32,6 +33,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Academic Precarity]]"
   - "[[Strategic Conformity in Academia]]"
+  - "[[Disruptive Innovation]]"
   - "[[Precarity Paradox]]"
   - "[[Novelty Bias in Peer Review]]"
 related_theories: []
@@ -46,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -73,7 +75,7 @@ updated: 2026-11-11
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | 学术冒名顶替综合征 | 正常的学术自我怀疑 | 职业倦怠（Burnout） |
 > |---|---|---|---|
-> | **认知核心** | 坚信自己学术水准不足，迟早会被揭穿伪装 | 对具体论点或方法严密性持有谨慎求证态度 | 情感耗竭、人格解体与工作意义感彻底丧失 |
+> | **认知核心** | 坚信自己学术水准不足，迟早会被揭穿伪装 | 对具体论点或方法严密性持有谨慎求证[[Student Attitude\|态度]] | 情感耗竭、人格解体与工作意义感彻底丧失 |
 > | **归因方式** | 将成功归于运气，将受挫归于自身无能 | 依据证据修正假设，区分偶然因素与客观规律 | 认为所有付出均无意义，对学术活动采取消极态度 |
 > | **行为表现** | 过度准备、防御性加班、不敢投递高风险假说 | 虚心接受同行评议，积极优化研究方案 | 拖延、回避研究任务、丧失学术生产动力 |
 
@@ -167,7 +169,7 @@ updated: 2026-11-11
 > |:-----|:-----|:-----|
 > | [[Academic Precarity]] | 概念 | 长期就业不稳定与续聘危机是诱发学者冒名顶替综合征的核心制度土壤。 |
 > | [[Early-Career Researchers]] | 概念 | 早期科研学者是学术冒名顶替心理的最主要易感与受害群体。 |
-> | [[Strategic Conformity in Academia]] | 概念 | 冒充者心理驱使学者采取策略性依从与避险行为，回避颠覆性创新假说。 |
+> | [[Strategic Conformity in Academia]] | 概念 | 冒充者心理驱使学者采取策略性依从与避险行为，回避[[Disruptive Innovation\|颠覆性创新]]假说。 |
 > | [[Precarity Paradox]] | 概念 | 成果丰硕与内心朝不保夕的悖论体验，直接助长了自我价值虚假的冒名感。 |
 > | [[Novelty Bias in Peer Review]] | 概念 | 审稿人对非常规构想的习惯性否定，持续加深了青年学者的自我怀疑创伤。 |
 > | [[Scientific Creativity]] | 概念 | 克服冒名顶替心理建立学术安全感，是释放前沿探索创造力的微观前提。 |

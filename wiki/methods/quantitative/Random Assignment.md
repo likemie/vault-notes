@@ -11,9 +11,9 @@ summary: "将受试对象按概率均等原则分派至不同实验处理条件�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 79
-method_related_level: 7
-method_related_stars: "💎💎⭐"
+method_related_count: 81
+method_related_level: 8
+method_related_stars: "💎💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Fundamental Problem of Causal Inference]]"
   - "[[Metascience]]"
+  - "[[Disruptive Innovation]]"
   - "[[Academic Achievement]]"
   - "[[Epistemology]]"
   - "[[Positivism]]"
@@ -62,6 +63,7 @@ related_methods:
   - "[[Analysis of Variance]]"
   - "[[Analysis of Covariance]]"
   - "[[Hierarchical Linear Model]]"
+  - "[[Hedges' g]]"
   - "[[Blinding]]"
   - "[[Baseline Standardized Mean Difference]]"
   - "[[Confidence Interval]]"
@@ -110,7 +112,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-31'
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -130,7 +132,7 @@ updated: 2026-12-18
 > *When individuals are randomly assigned to groups, the procedure is called a true experiment... Randomization provides a statistical solution to the [[Fundamental Problem of Causal Inference]] by creating counterfactual equivalence.*
 
 > [!citation-card] 科学学中资助分配的部分随机化实验
-> 在科学资助领域，随机分配正演化为克服同行评议偏误的新型治理工具。[[United Kingdom Metascience Unit|英国元科学单元]]（UK [[Metascience]] Unit）与白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）推动在达到基本资助门槛的提案中实施‘部分随机化（Partial Randomization / Lotteries）’，以科学实验检验抽签分配能否有效打破共识评审对非共识、高风险颠覆性创新的系统性歧视。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 32)]]
+> 在科学资助领域，随机分配正演化为克服同行评议偏误的新型治理工具。[[United Kingdom Metascience Unit|英国元科学单元]]（UK [[Metascience]] Unit）与白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）推动在达到基本资助门槛的提案中实施‘部分随机化（Partial Randomization / Lotteries）’，以科学实验检验抽签分配能否有效打破共识评审对非共识、高风险[[Disruptive Innovation|颠覆性创新]]的系统性歧视。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 32)]]
 >
 > *In metascience, partial randomization is tested as an empirical funding mechanism to overcome reviewer noise and support high-variance, non-consensus breakthroughs.*
 
@@ -156,7 +158,7 @@ updated: 2026-12-18
 > [!method-stack] 方法层级
 > - **研究设计** [[True Experimental Design|真实验设计]]（如[[Pre-test and Post-test|前测]]-后测对照组设计、[[Posttest-Only Control Group Design|仅后测对照组设计]]、集群随机化设计 [[Critical Race Theory|CRT]]）。
 > - **数据收集** 前后测[[Standardized Tests|标准化测验]]、[[Questionnaire|问卷]]量表、行政数据、基金评审得分记录。
-> - **分析方法** 组间独立样本 t 检验、[[Analysis of Variance|方差分析]]（ANOVA）、[[Analysis of Covariance|协方差分析]]（ANCOVA）、[[Hierarchical Linear Model|多水平模型]]（HLM）及 Hedges' g [[Effect Size|效应量]]计算。
+> - **分析方法** 组间独立样本 t 检验、[[Analysis of Variance|方差分析]]（ANOVA）、[[Analysis of Covariance|协方差分析]]（ANCOVA）、[[Hierarchical Linear Model|多水平模型]]（HLM）及 [[Hedges' g]] [[Effect Size|效应量]]计算。
 > - **辅助技术** 伪随机数发生器、分层随机化（Stratified Randomisation）、区组随机化（Block Randomisation）、最小化法（Minimisation）。
 
 ---

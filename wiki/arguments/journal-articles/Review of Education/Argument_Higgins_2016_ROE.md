@@ -9,7 +9,7 @@ title: "Argument_Higgins_2016_ROE"
 argument_key: "Argument_Higgins_2016_ROE"
 argument_display_title: "Meta-synthesis and comparative metaanalysis of education research findings: some risks and benefits"
 argument_kind: "journal-article"
-argument_related_count: 55
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -26,8 +26,11 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Publication Bias]]"
   - "[[Document]]"
+  - "[[Typicality]]"
   - "[[Reliability]]"
+  - "[[Student Attitude]]"
   - "[[Homework]]"
+  - "[[Selection Bias]]"
   - "[[Whole Language]]"
   - "[[Creativity]]"
   - "[[International Education]]"
@@ -82,13 +85,14 @@ related_facts:
   - "[[Sutton Trust]]"
   - "[[Education Endowment Foundation]]"
   - "[[Pupil Premium]]"
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hattie_1992_AJE]]"
 sources:
   - "[[sources/Higgins_2016_ROE/Higgins_2016_ROE|Higgins_2016_ROE]]"
 part_of: ''
 status: draft
 created: '2026-06-08'
-updated: 2026-10-30
+updated: 2026-12-21
 year: 2016
 doi: ""
 citation_aliases:
@@ -121,7 +125,7 @@ citation_aliases:
 任何单一研究，无论多大规模或多严格，都不太可能在教育领域成为定论。情境和社会条件的变异性太大，使得一项研究的发现难以直接推广到其他环境。因此需要一种方法来识别研究发现中的趋势，通过合并研究来看出什么样的模式浮现。
 
 > [!example] 医学中的类比
-> β 受体阻滞剂降低心脏病发作风险的效果，不是一项研究就能确认的。Yusuf et al.(1985)经过多项研究的积累才得出结论。教育的特殊性在于干预的可重复性远低于药物。教学实践如何随时间演变、是否会产生某种"教学抗性"，目前几乎一无所知。
+> β 受体阻滞剂降低心脏病发作风险的效果，不是一项研究就能确认的。Yusuf et al.(1985)经过多项研究的积累才得出结论。教育的[[Typicality|特殊性]]在于干预的可重复性远低于药物。教学实践如何随时间演变、是否会产生某种"教学抗性"，目前几乎一无所知。
 
 ---
 
@@ -153,7 +157,7 @@ Ronald Fisher 在[[Analysis of Variance|方差分析]]等技术上的发展为�
 > [!note] Pratt and Rhine 的方法论进步
 > 他们的分析在当时堪称严谨。他们从[[Experimental Research|实验设计]]和条件的角度审视数据，讨论了结果是否可能由偶然因素、正常的视听触觉感知或实验误差造成。他们还将类似实验的结果聚类进行亚组分析。为了证明分析的稳健性，他们估计了未发表论文对总体汇总效果的影响——这就是今天所说的"文件抽屉问题"，即[[Publication Bias\|发表偏差]]对元分析结论的影响。
 
-然而，他们基于所汇总的证据得出结论，认为 ESP 确实存在。后世对此持怀疑态度，原因包括基础研究的设计缺陷、[[Publication Bias|发表偏差]]和可能的选择性报告。但最重要的原因是，尽管有人尝试，这些发现未能被重复验证。这说明他们所积累的研究中的显著结果可能来自偶然（在 95% [[Confidence Interval|置信水平]]下，每 20 项研究中就有 1 项会出现这种情况）、设计缺陷、错误，甚至造假。
+然而，他们基于所汇总的证据得出结论，认为 ESP 确实存在。后世对此持怀疑[[Student Attitude|态度]]，原因包括基础研究的设计缺陷、[[Publication Bias|发表偏差]]和可能的选择性报告。但最重要的原因是，尽管有人尝试，这些发现未能被重复验证。这说明他们所积累的研究中的显著结果可能来自偶然（在 95% [[Confidence Interval|置信水平]]下，每 20 项研究中就有 1 项会出现这种情况）、设计缺陷、错误，甚至造假。
 
 > [!warning] ESP 案例的三个持久教训
 > **第一，发表偏差可能导致系统性不完整的研究图景。** 即使按照当时标准进行严格分析，也可能无法发现这种偏差。
@@ -219,7 +223,7 @@ Glass(2000)的回应直指问题核心。
 Eysenck(1978)提出的另一批评是"垃圾进，垃圾出"。他认为只有高质量研究才应被纳入，因为不够严谨的研究可能引入偏差。
 
 > [!warning] 什么才算高质量研究？
-> 这面临两难。如果只纳入严格设计的研究（如随机设计、有效控制选择偏差、[[Sample Size Determination\|样本量]]达到特定阈值、研究过程有充分记录），可能排除有价值的数据。如果纳入更广泛的实验比较，则需要事先明确检查研究特征和质量与效果关系的方案。
+> 这面临两难。如果只纳入严格设计的研究（如随机设计、有效控制[[Selection Bias|选择偏差]]、[[Sample Size Determination\|样本量]]达到特定阈值、研究过程有充分记录），可能排除有价值的数据。如果纳入更广泛的实验比较，则需要事先明确检查研究特征和质量与效果关系的方案。
 >
 > 关键在于：研究和报告质量不一定与干预的实际效果相关。一个研究者可能有很好的改进阅读教学的想法，但不善于评估和描述它。如果这些发现与更严格的研究一致，额外的[[Moderator Analysis\|调节变量分析]]数据可能有价值，因为这类分析往往统计效力不足(Valentine et al., 2010)。盲目丢弃数据而不调查其与更严格研究的一致性，似乎为时过早。
 
@@ -272,7 +276,7 @@ Glass 命名元分析几年后，医学领域开始将元分析作为综合研�
 | super-analysis | Dillon (1982) |
 | super-synthesis / meta-synthesis | Sipe and Curlette (1996) |
 
-这些研究之间存在质的差异。一些将元分析作为单位来研究元分析过程本身的统计特征（如 Ioannidis & Trikalinos, 2007; Lipsey & Wilson, 1993）。另一些试图将不同元分析合并为关于更一般主题的单一信息（如 Bloom, 1984; Hattie, 1992; Walberg, 1984）。其中又分两种路径：一种保留明确焦点，用元分析作为识别原始研究的来源并有总体理论框架（如 Marzano, 1998），实质上产生的是更大的元分析系列；另一种直接合并不同教育领域的元分析结果（如 Fraser et al., 1987; Hattie, 1992; Sipe & Curlette, 1997）。用苹果和橙子的类比，这有点像问哪种水果对你最好，很大程度上取决于"最好"的含义和测量方式。
+这些研究之间存在质的差异。一些将元分析作为单位来研究元分析过程本身的统计特征（如 Ioannidis & Trikalinos, 2007; Lipsey & Wilson, 1993）。另一些试图将不同元分析合并为关于更一般主题的单一信息（如 Bloom, 1984; [[Argument_Hattie_1992_AJE|Hattie, 1992]]; Walberg, 1984）。其中又分两种路径：一种保留明确焦点，用元分析作为识别原始研究的来源并有总体理论框架（如 Marzano, 1998），实质上产生的是更大的元分析系列；另一种直接合并不同教育领域的元分析结果（如 Fraser et al., 1987; [[Argument_Hattie_1992_AJE|Hattie, 1992]]; Sipe & Curlette, 1997）。用苹果和橙子的类比，这有点像问哪种水果对你最好，很大程度上取决于"最好"的含义和测量方式。
 
 ---
 
@@ -302,7 +306,7 @@ Hattie 对底层研究的质量参差和不同结果测量表示担忧。他还�
 
 ### 16. Sipe and Curlette (1997) 的方法论推进
 
-Sipe and Curlette 发表了一项旨在发展元综合方法论的综述。他们进行了系统搜索，应用了严格的纳入标准，从识别的 427 项研究中排除了 324 项，然后描述了纳入的 103 项研究的背景、方法论和情境特征。他们还进行了与 Walberg 教育生产力理论相关的解释性分析。他们估计其纳入的元分析与 Fraser et al.(1987)和 Hattie(1992)的重叠不到 10%，因为早期综述纳入的是 1976 至 1985 年的元分析，而他们的综述纳入的是 1984 至 1993 年间发表的元分析。
+Sipe and Curlette 发表了一项旨在发展元综合方法论的综述。他们进行了系统搜索，应用了严格的纳入标准，从识别的 427 项研究中排除了 324 项，然后描述了纳入的 103 项研究的背景、方法论和情境特征。他们还进行了与 Walberg 教育生产力理论相关的解释性分析。他们估计其纳入的元分析与 Fraser et al.(1987)和 [[Argument_Hattie_1992_AJE|Hattie (1992)]]的重叠不到 10%，因为早期综述纳入的是 1976 至 1985 年的元分析，而他们的综述纳入的是 1984 至 1993 年间发表的元分析。
 
 ---
 
@@ -432,14 +436,14 @@ Toolkit and Visible Learning 中跨所有领域的效果变异表明，元综合
 > - Glass(1976)命名元分析并确立[[Effect Size\|效应量]]为跨研究比较的通用尺度，其心理治疗效果研究（0.6 个标准差）直接挑战了 Eysenck 的"心理治疗无效"共识
 > - "苹果和橙子"争论的核心是任何推论都取决于元分析包含的内容。以"[[Homework\|家庭作业]]"为例，不同定义下的研究可能回答完全不同的问题
 > - 质量控制面临两难：严格纳入标准可能排除有价值的数据，而研究质量不一定与干预实际效果相关
-> - Hattie(1992)发现教育干预的平均效应量为 0.40，反馈是最强大的单一影响（1.13），[[Individualised Instruction\|个别化教学]]效果最低（0.14）
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]]发现教育干预的平均效应量为 0.40，反馈是最强大的单一影响（1.13），[[Individualised Instruction\|个别化教学]]效果最低（0.14）
 > - Marzano(1998)批评"品牌名"聚合掩盖了教学策略内部的关键差异，如"现代数学"中操作教具（0.51）与探究方法（0.04）之间的巨大差距
 > - Hattie(2008)发现平均效应量稳定在约 0.4，但干预效果、成熟差异和相关效果三种效果量不可混为一谈
 > - [[EEF Teaching and Learning Toolkit]] 将[[Effect Size Conversion\|效应量转换]]为"额外学习月数"，即使研究稀疏也提供估计，并以逐层深入的方式支持更深入的参与
 > - [[Meta-meta-analysis\|元综合]]应被定位为"什么曾经有效"的总结而非"什么有效"的确定性声明，实践者的[[Professional Judgment\|专业判断]]不可或缺
 
 > [!info] 核心数据
-> - Hattie(1992)综合 134 项元分析、22,155 个效应量、7,827 项原始研究（500 至 1500 万学生），平均效应量 0.40（标准差 0.13）
+> - [[Argument_Hattie_1992_AJE|Hattie (1992)]]综合 134 项元分析、22,155 个效应量、7,827 项原始研究（500 至 1500 万学生），平均效应量 0.40（标准差 0.13）
 > - 反馈相关干预效应量：强化 1.13、补救与反馈 0.65、掌握学习 0.50
 > - [[Individualised Instruction\|个别化教学]]平均效应量 0.14，程序化教学 0.18
 > - Hattie(2008)综合 800 多项元分析，平均效应量仍约 0.4

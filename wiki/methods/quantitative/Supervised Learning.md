@@ -9,7 +9,7 @@ summary: "依据包含已知输入特征向量与对应目标标签的训练数�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 16
+method_related_count: 17
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Paradigm]]"
   - "[[Document]]"
+  - "[[Open Science]]"
 related_theories: []
 related_methods:
   - "[[Reinforcement Learning]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-02
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -132,7 +133,7 @@ updated: 2026-12-12
 > | **数据输入形态** | 包含成对的特征输入与已知真实标签 | 仅供给未标注特征数据，无外部标签 | 仅供给环境状态转移规则与奖励反馈信号 |
 > | **核心优化驱动** | 最小化经验预测值与显式标签的偏差 | 挖掘数据内部潜在聚类或低维几何流形 | 通过试错博弈最大化长期累积折扣奖励 |
 > | **典型科学任务** | 蛋白质结构预测、成果复现性判别 | 学术主题聚类、跨学科[[Document\|文献]]降维映射 | 通用棋类自我博弈（如 [[AlphaZero]]） |
-> | **主要方法边界** | 极度依赖海量标注数据，易放大历史偏见 | 聚类结果缺乏客观因果解释标准 | 难以直接外推至缺乏明确规则的开放科学 |
+> | **主要方法边界** | 极度依赖海量标注数据，易放大历史偏见 | 聚类结果缺乏客观因果解释标准 | 难以直接外推至缺乏明确规则的[[Open Science\|开放科学]] |
 
 ---
 

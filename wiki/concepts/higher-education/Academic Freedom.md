@@ -7,7 +7,7 @@ aliases:
 summary: "大学教师与学生在追求学术真理、传播思想、开展科研以及自主决定教学与学业评价方式上享有的不受非学术干预的法定与制度化自主权。既是知识生产开放渗透性的基石，也是产学合作知识产权博弈、国家高教政策转译以及发展型国家战略导向的核心制度交汇点。"
 type: concept
 domain: "higher-education"
-related_count: 103
+related_count: 107
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Early-Career Researchers]]"
   - "[[Congressional Earmarks]]"
+  - "[[Disruptive Innovation]]"
   - "[[New Managerialism]]"
   - "[[Washington Consensus]]"
   - "[[Beijing Consensus]]"
@@ -50,10 +51,13 @@ related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Soft Power]]"
   - "[[Discursive Field]]"
+  - "[[Organized Scientific Research]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
+  - "[[Big Science]]"
+  - "[[Little Science]]"
   - "[[Document]]"
   - "[[South-South Cooperation]]"
   - "[[Humboldtian Model of Higher Education]]"
-  - "[[Little Science]]"
   - "[[Technology Transfer]]"
   - "[[Educational Diplomacy]]"
   - "[[De-risking]]"
@@ -62,6 +66,7 @@ related_concepts:
   - "[[Performance Indicators]]"
   - "[[Institutional Tolerance for Failure]]"
   - "[[Cosmopolitanism]]"
+  - "[[Open Science]]"
   - "[[Value Neutrality]]"
   - "[[Social Class]]"
   - "[[Alienation]]"
@@ -71,7 +76,6 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Dual Appointment]]"
   - "[[China Competence]]"
-  - "[[Big Science]]"
 related_theories:
   - "[[Developmental State]]"
   - "[[Pluralism]]"
@@ -105,7 +109,6 @@ related_facts:
   - "[[Bayh-Dole Act of 1980]]"
   - "[[Engineering Research Centers]]"
   - "[[Federal Office for Economic Affairs and Export Control]]"
-  - "[[ASEAN Economic Community]]"
   - "[[National Institutes of Health]]"
 related_arguments:
   - "[[Argument_Boccanfuso_Hall_2025_OrgStrategy]]"
@@ -123,6 +126,7 @@ related_arguments:
   - "[[Argument_Dean_2025_UICollaborationSupport]]"
   - "[[Argument_Zhuo_2026_ICE]]"
   - "[[Argument_Velasco_2022_CSJ]]"
+  - "[[Argument_Huang_Pan_2026_EDR]]"
   - "[[Argument_Yang_2017_MUE]]"
   - "[[Argument_Bozeman_2004_JTT]]"
   - "[[Argument_Haubrock_2026_NHB]]"
@@ -130,7 +134,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-26
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -215,7 +219,7 @@ updated: 2026-12-20
 > **短周期竞争性资助对法定学术自由的操作性剥夺** 迈因策等（[[Argument_Heinze_2009_RP|Heinze et al., 2009]]）对欧美纳米科技与人类遗传学 20 起突破性科研成就的比较研究表明，尽管科学家在名义上普遍享有法律保障的学术自由（Legal Academic Freedom），但高频、碎片化且附带预设指标的竞争性微观项目资助，在操作层面实质剥夺了学者追踪偶然异常现象与长期高风险假说的实质探索自由（Operational Freedom）；产出突破性成就的科研团队高度依托稳定、宽泛且允许灵活调配方向的机构基线资助（如[[Max Planck Society|马普学会]]或 [[Howard Hughes Medical Institute|HHMI]] 模式），为实质学术自由构建起抵御短期绩效规训的组织缓冲。[[Argument_Heinze_2009_RP|(Heinze et al., 2009, pp. 614, 619–620)]]
 
 > [!claim] Dean et al.; 卓泽林
-> **地缘政治博弈与[[Securitization of Technology|技术安全化]]审查加剧科研生态封闭并侵蚀探索空间** 地缘竞争加剧促使各国对敏感技术领域的国际科研合作建立严格的安全合规审查机制（[[Argument_Dean_2025_UICollaborationSupport|Dean et al., 2025]]）。卓泽林（[[Argument_Zhuo_2026_ICE|卓泽林, 2026]]）进一步指出，美国《[[CHIPS and Science Act|芯片与科学法案]]》将关键科技提升至国家安全层面，联邦政府强化涉密审查与外籍人才流动壁垒，迫使学术共同体从开放协作转向消极封闭，直接挤压了学者开展跨国合作与前沿探索的学术自由空间，对颠覆性创新的源头活力产生深层负面影响。[[Argument_Dean_2025_UICollaborationSupport|(Dean et al., 2025, pp. 249–250)]]; [[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 25–26)]]
+> **地缘政治博弈与[[Securitization of Technology|技术安全化]]审查加剧科研生态封闭并侵蚀探索空间** 地缘竞争加剧促使各国对敏感技术领域的国际科研合作建立严格的安全合规审查机制（[[Argument_Dean_2025_UICollaborationSupport|Dean et al., 2025]]）。卓泽林（[[Argument_Zhuo_2026_ICE|卓泽林, 2026]]）进一步指出，美国《[[CHIPS and Science Act|芯片与科学法案]]》将关键科技提升至国家安全层面，联邦政府强化涉密审查与外籍人才流动壁垒，迫使学术共同体从开放协作转向消极封闭，直接挤压了学者开展跨国合作与前沿探索的学术自由空间，对[[Disruptive Innovation|颠覆性创新]]的源头活力产生深层负面影响。[[Argument_Dean_2025_UICollaborationSupport|(Dean et al., 2025, pp. 249–250)]]; [[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 25–26)]]
 
 ---
 
@@ -237,7 +241,7 @@ updated: 2026-12-20
 > **大学战略从属治理与跨国[[Confucius Institute|孔院]]学术自由争议的外溢制约** Velasco 考察中国[[Internationalization of Higher Education|高等教育国际化]]指出，中国大学治理逻辑与西方学术自由传统存在制度分野：大学的涉外办学与科研探索被深度整编进国家对外战略大局，服从于提升国家[[Soft Power|软实力]]与地缘影响力的总体目标。然而，在西方国家针对孔子学院损害学术自主的批判外溢背景下，东南亚学界与社会舆论对中国涉外教育项目保持警惕，担忧过度依附外部资金会侵蚀本地学术独立与课堂[[Discursive Field|话语空间]]。这种制度差异与防范心理，构成了发展型国家高教对外投射中不可忽视的合法性制约。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 79–80, 85–86)]]
 
 > [!claim] [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]
-> **高校有组织科研嵌入中的个体学术自由碰撞与规则边界内自主探索** 针对中国高校依托国家实验室、全国重点实验室等载体嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]的多案例调研显示，国家战略牵引与重大任务驱动的大科学范式进入以学院为单元、学科为边界、个体学术自由为底色的高校[[Little Science|小科学]]格局时，在组织运行、人才选聘与评价考核环节引发激烈碰撞；部分载体在任务编排中要求[[Early-Career Researchers|青年学者]]放弃原有专业方向，使其产生专业根基被截断的压抑体验。基于田野实践，受访管理者以“鱼塘”隐喻替代机械装配式的“螺丝钉工厂”，主张有组织科研应在清晰规则边界内最大化科研人员的自由成长与创造空间，在国家使命导向与个体探索自主之间寻求制度兼容。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 111–112, 116)]]
+> **[[Organized Scientific Research|高校有组织科研]]嵌入中的个体学术自由碰撞与规则边界内自主探索** 针对中国高校依托国家实验室、全国重点实验室等载体嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]的多案例调研显示，国家战略牵引与重大任务驱动的[[Big Science|大科学]]范式进入以学院为单元、学科为边界、个体学术自由为底色的高校[[Little Science|小科学]]格局时，在组织运行、人才选聘与评价考核环节引发激烈碰撞；部分载体在任务编排中要求[[Early-Career Researchers|青年学者]]放弃原有专业方向，使其产生专业根基被截断的压抑体验。基于田野实践，受访管理者以“鱼塘”隐喻替代机械装配式的“螺丝钉工厂”，主张有组织科研应在清晰规则边界内最大化科研人员的自由成长与创造空间，在国家使命导向与个体探索自主之间寻求制度兼容。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 111–112, 116)]]
 
 ---
 
@@ -283,7 +287,7 @@ updated: 2026-12-20
 > > - **学术自治与专业防御立场（[[Argument_Kickert_1995_Governance|Kickert, 1995]]）** 坚守教学与学业评价的微观自主权，抵制资助机构与行政官僚的微观干预、量化指标审计与[[Red Tape|繁文缛节]]，维护自由探索所需的[[Institutional Tolerance for Failure|容错空间]]。
 > > - **公帑绩效问责与规制立场（[[Argument_Bouckaert_2023_OECD|Bouckaert, 2023]]）** 坚持公共资金必须向纳税人负责，反对将学术自由作为掩盖教学平庸、抵制改革或抗拒期中淘汰的特权挡箭牌。
 >
-> > [!axis] 全球科研秩序博弈：[[Cosmopolitanism|世界主义]]开放科学 vs 国家战略[[Securitization of Technology|技术安全化]]
+> > [!axis] 全球科研秩序博弈：[[Cosmopolitanism|世界主义]][[Open Science|开放科学]] vs 国家战略[[Securitization of Technology|技术安全化]]
 > > 争论跨国科学合作应当保持超越国界的普遍流动，还是必须服从于国家安全与战略产业保护。
 > >
 > > - **世界主义开放科学立场（[[Argument_Dean_2025_UICollaborationSupport|Dean et al., 2025]]）** 坚守跨国界学术合作与前沿基础理论开源共享，主张科学真理探索具有超越民族国家的普遍性与流动性。

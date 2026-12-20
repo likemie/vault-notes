@@ -13,7 +13,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 32
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Horizontal Coordination]]"
   - "[[Reliability]]"
   - "[[Altmetrics]]"
+  - "[[Open Science]]"
   - "[[Early-Career Researchers]]"
   - "[[Automaticity]]"
   - "[[Metascience]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -146,7 +147,7 @@ updated: 2026-12-12
 
 > [!debates] 核心争议
 >
-> > [!axis] 商业数据垄断 vs 开放科学共享
+> > [!axis] 商业数据垄断 vs [[Open Science|开放科学]]共享
 > > 针对 Dimensions 高级数据接口与全量原始表对非商业机构设置价格壁垒的批评。
 > >
 > > - **批评观点** 批评者指出，尽管 Dimensions 提供免费的基础网页检索功能，但针对全库开展大样本高算力分析的 API 与 BigQuery 访问需要高昂订阅费用，对资源匮乏地区与[[Early-Career Researchers|青年学者]]构成研究壁垒。

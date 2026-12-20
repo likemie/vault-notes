@@ -10,7 +10,7 @@ aliases:
 summary: "指生成能够挑战、突破或实质扩展既有学术范式的高风险概念构想与开创性方法的能力与过程。现代科学政策与科学学视角将科学创造力确立为学术生态系统环境下的涌现属性，其培育深度依赖于长探索周期、容忍失败、学术自主权与制度化雇佣稳定保障。"
 type: concept
 domain: "science-policy"
-related_count: 51
+related_count: 52
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Block Grants]]"
   - "[[Academic Risk Aversion]]"
   - "[[Postdoctoral Pileup]]"
+  - "[[Disruptive Innovation]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Manso's Model of Innovation]]"
@@ -80,7 +81,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-03
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -242,5 +243,5 @@ updated: 2026-11-15
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Azoulay_2011_RJE|Azoulay et al. (2011)]] — 比较 HHMI 与 NIH 资助模式，实证确证以人为资助单元、宽容早期失败且奖励长程突破的契约机制能够有效破除避险考核，使全球前 1% 顶尖科学创造力成果产出提高近一倍。
-> - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 系统确立科学创造力的学术生态涌现论，剖析短期资助、不稳定聘用与保守评审对颠覆性创新的多重扼杀机制，提出长周期慢科学改革方案。
+> - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 系统确立科学创造力的学术生态涌现论，剖析短期资助、不稳定聘用与保守评审对[[Disruptive Innovation|颠覆性创新]]的多重扼杀机制，提出长周期慢科学改革方案。
 > - [[Argument_Heinze_2009_RP|Heinze et al. (2009)]] — 结合专家提名与多案例研究，揭示小团队规模（2–8人）、组织互补多样性、研究自主权与灵活基线资助对欧美重大突破的协同支撑机制。

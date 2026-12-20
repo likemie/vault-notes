@@ -8,10 +8,10 @@ aliases:
 summary: "指使命导向创新政策中摒弃针对个别企业直接补贴的挑选赢家旧模式，转为以重大社会挑战为导向、依托公共动态能力在全经济范围内遴选激励具备转型意愿与协同攻关承诺跨界主体的引领与学习治理机制"
 type: concept
 domain: "science-policy"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/industrial-policy
   - theme/innovation-policy
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Agile Governance]]"
   - "[[Document]]"
   - "[[Neoliberalism]]"
+  - "[[Disruptive Innovation]]"
   - "[[Horizontal Coordination]]"
   - "[[Cognitive Deskilling]]"
   - "[[Market Shaping and Creating]]"
@@ -55,7 +56,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -183,7 +184,7 @@ updated: 2026-12-08
 > > 争论公共机构在管理意愿者项目时，是否应当沿用微观事前成本效益考核与防错审计。
 > >
 > > - **新公共管理派** 坚持严格的事前[[Cost-Benefit Analysis|成本收益分析]]（CBA）与防错合规。
-> > - **动态能力派** 指出颠覆性创新充满根本不确定性，过于僵化的防错考核会迫使意愿者退守平庸的渐进改进，必须建立容忍早期失败并激励自适应学习的治理环境。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 790–798)]]
+> > - **动态能力派** 指出[[Disruptive Innovation|颠覆性创新]]充满根本不确定性，过于僵化的防错考核会迫使意愿者退守平庸的渐进改进，必须建立容忍早期失败并激励自适应学习的治理环境。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 790–798)]]
 
 > [!warning] 适用局限与能力边界
 > - **公共组织动态能力依赖** 挑选意愿者对政府官员的产业前沿洞察、[[Horizontal Coordination|跨部门协调]]与动态合同管理提出了极高要求；若公共部门深陷[[Cognitive Deskilling|去技能化]]与外部咨询依赖，极易退化为形式化申报。

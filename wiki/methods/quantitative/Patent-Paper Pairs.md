@@ -10,7 +10,7 @@ summary: "科学计量学与创新经济学中用于因果识别正式知识产�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 37
+method_related_count: 39
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -22,6 +22,7 @@ tags:
   - method/causal-inference
 related_concepts:
   - "[[Construct]]"
+  - "[[Open Science]]"
   - "[[Patent Citation]]"
   - "[[Unit of Analysis]]"
   - "[[Technology Transfer Office]]"
@@ -48,6 +49,7 @@ related_methods:
   - "[[Record Linkage]]"
   - "[[Journal Impact Factor]]"
   - "[[Genetic Matching]]"
+  - "[[Robust Standard Error]]"
   - "[[Parallel Trends Test]]"
   - "[[Author Name Disambiguation]]"
   - "[[Matching]]"
@@ -67,13 +69,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-04
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Patent-Paper Pairs
-> **专利-论文对（Patent-Paper Pairs）** 是科学学、创新经济学与科技政策研究中用于因果识别知识产权制度对科学知识扩散影响的定量[[Matched Pairs Design|配对设计]]。该方法的核心逻辑在于：寻找并建立针对同一项科学发现同时形成的学术期刊出版物与发明专利权之间的映射关联。在底层科学[[Construct|构念]]与技术实质保持不变的前提下，研究者利用专利从申请到正式授权或商业许可的时间滞后（时序外生冲击），追踪关联学术成果在法律状态变动前后的期刊前向被引变化，以此评估排他性产权保护究竟促进了技术商业化还是阻碍了开放科学传播。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, pp. 1061–1063)]]
+> **专利-论文对（Patent-Paper Pairs）** 是科学学、创新经济学与科技政策研究中用于因果识别知识产权制度对科学知识扩散影响的定量[[Matched Pairs Design|配对设计]]。该方法的核心逻辑在于：寻找并建立针对同一项科学发现同时形成的学术期刊出版物与发明专利权之间的映射关联。在底层科学[[Construct|构念]]与技术实质保持不变的前提下，研究者利用专利从申请到正式授权或商业许可的时间滞后（时序外生冲击），追踪关联学术成果在法律状态变动前后的期刊前向被引变化，以此评估排他性产权保护究竟促进了技术商业化还是阻碍了[[Open Science|开放科学]]传播。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, pp. 1061–1063)]]
 
 > [!method-scope] 方法范围
 > - **测量或估计对象** 链接测度知识流动受阻或扩散程度的 [[Patent Citation\|专利引用]] 与学术出版物前向期刊引用，检验制度干预对科学知识公地的因果影响。
@@ -137,7 +139,7 @@ updated: 2026-12-20
 > - **数据来源** USPTO 专利检索数据库、Web of Science 科学引文索引、[[Technology Transfer|大学技术转移]]办公室内部行政披露数据库。
 > - **核心包或命令** Python (`RecordLinkage`, `fuzzywuzzy`), R (`Matching`, `fixest`), Stata (`reghdfe`).
 > - **实现流程** 发明人姓名清洗与消歧 → 时间窗口筛选 → 建立候选配对矩阵 → [[Genetic Matching|遗传匹配]]获得均衡对照组 → 运行加权双重差分回归。
-> - **报告标准** 报告配对命中率、人工抽检验证准确率、匹配前后协变量平衡检验统计量（$t$ 检验与 KS 检验）及聚类稳健标准误。
+> - **报告标准** 报告配对命中率、人工抽检验证准确率、匹配前后协变量平衡检验统计量（$t$ 检验与 KS 检验）及聚类[[Robust Standard Error|稳健标准误]]。
 
 > [!method-stack] 变量与诊断
 > - **数据结构** 专利配对面板数据（Panel Data），包含干预前至少两期的逐年被引记录。

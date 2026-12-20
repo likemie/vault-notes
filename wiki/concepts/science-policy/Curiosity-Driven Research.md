@@ -11,10 +11,10 @@ aliases:
 summary: "由研究者好奇心驱动并自主设定议程的开放式探索，涉及原创知识生产、同行问责，以及教育研究和科学资助中的自主性条件。"
 type: concept
 domain: "science-policy"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - concept/science-policy
   - theme/basic-research
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Hypothesis]]"
   - "[[Original Innovation Capability]]"
+  - "[[Disruptive Innovation]]"
   - "[[Research Topic]]"
   - "[[Technology-Oriented Social Contract]]"
   - "[[The Sublime]]"
@@ -79,7 +80,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -153,7 +154,7 @@ updated: 2026-12-08
 ---
 
 > [!concept-proposition] 命题一｜自由探索型研究是颠覆性原始创新与长期国家战略技术储备的根本源泉
-> **颠覆性创新源头与布什[[Paradigm|范式]]** 探讨自由探索如何凭借认知好奇心驱动确立国家长期技术突破与不可替代性的战略基石。
+> **[[Disruptive Innovation|颠覆性创新]]源头与布什[[Paradigm|范式]]** 探讨自由探索如何凭借认知好奇心驱动确立国家长期技术突破与不可替代性的战略基石。
 
 > [!claim] [[Argument_Fan_2026_BCAS|樊春良 (2026)]]; [[Argument_Atkinson_2008_TIS|Atkinson and Blanpied (2008)]]
 > **[[Science, The Endless Frontier 1945|布什报告]]的认知逻辑** [[Vannevar Bush|万尼瓦尔·布什]]在《科学——无止境的边疆》中深刻论证：基础研究是所有应用与技术进步的发源地；自由探索虽然无法预先预测具体成果的转化时间与形态，但持续产生的新知识终将以不可预测的方式转化为国家安全、国民健康与普遍社会福祉的坚实基础。

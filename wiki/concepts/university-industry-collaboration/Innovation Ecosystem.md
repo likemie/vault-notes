@@ -9,7 +9,7 @@ aliases:
 summary: "由大学、企业、政府、供应链供应商、中介机构与资本市场通过多维网络互动共同催化、转化与扩散创新的复合自组织系统；具有基于地点与全球网络两种形态，其演进依赖于基础科研锚点、需求侧采购拉动、纵向供应链协同与开放知识产权环境。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 110
+related_count: 112
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -61,6 +61,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Research Translation]]"
   - "[[Neoliberalism]]"
+  - "[[Disruptive Innovation]]"
   - "[[Variable]]"
   - "[[Linear Model of Innovation]]"
   - "[[Knowledge-Based Economy]]"
@@ -135,6 +136,7 @@ related_arguments:
   - "[[Argument_Caraca_2009_TFSC]]"
   - "[[Argument_Ulrichsen_2025_UIR_Evolution]]"
   - "[[Argument_Lester_2005_MIT]]"
+  - "[[Argument_Ren_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-05-26
@@ -364,7 +366,7 @@ updated: 2026-12-21
 
 > [!warning|limits] 适用局限
 > - **技术生命周期与资本密集度边界** 在微电子与软件等快速迭代、具有高溢出效应的领域行之有效的高流动性生态机制，在资本规模极其庞大、回收周期长达数十年且缺乏军品采购溢出的重工业与清洁能源领域存在显著的适应边界，不可机械套用。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 184–186)]]
-> - **底层基础研究萎缩风险** 若创新生态过度沉迷于应用层面的敏捷产品迭代与商业变现，导致大型[[Corporate R&D Labs|企业中央实验室]]和公共财政退出长周期基础科学研究，将侵蚀未来颠覆性创新的根基。[[Argument_Macher_1998_CMR|(Macher et al., 1998, pp. 122–123, 129–131)]]
+> - **底层基础研究萎缩风险** 若创新生态过度沉迷于应用层面的敏捷产品迭代与商业变现，导致大型[[Corporate R&D Labs|企业中央实验室]]和公共财政退出长周期基础科学研究，将侵蚀未来[[Disruptive Innovation|颠覆性创新]]的根基。[[Argument_Macher_1998_CMR|(Macher et al., 1998, pp. 122–123, 129–131)]]
 
 ---
 

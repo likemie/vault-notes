@@ -9,7 +9,7 @@ aliases:
 summary: "研究型大学向新招聘理工科教职人员提供的专属科研启动资金包，用于实验室装修、昂贵科研仪器购置、研究生与博士后津贴及前三年日常运转，是学者在缺乏外部资助时获取预实验数据参与项目竞争的生存期资助工具。"
 type: concept
 domain: "higher-education"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Academic Risk Aversion]]"
   - "[[Alienation]]"
+  - "[[Disruptive Innovation]]"
   - "[[Creativity]]"
   - "[[Variable]]"
 related_theories: []
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-12-03
+updated: 2026-12-21
 ---
 
 ---
@@ -161,7 +162,7 @@ updated: 2026-12-03
 > > - **院校泡沫与不平等批判** 批评者指出，百万元级别的启动金竞赛已经[[Alienation|异化]]为富裕名校与医学院之间的金钱游戏，加剧了资源向富裕高校的马太集聚，并将大量教学与学费资源抽调至高风险的实验室投机之中。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 23–24, 30)]]
 >
 > > [!axis] 拔尖人才激励 vs 青年学者长聘避险异化
-> > 3 年启动期考核究竟是高效率筛选了科研精英，还是过早扼杀了颠覆性创新萌芽？
+> > 3 年启动期考核究竟是高效率筛选了科研精英，还是过早扼杀了[[Disruptive Innovation|颠覆性创新]]萌芽？
 > >
 > > - **高效甄别论** 认为高压竞争能够快速识别具备独立获取外部竞争性资助能力的学术带头人。
 > > - **学术避险批判论** 阿特金森等学者指出，在低中标率环境下强加 3 年生存红线，迫使最具[[Creativity|创造力]]的青年学者转向稳妥平庸的选题，严重背离了国家与大学资助学术探索的根本宗旨。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 44–45)]]

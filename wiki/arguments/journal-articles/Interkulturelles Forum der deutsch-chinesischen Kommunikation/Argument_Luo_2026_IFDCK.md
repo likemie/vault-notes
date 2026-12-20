@@ -35,6 +35,7 @@ related_concepts:
   - "[[Scientific Mobility]]"
   - "[[Study Abroad]]"
   - "[[Student Mobility]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[National Innovation System]]"
   - "[[Technology Transfer]]"
   - "[[Social Economy]]"
@@ -87,14 +88,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-20
-updated: 2026-12-17
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Luo_2026_IFDCK"
 argument_key: "Argument_Luo_2026_IFDCK"
 argument_display_title: "From cooperation to de-risking: The making of “China Competence” in Germany’s policy transformation (2015–2024)"
 argument_kind: "journal-article"
-argument_related_count: 55
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -177,7 +178,7 @@ issuing_organization: ""
 > 为填补上述认知与人才赤字，BMBF 于 2015 年 10 月正式发布《中国战略 2015–2020》（BMBF, 2015a），设立三大行动领域并启动中国能力专项资助。常设德国各州教育与文化部长会议（[[Standing Conference of the Ministers of Education and Cultural Affairs]], KMK）亦与联邦教研部协同发力（Kultusministerkonferenz et al., 2018），共同推进涉华能力建设。第一阶段累计建立五大资助航道，覆盖从专家智囊、高校中心到基础教育的全方位网络：
 
 > [!feature] 第一阶段（2015–2019）资助项目与实施网络
-> - **德中创新平台专家组（2017–2019）**
+> - **德中[[Science and Technology Innovation Platform|创新平台]]专家组（2017–2019）**
 >   BMBF 遴选 9 位来自顶尖高校、科研机构与工业界的跨学科专家组成咨询委员会，在 2017 至 2019 年间连续发布 4 份高规格政策简报，系统剖析中国[[National Innovation System|国家创新系统]]演进、产业科技政策、[[Technology Transfer|技术转移]]机制、市场准入条件、数据安全以及高科技投资态势（Deutsches Zentrum für Luft- und Raumfahrt, 2017, 2018a, 2018b, 2019）。
 > - **高校中国能力中心网络（2017–2024）**
 >   BMBF 于 2016 年发布《关于资助德国高校拓展中国能力创新构想的指南》（BMBF, 2016），斥资 820 万欧元遴选资助 11 所高校设立专门的中国中心。各中心聚焦语言与国情培训、跨文化研讨、校际双学位开发与涉华合作咨询。

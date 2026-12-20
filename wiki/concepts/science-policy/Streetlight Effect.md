@@ -8,7 +8,7 @@ aliases:
 summary: "描述科研人员、资助体制与政策评估在数据可得性与量化指标驱动下，系统性过度聚集于已被照亮的易测成熟领域，进而忽视处于幽暗未测处的重大前沿或不可度量价值的认知与制度偏误机制。"
 type: concept
 domain: "science-policy"
-related_count: 33
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,12 +33,14 @@ related_concepts:
   - "[[Goodhart's Law]]"
   - "[[Alienation]]"
   - "[[Preregistration]]"
+  - "[[Motivation Crowding-Out Effect]]"
   - "[[Variable]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Evidence-Based Education]]"
   - "[[Empiricism]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Visible Learning]]"
+  - "[[Disruptive Innovation]]"
   - "[[Champ]]"
   - "[[Construct]]"
   - "[[Academic Achievement]]"
@@ -61,7 +63,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-02
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -109,7 +111,7 @@ updated: 2026-12-18
 > **选题空间失衡与制度避险机制** 揭示文献计量数据库与常规基金资助如何通过提供便捷测量工具，无意识地塑造并收窄整个学术共同体的探索边界。
 
 > [!claim] Liu et al.
-> **数据偏差对前沿探索的挤出效应** 主流文献数据库对成熟和易发表主题的马太偏向构成了结构性的街灯效应。由于已知领域积累了详尽的先验文献与成熟的标准化指标，科研人员在职业生存与基金申请压力下，倾向于持续在这些数据密集的安全区域开展增量式开采；相比之下，缺乏成熟数据支持与先验文献背书的全新科学前沿则因难以获得定量评价而被系统性冷落。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 1048–1049)]]
+> **数据偏差对前沿探索的[[Motivation Crowding-Out Effect|挤出效应]]** 主流文献数据库对成熟和易发表主题的马太偏向构成了结构性的街灯效应。由于已知领域积累了详尽的先验文献与成熟的标准化指标，科研人员在职业生存与基金申请压力下，倾向于持续在这些数据密集的安全区域开展增量式开采；相比之下，缺乏成熟数据支持与先验文献背书的全新科学前沿则因难以获得定量评价而被系统性冷落。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 1048–1049)]]
 
 ---
 
@@ -138,7 +140,7 @@ updated: 2026-12-18
 
 > [!debates|notitle] 学术争议
 >
-> > [!axis] 增量精耕的科学积累价值 vs 街灯遮蔽下的颠覆性创新停滞
+> > [!axis] 增量精耕的科学积累价值 vs 街灯遮蔽下的[[Disruptive Innovation|颠覆性创新]]停滞
 > > 科学学界围绕学者聚焦已知数据区域是否具备方法学正当性展开了讨论。
 > >
 > > - **深耕渐进积累论** 认为在成熟数据体系下进行精密测量是常态科学的核心特征，高密度的测量能逐步提高理论参数的精度并为最终范式突破累积反常。

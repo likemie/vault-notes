@@ -6,7 +6,7 @@ aliases:
 summary: "以跨学科、跨机构或大规模协同为特征的科研组织范式；依托前沿知识负担加重与大型复杂仪器驱动，团队模式在当代科学中确立了主导地位，享有显著的相对团队影响力与超额引文溢价，同时也面临沟通协调成本与声望层级固化的制度张力。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 44
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,11 +24,13 @@ related_concepts:
   - "[[Professional Interest]]"
   - "[[Response to Intervention]]"
   - "[[Polymath]]"
+  - "[[Disruptive Innovation]]"
   - "[[Nature of Innovation]]"
   - "[[Assemblage]]"
   - "[[Alienation]]"
   - "[[Too-Much-Talent Effect]]"
   - "[[Document]]"
+  - "[[The Doctrine of the Mean]]"
   - "[[Variable]]"
   - "[[Data Infrastructure]]"
   - "[[Epistemology]]"
@@ -68,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-02
-updated: 2026-11-25
+updated: 2026-12-21
 ---
 
 ---
@@ -128,7 +130,7 @@ updated: 2026-11-25
 > **科学生产组织演化的底层动力** 围绕科研[[Paradigm|范式]]转型由物质与认知规律决定的机制分歧展开。
 
 > [!claim] [[Benjamin F. Jones|Jones, B. F.]]
-> **知识负担驱动专业化分工** 人类知识存量的几何级增长大幅拉长了学者抵达前沿所需的受训年限，独立学者日益局限于细分分支导致[[Polymath|通才]]消亡；学者唯有通过团队合作跨界拼接专业知识碎片，方能维系颠覆性创新。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 88–89)]]
+> **知识负担驱动专业化分工** 人类知识存量的几何级增长大幅拉长了学者抵达前沿所需的受训年限，独立学者日益局限于细分分支导致[[Polymath|通才]]消亡；学者唯有通过团队合作跨界拼接专业知识碎片，方能维系[[Disruptive Innovation|颠覆性创新]]。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 88–89)]]
 
 > [!claim] [[Stefan Wuchty|Wuchty, S.]]
 > **[[Big Science|大科学工程]]对人力资源的客观汇聚** 现代物理与生命科学依赖大型对撞机或高通量测序等巨额设备，单一学者或机构无法独立承担建设与运维，客观迫使科学界走向超大规模团队协同。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 85–88)]]
@@ -178,7 +180,7 @@ updated: 2026-11-25
 
 > [!tension|notitle] 核心张力
 > - **协作知识红利（蓝方）** 团队扩大了认知视野，提供即时交叉核查，显著提高基金获批量与跨学科高引突破概率。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 86–88)]]
-> - **组织协调摩擦（红方）** 团队规模膨胀导致沟通协商成本剧增，非共识创新易被中庸妥协磨平，且存在贡献认可模糊与搭便车隐患。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 93–94)]]
+> - **组织协调摩擦（红方）** 团队规模膨胀导致沟通协商成本剧增，非共识创新易被[[The Doctrine of the Mean|中庸]]妥协磨平，且存在贡献认可模糊与搭便车隐患。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 93–94)]]
 
 > [!warning|limits] 概念局限与适用边界
 > - **学科异质性与署名规范差异** 尽管团队生产在理工科已确立绝对主导，但在人文社科与部分纯粹数学分支，单人或极小规模独立研究仍保持重要学术生态；学科之间的署名习惯（如字母排序 vs 贡献顺位）与协作门槛存在根本差异，不可将大科学工程的团队指标泛化为普适要求。[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|(Wang & Barabási, 2021, p. 252)]]

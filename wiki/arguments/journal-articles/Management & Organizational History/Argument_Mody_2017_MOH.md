@@ -24,6 +24,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Membership-based Research Consortium]]"
   - "[[Technology Transfer]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Discourse]]"
   - "[[Knowledge Transfer]]"
@@ -32,6 +33,7 @@ related_concepts:
   - "[[University-Based Research Center]]"
   - "[[Citation Aging]]"
   - "[[Engineering Education]]"
+  - "[[Curricular Form]]"
   - "[[Co-invention]]"
   - "[[Study Abroad]]"
   - "[[Mentorship]]"
@@ -45,7 +47,8 @@ related_methods:
   - "[[Active Listening]]"
   - "[[Knowledge Extent]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Christian Wolff]]"
 related_facts:
   - "[[VLSI Project]]"
   - "[[Silicon Structures Project]]"
@@ -67,16 +70,16 @@ sources:
 part_of:
 status: active
 created: 2026-10-06
-updated: 2026-11-14
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Mody_2017_MOH"
 argument_key: "Argument_Mody_2017_MOH"
 argument_display_title: "Academic centers and/as industrial consortia in American microelectronics research"
 argument_kind: "journal-article"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 41
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Management & Organizational History"
 book_title: ""
@@ -106,7 +109,7 @@ issuing_organization: ""
 > | **组织同源演进与嵌合（Co-emergence and Commingling）**<br>[[Membership-based Research Consortium]] | 解释大学研究中心与产业研发联盟在外部环境选择压力下的结构镜像、资源互赖与人事网络交融机制。 |
 
 > [!warrant]- 理论如何支撑论证
-> 理论框架通过超越传统的“大学向产业单向[[Technology Transfer|技术转移]]”视阈，将大学研究中心定位为具备制度能动性的前沿创新平台。在应对重资产设备投资危机与国际竞争挑战时，行动者在大学内外同时发起组织创新，促成了大学研究中心与[[Industry Affiliate Program|产业联盟]]的镜像发展与机制嵌合。
+> 理论框架通过超越传统的“大学向产业单向[[Technology Transfer|技术转移]]”视阈，将大学研究中心定位为具备制度能动性的前沿[[Science and Technology Innovation Platform|创新平台]]。在应对重资产设备投资危机与国际竞争挑战时，行动者在大学内外同时发起组织创新，促成了大学研究中心与[[Industry Affiliate Program|产业联盟]]的镜像发展与机制嵌合。
 
 ---
 
@@ -198,7 +201,7 @@ issuing_organization: ""
 > | 大学中心与存续跨度 | 发起学者与年份 | 赞助企业与会费机制 | 政府出资角色 | 运行模式与技术重心 | 历史结局与演化转折 |
 > |---|---|---|---|---|---|
 > | **加州理工学院**<br>[[Silicon Structures Project\|硅结构计划（SSP）]]<br>（1977–1981 年） | 卡弗·米德<br>（1977 年发起） | 7 家行业主要企业（IBM、施乐、DEC、英特尔、HP 等），每家每年 10 万美元 | **极少政府直接资助**（纯产业出资） | 工业界派遣轮转科学家入校与师生协同开发计算机辅助设计（Computer-Aided Design, CAD）工具 | 因教员规模过小、缺乏政府资金托底，数年后陷入停滞并于 1981 年前后解体。 |
-> | **康奈尔大学**<br>[[National Research and Resource Facility for Submicron Structures\|亚微米设施（NRRFSS）]]<br>（1977 年创设，1987 年更名 CNF 存续至今） | 约瑟夫·鲍尔、查尔斯·李、爱德华·沃尔夫（1977 年设立） | [[Industry Affiliate Program\|产业联盟计划]]（1981 年起吸纳 37 家企业，每家年费 8,500 美元） | **[[National Science Foundation\|NSF]] 核心资助**（击败 15 所院校赢得国家用户设施） | 国家开放用户设施，提供机台租赁、工程咨询与人员进驻 | 成功抵御撤资危机，融入 [[Semiconductor Research Corporation\|SRC]] 卓越中心并演进为国家纳米技术设施网络。 |
+> | **康奈尔大学**<br>[[National Research and Resource Facility for Submicron Structures\|亚微米设施（NRRFSS）]]<br>（1977 年创设，1987 年更名 CNF 存续至今） | 约瑟夫·鲍尔、查尔斯·李、爱德华·[[Christian Wolff\|沃尔夫]]（1977 年设立） | [[Industry Affiliate Program\|产业联盟计划]]（1981 年起吸纳 37 家企业，每家年费 8,500 美元） | **[[National Science Foundation\|NSF]] 核心资助**（击败 15 所院校赢得国家用户设施） | 国家开放用户设施，提供机台租赁、工程咨询与人员进驻 | 成功抵御撤资危机，融入 [[Semiconductor Research Corporation\|SRC]] 卓越中心并演进为国家纳米技术设施网络。 |
 > | **斯坦福大学**<br>[[Center for Integrated Systems\|集成系统中心（CIS）]]<br>（1979 年筹建，1984 年大楼落成存续至今） | 约翰·林维尔、詹姆斯·梅恩德尔（1979 年筹备） | 19–20 家赞助商，每家 75 万美元基建捐资 + 10 万美元年费 | **[[DARPA\|国防高级研究计划局]]（DARPA）巨额研发合同** + NSF 支持 | 全流程芯片试验线，软硬件垂直打通，工业研究员派驻 | 克服流片周期摩擦，1990 年代后二度转型为生物微阵列与信息技术平台。 |
 
 > [!critique-logic] 加州理工学院 SSP 的结构性脆弱性
@@ -252,7 +255,7 @@ NRRFSS 在运营过程中不仅为 40 余家机构提供微纳实验室建设咨
 > [!case] 地方政府制度竞标背后的政产学三螺旋动员
 > 州政府领导人（如得克萨斯州长马克·怀特、北卡罗来纳州长吉姆·亨特）将微电子研究中心视为培育本土高技术集群的战略催化剂；通过出资数千万美元兴建前沿大学洁净室与微电子大楼，各州成功将原本分散的联邦研发投资、跨国企业财团与顶尖学术人才锚定在特定地理空间中。
 >
-> 竞标过程亦直接推动了大学[[Engineering Education|工程教育]]体系与课程形态的重构。例如集成电路[[Co-invention|共同发明]]人、诺贝尔物理学奖得主杰克·基尔比（Jack Kilby）在德克萨斯 A&M 大学任教期间，极力推动在校内设立开拓性的“教学用芯片试验线”（Pedagogical Fab），试图将重资产微电子制造产线置于电气工程本科生核心课程体系中央；基尔比原本期望借助 MCC 落户得州的东风进一步壮大该教学试验线，而得克萨斯大学奥斯汀分校的本·斯特里特曼教授则通过非正式统筹设备资源与州政府支持，促成了更大规模大学科研中心的诞生。
+> 竞标过程亦直接推动了大学[[Engineering Education|工程教育]]体系与[[Curricular Form|课程形态]]的重构。例如集成电路[[Co-invention|共同发明]]人、诺贝尔物理学奖得主杰克·基尔比（Jack Kilby）在德克萨斯 A&M 大学任教期间，极力推动在校内设立开拓性的“教学用芯片试验线”（Pedagogical Fab），试图将重资产微电子制造产线置于电气工程本科生核心课程体系中央；基尔比原本期望借助 MCC 落户得州的东风进一步壮大该教学试验线，而得克萨斯大学奥斯汀分校的本·斯特里特曼教授则通过非正式统筹设备资源与州政府支持，促成了更大规模大学科研中心的诞生。
 
 ---
 

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 18
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Collective Intelligence]]"
   - "[[Paradigm]]"
+  - "[[Disruptive Innovation]]"
   - "[[Document]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Scientific Productivity]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -61,7 +62,7 @@ updated: 2026-11-15
 > - **代表贡献** 合作创立并推广[[Disruption Index|颠覆性指数]]的大规模跨学科应用，领导关于小团队颠覆[[Paradigm|范式]]、电子出版对学术引文窄化效应以及人工智能辅助科学发现等奠基性实证研究。
 
 > [!citation-card] 学术生态对大小团队的双重需求
-> 科学界既需要规模庞大的大团队承担高成本、资源密集型的渐进工程攻关，也迫切需要敏捷独立的探索者和小团队开辟全新未知的理论疆界；资助机构若盲目偏向大团队，将面临阻断科学源头颠覆性创新的系统性风险。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 132–133)]]
+> 科学界既需要规模庞大的大团队承担高成本、资源密集型的渐进工程攻关，也迫切需要敏捷独立的探索者和小团队开辟全新未知的理论疆界；资助机构若盲目偏向大团队，将面临阻断科学源头[[Disruptive Innovation|颠覆性创新]]的系统性风险。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 132–133)]]
 >
 > *Large teams remain as an important problem-solving engine for driving scientific and technological advances... But, while the successful detection of gravitational waves required a large and diverse team, it is also important to note that the theoretical framework that [[Laser Interferometer Gravitational-Wave Observatory|LIGO]] was designed to test was proposed by a single individual.*
 

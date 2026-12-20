@@ -8,7 +8,7 @@ aliases:
 summary: "指主权国家在地缘政治博弈加剧背景下，将半导体、人工智能等战略性关键技术、基础科研与产业链控制力上升为关乎国家生存与主权安全的核心议程；通过出口管制、投资审查、定向产业立法与有组织科研动员，将大学等创新主体深度嵌入国家安全体系。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 54
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Strategic Autonomy]]"
   - "[[Research Security]]"
   - "[[Academic Freedom]]"
+  - "[[Open Science]]"
   - "[[Research Universities]]"
   - "[[Hardware Security]]"
   - "[[National Competitive Advantage]]"
@@ -32,10 +33,13 @@ related_concepts:
   - "[[Market Failure]]"
   - "[[Technology Transfer]]"
   - "[[University-Industry Collaboration]]"
+  - "[[Student Attitude]]"
   - "[[Scientific Mobility]]"
   - "[[Process Knowledge]]"
   - "[[National Innovation System]]"
   - "[[Knowledge Production]]"
+  - "[[Deglobalization]]"
+  - "[[Organized Scientific Research]]"
   - "[[Heterogeneous Integration]]"
   - "[[Innovation Ecosystem]]"
   - "[[Study Abroad]]"
@@ -81,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -92,7 +96,7 @@ updated: 2026-11-19
 > [!concept-lens] 概念透镜
 > - **核心逻辑** 从[[Neoliberalism|新自由主义]]主导的全球垂直分工与效率最优逻辑，转向以地缘政治博弈与国家生存为核心的国家安全与[[Strategic Autonomy|战略自主]]逻辑。
 > - **微观机制** 通过重构大学科研资助方向、设置[[Research Security|科研安全]]审查门槛、限制国际学术人员交流与技术流动，将学术共同体从开放协作推向排他性防御。
-> - **制度张力** 国家安全战略的工具化动员意图与大学固有的[[Academic Freedom|学术自由]]、开放科学及国际合作传统之间产生深层制度性冲突。
+> - **制度张力** 国家安全战略的工具化动员意图与大学固有的[[Academic Freedom|学术自由]]、[[Open Science|开放科学]]及国际合作传统之间产生深层制度性冲突。
 
 > [!citation-card] 技术议题的政治嵌入
 > 技术议题的属性转变正在重塑技术、大学与国家之间的权力关系，使[[Research Universities|研究型大学]]从市场环境中的上游知识供给者，转变为深度嵌入地缘政治博弈的制度型行动者。这种转向本质上体现为技术体系的政治嵌入，重新界定了研究型大学在产业创新体系中的制度位置与功能边界。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 24–25)]]
@@ -116,7 +120,7 @@ updated: 2026-11-19
 > |---|---|---|---|
 > | **主导逻辑** | [[Geopolitics\|地缘政治]]博弈、国家安全与技术主权 | 纠正[[Market Failure\|市场失灵]]、促进产业升级与经济增长 | 学术共同体自主探索与知识无界传播 |
 > | **对大学的要求** | 制度性嵌入国家战略、严守安全审查护栏 | 承担[[Technology Transfer\|技术转移]]、[[University-Industry Collaboration\|产学合作]]与工程人才供给 | 遵循学科逻辑与好奇心驱动、自由发表 |
-> | **国际交流态度** | 排他性防御、限制关键流动、构筑技术壁垒 | 视情况吸引全球资本与产业链要素 | 坚持开放科学、跨国无障碍学术交流 |
+> | **国际交流[[Student Attitude\|态度]]** | 排他性防御、限制关键流动、构筑技术壁垒 | 视情况吸引全球资本与产业链要素 | 坚持开放科学、跨国无障碍学术交流 |
 > | **成果归属导向** | 优先满足本土供应链韧性与国防安全诉求 | 追求商业回报率与区域经济溢出效应 | 作为人类公共知识遗产无保留共享 |
 
 ---
@@ -181,7 +185,7 @@ updated: 2026-11-19
 > **学术共同体基石与国家安全意志的冲突** 关注技术安全化在强化短期技术控制力的同时，如何对高等教育科研生态产生封闭化效应与潜在侵蚀。
 
 > [!claim] [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]]
-> **[[Academic Freedom|学术自由]]空间挤压与科研生态封闭化风险** 技术安全化推动科研管理确立更为严格的安全审查标准，导致高等教育领域的去全球化与意识形态化。对国际学术交流与外籍人才的限制使大学从开放协作转向消极合作，破坏了长期驱动科技革命的开放式学生与学者流动生态；过度依赖国家安全目标的有组织科研亦挤压了学术自由探索空间，可能削弱大学长期的前沿创新能力与全球影响力。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 25–26)]]
+> **[[Academic Freedom|学术自由]]空间挤压与科研生态封闭化风险** 技术安全化推动科研管理确立更为严格的安全审查标准，导致高等教育领域的[[Deglobalization|去全球化]]与意识形态化。对国际学术交流与外籍人才的限制使大学从开放协作转向消极合作，破坏了长期驱动科技革命的开放式学生与学者流动生态；过度依赖国家安全目标的[[Organized Scientific Research|有组织科研]]亦挤压了学术自由探索空间，可能削弱大学长期的前沿创新能力与全球影响力。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 25–26)]]
 
 ---
 
@@ -205,7 +209,7 @@ updated: 2026-11-19
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **使命导向体系嵌入** | 解释大学科研目标如何从自由市场知识供给转向国家安全战略执行 | [[Modern Industrial Policy\|现代产业政策]]落地、半导体及关键前沿技术动员 | [[Argument_Zhuo_2026_ICE\|卓泽林 (2026, pp. 24–25)]] |
-> | **学术生态制度张力** | 揭示安全审查与排他性管制对学术自由、开放科学及国际合作的深层冲击 | 跨国科技管制、高等教育去全球化与[[Research Security\|科研安全]]合规分析 | [[Argument_Zhuo_2026_ICE\|卓泽林 (2026, pp. 25–26)]] |
+> | **学术生态制度张力** | 揭示安全审查与排他性管制对学术自由、[[Open Science\|开放科学]]及国际合作的深层冲击 | 跨国科技管制、高等教育去全球化与[[Research Security\|科研安全]]合规分析 | [[Argument_Zhuo_2026_ICE\|卓泽林 (2026, pp. 25–26)]] |
 > | **契约重构与组织分化** | 阐明科学社会契约由自由探索向技术导向让渡，科研组织呈现三轨分化格局 | 国家科技体制改革、联邦预算战略转向与科技安全立法评估 | [[Argument_Fan_2026_BCAS\|樊春良 (2026)]] |
 > | **全栈硬件根信任主权** | 论证技术安全化由外生贸易管制深化为底层硬件根信任、零信任架构与全链条防伪 | 微电子全链条研发、芯片硬件安全与国防供应链韧性保障 | [[Argument_NSTC_2024_MicroelectronicsResearch\|NSTC (2024)]] |
 

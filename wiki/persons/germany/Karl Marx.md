@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 31
+person_related_count: 30
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -26,7 +26,6 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Paradigm]]"
   - "[[Alienation]]"
-  - "[[The Sublime]]"
   - "[[Normative Paradigm]]"
   - "[[Critical Pedagogy]]"
   - "[[Social Class]]"
@@ -63,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -99,7 +98,7 @@ updated: 2026-12-17
 ---
 
 > [!person-thesis] 主张一｜物质生产与艺术发展存在不平衡关系，伟大艺术具有跨越历史阶段的审美规范力量
-> 虽然历史唯物主义总体确立了经济基础对上层建筑的决定性结构，但马克思明确指出艺术生产与物质发展不存在机械的直接对应关系；古希腊神话与史诗虽然深植于早已消逝的古代社会土壤，却依然在现代社会持续提供[[The Sublime|崇高]]审美享受，并被奉为难以企及的[[Normative Paradigm|规范范式]]，构成了对机械反映论的有力校正。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
+> 虽然历史唯物主义总体确立了经济基础对上层建筑的决定性结构，但马克思明确指出艺术生产与物质发展不存在机械的直接对应关系；古希腊神话与史诗虽然深植于早已消逝的古代社会土壤，却依然在现代社会持续提供高尚审美享受，并被奉为难以企及的[[Normative Paradigm|规范范式]]，构成了对机械反映论的有力校正。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
 >
 > > [!thesis-quote] 《政治经济学批判大纲》（1857–1858）
 > > 希腊艺术和史诗同特定的社会发展形式紧密相连，但它们至今依然能够激发强烈的审美享受，并在特定意义上保留着规范性的范式力量。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
@@ -114,7 +113,7 @@ updated: 2026-12-17
 > - **社会哲学与[[Critical Pedagogy|批判教育学]]路径** 异化劳动批判与[[Ideology Critique|意识形态批判]]构成法兰克福学派[[Critical Theory|批判理论]]、批判教育学与现代课程批判的基石。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 前言与第 1 章阐明美学通史入选边界（pp. xiii–xiv）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]辨析希腊艺术超历史范式难题（p. 89）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]论新马克思主义对[[Friedrich Schiller|席勒]]与[[Hegel's Aesthetics|黑格尔美学]]遗产的重构（pp. 158–160）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 前言与第 1 章阐明美学通史入选边界（pp. xiii–xiv）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]论新马克思主义对[[Friedrich Schiller|席勒]]与[[Hegel's Aesthetics|黑格尔美学]]遗产的重构（pp. 158–160）。
 
 ---
 
@@ -133,8 +132,8 @@ updated: 2026-12-17
 > > - **机械反映论立场** 主张艺术内容必须直接归结为艺术家的阶级利益与特定生产力发展水平。
 > > - **马克思唯物史观辩护者** 指出马克思本人已明确强调不平衡关系，为艺术保留了超越经验历史现实的批判与乌托邦空间。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
 
-> [!warning] 未解问题与体系边界
-> 在德国哲学美学史的编纂学视角下，哈默迈斯特明确指出，马克思（以及恩格斯与弗洛伊德）的美学思考虽具有深远的社会批判效力，但主要依附于其政治经济学与历史唯物主义总体学说，并未建构起以[[Sensual Cognition|感性认知]][[Ontology|本体论]]、先验判断力或艺术形而上学为轴心的独立哲学美学体系；因此其学说被定位为[[Aesthetic Theory|美学理论]]的外围社会学延伸，而非德国哲学美学主干传统的直接承续者（[[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister, 2002, pp. xiii–xiv]]）。
+> [!warning] 未解问题与边界
+> 在德国哲学美学史的编纂学视角下，哈默迈斯特明确指出，马克思（以及恩格斯与弗洛伊德）的美学思考虽具有深远的社会批判效力，但主要依附于其政治经济学与历史唯物主义总体学说，未建构起以[[Sensual Cognition|感性认知]][[Ontology|本体论]]、先验判断力或艺术形而上学为轴心的独立哲学美学体系；因此其学说被定位为[[Aesthetic Theory|美学理论]]的外围社会学延伸，未列作德国哲学美学主干传统的直接承续者（[[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister, 2002, pp. xiii–xiv]]）。
 
 ---
 

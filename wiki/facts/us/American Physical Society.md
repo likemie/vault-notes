@@ -10,7 +10,7 @@ subtype: organization
 region: "us"
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Evaluation Research]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Homophily]]"
+  - "[[Open Science]]"
 related_theories:
   - "[[Q-Model]]"
   - "[[Random Impact Rule]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-01
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -142,7 +143,7 @@ updated: 2026-11-11
 > > [!axis] 传统名刊优先发表壁垒 vs 预印本平台（arXiv）解构
 > > 伴随 arXiv 预印本平台在物理学界的普及，传统学会在首发权确立与成果传播速度上面临挑战。
 > >
-> > - **开放科学批判** 部分研究者认为 APS 期刊评审周期与版面费限制滞后于前沿交流节奏。
+> > - **[[Open Science|开放科学]]批判** 部分研究者认为 APS 期刊评审周期与版面费限制滞后于前沿交流节奏。
 > > - **学会官方回应** APS 积极吸纳 arXiv 预印本联动，通过创设 *PRX* 等高阶开放获取期刊，将权威同行评议认证与开放科学相融合。
 
 ---

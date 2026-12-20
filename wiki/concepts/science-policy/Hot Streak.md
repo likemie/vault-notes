@@ -9,7 +9,7 @@ aliases:
 summary: "科学学与创造力研究中指学者、艺术家与导演在其职业生涯中出现的短期高集中度卓越产出时期。实证表明约 90% 的科研人员经历至少一次爆发期，大多具有终身唯一性，平均持续约 3.7–4 年；爆发期在学术生涯中的起始时机随机分布，爆发期间发文数量保持平稳，产出表现为成果单篇质量与影响力的集中提高。"
 type: concept
 domain: "science-policy"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Scientific Productivity]]"
   - "[[Knowledge Framework]]"
   - "[[Paradigm]]"
+  - "[[Disruptive Innovation]]"
   - "[[Incubation]]"
   - "[[Metascience]]"
   - "[[Big Science]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -117,7 +118,7 @@ updated: 2026-11-11
 > **时序发生机制与年龄脱钩** 科学计量与创造力研究长期面临早年辉煌与大器晚成的经验争论。大数据分析表明，虽然爆发期内部的成果紧密相连，但爆发期本身在学者一生中的出现位置在统计上是均匀随机的。这一规律与[[Random Impact Rule|随机影响法则]]融贯统一，破除了创造力仅属于年轻时代的生物学宿命论。
 
 > [!claim] [[Lu Liu|Liu, L.]], et al.
-> **爆发期起点与学者年龄统计独立** 刘路（Lu Liu）等基于跨学科科学家、艺术家与导演的大样本实证指出，爆发期在个体学术生涯轴线上的分布不依赖于入行年限或生理年龄。如果爆发期出现在生涯早期，则造就青年成名；若出现在生涯晚期，则体现为典型的大器晚成。诺贝尔化学奖得主[[John B. Fenn|约翰·B·芬恩]]（John B. Fenn）年过花甲被强制退休后，在 67 岁至 72 岁迎来毕生唯一的 5 年爆发期（1984–1989），完成电喷雾电离技术的系列突破。这表明研究人员步入高龄后并不必然失去颠覆性创新的可能，维持探索即可保有迎接爆发期的潜质。[[Argument_Liu_2018_Nature|(Liu et al., 2018, p. 398)]]; [[Argument_Wang_Barabasi_2021_Cambridge_Unit03|(Wang & Barabási, 2021, pp. 79–80)]]
+> **爆发期起点与学者年龄统计独立** 刘路（Lu Liu）等基于跨学科科学家、艺术家与导演的大样本实证指出，爆发期在个体学术生涯轴线上的分布不依赖于入行年限或生理年龄。如果爆发期出现在生涯早期，则造就青年成名；若出现在生涯晚期，则体现为典型的大器晚成。诺贝尔化学奖得主[[John B. Fenn|约翰·B·芬恩]]（John B. Fenn）年过花甲被强制退休后，在 67 岁至 72 岁迎来毕生唯一的 5 年爆发期（1984–1989），完成电喷雾电离技术的系列突破。这表明研究人员步入高龄后并不必然失去[[Disruptive Innovation|颠覆性创新]]的可能，维持探索即可保有迎接爆发期的潜质。[[Argument_Liu_2018_Nature|(Liu et al., 2018, p. 398)]]; [[Argument_Wang_Barabasi_2021_Cambridge_Unit03|(Wang & Barabási, 2021, pp. 79–80)]]
 
 ---
 

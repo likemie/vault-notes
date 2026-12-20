@@ -12,9 +12,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 93
-fact_related_level: 9
-fact_related_stars: "💎💎💎"
+fact_related_count: 101
+fact_related_level: 10
+fact_related_stars: "💎💎💎⭐"
 fact_related_color: "#fecdd3"
 org_type: "government-clearinghouse"
 headquarters: "Washington, D.C., USA"
@@ -55,14 +55,18 @@ related_concepts:
   - "[[Conflict of Interest in Research]]"
   - "[[Preregistration]]"
   - "[[Statistical Analysis Plan]]"
+  - "[[Open Science]]"
   - "[[Research Utilization]]"
   - "[[International Education]]"
   - "[[Domain Specificity]]"
+  - "[[Habitus Hysteresis]]"
+  - "[[Computerized Adaptive Testing]]"
   - "[[Evaluation Research]]"
   - "[[Categorical Funding]]"
   - "[[Mathematics Intervention Programs]]"
   - "[[Educational Brokerage Agency]]"
   - "[[5-3-20 Rule]]"
+  - "[[Aspiration Interventions]]"
 related_theories:
   - "[[Campbellian Validity Framework]]"
 related_methods:
@@ -82,6 +86,7 @@ related_methods:
   - "[[Covariate Adjustment]]"
   - "[[Meta-analysis]]"
   - "[[Pre-test and Post-test]]"
+  - "[[Random Assignment]]"
   - "[[Network Analysis]]"
   - "[[Meta-regression]]"
   - "[[Systematic Review]]"
@@ -93,6 +98,7 @@ related_persons:
   - "[[Robert Slavin]]"
 related_facts:
   - "[[Institute of Education Sciences]]"
+  - "[[National Institute of Education]]"
   - "[[Education Sciences Reform Act 2002]]"
   - "[[OECD]]"
   - "[[No Child Left Behind Act 2001]]"
@@ -127,17 +133,19 @@ related_arguments:
   - "[[Argument_Wolf_2020_JREE]]"
   - "[[Argument_Manitius_vanHolt_2019_BzS]]"
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-09
+updated: 2026-12-21
 ---
 
 ---
 
 > [!claim] 核心定位
-> 有效干预清算中心（What Works [[Educational Evidence Clearinghouses\|Clearinghouse]], WWC）是[[Institute of Education Sciences\|美国教育部教育科学研究院]]（Institute of Education Sciences, IES）于 2002 年依据《[[Education Sciences Reform Act 2002|教育科学改革法]]案》（ESRA）创立的联邦官方教育证据清算中心，是当代[[Evidence-Based Education\|循证教育]]（Evidence-Based Education, EBE）与循证改革基础设施的国际旗舰平台，在[[OECD\|经合组织]]（OECD）十五年纵向追踪中被确立为凭借法律强制授权与法定预算保障抵御政治更迭、实现持续完全活跃的政府依托型清算[[Paradigm\|范式]]典范([[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, pp. 57, 64]]; [[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 7–8]])。
+> 有效干预清算中心（What Works [[Educational Evidence Clearinghouses\|Clearinghouse]], WWC）是[[Institute of Education Sciences\|美国教育部教育科学研究院]]（[[National Institute of Education|Institute of Education]] Sciences, IES）于 2002 年依据《[[Education Sciences Reform Act 2002|教育科学改革法]]案》（ESRA）创立的联邦官方教育证据清算中心，是当代[[Evidence-Based Education\|循证教育]]（Evidence-Based Education, EBE）与循证改革基础设施的国际旗舰平台，在[[OECD\|经合组织]]（OECD）十五年纵向追踪中被确立为凭借法律强制授权与法定预算保障抵御政治更迭、实现持续完全活跃的政府依托型清算[[Paradigm\|范式]]典范([[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, pp. 57, 64]]; [[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 7–8]])。
 
 > [!org-context] 机构背景与[[Knowledge Mediation\|知识中介]]范式
 > - **成立时间 / 创设背景** 2002 年依据联邦《教育科学改革法案》（ESRA）创设，旨在落实《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》（[[No Child Left Behind Act 2001\|NCLB]]）关于“[[Scientifically Based Research\|基于科学的研究]]”（Scientifically Based Research）的法定问责要求([[Argument_Ross_Morrison_2021_ECNUROE\|Ross & Morrison, 2021, p. 109]])。
@@ -264,7 +272,7 @@ updated: 2026-12-09
 > >
 > > - **实证偏倚差距** [[Argument_Wolf_2020_JREE\|Wolf et al. (2020)]] 对 WWC 数据库的实证审查发现，全样本中由开发者实施或委托的研究平均效应量比独立评估高出 0.141 个标准差（约为独立研究的 1.8 倍），且开发者研究更可能采用易虚增效应的自编测验（29% vs 8%）与准实验（51% vs 15%）。
 > > - **英美制度防线对比** 英国 [[Education Endowment Foundation\|EEF]] 建立了强硬的制度防火墙：组建独立评估专家库，通过三方资助协议将项目开发者与评估团队物理隔离，并强制在 [[ISRCTN]] 平台进行[[Statistical Analysis Plan\|统计分析计划]]（SAP）预注册，未达预注册要求直接扣除 1 把挂锁（The EEF, 2019c；[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 50–52, 57]]）。
-> > - **前沿政策呼吁** [[Argument_Wolf_2020_JREE\|Wolf et al. (2020, p. 443)]] 明确提议美国联邦应当借鉴此类开放科学机制，将项目方案在效能与有效性研究注册处（REES）平台的强制预注册确立为被 WWC 纳入审查的前提准入条件，从源头阻断事后数据钓鱼与选择性报告。
+> > - **前沿政策呼吁** [[Argument_Wolf_2020_JREE\|Wolf et al. (2020, p. 443)]] 明确提议美国联邦应当借鉴此类[[Open Science|开放科学]]机制，将项目方案在效能与有效性研究注册处（REES）平台的强制预注册确立为被 WWC 纳入审查的前提准入条件，从源头阻断事后数据钓鱼与选择性报告。
 >
 > > [!axis] 单向“知识推送”与“转译”[[Paradigm\|范式]]的系统局限
 > > 争论单纯依靠线性供给与文本转译能否真正驱动一线实践变革与[[Research Utilization\|证据使用]]。
@@ -283,8 +291,8 @@ updated: 2026-12-09
 > [!critique] 局限性总结
 > - **微观分域导致的认知过载** WWC 针对同一项目在不同结果域分别发布独立评级，使得非专业用户难以获得一目了然的“整体推荐”信号。
 > - **对[[Quasi-Experimental Designs\|准实验设计]]的严苛降级** 导致大量在现实课堂中行之有效的本土渐进性创新因缺乏大规模 [[Randomised Controlled Trials\|RCT]] 而被排斥于联邦资助之外。
-> - **既有认证的“准终身制”滞后效应** 项目一旦通过 WWC 审查即近乎获得长期认证资格，即便仅依托多年前在迥异问责与测验体制（如传统纸笔测验而非当代计算机自适应测验）下完成的单项研究，亦较少随时间推移被重新剔除，导致部分已脱节或难以复现的旧项目继续留在推荐库中（Farley-Ripple et al., 2018; [[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021, p. 111]]）。
-> - **高评分 RCT 内部效度审计隐患** [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] 援引 Ginsburg and Smith（2016）对 WWC 给出高评分的 27 项数学课程 [[Randomised Controlled Trials|RCT]] 的复核指出，其中 26 项存在多重严重方法学问题（如研究周期过短、采用高度对齐测验、随机化等价未充分核验），致使高评分结果并不可靠（p. 116）。
+> - **既有认证的“准终身制”[[Habitus Hysteresis|滞后效应]]** 项目一旦通过 WWC 审查即近乎获得长期认证资格，即便仅依托多年前在迥异问责与测验体制（如传统纸笔测验而非当代[[Computerized Adaptive Testing|计算机自适应测验]]）下完成的单项研究，亦较少随时间推移被重新剔除，导致部分已脱节或难以复现的旧项目继续留在推荐库中（Farley-Ripple et al., 2018; [[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021, p. 111]]）。
+> - **高评分 RCT 内部效度审计隐患** [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] 援引 Ginsburg and Smith（2016）对 WWC 给出高评分的 27 项数学课程 [[Randomised Controlled Trials|RCT]] 的复核指出，其中 26 项存在多重严重方法学问题（如研究周期过短、采用高度对齐测验、[[Random Assignment|随机化]]等价未充分核验），致使高评分结果并不可靠（p. 116）。
 > - **严格筛选门槛导致纳入研究池狭小** 由于仅允许 [[Randomised Controlled Trials|RCT]] 及同类高质量研究纳入，WWC 约 500 项综述每项所含研究数的中位数仅为 2 项，使多数教育实践面临可综合样本过少的困境（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, p. 15]]）。
 
 ---
@@ -326,4 +334,4 @@ updated: 2026-12-09
 > - [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019)]] — 批判以 WWC 为首的国际清算中心底层转移模型与因果作用假设的反思贫困及实证检验赤字。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Ginsburg and Smith (2016) 揭示 WWC 高评分的 27 项数学课程 RCT 中有 26 项存在严重效度缺陷（p. 116）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 以 WWC 500 项综述每项研究数中位数仅 2 项为例，对照反思严格实验准入门槛对可综合证据池规模的限制（pp. 15–16）。
-> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 对比美国 WWC 仅报告达标项目的严格排除模式与英国 EEF 工具包 1–5 锁全谱系评级，指出前者易令缺乏随机对照试验的学校关切议题（如志向干预）落入盲区（pp. 243, 246）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 对比美国 WWC 仅报告达标项目的严格排除模式与英国 EEF 工具包 1–5 锁全谱系评级，指出前者易令缺乏随机对照试验的学校关切议题（如[[Aspiration Interventions|志向干预]]）落入盲区（pp. 243, 246）。

@@ -9,7 +9,7 @@ aliases:
 summary: "适应智能与数据密集型科学范式的新型学术交流与成果发布基础设施；批判并替代源自17世纪印刷时代的静态PDF期刊文章，以集成实时数据流、可执行代码容器（Docker/Conda）、环境依赖与自动化测试管道的动态交互式笔记本为知识发布基准，支持自动化AI复现代理进行秒级验证与跨平台审计。"
 type: concept
 domain: "science-policy"
-related_count: 22
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -30,10 +30,12 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Knowledge Production]]"
   - "[[Goodhart's Law]]"
+  - "[[Manufactured Scarcity]]"
   - "[[Seniority Barrier in Academia]]"
   - "[[Early-Career Researchers]]"
   - "[[National Innovation System]]"
   - "[[Document]]"
+  - "[[Open Science]]"
   - "[[Gold Standard Science]]"
 related_theories: []
 related_methods:
@@ -51,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -95,7 +97,7 @@ updated: 2026-12-12
 > **去中心化科学与自动化评议** 阐明可执行笔记本如何将漫长的同行评审升级为分布式的自动化机器审计。
 
 > [!claim] [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]]
-> **机器原生交流假说** 当学术共同体将动态研究笔记本确立为默认发布单元时，同行评议即可发生质的飞跃：一方面，自动化 AI 代理能够在笔记本上传数秒内完成环境搭建、代码执行与边界条件验证，出具客观机器审计报告；另一方面，人类审稿人得以从低效的代码找茬与格式审查中解放出来，将精力聚焦于理论独创性、[[Scientific Paradigm|科学范式]]颠覆度与伦理社会价值的宏观审议，彻底终结审稿人的人为稀缺与权力寻租。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 67–70)]]
+> **机器原生交流假说** 当学术共同体将动态研究笔记本确立为默认发布单元时，同行评议即可发生质的飞跃：一方面，自动化 AI 代理能够在笔记本上传数秒内完成环境搭建、代码执行与边界条件验证，出具客观机器审计报告；另一方面，人类审稿人得以从低效的代码找茬与格式审查中解放出来，将精力聚焦于理论独创性、[[Scientific Paradigm|科学范式]]颠覆度与伦理社会价值的宏观审议，彻底终结审稿人的[[Manufactured Scarcity|人为稀缺]]与权力寻租。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 67–70)]]
 
 ---
 
@@ -131,7 +133,7 @@ updated: 2026-12-12
 > [!dev-timeline] 科学交流载体演变脉络
 > - **1665 — [[The Royal Society|英国皇家学会]]《哲学汇刊》（*Philosophical Transactions*）创刊** 奠定人类延续 360 年的静态印刷期刊文章发表与同行评审[[Paradigm|范式]]。
 > - **2014–2015 — Project Jupyter 与可计算笔记本兴起** Jupyter Notebook 等交互式计算工具在数据科学界普及，开启代码与文字混排实验。
-> - **2020s — 开放科学（Open Science）与可执行文章探索** 顶尖预印本平台（arXiv, bioRxiv）及 *eLife* 尝试“可执行研究文章（ERA）”试点。
+> - **2020s — [[Open Science|开放科学]]（Open Science）与可执行文章探索** 顶尖预印本平台（arXiv, bioRxiv）及 *eLife* 尝试“可执行研究文章（ERA）”试点。
 > - **2025–2026 — 白宫国家科技战略确立动态研究笔记本为下一代法定发布基准** [[Michael Kratsios|迈克尔·克拉齐奥斯]]（[[Argument_Kratsios_2026_OSTP|Kratsios, 2026]]）报告第六章系统解构传统学术出版，要求联邦资助项目率先推行包含数据、代码与容器沙盒的动态研究笔记本标准。
 
 ---

@@ -11,9 +11,9 @@ aliases:
 summary: "个体或群体在特定情境中综合调动认知、情绪与环境资源生成新颖且适切成果的心理能力与综合表现，在教育与心理学中兼具预测变量与发展结果的双重属性；在科学学与创新政策视阈下，个体科学创造力呈现显著的早年黄金生命周期，易受学术评价增量偏好与共识评审的体制性抑制。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 149
-related_level: 14
-related_stars: "💎💎💎💎⭐⭐"
+related_count: 157
+related_level: 15
+related_stars: "💎💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - theme/creativity
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Construct]]"
   - "[[Paradigm]]"
+  - "[[Disruptive Innovation]]"
   - "[[Variable]]"
   - "[[Independent Variable]]"
   - "[[Academic Risk Aversion]]"
@@ -77,6 +78,7 @@ related_concepts:
   - "[[Student-Teacher Relationship]]"
   - "[[Heterogeneity]]"
   - "[[Champ]]"
+  - "[[Motivation Crowding-Out Effect]]"
   - "[[Emergence]]"
   - "[[Early-Career Researchers]]"
   - "[[Criterion Problem]]"
@@ -100,6 +102,7 @@ related_concepts:
   - "[[Combinatorial Novelty]]"
   - "[[Critical Thinking Assessment]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Diminishing Marginal Effect]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Meta-meta-analysis]]"
@@ -112,6 +115,10 @@ related_methods:
   - "[[Discounted Cumulative Gain]]"
   - "[[Fixed-Effect Model]]"
   - "[[Inverse Probability of Treatment Weighting]]"
+  - "[[Ordinary Least Squares]]"
+  - "[[Hierarchical Linear Model]]"
+  - "[[Quantile Regression]]"
+  - "[[Threshold Regression Model]]"
 related_instruments:
   - "[[Alternate Uses Test]]"
   - "[[Torrance Tests of Creative Thinking]]"
@@ -158,6 +165,7 @@ related_arguments:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
   - "[[Argument_Park_2026_TSC]]"
+  - "[[Argument_Qian_Cao_2026_EDR]]"
   - "[[Argument_Bouckaert_2023_OECD]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
 related_theories:
@@ -179,7 +187,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -190,7 +198,7 @@ updated: 2026-12-20
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向生成原创且具有现实应用价值成果的复杂心理机制、行为表现及制度化探索能力。
 > - **用途** 评估个体认知与潜能发展、优化课堂教学干预与思维训练课程，为[[Creativity Assessment|创造力测评]]提供[[Ontology|本体论]]与认知[[Construct|构念]]基础；在政策层面用于诊断学术评价机制对颠覆性探索的激励或抑制；在技术文明层面辨析从 0 到 1 的原真突破与浅层商业拼贴。
-> - **边界** 创造力不等于缺乏适切性与可行性的纯粹幻想，不等于常规智力测验表现，不等于成熟[[Paradigm|范式]]内的碎化发表，更不等于将消除日常微观琐事过度包装为颠覆性创新的商业派生品。
+> - **边界** 创造力不等于缺乏适切性与可行性的纯粹幻想，不等于常规智力测验表现，不等于成熟[[Paradigm|范式]]内的碎化发表，更不等于将消除日常微观琐事过度包装为[[Disruptive Innovation|颠覆性创新]]的商业派生品。
 
 > [!citation-card|notitle] Runco 与郭等论创造力的双重[[Variable|变量]]定位与可塑性
 > 这一区分反映了这样一个事实：有时创造力被定义为一种结果或产物，并在分析中作为效标，以其他变量作为预测指标；而在其他时候，研究将创造力作为[[Independent Variable|预测变量]]，去预测健康、问题解决或学业成功等其他结果。[[Argument_Runco_2026_CRJ|(Runco et al., 2026, pp. 2–3)]]
@@ -389,7 +397,7 @@ updated: 2026-12-20
 > - **2025 年 反从众心理机制与工程组织哲学** [[Argument_Karp_Zamiska_2025_Technological_Republic|Karp and Zamiska (2025, pp. 136–138)]] 结合 [[Asch Conformity Experiment|阿施从众实验]] 与 [[Milgram Obedience Experiment|米尔格拉姆服从实验]]，揭示顺从与合规文化对颠覆性创造力的致命压制，提出以 [[Social Deafness|社交失聪]] 抵御虚假共识、以 [[Constructive Disobedience|建设性不服从]] 激活组织原创活力的工程哲学。
 > - **2025 年 模仿毒性批判与抵抗性创造[[Epistemology|认识论]]** [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska (2025, pp. 156–159)]] 论证未受反省的模仿本能演化为创新的毒药，以[[Jackson Pollock|波洛克]]与[[Thomas Hart Benton|本顿]]的抵抗性师生张力为例，提出从无到有的“创造傲慢”，批判现代企业将“讨人喜欢”作为牢笼的平庸合群文化。
 > - **2025 年 审美品味与奥德修斯自愿自我约束的创造力哲学** [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|Karp & Zamiska (2025, pp. 207–212)]] 阐明前沿软件构建高度依赖艺术直觉与审美品味，结合德雷珀名画《奥德修斯与塞壬女妖》与法伦布拉赫（2009）、普渡大学（2016）实证，提出自愿自我约束与长程资产托管是抵御短期主义并实现突破性创造力的根本路径。
-> - **2025 年 机会构型机制实证检验与常规高引挤出效应** [[Argument_Chen_2025_HSSC|Chen et al. (2025)]] 基于 19,152 位经济学家全生命周期数据检验[[Dean Keith Simonton|西蒙顿]]创造力[[Chance-Configuration Theory|机会构型理论]]，实证确证爆发期发文规模的扩张通过海量试错提高触碰颠覆性创造力边界的几率（$\beta = 0.029$），同时揭示常规解谜型高引成果对原创颠覆度存在资源挤出效应（边际贡献 −0.097）。
+> - **2025 年 机会构型机制实证检验与常规高引[[Motivation Crowding-Out Effect|挤出效应]]** [[Argument_Chen_2025_HSSC|Chen et al. (2025)]] 基于 19,152 位经济学家全生命周期数据检验[[Dean Keith Simonton|西蒙顿]]创造力[[Chance-Configuration Theory|机会构型理论]]，实证确证爆发期发文规模的扩张通过海量试错提高触碰颠覆性创造力边界的几率（$\beta = 0.029$），同时揭示常规解谜型高引成果对原创颠覆度存在资源挤出效应（边际贡献 −0.097）。
 > - **2026 年 [[Man-Computer Symbiosis|人机协同]]、[[Cognitive Deskilling|去技能化]]防范与国家科研体制反思** [[Argument_Naeem_2026_Episteme|Naeem (2026)]] 确立防范 AI 引发[[Creative Deskilling|创造力去技能化]]的[[Virtue Epistemology|美德认识论]]支架；[[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] 将科学创造力从心理学扩展至国家创新政策，揭示学术风险规避与共识评审对颠覆性探索的系统性压制。
 > - **2026 年 — 科学创造力的学术生态[[Emergence|涌现]]转向** [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] 在《自然-人类行为》发文，将创造力从单纯的个体心理认知特质拓展为依赖支持性制度生态的系统涌现属性，揭示短周期考核与不稳定聘用对[[Early-Career Researchers|青年学者]]创造力的体制性窒息。
 
@@ -545,7 +553,7 @@ updated: 2026-12-20
 > | [[Argument_Fortunato_2018_Science\|Fortunato et al. (2018, pp. 3–4)]] | 全球跨学科数千万篇论著与长周期学者发表序列 | 随机影响检验、引文网络重组度量与诺奖案例追踪 | 最高引代表作位次分布、[[Combinatorial Novelty\|非典型组合]]倍率与突破年限 | 代表作在万名学者发表序列中呈绝对平坦的均匀分布；常规基础+非典型跨界组合斩获千次以上高引概率提升至 2 倍；芬恩 70 岁完成开创性工作并于 85 岁获诺贝尔化学奖 | 全球跨学科科研大数据综合 | 实证打破创造力随年龄衰退的传统迷思，确立持续产出与新旧构件平衡混合是科学创造力的核心驱动力 |
 > | [[Argument_Chen_2025_HSSC\|Chen et al. (2025)]] | [[Microsoft Academic Graph\|微软学术图谱]] 19,152 位资深经济学家全生涯发表记录 | 基于 [[Discounted Cumulative Gain\|DCG]] 算法的面板[[Fixed-Effect Model\|固定效应]]回归与微观边际贡献测算 | 发文总量（#pub_during）、期内被引论著与颠覆度增量 $D_{diff}$ | 发文总量显著正向提升颠覆度增量（$\beta = 0.029, p < .001$）；期内被引论著负向抑制颠覆度（$\beta = -0.126, p < .001$）；单篇常规高引工作边际贡献为 −0.097 | 主模型 $R^2 = 0.822, p < .001$ | 证实海量尝试为博取突破机遇提供试错构型基础，而常规高引解谜对颠覆性创造力产生净挤出 |
 > | [[Argument_Azoulay_2011_RJE\|Azoulay et al. (2011)]] | 417 位美国顶尖生命科学家微观面板（73 位 HHMI 处理组与 344 位 NIH 对照组，1980–2006 年） | [[Inverse Probability of Treatment Weighting\|逆概率加权]]半参数双重差分模型（IPTW-SDD） | 全球前 1% 引文突破、个人基准试错成果（Flops）与医学主题词新颖度 | 入选 HHMI 显著提高前 1% 顶尖产出（$\beta = 0.678$），试错低引论著同步增加（$\beta = 0.317$），主题词重合度显著降低（$\beta = -0.259$） | $p < .01$ / $p < .10$ | 确证容忍早期失败与长程人本资助契约因果驱动高风险探索与重大突破 |
-> | [[Argument_Qian_Cao_2026_EDR\|钱佳和曹义兰 (2026)]] | $N = 2{,}871$ 名中国某省小四、初二、高一学生（43 校 131 班，2024 年） | OLS、HLM、条件分位数回归、交互项调节与门槛回归 | 科学成绩预测创新能力（归一化 `[0, 100]`，大五人格改编量表 α = 0.855）；阅读与数学成绩门槛 | 基准 OLS $= 0.066$（$R^2 = 0.204$），HLM $= 0.057$（ICC(1) $= 0.177$）；义务教育 $= 0.073$（$N = 2{,}298$），高中 $= -0.122$（$N = 573$）；分位数在 10～60 显著为正、70 后不显著；阅读单一门槛 47.873（后段 0.068***）；数学双重门槛 49.074 / 74.537（中段 0.065***，高段 0.099***） | OLS/分学段 $p < 0.05$，HLM $p < 0.10$，门槛 Bootstrap 300 次 $p < 0.05$ | 测量偏重创新人格维度，单省两时点匹配数据无法排除双向因果；门槛 95% 置信区间极宽 |
+> | [[Argument_Qian_Cao_2026_EDR\|钱佳和曹义兰 (2026)]] | $N = 2{,}871$ 名中国某省小四、初二、高一学生（43 校 131 班，2024 年） | [[Ordinary Least Squares\|OLS]]、[[Hierarchical Linear Model\|HLM]]、[[Quantile Regression\|条件分位数回归]]、交互项调节与[[Threshold Regression Model\|门槛回归]] | 科学成绩预测创新能力（归一化 `[0, 100]`，大五人格改编量表 α = 0.855）；阅读与数学成绩门槛 | 基准 OLS $= 0.066$（$R^2 = 0.204$），HLM $= 0.057$（ICC(1) $= 0.177$）；义务教育 $= 0.073$（$N = 2{,}298$），高中 $= -0.122$（$N = 573$）；分位数在 10～60 显著为正、70 后不显著；阅读单一门槛 47.873（后段 0.068***）；数学双重门槛 49.074 / 74.537（中段 0.065***，高段 0.099***） | OLS/分学段 $p < 0.05$，HLM $p < 0.10$，门槛 Bootstrap 300 次 $p < 0.05$ | 测量偏重创新人格维度，单省两时点匹配数据无法排除双向因果；门槛 95% 置信区间极宽 |
 
 ---
 
@@ -554,6 +562,7 @@ updated: 2026-12-20
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Scientific Creativity]] | 概念 | 创造力在科学知识探索与范式更迭语境下的专门化形态。 |
+> | [[Creative Literacy]] | 概念 | 借鉴创造力理论并融入教育学培育意蕴、在具体学习实践中生成新理解的综合性素养。 |
 > | [[Creativity Assessment]] | 概念 | 评估创造潜能、发散思维与创新表现的测量工具与效标方法。 |
 > | [[Critical Thinking]] | 概念 | 创造力构想评估与理性求证阶段不可或缺的批判性质审构念。 |
 > | [[Problem Solving]] | 概念 | 创造力在不良结构任务中的具体应用与高阶认知问题解决表现。 |
@@ -583,4 +592,5 @@ updated: 2026-12-20
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 系统批判当代学术体制量化考核与雇佣不稳定对科学创造力的结构性抑制，确立创造力作为支持性生态环境系统涌现属性的宏观理论框架。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 批判强[[Developmental State|发展型国家]]在[[Knowledge-Based Economy|知识经济]]转型中对创造力的技术化理解，揭示统一升学统考刚性对真正创造潜能与发散思维的制度性抑制。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 结合直接教学实验、东亚应试与结果生态捕食关系，说明顺从与短期提分如何压制并难以逆转地损伤创造力（pp. 74–79, 101–103, 111–119）。
-> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 基于 2,871 名中小学生匹配数据检验科学成绩对创新能力的边际递减效应、学段反转、过程调节机制及阅读与数学门槛效应。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 基于 2,871 名中小学生匹配数据检验科学成绩对创新能力的[[Diminishing Marginal Effect|边际递减效应]]、学段反转、过程调节机制及阅读与数学门槛效应。
+> - [[Argument_Zhang_Xiao_2026_EDR|张良和肖昕 (2026)]] — 整合创造力系统理论、五 A 框架与 4C 模型，将基础教育阶段学生创造力重新定位为日常学习中生成新颖而深刻的概念性理解（pp. 101–104）。

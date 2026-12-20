@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 6
+fact_related_count: 7
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -22,6 +22,7 @@ tags:
   - "policy/open-access"
   - "theme/research-governance"
 related_concepts:
+  - "[[Open Science]]"
   - "[[University-Industry Collaboration]]"
   - "[[Academic Freedom]]"
 related_theories: []
@@ -36,11 +37,11 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-04
-updated: 2026-10-26
+updated: 2026-12-21
 ---
 
 > [!info] 背景
-> 2022 年，白宫科技政策办公室（[[Office of Science and Technology Policy]], OSTP）主任 Alondra Nelson 发布备忘录，指示所有资助研发的联邦机构建立公共获取政策，覆盖同行评审学术出版物和科学数据。这一政策标志着美国联邦政府对开放科学（open science）的重大立场转变——从此前的有限开放转向全面、即时的公共获取要求([[Argument_Hall_2025_EthicalLegalFrameworks\|Hall, 2025, p.264]])。
+> 2022 年，白宫科技政策办公室（[[Office of Science and Technology Policy]], OSTP）主任 Alondra Nelson 发布备忘录，指示所有资助研发的联邦机构建立公共获取政策，覆盖同行评审学术出版物和科学数据。这一政策标志着美国联邦政府对[[Open Science|开放科学]]（open science）的重大立场转变——从此前的有限开放转向全面、即时的公共获取要求([[Argument_Hall_2025_EthicalLegalFrameworks\|Hall, 2025, p.264]])。
 
 > [!abstract] 政策文本摘要
 > 备忘录的核心要求是：联邦机构必须制定政策，确保由联邦资金支持的同行评审学术出版物和科学数据向公众开放获取。这一要求不直接适用于纯私人赞助的研究，但如果一个研究项目同时获得联邦政府和企业的联合资助，则开放获取的要求可能适用（p.264）。

@@ -44,6 +44,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Writing Programs]]"
   - "[[Student Motivation]]"
+  - "[[Achievement Gap]]"
   - "[[Incommensurability]]"
   - "[[Research Topic]]"
   - "[[School Bullying]]"
@@ -88,14 +89,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-16
-updated: 2026-12-18
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kalmendal_2025_PsyArXiv"
 argument_key: "Argument_Kalmendal_2025_PsyArXiv"
 argument_display_title: "Visible flaws: A comprehensive quality assessment of Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 52
+argument_related_count: 53
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -214,7 +215,7 @@ issuing_organization: ""
 这种将不同对照条件简单合并的做法，会给教育实践带来极大的误导。
 
 > [!case] 两种不同对照条件导致教学效果被严重低估
-> 在评估一种新的教学方法时，对照组的设置直接决定了效应量的大小。如果将新教学法与没有额外支持的常规教学相比，通常能看到明显的正向提升；但如果将其与另一种经过专门设计且同样出色的优秀教学法面对面对比，两组学生的成绩差距往往非常微弱。该数据库未加区分地把这两种性质截然不同的结果直接算术平均，人为拉低了优质教学策略的实际价值，让教师误以为这些策略效果平平。
+> 在评估一种新的教学方法时，对照组的设置直接决定了效应量的大小。如果将新教学法与没有额外支持的常规教学相比，通常能看到明显的正向提升；但如果将其与另一种经过专门设计且同样出色的优秀教学法面对面对比，两组学生的[[Achievement Gap|成绩差距]]往往非常微弱。该数据库未加区分地把这两种性质截然不同的结果直接算术平均，人为拉低了优质教学策略的实际价值，让教师误以为这些策略效果平平。
 
 ---
 

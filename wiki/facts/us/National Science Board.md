@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Center of Calculation]]"
   - "[[STEM Education]]"
   - "[[Research Security]]"
+  - "[[Open Science]]"
   - "[[Research Translation]]"
   - "[[University-Industry Collaboration]]"
   - "[[Geopolitics]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-11-11
 > - **《科学与工程指标》（Science and Engineering Indicators, SEI）双年度国家报告** 全球最权威的科技发展与工程劳动力大样本指标体系，涵盖全球 R&D 支出、顶尖论文产出、专利授权、高技术制造与 [[STEM Education|STEM]] 教育全链条数据。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 236–237)]]
 > - **国家战略愿景蓝图（如《Vision 2030》）** 为未来十年美国科学与工程体系设定核心优先行动框架，强调科研成果转化加速、包容性人才培养与跨界公私协作。
 > - **国家科学奖章与[[Vannevar Bush|万尼瓦尔·布什]]奖（Vannevar Bush Award）** 每年评选并颁发美国科学界最高终身成就荣誉，表彰对公共福利和国家科技事业做出卓越贡献的科学家与战略家。
-> - **政策立场白皮书与国会行动通告** 针对关键矿物、微电子供应链、学术[[Research Security|研究安全]]与开放科学发表权威指导准则。
+> - **政策立场白皮书与国会行动通告** 针对关键矿物、微电子供应链、学术[[Research Security|研究安全]]与[[Open Science|开放科学]]发表权威指导准则。
 
 > [!citation-card] 代表性国会行动倡议
 > 研发格局的剧烈变化要求我们采取全新模式，在维持分布式系统优势的同时，确保国家具备全球竞争实力。推动真正的国家科技战略，需要我们高效执行全政府协同、优先配置资源，并与产业界和学术界伙伴携手共进，同时对达成既定国家目标严格问责。

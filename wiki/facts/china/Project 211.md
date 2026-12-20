@@ -10,7 +10,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 10
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -23,7 +23,9 @@ tags:
   - national-strategy
   - capacity-building
 related_concepts:
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Document]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Research Universities]]"
   - "[[Competitiveness]]"
 related_theories: []
@@ -42,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -77,7 +79,7 @@ updated: 2026-11-11
 > [!dev-timeline] 项目推进历程
 > - **1993–1995年 政策酝酿与方案确立期** 1993 年《中国教育改革和发展纲要》正式提出面向 21 世纪重点建设 100 所左右高等学校的战略构想；1995 年国务院正式批转立项建设规划，标志着工程全面启动。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
 > - **1996–2005年 “九五”与“十五”大规模建设期** 重点高校遴选名单相继确立，国家专项资金成规模落地，全面推进重点学科、公共服务体系与基础设施改造，全国高教办学条件出现跨越式改观。
-> - **2006–2011年 “十一五”深化与格局定型期** 最终形成包含 112 所重点建设院校的稳定体系，启动“优势学科创新平台”建设项目，深化体制改革与拔尖人才培养。
+> - **2006–2011年 “十一五”深化与格局定型期** 最终形成包含 112 所重点建设院校的稳定体系，启动“优势学科[[Science and Technology Innovation Platform|创新平台]]”建设项目，深化体制改革与拔尖人才培养。
 > - **2015–2019年 制度整合与统筹转轨期** 随着国务院颁布“双一流”统筹建设方案，国家将 211 工程与 [[Project 985|985 工程]]等专项统筹整合，转入世界一流大学和一流学科建设新阶段。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
 
 ---
@@ -102,7 +104,7 @@ updated: 2026-11-11
 
 > [!finding-cards] 核心实证结论
 > - **办学条件与学科综合实力显著改善** 通过专项集中投资，112 所重点大学的教学实验设施、数字化基础设施与师资队伍层次得到根本性重构，奠定了中国高等教育现代化的组织根基。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
-> - **高层次拔尖创新人才培养规模成倍扩容** 重点建设高校承载了全国绝大多数重点学科和博士研究生培养任务，为国家各行各业输送了大批工程技术专家与社会管理骨干。
+> - **高层次[[Top-Notch Innovative Talent|拔尖创新人才]]培养规模成倍扩容** 重点建设高校承载了全国绝大多数重点学科和博士研究生培养任务，为国家各行各业输送了大批工程技术专家与社会管理骨干。
 > - **区域高等教育基础布局保持均衡兼顾** 建设方案在兼顾学科实力的同时，保障了中西部省份至少拥有一所骨干重点大学，维系了全国高教区域梯队布局的基本平衡。
 
 > [!stat-cards]- 关键实证数据

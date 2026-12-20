@@ -12,10 +12,10 @@ aliases:
 summary: "在国家资助治理与地缘政治转向中动态建构的复合型政策构念与机构实践能力，内涵历经从以语言文化理解、互信建构与双边合作为核心，向以科研去风险、合规审查、安全治理与战略政策咨询为主导的双重属性转变。"
 type: concept
 domain: "higher-education"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 32
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept
   - higher-education
@@ -32,18 +32,22 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Strategic Compliance]]"
   - "[[Document]]"
+  - "[[Intercultural Competence]]"
   - "[[Research Security]]"
+  - "[[Area Studies]]"
   - "[[Knowledge Production]]"
   - "[[Language Skills]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Academic Freedom]]"
   - "[[Early-Career Researchers]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Dual-Use Technology]]"
   - "[[Knowledge Diplomacy]]"
   - "[[Educational Diplomacy]]"
   - "[[Scientific Mobility]]"
   - "[[Academic Risk Aversion]]"
-related_theories: []
+related_theories:
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Qualitative Content Analysis]]"
@@ -62,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-21
 ---
 
 ---
@@ -82,13 +86,13 @@ updated: 2026-11-20
 
 > [!boundary]- 概念边界
 > - 不等于传统汉学知识（Sinological Knowledge） 汉学侧重[[Document|文献]]考据、古典文史与语言本体研究，中国能力强调对当代中国科技创新体系、政治法律运作及双边实务谈判的现实应对经验。
-> - 不等于通用跨文化交际能力（Intercultural Competence） 通用交际能力聚焦人际互动与文化同理心，中国能力深植于特定大国博弈的地缘政治框架，包含[[Research Security|科研安全]]防范、出口管制合规与利益审视等政治维度。
+> - 不等于通用跨文化交际能力（[[Intercultural Competence]]） 通用交际能力聚焦人际互动与文化同理心，中国能力深植于特定大国博弈的地缘政治框架，包含[[Research Security|科研安全]]防范、出口管制合规与利益审视等政治维度。
 > - 适用范围边界 该构念高度依托特定国家对华战略与公共资助工具，分析解释力主要集中于欧美国家对华科技与教育交往政策，不宜脱离国家安全与科研治理情境作泛化使用。
 
 ---
 
 > [!contrast-table|notitle] 概念辨析
-> | 维度 | 中国能力（China Competence） | 传统区域国别学（Area Studies） | 通用跨文化能力（Intercultural Competence） |
+> | 维度 | 中国能力（China Competence） | 传统区域国别学（[[Area Studies]]） | 通用跨文化能力（Intercultural Competence） |
 > |---|---|---|---|
 > | 分析对象 | 涉华科研合作、制度风险治理与地缘战略互动 | 特定区域的历史、文化、社会与政治系统 | 跨文化情境中的人际沟通与心理适应 |
 > | 核心机制 | 依托专项公共资助撬动高校构建合规体系与战略研判能力 | 学科化[[Knowledge Production\|知识生产]]与实地经验经验积累 | 认知去偏见、同理心与文化沟通技巧训练 |
@@ -124,7 +128,7 @@ updated: 2026-11-20
 ---
 
 > [!concept-proposition] 命题二｜去风险战略转向加剧了高等教育机构在学术开放与安全防范间的制度两难
-> **双重政策逻辑下的组织张力** 去风险战略要求高校将安全审查内嵌至学术交流，而传统[[Internationalization of Higher Education|高等教育国际化]]理念倡导[[Academic Freedom|学术自由]]与全球开放流动，两种异质制度逻辑并存对基层学术主体造成持久行动困境。
+> **双重政策逻辑下的组织张力** 去风险战略要求高校将安全审查内嵌至学术交流，而传统[[Internationalization of Higher Education|高等教育国际化]]理念倡导[[Academic Freedom|学术自由]]与全球开放流动，两种异质[[Institutional Logics|制度逻辑]]并存对基层学术主体造成持久行动困境。
 
 > [!claim] Luo, X.
 > **学术合作与风险防范的治理撕裂** 德国高校在第二阶段被推向科研合作与国家安全防范的前沿。高校一方面面临维持对华高质量科研合作以解决全球性科学挑战的现实需求，另一方面必须应对严苛的尽职调查、敏感技术出口审查与安全规定；多重资助工具与评估主体的介入加剧了政策意图的模糊性，削弱了学术治理体系的内在自洽性。[[Argument_Luo_2026_IFDCK|(Luo, 2026)]]
@@ -140,9 +144,9 @@ updated: 2026-11-20
 ---
 
 > [!dev-timeline] 概念演变
-> - **2015–2019 — 合作与互信导向阶段** BMBF 发布《中国战略 2015–2020》，将中国能力界定为通过语言培训、[[Early-Career Researchers|青年学者]]交流与高校中国中心建设弥合双向认知赤字，支撑双边科技创新平台运作。
+> - **2015–2019 — 合作与互信导向阶段** BMBF 发布《中国战略 2015–2020》，将中国能力界定为通过语言培训、[[Early-Career Researchers|青年学者]]交流与高校中国中心建设弥合双向认知赤字，支撑双边[[Science and Technology Innovation Platform|科技创新平台]]运作。
 > - **2019–2023 — 政策转向与范式过渡** [[European Commission|欧盟委员会]]发布战略文件确立对华三重定位，BMBF 提前下线旧战略，学术智库倡导超越传统高校边界建构自主涉华安全研判体系。
-> - **2023–2024 — 去风险与安全治理主导阶段** 德国联邦政府正式发布[[China Strategy of the Federal Government|《中国战略》]]，外交部主导强化独立中国能力，资助重点拓展至法律风控审查、安全尽职调查与战略性对策研究。[[Argument_Luo_2026_IFDCK|(Luo, 2026)]]
+> - **2023–2024 — 去风险与安全治理主导阶段** 德国联邦政府正式发布《中国战略》，外交部主导强化独立中国能力，资助重点拓展至法律风控审查、安全尽职调查与战略性对策研究。[[Argument_Luo_2026_IFDCK|(Luo, 2026)]]
 
 ---
 

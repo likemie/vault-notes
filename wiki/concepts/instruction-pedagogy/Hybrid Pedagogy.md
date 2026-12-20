@@ -9,10 +9,10 @@ aliases:
 summary: "新加坡课堂教学研究揭示的复合型教学实践形态。以直接讲授、大纲覆盖与高利害应试训练为主导架构，选择性融合先备知识检查与形成性反馈等建构主义策略，服务于确保学生掌握解题规程与既定知识，形成兼顾高分产出与教学秩序的演化韧性。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - instruction
   - pedagogy
@@ -40,6 +40,7 @@ related_concepts:
   - "[[International Large-Scale Assessments]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Higher-Order Thinking Skills]]"
+  - "[[Disruptive Innovation]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
 related_methods:
@@ -57,7 +58,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-17
-updated: 2026-11-25
+updated: 2026-12-21
 ---
 
 ---
@@ -147,7 +148,7 @@ updated: 2026-11-25
 
 > [!debates] 学术争鸣
 > - **立场一：[[Pragmatic Paradigm|实用主义]]高效论** 认为混合教学法契合了新加坡社会的资源禀赋与文化期待，既保证了极高的学业基准与教育公平，又维持了良好的课堂教学纪律，属于适切的本土优化模式（Hogan, 2014a）。
-> - **立场二：[[Higher-Order Thinking Skills|高阶思维]]压抑论** 批评者认为混合教学法本质上仍然从属于应试锦标赛，抑制了真正开放的师生对话与发散性探究，难以培养适应颠覆性创新时代所必需的批判性思维与风险承受精神（Vaish, 2008）。
+> - **立场二：[[Higher-Order Thinking Skills|高阶思维]]压抑论** 批评者认为混合教学法本质上仍然从属于应试锦标赛，抑制了真正开放的师生对话与发散性探究，难以培养适应[[Disruptive Innovation|颠覆性创新]]时代所必需的批判性思维与风险承受精神（Vaish, 2008）。
 
 ---
 

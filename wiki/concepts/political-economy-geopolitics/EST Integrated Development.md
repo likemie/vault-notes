@@ -7,10 +7,10 @@ aliases:
 summary: "教育、科技与人才三个子系统协同演进的一体化发展战略构想，以系统论和协同论为理论基础，强调教育的基础支撑、科技的动力牵引与人才的核心驱动之间的协同协调机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 52
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/education-economics
   - theme/innovation-policy
@@ -28,6 +28,8 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Champ]]"
   - "[[Total Factor Productivity]]"
+  - "[[Innovation-Driven Science-Technology Support System]]"
+  - "[[Epistemology]]"
   - "[[Horizontal Coordination]]"
   - "[[Variable]]"
   - "[[New Quality Productive Forces]]"
@@ -69,13 +71,14 @@ related_arguments:
   - "[[Argument_Zhao_Li_2026_EDR]]"
   - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
   - "[[Argument_Zhao_Liu_2026_EDR]]"
+  - "[[Argument_Ren_2026_EDR]]"
   - "[[Argument_Liu_Qiu_2026_JECNUES]]"
   - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
   - "[[Argument_Wei_2026_JSHE]]"
 confidence: high
 status: active
 created: 2026-06-12
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -167,6 +170,7 @@ updated: 2026-12-20
 > - **2026 — 跨国经济增长检验与 2035 预测** 研究拓展至 162 个国家 1995–2020 年面板数据，构建 24 项三级指标测度教育科技人才耦合协调度，实证检验其经由[[Total Factor Productivity|全要素生产率]]促进经济增长的作用机制、收入组异质性，并对 2021–2035 年演进趋势开展[[Grey Prediction Model|GM(1,1)]]预测。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]
 > - **2026 — “资源支撑—协同转化—产出效能”测度与政策[[Natural Experiment|准自然实验]]** 研究引入中间转化维度构建 15 项二级指标体系，采用[[Entropy Weight Method|熵权法]]测算 2016—2023 年中国省级面板（年均增速 16.97%），并以[[Strengthening Basic Disciplines Program|强基计划]]为准自然实验开展[[Difference-in-Differences|双重差分]]因果识别。[[Argument_He_Zhang_Wang_2026_EduEcon|(何勤等, 2026)]]
 > - **2026 — 中国式现代化赋能与经济增长质量调节** 研究基于 2017—2022 年中国 31 个省份面板数据，运用客观熵权法与[[Coupling Coordination Model|耦合协调模型]]测度一体化水平，检验其对中国式现代化的双向[[Fixed-Effect Model|固定效应]]净效应、全要素生产率正向调节作用及四大区域异质性。[[Argument_Zhao_Liu_2026_EDR|(赵红霞和刘畅, 2026)]]
+> - **2026 — [[Innovation-Driven Science-Technology Support System|创新牵引的科技支撑体系]]三维架构** [[Argument_Ren_2026_EDR|任少波 (2026)]]从[[Epistemology|认识论]]视角拆解教育、科技、人才一体融通的[[Innovation-Driven Science-Technology Support System|创新牵引科技支撑体系]]，构建人才—平台—资金—文化四要素、政企校三元结构与五维运行机制的分析框架。[[Argument_Ren_2026_EDR|(任少波, 2026)]]
 
 ---
 
@@ -226,3 +230,4 @@ updated: 2026-12-20
 > - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 基于 2012—2022 年省级面板数据对比二元与三元协同模式，证实教育科技人才一体化对新质生产力的促进作用优于任一二元协调且在研究生层次增益最强。
 > - [[Argument_Zhao_Liu_2026_EDR|赵红霞和刘畅 (2026)]] — 基于 2017—2022 年中国 31 个省份面板数据测算一体化与中国式现代化指数，证实一体化正向促进中国式现代化（双向固定效应系数 0.297），并揭示经济增长质量的正向调节与东强中次西东北不显著的区域异质性。
 > - [[Argument_Wei_2026_JSHE|魏韵等 (2026)]] — 运用锚定相关解释模型分析 31 个省份“十五五”规划纲要中的教育科技人才政策主题，揭示全要素显著分化、教育枢纽功能偏弱以及均衡度与经济水平非线性反差三重特征。
+> - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出以人才、平台、资金、文化为要素，政府、企业、高校三元结构分工及五维运行机制为支撑的创新牵引科技支撑体系，阐明高等教育通过“会创造”转型支撑科技自立自强的现实通路。

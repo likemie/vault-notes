@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 31
+fact_related_count: 32
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Academic Medical Center]]"
   - "[[Construct]]"
   - "[[Research Translation]]"
+  - "[[Open Science]]"
   - "[[Paradigm]]"
 related_theories: []
 related_methods:
@@ -67,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 ---
@@ -165,7 +166,7 @@ updated: 2026-12-19
 > |:-----|:-----|:-----|
 > | [[Clinical Trial]] | Concept | ClinicalTrials.gov 监管与收录的核心科学研究形态与医学实践[[Construct\|构念]]。 |
 > | [[Research Translation]] | Concept | 临床试验数据库是衡量基础研究向临床医疗转化效率最核心的下游制度节点。 |
-> | [[Preregistration]] | Concept | 平台依托强制性预注册机制，成为科学界推行开放科学预注册最成熟的制度范例。 |
+> | [[Preregistration]] | Concept | 平台依托强制性预注册机制，成为科学界推行[[Open Science\|开放科学]]预注册最成熟的制度范例。 |
 > | [[Data Infrastructure]] | Concept | ClinicalTrials.gov 构成现代全球生物医学与医疗健康领域的公共实证数据基础设施。 |
 > | [[Randomised Controlled Trials]] | Method | 平台登记的介入性临床试验核心方法论设计形态，为医疗有效性评估提供金标准样本。 |
 > | [[Record Linkage]] | Method | 科学学研究通过文本解析与 NCT 识别号，将临床试验与文献库、资助项目实现跨源链接。 |

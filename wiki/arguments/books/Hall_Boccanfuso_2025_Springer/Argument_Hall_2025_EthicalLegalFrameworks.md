@@ -27,6 +27,7 @@ related_concepts:
   - "[[Guest Authorship]]"
   - "[[Author Contribution Disclosures]]"
   - "[[Technology Transfer Office]]"
+  - "[[Open Science]]"
   - "[[Operationalization]]"
   - "[[Strategic Compliance]]"
 related_theories:
@@ -48,14 +49,14 @@ sources:
 part_of: "[[Hall_Boccanfuso_2025_Springer]]"
 status: draft
 created: 2026-06-04
-updated: 2026-12-19
+updated: 2026-12-21
 subtype: book-chapter
 publication_type: book
 title: "Argument_Hall_2025_EthicalLegalFrameworks"
 argument_key: "Argument_Hall_2025_EthicalLegalFrameworks"
 argument_display_title: "Ethical relationships, legal frameworks, and agreements"
 argument_kind: "book"
-argument_related_count: 27
+argument_related_count: 28
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
@@ -221,7 +222,7 @@ citation_aliases:
 >
 > 这四个问题的共同伦理基础是**披露与知情同意（disclosure and informed consent）**。一个典型案例是：如果大学教授同时是某初创企业的创始人，而该初创企业希望获得大学与另一家公司共同开发的知识产权的许可——此时披露创造者的双重身份并获得各方的知情同意是避免利益冲突和后续诉讼的前提。
 
-> [!warning] 数据政策：开放科学与专有保护的冲突
+> [!warning] 数据政策：[[Open Science|开放科学]]与专有保护的冲突
 > 大学和企业在"机构拥有研究数据"这一点上是一致的，但动机不同：大学需要连续性（尤其是学生不断更替时数据的保留和传承），企业认识到数据的战略商业价值。冲突出现在数据共享端——大学的开放科学政策鼓励甚至要求数据公开以支持复制和推进研究，联邦赞助方也可能强制要求数据共享。产业赞助方则可能需要将数据作为专有资产保护。协议必须在数据收集之前就明确规定：哪些数据可以被公开、何时公开、以什么形式公开(p.268)。
 
 > [!warning] 透明性原则与公开宣传

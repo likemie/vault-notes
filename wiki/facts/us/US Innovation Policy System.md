@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 14
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -22,6 +22,7 @@ tags:
   - theme/university-industry-collaboration
 related_concepts:
   - "[[Total Factor Productivity]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Innovation Hub]]"
   - "[[Technology Transfer Office]]"
   - "[[Research Translation]]"
@@ -43,7 +44,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-06-05
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 > [!info] 背景
@@ -58,7 +59,7 @@ updated: 2026-10-22
 
 ---
 
-> [!example] 区域创新平台与跨领域创新体系
+> [!example] 区域[[Science and Technology Innovation Platform|创新平台]]与跨领域创新体系
 > - **区域科技中心** 在32个州和波多黎各设立31个区域科技中心，每个中心最高可获得7500万美元联邦资金支持。75%选址在小城市，推动创新资源从硅谷、西雅图、波士顿等核心区域向全国扩散（p.35）
 > - **微电子共享区域[[Innovation Hub\|创新中心]]** 国防部投入2.38亿美元专项资金，建立8个中心，整合雷神、波音、IBM、英特尔和南加利福尼亚大学等100余家成员单位（p.35）
 > - **国家实验室** 17个国家实验室中有12个同时开展2个以上学科方向研究，采用"基础研究—技术开发—工程实现"全链条创新模式，成功实现核聚变重复点火等重大突破（p.35）

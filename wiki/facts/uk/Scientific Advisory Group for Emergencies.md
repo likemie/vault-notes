@@ -12,7 +12,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 30
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -31,13 +31,16 @@ related_concepts:
   - "[[Scientific Uncertainty]]"
   - "[[Dialogue in Education]]"
   - "[[Hypothesis]]"
+  - "[[Open Science]]"
   - "[[Scientific Literacy]]"
   - "[[Paradigm]]"
   - "[[Discourse]]"
   - "[[Research Utilization]]"
+  - "[[Implementation Science]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Moral Sidestep]]"
   - "[[Big Science]]"
+  - "[[Social Economy]]"
   - "[[Conflict of Interest in Research]]"
   - "[[Institutional Displacement]]"
   - "[[Metascience]]"
@@ -65,7 +68,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-04
-updated: 2026-11-02
+updated: 2026-12-21
 ---
 
 ---
@@ -106,7 +109,7 @@ updated: 2026-11-02
 > - **流行病学传播建模与情景推演** SPI-M 等子工作组为病毒基本传染数（$R_0$）、感染重症率、重症监护病房（ICU）峰值负荷及不同封控强度下的超额死亡曲线提供数学建模与定量仿真。
 > - **行为科学洞察与公众遵从度评估** SPI-B 针对佩戴口罩、居家隔离、手部卫生及疫苗接种意愿等公共政策干预提供行为心理学可行性分析与沟通策略建议。
 > - **科学共识声明与不确定性报告** 定期就争议性科学议题（如气溶胶传播机制、无症状感染比例、病毒变异逃逸风险）向内阁发布高度凝练的技术共识备忘录。
-> - **开放科学与透明度数据档案库** 随着透明化改革深化，[[Sage]] 定期向公众全面解密全部会议纪要、支撑性工作论文、独立专家名单以及底层建模代码，成为全球最透明的危机科学咨询公开数字档案之一。
+> - **[[Open Science|开放科学]]与透明度数据档案库** 随着透明化改革深化，[[Sage]] 定期向公众全面解密全部会议纪要、支撑性工作论文、独立专家名单以及底层建模代码，成为全球最透明的危机科学咨询公开数字档案之一。
 
 > [!citation-card] 官方职责宣言与参谋准则
 > 官方运作指引中明确界定了 SAGE 科学参谋与政府政治裁决之间的清晰职能界限：
@@ -145,9 +148,9 @@ updated: 2026-11-02
 
 > [!critique] 外部学术质询与元研究反思（议会特别调查与历史反思）
 > - **议会科技委员会对 SAGE 运作机制的深度质询（UK Parliament, 2021; Gough, 2020）** 英国下议院科学与技术特别委员会就疫情期间科技支撑能力启动的专项调查揭示了三大深层治理盲区：
->   1. **顾问遴选与学科代表性严重失衡** SAGE 在创设初期缺乏公开透明的委员遴选标准，学科背景过度偏向传统流行病学建模与临床医学，严重忽视了实施科学（Implementation Science）、社会学、组织管理与基层教育学者，导致早期疫情防控与校园复课建议严重脱离基层落地现实（Gough, 2020）；
+>   1. **顾问遴选与学科代表性严重失衡** SAGE 在创设初期缺乏公开透明的委员遴选标准，学科背景过度偏向传统流行病学建模与临床医学，严重忽视了[[Implementation Science|实施科学]]（Implementation Science）、社会学、组织管理与基层教育学者，导致早期疫情防控与校园复课建议严重脱离基层落地现实（Gough, 2020）；
 >   2. **决策转化黑箱与政治推诿** 科学顾问的推论究竟在内阁讨论中何时被采纳、何时被篡改或驳回缺乏[[Audit Trail\|审计追踪]]，导致[[Evidence-Based Policy-Making|循证决策]]过程在行政权力面前极易沦为道德侧步（[[Moral Sidestep]]）与修辞粉饰；
->   3. **终极因果影响后验追踪全面缺位** 国家投入巨额资源维系庞[[Big Science|大科学]]咨询网络，但对于被采纳或被否决的顾问建议究竟在多大程度上减缓了病毒传播、挽救了生命，或造成了何种次生社会经济代价，始终缺乏制度化的因果后验评估（[[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022, p. 157]]）。
+>   3. **终极因果影响后验追踪全面缺位** 国家投入巨额资源维系庞[[Big Science|大科学]]咨询网络，但对于被采纳或被否决的顾问建议究竟在多大程度上减缓了病毒传播、挽救了生命，或造成了何种次生[[Social Economy|社会经济]]代价，始终缺乏制度化的因果后验评估（[[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022, p. 157]]）。
 > - **狂牛病（BSE）危机的历史镜鉴（Hinchliffe, 2001）** 1990 年代英国暴发的牛脑海绵状病（BSE）公共卫生危机中，官方科学顾问委员会同样暴露出类似弊病：专家遴选缺乏显性标准、潜在利益冲突（[[Conflict of Interest in Research]]）未予披露，审议过程高度保密，且顾问机构将科学上极不确定的早期推断包装为“食用英国牛肉绝对安全”的虚假政治确定性（Hinchliffe, 2001，引自 Chapter 7 案例）。这一历史重演表明，若缺乏对顾问机构本身的元评估机制，应急咨询极易蜕变为政治危机推诿的护身符。
 > - **科学咨询机构评价真空与[[Institutional Displacement|制度替代]]选择（Gough, 2020; [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022]]）** [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022, pp. 150–151)]]尖锐指出，各国政府在建立高级别特设科学咨询委员会时，普遍缺乏清晰的合理性论证——政府获取科学证据并非仅有组建临时专家小组一途，完全可以通过常设学术学会（Academic Societies）与政府内部专业研究分析师网络（Government Research Analysts）达成同等乃至更具长效性的实证支撑。然而现实中，这些专门委员会不仅缺乏自我有效性评价框架，更是普遍处于元研究（[[Metascience|Research on Research]] Use）的监控盲区（Box 7.6, p. 157）。
 

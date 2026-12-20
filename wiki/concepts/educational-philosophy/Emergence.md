@@ -103,7 +103,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -293,6 +293,7 @@ updated: 2026-12-20
 > | [[Complexity Theory]] | 理论 | 涌现概念的理论母体，提供非线性动力学与自组织演化模型。 |
 > | [[Binary-Gated Growth Dynamics]] | 理论 | 将拔尖创新人才涌现刻画为五类关键成长条件跨越阈值后的协同生成机制。[[Argument_Wu_Li_2026_EDR\|(务凯和李永鑫, 2026)]] |
 > | [[Scientific Creativity]] | 概念 | 科学创造力作为支持性学术生态系统的系统涌现属性。 |
+> | [[Creative Literacy]] | 概念 | 基础教育阶段在具身行动与情境互动中以生成涌现方式形成的实践性创新素养。 |
 > | [[Collective Intelligence]] | 概念 | 去中心化微观引证决策汇聚涌现的宏观学术共识形态。 |
 > | [[Interpretive Paradigm]] | 概念 | 自然主义质性范式以理论扎根与设计的动态涌现为核心承诺。 |
 > | [[Generative Artificial Intelligence]] | 概念 | 万亿参数规模跨越临界阈值时自组织涌现的通用认知智能。 |
@@ -310,3 +311,4 @@ updated: 2026-12-20
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 将科学创造力界定为依托支持性学术生态系统的系统涌现属性，论证宏观资助分配与长周期评价对微观创造力涌现的决定性作用。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 依据[[Critical Realism|批判实在论]]论证社会结构与人类能动性的涌现特征，说明教育开放系统为何无法通过封闭实验隔离单一因果变量（p. 113）。
 > - [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]] — 基于复杂适应系统与二值门控成长动力学阐明拔尖创新人才在开放生态中的相变涌现逻辑，论证生态冗余与非功利机制对守护创新涌现前提的必然性。
+> - [[Argument_Zhang_Xiao_2026_EDR|张良和肖昕 (2026)]] — 将生成涌现确立为实践取向[[Creative Literacy|创新素养]]的三大特征之一，指出创新素养在日常创新性学习实践中自组织生成，难以通过预设指标线性再制（pp. 103, 107）。

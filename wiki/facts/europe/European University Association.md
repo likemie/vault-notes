@@ -9,7 +9,7 @@ subtype: organization
 region: europe
 fact_region: "europe"
 fact_kind: "organization"
-fact_related_count: 21
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -26,13 +26,15 @@ related_concepts:
   - "[[Grandes Ecoles]]"
   - "[[Categorical Funding]]"
   - "[[Academic Freedom]]"
+  - "[[Open Science]]"
   - "[[Research Universities]]"
   - "[[Europe of Knowledge]]"
   - "[[Global Regionalisms]]"
 related_theories: []
 related_methods:
   - "[[Peer Debriefing]]"
-related_instruments: []
+related_instruments:
+  - "[[Epistemological Understanding Assessment]]"
 related_persons: []
 related_facts:
   - "[[Bologna Process]]"
@@ -44,22 +46,22 @@ related_facts:
   - "[[E4 Group]]"
   - "[[European Association for Quality Assurance in Higher Education]]"
   - "[[European Standards and Guidelines]]"
+  - "[[National Education]]"
   - "[[ASEAN University Network]]"
   - "[[ASEAN]]"
-  - "[[National Education]]"
 related_arguments:
   - "[[Argument_Chou_2017_PolSoc]]"
   - "[[Argument_Dang_2017_ORE]]"
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
 
 > [!claim] 核心定位
-> 欧洲大学协会（European University Association, EUA）是欧洲覆盖范围最广的大学自发性独立代表组织；代表 48 个国家的 800 余所大学及各成员国全国性[[Grandes Ecoles|大学校]]长会议，作为[[Bologna Process|博洛尼亚进程]]后续行动组（[[Bologna Follow-Up Group|BFUG]]）的法定咨询成员与[[European Commission|欧盟委员会]]的核心政策伙伴，在维护大学办学自主权、参与构建欧洲高等教育区（EHEA）与[[European Research Area|欧洲研究区]]（ERA）政策议程中充当基石性学术代言机构。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 147–148, 151)]]
+> 欧洲大学协会（European University Association, [[Epistemological Understanding Assessment|EUA]]）是欧洲覆盖范围最广的大学自发性独立代表组织；代表 48 个国家的 800 余所大学及各成员国全国性[[Grandes Ecoles|大学校]]长会议，作为[[Bologna Process|博洛尼亚进程]]后续行动组（[[Bologna Follow-Up Group|BFUG]]）的法定咨询成员与[[European Commission|欧盟委员会]]的核心政策伙伴，在维护大学办学自主权、参与构建欧洲高等教育区（EHEA）与[[European Research Area|欧洲研究区]]（ERA）政策议程中充当基石性学术代言机构。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 147–148, 151)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2001 年 3 月在西班牙萨拉曼卡大会上由欧洲大学校长常设会议（CRE，可追溯至 1955 年）与[[EU|欧洲联盟]]大学校长会议联合会正式合并创立，常设总部设于比利时布鲁塞尔。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 147–148)]]
@@ -89,7 +91,7 @@ updated: 2026-11-19
 >   拓展全欧大学自主权实证评估，深度介入欧盟科研创新议程与资历互认机制建设。
 >
 >   - **2011** 研制并发布“欧洲大学自主权记分卡”（University Autonomy Scorecard），建立涵盖组织、财务、人事与学术四大维度的量化评估体系。
->   - **2020 年代** 推动开放科学、数字化转型及[[European Universities Initiative|欧洲大学联盟]]倡议的实践落地。
+>   - **2020 年代** 推动[[Open Science|开放科学]]、数字化转型及[[European Universities Initiative|欧洲大学联盟]]倡议的实践落地。
 
 ---
 
@@ -112,7 +114,7 @@ updated: 2026-11-19
 > - **欧洲高等教育质保标准参与研制** 作为“[[E4 Group|E4 集团]]”（EUA、[[European Association for Quality Assurance in Higher Education|ENQA]]、EURASHE、ESU）核心发起方，联合制定《欧洲高等教育区质量保障标准与指南》（[[European Standards and Guidelines|ESG]]）。
 
 > [!citation-card] 欧洲大学协会关于博洛尼亚进程与防范同质化的声明
-> 欧洲大学协会官方声明指出：博洛尼亚进程的目标在于促进体系间可比互通，避免强推国民教育体系的刚性趋同。欧洲学界对“趋同协调”一词怀有深层戒备，主张捍卫各院校自主探索与特色创新的制度空间。[[Argument_Dang_2017_ORE|(Dang, 2017, p. 11)]]
+> 欧洲大学协会官方声明指出：博洛尼亚进程的目标在于促进体系间可比互通，避免强推[[National Education|国民教育]]体系的刚性趋同。欧洲学界对“趋同协调”一词怀有深层戒备，主张捍卫各院校自主探索与特色创新的制度空间。[[Argument_Dang_2017_ORE|(Dang, 2017, p. 11)]]
 >
 > *The Bologna Process does not aim to harmonise national education systems... European actors remain cautious of harmonisation as it may imply conformity to rigid central rules and diminish institutional initiative.*
 

@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: "estonia"
 person_region: "estonia"
-person_related_count: 27
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 31
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1974"
 died: ""
 lifespan: "1974–至今"
@@ -29,9 +29,11 @@ related_concepts:
   - "[[Lead-and-Learn Paradigm]]"
   - "[[Grand Challenges]]"
   - "[[Market Failure]]"
+  - "[[Learning Strategies]]"
   - "[[Open-Mindedness]]"
   - "[[Social Engagement]]"
   - "[[Bureaucracy]]"
+  - "[[Disruptive Innovation]]"
   - "[[Public Value]]"
   - "[[Cognitive Deskilling]]"
   - "[[Feedback]]"
@@ -41,9 +43,11 @@ related_concepts:
   - "[[Complexity Paradox]]"
   - "[[Directionality of Innovation]]"
 related_theories:
+  - "[[Developmental State]]"
   - "[[Evolutionary Economics]]"
   - "[[Technological Trajectories]]"
   - "[[Three Generations of Mission-Oriented Policy]]"
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Cost-Benefit Analysis]]"
 related_instruments: []
@@ -59,18 +63,18 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-03
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 爱沙尼亚裔公共治理与创新经济学学者，伦敦大学学院（University College London, UCL）创新与公共目的研究所（Institute for Innovation and Public Purpose, IIPP）公共治理与技术转型教授、副所长，曾任塔林理工大学（TalTech）公共管理与创新政策系主任。
-> - **核心角色** 在[[Public Dynamic Capabilities|公共部门动态能力]]、发展型国家演进、[[Mission-Oriented Innovation Policy|使命导向创新政策]]与演化公共行政学网络中承担基础理论构建功能，系统推动[[Evolutionary Economics|演化经济学]]与[[Max Weber|马克斯·韦伯]]（Max Weber）科层能力传统的深度综合。
+> - **核心角色** 在[[Public Dynamic Capabilities|公共部门动态能力]]、[[Developmental State|发展型国家]]演进、[[Mission-Oriented Innovation Policy|使命导向创新政策]]与演化公共行政学网络中承担基础理论构建功能，系统推动[[Evolutionary Economics|演化经济学]]与[[Max Weber|马克斯·韦伯]]（Max Weber）科层能力传统的深度综合。
 > - **代表贡献** 与玛丽安娜·[[Mariana Mazzucato|马祖卡托]]（Mariana Mazzucato）共同开创[[Public Dynamic Capabilities|公共部门动态能力]]理论；系统构建使命导向政策的三代演进理论；提出超越[[New Public Management|新公共管理]]（New Public Management, NPM）狭隘效率观的[[Lead-and-Learn Paradigm|引领与学习范式]]。
 
 > [!citation-card] 21世纪使命导向创新政策与公共动态能力定位
-> 应对21世纪的[[Grand Challenges|重大挑战]]，创新政策必须从既有的支持与衡量方法（寻找[[Market Failure|市场失灵]]、用扶持工具修补并衡量其影响）转向引领与学习方法（运用多样化政策工具开辟与塑造具有[[Open-Mindedness|开放性]]影响视野的市场，并通过广泛的社会参与和协调实现组织学习）。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 797–798)]]
+> 应对21世纪的[[Grand Challenges|重大挑战]]，创新政策必须从既有的支持与衡量方法（寻找[[Market Failure|市场失灵]]、用扶持工具修补并衡量其影响）转向引领与[[Learning Strategies|学习方法]]（运用多样化政策工具开辟与塑造具有[[Open-Mindedness|开放性]]影响视野的市场，并通过广泛的社会参与和协调实现组织学习）。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 797–798)]]
 >
 > *To tackle the grand challenges of the 21st century, innovation policy needs to shift from the existing support-and-measure approach (find market failure; fix it with a support instrument; and measure the impact) to innovation policy to lead-and-learn approach (create and shape markets with variety of policy instruments with open-ended impact horizons, and learn through wider [[Social Engagement]] and coordination).*
 
@@ -85,7 +89,7 @@ updated: 2026-11-03
 
 > [!work-line] 主要著作
 > - **2018 — *[[Mission-Oriented Innovation Policy]] and Dynamic Capabilities in the Public Sector*** 系统梳理使命导向创新政策的百年演变历程，将[[Joseph Schumpeter|熊彼特]]企业动态能力与韦伯式国家能力相综合，奠定[[Public Dynamic Capabilities|公共部门动态能力]]的三层分析构架。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 787–801)]]
-> - **2019 — *Innovation [[Bureaucracy]]: How Governments Successfully Support Innovation*** 深入剖析公共机构在支持颠覆性创新时如何实现组织重构与敏捷学习，论述创新官僚制的结构形态。
+> - **2019 — *Innovation [[Bureaucracy]]: How Governments Successfully Support Innovation*** 深入剖析公共机构在支持[[Disruptive Innovation|颠覆性创新]]时如何实现组织重构与敏捷学习，论述创新官僚制的结构形态。
 > - **2023 — *How to Make an Entrepreneurial State: Why Innovation Needs Bureaucracy*** 进一步探讨现代国家如何通过内部技术专业化与能力建设重塑[[Public Value|公共价值]]。
 
 ---
@@ -122,4 +126,4 @@ updated: 2026-11-03
 > | [[Three Generations of Mission-Oriented Policy]] | 理论 | 提出骆驼、狮子与儿童三代使命政策演进模型。 |
 > | [[Lead-and-Learn Paradigm]] | 概念 | 提出替代传统“支持与衡量”的公共政策引领与学习[[Paradigm\|范式]]。 |
 > | [[Complexity Paradox]] | 概念 | 剖析现代公共政策面临的越复杂越割裂之协调困境。 |
-> | [[Directionality of Innovation]] | 概念 | 论述创新从数量与速率向规范方向性倾斜的制度逻辑。 |
+> | [[Directionality of Innovation]] | 概念 | 论述创新从数量与速率向规范方向性倾斜的[[Institutional Logics\|制度逻辑]]。 |

@@ -38,6 +38,8 @@ related_concepts:
   - "[[Construct]]"
   - "[[Independent Variable]]"
   - "[[Research Scope]]"
+  - "[[Disruptive Innovation]]"
+  - "[[Motivation Crowding-Out Effect]]"
   - "[[Early-Career Researchers]]"
   - "[[Domain Specificity]]"
   - "[[Big Science]]"
@@ -67,14 +69,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-03
-updated: 2026-11-20
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Chen_2025_HSSC"
 argument_key: "Argument_Chen_2025_HSSC"
 argument_display_title: "Hot streaks and disruptiveness in the career of scientists: is there an association between both phenomena? Humanities and Social Sciences Communications, 12, Article 1424"
 argument_kind: "journal-article"
-argument_related_count: 37
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -237,7 +239,7 @@ issuing_organization: ""
 > [!evidence-grid] 爆发期起始时序随机性与年龄无偏证据
 > - **起始年资覆盖完整生涯** 学术爆发期起始时机（`start_hot_period`）平均处于入行后第 13.09 年（标准差 8.34 年），跨度从入行第 1 年延续至第 82 年。
 > - **生涯节点与增量无关** 爆发期起始占比（`start_time_hot`）和结束占比（`end_time_hot`）与颠覆度增量均无统计学显著关联。
-> - **经验确证随机理论模型** 经验证据确证颠覆性突破在全生涯时序上的降临不受生理年龄垄断，支持了[[Constant-Probability-of-Success Model|成功恒定概率模型]]（Simonton, 1997, 2004）与[[Random Impact Rule|随机影响规律]]（[[Argument_Sinatra_2016_Science|Sinatra et al., 2016]]）在颠覆性创新中的解释力。
+> - **经验确证随机理论模型** 经验证据确证颠覆性突破在全生涯时序上的降临不受生理年龄垄断，支持了[[Constant-Probability-of-Success Model|成功恒定概率模型]]（Simonton, 1997, 2004）与[[Random Impact Rule|随机影响规律]]（[[Argument_Sinatra_2016_Science|Sinatra et al., 2016]]）在[[Disruptive Innovation|颠覆性创新]]中的解释力。
 
 > [!figure]- 图7：爆发期特征（长度、起始时间比例、结束时间比例）与颠覆度增量关系
 > ![](https://img.mylikemie.icu/sources/Chen_2025_HSSC/figures/Chen_2025_HSSC_Fig7_Ddiff_Hot_Streak_Characteristics.jpg)
@@ -293,7 +295,7 @@ issuing_organization: ""
 >
 > **模型说明** 括号内为稳健[[Standard Error|标准误]]；*** $p < .001$, ** $p < .01$, * $p < .05$。模型 1 与模型 2 基于原始 $D_5$ 因变量，由于数值高度聚集于 0 附近导致系数绝对值偏小；模型 3 采用百分位标准化拉开梯度；主模型（模型 4）采用无参考分母的 $D_{noR}^5$ 变体，模型解释力达 $R^2 = 0.822$；模型 5 为算术求和加总对照模型。
 
-> [!sub-claim] 2. 爆发期内发表常规高引成果对颠覆度产生净挤出效应
+> [!sub-claim] 2. 爆发期内发表常规高引成果对颠覆度产生净[[Motivation Crowding-Out Effect|挤出效应]]
 
 > [!case] 单篇成果属性对阶段颠覆度增量的边际贡献情境测算
 > 基于主模型（模型 4）测算单篇成果的微观边际贡献：当学者在特定生涯阶段增发一篇具备相应特征的成果时，各回归变量联动变化对总体颠覆度增量 $D_{diff}$ 的综合影响分解如下：

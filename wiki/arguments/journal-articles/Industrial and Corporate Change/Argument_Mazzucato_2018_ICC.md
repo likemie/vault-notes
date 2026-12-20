@@ -24,6 +24,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Market Shaping and Creating]]"
   - "[[Picking the Willing]]"
+  - "[[Horizontal Coordination]]"
   - "[[Dynamic Assessment]]"
   - "[[Innovation Policy Paradigms]]"
   - "[[Grand Challenges]]"
@@ -33,6 +34,9 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Network Governance]]"
   - "[[Alienation]]"
+  - "[[Social Economy]]"
+  - "[[Disruptive Innovation]]"
+  - "[[Student Attitude]]"
   - "[[Reflexivity]]"
   - "[[Patient Capital]]"
   - "[[Valley of Death]]"
@@ -68,6 +72,7 @@ related_facts:
   - "[[KfW]]"
   - "[[National Aeronautics and Space Administration]]"
   - "[[Achieve]]"
+  - "[[AIMS Programme]]"
 related_arguments:
   - "[[Argument_Kattel_Mazzucato_2018_ICC]]"
 sources:
@@ -75,17 +80,17 @@ sources:
 part_of:
 status: draft
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Mazzucato_2018_ICC"
 argument_key: "Argument_Mazzucato_2018_ICC"
 argument_display_title: "Mission-oriented innovation policies: challenges and opportunities"
 argument_kind: "journal-article"
-argument_related_count: 45
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 ---
 ---
 
@@ -93,7 +98,7 @@ argument_related_color: "#dbeafe"
 > 面对21世纪日益严峻的气候变化、人口老龄化、公共卫生危机与包容性增长难题等重大社会挑战，传统基于新古典福利经济学弥补[[Market Failure|市场失灵]]的科技与产业政策在理论解释力与政策工具箱上均陷入困境；公共部门应如何超越消极的拉平赛道与事后补贴思维，构建一套能够主动引导创新方向、塑造并共同创造全新市场、包容探索试错且实现风险与收益对称共享的新一代[[Mission-Oriented Innovation Policy|使命导向型创新政策]]治理[[Paradigm|范式]]？
 
 > [!claim] 核心主张
-> 马里亚纳·[[Mariana Mazzucato|马祖卡托]]（Mariana Mazzucato）指出，经济创新不仅关乎增长的速率，更关乎发展的方向；应对21世纪复杂的重大社会挑战，要求公共政策彻底从被动的市场修复者转变为主动的[[Market Shaping and Creating|市场塑造]]与共创者。公共机构应以重大社会挑战为导向[[Picking the Willing|挑选意愿者]]（Picking the willing），拉动全经济范围内的跨部门协同投资，依托涵盖战略路径、组织能力、[[Dynamic Assessment|动态评估]]与风险收益共享（Routes, Organizations, Assessment, Risks and rewards, ROAR）的 ROAR [[Analytic Framework|分析框架]]重构政策工具箱，并严格依据五大实施标准将宏大社会挑战转化为自下而上的多元探索项目组合。
+> 马里亚纳·[[Mariana Mazzucato|马祖卡托]]（Mariana Mazzucato）指出，经济创新不仅关乎增长的速率，更关乎发展的方向；应对21世纪复杂的重大社会挑战，要求公共政策彻底从被动的市场修复者转变为主动的[[Market Shaping and Creating|市场塑造]]与共创者。公共机构应以重大社会挑战为导向[[Picking the Willing|挑选意愿者]]（Picking the willing），拉动全经济范围内的[[Horizontal Coordination|跨部门协同]]投资，依托涵盖战略路径、组织能力、[[Dynamic Assessment|动态评估]]与风险收益共享（Routes, Organizations, Assessment, Risks and rewards, ROAR）的 ROAR [[Analytic Framework|分析框架]]重构政策工具箱，并严格依据五大实施标准将宏大社会挑战转化为自下而上的多元探索项目组合。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 现代国家[[Innovation Policy Paradigms|创新政策范式]]、公共研发与产业资助机构的治理机制、公私合作契约设计，以及重大社会技术系统转型（如德国能源转型规划、[[EU|欧盟]][[Horizon Europe Missions|地平线欧洲战略使命]]）。
@@ -177,7 +182,7 @@ argument_related_color: "#dbeafe"
 > [!feature] 现代使命导向政策的四大治理准则
 > - **精准界定的战略挑战** 任务目标必须足够具体清晰，以便设立明确的中期里程碑、可交付成果与动态问责机制，防止因治理目标过于宽泛而沦为行政空话或被既得利益集团俘获。
 > - **组合式项目管理** 创新具有内生的高度不确定性，使命不可押注于单一孤立项目，而必须构建差[[Alienation|异化]]的研发（Research and Development, R&D）与创新项目组合，坦然接纳探索失败并建立在实践中学习的反思机制。
-> - **全经济跨部门投资** 使命必须拉动全经济范围内的跨行业、跨主体投资，吸纳公共部门、私营企业、学术界与第三部门共同攻关，而非局限于单一产业。
+> - **全经济跨部门投资** 使命必须拉动全经济范围内的跨行业、跨主体投资，吸纳公共部门、私营企业、学术界与[[Social Economy|第三部门]]共同攻关，而非局限于单一产业。
 > - **协同联动的政策工具** 将宏观战略优先级转化为各级公共机构切实可行的具体政策工具，并在不同公共部门之间建立明确的战略分工、协调与监测机制。
 
 ---
@@ -201,7 +206,7 @@ argument_related_color: "#dbeafe"
 
 > [!concept-lens] 市场塑造与公共引领的理论逻辑
 > - **对象** 摆脱以弥补外部性为唯一正当性的新古典被动修补观，将国家重新定位为主动开辟技术疆界与产业前景的前瞻引领者。
-> - **机制** 公共部门通过早期战略投资承担颠覆性创新的极端不确定性，向市场释放明确的发展方向信号，从而大幅提升企业对新兴市场商业化回报的稳定预期。
+> - **机制** 公共部门通过早期战略投资承担[[Disruptive Innovation|颠覆性创新]]的极端不确定性，向市场释放明确的发展方向信号，从而大幅提升企业对新兴市场商业化回报的稳定预期。
 > - **效应** 彻底打破“国家投资必然挤出私人投资”的传统教条，通过公共资本早期引领实现对私人部门后续投资的战略“挤入”（Crowding in）。
 
 > [!feature] 经典使命型机构的主动市场创造法定职责
@@ -210,7 +215,7 @@ argument_related_color: "#dbeafe"
 > - **[[National Institutes of Health|NIH]]** 探索关于生命系统本质与行为的基础知识，并应用这些知识来增进健康、延长寿命、减少疾病与残障。
 
 > [!tension] 市场修复与市场塑造共创范式的根本对质
-> - **市场修复范式（新古典视角）** 假定自由市场天然具有最优配置能力，政策目标是抚平摩擦；依靠事前与事后的静态[[Cost-Benefit Analysis|成本收益分析]]（Cost-Benefit Analysis, CBA），对国家干预持保守防范态度，严防对私人资本的挤出。
+> - **市场修复范式（新古典视角）** 假定自由市场天然具有最优配置能力，政策目标是抚平摩擦；依靠事前与事后的静态[[Cost-Benefit Analysis|成本收益分析]]（Cost-Benefit Analysis, CBA），对国家干预持保守防范[[Student Attitude|态度]]，严防对私人资本的挤出。
 > - **市场塑造范式（演化与使命视角）** 主张市场是由公共与私人力量共同演化建构的制度形态；政策目标是开辟全新[[Technological Trajectories|技术轨道]]并创造[[Public Value|公共价值]]（Public Value）；依靠全流程动态监测与[[Reflexivity|反思性]]评估，通过国家早期引领实现对私人资本的战略挤入。
 
 > [!case] 英国广播公司（BBC）对创意产业生态的市场塑造
@@ -331,7 +336,7 @@ argument_related_color: "#dbeafe"
 > [!citation-card] [[Market Shaping and Creating|市场塑造]]超越市场修补
 > 使命导向政策体现了一种比单纯修补更为积极主动的政策取向。这要求公共机构有责任主动塑造和创造市场与系统，而不仅仅是修复它们；创造财富，而不仅仅是重新分配财富。在[[Market Failure|市场失灵]]框架下，事前分析旨在估算成本收益，事后分析验证是否有效修复；相反，在主动共创市场的使命框架下，需要在创新政策全过程中建立持续且动态的监测与评估。[[Public Value|公共价值]]的概念成为了比公共品更有用的术语，因为使命可以在整个价值链上带来变革，而不局限于正负外部性存在的狭隘领域。
 >
-> *And yet missions exemplify a more proactive approach to policy than fixing suggests. It has required public organizations to be responsible for actively shaping and creating markets and systems, not just fixing them, and for creating wealth, not just redistributing it. In a market failure framework, ex ante analysis aims to estimate benefits and costs (including those associated with government failures), while ex post analysis seeks to verify whether the estimates were correct and the market failure successfully addressed. In contrast, a mission-oriented framework, which actively cocreates new markets, requires continuous and dynamic monitoring and evaluation throughout the innovation policy process. The notion of public value becomes a more useful term than a public good, since missions may be transformative across the entire value chain and not be limited to narrow areas where positive and negative externalities exist.*
+> *And yet missions exemplify a more proactive approach to policy than fixing suggests. It has required public organizations to be responsible for actively shaping and creating markets and systems, not just fixing them, and for creating wealth, not just redistributing it. In a market failure framework, ex ante analysis [[AIMS Programme|aims]] to estimate benefits and costs (including those associated with government failures), while ex post analysis seeks to verify whether the estimates were correct and the market failure successfully addressed. In contrast, a mission-oriented framework, which actively cocreates new markets, requires continuous and dynamic monitoring and evaluation throughout the innovation policy process. The notion of public value becomes a more useful term than a public good, since missions may be transformative across the entire value chain and not be limited to narrow areas where positive and negative externalities exist.*
 
 > [!citation-card] 风险分担与公共回报共享机制
 > 如果公共资金在早期创新中确实承担了公共风险投资的功能，那么完全有理由主张其回报应当与实际承担的风险相匹配。在进行下游投资时，政府可以借鉴风险投资家的组合管理策略，在整个风险空间中构建投资组合，使较低风险的投资收益能够弥补较高风险投资的失败损失。如果要求公共部门弥补私人风投不愿进入早期创新的缺口，那么公共部门至少应该能够像私人风投一样从成功中获益。

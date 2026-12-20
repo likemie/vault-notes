@@ -8,7 +8,7 @@ aliases:
 summary: "由国际同行方法学专家组研制的系统综述与元分析优先报告条目清单，包含27项核心核查条目与四阶段文献流转图，为证据综合提供从数据库检索、去重、初筛、全文合格性审阅到最终纳入全流程的方法学透明度与报告合规性标准。"
 type: instrument
 instrument_type: checklist
-instrument_related_count: 48
+instrument_related_count: 49
 instrument_related_level: 4
 instrument_related_stars: "💎⭐"
 instrument_related_color: "#e5e7eb"
@@ -52,6 +52,7 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[Variable]]"
   - "[[Adjunct Aids]]"
+  - "[[Open Science]]"
   - "[[School Leadership]]"
   - "[[Research Utilization]]"
   - "[[Higher-Order Thinking Skills]]"
@@ -94,7 +95,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-25
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -166,7 +167,7 @@ updated: 2026-12-18
 > | **Item 24** | [[Preregistration\|预注册]]与方案获取（Registration & Protocol） | 报告综述在 PROSPERO 等平台的预注册编号与公开协议网址 | 防范研究者在看到数据后随意篡改分析计划 |
 > | **Item 25** | 资助与支持（Support） | 明确披露研究资助方及其在综述构思、执行与撰写过程中的角色 | 防范资助方学术干预与商业利益冲突 |
 > | **Item 26** | 利益冲突声明（Competing Interests） | 明确声明全体研究团队成员是否存在与本综述主题相关的财务或非财务利益冲突 | 切断利益绑定导致的学术倾向性偏倚 |
-> | **Item 27** | 数据与代码共享（Availability of Materials） | 说明原始提取数据矩阵、分析脚本代码及[[Adjunct Aids\|辅助材料]]的公开获取途径 | 落实完全开放科学与证据可计算复现 |
+> | **Item 27** | 数据与代码共享（Availability of Materials） | 说明原始提取数据矩阵、分析脚本代码及[[Adjunct Aids\|辅助材料]]的公开获取途径 | 落实完全[[Open Science\|开放科学]]与证据可计算复现 |
 
 > [!proc] PRISMA 四阶段标准流转程序
 > 1. **识别阶段（Identification）** 确定检索关键词布尔组合，跨中英文核心数据库检索并记录各库命中篇数，汇入文献管理软件完成自动与人工去重。

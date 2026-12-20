@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Knowledge Bank]]"
   - "[[Knowledge Management]]"
+  - "[[Open Science]]"
   - "[[Discourse]]"
   - "[[Data Infrastructure]]"
   - "[[Document]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-23
-updated: 2026-12-03
+updated: 2026-12-21
 ---
 
 # Development Economics Vice Presidency
@@ -96,7 +97,7 @@ updated: 2026-12-03
 >   - **1996** 深度参与全行[[Knowledge Management|知识管理]]系统重构，设立专题研究计划。
 >   - **2006** 年度受资助科研课题总数达到 285 项的历史峰值。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 5)]]
 >
-> - **2010–至今** **开放科学与数字化智库转型期**
+> - **2010–至今** **[[Open Science|开放科学]]与数字化智库转型期**
 >
 >   启动开放知识与开放数据改革，全面打通与[[Open Knowledge Repository|开放知识库]]及[[EdStats|教育统计查询系统]]的底层链接，统筹向非[[OECD|经合组织]]国家赠阅学术期刊，巩固跨国学术引领地位。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 4, 7)]]
 >

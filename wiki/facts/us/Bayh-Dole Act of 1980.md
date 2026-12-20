@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 44
+fact_related_count: 46
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Technology Transfer Office]]"
   - "[[University-Industry Collaboration]]"
   - "[[Public-Private Partnership]]"
+  - "[[Open Science]]"
   - "[[Industry Affiliate Program]]"
   - "[[Institutional Review Board]]"
   - "[[Clinical Trial]]"
@@ -52,6 +53,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Fred Block]]"
+  - "[[Theodore Schultz]]"
   - "[[Ben Levin]]"
 related_facts:
   - "[[United States Congress]]"
@@ -76,7 +78,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-26
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -145,7 +147,7 @@ updated: 2026-12-08
 
 > [!tension]- 联盟结构与制度冲突
 >
-> | 维度 | 商业化推动联盟（产学共赢派） | 公共利益捍卫联盟（学术自治与开放科学派） |
+> | 维度 | 商业化推动联盟（产学共赢派） | 公共利益捍卫联盟（学术自治与[[Open Science\|开放科学]]派） |
 > |:---|:---|:---|
 > | **核心行动者** | 研究型大学 TTO、[[Industry Affiliate Program\|产业联盟]]（AUTM、[[University Industry Demonstration Partnership\|UIDP]]）、风险投资机构、生物医药与微电子跨国企业 | 开放科学倡导者、科学社会学家、消费者健康保护组织、传统基础学科教授 |
 > | **资源基础** | 雄厚产业研发资本、法定排他性专利垄断权、高效的商业化游说网络 | 学术同行评议权威、公共舆论、[[Institutional Review Board\|伦理审查委员会]]、反垄断法学者 |
@@ -187,7 +189,7 @@ updated: 2026-12-08
 > > [!axis] 公共财政伦理：半市场安排与“双重收费”指责
 > > 批评者质疑该法案制造了“风险由公共承担、利润由私人占有”的系统性不公。
 > >
-> > - **舒尔茨-克[[Ben Levin|莱文]]等学者（[[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al., 2017]]）** 揭示了法案背后[[Academic Capitalism|学术资本主义]]的深层张力：由纳税人出资支撑的科研成果，最终通过专利垄断转化为大学和跨国公司的私有利润；学术界演变为一个通过专利交易进行资产增殖的“半市场”。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 800–801)]]
+> > - **[[Theodore Schultz|舒尔茨]]-克[[Ben Levin|莱文]]等学者（[[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al., 2017]]）** 揭示了法案背后[[Academic Capitalism|学术资本主义]]的深层张力：由纳税人出资支撑的科研成果，最终通过专利垄断转化为大学和跨国公司的私有利润；学术界演变为一个通过专利交易进行资产增殖的“半市场”。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 800–801)]]
 > > - **[[Fred Block|布洛克]]（[[Argument_Block_2008_PS|Block, 2008]]）** 进一步指出，法案推动的知识产权私有化加剧了“公帑资助研发、私人垄断暴利”的体制断裂；以抗癌药紫杉醇（Taxol）为例，[[National Institutes of Health|NIH]] 承担了关键早期研发却仅获 3500 万美元版税，而联邦医疗保险 Medicare 单独支付了逾 5 亿美元；更严峻的是，排他性专利将知识[[Alienation|异化]]为虚构商品，导致科研机构间因防范侵权而不敢协同，反向阻碍了技术突破。[[Argument_Block_2008_PS|(Block, 2008, pp. 195–197)]]
 > > - **立法捍卫者** 强调若无独家专利保护的超额垄断利润激励，任何商业资本都不会承担将实验室小样推进为安全药品的数亿美元后续临床中试成本，最终受害的依然是缺乏有效疗法的公众。
 >

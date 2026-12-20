@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 36
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Democratic Education]]"
   - "[[Neoliberalism]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Open Science]]"
   - "[[Intellectual Capital]]"
   - "[[Academic Freedom]]"
   - "[[University-Industry Collaboration]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -146,7 +147,7 @@ updated: 2026-12-12
 > > [!axis] 知识属性的经济界定：公共物品还是市场专有资产？
 > > 争论的核心在于知识在数字化时代究竟应维持作为人类共同遗产的非排他公共品，还是强化知识产权保护以激励企业投资。
 > >
-> > - **开放科学与公共知识倡导者** 担忧过度强调[[Intellectual Capital|知识资本]]化与专利保护会阻碍[[Academic Freedom|学术自由]]与南方国家的科技追赶。
+> > - **[[Open Science|开放科学]]与公共知识倡导者** 担忧过度强调[[Intellectual Capital|知识资本]]化与专利保护会阻碍[[Academic Freedom|学术自由]]与南方国家的科技追赶。
 > > - **福雷与创新经济学者** 论证知识兼具累积性与正外部性，政策的艺术在于设计精妙的“知识池”与[[University-Industry Collaboration|产学合作]]机制，在激励私人研发与促进公共溢出之间达成动态平衡。
 >
 > > [!axis] 教育目标的工具化重构：适应劳动力市场还是培育完整人？

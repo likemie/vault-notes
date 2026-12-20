@@ -9,10 +9,10 @@ aliases:
 summary: "指具有跨周期长远投资视野、高风险耐受力且不以短期流动性套利为目的的战略性金融资本；多由公共开发银行与国家使命机构供给，是支撑深度科技跨越死亡之谷、三代使命演化与实现重大社会转型突破的核心金融支柱"
 type: concept
 domain: "economics"
-related_count: 57
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/finance
   - theme/innovation
@@ -20,6 +20,7 @@ tags:
   - theme/economic-development
   - science-policy
 related_concepts:
+  - "[[Sovereign Wealth Funds]]"
   - "[[Valley of Death]]"
   - "[[Market Shaping and Creating]]"
   - "[[Big Science]]"
@@ -42,6 +43,7 @@ related_concepts:
   - "[[Complexity Paradox]]"
   - "[[Non-dilutive Funding]]"
   - "[[Picking the Willing]]"
+  - "[[Disruptive Innovation]]"
   - "[[Cognitive Deskilling]]"
   - "[[Alienation]]"
   - "[[Variable]]"
@@ -78,6 +80,7 @@ related_arguments:
   - "[[Argument_OxfordUIDP_2019_UIPartnerships]]"
   - "[[Argument_NSTC_2024_MicroelectronicsResearch]]"
   - "[[Argument_Macher_1998_CMR]]"
+  - "[[Argument_Ren_2026_EDR]]"
 related_methods:
   - "[[Cost-Benefit Analysis]]"
   - "[[Effect Size]]"
@@ -91,7 +94,7 @@ updated: 2026-12-21
 ---
 
 > [!def] Patient Capital
-> **耐心资本（Patient Capital / Patient Finance）** 是指以长期价值创造、产业基础能力培育和重大社会技术转型为目标，具备跨越经济与技术周期（通常为 10 至 20 年）的长远投资视野、对高度技术与市场不确定性具有强耐受力，且不以短期流动性套利或快速股权退出为首要诉求的战略性金融资本。它主要由公共开发银行（Public Development Banks, PDBs）、国家战略投资基金、主权财富基金以及具有公共使命导向的研发资助机构供给，是支撑深度科技（Deep Tech）跨越[[Valley of Death|死亡之谷]]与推动三代使命政策演化的核心金融支柱。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 807–809)]]; [[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–790)]]
+> **耐心资本（Patient Capital / Patient Finance）** 是指以长期价值创造、产业基础能力培育和重大社会技术转型为目标，具备跨越经济与技术周期（通常为 10 至 20 年）的长远投资视野、对高度技术与市场不确定性具有强耐受力，且不以短期流动性套利或快速股权退出为首要诉求的战略性金融资本。它主要由公共开发银行（Public Development Banks, PDBs）、国家战略投资基金、[[Sovereign Wealth Funds|主权财富基金]]以及具有公共使命导向的研发资助机构供给，是支撑深度科技（Deep Tech）跨越[[Valley of Death|死亡之谷]]与推动三代使命政策演化的核心金融支柱。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 807–809)]]; [[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–790)]]
 
 > [!concept-lens] 概念透镜
 > - **微观金融视阈** 克服传统金融资本在投资回收期（Payback Period）上的时间短视，包容前沿科技探索中的高频失败与试错。
@@ -243,7 +246,7 @@ updated: 2026-12-21
 > > 争论耐心资本配置应当遵循微观合规与防错审计，还是建立容许早期探索失败的学习机制。
 > >
 > > - **新公共管理派** 坚持严格的事前[[Cost-Benefit Analysis|成本收益分析]]（CBA）与防错问责。
-> > - **[[Public Dynamic Capabilities|公共动态能力]]派** 指出颠覆性创新充满根本不确定性，必须在组织层面构建容错实验平台，以动态能力驱动自适应组织学习。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 790–798)]]
+> > - **[[Public Dynamic Capabilities|公共动态能力]]派** 指出[[Disruptive Innovation|颠覆性创新]]充满根本不确定性，必须在组织层面构建容错实验平台，以动态能力驱动自适应组织学习。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 790–798)]]
 
 > [!warning] 适用局限与能力边界
 > - **公共组织专业能力门槛** 耐心资本的高效运作依赖公共机构内部高水平的产业研判团队与公私谈判能力；若缺乏内部专才培养并过度依赖外部咨询，极易陷入[[Cognitive Deskilling|去技能化]]陷阱。

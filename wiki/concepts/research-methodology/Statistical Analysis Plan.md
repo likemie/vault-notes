@@ -8,7 +8,7 @@ aliases:
 summary: "在试验数据收集或解盲前由独立评估团队预先制定并公开发布的详尽技术法典，硬性锁定主要模型、协变量、集群校正与敏感性分析规则，是根除数据钓鱼与消解模型依赖性的制度基石"
 type: concept
 domain: "research-methodology"
-related_count: 37
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Variable]]"
   - "[[Intentionality]]"
+  - "[[Open Science]]"
   - "[[Causality]]"
   - "[[Evaluator Independence]]"
   - "[[Model Dependency]]"
@@ -43,6 +44,7 @@ related_methods:
   - "[[Intraclass Correlation Coefficient]]"
   - "[[Hierarchical Linear Model]]"
   - "[[Pre-test and Post-test]]"
+  - "[[Robust Standard Error]]"
   - "[[Stratified Sampling]]"
   - "[[Meta-meta-analysis]]"
   - "[[Randomised Controlled Trials]]"
@@ -66,13 +68,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Statistical Analysis Plan
-> 统计分析计划（Statistical Analysis Plan，简称 SAP）指在实证试验实施、数据采集或双盲解密之前，由独立评估团队预先起草、经同行评审并公开发布的技术性刚性规范文件（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 51–52]]）。它详尽规定了主要因果结局的精确数学模型、协[[Variable\|变量]]纳入标准、多层集群[[Standard Error\|标准误]]校正规程、缺失数据处理算法、依从性分析（[[Intentionality|意向性]]治疗分析 ITT 与[[Complier Average Causal Effect\|依从者平均因果效应]] CACE）以及辅助性敏感性检验范围。SAP 是将开放科学规范落到实处的关键法典，旨在彻底杜绝研究者在看到数据后挑选显著结果的数据钓鱼（Data Dredging）行为。
+> 统计分析计划（Statistical Analysis Plan，简称 SAP）指在实证试验实施、数据采集或双盲解密之前，由独立评估团队预先起草、经同行评审并公开发布的技术性刚性规范文件（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 51–52]]）。它详尽规定了主要因果结局的精确数学模型、协[[Variable\|变量]]纳入标准、多层集群[[Standard Error\|标准误]]校正规程、缺失数据处理算法、依从性分析（[[Intentionality|意向性]]治疗分析 ITT 与[[Complier Average Causal Effect\|依从者平均因果效应]] CACE）以及辅助性敏感性检验范围。SAP 是将[[Open Science|开放科学]]规范落到实处的关键法典，旨在彻底杜绝研究者在看到数据后挑选显著结果的数据钓鱼（Data Dredging）行为。
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向量化[[Causality\|因果推断]]中的“技术契约”，将分析自由度在前置阶段予以制度化剥离。
@@ -104,7 +106,7 @@ updated: 2026-12-16
 > [!feature] 核心要素
 > - **主效应回归模型形式化（Primary Model Equation）** 用明确的数学公式锁定因果估计方程（例如：指定两级[[Hierarchical Linear Model\|分层线性模型]]、固定斜率与随机截距、[[Dependent Variable\|因变量]]标准化方式及 Hedges' $g$ 计算分母）。
 > - **协[[Variable\|变量]]前置刚性列表（Pre-specified Covariates）** 逐一明确纳入主模型的控制变量名称与测量来源（如强制纳入英国 NPD 统考基线[[Pre-test and Post-test\|前测]]成绩），严禁在看到回归结果后随意增删控制变量。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 52)]]
-> - **层级群聚与[[Standard Error\|标准误]]估计准则（Clustering Standard Errors）** 明确设定如何校正学校或班级层级的[[Intraclass Correlation Coefficient\|组内相关系数]]（ICC），指定采用 Huber-White 聚类稳健标准误还是全贝叶斯[[Stratified Sampling\|分层抽样]]。
+> - **层级群聚与[[Standard Error\|标准误]]估计准则（Clustering Standard Errors）** 明确设定如何校正学校或班级层级的[[Intraclass Correlation Coefficient\|组内相关系数]]（ICC），指定采用 Huber-White 聚类[[Robust Standard Error|稳健标准误]]还是全贝叶斯[[Stratified Sampling\|分层抽样]]。
 > - **缺失数据诊断与敏感性规程（Missing Data Protocols）** 预先规定当[[Attrition\|样本流失]]率超过特定阈值时，采取何种缺失机制假设（MCAR, MAR, MNAR）并执行多重插补或界限分析（Bounds Analysis）。
 > - **偏离记录与备案透明度（Protocol Deviation Reporting）** 明确若在实际分析中因不可抗力必须偏离 SAP 时，必须在最终报告中设立专门章节详述偏离理由，并同时报告原 SAP 模型的基准结果。
 

@@ -8,7 +8,7 @@ aliases:
 summary: "由 Noémi Révai (2020) 在 OECD 提出的知识动力学模型，旨在修复证据动员与教育创新长期割裂的断层，将知识动员重塑为面向教学难题解决与创新的知识创生全流程。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Conatus]]"
   - "[[International Education]]"
+  - "[[Disruptive Innovation]]"
   - "[[Implementation Fidelity]]"
   - "[[Heterogeneity]]"
   - "[[School Enquiry Cycle]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-12'
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -131,7 +132,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 概念演变
-> - **2010s — 创新扩散与[[Evidence-Based Education\|循证教育]]的长期平行动线** [[International Education\|国际教育]]界一方面热衷于各类以设计思维、技术赋能为代表的“颠覆式创新”，另一方面大力推行“什么有效”的严格[[Randomised Controlled Trials\|随机对照试验]]评估，两者处于长期缺乏对话的互斥状态。
+> - **2010s — 创新扩散与[[Evidence-Based Education\|循证教育]]的长期平行动线** [[International Education\|国际教育]]界一方面热衷于各类以设计思维、技术赋能为代表的“[[Disruptive Innovation|颠覆式创新]]”，另一方面大力推行“什么有效”的严格[[Randomised Controlled Trials\|随机对照试验]]评估，两者处于长期缺乏对话的互斥状态。
 > - **2020 — Révai 在 [[OECD]] 提出知识动力学模型** Noémi Révai 发表 OECD 教育工作文章，通过对教师专业知识网络与案例的大规模梳理，正式提出融汇证据中介与创新循环的证据-创新知识动力学模型。
 > - **2022 — [[OECD]] [[Knowledge Mobilisation\|知识动员]]模型前沿审视中的理论升华** [[Argument_Torres_2022_KMModels\|Torres (2022b)]] 在全书第二章将该模型确立为克服宏观动员模型“功能人为割裂”与“忽视非学术知识”的两大前沿微观支柱之一，呼吁未来全系统生态模型必须以证据与创新深度共生为轴心进行重构。
 

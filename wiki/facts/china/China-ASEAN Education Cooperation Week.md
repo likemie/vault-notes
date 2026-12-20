@@ -10,7 +10,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 10
+fact_related_count: 11
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[People-to-People Connectivity]]"
   - "[[Study Abroad]]"
   - "[[Transnational Education]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Strategic Partnership]]"
   - "[[New Quality Productive Forces]]"
 related_theories: []
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -69,7 +70,7 @@ updated: 2026-11-11
 > - **干预措施** 举办教育部长圆桌会议、国际产教融合论坛、职业技能大赛、来华留学生创新创业大赛以及院校合作签约洽谈会。
 > - **实施控制** 设立常设秘书处，建立年度主题轮值机制、项目签约成果追踪库与[[Transnational Education|跨国教育]]合作联盟评估机制。
 
-> [!citation-card] 愿景引领下的多边教育创新平台
+> [!citation-card] 愿景引领下的多边教育[[Science and Technology Innovation Platform|创新平台]]
 > 《中国—东盟战略伙伴关系2030年愿景》特别强调，要通过中国—东盟教育交流周等平台加强教育创新与学术交流，深化双方在数字技能培养、产教融合以及高技能人才联合培育领域的实质合作。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, p. 288)]]
 >
 > *'China-ASEAN [[Strategic Partnership]] Vision 2030' places emphasis on 'strengthening educational innovation and academic exchanges through the China-ASEAN Education Cooperation Week and other platforms.'*

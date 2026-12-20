@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 24
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Social Regime]]"
   - "[[Technology Transfer]]"
+  - "[[Open Science]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Neoliberalism]]"
   - "[[Innovation Ecosystem]]"
@@ -53,7 +54,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-11-28
+updated: 2026-12-21
 ---
 
 ---
@@ -100,7 +101,7 @@ updated: 2026-11-28
 > [!influence-path] 影响路径
 > - **理论路径** 开创“[[Academic Capitalism|学术资本主义]]”理论，成为全球高等教育社会学、科学政策与政治经济学引用率最高的经典分析流派之一。
 > - **方法路径** 倡导深度微观案例调查、高校财务与专利数据审计相融洽的制度实证方法。
-> - **政策路径** 其对大学过度商业化与知识私有化的批判性反思，深刻启发了后续关于开放科学、大学公共利益使命的政策讨论。
+> - **政策路径** 其对大学过度商业化与知识私有化的批判性反思，深刻启发了后续关于[[Open Science|开放科学]]、大学公共利益使命的政策讨论。
 > - **跨国／跨领域传播** 学术资本主义理论被西欧、东亚及拉[[Philosophical Aesthetics|美学]]者广泛借用，成为分析全球大学公司化与国家[[Neoliberalism|新自由主义]]转型的核心武器。
 
 > [!evidence-grid-a] 相关研究索引

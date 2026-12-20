@@ -9,10 +9,10 @@ aliases:
 summary: "由 Roberta Sinatra、王大顺与 Albert-László Barabási (2016) 提出的科学学生涯规律理论；通过反事实生涯序列置换零模型，证实学者在生涯不同阶段产出最高影响力代表作的概率完全由发文生产力演进曲线所驱动，单篇成果影响力在发表序列中服从均匀随机分布，打破了青年期天赋创造力垄断重大科学突破的传统迷思。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 39
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 40
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theme/science-of-science
   - theme/scientific-career
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Metascience]]"
   - "[[Counterfactual]]"
   - "[[Scientific Productivity]]"
+  - "[[Disruptive Innovation]]"
   - "[[Emergence]]"
   - "[[Lost Winners]]"
   - "[[Early-Career Researchers]]"
@@ -67,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -95,7 +96,7 @@ updated: 2026-11-11
 > - **2018 — 《科学》全景综述确证发文生产力驱动机制（[[Argument_Fortunato_2018_Science|Fortunato et al., 2018]]）** [[Santo Fortunato|福图纳托]]等人在《科学》发文系统梳理科学学宏观规律，展示基于万名学者发表序列最高被引代表作位置的平坦直方图，确证重大突破在序列任意位次出现的先验概率完全均等，彻底打破年龄决定创造力衰退的传统假设。
 > - **2019 — 诺奖精英生存偏误的剥离** 李继文（Jiwen Li）等人在自然科研子刊揭示，诺贝尔奖因不可死后追授的制度属性导致早期获奖者更易被历史捕获；在剔除该特定选拔偏倚后，诺贝尔奖得主的其他重要成果同样严格符合随机影响法则。[[Argument_Wang_Barabasi_2021_Cambridge_Unit02|(Wang & Barabási, 2021, pp. 57–58)]]
 > - **2023 — 科学学生涯经验规律确立（[[Argument_Liu_2023_NHB|Liu et al., 2023]]）** 刘等人在《自然-人类行为》中将随机影响法则归纳为个体学术生涯的基准经验规律，论证重大创新突破在作品发表序列中服从均匀随机分布，最具影响力的代表作在学术生涯早期、中期或晚期出现的先验概率完全均等。[[Argument_Liu_2023_NHB|(Liu et al., 2023, p. 231)]]
-> - **2025 — 颠覆性创新时序分布检验与跨学科验证** [[Argument_Chen_2025_HSSC|Chen et al. (2025)]] 基于 19,152 位经济学家全生命周期数据，将随机影响规律从被引量扩展至[[Disruption Index|颠覆性指数]]（$D$），经验确证最高颠覆性成果在全生涯时序上的降临不受生理年龄垄断，进一步支持了随机影响法则对原创颠覆度极值[[Emergence|涌现]]时序的解释力。
+> - **2025 — [[Disruptive Innovation|颠覆性创新]]时序分布检验与跨学科验证** [[Argument_Chen_2025_HSSC|Chen et al. (2025)]] 基于 19,152 位经济学家全生命周期数据，将随机影响规律从被引量扩展至[[Disruption Index|颠覆性指数]]（$D$），经验确证最高颠覆性成果在全生涯时序上的降临不受生理年龄垄断，进一步支持了随机影响法则对原创颠覆度极值[[Emergence|涌现]]时序的解释力。
 
 ---
 

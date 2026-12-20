@@ -10,7 +10,7 @@ aliases:
 summary: "通过将既有不同知识领域或技术构件进行非传统重组而产生新构想的创新机制；在带来高学术影响概率的同时伴随着极高的产出方差与同行评审偏见，唯有深植于成熟常规知识之上的非典型组合方能系统性放大科学突破概率。"
 type: concept
 domain: "science-policy"
-related_count: 26
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -30,7 +30,9 @@ related_concepts:
   - "[[Novelty Paradox]]"
   - "[[Creativity]]"
   - "[[Knowledge Production]]"
+  - "[[Disruptive Innovation]]"
   - "[[Variable]]"
+  - "[[Typicality]]"
 related_theories:
   - "[[Knowledge Integration]]"
 related_methods:
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -156,7 +158,7 @@ updated: 2026-11-11
 > - **2016 — 基金申请与国家资助中的保守偏见证实** 布德罗与布罗姆汉姆等学者分别通过双盲实验与全量国家基金追踪，证实同行评审对高新颖性方案存在系统性打压。[[Argument_Wang_Barabasi_2021_Cambridge_Unit08|(Boudreau et al., 2016; Bromham et al., 2016; pp. 192–193)]]
 > - **2018 — Fortunato et al. 跨学科科学学[[Systematic Review|系统综述]]** 福图纳托等在《科学》发表科学学里程碑综述，系统确立“常规基底托底非常规重组”为兼顾创新冲击力与同行可接纳度的最优知识生产范式。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, p. 2)]]
 > - **2021 — 科学学生命力与新颖性悖论系统集成** [[Dashun Wang|王大顺]]与[[Albert-László Barabási|巴拉巴西]]系统总结组合新颖性动力学，将其确立为解析成果内生适应度与突破性科学涌现的核心构架。[[Argument_Wang_Barabasi_2021_Cambridge_Unit08|(Wang & Barabási, 2021, pp. 189–193)]]
-> - **2025 — 组合新颖性与颠覆性创新测度维度分流（[[Argument_Chen_2025_HSSC|Chen et al., 2025]]）** 陈等人在针对 21,271 名经济学家的生涯测度中，将参考文献异质重组的组合新颖性与基于后续引用割裂的颠覆性（[[Disruption Index|CD 指数]]）进行对照，实证揭示二者在爆发期演化中存在机制分离，新颖性重组侧重输入端概念嫁接，颠覆性则体现对前人成果的遮蔽效应。[[Argument_Chen_2025_HSSC|(Chen et al., 2025, pp. 2–3)]]
+> - **2025 — 组合新颖性与[[Disruptive Innovation|颠覆性创新]]测度维度分流（[[Argument_Chen_2025_HSSC|Chen et al., 2025]]）** 陈等人在针对 21,271 名经济学家的生涯测度中，将参考文献异质重组的组合新颖性与基于后续引用割裂的颠覆性（[[Disruption Index|CD 指数]]）进行对照，实证揭示二者在爆发期演化中存在机制分离，新颖性重组侧重输入端概念嫁接，颠覆性则体现对前人成果的遮蔽效应。[[Argument_Chen_2025_HSSC|(Chen et al., 2025, pp. 2–3)]]
 
 ---
 
@@ -186,7 +188,7 @@ updated: 2026-11-11
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Wang_Barabasi_2021_Cambridge_Unit08\|Uzzi et al. (2013)]] | [[Web of Science]] 收录的跨越全部科学门类的 1,790 万篇科技论著全量引文网络 | 随机置换度保持零模型对比与标准化 $z$ 分数测算 | 中位数常规性与第 10 百分位数非典型性 | 兼具高常规基底与微量非典型期刊引证对的论著，成为本领域前 1% 高引成果的超额命中概率达到普通成果的 2.1 倍（超额倍率 > 2.0x） | $p < .001$ | 确立了适度新颖性架构在全域科学文献中的普适有效性 |
+> | [[Argument_Wang_Barabasi_2021_Cambridge_Unit08\|Uzzi et al. (2013)]] | [[Web of Science]] 收录的跨越全部科学门类的 1,790 万篇科技论著全量引文网络 | 随机置换度保持零模型对比与标准化 $z$ 分数测算 | 中位数常规性与第 10 百分位数非[[Typicality\|典型性]] | 兼具高常规基底与微量非典型期刊引证对的论著，成为本领域前 1% 高引成果的超额命中概率达到普通成果的 2.1 倍（超额倍率 > 2.0x） | $p < .001$ | 确立了适度新颖性架构在全域科学文献中的普适有效性 |
 
 ---
 

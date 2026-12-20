@@ -8,7 +8,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 21
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -20,6 +20,7 @@ tags:
 - region/global
 - level/higher-ed
 related_concepts:
+  - "[[Disruptive Innovation]]"
   - "[[Grandes Ecoles]]"
   - "[[Instructional Design]]"
   - "[[Flipped Classrooms]]"
@@ -49,12 +50,12 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-07'
-updated: 2026-12-05
+updated: 2026-12-21
 ---
 
 ## 背景
 
-Minerva University 是一所全球性的营利性高等教育机构，由前 Snapfish CEO Ben Nelson 创立。其核心理念建立在对传统大学的根本性批评之上——Nelson 认为传统大学固守 18 世纪的学习实践，课程设置与 21 世纪的需求脱节，同时运营成本膨胀至不可持续的程度。Minerva 的创立背景是硅谷教育科技创业文化与既有高等教育体制之间的张力：一边是风险资本推动的"颠覆性创新"叙事，另一边是百年积淀的大学传统（Thompson & Parreira do Amaral, 2022, pp.2–3）。
+Minerva University 是一所全球性的营利性高等教育机构，由前 Snapfish CEO Ben Nelson 创立。其核心理念建立在对传统大学的根本性批评之上——Nelson 认为传统大学固守 18 世纪的学习实践，课程设置与 21 世纪的需求脱节，同时运营成本膨胀至不可持续的程度。Minerva 的创立背景是硅谷教育科技创业文化与既有高等教育体制之间的张力：一边是风险资本推动的"[[Disruptive Innovation|颠覆性创新]]"叙事，另一边是百年积淀的大学传统（Thompson & Parreira do Amaral, 2022, pp.2–3）。
 
 值得注意的是，项目的同名女神 Minerva 不仅是罗马智慧女神和诗人/教师的守护神——她同时也是战术战争（tactical warfare）的女神，且装饰了加利福尼亚州的大印章。这一命名的双重意涵——智慧与战术——暗示了 Minerva 项目的自我定位：既以知识传播为使命，又以战略性颠覆为手段([[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral, 2022, p.47]])。
 

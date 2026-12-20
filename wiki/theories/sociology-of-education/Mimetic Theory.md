@@ -10,7 +10,7 @@ aliases:
 summary: "由法国哲学家勒内·吉拉尔创立的文化人类学理论；提出人类欲望具有非自主的三角模仿结构（主体、榜样/中介者与客体），揭示了同侪群体间由模仿引发的从众竞争、同质化恶性内耗与替罪羊机制，对批判商业投机跟风、揭示模仿对颠覆性创新的致命毒性具有重要解释力。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 15
+theory_related_count: 17
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -26,6 +26,8 @@ tags:
   - theme/innovation
   - theme/engineering-mindset
 related_concepts:
+  - "[[Mimesis]]"
+  - "[[Disruptive Innovation]]"
   - "[[Reflexivity]]"
   - "[[Creativity]]"
   - "[[Enlightenment]]"
@@ -50,14 +52,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-14
+updated: 2026-12-21
 ---
 
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** 人类欲望的生成机制、群体内部的同侪模仿行为、同质化恶性竞争与从众心理的文化人类学根源。
-> - **理论问题** 为什么人类个体自以为独立自主的欲望和选择往往高度趋同，且极易在毫无本质差异的客体上引发剧烈的同侪争夺与内耗；真正的原创与颠覆性创新为何极为稀缺。
+> - **解释对象** 人类欲望的生成机制、群体内部的同侪[[Mimesis|模仿]]行为、同质化恶性竞争与从众心理的文化人类学根源。
+> - **理论问题** 为什么人类个体自以为独立自主的欲望和选择往往高度趋同，且极易在毫无本质差异的客体上引发剧烈的同侪争夺与内耗；真正的原创与[[Disruptive Innovation|颠覆性创新]]为何极为稀缺。
 > - **理论类型** 文化人类学、社会心理学与欲望发生学解释框架。
 > - **知识位置** 交叉于文学批评、精神分析学批判、文化人类学、创新经济学与技术哲学之间。
 

@@ -31,6 +31,7 @@ related_concepts:
   - "[[Mentorship]]"
   - "[[Professional Judgment]]"
   - "[[Entrepreneur in Residence]]"
+  - "[[Disruptive Innovation]]"
   - "[[Automaticity]]"
   - "[[Online Education]]"
   - "[[Innovation Hub]]"
@@ -72,17 +73,17 @@ sources:
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-05-29
-updated: 2026-12-19
+updated: 2026-12-21
 subtype: book-chapter
 publication_type: book
 title: "Argument_Gilison_Wilson_2025_UniversityStartups"
 argument_key: "Argument_Gilison_Wilson_2025_UniversityStartups"
 argument_display_title: "University-based startups and entrepreneurship: A practical guide for industry collaboration"
 argument_kind: "book"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#ede9fe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: "University-Industry Collaboration: Innovation at the Interface"
 year: 2025
 doi: ""
@@ -282,7 +283,7 @@ citation_aliases:
 
 ---
 
-22. 关于产业是否应该直接发起衍生企业，大学领导者对此有高度一致的反馈："产业直接发起衍生企业是扼杀真正颠覆性创新的必然方式"（the sure way to kill truly disruptive innovation is to have industry directly initiate startup and Spin-out creation at universities, p.148）。为什么？因为企业天然偏好"增量创新"而非"颠覆性创新"，前者可以在现有产品线和客户群中快速变现，后者会颠覆企业自己已有的业务。一项可以让全世界的课本都免费、个性化、实时更新的教育分发技术，对教育出版商来说是"威胁"而非"机遇"——如果出版商控制着衍生企业的方向，它会引导技术往"如何让课本卖得更贵"的方向走，而非"如何让课本变得不再需要"。
+22. 关于产业是否应该直接发起衍生企业，大学领导者对此有高度一致的反馈："产业直接发起衍生企业是扼杀真正[[Disruptive Innovation|颠覆性创新]]的必然方式"（the sure way to kill truly disruptive innovation is to have industry directly initiate startup and Spin-out creation at universities, p.148）。为什么？因为企业天然偏好"增量创新"而非"颠覆性创新"，前者可以在现有产品线和客户群中快速变现，后者会颠覆企业自己已有的业务。一项可以让全世界的课本都免费、个性化、实时更新的教育分发技术，对教育出版商来说是"威胁"而非"机遇"——如果出版商控制着衍生企业的方向，它会引导技术往"如何让课本卖得更贵"的方向走，而非"如何让课本变得不再需要"。
 
 ---
 

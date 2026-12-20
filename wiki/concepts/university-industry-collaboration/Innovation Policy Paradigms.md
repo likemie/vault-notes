@@ -11,7 +11,7 @@ aliases:
 summary: "Schot & Steinmueller（2018）与 Mazzucato（2018）等学者识别的创新政策三大范式——科学促增长（Frame 1）、国家创新系统（Frame 2）与变革转型（Frame 3），揭示了公共干预从弥补市场失灵到管理系统失灵再到主动进行市场塑造与方向性引导的递进演化逻辑"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 44
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Transformative System Failures]]"
   - "[[Grand Challenges]]"
   - "[[Picking the Willing]]"
+  - "[[Disruptive Innovation]]"
   - "[[Curiosity-Driven Research]]"
   - "[[Patient Capital]]"
 related_theories:
@@ -74,7 +75,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-27
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -148,7 +149,7 @@ updated: 2026-12-08
 > **[[Market Shaping and Creating|市场塑造]]范式与[[Public Value|公共价值]]重塑** 范式一与范式三在公共部门的角色定位与正当性来源上存在根本对立。
 
 > [!claim] Mazzucato, M.
-> **市场塑造转向命题** 传统范式一将国家视为消极的“市场修补者”（Market fixing），干预仅限于纠正外部性与降低企业研发成本；而范式三（[[Mission-Oriented Innovation Policy|使命导向创新政策]]）确立了国家作为“市场塑造与共创者”（Market shaping and creating）的主动角色。公共部门通过早期战略性前瞻投资承担颠覆性创新的极端不确定性，向全社会释放明确的发展预期，从而有效实现对私人资本后续跟进的战略“挤入”（Crowding in）。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–808)]]
+> **市场塑造转向命题** 传统范式一将国家视为消极的“市场修补者”（Market fixing），干预仅限于纠正外部性与降低企业研发成本；而范式三（[[Mission-Oriented Innovation Policy|使命导向创新政策]]）确立了国家作为“市场塑造与共创者”（Market shaping and creating）的主动角色。公共部门通过早期战略性前瞻投资承担[[Disruptive Innovation|颠覆性创新]]的极端不确定性，向全社会释放明确的发展预期，从而有效实现对私人资本后续跟进的战略“挤入”（Crowding in）。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–808)]]
 
 ---
 

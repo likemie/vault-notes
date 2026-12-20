@@ -46,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -149,6 +149,7 @@ updated: 2026-12-20
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Original Innovation Capability]] | 概念 | 拔尖创新人才区别于普通高分者的核心能力标志在于持续的原始创新能力。 |
+> | [[Creative Literacy]] | 概念 | 基础教育阶段创新人才早期培养的核心素养载体，在实践取向下于日常创新性学习中生成。 |
 > | [[Engineering-Oriented Cultivation Paradigm]] | 概念 | 现行以早期筛选和强化训练为主导、与拔尖创新人才成长规律存在张力的培养模式。 |
 > | [[Non-Utilitarian Orientation]] | 概念 | 维系拔尖创新人才持续涌现所需的开放生态、冗余、容错与负熵运行机制。 |
 > | [[Qian Xuesen's Question]] | 概念 | 集中拷问中国教育体系为何难以持续孕育拔尖创新人才的标志性问题命题。 |
@@ -163,3 +164,4 @@ updated: 2026-12-20
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026, pp. 42–53)]] — 从复杂适应系统与二值门控成长动力学视角系统阐释拔尖创新人才的涌现逻辑，论证非功利机制的必然性，并提出由“筛选精英”转向“守护成长”的四维制度重构方案。
+> - [[Argument_Zhang_Xiao_2026_EDR|张良和肖昕 (2026, pp. 96–109)]] — 从创新素养观视角反思基础教育早期培养中先学会创新再创新的实体逻辑，论证以“学用创一体化”与包容神经多样性生态支持拔尖创新人才涌现的路径。

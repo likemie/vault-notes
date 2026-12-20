@@ -10,7 +10,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Evidence Standards]]"
   - "[[Teaching Assistant]]"
   - "[[Response to Proven Instruction]]"
+  - "[[Open Science]]"
   - "[[Response to Intervention]]"
   - "[[Business as Usual]]"
   - "[[Teacher Qualifications]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -91,7 +92,7 @@ updated: 2026-11-11
 > [!dev-timeline] Pirate Math 发展历程
 > - **2008–2012 — 方案研发与基模先导试验** 范德堡大学 Fuchs 团队（Fuchs et al., 2008, 2010）针对小学二年级和三年级开展系列先导 [[Randomised Controlled Trials\|RCT]]，验证结合代数方程的基模教学法在消除应用题认知缺陷上的突破性成效。
 > - **2013–2018 — 助教实施效能验证与多中心复现** 团队由萨拉·鲍威尔（Sarah Powell）等学者主导推进，系统验证了低成本教学助教在无资深数学专业背景下，完全依照标准化操作脚本实施 Pirate Math 的高保真度与显著学业成效。
-> - **2019–至今 — 确立为 [[Every Student Succeeds Act\|ESSA]] 强证据基石与开放资源普及** 被斯莱文在桑代克奖演说中作为初等数学 Tier 3 助教个别辅导的旗舰案例列入[[Response to Proven Instruction\|循证干预反应]]（RTPI）框架，同时项目以开放科学模式公开发布全部教学材料与培训视频。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
+> - **2019–至今 — 确立为 [[Every Student Succeeds Act\|ESSA]] 强证据基石与开放资源普及** 被斯莱文在桑代克奖演说中作为初等数学 Tier 3 助教个别辅导的旗舰案例列入[[Response to Proven Instruction\|循证干预反应]]（RTPI）框架，同时项目以[[Open Science|开放科学]]模式公开发布全部教学材料与培训视频。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 
 ---
 

@@ -9,7 +9,7 @@ aliases:
 summary: "由 David 与 Arthur 提出、经 Pierson 扩展至制度分析的演化经济学与制度主义核心理论；阐明历史偶然事件在规模报酬递增、自我强化机制、网络外部性与高转换成本驱动下，如何将技术轨道、产业标准或组织制度锁定于特定均衡；在半导体与高教领域，揭示高校通过“教育即标准”将开源架构内生化为全球产业生态路径依赖的微观机制。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 48
+theory_related_count: 49
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Giant Component]]"
   - "[[Determinism]]"
+  - "[[Disruptive Innovation]]"
   - "[[Rule Ambiguity]]"
   - "[[Alienation]]"
   - "[[World Higher Education Center]]"
@@ -197,7 +198,7 @@ updated: 2026-12-21
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 具有显著网络外部性、强工具链依赖、高研发资产沉没与长人才培养周期的技术体系（如操作系统、处理器指令集、集成电路制造工艺），科学知识超图网络演化与跨学科探索壁垒，具有高转换成本的公共科研资助体制，以及包含严密法律契约与法定[[Counterpart Funds|配套资金]]的主权借贷与超国家发展援助治理。
 > - **成立条件** 存在多种可行竞争路径的开放初期；存在驱动正反馈扩增的自我强化机制；存在显著的技术迁移与重构成本。
-> - **解释不足** 容易陷入“历史[[Determinism|决定论]]”，低估产业主体的能动性创新、反垄断政策干预与颠覆性技术创新（Disruptive Innovation）对既有路径的解构与突破能力。
+> - **解释不足** 容易陷入“历史[[Determinism|决定论]]”，低估产业主体的能动性创新、反垄断政策干预与颠覆性技术创新（[[Disruptive Innovation]]）对既有路径的解构与突破能力。
 > - **转化困难** 历史偶然事件与微小分叉点的实证因果识别难度极高，难以完全排除早期技术方案在某些未被观测到的维度上确实具有效率优势的可能性。
 > - **不能直接推出** 不能仅凭技术存在历史延续性就直接判定系统陷入“次优低效锁定”；必须严格论证转换成本阻断更优技术采纳的经验证据。
 

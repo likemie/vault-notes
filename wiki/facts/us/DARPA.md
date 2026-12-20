@@ -12,7 +12,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 72
+fact_related_count: 73
 fact_related_level: 7
 fact_related_stars: "💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Strategic Autonomy]]"
   - "[[General Purpose Technology]]"
   - "[[Horizontal Coordination]]"
+  - "[[Disruptive Innovation]]"
   - "[[Technological Agnosticism]]"
   - "[[Mission-Oriented Innovation Policy]]"
   - "[[Hard Power]]"
@@ -109,7 +110,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-12-13
+updated: 2026-12-21
 ---
 
 ---
@@ -193,7 +194,7 @@ updated: 2026-12-13
 > > 使命政策的历史比较将 DARPA 列为第二代技术使命的代表。气候变化、公共健康与老龄化等社会挑战还涉及[[Horizontal Coordination|跨部门协调]]、公众参与和服务使用者反馈，需要发展相应的政策设计与学习能力。推广时应同时考察这些条件，不能仅凭项目经理授权和技术里程碑安排推定能够解决社会问题。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 794–796)]]
 >
 > > [!axis] 风险社会化 vs 收益私有化的分配失衡与历史健忘
-> > 批评公共资金承担了极早期颠覆性创新的绝大部分失败风险，而商业化超额利润与创新光环却完全归于私营巨头。
+> > 批评公共资金承担了极早期[[Disruptive Innovation|颠覆性创新]]的绝大部分失败风险，而商业化超额利润与创新光环却完全归于私营巨头。
 > >
 > > - **创新政治经济学派批评** [[Mariana Mazzucato|马祖卡托]]与卡普等指出，DARPA 和美国政府用纳税人资金开发了互联网、GPS 和微处理器等核心技术，而硅谷巨头将这些公共成果商业化后获得数万亿美元市值，却不仅通过避税逃避反哺公共财政，更患上[[Historical Amnesia|历史健忘症]]，在面临国家防卫义务时退缩并声称“技术无国界”，陷入[[Technological Agnosticism|技术不可知论]]。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 809–810)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 74–75)]]
 > > - **自由市场派辩护** 认为政府的职责仅在于提供国防公共品与早期基础研发，由私营企业完成商业化转化能最大化经济效率。

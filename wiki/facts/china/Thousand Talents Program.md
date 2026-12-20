@@ -10,7 +10,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -24,6 +24,7 @@ tags:
   - knowledge-transfer
   - higher-education
 related_concepts:
+  - "[[Brain Drain]]"
   - "[[Research Universities]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Paradigm]]"
@@ -34,6 +35,7 @@ related_concepts:
   - "[[Knowledge Transfer]]"
   - "[[Zhonghua Minzu]]"
   - "[[Discourse]]"
+  - "[[Open Science]]"
   - "[[Theoretical Perspective]]"
   - "[[Economic and Industrial Espionage]]"
   - "[[Asymmetric Brain Circulation]]"
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-10
-updated: 2026-11-02
+updated: 2026-12-21
 ---
 
 ---
@@ -67,7 +69,7 @@ updated: 2026-11-02
 > - **立项时间 / 周期** 2008 年底正式启动实施，至 2018 年后在国际地缘博弈背景下逐步淡出公开通报并转型为更隐蔽的海外引才机制。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]; [[Argument_Partaken_2022_Springer|(Partaken, 2022, p. 79)]]
 > - **发起方与资助机制** 由中央人才工作协调小组统筹，中组部会同人社部等多部委联合推进；设立专项财政资金，向全职引进学者提供百万元人民币级别的一次性补助与数千万元科研经费包，地方政府与依托高校院所按比例给予资金配套。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
 > - **覆盖范围与对象** 面向海外知名高校、科研机构与跨国企业，覆盖数学、物理、化学、生命科学、工程技术等关键前沿战略学科领域的高水平学者与技术领军人才。
-> - **核心问题导向** 破解改革开放后长期存在的智力外流困境，利用海外华人科学家社群积累的学术网络与尖端技术经验，实现从人才流失向人才回流（Brain Gain）的战略转变。[[Argument_Partaken_2022_Springer|(Partaken, 2022, p. 79)]]
+> - **核心问题导向** 破解改革开放后长期存在的[[Brain Drain|智力外流]]困境，利用海外华人科学家社群积累的学术网络与尖端技术经验，实现从人才流失向人才回流（Brain Gain）的战略转变。[[Argument_Partaken_2022_Springer|(Partaken, 2022, p. 79)]]
 
 ---
 
@@ -139,7 +141,7 @@ updated: 2026-11-02
 > > 探讨中美在千人计划与[[Knowledge Transfer|知识转移]]上的深度冲突根源。
 > >
 > > - **[[Argument_Partaken_2022_Springer|Partaken (2022)]]** 运用[[Analytic Framework|分析框架]]指出，千人计划在中美之间激发的[[Geopolitics of Knowledge|知识地缘政治]]危机根植于三种不可相互化约的冲突源：权力（中共与国家科技领导小组的自上而下动员）、资源（[[Made in China 2025|中国制造2025]]等尖端产业赶超战略）和意识形态（[[Zhonghua Minzu|中华民族]]复兴的中国梦[[Discourse|话语]]）（p. 79）。
-> > - **知识流动悖论与回冲效应** 过度依赖外向型技术吸纳可能导致悖论性结果：一方面引发守成大国的严厉出口管制与签证制裁，迫使国内转向内向型防守；另一方面在科技界引发严苛的利益冲突审查，损害了开放科学环境对全球创新要素的自发吸引力。[[Argument_Partaken_2022_Springer|(Partaken, 2022, p. 79)]]
+> > - **知识流动悖论与回冲效应** 过度依赖外向型技术吸纳可能导致悖论性结果：一方面引发守成大国的严厉出口管制与签证制裁，迫使国内转向内向型防守；另一方面在科技界引发严苛的利益冲突审查，损害了[[Open Science|开放科学]]环境对全球创新要素的自发吸引力。[[Argument_Partaken_2022_Springer|(Partaken, 2022, p. 79)]]
 
 > [!lessons] 经验教训与启示
 > - **强化跨国学术科研合规与透明披露** 跨境人才招募必须建立在严格遵守各国法律法规、知识产权归属协议以及全职/兼职利益冲突主动披露的基础之上，防范因制度灰色地带招致跨国法律制裁。

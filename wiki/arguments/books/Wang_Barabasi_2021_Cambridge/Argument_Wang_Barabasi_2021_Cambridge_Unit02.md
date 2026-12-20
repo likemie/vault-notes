@@ -11,7 +11,7 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit02"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit02"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 46
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Scientific Credit]]"
   - "[[Epistemology]]"
   - "[[Scientific Paradigm]]"
+  - "[[Disruptive Innovation]]"
   - "[[Heterogeneity]]"
   - "[[Learning Economy]]"
   - "[[Falsification]]"
@@ -86,7 +87,7 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-29"
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -262,7 +263,7 @@ updated: 2026-11-11
 > 2. **外部新锐全面涌入** 该细分领域外部的全新研究者开始大规模涌入，发表论著量实现井喷式增长。
 > 3. **卓越影响不成比例** 新进入者发表的论著获得了极高的学术影响力与高被引表现，且这些学者在人口统计上呈现显著的年轻化与局外人特征。
 >
-> 结合论著标题与摘要新词汇的计量分析证实，青年研究者尝试前沿新词与探索性课题的概率显著高于资深同行，且收获更高引文（Packalen & Bhattacharya, 2019, p. 50）。这确立了科学界的[[Goliath's Shadow|歌利亚阴影效应]]：权威在世时阻隔了外部竞争，领袖退场方释放出颠覆性创新的生态空间。
+> 结合论著标题与摘要新词汇的计量分析证实，青年研究者尝试前沿新词与探索性课题的概率显著高于资深同行，且收获更高引文（Packalen & Bhattacharya, 2019, p. 50）。这确立了科学界的[[Goliath's Shadow|歌利亚阴影效应]]：权威在世时阻隔了外部竞争，领袖退场方释放出[[Disruptive Innovation|颠覆性创新]]的生态空间。
 
 ---
 

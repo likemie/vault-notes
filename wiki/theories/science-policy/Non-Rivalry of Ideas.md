@@ -9,7 +9,7 @@ aliases:
 summary: "创新经济学与科学学核心理论，由 Paul Romer (1990) 在内生增长理论中奠定微观基础，并由王大顺与巴拉巴西 (Wang & Barabási, 2021) 拓展用于解释科学指数扩张的动力学机制；该理论主张科学思想具有非消耗性与非竞争性公共品属性，既有学术思想在被使用与传播过程中不仅不发生物理磨损与价值折旧，反而充当新假说繁衍母体，通过跨领域概念重组与范式重置持续开辟全新探索疆域，从根本上破解了传统物质生产要素的边际收益递减与科学增长饱和预言。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 21
+theory_related_count: 22
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Patent Citation]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Total Factor Productivity]]"
+  - "[[Disruptive Innovation]]"
 related_theories:
   - "[[New Growth Theory]]"
   - "[[Technological Trajectories]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -113,7 +114,7 @@ updated: 2026-11-11
 > - **[[Research Question|研究问题]]** 评估宏观科技发展是否存在停滞风险、判断科研资助应投向成熟技术轨道的渐进改良还是跨学科颠覆性新思想的培育。
 > - **分析对象与单位** 跨世纪全学科文献数据库、[[Patent Citation|专利引用]]网络、前沿[[Comparative Education as a Cross-Sectional Area|交叉学科]]演化轨迹及国家研发要素投入产出时间序列。
 > - **需要的材料** 学术出版物篇数、研究人员规模历史序列、学科分类词表演进记录以及研发支出与[[Total Factor Productivity|全要素生产率]]匹配数据。
-> - **解释目标** 揭示基础科学与工程技术在生产要素层面的本质差异，为国家中长期科技规划与基础研究颠覆性创新布局提供理论依据。
+> - **解释目标** 揭示基础科学与工程技术在生产要素层面的本质差异，为国家中长期科技规划与基础研究[[Disruptive Innovation|颠覆性创新]]布局提供理论依据。
 
 > [!theory-framework|notitle] 思想非消耗性假说分析维度与判读矩阵
 >

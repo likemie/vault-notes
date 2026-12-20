@@ -26,6 +26,8 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Pre-negotiated IP Rights]]"
   - "[[Innovation Hub]]"
+  - "[[Knowledge Spillover]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Literature Search]]"
   - "[[External Validity]]"
 related_theories:
@@ -54,14 +56,14 @@ sources:
 part_of: "[[Hall_Boccanfuso_2025_Springer]]"
 status: draft
 created: 2026-06-02
-updated: 2026-12-15
+updated: 2026-12-21
 subtype: book-chapter
 publication_type: book
 title: "Argument_Wolf_2025_InternationalResearchCollab"
 argument_key: "Argument_Wolf_2025_InternationalResearchCollab"
 argument_display_title: "International research collaborations between universities and industry"
 argument_kind: "book"
-argument_related_count: 31
+argument_related_count: 33
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
@@ -180,14 +182,14 @@ citation_aliases:
 > | **菲仕兰坎皮纳（FrieslandCampina）** 创新中心（瓦赫宁根大学） | 中等 | 2010 年起集中研发团队，含中试车间、体验中心和实验室 |
 > | **拜耳（Bayer）** 研究与创新中心（Bayer Research and Innovation Center, BRIC，毗邻麻省理工学院与哈佛大学博德研究所，Broad Institute of MIT and Harvard） | 较浅 | 非严格共同选址，但物理邻近性促进了十多年癌症疗法合作(pp.317–318) |
 >
-> 瓦赫宁根大学（Wageningen University & Research）同时吸引了两家全球消费品巨头的共同选址，说明这一模式具有可复制性。当一所大学在特定领域积累足够深的科研资产时，产业方有强烈动机将研发团队迁入以获取知识溢出。
+> 瓦赫宁根大学（Wageningen University & Research）同时吸引了两家全球消费品巨头的共同选址，说明这一模式具有可复制性。当一所大学在特定领域积累足够深的科研资产时，产业方有强烈动机将研发团队迁入以获取[[Knowledge Spillover|知识溢出]]。
 
 ---
 
 ### 第五步：Mars and UC Davis 的案例链
 
 > [!note] 三个案例构成一条[[Chain of Evidence\|证据链]]
-> Mars and UC Davis 的合作由三个相互关联、层层扩展的案例构成一条证据链。它们共同展示了一条路径：从单个科学问题的识别（AWD），到跨国多边合作网络的建立（[[African Orphan Crops Consortium\|AOCC]]），再到制度化创新平台的构建（[[Innovation Institute for Food and Health\|IIFH]]）。每一步都在解决前一阶段暴露出的结构性局限。
+> Mars and UC Davis 的合作由三个相互关联、层层扩展的案例构成一条证据链。它们共同展示了一条路径：从单个科学问题的识别（AWD），到跨国多边合作网络的建立（[[African Orphan Crops Consortium\|AOCC]]），再到制度化[[Science and Technology Innovation Platform|创新平台]]的构建（[[Innovation Institute for Food and Health\|IIFH]]）。每一步都在解决前一阶段暴露出的结构性局限。
 
 ---
 

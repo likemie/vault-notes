@@ -10,7 +10,7 @@ aliases:
 summary: "大学学者与相关行动者识别外部机遇、调配组织资源并赋予新实践以合法性，进而创建新型科研实体、跨界合作网络与制度规则的动态过程；涵盖商业化衍生创业（如生物技术初创）与重构大学组织边界的学术制度创业（如微电子产学研究中心与联合体网络）。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 30
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -30,10 +30,12 @@ related_concepts:
   - "[[Return on Investment]]"
   - "[[Boundary Spanner]]"
   - "[[Open-Mindedness]]"
+  - "[[Open Science]]"
   - "[[Academic Freedom]]"
   - "[[Engrenage]]"
   - "[[Industry Affiliate Program]]"
   - "[[Paradigm]]"
+  - "[[Talent Diversity]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Big Science]]"
   - "[[Document]]"
@@ -60,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-11-03
+updated: 2026-12-21
 ---
 
 ---
@@ -91,7 +93,7 @@ updated: 2026-11-03
 > | **主导载体** | 大学多学科研究中心、跨校设施、产学联合体网络 | 独立的有限责任公司或初创企业（Start-ups） | 大学的全校治理体制、人事激励与 [[Technology Transfer Office\|TTO]] 体系 |
 > | **核心动因** | 应对学科与产业重大危机、重资产设备共享、跨界合法性构建 | 追逐商业利润、专利技术变现、风险[[Return on Investment\|投资回报]] | 弥补高等教育财政缺口、促进区域创新、提升全球声誉 |
 > | **行动者机制** | 学者作为边界跨越者（[[Boundary Spanner]]），联动政产学各界资源 | 教授/发明人与职业经理人、天使投资人结合 | 大学最高管理层推动的自上而下制度转型 |
-> | **成果[[Open-Mindedness\|开放性]]** | 强调成果优先公开发表、知识库非独占共享与人才通用培养 | 严格依赖专利排他性垄断保护与商业机密 | 兼顾开放科学与商业化收入的平衡管理 |
+> | **成果[[Open-Mindedness\|开放性]]** | 强调成果优先公开发表、知识库非独占共享与人才通用培养 | 严格依赖专利排他性垄断保护与商业机密 | 兼顾[[Open Science\|开放科学]]与商业化收入的平衡管理 |
 
 ---
 
@@ -132,7 +134,7 @@ updated: 2026-11-03
 > **技术经纪与空间三螺旋竞标维度** 探讨学术创业行动者如何跨越组织边界降低研发交易成本，并与地方产业政策形成空间共谋。
 
 > [!claim] Mody, C. C. M.
-> **校园技术经纪与地方产业政策竞标** 莫迪指出，产业联合体在对接传统院系时面临决策迟缓与官僚阻滞，对接单个教授又面临知识狭窄与老化风险；学术制度创业者构建的多学科中心兼具连贯行动与人才多样性，充当了联合体在校园内部的理想技术经纪人。同时，学术中心成为各州政府开展高技术产业政策竞争的核心手段：得克萨斯州与北卡罗来纳州通过出资兴建大学微电子中心，成功吸引 MCC 与 SRC 总部落户，实现了政府、学界与产业界在地理空间集聚中的三螺旋深度嵌合。[[Argument_Mody_2017_MOH|(Mody, 2017, pp. 292–295)]]
+> **校园技术经纪与地方产业政策竞标** 莫迪指出，产业联合体在对接传统院系时面临决策迟缓与官僚阻滞，对接单个教授又面临知识狭窄与老化风险；学术制度创业者构建的多学科中心兼具连贯行动与[[Talent Diversity|人才多样性]]，充当了联合体在校园内部的理想技术经纪人。同时，学术中心成为各州政府开展高技术产业政策竞争的核心手段：得克萨斯州与北卡罗来纳州通过出资兴建大学微电子中心，成功吸引 MCC 与 SRC 总部落户，实现了政府、学界与产业界在地理空间集聚中的三螺旋深度嵌合。[[Argument_Mody_2017_MOH|(Mody, 2017, pp. 292–295)]]
 
 ---
 

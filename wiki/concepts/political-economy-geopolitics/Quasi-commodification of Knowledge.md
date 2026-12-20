@@ -6,7 +6,7 @@ aliases:
 summary: "Jessop (2007) 从 Polanyi 视角提出的概念，描述知识被定价和交换但因其公共品特性而无法完全商品化的半市场状态，解释大学何以像企业运作却不必成为企业"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 7
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Fictitious Commodity of Knowledge]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Open Science]]"
 related_theories:
   - "[[Academic Capitalism]]"
 related_methods:
@@ -34,7 +35,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-01
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 > [!info] 定义
@@ -70,7 +71,7 @@ Reitz提出了一个激进的论证：资本主义知识经济需要一个非资
 
 知识无法被完全商品化——这是 Polanyi 式分析的核心洞见。但这一"不完整性"对资本主义知识经济而言，既是问题也是功能必要。如果知识被完全商品化——所有研究成果都被锁在付费墙和专利之后——科学进步的集体性基础设施将被破坏，最终损害资本主义经济对持续知识创新的依赖。因此，知识必须保持一定程度的公共品属性，但同时又是"估值"和"投资"的对象。
 
-这一矛盾解释了为什么学术界的制度安排如此复杂而矛盾：一边是开放科学、公开数据、公共资助的理想；另一边是排名、竞争、商业化、知识产权保护的压力。两者不是简单的对立——它们是同一系统运作的两个必要面向。
+这一矛盾解释了为什么学术界的制度安排如此复杂而矛盾：一边是[[Open Science|开放科学]]、公开数据、公共资助的理想；另一边是排名、竞争、商业化、知识产权保护的压力。两者不是简单的对立——它们是同一系统运作的两个必要面向。
 
 > [!note] 在高等教育新政治经济学分析中的位置
 > Jessop的三重思想实验将准商品化置于一个更广泛的谱系中([[Argument_Schulze-Cleven_2017_HE\|Schulze-Cleven et al., 2017, pp.804–805]])：

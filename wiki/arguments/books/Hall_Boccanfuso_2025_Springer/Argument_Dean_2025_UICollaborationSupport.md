@@ -12,7 +12,7 @@ title: "Argument_Dean_2025_UICollaborationSupport"
 argument_key: "Argument_Dean_2025_UICollaborationSupport"
 argument_display_title: "Gaining support within universities for collaboration"
 argument_kind: "books"
-argument_related_count: 40
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#e5e7eb"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Industry Advisory Board]]"
   - "[[Research Security]]"
   - "[[Geopolitics]]"
+  - "[[Open Science]]"
   - "[[Technology Infusion]]"
   - "[[Evaluation Research]]"
   - "[[Extracurricular Activities]]"
@@ -69,7 +70,7 @@ sources:
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-06-03
-updated: 2026-12-20
+updated: 2026-12-21
 year: 2025
 doi: ""
 citation_aliases:
@@ -173,7 +174,7 @@ citation_aliases:
 
 14. **[[Research Security|研究安全]]（research security）** 是[[Geopolitics|地缘政治]]紧张背景下产学合作的新维度。滑铁卢大学采取了多层次策略(pp.249–250)：
     - **第一阶段：教育与会诊**。研究办公室主办了**今日地缘政治时代的研究安全**会议，让利益相关方了解外国行为体对研究的威胁，并听取政府资助机构和官员的安全规划。
-    - **第二阶段：制度化支持**。大学组建了**保障研究（Safeguarding Research）** 团队，隶属研究办公室，为研究者的国际研究关系、参与和合作提供持续支持，工作原则是在透明性、可预测性、[[Academic Freedom|学术自由]]和开放科学规范之间寻求平衡(p.250)。
+    - **第二阶段：制度化支持**。大学组建了**保障研究（Safeguarding Research）** 团队，隶属研究办公室，为研究者的国际研究关系、参与和合作提供持续支持，工作原则是在透明性、可预测性、[[Academic Freedom|学术自由]]和[[Open Science|开放科学]]规范之间寻求平衡(p.250)。
 
 15. 研究安全团队的关键设计理念是让教师有制度后盾。大学承担了风险评估的制度责任，教师不再需要独自判断安全问题。有了这个团队作为额外资源，原本因地缘政治紧张而对合作犹豫的教师可以放心地发展国际伙伴关系(p.250)。
 

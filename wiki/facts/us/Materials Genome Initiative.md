@@ -11,7 +11,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 23
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -26,7 +26,9 @@ related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Ontology]]"
   - "[[Big Science]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Horizontal Coordination]]"
+  - "[[Open Science]]"
   - "[[Pilot Scale Platform]]"
   - "[[Digital Twin in Manufacturing]]"
   - "[[Translational Research]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -90,7 +92,7 @@ updated: 2026-12-12
 > - **顶层领导与统筹协调机构** [[National Science and Technology Council|国家科学技术委员会]]材料基因组小组委员会与白宫科技政策办公室，负责跨部门战略制定与政策督导。
 > - **数据标准与计量中枢（NIST）** 国家标准与技术研究院负责制定材料数据交换格式、[[Ontology|本体论]]（Ontologies）与测量基准。
 > - **[[Big Science|大科学]]设施与前沿计算基地（[[Department of Energy|DOE]]）** [[Department of Energy|美国能源部]]国家实验室提供百亿亿次级（Exascale）超级计算机与先进同步辐射光源。
-> - **基础前沿与学科人才孵化方（[[National Science Foundation|NSF]]）** 国家科学基金会资助跨学科材料创新平台（DMREF）与青年科学家联合攻关。
+> - **基础前沿与学科人才孵化方（[[National Science Foundation|NSF]]）** 国家科学基金会资助跨学科材料[[Science and Technology Innovation Platform|创新平台]]（DMREF）与青年科学家联合攻关。
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 基础计算模型与数据库向高校和初创企业开源开放，通过云端高性能计算接口降低使用门槛。
@@ -124,7 +126,7 @@ updated: 2026-12-12
 > > [!axis] 开放数据共享理念 vs 商业半导体企业的知识产权防线
 > > 探讨公共科学界追求的无门槛材料开源数据与商业晶圆制造企业专有工艺秘密之间的张力。
 > >
-> > - **开放科学与公共数据主张（公共科研方）** 强调只有强制全量开放第一性原理计算数据与失效实验记录，才能最大化机器学习算法效能并防止重复低效试错。
+> > - **[[Open Science|开放科学]]与公共数据主张（公共科研方）** 强调只有强制全量开放第一性原理计算数据与失效实验记录，才能最大化机器学习算法效能并防止重复低效试错。
 > > - **商业机密与知识产权壁垒（工业制造方）** 晶圆代工厂与材料巨头将特定掺杂比例、热退火工艺与界面钝化配方视为核心商业命脉，拒绝向公共材料数据库上传真实量产参数。
 
 > [!lessons] 经验教训与启示

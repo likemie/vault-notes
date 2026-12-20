@@ -8,7 +8,7 @@ aliases:
 summary: "由国家或公共权力自上而下设定明确战略目标、聚焦国家安全与重大关键技术突破的研发组织范式，强调战略需求牵引、资源垂直集中动员与确定性交付，与自由探索型研究及应用启发型研究构成现代科研生态的三大分化轨道。"
 type: concept
 domain: "science-policy"
-related_count: 47
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Alienation]]"
   - "[[General Purpose Technology]]"
+  - "[[Disruptive Innovation]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Valley of Death]]"
   - "[[Innovation Ecosystem]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Market Failure]]"
   - "[[Academisation]]"
   - "[[Variable]]"
+  - "[[Motivation Crowding-Out Effect]]"
   - "[[Basic-Applied Research Dichotomy]]"
   - "[[Big Science]]"
 related_theories:
@@ -73,7 +75,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-10-05
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -150,7 +152,7 @@ updated: 2026-12-15
 > **国防需求牵引与[[General Purpose Technology|通用技术]]溢出** 探讨国家机器如何作为首要战略客户与风险承担者，通过确定性防务任务培育出革命性的通用底层技术。
 
 > [!claim] [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|Karp & Zamiska (2025)]]
-> **国防首要客户与颠覆性创新孵化** 现代硅谷与计算革命的底层技术是源于国家安全与冷战军事任务的战略牵引，有别于纯粹市场试错的产物；二战[[Manhattan Project|曼哈顿工程]]与[[Office of Scientific Research and Development|OSRD]]动员奠定了公私科研协同范式，冷战早期军工采购（[[Fairchild Semiconductor|仙童半导体]]微芯片首要市场、圣克拉拉县海军导弹制造、空军资助利克莱德[[Man-Computer Symbiosis|人机共生]]研究）直接催生了[[ARPANET|高级研究计划局网络]]、全球定位系统与微电子工业；国家作为主导性首要客户承担了高昂的原始研发风险，才使通用颠覆性技术得以跨越[[Valley of Death|死亡之谷]]并向民用市场扩散。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 3–8)]]
+> **国防首要客户与[[Disruptive Innovation|颠覆性创新]]孵化** 现代硅谷与计算革命的底层技术是源于国家安全与冷战军事任务的战略牵引，有别于纯粹市场试错的产物；二战[[Manhattan Project|曼哈顿工程]]与[[Office of Scientific Research and Development|OSRD]]动员奠定了公私科研协同范式，冷战早期军工采购（[[Fairchild Semiconductor|仙童半导体]]微芯片首要市场、圣克拉拉县海军导弹制造、空军资助利克莱德[[Man-Computer Symbiosis|人机共生]]研究）直接催生了[[ARPANET|高级研究计划局网络]]、全球定位系统与微电子工业；国家作为主导性首要客户承担了高昂的原始研发风险，才使通用颠覆性技术得以跨越[[Valley of Death|死亡之谷]]并向民用市场扩散。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 3–8)]]
 
 ---
 
@@ -199,7 +201,7 @@ updated: 2026-12-15
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无[[Effect Size\|效应量]]） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Yang_2017_MUE\|杨九斌 (2017, pp. 36–37)]] | 1945–1970 年美国联邦机构对大学科研资助结构 | 历史制度与财政统计追踪 | 国防部/AEC 资助份额、基础研究占国防部研发比重、联邦占大学科研收入比例 | 1958 年前国防部与 AEC 占大学研发总额 76%，基础研究仅占国防部研发预算 4%；卫星危机后资助向民用转移，联邦资助占高校科研总收入比例由 1953 年 54.6% 升至 1963 年 68% | 联邦历史统计档案核查 | 实证揭示极度军工任务导向对基础研究的挤出效应及向民用同行评议的制度转向 |
+> | [[Argument_Yang_2017_MUE\|杨九斌 (2017, pp. 36–37)]] | 1945–1970 年美国联邦机构对大学科研资助结构 | 历史制度与财政统计追踪 | 国防部/AEC 资助份额、基础研究占国防部研发比重、联邦占大学科研收入比例 | 1958 年前国防部与 AEC 占大学研发总额 76%，基础研究仅占国防部研发预算 4%；卫星危机后资助向民用转移，联邦资助占高校科研总收入比例由 1953 年 54.6% 升至 1963 年 68% | 联邦历史统计档案核查 | 实证揭示极度军工任务导向对基础研究的[[Motivation Crowding-Out Effect\|挤出效应]]及向民用同行评议的制度转向 |
 
 ---
 

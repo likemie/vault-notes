@@ -10,7 +10,7 @@ aliases:
 summary: "在复杂网络分析与团队科学中度量网络小世界拓扑强度的综合标准化指标；通过将实际网络的聚集系数与特征路径长度相对于同等规模与度分布的随机网络比值进行归一化测算；实证表明协作网络的小世界参数与团队创造力及创新绩效呈现倒 U 形非线性关联，适度取值最能平衡局域沟通默契与外部异质信息流通。"
 type: concept
 domain: "science-policy"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Innovation Ecosystem]]"
   - "[[Clustering Coefficient]]"
   - "[[Six Degrees of Separation]]"
+  - "[[Disruptive Innovation]]"
   - "[[Big Science]]"
   - "[[Operationalization]]"
   - "[[Variable]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-11-03
+updated: 2026-12-21
 ---
 
 ---
@@ -84,7 +85,7 @@ updated: 2026-11-03
 >   $$W = \frac{C / C_{\text{rand}}}{L / L_{\text{rand}}}$$
 >   当网络具备真实小世界特性时，$C \gg C_{\text{rand}}$ 且 $L \approx L_{\text{rand}}$，故 $W > 1$。
 > - **低小世界参数的拓扑割裂** 当 $W$ 极低时，网络呈现传统大世界状态，各个团队彼此孤立，外部异质信息流通受阻，团队创意表现普遍低迷。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 107–108)]]
-> - **高小世界参数的认知回音室** 当 $W$ 极高时，所有团队深度卷入过度稠密小圈子，认知高度同质化并排斥非常规异常观点，压制颠覆性创新并引发群体盲思。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, p. 108)]]
+> - **高小世界参数的认知回音室** 当 $W$ 极高时，所有团队深度卷入过度稠密小圈子，认知高度同质化并排斥非常规异常观点，压制[[Disruptive Innovation|颠覆性创新]]并引发群体盲思。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, p. 108)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid

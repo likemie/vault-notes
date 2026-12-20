@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 39
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 43
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: 1788
 died: 1860
 lifespan: "1788–1860"
@@ -32,11 +32,14 @@ related_concepts:
   - "[[Principle of Sufficient Reason]]"
   - "[[Aestheticism]]"
   - "[[The Interesting]]"
+  - "[[Thing-in-Itself]]"
+  - "[[Aesthetic Contemplation]]"
   - "[[Veil of Maya]]"
   - "[[Epoché]]"
   - "[[Praxis]]"
   - "[[Mimesis]]"
   - "[[Epistemology]]"
+  - "[[Platonic Ideas]]"
   - "[[Aesthetic Truth]]"
   - "[[Intellectual Intuition]]"
   - "[[The Sublime]]"
@@ -66,11 +69,12 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 related_facts:
   - "[[Philosophy of Art]]"
+  - "[[The World as Will and Representation]]"
   - "[[AIMS Programme]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 ---
@@ -89,7 +93,7 @@ updated: 2026-12-19
 
 > [!timeline] 生平与职涯
 > - **1788** 出生。
-> - **1818** 出版哲学代表作《作为意志和表象的世界》（*Die Welt als Wille und Vorstellung*），该书问世早于[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）的美学讲演，并在其后半生持续增补修订。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–112)]]
+> - **1818** 出版哲学代表作《[[The World as Will and Representation|作为意志和表象的世界]]》（*Die Welt als Wille und Vorstellung*），该书问世早于[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）的美学讲演，并在其后半生持续增补修订。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–112)]]
 > - **1821** 撰写短论《论[[The Interesting|趣味性]]》（*Über das Interessante*），辨析[[The Interesting|趣味性]]对美感静观的破坏。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 112, 118, 231)]]
 > - **1848 后** 在 1848 年革命后的政治冷漠时期声名鹊起，成为丧失宗教信仰、政治无力且寻求精神慰藉的资产阶级推崇的思想导师。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 126)]]
 > - **1860** 逝世。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 111)]]
@@ -97,8 +101,8 @@ updated: 2026-12-19
 ---
 
 > [!work-line] 主要著作
-> - **1818 — *Die Welt als Wille und Vorstellung*（《作为意志和表象的世界》）** 构建以意志为自在之物、以表象为现象界的两重世界体系，其中第三卷系统阐述作为意志客体化理念静观与暂时止息痛苦的艺术哲学。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–117)]]
-> - **1821 — *Über das Interessante*（《论趣味性》）** 界定迫使意志作出反应的“趣味”范畴，将其与无意志静观的纯粹美感相区分。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 112, 118, 231)]]
+> - **1818 — *Die Welt als Wille und Vorstellung*（《作为意志和表象的世界》）** 构建以意志为[[Thing-in-Itself|自在之物]]、以表象为现象界的两重世界体系，其中第三卷系统阐述作为意志客体化理念静观与暂时止息痛苦的艺术哲学。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–117)]]
+> - **1821 — *Über das Interessante*（《论趣味性》）** 界定迫使意志作出反应的“趣味”范畴，将其与[[Aesthetic Contemplation|无意志静观]]的纯粹美感相区分。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 112, 118, 231)]]
 > - **《哲学与美学短论》与《人生的智慧》（*Aphorismen zur Lebensweisheit*）** 补充阐发审美与道德[[Aestheticism|唯美主义]]、写作修辞艺术以及文学揭示人性悲惨处境的去魅功能。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 112, 120, 127, 232)]]
 
 ---
@@ -123,15 +127,15 @@ updated: 2026-12-19
 
 > [!influence-path] 影响路径
 > - **艺术创作与现代主义传播** 深刻塑造了 19 至 20 世纪跨语种作家、画家与作曲家的自我理解，包括弗里德里希·黑贝尔（Friedrich Hebbel）、奥古斯特·斯特林堡（August Strindberg）、托马斯·哈代（Thomas Hardy）、埃米尔·左拉（Émile Zola）、马塞尔·普鲁斯特（Marcel Proust）、[[Thomas Mann|托马斯·曼]]（Thomas Mann）、埃德加·爱伦·坡（Edgar Allan Poe）、夏尔·波德莱尔（Charles Baudelaire）、斯特凡·马拉美（Stéphane Mallarmé）、约瑟夫·康拉德（Joseph Conrad）、安德烈·纪德（André Gide）、罗伯特·穆齐尔（Robert Musil）、塞缪尔·贝克特（Samuel Beckett）、W. B. 叶芝（W. B. Yeats）、豪尔赫·路易斯·博尔赫斯（Jorge L. Borges）、托马斯·伯恩哈德（Thomas Bernhard）、阿尔诺·施密特（Arno Schmidt）、欧仁·德拉克罗瓦（Eugène Delacroix）、[[Richard Wagner|理查德·瓦格纳]]（Richard Wagner）、阿诺德·勋伯格（Arnold Schönberg）、谢尔盖·普罗科菲耶夫（Sergey Prokofiev）与尼古拉·里姆斯基-科萨科夫（Nikolay Rimsky-Korsakoff）。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 111)]]
-> - **哲学美学传统** 在学术哲学界影响相对孤立，主要通过[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）的批判性改写延续生命力：尼采在《悲剧的诞生》中借用叔本华的本体不可知论限制科学乐观主义，晚期抨击康德无利害时则直接瞄准叔本华将艺术视为逃离意志之避世万灵药的立场；同时其将主观体验抬高到艺术作品之上的倾向提前预示了 19 世纪下半叶印象派绘画的主观化浪潮。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111, 126)]]; [[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 138, 141–142, 146)]]
+> - **哲学美学传统** 在学术哲学界影响相对孤立，主要通过[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）的批判性改写延续生命力：尼采在《悲剧的诞生》中借用叔本华的本体不可知论限制科学乐观主义，中期在《人性的，太人性的》（§215）剥离音乐直通意志本体的特权，晚期抨击康德无利害时则直接瞄准叔本华将艺术视为逃离意志之避世万灵药的立场；同时其将主观体验抬高到艺术作品之上的倾向提前预示了 19 世纪下半叶印象派绘画的主观化浪潮。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111, 126)]]; [[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 138, 141–142, 145–146)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch06|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]考订柏拉图秘传[[Mimesis|摹仿]]与康德无利害快感对其先声启迪；[[Argument_Hammermeister_2002_Cambridge_Ch06|第 6 章]]定位其怀疑论终结者角色；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采借用与反击。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch02|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]考订柏拉图秘传[[Mimesis|摹仿]]与康德无利害快感对其先声启迪；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采对叔本华音乐形而上学与避世美学的借用与反击（pp. 141–142, 145–146）。
 
 ---
 
 > [!person-network] 关系网络
-> - **哲学渊源与对话** [[Immanuel Kant]] — 自诩康德的真正继承者，吸收无利害鉴赏与[[Epistemology|认识论]]主体条件，却将范畴简化为充足理由律并反叛康德的音乐低位论；[[Friedrich Wilhelm Joseph Schelling]] — 延续艺术认知高于哲学的浪漫派立场，但将自然的目的论精神驱动逆转为盲目痛苦的循环；[[Plato]] — 借用“柏拉图理念”指称意志客体化的经验层级，受其直接洞见理念的“秘传摹仿”启发建构[[Aesthetic Truth|艺术真理]]观[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22, 219 n.1)]]。
+> - **哲学渊源与对话** [[Immanuel Kant]] — 自诩康德的真正继承者，吸收无利害鉴赏与[[Epistemology|认识论]]主体条件，却将范畴简化为充足理由律并反叛康德的音乐低位论；[[Friedrich Wilhelm Joseph Schelling]] — 延续艺术认知高于哲学的浪漫派立场，但将自然的目的论精神驱动逆转为盲目痛苦的循环；[[Plato]] — 借用“[[Platonic Ideas|柏拉图理念]]”指称意志客体化的经验层级，受其直接洞见理念的“秘传摹仿”启发建构[[Aesthetic Truth|艺术真理]]观[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22, 219 n.1)]]。
 > - **论敌与批判对象** [[Georg Wilhelm Friedrich Hegel]] — 强烈抨击黑格尔哲学的晦涩与历史主义，拒斥历史作为有效哲学范畴；[[Johann Gottlieb Fichte]] — 严厉批评费希特的[[Intellectual Intuition|理智直观]]概念，却在美学语境中暗中借用天才的直观能力。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 112, 120, 125)]]
 > - **继承与回应** [[Friedrich Nietzsche]] — 作为最具独创性的评论者继承并改造叔本华的意志与悲剧美学，服务于自身的生命哲学议程。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 111)]]
 

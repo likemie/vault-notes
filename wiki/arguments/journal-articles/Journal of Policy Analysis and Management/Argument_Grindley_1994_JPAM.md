@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[General Purpose Technology]]"
   - "[[Return on Investment]]"
+  - "[[Knowledge Spillover]]"
   - "[[Precompetitive Research]]"
   - "[[Absorptive Capacity]]"
   - "[[Industry Affiliate Program]]"
@@ -72,14 +73,14 @@ sources:
 part_of: ""
 status: active
 created: 2026-10-04
-updated: 2026-12-12
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Grindley_1994_JPAM"
 argument_key: "Argument_Grindley_1994_JPAM"
 argument_display_title: "SEMATECH and collaborative research: Lessons in the design of high-technology consortia"
 argument_kind: "journal-article"
-argument_related_count: 40
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -100,7 +101,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 1987 年成立的美国[[Sematech|半导体制造技术战略联盟]]（Semiconductor Manufacturing Technology, SEMATECH）、11 项核心设备研发工程档案，以及[[VLSI Project|日本超大规模集成电路项目]]（Very Large Scale Integration, VLSI）、[[ESPRIT|欧洲战略信息技术研发计划]]（European Strategic Programme for Research and Development in Information Technology, ESPRIT）、[[JESSI|联合欧洲亚微米硅计划]]（Joint European Submicron Silicon Initiative, JESSI）和美国[[Microelectronics and Computer Technology Corporation|微电子与计算机技术公司]]（Microelectronics and Computer Technology Corporation, MCC）等 16 个跨国高技术研发联合体。
 > - **张力** 同行横向竞争研发中的商业机密防范与上下游纵向协同的利益互补；联盟单一救国论的政策宣传与宏观经济及技术周期驱动的客观实证归因；长周期前竞争基础探索与企业追求近中期直接[[Return on Investment|投资回报]]的诉求矛盾；本土保护壁垒与芯片巨头跨国战略合作的开放需求。
-> - **贡献** 澄清了将产业复兴简单归功于政府研发补贴的线性认识，阐明了研发联盟内部技术专有权保护（Appropriability）与知识扩散（Knowledge Spillovers）的动态权衡机制，提出了涵盖技术定位、组织形式、管理方式与政府边界的高技术研发联盟设计框架。
+> - **贡献** 澄清了将产业复兴简单归功于政府研发补贴的线性认识，阐明了研发联盟内部技术专有权保护（Appropriability）与知识扩散（[[Knowledge Spillover|Knowledge Spillovers]]）的动态权衡机制，提出了涵盖技术定位、组织形式、管理方式与政府边界的高技术研发联盟设计框架。
 
 ---
 

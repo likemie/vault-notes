@@ -9,7 +9,7 @@ aliases:
 summary: "系统评价与元分析方法学概念，指运用自然语言处理与大语言模型等人工智能技术从学术文献全文中自动识别、抽取并结构化效应量、样本量等统计量与研究特征的自动化规程。"
 type: concept
 domain: "research-methodology"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Man-Computer Symbiosis]]"
+  - "[[Open Science]]"
   - "[[Visible Learning]]"
   - "[[Creativity]]"
 related_theories: []
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 （[[Automaticity|自动化]]数据提取 / 自动化数据抽取）
@@ -159,7 +160,7 @@ updated: 2026-12-12
 > > 商业模型（如 OpenAI [[General Purpose Technology|GPT]] 与 Google Gemini）应用程序编程接口版本频繁更迭，且存在训练集数据泄露嫌疑。
 > >
 > > - **现实效用取向** 商业前沿模型代表当前技术上限，其实际提取效能远超同等参数开源模型。
-> > - **开放科学批判（Demszky et al., 2023）** 呼吁推动完全开源且权重冻结的本地化模型测评，以保障长期学术可重复性。
+> > - **[[Open Science|开放科学]]批判（Demszky et al., 2023）** 呼吁推动完全开源且权重冻结的本地化模型测评，以保障长期学术可重复性。
 
 ---
 

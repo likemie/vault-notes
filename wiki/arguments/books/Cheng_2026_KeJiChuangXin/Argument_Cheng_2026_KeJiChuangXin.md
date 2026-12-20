@@ -12,7 +12,7 @@ title: "Argument_Cheng_2026_KeJiChuangXin"
 argument_key: "Argument_Cheng_2026_KeJiChuangXin"
 argument_display_title: "科技创新和产业创新融合：中国的发展路径与对策研究报告"
 argument_kind: "book"
-argument_related_count: 63
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -26,6 +26,7 @@ tags:
   - region/china
 related_concepts:
   - "[[Technology Transfer]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Competitiveness]]"
   - "[[Patient Capital]]"
   - "[[New Quality Productive Forces]]"
@@ -46,6 +47,7 @@ related_concepts:
   - "[[Areas of Knowledge]]"
   - "[[Open Innovation]]"
   - "[[Innovation Ecosystem]]"
+  - "[[Open Science]]"
   - "[[Mimesis]]"
   - "[[University-Industry Collaboration]]"
   - "[[Original Innovation Capability]]"
@@ -98,7 +100,7 @@ sources:
 part_of:
 status: draft
 created: 2026-06-03
-updated: 2026-12-20
+updated: 2026-12-21
 year: 2026
 doi: ""
 citation_aliases:
@@ -225,7 +227,7 @@ citation_aliases:
 > "重论文轻应用"的评价体系导致大量科研成果成为"沉睡专利"。2022年高校发明专利产业化率仅为3.9%，科研院所为13.3%，远低于企业的51.3%。这意味着高校和科研院所虽然产出了大量专利，但绝大部分未被产业化。2023年国家财政科学技术支出达10,567亿元，大量科研工作未以产业化为导向，造成财政科技资金配置浪费(pp.22–23)。
 
 > [!warning] 创新组织目标冲突：平台双重属性
-> 国家级创新平台面临"公共共性技术服务"与"市场化自我生存"的双重目标冲突，协同机制不完善、利益分配不清晰。2011—2022年企业基础研究投入从7.72亿元增至174.92亿元，虽增速较快，但绝对规模仍明显滞后于发达国家水平，制约了核心[[Competitiveness|竞争力]]培育(p.23)。
+> 国家级[[Science and Technology Innovation Platform|创新平台]]面临"公共共性技术服务"与"市场化自我生存"的双重目标冲突，协同机制不完善、利益分配不清晰。2011—2022年企业基础研究投入从7.72亿元增至174.92亿元，虽增速较快，但绝对规模仍明显滞后于发达国家水平，制约了核心[[Competitiveness|竞争力]]培育(p.23)。
 
 > [!warning] 政府职能衔接不畅：资源碎片化
 > 科技部门的规划重前沿突破，产业部门的规划重当下瓶颈，两者缺乏深度协调。地方政府在电子信息、智能制造等热门领域盲目布局、重复建设功能趋同的研发中心，导致人才、资金、技术等创新资源分散配置和低效竞争(p.23)。
@@ -396,7 +398,7 @@ citation_aliases:
 > [!info] 人才与国际合作
 > 人才培养方面，日本成为除欧美外获得诺贝尔奖最多的国家。1996—2000年推出"博士等1万人支援计划"，2020年实施"加强研究能力和支持青年研究人员综合一揽子计划"，第六期基本计划配套推出近40项研究人才支援制度。实施"国际卓越研究大学"计划和"顶尖全球化大学计划"提升师资国际化水平(pp.51–52)。
 >
-> 国际合作方面，日本积极开展与美国、欧盟的联合研究，依托APEC科技创新政策伙伴关系和[[ASEAN|东盟]]—日本科学技术合作委员会推动区域合作。2023年《综合创新战略2023》以"开放科学"和"AI广岛进程"为引领，通过[[Group of Seven|G7]]等多边机制开展战略性科技外交(p.52)。
+> 国际合作方面，日本积极开展与美国、欧盟的联合研究，依托APEC科技创新政策伙伴关系和[[ASEAN|东盟]]—日本科学技术合作委员会推动区域合作。2023年《综合创新战略2023》以"[[Open Science|开放科学]]"和"AI广岛进程"为引领，通过[[Group of Seven|G7]]等多边机制开展战略性科技外交(p.52)。
 
 > [!example] 验证：新材料产业的精准突破
 > 日本在碳纤维、半导体材料、显示材料、精细陶瓷、有机EL材料等领域长期保持全球领先。国立材料研究所数据显示，飞机与汽车用碳纤维、海水淡化逆渗透薄膜、有机EL材料等产品全球市场份额均超过50%(pp.52–53)。

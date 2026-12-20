@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ tags:
   - field/metascience
   - region/global
 related_concepts:
+  - "[[Open Science]]"
   - "[[Learner Autonomy]]"
   - "[[The Sublime]]"
   - "[[Focused Research Organization]]"
@@ -50,13 +51,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
 
 > [!claim] 项目定位
-> **蛋白质数据库（Protein Data Bank, PDB）** 是全球生命科学与结构生物学领域的核心公共数据公地与开放科研基础设施，于 1971 年由美国布鲁克海文国家实验室（BNL）正式创设。作为人类历史上最早建立的跨国开放科学数字库之一，PDB 汇聚了全球数万名科学家数十年来由公共经费支持所解析的蛋白质、核酸及复杂大分子三维原子坐标，构建了完全机器可读、免费共享的结构数据基础。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 22)]]
+> **蛋白质数据库（Protein Data Bank, PDB）** 是全球生命科学与结构生物学领域的核心公共数据公地与开放科研基础设施，于 1971 年由美国布鲁克海文国家实验室（BNL）正式创设。作为人类历史上最早建立的跨国[[Open Science|开放科学]]数字库之一，PDB 汇聚了全球数万名科学家数十年来由公共经费支持所解析的蛋白质、核酸及复杂大分子三维原子坐标，构建了完全机器可读、免费共享的结构数据基础。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 22)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 1971 年 10 月正式启动，由 7 处原始晶体结构数据起盘，历经半个多世纪演进，现由全球蛋白质数据库联盟（wwPDB）常态化维护。

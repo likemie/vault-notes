@@ -6,7 +6,7 @@ aliases:
 summary: "一种预设从基础科学到技术开发再到经济增长单向因果链的概念模型；战后主导科技政策资源配置，后因忽视反馈机制、轻视工程发明的前提使能地位以及导致本土制造脱节而遭受系统性批判。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 41
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Multi-channel Interactive Learning Model]]"
   - "[[Academic Freedom]]"
+  - "[[Open Science]]"
   - "[[Variable]]"
 related_theories:
   - "[[Discovery-Invention Cycle]]"
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-09
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -178,7 +179,7 @@ updated: 2026-11-15
 > > [!axis] 学术文章至上 vs. 本土产业承接：公共研发的价值实现标准何在？
 > > 围绕纳税人资助的科研成果究竟以全球公开为第一准绳，还是以构建国家实体能力为优先。
 > >
-> > - **传统[[Academic Freedom|学术自由]]主义** 科学以发表为天职，开放科学能够最大限度加速人类整体知识进步，政府不应干预成果流向。
+> > - **传统[[Academic Freedom|学术自由]]主义** 科学以发表为天职，[[Open Science|开放科学]]能够最大限度加速人类整体知识进步，政府不应干预成果流向。
 > > - **白宫科技战略派（[[Argument_Kratsios_2026_OSTP|Kratsios, 2026]]）** 单纯依赖文章无法维系国家综合技术领先；在全球产业不对称竞争下，若无本土中试线、前竞争联合体与制造熟练工人，公共基础研究将沦为竞争对手低成本获取的原材料，国家安全与经济根基将被实质性掏空。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 33–36)]]
 
 ---

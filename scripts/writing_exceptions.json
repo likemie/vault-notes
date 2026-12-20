@@ -882,6 +882,10 @@
   "wiki/facts/vietnam/Franco-Vietnamese Schools.md": [
     "573c4e7ea2dd8b3a"
   ],
+  "wiki/instruments/tests/Torrance Tests of Creative Thinking.md": [
+    "6ad5d3fb5cc99d10",
+    "86dfd25b3a21b149"
+  ],
   "wiki/methods/mixed/Implementation and Process Evaluation.md": [
     "ee40d75ba98f8a70"
   ],
@@ -1079,10 +1083,6 @@
     "533f0781888cfe67"
   ],
   "wiki/persons/greece/Socrates.md": [
-    "24ef5e83f382b68b",
-    "6f4d3fe092fc7ec3",
-    "f536d6fa99a8aa3b",
-    "a8ad5e6419592243",
     "5dd5397d5ca8ce1c",
     "3a13f5500e2c29cb",
     "830ed3e76a0400a6",
@@ -1190,6 +1190,9 @@
   "wiki/theories/educational-philosophy/Critical Theory.md": [
     "a1cdd37aee0b997b"
   ],
+  "wiki/theories/educational-philosophy/Kierkegaard's Aesthetics.md": [
+    "1758fb1ee27cfe4a"
+  ],
   "wiki/theories/educational-philosophy/Luhmann's Systems Theory.md": [
     "9a830fb57083e7af",
     "79f712c780d1a389",
@@ -1293,7 +1296,7 @@
     "0bd889ba81cc4763",
     "2340cd28640ddacb"
   ],
-  "wiki/theories/educational-philosophy/Kierkegaard's Aesthetics.md": [
-    "1758fb1ee27cfe4a"
+  "wiki/concepts/science-policy/Open Science.md": [
+    "4a69490de25d0545"
   ]
 }

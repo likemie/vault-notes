@@ -10,7 +10,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 28
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ tags:
   - region/us
 related_concepts:
   - "[[Metascience]]"
+  - "[[Open Science]]"
   - "[[Data Infrastructure]]"
   - "[[Social Economy]]"
   - "[[Champ]]"
@@ -63,13 +64,13 @@ related_arguments:
   - "[[Argument_Lin_2023_SciData]]"
 confidence: high
 status: active
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
 
 > [!claim] 项目定位
-> 由美国西北大学科学学与创新科学中心（Center for [[Metascience|Science of Science]] and Innovation, CSSI）团队发起并公开维护的大规模开放科学学数据湖，旨在消除学术数据孤岛并降低算力门槛，为全球科研人员提供覆盖 1.34 亿篇论著、贯通资金与转化应用的统一实证[[Data Infrastructure|数据基础设施]]。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
+> 由美国西北大学科学学与创新科学中心（Center for [[Metascience|Science of Science]] and Innovation, CSSI）团队发起并公开维护的大规模[[Open Science|开放科学]]学数据湖，旨在消除学术数据孤岛并降低算力门槛，为全球科研人员提供覆盖 1.34 亿篇论著、贯通资金与转化应用的统一实证[[Data Infrastructure|数据基础设施]]。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2023 年于《科学数据》（*Scientific Data*）正式发布，常态化在 Figshare 平台（数据集合网址：https://doi.org/10.6084/m9.figshare.c.6076908.v1 ；数据集网址：https://figshare.com/articles/dataset/SciSciNet/22198909 ）与 GitHub 开源代码仓库（https://github.com/kellogg-cssi/SciSciNet ）开源托管与增量维护。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]

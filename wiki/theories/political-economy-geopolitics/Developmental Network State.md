@@ -10,7 +10,7 @@ aliases:
 summary: "Fred Block（2008）与 Christopher Ansell（2000）提出的科技创新政治经济学理论，指区别于东亚集权科层发展型国家与英美放任规制国家的全新国家形态，强调国家通过分布式、去中心化的联邦机构网络与产学研多方协同促进颠覆性创新。Fuchs（2010）在此基础上提出批判性修正，证明国家公共代理人超越消极中介撮合，通过嵌入型网络治理主动引导国家战略技术轨道。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 57
+theory_related_count: 58
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Research Question]]"
   - "[[Broad Agency Announcement]]"
   - "[[Innovation Ecosystem]]"
+  - "[[Technopole]]"
   - "[[Pilot Scale Platform]]"
   - "[[Early-Career Researchers]]"
   - "[[Apprenticeship]]"
@@ -87,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 ---
@@ -180,7 +181,7 @@ updated: 2026-12-14
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---|:---|:---|:---|
 > | 分布式多机构网络<br>[[Argument_Block_2008_PS\|(Block, 2008)]] | 国家科技决策与资源配置是集权行政指令还是分布式专业发包？ | 资助机构数量、自由裁量权下放程度、自下而上立项通道 | 若决策高度集中于单一非专业行政层级且缺乏多渠道试错窗口，属于传统[[Bureaucracy\|科层制]]而非 DNS。 |
-> | 早期风险托底与跨界接力 | 公共财政是否在概念验证“[[Valley of Death\|死亡之谷]]”承担核心风险并实现跨机构接力？ | 早期技术开发（ESTD）公共与私人出资比例、跨机构项目接力机制（如 [[DARPA]] 到 [[National Science Foundation\|NSF]]） | 若早期开发主要由追求短期回报的风险资本主导，前沿技术极易因资金断流而早夭。 |
+> | 早期风险托底与跨界接力 | 公共财政是否在概念验证“[[Valley of Death\|死亡之谷]]”承担核心风险并实现跨机构接力？ | 早期技术开发（ESTD）公共与私人出资比例、跨机构项目接力机制（如 [[DARPA]] 到 [[National Science Foundation\|NSF]]） | 若早期开发主要由追求短期回报的风险资本主导，前沿[[Technopole\|技术极]]易因资金断流而早夭。 |
 > | 共性平台与网络经纪<br>[[Argument_Fuchs_2010_RP\|(Fuchs, 2010)]] | 政府代理人是否提供共性测试/试制平台并主动撮合产学研协作？ | 共享流片试制平台（如 [[MOSIS]]）、产学联合研发中心、强制联合申报规程 | 单纯出资属于消极中介；提供共享[[Pilot Scale Platform\|中试平台]]并主动闭合[[Structural Holes\|结构洞]]方构成高质量网络治理。 |
 > | 制度病理与公共收益平衡 | 创新网络是否存在制造外包、技能断层、专利壁垒与公共收益脱节？ | 本土生产转化率、蓝领技工培训投入、专利共享条款、公帑资助成果的商业收益回流机制 | 若公帑托底风险而私人资本独吞暴利，或制造能力完全外流，表明网络机制存在严重制度失衡。 |
 

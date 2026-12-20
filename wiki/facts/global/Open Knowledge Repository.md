@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 23
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -27,6 +27,7 @@ tags:
 related_concepts:
   - "[[Document]]"
   - "[[Knowledge Management]]"
+  - "[[Open Science]]"
   - "[[Automaticity]]"
   - "[[Paradigm]]"
   - "[[Epistemology]]"
@@ -55,7 +56,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 # Open Knowledge Repository
@@ -99,7 +100,7 @@ updated: 2026-12-12
 > [!dev-timeline] 项目推进历程
 > - **2010–2012 — 开放发展战略制定与系统研发** 2010 年[[World Bank|世行]]正式启动开放知识与开放数据倡议，攻关数字版权互通与元数据标准化，2012 年完成基础数据库构筑并正式对全球开放。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 > - **2012–2016 — [[Document|文献]]回溯大汇聚与下载量爆发** 完成 1980 年代以来全行历史出版物的全面数字化清洗与入库；截至 2016 年收录教育文献突破 6,900 部，平台总下载量逼近 900 万次，日均文献下载量超过 6,100 次。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 7)]]
-> - **2016–至今 — 开放科学与交互数据中枢演化** 推动文献仓库与底层微观调查数据库（如 [[Skills Toward Employment and Productivity|STEP]] 测评数据库、微观计量数据集）深度打通，演进为集学术文献、实证数据与可视化指标于一体的全球发展科学综合门户。
+> - **2016–至今 — [[Open Science|开放科学]]与交互数据中枢演化** 推动文献仓库与底层微观调查数据库（如 [[Skills Toward Employment and Productivity|STEP]] 测评数据库、微观计量数据集）深度打通，演进为集学术文献、实证数据与可视化指标于一体的全球发展科学综合门户。
 
 ---
 

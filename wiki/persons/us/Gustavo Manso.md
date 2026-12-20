@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 12
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
   - theme/contract-theory
   - theme/innovation
 related_concepts:
+  - "[[Disruptive Innovation]]"
   - "[[Creativity]]"
   - "[[Nature of Innovation]]"
   - "[[People, Not Projects]]"
@@ -35,6 +36,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Pierre Azoulay]]"
 related_facts:
   - "[[Howard Hughes Medical Institute]]"
@@ -45,14 +47,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-05
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美籍金融经济学家与微观契约理论学者，加利福尼亚大学伯克利分校哈斯商学院（Haas School of Business, University of California, Berkeley）金融学讲席教授，金融理论学会（Finance Theory Group）联合创始人。
-> - **核心角色** 当代创新经济学与企业激励契约理论的代表性学者；主张将多臂老虎机探索模型引入微观契约设计，揭示了传统绩效计件考核对颠覆性创新的抑制机制。
+> - **身份位置** 美籍金融经济学家与微观契约理论学者，加利福尼亚大学[[Edmund Burke|伯克]]利分校哈斯商学院（Haas School of Business, University of California, Berkeley）金融学讲席教授，金融理论学会（Finance Theory Group）联合创始人。
+> - **核心角色** 当代创新经济学与企业激励契约理论的代表性学者；主张将多臂老虎机探索模型引入微观契约设计，揭示了传统绩效计件考核对[[Disruptive Innovation|颠覆性创新]]的抑制机制。
 > - **代表贡献** 提出[[Manso's Model of Innovation|曼索创新激励模型]]，在理论上证明了“宽容早期失败结合长程重奖成功”是激励前沿探索的最优机制；与[[Pierre Azoulay|皮埃尔·阿祖莱]]等合作完成针对[[Howard Hughes Medical Institute|霍华德·休斯医学研究所]]与 [[NIH R01 Grant|NIH R01]] 的微观实证检验。
 
 > [!citation-card] 曼索论创新探索的最优激励结构

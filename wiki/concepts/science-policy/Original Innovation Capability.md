@@ -10,7 +10,7 @@ aliases:
 summary: "指科研人员尤其是基础研究人才在探索自然科学本质、发现新规律与创立新原理过程中，实现从0到1根本性与源头性突破的创新素养与产出潜能；该构念强调开拓新方向或颠覆既有范式，与聚焦已有技术路径局部改良或成果转化的渐进性创新相对立，受微观个体特征、中观组织设计与宏观政策环境等多层生态系统要素协同塑造。"
 type: concept
 domain: "science-policy"
-related_count: 45
+related_count: 47
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Top-Notch Innovative Talent]]"
   - "[[Institutional Tolerance for Failure]]"
+  - "[[Creative Literacy]]"
   - "[[Combinatorial Novelty]]"
   - "[[Scientific Uncertainty]]"
   - "[[Academic Freedom]]"
@@ -35,6 +36,7 @@ related_concepts:
   - "[[Ecological Redundancy]]"
   - "[[Grit]]"
   - "[[Engineering-Oriented Cultivation Paradigm]]"
+  - "[[Disruptive Innovation]]"
   - "[[Non-Utilitarian Orientation]]"
   - "[[Negative Entropy]]"
   - "[[Emergence]]"
@@ -74,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -83,7 +85,7 @@ updated: 2026-12-20
 > 原始创新能力（Original Innovation Capability）是指科研人员尤其是从事基础研究的[[Early-Career Researchers|青年学者]]，在揭示自然[[Nature of Science|科学本质]]、发现客观新规律与创立科学新原理过程中，实现从 0 到 1 源头突破的[[Creativity|创造力]]素养、认知特质与产出潜能。该[[Construct|构念]]的核心在于开辟全新科学认知边界、提出非共识科学问题或开创独特[[Paradigm|研究范式]]，与针对已有理论、技术路径进行边际修补或成果推广的渐进性创新（Incremental Innovation）形成鲜明区隔；在[[Top-Notch Innovative Talent|拔尖创新人才]]长周期培养中，原始创新能力的孕育同样依赖基础教育与高等教育阶段对内在好奇心、思维留白、[[Institutional Tolerance for Failure|容错空间]]与身心健康的持续守护。[[Argument_Mo_2026_BNSFC|(莫申江等, 2026)]]; [[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 指向科技人员与创新后备人才探索未知本质、发现新原理与开创新方向的源头创新素养与突破性产出特征。
+> - **含义** 指向科技人员与创新后备人才探索未知本质、发现新原理与开创新方向的源头[[Creative Literacy|创新素养]]与突破性产出特征。
 > - **用途** 帮助科技政策、高等教育与基础教育研究者区分短平快渐进发表或应试刷题与长周期源头突破探索，诊断科研资助与拔尖培养中的体制机制阻碍。
 > - **边界** 聚焦基础研究源头理论发现与从 0 到 1 的范式开拓，不适用于衡量工业应用开发中的工艺改良、技术集成与商业化变现绩效。
 
@@ -158,7 +160,7 @@ updated: 2026-12-20
 > **前序培养生态与阈值守护** 原始创新能力的形成不仅取决于科研职业阶段的资助生态，也高度受制于基础教育与高等教育衔接阶段的人才培养范式；过度追求可量化分数优势会挤压思维留白与容错空间，阻滞从 0 到 1 的源头突破。
 
 > [!claim] [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]]
-> **功利评价挤出与非功利阈值守护** 务凯与李永鑫基于[[Binary-Gated Growth Dynamics|二值门控成长动力学]]指出，[[Engineering-Oriented Cultivation Paradigm|工程化培养范式]]借由标准化刷题与高利害节点筛选固化既有解题路径、剥夺心理闲暇并挤压内在动机与身心健康，使学生深陷既有知识轨道而难以产生从 0 到 1 的颠覆性创新；唯有通过[[Non-Utilitarian Orientation|非功利导向]]保留系统冗余、制度性容错与多元[[Negative Entropy|负熵]]输入，才能长期守护原始创新[[Emergence|涌现]]的底层条件。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
+> **功利评价挤出与非功利阈值守护** 务凯与李永鑫基于[[Binary-Gated Growth Dynamics|二值门控成长动力学]]指出，[[Engineering-Oriented Cultivation Paradigm|工程化培养范式]]借由标准化刷题与高利害节点筛选固化既有解题路径、剥夺心理闲暇并挤压内在动机与身心健康，使学生深陷既有知识轨道而难以产生从 0 到 1 的[[Disruptive Innovation|颠覆性创新]]；唯有通过[[Non-Utilitarian Orientation|非功利导向]]保留系统冗余、制度性容错与多元[[Negative Entropy|负熵]]输入，才能长期守护原始创新[[Emergence|涌现]]的底层条件。[[Argument_Wu_Li_2026_EDR|(务凯和李永鑫, 2026)]]
 
 > [!concept-proposition] 命题四｜[[Organized Scientific Research|高校有组织科研]]载体中的规则错配与三重压力会将原始创新置换为渐进式“总结式突破”
 > **制度博弈下的原创目标偏移** 剖析高校科研载体在嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]过程中，战略攻坚使命与传统个体评价规则失配如何导致原创探索让位于稳妥增量。

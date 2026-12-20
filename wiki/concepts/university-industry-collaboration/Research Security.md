@@ -8,10 +8,10 @@ aliases:
 summary: "大学与科研体系为保护学术研究、关键技术与知识产权免受外国不当干预、经济间谍活动与未经授权转移而建立的制度性风险防范机制；近年在大国地缘技术博弈中进一步上升为国家科技治理重塑国际科研合作边界、将学术自治置于国家安全合规之下的核心治理工具。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 36
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 42
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/research-security
   - theme/higher-education
@@ -21,6 +21,7 @@ tags:
   - region/us
 related_concepts:
   - "[[Knowledge Transfer]]"
+  - "[[Open Science]]"
   - "[[Academic Freedom]]"
   - "[[Geopolitics]]"
   - "[[Operationalization]]"
@@ -30,16 +31,21 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Dual-Use Technology]]"
   - "[[Foreground IP]]"
+  - "[[Internationalism]]"
   - "[[Academic Risk Aversion]]"
   - "[[Securitization of Technology]]"
+  - "[[Disruptive Innovation]]"
   - "[[Technology-Oriented Social Contract]]"
   - "[[Competitiveness]]"
   - "[[Creativity]]"
+  - "[[Brain Drain]]"
   - "[[Research Universities]]"
   - "[[Variable]]"
   - "[[Innovation Ecosystem]]"
   - "[[University-Industry Collaboration]]"
   - "[[De-risking]]"
+  - "[[Total War]]"
+  - "[[Paradigm]]"
   - "[[China Competence]]"
   - "[[Sensitive Research]]"
 related_theories:
@@ -64,13 +70,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-11-20
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Research Security
-> 研究安全（Research Security）指大学、科研机构与资助部门为保护学术研究活动、敏感技术成果、知识产权以及科研人员，免受外国政府不当干预、经济间谍活动以及未授权[[Knowledge Transfer|知识转移]]威胁而建立的一整套制度性风险防范与合规治理框架。它不仅涵盖针对技术系统的安全防护，更聚焦跨国与跨机构科研伙伴关系中的人为与结构性风险，核心在于在开放科学、[[Academic Freedom|学术自由]]与国家安全防线之间寻求动态平衡。[[Argument_Dean_2025_UICollaborationSupport|(Dean et al., 2025, pp. 249–250)]]; [[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1061)]]
+> 研究安全（Research Security）指大学、科研机构与资助部门为保护学术研究活动、敏感技术成果、知识产权以及科研人员，免受外国政府不当干预、经济间谍活动以及未授权[[Knowledge Transfer|知识转移]]威胁而建立的一整套制度性风险防范与合规治理框架。它不仅涵盖针对技术系统的安全防护，更聚焦跨国与跨机构科研伙伴关系中的人为与结构性风险，核心在于在[[Open Science|开放科学]]、[[Academic Freedom|学术自由]]与国家安全防线之间寻求动态平衡。[[Argument_Dean_2025_UICollaborationSupport|(Dean et al., 2025, pp. 249–250)]]; [[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1061)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向科研合作生态中保护国家与机构核心无形资产、关键技术与科研人员免受外部[[Geopolitics|地缘政治]]风险侵害的制度防线。
@@ -120,7 +126,7 @@ updated: 2026-11-20
 > **宏观地缘竞争与科技契约工具化转向** 这类命题探讨在大国地缘竞争加剧背景下，科研安全如何从大学行政后勤的细微合规条款，演化为国家层面统领国际科研交流与技术流动的战略性治理工具。
 
 > [!claim] [[Argument_Fan_2026_BCAS|樊春良 (2026)]]
-> **科学国际主义退潮与战略工具化** 2016 年以来，主要大国正式将科研安全纳入科技治理核心议程，并在 2020—2024 年间将其全面法定化。国际科学合作首次被系统性置于国家安全与大国技术竞争框架之下，直接撕裂了二战后建立在开放交流与知识普遍主义基础上的科学国际主义公理，推动科学活动从公共知识品供给向国家地缘战略工具深度迁移，科学自治演变为必须响应外部安全审查的条件化自治。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1061)]]
+> **科学[[Internationalism|国际主义]]退潮与战略工具化** 2016 年以来，主要大国正式将科研安全纳入科技治理核心议程，并在 2020—2024 年间将其全面法定化。国际科学合作首次被系统性置于国家安全与大国技术竞争框架之下，直接撕裂了二战后建立在开放交流与知识普遍主义基础上的科学国际主义公理，推动科学活动从公共知识品供给向国家地缘战略工具深度迁移，科学自治演变为必须响应外部安全审查的条件化自治。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1061)]]
 
 ---
 
@@ -139,7 +145,7 @@ updated: 2026-11-20
 > **合规寒蝉效应与认知生态收缩** 当科研安全审查由特定军民两用领域外溢至广谱基础探索时，将带来多重负向后果：一方面，刚性安全合规与潜在的政治追责加剧了[[Academic Risk Aversion|学术避险主义]]，导致学者回避高风险或前沿国际合作；另一方面，先进制程与技术限制的强化阻碍了全球顶尖科研人才流动，加剧了全球科学网络的阵营化割裂，严重动摇全球前沿创新的源头生态。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1061, 1064)]]
 
 > [!claim] [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]]
-> **[[Securitization of Technology|技术安全化]]侵蚀链与科研生态封闭化** 半导体竞争逻辑从商业效率向大国地缘博弈的提升，推动联邦政府将科研安全审查层层穿透至大学微观科研。外籍人才政策与跨国交流审查以意识形态与国别划线，迫使高校学术共同体从全球开放协作走向消极合作与科研生态封闭化；这不仅挤压了学者的自由探索空间，更在长远上动摇颠覆性创新的多元源头生态。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 24–26)]]
+> **[[Securitization of Technology|技术安全化]]侵蚀链与科研生态封闭化** 半导体竞争逻辑从商业效率向大国地缘博弈的提升，推动联邦政府将科研安全审查层层穿透至大学微观科研。外籍人才政策与跨国交流审查以意识形态与国别划线，迫使高校学术共同体从全球开放协作走向消极合作与科研生态封闭化；这不仅挤压了学者的自由探索空间，更在长远上动摇[[Disruptive Innovation|颠覆性创新]]的多元源头生态。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 24–26)]]
 
 ---
 
@@ -175,7 +181,7 @@ updated: 2026-11-20
 > > - **官僚压制论** 批评层层加码的申报表、背景审查与审批延宕，极大地消耗了科研人员宝贵的科研探索精力。
 
 > [!critique] 外部批评
-> - **学术界的寒蝉效应与族裔偏见** 过度泛化的安全调查往往导致特定族裔背景（如华裔）的科学家面临不公正的怀疑与审查，促发学术恐惧与顶尖人才流失。
+> - **学术界的寒蝉效应与族裔偏见** 过度泛化的安全调查往往导致特定族裔背景（如华裔）的科学家面临不公正的怀疑与审查，促发学术恐惧与顶尖[[Brain Drain|人才流失]]。
 > - **中小机构与年轻学者的资源劣势** 顶尖[[Research Universities|研究型大学]]有充沛资源组建庞大的合规团队，而一般院校由于缺乏专业法务与安全人员支持，往往采取一刀切的禁用策略，加剧学术不平等。
 
 > [!warning] 适用局限
@@ -200,7 +206,7 @@ updated: 2026-11-20
 > - [[Argument_Dean_2025_UICollaborationSupport|Dean et al. (2025)]] — 阐述滑铁卢大学如何在[[University-Industry Collaboration|产学合作]]中通过设立保障研究（Safeguarding Research）专业团队，在[[Academic Freedom|学术自由]]与安全防护之间达成平衡，化解教师的地缘与法律焦虑并支撑高额产业研发网络。
 > - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从长时段[[Social Contract of Science|科学社会契约]]演化视角，系统论证 2016 年以来科研安全如何上升为大国竞争核心议题并全面法定化，揭示其对科学国际主义公理的瓦解与学术自治受限机制。
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 结合《[[CHIPS and Science Act|芯片与科学法案]]》与美国[[Research Universities|研究型大学]]实践，系统阐明半导体竞争逻辑的[[Securitization of Technology|技术安全化]]转向如何将安全审查穿透至大学微观科研，揭示外籍人才限制与跨国学术壁垒导致的科研生态封闭化与学术自主受损困境。
-> - [[Argument_Luo_2026_IFDCK|Luo (2026)]] — 系统解构德国 2015–2024 年间科研资助由开放合作向去风险安全防范的历时转向，揭示科研安全审查要求与外贸出口管制法规对大学自治传统与涉华合作生态造成的深层体制冲击。
+> - [[Argument_Luo_2026_IFDCK|Luo (2026)]] — 系统解构德国 2015–2024 年间科研资助由开放合作向[[De-risking|去风险]]安全防范的历时转向，揭示科研安全审查要求与外贸出口管制法规对大学自治传统与涉华合作生态造成的深层体制冲击。
 
 ---
 
@@ -208,7 +214,7 @@ updated: 2026-11-20
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[De-risking]] | Concept | 欧洲及国际科技治理中重塑科研安全边界与风险合规审查的总体战略范式。 |
+> | [[De-risking]] | Concept | 欧洲及国际科技治理中重塑科研安全边界与风险合规审查的[[Total War\|总体战]]略[[Paradigm\|范式]]。 |
 > | [[China Competence]] | Concept | 德国高校为应对科研安全与地缘博弈而系统建构的法律合规与战略研判能力。 |
 > | [[Academic Freedom]] | Concept | 研究安全制度设计必须保护与平衡的核心学术价值基石。 |
 > | [[Securitization of Technology]] | Concept | 驱动科研安全从微观合规演进为宏观地缘战略工具的核心理论与政治逻辑。 |

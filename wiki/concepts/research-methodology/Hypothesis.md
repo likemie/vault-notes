@@ -7,7 +7,7 @@ aliases:
 summary: "对变量间关系的推测性陈述，是连接理论构念与经验数据的逻辑桥梁。规范假设要求明确陈述变量关系、具备经验可检验性与逻辑即时性，并通过操作化转化为可测量指标，在零假设与备择假设的互斥架构下推进证伪检验。"
 type: concept
 domain: "research-methodology"
-related_count: 44
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Creativity]]"
   - "[[Preregistration]]"
+  - "[[Open Science]]"
   - "[[Emergence]]"
   - "[[Epistemology]]"
 related_theories:
@@ -69,7 +70,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-14
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -169,7 +170,7 @@ updated: 2026-11-11
 > - **1970 — 柯林格提出行为研究好假设准则** 柯林格在《行为研究基础》中系统界定假设形式逻辑标准，确立变量关系陈述与经验可检验性双重基准。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, p. 11)]]
 > - **1972–1981 — 梅达沃论思辨预想与逻辑即时性** 梅达沃在《归纳与直觉在科学思考中的角色》中阐发科学假设的[[Creativity|创造性]]冒险本质，提出逻辑即时性概念，强调排他性假设的信息增量价值。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, p. 11)]]
 > - **1990s–2000s — 多变量假设网络与中介模型普及** 随着结构方程模型的发展，研究者超越单一自变量—因变量线性假说，广泛发展涵盖中介变量与调节变量的复合假设链。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch07|(Cohen et al., 2011, Ch. 7, p. 140)]]
-> - **2010s 至今 — [[Preregistration|预注册]]运动与防范 HARKing 规范化** 开放科学倡导研究方案预注册，严格区分探索性假设生成与验证性假设检验，系统防范基于结果反向编造假设（HARKing）的学术不端风险。
+> - **2010s 至今 — [[Preregistration|预注册]]运动与防范 HARKing 规范化** [[Open Science|开放科学]]倡导研究方案预注册，严格区分探索性假设生成与验证性假设检验，系统防范基于结果反向编造假设（HARKing）的学术不端风险。
 
 ---
 

@@ -27,6 +27,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Data Infrastructure]]"
   - "[[Document]]"
+  - "[[Open Science]]"
   - "[[Ontology]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Typicality]]"
   - "[[Study Abroad]]"
   - "[[Research Translation]]"
+  - "[[Disruptive Innovation]]"
   - "[[Team Science]]"
   - "[[Scientific Method]]"
   - "[[Heterogeneity]]"
@@ -77,14 +79,14 @@ sources:
   - "[[sources/Lin_2023_SciData/Lin_2023_SciData|Lin_2023_SciData]]"
 status: active
 created: 2026-11-01
-updated: 2026-12-08
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lin_2023_SciData"
 argument_key: "Argument_Lin_2023_SciData"
 argument_display_title: "SciSciNet: A large-scale open data lake for the science of science research"
 argument_kind: "journal-article"
-argument_related_count: 46
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -117,7 +119,7 @@ journal: Scientific Data
 > | **商业学术文献数据库** | [[Web of Science]], Scopus, [[Dimensions]] | 专家审定源刊，提供严谨引文索引与部分资助对齐 | — | — | 订阅费用高昂，算法黑箱，严禁大规模全量数据再分发 |
 > | **上游基金与政策数据库** | [[National Institutes of Health\|美国国立卫生研究院]]项目检索系统（National Institutes of Health RePORTER, NIH RePORTER）, [[National Science Foundation\|美国国家科学基金会]]资助库（National Science Foundation Awards, NSF Awards）, Overton | 收录公共研发项目拨款明细或政策引文 | ✓ | ✓ | 与外部学术发表缺乏直接结构化链接，多为非结构化文本 |
 > | **下游应用与转化数据** | PatentsView, Marx & Fuegi, [[ClinicalTrials.gov]] | 覆盖专利文本、专利对科学引文与全球临床试验注册 | ✓ | ✓ | 独立运作，与基础科学论著存在跨域数据壁垒 |
-> | **统一开放科学学数据湖** | [[SciSciNet]] | 整合核心论著、学者性别推断、基金资助、专利与全量预计算指标 | ✓ | ✓ | 以开源公共品形态降低实证门槛，保障跨研究完全可复现 |
+> | **统一[[Open Science\|开放科学]]学数据湖** | [[SciSciNet]] | 整合核心论著、学者性别推断、基金资助、专利与全量预计算指标 | ✓ | ✓ | 以开源公共品形态降低实证门槛，保障跨研究完全可复现 |
 >
 > *注*。改编自 Lin et al. (2023, Table 1)。主流科学学数据源特性与开放程度对比。
 
@@ -275,7 +277,7 @@ journal: Scientific Data
 
 > [!sub-claim] 1. 全库测算颠覆性指数确证了小团队更容易开辟新方向
 
-> [!evidence-grid] 团队规模与颠覆性创新实证规律复现
+> [!evidence-grid] 团队规模与[[Disruptive Innovation|颠覆性创新]]实证规律复现
 > - **颠覆性百分位随团队扩张持续下降** 对库内 48,581,274 篇具有完整引证关系的出版物全量解算颠覆性指数（$D = \frac{n_i - n_j}{n_i + n_j + n_k}$）表明，合著团队人数增加与成果颠覆性百分位呈严格负相关，平均被引量则同步攀升，属于 [[Team Science|团队科学]]（Team Science）经典组织分工法则。
 > - **高颠覆性成果高度富集于微型团队** 跻身全库前 5% 高颠覆性的成果绝大多数由单人或微型团队产出，大团队产出顶尖高引成果的概率随团队扩张显著增加。
 > - **近五千万篇文献确证团队分工规律** 在超大样本上证实了 Wu et al. (2019) 提出的组织分工规律：小团队倾向于开拓新方向，大团队则倾向于跟进与巩固既有范式。

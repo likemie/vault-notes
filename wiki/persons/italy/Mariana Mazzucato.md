@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: italy
 person_region: "italy"
-person_related_count: 34
+person_related_count: 35
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Historical Amnesia]]"
   - "[[Market Shaping and Creating]]"
+  - "[[Disruptive Innovation]]"
   - "[[Mission-Oriented Research]]"
   - "[[Patient Capital]]"
   - "[[Grand Challenges]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -91,7 +92,7 @@ updated: 2026-12-08
 > [!timeline] 生平与职涯
 > - **1968** 出生于意大利罗马，后随家庭移居美国。
 > - **1999** 获得新社会研究学院（The New School for Social Research）经济学博士学位。
-> - **2013** 出版代表作《企业型国家》（*The Entrepreneurial State*），系统论证了国家在苹果智能手机、生物制药、互联网等关键颠覆性创新中承担早期高风险投资的引领者角色。
+> - **2013** 出版代表作《企业型国家》（*The Entrepreneurial State*），系统论证了国家在苹果智能手机、生物制药、互联网等关键[[Disruptive Innovation|颠覆性创新]]中承担早期高风险投资的引领者角色。
 > - **2017** 创立伦敦大学学院创新与公共目的研究所（IIPP），并担任创始所长。
 > - **2018** 受[[EU|欧盟]]委员会委托发布政策报告《欧盟使命导向研究与创新》（*[[Mission-Oriented Research]] & Innovation in the European Union*），同年在《工业与企业变迁》（*Industrial and Corporate Change*）发表关于[[Mission-Oriented Innovation Policy|使命导向创新政策]]挑战与机遇的奠基性期刊文章。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 803–815)]]
 > - **2021 至今** 担任世界卫生组织全民健康经济学委员会（WHO Council on the Economics of Health for All）主席。

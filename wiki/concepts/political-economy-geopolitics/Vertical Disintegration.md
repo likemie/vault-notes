@@ -14,7 +14,7 @@ aliases:
 summary: "纵向离散指原本整合在大型垄断企业内部的研发、设计、制造与封装等全价值链环节，解构并分散至专业化设计公司、代工厂、设备商与测试商等独立实体的产业组织形态；该结构赋予产业敏捷产品创新优势，但导致跨环节协调失灵、长周期基础研究萎缩，并在当代演化为极度地理集中与单点咽喉依赖的跨国多阶段网络，使单一国家推行封闭式国家冠军策略在现代彻底失效。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Electronic Design Automation]]"
   - "[[Competitiveness]]"
   - "[[Paradigm]]"
+  - "[[Disruptive Innovation]]"
   - "[[Embedded Network Governance]]"
   - "[[Corporate R&D Labs]]"
   - "[[Assemblage]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-11-03
+updated: 2026-12-21
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-11-03
 > | **组织形态** | 模块化脱钩、无晶圆设计商、专业代工厂、设备商多边协作 | 单一巨头企业内部集成研发、EDA、晶圆制造与封测 |
 > | **资本与进入门槛** | 设计企业无需承担数十亿至数百亿美元建厂固定成本，进入壁垒极低 | 必须承担全产业链重资产投资，沉没资本与技术换代风险极高 |
 > | **创新优势** | 细分模块内专业化程度极高、设计迭代与微架构创新极其敏捷 | 跨部门内部信息无缝交互、能有效承受长周期颠覆性架构探索 |
-> | **核心失灵与缺陷** | 跨环节协调失灵、共性技术供给不足、单点咽喉依赖与断链风险 | 组织官僚化僵化、对非主营颠覆性创新产生阻抗、大宗产能沉没锁定 |
+> | **核心失灵与缺陷** | 跨环节协调失灵、共性技术供给不足、单点咽喉依赖与断链风险 | 组织官僚化僵化、对非主营[[Disruptive Innovation\|颠覆性创新]]产生阻抗、大宗产能沉没锁定 |
 > | **公共治理需求** | 依赖国家“[[Embedded Network Governance\|嵌入式网络治理]]”搭建测试平台，或依托多边产业联盟协作 | 依赖企业内部行政层级指挥与长期[[Corporate R&D Labs\|企业中央实验室]]研发预算自给 |
 
 ---

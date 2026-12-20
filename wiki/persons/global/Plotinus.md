@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: global
 person_region: "global"
-person_related_count: 26
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -27,13 +27,13 @@ tags:
 related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Ontology]]"
-  - "[[Document]]"
+  - "[[Esoteric Mimesis]]"
   - "[[Sensual Appearance of the Idea]]"
   - "[[Epistemology]]"
   - "[[Aesthetic Education]]"
   - "[[Presence]]"
   - "[[Mimesis]]"
-  - "[[Esoteric Mimesis]]"
+  - "[[Platonic Ideas]]"
   - "[[Aesthetic State]]"
   - "[[Apollonian and Dionysian]]"
 related_theories:
@@ -57,10 +57,11 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-12-17
 > [!person-profile] 人物档案
 > - **身份位置** 公元 3 世纪古代晚期罗马帝国哲学家，[[Neoplatonic Aesthetics|新柏拉图主义]]学派集大成者，曾于亚历山大里亚与罗马讲学授徒。
 > - **核心角色** 在欧洲哲学史上重构[[Plato|柏拉图]]理念论，确立“太一、理智、灵魂”的三层本体流溢说；在[[Philosophical Aesthetics|美学]]维度开创“美是感性与理智和解”的思想传统，为近代德国唯心论美学提供了古典[[Ontology|本体论]]根基。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
-> - **代表[[Document|文献]]** 《九章集》（*Enneads*，由弟子波菲利编纂为六部九卷）。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55)]]
+> - **代表贡献** 著《九章集》（*Enneads*，由弟子波菲利编纂为六部九卷），创立新柏拉图主义美学与[[Esoteric Mimesis|秘传模仿论]]。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55)]]
 
 > [!citation-card] 哈默迈斯特论普罗提诺的美学史地位
 > 正如谢林一样，[[Georg Wilhelm Friedrich Hegel|黑格尔]]将美界定为[[Sensual Appearance of the Idea|理念的感性显现]]，把艺术呈现为感性世界与理智世界的和解，这一表述强有力地延续了以普罗提诺为代表的新柏拉图主义传统。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
@@ -116,12 +117,12 @@ updated: 2026-12-17
 > - **艺术超越[[Mimesis|摹仿]]的本体提升与[[Esoteric Mimesis|秘传模仿论]]** 普罗提诺在《九章集》（V, 8, 1）中反驳柏拉图对艺术摹仿的贬抑，主张艺术家转身离开可见自然景物、直接模仿永恒理智原型（[[Esoteric Mimesis|秘传模仿论]]），这一进路被谢林在中期《[[Philosophy of Art|艺术哲学]]》中直接承接；而在创生体验上，普罗提诺将宇宙流溢比作“无痛分娩”，与谢林借用《新约》“反倒虚己”（*kenosis*）强调艺术创作之孤独煎熬形成鲜明对照。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 78–81)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论席勒承继美爱合一与酒神狂喜（pp. 54–55）；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论谢林承接秘传模仿论并与无痛流溢对照（pp. 78–81）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论感性理智和解与丑论（pp. 95, 105）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论席勒承继美爱合一与酒神狂喜（pp. 54–55）；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论谢林承接秘传模仿论并与无痛流溢对照（pp. 78–81）；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]提及《悲剧的诞生》中太一创生世界回荡其太一流溢母题（p. 143）。
 
 ---
 
 > [!person-network] 关系网络
-> - **古典哲学渊源与改造对象** [[Plato|柏拉图]] — 普罗提诺继承并改造柏拉图理念论，打破其将艺术斥为影子的摹仿偏见，赋予艺术直通理念的本体地位。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
+> - **古典哲学渊源与改造对象** [[Plato|柏拉图]] — 普罗提诺继承并改造[[Platonic Ideas|柏拉图理念]]论，打破其将艺术斥为影子的摹仿偏见，赋予艺术直通理念的本体地位。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
 > - **近代美学继承者** [[Friedrich Schiller|弗里德里希·席勒]] — 席勒吸收普罗提诺美与爱的合一学说，在《审美教育书简》中将爱确立为主客融合的终极力量。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55)]]
 > - **思辨唯心论美学继承者** [[Friedrich Wilhelm Joseph Schelling|弗里德里希·谢林]] — 谢林哲学将自然与精神在艺术中的同一作为最高呈现，延续了普罗提诺理智感性一体的新柏拉图主义构架。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
 > - **唯心论集大成继承者** 格奥尔格·威廉·弗里德里希·黑格尔 — [[Hegel's Aesthetics|黑格尔美学]]将美界定为“理念的感性显现”，系统推进了普罗提诺开启的感性与理智和解传统。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
@@ -136,11 +137,8 @@ updated: 2026-12-17
 > > - **新柏拉图主义神秘主义立场** 主张真正的美在于超越经验物质世界，灵魂通过内省与审美沉醉脱离肉身，复归于不可言说的超验太一。
 > > - **德国唯心论历史化改造立场** 黑格尔等人批评普罗提诺缺乏具体的历史辩证演进，坚持理念的感性显现必须在人类具体的历史文化与社会制度实践中展开。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
 
-> [!critique] 物质消极论对现实感性力量的贬损
-> 现代美学批判指出，普罗提诺将丑陋完全归处于灵魂对肉体与物质的沉溺，预设了物质本质上具有消极阻滞性的本体论偏见，未能充分认识物质质料本身对艺术创造的积极生产潜能。
-
-> [!warning] 审美体验神秘化对公共交往界限的逾越
-> 普罗提诺晚年自述，灵魂与太一的终极合一属于不可通过普通概念传递的秘契体验，这种高度内在化的出神状态难以转化为具有普遍可交流性的公共理性标准。
+> [!warning] 未解问题与边界
+> 普罗提诺将丑陋归咎于灵魂对肉体与物质的沉溺，预设了物质本质上具有消极阻滞性的本体论偏见，未能充分认识物质质料对艺术创造的积极潜能；同时，他晚年自述灵魂与太一的终极合一属于不可通过普通概念传递的秘契体验，这种高度内在化的出神状态难以转化为具有普遍可交流性的公共理性标准。
 
 ---
 

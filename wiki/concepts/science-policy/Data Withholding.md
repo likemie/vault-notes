@@ -10,7 +10,7 @@ aliases:
 summary: "科学社会学与科技政策概念，指学术研究人员在同行索取用于验证或拓展研究的实验材料（如细胞系、质粒、突变动物）或未发表的底层研究数据时，出于商业利益保护、先发发表竞争或专利合规借口，采取拒绝提供、拖延答复或施加严苛限制条件的非共享防卫行为。"
 type: concept
 domain: "science-policy"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Reach-Through Rights]]"
   - "[[Research Tool]]"
   - "[[Material Transfer Agreement]]"
+  - "[[Open Science]]"
   - "[[Analytical Stance]]"
   - "[[Document]]"
   - "[[Independent Variable]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -144,7 +145,7 @@ updated: 2026-11-11
 > > [!axis] [[Robert K. Merton|默顿]]科学共产主义规范 vs 优先权竞争与自我防护
 > > 争论材料扣留是否必然构成对科学规范的背叛。
 > >
-> > - **开放科学[[Analytical Stance|批判立场]]（David, 2004; Nelson, 2004）** 坚持科学知识与实验输入品的公开共享是公有规范的核心，材料扣留破坏了科学自我纠错与快速累积的基础。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, p. 1061)]]
+> > - **[[Open Science|开放科学]][[Analytical Stance|批判立场]]（David, 2004; Nelson, 2004）** 坚持科学知识与实验输入品的公开共享是公有规范的核心，材料扣留破坏了科学自我纠错与快速累积的基础。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, p. 1061)]]
 > > - **科学竞赛现实主义立场（Strandburg, 2008）** 科学界高度依赖首发优先权作为学术评价奖赏，在重要跟进成果发表前适度控制独特材料外流是年轻科研团队维系生存的竞争策略。
 
 > [!warning|limits] 适用局限

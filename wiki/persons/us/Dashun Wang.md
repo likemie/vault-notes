@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 37
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[Metascience]]"
   - "[[Document]]"
+  - "[[Disruptive Innovation]]"
   - "[[Team Science]]"
   - "[[Creativity]]"
   - "[[Citation Disparity]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -78,7 +79,7 @@ updated: 2026-12-08
 > [!person-profile] 人物档案
 > - **身份位置** 美籍华裔计算社会科学家与统计物理学者，西北大学凯洛格管理学院技术讲席教授，麦考密克工程学院工业工程与管理科学系教授，科学学与创新科学中心（CSSI）创始主任。
 > - **核心角色** 当代科学学（[[Metascience|Science of Science]]）与创新动力学的主要开拓者之一，专注于融合全量[[Document|文献]]计量大数据、图表示学习与数理建模，识别微观科研行为与宏观知识演化规律。
-> - **代表贡献** 建立团队规模与颠覆性创新的反比定律（[[Team Science|团队科学]]）、量化职业生涯[[Creativity|创造力]]聚集的“热手效应”（Hot Streaks）、创立单篇文献引文动力学最小模型（WSB 模型）与[[Universality of Citation Distributions|引文分布普适性]]规律，并与导师[[Albert-László Barabási|艾伯特-拉斯洛·巴拉巴西]]合撰里程碑专著《科学学》（*The Science of Science*）。
+> - **代表贡献** 建立团队规模与[[Disruptive Innovation|颠覆性创新]]的反比定律（[[Team Science|团队科学]]）、量化职业生涯[[Creativity|创造力]]聚集的“热手效应”（Hot Streaks）、创立单篇文献引文动力学最小模型（WSB 模型）与[[Universality of Citation Distributions|引文分布普适性]]规律，并与导师[[Albert-László Barabási|艾伯特-拉斯洛·巴拉巴西]]合撰里程碑专著《科学学》（*The Science of Science*）。
 
 > [!citation-card] 王大顺论科学学研究纲领
 > 科学学将科学本身置于实证显微镜下，借助全量机器可读元数据与复杂系统模型，把零散的科研经验升华为具备预测力与可重复性的科学规律。科学知识库的爆发式增长不仅改变了研究方式，更使系统量化发现机制、合作形态与创新路径成为可能。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 1–3)]]

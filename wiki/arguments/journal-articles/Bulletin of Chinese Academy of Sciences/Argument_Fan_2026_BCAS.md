@@ -31,6 +31,7 @@ related_concepts:
   - "[[Avatar]]"
   - "[[The Sublime]]"
   - "[[Competitiveness]]"
+  - "[[Disruptive Innovation]]"
   - "[[Horizontal Coordination]]"
   - "[[Grand Challenges]]"
   - "[[Variable]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[Curiosity-Driven Research]]"
   - "[[Mimesis]]"
   - "[[Original Innovation Capability]]"
+  - "[[Open Science]]"
   - "[[Cognitive Authority]]"
   - "[[Scientific Mobility]]"
   - "[[Gold Standard Science]]"
@@ -92,14 +94,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-05
-updated: 2026-12-15
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Fan_2026_BCAS"
 argument_key: "Argument_Fan_2026_BCAS"
 argument_display_title: "科学还是无止境的边疆吗——从“科学的社会契约”看美国科学政策的过去与未来"
 argument_kind: "journal-article"
-argument_related_count: 62
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -233,7 +235,7 @@ journal: "Bulletin of Chinese Academy of Sciences"
 
 > [!tension] 安全红利消退与财政赤字下的重新签约危机
 > - **立论一：削减科研预算与强化问责（国会与公众视角）** 冷战终结后国家安全紧迫感减弱，面对巨额联邦财政赤字，纳税人经费必须用于能立竿见影提振经济与就业的实用领域，科学界必须接受外部经济问责。
-> - **立论二：捍卫自由探索与长远储备（科学共同体视角）** 基础科学具有不可预测性，过早追求实用化将扼杀真正的颠覆性创新，国家仍应保持对大学基础探索的机构性兜底。
+> - **立论二：捍卫自由探索与长远储备（科学共同体视角）** 基础科学具有不可预测性，过早追求实用化将扼杀真正的[[Disruptive Innovation|颠覆性创新]]，国家仍应保持对大学基础探索的机构性兜底。
 
 > [!sub-claim] 2. 巴斯德象限与[[Horizontal Coordination|跨部门协同]]：四项制度重构举措
 
@@ -336,7 +338,7 @@ journal: "Bulletin of Chinese Academy of Sciences"
 面对全球科技治理碎片化与阵营化风险，单纯[[Mimesis|模仿]]西方短期功利性做法将严重动摇[[Original Innovation Capability|原始创新]]根基。
 
 > [!pathways] 全球科技治理变局下中国基础研究战略应对路径
-> - **国际合作边界重塑与开放科学捍卫** 警惕科研安全壁垒与阵营化撕裂全球合作网络，积极构筑具有韧性的国际学术交流机制。
+> - **国际合作边界重塑与[[Open Science|开放科学]]捍卫** 警惕科研安全壁垒与阵营化撕裂全球合作网络，积极构筑具有韧性的国际学术交流机制。
 > - **美国模式情境性警示与防范盲从** 认识到美方转向是特定竞争焦虑与民粹政治催生的产物，牺牲底层认知换取即时能力的极端做法绝非普适道路。
 > - **自由探索与战略任务的高水平协同** 统筹双重能力建设：一方面耐得住寂寞，保持对自由探索类基础研究的长期稳定资助定力；另一方面提升在关键核心技术领域的组织统筹效能，实现基础科学、共性技术与现代化产业体系的深度融合。
 

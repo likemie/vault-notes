@@ -10,7 +10,7 @@ aliases:
 summary: "以应对重大社会挑战和变革性系统转型为核心导向，通过主动塑造与共创市场、战略方向引导、挑选意愿者、三层公共动态能力构建与引领和学习范式推动创新的公共政策体系"
 type: concept
 domain: "science-policy"
-related_count: 65
+related_count: 69
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Research Translation]]"
   - "[[Public Value]]"
   - "[[Dynamic Assessment]]"
+  - "[[Motivation Crowding-Out Effect]]"
   - "[[Reflexivity]]"
   - "[[Areas of Knowledge]]"
   - "[[Transformative System Failures]]"
@@ -55,10 +56,13 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Regulatory Sandbox]]"
   - "[[Horizontal Coordination]]"
+  - "[[Organized Scientific Research]]"
   - "[[Research Universities]]"
   - "[[Electronic Design Automation]]"
+  - "[[Disruptive Innovation]]"
   - "[[Determinism]]"
   - "[[Neoliberalism]]"
+  - "[[Open Science]]"
   - "[[Academic Freedom]]"
   - "[[Cognitive Deskilling]]"
 related_theories:
@@ -95,7 +99,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -163,7 +167,7 @@ updated: 2026-12-12
 > [!quad-grid] ROAR 政策[[Analytic Framework|分析框架]]四大支柱（[[Argument_Mazzucato_2018_ICC|Mazzucato, 2018, pp. 809–810]]）
 > - **战略路径与方向（Routes）** 公共政策主动确立社会转型方向，通过广泛的民主审议确保方向合法性，将宏大挑战转化为聚焦载体。
 > - **探索型组织能力（Organizations）** 构建具备试错自主权、能够容忍早期失败并提供长期[[Patient Capital|耐性资本]]（Patient Capital）的去中心化公共机构网络。
-> - **[[Public Value|公共价值]][[Dynamic Assessment|动态评估]]（Assessment）** 超越静态[[Cost-Benefit Analysis|成本收益分析]]（CBA）与挤出效应假设，建立涵盖全价值链溢出与系统转型的公共价值动态监测体系。
+> - **[[Public Value|公共价值]][[Dynamic Assessment|动态评估]]（Assessment）** 超越静态[[Cost-Benefit Analysis|成本收益分析]]（CBA）与[[Motivation Crowding-Out Effect|挤出效应]]假设，建立涵盖全价值链溢出与系统转型的公共价值动态监测体系。
 > - **风险与收益共享（Risks & rewards）** 构建公私对等的收益共享机制（股权保留、特许权提成、价格上限），消除“风险社会化、收益私有化”的制度不公。
 
 > [!quad-grid] [[Public Dynamic Capabilities|公共部门动态能力]]的三层演化矩阵（[[Argument_Kattel_Mazzucato_2018_ICC|Kattel & Mazzucato, 2018, pp. 796–798]]）
@@ -212,7 +216,7 @@ updated: 2026-12-12
 > [!claim] [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]
 > **[[Picking the Willing|挑选意愿者]]机制与战略方向塑造** 使命导向政策确立了一种新型的垂直干预逻辑，政策不选定特定企业或单一产业（“挑选赢家”），是选定必须实现的社会转型方向，并“挑选意愿者”（Picking the willing）——即在全经济范围内激励所有愿意致力于解决该挑战的跨行业公私组织。通过以问题为核心拉动[[Horizontal Coordination|跨部门协同]]和自下而上的多元探索，既避免了特定行业的寻租俘获，又带动了传统低技术产业的系统革新。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–806)]]
 >
-> **应用实例：半导体战略攻坚中的使命导向有组织科研** 在《[[CHIPS and Science Act|芯片与科学法案]]》战略部署下，联邦政府以半导体供应链安全与关键技术自主为战略使命，通过 [[National Science Foundation|NSF]] 工程学学部（ENG）[[Engineering Research Centers|工程研究中心]]（[[Engineering Research Centers|ERC]]）与技术创新伙伴署（[[Directorate for Technology, Innovation and Partnerships|TIP]]）定向资助跨界联盟；[[Research Universities|研究型大学]]打破单一学科自由探索壁垒，围绕[[Electronic Design Automation|电子设计自动化]]（EDA）软件、宽禁带半导体与异构封装等国家急需领域组建跨校跨企攻关中心，驱动高等教育从市场中立适配转向国家战略使命导向的有组织科研。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 20–21)]]
+> **应用实例：半导体战略攻坚中的使命导向[[Organized Scientific Research|有组织科研]]** 在《[[CHIPS and Science Act|芯片与科学法案]]》战略部署下，联邦政府以半导体供应链安全与关键技术自主为战略使命，通过 [[National Science Foundation|NSF]] 工程学学部（ENG）[[Engineering Research Centers|工程研究中心]]（[[Engineering Research Centers|ERC]]）与技术创新伙伴署（[[Directorate for Technology, Innovation and Partnerships|TIP]]）定向资助跨界联盟；[[Research Universities|研究型大学]]打破单一学科自由探索壁垒，围绕[[Electronic Design Automation|电子设计自动化]]（EDA）软件、宽禁带半导体与异构封装等国家急需领域组建跨校跨企攻关中心，驱动高等教育从市场中立适配转向国家战略使命导向的有组织科研。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 20–21)]]
 
 ---
 
@@ -220,7 +224,7 @@ updated: 2026-12-12
 > **制度对称性与[[Public Value|公共价值]]循环** 当公共资金在早期创新中承担了公共风险投资（VC）的功能时，必须构建公私对等的分配机制以避免“风险社会化、收益私有化”。
 
 > [!claim] [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]
-> **风险收益对称共享命题** 公共机构通过大额早期投资为颠覆性创新承担了极端不确定性与失败损失，因此完全有理由享有与所承担风险相称的回报。政府应在政策工具箱中引入股权保留（或黄金股）、专利特许权使用费提成、收入挂钩型贷款及公共资助产品最高限价机制，将商业突破的经济红利反哺公共创新基金，维护纳税人权益并促进包容性增长。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 809–810)]]
+> **风险收益对称共享命题** 公共机构通过大额早期投资为[[Disruptive Innovation|颠覆性创新]]承担了极端不确定性与失败损失，因此完全有理由享有与所承担风险相称的回报。政府应在政策工具箱中引入股权保留（或黄金股）、专利特许权使用费提成、收入挂钩型贷款及公共资助产品最高限价机制，将商业突破的经济红利反哺公共创新基金，维护纳税人权益并促进包容性增长。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 809–810)]]
 
 ---
 
@@ -270,7 +274,7 @@ updated: 2026-12-12
 > > - **新公共管理派** 坚持严格的事前[[Cost-Benefit Analysis|成本收益分析]]（CBA）与防错问责。
 > > - **[[Public Dynamic Capabilities|公共动态能力]]派** 指出创新具有根本不确定性，必须建立容忍探索性失败的反思学习平台，避免因微观合规导致[[Complexity Paradox|复杂性悖论]]与协调瘫痪。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 790–798)]]
 >
-> > [!axis] 国家安全化使命动员 vs. 学术自主与开放科学生态
+> > [!axis] 国家安全化使命动员 vs. 学术自主与[[Open Science|开放科学]]生态
 > > 争论当使命导向政策转向大国地缘科技博弈与排他性技术主权防御时，是否会挤压大学的自由探索传统并割裂全球科学交流网络。
 > >
 > > - **学术共同体批判** 担忧过度的国家安全化审查与使命导向动员会导致基础科研生态封闭化，侵蚀学者[[Academic Freedom|学术自由]]与国际合作。

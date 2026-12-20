@@ -11,7 +11,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 26
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -33,6 +33,8 @@ related_concepts:
   - "[[Document]]"
   - "[[Tracking]]"
   - "[[Creativity]]"
+  - "[[Disruptive Innovation]]"
+  - "[[Open Science]]"
   - "[[Citation Distribution]]"
   - "[[Horizontal Coordination]]"
   - "[[Team Science]]"
@@ -62,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -96,8 +98,8 @@ updated: 2026-12-12
 
 > [!dev-timeline] 项目推进历程
 > - **2015 年 — 系统架构发布与全量开源** 微软研究院在国际学术会议上正式公开微软学术知识图谱技术规范，向科研界免费开放全量原始数据压缩包下载。
-> - **2016–2020 年 — 科学学黄金时代的实证基座** MAG 成为计算社会科学与物理学界研究科学学的基础数据源，直接支撑了关于职业生涯稳态（[[Argument_Sinatra_2016_Science|Sinatra et al., 2016]]）、[[Creativity|创造力]]迸发（[[Argument_Liu_2018_Nature|Liu et al., 2018]]）及团队规模与颠覆性创新（Wu et al., 2019）等里程碑突破。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 8–9)]]
-> - **2021 年 — 宣布退役与向开放科学社区移交** 微软官方于 2021 年 5 月宣布项目将在年底停运；全球开放科学组织依托其最后一版全量数据（截至 2021 年 12 月 31 日）启动数据归档与继任基础设施建设。
+> - **2016–2020 年 — 科学学黄金时代的实证基座** MAG 成为计算社会科学与物理学界研究科学学的基础数据源，直接支撑了关于职业生涯稳态（[[Argument_Sinatra_2016_Science|Sinatra et al., 2016]]）、[[Creativity|创造力]]迸发（[[Argument_Liu_2018_Nature|Liu et al., 2018]]）及团队规模与[[Disruptive Innovation|颠覆性创新]]（Wu et al., 2019）等里程碑突破。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 8–9)]]
+> - **2021 年 — 宣布退役与向[[Open Science|开放科学]]社区移交** 微软官方于 2021 年 5 月宣布项目将在年底停运；全球开放科学组织依托其最后一版全量数据（截至 2021 年 12 月 31 日）启动数据归档与继任基础设施建设。
 > - **2022 年至今 — 衍生 [[OpenAlex]] 开放生态** 非营利机构 OurResearch 承接 MAG 的实体拓扑模式与唯一标识符体系，无缝推出全开源学术基础设施 OpenAlex，使 MAG 的数据遗产得以长期维系。
 > - **2023 年 — [[SciSciNet]] 承接数据清洗与深化扩展** 西北大学 CSSI 团队以 MAG 2021 年终版为底库，解决其预印本-正式出版成果家族重复与未分类记录噪声问题，重算 1.34 亿篇文献[[Citation Distribution|引文分布]]并贯通 [[National Science Foundation|NSF]]/[[National Institutes of Health|NIH]] 资助与专利转化，建立 SciSciNet 开源数据湖。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 

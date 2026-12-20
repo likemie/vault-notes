@@ -48,6 +48,7 @@ related_concepts:
   - "[[Salami Publishing]]"
   - "[[Scientific Productivity]]"
   - "[[Paradigm]]"
+  - "[[Disruptive Innovation]]"
   - "[[Dependent Variable]]"
   - "[[Independent Variable]]"
   - "[[Combinatorial Novelty]]"
@@ -105,14 +106,14 @@ sources:
 part_of:
 status: active
 created: 2026-11-02
-updated: 2026-12-20
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Liu_2023_NHB"
 argument_key: "Argument_Liu_2023_NHB"
 argument_display_title: "Data, measurement and empirical methods in the science of science"
 argument_kind: "journal-article"
-argument_related_count: 73
+argument_related_count: 74
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -247,7 +248,7 @@ issuing_organization: ""
 > - **[[Random Impact Rule|随机影响法则]]** 重大创新突破在学者发表序列中遵循随机影响法则（Random Impact Rule），最具影响力的代表作在学术生涯早期、中期或晚期出现的概率完全均等。
 > - **团队规模分工** 1–3 人小团队倾向于颠覆既有[[Paradigm|范式]]并引入全新概念，数十人以上大团队则系统性深耕成熟范式并延续巩固既有技术路径。
 
-> [!case] 经典实证案例 · 颠覆性创新与学者职业生涯动力学
+> [!case] 经典实证案例 · [[Disruptive Innovation|颠覆性创新]]与学者职业生涯动力学
 > - **大团队深耕与小团队颠覆 (Wu et al., 2019)** 分析跨越 60 年的 6500 万篇科研文献、专利与软件代码库，运用巩固-颠覆指数（Consolidation-[[Disruption Index]], CD 指数）量化成果是颠覆还是巩固既有范式。实证表明：1–3 人小团队倾向于引入全新概念并颠覆传统范式（高频引发后续文献直接引用自己而不引用参考文献）；数十人以上大团队则系统性倾向于延续并巩固成熟范式（高频同时引用该成果及其前置参考文献）。
 > - **随机影响法则与学者能力平稳性 ([[Argument_Sinatra_2016_Science|Sinatra et al., 2016]])** 针对 2.8 万余名长周期学者的全部发表序列开展[[Placebo Test|随机置换检验]]，证实学者最具代表性的最高引成果在发表序列中服从均匀分布；建立双因子乘积模型（$Q$ 模型），证实选题价值潜力 $p$ 与个人能力参数 $Q$ 相互独立，且个人能力参数在学术生涯全程保持平稳。
 > - **早期科研挫折对长期职业成就的强化效应 (Wang et al., 2019)** 追踪 NIH 独立研究员科研项目基金（Research Project Grant, R01）申请人，将评审打分刚好落在线下（惜败）与刚好越过上线（险胜）的学者进行长达 10 年的队列对比。实证表明，经历早期资助挫折但坚持科研的申请人，其在随后 10 年内产出 Top 5% 高引代表作的概率反而比险胜资助的对照组高出 6.1%。

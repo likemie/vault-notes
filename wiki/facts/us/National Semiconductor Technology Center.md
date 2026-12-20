@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 43
+fact_related_count: 45
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Scaling Up]]"
   - "[[Counterpart Funds]]"
   - "[[Valley of Death]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Electronic Design Automation]]"
   - "[[University Spin-Out]]"
   - "[[Process Design Kit]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[Market Failure]]"
   - "[[Geopolitics]]"
   - "[[Study Abroad]]"
+  - "[[Open Science]]"
   - "[[Modern Industrial Policy]]"
   - "[[Public-Private Partnership]]"
   - "[[Construct]]"
@@ -78,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -97,7 +99,7 @@ updated: 2026-12-08
 > [!dev-timeline] 组织发展历程
 > - **2020–2022 — 地缘科技博弈与《[[CHIPS and Science Act|芯片法案]]》立法授权** 面对美国全球半导体制造产能份额从 1990 年的 37% 骤降至 12% 的战略危机，国会两党于 2022 年 8 月通过《芯片与科学法案》，正式确立将设立 [[National Science and Technology Council|NSTC]] 作为国家半导体研发复兴的法定旗舰支柱。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 2–3)]]
 > - **2023 — 顶层战略白皮书发布与运营实体 [[Natcast]] 创设** [[Department of Commerce|美国商务部]]与 NIST 发布《国家半导体技术中心愿景与战略》（*A Vision and Strategy for the NSTC*），确立三大目标、六大核心项目与分层治理体系；同年 11 月成立独立非营利组织 Natcast，受托作为 NSTC 的法定运营商。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 1–25)]]
-> - **2024–至今 — 启动旗舰设施建设与产学研网络全面铺开** 启动极紫外光刻（Extreme Ultraviolet Lithography, EUV）与 300 毫米先进基线中试设施选址，设立国家半导体劳动力卓越中心（Workforce Center of Excellence, WCoE），全面践行跨部门敏捷协调与公私共创的现代产业战略过程准则，成为统摄全美芯片跨界合作的第三代国家法定创新平台。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 235–238)]]; [[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 8, 14–15)]]
+> - **2024–至今 — 启动旗舰设施建设与产学研网络全面铺开** 启动极紫外光刻（Extreme Ultraviolet Lithography, EUV）与 300 毫米先进基线中试设施选址，设立国家半导体劳动力卓越中心（Workforce Center of Excellence, WCoE），全面践行跨部门敏捷协调与公私共创的现代产业战略过程准则，成为统摄全美芯片跨界合作的第三代国家法定[[Science and Technology Innovation Platform|创新平台]]。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 235–238)]]; [[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 8, 14–15)]]
 
 ---
 
@@ -166,7 +168,7 @@ updated: 2026-12-08
 > > [!axis] 国际学术开放交流 vs 国家安全技术封锁壁垒
 > > 在[[Geopolitics|地缘政治]]紧张加剧背景下，讨论 NSTC 资助的前沿研究是否应限制外国[[Study Abroad|留学]]生与国际企业参与。
 > >
-> > - **开放科学阵营** 强调美国半导体基础科研领导力高度依赖全球顶尖国际人才，过度严苛的安全审查与国籍壁垒将严重扼杀大学科研生态的活力。
+> > - **[[Open Science|开放科学]]阵营** 强调美国半导体基础科研领导力高度依赖全球顶尖国际人才，过度严苛的安全审查与国籍壁垒将严重扼杀大学科研生态的活力。
 > > - **国家安全阵营** 坚持先进制程与封装技术直接关涉现代防务与人工智能底座，必须实施严格的知识产权隔离与受控技术访问管制。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 21, 27)]]
 
 > [!citation-card] [[Modern Industrial Policy|现代产业政策]]视角的机制反思

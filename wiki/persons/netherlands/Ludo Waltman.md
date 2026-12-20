@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: netherlands
 person_region: "netherlands"
-person_related_count: 21
+person_related_count: 22
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[AI Agent in Education]]"
   - "[[Paradigm]]"
+  - "[[Open Science]]"
   - "[[Citation Distribution]]"
   - "[[Global Universities Rankings]]"
 related_theories:
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-03"
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -82,7 +83,7 @@ updated: 2026-11-15
 > - **2017** 联合发起开放引文倡议（I4OC），游说全球主要学术出版商将其文献引文列表完全开放至 [[Crossref]] 公共数据库。
 > - **2018** 作为核心团队成员在《科学》发表奠基性综述《科学学》[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018)]]，系统整合引文动力学、科研合作网络与科技政策评价工具。
 > - **2019** 因对商业出版商引文数据垄断与高额订阅费用的抗议，率领《信息计量学杂志》（*Journal of Informetrics*）全体编委集体辞职，并在麻省理工学院出版社创办完全开放获取期刊《定量科学研究》（QSS）并担任主编。
-> - **2023–至今** 出任欧洲开放科学云（EOSC）顾问专家，积极推进将开源引文网络基础设施融入全球科研评价改革实践。
+> - **2023–至今** 出任欧洲[[Open Science|开放科学]]云（EOSC）顾问专家，积极推进将开源引文网络基础设施融入全球科研评价改革实践。
 
 ---
 

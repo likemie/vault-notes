@@ -8,7 +8,7 @@ aliases:
 summary: "由皮埃尔·阿祖莱等人（Pierre Azoulay et al., 2019）在实证检验普朗克原理时提出的科学学构念；描述学科内顶尖权威学者在世期间对研究议程、评价标准与基金资源形成强大的中心引力与隐性门槛，抑制年轻学者与领域外部新人进入核心领地开展范式挑战的结构性阻滞现象。"
 type: concept
 domain: "science-policy"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Champ]]"
   - "[[Matthew Effect in Academia]]"
+  - "[[Disruptive Innovation]]"
   - "[[Early-Career Researchers]]"
   - "[[Scientific Paradigm]]"
   - "[[Variable]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-11-11
 
 ---
 
-> [!concept-proposition] 命题二｜领军学者的生理退场释放出孕育高影响颠覆性创新的学术空间
+> [!concept-proposition] 命题二｜领军学者的生理退场释放出孕育高影响[[Disruptive Innovation|颠覆性创新]]的学术空间
 > **代际更替与前沿范式演化** 探讨权威退场后学术领地的结构性重组，阐明局外[[Early-Career Researchers|青年学者]]如何驱动[[Scientific Paradigm|科学范式]]颠覆。
 
 > [!claim] Packalen, M.

@@ -9,9 +9,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 36
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 40
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
 org_type: academic-society
 headquarters: "Washington, D.C., USA"
@@ -31,10 +31,12 @@ related_concepts:
   - "[[Evidence-Based Policy-Making]]"
   - "[[The Sublime]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Social Economy]]"
   - "[[Tacit Knowledge]]"
   - "[[Learning by Doing]]"
   - "[[Grandes Ecoles]]"
   - "[[Research Topic]]"
+  - "[[Open Science]]"
   - "[[Science Journalism]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Boundary Spanner]]"
@@ -59,6 +61,8 @@ related_facts:
   - "[[American Educational Research Association]]"
   - "[[Society for Research in Child Development]]"
   - "[[Office of Science and Technology Policy]]"
+  - "[[National Science Education Standards]]"
+  - "[[Next Generation Science Standards]]"
   - "[[Institute of Education Sciences]]"
   - "[[AERA Congressional Fellowship Program]]"
 related_arguments:
@@ -69,7 +73,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-17
-updated: 2026-11-14
+updated: 2026-12-21
 ---
 
 ---
@@ -103,7 +107,7 @@ updated: 2026-11-14
 > [!actor-grid] 组织治理架构
 > - **理事会（Board of Directors）与评议会（Council）** 由民选会长（通常由诺贝尔奖得主或学术宗师出任，如前 [[National Science Foundation|NSF]] 主任阿特金森）、候任会长及 24 个学部的选举代表组成，负责确立学会宏观学术方向与科学伦理标准。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, p. 48)]]
 > - **首席执行官与管理团队** 由执行总裁统领，下设学术出版部、国际事务部、[[STEM Education|STEM]] 教育与人力资源部，以及科学政策项目办公室（Science Policy Programs）。
-> - **24 个专业学部（Sections）** 包括教育学（Section Q）、心理学（Section J）、社会经济与政治学（Section K）等，体现了自然科学与社会科学高度交融的综合特性。
+> - **24 个专业学部（Sections）** 包括教育学（Section Q）、心理学（Section J）、[[Social Economy|社会经济]]与政治学（Section K）等，体现了自然科学与社会科学高度交融的综合特性。
 > - **研发预算与政策项目组（R&D Budget and Policy Program）** 独立测算并长程跟踪联邦研发预决算、机构支出与学科分布，为学术界与政策制定者提供独立财政量化基准。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, pp. 28–29)]]
 
 > [!pathways] 业务运行机制
@@ -131,7 +135,7 @@ updated: 2026-11-14
 > - **会员与出版覆盖** 全球会员超过 12 万人，覆盖 91 个国家和地区；《科学》杂志每周全球读者逾百万人，是全球学术引文与公共媒体关注度最高的基础综合学刊之一。
 > - **政策输送规模** STPF 累计向美国国会两院委员会、白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）、国务院、[[National Science Foundation|NSF]] 及能源部等机构输送超 4,000 名博士级专业学者。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, p. 46)]]
 > - **预算监测权威度** 其年度报告与历史序列被国会听证会、白宫及顶尖[[Bibliometric Analysis|科学计量学]]学者（如 Fabrizio & Mowery, 2005）作为考证联邦战后科研财政变迁的核心权威依据。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, p. 28)]]
-> - **跨学科教育标准渗透** Project 2061 编制的[[Scientific Literacy|科学素养]]基准直接融入了美国《国家科学教育标准》（NSES）与《下一代科学标准》（NGSS）的顶层设计。
+> - **跨学科教育标准渗透** Project 2061 编制的[[Scientific Literacy|科学素养]]基准直接融入了美国《国家科学教育标准》（[[National Science Education Standards|NSES]]）与《下一代科学标准》（[[Next Generation Science Standards|NGSS]]）的顶层设计。
 
 > [!finding-cards] 关键成效与辐射影响
 > - **破除政治认知壁垒并内化立法[[Tacit Knowledge|隐性知识]]** 在 [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]] 的实证反思中，AAAS 开创的研究员沉浸机制具有不可替代的“在[[Learning by Doing|干中学]]”效能；一年的全职幕僚经历彻底消除了学者对国会政治的傲慢与偏见，使研究者掌握了如何将复杂数据压缩为三分钟听证口径的实战艺术。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, pp. 46–47)]]
@@ -157,7 +161,7 @@ updated: 2026-11-14
 > > - **循证介入与反伪科学倡导（正方）** [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]] 与学会领导层指出，纯粹脱离政治价值的绝对真空并不存在；科学研究若放弃在立法窗口亮明确定性证据，政策真空必然被完全缺乏实证支撑的游说利益集团所占领。学会的职责正是通过制度化管道将严谨数据注入民主协商。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, pp. 42, 46)]]
 >
 > > [!axis] 商业出版利润与开放获取（Open Access）转型的制度张力
-> > 探讨旗舰期刊《科学》高额订阅收费与全球科学界推动普惠开放科学之间的体制矛盾。
+> > 探讨旗舰期刊《科学》高额订阅收费与全球科学界推动普惠[[Open Science|开放科学]]之间的体制矛盾。
 > >
 > > - **开放科学批判视角** 批评者指出，作为非营利学术促进团体，AAAS 长期依赖《科学》期刊的昂贵订阅壁垒与专有版权获取巨额收入，在推动全面即时开放获取（Plan S 等倡议）方面步伐相对审慎。
 > > - **学会品质与可持续性辩护** 学会强调高标准同行评议、深度[[Science Journalism|科学新闻]]报道与全职专业编辑团队需要稳健的财政支撑，通过创设《科学·进展》（*Science Advances*）黄金开源子刊正在平衡开放获取与卓越声誉。

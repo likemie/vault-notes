@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Automaticity]]"
   - "[[Paradigm]]"
   - "[[Horizontal Coordination]]"
+  - "[[Open Science]]"
   - "[[Research Tool]]"
   - "[[Precompetitive Research]]"
   - "[[Grand Challenges]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -80,7 +81,7 @@ updated: 2026-12-12
 > - **1988 年 — 预算酝酿与部际共识** 联邦预算正式列入人类基因组测序论证经费，[[National Institutes of Health|NIH]] 与 [[Department of Energy|DOE]] 签署合作谅解备忘录，詹姆斯·沃森（James Watson）出任首任项目负责人。
 > - **1990 年 — 正式启动与[[Big Science|大科学]]建制建立** 国会正式批准 15 年攻坚规划，设定 2005 年完成人类 30 亿碱基对全测序的目标。
 > - **1993 年 — 弗朗西斯·[[Randall Collins|柯林斯]]（Francis Collins）接任主管** 完善分级测序里程碑，设立道德、法律与社会影响研究（ELSI）专属预算（占总预算 5%），开创了新兴前沿科技伦理前置治理的先河。
-> - **1996 年 — 确立《百慕大原则》** 国际联盟一致通过数据 24 小时公开上传规范，确立全球开放科学典范。
+> - **1996 年 — 确立《百慕大原则》** 国际联盟一致通过数据 24 小时公开上传规范，确立全球[[Open Science|开放科学]]典范。
 > - **1998 年 — 赛莱拉公司入局与公私竞赛** 商业力量的挑战倒逼公共联盟提升测序效率并升级自动化装备。
 > - **2000 年 — 工作草图联合发布** 比尔·克林顿（Bill Clinton）总统与托尼·布莱尔（Tony Blair）首相联合宣布人类基因组工作草图完成（覆盖率达 90%）。
 > - **2003 年 — 计划提前圆满完成** 国际联合体宣布完成人类基因组 99% 基因富集区域的高精度测序，准确率超过 99.99%，比原计划提前整整两年完成。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 43–44)]]

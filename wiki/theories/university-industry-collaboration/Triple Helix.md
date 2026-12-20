@@ -8,7 +8,7 @@ aliases:
 summary: "Etzkowitz 与 Leydesdorff 于 1995 年提出的创新系统理论，阐明大学、产业与政府在知识经济中突破单向线性分工、形成非线性反馈与职能重叠的动态螺旋；历经创业型大学、产业公私联合体到国家地缘战略安全化四代演进，并揭示了宏观使命整合与微观组织碎片化之间的深层治理张力。"
 type: theory
 theory_field: "university-industry-collaboration"
-theory_related_count: 91
+theory_related_count: 92
 theory_related_level: 9
 theory_related_stars: "💎💎💎"
 theory_related_color: "#fef3c7"
@@ -60,6 +60,7 @@ related_concepts:
   - "[[Absorptive Capacity]]"
   - "[[Heterogeneity]]"
   - "[[Scientific Mobility]]"
+  - "[[Open Science]]"
   - "[[Open-Mindedness]]"
   - "[[Deglobalization]]"
   - "[[Concierge Service]]"
@@ -120,7 +121,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -281,7 +282,7 @@ updated: 2026-12-20
 > - **解释不足** 
 >   1. **微观组织内部黑箱** 原理论倾向于将大学、企业和政府视为统一行动者（unitary actors），忽视了大学内部学院院系、行政机构与教授个体之间的微观利益分歧（微观碎片化）；
 >   2. **行业体制[[Heterogeneity|异质性]]** 假设政府在所有领域均充当协同伙伴，忽视了医疗、国防与金融等强监管行业中政府作为执法者、规制者与采购方的特殊地位；
->   3. **地缘安全化下的学术封闭张力** 原理论基于冷战后全球化乐观预期，未充分预见到地缘博弈下国家安全审查对跨国学术合作、[[Scientific Mobility|学者流动]]与开放科学的强力挤压。
+>   3. **地缘安全化下的学术封闭张力** 原理论基于冷战后全球化乐观预期，未充分预见到地缘博弈下国家安全审查对跨国学术合作、[[Scientific Mobility|学者流动]]与[[Open Science|开放科学]]的强力挤压。
 > - **转化困难** 三重螺旋中“互动紧密程度”与“协同质量”缺乏标准化测度指标；跨国比较时容易受到各国财政体制、大学人事制度与专利法体系巨大差异的干扰。
 > - **不能直接推出** 三重螺旋并不意味着大学必须全面转向商业化与创收；不能将企业委托项目数量或创收金额等同于[[Systems of Innovation|创新系统]]的高效运作，更不能单凭理论推演主张牺牲大学基础研究、[[Academic Freedom|学术自由]]与好奇心探索。
 

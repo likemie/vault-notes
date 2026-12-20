@@ -8,10 +8,10 @@ aliases:
 summary: "指源自高科技创业生态与国家战略工程实践的组织治理范式；其核心特征在于确立权责对称与切身利益担当（Skin in the Game），破除公职禁欲主义与程序合规迷思，倡导以物理世界实质战略产出（如建造潜艇、降低疾病、消除犯罪）为最高判准，被卡普与扎米斯卡视为重塑公共治理、打破创新荒漠与重建技术共和国的核心制度手段。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/political-economy
   - theme/public-administration
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Entrepreneurial Ecosystem]]"
   - "[[Institutional Tolerance for Failure]]"
   - "[[Hard Power]]"
+  - "[[Disruptive Innovation]]"
   - "[[Asceticism]]"
   - "[[Scaling Up]]"
   - "[[Consumer Internet]]"
@@ -67,7 +68,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -166,7 +167,7 @@ updated: 2026-12-20
 
 ---
 
-> [!concept-proposition] 命题四｜创始人治理与长期主义托管赋能企业颠覆性创新与显著超额回报
+> [!concept-proposition] 命题四｜创始人治理与长期主义托管赋能企业[[Disruptive Innovation|颠覆性创新]]与显著超额回报
 > **创始人溢价与长期主义创新机制探讨** 探讨创始人治理为何能克服职业经理人体制的短期合规与避险惰性，并在长期战略研发与前沿专利产出上形成显著超额优势。
 
 > [!claim] Fahlenbrach, R.; Lee, J. M. et al.; Swensen, D.; Karp, A. & Zamiska, N.

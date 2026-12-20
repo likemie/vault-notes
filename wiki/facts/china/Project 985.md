@@ -11,7 +11,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Counterpart Funds]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Megascience Installations]]"
   - "[[Document]]"
   - "[[Study Abroad]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -74,7 +75,7 @@ updated: 2026-11-11
 > [!policy-design] 方案设计
 > - **项目目标** 重点支持若干所大学和一批重点学科进入世界一流水平或接近世界一流水平，建立健全与社会主义市场经济及高科技发展相适应的现代大学制度。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
 > - **覆盖对象** 办学实力处于全国领先地位的综合性与理工类重点大学，按层次分阶段推进建设。
-> - **干预措施** 实行巨额专项科研资助包，建设国家实验室与“985工程优势学科创新平台”，推行教师聘任聘用制与高层次人才年薪特区，深化研究生培养机制改革。
+> - **干预措施** 实行巨额专项科研资助包，建设国家实验室与“985工程优势学科[[Science and Technology Innovation Platform|创新平台]]”，推行教师聘任聘用制与高层次人才年薪特区，深化研究生培养机制改革。
 > - **实施控制** 实行项目合同管理与建设期目标责任考核，教育部与财政部组织跨学科专家咨询委员会开展周期性绩效评估与财政专项审计。
 
 > [!citation-card] 985工程建设世界一流大学战略倡议

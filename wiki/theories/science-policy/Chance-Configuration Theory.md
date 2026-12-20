@@ -8,7 +8,7 @@ aliases:
 summary: "由 Dean Keith Simonton (1989, 1991) 提出的科学创造力演化认知理论，指出重大科学突破源于随机偶发事件与前人知识碎片的结构性构型重组，结合学者生涯四参数模型推导出单峰产出曲线与时序随机性规律。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 21
+theory_related_count: 23
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -19,8 +19,10 @@ tags:
   - theme/scientometrics
 related_concepts:
   - "[[Emergence]]"
+  - "[[Aesthetic Genius]]"
   - "[[Creativity]]"
   - "[[Scientific Creativity]]"
+  - "[[Disruptive Innovation]]"
   - "[[Big Science]]"
   - "[[Big Ideas]]"
   - "[[Paradigm]]"
@@ -47,14 +49,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-04
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
 
 > [!theory-position] 理论定位
 > - **解释对象** 科学创新过程中的偶然性与必然性辩证关系、卓越科学家全生命周期产出峰值与杰作时序[[Emergence|涌现]]规律。
-> - **理论问题** 回应传统线性积累观与神话天才论将突破归因于单一理性深耕或神秘灵感的解释困境，解释为何高产是孕育杰作的先决条件。
+> - **理论问题** 回应传统线性积累观与神话[[Aesthetic Genius|天才论]]将突破归因于单一理性深耕或神秘灵感的解释困境，解释为何高产是孕育杰作的先决条件。
 > - **理论类型** 演化认知心理学理论、[[Creativity|创造力]]动力学解释框架。
 > - **知识位置** 承继唐纳德·T·坎贝尔（Donald T. Campbell）盲目变异与选择性保留（BVSR）框架，构成科学学中[[Constant-Probability-of-Success Model|成功恒定概率模型]]与[[Random Impact Rule|随机影响法则]]的微观认知心理学基石。
 
@@ -73,7 +75,7 @@ updated: 2026-11-11
 > - **1989 — 原初理论奠定** 西蒙顿正式提出机会构型假说，将达尔文盲目变异框架扩展为两阶段构型模型：先产生自由偶发的概念构型，后执行严格的逻辑与实验筛选。
 > - **1991 — 四参数数学动力学形式化** 西蒙顿在《心理学评论》构建形式化微观动力学模型，推导出生涯产出率曲线的普适单峰演变方程。
 > - **2004 — 科学发现多维动力学整合** 西蒙顿在《科学中的创造力》专著中将机遇（Chance）、逻辑（Logic）、天才（Genius）与时代精神（Zeitgeist）整合于统一分析架构。
-> - **2025 — 学者全生命周期面板实证确证** [[Argument_Chen_2025_HSSC|Chen et al. (2025)]] 运用 21,271 位经济学家长周期全景数据，实证检验该理论在颠覆性创新中的解释力，确证爆发期内发文试错规模对颠覆度增量具有决定性正向拉动作用（$\beta = 0.029, p < .001$）。
+> - **2025 — 学者全生命周期面板实证确证** [[Argument_Chen_2025_HSSC|Chen et al. (2025)]] 运用 21,271 位经济学家长周期全景数据，实证检验该理论在[[Disruptive Innovation|颠覆性创新]]中的解释力，确证爆发期内发文试错规模对颠覆度增量具有决定性正向拉动作用（$\beta = 0.029, p < .001$）。
 
 ---
 

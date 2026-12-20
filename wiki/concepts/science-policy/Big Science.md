@@ -7,9 +7,9 @@ aliases:
 summary: "以国家战略意志为导向、依赖巨额公共财政与集中式国家实验室攻关突破性物理与工程极限的科研组织范式；在冷战技术使命中奠定强大物理突破力，现代演进为兼具超级算力、聚焦研究组织（FRO）与前竞争联合体的创新基础设施，其实证规律展现出推进渐进发展与精细攻关的显著优势，但颠覆性创新主要由敏捷小团队引领。"
 type: concept
 domain: "science-policy"
-related_count: 77
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 83
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/science-policy
@@ -18,6 +18,7 @@ tags:
   - metascience
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Technopole]]"
   - "[[Focused Research Organization]]"
   - "[[Little Science]]"
   - "[[Megascience Installations]]"
@@ -34,19 +35,23 @@ related_concepts:
   - "[[Social Economy]]"
   - "[[Science Programs]]"
   - "[[National Innovation System]]"
+  - "[[Motivation Crowding-Out Effect]]"
   - "[[Learning by Doing]]"
   - "[[Competitiveness]]"
   - "[[Technology-Oriented Social Contract]]"
   - "[[Research Universities]]"
+  - "[[Early-Career Researchers]]"
   - "[[Grand Theory]]"
   - "[[Mind Mapping]]"
-  - "[[Early-Career Researchers]]"
+  - "[[Disruptive Innovation]]"
   - "[[Commensuration]]"
+  - "[[Organized Scientific Research]]"
   - "[[Hot Streak]]"
   - "[[Creativity]]"
   - "[[Domain Specificity]]"
   - "[[Variable]]"
   - "[[Emergence]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Mission-Oriented Innovation Policy]]"
 related_theories:
   - "[[Social Contract of Science]]"
@@ -95,6 +100,7 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
   - "[[Argument_Freeman_1995_CJE]]"
   - "[[Argument_Bozeman_2004_JTT]]"
+  - "[[Argument_Huang_Pan_2026_EDR]]"
   - "[[Argument_Fortunato_2018_Science]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge]]"
   - "[[Argument_Yang_2017_MUE]]"
@@ -102,13 +108,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Big Science
-> 大科学（Big Science）是指二战及冷战时期兴起的一种由国家战略意志与安全需求主导的科研组织[[Paradigm|范式]]；其核心特征在于依赖巨额国家财政预算、大规模集中式层级化国家实验室、跨学科工程协同以及权威型科技主管挂帅，针对界定清晰的突破性物理与工程技术极限（如原子能利用、雷达开发与阿波罗登月）开展集中攻关。这一概念最早由阿尔温·温伯格（Alvin Weinberg, 1961, 1967）系统界定并反思，并由[[Rainer Kattel|莱纳·卡特尔]]（Rainer Kattel）与[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）引入使命导向政策演进分析。进入 21 世纪，大科学从传统的单体物理巨型装置拓展为包含超算中心、自主机器人实验室、中等规模[[Focused Research Organization|聚焦研究组织]]（FRO）与大规模前竞争产学研联合体的分布式超级创新基础设施；大数据实证表明，大科学团队精于解决公认难题与工程精细化，但颠覆性探索仍高度依赖敏捷小团队。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–790, 793–795)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 5–6, 21–26, 61–63)]]; [[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 124–133)]]
+> 大科学（Big Science）是指二战及冷战时期兴起的一种由国家战略意志与安全需求主导的科研组织[[Paradigm|范式]]；其核心特征在于依赖巨额国家财政预算、大规模集中式层级化国家实验室、跨学科工程协同以及权威型科技主管挂帅，针对界定清晰的突破性物理与工程[[Technopole|技术极]]限（如原子能利用、雷达开发与阿波罗登月）开展集中攻关。这一概念最早由阿尔温·温伯格（Alvin Weinberg, 1961, 1967）系统界定并反思，并由[[Rainer Kattel|莱纳·卡特尔]]（Rainer Kattel）与[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）引入使命导向政策演进分析。进入 21 世纪，大科学从传统的单体物理巨型装置拓展为包含超算中心、自主机器人实验室、中等规模[[Focused Research Organization|聚焦研究组织]]（FRO）与大规模前竞争产学研联合体的分布式超级创新基础设施；大数据实证表明，大科学团队精于解决公认难题与工程精细化，但颠覆性探索仍高度依赖敏捷小团队。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–790, 793–795)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 5–6, 21–26, 61–63)]]; [[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 124–133)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 标识科研范式从小作坊式学者个人探索（[[Little Science|小科学]]，Little Science）向国家动员型、资本与工程高度密集化研发攻关的结构性转变。
@@ -189,7 +195,7 @@ updated: 2026-12-20
 ---
 
 > [!concept-proposition] 命题三｜军工与大科学投入不等同于国家民用创新活力，体制隔离将引发深层[[Systems of Innovation|创新系统]]失灵
-> **[[Evolutionary Economics|演化经济学]]与[[National Innovation System|国家创新系统]]维度** 审视军工主导的大科学工程对国家民用经济的挤出效应与体制分割。
+> **[[Evolutionary Economics|演化经济学]]与[[National Innovation System|国家创新系统]]维度** 审视军工主导的大科学工程对国家民用经济的[[Motivation Crowding-Out Effect|挤出效应]]与体制分割。
 >
 > > [!claim] [[Argument_Freeman_1995_CJE|Freeman (1995)]]
 > > **大科学军工分割与民用创新体系脱节** [[Chris Freeman|克里斯·弗里曼]]（Chris Freeman）指出，冷战时期大科学与国防科研的巨额投入并不必然带来经济繁荣。苏联将超过 70% 的研发资源投向国防与航天大科学工程、其研发总支出占国民生产总值比率在 1970 年代高达 3.6%，但其科技体制被割裂为封闭的科学院研究所、部属设计局与缺乏研发活力的生产企业；由于缺乏生产车间的[[Learning by Doing|干中学]]、质量管理与用户-供应商双向微观反馈，庞大的大科学军工复合体未能向民用产业形成有效技术扩散，最终导致民用经济长期落后与整个国家创新系统的演化失败。这表明大科学唯有嵌入在产学研协同、具有微观互动学习机制的创新系统中，方能转化为持久的[[Competitiveness|国家竞争力]]。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 10–12)]]
@@ -205,7 +211,7 @@ updated: 2026-12-20
 ---
 
 > [!concept-proposition] 命题五｜大科学模式嵌入传统高校小科学体制引发经费争夺与三维制度博弈
-> **高校科研组织转型与制度嵌入摩擦维度** 审视大科学组织模式向民用研究型大学渗透时，与传统单课题组自由探索、学院科层及个体评价体系之间产生的资源争夺与多维制度博弈。
+> **高校科研组织转型与制度嵌入摩擦维度** 审视大科学组织模式向民用[[Research Universities|研究型大学]]渗透时，与传统单课题组自由探索、学院科层及个体评价体系之间产生的资源争夺与多维制度博弈。
 >
 > > [!claim] [[Argument_Bozeman_2004_JTT|Bozeman and Boardman (2004)]]
 > > **产学中心大科学化与掠夺小科学经费争议** 1980 年代以前，大科学主要局限于国防、核能与航天等封闭国家实验室。1984 年[[National Science Foundation|美国国家科学基金会]]（NSF）启动[[Engineering Research Centers|工程研究中心]]（ERC）以及随后的[[Science and Technology Centers|科学技术中心]]（STC），标志着大科学模式（跨学科团队、巨型实验设施共享、大额多年期合作研究协议、多校联合攻关）正式向民用[[Research Universities|研究型大学]]与工程学科系统性移植。然而，这一重大组织转型直接引发了纯科学界传统学者的反弹，数学、物理、化学等基础学科批评大科学中心掠夺了小科学单项 PI 自由探索科研经费池，并担忧大学沦为产业界应用研发的短期附庸。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 365–366, 371)]]
@@ -223,7 +229,7 @@ updated: 2026-12-20
 
 ---
 
-> [!concept-proposition] 命题七｜大科学工程精于解决公认难题与渐进发展，但颠覆性创新由敏捷小团队主导
+> [!concept-proposition] 命题七｜大科学工程精于解决公认难题与渐进发展，但[[Disruptive Innovation|颠覆性创新]]由敏捷小团队主导
 > **科研组织规模与创新范式分工维度** 探讨大科学团队规模膨胀对成果颠覆性与科学源头活力的调控机理。
 >
 > > [!claim] [[Lingfei Wu|Wu, L.]], [[Dashun Wang|Wang, D.]] & [[James A. Evans|Evans, J. A.]]
@@ -249,7 +255,7 @@ updated: 2026-12-20
 > | **公共采购与供应链技术外溢** | 大科学长期经济价值取决于需求侧高标准采购驱动产业工艺创新 | 国防与战略大工程民用外溢机制设计 | [[Argument_Kattel_Mazzucato_2018_ICC\|Kattel and Mazzucato (2018)]] |
 > | **军工大科学与民用创新体系脱节** | 缺乏微观互动与干中学的大科学军工投入无法转化为国民创新竞争力 | 国家创新系统演化与美苏科技体制对比 | [[Argument_Freeman_1995_CJE\|Freeman (1995)]] |
 > | **成本膨胀与契约合法性危机** | 巨额成本推高行政审计，终结了基础科学无需自证的免检资助特权 | 科学社会契约演变与科技政策立法 | [[Argument_Fan_2026_BCAS\|樊春良 (2026)]] |
-> | **高校大科学嵌入与小科学制度博弈** | 大科学模式移植至研究型大学，在美引发单 PI 经费池争夺，在华触发准入、规则与目标三重制度博弈 | 大学科研体制改革、有组织科研与跨学科战略载体建设 | [[Argument_Bozeman_2004_JTT\|Bozeman and Boardman (2004)]]; [[Argument_Huang_Pan_2026_EDR\|黄亚婷和潘仁同 (2026)]] |
+> | **高校大科学嵌入与小科学制度博弈** | 大科学模式移植至研究型大学，在美引发单 PI 经费池争夺，在华触发准入、规则与目标三重制度博弈 | 大学科研体制改革、[[Organized Scientific Research\|有组织科研]]与跨学科战略载体建设 | [[Argument_Bozeman_2004_JTT\|Bozeman and Boardman (2004)]]; [[Argument_Huang_Pan_2026_EDR\|黄亚婷和潘仁同 (2026)]] |
 > | **智能时代 FRO 与前竞争生态** | 扩展为填补中等规模工程科学空白的聚焦组织与跨国前竞争联合体 | 科学 AI 基础设施与研发治理 | [[Argument_Kratsios_2026_OSTP\|Kratsios (2026)]] |
 > | **大小团队功能分工与颠覆法则** | 大科学工程推进渐进发展与精细测量，开辟新范式的颠覆性突破依赖小团队；超大型协作伴生学术署名与独立复现难题 | 科研资助生态配比与科技人员组织规模调控、大科学治理 | Wu et al. (2019); [[Argument_Fortunato_2018_Science\|Fortunato et al. (2018)]]; [[Argument_Wang_Barabasi_2021_Cambridge\|Wang and Barabási (2021)]] |
 > | **指数扩张与劳动力管道梗阻** | 科学文献指数级增长伴随博士规模膨胀，与大学教职岗位平滞形成结构性断层 | 科技劳动力市场供求分析与高等教育博士后体制 | Price (1963); [[Argument_Wang_Barabasi_2021_Cambridge\|Wang and Barabási (2021)]] |

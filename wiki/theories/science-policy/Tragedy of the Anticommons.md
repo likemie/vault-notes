@@ -9,7 +9,7 @@ aliases:
 summary: "迈克尔·赫勒与丽贝卡·艾森伯格于 1998 年提出的科技政策与法经济学理论，指出当大量上游基础研究构件被分散授予排他性知识产权时，过多的权利主体与高昂的交易成本将导致后续科研人员难以整合必要的研发要素，造成公共知识资源的低效闲置与累积性科学探索的受阻。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 26
+theory_related_count: 27
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Technology Transfer]]"
   - "[[Research Question]]"
   - "[[Innovation Ecosystem]]"
+  - "[[Open Science]]"
   - "[[Technology Transfer Office]]"
 related_theories: []
 related_methods:
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-05
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -114,7 +115,7 @@ updated: 2026-12-08
 > - **[[Research Question|研究问题]]** 用于分析大学知识产权政策、专利许可策略与科研资助规程如何影响后续知识扩散与[[Innovation Ecosystem|创新生态]]。
 > - **分析对象与单位** 技术转移项目、大学与企业的专利许可合同、学术期刊引文网络、材料转移协议（MTA）。
 > - **需要的材料** 高校发明披露记录、专利申请与授权档案、商业许可协议条款、学术期刊前向引用轨迹与材料索取调查数据。
-> - **解释目标** 评估具体科技政策或产权设计是否会引发累积创新阻滞，并为开放科学倡议与非排他许可制度提供政策依据。
+> - **解释目标** 评估具体科技政策或产权设计是否会引发累积创新阻滞，并为[[Open Science|开放科学]]倡议与非排他许可制度提供政策依据。
 
 > [!theory-framework] 命题如何转化为分析维度
 >

@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 40
+person_related_count: 41
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -57,6 +57,7 @@ related_methods:
   - "[[Role-playing]]"
 related_instruments: []
 related_persons:
+  - "[[Johann Wolfgang von Goethe]]"
   - "[[Jürgen Habermas]]"
   - "[[Peter Thiel]]"
   - "[[Nicholas Zamiska]]"
@@ -77,13 +78,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国科技企业家、社会理论学者，[[Palantir Technologies|帕兰提尔科技公司]]（Palantir Technologies Inc.）联合创始人兼首席执行官，德国法兰克福歌德大学社会理论博士。
+> - **身份位置** 美国科技企业家、社会理论学者，[[Palantir Technologies|帕兰提尔科技公司]]（Palantir Technologies Inc.）联合创始人兼首席执行官，德国法兰克福[[Johann Wolfgang von Goethe|歌德]]大学社会理论博士。
 > - **核心角色** 在当代科技政策、国家安全与企业[[Organizational Culture|组织文化]]交汇处担任旗帜性批判者与制度重构者；倡导打破硅谷虚浮商业主义，重构科技产业与国家防务的战略结盟。
 > - **代表贡献** 联合创立帕兰提尔科技并推动大数据与人工智能实战系统在西方防务与情报领域的深度应用；提出[[Technological Republic|技术共和国]]理论框架，系统阐发融合[[Swarm Intelligence|群智能]]、[[Constructive Disobedience|建设性不服从]]、[[Commercial Off-The-Shelf|商用现成产品]]（COTS）法定优先与“极致狐狸”经验探索的[[Engineering Mindset|工程思维]]。
 

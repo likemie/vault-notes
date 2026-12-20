@@ -8,7 +8,7 @@ aliases:
 summary: "同一经验数据集因统计分析者选用的建模假定不同而导致效应量估计与统计推断发生大幅漂移的现象，揭示了实证证据高度脆弱的主观模型设定根源，催生了强制性预注册与统计分析计划"
 type: concept
 domain: "research-methodology"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Sampling Error]]"
   - "[[Preregistration]]"
   - "[[Effective Sample Size]]"
+  - "[[Open Science]]"
   - "[[Document]]"
   - "[[International Education]]"
   - "[[Type I and Type II Errors]]"
@@ -66,7 +67,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-11-03
+updated: 2026-12-21
 ---
 
 ---
@@ -135,7 +136,7 @@ updated: 2026-11-03
 ---
 
 > [!concept-proposition] 命题二｜单纯依靠数据透明无法解决推断危机，必须通过前置[[Statistical Analysis Plan|统计分析计划]]（SAP）构建方法学制度防火墙
-> **从开放数据到流程规程化的治理转向** 开放科学研究指出：公开原始微观数据虽然保障了可复现性（Reproducibility），但无法自主解决可比性（Comparability）；唯有剥夺事后自由挑选模型的裁量权，才能维护循证科学的公信力。
+> **从开放数据到流程规程化的治理转向** [[Open Science|开放科学]]研究指出：公开原始微观数据虽然保障了可复现性（Reproducibility），但无法自主解决可比性（Comparability）；唯有剥夺事后自由挑选模型的裁量权，才能维护循证科学的公信力。
 
 > [!claim] [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021, pp. 52–53)]]
 > **统计分析指南的制度化诞生** 面对 17 项试验复算揭示的模型依赖性危机，[[Education Endowment Foundation\|EEF]] 迅速将学术危机转化为治理法典，于 2018 年出台了行业里程碑《EEF 评估统计分析指南》（*Statistical Analysis Guidance for EEF Evaluations*; The EEF, 2018）。该指南硬性确立三条基准：

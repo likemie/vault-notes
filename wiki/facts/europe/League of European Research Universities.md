@@ -7,7 +7,7 @@ subtype: event
 region: europe
 fact_region: "europe"
 fact_kind: "event"
-fact_related_count: 5
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -18,6 +18,7 @@ tags:
   - policy/higher-education
   - level/higher-education
 related_concepts:
+  - "[[Open Science]]"
   - "[[University-Industry Collaboration]]"
   - "[[Knowledge Exchange]]"
   - "[[Professors of Practice]]"
@@ -31,7 +32,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-10
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 ---
@@ -44,7 +45,7 @@ updated: 2026-10-22
 > [!abstract] 关于博士职业发展的主要发现
 > LERU 的研究识别了推动非学术职业路径增长的关键经济变化：
 > - 许多产业越来越由知识资产和创新驱动
-> - 企业越来越多地参与协作研究，向"开放科学"趋势发展
+> - 企业越来越多地参与协作研究，向"[[Open Science|开放科学]]"趋势发展
 > - 新的知识和技术扩散方式正在开发中
 > - 企业越来越需要博士过程中培养的研究和分析技能
 > - 博士后已成为[[University-Industry Collaboration\|产学合作]]研究的核心人力资源

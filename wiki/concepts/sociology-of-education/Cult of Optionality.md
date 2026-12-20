@@ -8,7 +8,7 @@ aliases:
 summary: "指当代精英青年与专业阶层过度追求保留退路与最大化未来可能性，从而系统性规避做出不可逆承诺、亮明明确立场或承担现实冒险后果的心智与行为模式。"
 type: concept
 domain: "sociology-of-education"
-related_count: 5
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -18,6 +18,7 @@ tags:
   - theme/careerism
   - theme/higher-education
 related_concepts:
+  - "[[Disruptive Innovation]]"
   - "[[Variable]]"
 related_theories: []
 related_methods:
@@ -32,7 +33,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-03
+updated: 2026-12-21
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-11-03
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **职业漂移命题** | 选择权崇拜将精英推向低风险、高流动的金融咨询业 | 高等教育就业偏好、精英大学职业发展 | [[Argument_Karp_Zamiska_2025_Technological_Republic\|Karp and Zamiska (2025)]]; Barton (2023) |
-> | **创新抑制命题** | 拒绝排他性承诺与风险承担阻碍颠覆性创新与心智成熟 | 青年创业、科研攻关、领导力培育 | [[Argument_Karp_Zamiska_2025_Technological_Republic\|Karp and Zamiska (2025)]] |
+> | **创新抑制命题** | 拒绝排他性承诺与风险承担阻碍[[Disruptive Innovation\|颠覆性创新]]与心智成熟 | 青年创业、科研攻关、领导力培育 | [[Argument_Karp_Zamiska_2025_Technological_Republic\|Karp and Zamiska (2025)]] |
 
 ---
 

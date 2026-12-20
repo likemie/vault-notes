@@ -40,6 +40,7 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Alienation]]"
   - "[[Creativity]]"
+  - "[[Disruptive Innovation]]"
   - "[[Qian Xuesen's Question]]"
   - "[[Heterogeneity]]"
   - "[[Critical Thinking]]"
@@ -74,14 +75,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Wu_Li_2026_EDR"
 argument_key: "Argument_Wu_Li_2026_EDR"
 argument_display_title: "非功利的必然：拔尖创新人才的涌现逻辑与培养范式重构"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -166,7 +167,7 @@ issuing_organization: ""
 > [!feature] 功利化评价挤压创新条件的三条路径
 > - **内在动机[[Alienation|异化]]与[[Motivation Crowding-Out Effect|挤出效应]]** 依据自我决定理论，外在控制性评价与奖惩会强化个体的外在归因、削弱自主感，从而削弱与[[Creativity|创造性]]高度正相关的内在动机 (张剑等, 2010)。学习目的由探索未知转向获取分数与名次，原本脆弱的好奇心被功利奖惩持续替代。
 > - **思维模式异化与范式陷阱** 标准化考试强调标准答案与低失误率，迫使学生通过大规模重复训练消除解题不确定性，在头脑中固化既定解题路径 (卢晓东, 2025)；同时，评价机制将错误视作应当纠正和惩罚的偏差，压缩创新必需的试错与探索空间 (喻聪舟和温恒福, 2025)。
-> - **时间分配异化与闲暇剥夺** 思维心理学研究表明，创新依赖适度冗余资源、心理闲暇与思维留白，以支持问题酝酿、思路转换与经验重组 (Baird et al., 2012)；但高强度掐尖竞争将学习日程高度填满，造成睡眠不足与自由探索空间萎缩 (刘云杉, 2021)，使学生深陷既有知识轨道，阻碍从 0 到 1 的颠覆性创新 (卢晓东, 2025)。
+> - **时间分配异化与闲暇剥夺** 思维心理学研究表明，创新依赖适度冗余资源、心理闲暇与思维留白，以支持问题酝酿、思路转换与经验重组 (Baird et al., 2012)；但高强度掐尖竞争将学习日程高度填满，造成睡眠不足与自由探索空间萎缩 (刘云杉, 2021)，使学生深陷既有知识轨道，阻碍从 0 到 1 的[[Disruptive Innovation|颠覆性创新]] (卢晓东, 2025)。
 
 > [!case] 典型情境：分数军备竞赛与高分群体的空心病困境
 > 在功利化评价主导的现实情境中，学生、家长与学校结成以考试分数为硬通货的利益共同体，共同卷入层层加码的学业军备竞赛。基础教育阶段对原始创新所要求的长期探索、开放试错与持续探究，因难以转化为可即时量化的考试成绩而被边缘化，拔尖创新培养随之收缩为拔高成绩。身处高竞争、高负荷、低容错轨道的学生，虽然能够依靠反复演练维持亮眼分数，但内在探究兴趣在持续控制性考核中被逐步挤出，思维习惯向既有标准答案高度集中，日常睡眠与自由思考时间被刷题和补习挤占殆尽。一旦升学考核或外部奖励等强控制目标退场，原本支撑学习行为的外部动力便随之消失，个体极易陷入意义感缺失、目标迷茫与内在空虚的状态，即高校中反复浮现的[[Hollow Heart Disease|空心病]]困境 (吴玲, 2018)。

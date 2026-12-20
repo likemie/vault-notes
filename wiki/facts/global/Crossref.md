@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ tags:
 related_concepts:
   - "[[Document]]"
   - "[[Data Infrastructure]]"
+  - "[[Open Science]]"
   - "[[Literature Search]]"
   - "[[Altmetrics]]"
   - "[[Automaticity]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -64,7 +65,7 @@ updated: 2026-12-12
 > - **立项时间 / 周期** 1999 年由学术出版商发起筹备，2000 年 1 月正式成立 PILA 并上线 DOI 参考文献交叉链接服务，常态化持续运营至今。
 > - **发起方与资助机制** 由多家国际学术出版机构共同创建，实行会员制非营利治理；经费依托出版商缴纳的年度会员费与 DOI 注册按量收费，面向全球公众与科研群体免费开放元数据应用程序接口（Application Programming Interface, API）。
 > - **覆盖范围与对象** 截至 2020 年代收录来自全球 140 多个国家与地区、超过 20,000 家学术出版机构与学术学会提交的逾 1.5 亿条记录，涵盖期刊成果、专著章节、学术专著、预印本与资助项目。
-> - **核心问题导向** 消除传统学术出版领域各出版商网站相互隔离导致的断链与网址失效危机（Link Rot），通过持久解析与标准化元数据交换确立开放科学互操作性标准。
+> - **核心问题导向** 消除传统学术出版领域各出版商网站相互隔离导致的断链与网址失效危机（Link Rot），通过持久解析与标准化元数据交换确立[[Open Science|开放科学]]互操作性标准。
 
 ---
 

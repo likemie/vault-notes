@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 30
+person_related_count: 33
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -25,13 +25,16 @@ tags:
   - theme/visible-learning-critique
 related_concepts:
   - "[[Experiential Learning]]"
+  - "[[Subject Didactics]]"
   - "[[Empirische Unterrichtsforschung]]"
   - "[[Evidence-Based Education]]"
   - "[[Visible Learning]]"
   - "[[Commensuration]]"
   - "[[Category Mistake]]"
   - "[[Data Infrastructure]]"
+  - "[[Instructional Psychology]]"
   - "[[Collaborative Learning]]"
+  - "[[Open Science]]"
   - "[[Paradigm]]"
   - "[[Scaffolding]]"
   - "[[Ontology]]"
@@ -63,13 +66,13 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-10-16
-updated: 2026-11-21
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国[[Experiential Learning|经验教育]]研究与学科教学论（[[Empirische Unterrichtsforschung]]）权威学者，希尔德斯海姆大学（Universität Hildesheim）教授，曾任慕尼黑大学（LMU）与慕尼黑工业大学（TUM）研究员。
+> - **身份位置** 德国[[Experiential Learning|经验教育]]研究与[[Subject Didactics|学科教学论]]（[[Empirische Unterrichtsforschung]]）权威学者，希尔德斯海姆大学（Universität Hildesheim）教授，曾任慕尼黑大学（LMU）与慕尼黑工业大学（TUM）研究员。
 > - **核心角色** [[Evidence-Based Education|循证教育]]方法学计量审查领军学者；在国际学术界以对[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》开展公理化统计模型推导与严密六步方法学技术审计而著称。
 > - **代表贡献** 证明[[Fixed-Effect Model|固定效应]]二阶[[Meta-meta-analysis|元-元分析]]等价于单级直接合成的代数充要条件；提出解构排行榜范畴[[Commensuration|通约]]失范的[[Category Mistake|德甲联赛隐喻]]；首倡建立解耦商业出版与全量原始统计矩阵归档的中央标准化证据[[Data Infrastructure|数据基础设施]]（Zentrale Datenbank）。
 
@@ -81,12 +84,12 @@ updated: 2026-11-21
 ---
 
 > [!timeline] 生平与职涯
-> - **1998–2004** 慕尼黑大学（LMU）、图宾根大学与牛津大学攻读教育学、哲学与修辞学，聚焦教学心理学与学习科学。
+> - **1998–2004** 慕尼黑大学（LMU）、图宾根大学与牛津大学攻读教育学、哲学与修辞学，聚焦[[Instructional Psychology|教学心理学]]与学习科学。
 > - **2004–2006** 图宾根知识媒体研究所（IWM）担任科研人员，参与计算机支持的[[Collaborative Learning|协作学习]]（CSCL）与技术赋能认知工具研发。
 > - **2006–2015** 慕尼黑大学（LMU）[[Experiential Learning|经验教育]]学与教育心理学教席科研人员，2009 年获哲学博士学位（Dr. phil.），2013 年完成特许任教资格论文（Habilitation）。
 > - **2015–2018** 任职于慕尼黑工业大学（TUM）教育学院，担任实证教学研究课题组骨干；针对[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》德语译本在德语国家引发的巨大政策震荡，主导启动对全书附录 A 与附录 B 原始数据的反向追踪工程。
 > - **2016** 在德语教育科学顶尖权威期刊《教育科学杂志》（*Zeitschrift für Erziehungswissenschaft*, ZfE）发表重磅审稿长文《有远见和令人印象深刻——但也有弹性？对哈蒂〈可见的学习〉方法论的批判》，系统奠定其在教育计量方法学领域的代表性学术地位。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016)]]
-> - **2018–至今** 获聘希尔德斯海姆大学（Universität Hildesheim）经验教学研究正教授，主持多项由德国科学基金会（DFG）资助的科学论证学习干预、[[Meta-analysis|元分析]]依赖性建模与开放科学证据基础设施规程研究。
+> - **2018–至今** 获聘希尔德斯海姆大学（Universität Hildesheim）经验教学研究正教授，主持多项由德国科学基金会（DFG）资助的科学论证学习干预、[[Meta-analysis|元分析]]依赖性建模与[[Open Science|开放科学]]证据基础设施规程研究。
 
 ---
 

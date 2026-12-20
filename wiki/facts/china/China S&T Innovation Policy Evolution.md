@@ -11,9 +11,9 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "中共中央、国务院"
 start_year: "1949"
@@ -28,12 +28,14 @@ related_concepts:
   - "[[National Innovation System]]"
   - "[[STEM Education]]"
   - "[[Total Factor Productivity]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Research Universities]]"
   - "[[Informationalization]]"
   - "[[Innovation Hub]]"
   - "[[Original Innovation Capability]]"
   - "[[Big Science]]"
   - "[[Technology Transfer]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Modern Industrial Policy]]"
   - "[[Theoretical Perspective]]"
 related_theories:
@@ -52,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-05
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -70,7 +72,7 @@ updated: 2026-12-20
 
 > [!policy-design] 政策设计与演进主线
 > - **政策目标** 统筹发展与安全，由解决国防工业与工业化初期“从无到有”的技术填补，转向提升产业[[Total Factor Productivity|全要素生产率]]与实现高水平科技自立自强。
-> - **适用对象** 国家战略科技力量（国家实验室、[[Chinese Academy of Sciences|中国科学院]]、高水平[[Research Universities|研究型大学]]、科技领军企业）及广大科技中小企业。
+> - **适用对象** [[National Strategic Sci-Tech Strength System|国家战略科技力量]]（国家实验室、[[Chinese Academy of Sciences|中国科学院]]、高水平[[Research Universities|研究型大学]]、科技领军企业）及广大科技中小企业。
 > - **政策工具** 设立国家自然科学基金与国家重点研发计划、“五类计划”重构、中央直属院所系统性企业化改制、研发费用加计扣除税收激励、政府产业引导基金及“[[Open Competition Mechanism|揭榜挂帅]]”攻关机制。
 > - **约束与激励机制** 设立国家最高科学技术奖与发明专利转化激励、推行地方科技创新考核竞争，并深化职务科技成果权属与作价入股收益分配机制改革。
 
@@ -124,7 +126,7 @@ updated: 2026-12-20
 > > - **[[Argument_Brint_2023_IHE|Brint (2023)]]** 客观指出，中国体制动员具有地方竞相突破、投资长期稳定与庞大工程师储备等突出优势，但同时也面临政治主导发展中的潜在效率损失，以及科研人员耗费较多精力穿梭协调复杂行政与人际网络的制度成本。[[Argument_Brint_2023_IHE|(Brint, 2023, p. 10)]]
 >
 > > [!axis] 成果商业转化瓶颈与“沉睡专利”
-> > 争论高校专利产业化率偏低与国家创新平台市场化定位的深层体制根源。
+> > 争论高校专利产业化率偏低与国家[[Science and Technology Innovation Platform|创新平台]]市场化定位的深层体制根源。
 > >
 > > - **国内学者与政策批评者** 关注 2022 年高校发明专利产业化率仅为 3.9%（远低于企业的 51.3%），指出部分国家级[[Innovation Hub|创新中心]]面临“公共共性技术供给”与“市场化自负盈亏生存”的双重目标冲突，亟须深化知识产权确权与职务科技成果单列管理。
 

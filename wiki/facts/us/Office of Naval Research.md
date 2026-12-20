@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Von Neumann Architecture]]"
   - "[[Open-Mindedness]]"
   - "[[Academic Risk Aversion]]"
+  - "[[Disruptive Innovation]]"
   - "[[Academic Freedom]]"
   - "[[Document]]"
 related_theories:
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -121,7 +122,7 @@ updated: 2026-11-11
 > > 探讨依靠专职项目官员的主观判断立项，是否会导致学术腐败或个人偏好偏差。
 > >
 > > - **同行评议规范派** 主张委员会盲审是保障纳税人公共资金分配公正性、避免私人关系网垄断经费的底线机制。
-> > - **战略使命探索派（[[Argument_Atkinson_2008_TIS|Atkinson & Blanpied, 2008]]）** 辩护指出，严格同行评议天然压制非共识的奇思妙想；赋予高水平项目主管自由裁量权，是国家捕获颠覆性创新的必要制度成本。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 38, 44–45)]]
+> > - **战略使命探索派（[[Argument_Atkinson_2008_TIS|Atkinson & Blanpied, 2008]]）** 辩护指出，严格同行评议天然压制非共识的奇思妙想；赋予高水平项目主管自由裁量权，是国家捕获[[Disruptive Innovation|颠覆性创新]]的必要制度成本。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 38, 44–45)]]
 >
 > > [!axis] 使命导向与[[Academic Freedom|学术自由]]的共生边界：国防出资与基础研究纯洁性
 > > 探讨军事任务机构资助民事大学基础科学，是否会侵蚀科学探索的纯洁性与学术独立性。

@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 15
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -27,12 +27,14 @@ tags:
   - theme/conformity
   - theme/engineering-mindset
 related_concepts:
+  - "[[Mimesis]]"
   - "[[Scapegoat Mechanism]]"
   - "[[Creativity]]"
   - "[[Document]]"
   - "[[Enlightenment]]"
   - "[[Epistemology]]"
   - "[[Determinism]]"
+  - "[[Disruptive Innovation]]"
   - "[[Critical Thinking Disposition]]"
   - "[[Habitus]]"
   - "[[Engineering Mindset]]"
@@ -41,7 +43,6 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[René Girard]]"
   - "[[Peter Thiel]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
@@ -51,14 +52,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 法国哲学家、人类学家、文化理论家，法兰西学术院院士，曾长期任教于约翰斯·霍普金斯大学与斯坦福大学。
-> - **核心角色** 在欲望发生学、文化人类学与暴力理论中建立独创学派；提出人类欲望的非自主性与三角模仿结构，揭示了同侪竞争、从众跟风与[[Scapegoat Mechanism|替罪羊机制]]的深层心理机制。
+> - **核心角色** 在欲望发生学、文化人类学与暴力理论中建立独创学派；提出人类欲望的非自主性与三角[[Mimesis|模仿]]结构，揭示了同侪竞争、从众跟风与[[Scapegoat Mechanism|替罪羊机制]]的深层心理机制。
 > - **代表贡献** 创立[[Mimetic Theory|模仿理论]]（Mimetic Theory）与替罪羊机制；其理论深刻影响了硅谷创业与技术哲学界对抵御同质化跟风与保护颠覆性[[Creativity|创造力]]的反思（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska, 2025, pp. 157–158]]）。
 
 > [!citation-card] [[René Girard|吉拉尔]]论模仿欲望的锁链反应
@@ -123,7 +124,7 @@ updated: 2026-12-07
 > > 围绕模仿在认知成长与科技演进中究竟是不可逾越的赋能基石，还是压制原创的同质化牢笼展开交锋。
 > >
 > > - **发展心理与技能习得派** 强调模仿是人类社会化与技能传承的核心中介（Bandura, 1977）。
-> > - **颠覆性创新哲学派（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska, 2025]]）** 指出从学习向颠覆性创造跃迁时必须完成对模仿的断然背叛，警惕硅谷创投将模仿验证模式当作创新的惰性偏狭。
+> > - **[[Disruptive Innovation|颠覆性创新]]哲学派（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska, 2025]]）** 指出从学习向颠覆性创造跃迁时必须完成对模仿的断然背叛，警惕硅谷创投将模仿验证模式当作创新的惰性偏狭。
 
 ---
 

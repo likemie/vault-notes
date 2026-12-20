@@ -10,7 +10,7 @@ subtype: policy
 region: multi
 fact_region: "multi"
 fact_kind: "policy"
-fact_related_count: 6
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -22,10 +22,12 @@ tags:
 related_concepts:
   - "[[Competitiveness]]"
   - "[[Technology Transfer]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Innovation Park]]"
 related_theories: []
 related_methods: []
-related_persons: []
+related_persons:
+  - "[[Michael Rutter]]"
 related_facts:
   - "[[CERN]]"
   - "[[World Trade Organization]]"
@@ -34,7 +36,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-06-05
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 > [!info] 背景
@@ -68,8 +70,8 @@ updated: 2026-10-22
 
 ---
 
-> [!example] 创新平台与应用场景
-> - **应用场景** 各州围绕机器人、纳米技术、增材制造等领域布局应用场景。沙夫豪森州通过"科研与商业桥梁"战略在智能交通、电子政务等领域设立"测试实验场"；施梅拉特机场设立试验区供Daedalean测试AI无人机系统
+> [!example] [[Science and Technology Innovation Platform|创新平台]]与应用场景
+> - **应用场景** 各州围绕机器人、纳米技术、增材制造等领域布局应用场景。沙夫豪森州通过"科研与商业桥梁"战略在智能交通、电子政务等领域设立"测试实验场"；施梅[[Michael Rutter|拉特]]机场设立试验区供Daedalean测试AI无人机系统
 > - **[[Innovation Park\|创新园区]]** 瑞士创新园比尔园区设立医疗技术中心、智能工厂等四大研究中心，构建政府、高校、科研机构及企业利益共享、风险共担的协同机制
 > - **国际合作** 瑞士SGS集团与青岛轨道交通产业示范区合作建立全球轨道交通车辆检测认证中心
 

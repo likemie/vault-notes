@@ -11,7 +11,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 24
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Research Tool]]"
   - "[[Technology Transfer Office]]"
   - "[[Material Transfer Agreement]]"
+  - "[[Open Science]]"
   - "[[Public Value]]"
   - "[[Discourse]]"
   - "[[Epistemic Infrastructure]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-05
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 > [!claim] 核心定性
@@ -92,7 +93,7 @@ updated: 2026-12-08
 > - **商业受让方（杜邦公司）** 坚决执行排他独占策略，主张巨额早期研发资助必须通过下游技术垄断与材料排他销售回收投资，防范大学无偿派发小鼠蚕食其市场份额。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, p. 1062)]]
 > - **技术产出方（哈佛大学）** 寻求平衡专利转化收益与学术声誉，在履行企业排他资助合同与维系学术开放规范之间承受巨大制度拉扯。
 > - **学术受挫群体（生命科学与癌症学者）** 发起广泛的非正式抵制与抗议，指出实体材料被封锁直接导致抗癌药物实验线索中断，谴责商业合同摧毁了科学公有规范。[[Argument_Thompson_et_al_2018_RP|(Walsh et al., 2007; via Thompson et al., 2018, p. 1062)]]
-> - **国家监管协调者（NIH）** 行使联邦资助者治理权威，发布科研工具获取指南，通过集中采购与制度谈判迫使跨国巨头向开放科学做出关键让步。
+> - **国家监管协调者（NIH）** 行使联邦资助者治理权威，发布科研工具获取指南，通过集中采购与制度谈判迫使跨国巨头向[[Open Science|开放科学]]做出关键让步。
 
 > [!tension]- 阵营对立与斗争结构
 >

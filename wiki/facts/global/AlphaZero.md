@@ -9,7 +9,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 8
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Open Science]]"
   - "[[Epistemology]]"
 related_theories: []
 related_methods:
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-02
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 > [!claim] 项目定位
@@ -96,7 +97,7 @@ updated: 2026-11-19
 
 > [!debates] 核心争议
 >
-> > [!axis] 封闭棋盘求解 vs 真实世界开放科学的适用边界
+> > [!axis] 封闭棋盘求解 vs 真实世界[[Open Science|开放科学]]的适用边界
 > > 强化学习在规则离散博弈中的成功能否直接外推至自然科学研究。
 > >
 > > - **自主探索乐观论** 认为 AlphaZero 证明了只要为机器设定好基础规则与评估指标，机器即可在无需人类干预的情况下穷尽所有可能假说并找到全局最优解。

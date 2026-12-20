@@ -30,7 +30,7 @@ related_concepts:
   - "[[Innovation Hub]]"
   - "[[Construct]]"
   - "[[Operationalization]]"
-  - "[[School Autonomy]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Early-Career Researchers]]"
   - "[[Innovation Ecosystem]]"
   - "[[Null Hypothesis]]"
@@ -50,9 +50,11 @@ related_methods:
   - "[[Fixed-Effect Model]]"
   - "[[Entropy Weight Method]]"
   - "[[Standard Error]]"
+  - "[[Robust Standard Error]]"
   - "[[Parallel Trends Test]]"
   - "[[Random Assignment]]"
   - "[[Confidence Interval]]"
+  - "[[Mean Centering]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -70,14 +72,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_He_Zhang_Wang_2026_EduEcon"
 argument_key: "Argument_He_Zhang_Wang_2026_EduEcon"
 argument_display_title: "基础学科招生改革对教育科技人才一体化的影响——基于“强基计划”的经验证据"
 argument_kind: "journal-article"
-argument_related_count: 36
+argument_related_count: 38
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -197,7 +199,7 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
 > | **熵权法综合评价**<br>Entropy Weight Method | 基于极差归一化、信息熵值与信息冗余度客观赋权，合成 2016—2023 年省级一体化总得分及资源支撑、协同转化、产出效能分维度得分。 |
-> | **双向固定效应双重差分**<br>[[Difference-in-Differences]] | 以 2020 年强基计划首批 36 所试点高校为外生冲击，控制经济、财政、教育协变量与省份、年份双向固定效应，采用省份层面聚类稳健标准误。 |
+> | **双向固定效应双重差分**<br>[[Difference-in-Differences]] | 以 2020 年强基计划首批 36 所试点高校为外生冲击，控制经济、财政、教育协变量与省份、年份双向固定效应，采用省份层面聚类[[Robust Standard Error\|稳健标准误]]。 |
 > | **因果识别检验**<br>[[Instrumental Variables]] & [[Propensity Score Matching]] | 实施[[Parallel Trends Test\|平行趋势检验]]、500 次随机省份—时间安慰剂检验、1952 年[[1952 Reorganization of Chinese Universities\|院系调整]]迁入 985 院系数与国家财政性教育经费对数交乘项 2SLS 估计，以及 1:1 近邻匹配 PSM-DID。 |
 > | **竞争性政策排除与替代测度**<br>Robustness Checks | 纳入[[Top-Notch Students Training Program\|拔尖计划 2.0]] 基地入选变量与 2020 年长期使用权改革试点变量；改用等权重离差标准化测度因变量，并以强基计划强度（试点高校数）替代二元处理变量。 |
 > | **异质性与机制分析**<br>Heterogeneity & Mechanism Analysis | 按人均 GDP 与市场化指数（王小鲁等, 2021）构造中心化交乘项，按东部与中西部开展分组回归及 200 次自抽样组间系数差异检验；通过两步中介回归验证 H2–H4。 |
@@ -243,11 +245,11 @@ issuing_organization: ""
 >
 > - **自主选拔录取改革试点（2003 年）**
 >
->   教育部印发《关于做好高等[[School Autonomy|学校自主]]选拔录取改革试点工作的通知》（教学厅〔2003〕2 号），在 22 所高校开展自主招生试点，在探索综合评价与破解“唯分数论”方面取得积极成效，但逐渐暴露学科重点不集中、招生与培养衔接不足等挑战。
+>   教育部印发《关于做好高等学校自主选拔录取改革试点工作的通知》（教学厅〔2003〕2 号），在 22 所高校开展自主招生试点，在探索综合评价与破解“唯分数论”方面取得积极成效，但逐渐暴露学科重点不集中、招生与培养衔接不足等挑战。
 >
 > - **基础学科拔尖学生培养试验计划（2009 年）**
 >
->   教育部在 19 所高校的数学、物理、化学、生物与计算机 5 个基础学科开展试点，通过自主招生与个性化培养方案探索拔尖创新人才成长路径（杜瑞军, 2021）。
+>   教育部在 19 所高校的数学、物理、化学、生物与计算机 5 个基础学科开展试点，通过自主招生与个性化培养方案探索[[Top-Notch Innovative Talent|拔尖创新人才]]成长路径（杜瑞军, 2021）。
 >
 > - **基础学科拔尖学生培养计划 2.0（2018—2020 年）**
 >
@@ -390,7 +392,7 @@ issuing_organization: ""
 > | 组间系数差异 | — | — | 0.072\*\* | — |
 > | N | 240 | 240 | 88 | 152 |
 >
-> **图表解读** 列（1）和列（2）相关变量均做中心化处理；列（3）与列（4）的组间系数差异（0.072）经 200 次自抽样检验在 5% 水平显著。
+> **图表解读** 列（1）和列（2）相关变量均做[[Mean Centering|中心化处理]]；列（3）与列（4）的组间系数差异（0.072）经 200 次自抽样检验在 5% 水平显著。
 
 > [!factors] 地区差距从何而来
 > - **省份经济发展水平** 按人均 GDP 均值二分并中心化构造交互项（交乘项 0.117，1% 水平显著）。高发展水平省份在财政教育投入上更充裕，企业和政府维持竞争优势时对基础学科创新人才的需求更旺盛，且产学研用协同制度环境更成熟。

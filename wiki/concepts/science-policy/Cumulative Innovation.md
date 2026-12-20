@@ -9,10 +9,10 @@ aliases:
 summary: "创新经济学与科技政策的核心构念，指科学技术的发展建立在前人所产出知识、技术构件与实验工具的基础之上；上游基础发现不仅具备独立价值，更充当下游后续发明的直接投入品，因而上游知识产权保护范围与许可模式直接决定了下游技术发明的创新速率与拓展方向。"
 type: concept
 domain: "science-policy"
-related_count: 11
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 23
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/science-policy
   - concept/innovation-economics
@@ -21,25 +21,37 @@ tags:
 related_concepts:
   - "[[Research Tool]]"
   - "[[Flow]]"
+  - "[[Disruptive Innovation]]"
   - "[[Data Withholding]]"
+  - "[[Open Science]]"
+  - "[[Variable]]"
   - "[[Material Transfer Agreement]]"
+  - "[[Paradigm]]"
+  - "[[Knowledge Production]]"
 related_theories:
   - "[[Path Dependence]]"
   - "[[Technological Trajectories]]"
   - "[[Systems of Innovation]]"
 related_methods:
   - "[[Analytic Framework]]"
+  - "[[Effect Size]]"
+  - "[[Genetic Matching]]"
+  - "[[Difference-in-Differences]]"
+  - "[[Matching]]"
   - "[[Sample Size Determination]]"
+  - "[[Quasi-Experimental Designs]]"
+  - "[[Patent-Paper Pairs]]"
 related_instruments: []
 related_persons:
   - "[[Fiona Murray]]"
-related_facts: []
+related_facts:
+  - "[[Web of Science]]"
 related_arguments:
   - "[[Argument_Thompson_et_al_2018_RP]]"
 confidence: high
 status: active
 created: 2026-11-05
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
@@ -64,7 +76,7 @@ updated: 2026-12-07
 ---
 
 > [!contrast-table|notitle] 概念辨析
-> | 维度 | 本概念（累积性创新） | 离散型技术发明 | 颠覆性创新 |
+> | 维度 | 本概念（累积性创新） | 离散型技术发明 | [[Disruptive Innovation\|颠覆性创新]] |
 > |------|--------------------|--------------|------------|
 > | **研发关系** | 必须以上游特定前置技术或物理材料为输入。 | 技术方案相对完整独立，无需前置许可。 | 创造全新性能维度，颠覆既有技术价值网络。 |
 > | **产权敏感度** | 对上游专利范围与许可条款高度敏感。 | 仅需关注自身技术方案的现有技术检索。 | 初期往往游离于主流专利壁垒之外。 |
@@ -121,7 +133,7 @@ updated: 2026-12-07
 > > 争论科技政策应当倾斜保护上游源头开拓者还是下游应用拓展者。
 > >
 > > - **上游激励学派（Kitch, 1977）** 宽泛的前期专利赋予先驱开发者协调整个技术远景的勘探权，避免重复研发。
-> > - **开放科学与累积学派（David, 2004; [[Argument_Thompson_et_al_2018_RP|Thompson et al., 2018]]）** 科学突破的高度不确定性决定了任何单一垄断者都无法穷尽技术的潜在应用方向；保持上游知识与科研工具的非排他共享，才能激发去中心化的累积创新活力。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, p. 1061)]]
+> > - **[[Open Science|开放科学]]与累积学派（David, 2004; [[Argument_Thompson_et_al_2018_RP|Thompson et al., 2018]]）** 科学突破的高度不确定性决定了任何单一垄断者都无法穷尽技术的潜在应用方向；保持上游知识与科研工具的非排他共享，才能激发去中心化的累积创新活力。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, p. 1061)]]
 
 > [!warning|limits] 适用局限
 > 该概念在医药生物与计算机等高度模块化或上下游明确的产业具有极强解释力；在技术路径单向演进且缺乏清晰代际输入划分的工程制造领域，上下游界限相对模糊。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, p. 1062)]]
@@ -130,12 +142,12 @@ updated: 2026-12-07
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Thompson_et_al_2018_RP\|Thompson et al. (2018)]] | 加州大学系统（1997–2007 年）涉及 MTA 的生物医药科研工具专利与科学出版物配对成果（$N = 61$ 对） | 遗传匹配结合双重差分模型（Genetic Matching DID） | 商业许可达成后 1–3 年学术出版物 Web of Science 前向期刊被引频次（剔除自引） | 3 年累积净减少 14.20 次引用（第 0 年 -1.02，第 1 年 -1.97，第 2 年 -6.57，第 3 年 -6.58；降幅超 50%） | $p < 0.01$ | 证实实体科研工具的排他性商业控制实质阻断后续实验累积链条，但受限于加州大学生物医药样本 |
+> | [[Argument_Thompson_et_al_2018_RP\|Thompson et al. (2018)]] | 加州大学系统（1997–2007 年）涉及 MTA 的生物医药科研工具专利与科学出版物配对成果（$N = 61$ 对） | [[Genetic Matching\|遗传匹配]]结合[[Difference-in-Differences\|双重差分]]模型（Genetic [[Matching]] DID） | 商业许可达成后 1–3 年学术出版物 [[Web of Science]] 前向期刊被引频次（剔除自引） | 3 年累积净减少 14.20 次引用（第 0 年 -1.02，第 1 年 -1.97，第 2 年 -6.57，第 3 年 -6.58；降幅超 50%） | $p < 0.01$ | 证实实体科研工具的排他性商业控制实质阻断后续实验累积链条，但受限于加州大学生物医药样本 |
 > | [[Argument_Thompson_et_al_2018_RP\|Thompson et al. (2018)]] | 加州大学系统（1997–2007 年）未涉及 MTA 的非科研工具专利与科学出版物配对成果（$N = 484$ 对） | 遗传匹配结合双重差分模型（Genetic Matching DID） | 商业许可达成后 1–3 年学术出版物 Web of Science 前向期刊被引频次（剔除自引） | 3 年累积净增加 9.58 次引用（第 2 年 +3.71，第 3 年 +4.85） | $SE = 5.86$（第 2 年 $p < 0.05$，第 3 年 $p < 0.10$） | 表明一般性发明许可对学术声誉具有微弱溢出，但无法推论至高度依赖实体输入的科研场景 |
 
 ---
@@ -149,11 +161,11 @@ updated: 2026-12-07
 > | [[Data Withholding]] | 概念 | 商业化卷入与排他保护导致的关键实验数据与生物材料扣留现象。 |
 > | [[Material Transfer Agreement]] | 概念 | 规制生物材料跨机构转移的法律契约，是识别实体科研工具的关键指标。 |
 > | [[Path Dependence]] | 理论 | 科学技术沿着前期知识积累路径演进的时间序列依赖特性。 |
-> | [[Technological Trajectories]] | 理论 | 累积性创新在特定范式引导下持续拓展所形成的技术轨迹。 |
-> | [[Systems of Innovation]] | 理论 | 包含大学、科研机构与企业在内的多主体知识生产与转移互动系统。 |
+> | [[Technological Trajectories]] | 理论 | 累积性创新在特定[[Paradigm\|范式]]引导下持续拓展所形成的技术轨迹。 |
+> | [[Systems of Innovation]] | 理论 | 包含大学、科研机构与企业在内的多主体[[Knowledge Production\|知识生产]]与转移互动系统。 |
 > | [[Analytic Framework]] | 方法 | 斯科奇默构建的用于评估上下游跨期外部性与收益分配的分析框架。 |
-> | [[Sample Size Determination]] | 方法 | 遗传匹配准实验设计中确定处理组与对照组配对样本规模的方法。 |
-> | [[Fiona Murray]] | 人物 | 首创专利与科学出版物配对（Patent-Paper Pairs）因果识别方法的学者。 |
+> | [[Sample Size Determination]] | 方法 | 遗传匹配[[Quasi-Experimental Designs\|准实验设计]]中确定处理组与对照组配对样本规模的方法。 |
+> | [[Fiona Murray]] | 人物 | 首创专利与科学出版物配对（[[Patent-Paper Pairs]]）因果识别方法的学者。 |
 
 ---
 

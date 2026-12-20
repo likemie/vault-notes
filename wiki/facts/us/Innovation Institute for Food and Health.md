@@ -9,7 +9,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 3
+fact_related_count: 4
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -20,6 +20,7 @@ tags:
   - region/us
   - level/higher-education
 related_concepts:
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Counterpart Funds]]"
   - "[[University-Industry Collaboration]]"
 related_theories: []
@@ -31,11 +32,11 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-06-02
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 > [!info] 概述
-> 食品与健康创新研究所（Innovation Institute for Food and Health, IIFH）于 2015 年由 Mars and UC Davis 共同建立，愿景是"让我们所爱的食物对全人类和地球更健康"（p.321）。IIFH 是 Mars and UC Davis 四十年合作从项目到网络再到平台三阶段演化中第三阶段的代表性产物，即制度化创新平台。
+> 食品与健康创新研究所（Innovation Institute for Food and Health, IIFH）于 2015 年由 Mars and UC Davis 共同建立，愿景是"让我们所爱的食物对全人类和地球更健康"（p.321）。IIFH 是 Mars and UC Davis 四十年合作从项目到网络再到平台三阶段演化中第三阶段的代表性产物，即制度化[[Science and Technology Innovation Platform|创新平台]]。
 
 > [!abstract] 运作模式
 > IIFH 采用四重路径（p.321）：

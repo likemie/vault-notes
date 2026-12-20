@@ -8,7 +8,7 @@ aliases:
 summary: "科学学中指科学研究的突破性颠覆峰值年份在学者职业生涯中系统性早于最高被引影响力年份的时空错位现象；反映了早期高风险探索挑战主流范式的认知灵活性，以及颠覆性概念扩散与引文网络优先连接形成所必需的长期时间累积。"
 type: concept
 domain: "science-policy"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ tags:
   - concept/science-policy
   - theme/scientometrics
 related_concepts:
+  - "[[Disruptive Innovation]]"
   - "[[Scientific Credit]]"
   - "[[Paradigm]]"
   - "[[Early-Career Researchers]]"
@@ -40,7 +41,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-04
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -49,7 +50,7 @@ updated: 2026-11-11
 > **颠覆—影响时序时滞（Disruption-Impact Time Lag）** 是指在科研人员的整个学术职业生涯中，最具前沿开拓性与颠覆性的成果年份系统性早于其学术成果获得同行最高施引关注年份的时间错位演进现象。该现象表明颠覆性突破主要依赖青年至中坚期学者较轻的学术包袱与高风险探索意愿，而高被引影响力的达成则深嵌于后续学术共同体的消化认同、声誉积累与优先连接网络形成过程之中。[[Argument_Chen_2025_HSSC|(Chen et al., 2025, pp. 8, 12)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 刻画前沿颠覆性创新时点与同行[[Scientific Credit|学术承认]]峰值在生命周期上的非同步性与时序先后顺序。
+> - **含义** 刻画前沿[[Disruptive Innovation|颠覆性创新]]时点与同行[[Scientific Credit|学术承认]]峰值在生命周期上的非同步性与时序先后顺序。
 > - **用途** 解释科研人员为何往往在青年至中年阶段开辟新[[Paradigm|范式]]，却直至学术资历晚期才迎来引文爆炸；为科研资助机构平衡中[[Early-Career Researchers|青年学者]]容错支持与晚期成果转化提供决策依据。
 > - **边界** 区别于个别沉睡[[Document|文献]]的[[Sleeping Beauty in Science|睡美人现象]]，颠覆时滞是统计聚合层面上学者全生命周期的普适演进规律。
 

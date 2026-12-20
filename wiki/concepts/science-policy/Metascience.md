@@ -8,7 +8,7 @@ aliases:
 summary: "将严谨科学方法、实证评估与机制设计工具反身应用于科学事业自身的研究与治理领域；通过对同行评议、资助规则、项目经理自由裁量权及机构组织形态开展对照实验与量化追踪，旨在降低科研行政摩擦、破除平庸共识避险偏好，优化国家科学企业的整体配置效率。"
 type: concept
 domain: "science-policy"
-related_count: 88
+related_count: 89
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Invisible College]]"
+  - "[[Open Science]]"
   - "[[Clinical Trial]]"
   - "[[Visible Learning]]"
   - "[[Variable]]"
@@ -115,7 +116,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-01
+updated: 2026-12-21
 ---
 
 ---
@@ -221,7 +222,7 @@ updated: 2026-12-01
 > - **2018 年 — 《科学》发表科学学标志性纲领综述（[[Argument_Fortunato_2018_Science|Fortunato et al., 2018]]）** 福图纳托等汇聚物理学、计算科学、网络科学与科学社会学领军力量，系统确立科学学（Science of Science, SciSci）作为利用海量数字足迹探索科学发展规律的跨学科定量实证范式，奠定了涵盖科学网络、选题权衡、生涯动力学、团队演化与引文机制的研究蓝图。
 > - **2020s 初 — 政策元科学萌芽与 [[DARPA]] / [[Howard Hughes Medical Institute|HHMI]] [[Paradigm|范式]]重估** 科技政策界开始从单纯揭露问题转向**机制干预**，系统总结 [[DARPA]] 项目经理自由裁量制与霍华德·休斯医学研究所（HHMI）对人资助模式的制度优越性。
 > - **2021 年 — 大数据与复杂网络科学学范式确立（[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|Wang & Barabási, 2021]]）** 王大顺与巴拉巴西出版《科学的科学》（The Science of Science），系统整合跨世纪数千万学术出版物与科研人员大数据、复杂网络科学与人工智能分析工具，将科学学拓展为涵盖科研生涯演化、团队协同与影响力动力学的定量微观实证学科。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 1–4)]]
-> - **2023 年 — 大规模开放科学学数据基础设施构建（[[Argument_Lin_2023_SciData|Lin et al., 2023]]）** 林泽（Zheng Lin）、尹亚楠（Yanan Yin）、刘鲁（Lu Liu）与[[Dashun Wang|王大顺]]（Dashun Wang）开源构建覆盖 1.34 亿篇跨学科文献的[[SciSciNet|科学学数据湖]] SciSciNet，完成成果家族消歧归并，建立联邦资助与专利、[[Clinical Trial|临床试验]]的多源[[Record Linkage|记录链接]]，并高通量预计算[[Disruption Index|颠覆性指数]]与非典型引文组合，为元科学实证研究提供了降低准入门槛并提升可复现性的公共数据基础设施。
+> - **2023 年 — 大规模[[Open Science|开放科学]]学数据基础设施构建（[[Argument_Lin_2023_SciData|Lin et al., 2023]]）** 林泽（Zheng Lin）、尹亚楠（Yanan Yin）、刘鲁（Lu Liu）与[[Dashun Wang|王大顺]]（Dashun Wang）开源构建覆盖 1.34 亿篇跨学科文献的[[SciSciNet|科学学数据湖]] SciSciNet，完成成果家族消歧归并，建立联邦资助与专利、[[Clinical Trial|临床试验]]的多源[[Record Linkage|记录链接]]，并高通量预计算[[Disruption Index|颠覆性指数]]与非典型引文组合，为元科学实证研究提供了降低准入门槛并提升可复现性的公共数据基础设施。
 > - **2023 年 — 科学学实证方法与全景数据体系确立（[[Argument_Liu_2023_NHB|Liu et al., 2023]]）** [[Lu Liu|刘路]]（Lu Liu）、[[Benjamin F. Jones|本杰明·琼斯]]（Benjamin F. Jones）、[[Brian Uzzi|布赖恩·乌齐]]（Brian Uzzi）与[[Dashun Wang|王大顺]]（Dashun Wang）在《自然·人类行为》（*Nature Human Behaviour*）发表长篇综述，系统确立涵盖多源数据湖、微观测度构念效度、生成机制模型、机器学习表征与计量因果推断（DID、IV、RDD 与 [[Randomised Controlled Trials|RCT]]）的科学学全景实证方法论体系。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 1046–1058)]]
 > - **2024 年 — [[United Kingdom Metascience Unit|英国元科学单元]]（UK Metascience Unit）设立** 英国科学、创新和技术部（DSIT）与[[UK Research and Innovation|英国研究与创新署]]（UKRI）联合创立全球首个国家级元科学专门机构，率先针对分布式同行评议、部分[[Random Assignment|随机化]]资助及评审一致性开展大规模实证试验。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 32)]]
 > - **2025 年 — 教育学首个[[Preregistration|预注册]]全库元科学质量审计（[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）** 瑞典卡尔门达尔（Kalmendal）等学者对全球最庞大的教育[[Research Synthesis|证据综合]]库《[[Visible Learning|可见的学习]]》（1.2 版）实施全量预注册元科学质量审计，构建了涵盖[[Research Question|研究问题]]纳入、设计分类与数据提取复现的三阶审计规程。实证揭示该体系仅 19% 满足 [[PICO Framework|PICO]] 标准且数据提取复现率仅 0.66%，为元科学从“资助[[Mechanism Experiments|机制实验]]”拓展至“海量合成证据的全生命周期质量审查”树立了标杆范式。[[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025, pp. 1, 14–19)]]

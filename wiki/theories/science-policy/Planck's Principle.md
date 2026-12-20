@@ -9,7 +9,7 @@ aliases:
 summary: "由 Max Planck 提出并由 Pierre Azoulay et al. (2019) 依托明星学者猝逝准自然实验实证检验的科学社会学理论；指出学科领军人物在世期间会形成压制竞争的歌利亚阴影，科学范式的代际革新依赖于学术权威的自然退场与领域外部新锐的进场替代。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 20
+theory_related_count: 21
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Goliath's Shadow]]"
   - "[[Abstract]]"
   - "[[Discourse]]"
+  - "[[Disruptive Innovation]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Early-Career Researchers]]"
   - "[[Research Question]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-11-11
 
 ---
 
-> [!theory-proposition] 命题一｜学术领军学者在世对学科内部的颠覆性创新构成结构性抑制
+> [!theory-proposition] 命题一｜学术领军学者在世对学科内部的[[Disruptive Innovation|颠覆性创新]]构成结构性抑制
 > 顶尖学术权威不仅具备卓越的学术声望，更掌握着同行评审、课题基金审批以及教职晋升的核心主导权。在这类学术重力场笼罩下，领域内学者倾向于迎合权威建立的研究范式以换取资源支持，而外部具有原创思路的探索者因顾忌权威的排斥与严苛否定，主动规避直接挑战核心传统。阿祖莱等人的量化证据表明，权威健在时该领域的词汇更新率与异端课题探索显著低于非中心学科。[[Argument_Wang_Barabasi_2021_Cambridge_Unit02|(Wang & Barabási, 2021, pp. 49–50)]]
 
 > [!example|notitle]

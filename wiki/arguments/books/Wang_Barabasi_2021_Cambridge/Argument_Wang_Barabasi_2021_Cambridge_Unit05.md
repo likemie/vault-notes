@@ -11,7 +11,7 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit05"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit05"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 52
+argument_related_count: 53
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Innovation Ecosystem]]"
   - "[[Scientific Mobility]]"
+  - "[[Disruptive Innovation]]"
   - "[[Emergence]]"
   - "[[Serialization]]"
   - "[[Early-Career Researchers]]"
@@ -92,7 +93,7 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-30"
-updated: 2026-11-25
+updated: 2026-12-21
 ---
 
 ---
@@ -140,7 +141,7 @@ updated: 2026-11-25
 > | **跨学科文献多样性总库** | Web of Science 涵盖 24 个学术子领域的 100 多万篇学术论著（重点比对 600 万名学者的族裔算法推断名录）；全美 1985 至 2008 年发表的 250 万篇论著；美国国家科学基金会（NSF）资助的 500 余个重大科研项目过程跟踪记录。 |
 > | **跨界团队与艺术网络全景** | 1877 至 1990 年间百老汇上演的全部 2,258 部音乐剧创作全量名录；1979 至 2009 年间全球发行的 12,422 款电子游戏研发人员图谱；1896 至 2010 年间跨越一个多世纪的 175,000 场爵士乐录音全量人事数据库。 |
 > | **终身合作搭档轨迹库** | 细胞生物学与物理学领域 473 位资深科研人员跨越数十年的 166,000 条合著连线；斯坦福大学 1993 至 2007 年间 3,052 名教员的学生指导、基金申请与出版物全记录；Brown 与 Goldstein 跨越半个世纪的 509 篇合著论著全量引文。 |
-> | **大科学工程与颠覆性创新大数据** | 2015 年欧洲核子研究中心（[[CERN]]）大型强子对撞机（LHC）ATLAS 与 CMS 实验 5,154 位物理学家联合署名论著；1954 至 2014 年间全球 6,000 万篇科技论著、专利与软件代码；激光干涉引力波天文台（Laser Interferometer Gravitational-Wave Observatory, [[Laser Interferometer Gravitational-Wave Observatory\|LIGO]]）引力波千人团队论著与爱因斯坦 1916 年单人手稿。 |
+> | **大科学工程与[[Disruptive Innovation\|颠覆性创新]]大数据** | 2015 年欧洲核子研究中心（[[CERN]]）大型强子对撞机（LHC）ATLAS 与 CMS 实验 5,154 位物理学家联合署名论著；1954 至 2014 年间全球 6,000 万篇科技论著、专利与软件代码；激光干涉引力波天文台（Laser Interferometer Gravitational-Wave Observatory, [[Laser Interferometer Gravitational-Wave Observatory\|LIGO]]）引力波千人团队论著与爱因斯坦 1916 年单人手稿。 |
 
 ---
 

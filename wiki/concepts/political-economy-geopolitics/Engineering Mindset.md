@@ -6,7 +6,7 @@ aliases:
 summary: "指在解决高度复杂现实危机与工程挑战过程中形成的一种以实战结果、系统演化、敏捷协作与权责对称机制为核心的组织文化与协同范式；在卡普与扎米斯卡（2025）的论证中，工程思维是互联网泡沫破裂与软件世纪洗礼后留下的最具颠覆性的组织制度遗产，它打破了官僚体制的避险合规与程序虔敬迷思，构成了重塑西方公共治理与重建技术共和国的核心组织基石。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 78
+related_count: 79
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Symphony Orchestra Model]]"
   - "[[Meeting-Industrial Complex]]"
   - "[[Pecking Order]]"
+  - "[[Disruptive Innovation]]"
   - "[[Epoché]]"
   - "[[Founder Culture]]"
   - "[[Performativity]]"
@@ -105,7 +106,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -224,7 +225,7 @@ updated: 2026-12-17
 ---
 
 > [!concept-proposition] 命题四｜工程思维在认知心理上依托反从众、[[Constructive Disobedience|建设性不服从]]与[[Social Deafness|社交失聪]]的心理韧性
-> **实验社会心理学与反从众创新动力学维度** 阐释如何打破二战后阿施与[[Stanley Milgram|米尔格拉姆]]所揭示的人类服从弱点，以微观心理抗体护航颠覆性创新。
+> **实验社会心理学与反从众创新动力学维度** 阐释如何打破二战后阿施与[[Stanley Milgram|米尔格拉姆]]所揭示的人类服从弱点，以微观心理抗体护航[[Disruptive Innovation|颠覆性创新]]。
 
 > [!claim] [[Alexander Karp|Karp, A. C.]], & [[Nicholas Zamiska|Zamiska, N. W.]]
 > **反从众与[[Constructive Disobedience|建设性不服从]]心理机制断言** 亚历山大·卡普与尼古拉斯·扎米斯卡系统反思[[Asch Conformity Experiment|阿施从众实验]]与[[Milgram Obedience Experiment|米尔格拉姆服从实验]]，指出盲目从众与顺从权威虽具原始自适应性，却对前沿颠覆性创新具有毁灭性；硅谷工程思维的微观灵魂在于制度化容忍[[Constructive Disobedience|建设性不服从]]，并通过某种对外部舆论噪音保持钝感的[[Social Deafness|社交失聪]]，使工程师摆脱社交算计并专注于客观事实攻关。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch12|(Karp & Zamiska, 2025, pp. 136–138)]]

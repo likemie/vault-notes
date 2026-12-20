@@ -44,6 +44,8 @@ related_concepts:
   - "[[Variable]]"
   - "[[Automaticity]]"
   - "[[Reliability]]"
+  - "[[Knowledge Spillover]]"
+  - "[[Disruptive Innovation]]"
 related_theories:
   - "[[Systems of Innovation]]"
   - "[[Human Capital Theory]]"
@@ -74,16 +76,16 @@ sources:
 part_of:
 status: draft
 created: 2026-10-05
-updated: 2026-12-12
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Fabrizio_Mowery_2005_REI"
 argument_key: "Argument_Fabrizio_Mowery_2005_REI"
 argument_display_title: "Defense-related R&D and the growth of the postwar information technology industrial complex in the United States"
 argument_kind: "journal-article"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 41
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Revue d'économie industrielle"
 book_title: ""
@@ -318,7 +320,7 @@ issuing_organization: ""
 > [!chain-link] 预算结构调整对基础科研的潜在冲击链
 > - **前提：反恐战术目标驱动** 反恐战争与国土防御迫切需要短期内可部署的战术装备与防范化学、生物及放射性武器的能力。
 > - **机制：研发时间视界收缩与学科分流** 国防研发资金预算周期缩短，试验开发挤压纯基础研究；同时国土安全资金大比例流向生物医药而非计算机与物理工程。
-> - **结论：大学知识溢出与工程创新底座面临侵蚀** 高校在工程科学与信息科学领域的长期基础科研基础设施可能遭遇资金增长放缓甚至绝对削减，从而削弱支撑未来民用颠覆性创新的纯知识外溢效应。
+> - **结论：大学[[Knowledge Spillover|知识溢出]]与工程创新底座面临侵蚀** 高校在工程科学与信息科学领域的长期基础科研基础设施可能遭遇资金增长放缓甚至绝对削减，从而削弱支撑未来民用[[Disruptive Innovation|颠覆性创新]]的纯知识外溢效应。
 
 ---
 

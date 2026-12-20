@@ -8,7 +8,7 @@ aliases:
 summary: "2010年代以来在心理学、生物医学、实验经济学及社会科学中集中爆发的已发表经典研究无法被独立复现的方法论危机；在科学学与国家科技政策视阈下，危机根源于学术出版激励偏倚、统计自由度滥用与生成-核验成本脱节，不仅动摇了科学的内在认知权威，更推动了开放科学与‘金标准科学’评价制度的重塑。"
 type: concept
 domain: "science-policy"
-related_count: 40
+related_count: 41
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Scaling Up]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Research-Practice Partnership]]"
+  - "[[Open Science]]"
   - "[[Replication in Education Research]]"
   - "[[Visible Learning]]"
 related_theories: []
@@ -67,7 +68,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
@@ -168,7 +169,7 @@ updated: 2026-12-12
 
 > [!dev-timeline] 概念演变
 > - **2005–2010 — 理论预警与早期统计反思** 流行病学学者约翰·约阿尼迪斯（John Ioannidis）发表《为什么大多数发表的研究成果都是虚假的》，引发跨学科对统计功效不足与[[Publication Bias|发表偏差]]的学术反思。
-> - **2011–2015 — 大规模经验复现与危机正式确立** 开放科学协作组（Open Science Collaboration）在《科学》（*Science*）发表心理学重复性研究报告，显示仅约 1/3 的经典实验能够成功重现，危机概念正式席卷全球学界。
+> - **2011–2015 — 大规模经验复现与危机正式确立** [[Open Science|开放科学]]协作组（Open Science Collaboration）在《科学》（*Science*）发表心理学重复性研究报告，显示仅约 1/3 的经典实验能够成功重现，危机概念正式席卷全球学界。
 > - **2016–2024 — 开放科学运动与期刊审查强化** [[Preregistration|预注册]]（Preregistration）、注册报告（Registered Reports）以及强制开源数据代码成为主流期刊共识，危机应对主要聚焦于学界内部自律改革。
 > - **2021 — Wang & Barabási 全文语言网络人机协同预测与复制实验驱动** 汇总 RPP 等实证[[Replication in Education Research|复现危机]]数据，提出融合论著正文深层语言拓扑网络与同行评审指标的人工智能预测模型（AUC = 0.74），并在科学学总结中倡导依托直接与间接复制实验重塑对科学主张的信任度。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 237–238)]]; [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|(Wang & Barabási, 2021, pp. 252–253)]]
 > - **2025–至今 — 国家政策治理介入与[[Gold Standard Science|黄金标准科学]]确立** 美国政府签署《[[Restoring Gold Standard Science Executive Order|恢复黄金标准的科学]]》行政令，白宫 [[Office of Science and Technology Policy|OSTP]] 发布《科学：新黄金时代》报告，将可重复性治理与核验基础设施建设提升为国家科技政策的核心支柱，推动科研资助回归实证严谨性与客观卓越。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1062)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 24–25, 64–65)]]

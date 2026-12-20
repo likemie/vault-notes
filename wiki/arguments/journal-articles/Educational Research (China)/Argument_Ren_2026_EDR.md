@@ -31,6 +31,7 @@ related_concepts:
   - "[[Patient Capital]]"
   - "[[Epistemology]]"
   - "[[Document]]"
+  - "[[Science and Technology Innovation Platform]]"
   - "[[Informationalization]]"
   - "[[National Strategic Talent Force]]"
   - "[[STEM Education]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Axiology]]"
   - "[[Knowledge Spillover]]"
+  - "[[Disruptive Innovation]]"
   - "[[Institutional Tolerance for Failure]]"
   - "[[Horizontal Coordination]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
@@ -53,6 +55,7 @@ related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[Community of Shared Future for Mankind]]"
   - "[[Computational Thinking]]"
+  - "[[Open Science]]"
   - "[[Regional Innovation System]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -84,10 +87,10 @@ title: "Argument_Ren_2026_EDR"
 argument_key: "Argument_Ren_2026_EDR"
 argument_display_title: "构建创新牵引的科技支撑体系——“教育强”与“科技强”的现实通路"
 argument_kind: "journal-article"
-argument_related_count: 47
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Educational Research (China)"
 book_title: ""
 publication_place: ""
@@ -143,7 +146,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　人才、平台、资金与文化相互配合，构成科技支撑体系的基础
-> 只有厘清人才、创新平台、资金与创新文化各自的功能与定位，才能把握创新牵引的科技支撑体系是如何建立起来的。
+> 只有厘清人才、[[Science and Technology Innovation Platform|创新平台]]、资金与创新文化各自的功能与定位，才能把握创新牵引的科技支撑体系是如何建立起来的。
 
 > [!sub-claim] 1. 战略人才梯队决定科技创新成败
 
@@ -258,7 +261,7 @@ issuing_organization: ""
 
 > [!pathways] 激发领跑思维与基层赋权的四项举措
 > - **培育主动引领的领跑思维** 立足人的主体性与能动性，跳出跟跑模仿惯性，主动布局无人区并定义原创命题，推动科研团队从被动响应者转变为主动创造和引领需求的领跑者。
-> - **赋予基层团队选题自主权与收益权** 在基础前沿与颠覆性创新领域（颠覆性创新通过跨学科融合构建先进产品取代既有主流产品，实现技术范式跨越；宋亮等, 2023），通过非共识项目与风险性探索基金支持冷门但重要的设想。
+> - **赋予基层团队选题自主权与收益权** 在基础前沿与[[Disruptive Innovation|颠覆性创新]]领域（颠覆性创新通过跨学科融合构建先进产品取代既有主流产品，实现技术范式跨越；宋亮等, 2023），通过非共识项目与风险性探索基金支持冷门但重要的设想。
 > - **革新项目遴选与评议机制** 推动委员会式评议转型，借助[[Open Competition Mechanism|揭榜挂帅]]、赛马机制与战略科学家把关识别真正具备领跑潜力的方向与项目。
 > - **提供长期稳定保障与[[Institutional Tolerance for Failure|容错空间]]** 给予基层单位更大自主权、长期稳定的经费支持与灵活的管理机制，让科研人员专注攻克难而正确的基础问题与颠覆性技术。
 
@@ -308,9 +311,9 @@ issuing_organization: ""
 ---
 
 > [!finding-cards] 核心发现
-> 1. **体系要素构成** 创新牵引的科技支撑体系以人才为第一资源、平台为重要载体、资金为必要保障、文化为精神灵魂，在四要素相互作用中形成。
+> 1. **体系要素构成** 创新牵引的科技支撑体系以人才为第一资源、[[Science and Technology Innovation Platform|科技创新平台]]为重要载体、资金为必要保障、文化为精神灵魂，在四要素相互作用中形成。
 > 2. **三元结构分工** 依据主导主体与资源配置方式差异，体系分化为政府主导的战略突破创新协同系统、企业主导的需求响应创新集群主体与高校主导的人才基础创新策源网络。
-> 3. **五维运行机制** 提升体系整体效能需要协同推进领跑思维赋权、跨界协调与收益分配、多元分类评价、开放科学合作以及人工智能驱动的范式变革。
+> 3. **五维运行机制** 提升体系整体效能需要协同推进领跑思维赋权、跨界协调与收益分配、多元分类评价、[[Open Science|开放科学]]合作以及人工智能驱动的范式变革。
 > 4. **高等教育战略归宿** 高等教育在体系构建中处于主体性与战略性地位，需依托创新牵引打破有形无形围墙，推进师生从会读书转向会创造，实现从松散学术共同体向有组织创新策源地的深层转型。
 
 ---

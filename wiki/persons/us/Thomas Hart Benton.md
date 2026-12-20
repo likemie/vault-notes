@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 11
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,8 +26,10 @@ tags:
 related_concepts:
   - "[[Creativity]]"
   - "[[Flow]]"
+  - "[[Student Attitude]]"
   - "[[Paradigm]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Disruptive Innovation]]"
   - "[[Critical Thinking Disposition]]"
 related_theories:
   - "[[Organizational Culture]]"
@@ -44,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-10-26
+updated: 2026-12-21
 ---
 
 ---
@@ -87,7 +89,7 @@ updated: 2026-10-26
 > 真正的艺术探索要求创作者具备强烈的批判定力与抵抗性格，拒绝为了顺应潮流或博取大众赞许而轻易抛弃自身坚信的表现形式；[[Creativity|创造性]]传承并非来自温和顺从的讨好，而是来自高强度的观念交锋、建设性批评与创造性摩擦。
 
 > [!citation-card] 抵抗性导师与反讨好品格
-> 本顿对待艺术创作与后辈教学始终秉持严厉而坦率的批判态度：面对[[Jackson Pollock|波洛克]]早期的激进实验，他虽毫不掩饰怀疑，却始终全力支持其独立的艺术探索；这种充满对抗张力的师生动态打破了平庸的“讨好之牢”，促使波洛克在突破导师风格的同时开辟全新领域。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|(Karp & Zamiska, 2025, p. 156)]]
+> 本顿对待艺术创作与后辈教学始终秉持严厉而坦率的批判[[Student Attitude|态度]]：面对[[Jackson Pollock|波洛克]]早期的激进实验，他虽毫不掩饰怀疑，却始终全力支持其独立的艺术探索；这种充满对抗张力的师生动态打破了平庸的“讨好之牢”，促使波洛克在突破导师风格的同时开辟全新领域。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|(Karp & Zamiska, 2025, p. 156)]]
 >
 > *Benton's formidable resistance and sharp critique provided the very friction that allowed Pollock to define and unleash his radical creative genius.*
 
@@ -99,7 +101,7 @@ updated: 2026-10-26
 > - **工程与创新[[Organizational Culture|组织文化]]** [[Alexander Karp|亚历山大·卡普]]（Alexander Karp）与[[Nicholas Zamiska|尼古拉斯·扎米斯卡]]（Nicholas Zamiska）将其与波洛克的[[Student-Teacher Relationship|师生关系]]提炼为反思现代企业“讨好文化”（Culture of Agreeableness）的核心案例，论证了允许建设性人际摩擦与包容尖锐异见对实现突破性创新的关键价值。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|(Karp & Zamiska, 2025, p. 156)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska (2025)]] — 借助本顿与波洛克的师生交锋批判过度讨好的平庸文化，论证非从众性格与创造性摩擦对实现颠覆性创新的不可替代性。
+> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska (2025)]] — 借助本顿与波洛克的师生交锋批判过度讨好的平庸文化，论证非从众性格与创造性摩擦对实现[[Disruptive Innovation|颠覆性创新]]的不可替代性。
 
 ---
 
