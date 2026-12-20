@@ -37,7 +37,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-17
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 ---
@@ -61,6 +61,7 @@ updated: 2026-12-19
 > - **印度哲学的东方思想资源** 19 世纪初浪漫派学者发掘与引介古印度《奥义书》（*Upanishads*），为叔本华提供了批判西方理性主义的词汇工具；晚年[[Friedrich Wilhelm Joseph Schelling|谢林]]（Friedrich Wilhelm Joseph Schelling）亦曾指出叔本华思想与印度宗教遗产的契合。
 > - **康德“表象与自在之物”的通俗对接** 康德将世界划分为主观时空形式下的“现象”与不可知的“自在之物”。叔本华用“摩耶之幕”指称受充足理由律支配的一切表象，借身体的意志体验刺破此幕，使自在之物以意志形态显露出来。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 114)]]
 > - **审美体验的穿透特权** 日常[[Observation Method|科学观察]]与世俗知性受困于幕布之内的因果网络与利己争斗，唯有艺术静观能够短暂穿透摩耶之幕，使主体从时间流变中抽身，直接把握作为意志客体化层级的[[Plato|柏拉图]]（Plato）理念。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 119)]]
+> - **尼采酒神迷醉对摩耶之幕的撕裂** [[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）在《悲剧的诞生》中承袭叔本华的摩耶之幕隐喻，指出在[[Apollonian and Dionysian|狄奥尼索斯]]节庆的陶醉与狂迷中，个体化原理崩塌、摩耶之幕被撕裂，个体如浪尖浮沫般消散，在迷醉战栗中回归万物为一的“太一”。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 139–140)]]
 
 ---
 
@@ -84,12 +85,14 @@ updated: 2026-12-19
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Principium Individuationis]] | 概念 | 摩耶之幕使众生误以为彼此割裂独立，从而深陷个体化原理带来的争战与痛苦。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 114–115)]] |
+> | [[Apollonian and Dionysian]] | 概念 | 尼采将酒神迷醉界定为撕裂摩耶之幕、令个体回归“太一”的越界力量。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 139–140)]] |
 > | [[Principle of Sufficient Reason]] | 概念 | 摩耶之幕由时空形式与充足理由律编织而成，支配着现象界的因果联系。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 113–114)]] |
 > | [[Schopenhauer's Aesthetics]] | 理论 | 摩耶之幕是叔本华界定现象表象界与确立艺术静观穿透功能的核心隐喻。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 114, 119)]] |
 > | [[Arthur Schopenhauer]] | 人物 | 将古印度《奥义书》中的摩耶概念融入意志形而上学并赋予艺术穿透特权的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 114, 119)]] |
+> | [[Friedrich Nietzsche]] | 人物 | 在《悲剧的诞生》中承袭摩耶之幕隐喻，阐释狄奥尼索斯迷醉对个体化幻象的撕裂。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, pp. 139–140)]] |
 > | [[Immanuel Kant]] | 人物 | 其现象界与自在之物的两分被叔本华借摩耶之幕加以重塑与对接。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, p. 114)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch06|Hammermeister (2002, Ch. 6)]] — 阐述叔本华借印度哲学“摩耶之幕”命名表象世界，并分析艺术如何以穿透此幕的特权凌驾于哲学与科学之上（pp. 114, 119）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch06|第 6 章]]析叔本华借“摩耶之幕”命名表象界与艺术穿透特权（pp. 114, 119）；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采酒神迷醉对摩耶之幕的撕裂（pp. 139–140）。

@@ -25,7 +25,7 @@ related_arguments: []
 confidence: high
 status: draft
 created: "2026-12-19"
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 ---
@@ -58,6 +58,7 @@ updated: 2026-12-19
 > - **身体作为特权入口** 在所有对象皆为外在表象的格局中，唯独人的身体构成例外：人既从外部将身体视作表象客体，又在“意志的每一个活动都直接而必然地同时是身体的运动”的瞬间，从内部直接触及作为自在之物的意志，身体由此成为“可见的意志”。
 > - **从个体外推至宇宙本体** 叔本华由个体身体的切身体验出发，推论自然界一切盲目起作用的自然力与人类深思熟虑的行动均受同一股力量驱使，从而将意志确立为涵盖宇宙整体的自在之物。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 114)]]
 > - **反理性主义的形而上学反转** 传统思辨形而上学以理性或精神取代造物主上帝充当先验本原，叔本华则将自在之物界定为盲目非理性的意志，把理性与认知降格为替意志效劳的次级机能。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 113, 115)]]
+> - **尼采中期对音乐直通自在之物的清算** [[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）在《人性的，太人性的》（§215）的实证主义阶段，明确剥离了叔本华赋予音乐直通意志本体的特权，将音乐的感染力还原为与语言的联结，断言音乐绝无诉说意志或自在之物的可能。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 145)]]
 
 ---
 
@@ -94,8 +95,9 @@ updated: 2026-12-19
 > | [[Veil of Maya]] | 概念 | 叔本华用以比喻遮蔽自在之物的时空因果表象之幕。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 113–114)]] |
 > | [[Voluntarism]] | 概念 | 以非理性意志充当世界自在之物构成了叔本华唯意志论的本体论根基。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 113–116)]] |
 > | [[Methexis]] | 概念 | 亚里士多德对柏拉图分有关系的诘难同样暴露了个体意志与作为自在之物的世界意志之间的逻辑断层。[[Argument_Hammermeister_2002_Cambridge_Ch06\|(Hammermeister, 2002, pp. 114–115)]] |
+> | [[Friedrich Nietzsche]] | 人物 | 在《人性的，太人性的》中剥离音乐直通意志或自在之物的形而上学特权。[[Argument_Hammermeister_2002_Cambridge_Ch07\|(Hammermeister, 2002, p. 145)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch06|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch06|第 6 章]]剖析叔本华如何借身体体验将康德不可知的自在之物改写为盲目意志，并揭示其分有困局与认识论张力（pp. 113–116, 126–127）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch06|第 6 章]]剖析叔本华将自在之物改写为盲目意志及分有困局（pp. 113–116, 126–127）；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采剥离音乐诉说自在之物的特权（p. 145）。

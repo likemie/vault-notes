@@ -11,7 +11,7 @@ subtype: organization
 region: italy
 fact_region: "italy"
 fact_kind: "organization"
-fact_related_count: 8
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
   - level/higher-education
   - theme/university-governance
 related_concepts:
+  - "[[Student-Led University]]"
   - "[[World Higher Education Center]]"
   - "[[Institutional Layering]]"
   - "[[Institutional Conversion]]"
@@ -41,13 +42,13 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
 
 > [!claim] 核心定位
-> **博洛尼亚大学（University of Bologna）** 被誉为“学问之母”（Alma Mater Studiorum），是欧洲中世纪自下而上学生型大学的典型代表。该校从 11 世纪基于市场契约的学生行会起步，在 14 世纪率先完成由城市政府主导的制度重构，推动意大利确立首个[[World Higher Education Center|世界高等教育中心]]地位，并在法学教育与大学制度模板上深刻影响中世纪晚期欧洲。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> **博洛尼亚大学（University of Bologna）** 被誉为“学问之母”（Alma Mater Studiorum），是欧洲中世纪自下而上[[Student-Led University|学生型大学]]的典型代表。该校从 11 世纪基于市场契约的学生行会起步，在 14 世纪率先完成由城市政府主导的制度重构，推动意大利确立首个[[World Higher Education Center|世界高等教育中心]]地位，并在法学教育与大学制度模板上深刻影响中世纪晚期欧洲。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 肇始于 11 世纪意大利北部城市经济繁荣与契约文书需求增长时期，最初由年龄较长、掌握学费与聘任权的学生通过民族团体自发组织而成。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]

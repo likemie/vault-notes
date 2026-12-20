@@ -64,7 +64,6 @@ related_facts:
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Opinions on Strengthening Organized Scientific Research in Universities]]"
   - "[[Manhattan Project]]"
-  - "[[Group of Seven]]"
   - "[[Cavendish Laboratory]]"
   - "[[Double First-Class Initiative]]"
 related_arguments: []
@@ -80,7 +79,7 @@ title: "Argument_Huang_Pan_2026_EDR"
 argument_key: "Argument_Huang_Pan_2026_EDR"
 argument_display_title: "制度博弈：高校有组织科研如何嵌入国家战略科技力量体系"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -161,7 +160,7 @@ issuing_organization: ""
 > | 案例编号与名称 | 载体嵌入定位 | 重点攻关领域 | 受访者构成与编码 | 凸显的典型制度博弈 |
 > |---|---|---|---|---|
 > | **国家实验室 A（G 类）** | 高校以网点或教师双聘形式嵌入的关键战略载体 | 信息与通信工程、网络通信 | 人力资源主管 1、项目主管 1、固定成员 2（G1–G4） | 双聘时间规制两头卡（年岗 9 个月 vs 兼职每周 1 天）、开放增量 vs 封闭存量分拨、误读为计划科研 |
-> | **国家实验室 B（G 类）** | 高校以网点或教师双聘形式嵌入的关键战略载体 | 临床医学、呼吸系统疾病 | 固定成员 3（G5–[[Group of Seven\|G7]]） | 政策细则缺失（“只说要干、不知怎么干好”）、大任务被切碎拼装为计划材料 |
+> | **国家实验室 B（G 类）** | 高校以网点或教师双聘形式嵌入的关键战略载体 | 临床医学、呼吸系统疾病 | 固定成员 3（G5–G7） | 政策细则缺失（“只说要干、不知怎么干好”）、大任务被切碎拼装为计划材料 |
 > | **全国重点实验室 C（Q 类）** | 重组后高校履行国家使命、承担重大任务的核心机构 | 计算机科学与技术 | 办公室主任 1、副主任 1、固定成员 2（Q1–Q4） | 独立运行缺行政代码序列、与学院权责交错、被迫妥协只做增量、缺跨学院契约与产业跨界通道 |
 > | **全国重点实验室 D（Q 类）** | 重组后高校履行国家使命、承担重大任务的核心机构 | 机械制造、工程热物理 | 副主任 1、固定成员 4（Q5–Q9） | 缺少归属感与支撑岗临时工困境、团队评价沦为方向间竞争、[[Early-Career Researchers\|青年学者]]被要求放弃原有专业根基 |
 > | **全国重点实验室 E（Q 类）** | 重组后高校履行国家使命、承担重大任务的核心机构 | 生物医药 | 办公室主任 1、副主任 1、固定成员 2（Q10–Q13） | 虚体运行下资源配置权仍在老单位、教师不流通、长聘晋升与人才头衔捆绑、高级工程师通道封顶与选人异化 |

@@ -7,7 +7,7 @@ aliases:
 summary: "历史制度主义间断—均衡模式中的核心概念，指宏观结构性约束趋于松弛、行动者得以突破既有结构并重塑制度的特定历史时期；通过区分许可性条件与生成性条件，阐明机会窗口开启与制度结果塑造的因果机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 11
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -30,13 +30,15 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[University of Bologna]]"
+  - "[[University of Siena]]"
   - "[[University of Padua]]"
+  - "[[University of Pisa]]"
 related_arguments:
   - "[[Argument_Liu_Liu_2026_EDR]]"
 confidence: medium
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -83,7 +85,7 @@ updated: 2026-12-20
 > **条件拆解与分化逻辑** 强调外部环境变动只是必要背景，只有在内生张力凸显且行动者介入做出制度选择时，关键节点才会落实为新的制度安排。
 
 > [!claim] 刘尧、刘宝存
-> **同源外部冲击下的路径分化** 在 15 世纪至 16 世纪中叶的意大利，区域国家兴起、文艺复兴传播与战争冲击构成了普遍的外部环境变动，但各地大学演进轨迹明显分化。对于[[University of Bologna|博洛尼亚大学]]与锡耶纳大学等仍保留在城市国家体系内的高校，由于内生张力不足且缺乏行动者激活生成性条件，制度仅沿既有轨道发生渐进变迁；而被威尼斯与佛罗伦萨等区域国家接管的[[University of Padua|帕多瓦大学]]与比萨大学，则因原有城市本地化制度与区域跨地域整合需求之间产生强烈结构性张力，促使区域国家政府作为新行动者介入，从而经历了第二次关键节点并完成制度重构。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> **同源外部冲击下的路径分化** 在 15 世纪至 16 世纪中叶的意大利，区域国家兴起、文艺复兴传播与战争冲击构成了普遍的外部环境变动，但各地大学演进轨迹明显分化。对于[[University of Bologna|博洛尼亚大学]]与[[University of Siena|锡耶纳大学]]等仍保留在城市国家体系内的高校，由于内生张力不足且缺乏行动者激活生成性条件，制度仅沿既有轨道发生渐进变迁；而被威尼斯与佛罗伦萨等区域国家接管的[[University of Padua|帕多瓦大学]]与[[University of Pisa|比萨大学]]，则因原有城市本地化制度与区域跨地域整合需求之间产生强烈结构性张力，促使区域国家政府作为新行动者介入，从而经历了第二次关键节点并完成制度重构。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
 ---
 

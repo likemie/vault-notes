@@ -10,7 +10,7 @@ subtype: organization
 region: italy
 fact_region: "italy"
 fact_kind: "organization"
-fact_related_count: 10
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -23,6 +23,7 @@ tags:
   - level/higher-education
   - theme/university-governance
 related_concepts:
+  - "[[Academic Peregrination]]"
   - "[[Academic Freedom]]"
   - "[[Critical Junctures]]"
   - "[[Competitiveness]]"
@@ -37,12 +38,13 @@ related_persons:
   - "[[Aristotle]]"
 related_facts:
   - "[[University of Bologna]]"
+  - "[[University of Pisa]]"
 related_arguments:
   - "[[Argument_Liu_Liu_2026_EDR]]"
 confidence: medium
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -52,7 +54,7 @@ updated: 2026-12-20
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 创立于 1222 年，早期属意大利中北部城市国家大学体系；1405 年威尼斯共和国吞并帕多瓦后，被纳入区域国家集中治理轨道。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
-> - **总部地点 / 业务辐射** 位于意大利北部帕多瓦；作为欧洲学术游历的重要目的地，吸引了包括尼古拉·哥白尼（Nicolaus Copernicus）与托马斯·利纳克尔（Thomas Linacre）在内的大批国际学者，其归国校友深刻影响了都铎时期英格兰的医学与文化制度演进。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> - **总部地点 / 业务辐射** 位于意大利北部帕多瓦；作为欧洲[[Academic Peregrination|学术游历]]的重要目的地，吸引了包括尼古拉·哥白尼（Nicolaus Copernicus）与托马斯·利纳克尔（Thomas Linacre）在内的大批国际学者，其归国校友深刻影响了都铎时期英格兰的医学与文化制度演进。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 > - **法人属性与经费基础** 由威尼斯共和国确立为辖区内唯一高等学府，通过国家财政优先拨款及调拨其他属地税收保障常规运转。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 > - **核心学科定位** 医学与自然哲学优势突出，秉持[[Aristotle|亚里士多德]]主义理性分析与经验观察传统，同时积极引入人文主义课程并弘扬[[Academic Freedom|学术自由]]风气。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
@@ -92,7 +94,7 @@ updated: 2026-12-20
 > [!finding-cards] 关键成效与辐射影响
 > - **16 世纪医学文艺复兴与实证转向** 汇聚当时欧洲规模最大的医学师生团体，建立世界首个大学植物园并设立单味药物讲席，推动医学从文本阐释转向经验实证观察。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 > - **跨国校友网络与欧洲治理溢出** 帕多瓦医学博士利纳克尔归国后创立伦敦皇家内科医学院，并在牛津大学与剑桥大学设立医学讲席，使都铎时期英格兰的文化、思想与制度演进深受帕多瓦归国学者影响。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
-> - **后发超越的制度示范** 相较于深陷地方名门垄断的博洛尼亚与受佛罗伦萨财政忽视的比萨大学，帕多瓦以开放聘任与优先投入证明区域国家能动治理可将资源转化为学术领先优势。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
+> - **后发超越的制度示范** 相较于深陷地方名门垄断的博洛尼亚与受佛罗伦萨财政忽视的[[University of Pisa|比萨大学]]，帕多瓦以开放聘任与优先投入证明区域国家能动治理可将资源转化为学术领先优势。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]
 
 > [!stat-cards]- 核心规模数据
 > - **~50** 15 至 16 世纪长期维持的教师人数，显著高于欧洲其他国家大学约 20 人的水平。[[Argument_Liu_Liu_2026_EDR|(刘尧和刘宝存, 2026)]]

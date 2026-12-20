@@ -4119,6 +4119,10 @@
     {
       "sentence": "**产业链融合打通转化通道** 建立从实验室原创成果向产业转化的组织机制，如托马斯·杰斐逊国家加速器设施依托多主体转化网络成为区域经济引擎 (Jefferson Lab, 2019)。",
       "target": "wiki/persons/us/Thomas Jefferson.md"
+    },
+    {
+      "sentence": "固定成员 3（G5–G7）",
+      "target": "wiki/facts/multi/Group of Seven.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md": [
@@ -4191,6 +4195,38 @@
     {
       "sentence": "warning] 论证边界与专题文献的悬置",
       "target": "wiki/concepts/educational-philosophy/Epoché.md"
+    },
+    {
+      "sentence": "克尔凯郭尔（1813–1855）将美学置于哲学的核心，却怀有极深重的轻蔑；在哲学史上，除了早期的伊曼努尔·列维纳斯（Emmanuel Levinas，其在 1948 年《现实及其阴影》中斥责艺术影像令人逃避伦理责任），几乎再无第二位态度如此矛盾的思想家（p.",
+      "target": "wiki/concepts/educational-psychology/Student Attitude.md"
+    },
+    {
+      "sentence": "成名作《非此即彼》（1843）即假托编者维克多·埃雷米塔在旧书桌暗格中发现的两捆手稿编成：上卷为青年美学家“A”的零散文章，下卷为威廉法官“B”劝说“A”步入婚姻与伦理生活的长信，汇集了虚构日记、中篇小说、格言警句与承袭泰奥弗拉斯托斯（Theophrastus）《人物志》传统的人物素描。",
+      "target": "wiki/concepts/educational-philosophy/Sittlichkeit.md"
+    },
+    {
+      "sentence": "莫扎特歌剧中的唐璜与《非此即彼》上卷《诱惑者日记》的主角约翰内斯，是克尔凯郭尔剖析感官人生态度的典型化身。",
+      "target": "wiki/concepts/sociology-of-education/Typification.md"
+    },
+    {
+      "sentence": "克尔凯郭尔深刻揭示了沉溺瞬间心境如何瓦解连续人格，指出反讽疏离使唯美主义者陷入孤独与对界限的不敬，并论证了悲剧须扎根于共同体伦理。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**反讽造成的疏离、孤独与排斥敬意** 审美人格否定外部世界向人提出的真实诉求，将世界缩减为仅供诗意构设的素材库，正如克尔凯郭尔在硕士学位论文《论反讽概念》（1841）中严厉抨击的浪漫派反讽态度。",
+      "target": "wiki/concepts/higher-education/Doctoral Dissertation.md"
+    },
+    {
+      "sentence": "安提戈涅被夹在“安葬血亲、顺从神明未写之律”与“服从城邦法令”两股高于个人的实体力量之间，无论如何抉择都必遭毁灭，这种客观价值冲突赋予古典悲剧以超越个人的崇高与哀悯。",
+      "target": "wiki/concepts/educational-philosophy/The Sublime.md"
+    },
+    {
+      "sentence": "**艺术与伦理的和解付之阙如** 除却偶或出于宗教动机斥责艺术诱人堕落的浅陋偶像破坏论，克尔凯郭尔对如何调和艺术创作与伦理生活未曾给出任何解答，甚至似乎全不相信存在契合伦理与宗教生活的艺术形式。",
+      "target": "wiki/concepts/educational-philosophy/Kunstformen.md"
+    },
+    {
+      "sentence": "全书前十五节聚焦文化史与日神酒神二元原则，后十节（§§16–25）转而探讨悲剧重生、欧洲精神复兴与德国使命；行文已远离正统学院规范，材料回环重申、不屑细加论证，并屡屡以“我们”“志趣相投的朋友”拉近与读者的距离（p.",
+      "target": "wiki/concepts/higher-education/Professional Interest.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md": [
@@ -4205,6 +4241,18 @@
     {
       "sentence": "**强化战略动员与组织能力** 避免以刚性指令替代自下而上涌现，通过梯度化激励场域引导不同禀赋主体适配响应，借助共享机制与定向投入将高势能资源匹配至高势能主体，破解分散封闭与交叉重复。",
       "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "创新实践与人才培养同步发生，科研项目的攻坚过程直接转化为认知图式重构的认知实践，团队跨学科协作塑造社会性认知能力，失败经验积累与成功模式提炼共同生成创新智慧。",
+      "target": "wiki/concepts/instruction-pedagogy/Epistemic Practices.md"
+    },
+    {
+      "sentence": "**培育主动引领的领跑思维** 立足人的主体性与能动性，跳出跟跑模仿惯性，主动布局无人区并定义原创命题，推动科研团队从被动响应者转变为主动创造和引领需求的领跑者。",
+      "target": "wiki/concepts/educational-philosophy/Mimesis.md"
+    },
+    {
+      "sentence": "技术成熟度、可靠性与市场潜力",
+      "target": "wiki/concepts/research-methodology/Reliability.md"
     }
   ]
 }

@@ -12553,6 +12553,16 @@
     ]
   },
   {
+    "title": "Academic Peregrination",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Academic Peregrination.md",
+    "aliases": [
+      "学术游历",
+      "Peregrinatio Academica",
+      "中世纪学术游历"
+    ]
+  },
+  {
     "title": "Academic Pipeline",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Academic Pipeline.md",
@@ -13708,6 +13718,16 @@
       "学生涉入",
       "Astin 涉入理论",
       "涉入理论"
+    ]
+  },
+  {
+    "title": "Student-Led University",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Student-Led University.md",
+    "aliases": [
+      "学生型大学",
+      "学生主导型大学",
+      "Student University"
     ]
   },
   {
@@ -52674,6 +52694,28 @@
       "帕多瓦大学",
       "Università di Padova",
       "文艺复兴科学中心"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "University of Pisa",
+    "type": "fact",
+    "path": "wiki/facts/italy/University of Pisa.md",
+    "aliases": [
+      "比萨大学",
+      "Università di Pisa",
+      "Studio di Pisa"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "University of Siena",
+    "type": "fact",
+    "path": "wiki/facts/italy/University of Siena.md",
+    "aliases": [
+      "锡耶纳大学",
+      "Università degli Studi di Siena",
+      "Studio Senese"
     ],
     "subtype": "organization"
   },

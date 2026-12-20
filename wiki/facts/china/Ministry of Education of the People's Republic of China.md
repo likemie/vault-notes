@@ -12,7 +12,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 40
+fact_related_count: 44
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -33,6 +33,8 @@ related_concepts:
   - "[[Quality Education]]"
   - "[[Leading Country in Education]]"
   - "[[International Education]]"
+  - "[[Organized Scientific Research]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
   - "[[School Inspection]]"
   - "[[Alienation]]"
   - "[[Study Abroad]]"
@@ -61,6 +63,7 @@ related_facts:
   - "[[Gaokao]]"
   - "[[Guangdong-Hong Kong-Macau Greater Bay Area]]"
   - "[[Belt and Road Education Action Plan]]"
+  - "[[Opinions on Strengthening Organized Scientific Research in Universities]]"
   - "[[Hainan International Education Innovation Pilot Zone]]"
   - "[[Institute of Education Sciences]]"
   - "[[China Scholarship Council]]"
@@ -73,11 +76,12 @@ related_arguments:
   - "[[Argument_Qu_2024_IJED]]"
   - "[[Argument_Ryan_2010_ChineseLearner]]"
   - "[[Argument_Cai_Gao_Liu_2025_HE]]"
+  - "[[Argument_Huang_Pan_2026_EDR]]"
   - "[[Argument_King_2020_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-10-26
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -94,7 +98,7 @@ updated: 2026-12-20
 ---
 
 > [!org-evolution] 组织发展历程
-> - **1949–1978** **新中国教育体制奠基与院系重组期**
+> - **1949–1978** **新中国教育体制初创与院系重组期**
 >
 >   建立中央集权型计划教育管理体制，开展全国高校院系大调整，确立以专业技术人才培养为重心的专科性高校与综合性大学分工体系。
 >
@@ -118,6 +122,7 @@ updated: 2026-12-20
 >   - **2016** 印发《[[Belt and Road Education Action Plan|推进共建“一带一路”教育行动]]》，系统布局教育互联互通与人才联合培养丝路合作网络。[[Argument_Woo_2023_HEP|(Woo, 2023)]]
 >   - **2017** 联合财政部、国家发改委印发《统筹推进世界一流大学和一流学科建设实施办法（暂行）》，全面启动首轮“双一流”建设。
 >   - **2019** 联合广东省人民政府推进粤港澳大湾区[[International Education|国际教育]]示范区建设，特许批准香港高水平大学在大湾区内地设立合作大学（如香港中文大学（深圳）、香港科技大学（广州））。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 6–7)]]; [[Argument_Cai_Gao_Liu_2025_HE|(Cai et al., 2025, pp. 7–8)]]
+>   - **2022** 印发《[[Opinions on Strengthening Organized Scientific Research in Universities|关于加强高校有组织科研推动高水平自立自强的若干意见]]》，推动高校依托新型举国体制加强[[Organized Scientific Research|有组织科研]]并对接[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]；但研究指出，针对高校依托国家实验室与全国重点实验室嵌入的具体操作细则仍显不足。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 105, 110)]]
 >   - **2023** 联合海南省人民政府发布《境外高等教育机构在海南自由贸易港办学暂行规定》，允许境外理工农医类顶尖高校在[[Hainan International Education Innovation Pilot Zone|陵水黎安国际教育创新试验区]]独立全资办学，打破三十年来必须由中方高校对等合作办学的法定刚性门槛。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2, 7, 10)]]
 
 ---
@@ -197,6 +202,7 @@ updated: 2026-12-20
 > | [[Hainan International Education Innovation Pilot Zone]] | Fact (Policy) | 教育部特许设立并联合出台境外高校独立全资办学规章的制度开放先行区。 |
 > | [[Belt and Road Education Action Plan]] | Fact (Policy) | 教育部 2016 年印发推进的国际教育多边行动计划。 |
 > | [[China Basic Education Curriculum Reform]] | Fact (Policy) | 教育部 2001 年启动的基础教育课程改革。 |
+> | [[Opinions on Strengthening Organized Scientific Research in Universities]] | Fact (Policy) | 教育部 2022 年印发的高校有组织科研专门指导文件。 |
 > | [[China Scholarship Council]] | Fact (Organization) | 教育部直属的事业单位，管理国家公派留学与外国留学生来华基金。 |
 > | [[International Education Hubs]] | Concept | 教育部在华南、海南推进中外合作办学集群构建的核心政策范型。 |
 > | [[Cooperative Education]] | Concept | 教育部依法行使办学许可与评估监管的跨境合作办学模式。 |
@@ -210,3 +216,4 @@ updated: 2026-12-20
 > - [[Argument_Ryan_2010_ChineseLearner|Ryan (2010)]] — 考察教育部 2001 年印发基础教育课程改革纲要并推动传统双基教学向素质教育跨越的课程[[Theories of Policy Change|政策变革]]。
 > - [[Argument_King_2020_ECNUROE|King (2020)]] — 比较[[Forum on China-Africa Cooperation|中非合作论坛]]行动计划与教育部教育对外开放文件的连续性，辨析人力资源开发合作的历史脉络。
 > - [[Argument_Cai_Gao_Liu_2025_HE|Cai et al. (2025)]] — 实证分析教育部与广东省在大湾区跨境高教协同中的政策调适与“一国两制”下跨界科教集群治理机制。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026, pp. 105, 110)]] — 指出教育部 2022 年《关于加强高校有组织科研推动高水平自立自强的若干意见》开启了高校有组织科研制度实践，但国家层面仍缺乏面向具体战略科技载体的系统嵌入细则。

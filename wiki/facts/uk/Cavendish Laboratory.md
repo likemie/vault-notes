@@ -11,7 +11,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 24
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -41,13 +41,15 @@ related_concepts:
   - "[[Champ]]"
   - "[[Early-Career Researchers]]"
   - "[[Scientific Paradigm]]"
+  - "[[Emergence]]"
   - "[[Knowledge Production]]"
   - "[[Innovation Ecosystem]]"
   - "[[Non-Utilitarian Orientation]]"
+  - "[[Organized Scientific Research]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Mentorship]]"
   - "[[Team Science]]"
   - "[[Scientific Mobility]]"
-  - "[[Emergence]]"
 related_theories:
   - "[[Center and Periphery in Higher Education]]"
 related_methods: []
@@ -58,11 +60,12 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Zhang_Zhao_2026_EDR]]"
+  - "[[Argument_Huang_Pan_2026_EDR]]"
   - "[[Argument_Wu_Li_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -71,7 +74,7 @@ updated: 2026-12-20
 > 卡文迪许实验室（Cavendish Laboratory）是英国剑桥大学物理系的核心科研与教学实体，建于 1874 年，被公认为世界近代实验物理学的策源圣殿与现代[[Big Science|大科学]]研究组织的重要标杆。自创建以来，该实验室走出了近 30 位诺贝尔奖得主，不仅孕育了电子发现、中子发现、晶体 X 射线衍射以及 DNA 双螺旋结构等划时代突破，更树立了以自制精密仪器、茶歇学术研讨、导师平权引领与鼓励自由探索为特征的[[Top-Notch Innovative Talent|拔尖创新人才]]培育生态。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, p. 40)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 1874 年由剑桥[[Grandes Ecoles|大学校]]长第七代德文郡公爵威廉·卡文迪许（William Cavendish）捐资设立，旨在打破剑桥大学传统数学与古典文学的经院传统，开创以实验物理为核心的现代自然科学探究体系。
+> - **成立时间 / 创设背景** 1871 年启动筹建、1874 年正式建成，由剑桥[[Grandes Ecoles|大学校]]长第七代德文郡公爵威廉·卡文迪许（William Cavendish）捐资设立，旨在打破剑桥大学传统数学与古典文学的经院传统，开创以实验物理为核心的现代自然科学探究体系。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, p. 109)]]
 > - **总部地点 / 业务辐射** 英国剑桥；历史上位于自由学校巷（Free School Lane），1974 年迁至剑桥西区新址，面向全球物理学与[[Comparative Education as a Cross-Sectional Area|交叉学科]]开展前沿基础研究。
 > - **法人属性与经费基础** 公立[[Research Universities|研究型大学]]学术系所实体；依托英国政府研究理事会拨款、大学基金、慈善基金会以及产学研合作项目资助。
 > - **核心宗旨与法定职责** 探索物质世界最深层次物理规律，研制开拓性实验仪器，培养具备国际学术领导力的物理学拔尖创新人才。
@@ -125,13 +128,13 @@ updated: 2026-12-20
 ---
 
 > [!indicators] 影响力维度与指标
-> - **诺贝尔奖集聚密度** 历史上诞生近 30 位物理学、化学或生理学或医学诺奖得主，居全球单一大学系所前列。
+> - **诺贝尔奖集聚密度** 自 1871 年筹建至今累计[[Emergence|涌现]] 36 位诺贝尔奖得主（Cavendish Laboratory, 2025），居全球单一大学系所前列。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, p. 109)]]
 > - **学术范式引领度** 几乎每一个历史发展阶段均重塑了人类对物理世界与生命本质的底层认知框架。
 > - **科学组织模式辐射** 卡文迪许建立的团队协同、仪器自制与平权研讨生态，深刻影响了现代科研实验室的组织制度范式。
 
 > [!finding-cards] 关键成效与辐射影响
 > - **学术引领** 构成了近现代物理学与分子生物学[[Knowledge Production|知识生产]]的全球学术中心核心枢纽。
-> - **人才培养示范** 证实了自由探索的实验室微观生态与名师文化濡染在卓越创新人才成长中的核心价值；其高度自主的组织运行、跨学科协作网络与学术传统代际传承，亦被作为开放容错[[Innovation Ecosystem|创新生态]]与[[Non-Utilitarian Orientation|非功利导向]]孕育“诺贝尔奖孵化器”的典型案例。[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, p. 45)]]
+> - **人才培养示范** 证实了自由探索的实验室微观生态与名师文化濡染在卓越创新人才成长中的核心价值；其高度自主的组织运行、跨学科协作网络与学术传统代际传承，亦被作为开放容错[[Innovation Ecosystem|创新生态]]与[[Non-Utilitarian Orientation|非功利导向]]孕育“诺贝尔奖孵化器”的典型案例[[Argument_Wu_Li_2026_EDR|(务凯, 李永鑫, 2026, p. 45)]]，并在高校[[Organized Scientific Research|有组织科研]]嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]的讨论中被视为大任务牵引、大团队协同、大平台支撑生态的国际参照[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, p. 109)]]。
 > - **科技与工业转化** 相关的雷达技术、无线电天文学与核能探测研究为现代高科技产业奠定了关键科学基础。
 
 ---
@@ -161,3 +164,4 @@ updated: 2026-12-20
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhang_Zhao_2026_EDR|张娟和赵祥辉 (2026, p. 40)]] — 援引赵祥辉、程飞亚（2025）关于卡文迪许实验室组织发展史的研究，论证微观宽松的实验室学术生态与导师文化濡染对拔尖创新人才[[Emergence|涌现]]的基础作用。
 > - [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026, p. 45)]] — 以卡文迪许实验室“诺贝尔奖孵化器”生态为机构案例，论证高度自主的组织运行、跨学科协作网络与学术传统代际传承对拔尖创新人才[[Emergence|涌现]]的生态支撑作用。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026, p. 109)]] — 援引卡文迪许实验室自 1871 年筹建以来涌现 36 位诺贝尔奖得主的事实，作为高校有组织科研嵌入形成大任务牵引、大团队协同、大平台支撑人才培养生态的国际例证。
