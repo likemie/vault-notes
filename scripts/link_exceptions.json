@@ -4037,6 +4037,20 @@
     {
       "sentence": "提取报告中所有学术性参考文献（剔除统计数据库引用），按 DOI 或标题匹配作者国别，计算一国被引作者人次及其在研究型引用中的占比",
       "target": "wiki/concepts/higher-education/Academicity.md"
+    },
+    {
+      "sentence": "citation-card] 从总分较量转向差异化不可替代性",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "围绕国际影响力构建由吸引力、辐射力与话语权递进展开，且每维内设基础支撑层、核心表征层与战略延伸层的三维递进、三层嵌套评价框架及三位九格核心指标矩阵，配合分层乘数合成、战略递进赋权、主客观组合赋权与时间序列动态校准，能够摒弃简单的总分较量与全面领先思维，为中国在多中心全球教育格局中建设具有不可替代性的特色化世界重要教育中心提供理论工具与政策参考。",
+      "target": "wiki/methods/quantitative/Combined Weighting AHP-EWM.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md": [
+    {
+      "sentence": "高校有组织科研嵌入国家战略科技力量体系兼具战略支撑与人才涵育双重优势，但落地普遍受阻，根源在于大科学范式与传统小科学格局之间的多维制度博弈：起点的准入博弈表现为内外合法性不足，过程的规则博弈表现为多元制度逻辑冲突，成效的目标博弈表现为战略支撑与人才培养双重价值流失。",
+      "target": "wiki/concepts/comparative-education/Scientific Paradigm.md"
     }
   ]
 }
