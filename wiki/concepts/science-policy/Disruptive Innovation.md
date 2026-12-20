@@ -103,3 +103,4 @@ updated: 2026-12-21
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 在构建[[Innovation-Driven Science-Technology Support System|创新牵引的科技支撑体系]]框架下，论证颠覆性创新对基层团队自主权、非共识项目资助、揭榜挂帅赛马机制及长期容错环境的制度依赖。
+> - [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] — 揭示人工智能选拔中可控化评价指标通过算法反馈循环形成路径锁定，进而排斥新兴领域、非主流方法论与颠覆性创新模式的同质化风险。

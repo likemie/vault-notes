@@ -56,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-03
+updated: 2026-12-21
 title: Agile Governance
 aliases:
   - 敏捷治理
@@ -108,7 +108,7 @@ aliases:
 > [!feature] 敏捷治理的核心支柱要素
 > - **跨职能流动团队（Liquid Cross-Functional Teams）** 打破部委条块分割与固定岗位编制，根据具体使命任务灵活抽调技术、政策、法律与设计专家组成项目特区，任务完成后即刻重组。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 795–796)]]
 > - **快速原型与最小可行产品（Rapid Prototyping & MVPs）** 坚决避免未经检验的全国性一刀切铺开，优先开发轻量级原型在局部场景快速验证核心假设。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, p. 796)]]
-> - **以人为本的服务设计（User-Centred Service Design）** 将公共政策与数字服务的评估基准从“官僚审批便利”彻底倒逼至“公众与一线作战人员的实际使用体验与实效”。（pp. 795–796）
+> - **以人为本的服务设计（User-Centred Service Design）** 将公共政策与数字服务的评估基准从“官僚审批便利”彻底转向“公众与一线作战人员的实际使用体验与实效”。（pp. 795–796）
 > - **循证社会实验与反馈回路验证（Evidence-Based Social Experimentation & [[Randomised Controlled Trials|RCTs]]）** 结合[[Randomised Controlled Trials|随机对照试验]]、A/B 测试与实时运行数据，为政策迭代提供高[[Reliability|信度]]的因果实证支持。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 796–798)]]
 > - **免责根因追溯与快速止损机制（Blameless Root-Cause Tracing & Rapid Pivoting）** 借助[[Taiichi Ohno|大野耐一]]（Taiichi Ohno）[[Five Whys|五问法]]等工程复盘工具，在出现故障时剥离个人归咎、追溯系统与激励根因，并在数天内果断放弃死胡同方案。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|(Karp & Zamiska, 2025, pp. 158–163)]]
 
@@ -194,6 +194,7 @@ aliases:
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Kattel_Mazzucato_2018_ICC|Kattel and Mazzucato (2018)]] — 确立敏捷治理作为第三代使命导向政策与[[Public Dynamic Capabilities|公共动态能力]]的核心行政操作方法论。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska (2025)]] — 从[[Engineering Pragmatism|工程实用主义]]与反[[Determinism|决定论]]视角论证敏捷试错、免责[[Five Whys|五问法]]与快速止损对重构国家治理效能的关键价值。
+> - [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] — 将敏捷治理引入人工智能时代[[Top-Notch Innovative Talent|拔尖创新人才]]潜能数据治理，提出跨学段数据清洗、阻力自适应预警与环境阻力公平性校正机制。
 
 ---
 

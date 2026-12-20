@@ -83,7 +83,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -239,3 +239,4 @@ updated: 2026-12-20
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判循证教学沿袭泰勒制量化控制与行为主义刺激反应模型，以机械奖惩取代文化工具中介并生产出异化学习（pp. 113–114）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 借[[Martin Heidegger|海德格尔]]不在家视角揭示非西方[[Third Culture Kids|第三文化孩子]]在西方中心课程中的疏离焦虑，以及后殖民岛国白人学生因种族礼貌距离遭受的疏离。
 > - [[Argument_Wu_Li_2026_EDR|务凯和李永鑫 (2026)]] — 揭示工程化培养与功利化评价如何通过内在动机挤出、解题范式固化与闲暇剥夺三条异化路径损耗创新前提并诱发空心病困境（pp. 43–44）。
+> - [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] — 从技术批判视角剖析人工智能时代[[Top-Notch Innovative Talent|拔尖创新人才]]选拔中的数字集置异化与考官角色异化，揭示技术理性越界对价值对话的侵蚀。

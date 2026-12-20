@@ -59,7 +59,7 @@ updated: 2026-12-21
 > - **解释对象** 现代技术（特别是人工智能、大数据与算法系统）在社会与教育[[Champ|场域]]中的权力承载、理性扭曲、评价[[Alienation|异化]]及[[Man-Computer Symbiosis|人机协同]]重构机制。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, pp. 150–151)]]
 > - **理论问题** 回应“技术工具中立论”的不足，解释看似客观高效的技术手段为何会再生产社会不平等、窄化评价标准并侵蚀人文价值对话。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, pp. 148, 150, 152)]]
 > - **理论类型** 规范[[Critical Theory|批判理论]]与社会建构[[Analytic Framework|分析框架]]。
-> - **知识位置** 植根于[[Karl Marx|马克思]]主义、存在论技术哲学、法兰克福学派批判理论与[[Science and Technology Studies|科学技术研究]]（STS）交叉传统。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, p. 150)]]
+> - **知识位置** 植根于[[Karl Marx|马克思]]主义、存在论技术哲学、法兰克福学派批判理论与[[Science and Technology Studies|科学技术研究]]（Science and Technology Studies, STS）交叉传统。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, p. 150)]]
 
 > [!claim] 核心判断
 > 技术承载着设计者的价值观、社会权力结构与利益偏好；在教育与人才选拔中应用人工智能等技术，必须同时从社会权力批判（[[Technical Code|技术代码]]与[[Enframing|集置]]）和社会理性批判（[[Technical Rationality|技术理性]]与[[Communicative Rationality|交往理性]]）两个向度加以审视，确立“工具为辅、以人为本”的协同治理原则。[[Argument_Zhao_2026_EDR|(赵磊磊, 2026, pp. 148, 150)]]

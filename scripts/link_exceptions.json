@@ -4288,5 +4288,15 @@
       "sentence": "**营造开放包容的创新生态** 基于神经多样性（neurodiversity）理论，人类神经系统自然变异决定了注意、感知、记忆与语言功能呈差异化分布，创新潜能的激发取决于个体特质与社会文化环境的适切关系（Vasquez et al., 2021）；应避免单一标准前置筛选，鼓励试错探索与个性化表达。",
       "target": "wiki/concepts/educational-philosophy/Alienation.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md": [
+    {
+      "sentence": "涵盖社会权力批判与社会理性批判两大向度，打破技术工具中立假象，为审视智能选拔中的权力编码、框架约束与理性扭曲提供元理论透镜。",
+      "target": "wiki/concepts/research-methodology/Theoretical Standpoint.md"
+    },
+    {
+      "sentence": "自动化交叉核验与时间序列结构化资格画像",
+      "target": "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
+    }
   ]
 }
