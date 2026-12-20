@@ -11,7 +11,7 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Democratic Education]]"
   - "[[Pragmatism in China]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Overeducation]]"
   - "[[Theoretical Perspective]]"
   - "[[Social Regime]]"
   - "[[Transfer Translation Transformation]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 ---
@@ -73,7 +74,7 @@ updated: 2026-10-22
 
 > [!finding-cards] 影响与后果
 > - **知识界的政治革命转向** 五四运动推动中国知识界从单纯以文化思想手段拯救国家，转向以政治革命与群众动员实现国家重组。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, p.614]]）
-> - **加速[[New Education Movement\|新教育运动]]的激进化** 将教育改革与社会政治变革诉求紧密绑定，使1919–1923年间新教育形成将教育视为“改造政治与社会的根本杠杆”的激进心态。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, pp.614–615]]）
+> - **加速[[New Education Movement\|新教育运动]]的激进化** 将教育改革与社会政治变革诉求紧密绑定，使1919–1923年间新教育形成将教育视为“改造政治与社会的根本工具”的激进心态。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, pp.614–615]]）
 > - **为[[John Dewey\|杜威]]访华提供高度政治化的接纳语境** 迎合了五四后急于救国的政治氛围，使杜威的[[Democratic Education\|民主教育]]目标被放大，而其渐进[[Pragmatism in China\|实验主义]]方法则被忽视。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, pp.614–617]]）
 > - **塑造杜威[[Pragmatic Paradigm\|实用主义]]对不同阵营的双重吸引力** 激进派借杜威“儿童中心与民主”反对儒家，温和派借其“反对暴力与渐进改良”主张教育救国，使实用主义同时满足对立阵营需求。（[[Argument_Schulte_2009_EncuentrosEducacion\|Schulte, 2009, p.77]]）
 > - **[[Hu Shi\|胡适]]的转译放大了选择性接纳** 胡适将实用主义重构为打倒迷信的“实验主义”武器，既推动了其快速传播，也植下了后续被批判的隐患。（[[Argument_Schulte_2009_EncuentrosEducacion\|Schulte, 2009, pp.72–73]]）
@@ -82,8 +83,8 @@ updated: 2026-10-22
 
 > [!actor-grid] 评论视角
 > - **五四激进青年视角** 主张直接行动、政治革命与彻底打倒旧秩序。
-> - **温和教育救国视角** 蒋琦（1919）、黄炎培 — 主张通过教育改良与职业训练救国，反对将教育过度政治化。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, p.615]]）
-> - **比较教育[[Theoretical Perspective\|理论视角]]** [[Argument_Zhou_2024_CE\|Zhou and Westberg (2024)]] — 证明五四的高度政治化是造成[[John Dewey\|杜威]]思想在华民主理想与渐进方法结构性解耦的根源。
+> - **温和教育救国视角** 蒋琦（1919）、黄炎培 — 主张通过教育改良与职业训练救国，反对将[[Overeducation|教育过度]]政治化。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, p.615]]）
+> - **比较教育[[Theoretical Perspective\|理论视角]]** [[Argument_Zhou_2024_CE\|Zhou and Westberg (2024)]] — 证明五四的高度政治化是造成[[John Dewey\|杜威]]思想在华民主理想与渐进方法结构性分离的根源。
 
 > [!tension] 五四救国路线分歧：政治革命 vs. 教育改良
 > - **政治革命路线（蓝方）** 激进派认为思想文化启蒙缓不济急，主张通过直接群众运动与政治革命彻底改造国家政权与[[Social Regime|社会体制]]。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, p.614]]）

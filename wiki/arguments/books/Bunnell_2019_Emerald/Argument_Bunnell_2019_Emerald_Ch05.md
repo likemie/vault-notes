@@ -10,7 +10,7 @@ title: "Argument_Bunnell_2019_Emerald_Ch05"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch05"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch05"
 argument_kind: "book-chapter"
-argument_related_count: 70
+argument_related_count: 73
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -41,6 +41,8 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Champ]]"
   - "[[Neoliberalism]]"
+  - "[[Globalised Non-English Medium of Instruction Schools]]"
+  - "[[Internationalised National Schools]]"
   - "[[International Baccalaureate]]"
   - "[[International-mindedness]]"
   - "[[Global Middle Class]]"
@@ -60,6 +62,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Whole Person Education]]"
   - "[[Satellite College]]"
+  - "[[Overeducation]]"
   - "[[Education Export]]"
   - "[[Transnational Education]]"
   - "[[Transnational Capitalist Class]]"
@@ -71,7 +74,6 @@ related_theories:
   - "[[Assumptions-Perceptions Model]]"
   - "[[One Field Two-Sectors Model]]"
   - "[[Human Capital Theory]]"
-  - "[[Loosely Coupled Systems]]"
 related_methods:
   - "[[Secondary Analysis]]"
   - "[[Fieldwork]]"
@@ -90,6 +92,7 @@ related_persons:
   - "[[Marcel Mauss]]"
   - "[[George Herbert Mead]]"
   - "[[Anthony Giddens]]"
+  - "[[Michael Gove]]"
 related_facts:
   - "[[ISC Research]]"
   - "[[Cognita]]"
@@ -100,14 +103,14 @@ related_facts:
   - "[[GEMS Education]]"
   - "[[Nord Anglia Education]]"
   - "[[International Schools Partnership]]"
-  - "[[2014 Indonesia International School Regulation]]"
   - "[[International School of Geneva]]"
   - "[[GREAT Britain Campaign]]"
   - "[[Kendall Square]]"
   - "[[BE Education]]"
+  - "[[Zhongkao]]"
 status: draft
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -211,7 +214,7 @@ updated: 2026-12-15
 > | **品牌化精英私立[[Boarding Schools\|寄宿学校]]** | 开辟稳定收入流以资助本土助学金与奖学金，从而保护母校在国内的慈善免税地位 |
 
 > [!warrant]- 概念弱化与地缘动荡如何从内部瓦解增长平台
-> 增长平台的根基面临双重侵蚀。在概念层面，依赖过时的双路径光谱框架使国际学校界定日益模糊，既削弱了投资者对标的理解，也令缅甸等进口国难以辨识所引入学校的性质（p. 122）。在地理层面，增长高度集中于易受油价冲击、恐怖主义与突发政治决策影响的 [[GIAC Zone|GIAC 地带]]，呈现出东道国突发监管干预与高波动地缘集聚交织的[[Duality of Precarity|双重脆弱性]]，2017 年起的卡塔尔危机与[[2014 Indonesia International School Regulation|2014 年 4 月印尼第 31 号法令]]强制雅加达老牌国际学校本土化与更名均提供了前车之鉴（pp. 122–123）。
+> 增长平台的根基面临双重侵蚀。在概念层面，依赖过时的双路径光谱框架使国际学校界定日益模糊，既削弱了投资者对标的理解，也令缅甸等进口国难以辨识所引入学校的性质（p. 122）。在地理层面，增长高度集中于易受油价冲击、恐怖主义与突发政治决策影响的 [[GIAC Zone|GIAC 地带]]，呈现出东道国突发监管干预与高波动地缘集聚交织的[[Duality of Precarity|双重脆弱性]]，2017 年起的卡塔尔危机与2014 年 4 月印尼第 31 号法令强制雅加达老牌国际学校本土化与更名均提供了前车之鉴（pp. 122–123）。
 
 > [!case] 中国二线城市扩张与城乡双轨教育分化案例（p. 123）
 > 作为未来十年的核心增长极，中国呈现出显著的二线城市扩张特征，地方政府为吸引外资往往比北京或上海更快批复新校（Chiu, 2015）：英国威灵顿公学于 2011 年在天津新外滩区开设在华首家分校，墨尔文学校则在青岛与成都办学。然而，即便走出特大城市，[[International Education|国际教育]]在中国仍高度局限于城市空间，农村地区几乎毫无布局（Fox News, 2016），导致上层中产子女进入与普通大众截然分离的教育轨道，农村及多数中产儿童被排除在优质师资之外，形成潜在的社会怨恨与长期政策不稳定性。
@@ -252,7 +255,7 @@ updated: 2026-12-15
 > - **升学与流动棱镜** 假定入读高端 GEMIS 即可保障进入顶尖大学与体面职业，却回避了规模翻倍可能稀释社交网络稀缺性、损害个体社会流动机会的负面前景。（pp. 128–129）
 
 > [!case] 英国巴斯大学招生放缓与高等教育精英过剩危机（pp. 128–129）
-> 高端 GEMIS 毕业生往往高度集中流向少数西方目标高校，从而强化了社会与符号资本的圈层积累；其中英国巴斯大学（University of Bath）是核心目的地之一，但该校在 2018 年已主动放缓本科生扩张步伐。当未来十年潜在申请人数翻倍遇上顶尖大学有限供给，叠加 Mok (2016, p. 52) 揭示的欧洲、北美与东亚高教大众化引发的就业与流动贬值、[[Peter Turchin|彼得·图尔钦]]（Peter Turchin, 2016）警示的精英过剩以及中国高教扩招下的过度教育（Ge et al., 2017），双重保障的升学承诺面临从内部瓦解的社会与政治风险。
+> 高端 GEMIS 毕业生往往高度集中流向少数西方目标高校，从而强化了社会与符号资本的圈层积累；其中英国巴斯大学（University of Bath）是核心目的地之一，但该校在 2018 年已主动放缓本科生扩张步伐。当未来十年潜在申请人数翻倍遇上顶尖大学有限供给，叠加 Mok (2016, p. 52) 揭示的欧洲、北美与东亚高教大众化引发的就业与流动贬值、[[Peter Turchin|彼得·图尔钦]]（Peter Turchin, 2016）警示的精英过剩以及中国高教扩招下的[[Overeducation|过度教育]]（Ge et al., 2017），双重保障的升学承诺面临从内部瓦解的社会与政治风险。
 
 ---
 
@@ -268,7 +271,7 @@ updated: 2026-12-15
 
 > [!chain-link] 私募短周期退出如何传导至学校内部治理危机（p. 131）
 > - **起点：三至四年短期投资周期** 私募股权基金在国际学校中的典型持有期仅为三至四年，为学校引入了高频更迭的所有者与出资人换手率。
-> - **叠加：原有高频人员流动性** 该场域本就存在教师、校长、家长与学生的高流动率及群体冲突（Stout, 2015），被界定为封闭、演化且[[Loosely Coupled Systems|松散联结]]的系统（Fertig & James, 2016）。
+> - **叠加：原有高频人员流动性** 该场域本就存在教师、校长、家长与学生的高流动率及群体冲突（Stout, 2015），被界定为封闭、演化且松散联结的系统（Fertig & James, 2016）。
 > - **传导：组织碎片化与领导力二元消耗** 资本频繁易手进一步加剧组织碎片化（Caffyn, 2015），并制造出校长必须持续耗费精力结识与应对新股东的二元性压力（Keller, 2015）。
 > - **后果：合同分化与双校长制诉求** 教师合同与薪酬体系面临不稳定性风险，同时凸显出设立包含本土校长的双校长制（dual-principalship）治理需求。
 
@@ -314,7 +317,7 @@ updated: 2026-12-15
 > [!evidence-grid-a] 家长择校研究空白与新框架（pp. 139–140）
 > - **超越成熟市场与超级富豪视角** 既有研究多聚焦布宜诺斯艾利斯等旧纪元市场（Ball & Nikita, 2014, p. 87）或国际流动富裕个体（Internationally Mobile Wealthy Individuals, IMWI；Koh & Wissink, 2018），对新形成中的阶层（GMC）所怀抱的期望与感知尚缺一线调查。
 > - **中国第二选择动因** Young (2017) 的中国研究表明，部分家长因子女在其他私立学校遭遇挫折或歧视，转而将国际学校视为第二选择，挑战了单一的精英冲刺假定。
-> - **新理论工具组合** 结合劳曼（Edward Otto Laumann）的自我中心网络（egocentric networking）、涂尔干的群体狂热（collective effervescence）以及山口一男（Kazuo Yamaguchi）针对母亲主导择校的视角，将[[Cosmopolitanism|世界主义]]认同重新拉回日常经济资本与共同参照框架中考察（Ball & Nikita, 2014, p. 89）。
+> - **新理论工具组合** 结合劳曼（Edward Otto Laumann）的自我中心网络（egocentric networking）、涂尔干的群体狂热（collective effervescence）以及山口一男（Kazuo Yamaguchi）针对母亲主导择校的视角，将[[Cosmopolitanism|世界主义]]认同重新拉回日常经济资本与共同参照框架[[Zhongkao|中考]]察（Ball & Nikita, 2014, p. 89）。
 
 > [!evidence-grid-b] 教师职业选择研究空白与新框架（pp. 140–142）
 > - **外流规模与动机迷思** 调查显示每年约 1.5 万名教师离开英国赴国际学校任教，其中 47% 不满英国教育体系（Ferguson, 2018），但针对教师分类、契约、薪酬、留任与职业认同的理论化研究仍极度匮乏（Bailey, 2015, pp. 4–6）。
@@ -331,8 +334,8 @@ updated: 2026-12-15
 > [!finding-cards] 核心发现
 > - **供需咬合下的脆弱增长平台** 七类利益相关者的主观保障承诺支撑着 2017–2027 年翻倍预期，但旧纪元假定已全面失效，且面临[[International Schools|国际学校]]概念弱化、[[GIAC Zone|GIAC 地带]]政局动荡、中国城乡双轨分化及巴斯大学等名校招生放缓带来的精英过剩断裂风险。（pp. 116–123, 128–129）
 > - **双重报道失真与师资悖论** 中国失真（实际约 500 所远低于预期 3,000 所）与德威公学失真（[[Satellite College|卫星学院]]不足全场 1%）遮蔽了占市场约 80% 的非认证非高端部门；学生留才政策引发英国教师年外流 1.8 万人的同时，市场正借非母语师资与新加坡八校联盟校内转行培训项目自我消化缺口。（pp. 124–127, 132）
-> - **[[Global Equity Schooling|全球股权学校教育]]与后伦理赤字** 公开上市、短周期[[Private Equity|私募股权]]（3–4 年退出）与[[Sovereign Wealth Funds|主权财富基金]]使金融所有权取代课程成为学校分类基准，并与德威仰光分校等新殖民式利润回流共同制造出伦理赤字与涂尔干式失范张力。（pp. 129–137）
-> - **超越[[Pierre Bourdieu|布迪厄]]的社会学研究新议程** 未来研究需引入[[Randall Collins|柯林斯]]、[[Erving Goffman|戈夫曼]]、[[Marcel Mauss|莫斯]]、[[Robert K. Merton|默顿]]与韦伯等多元理论，系统填补新兴 [[Global Middle Class|GMC]] 家长[[School Choice|择校]]博弈与[[Middling Actors|中间行动者]]外籍教师职业体验两大实证空白。（pp. 137–142）
+> - **[[Global Equity Schooling|全球股权学校教育]]与后伦理赤字** 公开上市、短周期[[Private Equity|私募股权]]（3–4 年退出）与[[Sovereign Wealth Funds|主权财富基金]]使金融所有权取代课程成为学校分类基准，并与德威仰光分校等新殖民式利润回流共同制造出伦理赤字与[[Émile Durkheim|涂尔干]]式失范张力。（pp. 129–137）
+> - **超越[[Pierre Bourdieu|布迪厄]]的社会学研究新议程** 未来研究需引入[[Randall Collins|柯林斯]]、[[Michael Gove|戈夫]]曼、[[Marcel Mauss|莫斯]]、[[Robert K. Merton|默顿]]与韦伯等多元理论，系统填补新兴 [[Global Middle Class|GMC]] 家长[[School Choice|择校]]博弈与[[Middling Actors|中间行动者]]外籍教师职业体验两大实证空白。（pp. 137–142）
 
 ---
 
@@ -344,7 +347,7 @@ updated: 2026-12-15
 > *In this instance, we are rapidly witnessing the [[Emergence|emergence]] of ‘Global Equity Schooling and Education’. Moreover, this logically means that some so-called International Schools are really ‘Global Equity Schools’, in the same way that a school owned and funded by taxpayers is called a ‘State-funded’ or ‘Public School’. The ownership of GEMIS is arguably becoming a good base for a tighter typology of the variety of schools.*
 
 > [!citation-card] 后伦理模式、伦理赤字与常规（Nomos）分裂
-> 所谓“价值赤字”的新兴议题在此得以显现，即学校公开宣扬的价值理念与所有权及组织运作的现实并不相符……在此背景下，该[[Champ|场域]]正可能滑向一种“失范（anomie）”状态，即涂尔干所说的价值与公认规范的解体，进而陷入“无规范”境地。这一状况还可进一步用[[Pierre Bourdieu|布迪厄]]所谓的潜在常规（nomos）来建构，“愿景与区隔”之间正在出现根本分裂。（pp. 136–137）
+> 所谓“价值赤字”的新兴议题在此得以显现，即学校公开宣扬的价值理念与所有权及组织运作的现实并不相符……在此背景下，该[[Champ|场域]]正可能滑向一种“失范（anomie）”状态，即[[Émile Durkheim|涂尔干]]所说的价值与公认规范的解体，进而陷入“无规范”境地。这一状况还可进一步用[[Pierre Bourdieu|布迪厄]]所谓的潜在常规（nomos）来建构，“愿景与区隔”之间正在出现根本分裂。（pp. 136–137）
 >
 > *The emerging issue of what might be called a ‘values-deficit’ can be identified here, where the values espoused by the school do not match the reality of ownership and organisational operation ... In this context, the field is potentially moving towards a state of ‘anomie’, Durkheim’s concept of the breakdown of values and accepted norms, where a state of ‘normlessness’ ensues instead. This can be further constructed towards what Bourdieu would term an underlying nomos. A fundamental split is emerging between ‘vision and division’.*
 

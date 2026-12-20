@@ -12,7 +12,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 30
+fact_related_count: 32
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[Policy Borrowing]]"
   - "[[Commensuration]]"
+  - "[[Overeducation]]"
   - "[[Problem Solving]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Neoliberalism]]"
@@ -41,7 +42,8 @@ related_theories:
   - "[[Human Capital Theory]]"
   - "[[Panopticism]]"
   - "[[Behaviorism]]"
-related_methods: []
+related_methods:
+  - "[[Translation Device]]"
 related_instruments: []
 related_persons:
   - "[[Wolfgang Mitter]]"
@@ -63,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-12-05
+updated: 2026-12-21
 ---
 
 > [!policy-context] 政策背景
@@ -90,7 +92,7 @@ updated: 2026-12-05
 > [!citation-card] 欧洲议会与理事会论建立欧洲终身学习资格框架
 > 本建议案旨在建立一个通用的参考框架，作为不同资格体系及其层级之间的翻译转换工具，以提升欧洲公民在不同国家资格体系中获得的资格的透明度、可比性与可携性。欧洲终身学习资格框架通过设立共同参照点促进不同体系之间的相互信任与合作，同时维持各成员国国家资格体系的法定独立性。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, p. 12)]]
 >
-> *This Recommendation establishes a common reference framework which serves as a translation device between different qualifications systems and their levels... so as to improve the transparency, comparability and portability of people's qualifications in Europe... The European Qualifications Framework for lifelong learning should not replace or define national qualifications systems, but facilitate mutual trust and cooperation through common reference points.*
+> *This Recommendation establishes a common reference framework which serves as a [[Translation Device|translation device]] between different qualifications systems and their levels... so as to improve the transparency, comparability and portability of people's qualifications in Europe... The European Qualifications Framework for lifelong learning should not replace or define national qualifications systems, but facilitate mutual trust and cooperation through common reference points.*
 
 ---
 
@@ -140,7 +142,7 @@ updated: 2026-12-05
 > > - **批判学者立场** 揭示将所有教育成果折算为可[[Commensuration|通约]]的市场化与技术化技能描述符，实质上构成了超国家全景敞视监控的重要一环，暗中推行了教育性质的资本化重构。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, p. 485)]]; [[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 98)]]
 >
 > > [!axis] 学习成果标准化通约 vs 学科情境与人文思辨复杂性
-> > 争论高度通约的学习成果阶梯是否会导致教育过度窄化为劳动力市场功能主义。
+> > 争论高度通约的学习成果阶梯是否会导致[[Overeducation|教育过度]]窄化为劳动力市场功能主义。
 > >
 > > - **高等教育批判学者** 担忧将哲学、人文等学科的复杂思辨简化为[[Behaviorism|行为主义]]能力描述符，容易削弱大学的人文批判与自主探索传统。
 > > - **政策制定者与雇主联盟** 强调明确的成果阶梯是保障劳动力市场用人匹配、降低跨国雇佣信息不对称的必要标准。

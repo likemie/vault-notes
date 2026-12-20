@@ -12,7 +12,7 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 22
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -25,8 +25,10 @@ tags:
   - theme/educational-policy
 related_concepts:
   - "[[Discourse]]"
+  - "[[Global Education]]"
   - "[[Foundational Literacy and Numeracy]]"
   - "[[State Educational Sovereignty]]"
+  - "[[Overeducation]]"
   - "[[Commensuration]]"
   - "[[Knowledge Co-production]]"
   - "[[Lifelong Learning]]"
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -81,7 +83,7 @@ updated: 2026-11-11
 > [!citation-card] 危机动员的最高政治宣示
 > 全球教育深陷危机，难以适应 21 世纪的需求。在 2022 年联合国教育变革峰会上，古特雷斯再次警示全球教育系统面临历史性重负，使危机叙事持续充当调配资源与启动外部干预的关键政策工具。[[Argument_Santos_Silova_2026_Discourse|(Santos & Silova, 2026, p. 671)]]
 >
-> *"At the Transforming Education Summit in 2022, UN Secretary-General António Guterres warned that global education was 'in a deep crisis' and failing to meet the needs of the 21st century, continuing the historic practice of crisis mobilization."*
+> *"At the Transforming Education Summit in 2022, UN Secretary-General António Guterres warned that [[Global Education|global education]] was 'in a deep crisis' and failing to meet the needs of the 21st century, continuing the historic practice of crisis mobilization."*
 
 ---
 
@@ -89,7 +91,7 @@ updated: 2026-11-11
 > - **改革倡导者 / 国际动员主体** 联合国秘书处与[[UNESCO|联合国教科文组织]]，力推将教育置于全球政治议程中心，主张增加公共财政投入与国际发展融资。
 > - **方案承包者 / 多边金融机构** [[World Bank|世界银行]]与外部咨询网络，倾向于将注意力聚焦于[[Foundational Literacy and Numeracy|基础读写算能力]]量化测验与短期技术性修补。
 > - **主权受援国政府** 全球南方各成员国，渴望获取稳定外部资助以缓解债务危机与财政赤字，同时坚决捍卫自身的[[State Educational Sovereignty|国家教育主权]]。
-> - **受冲击群体代表** 青年与基层教师联盟，呼吁改善教师专业劳动条件，抵制将教育过度窄化为劳动力市场工具的偏向。
+> - **受冲击群体代表** 青年与基层教师联盟，呼吁改善教师专业劳动条件，抵制将[[Overeducation|教育过度]]窄化为劳动力市场工具的偏向。
 
 ---
 

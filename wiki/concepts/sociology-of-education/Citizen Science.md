@@ -10,7 +10,7 @@ aliases:
 summary: "公众自愿、直接参与科学研究全生命周期（从数据采集、模式分类到议程共创与政策转化）的协作科研范式，兼具突破科研时空瓶颈、赋权公众科学资本与民主化重大使命创新方向的多维价值。"
 type: concept
 domain: "sociology-of-education"
-related_count: 34
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -32,10 +32,13 @@ related_concepts:
   - "[[Scientific Productivity]]"
   - "[[Big Science]]"
   - "[[Nature of Science]]"
+  - "[[Social Economy]]"
   - "[[Self-Efficacy]]"
   - "[[Research Problem]]"
   - "[[Science Programs]]"
   - "[[Epistemology]]"
+  - "[[Neurodiversity]]"
+  - "[[Selection Bias]]"
   - "[[Homework]]"
   - "[[Scientific Literacy]]"
 related_theories: []
@@ -63,7 +66,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -93,7 +96,7 @@ updated: 2026-11-11
 >
 > - **[[Scientific Productivity|科研生产力]]与海量时空数据赋能（Scientific Data & Scalability）** 突破传统职业科研团队在资金、编制与地理覆盖面上的物理瓶颈，构建数以百万计的连续时空监测数据集，为国家生态红线规划与复杂[[Big Science|大科学工程]]提供基准支撑。
 > - **[[Nature of Science|科学本质]]理解与探究心智培育（Nature of Science & Epistemic Mindset）** 使公众亲身经历提出问题、收集证据、辨别噪声与验证假说的完整科研过程，深刻领会科学知识的证据驱动性与暂定性，破除对静态教科书结论的教条迷信。
-> - **第三部门会员网络与法定政策转化（Third-Sector Mobilisation & Policy Impact）** 依托大型会员制公益机构（如英国国家信托拥有逾 500 万会员、英国皇家鸟类保护协会（Royal Society for the Protection of Birds, RSPB））动员全社会参与物种普查，将公民科学数据直接接入国家生物多样性网络与环境立法。
+> - **[[Social Economy|第三部门]]会员网络与法定政策转化（Third-Sector Mobilisation & Policy Impact）** 依托大型会员制公益机构（如英国国家信托拥有逾 500 万会员、英国皇家鸟类保护协会（Royal Society for the Protection of Birds, RSPB））动员全社会参与物种普查，将公民科学数据直接接入国家生物多样性网络与环境立法。
 > - **社区赋权与民主环境行动力（Community Agency & Environmental Action）** 通过在地化课题与身心健康研究，将抽象的科技原理转化为公众可感知、可操作的切身生活实践，极大激发公民的[[Self-Efficacy|自我效能感]]与集体环保治理行动力。
 
 > [!ref-table] 公民科学与非正式参与四级评估体系架构（[[Argument_RoyalSociety_2026_ScienceForSociety_Ch02|The Royal Society, 2026, p. 51]]）
@@ -118,7 +121,7 @@ updated: 2026-11-11
 > **应用实例** [[Big Butterfly Count|大蝴蝶计数]]每年盛夏动员全英逾 10 万名公众参与，极大吸引了非传统场馆访客群体，成为英国参与面最广、空间穿透力最强的全民科研行动。
 
 > [!concept-proposition] 命题三｜前沿认知与艺术跨界公民科学开创了大规模[[Epistemology|认识论]]重构新[[Paradigm|范式]]
-> **解释** 将先锋沉浸艺术、交互互动装置与前沿脑科学测评深度结合，不仅能够构建超大规模的多维人类认知数据库，更通过向参与者提供专属个性化反馈（如知觉指纹），促成公众[[Epistemology|认识论]]从朴素的常识实在论向“感知为主动预测加工”的科学认知转变，极大深化了对神经多样性（Neurodiversity）的社会包容。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch02|(The Royal Society, 2026, p. 43)]]
+> **解释** 将先锋沉浸艺术、交互互动装置与前沿脑科学测评深度结合，不仅能够构建超大规模的多维人类认知数据库，更通过向参与者提供专属个性化反馈（如知觉指纹），促成公众[[Epistemology|认识论]]从朴素的常识实在论向“感知为主动预测加工”的科学认知转变，极大深化了对[[Neurodiversity|神经多样性]]（Neurodiversity）的社会包容。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch02|(The Royal Society, 2026, p. 43)]]
 >
 > **应用实例** [[The Perception Census|感知普查]]动员全球 100 多个国家逾两万人完成 10 大认知模块测试，实证揭示了人类知觉经验的本质差异，从根本上破除了“所有人看待世界方式相同”的传统偏见。
 
@@ -143,7 +146,7 @@ updated: 2026-11-11
 > > [!axis] 数据质量与严谨性 vs 公众参与广度
 > > 争论焦点在于非专业公众采集的数据能否达到权威学术研究与法定政策监管的严谨性标准。
 > >
-> > - **传统科研精英质疑** 担忧公众观测存在物种误认、抽样自选择偏差与主观臆断。
+> > - **传统科研精英质疑** 担忧公众观测存在物种误认、抽样[[Selection Bias|自选择偏差]]与主观臆断。
 > > - **现代公民科学方案** 通过极简协议设计、AI 辅助图像校验、专家抽样复核与大数定律统计平滑，确保数据集完全达到法定生态监管标准。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch02|(The Royal Society, 2026, p. 43)]]
 >
 > > [!axis] 志愿劳动力剥削 vs 赋权式[[Knowledge Co-production|知识共创]]

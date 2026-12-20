@@ -10,7 +10,7 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety_Ch02"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety_Ch02"
 argument_display_title: "Chapter two: Informal engagement with science"
 argument_kind: "book-chapter"
-argument_related_count: 52
+argument_related_count: 54
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -48,8 +48,10 @@ related_concepts:
   - "[[Habitus]]"
   - "[[Alienation]]"
   - "[[Socioeconomic Status]]"
+  - "[[Motivation Crowding-Out Effect]]"
   - "[[Creativity]]"
   - "[[Epistemology]]"
+  - "[[Neurodiversity]]"
   - "[[Multiculturalism]]"
   - "[[Rich and Thick Description]]"
   - "[[Public Engagement with Science]]"
@@ -92,7 +94,7 @@ sources:
 part_of: "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
 status: draft
 created: 2026-08-23
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 ---
 
@@ -218,7 +220,7 @@ updated: 2026-12-14
 > [!factors] 非正式科学参与的三重排斥机制
 > - **地理空间过度极化（Geographical Clustering）** 顶级国家场馆（如伦敦科学博物馆、自然历史博物馆、格林威治皇家天文台、弗朗西斯·克里克研究所）过度集中于东南英格兰，英格兰东北、西南及苏格兰高地等区域面临高昂的交通与时间成本。（pp. 44–45）
 > - **受众自选与科学资本马太效应（Self-Selecting Audiences & Science Capital Gap）** 商业化高昂门票、学术精英语话体系及场馆文化氛围，使传统场馆访客高度偏向中高[[Socioeconomic Status|社会经济地位]]家庭，低科学资本家庭在心理上产生科学不属于我们阶层的疏离感。（p. 48）
-> - **高校公共参与转向的意外挤出效应（Crowding-out of Generic Outreach）** 近年大学科研评估激励科研人员投身与特定课题挂钩的[[Participatory Research\|参与式研究]]（Participatory Research），导致通用型地方科学节与中小学外展讲座遭遇学者与资源流失。（p. 49）
+> - **高校公共参与转向的意外[[Motivation Crowding-Out Effect|挤出效应]]（Crowding-out of Generic Outreach）** 近年大学科研评估激励科研人员投身与特定课题挂钩的[[Participatory Research\|参与式研究]]（Participatory Research），导致通用型地方科学节与中小学外展讲座遭遇学者与资源流失。（p. 49）
 
 > [!case] [[Case Study\|案例研究]]一：[[Big Butterfly Count\|大蝴蝶计数]]：全民参与的 15 分钟生态观察
 > - **发起背景与组织架构** 英国蝴蝶保护协会（Butterfly Conservation UK）于 2010 年正式发起该项目，著名自然纪录片主持人戴维·阿滕伯勒爵士（Sir David Attenborough）担任长期倡议大使。项目旨在应对全英授粉昆虫生境急剧退化危机，每年夏季 7 月中旬至 8 月初（蝴蝶羽化繁殖高峰期）开展为期三周的全民生态监测。（p. 43）
@@ -232,7 +234,7 @@ updated: 2026-12-14
 >   - *线下沉浸式造梦机器（Dreamachine）* 依托定制白光脉冲频闪与环绕声场，在参与者闭目状态下通过视网膜与大脑节律共振，安全激发丰富动态的内心几何幻觉与深层知觉体验；
 >   - *线上感知普查（The Perception Census）* 将高度晦涩的计算神经科学与认知心理学实验转化为生动易懂的 10 大线上互动测试模块，系统测量颜色知觉差异、视错觉与几何扭曲敏感度、主观时间流速感知、声音视觉联觉机制以及对他人心智状态的推断能力。
 > - **全球级数据库突破与实证积累** 吸引了来自全球 100 多个国家逾 **20,000** 名受访者完成全套多模块深度测评，构建了人类认知科学史上规模最大、维度最全的知觉多样性（Perceptual Diversity）开放数据库。
-> - **[[Epistemology\|认识论]]颠覆与社会包容重塑** 参与者在测评结束后可获得专属生成的知觉指纹（Perceptual Fingerprint）多维画像。该项目生动证明人类感知并非外部物理世界的被动照相，而是大脑基于感官信号的主动预测构建与受控幻觉；这一体验从认识论根基上打破了所有人都以同一种方式看待世界的常识偏见，极大深化了公众对人类神经多样性（Neurodiversity）的科学理解与社会共情。
+> - **[[Epistemology\|认识论]]颠覆与社会包容重塑** 参与者在测评结束后可获得专属生成的知觉指纹（Perceptual Fingerprint）多维画像。该项目生动证明人类感知并非外部物理世界的被动照相，而是大脑基于感官信号的主动预测构建与受控幻觉；这一体验从认识论根基上打破了所有人都以同一种方式看待世界的常识偏见，极大深化了公众对人类[[Neurodiversity|神经多样性]]（Neurodiversity）的科学理解与社会共情。
 
 > [!case] 案例研究三：[[Dippy on Tour\|迪皮恐龙巡展]]：国家级馆藏下沉与地方文旅带动
 > - **项目初衷与打破首都垄断格局** 伦敦自然历史博物馆（Natural History Museum, NHM）标志性的梁龙化石骨架（Diplodocus carnegii）长达 26 米、高 4.17 米，由 292 块骨骼精细复原而成。为了打破国家级顶尖科技文化资产长期过度集聚于伦敦首都圈的地理不平等，NHM 联合 Garfield Weston 基金会于 2018–2021 年启动全英巡回大展。（pp. 50–51）

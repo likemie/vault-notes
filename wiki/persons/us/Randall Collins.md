@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 16
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,10 +25,11 @@ tags:
   - region/us
 related_concepts:
   - "[[Credential Inflation]]"
+  - "[[Overeducation]]"
   - "[[Economy of Experience]]"
+  - "[[Hopelessness in Schooling]]"
   - "[[Construct]]"
   - "[[Cultural Capital]]"
-  - "[[Hopelessness in Schooling]]"
   - "[[Opportunity Structure]]"
 related_theories:
   - "[[Modernization Theory]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-11-19
 ---
 
 > [!claim] 核心思想
-> 柯林斯指出，现代学校教育的核心社会功能在于生产具有合法性声望的文化通货，其与实际工作技能的传授存在脱节；雇主依赖学位文凭作为劳动力市场准入的筛选机制与职业封闭门槛，促使全社会卷入对高阶学历的过度追逐，导致文凭贬值与过度教育并存的文凭通胀危机。[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|(Collins, 1979；郑雅君, 2023, p. 75)]]
+> 柯林斯指出，现代学校教育的核心社会功能在于生产具有合法性声望的文化通货，其与实际工作技能的传授存在脱节；雇主依赖学位文凭作为劳动力市场准入的筛选机制与职业封闭门槛，促使全社会卷入对高阶学历的过度追逐，导致文凭贬值与[[Overeducation|过度教育]]并存的文凭通胀危机。[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|(Collins, 1979；郑雅君, 2023, p. 75)]]
 
 > [!citation-card] 文凭通胀与职业封闭机制
 > 我们生活在一个文凭社会中，工作岗位对学历的要求越来越高，但这种要求往往超出了实际工作技能所需，文凭成为特定利益群体维系职业封闭与垄断声望的货币工具。[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|(Collins, 1979；郑雅君, 2023, p. 75)]]
@@ -73,7 +74,7 @@ updated: 2026-11-19
 
 > [!influence-path] 影响路径
 > - **理论路径** 柯林斯的文凭通胀理论打破了技术功能主义的垄断地位，开创了从冲突论与[[Neo-Weberian State|新韦伯主义]]视角审视教育分层的新传统，对后续布朗（[[Phillip Brown]]）的[[Economy of Experience|履历经济学]]以及当代教育社会学产生深远影响。
-> - **经验应用** [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]]在《金榜题名之后》第一章中将柯林斯文凭通胀理论引入[[Higher Education Expansion in China 1999|中国高等教育大扩招]]分析，解释中国名校本科生在文凭交换价值缩水背景下向更高文凭与履历资本转移的行动逻辑；[[Argument_Xie_2017_PKUER|谢爱磊 (2017)]]进一步将该理论推演至中国县域乡村社会，揭示普通高校文凭通胀与就业壁垒如何促使底层农户因无力承受教育沉没成本而形成“读书无望”的防御性退守实践。
+> - **经验应用** [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]]在《金榜题名之后》第一章中将柯林斯文凭通胀理论引入[[Higher Education Expansion in China 1999|中国高等教育大扩招]]分析，解释中国名校本科生在文凭交换价值缩水背景下向更高文凭与履历资本转移的行动逻辑；[[Argument_Xie_2017_PKUER|谢爱磊 (2017)]]进一步将该理论推演至中国县域乡村社会，揭示普通高校文凭通胀与就业壁垒如何促使底层农户因无力承受教育沉没成本而形成“[[Hopelessness in Schooling|读书无望]]”的防御性退守实践。
 
 ---
 

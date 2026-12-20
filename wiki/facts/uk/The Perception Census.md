@@ -10,7 +10,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 7
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Paradigm]]"
   - "[[Epistemology]]"
+  - "[[Neurodiversity]]"
   - "[[Citizen Science]]"
   - "[[Public Engagement with Science]]"
 related_arguments:
@@ -33,7 +34,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-08-23
-updated: 2026-10-26
+updated: 2026-12-21
 ---
 
 ---
@@ -51,7 +52,7 @@ updated: 2026-10-26
 > [!policy-design] 普查核心模块与实证突破
 > - **多维知觉实验矩阵** 涵盖颜色知觉差异、视错觉与几何扭曲敏感度、主观时间流速感知、声音视觉联觉机制以及对他人心智状态的推断能力。
 > - **逾 20,000 名全球公众参与** 吸引来自全球 100 多个国家逾两万名受访者完成深度测评，建立了人类认知科学史上规模最大、维度最全的知觉多样性开放数据库。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch02\|(The Royal Society, 2026, p. 43)]]
-> - **双向反馈与[[Epistemology\|认识论]]重塑** 参与者在测评结束后可获得专属生成的知觉指纹（Perceptual Fingerprint）多维画像，深刻理解感知并非外部物理世界的被动照相，而是大脑的主动预测构建与受控幻觉，显著增强了个体对神经多样性（Neurodiversity）的社会共情与包容。
+> - **双向反馈与[[Epistemology\|认识论]]重塑** 参与者在测评结束后可获得专属生成的知觉指纹（Perceptual Fingerprint）多维画像，理解大脑通过主动预测构建感知（即受控幻觉）的机制，超越了外部物理世界被动照相的常识理解，显著增强了个体对[[Neurodiversity|神经多样性]]（Neurodiversity）的社会共情与包容。
 
 ---
 
@@ -61,7 +62,7 @@ updated: 2026-10-26
 > |:-----|:-----|:-----|
 > | [[Citizen Science]] | 概念 | 开创了前沿认知神经科学与公众大规模在线互动的公民科学新[[Paradigm\|范式]]。 |
 > | [[Public Engagement with Science]] | 概念 | 实现了艺术创意与严谨学术科研的双向互惠共生。 |
-> | [[Epistemology]] | 概念 | 提供了从常识实在论向脑科学预测加工认识论跃迁的实证案例。 |
+> | [[Epistemology]] | 概念 | 提供了从常识实在论向脑科学预测加工认识论转向的实证案例。 |
 
 ---
 

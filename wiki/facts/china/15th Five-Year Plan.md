@@ -11,9 +11,9 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 11
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "Central Committee of the Communist Party of China"
 tags:
@@ -22,6 +22,7 @@ tags:
   - theme/innovation-policy
 related_concepts:
   - "[[Alienation]]"
+  - "[[Educational Level]]"
   - "[[Network Centrality]]"
   - "[[EST Integrated Development]]"
   - "[[Construct]]"
@@ -34,6 +35,7 @@ related_facts:
   - "[[20th National Congress Report 2022]]"
 related_arguments:
   - "[[Argument_Wei_2026_JSHE]]"
+  - "[[Argument_Zhang_Wei_2026_EDR]]"
 confidence: medium
 status: draft
 created: 2026-12-20
@@ -65,7 +67,7 @@ updated: 2026-12-21
 > - 2022 [[20th National Congress Report 2022|党的二十大报告]]首次将教育、科技、人才作为整体统筹部署，提出科技是第一生产力、人才是第一资源、创新是第一动力。
 > - 2025-10 党的二十届四中全会审议通过《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》，将教育科技人才一体发展格局基本形成纳入“十五五”时期目标任务。
 > - 2026 全国 31 个省（自治区、直辖市）公开发布“十五五”规划和 2035 年远景目标纲要，呈现差[[Alienation|异化]]的省域主题与注意力配置格局。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
-> - 2026-03 《中华人民共和国国民经济和社会发展第十五个五年规划纲要》正式发布，明确提出推动高等教育提质扩容，计划将高等教育毛入学率从 2024 年的 60.8% 提高至 65.0%，并将劳动年龄人口平均受教育年限提高至 11.7 年。[[Argument_Zhang_Wei_2026_EDR|(张炜和魏丽娜, 2026)]]
+> - 2026-03 《中华人民共和国国民经济和社会发展第十五个五年规划纲要》正式发布，明确提出推动高等教育提质扩容，计划将高等教育毛入学率从 2024 年的 60.8% 提高至 65.0%，并将劳动年龄人口平均[[Educational Level|受教育年限]]提高至 11.7 年。[[Argument_Zhang_Wei_2026_EDR|(张炜和魏丽娜, 2026)]]
 
 ---
 

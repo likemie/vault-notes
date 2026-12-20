@@ -9,7 +9,7 @@ aliases:
 summary: "由公共行政学者波利特（Christopher Pollitt）与布卡尔特（Geert Bouckaert）提出的国家治理与行政改革理论，用以概括欧洲大陆与北欧国家区别于英美新公共管理市场化的现代化转型路径。该理论保留韦伯式科层制作为公共利益、社会正义与公民权利守护者的制度基石，同时吸收结果导向与以公民为中心的现代管理技术，但在教育治理中主动限制激进的市场竞争、教育券与惩罚性排位表。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 17
+theory_related_count: 19
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -29,11 +29,13 @@ related_concepts:
   - "[[National Large-Scale Assessments]]"
   - "[[Transparency Bypass]]"
   - "[[School Choice]]"
+  - "[[Overeducation]]"
   - "[[Research Question]]"
   - "[[Transnational Education]]"
   - "[[Alienation]]"
 related_theories:
   - "[[Convergence Theory in Comparative Education]]"
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Typological Analysis]]"
   - "[[Coding in Qualitative Research]]"
@@ -46,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -96,7 +98,7 @@ updated: 2026-11-19
 > 当评估数据可能被用于激化[[School Choice|择校]]竞争与给薄弱学校[[Coding in Qualitative Research|贴标签]]时，新韦伯主义政体倾向于动用国家行政规制权力，主动中断排位表发布或降低考核利害，使数据工具回归校本诊断与专业支持。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 254–255, 258)]]
 
 > [!example|notitle]
-> 挪威在 2005 年鉴于教师工会抵制与学生抗议宣布暂停官方发布学校排行榜；丹麦在 2011 年中左翼政府上台后，正式在国家层面废除学校排位表，体现了新韦伯主义政体防范教育过度市场化的规制意志。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]
+> 挪威在 2005 年鉴于教师工会抵制与学生抗议宣布暂停官方发布学校排行榜；丹麦在 2011 年中左翼政府上台后，正式在国家层面废除学校排位表，体现了新韦伯主义政体防范[[Overeducation|教育过度]]市场化的规制意志。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 258)]]
 
 ---
 
@@ -138,4 +140,4 @@ updated: 2026-11-19
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 将新韦伯主义行政模式作为中观分析支柱，解释挪威与丹麦等国采纳国家统考却主动叫停官方排名的制度逻辑。
+> - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 将新韦伯主义行政模式作为中观分析支柱，解释挪威与丹麦等国采纳国家统考却主动叫停官方排名的[[Institutional Logics|制度逻辑]]。

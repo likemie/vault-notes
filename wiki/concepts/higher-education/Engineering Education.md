@@ -8,7 +8,7 @@ aliases:
 summary: "旨在培养学生在真实物理、经济与社会多重约束下运用科学与数学原理进行系统设计、优化集成、原型迭代与排障工艺的专门教育范式；涵盖从狭隘学科分立向跨学科系统工程、车间手艺传承、开源事实标准嵌入（教育即标准）以及国家微电子战略统筹的微凭证至拔尖博士三级全谱系产教融合梯队的深层范式演进。"
 type: concept
 domain: "higher-education"
-related_count: 64
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Scientific Literacy]]"
   - "[[Praxeology]]"
   - "[[Big Science]]"
+  - "[[Overeducation]]"
   - "[[Epistemic Practices]]"
   - "[[Domain Specificity]]"
   - "[[Assemblage]]"
@@ -52,6 +53,7 @@ related_concepts:
   - "[[Engineering Mindset]]"
   - "[[Research Security]]"
   - "[[Study Abroad]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
 related_theories:
   - "[[Capability Approach]]"
   - "[[Dependency Theory]]"
@@ -74,6 +76,7 @@ related_facts:
   - "[[National Science Foundation]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[Laser Interferometer Gravitational-Wave Observatory]]"
+  - "[[Chinese National Laboratories]]"
   - "[[National Strategy on Microelectronics Research]]"
   - "[[Advanced Technological Education]]"
   - "[[Natcast]]"
@@ -94,7 +97,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -177,7 +180,7 @@ updated: 2026-12-17
 > **动手[[Praxeology|实践学]]习与产学融通** 探讨如何通过将工程教育嵌入真实工业环境与多学科[[Big Science|大科学]]中心，扭转传统工程教学偏向黑板纯理论推导的脱节倾向。
 
 > [!claim] Bozeman, B. & Boardman, C.
-> **中心模式与动手实践教育** 研究表明，NSF 通过[[Engineering Research Centers|工程研究中心]]（ERC）将工程教育确立为法定考核指标，使学生在本科与研究生阶段直接参与企业前沿技术攻坚与真实流片验证；这一制度设计彻底扭转了 1970 年代大学工程教育过度理论化、缺乏实践动手能力的弊端，为高科技产业输送了高水准的系统工程师。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 367, 369–370)]]
+> **中心模式与动手实践教育** 研究表明，NSF 通过[[Engineering Research Centers|工程研究中心]]（ERC）将工程教育确立为法定考核指标，使学生在本科与研究生阶段直接参与企业前沿技术攻坚与真实流片验证；这一制度设计彻底扭转了 1970 年代大学工程[[Overeducation|教育过度]]理论化、缺乏实践动手能力的弊端，为高科技产业输送了高水准的系统工程师。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 367, 369–370)]]
 
 ---
 
@@ -193,7 +196,7 @@ updated: 2026-12-17
 > **[[Process Knowledge|过程知识]]、仪器建造技艺与现场排障** 探讨在人工智能大幅降低理论建模与代码编写门槛的背景下，工程教育为何必须回归实体制造与动手排障技艺。
 
 > [!claim] Kratsios, M.
-> **手艺重振与排障直觉论** 白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）2026 年战略报告指出，长期让渡实体制造导致工程教育培育出大量擅长数学抽象却无法维护实验仪器的毕业生。如同 2017 年诺贝尔物理学奖得主赖纳·魏斯（Rainer Weiss）依托机械加工与电路[[Assemblage|组装]]即兴技艺亲手建造[[Laser Interferometer Gravitational-Wave Observatory|激光干涉引力波天文台]]（LIGO）原型机一样，最尖端的科技突破深植于无法被文字编码的默会[[Process Knowledge|过程知识]]与排障手感之中。工程教育必须将车间操作、现场[[Apprenticeship|学徒制]]与产业攻坚正式内嵌于课程与学位考核，通过工业博士奖学金、国家实验室[[Practitioner-in-Residence|驻校实践者项目]]及社区学院[[Community College Strategic Anchoring|区域技能枢纽]]，全面重构工程教育的动手实践根基。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 51–53)]]
+> **手艺重振与排障直觉论** 白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）2026 年战略报告指出，长期让渡实体制造导致工程教育培育出大量擅长数学抽象却无法维护实验仪器的毕业生。如同 2017 年诺贝尔物理学奖得主赖纳·魏斯（Rainer Weiss）依托机械加工与电路[[Assemblage|组装]]即兴技艺亲手建造[[Laser Interferometer Gravitational-Wave Observatory|激光干涉引力波天文台]]（LIGO）原型机一样，最尖端的科技突破深植于无法被文字编码的默会[[Process Knowledge|过程知识]]与排障手感之中。工程教育必须将车间操作、现场[[Apprenticeship|学徒制]]与产业攻坚正式内嵌于课程与学位考核，通过工业博士奖学金、[[Chinese National Laboratories|国家实验室]][[Practitioner-in-Residence|驻校实践者项目]]及社区学院[[Community College Strategic Anchoring|区域技能枢纽]]，全面重构工程教育的动手实践根基。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 51–53)]]
 
 ---
 
@@ -289,6 +292,6 @@ updated: 2026-12-17
 > - [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] — 从[[Epistemic Practices|认识论实践]]维度系统剖析了工程教育在多约束权衡、原型设计迭代与数据决策中的独特[[Epistemology|认识论]]规程。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室战略报告，深刻揭示实体制造空心化对工程设计与手艺传承的侵蚀，提出重构高等工程教育动手实训与在岗[[Apprenticeship|学徒制]]的制度路径。
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 系统剖析现代半导体创新体系中大学工程教育如何通过“教育即标准”锁定开源事实标准，构建微凭证至拔尖博士三级梯队与中试共置实训。
-> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演进视角，系统阐释国家战略科技力量建设如何推动高等工程教育向关键技术能力掌控转型。
+> - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演进视角，系统阐释[[National Strategic Sci-Tech Strength System|国家战略科技力量]]建设如何推动高等工程教育向关键技术能力掌控转型。
 > - [[Argument_Liu_2025_IndHE|Liu et al. (2025)]] — 基于三所中国行业骨干高校参与中亚油气输送管道、老挝水电电网及非洲干线交通基建的微观育人实录，解构政产学协同定向工程教育模式，实证论证了重大工程人才培养中的[[Capability Approach|能力进路]]与互惠共生机制。
 

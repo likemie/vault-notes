@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 42
+person_related_count: 45
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -45,15 +45,17 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Construct]]"
   - "[[Champ]]"
+  - "[[Interpretive Paradigm]]"
   - "[[Creativity]]"
   - "[[Epistemic Agency]]"
   - "[[Competitiveness]]"
   - "[[Social Impact Investing]]"
   - "[[Policy Borrowing]]"
-  - "[[Interpretive Paradigm]]"
+  - "[[Overeducation]]"
   - "[[Neoliberalism]]"
   - "[[Emic and Etic]]"
   - "[[Rich and Thick Description]]"
+  - "[[Instrumental Rationality]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Critical Realism]]"
@@ -65,6 +67,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[David Held]]"
+  - "[[Émile Durkheim]]"
   - "[[Karl Marx]]"
   - "[[Jürgen Habermas]]"
   - "[[Auguste Comte]]"
@@ -75,8 +78,8 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch28]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10]]"
-  - "[[Argument_Zhang_2022_SE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02]]"
+  - "[[Argument_Zhang_2022_SE]]"
 confidence: high
 status: active
 created: 2026-08-14
@@ -113,7 +116,7 @@ updated: 2026-12-21
 ---
 
 > [!thought-timeline] 思想发展
-> - **1970s — [[Positivism|实证主义]]批判与[[Double Hermeneutic|双重诠释]]创立阶段** 深入梳理古典社会学传统（涂尔干、韦伯、[[Karl Marx|马克思]]），系统清理实证主义在社会科学中的方法论神话。
+> - **1970s — [[Positivism|实证主义]]批判与[[Double Hermeneutic|双重诠释]]创立阶段** 深入梳理古典社会学传统（[[Émile Durkheim|涂尔干]]、韦伯、[[Karl Marx|马克思]]），系统清理实证主义在社会科学中的方法论神话。
 >   - **代表著作** 《资本主义与现代社会理论》（1971）、《实证主义与社会学》（1975）、《社会学方法的新规则》（1976）、《社会理论的核心问题》（1979）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, pp. 7, 18)]]
 >   - **关键概念／方法** 方法论统一假定、产出同构假定、主体-主体关系、前诠释世界（Pre-interpreted World）、[[Double Hermeneutic|双重诠释]]（Double Hermeneutic）。
 >   - **阶段转向** 论证社会科学不能套用自然科学的主体-客体机械[[Paradigm|范式]]，确立行动者的反思能力与意图理解为社会探究的核心。
@@ -142,7 +145,7 @@ updated: 2026-12-21
 > > [!thesis-quote] 《社会学方法的新规则》（1976），Cohen et al. 转述
 > > 实证主义社会科学未能认识到人类诠释自身经验并向自己表征这些经验的独特能力；人类能够且确实在构建关于自己与世界的理论，并据此采取行动。社会科学与自然科学存在本质区别：社会科学与它的研究领域处于主体-主体而非主体-客体的关系之中，且运作于一个前诠释世界之中，主体的意义赋予正是其世界建构的有机组成部分（Giddens, 1976）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, p. 18)]]
 > >
-> > *Social science, unlike natural science, stands in a subject-subject rather than a subject-object relation to its field of study, and works in a preinterpreted world in the sense that the meanings that subjects hold are part of their construction of the world (Giddens, 1976).*
+> > *Social science, unlike natural science, stands in a subject-subject rather than a subject-object relation to its [[Champ|field]] of study, and works in a preinterpreted world in the sense that the meanings that subjects hold are part of their construction of the world (Giddens, 1976).*
 
 ---
 
@@ -182,7 +185,7 @@ updated: 2026-12-21
 > > - **吉登斯学派** 坚称结构离开具体行动者的持续实践便不复存在，将结构实体化为独立外在于实践的铁笼，恰恰是客体主义与[[Positivism|实证主义]]的还原论幻觉。
 
 > [!warning] 理论边界与当代反思
-> 吉登斯在世纪之交倡导的第三条道路试图平衡经济活力与社会正义，但在实践中遭遇了广泛批评。批判社会学者指责其将公共教育过度简化为[[Human Capital Theory|人力资本]]工具，并在事实上顺应了[[Neoliberalism|新自由主义]]市场化改革，削弱了传统福利国家对教育平等的兜底保障功能。
+> 吉登斯在世纪之交倡导的第三条道路试图平衡经济活力与社会正义，但在实践中遭遇了广泛批评。批判社会学者指责其将公共[[Overeducation|教育过度]]简化为[[Human Capital Theory|人力资本]]工具，并在事实上顺应了[[Neoliberalism|新自由主义]]市场化改革，削弱了传统福利国家对教育平等的兜底保障功能。
 
 ---
 
@@ -198,4 +201,4 @@ updated: 2026-12-21
 > | [[Qualitative Research]] | 方法 | 奠定质性数据分析、主客位结合与第一人称反思性写作的方法论规范。 |
 > | [[Emic and Etic]] | 概念 | 理论支持在双重诠释中将行动者内部视角（主位）与研究者分析[[Construct\|构念]]（客位）有效融合。 |
 > | [[Rich and Thick Description]] | 概念 | 强调对前诠释生活世界中微观意义、规则系统与情境脉络的忠实还原。 |
-> | [[Critical Theory]] | 理论 | 与法兰克福学派形成深层呼应，共同致力于克服工具理性统治与实证自然主义窄化。 |
+> | [[Critical Theory]] | 理论 | 与法兰克福学派形成深层呼应，共同致力于克服[[Instrumental Rationality\|工具理性]]统治与实证自然主义窄化。 |

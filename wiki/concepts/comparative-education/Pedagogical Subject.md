@@ -8,7 +8,7 @@ aliases:
 summary: "批判教育学、国家理论与教育哲学中的核心构念，指公立教育所培育的具备民主权利、公共理性、具身教化与反思批判能力的完整主体，抵御新自由主义市场化与实证主义可见监控对人性的工具化剥离。"
 type: concept
 domain: "comparative-education"
-related_count: 38
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Incommensurability]]"
   - "[[New Public Management]]"
+  - "[[Overeducation]]"
   - "[[State Educational Sovereignty]]"
   - "[[Champ]]"
   - "[[Epistemology]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -99,7 +100,7 @@ updated: 2026-11-19
 > | **理论渊源** | 批判教育社会学与大陆教化哲学 | [[New Public Management\|新公共管理]]与新自由主义经济学 | [[Positivism\|实证主义]][[Meta-analysis\|元分析]]与量化评价论 | 新古典人力资本理论 |
 > | **制度定位** | 公共民主领域中享有宪法权利的公民 | 教育商品市场中自负盈亏的买方 | 测量算法中提供可见效应的数据载体 | 劳动力市场中竞逐溢价的投资主体 |
 > | **核心价值** | 批判觉醒、公共理性与生命教化（[[Bildung]]） | 个人满意度、文凭兑换率与市场选择权 | 测验达标率、增值效应量（$d \ge 0.40$） | 边际生产率提升与终身收入贴现 |
-> | **异化表征** | 主体性遭受政治撤资与算法监视挤压 | 公民身份萎缩为个人消费博弈 | 师生具身交往退化为机械刷题与数据应激 | 陷入文凭贬值与过度教育的竞争内卷 |
+> | **异化表征** | 主体性遭受政治撤资与算法监视挤压 | 公民身份萎缩为个人消费博弈 | 师生具身交往退化为机械刷题与数据应激 | 陷入文凭贬值与[[Overeducation\|过度教育]]的竞争内卷 |
 
 ---
 

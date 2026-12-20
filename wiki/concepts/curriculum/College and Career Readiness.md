@@ -9,7 +9,7 @@ aliases:
 summary: "指高中毕业生进入无须补习的高等学科学分课程或具备发展前景的高技能职业培训所需具备的综合核心素养；它颠覆了传统普通高中学术升学与职业就业的双轨二元割裂，被共同核心州立标准（CCSS）确立为十二年一贯制逆向推导与标准设计的顶层锚点。"
 type: concept
 domain: "curriculum"
-related_count: 35
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Social-Emotional Learning]]"
   - "[[Grit]]"
   - "[[Apprenticeship]]"
+  - "[[Overeducation]]"
   - "[[Academisation]]"
   - "[[Scaffolding]]"
   - "[[Pragmatic Paradigm]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-26
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 ---
@@ -138,7 +139,7 @@ updated: 2026-12-19
 > **标准统一下移与儿童身心规律冲突** 探讨高阶升学标准向下传递对早期教育和学前儿童身心健康带来的制度挤压与潜在风险。
 
 > [!claim] [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]]
-> **标准机械下移违背身心发展规律假说** 在标准公开征求意见阶段，学前教育学者与儿童发展心理学家针对将 CCR 终极目标倒推至幼儿园的做法提出了激烈抗议。批评者指出，从大学升学倒推设计的标准体系忽视了儿童认知发展的非线性与情境依赖性，将高年级的高利害学业竞争压力机械传导至学前阶段，导致幼儿教育过度[[Academisation|学术化]]与小学化，严重挤压了幼儿自主游戏与情感社交发展的必要空间。尽管编写组辩护称因果链条可以通过阶梯式[[Scaffolding|教学支架]]（Scaffolding）予以化解，但这生动揭示出高度理性化的顶层出口标准与充满差异性的早期身心发展规律之间存在着深层的制度张力。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 16, 23)]]
+> **标准机械下移违背身心发展规律假说** 在标准公开征求意见阶段，学前教育学者与儿童发展心理学家针对将 CCR 终极目标倒推至幼儿园的做法提出了激烈抗议。批评者指出，从大学升学倒推设计的标准体系忽视了儿童认知发展的非线性与情境依赖性，将高年级的高利害学业竞争压力机械传导至学前阶段，导致幼儿[[Overeducation|教育过度]][[Academisation|学术化]]与小学化，严重挤压了幼儿自主游戏与情感社交发展的必要空间。尽管编写组辩护称因果链条可以通过阶梯式[[Scaffolding|教学支架]]（Scaffolding）予以化解，但这生动揭示出高度理性化的顶层出口标准与充满差异性的早期身心发展规律之间存在着深层的制度张力。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 16, 23)]]
 
 ---
 

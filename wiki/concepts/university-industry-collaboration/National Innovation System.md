@@ -335,6 +335,7 @@ updated: 2026-12-21
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 系统剖析全球产业链重组下美国[[Research Universities|研究型大学]]在国家半导体体系中的四维角色重构、[[Pilot Scale Platform|中试平台]]共置及[[Securitization of Technology|技术安全化]]制度张力。
 > - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 从[[Social Contract of Science|科学社会契约]]演进视角，系统阐述[[National Strategic Sci-Tech Strength System|国家战略科技力量]]建设如何推动国家创新体系转向关键技术能力掌控，剖析国家实验室与大学的分化生态。
 > - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出通过人才、平台、资金与文化四要素及政府、企业、高校三类主导结构提升国家创新体系整体效能的[[Analytic Framework|分析框架]]。
+> - [[Argument_Zhang_Wei_2026_EDR|张炜和魏丽娜 (2026)]] — 将国家创新体系作为高等教育“度”的宏观理论支柱，论证大学在基础研究与战略性创新人才储备中的前瞻性功能。
 
 ---
 

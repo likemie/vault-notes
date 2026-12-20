@@ -24,12 +24,12 @@ tags:
 related_concepts:
   - "[[Research Universities]]"
   - "[[Big Science]]"
+  - "[[Organized Scientific Research]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Joint Faculty Appointments]]"
   - "[[Early-Career Researchers]]"
   - "[[University-Based Research Center]]"
   - "[[Engineering Education]]"
-  - "[[Organized Scientific Research]]"
   - "[[Institutional Competition]]"
 related_theories: []
 related_methods: []
@@ -39,10 +39,10 @@ related_persons:
   - "[[Erich Bloch]]"
 related_facts:
   - "[[National Science Foundation]]"
-  - "[[Engineering Research Centers]]"
-  - "[[Science and Technology Centers]]"
   - "[[Chinese National Laboratories]]"
   - "[[State Key Laboratories]]"
+  - "[[Engineering Research Centers]]"
+  - "[[Science and Technology Centers]]"
 related_arguments:
   - "[[Argument_Bozeman_2004_JTT]]"
   - "[[Argument_Huang_Pan_2026_EDR]]"
@@ -118,7 +118,7 @@ updated: 2026-12-21
 > **双重工作负荷与软性激励困境** 实证访谈揭示，双重聘任导致学者陷入“一份薪水承担两份全职工作（Double Load）”的高压状态，极易诱发学术倦怠；更为严峻的是，中心主任手中没有任何等同于院系主任的终身教职晋升权力，只能依托经费资助与实验设施等物质奖励（“大胡萝卜与小木棒”）艰难协调跨院系教师的协作意愿。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 373–374)]]
 
 > [!claim] [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]
-> **跨单位规制冲突与“两头卡”困境** 在中国高校依托[[Chinese National Laboratories|国家实验室]]与[[State Key Laboratories|全国重点实验室]]推进[[Organized Scientific Research|有组织科研]]的实践中，教师双聘因缺乏跨组织政策授权与契约保障，常陷入外部规制直接冲突——例如国家实验室要求双聘教师每年在室工作不少于 9 个月，而高校对教师校外兼职的规定为每周不多于 1 天；同时，校内青年人才往往须先落编学院再双聘入室，主聘单位与经费归属错位既削弱全职投入意愿，也造成顶层靠双聘聚拢而一线与中坚力量薄弱的结构失衡。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 107, 110, 113)]]
+> **跨单位规制冲突与两头卡困境** 在中国高校依托[[Chinese National Laboratories|国家实验室]]与[[State Key Laboratories|全国重点实验室]]推进[[Organized Scientific Research|有组织科研]]的实践中，教师双聘因缺乏跨组织政策授权与契约保障，常陷入外部规制直接冲突——例如国家实验室要求双聘教师每年在室工作不少于 9 个月，而高校对教师校外兼职的规定为每周不多于 1 天；同时，校内青年人才往往须先落编学院再双聘入室，主聘单位与经费归属错位既削弱全职投入意愿，也造成顶层靠双聘聚拢而一线与中坚力量薄弱的结构失衡。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 107, 110, 113)]]
 
 ---
 
@@ -151,7 +151,7 @@ updated: 2026-12-21
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Bozeman_2004_JTT|Bozeman and Boardman (2004)]] — 通过布洛赫口述访谈与多所 [[Engineering Research Centers|ERC]] 主任调研，系统分析了双重聘任制在多学科大学中心运作中的制度必要性与微观治理困境。
-> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026, pp. 107, 110, 113)]] — 揭示中国高校教师双聘嵌入国家实验室与全国重点实验室时面临的跨单位时间规制冲突（“两头卡”）、落编学院与经费归属错位及顶层双聘下的一线力量薄弱问题。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026, pp. 107, 110, 113)]] — 揭示中国高校教师双聘嵌入国家实验室与全国重点实验室时面临的跨单位时间规制冲突（两头卡）、落编学院与经费归属错位及顶层双聘下的一线力量薄弱问题。
 
 ---
 

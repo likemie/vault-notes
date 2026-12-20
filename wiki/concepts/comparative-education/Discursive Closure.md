@@ -7,7 +7,7 @@ aliases:
 summary: "批判话语分析与跨国教育治理核心概念。指国际组织、超国家机构与依附性专家把关人网络，通过将复杂的学术争鸣过度简化为单一去情境化的普遍政策模型（如全球教育话语五支柱），从而统一定义教育危机并垄断解方供给，从认识论源头上封锁受援国构想替代性教育政策的思考空间。"
 type: concept
 domain: "comparative-education"
-related_count: 35
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Gatekeepers]]"
   - "[[Champ]]"
   - "[[Knowledge Production]]"
+  - "[[Overeducation]]"
   - "[[Critical Pedagogy]]"
   - "[[Neoliberalism]]"
   - "[[Homophily]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-16
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-11-19
 > - **边界** 指涉深层认知与[[Knowledge Production|知识生产]]范式的结构性筛选，不同于显性的威权法律禁令或意识形态政治审查。
 
 > [!citation-card] 普遍主义模型对话语可能空间的双重封闭
-> 国际组织在 20 世纪 80 年代至 90 年代间，实质共享了一套将教育过度简化为统一普遍模型的全球教育话语。国际机构不仅定义了国家必须采取的改革措施，更关键的是，它们界定了国家不应当采纳的政策选项。这一由国际机构推行的普遍模型，在深层认识论上根本性窄化了构想替代性教育政策的话语空间。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 349)]]
+> 国际组织在 20 世纪 80 年代至 90 年代间，实质共享了一套将[[Overeducation|教育过度]]简化为统一普遍模型的全球教育话语。国际机构不仅定义了国家必须采取的改革措施，更关键的是，它们界定了国家不应当采纳的政策选项。这一由国际机构推行的普遍模型，在深层认识论上根本性窄化了构想替代性教育政策的话语空间。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 349)]]
 >
 > *Thus, international agencies defined not only what countries should do in education, but more importantly, what they should not do ... the model promoted by international agencies narrows the discursive space of possible educational policies ([[Argument_Beech_2009_GlobalGarden|Beech, 2009b: 349]]).*
 
@@ -134,7 +135,7 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990 — [[Basil Bernstein|伯恩斯坦]]语篇[[Champ|场域]]奠基** 巴西尔·伯恩斯坦（Basil Bernstein）提出教育语篇的生产、[[Recontextualization|再情境化]]与再生产场域理论，为分析[[Discourse|话语]]流动与控制提供理论工具。
+> - **1990 — [[Basil Bernstein|伯恩斯坦]]语篇[[Champ|场域]]理论形成** 巴西尔·伯恩斯坦（Basil Bernstein）提出教育语篇的生产、[[Recontextualization|再情境化]]与再生产场域理论，为分析[[Discourse|话语]]流动与控制提供理论工具。
 > - **1990 年代 — [[Washington Consensus|华盛顿共识]]普遍模型形成** 国际机构在全球南方大规模推行结构调整计划与教育五支柱模型，排他性话语开始垄断政策舞台。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 347–349)]]
 > - **2005–2009 — 比奇系统概念化** 比奇在博士文章与手册章节中正式提炼“[[Discursive Field|话语空间]]封闭”概念，深度剖析拉美[[Gatekeepers|把关人]]网络扼杀本土思想探索的微观机制。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 354–355)]]
 

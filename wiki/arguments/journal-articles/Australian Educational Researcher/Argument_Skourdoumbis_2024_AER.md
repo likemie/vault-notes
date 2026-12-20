@@ -10,7 +10,7 @@ title: "Argument_Skourdoumbis_2024_AER"
 argument_key: "Argument_Skourdoumbis_2024_AER"
 argument_display_title: "A critique of 'Strong Beginnings' initial teacher education reforms: mandating neuroscience as core curriculum within the 'what works' movement"
 argument_kind: "journal-article"
-argument_related_count: 63
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -54,6 +54,7 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Axiology]]"
   - "[[Apprenticeship]]"
+  - "[[Overeducation]]"
   - "[[Theoretical Standpoint]]"
   - "[[Scientific Method]]"
   - "[[Positivism]]"
@@ -98,7 +99,7 @@ part_of: ''
 related_instruments: []
 status: draft
 created: 2026-06-06
-updated: 2026-12-15
+updated: 2026-12-21
 year: 2024
 doi: ""
 citation_aliases:
@@ -310,7 +311,7 @@ citation_aliases:
 > 
 > The danger in this shift in emphasis from viewing 'education as a human event of communication, meaning making and interpretation towards cause-effect relationships' is of profound relevance for all involved in teacher education in Australia.
 
-> [!citation-card] 脑科学教育过度科学化和顺从性的危机
+> [!citation-card] 脑科学[[Overeducation|教育过度]]科学化和顺从性的危机
 > 尽管一方面神经科学可以“为教育提供信息”，但另一方面它“存在创建一个过度科学化和高度顺从的教育体系的风险”。（OECD, 2002, p. 17; 引自 p. 7）
 > 
 > Whilst on the one hand neurosciences can 'inform education', on the other it 'runs the risk of creating an education system which is excessively scientific and highly conformist'.

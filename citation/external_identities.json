@@ -665,6 +665,14 @@
       ],
       "title": ""
     },
+    "Abel & Deitz, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Are the Job Prospects of Recent College Graduates Improving?"
+    },
     "Abell, 2000": {
       "doi": "",
       "isbn": "",
@@ -1594,6 +1602,14 @@
         "wiki/concepts/political-economy-geopolitics/Total Factor Productivity.md"
       ],
       "title": ""
+    },
+    "Aghion et al., 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "The Causal Impact of Education on Economic Growth: Evidence from the United States"
     },
     "Aghion et al., 2015": {
       "doi": "",
@@ -6260,7 +6276,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Higher Education as a Filter"
     },
     "Arroyo, 2010": {
       "datasets": [
@@ -11353,6 +11369,14 @@
       ],
       "title": "Coaching for the Scholastic Aptitude Test: Further Synthesis and Appraisal"
     },
+    "Becker, 1993": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Human Capital: A Theoretical and Empirical Analysis, with Special Reference to Education"
+    },
     "Becker, 2002": {
       "doi": "",
       "isbn": "",
@@ -12116,7 +12140,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
       "title": "Centers of Learning: Britain, France, Germany, United States"
     },
@@ -28302,6 +28327,14 @@
       "seen_in": [],
       "title": "The arts in education and a meta-analysis"
     },
+    "Conceição, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "The Next Frontier: Human Development and the Anthropocene: UNDP Human Development Report 2020"
+    },
     "Conceptual use... or as Weiss, 1980": {
       "doi": "",
       "isbn": "",
@@ -32034,6 +32067,14 @@
         "wiki/concepts/educational-policy-reform/High-Stakes Testing.md"
       ],
       "title": ""
+    },
+    "Darling-Hammond, 2000": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Teacher Quality and Student Achievement"
     },
     "Darling-Hammond, 2004": {
       "doi": "",
@@ -45618,6 +45659,14 @@
       ],
       "title": ""
     },
+    "Freeman, 1991": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Networks of Innovators: A Synthesis of Research Issues"
+    },
     "Freeman, 2002": {
       "doi": "",
       "isbn": "",
@@ -56990,6 +57039,14 @@
       ],
       "title": ""
     },
+    "Hartog, 2000": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Over-Education and Earnings: Where Are We, Where Should We Go?"
+    },
     "Hartong, 2012": {
       "doi": "10.1080/02680939.2012.672657",
       "isbn": "",
@@ -67729,6 +67786,14 @@
       ],
       "title": ""
     },
+    "Joint Research Centre, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Handbook on Constructing Composite Indicators: Methodology and User Guide"
+    },
     "Jon Elster, 1989": {
       "doi": "",
       "isbn": "",
@@ -67816,6 +67881,14 @@
         "wiki/concepts/university-industry-collaboration/Team Science.md"
       ],
       "title": ""
+    },
+    "Jones et al., 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Overeducation, Earnings and Job Satisfaction Among Graduates in China"
     },
     "Jones, 1967": {
       "datasets": [
@@ -69142,6 +69215,14 @@
         "wiki/arguments/journal-articles/Journal of Educational Psychology/Argument_Cartiff_2021_JEP.md"
       ],
       "title": ""
+    },
+    "Kampelmann & Rycx, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "The Impact of Educational Mismatch on Firm Productivity: Evidence from Linked Panel Data"
     },
     "Kampfe et al., 2011": {
       "datasets": [
@@ -84163,11 +84244,12 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/concepts/science-policy/Transformative System Failures.md",
         "wiki/concepts/university-industry-collaboration/Innovation Policy Paradigms.md",
         "wiki/theories/political-economy-geopolitics/Evolutionary Economics.md"
       ],
-      "title": ""
+      "title": "National Systems of Innovation: Towards a Theory of Innovation and Interactive Learning"
     },
     "Lundvall, 1993": {
       "doi": "",
@@ -86496,6 +86578,7 @@
       "doi": "https://doi.org/10.1007/978-3-319-21512-9_2",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/arguments/journal-articles/Social Sciences/Argument_Phyo_2025_SocSci.md"
       ],
       "title": "Global Stratification in Higher Education"
@@ -87223,9 +87306,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Education-Occupation Mismatch: Is There an Income Penalty?"
     },
     "Martin et al., 2020": {
       "doi": "https://doi.org/10.1037/edu0000552",
@@ -89340,6 +89424,14 @@
         "wiki/methods/qualitative/Lateral Reading.md"
       ],
       "title": ""
+    },
+    "McGuinness, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Overeducation in the Labour Market"
     },
     "McGuire & Jackson, 2018": {
       "datasets": [
@@ -94592,6 +94684,14 @@
       ],
       "title": ""
     },
+    "Mowery & Rosenberg, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Paths of Innovation: Technological Change in 20th-Century America"
+    },
     "Mowery & Sampat, 2004": {
       "doi": "",
       "isbn": "",
@@ -96928,11 +97028,12 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/concepts/university-industry-collaboration/Innovation Policy Paradigms.md",
         "wiki/theories/political-economy-geopolitics/Evolutionary Economics.md",
         "wiki/theories/political-economy-geopolitics/Technological Trajectories.md"
       ],
-      "title": ""
+      "title": "National Innovation Systems: A Comparative Analysis"
     },
     "Nelson, 1994": {
       "datasets": [
@@ -99910,6 +100011,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md",
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
@@ -108058,9 +108160,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/persons/us/George Psacharopoulos.md"
       ],
-      "title": ""
+      "title": "Returns to Investment in Education: A Decennial Review of the Global Literature"
     },
     "Psacharopoulos & Woodhall, 1985": {
       "doi": "",
@@ -108806,6 +108909,14 @@
         "wiki/concepts/instruction-pedagogy/Epistemic Scaffolding.md"
       ],
       "title": ""
+    },
+    "Quintini, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Right for the Job: Over-Qualified or Under-Skilled?"
     },
     "Quist, 2002": {
       "doi": "",
@@ -113185,6 +113296,14 @@
       ],
       "title": ""
     },
+    "Robst, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Education and Job Match: The Relatedness of College Major and Work"
+    },
     "Roby, 1995": {
       "datasets": [
         "eef:extending-school-time"
@@ -115074,6 +115193,14 @@
         "wiki/arguments/books/Creswell_2022_SAGE/Argument_Creswell_2022_SAGE.md"
       ],
       "title": ""
+    },
+    "Rudolph, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "The American College and University: A History"
     },
     "Rudyak, 2021": {
       "doi": "",
@@ -117063,6 +117190,14 @@
         "wiki/arguments/journal-articles/AI & SOCIETY/Argument_Du_Yuan_2026_AIS.md"
       ],
       "title": ""
+    },
+    "Samuelson & Nordhaus, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Economics"
     },
     "San & Kis, 2018": {
       "datasets": [
@@ -119656,6 +119791,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
         "wiki/concepts/science-policy/Scientific and Technical Human Capital.md",
         "wiki/concepts/sociology-of-education/Educational Level.md",
@@ -119678,7 +119814,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Education Investments and Returns"
     },
     "Schultz, 2008a": {
       "doi": "",
@@ -132119,6 +132255,14 @@
       ],
       "title": "For the common weal: The public high school in Victoria 1910–2010"
     },
+    "Teichler, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Careers of University Graduates: Views and Experiences in Comparative Perspectives"
+    },
     "Teichler, 2011a": {
       "doi": "",
       "isbn": "",
@@ -135383,6 +135527,14 @@
       "seen_in": [],
       "title": "Effects of a reading intervention for kindergarten students at risk for emotional disturbance and reading deficits"
     },
+    "Trow, 1973": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Problems in the Transition from Elite to Mass Higher Education"
+    },
     "Trow, 1976": {
       "doi": "10.1007/BF01096211",
       "isbn": "",
@@ -135390,6 +135542,22 @@
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch06.md"
       ],
       "title": "“Elite Higher Education”: An Endangered Species?"
+    },
+    "Trow, 2001": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "From Mass Higher Education to Universal Access: The American Advantage"
+    },
+    "Trow, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Reflections on the Transition from Elite to Mass to Universal Access: Forms and Phases of Higher Education in Modern Societies Since WWII"
     },
     "Trowbridge, 1984": {
       "datasets": [
@@ -138504,6 +138672,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Physical activity and executive functions in preadolescent children, adolescents and young adults: A meta-analysis"
+    },
+    "Verdugo & Verdugo, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "The Impact of Surplus Schooling on Earnings"
     },
     "Vered et al., 2023": {
       "doi": "",
@@ -150254,6 +150430,14 @@
       ],
       "title": ""
     },
+    "佩拉龙和布鲁维尔, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "教育生产中的教师质量"
+    },
     "佩蒂, 2009": {
       "doi": "",
       "isbn": "",
@@ -150456,6 +150640,14 @@
       ],
       "title": "结构转换、全要素生产率与高质量发展"
     },
+    "刘扬, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "大学专业与工作匹配研究：基于大学生就业调查的实证分析"
+    },
     "刘晓东, 1999": {
       "doi": "",
       "isbn": "",
@@ -150504,6 +150696,14 @@
         "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md"
       ],
       "title": "我国拔尖创新人才选拔与培养的路径研究——基于36所高校“强基计划”招生简章的文本分析"
+    },
+    "刘璐宁, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "我国劳动力市场中的过度教育表现和成因的实证研究——基于ISCO-ISCED对接法的计算分析"
     },
     "刘秉镰和高子茗, 2025": {
       "doi": "",
@@ -150561,6 +150761,14 @@
         "wiki/theories/educational-philosophy/Postmodernism.md"
       ],
       "title": ""
+    },
+    "别敦荣和易梦春, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "面向2030世界高等教育发展的主要趋势与战略选择"
     },
     "加拿大, 2008": {
       "doi": "",
@@ -150967,6 +151175,14 @@
       ],
       "title": "文化社会学发展之争辩：概念、关系及思考"
     },
+    "周敏丹, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "人力资本供给、工作技能需求与过度教育"
+    },
     "周森等, 2023": {
       "doi": "",
       "isbn": "",
@@ -151294,6 +151510,14 @@
       ],
       "title": ""
     },
+    "塞林, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "美国高等教育史"
+    },
     "墨西哥, 2008": {
       "doi": "",
       "isbn": "",
@@ -151397,6 +151621,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md"
       ],
       "title": "从实体思维到实践思维：兼谈对存在的诠释"
+    },
+    "孙锐, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "“十五五”时期人才发展规划：背景形势与方向主题"
     },
     "孙雨洁等, 2025": {
       "doi": "",
@@ -151901,6 +152133,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": "复杂适应系统应用领域研究展望"
+    },
+    "张炜, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "学习型社会进程中高等教育的发展演变"
     },
     "张炜等, 2023": {
       "doi": "",
@@ -152431,9 +152671,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch02.md"
+        "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch02.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
-      "title": ""
+      "title": "我国高校扩招对毕业生就业影响的实证分析"
     },
     "文雯等, 2023": {
       "doi": "",
@@ -152760,6 +153001,14 @@
       ],
       "title": ""
     },
+    "李勇等, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "行业垄断、资本错配与过度教育"
+    },
     "李子腾和柳海民, 2020": {
       "doi": "",
       "isbn": "",
@@ -152883,6 +153132,14 @@
       ],
       "title": ""
     },
+    "李锋亮, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "教育的信息功能与生产功能：一个筛选理论实证检验方法的文献综述"
+    },
     "李锋亮和王瑜琪, 2021": {
       "doi": "",
       "isbn": "",
@@ -152996,6 +153253,14 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": "比较教育的意义、目的、研究类型与方法策略"
+    },
+    "杨素红和叶晓阳, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "本科毕业生专业—工作匹配与工资溢价——基于Shift-share工具变量的估计"
     },
     "林崇德, 2021": {
       "doi": "",
@@ -153159,6 +153424,14 @@
       ],
       "title": ""
     },
+    "欧媚, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "2020年高校毕业生总体就业率超90%"
+    },
     "欧盟, 2009": {
       "doi": "",
       "isbn": "",
@@ -153312,6 +153585,14 @@
         "wiki/persons/us/Peter Thiel.md"
       ],
       "title": ""
+    },
+    "波恩鲍姆, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "高等教育的管理时尚"
     },
     "波森与蒂利, 1997": {
       "doi": "",
@@ -153917,6 +154198,14 @@
       ],
       "title": ""
     },
+    "章亚雯, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "非认知能力能否缓解过度教育的收入惩罚效应？——基于CFPS2018的实证分析"
+    },
     "童世骏, 2007": {
       "doi": "",
       "isbn": "",
@@ -154095,6 +154384,14 @@
         "wiki/concepts/educational-leadership-administration/Instructional Leadership.md"
       ],
       "title": ""
+    },
+    "罗润东和彭明明, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "过度教育及其演变趋势分析——基于CGSS受高等教育职员的调查"
     },
     "罗清旭等, 2001": {
       "doi": "",
@@ -154308,6 +154605,14 @@
       ],
       "title": "税收“放管服”改革能否提高企业税收遵从"
     },
+    "范皑皑, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "文凭膨胀：高校扩招与毕业生就业的困境与选择"
+    },
     "范皑皑和杨钋, 2015": {
       "doi": "",
       "isbn": "",
@@ -154334,6 +154639,14 @@
         "wiki/concepts/science-policy/Yuasa Phenomenon.md"
       ],
       "title": ""
+    },
+    "莱文和莱文, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "教育社会学"
     },
     "萨德勒, 1964": {
       "doi": "",
@@ -154426,6 +154739,14 @@
       ],
       "title": "教育、科技、人才一体化推进现代化的国际经验及其对中国的启示"
     },
+    "薛焕玉, 1986": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "世界高教的发展对我国高等教育发展的启示"
+    },
     "行为经济, 2024": {
       "doi": "",
       "isbn": "",
@@ -154505,6 +154826,14 @@
         "wiki/theories/educational-philosophy/Postmodernism.md"
       ],
       "title": ""
+    },
+    "许庆豫, 2000": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "西方学者论教育对经济发展的双重效应"
     },
     "许长青, 2013": {
       "doi": "",
@@ -155044,6 +155373,14 @@
       ],
       "title": ""
     },
+    "阿特巴赫, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "序言一（《学术的中心：英法德美》）"
+    },
     "阿特金森与布兰皮德, 2008": {
       "doi": "",
       "isbn": "",
@@ -155296,6 +155633,14 @@
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
       "title": "美国国际教育政策的战略走向——基于《美国教育部2012-2016国际战略》的分析"
+    },
+    "马浚锋和胡阳光, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "新发展阶段中国高等教育规模效应及其拐点研究"
     },
     "马祖卡托等, 2025": {
       "doi": "",

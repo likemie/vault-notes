@@ -10,7 +10,7 @@ summary: "一种在宏观教育与经济规划中运用的定量预测方法。�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 21
+method_related_count: 23
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -24,12 +24,14 @@ tags:
 related_concepts:
   - "[[Technical Rationality]]"
   - "[[Unit of Analysis]]"
+  - "[[Mimesis]]"
   - "[[Epistemology]]"
   - "[[Positivism]]"
   - "[[Interaction Effect]]"
   - "[[Return on Investment]]"
   - "[[Variable]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Overeducation]]"
   - "[[Performance Indicators]]"
   - "[[Gatekeepers]]"
   - "[[Discourse]]"
@@ -52,13 +54,13 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-12'
-updated: 2026-10-30
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Manpower Requirements Approach
-> **人力需求预测法（Manpower Requirements Approach，MRA / 人力规划）** 是教育经济学与公共政策规划领域的一种宏观定量预测模型。该方法立足于[[Technical Rationality|技术官僚理性]]，假定国家或区域在未来特定时期的经济总产出目标与产业技术结构之间存在刚性的固定投入产出系数；通过将国民经济增长目标层层解构为行业产值、职业工种构成及对应的合格学历门槛，自上而下地计算出劳动力市场的技能缺口，并以此作为刚性约束指标反推国家各级各类教育系统（初等、中等、中职、高职与高等教育）的招生配额、专业结构与基建投资规模。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]
+> **人力需求预测法（Manpower Requirements Approach，MRA / 人力规划）** 是教育经济学与公共政策规划领域的一种宏观定量预测模型。该方法立足于[[Technical Rationality|技术官僚理性]]，假定国家或区域在未来特定时期的经济总产出目标与产业技术结构之间存在固定的投入产出系数；通过将国民经济增长目标层层解构为行业产值、职业工种构成及对应的合格学历门槛，自上而下地计算出劳动力市场的技能缺口，并以此作为固定约束指标反推国家各级各类教育系统（初等、中等、中职、高职与高等教育）的招生配额、专业结构与基建投资规模。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]
 
 > [!method-scope] 方法范围
 > - **研究对象** 宏观国民经济产业结构、行业劳动力总量、职业技术系数矩阵以及各级各类教育系统的学额供给链。
@@ -66,7 +68,7 @@ updated: 2026-10-30
 > - **[[Unit of Analysis|分析单位]]** 国家、跨国区域联盟（如 [[OECD]] [[Mediterranean Regional Project|地中海区域项目]] MRP、[[Alliance for Progress|争取进步同盟]]框架下 OECD 输出阿根廷项目）或省级宏观行政区划。
 > - **输出形式** 多年期教育扩张指标表、专业招生计划指导目录、师资培养配额及教育财政资本性支出预算方案。
 
-> [!citation-card] 经合组织早期人力规划的技术官僚属性与五年计划模仿
+> [!citation-card] 经合组织早期人力规划的技术官僚属性与五年计划[[Mimesis|模仿]]
 > 在这一重新定位的浪潮中，该组织投入了大量资源来开发教育统计数据，并利用控制论和[[Human Capital Theory\|人力资本理论]]，探索如何通过更有效的规划来优化教育。经合组织在 20 世纪 60 年代至 70 年代初的人力规划呈现出相对技术官僚化的特征，模仿了共产主义阵营的多年度五年计划模式，极度专注于对劳动力市场需求的精确预测。随着时间推移，指标乃至基准的开发逐步形成了其自身的独立生命力。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]
 >
 > *In the wake of this repositioning, the organisation poured considerable resources into developing [[EdStats|education statistics]] and figuring out how education could be optimised by utilizing more effective planning, drawing on cybernetics and human capital theory (Popkewitz 2022). Mimicking the multi-year plans of the communist world, the OECD’s manpower planning in the 1960s and early 1970s was relatively technocratic and preoccupied with forecasting labour market needs. Over time, the development of indicators, and eventually benchmarks, took on a life of their own.*
@@ -137,7 +139,7 @@ ightarrow$ 学历资质构成。假定在各环节比例保持技术外生稳定
 > [!method-limits] 方法局限
 > - **固定技术系数的机械预设破产** 彻底无视技术进步对劳动生产率的非线性冲击，亦无视劳动力市场中的“价格替代效应”与“工作搜寻匹配弹性”。
 > - **预测误差的级数放大** 经济产出、生产率、职业比重、学历对应四层预测误差逐层累积，导致 10 年以上远期预测结果严重偏离实际，极易造成大批结构性失业或专业人才断层。
-> - **助长学位通胀与过度教育** 规划部门往往机械将职业资格对标更高文凭，诱发全社会的学历逐顶竞赛（Diploma Disease）。
+> - **助长学位通胀与[[Overeducation|过度教育]]** 规划部门往往机械将职业资格对标更高文凭，诱发全社会的学历逐顶竞赛（Diploma Disease）。
 
 ---
 

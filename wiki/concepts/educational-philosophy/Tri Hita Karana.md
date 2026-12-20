@@ -8,7 +8,7 @@ aliases:
 summary: "源自印度尼西亚巴厘岛原住民传统与印度教哲学交融的本土智慧哲学构念，强调神圣精神（Parahyangan）、社群人际（Pawongan）与自然生态（Palemahan）三者维系整体平衡与互惠共生；在比较教育与去殖民视野中，作为根植地方关怀伦理与社群互依的替代性认知系统，抵抗新自由主义高教的功利竞争与工具理性"
 type: concept
 domain: "educational-philosophy"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Papuan Social Ecology]]"
   - "[[Buen Vivir]]"
+  - "[[Overeducation]]"
   - "[[Instrumental Rationality]]"
   - "[[Alienation]]"
   - "[[Paradigm]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-12-08
 ---
 
 > [!feature] 核心要素
-> - **神圣精神维度的调谐（Parahyangan）** 保持对宇宙神圣秩序与超越性价值的崇敬反思，防止世俗化教育过度沦为技术理性与利己计算的工具。
+> - **神圣精神维度的调谐（Parahyangan）** 保持对宇宙神圣秩序与超越性价值的崇敬反思，防止世俗化[[Overeducation|教育过度]]沦为技术理性与利己计算的工具。
 > - **社群人际维度的互助（Pawongan）** 强调在村社与学术共同体内部维持相互尊重、仁慈关照与连带互惠的人际生态。
 > - **自然生态维度的守护（Palemahan）** 将土地、水体与生物视为需要悉心呵护与协调平衡的生命之源，反对无度开采与破坏自然承载力。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, p. 10)]]
 

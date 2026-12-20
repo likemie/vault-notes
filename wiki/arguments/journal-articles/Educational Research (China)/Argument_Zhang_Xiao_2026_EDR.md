@@ -27,27 +27,26 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Educational Affordances]]"
   - "[[Ontology]]"
-  - "[[Discipline-Based Theory]]"
   - "[[PISA Creative Thinking]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Student Attitude]]"
   - "[[Critical Thinking]]"
   - "[[Professional Interest]]"
-  - "[[Serialization]]"
   - "[[Problem Solving]]"
-  - "[[Engineering Mindset]]"
   - "[[Causality]]"
   - "[[Divergent Thinking]]"
   - "[[Problem Finding]]"
-  - "[[Typicality]]"
   - "[[Reflexivity]]"
   - "[[Domain Specificity]]"
+  - "[[Typicality]]"
+  - "[[Neurodiversity]]"
   - "[[Innovation Ecosystem]]"
-  - "[[Alienation]]"
+  - "[[Engineering Mindset]]"
 related_theories:
   - "[[Four-C Model of Creativity]]"
   - "[[Situative Perspective]]"
   - "[[Five A's Framework of Creativity]]"
+  - "[[Investment Theory of Creativity]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Cohort Study]]"
@@ -73,7 +72,7 @@ title: "Argument_Zhang_Xiao_2026_EDR"
 argument_key: "Argument_Zhang_Xiao_2026_EDR"
 argument_display_title: "重构创新人才早期培养的观念基础——以创新素养观为分析视角"
 argument_kind: "journal-article"
-argument_related_count: 35
+argument_related_count: 34
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -118,7 +117,7 @@ issuing_organization: ""
 > |---|---|
 > | **哲学与概念辨析** | 借用哲学层面实体思维与实践思维的本体论区分（孙美堂, 2003），界定[[Creative Literacy\|创新素养]]的教育学内涵并剖析既有观念预设的解释边界。 |
 > | **实践与政策文本考察** | 选取全国创新教育研究与实验（1999）、人大附中与高中学校培养模式（高江涛, 2020; 朱越, 2025; 庄小凤和倪志刚, 2018; 谢永红, 2023），以及山东省与广东省教育厅发布的政策文件（山东省教育厅, 2021; 广东省教育厅, 2024），归纳行动逻辑。 |
-> | **跨[[Discipline-Based Theory\|学科理论]]综合与实证互证** | 整合认知科学、创造力系统理论与神经多样性研究（Vasquez et al., 2021），并结合[[Torrance Tests of Creative Thinking\|托兰斯创造性思维测验]]（Torrance Tests of Creative Thinking, TTCT）50 年追踪研究（Runco et al., 2010）与[[PISA Creative Thinking\|国际学生评估项目（Programme for International Student Assessment, PISA）2022 年创新思维测评]]框架进行印证。 |
+> | **跨学科理论综合与实证互证** | 整合认知科学、创造力系统理论与神经多样性研究（Vasquez et al., 2021），并结合[[Torrance Tests of Creative Thinking\|托兰斯创造性思维测验]]（Torrance Tests of Creative Thinking, TTCT）50 年追踪研究（Runco et al., 2010）与[[PISA Creative Thinking\|国际学生评估项目（Programme for International Student Assessment, PISA）2022 年创新思维测评]]框架进行印证。 |
 
 ---
 
@@ -144,14 +143,14 @@ issuing_organization: ""
 > - **学校早期发现与培养实验（高江涛, 2020）** 主张中学阶段主要接受创新精神与创新能力培养，概括为创新人才等于创新人格加创新思维，而创新成果多产生于大学期间或毕业以后；素养结构划分为内驱力、创新人格、知识技能和创新思维 4 个维度，细化为志向与责任、兴趣、坚韧、知识基础、流畅性、灵活性等 8 项指标。
 > - **高中阶段双轮模型探索（朱越, 2025）** 基于创新思维和创新人格两大维度构建心智模型，将高中阶段目标定位于完成基础教育、夯实基础知识、初步确定专业方向并引导创新思维生成。
 > - **中小学系统培养探索（庄小凤和倪志刚, 2018; 谢永红, 2023）** 主张只有具备创新素养的人才会产生创新行为，高中阶段重点培养作为基础的创新人格与源于扎实基础知识的创新能力，或强调涵养创新精神、品质、思维、能力与人格等[[21st Century Skills and Competencies Discourse|核心素养]]。
-> - **[[Shandong Opinion on Creative Literacy Cultivation 2021|山东省《关于加强新时代学生创新素养培育体系建设的意见》（2021）]]** 将创新素养划分为创新人格（意识、情感[[Student Attitude|态度]]、动机意志、信念使命与价值取向）、创新思维（发散、聚合、逆向、直觉、辩证、[[Critical Thinking|批判性思维]]）和创新实践（付诸实施的能力与知行合一精神）三大维度；规定学前、小学、初中、高中分别侧重创新兴趣、创新意识、创新思维习惯与创新[[Professional Interest|志趣]]，而将创新实践能力发展指向高等教育阶段（山东省教育厅, 2021）。
-> - **[[Guangdong Compulsory Education Innovation Curriculum Guidelines 2024|广东省《义务教育阶段学校创新教育课程指导纲要（试行）》（2024）]]** 将创新素养划分为创新意识、创新思维、创新能力、创新人格四维度，细化为创新兴趣、基础知识、突破常规思维、独立思考、敏锐洞察力、想象力、分析解决问题、交流合作、创新责任感与使命感及利他精神等近 20 项指标，并围绕 4–7 年级分维度、分年级设计课程目标（广东省教育厅, 2024）。
+> - **山东省《关于加强新时代学生创新素养培育体系建设的意见》（2021）** 将创新素养划分为创新人格（意识、情感[[Student Attitude|态度]]、动机意志、信念使命与价值取向）、创新思维（发散、聚合、逆向、直觉、辩证、[[Critical Thinking|批判性思维]]）和创新实践（付诸实施的能力与知行合一精神）三大维度；规定学前、小学、初中、高中分别侧重创新兴趣、创新意识、创新思维习惯与创新[[Professional Interest|志趣]]，而将创新实践能力发展指向高等教育阶段（山东省教育厅, 2021）。
+> - **广东省《义务教育阶段学校创新教育课程指导纲要（试行）》（2024）** 将创新素养划分为创新意识、创新思维、创新能力、创新人格四维度，细化为创新兴趣、基础知识、突破常规思维、独立思考、敏锐洞察力、想象力、分析解决问题、交流合作、创新责任感与使命感及利他精神等近 20 项指标，并围绕 4–7 年级分维度、分年级设计课程目标（广东省教育厅, 2024）。
 
 > [!sub-claim] 2. 把素养当成独立实体会割裂日常学习与创新
 
 > [!chain-link] 实体取向创新素养观如何导出学习与创新的割裂
 > - **本体论预设** 以实体思维将创新素养设定为先于认识和实践活动、具有固有稳定质的绝对本体（孙美堂, 2003），将环境规定为外因、心理结构规定为内因（林崇德, 2021）。
-> - **工程化拆解** 把原本整体性的素养还原为可分离的认知与人格指标清单，并按学段和年级作线性、[[Serialization|序列化]]装配。
+> - **工程化拆解** 把原本整体性的素养还原为可分离的认知与人格指标清单，并按学段和年级作线性、序列化装配。
 > - **实践后置安排** 将基础教育窄化为知识积累与素养储备期，把创新实践安排在基础奠定之后，即便进入学校也多作为常规教学之外的专项课程或特色活动。
 > - **日常学习去创新化** 学生在日常课堂中提出问题、重组知识、生成新理解与表达新意义的探索活动被排除在真正的创新之外，学习过程自身的创新潜能遭到遮蔽。
 
@@ -178,7 +177,7 @@ issuing_organization: ""
 > [!feature] 实践取向创新素养观的三大核心特征
 > - **具身行动（Embodied Action）** 创新素养依附于具体行动展开，在主体感知问题与需求、借助工具材料作用于对象、调动经验与社会资源并表达意义的过程中被调用、重组与显现。
 > - **情境涉入（Situated Engagement）** 创新素养始终内嵌于具体任务、领域知识、工具资源、社会互动与文化规范中，既是个人特征、认知能力与社会环境特定组态的行动表现（Amabile, 1983），也承载着个体既往经验与兴趣关切的历史维度。
-> - **生成涌现（Generative Emergence）** 创新素养经由问题遭遇、意义重构、方案试探、失败修正与成果表达逐步生成并以整体形态[[Emergence|涌现]]，具有生态复杂性与自组织特征，难以用[[Engineering Mindset|工程思维]]线性再制（刘云杉, 2025）。
+> - **生成涌现（Generative Emergence）** 创新素养经由问题遭遇、意义重构、方案试探、失败修正与成果表达逐步生成并以整体形态[[Emergence|涌现]]，具有生态复杂性与自组织特征，难以用工程思维线性再制（刘云杉, 2025）。
 
 > [!tension] 实体取向 vs 实践取向创新素养观的范式对立
 > - **实体取向（蓝方）** 将创新素养视为先于实践、超时空的固定心理实体，与创新实践呈先后线性[[Causality|因果关系]]；主张通过要素拆解与前置训练实现先学会创新而后再创新。
@@ -208,7 +207,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四　早期培养应以做促学、融通学科并包容个体差异
-> 将实践取向创新素养观转化为可操作的教学与课程制度，需以用贯通学与创、推动领域一般性与[[Typicality|特殊性]]双向迁移并营造支持涌现的育人生态。
+> 将实践取向创新素养观转化为可操作的教学与课程制度，需以用贯通学与创、推动领域一般性与特殊性双向迁移并营造支持涌现的育人生态。
 
 > [!sub-claim] 1. 通过动手应用把学习与创造联结起来
 
@@ -220,14 +219,14 @@ issuing_organization: ""
 
 > [!tension] 创新素养属性之争：领域一般性 vs [[Domain Specificity|领域特殊性]]
 > - **领域一般性立场（蓝方）** 强调问题意识、开放探究精神、批判反思与合作沟通等跨学科共性品质能够支撑多种创新实践。
-> - **领域特殊性立场（红方）** 强调创新核心要素随由符号、规则与程序构成的文化知识体系而异（Kaufman, 2016）；近年理论与实证论争结论逐步倾向领域特殊性（Baer, 2022）。
+> - **领域[[Typicality|特殊性]]立场（红方）** 强调创新核心要素随由符号、规则与程序构成的文化知识体系而异（Kaufman, 2016）；近年理论与实证论争结论逐步倾向领域特殊性（Baer, 2022）。
 
 > [!proc] 领域一般性与领域特殊性的三步融合路径
 > 1. **筑牢通用能力基础** 培育问题发现意识、开放探究精神、批判反思、联想迁移、合作沟通与持续改进等跨学科共性品质。
 > 2. **依托学科实践承载** 立足各学科特有的符号规则、思维方式与行动逻辑，以符合学段特点的学科实践培育领域特殊性素养（张良和安桂清, 2025）。
 > 3. **开展跨学科双向迁移** 将通用素养置入具体学科任务中具象化表达，并依托跨学科综合学习任务推动学科典型思维的跨域迁移与重组。
 
-> [!sub-claim] 3. 尊重神经多样性以替代过早筛选的掐尖做法
+> [!sub-claim] 3. 尊重[[Neurodiversity|神经多样性]]以替代过早筛选的掐尖做法
 
 > [!feature] 支持涌现的早期培养生态三支柱
 > - **营造开放包容的[[Innovation Ecosystem|创新生态]]** 基于[[Neurodiversity|神经多样性]]（neurodiversity）理论，人类神经系统自然变异决定了注意、感知、记忆与语言功能呈差异化分布，创新潜能的激发取决于个体特质与社会文化环境的适切关系（Vasquez et al., 2021）；应避免单一标准前置筛选，鼓励试错探索与个性化表达。
@@ -235,7 +234,7 @@ issuing_organization: ""
 > - **提升培养路径的选择性与个性化** 构建厚基础、宽选择的课程体系（公钦正和秦惠民, 2025），尊重智能优势与兴趣偏好，并以动态反馈机制持续识别学生创新素养生长点。
 
 > [!implication]- 对掐尖式早期培养模式的制度警示
-> 若沿用预设化、线性化的工程思维，教育实践易催生以统一指标开展前置识别、提前分层与定向筛选的掐尖式路径，不仅过早将少数学生剥离群体并造成标签化封闭培养，也使多数学生潜能因缺乏适切环境而未能被看见与激活。
+> 若沿用预设化、线性化的[[Engineering Mindset|工程思维]]，教育实践易催生以统一指标开展前置识别、提前分层与定向筛选的掐尖式路径，不仅过早将少数学生剥离群体并造成标签化封闭培养，也使多数学生潜能因缺乏适切环境而未能被看见与激活。
 
 ---
 

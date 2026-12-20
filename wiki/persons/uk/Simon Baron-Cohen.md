@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Social Sensitivity]]"
   - "[[Collective Intelligence]]"
   - "[[Convergent and Discriminant Validity]]"
+  - "[[Neurodiversity]]"
   - "[[Inclusive Education]]"
   - "[[Research Utilization]]"
   - "[[Operationalization]]"
@@ -41,7 +42,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -77,7 +78,7 @@ updated: 2026-11-15
 ---
 
 > [!claim] 核心思想
-> 西蒙·巴伦-科恩（Simon Baron-Cohen）主张，理解他人心理状态（心智化能力）是正常社会认知与协调的核心，其缺失则构成自闭症谱系障碍的认知根基。他以行为测量工具RMET捕捉这一能力的个体差异，并以实证证明它在性别、神经多样性与群体绩效研究中具有广泛预测效力。该工具在团队科学研究中被Woolley et al. 采用，证实团队平均[[Social Sensitivity|社会敏感度]]与[[Collective Intelligence|集体智慧]] $c$ 因子显著正相关（$r = 0.26, p = 0.002$）。
+> 西蒙·巴伦-科恩（Simon Baron-Cohen）主张，理解他人心理状态（心智化能力）是正常社会认知与协调的核心，其缺失则构成自闭症谱系障碍的认知根基。他以行为测量工具RMET捕捉这一能力的个体差异，并以实证证明它在性别、[[Neurodiversity|神经多样性]]与群体绩效研究中具有广泛预测效力。该工具在团队科学研究中被Woolley et al. 采用，证实团队平均[[Social Sensitivity|社会敏感度]]与[[Collective Intelligence|集体智慧]] $c$ 因子显著正相关（$r = 0.26, p = 0.002$）。
 
 ---
 

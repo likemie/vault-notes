@@ -9,7 +9,7 @@ aliases:
 summary: "战后发展中国家通过关税与外汇保护扶持本土工业体系的宏观发展模式；在教育领域诱发了拉美1960年代中高等教育超常规大扩张，但因其依附性与精英偏向，导致基础初等识字停滞与结构性倒金字塔断裂"
 type: concept
 domain: "comparative-education"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,6 +21,7 @@ tags:
   - educational-expansion
   - industrialization
 related_concepts:
+  - "[[Overeducation]]"
   - "[[Washington Consensus]]"
   - "[[Neoliberalism]]"
   - "[[Structural Adjustment Programs]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -63,7 +64,7 @@ updated: 2026-11-19
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向宏观经济积累体制（贸易保护与本土制造业扶持）与国家教育体系层级结构重塑之间的结构性对应机制。
-> - **用途** 帮助比较教育学研究者解释发展中国家在战后早期工业化阶段为何普遍出现中高等教育过度扩张，以及为何教育规模增长未能转化为社会平等，反而加剧了双轨阶级分化。
+> - **用途** 帮助比较教育学研究者解释发展中国家在战后早期工业化阶段为何普遍出现中高等[[Overeducation|教育过度]]扩张，以及为何教育规模增长未能转化为社会平等，反而加剧了双轨阶级分化。
 > - **边界** 解释力主要集中于内向型工业化时期的国家资本主义体制，不适合解释 1980 年代后[[Washington Consensus|华盛顿共识]]主导下的外向型[[Neoliberalism|新自由主义]]出口经济或全球离散产业链。
 
 > [!citation-card] 拉美工业化初期的超常规教育大扩张

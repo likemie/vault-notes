@@ -8,7 +8,7 @@ aliases:
 summary: "由沃勒斯坦创立的历史社会学宏观理论，将全球资本主义组织为中心、半边缘和边缘三层分工结构，为比较教育学打破方法论民族主义、揭示跨国教育依附链条与国际援助政治经济学提供了核心批判范式。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 58
+theory_related_count: 59
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[Transnational Education]]"
   - "[[Methodological Nationalism]]"
+  - "[[Overeducation]]"
   - "[[Geopolitics of Knowledge]]"
   - "[[International Education]]"
   - "[[Discourse]]"
@@ -84,14 +85,14 @@ related_arguments:
 confidence: high
 status: completed
 created: '2026-05-12'
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
 
 > [!theory-position] 理论定位
 > - **解释对象** 解释自 16 世纪以来现代资本主义世界经济体的整体结构、不平等交换机制与长时段周期演化，并在比较教育领域揭示全球教育扩张、国际援助贷款、学术出版垄断与[[Transnational Education|跨国教育]]依附链条的政治经济学根源。
-> - **理论问题** 回应[[Modernization Theory|现代化理论]]、[[Structural Functionalism|结构功能主义]]与[[Human Capital Theory|人力资本理论]]将民族国家视作孤立自足发展容器的“[[Methodological Nationalism|方法论民族主义]]”盲区，解释为何边缘国家的教育扩张与外部改革屡屡伴随文凭贬值、过度教育与既有分层固化。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 104–106)]]; [[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 152–153)]]
+> - **理论问题** 回应[[Modernization Theory|现代化理论]]、[[Structural Functionalism|结构功能主义]]与[[Human Capital Theory|人力资本理论]]将民族国家视作孤立自足发展容器的“[[Methodological Nationalism|方法论民族主义]]”盲区，解释为何边缘国家的教育扩张与外部改革屡屡伴随文凭贬值、[[Overeducation|过度教育]]与既有分层固化。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 104–106)]]; [[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 152–153)]]
 > - **理论类型** 历史社会学宏观解释理论与政治经济学批判[[Analytic Framework|分析框架]]。
 > - **知识位置** 植根于历史社会学、拉美[[Dependency Theory|依附理论]]与法国年鉴学派长时段史学传统；在比较教育学中与新制度主义[[World Society Theory|世界社会理论]]（[[Stanford School|斯坦福学派]]）构成核心理论对照，并与“[[Dialectic of the Global and the Local|全球与本土的辩证法]]”及[[Geopolitics of Knowledge|知识地缘政治]]研究紧密衔接。
 

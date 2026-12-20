@@ -9,7 +9,7 @@ aliases:
 summary: "历史制度主义微观博弈核心概念；打破传统制度分析将规则遵从视为外生常数的假定，将行动者的短期遵从行为与长期制度诉求脱钩，揭示行动者如何利用解释与执行裁量缝隙进行蛰伏合规、违规套利或相机倒戈的策略机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 20
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,6 +25,9 @@ related_concepts:
   - "[[Symbionts]]"
   - "[[Opportunists]]"
   - "[[Insurrectionaries]]"
+  - "[[Institutional Maintenance]]"
+  - "[[Organized Scientific Research]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Positivism]]"
   - "[[Falsification]]"
   - "[[Causality]]"
@@ -32,7 +35,7 @@ related_concepts:
   - "[[Institutional Layering]]"
   - "[[Institutional Drift]]"
   - "[[Institutional Competition]]"
-  - "[[Organized Scientific Research]]"
+  - "[[Champ]]"
 related_theories:
   - "[[Historical Institutionalism]]"
   - "[[Theory of Gradual Institutional Change]]"
@@ -101,7 +104,7 @@ updated: 2026-12-21
 
 ---
 
-> [!concept-proposition] 命题一｜遵从行为与制度维系意图的脱钩推导出四类非对称微观博弈角色
+> [!concept-proposition] 命题一｜遵从行为与[[Institutional Maintenance|制度维系]]意图的脱钩推导出四类非对称微观博弈角色
 > **微观能动性与类型学脱钩** 阐明长短期双维脱钩如何打破黑白二元划分，确立行动者策略角色的理论根基。
 
 > [!claim] [[James Mahoney|Mahoney, J.]] & [[Kathleen Thelen|Thelen, K.]]
@@ -125,9 +128,9 @@ updated: 2026-12-21
 > - **策略性利用合法文本** 肯尼亚政客与掮客表面上极力捍卫由殖民时代遗留的正式土地产权登记制度，但在实践中故意利用登记官僚的执法裁量权伪造地契、侵占公地（[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney & Thelen, 2009, pp. 24–25]]）。
 > - **阻挠修补放任漂移** 该群体作为[[Symbionts|寄生型共生者]]，极力阻挠议会对登记漏洞进行立法修补，导致原本旨在保护产权的正式法律最终退化为合法掠夺土地的护身符。
 
-> [!case] 经验案例三：中国高校有组织科研中的隐蔽合规与目标博弈（黄亚婷和潘仁同案例）
-> - **三重压力下的隐蔽合规** 在高校[[Organized Scientific Research|有组织科研]]嵌入国家战略科技力量体系的过程中，面对功能、政治与社会三重制度压力，行动者普遍采取隐蔽且看似合规的策略性行为开展目标博弈，具体分化为指标化参与（将攻关任务拆解为稳妥发表任务）、“悬浮”式适应（回避长周期应用转而生产快发理论成果）与防守型应对（在成果署名分割下互相防备创新构想）。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 114–115)]]
-> - **制度目标的悄然置换** 表面项目与经费指标连年攀升，实质原始突破却被置换为“总结式突破”与浅层外观翻新，在形式合规下消解了战略支撑与人才涵育的双重制度意图。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 115–116)]]
+> [!case] 经验案例三：中国[[Organized Scientific Research|高校有组织科研]]中的隐蔽合规与目标博弈（黄亚婷和潘仁同案例）
+> - **三重压力下的隐蔽合规** 在高校[[Organized Scientific Research|有组织科研]]嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]的过程中，面对功能、政治与社会三重制度压力，行动者普遍采取隐蔽且看似合规的策略性行为开展目标博弈，具体分化为指标化参与（将攻关任务拆解为稳妥发表任务）、悬浮式适应（回避长周期应用转而生产快发理论成果）与防守型应对（在成果署名分割下互相防备创新构想）。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 114–115)]]
+> - **制度目标的悄然置换** 表面项目与经费指标连年攀升，实质原始突破却被置换为总结式突破与浅层外观翻新，在形式合规下消解了战略支撑与人才涵育的双重制度意图。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 115–116)]]
 
 ---
 
@@ -148,10 +151,10 @@ updated: 2026-12-21
 > | [[Rule Ambiguity]] | 概念 | 规则内生模糊性为策略性遵从提供了可资操弄的操作软肋。 |
 > | [[Subversives]] | 概念 | 颠覆者策略性选择模范合规以掩护边缘[[Institutional Layering\|制度层叠]]。 |
 > | [[Symbionts]] | 概念 | 共生者策略性违规套利并阻挠规则更新以驱动[[Institutional Drift\|制度漂移]]。 |
-> | [[Institutional Competition]] | 概念 | 高校有组织科研目标博弈中的指标化、“悬浮”式与防守型应对是策略性遵从在科研治理场域的经验形态。 |
+> | [[Institutional Competition]] | 概念 | 高校有组织科研目标博弈中的指标化、悬浮式与防守型应对是策略性遵从在科研治理[[Champ\|场域]]的经验形态。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney and Thelen (2009)]] — 将遵从界定为经验政治变量，通过短期遵从行为与长期制度偏好的脱钩推导出四类微观变革行动者（pp. 10–11, 22–32）。
-> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026, pp. 114–116)]] — 揭示高校有组织科研在多重制度压力下诱发的指标化、“悬浮”式与防守型隐蔽合规行为，呈现策略性遵从如何在表面合规中悄然置换制度目标。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026, pp. 114–116)]] — 揭示高校有组织科研在多重制度压力下诱发的指标化、悬浮式与防守型隐蔽合规行为，呈现策略性遵从如何在表面合规中悄然置换制度目标。

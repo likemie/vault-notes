@@ -162,6 +162,8 @@
     "Abdurrahman, 2017": "Abdurrahman, 2017",
     "Abe (1987)": "Abe, 1987",
     "Abe, 1987": "Abe, 1987",
+    "Abel & Deitz (2014)": "Abel & Deitz, 2014",
+    "Abel & Deitz, 2014": "Abel & Deitz, 2014",
     "Abell (2000)": "Abell, 2000",
     "Abell, 2000": "Abell, 2000",
     "Abels & Bode (2022)": "Abels & Bode, 2022",
@@ -377,7 +379,9 @@
     "Ager, 2005": "Ager, 2005",
     "Aghion & Howitt (1992)": "Aghion & Howitt, 1992",
     "Aghion & Howitt, 1992": "Aghion & Howitt, 1992",
+    "Aghion et al. (2009)": "Aghion et al., 2009",
     "Aghion et al. (2015)": "Aghion et al., 2015",
+    "Aghion et al., 2009": "Aghion et al., 2009",
     "Aghion et al., 2015": "Aghion et al., 2015",
     "Agneta Hult & Christina Segerholm (2016)": "Agneta Hult & Christina Segerholm, 2016",
     "Agneta Hult & Christina Segerholm, 2016": "Agneta Hult & Christina Segerholm, 2016",
@@ -2590,6 +2594,7 @@
     "Becker (1986)": "Becker, 1986",
     "Becker (1989)": "Becker, 1989",
     "Becker (1990)": "Becker, 1990",
+    "Becker (1993)": "Becker, 1993",
     "Becker (2002)": "Becker, 2002",
     "Becker (2006)": "Becker, 2006",
     "Becker et al. (2004)": "Becker et al., 2004",
@@ -2601,6 +2606,7 @@
     "Becker, 1986": "Becker, 1986",
     "Becker, 1989": "Becker, 1989",
     "Becker, 1990": "Becker, 1990",
+    "Becker, 1993": "Becker, 1993",
     "Becker, 2002": "Becker, 2002",
     "Becker, 2006": "Becker, 2006",
     "Beckert (2013)": "Beckert, 2013",
@@ -6427,6 +6433,8 @@
     "Compton, 2005": "Compton, 2005",
     "Conard (1992)": "Conard, 1992",
     "Conard, 1992": "Conard, 1992",
+    "Conceição (2021)": "Conceição, 2021",
+    "Conceição, 2021": "Conceição, 2021",
     "Conceptual use... or as Weiss (1980)": "Conceptual use... or as Weiss, 1980",
     "Conceptual use... or as Weiss, 1980": "Conceptual use... or as Weiss, 1980",
     "Condron (2008)": "Condron, 2008",
@@ -7278,11 +7286,13 @@
     "Darling-Hammond & Youngs (2002)": "Darling-Hammond & Youngs, 2002",
     "Darling-Hammond & Youngs, 2002": "Darling-Hammond & Youngs, 2002",
     "Darling-Hammond (1995)": "Darling-Hammond, 1995",
+    "Darling-Hammond (2000)": "Darling-Hammond, 2000",
     "Darling-Hammond (2004)": "Darling-Hammond, 2004",
     "Darling-Hammond (2010)": "Darling-Hammond, 2010",
     "Darling-Hammond (2012)": "Darling-Hammond, 2012",
     "Darling-Hammond (2013)": "Darling-Hammond, 2013",
     "Darling-Hammond, 1995": "Darling-Hammond, 1995",
+    "Darling-Hammond, 2000": "Darling-Hammond, 2000",
     "Darling-Hammond, 2004": "Darling-Hammond, 2004",
     "Darling-Hammond, 2010": "Darling-Hammond, 2010",
     "Darling-Hammond, 2012": "Darling-Hammond, 2012",
@@ -10370,6 +10380,7 @@
     "Freeman (1978)": "Freeman, 1978",
     "Freeman (1984)": "Freeman, 1984",
     "Freeman (1987)": "Freeman, 1987",
+    "Freeman (1991)": "Freeman, 1991",
     "Freeman (2002)": "Freeman, 2002",
     "Freeman (2003)": "Freeman, 2003",
     "Freeman et al. (2013)": "Freeman et al., 2013",
@@ -10380,6 +10391,7 @@
     "Freeman, 1978": "Freeman, 1978",
     "Freeman, 1984": "Freeman, 1984",
     "Freeman, 1987": "Freeman, 1987",
+    "Freeman, 1991": "Freeman, 1991",
     "Freeman, 2002": "Freeman, 2002",
     "Freeman, 2003": "Freeman, 2003",
     "Freet (2016)": "Freet, 2016",
@@ -12947,6 +12959,8 @@
     "Hartmann et al., 2016": "Hartmann et al., 2016",
     "Hartmann, 2012": "Hartmann, 2012",
     "Hartmann, 2021": "Hartmann, 2021",
+    "Hartog (2000)": "Hartog, 2000",
+    "Hartog, 2000": "Hartog, 2000",
     "Hartong (2012)": "Hartong, 2012",
     "Hartong (2019)": "Hartong, 2019",
     "Hartong, 2012": "Hartong, 2012",
@@ -15401,6 +15415,8 @@
     "Johnstone, 2019": "Johnstone, 2019",
     "Joinson et al. (2009)": "Joinson et al., 2009",
     "Joinson et al., 2009": "Joinson et al., 2009",
+    "Joint Research Centre (2008)": "Joint Research Centre, 2008",
+    "Joint Research Centre, 2008": "Joint Research Centre, 2008",
     "Jon Elster (1989)": "Jon Elster, 1989",
     "Jon Elster, 1989": "Jon Elster, 1989",
     "Jon Kleinberg (1999)": "Jon Kleinberg, 1999",
@@ -15443,7 +15459,9 @@
     "Jones (2020a)": "Jones, 2020a",
     "Jones (2020b)": "Jones, 2020b",
     "Jones et al. (2008)": "Jones et al., 2008",
+    "Jones et al. (2025)": "Jones et al., 2025",
     "Jones et al., 2008": "Jones et al., 2008",
+    "Jones et al., 2025": "Jones et al., 2025",
     "Jones, 1967": "Jones, 1967",
     "Jones, 1971": "Jones, 1971",
     "Jones, 1979": "Jones, 1979",
@@ -15729,6 +15747,8 @@
     "Kamin, 1991": "Kamin, 1991",
     "Kammerer et al. (2015)": "Kammerer et al., 2015",
     "Kammerer et al., 2015": "Kammerer et al., 2015",
+    "Kampelmann & Rycx (2012)": "Kampelmann & Rycx, 2012",
+    "Kampelmann & Rycx, 2012": "Kampelmann & Rycx, 2012",
     "Kampfe et al. (2011)": "Kampfe et al., 2011",
     "Kampfe et al., 2011": "Kampfe et al., 2011",
     "Kanadli (2016)": "Kanadli, 2016",
@@ -20317,6 +20337,8 @@
     "McGregor, 2013": "McGregor, 2013",
     "McGrew (2020)": "McGrew, 2020",
     "McGrew, 2020": "McGrew, 2020",
+    "McGuinness (2006)": "McGuinness, 2006",
+    "McGuinness, 2006": "McGuinness, 2006",
     "McGuire & Jackson (2018)": "McGuire & Jackson, 2018",
     "McGuire & Jackson, 2018": "McGuire & Jackson, 2018",
     "McGuire (2012)": "McGuire, 2012",
@@ -21499,6 +21521,8 @@
     "Moutinho, 2007": "Moutinho, 2007",
     "Mowery & Hodges (1998)": "Mowery & Hodges, 1998",
     "Mowery & Hodges, 1998": "Mowery & Hodges, 1998",
+    "Mowery & Rosenberg (1999)": "Mowery & Rosenberg, 1999",
+    "Mowery & Rosenberg, 1999": "Mowery & Rosenberg, 1999",
     "Mowery & Sampat (2004)": "Mowery & Sampat, 2004",
     "Mowery & Sampat, 2004": "Mowery & Sampat, 2004",
     "Mowery et al. (2004)": "Mowery et al., 2004",
@@ -24738,6 +24762,8 @@
     "Quinn et al., 1999": "Quinn et al., 1999",
     "Quintana et al. (2004)": "Quintana et al., 2004",
     "Quintana et al., 2004": "Quintana et al., 2004",
+    "Quintini (2011)": "Quintini, 2011",
+    "Quintini, 2011": "Quintini, 2011",
     "Quist (2002)": "Quist, 2002",
     "Quist, 2002": "Quist, 2002",
     "Quílez-Robres et al. (2021)": "Quílez-Robres et al., 2021",
@@ -25736,6 +25762,8 @@
     "Robson et al., 2023": "Robson et al., 2023",
     "Robson, 1993": "Robson, 1993",
     "Robson, 2002": "Robson, 2002",
+    "Robst (2007)": "Robst, 2007",
+    "Robst, 2007": "Robst, 2007",
     "Roby (1995)": "Roby, 1995",
     "Roby, 1995": "Roby, 1995",
     "Roche (2022)": "Roche, 2022",
@@ -26167,6 +26195,8 @@
     "Ruddock, 1981": "Ruddock, 1981",
     "Rudestam & Newton (2014)": "Rudestam & Newton, 2014",
     "Rudestam & Newton, 2014": "Rudestam & Newton, 2014",
+    "Rudolph (2021)": "Rudolph, 2021",
+    "Rudolph, 2021": "Rudolph, 2021",
     "Rudyak (2021)": "Rudyak, 2021",
     "Rudyak, 2021": "Rudyak, 2021",
     "Rueda (2012)": "Rueda, 2012",
@@ -26622,6 +26652,8 @@
     "Samuel R. Lucas (2001)": "Samuel R. Lucas, 2001",
     "Samuel R. Lucas, 2001": "Samuel R. Lucas, 2001",
     "Samuel, 2026": "Samuel, 2026",
+    "Samuelson & Nordhaus (2010)": "Samuelson & Nordhaus, 2010",
+    "Samuelson & Nordhaus, 2010": "Samuelson & Nordhaus, 2010",
     "San & Kis (2018)": "San & Kis, 2018",
     "San & Kis, 2018": "San & Kis, 2018",
     "Sanches (2015)": "Sanches, 2015",
@@ -30031,7 +30063,9 @@
     "Teese (2014)": "Teese, 2014",
     "Teese, 2000": "Teese, 2000",
     "Teese, 2014": "Teese, 2014",
+    "Teichler (2007)": "Teichler, 2007",
     "Teichler (2011)": "Teichler, 2011",
+    "Teichler, 2007": "Teichler, 2007",
     "Teichler, 2011": "Teichler, 2011",
     "Teichler, 2011a": "Teichler, 2011",
     "Teig (2022)": "Teig, 2022",
@@ -30780,8 +30814,14 @@
     "Trout et al. (2008)": "Trout et al., 2008",
     "Trout et al., 2008": "Trout et al., 2008",
     "Trout, 2003": "Trout, 2003",
+    "Trow (1973)": "Trow, 1973",
     "Trow (1976)": "Trow, 1976",
+    "Trow (2001)": "Trow, 2001",
+    "Trow (2005)": "Trow, 2005",
+    "Trow, 1973": "Trow, 1973",
     "Trow, 1976": "Trow, 1976",
+    "Trow, 2001": "Trow, 2001",
+    "Trow, 2005": "Trow, 2005",
     "Trowbridge (1984)": "Trowbridge, 1984",
     "Trowbridge, 1984": "Trowbridge, 1984",
     "Troy D. Sadler (2004)": "Troy D. Sadler, 2004",
@@ -31499,6 +31539,8 @@
     "Vembye et al., 2022": "Vembye et al., 2022",
     "Verburgh et al. (2014)": "Verburgh et al., 2014",
     "Verburgh et al., 2014": "Verburgh et al., 2014",
+    "Verdugo & Verdugo (1989)": "Verdugo & Verdugo, 1989",
+    "Verdugo & Verdugo, 1989": "Verdugo & Verdugo, 1989",
     "Vered et al. (2023)": "Vered et al., 2023",
     "Vered et al., 2023": "Vered et al., 2023",
     "Verger (1973)": "Verger, 1973",
@@ -34202,6 +34244,8 @@
     "余秀兰和韩燕, 2018": "余秀兰和韩燕, 2018",
     "佩卡里宁等 (2009)": "佩卡里宁等, 2009",
     "佩卡里宁等, 2009": "佩卡里宁等, 2009",
+    "佩拉龙和布鲁维尔 (2017)": "佩拉龙和布鲁维尔, 2017",
+    "佩拉龙和布鲁维尔, 2017": "佩拉龙和布鲁维尔, 2017",
     "佩蒂 (2009)": "佩蒂, 2009",
     "佩蒂, 2009": "佩蒂, 2009",
     "依托 (1986)": "依托, 1986",
@@ -34252,6 +34296,8 @@
     "刘庆昌, 2025": "刘庆昌, 2025",
     "刘志彪和凌永辉 (2020)": "刘志彪和凌永辉, 2020",
     "刘志彪和凌永辉, 2020": "刘志彪和凌永辉, 2020",
+    "刘扬 (2010)": "刘扬, 2010",
+    "刘扬, 2010": "刘扬, 2010",
     "刘晓东 (1999)": "刘晓东, 1999",
     "刘晓东, 1999": "刘晓东, 1999",
     "刘晓光和龚斌磊 (2022)": "刘晓光和龚斌磊, 2022",
@@ -34264,6 +34310,8 @@
     "刘洋溪等, 2024": "刘洋溪等, 2024",
     "刘海燕等 (2021)": "刘海燕等, 2021",
     "刘海燕等, 2021": "刘海燕等, 2021",
+    "刘璐宁 (2016)": "刘璐宁, 2016",
+    "刘璐宁, 2016": "刘璐宁, 2016",
     "刘秉镰和高子茗 (2025)": "刘秉镰和高子茗, 2025",
     "刘秉镰和高子茗, 2025": "刘秉镰和高子茗, 2025",
     "刘精明 (2006)": "刘精明, 2006",
@@ -34278,6 +34326,8 @@
     "创立, 1955": "创立, 1955",
     "利奥塔 (1979)": "利奥塔, 1979",
     "利奥塔, 1979": "利奥塔, 1979",
+    "别敦荣和易梦春 (2018)": "别敦荣和易梦春, 2018",
+    "别敦荣和易梦春, 2018": "别敦荣和易梦春, 2018",
     "加拿大 (2008)": "加拿大, 2008",
     "加拿大, 2008": "加拿大, 2008",
     "加芬克尔 (1967)": "加芬克尔, 1967",
@@ -34368,6 +34418,8 @@
     "周刊, 1986": "周刊, 1986",
     "周怡 (2004)": "周怡, 2004",
     "周怡, 2004": "周怡, 2004",
+    "周敏丹 (2021)": "周敏丹, 2021",
+    "周敏丹, 2021": "周敏丹, 2021",
     "周森等 (2023)": "周森等, 2023",
     "周森等, 2023": "周森等, 2023",
     "周洪宇和李宇阳 (2024)": "周洪宇和李宇阳, 2024",
@@ -34448,6 +34500,8 @@
     "基钦, 2014": "基钦, 2014",
     "塞尔与齐勒 (2012)": "塞尔与齐勒, 2012",
     "塞尔与齐勒, 2012": "塞尔与齐勒, 2012",
+    "塞林 (2014)": "塞林, 2014",
+    "塞林, 2014": "塞林, 2014",
     "墨西哥 (2008)": "墨西哥, 2008",
     "墨西哥, 2008": "墨西哥, 2008",
     "大前研一 (1990)": "大前研一, 1990",
@@ -34474,6 +34528,8 @@
     "孙益, 2019": "孙益, 2019",
     "孙美堂 (2003)": "孙美堂, 2003",
     "孙美堂, 2003": "孙美堂, 2003",
+    "孙锐 (2025)": "孙锐, 2025",
+    "孙锐, 2025": "孙锐, 2025",
     "孙雨洁等 (2025)": "孙雨洁等, 2025",
     "孙雨洁等, 2025": "孙雨洁等, 2025",
     "孟照海 (2024)": "孟照海, 2024",
@@ -34600,6 +34656,8 @@
     "张民选, 2021": "张民选, 2021",
     "张永安和李晨光 (2010)": "张永安和李晨光, 2010",
     "张永安和李晨光, 2010": "张永安和李晨光, 2010",
+    "张炜 (2021)": "张炜, 2021",
+    "张炜, 2021": "张炜, 2021",
     "张炜等 (2023)": "张炜等, 2023",
     "张炜等, 2023": "张炜等, 2023",
     "张牧扬等 (2022)": "张牧扬等, 2022",
@@ -34815,6 +34873,8 @@
     "李佳霖和董嘉昌, 2023": "李佳霖和董嘉昌, 2023",
     "李军 (2018)": "李军, 2018",
     "李军, 2018": "李军, 2018",
+    "李勇等 (2021)": "李勇等, 2021",
+    "李勇等, 2021": "李勇等, 2021",
     "李子腾和柳海民 (2020)": "李子腾和柳海民, 2020",
     "李子腾和柳海民, 2020": "李子腾和柳海民, 2020",
     "李成刚 (2023)": "李成刚, 2023",
@@ -34845,6 +34905,8 @@
     "李路路, 2002": "李路路, 2002",
     "李路路等 (2002)": "李路路等, 2002",
     "李路路等, 2002": "李路路等, 2002",
+    "李锋亮 (2006)": "李锋亮, 2006",
+    "李锋亮, 2006": "李锋亮, 2006",
     "李锋亮和王瑜琪 (2021)": "李锋亮和王瑜琪, 2021",
     "李锋亮和王瑜琪, 2021": "李锋亮和王瑜琪, 2021",
     "李雷和李倩 (2023)": "李雷和李倩, 2023",
@@ -34873,6 +34935,8 @@
     "杨振东等, 2019": "杨振东等, 2019",
     "杨深坑 (2009)": "杨深坑, 2009",
     "杨深坑, 2009": "杨深坑, 2009",
+    "杨素红和叶晓阳 (2023)": "杨素红和叶晓阳, 2023",
+    "杨素红和叶晓阳, 2023": "杨素红和叶晓阳, 2023",
     "林崇德 (2021)": "林崇德, 2021",
     "林崇德, 2021": "林崇德, 2021",
     "林崇德等 (2009)": "林崇德等, 2009",
@@ -34913,6 +34977,8 @@
     "梅因, 1996": "梅因, 1996",
     "樊小书 (2016)": "樊小书, 2016",
     "樊小书, 2016": "樊小书, 2016",
+    "欧媚 (2021)": "欧媚, 2021",
+    "欧媚, 2021": "欧媚, 2021",
     "欧盟 (2009)": "欧盟, 2009",
     "欧盟, 2009": "欧盟, 2009",
     "武圣博等 (2025)": "武圣博等, 2025",
@@ -34951,6 +35017,8 @@
     "沈颐, 1915": "沈颐, 1915",
     "法学博士 (1992)": "法学博士, 1992",
     "法学博士, 1992": "法学博士, 1992",
+    "波恩鲍姆 (2008)": "波恩鲍姆, 2008",
+    "波恩鲍姆, 2008": "波恩鲍姆, 2008",
     "波森与蒂利 (1997)": "波森与蒂利, 1997",
     "波森与蒂利, 1997": "波森与蒂利, 1997",
     "波特 (1990)": "波特, 1990",
@@ -35100,6 +35168,8 @@
     "程猛和康永久, 2016": "程猛和康永久, 2016",
     "程飞亚 (2025)": "程飞亚, 2025",
     "程飞亚, 2025": "程飞亚, 2025",
+    "章亚雯 (2021)": "章亚雯, 2021",
+    "章亚雯, 2021": "章亚雯, 2021",
     "童世骏 (2007)": "童世骏, 2007",
     "童世骏, 2007": "童世骏, 2007",
     "笛卡尔 (1986)": "笛卡尔, 1986",
@@ -35144,6 +35214,8 @@
     "编辑团队, 1971": "编辑团队, 1971",
     "罗宾逊等 (2008)": "罗宾逊等, 2008",
     "罗宾逊等, 2008": "罗宾逊等, 2008",
+    "罗润东和彭明明 (2010)": "罗润东和彭明明, 2010",
+    "罗润东和彭明明, 2010": "罗润东和彭明明, 2010",
     "罗清旭等 (2001)": "罗清旭等, 2001",
     "罗清旭等, 2001": "罗清旭等, 2001",
     "罗瑞志和徐学福 (2026)": "罗瑞志和徐学福, 2026",
@@ -35197,12 +35269,16 @@
     "范德海登, 2011": "范德海登, 2011",
     "范源源和李建军 (2023)": "范源源和李建军, 2023",
     "范源源和李建军, 2023": "范源源和李建军, 2023",
+    "范皑皑 (2013)": "范皑皑, 2013",
+    "范皑皑, 2013": "范皑皑, 2013",
     "范皑皑和杨钋 (2015)": "范皑皑和杨钋, 2015",
     "范皑皑和杨钋, 2015": "范皑皑和杨钋, 2015",
     "范达默 (2022)": "范达默, 2022",
     "范达默, 2022": "范达默, 2022",
     "莫基尔 (2020)": "莫基尔, 2020",
     "莫基尔, 2020": "莫基尔, 2020",
+    "莱文和莱文 (2009)": "莱文和莱文, 2009",
+    "莱文和莱文, 2009": "莱文和莱文, 2009",
     "萨德勒 (1964)": "萨德勒, 1964",
     "萨德勒 (1989)": "萨德勒, 1989",
     "萨德勒, 1964": "萨德勒, 1964",
@@ -35226,6 +35302,8 @@
     "蔺亚琼与李紫玲, 2021": "蔺亚琼与李紫玲, 2021",
     "薛卉 (2024)": "薛卉, 2024",
     "薛卉, 2024": "薛卉, 2024",
+    "薛焕玉 (1986)": "薛焕玉, 1986",
+    "薛焕玉, 1986": "薛焕玉, 1986",
     "行为经济 (2024)": "行为经济, 2024",
     "行为经济, 2024": "行为经济, 2024",
     "行政院 (2012)": "行政院, 2012",
@@ -35246,6 +35324,8 @@
     "解永庆, 2018": "解永庆, 2018",
     "詹姆逊 (1991)": "詹姆逊, 1991",
     "詹姆逊, 1991": "詹姆逊, 1991",
+    "许庆豫 (2000)": "许庆豫, 2000",
+    "许庆豫, 2000": "许庆豫, 2000",
     "许长青 (2013)": "许长青, 2013",
     "许长青, 2013": "许长青, 2013",
     "译注本 (1968)": "译注本, 1968",
@@ -35378,7 +35458,9 @@
     "阿根廷 (2006)": "阿根廷, 2006",
     "阿根廷, 2006": "阿根廷, 2006",
     "阿特巴赫 (1981)": "阿特巴赫, 1981",
+    "阿特巴赫 (2024)": "阿特巴赫, 2024",
     "阿特巴赫, 1981": "阿特巴赫, 1981",
+    "阿特巴赫, 2024": "阿特巴赫, 2024",
     "阿特金森与布兰皮德 (2008)": "阿特金森与布兰皮德, 2008",
     "阿特金森与布兰皮德, 2008": "阿特金森与布兰皮德, 2008",
     "阿特金森与布兰皮德警示 (2008)": "阿特金森与布兰皮德警示, 2008",
@@ -35441,6 +35523,8 @@
     "马奥尼与希伦, 2009": "马奥尼与希伦, 2009",
     "马毅飞和谭可 (2015)": "马毅飞和谭可, 2015",
     "马毅飞和谭可, 2015": "马毅飞和谭可, 2015",
+    "马浚锋和胡阳光 (2022)": "马浚锋和胡阳光, 2022",
+    "马浚锋和胡阳光, 2022": "马浚锋和胡阳光, 2022",
     "马祖卡托等 (2025)": "马祖卡托等, 2025",
     "马祖卡托等, 2025": "马祖卡托等, 2025",
     "马莉萍等 (2024)": "马莉萍等, 2024",
@@ -36675,6 +36759,21 @@
         "wiki/facts/china/Late Qing Borrowing of Japanese Education.md"
       ],
       "title": ""
+    },
+    "Abel & Deitz, 2014": {
+      "aliases": [
+        "Abel & Deitz, 2014",
+        "Abel & Deitz (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Abel & Deitz, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Are the Job Prospects of Recent College Graduates Improving?"
     },
     "Abell, 2000": {
       "aliases": [
@@ -38246,6 +38345,21 @@
         "wiki/concepts/political-economy-geopolitics/Total Factor Productivity.md"
       ],
       "title": ""
+    },
+    "Aghion et al., 2009": {
+      "aliases": [
+        "Aghion et al., 2009",
+        "Aghion et al. (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Aghion et al., 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "The Causal Impact of Education on Economic Growth: Evidence from the United States"
     },
     "Aghion et al., 2015": {
       "aliases": [
@@ -46096,7 +46210,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Higher Education as a Filter"
     },
     "Arroyo, 2010": {
       "aliases": [
@@ -54707,6 +54821,21 @@
       ],
       "title": "Coaching for the Scholastic Aptitude Test: Further Synthesis and Appraisal"
     },
+    "Becker, 1993": {
+      "aliases": [
+        "Becker, 1993",
+        "Becker (1993)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Becker, 1993"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Human Capital: A Theoretical and Empirical Analysis, with Special Reference to Education"
+    },
     "Becker, 2002": {
       "aliases": [
         "Becker, 2002",
@@ -56011,7 +56140,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
       "title": "Centers of Learning: Britain, France, Germany, United States"
     },
@@ -83237,6 +83367,21 @@
       "seen_in": [],
       "title": "The arts in education and a meta-analysis"
     },
+    "Conceição, 2021": {
+      "aliases": [
+        "Conceição, 2021",
+        "Conceição (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Conceição, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "The Next Frontier: Human Development and the Anthropocene: UNDP Human Development Report 2020"
+    },
     "Conceptual use... or as Weiss, 1980": {
       "aliases": [
         "Conceptual use... or as Weiss, 1980",
@@ -89552,6 +89697,21 @@
         "wiki/concepts/educational-policy-reform/High-Stakes Testing.md"
       ],
       "title": ""
+    },
+    "Darling-Hammond, 2000": {
+      "aliases": [
+        "Darling-Hammond, 2000",
+        "Darling-Hammond (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Darling-Hammond, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Teacher Quality and Student Achievement"
     },
     "Darling-Hammond, 2004": {
       "aliases": [
@@ -112582,6 +112742,21 @@
       ],
       "title": ""
     },
+    "Freeman, 1991": {
+      "aliases": [
+        "Freeman, 1991",
+        "Freeman (1991)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Freeman, 1991"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Networks of Innovators: A Synthesis of Research Issues"
+    },
     "Freeman, 2002": {
       "aliases": [
         "Freeman, 2002",
@@ -131658,6 +131833,21 @@
       ],
       "title": ""
     },
+    "Hartog, 2000": {
+      "aliases": [
+        "Hartog, 2000",
+        "Hartog (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hartog, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Over-Education and Earnings: Where Are We, Where Should We Go?"
+    },
     "Hartong, 2012": {
       "aliases": [
         "Hartong, 2012",
@@ -149833,6 +150023,21 @@
       ],
       "title": ""
     },
+    "Joint Research Centre, 2008": {
+      "aliases": [
+        "Joint Research Centre, 2008",
+        "Joint Research Centre (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Joint Research Centre, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Handbook on Constructing Composite Indicators: Methodology and User Guide"
+    },
     "Jon Elster, 1989": {
       "aliases": [
         "Jon Elster, 1989",
@@ -149990,6 +150195,21 @@
         "wiki/concepts/university-industry-collaboration/Team Science.md"
       ],
       "title": ""
+    },
+    "Jones et al., 2025": {
+      "aliases": [
+        "Jones et al., 2025",
+        "Jones et al. (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jones et al., 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Overeducation, Earnings and Job Satisfaction Among Graduates in China"
     },
     "Jones, 1967": {
       "aliases": [
@@ -152232,6 +152452,21 @@
         "wiki/arguments/journal-articles/Journal of Educational Psychology/Argument_Cartiff_2021_JEP.md"
       ],
       "title": ""
+    },
+    "Kampelmann & Rycx, 2012": {
+      "aliases": [
+        "Kampelmann & Rycx, 2012",
+        "Kampelmann & Rycx (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kampelmann & Rycx, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "The Impact of Educational Mismatch on Firm Productivity: Evidence from Linked Panel Data"
     },
     "Kampfe et al., 2011": {
       "aliases": [
@@ -177133,11 +177368,12 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/concepts/science-policy/Transformative System Failures.md",
         "wiki/concepts/university-industry-collaboration/Innovation Policy Paradigms.md",
         "wiki/theories/political-economy-geopolitics/Evolutionary Economics.md"
       ],
-      "title": ""
+      "title": "National Systems of Innovation: Towards a Theory of Innovation and Interactive Learning"
     },
     "Lundvall, 1993": {
       "aliases": [
@@ -181086,6 +181322,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/arguments/journal-articles/Social Sciences/Argument_Phyo_2025_SocSci.md"
       ],
       "title": "Global Stratification in Higher Education"
@@ -182347,9 +182584,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Education-Occupation Mismatch: Is There an Income Penalty?"
     },
     "Martin et al., 2020": {
       "aliases": [
@@ -185865,6 +186103,21 @@
         "wiki/methods/qualitative/Lateral Reading.md"
       ],
       "title": ""
+    },
+    "McGuinness, 2006": {
+      "aliases": [
+        "McGuinness, 2006",
+        "McGuinness (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "McGuinness, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Overeducation in the Labour Market"
     },
     "McGuire & Jackson, 2018": {
       "aliases": [
@@ -194606,6 +194859,21 @@
       ],
       "title": ""
     },
+    "Mowery & Rosenberg, 1999": {
+      "aliases": [
+        "Mowery & Rosenberg, 1999",
+        "Mowery & Rosenberg (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mowery & Rosenberg, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Paths of Innovation: Technological Change in 20th-Century America"
+    },
     "Mowery & Sampat, 2004": {
       "aliases": [
         "Mowery & Sampat, 2004",
@@ -198649,11 +198917,12 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/concepts/university-industry-collaboration/Innovation Policy Paradigms.md",
         "wiki/theories/political-economy-geopolitics/Evolutionary Economics.md",
         "wiki/theories/political-economy-geopolitics/Technological Trajectories.md"
       ],
-      "title": ""
+      "title": "National Innovation Systems: A Comparative Analysis"
     },
     "Nelson, 1994": {
       "aliases": [
@@ -203619,6 +203888,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md",
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
@@ -217478,9 +217748,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/persons/us/George Psacharopoulos.md"
       ],
-      "title": ""
+      "title": "Returns to Investment in Education: A Decennial Review of the Global Literature"
     },
     "Psacharopoulos & Woodhall, 1985": {
       "aliases": [
@@ -218742,6 +219013,21 @@
         "wiki/concepts/instruction-pedagogy/Epistemic Scaffolding.md"
       ],
       "title": ""
+    },
+    "Quintini, 2011": {
+      "aliases": [
+        "Quintini, 2011",
+        "Quintini (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Quintini, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Right for the Job: Over-Qualified or Under-Skilled?"
     },
     "Quist, 2002": {
       "aliases": [
@@ -226164,6 +226450,21 @@
       ],
       "title": ""
     },
+    "Robst, 2007": {
+      "aliases": [
+        "Robst, 2007",
+        "Robst (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robst, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Education and Job Match: The Relatedness of College Major and Work"
+    },
     "Roby, 1995": {
       "aliases": [
         "Roby, 1995",
@@ -229347,6 +229648,21 @@
         "wiki/arguments/books/Creswell_2022_SAGE/Argument_Creswell_2022_SAGE.md"
       ],
       "title": ""
+    },
+    "Rudolph, 2021": {
+      "aliases": [
+        "Rudolph, 2021",
+        "Rudolph (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rudolph, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "The American College and University: A History"
     },
     "Rudyak, 2021": {
       "aliases": [
@@ -232761,6 +233077,21 @@
         "wiki/arguments/journal-articles/AI & SOCIETY/Argument_Du_Yuan_2026_AIS.md"
       ],
       "title": ""
+    },
+    "Samuelson & Nordhaus, 2010": {
+      "aliases": [
+        "Samuelson & Nordhaus, 2010",
+        "Samuelson & Nordhaus (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Samuelson & Nordhaus, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Economics"
     },
     "San & Kis, 2018": {
       "aliases": [
@@ -237130,6 +237461,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md",
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
         "wiki/concepts/science-policy/Scientific and Technical Human Capital.md",
         "wiki/concepts/sociology-of-education/Educational Level.md",
@@ -237166,7 +237498,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
-      "title": ""
+      "title": "Education Investments and Returns"
     },
     "Schultz, 2008a": {
       "aliases": [
@@ -257885,6 +258217,21 @@
       ],
       "title": "For the common weal: The public high school in Victoria 1910–2010"
     },
+    "Teichler, 2007": {
+      "aliases": [
+        "Teichler, 2007",
+        "Teichler (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Teichler, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Careers of University Graduates: Views and Experiences in Comparative Perspectives"
+    },
     "Teichler, 2011": {
       "aliases": [
         "Teichler, 2011",
@@ -263370,6 +263717,21 @@
       "seen_in": [],
       "title": "Effects of a reading intervention for kindergarten students at risk for emotional disturbance and reading deficits"
     },
+    "Trow, 1973": {
+      "aliases": [
+        "Trow, 1973",
+        "Trow (1973)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Trow, 1973"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Problems in the Transition from Elite to Mass Higher Education"
+    },
     "Trow, 1976": {
       "aliases": [
         "Trow, 1976",
@@ -263384,6 +263746,36 @@
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch06.md"
       ],
       "title": "“Elite Higher Education”: An Endangered Species?"
+    },
+    "Trow, 2001": {
+      "aliases": [
+        "Trow, 2001",
+        "Trow (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Trow, 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "From Mass Higher Education to Universal Access: The American Advantage"
+    },
+    "Trow, 2005": {
+      "aliases": [
+        "Trow, 2005",
+        "Trow (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Trow, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "Reflections on the Transition from Elite to Mass to Universal Access: Forms and Phases of Higher Education in Modern Societies Since WWII"
     },
     "Trowbridge, 1984": {
       "aliases": [
@@ -268596,6 +268988,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Physical activity and executive functions in preadolescent children, adolescents and young adults: A meta-analysis"
+    },
+    "Verdugo & Verdugo, 1989": {
+      "aliases": [
+        "Verdugo & Verdugo, 1989",
+        "Verdugo & Verdugo (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Verdugo & Verdugo, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "The Impact of Surplus Schooling on Earnings"
     },
     "Vered et al., 2023": {
       "aliases": [
@@ -288151,6 +288558,21 @@
       ],
       "title": ""
     },
+    "佩拉龙和布鲁维尔, 2017": {
+      "aliases": [
+        "佩拉龙和布鲁维尔, 2017",
+        "佩拉龙和布鲁维尔 (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "佩拉龙和布鲁维尔, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "教育生产中的教师质量"
+    },
     "佩蒂, 2009": {
       "aliases": [
         "佩蒂, 2009",
@@ -288528,6 +288950,21 @@
       ],
       "title": "结构转换、全要素生产率与高质量发展"
     },
+    "刘扬, 2010": {
+      "aliases": [
+        "刘扬, 2010",
+        "刘扬 (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "刘扬, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "大学专业与工作匹配研究：基于大学生就业调查的实证分析"
+    },
     "刘晓东, 1999": {
       "aliases": [
         "刘晓东, 1999",
@@ -288618,6 +289055,21 @@
         "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md"
       ],
       "title": "我国拔尖创新人才选拔与培养的路径研究——基于36所高校“强基计划”招生简章的文本分析"
+    },
+    "刘璐宁, 2016": {
+      "aliases": [
+        "刘璐宁, 2016",
+        "刘璐宁 (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "刘璐宁, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "我国劳动力市场中的过度教育表现和成因的实证研究——基于ISCO-ISCED对接法的计算分析"
     },
     "刘秉镰和高子茗, 2025": {
       "aliases": [
@@ -288724,6 +289176,21 @@
         "wiki/theories/educational-philosophy/Postmodernism.md"
       ],
       "title": ""
+    },
+    "别敦荣和易梦春, 2018": {
+      "aliases": [
+        "别敦荣和易梦春, 2018",
+        "别敦荣和易梦春 (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "别敦荣和易梦春, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "面向2030世界高等教育发展的主要趋势与战略选择"
     },
     "加拿大, 2008": {
       "aliases": [
@@ -289445,6 +289912,21 @@
       ],
       "title": "文化社会学发展之争辩：概念、关系及思考"
     },
+    "周敏丹, 2021": {
+      "aliases": [
+        "周敏丹, 2021",
+        "周敏丹 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "周敏丹, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "人力资本供给、工作技能需求与过度教育"
+    },
     "周森等, 2023": {
       "aliases": [
         "周森等, 2023",
@@ -290052,6 +290534,21 @@
       ],
       "title": ""
     },
+    "塞林, 2014": {
+      "aliases": [
+        "塞林, 2014",
+        "塞林 (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "塞林, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "美国高等教育史"
+    },
     "墨西哥, 2008": {
       "aliases": [
         "墨西哥, 2008",
@@ -290246,6 +290743,21 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md"
       ],
       "title": "从实体思维到实践思维：兼谈对存在的诠释"
+    },
+    "孙锐, 2025": {
+      "aliases": [
+        "孙锐, 2025",
+        "孙锐 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "孙锐, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "“十五五”时期人才发展规划：背景形势与方向主题"
     },
     "孙雨洁等, 2025": {
       "aliases": [
@@ -291177,6 +291689,21 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
       ],
       "title": "复杂适应系统应用领域研究展望"
+    },
+    "张炜, 2021": {
+      "aliases": [
+        "张炜, 2021",
+        "张炜 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "张炜, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "学习型社会进程中高等教育的发展演变"
     },
     "张炜等, 2023": {
       "aliases": [
@@ -292169,9 +292696,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch02.md"
+        "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch02.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
       ],
-      "title": ""
+      "title": "我国高校扩招对毕业生就业影响的实证分析"
     },
     "文雯等, 2023": {
       "aliases": [
@@ -292778,6 +293306,21 @@
       ],
       "title": ""
     },
+    "李勇等, 2021": {
+      "aliases": [
+        "李勇等, 2021",
+        "李勇等 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "李勇等, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "行业垄断、资本错配与过度教育"
+    },
     "李子腾和柳海民, 2020": {
       "aliases": [
         "李子腾和柳海民, 2020",
@@ -293006,6 +293549,21 @@
       ],
       "title": ""
     },
+    "李锋亮, 2006": {
+      "aliases": [
+        "李锋亮, 2006",
+        "李锋亮 (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "李锋亮, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "教育的信息功能与生产功能：一个筛选理论实证检验方法的文献综述"
+    },
     "李锋亮和王瑜琪, 2021": {
       "aliases": [
         "李锋亮和王瑜琪, 2021",
@@ -293217,6 +293775,21 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": "比较教育的意义、目的、研究类型与方法策略"
+    },
+    "杨素红和叶晓阳, 2023": {
+      "aliases": [
+        "杨素红和叶晓阳, 2023",
+        "杨素红和叶晓阳 (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "杨素红和叶晓阳, 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "本科毕业生专业—工作匹配与工资溢价——基于Shift-share工具变量的估计"
     },
     "林崇德, 2021": {
       "aliases": [
@@ -293520,6 +294093,21 @@
       ],
       "title": ""
     },
+    "欧媚, 2021": {
+      "aliases": [
+        "欧媚, 2021",
+        "欧媚 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "欧媚, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "2020年高校毕业生总体就业率超90%"
+    },
     "欧盟, 2009": {
       "aliases": [
         "欧盟, 2009",
@@ -293806,6 +294394,21 @@
         "wiki/persons/us/Peter Thiel.md"
       ],
       "title": ""
+    },
+    "波恩鲍姆, 2008": {
+      "aliases": [
+        "波恩鲍姆, 2008",
+        "波恩鲍姆 (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "波恩鲍姆, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "高等教育的管理时尚"
     },
     "波森与蒂利, 1997": {
       "aliases": [
@@ -294929,6 +295532,21 @@
       ],
       "title": ""
     },
+    "章亚雯, 2021": {
+      "aliases": [
+        "章亚雯, 2021",
+        "章亚雯 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "章亚雯, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "非认知能力能否缓解过度教育的收入惩罚效应？——基于CFPS2018的实证分析"
+    },
     "童世骏, 2007": {
       "aliases": [
         "童世骏, 2007",
@@ -295261,6 +295879,21 @@
         "wiki/concepts/educational-leadership-administration/Instructional Leadership.md"
       ],
       "title": ""
+    },
+    "罗润东和彭明明, 2010": {
+      "aliases": [
+        "罗润东和彭明明, 2010",
+        "罗润东和彭明明 (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "罗润东和彭明明, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "过度教育及其演变趋势分析——基于CGSS受高等教育职员的调查"
     },
     "罗清旭等, 2001": {
       "aliases": [
@@ -295656,6 +296289,21 @@
       ],
       "title": "税收“放管服”改革能否提高企业税收遵从"
     },
+    "范皑皑, 2013": {
+      "aliases": [
+        "范皑皑, 2013",
+        "范皑皑 (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "范皑皑, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "文凭膨胀：高校扩招与毕业生就业的困境与选择"
+    },
     "范皑皑和杨钋, 2015": {
       "aliases": [
         "范皑皑和杨钋, 2015",
@@ -295703,6 +296351,21 @@
         "wiki/concepts/science-policy/Yuasa Phenomenon.md"
       ],
       "title": ""
+    },
+    "莱文和莱文, 2009": {
+      "aliases": [
+        "莱文和莱文, 2009",
+        "莱文和莱文 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "莱文和莱文, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "教育社会学"
     },
     "萨德勒, 1964": {
       "aliases": [
@@ -295872,6 +296535,21 @@
       ],
       "title": "教育、科技、人才一体化推进现代化的国际经验及其对中国的启示"
     },
+    "薛焕玉, 1986": {
+      "aliases": [
+        "薛焕玉, 1986",
+        "薛焕玉 (1986)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "薛焕玉, 1986"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "世界高教的发展对我国高等教育发展的启示"
+    },
     "行为经济, 2024": {
       "aliases": [
         "行为经济, 2024",
@@ -296021,6 +296699,21 @@
         "wiki/theories/educational-philosophy/Postmodernism.md"
       ],
       "title": ""
+    },
+    "许庆豫, 2000": {
+      "aliases": [
+        "许庆豫, 2000",
+        "许庆豫 (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "许庆豫, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "西方学者论教育对经济发展的双重效应"
     },
     "许长青, 2013": {
       "aliases": [
@@ -297022,6 +297715,21 @@
       ],
       "title": ""
     },
+    "阿特巴赫, 2024": {
+      "aliases": [
+        "阿特巴赫, 2024",
+        "阿特巴赫 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "阿特巴赫, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "序言一（《学术的中心：英法德美》）"
+    },
     "阿特金森与布兰皮德, 2008": {
       "aliases": [
         "阿特金森与布兰皮德, 2008",
@@ -297491,6 +298199,21 @@
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md"
       ],
       "title": "美国国际教育政策的战略走向——基于《美国教育部2012-2016国际战略》的分析"
+    },
+    "马浚锋和胡阳光, 2022": {
+      "aliases": [
+        "马浚锋和胡阳光, 2022",
+        "马浚锋和胡阳光 (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "马浚锋和胡阳光, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Wei_2026_EDR.md"
+      ],
+      "title": "新发展阶段中国高等教育规模效应及其拐点研究"
     },
     "马祖卡托等, 2025": {
       "aliases": [

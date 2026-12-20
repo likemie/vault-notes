@@ -12,7 +12,7 @@ aliases:
 summary: "指选拔顶尖机械师与高级技师进驻研究型大学与国家实验室，赋予其正式教职、联合指导权与成果署名权，以弥合工程理论与动手排障断层的师资与培养制度。"
 type: concept
 domain: "higher-education"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Research Proposal]]"
   - "[[Co-invention]]"
   - "[[Tacit Knowledge]]"
+  - "[[Overeducation]]"
   - "[[Big Science]]"
   - "[[Engineering Education]]"
   - "[[Industrial Commons]]"
@@ -38,19 +39,20 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Chinese National Laboratories]]"
   - "[[Laser Interferometer Gravitational-Wave Observatory]]"
 related_arguments:
   - "[[Argument_Kratsios_2026_OSTP]]"
 confidence: medium
 status: draft
 created: 2026-10-07
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Practitioner-in-Residence
-> **驻校实践者项目（Practitioner-in-Residence）** 与**国家工匠学者计划（National Craftsman Fellowship）** 是指由国家科技政策与高等教育机构联合设立的制度性师资与培养通道，旨在打破传统单一学术文凭阶梯垄断，选拔资深机械师、工艺专家与产线排障技师进驻[[Research Universities|研究型大学]]与国家实验室，赋予其正式教职身份、研究生联合指导权以及专利与文章的共同署名权，将车间操作与默会排障经验制度化融入尖端科学与工程训练体系。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 52)]]
+> **驻校实践者项目（Practitioner-in-Residence）** 与**国家工匠学者计划（National Craftsman Fellowship）** 是指由国家科技政策与高等教育机构联合设立的制度性师资与培养通道，旨在打破传统单一学术文凭阶梯垄断，选拔资深机械师、工艺专家与产线排障技师进驻[[Research Universities|研究型大学]]与[[Chinese National Laboratories|国家实验室]]，赋予其正式教职身份、研究生联合指导权以及专利与文章的共同署名权，将车间操作与默会排障经验制度化融入尖端科学与工程训练体系。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 52)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向高等工程与科学教育中“理论抽象”与“物理排障”的制度性融合机制。
@@ -97,7 +99,7 @@ updated: 2026-11-11
 > **实验技艺与仪器创新** 探讨顶尖实验科学如何依赖一线车间手艺与仪器建造直觉，以及理论与手艺割裂对国家科研基础设施的损害。
 
 > [!claim] [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]]
-> **手艺传承与仪器突破** 现代工程与实验科学高度依赖无法被文章文字完全编码的默会经验与排障直觉。当大学教育过度偏向理论数学抽象而剥离车间动手训练时，毕业生将丧失维护与开发尖端科研仪器的能力；通过国家工匠奖学金与驻校实践者项目将高级技师引入科研核心，是重振国家实验探索基础与重[[Big Science|大科学]]仪器自主创新能力的根本制度保障。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 47–52)]]
+> **手艺传承与仪器突破** 现代工程与实验科学高度依赖无法被文章文字完全编码的默会经验与排障直觉。当大学[[Overeducation|教育过度]]偏向理论数学抽象而剥离车间动手训练时，毕业生将丧失维护与开发尖端科研仪器的能力；通过国家工匠奖学金与驻校实践者项目将高级技师引入科研核心，是重振国家实验探索基础与重[[Big Science|大科学]]仪器自主创新能力的根本制度保障。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 47–52)]]
 
 ---
 

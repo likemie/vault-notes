@@ -11,9 +11,9 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 39
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 40
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "欧洲议会与欧盟理事会（European Parliament and Council of the European Union）"
 start_year: "2021"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Competitiveness]]"
   - "[[Geopolitics of Knowledge]]"
+  - "[[Overeducation]]"
   - "[[Innovation Policy Paradigms]]"
 related_theories:
   - "[[Critical Theory]]"
@@ -94,7 +95,7 @@ updated: 2026-12-21
 > - **政策目标** 巩固前沿基础科学的全球卓越地位；驱动应对气候中和与生态转型的技术与社会突破；培育具有全球颠覆力的深科技独角兽企业；重塑欧洲在多极世界中的[[Knowledge Production|知识生产]][[Discourse|话语]]权。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–807)]]
 > - **适用对象** 成员国大学与科研机构、跨学科科研联合体（Consortia）、跨国工业界伙伴，以及广泛参与社会共创的公民群体。
 > - **政策工具** 竞争性前沿研究资助基金（[[Engineering Research Centers|ERC]] 自由探索资助）、跨学科使命定向攻关拨款、[[Public-Private Partnership|公私伙伴关系]]契约、欧洲创新理事会（EIC）的混合融资（股权直投 + [[Seed Funding|种子基金]]）与需求侧公共采购。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 807–809)]]
-> - **约束机制** 建立具有刚性时间窗口与量化里程碑的使命评估机制，强制推行数据与论文全面开放获取（Open Access），推行公私合作中的[[Public Value|公共价值]]契约约束。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 795–796)]]
+> - **约束机制** 建立具有刚性时间窗口与量化里程碑的使命评估机制，强制推行数据与学术成果全面开放获取（Open Access），推行公私合作中的[[Public Value|公共价值]]契约约束。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 795–796)]]
 
 > [!citation-card] 战略导向的制度定性
 > 欧洲在过去十年中同样转向由国家主导的科技创新规划。但与中美两国聚焦关键产业与地缘防御不同，“地平线欧洲”规划展现出截然不同的政策追求——将近千亿欧元总预算的半数以上专门倾斜于应对气候变化、海洋健康、智慧城市、战胜癌症与土壤健康五大社会使命。[[Argument_Brint_2023_IHE|(Brint, 2023, p. 10)]]
@@ -144,8 +145,8 @@ updated: 2026-12-21
 > > [!axis] 使命导向与学术自主性的[[Epistemology|认识论]]冲突
 > > 批评学者指出，地平线欧洲将科研经费高度捆绑于自上而下的政策使命，实质上是将大学和[[Knowledge Production|知识生产]]工具化为区域经济[[Competitiveness|竞争力]]的服务载体，导致基础科学的自由探索受限，人文社会科学沦为工程技术的解释性附庸。
 > >
-> > - **[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral (2022)]]** 批评[[EU|欧盟]]科技规划深陷“新[[Geopolitics of Knowledge|知识地缘政治]]”的算计中，将高等教育过度编织入专有知识商品化与区域资本主义竞争链条，削弱了大学知识生产的多元[[Epistemology|认识论]]自主性。（pp. 38–40, 48–49）
-> > - **[[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]** 辩护称使命导向并非取代自由探索，而是通过第一支柱充分保障 [[Engineering Research Centers|ERC]] 的自下而上独立性，同时在第二支柱提供明确方向以防资本无序套利。（pp. 805–807）
+> > - **[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral (2022)]]** 批评[[EU|欧盟]]科技规划深陷“新[[Geopolitics of Knowledge|知识地缘政治]]”的算计中，将高等[[Overeducation|教育过度]]编织入专有知识商品化与区域资本主义竞争链条，削弱了大学知识生产的多元[[Epistemology|认识论]]自主性。（pp. 38–40, 48–49）
+> > - **[[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]** 辩护称使命导向通过第一支柱充分保障 [[Engineering Research Centers|ERC]] 的自下而上自由探索独立性，同时在第二支柱提供明确方向以防资本无序套利。（pp. 805–807）
 >
 > > [!axis] 地缘技术竞争中的有效性争议
 > > 政策观察者质疑欧洲在芯片、人工智能等关键硬科技领域的资金与统筹力度落后于中美，面对大国博弈时的产业防御能力不足。
@@ -153,7 +154,7 @@ updated: 2026-12-21
 > > - **[[Argument_Brint_2023_IHE|Brint (2023)]]** 指出欧洲主动选择了一条有别于中美霸权竞争的差异化路径，重点押注社会适应与生态福祉，展现了制度自洽性，但这也决定了其在纯粹前沿硬核技术竞争上的防守姿态。（p. 10）
 >
 > > [!axis] 产业危机下既有研发预算的改换名目与财政幻觉
-> > 比较政治经济学研究指出，在地缘危机倒逼下，欧盟因缺乏超国家自主财政权，频繁将“地平线欧洲”等基础研发计划资金改换名目（repurposing），用以粉饰战略产业法案的中央投入，稀释了多边公共科研的自主性。
+> > 比较政治经济学研究指出，在地缘危机压力下，欧盟因缺乏超国家自主财政权，频繁将“地平线欧洲”等基础研发计划资金改换名目（repurposing），用以粉饰战略产业法案的中央投入，稀释了多边公共科研的自主性。
 > >
 > > - **[[Argument_Bulfone_2024_IAI|Bulfone et al. (2024)]]** 深入拆解《[[European Chips Act|欧洲芯片法案]]》财政结构指出，欧盟宣称的 430 亿欧元芯片战略中，中央预算出资仅 33 亿欧元，且这笔资金几乎全部来自对“地平线欧洲”第二支柱数字与工业研发既有资金流的包装借用；这种缺乏中央财政增量的拼凑做法不仅构成了“财政幻觉”，更暴露出超国家层面对成员国各自为战补贴竞赛的治理无力。（pp. 12–13）
 

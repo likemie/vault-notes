@@ -9,7 +9,7 @@ aliases:
 summary: "源自泰国原住民传统与泛灵论宇宙观的生命精神哲学构念，强调个体生命身心与精神元魄（Khwan）的紧密维系，以及依托社群安魂仪式维系集体连带与人际关照；在比较教育与去殖民区域治理视阈中，作为体现东南亚本土关怀伦理与精神照护的替代性认知系统，抵抗新自由主义高教的功利超竞争与情感疏离"
 type: concept
 domain: "educational-philosophy"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Ethics of Care]]"
   - "[[Ontology]]"
+  - "[[Overeducation]]"
   - "[[Epistemology]]"
   - "[[Discourse]]"
   - "[[Inclusive Education]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-12-08
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向个体身心整合、精神安定与社群照护网络紧密交织的内在生命[[Ontology|本体论]]状态。
-> - **用途** 帮助研究者透视现代高等教育过度理性化与市场化转型带来的学生孤独感与情感疏离，为构筑重情谊、促心理韧性的校园支持体系提供本土智慧。
+> - **用途** 帮助研究者透视现代高等[[Overeducation|教育过度]]理性化与市场化转型带来的学生孤独感与情感疏离，为构筑重情谊、促心理韧性的校园支持体系提供本土智慧。
 > - **边界** 区别于纯粹占卜式巫术迷信；该构念在泰国民众社会中主要发挥着加固家庭伦理、安抚社群创伤与重建人际互信的公共心理功能。
 
 > [!citation-card|notitle] 魂魄哲学与日常关怀伦理

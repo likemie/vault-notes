@@ -10,7 +10,7 @@ aliases:
 summary: "个体理解科学运作机制、批判性评估多源证据质量、接纳科学知识暂定性与不确定性，并在日常生活和公共审议中做出理性判断的核心公民素养，涵盖科学本质理解、证据辨析、认识论实践、抵御虚假信息与大模型幻觉，以及在公共政策中坚守基于客观实证可复现性与学术卓越的“金标准科学”评价心智。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 80
+related_count: 82
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -65,6 +65,8 @@ related_concepts:
   - "[[International Large-Scale Assessments]]"
   - "[[Variable]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Competence-Oriented Teaching]]"
+  - "[[Overeducation]]"
   - "[[Scientific Explanation]]"
   - "[[Discourse]]"
   - "[[Competitiveness]]"
@@ -110,7 +112,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-08-22
-updated: 2026-11-25
+updated: 2026-12-21
 ---
 
 ---
@@ -179,7 +181,7 @@ updated: 2026-11-25
 ---
 
 > [!concept-proposition] 命题一｜科学教育[[Paradigm|范式]]必须从少数专业精英预备转向面向全体公民的科学素养培育
-> **[[Citizen Science|公民科学]]素养[[Paradigm|范式]]与专业管网选拔冲突** 科学教育长期深陷为少数未来科学家奠基与为全体未来公民提供素养支撑的双重张力，当代课程哲学明确主张将全民科学素养置于首要地位。
+> **[[Citizen Science|公民科学]]素养[[Paradigm|范式]]与专业管网选拔冲突** 科学教育长期深陷为少数未来科学家打下专业基础与为全体未来公民提供素养支撑的双重张力，当代课程哲学明确主张将全民科学素养置于首要地位。
 
 > [!claim] Millar and Osborne (1998)
 > **公民导向范式转型** 科学教育必须从服务于大学专业学科输送少数预备科研人员的狭隘管网（[[STEM Education|STEM]] Pipeline）思维中解脱出来，首要使命在于为所有未来的公民提供理解科技争议、评估媒体报告、参与现代社会生活所需的科学素养。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, p. 31)]]
@@ -261,12 +263,12 @@ updated: 2026-11-25
 > | **政策决策证据素养** | 揭示立法者信源偏误短板并推进全政策社群 STEM 与数据分析技能建设 | 议会立法审议、政府科研采购与公共政策循证评估 | [[Argument_RoyalSociety_2026_ScienceForSociety_Ch05\|The Royal Society (2026, Ch. 5, pp. 82–83)]] |
 > | **教学协同与支架调节** | 揭示探究教学与直接教学协同的最佳平衡点，确立教师指导对科学素养发展的决定性作用 | 跨国大规模测评分析、K-12 科学探究课程设计、课堂探究活动类型筛选 | Chen et al. (2017); Aditomo and Klieme (2020); [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, pp. 5–6)]] |
 > | **金标准科学与去意识形态** | 确立基于实证可复现性与学术卓越的评价基准，清除科研资助中的非科学意识形态筛选 | 联邦基金资助评审改革、科研诚信建设、学术评价制度设计 | [[Michael Kratsios\|Kratsios (2026, pp. 24–25)]] |
-> | **跨国测评与情境重塑** | 测评脱离特定学科大纲考查成人生活应用，排名震荡反向驱动国家科学课程情境化改革 | 国际大规模测评反思、国家科学课程改革、能力导向教学项目设计 | [[Argument_Grek_2009_JEdPolicy\|Grek (2009)]] |
+> | **跨国测评与情境重塑** | 测评脱离特定学科大纲考查成人生活应用，排名震荡反向驱动国家科学课程情境化改革 | 国际大规模测评反思、国家科学课程改革、[[Competence-Oriented Teaching\|能力导向教学]]项目设计 | [[Argument_Grek_2009_JEdPolicy\|Grek (2009)]] |
 
 ---
 
 > [!dev-timeline] 科学素养[[Construct|构念]]演进脉络
-> - **1985 年 — Bodmer 报告确立普及基调与公众理解科学（PUS）传统** 英国皇家学会发布《公众理解科学》（Bodmer 报告），痛陈科学教育过度偏重事实识记的弊端，倡导 16 岁前义务教育全员普及科学素养，拉开了现代国家推动全民科学参与的序幕。[[Argument_RoyalSociety_2026_ScienceForSociety|(The Royal Society, 2026, pp. 4–5)]]
+> - **1985 年 — Bodmer 报告确立普及基调与公众理解科学（PUS）传统** 英国皇家学会发布《公众理解科学》（Bodmer 报告），痛陈科学[[Overeducation|教育过度]]偏重事实识记的弊端，倡导 16 岁前义务教育全员普及科学素养，拉开了现代国家推动全民科学参与的序幕。[[Argument_RoyalSociety_2026_ScienceForSociety|(The Royal Society, 2026, pp. 4–5)]]
 > - **1998–2000 年 — 《[[Beyond 2000 Report|Beyond 2000]]》报告确立[[Citizen Science|公民科学]]素养新构念** 米勒与奥斯本（Millar & Osborne, 1998）发表里程碑报告，明确提出面向公民的科学素养（Science Literacy for Citizenship），强调理解证据性质、[[Scientific Explanation|科学解释]]模式与社会科技争议评估，彻底颠覆了以大学升学为唯一导向的学科中心主义。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, p. 31)]]
 > - **2006–2018 年 — [[PISA]] 测评标准化与[[Epistemic Practices|认识论实践]]转向** [[OECD|经济合作与发展组织]]（OECD）将科学素养确立为 PISA 核心领域，实现了跨国标准化测量；同时 [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] 等学者推动认识论实践转向，破除教条的[[Scientific Method|科学方法]]神话，确立微观[[Discourse|话语]]协商与跨学科[[Heterogeneity|异质性]]视角。
 > - **2009 年 — 脱离课程大纲的成人生活科学素养与国际排名震荡** 索蒂里亚·格雷克（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, pp. 26–27, 29–30]]）揭示经合组织 PISA 将科学素养脱离国家具体课程大纲、锚定于成人生活功能性能力的认识论转型；并实证呈现德国在科学素养第 20 位震荡后，KMK 紧急启动“情境中的化学（CHIK）”与 SINUS 工程将理科教学转向情境化生活能力导向。

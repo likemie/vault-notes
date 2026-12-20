@@ -9,7 +9,7 @@ subtype: policy
 region: "china"
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 0
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -19,13 +19,18 @@ tags:
   - level/k12
   - subject/curriculum
   - theme/creativity
-related_concepts: []
+related_concepts:
+  - "[[Creative Literacy]]"
+  - "[[Serialization]]"
+  - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Top-Notch Innovative Talent]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zhang_Xiao_2026_EDR]]"
 confidence: medium
 status: draft
 created: 2026-12-21
@@ -54,7 +59,7 @@ updated: 2026-12-21
 > [!debates] 学术评析
 >
 > > [!axis] 课程指标细化 vs 要素拆解与实践后置
-> > 学者在考察该纲要时讨论指标序列化设计对日常课堂学习创新属性的影响。
+> > 学者在考察该纲要时讨论指标[[Serialization|序列化]]设计对日常课堂学习创新属性的影响。
 > >
 > > - **[[Argument_Zhang_Xiao_2026_EDR|张良和肖昕 (2026)]]** 指出该纲要呈现鲜明的要素拆解取向与一定程度的实践后置倾向，将义务教育定位于为未来持续开展创新实践打基础，使创新素养容易被处理为可分层推进与逐项训练的预设指标体系。[[Argument_Zhang_Xiao_2026_EDR|(张良和肖昕, 2026, pp. 98–99)]]
 
@@ -64,7 +69,7 @@ updated: 2026-12-21
 >
 > | 条目 | 类型 | 关系 |
 > |---|---|---|
-> | [[Creative Literacy]] | 概念 | 该课程指导纲要分维度、分年级细化培育的核心素养对象。 |
+> | [[Creative Literacy]] | 概念 | 该课程指导纲要分维度、分年级细化培育的[[21st Century Skills and Competencies Discourse\|核心素养]]对象。 |
 > | [[Top-Notch Innovative Talent]] | 概念 | 纲要总体定位所指向的长期人才培养目标。 |
 
 ---
