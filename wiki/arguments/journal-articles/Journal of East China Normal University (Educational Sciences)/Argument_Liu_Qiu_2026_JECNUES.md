@@ -107,7 +107,7 @@ issuing_organization: ""
 > 在新一轮科技革命与产业变革重构全球创新版图、各国围绕科技制高点与高端人才激烈竞争的背景下，世界教育中心、科技中心与人才中心的周期性转移遵循何种客观规律？科学家在三大中心联动演进中居于何种位置，对经济增长、教育发展与科技进步具有多大的统计促进效应？跨越 1930—2019 年九个科学家队列与主要发达经济体（七国集团成员国）及中国的长期分布动态，是否支持三大中心演变具有时空一致性的判断？
 
 > [!claim] 核心主张
-> 科学家位居世界教育、科技、人才三大中心演变的核心交汇位置，其复合学术影响力显著促进经济增长、科技进步与教育发展；横跨 1930—2019 年九个队列的相关性轨迹以及七国集团（Group of Seven, G7）与中国 150,049 名科学家的非参数分布表明，三大中心的演变呈现时空一致性。在[[Big Science|大科学]]时代推进[[EST Integrated Development|教育科技人才一体化发展]]，需在[[Epistemology|认识论]]上明确科学家的头雁地位、缩短科学家战略价值转化的时间差，并发挥国家选才育才的战略引领作用。
+> 科学家位居世界教育、科技、人才三大中心演变的核心交汇位置，其复合学术影响力显著促进经济增长、科技进步与教育发展；横跨 1930—2019 年九个队列的相关性轨迹以及[[Group of Seven|七国集团]]（Group of Seven, G7）与中国 150,049 名科学家的非参数分布表明，三大中心的演变呈现时空一致性。在[[Big Science|大科学]]时代推进[[EST Integrated Development|教育科技人才一体化发展]]，需在[[Epistemology|认识论]]上明确科学家的头雁地位、缩短科学家战略价值转化的时间差，并发挥国家选才育才的战略引领作用。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 168 个国家或地区的宏观教育质量、科技研发与经济人口指标，以及横跨应用科学、艺术与人文科学、经济与社会科学、健康科学与自然科学五大领域的 204,643 名科学家引文数据（1930—2019 年九个十年队列）。
@@ -120,10 +120,10 @@ issuing_organization: ""
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **教育中心理论（[[International Education Hubs\|Education Hubs]]）**<br>[[Jane Knight]] | 界定由本地与国际参与者构成的集群；教育规模更大、知识存量更丰富的地区更能培养并聚集人才，构成世界教育中心形成的空间前提（Knight, 2011）。 |
-> | **[[Scientific and Technical Human Capital\|科技人力资本]]**<br>（Scientific and Technical Human Capital, STHC） | 在舒尔茨（Schultz, 1961）区分人力资本与非人力资本基础上，进一步整合科学家的专业知识技能、个体[[Human Capital Theory\|人力资本]]禀赋与社会资本（Bozeman et al., 2001），解释科研合作（Bozeman & Corley, 2004）与科学外交（Knight, 2022）如何推动三大中心发展。 |
+> | **[[Scientific and Technical Human Capital\|科技人力资本]]**<br>（Scientific and Technical Human Capital, STHC） | 在[[Theodore Schultz\|舒尔茨]]（Schultz, 1961）区分人力资本与非人力资本基础上，进一步整合科学家的专业知识技能、个体[[Human Capital Theory\|人力资本]]禀赋与社会资本（Bozeman et al., 2001），解释科研合作（Bozeman & Corley, 2004）与[[Knowledge Diplomacy\|科学外交]]（Knight, 2022）如何推动三大中心发展。 |
 > | **[[Dual Labor Market Theory\|二元劳动力市场分割理论]]** | 阐明人力资本主次市场分化会强化国际人才流动的空间极化与明瑟收益差异；技术密集型企业的人才集聚型发展驱动全球高端科研人才定向迁移并带动高等教育协同演进（Alvarez & Royuela, 2022）。 |
 > | **[[Price Cumulative Advantage Model\|累积优势]]与生命周期技能形成**<br>[[Harriet Zuckerman]] | 解释资深科学家队列为何与经济、教育、科技呈现更高相关性（Zuckerman, 1977），而青年科学家正处能力产出敏感期与形成关键期，学术蓄积阶段对未来人力资本形成具备战略价值（Cunha et al., 2006）。 |
-> | **技术极理论（Technopole）与知识溢出** | 说明知识与技术的空间集聚可形成技术极并驱动追赶式技术飞跃（Castells & Hall, 1994），并通过地理邻近性（Peri, 2005）与科学家作为知识载体的跨国流动（Trippl, 2013; Glennon, 2024）促进技术跨区域传播。 |
+> | **[[Technopole\|技术极]]理论与[[Knowledge Spillover\|知识溢出]]** | 说明知识与技术的空间集聚可形成技术极并驱动追赶式技术飞跃（[[Manuel Castells\|Castells]] & Hall, 1994），并通过地理邻近性（Peri, 2005）与科学家作为知识载体的跨国流动（Trippl, 2013; Glennon, 2024）促进技术跨区域传播。 |
 
 > [!warrant]- 理论如何支撑论证
 > 三大中心构成围绕科学家联动的正反馈系统：教育中心为科技创新与人才供给提供主阵地，科技中心推动教育发展并开发人才资源，人才中心通过培养战略人才反哺教育与科技进步。这一系统将五类理论衔接为完整解释框架：教育中心理论与地理邻近溢出解释知识要素为何在特定区域集聚；[[Scientific and Technical Human Capital|科技人力资本]]与知识载体理论解释科学家如何通过[[Scientific Mobility|学术流动]]与合作把个体能力转化为区域创新资本；二元劳动力市场分割与技术极理论说明高端人才为何持续向高水平地区定向极化；累积优势与生命周期技能形成模型则直接解释了 1930—1989 年资深队列相关性较高、而 1990—2009 年青年队列出现低谷并需十至二十年积累的动态轨迹。
@@ -138,9 +138,9 @@ issuing_organization: ""
 > [!index-table] 核心[[Variable|变量]]操作化定义与编码规程
 > | [[Variable\|变量]]维度与分类 | [[Construct\|理论构念]]与操作化定义 | 核心指标、测量工具与处理规则 |
 > |---|---|---|
-> | **教育指数**<br>（Education Index, Edu） | 以学生[[Learning Outcomes\|学习结果]]作为世界教育中心的代理变量（Pritchett, 2001）。 | 整合近三十年 8 项国际与区域学生成绩测试：国际数学与科学趋势研究（[[TIMSS]]）、国际阅读能力进展研究（[[PIRLS]]）、国际学生评估项目（[[PISA]]）、南非和东非教育质量监测联盟项目（[[SACMEQ]]）、法语国家教育系统分析项目（[[PASEC]]）、拉丁美洲教育质量评估实验室项目（[[LLECE]]）、太平洋岛屿识字和识数评估项目（[[PILNA]]）与低年级阅读评估项目（Early Grade Reading Assessment, EGRA）；参照 Hanushek and Woessmann (2008) 与 Angrist et al. (2021) 以锚定测试折换率统一 2000 年以来口径并取对数。 |
-> | **科技指数**<br>（Science and Technology Index, STI） | 作为世界科技中心的代理变量，涵盖创新投入、科创环境与科技产出三个维度（Makkonen & van der Have, 2013; Shantal et al., 2023）。 | 整合[[World Bank\|世界银行]]全球治理指标（Worldwide Governance Indicators, WGI）、[[UNESCO Institute for Statistics\|联合国教科文组织统计研究所]]数据库（[[UNESCO]] Institute for Statistics, UIS）与世界信息通信技术指标（World Information and Communication Technology Indicators, World ICT Indicators）。纳入全职科创研发人员数（每百万人）、政府科创支出（%）、政府风险投资（%）、校企科创合作情况（分）、知识密集型岗位（%）、带宽速度（Mbps）、专利合作条约（Patent Cooperation Treaty, PCT）专利数（个）、高科技出口额（百万美元）与知识产权出口额（百万美元）。为防止多重共线性，绝对相关性超 0.95 的子指标赋权 0.5，其余赋权 1，经离差标准化法（Min-Max normalization）处理异常值后加权求均值并取对数。 |
-> | **人才指数**<br>（Talent Index, TI） | 作为世界人才中心的代理变量，度量高水平科学家的复合学术贡献（Lippi & Mattiuzzi, 2017; Ioannidis et al., 2016）。 | 选自摘要与引文数据库（[[Scopus]]）、谷歌学术（Google Scholar）、科睿唯安（Clarivate Analytics）与科学引文索引数据库（[[Web of Science]]），剔除自引数据。合并 1996—2022 年总引用数（$NC$）、独著被引数（$NCS$）、独著或第一作者被引数（$NCSF$）、独著或第一作者或最后作者被引数（$NCSFL$）、[[Jorge E. Hirsch\|Hirsch]]（2005）提出的 [[h-Index\|h 指数]]（$H$）以及 Schreiber（2008）提出的 [[hm-Index\|修正 h 指数]]（$H_m$），对六项标准化对数项求和并取几何平均值。 |
+> | **教育指数**<br>（Education Index, Edu） | 以学生[[Learning Outcomes\|学习结果]]作为世界教育中心的代理变量（Pritchett, 2001）。 | 整合近三十年 8 项国际与区域学生成绩测试：国际数学与科学趋势研究（[[TIMSS]]）、国际阅读能力进展研究（[[PIRLS]]）、国际学生评估项目（[[PISA]]）、南非和东非教育质量监测联盟项目（[[SACMEQ]]）、法语国家教育系统分析项目（[[PASEC]]）、拉丁美洲教育质量评估实验室项目（[[LLECE]]）、太平洋岛屿识字和识数评估项目（[[PILNA]]）与[[EGRA|低年级阅读评估项目]]（Early Grade Reading Assessment, EGRA）；参照 Hanushek and Woessmann (2008) 与 Angrist et al. (2021) 以[[Education Index Conversion Factor|锚定测试公约折换率]]统一 2000 年以来口径并取对数。 |
+> | **科技指数**<br>（Science and Technology Index, STI） | 作为世界科技中心的代理变量，涵盖创新投入、科创环境与科技产出三个维度（Makkonen & van der Have, 2013; Shantal et al., 2023）。 | 整合[[World Bank\|世界银行]]全球治理指标（Worldwide Governance Indicators, WGI）、[[UNESCO Institute for Statistics\|联合国教科文组织统计研究所]]数据库（[[UNESCO]] Institute for Statistics, UIS）与世界信息通信技术指标（World Information and Communication Technology Indicators, World ICT Indicators）。纳入全职科创研发人员数（每百万人）、政府科创支出（%）、政府风险投资（%）、校企科创合作情况（分）、知识密集型岗位（%）、带宽速度（Mbps）、专利合作条约（Patent Cooperation Treaty, PCT）专利数（个）、高科技出口额（百万美元）与知识产权出口额（百万美元）。为防止多重共线性，绝对相关性超 0.95 的子指标赋权 0.5，其余赋权 1，经[[Min-Max Normalization|离差标准化法]]（Min-Max normalization）处理异常值后加权求均值并取对数。 |
+> | **人才指数**<br>（Talent Index, TI） | 作为世界人才中心的代理变量，度量高水平科学家的复合学术贡献（Lippi & Mattiuzzi, 2017; Ioannidis et al., 2016）。 | 选自摘要与引文数据库（[[Scopus]]）、[[Google Scholar\|谷歌学术]]（Google Scholar）、科睿唯安（Clarivate Analytics）与科学引文索引数据库（[[Web of Science]]），剔除自引数据。合并 1996—2022 年总引用数（$NC$）、独著被引数（$NCS$）、独著或第一作者被引数（$NCSF$）、独著或第一作者或最后作者被引数（$NCSFL$）、[[Jorge E. Hirsch\|Hirsch]]（2005）提出的 [[h-Index\|h 指数]]（$H$）以及 Schreiber（2008）提出的 [[hm-Index\|修正 h 指数]]（$H_m$），按[[Composite Citation Indicator\|复合引文指标]]对六项标准化对数项求和并取几何平均值。 |
 > | **国家或地区特征** | 刻画宏观经济发展水平与人口、地理背景条件。 | 以人均国内生产总值（Gross Domestic Product, GDP，2024 年计价美元，取对数）作为经济发展水平代理变量，并控制人口增长率（%）、收入水平与地理特征。 |
 >
 > **图表解读** 四类核心指标借用信息熵整合多源数据，核心变量统一取对数以降低伪回归与异方差风险；个别缺失值用插值法与移动平均法外推插补。
@@ -239,7 +239,7 @@ issuing_organization: ""
 >   法国政府大力支持科学发展，建立世俗化的统一国家教育体制，依托体系化与制度化发展成为世界教育与科学中心（Ben-David, 1970）。
 >
 > - **19 世纪末至 20 世纪初德国：科研竞赛与教学科研结合**
->   在近代大学改革推动下，德国普及科研竞赛模式并贯彻教学与科研相结合原则，依托顶尖科学家培养机构、充足经费与设备支持，在科研效率与育才效能方面占据世界前列（约瑟夫·本·戴维, 1988）。
+>   在近代大学改革推动下，德国普及科研竞赛模式并贯彻教学与科研相结合原则，依托顶尖科学家培养机构、充足经费与设备支持，在科研效率与育才效能方面占据世界前列（[[Joseph Ben-David\|约瑟夫·本·戴维]], 1988）。
 >
 > - **一战后美国：高度分化的高等教育与组织结构**
 >   美国发展出高度分化与复杂的高等教育制度和学术组织，在人文性与科学性的再平衡中逐步取代德国成为新的世界中心（Ben-David, 1980）。
@@ -317,7 +317,7 @@ issuing_organization: ""
 > **注** 括号内为[[Standard Error|标准误]]；*、**、*** 分别表示在 10%、5% 和 1% 水平上显著。
 
 > [!warrant]- 人才指数影响经济、教育与科技的三条作用渠道
-> - **经济增长渠道（+4.1%）** [[Original Innovation Capability|原始创新]]型科学家创造的[[Intellectual Capital|知识资本]]通过技术扩散与知识外溢转化为社会收益，一方面提高[[Total Factor Productivity|全要素生产率]]与社会边际生产率，另一方面提升社会平均人力资本水平并改善福利（Jones & Romer, 2010）。
+> - **经济增长渠道（+4.1%）** [[Original Innovation Capability|原始创新]]型科学家创造的[[Intellectual Capital|知识资本]]通过技术扩散与知识外溢转化为社会收益，一方面提高[[Total Factor Productivity|全要素生产率]]与社会边际生产率，另一方面提升社会平均人力资本水平并改善福利（[[New Growth Theory\|新增长理论]]；Jones & Romer, 2010）。
 > - **教育发展渠道（+1.3%）** 科学家通过传递科研过程、澄清学科概念、解构科学模型、参与科教研究与培养科学教师深度参与科学教育，衔接科学实践与教学资源（朱晶和姜雪峰, 2024）。
 > - **科技进步渠道（+5.4%）** 人才弹性在三者中最高；科学家兼具异质互补的科学知识与产业知识，其区域集聚促进学术与技术融合并产生聚集效应，为技术创新提供动能（Lee et al., 2018; 侯纯光等, 2025）。
 

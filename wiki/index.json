@@ -21948,6 +21948,16 @@
     ]
   },
   {
+    "title": "Knowledge Spillover",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Knowledge Spillover.md",
+    "aliases": [
+      "知识溢出",
+      "知识外溢",
+      "knowledge spillovers"
+    ]
+  },
+  {
     "title": "Lead-and-Learn Paradigm",
     "type": "concept",
     "path": "wiki/concepts/science-policy/Lead-and-Learn Paradigm.md",
@@ -22772,6 +22782,16 @@
     "aliases": [
       "技术型社会契约",
       "能力中心型契约"
+    ]
+  },
+  {
+    "title": "Technopole",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Technopole.md",
+    "aliases": [
+      "技术极",
+      "科技极",
+      "technopoles"
     ]
   },
   {
@@ -32338,6 +32358,16 @@
     ]
   },
   {
+    "title": "Composite Citation Indicator",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Composite Citation Indicator.md",
+    "aliases": [
+      "复合引文指标",
+      "c-score",
+      "复合引用指标"
+    ]
+  },
+  {
     "title": "Composite Reliability",
     "type": "method",
     "path": "wiki/methods/quantitative/Composite Reliability.md",
@@ -32672,6 +32702,16 @@
     ]
   },
   {
+    "title": "Education Index Conversion Factor",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Education Index Conversion Factor.md",
+    "aliases": [
+      "锚定测试公约折换率",
+      "国际测试分数校准法",
+      "测试公约折换率"
+    ]
+  },
+  {
     "title": "Effect Size",
     "type": "method",
     "path": "wiki/methods/quantitative/Effect Size.md",
@@ -32906,6 +32946,18 @@
       "格兰杰因果检验",
       "格兰杰因果分析",
       "Granger Causality"
+    ]
+  },
+  {
+    "title": "Grey Prediction Model",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Grey Prediction Model.md",
+    "aliases": [
+      "GM(1,1)",
+      "GM(1,1)灰色预测法",
+      "灰色预测法",
+      "灰色预测模型",
+      "Grey Model"
     ]
   },
   {
@@ -33494,6 +33546,17 @@
       "元回归",
       "meta-regression analysis",
       "元回归分析"
+    ]
+  },
+  {
+    "title": "Min-Max Normalization",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Min-Max Normalization.md",
+    "aliases": [
+      "离差标准化法",
+      "最小-最大标准化",
+      "极差标准化",
+      "Min-Max Scaling"
     ]
   },
   {
@@ -43045,6 +43108,16 @@
     ]
   },
   {
+    "title": "Joseph Ben-David",
+    "type": "person",
+    "path": "wiki/persons/us/Joseph Ben-David.md",
+    "aliases": [
+      "约瑟夫·本·戴维",
+      "本·戴维",
+      "Ben-David, J."
+    ]
+  },
+  {
     "title": "Joseph L. Goldstein",
     "type": "person",
     "path": "wiki/persons/us/Joseph L. Goldstein.md",
@@ -44284,6 +44357,17 @@
       "斯考切波",
       "Skocpol, T.",
       "Theda R. Skocpol"
+    ]
+  },
+  {
+    "title": "Theodore Schultz",
+    "type": "person",
+    "path": "wiki/persons/us/Theodore Schultz.md",
+    "aliases": [
+      "西奥多·舒尔茨",
+      "舒尔茨",
+      "Theodore W. Schultz",
+      "Schultz, T. W."
     ]
   },
   {
@@ -50966,6 +51050,17 @@
     "subtype": "program"
   },
   {
+    "title": "EGRA",
+    "type": "fact",
+    "path": "wiki/facts/global/EGRA.md",
+    "aliases": [
+      "低年级阅读评估项目",
+      "早期阅读评估",
+      "Early Grade Reading Assessment"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "First International Mathematics Study",
     "type": "fact",
     "path": "wiki/facts/global/First International Mathematics Study.md",
@@ -52484,6 +52579,16 @@
     "aliases": [
       "中非合作论坛",
       "FOCAC"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Group of Seven",
+    "type": "fact",
+    "path": "wiki/facts/multi/Group of Seven.md",
+    "aliases": [
+      "七国集团",
+      "G7"
     ],
     "subtype": "organization"
   },

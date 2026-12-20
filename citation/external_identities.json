@@ -4830,7 +4830,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
-        "wiki/concepts/competency-and-assessment/Learning Outcomes.md"
+        "wiki/concepts/competency-and-assessment/Learning Outcomes.md",
+        "wiki/methods/quantitative/Education Index Conversion Factor.md"
       ],
       "title": "Measuring human capital using global learning data"
     },
@@ -23402,7 +23403,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
+        "wiki/concepts/science-policy/Technopole.md"
       ],
       "title": "Technopoles of the World: The Making of 21st Century Industrial Complexes"
     },
@@ -49707,6 +49709,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
+        "wiki/concepts/science-policy/Knowledge Spillover.md",
         "wiki/concepts/science-policy/Scientific and Technical Human Capital.md"
       ],
       "title": "Skilled immigrants, firms, and the global geography of innovation"
@@ -55707,7 +55710,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
-        "wiki/concepts/competency-and-assessment/Learning Outcomes.md"
+        "wiki/concepts/competency-and-assessment/Learning Outcomes.md",
+        "wiki/methods/quantitative/Education Index Conversion Factor.md"
       ],
       "title": "The role of cognitive skills in economic development"
     },
@@ -63920,6 +63924,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
+        "wiki/methods/quantitative/Composite Citation Indicator.md",
         "wiki/methods/quantitative/h-Index.md",
         "wiki/methods/quantitative/hm-Index.md"
       ],
@@ -67309,7 +67314,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
+        "wiki/concepts/science-policy/Knowledge Spillover.md"
       ],
       "title": "The new Kaldor facts: ideas, institutions, population, and human capital"
     },
@@ -73161,7 +73167,8 @@
         "wiki/arguments/journal-articles/International Journal of Educational Development/Argument_Qu_2024_IJED.md",
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
         "wiki/concepts/higher-education/Internationalization at Home.md",
-        "wiki/concepts/higher-education/Sino-Foreign Cooperation in Running Schools.md"
+        "wiki/concepts/higher-education/Sino-Foreign Cooperation in Running Schools.md",
+        "wiki/concepts/science-policy/Technopole.md"
       ],
       "title": "Education hubs: A fad, a brand, an innovation?"
     },
@@ -92167,7 +92174,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
+        "wiki/facts/multi/Group of Seven.md"
       ],
       "title": "Developed Nations and the Economic Impact of Globalization"
     },
@@ -103843,7 +103851,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
+        "wiki/concepts/science-policy/Knowledge Spillover.md"
       ],
       "title": "Determinants of knowledge flows and their effect on innovation"
     },
@@ -120932,7 +120941,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md"
+        "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
+        "wiki/methods/quantitative/Min-Max Normalization.md"
       ],
       "title": "A novel approach for data feature weighting using correlation coefficients and min-max normalization"
     },
@@ -134521,6 +134531,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
+        "wiki/concepts/science-policy/Knowledge Spillover.md",
         "wiki/concepts/science-policy/Scientific and Technical Human Capital.md"
       ],
       "title": "Scientific mobility and knowledge transfer at the interregional and intraregional level"
