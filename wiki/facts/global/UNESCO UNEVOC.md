@@ -48,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-11-11
+updated: 2026-12-20
 ---
 
 ---
@@ -66,9 +66,9 @@ updated: 2026-11-11
 ---
 
 > [!dev-timeline] 组织发展历程
-> - **1999–2005 实体奠基与全球网络初创期** 1999 年首尔大会倡议，2000 年波恩中心成立，启动 UNEVOC 联络网（UNEVOC Network），吸纳首批国家级职教研究机构与主管部门。
-> - **2006–2015 战略深化与知识库制度化** 创设 TVETipedia 词汇术语库与国家职教概况数据库（TVET Country Profiles），发布跨国技能治理比较研究，推动绿色技能纳入国际职教议程。
-> - **2016–至今 数字转型与证据中介枢纽化** 落实《联合国教科文组织职业技术教育与培训战略（2016–2021 及 2022–2029）》，推出职教领导力发展计划（TVET Leadership Programme），常态化运营优质实践案例库（Promising Practices），在疫后复苏与绿色低碳转型中充当全球技能证据中枢。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 23, 44)]]
+> - **1999–2005 — 实体设立与全球网络初创期** 1999 年首尔大会倡议，2000 年波恩中心成立，启动 UNEVOC 联络网（UNEVOC Network），吸纳首批国家级职教研究机构与主管部门。
+> - **2006–2015 — 战略深化与知识库制度化** 创设 TVETipedia 词汇术语库与国家职教概况数据库（TVET Country Profiles），发布跨国技能治理比较研究，推动绿色技能纳入国际职教议程。
+> - **2016–至今 — 数字转型与证据中介枢纽化** 落实《联合国教科文组织职业技术教育与培训战略（2016–2021 及 2022–2029）》，推出职教领导力发展计划（TVET Leadership Programme），常态化运营优质实践案例库（Promising Practices），在疫后复苏与绿色低碳转型中充当全球技能证据中枢。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 23, 44)]]
 
 ---
 
@@ -86,9 +86,32 @@ updated: 2026-11-11
 
 ---
 
-> [!tension] 治理张力与学术讨论
-> - **[[Two-Mode Network Analysis|两模网络分析]]中的高频用户粘性** 在教科文组织对全球教育证据调阅网络的研究中，UNEVOC 在供给侧获得 5 次提名，而在需求侧获得超过 15 次决策用户引用。在各类专门性国际中心中，该机构展现出极高的实务应用价值，有效弥补了基础教育之外职业培训领域的证据断层。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 22–24)]]
-> - **产业劳动力市场快速迭代与多边规程滞后性的张力** 学术讨论指出，联合国一类机构兼具多边官方协调与实证中介职能，在面对新兴人工智能与绿色工业催生的技能剧变时，多边磋商机制制定的指导方针往往需要较长审议周期，如何保持前沿产业敏感度并及时转化为灵活教学规范仍具持续挑战。
+> [!finding-cards] 关键成效与辐射影响
+> - **[[Two-Mode Network Analysis|两模网络分析]]中的高频用户粘性** 在教科文组织对全球教育证据调阅网络的研究中，UNEVOC 在供给侧获得 5 次提名，而在需求侧获得超过 15 次决策用户引用。在各类专门性国际中心中，该机构展现出突出的实务应用价值，有效弥补了基础教育之外职业培训领域的证据断层。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 22–24)]]
+
+---
+
+> [!debates] 核心争议交锋
+>
+> > [!axis] 产业技能快速迭代 vs 多边规程审议周期
+> > 围绕联合国专门中心如何在冗长的多边磋商程序与快速演化的产业技能需求之间保持敏捷响应展开讨论。
+> >
+> > - **制度滞后质疑** 联合国一类机构兼具多边官方协调与实证中介职能，面对人工智能与绿色工业催生的技能剧变时，多边磋商机制制定的指导方针审议周期较长，转化为灵活教学规范面临持续挑战。
+> > - **网络协同回应** 依托全球 250 余家 UNEVOC 中心构成的实践网络与优质实践案例库，中心通过同伴互访与领导力研训缩短实证案例向地方规划转化的路径。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 23, 44)]]
+
+---
+
+> [!entry-map] 相关条目网络
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[UNESCO]] | Fact (Organization) | UNESCO-UNEVOC 所属母体联合国专门机构。 |
+> | [[International Labour Organization]] | Fact (Organization) | 共同参与跨机构职教工作组与国际技能标准研制的合作伙伴。 |
+> | [[OECD]] | Fact (Organization) | 协同开展国际技能指标研制的跨国多边组织。 |
+> | [[UN Sustainable Development Goals]] | Fact (Policy) | 中心核心法定职责聚焦推进 SDG 4.4 青年与成年人就业技能目标。 |
+> | [[Knowledge Mediation]] | Concept | 中心在全球职业技能治理网络中承担的实证转译与知识中介功能。 |
+> | [[Lifelong Learning]] | Concept | 中心职业技术教育与培训战略所锚定的终身学习框架。 |
+> | [[Two-Mode Network Analysis]] | Method | 揭示中心在供给侧与决策需求侧高频调阅地位的网络测度方法。 |
 
 ---
 

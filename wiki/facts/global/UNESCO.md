@@ -150,7 +150,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 > [!claim] 核心定位
@@ -319,11 +319,11 @@ updated: 2026-12-19
 > >
 > > - **批判与微观人类学视角（[[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]）** 指出教科文组织《全民教育全球监测报告》（2006）广泛宣示女性识字具有普适发展效应，但各国对识字的定义与测度标准差异巨大，单纯依赖宏观指标容易使用缺乏真实可比性的数据；统计研究所（UIS）官员亦承认，国际机构对还原主义统计的偏好构成了重视复杂地方情境的根本障碍。[[Argument_Vavrus_2006_CICE|(UNESCO, 2006; Vavrus & Bartlett, 2006, pp. 95–96, 99)]]
 > > - **宏观多边监测立场** 辩称跨国宏观指标虽然存在粗略性，但为全球动员教育资源、追踪可持续发展目标提供了不可或缺的统一标尺与问责依据。
+
+> [!citation-card] 琼斯与科尔曼论《德洛尔报告》作为教科文组织应对南北夹击的地缘政治反击
+> 菲利普·琼斯（Phillip Jones）与戴维·科尔曼（David Coleman, 2005）揭示，1996 年联合国教科文组织发布的里程碑式报告《学习：内在的财富》（德洛尔报告），实质上是该机构在领导权遭受严重危机时的直接产物。当时，教科文组织深感自身在全球教育治理中的威权正被迅速侵蚀：在北方发达国家面临经合组织（OECD）的步步进逼，在南方发展中国家则遭受资金实力雄厚的世界银行的全面挤压；德洛尔报告正是教科文组织为赢回政治合法性与公众声誉而发动的一场明确的公开反击。[[Argument_Beech_2009_GlobalGarden|(Jones & Coleman, 2005, cited in Beech, 2009b, pp. 347–348)]]
 >
-> > [!citation-card] 琼斯与科尔曼论《德洛尔报告》作为教科文组织应对南北夹击的地缘政治反击
-> > 菲利普·琼斯（Phillip Jones）与戴维·科尔曼（David Coleman, 2005）揭示，1996 年联合国教科文组织发布的里程碑式报告《学习：内在的财富》（德洛尔报告），实质上是该机构在领导权遭受严重危机时的直接产物。当时，教科文组织深感自身在全球教育治理中的威权正被迅速侵蚀——在北方发达国家面临经合组织（OECD）的步步进逼，在南方发展中国家则遭受资金实力雄厚的世界银行的全面挤压；德洛尔报告正是教科文组织为赢回政治合法性与公众声誉而发动的一场明确的公开反击。[[Argument_Beech_2009_GlobalGarden|(Jones & Coleman, 2005, cited in Beech, 2009b, pp. 347–348)]]
-> >
-> > *UNESCO’s report Learning: The Treasure Within (1996) can be seen as an outcome of a crisis of leadership in an organisation that felt that its authority was being eroded by the OECD in the North and the World Bank in the South; the Delors Report was a clear public offensive to regain political legitimacy.*
+> *UNESCO’s report Learning: The Treasure Within (1996) can be seen as an outcome of a crisis of leadership in an organisation that felt that its authority was being eroded by the OECD in the North and the World Bank in the South; the Delors Report was a clear public offensive to regain political legitimacy.*
 
 > [!citation-card] 战后多边教育危机的普遍主义建构
 > [[Philip H. Coombs|菲利普·库姆斯]]（Philip H. Coombs）曾任美国助理国务卿，不仅是教科文组织[[International Institute for Educational Planning|国际教育规划研究所]]（IIEP）的首任所长，更撰写了极具影响力的开创性著作《世界教育危机》（1968）。他比任何人都更鲜明地人格化体现了西方多边体系的普遍主义主张；尽管冷战时期铁幕对岸对这部著作提出过严厉的[[Ideology Critique|意识形态批判]]，但它成功将教育危机塑造成一个全人类共同面对的不可逆转的全球命题。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 542)]]
