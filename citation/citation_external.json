@@ -11794,8 +11794,6 @@
     "Graham Nuthall, 2007": "Graham Nuthall, 2007",
     "Graham Smith (2000)": "Graham Smith, 2000",
     "Graham Smith, 2000": "Graham Smith, 2000",
-    "Graham Wallas (1926)": "Graham Wallas, 1926",
-    "Graham Wallas, 1926": "Graham Wallas, 1926",
     "Graham et al. (2006)": "Graham et al., 2006",
     "Graham et al. (2012a)": "Graham et al., 2012a",
     "Graham et al. (2012b)": "Graham et al., 2012b",
@@ -122602,21 +122600,6 @@
       ],
       "title": ""
     },
-    "Graham Wallas, 1926": {
-      "aliases": [
-        "Graham Wallas, 1926",
-        "Graham Wallas (1926)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Graham Wallas, 1926"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/competency-and-assessment/Incubation.md"
-      ],
-      "title": ""
-    },
     "Graham et al., 2006": {
       "aliases": [
         "Graham et al., 2006",
@@ -174527,7 +174510,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
-        "wiki/concepts/educational-philosophy/Determinism.md"
+        "wiki/concepts/educational-philosophy/Determinism.md",
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
       ],
       "title": "Deterministic nonperiodic flow"
     },
@@ -174624,7 +174608,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
       ],
       "title": "The frequency distribution of scientific productivity"
     },
@@ -269675,7 +269660,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+        "wiki/concepts/educational-policy-reform/Talent Diversity.md"
       ],
       "title": "Biodiversity and ecological redundancy"
     },

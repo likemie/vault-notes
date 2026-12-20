@@ -8,7 +8,7 @@ aliases:
 summary: "人群在先天禀赋、后天经验与志趣交互作用下形成的差异化能力谱系；在教育政策与拔尖创新人才培养分析中，该概念既用于衡量同质化教育体系对个体独特潜能的压制损耗，也从复杂适应系统与生态冗余视角说明做大分母、保护多样性对提升顶尖创新涌现概率的必要性。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 20
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
