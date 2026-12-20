@@ -46632,6 +46632,18 @@
     "subtype": "program"
   },
   {
+    "title": "Strengthening Basic Disciplines Program",
+    "type": "fact",
+    "path": "wiki/facts/china/Strengthening Basic Disciplines Program.md",
+    "aliases": [
+      "强基计划",
+      "基础学科招生改革试点",
+      "Strong Foundation Program",
+      "Pilot Program of Enrollment Reform in Basic Disciplines"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Study in China",
     "type": "fact",
     "path": "wiki/facts/china/Study in China.md",
@@ -46651,6 +46663,18 @@
       "千人计划",
       "Thousand Talents Plan",
       "TTP"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Top-Notch Students Training Program",
+    "type": "fact",
+    "path": "wiki/facts/china/Top-Notch Students Training Program.md",
+    "aliases": [
+      "基础学科拔尖学生培养计划",
+      "拔尖计划2.0",
+      "拔尖计划",
+      "Top-Notch Students Training Program 2.0"
     ],
     "subtype": "program"
   },
@@ -62374,6 +62398,11 @@
     "title": "Argument_Golovchin_2019_ESC",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Economic and Social Changes Facts, Trends, Forecast/Argument_Golovchin_2019_ESC.md"
+  },
+  {
+    "title": "Argument_He_Zhang_Wang_2026_EduEcon",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md"
   },
   {
     "title": "Argument_Edmondson_2005_EPAA",

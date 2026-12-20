@@ -35,7 +35,6 @@ related_concepts:
   - "[[Technological Catch-up]]"
   - "[[Horizontal Coordination]]"
   - "[[Original Innovation Capability]]"
-  - "[[Regionness]]"
   - "[[Research Universities]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -76,7 +75,7 @@ title: "Argument_Zhao_Li_2026_EDR"
 argument_key: "Argument_Zhao_Li_2026_EDR"
 argument_display_title: "教育科技人才一体发展何以促进经济增长"
 argument_kind: "journal-article"
-argument_related_count: 37
+argument_related_count: 36
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -118,7 +117,7 @@ issuing_organization: ""
 > | **耦合协调理论**<br>[[Coupling Coordination Theory]] | 从系统一致性与相互支撑出发，解释优质教育支撑前沿科技、科技牵引教育变革、高素质人才驱动技术突破的互促关系，将三者量化为十级协调状态。 |
 
 > [!warrant]- 理论如何支撑论证
-> 新古典增长理论、内生增长理论与人力资本理论共同说明：教育培养人才、人才支撑科技、科技反哺教育构成了超越单一要素叠加的增长动能（李立国, 2025; 裴哲, 2023）。创新[[Ecological Systems Theory|生态系统理论]]将其转化为可操作的指标价值链，耦合协调理论进一步把三大子系统压缩为兼顾协同均衡与整体水平的综合指数 $D_{st}$。在计量识别端，由于既有文献确认创新驱动的本质体现为 TFP 提升（刘志彪和凌永辉, 2020; 张心悦和马莉萍, 2022），同时引入产出侧传统 TFP 与国内吸收侧福利相关 TFP，便可检验一体发展经由生产效率与福利创造双渠道影响对数人均国内生产总值（Gross Domestic Product, GDP）的理论机制。
+> 新古典增长理论、内生增长理论与人力资本理论共同说明：教育培养人才、人才支撑科技、科技反哺教育构成了超越单一要素叠加的增长动能（李立国, 2025; 裴哲, 2023）。创新生态系统理论将其转化为可操作的指标价值链，耦合协调理论进一步把三大子系统压缩为兼顾协同均衡与整体水平的综合指数 $D_{st}$。在计量识别端，由于既有文献确认创新驱动的本质体现为 TFP 提升（刘志彪和凌永辉, 2020; 张心悦和马莉萍, 2022），同时引入产出侧传统 TFP 与国内吸收侧福利相关 TFP，便可检验一体发展经由生产效率与福利创造双渠道影响对数人均国内生产总值（Gross Domestic Product, GDP）的理论机制。
 
 ### 核心变量与操作化编码表
 
@@ -177,7 +176,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 多源筛选与客观赋权避免主观偏差
 
 > [!proc] 指标体系构建与赋权四阶段程序
-> 1. **备选指标凝练** 立足人力资本理论与创新生态系统理论，借鉴 OECD《[[Education at a Glance|教育概览]]》（Education at a Glance）、世界银行[[Performance Indicators|教育指标]]体系、[[UN Sustainable Development Goals|联合国可持续发展目标]]（Sustainable Development Goals），以及全球创新指数（Global Innovation Index）与欧洲创新记分牌（European Innovation Scoreboard），经文献梳理与专家访谈形成 35 个备选三级指标。
+> 1. **备选指标凝练** 立足人力资本理论与创新[[Ecological Systems Theory|生态系统理论]]，借鉴 OECD《[[Education at a Glance|教育概览]]》（Education at a Glance）、世界银行[[Performance Indicators|教育指标]]体系、[[UN Sustainable Development Goals|联合国可持续发展目标]]（Sustainable Development Goals），以及全球创新指数（Global Innovation Index）与欧洲创新记分牌（European Innovation Scoreboard），经文献梳理与专家访谈形成 35 个备选三级指标。
 > 2. **跨国面板筛选** 匹配 162 个国家 1995–2020 年面板数据，剔除缺失率超 20% 或关键国家严重缺失的指标，保留 24 个有效三级指标。
 > 3. **质量统计检验** 通过 Pearson 相关系数与因子分析验证指标的代表性与结构质量。
 > 4. **客观熵值赋权** 基于客观熵值法计算各指标信息熵与权重系数，避免主观赋权偏差。
@@ -448,7 +447,7 @@ issuing_organization: ""
 >    - **突出企业创新主体地位** 支持领军企业联合高校、科研院所组建创新联合体承担国家重大科技项目，推动需求导向研发与科技成果向现实生产力转化。
 > 3. **立足区域发展阶段差异，实施分层次推进策略**
 >    - **欠发达地区** 保障基础教育质量与公平，发展契合地方需求的职业教育，建设基础性科研平台并稳定人才队伍。
->    - **中等发展水平地区** 强化应用型高校与地方产业深度对接，构建[[Regionness|区域性]]产业技术协同创新网络。
+>    - **中等发展水平地区** 强化应用型高校与地方产业深度对接，构建区域性产业技术协同创新网络。
 >    - **发达地区** 支持探索前沿创新生态，鼓励顶尖[[Research Universities|研究型大学]]聚焦基础科学和颠覆性技术创新，培育未来增长新动能。
 
 ---

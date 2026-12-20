@@ -11,7 +11,7 @@ summary: "利用满足相关性与排他性约束的外生工具变量阻断反�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 31
+method_related_count: 33
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -56,10 +56,12 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Abraham Wald]]"
-related_facts: []
+related_facts:
+  - "[[Strengthening Basic Disciplines Program]]"
 related_arguments:
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Zhao_Li_2026_EDR]]"
+  - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
 confidence: high
 status: completed
 created: 2026-11-02
@@ -182,3 +184,4 @@ updated: 2026-12-20
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 将工具变量法确立为科学学因果推断三大准实验支柱之一，以拓扑图阐释排他性约束，综述利用多云天气识别望远镜时间因果效应、二战政治清洗识别同行溢出及委员会性别构成的经典实证应用（pp. 341–350）。
 > - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在稳健性检验中采用异方差构造的工具变量法缓解教育科技人才耦合协调度与经济增长之间的反向因果和遗漏变量问题（系数 $1.686, p<0.01$；Cragg–Donald Wald $F=77.676$，Hansen–$J$ $p=0.343$）。
+> - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 以 1952 年院系调整各省迁入 985 院系数量与当年国家财政性教育经费对数的交乘项作为[[Strengthening Basic Disciplines Program|强基计划]]工具变量，通过两阶段最小二乘法（$F=18.37$）处理内生性。

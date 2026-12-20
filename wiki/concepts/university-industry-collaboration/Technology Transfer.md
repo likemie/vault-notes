@@ -9,7 +9,7 @@ aliases:
 summary: "大学与科研机构将科学发现与工程知识转化为产业应用、商业产品及社会生产力的全过程。除以《拜杜法案》为核心的专利排他许可与衍生孵化路径外，战后信息技术体系亦证实了公共领域开源披露与人才流动的决定性作用；当代科技政策进一步依托敏捷授权协议与跨国联合实验室平台，将技术转移深度锚定于国家制造能力与战略性产业走廊。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 95
+related_count: 99
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -67,7 +67,9 @@ related_concepts:
   - "[[Theoretical Perspective]]"
   - "[[Regional Innovation System]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[Knowledge Spillover]]"
   - "[[University Spin-Out]]"
+  - "[[EST Integrated Development]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Developmental State]]"
@@ -104,6 +106,7 @@ related_facts:
   - "[[Forum on China-Africa Cooperation]]"
   - "[[Belt and Road Education Action Plan]]"
   - "[[Regional University Alliances]]"
+  - "[[Strengthening Basic Disciplines Program]]"
 related_arguments:
   - "[[Argument_Susalka_Carbone_2025_IP_Web]]"
   - "[[Argument_Fabrizio_Mowery_2005_REI]]"
@@ -118,12 +121,13 @@ related_arguments:
   - "[[Argument_Gilison_Wilson_2025_UniversityStartups]]"
   - "[[Argument_Glitz_2020_AmEconRev]]"
   - "[[Argument_Thompson_et_al_2018_RP]]"
+  - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
   - "[[Argument_King_2020_ECNUROE]]"
   - "[[Argument_OxfordUIDP_2019_UIPartnerships]]"
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-13
+updated: 2026-12-20
 ---
 
 ---
@@ -348,6 +352,7 @@ updated: 2026-12-13
 > | [[Argument_Susalka_Carbone_2025_IP_Web\|Susalka and Carbone (2025)]] | 2023年美国全美大学[[University-Industry Collaboration\|产学合作]]资助与技术转移 | 行业统计调查（AUTM） | 产学合作研究资助总额与联邦资助份额演变 | 2023年全美产学合作科研资助超 71 亿美元；联邦资助占大学研发支出比例由 1991 年约 70% 降至 2021 年不足 60% | — | 说明大学研发资金来源多元化趋势以及正式技术转移合同谈判在财务上的关键权重 |
 > | [[Argument_Mody_2017_MOH\|Mody (2017)]] | 1970–1990 年代美国微电子产学中心（[[Silicon Structures Project\|SSP]]、[[National Research and Resource Facility for Submicron Structures\|NRRFSS]]、CIS）与生物医疗跨界转化 | 历史档案考证与比较[[Process Tracing\|过程追踪]] | 外部用户占比、咨询辐射机构数与跨界专利许可成效 | 康奈尔 NRRFSS 外部用户达 60%（12% 工业界），为 40 余家机构提供微细加工建设咨询；基因枪成为康奈尔史上最高额专利版税技术转移；斯坦福 CIS 孵化出 Affymetrix DNA 微阵列芯片 | 定性历史档案证据分析 | 适用于重资产微纳加工平台型技术转移与向生命科学跨界转化情境 |
 > | [[Argument_Thompson_et_al_2018_RP\|Thompson et al. (2018)]] | 加州大学系统 1997–2007 年发明披露（含 61 件[[Research Tool\|科研工具]]与 527 件非工具发明） | [[Genetic Matching\|遗传匹配]]与[[Difference-in-Differences\|双重差分法]]（DID） | 商业许可对后续期刊引用的影响 | 全样本前三年累计增加 9.58 次引用（$p < 0.05$）；科研工具样本三年累计减少 14.20 次引用（$p < 0.01$） | 全样本三年累计 $SE = 4.29$；科研工具三年累计 $SE = 2.05$ | 揭示大学技术许可对学术知识流动的异质性影响，受限于单一公立大学系统 |
+> | [[Argument_He_Zhang_Wang_2026_EduEcon\|何勤等 (2026)]] | 2016—2023 年中国 30 个省市面板（$N=240$） | [[Difference-in-Differences\|双重差分法]]与中介机制检验 | 技术合同成交数（成果转移）与发明专利授权数相反数（转化损耗代理） | 强基计划对专利相反数系数 $-1.069$（$SE=0.383$）、后者对一体化系数 $-0.053$（$SE=0.005$）；对技术合同数系数 $1.071$（$SE=0.333$）、后者对一体化系数 $0.044$（$SE=0.007$） | 均 $p<0.01$ | 以省级发明专利授权数相反数作为转化损耗代理变量，属中观间接测度 |
 
 ---
 
@@ -369,7 +374,7 @@ updated: 2026-12-13
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 考察中国[[Internationalization of Higher Education|高等教育国际化]]政策与三大教育枢纽，阐述跨境高等教育如何依托三螺旋协同整合产业技术转移需求。
-> - [[Argument_Thompson_et_al_2018_RP|Thompson et al. (2018)]] — 利用加利福尼亚大学专利与许可数据，证实常规技术许可带来微弱知识溢出，而实体科研工具许可导致后续学术引用暴跌过半。
+> - [[Argument_Thompson_et_al_2018_RP|Thompson et al. (2018)]] — 利用加利福尼亚大学专利与许可数据，证实常规技术许可带来微弱[[Knowledge Spillover|知识溢出]]，而实体科研工具许可导致后续学术引用暴跌过半。
 > - [[Argument_King_2020_ECNUROE|King (2020)]] — 追踪[[Forum on China-Africa Cooperation|中非合作论坛]]与[[Belt and Road Education Action Plan|“一带一路”教育行动]]，揭示中国对外高教合作如何依托跨[[Regional University Alliances|区域大学联盟]]、联合研究中心与技术转移基地，推动科研合作深度服务于重大产业走廊与跨国产能建设（pp. 226–230）。
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 考察中国[[Internationalization of Higher Education|高等教育国际化]]与地缘战略的交织，揭示顶尖[[Research Universities|研究型大学]]通过海外联合实验室与技术转移中心推动产学研跨国协同与[[Hard Power|硬实力]]支撑。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室国家战略报告，系统重构技术转移体系，论证破除跨校许可壁垒、加速国家实验室 [[Cooperative Research and Development Agreement|CRADA]] 审批与深化 [[Other Transaction Authority|OTA]] 商业授权对本土制造能力建设的核心作用。
@@ -382,3 +387,4 @@ updated: 2026-12-13
 > - [[Argument_Mody_2017_MOH|Mody (2017)]] — 从管理史视阈剖析微电子学术中心与产业联合体通过驻场研究员、国家开放设施咨询及多学科生态完成的平台型技术转移与跨界二次再造。
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 揭示高校技术转移与企业联络专员通过把握科学细节深度并剔除无效专利，提升产学资源转化效率（pp. 1248–1249）。
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 综述 7 篇技术转移人员实证研究，揭示其私营履历转向、双重逻辑边界维护及改变信用循环速率与数据出售捷径的作用机制。
+> - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 在省级面板中以技术合同成交数和发明专利授权数相反数作为中介变量，检验[[Strengthening Basic Disciplines Program|强基计划]]通过促进科技成果转化推动[[EST Integrated Development|教育科技人才一体化发展]]。

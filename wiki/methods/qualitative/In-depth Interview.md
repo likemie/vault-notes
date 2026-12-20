@@ -7,7 +7,7 @@ summary: "质性访谈中最核心的变体，通过与受访者进行持续深�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 82
+method_related_count: 83
 method_related_level: 8
 method_related_stars: "💎💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -106,10 +106,11 @@ related_arguments:
   - "[[Argument_Santos_Silova_2026_Discourse]]"
   - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Poonoosamy_2018_JRIE]]"
+  - "[[Argument_Zhao_Li_2026_EDR]]"
 confidence: medium
 status: draft
 created: 2026-07-22
-updated: 2026-12-15
+updated: 2026-12-20
 ---
 
 ---
@@ -214,3 +215,4 @@ updated: 2026-12-15
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 对曾在三大国际组织任职的 23 位芬兰教育专家开展 60 至 90 分钟半结构化深度访谈，挖掘跨国机构文官面对[[Learning Crisis|全球学习危机]][[Discourse|话语]]时的反思性与制度默会认知。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 对[[ASEAN|东盟]]秘书处高官、成员国教育部官员及专家开展 30 余场半结构化深度访谈，深入挖掘跨国高教治理背后的动机权衡与观念调适（pp. 3–4）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 对两所 IB 学校每校 10 名撰写反思日志的学生开展开放式深度访谈，结合个人背景记录与灵活追问收集其认同与[[International-mindedness|国际情怀]]叙事。
+> - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在跨国面板计量与灰色预测之外，对 25 位教育、科技、人才领域资深实践者与政策研究者开展深度访谈，揭示学科专业动态调整滞后与短期量化评价惯性等体制瓶颈。

@@ -37,8 +37,7 @@
               "title": "Argument_Wu_Li_2026_EDR"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -255,27 +254,35 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "eb8b77bc454c8602",
+  "active": "5b19bfbbfa3be82b",
   "lastOpenFiles": [
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-003/result.json",
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-002/result.json",
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-001/result.json",
+    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-010/result.json",
+    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-009/result.json",
+    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-008/result.json",
+    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-007/result.json",
+    "sources/He_Zhang_Wang_2026_EduEcon/figures/He_Zhang_Wang_2026_EduEcon_Fig2_Placebo_Test.jpg",
+    "sources/He_Zhang_Wang_2026_EduEcon/figures/He_Zhang_Wang_2026_EduEcon_Fig1_Parallel_Trends_Test.jpg",
+    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-006/result.json",
+    "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
+    "sources/He_Zhang_Wang_2026_EduEcon/figures",
+    "sources/He_Zhang_Wang_2026_EduEcon/He_Zhang_Wang_2026_EduEcon.pdf",
+    "sources/He_Zhang_Wang_2026_EduEcon/He_Zhang_Wang_2026_EduEcon.md",
+    "sources/He_Zhang_Wang_2026_EduEcon",
+    "sources/He_Zhang_Wang_2026_EduEcon.md",
+    "sources/He_Zhang_Wang_2026_EduEcon.pdf",
+    "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md",
+    "wiki/arguments/journal-articles/Education and Economy",
+    "wiki/facts/china/Top-Notch Students Training Program.md",
+    "wiki/facts/china/Strengthening Basic Disciplines Program.md",
+    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-005/result.json",
     "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-010/prompt.md",
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-010/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-009/prompt.md",
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-009/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-008/prompt.md",
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-008/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-007/prompt.md",
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-007/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-006/prompt.md",
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-006/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-005/prompt.md",
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-005/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-004/prompt.md",
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-004/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-003/prompt.md",
-    "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-003/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-001/prompt.md",
     "output/related-updates/Argument_Zhao_Li_2026_EDR-44257f8d/batch-002/prompt.md",
     "sources/Zhao_Li_2026_EDR/figures/Zhao_Li_2026_EDR_Fig2_GM11_Forecast_2021_2035.jpg",
@@ -290,19 +297,11 @@
     "wiki/facts/multi/Group of Seven.md",
     "wiki/facts/global/EGRA.md",
     "wiki/concepts/science-policy/Knowledge Spillover.md",
-    "wiki/concepts/science-policy/Technopole.md",
-    "wiki/methods/quantitative/Education Index Conversion Factor.md",
-    "wiki/methods/quantitative/Min-Max Normalization.md",
-    "wiki/methods/quantitative/Composite Citation Indicator.md",
-    "wiki/methods/quantitative/Contemporary h-Index.md",
-    "sources/Wu_Li_2026_EDR/Wu_Li_2026_EDR.md",
     "sources/Liu_Qiu_2026_JECNUES/figures/Liu_Qiu_2026_JECNUES_Fig4_Kernel_Density_G7_China.jpg",
     "sources/Liu_Qiu_2026_JECNUES/figures/Liu_Qiu_2026_JECNUES_Fig3_Cohort_Correlation_Trends.jpg",
     "sources/Liu_Qiu_2026_JECNUES/figures/Liu_Qiu_2026_JECNUES_Fig2_Correlation_Matrix.jpg",
     "sources/Liu_Qiu_2026_JECNUES/figures/Liu_Qiu_2026_JECNUES_Fig1_Theoretical_Framework.jpg",
     "books/Zhao_2018_TeachersCollegePress/figures/Figure_5-2_Effect_Size_Formula.jpg",
-    "books/Zhao_2018_TeachersCollegePress/figures/Figure_5-1_Types_of_Relationships_Between_Two_Outcomes.jpg",
-    "books/Zhao_2018_TeachersCollegePress/figures/Figure_1-2_2015_NAEP_Math_Proficiency.jpg",
     "未命名.canvas"
   ]
 }

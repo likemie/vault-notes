@@ -189,6 +189,9 @@
     "8deffb0088546c9d",
     "c6938527ded1582e"
   ],
+  "wiki/arguments/journal-articles/Education and Economy/Argument_He_Zhang_Wang_2026_EduEcon.md": [
+    "0c4cc8997cf779ff"
+  ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md": [
     "876813a7896201ff"
   ],
@@ -679,6 +682,11 @@
   "wiki/concepts/political-economy-geopolitics/Culture War.md": [
     "f5f542c44784aa98"
   ],
+  "wiki/concepts/political-economy-geopolitics/EST Integrated Development.md": [
+    "c55054c10da92e4e",
+    "827ef1f4f59742d8",
+    "c9e373e5af6f52c1"
+  ],
   "wiki/concepts/political-economy-geopolitics/Engineering Mindset.md": [
     "f6a6eba6e8c64e5b",
     "af3c9abafe3536b7",
@@ -1111,7 +1119,6 @@
     "076a5fd6f4705352",
     "e11bcd2fc38339eb",
     "5e25d4b23fd40bf4",
-    "dee068d6e5482163",
     "ae7cc232bd6f0bea",
     "03fd8131398904db",
     "53c1a56d3f274ab1",
@@ -1139,7 +1146,8 @@
     "faf6a5b048d6c0f3",
     "92024cc9148f6370",
     "5be6e708188a98a4",
-    "80b7292b9e55a5d3"
+    "80b7292b9e55a5d3",
+    "33513345c2d897de"
   ],
   "wiki/concepts/political-economy-geopolitics/Total Factor Productivity.md": [
     "08a40b5df6260298"
@@ -1158,5 +1166,47 @@
   ],
   "wiki/concepts/research-methodology/Heterogeneity.md": [
     "09566f5cdaa44638"
+  ],
+  "wiki/theories/political-economy-geopolitics/Coupling Coordination Theory.md": [
+    "64cea14eec3909bb",
+    "526076af4249d5a7",
+    "b237ad89689b10b1",
+    "dcc40e0e6a77b02f",
+    "3681d38b397d259c",
+    "1fecc38df971a024",
+    "b8f4850f2735abb7",
+    "b655fce7b4279634",
+    "9b93317ecc8cb3e2",
+    "449027e81ed6aa2c",
+    "77739da892434449",
+    "73ddef5387c5f1db",
+    "280b0ef8e9c6caac",
+    "2678b3f13d237f34",
+    "bb6e5768894e5d26",
+    "75f503745951f307",
+    "279cdc1c43cc1bc6"
+  ],
+  "wiki/methods/quantitative/Coupling Coordination Model.md": [
+    "2fd979b5006ace5a",
+    "f93cb3063e0667e4",
+    "94aa9146fa710745",
+    "fa46e448d6ceab7d",
+    "d831c3d07be7d844",
+    "09671528bdca1d8f",
+    "a3d406afc5bf2192",
+    "c3551c7432bcf4f0",
+    "79db2063b5cf7992",
+    "990457159534534f",
+    "82ca96d5a63c48f0",
+    "321ad0d62439b4fe",
+    "5e691518913a6c91",
+    "f1810a0234b36faa",
+    "6deccd8696ccad24",
+    "f6fbd505e35c06a4",
+    "6d6f53c0fdb3cc98",
+    "13a598a76eccf90b"
+  ],
+  "wiki/facts/china/Double First-Class Initiative.md": [
+    "1014c8dd216e91c1"
   ]
 }

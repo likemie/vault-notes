@@ -10,7 +10,7 @@ summary: "将受访者视为具有特定领域专业特权、制度性职能与�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 56
+method_related_count: 57
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -69,6 +69,7 @@ related_arguments:
   - "[[Argument_Knudsen_2017_NordSTEP]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Dang_2017_ORE]]"
+  - "[[Argument_Zhao_Li_2026_EDR]]"
 related_facts:
   - "[[National Science Foundation]]"
   - "[[Engineering Research Centers]]"
@@ -86,7 +87,7 @@ related_persons:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-16
+updated: 2026-12-20
 ---
 
 ---
@@ -181,3 +182,4 @@ updated: 2026-12-16
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 深度访谈曾在三大国际组织任职的 23 位芬兰教育专家并分析机构报告，解构[[Learning Crisis|全球学习危机]]叙事背后的技术官僚逻辑与救世主心态。
 > - [[Argument_Volmari_2025_CE\|Volmari et al. (2025)]] — 对丹麦、芬兰与挪威参与学校改革起草的 15 位关键决策官员与委员会专家实施深度访谈，揭示循证政策微观准备中对私人学术网络与文官[[Tacit Knowledge|默会知识]]的高度依赖。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 在[[SEAMEO|东南亚教育部长组织]]高层研讨会中访谈区域高教专家，揭示次区域协调中求同存异与文化自主的内部规范理解（pp. 7–8）。
+> - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 通过专家访谈协助筛选 35 个备选指标并结合 25 位教育、科技、人才领域专家深度访谈，剖析面向 2035 年战略目标的学科专业调整滞后与人才评价改革瓶颈。

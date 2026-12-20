@@ -3890,5 +3890,19 @@
       "sentence": "**适配性检验** KMO 值为 0.811，巴特利特（Bartlett）球形检验近似卡方为 357.177（自由度为 10，$p < 0.001$），数据适合提取主成分。",
       "target": "wiki/persons/us/Lesley Bartlett.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Li_2026_EDR.md": [
+    {
+      "sentence": "**中等发展水平地区** 强化应用型高校与地方产业深度对接，构建区域性产业技术协同创新网络。",
+      "target": "wiki/concepts/political-economy-geopolitics/Regionness.md"
+    },
+    {
+      "sentence": "创新生态系统理论将其转化为可操作的指标价值链，耦合协调理论进一步把三大子系统压缩为兼顾协同均衡与整体水平的综合指数 $D_{st}$。",
+      "target": "wiki/theories/educational-psychology/Ecological Systems Theory.md"
+    },
+    {
+      "sentence": "*The synergy among the three policy systems enhanced the quality of education's supply of scientific and technological talent, technology's leading support for talent development, and talent's driving role for education and technology, providing institutional safeguards for the steady rise in coupling coordination.*",
+      "target": "wiki/facts/uk/Research in Schools Evaluation.md"
+    }
   ]
 }

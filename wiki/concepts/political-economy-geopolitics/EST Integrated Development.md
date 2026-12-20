@@ -7,10 +7,10 @@ aliases:
 summary: "教育、科技与人才三个子系统协同演进的一体化发展战略构想，以系统论和协同论为理论基础，强调教育的基础支撑、科技的动力牵引与人才的核心驱动之间的协同协调机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 26
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 37
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/education-economics
   - theme/innovation-policy
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Heterogeneity]]"
   - "[[Champ]]"
+  - "[[Total Factor Productivity]]"
   - "[[Horizontal Coordination]]"
   - "[[Variable]]"
   - "[[Scientific Mobility]]"
@@ -37,17 +38,27 @@ related_theories:
   - "[[Coupling Coordination Theory]]"
 related_methods:
   - "[[Analytic Framework]]"
+  - "[[Grey Prediction Model]]"
+  - "[[Natural Experiment]]"
+  - "[[Difference-in-Differences]]"
   - "[[Effect Size]]"
   - "[[Kernel Density Estimation]]"
   - "[[Principal Component Analysis]]"
   - "[[Ordinary Least Squares]]"
   - "[[Granger Causality Test]]"
+  - "[[Coupling Coordination Model]]"
+  - "[[Fixed-Effect Model]]"
+  - "[[Instrumental Variables]]"
+  - "[[Propensity Score Matching]]"
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[Strengthening Basic Disciplines Program]]"
 related_arguments:
   - "[[Argument_Fan_Song_Zhai_2024_RSEE]]"
   - "[[Argument_Zhang_Zhao_2026_EDR]]"
+  - "[[Argument_Zhao_Li_2026_EDR]]"
+  - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
   - "[[Argument_Liu_Qiu_2026_JECNUES]]"
 confidence: high
 status: active
@@ -142,6 +153,7 @@ updated: 2026-12-20
 > - **2024 — 系统论与计量建模** 学界引入系统论与系统协同[[Analytic Framework|分析框架]]，构建综合测度指标体系，系统量化省际空间协同演化格局。[[Argument_Fan_Song_Zhai_2024_RSEE|(Fan et al., 2024, pp. 62–64)]]
 > - **2026 — 微观人才培养机制深化** 科学学与高等教育学界将一体化战略深化至微观育人[[Champ|场域]]，对标百年诺贝尔奖得主成长数据，揭示长周期受教育时长、学术中心深度嵌入与实验室微观生态对拔尖人才自主培养的规律性支撑。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 29–38)]]
 > - **2026 — 跨国经济增长检验与 2035 预测** 研究拓展至 162 个国家 1995–2020 年面板数据，构建 24 项三级指标测度教育科技人才耦合协调度，实证检验其经由[[Total Factor Productivity|全要素生产率]]促进经济增长的作用机制、收入组异质性，并对 2021–2035 年演进趋势开展[[Grey Prediction Model|GM(1,1)]]预测。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]
+> - **2026 — “资源支撑—协同转化—产出效能”测度与政策[[Natural Experiment|准自然实验]]** 研究引入中间转化维度构建 15 项二级指标体系，采用熵权法测算 2016—2023 年中国省级面板（年均增速 16.97%），并以[[Strengthening Basic Disciplines Program|强基计划]]为准自然实验开展[[Difference-in-Differences|双重差分]]因果识别。[[Argument_He_Zhang_Wang_2026_EduEcon|(何勤等, 2026)]]
 
 ---
 
@@ -174,6 +186,7 @@ updated: 2026-12-20
 > | [[Argument_Fan_Song_Zhai_2024_RSEE\|Fan et al. (2024)]] | 2001—2022 年中国 31 个省份面板数据 | 综合评价指数、[[Kernel Density Estimation\|核密度估计]]与空间马尔可夫链 | EST 一体化水平及子系统增幅、空间关联模式（$SC$） | 2001—2022 年整体上升，东部教育增幅（127%）高于人才（76%）与科技（62%）；80.2% 省份空间关联类型保持锁定 | $SC = 0.849, p = 0.089$ | 基于省级面板宏观指标测度，未涵盖地市及微观高校内部机制 |
 > | [[Argument_Liu_Qiu_2026_JECNUES\|刘骥和丘霖 (2026)]] | 168 个国家或地区及 204,643 名科学家（1930—2019 年 9 个队列） | 相关分析、[[Principal Component Analysis\|主成分分析]]（PCA）、[[Ordinary Least Squares\|OLS]] 回归、[[Granger Causality Test\|格兰杰因果检验]]与核密度估计 | 教育指数、科技指数、人才指数及人均 GDP | 人均 GDP 与三指数相关：$r=0.704$（教育）、$0.690$（科技）、$0.484$（人才）；PCA 人才指数权重 68.18%（特征值 3.018，方差贡献率 60.38%）；OLS 回归人才指数系数：人均 GDP $0.041$（$R^2=0.890$）、科技 $0.054$（$R^2=0.634$）、教育 $0.013$（$R^2=0.599$） | 相关均 $p<0.05$；PCA Bartlett $=357.177, p<0.001$；OLS 分别为 $p<0.05$、$p<0.01$、$p<0.01$ | 宏观国别代理变量与队列截面相关无法完全排除未观测混杂因素，青年队列（1990—2019 年）效应尚处于累积期 |
 > | [[Argument_Zhao_Li_2026_EDR\|赵心慧和李志明 (2026)]] | 162 个国家跨国面板（1995–2020 年，基准回归 $N=2{,}759$）；44 个经济体国际比较（1999–2020 年）；25 位专家访谈 | 修正[[Coupling Coordination Model\|耦合协调度模型]]、双向[[Fixed-Effect Model\|固定效应模型]]、异方差[[Instrumental Variables\|工具变量]]、系统 GMM、中介效应与[[Grey Prediction Model\|GM(1,1)]]灰色预测 | 教育—科技—人才耦合协调度、对数人均 GDP、传统与福利相关[[Total Factor Productivity\|TFP]] | 基准双向固定效应系数 $0.524$（$SE=0.126, R^2=0.993$）；异方差 IV $1.686$（$SE=0.281$）；缩尾 $0.557$；传统耦合协调模型 $0.641$；系统 GMM $0.108$；中介效应占比传统 TFP $47.1\%$、福利相关 TFP $33.6\%$；分收入组：低收入 $0.356$、中低收入 $0.800$、中高收入 $2.168$、高收入 $0.013$；中国协调度 1999 年 $0.280$（第 31 位）升至 2020 年 $0.535$（第 8 位），预测 2033 年达 $0.8$ 以上、2035 年达 $0.856$ | 基准、IV、缩尾、传统模型与 GMM 均 $p<0.01$；中低与中高收入 $p<0.01$；低与高收入不显著；传统 TFP 中介 $0.247$（$p<0.01$），福利相关 TFP 中介 $0.176$（$p<0.1$） | 跨国统计数据存在滞后与口径差异，佩恩表仅更新至 2019 年；GM(1,1) 外推假设参数稳定，未纳入突发结构冲击 |
+> | [[Argument_He_Zhang_Wang_2026_EduEcon\|何勤等 (2026)]] | 2016—2023 年中国 30 个省市面板（剔除西藏及港澳台，$N=240$） | 熵权法综合测度、[[Difference-in-Differences\|双重差分法]]（DID）、[[Instrumental Variables\|2SLS]] 与 [[Propensity Score Matching\|PSM-DID]] | 三维 15 项指标教育科技人才一体化得分、强基计划试点（首批 36 校） | 年均增速 $16.97\%$（2016—2019 年 $15.06\%$，2020—2023 年 $20.78\%$）；基准 DID 系数 $0.086$（$SE=0.022$），资源支撑 $0.092$、协同转化 $0.071$、产出效能 $0.097$；2SLS 为 $0.318$（$SE=0.079$）；PSM-DID 为 $0.111$（$SE=0.026$）；东部 $0.117$ 高于中西部 $0.045$ | 基准、资源支撑、产出效能、2SLS 与 PSM-DID 均 $p<0.01$；协同转化、东部与中西部及组间差异（$0.072$）均 $p<0.05$ | 省级面板仅纳入首批 36 校，仍难完全剥离宏观经济周期与区域产业政策混杂 |
 
 ---
 
@@ -193,3 +206,4 @@ updated: 2026-12-20
 - [[Argument_Zhang_Zhao_2026_EDR|张娟和赵祥辉 (2026)]] — 立足教育科技人才一体化发展战略，通过分析 757 位诺贝尔奖得主履历阐明高等教育塑造拔尖创新人才的长周期规律与制度路径。
 - [[Argument_Liu_Qiu_2026_JECNUES|刘骥和丘霖 (2026)]] — 构建覆盖 168 个国家或地区与 204,643 名科学家的数据库，证实世界教育、科技、人才三大中心围绕科学家联动且演变具有时空一致性。
 - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 基于 1995–2020 年 162 个国家面板数据证实教育科技人才耦合协调度经由全要素生产率促进经济增长，并测算中国 2020 年排名第 8、预计 2033 年达到良好协调。
+- [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 从资源支撑、协同转化与产出效能三维度测算 2016—2023 年中国省级一体化得分，证实强基计划显著提升整体及各维度表现并揭示三条传导机制。

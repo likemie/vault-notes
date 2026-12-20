@@ -11,7 +11,7 @@ summary: "一种用于评估公共政策或教育干预因果效应的准实验�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 51
+method_related_count: 53
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dcfce7"
@@ -73,6 +73,7 @@ related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[Researching School Choices]]"
   - "[[National Pupil Database]]"
+  - "[[Strengthening Basic Disciplines Program]]"
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit04]]"
@@ -80,10 +81,11 @@ related_arguments:
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Thompson_et_al_2018_RP]]"
   - "[[Argument_Wiliam_2019_ERE]]"
+  - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-12-07
+updated: 2026-12-20
 ---
 
 ---
@@ -276,3 +278,4 @@ updated: 2026-12-07
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 将双重差分法确立为科学学三大准实验方法之一，评析利用学者猝逝等外生突发冲击识别学术合作溢出效应的因果识别逻辑。
 > - [[Argument_Thompson_et_al_2018_RP|Thompson et al. (2018)]] — 结合[[Genetic Matching|遗传匹配]]构建加利福尼亚大学专利与学术出版物配对样本，运用双重差分模型识别大学专利许可对后续学术引用的异质性因果冲击。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 回溯英格兰 6 校约千名学生五年[[Tracking|能力分组]]交错双重差分研究，说明遗漏[[Teacher Quality|教师质量]]测量如何使原归因失去确定性。
+> - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 以 2020 年[[Strengthening Basic Disciplines Program|强基计划]]首批 36 所试点高校为准自然实验，构建双向固定效应双重差分模型评估基础学科招生改革对省级教育科技人才一体化的因果影响。

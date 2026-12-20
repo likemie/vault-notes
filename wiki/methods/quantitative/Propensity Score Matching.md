@@ -10,7 +10,7 @@ summary: "一种基于可观测协变量将多维特征压缩为单一参与概�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 31
+method_related_count: 33
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[Effective Sample Size]]"
   - "[[Heterogeneity]]"
+  - "[[Selection Bias]]"
   - "[[Paradigm]]"
 related_theories: []
 related_methods:
@@ -59,10 +60,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Azoulay_2011_RJE]]"
+  - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-11-05
+updated: 2026-12-20
 ---
 
 ---
@@ -190,7 +192,7 @@ updated: 2026-11-05
 > [!debates] 学术争议
 >
 > > [!axis] 可观测[[Variable\|变量]]控制充分性 vs 隐性动机选择
-> > [[Observation Method\|观察研究]]中能否通过增加控制变量彻底解决选择偏差。
+> > [[Observation Method\|观察研究]]中能否通过增加控制变量彻底解决[[Selection Bias|选择偏差]]。
 > >
 > > - **乐观派主张** 随着大数据与国家级行政数据库的发展，只要纳入了细致的微观历史学业、社区与家庭指标，绝大部分选择机制已被成功代理。
 > > - **怀疑派批评** 学校管理层的改革远见、教师的团队凝聚力与进取文化属于典型的不可观测因素，自愿采纳某种办学机制的学校本身就是“不同质的”，PSM 极易给出虚假的因果信心。
@@ -220,3 +222,4 @@ updated: 2026-11-05
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Azoulay_2011_RJE|Azoulay et al. (2011)]] — 运用逆概率倾向得分加权均衡处理组与对照组在入选前的产出积累与资助历史，为双重差分因果识别构建反事实平衡样本。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 详述了英国 [[Education Endowment Foundation\|EEF]] 突破对单一 [[Randomised Controlled Trials\|RCT]] 的教条依赖，设立“[[Researching School Choices\|研究学校选择]]”资助流，依托[[National Pupil Database\|国家学生数据库]]运用[[Difference-in-Differences\|双重差分法]]与倾向得分匹配评估学校宏观体制选择的因果成效。
+> - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 在稳健性检验中以人均 GDP、科技支出、地方教育经费与人口对数作协变量执行 1:1 近邻匹配构建 PSM-DID 模型（$N=141$），降低省级试点样本选择性偏误。
