@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Argument_Zhang_2026_EDR",
+      "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+    },
+    {
       "basename": "08 卡西尔，卢卡奇",
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Koyo Yamamori",
       "path": "wiki/persons/japan/Koyo Yamamori.md"
-    },
-    {
-      "basename": "Intelligent Tutoring Systems",
-      "path": "wiki/concepts/educational-technology/Intelligent Tutoring Systems.md"
     }
   ],
   "omittedPaths": [],

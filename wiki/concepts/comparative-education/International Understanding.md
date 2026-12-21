@@ -47,7 +47,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-13
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 ---
@@ -62,7 +62,7 @@ updated: 2026-12-14
 
 > [!boundary]- 概念边界
 > - 区别于 **[[International-mindedness|国际情怀]]（International-mindedness）** — 国际理解保留了[[Internationalism|国际主义]]与跨国和平的规范意涵，易被[[Nationalism|民族主义]]者视为对国家主权的潜在挑战；2000 年后兴起的国际情怀则将理念锚定在十项学习者品质与多语言、跨文化理解、参与全球事务等可操作能力上，呈现出明显的去政治化与非历史倾向。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 70)]]
-> - 区别于 **[[Global Citizenship|全球公民]]（Global Citizenship）** — 国际理解侧重认知层面的跨国理解与历史外语素养；全球公民（尤其是 21 世纪的“参与与行动”维度）更强调全球相互依存、基本人权与跨越差异的行动责任，核心学科重心亦转向科学、技术、工程和数学（[[STEM Education|STEM]]）与商科。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 70–71)]]
+> - 区别于 **[[Global Citizenship|全球公民]]（Global Citizenship）** — 国际理解在早期跨国课程实践中侧重历史与外语素养，而在[[Education for International Understanding|国际理解教育]]理论传统中，英国学者德里克·希特（Derek Heater）指出“理解”包含认知层面的领会（comprehension of）与情感层面的共鸣（empathy with）双重含义；全球公民（尤其是 21 世纪的“参与与行动”维度）更强调全球相互依存、基本人权与跨越差异的行动责任，核心学科重心亦转向科学、技术、工程和数学（[[STEM Education|STEM]]）与商科。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 70–71)]]; [[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
 
@@ -91,3 +91,4 @@ updated: 2026-12-14
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 通过历史[[Document|文献]]与[[Discourse Analysis|话语分析]]，系统追踪“国际理解”自 1968 年以来如何应对国家认同张力并演变为“世界公民”与“国际情怀”（pp. 66–71）。
+> - [[Argument_Zhang_2026_EDR|张蓉 (2026)]] — 援引 Heater (1982) 阐明国际理解兼具认知领会与情感共鸣双重维度，作为[[Education for International Understanding|国际理解教育]]区别于其他全球教育概念的根本特质。

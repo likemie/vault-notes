@@ -67,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -132,7 +132,7 @@ updated: 2026-11-19
 > **[[Geopolitics|地缘政治]]转型与大国叙事重构** 国际关系与政治社会学学者关注这一概念如何承载中国从被动融入国际体系向主动提供国际公共产品的战略转变。
 
 > [!claim] Zhao, X.
-> **外交转型里程碑与全球能动性确立** 赵晓春（Zhao, 2018）论证指出，构建人类命运共同体的提出标志着中国地缘政治思维的分水岭，见证了中国外交从传统的“韬光养晦”全面转向具有全球行动主义（Global Activism）色彩的大国作为。西方在应对金融危机及全球大流行中的治理挫折削弱了[[Washington Consensus|华盛顿共识]]的国际信誉，中国依托命运共同体提出了一套融合自身发展型国家实践的替代性全球治理模式。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 688–690)]]
+> **外交转型里程碑与全球能动性确立** 赵晓春（[[Argument_Zhao_2018_TeachersCollegePress|Zhao, 2018]]）论证指出，构建人类命运共同体的提出标志着中国地缘政治思维的分水岭，见证了中国外交从传统的“韬光养晦”全面转向具有全球行动主义（Global Activism）色彩的大国作为。西方在应对金融危机及全球大流行中的治理挫折削弱了[[Washington Consensus|华盛顿共识]]的国际信誉，中国依托命运共同体提出了一套融合自身发展型国家实践的替代性全球治理模式。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 688–690)]]
 
 ---
 
@@ -154,10 +154,11 @@ updated: 2026-11-19
 
 > [!dev-timeline] 概念演变
 > - **2011年 — 理念初现** 中国国务院发表《中国的和平发展》白皮书，首次从国家战略层面阐述各国人民共享繁荣、同舟共济的共同体愿景。
-> - **2013年 — 区域倡议融合** 最高领导人在哈萨克斯坦和印度尼西亚发表演讲，将建设中国—[[ASEAN|东盟]]命运共同体与丝绸之路经济带紧密绑定，教育与青年交流成为人文奠基纽带。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 682, 684)]]
+> - **2013年 — 区域倡议融合** 最高领导人在哈萨克斯坦和印度尼西亚发表演讲，将建设中国—[[ASEAN|东盟]]命运共同体与丝绸之路经济带紧密绑定，教育与青年交流成为人文基础纽带。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 682, 684)]]
 > - **2017年 — 联合国讲坛系统阐述** 最高领导人在联合国日内瓦总部发表《共同构建人类命运共同体》主旨演讲，系统定义了持久和平、普遍安全等五大支柱，将[[Belt and Road Initiative|一带一路]]定性为该理念的生动实践。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 688, 691)]]
 > - **2018年 — 国家宪法制度化** 中华人民共和国第十三届全国人民代表大会通过宪法修正案，将“推动物质文明、政治文明、精神文明、社会文明、生态文明协调发展，把我国建设成为富强民主文明和谐美丽的社会主义现代化强国”与“推动构建人类命运共同体”郑重写入宪法序言。
-> - **2023年 — 批判政策社会学实证解构** 教育社会学与批判政策分析学者将该概念确立为解构中国[[Internationalization of Higher Education|高等教育国际化]]、[[Knowledge Diplomacy|知识外交]]与全球南方教育援助的核心分析对象。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 681–684, 688–691)]]
+> - **2023年 — 批判政策社会学实证解构与科学体系概括** 教育社会学与批判政策分析学者将该概念确立为解构中国[[Internationalization of Higher Education|高等教育国际化]]、[[Knowledge Diplomacy|知识外交]]与全球南方教育援助的核心分析对象；同年 12 月中央外事工作会议将其科学体系概括为以五个世界为目标、以共商共建共享全球治理为路径、以践行[[Common Values of Humanity|全人类共同价值]]为遵循、以新型国际关系为支撑、以三大全球倡议为引领、以高质量共建[[Belt and Road Initiative|一带一路]]为实践平台。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 681–684, 688–691)]]
+> - **2025年 — 四大全球倡议战略引领框架形成** 2025 年 9 月 1 日[[Global Governance Initiative|全球治理倡议]]提出，与全球发展倡议、全球安全倡议及[[Global Civilization Initiative|全球文明倡议]]共同构成覆盖发展、安全、文明与治理四维度的战略引领框架，并成为新时代中国[[Education for International Understanding|国际理解教育]]的内容主线。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
 
@@ -181,11 +182,15 @@ updated: 2026-11-19
 > | 条目 | 类型 | 关系 |
 > |:---|:---|:---|
 > | [[Social Imaginary]] | 概念 | 人类命运共同体在批判政策社会学中被定位为替代华盛顿共识的全局性宏大社会想象。 |
-> | [[Belt and Road Initiative]] | 事实 | 人类命运共同体理念对外展开实践推进与物质化落地的核心国家大战略依托。 |
 > | [[South-South Cooperation]] | 概念 | 人类命运共同体倡导的主权平等与发展中国家包容性互助的核心话语与实践模式。 |
 > | [[People-to-People Connectivity]] | 概念 | 共同体建设在社会文化维度推进民意基础与跨国理解的关键支柱。 |
 > | [[Knowledge Diplomacy]] | 概念 | 借助跨国高等教育、科研合作与[[Luban Workshop\|鲁班工坊]]输出命运共同体理念的知识外交载体。 |
 > | [[Washington Consensus]] | 概念 | 与人类命运共同体形成鲜明对照的西方[[Neoliberalism\|新自由主义]]全球治理传统范式。 |
+> | [[Common Values of Humanity]] | 概念 | 践行全人类共同价值是构建人类命运共同体的普遍遵循。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+> | [[Education for International Understanding]] | 概念 | 人类命运共同体为新时代中国国际理解教育提供系统性价值指引，后者构成其实践育人场域。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+> | [[Global Co-builder]] | 概念 | 人类命运共同体共商共建共享特征在中国国际理解教育中转化的本土化人才培养目标。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+> | [[Belt and Road Initiative]] | 事实 | 人类命运共同体理念对外展开实践推进与物质化落地的核心国家大战略依托。 |
+> | [[Global Governance Initiative]] | 政策 | 与全球发展、安全、文明倡议共同构成构建人类命运共同体的四大全球倡议战略引领。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
 > | [[Hegemony]] | 理论 | 批判学者用以解构跨国倡议背后的地缘战略利益与话语霸权建构的[[Theoretical Standpoint\|理论透镜]]。 |
 > | [[Discourse Analysis]] | 方法 | 解构政策文本中道德激励框架与地缘经济工具主义张力的质性分析方法。 |
 
@@ -195,3 +200,4 @@ updated: 2026-11-19
 > - [[Argument_King_2020_ECNUROE|King (2020)]] — 运用政策[[Discourse Analysis|话语分析]]比对[[Forum on China-Africa Cooperation|中非合作论坛]]与[[Belt and Road Education Action Plan|“一带一路”教育行动]]，揭示命运共同体理念如何通过[[People-to-People Connectivity|民心相通]]、传统文化伦理互鉴（如儒家“立己达人”与非洲“独行快，众行远”）重塑跨大洲教育能力合作的多边正当性（pp. 228–232）。
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 将人类命运共同体作为解构中国[[Belt and Road Initiative|一带一路]]教育政策[[Discourse|话语]]的[[Policy Framing|激励性框架]]（Motivational Framing），深入剖析了这一宏大[[Social Imaginary|社会想象]]如何赋予国家高等教育跨国扩张以道义正当性。
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 结合中国与东盟全面战略伙伴关系与周边外交大局，阐明[[Internationalization of Vocational Education|职业教育高水平对外开放]]如何依托四级政策链条与多边平台网络服务中国—东盟命运共同体建设（pp. 287–289, 297–298）。
+> - [[Argument_Zhang_2026_EDR|张蓉 (2026)]] — 论证构建人类命运共同体从全人类共同价值、全球共建者目标、四大全球倡议主线与一带一路平台四个维度引领中国国际理解教育持续发展。

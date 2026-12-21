@@ -1124,6 +1124,16 @@
     ]
   },
   {
+    "title": "Education for International Understanding",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Education for International Understanding.md",
+    "aliases": [
+      "国际理解教育",
+      "中国国际理解教育",
+      "EIU"
+    ]
+  },
+  {
     "title": "Education Internationalization",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Education Internationalization.md",
@@ -1373,6 +1383,15 @@
       "GIAC 地带",
       "海湾、印度与东盟加中国增长带",
       "The GIAC Zone"
+    ]
+  },
+  {
+    "title": "Global Co-builder",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Global Co-builder.md",
+    "aliases": [
+      "全球共建者",
+      "全球共建者素养"
     ]
   },
   {
@@ -17053,6 +17072,16 @@
     "aliases": [
       "殖民种族主义",
       "帝国种族主义"
+    ]
+  },
+  {
+    "title": "Common Values of Humanity",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Common Values of Humanity.md",
+    "aliases": [
+      "全人类共同价值",
+      "人类共同价值",
+      "Common Value of Mankind"
     ]
   },
   {
@@ -47089,6 +47118,15 @@
     "subtype": "policy"
   },
   {
+    "title": "Global Governance Initiative",
+    "type": "fact",
+    "path": "wiki/facts/china/Global Governance Initiative.md",
+    "aliases": [
+      "全球治理倡议"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Guangdong Compulsory Education Innovation Curriculum Guidelines 2024",
     "type": "fact",
     "path": "wiki/facts/china/Guangdong Compulsory Education Innovation Curriculum Guidelines 2024.md",
@@ -51498,6 +51536,17 @@
       "教科文组织-世界银行合作协定",
       "UNESCO-World Bank Cooperative Agreement 1964",
       "UNESCO-World Bank Cooperative Agreement"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "1974 UNESCO Recommendation on Education for International Understanding",
+    "type": "fact",
+    "path": "wiki/facts/global/1974 UNESCO Recommendation on Education for International Understanding.md",
+    "aliases": [
+      "1974年建议书",
+      "关于促进国际理解、合作与和平的教育以及关于人权与基本自由的教育的建议书",
+      "1974 Recommendation"
     ],
     "subtype": "policy"
   },
@@ -63602,6 +63651,11 @@
     "title": "Argument_Yu_2017_EDR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
+  },
+  {
+    "title": "Argument_Zhang_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
   },
   {
     "title": "Argument_Zhang_Wei_2026_EDR",

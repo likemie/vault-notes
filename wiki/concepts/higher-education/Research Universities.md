@@ -431,3 +431,4 @@ updated: 2026-12-21
 > - [[Argument_Maassen_Stensaker_2019_HEQ|Maassen and Stensaker (2019)]] — 追踪 5 所欧洲公立旗舰研究型大学治理转型，揭示纵向科层强化与行政专门化如何与基层教学科研活动发生横向脱钩，提炼脱钩型[[Tullock's Bureaucracy Theory|官僚制理论]]模型（pp. 465–466）。
 > - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 以强基计划首批 36 所试点研究型大学为[[Natural Experiment|准自然实验]]，证实研究型大学通过校地协同及研发经费外溢显著提升省级教育科技人才一体化水平。
 > - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出高水平研究型大学作为[[Innovation-Driven Science-Technology Support System|创新牵引科技支撑体系]]的创新策源网络核心，从松散学术共同体转型为有组织创新策源地。
+> - [[Argument_Pang_2026_EDR|庞加欣 (2026)]] — 追溯1810年柏林大学研究型大学范式在知识生产制度化中的角色，并界定少数顶尖研究型大学节点与涵盖全学段的现代世界重要教育中心整体实力之间的边界。

@@ -77,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-07'
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -207,7 +207,7 @@ updated: 2026-11-19
 > | [[International Branch Campus]] | 概念 | 教育枢纽承载跨国教学科研活动的重要微观机构形态。 |
 > | [[Triple Helix]] | 理论 | 阐释教育枢纽中大学、产业与政府非线性互动与协同创新的基础理论。 |
 > | [[Cultural Political Economy]] | 理论 | 用于解构教育枢纽中文化符号意义与物质经济结构共生的分析[[Paradigm\|范式]]。 |
-> | [[Jane Knight]] | 人物 | 系统提出国际教育枢纽定义并构建三类递进演变模型的奠基学者。 |
+> | [[Jane Knight]] | 人物 | 系统提出国际教育枢纽定义并构建三类递进演变模型的代表学者。 |
 > | [[Singapore Education Hub Policy]] | 事实 | 全球最具代表性的早期国家级教育枢纽政策实践范本。 |
 > | [[Guangdong-Hong Kong-Macau Greater Bay Area]] | 事实 | 探索多核协同高教集群与跨关税法域融合创新的大湾区高教枢纽。 |
 > | [[Hainan International Education Innovation Pilot Zone]] | 事实 | 推行大共享办学模式并在内地首创境外高校独立办学的自贸港教育枢纽。 |
@@ -220,3 +220,4 @@ updated: 2026-11-19
 > - [[Argument_Erfurth_2022_education-hubs|Erfurth (2022)]] — 基于新加坡与阿联酋比较案例研究，提炼出文化外交与政治经济双重运作维度，揭示国家形象投射与产业利益追求间的内在张力。
 > - [[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral (2022)]] — 引入枢纽与[[Space of Flows|流动空间]]想象，剖析国家领土固着枢纽与资本去中心化流动之间的知识地缘政治竞争。
 > - [[Argument_Yu_Xie_2025_JHE|余婧然和谢爱磊 (2025)]] — 探讨全球南方教育枢纽建设的去中心化空间格局，对比马来西亚、新加坡与中国的差异化规范资源与秩序建构路径。
+> - [[Argument_Pang_2026_EDR|庞加欣 (2026)]] — 界定国际教育枢纽与世界重要教育中心的边界，指出阿布扎比、卡塔尔等地的名校分校与教育城属全球资源本地化嵌入，尚不等同于内生制度能力与规则供给能力。

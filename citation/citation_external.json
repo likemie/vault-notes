@@ -13215,7 +13215,9 @@
     "Healy, 2001": "Healy, 2001",
     "Heaney (2005)": "Heaney, 2005",
     "Heaney, 2005": "Heaney, 2005",
+    "Heater (1982)": "Heater, 1982",
     "Heater (2004)": "Heater, 2004",
+    "Heater, 1982": "Heater, 1982",
     "Heater, 2004": "Heater, 2004",
     "Heath & Hindmarsh (2002)": "Heath & Hindmarsh, 2002",
     "Heath & Hindmarsh, 2002": "Heath & Hindmarsh, 2002",
@@ -34488,6 +34490,8 @@
     "吴宇川等, 2024": "吴宇川等, 2024",
     "吴康宁 (2022)": "吴康宁, 2022",
     "吴康宁, 2022": "吴康宁, 2022",
+    "吴梅红 (2024)": "吴梅红, 2024",
+    "吴梅红, 2024": "吴梅红, 2024",
     "吴玲 (2018)": "吴玲, 2018",
     "吴玲, 2018": "吴玲, 2018",
     "周光礼和公钦正 (2026)": "周光礼和公钦正, 2026",
@@ -34600,12 +34604,16 @@
     "大前研一, 1990": "大前研一, 1990",
     "大阪 (1931)": "大阪, 1931",
     "大阪, 1931": "大阪, 1931",
+    "奚亚英 (2021)": "奚亚英, 2021",
+    "奚亚英, 2021": "奚亚英, 2021",
     "委员会与进步主义决策者 (1994)": "委员会与进步主义决策者, 1994",
     "委员会与进步主义决策者, 1994": "委员会与进步主义决策者, 1994",
     "姚怡帆和许正中 (2024)": "姚怡帆和许正中, 2024",
     "姚怡帆和许正中, 2024": "姚怡帆和许正中, 2024",
     "姜澄和郑刚 (2025)": "姜澄和郑刚, 2025",
     "姜澄和郑刚, 2025": "姜澄和郑刚, 2025",
+    "姜英敏 (2017)": "姜英敏, 2017",
+    "姜英敏, 2017": "姜英敏, 2017",
     "孙喜和宋丹 (2025)": "孙喜和宋丹, 2025",
     "孙喜和宋丹, 2025": "孙喜和宋丹, 2025",
     "孙希旦 (1989)": "孙希旦, 1989",
@@ -35111,6 +35119,8 @@
     "沃森, 2016": "沃森, 2016",
     "沈怡 (1915)": "沈怡, 1915",
     "沈怡, 1915": "沈怡, 1915",
+    "沈慧岚 (2021)": "沈慧岚, 2021",
+    "沈慧岚, 2021": "沈慧岚, 2021",
     "沈文钦 (2009)": "沈文钦, 2009",
     "沈文钦, 2009": "沈文钦, 2009",
     "沈颐 (1915)": "沈颐, 1915",
@@ -35520,6 +35530,8 @@
     "邦内尔, 2009": "邦内尔, 2009",
     "郑刚和宋晓波 (2023)": "郑刚和宋晓波, 2023",
     "郑刚和宋晓波, 2023": "郑刚和宋晓波, 2023",
+    "郑富兴和曾军 (2022)": "郑富兴和曾军, 2022",
+    "郑富兴和曾军, 2022": "郑富兴和曾军, 2022",
     "郑玄和孔颖达 (2008)": "郑玄和孔颖达, 2008",
     "郑玄和孔颖达, 2008": "郑玄和孔颖达, 2008",
     "郑辉与李路路 (2009)": "郑辉与李路路, 2009",
@@ -133958,6 +133970,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-philosophy/Codification.md"
+      ],
+      "title": ""
+    },
+    "Heater, 1982": {
+      "aliases": [
+        "Heater, 1982",
+        "Heater (1982)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Heater, 1982"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md",
+        "wiki/concepts/comparative-education/International Understanding.md"
       ],
       "title": ""
     },
@@ -290556,6 +290584,21 @@
       ],
       "title": "论培养“创新人”"
     },
+    "吴梅红, 2024": {
+      "aliases": [
+        "吴梅红, 2024",
+        "吴梅红 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "吴梅红, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "吴玲, 2018": {
       "aliases": [
         "吴玲, 2018",
@@ -291403,6 +291446,21 @@
       ],
       "title": ""
     },
+    "奚亚英, 2021": {
+      "aliases": [
+        "奚亚英, 2021",
+        "奚亚英 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "奚亚英, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "委员会与进步主义决策者, 1994": {
       "aliases": [
         "委员会与进步主义决策者, 1994",
@@ -291447,6 +291505,21 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
       ],
       "title": "教育、科技、人才一体化：中国式现代化的战略选择——纪念“科教兴国”战略提出30周年"
+    },
+    "姜英敏, 2017": {
+      "aliases": [
+        "姜英敏, 2017",
+        "姜英敏 (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "姜英敏, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": ""
     },
     "孙喜和宋丹, 2025": {
       "aliases": [
@@ -295220,6 +295293,21 @@
       ],
       "title": ""
     },
+    "沈慧岚, 2021": {
+      "aliases": [
+        "沈慧岚, 2021",
+        "沈慧岚 (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "沈慧岚, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": ""
+    },
     "沈文钦, 2009": {
       "aliases": [
         "沈文钦, 2009",
@@ -298299,6 +298387,21 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
       ],
       "title": "自觉内生型：中国教育现代化的新特征"
+    },
+    "郑富兴和曾军, 2022": {
+      "aliases": [
+        "郑富兴和曾军, 2022",
+        "郑富兴和曾军 (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "郑富兴和曾军, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": ""
     },
     "郑玄和孔颖达, 2008": {
       "aliases": [
