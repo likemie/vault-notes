@@ -6,10 +6,10 @@ aliases:
 summary: "以一国教育体系综合实力及其支撑国家现代化与世界强国建设的功能为判断标准的评价性概念；聚焦教育投入、普及、人才培养、科技创新、公平与内部治理等内向能力基础，构成世界重要教育中心的必要非充分条件，二者呈能力基础与关系实现之别。"
 type: concept
 domain: "comparative-education"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/educational-evaluation
   - theme/global-education-governance
@@ -18,11 +18,12 @@ tags:
   - region/global
 related_concepts:
   - "[[Important World Education Center]]"
-  - "[[Necessary and Sufficient Conditions]]"
-  - "[[Discourse]]"
-  - "[[Critical Junctures]]"
   - "[[Network Centrality]]"
-  - "[[International Education]]"
+  - "[[Reciprocal Relationship Between Education and Modernization]]"
+  - "[[Higher Education Enrollment Structure by Level]]"
+  - "[[Necessary and Sufficient Conditions]]"
+  - "[[Innovation-Driven Science-Technology Support System]]"
+  - "[[EST Integrated Development]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -31,6 +32,8 @@ related_facts:
   - "[[Outline of Building a Leading Education Nation 2024-2035]]"
 related_arguments:
   - "[[Argument_Ding_Gu_2026_EDR]]"
+  - "[[Argument_Ren_2026_EDR]]"
+  - "[[Argument_Qu_2026_MEM]]"
 confidence: high
 status: active
 created: 2026-12-20
@@ -103,7 +106,7 @@ updated: 2026-12-21
 > **大学把人才培养同创新任务联系起来** 任少波认为，教育强国、科技强国和人才强国的形成在时间上大体一致。政府着眼于战略突破，企业回应生产需求，高校通过教学与研究培养有创造力的人。三类组织可以分别主导创新活动，大学提供的人才和研究平台使教育对科技发展的贡献延续到具体任务中。[[Argument_Ren_2026_EDR|(任少波, 2026, pp. 4–10)]]
 
 > [!claim] 瞿振元
-> **从两个方向考察教育与现代化的关系** 高校要根据国家战略和未来产业的需要调整专业与教学，让承担重大科技任务的机构参与培养。反过来，国家也要在规划和资源分配中优先保障教育，统筹大中小学的办学条件，长期培养教师。基础教育提供广泛的学习机会，高校才能在普遍提高培养质量的基础上培养拔尖人才。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 3, 8)]]
+> **[[Reciprocal Relationship Between Education and Modernization|教育与现代化建设的双向关系]]** 高校要根据国家战略和未来产业的需要调整专业与教学，让承担重大科技任务的机构参与培养。反过来，国家也要在规划和资源分配中优先保障教育，统筹大中小学的办学条件，长期培养教师。基础教育提供广泛的学习机会，高校才能在普遍提高培养质量的基础上培养拔尖人才。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 3, 8)]]
 
 ---
 

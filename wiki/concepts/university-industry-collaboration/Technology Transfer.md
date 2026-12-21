@@ -9,7 +9,7 @@ aliases:
 summary: "大学与科研机构将科学发现与工程知识转化为产业应用、商业产品及社会生产力的全过程。除以《拜杜法案》为核心的专利排他许可与衍生孵化路径外，战后信息技术体系亦证实了公共领域开源披露与人才流动的决定性作用；当代科技政策进一步依托敏捷授权协议与跨国联合实验室平台，将技术转移深度锚定于国家制造能力与战略性产业走廊。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 65
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -58,6 +58,7 @@ related_methods:
   - "[[Fixed-Effect Model]]"
   - "[[Bootstrap Resampling]]"
   - "[[Difference-in-Differences]]"
+  - "[[Industrialization Rate of Invention Patents]]"
 related_persons: []
 related_facts:
   - "[[Belt and Road Education Action Plan]]"
@@ -72,6 +73,7 @@ related_facts:
   - "[[Bayh-Dole Act of 1980]]"
   - "[[National Institutes of Health]]"
   - "[[Strengthening Basic Disciplines Program]]"
+  - "[[China Patent Survey]]"
 related_arguments:
   - "[[Argument_Ulrichsen_2025_UIR_Evolution]]"
   - "[[Argument_Qu_2026_MEM]]"
@@ -299,9 +301,9 @@ updated: 2026-12-21
 > | [[Argument_Thompson_et_al_2018_RP\|Thompson et al. (2018, pp. 1066–1067)]] | 关联材料转移协议的子样本，61 个观测 | 匹配后累计比较，注 24 | 许可后第 1–3 年累计引用次数差异 | −14.20 次 | p < 0.01 | 用材料转移协议识别科研工具，样本较小，未报告该累计系数的标准误 |
 > | [[Argument_He_Zhang_Wang_2026_EduEcon\|何勤等 (2026, p. 22)]] | 2016–2023 年中国 30 个省级地区，240 个观测 | 双重差分与机制检验，表 8 第 3–4 列 | 发明专利授权数的相反数 | [[Strengthening Basic Disciplines Program\|强基计划]]对该指标的系数为 −1.069，该指标对教育科技人才一体化的系数为 −0.053 | SE 分别为 0.383 和 0.005，均 p < 0.01 | 授权数以万件计，取相反数作为损耗的间接指标 |
 > | [[Argument_He_Zhang_Wang_2026_EduEcon\|何勤等 (2026, p. 22)]] | 同一省级面板，240 个观测 | 双重差分与机制检验，表 8 第 5–6 列 | 技术合同成交数 | 强基计划对合同数的系数为 1.071，合同数对教育科技人才一体化的系数为 0.044 | SE 分别为 0.333 和 0.007，均 p < 0.01 | 省级合同数不表示单个项目是否投产 |
-> | [[Argument_Qu_2026_MEM\|瞿振元 (2026, p. 6)]] | 2022 年中国发明专利 | 引用全国专利调查 | 发明专利产业化率 | 全国 36.7%，高校 3.9%，企业 48.1% | — | 高校与企业的差距不能单独证明科研评价改变了选题，也不能直接与美国高校的专利转化率比较 |
+> | [[Argument_Qu_2026_MEM\|瞿振元 (2026, p. 6)]] | 2022 年中国发明专利 | 引用[[China Patent Survey\|中国专利调查]] | [[Industrialization Rate of Invention Patents\|发明专利产业化率]] | 全国 36.7%，高校 3.9%，企业 48.1% | — | 高校与企业的差距不能单独证明科研评价改变了选题，也不能直接与美国高校的专利转化率比较 |
 > | [[Argument_Qu_2026_MEM\|瞿振元 (2026, p. 6)]] | 美国高校 | 引述比较数据 | 专利转化率 | 50% | — | 未详列统计年份及转化定义，与中国发明专利产业化率的口径未必相同 |
-> | [[Argument_Qu_2026_MEM\|瞿振元 (2026, p. 6)]] | 中国发明专利转让 | 引用专利调查 | 转让费分布 | 转让费低于 10 万元的比例超过 90% | — | 所引数据未明确统计范围，不能把它解释成高校专利低价转让比例或未投产比例 |
+> | [[Argument_Qu_2026_MEM\|瞿振元 (2026, p. 6)]] | 2022 年中国企业通过转让取得的发明专利 | [调查报告，表 109](https://www.cnipa.gov.cn/attach/0/08361b2a6aef417cbe102f7d77f1f851.pdf#page=139) | 转让费分布 | 超过 90% 的转让费不足 10 万元，含未支付转让费的情况 | — | 统计按受让方划分，无法据此判断高校转出专利的价格或专利是否已产业化。 |
 
 ---
 

@@ -85,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-01"
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -94,7 +94,7 @@ updated: 2026-11-15
 > 科学网（Web of Science，WoS，早期包含科学引文索引 Science Citation Index, SCI）是由[[Eugene Garfield|尤金·加菲尔德]]（Eugene Garfield）于 1964 年创立、现由科睿唯安（Clarivate）维护运营的全球大型权威跨学科[[Document|文献]]引文数据库。该数据库摆脱了传统学科分类主题词检索的局限，通过形式化记录文献间的参考文献引用链接，开创性构建了全球科学文献的网状关联图谱。作为收录跨越百年、覆盖数千万篇科技论著与数亿条引文关系的工业级数据平台，WoS 是现代[[Bibliometric Analysis|科学计量学]]、科学学（[[Metascience|Science of Science]]）以及科技政策绩效评估的基础设施基石。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 8–9)]]; [[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 162–163)]]
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 尤金·加菲尔德于 1955 年发表奠基构想，1960 年创办科学信息研究所（Institute for Scientific Information, [[Import Substitution Industrialisation|ISI]]），1964 年正式出版首版《科学引文索引》（SCI）；1997 年整合成 Web of Science 平台并互联网化上线，常态化持续运营至今。
+> - **立项时间 / 周期** 尤金·加菲尔德于 1955 年发表初步构想，1960 年创办科学信息研究所（Institute for Scientific Information, ISI），1964 年正式出版首版《科学引文索引》（SCI）；1997 年整合成 Web of Science 平台并互联网化上线，常态化持续运营至今。
 > - **发起方与资助机制** 由科学信息研究所创立，历经汤森科技与汤森路透商业并购，现由科睿唯安（Clarivate Analytics）通过机构订阅与商业学术数据库授权模式运营。
 > - **覆盖范围与对象** 收录超过 21,000 种同行评议高影响力学术期刊，数据回溯至 1900 年，涵盖逾 8,000 万篇记录与超 17 亿条引文连线，提供长达百年的文献全景时序。
 > - **核心问题导向** 攻克传统分类表滞后于科学前沿发展、学科孤岛阻隔知识检索的困境；伴随 1970 年代[[Journal Impact Factor|期刊影响因子]]（JIF）设立，扩展为全球高校科研绩效评价与资助分配的规制工具。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 8–9)]]
@@ -118,7 +118,7 @@ updated: 2026-11-15
 ---
 
 > [!dev-timeline] 项目推进历程
-> - **1955 — 科学引文索引概念提出** 尤金·加菲尔德在《科学》杂志发表奠基文章，提出借鉴法学谢泼德引证（Shepard's Citations）模式建立科学领域的全景引文索引系统。
+> - **1955 — 科学引文索引概念提出** 尤金·加菲尔德在《科学》杂志发表开创性文章，提出借鉴法学谢泼德引证（Shepard's Citations）模式建立科学领域的全景引文索引系统。
 > - **1964 — SCI 正式出版与[[Big Science|大科学]]实证落地** 科学信息研究所出版首期 5 卷本《科学引文索引》，收录 613 种期刊，为[[Derek de Solla Price|德里克·德索拉·普赖斯]]等学者开展引文网络实证研究提供了全量数据原料。
 > - **1972 — 期刊影响因子（JIF）形式化发布** 加菲尔德在《科学》提出 JIF 指标计算规则，初衷为帮助图书馆选择核心采购期刊，后续演变为全球科研评价的主导标尺。
 > - **1997 — Web of Science 全球网络化整合** 推出基于万维网的数字化综合检索平台，集成 SCI、SSCI 与 A&HCI，消除了纸本与光盘检索的物理隔阂。
@@ -209,3 +209,4 @@ updated: 2026-11-15
 > - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 将 WoS 顶刊引文记录作为外部黄金验证基准，通过跨库抽样比对检验 SciSciNet 重算引文网络的测量一致性（CCC > 0.99）。
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 将 WoS 定位为科学学全景多源数据体系的中游核心基石，系统剖析其与 Scopus 及 OpenAlex 的多源记录链接规程，并揭示其超过 90% 的英语出版物语种偏误与高昂商业获取壁垒（pp. 341–350）。
 > - [[Argument_Hao_2026_Nature|Hao et al. (2026)]] — 将 WoS 作为自然科学大样本基准库交叉验证，揭示 AI 采纳加速学者个人产出却收窄科学集体关注焦点。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 拆解 2009 年 ARWU 排名中占 20% 权重的 WoS 发文量指标（2008 年 SCIE 与 SSCI 数据），对照高被引学者分布揭示东亚高校在发文规模上快速追赶、但顶尖高被引学者仍高度集中于欧美少数顶尖学府（p. 55）。

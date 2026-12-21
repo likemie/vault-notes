@@ -10142,6 +10142,16 @@
     ]
   },
   {
+    "title": "Reciprocal Relationship Between Education and Modernization",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Reciprocal Relationship Between Education and Modernization.md",
+    "aliases": [
+      "教育与现代化建设的双向关系",
+      "教育与社会主义现代化建设的关系",
+      "教育与现代化的双向关系"
+    ]
+  },
+  {
     "title": "Recommendations for Practice",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Recommendations for Practice.md",
@@ -22624,6 +22634,16 @@
     ]
   },
   {
+    "title": "New Whole-of-Nation System for Key Technology Research",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/New Whole-of-Nation System for Key Technology Research.md",
+    "aliases": [
+      "新型举国体制",
+      "关键核心技术攻关新型举国体制",
+      "New Whole-of-Nation System"
+    ]
+  },
+  {
     "title": "Nobel Prize Lag",
     "type": "concept",
     "path": "wiki/concepts/science-policy/Nobel Prize Lag.md",
@@ -33841,6 +33861,16 @@
     ]
   },
   {
+    "title": "Industrialization Rate of Invention Patents",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Industrialization Rate of Invention Patents.md",
+    "aliases": [
+      "发明专利产业化率",
+      "发明专利的产业化率",
+      "Invention Patent Industrialization Rate"
+    ]
+  },
+  {
     "title": "Instrumental Variables",
     "type": "method",
     "path": "wiki/methods/quantitative/Instrumental Variables.md",
@@ -40758,6 +40788,16 @@
     ]
   },
   {
+    "title": "Derek Heater",
+    "type": "person",
+    "path": "wiki/persons/uk/Derek Heater.md",
+    "aliases": [
+      "德里克·希特",
+      "Heater D",
+      "D. Heater"
+    ]
+  },
+  {
     "title": "Desmond Hoare",
     "type": "person",
     "path": "wiki/persons/uk/Desmond Hoare.md",
@@ -47288,11 +47328,31 @@
     "subtype": "policy"
   },
   {
+    "title": "Global Development Initiative",
+    "type": "fact",
+    "path": "wiki/facts/china/Global Development Initiative.md",
+    "aliases": [
+      "全球发展倡议",
+      "GDI"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Global Governance Initiative",
     "type": "fact",
     "path": "wiki/facts/china/Global Governance Initiative.md",
     "aliases": [
       "全球治理倡议"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Global Security Initiative",
+    "type": "fact",
+    "path": "wiki/facts/china/Global Security Initiative.md",
+    "aliases": [
+      "全球安全倡议",
+      "GSI"
     ],
     "subtype": "policy"
   },
@@ -47679,6 +47739,16 @@
       "Big Fund",
       "国家大基金",
       "National Integrated Circuit Industry Investment Fund"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "China Patent Survey",
+    "type": "fact",
+    "path": "wiki/facts/china/China Patent Survey.md",
+    "aliases": [
+      "中国专利调查",
+      "中国专利年度调查"
     ],
     "subtype": "program"
   },
@@ -52094,6 +52164,16 @@
       "联合世界书院关联学校政策",
       "1977年联合世界书院关联学校政策",
       "UWC Associated Schools Policy"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Universal Declaration on Cultural Diversity",
+    "type": "fact",
+    "path": "wiki/facts/global/Universal Declaration on Cultural Diversity.md",
+    "aliases": [
+      "世界文化多样性宣言",
+      "UNESCO Universal Declaration on Cultural Diversity"
     ],
     "subtype": "policy"
   },

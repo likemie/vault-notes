@@ -8,10 +8,10 @@ aliases:
 summary: "科研人员根据产业需求和企业遇到的具体困难选择课题，研究团队在立项时就考虑成果将用于何处，并在应用中检验能否解决生产问题。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags: [theme/innovation-policy, theme/university-industry-collaboration, region/china]
 related_concepts:
   - "[[Technology Transfer]]"
@@ -21,9 +21,12 @@ related_concepts:
   - "[[New Quality Productive Forces]]"
 related_methods:
   - "[[Effect Size]]"
+  - "[[Industrialization Rate of Invention Patents]]"
 related_arguments:
   - "[[Argument_Qu_2026_MEM]]"
   - "[[Argument_Cheng_2026_KeJiChuangXin]]"
+related_facts:
+  - "[[China Patent Survey]]"
 confidence: medium
 status: draft
 created: 2026-12-21
@@ -73,7 +76,7 @@ updated: 2026-12-21
 > **统计口径** 技术有没有用于生产、转让时作价多少、研究最初由谁发起，分别需要不同的证据。
 
 > [!claim] 瞿振元
-> **从成果用途追问选题依据** 高校发明专利投入生产的比例低于企业。瞿振元据此提出，部分高校科研可能偏离了企业需求。要判断这项解释是否成立，还要查明企业最初提出过哪些问题、研究团队如何选择课题，以及哪些因素影响了企业采用成果。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 6, 8–9)]]
+> **从成果用途追问选题依据** 高校的发明专利产业化率低于企业。瞿振元据此提出，部分高校科研可能偏离了企业需求。要判断这项解释是否成立，还要查明企业最初提出过哪些问题、研究团队如何选择课题，以及哪些因素影响了企业采用成果。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 6, 8–9)]]
 
 ---
 
@@ -99,8 +102,8 @@ updated: 2026-12-21
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Qu_2026_MEM\|瞿振元 (2026, p. 6)]] | 2022 年中国发明专利 | 引用全国专利调查 | 发明专利产业化率 | 全国 36.7%，高校 3.9%，企业 48.1% | — | 各类主体的差距不能直接归因于科研评价方式。 |
-> | [[Argument_Qu_2026_MEM\|瞿振元 (2026, p. 6)]] | 中国发明专利转让 | 引用专利调查 | 转让费分布 | 转让费低于 10 万元的比例超过 90% | — | 统计范围未详，不能只归到高校，也不能由价格推定是否投产。 |
+> | [[Argument_Qu_2026_MEM\|瞿振元 (2026, p. 6)]] | 2022 年中国发明专利 | 引用[[China Patent Survey\|中国专利调查]] | [[Industrialization Rate of Invention Patents\|发明专利产业化率]] | 全国 36.7%，高校 3.9%，企业 48.1% | — | 各类主体的差距不能直接归因于科研评价方式。 |
+> | [[Argument_Qu_2026_MEM\|瞿振元 (2026, p. 6)]] | 2022 年中国企业通过转让取得的发明专利 | [调查报告，表 109](https://www.cnipa.gov.cn/attach/0/08361b2a6aef417cbe102f7d77f1f851.pdf#page=139) | 转让费分布 | 超过 90% 的转让费不足 10 万元，含未支付转让费的情况 | — | 统计按受让方划分，无法据此判断高校转出专利的价格或专利是否已产业化。 |
 > | [[Argument_Qu_2026_MEM\|瞿振元 (2026, p. 6)]] | 美国高校 | 引述比较数据 | 专利转化率 | 50% | — | 年份和转化口径未详，不能直接与中国的产业化率比较。 |
 
 ---

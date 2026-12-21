@@ -10,7 +10,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 5
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -18,6 +18,7 @@ issuing_organization: "Central Committee of the Communist Party of China"
 tags: [region/china, policy/national-strategy, theme/innovation-policy]
 related_concepts:
   - "[[National Innovation System]]"
+  - "[[New Whole-of-Nation System for Key Technology Research]]"
   - "[[Leading Country in Education]]"
   - "[[EST Integrated Development]]"
 related_facts:
@@ -46,7 +47,7 @@ updated: 2026-12-21
 > [!policy-design] 政策设计
 > - **政策目标** 使人才培养、科技攻关和人才使用能够相互支持。
 > - **适用对象** 负责教育和科技管理的部门，以及负责人才培养、评价和使用的机构。
-> - **政策工具** 统筹三方面的制度改革，健全新型举国体制，组织不同机构共同承担重大科技任务。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 3, 8)]]
+> - **政策工具** 统筹三方面的制度改革，健全[[New Whole-of-Nation System for Key Technology Research|新型举国体制]]，组织不同机构共同承担重大科技任务。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 3, 8)]]
 > - **约束机制** 公报规定共同的改革方向，具体到部门之间由谁决策、谁执行，还需要配套安排。[[Argument_Qu_2026_MEM|(瞿振元, 2026, p. 8)]]
 
 > [!citation-card] 一体改革要提升国家创新体系整体效能

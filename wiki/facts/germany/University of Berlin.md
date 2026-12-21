@@ -90,3 +90,4 @@ updated: 2026-12-21
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Pang_2026_EDR|庞加欣 (2026)]] — 将1810年柏林大学作为德国研究型大学范式成型的[[Critical Junctures|关键节点]]，阐明其在近代世界重要教育中心制度承载演化中的作用。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 记录原柏林大学继承机构柏林自由大学（FU）与洪堡大学（HU）因阿尔伯特·爱因斯坦等历史学者诺贝尔奖归属争议未决，自 2007 年起被双双移出世界大学学术排名（ARWU）的案例（p. 48；引 Enserink, 2007）。
