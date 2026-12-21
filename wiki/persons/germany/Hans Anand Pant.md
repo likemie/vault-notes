@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 24
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -46,6 +46,7 @@ related_persons:
   - "[[Ewald Terhart]]"
   - "[[John Hattie]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[Institute for Educational Quality Improvement]]"
 related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
@@ -53,11 +54,11 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-04
-updated: 2026-12-09
+updated: 2026-12-21
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国教育学方法论学者，2010 年起任柏林洪堡大学（Humboldt-Universität zu Berlin）教育学方法论教授，并任[[Institute for Educational Quality Improvement|教育质量发展研究所]]（Institut zur Qualitätsentwicklung im Bildungswesen, IQB）所长。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 164)]]
+> - **身份位置** 德国教育学方法论学者，2010 年起任[[University of Berlin|柏林洪堡大学]]（Humboldt-Universität zu Berlin）教育学方法论教授，并任[[Institute for Educational Quality Improvement|教育质量发展研究所]]（Institut zur Qualitätsentwicklung im Bildungswesen, IQB）所长。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 164)]]
 > - **核心角色** 在德语区实证教育研究与循证政策讨论中承担方法论审视节点功能，重点考察教育标准、学校创新实施、能力测量效度以及量化[[Research Synthesis|研究综合]]的适用边界。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 134–145)]]
 > - **代表贡献** 对[[Meta-analysis]]与[[Meta-meta-analysis]]在教育领域中的[[Epistemology|认识论]]定位及质量标准展开方法论评估，并以[[Direct Instruction]]与[[Homework]]案例检验《[[Visible Learning]]》二阶汇总的敏感性。
 

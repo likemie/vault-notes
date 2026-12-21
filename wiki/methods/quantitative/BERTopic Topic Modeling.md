@@ -9,9 +9,9 @@ summary: "结合预训练语言模型语义嵌入、UMAP降维、HDBSCAN密度�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 0
-method_related_level: 0
-method_related_stars: "☆"
+method_related_count: 12
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 37
+person_related_count: 39
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -49,6 +49,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Karl Marx]]"
+  - "[[Émile Durkheim]]"
   - "[[Jerome E. Schnee]]"
   - "[[Georg Lukács]]"
   - "[[Pierre Bourdieu]]"
@@ -57,7 +58,8 @@ related_persons:
   - "[[Immanuel Kant]]"
   - "[[Friedrich Nietzsche]]"
   - "[[Yajun Zheng]]"
-related_facts: []
+related_facts:
+  - "[[University of Berlin]]"
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch02]]"
@@ -68,13 +70,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-08
-updated: 2026-11-26
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 马克斯·韦伯（Max Weber，1864–1920），德国社会学家、国民经济学家与法学家，古典社会学三大创始人之一（与[[Karl Marx|卡尔·马克思]]、埃米尔·涂尔干并列），理解社会学（Verstehende Soziologie）与现代社会行动理论开创者。
+> - **身份位置** 马克斯·韦伯（Max Weber，1864–1920），德国社会学家、国民经济学家与法学家，古典社会学三大创始人之一（与[[Karl Marx|卡尔·马克思]]、[[Émile Durkheim|埃米尔·涂尔干]]并列），理解社会学（Verstehende Soziologie）与现代社会行动理论开创者。
 > - **核心角色** 在现代社会科学[[Epistemology\|认识论]]中确立价值关联、[[Value Neutrality\|价值中立]]与理想类型方法，提出理性化、[[Bureaucracy|官僚制]]与世界祛魅命题；为教育研究中的行动意涵、组织同构合法性与生涯价值信念分析提供核心理论[[Paradigm\|范式]]。
 > - **代表贡献** 奠定诠释社会学认识论、创立社会行动与合法支配的理想类型、提出宗教伦理与资本主义精神的[[Selective Affinity\|选择性亲和]]机制。
 
@@ -88,7 +90,7 @@ updated: 2026-11-26
 > [!timeline] 生平与职涯
 > - **1864–1886 早年求学与通识法学**
 >   - **1864** 出生于普鲁士萨克森省埃尔福特（Erfurt），为家中长子。
->   - **1882–1886** 先后在海德堡大学、斯特拉斯堡大学、哥廷根大学和柏林大学学习法学、国民经济学、哲学、神学和历史学，主修罗马法；1883–1884 年服一年志愿兵役成为预备役军官（Kaesler, 2014, p. 198）。
+>   - **1882–1886** 先后在海德堡大学、斯特拉斯堡大学、哥廷根大学和[[University of Berlin|柏林大学]]学习法学、国民经济学、哲学、神学和历史学，主修罗马法；1883–1884 年服一年志愿兵役成为预备役军官（Kaesler, 2014, p. 198）。
 > - **1889–1897 博士执教与经验调查转向**
 >   - **1889** 在柏林大学获法学博士学位（*magna cum laude*），论文为《中世纪贸易公司史》（MWG I/1, 2008, p. 343）。
 >   - **1892–1893** 完成教授资格论文《罗马农业史》，任柏林大学商法和德国法特聘教授；与表妹玛丽安娜·[[Jerome E. Schnee|施尼]]特格（Marianne Schnitger）结婚；主持社会政策协会易北河以东农业工人状况的大规模调查（Kaesler, 2014, p. 345, 387）。

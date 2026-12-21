@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 30
+person_related_count: 31
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -52,20 +52,21 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[John Dewey]]"
   - "[[Ewald Terhart]]"
-related_facts: []
+related_facts:
+  - "[[University of Berlin]]"
 related_arguments:
   - "[[Argument_Sarbiewska_2019_KiW]]"
   - "[[Argument_Wen_2025_JESHNU]]"
 confidence: medium
 status: active
 created: '2026-05-05'
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国当代教育哲学家、现代[[Allgemeine Pädagogik|普通教育学]]（Allgemeine Pädagogik）领军学者，柏林洪堡大学教育科学研究所荣休教授，曾任明斯特大学教育学教授及德国教育科学学会（DGfE）主席。
+> - **身份位置** 德国当代教育哲学家、现代[[Allgemeine Pädagogik|普通教育学]]（Allgemeine Pädagogik）领军学者，[[University of Berlin|柏林洪堡大学]]教育科学研究所荣休教授，曾任明斯特大学教育学教授及德国教育科学学会（DGfE）主席。
 > - **核心角色** 扎根德语区[[Geisteswissenschaften|精神科学]]与[[Johann Friedrich Herbart|赫尔巴特]]教育哲学传统，奠定“非肯定性教育理论”，严格界定品格陶成（[[Bildung]]）与教育实践（Erziehung）的范畴区隔，提出[[Didactic Triangle|修正版教学三角]]模型，为教育理论抵御技术主义还原与工具化规训确立规范性反思支点。
 > - **代表贡献** 构建现代[[Allgemeine Pädagogik|普通教育学]]核心原理与非肯定性教育思想；阐明教化（Bildung）与教育实践（Erziehung）的[[Ontology|本体论]]区分；提出[[Didactic Triangle|修正版教学三角]]（Modified Didactic Triangle）拓扑模型。
 

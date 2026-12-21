@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 24
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[Document]]"
   - "[[Rich and Thick Description]]"
+  - "[[Institutional Competition]]"
   - "[[Area Studies]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Disciplinary Institutionalization]]"
@@ -48,6 +49,7 @@ related_facts:
   - "[[Recent Curriculum Developments in France, West Germany and Italy 1969]]"
   - "[[Comparative and International Education Society]]"
   - "[[M.E. Sharpe]]"
+  - "[[University of Berlin]]"
   - "[[University of Bologna]]"
   - "[[Ford Foundation]]"
 related_arguments:
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -73,7 +75,7 @@ updated: 2026-12-20
 ---
 
 > [!timeline] 生平与职涯
-> - **1950s** 先后在柏林大学、[[University of Bologna|博洛尼亚大学]]与慕尼黑大学接受高等教育，后赴美进入哥伦比亚大学师范学院深造，师从[[George Bereday|乔治·贝雷迪]]（George Bereday）获比较教育学博士学位。[[Argument_Silova_2009_EE|(Silova, 2009, p. 24, Note 5)]]
+> - **1950s** 先后在[[University of Berlin|柏林大学]]、[[University of Bologna|博洛尼亚大学]]与慕尼黑大学接受高等教育，后赴美进入哥伦比亚大学师范学院深造，师从[[George Bereday|乔治·贝雷迪]]（George Bereday）获比较教育学博士学位。[[Argument_Silova_2009_EE|(Silova, 2009, p. 24, Note 5)]]
 > - **1960s** 任教于纽约市立大学布鲁克林学院，并在哥伦比亚大学与贝雷迪合开比较与国际教育课程；主持受美国联邦政府与[[Ford Foundation|福特基金会]]资助的战后欧洲中等教育课程改革重大跨国实证课题。
 > - **1969** 结合跨国实证研究出版专著《法国、西德与意大利的近期课程发展》；同年创办学术期刊《西欧教育》并担任创刊主编；出任[[Comparative and International Education Society|比较与国际教育学会]]（CIES）理事会成员（1969–1971）。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 24–25, Note 5)]]
 > - **1970–1976** 持续主持《西欧教育》编辑工作，确立同题多案例比较架构与一手[[Document|文献]]系统英译规范，随后由[[William W. Brickman|威廉·W·布里克曼]]（William W. Brickman）接任主编。[[Argument_Silova_2009_EE|(Silova, 2009, p. 26)]]
@@ -97,7 +99,7 @@ updated: 2026-12-20
 > > *broad understanding and pragmatic utility, rather than scientific elegance*
 
 > [!person-thesis] 主张二｜[[Thematic Multiple Case-Study Comparison|主题化多案例比较]]设计是兼顾情境与横向综合的分析工具
-> 单一国家的历史纵[[Rich and Thick Description|深描]]述难以直接进行跨国推论，而大规模脱离文脉的跨国量化调查又容易剥离具体社会的文化土壤与制度博弈。施普林格确立了主题化多案例比较设计：在同一出版单元或研究框架内，紧密围绕某一具有共同性的教育改革主题（如二战后初中教育普及与分流机制改革），汇聚多个代表性国家的深入案例，并由研究者撰写宏观综合导言提炼横向共通规律与制度差异。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 24–25)]]
+> 单一国家的历史纵[[Rich and Thick Description|深描]]述难以直接进行跨国推论，而大规模脱离文脉的跨国量化调查又容易剥离具体社会的文化土壤与[[Institutional Competition|制度博弈]]。施普林格确立了主题化多案例比较设计：在同一出版单元或研究框架内，紧密围绕某一具有共同性的教育改革主题（如二战后初中教育普及与分流机制改革），汇聚多个代表性国家的深入案例，并由研究者撰写宏观综合导言提炼横向共通规律与制度差异。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 24–25)]]
 >
 > > [!thesis-quote] 施普林格论主题化多案例比较设计（2008）
 > > 我们发现围绕具体主题组稿效果要好得多，例如探讨各国的中等教育改革或初等教育发展……在同一期期刊里，我们不仅能呈现意大利南部农民的受教育状况，还能同步对比法国与德国农民的情况。作为主编，我负责撰写导言引出主题并展开比较分析，在更宏观的层面上提供提纲挈领的综合评述。这确实是丰富比较研究方法的一把利器。[[Argument_Silova_2009_EE|(Silova, 2009, p. 25)]]

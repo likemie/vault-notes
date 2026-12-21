@@ -8,10 +8,10 @@ aliases:
 summary: "教育、科技与人才三个子系统协同演进的一体化发展战略构想，以系统论和协同论为理论基础，强调教育的基础支撑、科技的动力牵引与人才的核心驱动之间的协同协调机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 57
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/education-economics
   - theme/innovation-policy

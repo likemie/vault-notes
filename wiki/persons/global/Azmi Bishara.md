@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: global
 person_region: "global"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -39,12 +39,13 @@ related_persons:
   - "[[Benedict Anderson]]"
 related_facts:
   - "[[Centre for Policy Studies]]"
+  - "[[University of Berlin]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch11]]"
 confidence: high
 status: active
 created: 2026-11-14
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-11-15
 > - **1956-07-22** 出生于以色列北部拿撒勒的一个巴勒斯坦基督教阿拉伯人家庭。
 > - **1974** 参与创立全国阿拉伯中学生联合会，投身捍卫巴勒斯坦阿拉伯人公民平等权益的政治活动。
 > - **1977–1980** 在海法大学与耶路撒冷希伯来大学攻读哲学。
-> - **1986** 在德国柏林洪堡大学获哲学博士学位，受[[Georg Wilhelm Friedrich Hegel|黑格尔]]哲学与法兰克福学派批判理论深刻熏陶。
+> - **1986** 在德国[[University of Berlin|柏林洪堡大学]]获哲学博士学位，受[[Georg Wilhelm Friedrich Hegel|黑格尔]]哲学与法兰克福学派批判理论深刻熏陶。
 > - **1986–1996** 任教于约旦河西岸比尔宰特大学（Birzeit University）哲学与文化研究系，并担任系主任。
 > - **1996** 当选为以色列议会议员，随后连续三次连任；发起成立“全国民主联盟”（Balad），倡导将以色列改组为保障所有族群权利的世俗民主公民国家。
 > - **1999** 为[[Benedict Anderson|本尼迪克特·安德森]]《想象的共同体》希伯来文版撰写长篇学术导言，引发以色列知识界强烈反响。

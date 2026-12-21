@@ -61,6 +61,9 @@ related_persons:
   - "[[Aristotle]]"
   - "[[Karl Marx]]"
 related_facts:
+  - "[[Taixue]]"
+  - "[[Nalanda Mahavihara]]"
+  - "[[House of Wisdom]]"
   - "[[Global Civilization Initiative]]"
   - "[[Outline of Building a Leading Education Nation 2024-2035]]"
   - "[[Global Convention on the Recognition of Qualifications Concerning Higher Education]]"
@@ -72,6 +75,8 @@ related_facts:
   - "[[University of Bologna]]"
   - "[[American Spaces]]"
   - "[[The Royal Society]]"
+  - "[[University of Berlin]]"
+  - "[[Ferry Laws]]"
   - "[[Fulbright Program]]"
   - "[[ASEAN]]"
   - "[[Belt and Road Initiative]]"
@@ -89,7 +94,7 @@ title: "Argument_Pang_2026_EDR"
 argument_key: "Argument_Pang_2026_EDR"
 argument_display_title: "文明演进视角下世界重要教育中心的当代重构与中国路径"
 argument_kind: "journal-article"
-argument_related_count: 58
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -132,7 +137,7 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
 > | **概念辨析与理论建构** | 比较四类相近概念边界，确立文明母系统与教育子系统的双向共构关系，提炼涵盖认知合法性与价值正当性的[[Knowledge Legitimacy\|知识合法性]]以及制度承载、网络扩散三元要素。 |
-> | **长时段历史比较分析** | 选取古典文明（长安太学、雅典学园与吕克昂学园、南亚那烂陀寺、阿拔斯王朝智慧宫）、中世纪欧洲大学（博洛尼亚、巴黎、牛津、剑桥）、近代英德法三条分化路径及20世纪美国中心四个时期，比较知识权威、制度组织与传播网络的组合差异。 |
+> | **长时段历史比较分析** | 选取古典文明（[[Taixue\|长安太学]]、雅典学园与吕克昂学园、南亚[[Nalanda Mahavihara\|那烂陀寺]]、阿拔斯王朝[[House of Wisdom\|智慧宫]]）、中世纪欧洲大学（博洛尼亚、巴黎、牛津、剑桥）、近代英德法三条分化路径及20世纪美国中心四个时期，比较知识权威、制度组织与传播网络的组合差异。 |
 > | **政策与国际法律文本解读** | 援引[[Global Civilization Initiative\|全球文明倡议]]、[[Outline of Building a Leading Education Nation 2024-2035\|《教育强国建设规划纲要（2024—2035年）》]]、法国《费里法案》与联合国教科文组织《[[Global Convention on the Recognition of Qualifications Concerning Higher Education\|承认高等教育相关资历全球公约]]》及其操作指南等文本。 |
 > | **宏观统计数据佐证** | 综合[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）、世界知识产权组织（World Intellectual Property Organization, WIPO）与[[National Science Foundation\|美国国家科学基金会]]（National Science Foundation, NSF）的研发支出、国际[[Student Mobility\|学生流动]]、全球创新指数与国际合著论文统计数据。 |
 
@@ -229,10 +234,10 @@ issuing_organization: ""
 > [!row-contrast] 古典文明四大区域教育高地深度比较
 > | 教育高地案例 | 知识合法性来源 | 制度承载形式 | 网络扩散渠道 | 对文明演进的反向作用 |
 > |--------------|----------------|--------------|--------------|----------------------|
-> | **中华文明：长安太学** | 经学正统与王朝制度确认；以“五经博士”确立权威，将个体德行、政治忠诚与文化传承统一于“[[Self-Cultivation\|修身]]齐家治国平天下”与伦理教化导向 | 由“学在官府”“百家争鸣”及《学记》演进而来；汉代长安太学标志国家最高学府制度化成型 (徐建委, 2024)，与官学体系和选官制度紧密衔接 | 汉字、儒家经典、礼制与东亚文化圈传播 | 通过士人培养、价值整合与治理人才供给，反向增强中华文明的连续性与制度韧性 |
+> | **中华文明：[[Taixue\|长安太学]]** | 经学正统与王朝制度确认；以“五经博士”确立权威，将个体德行、政治忠诚与文化传承统一于“[[Self-Cultivation\|修身]]齐家治国平天下”与伦理教化导向 | 由“学在官府”“百家争鸣”及《学记》演进而来；汉代长安太学标志国家最高学府制度化成型 (徐建委, 2024)，与官学体系和选官制度紧密衔接 | 汉字、儒家经典、礼制与东亚文化圈传播 | 通过士人培养、价值整合与治理人才供给，反向增强中华文明的连续性与制度韧性 |
 > | **古希腊文明：雅典学园与吕克昂学园** | 推动知识权威从神话叙事转向理性论证；[[Socrates\|苏格拉底]]（Socrates）对话、[[Plato\|柏拉图]]（Plato）辩证法与数学推理、[[Aristotle\|亚里士多德]]（Aristotle）逻辑分类与经验观察 | 师徒共同体与哲学探究学园，形成以辩论、分类、推理与经验观察为核心的知识组织方式 (Lawson, 2023) | 城邦政治、公民教育与跨城邦哲学交往 | 未形成现代大学制度，但为后来欧洲理性精神与学术共同体观念提供了思想源头 |
-> | **南亚文明：那烂陀寺** | 以佛教义理为意义基础，同时吸纳因明、医学、天文学、语言学等多元学科 | 跨学科宗教教育综合体（mahāvihāra） (Kumar, 2011) | 僧侣跨区域流动与经典传播，辐射东亚与东南亚 | 形成跨区域早期学习网络与宗教—[[Knowledge Exchange\|知识交流]]传统 |
-> | **伊斯兰文明：智慧宫（Bayt al-Hikma）** | 阿拔斯王朝时期开放吸纳希腊、波斯、印度等多源典籍并加以整合创新 | 国家支持的专门翻译与研究机构，使知识整合由个体活动上升为组织能力 (Gutas, 1998) | 统一语言媒介（阿拉伯语）与广阔商业交通网络 | 翻译、注释、保存并再创造古典知识，向欧洲传播后为文艺复兴与科学革命储备关键知识资源 |
+> | **南亚文明：[[Nalanda Mahavihara\|那烂陀寺]]** | 以佛教义理为意义基础，同时吸纳因明、医学、天文学、语言学等多元学科 | 跨学科宗教教育综合体（mahāvihāra） (Kumar, 2011) | 僧侣跨区域流动与经典传播，辐射东亚与东南亚 | 形成跨区域早期学习网络与宗教—[[Knowledge Exchange\|知识交流]]传统 |
+> | **伊斯兰文明：[[House of Wisdom\|智慧宫]]（Bayt al-Hikma）** | 阿拔斯王朝时期开放吸纳希腊、波斯、印度等多源典籍并加以整合创新 | 国家支持的专门翻译与研究机构，使知识整合由个体活动上升为组织能力 (Gutas, 1998) | 统一语言媒介（阿拉伯语）与广阔商业交通网络 | 翻译、注释、保存并再创造古典知识，向欧洲传播后为文艺复兴与科学革命储备关键知识资源 |
 
 > [!sub-claim] 2. 中世纪欧洲大学凭自治与法人制度改变了欧洲知识权威
 
@@ -247,8 +252,8 @@ issuing_organization: ""
 > | 国家与标志性节点 | 核心制度突破 | 三元耦合重心 | 历史影响 |
 > |------------------|--------------|--------------|----------|
 > | **英国：1660年[[The Royal Society\|英国皇家学会]]与1665年《哲学学报》** | 以观察、实验、证据、公开发表与同行检验作为科学知识获认机制 (Moxham & Fyfe, 2017) | **知识合法性认证机制** | 推动知识权威由经典与宗教正统转向可验证、可讨论的科学规范，教育中心功能由传授扩展至生产与认证 |
-> | **德国：1810年柏林大学（洪堡改革）** | 践行[[Academic Freedom\|学术自由]]、教学与科研统一、国家支持与学术自主结合，推进实验室、研讨班、博士培养与学科专业化 (Anderson, 2004) | **制度承载（知识生产组织）** | 确立研究型大学范式，使大学转型为创造新知识、培养研究者与组织学科体系的核心载体 |
-> | **法国：1881—1882年《费里法案》** | 确立免费、义务与世俗教育原则，强化国家对教育体系的规划、管理与制度供给 (Ministère de l'Éducation Nationale, 2019) | **制度承载（国家公共教育体系）** | 将公民塑造与民族国家构建理念转化为稳定的国家制度安排 |
+> | **德国：1810年[[University of Berlin\|柏林大学]]（洪堡改革）** | 践行[[Academic Freedom\|学术自由]]、教学与科研统一、国家支持与学术自主结合，推进实验室、研讨班、博士培养与学科专业化 (Anderson, 2004) | **制度承载（知识生产组织）** | 确立研究型大学范式，使大学转型为创造新知识、培养研究者与组织学科体系的核心载体 |
+> | **法国：1881—1882年[[Ferry Laws\|《费里法案》]]** | 确立免费、义务与世俗教育原则，强化国家对教育体系的规划、管理与制度供给 (Ministère de l'Éducation Nationale, 2019) | **制度承载（国家公共教育体系）** | 将公民塑造与民族国家构建理念转化为稳定的国家制度安排 |
 
 > [!sub-claim] 4. 战后美国把科研优势变成了全球评价与规则优势
 

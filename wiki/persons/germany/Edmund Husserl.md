@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 27
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 34
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1859"
 died: "1938"
 lifespan: "1859–1938"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Grandes Ecoles]]"
   - "[[Alienation]]"
   - "[[Nature of Science]]"
+  - "[[Student Attitude]]"
   - "[[Phenomenon-Based Learning]]"
   - "[[Paradigm]]"
   - "[[Operationalization]]"
@@ -44,12 +45,18 @@ related_methods:
   - "[[Qualitative Research]]"
 related_persons:
   - "[[Martin Luther]]"
+  - "[[Christian Wolff]]"
   - "[[Immanuel Kant]]"
+  - "[[Martin Heidegger]]"
   - "[[René Descartes]]"
+  - "[[Mark Bray]]"
+  - "[[Jean-Paul Sartre]]"
   - "[[Alfred Schutz]]"
   - "[[Wilhelm Dilthey]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[ASEAN Credit Transfer System]]"
+  - "[[Inspired Group]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Schaffar_2024_CogentEdu]]"
@@ -58,7 +65,7 @@ related_instruments: []
 confidence: high
 status: draft
 created: 2026-06-13
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -77,19 +84,19 @@ updated: 2026-11-15
 
 > [!timeline] 生平与职涯
 > - **1859年** 出生于奥地利帝国摩拉维亚的普罗斯尼茨（Proßnitz，现捷克普罗斯捷约夫）一个德语犹太中产家庭。
-> - **1876–1883年** 先后在莱比锡大学、柏林大学和维也纳大学攻读数学、天文与物理。期间听取威廉·冯特（Wilhelm Wundt）的哲学讲座，并结识托马斯·加里格·马萨里克（[[Theory of Mind|ToM]]áš Garrigue Masaryk）。1883年在维也纳大学师从利奥·柯尼希斯贝格尔（Leo Königsberger）获得数学博士学位，论文为《变分法理论的贡献》（*Beiträge zur Variationsrechnung*）。
+> - **1876–1883年** 先后在莱比锡大学、[[University of Berlin|柏林大学]]和维也纳大学攻读数学、天文与物理。期间听取威廉·冯特（Wilhelm Wundt）的哲学讲座，并结识托马斯·加里格·马萨里克（[[Theory of Mind|ToM]]áš Garrigue Masaryk）。1883年在维也纳大学师从利奥·柯尼希斯贝格尔（Leo Königsberger）获得数学博士学位，论文为《变分法理论的贡献》（*Beiträge zur Variationsrechnung*）。
 > - **1884–1886年** 在维也纳大学旁听弗朗茨·布伦塔诺（Franz Brentano）的哲学与经验心理学讲座，深受其[[Intentionality|意向性]]概念启发，决意终身转向哲学研究。
 > - **1886–1887年** 受布伦塔诺推荐追随卡尔·施图姆普夫（Carl Stumpf）前往哈勒大学，于1887年完成大学授课资格论文（Habilitation）《论数的概念》（*Über den Begriff der Zahl*）。同年与马尔维娜·施泰因施奈德（Malvine Steinschneider）结婚并改信基督教[[Martin Luther|路德]]宗。
 > - **1887–1901年** 在哈勒大学担任无薪私人讲师（Privatdozent）。1891年发表《算术哲学》（*Philosophie der Arithmetik*），1894年遭遇哥特洛布·弗雷格（Gottlob Frege）针对该书心理学主义立场的严厉书评，促使其深刻反思并转向纯粹逻辑研究。
 > - **1900–1901年** 出版两卷本《逻辑研究》（*Logical Investigations*），系统性驳斥心理学主义，确立纯粹逻辑的客观理想性，标志着[[Phenomenology\|现象学]]作为独立哲学校派的正式诞生。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]; [[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, p. 2]]
 > - **1901–1916年** 任教于哥廷根大学，期间形成哥廷根现象学圈子。1913年发表《纯粹现象学和现象学哲学的观念第一卷》（*Ideas I*），确立“先验现象学”纲领，将意识阐发为万物意义的源泉，并系统阐发[[Epoché\|悬置]]（epoché）方法。
-> - **1914–1918年（一战期间）** 承受重大个人打击。次子沃尔夫冈（Wolfgang Husserl）于1916年凡尔登战役中阵亡；长子格哈特（Gerhart Husserl）负伤；母亲于同年病逝；杰出弟子阿道夫·赖纳赫（Adolf Reinach）于1917年阵亡于弗兰德斯战场。
-> - **1916–1928年** 接替新[[Immanuel Kant\|康德]]主义者海因里希·李凯尔特（Heinrich Rickert）担任弗莱堡大学讲席教授。埃迪特·施泰因（Edith Stein）于1916至1918年担任私人助手，马丁·海德格尔（Martin Heidegger）于1920至1923年接任助手。1928年正式退休，由海德格尔接任教席。
+> - **1914–1918年（一战期间）** 承受重大个人打击。次子[[Christian Wolff|沃尔夫]]冈（Wolfgang Husserl）于1916年凡尔登战役中阵亡；长子格哈特（Gerhart Husserl）负伤；母亲于同年病逝；杰出弟子阿道夫·赖纳赫（Adolf Reinach）于1917年阵亡于弗兰德斯战场。
+> - **1916–1928年** 接替新[[Immanuel Kant\|康德]]主义者海因里希·李凯尔特（Heinrich Rickert）担任弗莱堡大学讲席教授。埃迪特·施泰因（Edith Stein）于1916至1918年担任私人助手，[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）于1920至1923年接任助手。1928年正式退休，由海德格尔接任教席。
 > - **1929年** 在巴黎索邦大学举办讲座，后整理发表为《[[René Descartes\|笛卡尔]]式的沉思》（*Cartesian Meditations*，1931），系统阐明先验自我与主体间性（Intersubjectivity）的构成理论。同年因海德格尔在《存在与时间》中以“此在”（Dasein）取代纯粹先验自我，两人哲学分歧彻底公开化。
 > - **1933–1936年（纳粹迫害）** 因犹太裔血统遭受纳粹政权严重迫害。1933年4月被停职并剥夺大学图书馆使用权，后因阵亡军人家属条款一度缓期，但最终在1936年被彻底取消授课资格。海德格尔出任纳粹治下的弗莱堡[[Grandes Ecoles|大学校]]长，胡塞尔宣布退出德国科学院。其弟子埃迪特·施泰因后于1942年殉难于奥斯威辛集中营。
 > - **1935–1936年** 受邀前往布拉格和维也纳发表演讲，整理出版《欧洲科学的危机与先验现象学》（*The Crisis of European Sciences*，1936），系统提出“生活世界”（Lifeworld）理论。[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, pp. 2–3]]
 > - **1938年** 4月27日因胸膜炎病逝于弗莱堡。弗莱堡大学官方无人出席葬礼，仅历史学家格哈德·里特尔（Gerhard Ritter）出席以示抗议，哲学家欧根·芬克（Eugen Fink）宣读悼词。
-> - **1939年** 比利时方济各会修士赫尔曼·凡·布雷达（Herman Van Breda）在二战全面爆发前夕，将胡塞尔遗留的40,000多页加贝尔斯贝格（Gabelsberger）速记手稿及全部藏书秘密偷运至比利时鲁汶大学，建立鲁汶胡塞尔档案馆，使这一庞大思想遗产得以完整留存。
+> - **1939年** 比利时方济各会修士赫尔曼·凡·[[Mark Bray|布雷]]达（Herman Van Breda）在二战全面爆发前夕，将胡塞尔遗留的40,000多页加贝尔斯贝格（Gabelsberger）速记手稿及全部藏书秘密偷运至比利时鲁汶大学，建立鲁汶胡塞尔档案馆，使这一庞大思想遗产得以完整留存。
 
 ---
 
@@ -110,7 +117,7 @@ updated: 2026-11-15
 ---
 
 > [!claim] 核心思想
-> 胡塞尔主张哲学必须成为“严格的科学”（strenge Wissenschaft），其首要任务是探寻科学基础的真正源头，质疑日常生活中理所当然（taken-for-granted）的常识假定（Burrell & Morgan, 1979）。通过“回到事物本身！”（back to the things）的原则，穿透文化与象征符号中介的层层遮蔽，直观事物如何直接显现给我们；进而运用“[[Epoché\|悬置]]”（epoché）方法将整个自然态度与先入之见放入括号，达到对先验意识构成机制的纯粹洞察；并在晚期深刻阐明一切[[Scientific Method\|经验科学]]均奠基于主观体验的前理论“生活世界”，借助主体间性的互动与移情共筑客观实在。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]; [[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, pp. 2, 4]]
+> 胡塞尔主张哲学必须成为“严格的科学”（strenge Wissenschaft），其首要任务是探寻科学基础的真正源头，质疑日常生活中理所当然（taken-for-granted）的常识假定（Burrell & Morgan, 1979）。通过“回到事物本身！”（back to the things）的原则，穿透文化与象征符号中介的层层遮蔽，直观事物如何直接显现给我们；进而运用“[[Epoché\|悬置]]”（epoché）方法将整个自然[[Student Attitude|态度]]与先入之见放入括号，达到对先验意识构成机制的纯粹洞察；并在晚期深刻阐明一切[[Scientific Method\|经验科学]]均奠基于主观体验的前理论“生活世界”，借助主体间性的互动与移情共筑客观实在。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]; [[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, pp. 2, 4]]
 
 > [!feature] 还原后的先验意识三要素
 > 在胡塞尔的[[Phenomenology\|现象学]]体系中，当研究者通过悬置（epoché）方法将外部世界的存在设定及日常常识先入之见“放入括号”（put the world in brackets）之后，从还原中所留存下来的纯粹意识经验必然由三项不可化约的核心要素构成（[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al., 2011]], Ch. 1）：
@@ -131,7 +138,7 @@ updated: 2026-11-15
 > [!citation-card] Schaffar 论直观不足与面向事物本身
 > 意义受到直觉的启发，但仅仅依靠直觉还远远不够，我们必须回到“事物本身”。然而，胡塞尔并不认为存在任何纯粹、中立或脱离价值的客体或事物。[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, p. 2]]
 >
-> *Meaning is inspired by intuitions, but since intuitions are not enough, 'we must go back to "the things themselves"'. However, Husserl did not think there was anything like a 'pure' or neutral and value-free object or thing.*
+> *Meaning is [[Inspired Group|inspired]] by intuitions, but since intuitions are not enough, 'we must go back to "the things themselves"'. However, Husserl did not think there was anything like a 'pure' or neutral and value-free object or thing.*
 
 ---
 
@@ -143,7 +150,7 @@ updated: 2026-11-15
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 直接开创了欧陆[[Phenomenology\|现象学]]学派，深刻影响了海德格尔、萨特、梅洛-庞蒂等后继者的存在主义与具身现象学。[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, pp. 2–3]]
+> - **理论路径** 直接开创了欧陆[[Phenomenology\|现象学]]学派，深刻影响了海德格尔、[[Jean-Paul Sartre|萨特]]、梅洛-庞蒂等后继者的存在主义与具身现象学。[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, pp. 2–3]]
 > - **方法路径** [[Epoché\|悬置]]和现象学还原方法成为[[Qualitative Research\|质性研究]]中[[Interpretive Paradigm\|诠释范式]]的核心反思工具，为超越表面行为记录、探究参与者深层主观意义提供了[[Epistemology\|认识论]]框架。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]
 > - **跨领域传播** 其主体间性与生活世界概念被舒茨（[[Alfred Schutz]]）转译并带入社会学中，成为社会现象学与常人方法学的基石，并在当代教师教育与芬兰[[Phenomenon-Based Learning\|现象本位学习]]中作为抵制课程原子化与工具主义的技术性批判资源。[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, pp. 1, 11]]
 

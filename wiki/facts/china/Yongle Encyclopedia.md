@@ -10,7 +10,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 13
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -38,6 +38,7 @@ related_persons:
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
 related_facts:
+  - "[[Taixue]]"
   - "[[Manhattan Project]]"
   - "[[Apollo Program]]"
 related_arguments:
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-21
 ---
 
 ---
@@ -69,7 +70,7 @@ updated: 2026-10-30
 
 > [!timeline] 发展历程与流变节点
 > - **1403 年（永乐元年） — 诏令开馆立项** 明成祖颁布谕旨，解缙受命组织文士启动初修《文献大成》。
-> - **1405 年（永乐三年） — 架构扩容与全域动员** 增设姚广孝为最高监修，从全国范围大举征调各地举人、太学生与抄写能手逾 2,000 人，全面重构知识架构。
+> - **1405 年（永乐三年） — 架构扩容与全域动员** 增设姚广孝为最高监修，从全国范围大举征调各地举人、[[Taixue|太学]]生与抄写能手逾 2,000 人，全面重构知识架构。
 > - **1408 年（永乐六年） — 誊写完竣御赐定名** 全套 11,095 册誊写装订完毕进呈御览，朱棣正式赐名《永乐大典》并作序，藏于南京文渊阁。
 > - **1562–1567 年（明嘉靖至隆庆年间） — 摹录副本** 明世宗嘉靖皇帝因笃爱该书，敕令全员按原样摹录一套完备副本，使《永乐大典》形成正本与副本两套传世（正本于明亡前后下落不明）。
 > - **19–20 世纪 — 劫难散佚与全球抢救** 副本在晚清战争火灾中严重散佚，现存仅 400 余册残卷散布于全球多国图书馆与博物馆，中国国家图书馆收藏 160 余册。

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 13
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -35,16 +35,18 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
+  - "[[Émile Durkheim]]"
   - "[[Lucien Febvre]]"
   - "[[Fernand Braudel]]"
   - "[[Walter Benjamin]]"
-related_facts: []
+related_facts:
+  - "[[Taixue]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -62,7 +64,7 @@ updated: 2026-11-15
 ---
 
 > [!timeline] 生平与学术历程
-> - **1886** 出生于里昂一个犹太学者家庭，毕业于巴黎高等[[Normal School|师范学院]]，早年深受埃米尔·涂尔干（Émile Durkheim）社会学思想熏陶。
+> - **1886** 出生于里昂一个犹[[Taixue|太学]]者家庭，毕业于巴黎高等[[Normal School|师范学院]]，早年深受[[Émile Durkheim|埃米尔·涂尔干]]（Émile Durkheim）社会学思想熏陶。
 > - **1914–1918** 第一次世界大战爆发后应征入伍，历任步兵中士至上尉，因作战英勇屡获战功勋章。
 > - **1919–1929** 任教于斯特拉斯堡大学，与[[Lucien Febvre|吕西安·费弗尔]]结为学术挚友，1924年出版开拓性名著《摸彩国王》，系统考证英法君主触摸治疗瘰疬病的神圣王权仪式。
 > - **1929** 与费弗尔联合创办《经济与社会史年鉴》（*Annales d'histoire économique et sociale*），标志着年鉴学派的正式诞生。

@@ -803,7 +803,7 @@ IDENTITIES_NOTE = (
     "MetaX collisions stay in citation_ambiguous.json."
 )
 
-_YEAR = r"(?:19|20)\d{2}"
+_YEAR = r"(?:(?:19|20)\d{2}|n\.d\.)"
 _SIGHTING_RE = re.compile(rf"^(?P<author>.+), (?P<year>{_YEAR})(?P<suffix>[a-z])?$")
 _COMMA_RE = re.compile(rf"^(?P<author>.+?)\s*[,，]\s*(?P<year>{_YEAR}[a-z]?)$")
 _NARRATIVE_RE = re.compile(rf"^(?P<author>.+?)\s*[（(]\s*(?P<year>{_YEAR}[a-z]?)\s*[）)]$")
@@ -1303,13 +1303,29 @@ def is_ingested(key: str, row: dict[str, Any], vault: dict[str, Any]) -> bool:
     return False
 
 
-def collect_sightings(pages: list[tuple[str, str]], aliases: set[str]) -> dict[str, list[str]]:
+def collect_sightings(
+    pages: list[tuple[str, str]], aliases: set[str], saved: dict[str, dict[str, Any]] | None = None,
+) -> dict[str, list[str]]:
+    # The name heuristics deliberately reject long Chinese strings. Also match
+    # exact, identified group names and unsigned titles without relaxing those
+    # heuristics for unknown text. The normal scanner only reads numeric years.
+    registered = {
+        key for key, row in (saved or {}).items()
+        if key not in aliases and has_identity(row) and (key.endswith("n.d.") or not comma_key(key))
+    }
+    pattern = re.compile(
+        r"[(（;；]\s*(" + "|".join(map(re.escape, sorted(registered))) + r")(?=\s*[,，;；)）])"
+    ) if registered else None
     found: dict[str, set[str]] = {}
     for rel_path, text in pages:
         for key, _offset in sightings_in_text(text):
             if key in aliases:
                 continue
             found.setdefault(key, set()).add(rel_path)
+        if pattern and any(key in text for key in registered):
+            _, body = linker().split_frontmatter(text)
+            for match in pattern.finditer(mask_body(body)):
+                found.setdefault(match[1], set()).add(rel_path)
     return {key: sorted(paths) for key, paths in found.items()}
 
 
@@ -1418,7 +1434,7 @@ def sync_external(
         return {"error": 1}
     if pages is None:
         pages = scan_wiki_pages()
-    sightings = collect_sightings(pages, alias_keys(works))
+    sightings = collect_sightings(pages, alias_keys(works), saved)
     rows, generated = assemble(saved, sightings, works)
     identities = {"_note": IDENTITIES_NOTE, "items": rows}
     write_citation_json(identities_path, identities, dry_run)

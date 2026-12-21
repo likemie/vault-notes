@@ -7,9 +7,9 @@ aliases:
 summary: "大学教师与学生在追求学术真理、传播思想、开展科研以及自主决定教学与学业评价方式上享有的不受非学术干预的法定与制度化自主权。既是知识生产开放渗透性的基石，也是产学合作知识产权博弈、国家高教政策转译以及发展型国家战略导向的核心制度交汇点。"
 type: concept
 domain: "higher-education"
-related_count: 107
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 111
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/academic-freedom
@@ -55,6 +55,7 @@ related_concepts:
   - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Big Science]]"
   - "[[Little Science]]"
+  - "[[Institutional Competition]]"
   - "[[Document]]"
   - "[[South-South Cooperation]]"
   - "[[Humboldtian Model of Higher Education]]"
@@ -99,6 +100,9 @@ related_facts:
   - "[[Howard Hughes Medical Institute]]"
   - "[[CHIPS and Science Act]]"
   - "[[Confucius Institute]]"
+  - "[[Chinese National Laboratories]]"
+  - "[[State Key Laboratories]]"
+  - "[[University of Berlin]]"
   - "[[Science, The Endless Frontier 1945]]"
   - "[[National Science Foundation]]"
   - "[[Department of Defense]]"
@@ -258,7 +262,7 @@ updated: 2026-12-21
 ---
 
 > [!dev-timeline] 学术自由制度演进历程
-> - **19 世纪初 — [[Humboldtian Model of Higher Education|洪堡理念]]确立现代学术自由经典内涵** 1810 年柏林大学创办确立教学与科研相统一的原则，教学自由（Lehrfreiheit）与学习自由（Lernfreiheit）正式确立为现代大学追求客观真理、摆脱宗教教条与政治微观附庸的制度母本。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 32–33)]]
+> - **19 世纪初 — [[Humboldtian Model of Higher Education|洪堡理念]]确立现代学术自由经典内涵** 1810 年[[University of Berlin|柏林大学]]创办确立教学与科研相统一的原则，教学自由（Lehrfreiheit）与学习自由（Lernfreiheit）正式确立为现代大学追求客观真理、摆脱宗教教条与政治微观附庸的制度母本。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 32–33)]]
 > - **1915 年 — 美式专业化转型与终身教职（Tenure）制度化结合** 美国大学教授协会（AAUP）发布《原则宣言》，将学术自由从单纯的哲学与道德理想，转化为依托大学雇佣长聘契约与同行评议独立保护的专业法定权利。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025b, p. 11)]]
 > - **1945 年至 1950 年代 — 战后科学契约确立国家资助而不干预原则** 《[[Science, The Endless Frontier 1945|布什报告]]》与国家科学基金会（[[National Science Foundation|NSF]]）的设立确立了现代科学契约：国家向大学注入大量公共科研经费，但将选题优先级与立项评价权完全让渡给学术同行评议，学术自由被确立为国家创新中枢的制度宪章。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 35–36)]]
 > - **1950–1960 年代 — 冷战军事任务资助制约与基础研究黄金期学术自治博弈** 二战后至冷战初期[[Department of Defense|五角大楼]]与原子能委员会以涉密军工合同垄断大学科研，学者沦为外包雇工且学术自由受到行政与保密指令严重压缩；卫星危机后学术精英依托白宫 [[President's Science Advisory Committee|PSAC]]（《[[Seaborg Report 1960|西博格报告]]》）与国会 [[Committee on Science and Public Policy|COSPUP]]（《[[Basic Research and National Goals 1965|基础研究与国家目标]]》）开展双轨游说，将学术自主权与国家长远基础科学实力绑定，推动科研资助转向依托同行评议的非涉密民用基础研究，迎来了[[Little Science|小科学]]年增 15% 的黄金时代。[[Argument_Yang_2017_MUE|(杨九斌, 2017, pp. 35–38)]]

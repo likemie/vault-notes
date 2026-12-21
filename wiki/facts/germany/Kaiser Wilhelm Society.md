@@ -13,7 +13,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 11
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -28,6 +28,7 @@ tags:
   - theme/science-policy
 related_concepts:
   - "[[Scientific Hegemony]]"
+  - "[[Research Topic]]"
   - "[[Placement Power]]"
   - "[[Academic Freedom]]"
   - "[[Curiosity-Driven Research]]"
@@ -36,30 +37,31 @@ related_methods:
   - "[[Hyperlink-Induced Topic Search]]"
 related_instruments: []
 related_persons:
+  - "[[Max Planck]]"
   - "[[Elisabeth Crawford]]"
   - "[[J. Rogers Hollingsworth]]"
-  - "[[Max Planck]]"
 related_facts:
   - "[[Max Planck Society]]"
+  - "[[University of Berlin]]"
   - "[[Nazi Purge of University Scholars]]"
 related_arguments:
   - "[[Argument_VonDerHeyden_Heinze_2025_PLOSONE]]"
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-21
 ---
 
 ---
 
 > [!claim] 核心定位
-> 威廉皇帝学会（Kaiser-Wilhelm-Gesellschaft zur Förderung der Wissenschaften, KWG）是 1911 年创立于德意志帝国的国家顶尖自主基础科研机构网络，亦为现今[[Max Planck Society|马克斯·普朗克学会]]的前身实体。学会创立的核心宗旨在于突破 19 世纪末德国大学传统讲座制（Chair System）的教学与行政束缚，依托国家财政支持与工业界资助设立专注纯前沿科学的独立院所体系，直接构筑了 20 世纪前叶德国维系国际科学霸权的核心组织载体。[[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, pp. 4–5)]]
+> 威廉皇帝学会（Kaiser-Wilhelm-Gesellschaft zur Förderung der Wissenschaften, KWG）是 1911 年创立于德意志帝国的国家顶尖自主基础科研机构网络，亦为现今[[Max Planck Society|马克斯·普朗克学会]]的前身实体。学会创立的核心宗旨在于突破 19 世纪末德国大学传统讲座制（Chair System）的教学与行政束缚，依托国家财政支持与工业界资助设立专注纯前沿科学的独立院所体系，直接构筑了 20 世纪前叶德国维系[[Scientific Hegemony|国际科学霸权]]的核心组织载体。[[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, pp. 4–5)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1911 年由神学家与学者阿道夫·冯·哈纳克（Adolf von Harnack）倡议并经德皇威廉二世批准建立；当时德国传统大学教学任务繁重，且僵化的教授科层难以支撑耗资昂贵的跨学科精密实验设备，迫使前沿科研寻求大学体制外的专门化实体支撑。[[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, pp. 4–5)]]
 > - **总部地点 / 业务辐射** 总部设于德国柏林（达勒姆科研园区），并在全德设立数十所专门化学所、物理所与生物医药研究所，辐射全欧顶尖科学合作网络。
 > - **法人属性与经费基础** 具备公私合作伙伴性质的独立法人学会；经费由帝国政府财政专款、普鲁士州拨款以及德国重化工业界（如煤钢与合成染料企业）捐赠基金共同构成。
-> - **核心宗旨与法定职责** 推行“哈纳克原则”（Harnack Principle），围绕具有卓越声望的领军科学家设立专业研究所，赋予所长在研究选题、人员聘用及经费支配上的高度自主权。
+> - **核心宗旨与法定职责** 推行“哈纳克原则”（Harnack Principle），围绕具有卓越声望的领军科学家设立专业研究所，赋予所长在[[Research Topic|研究选题]]、人员聘用及经费支配上的高度自主权。
 
 ---
 
@@ -74,7 +76,7 @@ updated: 2026-11-21
 >
 > - **1946–1948** **战后重组与马普学会创立**
 >
->   盟军占领当局鉴于学会历史科技声望与纳粹时期关联，推行去纳粹化审查；在马克斯·普朗克（Max Planck）等科学家的斡旋下，学会于 1948 年重组改名为马克斯·普朗克学会，全面承继原属科研基地与学术传统。
+>   盟军占领当局鉴于学会历史科技声望与纳粹时期关联，推行去纳粹化审查；在[[Max Planck|马克斯·普朗克]]（Max Planck）等科学家的斡旋下，学会于 1948 年重组改名为马克斯·普朗克学会，全面承继原属科研基地与学术传统。
 
 ---
 
@@ -85,7 +87,7 @@ updated: 2026-11-21
 
 > [!pathways] 业务运行机制
 > - **纯粹探索导向** 重点布局高风险、长期限的自然科学与基础理论研究，为学者提供优渥的实验仪器与不受干扰的研究时间。
-> - **大学紧密协同** 研究人员通常兼任柏林大学等名校名誉教授，招募优秀博士生与博士后从事实验工作，形成院所协同生态。
+> - **大学紧密协同** 研究人员通常兼任[[University of Berlin|柏林大学]]等名校名誉教授，招募优秀博士生与博士后从事实验工作，形成院所协同生态。
 
 ---
 

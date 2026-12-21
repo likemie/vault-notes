@@ -12,7 +12,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 30
+fact_related_count: 34
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -36,15 +36,17 @@ related_concepts:
   - "[[Champ]]"
   - "[[Competitiveness]]"
   - "[[Topological Spatialisation]]"
+  - "[[Document]]"
 related_theories:
   - "[[Governing at a Distance]]"
 related_methods:
   - "[[Item Response Theory]]"
 related_persons:
-  - "[[Olaf Köller]]"
   - "[[Sigrid Hartong]]"
+  - "[[Olaf Köller]]"
 related_facts:
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
+  - "[[University of Berlin]]"
   - "[[Gesamtstrategie zum Bildungsmonitoring]]"
   - "[[Vergleichsarbeiten]]"
   - "[[PISA]]"
@@ -53,6 +55,8 @@ related_facts:
   - "[[PIRLS]]"
   - "[[Federal Ministry of Education and Research]]"
   - "[[Institute for Educational Monitoring and Quality Improvement]]"
+  - "[[AIMS Programme]]"
+  - "[[National Center for Education Statistics]]"
   - "[[EdStats]]"
   - "[[CORE Education]]"
   - "[[Leibniz Institute for Educational Research and Educational Information]]"
@@ -65,13 +69,13 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
 
 > [!claim] 核心定位
-> 德国教育质量发展研究所（Institut zur Qualitätsentwicklung im Bildungswesen, IQB）是德意志联邦共和国 16 个联邦州依据各州教育与文化部长常设会议（[[Standing Conference of the Ministers of Education and Cultural Affairs]], KMK）决议于柏林洪堡大学联合创设的国家级专业科学研究机构。作为[[Gesamtstrategie zum Bildungsmonitoring\|德国国家教育监测总体战略]]（[[Gesamtstrategie zum Bildungsmonitoring]]）的学术中枢与核心研发基地，IQB 承担着研发国家教育标准测评工具、实施联邦州学业达标水平比较、统筹全德[[Vergleichsarbeiten\|校际比较测试]]（Vergleichsarbeiten, VERA）题库以及维护全国教育研究数据中心（Research Data Centre, FDZ / 德语：Forschungsdatenzentrum）的核心使命，在德国联邦分权治理体制中扮演了联结跨国、国家、州级与微观学校的国家[[Center of Calculation\|计算中心]]角色（[[Argument_Hartong_2018_GSE\|Hartong, 2018, pp. 140–145]]；[[Argument_Dedering_2009_EERJ\|Dedering, 2009, p. 484]]）。
+> 德国教育质量发展研究所（Institut zur Qualitätsentwicklung im Bildungswesen, IQB）是德意志联邦共和国 16 个联邦州依据各州教育与文化部长常设会议（[[Standing Conference of the Ministers of Education and Cultural Affairs]], KMK）决议于[[University of Berlin|柏林洪堡大学]]联合创设的国家级专业科学研究机构。作为[[Gesamtstrategie zum Bildungsmonitoring\|德国国家教育监测总体战略]]（[[Gesamtstrategie zum Bildungsmonitoring]]）的学术中枢与核心研发基地，IQB 承担着研发国家教育标准测评工具、实施联邦州学业达标水平比较、统筹全德[[Vergleichsarbeiten\|校际比较测试]]（Vergleichsarbeiten, VERA）题库以及维护全国教育研究数据中心（Research Data Centre, FDZ / 德语：Forschungsdatenzentrum）的核心使命，在德国联邦分权治理体制中扮演了联结跨国、国家、州级与微观学校的国家[[Center of Calculation\|计算中心]]角色（[[Argument_Hartong_2018_GSE\|Hartong, 2018, pp. 140–145]]；[[Argument_Dedering_2009_EERJ\|Dedering, 2009, p. 484]]）。
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 创设于 2004 年。在 2000 年首轮[[PISA\|国际学生评估项目]]（Programme for International Student Assessment, PISA）震荡（[[PISA Shock]]）引发德国全社会强烈震动后，KMK 决议打破各州完全分散的传统，联合建立专门科研实体以推进全国统一教育标准与客观质量监测（[[Argument_Hartong_2018_GSE\|Hartong, 2018, p. 140]]）。
@@ -90,7 +94,7 @@ updated: 2026-12-07
 
 > [!actor-grid] 组织治理架构
 > - **主管机关与指导委员会** 在宏观政策与施测规划上直接向 [[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 负责，接受由各州教育部高级官员组成的科学指导委员会监督。
-> - **科研领导层与学术委员会** 由资深教育测量学、心理学与实证教育学学者（如曾任科学常务所长的[[Olaf Köller|奥拉夫·柯勒]]与现任所长佩特拉·施塔纳特 Petra Stanat）担任所长与各业务部主任，设立由国际知名计量学者组成的独立学术咨询委员会（Wissenschaftlicher Beirat）。
+> - **科研领导层与学术委员会** 由资深教育测量学、心理学与实证教育学学者（如曾任科学常务所长的奥拉夫·柯勒与现任所长佩特拉·施塔纳特 Petra Stanat）担任所长与各业务部主任，设立由国际知名计量学者组成的独立学术咨询委员会（Wissenschaftlicher Beirat）。
 > - **常设业务部门矩阵** 设有德语学科测评研发部、数理学科测评研发部、外语学科测评研发部、心理测量与方法学部，以及教育研究数据中心（FDZ）。
 > - **跨州与跨机构协同网络** 向上对接 KMK 与联邦教育与研究部（[[Federal Ministry of Education and Research]], BMBF），横向与国际测评机构及各州立监测机构（如汉堡教育质量与学校发展研究所（[[Institute for Educational Monitoring and Quality Improvement]], IfBQ））建立数据交换标准，向下通过数字平台触达单体学校。
 
@@ -117,13 +121,13 @@ updated: 2026-12-07
 >
 > FDZ 还提供广泛的培训研讨会，例如针对特定数据集及其适当分析方法的研讨会。此外，FDZ 还组织有关教育研究前沿方法学议题的学术讲习班，旨在促进教育领域研究数据的总体基础设施建设。（IQB, 2016；[[Argument_Hartong_2018_GSE\|Hartong, 2018, p. 144]]）
 >
-> *The FDZ also offers a broad variety of training seminars, such as workshops on specific data sets and their appropriate analysis. Moreover, the FDZ organizes academies on advanced methodological issues in educational research and aims to promote the general infrastructure of research data in the [[Champ\|field]] of education.*
+> *The FDZ also offers a broad variety of training seminars, such as workshops on specific data sets and their appropriate analysis. Moreover, the FDZ organizes academies on advanced methodological issues in educational research and [[AIMS Programme|aims]] to promote the general infrastructure of research data in the [[Champ\|field]] of education.*
 
 ---
 
 > [!indicators] 影响力维度与政策渗透
 > - **全国 16 州 100% 覆盖** IQB 研发的国家标准体系与 [[Vergleichsarbeiten\|VERA]] 题库在全德所有公立中小学实现了全覆盖，终结了各州标准老死不相往来的离散历史。
-> - **国家[[Data Infrastructure\|数据基础设施]]的集约化整合** 通过 FDZ 的集成运作，德国成功建立起可与美国国家教育统计中心（National Center for [[EdStats|Education Statistics]], NCES）或英国打通的集约化教育数据仓储，极大提升了本国实证教育学的国际[[Competitiveness|竞争力]]。
+> - **国家[[Data Infrastructure\|数据基础设施]]的集约化整合** 通过 FDZ 的集成运作，德国成功建立起可与[[National Center for Education Statistics|美国国家教育统计中心]]（National Center for [[EdStats|Education Statistics]], NCES）或英国打通的集约化教育数据仓储，极大提升了本国实证教育学的国际[[Competitiveness|竞争力]]。
 > - **重构联邦教育治理权力拓扑** 尽管德国宪法未设立联邦教育部对基础教育的直接管辖权，IQB 依托数据标准和题库，在各州之间搭建起事实上的国家计算与协调中枢，实现了[[Governing at a Distance\|远处治理]]（[[Argument_Hartong_2018_GSE\|Hartong, 2018, pp. 144–145]]）。
 
 > [!finding-cards] 关键成效与治理形态
@@ -165,7 +169,7 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hartong_2018_GSE|Hartong (2018)]] — 深入解剖 IQB 作为国家计算中心与数据基础设施运作机制的核心文献。
+> - [[Argument_Hartong_2018_GSE|Hartong (2018)]] — 深入解剖 IQB 作为国家计算中心与数据基础设施运作机制的核心[[Document|文献]]。
 > - [[Argument_Dedering_2009_EERJ|Dedering (2009)]] — 记录 IQB 早期创设背景及其在各州教育部日常落实机制中的文献。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 阐释 PISA 震荡如何打破各州文化主权壁垒，推动建立战后首个全德统一的质量评估中枢 IQB（pp. 624–625）。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 援引 IQB 联邦州比较研究（2009 英语与 2011 小学数学测评），实证揭示非对口师资（跨学科教学）显著拉低学业表现，确证学科专业知识对教学质量的关键影响（p. 32）。

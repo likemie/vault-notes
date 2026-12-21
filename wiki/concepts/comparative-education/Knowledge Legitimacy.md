@@ -9,7 +9,7 @@ aliases:
 summary: "指教育体系与知识共同体回答何种知识被认定为可靠、正当且具有价值的综合机制，包含侧重科学规范与证据有效性的认知合法性，以及关联文明传统、伦理边界与公共利益的价值正当性两个子维度。"
 type: concept
 domain: "comparative-education"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -36,6 +36,7 @@ related_persons:
   - "[[Karl Marx]]"
 related_facts:
   - "[[AIMS Programme]]"
+  - "[[Taixue]]"
   - "[[The Royal Society]]"
   - "[[Global Civilization Initiative]]"
 related_arguments:
@@ -99,7 +100,7 @@ updated: 2026-12-21
 > **知识权威演化** 不同文明对真知、正统与理想人格的理解差异，直接塑造了教育高地的课程结构、组织形式与[[Student-Teacher Relationship|师生关系]]。
 
 > [!claim] 庞加欣
-> **由经典与神学权威转向理性与科学规范** 古典文明时期，中华文明的长安太学以经学正统为认知依据、伦理教化为价值导向、治国理政为实践指向；古希腊雅典学园与吕克昂学园推动知识合法性由神话叙事转向辩论、分类、推理与经验观察。中世纪欧洲大学在法人自治与逻辑辩论中扩展了神学以外的理性论证空间。至近代[[The Royal Society|英国皇家学会]]与《哲学学报》创立后，观察、实验、公开发表与同行检验成为知识获得承认的稳定制度规则。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
+> **由经典与神学权威转向理性与科学规范** 古典文明时期，中华文明的[[Taixue|长安太学]]以经学正统为认知依据、伦理教化为价值导向、治国理政为实践指向；古希腊雅典学园与吕克昂学园推动知识合法性由神话叙事转向辩论、分类、推理与经验观察。中世纪欧洲大学在法人自治与逻辑辩论中扩展了神学以外的理性论证空间。至近代[[The Royal Society|英国皇家学会]]与《哲学学报》创立后，观察、实验、公开发表与同行检验成为知识获得承认的稳定制度规则。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 
 ---
 

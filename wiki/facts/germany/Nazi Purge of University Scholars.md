@@ -11,7 +11,7 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 14
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -22,6 +22,7 @@ tags:
   - theme/peer-effects
   - theme/invisible-college
 related_concepts:
+  - "[[Selection Bias]]"
   - "[[Coauthorship Network]]"
   - "[[Reflection Problem]]"
   - "[[Variable]]"
@@ -30,6 +31,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Peer Effects in Science]]"
   - "[[Paradigm]]"
+  - "[[Scientific Hegemony]]"
 related_theories: []
 related_methods:
   - "[[Natural Experiment]]"
@@ -38,20 +40,21 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Fabian Waldinger]]"
-related_facts: []
+related_facts:
+  - "[[University of Berlin]]"
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit04]]"
   - "[[Argument_VonDerHeyden_Heinze_2025_PLOSONE]]"
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
 
 > [!claim] 核心定性
-> 纳粹政权自 1933 年起对德国高等学府开展的大规模解聘清洗，不仅是 20 世纪世界高等教育与科学史上极具破坏性的政治干预事件，更为科学学与劳动经济学研究学术同伴效应提供了不受个体选择偏差干扰的外生[[Natural Experiment|准自然实验]]范本。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 100–101)]]
+> 纳粹政权自 1933 年起对德国高等学府开展的大规模解聘清洗，不仅是 20 世纪世界高等教育与科学史上极具破坏性的政治干预事件，更为科学学与劳动经济学研究学术同伴效应提供了不受个体[[Selection Bias|选择偏差]]干扰的外生[[Natural Experiment|准自然实验]]范本。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 100–101)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 1933 至 1938 年间，覆盖德国全境所有公立大学与高等专科科研院所。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, p. 100)]]
@@ -62,7 +65,7 @@ updated: 2026-12-07
 ---
 
 > [!dev-timeline] 事件推进历程
-> - **1933 — 法令出台与首波清洗** 《职业官僚恢复法》第 3 条“雅利安条款”生效，哥廷根大学、柏林大学、法兰克福大学等数理科学重镇在数月内丧失了三分之一顶尖教授骨干。
+> - **1933 — 法令出台与首波清洗** 《职业官僚恢复法》第 3 条“雅利安条款”生效，哥廷根大学、[[University of Berlin|柏林大学]]、法兰克福大学等数理科学重镇在数月内丧失了三分之一顶尖教授骨干。
 > - **1934–1938 — 清洗扩散与全网波及** 纳粹当局持续扩大撤职范围，清洗范围波及助理教员与实验室青年科学家，大批学者被迫流亡英美等国，德国本土各学科[[Coauthorship Network|合著网络]]被系统性切断。
 > - **2010 — 科学学准自然实验重构** 经济学家[[Fabian Waldinger|法比安·瓦尔丁格]]（Waldinger, 2010）利用该历史事件的外生突发属性，构建包含 1925 至 1938 年全德科学教授发表的纵向面板，克服了曼斯基[[Reflection Problem|反射问题]]中的同时性偏差与遗漏[[Variable|变量]]混杂。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 100–101)]]
 
@@ -99,4 +102,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit04|Wang and Barabási (2021)]] — 第 9 章第 9.2 节将纳粹德国解聘事件确立为验证无形学院客观实在性三大准自然实验之一。
-> - [[Argument_VonDerHeyden_Heinze_2025_PLOSONE|von der Heyden and Heinze (2025)]] — 将 1933 年纳粹清洗确立为全球科学霸权转移的关键分水岭，实证展示此后德国在诺贝尔奖提名网络中的份额发生断崖式下跌。
+> - [[Argument_VonDerHeyden_Heinze_2025_PLOSONE|von der Heyden and Heinze (2025)]] — 将 1933 年纳粹清洗确立为全球[[Scientific Hegemony|科学霸权]]转移的关键分水岭，实证展示此后德国在诺贝尔奖提名网络中的份额发生断崖式下跌。

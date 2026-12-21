@@ -98,6 +98,7 @@ related_facts:
   - "[[Scopus]]"
   - "[[Declaration on Research Assessment]]"
   - "[[Howard Hughes Medical Institute]]"
+  - "[[Taixue]]"
 related_arguments:
   - "[[Argument_Sinatra_2016_Science]]"
   - "[[Argument_Azoulay_2011_RJE]]"
@@ -113,7 +114,7 @@ title: "Argument_Liu_2023_NHB"
 argument_key: "Argument_Liu_2023_NHB"
 argument_display_title: "Data, measurement and empirical methods in the science of science"
 argument_kind: "journal-article"
-argument_related_count: 74
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -334,7 +335,7 @@ issuing_organization: ""
 >   - **识别检验** 严格验证事前平行趋势假定；实证显示巨星猝逝后，合作同行的年均发文量与引文表现出现 5%–8% 的持久性断崖式下滑，且该损失在高度依赖巨星专业知识的紧密合作群体中尤为显著，确立了学术明星对知识溢出的真实因果贡献。
 > - **[[Instrumental Variables|工具变量法]]：二战时期学者政治清洗对高校科学产出的因果冲击 (Waldinger, 2010, 2012)**
 >   - **外生工具** 1933 年德国纳粹政权颁布法令强制解聘所有具有犹太血统的高校学者。清洗比例由各大学历史教研人员的族裔构成决定，与各院系当时的科研发展趋势严格外生。
->   - **因果识别** 以各院系犹太学者被解聘比例作为工具变量，剥离学者主动流动或择校选择效应，因果识别资深同行流失对德国大学留任教员与博士生后续长期产出的负向因果溢出。
+>   - **因果识别** 以各院系犹[[Taixue|太学]]者被解聘比例作为工具变量，剥离学者主动流动或择校选择效应，因果识别资深同行流失对德国大学留任教员与博士生后续长期产出的负向因果溢出。
 > - **断点回归设计：基金评审截断门槛与科学资助马太效应 (Bol et al., 2018)**
 >   - **驱动变量与断点** 荷兰研究理事会（Dutch Research Council, NWO）青年早期创新基金（Veni）严格依据同行评议的量化评审打分排序划定资助线。
 >   - **局域随机性** 处于资助线紧邻两侧（险胜与惜败）的申请人在前期学术成果、博士毕业年限与研究质量上保持严格平滑连续。

@@ -12,9 +12,9 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 39
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 40
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[Federal Ministry of Education and Research]]"
 tags:
@@ -57,6 +57,7 @@ related_facts:
   - "[[Institute for Educational Quality Improvement]]"
   - "[[Gesamtstrategie zum Bildungsmonitoring]]"
   - "[[Vergleichsarbeiten]]"
+  - "[[University of Berlin]]"
   - "[[TIMSS]]"
   - "[[IQB-Bildungstrend]]"
   - "[[Leibniz Institute for Science and Mathematics Education]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-27
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-12-07
 > - **2002 — 联邦委托起草专业论证** 面对 PISA 2000 震荡引发的空前制度恐慌与政治僵局，联邦教研部（BMBF）委托 DIPF 埃克哈德·克利姆教授领衔组建专家组，着手研发具有可操作性的国家标准论证方案。
 > - **2003-02 — 报告正式发布确立胜任力框架** 专家组正式提交《论国家教育标准的发展：一项专业论证报告》（Klieme-Expertise），系统提出胜任力构念模型、标准层级划分以及全国集中监测的技术路线图。
 > - **2003-07/12 — KMK 全票通过首批国家标准** KMK 以克利姆报告为概念基准，全票通过初中阶段德语、数学和第一外语的国家教育标准，并一致决议在 2004–2005 学年全德统一执行。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021)]]
-> - **2004 — 创设国家[[Center of Calculation|计算中心]] IQB** 依据克利姆报告关于设立独立技术机构的建议，KMK 在柏林洪堡大学联合创立柏林教育质量发展研究所（[[Institute for Educational Quality Improvement|IQB]]），作为全德统筹标准命题、题库校准与跨州趋势监测的中枢计算中心。[[Argument_Hartong_2018_GSE|(Hartong, 2018)]]
+> - **2004 — 创设国家[[Center of Calculation|计算中心]] IQB** 依据克利姆报告关于设立独立技术机构的建议，KMK 在[[University of Berlin|柏林洪堡大学]]联合创立柏林教育质量发展研究所（[[Institute for Educational Quality Improvement|IQB]]），作为全德统筹标准命题、题库校准与跨州趋势监测的中枢计算中心。[[Argument_Hartong_2018_GSE|(Hartong, 2018)]]
 > - **2006 — 《国家教育监测[[Total War|总体战]]略》全面确立** KMK 整合克利姆报告的各项构想，正式出台总体战略，确立国际测评（PISA/[[TIMSS]]）、跨州趋势测试（[[IQB-Bildungstrend]]）、全德校际比较（[[Vergleichsarbeiten|VERA]]）与国家教育报告四大支柱，完成德国教育治理的现代化转型。
 
 ---

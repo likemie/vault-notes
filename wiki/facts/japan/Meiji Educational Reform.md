@@ -13,7 +13,7 @@ subtype: event
 region: japan
 fact_region: "japan"
 fact_kind: "event"
-fact_related_count: 15
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Humboldtian Model of Higher Education]]"
   - "[[Sadler's Garden Metaphor]]"
   - "[[Official Nationalism]]"
+  - "[[Nationalism]]"
   - "[[Unit of Analysis]]"
 related_theories: []
 related_methods: []
@@ -42,14 +43,16 @@ related_persons:
 related_facts:
   - "[[Education for All]]"
   - "[[National Education]]"
+  - "[[University of Berlin]]"
   - "[[Imperial Universities]]"
+  - "[[European Education]]"
 related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Anderson_2016_Verso_Ch06]]"
 confidence: high
 status: draft
 created: 2026-10-16
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
@@ -74,14 +77,14 @@ updated: 2026-12-07
 >   - 文部省强力推行第一部近代学制，确立“邑无不学之户，家无不学之人”的普及初等教育目标。
 >   - **行政集权蓝本借用法国** —— 设立全国严格层级化的大学区、中学区与小学区官僚管理金字塔；
 >   - **基础教育与[[Normal School|师范教育]]借用美国** —— 男女同校的普通初等学校、[[Normal School|师范学校]]规章及实用农职教育全面移植自美国（Passin, 1965）；
->   - **高深学问与大学蓝本借用德国** —— 以柏林洪堡大学为原型创建[[Imperial Universities|帝国大学]]，服务于国家终极理性与科技自立。[[Argument_Beech_2009_GlobalGarden|(Tanaka, 2005, cited in Beech, 2009b, pp. 341–342)]]
+>   - **高深学问与大学蓝本借用德国** —— 以[[University of Berlin|柏林洪堡大学]]为原型创建[[Imperial Universities|帝国大学]]，服务于国家终极理性与科技自立。[[Argument_Beech_2009_GlobalGarden|(Tanaka, 2005, cited in Beech, 2009b, pp. 341–342)]]
 > - **1879–1886 — 本土反思、挫折与国家主义整合**
 >   - 早期过于激进的均权学区制与高昂学费引发农民暴动烧毁校舍；1886 年森有礼出任文相颁布《帝国大学令》《师范学校令》《小学校令》，将外来制度改组为服务于天皇与帝国利益的高度集权国家主义轨道。
 
 ---
 
 > [!citation-card] 黑船冲击与西方教育的多国拼盘式借用
-> 当日本人面对暴露其技术落后的‘黑船’时，他们将教育视为西方霸权的‘秘密钥匙’。如果日本想同西方竞争，就必须借用西方教育。欧洲教育家被聘用直接管理在日机构，日本领袖与知识分子被派往欧美考察教育实践。其行政模型借鉴法国；男女同校的普通学校作为学制基本单元、[[Normal School|师范学校]]与职业农业[[Policy Borrowing|教育借用]]自美国；而德国大学则被作为创建[[Imperial Universities|帝国大学]]的样板。[[Argument_Beech_2009_GlobalGarden|(Passin, 1965; Tanaka, 2005, cited in Beech, 2009b, pp. 341–342)]]
+> 当日本人面对暴露其技术落后的‘黑船’时，他们将教育视为西方霸权的‘秘密钥匙’。如果日本想同西方竞争，就必须借用西方教育。[[European Education|欧洲教育]]家被聘用直接管理在日机构，日本领袖与知识分子被派往欧美考察教育实践。其行政模型借鉴法国；男女同校的普通学校作为学制基本单元、[[Normal School|师范学校]]与职业农业[[Policy Borrowing|教育借用]]自美国；而德国大学则被作为创建[[Imperial Universities|帝国大学]]的样板。[[Argument_Beech_2009_GlobalGarden|(Passin, 1965; Tanaka, 2005, cited in Beech, 2009b, pp. 341–342)]]
 >
 > *When the Japanese were faced with the 'Black Ship', which revealed their technological underdevelopment, they saw education as one of the 'secret keys' of the power of the West (Passin, 1965). If Japan wanted to compete with the West it had to borrow Western education ... The administrative model was taken from France. Co-educational common schools ... normal schools and vocational education were transferred from the USA; and German Universities were taken as a model for creating the Imperial University (Tanaka, 2005; [[Argument_Beech_2009_GlobalGarden|Beech, 2009b: 341]]).*
 
@@ -109,7 +112,7 @@ updated: 2026-12-07
 > | [[Imperial Universities]] | 事实 | 建制产物，作为明治学制改革最高学术殿堂，以德国[[Humboldtian Model of Higher Education\|洪堡模式]]为制度蓝本。 |
 > | [[Policy Borrowing]] | 概念 | 理论母体，明治改革是非西方国家主导多国拼盘式制度借用的经典范本。 |
 > | [[Sadler's Garden Metaphor]] | 概念 | 典范印证，明治先锋在世界列国花园随心采撷花草，展现了国家借用的巅峰。 |
-> | [[Official Nationalism]] | 概念 | 意识形态动力，明治教育改革构成日本建构官方民族主义与动员国民皆兵的核心机制。 |
+> | [[Official Nationalism]] | 概念 | 意识形态动力，明治教育改革构成日本建构官方[[Nationalism\|民族主义]]与动员国民皆兵的核心机制。 |
 > | [[Normal School]] | 概念 | 制度借用，明治师范学校的组织架构与教学实训直接成套移植自美国模式。 |
 > | [[Unit of Analysis]] | 概念 | 分析透镜，传统借用模式高度依托民族国家政治意志，以国家疆界为分析单位。 |
 > | [[Jason Beech]] | 人物 | 现代解构者，以明治日本的政府垄断借用反衬当代全球多标度网络与企业崛起。 |

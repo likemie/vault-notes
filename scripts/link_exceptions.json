@@ -4123,6 +4123,10 @@
     {
       "sentence": "树立长期主义科研价值观以抵御指标化、悬浮式与防守型应对诱惑，超越单兵作战惯习，尊重配角贡献并珍视集体成果，在成就集体中成就自我。",
       "target": "wiki/concepts/sociology-of-education/Habitus.md"
+    },
+    {
+      "sentence": "**顶尖人才高密度涌现** 加州大学伯克利分校代管的劳伦斯伯克利国家实验室自 1931 年成立以来培养出 17 位诺贝尔奖得主 (Berkeley Lab, 2026)，剑桥大学卡文迪许实验室自 1871 年筹建至今涌现出 36 位诺贝尔奖得主 (Cavendish Laboratory, 2025)，均依托大任务牵引、大团队协同、大平台支撑的生态。",
+      "target": "wiki/persons/uk/Edmund Burke.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md": [
@@ -4329,8 +4333,20 @@
   ],
   "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md": [
     {
-      "sentence": "十六大将发展教育和科学事业列入文化建设。",
+      "sentence": "文艺复兴时期，意大利汇聚了伽利略·伽利莱（Galileo Galilei）和列奥纳多·达·芬奇（Leonardo da Vinci）等科学人才，在天文学和力学领域取得了开创性成就。",
+      "target": "wiki/facts/eu/Leonardo da Vinci Programme.md"
+    },
+    {
+      "sentence": "**1992 年** 十四大把“加速科技进步，大力发展教育，充分发挥知识分子的作用”列为十项主要任务中的第四项（《中国共产党历次代表大会数据库》, n.d.）。",
       "target": "wiki/concepts/comparative-education/Development Education.md"
+    },
+    {
+      "sentence": "**十六大** 将发展教育和科学事业列入文化建设。",
+      "target": "wiki/concepts/comparative-education/Development Education.md"
+    },
+    {
+      "sentence": "**厚德载物** 以宽厚包容的态度培养人才。",
+      "target": "wiki/concepts/educational-psychology/Student Attitude.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md": [
@@ -4365,6 +4381,16 @@
     {
       "sentence": "**中国** 将中华优秀传统文化融入国民教育体系，并推进中国—东盟教育交流及“一带一路”共建国家学位互认与质量保障合作。",
       "target": "wiki/facts/hong-kong/National Education.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md": [
+    {
+      "sentence": "既有文献普遍指出单一领域供给难以支撑系统效能：",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "**区域与流动机制** 沈黎勇等（2024）借用密歇根大学“安娜堡模式”剖析区域产业转型中的三要素联动；王勇和王蒲生（2015）提出高校、科研机构与企业之间的“旋转门机制”；裴哲（2024）聚焦顶层设计、资源融通、范式改革与国际合作。",
+      "target": "wiki/concepts/educational-philosophy/Paradigm.md"
     }
   ]
 }

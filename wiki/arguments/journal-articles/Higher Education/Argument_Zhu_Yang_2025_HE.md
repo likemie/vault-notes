@@ -7,7 +7,7 @@ title: "Argument_Zhu_Yang_2025_HE"
 argument_key: "Argument_Zhu_Yang_2025_HE"
 argument_display_title: "Deciphering China’s higher education outreach paradigm in Southeast Asia: can a neo-tributary perspective work? Higher Education, 89(4), 1041–1060"
 argument_kind: "journal-article"
-argument_related_count: 38
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -74,9 +74,10 @@ related_facts:
   - "[[ASEAN]]"
   - "[[Asian Infrastructure Investment Bank]]"
   - "[[Institute of South-South Cooperation and Development]]"
+  - "[[Taixue]]"
 status: draft
 created: 2026-10-20
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 ---
 
@@ -311,7 +312,7 @@ Pan and Lo (2018) 构建的高等教育新朝贡模型如上所示，清晰界�
 > |------|-------------------|----------------------------------|----------------------------|
 > | **文化传播假设** | 儒家伦理道德感召，周边番邦自愿接受文化同化 | 当代语言文化输出作为同化机制 | 证伪文化同化，确立当代国情治理的 **[[Cultural Recognition\|文化认同探索]]** |
 > | **例外论形态** | 古代华夏中心主义文明自负 | 大国崛起中追求卓越承认的心态 | 融合现代科学理性与厚德善意的**实用主义例外论** |
-> | **高教实践特征** | 古代国子监与太学招收番邦学子（历史背景） | 大学作为连接创新、外交、流动与形象的纽带 | 识别出**经贸外交主导**与**合作协议虚置**的深层张力 |
+> | **高教实践特征** | 古代国子监与[[Taixue\|太学]]招收番邦学子（历史背景） | 大学作为连接创新、外交、流动与形象的纽带 | 识别出**经贸外交主导**与**合作协议虚置**的深层张力 |
 > | **周边国家角色** | 被动朝觐者，承认宗主地位 | 接受对外援助与文化辐射的受体 | 具备高度自主能动性的**策略性功利参与者** |
 
 高教实践在现实中过度倚重硬性基础设施与财务刺激，人文交流投入相对滞后：

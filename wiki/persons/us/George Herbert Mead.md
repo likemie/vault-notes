@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 31
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1863"
 died: "1931"
 lifespan: "1863–1931"
@@ -31,11 +31,12 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Progressive Education]]"
   - "[[Reflexivity]]"
+  - "[[Student Attitude]]"
   - "[[Positivism]]"
   - "[[Ontology]]"
   - "[[Rich and Thick Description]]"
+  - "[[Mimesis]]"
   - "[[Social Regime]]"
-  - "[[Mind and Its Wonders]]"
   - "[[Phenomenon-Based Learning]]"
   - "[[Lesson Study]]"
 related_theories:
@@ -53,6 +54,7 @@ related_persons:
   - "[[John Dewey]]"
   - "[[Erving Goffman]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[CREATES Project]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
@@ -62,7 +64,7 @@ related_instruments: []
 confidence: high
 status: draft
 created: 2026-06-13
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 ---
@@ -83,7 +85,7 @@ updated: 2026-10-22
 > - **1863年** 出生于美国马萨诸塞州南哈德利一个公理会牧师与学者家庭，父亲为神学教授，母亲曾任曼荷莲学院（Mount Holyoke College）院长。
 > - **1879–1883年** 就读于俄亥俄州奥伯林学院（Oberlin College），毕业后曾从事乡村学校教师、家庭教师与威斯康星中央铁路勘测测绘员等职业。
 > - **1887–1888年** 进入哈佛大学深造，研读哲学与心理学，受教于乔赛亚·罗伊斯（Josiah Royce）与威廉·詹姆斯（William James），确立了对反思意识与经验心理学的浓厚兴趣。
-> - **1888–1891年** 游学德国，先后在莱比锡大学和柏林大学学习生理心理学、[[Epistemology\|认识论]]与国民经济学，深受威廉·冯特（Wilhelm Wundt）的手势（Gestures）理论启迪。
+> - **1888–1891年** 游学德国，先后在莱比锡大学和[[University of Berlin|柏林大学]]学习生理心理学、[[Epistemology\|认识论]]与国民经济学，深受威廉·冯特（Wilhelm Wundt）的手势（Gestures）理论启迪。
 > - **1891–1894年** 经[[John Dewey\|约翰·杜威]]（[[John Dewey]]）引荐受聘于密歇根大学担任哲学与心理学讲师，结识查尔斯·霍顿·库利（Charles Horton Cooley），萌发“镜中我”与社会自我的互动思索。
 > - **1894–1931年** 随杜威一同移席新成立的芝加哥大学，在此执教长达37年。在此期间担任赫尔之家（Hull House）重要参与者与财务主管，与简·亚当斯（Jane Addams）紧密协作推动劳动立法、移民融合与[[Progressive Education\|进步主义教育]]改革实验。
 > - **1931年** 4月26日因心力衰竭逝世于芝加哥。因支持哲学系同仁抗议罗伯特·哈钦斯（Robert Hutchins）与莫蒂默·阿德勒（Mortimer J. Adler）的新托马斯主义改革而刚递交辞呈，原定转往哥伦比亚大学执教未果。
@@ -99,7 +101,7 @@ updated: 2026-10-22
 > - **1910s–1920s — 自我构成、[[Role-playing\|角色扮演]]与主我／客我辩证阶段（Mature Classical Phase）** 在芝加哥大学讲授“社会心理学”课程，系统建构自我的社会发生学。
 >   - **代表著作** 《心灵、自我与社会》（*Mind, Self, and Society*, 1934，整理出版）。
 >   - **关键概念／方法** 扮演他人角色（Taking the Role of the Other）、嬉戏与竞赛（Play & Game）、概化他人（Generalized Other）、主我与客我（I & Me）。
->   - **阶段转向** 论证自我是人际互动中[[Reflexivity\|反思性]]生成的产物，阐明个体通过内化社会的态度（客我）并做出[[Creativity\|创造性]]能动反应（主我）而成为成熟的社会主体。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]
+>   - **阶段转向** 论证自我是人际互动中[[Reflexivity\|反思性]]生成的产物，阐明个体通过内化社会的[[Student Attitude|态度]]（客我）并做出[[Creativity\|创造性]]能动反应（主我）而成为成熟的社会主体。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]
 > - **1920s–1930s — 行动哲学、现在哲学与环境共生阶段（Late Philosophical Phase）** 将微观社会心理学提升为普遍的[[Pragmatic Paradigm\|实用主义]]存在论与时间哲学。
 >   - **代表著作** 《现在的哲学》（*The Philosophy of the Present*, 1932）、《行动的哲学》（*The Philosophy of the Act*, 1938）。
 >   - **关键概念／方法** 行动四阶段（冲动–知觉–操纵–完成）、心身环境共生（Joint Parts of Interaction）、实在的现在性（The Present）。
@@ -119,7 +121,7 @@ updated: 2026-10-22
 > [!feature] 社会自我的发生机制与内部对话
 > 米德从社会[[Behaviorism|行为主义]]进路阐明了个体自我是如何逐步发育并运转的：
 > - **手势对话与重要符号（Gestures & Significant Symbols）** 动物之间的手势（如狗咬架）仅为本能刺激-反应；而人类发展出的“重要符号”（如语言）能在发出者与接收者内心唤起完全相同的意义理解，使有意识的象征互动成为可能。
-> - **嬉戏与竞赛阶段（Play & Game Stages）** 在儿童发展的嬉戏阶段，儿童只能模仿单一具体的他人角色（如假扮老师或医生）；进入竞赛阶段后，儿童必须同时把握所有参与者的规则与角色协作（如棒球比赛），由此内化了代表整个社会群体规范期望的“概化他人”（Generalized Other）。
+> - **嬉戏与竞赛阶段（Play & Game Stages）** 在儿童发展的嬉戏阶段，儿童只能[[Mimesis|模仿]]单一具体的他人角色（如假扮老师或医生）；进入竞赛阶段后，儿童必须同时把握所有参与者的规则与角色协作（如棒球比赛），由此内化了代表整个社会群体规范期望的“概化他人”（Generalized Other）。
 > - **“主我”（I）与“客我”（Me）的辩证对话** 自我是动态平衡过程：“客我”是内化了的[[Social Regime|社会规约]]与他人态度总和，代表社会秩序与约束；“主我”是个体对客我态度的即时、能动与[[Creativity\|创造性]]反应；人类的心灵思考在本质上正是“主我”与“客我”之间在内心展开的社会化对话。
 
 > [!citation-card] Woods 论符号互动论的三大公设与意义建构
@@ -137,7 +139,7 @@ updated: 2026-10-22
 > [!citation-card] Schaffar 与 Wolff 论米德心身统一与环境互动
 > 米德的[[Pragmatic Paradigm\|实用主义]]思想强调，人类心智与身体绝非割裂的实体，而是作为联合整体参与人际社会互动。心智与[[Reflexivity\|反思性]]自我正是在与物理和社会环境的共生适应过程中孕育生成的。[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, p. 7]]
 >
-> *Mead's pragmatic perspective emphasizes that [[Mind and Its Wonders\|human mind]] and body are not separate entities, but operate as joint parts of human interaction with the physical and social environment.*
+> *Mead's pragmatic perspective emphasizes that human mind and body are not separate entities, but operate as joint parts of human interaction with the physical and social environment.*
 
 ---
 

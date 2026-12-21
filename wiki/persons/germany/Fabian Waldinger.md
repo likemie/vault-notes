@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 17
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Reflection Problem]]"
   - "[[Scientific Productivity]]"
+  - "[[Knowledge Spillover]]"
   - "[[Peer Effects in Science]]"
   - "[[Variable]]"
   - "[[Invisible College]]"
@@ -45,13 +46,14 @@ related_persons:
   - "[[Pierre Azoulay]]"
 related_facts:
   - "[[Centre for Policy Studies]]"
+  - "[[Taixue]]"
   - "[[Nazi Purge of University Scholars]]"
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit04]]"
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -59,12 +61,12 @@ updated: 2026-11-11
 > [!person-profile] 人物档案
 > - **身份位置** 德籍劳动经济学与科学经济学学者，伦敦政治经济学院（LSE）经济学博士，慕尼黑大学（LMU Munich）经济学系讲席教授，欧洲经济[[Centre for Policy Studies|政策研究中心]]（CEPR）特聘研究员。
 > - **核心角色** 科学学[[Causality|因果推断]]与历史[[Natural Experiment|准自然实验]]分析[[Paradigm|范式]]的开拓者；利用档案数据重构被外生政治或战争冲击阻断的科研网络，突破了传统[[Observation Method|观察研究]]难以剥离[[Reflection Problem|反射问题]]与环境混杂的瓶颈。
-> - **代表贡献** 依托 1933 年纳粹德国大规模清洗解聘大学犹太学者的历史自然实验，系统度量同行学者流失对留守科学家长期生产力的因果净抑制效应。
+> - **代表贡献** 依托 1933 年纳粹德国大规模清洗解聘大学犹[[Taixue|太学]]者的历史自然实验，系统度量同行学者流失对留守科学家长期生产力的因果净抑制效应。
 
 > [!citation-card] 瓦尔丁格论纳粹驱逐学者对[[Scientific Productivity|科研生产力]]的外生破坏
 > 纳粹政府大规模解聘大学教授的政治冲击提供了一个罕见的外生实验场景。一位高于平均水准的学术伙伴遭到驱逐，导致留守德国教授在物理学与化学领域的科研生产力分别永久萎缩 13% 与 16.5%。实证清楚表明，失去普通科研同伴尚可应对，但失去卓越的学术伙伴对科研生产力构成了毁灭性的打击。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 100–101)]]
 >
-> *Waldinger utilized the dismissal of Jewish scientists in Nazi Germany (1933) as an exogenous shock to quantify peer effects and localized knowledge spillovers... losing an outstanding collaborator is highly detrimental, permanently depressing the productivity of surviving scientists.*
+> *Waldinger utilized the dismissal of Jewish scientists in Nazi Germany (1933) as an exogenous shock to quantify peer effects and localized [[Knowledge Spillover|knowledge spillovers]]... losing an outstanding collaborator is highly detrimental, permanently depressing the productivity of surviving scientists.*
 
 ---
 

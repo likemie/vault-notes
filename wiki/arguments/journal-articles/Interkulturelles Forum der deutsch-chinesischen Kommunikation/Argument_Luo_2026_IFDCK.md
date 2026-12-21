@@ -25,6 +25,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[De-risking]]"
   - "[[Discourse]]"
+  - "[[Institutional Competition]]"
   - "[[Geopolitics]]"
   - "[[Language Skills]]"
   - "[[Research Security]]"
@@ -80,6 +81,7 @@ related_facts:
   - "[[Federal Office for Economic Affairs and Export Control]]"
   - "[[Confucius Institute]]"
   - "[[China Scholarship Council]]"
+  - "[[University of Berlin]]"
   - "[[Max Planck Society]]"
 related_arguments:
   - "[[Argument_Liu_2025_IndHE]]"
@@ -95,7 +97,7 @@ title: "Argument_Luo_2026_IFDCK"
 argument_key: "Argument_Luo_2026_IFDCK"
 argument_display_title: "From cooperation to de-risking: The making of “China Competence” in Germany’s policy transformation (2015–2024)"
 argument_kind: "journal-article"
-argument_related_count: 56
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -112,7 +114,7 @@ issuing_organization: ""
 > 德国联邦政府在 2015 至 2024 年间把 [[China Competence|中国能力]]（China-Kompetenz）确立为关键科技资助政策工具与国家对华战略核心支柱，但学术界与政策界对该[[Construct|构念]]的理论内涵与实践机制长期缺乏系统考察。在国家对华战略由深化科研合作转向地缘[[De-risking|去风险]]（de-risking）的转型期（Cai, 2023; [[Argument_Liu_2025_IndHE|Liu et al., 2025]]），中国能力如何在资助治理与行动者实践中被政策[[Discourse|话语]]建构并实现功能重塑？其核心功能究竟是促进双边理解与互信，还是充当应对地缘博弈的战略防御工具？
 
 > [!claim] 核心主张
-> 德国中国能力是在国家资助治理、制度博弈与[[Geopolitics|地缘政治]]转向中动态生成的复合型政策构念与机构实践体系，超越了静态孤立的跨文化知识或[[Language Skills|语言技能]]集范畴：十年间其核心功能由早期促进双边战略合作、语言文化理解与互信建构，全面转向服务于地缘政治去风险、[[Research Security|科研安全]]治理、合规审查与战略性对华政策咨询，致使德国高校在学术开放合作与地缘安全防范的双重逻辑张力中陷入深层制度两难。
+> 德国中国能力是在国家资助治理、[[Institutional Competition|制度博弈]]与[[Geopolitics|地缘政治]]转向中动态生成的复合型政策构念与机构实践体系，超越了静态孤立的跨文化知识或[[Language Skills|语言技能]]集范畴：十年间其核心功能由早期促进双边战略合作、语言文化理解与互信建构，全面转向服务于地缘政治去风险、[[Research Security|科研安全]]治理、合规审查与战略性对华政策咨询，致使德国高校在学术开放合作与地缘安全防范的双重逻辑张力中陷入深层制度两难。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2015 至 2024 年间德国联邦层面涉及中国能力的 57 份官方战略公文、资助指南、议会质询与权威智库报告，以及获得联邦教育与研究部（[[Federal Ministry of Education and Research]], BMBF）等部门资助的高校、科研院所、公共基金会、专业律所与独立智库。
@@ -263,7 +265,7 @@ issuing_organization: ""
 > |  | 康斯坦茨应用技术大学（Konstanz University of Applied Sciences） | 中国中心（China Center, QZCHK） |
 > |  | 帕德博恩大学（University of Paderborn） | 技术与跨文化中国能力中心（TiCK） |
 > |  | 克劳斯塔尔工业大学（Clausthal University of Technology） | 中国能力中心（China Competence Center, TUC） |
-> |  | 柏林工业大学（Technical University of Berlin） | 中国科技能力中心（TUWITECH） |
+> |  | 柏林工业大学（Technical [[University of Berlin]]） | 中国科技能力中心（TUWITECH） |
 > | **第二阶段（2023–2026）**<br>学术界区域性拓展中国能力专项<br>（Regio-China; BMBF, 2021a） | 柏林洪堡大学（Humboldt University of Berlin） | 中国能力培训中心（China Competence Training Center, CCTC） |
 > |  | 康斯坦茨应用技术大学（Konstanz University of Applied Sciences） | 博登湖地区中国能力中心（ChiKoBo） |
 > |  | 基尔大学（University of Kiel） | 德国北部中国能力网络（ChiKoN） |

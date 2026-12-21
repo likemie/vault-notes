@@ -119,6 +119,7 @@ related_persons:
   - "[[Max Planck]]"
   - "[[Edmund Burke]]"
 related_facts:
+  - "[[Chinese National Laboratories]]"
   - "[[Science A New Golden Age 2026]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[Science, The Endless Frontier 1945]]"
@@ -135,6 +136,7 @@ related_facts:
   - "[[Department of Energy]]"
   - "[[National Science Foundation]]"
   - "[[National Aeronautics and Space Administration]]"
+  - "[[Taixue]]"
   - "[[Cold Spring Harbor Laboratory]]"
   - "[[Institute for Advanced Study]]"
   - "[[ARPA-H]]"
@@ -158,16 +160,16 @@ sources:
 part_of:
 status: active
 created: 2026-10-07
-updated: 2026-12-19
+updated: 2026-12-21
 subtype: report
 publication_type: report
 title: "Argument_Kratsios_2026_OSTP"
 argument_key: "Argument_Kratsios_2026_OSTP"
 argument_display_title: "Science: A new golden age (Report to the President)"
 argument_kind: "report"
-argument_related_count: 128
-argument_related_level: 12
-argument_related_stars: "💎💎💎💎"
+argument_related_count: 130
+argument_related_level: 13
+argument_related_stars: "💎💎💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: ""
 book_title: ""
@@ -184,7 +186,7 @@ issuing_organization: "[[Office of Science and Technology Policy]]"
 > 1945 年建立的政府资助基础研究、市场负责技术开发的线性分工模式已无法有效解释当代科研机制。联邦政府必须坚守资助私人资本难以充分承担之基础研究的公共职能，但资助重心应从项目转向科学家个人。科研体制需引入多元选拔机制与新型组织形态并进行实证检验；必须将科学发现重新锚定于本土试验、先进制造与工程技艺；面对人工智能大幅降低假设生成成本的新现实，国家必须同步建设具有同等规模的可重复、可共享与可[[Falsification|证伪]]的核验基础设施。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 美国联邦科研资助体系、国家实验室、[[Research Universities|研究型大学]]、产业研发机构，以及连接科学发现与本土能力的监管规制、测试试验场与技术技能劳动力制度。
+> - **对象** 美国联邦科研资助体系、[[Chinese National Laboratories|国家实验室]]、[[Research Universities|研究型大学]]、产业研发机构，以及连接科学发现与本土能力的监管规制、测试试验场与技术技能劳动力制度。
 > - **张力** [[Linear Model of Innovation|线性创新模型]]预设的单向管道，与[[Pasteur's Quadrant|巴斯德象限]]所代表的兼具根本理解和实际应用导向之研究现实之间的脱节；人工智能生成效率的指数增长与科学实验核验能力滞后之间的失衡。
 > - **贡献** 将呈交总统的白宫科技战略细化为四大支柱与实操路径：重振科研人员与资助机制、掌握关键[[Research Translation|技术转化]]与制造、实现创新红利的区域与手艺普惠、在智能时代建立生成与核验并进的科学制度。
 
@@ -403,7 +405,7 @@ issuing_organization: "[[Office of Science and Technology Policy]]"
 资助评审机制若引入非[[Academicity|学术性]]评价指标，将对选拔质量与科研公正性造成结构性扭曲。
 
 > [!case] 偏离科学能力准则的历史教训与现实扭曲
-> 2021 至 2024 年间，NSF 重点涉及[[Diversity, Equity, and Inclusion|多元、平等与包容]]（Diversity, Equity, and [[Inclusive Education|Inclusion]], DEI）倡议的资助份额由不足 1% 激增至 25% 以上；[[National Aeronautics and Space Administration|国家航空航天局]]（National Aeronautics and Space Administration, NASA）一度要求提案必须包含包容性计划，并由半数具备 DEI 背景的专家组成专门小组进行评审。此类政策迫使科研人员在硬核技术提案中附会非学术性[[Discourse|话语]]，其机制类似于 1920 年代哈佛大学为限制犹太学生比例而引入的非客观品格评价体系。以与[[Scientific Literacy|科学素养]]无关的标准筛选人才，其最终代价是损害国家整体的科学探索能力（p. 17）。
+> 2021 至 2024 年间，NSF 重点涉及[[Diversity, Equity, and Inclusion|多元、平等与包容]]（Diversity, Equity, and [[Inclusive Education|Inclusion]], DEI）倡议的资助份额由不足 1% 激增至 25% 以上；[[National Aeronautics and Space Administration|国家航空航天局]]（National Aeronautics and Space Administration, NASA）一度要求提案必须包含包容性计划，并由半数具备 DEI 背景的专家组成专门小组进行评审。此类政策迫使科研人员在硬核技术提案中附会非学术性[[Discourse|话语]]，其机制类似于 1920 年代哈佛大学为限制犹[[Taixue|太学]]生比例而引入的非客观品格评价体系。以与[[Scientific Literacy|科学素养]]无关的标准筛选人才，其最终代价是损害国家整体的科学探索能力（p. 17）。
 
 > [!sub-claim] 5. 碎片化短周期考核机制阻碍高风险长周期探索
 

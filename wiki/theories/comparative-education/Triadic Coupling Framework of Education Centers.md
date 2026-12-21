@@ -8,7 +8,7 @@ aliases:
 summary: "从文明演进与全球史视角解释世界重要教育中心何以生成、演变及外溢的分析框架，将教育高地的兴替归因于知识合法性、制度承载与网络扩散三类要素在不同时代的重组与互动。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 26
+theory_related_count: 28
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -46,6 +46,8 @@ related_persons:
 related_facts:
   - "[[American Spaces]]"
   - "[[The Royal Society]]"
+  - "[[University of Berlin]]"
+  - "[[Ferry Laws]]"
   - "[[UNESCO]]"
   - "[[Global Convention on the Recognition of Qualifications Concerning Higher Education]]"
 related_arguments:
@@ -98,7 +100,7 @@ updated: 2026-12-21
 > 古典文明、中世纪大学、近代英德法分化与20世纪后半叶美国中心的演进，体现为知识合法性、制度承载与网络扩散不断重新组合的历史过程，超越了单一的地理转移视角。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 
 > [!example|notitle]
-> 16至19世纪欧洲分化出三条路径：英国借[[The Royal Society|皇家学会]]与《哲学学报》重塑知识认证机制，德国借柏林大学推动[[Research Universities|研究型大学]]制度化，法国借《费里法案》构建国家公共教育体系，各自强化了三元结构中的不同环节。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
+> 16至19世纪欧洲分化出三条路径：英国借[[The Royal Society|皇家学会]]与《哲学学报》重塑知识认证机制，德国借[[University of Berlin|柏林大学]]推动[[Research Universities|研究型大学]]制度化，法国借《[[Ferry Laws|费里法案]]》构建国家公共教育体系，各自强化了三元结构中的不同环节。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 
 > [!theory-proposition] 命题三｜全球力量再平衡与数字文明促使三元要素的当代运行条件发生结构性重构
 > 当代世界重要教育中心呈现三大趋势：知识生产格局走向传统中心主导与新兴节点并存，组织形态转向空间集聚、数字平台、跨国[[Big Science|大科学]]项目与分布式网络复合发展，影响机制由单纯资源流动转向标准、认证、评价与多边治理规则协商。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]

@@ -7,7 +7,7 @@ aliases:
 summary: "黑格尔围绕绝对精神的感性显现建构的哲学美学体系，将美界定为理念的感性显现，按象征型、古典型与浪漫型三阶段展开艺术史与艺术门类体系，并提出艺术最高功能终结论。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 42
+theory_related_count: 43
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -60,10 +60,12 @@ related_persons:
   - "[[Vittorio Hösle]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+related_facts:
+  - "[[University of Berlin]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -80,7 +82,7 @@ updated: 2026-12-17
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 黑格尔在海德堡与柏林大学反复讲授美学课程（1820–1829），生前未曾单独成书，其死后由学生[[Heinrich Gustav Hotho|海因里希·古斯塔夫·霍托]]（Heinrich Gustav Hotho）整理讲稿于 1835 年出版《美学讲演录》（1842 年出修订第二版）；核心体系命题亦已明确载于黑格尔亲撰教科书《哲学科学百科全书》（1817/1827/1830）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 89–90)]]
+> - **提出者与原始文本** 黑格尔在海德堡与[[University of Berlin|柏林大学]]反复讲授美学课程（1820–1829），生前未曾单独成书，其死后由学生[[Heinrich Gustav Hotho|海因里希·古斯塔夫·霍托]]（Heinrich Gustav Hotho）整理讲稿于 1835 年出版《美学讲演录》（1842 年出修订第二版）；核心体系命题亦已明确载于黑格尔亲撰教科书《哲学科学百科全书》（1817/1827/1830）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 89–90)]]
 > - **原初问题** 既要克服康德美学局限于主体感受与想象力、无法对艺术作品本身作出客观真理断言的缺陷，又要纠正谢林与施莱格尔（[[Friedrich Schlegel]]）、[[Karl Wilhelm Ferdinand Solger|索尔格]]（Karl Wilhelm Ferdinand Solger）以[[Romantic Irony|浪漫反讽]]摧毁社会伦理（*[[Sittlichkeit]]*）并使哲学沦为美学附庸的倾向。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 93–95)]]
 > - **理论资源与材料** 汲取温克尔曼《古代艺术史》（1764）的历史视野、[[Giambattista Vico|维科]]（Giambattista Vico）与赫尔德（[[Johann Gottfried von Herder]]）对艺术历史差异的洞察、康德[[Disinterested Pleasure|无利害愉悦]]与不可概念化命题、[[Aristotle|亚里士多德]][[Catharsis|卡塔西斯]]（catharsis）概念、[[Plotinus|普罗提诺]]（Plotinus）的新[[Plato|柏拉图]]主义感性—理念调和传统，以及[[Gotthold Ephraim Lessing|莱辛]]（Gotthold Ephraim Lessing）《拉奥孔》的媒介边界论证。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 88, 93–97)]]
 > - **形成路径** 黑格尔将哲学史与艺术史均纳入精神“自在—自为—自在而自为”的逻辑演进中，以“精神”取代席勒与[[Friedrich Hölderlin|荷尔德林]]（Friedrich Hölderlin）用来弥合康德二元裂隙的“爱”，进而在[[Objective Spirit|客观精神]]（家庭、市民社会、国家）之上设立绝对精神三环节（艺术、宗教、哲学），把[[Kunstformen|艺术形式]]的历史演进与具体艺术门类的物质性递减系统并行贯通。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 90–91, 97–101)]]

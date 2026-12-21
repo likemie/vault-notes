@@ -79,6 +79,7 @@ related_facts:
   - "[[Sputnik Shock 1957]]"
   - "[[Comparative and International Education Society]]"
   - "[[IEA]]"
+  - "[[University of Berlin]]"
   - "[[University of Bologna]]"
   - "[[Recent Curriculum Developments in France, West Germany and Italy 1969]]"
   - "[[Gesamtschule]]"
@@ -98,14 +99,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-19
-updated: 2026-12-20
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Silova_2009_EE"
 argument_key: "Argument_Silova_2009_EE"
 argument_display_title: "The changing frontiers of comparative education: A forty-year retrospective on European Education"
 argument_kind: "journal-article"
-argument_related_count: 68
+argument_related_count: 69
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -244,7 +245,7 @@ issuing_organization: ""
 
 > [!case] 施普林格与贝雷迪的主题化多案例比较范式探索
 > - **学术旨趣与跨学科主张** 针对历史主义与量化[[Scientism|科学主义]]的两极对立，[[George Bereday|乔治·贝雷迪]]主张比较教育学应综合人文科学与社会科学的多重视角，形成独特的地理与跨国视野（Bereday, 1964, p. x）。
-> - **跨国实证课题经验积淀** 施普林格（[[Ursula Springer]]）早年求学于柏林大学、[[University of Bologna|博洛尼亚大学]]与慕尼黑大学，1954 年在哥伦比亚大学师从贝雷迪完成比较教育学博士学位；长期主持受联邦政府与福特基金会资助的战后欧洲中等教育课程改革跨国重大课题，出版专著《[[Recent Curriculum Developments in France, West Germany and Italy 1969|法国、西德与意大利的近期课程发展]]》（Springer, 1969）。
+> - **跨国实证课题经验积淀** 施普林格（[[Ursula Springer]]）早年求学于[[University of Berlin|柏林大学]]、[[University of Bologna|博洛尼亚大学]]与慕尼黑大学，1954 年在哥伦比亚大学师从贝雷迪完成比较教育学博士学位；长期主持受联邦政府与福特基金会资助的战后欧洲中等教育课程改革跨国重大课题，出版专著《[[Recent Curriculum Developments in France, West Germany and Italy 1969|法国、西德与意大利的近期课程发展]]》（Springer, 1969）。
 > - **创刊号方法论范式确立** 施普林格将课题经验直接转化为办刊范式，1969 年《西欧教育》创刊号被明确设计为 **主题化多案例比较设计（thematic multiple case-study comparison）** 的典范之作（Springer, 1969a）：全期聚焦战后西欧中等教育课程重构，汇集瑞典、西德、英国、法国与意大利五国案例，并由主编撰写宏观综合导言以提炼共同模式。
 
 > [!row-contrast] 1969 年创刊号五国中等教育课程改革多案例比较架构

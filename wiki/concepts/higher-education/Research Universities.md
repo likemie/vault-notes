@@ -8,9 +8,9 @@ aliases:
 summary: "19世纪下半叶在美国以洪堡模式为母本并融合赠地实用传统而崛起的现代高等教育核心组织范式；二战后经布什报告奠定联邦常规资助基础，成为国家科学技术与创新系统的战略中枢；1980年代以来在发展型网络国家中演进为跨界创新协作与早期技术孵化的法定网络枢纽，但亦面临虚构商品化产权壁垒与博士生产扩张伴随的高校教职吸纳断层。"
 type: concept
 domain: "higher-education"
-related_count: 137
-related_level: 13
-related_stars: "💎💎💎💎⭐"
+related_count: 140
+related_level: 14
+related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - level/higher-education
@@ -81,6 +81,7 @@ related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Educational Diplomacy]]"
   - "[[Innovation-Driven Science-Technology Support System]]"
+  - "[[Important World Education Center]]"
 related_facts:
   - "[[Land-Grant Colleges]]"
   - "[[Science, The Endless Frontier 1945]]"
@@ -117,6 +118,7 @@ related_facts:
   - "[[National Semiconductor Technology Center]]"
   - "[[University Alliance of the Silk Road]]"
   - "[[Double First-Class Initiative]]"
+  - "[[University of Berlin]]"
 related_arguments:
   - "[[Argument_Atkinson_2008_TIS]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
@@ -138,6 +140,7 @@ related_arguments:
   - "[[Argument_Yang_2017_MUE]]"
   - "[[Argument_NIST_2023_NSTC]]"
   - "[[Argument_Ren_2026_EDR]]"
+  - "[[Argument_Pang_2026_EDR]]"
 related_theories:
   - "[[Systems of Innovation]]"
   - "[[Pool of Knowledge]]"
@@ -431,4 +434,4 @@ updated: 2026-12-21
 > - [[Argument_Maassen_Stensaker_2019_HEQ|Maassen and Stensaker (2019)]] — 追踪 5 所欧洲公立旗舰研究型大学治理转型，揭示纵向科层强化与行政专门化如何与基层教学科研活动发生横向脱钩，提炼脱钩型[[Tullock's Bureaucracy Theory|官僚制理论]]模型（pp. 465–466）。
 > - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 以强基计划首批 36 所试点研究型大学为[[Natural Experiment|准自然实验]]，证实研究型大学通过校地协同及研发经费外溢显著提升省级教育科技人才一体化水平。
 > - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出高水平研究型大学作为[[Innovation-Driven Science-Technology Support System|创新牵引科技支撑体系]]的创新策源网络核心，从松散学术共同体转型为有组织创新策源地。
-> - [[Argument_Pang_2026_EDR|庞加欣 (2026)]] — 追溯1810年柏林大学研究型大学范式在知识生产制度化中的角色，并界定少数顶尖研究型大学节点与涵盖全学段的现代世界重要教育中心整体实力之间的边界。
+> - [[Argument_Pang_2026_EDR|庞加欣 (2026)]] — 追溯1810年[[University of Berlin|柏林大学]]研究型大学范式在知识生产制度化中的角色，并界定少数顶尖研究型大学节点与涵盖全学段的现代[[Important World Education Center|世界重要教育中心]]整体实力之间的边界。

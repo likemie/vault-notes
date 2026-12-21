@@ -9,7 +9,7 @@ subtype: organization
 region: eu
 fact_region: "eu"
 fact_kind: "organization"
-fact_related_count: 42
+fact_related_count: 43
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -64,6 +64,7 @@ related_facts:
   - "[[Mediterranean Society of Comparative Education]]"
   - "[[EU]]"
   - "[[European Qualifications Framework]]"
+  - "[[University of Berlin]]"
   - "[[European Education]]"
   - "[[OECD]]"
   - "[[Bologna Process]]"
@@ -71,7 +72,7 @@ related_facts:
 confidence: high
 status: active
 created: '2026-09-29'
-updated: 2026-12-13
+updated: 2026-12-21
 ---
 
 > [!claim] 核心定位
@@ -113,7 +114,7 @@ updated: 2026-12-13
 > [!finding-cards] 核心业务与学术产出矩阵
 > - **两年一度的 CESE 跨国学术双年会（Biennial Conferences）** 学会旗舰交流平台，历届主题紧密呼应时代脉搏（如综合中学改革、[[Positivism|实证主义]]争论、全球化挑战与欧洲维度）。
 > - **旗舰学会出版物与会议文集** 历届年会精选会议文集（如 1994 哥本哈根、2006 格拉纳达文集）构成欧洲比较教育[[Knowledge Production|知识生产]]与理论演进的重要[[Document|文献]]档案（[[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 98–99]]）。
-> - **欧洲大学比较教育教席建制孵化** 学会骨干在伦敦大学 IOE、汉堡大学、海德堡大学、波鸿鲁尔大学与柏林洪堡大学等校推动设立独立研究中心与讲席，推进[[Disciplinary Institutionalization|学科制度化]]。
+> - **欧洲大学比较教育教席建制孵化** 学会骨干在伦敦大学 IOE、汉堡大学、海德堡大学、波鸿鲁尔大学与[[University of Berlin|柏林洪堡大学]]等校推动设立独立研究中心与讲席，推进[[Disciplinary Institutionalization|学科制度化]]。
 > - **跨国政策咨询与重大比较项目论证** 为西德马普所罗宾逊主持的《社会进程中的学校改革》以及[[Edmund King|埃德蒙·金]]的西欧后义务教育项目等跨国比较课题提供学术网络支撑。
 
 > [!citation-card] 欧洲比较教育学会初期宪章宗旨（1961 年）

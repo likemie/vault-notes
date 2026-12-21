@@ -10,10 +10,10 @@ aliases:
 summary: "由罗伊·罗斯韦尔与沃尔特·泽格费尔德（Rothwell & Zegveld）提出的创新政策工具三分框架，按作用机制将政府创新干预划分为直接提供要素的供给型、拉动应用市场的需求型与优化制度生态的环境型三类工具。"
 type: concept
 domain: "science-policy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/innovation-policy
   - policy/policy-instruments

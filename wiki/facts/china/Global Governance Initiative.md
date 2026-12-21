@@ -8,7 +8,7 @@ subtype: policy
 region: "china"
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 0
+fact_related_count: 4
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -18,13 +18,17 @@ tags:
   - theme/global-governance
   - region/china
   - region/global
-related_concepts: []
+related_concepts:
+  - "[[Education for International Understanding]]"
+  - "[[Community of Shared Future for Mankind]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[Global Civilization Initiative]]"
+related_arguments:
+  - "[[Argument_Zhang_2026_EDR]]"
 confidence: medium
 status: draft
 created: 2026-12-21
@@ -37,7 +41,7 @@ updated: 2026-12-21
 > - **发布时间 / 发布主体** 2025 年 9 月 1 日，习近平总书记在“上海合作组织+”会议上提出。
 > - **适用地区 / 对象** 面向国际社会与全球治理体系变革，在教育领域为中国[[Education for International Understanding|国际理解教育]]提供重要议题模块。
 > - **问题背景** 针对全球治理赤字加剧、冷战思维与单边主义抬头以及国际秩序深刻重构的时代挑战。
-> - **制度位置** 与全球发展倡议、全球安全倡议和[[Global Civilization Initiative|全球文明倡议]]并行支撑，标志着覆盖发展、安全、文明、治理四大维度的“四大全球倡议”战略框架正式形成，共同引领构建[[Community of Shared Future for Mankind|人类命运共同体]]。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
+> - **制度位置** 与全球发展倡议、全球安全倡议和[[Global Civilization Initiative|全球文明倡议]]并行支撑，标志着覆盖发展、安全、文明、治理四大维度的四大全球倡议战略框架正式形成，共同引领构建[[Community of Shared Future for Mankind|人类命运共同体]]。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
 

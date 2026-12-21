@@ -8,7 +8,7 @@ aliases:
 summary: "新兴知识领域通过确立学术研究范式、建立大学独立系所学位项目、获得外部公共经费持续支持并形成专业共同体的社会历史过程；二战后美国联邦国防研发资助直接催化了计算机科学等新兴技术领域的系所确立，冷战地缘博弈与防务资助亦深刻重塑了比较教育等社会科学的建制轨迹与地理重心。"
 type: concept
 domain: "higher-education"
-related_count: 38
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -53,6 +53,7 @@ related_persons:
   - "[[Benedict Anderson]]"
   - "[[Iveta Silova]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[Comparative and International Education Society]]"
   - "[[National Defense Education Act of 1958]]"
   - "[[European Education]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 
 ---
@@ -138,7 +139,7 @@ updated: 2026-12-16
 > **历史学学科建制对革命断裂的收编功能** 探讨 19 世纪初现代研究型大学设立历史学专业教席如何将剧烈的政治断裂降温并纳入连续的历史长河。
 
 > [!claim] Anderson, B.
-> **大学历史系教席对革命断裂的[[Serialization|序列化]]编码** 19 世纪初柏林大学与拿破仑索邦大学创设首批历史学专业教席，标志着历史学由启蒙时期的业余爱好建制化为现代大学正规学术学科。在齐一空洞时间确立的背景下，历史学学科建制化将法国大革命带来的绝对时间断裂，重新编入以公元纪年为基准的连续历史长河中，使革命断裂转化为可供后世借鉴的历史先例与国家传记材料。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, p. 198)]]
+> **大学历史系教席对革命断裂的[[Serialization|序列化]]编码** 19 世纪初[[University of Berlin|柏林大学]]与拿破仑索邦大学创设首批历史学专业教席，标志着历史学由启蒙时期的业余爱好建制化为现代大学正规学术学科。在齐一空洞时间确立的背景下，历史学学科建制化将法国大革命带来的绝对时间断裂，重新编入以公元纪年为基准的连续历史长河中，使革命断裂转化为可供后世借鉴的历史先例与国家传记材料。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, p. 198)]]
 
 ---
 

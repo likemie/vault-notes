@@ -4545,7 +4545,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/facts/germany/University of Berlin.md"
       ],
       "title": "European universities from the Enlightenment to 1914"
     },
@@ -25154,7 +25155,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Computers in Human Behavior Reports/Argument_Liu_2026_CHBR.md"
+        "wiki/arguments/journal-articles/Computers in Human Behavior Reports/Argument_Liu_2026_CHBR.md",
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
       ],
       "title": ""
     },
@@ -33820,6 +33822,14 @@
         "wiki/arguments/journal-articles/Maneto The Temple University Multi-Disciplinary Undergraduate Research Journal/Argument_Ryabyy_2024_Maneto.md"
       ],
       "title": ""
+    },
+    "Dempere et al., 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "The impact of innovation on economic growth, foreign direct investment, and self-employment: a global perspective"
     },
     "Demski, 2017": {
       "doi": "",
@@ -46228,14 +46238,6 @@
       ],
       "title": ""
     },
-    "Fritz Sager, 2009": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
-      ],
-      "title": ""
-    },
     "Fritz Scharpf, 1997": {
       "doi": "",
       "isbn": "",
@@ -54240,7 +54242,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/facts/asia/House of Wisdom.md"
       ],
       "title": "Greek thought, Arabic culture: The Graeco-Arabic translation movement in Baghdad and early 'Abbasid society (2nd-4th/8th-10th centuries)"
     },
@@ -59539,6 +59542,14 @@
         "wiki/concepts/political-economy-geopolitics/Institutional Layering.md"
       ],
       "title": ""
+    },
+    "Herstad et al., 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "National innovation policy and global open innovation: exploring balances, tradeoffs and complementarities"
     },
     "Herzog, 1960": {
       "doi": "",
@@ -74442,6 +74453,14 @@
       "seen_in": [],
       "title": "A study of the longitudinal effects of all-day kindergarten attendance on achievement"
     },
+    "Kopala et al., 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "The co-evolution of India's policy on science, technology, and innovation with university education: the need for innovation in higher educational institutions"
+    },
     "Kopelman-Rubin, 2020": {
       "datasets": [
         "eef:social-and-emotional-learning"
@@ -76259,7 +76278,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/facts/india/Nalanda Mahavihara.md"
       ],
       "title": "The ancient Nālandā Mahāvihāra: The beginning of institutional education"
     },
@@ -85740,6 +85760,14 @@
       ],
       "title": ""
     },
+    "Maier & Haustein, 1980": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "Innovation, efficiency cycle, and strategy implications"
+    },
     "Maier et al., 1957": {
       "doi": "",
       "isbn": "",
@@ -92631,7 +92659,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/facts/france/Ferry Laws.md"
       ],
       "title": "Les grands principes du système éducatif"
     },
@@ -114993,7 +115022,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
       ],
-      "title": ""
+      "title": "An assessment of government innovation policies"
     },
     "Rothwell et al., 1974": {
       "doi": "",
@@ -116731,6 +116760,14 @@
       ],
       "title": ""
     },
+    "Sager, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "Governance and coercion"
+    },
     "Sagor, 2005": {
       "doi": "",
       "isbn": "",
@@ -117334,6 +117371,14 @@
         "wiki/persons/us/Joel Samoff.md"
       ],
       "title": "Institutionalising international influence"
+    },
+    "Samoilikova, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "Financial policy of innovation development providing: the impact formalization"
     },
     "Sampat & Ziedonis, 2004": {
       "doi": "",
@@ -146436,6 +146481,14 @@
       "seen_in": [],
       "title": "The effectiveness of formative assessment for enhancing reading achievement in K-12 classrooms: A meta-analysis."
     },
+    "Xue & Li, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "Cultivating high-level innovative talents by integration of science and education in China: a strategic policy perspective"
+    },
     "Y. Goodman, 1989": {
       "doi": "",
       "isbn": "",
@@ -148002,6 +148055,14 @@
         "wiki/concepts/instruction-pedagogy/Socratic Dialogue.md"
       ],
       "title": ""
+    },
+    "Zagami et al., 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "Creating future ready information technology policy for national education systems"
     },
     "Zagzebski, 1996": {
       "doi": "",
@@ -150368,6 +150429,38 @@
       "seen_in": [],
       "title": "Comparing the Effects of Different Book Reading Techniques on Young Children’s Language Development"
     },
+    "“中华人民共和国第一届全国人民代表大会第一次会议政府工作报告”, 1954": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "中华人民共和国第一届全国人民代表大会第一次会议政府工作报告"
+    },
+    "“习近平在中共中央政治局第五次集体学习时强调”, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "习近平在中共中央政治局第五次集体学习时强调：加快建设教育强国 为中华民族伟大复兴提供有力支撑"
+    },
+    "“周恩来总理的政府工作报告”, 1965": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "周恩来总理的政府工作报告：在第三届全国人民代表大会第一次会议上"
+    },
+    "《中国共产党历次代表大会数据库》, n.d.": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "中国共产党历次代表大会数据库"
+    },
     "万芮, 2024": {
       "doi": "",
       "isbn": "",
@@ -150437,31 +150530,41 @@
     "中共中央马克思恩格斯列宁斯大林著作编译局, 2012": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
       "title": "马克思恩格斯选集：第4卷"
     },
     "中华人民共和国中央人民政府, 2024a": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
       "title": "中国共产党第二十届中央委员会第三次全体会议公报"
     },
     "中华人民共和国中央人民政府, 2024b": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
       "title": "“数”说2023年全国教育事业发展"
     },
     "中华人民共和国国务院新闻办公室, 2023a": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
       "title": "携手构建人类命运共同体：中国的倡议与行动"
     },
     "中华人民共和国国务院新闻办公室, 2023b": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
       "title": "共建“一带一路”：构建人类命运共同体的重大实践"
     },
     "中国北京, 2016": {
@@ -150475,7 +150578,9 @@
     "中国工程院“创新人才”项目组, 2010": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
       "title": "走向创新：创新型工程科技人才培养研究"
     },
     "临床医疗, 2025": {
@@ -150629,7 +150734,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
       ],
-      "title": ""
+      "title": "建国70年中国科技人才政策演变与发展"
     },
     "五项原则, 1992": {
       "doi": "",
@@ -150865,6 +150970,14 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
       "title": ""
+    },
+    "侯万军等, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "强化科技创新体系性改革 推进高水平科技自立自强: 第二届“科教发展季谈会”专家观点摘编"
     },
     "侯怀银和王钰捷, 2023": {
       "doi": "",
@@ -151577,6 +151690,14 @@
       ],
       "title": "论培养“创新人”"
     },
+    "吴彬, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "教育、科技、人才一体化发展的路径探索"
+    },
     "吴梅红, 2024": {
       "doi": "",
       "isbn": "",
@@ -151876,6 +151997,14 @@
       ],
       "title": ""
     },
+    "唐兴霖和雷李念慈, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "基于政策文本的数字平台治理工具配置逻辑研究"
+    },
     "商润泽和刘宝存, 2024": {
       "doi": "",
       "isbn": "",
@@ -151901,7 +152030,9 @@
     "国家知识产权局战略规划司和国家知识产权局知识产权发展研究中心, 2022": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
       "title": "2022年中国专利调查报告"
     },
     "国际关系与批判学者, 2023": {
@@ -152151,6 +152282,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
       ],
       "title": "教育、科技、人才一体化：理论逻辑与测度体系"
+    },
+    "孟庆峰等, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "教育、科技、人才一体布局与科学基金发展战略"
     },
     "孟照海, 2024": {
       "doi": "",
@@ -152433,6 +152572,14 @@
       ],
       "title": ""
     },
+    "平霰和危怀安, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "科技创新政策变迁研究: 特征、面向与反思: 一项系统性文献综述"
+    },
     "庄子, 2007": {
       "doi": "",
       "isbn": "",
@@ -152696,6 +152843,14 @@
       ],
       "title": "论作为教学方法论的学科实践"
     },
+    "张芳等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "技术积累、政策协同与技术融合"
+    },
     "张菀洺等, 2024": {
       "doi": "",
       "isbn": "",
@@ -152840,7 +152995,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/facts/china/Taixue.md"
       ],
       "title": "西汉立太学的过程与时间：兼及汉武帝太初以前的年代问题"
     },
@@ -153354,6 +153510,14 @@
       ],
       "title": ""
     },
+    "景安磊, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "完善高校科研评价和人才激励体系"
+    },
     "景安磊等, 2024": {
       "doi": "",
       "isbn": "",
@@ -153653,6 +153817,14 @@
       ],
       "title": ""
     },
+    "李美仪等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "以政策动态取向一致性推动教育科技人才的一体发展"
+    },
     "李英明, 2004": {
       "doi": "",
       "isbn": "",
@@ -153869,7 +154041,9 @@
     "核心素养研究课题组, 2016": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
       "title": "中国学生发展核心素养"
     },
     "格拉斯与史密斯, 1979": {
@@ -154001,6 +154175,14 @@
       ],
       "title": "有组织科研——历史演进与理论逻辑"
     },
+    "段忠贤, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "自主创新政策的供给特征:一种三维量化分析视角"
+    },
     "段易含和刘桂芝, 2024": {
       "doi": "",
       "isbn": "",
@@ -154065,6 +154247,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md"
       ],
       "title": "中国经济发展模式演进与前景展望"
+    },
+    "江郁和周建中, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "教育科技人才一体化发展评价指标体系构建: 基于共生理论视角"
     },
     "汤普森等, 2018": {
       "doi": "",
@@ -154138,6 +154328,14 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Zhou_2024_CE.md"
       ],
       "title": ""
+    },
+    "沈黎勇等, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "“教育—科技—人才”一体驱动区域产业发展: 密歇根大学“安娜堡模式”的探索与启示"
     },
     "法学博士, 1992": {
       "doi": "",
@@ -154424,6 +154622,14 @@
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch02.md"
       ],
       "title": ""
+    },
+    "王勇和王蒲生, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "产学研结合“旋转门”机制"
     },
     "王卫东, 2019": {
       "doi": "",
@@ -155048,7 +155254,9 @@
     "联合国教科文组织, 2022": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
       "title": "一起重新构想我们的未来：为教育打造新的社会契约"
     },
     "聚焦哈蒂, 2009": {
@@ -155181,6 +155389,22 @@
       ],
       "title": "数据资产促进了中国企业人力资本水平提升吗——基于文本分析法的经验证据"
     },
+    "苗宏慧等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "基于BERTopic的科技人才政策文本主题识别与量化分析: 以东北三省为例"
+    },
+    "苗阳等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "浙江省教育、科技、人才一体化改革的机制、成效与深化路径"
+    },
     "范德海登, 2011": {
       "doi": "",
       "isbn": "",
@@ -155188,6 +155412,14 @@
         "wiki/theories/political-economy-geopolitics/Theory of Gradual Institutional Change.md"
       ],
       "title": ""
+    },
+    "范柏乃等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "我国数字经济安全法律供给的三维分析、动态演进及基本特征"
     },
     "范源源和李建军, 2023": {
       "doi": "",
@@ -155379,6 +155611,14 @@
       ],
       "title": "中国式现代化进程中教育、科技、人才的集成功能探析"
     },
+    "裴哲, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "教育科技人才体制机制一体改革: 国际经验与中国探索"
+    },
     "褚宏启, 2024": {
       "doi": "",
       "isbn": "",
@@ -155516,6 +155756,14 @@
         "wiki/arguments/journal-articles/International and Comparative Education/Argument_Zhuo_2026_ICE.md"
       ],
       "title": ""
+    },
+    "豪利特和拉米什, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "公共政策研究：政策循环与政策子系统"
     },
     "贝尔纳, 2023": {
       "doi": "",
@@ -156071,6 +156319,14 @@
       ],
       "title": "领导人注意力变动机制探究——基于毛泽东年谱中2614段批示的研究"
     },
+    "陈振明, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "公共政策分析"
+    },
     "陈振明, 2017": {
       "doi": "",
       "isbn": "",
@@ -156149,7 +156405,9 @@
     "陕西省博物馆教育联盟和陕西历史博物馆, 2025": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
       "title": "省博物馆教育联盟走进马来西亚云课堂"
     },
     "雷云和文香兰, 2025": {

@@ -8,7 +8,7 @@ aliases:
 summary: "黑格尔美学中把历史世界观演变与艺术表达形式绑定的核心分类框架，按象征型、古典型与浪漫型三阶段展开，并与艺术门类的物质性递减序列平行对应。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -28,16 +28,17 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Vittorio Hösle]]"
   - "[[Christian Hermann Weisse]]"
+  - "[[Vittorio Hösle]]"
 related_facts:
   - "[[Quarrel of the Ancients and the Moderns]]"
+  - "[[University of Berlin]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -88,9 +89,9 @@ updated: 2026-12-20
 ---
 
 > [!dev-timeline] 概念演变
-> - **1818–1829 — 柏林美学讲演确立双轴体系** [[Georg Wilhelm Friedrich Hegel|黑格尔]]在柏林大学讲授美学，构建象征型、古典型与浪漫型三大艺术形式与门类物质性递减的平行双轴体系。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 97–101)]]
+> - **1818–1829 — 柏林美学讲演确立双轴体系** [[Georg Wilhelm Friedrich Hegel|黑格尔]]在[[University of Berlin|柏林大学]]讲授美学，构建象征型、古典型与浪漫型三大艺术形式与门类物质性递减的平行双轴体系。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 97–101)]]
 > - **1830 年代 — 黑格尔学派的三段式修正** [[Christian Hermann Weisse|魏塞]]（Christian Hermann Weisse）等学者对三段式展开修正，质疑巅峰置于古典时期的退化论偏向。
-> - **1987 — 赫斯勒的门类与分期重构** [[Vittorio Hösle|赫斯勒]]（Vittorio Hösle）系统批判黑格尔三形态对 15 世纪后艺术的忽略与门类归并的牵强，提出以主体间性重组门类。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 99, 101)]]
+> - **1987 — [[Vittorio Hösle|赫斯勒]]的门类与分期重构** [[Vittorio Hösle|赫斯勒]]（Vittorio Hösle）系统批判黑格尔三形态对 15 世纪后艺术的忽略与门类归并的牵强，提出以主体间性重组门类。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 99, 101)]]
 
 ---
 

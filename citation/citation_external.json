@@ -7685,6 +7685,8 @@
     "Demirtas-Zorbaz et al., 2021": "Demirtas-Zorbaz et al., 2021",
     "Democracy & Education (1916)": "Democracy & Education, 1916",
     "Democracy & Education, 1916": "Democracy & Education, 1916",
+    "Dempere et al. (2023)": "Dempere et al., 2023",
+    "Dempere et al., 2023": "Dempere et al., 2023",
     "Demski (2017)": "Demski, 2017",
     "Demski (2018)": "Demski, 2018",
     "Demski, 2017": "Demski, 2017",
@@ -10515,8 +10517,6 @@
     "Friso-van den Bos et al., 2013": "Friso-van den Bos et al., 2013",
     "Frith & Brooks (2013)": "Frith & Brooks, 2013",
     "Frith & Brooks, 2013": "Frith & Brooks, 2013",
-    "Fritz Sager (2009)": "Fritz Sager, 2009",
-    "Fritz Sager, 2009": "Fritz Sager, 2009",
     "Fritz Scharpf (1997)": "Fritz Scharpf, 1997",
     "Fritz Scharpf, 1997": "Fritz Scharpf, 1997",
     "Froeschle (2007)": "Froeschle, 2007",
@@ -13506,6 +13506,8 @@
     "Herrmann, 2010": "Herrmann, 2010",
     "Herson (1961)": "Herson, 1961",
     "Herson, 1961": "Herson, 1961",
+    "Herstad et al. (2010)": "Herstad et al., 2010",
+    "Herstad et al., 2010": "Herstad et al., 2010",
     "Herzog (1960)": "Herzog, 1960",
     "Herzog, 1960": "Herzog, 1960",
     "Heslop (2019)": "Heslop, 2019",
@@ -16922,6 +16924,8 @@
     "Kooperation International, 2017": "Kooperation International, 2017",
     "Koopsman (1991)": "Koopsman, 1991",
     "Koopsman, 1991": "Koopsman, 1991",
+    "Kopala et al. (2023)": "Kopala et al., 2023",
+    "Kopala et al., 2023": "Kopala et al., 2023",
     "Kopelman-Rubin (2020)": "Kopelman-Rubin, 2020",
     "Kopelman-Rubin, 2020": "Kopelman-Rubin, 2020",
     "Koponen (2018)": "Koponen, 2018",
@@ -19488,6 +19492,8 @@
     "Mahoney (2023)": "Mahoney, 2023",
     "Mahoney, 2000": "Mahoney, 2000",
     "Mahoney, 2023": "Mahoney, 2023",
+    "Maier & Haustein (1980)": "Maier & Haustein, 1980",
+    "Maier & Haustein, 1980": "Maier & Haustein, 1980",
     "Maier (1997)": "Maier, 1997",
     "Maier et al. (1957)": "Maier et al., 1957",
     "Maier et al., 1957": "Maier et al., 1957",
@@ -26547,6 +26553,8 @@
     "Safawi & Akay, 2022": "Safawi & Akay, 2022",
     "Sagasti (1976)": "Sagasti, 1976",
     "Sagasti, 1976": "Sagasti, 1976",
+    "Sager (2009)": "Sager, 2009",
+    "Sager, 2009": "Sager, 2009",
     "Sagor (2005)": "Sagor, 2005",
     "Sagor, 2005": "Sagor, 2005",
     "Saguin (2022)": "Saguin, 2022",
@@ -26686,6 +26694,8 @@
     "Samoff, 1990": "Samoff, 1990",
     "Samoff, 1992": "Samoff, 1992",
     "Samoff, 1999": "Samoff, 1999",
+    "Samoilikova (2020)": "Samoilikova, 2020",
+    "Samoilikova, 2020": "Samoilikova, 2020",
     "Sampat & Ziedonis (2004)": "Sampat & Ziedonis, 2004",
     "Sampat & Ziedonis, 2004": "Sampat & Ziedonis, 2004",
     "Samritin et al. (2023)": "Samritin et al., 2023",
@@ -33316,6 +33326,8 @@
     "Xu, 2025": "Xu, 2025",
     "Xuan et al. (2022)": "Xuan et al., 2022",
     "Xuan et al., 2022": "Xuan et al., 2022",
+    "Xue & Li (2022)": "Xue & Li, 2022",
+    "Xue & Li, 2022": "Xue & Li, 2022",
     "Y. Goodman (1989)": "Y. Goodman, 1989",
     "Y. Goodman, 1989": "Y. Goodman, 1989",
     "Yaakub & Finch (2001)": "Yaakub & Finch, 2001",
@@ -33675,6 +33687,8 @@
     "Zach, 2015": "Zach, 2015",
     "Zacharia et al. (2015)": "Zacharia et al., 2015",
     "Zacharia et al., 2015": "Zacharia et al., 2015",
+    "Zagami et al. (2018)": "Zagami et al., 2018",
+    "Zagami et al., 2018": "Zagami et al., 2018",
     "Zagzebski (1996)": "Zagzebski, 1996",
     "Zagzebski, 1996": "Zagzebski, 1996",
     "Zahariadis (2003)": "Zahariadis, 2003",
@@ -34227,6 +34241,14 @@
     "Üzüm & Özbek, 2023": "Üzüm & Özbek, 2023",
     "Şimşek (2021)": "Şimşek, 2021",
     "Şimşek, 2021": "Şimşek, 2021",
+    "“中华人民共和国第一届全国人民代表大会第一次会议政府工作报告” (1954)": "“中华人民共和国第一届全国人民代表大会第一次会议政府工作报告”, 1954",
+    "“中华人民共和国第一届全国人民代表大会第一次会议政府工作报告”, 1954": "“中华人民共和国第一届全国人民代表大会第一次会议政府工作报告”, 1954",
+    "“习近平在中共中央政治局第五次集体学习时强调” (2023)": "“习近平在中共中央政治局第五次集体学习时强调”, 2023",
+    "“习近平在中共中央政治局第五次集体学习时强调”, 2023": "“习近平在中共中央政治局第五次集体学习时强调”, 2023",
+    "“周恩来总理的政府工作报告” (1965)": "“周恩来总理的政府工作报告”, 1965",
+    "“周恩来总理的政府工作报告”, 1965": "“周恩来总理的政府工作报告”, 1965",
+    "《中国共产党历次代表大会数据库》 (n.d.)": "《中国共产党历次代表大会数据库》, n.d.",
+    "《中国共产党历次代表大会数据库》, n.d.": "《中国共产党历次代表大会数据库》, n.d.",
     "万芮 (2024)": "万芮, 2024",
     "万芮, 2024": "万芮, 2024",
     "万长松和程磊 (2022)": "万长松和程磊, 2022",
@@ -34355,6 +34377,8 @@
     "佩蒂, 2009": "佩蒂, 2009",
     "依托 (1986)": "依托, 1986",
     "依托, 1986": "依托, 1986",
+    "侯万军等 (2024)": "侯万军等, 2024",
+    "侯万军等, 2024": "侯万军等, 2024",
     "侯怀银和王钰捷 (2023)": "侯怀银和王钰捷, 2023",
     "侯怀银和王钰捷, 2023": "侯怀银和王钰捷, 2023",
     "侯纯光等 (2025)": "侯纯光等, 2025",
@@ -34521,6 +34545,8 @@
     "吴宇川等, 2024": "吴宇川等, 2024",
     "吴康宁 (2022)": "吴康宁, 2022",
     "吴康宁, 2022": "吴康宁, 2022",
+    "吴彬 (2024)": "吴彬, 2024",
+    "吴彬, 2024": "吴彬, 2024",
     "吴梅红 (2024)": "吴梅红, 2024",
     "吴梅红, 2024": "吴梅红, 2024",
     "吴玲 (2018)": "吴玲, 2018",
@@ -34593,6 +34619,8 @@
     "哲学学士, 1951": "哲学学士, 1951",
     "哲学硕士与博士 (1955)": "哲学硕士与博士, 1955",
     "哲学硕士与博士, 1955": "哲学硕士与博士, 1955",
+    "唐兴霖和雷李念慈 (2023)": "唐兴霖和雷李念慈, 2023",
+    "唐兴霖和雷李念慈, 2023": "唐兴霖和雷李念慈, 2023",
     "商润泽和刘宝存 (2024)": "商润泽和刘宝存, 2024",
     "商润泽和刘宝存, 2024": "商润泽和刘宝存, 2024",
     "喻聪舟和温恒福 (2025)": "喻聪舟和温恒福, 2025",
@@ -34663,6 +34691,8 @@
     "孙锐, 2025": "孙锐, 2025",
     "孙雨洁等 (2025)": "孙雨洁等, 2025",
     "孙雨洁等, 2025": "孙雨洁等, 2025",
+    "孟庆峰等 (2024)": "孟庆峰等, 2024",
+    "孟庆峰等, 2024": "孟庆峰等, 2024",
     "孟照海 (2024)": "孟照海, 2024",
     "孟照海, 2024": "孟照海, 2024",
     "学生用书 (2003)": "学生用书, 2003",
@@ -34735,6 +34765,8 @@
     "帕维特, 1984": "帕维特, 1984",
     "平克 (2011)": "平克, 2011",
     "平克, 2011": "平克, 2011",
+    "平霰和危怀安 (2024)": "平霰和危怀安, 2024",
+    "平霰和危怀安, 2024": "平霰和危怀安, 2024",
     "庄子 (2007)": "庄子, 2007",
     "庄子, 2007": "庄子, 2007",
     "庄小凤和倪志刚 (2018)": "庄小凤和倪志刚, 2018",
@@ -34799,6 +34831,8 @@
     "张瑾和万劲波, 2024": "张瑾和万劲波, 2024",
     "张良和安桂清 (2025)": "张良和安桂清, 2025",
     "张良和安桂清, 2025": "张良和安桂清, 2025",
+    "张芳等 (2025)": "张芳等, 2025",
+    "张芳等, 2025": "张芳等, 2025",
     "张菀洺等 (2024)": "张菀洺等, 2024",
     "张菀洺等, 2024": "张菀洺等, 2024",
     "强世功 (2010)": "强世功, 2010",
@@ -34964,6 +34998,8 @@
     "普勒茨, 2022": "普勒茨, 2022",
     "普渡大学 (2016)": "普渡大学, 2016",
     "普渡大学, 2016": "普渡大学, 2016",
+    "景安磊 (2022)": "景安磊, 2022",
+    "景安磊, 2022": "景安磊, 2022",
     "景安磊等 (2024)": "景安磊等, 2024",
     "景安磊等, 2024": "景安磊等, 2024",
     "曲永义 (2025)": "曲永义, 2025",
@@ -35038,6 +35074,8 @@
     "李立国等, 2022": "李立国等, 2022",
     "李等 (2025)": "李等, 2025",
     "李等, 2025": "李等, 2025",
+    "李美仪等 (2025)": "李美仪等, 2025",
+    "李美仪等, 2025": "李美仪等, 2025",
     "李英明 (2004)": "李英明, 2004",
     "李英明, 2004": "李英明, 2004",
     "李路路 (2002)": "李路路, 2002",
@@ -35124,6 +35162,8 @@
     "欧盟, 2009": "欧盟, 2009",
     "武圣博等 (2025)": "武圣博等, 2025",
     "武圣博等, 2025": "武圣博等, 2025",
+    "段忠贤 (2017)": "段忠贤, 2017",
+    "段忠贤, 2017": "段忠贤, 2017",
     "段易含和刘桂芝 (2024)": "段易含和刘桂芝, 2024",
     "段易含和刘桂芝, 2024": "段易含和刘桂芝, 2024",
     "母版引入与子公司设立 (2014)": "母版引入与子公司设立, 2014",
@@ -35140,6 +35180,8 @@
     "汉斯, 1958": "汉斯, 1958",
     "江小涓等 (2024)": "江小涓等, 2024",
     "江小涓等, 2024": "江小涓等, 2024",
+    "江郁和周建中 (2025)": "江郁和周建中, 2025",
+    "江郁和周建中, 2025": "江郁和周建中, 2025",
     "汤普森等 (2018)": "汤普森等, 2018",
     "汤普森等, 2018": "汤普森等, 2018",
     "汪卫平等 (2020)": "汪卫平等, 2020",
@@ -35158,6 +35200,8 @@
     "沈文钦, 2009": "沈文钦, 2009",
     "沈颐 (1915)": "沈颐, 1915",
     "沈颐, 1915": "沈颐, 1915",
+    "沈黎勇等 (2024)": "沈黎勇等, 2024",
+    "沈黎勇等, 2024": "沈黎勇等, 2024",
     "法学博士 (1992)": "法学博士, 1992",
     "法学博士, 1992": "法学博士, 1992",
     "波恩鲍姆 (2008)": "波恩鲍姆, 2008",
@@ -35228,6 +35272,8 @@
     "王亚楠和孟繁华, 2026": "王亚楠和孟繁华, 2026",
     "王伟宜和刘秀娟 (2016)": "王伟宜和刘秀娟, 2016",
     "王伟宜和刘秀娟, 2016": "王伟宜和刘秀娟, 2016",
+    "王勇和王蒲生 (2015)": "王勇和王蒲生, 2015",
+    "王勇和王蒲生, 2015": "王勇和王蒲生, 2015",
     "王卫东 (2019)": "王卫东, 2019",
     "王卫东, 2019": "王卫东, 2019",
     "王宁 (2002)": "王宁, 2002",
@@ -35416,8 +35462,14 @@
     "苏罗威基, 2005": "苏罗威基, 2005",
     "苑泽明等 (2025)": "苑泽明等, 2025",
     "苑泽明等, 2025": "苑泽明等, 2025",
+    "苗宏慧等 (2025)": "苗宏慧等, 2025",
+    "苗宏慧等, 2025": "苗宏慧等, 2025",
+    "苗阳等 (2025)": "苗阳等, 2025",
+    "苗阳等, 2025": "苗阳等, 2025",
     "范德海登 (2011)": "范德海登, 2011",
     "范德海登, 2011": "范德海登, 2011",
+    "范柏乃等 (2025)": "范柏乃等, 2025",
+    "范柏乃等, 2025": "范柏乃等, 2025",
     "范源源和李建军 (2023)": "范源源和李建军, 2023",
     "范源源和李建军, 2023": "范源源和李建军, 2023",
     "范皑皑 (2013)": "范皑皑, 2013",
@@ -35464,7 +35516,9 @@
     "被马奥尼与希伦 (2009)": "被马奥尼与希伦, 2009",
     "被马奥尼与希伦, 2009": "被马奥尼与希伦, 2009",
     "裴哲 (2023)": "裴哲, 2023",
+    "裴哲 (2024)": "裴哲, 2024",
     "裴哲, 2023": "裴哲, 2023",
+    "裴哲, 2024": "裴哲, 2024",
     "褚宏启 (2024)": "褚宏启, 2024",
     "褚宏启, 2024": "褚宏启, 2024",
     "西蒙 (1982)": "西蒙, 1982",
@@ -35499,6 +35553,8 @@
     "谢爱磊, 2016": "谢爱磊, 2016",
     "谢爱磊和莫家豪 (2025)": "谢爱磊和莫家豪, 2025",
     "谢爱磊和莫家豪, 2025": "谢爱磊和莫家豪, 2025",
+    "豪利特和拉米什 (2006)": "豪利特和拉米什, 2006",
+    "豪利特和拉米什, 2006": "豪利特和拉米什, 2006",
     "贝尔纳 (2023)": "贝尔纳, 2023",
     "贝尔纳, 2023": "贝尔纳, 2023",
     "贝雷迪 (1964)": "贝雷迪, 1964",
@@ -35636,7 +35692,9 @@
     "陈向明, 2000": "陈向明, 2000",
     "陈思丞和孟庆国 (2016)": "陈思丞和孟庆国, 2016",
     "陈思丞和孟庆国, 2016": "陈思丞和孟庆国, 2016",
+    "陈振明 (2003)": "陈振明, 2003",
     "陈振明 (2017)": "陈振明, 2017",
+    "陈振明, 2003": "陈振明, 2003",
     "陈振明, 2017": "陈振明, 2017",
     "陈景华等 (2020)": "陈景华等, 2020",
     "陈景华等, 2020": "陈景华等, 2020",
@@ -43459,7 +43517,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/facts/germany/University of Berlin.md"
       ],
       "title": "European universities from the Enlightenment to 1914"
     },
@@ -78238,7 +78297,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Computers in Human Behavior Reports/Argument_Liu_2026_CHBR.md"
+        "wiki/arguments/journal-articles/Computers in Human Behavior Reports/Argument_Liu_2026_CHBR.md",
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
       ],
       "title": ""
     },
@@ -92872,6 +92932,21 @@
         "wiki/arguments/journal-articles/Maneto The Temple University Multi-Disciplinary Undergraduate Research Journal/Argument_Ryabyy_2024_Maneto.md"
       ],
       "title": ""
+    },
+    "Dempere et al., 2023": {
+      "aliases": [
+        "Dempere et al., 2023",
+        "Dempere et al. (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dempere et al., 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "The impact of innovation on economic growth, foreign direct investment, and self-employment: a global perspective"
     },
     "Demski, 2017": {
       "aliases": [
@@ -113883,21 +113958,6 @@
       ],
       "title": ""
     },
-    "Fritz Sager, 2009": {
-      "aliases": [
-        "Fritz Sager, 2009",
-        "Fritz Sager (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Fritz Sager, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
-      ],
-      "title": ""
-    },
     "Fritz Scharpf, 1997": {
       "aliases": [
         "Fritz Scharpf, 1997",
@@ -127275,7 +127335,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/facts/asia/House of Wisdom.md"
       ],
       "title": "Greek thought, Arabic culture: The Graeco-Arabic translation movement in Baghdad and early 'Abbasid society (2nd-4th/8th-10th centuries)"
     },
@@ -136183,6 +136244,21 @@
         "wiki/concepts/political-economy-geopolitics/Institutional Layering.md"
       ],
       "title": ""
+    },
+    "Herstad et al., 2010": {
+      "aliases": [
+        "Herstad et al., 2010",
+        "Herstad et al. (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Herstad et al., 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "National innovation policy and global open innovation: exploring balances, tradeoffs and complementarities"
     },
     "Herzog, 1960": {
       "aliases": [
@@ -161320,6 +161396,21 @@
       "seen_in": [],
       "title": "A study of the longitudinal effects of all-day kindergarten attendance on achievement"
     },
+    "Kopala et al., 2023": {
+      "aliases": [
+        "Kopala et al., 2023",
+        "Kopala et al. (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kopala et al., 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "The co-evolution of India's policy on science, technology, and innovation with university education: the need for innovation in higher educational institutions"
+    },
     "Kopelman-Rubin, 2020": {
       "aliases": [
         "Kopelman-Rubin, 2020",
@@ -164277,7 +164368,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/facts/india/Nalanda Mahavihara.md"
       ],
       "title": "The ancient Nālandā Mahāvihāra: The beginning of institutional education"
     },
@@ -180059,6 +180151,21 @@
       ],
       "title": ""
     },
+    "Maier & Haustein, 1980": {
+      "aliases": [
+        "Maier & Haustein, 1980",
+        "Maier & Haustein (1980)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Maier & Haustein, 1980"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "Innovation, efficiency cycle, and strategy implications"
+    },
     "Maier et al., 1957": {
       "aliases": [
         "Maier et al., 1957",
@@ -191646,7 +191753,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/facts/france/Ferry Laws.md"
       ],
       "title": "Les grands principes du système éducatif"
     },
@@ -229476,7 +229584,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
       ],
-      "title": ""
+      "title": "An assessment of government innovation policies"
     },
     "Rothwell et al., 1974": {
       "aliases": [
@@ -232512,6 +232620,21 @@
       ],
       "title": ""
     },
+    "Sager, 2009": {
+      "aliases": [
+        "Sager, 2009",
+        "Sager (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sager, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "Governance and coercion"
+    },
     "Sagor, 2005": {
       "aliases": [
         "Sagor, 2005",
@@ -233514,6 +233637,21 @@
         "wiki/persons/us/Joel Samoff.md"
       ],
       "title": "Institutionalising international influence"
+    },
+    "Samoilikova, 2020": {
+      "aliases": [
+        "Samoilikova, 2020",
+        "Samoilikova (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Samoilikova, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "Financial policy of innovation development providing: the impact formalization"
     },
     "Sampat & Ziedonis, 2004": {
       "aliases": [
@@ -282186,6 +282324,21 @@
       "seen_in": [],
       "title": "The effectiveness of formative assessment for enhancing reading achievement in K-12 classrooms: A meta-analysis."
     },
+    "Xue & Li, 2022": {
+      "aliases": [
+        "Xue & Li, 2022",
+        "Xue & Li (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Xue & Li, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "Cultivating high-level innovative talents by integration of science and education in China: a strategic policy perspective"
+    },
     "Y. Goodman, 1989": {
       "aliases": [
         "Y. Goodman, 1989",
@@ -284749,6 +284902,21 @@
         "wiki/concepts/instruction-pedagogy/Socratic Dialogue.md"
       ],
       "title": ""
+    },
+    "Zagami et al., 2018": {
+      "aliases": [
+        "Zagami et al., 2018",
+        "Zagami et al. (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Zagami et al., 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "Creating future ready information technology policy for national education systems"
     },
     "Zagzebski, 1996": {
       "aliases": [
@@ -288598,6 +288766,66 @@
       "seen_in": [],
       "title": "Comparing the Effects of Different Book Reading Techniques on Young Children’s Language Development"
     },
+    "“中华人民共和国第一届全国人民代表大会第一次会议政府工作报告”, 1954": {
+      "aliases": [
+        "“中华人民共和国第一届全国人民代表大会第一次会议政府工作报告”, 1954",
+        "“中华人民共和国第一届全国人民代表大会第一次会议政府工作报告” (1954)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "“中华人民共和国第一届全国人民代表大会第一次会议政府工作报告”, 1954"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "中华人民共和国第一届全国人民代表大会第一次会议政府工作报告"
+    },
+    "“习近平在中共中央政治局第五次集体学习时强调”, 2023": {
+      "aliases": [
+        "“习近平在中共中央政治局第五次集体学习时强调”, 2023",
+        "“习近平在中共中央政治局第五次集体学习时强调” (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "“习近平在中共中央政治局第五次集体学习时强调”, 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "习近平在中共中央政治局第五次集体学习时强调：加快建设教育强国 为中华民族伟大复兴提供有力支撑"
+    },
+    "“周恩来总理的政府工作报告”, 1965": {
+      "aliases": [
+        "“周恩来总理的政府工作报告”, 1965",
+        "“周恩来总理的政府工作报告” (1965)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "“周恩来总理的政府工作报告”, 1965"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "周恩来总理的政府工作报告：在第三届全国人民代表大会第一次会议上"
+    },
+    "《中国共产党历次代表大会数据库》, n.d.": {
+      "aliases": [
+        "《中国共产党历次代表大会数据库》, n.d.",
+        "《中国共产党历次代表大会数据库》 (n.d.)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "《中国共产党历次代表大会数据库》, n.d."
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "中国共产党历次代表大会数据库"
+    },
     "万芮, 2024": {
       "aliases": [
         "万芮, 2024",
@@ -288730,7 +288958,9 @@
         "中共中央马克思恩格斯列宁斯大林著作编译局, 2012"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
       "title": "马克思恩格斯选集：第4卷"
     },
     "中华人民共和国中央人民政府, 2024a": {
@@ -288743,7 +288973,9 @@
         "中华人民共和国中央人民政府, 2024a"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
       "title": "中国共产党第二十届中央委员会第三次全体会议公报"
     },
     "中华人民共和国中央人民政府, 2024b": {
@@ -288756,7 +288988,9 @@
         "中华人民共和国中央人民政府, 2024b"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
       "title": "“数”说2023年全国教育事业发展"
     },
     "中华人民共和国国务院新闻办公室, 2023a": {
@@ -288769,7 +289003,9 @@
         "中华人民共和国国务院新闻办公室, 2023b"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
       "title": "共建“一带一路”：构建人类命运共同体的重大实践"
     },
     "中华人民共和国国务院新闻办公室, 2023b": {
@@ -288782,7 +289018,9 @@
         "中华人民共和国国务院新闻办公室, 2023a"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
       "title": "携手构建人类命运共同体：中国的倡议与行动"
     },
     "中国北京, 2016": {
@@ -288810,7 +289048,9 @@
         "中国工程院“创新人才”项目组, 2010"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
       "title": "走向创新：创新型工程科技人才培养研究"
     },
     "临床医疗, 2025": {
@@ -289097,7 +289337,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
       ],
-      "title": ""
+      "title": "建国70年中国科技人才政策演变与发展"
     },
     "五项原则, 1992": {
       "aliases": [
@@ -289536,6 +289776,21 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
       "title": ""
+    },
+    "侯万军等, 2024": {
+      "aliases": [
+        "侯万军等, 2024",
+        "侯万军等 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "侯万军等, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "强化科技创新体系性改革 推进高水平科技自立自强: 第二届“科教发展季谈会”专家观点摘编"
     },
     "侯怀银和王钰捷, 2023": {
       "aliases": [
@@ -290829,6 +291084,21 @@
       ],
       "title": "论培养“创新人”"
     },
+    "吴彬, 2024": {
+      "aliases": [
+        "吴彬, 2024",
+        "吴彬 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "吴彬, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "教育、科技、人才一体化发展的路径探索"
+    },
     "吴梅红, 2024": {
       "aliases": [
         "吴梅红, 2024",
@@ -291380,6 +291650,21 @@
       ],
       "title": ""
     },
+    "唐兴霖和雷李念慈, 2023": {
+      "aliases": [
+        "唐兴霖和雷李念慈, 2023",
+        "唐兴霖和雷李念慈 (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "唐兴霖和雷李念慈, 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "基于政策文本的数字平台治理工具配置逻辑研究"
+    },
     "商润泽和刘宝存, 2024": {
       "aliases": [
         "商润泽和刘宝存, 2024",
@@ -291433,7 +291718,9 @@
         "国家知识产权局战略规划司和国家知识产权局知识产权发展研究中心, 2022"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
       "title": "2022年中国专利调查报告"
     },
     "国际关系与批判学者, 2023": {
@@ -291900,6 +292187,21 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Liu_2026_EDR.md"
       ],
       "title": "教育、科技、人才一体化：理论逻辑与测度体系"
+    },
+    "孟庆峰等, 2024": {
+      "aliases": [
+        "孟庆峰等, 2024",
+        "孟庆峰等 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "孟庆峰等, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "教育、科技、人才一体布局与科学基金发展战略"
     },
     "孟照海, 2024": {
       "aliases": [
@@ -292420,6 +292722,21 @@
       ],
       "title": ""
     },
+    "平霰和危怀安, 2024": {
+      "aliases": [
+        "平霰和危怀安, 2024",
+        "平霰和危怀安 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "平霰和危怀安, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "科技创新政策变迁研究: 特征、面向与反思: 一项系统性文献综述"
+    },
     "庄子, 2007": {
       "aliases": [
         "庄子, 2007",
@@ -292907,6 +293224,21 @@
       ],
       "title": "论作为教学方法论的学科实践"
     },
+    "张芳等, 2025": {
+      "aliases": [
+        "张芳等, 2025",
+        "张芳等 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "张芳等, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "技术积累、政策协同与技术融合"
+    },
     "张菀洺等, 2024": {
       "aliases": [
         "张菀洺等, 2024",
@@ -293177,7 +293509,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/facts/china/Taixue.md"
       ],
       "title": "西汉立太学的过程与时间：兼及汉武帝太初以前的年代问题"
     },
@@ -294132,6 +294465,21 @@
       ],
       "title": ""
     },
+    "景安磊, 2022": {
+      "aliases": [
+        "景安磊, 2022",
+        "景安磊 (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "景安磊, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "完善高校科研评价和人才激励体系"
+    },
     "景安磊等, 2024": {
       "aliases": [
         "景安磊等, 2024",
@@ -294690,6 +295038,21 @@
       ],
       "title": ""
     },
+    "李美仪等, 2025": {
+      "aliases": [
+        "李美仪等, 2025",
+        "李美仪等 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "李美仪等, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "以政策动态取向一致性推动教育科技人才的一体发展"
+    },
     "李英明, 2004": {
       "aliases": [
         "李英明, 2004",
@@ -295095,7 +295458,9 @@
         "核心素养研究课题组, 2016"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
       "title": "中国学生发展核心素养"
     },
     "格拉斯与史密斯, 1979": {
@@ -295339,6 +295704,21 @@
       ],
       "title": "有组织科研——历史演进与理论逻辑"
     },
+    "段忠贤, 2017": {
+      "aliases": [
+        "段忠贤, 2017",
+        "段忠贤 (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "段忠贤, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "自主创新政策的供给特征:一种三维量化分析视角"
+    },
     "段易含和刘桂芝, 2024": {
       "aliases": [
         "段易含和刘桂芝, 2024",
@@ -295459,6 +295839,21 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md"
       ],
       "title": "中国经济发展模式演进与前景展望"
+    },
+    "江郁和周建中, 2025": {
+      "aliases": [
+        "江郁和周建中, 2025",
+        "江郁和周建中 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "江郁和周建中, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "教育科技人才一体化发展评价指标体系构建: 基于共生理论视角"
     },
     "汤普森等, 2018": {
       "aliases": [
@@ -295595,6 +295990,21 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Zhou_2024_CE.md"
       ],
       "title": ""
+    },
+    "沈黎勇等, 2024": {
+      "aliases": [
+        "沈黎勇等, 2024",
+        "沈黎勇等 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "沈黎勇等, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "“教育—科技—人才”一体驱动区域产业发展: 密歇根大学“安娜堡模式”的探索与启示"
     },
     "法学博士, 1992": {
       "aliases": [
@@ -296126,6 +296536,21 @@
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch02.md"
       ],
       "title": ""
+    },
+    "王勇和王蒲生, 2015": {
+      "aliases": [
+        "王勇和王蒲生, 2015",
+        "王勇和王蒲生 (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "王勇和王蒲生, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "产学研结合“旋转门”机制"
     },
     "王卫东, 2019": {
       "aliases": [
@@ -297289,7 +297714,9 @@
         "联合国教科文组织, 2022"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
       "title": "一起重新构想我们的未来：为教育打造新的社会契约"
     },
     "聚焦哈蒂, 2009": {
@@ -297534,6 +297961,36 @@
       ],
       "title": "数据资产促进了中国企业人力资本水平提升吗——基于文本分析法的经验证据"
     },
+    "苗宏慧等, 2025": {
+      "aliases": [
+        "苗宏慧等, 2025",
+        "苗宏慧等 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "苗宏慧等, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "基于BERTopic的科技人才政策文本主题识别与量化分析: 以东北三省为例"
+    },
+    "苗阳等, 2025": {
+      "aliases": [
+        "苗阳等, 2025",
+        "苗阳等 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "苗阳等, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "浙江省教育、科技、人才一体化改革的机制、成效与深化路径"
+    },
     "范德海登, 2011": {
       "aliases": [
         "范德海登, 2011",
@@ -297548,6 +298005,21 @@
         "wiki/theories/political-economy-geopolitics/Theory of Gradual Institutional Change.md"
       ],
       "title": ""
+    },
+    "范柏乃等, 2025": {
+      "aliases": [
+        "范柏乃等, 2025",
+        "范柏乃等 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "范柏乃等, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "我国数字经济安全法律供给的三维分析、动态演进及基本特征"
     },
     "范源源和李建军, 2023": {
       "aliases": [
@@ -297900,6 +298372,21 @@
       ],
       "title": "中国式现代化进程中教育、科技、人才的集成功能探析"
     },
+    "裴哲, 2024": {
+      "aliases": [
+        "裴哲, 2024",
+        "裴哲 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "裴哲, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "教育科技人才体制机制一体改革: 国际经验与中国探索"
+    },
     "褚宏启, 2024": {
       "aliases": [
         "褚宏启, 2024",
@@ -298156,6 +298643,21 @@
         "wiki/arguments/journal-articles/International and Comparative Education/Argument_Zhuo_2026_ICE.md"
       ],
       "title": ""
+    },
+    "豪利特和拉米什, 2006": {
+      "aliases": [
+        "豪利特和拉米什, 2006",
+        "豪利特和拉米什 (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "豪利特和拉米什, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "公共政策研究：政策循环与政策子系统"
     },
     "贝尔纳, 2023": {
       "aliases": [
@@ -299187,6 +299689,21 @@
       ],
       "title": "领导人注意力变动机制探究——基于毛泽东年谱中2614段批示的研究"
     },
+    "陈振明, 2003": {
+      "aliases": [
+        "陈振明, 2003",
+        "陈振明 (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "陈振明, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": "公共政策分析"
+    },
     "陈振明, 2017": {
       "aliases": [
         "陈振明, 2017",
@@ -299335,7 +299852,9 @@
         "陕西省博物馆教育联盟和陕西历史博物馆, 2025"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
       "title": "省博物馆教育联盟走进马来西亚云课堂"
     },
     "雷云和文香兰, 2025": {

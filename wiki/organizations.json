@@ -1829,6 +1829,15 @@
         "众议院教育和劳工委员会"
       ]
     },
+    "House of Wisdom": {
+      "path": "wiki/facts/asia/House of Wisdom.md",
+      "names": [
+        "House of Wisdom",
+        "智慧宫",
+        "Bayt al-Hikma",
+        "Grand Library of Baghdad"
+      ]
+    },
     "Howard Hughes Medical Institute": {
       "path": "wiki/facts/us/Howard Hughes Medical Institute.md",
       "names": [
@@ -2534,6 +2543,15 @@
         "金属氧化物半导体实现服务平台",
         "多项目晶圆流片服务",
         "Metal Oxide Semiconductor Implementation Service"
+      ]
+    },
+    "Nalanda Mahavihara": {
+      "path": "wiki/facts/india/Nalanda Mahavihara.md",
+      "names": [
+        "Nalanda Mahavihara",
+        "那烂陀寺",
+        "Nalanda",
+        "Ancient Nalanda Mahavihara"
       ]
     },
     "Natcast": {
@@ -3479,6 +3497,15 @@
         "Taiwan Semiconductor Manufacturing Co."
       ]
     },
+    "Taixue": {
+      "path": "wiki/facts/china/Taixue.md",
+      "names": [
+        "Taixue",
+        "太学",
+        "长安太学",
+        "Imperial Academy"
+      ]
+    },
     "Teacher Training Agency": {
       "path": "wiki/facts/uk/Teacher Training Agency.md",
       "names": [
@@ -3739,6 +3766,15 @@
         "University Industry Innovation Network",
         "UIIN",
         "大学产业创新网络"
+      ]
+    },
+    "University of Berlin": {
+      "path": "wiki/facts/germany/University of Berlin.md",
+      "names": [
+        "University of Berlin",
+        "柏林大学",
+        "柏林洪堡大学",
+        "Humboldt University of Berlin"
       ]
     },
     "University of Bologna": {
@@ -4265,6 +4301,11 @@
     "French Ministry of Public Instruction": {
       "seen_in": [
         "wiki/facts/france/Report on the State of Public Instruction in Prussia.md"
+      ]
+    },
+    "French Third Republic": {
+      "seen_in": [
+        "wiki/facts/france/Ferry Laws.md"
       ]
     },
     "Gatsby Charitable Foundation": {

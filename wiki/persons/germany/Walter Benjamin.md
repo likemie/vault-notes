@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 17
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 26
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: 1892
 died: 1940
 lifespan: "1892–1940"
@@ -28,6 +28,11 @@ related_concepts:
   - "[[Messianic Time]]"
   - "[[Nationalism]]"
   - "[[Aura]]"
+  - "[[Aesthetic Shock]]"
+  - "[[Creativity]]"
+  - "[[Cultural Nationalism vs. Political Nationalism]]"
+  - "[[Construct]]"
+  - "[[Paradigm]]"
   - "[[Culture Industry]]"
 related_theories:
   - "[[Critical Theory]]"
@@ -36,39 +41,43 @@ related_methods:
   - "[[Stories as Research Data]]"
 related_instruments: []
 related_persons:
+  - "[[Karl Marx]]"
   - "[[Benedict Anderson]]"
   - "[[Theodor Adorno]]"
   - "[[Jürgen Habermas]]"
   - "[[Erich Auerbach]]"
-related_facts: []
+  - "[[Max Horkheimer]]"
+related_facts:
+  - "[[University of Berlin]]"
+  - "[[The Work of Art in the Age of Its Technological Reproducibility]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
+  - "[[Argument_Hardy_2023_CE]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
   - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Anderson_2016_Verso_Ch09]]"
-  - "[[Argument_Hardy_2023_CE]]"
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国犹太裔哲学家、文学批评家、散文家与翻译家，20 世纪西方马克思主义与法兰克福学派[[Critical Theory|批判理论]]的关键代表人物。
+> - **身份位置** 德国犹太裔哲学家、文学批评家、散文家与翻译家，20 世纪西方[[Karl Marx|马克思]]主义与法兰克福学派[[Critical Theory|批判理论]]的关键代表人物。
 > - **核心角色** 近现代历史哲学与媒介文化研究的重要代表学者，以独创的弥赛亚救赎神学与唯物史观融合视角，批判近代资产阶级启蒙进步主义的线性时间假定。
 > - **代表贡献** 提出[[Homogeneous, Empty Time|齐一而空洞的时间]]与[[Messianic Time|弥赛亚时间]]的经典分野，为[[Benedict Anderson|本尼迪克特·安德森]]解剖现代[[Nationalism|民族主义]]的认知根源提供了关键理论工具；提出机械复制时代[[Aura|灵光]]消逝命题。
 
 > [!citation-card] 本雅明论同质空洞的时间与弥赛亚救赎
-> 历史主义正确地提出了历史的“普遍”图像。它确立了一种方法，其程序是添加式的：调集大量事实来填补空洞而齐一的时间。历史唯物主义则以一种建设性的原则为依据。思考不仅包含观念的流动，也包含观念的停滞。当思考在充满紧张的关系群中突兀止步时，它就赋予这个关系群一种震颤，借此将它凝结为一个单子。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, pp. 24–25)]]
+> 历史主义正确地提出了历史的“普遍”图像。它确立了一种方法，其程序是添加式的：调集大量事实来填补空洞而齐一的时间。历史唯物主义则以一种建设性的原则为依据。思考不仅包含观念的流动，也包含观念的停滞。当思考在充满紧张的关系群中突兀止步时，它就赋予这个关系群一种[[Aesthetic Shock|震颤]]，借此将它凝结为一个单子。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, pp. 24–25)]]
 >
 > *Historicism rightly visualizes an 'eternal' image of the past. It establishes a method which is additive: it musters a mass of data to fill the homogeneous, empty time. Materialist historiography, on the other hand, is based on a constructive principle.*
 
 ---
 
 > [!timeline] 生平与职涯
-> - **1892** 出生于柏林一个富裕的犹太同化家庭，早年投身德国青年运动，后就读于弗莱堡大学、柏林大学与伯尔尼大学，深入研习哲学与德国浪漫派艺术批评。
+> - **1892** 出生于柏林一个富裕的犹太同化家庭，早年投身德国青年运动，后就读于弗莱堡大学、[[University of Berlin|柏林大学]]与伯尔尼大学，深入研习哲学与德国浪漫派艺术批评。
 > - **1925** 向法兰克福大学提交大学任教资格专著《德国悲剧的起源》，因观点深奥未获通过，此后以独立撰稿人身份活跃于魏玛文化界。
 > - **1933** 纳粹上台后流亡法国巴黎，其间在法兰克福社会研究所资助下开展“拱廊街计划”，系统反思19世纪商品拜物教与现代都市空间经验。
 > - **1940** 纳粹占领法国后尝试借道西班牙逃往美洲，在边境小镇波特沃服药自尽。逝世前夕写就绝笔《历史哲学论纲》。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, p. 24)]]
@@ -78,7 +87,7 @@ updated: 2026-12-12
 > [!work-line] 主要著作
 > - **1928 — *Ursprung des deutschen Trauerspiels*（《德国悲剧的起源》）** 系统阐发寓言理论，揭示巴洛克时代将历史感知为衰败与残骸废墟的虚无主义经验。
 > - **1936 — *Der Erzähler*（《讲故事的人》，英译收入 *Illuminations*, 1955/1992）** 阐明口述与生活故事将讲述者的生活经验与手艺印记直接嵌入叙述之中，从而在倾听者身上孕育批判洞察与更新契机（转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023, p. 14]]）。
-> - **1936 — *Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit*（《机械复制时代的艺术作品》）** 剖析现代复制技术对传统艺术[[Aura|灵光]]的消解，论述大众媒介对现代感知方式的革命性改写。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 197–200)]]
+> - **1936 — *[[The Work of Art in the Age of Its Technological Reproducibility|Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit]]*（《机械复制时代的艺术作品》）** 剖析现代复制技术对传统艺术[[Aura|灵光]]的消解，论述大众媒介对现代感知方式的革命性改写。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 197–200)]]
 > - **1940 — *Über den Begriff der Geschichte*（《历史哲学论纲》）** 确立[[Homogeneous, Empty Time|齐一而空洞的时间]]与[[Messianic Time|弥赛亚时间]]之对峙，成为安德森论述民族主义文化根源的直接思想源泉。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, pp. 24–25)]]
 
 ---
@@ -110,7 +119,7 @@ updated: 2026-12-12
 
 > [!influence-path] 影响路径
 > - **理论路径** 成为法兰克福学派批判理论、文化研究与后现代历史哲学的核心源泉，深刻启发了[[Theodor Adorno|阿多诺]]、[[Jürgen Habermas|哈贝马斯]]、德里达与阿甘本。
-> - **民族主义研究路径** 安德森在《[[Imagined Community|想象的共同体]]》中将本雅明剖析的齐一空洞时间创造性转化为解释民族想象成立的关键认知机制，奠定了文化民族主义研究的时间论转向。
+> - **民族主义研究路径** 安德森在《[[Imagined Community|想象的共同体]]》中将本雅明剖析的齐一空洞时间[[Creativity|创造性]]转化为解释民族想象成立的关键认知机制，奠定了[[Cultural Nationalism vs. Political Nationalism|文化民族主义]]研究的时间论转向。
 > - **媒介文化与电影理论路径** 其灵光消逝说与分散感知论成为现代媒介理论、影像批评与城市空间文化的经典出发点。
 > - **教育叙事与数据批判路径** 比较教育研究者将“历史天使”隐喻与《讲故事的人》关于经验传承的哲学洞见结合，剖析标准化数据风暴下个体遭遇被视作“进步”背后的废墟堆积，并依托共写个人故事打破简化量化迷思（Benjamin, 1955/1992, pp. 87, 91, 249；转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023, p. 14]]）。
 
@@ -122,8 +131,8 @@ updated: 2026-12-12
 ---
 
 > [!person-network] 关系网络
-> - **学术对话与理论转化** [[Benedict Anderson|本尼迪克特·安德森]] — 在《想象的共同体》中创造性转化其时间构念，奠定民族主义文化根源的分析范式。
-> - **批判论辩与同行** [[Theodor Adorno|西奥多·阿多诺]] — 围绕灵光消逝是带来大众感知民主化还是沦为文化工业商品操纵展开深度哲学争辩。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 197–200)]]
+> - **学术对话与理论转化** [[Benedict Anderson|本尼迪克特·安德森]] — 在《想象的共同体》中创造性转化其时间[[Construct|构念]]，奠定民族主义文化根源的分析[[Paradigm|范式]]。
+> - **批判论辩与同行** [[Theodor Adorno|西奥多·阿多诺]] — 围绕灵光消逝是带来大众感知民主化还是沦为[[Culture Industry|文化工业]]商品操纵展开深度哲学争辩。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 197–200)]]
 > - **文学解释学参照** [[Erich Auerbach|埃里希·奥尔巴赫]] — 与奥尔巴赫的中世纪图型解释学形成参照，共同支撑安德森对前现代预表时间与现代世俗时间的对比。
 
 ---
@@ -151,7 +160,7 @@ updated: 2026-12-12
 > | [[Homogeneous, Empty Time\|齐一而空洞的时间]] | 概念 | 提出齐一而空洞的时间构念，批判历史主义将时间还原为机械延展的容器。 |
 > | [[Messianic Time\|弥赛亚时间]] | 概念 | 提炼神学弥赛亚时间概念，主张在革命当下打断同质时间流以达致终极救赎。 |
 > | [[Aura\|灵光]] | 概念 | 提出艺术作品灵光在技术复制时代消逝的命题，揭示感知方式的历史可塑性。 |
-> | [[Culture Industry\|文化工业]] | 概念 | 其后灵光电影与分散感知论点成为阿多诺与霍克海默批判文化工业的直接靶心。 |
+> | [[Culture Industry\|文化工业]] | 概念 | 其后灵光电影与分散感知论点成为阿多诺与[[Max Horkheimer\|霍克海默]]批判文化工业的直接靶心。 |
 > | [[Imagined Community\|想象的共同体]] | 理论 | 其时间哲学成为安德森剖析现代民族作为齐步迈进有机体的核心基石。 |
 > | [[Critical Theory\|批判理论]] | 理论 | 作为法兰克福学派外围思想巨擘，为社会批判理论提供了独特的媒介与历史哲学视角。 |
 > | [[Stories as Research Data\|故事作为研究资料]] | 方法 | 其讲故事哲学启发比较教育以第一人称亲历与经验共享抗衡还原论量化指标（转引自 [[Argument_Hardy_2023_CE\|Hardy et al., 2023, p. 14]]）。 |

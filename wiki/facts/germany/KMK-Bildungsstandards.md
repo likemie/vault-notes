@@ -15,7 +15,7 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 47
+fact_related_count: 49
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Analytical Stance]]"
   - "[[Paideia]]"
   - "[[Bildung]]"
+  - "[[Teaching to the Test]]"
   - "[[Scientific Method]]"
   - "[[Evidence Standards]]"
   - "[[Evidence-Based Education]]"
@@ -75,6 +76,7 @@ related_facts:
   - "[[PISA]]"
   - "[[Institute for Educational Quality Improvement]]"
   - "[[Gesamtstrategie zum Bildungsmonitoring]]"
+  - "[[University of Berlin]]"
   - "[[IQB-Bildungstrend]]"
   - "[[Klieme Report]]"
   - "[[Federal Ministry of Education and Research]]"
@@ -86,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -113,7 +115,7 @@ updated: 2026-12-18
 >   5. 紧扣学科核心领域，为学校开展[[Teaching and Learning Activities|教学与学习活动]]留出自主[[Zone of Discretion|裁量空间]]；
 >   6. 设定面向[[Business as Usual|常态教学]]的中等水平要求（Regelstandards），区别于最低底线标准；
 >   7. 辅以明确的任务题型与样题示例，指导课堂测量。
-> - **约束机制** 授权 2004 年成立的柏林洪堡大学教育质量发展所（[[Institute for Educational Quality Improvement|IQB]]）研制统考题库；从 2006 年起在全德开展跨州大样本趋势测评（[[IQB-Bildungstrend]]），直接向各州文教部与社会公众发布达标对标结果。
+> - **约束机制** 授权 2004 年成立的[[University of Berlin|柏林洪堡大学]]教育质量发展所（[[Institute for Educational Quality Improvement|IQB]]）研制统考题库；从 2006 年起在全德开展跨州大样本趋势测评（[[IQB-Bildungstrend]]），直接向各州文教部与社会公众发布达标对标结果。
 
 > [!citation-card] KMK 决议论国家教育标准的本质特征
 > 国家教育标准：立足相关学科基本原理；描述学生在特定学段节点应习得的学科具体胜任力与知识体系；旨在实现系统性与关联性学习并遵循累积性胜任力建构原则；在预定能力领域框架内描述学生的期望成就；紧扣学科核心领域并为学校实施教学与学习过程提供自由度；设定中等胜任力水平要求；辅以具体的任务与问题示例。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 625)]]
@@ -168,7 +170,7 @@ updated: 2026-12-18
 > > [!axis] 能力本位危机（胜任力培养 vs 教化传统流失）
 > > 争论国家标准以胜任力为统领是否会导致德国[[Paideia|古典教化]]（[[Bildung]]）与普通教学论传统的消亡。
 > >
-> > - **教化批判阵营** 警告标准化测验与心理测量模型将教育窄化为应试技能训练（Teaching to the test），剥夺了学生独特的精神养成空间。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 628)]]
+> > - **教化批判阵营** 警告标准化测验与心理测量模型将教育窄化为应试技能训练（[[Teaching to the Test|Teaching to the test]]），剥夺了学生独特的精神养成空间。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 628)]]
 > > - **[[Scientific Method|经验科学]]阵营** 认为唯有可测量的标准才能为教学诊断、薄弱干预与国家教育公平提供客观依据，使教育研究走出形而上学自言自语。
 
 ---

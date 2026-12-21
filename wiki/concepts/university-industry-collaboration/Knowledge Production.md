@@ -7,9 +7,9 @@ aliases:
 summary: "知识的创造、建构与合法化过程。在宏观治理与地缘场域揭示资本偏向、跨国指标自指性、国家教育督导对单一范式知识的行政建构与清洗，以及大国脱钩对知识策源地地位的冲击；在微观教学场域指向学习者在协商共同体中依托证据协调自主生成新知并内化审议价值。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 189
-related_level: 18
-related_stars: "💎💎💎💎💎💎"
+related_count: 193
+related_level: 19
+related_stars: "💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/comparative-education
@@ -80,6 +80,7 @@ related_concepts:
   - "[[Organized Scientific Research]]"
   - "[[Original Innovation Capability]]"
   - "[[National Strategic Sci-Tech Strength System]]"
+  - "[[Institutional Competition]]"
   - "[[Soft Power]]"
   - "[[Reflexivity]]"
   - "[[Cultural Hierarchy]]"
@@ -158,6 +159,7 @@ related_persons:
   - "[[Basil Bernstein]]"
   - "[[Jean Piaget]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[Science, The Endless Frontier 1945]]"
   - "[[OECD]]"
   - "[[National Science Foundation]]"
@@ -169,6 +171,7 @@ related_facts:
   - "[[UNESCO]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[Genesis Mission]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Albany NanoTech Complex]]"
   - "[[Belt and Road Initiative]]"
   - "[[IEA]]"
@@ -217,6 +220,7 @@ related_arguments:
   - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Wu_2026_ICE]]"
   - "[[Argument_Ren_2026_EDR]]"
+  - "[[Argument_Pang_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-05-10
@@ -236,7 +240,7 @@ updated: 2026-12-21
 > - **边界** 宏观知识生产关注制度载体、权力配置与行政合法化，微观课堂知识生产关注个体与群体的概念制品演进，两者不可相互混淆。
 
 > [!citation-card] 大学知识生产职能的历史转型与公共知识池假说
-> 直到 19 世纪中叶，大学在本质上仍是专注于传授已有知识的教学机构。这一传统首先在 19 世纪早期的德国被打破——柏林大学确立了大学应当同时从事知识生产与知识传播的全新信条。二战后[[Science, The Endless Frontier 1945|布什报告]]确立了基础研究的公共品属性：基础研究如同全社会共享的知识蓄水池，工业界从中汲取养分转化为技术，而联邦资助大学基础研究正是为了持续向这一知识蓄水池注水。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 31–32, 35)]]
+> 直到 19 世纪中叶，大学在本质上仍是专注于传授已有知识的教学机构。这一传统首先在 19 世纪早期的德国被打破——[[University of Berlin|柏林大学]]确立了大学应当同时从事知识生产与知识传播的全新信条。二战后[[Science, The Endless Frontier 1945|布什报告]]确立了基础研究的公共品属性：基础研究如同全社会共享的知识蓄水池，工业界从中汲取养分转化为技术，而联邦资助大学基础研究正是为了持续向这一知识蓄水池注水。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 31–32, 35)]]
 >
 > *Until the mid-19th century, universities were teaching institutions devoted to the transmission of knowledge... The German model of universities dedicated to both the production and transmission of knowledge was replicated in the United States... Basic Research is the pacemaker of technological progress, replenishing the [[Pool of Knowledge]] from which industry can draw.*
 
@@ -363,7 +367,7 @@ updated: 2026-12-21
 > **智能科研认识论与生成-核验平衡** 剖析人工智能大幅降低假说生成与学术著述撰写边际成本背景下，科学体制如何防范虚假共识泛滥并重塑知识确证基础设施。
 
 > [!claim] [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]]
-> **生成-核验协同与动态学术交流网络假说** [[Michael Kratsios|迈克尔·克拉齐奥斯]]（Michael Kratsios）领衔的白宫科技战略报告论证指出，人工智能使数以万亿计的智能代理能够自动生成假说并解析数据，但未能消除物理世界实验反馈与实体制造的客观物理限制；若仅低成本炮制海量静态学术著述，将迅速瘫痪 17 世纪遗留的期刊同行评议体系。因此，[[National Innovation System|国家创新体系]]必须推动知识生产向新型交流与核验基础设施转型：一是依托[[Genesis Mission|创世纪计划]]整合 17 所国家实验室的算力与仪器，建立国家科学与安全平台与美国科学云，建立负面数据共享激励；二是践行[[Gold Standard Science|黄金标准科学]]，推行标准化机器复现包与专职复现奖金；三是以实时可执行的“[[Dynamic Research Notebook|动态研究笔记本]]”和云端自主实验室取代静态成果，实现去中心化的知识生产与细粒度贡献追踪。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 62–70)]]
+> **生成-核验协同与动态学术交流网络假说** [[Michael Kratsios|迈克尔·克拉齐奥斯]]（Michael Kratsios）领衔的白宫科技战略报告论证指出，人工智能使数以万亿计的智能代理能够自动生成假说并解析数据，但未能消除物理世界实验反馈与实体制造的客观物理限制；若仅低成本炮制海量静态学术著述，将迅速瘫痪 17 世纪遗留的期刊同行评议体系。因此，[[National Innovation System|国家创新体系]]必须推动知识生产向新型交流与核验基础设施转型：一是依托[[Genesis Mission|创世纪计划]]整合 17 所[[Chinese National Laboratories|国家实验室]]的算力与仪器，建立国家科学与安全平台与美国科学云，建立负面数据共享激励；二是践行[[Gold Standard Science|黄金标准科学]]，推行标准化机器复现包与专职复现奖金；三是以实时可执行的“[[Dynamic Research Notebook|动态研究笔记本]]”和云端自主实验室取代静态成果，实现去中心化的知识生产与细粒度贡献追踪。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 62–70)]]
 
 > [!claim] [[Dashun Wang|Wang, D.]] & [[Albert-László Barabási|Barabási, A.-L.]]
 > **自动化实验迭代与机器自主知识生成** 王大顺（Dashun Wang）与阿尔伯特-拉斯洛·巴拉巴西（Albert-László Barabási）指出，人工智能与自动化实验系统的深度结合打破了“人类提出假说、机器辅助计算”的从属分工。以[[Robot Scientist|机器人科学家]]亚当（Adam）为代表的自动化系统，实现了从酵母代谢模型检索孤儿酶、自主提出基因功能假说、规划微孔板接种实验，到依据生长曲线数据实证确认假说的全自主迭代循环。在系统自主检验的 20 项假说中确证了 12 项，不仅独立重新发现了 6 项前人已有结论，更独立发现了 3 个此前未见文献报道的全新功能基因，构成了人类科学史上首个在无人类直接智力干预下由机器独立生成并实证确证科学真理的知识生产里程碑。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 225–226)]]

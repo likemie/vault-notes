@@ -9,7 +9,7 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 4
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -18,6 +18,7 @@ tags:
 - region/qatar
 - level/higher-ed
 related_concepts:
+  - "[[Important World Education Center]]"
   - "[[International Education]]"
   - "[[Internationalization of Higher Education]]"
   - "[[International Schools]]"
@@ -27,10 +28,11 @@ related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
+  - "[[Argument_Pang_2026_EDR]]"
 confidence: medium
 status: draft
 created: '2026-05-17'
-updated: 2026-10-22
+updated: 2026-12-21
 ---
 
 > [!info] 背景
@@ -55,6 +57,7 @@ updated: 2026-10-22
 > - 将一种文化嫁接到另一种文化之上的影响——西方教育模式在中东文化中的适用性
 > - 西方意识形态和社会实践对非西方文化的强加
 > - 人员、学科和课堂行为混合所带来的跨文化、教学法和伦理意义
+> - 全球优质教育资源的本地化嵌入能否转化为内生制度能力：引进欧美名校分校与建设教育城可迅速提升国际可见度，但能否形成持久的[[Important World Education Center|世界重要教育中心]]，仍取决于能否将外部资源转化为本土课程、科研议题、质量保障、学术共同体与区域知识网络的自主制度能力[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 
 ---
 

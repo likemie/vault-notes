@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 45
+person_related_count: 46
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -67,6 +67,7 @@ related_persons:
   - "[[Gita Steiner-Khamsi]]"
   - "[[Jeremy Rappleye]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[Comparative Education Society in Europe]]"
   - "[[PISA]]"
   - "[[IEA]]"
@@ -78,13 +79,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-06
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国当代最具国际影响力的比较教育学家之一、社会学系统理论家，柏林洪堡大学（Humboldt University of Berlin）哲学四院比较教育研究所创所所长、荣休讲座教授，曾任[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE）主席（1996–2000）。
+> - **身份位置** 德国当代最具国际影响力的比较教育学家之一、社会学系统理论家，[[University of Berlin|柏林洪堡大学]]（Humboldt University of Berlin）哲学四院比较教育研究所创所所长、荣休讲座教授，曾任[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE）主席（1996–2000）。
 > - **核心角色** 比较教育学“社会学系统理论转向”与“世界体系[[Externalization|外化]][[Paradigm|范式]]”的开创者。米特（[[Wolfgang Mitter]]）指出，两德统一后，德国比较教育因西德部分大学财政收缩而将学科接力棒传向东部，施里韦尔领导下的柏林洪堡大学迅速发展为欧洲比较教育首屈一指的学术重镇。施里韦尔[[Creativity|创造性]]地将[[Niklas Luhmann|尼克拉斯·卢曼]]的[[Autopoiesis|自创生]]系统论（Autopoietic Systems Theory）与[[World-Systems Theory|世界体系理论]]融为一体，开创了享誉国际的“向世界参照外化”（Externalisation）分析范式。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 90, 93)]]
 > - **代表贡献** 创立教育政策与[[Discourse|话语]][[Externalization|外化]]理论；区分客观进化过程与主观语义建构；出版《比较教育中的话语形成》（2003）；与考恩（[[Robert Cowen]]）、卡扎米亚斯（[[Andreas Kazamias]]）一同在世纪之交坚守欧洲深厚的文化主义与学科本体理论传统，抵御去理论化的大规模量化测评。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 93–94)]]
 

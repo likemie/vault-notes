@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 11
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Nationalism]]"
   - "[[Enlightenment]]"
+  - "[[Area Studies]]"
 related_theories: []
 related_methods:
   - "[[Archival Research]]"
@@ -34,16 +35,18 @@ related_persons:
   - "[[Eric Hobsbawm]]"
   - "[[Anthony D. Smith]]"
   - "[[Immanuel Kant]]"
+  - "[[Karl Marx]]"
   - "[[Johann Gottlieb Fichte]]"
   - "[[Benedict Anderson]]"
 related_facts:
+  - "[[Taixue]]"
   - "[[Education Resources Information Center]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch11]]"
 confidence: high
 status: active
 created: 2026-11-14
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -54,7 +57,7 @@ updated: 2026-11-15
 > - **代表贡献** 1960年出版里程碑专著《民族主义》（*Nationalism*），提出民族主义源于德国唯心主义与[[Immanuel Kant|康德]]先验哲学变种的论断，批判民族自决对传统多元帝国政治秩序的解构破坏。
 
 > [!citation-card] 安德森论战后英国民族主义理论格局中的凯杜里
-> 在英语学术界，长期以来只有极少数孤立学者探讨民族主义，例如出生于巴格达的伊拉克犹太学者伊利·凯杜里、启蒙自由主义哲学家与社会学家欧内斯特·盖尔纳、马克思主义历史学家埃里克·霍布斯鲍姆，以及传统历史主义学者安东尼·史密斯。然而直到1977年苏格兰马克思主义者汤姆·奈恩出版极具颠覆性的《不列颠的解体》，真正的公开论争才被彻底点燃。奈恩将盖尔纳、霍布斯鲍姆和史密斯深具依恋的联合王国，描绘为行将就木的旧帝国残余。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, p. 214)]]
+> 在英语学术界，长期以来只有极少数孤立学者探讨民族主义，例如出生于巴格达的伊拉克犹[[Taixue|太学]]者伊利·凯杜里、启蒙自由主义哲学家与社会学家欧内斯特·盖尔纳、[[Karl Marx|马克思]]主义历史学家埃里克·霍布斯鲍姆，以及传统历史主义学者安东尼·史密斯。然而直到1977年苏格兰马克思主义者汤姆·奈恩出版极具颠覆性的《不列颠的解体》，真正的公开论争才被彻底点燃。奈恩将盖尔纳、霍布斯鲍姆和史密斯深具依恋的联合王国，描绘为行将就木的旧帝国残余。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, p. 214)]]
 >
 > *In the English-speaking world... for a long time the only prominent figures were the Baghdad-born Iraqi Jew Elie Kedourie, the [[Enlightenment]]-liberal philosopher and sociologist Ernest Gellner, the then Marxist historian [[Education Resources Information Center|Eric]] Hobsbawm, and the traditionalist historian Anthony Smith... Nairn described the United Kingdom – to which Gellner, Hobsbawm, and Smith were strongly attached – as the decrepit, unreformable relic of an eighteenth-century pre-bourgeois empire.*
 
@@ -66,7 +69,7 @@ updated: 2026-11-15
 > - **1947** 赴英国牛津大学圣安东尼学院求学，师从著名政治思想家以赛亚·伯林与迈克尔·奥克肖特。
 > - **1953** 因坚持自身学术判断拒按考官要求修改关于英国中东政策的学位研究手稿，毅然退出牛津博士答辩；随后受迈克尔·奥克肖特邀请进入伦敦政治经济学院（LSE）执教，并加入英国国籍。
 > - **1960** 出版奠基性理论著作《民族主义》（*Nationalism*），成为二战后英语世界第一部系统从思想史角度解剖民族主义起源的经典文本。
-> - **1964** 创办中东区域研究旗舰学刊《中东研究》（*Middle Eastern Studies*）并担任主编。
+> - **1964** 创办中东[[Area Studies|区域研究]]旗舰学刊《中东研究》（*Middle Eastern Studies*）并担任主编。
 > - **1970** 出版文集《亚洲与非洲的民族主义》（*Nationalism in Asia and Africa*），批判亚非非殖民化浪潮中的意识形态独裁倾向。
 > - **1975** 当选为英国国家学术院院士（Fellow of the British Academy）。
 > - **1992-06-29** 在美国华盛顿特区逝世，享年66岁。

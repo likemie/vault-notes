@@ -40,6 +40,7 @@ related_concepts:
   - "[[Class Size]]"
   - "[[Output-Oriented Governance]]"
   - "[[Cognitive Activation]]"
+  - "[[Intercultural Competence]]"
   - "[[Professional Judgment]]"
   - "[[Didactic Analysis]]"
   - "[[Rote Learning]]"
@@ -83,6 +84,7 @@ related_facts:
   - "[[A Nation at Risk 1983]]"
   - "[[Realschule]]"
   - "[[KMK-Bildungsstandards]]"
+  - "[[University of Berlin]]"
   - "[[Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung]]"
   - "[[SINUS]]"
   - "[[Leibniz Institute for Science and Mathematics Education]]"
@@ -96,14 +98,14 @@ sources:
 part_of:
 status: completed
 created: 2026-11-21
-updated: 2026-12-07
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Ertl_2006_ORE"
 argument_key: "Argument_Ertl_2006_ORE"
 argument_display_title: "Educational standards and the changing discourse on education: the reception and consequences of the PISA study in Germany"
 argument_kind: "journal-article"
-argument_related_count: 65
+argument_related_count: 67
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -195,7 +197,7 @@ issuing_organization: ""
 > [!proc] 国家教育标准与质量监测中枢的确立进程
 > 1. **研制国家标准技术蓝图** 联邦教育与研究部（BMBF）委托埃克哈德·克利姆（[[Eckhard Klieme]]）领衔的专家组研制国家标准方案。《克利姆报告》（Klieme Report）将国家教育标准（NES）定义为制定学校教学与学习的法定约束性要求，规定学生在特定年级终结时必须达到的胜任力（Klieme et al., 2003, p. 9）。
 > 2. **通过全德统一执行决议** KMK 依据该方案打破旷日持久的协商周期，于 2003 年 7 月即颁布初中毕业（[[Realschule|实科中学]]阶段）德语、数学和第一外语的标准蓝图，并在 12 月正式通过全德在 2004/05 学年统一执行[[KMK-Bildungsstandards|KMK 国家教育标准]]的决议。
-> 3. **设立跨州质量监测中枢** 2004 年在柏林洪堡大学创立的柏林[[Institute for Educational Quality Improvement|教育质量发展研究所]]（IQB），成为二战后德国首个跨越州级界限行使全国教育质量评估与测试职能的常设机构，确立了全德统一的[[Output-Oriented Governance|产出导向治理]]技术中枢（KMK, 2005; IQB, 2006）。
+> 3. **设立跨州质量监测中枢** 2004 年在[[University of Berlin|柏林洪堡大学]]创立的柏林[[Institute for Educational Quality Improvement|教育质量发展研究所]]（IQB），成为二战后德国首个跨越州级界限行使全国教育质量评估与测试职能的常设机构，确立了全德统一的[[Output-Oriented Governance|产出导向治理]]技术中枢（KMK, 2005; IQB, 2006）。
 
 > [!feature] 联邦教研部（BMBF）后 PISA 综合改革行动光谱
 > - **阅读能力促进工程（LiD）**
@@ -205,7 +207,7 @@ issuing_organization: ""
 > - **全日制学校普及投资计划（[[Investitionsprogramm Zukunft Bildung und Betreuung|IZBB]]）**
 >   联邦政府注入 40 亿欧元巨资推行教育与照护未来投资计划（Investment Programme Future Education and Care, IZBB），资助全德新建或扩建 5,000 所全日制学校（Ganztagsschulen）。旨在打破德国传统半日制晨间教学（2003 年仅约 5% 学校提供下午正规教学）的落后局面，为移民子女与弱势阶层提供全天候语言浸润与学业补偿（BMBF, 2003, 2005）。
 > - **移民学生教育与职业咨询改进**
->   BLK 组织跨学科专家评估移民背景学童在语言习得、升学导向与师资跨文化能力上的系统性缺陷，立项实施专项咨询辅导框架项目，打通复杂的学制转换通道（BLK, 2004）。
+>   BLK 组织跨学科专家评估移民背景学童在语言习得、升学导向与师资[[Intercultural Competence|跨文化能力]]上的系统性缺陷，立项实施专项咨询辅导框架项目，打通复杂的学制转换通道（BLK, 2004）。
 
 ---
 

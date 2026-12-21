@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 13
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -39,13 +39,15 @@ related_persons:
 related_facts:
   - "[[Einstein-Szilard Letter]]"
   - "[[Manhattan Project]]"
+  - "[[University of Berlin]]"
   - "[[Office of Scientific Research and Development]]"
+  - "[[Chinese National Laboratories]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03]]"
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -63,7 +65,7 @@ updated: 2026-11-11
 ---
 
 > [!timeline] 生平与职涯
-> - **1898** 出生于奥匈帝国布达佩斯，后赴德国柏林工业大学与柏林大学深造，师从[[Max Planck|马克斯·普朗克]]与阿尔伯特·爱因斯坦。
+> - **1898** 出生于奥匈帝国布达佩斯，后赴德国柏林工业大学与[[University of Berlin|柏林大学]]深造，师从[[Max Planck|马克斯·普朗克]]与阿尔伯特·爱因斯坦。
 > - **1933** 纳粹掌权后流亡英国，受[[Ernest Rutherford|欧内斯特·卢瑟福]]演讲启发，在伦敦穿越红绿灯时率先构想出中子引发核裂变自持链式反应（Nuclear Chain Reaction）的物理机制并申请秘密专利。
 > - **1938** 移居美国，在哥伦比亚大学确认铀裂变释放出多余中子，证实原子弹制造的物理可行性。
 > - **1939** 意识到纳粹德国抢先制造核武器的毁灭性风险，前往长岛说服爱因斯坦共同签署致[[Michael Fullan|富兰]]克林·D. [[Franklin D. Roosevelt|罗斯福总统]]的密信（[[Einstein-Szilard Letter]]），推动美国启动铀顾问委员会与后续的 [[Manhattan Project|曼哈顿工程]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|(Karp & Zamiska, 2025, pp. 35–36)]]
@@ -92,7 +94,7 @@ updated: 2026-11-11
 
 > [!influence-path] 影响路径
 > - **战略动员路径** 开创了顶尖科研人员直接向国家最高首脑发出战略技术预警并促成国家重大防务工程立项的政产研结盟传统。
-> - **体制机制路径** 推动确立了政府资助与高校科学家深度合作的战时国家创新科研[[Paradigm|范式]]，为后来的[[Office of Scientific Research and Development|OSRD]]与国家实验室体系奠定了组织雏形。
+> - **体制机制路径** 推动确立了政府资助与高校科学家深度合作的战时国家创新科研[[Paradigm|范式]]，为后来的[[Office of Scientific Research and Development|OSRD]]与[[Chinese National Laboratories|国家实验室]]体系奠定了组织雏形。
 > - **公共政治[[Discourse|话语]]** 深刻塑造了战后科学家参与核政策讨论与公共伦理反思的智识传统。
 
 ---

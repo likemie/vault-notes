@@ -11,7 +11,7 @@ subtype: policy
 region: france
 fact_region: "france"
 fact_kind: "policy"
-fact_related_count: 13
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -26,7 +26,9 @@ related_concepts:
   - "[[Normal School]]"
   - "[[Document]]"
   - "[[Comprehensive Education]]"
+  - "[[Teacher Qualifications]]"
   - "[[Study Abroad]]"
+  - "[[The Doctrine of the Mean]]"
   - "[[Policy Borrowing]]"
   - "[[Educational Meliorism]]"
   - "[[Auslandspadagogik]]"
@@ -39,13 +41,15 @@ related_persons:
   - "[[Johann Wilhelm Süvern]]"
 related_facts:
   - "[[Prussian Draft Education Law of 1819]]"
+  - "[[Ferry Laws]]"
   - "[[National Education]]"
+  - "[[Gymnasium]]"
 related_arguments:
   - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ## 背景
@@ -90,7 +94,7 @@ updated: 2026-11-11
 
 ## 时间线
 
-从普鲁士耶拿惨败到法国 1880 年代费里法案，[[François Guizot|基佐]]法案在跨国政策转置与本土制度演进中占据关键枢纽：
+从普鲁士耶拿惨败到法国 1880 年代[[Ferry Laws|费里法案]]，[[François Guizot|基佐]]法案在跨国政策转置与本土制度演进中占据关键枢纽：
 
 > [!timeline] 政策时间线
 > - **1806** 普鲁士耶拿战败濒临亡国，统治精英确立以[[National Education|国民教育]]重振民族精神的国家理性，拉开现代公共教育机器重构序幕。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, pp. 24–26)]]
@@ -111,7 +115,7 @@ updated: 2026-11-11
 > - **发布主体** 法国国民议会两院、七月王朝路易-菲利普国王、公共教育部（[[François Guizot\|基佐]]与[[Victor Cousin\|库森]]主导）。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, pp. 28–29)]]
 > - **执行主体** 各省省长（Préfets）、市镇议会（Municipal Councils）、地方督导委员会、国家皇家督学（Inspecteurs）及省立[[Normal School\|师范学校]]。
 > - **适用对象** 全法平民阶层与工商业中产阶层适龄儿童，特别是赤贫家庭学童；在职与候任初等教师。
-> - **政策工具** 市镇法定办学预算、贫困全免名额、教师资格能力证书、中央最低年薪补助兜底、国家统一初小与高小课程规程。
+> - **政策工具** 市镇法定办学预算、贫困全免名额、[[Teacher Qualifications|教师资格]]能力证书、中央最低年薪补助兜底、国家统一初小与高小课程规程。
 
 法案的落地采取了自上而下行政推进与地方财政结合的清晰实施路径：
 
@@ -150,7 +154,7 @@ updated: 2026-11-11
 > |:---|:---|:---|
 > | **核心行动者** | 基佐、库森、路易-菲利普国王、工商业资产阶级 | 天主教高级教士、保皇党贵族、激进雅各宾共和分子 |
 > | **资源基础** | 国家中央集权行政令、公共财政预算、议会多数席位 | 教区教会网络、宗教慈善基金、激进报刊与平民社团 |
-> | **利益框架** | 奉行中庸折衷之道，以国家公共资源论确立世俗公学最高监督权，兼顾秩序与改良。 | 教会指责国家干涉信仰；激进派抨击双轨制固化阶级特权且缺乏全面普及免费。 |
+> | **利益框架** | 奉行[[The Doctrine of the Mean\|中庸]]折衷之道，以国家公共资源论确立世俗公学最高监督权，兼顾秩序与改良。 | 教会指责国家干涉信仰；激进派抨击双轨制固化阶级特权且缺乏全面普及免费。 |
 > | **主要策略** | 制定法定强制建校与师范要求，承认教学自由以分化教会反对力量。 | 教会力图扩大私立学校办学规模；激进派在两院辩论中抨击对教会妥协过多。 |
 >
 > **关键分歧** 焦点在于教育权究竟归属中央世俗国家、传统宗教教会还是地方家庭私权，以及双轨分流体制是否在制度化再生产阶级壁垒。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, pp. 28–29)]]
@@ -171,7 +175,7 @@ updated: 2026-11-11
 > [!finding-cards] 效果与评价
 > - **法国现代国民初等教育的奠基石** 在短短数年内促使数以万计的法国乡村首次建立正规公立小学，彻底扭转了初等教育的荒芜局面，师范学校成为国家世俗师资的核心熔炉，确立了中央国家对教育的最高督察主权。（Brewer, 1971:58; Halls, 1965:20）
 > - **欧陆跨国实定法直接转置的经典典范** 展现了后发改革者如何以法哲学为推论桥梁，系统抽调外部先进经验的技术条款，并在本土成功法典化的完整借用机制，成为跨国借用史上的里程碑。（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki & Kazamias, 2009, pp. 27–29]]）
-> - **费里法案普及世俗义务教育的制度与物理前哨** 为 1880 年代第三共和国茹尔·费里推进免费、世俗与普遍义务教育改革（Ferry Laws）奠定了坚不可摧的校舍、行政管网与专业师资基础。
+> - **[[Ferry Laws|费里法案]]普及世俗义务教育的制度与物理前哨** 为 1880 年代第三共和国茹尔·费里推进免费、世俗与普遍义务教育改革（Ferry Laws）奠定了坚不可摧的校舍、行政管网与专业师资基础。
 
 历史档案记录了法案实施引发的核心统计数据飞跃：
 
@@ -188,10 +192,10 @@ updated: 2026-11-11
 
 > [!debates] 政策争议
 >
-> > [!axis] 折衷主义中庸之道 vs 大资产阶级阶级统治固化
+> > [!axis] 折衷主义[[The Doctrine of the Mean|中庸]]之道 vs 大资产阶级阶级统治固化
 > > [[Victor Cousin\|库森]]与[[François Guizot\|基佐]]将哲学上的折衷主义映射至教育立法中。围绕其阶级属性，学界存在尖锐交锋：[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, pp. 28–29)]]
 > >
-> > - **Walter Brewer (1971) / J. M. Roberts (1996)** 指出基佐法案在本质上是“大资产阶级统治的辩护立法”；其设计的双轨分流将平民限制于初级小学以维持社会安定，而高级初小与文理中学则服务于工商业中产与统治精英，实质上以国家法律形式固化了阶层区隔。
+> > - **Walter Brewer (1971) / J. M. Roberts (1996)** 指出基佐法案在本质上是“大资产阶级统治的辩护立法”；其设计的双轨分流将平民限制于初级小学以维持社会安定，而高级初小与[[Gymnasium|文理中学]]则服务于工商业中产与统治精英，实质上以国家法律形式固化了阶层区隔。
 > > - **François Guizot (1833) / Victor Cousin (1831)** 坚称法案立足于大革命后的社会现实，通过市镇公学与贫困免费保障了大众的基础教养，是在无政府混乱与旧专制特权之间实现国家治理的最大善。
 >
 > > [!axis] 世俗国家最高督察权 vs 传统教会特权与教学自由
@@ -211,7 +215,7 @@ updated: 2026-11-11
 
 > [!warning] 适用局限与历史未竟
 > - **未确立普遍免费原则** 法案仅保障了赤贫贫困儿童（poor indigent families）全免学费，普通平民家庭仍需承担微额学费（rétribution scolaire），导致经济困难学童中辍率依然存在。
-> - **未推行普遍法定强制就学** 法案强制地方市镇开设学校，但未对家长设立强制送学上门的法律责任（普鲁士[[Prussian Draft Education Law of 1819\|聚芬法案]]中的 compulsory attendance 在基佐法案中被弱化），全面普及义务教育直至 1880 年代费里法案才最终达成。
+> - **未推行普遍法定强制就学** 法案强制地方市镇开设学校，但未对家长设立强制送学上门的法律责任（普鲁士[[Prussian Draft Education Law of 1819\|聚芬法案]]中的 compulsory attendance 在基佐法案中被弱化），全面普及义务教育直至 1880 年代[[Ferry Laws|费里法案]]才最终达成。
 
 ---
 

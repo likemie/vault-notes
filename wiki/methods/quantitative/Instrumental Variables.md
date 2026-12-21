@@ -11,7 +11,7 @@ summary: "利用满足相关性与排他性约束的外生工具变量阻断反�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 36
+method_related_count: 38
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -50,6 +50,7 @@ related_methods:
   - "[[Difference-in-Differences]]"
   - "[[Regression Discontinuity Design]]"
   - "[[Shift-Share Instrument]]"
+  - "[[Robust Standard Error]]"
   - "[[Confidence Interval]]"
   - "[[Placebo Test]]"
   - "[[Experimental Research]]"
@@ -58,6 +59,7 @@ related_instruments: []
 related_persons:
   - "[[Abraham Wald]]"
 related_facts:
+  - "[[Taixue]]"
   - "[[1952 Reorganization of Chinese Universities]]"
   - "[[Strengthening Basic Disciplines Program]]"
 related_arguments:
@@ -68,7 +70,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-02
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -137,7 +139,7 @@ updated: 2026-12-20
 > 1. **确立内生性机理与因果识别瓶颈** 论证处理变量 $X$ 为何不可直接回归（如个人才华、[[Grit|坚毅]]品质等不可测混杂既驱动科研资源获取，又直接促进学术成就）。
 > 2. **筛选外生工具变量并论证排他性约束** 界定不受个体能力与主观动机操纵的准随机外生冲击（如突发极端气候、法定制度断层），从逻辑与制度脉络论述该变量只能通过处理变量影响最终产出。
 > 3. **运行第一阶段回归与弱工具检验** 拟合第一阶段方程，检验系数显著性，核查一阶段回归有效 $F$ 统计量是否达到经验阈值（通常要求 $F > 10$ 或通过 Stock-Yogo 弱工具检验临界值）。
-> 4. **拟合第二阶段模型并报告 2SLS 系数** 代入一阶段预测值拟合主模型，采用聚类稳健标准误报告因果系数大小与[[Confidence Interval|置信区间]]。
+> 4. **拟合第二阶段模型并报告 2SLS 系数** 代入一阶段预测值拟合主模型，采用聚类[[Robust Standard Error|稳健标准误]]报告因果系数大小与[[Confidence Interval|置信区间]]。
 > 5. **开展全套排他性证伪与敏感性检验** 检验工具变量对基线可测协变量的平衡性；进行[[Placebo Test|安慰剂检验]]（Placebo Test）确认工具变量在处理发生前对结果变量无预测力。
 
 ---
@@ -150,7 +152,7 @@ updated: 2026-12-20
 > - **[[Geopolitics|地缘政治]]冲击工具：二战种族清洗解聘与高校学术溢出 (Waldinger, 2010, 2012)**
 >   - **内生性困境** 测量同行流失对大学系所科研产出的负向外溢极易遭遇自选择偏误——衰退中的院系更容易发生骨干学者主动流失。
 >   - **工具变量设计** 1933 年德国纳粹政权强制解聘所有具有犹太血统的高校教职人员。解聘比例直接由各大学在 1933 年以前历史形成的教员族裔比例决定，与 1933 年之后各学科的前沿演进趋势严格外生。
->   - **因果识别发现** 以犹太学者被解聘比例作为同行流失的工具变量，因果证实资深骨干学者的外生剥夺对留任教员与后续博士生的长期科研产出产生了持久的负向溢出损失。[[Argument_Liu_2023_NHB|(Liu et al., 2023, p. 349)]]
+>   - **因果识别发现** 以犹[[Taixue|太学]]者被解聘比例作为同行流失的工具变量，因果证实资深骨干学者的外生剥夺对留任教员与后续博士生的长期科研产出产生了持久的负向溢出损失。[[Argument_Liu_2023_NHB|(Liu et al., 2023, p. 349)]]
 > - **制度结构工具：科学评审委员会性别构成对资助裁量的因果效应 (Bagues et al., 2017)**
 >   - 利用国家学术职称评审委员会中随机抽签指派女性评委的制度外生性作为工具变量，因果检验女性评委比例对女性申请人获评概率的影响，揭示出与单纯直觉相悖的评审互动机制。[[Argument_Liu_2023_NHB|(Liu et al., 2023, p. 350)]]
 

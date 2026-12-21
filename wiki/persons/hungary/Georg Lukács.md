@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: hungary
 person_region: "hungary"
-person_related_count: 43
+person_related_count: 44
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -54,15 +54,16 @@ related_persons:
   - "[[Friedrich Schiller]]"
   - "[[Johann Wolfgang von Goethe]]"
   - "[[Immanuel Kant]]"
+  - "[[Friedrich Nietzsche]]"
   - "[[Max Weber]]"
   - "[[Søren Kierkegaard]]"
   - "[[Arthur Schopenhauer]]"
-  - "[[Friedrich Nietzsche]]"
   - "[[Theodor Adorno]]"
   - "[[Walter Benjamin]]"
   - "[[Gotthold Ephraim Lessing]]"
   - "[[Aristotle]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[Expressionism Debate]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
@@ -70,8 +71,8 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
 confidence: high
 status: active
 created: "2026-11-15"
@@ -86,7 +87,7 @@ updated: 2026-12-21
 > - **代表贡献** 创立[[Lukács's Aesthetics|卢卡奇美学]]，系统阐发[[Typicality|典型性]]、现实主义[[Mimesis|摹仿]]与理性[[Catharsis|卡塔西斯]]，推进艺术中丑的辩证探讨并提供对唯心主义美学的社会历史批判。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 106)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 163–166)]]
 
 > [!citation-card] 哈默迈斯特论卢卡奇的美学定位
-> 卢卡奇以黑格尔式的辩证深度重构了马克思主义美学，主张以典型性把握历史运动的客观真实，把艺术经验视为抵御资本主义异化劳动与重建人的完整性的崇高实践。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–166)]]
+> 卢卡奇以黑格尔式的辩证深度重构了马克思主义美学，主张以典型性把握历史运动的客观真实，把艺术经验视为抵御资本主义异化劳动与重建人的完整性的[[The Sublime|崇高]]实践。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–166)]]
 >
 > *Lukács reconstructs Marxist aesthetics with Hegelian dialectical depth; refusing to reduce art to naturalistic copy, he grasps objective historical truth through typicality.*
 
@@ -94,10 +95,10 @@ updated: 2026-12-21
 
 > [!timeline] 生平与职涯
 > - **1885** 出生于布达佩斯一个富裕家庭。
-> - **1908–1914** 就读于柏林大学与海德堡大学，师从齐美尔与韦伯研习社会学与哲学，出版早期美学论著《心灵与形式》（1911）。
+> - **1908–1914** 就读于[[University of Berlin|柏林大学]]与海德堡大学，师从齐美尔与韦伯研习社会学与哲学，出版早期美学论著《心灵与形式》（1911）。
 > - **1916–1920** 写就《小说理论》，完成黑格尔主义转向；1918 年加入匈牙利共产党并出任苏维埃政权教育人民委员。
 > - **1923** 出版《历史与[[Class Consciousness|阶级意识]]》，确立西方马克思主义哲学路径。
-> - **1930–1945** 流亡苏联并在莫斯科马克思恩格斯研究院工作，投身现实主义文艺论辩；1935 年撰写《论[[Friedrich Schiller|席勒]]的美学》，批判唯心主义先验范畴。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 222 n.5)]]
+> - **1930–1945** 流亡苏联并在[[Marcel Mauss|莫斯]]科马克思恩格斯研究院工作，投身现实主义文艺论辩；1935 年撰写《论[[Friedrich Schiller|席勒]]的美学》，批判唯心主义先验范畴。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 222 n.5)]]
 > - **1945–1956** 返回匈牙利布达佩斯大学执教，出版《[[Johann Wolfgang von Goethe|歌德]]及其时代》（1947）与《理性的毁灭》（1954）。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 224 n.23)]]
 > - **1963** 出版晚期两卷本体系美学巨著《审美的特性》。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 160)]]
 > - **1971** 逝世于布达佩斯。
@@ -123,7 +124,7 @@ updated: 2026-12-21
 > > *Artistic mimesis grasps the essential dialectic of historical movement through typicality.*
 
 > [!person-thesis] 主张二｜艺术通过理性卡塔西斯打破异化日常，促成完整的人向人的完整之转化
-> 资本主义劳动分工把人肢解为片面异化的构件；伟大艺术闯入接受者的心灵，借助理性震撼与伦理转化，促使主体打破日常实用主义的狭隘视界，在审美体验中唤醒生命潜能，实现由孤立个体向社会历史普遍主体的转化。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 164–166)]]
+> 资本主义劳动分工把人肢解为片面异化的构件；伟大艺术闯入接受者的心灵，借助理性震撼与伦理转化，促使主体打破日常[[Pragmatic Paradigm|实用主义]]的狭隘视界，在审美体验中唤醒生命潜能，实现由孤立个体向社会历史普遍主体的转化。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 164–166)]]
 >
 > > [!thesis-quote] 《审美的特性》（1963）
 > > 艺术作品闯入接受者的心灵生活，征服他看待世界的寻常方式；完整的人向人的完整这一转化，引发了其心灵在事实与形式、现实与潜能上的拓宽与丰富。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 165)]]
@@ -170,7 +171,7 @@ updated: 2026-12-21
 > - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002, Ch. 3)]] — 评析卢卡奇对德国唯心主义美学的阐释，指出其将席勒趋向黑格尔归因于客观美学原则的尝试，而未能充分估量席勒思想内部历史品格的自主动力。
 
 > [!warning] 未解问题与边界
-> 卢卡奇将艺术的真实性严格锚定于对历史发展客观本质的现实主义典型反映，对现代主义先锋艺术采取教条式排斥态度，其艺术须映射客观规律的预设亦带有工具化风险（[[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister, 2002, pp. 167–168, 171–172]]）。尽管他试图以理性卡塔西斯连接艺术审美与总体性历史意识，但其对现代主义断裂经验的否定，在战后西方马克思主义内部持续受到阿多诺等人的激烈质疑。
+> 卢卡奇将艺术的真实性严格锚定于对历史发展客观本质的现实主义典型反映，对现代主义先锋艺术采取教条式排斥[[Student Attitude|态度]]，其艺术须映射客观规律的预设亦带有工具化风险（[[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister, 2002, pp. 167–168, 171–172]]）。尽管他试图以理性卡塔西斯连接艺术审美与总体性历史意识，但其对现代主义断裂经验的否定，在战后西方马克思主义内部持续受到阿多诺等人的激烈质疑。
 
 ---
 
@@ -180,7 +181,7 @@ updated: 2026-12-21
 > |:-----|:-----|:-----|
 > | [[Mimesis\|摹仿]] | 概念 | 从现实主义立场捍卫摹仿对美学的重要性，反驳黑格尔并区分艺术摹仿与科学摹仿。 |
 > | [[Aesthetics of Ugliness\|丑的美学]] | 概念 | 在 20 世纪美学哲学中推进对丑的辩证探讨。 |
-> | [[Typicality\|典型性]] | 概念 | 美学中用以统一个别与普遍、区分现实主义与自然主义的核心范畴。 |
+> | [[Typicality\|典型性]] | 概念 | 美学中用以统一个别与普遍、区分现实主义与自然主义的[[Central Phenomenon\|核心范畴]]。 |
 > | [[Catharsis\|卡塔西斯]] | 概念 | 经由[[Gotthold Ephraim Lessing\|莱辛]]重释[[Aristotle\|亚里士多德]]，将卡塔西斯界定为引导日常伦理转化的理性震动。 |
 > | [[Alienation\|异化]] | 概念 | 将艺术视作高于资本主义异化劳动的创造实践，借以克服人与历史的疏离。 |
 > | [[Aesthetic State\|审美国家]] | 概念 | 审视唯心主义审美国家构想的退守与精英化命运，反思其历史局限。 |

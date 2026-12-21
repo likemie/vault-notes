@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 22
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -39,6 +39,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Dwight D. Eisenhower]]"
+  - "[[Marcel Mauss]]"
   - "[[James R. Killian Jr.]]"
   - "[[J. Robert Oppenheimer]]"
   - "[[Vannevar Bush]]"
@@ -48,7 +49,9 @@ related_facts:
   - "[[Committee on Science and Public Policy]]"
   - "[[United States Congress]]"
   - "[[Basic Research and National Goals 1965]]"
+  - "[[University of Berlin]]"
   - "[[Manhattan Project]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Department of Defense]]"
   - "[[Schulen im Team]]"
 related_arguments:
@@ -56,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-14
+updated: 2026-12-21
 ---
 
 ---
@@ -72,9 +75,9 @@ updated: 2026-11-14
 ---
 
 > [!timeline] 生平与职涯
-> - **1900** 出生于俄罗斯帝国基辅（现乌克兰首都），青年时期在俄国内战中参加白军，后流亡德国获柏林大学物理化学博士学位。
+> - **1900** 出生于俄罗斯帝国基辅（现乌克兰首都），青年时期在俄国内战中参加白军，后流亡德国获[[University of Berlin|柏林大学]]物理化学博士学位。
 > - **1926** 移民美国并在普林斯顿大学任教，1930 年转入哈佛大学化学系，长期深耕化学动力学、热化学与炸药物理反应机制。
-> - **1940–1945** 二战期间加入国防研究委员会（NDRC），出任[[Manhattan Project|曼哈顿工程]]洛斯阿拉莫斯国家实验室爆轰物理部门（X-Division）负责人，发明关键的内向爆炸炸药透镜（Explosive Lenses），确保了第一颗原子弹试验与胖子原子弹内爆聚能成功。
+> - **1940–1945** 二战期间加入国防研究委员会（NDRC），出任[[Manhattan Project|曼哈顿工程]]洛斯阿拉[[Marcel Mauss|莫斯]][[Chinese National Laboratories|国家实验室]]爆轰物理部门（X-Division）负责人，发明关键的内向爆炸炸药透镜（Explosive Lenses），确保了第一颗原子弹试验与胖子原子弹内爆聚能成功。
 > - **1959–1961** 接替[[James R. Killian Jr.|詹姆斯·基利安]]出任德怀特·D·艾森豪威尔总统科技特别助理兼白宫科学顾问委员会（PSAC）主席，积极主导美苏核不扩散谈判与限核条约前期协商。
 > - **1963** 担任美国国家科学院副院长期间创立常设“科学与公共政策委员会”（COSPUP）并任首任主席，受国会委托起草具有里程碑意义的《基础研究与国家目标》。[[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 39)]]
 > - **1968–1982** 因反对越南战争毅然辞去[[Department of Defense|五角大楼]]科技咨询职务，晚年出任“宜居世界理事会”（Council for a Livable World）主席，全力投身民间反核与核裁军和平运动。

@@ -9,7 +9,7 @@ aliases:
 summary: "攻读博士学位阶段学术训练的终结性成果与独立研究载体；在卓越科学人才成长中兼具直接奠定突破性成果的“创新基石”（产品卓越）与形塑问题意识、方法规范的“训练载体”（过程底色）双重属性。"
 type: concept
 domain: "higher-education"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -50,7 +50,8 @@ related_methods:
   - "[[Curriculum Vitae Analysis]]"
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[University of Berlin]]"
 related_arguments:
   - "[[Argument_Zhang_Zhao_2026_EDR]]"
 confidence: high
@@ -134,7 +135,7 @@ updated: 2026-12-21
 ---
 
 > [!dev-timeline] 概念演变
-> - **1810s — 现代学术型博士学位制度奠基** 德国柏林洪堡大学创立现代[[Research Universities|研究型大学]]体系，确立以提交展现独立原创性学术贡献的专著性论著作为哲学博士（Ph.D.）授予的法定标准。
+> - **1810s — 现代学术型博士学位制度奠基** 德国[[University of Berlin|柏林洪堡大学]]创立现代[[Research Universities|研究型大学]]体系，确立以提交展现独立原创性学术贡献的专著性论著作为哲学博士（Ph.D.）授予的法定标准。
 > - **1900s–1950s — 欧美研究生院制度化与学科分化** 美国约翰斯·霍普金斯大学与芝加哥大学等完善博士研究生院制度，博士学位研究从单纯哲学思辨走向[[Scientific Method|经验科学]]实验与系统文献考据。
 > - **2000s 至今 — 组合式学位成果兴起与价值双重属性反思** 面对知识生产加速，以多篇已发表成果拼装构成的组合式学位专著（Paper-based Thesis）在理工医学领域广泛普及；学界就博士培养的“产品卓越”与“育人过程底色”展开系统反思。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 36–37)]]
 

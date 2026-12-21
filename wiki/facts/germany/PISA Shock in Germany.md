@@ -11,7 +11,7 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 45
+fact_related_count: 47
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Critical Pedagogy]]"
   - "[[Topological Spatialisation]]"
   - "[[Global Universities Rankings]]"
+  - "[[Educational Space]]"
   - "[[Tripartite School System]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -62,6 +63,7 @@ related_facts:
   - "[[Chemie im Kontext]]"
   - "[[Physik im Kontext]]"
   - "[[Klieme Report]]"
+  - "[[University of Berlin]]"
   - "[[Institute for Educational Quality Improvement]]"
   - "[[Gesamtstrategie zum Bildungsmonitoring]]"
   - "[[Gesamtschule]]"
@@ -77,7 +79,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-12-06
+updated: 2026-12-21
 ---
 
 ---
@@ -95,7 +97,7 @@ updated: 2026-12-06
 
 > [!dev-timeline] 事件推进历程
 > - **2001–2002 — 震荡爆发与紧急政治动员** 2001 年 12 月主流媒体全面引爆“教育大国衰落”焦虑，德国媒体累计刊发报道达 687 个版面（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, p. 29]]）；[[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]] 迅速打破党派门户之见，于 2002 年通过“七大优先行动领域”，并设立情境化理科教学改进项目（[[SINUS]]、[[Chemie im Kontext|CHIK]] 与 [[Physik im Kontext|PIKO]]）直接对接测评框架。（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, pp. 29–30]]；[[Argument_Hartong_2018_GSE|Hartong, 2018, pp. 136–138]]）
-> - **2003–2006 — 产出标准确立与[[Data Infrastructure|数据基础设施]]装配** 依据《[[Klieme Report|克利姆报告]]》（Klieme Report）于 2003–2004 年颁布首批国家教育标准（NES）；2004 年在柏林洪堡大学创立[[Institute for Educational Quality Improvement|教育质量发展研究所]]（IQB）作为国家[[Center of Calculation|计算中心]]；2006 年 KMK 颁布《[[Gesamtstrategie zum Bildungsmonitoring|国家教育监测总体战略]]》（Gesamtstrategie zum Bildungsmonitoring），建立三级联动监测体系。[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 138–144)]]
+> - **2003–2006 — 产出标准确立与[[Data Infrastructure|数据基础设施]]装配** 依据《[[Klieme Report|克利姆报告]]》（Klieme Report）于 2003–2004 年颁布首批国家教育标准（NES）；2004 年在[[University of Berlin|柏林洪堡大学]]创立[[Institute for Educational Quality Improvement|教育质量发展研究所]]（IQB）作为国家[[Center of Calculation|计算中心]]；2006 年 KMK 颁布《[[Gesamtstrategie zum Bildungsmonitoring|国家教育监测总体战略]]》（Gesamtstrategie zum Bildungsmonitoring），建立三级联动监测体系。[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 138–144)]]
 > - **2006–2015 — 科层理性常态化与学业指标回升** 官员转向针对前置假设的实证分析，设立专职数据分析编制；联邦投资 40 亿欧元推动全日制学校普及。至 2012–2015 年周期，德国 [[PISA]] 成绩稳步回升至 [[OECD]] 均线以上，社会阶层差距显著收窄。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, pp. 490–492)]]；[[Argument_Li_2025_HSSC|(Li et al., 2025)]]
 
 ---
@@ -156,7 +158,7 @@ updated: 2026-12-06
 > [!citation-card] 代表性史学论著引言：[[Sigrid Hartong|哈通]]论德国[[Topological Spatialisation|拓扑治理]]装配
 > 德国依托宪制折中，通过 [[Institute for Educational Quality Improvement|IQB]] [[Center of Calculation|计算中心]]与跨尺度[[Data Infrastructure|数据基础设施]]装配，开创出一种兼顾州自主与国家标准渗透的独特拓扑治理空间，未采纳英美式的市场化惩罚性学校排名榜。[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 138–144)]]
 >
-> *Germany did not adopt market-driven punitive [[Global Universities Rankings|league tables]]... Instead, through the IQB and data infrastructure assemblages, it created a topological governance spatialisation that reassembled federal educational space.*
+> *Germany did not adopt market-driven punitive [[Global Universities Rankings|league tables]]... Instead, through the IQB and data infrastructure assemblages, it created a topological governance spatialisation that reassembled federal [[Educational Space|educational space]].*
 
 ---
 

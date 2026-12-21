@@ -9,9 +9,9 @@ summary: "质性研究中依据研究问题与理论意图系统选取具有丰�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 48
-method_related_level: 4
-method_related_stars: "💎⭐"
+method_related_count: 56
+method_related_level: 5
+method_related_stars: "💎⭐⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual

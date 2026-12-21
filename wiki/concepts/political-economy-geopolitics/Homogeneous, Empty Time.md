@@ -8,10 +8,10 @@ aliases:
 summary: "源自瓦尔特·本雅明历史哲学、经由本尼迪克特·安德森引入民族主义理论的核心时间构念，指脱离神学救赎秩序、由时钟与公历精确度量的客观世俗线性时间。在这一时间轴线中，事件关联表现为横截面上的共时并存与“与此同时”的交错巧合；小说与报纸等印刷资本主义大众媒介将这种时间图式物化为日常生活仪式，为分散隔绝的现代个体将民族想象为在历史中齐步推进的稳固有机体提供了认知基础设施。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 22
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/temporality
   - theme/nationalism
@@ -22,6 +22,8 @@ related_concepts:
   - "[[National Biography]]"
   - "[[Epistemic Infrastructure]]"
   - "[[Epistemology]]"
+  - "[[Global Perspectives]]"
+  - "[[Multilingualism]]"
   - "[[Nationalism]]"
   - "[[Alienation]]"
   - "[[Heterogeneity]]"
@@ -36,7 +38,8 @@ related_instruments: []
 related_persons:
   - "[[Walter Benjamin]]"
   - "[[Benedict Anderson]]"
-related_facts: []
+related_facts:
+  - "[[University of Berlin]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
@@ -45,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -118,7 +121,7 @@ updated: 2026-11-15
 ---
 
 > [!concept-proposition] 命题三｜齐一空洞时间为容纳全球多元文明的客观并存与语言多源演化提供了世俗历史容器
-> **全球视野与圣经神学编年的瓦解机制** 探讨地理大发现与比较语文学如何迫使欧洲摆脱《创世记》神学谱系，在均质世俗时间中确认异质文明与多元语言的并行合法性。
+> **[[Global Perspectives|全球视野]]与圣经神学编年的瓦解机制** 探讨地理大发现与比较语文学如何迫使欧洲摆脱《创世记》神学谱系，在均质世俗时间中确认异质文明与[[Multilingualism|多元语言]]的并行合法性。
 
 > [!claim] Anderson, B.
 > **全球文明并存与创世记神话的解构** 16世纪以来欧洲航海探险深入中国、日本、东南亚与印度，并接触美洲古老帝国；这些独立演进的悠久文明无法被削足适履地塞入《圣经·创世记》的神学编年框架。安德森指出，唯有在齐一而空洞的时间中，这些异质人类社会才能在客观坐标上找到彼此平行并存的合理位置。这一时间认知拓展了欧洲的全球历史视野，促使比较语文学将梵语、象形文字与闪米特语置于均质演化坐标系中，彻底终结了以圣经为中心的救赎历史体系。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, pp. 71–73)]]
@@ -138,7 +141,7 @@ updated: 2026-11-15
 > - **16–18世纪 — 地理大发现与全球文明并存** 面对无法纳入《创世记》神学谱系的非欧古老文明，欧洲在均质世俗时间中确立异质社会的客观并存。[[Argument_Anderson_2016_Verso_Ch05|(Anderson, 2016, pp. 71–72)]]
 > - **16–18世纪 — 美洲新大陆命名实践与共时手足竞争** 美洲冠以“新”字的地名将新与旧确立为在齐一空洞时间中的共时并存，开创了跨大西洋同胞手足竞争的时空感知。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, p. 191)]]
 > - **17–18世纪 — 机械时钟普及与小说多线叙事成型** 机械计时与现代印刷出版重塑城市生活节律，笛福、理查逊等早期小说家奠定共时叙事模式。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, pp. 25–30)]]
-> - **19世纪初 — 革命断裂编码与历史学建制化** 1789年法国大革命“元年”所代表的绝对新颖时间体验，随历史学在大学（柏林大学、索邦大学）的建制化与钟表量产，被重新编码进公元纪年的齐一空洞时间序列。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, pp. 197–204)]]
+> - **19世纪初 — 革命断裂编码与历史学建制化** 1789年法国大革命“元年”所代表的绝对新颖时间体验，随历史学在大学（[[University of Berlin|柏林大学]]、索邦大学）的建制化与钟表量产，被重新编码进公元纪年的齐一空洞时间序列。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, pp. 197–204)]]
 > - **19世纪 — 报纸大众化与标准化世界时确立** 轮转印刷机使大众报纸成为日常消费品，格林尼治标准时间在跨国铁路网中推行，齐一空洞时间在制度与技术层面全球固化。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, pp. 33–36)]]
 > - **19世纪中叶以降 — 民族传记在齐一空洞时间中的逆向生成** 现代民族面对世俗化历史失忆，在齐一空洞时间中构建溯流而上的自传叙事，从当下主权逆向追溯远古起源。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, pp. 209–210)]]
 > - **1940年 — 本雅明批判空洞均质时间** 本雅明在《历史哲学论纲》中反思工业社会空洞时间对人性的[[Alienation|异化]]，提出神圣当下概念对其进行解构。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, p. 24)]]

@@ -10,9 +10,9 @@ subtype: policy
 region: "global"
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 0
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 11
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[UNESCO]]"
 tags:
@@ -55,7 +55,7 @@ updated: 2026-12-21
 ---
 
 > [!claim] 政策核心
-> 《1974年建议书》及其 2022 年修订本将“[[International Understanding|国际理解]]”“合作”与“和平”确立为不可分割的整体，要求各国在贯穿终身的各级各类教育中融入国际视野、[[Multiculturalism|多元文化]]尊重、人权保障、[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]，赋能个体参与从社区到全球层面的和平与可持续发展决策和行动。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
+> 《1974年建议书》及其 2022 年修订本将[[International Understanding|国际理解]]、合作与和平确立为不可分割的整体，要求各国在贯穿终身的各级各类教育中融入国际视野、[[Multiculturalism|多元文化]]尊重、人权保障、[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]，赋能个体参与从社区到全球层面的和平与可持续发展决策和行动。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 通过教育消除冲突根源，保障人权，促进各国与各民族和平共处、文化互鉴与团结合作，建设和平、公正、平等、包容、健康和可持续的社会。

@@ -45662,6 +45662,17 @@
     "subtype": "organization"
   },
   {
+    "title": "House of Wisdom",
+    "type": "fact",
+    "path": "wiki/facts/asia/House of Wisdom.md",
+    "aliases": [
+      "智慧宫",
+      "Bayt al-Hikma",
+      "Grand Library of Baghdad"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "SEA-PLM",
     "type": "fact",
     "path": "wiki/facts/asia/SEA-PLM.md",
@@ -46897,6 +46908,17 @@
       "国家重点实验室",
       "National Key Laboratories",
       "重组后全国重点实验室"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Taixue",
+    "type": "fact",
+    "path": "wiki/facts/china/Taixue.md",
+    "aliases": [
+      "太学",
+      "长安太学",
+      "Imperial Academy"
     ],
     "subtype": "organization"
   },
@@ -49444,6 +49466,17 @@
     "subtype": "policy"
   },
   {
+    "title": "Ferry Laws",
+    "type": "fact",
+    "path": "wiki/facts/france/Ferry Laws.md",
+    "aliases": [
+      "费里法案",
+      "Lois Jules Ferry",
+      "Jules Ferry Laws"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "French Baccalaureat 2021 Reform",
     "type": "fact",
     "path": "wiki/facts/france/French Baccalaureat 2021 Reform.md",
@@ -50078,6 +50111,17 @@
       "州文化部长会议",
       "Kultusministerkonferenz",
       "KMK"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "University of Berlin",
+    "type": "fact",
+    "path": "wiki/facts/germany/University of Berlin.md",
+    "aliases": [
+      "柏林大学",
+      "柏林洪堡大学",
+      "Humboldt University of Berlin"
     ],
     "subtype": "organization"
   },
@@ -53000,6 +53044,17 @@
       "印度文化关系委员会",
       "ICCR",
       "印度文化中心网络"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Nalanda Mahavihara",
+    "type": "fact",
+    "path": "wiki/facts/india/Nalanda Mahavihara.md",
+    "aliases": [
+      "那烂陀寺",
+      "Nalanda",
+      "Ancient Nalanda Mahavihara"
     ],
     "subtype": "organization"
   },

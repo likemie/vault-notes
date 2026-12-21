@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 20
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -25,6 +25,7 @@ tags:
   - region/germany
 related_concepts:
   - "[[Geisteswissenschaften]]"
+  - "[[Geisteswissenschaftliche Pädagogik]]"
   - "[[Epistemology]]"
   - "[[Allgemeine Pädagogik]]"
   - "[[Positivism]]"
@@ -36,30 +37,35 @@ related_instruments: []
 related_persons:
   - "[[Wolfgang Mitter]]"
   - "[[Marc-Antoine Jullien]]"
+  - "[[Herman Nohl]]"
   - "[[Johann Friedrich Herbart]]"
   - "[[Michael Sadler]]"
   - "[[Nicholas Hans]]"
+  - "[[Wilhelm Flitner]]"
   - "[[Theodor Litt]]"
   - "[[Friedrich Schneider]]"
   - "[[Joseph Lauwerys]]"
   - "[[Robert Cowen]]"
   - "[[Edmund Husserl]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[European Education]]"
   - "[[SPECTRUM]]"
+  - "[[German Movement]]"
 related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
+  - "[[Argument_Peng_2024_JES]]"
   - "[[Argument_Peng_Wu_2026_JHE]]"
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国哲学家、历史学家与教育理论家，柏林大学哲学讲座教授，生命哲学、现代解释学与德国[[Geisteswissenschaften|精神科学]]教育学（Geisteswissenschaftliche Pädagogik）的创立者。
+> - **身份位置** 德国哲学家、历史学家与教育理论家，[[University of Berlin|柏林大学]]哲学讲座教授，生命哲学、现代解释学与德国[[Geisteswissenschaften|精神科学]]教育学（[[Geisteswissenschaftliche Pädagogik]]）的创立者。
 > - **核心角色** 在[[European Education|欧洲教育]]思想史与比较教育学史中，狄尔泰确立了人文社会科学独立于自然科学的[[Epistemology|认识论]]基础。[[Wolfgang Mitter|沃尔夫冈·米特]]（[[Wolfgang Mitter]]）将其与[[Marc-Antoine Jullien|马克-安托万·朱利安]]（[[Marc-Antoine Jullien]]）以及 19 世纪视学官／教育考察者并列为欧洲比较教育学形成的三大先驱进路之一，开创了 20 世纪主导欧洲比较教育主流的“文化主义”与历史学派传统。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88–89)]]
 > - **代表贡献** 创立精神科学“理解（Verstehen）”方法论、开创历史-解释学比较进路、奠定德国[[Allgemeine Pädagogik|普通教育学]]与精神科学教育学派基石。
 
@@ -73,7 +79,7 @@ updated: 2026-12-17
 > [!timeline] 生平与职涯
 > - **1833** 出生于普鲁士拿骚公国比布里希，早年在海德堡大学与柏林大学攻读神学、历史学与哲学，深受兰克（Leopold von Ranke）历史学派与施莱尔马赫（Friedrich Schleiermacher）解释学熏陶。
 > - **1864** 完成关于施莱尔马赫伦理学思想的教授资格论文，开启大学教职生涯。
-> - **1867–1882** 先后执教于巴塞尔大学（1867 年）、基尔大学（1868 年）与弗罗茨瓦夫大学（1871 年）。1867 年在巴塞尔大学就职报告中率先论述 1770—1800 年德国诗学与哲学运动（后由诺尔发展为[[German Movement|德意志运动]]谱系），系统探索人文社会科学的[[Epistemology|认识论]]基础问题。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 4)]]
+> - **1867–1882** 先后执教于巴塞尔大学（1867 年）、基尔大学（1868 年）与弗罗茨瓦夫大学（1871 年）。1867 年在巴塞尔大学就职报告中率先论述 1770—1800 年德国诗学与哲学运动（后由[[Herman Nohl|诺尔]]发展为[[German Movement|德意志运动]]谱系），系统探索人文社会科学的[[Epistemology|认识论]]基础问题。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 4)]]
 > - **1882** 应聘前往柏林大学，接替洛采（Rudolf Hermann Lotze）的哲学讲座教授席位，在此任教直至逝世。
 > - **1883–1888** 出版《精神科学引论》（1883）并发表《论一种普遍有效教育科学的可能性》（1888），确立精神科学的认识论自主性与历史主义教育学纲领。
 > - **1905–1910** 晚年发表《精神科学中历史世界的建构》，将生命哲学、体验、表现与理解整合为解释学哲学体系。
@@ -119,7 +125,7 @@ updated: 2026-12-17
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 将狄尔泰与朱利安、19 世纪教育考察者并列为欧洲比较教育三大先驱进路，定位其历史—解释学与文化主义主流地位（pp. 88–89）。
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在梳理德国教育学科学化脉络时，指出以狄尔泰为源头的精神科学传统在二战后占据主流，至 20 世纪 60 年代因缺乏可检验命题而受现实主义转向冲击（p. 99）。
-> - [[Argument_Peng_2024_JES|彭正梅 (2024)]] — 考证狄尔泰 1867 年巴塞尔就职报告及《德意志精神史研究》如何开启德意志运动叙事，并经诺尔与弗利特纳转化为精神科学教育学（pp. 4, 6）。
+> - [[Argument_Peng_2024_JES|彭正梅 (2024)]] — 考证狄尔泰 1867 年巴塞尔就职报告及《德意志精神史研究》如何开启德意志运动叙事，并经诺尔与[[Wilhelm Flitner|弗利特纳]]转化为精神科学教育学（pp. 4, 6）。
 
 ---
 

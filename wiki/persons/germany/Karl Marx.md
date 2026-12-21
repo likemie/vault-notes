@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 30
+person_related_count: 31
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -53,6 +53,7 @@ related_persons:
   - "[[Hans-Georg Gadamer]]"
   - "[[Max Horkheimer]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[Aesthetic Theory]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
@@ -81,7 +82,7 @@ updated: 2026-12-21
 
 > [!timeline] 生平与职涯
 > - **1818** 出生于普鲁士莱茵省特里尔城。
-> - **1835–1841** 先后在波恩大学与柏林大学研读法律与哲学，加入青年[[Georg Wilhelm Friedrich Hegel|黑格尔]]派。
+> - **1835–1841** 先后在波恩大学与[[University of Berlin|柏林大学]]研读法律与哲学，加入青年[[Georg Wilhelm Friedrich Hegel|黑格尔]]派。
 > - **1841** 获耶拿大学哲学博士学位，次年出任《莱茵报》主编，开启政治经济学批判。
 > - **1843–1845** 流亡巴黎，发表《1844 年经济学哲学手稿》，提出[[Alienation|异化]]劳动理论。
 > - **1848** 与恩格斯发表《共产党宣言》，投身欧洲 1848 年革命风暴。

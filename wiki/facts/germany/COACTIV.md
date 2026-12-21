@@ -11,7 +11,7 @@ subtype: program
 region: "germany"
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 43
+fact_related_count: 44
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -70,6 +70,7 @@ related_persons:
 related_facts:
   - "[[Max Planck Institute for Human Development]]"
   - "[[PISA]]"
+  - "[[University of Berlin]]"
   - "[[Gymnasium]]"
 related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-10-17
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-12-18
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2001 年启动预研与[[Scale Development|量表开发]]，2003 至 2004 年依托 PISA 开展为期一年的纵向追踪测验，后续数据深化分析与模型建构持续至 2010 年代。
-> - **发起方与资助机制** 由马克斯·普朗克人类发展研究所[[Jürgen Baumert|尤尔根·鲍默特]]（Jürgen Baumert）教授团队联合卡塞尔大学、柏林洪堡大学等机构发起，获得德国研究联合会（DFG）优先级专项资助（SPP 1082）。
+> - **发起方与资助机制** 由马克斯·普朗克人类发展研究所[[Jürgen Baumert|尤尔根·鲍默特]]（Jürgen Baumert）教授团队联合卡塞尔大学、[[University of Berlin|柏林洪堡大学]]等机构发起，获得德国研究联合会（DFG）优先级专项资助（SPP 1082）。
 > - **覆盖范围与对象** 覆盖德国全境各联邦州不同类型完全中学（[[Gymnasium]]）与非完全中学的九年级至十年级数学教师及对应班级学生，构建了由数百名骨干教师及其数万名学生组成的配对嵌套样本。
 > - **核心问题导向** 深刻反思德国在 PISA 2000 遭遇的学业震惊，针对传统教师教育研究中长期悬而未决的经验谜题：教师在大学修习的学科与教学知识，究竟能否真正转化至课堂微观互动并提升学生的数学能力素养。
 

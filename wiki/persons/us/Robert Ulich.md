@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 45
+person_related_count: 47
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -65,7 +65,9 @@ related_persons:
   - "[[Val D. Rust]]"
 related_facts:
   - "[[Dimensions]]"
+  - "[[University of Berlin]]"
   - "[[Reach]]"
+  - "[[Inspired Group]]"
   - "[[Comparative Education Society in Europe]]"
 related_arguments:
   - "[[Argument_Kazamias_2009_ForgottenThemes]]"
@@ -77,7 +79,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-09-06
-updated: 2026-12-09
+updated: 2026-12-21
 ---
 
 ---
@@ -95,7 +97,7 @@ updated: 2026-12-09
 ---
 
 > [!timeline] 生平与职涯
-> - **1890** 出生于德国巴伐利亚（Bavaria）。青年时期先后游学于弗赖堡大学、柏林大学、维尔茨堡大学与莱比锡大学四所历史名校，获哲学博士学位。
+> - **1890** 出生于德国巴伐利亚（Bavaria）。青年时期先后游学于弗赖堡大学、[[University of Berlin|柏林大学]]、维尔茨堡大学与莱比锡大学四所历史名校，获哲学博士学位。
 > - **1920年代** 在魏玛共和国时期出任萨克森州教育部高等教育司司长，并兼任德累斯顿工业大学教育学教授，主持公立大学治理改革与高等教育[[Democratic Education|民主教育]]实验。
 > - **1934** 希特勒上台并推行一体化后，年届 44 岁的乌利希拒绝在政治与良知上向纳粹妥协，辞去教育部公职与大学教席，流亡美国受聘于哈佛大学。
 > - **1934–1960** 任哈佛大学教育研究生院教授，后晋升为詹姆斯·布莱恩特·科南特讲座教授，讲授教育史、哲学与比较教育学，以欧洲文明史视野抵御战后美国教育界的技术功利主义。
@@ -145,7 +147,7 @@ updated: 2026-12-09
 > [!citation-card] 卡扎米亚斯论乌利希的人格风范、耶格尔教化学脉与学术师承
 > 乌利希确实是一位德国优秀传统意义上的古典人文主义学者，这一传统同样孕育了撰写三卷本名著《教化》的维尔纳·耶格尔。乌利希也是一位极具启发性的导师。严格说来，他主要是一位人文主义历史学家与哲学家，但其深邃的史学情怀与人格魅力，直接激励并启迪了他的学生——特别是贝雷迪与我自己——成为秉持历史自觉的比较学者。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, p. 52)]]
 >
-> *Ulich was indeed a classical humanistic scholar in the best sense of the German tradition that also included, among others, Werner Jaeger, his contemporary, who wrote the three-volume classic Paideia... Strictly speaking, he was not a 'comparativist' but a humanistic historian and a philosopher, but he inspired some of his students, specifically George Bereday and myself, to become historically-minded comparativists.*
+> *Ulich was indeed a classical humanistic scholar in the best sense of the German tradition that also included, among others, Werner Jaeger, his contemporary, who wrote the three-volume classic Paideia... Strictly speaking, he was not a 'comparativist' but a humanistic historian and a philosopher, but he [[Inspired Group|inspired]] some of his students, specifically George Bereday and myself, to become historically-minded comparativists.*
 
 > [!citation-card] 拉斯特论乌利希确立比较教育学科人文历史根基
 > 拉斯特等学者在梳理比较教育两百年学术史演进时明确指出：比较教育领域的学科根基，正是由代表着深厚历史与人文倾向的一代学者所确立的，其中包括历史学家坎德尔、施奈德、汉斯、乌利希、卡扎米亚斯等人。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, pp. 122–123)]]

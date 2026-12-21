@@ -7,7 +7,7 @@ title: "Argument_Hartong_2018_GSE"
 argument_key: "Argument_Hartong_2018_GSE"
 argument_display_title: "Towards a topological re-assemblage of education policy? Observing the implementation of performance data infrastructures and ‘centers of calculation’ in Germany"
 argument_kind: "journal-article"
-argument_related_count: 47
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -69,6 +69,7 @@ related_facts:
   - "[[IQB-Bildungstrend]]"
   - "[[Vergleichsarbeiten]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
+  - "[[University of Berlin]]"
   - "[[Zentrum für internationale Bildungsvergleichsstudien]]"
   - "[[Leibniz Institute for Educational Research and Educational Information]]"
   - "[[Institute for Educational Monitoring and Quality Improvement]]"
@@ -87,7 +88,7 @@ sources:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 ---
 
@@ -98,7 +99,7 @@ updated: 2026-12-12
 > 教育治理的跨尺度重组不仅依赖宏观政策[[Discourse|话语]]与行政命令，更依托于将微观教育现象转译为可[[Commensuration\|通约]]数据的绩效数据基础设施；德国在 PISA 震荡后建立的 IQB 作为国家计算中心，通过统筹国家教育标准、联邦州学业达标趋势比较（[[IQB-Bildungstrend]]）与全德[[Vergleichsarbeiten\|校际比较测试]]（Vergleichsarbeiten, VERA）题库，并在内部设立教育研究数据中心（Research Data Centre, FDZ / 德语：Forschungsdatenzentrum），在法律严格禁止公开发布学校排名表与维护各州文化主权的强制度约束下，依然在各州行政边界之间搭建起密集的拓扑连通管道，实现了对基层学校教学实践的远程拓扑规训与政策重组。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 德国在 PISA 震荡后构建的国家教育监测体系，重点考察各州教育与文化部长常设会议（[[Standing Conference of the Ministers of Education and Cultural Affairs]], KMK）的监测战略、柏林洪堡大学教育质量发展研究所（[[Institute for Educational Quality Improvement\|IQB]]）及其研发的跨州数据基础设施。
+> - **对象** 德国在 PISA 震荡后构建的国家教育监测体系，重点考察各州教育与文化部长常设会议（[[Standing Conference of the Ministers of Education and Cultural Affairs]], KMK）的监测战略、[[University of Berlin|柏林洪堡大学]]教育质量发展研究所（[[Institute for Educational Quality Improvement\|IQB]]）及其研发的跨州数据基础设施。
 > - **张力** 德国《基本法》赋予 16 个联邦州的文化主权（Kulturhoheit）及禁止学校排名的法治传统，与全国统一质量基准、数据通约及中央计算中心崛起之间的制度张力。
 > - **贡献** 将[[Topological Spatialisation\|拓扑空间化]]与装配理论有机结合引入教育政策分析，揭示了软性治理背后以数据基础设施为中介的隐秘物质权力，打破了领土尺度与技术中立的二元迷思。
 

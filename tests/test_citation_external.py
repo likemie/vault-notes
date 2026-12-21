@@ -15,7 +15,7 @@ def load(name: str):
     return module
 
 
-external = load("citation_external")
+external = load("citation_index")
 lint = load("vault_lint")
 
 
@@ -39,6 +39,20 @@ In Smith (2018) 与 The World Bank (2017)。
 
 
 class CitationExternalTests(unittest.TestCase):
+    def test_registered_titles_and_institutions_survive_reindexing(self):
+        group = "中国工程院“创新人才”项目组, 2010"
+        title = "《中国共产党历次代表大会数据库》, n.d."
+        saved = {key: {"title": key.split(",")[0]} for key in (group, title)}
+        pages = [
+            ("wiki/a.md", f"（{group}, p. 2）。资料（{title}）。"),
+            ("wiki/b.md", f"`（{title}）`\n## 来源\n（{group}）"),
+        ]
+        hits = external.collect_sightings(pages, set(), saved)
+        self.assertEqual(hits, {key: ["wiki/a.md"] for key in saved})
+        rows, index = external.assemble(saved, hits, [])
+        self.assertEqual(set(index["items"]), set(saved))
+        self.assertEqual(external.assemble(rows, hits, []), (rows, index))
+
     def test_comma_key_normalizes_narrative_and_conjunction(self):
         self.assertEqual(external.comma_key("Smith and Jones (2020a)"), "Smith & Jones, 2020a")
         self.assertEqual(external.comma_key("Smith & Jones, 2020"), "Smith & Jones, 2020")

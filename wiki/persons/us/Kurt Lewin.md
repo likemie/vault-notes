@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 14
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1890"
 died: "1947"
 lifespan: "1890–1947"
@@ -26,10 +26,14 @@ tags:
   - region/us
   - region/germany
 related_concepts:
+  - "[[Erziehungsgemeinschaft]]"
+  - "[[Eget Arbete]]"
+  - "[[Champ]]"
   - "[[Gatekeepers]]"
   - "[[Teacher-as-Researcher]]"
   - "[[Reflexivity]]"
 related_theories:
+  - "[[Theory of Change]]"
   - "[[Ecological Systems Theory]]"
 related_methods:
   - "[[Action Research]]"
@@ -39,30 +43,32 @@ related_persons:
   - "[[Stephen Kemmis]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"
+related_facts:
+  - "[[University of Berlin]]"
 confidence: high
 status: active
 created: 2026-07-18
-updated: 2026-12-02
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德裔美国社会心理学家（1890–1947），先后任教于柏林大学、康奈尔大学、艾奥瓦大学与麻省理工学院（MIT），在 MIT 创立群体动力学研究中心（Research Center for Group Dynamics）。
-> - **核心角色** [[Action Research|行动研究]]的两位开创者之一（与 Corey 并列）；现代社会心理学创始人之一；群体动力学、力场分析与组织变革理论的创立者。
+> - **身份位置** 德裔美国社会心理学家（1890–1947），先后任教于[[University of Berlin|柏林大学]]、康奈尔大学、艾奥瓦大学与麻省理工学院（MIT），在 MIT 创立群体动力学研究中心（Research Center for Group Dynamics）。
+> - **核心角色** [[Action Research|行动研究]]的两位开创者之一（与 Corey 并列）；现代社会心理学创始人之一；群体动力学、力场分析与组织[[Theory of Change|变革理论]]的创立者。
 > - **代表贡献** 提出行动研究的“计划—行动—观察—反思”螺旋模型；创立力场分析与变革三步模型（解冻 ➔ 移动 ➔ 再冻结）；开创群体决策、民主领导与参与式管理研究。
 
 > [!citation-card] Cohen et al. 论勒温创立行动研究的社会变革初衷
-> 勒温最初开展行动研究，明确旨在改变弱势群体在住房、就业、偏见、社会化与培训方面的生活机会。行动与研究的结合使其对研究者、教师以及学术和教育共同体具有持久吸引力。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, pp. 344–345)]]
+> 勒温最初开展行动研究，明确旨在改变弱势群体在住房、就业、偏见、社会化与培训方面的生活机会。行动与研究的结合使其对研究者、教师以及学术和[[Erziehungsgemeinschaft|教育共同体]]具有持久吸引力。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, pp. 344–345)]]
 >
-> *Kurt Lewin's own work (one of action research's founding fathers) was deliberately intended to change the life chances of disadvantaged groups in terms of housing, employment, prejudice, socialization and training.*
+> *Kurt Lewin's [[Eget Arbete|own work]] (one of action research's founding fathers) was deliberately intended to change the life chances of disadvantaged groups in terms of housing, employment, prejudice, socialization and training.*
 
 ---
 
 > [!timeline] 生平与职涯
 > - **1890** 出生于普鲁士莫吉尔诺（今波兰境内）的犹太家庭。
 > - **1916** 获柏林大学心理学博士学位，师从格式塔心理学家 Carl Stumpf。
-> - **1921–1933** 任教于柏林大学心理学研究所，与格式塔心理学派（Wertheimer、Köhler、Koffka）密切合作，发展心理场论（field theory）。
+> - **1921–1933** 任教于柏林大学心理学研究所，与格式塔心理学派（Wertheimer、Köhler、Koffka）密切合作，发展心理场论（[[Champ|field]] theory）。
 > - **1933** 因纳粹上台移居美国，先后在康奈尔大学与艾奥瓦大学儿童福利研究所工作。
 > - **1944** 在麻省理工学院（MIT）创立群体动力学研究中心。
 > - **1946** 发表《行动研究与少数族裔问题》（*Action Research and Minority Problems*），首次系统阐述行动研究的概念与操作程序。

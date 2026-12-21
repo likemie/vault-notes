@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 21
+person_related_count: 22
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -44,6 +44,7 @@ related_persons:
   - "[[Friedrich Nietzsche]]"
 related_facts:
   - "[[German Movement]]"
+  - "[[University of Berlin]]"
   - "[[Sturm und Drang]]"
   - "[[National Education]]"
 related_arguments:
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-12-17
 ---
 
 > [!timeline] 生平与职涯
-> - **1879** 出生于德国柏林。青年时期担任柏林大学哲学教授[[Wilhelm Dilthey|狄尔泰]]的助手，深受其[[Geisteswissenschaften|精神科学]]与生命哲学影响。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 4)]]
+> - **1879** 出生于德国柏林。青年时期担任[[University of Berlin|柏林大学]]哲学教授[[Wilhelm Dilthey|狄尔泰]]的助手，深受其[[Geisteswissenschaften|精神科学]]与生命哲学影响。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 4)]]
 > - **1911** 发表《德意志运动和理想主义体系》（*Die Deutsche Bewegung und die idealistischen Systeme*），将德意志运动界定为与[[Enlightenment|启蒙运动]]相对立的新时代，反对理性主义对生命总体性的肢解。[[Argument_Peng_2024_JES|(彭正梅, 2024, p. 4)]]
 > - **20 世纪上半叶** 出版《德国教育运动及其理论》（*Die pädagogische Bewegung in Deutschland und ihre Theorie*），将乡村教育之家、艺术教育、劳作学校等改革教育学流派概括为统一的德意志精神运动，并指导[[Wilhelm Flitner|威廉·弗利特纳]]（Wilhelm Flitner）等学者。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 6–7)]]
 > - **1960** 逝世。其讲义与论文集《德意志运动：1770–1830 年精神史讲演与论文集》（*Die Deutsche Bewegung*）于 1970 年出版。[[Argument_Peng_2024_JES|(彭正梅, 2024, pp. 5, 14)]]

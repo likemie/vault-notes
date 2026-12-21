@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: global
 person_region: "global"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 20
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "c. 1986"
 died: ""
 lifespan: "c. 1986–至今"
@@ -41,6 +41,7 @@ related_persons:
   - "[[Gita Steiner-Khamsi]]"
   - "[[Alexandre de Rhodes]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[International School of Geneva]]"
   - "[[PISA]]"
   - "[[Cambridge Assessment International Education]]"
@@ -50,13 +51,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 教育社会学与教育史学者，巴黎社会科学高等学院（École des Hautes Études en Sciences Sociales, EHESS）与日内瓦大学（University of Geneva）联合培养社会学与教育学博士（2014），柏林洪堡大学（Humboldt University of Berlin）历史系访问学者。
+> - **身份位置** 教育社会学与教育史学者，巴黎社会科学高等学院（École des Hautes Études en Sciences Sociales, EHESS）与日内瓦大学（University of Geneva）联合培养社会学与教育学博士（2014），[[University of Berlin|柏林洪堡大学]]（Humboldt University of Berlin）历史系访问学者。
 > - **核心角色** 研究[[International Baccalaureate|国际文凭]]（IB）学校的历史起源、社会阶层结构与全球化扩张，将[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）的[[Champ|场域]]理论与[[Multiple Correspondence Analysis|多重对应分析]]引入[[International Schools|国际学校]]跨国研究。
 > - **代表贡献** 提出[[Candidate Capital|考生资本]]概念；结合历史档案与量化场域分析揭示国际文凭学校内部“既定者”与“局外人”的符号及经济分化，并参与剖析公立教育体系中[[Transnational Accreditation|跨国认证]]的[[Public-Private Partnership|公私合作伙伴关系]]机制。
 

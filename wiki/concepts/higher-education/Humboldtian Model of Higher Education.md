@@ -11,7 +11,7 @@ aliases:
 summary: "19世纪初由威廉·冯·洪堡在创办柏林大学时确立的现代大学制度原型；确立了教学与科研相统一、学术自由与寂寞独处的现代高教三大核心原则，首次打破了中世纪与启蒙时代欧洲大学不从事科研的传统，成为现代研究型大学的奠基母本与全球高等教育转型的制度源头。"
 type: concept
 domain: "higher-education"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Shopping Mall Model of Research Universities]]"
   - "[[Grandes Ecoles]]"
 related_facts:
+  - "[[University of Berlin]]"
   - "[[Land-Grant Colleges]]"
   - "[[Morrill Land-Grant Act of 1862]]"
   - "[[The Royal Society]]"
@@ -50,7 +51,7 @@ updated: 2026-12-21
 ---
 
 > [!def] Humboldtian Model of Higher Education
-> 洪堡高等教育模式（Humboldtian Model of Higher Education）是普鲁士教育改革家威廉·冯·洪堡（Wilhelm von Humboldt）于 1809–1810 年主持创办柏林大学（今柏林洪堡大学）时确立的现代[[Research Universities|研究型大学]]办学理念与制度组织[[Paradigm|范式]]；该模式从根本上推翻了中世纪至 18 世纪欧洲大学仅作为“既有已知知识传播中介”的狭隘经院传统，首次在世界高等教育史上将**科学研究（[[Knowledge Production|知识生产]]）** 提升为大学教授的法定核心天职，并确立了**教学与科研相结合（Einheit von Lehre und Forschung）** 的不可分割性。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 31–33)]]
+> 洪堡高等教育模式（Humboldtian Model of Higher Education）是普鲁士教育改革家威廉·冯·洪堡（Wilhelm von Humboldt）于 1809–1810 年主持创办[[University of Berlin|柏林大学]]（今柏林洪堡大学）时确立的现代[[Research Universities|研究型大学]]办学理念与制度组织[[Paradigm|范式]]；该模式从根本上推翻了中世纪至 18 世纪欧洲大学仅作为“既有已知知识传播中介”的狭隘经院传统，首次在世界高等教育史上将**科学研究（[[Knowledge Production|知识生产]]）** 提升为大学教授的法定核心天职，并确立了**教学与科研相结合（Einheit von Lehre und Forschung）** 的不可分割性。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 31–33)]]
 
 > [!concept-lens] 概念透镜
 > - **制度突破** 打破长达数百年将科学发现排斥在大学体制之外、仅依托私人赞助或外部王室科学院的旧格局，使大学一跃成为国家知识生产的中心。

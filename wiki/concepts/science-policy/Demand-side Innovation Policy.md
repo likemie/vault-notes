@@ -2,7 +2,7 @@
 summary: "指国家通过公共采购、预商用采购、标准制定、催化性法规与示范项目等手段，主动培育、汇聚与定向引导市场需求，以化解前沿技术早期市场不确定性并加速创新扩散的公共政策体系；是使命导向政策塑造新兴市场的核心支柱。"
 type: concept
 domain: "science-policy"
-related_count: 36
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -105,7 +105,7 @@ aliases:
 > - **创新公共采购（Public Procurement of Innovation, [[Patient and Public Involvement|PPI]]）** 政府直接运用公共财政购买前沿创新产品，为新技术提供首台套应用场景与规模经济支撑。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 788–790)]]
 > - **预商用采购（Pre-Commercial Procurement, PCP）** 在技术研发阶段即向多家竞争性团队订购不同技术路线的原型机方案，兼顾多路线探索与竞争活力。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 794–796)]]
 > - **微观[[Learning Economy|学习经济]]与首购托底（Learning Economy & First-Buyer Underwriting）** 在商业化元年由公共采购全额包揽初期产出（如 1962 年军品包揽 100% 集成电路），保障企业无后顾之忧地扩充产能并推动累计产量翻番，释放制造成本下降 20%–30% 的微观学习曲线效应，促使价格大幅下降直至跨越民用普及门槛。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 7–9)]]
-> - **催化性规制与动态标准（Catalytic Regulation & Stringent Standards）** 设定倒逼式技术性能标准（如汽车排放标准、建筑近零能耗标准），淘汰落后[[Technological Trajectories|技术轨道]]。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 796–797)]]
+> - **催化性规制与动态标准（Catalytic Regulation & Stringent Standards）** 设定强制性技术性能标准（如汽车排放标准、建筑近零能耗标准），淘汰落后[[Technological Trajectories|技术轨道]]。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 796–797)]]
 > - **先导市场与应用示范工程（Lead Markets & Pilot Demonstrations）** 在特定城市或关键战略工程划定先行试验区，通过[[Demonstration Effect|示范效应]]消除社会与市场的技术不确定性，支持新技术在真实复杂环境下的快速部署与敏捷迭代。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 796–798)]]; [[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 5–6)]]
 
 > [!logic-map]- 需求侧创新政策的传导机制
@@ -145,9 +145,9 @@ aliases:
 
 > [!dev-timeline] 概念演变
 > - **1950s–1970s — 冷战国防采购实践探索** 美国军方与[[National Aeronautics and Space Administration|国家航空航天局]]（NASA）通过对半导体器件和大型计算机的 100% 首发托底采购，创造了需求侧政策塑造微电子革命的历史经验原型。
-> - **1978 — 战后高科技采购微观[[Learning Economy|学习经济]]实证奠基** [[Jerome E. Schnee|施尼]]（[[Argument_Schnee_1978_RP|Schnee, 1978]]）与[[John E. Tilton|蒂尔顿]]（Tilton, 1971）实证揭示空间与国防采购对半导体、集成电路和计算机的初期拉动作用，确立 100% 首购托底与累计产量倍增导致成本下降 20%–30% 的微观需求侧传导机制。
+> - **1978 — 战后高科技采购微观[[Learning Economy|学习经济]]实证分析** [[Jerome E. Schnee|施尼]]（[[Argument_Schnee_1978_RP|Schnee, 1978]]）与[[John E. Tilton|蒂尔顿]]（Tilton, 1971）实证揭示空间与国防采购对半导体、集成电路和计算机的初期拉动作用，确立 100% 首购托底与累计产量倍增导致成本下降 20%–30% 的微观需求侧传导机制。
 > - **1980s — 创新政策工具箱系统分类** 罗思韦尔（Roy Rothwell）在《工业创新与政府政策》中系统提出公共采购、法规标准与用户补贴等需求侧[[Supply, Demand, and Environmental Policy Instruments|创新政策工具分类]]。
-> - **2007 — 欧洲先导市场倡议与理论奠基** 埃德勒（Jakob Edler）与乔治乌（Luke Georghiou）正式提出需求侧创新政策综合理论框架，推动[[EU|欧盟]]设立创新公共采购（[[Patient and Public Involvement|PPI]]）与预商用采购（PCP）政策体系。
+> - **2007 — 欧洲先导市场倡议与框架确立** 埃德勒（Jakob Edler）与乔治乌（Luke Georghiou）正式提出需求侧创新政策综合理论框架，推动[[EU|欧盟]]设立创新公共采购（[[Patient and Public Involvement|PPI]]）与预商用采购（PCP）政策体系。
 > - **2011 — 采购生命周期与跨领域移植边界** 莫厄里基于半导体、计算机和软件史，揭示需求侧采购在技术早期与成熟期的效力分化规律，并阐明向能源脱碳领域迁移时的规制配合前提。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 159–188)]]
 > - **2018 — 三代使命导向政策中的[[Market Shaping and Creating|市场塑造]]** 卡特尔与[[Mariana Mazzucato|马祖卡托]]将战略公共采购确立为[[Mission-Oriented Innovation Policy|使命导向创新政策]]（狮子形态与第三代政策）塑造与创造全新市场的核心支柱。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 787–813)]]
 

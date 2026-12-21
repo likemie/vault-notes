@@ -11,9 +11,9 @@ summary: "由 Jon Kleinberg（1999）提出的有向图节点中心度互促迭�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 5
-method_related_level: 0
-method_related_stars: "☆"
+method_related_count: 12
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -23,30 +23,37 @@ tags:
 related_concepts:
   - "[[Placement Power]]"
   - "[[Scientific Hegemony]]"
+  - "[[Unit of Analysis]]"
+  - "[[Construct Validity]]"
+  - "[[Variable]]"
+  - "[[Coauthorship Network]]"
 related_theories: []
 related_methods:
   - "[[Bibliometric Analysis]]"
+  - "[[Network Analysis]]"
   - "[[Binary Logistic Regression]]"
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[Victorian HITS and Literacy Toolkit]]"
+  - "[[University of Berlin]]"
 related_arguments:
   - "[[Argument_VonDerHeyden_Heinze_2025_PLOSONE]]"
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Hyperlink-Induced Topic Search
-> 超链接诱导主题搜索算法（Hyperlink-Induced Topic Search, HITS），又称枢纽与权威算法（Hubs and Authorities），是由乔恩·克莱因伯格（Jon Kleinberg, 1999）提出的有向图节点拓扑分析算法。输入有向网络的邻接矩阵，通过枢纽值（Hub Score）与权威值（Authority Score）的相互迭代与归一化，输出刻画各节点指向质量与被指向声望的稳健特征向量。在科学社会学与科学计量学中，该方法被用于测度科研机构发出高质量推荐（Hub）与被高水平同行认可（Authority）的结构性地位。[[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, pp. 6–7)]]
+> 超链接诱导主题搜索算法（Hyperlink-Induced Topic Search, [[Victorian HITS and Literacy Toolkit|HITS]]），又称枢纽与权威算法（Hubs and Authorities），是由乔恩·克莱因伯格（Jon Kleinberg, 1999）提出的有向图节点拓扑分析算法。输入有向网络的邻接矩阵，通过枢纽值（Hub Score）与权威值（Authority Score）的相互迭代与归一化，输出刻画各节点指向质量与被指向声望的稳健特征向量。在科学社会学与[[Bibliometric Analysis|科学计量学]]中，该方法被用于测度科研机构发出高质量推荐（Hub）与被高水平同行认可（Authority）的结构性地位。[[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, pp. 6–7)]]
 
 > [!method-scope] 方法范围
 > - **测量或估计对象** 链接 [[Placement Power]] 与 [[Scientific Hegemony]]。测度有向关系网络中节点的权威声誉与推举能力。
 > - **问题类型** 网络拓扑分析、学术声誉评价与节点中心度测度。
-> - **分析单位** 科研机构、大学院系、学术学者、学术期刊或网页。
+> - **[[Unit of Analysis|分析单位]]** 科研机构、大学院系、学术学者、学术期刊或网页。
 > - **输入数据** 有向加权或非加权网络邻接矩阵（如机构间提名矩阵、引文链接矩阵）。
 > - **输出形式** 介于 0 到 1 之间的归一化枢纽中心度向量与权威中心度向量。
 
@@ -58,7 +65,7 @@ updated: 2026-11-21
 ---
 
 > [!method-position] 方法定位
-> - **构念效度** 区别于简单的入度与出度计数，HITS 算法通过邻域节点的质量进行递归赋权，能准确识别出由于连接了重要节点而获得高阶声望的网络结构位置。
+> - **[[Construct Validity|构念效度]]** 区别于简单的入度与出度计数，HITS 算法通过邻域节点的质量进行递归赋权，能准确识别出由于连接了重要节点而获得高阶声望的网络结构位置。
 > - **研究者判断** 决定邻接矩阵的边权设定（二值化或频数加权）、迭代终止阈值 $\epsilon$ 与最大迭代轮次。
 > - **有效性标准** 特征向量幂迭代的数值稳定性与节点相对位次排序的一致性。
 > - **不声称回答的问题** 描述性拓扑指标不能推导出行动主体的主观动机，亦不能单独作为因果效应识别的充分证据。
@@ -70,7 +77,7 @@ updated: 2026-11-21
 
 > [!dev-timeline] 方法演变
 > - **1999 — 算法提出** Jon Kleinberg 在 *Journal of the ACM* 提出超链接网络环境下的 Hub 与 Authority 互促递归模型。
-> - **2000 年代初 — 科学计量学引入** 被广泛应用于学术评价与引文网络分析，用于识别高影响力学术期刊与核心研究团队。
+> - **2000 年代初 — 科学计量学引入** 被广泛应用于学术评价与引文[[Network Analysis|网络分析]]，用于识别高影响力学术期刊与核心研究团队。
 > - **2025 — 科学制度史应用** von der Heyden 与 Heinze（2025）将其拓展应用于跨越 70 年的诺贝尔奖提名档案网络，揭示美德科学霸权转移中的大学拓扑地位重构。
 
 ---
@@ -141,7 +148,7 @@ updated: 2026-11-21
 > hubs, authorities = nx.hits(G, max_iter=200, tol=1e-8, normalized=True)
 > ```
 
-> [!method-stack] 变量与诊断
+> [!method-stack] [[Variable|变量]]与诊断
 > - **数据结构** 有向加权图，节点为机构实体，有向边为提名推荐关系。
 > - **变量** 出边权重对应提名次数，入边权重对应被提名频次。
 > - **识别假设** 网络具备充分的弱连通性，不存在完全孤立的双向不连通子图主导全局主特征向量。
@@ -152,13 +159,13 @@ updated: 2026-11-21
 > [!method-fit] 适用判断
 > - **适合使用** 有向推荐网络、学术同行评选、科技成果引文网络以及具有非对称引用特征的高校声誉格局分析。[[Argument_VonDerHeyden_Heinze_2025_PLOSONE|(von der Heyden & Heinze, 2025, pp. 6–7)]]
 > - **谨慎使用** 节点间双向互惠连接极高或自环极密集的局部网络，需剔除自荐或进行权重平滑。
-> - **不适合使用** 无向合作网络（如合著网络），无向图上矩阵对称将退化为普通度中心度特征向量。
+> - **不适合使用** 无向合作网络（如[[Coauthorship Network|合著网络]]），无向图上矩阵对称将退化为普通度中心度特征向量。
 
 ---
 
 > [!method-limits] 方法局限
 > - **团伙偏误风险** 少数机构之间的密集互荐可能垄断主特征向量，掩盖其他具有重要价值但连接分散的节点。
-> - **历史消歧挑战** 历史大学重组与院系变迁（如巴黎大学与柏林洪堡大学的历史沿革）对节点归属口径高度敏感。
+> - **历史消歧挑战** 历史大学重组与院系变迁（如巴黎大学与[[University of Berlin|柏林洪堡大学]]的历史沿革）对节点归属口径高度敏感。
 > - **误用风险** 将算法计算出的权威得分直接等同于客观科研学术水平，忽略了社会声望累积中的马太效应。
 > - **补救方式** 结合定性历史档案分析、剔除自校自荐边、引入多元逻辑回归对外部变量进行统计控制。
 

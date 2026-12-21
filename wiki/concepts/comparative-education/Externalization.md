@@ -8,7 +8,7 @@ aliases:
 summary: "比较教育学与社会学系统论的核心分析概念，指教育系统根据自身内部问题构型与反思情境，通过在语义上将内部矛盾投射到外部参照系或传统记忆中来为改革或抵制提供正当性辩护的策略性建构过程。"
 type: concept
 domain: "comparative-education"
-related_count: 45
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -60,6 +60,7 @@ related_facts:
   - "[[German Dual Education System]]"
   - "[[PISA]]"
   - "[[Gesamtschule]]"
+  - "[[University of Berlin]]"
   - "[[Ministry of Education, Culture, Sports, Science and Technology]]"
   - "[[American Attraction to Japanese Education 1980s]]"
   - "[[Late Qing Borrowing of Japanese Education]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-06
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -161,7 +162,7 @@ updated: 2026-12-18
 
 > [!dev-timeline] 概念演变
 > - **1990 — 比较方法[[Epistemology|认识论]]奠基** [[Jurgen Schriewer|于尔根·施里韦尔]]（[[Jurgen Schriewer]]）系统提出外化概念，将其定位为比较教育方法论摆脱客观[[Positivism|实证主义]]幻象的认识论工具。
-> - **1990s — 洪堡学派与系统论世界体系综合** 两德统一后，施里韦尔在柏林洪堡大学主持比较教育研究所，创新性地将[[Niklas Luhmann|卢曼]][[Autopoiesis|自创生]]系统论与[[World-Systems Theory|世界体系理论]]融为一体，确立了“向世界参照外化”的宏观比较[[Paradigm|范式]]。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 93)]]
+> - **1990s — 洪堡学派与系统论世界体系综合** 两德统一后，施里韦尔在[[University of Berlin|柏林洪堡大学]]主持比较教育研究所，创新性地将[[Niklas Luhmann|卢曼]][[Autopoiesis|自创生]]系统论与[[World-Systems Theory|世界体系理论]]融为一体，确立了“向世界参照外化”的宏观比较[[Paradigm|范式]]。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 93)]]
 > - **2003–2004 — [[Discourse|话语]]形成与双层结构分立** Schriewer & Martinez 提出“进化过程（客观结构变化）”与“语义建构（话语策略包装）”完全分立的双层分析模型。
 > - **2006 — [[Cross-National Attraction|跨国吸引力]]模型与双向对称拓展** [[Jeremy Rappleye|杰里米·拉普利]]将外化整合入跨国吸引力[[Concept Mapping|概念地图]]，确立了外化到国际趋势与外化到传统的双向操作[[Paradigm|范式]]。
 > - **2009 — [[Governing by Numbers|数字治理]]与跨国基准的策略性外在化** [[Argument_Grek_2009_JEdPolicy|Grek (2009, pp. 34–35)]] 将外化机制引入跨国大型评估分析，揭示各国政府如何借由援引[[OECD|经合组织]]数据与“世界态势”为国内争议性改革提供科学证据背书，同时向国际受众展示对全球竞争规范的追随。
