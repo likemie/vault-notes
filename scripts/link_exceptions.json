@@ -4553,6 +4553,62 @@
     {
       "sentence": "**俄罗斯（莫斯科国立大学）**",
       "target": "wiki/persons/france/Marcel Mauss.md"
+    },
+    {
+      "sentence": "综合排名长期看既会拉大高校贫富差距，又会逼得各类院校千校一面，欧洲正通过《柏林原则》、CHE 大学排名和多方案分类法来守住高教多样性。",
+      "target": "wiki/methods/quantitative/Correlated and Hierarchical Effects Model.md"
+    },
+    {
+      "sentence": "CHE 直言世上没有全能的唯一最佳大学，在全校总榜里，随机波动造成的一点点分数差很容易被误当成真实实力差距。",
+      "target": "wiki/methods/quantitative/Correlated and Hierarchical Effects Model.md"
+    },
+    {
+      "sentence": "全球学者声誉调查 40%、全球雇主调查 10%、师生比 20%、师均 ISI 引文 20%、国际生比例 5%、国际教职比例 5%",
+      "target": "wiki/concepts/comparative-education/Import Substitution Industrialisation.md"
+    },
+    {
+      "sentence": "世界银行 2003 年 38 个国家与地区的购买力平价（Purchasing Power Parity, PPP）国民总收入（GNI）与人口数据（World Bank, 2006；其余无前 500 强高校的国家合并为一组）；NSB 1988 与 2001 年经济合作与发展组织（Organisation for Economic Co-operation and Development, OECD）成员及主要对照国科学与工程（含医学与社科）期刊文章产出数据（NSB, 2006）；美国科技信息研究所（Institute for Scientific Information, ISI；ISI, 2006）高被引科学家（Highly Cited Researchers, HiCi）国别与院校分布。",
+      "target": "wiki/concepts/comparative-education/Import Substitution Industrialisation.md"
+    },
+    {
+      "sentence": "2006 年 HiCi 分布极度向美倾斜（ISI, 2006）：美国 3,614 人，德国 224 人，日本 221 人，加拿大 162 人，法国 138 人，澳大利亚 101 人，瑞士 94 人，瑞典 55 人，中国 20 人，印度尼西亚为 0；单哈佛及附属机构就有 168 人（超过法国或加拿大全国），斯坦福 132 人（超过瑞士全国），伯克利 82 人，麻省理工 74 人，剑桥 42 人。",
+      "target": "wiki/concepts/comparative-education/Import Substitution Industrialisation.md"
+    },
+    {
+      "sentence": "**引文滞后与出版商利益嫌疑** 引文数据取自 20 世纪 90 年代后半期，衡量的是过去的积累，反映不了当下的科研潜能（尽管当下潜能确实难测）；此外，汤森集团自己既出期刊又管 ISI 收录门槛，外界质疑其可能优待自家期刊，只是这一点难以直接核实。",
+      "target": "wiki/concepts/comparative-education/Import Substitution Industrialisation.md"
+    },
+    {
+      "sentence": "欧洲借《柏林原则》与德国 CHE 分学科排名打破全校总榜",
+      "target": "wiki/methods/quantitative/Correlated and Hierarchical Effects Model.md"
+    },
+    {
+      "sentence": "**国际排名专家组（International Rankings Expert Group, IREG）与《柏林原则》** 2004 年由联合国教科文组织（United Nations Educational, Scientific and Cultural Organization, UNESCO）欧洲高等教育中心（布加勒斯特）与美国高等教育政策研究所（Institute for Higher Education Policy, IHEP；华盛顿）共同发起，联合德国 CHE 于 2006 年 5 月发布《高等教育机构排名柏林原则》（UNESCO/IHEP, 2006），从**排名目的**、**指标设计与加权**、**数据采集处理**、**结果发布**四块立下规矩，督促编榜机构对自身质量负责。",
+      "target": "wiki/methods/quantitative/Correlated and Hierarchical Effects Model.md"
+    },
+    {
+      "sentence": "case] 标杆案例：德国 CHE 与《时代周报》分学科交互排名及国际扩散",
+      "target": "wiki/methods/quantitative/Correlated and Hierarchical Effects Model.md"
+    },
+    {
+      "sentence": "**泛欧扩张与国际口碑** 德国 CHE 联合周报《时代周报》（*Die Zeit*）推出该排名（Center for Higher Education Development, 2005），覆盖德国全部高校并已延伸至瑞士和奥地利，荷兰与比利时弗兰德斯准备加入，部分北欧高校也表达兴趣，颇具发展为泛欧体系的势头。",
+      "target": "wiki/methods/quantitative/Correlated and Hierarchical Effects Model.md"
+    },
+    {
+      "sentence": "**多边立规、分学科交互排名与多方案分类法是治本出路** 各国应主动通过多边机制参与规则制定，依托《柏林原则》、德国 CHE 大学排名与多方案分类法打造干净排名，警惕总榜直接绑架国家问责、质保与拨款决策。",
+      "target": "wiki/methods/quantitative/Correlated and Hierarchical Effects Model.md"
+    },
+    {
+      "sentence": "**3,614 / 20** 2006 年汤森 ISI 高被引科学家（HiCi）在美国与中国的分布人数（单哈佛及附属机构就占 168 人）。",
+      "target": "wiki/concepts/comparative-education/Import Substitution Industrialisation.md"
+    },
+    {
+      "sentence": "**出版商利益偏向难以查证** 汤森集团在决定哪些期刊进入 ISI 数据库时，是否偏袒自家出版的期刊，公开数据无法直接检验。",
+      "target": "wiki/concepts/comparative-education/Import Substitution Industrialisation.md"
+    },
+    {
+      "sentence": "**高被引学者跨国流动缺实证统计** 受交大排名刺激，ISI 高被引科学家的跨国流动似在增多，但尚无系统调查，全球学术劳动力市场到底扩张了多少仍难估量。",
+      "target": "wiki/concepts/comparative-education/Import Substitution Industrialisation.md"
     }
   ],
   "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md": [

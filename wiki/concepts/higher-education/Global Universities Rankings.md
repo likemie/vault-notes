@@ -9,9 +9,9 @@ aliases:
 summary: "对高等教育机构进行比较性评估和排序的量化工具系统，已成为驱动大学竞争、政策调整和全球高教分层的重要基础设施。"
 type: concept
 domain: "higher-education"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 102
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - university-rankings
@@ -63,6 +63,8 @@ related_concepts:
   - "[[Theoretical Perspective]]"
   - "[[Mobilization of Bias]]"
   - "[[Competition State]]"
+  - "[[Discursive Resilience]]"
+  - "[[Commensuration]]"
   - "[[Science and Technology Studies]]"
   - "[[Technology Transfer]]"
   - "[[Value Neutrality]]"
@@ -96,9 +98,9 @@ related_facts:
   - "[[Berlin Principles on Ranking of Higher Education Institutions]]"
   - "[[Social Mission Score]]"
   - "[[Estudio Comparativo de Universidades Mexicanas]]"
+  - "[[International Rankings Expert Group]]"
   - "[[US News and World Report]]"
   - "[[Quacquarelli Symonds]]"
-  - "[[International Rankings Expert Group]]"
   - "[[UNESCO]]"
   - "[[CWTS Leiden Ranking]]"
   - "[[National Research Council]]"
@@ -118,6 +120,7 @@ related_arguments:
   - "[[Argument_Garcia_Garrido_2009_SpainEU]]"
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
   - "[[Argument_Pusser_Marginson_2013_JHE]]"
+  - "[[Argument_Hamann_2023_HE]]"
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
   - "[[Argument_Zapp_2022_Springer]]"
   - "[[Argument_Marginson_2014_EJE]]"
@@ -249,6 +252,14 @@ updated: 2026-12-22
 
 ---
 
+> [!concept-proposition] 命题七｜全球大学排名依托[[Discursive Resilience|话语韧性]]与批评者收编在持续批判中维系制度化扩张
+> **中观话语互动与批评收编机制** 在宏观新自由主义趋势之外，探讨排名编制机构与学界批评者的公共对话如何将质疑转化为持续改进与合法化的资源。
+
+> [!claim] [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]]
+> **双重回应与方法论批评的制度化收编** 面向关于不平等、机会主义与学术他律的负效应批评及聚焦[[Commensuration|通约]]、透明度和信效度的方法论批评，排名机构一方面以轻描淡写和必然性修辞开展防御性回应，另一方面以需求宣称、科学胜任力展示与年度迭代时间化展开自信式回应。更关键的是，排名机构在联合出版物、[[International Rankings Expert Group|IREG]] 会议与社交媒体中主动邀约学界参与指标改良，使具有建设性取向的方法论批评者因自身主体位置成为排名制度化的非自愿共谋，由此构筑起大学排名的[[Discursive Resilience|话语韧性]]。[[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
@@ -258,6 +269,7 @@ updated: 2026-12-22
 > | **超国家远程操控命题** | 跨国排行榜制造排名焦虑，支撑新公共管理对高校与主权国家的远程操控 | 国际指标联赛、超国家教育治理与政策话语异化 | Rizvi & Lingard |
 > | **分层趋同悖论与制度制衡** | 综合总榜同时拉大纵向等级并抹平横向特色，须借干净排名与多方案分类法护住多元使命 | 《柏林原则》、分学科交互排名与跨国院校分类改革 | Marginson & van der Wende |
 > | **批判性权力规训命题** | 排名借偏见动员与规训效应推动全球战略趋同并服务新自由主义国家议程，但反霸权替代评价仍具可能 | 八大排名指标比对、社会使命评分与墨西哥 ECUM | Pusser & Marginson |
+> | **话语韧性与收编命题** | 排名机构借防御与自信回应及公共对话收编方法论批评者，将外部质疑转化为制度化扩张动力 | 排名方法论声明、联合编著、IREG 会议与社交媒体互动 | Hamann & Ringel |
 
 ---
 
@@ -311,6 +323,7 @@ updated: 2026-12-22
 > | [[Halo Effect]] | 概念 | 解释排名声誉调查如何反复再生产既有老牌名校名气的[[Cognitive Bias\|认知偏误]]机制。 |
 > | [[Carnegie Classification of Institutions of Higher Education]] | 概念 | 美国 2005 年转向多套平行分类的高校分类体系，构成制衡单维综合排名的参照框架。 |
 > | [[Anglo-American Academic Hegemony]] | 概念 | 全球排名借英语引文数据库与诺奖权重持续放大的结构性学术权力优势。 |
+> | [[Discursive Resilience]] | 概念 | 解释全球大学排名如何通过双重回应与批评者收编在广泛质疑中持续扩张的话语机制。[[Argument_Hamann_2023_HE\|(Hamann & Ringel, 2023)]] |
 > | [[Academic Capitalism]] | 理论 | 阐释全球排名在学术场域中充当非货币通货与资源配置轴线的政治经济学视角。 |
 > | [[Academic Ranking of World Universities]] | 事实 | 2003 年由上海交通大学发布的首个全球综合研究型大学学术排名。 |
 > | [[Times Higher Education World University Rankings]] | 事实 | 2004 年起发布、高权重纳入声誉调查与国际化指标的全球商业大学榜单。 |
@@ -331,3 +344,4 @@ updated: 2026-12-22
 > - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 对比上海交大与泰晤士排名的指标偏见及跨国科研经济分布，论证综合榜单加剧纵向分层与横向趋同，提出以《柏林原则》、CHE 大学排名与多方案分类法加以制衡。
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 提出六项数据质量与两项行为效应准则评估六大全球排名，指出莱顿与 SCImago 方法质量最高，呼吁停发 QS 与 THE 单一总榜并转向分项与分档比较。
 > - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 运用卢克斯三维权力模型与福柯规训权力比较八大高等教育排名体系，揭示指标趋同背后的偏见动员、新自由主义国家议程及反霸权替代实践。
+> - [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 区分负效应与方法论两类批评，揭示排名机构通过防御回应、自信回应与公共对话收编批评者以维系[[Discursive Resilience|话语韧性]]的机制。

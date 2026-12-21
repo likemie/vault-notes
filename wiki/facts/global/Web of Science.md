@@ -180,7 +180,7 @@ updated: 2026-12-22
 > > [!axis] 商业数据壁垒与语种盲区 vs 全球多源学术数据生态
 > > 科学学与计量学者审视以 WoS 为代表的专有商业引文库在实证研究与全球学术评价中构成的结构性偏差。
 > >
-> > - **语种偏差与商业壁垒批判** 数据库过度偏向成熟易发议题而产生[[Streetlight Effect|街灯效应]]；且超过 90% 收录文献为英语出版物，对[[Regionness|区域性]]母语学术期刊与非西方科学贡献存在显著覆盖盲区；加之昂贵的订阅授权费用，加剧了全球学术机构之间的数据获取不平等。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 341–350)]]
+> > - **语种偏差与商业壁垒批判** 数据库过度偏向成熟易发议题而产生[[Streetlight Effect|街灯效应]]；且超过 90% 收录文献为英语出版物，对[[Regionness|区域性]]母语学术期刊与非西方科学贡献存在显著覆盖盲区；加之昂贵的订阅授权费用，加剧了全球学术机构之间的数据获取不平等。
 > > - **多源[[Record Linkage|实体对齐]]与开放基准构建** 学界主张突破单一商业库依赖，将 WoS 与 [[Scopus]]、OpenAlex 以及公共资助库（如 [[National Science Foundation|NSF]]/[[National Institutes of Health|NIH]]）通过学者[[Author Name Disambiguation|姓名消歧]]与实体链接进行交叉整合，以构建兼顾权威性与[[Open-Mindedness|开放性]]的全景科学学[[Data Infrastructure|数据基础设施]]。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 341–350)]]; [[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 
 > [!lessons] 经验教训与启示
