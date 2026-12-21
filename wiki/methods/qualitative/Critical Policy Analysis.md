@@ -89,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-24
-updated: 2026-12-18
+updated: 2026-12-22
 ---
 
 ---
@@ -184,3 +184,4 @@ updated: 2026-12-18
 > - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 运用批判性政策分析透视[[ASEAN|东盟]]高教政策文本与地缘权力结构，解构欧美与东亚新殖民性对区域一体化的隐性渗透，提出基于本土哲学的去殖民区域主义进路（pp. 3–4）。
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 结合费尔克拉夫三维[[Discourse Analysis|话语分析]]、政策三维视角（驱动力、工具、价值）与巴斯卡[[Explanatory Critique|解释性批判]]，系统解构中国“[[Belt and Road Initiative|一带一路]]”跨国高等教育政策的文本框架、地缘[[Hard Power|硬实力]]配套与国家复兴[[Grand Theory|宏大叙事]]（pp. 677–699）。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 运用教育政策社会学批判分析视角，解构 [[PISA]] 测评框架背后的新自由主义意识形态预设及其作为跨国治理工具的运作逻辑（pp. 418–419）。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 结合批判性权力理论对八大高等教育排名系统的指标构成与规范效应开展比较分析，揭示全球排名与新自由主义国家议程之间的权力关系。

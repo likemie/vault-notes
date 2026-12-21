@@ -105,7 +105,7 @@ related_arguments:
 confidence: medium
 status: stable
 created: '2026-05-11'
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -213,9 +213,17 @@ updated: 2026-12-21
 
 > [!concept-proposition] 命题五｜综合总榜同时拉大纵向等级差距并抹平横向院校特色，须以干净排名与多方案分类法加以制衡
 > **纵向分层与横向趋同悖论及制度制衡** 揭示单一综合排名既扩大院校贫富差距与人才身价断层，又压低职业及教学型院校地位，论证通过透明规则、分学科交互排名与多方案分类法维护高教多元使命的政策路径。
+>
+> > [!claim] [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]]
+> > **纵向等级扩大与横向特色抹平的制度制衡** 综合排名热衷于放大高校与国家间的纵向权力落差，同时遮蔽各校在办学目的和院校类型上的横向特色：当综合[[Research Universities|研究型大学]]成为通往声望的唯一标尺，职业教育和本科教学强项因缺乏对应榜单而被边缘化，高教体系面临滑向单一模式的趋同压力。在公共政策层面，各国政府应通过多边机制推动透明、独立、方法严谨的“干净排名”（clean rankings），落实《柏林原则》，推广如[[CHE University Ranking|德国 CHE 大学排名]]一般的分学科交互查询模式，并引入欧洲多方案院校分类法与 2005 年[[Carnegie Classification of Institutions of Higher Education|卡内基分类]]平行框架，让排名服务于大学的多元使命。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
 
-> [!claim] [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]]
-> **纵向等级扩大与横向特色抹平的制度制衡** 综合排名热衷于放大高校与国家间的纵向权力落差，同时遮蔽各校在办学目的和院校类型上的横向特色：当综合[[Research Universities|研究型大学]]成为通往声望的唯一标尺，职业教育和本科教学强项因缺乏对应榜单而被边缘化，高教体系面临滑向单一模式的趋同压力。在公共政策层面，各国政府应通过多边机制推动透明、独立、方法严谨的“干净排名”（clean rankings），落实《柏林原则》，推广如[[CHE University Ranking|德国 CHE 大学排名]]一般的分学科交互查询模式，并引入欧洲多方案院校分类法与 2005 年[[Carnegie Classification of Institutions of Higher Education|卡内基分类]]平行框架，让排名服务于大学的多元使命。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
+---
+
+> [!concept-proposition] 命题六｜全球大学排名是表达政治权力并服务新自由主义国家议程的规训技术
+> **批判性权力理论视角** 借助[[Lukes's Three-Dimensional Model of Power|卢克斯三维权力模型]]与[[Foucault's Disciplinary Power|福柯规训权力]]，剖析主流大学排名如何通过指标趋同与自我规训推动全球高等教育向英美研究型大学模板靠拢。
+
+> [!claim] [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]]
+> **偏见动员、规训效应与反霸权替代空间** 尽管各国社会语境和国家建构目标差异显著，八大代表性排名系统的指标仍高度聚焦学术声誉、机构财富、科研产出与精英生源，系统性排斥弱势群体准入、可负担性与社会正义等公共使命。这种跨国趋同构成持续的“偏见动员”与规训实践，促使美国以外的高校自愿按英美研究型大学模板调整战略，服务于[[Neoliberalism|新自由主义]]重构与[[Competition State|竞争国家]]议程。然而美国医学院“社会使命评分”与墨西哥[[Estudio Comparativo de Universidades Mexicanas|ECUM]]无排名评估证明，基于反霸权规范的替代性评价方案具备现实可行性。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 553–563)]]
 
 ---
 
@@ -227,6 +235,7 @@ updated: 2026-12-21
 > | **跨境流动脱节命题** | 学生跨境流动动机受文化地理与生活成本驱动，与排名学术声誉存在结构性脱节 | 区域一体化学分互认、留学生流动与科研赤字悖论 | García Garrido |
 > | **超国家远程操控命题** | 跨国排行榜制造排名焦虑，支撑新公共管理对高校与主权国家的远程操控 | 国际指标联赛、超国家教育治理与政策话语异化 | Rizvi & Lingard |
 > | **分层趋同悖论与制度制衡** | 综合总榜同时拉大纵向等级并抹平横向特色，须借干净排名与多方案分类法护住多元使命 | 《柏林原则》、分学科交互排名与跨国院校分类改革 | Marginson & van der Wende |
+> | **批判性权力规训命题** | 排名借偏见动员与规训效应推动全球战略趋同并服务新自由主义国家议程，但反霸权替代评价仍具可能 | 八大排名指标比对、社会使命评分与墨西哥 ECUM | Pusser & Marginson |
 
 ---
 
@@ -299,3 +308,4 @@ updated: 2026-12-21
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 通过 2006 与 2009 年 ARWU 及 THE-QS 的多尺度地理比较，证明指标类型与时间跨度差异会塑造截然不同的全球空间图景（欧美老牌中心与亚太新兴枢纽的张力），并强化了 [[Anglo-American Academic Hegemony|英美学术霸权]]。
 > - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 对比上海交大与泰晤士排名的指标偏见及跨国科研经济分布，论证综合榜单加剧纵向分层与横向趋同，提出以《柏林原则》、[[CHE University Ranking|CHE 大学排名]]与多方案分类法加以制衡。
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 提出六项数据质量与两项行为效应准则评估六大全球排名，指出莱顿与 SCImago 方法质量最高，呼吁停发 QS 与 THE 单一总榜并转向分项与分档比较。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 运用卢克斯三维权力模型与福柯规训权力比较八大高等教育排名体系，揭示指标趋同背后的偏见动员、新自由主义国家议程及反霸权替代实践。

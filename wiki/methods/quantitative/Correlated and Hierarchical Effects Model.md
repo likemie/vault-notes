@@ -44,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-02
+updated: 2026-12-22
 ---
 
 ---
@@ -74,7 +74,7 @@ updated: 2026-11-02
 > | **与 [[Robust Variance Estimation\|RVE]] 的配合** | 加权效率低下 | 权重可能欠佳 | **提供最优 GLS 权重，极大提升 RVE 统计估计效率** |
 
 > [!concept-lens] CHE 模型解决的核心痛点
-> 1. **现实数据的双重依赖** 实证研究往往既包含“同一被试测了多种[[Creativity\|创造力]]指标”（相关效应），又包含“多篇论文来自同一个实验室或同一个一阶元分析”（层级效应）。单纯使用层级模型会低估研究内相关，单纯使用相关模型则无法区分跨研究异质性。
+> 1. **现实数据的双重依赖** 实证研究往往既包含“同一被试测了多种[[Creativity|创造力]]指标”（相关效应），又包含“多项研究来自同一个实验室或同一个一阶元分析”（层级效应）。单纯使用层级模型会低估研究内相关，单纯使用相关模型则无法区分跨研究异质性。
 > 2. **优化广义最小二乘（Generalized Least Squares, GLS）加权效率** 尽管[[Robust Variance Estimation\|稳健方差估计]]（Robust Variance Estimation, RVE）能对错误的工作模型提供保护，但越接近真实依赖结构的工作模型，GLS 点估计的统计功效（Power）与估计精度越高。CHE 提供了最贴近真实数据生成过程的工作矩阵。
 
 ---
@@ -151,13 +151,13 @@ updated: 2026-11-02
 
 ---
 
-> [!entry-map] 条目关联
+> [!entry-map] 相关理论与方法
 >
-> | 条目 | 类型 | 关联方向 | 说明 |
-> |:-----|:-----|:---------|:-----|
-> | [[Meta-meta-analysis]] | 综合方法 | 核心技术 | 二阶[[Meta-analysis\|元分析]]运用 CHE 模型分解一阶元分析间与元分析内的双重方差。 |
-> | [[Robust Variance Estimation]] | 推断方法 | 黄金搭档 | CHE 提供最优加权工作矩阵，RVE 基于该矩阵提供稳健假设检验与[[Standard Error\|标准误]]。 |
-> | [[Multilevel Egger's Test]] | 偏倚方法 | 扩展应用 | 将 CHE 模型扩展用于控制聚类依赖下的小研究偏倚检验与截距校正。 |
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Meta-meta-analysis]] | 综合方法 | 二阶[[Meta-analysis\|元分析]]运用 CHE 模型分解一阶元分析间与元分析内的双重方差。 |
+> | [[Robust Variance Estimation]] | 补充方法 | CHE 提供最优加权工作矩阵，RVE 基于该矩阵提供稳健假设检验与[[Standard Error\|标准误]]。 |
+> | [[Multilevel Egger's Test]] | 补充方法 | 将 CHE 模型扩展用于控制聚类依赖下的小研究偏倚检验与截距校正。 |
 
 ---
 

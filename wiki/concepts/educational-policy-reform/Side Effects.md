@@ -92,7 +92,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-19
+updated: 2026-12-22
 ---
 
 ---
@@ -243,9 +243,9 @@ updated: 2026-12-19
 > | [[Unproductive Success]] | 概念 | 课堂教学在短期[[Task Structure\|良构任务]]中高效提分却伴随深层理解与迁移受损的典型副作用形态。 |
 > | [[Manufactured Scarcity]] | 概念 | 东亚教育体系通过机会人为稀缺驱动高强度应试并同步诱发系统副作用的深层机制。 |
 > | [[Talent Diversity]] | 概念 | 标准化同质化教育体系追求测验高分时最易遭受隐性损耗的群体潜能结构。 |
-| [[Talent Suppression]] | 概念 | 同质化提分干预通过恒定时间挤占、消除变异与文凭筛选压抑非规定学科潜能的典型副作用机制。 |
-| [[Noncognitive Skills]] | 概念 | 排他性追求标准化认知测验分数时易受侵蚀的自信、兴趣、自主性与社会情感素养集合。 |
-| [[Visible Learning]] | 概念 | 仅聚焦单一学业成绩维度却被广泛当作通用处方的典型案例，凸显忽略结果间副作用的风险。 |
+> | [[Talent Suppression]] | 概念 | 同质化提分干预通过恒定时间挤占、消除变异与文凭筛选压抑非规定学科潜能的典型副作用机制。 |
+> | [[Noncognitive Skills]] | 概念 | 排他性追求标准化认知测验分数时易受侵蚀的自信、兴趣、自主性与社会情感素养集合。 |
+> | [[Visible Learning]] | 概念 | 仅聚焦单一学业成绩维度却被广泛当作通用处方的典型案例，凸显忽略结果间副作用的风险。 |
 > | [[Goodhart's Law]] | 概念 | 指标一旦成为考核目标便丧失评价价值，揭示测试副作用的控制论根源。 |
 > | [[Teacher Professional Agency]] | 概念 | 实践者缓冲、审议并因地制宜化解自上而下政策副作用的核心能力载体。 |
 > | [[Institutional Distrust]] | 概念 | 催生无视教学副作用的机械达标考核与标准化管制的治理根源。 |

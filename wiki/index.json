@@ -29394,6 +29394,18 @@
     ]
   },
   {
+    "title": "Foucault's Disciplinary Power",
+    "type": "theory",
+    "path": "wiki/theories/political-economy-geopolitics/Foucault's Disciplinary Power.md",
+    "aliases": [
+      "福柯规训权力",
+      "规训权力",
+      "规训实践",
+      "disciplinary power",
+      "disciplinary practice"
+    ]
+  },
+  {
     "title": "Governing at a Distance",
     "type": "theory",
     "path": "wiki/theories/political-economy-geopolitics/Governing at a Distance.md",
@@ -29516,6 +29528,18 @@
       "合法化危机",
       "晚期资本主义合法化危机",
       "Legitimation Crisis Theory"
+    ]
+  },
+  {
+    "title": "Lukes's Three-Dimensional Model of Power",
+    "type": "theory",
+    "path": "wiki/theories/political-economy-geopolitics/Lukes's Three-Dimensional Model of Power.md",
+    "aliases": [
+      "卢克斯三维权力模型",
+      "三维权力观",
+      "权力三维模型",
+      "three-dimensional model of power",
+      "radical view of power"
     ]
   },
   {
@@ -41859,6 +41883,16 @@
     ]
   },
   {
+    "title": "Steven Lukes",
+    "type": "person",
+    "path": "wiki/persons/uk/Steven Lukes.md",
+    "aliases": [
+      "史蒂文·卢克斯",
+      "Lukes, S.",
+      "S. Lukes"
+    ]
+  },
+  {
     "title": "Steven Rose",
     "type": "person",
     "path": "wiki/persons/uk/Steven Rose.md",
@@ -53127,6 +53161,17 @@
     "subtype": "program"
   },
   {
+    "title": "Webometrics Ranking of World Universities",
+    "type": "fact",
+    "path": "wiki/facts/global/Webometrics Ranking of World Universities.md",
+    "aliases": [
+      "Webometrics",
+      "网络计量学世界大学排名",
+      "网络计量排名"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "World Bank Economic Review",
     "type": "fact",
     "path": "wiki/facts/global/World Bank Economic Review.md",
@@ -53988,6 +54033,16 @@
       "Alliance for Educational Quality (Mexico)"
     ],
     "subtype": "policy"
+  },
+  {
+    "title": "Estudio Comparativo de Universidades Mexicanas",
+    "type": "fact",
+    "path": "wiki/facts/mexico/Estudio Comparativo de Universidades Mexicanas.md",
+    "aliases": [
+      "ECUM",
+      "墨西哥大学比较研究"
+    ],
+    "subtype": "program"
   },
   {
     "title": "Cambridge-Standards Laboratory Schools in Mongolia",
@@ -64650,6 +64705,11 @@
     "title": "Argument_Peng_Wu_2026_JHE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+  },
+  {
+    "title": "Argument_Pusser_Marginson_2013_JHE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
   },
   {
     "title": "Argument_Yu_Xie_2025_JHE",

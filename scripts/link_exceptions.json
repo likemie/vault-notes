@@ -4529,6 +4529,18 @@
     {
       "sentence": "2003 国民总收入 GNI（十亿 PPP 美元）",
       "target": "wiki/concepts/educational-policy-reform/Public-Private Partnership.md"
+    },
+    {
+      "sentence": "大多数排名热衷于拉大高校之间、国家之间的高低之分——也就是实力与话语权的差距；与此同时，它们掩盖了各校在办学定位和院校类型上的横向特色。",
+      "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "全球排名之所以产生远超榜单分数本身的制度后果，是因为它把综合研究型大学立为唯一标尺，再借声誉循环与光环效应把老牌名校的优势越滚越大。",
+      "target": "wiki/theories/science-policy/Cycle of Credit.md"
+    },
+    {
+      "sentence": "**贡献** 逐项拆解两大全球榜单与复合排名的偏见，用国民总收入（Gross National Income, GNI）与人均 GNI 的乘积衡量国家经济实力，检验科研产出对公费投入的依赖，并阐明《柏林原则》、德国高等教育发展中心（Center for Higher Education Development, CHE）大学排名与多方案分类法对制衡总榜的制度价值。",
+      "target": "wiki/methods/quantitative/Correlated and Hierarchical Effects Model.md"
     }
   ]
 }

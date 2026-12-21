@@ -33,3 +33,12 @@
 - **本批 5 文件单独全量校验**：`.venv/bin/python3 scripts/vault_lint.py --all-warnings --writing ...` → `Summary: 0 error(s), 0 warning(s), 0 info item(s).`
 - **新增例外**：仅通过 `wiki_linker.py exclude --record-only` 登记上述 3 处确认同名异义误链（`ISI`、`地方知识经济`、`PPP`）；`writing_exceptions.json` 无新增。
 - **待完成动作**：待并行任务修复 `Simon Marginson.md` 报错后，复跑 `.venv/bin/python3 scripts/related_update.py accept output/related-updates/Argument_Marginson_2007_JSIE-31874b94` 完成第 3/12 批验收。
+
+## 后续复验与最终验收
+
+- **复验命令**：`.venv/bin/python3 scripts/related_update.py accept output/related-updates/Argument_Marginson_2007_JSIE-31874b94`
+- **结果**：退出码 `0`，`Entries: 6320`，`Summary: 0 error(s), 0 warning(s), 0 info item(s).`
+- **登记状态**：`第 3 批通过检查。本次停止，等待用户指示。`
+- **停止说明**：严格停在第 3/12 批完成节点，未推进第 4/12 批；未修改 `scripts/` 下任何文件；仅登记前述 3 处同名异义误链例外（`ISI`、`地方知识经济`、`PPP`），`writing_exceptions.json` 无新增。
+
+DONE
