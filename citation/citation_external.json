@@ -18365,9 +18365,11 @@
     "Levy (1984)": "Levy, 1984",
     "Levy (1997)": "Levy, 1997",
     "Levy (1999)": "Levy, 1999",
+    "Levy (2002)": "Levy, 2002",
     "Levy, 1984": "Levy, 1984",
     "Levy, 1997": "Levy, 1997",
     "Levy, 1999": "Levy, 1999",
+    "Levy, 2002": "Levy, 2002",
     "Lew (1986)": "Lew, 1986",
     "Lew, 1986": "Lew, 1986",
     "Lewandowski (2012)": "Lewandowski, 2012",
@@ -22075,7 +22077,9 @@
     "National Research Council, 1999": "National Research Council, 1999",
     "National Research Council, 2000": "National Research Council, 2000",
     "National Research Council, 2012": "National Research Council, 2012",
+    "National Science Board (2006)": "National Science Board, 2006",
     "National Science Board (2023)": "National Science Board, 2023",
+    "National Science Board, 2006": "National Science Board, 2006",
     "National Science Board, 2023": "National Science Board, 2023",
     "National Science Education Standards (1996)": "National Science Education Standards, 1996",
     "National Science Education Standards, 1996": "National Science Education Standards, 1996",
@@ -24094,9 +24098,7 @@
     "Philbrick (2002)": "Philbrick, 2002",
     "Philbrick, 2002": "Philbrick, 2002",
     "Philip Altbach (1991)": "Philip Altbach, 1991",
-    "Philip Altbach (2006)": "Philip Altbach, 2006",
     "Philip Altbach, 1991": "Philip Altbach, 1991",
-    "Philip Altbach, 2006": "Philip Altbach, 2006",
     "Philip Cooke (1992)": "Philip Cooke, 1992",
     "Philip Cooke, 1992": "Philip Cooke, 1992",
     "Philip G. Cerny (1990)": "Philip G. Cerny, 1990",
@@ -33220,6 +33222,7 @@
     "World Bank (1980)": "World Bank, 1980",
     "World Bank (1991)": "World Bank, 1991",
     "World Bank (1995)": "World Bank, 1995",
+    "World Bank (2006)": "World Bank, 2006",
     "World Bank (2009)": "World Bank, 2009",
     "World Bank (2012)": "World Bank, 2012",
     "World Bank (2013)": "World Bank, 2013",
@@ -33234,6 +33237,7 @@
     "World Bank, 1980": "World Bank, 1980",
     "World Bank, 1991": "World Bank, 1991",
     "World Bank, 1995": "World Bank, 1995",
+    "World Bank, 2006": "World Bank, 2006",
     "World Bank, 2009": "World Bank, 2009",
     "World Bank, 2012": "World Bank, 2012",
     "World Bank, 2013": "World Bank, 2013",
@@ -172038,6 +172042,21 @@
       "seen_in": [],
       "title": "Fast and slow namers  benefits of segmentation and whole word training"
     },
+    "Levy, 2002": {
+      "aliases": [
+        "Levy, 2002",
+        "Levy (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Levy, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+      ],
+      "title": ""
+    },
     "Lew, 1986": {
       "aliases": [
         "Lew, 1986",
@@ -199314,6 +199333,21 @@
       ],
       "title": "A framework for K-12 science education: Practices, crosscutting concepts, and core ideas"
     },
+    "National Science Board, 2006": {
+      "aliases": [
+        "National Science Board, 2006",
+        "National Science Board (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "National Science Board, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+      ],
+      "title": ""
+    },
     "National Science Board, 2023": {
       "aliases": [
         "National Science Board, 2023",
@@ -214360,21 +214394,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_HistoricalReflections.md"
-      ],
-      "title": ""
-    },
-    "Philip Altbach, 2006": {
-      "aliases": [
-        "Philip Altbach, 2006",
-        "Philip Altbach (2006)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Philip Altbach, 2006"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
       "title": ""
     },
@@ -281746,6 +281765,21 @@
         "wiki/concepts/university-industry-collaboration/Return on Investment.md",
         "wiki/facts/global/World Bank.md",
         "wiki/theories/political-economy-geopolitics/Human Capital Theory.md"
+      ],
+      "title": ""
+    },
+    "World Bank, 2006": {
+      "aliases": [
+        "World Bank, 2006",
+        "World Bank (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "World Bank, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
       "title": ""
     },
