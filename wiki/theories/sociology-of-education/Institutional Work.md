@@ -9,7 +9,7 @@ aliases:
 summary: "组织社会学制度理论分析框架，聚焦个体与群体嵌入日常实践与惯例中的微观行动，解释其如何创设、维护或破坏制度逻辑并推动非高层行动者引发的制度变迁"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 21
+theory_related_count: 22
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -46,6 +46,7 @@ related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_DeJong_2024_SHE]]"
+  - "[[Argument_Huang_Pan_2026_EDR]]"
 confidence: medium
 status: draft
 created: 2026-11-26
@@ -105,10 +106,10 @@ updated: 2026-12-21
 > 高校科研资助支持官员在开展基金申请写作培训与解读资助方竞争规则时，实质上扮演着[[Neoliberalism|新自由主义]]市场与研究者之间的中介角色，通过日常辅导强化了学术人员的竞争意识（Beime et al., 2021）；此类嵌入关系的制度工作不仅推动了外部逻辑在大学内部的扩散，也可解释部分学者与支持人员之间产生抵触与摩擦的原因。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024)]]
 
 > [!theory-proposition] 命题三｜制度创建、维持与挑战三类制度工作在高校科研范式转型中依次显化为准入、规则与目标三重博弈
-> 在新科研范式嵌入既有高校体制的动态过程中，行动者与制度之间展开持续的递归互动：制度创建依托政策授权与信念重构应对内外合法性隐忧（准入博弈）；制度维持直面新旧规则和资源配置冲突（规则博弈）；制度挑战则体现为多重压力下行动者的策略性变通导致制度原本的显性与隐性价值被消解（目标博弈）。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 107, 110–117)]]
+> 在[[Big Science|大科学]]范式嵌入既有高校[[Little Science|小科学]]体制的动态过程中，行动者与制度之间展开持续的递归互动：制度创建依托政策授权与信念重构应对内外合法性隐忧（准入博弈）；制度维持直面新旧规则和资源配置冲突（规则博弈）；制度挑战则体现为多重压力下行动者的策略性变通导致制度原本的显性与隐性价值被消解（目标博弈），共同构成嵌入式[[Institutional Competition|制度博弈]]。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 107, 110–117)]]
 
 > [!example|notitle]
-> 中国研究型大学推进[[Organized Scientific Research|有组织科研]]嵌入国家战略科技力量体系的经验表明：起点阶段外部顶层设计缺乏系统授权、内部遭遇院系权力格局阻力（准入博弈）；运行阶段项目逻辑与院系科层、个体评价规则激烈碰撞（规则博弈）；最终促使科研人员采取指标化、“悬浮”式与防守型应对策略，使战略支撑与人才涵育双重目标落空（目标博弈）。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 110–116)]]
+> 中国研究型大学推进[[Organized Scientific Research|有组织科研]]嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]的经验表明：起点阶段外部政策细则与配套授权不足、内部围绕开放与封闭、组织对象及计划科研理解严重分裂（准入博弈）；运行阶段项目逻辑与院系学科建制、固化编制及个体竞争评价规则激烈碰撞（规则博弈）；最终促使科研人员采取指标化、悬浮式与防守型应对策略，使战略支撑与人才涵育双重目标流失（目标博弈）。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 110–116)]]
 
 ---
 
