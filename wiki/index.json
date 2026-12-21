@@ -13744,6 +13744,15 @@
     ]
   },
   {
+    "title": "Rankings Effect",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Rankings Effect.md",
+    "aliases": [
+      "排名效应",
+      "rankings effects"
+    ]
+  },
+  {
     "title": "Reputational Geographies",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Reputational Geographies.md",
@@ -18241,6 +18250,15 @@
     "aliases": [
       "军工黑洞",
       "军事工业黑洞"
+    ]
+  },
+  {
+    "title": "Mobilization of Bias",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Mobilization of Bias.md",
+    "aliases": [
+      "偏见动员",
+      "偏见的动员"
     ]
   },
   {
@@ -62446,6 +62464,17 @@
     "aliases": [
       "半自动地面防空系统",
       "半自动地面防空工程"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Social Mission Score",
+    "type": "fact",
+    "path": "wiki/facts/us/Social Mission Score.md",
+    "aliases": [
+      "社会使命评分",
+      "SMS",
+      "Medical School Social Mission Score"
     ],
     "subtype": "program"
   },

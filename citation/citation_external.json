@@ -19288,6 +19288,8 @@
     "Luke (2003)": "Luke, 2003",
     "Luke, 1996": "Luke, 1996",
     "Luke, 2003": "Luke, 2003",
+    "Lukes (1986)": "Lukes, 1986",
+    "Lukes, 1986": "Lukes, 1986",
     "Lukács (1920)": "Lukács, 1920",
     "Lukács (1963)": "Lukács, 1963",
     "Lukács, 1920": "Lukács, 1920",
@@ -29473,7 +29475,9 @@
     "Stevahn, 2002": "Stevahn, 2002",
     "Steve Sturdy (2014)": "Steve Sturdy, 2014",
     "Steve Sturdy, 2014": "Steve Sturdy, 2014",
+    "Steven Lukes (1986)": "Steven Lukes, 1986",
     "Steven Lukes (2005)": "Steven Lukes, 2005",
+    "Steven Lukes, 1986": "Steven Lukes, 1986",
     "Steven Lukes, 2005": "Steven Lukes, 2005",
     "Steven Strauss (2001)": "Steven Strauss, 2001",
     "Steven Strauss, 2001": "Steven Strauss, 2001",
@@ -35052,8 +35056,6 @@
     "弗兰克, 1989": "弗兰克, 1989",
     "弗利特纳 (1979)": "弗利特纳, 1979",
     "弗利特纳, 1979": "弗利特纳, 1979",
-    "弗格特与齐格勒 (2011)": "弗格特与齐格勒, 2011",
-    "弗格特与齐格勒, 2011": "弗格特与齐格勒, 2011",
     "弗里曼 (1987)": "弗里曼, 1987",
     "弗里曼 (1995)": "弗里曼, 1995",
     "弗里曼, 1987": "弗里曼, 1987",
@@ -49616,6 +49618,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
+        "wiki/concepts/political-economy-geopolitics/Mobilization of Bias.md",
         "wiki/persons/uk/Steven Lukes.md",
         "wiki/theories/political-economy-geopolitics/Lukes's Three-Dimensional Model of Power.md"
       ],
@@ -108309,7 +108312,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
+        "wiki/facts/us/Social Mission Score.md"
       ],
       "title": "Study praises Howard, other minority medical schools"
     },
@@ -112437,6 +112441,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
+        "wiki/concepts/higher-education/Rankings Effect.md",
         "wiki/concepts/sociology-of-education/Post-Fordism.md"
       ],
       "title": "Discipline and punish: The birth of the prison"
@@ -122055,7 +122060,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
+        "wiki/facts/us/Social Mission Score.md"
       ],
       "title": "Top med schools score poorly on social mission"
     },
@@ -178954,6 +178960,21 @@
       ],
       "title": "Literacy and the Other: A Sociological Agenda for Literacy Policy and Research"
     },
+    "Lukes, 1986": {
+      "aliases": [
+        "Lukes, 1986",
+        "Lukes (1986)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lukes, 1986"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/political-economy-geopolitics/Mobilization of Bias.md"
+      ],
+      "title": "Introduction. In S. Lukes (Ed.), Power"
+    },
     "Lukács, 1920": {
       "aliases": [
         "Lukács, 1920",
@@ -197172,7 +197193,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
+        "wiki/facts/us/Social Mission Score.md"
       ],
       "title": "The social mission of medical education: ranking the schools"
     },
@@ -236821,7 +236843,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
+        "wiki/concepts/higher-education/Rankings Effect.md"
       ],
       "title": "The discipline of rankings: Tight coupling and organizational change"
     },
@@ -254494,6 +254517,21 @@
         "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md"
       ],
       "title": ""
+    },
+    "Steven Lukes, 1986": {
+      "aliases": [
+        "Steven Lukes, 1986",
+        "Steven Lukes (1986)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Steven Lukes, 1986"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/political-economy-geopolitics/Mobilization of Bias.md"
+      ],
+      "title": "Introduction. In S. Lukes (Ed.), Power"
     },
     "Steven Lukes, 2005": {
       "aliases": [
@@ -295164,21 +295202,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-philosophy/Geisteswissenschaftliche Pädagogik.md"
-      ],
-      "title": ""
-    },
-    "弗格特与齐格勒, 2011": {
-      "aliases": [
-        "弗格特与齐格勒, 2011",
-        "弗格特与齐格勒 (2011)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "弗格特与齐格勒, 2011"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/eu/European Typology of Higher Education Institutions.md"
       ],
       "title": ""
     },

@@ -12,10 +12,10 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 48
-fact_related_level: 4
-fact_related_stars: "💎⭐"
-fact_related_color: "#fef3c7"
+fact_related_count: 52
+fact_related_level: 5
+fact_related_stars: "💎⭐⭐"
+fact_related_color: "#fecdd3"
 tags:
   - university-rankings
   - higher-education
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Student Mobility]]"
   - "[[Study Abroad]]"
   - "[[Discourse]]"
+  - "[[Reputational Survey]]"
   - "[[Research Impact]]"
   - "[[Knowledge Transfer]]"
   - "[[Learning Outcomes]]"
@@ -46,8 +47,10 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Transnational Education]]"
   - "[[Halo Effect]]"
+  - "[[Scientific Method]]"
   - "[[Public Value]]"
   - "[[Direct Instruction]]"
+  - "[[Entrepreneurial University]]"
 related_theories:
   - "[[Academic Capitalism]]"
   - "[[Capability Approach]]"
@@ -74,13 +77,14 @@ related_arguments:
   - "[[Argument_Schulze-Cleven_2017_HE]]"
   - "[[Argument_Morgan_Shahjahan_2014_CE]]"
   - "[[Argument_Garcia_Garrido_2009_SpainEU]]"
+  - "[[Argument_Marginson_2014_EJE]]"
   - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
   - "[[Argument_Marginson_2007_JSIE]]"
-  - "[[Argument_Marginson_2014_EJE]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
 confidence: high
 status: draft
 created: 2026-10-19
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -98,7 +102,7 @@ updated: 2026-12-21
 
 > [!dev-timeline] 事件推进历程
 > - **2004–2009 年 — 创制初兴与 THES-QS 合作阶段**
->   - 2004 年《泰晤士高等教育增刊》（THES）联合[[International Education|国际教育]]咨询机构 QS 发布首版世界大学排行榜（THES-QS World [[Global Universities Rankings|University Rankings]]），赋予学术同行声誉调查高达 50% 的加权比重，开创了声誉主观调查与客观文献计量相结合的全球排名模型。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]
+>   - 2004 年《泰晤士高等教育增刊》（THES）联合[[International Education|国际教育]]咨询机构 QS 发布首版世界大学排行榜（THES-QS World [[Global Universities Rankings|University Rankings]]），赋予学术同行[[Reputational Survey|声誉调查]]高达 50% 的加权比重，开创了声誉主观调查与客观文献计量相结合的全球排名模型。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]
 > - **2010–2018 年 — 独立运作与五大维度方法论改革**
 >   - 2009 年底 THE 宣布与 QS 终止合作，转与汤森路透（Thomson Reuters）合作重建评价体系，自 2010 年起独立发布 THE 世界大学排名。该版本确立了涵盖教学（学习环境）、研究（规模与声誉）、引用（[[Research Impact|研究影响力]]）、国际化（师生与合作）及行业收入（[[Knowledge Transfer|知识转移]]）的 13 项二级指标体系，试图平抑主观声誉波动。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 801–802)]]
 > - **2019 年至今 — 多元化衍生与社会责任维度拓延**
@@ -150,7 +154,7 @@ updated: 2026-12-21
 > > 排名研制者主张同行评议最能综合反映学术界的专业直觉；批判学者则指出声誉调查存在严重的[[Halo Effect|晕轮效应]]与历史特权自证循环。
 > >
 > > - **同行评议辩护视角** 排名支持者认为教学与学术声誉具有默会属性，经验丰富的学者问卷能够捕捉文献计量无法测度的机构学术底蕴与专业威望。
-> > - **估值社会学批判视角** Boyadjieva 等学者指出，主观声誉问卷在统计学上反复确认老牌名校的历史先验地位，加剧了不公正的声望世袭。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 135–136)]] 社会科学方法论审查亦显示，汤森路透时期 THE 的 13 项指标中声誉调查占 34.5%、科研相关要素累计达 73.25%，在头部名校之外易因过多变量同时作用导致结果波动并诱发院校围绕声誉与数据解释口径展开公关协商。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
+> > - **估值社会学批判视角** Boyadjieva 等学者指出，主观声誉问卷在统计学上反复确认老牌名校的历史先验地位，加剧了不公正的声望世袭。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 135–136)]] 社会[[Scientific Method|科学方法]]论审查亦显示，汤森路透时期 THE 的 13 项指标中声誉调查占 34.5%、科研相关要素累计达 73.25%，在头部名校之外易因过多变量同时作用导致结果波动并诱发院校围绕声誉与数据解释口径展开公关协商。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
 >
 > > [!axis] 科研偏向与高等教育核心使命背离
 > > 关于综合大学排名是否扭曲了大学多元社会使命的持久论战。
@@ -180,3 +184,4 @@ updated: 2026-12-21
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 分析 2006 与 2009 年 THE-QS 指标构成（40% 文献计量、50% 声誉调查、10% 国际化），揭示其相比 ARWU 对亚太、澳大利亚及新兴大学更具能见度，并指出同行评议高分与篇均被引偏低之间的区域落差。
 > - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 批判 2005 年泰晤士排名声誉调查不透明、以师生比替代教学质量且过度迎合跨境学位出口市场，指出其导致澳大利亚 12 校而加拿大仅 3 校入围前 100 强的国别反常。
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 剖析汤森路透时期 THE 的 13 项指标构成（科研要素合计占 73.25%、调查占 34.5%），指出其虽覆盖较广但缺乏[[Direct Instruction|直接教学]]指标，加权复合导致虚假波动并建议改发分项表。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 剖析其教研声誉、产业收入与国际化指标的规范效应，指出其抬升英美研究型大学及商业化招收国际学生的[[Entrepreneurial University|创业型大学]]模板（p. 555）。

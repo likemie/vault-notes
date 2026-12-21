@@ -11,7 +11,7 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 56
+fact_related_count: 58
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Comprehensive Education]]"
   - "[[Heterogeneity]]"
   - "[[Alienation]]"
+  - "[[Scientific Method]]"
   - "[[Critical Thinking]]"
   - "[[Cross-cultural Validity]]"
   - "[[Study Abroad]]"
@@ -80,14 +81,15 @@ related_arguments:
   - "[[Argument_Boyadjieva_2022_Springer]]"
   - "[[Argument_Atkinson_2008_TIS]]"
   - "[[Argument_Garcia_Garrido_2009_SpainEU]]"
+  - "[[Argument_Marginson_2014_EJE]]"
   - "[[Argument_Morgan_Shahjahan_2014_CE]]"
   - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
   - "[[Argument_Marginson_2007_JSIE]]"
-  - "[[Argument_Marginson_2014_EJE]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
 confidence: high
 status: active
 created: 2026-05-11
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -167,7 +169,7 @@ updated: 2026-12-21
 > > 制度史学家与科技政策学者将 ARWU 视作战后去中心化科研体制在全球优选中的真实生产力映照；而批判社会学者则认为其以片面量化指标虚构了唯一的“世界一流大学”标准，掩盖了深层制度不公。
 > >
 > > - **制度效能与竞争优势视角** Atkinson & Blanpied 强调，ARWU 排名不仅未夸大美国实力，反而客观呈现了美国[[Research Universities|研究型大学]]因师生紧密互动、分散竞争性同行评审资助与跨校争夺学术人才所迸发出的巨大创新优势，而欧亚各国中央集权高教体系的平均主义支持未能产生同等质量的突破。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 41–43)]]
-> > - **估值社会学与使命剥夺视角** Boyadjieva 指出，ARWU 假定了一种未被清晰界定的单一“高等教育质量”，通过赋予自然科学与精英奖项极高权重，严重惩罚了以社会融合与多元教学为导向的公立[[Land-Grant Colleges|赠地大学]]，将[[Heterogeneity|异质性]]的公共机构[[Alienation|异化]]为同质化的科研竞赛机器。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 132–136)]] 社会科学方法论评估肯定 ARWU 在实质性、客观性与外部性方面的优势，但也指出其 30% 的诺贝尔奖与菲尔兹奖权重锁定了美、欧、俄、日的历史优势，压低了新加坡国立大学与首尔国立大学等亚洲顶尖研究型大学的位次，且全职等效教职人数统计仍留有院校操纵余地。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
+> > - **估值社会学与使命剥夺视角** Boyadjieva 指出，ARWU 假定了一种未被清晰界定的单一“高等教育质量”，通过赋予自然科学与精英奖项极高权重，严重惩罚了以社会融合与多元教学为导向的公立[[Land-Grant Colleges|赠地大学]]，将[[Heterogeneity|异质性]]的公共机构[[Alienation|异化]]为同质化的科研竞赛机器。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 132–136)]] 社会[[Scientific Method|科学方法]]论评估肯定 ARWU 在实质性、客观性与外部性方面的优势，但也指出其 30% 的诺贝尔奖与菲尔兹奖权重锁定了美、欧、俄、日的历史优势，压低了新加坡国立大学与首尔国立大学等亚洲顶尖研究型大学的位次，且全职等效教职人数统计仍留有院校操纵余地。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
 >
 > > [!axis] 教学成果测量的有效性困境
 > > 排名界关于是否能够以及如何测量高等教育本质质量的长久论战。
@@ -212,3 +214,4 @@ updated: 2026-12-21
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 拆解 2009 年 ARWU 六项客观指标权重与按十年加权的诺奖/菲尔兹奖算法（1901–2008），指出柏林自由大学与洪堡大学因奖项归属争议自 2007 年起被移出榜单，并揭示其偏重欧美老牌研究型大学的空间分布特征。
 > - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 剖析 ARWU 的六项科研权重、英语与美国循环引文偏向、高被引学者高度集中及诺奖排除文学与和平奖的偏见，并结合世界经济实力份额检验各国前 100 与前 500 强分布。
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 从八项社会科学准则评估 ARWU，肯定其客观性、实质性与外部性，指出 30% 的诺奖指标压低了新加坡国立大学与首尔国立大学等亚洲高校的上升空间。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 从批判性权力视角指出 ARWU 的奖项、高被引与顶刊指标抬升历史名校与英美研究型大学模板，有利英语国家、西欧及东亚部分地区（p. 555）。

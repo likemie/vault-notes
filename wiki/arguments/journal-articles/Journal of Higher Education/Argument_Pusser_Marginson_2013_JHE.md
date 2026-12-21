@@ -92,7 +92,7 @@ updated: 2026-12-22
 > 在各国政治体制、资源条件与社会发展目标高度异质的背景下，为何具有国际影响力的高等教育排名系统却在指标设计上呈现出惊人趋同？传统高等教育组织与政策研究长期忽略权力分析，难以解释这种跨国标准化现象；借助批判性权力理论，大学排名与国家议程、合法性及意识形态之间究竟构成怎样的深层政治关系？
 
 > [!claim] 核心主张
-> [[Global Universities Rankings|全球大学排名]]有两重作用：它既是观察高等教育权力关系的透镜，也是服务于主导规范并塑形全球高教秩序的工具。跨国指标比对显示，主流排名受强势利益主导的特定规范驱动，通过偏见动员与福柯式规训效应推动全球高校向英美[[Research Universities|研究型大学]]模板趋同，并合法化[[Neoliberalism|新自由主义]][[Competition State|竞争国家]]议程；美国医学院社会使命评分与墨西哥无排名比较评估则证明，基于替代性规范的评价方案仍可落地运行。
+> [[Global Universities Rankings|全球大学排名]]有两重作用：它既是观察高等教育权力关系的透镜，也是服务于主导规范并塑形全球高教秩序的工具。跨国指标比对显示，主流排名受强势利益主导的特定规范驱动，通过[[Mobilization of Bias|偏见动员]]与福柯式规训效应推动全球高校向英美[[Research Universities|研究型大学]]模板趋同，并合法化[[Neoliberalism|新自由主义]][[Competition State|竞争国家]]议程；美国医学院[[Social Mission Score|社会使命评分]]与墨西哥无排名比较评估则证明，基于替代性规范的评价方案仍可落地运行。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 八大高等教育排名与评估体系，包括《[[US News and World Report|美国新闻与世界报道]]》（U.S. News & World Report, U.S. News）、[[Times Higher Education World University Rankings|泰晤士高等教育世界大学排名]]（Times Higher Education World University Rankings, THE）、[[Academic Ranking of World Universities|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）、台湾高等教育评鉴中心（Higher Education Evaluation and Accreditation Council of Taiwan, HEEACT）、莱顿大学科技研究中心排名（[[CWTS Leiden Ranking]]）、[[Webometrics Ranking of World Universities|网络计量学世界大学排名]]（Webometrics）、德国高等教育发展中心排名（Centre for Higher Education Development, CHE）及[[Estudio Comparativo de Universidades Mexicanas|墨西哥大学比较研究]]（Estudio Comparativo de Universidades Mexicanas, ECUM），另含 2009 年俄罗斯独立评级机构 RatER 排名与 2010 年美国医学院社会使命评分（Social Mission Score, SMS）等对照案例。
@@ -263,7 +263,7 @@ updated: 2026-12-22
 ---
 
 > [!claim|step] 论证步骤四　排名迫使全球高校迎合英美标准
-> 在时间维度上，排名从外部评估工具转化为驱动自我规训的排名效应，迫使全球高校在资源与传统各异的条件下向英美模板靠拢，从而强化新自由主义竞争国家逻辑与强势国家主导地位。
+> 在时间维度上，排名从外部评估工具转化为驱动自我规训的[[Rankings Effect|排名效应]]，迫使全球高校在资源与传统各异的条件下向英美模板靠拢，从而强化新自由主义竞争国家逻辑与强势国家主导地位。
 
 > [!sub-claim] 1. 追逐名次让高校主动按外部标准约束自己
 

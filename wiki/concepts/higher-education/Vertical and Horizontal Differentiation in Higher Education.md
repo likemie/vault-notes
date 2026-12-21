@@ -132,8 +132,8 @@ updated: 2026-12-22
 > | [[Global Universities Rankings]] | 概念 | 全球综合大学排名是放大纵向分化、遮蔽横向分化的核心外生驱动机制。 |
 > | [[Horizontal Stratification in Higher Education]] | 概念 | 社会学层面的学生生源横向分层构念，与本概念的院校组织分化视角形成互补。 |
 > | [[Carnegie Classification of Institutions of Higher Education]] | 概念 | 2005 年转向多套平行分类的美国实践，为保护横向分化与抑制分类排名化提供范本。 |
-> | [[European Typology of Higher Education Institutions]] | 事实 | 欧洲高等教育区为应对同质化压力、显化院校横向多样性而设计的多方案分类框架。 |
 > | [[World-Class University]] | 概念 | 各国围绕世界一流大学目标集中经费，直接强化了高教系统内部的纵向梯队落差。 |
+> | [[European Typology of Higher Education Institutions]] | 事实 | 欧洲高等教育区为应对同质化压力、显化院校横向多样性而设计的多方案分类框架。 |
 
 ---
 

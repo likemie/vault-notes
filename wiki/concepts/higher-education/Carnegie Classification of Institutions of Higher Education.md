@@ -141,8 +141,8 @@ updated: 2026-12-22
 > | [[Academic Start-up Packages]] | 概念 | 卡内基分类顶端研究型大学吸引一流青年教师的核心资源配置工具。 |
 > | [[Congressional Earmarks]] | 概念 | 二三线高校试图绕过卡内基科研积累规律通过政治游说扩建大楼的[[Alienation\|异化]]现象。 |
 > | [[Knowledge Production]] | 概念 | 卡内基高水平研究型大学所履行的核心国家学术职能。 |
-> | [[Academic Ranking of World Universities]] | 事实 | 在全球层面测量顶尖[[Research Universities\|研究型大学]]学术竞争力的量化排名，与卡内基功能分类形成对照。 |
 > | [[Vertical and Horizontal Differentiation in Higher Education]] | 概念 | 卡内基分类通过多套平行维度显化院校横向功能分工，防止分类滑向单一纵向等级排序。 |
+> | [[Academic Ranking of World Universities]] | 事实 | 在全球层面测量顶尖[[Research Universities\|研究型大学]]学术竞争力的量化排名，与卡内基功能分类形成对照。 |
 > | [[European Typology of Higher Education Institutions]] | 事实 | 直接借鉴 2005 年卡内基多套平行分类修订思路而设计的欧洲跨国院校分类框架。 |
 
 ---
