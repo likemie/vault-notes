@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-20
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -65,12 +65,12 @@ updated: 2026-11-11
 > [!def] People-to-People Connectivity
 > 民心相通（People-to-People Connectivity）指在跨国区域经济合作倡议（如“[[Belt and Road Initiative|一带一路]]”倡议）与[[South-South Cooperation|南南合作]]多边机制中，通过教育深度交流、科技联合攻关、文化艺术互访、青年人员流动以及职业技能培训，跨越不同文明与制度藩篱建立广泛社会认同与互信，从而为长期跨国基础设施投资、贸易产能协作与主权战略合作构筑社会民意根基与道义正当性的政策治理机制与核心[[Discourse|话语]]体系。[[Argument_King_2020_ECNUROE|(King, 2020, pp. 228–229)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向主权国家之间跨越硬性物质交易、深入社会民意与文化心理层面的多边双向交往机制。
 > - **用途** 帮助研究者揭示大型跨国投资如何超越孤立的经济资本输出，通过教育与文化嵌入获得在地社会的政治与制度合法性。
 > - **边界** 该概念特指在平等协商与南南合作框架下展开的制度化人文交往与能力共建，区别于传统大国单向输出文化意识形态的对外宣传与心理战术。
 
-> [!citation-card] 民心相通的战略根基地位
+> [!citation-card|notitle] 民心相通的战略根基地位
 > 四年来，民心相通不断深化。国之交在于民相亲，民相亲在于心相通。在“丝路精神”指引下，各参与国共同推进教育与卫生丝绸之路建设，深化科技、教育、文化、卫生与人文交流合作。此类合作不仅筑牢了民意基础，更构成了推进“一带一路”倡议坚实的社会根基。[[Argument_King_2020_ECNUROE|(King, 2020, pp. 228–229)]]
 >
 > *These four years have seen strengthened people-to-people connectivity. Friendship, which derives from close contact between the people, holds the key to sound state-to-state relations. Guided by the Silk Road spirit, we the Belt and Road Initiative participating countries have pooled our efforts to build the educational Silk Road and the health Silk Road... Such cooperation has helped lay a solid popular and social foundation for pursuing the Belt and Road Initiative.*
@@ -81,7 +81,7 @@ updated: 2026-11-11
 
 ---
 
-> [!contrast-table] 概念辨析
+> [!contrast-table|notitle] 概念辨析
 > | 维度 | 民心相通（People-to-People Connectivity） | [[Soft Power\|软实力（Soft Power）]] | 传统公共外交（Public Diplomacy） |
 > |---|---|---|---|
 > | 分析对象 | 跨大洲合作网络中的多边社会心理与文化互动关系 | 国家拥有的无形资源与吸引力资产总量 | 一国政府面向外国公众的传播与说服实践 |
@@ -146,7 +146,7 @@ updated: 2026-11-11
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 工具化从属性与自主文化交流价值之争
 > > 批评界与实证研究者围绕民心相通究竟是单纯服务于经济投资的工具性外壳，还是具有相对独立价值的深层文明交往展开交锋。
@@ -159,7 +159,7 @@ updated: 2026-11-11
 > >
 > > - **学者实证反思** 金指出，虽然政策文本通篇强调互利共赢与双方同意，但大额留学生奖学金、大规模短期官员培训以及海外实训基地建设的经费与技术支持几乎全部来自中国中央财政的单向划拨，双向流动的实现仍受制于发展中国家的财政能力。[[Argument_King_2020_ECNUROE|(King, 2020, p. 222)]]
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 民心相通概念深植于中国传统政治哲学（民本思想、和合文化）与现代多边外交实践，在将其迁移应用于缺乏强政府统筹与长期战略规划能力的西方去中心化市场化教育交流体系时，解释力将受到制度情境的显著制约。
 
 ---
@@ -181,7 +181,20 @@ updated: 2026-11-11
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 关联说明 |
+> |---|---|---|
+> | [[South-South Cooperation]] | 概念 | 民心相通所依托的横向发展合作范式，共享平等互利与能力共建话语 |
+> | [[Soft Power]] | 概念 | 侧重文化与价值观吸引力的单向影响力，与民心相通的双向互动机制形成对照 |
+> | [[Public Diplomacy]] | 概念 | 以政府为主导面向外国公众的传播实践，范围窄于民心相通的多主体制度对接 |
+> | [[Community of Shared Future for Mankind]] | 概念 | 民心相通在更高宏观层面所服务的全球治理与人文交流愿景 |
+> | [[Tianxia Heuristic]] | 理论 | 为民心相通的共商共建共享叙事提供传统思想资源的分析视角 |
+> | [[Kenneth King]] | 人物 | 系统剖析民心相通话语在中非合作论坛与一带一路教育行动中演变的学者 |
+> | [[Belt and Road Initiative]] | 事实 | 将民心相通确立为“五通”支柱之一的跨大陆合作倡议 |
+> | [[Luban Workshop]] | 事实 | 将民心相通转化为境外实体化产教能力共建的代表性职业教育载体 |
+> | [[Forum on China-Africa Cooperation]] | 事实 | 推动中非民心相通与大规模人力资源开发承诺落地的核心多边机制 |
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_King_2020_ECNUROE|King (2020)]] — 运用[[Discourse Analysis|话语分析]]揭示民心相通如何作为政策[[Discourse|话语]]基石，统领中国对非教育合作从单向流动向实体共建与多边网络演进。
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 结合中国与东盟职业教育合作，论证通过跨国院校联合会、鲁班工坊与来华留学生全过程培养构筑民心相通与民间互信的制度纽带（pp. 288–289, 300–301）。
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 运用[[Critical Discourse Analysis|批判话语分析]]解构“[[Belt and Road Initiative|一带一路]]”教育政策，剖析民心相通叙事如何协同国家战略投射替代性的全球治理构想。

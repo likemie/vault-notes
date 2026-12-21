@@ -70,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -78,12 +78,12 @@ updated: 2026-11-19
 > [!def] Telling China's Story Well
 > 讲好中国故事（Telling China's Story Well，全称“讲好中国故事，传播好中国声音”）是中国官方在新时代确立的对外战略传播与[[Public Diplomacy|公共外交]]核心理念。该理念主张突破西方主流媒体与政治叙事对中国形象的垄断定性，动员政府、媒体、高校学者、[[Study Abroad|海外留学]]生及在华外籍师生等多重主体，生动展示中国发展成就、阐释中国特色社会主义制度优势，并向全球南方国家积极推介治国理政经验，以此构建客观多元的国际[[Discourse|话语]]权。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 686–687)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向一种由执政党顶层理念主导、跨部门广泛动员的外向型符号表征与意义建构战略。
 > - **用途** 帮助研究者透视国家如何将教育、文化交流与人文互动转化为服务总体外交战略、重构全球意识形态与话语格局的载体。
 > - **边界** 区别于单纯的官方涉外政治外宣，其强调在日常生活、民间互动与学术教育交流中通过柔性化叙事塑造认同。
 
-> [!citation-card] 教育在讲好中国故事中的职能界定（MOE, 2016）
+> [!citation-card|notitle] 教育在讲好中国故事中的职能界定（MOE, 2016）
 > 教育在人文交流中的职能强调讲好中国故事，以及动员广大海外留学人员积极宣介中国发展成就、广泛动员外籍师生宣介[[Beijing Consensus|中国模式]]。这种号召表明，教育在新时代被明确赋予了服务大国抱负与政治话语投射的战略推进职能。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 686)]]
 >
 > *Education’s role in social-cultural exchanges emphasizes 'telling the China story well' and 'patriotic Chinese overseas students actively promoting the achievements of China’s development, and actively mobilizing foreign students and teachers in China to spread the China model.'*
@@ -94,7 +94,7 @@ updated: 2026-11-19
 
 ---
 
-> [!contrast-table] 概念辨析
+> [!contrast-table|notitle] 概念辨析
 > | 维度 | 本概念（讲好中国故事） | [[Soft Power\|文化软实力投射]] | [[Cultural Diplomacy\|传统文化外交]] |
 > |---|---|---|---|
 > | **主导逻辑** | 针对西方霸权[[Discourse\|话语]]的反叙事建构与话语权争夺 | 依托文化产品流通与普遍价值吸引力的自发认同 | 依托国家官方使领馆主办的经典文化展示与双边交流 |
@@ -163,7 +163,7 @@ updated: 2026-11-19
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 自主叙事[[Discourse|话语]]权还是威权意识形态输出
 > > 各方围绕“讲好中国故事”的国际接受度展开争辩。
@@ -175,7 +175,7 @@ updated: 2026-11-19
 > - **官方叙事与草根受众的感知落差** 过于依赖[[Grand Theory|宏大叙事]]与政府倡导，在跨越不同政治制度与文化背景时容易产生文化折扣，甚至因信息不对称引发西方社会的“锐实力”指责。
 > - **学术交流的政治敏感化困境** 将留学生与学者赋予过重的叙事使命，容易引发目的地国针对中国公派人员与合作机构的学术安全审查乃至全面关停反弹。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 693–694)]]
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 该概念高度依附于特定政党主导的现代国家治理哲学，在研究非国家主体主导的纯商业民间跨文化传播或分散式去中心化媒介生产时解释力受限。
 
 ---
@@ -192,7 +192,19 @@ updated: 2026-11-19
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 关联说明 |
+> |---|---|---|
+> | [[Public Diplomacy]] | 概念 | 讲好中国故事所依托的对外战略传播与公共外交实践框架 |
+> | [[Soft Power]] | 概念 | 强调文化与价值观吸引力的分析视角，与讲好中国故事的话语权建构路径相呼应 |
+> | [[Educational Diplomacy]] | 概念 | 通过来华留学、境外分校与孔子学院落实国家对外叙事的制度通道 |
+> | [[Beijing Consensus]] | 概念 | 讲好中国故事面向全球南方重点推介的发展经验与治理模式叙事内容 |
+> | [[Alumnus Effect]] | 概念 | 依托来华留学生回国后向本土社会传导积极国家形象的中介机制 |
+> | [[Orientalism]] | 理论 | 讲好中国故事力图打破的西方中心叙事与他者化话语传统 |
+> | [[Belt and Road Initiative]] | 事实 | 承载教育出海与讲好中国故事跨国叙事网络的核心战略平台 |
+> | [[Confucius Institute]] | 事实 | 嵌入海外高校开展语言教学与文化转译的重要叙事载体 |
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 揭示“讲好中国故事”如何作为中央意识形态元[[Discourse|话语]]深度介入教育对外开放，赋予跨国师生流动以传播中国治理模式的使命。
 > - [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025)]] — 实证考察高等教育在“讲好中国故事”战略中承担的先锋功能，揭示留学生必修课程《中国概况》向当代科技发展、社会治理与脱贫经验的系统转向（pp. 8–9, 13）。
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022)]] — 考察中国对东南亚的高等教育软实力战略，阐明大学通过学生流动、海外分校与嵌入式孔院构建对外叙事的三大支柱与双重机制（pp. 83–86）。
