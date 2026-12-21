@@ -24,38 +24,36 @@ tags:
 related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Neoliberalism]]"
-  - "[[School Choice]]"
   - "[[Scale in Higher Education]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Global Universities Rankings]]"
   - "[[Geopolitics of Higher Education]]"
   - "[[Geographies of Higher Education]]"
   - "[[Educational Space]]"
+  - "[[Reputational Geographies]]"
+  - "[[Situated Knowledges]]"
   - "[[Research Universities]]"
   - "[[Anglo-American Academic Hegemony]]"
+  - "[[Audit Cultures]]"
   - "[[Discourse]]"
-  - "[[Document]]"
-  - "[[Research Impact]]"
-  - "[[Area Studies]]"
   - "[[Student Mobility]]"
   - "[[Scientific Mobility]]"
+  - "[[Document]]"
   - "[[Transnational Education]]"
   - "[[Scientific Hegemony]]"
-  - "[[Import Substitution Industrialisation]]"
   - "[[Academic Freedom]]"
   - "[[Critical Junctures]]"
-  - "[[Regionness]]"
-  - "[[Emergence]]"
+  - "[[World-Class University]]"
   - "[[Learning Outcomes]]"
   - "[[Social Economy]]"
   - "[[Teacher Quality]]"
+  - "[[Import Substitution Industrialisation]]"
   - "[[English as a Medium of Instruction]]"
-  - "[[Philosophical Aesthetics]]"
   - "[[Scientific Productivity]]"
   - "[[Knowledge Transfer]]"
   - "[[Competitiveness]]"
-  - "[[Institutional Mimesis]]"
 related_theories:
+  - "[[Power-Geometries]]"
   - "[[Hegemony]]"
 related_methods:
   - "[[Bibliometric Analysis]]"
@@ -63,6 +61,8 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Donna Haraway]]"
+  - "[[Doreen Massey]]"
+  - "[[Kris Olds]]"
   - "[[Susan L. Robertson]]"
 related_facts:
   - "[[Academic Ranking of World Universities]]"
@@ -72,6 +72,7 @@ related_facts:
   - "[[UNESCO]]"
   - "[[International Rankings Expert Group]]"
   - "[[European Commission]]"
+  - "[[U-Multirank]]"
   - "[[University of Berlin]]"
   - "[[EU]]"
 related_arguments: []
@@ -87,7 +88,7 @@ title: "Argument_Jöns_Hoyler_2013_Geoforum"
 argument_key: "Argument_Jöns_Hoyler_2013_Geoforum"
 argument_display_title: "Global geographies of higher education: The perspective of world university rankings"
 argument_kind: "journal-article"
-argument_related_count: 47
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -101,7 +102,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 在[[Internationalization of Higher Education|高等教育国际化]]、[[Neoliberalism|新自由主义]]化与市场化持续推进的背景下，世界大学排行榜虽然饱受方法论质疑，却已深度介入高校战略规划、学生[[School Choice|择校]]与国家政策制定。两大主流榜单究竟纳入了哪些类型的大学与地域，它们在多种[[Scale in Higher Education|空间尺度]]上形成了怎样的集群，而声誉、被引与国际化等单项指标又如何表征基于大学的全球[[Knowledge-Based Economy|知识经济]]？
+> 在[[Internationalization of Higher Education|高等教育国际化]]、[[Neoliberalism|新自由主义]]化与市场化持续推进的背景下，世界大学排行榜虽然饱受方法论质疑，却已深度介入高校战略规划、学生择校与国家政策制定。两大主流榜单究竟纳入了哪些类型的大学与地域，它们在多种[[Scale in Higher Education|空间尺度]]上形成了怎样的集群，而声誉、被引与国际化等单项指标又如何表征基于大学的全球[[Knowledge-Based Economy|知识经济]]？
 
 > [!claim] 核心主张
 > [[Global Universities Rankings|全球大学排名]]的兴起反映了[[Geopolitics of Higher Education|高等教育地缘政治]]与地缘经济从国家尺度向全球尺度的转移，并将特定场所与研究领域的学术实践置于优先地位。由于排名标准差异巨大、底层数据存在局限且编制者利益各异，世界大学排名始终只提供高度局部且特定化的全球[[Geographies of Higher Education|高等教育地理]]视角：侧重客观科研积累的[[Academic Ranking of World Universities|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）凸显欧洲与美国的既有知识中心，而结合声誉调查与国际多元性指标的泰晤士高等教育—[[Quacquarelli Symonds|QS]] 排名（Times Higher Education–Quacquarelli Symonds ranking, THE-QS）则凸显欧洲与亚太新兴知识枢纽；若改用其他测度方式或分学科视角，高等[[Educational Space|教育空间]]图景将呈现出截然不同的格局。
@@ -109,26 +110,26 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 2006 与 2009 年 ARWU 与 THE-QS 两大全球大学排名的前 500 强公开数据（重点剖析前 200 强与前 100 强），及其背后的六项核心指标。
 > - **张力** 一方面，排行榜对个体与机构决策具有显著政策驱动力；另一方面，学界对其透明度与方法偏误批评不断。空间上则呈现欧美老牌中心与亚太新兴枢纽之间的结构性张力。
-> - **贡献** 将人文地理学、国际高等教育研究与[[Bibliometric Analysis|文献计量学]]三条相对割裂的研究脉络连接起来，通过跨排名、多尺度与单项指标分解，揭示排行榜同时建构物质地理与声誉地理的局部属性。
+> - **贡献** 将人文地理学、国际高等教育研究与[[Bibliometric Analysis|文献计量学]]三条相对割裂的研究脉络连接起来，通过跨排名、多尺度与单项指标分解，揭示排行榜同时建构物质地理与[[Reputational Geographies|声誉地理]]的局部属性。
 
 ---
 
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |----------|----------|
-> | **情境化知识批判**<br>[[Donna Haraway]] | 借用 Haraway (1988) 对传统科学客观性的批判，指出任何学术卓越排名都会产生受纳入与排除政治塑造的有限表征，因而无法简单按指标客观或主观区分优劣，需要拆解各榜单究竟优先呈现了哪一维度的高等教育。 |
+> | **[[Situated Knowledges\|情境化知识]]批判**<br>[[Donna Haraway]] | 借用 Haraway (1988) 对传统科学客观性的批判，指出任何学术卓越排名都会产生受纳入与排除政治塑造的有限表征，因而无法简单按指标客观或主观区分优劣，需要拆解各榜单究竟优先呈现了哪一维度的高等教育。 |
 > | **世界霸权与制度模仿**<br>Peter J. Taylor / Giovanni Arrighi | 援引 Taylor (1996) 关于霸权周期的论述，解释中国等后发国家效仿美国[[Research Universities\|研究型大学]]制度并制定基准，正如 19 世纪末美国效仿德国研究型大学（Charle, 2004b），构成了潜在竞争者兴起的条件。 |
-> | **[[Anglo-American Academic Hegemony\|英美学术霸权]]与审计文化**<br>Anssi Paasi / Noel Castree | 结合 Paasi (2005) 对国际出版空间不对称的地图分析以及 Strathern (2000)、Castree (2006) 对新自由主义审计文化的批判，揭示排行榜强化了英语期刊与实验室自然科学的主导地位。 |
-> | **权力几何与知识地理**<br>Doreen Massey / David N. Livingstone | 运用 Massey (1999) 的权力几何概念与 Livingstone (2003) “将科学放回其场所”的分析思路，剖析大学排名如何将特定地区的科研实践与[[Discourse\|话语]]转化为全球通行的评价尺度。 |
+> | **[[Anglo-American Academic Hegemony\|英美学术霸权]]与审计文化**<br>Anssi Paasi / Noel Castree | 结合 Paasi (2005) 对国际出版空间不对称的地图分析以及 Strathern (2000)、Castree (2006) 对[[Audit Cultures\|新自由主义审计文化]]的批判，揭示排行榜强化了英语期刊与实验室自然科学的主导地位。 |
+> | **[[Power-Geometries\|权力几何]]与知识地理**<br>[[Doreen Massey]] / David N. Livingstone | 运用 Massey (1999) 的权力几何概念与 Livingstone (2003) “将科学放回其场所”的分析思路，剖析大学排名如何将特定地区的科研实践与[[Discourse\|话语]]转化为全球通行的评价尺度。 |
 
 > [!warrant]- 理论如何支撑论证
-> 既有的排名批评常停留在争论客观[[Document|文献]]计量与主观同行评议孰优孰劣，或者将排名完全斥为噪声。引入情境化知识与空间权力几何视角后，分析焦点转向“不同指标分别将哪些场所、学科与大学类型置于中心或边缘”，从而把数据表的地理分化转化为全球知识经济权力关系的实证证据。
+> 既有的排名批评常停留在争论客观文献计量与主观同行评议孰优孰劣，或者将排名完全斥为噪声。引入情境化知识与空间权力几何视角后，分析焦点转向“不同指标分别将哪些场所、学科与大学类型置于中心或边缘”，从而把数据表的地理分化转化为全球知识经济权力关系的实证证据。
 
 > [!feature] 高等教育地理学的四条研究脉络
-> - **大学的多尺度[[Research Impact|社会经济影响]]** 经济地理学与学习[[Area Studies|区域研究]]考察大学在区域发展、创新产出及全球知识枢纽形成中的作用，亦关注名誉学位授予与学生化（studentification）等社会文化效应。
-> - **跨国学术与[[Student Mobility|学生流动]]** 历史与当代[[Scientific Mobility|学者流动]]研究追踪跨国知识网络的形成，国际学生流动文献则考察迁徙决策、教育空间中的纳入与排斥以及[[Transnational Education|跨境教育]]战略。
-> - **[[Scientific Hegemony|学术霸权]]与国际出版空间** 检视主导学术话语的中心与边缘位置之间的不对称关系，关注英语通用语与科学信息研究所（Institute for Scientific Information, [[Import Substitution Industrialisation|ISI]]）数据库如何界定国际性与高质量。
-> - **新自由主义企业化与审计文化** 批判市场力量渗透导致的教育市场化、知识商品化以及限制[[Academic Freedom|学术自由]]的审计文化。
+> - **大学的多尺度社会经济影响** 经济地理学与学习区域研究考察大学在区域发展、创新产出及全球知识枢纽形成中的作用，亦关注名誉学位授予与学生化（studentification）等社会文化效应。
+> - **跨国学术与[[Student Mobility|学生流动]]** 历史与当代[[Scientific Mobility|学者流动]]研究追踪跨国知识网络的形成，国际学生流动[[Document|文献]]则考察迁徙决策、教育空间中的纳入与排斥以及[[Transnational Education|跨境教育]]战略。
+> - **[[Scientific Hegemony|学术霸权]]与国际出版空间** 检视主导学术话语的中心与边缘位置之间的不对称关系，关注英语通用语与科学信息研究所（Institute for Scientific Information, ISI）数据库如何界定国际性与高质量。
+> - **新自由主义企业化与审计文化** 批判市场力量渗透导致的教育市场化、知识商品化以及限制[[Academic Freedom|学术自由]]的[[Audit Cultures|审计文化]]。
 
 ---
 
@@ -177,14 +178,14 @@ issuing_organization: ""
 > - **1954** 美国东北部八所私立大学组建常春藤联盟体育赛事联盟，逐渐演化为非正式的顶尖私立精英大学象征。
 > - **1973** 卡内基教学促进基金会开始定期发布美国高校分类目录。
 > - **1983** 《美国新闻与世界报道》（*U.S. News and World Report*）推出年度美国大学排名，确立商业媒体排行榜传统。
-> - **1997–2000** 新闻周刊 *Asiaweek* 发布首个跨国[[Regionness|区域性]]亚洲主要大学排名；同期中国自 1990 年代起[[Emergence|涌现]]六种本土大学排名（Liu & Liu, 2005）。
-> - **2003** 上海交通大学 CWCU 发布全球首个世界大学学术排名 ARWU，怀抱三重国家目标：确立中国大学世界位置、衡量与顶尖研究型大学的差距并寻找建设世界一流大学的策略（Liu, 2009）。
+> - **1997–2000** 新闻周刊 *Asiaweek* 发布首个跨国区域性亚洲主要大学排名；同期中国自 1990 年代起涌现六种本土大学排名（Liu & Liu, 2005）。
+> - **2003** 上海交通大学 CWCU 发布全球首个世界大学学术排名 ARWU，怀抱三重国家目标：确立中国大学世界位置、衡量与顶尖研究型大学的差距并寻找建设[[World-Class University|世界一流大学]]的策略（Liu, 2009）。
 > - **2004** 伦敦《泰晤士高等教育增刊》（今 *Times Higher Education*，当时隶属新闻国际集团）委托 QS 编制替代性年度排名 THE-QS；同年 [[UNESCO]]–CEPES 与 IHEP 联合设立[[International Rankings Expert Group|国际排名专家组]]（International Rankings Expert Group, IREG）。
 > - **2006** IREG 制定《高等教育机构排名柏林原则》，试图确立“IREG 认可”认证体系。
-> - **2007** 地理学家克里斯·奥尔兹（Kris Olds）与教育社会学家[[Susan L. Robertson|苏珊·罗伯逊]]（Susan L. Robertson）于 9 月创办 GlobalHigherEd 博客，持续评议全球大学排行榜。
+> - **2007** 地理学家[[Kris Olds|克里斯·奥尔兹]]（Kris Olds）与教育社会学家[[Susan L. Robertson|苏珊·罗伯逊]]（Susan L. Robertson）于 9 月创办 GlobalHigherEd 博客，持续评议全球大学排行榜。
 > - **2008** *U.S. News and World Report* 直接采用 THE-QS 数据推出全球最佳大学排名，标志着美国商业排行视野从国内转向全球。
 > - **2010** *Times Higher Education* 与 QS 终止合作并转交汤森路透全面重构指标，QS 则继续独立发布 QS 世界大学排名，形成三大年度全球榜单并立格局；同年 [[OECD]] 启动聚焦[[Learning Outcomes|学习成果]]与可迁移技能的国际大学评价倡议。
-> - **2011** [[European Commission|欧盟委员会]]委托跨国 CHERPA 研究网络设计多维全球大学排名并发布 U-Multirank 可行性研究报告。
+> - **2011** [[European Commission|欧盟委员会]]委托跨国 CHERPA 研究网络设计多维全球大学排名并发布 [[U-Multirank]] 可行性研究报告。
 
 > [!sub-claim] 2. 榜单权限越界且缺乏独立监管
 
@@ -194,7 +195,7 @@ issuing_organization: ""
 > *The influence of league tables is increasing both nationally and internationally, and cannot be ignored despite serious methodological limitations. They are being used for a broader range of purposes than originally intended, and being bestowed with more meaning than the data alone may bear.*
 
 > [!warrant]- 知识经济话语类比与治理背景
-> 这种膨胀的影响力与 Kenway et al. (2006, pp. 5, 11) 所批判的知识经济话语高度相似，即在概念含糊的同时仍产生实质性的[[Social Economy|社会经济]]后果。在治理层面，IREG 虽试图借《柏林原则》为排行榜背书，但该组织本身吸纳了上海排名与 *U.S. News* 等榜单制作方成员。
+> 这种膨胀的影响力与 Kenway et al. (2006, pp. 5, 11) 所批判的知识经济话语高度相似，即在概念含糊的同时仍产生实质性的[[Social Economy|社会经济]]后果。正如阿尔特巴赫（Altbach, 2004, p. 5）指出，各国不同类型高校在排名刺激下竞相宣称“世界一流”助长了“学术喧嚣时代”；黑泽尔科恩（Hazelkorn, 2011）亦系统追踪了排行如何重塑院校战略与资源配置。在治理层面，IREG 虽试图借《柏林原则》为排行榜背书，但该组织本身吸纳了上海排名与 *U.S. News* 等榜单制作方成员。
 
 > [!case] IREG 治理合法性争议
 > - **发起主体** 位于布加勒斯特的 UNESCO–CEPES 与华盛顿特区的 IHEP，成立于 2004 年。
@@ -216,7 +217,7 @@ issuing_organization: ""
 > |---|---|---|---|---|
 > | 教育质量（A.1 / B.1） | 1. 校友获诺贝尔奖与菲尔兹奖数（1901–2008） | 10 | 1. 师生比得分（年份未标注） | 20 |
 > | [[Teacher Quality\|师资质量]]（A.2–3）与声誉（B.2–3） | 2. 教师获诺贝尔奖与菲尔兹奖数（1911–2008） | 20 | 2. 雇主评审得分（2007–2009，$n = 3{,}281$） | 10 |
-> | 师资质量（A.2–3）与声誉（B.2–3） | 3. 高被引研究人员（Thomson ISI 21 个理工与社科领域，年份未标注） | 20 | 3. 同行评审得分（2007–2009，$n = 9{,}386$） | 40 |
+> | 师资质量（A.2–3）与声誉（B.2–3） | 3. 高被引研究人员（Thomson [[Import Substitution Industrialisation\|ISI]] 21 个理工与社科领域，年份未标注） | 20 | 3. 同行评审得分（2007–2009，$n = 9{,}386$） | 40 |
 > | 科研产出（A.4–5 / B.4） | 4. 《自然》与《科学》载文数（2004–2008） | 20 | 4. Scopus 篇均被引得分（2004–2008） | 20 |
 > | 科研产出（A.4–5 / B.4） | 5. Web of Science 发文数（科学引文索引扩展版（Science Citation Index-Expanded, SCIE）与社会科学引文索引（Social Sciences Citation Index, SSCI），2008） | 20 | — | — |
 > | 机构规模（A.6）与国际视野（B.5–6） | 6. 前五项指标的专任教师师均学术表现 | 10 | 5. 国际教师比例得分（年份未标注） | 5 |
@@ -323,7 +324,7 @@ issuing_organization: ""
 > | Switzerland | 12 | 25.0 | 50.0 | 58.3 | 58.3 | 66.7 | 33.3 | 58.3 | 58.3 | 66.7 | 66.7 |
 
 > [!case] 国家高教体制与排名的互动案例
-> - **瑞士、荷兰与瑞典** 按博士授予机构总数标准化后表现尤为突出（荷兰在两榜前 500 强占比均达 92.3%），反映出广泛采纳[[English as a Medium of Instruction|英语授课]]等英[[Philosophical Aesthetics|美学]]术惯例的加成效应。
+> - **瑞士、荷兰与瑞典** 按博士授予机构总数标准化后表现尤为突出（荷兰在两榜前 500 强占比均达 92.3%），反映出广泛采纳[[English as a Medium of Instruction|英语授课]]等英美学术惯例的加成效应。
 > - **德国** 至少三分之一以上的博士授予机构进入两榜前 500 强，既体现公立大学高[[Scientific Productivity|科研生产力]]，也得益于 1950 年代以来国家资助的跨国学术流动计划使德国成为 21 世纪初美国科学家与工程师最主要的国际合著来源国（Jöns, 2009）。
 > - **法国** 公立大学在两榜表现偏弱直接刺激法国政府于 2007 年 8 月颁布扩大大学自主权的新法，这一受排名启发的新自由主义改革随即遭到担忧学术自由与公共服务精神的工会和学界反对（Enserink, 2007; Marshall, 2007）。
 
@@ -388,11 +389,11 @@ issuing_organization: ""
 ---
 
 > [!finding-cards] 核心发现
-> 1. **全球排名具有明确的地缘追赶起源** 21 世纪初世界大学排名的兴起受到中国建立对标美国研究型大学标尺的强烈驱动，体现了新自由主义化与霸权[[Institutional Mimesis|制度模仿]]逻辑。
+> 1. **全球排名具有明确的地缘追赶起源** 21 世纪初世界大学排名的兴起受到中国建立对标美国研究型大学标尺的强烈驱动，体现了新自由主义化与霸权制度模仿逻辑。
 > 2. **空间分布映射英美技术科学标准** 榜单高度适配资本密集型实验室自然科学与英语出版文化，强化了全球南北方及英语与非英语地区之间的不平等。
 > 3. **时间跨度与指标类型决定榜单面貌** ARWU 覆盖整个 20 世纪诺奖积累，优待欧美老牌名校；THE-QS 聚焦近五年声誉调查与国际化，放大亚太与新兴高校的能见度。
 > 4. **欧美中心与亚太枢纽形成动态张力** 美国高校在顶尖梯队保持优势，中国科研产出快速增长则在底层促成缓慢分散，引发学术霸权是否可能向亚洲转移的讨论。
-> 5. **双重挑战重塑全球知识经济** 英美学术霸权同时面临东亚科研力量上升以及全球多层级知识枢纽与跨国网络扩散这两股并行发展。
+> 5. **双重挑战重塑全球知识经济** [[Anglo-American Academic Hegemony|英美学术霸权]]同时面临东亚科研力量上升以及全球多层级知识枢纽与跨国网络扩散这两股并行发展。
 
 > [!stat-cards]- 核心数据
 > - **138** 2009 年 ARWU 与 THE-QS 前 200 强重合高校数（所），占去重总量 262 所的 53%。

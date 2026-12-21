@@ -12,7 +12,7 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 42
+fact_related_count: 48
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -39,12 +39,15 @@ related_concepts:
   - "[[Academic Inbreeding]]"
   - "[[Paradigm]]"
   - "[[Critical Thinking]]"
+  - "[[Organizational Legitimacy]]"
+  - "[[World-Class University]]"
   - "[[Matthew Effect in Academia]]"
   - "[[Non-monetary Competition]]"
   - "[[Alienation]]"
   - "[[Transnational Education]]"
   - "[[Halo Effect]]"
   - "[[Public Value]]"
+  - "[[Direct Instruction]]"
 related_theories:
   - "[[Academic Capitalism]]"
   - "[[Capability Approach]]"
@@ -71,6 +74,9 @@ related_arguments:
   - "[[Argument_Schulze-Cleven_2017_HE]]"
   - "[[Argument_Morgan_Shahjahan_2014_CE]]"
   - "[[Argument_Garcia_Garrido_2009_SpainEU]]"
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
+  - "[[Argument_Marginson_2007_JSIE]]"
+  - "[[Argument_Marginson_2014_EJE]]"
 confidence: high
 status: draft
 created: 2026-10-19
@@ -119,10 +125,10 @@ updated: 2026-12-21
 > |:---|:---|:---|
 > | 核心倡导行动者 | 英国媒体机构、商业引文公司、英联邦大学管理层 | 国际组织官僚、跨国心理测量学家、参测国教育部门 |
 > | 质量度量基准 | 教学声誉问卷、文献被引频次、科研收入与国际师生比 | 学生通用[[Critical Thinking\|批判性思维]]测验与学科标准化能力增值表现 |
-> | 制度合法性依据 | 历史积淀的全球学术界同行认可度与文献计量数据 | 科学设计的心理测量学工具与跨国可比的能力证据 |
+> | [[Organizational Legitimacy\|制度合法性]]依据 | 历史积淀的全球学术界同行认可度与文献计量数据 | 科学设计的心理测量学工具与跨国可比的能力证据 |
 > | 治理目标产出 | 制造连续等级的排行榜供求学消费者与投资者参考 | 为主权国家提供诊断高校教学增值与改进政策的工具 |
 >
-> **关键制度冲突** THE 等商业机构坚持将同行声誉与科研产出作为衡量世界一流大学的核心准绳，而 OECD 等跨国公共组织则指责该模式固化老牌学府特权，忽视本科教学真实产出，双方围绕高教质量合法定义权展开激烈争夺。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, pp. 198–199)]]
+> **关键制度冲突** THE 等商业机构坚持将同行声誉与科研产出作为衡量[[World-Class University|世界一流大学]]的核心准绳，而 OECD 等跨国公共组织则指责该模式固化老牌学府特权，忽视本科教学真实产出，双方围绕高教质量合法定义权展开激烈争夺。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, pp. 198–199)]]
 
 ---
 
@@ -173,3 +179,4 @@ updated: 2026-12-21
 > - [[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009)]] — 揭示南欧大学在 THE 榜单表现不彰却在[[Erasmus Programme|伊拉斯谟计划]]中吸引海量留学生的悖论分析。
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 分析 2006 与 2009 年 THE-QS 指标构成（40% 文献计量、50% 声誉调查、10% 国际化），揭示其相比 ARWU 对亚太、澳大利亚及新兴大学更具能见度，并指出同行评议高分与篇均被引偏低之间的区域落差。
 > - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 批判 2005 年泰晤士排名声誉调查不透明、以师生比替代教学质量且过度迎合跨境学位出口市场，指出其导致澳大利亚 12 校而加拿大仅 3 校入围前 100 强的国别反常。
+> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 剖析汤森路透时期 THE 的 13 项指标构成（科研要素合计占 73.25%、调查占 34.5%），指出其虽覆盖较广但缺乏[[Direct Instruction|直接教学]]指标，加权复合导致虚假波动并建议改发分项表。

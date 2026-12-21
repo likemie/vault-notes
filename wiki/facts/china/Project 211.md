@@ -10,7 +10,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Science and Technology Innovation Platform]]"
   - "[[Document]]"
   - "[[Top-Notch Innovative Talent]]"
+  - "[[World-Class University]]"
   - "[[Research Universities]]"
   - "[[Competitiveness]]"
 related_theories: []
@@ -138,7 +139,7 @@ updated: 2026-12-21
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Project 985]] | Fact (Program) | 继 211 工程之后启动的以建设世界一流大学为目标的更高层次国家工程。 |
+> | [[Project 985]] | Fact (Program) | 继 211 工程之后启动的以建设[[World-Class University\|世界一流大学]]为目标的更高层次国家工程。 |
 > | [[Double First-Class Initiative]] | Fact (Policy) | 统筹整合 211 工程与 985 工程的国家新一代高水平大学与学科建设战略。 |
 > | [[Thousand Talents Program]] | Fact (Program) | 与高水平大学建设紧密协同的国家海外高端引智工程。 |
 > | [[Research Universities]] | Concept | 211 工程承载建设与重点培育的办学实体形态。 |

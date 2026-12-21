@@ -13,10 +13,10 @@ title: "Argument_Zhang_2023_PHEI"
 argument_key: "Argument_Zhang_2023_PHEI"
 argument_display_title: "科技创新\"双循环\"生态系统：基于粤港澳大湾区的实践与探索"
 argument_kind: "book"
-argument_related_count: 47
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#ede9fe"
+argument_related_count: 51
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: '科技创新"双循环"生态系统：基于粤港澳大湾区的实践与探索'
 publication_place: "北京"
 publisher: "电子工业出版社"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Deglobalization]]"
   - "[[Open Innovation]]"
   - "[[Regionness]]"
+  - "[[World-Class University]]"
   - "[[Alienation]]"
   - "[[Technology Transfer]]"
   - "[[Emergence]]"
@@ -56,6 +57,7 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Science and Technology Innovation Platform]]"
   - "[[Megascience Installations]]"
+  - "[[Dual Appointment]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Innovation Park]]"
   - "[[Regional Innovation System]]"
@@ -73,6 +75,7 @@ related_theories:
 related_facts:
   - "[[Guangdong-Hong Kong-Macau Greater Bay Area]]"
   - "[[Sino-American Trade War]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Stanford Research Park]]"
   - "[[Applied Sciences NYC]]"
   - "[[McGovern Center for Venture Development]]"
@@ -80,6 +83,7 @@ related_facts:
   - "[[Act on the Promotion of Technology Transfer from Universities to Private Business Operators]]"
   - "[[Tsukuba Science City]]"
   - "[[Belt and Road Initiative]]"
+  - "[[State Key Laboratories]]"
   - "[[EU]]"
   - "[[Chinese Academy of Sciences]]"
   - "[[Open Competition Mechanism]]"
@@ -256,7 +260,7 @@ updated: 2026-12-21
 > 梳理[[San Francisco Bay Area\|旧金山湾区]]、[[New York Bay Area\|纽约湾区]]和[[Tokyo Bay Area\|东京湾区]]三大世界级湾区的产业发展特色和创新推动举措，提炼对粤港澳大湾区创新生态系统建设的四点经验启示。
 
 > [!case] [[San Francisco Bay Area\|旧金山湾区]]：自下而上的科技湾区
-> 地处美国加利福尼亚州北部，聚集斯坦福大学、加州[[Edmund Burke|伯克]]利分校等20多所世界一流大学和多个国家实验室，是以电子与信息技术产业为代表的全球最大产业创新集聚区。由于美国联邦制下"小政府、大社会"的管理体系，州政府没有制定统筹规划，湾区内部自发组建专业公共机构进行跨行政区协同管理。开放包容的创新文化源于淘金文化和移民文化赋予的自由、冒险、包容精神。
+> 地处美国加利福尼亚州北部，聚集斯坦福大学、加州[[Edmund Burke|伯克]]利分校等20多所[[World-Class University|世界一流大学]]和多个[[Chinese National Laboratories|国家实验室]]，是以电子与信息技术产业为代表的全球最大产业创新集聚区。由于美国联邦制下"小政府、大社会"的管理体系，州政府没有制定统筹规划，湾区内部自发组建专业公共机构进行跨行政区协同管理。开放包容的创新文化源于淘金文化和移民文化赋予的自由、冒险、包容精神。
 >
 > > [!features] 区域协调机制
 > > - **ABAG**（旧金山湾区政府协会）：最主要区域性综合规划机构
@@ -335,7 +339,7 @@ updated: 2026-12-21
 > |------|------|
 > | **产业结构** | 国际金融中心，服务业占GDP 89.85%。聚焦金融科技、医疗科技、大数据AI |
 > | **主要大学** | 香港大学、香港中文大学、香港科技大学、香港城市大学、香港理工大学（均位列全球百强） |
-> | **科研设施** | 16家国家重点实验室伙伴实验室，五大研发中心（汽车零部件、应用科技、物流供应链、纳米及先进材料、纺织成衣），香港科技园（0.22km²），新田科技城（11km²），港深创科园 |
+> | **科研设施** | 16家[[State Key Laboratories\|国家重点实验室]]伙伴实验室，五大研发中心（汽车零部件、应用科技、物流供应链、纳米及先进材料、纺织成衣），香港科技园（0.22km²），新田科技城（11km²），港深创科园 |
 > | **大湾区定位** | 基础研究与国际金融枢纽，融入全球创新网络的桥头堡，普通法系制度优势 |
 
 > [!case] 深圳：以企业为主体的全过程创新链
@@ -371,7 +375,7 @@ updated: 2026-12-21
 > [!line-a] 其他七市特点
 > > [!features] 七市数据
 > > - **佛山** 以季华实验室为龙头（固定研发人员630人/博士230/院士10余名/领军人才32名），依托[[Chinese Academy of Sciences|中科院]]长春光机所、微电子所、清华、复旦等建设。仙湖实验室由武汉理工主建，清华、浙大、南大、西安交大共建，10家氢能骨干企业战略合作。省级新型研发机构24家，803家省级以上工程技术研发中心
-> > - **东莞** 中国散裂中子源（世界第4台脉冲型，一期含3条中子谱仪），松山湖材料实验室（前沿研究+公共技术平台+[[Megascience Installations\|大科学装置]]+创新样板工厂四板块），新型研发机构33家，孵化器118家（国家级25家），高新企业6385家，双聘院士16名
+> > - **东莞** 中国散裂中子源（世界第4台脉冲型，一期含3条中子谱仪），松山湖材料实验室（前沿研究+公共技术平台+[[Megascience Installations\|大科学装置]]+创新样板工厂四板块），新型研发机构33家，孵化器118家（国家级25家），高新企业6385家，[[Dual Appointment|双聘]]院士16名
 > > - **珠海** R&D占GDP 3.26%全省第三，每万人口发明专利93.9件全省第二。国家级工程技术研究中心4家、省级284家。国家级企业技术中心8家，新型研发机构35家（省级16家）
 > > - **惠州** R&D占GDP 3.0%，有效发明专利8612件。加速器驱动嬗变研究装置、强流重离子加速器装置稳步推进。孵化器44家（国家级7家），高新企业1628家
 > > - **中山** 光子科学中心，中国科学院药物创新研究院中山研究院。省级企业重点实验室7家，省级工程技术研究中心352家，国家企业技术中心5家。高新企业2294家，规上工业企业研发机构覆盖率超40%

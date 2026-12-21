@@ -7,7 +7,7 @@ title: "Argument_Zhu_Yang_2023_HEP"
 argument_key: "Argument_Zhu_Yang_2023_HEP"
 argument_display_title: "Emerging resources of China’s soft power: A case study of Cambodian participants from Chinese higher education programs"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[International Education]]"
   - "[[Transnational Education]]"
+  - "[[World-Class University]]"
   - "[[Paradigm]]"
   - "[[STEM Education]]"
   - "[[South-South Cooperation]]"
@@ -83,7 +84,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-10-25
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 ---
 
@@ -261,7 +262,7 @@ updated: 2026-11-11
 > - **文化软实力（Cultural Soft Power）**
 >   涵盖大众流行文化、现代生活品质、文化遗存与国际传播载体。
 > - **[[Human Capital Theory|人力资本]]软实力（Human Capital Soft Power）**
->   涵盖世界一流大学声誉、人口高学历比例、前沿科技创新能力与母语不可替代性。
+>   涵盖[[World-Class University|世界一流大学]]声誉、人口高学历比例、前沿科技创新能力与母语不可替代性。
 > - **经济软实力（Economic Soft Power）**
 >   涵盖经济增长动能、产业投资合作、基础设施连通与跨国贸易吸引力。
 > - **政治软实力（Political Soft Power）**

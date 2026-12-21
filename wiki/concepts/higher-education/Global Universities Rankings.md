@@ -9,9 +9,9 @@ aliases:
 summary: "对高等教育机构进行比较性评估和排序的量化工具系统，已成为驱动大学竞争、政策调整和全球高教分层的重要基础设施。"
 type: concept
 domain: "higher-education"
-related_count: 69
-related_level: 6
-related_stars: "💎💎"
+related_count: 77
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - university-rankings
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Promising Student]]"
   - "[[Space-Making]]"
   - "[[International Education]]"
+  - "[[World-Class University]]"
   - "[[Champ]]"
   - "[[Non-monetary Competition]]"
   - "[[Discourse]]"
@@ -63,11 +64,13 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Knowledge Production]]"
   - "[[Automaticity]]"
+  - "[[Anglo-American Academic Hegemony]]"
 related_theories:
   - "[[Academic Capitalism]]"
   - "[[Path Dependence]]"
 related_methods:
   - "[[Analytic Framework]]"
+  - "[[Correlated and Hierarchical Effects Model]]"
 related_persons:
   - "[[José Luis García Garrido]]"
   - "[[Fazal Rizvi]]"
@@ -75,7 +78,9 @@ related_persons:
 related_facts:
   - "[[Academic Ranking of World Universities]]"
   - "[[Quacquarelli Symonds]]"
+  - "[[CWTS Leiden Ranking]]"
   - "[[National Research Council]]"
+  - "[[SCImago Institutions Rankings]]"
   - "[[Bologna Process]]"
   - "[[EU]]"
   - "[[Erasmus Programme]]"
@@ -92,8 +97,11 @@ related_arguments:
   - "[[Argument_Thompson_2022_Promising_Student]]"
   - "[[Argument_Marginson_2025_ECNUROE]]"
   - "[[Argument_Schulze-Cleven_2017_HE]]"
+  - "[[Argument_Marginson_2014_EJE]]"
   - "[[Argument_Zhu_Yang_2023_HEP]]"
   - "[[Argument_Morgan_Shahjahan_2014_CE]]"
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
+  - "[[Argument_Marginson_2007_JSIE]]"
 confidence: medium
 status: stable
 created: '2026-05-11'
@@ -137,7 +145,7 @@ updated: 2026-12-21
 > - **2003–2004 年 — 全球排名时代的开启与双雄并立**
 >   - 上海交通大学高等教育研究所于 2003 年发布首个多国综合性的[[Academic Ranking of World Universities|世界大学学术排名]]（ARWU）；英国《泰晤士高等教育》（Times Higher Education）于 2004 年联合 [[Quacquarelli Symonds|QS]] 公司推出世界大学排名（THE），将跨国竞争机制正式推向全球舞台（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 131]]）。
 > - **2005–2010 年 — 排名体系的多元扩散与指标离散**
->   - 荷兰莱顿大学[[Science and Technology Studies|科学技术研究]]中心（CWTS Leiden Ranking）、西班牙[[National Research Council|国家研究委员会]] SCImago 机构排名与独立后的 QS 世界大学排名相继[[Emergence|涌现]]。不同体系的指标分歧导致同一高校排位剧烈震荡（例如香港大学在 2007 年不同榜单中排位从第 8 名到 300 名开外），印证了排名作为价值建构而非客观镜子的社会学属性（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 10–11]]）。
+>   - 荷兰莱顿大学[[Science and Technology Studies|科学技术研究]]中心（[[CWTS Leiden Ranking]]）、西班牙[[National Research Council|国家研究委员会]] [[SCImago Institutions Rankings|SCImago]] 机构排名与独立后的 QS 世界大学排名相继[[Emergence|涌现]]。不同体系的指标分歧导致同一高校排位剧烈震荡（例如香港大学在 2007 年不同榜单中排位从第 8 名到 300 名开外），印证了排名作为价值建构而非客观镜子的社会学属性（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 10–11]]）。
 > - **2000 年代 — 跨国排行榜治理与排名焦虑的政治学批判**
 >   - 里兹维与林加德等政策社会学家揭示，跨国绩效排行榜（league tables）已成为超国家教育治理的远程操控机制，引发主权国家与大学普遍的排名焦虑，将关于教育根本目的的公共讨论[[Alienation|异化]]为追求榜单排位的技术合规算计。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448)]]
 > - **2010 年代至今 — 全球扩散与南欧等外围国家的制度性脱节**
@@ -193,7 +201,7 @@ updated: 2026-12-21
 > **[[Competitiveness|竞争性地缘政治装置]]的基础设施** 排名与指标化的运作不仅衡量竞争，更在根本上创造竞争。在排名诞生之前，全球高校之间并不天然处于可排序、同质化的零和博弈之中；排名通过裁定指标（成果引用、师生比、国际化率）并赋予权重的操作，将异质机构转化为同质可比单位。这一过程体现出排名的生产性：它在声称描述大学的同时规定了何为优质大学，进而驱使大学开发出以在线自评（[[Online Self-Assessment|OSA]]）为代表的[[Preemptive Governance|预判性治理]]工具，争夺[[Promising Student|有前景的学生]]以维系位次（[[Argument_Thompson_2022_Promising_Student|Thompson et al., 2022, pp. 219–226]]）。
 
 > [!claim] [[Argument_Marginson_2025_ECNUROE|Marginson (2025)]]
-> **[[Space-Making|高等教育空间制造]]与[[International Education|国际教育]]循环效应** 全球排名的创设是典型的[[Space-Making|高等教育空间制造]]。它将既有研究数据与可竞争的全球大学市场空间想象相结合，将特定版本的世界一流大学模式固化为全球制度现实。在澳大利亚等典型国家，排名与国际学生市场形成了自我强化的正反馈循环体系：高校利用国际学生高额学费资助约四分之一的科研产出以推高排名，排名的提升反过来巩固了在全球生源市场中的吸纳能力，以此维持财政收入与排位优势（[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, pp. 4–5, 19]]）。
+> **[[Space-Making|高等教育空间制造]]与[[International Education|国际教育]]循环效应** 全球排名的创设是典型的[[Space-Making|高等教育空间制造]]。它将既有研究数据与可竞争的全球大学市场空间想象相结合，将特定版本的[[World-Class University|世界一流大学]]模式固化为全球制度现实。在澳大利亚等典型国家，排名与国际学生市场形成了自我强化的正反馈循环体系：高校利用国际学生高额学费资助约四分之一的科研产出以推高排名，排名的提升反过来巩固了在全球生源市场中的吸纳能力，以此维持财政收入与排位优势（[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, pp. 4–5, 19]]）。
 
 ---
 
@@ -247,7 +255,7 @@ updated: 2026-12-21
 > 排名将绝对权重配置给顶尖科研与[[Document|文献]]引用，彻底漠视了大学在促进社会流动、服务边缘弱势群体、涵养民主公民道德以及解决区域社会排斥方面的公共使命。尽管后续开发出影响力排名等附加榜单，但其依赖高校自报数据，在[[Reliability|可靠性]]与核心地位上仍属边缘修补（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 133–134]]）。
 
 > [!critique-method] [[Halo Effect|光环效应]]与对增值维度的漠视
-> 排名固化历史既得利益，完全不考察高校生源的起点差异与学业增值贡献。声誉调查在统计学上只是周而复始地再生产先验名气，扼杀了后发国家与弱势高校通过体制创新打破阶层固化的可能性（Marginson, 2014, cited in [[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 135]]）。
+> 排名固化历史既得利益，完全不考察高校生源的起点差异与学业增值贡献。声誉调查在统计学上只是周而复始地再生产先验名气，扼杀了后发国家与弱势高校通过体制创新打破阶层固化的可能性（[[Argument_Marginson_2014_EJE|Marginson, 2014]], cited in [[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 135]]）。
 
 > [!critique-logic] 象征与经济权力的操纵机器
 > 批判学者将全球排名界定为一种服务于跨国[[Neoliberalism|新自由主义]]精英利益的政治意识形态技术，它侵蚀了学术人员的自主[[Professional Judgment|专业判断]]，将教育降格为资本增殖与地缘博弈的工具（Amsler & Bolsmann, 2012, cited in [[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 132]]）。
@@ -277,4 +285,5 @@ updated: 2026-12-21
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, pp. 447–448)]] — 揭示跨国绩效排行榜如何制造排名焦虑，将教育政策辩论从目的辨析异化为名次算计并落实远程操控。
 > - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014, p. 199)]] — 揭示[[OECD|经合组织]]在发起 [[OECD AHELO Project|AHELO]] 项目时批判商业世界大学排名过度偏向科研声誉与规模，借此建构高校教学信息缺口并确立自身提供中立学习成效评价的合法威权。
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 通过 2006 与 2009 年 ARWU 及 THE-QS 的多尺度地理比较，证明指标类型与时间跨度差异会塑造截然不同的全球空间图景（欧美老牌中心与亚太新兴枢纽的张力），并强化了 [[Anglo-American Academic Hegemony|英美学术霸权]]。
-> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 对比上海交大与泰晤士排名的指标偏见及跨国科研经济分布，论证综合榜单加剧纵向分层与横向趋同，提出以《柏林原则》、[[CHE University Ranking|CHE 大学排名]]与多方案分类法加以制衡。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 对比上海交大与泰晤士排名的指标偏见及跨国科研经济分布，论证综合榜单加剧纵向分层与横向趋同，提出以《柏林原则》、[[Correlated and Hierarchical Effects Model|CHE]] 大学排名与多方案分类法加以制衡。
+> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 提出六项数据质量与两项行为效应准则评估六大全球排名，指出莱顿与 SCImago 方法质量最高，呼吁停发 QS 与 THE 单一总榜并转向分项与分档比较。

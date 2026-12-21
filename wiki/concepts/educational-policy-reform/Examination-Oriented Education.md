@@ -8,7 +8,7 @@ aliases:
 summary: "以标准化高利害考试成绩为教育质量与个体价值核心衡量指标的制度化教学与评价体系。在中国根植于科举文化传统并由高考多层问责机制维持；在当代全球语境下表现为与教育计算机化对齐的模式识别与公式套路化规训，前置性造成未成年学习者的成长性认识不正义。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 41
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Going Native]]"
   - "[[Paradigm]]"
   - "[[Inquiry-Based Learning]]"
+  - "[[Audit Cultures]]"
   - "[[Technical Rationality]]"
   - "[[Cult of Efficiency]]"
   - "[[Variable]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-19
+updated: 2026-12-21
 ---
 
 （应试教育 / 考试驱动型教育）
@@ -187,7 +188,7 @@ updated: 2026-12-19
 > |---|---|---|---|---|
 > | **核心价值取向** | 选拔分流、高分至上、模式识别 | 全面发展、创新精神、主体健全 | 行政绩效监控、资源分配与奖惩 | 信息处理、规则匹配与计算逻辑 |
 > | **主导教学[[Paradigm\|范式]]** | 教师中心讲授、大批量题海操练、套路公式 | [[Inquiry-Based Learning\|探究学习]]、活动教学、跨学科综合 | 目标分解教学、测试对齐与考前冲刺 | 寻找中心句、圈划过渡词、机械化拆解 |
-> | **社会认同基础** | 深厚的“以成绩取士”文化认同与公平信仰 | 官方政策主导、学术精英与前沿[[Discourse\|话语]] | 新自由主义公共管理契约与审计文化 | [[Technical Rationality\|技术理性]]至上与量化[[Cult of Efficiency\|效率崇拜]] |
+> | **社会认同基础** | 深厚的“以成绩取士”文化认同与公平信仰 | 官方政策主导、学术精英与前沿[[Discourse\|话语]] | 新自由主义公共管理契约与[[Audit Cultures\|审计文化]] | [[Technical Rationality\|技术理性]]至上与量化[[Cult of Efficiency\|效率崇拜]] |
 > | **未成年人心智影响** | 诱发焦虑，压抑独创，前置造成[[Epistemic Injustice\|认识不正义]] | 理论上激发潜能，实践中常沦为表面形式 | 强化分数挂帅，引发教学测验窄化 | 导致主观阐释与深层价值探究全面萎缩 |
 
 ---

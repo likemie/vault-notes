@@ -8,7 +8,7 @@ aliases:
 summary: "由教育实践者在教学现场生成的细粒度、情境化知识与微观过程数据，作为对抗实验主义认识论霸权的合法证据形态，为教师专业学习与教学形成性改进提供关键支撑。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 55
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -19,6 +19,7 @@ tags:
   - research-use
   - teacher-development
 related_concepts:
+  - "[[Situated Knowledges]]"
   - "[[Standardized Tests]]"
   - "[[Phronesis]]"
   - "[[Reflexivity]]"
@@ -72,6 +73,7 @@ related_persons:
   - "[[Donald A. Schön]]"
   - "[[Anthony Bryk]]"
 related_facts:
+  - "[[Either Or]]"
   - "[[Education Endowment Foundation]]"
   - "[[Students and Teachers Accessing Tomorrow]]"
 related_arguments:
@@ -82,13 +84,13 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-08-26"
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Practice-Based Evidence
-> 实践本位证据（Practice-Based Evidence, PBE）指教育实践者在真实教学现场生成的细粒度、情境化知识与微观过程数据。它区别于外部研究者在受控实验室或[[Standardized Tests|标准化测试]]中产出的去情境化结论，将一线教师确立为合法的证据生产主体；通过在具体教学情境中持续积累[[Phronesis\|实践智慧]]，形成性地支持教师专业学习、教学策略微调与学生学业成长。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 129)]]; [[Argument_Peterson_2016_IJRME\|(Peterson, 2016, p. 306)]]
+> 实践本位证据（Practice-Based Evidence, PBE）指教育实践者在真实教学现场生成的细粒度、[[Situated Knowledges|情境化知识]]与微观过程数据。它区别于外部研究者在受控实验室或[[Standardized Tests|标准化测试]]中产出的去情境化结论，将一线教师确立为合法的证据生产主体；通过在具体教学情境中持续积累[[Phronesis\|实践智慧]]，形成性地支持教师专业学习、教学策略微调与学生学业成长。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 129)]]; [[Argument_Peterson_2016_IJRME\|(Peterson, 2016, p. 306)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 将证据生产与解释的主权拓展至教学一线现场，确立扎根实践的微观观察、形成性数据与[[Reflexivity\|反思性]]知识具有不可替代的[[Epistemology\|认识论]]合法性。
@@ -186,7 +188,7 @@ updated: 2026-12-18
 > **形成性改进与变异性学习** 阐明宏观统计结论在指导微观课堂教学中的局限性，论证 PBE 在持续改进中的适应性优势。
 
 > [!claim] [[Argument_Peterson_2016_IJRME\|Peterson (2016)]]; [[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]]; Bryk et al. (2015)
-> **情境变异性与小步迭代** 传统以[[Randomised Controlled Trials\|随机对照试验]]（RCT）为代表的实验[[Paradigm\|范式]]提供的是宏观平均[[Effect Size\|效应量]]，适用于非此即彼的二选一采办决策，却无法指导微观教学互动如何展开。教育实践作为开放系统充满情境变异；[[Improvement Science\|改进科学]]主张通过网络化改进共同体（NICs）从跨情境变异中学习，利用实践本位证据进行微小改变与快速反馈循环（PDSA），实现对教学过程的形成性持续优化。[[Argument_Peterson_2016_IJRME\|(Peterson, 2016, pp. 306–307)]]; [[Argument_Wrigley_2018_BERJ\|(Wrigley, 2018, p. 14)]]
+> **情境变异性与小步迭代** 传统以[[Randomised Controlled Trials\|随机对照试验]]（RCT）为代表的实验[[Paradigm\|范式]]提供的是宏观平均[[Effect Size\|效应量]]，适用于[[Either Or|非此即彼]]的二选一采办决策，却无法指导微观教学互动如何展开。教育实践作为开放系统充满情境变异；[[Improvement Science\|改进科学]]主张通过网络化改进共同体（NICs）从跨情境变异中学习，利用实践本位证据进行微小改变与快速反馈循环（PDSA），实现对教学过程的形成性持续优化。[[Argument_Peterson_2016_IJRME\|(Peterson, 2016, pp. 306–307)]]; [[Argument_Wrigley_2018_BERJ\|(Wrigley, 2018, p. 14)]]
 
 ---
 

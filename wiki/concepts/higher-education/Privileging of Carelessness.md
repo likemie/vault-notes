@@ -9,7 +9,7 @@ aliases:
 summary: "新自由主义高等教育体制中将无家庭负担、全天候投入科研操演且具备无限空间流动性的原子化劳动者预设为理想学者，从而系统性贬抑并边缘化育儿、赡养与情感照料劳动的制度性偏向；揭示了学术界性别不平等与早期科研人员被迫向另类学术岗位转移的深层结构机制。"
 type: concept
 domain: "higher-education"
-related_count: 22
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Doxa]]"
   - "[[Performance Indicators]]"
   - "[[Scientific Productivity]]"
+  - "[[Social Reproduction]]"
   - "[[Early-Career Researchers]]"
   - "[[Academic Pipeline]]"
   - "[[Academic Precarity]]"
@@ -33,6 +34,7 @@ related_concepts:
   - "[[Time Management]]"
   - "[[Alt-Ac]]"
   - "[[Performativity]]"
+  - "[[World-Class University]]"
   - "[[Ethics of Care]]"
   - "[[Research Administrator]]"
   - "[[Academic Freedom]]"
@@ -52,13 +54,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-25
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Privileging of Carelessness
-> **漠视照料特权（The Privileging of Carelessness，亦常译为照料冷漠性或漠视照料道统）** 是高等教育社会学与批判性别研究的核心[[Construct|构念]]，特指[[Neoliberalism|新自由主义]]大学治理体制在底层运作中所奉行的一种隐性道统（hidden [[Doxa|doxa]]）：将理想的学术工作者默认预设为超脱家庭连带、免于承担私人育幼与赡养责任、并能随时随地响应高强度科研[[Performance Indicators|绩效指标]]的原子化经济人（Lynch, 2010, pp. 54–57）。该概念由爱尔兰社会学者凯瑟琳·林奇（Kathleen Lynch）于 2010 年系统阐发，旨在批判现代大学将[[Scientific Productivity|学术生产力]]建立在剥离并排斥社会再生产劳动基础之上的体制盲区；后由玛丽亚·伊万切娃等（Maria Ivancheva et al., 2019）以及玛丽·范德克洛特与凯特琳·坎皮西（Marie Vander Kloet & Caitlin Campisi, 2023）引入学术职业流动研究，揭示对家庭照料责任的漠视是促使高学历女性[[Early-Career Researchers|青年学者]]主动退出常任轨竞争、将科研管理岗位作为重构生活边界避风港的结构性推力。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Lynch, 2010, pp. 54–55; Vander Kloet & Campisi, 2023, pp. 662–664)]]
+> **漠视照料特权（The Privileging of Carelessness，亦常译为照料冷漠性或漠视照料道统）** 是高等教育社会学与批判性别研究的核心[[Construct|构念]]，特指[[Neoliberalism|新自由主义]]大学治理体制在底层运作中所奉行的一种隐性道统（hidden [[Doxa|doxa]]）：将理想的学术工作者默认预设为超脱家庭连带、免于承担私人育幼与赡养责任、并能随时随地响应高强度科研[[Performance Indicators|绩效指标]]的原子化经济人（Lynch, 2010, pp. 54–57）。该概念由爱尔兰社会学者凯瑟琳·林奇（Kathleen Lynch）于 2010 年系统阐发，旨在批判现代大学将[[Scientific Productivity|学术生产力]]建立在剥离并排斥[[Social Reproduction|社会再生产]]劳动基础之上的体制盲区；后由玛丽亚·伊万切娃等（Maria Ivancheva et al., 2019）以及玛丽·范德克洛特与凯特琳·坎皮西（Marie Vander Kloet & Caitlin Campisi, 2023）引入学术职业流动研究，揭示对家庭照料责任的漠视是促使高学历女性[[Early-Career Researchers|青年学者]]主动退出常任轨竞争、将科研管理岗位作为重构生活边界避风港的结构性推力。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Lynch, 2010, pp. 54–55; Vander Kloet & Campisi, 2023, pp. 662–664)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 标识大学考核体制将“无须照料他人亦无须被他人照料”视作衡量学者专业承诺的默认基准，将照料责任排斥于学术劳动价值评价体系之外的制度偏向。
@@ -110,7 +112,7 @@ updated: 2026-12-08
 > **学术体制盲区与性别化排斥** 剖析新自由主义大学考核机制的伦理与社会偏颇。
 >
 > > [!claim] Lynch, K. (2010)
-> > **漠视照料作为高等教育的隐性道统** 凯瑟琳·林奇指出，全球高等教育在拥抱量化管理与世界一流大学排名的过程中，建立起了一套将照料活动完全剥离的评价体系。大学所嘉奖的卓越学者，往往依赖于其背后隐形照料者的无偿劳作支持，或者是其自身主动割裂私人生活。这种制度设计将情感相互依赖的人类生存本质判定为学术生产力的绊脚石，构成了当代学术界维持父权制优势与排斥女性核心参与的隐蔽体制机制。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Lynch, 2010, pp. 54–57)]]
+> > **漠视照料作为高等教育的隐性道统** 凯瑟琳·林奇指出，全球高等教育在拥抱量化管理与[[World-Class University|世界一流大学]]排名的过程中，建立起了一套将照料活动完全剥离的评价体系。大学所嘉奖的卓越学者，往往依赖于其背后隐形照料者的无偿劳作支持，或者是其自身主动割裂私人生活。这种制度设计将情感相互依赖的人类生存本质判定为学术生产力的绊脚石，构成了当代学术界维持父权制优势与排斥女性核心参与的隐蔽体制机制。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Lynch, 2010, pp. 54–57)]]
 
 ---
 

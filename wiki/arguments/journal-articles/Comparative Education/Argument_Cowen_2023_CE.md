@@ -9,9 +9,9 @@ title: "Argument_Cowen_2023_CE"
 argument_key: "Argument_Cowen_2023_CE"
 argument_display_title: "Comparative education: and now? Comparative Education, 59(3), 326–340"
 argument_kind: "journal-article"
-argument_related_count: 79
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 80
+argument_related_level: 8
+argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 journal: Comparative Education
 citation: "Cowen, R. (2023). Comparative education: and now? Comparative Education, 59(3), 326–340."
@@ -54,6 +54,7 @@ related_concepts:
   - "[[Critical Junctures]]"
   - "[[Solutions-Comparative-Education]]"
   - "[[Agendas of Attention]]"
+  - "[[World-Class University]]"
   - "[[Politics of Knowledge]]"
   - "[[Intercultural Education]]"
   - "[[Deliverology]]"
@@ -107,7 +108,7 @@ related_arguments:
   - "[[Argument_Cowen_2019_ERE]]"
 status: draft
 created: 2026-06-06
-updated: 2026-12-20
+updated: 2026-12-21
 year: 2023
 doi: "https://doi.org/10.1080/03050068.2023.2240207"
 citation_aliases:
@@ -251,7 +252,7 @@ sources:
 
 > [!warrant] 从学术农耕到管理主义演绎理性的腐蚀链条
 > - **学术农耕与制度讽刺** 比较教育既面临被简化为学术农耕（academic agriculture，即只在休耕的外国田野里挖点实证结果就拿来投稿）的庸俗化风险，也隐藏着一个制度讽刺：通过咨询、资助研究项目、畅销教材与招收大量国际学生展开的[[Agendas of Attention|行动议程]]（agendas of action，即 action-on-the-world），在经济上供养了自由且具批判性的分析性比较教育，却同时将学科全面拖入大学微观政治的效率与管理枷锁之中。
-> - **大学管理主义的演绎理性** 从丹麦、法国、爱尔兰到海湾国家与巴西，大学管理话语已演变为浓缩的控制性政策词汇，即演绎理性（Cowen, 2005）：诸如英格兰部分大学强制要求博士生在摘要前撰写影响声明，以及成为世界一流大学的指令，均依托精密的指标导向绩效测量体系，重新定义合法知识、规训教授与教师角色、并将大学嵌入经济改造成企业（Ball, 2016; Cowen, 2012a, 2012b, 2013）。
+> - **大学管理主义的演绎理性** 从丹麦、法国、爱尔兰到海湾国家与巴西，大学管理话语已演变为浓缩的控制性政策词汇，即演绎理性（Cowen, 2005）：诸如英格兰部分大学强制要求博士生在摘要前撰写影响声明，以及成为[[World-Class University|世界一流大学]]的指令，均依托精密的指标导向绩效测量体系，重新定义合法知识、规训教授与教师角色、并将大学嵌入经济改造成企业（Ball, 2016; Cowen, 2012a, 2012b, 2013）。
 > - **对理论原创性的侵蚀** 这种指令式话语表面虽比政治口号更为隐蔽，长远来看却与向工农兵学习一类的政治演绎理性同样危险，均会系统性地摧毁学术原创性与新理论思想。
 
 ---

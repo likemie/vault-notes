@@ -6,7 +6,7 @@ aliases:
 summary: "指大学从相对封闭的学术共同体转变为连接学生、教师、政府、市场和其他行动者的多利益相关者网络节点的制度形态。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Online Self-Assessment]]"
   - "[[Competitiveness]]"
   - "[[New Public Management]]"
+  - "[[Audit Cultures]]"
   - "[[Soft Power]]"
   - "[[Academic Freedom]]"
 related_theories:
@@ -39,7 +40,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-20
-updated: 2026-12-12
+updated: 2026-12-21
 ---
 
 > [!info] 定义
@@ -71,7 +72,7 @@ updated: 2026-12-12
 > [!abstract] 在竞争性地缘政治中的位置
 > [[Argument_Thompson_2022_Promising_Student|Thompson et al. (2022, pp.221–222)]]将利益相关者大学定位为 [[Competitiveness\|高等教育竞争力]] 作为[[Geopolitics|地缘政治]]装置运作的组织条件。关键逻辑链条为：
 
-1. [[New Public Management|NPM]] 和审计文化将大学重塑为关注绩效的组织
+1. [[New Public Management|NPM]] 和[[Audit Cultures|审计文化]]将大学重塑为关注绩效的组织
 2. 大学为提升竞争力而主动扩展利益相关者网络——吸引国际学生、对接企业需求、优化排名指标
 3. 网络扩展进一步将大学从学术共同体转化为多利益相关者平台
 4. 作为平台，大学成为地缘政治的机会节点——各国通过大学网络投射[[Soft Power|软实力]]、吸引全球人才、推动经济战略

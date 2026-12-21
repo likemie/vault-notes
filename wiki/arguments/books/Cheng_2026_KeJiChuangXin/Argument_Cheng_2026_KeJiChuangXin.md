@@ -12,7 +12,7 @@ title: "Argument_Cheng_2026_KeJiChuangXin"
 argument_key: "Argument_Cheng_2026_KeJiChuangXin"
 argument_display_title: "科技创新和产业创新融合：中国的发展路径与对策研究报告"
 argument_kind: "book"
-argument_related_count: 70
+argument_related_count: 73
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[STEM Education]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Technology Transfer Office]]"
+  - "[[World-Class University]]"
   - "[[Research Universities]]"
   - "[[Entrepreneurial University]]"
   - "[[Innovation Park]]"
@@ -57,10 +58,12 @@ related_concepts:
   - "[[Center of Calculation]]"
   - "[[Horizontal Coordination]]"
   - "[[Industry Affiliate Program]]"
+  - "[[New Whole-of-Nation System for Key Technology Research]]"
 related_theories: []
 related_methods:
   - "[[Case Study]]"
   - "[[Analytic Framework]]"
+  - "[[Industrialization Rate of Invention Patents]]"
 related_persons:
   - "[[Max Planck]]"
   - "[[Gottfried Wilhelm Leibniz]]"
@@ -213,7 +216,7 @@ citation_aliases:
 
 党的十八大以来，我国在科技创新和产业创新融合方面取得了哪些主要成效？当前面临的深层次结构性瓶颈及体制性成因是什么？
 
-科研投入增加，企业研发规模扩大，技术交易也更加活跃。不同机构的发明专利产业化率却相差很大，说明科研规模扩大并不保证成果都能进入生产环节。
+科研投入增加，企业研发规模扩大，技术交易也更加活跃。不同机构的[[Industrialization Rate of Invention Patents|发明专利产业化率]]却相差很大，说明科研规模扩大并不保证成果都能进入生产环节。
 
 > [!success] 科技供给：经费增长与新兴产业跨越
 > 基础研究经费从2012年的499亿元增长至2023年的2212亿元，占比从4.80%提升至6.65%。战略性新兴产业实现跨越式发展：煤炭清洁高效利用、新型核电和特高压输电技术位居世界前列；光伏、风电装机和储能规模均居全球首位；"深海一号"具备1500米超深水油气田开发能力。2023年未来产业市场应用规模达18,729.7亿元，同比增长26.6%。高技术产业投资同比增长10.3%，增速高于全部投资7.3个百分点(pp.17–19)。
@@ -319,7 +322,7 @@ citation_aliases:
 >
 > 企业层面，谷歌2006年提出AI专用基础设施构想并成立Google [[NSF X-Labs|X实验室]]，与吴恩达合作开发全球最大神经网络系统"谷歌大脑"。英伟达2023年研发投入73.4亿美元，占全球GPU市场98%份额，推出Blackwell架构针对不同场景开发系列解决方案(pp.39–40)。
 >
-> 产学研协同层面，国家科学基金会联合多部门围绕10余个重点方向设立25所国家AI研究院，由世界一流大学和领先科技企业共同组成。以大规模学习优化AI研究院为例，由加州大学圣迭戈分校主导，联合MIT、耶鲁等学术机构，与英伟达、楷登电子等企业深度合作(p.40)。
+> 产学研协同层面，国家科学基金会联合多部门围绕10余个重点方向设立25所国家AI研究院，由[[World-Class University|世界一流大学]]和领先科技企业共同组成。以大规模学习优化AI研究院为例，由加州大学圣迭戈分校主导，联合MIT、耶鲁等学术机构，与英伟达、楷登电子等企业深度合作(p.40)。
 
 ---
 
@@ -665,7 +668,7 @@ citation_aliases:
 各城市通过建设科研机构、引进和培养人才来增强研发能力，鼓励企业与高校和科研院所合作，并为成果转化提供金融支持。这些做法与各国案例中支持企业研发和技术转移的政策相呼应。
 
 > [!info] 增强科技供给：战略科技力量与产学研合作
-> 一是优化科研平台布局，完善科技研发体系。北京率先探索新型举国体制的中关村实施路径，推动战略科技力量体系化高效协同；武汉依托高校、科研院所和企业组建湖北实验室；西安支持高校院所参与国家实验室体系建设并加快推进全国重点实验室重组(p.103)。
+> 一是优化科研平台布局，完善科技研发体系。北京率先探索[[New Whole-of-Nation System for Key Technology Research|新型举国体制]]的中关村实施路径，推动战略科技力量体系化高效协同；武汉依托高校、科研院所和企业组建湖北实验室；西安支持高校院所参与国家实验室体系建设并加快推进全国重点实验室重组(p.103)。
 >
 > 二是创新产学研合作机制。杭州建立产学研协同创新联盟组织项目对接活动；武汉各高校普遍成立技术转移中心，通过科技成果拍卖会、创新创业大赛搭建对接平台。部分城市探索"企业出题、高校解题、政府支持"新模式。
 >

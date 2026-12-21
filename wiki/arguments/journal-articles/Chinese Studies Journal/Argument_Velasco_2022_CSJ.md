@@ -42,6 +42,7 @@ related_concepts:
   - "[[Scientific Productivity]]"
   - "[[Mimesis]]"
   - "[[Sino-Foreign Cooperation in Running Schools]]"
+  - "[[World-Class University]]"
   - "[[Research Universities]]"
   - "[[Early-Career Researchers]]"
   - "[[Alumnus Effect]]"
@@ -81,7 +82,7 @@ title: "Argument_Velasco_2022_CSJ"
 argument_key: "Argument_Velasco_2022_CSJ"
 argument_display_title: "China’s soft power strategy: Education as an apparatus of influence in Southeast Asia"
 argument_kind: "journal-article"
-argument_related_count: 48
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -235,7 +236,7 @@ sources:
 > - **1993年 — 市场化适应与法制奠基** 《中国教育改革和发展纲要》提出建立适应社会主义市场经济的高教体制；1995 年《教育法》为开展[[Sino-Foreign Cooperation in Running Schools|中外合作办学]]确立了法定依据。（Fan, 2020; Huang, 2010, p. 80）
 > - **1995–1998年 — 实施 211 工程与 985 工程** 先后实施[[Project 211|211 工程]]与[[Project 985|985 工程]]，遴选重点高校开展集中建设，明确打造一批具有世界先进水平的一流大学和重点学科。（Fang, 2012; Jiang et al., 2020, p. 80）
 > - **2008年 — 海外顶尖学者引才工程** 设立[[Thousand Talents Program|千人计划]]，开出优厚待遇延揽超过 7600 名海外优秀科学家与学者全职或短期回国工作，大幅充实了前沿科研力量。（Jia, 2018a, 2018b; Lo & Pan, 2020, p. 80）
-> - **2015年至今 — 统筹推进双一流建设** 确定 42 所高校建设世界一流大学，力争在 2050 年前后跻身全球排名前列，全面强化自然科学和工程技术领域的自主攻坚。（Lo & Pan, 2020, p. 80）
+> - **2015年至今 — 统筹推进双一流建设** 确定 42 所高校建设[[World-Class University|世界一流大学]]，力争在 2050 年前后跻身全球排名前列，全面强化自然科学和工程技术领域的自主攻坚。（Lo & Pan, 2020, p. 80）
 
 持续的政策动员与资源集中，直接促成了高校科研产出的大规模扩张与高教公共财政支出的持续翻番。
 

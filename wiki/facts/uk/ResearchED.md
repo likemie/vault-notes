@@ -7,7 +7,7 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 45
+fact_related_count: 47
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -34,9 +34,11 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Teacher Professional Agency]]"
   - "[[Neoliberalism]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[Evidence Standards]]"
   - "[[Regionness]]"
   - "[[Performance Indicators]]"
+  - "[[Audit Cultures]]"
   - "[[Positivism]]"
   - "[[Epistemic Stances]]"
   - "[[Evidence-Informed Practice]]"
@@ -72,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-01
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -126,7 +128,7 @@ updated: 2026-12-08
 > | 方法论主张 | [[Randomised Controlled Trials\|RCT]] 与大样本定量实证为先导标准 | [[Qualitative Observation\|质性观察]]、[[Action Research\|行动研究]]与[[Realist Evaluation\|实在论评估]]互补 |
 > | 治理取向 | 配合国家绩效标准，推广开箱即用的有效干预 | 警惕[[Neoliberalism\|新自由主义]]技术规训，主张大学自主批判研究 |
 > 
-> **关键分歧** 两大阵营围绕教育研究的知识合法性基础产生根本分歧：前者将科学界定为可重复的定量干预试验，后者坚持教育具有情境依赖与价值涉入属性，反对以去情境化的单一指标衡量教学实践（[[Argument_Wrigley_2018_BERJ|Wrigley, 2018, pp. 14–15]]）。
+> **关键分歧** 两大阵营围绕教育研究的[[Knowledge Legitimacy|知识合法性]]基础产生根本分歧：前者将科学界定为可重复的定量干预试验，后者坚持教育具有情境依赖与价值涉入属性，反对以去情境化的单一指标衡量教学实践（[[Argument_Wrigley_2018_BERJ|Wrigley, 2018, pp. 14–15]]）。
 
 ---
 
@@ -144,7 +146,7 @@ updated: 2026-12-08
 > > 评论界围绕 ResearchED 究竟是教师自主掌权的草根倡议，抑或是被保守主义政客借以推进特定政策议程的治理工具存在对立。
 > > 
 > > - **草根自主视角** 倡导者认为该网络由一线教师自愿发起，旨在打破大学象牙塔的垄断，使一线教师直接获取改善教学的实证研究成果（[[Argument_Nelson_2017_EducRes|Nelson & Campbell, 2017, p. 127]]）。
-> > - **批判治理视角** 批评者指出运动迅速获得教育部高官背书，在实际运作中强化了基于[[Performance Indicators|绩效指标]]与预设标准答案的新自由主义审计文化（[[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019, p. 124]]）。
+> > - **批判治理视角** 批评者指出运动迅速获得教育部高官背书，在实际运作中强化了基于[[Performance Indicators|绩效指标]]与预设标准答案的[[Audit Cultures|新自由主义审计文化]]（[[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019, p. 124]]）。
 > 
 > > [!axis] 单一实验范式 vs 方法论多元主义
 > > 争论聚焦于教育学是否应当完全依循自然科学实验法则。

@@ -15,10 +15,10 @@ aliases:
 summary: "比较教育学核心认识论概念，批判将背景视为静态地理疆域或既定制度容器的传统小写背景观，主张将背景理解为由跨国话语、知识证据、专家网络与本土合法化需求相互装配而动态生成的大写背景；同时在学科史脉络中确立深厚历史与制度文脉对抵御去情境化实证量化简化的核心解释功能。"
 type: concept
 domain: "comparative-education"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 61
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 related_concepts:
   - "[[Ontology]]"
   - "[[Epistemology]]"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Assemblage]]"
   - "[[Variable]]"
   - "[[Scale in Higher Education]]"
+  - "[[Situated Knowledges]]"
   - "[[Recontextualization]]"
   - "[[Knowledge Production]]"
   - "[[Champ]]"
@@ -53,6 +54,7 @@ related_concepts:
   - "[[Policy-Based Evidence-Making]]"
   - "[[Nordic Model of Education]]"
   - "[[Research Utilization]]"
+  - "[[Global Competence]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Path Dependence]]"
@@ -92,7 +94,7 @@ tags:
   - theme/assemblage
   - method/comparative-policy-analysis
 created: 2026-11-09
-updated: 2026-12-13
+updated: 2026-12-21
 ---
 
 ---
@@ -111,7 +113,7 @@ updated: 2026-12-13
 > *Revisioning 'context' in comparative education requires moving beyond static, container-like views of the nation-state. Context is not a fixed backdrop, but an ongoing assemblage and relational entanglement of actors, discourses, and practices.*
 
 > [!citation-card|notitle] 瓦夫鲁斯与巴特利特论微观情境作为宏观结构的内在组成
-> 瓦夫鲁斯与巴特利特指出，单一[[Scale in Higher Education|尺度分析]]之所以显得残缺与失衡，往往在于缺乏情境化知识；在垂直[[Case Study|案例研究]]中，对微观层面的理解被视为更宏大结构、力量与政策的内在组成部分，研究者同样必须对后者建立全面而彻底的认识。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
+> 瓦夫鲁斯与巴特利特指出，单一[[Scale in Higher Education|尺度分析]]之所以显得残缺与失衡，往往在于缺乏[[Situated Knowledges|情境化知识]]；在垂直[[Case Study|案例研究]]中，对微观层面的理解被视为更宏大结构、力量与政策的内在组成部分，研究者同样必须对后者建立全面而彻底的认识。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
 >
 > *In a vertical case study, understanding of the micro-level is viewed as part and parcel of larger structures, forces, and policies about which the researcher must also develop a full and thorough knowledge.*
 
@@ -255,6 +257,6 @@ updated: 2026-12-13
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 汲取 Broadfoot (1999) 的[[Situative Perspective|情境观]]，批判脱离情境的跨国统计指标与宏观决定论偏误，论证微观情境理解是宏观结构的内在组成部分，提出立足首要场域、纵向贯通微观与宏观权力的[[Vertical Case Study|垂直案例研究]]范式。
-> - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 追踪丹麦、芬兰与挪威学校改革中的[[Research Utilization|证据使用]]，实证论证了背景属于决策者在挑选证据与吸纳全球素养话语中共同建构出的大写背景（Big-C Context），超越了静态国家容器假定。
+> - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 追踪丹麦、芬兰与挪威学校改革中的[[Research Utilization|证据使用]]，实证论证了背景属于决策者在挑选证据与吸纳[[Global Competence|全球素养]]话语中共同建构出的大写背景（Big-C Context），超越了静态国家容器假定。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 梳理战后比较教育在单一国家历史个案与跨国量化实证主义之间的两极对立，揭示施普林格与贝雷迪如何坚守深厚历史文化背景观并开创主题化多案例比较路径（pp. 22–25）。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 批判传统民族国家“情境”抽象掩盖了人类世危机与观看者位置，提出以[[Educational Space|教育空间]]和三重时空替代静态情境比较。

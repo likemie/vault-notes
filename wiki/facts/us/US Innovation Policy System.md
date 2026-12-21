@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 15
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Research Translation]]"
   - "[[Technology Transfer]]"
   - "[[Big Science]]"
+  - "[[World-Class University]]"
   - "[[STEM Education]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
 related_theories: []
@@ -35,6 +36,7 @@ related_methods: []
 related_persons: []
 related_facts:
   - "[[Bell Labs]]"
+  - "[[Chinese National Laboratories]]"
   - "[[SBIR and STTR Programs]]"
   - "[[Engineering Research Centers]]"
   - "[[Directorate for Technology, Innovation and Partnerships]]"
@@ -62,7 +64,7 @@ updated: 2026-12-21
 > [!example] 区域[[Science and Technology Innovation Platform|创新平台]]与跨领域创新体系
 > - **区域科技中心** 在32个州和波多黎各设立31个区域科技中心，每个中心最高可获得7500万美元联邦资金支持。75%选址在小城市，推动创新资源从硅谷、西雅图、波士顿等核心区域向全国扩散（p.35）
 > - **微电子共享区域[[Innovation Hub\|创新中心]]** 国防部投入2.38亿美元专项资金，建立8个中心，整合雷神、波音、IBM、英特尔和南加利福尼亚大学等100余家成员单位（p.35）
-> - **国家实验室** 17个国家实验室中有12个同时开展2个以上学科方向研究，采用"基础研究—技术开发—工程实现"全链条创新模式，成功实现核聚变重复点火等重大突破（p.35）
+> - **[[Chinese National Laboratories|国家实验室]]** 17个国家实验室中有12个同时开展2个以上学科方向研究，采用"基础研究—技术开发—工程实现"全链条创新模式，成功实现核聚变重复点火等重大突破（p.35）
 > - **制造业创新研究所** 建立17个研究所，覆盖电子信息、生物制造等5大重点领域。2021年整合超过2300家创新主体，汇聚4.8亿美元研发资金，支持700余个重大应用研发项目（pp.35–36）
 
 ---
@@ -96,7 +98,7 @@ updated: 2026-12-21
 > - **资金保障** NITRD 2024财年人工智能研发预算增至31亿美元，同比增长19.2%。《推动美国在AI领域的创新：参议院AI政策路线图》提出每年投入不低于320亿美元支持非国防AI创新（p.39）
 > - **人才培养** 将AI伦理、法律规范及社会影响纳入教育培训体系
 > - **标准制定** 拜登政府签署《关于安全、可靠、可信地开发和使用人工智能的行政命令》，全面部署AI标准化工作，主导国际准则制定（p.39）
-> - **国家AI研究院** 国家科学基金会联合农业部、教育部等部门，围绕10余个重点研究方向设立25所国家AI研究院，由世界一流大学和领先科技企业共同组成（p.40）
+> - **国家AI研究院** 国家科学基金会联合农业部、教育部等部门，围绕10余个重点研究方向设立25所国家AI研究院，由[[World-Class University|世界一流大学]]和领先科技企业共同组成（p.40）
 
 ---
 

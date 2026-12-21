@@ -7,7 +7,7 @@ aliases:
 summary: "反抗启蒙现代性与实证主义决定论的思想思潮；在教育研究中解构宏大元叙事，肯定断裂、差异与本土微观情境，揭示知识的社会建构性与权力纽带，并以变色龙般的亲和性连接诠释范式、复杂性理论与批判理论。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 54
+theory_related_count: 56
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -31,12 +31,14 @@ related_concepts:
   - "[[Enlightenment]]"
   - "[[Perspectivism]]"
   - "[[Theoretical Standpoint]]"
+  - "[[Situated Knowledges]]"
   - "[[Emergence]]"
   - "[[Heterogeneity]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Variable]]"
   - "[[Rich and Thick Description]]"
   - "[[Reflexivity]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[Pluriverse]]"
   - "[[International Education]]"
   - "[[Mimesis]]"
@@ -124,7 +126,7 @@ updated: 2026-12-21
 >
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
-> | **[[Grand Theory\|元叙事]]怀疑（Incredulity toward Metanarratives）** | 核心前提 | 彻底瓦解宣称涵盖人类历史发展一切阶段与规律的宏大理论大厦，使探究转向情境化知识。 |
+> | **[[Grand Theory\|元叙事]]怀疑（Incredulity toward Metanarratives）** | 核心前提 | 彻底瓦解宣称涵盖人类历史发展一切阶段与规律的宏大理论大厦，使探究转向[[Situated Knowledges\|情境化知识]]。 |
 > | **变色龙特性（Chameleon-like Nature）** | [[Analytic Framework\|分析框架]] | 后现代在方法论上灵活支撑[[Interpretive Paradigm\|诠释范式]]（意义理解）、[[Complexity Theory\|复杂性理论]]（非线性[[Emergence\|涌现]]）与[[Critical Theory\|批判理论]]（解构赋权）。 |
 > | **断裂与[[Heterogeneity\|异质性]]（Discontinuity & Heterogeneity）** | 存在论维度 | 拒斥机械连续性与同质化简化，肯定微观事件的突变、差异与独特性价值。 |
 > | **知识-权力纽带（Knowledge-Power Nexus）** | 核心机制 | 揭示知识不可能超然客观中立，它始终与特定权力结构、[[Discourse\|话语]]机制与利益再生产深层共谋。 |
@@ -142,7 +144,7 @@ updated: 2026-12-21
 
 ---
 
-> [!theory-proposition] 命题一｜宏大[[Grand Theory|元叙事]]的终结引发科学知识合法性危机，教育探究必然走向局部微观[[Knowledge Production|知识生产]]
+> [!theory-proposition] 命题一｜宏大[[Grand Theory|元叙事]]的终结引发科学[[Knowledge Legitimacy|知识合法性]]危机，教育探究必然走向局部微观[[Knowledge Production|知识生产]]
 > 利奥塔（1979）与詹姆逊（1991）指出，任何声称揭示全人类教育普遍铁律或单一发展阶段论的宏大理论（如经典[[Positivism|实证主义]]因果律、机械[[Human Capital Theory|人力资本]]投资模型或正统现代化阶段论）在后现代视域下均告破产。[[Pluriverse|多元世界]]的[[Heterogeneity|异质性]]无法被装入同一套理论容器。教育研究放弃构筑包罗万象的宏大理论大厦，转向关注地方性的、情境化的局部知识生产（Local Knowledge），为不同文化与弱势群体赋予发声空间。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 27)]]
 
 > [!example|notitle]

@@ -9,7 +9,7 @@ summary: "一线教师与教育领导者在自身真实教育情境中开展的�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 32
+method_related_count: 34
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -22,6 +22,7 @@ tags:
   - theme/knowledge-mobilisation
   - action-research
 related_concepts:
+  - "[[Situated Knowledges]]"
   - "[[Document]]"
   - "[[Heterogeneity]]"
   - "[[Unit of Analysis]]"
@@ -51,6 +52,7 @@ related_methods:
   - "[[Pre-test and Post-test]]"
   - "[[Classroom Observation]]"
   - "[[In-depth Interview]]"
+  - "[[Thematic Analysis]]"
   - "[[Process Tracing]]"
   - "[[Coding in Qualitative Research]]"
   - "[[Triangulation]]"
@@ -63,13 +65,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Practitioner Enquiry
-> **实践者探究（Practitioner Enquiry / Practitioner Inquiry）**，亦称教师探究，指一线教育工作者（教师、中小学校长及教育管理者）在自身所处的微观教育与课堂情境中，以批判反思为动力、以改善学生学习与优化教学为目的，自主发起并系统实施的实证探究方法（[[Argument_Kelly_2025_ROE\|Kelly et al., 2025, pp. 3, 14–16]]；Menter et al., 2011；Cochran-Smith & Lytle, 2009）。该方法主张突破外来专家自上而下的线性知识灌输，将教师定位为情境化知识的共创者与研究者，通过在真实课堂中界定问题、收集分析多维证据、批判性对话学术[[Document|文献]]并迭代教学策略，实现实践手艺与学术理论的有机融合。
+> **实践者探究（Practitioner Enquiry / Practitioner Inquiry）**，亦称教师探究，指一线教育工作者（教师、中小学校长及教育管理者）在自身所处的微观教育与课堂情境中，以批判反思为动力、以改善学生学习与优化教学为目的，自主发起并系统实施的实证探究方法（[[Argument_Kelly_2025_ROE\|Kelly et al., 2025, pp. 3, 14–16]]；Menter et al., 2011；Cochran-Smith & Lytle, 2009）。该方法主张突破外来专家自上而下的线性知识灌输，将教师定位为[[Situated Knowledges|情境化知识]]的共创者与研究者，通过在真实课堂中界定问题、收集分析多维证据、批判性对话学术[[Document|文献]]并迭代教学策略，实现实践手艺与学术理论的有机融合。
 
 > [!method-scope] 方法范围
 > - **研究对象** 真实的校本教学实践、课堂师生互动、生源[[Heterogeneity\|异质性]]学情、课程干预方案的本土适切性以及学校组织微观改进过程。
@@ -91,7 +93,7 @@ updated: 2026-11-15
 > [!method-stack] 方法层级
 > - **研究设计** 扎根现场的质性行动探究、微观[[Case Study\|个案研究]]或准实验前[[Pre-test and Post-test\|后测]]反思设计。
 > - **数据收集** [[Classroom Observation|课堂观察]]记录、学生[[Homework\|作业]]文本分析、师生[[In-depth Interview\|深度访谈]]、形成性测评数据与教学反思日志。
-> - **分析方法** 质性主题分析、教学互动[[Process Tracing|过程追踪]]、[[Coding in Qualitative Research\|质性编码]]与微观学情归纳。
+> - **分析方法** 质性[[Thematic Analysis|主题分析]]、教学互动[[Process Tracing|过程追踪]]、[[Coding in Qualitative Research\|质性编码]]与微观学情归纳。
 > - **辅助机制** 大学—中小学跨界研讨工作坊、同侪案例会商（Kollegiale Fallberatung）与 [[General Teaching Council for Scotland\|GTCS]] 专业更新平台。
 
 ---

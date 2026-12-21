@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 30
+person_related_count: 31
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Governing by Numbers]]"
   - "[[Psychologisation]]"
   - "[[Paradigm]]"
+  - "[[Audit Cultures]]"
   - "[[Performance Indicators]]"
   - "[[Aura]]"
   - "[[Lifelong Learning]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -95,7 +96,7 @@ updated: 2026-11-19
 >   - **代表著作** 《治理灵魂：私人自我的塑造》（*Governing the Soul: The Shaping of the Private Self*, 1989）。
 >   - **关键概念／方法** 心理复合体（Psy-Complex）、企业化自我、微观规训技术。
 >   - **阶段转向** 结合福柯的生命权力与主体化概念，开拓微观社会心理学领域的[[Governmentality|治理术]]批判。
-> - **1990 年代中后期 — 高级自由主义与量化治理奠基期** 聚焦后福利国家转型，系统建构高级自由主义治理框架；阐释审计文化、性能指标与契约化网络如何取代旧科层行政，实现无须直接发号施令的远处掌舵。
+> - **1990 年代中后期 — 高级自由主义与量化治理奠基期** 聚焦后福利国家转型，系统建构高级自由主义治理框架；阐释[[Audit Cultures|审计文化]]、性能指标与契约化网络如何取代旧科层行政，实现无须直接发号施令的远处掌舵。
 >   - **代表著作** 《自由的权力：重构政治思想》（*Powers of Freedom: Reframing Political Thought*, 1999）。
 >   - **关键概念／方法** [[Governing at a Distance|远处治理]]、数字即政策、远处掌舵、审计文化。
 >   - **阶段转向** 从微观心理控制拓展至宏观国家形态与跨国技术治理的政治哲学重构。

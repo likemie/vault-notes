@@ -37,6 +37,7 @@ related_concepts:
   - "[[Motivation Crowding-Out Effect]]"
   - "[[Technological Catch-up]]"
   - "[[Horizontal Coordination]]"
+  - "[[Five-Only Evaluation]]"
   - "[[Original Innovation Capability]]"
   - "[[Research Universities]]"
   - "[[Critical Junctures]]"
@@ -88,10 +89,10 @@ title: "Argument_Zhao_Li_2026_EDR"
 argument_key: "Argument_Zhao_Li_2026_EDR"
 argument_display_title: "教育科技人才一体发展何以促进经济增长"
 argument_kind: "journal-article"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Educational Research (China)"
 book_title: ""
 publication_place: ""
@@ -454,7 +455,7 @@ issuing_organization: ""
 > 1. **对标更高协调目标，构建一体发展新格局**
 >    - **强化顶层设计** 制定国家层面“十五五”教育科技人才一体发展规划及配套行动计划，推动各地出台实施方案。
 >    - **深化[[Horizontal Coordination|跨部门协同]]联动** 国家层面建设数据共享平台，区域层面建设创新联合体与科教产融合园区，机构层面鼓励共建现代产业学院与卓越工程师学院。
->    - **深化关键领域改革** 破除“五唯”顽疾，建立以质量、贡献、绩效为导向的评价机制；保障基础研究投入，发挥[[Chinese National Laboratories|国家实验室]]与“双一流”高校核心作用。
+>    - **深化关键领域改革** 破除“[[Five-Only Evaluation|五唯]]”顽疾，建立以质量、贡献、绩效为导向的评价机制；保障基础研究投入，发挥[[Chinese National Laboratories|国家实验室]]与“双一流”高校核心作用。
 > 2. **聚焦 TFP 提升，强化创新驱动经济增长力**
 >    - **强化教育支撑与拔尖培养** 扩大面向国家战略需求的理工农医关键领域人才培养规模，建立学科专业动态调整及需求预警响应机制，培育应用型、复合型与[[Original Innovation Capability|原始创新]]型人才。
 >    - **突出企业创新主体地位** 支持领军企业联合高校、科研院所组建创新联合体承担国家重大科技项目，推动需求导向研发与科技成果向现实生产力转化。

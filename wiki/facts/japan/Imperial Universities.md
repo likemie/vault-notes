@@ -12,9 +12,9 @@ subtype: organization
 region: japan
 fact_region: "japan"
 fact_kind: "organization"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
 org_type: 历史国家重点公立高等教育联合网络
 headquarters: 日本东京（Tokyo, Japan）
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Technology Transfer Office]]"
   - "[[Research Universities]]"
   - "[[Research Translation]]"
+  - "[[World-Class University]]"
   - "[[Knowledge Production]]"
 related_facts:
   - "[[Ministry of Education, Culture, Sports, Science and Technology]]"
@@ -40,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-10-26
+updated: 2026-12-21
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-10-26
 
 > [!finding-cards] 关键成效与历史辐射
 > - **奠定东亚近代工业化与科技腾飞的学术根基** 帝国大学系统培养了奠定战后日本制造业、电子半导体与精密化工奇迹的绝大多数核心科技骨干，其衍生校友亦深刻塑造了韩国与台湾的高等教育发展轨迹。
-> - **世界一流大学排名的东亚先锋** 在 2005 年[[Academic Ranking of World Universities|世界大学学术排名]]（ARWU）中，东京大学位列全球第 20 位，成为当时全球前 20 强中仅有的三所非美高校之一（仅次于剑桥与牛津），彰显了其厚重的学术积累。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, p. 42)]]
+> - **[[World-Class University|世界一流大学]]排名的东亚先锋** 在 2005 年[[Academic Ranking of World Universities|世界大学学术排名]]（ARWU）中，东京大学位列全球第 20 位，成为当时全球前 20 强中仅有的三所非美高校之一（仅次于剑桥与牛津），彰显了其厚重的学术积累。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, p. 42)]]
 
 ---
 

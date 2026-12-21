@@ -9,7 +9,7 @@ title: "Argument_Boyadjieva_2022_Springer"
 argument_key: "Argument_Boyadjieva_2022_Springer"
 argument_display_title: "(Un)avoidable clash: Higher education at the altar of its missions and rankings"
 argument_kind: "book"
-argument_related_count: 34
+argument_related_count: 38
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Halo Effect]]"
   - "[[Reliability]]"
   - "[[Performance Indicators]]"
+  - "[[World-Class University]]"
   - "[[Social Economy]]"
   - "[[Language-of-State]]"
   - "[[Value Neutrality]]"
@@ -60,11 +61,14 @@ related_persons:
 related_facts:
   - "[[Academic Ranking of World Universities]]"
   - "[[Quacquarelli Symonds]]"
+  - "[[SCImago Institutions Rankings]]"
+  - "[[U-Multirank]]"
   - "[[Land-Grant Colleges]]"
   - "[[UN Sustainable Development Goals]]"
   - "[[Web of Science]]"
   - "[[Scopus]]"
-related_arguments: []
+related_arguments:
+  - "[[Argument_Marginson_2014_EJE]]"
 sources:
   - "[[books/Parreira do Amaral(Ed.)_2022_Springer/Ch8_Boyadjieva_2022|Ch8_Boyadjieva_2022]]"
 part_of: "[[Argument_Parreira do Amaral_2022_Springer]]"
@@ -189,7 +193,7 @@ Boyadjieva 梳理了催生排名的八股社会趋势，这些趋势互相关联
 - 最早的排名出现在各国国内（评估本国大学）
 - **2003 年** 上海交通大学发布 首个全球排名 [[Academic Ranking of World Universities|ARWU]]
 - **2004 年** Times Higher Education（THE）跟进
-- 此后 Leiden、Scimago、QS、U-Multirank et al.相继出现(p.131)
+- 此后 Leiden、[[SCImago Institutions Rankings|Scimago]]、QS、[[U-Multirank]] et al.相继出现(p.131)
 
 **3.3 排名被批评——但批评本身恰恰说明它的影响力**
 
@@ -244,7 +248,7 @@ Boyadjieva 梳理了催生排名的八股社会趋势，这些趋势互相关联
 >
 > **不奖励增值** 排名不衡量"进步了多少"——它只看"现在在哪里"。对于大多数中东欧国家的高校来说，它们从很低的历史起点出发，即使取得了显著的发展，也很难在排名上进入前列。排名不区分"一所已经富裕了一百年的大学"和"一所努力追赶了二十年的大学"——它们被放在同一个起跑线上比较，而这个"起跑线"本身就是不平等的历史积累。
 >
-> Marginson（2014, p.46）的总结一针见血："排名强化了领先大学享有的优势。它庆祝它们的地位，并向它们推动更多的资金和人才，帮助它们保持顶端位置。后来者、新兴大学和国家难以打入。排名对竞争中的大学并不'公平'——出发位置明显不对等。"
+> [[Argument_Marginson_2014_EJE|Marginson (2014, p.46)]]的总结一针见血："排名强化了领先大学享有的优势。它庆祝它们的地位，并向它们推动更多的资金和人才，帮助它们保持顶端位置。后来者、新兴大学和国家难以打入。排名对竞争中的大学并不'公平'——出发位置明显不对等。"
 
 **4.5 排名在测量一个它从未定义过的概念——"质量"**
 
@@ -300,7 +304,7 @@ Boyadjieva 公平地承认，一些排名系统已经意识到了上述问题并
 > 拥有顶尖排名大学可以提升一个国家的国际声望和软实力。Cantwell（2016, p.316）指出："排名构成了国家权力的标志之一。"排名还可以"提升一个国家的软实力，因为排名将一国的高教系统呈现为'强大'或'卓越'"（ibid, p.317, p.138）。这意味着，排名的压力不仅来自大学内部，更来自国家层面——政府要大学提升排名，因为排名关乎国家颜面。
 >
 > > [!example|notitle]
-> > 中国、沙特阿拉伯、俄罗斯等国近年来投入巨额资金建设"世界一流大学"，很大一部分动力就来自全球排名所定义的国家竞争力叙事。一所大学不参与排名，不仅是自己"低调"，而且会被本国政府视为"缺乏国家荣誉感"。
+> > 中国、沙特阿拉伯、俄罗斯等国近年来投入巨额资金建设"[[World-Class University|世界一流大学]]"，很大一部分动力就来自全球排名所定义的国家竞争力叙事。一所大学不参与排名，不仅是自己"低调"，而且会被本国政府视为"缺乏国家荣誉感"。
 
 > **锁链 5：[[Path Dependence|技术锁定]]——你不上榜也不会消失**
 >
@@ -350,7 +354,7 @@ Boyadjieva 公平地承认，一些排名系统已经意识到了上述问题并
 
 > [!quote|notitle]
 > “排名强化了领先大学所享有的优势。它庆祝它们的地位，并推动更多的资金和人才流向它们，帮助它们保持领先。局外人、新兴大学和国家很难打破这一局面。排名对于竞争的大学来说并不‘公平’。它们的起跑线显然是不平等的。”
-> ("Ranking reinforces the advantages enjoyed by leading universities. It celebrates their status and propels more money and talent towards them, helping them to stay on top. It is difficult for outsiders, emerging universities and countries to break in. Rankings are not 'fair' to competing universities. The starting positions are manifestly unequal.")(Marginson, 2014, p.46, p.135)
+> ("Ranking reinforces the advantages enjoyed by leading universities. It celebrates their status and propels more money and talent towards them, helping them to stay on top. It is difficult for outsiders, emerging universities and countries to break in. Rankings are not 'fair' to competing universities. The starting positions are manifestly unequal.")([[Argument_Marginson_2014_EJE|Marginson, 2014, p.46]], p.135)
 
 > [!quote|notitle]
 > “一部强大的符号和经济权力机器……一种政治意识形态技术，它服务的不是学生或教师的教育需求，而是全球精英的利益。”

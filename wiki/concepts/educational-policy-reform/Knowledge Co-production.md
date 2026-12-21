@@ -10,7 +10,7 @@ aliases:
 summary: "研究者、教育实践者与决策者平等介入研究问题提出、方案设计、数据解析与成果转化的全周期协作模式，旨在打破单向线性知识传递并化解实践者沦为被动数据收集客体的体制困境；苏格兰与德国的治理经验证实制度化实践者探究与同侪会商是弥合专长断裂、实现知识共创的关键路径。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 36
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Epistemology]]"
+  - "[[Situated Knowledges]]"
   - "[[Document]]"
   - "[[Discourse]]"
   - "[[Ontology]]"
@@ -52,6 +53,7 @@ related_methods:
   - "[[Practitioner Enquiry]]"
   - "[[Qualitative Research]]"
 related_facts:
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[CORE Education]]"
   - "[[OECD]]"
   - "[[General Teaching Council for Scotland]]"
@@ -63,13 +65,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-13
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Knowledge Co-production
-> **知识共创（Knowledge Co-production）**，亦称知识合作生产，指学术研究者、一线教育实践者（教师、校长）与政策制定者在平等、互惠的协作关系中，共同参与[[Research Question\|研究问题]]确立、研究方案设计、现场数据收集、深度数据分析及实践转化全周期的制度化生产模式（[[Argument_Hill_2022_FacilitatingActors\|Hill, 2022, pp. 90–92, 96]]；[[Argument_Kelly_2025_ROE\|Kelly et al., 2025, pp. 23–24]]）。作为现代[[Evidence Ecosystem\|教育证据生态系统]]的根本性制度基石，知识共创从根本上超越了传统的单向线性“推-拉”（Push-Pull）知识供给模式，赋予一线实践者在知识创造中的主体地位，通过[[Convergence Research\|融合研究]]者的[[Interactional Expertise\|交互型专长]]与一线教师的[[Contributory Expertise\|贡献型专长]]，确保研究成果深度契合具体的教育情境与微观实践需求。
+> **知识共创（Knowledge Co-production）**，亦称知识合作生产，指学术研究者、一线教育实践者（教师、校长）与政策制定者在平等、互惠的协作关系中，共同参与[[Research Question\|研究问题]]确立、研究方案设计、现场数据收集、深度数据分析及实践转化全周期的制度化生产模式（[[Argument_Hill_2022_FacilitatingActors\|Hill, 2022, pp. 90–92, 96]]；[[Argument_Kelly_2025_ROE\|Kelly et al., 2025, pp. 23–24]]）。作为现代[[Evidence Ecosystem\|教育证据生态系统]]的根本性制度基石，知识共创从根本上超越了传统的单向线性“推-拉”（Push-Pull）知识供给模式，赋予一线实践者在知识创造中的主体地位，通过[[Convergence Research\|融合研究]]者的[[Interactional Expertise\|交互型专长]]与一线教师的[[Contributory Expertise\|贡献型专长]]，确[[Recommendation-Based Graduate Admission System|保研]]究成果深度契合具体的教育情境与微观实践需求。
 
 > [!concept-lens] 概念透镜
 > - **含义** 指涉打破学术界垄断[[Knowledge Production\|知识生产]]特权的多元行动者协同生产机制，强调实践者的具身手艺知识、[[Phronesis\|实践智慧]]与学理研究的交互融合。
@@ -133,7 +135,7 @@ updated: 2026-11-15
 > **治理体制与专长形态对共创模式的塑造** 阐明宏观治理环境（高利害督导 vs 低利害协商共治）与专业标准如何决定一线教育者是将研究作为共同探究的起点，还是沦为外包方案的被动消费者。
 
 > [!claim] Kelly et al.
-> **治理体制与[[Practitioner Enquiry\|实践者探究]]的桥梁功能** 比较[[Qualitative Research\|质性研究]]表明，知识共创的实现高度依赖于宏观教育治理架构。在以苏格兰为代表的协商共治体制下，[[General Teaching Council for Scotland\|苏格兰通用教学总署]]（General Teaching Council for Scotland, GTCS）将“实践者探究”（Practitioner Enquiry）作为法定要求嵌入教师专业标准，促使教师与大学研究者在平等伙伴关系中结合校本学情共同提出问题、检验外部理论，使一线人员成长为情境化知识的共创者，成功搭建起连接[[Interactional Expertise\|交互型专长]]与[[Contributory Expertise\|贡献型专长]]的制度桥梁；在德国汉堡，学校管理者依托同侪案例会商（Kollegiale Fallberatung）与州立师训院（LI）展开校本互助，将监测数据与实证[[Document|文献]]作为共同反思的起点。相反，在英格兰的高利害市场化问责体制下，过剩的商业中介与督导生存焦虑迫使学校领导者直接采购现成证据包装包，教师被降格为标准化干预的被动执行者，实质性摧毁了知识共创的制度土壤。[[Argument_Kelly_2025_ROE\|(Kelly et al., 2025, pp. 14–16, 21–24)]]
+> **治理体制与[[Practitioner Enquiry\|实践者探究]]的桥梁功能** 比较[[Qualitative Research\|质性研究]]表明，知识共创的实现高度依赖于宏观教育治理架构。在以苏格兰为代表的协商共治体制下，[[General Teaching Council for Scotland\|苏格兰通用教学总署]]（General Teaching Council for Scotland, GTCS）将“实践者探究”（Practitioner Enquiry）作为法定要求嵌入教师专业标准，促使教师与大学研究者在平等伙伴关系中结合校本学情共同提出问题、检验外部理论，使一线人员成长为[[Situated Knowledges|情境化知识]]的共创者，成功搭建起连接[[Interactional Expertise\|交互型专长]]与[[Contributory Expertise\|贡献型专长]]的制度桥梁；在德国汉堡，学校管理者依托同侪案例会商（Kollegiale Fallberatung）与州立师训院（LI）展开校本互助，将监测数据与实证[[Document|文献]]作为共同反思的起点。相反，在英格兰的高利害市场化问责体制下，过剩的商业中介与督导生存焦虑迫使学校领导者直接采购现成证据包装包，教师被降格为标准化干预的被动执行者，实质性摧毁了知识共创的制度土壤。[[Argument_Kelly_2025_ROE\|(Kelly et al., 2025, pp. 14–16, 21–24)]]
 
 ---
 

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 63
+person_related_count: 66
 person_related_level: 6
 person_related_stars: "💎💎"
 person_related_color: "#fef3c7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Performativity]]"
   - "[[Neoliberalism]]"
+  - "[[Audit Cultures]]"
   - "[[Discourse]]"
   - "[[Endogenous Privatisation]]"
   - "[[Exogenous Privatisation]]"
@@ -59,6 +60,7 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Policy Borrowing]]"
   - "[[Tacit Knowledge]]"
+  - "[[Global Middle Class]]"
   - "[[Technical Rationality]]"
   - "[[Educational Privatisation]]"
   - "[[Policy Science in Comparative Education]]"
@@ -94,17 +96,18 @@ related_arguments:
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Xie_2017_PKUER]]"
   - "[[Argument_Volmari_2025_CE]]"
+  - "[[Argument_Windle_2019_Discourse]]"
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 英国教育社会学家，伦敦大学学院教育学院（UCL [[National Institute of Education|Institute of Education]]）政策社会学荣休教授。
-> - **核心角色** 批判性教育政策社会学的开拓者，在全球教育市场化、私有化、[[Policy Network|政策网络]]治理、[[Performativity|表演性]]规训以及[[Neoliberalism|新自由主义]]审计文化研究中承担核心[[Discourse|话语]]构建者的枢纽角色。
+> - **核心角色** 批判性教育政策社会学的开拓者，在全球教育市场化、私有化、[[Policy Network|政策网络]]治理、[[Performativity|表演性]]规训以及[[Neoliberalism|新自由主义]][[Audit Cultures|审计文化]]研究中承担核心[[Discourse|话语]]构建者的枢纽角色。
 > - **代表贡献** 提出教育政策制定的多重语境框架；系统区分教育的[[Endogenous Privatisation|内生私有化]]与[[Exogenous Privatisation|外生私有化]]；创立[[Performativity|表演性]]批判[[Paradigm|范式]]；揭示教育市场化作为新自由主义国家的阶级策略；发展[[Network Governance|网络治理]]与跨国[[Policy Entrepreneur|政策创业者]]的社会学批判。
 
 ---

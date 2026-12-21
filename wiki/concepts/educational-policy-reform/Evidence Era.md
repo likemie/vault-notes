@@ -6,7 +6,7 @@ aliases:
 summary: "由 Helgetun & Menter 提出的教育治理范式概念，指教育政策合法化超越单纯依靠量化指标的测量时代，演进为借助学术引用、国际最佳实践、医学类比与随机对照试验等多维证据修辞确立正当性的治理新阶段"
 type: concept
 domain: "educational-policy-reform"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -16,6 +16,7 @@ tags:
   - governance
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Audit Cultures]]"
   - "[[Champ]]"
   - "[[Rationalized Myth]]"
   - "[[Governing by Numbers]]"
@@ -56,13 +57,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-16
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
 
 > [!def] Evidence Era
-> 证据时代（Evidence Era）是由[[Ian Menter\|伊恩·门特]]（Ian Menter）与约·赫尔盖通（Jo B. Helgetun）提出的教育政策治理[[Paradigm\|范式]]概念（[[Argument_Helgetun_2022_JEdPolicy\|Helgetun & Menter, 2022]]）。该概念指出，当代教育政策的合法化模式已经超越了[[Gert Biesta\|格特·比斯塔]]（Gert Biesta）所概括的以大规模量化测验与审计文化为特征的测量时代（Age of Measurement），演进为一种更加复杂的技术治理范式：政策制定者不仅依赖统计数据，更广泛借助学术规范式引文、国际经验参考（如芬兰与新加坡经验）、医学化临床类比以及对[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trial, RCT）的推崇，将证据构建为全[[Champ\|场域]]不可动摇的主导性[[Rationalized Myth\|合理化神话]]。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, pp. 90–91)]]
+> 证据时代（Evidence Era）是由[[Ian Menter\|伊恩·门特]]（Ian Menter）与约·赫尔盖通（Jo B. Helgetun）提出的教育政策治理[[Paradigm\|范式]]概念（[[Argument_Helgetun_2022_JEdPolicy\|Helgetun & Menter, 2022]]）。该概念指出，当代教育政策的合法化模式已经超越了[[Gert Biesta\|格特·比斯塔]]（Gert Biesta）所概括的以大规模量化测验与[[Audit Cultures|审计文化]]为特征的测量时代（Age of Measurement），演进为一种更加复杂的技术治理范式：政策制定者不仅依赖统计数据，更广泛借助学术规范式引文、国际经验参考（如芬兰与新加坡经验）、医学化临床类比以及对[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trial, RCT）的推崇，将证据构建为全[[Champ\|场域]]不可动摇的主导性[[Rationalized Myth\|合理化神话]]。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, pp. 90–91)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 揭示当代教育治理中政策合法化修辞从单一[[Governing by Numbers\|数字治理]]向全方位科学证据包装的范式演进。

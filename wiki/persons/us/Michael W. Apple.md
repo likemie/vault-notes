@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 27
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 31
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1942"
 died: ""
 lifespan: "1942–至今"
@@ -36,7 +36,9 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Hidden Curriculum]]"
   - "[[Cultural Capital]]"
+  - "[[Audit Cultures]]"
   - "[[Value Neutrality]]"
+  - "[[Christian Conservatism]]"
   - "[[Politicity of Education]]"
   - "[[Causal Over-determination]]"
   - "[[Technical Rationality]]"
@@ -52,6 +54,8 @@ related_persons:
   - "[[Liliana Esther Olmos]]"
   - "[[Carlos Alberto Torres]]"
   - "[[Pierre Bourdieu]]"
+  - "[[Mark Bray]]"
+  - "[[Marcel Mauss]]"
   - "[[Henry Giroux]]"
   - "[[Stephen Ball]]"
   - "[[Martin Carnoy]]"
@@ -62,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -85,7 +89,7 @@ updated: 2026-12-08
 > - **1970–至今** 任教于威斯康星大学[[James Madison|麦迪逊]]分校，长达半个世纪执掌[[Critical Pedagogy|批判教育学]]与课程研究讲席，培养了来自全球南方与东亚的几代批判教育学者。
 > - **1979** 出版《意识形态与课程》（*Ideology and Curriculum*），系统论证学校不仅再生产经济资本，更通过“[[Hidden Curriculum|隐性课程]]”（Hidden Curriculum）合法化资产阶级[[Cultural Capital|文化资本]]，该书入选国际比较教育学会“20世纪最重要的教育学著作”。
 > - **1982** 发表《课程形态与技术控制的逻辑：建构占有性个人》（*Curricular form and the logic of technical control*），深入揭示资本主义生产方式从福特制流水线向[[Post-Fordism|后福特制]]转型中，课程与教师劳动如何被技术官僚[[Cognitive Deskilling|去技能化]]。
-> - **1990s–2000s** 出版《[[Official Knowledge|官方知识]]》（*Official Knowledge*, 1993）与《受教育的“正确”方式》（*Educating the "Right" Way*, 2001），系统解剖新自由主义市场化与审计文化对公立教育的侵蚀；长期与[[Carlos Alberto Torres|卡洛斯·阿尔贝托·托雷斯]]紧密合作并为其著作撰写权威前言。
+> - **1990s–2000s** 出版《[[Official Knowledge|官方知识]]》（*Official Knowledge*, 1993）与《受教育的“正确”方式》（*Educating the "Right" Way*, 2001），系统解剖新自由主义市场化与[[Audit Cultures|审计文化]]对公立教育的侵蚀；长期与[[Carlos Alberto Torres|卡洛斯·阿尔贝托·托雷斯]]紧密合作并为其著作撰写权威前言。
 
 ---
 
@@ -97,8 +101,8 @@ updated: 2026-12-08
 > - **1980s — 劳动过程、[[Cognitive Deskilling|去技能化]]与课程技术控制** 将批判焦点从单纯的文化领域扩展至资本主义劳动过程。
 >   - **代表著作** *Education and Power* (1982); *Curricular Form and the Logic of Technical Control* (1982)。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
 >   - **关键概念／理论** [[Post-Fordism|后福特主义]]、课程技术控制、教师去技能化（Deskilling）与强化控制（Intensification）。
->   - **阶段转向** 引入哈里·布雷弗曼（Harry Braverman）的劳动过程理论，指出后福特制不仅要求工人适应弹性雇佣，更通过预先打包的标准化课程包、预设答卷与技术化考评，剥夺教师自主设计教学的专业能动性，将教师矮化为流水线操作工。
-> - **1990s–至今 — 新右翼保守联盟与民主学校抵抗** 直面新自由主义全球化与宗教保守主义在教育领域的合流。
+>   - **阶段转向** 引入哈里·[[Mark Bray|布雷]]弗曼（Harry Braverman）的劳动过程理论，指出后福特制不仅要求工人适应弹性雇佣，更通过预先打包的标准化课程包、预设答卷与技术化考评，剥夺教师自主设计教学的专业能动性，将教师矮化为流水线操作工。
+> - **1990s–至今 — 新右翼保守联盟与民主学校抵抗** 直面新自由主义全球化与[[Christian Conservatism|宗教保守主义]]在教育领域的合流。
 >   - **代表著作** *Official Knowledge* (1993); *Educating the "Right" Way* (2001); *Can Education Change Society?* (2013)。
 >   - **关键概念／理论** 保守现代化学派联盟（Conservative Modernization）、审计文化、批判性实践介入。
 >   - **阶段转向** 深入解构新自由主义（推崇市场与私有化）、新保守主义（强调传统品德与国家管控）、威权民粹主义与管理主义中产阶级所结成的复杂阶级霸权同盟，同时积极联合教师工会与基层社区探索“民主学校”（Democratic Schools）的替代实践路径。
@@ -108,7 +112,7 @@ updated: 2026-12-08
 > [!person-thesis] 主张一｜[[Official Knowledge|官方知识]]受制于[[Post-Fordism|后福特制]]劳动过程与课程技术控制逻辑，具有鲜明的政治属性
 > 阿普尔解构了[[Official Knowledge|官方知识]]的中立假象，揭示课程不仅是权力的分配装置，更是资本积累与国家统识博弈的政治产物。在福特制向[[Post-Fordism|后福特制]]的[[Paradigm|范式]]转型中，资本主义国家为了培养顺应弹性资本积累的劳动力，引入课程形态的技术控制逻辑——将知识原子化、模块化和技能包化，通过标准测试与责任追究制剥夺教师与学生的批判空间；教育研究者与行动者的任务在于联合工会与基层民众夺回课程民主权，将学校转化为捍卫人类尊严的抵抗阵地。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
 >
-> > [!thesis-quote] 奥尔莫斯与托雷斯转述阿普尔论后福特制与课程技术控制
+> > [!thesis-quote] 奥尔[[Marcel Mauss|莫斯]]与托雷斯转述阿普尔论后福特制与课程技术控制
 > > 伴随资本主义生产方式向后福特制模型的范式转型，学校课程形态越来越屈从于工业生产中的技术控制逻辑。通过推行高度预先编制、按步考核的模块化技能单元，资本主义国家一方面对劳动力进行灵活的[[Cognitive Deskilling|去技能化]]与再技能化改造，另一方面将受教育者塑造为追求功利竞争、沉溺于消费选择的“占有性个人”。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
 > >
 > > *Changes in the labor process relate to the move away from a mode of production defined as the transformation of Fordism to a post-Fordist model (with implications for the process of skilling and deskilling of the labor force and the logic of technical control in curriculum) (Apple, 1982).*

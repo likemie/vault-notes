@@ -8,7 +8,7 @@ aliases:
 summary: "19世纪后期欧洲殖民者与本土统治者创制的编年制图技术，通过将现代排他性几何疆界逆向投影至古代历史，为现代国家领土建构自传式政治叙事。历史地图消除了殖民征服与现代划界的历史断裂，赋予领土深厚的时间纵深，成为后殖民国家论证其领土完整与古老主权的核心依据。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[Discourse]]"
   - "[[Geo-Body]]"
+  - "[[Situated Knowledges]]"
   - "[[Knowledge Production]]"
   - "[[Official Nationalism]]"
   - "[[Nationalism]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
@@ -69,7 +70,7 @@ updated: 2026-12-07
 > [!contrast-table|notitle] 地图叙事机制对比
 > | 维度 | 编年历史地图（Historical Map） | 原生古代手绘图件 | 批判历史地理专题图 |
 > |---|---|---|---|
-> | **投影框架** | 现代墨卡托投影与经纬度坐标网 | 局部视角与无几何投影的手绘示意 | 严谨的现代投影并注明空间误差 |
+> | **投影框架** | 现代墨卡托投影与经纬度坐标网 | [[Situated Knowledges\|局部视角]]与无几何投影的手绘示意 | 严谨的现代投影并注明空间误差 |
 > | **边界呈现** | 连续封闭、清晰无宽度的实线国界 | 无国界线，仅标注关隘界石与据点 | 断续虚线、过渡带与模糊多重管辖圈 |
 > | **核心叙事** | 现代民族国家自古连续的政治传记 | 宗教道德救赎或战术行军耗时指南 | 历史空间变迁与政治生态解构 |
 > | **政治功能** | 确立领土不可分割的神圣历史合法性 | 宗教信仰实践与具体军事调遣 | 学术[[Knowledge Production\|知识生产]]与史学争议考订 |

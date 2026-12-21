@@ -10,7 +10,7 @@ aliases:
 summary: "主张科学研究应排除研究者主观价值偏见并保持程序中立的认识论规范；在启蒙发轫期曾服从于道德改良，在韦伯与20世纪实证学派中被法典化为科学基石，在批判理论中被解构为维护统治的意识形态，并在当代公共与科技竞争中凸显为区分描述性经验事实与规范性道德评价的认知脱钩求真能力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 102
+related_count: 106
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Incommensurability]]"
   - "[[Variable]]"
   - "[[Discourse]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[The Sublime]]"
   - "[[Geisteswissenschaften]]"
   - "[[Bildung]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Discursive Field]]"
   - "[[Evidence-Based Education]]"
   - "[[Professional Judgment]]"
+  - "[[Audit Cultures]]"
   - "[[Social Class]]"
   - "[[Cognitive Decoupling]]"
   - "[[Epoché]]"
@@ -64,6 +66,7 @@ related_concepts:
   - "[[Construct Validity]]"
   - "[[Reflexivity]]"
   - "[[Document]]"
+  - "[[Axiology]]"
 related_theories:
   - "[[Transitology]]"
   - "[[Critical Theory]]"
@@ -129,6 +132,7 @@ related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07]]"
   - "[[Argument_Rust_2009_Reflections]]"
+  - "[[Argument_Peng_Zhang_2026_EDR]]"
 confidence: high
 status: completed
 created: 2026-06-17
@@ -180,7 +184,7 @@ updated: 2026-12-21
 > - **古典人文与改良传统的价值关切[[Incommensurability|不可通约性]]（Incommensurability with Humanist-Meliorist Values）** 价值中立在[[Epistemology|认识论]]上与启蒙及历史哲学传统存在根本断裂：启蒙初期的比较教育（朱利安、曼）天然承载着道德改良（[[Educational Meliorism]]）与人道解放使命，而历史-哲学学派（[[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]）则视民主价值防卫为核心志业，两代学者皆明确拒斥将教育研究矮化为冰冷、去价值的[[Variable|变量]]运算。[[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a, pp. 140–144)]]
 > - **去政治化客观修辞（Depoliticized Scientific [[Discourse]]）** 在学术文本中采用去人称化表达、数据图表与概率陈述，构建无党派立场、中立客观的科学权威形象。
 > - **量化效度的实证主义前提（Positivist Validity Premise）** 该传统将价值中立列为实证主义[[Quantitative Research|量化研究]]效度的九大基石之一——与可控性、可复制性、去情境化、随机化和可观测性并列，构成研究者对“价值无涉”的方法论承诺。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, Ch. 10, pp. 158–159)]]
-> - **手段-目的工程学分离（Means-Ends Separation）** 将研究职责严格限定为评估“手段的技术有效性”，而将“目标的价值正当性”剥离并推给政治家与公众决定，奠定了现代技术官僚治理模式的理论基础。
+> - **手段-目的工程学分离（Means-Ends Separation）** 将研究职责严格限定为评估“手段的技术有效性”，而将“目标的[[Knowledge Legitimacy|价值正当性]]”剥离并推给政治家与公众决定，奠定了现代技术官僚治理模式的理论基础。
 
 ---
 
@@ -236,7 +240,7 @@ updated: 2026-12-21
 > **循证科学修辞与新自由主义审计治理合谋** 该维度深入当代教育政策反思，解构[[Evidence-Based Education|循证教育]]运动如何利用“价值中立数据”瓦解教师[[Professional Judgment|专业判断]]并推行去政治化的量化问责。
 
 > [!claim] [[Terry Wrigley|Wrigley, T.]]
-> **循证教育的中立修辞与新自由主义审计治理** 循证教育（EBE）狂热标榜“客观、中立、去价值”的 [[Randomised Controlled Trials|RCT]] [[Effect Size|效应量]]与统计均值，本质上是新自由主义审计文化的修辞策略；它刻意绕开关于教育根本目的（如教化 [[Bildung]]、民主解放与[[Social Class|社会阶级]]平等）的民主辩论，将高度复杂的政治与道德抉择窄化为去情境的数学效率计算，极大地剥夺了教师基于微观教学情境的[[Professional Judgment|专业判断力]]。[[Argument_Wrigley_2018_BERJ|Wrigley (2018, pp. 4, 16)]]
+> **循证教育的中立修辞与新自由主义审计治理** 循证教育（EBE）狂热标榜“客观、中立、去价值”的 [[Randomised Controlled Trials|RCT]] [[Effect Size|效应量]]与统计均值，本质上是[[Audit Cultures|新自由主义审计文化]]的修辞策略；它刻意绕开关于教育根本目的（如教化 [[Bildung]]、民主解放与[[Social Class|社会阶级]]平等）的民主辩论，将高度复杂的政治与道德抉择窄化为去情境的数学效率计算，极大地剥夺了教师基于微观教学情境的[[Professional Judgment|专业判断力]]。[[Argument_Wrigley_2018_BERJ|Wrigley (2018, pp. 4, 16)]]
 
 > [!claim] [[Gert Biesta|Biesta, G.]]
 > **“什么有效”的价值盲视与民主赤字** “什么有效”（What Works）的判定必然受制于规范价值框架，因为“有效性”始终内嵌着“对什么目标有效”与“对谁有效”的价值取向；如果放弃对教育三个维度（资格化、社会化与主体化）的价值审议，盲从所谓中立实证数据，教育学便会彻底沦为技术主义附庸。[[Argument_Biesta_2010_SPE|Biesta (2010)]]
@@ -379,4 +383,4 @@ updated: 2026-12-21
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 剖析哈蒂追求价值中立统计分析的表面姿态下隐含的规范导向，重申经验事实无法直接推导教育应然规范（pp. 118, 121）。
 > - [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]] — 基于美国国会山立法沉浸反思，揭示立法决策的价值主导本质，批判学术界固守“中立平衡”与免责声明导致证据被政治家弃置的“中立陷阱”，论证研究者必须将实证证据融入立法者的价值体系。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp & Zamiska (2025, Ch. 7)]] — 专著第7章，深度剖析当代公共与学术文化混淆描述性事实与规范性评价的[[Epistemology|认识论]]危机，阐发独立评估事实真伪的“[[Cognitive Decoupling|认知脱钩]]”能力对维护战略理性的重要意义。
-> - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 论证逻辑实证主义价值中立主张暗含价值预设，强调哲学价值论在确立求知动机、资源优先级与前沿科技伦理边界中的引领作用。
+> - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 论证逻辑实证主义价值中立主张暗含价值预设，强调哲学[[Axiology|价值论]]在确立求知动机、资源优先级与前沿科技伦理边界中的引领作用。

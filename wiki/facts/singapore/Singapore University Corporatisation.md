@@ -12,7 +12,7 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -37,6 +37,7 @@ related_concepts:
 related_theories:
   - "[[Developmental State]]"
   - "[[Academic Capitalism]]"
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Matching]]"
 related_instruments: []
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -122,4 +123,4 @@ updated: 2026-11-19
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 深入剖析 2005 年大学公司化改革作为战术性市场化的制度逻辑，揭示高校自主任命权与国家财政托底、校董会政治任命之间的微妙平衡（pp. 61, 66）。
+> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 深入剖析 2005 年大学公司化改革作为战术性市场化的[[Institutional Logics|制度逻辑]]，揭示高校自主任命权与国家财政托底、校董会政治任命之间的微妙平衡（pp. 61, 66）。

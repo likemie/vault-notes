@@ -11,7 +11,7 @@ subtype: event
 region: japan
 fact_region: "japan"
 fact_kind: "event"
-fact_related_count: 28
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[PISA Shock]]"
   - "[[Construct]]"
+  - "[[Situated Knowledges]]"
   - "[[Active Learning]]"
   - "[[Student Attitude]]"
   - "[[PISA Literacy]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-12-06
+updated: 2026-12-21
 ---
 
 ---
@@ -78,7 +79,7 @@ updated: 2026-12-06
 
 > [!dev-timeline] 事件推进历程
 > - **2004–2005 — 排位下滑引爆全国危机与政策路线转向**
->   - 2004-12 PISA 2003 结果公布，媒体展开密集排位对比；文部科学省大臣公开承认学生在情境化知识应用方面存在缺陷。
+>   - 2004-12 PISA 2003 结果公布，媒体展开密集排位对比；文部科学省大臣公开承认学生在[[Situated Knowledges|情境化知识]]应用方面存在缺陷。
 >   - 文部科学省正式提出确立“扎实学力”方针，将 PISA 型读解力吸纳进国家教育目标，标志着战后推行二十余年的宽松教育路线宣告终结。
 > - **2005–2007 — 政策纠偏落地与时隔 43 年恢复全国统测**
 >   - 日本政府启动一系列实质性纠偏措施：全面废除 2002 年新设的培养自主探究的“综合学习时间”核心板块；在公立中小学系统性恢复周六排课；缩短寒暑假期，大幅增加核心基础学科的教学时数与教科书容量（Takayama, 2007; [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等, 2021]]）。

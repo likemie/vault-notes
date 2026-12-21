@@ -5778,6 +5778,7 @@
     "Cheng & Koh (2022)": "Cheng & Koh, 2022",
     "Cheng & Koh, 2022": "Cheng & Koh, 2022",
     "Cheng (1996)": "Cheng, 1996",
+    "Cheng (2010)": "Cheng, 2010",
     "Cheng (2011)": "Cheng, 2011",
     "Cheng (2019)": "Cheng, 2019",
     "Cheng et al. (2011)": "Cheng et al., 2011",
@@ -5795,6 +5796,7 @@
     "Cheng et al., 2022": "Cheng et al., 2022",
     "Cheng et al., 2023": "Cheng et al., 2023",
     "Cheng, 1996": "Cheng, 1996",
+    "Cheng, 2010": "Cheng, 2010",
     "Cheng, 2011": "Cheng, 2011",
     "Cheng, 2019": "Cheng, 2019",
     "Chengtao & Qiufeng (2020)": "Chengtao & Qiufeng, 2020",
@@ -8253,7 +8255,9 @@
     "Donmoyer & Galloway, 2010": "Donmoyer & Galloway, 2010",
     "Donmoyer (2001)": "Donmoyer, 2001",
     "Donmoyer, 2001": "Donmoyer, 2001",
+    "Donna Haraway (1988)": "Donna Haraway, 1988",
     "Donna Haraway (2016)": "Donna Haraway, 2016",
+    "Donna Haraway, 1988": "Donna Haraway, 1988",
     "Donna Haraway, 2016": "Donna Haraway, 2016",
     "Donnelly & Linn (2014)": "Donnelly & Linn, 2014",
     "Donnelly & Linn, 2014": "Donnelly & Linn, 2014",
@@ -9003,6 +9007,8 @@
     "Elleman, 2017": "Elleman, 2017a",
     "Elleman, 2017a": "Elleman, 2017b",
     "Elleman, 2017b": "Elleman, 2017b",
+    "Ellen Hazelkorn (2008)": "Ellen Hazelkorn, 2008",
+    "Ellen Hazelkorn, 2008": "Ellen Hazelkorn, 2008",
     "Ellen et al. (2011)": "Ellen et al., 2011",
     "Ellen et al., 2011": "Ellen et al., 2011",
     "Ellers (2009)": "Ellers, 2009",
@@ -11384,6 +11390,8 @@
     "Gladney, 1991": "Gladney, 1991",
     "Gladney-Campbell (2024)": "Gladney-Campbell, 2024",
     "Gladney-Campbell, 2024": "Gladney-Campbell, 2024",
+    "Gladwell (2011)": "Gladwell, 2011",
+    "Gladwell, 2011": "Gladwell, 2011",
     "Glaeser & Lu (2018)": "Glaeser & Lu, 2018",
     "Glaeser & Lu, 2018": "Glaeser & Lu, 2018",
     "Glaeser (1998)": "Glaeser, 1998",
@@ -12765,11 +12773,13 @@
     "Hanna (1993)": "Hanna, 1993",
     "Hanna, 1993": "Hanna, 1993",
     "Hannah (2008)": "Hannah, 2008",
+    "Hannah (2011)": "Hannah, 2011",
     "Hannah Arendt (1963)": "Hannah Arendt, 1963",
     "Hannah Arendt (1973)": "Hannah Arendt, 1973",
     "Hannah Arendt, 1963": "Hannah Arendt, 1963",
     "Hannah Arendt, 1973": "Hannah Arendt, 1973",
     "Hannah, 2008": "Hannah, 2008",
+    "Hannah, 2011": "Hannah, 2011",
     "Hannan & Freeman (1984)": "Hannan & Freeman, 1984",
     "Hannan & Freeman, 1984": "Hannan & Freeman, 1984",
     "Hannan (1985)": "Hannan, 1985",
@@ -12858,6 +12868,8 @@
     "Haraway, 1988": "Haraway, 1988",
     "Haraway, 1990": "Haraway, 1990",
     "Haraway, 2016": "Haraway, 2016",
+    "Haraway’s (1988)": "Haraway’s, 1988",
+    "Haraway’s, 1988": "Haraway’s, 1988",
     "Harbison & Myers (1964)": "Harbison & Myers, 1964",
     "Harbison & Myers, 1964": "Harbison & Myers, 1964",
     "Hardegree (2012)": "Hardegree, 2012",
@@ -13222,11 +13234,15 @@
     "Haystead, 2009": "Haystead, 2009",
     "Haywood & Moussouri (2017)": "Haywood & Moussouri, 2017",
     "Haywood & Moussouri, 2017": "Haywood & Moussouri, 2017",
+    "Hazelkorn (2008)": "Hazelkorn, 2008",
+    "Hazelkorn (2011)": "Hazelkorn, 2011",
     "Hazelkorn (2014)": "Hazelkorn, 2014",
     "Hazelkorn (2015)": "Hazelkorn, 2015",
     "Hazelkorn (2017)": "Hazelkorn, 2017",
     "Hazelkorn (2018)": "Hazelkorn, 2018",
     "Hazelkorn (2019)": "Hazelkorn, 2019",
+    "Hazelkorn, 2008": "Hazelkorn, 2008",
+    "Hazelkorn, 2011": "Hazelkorn, 2011",
     "Hazelkorn, 2014": "Hazelkorn, 2014",
     "Hazelkorn, 2015": "Hazelkorn, 2015",
     "Hazelkorn, 2017": "Hazelkorn, 2017",
@@ -14569,6 +14585,8 @@
     "IEA, 2013a": "IEA, 2013",
     "IES (2017)": "IES, 2017",
     "IES, 2017": "IES, 2017",
+    "IHEP (2009)": "IHEP, 2009",
+    "IHEP, 2009": "IHEP, 2009",
     "IIEP (2025)": "IIEP, 2025",
     "IIEP Dakar (2025)": "IIEP Dakar, 2025",
     "IIEP Dakar, 2025": "IIEP Dakar, 2025",
@@ -14591,6 +14609,8 @@
     "ISC, 2018": "ISC, 2018",
     "ISI (2006)": "ISI, 2006",
     "ISI, 2006": "ISI, 2006",
+    "ISI-Thomson (2008)": "ISI-Thomson, 2008",
+    "ISI-Thomson, 2008": "ISI-Thomson, 2008",
     "Ialongo (1999)": "Ialongo, 1999",
     "Ialongo, 1999": "Ialongo, 1999",
     "Ian D. Graham et al. (2006)": "Ian D. Graham et al., 2006",
@@ -19781,7 +19801,6 @@
     "Marginson & Van der Wende, 2007": "Marginson & Van der Wende, 2007",
     "Marginson (1997)": "Marginson, 1997",
     "Marginson (2009)": "Marginson, 2009",
-    "Marginson (2014)": "Marginson, 2014",
     "Marginson (2016)": "Marginson, 2016",
     "Marginson (2022a)": "Marginson, 2022a",
     "Marginson (2022b)": "Marginson, 2022b",
@@ -19789,7 +19808,6 @@
     "Marginson (2024)": "Marginson, 2024",
     "Marginson, 1997": "Marginson, 1997",
     "Marginson, 2009": "Marginson, 2009",
-    "Marginson, 2014": "Marginson, 2014",
     "Marginson, 2016": "Marginson, 2016",
     "Marginson, 2022": "Marginson, 2022b",
     "Marginson, 2022a": "Marginson, 2022a",
@@ -24099,6 +24117,8 @@
     "Philbrick, 2002": "Philbrick, 2002",
     "Philip Altbach (1991)": "Philip Altbach, 1991",
     "Philip Altbach, 1991": "Philip Altbach, 1991",
+    "Philip Cerny (1997)": "Philip Cerny, 1997",
+    "Philip Cerny, 1997": "Philip Cerny, 1997",
     "Philip Cooke (1992)": "Philip Cooke, 1992",
     "Philip Cooke, 1992": "Philip Cooke, 1992",
     "Philip G. Cerny (1990)": "Philip G. Cerny, 1990",
@@ -24233,8 +24253,10 @@
     "Pierre Bourdieu & Jean-Claude Passeron (1979)": "Pierre Bourdieu & Jean-Claude Passeron, 1979",
     "Pierre Bourdieu & Jean-Claude Passeron, 1979": "Pierre Bourdieu & Jean-Claude Passeron, 1979",
     "Pierre Bourdieu (1979)": "Pierre Bourdieu, 1979",
+    "Pierre Bourdieu (1986)": "Pierre Bourdieu, 1986",
     "Pierre Bourdieu (2003)": "Pierre Bourdieu, 2003",
     "Pierre Bourdieu, 1979": "Pierre Bourdieu, 1979",
+    "Pierre Bourdieu, 1986": "Pierre Bourdieu, 1986",
     "Pierre Bourdieu, 2003": "Pierre Bourdieu, 2003",
     "Pierson & Castles (2002)": "Pierson & Castles, 2002",
     "Pierson & Castles, 2002": "Pierson & Castles, 2002",
@@ -24830,8 +24852,11 @@
     "Pöggeler, 1984": "Pöggeler, 1984",
     "QILT (2023)": "QILT, 2023",
     "QILT, 2023": "QILT, 2023",
+    "QS (2013)": "QS, 2013",
     "QS Quacquarelli Symonds Limited (2010)": "QS Quacquarelli Symonds Limited, 2010",
     "QS Quacquarelli Symonds Limited, 2010": "QS Quacquarelli Symonds Limited, 2010",
+    "QS, 2013": "QS, 2013",
+    "QS, 2013b": "QS, 2013",
     "Qi & Juxia (2020)": "Qi & Juxia, 2020",
     "Qi & Juxia, 2020": "Qi & Juxia, 2020",
     "Qi & Zhang (2008)": "Qi & Zhang, 2008",
@@ -25107,6 +25132,8 @@
     "Raudenbush, 2015": "Raudenbush, 2015",
     "Rauenbusch (1991)": "Rauenbusch, 1991",
     "Rauenbusch, 1991": "Rauenbusch, 1991",
+    "Rauhvargers (2011)": "Rauhvargers, 2011",
+    "Rauhvargers, 2011": "Rauhvargers, 2011",
     "Rauner (2005)": "Rauner, 2005",
     "Rauner (2017)": "Rauner, 2017",
     "Rauner, 2005": "Rauner, 2005",
@@ -26613,6 +26640,8 @@
     "Sad et al. (2017)": "Sad et al., 2017",
     "Sad et al., 2016": "Sad et al., 2016",
     "Sad et al., 2017": "Sad et al., 2017",
+    "Sadlak & Liu (2007)": "Sadlak & Liu, 2007",
+    "Sadlak & Liu, 2007": "Sadlak & Liu, 2007",
     "Sadler & Zeidler (2005)": "Sadler & Zeidler, 2005",
     "Sadler & Zeidler, 2005": "Sadler & Zeidler, 2005",
     "Sadler (1900)": "Sadler, 1900",
@@ -28871,6 +28900,8 @@
     "Sova, 2004": "Sova, 2004",
     "Sowell (1989)": "Sowell, 1989",
     "Sowell, 1989": "Sowell, 1989",
+    "Sowter (2007)": "Sowter, 2007",
+    "Sowter, 2007": "Sowter, 2007",
     "Soysal (2002)": "Soysal, 2002",
     "Soysal, 2002": "Soysal, 2002",
     "Spaai (1991)": "Spaai, 1991",
@@ -29503,6 +29534,8 @@
     "Strange et al., 2003": "Strange et al., 2003",
     "Strasser (2013)": "Strasser, 2013",
     "Strasser, 2013": "Strasser, 2013",
+    "Strathern (2000)": "Strathern, 2000",
+    "Strathern, 2000": "Strathern, 2000",
     "Stratmann (1994)": "Stratmann, 1994",
     "Stratmann, 1994": "Stratmann, 1994",
     "Stratton (2024)": "Stratton, 2024",
@@ -34188,8 +34221,6 @@
     "advice from Gibbs, 2007": "advice from Gibbs, 2007",
     "cit. by Zelinka (2022)": "cit. by Zelinka, 2022",
     "cit. by Zelinka, 2022": "cit. by Zelinka, 2022",
-    "cit. in Boyadjieva (2022)": "cit. in Boyadjieva, 2022",
-    "cit. in Boyadjieva, 2022": "cit. in Boyadjieva, 2022",
     "cit. in Rizvi (2022)": "cit. in Rizvi, 2022",
     "cit. in Rizvi, 2022": "cit. in Rizvi, 2022",
     "da Costa (2000)": "da Costa, 2000",
@@ -42293,7 +42324,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": "The costs and benefits of world-class universities"
     },
@@ -42308,7 +42340,9 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": ""
     },
@@ -76330,7 +76364,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/Audit Cultures.md"
       ],
       "title": "Research assessment and the production of geographical knowledge"
     },
@@ -77906,7 +77941,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": "Patterns. In: W. Rüegg (Ed.), A History of the University in Europe, vol. III"
     },
@@ -78996,6 +79032,21 @@
       ],
       "title": "Excellence in education: Is it culture-free?"
     },
+    "Cheng, 2010": {
+      "aliases": [
+        "Cheng, 2010",
+        "Cheng (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cheng, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
+    },
     "Cheng, 2011": {
       "aliases": [
         "Cheng, 2011",
@@ -79009,6 +79060,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
         "wiki/concepts/comparative-education/Manufactured Scarcity.md",
         "wiki/concepts/competency-and-assessment/Test Cheating.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md",
@@ -97190,6 +97242,21 @@
       ],
       "title": ""
     },
+    "Donna Haraway, 1988": {
+      "aliases": [
+        "Donna Haraway, 1988",
+        "Donna Haraway (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Donna Haraway, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/epistemology/Situated Knowledges.md"
+      ],
+      "title": ""
+    },
     "Donna Haraway, 2016": {
       "aliases": [
         "Donna Haraway, 2016",
@@ -102721,6 +102788,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Examining the impact of inference instruction on the literal and inferential comprehension of skilled and less skilled readers: A meta-analytic review"
+    },
+    "Ellen Hazelkorn, 2008": {
+      "aliases": [
+        "Ellen Hazelkorn, 2008",
+        "Ellen Hazelkorn (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ellen Hazelkorn, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
     },
     "Ellen et al., 2011": {
       "aliases": [
@@ -113016,6 +113098,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
         "wiki/concepts/sociology-of-education/Positional Good.md"
       ],
       "title": ""
@@ -120376,6 +120459,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "A meta-analysis of culturally sustaining instructional effects on African American students' academic and behavioral outcomes"
+    },
+    "Gladwell, 2011": {
+      "aliases": [
+        "Gladwell, 2011",
+        "Gladwell (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gladwell, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
+        "wiki/facts/uk/Quacquarelli Symonds.md"
+      ],
+      "title": ""
     },
     "Glaeser & Lu, 2018": {
       "aliases": [
@@ -130712,6 +130811,21 @@
       "seen_in": [],
       "title": "Attitudinal study  The interaction of students taking calculus and prerequisite courses while participating in peer tutorials"
     },
+    "Hannah, 2011": {
+      "aliases": [
+        "Hannah, 2011",
+        "Hannah (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hannah, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/Audit Cultures.md"
+      ],
+      "title": ""
+    },
     "Hannan & Freeman, 1984": {
       "aliases": [
         "Hannan & Freeman, 1984",
@@ -131354,7 +131468,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/epistemology/Situated Knowledges.md"
       ],
       "title": "Situated knowledges: the science question in feminism and the privilege of partial perspective"
     },
@@ -131390,6 +131505,21 @@
         "wiki/theories/educational-philosophy/Autopoiesis.md"
       ],
       "title": "Staying with the Trouble"
+    },
+    "Haraway’s, 1988": {
+      "aliases": [
+        "Haraway’s, 1988",
+        "Haraway’s (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Haraway’s, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/epistemology/Situated Knowledges.md"
+      ],
+      "title": ""
     },
     "Harbison & Myers, 1964": {
       "aliases": [
@@ -134227,6 +134357,37 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/RoyalSociety_2026_ScienceForSociety/Argument_RoyalSociety_2026_ScienceForSociety_Ch02.md",
         "wiki/concepts/instruction-pedagogy/Informal Science Learning.md"
+      ],
+      "title": ""
+    },
+    "Hazelkorn, 2008": {
+      "aliases": [
+        "Hazelkorn, 2008",
+        "Hazelkorn (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hazelkorn, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
+    },
+    "Hazelkorn, 2011": {
+      "aliases": [
+        "Hazelkorn, 2011",
+        "Hazelkorn (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hazelkorn, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
       "title": ""
     },
@@ -144203,6 +144364,21 @@
       ],
       "title": "What Works Clearinghouse"
     },
+    "IHEP, 2009": {
+      "aliases": [
+        "IHEP, 2009",
+        "IHEP (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IHEP, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/World-Class University.md"
+      ],
+      "title": ""
+    },
     "IIEP Dakar, 2025": {
       "aliases": [
         "IIEP Dakar, 2025",
@@ -144367,6 +144543,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+      ],
+      "title": ""
+    },
+    "ISI-Thomson, 2008": {
+      "aliases": [
+        "ISI-Thomson, 2008",
+        "ISI-Thomson (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "ISI-Thomson, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
       "title": ""
     },
@@ -175336,7 +175527,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": "University rankings in China"
     },
@@ -175553,7 +175745,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": "The story of academic rankings"
     },
@@ -182390,24 +182583,6 @@
         "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md"
       ],
       "title": ""
-    },
-    "Marginson, 2014": {
-      "aliases": [
-        "Marginson, 2014",
-        "Marginson (2014)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Marginson, 2014"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Boyadjieva_2022_Springer.md",
-        "wiki/concepts/higher-education/Global Universities Rankings.md",
-        "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md",
-        "wiki/theories/political-economy-geopolitics/Power-Geometries.md"
-      ],
-      "title": "For Space"
     },
     "Marginson, 2016": {
       "aliases": [
@@ -206333,7 +206508,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
-        "wiki/facts/global/International Rankings Expert Group.md"
+        "wiki/facts/global/International Rankings Expert Group.md",
+        "wiki/persons/global/Kris Olds.md"
       ],
       "title": "New 2008 Shanghai Rankings, by Rankers Who Also Certify Rankers"
     },
@@ -208602,7 +208778,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/Audit Cultures.md"
       ],
       "title": "Globalisation, academic capitalism, and the uneven geographies of international journal publishing spaces"
     },
@@ -214397,6 +214574,21 @@
       ],
       "title": ""
     },
+    "Philip Cerny, 1997": {
+      "aliases": [
+        "Philip Cerny, 1997",
+        "Philip Cerny (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Philip Cerny, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
+    },
     "Philip Cooke, 1992": {
       "aliases": [
         "Philip Cooke, 1992",
@@ -215405,6 +215597,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/sociology-of-education/Culture as Toolkit.md"
+      ],
+      "title": ""
+    },
+    "Pierre Bourdieu, 1986": {
+      "aliases": [
+        "Pierre Bourdieu, 1986",
+        "Pierre Bourdieu (1986)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pierre Bourdieu, 1986"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
       "title": ""
     },
@@ -219886,6 +220093,21 @@
       ],
       "title": "World University Rankings"
     },
+    "QS, 2013": {
+      "aliases": [
+        "QS, 2013",
+        "QS (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "QS, 2013b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
+    },
     "Qi & Juxia, 2020": {
       "aliases": [
         "Qi & Juxia, 2020",
@@ -221910,6 +222132,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Making Reading More Difficult  A Degraded Text Microworld for Teaching Reading Comprehension Strategies"
+    },
+    "Rauhvargers, 2011": {
+      "aliases": [
+        "Rauhvargers, 2011",
+        "Rauhvargers (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rauhvargers, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
     },
     "Rauner, 2005": {
       "aliases": [
@@ -233142,6 +233379,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A Meta-Analysis of the Effect of Contemporary Learning Approaches on Students' Mathematics Achievement."
+    },
+    "Sadlak & Liu, 2007": {
+      "aliases": [
+        "Sadlak & Liu, 2007",
+        "Sadlak & Liu (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sadlak & Liu, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/World-Class University.md"
+      ],
+      "title": ""
     },
     "Sadler & Zeidler, 2005": {
       "aliases": [
@@ -249805,6 +250057,21 @@
       "seen_in": [],
       "title": "Effects of manipulative materials in mathematics instruction"
     },
+    "Sowter, 2007": {
+      "aliases": [
+        "Sowter, 2007",
+        "Sowter (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sowter, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
+    },
     "Soysal, 2002": {
       "aliases": [
         "Soysal, 2002",
@@ -254505,6 +254772,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effects of Storybook Reading Style on Comprehension  The Role of Word Elaboration and Coherence Questions"
+    },
+    "Strathern, 2000": {
+      "aliases": [
+        "Strathern, 2000",
+        "Strathern (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Strathern, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/Audit Cultures.md"
+      ],
+      "title": ""
     },
     "Stratmann, 1994": {
       "aliases": [
@@ -259427,7 +259709,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md",
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": "The Way the Modern World Works: World Hegemony to World Impasse"
     },
@@ -288622,21 +288905,6 @@
         "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md",
         "wiki/concepts/sociology-of-education/Self-Entrepreneur.md",
         "wiki/methods/qualitative/Critical Companion.md"
-      ],
-      "title": ""
-    },
-    "cit. in Boyadjieva, 2022": {
-      "aliases": [
-        "cit. in Boyadjieva, 2022",
-        "cit. in Boyadjieva (2022)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "cit. in Boyadjieva, 2022"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md"
       ],
       "title": ""
     },

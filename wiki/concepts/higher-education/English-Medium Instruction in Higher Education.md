@@ -8,7 +8,7 @@ aliases:
 summary: "非英语母语国家顶尖高等教育机构为了破除国际生源语言壁垒、提升全球学术影响力与国际化水平，在本科与研究生阶段以英语讲授学术专业课程并授予学位的课程教学机制。"
 type: concept
 domain: "higher-education"
-related_count: 11
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Bilingual Education Policy]]"
   - "[[Heterogeneity]]"
   - "[[Competitiveness]]"
+  - "[[World-Class University]]"
 related_facts:
   - "[[Bologna Process]]"
   - "[[Double First-Class Initiative]]"
@@ -36,7 +37,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-12-15
 
 > [!timeline]- 理论演进
 > - **1990–2005 年** 欧洲发起[[Bologna Process|博洛尼亚进程]]，北欧与西欧高校为了推动欧洲高教一体化与生源流动，率先大规模启动研究生层面的全英文授课项目。
-> - **2006–2015 年** 亚洲新兴高教系统（中、日、韩、新）广泛采纳全英文授课，将其作为世界一流大学建设（如[[Double First-Class Initiative|双一流建设]]、超级全球大学计划）提升国际化办学指标的关键战略指标。
+> - **2006–2015 年** 亚洲新兴高教系统（中、日、韩、新）广泛采纳全英文授课，将其作为[[World-Class University|世界一流大学]]建设（如[[Double First-Class Initiative|双一流建设]]、超级全球大学计划）提升国际化办学指标的关键战略指标。
 > - **2016 年至今** 学界重点转向批判性审视全英文授课在跨国职业认证、本土教学质量保障以及对本土学术语言生态侵蚀等负面外部性。
 
 > [!debates] 核心学术争论

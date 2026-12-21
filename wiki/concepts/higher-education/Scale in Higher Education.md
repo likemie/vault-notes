@@ -8,7 +8,7 @@ aliases:
 summary: "用于分析高等教育活动与比较研究中人类实践如何在世界、全球、区域、国家、地方和个体等多重空间尺度上同时展开并相互作用的关系性分析工具，主张尺度具有社会建构性与不可化约性，反对方法论民族主义与单一尺度机械决定论。"
 type: concept
 domain: "higher-education"
-related_count: 35
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Methodological Nationalism]]"
   - "[[Spatial Sortings]]"
+  - "[[Situated Knowledges]]"
   - "[[Nationalism]]"
   - "[[Methodological Globalism]]"
   - "[[Globalism]]"
@@ -59,6 +60,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Marginson_2025_ECNUROE]]"
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
 confidence: high
 status: active
 created: 2026-05-13
@@ -81,7 +83,7 @@ updated: 2026-12-21
 > *Scale is a produced social metric used to differentiate space.*
 
 > [!citation-card|notitle] 单一尺度分析的认识论局限与多尺度嵌入
-> 单一尺度分析之所以显得残缺与失衡，往往在于缺乏情境化知识；经济或政治过程常被视作自主力量，似乎拥有决定人类行为的权力。在[[Vertical Case Study|垂直案例研究]]中，对微观层面的理解被视为更宏大结构、力量与政策的内在组成部分。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 96–97)]]
+> 单一尺度分析之所以显得残缺与失衡，往往在于缺乏[[Situated Knowledges|情境化知识]]；经济或政治过程常被视作自主力量，似乎拥有决定人类行为的权力。在[[Vertical Case Study|垂直案例研究]]中，对微观层面的理解被视为更宏大结构、力量与政策的内在组成部分。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 96–97)]]
 >
 > *What makes single-level analysis 'incomplete and unbalanced' is often... the absence of contextualized knowledge... In a vertical [[Case Study|case study]], understanding of the micro-level is viewed as part and parcel of larger structures, forces, and policies.*
 

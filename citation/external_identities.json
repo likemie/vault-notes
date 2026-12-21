@@ -3768,7 +3768,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": "The costs and benefits of world-class universities"
     },
@@ -3776,7 +3777,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": ""
     },
@@ -23880,7 +23883,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/Audit Cultures.md"
       ],
       "title": "Research assessment and the production of geographical knowledge"
     },
@@ -24853,7 +24857,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": "Patterns. In: W. Rüegg (Ed.), A History of the University in Europe, vol. III"
     },
@@ -25511,12 +25516,21 @@
       ],
       "title": "Excellence in education: Is it culture-free?"
     },
+    "Cheng, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
+    },
     "Cheng, 2011": {
       "doi": "",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Xie_2021_ECNUROE.md",
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
         "wiki/concepts/comparative-education/Manufactured Scarcity.md",
         "wiki/concepts/competency-and-assessment/Test Cheating.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md",
@@ -36268,6 +36282,14 @@
       ],
       "title": ""
     },
+    "Donna Haraway, 1988": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/epistemology/Situated Knowledges.md"
+      ],
+      "title": ""
+    },
     "Donna Haraway, 2016": {
       "doi": "",
       "isbn": "",
@@ -39527,6 +39549,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Examining the impact of inference instruction on the literal and inferential comprehension of skilled and less skilled readers: A meta-analytic review"
+    },
+    "Ellen Hazelkorn, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
     },
     "Ellen et al., 2011": {
       "doi": "",
@@ -45624,6 +45654,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
         "wiki/concepts/sociology-of-education/Positional Good.md"
       ],
       "title": ""
@@ -50004,6 +50035,15 @@
       "isbn": "",
       "seen_in": [],
       "title": "A meta-analysis of culturally sustaining instructional effects on African American students' academic and behavioral outcomes"
+    },
+    "Gladwell, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
+        "wiki/facts/uk/Quacquarelli Symonds.md"
+      ],
+      "title": ""
     },
     "Glaeser & Lu, 2018": {
       "doi": "",
@@ -56188,6 +56228,14 @@
       "seen_in": [],
       "title": "Attitudinal study  The interaction of students taking calculus and prerequisite courses while participating in peer tutorials"
     },
+    "Hannah, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/Audit Cultures.md"
+      ],
+      "title": ""
+    },
     "Hannan & Freeman, 1984": {
       "doi": "",
       "isbn": "",
@@ -56557,7 +56605,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/epistemology/Situated Knowledges.md"
       ],
       "title": "Situated knowledges: the science question in feminism and the privilege of partial perspective"
     },
@@ -56579,6 +56628,14 @@
         "wiki/theories/educational-philosophy/Autopoiesis.md"
       ],
       "title": "Staying with the Trouble"
+    },
+    "Haraway’s, 1988": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/epistemology/Situated Knowledges.md"
+      ],
+      "title": ""
     },
     "Harbison & Myers, 1964": {
       "doi": "",
@@ -58296,6 +58353,23 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/RoyalSociety_2026_ScienceForSociety/Argument_RoyalSociety_2026_ScienceForSociety_Ch02.md",
         "wiki/concepts/instruction-pedagogy/Informal Science Learning.md"
+      ],
+      "title": ""
+    },
+    "Hazelkorn, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
+    },
+    "Hazelkorn, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
       "title": ""
     },
@@ -64161,6 +64235,14 @@
       ],
       "title": "What Works Clearinghouse"
     },
+    "IHEP, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/World-Class University.md"
+      ],
+      "title": ""
+    },
     "IIEP Dakar, 2025": {
       "doi": "",
       "isbn": "",
@@ -64248,6 +64330,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+      ],
+      "title": ""
+    },
+    "ISI-Thomson, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
       "title": ""
     },
@@ -82760,7 +82850,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": "University rankings in China"
     },
@@ -82896,7 +82987,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": "The story of academic rankings"
     },
@@ -86985,17 +87077,6 @@
         "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md"
       ],
       "title": ""
-    },
-    "Marginson, 2014": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Boyadjieva_2022_Springer.md",
-        "wiki/concepts/higher-education/Global Universities Rankings.md",
-        "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md",
-        "wiki/theories/political-economy-geopolitics/Power-Geometries.md"
-      ],
-      "title": "For Space"
     },
     "Marginson, 2016": {
       "doi": "https://doi.org/10.1007/978-3-319-21512-9_2",
@@ -101230,7 +101311,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
-        "wiki/facts/global/International Rankings Expert Group.md"
+        "wiki/facts/global/International Rankings Expert Group.md",
+        "wiki/persons/global/Kris Olds.md"
       ],
       "title": "New 2008 Shanghai Rankings, by Rankers Who Also Certify Rankers"
     },
@@ -102585,7 +102667,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/Audit Cultures.md"
       ],
       "title": "Globalisation, academic capitalism, and the uneven geographies of international journal publishing spaces"
     },
@@ -105976,6 +106059,14 @@
       ],
       "title": ""
     },
+    "Philip Cerny, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
+    },
     "Philip Cooke, 1992": {
       "doi": "",
       "isbn": "",
@@ -106567,6 +106658,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/sociology-of-education/Culture as Toolkit.md"
+      ],
+      "title": ""
+    },
+    "Pierre Bourdieu, 1986": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
       "title": ""
     },
@@ -109198,6 +109297,14 @@
       ],
       "title": "World University Rankings"
     },
+    "QS, 2013b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
+    },
     "Qi & Juxia, 2020": {
       "doi": "",
       "isbn": "",
@@ -110395,6 +110502,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Making Reading More Difficult  A Degraded Text Microworld for Teaching Reading Comprehension Strategies"
+    },
+    "Rauhvargers, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
     },
     "Rauner, 2005": {
       "doi": "",
@@ -116980,6 +117095,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "A Meta-Analysis of the Effect of Contemporary Learning Approaches on Students' Mathematics Achievement."
+    },
+    "Sadlak & Liu, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/World-Class University.md"
+      ],
+      "title": ""
     },
     "Sadler & Zeidler, 2005": {
       "doi": "",
@@ -126961,6 +127084,14 @@
       "seen_in": [],
       "title": "Effects of manipulative materials in mathematics instruction"
     },
+    "Sowter, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": ""
+    },
     "Soysal, 2002": {
       "doi": "",
       "isbn": "",
@@ -129745,6 +129876,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effects of Storybook Reading Style on Comprehension  The Role of Word Elaboration and Coherence Questions"
+    },
+    "Strathern, 2000": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/Audit Cultures.md"
+      ],
+      "title": ""
     },
     "Stratmann, 1994": {
       "doi": "",
@@ -132724,7 +132863,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md",
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/concepts/higher-education/World-Class University.md"
       ],
       "title": "The Way the Modern World Works: World Hegemony to World Impasse"
     },
@@ -150180,14 +150320,6 @@
         "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md",
         "wiki/concepts/sociology-of-education/Self-Entrepreneur.md",
         "wiki/methods/qualitative/Critical Companion.md"
-      ],
-      "title": ""
-    },
-    "cit. in Boyadjieva, 2022": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md"
       ],
       "title": ""
     },

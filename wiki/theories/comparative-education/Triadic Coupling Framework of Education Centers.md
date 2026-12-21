@@ -8,7 +8,7 @@ aliases:
 summary: "从文明演进与全球史视角解释世界重要教育中心何以生成、演变及外溢的分析框架，将教育高地的兴替归因于知识合法性、制度承载与网络扩散三类要素在不同时代的重组与互动。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 28
+theory_related_count: 29
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -19,6 +19,7 @@ tags:
   - region/global
 related_concepts:
   - "[[Important World Education Center]]"
+  - "[[World-Class University]]"
   - "[[International Education Hubs]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Knowledge Legitimacy]]"
@@ -62,7 +63,7 @@ updated: 2026-12-21
 
 > [!theory-position] 理论定位
 > - **解释对象** [[Important World Education Center|世界重要教育中心]]在文明长时段中的生成条件、形态分化、兴衰更替及当代重构机制。
-> - **理论问题** 回应传统“世界一流大学”视角过于聚焦顶端机构、以及“[[International Education Hubs|国际教育枢纽]]”与“中心—边缘”理论难以完整解释整体教育体系能力及多元中心共构的局限。
+> - **理论问题** 回应传统“[[World-Class University|世界一流大学]]”视角过于聚焦顶端机构、以及“[[International Education Hubs|国际教育枢纽]]”与“中心—边缘”理论难以完整解释整体教育体系能力及多元中心共构的局限。
 > - **理论类型** 历史比较与政策[[Analytic Framework|分析框架]]。
 > - **知识位置** 位于比较教育学、全球高等教育治理与文明史研究的[[Comparative Education as a Cross-Sectional Area|交叉领域]]，与[[World-Systems Theory|世界体系理论]]及[[Center and Periphery in Higher Education|高等教育中心—边缘理论]]形成互补对话。
 

@@ -17,7 +17,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 21
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -34,8 +34,10 @@ related_concepts:
   - "[[Cooperative Education]]"
   - "[[International Education Hubs]]"
   - "[[Research Universities]]"
+  - "[[World-Class University]]"
   - "[[Internationalization at Home]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Strategic Scientists]]"
   - "[[Early-Career Researchers]]"
   - "[[Innovation Hub]]"
   - "[[Technology Transfer]]"
@@ -43,6 +45,7 @@ related_concepts:
   - "[[Sino-Foreign Cooperation in Running Schools]]"
   - "[[Industry Advisory Board]]"
   - "[[Paradigm]]"
+  - "[[Knowledge Spillover]]"
   - "[[International Schools]]"
   - "[[Entrepreneurial Ecosystem]]"
   - "[[Innovation Park]]"
@@ -61,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-12-13
+updated: 2026-12-21
 ---
 
 ---
@@ -75,10 +78,10 @@ updated: 2026-12-13
 ---
 
 > [!claim] 政策核心
-> 浙江大学海宁国际合作教育样板区采取“部省市共建、以高校为主体”的单核驱动型国际教育枢纽治理模式，依托浙江大学本土[[Research Universities|研究型大学]]学术底蕴，在单一物理校区搭建“1+N”世界一流大学合作网络，推行教学科研并重的[[Internationalization at Home|在地国际化]]培养与产教融合创新，为传统县域经济跨越式迈向[[Knowledge-Based Economy|知识经济]]提供体制机制示范。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 4, 8)]]
+> 浙江大学海宁国际合作教育样板区采取“部省市共建、以高校为主体”的单核驱动型国际教育枢纽治理模式，依托浙江大学本土[[Research Universities|研究型大学]]学术底蕴，在单一物理校区搭建“1+N”[[World-Class University|世界一流大学]]合作网络，推行教学科研并重的[[Internationalization at Home|在地国际化]]培养与产教融合创新，为传统县域经济跨越式迈向[[Knowledge-Based Economy|知识经济]]提供体制机制示范。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 4, 8)]]
 
 > [!policy-design] 政策设计
-> - **政策目标** 打造集聚全球顶尖科教资源的“学生枢纽”（在地国际化品牌“Study in Haining”）、引育国际战略科学家与[[Early-Career Researchers|青年学者]]的“人才枢纽”，以及打通技术孵化转化链条的“知识与[[Innovation Hub|创新枢纽]]”。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 4)]]
+> - **政策目标** 打造集聚全球顶尖科教资源的“学生枢纽”（在地国际化品牌“Study in Haining”）、引育国际[[Strategic Scientists|战略科学家]]与[[Early-Career Researchers|青年学者]]的“人才枢纽”，以及打通技术孵化转化链条的“知识与[[Innovation Hub|创新枢纽]]”。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 4)]]
 > - **适用对象** 浙江大学国际联合学院师生、入驻世界顶尖合作院校（爱丁堡大学、UIUC 等）、鹃湖国际科技城入驻科研机构及科技型企业。
 > - **政策工具** 部省市共建专项资金扶持、科研用地划拨、人才税收与安居特区政策、科研仪器免税进口通道、省部级重点实验室布局。
 > - **约束机制** 设立中短期定量考核与绩效评估机制，将学科评估指标、国际高层次人才引进规模、[[Technology Transfer|技术转移]]产值与产业孵化成效纳入部省联合监测体系。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 4, 5)]]
@@ -126,7 +129,7 @@ updated: 2026-12-13
 > [!stat-cards]- 核心数据
 > - **7.1** （平方公里） 紧邻国际校区规划建设的鹃湖国际科技城总占地面积。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 4)]]
 > - **2** （所） 校区首期建成的标杆性中外合作办学联合学院（ZJE 与 ZJUI）。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 4)]]
-> - **8** （个） 浙江大学多校区网络体系中海宁校区所依附的母体校区知识外溢节点数。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 4)]]
+> - **8** （个） 浙江大学多校区网络体系中海宁校区所依附的母体校区[[Knowledge Spillover|知识外溢]]节点数。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 4)]]
 
 ---
 

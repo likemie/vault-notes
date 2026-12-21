@@ -10,7 +10,7 @@ aliases:
 summary: "指将私营企业的市场逻辑、绩效问责、契约管理与成本中心核算移植到公共教育特别是高等教育机构中的治理范式，强调通过目标量化、审计文化与行政集权重构学术组织。"
 type: concept
 domain: "higher-education"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -22,6 +22,7 @@ tags:
   - region/global
 related_concepts:
   - "[[Neoliberalism]]"
+  - "[[Audit Cultures]]"
   - "[[Bureaucracy]]"
   - "[[Performance Indicators]]"
   - "[[Quasi-market]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -71,7 +72,7 @@ updated: 2026-12-18
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向公共教育机构内部权力结构向专业管理者与行政考核指标倾斜的组织控制逻辑。
-> - **用途** 帮助研究者透视高等教育市场化、学术劳工无产阶级化以及量化审计文化如何重塑大学的科研与教学实践。
+> - **用途** 帮助研究者透视高等教育市场化、学术劳工无产阶级化以及量化[[Audit Cultures|审计文化]]如何重塑大学的科研与教学实践。
 > - **边界** 不等于传统的韦伯式科层行政（[[Bureaucracy]]），也不等于一般意义上的学术质量评估；其核心特质在于以市场收益、外包竞争与目标产出替代传统的同行自主与专业声誉。
 
 > [!citation-card|notitle] 市场化规训与学术机构的新管理主义

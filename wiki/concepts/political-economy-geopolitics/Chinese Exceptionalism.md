@@ -6,7 +6,7 @@ aliases:
 summary: "探讨中国在历史文明传统、当代治理经验与大国崛起轨迹上自具独特性的政治与学术构想，涵盖基于天下体系的文明优越论与融合现代科学技术、发展模式与善意关照的实用主义例外论，兼具大国认同构建功能与地缘战略张力"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 26
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,11 +25,13 @@ related_concepts:
   - "[[American Exceptionalism]]"
   - "[[Typicality]]"
   - "[[Developmentalism]]"
+  - "[[Organizational Legitimacy]]"
   - "[[Study Abroad]]"
   - "[[Academic Freedom]]"
   - "[[Hard Power]]"
   - "[[STEM Education]]"
   - "[[Champ]]"
+  - "[[World-Class University]]"
   - "[[Innovation Hub]]"
   - "[[Discourse]]"
   - "[[Alienation]]"
@@ -51,7 +53,7 @@ related_persons:
 confidence: medium
 status: draft
 created: 2026-10-20
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 ---
@@ -71,7 +73,7 @@ updated: 2026-12-14
 
 > [!boundary]- 概念边界
 > - 不等于 [[American Exceptionalism|美国例外论]] — 后者通常以普世性天命昭彰、自由民主制度的唯一真理性和向外移植救世热情为核心；中国例外论则侧重自身历史文明连续性、道路[[Typicality|特殊性]]以及基于关系网络与和而不同的差序认同。
-> - 不等于 [[Developmentalism|发展主义]] — 发展主义聚焦纯粹经济增长指标与产业技术升级；中国例外论进一步将经济成就升华为制度合法性、文明范式更新与仁善形象的道德展示。
+> - 不等于 [[Developmentalism|发展主义]] — 发展主义聚焦纯粹经济增长指标与产业技术升级；中国例外论进一步将经济成就升华为[[Organizational Legitimacy|制度合法性]]、文明范式更新与仁善形象的道德展示。
 
 ---
 
@@ -118,7 +120,7 @@ updated: 2026-12-14
 > **制度载体与行动机制** 探讨大学系统如何在国家战略驱动下承担双重功能，一方面作为知识创新策源地展示科技与学术实力，另一方面作为[[Public Diplomacy|公共外交]]平台释放善意优惠。
 
 > [!claim] Pan and Lo (2018)
-> **世界一流大学作为例外论支点** 阐明中国大陆高校被国家赋予建设全球知识[[Innovation Hub|创新中心]]的战略任务，这一制度建设正是中国例外论寻求国际学术[[Discourse|话语]]权与大国地位认可的核心支柱。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 1045–1046)]]
+> **[[World-Class University|世界一流大学]]作为例外论支点** 阐明中国大陆高校被国家赋予建设全球知识[[Innovation Hub|创新中心]]的战略任务，这一制度建设正是中国例外论寻求国际学术[[Discourse|话语]]权与大国地位认可的核心支柱。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 1045–1046)]]
 
 > [!claim] [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025)]]
 > **善意展演诱发的特权张力** 指出高校在践行善意形象塑造时，过度依赖免学费、生活补贴、优越住宿与降低学业考核标准等超国民待遇，导致善意展演[[Alienation|异化]]为缺乏制度规范的特权供给，削弱了高等教育体系的实质学术信誉。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 1052–1053)]]

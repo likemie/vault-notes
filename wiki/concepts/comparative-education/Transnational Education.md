@@ -9,7 +9,7 @@ aliases:
 summary: "国际教育与比较教育学核心范畴，指学习者身处所在国，而所接受的课程教学、学业考核、学术文凭或教育机构主要来源于另一主权国家的跨境教育交付模式。作为第二代跨境教育形态，涵盖独立合作大学、联合学院与双学位项目，在当代进一步向第三代集群化国际教育枢纽演化。"
 type: concept
 domain: "comparative-education"
-related_count: 30
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,9 +33,11 @@ related_concepts:
   - "[[Nation Branding]]"
   - "[[Paradigm]]"
   - "[[International Education]]"
+  - "[[World-Class University]]"
   - "[[Internationalization at Home]]"
   - "[[Innovation Ecosystem]]"
   - "[[Student Mobility]]"
+  - "[[Important World Education Center]]"
   - "[[Epistemology]]"
 related_theories: []
 related_methods:
@@ -55,10 +57,11 @@ related_arguments:
   - "[[Argument_Qu_2024_IJED]]"
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Indrarajah_2026_NJCIE]]"
+  - "[[Argument_Ding_Gu_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -159,7 +162,7 @@ updated: 2026-12-20
 > > [!axis] 教育机会民主化 vs 新殖民主义知识掠夺
 > > 争论跨国教育究竟为全球南方学习者带来了优质[[International Education|国际教育]]资源，还是强化了西方知识霸权与学费抽吸。
 > >
-> > - **国际优质资源普及论（国际组织立场）** 强调 TNE 能以显著低于留学的成本，让发展中国家学生享受到世界一流大学的课程体系与前沿知识。
+> > - **国际优质资源普及论（国际组织立场）** 强调 TNE 能以显著低于留学的成本，让发展中国家学生享受到[[World-Class University|世界一流大学]]的课程体系与前沿知识。
 > > - **依附脱嵌论（批判比较学者立场）** 批评跨国教育输出往往忽视本土文化情境，通过兜售西方标准化模板掠夺当地教育市场，加剧国内阶层教育鸿沟。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 382, 395)]]
 
 > [!warning|limits] 适用局限

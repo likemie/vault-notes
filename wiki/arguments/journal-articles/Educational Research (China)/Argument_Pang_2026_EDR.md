@@ -25,6 +25,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[International Education Hubs]]"
   - "[[Innovation Hub]]"
+  - "[[World-Class University]]"
   - "[[Unit of Analysis]]"
   - "[[Student Mobility]]"
   - "[[Study Abroad]]"
@@ -94,7 +95,7 @@ title: "Argument_Pang_2026_EDR"
 argument_key: "Argument_Pang_2026_EDR"
 argument_display_title: "文明演进视角下世界重要教育中心的当代重构与中国路径"
 argument_kind: "journal-article"
-argument_related_count: 57
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -126,7 +127,7 @@ issuing_organization: ""
 > | **三元耦合分析框架**<br>[[Triadic Coupling Framework of Education Centers]] | 以[[Knowledge Legitimacy\|知识合法性]]、制度承载与网络扩散三类要素解释教育中心何以生成、跨时代重组并形成体系性、制度性与世界性三项结果表征。 |
 > | **中心—边缘理论**<br>[[Center and Periphery in Higher Education]] | 呈现全球高等教育中心国家、半边缘国家与边缘国家的等级结构及学术殖民、知识依附机制 (Altbach, 1981; Marginson, 2022)，作为迈向多中心共构的反思起点。 |
 > | **国际教育枢纽模型**<br>[[International Education Hubs]] | 区分学生枢纽、人才枢纽与知识—[[Innovation Hub\|创新枢纽]] (Knight, 2011, 2014)，用以区分空间集聚节点与完整国家教育体系的制度能力。 |
-> | **世界一流大学分析视角** | 强调高水平人才集聚、充足资源供给、有效治理与开放国际学术网络 (Altbach, 2003; Salmi, 2009)，用以厘清顶端高校节点与整体教育体系实力的界限。 |
+> | **[[World-Class University\|世界一流大学]]分析视角** | 强调高水平人才集聚、充足资源供给、有效治理与开放国际学术网络 (Altbach, 2003; Salmi, 2009)，用以厘清顶端高校节点与整体教育体系实力的界限。 |
 
 > [!warrant]- 理论如何支撑论证
 > 先划清世界重要教育中心与世界一流大学、国际教育枢纽、中心—边缘等级位置及历史教育高地的边界，再把[[Unit of Analysis|分析单元]]锚定在嵌入跨国文明与知识网络的现代国家教育体系上。由此建立的[[Triadic Coupling Framework of Education Centers|三元耦合分析框架]]统一了历史比较、当代诊断与战略设计三条线索：长时段历史检验三类要素在不同文明时代如何重组；当代趋势用研发支出、国际流动与多边公约追踪三项要素的条件变化；中国路径则对应知识、制度与网络三个层面提出系统举措。

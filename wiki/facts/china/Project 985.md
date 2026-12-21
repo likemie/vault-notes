@@ -11,9 +11,9 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 22
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "1998–2019"
 initiator_organization: "中华人民共和国教育部 / 财政部"
@@ -25,11 +25,13 @@ tags:
   - research-universities
   - world-class-universities
 related_concepts:
+  - "[[World-Class University]]"
   - "[[Research Universities]]"
   - "[[Competitiveness]]"
   - "[[Counterpart Funds]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Science and Technology Innovation Platform]]"
+  - "[[Strategic Scientists]]"
   - "[[Megascience Installations]]"
   - "[[Document]]"
   - "[[Study Abroad]]"
@@ -44,6 +46,7 @@ related_persons: []
 related_facts:
   - "[[Double First-Class Initiative]]"
   - "[[Ministry of Education of the People's Republic of China]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Project 211]]"
   - "[[Thousand Talents Program]]"
   - "[[Guangdong-Hong Kong-Macau Greater Bay Area]]"
@@ -59,7 +62,7 @@ updated: 2026-12-21
 ---
 
 > [!claim] 项目定位
-> 中国于 1998 年启动的世界一流大学建设重大工程。项目由教育部与财政部统筹推行，通过超常规的中央与地方共建资金倾斜，重点支持 39 所高水平[[Research Universities|研究型大学]]建设成为国际公认的高水平大学，直接服务国家高水平科技自立自强与全球学术[[Competitiveness|竞争力]]。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
+> 中国于 1998 年启动的[[World-Class University|世界一流大学]]建设重大工程。项目由教育部与财政部统筹推行，通过超常规的中央与地方共建资金倾斜，重点支持 39 所高水平[[Research Universities|研究型大学]]建设成为国际公认的高水平大学，直接服务国家高水平科技自立自强与全球学术[[Competitiveness|竞争力]]。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 1998 年 5 月在庆祝北京大学建校 100 周年大会上正式提出，1999 年起正式实施，历经一期、二期与三期重点建设，至 2019 年正式由教育部确认统筹纳入[[Double First-Class Initiative|双一流建设]]。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
@@ -75,7 +78,7 @@ updated: 2026-12-21
 > [!policy-design] 方案设计
 > - **项目目标** 重点支持若干所大学和一批重点学科进入世界一流水平或接近世界一流水平，建立健全与社会主义市场经济及高科技发展相适应的现代大学制度。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
 > - **覆盖对象** 办学实力处于全国领先地位的综合性与理工类重点大学，按层次分阶段推进建设。
-> - **干预措施** 实行巨额专项科研资助包，建设国家实验室与“985工程优势学科[[Science and Technology Innovation Platform|创新平台]]”，推行教师聘任聘用制与高层次人才年薪特区，深化研究生培养机制改革。
+> - **干预措施** 实行巨额专项科研资助包，建设[[Chinese National Laboratories|国家实验室]]与“985工程优势学科[[Science and Technology Innovation Platform|创新平台]]”，推行教师聘任聘用制与高层次人才年薪特区，深化研究生培养机制改革。
 > - **实施控制** 实行项目合同管理与建设期目标责任考核，教育部与财政部组织跨学科专家咨询委员会开展周期性绩效评估与财政专项审计。
 
 > [!citation-card] 985工程建设世界一流大学战略倡议
@@ -97,7 +100,7 @@ updated: 2026-12-21
 > - **中央领导与资助部门** 教育部、财政部统筹制定总体方案，分期核定专项财政预算并主导全周期绩效考核。
 > - **地方省市配套主体** 39 所高校所在省、自治区和直辖市人民政府，按共建协议足额配比地方财政资金，提供土地规划、科研成果转化与人才安居配套支持。
 > - **高水平研究型大学** 39 所项目高校，统筹推进校院两级管理体制改革，组建前沿交叉科学团队，设立高层次人才特区。
-> - **前沿科研领军学者** 海内外引进的战略科学家、长江学者、杰出青年基金获得者以及博士后科研梯队。
+> - **前沿科研领军学者** 海内外引进的[[Strategic Scientists|战略科学家]]、长江学者、杰出青年基金获得者以及博士后科研梯队。
 
 > [!pathways] 实施路径与管理
 > - **超常规集聚公共财政资源** 采取集中投入方式，重点高校年均获得数亿元至数十亿元专属专项资助，为购置前沿高精度科研仪器与建设[[Megascience Installations|大科学装置]]提供了坚实财力保障。

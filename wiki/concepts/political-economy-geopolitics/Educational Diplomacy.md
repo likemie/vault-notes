@@ -10,10 +10,10 @@ alias_reviewed:
 summary: "主权国家将高等教育体系、国际学生流动、海外分校与语言文化机构等教育资源体系化纳入对外政策与公共外交战略，旨在培育他国精英好感、形塑地缘规范认同与构建准外交纽带的权力投射机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 56
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 76
+related_level: 7
+related_stars: "💎💎⭐"
+related_color: "#ddd6fe"
 tags:
   - concept/geopolitics
   - theme/educational-diplomacy
@@ -35,6 +35,9 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Return on Investment]]"
   - "[[Early-Career Researchers]]"
+  - "[[Discourse]]"
+  - "[[Turnkey Project]]"
+  - "[[South-South Cooperation]]"
   - "[[Research Universities]]"
   - "[[Competitiveness]]"
   - "[[Alumnus Effect]]"
@@ -42,28 +45,39 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Paradigm]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[World-Class University]]"
   - "[[Champ]]"
   - "[[China Competence]]"
+  - "[[De-risking]]"
   - "[[Development Education]]"
   - "[[Academic Freedom]]"
+  - "[[Country Ownership]]"
   - "[[Scientific Mobility]]"
+  - "[[Variable]]"
+  - "[[Innovation Hub]]"
   - "[[STEM Education]]"
+  - "[[School Choice]]"
   - "[[Educational Assistance Modalities]]"
-  - "[[South-South Cooperation]]"
   - "[[Emergence]]"
-  - "[[Discourse]]"
   - "[[Hard Power]]"
   - "[[Educational Soft Power]]"
+  - "[[Research Security]]"
+  - "[[International Education]]"
+  - "[[Nationalism]]"
 related_facts:
   - "[[Confucius Institute]]"
   - "[[Xiamen University Malaysia]]"
+  - "[[Soochow University in Laos]]"
+  - "[[Bangkok Business School]]"
   - "[[Luban Workshop]]"
   - "[[Chinese-ASEAN Modern Craftsmanship Institute]]"
+  - "[[Forum on China-Africa Cooperation]]"
   - "[[Double First-Class Initiative]]"
   - "[[Fulbright Program]]"
   - "[[Study in China]]"
   - "[[Belt and Road Initiative]]"
-  - "[[Forum on China-Africa Cooperation]]"
+  - "[[EU]]"
+  - "[[ASEAN]]"
   - "[[Belt and Road Education Action Plan]]"
 related_arguments:
   - "[[Argument_Velasco_2022_CSJ]]"
@@ -73,19 +87,25 @@ related_arguments:
   - "[[Argument_Zhu_Yang_2023_HEP]]"
   - "[[Argument_Woo_2023_HEP]]"
   - "[[Argument_Yu_Xie_2025_JHE]]"
+  - "[[Argument_Chiu_2012_JCST]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
+  - "[[Fieldwork]]"
   - "[[Effect Size]]"
+  - "[[Case Study]]"
+  - "[[Elite Interview]]"
   - "[[Analytic Framework]]"
   - "[[Critical Discourse Analysis]]"
 related_persons:
   - "[[Rui Yang]]"
+  - "[[Bjørn H. Nordtveit]]"
+  - "[[Marcel Mauss]]"
   - "[[Joseph S. Nye Jr.]]"
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 ---
@@ -122,10 +142,10 @@ updated: 2026-12-14
 
 > [!feature] 核心要素与三大支柱
 > - **国际学生定向扩招与全额奖学金激励** 通过设立政府高额奖学金，重点吸纳地缘周边国家与共建战略区域优秀[[Early-Career Researchers|青年学者]]赴华深造，构建覆盖技术、管理与政治潜在精英的人才储备库。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 79–84)]]
-> - **高水平大学境外办学实体与联合学位项目** 依托国内高水平综合大学跨出国门建立独立海外分校（如[[Xiamen University Malaysia|厦门大学马来西亚分校]]、老挝苏州大学）或与在地大学联合共建二级学院（如泰国曼谷商学院），打造在地化的学术与文化传播实体桥头堡。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 84–85)]]
+> - **高水平大学境外办学实体与联合学位项目** 依托国内高水平综合大学跨出国门建立独立海外分校（如[[Xiamen University Malaysia|厦门大学马来西亚分校]]、[[Soochow University in Laos|老挝苏州大学]]）或与在地大学联合共建二级学院（如泰国[[Bangkok Business School|曼谷商学院]]），打造在地化的学术与文化传播实体桥头堡。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 84–85)]]
 > - **语言文化教学机构的深度嵌入与本土整合** 依托[[Confucius Institute|孔子学院]]等跨国中文教学与文化交流平台，同受纳国大学紧密合作，提供语言培训、资格认证与中国国情讲座，行使复合型的文化交流与公共沟通职能。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 85)]]
 > - **职业教育外交与跨国产教出海协同** 伴随跨国产能布局与基础设施互联互通，推动职业院校协同行业龙头企业出海，建立[[Luban Workshop|鲁班工坊]]、[[Chinese-ASEAN Modern Craftsmanship Institute|现代工匠学院]]与海外应用技术大学，为东道国定向输送急需的现场技术骨干，将教育合作直接转化为民间互信与经贸往来的纽带。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 287–289, 298–300)]]
-> - **双边教育援助与不附加政治条件外交话语（Non-conditional Assistance & Turnkey Projects）** 依托中非合作论坛等双边平台，将全额奖学金供给、高官技术短训、援建友好小学与高教联合实验室组合为交钥匙工程，以“不附加政治条件”与“尊重主权”的南南合作外交话语对冲西方依附性治理，但微观上面临受援国运维资金匮乏与本土劳动力整合不足的落地挑战。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 101–105)]]
+> - **双边教育援助与不附加政治条件外交[[Discourse|话语]]（Non-conditional Assistance & Turnkey Projects）** 依托[[Forum on China-Africa Cooperation|中非合作论坛]]等双边平台，将全额奖学金供给、高官技术短训、援建友好小学与高教联合实验室组合为[[Turnkey Project|交钥匙工程]]，以“不附加政治条件”与“尊重主权”的[[South-South Cooperation|南南合作]]外交话语对冲西方依附性治理，但微观上面临受援国运维资金匮乏与本土劳动力整合不足的落地挑战。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 101–105)]]
 > - **国内[[Research Universities|研究型大学]]世界一流[[Competitiveness|竞争力]]支撑** 依托国家级科研投入与重点学科建设计划（如“[[Double First-Class Initiative|双一流]]”工程），大幅提升科研产出与国际学术排名，为教育外交提供坚实的学术声誉依托。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 80–82)]]
 
 > [!logic-map]- 教育外交的三大支柱与时间传导链条
@@ -172,7 +192,7 @@ updated: 2026-12-14
 > **主权平等修辞与交钥匙项目落地张力** 考察非西方新兴大国如何通过不附加政治条件的交钥匙教育援助构建新型双边伙伴关系，以及该模式在受援国微观运转中的可持续性瓶颈。
 
 > [!claim] [[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]]
-> **不附加政治条件话语与微观运维断层** 马克·诺特维特（Mark Nordtveit）基于中国对喀麦隆教育援助的田野调查指出，中国教育外交以“不附加政治条件”和“满足受援国直接需求”为鲜明特征，通过提供全额留学生奖学金（2009 年 40 个名额，350 余人竞逐）、短期官员技术研修（年均 100–110 人）、设立孔子学院（2009 年底学员约 3000 人）以及援建 3 所交钥匙农村友好小学，迅速树立了务实高效的受援国外交声誉。然而，这种教育外交呈现明显的“重建设、轻运营”特征：中方承建移交后不参与学校日常管理与后续经费供给，导致受援国因财政匮乏无法为援建小学配备合格师资与教材桌椅；加之中资基建企业多从国内自带工程技术人员，留华归国毕业生难以在当地对口就业，表明缺乏本土内生运维协同的教育外交易在微观执行层面陷入可持续性脱节。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 101–105)]]
+> **不附加政治条件话语与微观运维断层** 马克·诺特维特（Mark [[Bjørn H. Nordtveit|Nordtveit]]）基于中国对喀麦隆教育援助的[[Fieldwork|田野调查]]指出，中国教育外交以“不附加政治条件”和“满足受援国直接需求”为鲜明特征，通过提供全额留学生奖学金（2009 年 40 个名额，350 余人竞逐）、短期官员技术研修（年均 100–110 人）、设立孔子学院（2009 年底学员约 3000 人）以及援建 3 所交钥匙农村友好小学，迅速树立了务实高效的受援国外交声誉。然而，这种教育外交呈现明显的“重建设、轻运营”特征：中方承建移交后不参与学校日常管理与后续经费供给，导致受援国因财政匮乏无法为援建小学配备合格师资与教材桌椅；加之中资基建企业多从国内自带工程技术人员，留华归国毕业生难以在当地对口就业，表明缺乏本土内生运维协同的教育外交易在微观执行层面陷入可持续性脱节。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 101–105)]]
 
 ---
 
@@ -187,11 +207,11 @@ updated: 2026-12-14
 ---
 
 > [!dev-timeline] 概念演变历程
-> - **冷战时期 — 意识形态阵营对抗工具** 美苏两大阵营通过富布赖特项目（[[Fulbright Program]]）与莫斯科卢蒙巴人民友谊大学，面向亚非拉独立国家争夺青年精英，确立了教育直接服务外交阵营的早期[[Paradigm|范式]]。
+> - **冷战时期 — 意识形态阵营对抗工具** 美苏两大阵营通过富布赖特项目（[[Fulbright Program]]）与[[Marcel Mauss|莫斯]]科卢蒙巴人民友谊大学，面向亚非拉独立国家争夺青年精英，确立了教育直接服务外交阵营的早期[[Paradigm|范式]]。
 > - **1990–2000年代 — 软实力框架收拢与[[Internationalization of Higher Education|高等教育国际化]]** [[Joseph S. Nye Jr.|约瑟夫·奈]]提出软实力理论后，学术界将留学生招募与大学国际化全面归入国家[[Public Diplomacy|公共外交]]范畴；西方国家逐步转向教育出口创汇与文化吸引并重的双轨模式。
-> - **2010年代 — 新兴大国战略嵌入与基础设施化** 中国发布《[[Study in China|留学中国计划]]》并推进“[[Belt and Road Initiative|一带一路]]”教育行动，教育外交从零散文化交流上升为涵盖奖学金供给、世界一流大学建设、孔子学院与境外独立分校建设的系统工程。[[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]] 深入剖析对非双边教育合作中奖学金、短训、孔院与援建小学的落地机制，指出交钥匙外交模式在微观可持续性上的关键短板。
+> - **2010年代 — 新兴大国战略嵌入与基础设施化** 中国发布《[[Study in China|留学中国计划]]》并推进“[[Belt and Road Initiative|一带一路]]”教育行动，教育外交从零散文化交流上升为涵盖奖学金供给、[[World-Class University|世界一流大学]]建设、孔子学院与境外独立分校建设的系统工程。[[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]] 深入剖析对非双边教育合作中奖学金、短训、孔院与援建小学的落地机制，指出交钥匙外交模式在微观可持续性上的关键短板。
 > - **2020年代至今 — 地缘政治回潮与转化困境反思** 国际环境复杂化与大国博弈加剧，促使学者深入考察教育外交的边界与阻力；[[Argument_Velasco_2022_CSJ|Velasco (2022)]] 确立了以东南亚为经验[[Champ|场域]]的三大支柱框架，系统论证了教育外交在遭遇领土争议与主权安全焦虑时的现实转化局限。
-> - **2026年 — 欧洲涉外能力培育的双重演进与安全转向** [[Argument_Luo_2026_IFDCK|Luo (2026)]] 考察德国十年来[[China Competence|中国能力]]政策，揭示第一阶段（2015–2019）教研部通过资助大学设立中国中心、短期交换学期与跨学科校友网络，具有鲜明的教育外交与双边互信培育属性；但随着欧盟将对华定位转向制度性对手，涉外能力建设的统筹权被外交部接管并全面转向科研去风险、出口合规与防御性安全审查，表明西方国家教育外交在面临大国地缘博弈时极易被安全化规训收拢。
+> - **2026年 — 欧洲涉外能力培育的双重演进与安全转向** [[Argument_Luo_2026_IFDCK|Luo (2026)]] 考察德国十年来[[China Competence|中国能力]]政策，揭示第一阶段（2015–2019）教研部通过资助大学设立中国中心、短期交换学期与跨学科校友网络，具有鲜明的教育外交与双边互信培育属性；但随着[[EU|欧盟]]将对华定位转向制度性对手，涉外能力建设的统筹权被外交部接管并全面转向[[De-risking|科研去风险]]、出口合规与防御性安全审查，表明西方国家教育外交在面临大国地缘博弈时极易被安全化规训收拢。
 
 ---
 
@@ -210,7 +230,7 @@ updated: 2026-12-14
 > > - **在地共建辩护** 指出合作遵循双方大学互利协议，为当地青年掌握专业语言工具与拓展跨国职业发展创造了不可替代的通道。
 >
 > > [!axis] 不干涉内政务实响应 vs 本土寻租与运维真空
-> > 围绕不附加政治条件的双边教育援助究竟是尊重受援国自主权的真诚合作，还是忽视治理监管、导致交钥匙项目闲置的权力修辞。
+> > 围绕不附加政治条件的双边教育援助究竟是尊重[[Country Ownership|受援国自主权]]的真诚合作，还是忽视治理监管、导致交钥匙项目闲置的权力修辞。
 > >
 > > - **南南外交自主论** 强调不预设良治与私有化门槛，尊重伙伴国自主需求并快速交付急需的教育基础设施与人力资源配额。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, p. 100)]]
 > > - **微观运维批判论（[[Argument_Nordtveit_2011_IJED|Nordtveit, 2011]]）** 指出缺乏透明问责与后续运维机制的教育外交容易导致学校建成交付后因师资与教材匮乏而闲置，且难以带动受援国基层就业。（pp. 104–105）
@@ -225,12 +245,12 @@ updated: 2026-12-14
 > [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Velasco_2022_CSJ\|Velasco (2022)]] | 2014–2018 年在华外国留学生与东盟赴华生源 | 官方统计数据追踪与教育外交分析 | 东南亚在华留学生规模、全国留学生总量 | 东南亚在华留学生由 2016 年约 7 万人增至 2018 年约 8 万人；全华留学生 2018 年达 49.2 万人 | — | 触发短期校友积极情感，为在地机构输送知华友华准外交精英（pp. 82–84） |
-> | [[Argument_Wang_Liang_Chen_2025_CES\|Wang et al. (2025)]] | 中国对东盟职业教育合作项目（截至 2024 年） | 政策文本与跨国合作案例分析 | 技能实训中心数、联合会成员规模 | 设立 10 余个鲁班工坊与技能创新中心；中国—东盟职教联合会汇聚 175 家跨国机构（中方 98 家、东盟 77 家） | — | 推动职业资格多边互认，将工艺标准嵌入东道国产业体系（pp. 293–295） |
-> | [[Argument_Zhu_Yang_2023_HEP\|Zhu and Yang (2023)]] | 2008–2018 年在华留学生统计及中柬高教项目知情人（40 人访谈） | 定性案例研究结合统计年鉴分析 | 理工科与语言生占比变迁 | 理工科（[[STEM Education\|STEM]]）留学生比例由 8.55%（2008）增至 16.69%（2018），语言进修生由 55.74% 降至 37.68% | — | 揭示南南教育外交中科技突破与高教声誉对留学生择校的拉动（pp. 640–645） |
-> | [[Argument_Nordtveit_2011_IJED\|Nordtveit (2011)]] | 喀麦隆对华双边教育合作与援建项目（1993–2009 年） | 质性单国度案例研究（31 位关键知情人访谈与现场考察） | 奖学金配额、短训规模、孔院注册及援建友好小学数 | 2009 年提供 40 个政府全额奖学金名额（350 余人竞逐）；年均培训 100–110 名技术人员与公务员；2009 年底孔院注册学员约 3000 人；援建 3 所农村友好小学；微生物联合项目培养 28 名硕博研究生 | — | 揭示以全额奖学金与交钥匙工程为核心的南南教育外交供给特征，以及微观运维脱节瓶颈（pp. 101–105） |
+> | [[Argument_Velasco_2022_CSJ\|Velasco (2022)]] | 2014–2018 年在华外国留学生与[[ASEAN\|东盟]]赴华生源 | 官方统计数据追踪与教育外交分析 | 东南亚在华留学生规模、全国留学生总量 | 东南亚在华留学生由 2016 年约 7 万人增至 2018 年约 8 万人；全华留学生 2018 年达 49.2 万人 | — | 触发短期校友积极情感，为在地机构输送知华友华准外交精英（pp. 82–84） |
+> | [[Argument_Wang_Liang_Chen_2025_CES\|Wang et al. (2025)]] | 中国对东盟职业教育合作项目（截至 2024 年） | 政策文本与跨国合作案例分析 | 技能实训中心数、联合会成员规模 | 设立 10 余个鲁班工坊与技能[[Innovation Hub\|创新中心]]；中国—东盟职教联合会汇聚 175 家跨国机构（中方 98 家、东盟 77 家） | — | 推动职业资格多边互认，将工艺标准嵌入东道国产业体系（pp. 293–295） |
+> | [[Argument_Zhu_Yang_2023_HEP\|Zhu and Yang (2023)]] | 2008–2018 年在华留学生统计及中柬高教项目知情人（40 人访谈） | 定性[[Case Study\|案例研究]]结合统计年鉴分析 | 理工科与语言生占比变迁 | 理工科（[[STEM Education\|STEM]]）留学生比例由 8.55%（2008）增至 16.69%（2018），语言进修生由 55.74% 降至 37.68% | — | 揭示南南教育外交中科技突破与高教声誉对留学生[[School Choice\|择校]]的拉动（pp. 640–645） |
+> | [[Argument_Nordtveit_2011_IJED\|Nordtveit (2011)]] | 喀麦隆对华双边教育合作与援建项目（1993–2009 年） | 质性单国度案例研究（31 位[[Elite Interview\|关键知情人访谈]]与现场考察） | 奖学金配额、短训规模、孔院注册及援建友好小学数 | 2009 年提供 40 个政府全额奖学金名额（350 余人竞逐）；年均培训 100–110 名技术人员与公务员；2009 年底孔院注册学员约 3000 人；援建 3 所农村友好小学；微生物联合项目培养 28 名硕博研究生 | — | 揭示以全额奖学金与交钥匙工程为核心的南南教育外交供给特征，以及微观运维脱节瓶颈（pp. 101–105） |
 > | [[Argument_Velasco_2022_CSJ\|Velasco (2022)]] | 全球软实力 30 强指数（Soft Power 30, 2019） | 综合跨国指数测度 | 全球综合排名及教育单项表现 | 中国综合排名位列全球第 27 位；教育单项指标位次下滑且民意好感度偏低 | — | 揭示巨额高教投入与国际民调好感之间存在的结构性转化落差（p. 78） |
 
 ---
@@ -261,5 +281,5 @@ updated: 2026-12-14
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 拓展教育外交视阈至职业教育领域，实证剖析中国对东盟职教合作在服务周边外交、对接跨国产能布局与提升制度性[[Discourse|话语]]权中的实践路径。
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 运用[[Critical Discourse Analysis|批判话语分析]]解构[[Belt and Road Education Action Plan|“一带一路”教育行动]]，揭示教育对外开放与奖学金输出背后的国家复兴战略意图与经济[[Hard Power|硬实力]]依附特征（pp. 679–694）。
 > - [[Argument_Yu_Xie_2025_JHE|余婧然和谢爱磊 (2025)]] — 梳理跨境高等教育中的地缘政治工具化现象，反思以国家利益为导向的[[Educational Soft Power|教育软实力]]竞赛，提倡超越国家中心主义的[[Knowledge Diplomacy|知识外交]]范式（pp. 10–12）。
-> - [[Argument_Luo_2026_IFDCK|Luo (2026)]] — 系统追踪德国十年涉华科教能力建设，揭示教育外交从早期的双边合作与认知培育向以科研安全、法律合规与去风险为主导的战略防卫属性转变。
-> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 考察加拿大联邦政府借助高等教育国际化在海外发展援助与国际文化关系中发挥外交软实力的实践，将其归入国际教育中的民族主义取向。
+> - [[Argument_Luo_2026_IFDCK|Luo (2026)]] — 系统追踪德国十年涉华科教能力建设，揭示教育外交从早期的双边合作与认知培育向以[[Research Security|科研安全]]、法律合规与去风险为主导的战略防卫属性转变。
+> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 考察加拿大联邦政府借助高等教育国际化在海外发展援助与国际文化关系中发挥外交软实力的实践，将其归入[[International Education|国际教育]]中的[[Nationalism|民族主义]]取向。

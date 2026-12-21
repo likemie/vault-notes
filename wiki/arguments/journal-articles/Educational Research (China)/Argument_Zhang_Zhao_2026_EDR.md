@@ -26,7 +26,7 @@ title: "Argument_Zhang_Zhao_2026_EDR"
 argument_key: "Argument_Zhang_Zhao_2026_EDR"
 argument_display_title: "高等教育如何塑造卓越学术人才——基于1901—2025年诺贝尔奖得主的动态异质性分析"
 argument_kind: "journal-article"
-argument_related_count: 32
+argument_related_count: 33
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Champ]]"
   - "[[Near-field Interdisciplinarity]]"
+  - "[[World-Class University]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
   - "[[Construct]]"
@@ -74,7 +75,7 @@ related_facts: []
 related_arguments: []
 status: draft
 created: 2026-11-04
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -98,7 +99,7 @@ updated: 2026-12-20
 > | **科学社会学与精英传承理论**<br>Zuckerman (1979) | 阐明诺贝尔奖得主作为科学界最高象征群体的学术社会化规律，分析科学共同体的分层结构、声誉积累与代际传承机制。 |
 > | **科学革命范式理论**<br>Kuhn (2012) | 解释科学从学徒到学者的规范习得过程，说明严谨范式训练与常规科学解谜对后续科学革命突破的前提性基础作用。 |
 > | **科学界优势积累与马太效应**<br>Merton (1968) | 提供检验导师声望转移假说的分析透镜，探讨名师头衔能否直接外溢为门生学术成就，或存在其他深层微观机制。 |
-> | **[[Center and Periphery in Higher Education\|学术中心与外围理论]]**<br>Altbach (1981) | 解释全球学术劳动力流动的空间聚集规律，阐释美、英、德等中心国家与世界一流大学作为智力枢纽的吸附机制。 |
+> | **[[Center and Periphery in Higher Education\|学术中心与外围理论]]**<br>Altbach (1981) | 解释全球学术劳动力流动的空间聚集规律，阐释美、英、德等中心国家与[[World-Class University\|世界一流大学]]作为智力枢纽的吸附机制。 |
 
 > [!warrant]- 理论如何支撑论证
 > 立足科学社会学对科学共同体制度化运行的考察视角，卓越学术人才的成长体现为个体在特定学术制度场域中接受规训、吸收范式并确立独立研究身份的过程。通过 Kuhn (2012) 的科学革命范式理论与 Zuckerman (1979) 的科学精英学术社会化框架，实证数据呈现了科研训练不可逾越的周期积累规律；结合 Altbach (1981) 的学术中心—外围理论与 Merton (1968) 的马太效应假设，学术流动与导师指导中的检验结果揭示了空间流动背后的学术嵌入机制与导师指导背后的文化濡染实质。

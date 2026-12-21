@@ -13,9 +13,9 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 38
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 41
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "中华人民共和国国务院; [[Ministry of Education of the People's Republic of China|中华人民共和国教育部]]; 中华人民共和国财政部; 中华人民共和国国家发展和改革委员会"
 tags:
@@ -26,6 +26,7 @@ tags:
   - soft-power
   - policy/national-strategy
 related_concepts:
+  - "[[World-Class University]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Mimesis]]"
   - "[[Original Innovation Capability]]"
@@ -59,6 +60,7 @@ related_facts:
   - "[[Project 211]]"
   - "[[Project 985]]"
   - "[[Thousand Talents Program]]"
+  - "[[State Key Laboratories]]"
   - "[[Guangdong-Hong Kong-Macau Greater Bay Area]]"
   - "[[National Natural Science Foundation of China]]"
   - "[[Belt and Road Initiative]]"
@@ -70,16 +72,17 @@ related_arguments:
   - "[[Argument_Qu_2024_IJED]]"
   - "[[Argument_Woo_2023_HEP]]"
   - "[[Argument_Zhu_Yang_2025_HE]]"
+  - "[[Argument_Zhao_Li_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
 
 > [!policy-context] 政策背景
-> - **发布时间 / 发布主体** 2015 年 10 月由中华人民共和国国务院正式印发《统筹推进世界一流大学和一流学科建设总体方案》；2017 年 9 月教育部、财政部、国家发展改革委联合公布首批建设高校及建设学科名单。
+> - **发布时间 / 发布主体** 2015 年 10 月由中华人民共和国国务院正式印发《统筹推进[[World-Class University|世界一流大学]]和一流学科建设总体方案》；2017 年 9 月教育部、财政部、国家发展改革委联合公布首批建设高校及建设学科名单。
 > - **适用地区 / 对象** 全国重点高等院校及其重点建设学科，首轮确定 42 所世界一流大学建设高校（A 类 36 所，B 类 6 所）与 95 所一流学科建设高校。
 > - **问题背景** 在全球[[Knowledge-Based Economy|知识经济]]与大国科技竞争背景下，中国亟须从技术引进与[[Mimesis|模仿]]转向具备自主前沿[[Original Innovation Capability|原始创新能力]]；高水平大学需要提升学术排位与国际[[Competitiveness|竞争力]]，服务国家创新驱动发展与对外大战略。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 80–81)]]
 > - **制度位置** 该政策是继 1993 年《中国教育改革和发展纲要》、1995 年“[[Project 211|211 工程]]”以及 1998 年“[[Project 985|985 工程]]”之后，中国高等教育领域规格最高、投入最集中的顶层制度重组。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
@@ -92,7 +95,7 @@ updated: 2026-12-20
 > [!policy-design] 政策设计
 > - **政策目标** 统筹推进世界一流大学和一流学科建设，规划在 2020 年若干大学和一批学科进入世界一流行列；到 2030 年更多大学和学科进入世界一流行列，若干大学进入世界一流大学前列；到 2050 年一流大学和一流学科数量和实力进入世界前列。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
 > - **适用对象** 具有良好办学基础、突出学术产出和重大国家战略契合度的中央与地方高水平院校及其代表性优势学科。
-> - **政策工具** 中央财政专项引导资金倾斜、博士硕士学位授权点优先配置、重大人才工程支持（如[[Thousand Talents Program|千人计划]]引才）、国家重点实验室与[[Megascience Installations|大科学装置]]配套布局。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
+> - **政策工具** 中央财政专项引导资金倾斜、博士硕士学位授权点优先配置、重大人才工程支持（如[[Thousand Talents Program|千人计划]]引才）、[[State Key Laboratories|国家重点实验室]]与[[Megascience Installations|大科学装置]]配套布局。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 80)]]
 > - **约束机制** 实行五年一个周期的动态遴选与期末综合评价，破除以往“985/211”建设中高校身份终身制壁垒，根据学科建设实效实行动态进退调整。
 
 > [!citation-card] 大学服务国家外交大战略使命

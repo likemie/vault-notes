@@ -8,7 +8,7 @@ aliases:
 summary: "指依托现代信息通信技术开展纯线上或混合式高等教育教学、跨国学位授予与课程特许经营的高等教育机构形态，它打破了实体校园的地理边界，但同时也引发了学术商品化、文凭去脉络化以及大学公共民主职能流失的深刻危机。"
 type: concept
 domain: "higher-education"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Online Education]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[World-Class University]]"
   - "[[Analytical Stance]]"
   - "[[Multiculturalism]]"
 related_theories:
@@ -59,7 +60,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 ---
@@ -150,7 +151,7 @@ updated: 2026-12-14
 ---
 
 > [!tension] 核心张力
-> - **教育民主化拥护立场（技术乐观主义）** 认为虚拟大学降低了高等教育获取的物理与经济门槛，使得偏远地区和边缘群体能够以低成本获得世界一流大学的优质知识，极大推进了全球教育机会均等化。
+> - **教育民主化拥护立场（技术乐观主义）** 认为虚拟大学降低了高等教育获取的物理与经济门槛，使得偏远地区和边缘群体能够以低成本获得[[World-Class University|世界一流大学]]的优质知识，极大推进了全球教育机会均等化。
 > - **新殖民主义[[Analytical Stance|批判立场]]（批判政治经济学）** 抨击虚拟大学是数字时代的新型文化帝国主义；它以标准化、工业化的知识快餐压抑本土[[Multiculturalism|多元文化]]，架空了国家对教育内容的公共监管，使全球南方国家沦为中心国家教育资本的消费附庸。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 112)]]
 
 > [!warning] 适用局限

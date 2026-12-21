@@ -6,7 +6,7 @@ aliases:
 summary: "高等教育系统在办学宗旨、教学、科研与治理中整合跨国维度的制度化过程，经历从二战后发展主义、新自由主义市场化到大国再国家化安全规训、外向型多边地缘网络重塑与第三代跨境教育枢纽集聚的历史演进。"
 type: concept
 domain: "higher-education"
-related_count: 66
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Educational Diplomacy]]"
   - "[[Alumnus Effect]]"
   - "[[Regionness]]"
+  - "[[World-Class University]]"
   - "[[Regional Innovation System]]"
   - "[[Multi-University]]"
   - "[[Academic Freedom]]"
@@ -89,6 +90,7 @@ related_arguments:
   - "[[Argument_Velasco_2022_CSJ]]"
   - "[[Argument_Marginson_2025_ECNUROE]]"
   - "[[Argument_Liu_2025_IndHE]]"
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
 confidence: high
 status: active
 created: '2026-05-10'
@@ -191,7 +193,7 @@ updated: 2026-12-21
 > **在地国际化与教育枢纽空间演进** 探讨高等教育国际化如何从单一的人员跨境流动，演进为在本土学习环境中深度整合国际化课程（在地国际化），并依托特定政策特区建设跨境教育枢纽，实现全球智力资源的空间集聚与回流替代。
 
 > [!claim] [[Argument_Qu_2024_IJED|Qu and Dai (2024)]]
-> **高教国际化三代演化与三大本土路径** 屈丽娟与代玉文指出，跨境高等教育经历了学术人员流动（第一代）、项目与机构跨境流动（第二代）至教育枢纽战略集聚（第三代）的历时演进。在承接全球化与应对留学生外流背景下，中国高教国际化走出三项协同推进的本土化路径：一是出国留学与国际生招揽双向流动（2020 年位列全球第四大留学目的国）；二是立足本土环境推动课程与跨文化维度的系统整合（在地国际化）；三是在长三角、[[Guangdong-Hong Kong-Macau Greater Bay Area|粤港澳大湾区]]与海南自贸港规划建设跨境教育枢纽，通过体制机制创新集聚世界一流大学，将国际化从零散的办学合作提升为嵌入[[Regional Innovation System|区域创新体系]]的战略生态。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2–3, 9–10)]]
+> **高教国际化三代演化与三大本土路径** 屈丽娟与代玉文指出，跨境高等教育经历了学术人员流动（第一代）、项目与机构跨境流动（第二代）至教育枢纽战略集聚（第三代）的历时演进。在承接全球化与应对留学生外流背景下，中国高教国际化走出三项协同推进的本土化路径：一是出国留学与国际生招揽双向流动（2020 年位列全球第四大留学目的国）；二是立足本土环境推动课程与跨文化维度的系统整合（在地国际化）；三是在长三角、[[Guangdong-Hong Kong-Macau Greater Bay Area|粤港澳大湾区]]与海南自贸港规划建设跨境教育枢纽，通过体制机制创新集聚[[World-Class University|世界一流大学]]，将国际化从零散的办学合作提升为嵌入[[Regional Innovation System|区域创新体系]]的战略生态。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2–3, 9–10)]]
 
 ---
 

@@ -6,7 +6,7 @@ aliases:
 summary: "教师在复杂、非线性的教学情境中整合研究证据、伦理标准、教育学原则与实践经验做出决策的核心专业能力，是 EIP 多源整合的枢纽与抵御技术官僚主义去专业化的关键防线。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 135
+related_count: 136
 related_level: 13
 related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Governing by Numbers]]"
   - "[[Deprofessionalisation]]"
   - "[[Discourse]]"
+  - "[[Audit Cultures]]"
   - "[[Performance Pay]]"
   - "[[Cognitive Deskilling]]"
   - "[[Visible Learning]]"
@@ -161,7 +162,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-05-03
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -273,7 +274,7 @@ updated: 2026-12-18
 > **制度环境与去专业化危机** 揭示绩效主义、数字审计、商业洗白与自动化算法对教师专业判断空间的系统性剥夺。
 
 > [!claim] [[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]]; [[Argument_Biesta_2010_SPE\|Biesta (2010)]]
-> **[[Governing by Numbers\|数字治理]]与去专业化异化** 新自由主义政策盛行[[Governing by Numbers\|数字治理]]，通过诸如 [[Education Endowment Foundation\|EEF]] 工具包等扁平化排行榜向学校推销单一有效性[[Discourse|话语]]。这种审计文化挤压了关于教育根本目的（To What Ends）的价值探讨，迫使教师沦为依照标准化清单执行技术传递的操作工人，造成教师群体的去专业化（De-professionalisation）。政策评估与学校改进必须警惕排行榜的破坏性决策，捍卫教师的专业自主能动性。[[Argument_Wrigley_2018_BERJ\|(Wrigley, 2018, pp. 4, 14, 16)]]
+> **[[Governing by Numbers\|数字治理]]与去专业化异化** 新自由主义政策盛行[[Governing by Numbers\|数字治理]]，通过诸如 [[Education Endowment Foundation\|EEF]] 工具包等扁平化排行榜向学校推销单一有效性[[Discourse|话语]]。这种[[Audit Cultures|审计文化]]挤压了关于教育根本目的（To What Ends）的价值探讨，迫使教师沦为依照标准化清单执行技术传递的操作工人，造成教师群体的去专业化（De-professionalisation）。政策评估与学校改进必须警惕排行榜的破坏性决策，捍卫教师的专业自主能动性。[[Argument_Wrigley_2018_BERJ\|(Wrigley, 2018, pp. 4, 14, 16)]]
 
 > [!claim] [[Argument_Snook_2009_NZJES|Snook et al. (2009)]]; [[The Scott Report]]
 > **[[Performance Pay|绩效工资]]零和博弈对教师专业互信与审议生态的瓦解** 政策制定者常利用宏观统计数字推卸公共责任，断章取义截取元分析中“校内教师最重要”的论断，强推以量化考试成绩为依据的[[Performance Pay|绩效工资]]。[[Ivan Snook|斯努克]]等学者指出，绩效工资基于外部金钱刺激与零和排位博弈，使教师沦为争夺有限奖金池的竞争对手，从制度上惩罚了暴露教学困惑、分享创新经验与坦诚试错的可能，彻底毒化了支撑教师行使专业判断的同行互信文化。早在 1986 年新西兰议会《[[The Scott Report|斯科特报告]]》就已严密论证开发客观衡量教师表现的工具极其复杂漫长，在缺乏科学工具的背景下草率推行考核不仅无法提升质量，反而会剥夺教师专业裁量权并诱发严重的防御性教学与应试异化。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 103–104)]]

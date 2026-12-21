@@ -7,7 +7,7 @@ aliases:
 summary: "以企业管理与市场竞争逻辑重塑公共部门的治理范式，强调绩效指标、产出控制、性价比核算、供给竞争与服务外包；经合组织等借“良治”话语将教育治理从目的辩论置换为投入产出效率与比较绩效远处掌舵，在带来微观成本控制的同时导致公共部门去技能化与创新治理的青蛙视角。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 110
+related_count: 111
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -59,6 +59,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Output-Oriented Governance]]"
   - "[[Grand Challenges]]"
+  - "[[Audit Cultures]]"
   - "[[Academic Achievement]]"
   - "[[Institutional Hybridity]]"
   - "[[Class Size]]"
@@ -137,7 +138,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -281,7 +282,7 @@ updated: 2026-12-18
 > | **高等教育市场化与分层** | 财政紧缩迫使大学加速企业化运营与国际生源商品化，强化资源马太效应 | 高等教育治理、科研评价与[[Transnational Education\|跨国教育]]市场 | Rizvi; Schulze-Cleven et al.; Amos |
 > | **[[Output-Oriented Governance\|循证治理]]与证据异化** | 借循证实践与性价比核算推行分权表象下的集中规训与逆向证据生产 | 教师教育准入资质、核心框架与宏观政策合法化 | Helgetun & Menter |
 > | **公共动态能力剥离与青蛙视角** | 咨询外包导致组织去技能化，微观成本考核扼杀长期高风险探索与系统学习 | 国家科技创新战略、公共部门组织能力与[[Grand Challenges\|重大挑战]]治理 | [[Argument_Kattel_Mazzucato_2018_ICC\|Kattel and Mazzucato (2018)]]; [[Argument_Mazzucato_2018_ICC\|Mazzucato (2018)]] |
-> | **制度分化与评估国家悖论** | 揭示英美市场代理化（Next Steps）与大陆网络间接操纵的制度边界，剖析事后质量评估潜在的事后隐性集权风险 | 比较公共行政、欧洲高等教育治理范式转型与审计文化反思 | [[Argument_Kickert_1995_Governance\|Kickert (1995)]] |
+> | **制度分化与评估国家悖论** | 揭示英美市场代理化（Next Steps）与大陆网络间接操纵的制度边界，剖析事后质量评估潜在的事后隐性集权风险 | 比较公共行政、欧洲高等教育治理范式转型与[[Audit Cultures\|审计文化]]反思 | [[Argument_Kickert_1995_Governance\|Kickert (1995)]] |
 > | **良治修辞与比较绩效远处掌舵** | 借“良治”中立修辞遮蔽意识形态转向，将教育治理从目的探讨置换为投入产出效率与跨国指标远处掌舵 | 超国家组织教育政策协调、全球基准对标与问责重构 | [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy\|Rizvi and Lingard (2009, pp. 447–448)]]; OECD (1995) |
 
 ---

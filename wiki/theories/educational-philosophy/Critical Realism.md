@@ -5,7 +5,7 @@ aliases:
 summary: "罗伊·巴斯卡（Roy Bhaskar）创立的科学哲学与社会科学方法论框架。主张实在界、实际界与经验界的分层本体论，将因果关系确立为开放系统中潜在因果机制的激活或阻断；在教育研究与政策分析中，既用于解构循证教育与随机对照试验的均值黑箱，又通过“解释性批判”穿透表层修辞、揭示教育作为大国地缘博弈与意识形态推进工具的深层因果机制。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 63
+theory_related_count: 64
 theory_related_level: 6
 theory_related_stars: "💎💎"
 theory_related_color: "#fef3c7"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Output-Oriented Governance]]"
   - "[[Return on Investment]]"
   - "[[Neoliberalism]]"
+  - "[[Audit Cultures]]"
 related_theories:
   - "[[Realist Evaluation]]"
 related_methods:
@@ -89,7 +90,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-08
+updated: 2026-12-21
 ---
 
 ---
@@ -218,5 +219,5 @@ updated: 2026-12-08
 > - [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] — 运用批判实在论三层[[Ontology|本体论]]系统解构英国[[Evidence-Based Education|循证教育]]（EBE）的方法论偏误，深入剖析[[Teaching Assistant|教学助理]]与补习干预的机制失真。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 依托批判实在论科学哲学框架，剖析 [[EEF Teaching and Learning Toolkit|EEF Toolkit]] 的去情境化科学观，以体育参与案例展示[[Realist Evaluation|实在论评估]]对均值黑箱的穿透效能。
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 将批判实在论“[[Explanatory Critique|解释性批判]]”与[[Critical Discourse Analysis|批判话语分析]]结合，开创跨国教育政策[[Discourse Analysis|话语分析]]框架，解构表层互利修辞背后的地缘[[Hard Power|硬实力]]配套机制与现代化[[Grand Theory|宏大叙事]]。
-> - [[Evidence-Based Education]] — 批判实在论为反思循证教育的医学化狂热与[[Neoliberalism|新自由主义]]审计文化提供了本体论基石。
+> - [[Evidence-Based Education]] — 批判实在论为反思循证教育的医学化狂热与[[Neoliberalism|新自由主义]][[Audit Cultures|审计文化]]提供了本体论基石。
 > - [[Randomised Controlled Trials]] — 批判实在论深入辨析了封闭实验环境与社会开放系统之间的本体论鸿沟，指明随机试验在解释机制层面的内在限度。

@@ -9,7 +9,7 @@ aliases:
 summary: "Lyotard 提出的输入输出效率原则与 Ball 发展的教育治理规训技术，要求社会系统与教育主体不断优化表现并以高度可见的方式生产合规证明，在微观上导致专业道德空心化与表演性危机，在宏观治理中促成证据的象征性公关与仪式化虚饰。"
 type: concept
 domain: "comparative-education"
-related_count: 52
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Floating Signifier]]"
   - "[[Operationalization]]"
   - "[[Space of Flows]]"
+  - "[[Audit Cultures]]"
   - "[[Professional Judgment]]"
   - "[[Evidence-Based Education]]"
   - "[[Evidence-Based Teaching]]"
@@ -81,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-09
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -152,7 +153,7 @@ updated: 2026-12-17
 
 ---
 
-> [!concept-proposition] 命题二｜绩效审计文化迫使教师生产合规证明并诱发专业道德空心化与自我撕裂
+> [!concept-proposition] 命题二｜绩效[[Audit Cultures|审计文化]]迫使教师生产合规证明并诱发专业道德空心化与自我撕裂
 > **劳动规训与专业灵魂侵蚀** 探讨自上而下的绩效性管理如何通过多重评价凝视重塑教师专业认同，导致教育实践退化为对达标证据的虚构。
 
 > [!claim] Ball (2003)

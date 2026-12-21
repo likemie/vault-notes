@@ -9,7 +9,7 @@ aliases:
 summary: "阿特巴赫开创的高等教育政治社会学与比较教育学理论，揭示全球知识生产与大学体系存在结构性的中心—边缘层级；极少数核心国家的研究型大学垄断着科学前沿范式、资源与学术声誉，主导着全球学术流动与人才深层嵌入。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 23
+theory_related_count: 24
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Research Question]]"
   - "[[Emergence]]"
+  - "[[World-Class University]]"
   - "[[Original Innovation Capability]]"
   - "[[Important World Education Center]]"
   - "[[Knowledge Legitimacy]]"
@@ -112,7 +113,7 @@ updated: 2026-12-21
 ---
 
 > [!theory-use] 框架入口
-> - **[[Research Question|研究问题]]** 适合解释全球学术人才流动格局、跨国科学合作不平等、顶尖创新人才[[Emergence|涌现]]环境以及世界一流大学建设路径。
+> - **[[Research Question|研究问题]]** 适合解释全球学术人才流动格局、跨国科学合作不平等、顶尖创新人才[[Emergence|涌现]]环境以及[[World-Class University|世界一流大学]]建设路径。
 > - **分析对象与单位** 民族国家高等教育体系、跨国大学联盟、特定科研机构或科学学者群体。
 > - **需要的材料** 跨国科学家履历数据、引文计量网络、留学生流动统计与科研经费拨款分布。
 > - **解释目标** 识别不同国家与高校在全球学术层级中的结构性位置，评估人才政策的制度成效。

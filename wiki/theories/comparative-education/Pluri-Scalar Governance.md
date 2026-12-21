@@ -9,10 +9,10 @@ aliases:
 summary: "罗伯逊、博纳尔与戴尔开创的教育全球化批判性空间治理分析框架，通过治理标度、治理实体与治理活动三维矩阵，解构全球化与跨国经贸规则下国家教育主权的再领土化与公共性重组；瓦夫鲁斯与巴特利特将其拓展为连接地方微观与跨国结构的垂直案例研究方法论。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 47
-theory_related_level: 4
-theory_related_stars: "💎⭐"
-theory_related_color: "#fce7f3"
+theory_related_count: 58
+theory_related_level: 5
+theory_related_stars: "💎⭐⭐"
+theory_related_color: "#ffedd5"
 tags:
   - theory/governance
   - comparative-education
@@ -28,23 +28,28 @@ related_concepts:
   - "[[Methodological Nationalism]]"
   - "[[Rescaling]]"
   - "[[International Education]]"
+  - "[[Policy Brokerage]]"
+  - "[[Multilateral Development Bank]]"
   - "[[Nationalism]]"
+  - "[[Champ]]"
+  - "[[Policy Translation]]"
   - "[[International Branch Campus]]"
   - "[[Higher Education Access]]"
   - "[[Neoliberalism]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Competitiveness]]"
+  - "[[World-Class University]]"
   - "[[Transnational Education]]"
   - "[[Space of Flows]]"
   - "[[Test Production]]"
   - "[[Research Question]]"
   - "[[Charter Schools]]"
-  - "[[Champ]]"
   - "[[Discourse]]"
   - "[[Paradigm]]"
   - "[[Grandes Ecoles]]"
   - "[[Mimesis]]"
   - "[[Theoretical Standpoint]]"
+  - "[[Educational Space]]"
   - "[[Public-Private Partnership]]"
 related_theories:
   - "[[Educational Governance Framework]]"
@@ -53,11 +58,16 @@ related_theories:
   - "[[Dependency Theory]]"
 related_methods:
   - "[[Analytic Framework]]"
+  - "[[Vertical Case Study]]"
+  - "[[Qualitative Research]]"
+  - "[[Case Study]]"
   - "[[Ethnography]]"
 related_instruments: []
 related_persons:
   - "[[Bob Jessop]]"
   - "[[Roger Dale]]"
+  - "[[Frances Vavrus]]"
+  - "[[Lesley Bartlett]]"
   - "[[Susan L. Robertson]]"
   - "[[Robert Arnove]]"
 related_facts:
@@ -69,6 +79,7 @@ related_facts:
   - "[[Regulations on Chinese-Foreign Cooperation in Running Schools]]"
   - "[[OECD]]"
   - "[[World Bank]]"
+  - "[[International Monetary Fund]]"
 related_arguments:
   - "[[Argument_Arnove_2009_WorldSystems]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
@@ -77,7 +88,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-29
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
@@ -86,7 +97,7 @@ updated: 2026-12-07
 > - **解释对象** 全球化时代教育公共领域在空间维度、权力主体与制度功能上的跨国重组机制，尤其是跨国服务贸易规则（如[[World Trade Organization|世贸组织]]《[[GATS and Trade in Education Services|服务贸易总协定]]》）以及跨国营利性教育服务财团对传统民族[[State Educational Sovereignty|国家教育权]]力的渗透与再领土化（Re-territorialization）过程。[[Argument_Arnove_2009_WorldSystems|(Robertson, Bonal, & Dale, 2002, cited in Arnove, 2009, pp. 110–111)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 343–344)]]
 > - **理论问题** 传统比较教育学长期将[[Unit of Analysis|分析单位]]锚定于民族国家容器，预设[[Policy Borrowing|政策借用]]（[[Policy Borrowing]]）为主权国家间单向、双边的[[Institutional Mimesis|制度模仿]]；多标度治理框架旨在打破这一[[Methodological Nationalism|方法论民族主义]]假定，揭示超国家经贸规制、多国私营教育财团（如 [[GEMS Education|GEMS]]、[[Nord Anglia Education|诺德安达]]）与次国家行动者如何交织构成纵向穿透疆界的多标度网络，重组公共教育的治理权威。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 344)]]
 > - **理论类型** 空间[[Educational Governance Framework|治理分析框架]]（Spatial Governance [[Analytic Framework]]）、批判政治经济学解释理论。
-> - **知识位置** 植根于地理政治经济学的空间转向（Spatial Turn）与批判比较教育学，汲取了[[Bob Jessop|鲍勃·杰索普]]（Bob Jessop）的国家空间再标度化理论（[[Rescaling]] of the State）、[[Roger Dale|罗杰·戴尔]]（Roger Dale）的[[Globally Structured Agenda for Education|全球结构化教育议程]]（Globally Structured Agenda for Education, GSAE）以及瓦夫鲁斯与巴特利特（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）的垂直案例多尺度比较方法。
+> - **知识位置** 植根于地理政治经济学的空间转向（Spatial Turn）与批判比较教育学，汲取了[[Bob Jessop|鲍勃·杰索普]]（Bob Jessop）的国家空间再标度化理论（[[Rescaling]] of the State）、[[Roger Dale|罗杰·戴尔]]（Roger Dale）的[[Globally Structured Agenda for Education|全球结构化教育议程]]（Globally Structured Agenda for Education, GSAE）以及[[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）的垂直案例多尺度比较方法。
 
 > [!claim] 核心判断
 > 教育治理是由空间标度（超国家/国家/次国家）、治理实体（国家/市场/社区/家庭）与治理活动（筹资/产权/提供/规制）交织构成的动态多标度网络；以跨国经贸协定、跨国测评机构与商业教育财团为代表的力量在穿透传统国家教育主权的同时，促使民族国家在多标度空间中进行战略性权力重构与再领土化。[[Argument_Arnove_2009_WorldSystems|(Robertson et al., 2002; Arnove, 2009, pp. 110–111)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 344)]]
@@ -102,7 +113,7 @@ updated: 2026-12-07
 > [!dev-timeline] 理论演变与扩展
 > - **1999年 — [[Globally Structured Agenda for Education|全球结构化议程]]提出** 罗杰·戴尔（Dale, 1999）提出全球结构化教育议程（GSAE），确立全球化通过强加、协调与渗透等非传统机制影响国家政策，奠定了超越国家容器的治理问题域。
 > - **2002年 — 三维多标度治理框架成型** 罗伯逊、博纳尔与戴尔（Robertson, Bonal, & Dale, 2002）系统确立三维多标度治理模型，提出 WTO 正在构建一个“消除边境壁垒的假想全球教育系统”，引起[[International Education|国际教育]]学界广泛反响。
-> - **2006年 — 比较教育垂直案例研究的多尺度贯通** [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 推进多标度治理在比较教育质性研究中的方法论转化，提出“垂直案例研究”（Vertical Case Study），将地方微观行动、民族国家政策中介与多边发展银行（MDBs）宏观跨国网络置于同一垂直分析轴线，打破方法论民族主义与封闭地理边界假设。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97)]]
+> - **2006年 — 比较教育[[Vertical Case Study|垂直案例研究]]的多尺度贯通** [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 推进多标度治理在比较教育[[Qualitative Research|质性研究]]中的方法论转化，提出“垂直[[Case Study|案例研究]]”（Vertical Case Study），将地方微观行动、民族国家[[Policy Brokerage|政策中介]]与[[Multilateral Development Bank|多边发展银行]]（MDBs）宏观跨国网络置于同一垂直分析轴线，打破方法论[[Nationalism|民族主义]]与封闭地理边界假设。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97)]]
 > - **2007–2009年 — [[Robert Arnove|阿诺夫]]的世界体系整合与非对称权力批判** [[Robert Arnove|罗伯特·阿诺夫]]（Robert F. Arnove, 2009）将多标度治理模型系统吸纳进[[World-Systems Theory|世界体系分析]]中，揭示超国家多标度规则在核心大国与边缘脆弱经济体之间造成的非对称战略空间鸿沟。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
 > - **2021年 — 跨国测评与后民族国家治理图景** [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] 将多标度治理用于解构 [[PISA]] 跨国测评网络，揭示超国家组织、跨国商业机构与地方学区共同交织的后民族国家治理图景，批判方法论[[Nationalism|民族主义]]的国家容器预设。（pp. 438–439, 480）
 
@@ -118,7 +129,7 @@ updated: 2026-12-07
 > | 标度政治（Politics of Scale） | 动力机制 | 行动者与利益集团通过跨越、重新定标或锁定特定空间标度以争夺治理合法性与规避监管的策略博弈。 |
 > | 再领土化（Re-territorialization） | 空间过程 | 超国家规则打破原有主权边界（去领土化）后，在多标度网络中重新界定资本准入、监管管辖与权力边界的过程。 |
 > | 非对称主权空间 | 批判构件 | 揭示核心大国与边缘依附小国在面对超国家规则渗透时所具有的极不平等的政策自主权与议价空间。 |
-> | 垂直标度轴线（Vertical Scalar Axis） | 方法论构件 | 连接微观田野场域、国家政策转译与超国家多边治理力量的纵向比较分析路径。 |
+> | 垂直标度轴线（Vertical Scalar Axis） | 方法论构件 | 连接微观田野[[Champ\|场域]]、国家[[Policy Translation\|政策转译]]与超国家多边治理力量的纵向比较分析路径。 |
 
 ---
 
@@ -132,7 +143,7 @@ updated: 2026-12-07
 > 多标度治理框架明确拒绝简单的国家退场论或主权终结论。民族国家在[[Neoliberalism|新自由主义]]全球化与[[Knowledge-Based Economy|知识经济]]竞争压力下，为提升本国经济与科技的跨国[[Competitiveness|竞争力]]，主动申请加入 WTO 等超国家机构并签署多边协定。国家通过多标度机制将原本封闭的内部体系推向全球，利用外部国际标准驱动国内公共部门改革，实现了国家统治逻辑与资本积累目标在新空间标度上的战略性再领土化。[[Argument_Arnove_2009_WorldSystems|(Robertson et al., 2002; Arnove, 2009, p. 111)]]
 
 > [!example|notitle]
-> 中国在 2001 年加入世界贸易组织时，教育服务贸易被列入具体承诺清单。中央政府主动利用世贸多边规则出台《[[Regulations on Chinese-Foreign Cooperation in Running Schools|中外合作办学条例]]》，积极引进世界一流大学优质科研教学资源，同时将境外资本严格限制在非义务教育阶段，使多标度规则直接服务于国家科技自立与高等教育现代化战略。
+> 中国在 2001 年加入世界贸易组织时，教育服务贸易被列入具体承诺清单。中央政府主动利用世贸多边规则出台《[[Regulations on Chinese-Foreign Cooperation in Running Schools|中外合作办学条例]]》，积极引进[[World-Class University|世界一流大学]]优质科研教学资源，同时将境外资本严格限制在非义务教育阶段，使多标度规则直接服务于国家科技自立与高等教育现代化战略。
 
 > [!theory-proposition] 命题三｜超国家多标度规则加剧了中心大国与边缘依附小国之间的非对称自主权鸿沟
 > 尽管多标度治理机制在名义上是由平等成员国签署的国际多边条约，但其在现实运作中深度固化了世界体系的中心-边缘等级分工。具有庞大经济体量、成熟产业结构与强大国内市场的中心大国（如美、英、法、德或新兴大国中国），拥有充足的战略政策工具与谈判回旋余地，能够趋利避害；体量弱小、财政脆弱且缺乏出口可贸易服务的边缘国家，在超国家多标度规则面前容易丧失抵御跨国资本冲击与宏观调控本土教育体系的能力。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 111)]]
@@ -150,7 +161,7 @@ updated: 2026-12-07
 > 比较教育中的多尺度治理不仅是宏观政治经济学的结构分类，更是指导微观实地质性探究的方法论透镜。传统研究预设民族国家为孤立容器，将比较窄化为横向国别对照。在多尺度治理视阈下，微观地方场域（如村落与学校）深嵌于跨国结构调整、多边发展银行借贷与国家中介政策的垂直权力网络中；唯有构建贯通微观行动、国家政策与全球治理网络的垂直案例研究，方能揭示官方修辞与实地实践之间的脱节机制。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97)]]
 
 > [!example|notitle]
-> 在坦桑尼亚乞力马扎罗地区中等教育研究中，[[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 将村落学校置于多尺度关联之中，通过追踪世界银行与国际货币基金组织的结构调整贷款条件、坦桑尼亚中央政府的教育成本分摊政策，以及地方家庭在学费上涨与青年就业凋敝下的生存决策，在单一案例内部立体呈现了全球治理网络穿透地方日常生活的完整多尺度链条。
+> 在坦桑尼亚乞力马扎罗地区中等教育研究中，[[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 将村落学校置于多尺度关联之中，通过追踪[[World Bank|世界银行]]与[[International Monetary Fund|国际货币基金组织]]的结构调整贷款条件、坦桑尼亚中央政府的教育成本分摊政策，以及地方家庭在学费上涨与青年就业凋敝下的生存决策，在单一案例内部立体呈现了全球治理网络穿透地方日常生活的完整多尺度链条。
 
 > [!mechanism-map]- 多标度教育治理运作机制图
 > ```mermaid
@@ -179,7 +190,7 @@ updated: 2026-12-07
 > [!theory-use] 框架入口
 > - **[[Research Question|研究问题]]** 适合解释跨国经贸协定、国际多边机构贷款、跨国测评或外资连锁办学如何重塑特定国家与地区的教育公共政策格局；分析微观地方教育实践如何受到多尺度治理权力的穿透与制约。
 > - **分析对象与单位** 空间标度网络、各级政府部门、营利与非营利办学机构、具体的办学与监管活动、微观学校与社区田野场域。
-> - **需要的材料** [[World Trade Organization|WTO]]/[[GATS and Trade in Education Services|GATS]] 谈判记录与国家减让表、区域贸易协定教育条款、多边发展银行借贷条件清单、国家教育部涉外办学法规、学区与学校层面的办学合同、地方深度田野访谈与民族志记录。
+> - **需要的材料** [[World Trade Organization|WTO]]/[[GATS and Trade in Education Services|GATS]] 谈判记录与国家减让表、区域贸易协定教育条款、多边发展银行借贷条件清单、国家教育部涉外办学法规、学区与学校层面的办学合同、地方深度田野访谈与[[Ethnography|民族志]]记录。
 > - **解释目标** 厘清教育权力和公共性在“标度 × 实体 × 活动”三维空间中的转移轨迹，评估[[State Educational Sovereignty|国家教育主权]]的重构深度，揭示跨尺度权力网络穿透地方日常实践的具体因果机制。
 
 > [!theory-framework] 多标度教育治理三维立体分析矩阵（Robertson, Bonal, & Dale, 2002; [[Argument_Arnove_2009_WorldSystems|Arnove, 2009]]; [[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）
@@ -239,6 +250,6 @@ updated: 2026-12-07
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Arnove_2009_WorldSystems|Arnove (2009)]] — 结合[[World-Systems Theory|世界体系分析]]与全球化研究，系统阐述罗伯逊等人的多标度教育治理三维模型，深刻揭示 [[World Trade Organization|WTO]]/[[GATS and Trade in Education Services|GATS]] 规制下大国策略性融入与边缘小国调控权流失的非对称格局。
-> - [[Argument_Beech_2009_GlobalGarden|Beech (2009b, pp. 343–344)]] — 论证全球教育空间向多标量网络的演进，剖析跨国教育集团与[[Public-Private Partnership|公私伙伴关系]]对传统双边借用的超越。
+> - [[Argument_Beech_2009_GlobalGarden|Beech (2009b, pp. 343–344)]] — 论证全球[[Educational Space|教育空间]]向多标量网络的演进，剖析跨国教育集团与[[Public-Private Partnership|公私伙伴关系]]对传统双边借用的超越。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 运用多标度治理模型解构 PISA 测评网络，阐明超国家组织、跨国商业机构与地方学区交织的后民族国家治理现实。（pp. 438–439, 480）
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 将多尺度治理框架转化为比较教育中的垂直案例研究方法，在贯通微观社区、国家政策与跨国多边银行的分析中打破方法论民族主义的国家容器预设。

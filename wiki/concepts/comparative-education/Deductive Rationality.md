@@ -7,7 +7,7 @@ aliases:
 summary: "Cowen（2005）提出的概念，指学术管理话语中的压缩政策指令与控制话语，通过量化绩效衡量重新定义大学与合法知识"
 type: concept
 domain: "comparative-education"
-related_count: 17
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ tags:
 related_concepts:
   - "[[Discourse]]"
   - "[[Alienation]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[Knowledge Production]]"
   - "[[New Public Management]]"
   - "[[Academicity]]"
@@ -25,6 +26,7 @@ related_concepts:
   - "[[Disciplina and Doctrina]]"
   - "[[Lifelong Learning]]"
   - "[[Performance Indicators]]"
+  - "[[World-Class University]]"
   - "[[Reflexivity]]"
   - "[[Academic Freedom]]"
   - "[[Politics of Knowledge]]"
@@ -39,7 +41,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-06
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -49,7 +51,7 @@ updated: 2026-12-17
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 管理主义话语中被高度压缩、不容争辩的行政指令集，剔除复杂学术脉络与地方历史，直接下达量化指标命令。
-> - **用途** 作为[[Critical Theory|批判理论]]分析工具，横向解构当代大学管理主义的行政绩效枷锁，揭示学术界微观政治对知识合法性的垄断。
+> - **用途** 作为[[Critical Theory|批判理论]]分析工具，横向解构当代大学管理主义的行政绩效枷锁，揭示学术界微观政治对[[Knowledge Legitimacy|知识合法性]]的垄断。
 > - **边界** 区别于一般大学行政管理，演绎理性特指带有排他性与压迫性、直接干预并定义合法[[Knowledge Production|知识生产]]的意识形态化管理话语。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 332)]]
 
 > [!boundary]- 概念边界
@@ -77,7 +79,7 @@ updated: 2026-12-17
 > **管理主义控制机制** 这类命题围绕大学微观政治如何借压缩口号重塑知识生产标准展开。
 
 > [!claim] [[Robert Cowen|Cowen, R.]]
-> **即时影响与排名指令对学术性的腐蚀** 大学系统强迫学术工作产出即时实用效果（例如英格兰部分大学要求博士生在摘要前附带影响声明），同时推行建设世界一流大学的量化指标体系。这类管理主义指令将教授与教师纳入精密的指标导向绩效考核，使大学依附于经济逻辑并企业化，系统性挤压需要长期深耕的抽象理论研究与[[Reflexivity|反思性]]批判空间。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 332)]]
+> **即时影响与排名指令对学术性的腐蚀** 大学系统强迫学术工作产出即时实用效果（例如英格兰部分大学要求博士生在摘要前附带影响声明），同时推行建设[[World-Class University|世界一流大学]]的量化指标体系。这类管理主义指令将教授与教师纳入精密的指标导向绩效考核，使大学依附于经济逻辑并企业化，系统性挤压需要长期深耕的抽象理论研究与[[Reflexivity|反思性]]批判空间。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 332)]]
 
 > [!claim] [[Robert Cowen|Cowen, R.]]
 > **应用创收反哺纯学术的制度悖论** 比较教育通过资助项目、政策咨询、畅销教材与招收国际学生赚取资金，客观上维持了自由且具批判性的理论研究；但这种以应用养学术的路径将学者锁入大学微观政治的绩效枷锁，使学科在资源竞争中逐步丧失自主权。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 332)]]

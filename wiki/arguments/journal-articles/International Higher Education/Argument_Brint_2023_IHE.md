@@ -28,6 +28,7 @@ related_concepts:
   - "[[Use-Inspired Basic Research]]"
   - "[[Geopolitics]]"
   - "[[Competitiveness]]"
+  - "[[World-Class University]]"
   - "[[Big Science]]"
 related_theories:
   - "[[Critical Geopolitics]]"
@@ -53,14 +54,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-05
-updated: 2026-12-15
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Brint_2023_IHE"
 argument_key: "Argument_Brint_2023_IHE"
 argument_display_title: "The US “CHIPS and Science” Act launches industrial policy as counter to China"
 argument_kind: "journal-article"
-argument_related_count: 21
+argument_related_count: 22
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -252,7 +253,7 @@ issuing_organization: ""
 > [!tension-table] 中国科技发展模式的核心优势与面临的现实挑战
 > | 考察维度 | 体制动员优势与发展亮点 | 面临的潜在治理难题与制度制约 |
 > |---|---|---|
-> | **经费投入与大学建设** | 政府对基础前沿科学与世界一流大学保持长期稳定的财政投资。 | 政治主导的发展模式中可能伴随的行政效率损失与资源浪费风险。 |
+> | **经费投入与大学建设** | 政府对基础前沿科学与[[World-Class University\|世界一流大学]]保持长期稳定的财政投资。 | 政治主导的发展模式中可能伴随的行政效率损失与资源浪费风险。 |
 > | **地方政府考核动员** | 各省市之间形成良性竞争机制，竞相落实并力争超额完成中央科技目标。 | 科研人员需要耗费较多精力穿梭协调复杂的行政关系与人际网络。 |
 > | **产业与社会资本响应** | 风险投资机构与创业资本能够快速响应国家科技战略方向。 | 思想表达环境对科学家深层原创力与科学突破性想象的潜在制约。 |
 > | **理工人才蓄水池储备** | 全国选拔性考试与家庭期待形成合力，**中国高校 [[STEM Education\|STEM]] 毕业生年产出规模达到美国的四倍**；政策引才有效吸引留学生回流。 | 顶尖科学大师的自主培养与更宽松学术生态的构建仍需长远探索。 |

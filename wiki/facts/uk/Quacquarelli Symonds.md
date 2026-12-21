@@ -10,9 +10,9 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 23
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: private-company
 headquarters: "London, United Kingdom"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Global Universities Rankings]]"
   - "[[Document]]"
   - "[[Soft Power]]"
+  - "[[Scientific Method]]"
   - "[[Public-Private Partnership]]"
   - "[[Educational Privatisation]]"
   - "[[Datascape]]"
@@ -44,15 +45,18 @@ related_facts:
   - "[[Times Higher Education World University Rankings]]"
   - "[[Scopus]]"
   - "[[Department for Education]]"
+  - "[[International Rankings Expert Group]]"
   - "[[Academic Ranking of World Universities]]"
 related_arguments:
   - "[[Argument_Boyadjieva_2022_Springer]]"
   - "[[Argument_Hardy_2023_CE]]"
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
+  - "[[Argument_Marginson_2014_EJE]]"
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 confidence: high
 status: draft
 created: 2026-12-12
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -72,7 +76,7 @@ updated: 2026-12-20
 > - **1990 — 创立与国际学生指南起步** 努齐奥·夸夸雷利创建企业，成为沃顿商学院最早获得校内办公空间的私营创业项目之一，起步产品为国际学生求职与升学指南。
 > - **2004 — 联合推出首版世界大学排行** 与《泰晤士高等教育增刊》（Times Higher Education Supplement，THES）联合发布首版世界大学排行榜（THES-QS World [[Global Universities Rankings|University Rankings]]），赋予学术同行声誉调查高达 50% 的加权比重，开创了声誉[[Questionnaire|问卷调查]]与客观[[Document|文献]]计量结合的全球排行模型（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 131]]）。
 > - **2009 — 独立运作世界大学排名体系** 与《泰晤士高等教育》正式分道扬镳，双方分别依托汤森路透等不同合作数据路径独立发布各自品牌的全球大学榜单（[[Times Higher Education World University Rankings]]）。此前自 2008 年起，*U.S. News and World Report* 曾直接采用 THE-QS 数据推出全球最佳大学排名。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013, p. 48)]]
-> - **2010s–至今 — 深度嵌入高教统计与政府国际招生决策** 除持续发布结合爱思唯尔 [[Scopus]] 引文数据的全球大学排名外（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 138]]），其掌握的年度国际学生调查数据（该项目最初由日本私营教育集团三井物产创立）更被[[Department for Education|英国教育部]]纳入数据驱动国际招生决策模型之中（[[Argument_Hardy_2023_CE|Hardy et al., 2023, p. 6]]）。
+> - **2010s–至今 — 深度嵌入高教统计与政府国际招生决策** 除持续发布结合爱思唯尔 [[Scopus]] 引文数据的全球大学排名外（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 138]]），其掌握的年度国际学生调查数据（该项目最初由日本私营教育集团三井物产创立）更被[[Department for Education|英国教育部]]纳入数据驱动国际招生决策模型之中（[[Argument_Hardy_2023_CE|Hardy et al., 2023, p. 6]]）。2013 年 5 月 15 日，[[International Rankings Expert Group|国际排名专家组]]（IREG）正式认证 QS 全球排名 [[Argument_Marginson_2014_EJE|(Marginson, 2014)]]。
 
 ---
 
@@ -110,6 +114,11 @@ updated: 2026-12-20
 > > 围绕政府教育部门采用私营数据企业编制的国际生调查推进决策是否削弱公立高教独立性展开讨论。
 > >
 > > - **批评视角** 指出当政府教育部门依赖商业机构编制的国际生调查数据推进数据驱动决策时，商业盈利逻辑与政治影响力借公私合作机制深入影响公立高等教育的办学重心。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 6, 12)]]
+>
+> > [!axis] 方法论透明度与商业星级评估争议
+> > 围绕 QS 调查权重、计算不透明性以及衍生收费认证服务的社会科学批评。
+> >
+> > - **社会[[Scientific Method|科学方法]]论批评** 调查占总分 50%，回收率、抽样单元与雇主来源均不透明，少数数据与高校协商确定；低相关多指标叠加调查随机变动易制造“虚假波动”，若调整权重则名次剧变（Gladwell, 2011）。此外，QS 向高校收取据报 15,000 至 20,000 美元的费用开展星级评估营销，并曾两次以法律诉讼威胁刊登批评文章的出版物 [[Argument_Marginson_2014_EJE|(Marginson, 2014)]]。
 
 ---
 
@@ -133,3 +142,4 @@ updated: 2026-12-20
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 揭示英国教育部在数据驱动招生决策中对该公司年度国际学生调查的依赖，剖析商业数据机构在公立高教基础设施中的角色（pp. 6, 12）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 援引其大学排行榜为例警示一维数值排序对教育系统复杂关联的遮蔽效应（p. 13）。
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 拆解 2006 与 2009 年 THE-QS 六项指标权重（含 40% 学术同行评议与 10% 雇主评价、40% 计量与师生比、10% 国际化指标），指出其前 200 强独有的 62 所高校集中于欧洲与亚太新兴枢纽，并记录 2008 年起 *U.S. News* 采用该数据的事实（pp. 48–49, 51, 55）。
+> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 从八项社会科学准则批判 QS 的 50% 主观调查权重、任意加权与不透明性，揭示其“虚假波动”机制及收费星级评估的商业营销属性。

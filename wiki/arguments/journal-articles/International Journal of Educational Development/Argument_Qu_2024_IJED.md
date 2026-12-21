@@ -50,6 +50,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Top-Notch Innovative Talent]]"
   - "[[Normal School]]"
+  - "[[World-Class University]]"
   - "[[Pilot Scale Platform]]"
   - "[[Regional Innovation System]]"
 related_theories:
@@ -90,7 +91,7 @@ title: "Argument_Qu_2024_IJED"
 argument_key: "Argument_Qu_2024_IJED"
 argument_display_title: "Education hubs in a globalized world: The emergence of China"
 argument_kind: "journal-article"
-argument_related_count: 53
+argument_related_count: 54
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -368,7 +369,7 @@ issuing_organization: ""
 
 > [!pathways] 产学政协同驱动区域经济转型的实施路径
 > - **地方战略与高教规划深度融合** 各教育枢纽均超越单纯的校内教学事务，紧密融入地方政府产业政策、土地空间重构与科技创新中长期规划。
-> - **前沿技术联合攻关与成果就地转化** 依托世界一流大学前沿学科，联合区域龙头科技企业共建联合实验室、[[Pilot Scale Platform|中试基地]]与概念验证中心，打通基础研究向产业应用的转化通道。
+> - **前沿技术联合攻关与成果就地转化** 依托[[World-Class University|世界一流大学]]前沿学科，联合区域龙头科技企业共建联合实验室、[[Pilot Scale Platform|中试基地]]与概念验证中心，打通基础研究向产业应用的转化通道。
 > - **紧缺创新人才定制化培育与输送** 针对长三角先进制造与生物医药、大湾区高新信息与现代服务、海南自贸港国际商贸与热带农医，实施订单式高技能与国际化研发人才定向引育。
 
 > [!row-contrast] 中国三大国际教育枢纽综合特征与比较矩阵

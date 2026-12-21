@@ -9,7 +9,7 @@ title: "Argument_Wrigley_2018_BERJ"
 argument_key: "Argument_Wrigley_2018_BERJ"
 argument_display_title: "The power of 'evidence': Reliable science or a set of blunt tools? British Educational Research Journal, 44(3), 359–376"
 argument_kind: "journal-article"
-argument_related_count: 56
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Deprofessionalisation]]"
   - "[[Empiricism]]"
+  - "[[Audit Cultures]]"
   - "[[Value Neutrality]]"
   - "[[Ontology]]"
   - "[[Bildung]]"
@@ -95,7 +96,7 @@ part_of: ""
 related_instruments: []
 status: draft
 created: 2026-05-01
-updated: 2026-12-18
+updated: 2026-12-21
 year: 2018
 doi: 10.1002/berj.3338
 citation_aliases:
@@ -109,7 +110,7 @@ citation_aliases:
 > 3. [[Evidence-Based Education\|证据本位教育]]（Evidence-Based Education, EBE）的统计修辞如何与[[Neoliberalism|新自由主义]]政策框架合谋，进而导致一线教师的[[Deprofessionalisation|去专业化]]？
 
 > [!claim] 核心主张
-> 教育中的“证据本位”运动在技术上通过统计聚合层层剥离情境，哲学上基于休谟粗糙的[[Empiricism\|经验论]]抹杀因果机制与人类能动性（Agency），其本质是新自由主义审计文化的体现，旨在用 [[Value Neutrality\|价值中立]]（VALUE Neutrality）的科学修辞将教育的价值与政治问题转化为纯粹的效率传递技术。
+> 教育中的“证据本位”运动在技术上通过统计聚合层层剥离情境，哲学上基于休谟粗糙的[[Empiricism\|经验论]]抹杀因果机制与人类能动性（Agency），其本质是[[Audit Cultures|新自由主义审计文化]]的体现，旨在用 [[Value Neutrality\|价值中立]]（VALUE Neutrality）的科学修辞将教育的价值与政治问题转化为纯粹的效率传递技术。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 证据本位教学（Evidence-Based Teaching）的方法论核心，尤其是作为其金标准的 [[Randomised Controlled Trials\|RCT]]、[[Meta-analysis\|元分析]]以及 [[Meta-meta-analysis\|元-元分析]]。

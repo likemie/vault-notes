@@ -12,7 +12,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -53,6 +53,7 @@ related_facts:
   - "[[Web of Science]]"
   - "[[Scopus]]"
   - "[[Crossref]]"
+  - "[[CWTS Leiden Ranking]]"
 related_arguments:
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Hao_2026_Nature]]"
@@ -97,7 +98,7 @@ updated: 2026-12-21
 > [!dev-timeline] 项目推进历程
 > - **2021 — 应急立项与架构设计期** 微软宣布将于年底关停 MAG 后，OurResearch 获得阿卡迪亚基金会 450 万美元资助，以 MAG 数据架构为蓝本设计新一代全开放替代架构。
 > - **2022 — OpenAlex 正式发布与生态扩展** 平台全面对公开放，无缝承接来自全球原 MAG 用户的量化分析工作流，实现篇级引文网络与学者消歧实体的动态每日更新。
-> - **2023–2024 — 全球负责任科研评估与大学排名采纳** 荷兰莱顿大学[[Science and Technology Studies|科学技术研究]]中心（CWTS）宣布莱顿大学排名（Leiden Ranking）推出基于 OpenAlex 数据的完全开放版本；法国高等教育与科研部宣布国家级资助支持 OpenAlex；索邦大学宣布停订 Web of Science 全面转向 OpenAlex，标志着[[Open Science|开放科学]]基础设施进入主流体制化应用阶段。
+> - **2023–2024 — 全球负责任科研评估与大学排名采纳** 荷兰莱顿大学[[Science and Technology Studies|科学技术研究]]中心（CWTS）宣布[[CWTS Leiden Ranking|莱顿大学排名]]（Leiden Ranking）推出基于 OpenAlex 数据的完全开放版本；法国高等教育与科研部宣布国家级资助支持 OpenAlex；索邦大学宣布停订 Web of Science 全面转向 OpenAlex，标志着[[Open Science|开放科学]]基础设施进入主流体制化应用阶段。
 > - **2026 — 支撑千万级大规模科学学计算与人工智能影响度量（[[Argument_Hao_2026_Nature|Hao et al., 2026]]）** 郝琦（Qi Hao）等依托 OpenAlex 抽取自然科学六大门类 4,130 万篇全量论著与 538 万名学者，结合大模型微调分类器与高维语义嵌入，量化证实了人工智能工具重塑[[Scientific Productivity|学术生产力]]与收窄集体知识边界的宏观规律，确立了其作为全球千万级大规模科学学计算的核心基座地位。
 
 ---

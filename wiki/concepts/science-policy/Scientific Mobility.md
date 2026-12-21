@@ -9,7 +9,7 @@ aliases:
 summary: "指科研人员在不同国家、区域或学术机构之间的地理与聘任迁移；科学学实证检验揭示跨国流动学者的引文优势主要源于优秀学者获得流动机会的事前选择性偏差，且跨校流动普遍遵循同等声望阶梯；在控制个体科研能力后，机构排位的升降并未对学者后续研究影响力产生系统性增减，证实是学者造就机构而非机构造就学者（Fortunato et al., 2018）。"
 type: concept
 domain: "science-policy"
-related_count: 34
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Champ]]"
   - "[[Heterogeneity]]"
+  - "[[World-Class University]]"
   - "[[Big Science]]"
   - "[[Scientific Hegemony]]"
   - "[[Top-Notch Innovative Talent]]"
@@ -59,6 +60,7 @@ related_arguments:
   - "[[Argument_Qu_2024_IJED]]"
   - "[[Argument_Zhang_Zhao_2026_EDR]]"
   - "[[Argument_VonDerHeyden_Heinze_2025_PLOSONE]]"
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
 confidence: high
 status: active
 created: 2026-11-03
@@ -137,7 +139,7 @@ updated: 2026-12-21
 > **阶段窗口与中心[[Champ|场域]]嵌入** 这类命题探讨学术流动的塑造力如何随受教育阶段演变，以及物理空间迁移是否必然转化为学术成长动能。
 
 > [!claim] [[Argument_Zhang_Zhao_2026_EDR|张娟和赵祥辉 (2026)]]
-> **研究生阶段中心场域高质量嵌入的决定性** 对 1901—2025 年 757 位诺贝尔奖得主受教育历程的动态[[Heterogeneity|异质性]]分析表明，学术流动的塑造力在于能否在研究生等科研训练关键阶段进入全球学术中心并实现高质量嵌入，超越单纯物理空间位移的表面经历；跨校流动绝大多数集中于研究生阶段（硕士 20.48%、博士 73.95%），且世界一流大学在流动网络中占据核心枢纽。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 33–34)]]
+> **研究生阶段中心场域高质量嵌入的决定性** 对 1901—2025 年 757 位诺贝尔奖得主受教育历程的动态[[Heterogeneity|异质性]]分析表明，学术流动的塑造力在于能否在研究生等科研训练关键阶段进入全球学术中心并实现高质量嵌入，超越单纯物理空间位移的表面经历；跨校流动绝大多数集中于研究生阶段（硕士 20.48%、博士 73.95%），且[[World-Class University|世界一流大学]]在流动网络中占据核心枢纽。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 33–34)]]
 
 ---
 

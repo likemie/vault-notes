@@ -11,10 +11,10 @@ aliases:
 summary: "将神经科学发现应用于教育实践的跨学科领域，主张以大脑学习机制为依据解释并约束教学设计；在发展中面临跨层次转化的垂直问题，并因生物简化主义、历史优生学阴影与商业捕获风险而受到教育社会学批判。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - educational-philosophy
   - neuroscience
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Scientific Explanation]]"
   - "[[Instructional Design]]"
+  - "[[Situated Knowledges]]"
   - "[[Incommensurability]]"
   - "[[Document]]"
   - "[[Learning Styles]]"
@@ -55,12 +56,13 @@ related_facts:
   - "[[Strong Beginnings Report]]"
 related_arguments:
   - "[[Argument_Wu_Peng_2025_RED]]"
+  - "[[Argument_Hattie_2016_npjSL]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Skourdoumbis_2024_AER]]"
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -71,10 +73,10 @@ updated: 2026-12-15
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 试图通过[[Functional Magnetic Resonance Imaging|功能性磁共振成像]]（functional Magnetic Resonance Imaging，fMRI）、头皮[[Electroencephalography|脑电图]]（Electroencephalography，EEG）、正电子发射断层扫描（Positron Emission Tomography，[[Punctuated Equilibrium Theory|PET]]）与经颅磁刺激（Transcranial Magnetic Stimulation，TMS）等神经影像技术结合认知心理学实验，将脑部生理活动映射为人类学习行为。
 > - **用途** 为已知的教育现象和学习规律提供微观神经机制解释（概念性转化），并约束违背认知规律的[[Instructional Design|教学设计]]。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
-> - **边界** 神经科学可以“为教育提供关键信息”，但仅构成理解学习的局部视角，仍需结合社会、文化和制度维度加以理解（OECD, 2007, p. 21）。过度强调单一生理机制而屏蔽社会文化因素，会导致教育治理滑向生物简化主义甚至政策滥用。
+> - **边界** 神经科学可以“为教育提供关键信息”，但仅构成理解学习的[[Situated Knowledges|局部视角]]，仍需结合社会、文化和制度维度加以理解（OECD, 2007, p. 21）。过度强调单一生理机制而屏蔽社会文化因素，会导致教育治理滑向生物简化主义甚至政策滥用。
 
 > [!boundary]- 科学边界与警戒
-> - **跨层转化的垂直问题** 微观脑机制与宏观课堂教学之间存在生物学复杂性层级鸿沟与库恩意义上的[[Incommensurability|不可通约性]]；[[Systematic Review|系统综述]]显示教育神经科学[[Document|文献]]中三分之二属于概念性转化，尚未出现从神经科学直接推导教育学的规范性转化（Hattie & Donoghue, 2016, as cited in [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅, 2025]]）。
+> - **跨层转化的垂直问题** 微观脑机制与宏观课堂教学之间存在生物学复杂性层级鸿沟与库恩意义上的[[Incommensurability|不可通约性]]；[[Systematic Review|系统综述]]显示教育神经科学[[Document|文献]]中三分之二属于概念性转化，尚未出现从神经科学直接推导教育学的规范性转化（[[Argument_Hattie_2016_npjSL|Hattie & Donoghue, 2016]], as cited in [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅, 2025]]）。
 > - **防范生物简化主义** 神经科学不能取代社会学与教育学，跨越心理学层级直接开出教学处方极易催生[[Learning Styles|学习风格]]测试、大脑训练神话等伪科学包装。
 
 ---

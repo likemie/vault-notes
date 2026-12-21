@@ -12543,6 +12543,16 @@
     ]
   },
   {
+    "title": "Situated Knowledges",
+    "type": "concept",
+    "path": "wiki/concepts/epistemology/Situated Knowledges.md",
+    "aliases": [
+      "情境化知识",
+      "situated knowledge",
+      "局部视角"
+    ]
+  },
+  {
     "title": "Algorithmic Bias",
     "type": "concept",
     "path": "wiki/concepts/ethics-of-technology/Algorithmic Bias.md",
@@ -12809,6 +12819,16 @@
       "英美学术霸权",
       "盎格鲁-撒克逊学术霸权",
       "English-language academic hegemony"
+    ]
+  },
+  {
+    "title": "Audit Cultures",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Audit Cultures.md",
+    "aliases": [
+      "审计文化",
+      "audit culture",
+      "新自由主义审计文化"
     ]
   },
   {
@@ -13724,6 +13744,15 @@
     ]
   },
   {
+    "title": "Reputational Geographies",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Reputational Geographies.md",
+    "aliases": [
+      "声誉地理",
+      "reputational geography"
+    ]
+  },
+  {
     "title": "Research Administrator",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Research Administrator.md",
@@ -14029,6 +14058,15 @@
       "世界高等教育中心",
       "WHEC",
       "World Higher Education Centers"
+    ]
+  },
+  {
+    "title": "World-Class University",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/World-Class University.md",
+    "aliases": [
+      "世界一流大学",
+      "world-class universities"
     ]
   },
   {
@@ -39281,6 +39319,15 @@
     ]
   },
   {
+    "title": "Kris Olds",
+    "type": "person",
+    "path": "wiki/persons/global/Kris Olds.md",
+    "aliases": [
+      "克里斯·奥尔兹",
+      "Olds, K."
+    ]
+  },
+  {
     "title": "Leonora Dugonjić-Rodwin",
     "type": "person",
     "path": "wiki/persons/global/Leonora Dugonjić-Rodwin.md",
@@ -48829,6 +48876,16 @@
     "subtype": "program"
   },
   {
+    "title": "U-Multirank",
+    "type": "fact",
+    "path": "wiki/facts/eu/U-Multirank.md",
+    "aliases": [
+      "欧洲多维大学排名",
+      "U-Multirank多维排名"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Youth Guarantee Scheme",
     "type": "fact",
     "path": "wiki/facts/eu/Youth Guarantee Scheme.md",
@@ -54447,6 +54504,18 @@
     "subtype": "policy"
   },
   {
+    "title": "CWTS Leiden Ranking",
+    "type": "fact",
+    "path": "wiki/facts/netherlands/CWTS Leiden Ranking.md",
+    "aliases": [
+      "莱顿大学排名",
+      "莱顿排名",
+      "Leiden Ranking",
+      "Leiden University Ranking"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Data Team Intervention",
     "type": "fact",
     "path": "wiki/facts/netherlands/Data Team Intervention.md",
@@ -55831,6 +55900,18 @@
       "PAU",
       "西班牙大学入学考试",
       "Pruebas de acceso a la universidad Española"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "SCImago Institutions Rankings",
+    "type": "fact",
+    "path": "wiki/facts/spain/SCImago Institutions Rankings.md",
+    "aliases": [
+      "SCImago机构排名",
+      "Scimago",
+      "SCImago Ranking",
+      "Scimago Institutions' Rankings"
     ],
     "subtype": "program"
   },
@@ -64123,6 +64204,11 @@
     "title": "Argument_Rohde-Liebenau_Graf_2024_EERJ",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Rohde-Liebenau_Graf_2024_EERJ.md"
+  },
+  {
+    "title": "Argument_Marginson_2014_EJE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
   },
   {
     "title": "Argument_Berk_2011_EvalRev",

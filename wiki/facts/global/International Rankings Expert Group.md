@@ -9,9 +9,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 5
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 11
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
 org_type: "international expert group"
 headquarters: ""
@@ -27,9 +27,17 @@ related_concepts:
   - "[[Global Universities Rankings]]"
 related_facts:
   - "[[UNESCO]]"
+  - "[[Quacquarelli Symonds]]"
   - "[[Academic Ranking of World Universities]]"
+  - "[[CHE University Ranking]]"
 related_arguments:
   - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
+  - "[[Argument_Marginson_2007_JSIE]]"
+  - "[[Argument_Marginson_2014_EJE]]"
+related_methods:
+  - "[[Correlated and Hierarchical Effects Model]]"
+related_persons:
+  - "[[Kris Olds]]"
 confidence: medium
 status: draft
 created: 2026-12-21
@@ -54,7 +62,11 @@ updated: 2026-12-21
 >
 > - **2006 年** **准则制定与认证机制确立**
 >
->   2006 年 5 月，IREG 联合德国高等教育发展中心（CHE）发布《高等教育机构排名柏林原则》（Berlin Principles on Ranking of Higher Education Institutions），围绕排名目的与目标、指标设计与加权、数据收集与处理、结果呈现四个方面确立问责与改进框架 [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]，并以此作为将特定榜单批准为“IREG 认可”（IREG Recognized）的依据 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
+>   2006 年 5 月，IREG 联合德国高等教育发展中心（[[Correlated and Hierarchical Effects Model|CHE]]）发布《高等教育机构排名柏林原则》（Berlin Principles on Ranking of Higher Education Institutions），围绕排名目的与目标、指标设计与加权、数据收集与处理、结果呈现四个方面确立问责与改进框架 [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]，并以此作为将特定榜单批准为“IREG 认可”（IREG Recognized）的依据 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
+>
+> - **2013 年** **认证 [[Quacquarelli Symonds|QS]] 全球排名引发自律质疑**
+>
+>   2013 年 5 月 15 日，IREG 正式认证 [[Quacquarelli Symonds|QS]] 全球排名；尽管该排名存在明显的方法论缺陷与收费星级营销服务，仍获行业认证，进一步凸显排名共同体自律难以按科学原则区分榜单优劣 [[Argument_Marginson_2014_EJE|(Marginson, 2014)]]。
 
 ---
 
@@ -63,7 +75,7 @@ updated: 2026-12-21
 > > [!axis] 独立性与自我认证合法性争议
 > > 该组织自封为排名认证权威，同时其成员直接参与生产被认证的大学排名。
 > >
-> > - **外部批评视角** 地理学家克里斯·奥尔兹（Kris Olds）在 2008 年质疑 IREG 的治理合法性，指出这一自行宣称权威的机构吸纳了包括[[Academic Ranking of World Universities|上海排名]]、U.S. News 在内的榜单制作方成员，存在“排名者同时认证排名者”的利益冲突 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
+> > - **外部批评视角** 地理学家[[Kris Olds|克里斯·奥尔兹]]（Kris Olds）在 2008 年质疑 IREG 的治理合法性，指出这一自行宣称权威的机构吸纳了包括[[Academic Ranking of World Universities|上海排名]]、U.S. News 在内的榜单制作方成员，存在“排名者同时认证排名者”的利益冲突 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
 
 ---
 
@@ -81,3 +93,4 @@ updated: 2026-12-21
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 梳理 IREG 的发起背景、《柏林原则》与“IREG 认可”机制，并引述 Olds（2008）对其治理合法性的质疑。
 > - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 介绍 IREG 联合 CHE 于 2006 年 5 月发布《柏林原则》的政策背景及其涵盖排名目的、指标加权、数据处理与结果呈现的四维框架。
+> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 以 IREG 于 2013 年 5 月 15 日认证存在明显方法论缺陷的 QS 排名为例，说明排名行业自律无法依据科学效度筛选优劣体系。

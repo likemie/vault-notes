@@ -7,9 +7,9 @@ title: "Argument_Zhu_Yang_2025_HE"
 argument_key: "Argument_Zhu_Yang_2025_HE"
 argument_display_title: "Deciphering China’s higher education outreach paradigm in Southeast Asia: can a neo-tributary perspective work? Higher Education, 89(4), 1041–1060"
 argument_kind: "journal-article"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Higher Education"
 authors:
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Innovation Hub]]"
   - "[[STEM Education]]"
   - "[[South-South Cooperation]]"
+  - "[[World-Class University]]"
 related_theories:
   - "[[Neo-Tributary Perspective]]"
   - "[[Tianxia Heuristic]]"
@@ -296,7 +297,7 @@ Pan and Lo (2018) 构建的高等教育新朝贡模型如上所示，清晰界�
 > - **学术声誉与善意形象双重受损** 缺乏统一严格标准的超国民待遇近年来在国内外舆论场引发持续争议，既未能真正树立严谨卓越的中国学术形象，也模糊了友好互助与特殊优待的界限。
 
 > [!implication]- 善意展演工具化对学术本体与声誉的深层侵蚀
-> 实证表明，相较于知识创新与深层学术交流，高等教育在东南亚较多地被当作外交工具、经贸推手与短期形象工程平台。这种偏离学术本体的功利倾向，不仅在受援国内部诱发了对学术公正性的质疑，也制约了中国世界一流大学建设在国际学术界本应积累的声誉公信力。
+> 实证表明，相较于知识创新与深层学术交流，高等教育在东南亚较多地被当作外交工具、经贸推手与短期形象工程平台。这种偏离学术本体的功利倾向，不仅在受援国内部诱发了对学术公正性的质疑，也制约了中国[[World-Class University|世界一流大学]]建设在国际学术界本应积累的声誉公信力。
 
 ---
 

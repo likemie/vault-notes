@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 35
+person_related_count: 36
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Internationalism]]"
   - "[[Knowledge Production]]"
   - "[[Epistemology]]"
+  - "[[World-Class University]]"
   - "[[Academic Freedom]]"
   - "[[Global Perspectives]]"
   - "[[Brain Drain]]"
@@ -69,7 +70,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-01
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-12-16
 >   - **代表著作** *Trends in Comparative Education* (1991); *Comparative Higher Education: Knowledge, the University, and Development* (1998)。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 155)]]
 >   - **关键概念／方法** 范式多元化、[[Epistemology|认识论]]重构、质性[[Ethnography|民族志]]。
 >   - **阶段转向** 从单纯的国别个案考察上升为对全学科知识生产生态与学术潮流的宏观反思。
-> - **2000s–至今 — 全球大学卓越狂热与国际[[Academic Capitalism|学术资本主义]]批判** 批判跨国大学商业化排名与世界一流大学（World-Class Universities）迷思，呼吁捍卫大学作为公共利益机构的社会契约与[[Academic Freedom|学术自由]]。
+> - **2000s–至今 — 全球大学卓越狂热与国际[[Academic Capitalism|学术资本主义]]批判** 批判跨国大学商业化排名与[[World-Class University|世界一流大学]]（World-Class Universities）迷思，呼吁捍卫大学作为公共利益机构的社会契约与[[Academic Freedom|学术自由]]。
 >   - **代表著作** *World Class Worldwide* (2007); *The Road to Academic Excellence* (2011); *[[Global Perspectives]] on Higher Education* (2016)。
 >   - **关键概念／方法** 世界一流大学、[[Brain Drain|智力流失]]（Brain Drain）与智力循环（Brain Circulation）、学术卓越悖论。
 >   - **阶段转向** 全面迎战[[Neoliberalism|新自由主义]]绩效主义，构建捍卫全球南方大学学术生态的规范性理论框架。

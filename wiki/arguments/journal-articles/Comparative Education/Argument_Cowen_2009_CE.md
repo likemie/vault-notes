@@ -9,9 +9,9 @@ title: "Argument_Cowen_2009_CE"
 argument_key: "Argument_Cowen_2009_CE"
 argument_display_title: "The transfer, translation and transformation of educational processes: and their shape‐shifting? Comparative Education, 45(3), 315–327"
 argument_kind: "journal-article"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: Comparative Education
 citation: "Cowen, R. (2009). The transfer, translation and transformation of educational processes: and their shape‐shifting? Comparative Education, 45(3), 315–327."
@@ -61,6 +61,7 @@ related_concepts:
   - "[[Academicity]]"
   - "[[Geopolitics]]"
   - "[[Educational Immunology]]"
+  - "[[Audit Cultures]]"
   - "[[Paradigm]]"
   - "[[Open-Mindedness]]"
 related_theories:
@@ -90,7 +91,7 @@ sources:
 part_of: ''
 status: draft
 created: 2026-06-06
-updated: 2026-12-17
+updated: 2026-12-21
 year: 2009
 doi: ""
 citation_aliases:
@@ -246,7 +247,7 @@ citation_aliases:
 > 嵌入几何学的提出，构成了对这种社会克隆技术阴暗面的尖锐伦理追问：
 > - **政治层面：谁拥有嵌入主权？** 嵌入几何学的控制权和决策权始终被垄断在拥有资本与[[Geopolitics|地缘政治]]强势的出口方（如殖民宗主国、占领军司令部或基于排名的国际评估组织）手中。这使得教育移植往往退化为新殖民主义统治的技术工具，强制将外来体制嵌于地方社会。
 > - **伦理层面：是否应当抹杀本土的[[Educational Immunology\|免疫反应]]？** 转译和转化阶段的制度形变和抵抗，在本质上是接受国为了保护本土文化独立性与特异性而自发启动的社会[[Educational Immunology\|免疫反应]]。如果比较教育研究协助统治者攻破这种免疫机制，开发出能够完美穿透并消解本土情境阻力的嵌入技术，就无异于在智识上为强制性的[[Social Cloning\|社会克隆]]背书，构成了对地方文化自主权的粗暴剥夺。
-> - **后果层面：无视历史报复的效率短视** 政策制定者往往只追求短期政策移植的高效，无视其在长时段历史中引发的深层社会撕裂。无论是在非洲后殖民地留下的不可弥合的教育心理创伤，还是审计文化强加给英格兰大学造成的学术精神全面萎缩，都是无视长时段演变后果、强行嵌入外来几何所招致的历史报复。
+> - **后果层面：无视历史报复的效率短视** 政策制定者往往只追求短期政策移植的高效，无视其在长时段历史中引发的深层社会撕裂。无论是在非洲后殖民地留下的不可弥合的教育心理创伤，还是[[Audit Cultures|审计文化]]强加给英格兰大学造成的学术精神全面萎缩，都是无视长时段演变后果、强行嵌入外来几何所招致的历史报复。
 
 ---
 

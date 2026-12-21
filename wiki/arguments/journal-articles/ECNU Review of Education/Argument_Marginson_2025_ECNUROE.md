@@ -9,10 +9,10 @@ title: "Argument_Marginson_2025_ECNUROE"
 argument_key: "Argument_Marginson_2025_ECNUROE"
 argument_display_title: "Space, power, and globalization: On the geopolitics of higher education"
 argument_kind: "journal-article"
-argument_related_count: 47
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 53
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: ECNU Review of Education
 citation: "Marginson, S. (2025). Space, power, and globalization: On the geopolitics of higher education. ECNU Review of Education, 9(2), 1–39."
 tags:
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Semi-Autonomy of Higher Education]]"
   - "[[Sovereign Internationalism]]"
   - "[[Radical Liberal Internationalism]]"
+  - "[[Opportunity Structure]]"
   - "[[Scale in Higher Education]]"
   - "[[Document]]"
   - "[[Champ]]"
@@ -45,17 +46,22 @@ related_concepts:
   - "[[Classical Geopolitics]]"
   - "[[Falsification]]"
   - "[[Epistemology]]"
+  - "[[Educational Space]]"
+  - "[[World-Class University]]"
   - "[[Soft Power]]"
   - "[[International Branch Campus]]"
   - "[[International Education]]"
   - "[[Discourse]]"
+  - "[[Brain Drain]]"
   - "[[Cosmopolitanism]]"
+  - "[[Internationalism]]"
   - "[[Student Mobility]]"
   - "[[Neoliberalism]]"
   - "[[Multi-University]]"
   - "[[Zero-Sum Competition]]"
   - "[[Cumulative Innovation]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[Deglobalization]]"
 related_theories:
   - "[[Power-Geometries]]"
   - "[[World-Systems Theory]]"
@@ -78,7 +84,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-12'
-updated: 2026-11-19
+updated: 2026-12-21
 year: 2025
 doi: ""
 citation_aliases:
@@ -129,7 +135,7 @@ citation_aliases:
 ### 历史分期框架：Sakwa 的五层历史 + Moscovitz & Sabzalieva 的分析工具
 
 - **Sakwa(2023)** 提供了两个工具：五层历史叠加框架（殖民 → 1945 宪章体系 → 1990 美国霸权 → 2000s 多极化 → 2015 后碎片化），以及"[[Sovereign Internationalism|主权国际主义]] → [[Radical Liberal Internationalism|激进自由国际主义]]"的意识形态演变叙事
-- **Moscovitz and Sabzalieva(2023)** 的"尺度-行动者-利益-机会结构"框架为经验研究提供了可操作的分析工具，帮助研究者识别特定情境中起作用的多重力量
+- **Moscovitz and Sabzalieva(2023)** 的"尺度-行动者-利益-[[Opportunity Structure|机会结构]]"框架为经验研究提供了可操作的分析工具，帮助研究者识别特定情境中起作用的多重力量
 
 > 例：分析"为什么澳大利亚能在 ARWU 前 100 名中有 7 所大学"，Moscovitz & Sabzalieva 的框架会引导我们同时关注：尺度（国家政策 + 全球排名市场）、行动者（大学管理层、联邦政府、国际学生家庭）、利益（财政收入 vs 学术声望 vs 阶级流动）、机会结构（宽松的签证政策 + 英语优势 + 地理位置接近亚洲）——这四者的交汇才能完整解释这一现象。
 
@@ -205,7 +211,7 @@ citation_aliases:
 
 **4a. 设置历史阶段** — Sakwa(2023)的五层历史叠加框架被用来定位当前的地缘政治状况，指出今天的地缘政治同时受到五个历史层次的影响：殖民时代 → 1945 宪章体系 → 1990 美国霸权 → 2000s 多极化 → 2015 后碎片化。其中，殖民是"地缘政治最基本的事实"，持续影响着全球等级、全球流动和全球想象。
 
-**4b. 描述 1990–2015 年美国霸权的运作机制** — 苏联 1991 年底解体后，美国凭借军事优势和西方支持，推行了一种变革性的政治-经济-文化霸权。Fukuyama(1992)宣称西方自由民主为"最终政府形式"——Marginson 引 Heather and Rapley(2023)的评价："这在当时听来已是傲慢，今天看来则属妄想。"全球化的载体是开放贸易体制下的世界市场，结合运输成本下降、人员流动加剧、互联网传播趋同以及美国文化形式的全球辐射。英语大学在扩张中的全球高等教育空间中得天独厚——在东亚/东南亚设立分校、建立合作联盟和研究链接、吸引国际学生和博士人才。
+**4b. 描述 1990–2015 年美国霸权的运作机制** — 苏联 1991 年底解体后，美国凭借军事优势和西方支持，推行了一种变革性的政治-经济-文化霸权。Fukuyama(1992)宣称西方自由民主为"最终政府形式"——Marginson 引 Heather and Rapley(2023)的评价："这在当时听来已是傲慢，今天看来则属妄想。"全球化的载体是开放贸易体制下的世界市场，结合运输成本下降、人员流动加剧、互联网传播趋同以及美国文化形式的全球辐射。英语大学在扩张中的全球高等[[Educational Space|教育空间]]中得天独厚——在东亚/东南亚设立分校、建立合作联盟和研究链接、吸引国际学生和博士人才。
 
 > 例：1990 年代末到 2000 年代初，英国的诺丁汉大学在马来西亚和中国宁波设立了分校，澳大利亚的莫[[Roy Nash|纳什]]大学在南非和马来西亚设立了分校——这些都是"制造全球空间"的具体行为。它们不只是物理校舍的复制，更是一种社会[[Lefebvre's Spatial Triad|空间的生产]]——将英澳的学术规范、教学语言（英语）、质量标准和管理模式植入新的地理环境。
 
@@ -214,7 +220,7 @@ citation_aliases:
 - 科学家对开放、无边界网络的诉求
 - 国家政策制定者对人才和技术的"有边界的军备竞赛"
 - 欧洲政府对通过区域整合超越历史冲突的愿景
-- 商业排名机构对"世界一流大学"统一市场的想象
+- 商业排名机构对"[[World-Class University|世界一流大学]]"统一市场的想象
 
 **4d. 提出"国家/全球协同"的比较分析** — 四个主要国家以完全不同的机制实现了国家尺度与全球尺度的协同：
 
@@ -227,7 +233,7 @@ citation_aliases:
 
 > 例：同样是"国际化"，澳大利亚的模式像一个精明的商人——利用靠近亚洲的地理优势和英语优势，把[[International Education\|国际教育]]做成一门大生意，然后用赚来的钱提升科研排名，排名又吸引更多学生。中国的模式像一个战略规划者——不需要去海外开分校，而是把钱投在国内，建设世界一流的实验室和大学，让你自己来。两种模式都很成功，但逻辑完全不同。这就是 Massey 多重性的实证表现。
 
-**4e. 指出"国际化"的[[Discourse|话语]]政治** — 这一时期盛行的 "国际化" 话语在很大程度上意味着西方化(Marginson, 2023)。英国、澳大利亚和新西兰的大学在"公共利益"的名义下建设了大规模的国际化教育商业产业，将资本从新兴国家抽出并加速人才流失——延续了殖民时代的模式。这一切被一种规范性的[[Cosmopolitanism|普世主义]]国际化话语所正当化。
+**4e. 指出"国际化"的[[Discourse|话语]]政治** — 这一时期盛行的 "国际化" 话语在很大程度上意味着西方化(Marginson, 2023)。英国、澳大利亚和新西兰的大学在"公共利益"的名义下建设了大规模的国际化教育商业产业，将资本从新兴国家抽出并加速[[Brain Drain|人才流失]]——延续了殖民时代的模式。这一切被一种规范性的[[Cosmopolitanism|普世主义]]国际化话语所正当化。
 
 > 例：当一所英国大学以每年 £20,000 的学费招收一名尼日利亚学生时，它同时在运作多重逻辑：对[[HM Treasury|英国财政部]]而言，这是减少了需补贴的本地生均拨款；对大学而言，这是收入来源和"国际化"指标；对尼日利亚学生家庭而言，这是社会流动的投资；对尼日利亚而言，这是资金和潜在人才的外流。同一个行为，在各方叙事中意味着完全不同的事。
 
@@ -235,7 +241,7 @@ citation_aliases:
 
 **论证链：**
 
-**5a. 描述现象** — 2015 年后出现的"不均衡但广泛的西方对跨境连接的反弹"。现象归纳为：规范国际主义和世界主义让位于单一国家认同的张扬；多边主义削弱；本土主义反移民（包括跨境[[Student Mobility|学生流动]]）；美国推动的中美在政治经济-技术-科学-大学领域关系的部分破裂。
+**5a. 描述现象** — 2015 年后出现的"不均衡但广泛的西方对跨境连接的反弹"。现象归纳为：规范[[Internationalism|国际主义]]和世界主义让位于单一国家认同的张扬；多边主义削弱；本土主义反移民（包括跨境[[Student Mobility|学生流动]]）；美国推动的中美在政治经济-技术-科学-大学领域关系的部分破裂。
 
 **5b. 提出双重因果解释** — 两个相互关联但独立运作的原因被提出来：
 
@@ -305,7 +311,7 @@ citation_aliases:
 对具体国家和地区的分析以宏观叙事为主。例如，对中国[[Internationalization of Higher Education|高等教育国际化]]的讨论主要停留在"国家投资驱动"这一宏观描述，缺乏对具体政策过程、制度矛盾或国内争议的深入分析。对个别机构如何在不同尺度之间策略性运作的微观机制也着墨甚少。
 
 ### 对南南合作关注不足
-分析聚焦于西方（尤其是美国）的去全球化和中美脱钩，对全球南方之间（South-South）的教育和研究合作持续增长的关注相对有限。例如，中国与非洲国家、印度与东南亚国家之间的高等教育合作在 2015 年之后显著增长，但分析主要从"西方视角"看待全球[[Geopolitics|地缘政治]]变化。
+分析聚焦于西方（尤其是美国）的[[Deglobalization|去全球化]]和中美脱钩，对全球南方之间（South-South）的教育和研究合作持续增长的关注相对有限。例如，中国与非洲国家、印度与东南亚国家之间的高等教育合作在 2015 年之后显著增长，但分析主要从"西方视角"看待全球[[Geopolitics|地缘政治]]变化。
 
 ### 能动性的不对称处理
 [[Analytic Framework|分析框架]]在理论层面强调"所有行动者都有比他们知道的更多的行动空间"，但经验部分对非英美行动者能动性的分析——如非洲国家的大学如何利用多极化的新机会空间——远不如对英美行动者的分析充分。

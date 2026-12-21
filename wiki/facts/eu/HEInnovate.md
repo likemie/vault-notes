@@ -10,7 +10,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 7
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -23,7 +23,9 @@ tags:
 related_concepts:
   - "[[Creativity]]"
   - "[[Problem Solving]]"
+  - "[[Entrepreneurial Ecosystem]]"
   - "[[Formative Assessment]]"
+  - "[[World-Class University]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -37,7 +39,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-10-26
+updated: 2026-12-21
 ---
 
 ---
@@ -54,7 +56,7 @@ updated: 2026-10-26
 > HEInnovate 提供覆盖 8 大维度的免费在线机构自我评估工具（Self-Assessment Tool），指导大学诊断自身在培育学生[[Creativity\|创造力]]、跨学科[[Problem Solving\|问题解决]]与创新考核方面的系统能力并制定改进策略。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, pp. 11–12)]]
 
 > [!policy-design] 政策设计
-> - **目标** 赋能高校自主评估其创新创业生态，推动教学与考核法向激发创造力转型。
+> - **目标** 赋能高校自主评估其创新[[Entrepreneurial Ecosystem|创业生态]]，推动教学与考核法向激发创造力转型。
 > - **核心评估维度** 领导力与治理、组织能力与资源、教与学中创业与创造力培育、跨学科创新准备、国际化与数字转型等 8 个领域。
 > - **考核机制引导** 明确要求高校提供有利于试错、开放式探究与真实问题解决的[[Formative Assessment\|形成性评价]]机制。
 > - **实施模式** 自愿性在线匿名自评、团队工作坊对标与国家级 [[OECD]] 国别创新报告支持。
@@ -64,4 +66,4 @@ updated: 2026-10-26
 > [!finding-cards] 影响与后果
 > - **政策影响** 成为全欧乃至全球最权威的创新型大学自评框架，已有逾 1,000 所高校参与自评。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 11)]]
 > - **实践影响** 帮助大学管理层识别教学法与评价体系中的僵化壁垒，为院系引入[[Creativity\|创造力]]表现任务与创业实践考核提供了清晰路线图。
-> - **知识影响** 拓宽了高等教育评估的边界，将创造力与创新能力确立为衡量世界一流大学组织活力的核心维度。
+> - **知识影响** 拓宽了高等教育评估的边界，将创造力与创新能力确立为衡量[[World-Class University|世界一流大学]]组织活力的核心维度。

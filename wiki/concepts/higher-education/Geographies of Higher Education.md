@@ -7,10 +7,10 @@ aliases:
 summary: "人文地理学视角下研究高等教育机构分布、跨国学术与学生流动、出版空间学术霸权及新自由主义审计文化的新兴领域，兼顾大学的物质地理与声誉地理分析。"
 type: concept
 domain: "higher-education"
-related_count: 26
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - higher-education
   - geography
@@ -19,6 +19,7 @@ tags:
   - theme/internationalization
 related_concepts:
   - "[[Knowledge-Based Economy]]"
+  - "[[Reputational Geographies]]"
   - "[[Discourse]]"
   - "[[Performance Indicators]]"
   - "[[Global Universities Rankings]]"
@@ -31,16 +32,19 @@ related_concepts:
   - "[[Scientific Hegemony]]"
   - "[[Import Substitution Industrialisation]]"
   - "[[Neoliberalism]]"
+  - "[[Audit Cultures]]"
   - "[[Academic Freedom]]"
   - "[[Knowledge Production]]"
   - "[[Research Universities]]"
   - "[[Anglo-American Academic Hegemony]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[Situated Knowledges]]"
 related_methods:
   - "[[Bibliometric Analysis]]"
   - "[[Analytic Framework]]"
 related_persons:
   - "[[Donna Haraway]]"
+  - "[[Kris Olds]]"
   - "[[Susan L. Robertson]]"
   - "[[Doreen Massey]]"
 related_facts:
@@ -57,7 +61,7 @@ updated: 2026-12-21
 ---
 
 > [!def] Geographies of Higher Education
-> 高等教育地理学（Geographies of Higher Education）是 20 世纪 90 年代末以来在人文地理学内部兴起的研究领域，关注高等教育生产、消费与治理的空间分布及其全球[[Knowledge-Based Economy|知识经济]]含义。该领域同时分析大学作为物理与统计指标所呈现的**物质地理（material geographies）**，以及支撑评价体系建构并在排行榜传播中产生的**声誉地理（reputational geographies）** [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
+> 高等教育地理学（Geographies of Higher Education）是 20 世纪 90 年代末以来在人文地理学内部兴起的研究领域，关注高等教育生产、消费与治理的空间分布及其全球[[Knowledge-Based Economy|知识经济]]含义。该领域同时分析大学作为物理与统计指标所呈现的**物质地理（material geographies）**，以及支撑评价体系建构并在排行榜传播中产生的 **[[Reputational Geographies|声誉地理]]（reputational geographies）** [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 从空间分布、跨国流动、尺度转换与权力几何关系切入，考察高等教育机构及其[[Discourse|话语]]表征。
@@ -79,7 +83,7 @@ updated: 2026-12-21
 > - **大学的多尺度[[Research Impact|社会经济影响]]** 经济地理学与学习区域[[Document|文献]]考察大学在区域经济发展、毕业生供给、创新产出及全球知识枢纽形成中的作用，同时探讨名誉学位授予与学生化（studentification）等社会文化效应。
 > - **跨国学术与[[Student Mobility|学生流动]]** 研究历史与当代学者循环流动如何促成跨国知识网络，并分析国际学生的迁徙决策、[[Educational Space|教育空间]]中的排斥与纳入以及跨境教育策略。
 > - **[[Scientific Hegemony|学术霸权]]与国际出版空间** 检视主导学术话语的核心中心与边缘位置之间的不对称关系，关注英语期刊与科学信息研究所（Institute for Scientific Information, [[Import Substitution Industrialisation|ISI]]）数据库对国际性与高质量的界定。
-> - **[[Neoliberalism|新自由主义]]企业化与审计文化** 批判市场力量对研究与教学的渗透、教育市场化、知识商品化以及限制[[Academic Freedom|学术自由]]的审计文化。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+> - **[[Neoliberalism|新自由主义]]企业化与[[Audit Cultures|审计文化]]** 批判市场力量对研究与教学的渗透、教育市场化、知识商品化以及限制[[Academic Freedom|学术自由]]的审计文化。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
 
 ---
 
@@ -93,7 +97,7 @@ updated: 2026-12-21
 
 > [!dev-timeline] 领域演进节点
 > - **1990 年代末** 人文地理学中围绕高等教育空间、区域创新与学术企业化的研究数量迅速增加。
-> - **2007 年** 地理学家克里斯·奥尔兹（Kris Olds）与教育社会学家[[Susan L. Robertson|苏珊·罗伯逊]]（Susan L. Robertson）于 9 月创办 GlobalHigherEd 博客，持续追踪全球知识空间、教育枢纽与大学排行榜议题。
+> - **2007 年** 地理学家[[Kris Olds|克里斯·奥尔兹]]（Kris Olds）与教育社会学家[[Susan L. Robertson|苏珊·罗伯逊]]（Susan L. Robertson）于 9 月创办 GlobalHigherEd 博客，持续追踪全球知识空间、教育枢纽与大学排行榜议题。
 > - **2013 年** 海克·约恩斯（Heike Jöns）与迈克尔·霍伊勒（Michael Hoyler）融合[[Doreen Massey|多琳·马西]]（Doreen Massey）的权力几何与大卫·利文斯通（David N. Livingstone）的地方化知识视角，对 2006 与 2009 年 ARWU 和 THE-QS 榜单展开多尺度地理比较，将大学排行榜纳入高等教育地理学[[Analytic Framework|分析框架]]。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
 
 ---
@@ -107,7 +111,7 @@ updated: 2026-12-21
 > | [[Internationalization of Higher Education]] | 概念 | 跨国师生流动与分支校园构成高等教育地理学的核心经验过程。 |
 > | [[International Education Hubs]] | 概念 | 体现全球知识经济中新兴节点城市与区域的集聚战略。 |
 > | [[Knowledge-Based Economy]] | 概念 | 高等教育地理学探讨大学在知识经济中作为全球化产物与驱动力的双重角色。 |
-> | [[Donna Haraway]] | 人物 | 其情境化知识批判为解构大学排行榜客观性主张提供理论资源。 |
+> | [[Donna Haraway]] | 人物 | 其[[Situated Knowledges\|情境化知识]]批判为解构大学排行榜客观性主张提供理论资源。 |
 
 ---
 
