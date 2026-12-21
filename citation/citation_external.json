@@ -9945,8 +9945,7 @@
     "Fisher (1932)": "Fisher, 1932",
     "Fisher (1935)": "Fisher, 1935",
     "Fisher (1938)": "Fisher, 1938",
-    "Fisher (1992a)": "Fisher, 1992a",
-    "Fisher (1992b)": "Fisher, 1992b",
+    "Fisher (1992)": "Fisher, 1992",
     "Fisher (2001)": "Fisher, 2001",
     "Fisher (2013)": "Fisher, 2013",
     "Fisher et al. (2016)": "Fisher et al., 2016",
@@ -9956,9 +9955,8 @@
     "Fisher, 1932": "Fisher, 1932",
     "Fisher, 1935": "Fisher, 1935",
     "Fisher, 1938": "Fisher, 1938",
-    "Fisher, 1992": "Fisher, 1992a",
-    "Fisher, 1992a": "Fisher, 1992b",
-    "Fisher, 1992b": "Fisher, 1992b",
+    "Fisher, 1992": "Fisher, 1992",
+    "Fisher, 1992a": "Fisher, 1992",
     "Fisher, 2001": "Fisher, 2001",
     "Fisher, 2013": "Fisher, 2013",
     "Fishman et al. (2013)": "Fishman et al., 2013",
@@ -62388,13 +62386,13 @@
       "identity_keys": [
         "Bolton & Heathcote, 1999"
       ],
-      "isbn": "",
+      "isbn": "9781858561967",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md",
         "wiki/concepts/curriculum/Self-spectator.md",
         "wiki/methods/qualitative/Role-playing.md"
       ],
-      "title": ""
+      "title": "So You Want to Use Role-Play?: A New Approach in How to Plan"
     },
     "Bolton, 1996": {
       "aliases": [
@@ -109681,14 +109679,15 @@
       ],
       "title": ""
     },
-    "Fisher, 1992a": {
+    "Fisher, 1992": {
       "aliases": [
-        "Fisher, 1992a",
-        "Fisher (1992a)"
+        "Fisher, 1992",
+        "Fisher (1992)"
       ],
       "doi": "",
       "identity_keys": [
-        "Fisher, 1992"
+        "Fisher, 1992",
+        "Fisher, 1992a"
       ],
       "isbn": "",
       "seen_in": [
@@ -109697,19 +109696,6 @@
         "wiki/methods/qualitative/Role-playing.md",
         "wiki/methods/quantitative/Random-Effects Model.md"
       ],
-      "title": ""
-    },
-    "Fisher, 1992b": {
-      "aliases": [
-        "Fisher, 1992b",
-        "Fisher (1992b)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Fisher, 1992a"
-      ],
-      "isbn": "",
-      "seen_in": [],
       "title": "The impact of play on development: A meta-analysis."
     },
     "Fisher, 2001": {
@@ -150341,11 +150327,11 @@
       "identity_keys": [
         "Johnstone, 1981"
       ],
-      "isbn": "",
+      "isbn": "9780413464309",
       "seen_in": [
         "wiki/methods/qualitative/Role-playing.md"
       ],
-      "title": ""
+      "title": "Impro: Improvisation and the Theatre"
     },
     "Johnstone, 2019": {
       "aliases": [
@@ -185771,7 +185757,7 @@
         "McCarthy & Anderson, 2000",
         "McCarthy & Anderson (2000)"
       ],
-      "doi": "",
+      "doi": "10.1023/b:ihie.0000047415.48495.05",
       "identity_keys": [
         "McCarthy & Anderson, 2000"
       ],
@@ -185780,7 +185766,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md",
         "wiki/methods/qualitative/Role-playing.md"
       ],
-      "title": ""
+      "title": "Active Learning Techniques Versus Traditional Teaching Styles: Two Experiments From History and Political Science"
     },
     "McCarthy, 1995a": {
       "aliases": [
@@ -226636,7 +226622,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md",
         "wiki/methods/qualitative/Role-playing.md"
       ],
-      "title": ""
+      "title": "Developing Reflective Thought in Preservice Educators: Utilizing Role-Plays and Digital Video"
     },
     "Robinson & Stern, 1997": {
       "aliases": [
@@ -240533,7 +240519,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md",
         "wiki/methods/qualitative/Role-playing.md"
       ],
-      "title": ""
+      "title": "Testing theory through theatrics"
     },
     "Sellström & Bremberg, 2006": {
       "aliases": [
