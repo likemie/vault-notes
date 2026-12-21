@@ -4447,6 +4447,18 @@
     {
       "sentence": "在高等教育国际化、新自由主义化与市场化持续推进的背景下，世界大学排行榜虽然饱受方法论质疑，却已深度介入高校战略规划、学生择校与国家政策制定。",
       "target": "wiki/concepts/sociology-of-education/School Choice.md"
+    },
+    {
+      "sentence": "既有的排名批评常停留在争论客观文献计量与主观同行评议孰优孰劣，或者将排名完全斥为噪声。",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "**大学的多尺度社会经济影响** 经济地理学与学习区域研究考察大学在区域发展、创新产出及全球知识枢纽形成中的作用，亦关注名誉学位授予与学生化（studentification）等社会文化效应。",
+      "target": "wiki/concepts/university-industry-collaboration/Research Impact.md"
+    },
+    {
+      "sentence": "**大学的多尺度社会经济影响** 经济地理学与学习区域研究考察大学在区域发展、创新产出及全球知识枢纽形成中的作用，亦关注名誉学位授予与学生化（studentification）等社会文化效应。",
+      "target": "wiki/concepts/comparative-education/Area Studies.md"
     }
   ]
 }
