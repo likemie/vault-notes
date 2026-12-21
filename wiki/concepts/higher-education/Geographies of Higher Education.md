@@ -77,10 +77,10 @@ updated: 2026-12-21
 ---
 
 > [!feature] 四条核心研究脉络
-> - **大学的多尺度[[Research Impact|社会经济影响]]** 经济地理学与学习区域（learning regions）[[Document|文献]]考察大学在区域经济发展、毕业生供给、创新产出及全球知识枢纽形成中的作用，同时探讨名誉学位授予与学生化（studentification）等社会文化效应。
+> - **大学的多尺度[[Research Impact|社会经济影响]]** 经济地理学与学习区域[[Document|文献]]考察大学在区域经济发展、毕业生供给、创新产出及全球知识枢纽形成中的作用，同时探讨名誉学位授予与学生化（studentification）等社会文化效应。
 > - **跨国学术与[[Student Mobility|学生流动]]** 研究历史与当代学者循环流动如何促成跨国知识网络，并分析国际学生的迁徙决策、[[Educational Space|教育空间]]中的排斥与纳入以及跨境教育策略。
-> - **[[Scientific Hegemony|学术霸权]]与国际出版空间** 检视主导学术话语的核心中心与边缘位置之间的不对称关系，关注英语期刊与科学信息研究所（Institute for Scientific Information, [[Import Substitution Industrialisation|ISI]]）数据库对国际性与高质量的界定。
-> - **[[Neoliberalism|新自由主义]]企业化与审计文化** 批判市场力量对研究与教学的渗透、教育市场化、知识商品化以及限制[[Academic Freedom|学术自由]]的审计文化（audit cultures）。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+> - **[[Scientific Hegemony|学术霸权]]与国际出版空间** 检视主导学术话语的核心中心与边缘位置之间的不对称关系，关注英语期刊与科学信息研究所（Institute for Scientific Information, ISI）数据库对国际性与高质量的界定。
+> - **[[Neoliberalism|新自由主义]]企业化与审计文化** 批判市场力量对研究与教学的渗透、教育市场化、知识商品化以及限制[[Academic Freedom|学术自由]]的审计文化。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
 
 ---
 
@@ -88,7 +88,7 @@ updated: 2026-12-21
 > **部分视角与地方化[[Knowledge Production|知识生产]]** 借助[[Donna Haraway|唐娜·哈拉维]]（[[Donna Haraway]]）对传统科学客观性的批判，所有衡量学术卓越的排名都会产生受特定纳入与排除政治塑造的有限表征，且不同指标与时间跨度会刻画迥异的空间图景。
 
 > [!claim] Jöns, H. & Hoyler, M.
-> **尺度下移与比较分解视角** 仅在国家层面比较高等教育容易掩盖机构与城市集群的内部差异。通过将 [[Academic Ranking of World Universities]] 与泰晤士高等教育—[[Quacquarelli Symonds|QS]] 排名（THE-QS ranking）分解至前 100 至前 500 强梯队、国家、博士授予机构占比及城市四个尺度，能够识别出两种指标体系各自塑造的空间重心：侧重长期客观科研积累的 ARWU 突出北美与欧洲老牌[[Research Universities|研究型大学]]，而纳入同行评议与国际师生比的 THE-QS 则放大了欧洲与亚太新兴高校的能见度。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+> **尺度下移与比较分解视角** 仅在国家层面比较高等教育容易掩盖机构与城市集群的内部差异。通过将 [[Academic Ranking of World Universities]] 与泰晤士高等教育—[[Quacquarelli Symonds|QS]] 排名（Times Higher Education–Quacquarelli Symonds ranking, THE-QS）分解至前 100 至前 500 强梯队、国家、博士授予机构占比及城市四个尺度，能够识别出两种指标体系各自塑造的空间重心：侧重长期客观科研积累的 ARWU 突出北美与欧洲老牌[[Research Universities|研究型大学]]，而纳入同行评议与国际师生比的 THE-QS 则放大了欧洲与亚太新兴高校的能见度。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
 
 ---
 

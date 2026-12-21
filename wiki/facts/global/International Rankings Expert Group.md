@@ -43,7 +43,7 @@ updated: 2026-12-21
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2004 年，由布加勒斯特的[[UNESCO|联合国教科文组织]]欧洲高等教育中心（UNESCO European Centre for Higher Education, UNESCO–CEPES）与华盛顿特区的美国高等教育政策研究所（Institute for Higher Education Policy, IHEP）共同创办。
-> - **核心宗旨与法定职责** 倡导“良好排名实践”（good ranking practice），增强各类大学排行榜的可[[Reliability|信度]]与方法论规范性。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+> - **核心宗旨与法定职责** 倡导良好排名实践，增强各类大学排行榜的可[[Reliability|信度]]与方法论规范性。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
 
 ---
 

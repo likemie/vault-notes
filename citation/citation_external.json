@@ -12633,6 +12633,8 @@
     "Halpern, 2010": "Halpern, 2010",
     "Halpern, 2015": "Halpern, 2015",
     "Halpern, 2016": "Halpern, 2016",
+    "Halpin & Buckley (2004)": "Halpin & Buckley, 2004",
+    "Halpin & Buckley, 2004": "Halpin & Buckley, 2004",
     "Halpin & Troyna (1995)": "Halpin & Troyna, 1995",
     "Halpin & Troyna, 1995": "Halpin & Troyna, 1995",
     "Halsey (1972)": "Halsey, 1972",
@@ -26499,8 +26501,6 @@
     "Rüsen, 2013": "Rüsen, 2013",
     "SAMSUNG (2023)": "SAMSUNG, 2023",
     "SAMSUNG, 2023": "SAMSUNG, 2023",
-    "SCIE 与 SSCI (2008)": "SCIE 与 SSCI, 2008",
-    "SCIE 与 SSCI, 2008": "SCIE 与 SSCI, 2008",
     "SEAMEO RIHED (2008)": "SEAMEO RIHED, 2008",
     "SEAMEO RIHED (2012)": "SEAMEO RIHED, 2012",
     "SEAMEO RIHED, 2008": "SEAMEO RIHED, 2008",
@@ -34445,8 +34445,6 @@
     "佩蒂, 2009": "佩蒂, 2009",
     "依托 (1986)": "依托, 1986",
     "依托, 1986": "依托, 1986",
-    "依据 (2009)": "依据, 2009",
-    "依据, 2009": "依据, 2009",
     "侯万军等 (2024)": "侯万军等, 2024",
     "侯万军等, 2024": "侯万军等, 2024",
     "侯怀银和王钰捷 (2023)": "侯怀银和王钰捷, 2023",
@@ -37750,7 +37748,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Internationalisation, mobility and metrics: a new form of indirect discrimination?"
     },
     "Ackrill & Kay, 2006": {
       "aliases": [
@@ -38009,7 +38007,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Patterns of International Collaboration for the UK and Leading Partners"
     },
     "Adams, 1983": {
       "aliases": [
@@ -47439,7 +47437,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Should Canada create elite universities?"
     },
     "Atkinson, 2009": {
       "aliases": [
@@ -57633,7 +57631,7 @@
       "seen_in": [
         "wiki/concepts/higher-education/Anglo-American Academic Hegemony.md"
       ],
-      "title": ""
+      "title": "America unlimited"
     },
     "Berg & Seeber, 2025": {
       "aliases": [
@@ -71429,7 +71427,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Global Student Mobility 2025: Analysis of Global Competition and Market Share"
     },
     "Böllert, 2020": {
       "aliases": [
@@ -76247,7 +76245,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Research assessment and the production of geographical knowledge"
     },
     "Castro & Verdisco, 2000": {
       "aliases": [
@@ -77823,7 +77821,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Patterns. In: W. Rüegg (Ed.), A History of the University in Europe, vol. III"
     },
     "Charles Edquist, 1997": {
       "aliases": [
@@ -103709,7 +103707,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Who ranks the university rankers?"
     },
     "Enserink, 2012": {
       "aliases": [
@@ -110915,7 +110913,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Irreproducibility of the results of the Shanghai ranking of world universities"
     },
     "Florida & Kenney, 1992": {
       "aliases": [
@@ -128178,7 +128176,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Counting What is Measured or Measuring What Counts? League Tables and their Impact on Higher Education Institutions in England"
     },
     "HEFCE, 2018": {
       "aliases": [
@@ -129628,6 +129626,21 @@
         "wiki/instruments/tests/Halpern Critical Thinking Assessment.md"
       ],
       "title": ""
+    },
+    "Halpin & Buckley, 2004": {
+      "aliases": [
+        "Halpin & Buckley, 2004",
+        "Halpin & Buckley (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Halpin & Buckley, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": "Forget oil, overseas students make money"
     },
     "Halpin & Troyna, 1995": {
       "aliases": [
@@ -131207,7 +131220,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Situated knowledges: the science question in feminism and the privilege of partial perspective"
     },
     "Haraway, 1990": {
       "aliases": [
@@ -135541,7 +135554,7 @@
       "seen_in": [
         "wiki/concepts/higher-education/Anglo-American Academic Hegemony.md"
       ],
-      "title": ""
+      "title": "Einfach sprachlos but not simply speechless: language(s), thought and practice in the social sciences"
     },
     "Helmut Fend, 2006": {
       "aliases": [
@@ -143440,10 +143453,8 @@
         "IAU, 2008"
       ],
       "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
-      ],
-      "title": ""
+      "seen_in": [],
+      "title": "World Higher Education Database: CD Rom Version"
     },
     "IB statistical bulletins, 2018": {
       "aliases": [
@@ -152186,7 +152197,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Transnational mobility and the spaces of knowledge production: a comparison of global patterns, motivations and collaborations in different academic fields"
     },
     "Jöns, 2009": {
       "aliases": [
@@ -152201,7 +152212,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "‘Brain circulation’ and transnational knowledge networks: studying long-term effects of academic mobility to Germany, 1954–2000"
     },
     "Jöns, 2015": {
       "aliases": [
@@ -159558,7 +159569,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "World-wide university rankings: a Scandinavian approach"
     },
     "Kivistö & Pekkola, 2017": {
       "aliases": [
@@ -172475,7 +172486,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Macro-level indicators of the relations between research funding and research output"
     },
     "Leydesdorff et al., 2021": {
       "aliases": [
@@ -175112,7 +175123,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "The academic ranking of world universities"
     },
     "Liu & Lipowski, 2021": {
       "aliases": [
@@ -175144,7 +175155,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "University rankings in China"
     },
     "Liu & Ma, 2018": {
       "aliases": [
@@ -175346,7 +175357,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "The story of academic rankings"
     },
     "Liu, 2010": {
       "aliases": [
@@ -183135,7 +183146,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "French Reform Plans on Hold"
     },
     "Marsili & Verspagen, 2002": {
       "aliases": [
@@ -198196,7 +198207,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Doctorate Recipients from U.S. Universities: Summary Report 2007–08"
     },
     "NSF, 2017": {
       "aliases": [
@@ -206094,7 +206105,7 @@
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
         "wiki/facts/global/International Rankings Expert Group.md"
       ],
-      "title": ""
+      "title": "New 2008 Shanghai Rankings, by Rankers Who Also Certify Rankers"
     },
     "Olechnicka et al., 2019": {
       "aliases": [
@@ -208363,7 +208374,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Globalisation, academic capitalism, and the uneven geographies of international journal publishing spaces"
     },
     "Pablo-Romero & Gómez-Calero, 2013": {
       "aliases": [
@@ -219643,7 +219654,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "World University Rankings"
     },
     "Qi & Juxia, 2020": {
       "aliases": [
@@ -232256,21 +232267,6 @@
       ],
       "title": ""
     },
-    "SCIE 与 SSCI, 2008": {
-      "aliases": [
-        "SCIE 与 SSCI, 2008",
-        "SCIE 与 SSCI (2008)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "SCIE 与 SSCI, 2008"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
-      ],
-      "title": ""
-    },
     "SEAMEO RIHED, 2008": {
       "aliases": [
         "SEAMEO RIHED, 2008",
@@ -235775,7 +235771,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "The New Argonauts: Regional Advantage in a Global Economy"
     },
     "Sayer, 1992": {
       "aliases": [
@@ -241995,7 +241991,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Academic Ranking of World Universities"
     },
     "Shannon, 1991": {
       "aliases": [
@@ -258904,7 +258900,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "International university ranking systems and the idea of university excellence"
     },
     "Taylor & Porath, 2006": {
       "aliases": [
@@ -259143,7 +259139,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md",
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "The Way the Modern World Works: World Hegemony to World Impasse"
     },
     "Taylor, 1997": {
       "aliases": [
@@ -267988,7 +267984,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Talent Wars: The International Market for Academic Staff"
     },
     "University of Bristol, 2017": {
       "aliases": [
@@ -268342,7 +268338,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "A World of Difference: A Global Survey of University League Tables"
     },
     "Usher & Savino, 2007": {
       "aliases": [
@@ -290331,21 +290327,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
-      ],
-      "title": ""
-    },
-    "依据, 2009": {
-      "aliases": [
-        "依据, 2009",
-        "依据 (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "依据, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
       "title": ""
     },
