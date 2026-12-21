@@ -82,7 +82,7 @@ related_theories:
 related_persons: []
 status: draft
 created: 2026-08-26
-updated: 2026-12-20
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kazanci_Tinmaz_Sezgin_2023_SO"
@@ -138,7 +138,7 @@ journal: "SAGE Open"
 > [!method-panel] 研究设计
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
-> | **[[Scale Development\|量表编制程序]]**<br>Scale Development Protocol | 严格遵循 DeVellis (2017) 五阶段开发流程：文献提炼构念 $\rightarrow$ 生成 56 题初始题池（5 级李克特计分） $\rightarrow$ 5 位教育学专家[[Content Validity\|内容效度]]评审（运用[[Content Validity Index\|内容效度指数 CVI]] 与 CVR） $\rightarrow$ 12 位教师/校长可读性评估 $\rightarrow$ 现场施测。 |
+> | **[[Scale Development\|量表编制程序]]**<br>Scale Development Protocol | 严格遵循 DeVellis (2017) 五阶段开发流程：文献提炼构念 $\rightarrow$ 生成 56 题初始题池（5 级李克特计分） $\rightarrow$ 5 位教育学专家[[Content Validity\|内容效度]]评审（依专家意见修改题项，未报告 CVI 或 CVR） $\rightarrow$ 12 位教师/校长可读性评估 $\rightarrow$ 现场施测。 |
 > | **探索性因子分析**<br>[[Exploratory Factor Analysis\|Exploratory Factor Analysis (EFA)]] | 针对样本 1（$N=310$），采用主轴因子提取法（Principal Axis Factoring, PAF）与方差最大正交旋转（Varimax Rotation），依据题总相关（$> .30$）、因子载荷（$> .32$）与跨载荷差值（$> .10$）逐题筛选。 |
 > | **验证性因子分析**<br>[[Confirmatory Factor Analysis\|Confirmatory Factor Analysis (CFA)]] | 针对独立样本 2（$N=258$），使用极大似然估计（Maximum Likelihood, ML）与 LISREL 8.80 评估单因子、一阶四因子与二阶因子模型；通过[[Average Variance Extracted\|平均方差抽取量（AVE）]]、[[Composite Reliability\|组合信度（CR）]]与相关矩阵检验收敛与区分效度；运用多组 CFA 检验[[Measurement Invariance\|跨性别测量等值性]]（形态、弱、强与严格等值）。 |
 > | **差异与赋能分析**<br>Multivariate Analysis of Variance (MANOVA) | 建立 2×2 多[[Variable\|变量]][[Analysis of Variance\|方差分析]]模型，检验期刊追踪与开展科研对素养各维度的单独主效应、[[Interaction Effect\|交互效应]]与方差解释率。 |
@@ -189,7 +189,7 @@ journal: "SAGE Open"
 
 > [!proc] [[Scale Development\|量表编制]]与题池纯化五阶段程序
 > 1. **文献构念提炼与初始题池编制** 基于 [[Theory of Planned Behavior\|TPB]] 与 Weiss 模型编写 56 题初始题池，全面覆盖意识、态度、技能与使用四大理论领域。
-> 2. **同行专家[[Content Validity\|内容效度]]评审** 组织 5 位教育学专家运用[[Content Validity Index\|内容效度指数]]（CVI）与 Lawshe CVR 逐题打分，剔除表述模糊题项。
+> 2. **同行专家[[Content Validity\|内容效度]]评审** 组织 5 位教育学专家评审 56 题初始题池的内容效度，依专家意见改进题项的语义、清晰度、可读性与内容适切性。
 > 3. **一线教师可读性预试修正** 邀请 12 位中小学教师与学校管理者对题意清晰度与作答负荷进行定性评估与语言润色。
 > 4. **样本 1 现场施测与初筛净化** 在样本 1（$N=310$）施测，剔除 3 个题总相关低于 $.30$ 的题项，KMO 系数达 $.966$，Bartlett 球形检验极显著（$\chi^2 = 14332.69, p < .001$）。
 > 5. **公因子提取与载荷精简** 采用 PAF 主轴因子提取与 Varimax 正交旋转，依据载荷 $> .32$ 且跨载荷差值 $> .10$ 准则精简保留 20 题。

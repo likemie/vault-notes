@@ -29,7 +29,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 ---
@@ -84,11 +84,16 @@ updated: 2026-12-14
 
 ---
 
-> [!entry-map] 相关条目
+> [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Global Education]] | Concept | 全球视野是全球教育课程取向的核心培养目标。 |
-> | [[International Education]] | Concept | 在分析单位上与全球视野形成“国家中心 vs 跨国互联”的边界对比。 |
-> | [[Cosmopolitanism]] | Concept | 共享跨文化开放态度，并作为全球主义下国际教育的特征话语之一。 |
-> | [[International Education Ideology Framework]] | Theory | 将全球视野列入国际主义与世界主义的特征话语指标。 |
+> | [[Global Education]] | 概念 | 全球视野是全球教育课程取向的核心培养目标。 |
+> | [[International Education]] | 概念 | 在分析单位上与全球视野形成“国家中心 vs 跨国互联”的边界对比。 |
+> | [[Cosmopolitanism]] | 概念 | 共享跨文化开放态度，并作为全球主义下国际教育的特征话语之一。 |
+> | [[International Education Ideology Framework]] | 理论 | 将全球视野列入国际主义与世界主义的特征话语指标。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 梳理罗伯特·汉维（Hanvey, 1976）提出的全球视野五个向度，并将其纳入国际教育意识形态分析框架中的国际主义与世界主义特征话语指标（pp. 4, 21）。

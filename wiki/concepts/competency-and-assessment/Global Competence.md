@@ -69,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-16
+updated: 2026-12-21
 ---
 
 ---
@@ -86,6 +86,7 @@ updated: 2026-12-16
 > - 区别于 PISA 全球胜任力 — PISA 全球胜任力是经合组织于 2018 年将全球胜任力转化为计算机化认知测验与学生背景[[Questionnaire|问卷]]的具体跨国测评工具；全球胜任力本身则是更广泛的教育目标与政策素养概念，涵盖美国教育部战略、亚洲协会框架与高校全球学习等多重脉络。
 > - 区别于 [[International-mindedness|国际情怀]] — 国际情怀是[[International Baccalaureate|国际文凭组织]]围绕学习者品质建构的课程哲学；全球胜任力发端于国家竞争力与劳动力市场准备话语，更强调跨学科问题解决与全球事务处理能力，二者在 21 世纪技能语境下呈现显著交叠。[[Argument_Zhang_2021_SFE|(张玉娴等, 2021)]]
 > - 区别于 [[Global Citizenship|全球公民]] — 全球公民突出人权伦理、普遍价值与超越民族国家的公民身份；全球胜任力则更常被主权国家政府用以论证本国公民应对全球经济竞争与国际合作的实用能力需求。
+> - 区别于 [[Global Co-builder|全球共建者]] — 全球胜任力侧重普适性的跨文化与问题解决能力描述；中国本土化目标[[Global Co-builder|全球共建者]]则以[[Community of Shared Future for Mankind|人类命运共同体]]为价值根基、以共商共建共享为行动原则，强调在承认国家主权与文化边界的前提下参与全球治理。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
 
@@ -157,6 +158,7 @@ updated: 2026-12-16
 > | [[Multilingualism]] | 概念 | 美国 2018 年全球和文化素养八要素明确纳入的语言能力支柱。 |
 > | [[Global Engagement]] | 概念 | 与全球胜任力“采取行动”维度直接对应的跨国议题参与理念。 |
 > | [[21st Century Skills and Competencies Discourse]] | 概念 | 全球胜任力在当代教育改革中所嵌入的上位技能与素养话语体系。 |
+> | [[Global Co-builder]] | 概念 | 植根中国语境的国际理解教育本土化目标，与偏重通用能力描述的全球胜任力形成区分。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
 > | [[U.S. Department of Education International Strategy]] | 事实（政策） | 2012 年与 2018 年将全球胜任力及全球和文化素养确立为美国国家目标的顶层战略文件。 |
 > | [[OECD]] | 事实（机构） | 依托 PISA 2018 推动全球胜任力进入跨国比较评价的主要国际组织。 |
 
@@ -167,3 +169,4 @@ updated: 2026-12-16
 > - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 剖析经合组织在 PISA 2018 中对全球胜任力的多维操作化界定及其伴随的价值观预设与跨国测量争议。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 揭示全球胜任力如何支撑国际学校商业会议议程，并借 PISA 2018 测评催化发展中国家公立国际学校项目（[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, pp. 97–98, 112–113]]）。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 阐明 PISA 2018 去国家化的全球胜任力测评与 IB 课程取向同构，共同赋予高分体系象征性[[Transnational Accreditation|准跨国认证]]并拉动跨国课程需求（pp. 603–604）。
+> - [[Argument_Zhang_2026_EDR|张蓉 (2026)]] — 在界定中国国际理解教育本土化培养目标时，将侧重通用能力描述的全球胜任力与以人类命运共同体为价值根基的[[Global Co-builder|全球共建者]]加以区分。

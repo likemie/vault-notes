@@ -84,7 +84,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-26
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -92,21 +92,22 @@ updated: 2026-12-15
 > [!def] Global Citizenship
 > 全球公民（Global Citizenship，在教育研究中常延伸为全球公民教育 GCED）在教育语境中是一个关于能力、品质与责任维度的[[Analytic Framework\|分析框架]]，有别于一个法定的主权身份概念。它界定了使个体在全球互联的世界中有效行动、理解[[Multiculturalism|多元文化]]、践行社会正义并关注全球共同议题（如生态可持续性）的一组[[21st Century Skills and Competencies Discourse\|核心素养]]。这一概念挑战了基于[[Methodological Statism\|方法论国家主义]]（[[Methodological Nationalism]]）的传统国民身份认同。 (引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 87]] 与 [[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]])
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 这个概念指向一种超越主权国家边界的、跨文化的、生态关怀的受教育者身份（[[Educated Identity]]）重构。
 > - **用途** 用于评估高等教育及博士生特质（[[Graduate Attributes]]）在应对多元就业与国际化环境时的综合能力框架；在比较教育研究中，用于透视全球[[Discourse|话语]]政策流转中跨国非政府组织与超国家规训的合法化修辞。
 > - **边界** 不能与单纯用于跨国商业竞争的“[[Global Competence|全球胜任力]]”或局限于特定国家内部参与的“积极公民身份”等同，它更带有伦理关怀与去中心化认同。
 
-> [!citation-card] 关键表述
+> [!citation-card|notitle] 关键表述
 > 全球公民、人权与生态身份挑战了基于[[Methodological Statism\|方法论国家主义]]、国家集权 (statism) 及[[Methodological Educationism\|教育主义]]的传统国民身份。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]])
 
 > [!boundary]- 概念边界
 > - 不等于 [[Graduate Attributes\|毕业生特质]] — 毕业生特质是涵盖学术技能、团队协作和专业研究等在内的总集，全球公民仅是其中一个涉及[[Global Perspectives|全球视野]]与责任伦理的特定功能子域。
+> - 区别于 [[Global Co-builder|全球共建者]] — 全球公民多侧重抽象描述超越国家边界的普适个体身份；中国本土化概念[[Global Co-builder|全球共建者]]则以[[Community of Shared Future for Mankind|人类命运共同体]]为价值根基、以共商共建共享为行动原则，强调在承认国家主权与文化边界的前提下通过实际行动参与全球治理。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 > - 不适用于 — 完全排斥国际交流、以纯粹本土民族认同与狭隘意识形态输出为唯一职能的刚性封闭[[National Education|国民教育]]。
 
 ---
 
-> [!contrast-table] 概念辨析
+> [!contrast-table|notitle] 概念辨析
 > | 维度 | Global Citizenship (本概念) | Active Citizenship | Global Competence |
 > |------|--------|----------------|----------------|
 > | **空间与政治指向** | 超越国家边界的全球/地球认同，解构[[Methodological Nationalism\|方法论国家主义]]。 | 局限于主权国家内地方社区和国内政治的参与。 | 面向全球化劳动力市场的商业跨国流动与功能性技能。 |
@@ -170,6 +171,7 @@ updated: 2026-12-15
 > - **2005 — 博士公民意识呼吁** Nerad 率先呼吁博士培养必须超越单纯的学术专精，涵盖公民参与和世界公民身份（world citizenship）的承诺。(Nerad, 2005, 引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 87]])
 > - **2007 — [[International Baccalaureate|国际文凭]]的三阶段全球公民框架** 在后冷战全球化语境下，国际文凭组织前任总干事[[George Walker|乔治·沃克]]（George Walker）将全球公民培育划分为国际意识（食物、节日、服饰、名人和民俗）、全球意识（理解相互依存）与全球公民（基本人权与行动责任）三阶段，使课程重心从历史外语转向科学、技术、工程和数学（[[STEM Education|STEM]]）与商科。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 > - **2011 — 四维[[Analytic Framework\|分析框架]]建立** O'Brien 提出包含数字、文化与社会沟通的三素养分析框架，后经 Spronken-Smith (2018) 补充“环境素养”演变为经典的四维分析模式。(O'Brien, 2011, 引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, pp. 87–88]])
+> - **2022 — 纳入 UNESCO《1974年建议书》修订本** [[UNESCO|联合国教科文组织]]发布[[1974 UNESCO Recommendation on Education for International Understanding|《1974年建议书》]]修订本，将全球公民教育与[[Sustainability Education|可持续发展教育]]正式纳入框架体系，重申国际理解、合作与和平不可分割。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 > - **2022–2024 — 高教[[Graduate Attributes\|毕业生特质]]检视** Wong et al. 揭示英国本科高教特质的表面化修辞，Spronken-Smith et al. 将全球公民明确列为博士特质七域分类的独立维度，并通过[[Mixed Methods Research\|混合方法]]对 PhD 毕业生的实证数据进行了赤字确诊。([[Argument_Wong_2022_HERD\|Wong et al., 2022, p. 1347]]; [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, pp. 98–99]])
 
 ---
@@ -186,13 +188,13 @@ updated: 2026-12-15
 > > - **Simon (USU2)** 认为年轻一代本身就具有强烈的全球公民关怀，属于代际特征，高校无需在博士阶段重复教授。
 > > - **[[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al. (2024)]]** 指出校友的实证自评数据处于历史低点，混淆“关怀[[Student Attitude|态度]]”与“实际跨文化行动力”会导致培养体系的彻底缺位。
 
-> [!critique] 外部批评
+> [!critique|notitle] 外部批评
 > - **伞状术语下的政治模糊性** 比较教育学者指出，全球公民由于概念缺乏精确性，沦为政治上高度模糊（vagueness）的表面修辞，缺乏实际可供监督和测量的微观行为指标。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]])
 > - **地缘[[Re-Westernisation\|再西方化]]战略的代理** [[Revolutionism\|革命主义]]传统学者指出，当前的全球公民[[Discourse|话语]]实际上被注入了大量全球[[Competitiveness|竞争力]]和企业家的商业增殖价值，构成了维系既有不平等世界体系、配合世界秩序再西方化（re-Westernisation）的象征工具。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 429]])
 > - **抽象化导致的道德动员力不足** 朱莉·马修斯（Julie Matthews）与拉温德·西杜（Ravinder Sidhu）批评“全球公民”往往因过于抽象、脱离实际而缺乏情感与道德动员力，转而提出“全球取向的公民”（globally oriented citizens），强调个体应对地球上的“全球他者”（global others）承担责任，以挑战损害全人类利益的狭隘国家本位政策。[[Argument_Chiu_2012_JCST|(Matthews & Sidhu, 2005；转引自邱惟明, 2012)]]
 > - **“无乡之民”的[[Nationalism|民族主义]]政治攻击** 在民粹与民族主义语境中，全球公民常被等同于脱离普通民众的“国际精英”（Gardner-McTaggart, 2016）；英国首相特蕾莎·梅（Theresa May）于 2016 年保守党年会以“无乡之民”（citizen of nowhere）抨击世界公民理念，直接冲击了国际学校[[International-mindedness|国际情怀]]的道德正当性（Cambridge, 2017）。[[Argument_Bunnell_2019_Emerald_Ch02|(Bunnell, 2019, Ch. 2, pp. 72–74)]]
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 概念在实证操作时，容易面临高影响力体验（如国际外展、非官方组织志愿服务）在“一切时间服从文章科研”这一[[Scientific Hegemony|学术霸权]]文化面前的系统性边缘化。([[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 97]])
 
 ---
@@ -217,7 +219,21 @@ updated: 2026-12-15
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Graduate Attributes]] | 概念 | 全球公民构成高等教育与博士毕业生特质中的独立价值与能力域。 |
+> | [[Global Competence]] | 概念 | 相近的国际教育素养概念，更侧重劳动力市场准备与功能性跨文化能力。 |
+> | [[Global Co-builder]] | 概念 | 植根中国语境的对照概念，强调在承认国家主权与文化边界前提下参与全球治理。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+> | [[Education for International Understanding]] | 概念 | 全球公民教育于 2022 年被正式纳入联合国教科文组织国际理解教育建议书修订框架。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+> | [[International-mindedness]] | 概念 | 21 世纪在国际文凭话语中与全球公民交织演变的去政治化学习者品质概念。 |
+> | [[Methodological Nationalism]] | 概念 | 全球公民理念在理论上所挑战的以民族国家为边界的传统公民认同预设。 |
+> | [[1974 UNESCO Recommendation on Education for International Understanding]] | 政策 | 2022 年修订本正式纳入全球公民教育与可持续发展教育的国际教育法律文件。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al. (2024)]] — 在博士教育层面的七域[[Graduate Attributes\|毕业生特质]]分类中重铸了该域，细化了由环境素养、文化理解和全球视野构成的实证评估赤字。
 > - [[Argument_Wong_2022_HERD\|Wong et al. (2022)]] — 检视了英国高校本科毕业生特质[[Discourse|话语]]，指出了全球公民话语的极高纸面覆盖度与其极低的环境、外语应用度之间的张力。
 > - [[Argument_Klerides_2023_CE\|Klerides (2023)]] — 从 Wight 的三个传统理论深度剖析了该概念，指出了其在理性主义中的国际社会强化逻辑与在[[Revolutionism\|革命主义]]中的[[Geopolitics|地缘政治]][[Re-Westernisation\|再西方化]]实质。
@@ -225,3 +241,4 @@ updated: 2026-12-15
 > - [[Argument_Bunnell_2010_Discourse|Bunnell (2010)]] — 结合跨国资本家阶级的世界公民形象投射与伊恩·希尔的世界公民三层次框架，分析国际文凭全球公民培养在和平理想与商业导向间的折中。
 > - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 梳理国际文凭从世界公民转向三阶段全球公民框架的演变，揭示其新自由主义技能化与阶层再生产倾向。
 > - [[Argument_Bunnell_2019_Emerald\|Bunnell (2019)]] — 分析“全球公民”被污名为“国际精英”及“无乡之民”的政治话语如何冲击国际学校核心理念（[[Argument_Bunnell_2019_Emerald_Ch02\|Ch. 2, pp. 72–74]]）。
+> - [[Argument_Zhang_2026_EDR|张蓉 (2026)]] — 梳理全球公民教育纳入 UNESCO《1974年建议书》2022 年修订本的脉络，并将其与植根中国语境的[[Global Co-builder|全球共建者]]作出概念边界区分。
