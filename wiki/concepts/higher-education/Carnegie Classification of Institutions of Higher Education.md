@@ -99,7 +99,7 @@ updated: 2026-12-21
 > |---|---|---|---|
 > | **科研资源寡头集聚** | 揭示美国高教巨系统内科研支出向顶端少数研究型大学高度集中的金字塔格局 | 美国国家科技体系分层、联邦科研资助集中度分析 | [[Argument_Atkinson_2008_TIS\|Atkinson and Blanpied (2008)]] |
 > | **生态位分化与多元使命** | 阐明客观功能分类如何避免千校一面，促成文理学院与研究型大学互补共生 | 去中心化高教治理、院校定位与横向分工研究 | [[Argument_Atkinson_2008_TIS\|Atkinson and Blanpied (2008)]] |
-> | **平行分类与跨国扩散** | 说明 2005 年多套平行分类修订如何遏制排名化滥用并启发欧洲与中国分类改革 | 全球大学排名治理、欧洲多方案分类法与中国高校分类 | [[Argument_Marginson_2007_JSIE\|Marginson and van der Wende (2007)]] |
+> | **平行分类与跨国扩散** | 说明 2005 年多套平行分类修订如何遏制排名化滥用并启发欧洲与中国分类改革 | 全球大学排名治理、欧洲多方案分类法与中国高校分类 | [[Argument_Marginson_2007_JSIE\|Marginson & van der Wende (2007)]] |
 
 ---
 
@@ -135,4 +135,4 @@ updated: 2026-12-21
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Atkinson_2008_TIS|Atkinson and Blanpied (2008, pp. 43–46)]] — 借助 2006 年卡内基分类统计揭示美国仅 4.3% 的研究型大学承担绝大多数国家研发，并阐明功能分层对维护多元办学使命的作用。
-> - [[Argument_Marginson_2007_JSIE|Marginson and van der Wende (2007)]] — 指出卡内基分类在 2005 年以多套平行分类替代单一分类体系以抑制排名化滥用，并成为欧洲多方案院校分类法与中国高校分类探索的重要参照。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 指出卡内基分类在 2005 年以多套平行分类替代单一分类体系以抑制排名化滥用，并成为欧洲多方案院校分类法与中国高校分类探索的重要参照。

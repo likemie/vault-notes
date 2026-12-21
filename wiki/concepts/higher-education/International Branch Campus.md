@@ -54,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-12-13
+updated: 2026-12-21
 ---
 
 ---
@@ -169,7 +169,20 @@ updated: 2026-12-13
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 关系 |
+> |:---|:---|:---|
+> | [[Transnational Education]] | 概念 | 跨境高等教育的上位范畴，国际分校是其中实体投资最重、制度嵌入最深的办学形态。 |
+> | [[International Education Hubs]] | 概念 | 东道国通过政策优惠与集中规划吸引多所国际分校聚集的区域载体。 |
+> | [[Education Going Global]] | 概念 | 涵盖海外办学、职业培训与奖学金的国家总体战略，国际分校是其核心实体支点。 |
+> | [[Educational Diplomacy]] | 概念 | 以跨国教育合作服务大国外交与区域互信的政策工具，国际分校承担其制度延伸功能。 |
+> | [[Soft Power]] | 概念 | 国际分校借由学术声誉与文化交流向外投射国家影响力的核心目标与既有存量基础。 |
+> | [[Xiamen University Malaysia]] | 事实 | 中国高校在东南亚设立独立实体国际分校的代表性案例。 |
+> | [[Fudan University Budapest Campus]] | 事实 | 高层推动的国际分校遭遇东道国基层抗议与政治反弹的典型案例。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 结合厦门大学马来西亚分校与[[Fudan University Budapest Campus|复旦大学布达佩斯分校]]建设案例，系统论证海外独立校区在承担大国[[Soft Power|软实力]]投射与面对在地政治草根抵制时的复杂张力。
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022, pp. 84–85)]] — 考察中国大学在东南亚设立海外分校与合作办学项目（如厦门大学马来西亚分校、老挝苏州大学、泰国曼谷商学院）的软实力延展机制。
 > - [[Argument_He_2018_HEP|He and Wilkins (2018)]] — 对老挝、马来西亚和泰国的中国大学国际分校展开跨个案研究，揭示分校借用既有软实力与依附经贸硬实力的动力机制。

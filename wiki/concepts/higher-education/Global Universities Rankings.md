@@ -111,9 +111,9 @@ updated: 2026-12-21
 ---
 
 > [!def] Global Universities Rankings
-> 全球大学排名（Global Universities Rankings）是对各国高等教育机构（Higher Education Institutions, HEIs）进行比较性评估和排序的标准化量化工具系统。排名通过选定自然科学研究产出、[[Document|文献]]被引频次、跨国学术声誉调查和师生比等指标加权评分，生成连续排位的排行榜（league tables）。它不仅是提供给求学者与雇主的信息参考工具，更已演化为驱动国家高等教育政策转型、重塑院校战略规划并深层固化全球学术权力分层的核心评价基础设施（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 125–126]]）。
+> 全球大学排名（Global Universities Rankings）是对各国高等教育机构（Higher Education Institutions, HEIs）进行比较性评估和排序的标准化量化工具系统。排名通过选定自然科学研究产出、[[Document|文献]]被引频次、跨国学术声誉调查和师生比等指标加权评分，生成连续排位的排行榜（league tables）。它不仅是提供给求学者与雇主的信息参考工具，更已演化为驱动国家高等教育政策转型、重塑院校战略规划并深层固化全球学术权力分层的核心评价基础设施（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 125–126]]；[[Argument_Marginson_2007_JSIE|Marginson & van der Wende, 2007]]）。
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向跨越民族国家边界、运用统一度量衡对高等教育机构开展横向排序与价值估定的全球性竞争装置。
 > - **用途** 帮助研究者透视全球[[Knowledge-Based Economy|知识经济]]下高等教育的声望通货运作、[[Geopolitics|地缘政治]][[Space Production|空间生产]]以及[[Academic Capitalism|学术资本主义]]分层机制。
 > - **边界** 不等于单一主权国家内部运作的国内大学排名（national rankings），也不等同于基于底线合格标准的专业认证评估（accreditation）；不适合用于测量机构的多样化地方社会贡献与教学内涵增值。
@@ -130,7 +130,7 @@ updated: 2026-12-21
 
 ---
 
-> [!contrast-table] 全球大学排名与相关评价机制的区别
+> [!contrast-table|notitle] 全球大学排名与相关评价机制的区别
 > | 评估机制 | 空间范围与对象 | 核心导向与指标 | 评价逻辑与结果形态 |
 > |---|---|---|---|
 > | **全球大学排名**<br>Global Universities Rankings | 跨国界比较全球高等教育机构 | 硬科学科研产出、引文影响力指标与跨国学术声誉 | 制造连续的全球等级位次与[[Zero-Sum Competition\|零和竞争]] |
@@ -139,58 +139,34 @@ updated: 2026-12-21
 
 ---
 
-> [!dev-timeline] 全球大学排名的创制与演进历程
-> - **1983 年 — 国家排名的兴起**
->   - 1983 年《美国新闻与世界报道》（*U.S. News & World Report*）发布首个美国大学排名；随后加拿大《麦克林》（*Maclean's*）杂志与英国媒体相继推出本国高校排行榜，反映出国家内部公众求学选择与问责需求的上升（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 5–6]]）。
-> - **2003–2004 年 — 全球排名时代的开启与双雄并立**
->   - 上海交通大学高等教育研究所于 2003 年发布首个多国综合性的[[Academic Ranking of World Universities|世界大学学术排名]]（ARWU）；英国《泰晤士高等教育》（Times Higher Education）于 2004 年联合 [[Quacquarelli Symonds|QS]] 公司推出世界大学排名（THE），将跨国竞争机制正式推向全球舞台（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 131]]）。
-> - **2005–2010 年 — 排名体系的多元扩散与指标离散**
->   - 荷兰莱顿大学[[Science and Technology Studies|科学技术研究]]中心（[[CWTS Leiden Ranking]]）、西班牙[[National Research Council|国家研究委员会]] [[SCImago Institutions Rankings|SCImago]] 机构排名与独立后的 QS 世界大学排名相继[[Emergence|涌现]]。不同体系的指标分歧导致同一高校排位剧烈震荡（例如香港大学在 2007 年不同榜单中排位从第 8 名到 300 名开外），印证了排名作为价值建构而非客观镜子的社会学属性（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 10–11]]）。
-> - **2000 年代 — 跨国排行榜治理与排名焦虑的政治学批判**
->   - 里兹维与林加德等政策社会学家揭示，跨国绩效排行榜（league tables）已成为超国家教育治理的远程操控机制，引发主权国家与大学普遍的排名焦虑，将关于教育根本目的的公共讨论[[Alienation|异化]]为追求榜单排位的技术合规算计。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448)]]
-> - **2010 年代至今 — 全球扩散与南欧等外围国家的制度性脱节**
->   - 全球 84% 以上的[[Research Universities|研究型大学]]建立专门机构跟踪排名并指导战略资源分配（Hazelkorn, 2015）。[[José Luis García Garrido|何塞·路易斯·加西亚·加里多]]（[[José Luis García Garrido]]）揭示，在南欧西班牙，即便高校全面对标[[Bologna Process|博洛尼亚进程]]的学制改革修辞，在 ARWU 和 THE 榜单前列依然彻底缺席；同时西班牙作为[[EU|欧盟]][[Erasmus Programme|伊拉斯谟计划]]最大[[Study Abroad|留学]]生输入国，其[[Student Mobility|学生流动]]吸引力主要依赖气候、语言与生活成本，与全球排名的科研声誉呈现彻底的动机与指标脱节（[[Argument_Garcia_Garrido_2009_SpainEU|García Garrido, 2009, pp. 332–333]]）。
-> - **2019 年至今 — [[UN Sustainable Development Goals|联合国可持续发展目标]]影响力排名的衍生**
->   - THE 推出基于联合国[[UN Sustainable Development Goals|可持续发展目标]]（SDGs）的大学影响力排名，试图将评价维度从传统科学卓越拓展至社会正义、气候行动与性别平等，反映出全球排名逻辑对公共责任议题的回应与再吸收（[[Argument_Zapp_2022_Springer|Zapp, 2022, p. 147]]）。
-
----
-
 > [!factors] 全球大学排名兴起的动力结构
 > 排名在 20 世纪下半叶以来的迅猛崛起是多重结构性转型的交汇产物（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 130–131]]）：
-> - **[[Higher Education Massification|高等教育大众化]]与学生多元化**
->   学生群体的急剧扩张和生源[[Heterogeneity|异质性]]，催生了跨国界比较质量信息的高涨需求。
-> - **国内与国际市场竞争加剧**
->   高校在国家和国际层面争夺顶尖生源、领军师资与外部科研经费。
-> - **[[Internationalization of Higher Education|高等教育国际化]]与学术劳动力跨国流动**
->   跨国[[Scientific Mobility|学者流动]]与学位互认急需能够跨越国界的简化比较基准。
-> - **高等教育商业化与服务标签化**
->   教育在[[Quasi-market|准市场]]改革中被赋予服务商品属性，亟须便于消费者识别的质量标签。
-> - **后中等教育机构的多样化分化**
->   应用型院校与非传统学术机构的[[Emergence|涌现]]，迫使传统[[Research Universities|研究型大学]]寻求制度区隔标识。
-> - **[[Knowledge-Based Economy|知识经济]]与国家核心资产定位**
->   在[[Knowledge-Based Economy|知识经济]]时代，大学被视作决定[[Competitiveness|国家竞争力]]的核心战略资产。
-> - **国家竞争力晴雨表功能**
->   中央政府日益需要清晰直观的量化位次，作为评估本国高等教育全球实力的政策指针。
-> - **审计社会（Audit Society）问责风潮**
->   [[New Public Management|新公共管理]]浪潮推动量化考核与绩效可度量性成为公共机构的核心管理规范（Power, 1997）。
-
----
+> - **[[Higher Education Massification|高等教育大众化]]与学生多元化** 学生群体的急剧扩张和生源[[Heterogeneity|异质性]]，催生了跨国界比较质量信息的高涨需求。
+> - **国内与国际市场竞争加剧** 高校在国家和国际层面争夺顶尖生源、领军师资与外部科研经费。
+> - **[[Internationalization of Higher Education|高等教育国际化]]与学术劳动力跨国流动** 跨国[[Scientific Mobility|学者流动]]与学位互认急需能够跨越国界的简化比较基准。
+> - **高等教育商业化与服务标签化** 教育在[[Quasi-market|准市场]]改革中被赋予服务商品属性，亟须便于消费者识别的质量标签。
+> - **后中等教育机构的多样化分化** 应用型院校与非传统学术机构的[[Emergence|涌现]]，迫使传统[[Research Universities|研究型大学]]寻求制度区隔标识。
+> - **[[Knowledge-Based Economy|知识经济]]与国家核心资产定位** 在[[Knowledge-Based Economy|知识经济]]时代，大学被视作决定[[Competitiveness|国家竞争力]]的核心战略资产。
+> - **国家竞争力晴雨表功能** 中央政府日益需要清晰直观的量化位次，作为评估本国高等教育全球实力的政策指针。
+> - **审计社会（Audit Society）问责风潮** [[New Public Management|新公共管理]]浪潮推动量化考核与绩效可度量性成为公共机构的核心管理规范（Power, 1997）。
 
 > [!feature] 全球排名的系统性偏见维度
-> 跨国实证研究一致表明，主流全球大学排名存在层层累积的系统性倾斜（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 131–132]]）：
-> - **偏爱研究密集型机构**
->   以自然科学实验室与高频期刊成果发表为绝对重心，本科教学质量与本土公共服务功能被系统性边缘化。
-> - **偏爱英语圈大学**
->   以英文发表为主导的文献计量数据库（如 SCIE、[[Scopus]]）天然有利于以英语为母语的英美大学。
-> - **偏爱历史悠久的老牌名校**
->   学术声誉资本积累具有极强的[[Path Dependence|路径依赖]]效应，新兴学府在短期内难以撼动其长期积累的历史优势。
-> - **偏爱内部层级森严的高教体系**
->   资源高度集中于极少数塔尖学府的国家体系更易产出榜单常客，惩罚了推行均衡普惠与平均主义拨款的系统。
-> - **偏爱低内部多样性的单一模板**
->   将综合性自然科学研究大学确立为唯一正统模型，忽视专业学院与应用技术大学的独特价值。
+> 跨国实证研究一致表明，主流全球大学排名存在层层累积的系统性倾斜（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 131–132]]；[[Argument_Marginson_2007_JSIE|Marginson & van der Wende, 2007]]）：
+> - **偏爱研究密集型机构** 以自然科学实验室与高频期刊成果发表为绝对重心，本科教学质量与本土公共服务功能被系统性边缘化。
+> - **偏爱英语圈大学** 以英文发表为主导的文献计量数据库（如 SCIE、[[Scopus]]）与美式引文圈子天然有利于以英语为母语的英美大学。
+> - **偏爱历史悠久的老牌名校** 学术声誉资本积累具有极强的[[Path Dependence|路径依赖]]效应，新兴学府在短期内难以撼动其长期积累的历史优势。
+> - **偏爱内部层级森严的高教体系** 资源高度集中于极少数塔尖学府的国家体系更易产出榜单常客，惩罚了推行均衡普惠与平均主义拨款的系统。
+> - **偏爱低内部多样性的单一模板** 将综合性自然科学研究大学确立为唯一正统模型，忽视专业学院、应用技术大学与面向大众的超大型国立大学的独特价值。
 
 > [!exegesis]- 跨国差异的计量解释
-> 跨国计量经济学实证检验进一步证实了这种结构性倾斜。李等人（Li et al., 2011, p. 923）指出，大学排名跨国差异中的绝大部分比例，仅由四个基础[[Social Economy|社会经济]][[Variable|变量]]即可解释：一国的人均收入水平、人口规模、研发支出总额以及国家通用语言（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 132]]）。这表明全球排名在很大程度上反映的是既有地缘经济资源存量，而非单纯的机构办学效能。
+> 跨国计量经济学实证检验进一步证实了这种结构性倾斜。李等人（Li et al., 2011, p. 923）指出，大学排名跨国差异中的绝大部分比例，仅由四个基础[[Social Economy|社会经济]][[Variable|变量]]即可解释：一国的人均收入水平、人口规模、研发支出总额以及国家通用语言（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 132]]）。[[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] 进一步以国民总收入与人均国民总收入的乘积衡量国家经济实力，发现科研位次大体受国力与公共财政投入支配，公费普惠的欧洲体系在同等经济实力下科研根基更稳健。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
+
+> [!taxonomy] 新制度主义视角的权力根源
+> 尽管遭遇各界口诛笔伐，全球排名在政策与大学实践中的主导地位不仅未被削弱，反而持续深化。新制度主义揭示出这一现象的深层结构必然性（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 137–139]]）：
+> - **高等教育文化[[Champ|场域]]的声望饥渴** 高等教育不生产标准化物理商品，其产品具有高度默会性与不确定性，导致声望之于高等教育组织如同利润之于商业企业，成为生死攸关的合法性命脉（Gonzales & Núñez, 2014）。
+> - **现代组织的理性化自恋** 大学作为理性化行动主体，不可逆转地卷入被跨国比较的制度漩涡中，必须向外部世界展示可转移的最佳实践范本（Ramirez, 2013）。
+> - **内部微观治理的货币化嵌入** 引文计量指标、高被引科学家与顶级课题资助等排名要素已全面深度内嵌于高校内部的职称晋升、绩效考核与学院资源再分配中，重构了微观[[Knowledge Production|知识生产]]逻辑。
+> - **对第三方硬数据的绝对依赖** 排名机构采用全球商用引文索引数据库与[[Automaticity|自动化]]爬虫技术，使大学丧失了通过退出榜单抵制排名的技术可能性。
 
 ---
 
@@ -235,6 +211,14 @@ updated: 2026-12-21
 
 ---
 
+> [!concept-proposition] 命题五｜综合总榜同时拉大纵向等级差距并抹平横向院校特色，须以干净排名与多方案分类法加以制衡
+> **纵向分层与横向趋同悖论及制度制衡** 揭示单一综合排名既扩大院校贫富差距与人才身价断层，又压低职业及教学型院校地位，论证通过透明规则、分学科交互排名与多方案分类法维护高教多元使命的政策路径。
+
+> [!claim] [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]]
+> **纵向等级扩大与横向特色抹平的制度制衡** 综合排名热衷于放大高校与国家间的纵向权力落差，同时遮蔽各校在办学目的和院校类型上的横向特色：当综合[[Research Universities|研究型大学]]成为通往声望的唯一标尺，职业教育和本科教学强项因缺乏对应榜单而被边缘化，高教体系面临滑向单一模式的趋同压力。在公共政策层面，各国政府应通过多边机制推动透明、独立、方法严谨的“干净排名”（clean rankings），落实《柏林原则》，推广如[[CHE University Ranking|德国 CHE 大学排名]]一般的分学科交互查询模式，并引入欧洲多方案院校分类法与 2005 年[[Carnegie Classification of Institutions of Higher Education|卡内基分类]]平行框架，让排名服务于大学的多元使命。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
@@ -242,6 +226,18 @@ updated: 2026-12-21
 > | **政治经济学通货命题** | 排名在非货币竞争中充当核心通货与多价合法性装置，体制化放大马太效应 | 学术资本主义、大学资源寡头化与声望世袭 | Schulze-Cleven et al. |
 > | **跨境流动脱节命题** | 学生跨境流动动机受文化地理与生活成本驱动，与排名学术声誉存在结构性脱节 | 区域一体化学分互认、留学生流动与科研赤字悖论 | García Garrido |
 > | **超国家远程操控命题** | 跨国排行榜制造排名焦虑，支撑新公共管理对高校与主权国家的远程操控 | 国际指标联赛、超国家教育治理与政策话语异化 | Rizvi & Lingard |
+> | **分层趋同悖论与制度制衡** | 综合总榜同时拉大纵向等级并抹平横向特色，须借干净排名与多方案分类法护住多元使命 | 《柏林原则》、分学科交互排名与跨国院校分类改革 | Marginson & van der Wende |
+
+---
+
+> [!dev-timeline] 全球大学排名的创制与演进历程
+> - **1983 年 — 国家排名的兴起** 1983 年《美国新闻与世界报道》（*U.S. News & World Report*）发布首个美国大学排名；随后加拿大《麦克林》（*Maclean's*）杂志与英国媒体相继推出本国高校排行榜，反映出国家内部公众求学选择与问责需求的上升（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 5–6]]）。
+> - **2003–2004 年 — 全球排名时代的开启与双雄并立** 上海交通大学高等教育研究所于 2003 年发布首个多国综合性的[[Academic Ranking of World Universities|世界大学学术排名]]（ARWU）；英国《泰晤士高等教育》（Times Higher Education）于 2004 年联合 [[Quacquarelli Symonds|QS]] 公司推出世界大学排名（THE），将跨国竞争机制正式推向全球舞台（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 131]]）。
+> - **2005–2006 年 — 《柏林原则》与分学科交互排名制衡探索** 国际排名专家组（[[International Rankings Expert Group|IREG]]）联合联合国教科文组织与德国高等教育发展中心于 2006 年 5 月发布《柏林原则》，确立排名目的、指标设计、数据采集与结果发布的规范准则；同期[[CHE University Ranking|德国 CHE 大学排名]]摒弃全校总榜、改采在线分学科交互筛选，并向瑞士、奥地利等欧洲邻国扩展（[[Argument_Marginson_2007_JSIE|Marginson & van der Wende, 2007]]）。
+> - **2005–2010 年 — 排名体系的多元扩散与指标离散** 荷兰莱顿大学[[Science and Technology Studies|科学技术研究]]中心（[[CWTS Leiden Ranking]]）、西班牙[[National Research Council|国家研究委员会]] [[SCImago Institutions Rankings|SCImago]] 机构排名与独立后的 QS 世界大学排名相继[[Emergence|涌现]]。不同体系的指标分歧导致同一高校排位剧烈震荡（例如香港大学在 2007 年不同榜单中排位从第 8 名到 300 名开外），印证了排名作为价值建构而非客观镜子的社会学属性（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 10–11]]）。
+> - **2000 年代 — 跨国排行榜治理与排名焦虑的政治学批判** 里兹维与林加德等政策社会学家揭示，跨国绩效排行榜（league tables）已成为超国家教育治理的远程操控机制，引发主权国家与大学普遍的排名焦虑，将关于教育根本目的的公共讨论[[Alienation|异化]]为追求榜单排位的技术合规算计。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448)]]
+> - **2010 年代至今 — 全球扩散与南欧等外围国家的制度性脱节** 全球 84% 以上的[[Research Universities|研究型大学]]建立专门机构跟踪排名并指导战略资源分配（Hazelkorn, 2015）。[[José Luis García Garrido|何塞·路易斯·加西亚·加里多]]（[[José Luis García Garrido]]）揭示，在南欧西班牙，即便高校全面对标[[Bologna Process|博洛尼亚进程]]的学制改革修辞，在 ARWU 和 THE 榜单前列依然彻底缺席；同时西班牙作为[[EU|欧盟]][[Erasmus Programme|伊拉斯谟计划]]最大[[Study Abroad|留学]]生输入国，其[[Student Mobility|学生流动]]吸引力主要依赖气候、语言与生活成本，与全球排名的科研声誉呈现彻底的动机与指标脱节（[[Argument_Garcia_Garrido_2009_SpainEU|García Garrido, 2009, pp. 332–333]]）。
+> - **2019 年至今 — [[UN Sustainable Development Goals|联合国可持续发展目标]]影响力排名的衍生** THE 推出基于联合国[[UN Sustainable Development Goals|可持续发展目标]]（SDGs）的大学影响力排名，试图将评价维度从传统科学卓越拓展至社会正义、气候行动与性别平等，反映出全球排名逻辑对公共责任议题的回应与再吸收（[[Argument_Zapp_2022_Springer|Zapp, 2022, p. 147]]）。
 
 ---
 
@@ -257,28 +253,41 @@ updated: 2026-12-21
 > [!critique-method] [[Halo Effect|光环效应]]与对增值维度的漠视
 > 排名固化历史既得利益，完全不考察高校生源的起点差异与学业增值贡献。声誉调查在统计学上只是周而复始地再生产先验名气，扼杀了后发国家与弱势高校通过体制创新打破阶层固化的可能性（[[Argument_Marginson_2014_EJE|Marginson, 2014]]；[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 135]]）。
 
-> [!critique-method] 复合指标的任意加权与方法驱动的虚假波动
-> 综合排名将异质且低相关的指标（如声誉调查、师均引文与师生比）按任意权重压缩为单一总分，既违反特异性原则（以纯数量代理教学质量），也导致名次在真实绩效毫无变化时因权重调整、调查回收波动与方法变更而剧烈跳动。基于实质性、客观性、外部性、全面性、特异性、序数比例性、绩效对齐与透明度八项社会科学准则，单一指标体系（莱顿与 SCImago）的方法质量明显高于加权综合榜单（QS 与 THE）。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
+> [!critique-method] 复合指标的任意加权、营销失真与应试博弈
+> 综合排名将异质且低相关的指标（如声誉调查、师均引文与师生比）按任意权重压缩为单一总分，既违反特异性原则（以纯数量代理教学质量），也导致名次在真实绩效毫无变化时因权重调整、调查回收波动与方法变更而剧烈跳动。基于实质性、客观性、外部性、全面性、特异性、序数比例性、绩效对齐与透明度八项社会科学准则，单一指标体系（莱顿与 SCImago）的方法质量明显高于加权综合榜单（QS 与 THE）[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]。此外，泰晤士榜单因迎合跨境留学出口市场，使高校招生营销部门比科研人员更能拉高名次；美国 USNWR 榜单则诱使高校人为操纵录取流程并把助学金从贫困生需求资助转向抢高分生源的绩优奖学金（Kirp, 2004），暴露出综合总榜引发策略性博弈的深层风险。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
 
 > [!critique-logic] 象征与经济权力的操纵机器
 > 批判学者将全球排名界定为一种服务于跨国[[Neoliberalism|新自由主义]]精英利益的政治意识形态技术，它侵蚀了学术人员的自主[[Professional Judgment|专业判断]]，将教育降格为资本增殖与地缘博弈的工具（Amsler & Bolsmann, 2012, cited in [[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 132]]）。
 
 ---
 
-> [!taxonomy] 新制度主义视角的权力根源
-> 尽管遭遇各界口诛笔伐，全球排名在政策与大学实践中的主导地位不仅未被削弱，反而持续深化。新制度主义揭示出这一现象的深层结构必然性（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 137–139]]）：
-> - **高等教育文化[[Champ|场域]]的声望饥渴**
->   高等教育不生产标准化物理商品，其产品具有高度默会性与不确定性，导致声望之于高等教育组织如同利润之于商业企业，成为生死攸关的合法性命脉（Gonzales & Núñez, 2014）。
-> - **现代组织的理性化自恋**
->   大学作为理性化行动主体，不可逆转地卷入被跨国比较的制度漩涡中，必须向外部世界展示可转移的最佳实践范本（Ramirez, 2013）。
-> - **内部微观治理的货币化嵌入**
->   引文计量指标、高被引科学家与顶级课题资助等排名要素已全面深度内嵌于高校内部的职称晋升、绩效考核与学院资源再分配中，重构了微观[[Knowledge Production|知识生产]]逻辑。
-> - **对第三方硬数据的绝对依赖**
->   排名机构采用全球商用引文索引数据库与[[Automaticity|自动化]]爬虫技术，使大学丧失了通过退出榜单抵制排名的技术可能性。
+> [!empirical-divider]
+
+> [!ref-table]- 其他实证结果（无效应量）
+> <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
+>
+> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> |---|---|---|---|---|---|---|
+> | [[Argument_Marginson_2007_JSIE\|Marginson & van der Wende (2007)]] | 2003–2006 年 ARWU、THES 全球榜单、38 国/地区经济实力数据、ISI 高被引科学家与 736 项诺贝尔奖 | 跨国排名指标对比与国际统计二手分析 | 百强国别占比、泰晤士澳加反差、高被引科学家与诺奖高收入国占比、欧洲前 50 强席位 | 2006 年交大百强中英语国家占 71%（美 54、英 11、加 4、澳 2）；2005 年泰晤士百强澳大利亚占 12 所而加拿大仅 3 所；2006 年 ISI 高被引科学家美国 3,614 人、中国 20 人；截至 2003 年 1 月 736 项诺奖中高收入国家占 91.0%；欧洲在交大与泰晤士前 50 强分占 9 席与 12 席 | — | 揭示不同榜单权重与语言、营销、公费投入结构造成的剧烈国别偏斜，指标本身无法测量本科教学增值 |
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Research Universities]] | 概念 | 全球大学排名唯一通用的跨国比较标尺，主导榜单指标设定与院校分层逻辑。 |
+> | [[Halo Effect]] | 概念 | 解释排名声誉调查如何反复再生产既有老牌名校名气的认知偏误机制。 |
+> | [[Carnegie Classification of Institutions of Higher Education]] | 概念 | 美国 2005 年转向多套平行分类的高校分类体系，构成制衡单维综合排名的参照框架。 |
+> | [[Anglo-American Academic Hegemony]] | 概念 | 全球排名借英语引文数据库与诺奖权重持续放大的结构性学术权力优势。 |
+> | [[Academic Capitalism]] | 理论 | 阐释全球排名在学术场域中充当非货币通货与资源配置轴线的政治经济学视角。 |
+> | [[Academic Ranking of World Universities]] | 事实 | 2003 年由上海交通大学发布的首个全球综合研究型大学学术排名。 |
+> | [[Times Higher Education World University Rankings]] | 事实 | 2004 年起发布、高权重纳入声誉调查与国际化指标的全球商业大学榜单。 |
+> | [[CHE University Ranking]] | 事实 | 德国摒弃全校总榜、采用分学科交互查询的制衡型大学排名实践。[[Argument_Marginson_2007_JSIE\|(Marginson & van der Wende, 2007)]] |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Zhu_Yang_2023_HEP|Zhu and Yang (2023)]] — 实证揭示国际学科排名的位次提升（如清华、北大在 THE 与 QS 工程学科排名前十）对东南亚优秀学生跨国流向的强劲吸纳效能，促使国际生源以学科排行榜为依据放弃本国顶尖高校转学中国理工名校（pp. 646–648）。
 > - [[Argument_Boyadjieva_2022_Springer|Boyadjieva (2022, pp. 125–139)]] — 宏观综述全球大学排名的兴起动因、系统性方法学偏见及新制度主义体制不可避免性机制。
 > - [[Argument_Thompson_2022_Promising_Student|Thompson et al. (2022, pp. 219–226)]] — 揭示全球排名作为[[Geopolitics|地缘政治]]装置的基础设施属性，以及高校开发[[Online Self-Assessment|在线自评工具]]开展[[Preemptive Governance|预判性治理]]的微观实践。
@@ -288,5 +297,5 @@ updated: 2026-12-21
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, pp. 447–448)]] — 揭示跨国绩效排行榜如何制造排名焦虑，将教育政策辩论从目的辨析异化为名次算计并落实远程操控。
 > - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014, p. 199)]] — 揭示[[OECD|经合组织]]在发起 [[OECD AHELO Project|AHELO]] 项目时批判商业世界大学排名过度偏向科研声誉与规模，借此建构高校教学信息缺口并确立自身提供中立学习成效评价的合法威权。
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 通过 2006 与 2009 年 ARWU 及 THE-QS 的多尺度地理比较，证明指标类型与时间跨度差异会塑造截然不同的全球空间图景（欧美老牌中心与亚太新兴枢纽的张力），并强化了 [[Anglo-American Academic Hegemony|英美学术霸权]]。
-> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 对比上海交大与泰晤士排名的指标偏见及跨国科研经济分布，论证综合榜单加剧纵向分层与横向趋同，提出以《柏林原则》、[[Correlated and Hierarchical Effects Model|CHE]] 大学排名与多方案分类法加以制衡。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 对比上海交大与泰晤士排名的指标偏见及跨国科研经济分布，论证综合榜单加剧纵向分层与横向趋同，提出以《柏林原则》、[[CHE University Ranking|CHE 大学排名]]与多方案分类法加以制衡。
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 提出六项数据质量与两项行为效应准则评估六大全球排名，指出莱顿与 SCImago 方法质量最高，呼吁停发 QS 与 THE 单一总榜并转向分项与分档比较。

@@ -80,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-08
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 ---
@@ -170,6 +170,7 @@ updated: 2026-12-17
 
 > [!dev-timeline] 概念演变
 > - **2001–2009 — 测评引爆与自发外宣响应** 首届 PISA 测试放榜后芬兰名列前茅，引发全球考察热潮，官方与学者主要通过被动接待外宾与学术研讨会传播经验，教育出口处于自发萌芽期。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 8)]]
+> - **2007 — GATS 贸易博弈与大学排名的商业出口扭曲** [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] 指出，在 [[GATS and Trade in Education Services|GATS]] 与 WTO 谈判中，OECD 各国普遍维护本国高教主权，教育出口国常要求他国大幅开放市场，幅度远超自身国内愿意放开的底线；同时，泰晤士高教增刊（THES）排名迎合跨境留学出口市场，2005 年前 100 名中澳大利亚占据 12 席而科研与生均经费更强的加拿大仅占 3 席，反映出商业招生扩张对排名声誉的放大效应。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
 > - **2010 — 国家战略确立与立法破冰** 芬兰教育与文化部正式颁布《芬兰教育出口战略：战略方针与举措概要》，确立教育是可向国际市场输出的高附加值服务产品，规划六大产品序列，开启公立大学收取学费的试点与立法松绑。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, p. 382)]]; [[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
 > - **2017 至今 — 品牌集群构建与全渠道输出深化** 芬兰出台《[[Action Plan for Global Education Brand Finland|全球教育品牌芬兰行动计划]]》，组建官方出口集群 [[Education Finland]]，联动新媒体门户与多边国际组织，将教育出口深度融入[[Nation Branding|国家品牌]]战略与全球教育治理。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, pp. 7–8)]] 英国则自 2012 年伦敦奥运会后借 “非凡英国”倡议 推动精英私校海外[[Satellite College|卫星学院]]扩张（2014–2018 年数量翻倍至 47–57 所，2018 年首相访华进一步签署 5 亿英镑贸易协议），将海外办学转化为服务后脱欧经济的稳定出口创收渠道。[[Argument_Bunnell_2019_Emerald_Ch04|(Bunnell, 2019, Ch. 4, pp. 109–112)]]
 > - **2018 — 新兴经济体境外分校教育出口与硬实力依附** [[Argument_He_2018_HEP|He and Wilkins (2018)]] 结合老挝、马来西亚与泰国的实体分校实证，指出新兴国家开展跨境高等教育出口直接依托东道国既有文化软实力存量，生源吸附以母国经贸硬实力和投资创造的高薪就业为根本支撑。[[Argument_He_2018_HEP|(He & Wilkins, 2018, pp. 326, 333–335)]]
@@ -195,18 +196,18 @@ updated: 2026-12-17
 ---
 
 > [!empirical-divider]
+
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
+> <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> > [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
-> > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
-> >
-> > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
-> > |---|---|---|---|---|---|---|
-> > | [[Argument_Hardy_2023_CE\|Hardy et al. (2023)]] | 英国资格监管办公室（Ofqual）监管的全球学历证书出口市场（2020 年） | 跨国自传式案例分析与官方数据引述（Barcham, 2021） | 英国全球学历证书颁发规模 | 2020 年英国在全球共颁发 489 万份（4.89M）学历证书 | 官方统计规模数据 | 反映英国学历出口市场的庞大规模及监管机构在疫情应急算法中的双重治理困境 |
->
-> ---
->
-> > [!entry-map] 条目关联
->
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> |---|---|---|---|---|---|---|
+> | [[Argument_Hardy_2023_CE\|Hardy et al. (2023)]] | 英国资格监管办公室（Ofqual）监管的全球学历证书出口市场（2020 年） | 跨国自传式案例分析与官方数据引述（Barcham, 2021） | 英国全球学历证书颁发规模 | 2020 年英国在全球共颁发 489 万份（4.89M）学历证书 | 官方统计规模数据 | 反映英国学历出口市场的庞大规模及监管机构在疫情应急算法中的双重治理困境 |
+> | [[Argument_Marginson_2007_JSIE\|Marginson & van der Wende (2007)]] | 2005 年泰晤士高教增刊（THES）全球大学前 100 名中的澳大利亚与加拿大高校 | 跨国高教体系与大学排名指标比较（援引 World University Rankings, 2005） | 2005 年 THES 前 100 名上榜高校数 | 澳大利亚 12 所；加拿大 3 所 | 榜单计数比较 | 澳大利亚大规模商业化招收留学生推高排名国际化指标，导致排名结果偏离两国实际科研与生均经费实力 |
+
+---
+
+> [!entry-map] 条目关联
 > | 条目 | 类型 | 关系 |
 > |:---|:---|:---|
 > | [[Nation Branding]] | 概念 | 教育出口的核心声誉背书与官方公关载体，为其构建全球商业吸引力。 |
@@ -221,6 +222,7 @@ updated: 2026-12-17
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 剖析 OECD 国家在 GATS 与 WTO 谈判中要求他国开放幅度远超自身底线的不对称立场，并以 2005 年 THES 前 100 名（澳大利亚 12 席 vs. 加拿大 3 席）揭示商业留学出口与排名声誉的扭曲联动。
 > - [[Argument_He_2018_HEP|He and Wilkins (2018)]] — 对老挝、马来西亚与泰国三所中国境外实体分校展开实证比较，揭示新兴经济体高教服务出口如何借用既有文化软实力存量，以及生源需求对经贸硬实力外溢的深层依附（pp. 326, 333–335）。
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 结合教育枢纽三类型理论，界定教育服务出口作为学生枢纽的核心功能，以及向人才与知识[[Innovation Hub|创新枢纽]]的演进路径。
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 运用后结构主义政策分析与 WPR 框架，解剖芬兰政府教育出口计划如何将公立教育表征为受制于法律和缺乏商业技能的问题，进而建构国家竞争导向的治理理性（pp. 377–393）。
