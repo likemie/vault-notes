@@ -2250,6 +2250,8 @@
     "Barlow et al. (2009)": "Barlow et al., 2009",
     "Barlow et al., 2009": "Barlow et al., 2009",
     "Barlow, 2014": "Barlow, 2014",
+    "Barnard (2018)": "Barnard, 2018",
+    "Barnard, 2018": "Barnard, 2018",
     "Barnes & Cross (2020)": "Barnes & Cross, 2020",
     "Barnes & Cross (2021)": "Barnes & Cross, 2021",
     "Barnes & Cross, 2020": "Barnes & Cross, 2020",
@@ -2856,8 +2858,6 @@
     "Benjamin (1992)": "Benjamin, 1992",
     "Benjamin F. Jones (2009)": "Benjamin F. Jones, 2009",
     "Benjamin F. Jones, 2009": "Benjamin F. Jones, 2009",
-    "Benjamin Wermund (2017)": "Benjamin Wermund, 2017",
-    "Benjamin Wermund, 2017": "Benjamin Wermund, 2017",
     "Benjamin et al. (2000)": "Benjamin et al., 2000",
     "Benjamin et al., 2000": "Benjamin et al., 2000",
     "Benjamin, 1936": "Benjamin, 1936",
@@ -4049,11 +4049,13 @@
     "Brands & Gaddis (2021)": "Brands & Gaddis, 2021",
     "Brands & Gaddis, 2021": "Brands & Gaddis, 2021",
     "Brankovic (2018)": "Brankovic, 2018",
+    "Brankovic (2019)": "Brankovic, 2019",
     "Brankovic et al. (2018)": "Brankovic et al., 2018",
     "Brankovic et al. (2022)": "Brankovic et al., 2022",
     "Brankovic et al., 2018": "Brankovic et al., 2018",
     "Brankovic et al., 2022": "Brankovic et al., 2022",
     "Brankovic, 2018": "Brankovic, 2018",
+    "Brankovic, 2019": "Brankovic, 2019",
     "Brantly Womack (2012)": "Brantly Womack, 2012",
     "Brantly Womack, 2012": "Brantly Womack, 2012",
     "Branz-Spall et al. (2003)": "Branz-Spall et al., 2003",
@@ -4139,8 +4141,6 @@
     "Bremner (2021)": "Bremner, 2021",
     "Bremner, 2021": "Bremner, 2021",
     "Brennan (2007)": "Brennan, 2007",
-    "Brennan Barnard (2018)": "Brennan Barnard, 2018",
-    "Brennan Barnard, 2018": "Brennan Barnard, 2018",
     "Brennan, 2007": "Brennan, 2007",
     "Brenner (1975)": "Brenner, 1975",
     "Brenner (2004)": "Brenner, 2004",
@@ -4180,8 +4180,6 @@
     "Brian Holmes, 1965": "Brian Holmes, 1965",
     "Brian Holmes, 1981": "Brian Holmes, 1981",
     "Brian Holmes, 1984": "Brian Holmes, 1984",
-    "Brian Leiter (2013)": "Brian Leiter, 2013",
-    "Brian Leiter, 2013": "Brian Leiter, 2013",
     "Brian Pusser & Sarah Turner (2004)": "Brian Pusser & Sarah Turner, 2004",
     "Brian Pusser & Sarah Turner, 2004": "Brian Pusser & Sarah Turner, 2004",
     "Brian Rowan (1977)": "Brian Rowan, 1977",
@@ -9080,8 +9078,6 @@
     "Elizabeth Anderson, 2012": "Elizabeth Anderson, 2012",
     "Elizabeth Eisenstein (1968)": "Elizabeth Eisenstein, 1968",
     "Elizabeth Eisenstein, 1968": "Elizabeth Eisenstein, 1968",
-    "Elizabeth Redden (2013)": "Elizabeth Redden, 2013",
-    "Elizabeth Redden, 2013": "Elizabeth Redden, 2013",
     "Elken et al. (2018)": "Elken et al., 2018",
     "Elken et al., 2018": "Elken et al., 2018",
     "Elledge (2013)": "Elledge, 2013",
@@ -10387,8 +10383,6 @@
     "France, 1993": "France, 1993",
     "Frances (1992)": "Frances, 1992",
     "Frances, 1992": "Frances, 1992",
-    "Francie Diep (2022)": "Francie Diep, 2022",
-    "Francie Diep, 2022": "Francie Diep, 2022",
     "Francis (2010)": "Francis, 2010",
     "Francis (2019)": "Francis, 2019",
     "Francis Fukuyama (1989)": "Francis Fukuyama, 1989",
@@ -11000,6 +10994,8 @@
     "Gao, 1923": "Gao, 1923",
     "Gao, 2013": "Gao, 2013",
     "Gao, 2023": "Gao, 2023",
+    "Gapper (2021)": "Gapper, 2021",
+    "Gapper, 2021": "Gapper, 2021",
     "Garaigordobil (1995)": "Garaigordobil, 1995",
     "Garaigordobil, 1995": "Garaigordobil, 1995",
     "Garcia & Cain (2024)": "Garcia & Cain, 2024",
@@ -14090,6 +14086,7 @@
     "Holmes (1989)": "Holmes, 1989",
     "Holmes (2013a)": "Holmes, 2013a",
     "Holmes (2013b)": "Holmes, 2013b",
+    "Holmes (2020)": "Holmes, 2020",
     "Holmes et al. (2006)": "Holmes et al., 2006",
     "Holmes et al., 2006": "Holmes et al., 2006",
     "Holmes, 1965": "Holmes, 1965",
@@ -14103,6 +14100,7 @@
     "Holmes, 2013": "Holmes, 2013a",
     "Holmes, 2013a": "Holmes, 2013b",
     "Holmes, 2013b": "Holmes, 2013b",
+    "Holmes, 2020": "Holmes, 2020",
     "Holmlund et al. (2010)": "Holmlund et al., 2010",
     "Holmlund et al., 2010": "Holmlund et al., 2010",
     "Holmström (1989)": "Holmström, 1989",
@@ -14715,6 +14713,8 @@
     "IQB (2016)": "IQB, 2016",
     "IQB, 2006": "IQB, 2006",
     "IQB, 2016": "IQB, 2016",
+    "IREG (2022)": "IREG, 2022",
+    "IREG, 2022": "IREG, 2022",
     "ISC (2018)": "ISC, 2018",
     "ISC Research (2018)": "ISC Research, 2018",
     "ISC Research, 2018": "ISC Research, 2018",
@@ -15480,8 +15480,6 @@
     "John Elliott, 1991": "John Elliott, 1991",
     "John Flavell (1976)": "John Flavell, 1976",
     "John Flavell, 1976": "John Flavell, 1976",
-    "John Gapper (2021)": "John Gapper, 2021",
-    "John Gapper, 2021": "John Gapper, 2021",
     "John Gargani (2019)": "John Gargani, 2019",
     "John Gargani, 2019": "John Gargani, 2019",
     "John Hattie (2003)": "John Hattie, 2003",
@@ -17300,9 +17298,10 @@
     "Kraus (2005)": "Kraus, 2005",
     "Kraus, 2004": "Kraus, 2004",
     "Kraus, 2005": "Kraus, 2005",
-    "Krause (2021)": "Krause, 2021",
-    "Krause, 2021": "Krause, 2021",
-    "Krause, 2021b": "Krause, 2021",
+    "Krause (2021a)": "Krause, 2021a",
+    "Krause (2021b)": "Krause, 2021b",
+    "Krause, 2021a": "Krause, 2021a",
+    "Krause, 2021b": "Krause, 2021b",
     "Krauss (2018)": "Krauss, 2018",
     "Krauss, 2018": "Krauss, 2018",
     "Kraut & Resnick (2012)": "Kraut & Resnick, 2012",
@@ -21116,8 +21115,6 @@
     "Michael Sadler, 1900": "Michael Sadler, 1900",
     "Michael Sauder & Wendy Espeland (2009)": "Michael Sauder & Wendy Espeland, 2009",
     "Michael Sauder & Wendy Espeland, 2009": "Michael Sauder & Wendy Espeland, 2009",
-    "Michael Sauder (2007)": "Michael Sauder, 2007",
-    "Michael Sauder, 2007": "Michael Sauder, 2007",
     "Michael Scriven (1967)": "Michael Scriven, 1967",
     "Michael Scriven, 1967": "Michael Scriven, 1967",
     "Michael Spence (1973)": "Michael Spence, 1973",
@@ -24314,9 +24311,7 @@
     "Philbrick (2002)": "Philbrick, 2002",
     "Philbrick, 2002": "Philbrick, 2002",
     "Philip Altbach (1991)": "Philip Altbach, 1991",
-    "Philip Altbach (2012)": "Philip Altbach, 2012",
     "Philip Altbach, 1991": "Philip Altbach, 1991",
-    "Philip Altbach, 2012": "Philip Altbach, 2012",
     "Philip Cooke (1992)": "Philip Cooke, 1992",
     "Philip Cooke, 1992": "Philip Cooke, 1992",
     "Philip G. Cerny (1990)": "Philip G. Cerny, 1990",
@@ -24451,10 +24446,8 @@
     "Pierre Bourdieu & Jean-Claude Passeron (1979)": "Pierre Bourdieu & Jean-Claude Passeron, 1979",
     "Pierre Bourdieu & Jean-Claude Passeron, 1979": "Pierre Bourdieu & Jean-Claude Passeron, 1979",
     "Pierre Bourdieu (1979)": "Pierre Bourdieu, 1979",
-    "Pierre Bourdieu (1990)": "Pierre Bourdieu, 1990",
     "Pierre Bourdieu (2003)": "Pierre Bourdieu, 2003",
     "Pierre Bourdieu, 1979": "Pierre Bourdieu, 1979",
-    "Pierre Bourdieu, 1990": "Pierre Bourdieu, 1990",
     "Pierre Bourdieu, 2003": "Pierre Bourdieu, 2003",
     "Pierson & Castles (2002)": "Pierson & Castles, 2002",
     "Pierson & Castles, 2002": "Pierson & Castles, 2002",
@@ -25064,8 +25057,6 @@
     "Qi & Zhang, 2008": "Qi & Zhang, 2008",
     "Qian & Alvermann (1995)": "Qian & Alvermann, 1995",
     "Qian & Alvermann, 1995": "Qian & Alvermann, 1995",
-    "Qian Tang (2013)": "Qian Tang, 2013",
-    "Qian Tang, 2013": "Qian Tang, 2013",
     "Qiang et al. (2020)": "Qiang et al., 2020",
     "Qiang et al., 2020": "Qiang et al., 2020",
     "Qin (2017)": "Qin, 2017",
@@ -25449,6 +25440,8 @@
     "Reckhow, 2013": "Reckhow, 2013",
     "Reckwitz (2002)": "Reckwitz, 2002",
     "Reckwitz, 2002": "Reckwitz, 2002",
+    "Redden (2013)": "Redden, 2013",
+    "Redden, 2013": "Redden, 2013",
     "Redding & Nguyen (2020)": "Redding & Nguyen, 2020",
     "Redding & Nguyen, 2020": "Redding & Nguyen, 2020",
     "Reddy (2012)": "Reddy, 2012",
@@ -25728,8 +25721,6 @@
     "Richard Florida & Martin Kenney, 1992": "Richard Florida & Martin Kenney, 1992",
     "Richard Harker (1995)": "Richard Harker, 1995",
     "Richard Harker, 1995": "Richard Harker, 1995",
-    "Richard Holmes (2020)": "Richard Holmes, 2020",
-    "Richard Holmes, 2020": "Richard Holmes, 2020",
     "Richard Hycner (1985)": "Richard Hycner, 1985",
     "Richard Hycner, 1985": "Richard Hycner, 1985",
     "Richard L. Sklar (1976)": "Richard L. Sklar, 1976",
@@ -30368,7 +30359,9 @@
     "Tang & He (2023)": "Tang & He, 2023",
     "Tang & He, 2023": "Tang & He, 2023",
     "Tang (2000)": "Tang, 2000",
+    "Tang (2013)": "Tang, 2013",
     "Tang, 2000": "Tang, 2000",
+    "Tang, 2013": "Tang, 2013",
     "Tangel (1992)": "Tangel, 1992",
     "Tangel, 1992": "Tangel, 1992",
     "Tanjung et al. (2022)": "Tanjung et al., 2022",
@@ -32845,6 +32838,8 @@
     "Werdiningsih et al., 2024": "Werdiningsih et al., 2024",
     "Werkheiser (2014)": "Werkheiser, 2014",
     "Werkheiser, 2014": "Werkheiser, 2014",
+    "Wermund (2017)": "Wermund, 2017",
+    "Wermund, 2017": "Wermund, 2017",
     "Werner & Zimmermann (2006)": "Werner & Zimmermann, 2006",
     "Werner & Zimmermann, 2006": "Werner & Zimmermann, 2006",
     "Werner (1997)": "Werner, 1997",
@@ -35674,8 +35669,6 @@
     "熊静和余秀兰, 2015": "熊静和余秀兰, 2015",
     "爱因斯坦 (2013)": "爱因斯坦, 2013",
     "爱因斯坦, 2013": "爱因斯坦, 2013",
-    "爱思唯尔 (2021)": "爱思唯尔, 2021",
-    "爱思唯尔, 2021": "爱思唯尔, 2021",
     "牛新春 (2018)": "牛新春, 2018",
     "牛新春, 2018": "牛新春, 2018",
     "牛新春和郑雅君 (2018)": "牛新春和郑雅君, 2018",
@@ -42694,7 +42687,7 @@
         "Altbach, 2012",
         "Altbach (2012)"
       ],
-      "doi": "",
+      "doi": "10.1080/00091383.2012.636001",
       "identity_keys": [
         "Altbach, 2012"
       ],
@@ -42702,7 +42695,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "The globalization of college and university rankings"
     },
     "Altenburg, 2016": {
       "aliases": [
@@ -43565,7 +43558,7 @@
         "Amsler & Bolsmann, 2012",
         "Amsler & Bolsmann (2012)"
       ],
-      "doi": "",
+      "doi": "10.1080/01425692.2011.649835",
       "identity_keys": [
         "Amsler & Bolsmann, 2012"
       ],
@@ -43575,14 +43568,14 @@
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
         "wiki/concepts/higher-education/Global Universities Rankings.md"
       ],
-      "title": ""
+      "title": "University ranking as social exclusion"
     },
     "Amsler, 2014": {
       "aliases": [
         "Amsler, 2014",
         "Amsler (2014)"
       ],
-      "doi": "",
+      "doi": "10.3354/esep00136",
       "identity_keys": [
         "Amsler, 2014"
       ],
@@ -43590,7 +43583,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "University ranking: A dialogue on turning towards alternatives"
     },
     "Anand & Singh, 2011": {
       "aliases": [
@@ -49758,7 +49751,7 @@
         "Bacevic, 2019",
         "Bacevic (2019)"
       ],
-      "doi": "",
+      "doi": "10.1080/02691728.2019.1638990",
       "identity_keys": [
         "Bacevic, 2019"
       ],
@@ -49766,7 +49759,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Knowing neoliberalism"
     },
     "Bach et al., 2009": {
       "aliases": [
@@ -52884,6 +52877,21 @@
       ],
       "title": ""
     },
+    "Barnard, 2018": {
+      "aliases": [
+        "Barnard, 2018",
+        "Barnard (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Barnard, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+      ],
+      "title": "End college rankings: An open letter to the owners and editors of U.S. News And World Report"
+    },
     "Barnes & Cross, 2020": {
       "aliases": [
         "Barnes & Cross, 2020",
@@ -53538,7 +53546,7 @@
         "Barron, 2017",
         "Barron (2017)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10734-016-0022-z",
       "identity_keys": [
         "Barron, 2017"
       ],
@@ -53546,7 +53554,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "The Berlin principles on Ranking Higher Education Institutions: Limitations, legitimacy, and value conflict"
     },
     "Barron-McKeagney, 2003": {
       "aliases": [
@@ -54549,7 +54557,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Ranking confession"
     },
     "Baty, 2013": {
       "aliases": [
@@ -54564,7 +54572,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "An evolving methodology: The Times Higher Education World University Rankings"
     },
     "Baty, 2018": {
       "aliases": [
@@ -54579,7 +54587,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "This is why we publish the World University Rankings"
     },
     "Bau & Das, 2017": {
       "aliases": [
@@ -57357,21 +57365,6 @@
       ],
       "title": ""
     },
-    "Benjamin Wermund, 2017": {
-      "aliases": [
-        "Benjamin Wermund, 2017",
-        "Benjamin Wermund (2017)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Benjamin Wermund, 2017"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
-      ],
-      "title": ""
-    },
     "Benjamin et al., 2000": {
       "aliases": [
         "Benjamin et al., 2000",
@@ -58446,7 +58439,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Why the U.S. News and World Report Law School Rankings are both useful and important"
     },
     "Berger-Grabner, 2022": {
       "aliases": [
@@ -60036,7 +60029,7 @@
         "Biagioli et al., 2019",
         "Biagioli et al. (2019)"
       ],
-      "doi": "",
+      "doi": "10.1016/j.respol.2018.10.025",
       "identity_keys": [
         "Biagioli et al., 2019"
       ],
@@ -60044,7 +60037,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Academic misconduct, misrepresentation, and gaming: A reassessment"
     },
     "Biagioli, 2002": {
       "aliases": [
@@ -63252,7 +63245,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "On critique. A sociology of emancipation"
     },
     "Bolton & Heathcote, 1999": {
       "aliases": [
@@ -64904,7 +64897,7 @@
         "Bougnol & Dulá, 2015",
         "Bougnol & Dulá (2015)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10734-014-9809-y",
       "identity_keys": [
         "Bougnol & Dulá, 2015"
       ],
@@ -64912,7 +64905,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Technical pitfalls in university rankings"
     },
     "Boulanger, 1981": {
       "aliases": [
@@ -65248,6 +65241,7 @@
       ],
       "isbn": "9780745605999",
       "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
         "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md",
         "wiki/concepts/sociology-of-education/Champ.md",
         "wiki/concepts/sociology-of-education/Habitus Transformation.md",
@@ -66395,7 +66389,7 @@
         "Brankovic et al., 2018",
         "Brankovic et al. (2018)"
       ],
-      "doi": "",
+      "doi": "10.1515/zfsoz-2018-0118",
       "identity_keys": [
         "Brankovic et al., 2018"
       ],
@@ -66403,14 +66397,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "How rankings produce competition: The case of global university rankings"
     },
     "Brankovic et al., 2022": {
       "aliases": [
         "Brankovic et al., 2022",
         "Brankovic et al. (2022)"
       ],
-      "doi": "",
+      "doi": "10.1093/reseval/rvac035",
       "identity_keys": [
         "Brankovic et al., 2022"
       ],
@@ -66419,7 +66413,7 @@
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
         "wiki/facts/global/International Rankings Expert Group.md"
       ],
-      "title": ""
+      "title": "Spreading the gospel: Legitimizing university rankings as boundary work"
     },
     "Brankovic, 2018": {
       "aliases": [
@@ -66435,6 +66429,21 @@
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Zapp_2022_Springer.md"
       ],
       "title": ""
+    },
+    "Brankovic, 2019": {
+      "aliases": [
+        "Brankovic, 2019",
+        "Brankovic (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Brankovic, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+      ],
+      "title": "Satire, resignation and anger around higher education rankings and wankings"
     },
     "Brantly Womack, 2012": {
       "aliases": [
@@ -67086,21 +67095,6 @@
       ],
       "title": ""
     },
-    "Brennan Barnard, 2018": {
-      "aliases": [
-        "Brennan Barnard, 2018",
-        "Brennan Barnard (2018)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Brennan Barnard, 2018"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
-      ],
-      "title": ""
-    },
     "Brennan, 2007": {
       "aliases": [
         "Brennan, 2007",
@@ -67421,21 +67415,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Policy Science in Comparative Education.md"
-      ],
-      "title": ""
-    },
-    "Brian Leiter, 2013": {
-      "aliases": [
-        "Brian Leiter, 2013",
-        "Brian Leiter (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Brian Leiter, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
       "title": ""
     },
@@ -69354,7 +69333,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Why college rankings are a joke"
     },
     "Brunmair & Richter, 2019": {
       "aliases": [
@@ -71716,7 +71695,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Jukin’ the stats: The gaming of law school rankings and how to stop it"
     },
     "Bush, 1945": {
       "aliases": [
@@ -71905,7 +71884,7 @@
         "Butler, 2007",
         "Butler (2007)"
       ],
-      "doi": "",
+      "doi": "10.1038/447514b",
       "identity_keys": [
         "Butler, 2007"
       ],
@@ -71913,7 +71892,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Academics strike back at spurious rankings"
     },
     "Butler, 2024": {
       "aliases": [
@@ -72153,7 +72132,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "U.S. News disclosing less due to gaming"
     },
     "Byun & Joung, 2018": {
       "aliases": [
@@ -73285,7 +73264,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "World-class universities. Global trends and institutional models"
     },
     "Cai et al., 2022a": {
       "aliases": [
@@ -73583,7 +73562,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "New rankings results show how some are gaming the system"
     },
     "Calderón, 1998": {
       "aliases": [
@@ -80621,7 +80600,7 @@
         "Chirikov, 2022",
         "Chirikov (2022)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10734-022-00942-5",
       "identity_keys": [
         "Chirikov, 2022"
       ],
@@ -80629,7 +80608,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Does conflict of interest distort global university rankings?"
     },
     "Chiu & Hwang, 2024": {
       "aliases": [
@@ -81478,7 +81457,7 @@
         "Chu, 2021",
         "Chu (2021)"
       ],
-      "doi": "",
+      "doi": "10.1086/714916",
       "identity_keys": [
         "Chu, 2021"
       ],
@@ -81486,7 +81465,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Cameras of merit or engines of inequality? College ranking systems and the enrollment of disadvantaged students"
     },
     "Chua & Ng, 2004": {
       "aliases": [
@@ -81572,7 +81551,7 @@
         "Chun & Sauder, 2022",
         "Chun & Sauder (2022)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10734-022-00823-x",
       "identity_keys": [
         "Chun & Sauder, 2022"
       ],
@@ -81580,7 +81559,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "The power in managing numbers: Changing interdependencies and the rise of ranking expertise"
     },
     "Chung et al., 2018": {
       "aliases": [
@@ -84556,7 +84535,7 @@
         "Collins & Park, 2016",
         "Collins & Park (2016)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10734-015-9941-3",
       "identity_keys": [
         "Collins & Park, 2016"
       ],
@@ -84564,7 +84543,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Ranking and the multiplication of reputation: Reflections from the frontier of globalizing higher education"
     },
     "Collins, 1963": {
       "aliases": [
@@ -96254,7 +96233,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Where the rankers meet the ranked. An annual conference illustrates college rankings’ enduring dominance"
     },
     "Diery et al., 2020": {
       "aliases": [
@@ -96565,7 +96544,7 @@
         "Dill & Soo, 2005",
         "Dill & Soo (2005)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10734-004-1746-8",
       "identity_keys": [
         "Dill & Soo, 2005"
       ],
@@ -103652,21 +103631,6 @@
       ],
       "title": ""
     },
-    "Elizabeth Redden, 2013": {
-      "aliases": [
-        "Elizabeth Redden, 2013",
-        "Elizabeth Redden (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Elizabeth Redden, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
-      ],
-      "title": ""
-    },
     "Elken et al., 2018": {
       "aliases": [
         "Elken et al., 2018",
@@ -104209,7 +104173,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "University rankings: A closer look for research leaders"
     },
     "Elson et al., 2019": {
       "aliases": [
@@ -106084,7 +106048,7 @@
         "Espeland & Sauder, 2007",
         "Espeland & Sauder (2007)"
       ],
-      "doi": "",
+      "doi": "10.1086/517897",
       "identity_keys": [
         "Espeland & Sauder, 2007"
       ],
@@ -106097,14 +106061,14 @@
         "wiki/concepts/sociology-of-education/Sociology of Valuation and Evaluation.md",
         "wiki/persons/us/Wendy Espeland.md"
       ],
-      "title": ""
+      "title": "Rankings and reactivity. How public measures recreate social worlds"
     },
     "Espeland & Stevens, 1998": {
       "aliases": [
         "Espeland & Stevens, 1998",
         "Espeland & Stevens (1998)"
       ],
-      "doi": "",
+      "doi": "10.1146/annurev.soc.24.1.313",
       "identity_keys": [
         "Espeland & Stevens, 1998"
       ],
@@ -106113,7 +106077,7 @@
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
         "wiki/concepts/sociology-of-education/Commensuration.md"
       ],
-      "title": ""
+      "title": "Commensuration as a social process"
     },
     "Espeland & Stevens, 2008": {
       "aliases": [
@@ -113381,21 +113345,6 @@
       "seen_in": [],
       "title": "The effects of reciprocal teaching on comprehension."
     },
-    "Francie Diep, 2022": {
-      "aliases": [
-        "Francie Diep, 2022",
-        "Francie Diep (2022)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Francie Diep, 2022"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
-      ],
-      "title": ""
-    },
     "Francis Fukuyama, 1989": {
       "aliases": [
         "Francis Fukuyama, 1989",
@@ -114252,7 +114201,7 @@
         "Free et al., 2009",
         "Free et al. (2009)"
       ],
-      "doi": "",
+      "doi": "10.1016/j.aos.2008.02.003",
       "identity_keys": [
         "Free et al., 2009"
       ],
@@ -114260,7 +114209,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "The construction of auditability: MBA rankings and assurance in practice"
     },
     "Freebody & Wyatt-Smith, 2004": {
       "aliases": [
@@ -117080,7 +117029,7 @@
         "Gadd, 2020",
         "Gadd (2020)"
       ],
-      "doi": "",
+      "doi": "10.1038/d41586-020-03312-2",
       "identity_keys": [
         "Gadd, 2020"
       ],
@@ -117088,7 +117037,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "University rankings need a rethink"
     },
     "Gaddis, 1987": {
       "aliases": [
@@ -117848,6 +117797,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The Potential of Adaptive Learning Systems to Enhance Learning Outcomes: A Meta-Analysis"
+    },
+    "Gapper, 2021": {
+      "aliases": [
+        "Gapper, 2021",
+        "Gapper (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gapper, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+      ],
+      "title": "University rankings are just an educated guess"
     },
     "Garaigordobil, 1995": {
       "aliases": [
@@ -130796,7 +130760,7 @@
         "Hallonsten, 2021",
         "Hallonsten (2021)"
       ],
-      "doi": "",
+      "doi": "10.1177/0539018421992204",
       "identity_keys": [
         "Hallonsten, 2021"
       ],
@@ -130804,7 +130768,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Stop evaluating science: A historical-sociological argument"
     },
     "Halls, 1965": {
       "aliases": [
@@ -131064,7 +131028,7 @@
         "Hamann & Kosmützky, 2021",
         "Hamann & Kosmützky (2021)"
       ],
-      "doi": "",
+      "doi": "10.1080/21568235.2021.2003715",
       "identity_keys": [
         "Hamann & Kosmützky, 2021"
       ],
@@ -131072,7 +131036,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Does higher education research have a theory deficit? Explorations on theory work"
     },
     "Hamann & Schmidt-Wellenburg, 2020": {
       "aliases": [
@@ -131087,14 +131051,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "The double function of rankings. Consecration and dispositif in transnational academic fields"
     },
     "Hamann, 2016": {
       "aliases": [
         "Hamann, 2016",
         "Hamann (2016)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10734-015-9974-7",
       "identity_keys": [
         "Hamann, 2016"
       ],
@@ -131102,7 +131066,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "The visible hand of research performance assessment"
     },
     "Hambleton, 1993": {
       "aliases": [
@@ -137953,7 +137917,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Universities, rankings and the dynamics of global higher education: Perspectives from Asia, Europe and North America"
     },
     "Herzog, 1960": {
       "aliases": [
@@ -141182,6 +141146,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effects of Manipulative Use on PK-12 Mathematics Achievement: A Meta-Analysis"
+    },
+    "Holmes, 2020": {
+      "aliases": [
+        "Holmes, 2020",
+        "Holmes (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Holmes, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+      ],
+      "title": "Observations on the Indian ranking boycott"
     },
     "Holmlund et al., 2010": {
       "aliases": [
@@ -145652,6 +145631,21 @@
       ],
       "title": ""
     },
+    "IREG, 2022": {
+      "aliases": [
+        "IREG, 2022",
+        "IREG (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IREG, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+      ],
+      "title": "IREG 2022 Warsaw conference. Academic rankings at the crossroads"
+    },
     "ISC Research, 2018": {
       "aliases": [
         "ISC Research, 2018",
@@ -150068,7 +150062,7 @@
         "Jessop, 2017",
         "Jessop (2017)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10734-017-0120-6",
       "identity_keys": [
         "Jessop, 2017"
       ],
@@ -150076,7 +150070,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Varieties of academic capitalism and entrepreneurial universities"
     },
     "Jetschke & Lenz, 2013": {
       "aliases": [
@@ -151207,21 +151201,6 @@
       ],
       "title": ""
     },
-    "John Gapper, 2021": {
-      "aliases": [
-        "John Gapper, 2021",
-        "John Gapper (2021)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "John Gapper, 2021"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
-      ],
-      "title": ""
-    },
     "John Gargani, 2019": {
       "aliases": [
         "John Gargani, 2019",
@@ -151611,7 +151590,7 @@
         "Johnes, 2018",
         "Johnes (2018)"
       ],
-      "doi": "",
+      "doi": "10.1007/s11192-018-2666-1",
       "identity_keys": [
         "Johnes, 2018"
       ],
@@ -151619,7 +151598,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "University rankings: What do they really show?"
     },
     "Johnson & Johnson, 1987": {
       "aliases": [
@@ -154294,7 +154273,7 @@
         "Kaidesoja, 2022",
         "Kaidesoja (2022)"
       ],
-      "doi": "",
+      "doi": "10.1177/05390184221079470",
       "identity_keys": [
         "Kaidesoja, 2022"
       ],
@@ -154302,7 +154281,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "A theoretical framework for explaining the paradox of university rankings"
     },
     "Kainz, 2019": {
       "aliases": [
@@ -156460,7 +156439,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Blurring boundaries and borders: Interlocks between AAU institutions and transnational corporations"
     },
     "Kaur, 2023": {
       "aliases": [
@@ -157419,7 +157398,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "University rankings, diversity, and the new landscape of higher education"
     },
     "Kehm, 2014": {
       "aliases": [
@@ -164563,12 +164542,27 @@
       ],
       "title": "PISA-Schwindel. Unsere Kinder sind besser als ihr Ruf"
     },
-    "Krause, 2021": {
+    "Krause, 2021a": {
       "aliases": [
-        "Krause, 2021",
-        "Krause (2021)"
+        "Krause, 2021a",
+        "Krause (2021a)"
       ],
       "doi": "",
+      "identity_keys": [
+        "Krause, 2021a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+      ],
+      "title": "Model cases. On canonical research objects and sites"
+    },
+    "Krause, 2021b": {
+      "aliases": [
+        "Krause, 2021b",
+        "Krause (2021b)"
+      ],
+      "doi": "10.1177/0735275121995213",
       "identity_keys": [
         "Krause, 2021b"
       ],
@@ -164576,7 +164570,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "On sociological reflexivity"
     },
     "Krauss, 2018": {
       "aliases": [
@@ -165039,7 +165033,7 @@
         "Kroth & Daniel, 2009",
         "Kroth & Daniel (2009)"
       ],
-      "doi": "",
+      "doi": "10.1007/s11618-008-0052-0",
       "identity_keys": [
         "Kroth & Daniel, 2009"
       ],
@@ -165047,7 +165041,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Internationale Hochschulrankings"
     },
     "Kroupova et al., 2021": {
       "aliases": [
@@ -168540,7 +168534,7 @@
         "Landahl, 2020",
         "Landahl (2020)"
       ],
-      "doi": "",
+      "doi": "10.1080/00131857.2020.1731686",
       "identity_keys": [
         "Landahl, 2020"
       ],
@@ -168548,7 +168542,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "The Pisa calendar: Temporal governance and international large-scale assessments"
     },
     "Landers & Reddock, 2017": {
       "aliases": [
@@ -171264,7 +171258,7 @@
         "Leckert, 2021",
         "Leckert (2021)"
       ],
-      "doi": "",
+      "doi": "10.1007/s11192-021-04039-1",
       "identity_keys": [
         "Leckert, 2021"
       ],
@@ -171272,7 +171266,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "(E-)Valuative metrics as a contested field: A comparative analysis of the Altmetrics- and the Leiden Manifesto"
     },
     "Lederer, 2000": {
       "aliases": [
@@ -172468,7 +172462,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "University governance and rankings. The ambivalent role of rankings for autonomy, accountability and competition"
     },
     "Leibold & Dorjee, 2024": {
       "aliases": [
@@ -172596,9 +172590,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
         "wiki/facts/global/International Rankings Expert Group.md"
       ],
-      "title": ""
+      "title": "Are the QS Rankings a fraud on the public? QS’s Head of Public Relations responds"
     },
     "Leithwood & Sun, 2012": {
       "aliases": [
@@ -175476,7 +175471,7 @@
         "Lim, 2018",
         "Lim (2018)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10734-017-0147-8",
       "identity_keys": [
         "Lim, 2018"
       ],
@@ -175484,7 +175479,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "The building of weak expertise: The work of global university rankers"
     },
     "Lima, 2020": {
       "aliases": [
@@ -184678,7 +184673,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "University rankings: The many sides of the debate"
     },
     "Marope et al., 2013": {
       "aliases": [
@@ -184693,7 +184688,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Rankings and accountability in higher education. Uses and misuses"
     },
     "Maroy, 2009": {
       "aliases": [
@@ -192548,21 +192543,6 @@
       ],
       "title": ""
     },
-    "Michael Sauder, 2007": {
-      "aliases": [
-        "Michael Sauder, 2007",
-        "Michael Sauder (2007)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Michael Sauder, 2007"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
-      ],
-      "title": ""
-    },
     "Michael Scriven, 1967": {
       "aliases": [
         "Michael Scriven, 1967",
@@ -195426,7 +195406,7 @@
         "Mollis & Marginson, 2002",
         "Mollis & Marginson (2002)"
       ],
-      "doi": "",
+      "doi": "10.1023/A:1014603823622",
       "identity_keys": [
         "Mollis & Marginson, 2002"
       ],
@@ -195434,7 +195414,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "The assessment of universities in Argentina and Australia: Between autonomy and heteronomy"
     },
     "Molloy, 2009": {
       "aliases": [
@@ -197193,7 +197173,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "How U.S. News calculated the 2022 Best Colleges Rankings"
     },
     "Morse & Niehaus, 2009": {
       "aliases": [
@@ -197254,7 +197234,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Do the rankings ‘punish’ law schools?"
     },
     "Morshidi, 2008": {
       "aliases": [
@@ -199603,7 +199583,7 @@
         "wiki/concepts/sociology-of-education/Sociology of Valuation and Evaluation.md",
         "wiki/concepts/university-industry-collaboration/Non-monetary Competition.md"
       ],
-      "title": ""
+      "title": "The colonization of the academic field by rankings: Restricting diversity and obstructing the progress of knowledge"
     },
     "Münch, 2016": {
       "aliases": [
@@ -210183,7 +210163,7 @@
         "O’Connell, 2013",
         "O’Connell (2013)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10734-012-9572-x",
       "identity_keys": [
         "O’Connell, 2013"
       ],
@@ -210191,7 +210171,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Research discourses surrounding global university rankings: Exploring the relationship with policy and practice recommendations"
     },
     "O’Connor, 2005": {
       "aliases": [
@@ -210260,7 +210240,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "“Global university rankings data are flawed” – HEPI"
     },
     "P. David Miller, 1989": {
       "aliases": [
@@ -216369,21 +216349,6 @@
       ],
       "title": ""
     },
-    "Philip Altbach, 2012": {
-      "aliases": [
-        "Philip Altbach, 2012",
-        "Philip Altbach (2012)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Philip Altbach, 2012"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
-      ],
-      "title": ""
-    },
     "Philip Cooke, 1992": {
       "aliases": [
         "Philip Cooke, 1992",
@@ -217392,21 +217357,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/sociology-of-education/Culture as Toolkit.md"
-      ],
-      "title": ""
-    },
-    "Pierre Bourdieu, 1990": {
-      "aliases": [
-        "Pierre Bourdieu, 1990",
-        "Pierre Bourdieu (1990)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Pierre Bourdieu, 1990"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
       "title": ""
     },
@@ -221980,21 +221930,6 @@
       ],
       "title": ""
     },
-    "Qian Tang, 2013": {
-      "aliases": [
-        "Qian Tang, 2013",
-        "Qian Tang (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Qian Tang, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
-      ],
-      "title": ""
-    },
     "Qiang et al., 2020": {
       "aliases": [
         "Qiang et al., 2020",
@@ -222165,7 +222100,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Understanding the methodology: QS World University Rankings"
     },
     "Qualter, 2000": {
       "aliases": [
@@ -224844,6 +224779,21 @@
       ],
       "title": "Toward a Theory of Social Practices: A Development in Culturalist Theorizing"
     },
+    "Redden, 2013": {
+      "aliases": [
+        "Redden, 2013",
+        "Redden (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Redden, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+      ],
+      "title": "Scrutiny of QS rankings"
+    },
     "Redding & Nguyen, 2020": {
       "aliases": [
         "Redding & Nguyen, 2020",
@@ -226913,21 +226863,6 @@
       ],
       "title": ""
     },
-    "Richard Holmes, 2020": {
-      "aliases": [
-        "Richard Holmes, 2020",
-        "Richard Holmes (2020)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Richard Holmes, 2020"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
-      ],
-      "title": ""
-    },
     "Richard Hycner, 1985": {
       "aliases": [
         "Richard Hycner, 1985",
@@ -227679,14 +227614,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Where do rankings come from? A historical-sociological perspective on the history of modern rankings"
     },
     "Ringel et al., 2021": {
       "aliases": [
         "Ringel et al., 2021",
         "Ringel et al. (2021)"
       ],
-      "doi": "",
+      "doi": "10.5771/9783748911418-386",
       "identity_keys": [
         "Ringel et al., 2021"
       ],
@@ -227694,14 +227629,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Unfreiwillige Komplizenschaft: Wie wissenschaftliche Kritik zur Beharrungskraft von Hochschulrankings beiträgt"
     },
     "Ringel, 2021": {
       "aliases": [
         "Ringel, 2021",
         "Ringel (2021)"
       ],
-      "doi": "",
+      "doi": "10.1515/zfsoz-2021-0020",
       "identity_keys": [
         "Ringel, 2021"
       ],
@@ -227709,7 +227644,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Challenging valuations: How rankings navigate contestation"
     },
     "Rinn et al., 2021": {
       "aliases": [
@@ -235934,7 +235869,7 @@
         "Saisana et al., 2011",
         "Saisana et al. (2011)"
       ],
-      "doi": "",
+      "doi": "10.1016/j.respol.2010.09.003",
       "identity_keys": [
         "Saisana et al., 2011"
       ],
@@ -235942,7 +235877,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Rickety numbers: Volatility of university rankings and policy implications"
     },
     "Saito & Kinji, 2009": {
       "aliases": [
@@ -237283,7 +237218,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Rankings are here to stay; Colleges can improve them"
     },
     "Santa, 1999": {
       "aliases": [
@@ -238042,7 +237977,7 @@
         "Sauder & Fine, 2008",
         "Sauder & Fine (2008)"
       ],
-      "doi": "",
+      "doi": "10.1111/j.1573-7861.2008.00091.x",
       "identity_keys": [
         "Sauder & Fine, 2008"
       ],
@@ -238050,14 +237985,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Arbiters, entrepreneurs, and the shaping of business school reputations"
     },
     "Sauder, 2008": {
       "aliases": [
         "Sauder, 2008",
         "Sauder (2008)"
       ],
-      "doi": "",
+      "doi": "10.2189/asqu.53.2.209",
       "identity_keys": [
         "Sauder, 2008"
       ],
@@ -238065,7 +238000,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Interlopers and field change: The entry of U.S. News into the field of legal education"
     },
     "Sauer et al., 2014": {
       "aliases": [
@@ -240230,7 +240165,7 @@
         "Schmoch, 2015",
         "Schmoch (2015)"
       ],
-      "doi": "",
+      "doi": "10.1007/978-3-319-09785-5_9",
       "identity_keys": [
         "Schmoch, 2015"
       ],
@@ -240238,7 +240173,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "The informative value of international university rankings: Some methodological remarks"
     },
     "Schnautz, 2014": {
       "aliases": [
@@ -246096,7 +246031,7 @@
         "Shore & Wright, 2015",
         "Shore & Wright (2015)"
       ],
-      "doi": "",
+      "doi": "10.1086/681534",
       "identity_keys": [
         "Shore & Wright, 2015"
       ],
@@ -246104,7 +246039,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Audit culture revisited: Rankings, ratings, and the reassembling of society"
     },
     "Shore, 1996": {
       "aliases": [
@@ -248945,7 +248880,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Academic capitalism: Politics, policies, and the entrepreneurial university"
     },
     "Slaughter & Rhoades, 2004": {
       "aliases": [
@@ -252245,7 +252180,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Issues of transparency and applicability in global university rankings"
     },
     "Soysal, 2002": {
       "aliases": [
@@ -258587,7 +258522,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "World university rankings and subject ranking in engineering and technology (2015–2016): A case for greater transparency"
     },
     "Suri, 1997": {
       "aliases": [
@@ -261207,6 +261142,21 @@
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Gopinathan_2007_GSE.md"
       ],
       "title": "Social welfare development in East Asia"
+    },
+    "Tang, 2013": {
+      "aliases": [
+        "Tang, 2013",
+        "Tang (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tang, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+      ],
+      "title": "Foreword"
     },
     "Tangel, 1992": {
       "aliases": [
@@ -265118,7 +265068,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Impact Rankings methodology 2021"
     },
     "Timmerman & Kruepke, 2006": {
       "aliases": [
@@ -278351,7 +278301,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Ranking business schools: Forming fields, identities and boundaries in international management education"
     },
     "Weems et al., 2003": {
       "aliases": [
@@ -279052,7 +279002,7 @@
         "Welsh, 2019",
         "Welsh (2019)"
       ],
-      "doi": "",
+      "doi": "10.1080/19460171.2017.1398673",
       "identity_keys": [
         "Welsh, 2019"
       ],
@@ -279060,7 +279010,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Ranking academics: Toward a critical politics of academic rankings"
     },
     "Welter & Urbano, 2020": {
       "aliases": [
@@ -279354,6 +279304,21 @@
       "seen_in": [],
       "title": "An exploration of the effects of a literature-based socialemotional learning curriculum on the kindergarten classes in a large K-5 elementary school"
     },
+    "Wermund, 2017": {
+      "aliases": [
+        "Wermund, 2017",
+        "Wermund (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wermund, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+      ],
+      "title": "How U.S. News College Rankings promote economic inequality on campus"
+    },
     "Werner & Zimmermann, 2006": {
       "aliases": [
         "Werner & Zimmermann, 2006",
@@ -279614,7 +279579,7 @@
         "Westerheijden, 2015",
         "Westerheijden (2015)"
       ],
-      "doi": "",
+      "doi": "10.1007/978-1-137-45617-5_23",
       "identity_keys": [
         "Westerheijden, 2015"
       ],
@@ -279622,7 +279587,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
       ],
-      "title": ""
+      "title": "Global university rankings, an alternative and their impacts"
     },
     "Wetherell et al., 2001": {
       "aliases": [
@@ -300010,21 +299975,6 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
       ],
       "title": "爱因斯坦文集（第三卷）"
-    },
-    "爱思唯尔, 2021": {
-      "aliases": [
-        "爱思唯尔, 2021",
-        "爱思唯尔 (2021)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "爱思唯尔, 2021"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
-      ],
-      "title": ""
     },
     "牛新春, 2018": {
       "aliases": [
