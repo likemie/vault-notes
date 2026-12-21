@@ -79,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
@@ -115,7 +115,7 @@ updated: 2026-12-07
 > - **2013–2015年 — 倡议提出与战略顶层设计确立**
 >   国家主席习近平提出共建“丝绸之路经济带”与“21世纪海上丝绸之路”构想；2015年国家发展和改革委员会等三部委联合发布《愿景与行动》，明确合作方向。
 > - **2016–2019年 — 教育专项协同与多边大学联盟[[Emergence|涌现]]**
->   教育部印发《[[Belt and Road Education Action Plan|推进共建“一带一路”教育行动]]》；2018年[[Forum on China-Africa Cooperation|中非合作论坛]]北京峰会全面推进倡议同非盟《2063年议程》深入对接[[Argument_King_2020_ECNUROE|(King, 2020, pp. 226–228)]]；中国高校主导发起系列跨国大学联盟，包括[[University Alliance of the Silk Road|丝绸之路大学联盟]]（2015）、[[Asian Universities Alliance|亚洲大学联盟]]（2016/2017）及相关行业子联盟，[[Outward-Oriented Internationalization|外向型高教国际化]]全面提速。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 678–680)]]; [[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1698–1699)]]
+>   教育部印发《[[Belt and Road Education Action Plan|推进共建“一带一路”教育行动]]》；2018年[[Forum on China-Africa Cooperation|中非合作论坛]]北京峰会全面推进倡议同非盟《2063年议程》深入对接[[Argument_King_2020_ECNUROE|(King, 2020, pp. 226–228)]]；中国高校主导发起系列跨国大学联盟，包括[[University Alliance of the Silk Road|丝绸之路大学联盟]]（2015年）、[[Asian Universities Alliance|亚洲大学联盟]]（2016/2017年）及相关行业子联盟，[[Outward-Oriented Internationalization|外向型高教国际化]]全面提速。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 678–680)]]; [[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1698–1699)]]
 > - **2020年至今 — 高质量发展转型与多轨知识网络深化**
 >   面对外部环境复杂演变，倡议转向“高标准、可持续、惠民生”的稳健推进路径；2023年中国提出未来十年共建愿景，优先推进投资体量适度、见效周期短且兼具经济与民生效益的务实项目；在高教与工程领域通过高阶本土工科管理人才定向培养化解债务与劳动力争议，推动倡议向高质量可持续运营升级。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1700–1705)]]; [[Argument_Liu_2025_IndHE|(Liu et al., 2025, pp. 194–195)]]
 
@@ -129,8 +129,9 @@ updated: 2026-12-07
 > - **政产学研四方协同伙伴架构** 双边政府（政策协同与主权增信）、跨国骨干国企（资金投入与岗位定向吸纳）、行业特色大学（定制工科课程与实验实训）与国际留学生（全额回流母国基建一线）形成互惠共生契约。[[Argument_Liu_2025_IndHE|(Liu et al., 2025, pp. 193–194)]]
 
 > [!pathways] 实施路径与管理
-> - **双轨多边网络布局** 中国高校在外向型拓展中采取差[[Alienation|异化]]分工：一轨依托丝路大学联盟实施“低门槛、广吸纳”的开放大众化连接；另一轨依托亚洲大学联盟实行“高门槛、强集聚”的精英封闭化协作，兼顾外交辐射与学术[[Competitiveness|竞争力]]提升。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1699–1703)]]
-> - **专项资助与平台赋能** 设立“丝绸之路”中国政府奖学金，实施联合研究资助计划，组建学科子联盟以保障多边合作的实质化落地。
+> - **双轨多边网络布局** 中国高校在外向型拓展中采取差异化分工：一轨依托丝路大学联盟实施“低门槛、广吸纳”的开放大众化连接；另一轨依托亚洲大学联盟实行“高门槛、强集聚”的精英封闭化协作，兼顾外交辐射与学术[[Competitiveness|竞争力]]提升。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1699–1703)]]
+> - **专项资助与平台支持** 设立“丝绸之路”中国政府奖学金，实施联合研究资助计划，组建学科子联盟以保障多边合作的实质化落地。
+> - **基础教育与国际理解实践平台拓展** 依托“一带一路”共建平台推动[[Education for International Understanding|国际理解教育]]走出课堂、走向知行合一：一方面倡导组建涵盖高校、科研机构、中小学及教师发展机构的跨学段“一带一路”教育合作联盟，超越姊妹学校互访与夏令营等浅层交流；另一方面拓展“丝路环游记”等云端虚拟交流项目，并鼓励中小学教师参与沿线教育合作项目以积累跨文化实践经验。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
 
@@ -186,6 +187,7 @@ updated: 2026-12-07
 > | [[Knowledge Diplomacy]] | Concept | 倡议中多边大学联盟与人文交流的重要功能属性，追求双向互惠与共同繁荣。 |
 > | [[Knowledge Power]] | Concept | 倡议中精英联盟与科研资助的深层机制，体现为重塑全球[[Epistemic Governance\|知识治理]]规则的领导力。 |
 > | [[Epistemic Governance]] | Concept | 一带一路大学网络作为跨国知识治理的新型空间实践载体。 |
+> | [[Education for International Understanding]] | Concept | 一带一路作为中国国际理解教育走向知行合一的跨文化实践平台。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
 > | [[Belt and Road Education Action Plan]] | Fact (Policy) | 教育部出台的推进共建一带一路教育合作的专项纲领性政策。 |
 > | [[University Alliance of the Silk Road]] | Fact (Organization) | 倡议框架下由西安交通大学发起创建的开放大众化跨国大学联盟。 |
 > | [[Asian Universities Alliance]] | Fact (Organization) | 倡议框架下由清华大学发起创建的精英排他型[[Regional University Alliances\|区域大学联盟]]。 |
@@ -202,3 +204,4 @@ updated: 2026-12-07
 > - [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025)]] — 实证评估“一带一路”东南亚高教合作网络成效与基建/文教投入失衡张力。
 > - [[Argument_Custer_2021_AidData|Custer et al. (2021)]] — 实证测度“一带一路”南亚与中亚走廊金融外交体量、教育公共外交协同布局及精英/大众民意张力。
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 结合区域自贸与全面战略伙伴关系大局，系统论述共建“一带一路”走廊下职业教育高水平开放的四级政策链条与产教生态协同路径（pp. 286–301）。
+> - [[Argument_Zhang_2026_EDR|张蓉 (2026)]] — 论证“一带一路”作为中国国际理解教育的实践平台，提出通过组建跨学段教育合作联盟与拓展云端虚拟交流项目推动跨文化理解走向知行合一。

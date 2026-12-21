@@ -3,13 +3,13 @@ title: International Rankings Expert Group
 aliases:
   - 国际排名专家组
   - IREG
-summary: "2004 年由联合国教科文组织欧洲高等教育中心与美国高等教育政策研究所联合发起的大学排名治理与认证组织，制定了《柏林原则》并面临自我认证合法性质疑。"
+summary: "2004 年由 UNESCO–CEPES 与美国 IHEP 联合发起的大学排名自律治理组织，依据 2006 年《柏林原则》推行认证机制，却因吸纳榜单编制者成员而面临独立性与合法性质疑。"
 type: fact
 subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 0
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -22,6 +22,14 @@ tags:
   - governance
   - region/global
   - level/higher-ed
+related_concepts:
+  - "[[Reliability]]"
+  - "[[Global Universities Rankings]]"
+related_facts:
+  - "[[UNESCO]]"
+  - "[[Academic Ranking of World Universities]]"
+related_arguments:
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
 confidence: medium
 status: draft
 created: 2026-12-21
@@ -34,15 +42,15 @@ updated: 2026-12-21
 > 国际排名专家组（International Rankings Expert Group, IREG）是 2004 年创立的国际高等教育排名治理与自律机构，旨在通过制定准则与认证机制提升世界大学排行榜的规范性与公信力 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 2004 年，由布加勒斯特的联合国教科文组织欧洲高等教育中心（UNESCO European Centre for Higher Education, UNESCO–CEPES）与华盛顿特区的美国高等教育政策研究所（Institute for Higher Education Policy, IHEP）共同创办。
-> - **核心宗旨与法定职责** 倡导所谓良好排名实践（good ranking practice），增强各类大学排行榜的可信度与方法论规范性。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+> - **成立时间 / 创设背景** 2004 年，由布加勒斯特的[[UNESCO|联合国教科文组织]]欧洲高等教育中心（UNESCO European Centre for Higher Education, UNESCO–CEPES）与华盛顿特区的美国高等教育政策研究所（Institute for Higher Education Policy, IHEP）共同创办。
+> - **核心宗旨与法定职责** 倡导“良好排名实践”（good ranking practice），增强各类大学排行榜的可[[Reliability|信度]]与方法论规范性。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
 
 ---
 
 > [!org-evolution] 组织发展历程
 > - **2004 年** **创设与发起**
 >
->   随着 2003 至 2004 年全球大学排名扩散及治理争议升温，UNESCO–CEPES 与 IHEP 联合设立 IREG。
+>   随着 2003 至 2004 年[[Global Universities Rankings|全球大学排名]]扩散及治理争议升温，UNESCO–CEPES 与 IHEP 联合设立 IREG。
 >
 > - **2006 年** **准则制定与认证机制确立**
 >
@@ -55,7 +63,7 @@ updated: 2026-12-21
 > > [!axis] 独立性与自我认证合法性争议
 > > 该组织自封为排名认证权威，同时其成员直接参与生产被认证的大学排名。
 > >
-> > - **外部批评视角** 地理学家克里斯·奥尔兹（Kris Olds）在 2008 年质疑 IREG 的治理合法性，指出这一自行宣称权威的机构吸纳了包括上海排名、U.S. News 在内的榜单制作方成员，存在“排名者同时认证排名者”的利益冲突 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
+> > - **外部批评视角** 地理学家克里斯·奥尔兹（Kris Olds）在 2008 年质疑 IREG 的治理合法性，指出这一自行宣称权威的机构吸纳了包括[[Academic Ranking of World Universities|上海排名]]、U.S. News 在内的榜单制作方成员，存在“排名者同时认证排名者”的利益冲突 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
 
 ---
 

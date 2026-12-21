@@ -4,19 +4,46 @@ aliases:
   - 英美学术霸权
   - 盎格鲁-撒克逊学术霸权
   - English-language academic hegemony
-summary: "以美国和英国为主导的学术出版体系、英语通用语、研究型大学标准及同行评议惯例在全球高等教育与科研评价中形成的不对称支配格局。"
+summary: "美英研究型大学标准、英语通用语、英文索引期刊及同行评议惯例在全球知识生产与大学排名中形成的核心—边缘不对称支配结构，正面临东亚崛起与多极知识枢纽的双重挑战。"
 type: concept
 domain: "higher-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - higher-education
   - geopolitics
   - academic-publishing
   - region/global
   - level/higher-ed
+related_concepts:
+  - "[[Philosophical Aesthetics]]"
+  - "[[Knowledge Production]]"
+  - "[[Document]]"
+  - "[[Global Universities Rankings]]"
+  - "[[Import Substitution Industrialisation]]"
+  - "[[Research Universities]]"
+  - "[[English as a Medium of Instruction]]"
+  - "[[Scientific Hegemony]]"
+  - "[[Mimesis]]"
+  - "[[Variable]]"
+  - "[[Geographies of Higher Education]]"
+related_theories:
+  - "[[Hegemony]]"
+  - "[[Path Dependence]]"
+related_methods:
+  - "[[Effect Size]]"
+related_persons:
+  - "[[Philip Altbach]]"
+related_facts:
+  - "[[Academic Ranking of World Universities]]"
+  - "[[EU]]"
+  - "[[Web of Science]]"
+  - "[[Quacquarelli Symonds]]"
+  - "[[Times Higher Education World University Rankings]]"
+related_arguments:
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
 confidence: medium
 status: draft
 created: 2026-12-21
@@ -26,31 +53,31 @@ updated: 2026-12-21
 ---
 
 > [!def] Anglo-American Academic Hegemony
-> 英美学术霸权（Anglo-American Academic Hegemony）指在全球知识生产与传播体系中，围绕美英大学标准、英语通用语（lingua franca）、英文索引期刊以及以实验室自然科学和技术科学为模板的评价惯例所形成的核心—边缘不对称支配结构 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。在世界大学排名时代，这种霸权通过文献计量数据库收录标准与跨国声誉调查得到进一步巩固和再生产。
+> 英[[Philosophical Aesthetics|美学]]术霸权（Anglo-American Academic [[Hegemony]]）指在全球[[Knowledge Production|知识生产]]与传播体系中，围绕美英大学标准、英语通用语（lingua franca）、英文索引期刊以及以实验室自然科学和技术科学为模板的评价惯例所形成的核心—边缘不对称支配结构 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。在世界大学排名时代，这种霸权通过[[Document|文献]]计量数据库收录标准与跨国声誉调查得到进一步巩固和再生产。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 描述特定国家与语言群体的学术实践被确立为国际性与高质量默认标准的权力关系。
-> - **用途** 解释非英语地区、人文艺术学科以及全球南方高校在国际引文数据库与全球大学排名中长期处于代表性不足地位的结构原因。
+> - **用途** 解释非英语地区、人文艺术学科以及全球南方高校在国际引文数据库与[[Global Universities Rankings|全球大学排名]]中长期处于代表性不足地位的结构原因。
 > - **边界** 核心与边缘并不构成绝对静止的二元割裂，英语圈内部也存在中心与边缘之分，且新兴亚太枢纽正在形成潜在竞争。
 
 > [!boundary]- 概念边界
-> - 不等于单纯的英语国家数量优势：其作用机制嵌入于期刊收录选择、同行评议方法偏好、资助制度以及学术声誉积累的长期路径依赖之中 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
+> - 不等于单纯的英语国家数量优势：其作用机制嵌入于期刊收录选择、同行评议方法偏好、资助制度以及学术声誉积累的长期[[Path Dependence|路径依赖]]之中 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
 
 ---
 
 > [!feature] 维系机制与空间表现
-> - **索引数据库与语言偏向** 科学信息研究所（ISI）与汤森路透（Thomson Reuters）等数据库以英美期刊为主导；高校为提升排名迎合收录标准，强化了自然科学与人文学科出版实践的同质化。
-> - **财政资源与私立名校集聚** 美国主导地位建立在一批受益于税收激励校友捐赠和高额学费的富裕私立研究型大学之上，同时同行评议体系由熟悉美国学者语言与方法论的人士主导。
-> - **英联邦网络与英语课程扩散** 在 2006 至 2009 年 ARWU 前 500 强中，科研产出与高被引学者得分均上升的 12 个国家包含 6 个英联邦成员国与美国，同时瑞士、荷兰与瑞典因广泛采用英语授课与英美学术惯例而获得较高博士授予机构入围比例。
+> - **索引数据库与语言偏向** 科学信息研究所（[[Import Substitution Industrialisation|ISI]]）与汤森路透（Thomson Reuters）等数据库以英美期刊为主导；高校为提升排名迎合收录标准，强化了自然科学与人文学科出版实践的同质化。
+> - **财政资源与私立名校集聚** 美国主导地位建立在一批受益于税收激励校友捐赠和高额学费的富裕私立[[Research Universities|研究型大学]]之上，同时同行评议体系由熟悉美国学者语言与方法论的人士主导。
+> - **英联邦网络与英语课程扩散** 在 2006 至 2009 年 [[Academic Ranking of World Universities|ARWU]] 前 500 强中，科研产出与高被引学者得分均上升的 12 个国家包含 6 个英联邦成员国与美国，同时瑞士、荷兰与瑞典因广泛采用[[English as a Medium of Instruction|英语授课]]与英美学术惯例而获得较高博士授予机构入围比例；2008 年[[EU|欧盟]] 27 国在 [[Web of Science|SCI]] 发文份额（35%）虽高于美国（28%），但顶尖梯队席位仍高度集中于美国。
 > - **学科覆盖偏向** 指标体系最适配资本密集型的实验室自然科学和技术科学，难以捕捉人文艺术学科的地方性与多语言特征，也低估了拉丁美洲、非洲及大部分非英语亚洲地区的学术活动。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
 
 ---
 
-> [!concept-proposition] 命题一｜英美学术霸权与边缘位置在跨国交流中相互构成，并面临东亚崛起与多极知识枢纽的双重挑战
-> **动态霸权与历史模仿** 参照彼得·泰勒（Peter J. Taylor）对世界霸权体系的论述，后发国家对当前霸权核心关键制度的模仿是潜在竞争者兴起的重要条件。历史上美国研究型大学在 19 世纪末曾效仿德国模式，21 世纪初中国等亚太高校则以美国研究型大学为基准展开追赶。
+> [!concept-proposition] 命题一｜英美[[Scientific Hegemony|学术霸权]]与边缘位置在跨国交流中相互构成，并面临东亚崛起与多极知识枢纽的双重挑战
+> **动态霸权与历史[[Mimesis|模仿]]** 参照彼得·泰勒（Peter J. Taylor）对世界霸权体系的论述，后发国家对当前霸权核心关键制度的模仿是潜在竞争者兴起的重要条件。历史上美国研究型大学在 19 世纪末曾效仿德国模式，21 世纪初中国等亚太高校则以美国研究型大学为基准展开追赶。
 
 > [!claim] Jöns, H. & Hoyler, M.
-> **双重挑战态势** 尽管 2009 年前 100 强大学中美国（ARWU 55 所、THE-QS 32 所）与英国（ARWU 11 所、THE-QS 18 所）仍占据多数，但两项趋势正在动摇既有格局：其一是东亚尤其是中国科研产出的快速增长所预示的潜在长期重心转移；其二是全球范围内不同层级知识枢纽（包括亚太及其他区域节点）的扩散与跨国网络化。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+> **双重挑战态势** 尽管 2009 年前 100 强大学中美国（ARWU 55 所、THE-[[Quacquarelli Symonds|QS]] 32 所）与英国（ARWU 11 所、THE-QS 18 所）仍占据多数，但两项趋势正在动摇既有格局：其一是东亚尤其是中国科研产出的快速增长所预示的潜在长期重心转移；其二是全球范围内不同层级知识枢纽（包括亚太及其他区域节点）的扩散与跨国网络化。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
 
 ---
 
@@ -66,10 +93,10 @@ updated: 2026-12-21
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Jöns_Hoyler_2013_Geoforum\|Jöns and Hoyler (2013)]] | 2009 年 ARWU 与 THE-QS 世界大学排名 Top 100、Top 200、Top 500 | 跨排名多尺度描述与地理比较 | 美、英、中高校占比 | Top 100 席位中美国占 55 所（ARWU）与 32 所（THE-QS），英国占 11 所（ARWU）与 18 所（THE-QS）；Top 200 中美国占比 45.0%（ARWU）与 27.0%（THE-QS），英国占 11.5% 与 14.5%，中国占 0.0% 与 3.0% | — | 仅反映符合两套排名指标定义的机构，不含人文社科专门院校与未入库非英语产出 |
 
