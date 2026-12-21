@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-13
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -216,3 +216,4 @@ updated: 2026-12-20
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Marginson_2025_ECNUROE|Marginson (2025)]] — 提出高等教育七重活跃尺度[[Analytic Framework|分析框架]]，实证论证国家科学与全球科学的双重规范中心及不可化约性（pp. 7–20）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 深化 Bray and Thomas (1995) 的区位层级模型，论证单一尺度分析的认识论局限，确立微观地方情境与宏观权力结构纵向贯通的垂直案例范式（pp. 95–97）。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 将世界大学排名分析下沉至梯队、国家、博士授予机构占比与城市四个尺度，证明国家层面比较会掩盖城市集群的相对均衡格局（伦敦、巴黎、东京、纽约）。

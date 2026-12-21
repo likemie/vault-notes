@@ -295,7 +295,7 @@ updated: 2026-12-21
 > - **二战后初期（1950s–1970s） — 知识劳动者与后工业理论** Drucker（1959/1969）提出“知识型雇员”（Knowledge Worker）；Bell（1973）阐述[[Theoretical Knowledge|理论知识]]在后工业主义中的核心地位；人造卫星危机（1957）促使 [[OECD]] 将 [[STEM Education|STEM]] 教育与国家地缘经济[[Competitiveness|竞争力]]深度绑定。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 56)]]
 > - **经济学理论化（1980s–1990s） — 内生增长与新自由主义全球化** Romer（1986）[[New Growth Theory|内生增长理论]]将知识与[[Human Capital Theory|人力资本]]确立为不受边际收益递减限制的内生动力；世界银行（1991）与 OECD（1996）正式将 KBE [[Discourse|话语]]确立为全球教育与经济政策主导典范。[[Argument_Moisio_2022_Springer|(Moisio, 2022, p. 23)]]
 > - **1997 — 亚洲东亚发展型体系响应知识经济转型** 面对全球知识经济与技术变革冲击，新加坡官方宣布“[[Thinking Schools, Learning Nation|思考型学校，学习型国家]]”（TSLN）愿景，削减课程大纲以赋能信息[[Technology Infusion|技术整合]]与高阶思维培养，开启[[Ability-Driven Education|能力驱动型教育]]阶段，展现了东亚[[Developmental State|发展型国家]]在维持严格应试问责的同时主动适应知识经济的混合政策折射。[[Argument_Deng_2016_CE|(Goh, 1997; Deng & Gopinathan, 2016)]]
-> - **发展型[[Network Governance|网络治理]]与虚构商品批判（2000s–2008） — 跨组织协同与产权反思** [[Fred Block|弗雷德·布洛克]]基于美国《R&D 100》大奖纵向追踪证实，后工业知识经济的突破性创新已从单一企业封闭研发转向由大学、联邦实验室与企业构成的跨组织网络，确立了去中心化[[Developmental Network State|发展型网络国家]]在[[Pasteur's Quadrant|巴斯德象限]]中的中介功能；同时从卡尔·波兰尼（Karl Polanyi）虚构商品视角批判了激进知识产权占有对[[Open Science|开放科学]]与跨界研发协作的制度性反噬。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–176, 195–198)]]
+> - **发展型[[Network Governance|网络治理]]与虚构商品批判（2000s–2008） — 跨组织协同与产权反思** [[Fred Block|弗雷德·布洛克]]基于美国《R&D 100》大奖纵向追踪证实，后工业知识经济的突破性创新已从单一企业封闭研发转向由大学、联邦实验室与企业构成的跨组织网络，确立了去中心化[[Developmental Network State|发展型网络国家]]在[[Pasteur's Quadrant|巴斯德象限]]中的中介功能；同时从卡尔·波兰尼（Karl Polanyi）虚构商品视角批判了激进知识产权占有对[[Open Science|开放科学]]与跨界研发协作的制度阻碍。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–176, 195–198)]]
 > - **2009 — 超国家软法数据治理与成人生活技能转向** 索蒂里亚·格雷克（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, pp. 26–27, 32–35]]）基于[[European Education Space|欧洲教育空间]]经验揭示知识经济下的两重治理机制：欧盟在[[Lisbon Strategy|里斯本战略]]下通过开放协调法与采购经合组织数据实施软法治理，突破辅助性原则限制；同时大规模跨国测评跳过具体课程大纲，直接考核面向成人市场的生活技能与终身学习自我调节，推动个体在知识经济中承担自我优化的终身责任。
 > - **2009 — 超国家全景敞视式知识经济规训批判** 帕西亚斯与鲁萨基斯解构里斯本战略，揭示知识被定义为易耗商品后，超国家实体如何依托开放协调法构筑全景敞视式软法监视体系，将成员国教育体系规训为知识经济竞争工具。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480–482, 486–487)]]
 > - **2014 — 德国区位竞争与知识经济话语对本土教育生态的规制与[[Institutional Hybridity|制度混杂]]危机** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示跨国认知精英与经济精英如何借由达沃斯 WEF 与经合组织，将国家区位竞争与知识经济话语转化为 PISA 测评规制，在与德国深度分科教化传统和三轨分流体制的碰撞中催生出功能失调的制度混杂体。
@@ -371,7 +371,7 @@ updated: 2026-12-21
 > - [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|郑雅君 (2023, 第四章)]] — 揭示知识经济与[[Credential Inflation|文凭通胀]]下劳动力市场筛选从文凭硬指标向经历管理与[[Soft Power|软实力]]呈现的结构性转移。
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 考察中国[[Internationalization of Higher Education|高等教育国际化]]政策与长三角、粤港澳、海南三大教育枢纽，阐述跨境高等教育如何嵌入区域创新体系并推动知识经济转型。
 > - [[Argument_Bouckaert_2023_OECD|Bouckaert (2023)]] — [[OECD]] 国际报告，系统论证知识经济与技术自动化背景下，高等教育如何通过五大政策支柱重构[[Creativity|创造力]]与[[Critical Thinking|批判性思维]]的评价生态。
-> - [[Argument_Block_2008_PS|Block (2008)]] — 从经济社会学与国家[[Theoretical Perspective|理论视角]]解构后工业知识经济的非线性创新特征，论证[[Developmental Network State|发展型网络国家]]与去中心化协同的必然性，并以波兰尼虚构商品理论反思知识极端商品化对跨组织科研协作的制度反噬。
+> - [[Argument_Block_2008_PS|Block (2008)]] — 从经济社会学与国家[[Theoretical Perspective|理论视角]]解构后工业知识经济的非线性创新特征，论证[[Developmental Network State|发展型网络国家]]与去中心化协同的必然性，并以波兰尼虚构商品理论反思知识极端商品化对跨组织科研协作的制度损害。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 揭示欧盟在知识经济导向的里斯本战略下如何借助经合组织数据跨越辅助性原则限制推行软法治理，并阐明大规模跨国测评跳过具体学校课程、考核面向成人市场生活能力并塑造自我规制主体的认识论转向。
 > - [[Argument_Moisio_2022_Springer|Moisio (2022)]] — 系统阐述知识经济与[[Knowledge-Based Economization|知识经济化]]的理论演进、[[Cultural Political Economy|文化政治经济学]]框架及[[Spatial Sortings|空间分化]]效应。
 > - [[Argument_Rizvi_2022_Springer|Rizvi (2022)]] — 剖析知识经济[[Discourse|话语]]如何重塑亚洲高等教育扩张与澳大利亚国家教育出口战略。
@@ -381,3 +381,4 @@ updated: 2026-12-21
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]] — 剖析 OECD 如何依托新增长理论[[Constructed Knowledge|建构知识]]经济的全球[[Social Imaginary|社会想象]]，推动学习向操作性技能与学习型经济转型，并将性别平权与社会凝聚力重构为经济效率工具。
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合福柯全景敞视理论解构欧盟里斯本战略话语，揭示知识经济如何将知识[[Alienation|异化]]为快速折旧的商品，并依托开放协调法构筑超国家软法规训体系。
 > - [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] — 跨区域比较欧洲与东南亚高等教育合作，揭示全球知识经济话语如何作为观念解释变量，在欧洲赋权超国家协调、在东南亚为维系主权的务实结网提供合法性支点。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 借由世界大学排名比较揭示知识经济中欧美老牌知识中心与亚太新兴枢纽之间的张力，并呼应 Kenway et al. (2006) 对知识经济话语在概念含糊中仍具政策效力的判断。

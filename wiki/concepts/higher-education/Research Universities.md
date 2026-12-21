@@ -435,3 +435,4 @@ updated: 2026-12-21
 > - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 以强基计划首批 36 所试点研究型大学为[[Natural Experiment|准自然实验]]，证实研究型大学通过校地协同及研发经费外溢显著提升省级教育科技人才一体化水平。
 > - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出高水平研究型大学作为[[Innovation-Driven Science-Technology Support System|创新牵引科技支撑体系]]的创新策源网络核心，从松散学术共同体转型为有组织创新策源地。
 > - [[Argument_Pang_2026_EDR|庞加欣 (2026)]] — 追溯1810年[[University of Berlin|柏林大学]]研究型大学范式在知识生产制度化中的角色，并界定少数顶尖研究型大学节点与涵盖全学段的现代[[Important World Education Center|世界重要教育中心]]整体实力之间的边界。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 以 2006 与 2009 年 ARWU 和 THE-QS 榜单比较美英与亚太研究型大学的梯队分布，指出世界一流研究型大学年均维持门槛达 15 至 20 亿美元，并对照 19 世纪末美国效仿德国与 21 世纪初中国对标美国的历史模仿脉络。

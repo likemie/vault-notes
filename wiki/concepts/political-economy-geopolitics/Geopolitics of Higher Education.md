@@ -41,7 +41,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-26
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -77,3 +77,4 @@ updated: 2026-11-11
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Yu_Xie_2025_JHE\|余婧然和谢爱磊 (2025)]] — 系统梳理高等教育[[Geopolitics|地缘政治视角]]的发展脉络、关键议题（人的培养、[[Knowledge Production\|知识生产]]、学术流动、跨境合作）和理论[[Paradigm\|范式]]演化（[[Classical Geopolitics\|传统地缘政治]]与[[New Geopolitics\|新地缘政治]]）。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 将世界大学排名界定为高等教育地缘政治与地缘经济从国家尺度转向全球尺度的标志，通过 2006 与 2009 年 ARWU 及 THE-QS 的多尺度比较揭示欧美中心与亚太枢纽的张力。

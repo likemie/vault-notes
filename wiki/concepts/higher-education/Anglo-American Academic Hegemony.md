@@ -66,7 +66,7 @@ updated: 2026-12-21
 ---
 
 > [!feature] 维系机制与空间表现
-> - **索引数据库与语言偏向** 科学信息研究所（Institute for Scientific Information, ISI）与汤森路透等数据库以英美期刊为主导；高校为提升排名迎合收录标准，强化了自然科学与人文学科出版实践的同质化。
+> - **索引数据库与语言偏向** 科学信息研究所（Institute for Scientific Information, [[Import Substitution Industrialisation|ISI]]）与汤森路透等数据库以英美期刊为主导；高校为提升排名迎合收录标准，强化了自然科学与人文学科出版实践的同质化。
 > - **财政资源与私立名校集聚** 美国主导地位建立在一批受益于税收激励校友捐赠和高额学费的富裕私立[[Research Universities|研究型大学]]之上，同时同行评议体系由熟悉美国学者语言与方法论的人士主导。
 > - **英联邦网络与英语课程扩散** 在 2006 至 2009 年 [[Academic Ranking of World Universities|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）前 500 强中，科研产出与高被引学者得分均上升的 12 个国家包含 6 个英联邦成员国与美国，同时瑞士、荷兰与瑞典因广泛采用[[English as a Medium of Instruction|英语授课]]与英美学术惯例而获得较高博士授予机构入围比例；2008 年[[EU|欧盟]] 27 国在[[Web of Science|科学引文索引]]（Science Citation Index, SCI）发文份额（35%）虽高于美国（28%），但顶尖梯队席位仍高度集中于美国。
 > - **学科覆盖偏向** 指标体系最适配资本密集型的实验室自然科学和技术科学，难以捕捉人文艺术学科的地方性与多语言特征，也低估了拉丁美洲、非洲及大部分非英语亚洲地区的学术活动。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
@@ -77,7 +77,7 @@ updated: 2026-12-21
 > **动态霸权与历史[[Mimesis|模仿]]** 参照彼得·泰勒（Peter J. Taylor）对世界霸权体系的论述，后发国家对当前霸权核心关键制度的模仿是潜在竞争者兴起的重要条件。历史上美国研究型大学在 19 世纪末曾效仿德国模式，21 世纪初中国等亚太高校则以美国研究型大学为基准展开追赶。
 
 > [!claim] Jöns, H. & Hoyler, M.
-> **双重挑战态势** 尽管 2009 年前 100 强大学中美国（ARWU 55 所、泰晤士高等教育—QS 排名（Times Higher Education–Quacquarelli Symonds ranking, THE-QS）32 所）与英国（ARWU 11 所、THE-QS 18 所）仍占据多数，但两项趋势正在动摇既有格局：其一是东亚尤其是中国科研产出的快速增长所预示的潜在长期重心转移；其二是全球范围内不同层级知识枢纽（包括亚太及其他区域节点）的扩散与跨国网络化。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+> **双重挑战态势** 尽管 2009 年前 100 强大学中美国（ARWU 55 所、泰晤士高等教育—[[Quacquarelli Symonds|QS]] 排名（Times Higher Education–Quacquarelli Symonds ranking, THE-QS）32 所）与英国（ARWU 11 所、THE-QS 18 所）仍占据多数，但两项趋势正在动摇既有格局：其一是东亚尤其是中国科研产出的快速增长所预示的潜在长期重心转移；其二是全球范围内不同层级知识枢纽（包括亚太及其他区域节点）的扩散与跨国网络化。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
 
 ---
 
