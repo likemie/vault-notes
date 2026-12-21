@@ -4511,6 +4511,10 @@
     {
       "sentence": "*The average response of a group of respondents to a survey is no more able to accurately identify the absolute quality of a university than an average response from the same people could accurately identify the distance between the Earth and Jupiter.*",
       "target": "wiki/concepts/educational-philosophy/The Absolute.md"
+    },
+    {
+      "sentence": "从社会科学观察、测量精度与行为激励原理出发，提炼八项评估准则（六项数据质量准则与两项行为效应准则）。",
+      "target": "wiki/methods/qualitative/Observation Method.md"
     }
   ]
 }

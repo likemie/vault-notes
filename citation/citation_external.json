@@ -13244,14 +13244,12 @@
     "Hazelkorn (2015)": "Hazelkorn, 2015",
     "Hazelkorn (2017)": "Hazelkorn, 2017",
     "Hazelkorn (2018)": "Hazelkorn, 2018",
-    "Hazelkorn (2019)": "Hazelkorn, 2019",
     "Hazelkorn, 2008": "Hazelkorn, 2008",
     "Hazelkorn, 2011": "Hazelkorn, 2011",
     "Hazelkorn, 2014": "Hazelkorn, 2014",
     "Hazelkorn, 2015": "Hazelkorn, 2015",
     "Hazelkorn, 2017": "Hazelkorn, 2017",
     "Hazelkorn, 2018": "Hazelkorn, 2018",
-    "Hazelkorn, 2019": "Hazelkorn, 2019",
     "Hazell (2018)": "Hazell, 2018",
     "Hazell, 2018": "Hazell, 2018",
     "He & Thompson (2022)": "He & Thompson, 2022",
@@ -134505,23 +134503,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Boyadjieva_2022_Springer.md",
-        "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md",
-        "wiki/persons/ireland/Ellen Hazelkorn.md"
-      ],
-      "title": ""
-    },
-    "Hazelkorn, 2019": {
-      "aliases": [
-        "Hazelkorn, 2019",
-        "Hazelkorn (2019)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Hazelkorn, 2019"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/ireland/Ellen Hazelkorn.md"
+        "wiki/concepts/political-economy-geopolitics/Geopolitics of Knowledge.md"
       ],
       "title": ""
     },

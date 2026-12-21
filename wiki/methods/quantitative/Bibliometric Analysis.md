@@ -167,3 +167,4 @@ updated: 2026-12-21
 > - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 指出引文率等文献计量指标作为科研社会影响代理指标存在局限，但在学术界评价中依然占据强势地位（pp. 330, 341–342；引 David, 2008; Azer, 2015）。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|Wang & Barabási (2021)]] — 测定科研生产力分布（Unit 01），反思流产团队幸存者盲区（Unit 05），解构[[Citation Disparity|引文差距]]与相对标准化（[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|Unit 07]]），并在 [[Argument_Wang_Barabasi_2021_Cambridge_Unit09|Unit 09]] 建立引文动力学模型与知识热点架构。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 提取丹麦、芬兰与挪威 16 份基础教育改革核心官方文献中的 1,314 条参考文献展开文献计量分析，量化揭示同行评议学术期刊在政策引证网络中仅占 9.45%–16.02% 的边缘地位（pp. 535–538）。
+> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 比较 ARWU、莱顿与 SCImago 的 Web of Knowledge 与 Scopus 文献计量指标，论证学科归一化单项指标在社会科学质量上明显优于主观声誉调查。
