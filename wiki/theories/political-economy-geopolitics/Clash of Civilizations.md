@@ -4,7 +4,7 @@ aliases:
   - 文明冲突论
   - Clash of Civilizations Thesis
   - 文明冲突假说
-summary: "塞缪尔·亨廷顿提出的地缘政治理论，主张冷战后人类冲突的核心根源不再是意识形态或经济，而是文化与文明的断层线；将世界划分为七至八个主要文明板块，并预言伊斯兰与儒家文明对西方霸权的挑战；卡普与扎米斯卡进一步指出，学术界对该简化模型的全盘抵制产生了严重的副作用，导致关于文化在国际关系、经济产出与国家能力中实质作用的严肃探讨在高校中沦为学术禁区。"
+summary: "塞缪尔·亨廷顿提出的地缘政治理论，主张冷战后人类冲突的核心根源转向文化与文明的断层线；将世界划分为七至八个主要文明板块，并预言伊斯兰与儒家文明对西方霸权的挑战；卡普与扎米斯卡进一步指出，学术界对该简化模型的全盘抵制产生了严重的副作用，导致关于文化在国际关系、经济产出与国家能力中实质作用的严肃探讨在高校中沦为学术禁区。"
 type: theory
 theory_field: "political-economy-geopolitics"
 theory_related_count: 29
@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 ---
@@ -69,12 +69,12 @@ updated: 2026-11-19
 > - **知识位置** 现实主义[[Wight's Three Traditions of International Theory|国际关系理论]]与文明社会学的[[Comparative Education as a Cross-Sectional Area|交叉领域]]，与历史终结论构成直接论辩，同时遭遇后殖民主义与[[Orientalism|东方主义]]的激烈批评。
 
 > [!claim] 核心判断
-> 塞缪尔·P. [[Samuel P. Huntington|亨廷顿]]（Samuel P. Huntington）认为，冷战后世界的最根本分界不再是政治意识形态或经济体制，而是文化与文明的差异。全球政治呈现多极与多文明格局，大国竞争主要在西方、中华（儒家）、日本、伊斯兰、印度、斯拉夫-东正教、拉丁美洲及非洲等文明板块之间展开，主要冲突将发生在文明之间的“断层线”（Fault Lines）上。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Karp & Zamiska, 2025, pp. 85–86)]]
+> 塞缪尔·P. [[Samuel P. Huntington|亨廷顿]]（Samuel P. Huntington）认为，冷战后世界的最根本分界从政治意识形态或经济体制转向文化与文明差异。全球政治呈现多极与多文明格局，大国竞争主要在西方、中华（儒家）、日本、伊斯兰、印度、斯拉夫-东正教、拉丁美洲及非洲等文明板块之间展开，主要冲突将发生在文明之间的“断层线”（Fault Lines）上。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Karp & Zamiska, 2025, pp. 85–86)]]
 
 ---
 
 > [!theory-origin] 理论形成脉络
-> - **提出者与原始文本** 塞缪尔·P. [[Samuel P. Huntington|亨廷顿]]于 1993 年在《外交事务》（*Foreign Affairs*）发表论文《文明的冲突？》（*The Clash of Civilizations?*），后于 1996 年出版专著《文明的冲突与世界秩序的重建》（*The Clash of Civilizations and the Remaking of World Order*）。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Huntington, 1993; cited in Karp & Zamiska, 2025, p. 85)]]
+> - **提出者与原始文本** 塞缪尔·P. [[Samuel P. Huntington|亨廷顿]]于 1993 年在《外交事务》（*Foreign Affairs*）发表《文明的冲突？》（*The Clash of Civilizations?*）一文，后于 1996 年出版专著《文明的冲突与世界秩序的重建》（*The Clash of Civilizations and the Remaking of World Order*）。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Huntington, 1993; cited in Karp & Zamiska, 2025, p. 85)]]
 > - **原初问题** 苏联解体与东欧剧变后，两极冷战结构瓦解，南斯拉夫内战与高加索冲突等区域战争展现出强烈的族群与宗教撕裂特征，既有现实主义均势理论与自由主义全球化[[Paradigm|范式]]难以解释此类冲突。
 > - **理论资源与材料** 汲取斯宾格勒（Oswald Spengler）、汤因比（Arnold Toynbee）与[[Fernand Braudel|布罗代尔]]（Fernand Braudel）的文明史观，结合英国学者威廉·华莱士（William Wallace）关于西欧中世纪基督教边界的历史考证（[[Huntington-Wallace Line|亨廷顿-华莱士线]]）。
 > - **形成路径** 亨廷顿通过将世界划分为主要文明板块，界定文明核心国与断层线国家，构建了冷战后大国博弈与区域冲突预测的地缘[[Analytic Framework|分析框架]]。
@@ -87,15 +87,15 @@ updated: 2026-11-19
 
 ---
 
-> [!entry-map] 关键概念与理论构件
+> [!theory-constructs] 关键概念与理论构件
 >
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
 > | [[Huntington-Wallace Line]] | 事实 / 边界 | 标定公元 1500 年西方基督教与东正教/伊斯兰教历史断层线的地缘边界。 |
 > | 文明断层线（Fault Lines） | 机制 | 解释不同文明群体在地缘交界地带产生摩擦、冲突与暴力升级的动力学。 |
 > | 核心国家（Core States） | 构件 | 各文明板块内具备最高[[Geopolitics\|地缘政治]]动员力与领导权的主导政权（如西方的美国）。 |
-> | 断裂国家（Torn Countries） | 构件 | 领导层试图将国家纳入另一文明但社会底层文化依然根植原文明的政治体。 |
-> | [[Cognitive Decoupling]] | 概念 | 评估文明地缘优势经验事实时必须具备的事实与价值解耦认知能力。 |
+> | 断裂国家（Torn Countries） | 构件 | 领导层试图将国家纳入另一文明但社会底层文化依然根植于原有文明的政治体。 |
+> | [[Cognitive Decoupling]] | 概念 | 评估文明地缘优势经验事实时必须具备的事实与价值分离认知能力。 |
 
 ---
 
@@ -159,9 +159,9 @@ updated: 2026-11-19
 
 > [!critique] 批评索引
 > - Said (2001) — 指责文明冲突论掩盖了[[Geopolitics|地缘政治]]中的霸权利益，将复杂的政治经济矛盾转嫁为虚构的文化敌对。
-> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp & Zamiska (2025)]] — 批判学术界对亨廷顿的全盘反叛导致高校研究丧失了对文化在生产力与国家能力中关键作用的严肃认知。
+> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp and Zamiska (2025)]] — 批判学术界对亨廷顿的全盘反叛导致高校研究丧失了对文化在生产力与国家能力中关键作用的严肃认知。
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp & Zamiska (2025)]] — 结合[[Huntington-Wallace Line|亨廷顿-华莱士线]]剖析文明冲突论的学术影响，批判高校因反感其模型而封杀文化规范讨论的认知病理。
+> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|Karp and Zamiska (2025)]] — 结合[[Huntington-Wallace Line|亨廷顿-华莱士线]]剖析文明冲突论的学术影响，批判高校因反感其模型而封杀文化规范讨论的认知病理。
