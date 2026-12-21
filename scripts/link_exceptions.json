@@ -4459,6 +4459,10 @@
     {
       "sentence": "**大学的多尺度社会经济影响** 经济地理学与学习区域研究考察大学在区域发展、创新产出及全球知识枢纽形成中的作用，亦关注名誉学位授予与学生化（studentification）等社会文化效应。",
       "target": "wiki/concepts/comparative-education/Area Studies.md"
+    },
+    {
+      "sentence": "**学术霸权与国际出版空间** 检视主导学术话语的中心与边缘位置之间的不对称关系，关注英语通用语与科学信息研究所（Institute for Scientific Information, ISI）数据库如何界定国际性与高质量。",
+      "target": "wiki/concepts/comparative-education/Import Substitution Industrialisation.md"
     }
   ]
 }

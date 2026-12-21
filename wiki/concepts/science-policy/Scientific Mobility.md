@@ -208,7 +208,7 @@ updated: 2026-12-21
 > | [[Academic Inbreeding]] | 概念 | 学术流动的反向组织机制，即大学优先留用本校毕业生而排斥外部流动人才。 |
 > | [[Matthew Effect in Academia]] | 概念 | 机构声望与学者个人声望在学术流动过程中形成的优势累积机制。 |
 > | [[Scientific Productivity]] | 概念 | 调节学术流动机会与决定学者跳槽选择性偏差的核心变量。 |
-> | [[Postdoctoral Pileup]] | 概念 | 青年学者滞留在长周期临时性流动岗位的劳动力市场结构性梗阻。 |
+> | [[Postdoctoral Pileup]] | 概念 | 青年学者滞留在长周期临时性流动岗位的劳动力市场结构性淤积。 |
 > | [[International Education Hubs]] | 概念 | 跨境高等教育由第一代学术流动和第二代机构流动演进形成的第三代集聚形态。[[Argument_Qu_2024_IJED\|(Qu & Dai, 2024, p. 2)]] |
 > | [[Internationalization of Higher Education]] | 概念 | 学术流动作为高教国际化中学者跨境交往与科研要素配置的基础载体。 |
 > | [[Santo Fortunato]] | 人物 | 领衔《科学》封面综述，系统总结学术流动的选择性偏差与微观因果规律。 |
@@ -220,3 +220,4 @@ updated: 2026-12-21
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 系统阐明学术流动的声望同质层级匹配规律，基于学者跨校跳槽引文追踪证实机构排位并不因果改变学者个人学术影响力，确立学者造就机构的核心论断（p. 4）。
 > - [[Argument_VonDerHeyden_Heinze_2025_PLOSONE|von der Heyden and Heinze (2025)]] — 追踪 1901 至 1969 年诺贝尔奖学者在提名当年的精确聘任机构，证实 1933 年纳粹清洗驱动的跨国流亡加速了全球科学霸权从德国向美国的转移（pp. 2–3, 5–6）。
 > - [[Argument_Zhang_Zhao_2026_EDR|张娟和赵祥辉 (2026)]] — 基于 757 位诺贝尔奖得主履历证实学术流动的塑造力在于关键科研训练阶段进入学术中心的高质量嵌入，揭示本土自主培养与中心嵌入的双轨规律（pp. 33–34）。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 结合德国自 1950 年代起资助跨国流动与亚太高校招募外籍师资提升全球能见度的案例，并引述 Ackers (2008) 对将学术流动性直接充当卓越代理指标的质疑。

@@ -206,7 +206,8 @@ updated: 2026-12-21
 >   - **2006** 《[[Global Education Monitoring Report|全民教育全球监测报告]]》（*EFA Global Monitoring Report 2006*）显示，多数依赖西方外援与[[International Monetary Fund|国际货币基金组织]]／世界银行结构调整贷款的发展中国家未能如期达成 2005 年性别均等与基础教育普及指标；不依赖西方外援、顶住私有化浪潮的古巴则凭借国家组织动员与人道主义优先保障率先实现优质普及基础教育，印证教育公共属性依赖于主权国家的实质政治承诺。[[Argument_Rust_2009_Reflections|(UNESCO, 2006, cited in Rust et al., 2009, p. 134)]]
 >   - **2013 / 2014** 全球监测报告《教学与学习：实现全员质量》首次系统界定全球学习危机：至少 2.5 亿学龄儿童在接受数年基础教育后仍无法读写简单句子或完成基础运算（其中 1.3 亿已完成四年小学学业），每年造成约 1,290 亿美元的教育财政浪费。报告指出入学普及若不伴随教学质量提升，弱势群体将面临在校却无所获的隐性失学，这也成为世界银行等机构研制 Teach 等[[Classroom Observation|课堂观察]]工具的宏观问题起点。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, p. 2)]]
 >   - **2015** 仁川世界教育论坛通过《教育 2030 行动框架》，教科文组织被联合国大会指定为 SDG 4 的全球牵头与协调机构。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 545)]]
->   - **2021** 发布《共同重新构想我们的未来：一种新的教育社会契约》，并联合世行、[[UNICEF|联合国儿童基金会]]（United Nations Children’s Fund，UNICEF）发起[[Learning Data Compact|学习数据契约]]。
+>   - **2021** 发布《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》，警示经济不平等、气候变化、民主倒退与两极分化引发的价值观危机，呼吁以终身受教育权确立教育作为公共事业的新社会契约；同年联合世行、[[UNICEF|联合国儿童基金会]]（United Nations Children’s Fund，UNICEF）发起[[Learning Data Compact|学习数据契约]]。
+>   - **2022** 修订《[[1974 UNESCO Recommendation on Education for International Understanding|关于国际理解、合作与和平的教育以及关于人权和基本自由的教育的建议书]]》，将[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]纳入框架，重申国际理解、合作与和平不可分割。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 >
 > - **2023–至今** **人工智能时代的以人为本教育治理与主体性倡导**
 >
@@ -352,35 +353,37 @@ updated: 2026-12-21
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[International Institute for Educational Planning]] | 事实 (机构) | 教科文组织旗下负责全球宏观教育规划研究与专员培训的一类研究所。 |
-> | [[Learning Data Compact]] | 事实 (项目) | 教科文组织与 [[UNICEF]]、[[World Bank\|世界银行]]联合组建的学习评估数据协调契约。 |
-> | [[Teach Classroom Observation Tool\|Teach 课堂观察工具]] | 工具 | 世界银行回应 UNESCO 2013/2014 报告所揭示的[[Learning Crisis\|全球学习危机]]而研制的微观[[Classroom Observation\|课堂观察]]标准化规程。 |
-> | [[UN Sustainable Development Goals]] | 事实 (政策) | 教科文组织被联大指定为全球教育目标（SDG 4）的唯一牵头与协调中枢。 |
-> | [[1960 Bellagio Conference]] | 事实 (峰会) | 催生 IIEP 成立与西方多边教育援助共识的标志性峰会。 |
 > | [[Development Turn in Comparative Education]] | 概念 | 刻画战后 UNESCO 与世行向全球南方推动现代教育扩张的历史转向。 |
 > | [[Global Education Governing Complex]] | 概念 | 教科文组织作为五巨头之一参与其中的全球[[Educational Multilateralism\|多边教育治理]]网络。 |
 > | [[Lifelong Learning]] | 概念 | 教科文组织通过朗格朗报告与[[Delors Report\|德洛尔报告]]推向全球的标志性教育哲学理念。 |
 > | [[Dual School System]] | 概念 | 教科文组织 1974 年统计实证证明了第三世界中高等精英通道与初等大众文盲并存的客观外围双轨现实。 |
-> | [[Conditioned State Theory]] | 理论 | [[Critical Pedagogy\|批判教育学]]者结合教科文组织历史统计，建构外围受限国家教育扩张与合法化矛盾的宏观理论。 |
-> | [[Pluri-Scalar Governance]] | 理论 | 教科文组织在超国家标度上扮演规范制定与政策倡导中枢。 |
 > | [[State Educational Sovereignty]] | 概念 | 教科文组织多边公约与主权国家教育自主权构成的法理张力。 |
 > | [[Knowledge Bank]] | 概念 | 凭借信贷资金实力取代教科文组织智识领跑地位的世界银行知识生产模式。[[Argument_Castro_2009_MultilateralBanks\|(Castro, 2009, pp. 472–473)]] |
 > | [[Multilateral Development Bank]] | 概念 | 凭借主权借贷契约与信贷附带约束迫使受援国采纳教育改革的超国家金融机构原型。[[Argument_Castro_2009_MultilateralBanks\|(Castro, 2009, pp. 455–457)]] |
 > | [[Development Education]] | 概念 | 教科文组织与多边银行长期参与其中的全球南方教育发展实务领域。 |
+> | [[Knowledge-Based Economy]] | 概念 | 经合组织倡导并辐射至教科文组织的全球主导话语，将教育重构为提升经济竞争力的核心机制。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy\|(Rizvi & Lingard, 2009, pp. 444–445)]] |
+> | [[Global Educational Discourse]] | 概念 | 教科文组织与世行、经合组织共同参与建构的“信息时代”五大支柱全球标准化模型。[[Argument_Beech_2009_GlobalGarden\|(Beech, 2009b, pp. 348–349)]] |
+> | [[Conditioned State Theory]] | 理论 | [[Critical Pedagogy\|批判教育学]]者结合教科文组织历史统计，建构外围受限国家教育扩张与合法化矛盾的宏观理论。 |
+> | [[Pluri-Scalar Governance]] | 理论 | 教科文组织在超国家标度上扮演规范制定与政策倡导中枢。 |
+> | [[Beech's Model of Discourse Circulation]] | 理论 | 比奇构建的五位置流通模型，将教科文组织等国际机构定位于话语过度简化与中介的第二位置。[[Argument_Beech_2009_GlobalGarden\|(Beech, 2009b, pp. 350–352)]] |
+> | [[Teach Classroom Observation Tool\|Teach 课堂观察工具]] | 工具 | 世界银行回应 UNESCO 2013/2014 报告所揭示的[[Learning Crisis\|全球学习危机]]而研制的微观[[Classroom Observation\|课堂观察]]标准化规程。 |
 > | [[Robert Arnove]] | 人物 | 梳理教育多边主义三阶段演变并辨析教科文组织与世行主导权交替的历史脉络。[[Argument_Arnove_2009_WorldSystems\|(Arnove, 2009, p. 110)]] |
 > | [[Carlos Alberto Torres]] | 人物 | 曾任联合国教科文组织[[Global Citizenship\|全球公民教育]]教席，长期关注教科文组织人文主义愿景与批判教育学的交汇。 |
 > | [[Liliana Esther Olmos]] | 人物 | 与托雷斯合作系统运用教科文组织宏观历史数据，剖析拉美教育扩张与国家危机。 |
 > | [[Val D. Rust]] | 人物 | 援引教科文组织 2006 年 EFA 监测报告，剖析全球化外援依附与古巴自主动员对教育普及的决定性影响。[[Argument_Rust_2009_Reflections\|(Rust et al., 2009, p. 134)]] |
 > | [[Fazal Rizvi]] | 人物 | 与林加德合作解构教科文组织参与的多边指标合作与知识经济话语扩散。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy\|(Rizvi & Lingard, 2009, pp. 443–445)]] |
 > | [[Bob Lingard]] | 人物 | 批判政策社会学家；实证考察全球多边教育治理[[Discourse\|话语]]滑移与新自由主义[[Social Imaginary\|社会想象]]的代表学者。 |
-> | [[Knowledge-Based Economy]] | 概念 | 经合组织倡导并辐射至教科文组织的全球主导话语，将教育重构为提升经济竞争力的核心机制。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy\|(Rizvi & Lingard, 2009, pp. 444–445)]] |
-> | [[International Baccalaureate Nutritional Science Course\|国际文凭营养科学课程]] | 事实 (项目) | 教科文组织曾提供小额专家交流资助以探讨其在远东国际学校常规扩散可行性的校本实验课程。[[Argument_Peterson_1987_OpenCourt_Ch08\|(Peterson, 1987, pp. 204–205)]] |
-> | [[Global Educational Discourse]] | 概念 | 教科文组织与世行、经合组织共同参与建构的“信息时代”五大支柱全球标准化模型。[[Argument_Beech_2009_GlobalGarden\|(Beech, 2009b, pp. 348–349)]] |
-> | [[Beech's Model of Discourse Circulation]] | 理论 | 比奇构建的五位置流通模型，将教科文组织等国际机构定位于话语过度简化与中介的第二位置。[[Argument_Beech_2009_GlobalGarden\|(Beech, 2009b, pp. 350–352)]] |
 > | [[Jason Beech]] | 人物 | 比较教育学者；系统剖析教科文组织《德洛尔报告》的地缘政治合法性反击及其与经济主义话语深层共谋的学者。 |
+> | [[Kenneth King]] | 人物 | 考证教科文组织达喀尔全纳教育议程被多边机构二次窄化历史脉络的比较教育学者。 |
+> | [[UN Sustainable Development Goals]] | 事实 (政策) | 教科文组织被联大指定为全球教育目标（SDG 4）的唯一牵头与协调中枢。 |
+> | [[1974 UNESCO Recommendation on Education for International Understanding]] | 事实 (政策) | 教科文组织制定的国际理解教育行动纲领，2022年修订本纳入全球公民与可持续发展教育。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+> | [[Reimagining Our Futures Together]] | 事实 (政策) | 教科文组织2021年未来教育报告，剖析全球价值观危机并倡导新的教育社会契约。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+> | [[International Institute for Educational Planning]] | 事实 (机构) | 教科文组织旗下负责全球宏观教育规划研究与专员培训的一类研究所。 |
 > | [[SDG 4 High-Level Steering Committee]] | 事实 (机构) | 联合国教科文组织全球教育合作机制下的最高政治领导机构。 |
 > | [[Global Partnership for Education]] | 事实 (机构) | 前身为世界银行 2002 年启动的快速通道倡议（FTI），聚焦初等教育借贷，与教科文组织达喀尔六大目标形成范式竞争。[[Argument_King_2007_CE\|(King, 2007, pp. 386–387)]] |
-> | [[Kenneth King]] | 人物 | 考证教科文组织达喀尔全纳教育议程被多边机构二次窄化历史脉络的比较教育学者。 |
+> | [[Learning Data Compact]] | 事实 (项目) | 教科文组织与 [[UNICEF]]、[[World Bank\|世界银行]]联合组建的学习评估数据协调契约。 |
+> | [[International Baccalaureate Nutritional Science Course\|国际文凭营养科学课程]] | 事实 (项目) | 教科文组织曾提供小额专家交流资助以探讨其在远东国际学校常规扩散可行性的校本实验课程。[[Argument_Peterson_1987_OpenCourt_Ch08\|(Peterson, 1987, pp. 204–205)]] |
+> | [[1960 Bellagio Conference]] | 事实 (峰会) | 催生 IIEP 成立与西方多边教育援助共识的标志性峰会。 |
 
 ---
 
@@ -404,3 +407,4 @@ updated: 2026-12-21
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合联合国教科文组织《全民教育全球监测报告》（UNESCO, 2006）与统计研究所（UIS）官员反思，揭示宏观扫盲指标的跨国不可比性及国际机构还原主义统计偏好对地方情境的遮蔽。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 访谈在教科文组织等任职的 23 位芬兰教育专家并分析政策文本，解构全球学习危机话语的技术官僚倾向与[[White Saviour Mentality|白人救世主心态]]。
 > - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 将教科文组织早期科学理念（Lauwerys, 1957）归入[[Convergence Theory in Comparative Education|趋同理论]]谱系，并评述 Elfert (2023) 对 UNESCO 与 OECD 背离人文主义与民主承诺的警示（pp. 332, 334）。
+> - [[Argument_Zhang_2026_EDR|张蓉 (2026)]] — 梳理教科文组织 1946 年以来国际理解教育理念、《1974年建议书》及其 2022 年修订本与 2021 年未来教育报告对全球价值观危机的回应，并将其与人类命运共同体理念对接。

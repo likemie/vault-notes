@@ -42,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-21
 ---
 
 > [!claim] 核心定位
@@ -121,3 +121,17 @@ updated: 2026-11-19
 
 ---
 
+> [!entry-map] 相关条目网络
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[ASEAN Way]] | Concept | 论坛遵循的渐进协商、非干涉与舒适度议事[[Paradigm\|范式]]。 |
+> | [[Geopolitics]] | Concept | 论坛创设与大国博弈协调所处的宏观地缘安全情境。 |
+> | [[ASEAN]] | Fact (Organization) | 主导发起东盟地区论坛并保持中心地位的区域组织。 |
+> | [[Committee of Permanent Representatives to ASEAN]] | Fact (Organization) | 协同东盟秘书处承担日常对话伙伴穿梭协调的外事机构。 |
+> | [[EU]] | Fact (Organization) | 深度参与东盟地区论坛安全对话的域外关键伙伴。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Murray_Moxon-Browne_2013_JCMS|Murray and Moxon-Browne (2013)]] — 剖析东盟作为区域安全对话主导者依托东盟地区论坛吸纳域外大国及发挥常驻代表委员会协调职能的机制（pp. 527–529, 533–534）。

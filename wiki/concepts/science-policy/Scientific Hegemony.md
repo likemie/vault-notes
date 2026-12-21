@@ -39,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-21
+updated: 2026-12-21
 ---
 
 ---
@@ -146,3 +146,4 @@ updated: 2026-11-21
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_VonDerHeyden_Heinze_2025_PLOSONE|von der Heyden and Heinze (2025)]] — 基于 1901 至 1969 年诺贝尔物理学与化学奖 8832 次提名网络，结合科学家就职流动轨迹，证实科学霸权自 1930 年代起从德国向美国转移，并量化检验了霸权国的提名集中度、本国再生产率与提名安置力。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 基于 2006 与 2009 年 ARWU 和 THE-QS 多尺度比较及 6 个英联邦国家科研得分同步上升的证据，分析英美学术霸权面对东亚崛起与多层级知识枢纽扩散的双重挑战。
