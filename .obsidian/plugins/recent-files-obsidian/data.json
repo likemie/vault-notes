@@ -5,6 +5,10 @@
       "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
     },
     {
+      "basename": "result",
+      "path": "file:/Users/shaoyangwu/Documents/MyNotes/.gemini-task/20261221-221256/result.md"
+    },
+    {
       "basename": "draft",
       "path": "output/est-2026-annual-report/draft.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "知识论作为元课程（详细版本）",
       "path": "output/论文修改/知识论作为元课程（详细版本）.md"
-    },
-    {
-      "basename": "Argument_Peng_2015_RED",
-      "path": "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
     }
   ],
   "omittedPaths": [],
