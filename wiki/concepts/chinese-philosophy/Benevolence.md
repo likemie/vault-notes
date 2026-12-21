@@ -47,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-22
-updated: 2026-11-03
+updated: 2026-12-21
 ---
 
 ---
@@ -55,12 +55,12 @@ updated: 2026-11-03
 > [!def] Benevolence
 > Ren（仁）是儒学的最高道德概念，指行动者通过终身修养达到的真诚、完整且合乎人性的道德境界；它超越孝、礼、义等单一德目，构成[[Confucian Learning Tradition|儒家学习传统]]与人格养成的终极目标。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 41)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向行动者在社会关系网络中自我转化与全面实现真诚人性的终身修养过程。
 > - **用途** 帮助研究者透视东亚[[Confucian Heritage Cultures|儒家文化圈]]中将道德人格完善置于智识技能之上的教育价值取向。
 > - **边界** 指涉立足于日常伦常实践的精神超越，不同于抽象超验的神学启示或脱离伦理践履的纯思辨理性。
 
-> [!citation-card] 关键表述
+> [!citation-card|notitle] 关键表述
 > 一个真正仁的人，是终身致力于成为他／她所能成为的最真诚、最真挚、最富人性的人，这一过程必须永无止境。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 41)]]
 >
 > *one who is devoted to the process of becoming the most sincere, genuine, and human person he/she can become... this process must be never-ending.*
@@ -71,7 +71,7 @@ updated: 2026-11-03
 
 ---
 
-> [!contrast-table] 概念辨析
+> [!contrast-table|notitle] 概念辨析
 > | 维度 | 仁（Ren / Benevolence） | 西方仁慈（Benevolence / Altruism） | 礼（[[Ritual Propriety]] / Li） |
 > |---|---|---|---|
 > | **分析对象** | 整全的人格实现与终身[[Self-Cultivation\|修身]]历程 | 针对特定对象的利他行为意向或善意情感 | 维系社会秩序与人伦交往的规范化仪式程序 |
@@ -81,11 +81,11 @@ updated: 2026-11-03
 ---
 
 > [!feature] 核心要素
-> - **终身[[Self-Cultivation|修身]]实践（Never-ending Process）** 追求仁属于长期的生命修养历程，死而后已，贯穿行动者的全部生命周期。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 41)]]
-> - **个体自主抉择（Self-chosen Path）** “为仁由己”，体现个体自觉自愿选择的生命道路与伦理志向。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 41)]]
-> - **警觉的自我审视（Vigilant Self-watchfulness）** 怀抱敬畏与慎独精神，在日常言行举止与念头起伏中开展审视与反思。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 41)]]
-> - **[[Open-Mindedness|开放性]]与[[Creativity|创造性]]（Open and Creative）** 因应个体所处具体生存境遇的[[Heterogeneity|异质性]]，实践仁德的路径具备开放探索与情境创造空间。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 41)]]
-> - **内在精神喜乐（Deep Joy）** 行动者在见证生命德性长进与境界提升中收获充实、安定与深沉的喜悦。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 41)]]
+> - **终身[[Self-Cultivation|修身]]实践（Never-ending Process）** 追求仁属于长期的生命修养历程，死而后已，贯穿行动者的全部生命周期。
+> - **个体自主抉择（Self-chosen Path）** “为仁由己”，体现个体自觉自愿选择的生命道路与伦理志向。
+> - **警觉的自我审视（Vigilant Self-watchfulness）** 怀抱敬畏与慎独精神，在日常言行举止与念头起伏中开展审视与反思。
+> - **[[Open-Mindedness|开放性]]与[[Creativity|创造性]]（Open and Creative）** 因应个体所处具体生存境遇的[[Heterogeneity|异质性]]，实践仁德的路径具备开放探索与情境创造空间。
+> - **内在精神喜乐（Deep Joy）** 行动者在见证生命德性长进与境界提升中收获充实、安定与深沉的喜悦。
 > - **即世间而超越（Earthly Bound and Spiritually Transcendent）** 扎根于家庭日用与社会交往等伦常生活，同时展现出沟通天人的精神超越向度。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 41)]]
 
 > [!logic-map]- 要素关系
@@ -127,10 +127,24 @@ updated: 2026-11-03
 
 ---
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > [[Confucius|孔子]]始终未确认任何具体弟子已经完全达到仁的境界，体现出仁作为理想道德极境的高阶性与超越性，但这也使该概念在现代实证研究或量化评估中面临边界界定与[[Operationalization|操作化]]测量难题。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 41)]]
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 关联说明 |
+> |---|---|---|
+> | [[Self-Cultivation]] | 概念 | 践行仁德的终身实践路径，通过日常磨砺与自我反思实现人格完善 |
+> | [[Ritual Propriety]] | 概念 | 与仁相表里的外在规范与礼仪程序，共同维系人伦秩序与教化 |
+> | [[Four Sprouts]] | 概念 | 孟子以恻隐之心为仁之端，为仁奠定先验人性论与心性基础 |
+> | [[Establishing One's Will]] | 概念 | “为仁由己”的自主立志起点，确立个体终生追求仁德的内在方向 |
+> | [[Confucian Learning Tradition]] | 理论 | 以达至仁的整全人格实现为终极目标的儒家学习传统 |
+> | [[Neo-Confucianism]] | 理论 | 宋明理学与心学将仁与天理本体、致良知及知行合一贯通 |
+> | [[Confucius]] | 人物 | 确立“仁”为儒学最高道德范式与终身修养目标的开创者 |
+> | [[Mencius]] | 人物 | 提出四端心性论，系统阐发仁的内在人性根源 |
+> | [[Zhu Xi]] | 人物 | 整合理学体系，以格物致知作为知仁践仁的实修阶梯 |
+> | [[Wang Yangming]] | 人物 | 主张仁源于本具良知，在事上磨炼中践行知行合一 |
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 系统梳理[[Confucian Learning Tradition|儒家学习传统]]的心智模型，深入辨析“仁”在儒家成人之道中的核心地位及其与西方智识导向心智模型的文化心理学差异。

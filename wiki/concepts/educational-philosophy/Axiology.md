@@ -43,7 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-11-14
+updated: 2026-12-21
 ---
 
 ---
@@ -51,12 +51,12 @@ updated: 2026-11-14
 > [!def] Axiology
 > **价值论（Axiology）** 是探究者在研究实践中所持有的价值、信念与意义目的系统（the values and beliefs that we hold），主要回答“什么被视为有价值的”（what is deemed valuable）以及“理解的根本目的是什么”（the purposes of understanding）。作为希区柯克与休斯（Hitchcock & Hughes, 1995）五层研究推导阶梯的最顶层哲学维度，价值论将研究从纯技术性的操作规程提升为受世界观与价值取向驱动的人类实践活动[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Cohen et al., 2011, p. 111)]]。
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 探求研究者的价值承诺、伦理导向与意义建构，界定何种研究产出具有实践价值与道德正当性。
 > - **用途** 帮助研究者洞察[[Knowledge Production\|知识生产]]背后的意识形态、权力结构与政治诉求，打破[[Positivism\|实证主义]]“[[Value Neutrality\|价值中立]]”的技术崇拜神话。
 > - **边界** 价值论指引整体研究旨趣与哲学立场，但不等同于具体的学术伦理审查合规规程，亦不能直接替代对客观经验证据的严密检验。
 
-> [!citation-card] 价值论在研究哲学体系中的奠基地位
+> [!citation-card|notitle] 价值论在研究哲学体系中的基础地位
 > 价值论决定了我们如何看待我们所处的世界、我们将何种认知视为理解、我们追求理解的终极目的是什么，以及什么事物被判定为具有价值。这一视角促使我们超越将研究方法仅仅视为纯粹技术操作的狭隘视界，促使研究与人类理解世界的终极关怀紧密联结[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Cohen et al., 2011, p. 111)]]。
 >
 > *This view moves us beyond regarding research methods as simply a technical exercise and as concerned with understanding the world; this is informed by how we view our world(s), what we take understanding to be and what we see as the purposes of understanding, and what is deemed valuable.*
@@ -67,7 +67,7 @@ updated: 2026-11-14
 
 ---
 
-> [!contrast-table] 哲学探究四大维度的学理辨析
+> [!contrast-table|notitle] 哲学探究四大维度的学理辨析
 > | 哲学维度 | 核心追问 | 关涉对象 | 在研究设计中的功能 |
 > |---|---|---|---|
 > | **[[Axiology\|价值论（Axiology）]]** | 理解的目的是什么？何为有价值的知识？ | 价值立场、研究旨趣与社会福祉 | 确立探究的正当性、优先序列与规范目的 |
@@ -137,6 +137,18 @@ updated: 2026-11-14
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 关联说明 |
+> |---|---|---|
+> | [[Ontology]] | 概念 | 位于价值论预设之下的实在本质维度，受研究者的价值取向统领 |
+> | [[Epistemology]] | 概念 | 承接价值论与本体论预设，确立知识的性质、获取路径与检验标准 |
+> | [[Value Neutrality]] | 概念 | 实证主义主张剥离价值判断的方法论信条，与价值论的必然涉入立场直接对立 |
+> | [[Research Ethics]] | 概念 | 聚焦知情同意与隐私保护等操作合规准则，构成价值论在研究规范层面的具体化 |
+> | [[Positivism]] | 概念 | 宣称科学探究应保持价值无涉的研究范式，是价值论批判反思的主要对象 |
+> | [[Critical Theory]] | 理论 | 揭露工具理性背后的意识形态与权力结构，主张研究显性承担解放价值 |
+> | [[Complexity Theory]] | 理论 | 将研究者自身价值系统视为内嵌于复杂适应系统演化的重要变量 |
+> | [[Action Research]] | 方法 | 以实践改进与社会正义为显性价值承诺的参与式研究路径 |
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al. (2011)]] — 将价值论作为元理论顶层纳入 Hitchcock & Hughes 研究五层推导阶梯，系统阐述教育研究与政策决策的价值共生性。
 > - [[Argument_Kuhn_2000_CD\|Kuhn et al. (2000)]] — 从个体认知发展视角实证测评[[Epistemology\|认识论]]与价值观维度的评估水平，揭示成人深陷彻底相对主义的宽容陷阱。
