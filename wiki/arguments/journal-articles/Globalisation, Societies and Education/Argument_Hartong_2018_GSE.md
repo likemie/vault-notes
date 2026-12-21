@@ -109,12 +109,12 @@ updated: 2026-12-21
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **[[Topological Spatialisation\|拓扑空间化（Topological Spatialisation）]]**<br>[[Topological Spatialisation]] | 源自[[John Allen\|约翰·艾伦]]（[[John Allen]]），突破欧几里得几何与固定层级容器空间观，将空间理解为基于连接、触达、折叠与拉伸的关系网络；解释[[Data Infrastructure\|数据基础设施]]如何使远距主体产生即时邻近性并促成跨尺度治理。 |
-> | **[[Rescaling\|尺度重组（Rescaling）]]**<br>[[Rescaling]] | 承接政治地理学国家空间重构理论，解释全球化与数字化如何驱动国家规约权力在跨国、国家、州与地方市镇之间发生质性再分配与多尺度互嵌。 |
+> | **[[Rescaling\|尺度重组（Rescaling）]]**<br>[[Rescaling]] | 承接政治地理学国家空间重构理论，解释全球化与数字化如何驱动国家制定规则的权力在跨国、国家、州与地方市镇之间发生质性再分配与多尺度互嵌。 |
 > | **[[Assemblage\|装配理论（Assemblage Theory）]]**<br>[[Assemblage]] | 强调人类与非人类行动者（软件、数据库、法规、标准）构成的社会-物质复合体，分析系统在物质性与表达性、去领土化与再领土化维度的动态博弈与脆弱妥协。 |
 > | **[[Center of Calculation\|计算中心（Center of Calculation）]]**<br>[[Center of Calculation]] | 源自[[Bruno Latour\|布鲁诺·拉图尔]]（[[Bruno Latour]]）行动者网络理论（[[Actor-Network Theory\|Actor-Network Theory, ANT]]），揭示机构如何通过将分散实体转译为流动、稳定且可组合的标准化数据表征（inscriptions），在中心节点运算并实现[[Governing at a Distance\|远距离治理]]。 |
 
 > [!warrant]- 理论如何支撑论证
-> 理论工具构成了穿透制度表象的核心桥梁：装配理论将数据基础设施视作由代码、法规、测试题库与专家网络构成的异质复合体；计算中心概念阐明了数据如何在 [[Institute for Educational Quality Improvement\|IQB]] 集中沉淀并转化为治理知识；[[John Allen\|约翰·艾伦]]开创的拓扑空间化与[[Rescaling\|尺度重组]]视角则精准刻画了这种数据流动如何绕过德国联邦各州的行政地理隔离，在微观课堂与国家标准之间建立即时互动通道。
+> 理论工具构成了穿透制度表象的核心桥梁：装配理论将数据基础设施视作由代码、法规、测试题库与专家网络构成的异质复合体；计算中心概念阐明了数据如何在 [[Institute for Educational Quality Improvement\|IQB]] 汇集并转化为治理知识；[[John Allen\|约翰·艾伦]]开创的拓扑空间化与[[Rescaling\|尺度重组]]视角则精准刻画了这种数据流动如何绕过德国联邦各州的行政地理隔离，在微观课堂与国家标准之间建立即时互动通道。
 
 ---
 
@@ -162,7 +162,7 @@ updated: 2026-12-21
 
 > [!dimension] 拓扑重组的三重分析视角
 > - **关系的连通密集度（Intensities of [[Reach]] & Proximity）**
->   空间不再由物理距离决定，而是由数据基础设施所建立的连通性、[[Commensuration\|通约]]性与计算邻近性所形塑（Allen, 2011; Lawn, 2013）。
+>   物理距离不再决定空间关系，数据基础设施所建立的连通性、[[Commensuration\|通约]]性与计算邻近性重塑了这些关系（Allen, 2011; Lawn, 2013）。
 > - **社会-物质构型的对称共生（Socio-Material Symmetry）**
 >   装配由人类（官员、学者、教师）与非人类（代码、服务器、试卷、法案）要素共同拼装而成，物质客体直接参与秩序生产（Deleuze & Guattari, 1987; DeLanda, 2006）。
 > - **外在性关系与去领土化/再领土化（Exteriority & Deterritorialisation）**
@@ -190,7 +190,7 @@ updated: 2026-12-21
 > [!claim|step] 论证步骤二　PISA 震荡打破联邦分权[[Path Dependence|路径依赖]]：驱动产出导向国家教育监测体系建立
 > 2000 年 [[PISA]] 震荡打破了德国各州各自为政的传统输入控制模式，促使 16 个联邦州在 [[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 框架下制定《[[Gesamtstrategie zum Bildungsmonitoring\|国家教育监测总体战略]]》，正式确立了包含四大支柱的产出导向多层级质量监测体系，并由联邦教研部（[[Federal Ministry of Education and Research\|BMBF]]）启动[[National Educational Panel Study\|德国国家教育发展追踪研究]]（NEPS）与“地方学习”计划深化微观与地方基建。
 
-> [!sub-claim] 1. 文化主权壁垒与 PISA 震荡危机倒逼治理[[Paradigm|范式]]从输入控制转向产出监测
+> [!sub-claim] 1. 文化主权壁垒与 PISA 危机促使治理[[Paradigm|范式]]从输入控制转向产出监测
 
 德国基础教育体系历史上长期受制于高度分散的制度[[Path Dependence|路径依赖]]。
 
@@ -198,7 +198,7 @@ updated: 2026-12-21
 > - **文化主权在州原则（Kulturhoheit der Länder）** 依据《基本法》，德国 16 个联邦州对教育事务享有排他性宪制管辖权，联邦政府被严格禁止直接干预中小学事务；各州长期依赖详尽的教学大纲（Lehrpläne）与行政法规进行输入端控制，缺乏全国统一质量标准。
 > - **2000 年 PISA 震荡（[[PISA Shock]]）的政治冲击** 首轮 PISA 测验中德国学生阅读、数学与科学表现显著低于 [[OECD]] 均值，且社会阶层不平等对成绩的制约极为严峻；这一 PISA 震荡彻底动摇了公众对传统学制的信任，迫使政界形成跨党派改革共识。
 
-在危机倒逼下，KMK 于 2002 年迅速确立七大优先行动领域，并于 2006 年正式颁布《国家教育监测[[Total War|总体战]]略》（KMK, 2006；2015 年修订）。
+为应对危机，KMK 于 2002 年迅速确立七大优先行动领域，并于 2006 年正式颁布《国家教育监测[[Total War|总体战]]略》（KMK, 2006；2015 年修订）。
 
 > [!row-contrast] 德国多层级标准化绩效评估体系矩阵
 > | 评估项目 / 支柱 | 施测性质与频次 | 抽样与覆盖范围 | 主导与研发机构 | 核心治理功能与政策定位 |
@@ -216,7 +216,7 @@ updated: 2026-12-21
 > ![](https://img.mylikemie.icu/sources/Hartong_2018_GSE/figures/Hartong_2018_GSE_Fig1_Standardised_Performance_Assessments_Germany.jpg)
 
 > [!warrant]- 制度转型的机制推论
-> 总体战略的建立标志着德国教育治理完成了关键的认知与制度转折：治理重心从以往对课程大纲的输入规范全面转向对学习成效的产出监测，为后续跨尺度数据基础设施的搭建奠定了政策底座。
+> 总体战略的建立标志着德国教育治理完成了关键的认知与制度转折：治理重心从以往对课程大纲的输入规范全面转向对学习成效的产出监测，为后来建设跨尺度数据基础设施提供了政策依据。
 
 ---
 
@@ -229,7 +229,7 @@ updated: 2026-12-21
 
 > [!phase] 柏林教育质量发展研究所（IQB）组织职能演进弧线
 >
-> - **2004–2006 — 创设奠基与国家标准题库研制**
+> - **2004–2006 — 机构创设与国家标准题库研制**
 >
 >   KMK 决议在柏林洪堡大学创立 IQB，受托为德语、数学及第一外语等基础学科研发心理测量学标定的试题库与 5 级能力水平模型（Kompetenzstufenmodelle），奠定全国统一通约基准。
 >
@@ -271,7 +271,7 @@ IQB 不仅生产宏观报告，更通过数字化平台向微观教学现场延�
 > 1. **[[Data Infrastructure\|数据基础设施]]作为政策重组的核心媒介** 绩效数据基础设施不仅是纯粹的技术工具，更是重组国家治理拓扑、将分散微观教学与宏观标准实时连接的核心制度媒介。
 > 2. **[[Institute for Educational Quality Improvement\|IQB]] 确立国家[[Center of Calculation\|计算中心]]的元治理地位** 柏林 IQB 通过主导国家标准研发、跨州趋势测试、统筹 [[Vergleichsarbeiten\|VERA]] 命题及运营 FDZ 数据库，成为全德最具[[Cognitive Authority|认知权威]]的计算中枢。
 > 3. **拓扑穿透与去排名共识下的新型规训** 尽管德国坚守禁止学校公开排名的法律底线，但集约化的数据池与数字化任务平台已在实质上构筑起全域对标与远距离治理的能力。
-> 4. **分权与集权在装配体中的复合共生** 德国教育政策并未简单走向中央集权或维持旧有分权，而是在物质技术、法律条款与专家网络的动态博弈中形成了新型复合[[Assemblage|政策装配]]体。
+> 4. **分权与集权在装配体中的复合共生** 德国教育政策兼有集权与分权的特点。物质技术、法律条款与专家网络相互作用，形成了新型复合[[Assemblage|政策装配]]体。
 
 > [!stat-cards]- 核心数据
 > - **16** 参与国家监测[[Total War|总体战]]略与 VERA 测评的德国联邦州总数。
@@ -293,7 +293,7 @@ IQB 不仅生产宏观报告，更通过数字化平台向微观教学现场延�
 > [!citation-card] 教育政策空间的拓扑学重组
 > 数据流动重构了权力与政策关系：
 >
-> 拓扑空间化的视角揭示了，教育政策空间如何不再单纯由领土边界所划分，而是由[[Data Infrastructure\|数据基础设施]]所建立的连通性、[[Commensuration\|通约]]性与计算邻近性所重组。
+> 从拓扑空间化的角度看，领土边界不再是划分教育政策空间的唯一依据。[[Data Infrastructure\|数据基础设施]]所建立的连通性、[[Commensuration\|通约]]性与计算邻近性重新组织了这一空间。
 >
 > *A topological spatialisation perspective reveals how education policy spaces are no longer purely demarcated by territorial boundaries, but are re-assembled through the connectivity, commensuration and calculative proximity established by data infrastructures.*
 
@@ -305,7 +305,7 @@ IQB 不仅生产宏观报告，更通过数字化平台向微观教学现场延�
 > *The FDZ also offers a broad variety of training seminars, such as workshops on specific data sets and their appropriate analysis. Moreover, the FDZ organizes academies on advanced methodological issues in educational research and [[AIMS Programme|aims]] to promote the general infrastructure of research data in the [[Champ\|field]] of education.*
 
 > [!citation-card] 隐秘数据中介的政策权力
-> 数字化平台与中介机构在政策制定中发挥着不可忽视的后台规约作用：
+> 数字化平台与中介机构在幕后影响政策规则的制定。
 >
 > 特别是因为这些行动者和数字平台通常在政策制定的幕后运作，或者被视为理所当然的技术中立存在，因此更加有必要密切关注它们在新兴[[Assemblage\|政策装配]]体中所扮演的角色和施加的实质性影响。
 >

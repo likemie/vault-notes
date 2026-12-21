@@ -4347,6 +4347,14 @@
     {
       "sentence": "**厚德载物** 以宽厚包容的态度培养人才。",
       "target": "wiki/concepts/educational-psychology/Student Attitude.md"
+    },
+    {
+      "sentence": "**2007 年** 十七大在讨论如何通过社会建设改善民生时，首先提出“优先发展教育、建设人力资源强国”（《中国共产党历次代表大会数据库》, n.d.）。",
+      "target": "wiki/concepts/comparative-education/Development Education.md"
+    },
+    {
+      "sentence": "**2017 年** 十九大仍将“优先发展教育事业”列为保障和改善民生、加强和创新社会治理的首要任务（《中国共产党历次代表大会数据库》, n.d.）。",
+      "target": "wiki/concepts/comparative-education/Development Education.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md": [
@@ -4391,6 +4399,36 @@
     {
       "sentence": "**区域与流动机制** 沈黎勇等（2024）借用密歇根大学“安娜堡模式”剖析区域产业转型中的三要素联动；王勇和王蒲生（2015）提出高校、科研机构与企业之间的“旋转门机制”；裴哲（2024）聚焦顶层设计、资源融通、范式改革与国际合作。",
       "target": "wiki/concepts/educational-philosophy/Paradigm.md"
+    },
+    {
+      "sentence": "单维检验显示发文部门向科技系统高度集中，联合发文网络稀疏，而政策强度呈现差异化治理光谱。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**科技部门（377 个，79.4%）** 涵盖科技行政管理部门 $k_1$（科技部、省级科技厅或委、市县科技局）、知识产权行政管理部门 $k_2$（国家及地方知识产权局、依法承担知识产权管理职责的市场监督管理部门）以及科学技术协会 $k_3$（中国科协及地方各级科协）。",
+      "target": "wiki/concepts/educational-policy-reform/Local Knowledge in Evidence-Based Policy.md"
+    },
+    {
+      "sentence": "**优化政策工具结构：补齐供给短板并强化需求牵引** 面向基础研究、交叉学科与关键技术领域设立基础学科长期攻关基金、建设跨学科创新实验室、扩大高层次人才专项资助范围；同步深化改革揭榜挂帅制度引导校企联合攻关，并设立成果转化风险补偿基金，对企业承接高校成果转化的投入给予风险补贴。",
+      "target": "wiki/concepts/comparative-education/Comparative Education as a Cross-Sectional Area.md"
+    },
+    {
+      "sentence": "**建立动态评估与反馈机制：构建监测指标与第三方年评** 围绕基础研究经费占比、交叉学科实验室数量、专利转化率、高校毕业生与产业需求匹配度以及人才跨部门流动率五项核心指标建立效能监测体系，由统计部门与行业协会定期联合发布；并委托高校智库、行业协会等第三方机构每年开展政策协同性评估并提出改进建议。",
+      "target": "wiki/concepts/competency-and-assessment/Dynamic Assessment.md"
+    },
+    {
+      "sentence": "*The essence of the integrated advancement of education, science and technology, and talent lies in reconstructing the innovation ecosystem; only through structural reform of policy instruments, deep coordination among governance actors, and precise matching of implementation intensity can a virtuous cycle be established.*",
+      "target": "wiki/methods/quantitative/Matching.md"
+    },
+    {
+      "sentence": "将三维结构置于历史阶段与二维交叉矩阵中考察，既能识别制度演进的关键转折，也能定位具体维度的配置失衡与适配错位。",
+      "target": "wiki/facts/china/Zhongkao.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md": [
+    {
+      "sentence": "构建人类命运共同体与国际理解教育在理念追求与时代使命上相通：前者为后者指明价值方向，后者为前者提供育人实践场域。",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
     }
   ]
 }

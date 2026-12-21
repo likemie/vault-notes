@@ -161,7 +161,7 @@ updated: 2026-12-21
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990 — 比较方法[[Epistemology|认识论]]奠基** [[Jurgen Schriewer|于尔根·施里韦尔]]（[[Jurgen Schriewer]]）系统提出外化概念，将其定位为比较教育方法论摆脱客观[[Positivism|实证主义]]幻象的认识论工具。
+> - **1990 — 确立比较方法的[[Epistemology|认识论]]基础** [[Jurgen Schriewer|于尔根·施里韦尔]]（[[Jurgen Schriewer]]）系统提出外化概念，将其定位为比较教育方法论摆脱客观[[Positivism|实证主义]]幻象的认识论工具。
 > - **1990s — 洪堡学派与系统论世界体系综合** 两德统一后，施里韦尔在[[University of Berlin|柏林洪堡大学]]主持比较教育研究所，创新性地将[[Niklas Luhmann|卢曼]][[Autopoiesis|自创生]]系统论与[[World-Systems Theory|世界体系理论]]融为一体，确立了“向世界参照外化”的宏观比较[[Paradigm|范式]]。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 93)]]
 > - **2003–2004 — [[Discourse|话语]]形成与双层结构分立** Schriewer & Martinez 提出“进化过程（客观结构变化）”与“语义建构（话语策略包装）”完全分立的双层分析模型。
 > - **2006 — [[Cross-National Attraction|跨国吸引力]]模型与双向对称拓展** [[Jeremy Rappleye|杰里米·拉普利]]将外化整合入跨国吸引力[[Concept Mapping|概念地图]]，确立了外化到国际趋势与外化到传统的双向操作[[Paradigm|范式]]。
@@ -207,7 +207,7 @@ updated: 2026-12-21
 > | [[Autopoiesis]] | 理论 | 卢曼系统论基石，教育系统通过外化建构外部参照以维持自创生认同。 |
 > | [[Jurgen Schriewer]] | 人物 | 概念创立者，开创比较教育学向世界参照外化的宏观理论范式。 |
 > | [[Gita Steiner-Khamsi]] | 人物 | 系统拓展外部参照点的内部建构论，解构芬兰神话的规制投射。 |
-> | [[Niklas Luhmann]] | 人物 | 社会学系统论奠基人，确立外化作为拟似外部投射与规制性理念的哲学内涵。 |
+> | [[Niklas Luhmann]] | 人物 | 社会学系统论的开创者，确立外化作为拟似外部投射与规制性理念的哲学内涵。 |
 > | [[American Attraction to Japanese Education 1980s]] | 事实 | 20世纪80年代美国借由外化日本学校模式推动国内标准改革的典型案例。 |
 > | [[Late Qing Borrowing of Japanese Education]] | 事实 | 清末朝野精英借由外化日本明治维新教育制度化解保守派阻力的历史实证。 |
 

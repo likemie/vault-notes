@@ -21,7 +21,6 @@ tags:
 related_concepts:
   - "[[Education for International Understanding]]"
   - "[[Community of Shared Future for Mankind]]"
-  - "[[Champ]]"
   - "[[Common Values of Humanity]]"
   - "[[Global Co-builder]]"
   - "[[International Understanding]]"
@@ -75,7 +74,7 @@ title: "Argument_Zhang_2026_EDR"
 argument_key: "Argument_Zhang_2026_EDR"
 argument_display_title: "构建人类命运共同体何以引领中国国际理解教育持续发展"
 argument_kind: "journal-article"
-argument_related_count: 38
+argument_related_count: 37
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -92,7 +91,7 @@ issuing_organization: ""
 > 在单边主义抬头、部分西方国家推进对华脱钩断链以及我国实施《[[Outline of Building a Leading Education Nation 2024-2035|教育强国建设规划纲要]]（2024—2035年）》（人民日报, 2025）的背景下，中国[[Education for International Understanding|国际理解教育]]如何摆脱以融入西方主导体系为隐性逻辑的追赶者[[Path Dependence|路径依赖]]，在[[Community of Shared Future for Mankind|构建人类命运共同体]]的价值引领下开辟平等对话空间、实现持续发展？
 
 > [!claim] 核心主张
-> 构建人类命运共同体与国际理解教育在理念追求与时代使命上相通：前者为后者指明价值方向，后者为前者提供育人实践[[Champ|场域]]。推动中国国际理解教育持续发展，关键在于强化价值引领，超越单纯知识与技能传授，以[[Common Values of Humanity|全人类共同价值]]为理念基石、以[[Global Co-builder|全球共建者]]为培养目标、以四大全球倡议为内容主线、以[[Belt and Road Initiative|一带一路]]为实践平台，在育人目标、课程内容、教学模式、实践平台与保障机制五个方面协同改进。
+> 构建人类命运共同体与国际理解教育在理念追求与时代使命上相通：前者为后者指明价值方向，后者为前者提供育人实践场域。推动中国国际理解教育持续发展，关键在于强化价值引领，超越单纯知识与技能传授，以[[Common Values of Humanity|全人类共同价值]]为理念基石、以[[Global Co-builder|全球共建者]]为培养目标、以四大全球倡议为内容主线、以[[Belt and Road Initiative|一带一路]]为实践平台，在育人目标、课程内容、教学模式、实践平台与保障机制五个方面协同改进。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 新时代中国国际理解教育的价值取向、培养目标、课程内容、教学模式、实践平台与保障机制。
@@ -152,7 +151,7 @@ issuing_organization: ""
 > [!interdependence] 国际方案与教育培养如何双向配合
 > **人类命运共同体** ⇄ **国际理解教育**
 > - **指明国际合作方向** `人类命运共同体 → 国际理解教育` 回应人类向何处去的世界之问、历史之问与时代之问（中华人民共和国国务院新闻办公室, 2023a, p. 1），顺应和平、发展、合作、共赢的时代潮流（习近平, 2024a），为国际理解教育提供宏观价值引领。
-> - **夯实人的素养根基** `国际理解教育 → 人类命运共同体` 通过《1974年建议书》2022 年修订本等行动倡议回应全球价值观危机（UNESCO, 2022），从人的素养入手回答我们如何共处的教育问题，帮助学生在扎根本土文化的同时拥有全球视野，缓解全球化带来的撕裂感。
+> - **夯实人的素养根基** `国际理解教育 → 人类命运共同体` 通过《1974年建议书》2022 年修订本等行动倡议回应全球价值观危机（UNESCO, 2022），从人的素养入手回答我们如何共处的教育问题，帮助学生在扎根本土文化的同时拥有[[Global Perspectives|全球视野]]，缓解全球化带来的撕裂感。
 
 ---
 
@@ -197,7 +196,7 @@ issuing_organization: ""
 > [!sub-claim] 4. 一带一路把国际理解带出课堂
 
 > [!case] 一带一路如何支撑国际理解走向知行合一
-> - **国际公共产品基础** [[Belt and Road Initiative|一带一路]]通过设施联通、贸易畅通、资金融通与民心相通，成为广受欢迎的国际公共产品和国际合作平台（中华人民共和国国务院新闻办公室, 2023b, p. 2）。
+> - **国际公共产品基础** [[Belt and Road Initiative|一带一路]]通过设施联通、贸易畅通、资金融通与[[People-to-People Connectivity|民心相通]]，成为广受欢迎的国际公共产品和国际合作平台（中华人民共和国国务院新闻办公室, 2023b, p. 2）。
 > - **鲜活跨文化实践场景** 带来公共卫生协作、友好学校、师生互换与文化交流等真实项目，构成走出去与引进来并举的交流网络。
 > - **知行合一的育人转化** 学生在真实项目中观察合作与挑战，理解共商共建共享以及硬联通、软联通与心联通的实践机制，学会站在他者视角看待文化多样性与全球依存关系，打破课堂局限。
 

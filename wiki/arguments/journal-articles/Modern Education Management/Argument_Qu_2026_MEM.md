@@ -7,7 +7,7 @@ title: "Argument_Qu_2026_MEM"
 argument_key: "Argument_Qu_2026_MEM"
 argument_display_title: "统筹推进教育科技人才一体发展的体制机制改革初探"
 argument_kind: "journal-article"
-argument_related_count: 26
+argument_related_count: 25
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -24,18 +24,17 @@ citation: "瞿振元. (2026). 统筹推进教育科技人才一体发展的体�
 tags: [source/journal-article, region/china, theme/innovation-policy, theme/talent-development, theme/higher-education]
 related_concepts:
   - "[[EST Integrated Development]]"
-  - "[[Development Education]]"
   - "[[Leading Country in Education]]"
   - "[[National Innovation System]]"
   - "[[World Higher Education Center]]"
   - "[[Important World Education Center]]"
+  - "[[Development Education]]"
   - "[[Top-Notch Innovative Talent]]"
   - "[[Higher Education Enrollment Structure by Level]]"
   - "[[Organized Scientific Research]]"
   - "[[Technology Transfer]]"
   - "[[School Preparation and Workplace Talent Development]]"
   - "[[Qian Xuesen's Question]]"
-  - "[[Student Attitude]]"
   - "[[Research Topic]]"
   - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Lifelong Learning]]"
@@ -186,7 +185,7 @@ updated: 2026-12-21
 >
 > **弗里德里希·恩格斯（Friedrich Engels）**
 
-> [!warrant]- 各国发展教育和组织科研的先后次序不同
+> [!warrant]- 各国[[Development Education|发展教育]]和组织科研的先后次序不同
 > 德国大学把教学与科研结合起来，工业电气化又为科研提出新任务。美国大学与地方产业的联系则因《赠地法案》而加强。大学能否及时回应社会需求，会影响一个国家在世界教育和科学发展中的地位。
 
 > [!sub-claim] 2. 中国围绕重大科技任务组建攻关队伍
@@ -289,7 +288,7 @@ updated: 2026-12-21
 > [!sub-claim] 4. 工程人才需要在岗位上长期历练
 
 > [!term] 从“材”到“才”需要岗位实践
-> **学校育材** [[School Preparation and Workplace Talent Development|学校育材与岗位成才]]（School Preparation and Workplace Talent Development）中的“材”，指已经接受学校教育、还需要在实践中锻炼的人。学生在中小学打好基础，在大学接受专业训练。
+> **[[School Preparation and Workplace Talent Development|学校育材与岗位成才]]（School Preparation and Workplace Talent Development）** 中的“材”，指已经接受学校教育、还需要在实践中锻炼的人。学生在中小学打好基础，在大学接受专业训练。
 >
 > **岗位成才** 毕业生进入工程团队后，还要学会与同事合作，把所学知识用于解决复杂的技术问题。
 

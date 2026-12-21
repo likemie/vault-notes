@@ -32,6 +32,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Enlightenment]]"
   - "[[Geisteswissenschaften]]"
+  - "[[Disciplinary Institutionalization]]"
   - "[[National Character]]"
   - "[[Research Problem]]"
   - "[[Critical Dualism]]"
@@ -49,7 +50,6 @@ related_concepts:
   - "[[Multiculturalism]]"
   - "[[Educational Meliorism]]"
   - "[[Geisteswissenschaftliche Pädagogik]]"
-  - "[[Disciplinary Institutionalization]]"
   - "[[Policy Borrowing]]"
   - "[[Cosmopolitanism]]"
   - "[[Dilution of Comparative Education]]"
@@ -175,7 +175,7 @@ publisher: "Springer"
 > | **比较教育的航海隐喻**<br>[[Navigation Metaphor in Comparative Education]] | 厘定比较教育研究在政策咨询中的职业伦理边界，将研究者定位为提供多重航线备选方案与潜在暗礁风险预测的罗盘与地图供给者，学者恪守学术中立，绝不代替决策者掌舵操盘。（pp.95–96） |
 
 > [!warrant]- 理论如何支撑论证
-> 作者以统一性与多样性的二分法作为贯穿全章的总透镜，将欧洲复杂的学术地理分布（英国、德国、法国、南欧、北欧与中东欧）与学会组织模式（跨国 [[Comparative Education Society in Europe|CESE]] 与各国国家学会）解释为统一性诉求与多样性现实的动态博弈；引入交叉领域概念，澄清欧陆比较教育学为何长期依附[[Allgemeine Pädagogik|普通教育学]]母体，又如何兼收实证社会学与历史解释学的跨学科工具；运用航海隐喻及其与激进改革论、国际测评工具论的对比，搭建起评价比较教育参与现实政策程度的理论光谱，使两个世纪的学科史不仅是一部人物与机构编年史，更成为一部透视[[Knowledge Production|知识生产]]、政治权力和地缘变迁的批判制度社会学。（pp.87–99）
+> 从统一性与多样性的关系出发，可以将欧洲复杂的学术地理分布（英国、德国、法国、南欧、北欧与中东欧）与学会组织模式（跨国 [[Comparative Education Society in Europe|CESE]] 与各国国家学会）解释为统一性诉求与多样性现实的动态博弈；引入交叉领域概念，澄清欧陆比较教育学为何长期依附[[Allgemeine Pädagogik|普通教育学]]母体，又如何兼收实证社会学与历史解释学的跨学科工具；运用航海隐喻及其与激进改革论、国际测评工具论的对比，搭建起评价比较教育参与现实政策程度的理论光谱，使两个世纪的学科史不仅是一部人物与机构编年史，更成为一部透视[[Knowledge Production|知识生产]]、政治权力和地缘变迁的批判制度社会学。（pp.87–99）
 
 ---
 
@@ -190,7 +190,7 @@ publisher: "Springer"
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |----------|------|
-> | **[[Document\|文献]]与文本样本** | 涵盖 19 世纪经典著作（Jullien, Dilthey）、20 世纪学科奠基专著（Sadler, Hans, Schneider, [[Franz Hilker\|Hilker]], Lauwerys, Holmes, Robinsohn, King, Anweiler, Schriewer）以及当代前沿文献与学会论文集（1994 哥本哈根、2006 格拉纳达）。（pp.98–99） |
+> | **[[Document\|文献]]与文本样本** | 涵盖 19 世纪经典著作（Jullien, Dilthey）、20 世纪推动学科形成的专著（Sadler, Hans, Schneider, [[Franz Hilker\|Hilker]], Lauwerys, Holmes, Robinsohn, King, Anweiler, Schriewer）以及当代前沿文献与学会会议文集（1994 哥本哈根、2006 格拉纳达）。（pp.98–99） |
 > | **机构与组织样本** | 英国伦敦大学教育研究院（Institute of Education, IOE）、国王学院、牛津大学、剑桥大学；德国汉堡大学、波鸿大学、海德堡大学、[[Leibniz Institute for Educational Research and Educational Information\|德国国际教育研究所]]（Deutsches Institut für Internationale Pädagogische Forschung, DIPF）、[[Max Planck Institute for Human Development\|柏林马克斯·普朗克教育研究所]]、柏林洪堡大学；法国国际教学研究中心（Centre international d'études pédagogiques, CIEP）；[[Comparative Education Society in Europe\|欧洲比较教育学会]]（CESE）及各国国家、区域和语言学会；国际组织：[[UNESCO\|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）、[[OECD\|经济合作与发展组织]]（OECD）、国际教育成就评价协会（IEA）、[[World Bank\|世界银行]]（World Bank）。（pp.89–92） |
 > | **历史时空覆盖** | 覆盖 19 世纪拿破仑战争后、一战后、二战后冷战时期、两德统一与东欧剧变、世纪之交欧洲一体化深入推进全周期。（pp.87–98） |
 
@@ -234,7 +234,7 @@ publisher: "Springer"
 > [!warrant]- 统一性理念在驱动力理论与现代性张力中的投射
 > 在欧洲思想史中，前现代的精神遗产与现代的科学、哲学潮流，不断强化着对欧洲共同理念的认同。在比较教育的经典时期，这种信念具体转化为[[Theories of the Driving Forces|驱动力理论]]（theories of the driving forces），旨在揭示各国教育体系在深层文化动力上的内在趋同。多样性与统一性的长期张力，也构成了当今全球化背景下文化多元主义与普遍主义博弈的历史源头。（p.88）
 
-在学科正式进入大学建制之前，19 世纪漫长而丰富的奠基孕育期形成了三大先驱[[Paradigm|范式]]，为后世确立了不同的研究进路：（pp.88–89）
+在学科正式进入大学建制之前，19 世纪的比较教育探索形成了三种早期[[Paradigm|范式]]，为后世确立了不同的研究进路：（pp.88–89）
 
 > [!dimension] 19 世纪欧洲比较教育的三大先驱范式
 > - **朱利安的启蒙理性主义实证进路（Marc-Antoine Jullien）**
@@ -256,16 +256,16 @@ publisher: "Springer"
 > 现代大学比较教育首先在英国生根。[[Michael Sadler|迈克尔·萨德勒]]（Michael Sadler）推动英国政府创设[[Office of Special Inquiries and Reports|特别查询与报告办公室]]（[[Office of Special Inquiries and Reports]]），以德国为核心参照系开创了系统的比较研究；此后，伦敦大学教育研究院（IOE）全面发扬萨德勒的学术遗产，先后汇聚了约瑟夫·劳威斯（[[Joseph Lauwerys]]）、[[Nicholas Hans|尼古拉斯·汉斯]]（Nicholas Hans）、[[Brian Holmes|布莱恩·霍姆斯]]（Brian Holmes）、[[Janusz Tomiak|雅努什·托米亚克]]（Janusz Tomiak）、[[Robert Cowen|罗伯特·考恩]]（Robert Cowen）与马丁·麦[[Diana Crane|克莱恩]]（Martin McLean）等代表性学者。与此同时，伦敦国王学院（[[Edmund King|埃德蒙·金]]）、牛津大学（哈尔斯、菲利普斯）与剑桥大学（图拉谢维奇）等名校相继跟进，形成了紧密的学科网络。（pp.88, 89–90）
 
 > [!line-b] 德国学术脉络：从天主教人文全景到冷战阵营研究与两德融合
-> 德国比较教育早期主要依靠[[Friedrich Schneider|弗里德里希·施奈德]]（Friedrich Schneider）与[[Franz Hilker|弗朗茨·希尔克]]（Franz Hilker）的个人专著奠基。战后，汉堡大学、马堡大学、海德堡大学、波鸿鲁尔大学（[[Oskar Anweiler|奥斯卡·安维勒]]、阿迪克）、明斯特大学，以及[[Leibniz Institute for Educational Research and Educational Information|德国国际教育研究所]]（DIPF，舒尔策、[[Wolfgang Mitter|沃尔夫冈·米特]]）和[[Max Planck Institute for Human Development|柏林马克斯·普朗克教育研究所]]（罗宾逊、戈尔德施密特）先后设立教席与研究实体。两德统一后，西德部分大学虽因财政紧缩出现教席收缩，但学科重心向东部转移，[[University of Berlin|柏林洪堡大学]]（[[Jurgen Schriewer|于尔根·施里韦尔]]主持）、莱比锡大学（赫尔纳）与德累斯顿工业大学（瓦特坎普）成为新的学术重镇。（pp.89–90）
+> 德国比较教育的早期发展主要依靠[[Friedrich Schneider|弗里德里希·施奈德]]（Friedrich Schneider）与[[Franz Hilker|弗朗茨·希尔克]]（Franz Hilker）各自的专著。战后，汉堡大学、马堡大学、海德堡大学、波鸿鲁尔大学（[[Oskar Anweiler|奥斯卡·安维勒]]、阿迪克）、明斯特大学，以及[[Leibniz Institute for Educational Research and Educational Information|德国国际教育研究所]]（DIPF，舒尔策、[[Wolfgang Mitter|沃尔夫冈·米特]]）和[[Max Planck Institute for Human Development|柏林马克斯·普朗克教育研究所]]（罗宾逊、戈尔德施密特）先后设立教席与研究实体。两德统一后，西德部分大学虽因财政紧缩出现教席收缩，但学科重心向东部转移，[[University of Berlin|柏林洪堡大学]]（[[Jurgen Schriewer|于尔根·施里韦尔]]主持）、莱比锡大学（赫尔纳）与德累斯顿工业大学（瓦特坎普）成为新的学术重镇。（pp.89–90）
 
 除了英德双核，全欧范围内的学术机构呈现出多元繁荣格局：（pp.90–91）
 
 > [!feature] 全欧多中心学术版图的区域拓展
 > - **法国中心与独立学派** 塞夫尔的国际教学研究中心（CIEP）在埃德梅·阿廷盖（Edmée Hatinguais）领导下成为核心学术枢纽，后由德博韦、奥利维尔与勒克莱尔接续；[[Le Thanh Khoi|黎成魁]]于 1981 年出版巨著《比较教育》，以宏大文化史与社会学视野开创了法兰西独立学派。（p.90）
-> - **南欧与北欧的制度跃升** 意大利、西班牙、荷兰、比利时以及北欧诸国在[[Torsten Husén|托斯滕·胡森]]（Torsten Husén）跨国研究奠基上迅速发展；希腊在卡扎米亚斯与马特乌推动下确立学术重镇，马耳他紧随其后。（pp.90–91）
+> - **南欧与北欧的[[Disciplinary Institutionalization|学科建制]]加快发展** 意大利、西班牙、荷兰、比利时以及北欧诸国在[[Torsten Husén|托斯滕·胡森]]（Torsten Husén）的跨国研究基础上迅速发展；希腊在卡扎米亚斯与马特乌推动下确立学术重镇，马耳他紧随其后。（pp.90–91）
 > - **前苏联与东欧阵营探索转型** 冷战时期虽受意识形态制约，苏联、波兰、捷克斯洛伐克、匈牙利仍维系学术探索；东德[[Karl Marx|马克思]]列宁主义比较教育学随政权瓦解而终结；1990 年代剧变后中东欧学者迅速实现学科重建。（p.91）
 
-在专业学会层面，[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE）于 1961 年的成立标志着欧洲跨国学术共同体的奠基。（p.91）
+在专业学会层面，[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE）于 1961 年成立，标志着欧洲跨国学术共同体初步形成。（p.91）
 
 > [!contrast-table] CESE跨国精英模式与多元学会竞合格局
 > | 组织类型 | 代表学会 | 成员资格原则 | 组织宗旨与实践取向 |
@@ -287,7 +287,7 @@ publisher: "Springer"
 > - **1960s–1980s — [[Positivist Dispute in German Sociology|德国社会学实证主义争论]]与跨国范式分化** 德国社会学界在[[Karl Popper|卡尔·波普尔]]（Karl Popper）的批判理性主义与[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）的法兰克福学派[[Critical Theory|批判理论]]之间爆发了著名的[[Positivist Dispute in German Sociology|德国社会学实证主义争论]]（德文：Positivismusstreit）。这场论战迅速席卷欧洲，重塑了比较教育的[[Research Problem|研究议题]]与方法论基础，新马克思主义观点亦进一步拓展了理论视野。在此背景下，伦敦大学教育研究院（IOE）经历了从汉斯、劳威斯的文化主义向布莱恩·霍姆斯（Brian Holmes）实证主义[[Critical Dualism|批判二元论]]的转向；波鸿鲁尔大学则经历了从安维勒的苏联东欧研究向阿迪克的全球化与[[World-Systems Theory|世界体系理论]]转向。（pp.92–93）
 > - **1990s 至今 — 现代主义与[[Postmodernism|后现代主义]]对峙下的多元分化** 呈现为[[Convergence Theory in Comparative Education|趋同理论]]与趋异理论之间的激烈竞争，集中体现为现代主义与后现代主义的抗衡，以及以[[Stanford School|斯坦福学派]]为代表的世界体系普遍主义与文化多元主义之间的内在张力。性别研究、教育规划、[[Lifelong Learning|终身学习]]、职业教育以及[[Intercultural Education|跨文化教育]]等新兴领域蓬勃兴起。（p.94）
 
-理论范式的演进并非均质铺展，而是在各大学学派的微观探索中呈现出断裂与重构：（pp.92–93）
+各大学学派的探索各有不同，理论范式在演进中经历了断裂与重构。（pp.92–93）
 
 > [!case] 典型大学学派的范式转向
 > - **伦敦大学 IOE 的文化主义与实证主义博弈** 长期秉持以汉斯、劳威斯、托米亚克以及国王学院埃德蒙·金为代表的文化主义传统；但在 1960 至 1980 年代，布莱恩·霍姆斯（Brian Holmes, 1965, 1981）力推以波普尔批判二元论为基础的实证主义[[Problem Approach|问题法]]（Problem Approach），在学院内部引发了持续的[[Epistemology|认识论]]论辩。（pp.92–93）
@@ -380,7 +380,7 @@ publisher: "Springer"
 >
 >   伴随 CESE 从哥本哈根（1994）至格拉纳达（2006）历届双年会，学者转向对[[EU|欧盟]]教育政策文本、[[European Qualifications Framework|欧洲资格框架]]与跨国实证数据的严肃再分析。（p.98）
 
-面对日益普遍的跨国比较热潮，米特在全篇收束处对学科的未来提出了深刻的认识论警示：（pp.98–99）
+面对日益普遍的跨国比较热潮，米特从认识论角度提醒人们留意学科未来发展中的风险。（pp.98–99）
 
 > [!implication]- 学科泛化风险与认识论自我捍卫
 > 米特在结语中警示：当泛化浅层比较与自称比较学者的实务热潮蔓延时，比较教育正面临失去其特定学科轮廓的危险，陷入[[Dilution of Comparative Education|比较教育的稀释]]（Dilution of Comparative Education）危机。大量欠缺理论与方法学严密训练的浅层对照，稀释了比较研究的学术品质。欧洲比较教育唯有坚守两个世纪以来在历史哲学考证、制度发生学阐释与文化脉络[[Rich and Thick Description|深描]]中铸就的认识论身份，方能真正在全球比较知识版图中发挥不可替代的批判启蒙价值。（pp.98–99）
@@ -396,7 +396,7 @@ publisher: "Springer"
 ---
 
 > [!citation-card] 历史深处的统一性与多样性二分法
-> 在欧洲这一区域视域[[Zhongkao|中考]]察比较教育，必然会触及自中世纪早期以来便贯穿欧洲历史进程的基本结构原则——多样性与统一性的二分法。正是这一基本判断，决定了本章将该二分法作为贯穿全篇分析的核心主线。（p.87）
+> 在欧洲这一区域视域[[Zhongkao|中考]]察比较教育，必然会触及自中世纪早期以来便贯穿欧洲历史进程的基本结构原则——多样性与统一性的二分法。基于这一判断，多样性与统一性的关系贯穿了对欧洲比较教育的分析。（p.87）
 >
 > *Contextualising comparative education in the regional framework of Europe cogently leads to the basic structural principle that has determined the mainstream of European history since the early Middle Ages: the dichotomy between diversity and unity. This basic argument explains that this introductory chapter takes up this theme and uses it as the continuous motif of the present analysis on the whole.*
 
@@ -413,7 +413,7 @@ publisher: "Springer"
 ---
 
 > [!warning] 自述局限
-> - **学术版图调查的非穷尽性** 原文所列出的欧洲各国大学教席、独立研究所与学者名单旨在提供代表性范例，不声称具备统计学意义上的完整覆盖。（p.89）
+> - **学术版图调查的非穷尽性** 列举的欧洲各国大学教席、独立研究所与学者名单旨在提供代表性范例，不声称具备统计学意义上的完整覆盖。（p.89）
 > - **跨洲与跨语言研究的沟通屏障** 跨大洲合作尽管克服了地理隔离，但跨越不同文化与学术传统的研究者在语言转换、概念对称性与专业胜任力上仍面临不可低估的深层隔阂。（p.97）
 > - **非正式政策影响难以客观测度** 相较于正式咨询报告，比较学者通过人际网络与非正式渠道对决策者产生的隐性渗透极其复杂，难以在实证经验层面进行精确量化评估。（p.96）
 

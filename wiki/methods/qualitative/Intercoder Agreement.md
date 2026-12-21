@@ -9,7 +9,7 @@ summary: "质性研究、内容分析与元分析编码中，两名或多名独�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 45
+method_related_count: 46
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dbeafe"
@@ -72,10 +72,11 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Jansen_2026_EPR]]"
   - "[[Argument_Liu_2025_IndHE]]"
+  - "[[Argument_Han_2026_STMR]]"
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -205,3 +206,4 @@ updated: 2026-11-15
 > - [[Argument_Creswell_2022_SAGE\|Creswell & Creswell (2022, Ch. 9)]] — 阐释[[Coding in Qualitative Research|质性编码]]者间一致性的四步检验规程与 Miles & Huberman 80% 一致性门槛（p. 215）。
 > - [[Argument_Jansen_2026_EPR\|Jansen et al. (2026)]] — 比较大语言模型与人类专家在 156 项教育元分析数据提取中的编码者间一致性（百分比一致率达 77%–86%），并通过多方仲裁确立金标准基准。
 > - [[Argument_Liu_2025_IndHE|Liu et al. (2025)]] — 遵循 O'Connor and Joffe (2020) 规程在跨国跨案例质性分析中执行四人独立编码与一致性复核，保障对三校经验材料归纳的系统性、可沟通性与透明度。
+> - [[Argument_Han_2026_STMR|韩飞等 (2026)]] — 浙江大学和贵州大学的两组研究人员分别对 238 部中国创新政策文本独立编码。两组的编码结果通过了 Kappa 一致性检验，韩飞等未报告具体的系数值。

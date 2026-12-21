@@ -7,7 +7,7 @@ summary: "系统分析开放文本与传播材料的推论性研究方法，通�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 60
+method_related_count: 61
 method_related_level: 6
 method_related_stars: "💎💎"
 method_related_color: "#dbeafe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Falsification]]"
   - "[[Evidence-Based Education]]"
+  - "[[Policy Intensity and Governance Modes]]"
 related_theories: []
 related_methods:
   - "[[Transcription in Qualitative Research]]"
@@ -234,4 +235,4 @@ updated: 2026-12-21
 > - [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]] — 探讨内容分析在[[Mixed Methods Research\|混合方法]]与质性文本研究中的应用，强调如何通过[[Winnowing\|数据筛选]]（Winnowing）将繁复编码凝练为 5–7 个核心解释主题。
 > - [[Argument_Dedering_2009_EERJ\|Dedering (2009)]] — 以 MAXQDA 对德国教育行政官员的 12 场[[Expert Interview\|专家访谈]]、2,796 篇报道与 1,500 份公文做混合编码，考察[[Evidence-Based Education\|循证教育]]工具如何被科层实践吸纳。
 > - [[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a)]] — 征引 Rust et al.（1999）与 Larsen（2001）对三大期刊近 2,000 篇期刊文献的内容分析，以历史文献占比跌破 5% 证实学科的[[Historical Amnesia|历史健忘症]]。
-> - [[Argument_Han_2026_STMR\|韩飞等 (2026)]] — 运用内容分析法对 238 部中国创新政策文本开展“政策工具—政策部门—政策强度”三维编码、独立双组 Kappa 一致性检验与二维交叉频数统计。
+> - [[Argument_Han_2026_STMR\|韩飞等 (2026)]] — 运用内容分析法对 238 部中国创新政策文本开展“政策工具—政策部门—[[Policy Intensity and Governance Modes|政策强度]]”三维编码、独立双组 Kappa 一致性检验与二维交叉频数统计。

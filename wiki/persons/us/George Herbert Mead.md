@@ -4,13 +4,13 @@ aliases:
   - 乔治·赫伯特·米德
   - 乔治·米德
   - G. H. Mead
-summary: "美国哲学家、社会心理学家与社会学家，实用主义哲学与符号互动论奠基者，提出社会自我建构、扮演他人角色、主我与客我辩证及重要符号互动理论。"
+summary: "美国哲学家、社会心理学家与社会学家，实用主义哲学与符号互动论的开创者，提出社会自我建构、扮演他人角色、主我与客我辩证及重要符号互动理论。"
 type: person
 cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 31
+person_related_count: 30
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -36,7 +36,6 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Rich and Thick Description]]"
   - "[[Mimesis]]"
-  - "[[Social Regime]]"
   - "[[Phenomenon-Based Learning]]"
   - "[[Lesson Study]]"
 related_theories:
@@ -71,11 +70,11 @@ updated: 2026-12-21
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国[[Pragmatic Paradigm\|实用主义]]哲学家、社会心理学家、社会学家，芝加哥大学教授，美国古典实用主义哲学与社会学芝加哥学派（Chicago School of Sociology）的核心理论支柱。
-> - **核心角色** [[Symbolic Interactionism\|符号互动论]]（Symbolic Interactionism）的奠基宗师。米德将古典实用主义哲学与社会[[Behaviorism|行为主义]]（Social Behaviorism）[[Creativity\|创造性]]融合，将微观人际“互动本身”确立为独立的研究单位，系统阐明了心灵、自我与社会在象征符号沟通中浮现的辩证机制，为社会科学[[Interpretive Paradigm\|诠释范式]]与现代[[Qualitative Research\|质性研究]]传统提供了根本的微观理论支点。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]
+> - **核心角色** [[Symbolic Interactionism\|符号互动论]]（Symbolic Interactionism）的理论开创者。米德将古典实用主义哲学与社会[[Behaviorism|行为主义]]（Social Behaviorism）[[Creativity\|创造性]]融合，将微观人际“互动本身”确立为独立的研究单位，系统阐明了心灵、自我与社会在象征符号沟通中浮现的辩证机制，为社会科学[[Interpretive Paradigm\|诠释范式]]与现代[[Qualitative Research\|质性研究]]传统提供了根本的微观理论支点。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]
 > - **代表贡献** 奠定符号互动论理论基础，提出“扮演他人角色”（Taking the Role of the Other）、“主我”（I）与“客我”（Me）辩证结构，以及基于重要符号与姿态对话的社会自我发生理论。
 
 > [!citation-card] 符号互动论的理论开创与诠释[[Paradigm\|范式]]确立
-> 乔治·赫伯特·米德是符号互动论的理论奠基者。这一术语随后虽与布卢默、休斯、贝克尔以及[[Michael Gove\|戈夫]]曼等著名研究者紧密联系在一起，但其思想构成了诠释范式中最具活力的理论脉系。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]
+> 符号互动论的概念源于乔治·赫伯特·米德的研究。这一术语随后虽与布卢默、休斯、贝克尔以及[[Michael Gove\|戈夫]]曼等著名研究者紧密联系在一起，但其思想构成了诠释范式中最具活力的理论脉系。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]
 >
 > *Essentially, the notion of symbolic interactionism derives from the work of Mead (1934). Although subsequently to be associated with such noted researchers as Blumer, Hughes, Becker and Goffman, the term does not represent a unified perspective in that it does not embrace a common set of assumptions and concepts accepted by all who subscribe to the approach.*
 
@@ -105,12 +104,12 @@ updated: 2026-12-21
 > - **1920s–1930s — 行动哲学、现在哲学与环境共生阶段（Late Philosophical Phase）** 将微观社会心理学提升为普遍的[[Pragmatic Paradigm\|实用主义]]存在论与时间哲学。
 >   - **代表著作** 《现在的哲学》（*The Philosophy of the Present*, 1932）、《行动的哲学》（*The Philosophy of the Act*, 1938）。
 >   - **关键概念／方法** 行动四阶段（冲动–知觉–操纵–完成）、心身环境共生（Joint Parts of Interaction）、实在的现在性（The Present）。
->   - **阶段转向** 深入剖析人类行动的完整操纵过程，主张心智与身体绝非与外部环境割裂，而是作为适应与改造情境的统一有机整体。[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, p. 7]]
+>   - **阶段转向** 深入剖析人类行动的完整操纵过程，主张心智与身体同外部环境密切相连，两者共同适应和改造所处的情境。[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, p. 7]]
 
 ---
 
 > [!claim] 核心思想
-> 米德主张，人类不仅生存于由驱力与生物本能支配的“自然世界”，更居住在由语言与象征符号赋予意义的“社会世界”之中。人类自我的本质并非生物遗传或孤立内省的产物，而是在微观人际互动中通过“扮演他人的角色”（taking the role of the other）持续协商与[[Reflexivity\|反思性]]建构的社会过程。[[Symbolic Interactionism\|符号互动论]]将微观人际“互动本身”确立为经验研究的基本单位，坚决摒弃将人视作机械被动有机体的[[Positivism\|实证主义]]假设，确立了行动者主动解释情境、赋予意义并能动建构社会现实的完整主体形象。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]; [[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, p. 7]]
+> 米德主张，人类不仅生存于由驱力与生物本能支配的“自然世界”，更居住在由语言与象征符号赋予意义的“社会世界”之中。仅靠生物遗传或孤立内省无法解释自我的形成。自我形成于微观人际互动，人们通过“扮演他人的角色”（taking the role of the other）持续协商，并在[[Reflexivity\|反思性]]活动中建构自我。[[Symbolic Interactionism\|符号互动论]]将微观人际“互动本身”确立为经验研究的基本单位，坚决摒弃将人视作机械被动有机体的[[Positivism\|实证主义]]假设，确立了行动者主动解释情境、赋予意义并能动建构社会现实的完整主体形象。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]; [[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, p. 7]]
 
 > [!feature] 符号互动论的三大基本公设（Woods, 1979）
 > 符号互动论在教育与社会探究中确立了三大不可动摇的[[Ontology\|本体论]]与[[Epistemology\|认识论]]前提（[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al., 2011]], Ch. 1）：
@@ -122,7 +121,7 @@ updated: 2026-12-21
 > 米德从社会[[Behaviorism|行为主义]]进路阐明了个体自我是如何逐步发育并运转的：
 > - **手势对话与重要符号（Gestures & Significant Symbols）** 动物之间的手势（如狗咬架）仅为本能刺激-反应；而人类发展出的“重要符号”（如语言）能在发出者与接收者内心唤起完全相同的意义理解，使有意识的象征互动成为可能。
 > - **嬉戏与竞赛阶段（Play & Game Stages）** 在儿童发展的嬉戏阶段，儿童只能[[Mimesis|模仿]]单一具体的他人角色（如假扮老师或医生）；进入竞赛阶段后，儿童必须同时把握所有参与者的规则与角色协作（如棒球比赛），由此内化了代表整个社会群体规范期望的“概化他人”（Generalized Other）。
-> - **“主我”（I）与“客我”（Me）的辩证对话** 自我是动态平衡过程：“客我”是内化了的[[Social Regime|社会规约]]与他人态度总和，代表社会秩序与约束；“主我”是个体对客我态度的即时、能动与[[Creativity\|创造性]]反应；人类的心灵思考在本质上正是“主我”与“客我”之间在内心展开的社会化对话。
+> - **“主我”（I）与“客我”（Me）的辩证对话** 自我是动态平衡过程：“客我”是内化了的社会规范与他人态度总和，代表社会秩序与约束；“主我”是个体对客我态度的即时、能动与[[Creativity\|创造性]]反应；人类的心灵思考在本质上正是“主我”与“客我”之间在内心展开的社会化对话。
 
 > [!citation-card] Woods 论符号互动论的三大公设与意义建构
 > 首先，人类基于事物对其所具有的意义而对事物采取行动。人类居住在两个不同的世界中：一个是‘自然’世界，在其中他们是充满驱力和本能的有机体，外部世界独立于他们而存在；另一个是‘社会’世界，在其中象征符号（如语言）的存在使他们能够赋予客体以意义。这种意义的赋予与解释，正是使他们鲜明地区别为人类与社会性存在的根本原因。因此，互动论者聚焦于主观意义的世界以及产生和表征这些意义的符号。（Woods, 1979；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]）
@@ -157,7 +156,7 @@ updated: 2026-12-21
 > [!person-network] 关系网络
 > - **师承／思想渊源**
 >   - **[[John Dewey\|约翰·杜威]]（John Dewey）** 密歇根与芝加哥时期的挚友与[[Pragmatic Paradigm\|实用主义]]盟友，共同奠定芝加哥实用主义学派与[[Progressive Education\|进步主义教育运动]]。
->   - **查尔斯·霍顿·库利（Charles Horton Cooley）** 密歇根时期的学术合作者，其“镜中我”（Looking-glass Self）概念启发了米德对自我的社会发生机制思考。
+>   - **查尔斯·霍顿·库利（Charles Horton Cooley）** 密歇根时期的学术伙伴，其“镜中我”（Looking-glass Self）概念启发了米德对自我的社会发生机制思考。
 >   - **威廉·冯特（Wilhelm Wundt）** 德国游学时期的心理学导师，手势概念为其姿态对话与象征沟通理论提供了心理生理学原型。
 > - **学生／继承者**
 >   - **赫伯特·布鲁默（Herbert Blumer）** 弟子，正式铸造并体系化“[[Symbolic Interactionism\|符号互动论]]”[[Paradigm\|范式]]，将米德思想推向全美社会学界。
@@ -176,8 +175,8 @@ updated: 2026-12-21
 >
 > > [!axis] 微观面对面协商与宏观社会权力结构的张力
 > > [[Symbolic Interactionism\|符号互动论]]过度聚焦于微观局部互动中的情境协商，面临忽视宏观制度不平等的审视。
-> > - **宏观结构批判学者（Rex, 1974; Bernstein, 1974）** 批评符号互动论将社会秩序过分描绘为面对面微观协商的产物，严重低估了宏观政治经济结构、阶级再生产以及制度化强制对个体行动的刚性约束。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]
-> > - **符号互动论学者回应** 辩护称宏观制度并非超越个体的实体，而是无数行动者在无数微观情境中反复实践与协商所维系的模式化结果；研究互动正是揭示制度动态韧性的微观入口。
+> > - **宏观结构批判学者（Rex, 1974; Bernstein, 1974）** 批评符号互动论将社会秩序过分描绘为面对面微观协商的产物，严重低估了宏观政治经济结构、阶级再生产以及制度化强制对个体行动的难以摆脱的约束。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]]
+> > - **符号互动论学者回应** 宏观制度依靠无数行动者在微观情境中反复实践与协商才得以维系，无法脱离个体而独立存在；研究互动正是揭示制度动态韧性的微观入口。
 
 > [!critique] 批评索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, Ch. 1]] — 评述了符号互动论及[[Interpretive Paradigm\|诠释范式]]在学校与[[Lesson Study\|课堂研究]]中的适用边界，指出若割裂宏观权力网络而孤立观察微观互动，可能难以洞悉深层结构性不平等的来源。

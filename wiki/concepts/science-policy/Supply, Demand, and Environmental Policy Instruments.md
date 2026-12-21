@@ -10,7 +10,7 @@ aliases:
 summary: "由罗伊·罗斯韦尔与沃尔特·泽格费尔德（Rothwell & Zegveld）提出的创新政策工具三分框架，按作用机制将政府创新干预划分为直接提供要素的供给型、拉动应用市场的需求型与优化制度生态的环境型三类工具。"
 type: concept
 domain: "science-policy"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ tags:
   - region/china
 related_concepts:
   - "[[Technology Transfer]]"
+  - "[[Policy Intensity and Governance Modes]]"
   - "[[Demand-side Innovation Policy]]"
   - "[[Innovation Park]]"
   - "[[EST Integrated Development]]"
@@ -51,7 +52,7 @@ updated: 2026-12-21
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 按政府干预指向要素输入端、市场需求端或制度生态端，对创新政策文本中的具体措施进行功能分类。
 > - **用途** 诊断创新政策组合的结构失衡、追踪不同部门在工具配置上的分工差异，以及检验工具类型与实施强度之间的匹配状态。
-> - **边界** 该分类侧重工具的功能结构维度，单独使用时难以刻画发文部门主体分布与政府强制干预强度，常需与政策部门及政策强度维度联用。
+> - **边界** 该分类侧重工具的功能结构维度，单独使用时难以刻画发文部门主体分布与政府强制干预强度，常需与政策部门及[[Policy Intensity and Governance Modes|政策强度]]维度联用。
 
 > [!boundary]- 概念边界
 > - 不等于 政策实施强度分类 — 供给、需求与环境反映工具作用方向，强制或激励力度需通过命令与控制式、大政方针式、选择性治理模式、促进式治理模式等强度维度刻画。

@@ -97,7 +97,7 @@ updated: 2026-12-21
 > [!timeline] 生平与职涯
 > - **1942** **德国出生与法德学术渊源** 出生于德国，早年在波恩大学等学府深造，熟谙法国思想史与社会学，奠定了跨越德法两国学术传统的方法论视野。
 > - **1980s** **法兰克福大学研究与[[Niklas Luhmann|卢曼]]系统论结合** 任教于法兰克福大学期间，深受德国社会学[[Positivism|实证主义]]争论与系统论洗礼，开始系统引入[[Niklas Luhmann|卢曼]]的[[Autopoiesis|自创生]]系统论，探索[[Transnational Education|跨国教育]]转移中的意义生产机制。
-> - **1990** **发表外化理论奠基[[Document|文献]]** 与[[Brian Holmes|布莱恩·霍姆斯]]（[[Brian Holmes]]）合编文集，刊发《比较作为方法与外化的需求》（*The method of comparison and the need for externalization*），确立外化概念为比较教育学破解因果确定论迷思的核心[[Epistemology|认识论]]工具。
+> - **1990** **发表阐释外化理论的早期[[Document|文献]]** 与[[Brian Holmes|布莱恩·霍姆斯]]（[[Brian Holmes]]）合编文集，刊发《比较作为方法与外化的需求》（*The method of comparison and the need for externalization*），确立外化概念为比较教育学破解因果确定论迷思的核心[[Epistemology|认识论]]工具。
 > - **1992–2007** **执掌柏林洪堡大学引领东德学科重建** 两德统一后应邀执掌柏林洪堡大学比较教育讲座，创立洪堡大学比较教育研究所，延揽于尔根·亨策（Jürgen Henze）等学者，将洪堡大学打造为后冷战欧洲跨国网络研究与博士生培养的旗帜性中心。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 90)]]
 > - **1996–2000** **当选[[Comparative Education Society in Europe|欧洲比较教育学会]]主席推动学术开放** 出任 CESE 主席，积极推动冷战后中东欧学者融入欧洲比较学术共同体，并在 2000 年组织编写关于[[European Education Space|欧洲教育空间]]重构的重磅成果。
 > - **2003** **出版《比较教育中的[[Discourse|话语]]形成》固化全球学派地位** 出版主编著作《比较教育中的话语形成》（*Discourse Formation in Comparative Education*），将外化分析正式升级为[[Global Educational Discourse|全球教育话语]]形成与跨国互涉（inter-referencing）的系统理论。
@@ -106,7 +106,7 @@ updated: 2026-12-21
 ---
 
 > [!thought-timeline] 思想发展
-> - **1980年代–1990年代初 — 系统论方法论奠基与[[Externalization|外化]]概念提出** 将[[Niklas Luhmann|卢曼]][[Autopoiesis|自创生]]理论应用于破除传统简单因果论，建立比较作为[[Epistemology|认识论]]反思工具的理论模型。
+> - **1980年代–1990年代初 — 以系统论为方法基础提出[[Externalization|外化]]概念** 将[[Niklas Luhmann|卢曼]][[Autopoiesis|自创生]]理论应用于破除传统简单因果论，建立比较作为[[Epistemology|认识论]]反思工具的理论模型。
 >   - **代表著作** *The method of comparison and the need for externalization* (1990).
 >   - **关键概念／方法** 自创生系统、意义外化、自我指涉（Self-referentiality）。
 >   - **阶段转向** 突破传统借用研究的线性因果输入-输出模式，确立系统意义自创生与[[Reflexivity|反身性]]选择的分析起点。

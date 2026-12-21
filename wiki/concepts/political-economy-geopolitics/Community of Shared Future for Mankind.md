@@ -9,10 +9,10 @@ aliases:
 summary: "当代中国外交战略与全球治理哲学的核心话语纲领与社会想象（Social Imaginary）。主张超越传统零和博弈与西方中心主义霸权逻辑，追求持久和平、普遍安全、共同繁荣、开放包容与清洁美丽的全球治理新秩序；在对外政策与教育出海实践中，作为核心激励性框架（Motivational Framing），赋予国家倡议以道德崇高性与多边共赢正当性。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 48
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - political-economy
   - geopolitics
@@ -39,6 +39,10 @@ related_concepts:
   - "[[Education Going Global]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Grand Theory]]"
+  - "[[Education for International Understanding]]"
+  - "[[Common Values of Humanity]]"
+  - "[[Axiology]]"
+  - "[[Global Co-builder]]"
   - "[[Hard Power]]"
   - "[[Soft Power]]"
   - "[[Neoliberalism]]"
@@ -48,21 +52,27 @@ related_theories:
   - "[[Developmental State]]"
   - "[[Hegemony]]"
   - "[[Academic Capitalism]]"
+  - "[[Path Dependence]]"
 related_methods:
   - "[[Discourse Analysis]]"
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[Belt and Road Initiative]]"
+  - "[[AIMS Programme]]"
   - "[[Achieve]]"
   - "[[Chinese-ASEAN Modern Craftsmanship Institute]]"
   - "[[ASEAN]]"
+  - "[[Global Governance Initiative]]"
+  - "[[Global Civilization Initiative]]"
   - "[[Luban Workshop]]"
   - "[[Forum on China-Africa Cooperation]]"
   - "[[Belt and Road Education Action Plan]]"
 related_arguments:
   - "[[Argument_Woo_2023_HEP]]"
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress]]"
+  - "[[Argument_Zhang_2026_EDR]]"
   - "[[Argument_King_2020_ECNUROE]]"
 confidence: high
 status: active
@@ -75,7 +85,7 @@ updated: 2026-12-21
 > [!def] Community of Shared Future for Mankind
 > **人类命运共同体（Community of Shared Future for Mankind，早期译为 Community of Shared Destiny）** 是当代中国外交哲学、对外大战略与全球治理愿景的顶层叙事核心与全局性[[Social Imaginary|社会想象]]（Social Imaginary）。由中国最高决策层系统阐发并写入宪法序言与执政纲领，旨在倡导建立一个持久和平、普遍安全、共同繁荣、开放包容、清洁美丽的世界。在[[Discourse Analysis|话语分析]]与政策社会学视阈下，该概念构成了中国应对西方[[Washington Consensus|华盛顿共识]]失灵与全球治理赤字的替代性意识形态方案；在“[[Belt and Road Initiative|一带一路]]”倡议及[[Transnational Education|跨国教育]]扩张中，它充当了核心的[[Policy Framing|激励性框架]]（Motivational Framing），通过强化[[South-South Cooperation|南南合作]]、文明互鉴与[[People-to-People Connectivity|民心相通]]等包容性修辞，赋予国家主导的对外战略行动以[[The Sublime|崇高]]的道德号召力与多边合法性。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 682, 684, 688–691)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向一种将全人类生存繁衍、经济互惠与文明共存视为高度相互依存有机整体的全球治理[[Epistemology|认识论]]构想。
 > - **用途** 帮助批判政策分析研究者解析国家如何将宏大的全球治理愿景转化为具体的公共政策行动框架，透视政策文本中道德正当性修辞与地缘战略利益之间的张力结构。
 > - **边界** 区别于基于西方普遍主义价值观的[[Cosmopolitanism|世界主义]]人权干预哲学，也区别于现实主义纯粹以国家利益为轴心的零和均势同盟；它立足于主权平等与[[Developmental State|发展型国家]]治理经验的跨国协同。
@@ -83,7 +93,7 @@ updated: 2026-12-21
 > [!citation-card] 中国最高领导人论人类命运共同体
 > 国际社会应当同心协力，构建人类命运共同体。一带一路倡议旨在实现互利共赢与共享发展，正是这一共同体理念的具体实践与物质承载。中国致力于向全球治理贡献[[China Solution|中国智慧与中国方案]]。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 688, 691)]]
 >
-> *Mr. Xi gave a speech in January 2017 titled 'Work Together to Build a Community of Shared Future for Mankind', which views the BRI as an embodiment of this community of shared future as it 'aims to [[Achieve|achieve]] win-win and shared development'.*
+> *Mr. Xi gave a speech in January 2017 titled 'Work Together to Build a Community of Shared Future for Mankind', which views the BRI as an embodiment of this community of shared future as it '[[AIMS Programme|aims]] to [[Achieve|achieve]] win-win and shared development'.*
 
 > [!boundary]- 概念边界
 > - 区别于 **自由主义国际秩序（Liberal International Order）** — 自由主义国际秩序以华盛顿共识、自由市场资本主义、多党代议制与普遍人权为规训基准；人类命运共同体强调各国自主选择符合国情的发展道路，主张政治互不干涉内政与经济包容性协同。
@@ -144,11 +154,20 @@ updated: 2026-12-21
 
 ---
 
+> [!concept-proposition] 命题三｜人类命运共同体为新时代[[Education for International Understanding|中国国际理解教育]]提供超越西方中心主义的价值引领与实践框架
+> **教育范式转向与四维引领机制** 比较教育与国际理解教育学者关注该理念如何破解既有发展路径中的西方话语依赖，推动中国国际理解教育从理解世界迈向平等共建世界。
+
+> [!claim] 张蓉
+> **四维价值引领与五项协同改革路径** 张蓉指出，构建人类命运共同体与[[Education for International Understanding|国际理解教育]]在反对民族中心、倡导平等合作与应对全球分裂上内在相通。针对中国国际理解教育长期以融入西方主导体系为隐性逻辑所造成的追赶者[[Path Dependence|路径依赖]]，人类命运共同体以[[Common Values of Humanity|全人类共同价值]]打破西方“普世[[Axiology|价值论]]”垄断、以[[Global Co-builder|全球共建者]]确立本土化培养目标、以四大全球倡议提供课程内容主线、以[[Belt and Road Initiative|一带一路]]拓展真实跨文化实践平台，从而在育人目标、课程内容、教学模式、交流平台与保障机制五个方面引领中国国际理解教育持续发展。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **地缘战略[[Paradigm\|范式]]转型命题** | 标志着中国外交从被动防御转向主动供给全球治理替代方案 | 大国崛起、全球治理体系变革与国际政治经济学研究 | Zhao, X.; Zeng, J. |
 > | **政策合法化框架遮蔽命题** | 宏大崇高修辞用于包装国家地缘[[Hard Power\|硬实力]]诉求并缓和摩擦 | 跨国教育政策话语分析、[[Soft Power\|软实力]]与地缘经济战略评估 | Woo, E. |
+> | **国际理解教育价值引领命题** | 提供超越西方中心主义的四维价值引领与本土化育人目标 | 中国国际理解教育转型、全球共建者培养与一带一路教育合作 | 张蓉 |
 
 ---
 
@@ -162,7 +181,7 @@ updated: 2026-12-21
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 全球公共产品还是地缘势力范围重塑
 > > 国际政治学者就共同体倡议的真实地缘战略目标存在深刻对峙。
