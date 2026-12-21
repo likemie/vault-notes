@@ -168,7 +168,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -212,7 +212,7 @@ updated: 2026-12-21
 > - **学术劳动力生产与教职吸纳断层（Labor Pipeline Bottleneck）** 研究型大学承担高层次科研劳动力再生产的核心职能，但数十年来博士授予规模的持续膨胀与大学全职终身教职岗位的零增长形成尖锐体制矛盾，迫使学术劳动力向工业界结构性转移。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 170–172)]]
 > - **多边[[Knowledge Diplomacy|知识外交]]中的精英旗舰网络** 在[[Transnational Education|跨国高等教育]]区域化中，国家依托顶尖旗舰研究型大学构建小规模、高准入门槛的排他性多边联盟（如由 15 所顶尖学府组成的[[Asian Universities Alliance|亚洲大学联盟]] AUA），集中配置高额科研基金与高层战略对话，将高水平研究型大学作为在全球与区域[[Epistemic Governance|知识治理]]中投射[[Knowledge Power|知识权力]]、确立网络中心度的核心支柱。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1698–1702)]]
 > - **[[International Education Hubs|跨境教育枢纽]]的战略锚定中心** 在国家区域战略牵引下，顶尖公立研究型大学作为单核或多核网络的核心载体，在跨境教育集聚区设立分校与联合研究院，通过三螺旋协同将跨国智力要素直接注入[[Regional Innovation System|区域创新体系]]。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2–3, 8–10)]]
-> - **全球大学排名的默认参照模型与跨国自主行动** 全球大学排名将综合研究型大学设定为唯一的跨国比较标尺，偏袒英语国家的自然科学强校，使专业商学院、技术学院与面向大众的超大型国立大学在国际排位中处于边缘；与此同时，法人化改革、部分放权与远程引导使领先研究型大学在跨境合作与人员流动中获得了超出政府直接管控的自主行动空间。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
+> - **全球大学排名的默认参照模型与跨国自主行动** 全球大学排名将综合研究型大学设定为唯一的跨国比较标尺，偏袒英语国家的自然科学强校，使专业商学院、技术学院与面向大众的超大型国立大学在国际排位中处于边缘；批判性权力分析进一步指出，这种模板效应通过排名规训促使非美高校弱化本土国家建设与社会准入使命，滑向以科技与精英专业学院为核心的趋同路径[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 558–559)]]；与此同时，法人化改革、部分放权与远程引导使领先研究型大学在跨境合作与人员流动中获得了超出政府直接管控的自主行动空间。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -439,3 +439,4 @@ updated: 2026-12-21
 > - [[Argument_Pang_2026_EDR|庞加欣 (2026)]] — 追溯1810年[[University of Berlin|柏林大学]]研究型大学范式在知识生产制度化中的角色，并界定少数顶尖研究型大学节点与涵盖全学段的现代[[Important World Education Center|世界重要教育中心]]整体实力之间的边界。
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 以 2006 与 2009 年 ARWU 和 THE-QS 榜单比较美英与亚太研究型大学的梯队分布，指出世界一流研究型大学年均维持门槛达 15 至 20 亿美元，并对照 19 世纪末美国效仿德国与 21 世纪初中国对标美国的历史模仿脉络。
 > - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 指出全球排名将综合研究型大学立为唯一标尺并拉大校际分层，同时呈现公费普惠高教体系在同等国力下更稳健的科研产出与亚欧追赶格局。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 揭示主流全球大学排名把英美研究型大学确立为规训模板，迫使资源与历史迥异的非美高校弱化社会准入与本土建设使命并向该模板趋同（pp. 558–559）。

@@ -50,6 +50,7 @@ updated: 2026-12-22
 > - **以师生比替代教学质量** [[Quacquarelli Symonds|QS]] 将师生比赋予 20% 权重以表征教学维度，[[Times Higher Education World University Rankings|THE]] 亦将其纳入 4.5% 权重；单纯的数量比率难以反映教学过程质量与实际[[Learning Outcomes|学习成果]]。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
 > - **以局部群体数据替代整体特征** 在特异性原则的反例中，用男性数据替代男女合并数据会遗漏结构差异并扭曲群体真实状况。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
 > - **以校友诺奖替代当下教学质量** [[Academic Ranking of World Universities|ARWU]] 将校友获诺贝尔奖与菲尔兹奖（10%）宣称为教学质量指标，然而往昔获奖者的培养经历与院校当前本科教学实力之间缺乏直接联系。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
+> - **以科研与生源指标代理财富和声望** 主流全球排名普遍将终端学位声望、薪酬与师生比作为师资质量代理指标，更把科研实力、发表量、机构资源与高分生源选择性作为机构财富和声望的代理指标，忽略院校使命的独特价值差异。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, p. 554)]]
 
 ---
 
@@ -74,3 +75,4 @@ updated: 2026-12-22
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 从特异性原则系统批判全球大学排名中的代理指标谬误（如以师生比代教学质量、以男性数据代整体），主张停止将代理指标混入加权总榜。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 揭示主流排名以终端学位声望、薪酬与师生比代理师资质量，并以科研实力、资源与生源选择性代理机构财富与声望（p. 554）。

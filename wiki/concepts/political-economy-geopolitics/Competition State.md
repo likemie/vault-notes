@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -174,3 +174,4 @@ updated: 2026-12-21
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 追踪芬兰 2010–2020 年间教育出口政策，论证竞争国家理性如何将异质教育学段串联为知识社会基础生产，并依托法规松绑与微专业培训将公立学校转化为私营产业的测试平台。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Pedersen (2011) 与 Rømer (2014) 指出循证排名将学校首要任务从民主公民培养转向国家间竞争（p. 124）。
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 援引 Cerny (1997) 说明各国在竞争国家背景下普遍重视跨国比较数据，这一政治经济语境推动全球大学排名成为常态化治理工具。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 援引 Cerny (2007) 指出全球大学排名日益规制竞争国家在高等教育领域的运作，将分散的国家体系整合进巩固美英主导地位的元国家项目（pp. 562–563）。

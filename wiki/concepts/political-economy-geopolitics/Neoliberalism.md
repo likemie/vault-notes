@@ -90,7 +90,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-12-17
+updated: 2026-12-22
 ---
 
 ---
@@ -150,6 +150,9 @@ updated: 2026-12-17
 
 > [!claim] [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]]
 > **效率优先替代实质均等** 伴随新自由主义经济政策在全球的扩张，公共教育体系在财政紧缩约束下被要求以更少投入产出更高效益，促使教育战略重点由促进阶层平等转向追求系统效率与国家经济[[Competitiveness|竞争力]]。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, p. 55)]]
+
+> [!claim] [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]]
+> **全球排名合法化财富积累与商业价值** 尽管各国长期承诺高等教育同时产出公共与私人利益，但在主流全球大学排名标准下，最具合法性的办学项目集中于私人收益与财富积累，弱势群体准入、可负担性与社会正义几乎被排除在指标之外；这种跨国趋同植根于新自由主义重构所伴随的社会议程收缩与商业价值抬升，使排名成为设定并合法化新自由主义国家议程的治理工具。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 559–560, 563)]]
 
 ---
 
@@ -239,3 +242,4 @@ updated: 2026-12-17
 > - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 揭示新自由主义作为[[Globalism|市场全球主义]]核心，如何促使国家退居规则制定者并推动高等教育商品化、中小学改革趋同与教育援助结构调整。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析越南法令松绑、马来西亚税收优惠及卡塔尔私立教育券等新自由主义政策如何打开 [[Globalised English Medium of Instruction Schools|GEMIS]] 供给市场（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch04|Ch. 4, p. 99]]）。
 > - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 追踪 1984 年以来新西兰工党与国家党延续市场与管理主义取向的历程，并指出单一新自由主义标签解释早期改革的局限。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 论证全球大学排名把财富积累与市场竞争自然化为卓越标准，系统性边缘化社会正义与公平准入议程，成为合法化新自由主义国家议程的关键工具（pp. 559–560, 563）。

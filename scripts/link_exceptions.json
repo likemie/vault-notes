@@ -4554,5 +4554,19 @@
       "sentence": "**俄罗斯（莫斯科国立大学）**",
       "target": "wiki/persons/france/Marcel Mauss.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md": [
+    {
+      "sentence": "**学术自由与创造力** 检验排名对学术自由和创造力的短期与长期影响，比较其在顶尖研究型大学与其他院校间是否呈现差异化效应。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "News & World Report ranking system, often value research funding, school reputation, and student selectivity factors over the actual educational output of each school, particularly regarding the number of graduates who enter primary care, practice in underserved areas, and are underrepresented minorities.*",
+      "target": "wiki/concepts/political-economy-geopolitics/Selectivity.md"
+    },
+    {
+      "sentence": "排名在短期和长期内对学术自由与创造力的影响是否存在差异（特别是在顶尖研究型大学与其他院校之间），留待后续研究考察。",
+      "target": "wiki/concepts/science-policy/Cumulative Innovation.md"
+    }
   ]
 }

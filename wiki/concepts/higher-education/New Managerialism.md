@@ -62,7 +62,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -185,3 +185,4 @@ updated: 2026-12-21
 > - [[Argument_Grace_2010_NZJES|Grace (2010)]] — 回溯新西兰高教治理史，论述如何通过立法确立大学作为[[Critic and Conscience of Society|社会的批评者与良知]]，抵御新管理主义与财政依附对学术独立性的侵蚀。
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 剖析新管理主义行政杂务与短期量化指标对深度思考时空的侵蚀，揭示其迫使青年学者采取策略性依从并扼杀科学创造力的制度传导链条。
 > - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 追踪 1984 至 2008 年新西兰工党与国家党延续市场与管理主义规范，以及 [[New Zealand Council for Educational Research|NZCER]] 转向购买协议与绩效合同的历程。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 将新管理主义与实证理性选择、新制度主义并列为近三十余年主导高等教育研究的去政治化框架，指出这类进路普遍忽略国家角色与深层权力分析（p. 545）。
