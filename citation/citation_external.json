@@ -35228,6 +35228,8 @@
     "温晓情和冯建军, 2025": "温晓情和冯建军, 2025",
     "温辉和彭正梅 (2023)": "温辉和彭正梅, 2023",
     "温辉和彭正梅, 2023": "温辉和彭正梅, 2023",
+    "溯源至 (2000)": "溯源至, 2000",
+    "溯源至, 2000": "溯源至, 2000",
     "满莹和柳海民 (2025)": "满莹和柳海民, 2025",
     "满莹和柳海民, 2025": "满莹和柳海民, 2025",
     "潘教峰等 (2019)": "潘教峰等, 2019",
@@ -35363,6 +35365,8 @@
     "程猛和康永久, 2016": "程猛和康永久, 2016",
     "程飞亚 (2025)": "程飞亚, 2025",
     "程飞亚, 2025": "程飞亚, 2025",
+    "立足 (2016)": "立足, 2016",
+    "立足, 2016": "立足, 2016",
     "章亚雯 (2021)": "章亚雯, 2021",
     "章亚雯, 2021": "章亚雯, 2021",
     "童世骏 (2007)": "童世骏, 2007",
@@ -82915,7 +82919,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
+        "wiki/concepts/higher-education/Five-Only Evaluation.md"
       ],
       "title": "Social Stratification in Science"
     },
@@ -130356,7 +130361,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
+        "wiki/concepts/sociology-of-education/Structural Inertia.md"
       ],
       "title": "Structural Inertia and Organizational Change"
     },
@@ -291309,7 +291315,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
+        "wiki/concepts/sociology-of-education/Organizational Legitimacy.md"
       ],
       "title": "组织社会学十讲"
     },
@@ -294899,7 +294906,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
+        "wiki/concepts/sociology-of-education/Institutional Embeddedness.md"
       ],
       "title": "以行动者为中心的制度主义——基于转型政治体系的思考"
     },
@@ -294914,7 +294922,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Huang_Pan_2026_EDR.md",
+        "wiki/concepts/sociology-of-education/Institutional Embeddedness.md"
       ],
       "title": "组织和制度变迁的社会过程——一种拟议的综合分析"
     },
@@ -296203,6 +296212,21 @@
       ],
       "title": "莫伦豪尔的“普通教育学”:重建文化教育学原理体系"
     },
+    "溯源至, 2000": {
+      "aliases": [
+        "溯源至, 2000",
+        "溯源至 (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "溯源至, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/Five-Only Evaluation.md"
+      ],
+      "title": ""
+    },
     "满莹和柳海民, 2025": {
       "aliases": [
         "满莹和柳海民, 2025",
@@ -297216,6 +297240,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/uk/Cavendish Laboratory.md"
+      ],
+      "title": ""
+    },
+    "立足, 2016": {
+      "aliases": [
+        "立足, 2016",
+        "立足 (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "立足, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/sociology-of-education/Institutional Embeddedness.md"
       ],
       "title": ""
     },

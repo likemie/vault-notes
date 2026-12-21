@@ -13123,6 +13123,17 @@
     ]
   },
   {
+    "title": "Five-Only Evaluation",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Five-Only Evaluation.md",
+    "aliases": [
+      "五唯",
+      "五唯评价体系",
+      "破五唯",
+      "Five-Only Academic Evaluation"
+    ]
+  },
+  {
     "title": "Further Education",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Further Education.md",
@@ -23469,6 +23480,16 @@
     ]
   },
   {
+    "title": "Boundary Work",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Boundary Work.md",
+    "aliases": [
+      "边界工作",
+      "制度边界工作",
+      "边界调适"
+    ]
+  },
+  {
     "title": "Burden of Acting White",
     "type": "concept",
     "path": "wiki/concepts/sociology-of-education/Burden of Acting White.md",
@@ -24169,6 +24190,15 @@
     ]
   },
   {
+    "title": "Institutional Embeddedness",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Institutional Embeddedness.md",
+    "aliases": [
+      "制度嵌入",
+      "制度嵌入过程"
+    ]
+  },
+  {
     "title": "Institutional Hybridity",
     "type": "concept",
     "path": "wiki/concepts/sociology-of-education/Institutional Hybridity.md",
@@ -24374,6 +24404,16 @@
       "战略行动者地位",
       "organizational actor",
       "strategic actorhood"
+    ]
+  },
+  {
+    "title": "Organizational Legitimacy",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Organizational Legitimacy.md",
+    "aliases": [
+      "组织合法性",
+      "制度合法性",
+      "内外部合法性"
     ]
   },
   {
@@ -24685,6 +24725,16 @@
       "结构洞",
       "structural hole",
       "结构性空洞"
+    ]
+  },
+  {
+    "title": "Structural Inertia",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Structural Inertia.md",
+    "aliases": [
+      "结构惯性",
+      "组织结构惯性",
+      "学院科学结构惯性"
     ]
   },
   {
@@ -46762,6 +46812,17 @@
       "Migrant Schools"
     ],
     "subtype": "institution"
+  },
+  {
+    "title": "Advanced Technology Research Institutes",
+    "type": "fact",
+    "path": "wiki/facts/china/Advanced Technology Research Institutes.md",
+    "aliases": [
+      "先进技术研究院",
+      "高校先进技术研究院",
+      "技术研究院"
+    ],
+    "subtype": "organization"
   },
   {
     "title": "Asian Universities Alliance",
