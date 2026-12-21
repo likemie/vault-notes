@@ -333,6 +333,14 @@
       ],
       "title": ""
     },
+    "ARWU, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": "Academic Ranking of World Universities"
+    },
     "ASEAN Eminent Persons Group, 2007": {
       "doi": "",
       "isbn": "",
@@ -3789,7 +3797,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "The dilemmas of ranking"
     },
     "Altbach, 2007": {
       "doi": "",
@@ -15271,7 +15279,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Raising the pressure: Globalization and the need for higher education reform"
     },
     "Bloomberg Law, 2024": {
       "doi": "",
@@ -16950,6 +16958,7 @@
       "doi": "",
       "isbn": "9780313236013",
       "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
         "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md",
         "wiki/theories/sociology-of-education/Social Capital Theory.md"
       ],
@@ -18727,7 +18736,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Measuring university quality"
     },
     "Brooks, 2006": {
       "datasets": [
@@ -24171,6 +24180,14 @@
       ],
       "title": ""
     },
+    "Center for Higher Education Development, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+      ],
+      "title": "Study and research in Germany"
+    },
     "Center, 1995": {
       "datasets": [
         "eef:one-to-one-tuition"
@@ -24252,6 +24269,15 @@
         "wiki/concepts/political-economy-geopolitics/Competition State.md"
       ],
       "title": ""
+    },
+    "Cerny, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
+        "wiki/concepts/political-economy-geopolitics/Competition State.md"
+      ],
+      "title": "Paradoxes of the competition state: The dynamics of political globalization"
     },
     "Certeau, 1984": {
       "doi": "",
@@ -25522,7 +25548,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
-      "title": ""
+      "title": "To better measure social sciences performance: A review of existing ranking indicators"
     },
     "Cheng, 2011": {
       "doi": "",
@@ -32441,14 +32467,6 @@
       ],
       "title": ""
     },
-    "David Bloom, 2005": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
-      ],
-      "title": ""
-    },
     "David Boud, 2000": {
       "doi": "",
       "isbn": "",
@@ -35351,7 +35369,7 @@
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Boyadjieva_2022_Springer.md",
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Academic quality, league tables, and public policy: A cross-national analysis of university rankings"
     },
     "Dill, 2000": {
       "datasets": [
@@ -39550,14 +39568,6 @@
       "seen_in": [],
       "title": "Examining the impact of inference instruction on the literal and inferential comprehension of skilled and less skilled readers: A meta-analytic review"
     },
-    "Ellen Hazelkorn, 2008": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
-      ],
-      "title": ""
-    },
     "Ellen et al., 2011": {
       "doi": "",
       "isbn": "",
@@ -41222,6 +41232,14 @@
         "wiki/concepts/comparative-education/Politics of Knowledge.md"
       ],
       "title": "Towards the Europe of knowledge"
+    },
+    "European Commission, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+      ],
+      "title": "Communication from the commission. The role of universities in the Europe of knowledge"
     },
     "European Commission, 2007": {
       "doi": "",
@@ -43232,7 +43250,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Another accountability idea: A new database that would customize college rankings"
     },
     "Fielding & Fielding, 1986": {
       "doi": "",
@@ -45338,7 +45356,7 @@
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
         "wiki/concepts/higher-education/Academic Oligarchy.md"
       ],
-      "title": ""
+      "title": "The winner-take-all society"
     },
     "Frank & Idris, 2020": {
       "doi": "",
@@ -45654,7 +45672,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
         "wiki/concepts/sociology-of-education/Positional Good.md"
       ],
       "title": ""
@@ -50043,7 +50060,7 @@
         "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
         "wiki/facts/uk/Quacquarelli Symonds.md"
       ],
-      "title": ""
+      "title": "The order of things"
     },
     "Glaeser & Lu, 2018": {
       "doi": "",
@@ -53836,7 +53853,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Latent variable analysis: A new approach to university ranking"
     },
     "Guastello, 2000": {
       "datasets": [
@@ -58362,7 +58379,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
-      "title": ""
+      "title": "Learning to live with league tables and ranking: The experience of institutional leaders"
     },
     "Hazelkorn, 2011": {
       "doi": "",
@@ -58371,7 +58388,7 @@
         "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
-      "title": ""
+      "title": "Rankings and the Reshaping of Higher Education: The battle for world-class excellence"
     },
     "Hazelkorn, 2014": {
       "doi": "",
@@ -60641,6 +60658,14 @@
         "wiki/methods/quantitative/Inverse Probability of Treatment Weighting.md"
       ],
       "title": ""
+    },
+    "Hirsch, 1976": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": "Social Limits to Growth"
     },
     "Hirsch, 1988": {
       "doi": "",
@@ -64331,7 +64356,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Data on highly cited researchers"
     },
     "ISI-Thomson, 2008": {
       "doi": "",
@@ -64339,7 +64364,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
-      "title": ""
+      "title": "Data on highly cited researchers"
     },
     "Ialongo, 1999": {
       "datasets": [
@@ -73283,7 +73308,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Shakespeare, Einstein and the bottom-line: The marketing of higher education"
     },
     "Kirschner & Erkens, 2013": {
       "doi": "",
@@ -80208,6 +80233,14 @@
       ],
       "title": ""
     },
+    "Leiden, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": "The Leiden Ranking 2013"
+    },
     "Leif Östman & Wickman, 2014": {
       "doi": "",
       "isbn": "",
@@ -80899,7 +80932,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Unanticipated development: Perspectives on private higher education's emerging roles"
     },
     "Lew, 1986": {
       "datasets": [
@@ -82981,7 +83014,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "The differentiation and classification of Chinese universities and the building of world-class universities in China"
     },
     "Liu, 2009": {
       "doi": "",
@@ -87065,6 +87098,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Windle_2019_Discourse.md",
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
         "wiki/concepts/comparative-education/Vernacular Cosmopolitanism.md"
       ],
       "title": "Educating Australia: Government, economy and citizen since 1960"
@@ -96570,7 +96604,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Science and engineering indicators 2004"
     },
     "NSB, 2022": {
       "doi": "",
@@ -97147,7 +97181,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Science and engineering indicators 2004"
     },
     "National Science Board, 2023": {
       "doi": "",
@@ -100327,10 +100361,17 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
         "wiki/arguments/journal-articles/Oxford Review of Education/Argument_Ertl_2006_ORE.md"
       ],
       "title": "What makes schools systems perform? Seeing school systems through the prism of PISA"
+    },
+    "OECD, 2004a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+      ],
+      "title": "Internationalization and trade in higher education: Opportunities and challenges"
     },
     "OECD, 2005": {
       "doi": "",
@@ -100504,7 +100545,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
       "title": "PISA 2012 Assessment and Analytical Framework: Mathematics, reading, science, problem solving and financial literacy"
     },
@@ -106059,14 +106101,6 @@
       ],
       "title": ""
     },
-    "Philip Cerny, 1997": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
-      ],
-      "title": ""
-    },
     "Philip Cooke, 1992": {
       "doi": "",
       "isbn": "",
@@ -106658,14 +106692,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/sociology-of-education/Culture as Toolkit.md"
-      ],
-      "title": ""
-    },
-    "Pierre Bourdieu, 1986": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
       "title": ""
     },
@@ -109297,13 +109323,21 @@
       ],
       "title": "World University Rankings"
     },
+    "QS, 2013a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": "QS World University Rankings"
+    },
     "QS, 2013b": {
       "doi": "",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
-      "title": ""
+      "title": "QS World University Rankings Approved by IREG"
     },
     "Qi & Juxia, 2020": {
       "doi": "",
@@ -110509,7 +110543,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
-      "title": ""
+      "title": "Global University Rankings and their Impact"
     },
     "Rauner, 2005": {
       "doi": "",
@@ -113999,7 +114033,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Statistical and mathematical aspects of ranking: Lessons from Poland"
     },
     "Rod Michalko, 2001": {
       "doi": "",
@@ -116821,13 +116855,21 @@
       ],
       "title": ""
     },
+    "SJTUIHE, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+      ],
+      "title": "Academic ranking of world universities"
+    },
     "SJTUIHE, 2006": {
       "doi": "",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Academic ranking of world universities"
     },
     "SPARC, 2009": {
       "doi": "",
@@ -117611,6 +117653,14 @@
       "seen_in": [],
       "title": "Reading comprehension on handheld devices versus on paper: A narrative review and meta-analysis of the medium effect and its moderators."
     },
+    "Salmi & Saroyan, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": "League tables as policy instruments: Uses and misuses"
+    },
     "Salmi, 2009": {
       "doi": "",
       "isbn": "",
@@ -118355,7 +118405,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Revision of the Carnegie classifications"
     },
     "Sapsford, 1999": {
       "doi": "",
@@ -121136,6 +121186,14 @@
         "wiki/persons/us/Max Eckstein.md"
       ],
       "title": ""
+    },
+    "Scimago, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": "Scimago Institutions' Rankings"
     },
     "Scionti et al., 2020": {
       "datasets": [
@@ -127090,7 +127148,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
       ],
-      "title": ""
+      "title": "THES-QS World University Rankings"
     },
     "Soysal, 2002": {
       "doi": "",
@@ -129520,7 +129578,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Knowledge as a global public good"
     },
     "Stiglitz, 2002": {
       "doi": "",
@@ -131829,6 +131887,14 @@
       ],
       "title": "Skills for knowledge management: building a knowledge economy"
     },
+    "THE, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": "Times Higher Education World University Rankings"
+    },
     "THE, 2020": {
       "doi": "",
       "isbn": "",
@@ -133080,7 +133146,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "The changing debate on internationalization of higher education"
     },
     "Teichler, 2007": {
       "doi": "",
@@ -137274,6 +137340,14 @@
       "seen_in": [],
       "title": "The Effect of Self-Regulated Strategy Education on the Writing Skills of Middle School Students"
     },
+    "U-Multirank, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": "U-Multirank Portal"
+    },
     "U-Multirank, 2015": {
       "doi": "",
       "isbn": "",
@@ -137764,6 +137838,14 @@
         "wiki/concepts/academic-writing/Deficiencies Model for an Introduction.md"
       ],
       "title": ""
+    },
+    "USNWR, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": "National University Rankings"
     },
     "USRN, 2019": {
       "doi": "",
@@ -138288,6 +138370,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
         "wiki/facts/germany/CHE University Ranking.md"
@@ -138831,7 +138914,7 @@
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
         "wiki/facts/germany/CHE University Ranking.md"
       ],
-      "title": ""
+      "title": "Twenty years of university reports cards"
     },
     "Van Evera, 2003": {
       "datasets": [
@@ -139971,7 +140054,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "What is changing in academic research? Trends and future scenarios"
     },
     "Vincy, 2020": {
       "datasets": [
@@ -140326,13 +140409,21 @@
       ],
       "title": ""
     },
+    "Vught & Ziegele, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md"
+      ],
+      "title": "U-Multirank: The design and testing the feasibility of a multi-dimensional global university ranking"
+    },
     "Vught et al., 2005": {
       "doi": "",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "Institutional profiles. Towards a typology of higher education institutions in Europe"
     },
     "Vukelich, 2012": {
       "datasets": [
@@ -146180,7 +146271,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
-      "title": ""
+      "title": "World Bank data and statistics"
     },
     "World Bank, 2009": {
       "doi": "",
@@ -146249,6 +146340,14 @@
         "wiki/arguments/reports-policy-documents/RoyalSociety_2026_ScienceForSociety/Argument_RoyalSociety_2026_ScienceForSociety_Ch04.md"
       ],
       "title": ""
+    },
+    "World University Rankings, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+      ],
+      "title": "World University Rankings"
     },
     "Worrall, 2006": {
       "doi": "",
@@ -150735,6 +150834,12 @@
       "seen_in": [],
       "title": "Efficacy of an intensive home-based educational intervention programme for 4- to 6-year-old ethnic minority children in the Netherlands"
     },
+    "van Vught & Ziegele, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [],
+      "title": "U-Multirank: The design and testing the feasibility of a multi-dimensional global university ranking"
+    },
     "van Yperen et al., 2014": {
       "datasets": [
         "metax:S0099"
@@ -153812,14 +153917,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Evaluation Research.md"
-      ],
-      "title": ""
-    },
-    "排名, 2006": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
       ],
       "title": ""
     },

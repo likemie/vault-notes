@@ -4486,5 +4486,31 @@
       "sentence": "**2010 年** 中国工程院“创新人才”项目组在《高等工程教育研究》第 1 期第 1–19 页发表《走向创新：创新型工程科技人才培养研究》。",
       "target": "wiki/concepts/higher-education/Engineering Education.md"
     }
+  ],
+  "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md": [
+    {
+      "sentence": "诺奖/菲尔兹奖、科学信息研究所（Institute for Scientific Information，ISI）-Thomson、Web of Knowledge",
+      "target": "wiki/concepts/comparative-education/Import Substitution Industrialisation.md"
+    },
+    {
+      "sentence": "检验绩效对齐程度的关键试金石在于系统为新兴机构提供的上升流动空间；虽因历史不平等无法实现绝对公平，但仍可通过机制改良扩大流动可能。",
+      "target": "wiki/concepts/comparative-education/Space of Flows.md"
+    },
+    {
+      "sentence": "**学科归一化优势** 引文数据同时提供原始值与学科归一化值（field-normalised basis），针对不同学科的发表速率与引文习惯进行调整。",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "只要还用算术把不同性质的数据硬捏成一个总分，人们看到的就只是排名机构编造的虚拟世界，排位和真实办学水平也会彻底脱节。",
+      "target": "wiki/concepts/educational-technology/Virtual World.md"
+    },
+    {
+      "sentence": "**去总榜化与使命分化是改革方向** 在缺乏跨国有效教学质量指标的现实下，应将声誉与绩效彻底剥离，由综合排名机构改发分项独立数据表，并借助宽泛绩效分档及发展中国家专项榜单促进院校多元专门化。",
+      "target": "wiki/concepts/instruction-pedagogy/Effective Teaching.md"
+    },
+    {
+      "sentence": "*The average response of a group of respondents to a survey is no more able to accurately identify the absolute quality of a university than an average response from the same people could accurately identify the distance between the Earth and Jupiter.*",
+      "target": "wiki/concepts/educational-philosophy/The Absolute.md"
+    }
   ]
 }

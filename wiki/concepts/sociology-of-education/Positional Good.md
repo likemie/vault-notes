@@ -170,3 +170,4 @@ updated: 2026-12-21
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, pp. 446, 451–452)]] — 阐释[[Knowledge-Based Economy|知识经济]]如何将教育由民主公共品转变为劳动力市场排位竞争的位置性商品。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 以美国公立学校 IB 争议为例，揭示高成本国际课程演变为位置性商品后引发的中产焦虑与家长[[Student Attitude|态度]]两极分化。
+> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 援引位置性商品视角剖析全球大学排名，指出头部席位固定使排名竞争呈零和属性并不断锁定领先者优势，难以激励整体绩效同步提升。

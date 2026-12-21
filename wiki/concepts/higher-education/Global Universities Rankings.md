@@ -255,7 +255,10 @@ updated: 2026-12-21
 > 排名将绝对权重配置给顶尖科研与[[Document|文献]]引用，彻底漠视了大学在促进社会流动、服务边缘弱势群体、涵养民主公民道德以及解决区域社会排斥方面的公共使命。尽管后续开发出影响力排名等附加榜单，但其依赖高校自报数据，在[[Reliability|可靠性]]与核心地位上仍属边缘修补（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 133–134]]）。
 
 > [!critique-method] [[Halo Effect|光环效应]]与对增值维度的漠视
-> 排名固化历史既得利益，完全不考察高校生源的起点差异与学业增值贡献。声誉调查在统计学上只是周而复始地再生产先验名气，扼杀了后发国家与弱势高校通过体制创新打破阶层固化的可能性（[[Argument_Marginson_2014_EJE|Marginson, 2014]], cited in [[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 135]]）。
+> 排名固化历史既得利益，完全不考察高校生源的起点差异与学业增值贡献。声誉调查在统计学上只是周而复始地再生产先验名气，扼杀了后发国家与弱势高校通过体制创新打破阶层固化的可能性（[[Argument_Marginson_2014_EJE|Marginson, 2014]]；[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 135]]）。
+
+> [!critique-method] 复合指标的任意加权与方法驱动的虚假波动
+> 综合排名将异质且低相关的指标（如声誉调查、师均引文与师生比）按任意权重压缩为单一总分，既违反特异性原则（以纯数量代理教学质量），也导致名次在真实绩效毫无变化时因权重调整、调查回收波动与方法变更而剧烈跳动。基于实质性、客观性、外部性、全面性、特异性、序数比例性、绩效对齐与透明度八项社会科学准则，单一指标体系（莱顿与 SCImago）的方法质量明显高于加权综合榜单（QS 与 THE）。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
 
 > [!critique-logic] 象征与经济权力的操纵机器
 > 批判学者将全球排名界定为一种服务于跨国[[Neoliberalism|新自由主义]]精英利益的政治意识形态技术，它侵蚀了学术人员的自主[[Professional Judgment|专业判断]]，将教育降格为资本增殖与地缘博弈的工具（Amsler & Bolsmann, 2012, cited in [[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 132]]）。

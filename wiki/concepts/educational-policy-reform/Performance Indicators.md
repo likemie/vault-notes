@@ -131,7 +131,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
 ---
@@ -378,3 +378,4 @@ updated: 2026-12-14
 > - [[Argument_Alexiadou_Rambla_2023_EERJ|Alexiadou and Rambla (2023)]] — 分析欧洲教育区 2030 治理框架，揭示软法绩效指标如何通过挂钩欧洲学期国别建议与欧洲社会基金资助，获得实质性财政与行政规制效力。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 考察新加坡在推行“思考型学校”时如何维持严苛的学校卓越模型与升学绩效指标，揭示硬性考核指标如何锁死基层教师教学探索、致使[[Creativity|创造力]]口号沦为避险技巧（pp. 60–62）。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 以 2002 年哈萨克斯坦、2009 年罗斯基勒与 2021 年墨尔本现场为例，揭示绩效指标与基准如何通过社会化建构挤压专业尊严并在危机中蒙蔽治理者（pp. 444–451）。
+> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 将全球大学排名界定为研究型大学首要的普遍绩效指标，批判任意权重复合指标与代理指标失真，主张转向分项独立的单指标评估。
