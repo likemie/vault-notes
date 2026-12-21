@@ -77,7 +77,7 @@ updated: 2026-12-22
 > > [!axis] 招生操纵与公平受损
 > > 围绕排名规则如何诱发高校应试化招生策略的争论。
 > >
-> > - **方法与公平批评** 高校摸透评分规则后采取损害教育公平的冲榜策略（Kirp, 2004） [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]。
+> > - **方法与公平批评** 高校摸透评分规则后采取损害教育公平的冲榜策略（Kirp, 2004） [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]；*Politico* 调查亦披露 USNWR 排名推升美国高校学费并加剧校园经济不平等（Wermund, 2017） [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]。
 > > - **肯塔基大学案例** 评分公式对招收毕业概率相对较低的低收入、非传统或少数族裔学生的院校形成惩罚，迫使赠地大学在追求高排名与履行社会使命之间艰难取舍（DeYoung & Baas, 2012, pp. 82, 103） [[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022)]]。
 >
 > > [!axis] 综合联赛表方法论与学科适用性争议
@@ -85,6 +85,13 @@ updated: 2026-12-22
 > >
 > > - **社会[[Scientific Method|科学方法]]论批评** 作为多指标加权综合联赛表先驱，其将异质指标压入单一总榜的做法破坏观察与大学现实的对应，应与 [[Quacquarelli Symonds|QS]]、THE 一并停止发布单一总榜 [[Argument_Marginson_2014_EJE|(Marginson, 2014)]]。
 > > - **学科出版传统错配** 2017 年全球计算机系排名照搬期刊计量规则，凸显统一指标对 会议中心发表模式 学科的失真评估 [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021)]]。
+> - **数据披露透明度争议** 量化方法评估指出 USNWR 在部分指标与属性数值上披露不够坦诚（Bougnol & Dulá, 2015, pp. 864–865） [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]。
+>
+> > [!axis] 回应策略与批评者对话场域
+> > 面对长期质疑，USNWR 通过防御与自信回应及制度化会议对话维系公信力。
+> >
+> > - **必然性与问责叙事** 前执行主编 Alvin Sanoff 断言排名不会消失并呼吁高校向公众说明其用途边界（Sanoff, 1998）；首席数据策略官 Robert Morse 宣称排名属于高等教育问责运动一部分（Byrne, 2015），并以克制技术人设强调微调一两个数字已难显著拉高名次（Bruni, 2016；Diep, 2022）。
+> > - **AIR 年会议程过滤与背书循环** 美国院校研究协会（Association for Institutional Research, AIR）年会上，排名是否应当存在的根本质疑被留在会场之外，会场内聚焦问卷压力测试与技术微调（Diep, 2022）；USNWR 随后反向援引与院校研究者及高教专家的会议交流为其方法科学性背书（Morse & Brooks, 2021） [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]。
 
 ---
 
@@ -107,3 +114,4 @@ updated: 2026-12-22
 > - [[Argument_Boyadjieva_2022_Springer|Boyadjieva (2022)]] — 以肯塔基大学前 20 计划受挫为例，揭示 USNWR 评分公式对招收弱势群体的赠地大学构成惩罚。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|Wang & Barabási (2021)]] — 借 2017 年全球计算机系排名争议说明期刊计量指标对会议出版学科的适用失真。
 > - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 从批判性权力视角指出 USNWR 的声誉、资源、校友捐赠与生源选择性指标将质量等同于市场位次，强化财富积累并忽视弱势群体社会准入（pp. 554–555）。
+> - [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 分析 USNWR 的必然性修辞、专家人设、AIR 年会议程过滤及援引会议交流背书的话语韧性实践。

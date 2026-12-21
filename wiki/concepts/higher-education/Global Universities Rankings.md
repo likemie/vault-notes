@@ -238,9 +238,9 @@ updated: 2026-12-22
 
 > [!concept-proposition] 命题五｜综合总榜同时拉大纵向等级差距并抹平横向院校特色，须以干净排名与多方案分类法加以制衡
 > **纵向分层与横向趋同悖论及制度制衡** 揭示单一综合排名既扩大院校贫富差距与人才身价断层，又压低职业及教学型院校地位，论证通过透明规则、分学科交互排名与多方案分类法维护高教多元使命的政策路径。
->
-> > [!claim] [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]]
-> > **纵向等级扩大与横向特色抹平的制度制衡** 综合排名热衷于放大高校与国家间的纵向权力落差，同时遮蔽各校在办学目的和院校类型上的横向特色：当综合[[Research Universities|研究型大学]]成为通往声望的唯一标尺，职业教育和本科教学强项因缺乏对应榜单而被边缘化，高教体系面临滑向单一模式的趋同压力。在公共政策层面，各国政府应通过多边机制推动透明、独立、方法严谨的“干净排名”（clean rankings），落实《[[Berlin Principles on Ranking of Higher Education Institutions|柏林原则]]》，推广如德国 [[Correlated and Hierarchical Effects Model|CHE]] 大学排名一般的分学科交互查询模式，并引入欧洲多方案院校分类法与 2005 年[[Carnegie Classification of Institutions of Higher Education|卡内基分类]]平行框架，让排名服务于大学的多元使命。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
+
+> [!claim] [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]]
+> **纵向等级扩大与横向特色抹平的制度制衡** 综合排名热衷于放大高校与国家间的纵向权力落差，同时遮蔽各校在办学目的和院校类型上的横向特色：当综合[[Research Universities|研究型大学]]成为通往声望的唯一标尺，职业教育和本科教学强项因缺乏对应榜单而被边缘化，高教体系面临滑向单一模式的趋同压力。在公共政策层面，各国政府应通过多边机制推动透明、独立、方法严谨的“干净排名”（clean rankings），落实《[[Berlin Principles on Ranking of Higher Education Institutions|柏林原则]]》，推广如德国 [[Correlated and Hierarchical Effects Model|CHE]] 大学排名一般的分学科交互查询模式，并引入欧洲多方案院校分类法与 2005 年[[Carnegie Classification of Institutions of Higher Education|卡内基分类]]平行框架，让排名服务于大学的多元使命。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
 
 ---
 
@@ -256,7 +256,7 @@ updated: 2026-12-22
 > **中观话语互动与批评收编机制** 在宏观新自由主义趋势之外，探讨排名编制机构与学界批评者的公共对话如何将质疑转化为持续改进与合法化的资源。
 
 > [!claim] [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]]
-> **双重回应与方法论批评的制度化收编** 面向关于不平等、机会主义与学术他律的负效应批评及聚焦[[Commensuration|通约]]、透明度和信效度的方法论批评，排名机构一方面以轻描淡写和必然性修辞开展防御性回应，另一方面以需求宣称、科学胜任力展示与年度迭代时间化展开自信式回应。更关键的是，排名机构在联合出版物、[[International Rankings Expert Group|IREG]] 会议与社交媒体中主动邀约学界参与指标改良，使具有建设性取向的方法论批评者因自身主体位置成为排名制度化的非自愿共谋，由此构筑起大学排名的[[Discursive Resilience|话语韧性]]。[[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]
+> **双重回应与方法论批评的制度化收编** 面向关于不平等、机会主义与学术他律的负效应批评及聚焦[[Commensuration|通约]]、透明度和信效度的方法论批评，排名机构一方面以轻描淡写和必然性修辞开展防御性回应，另一方面以需求宣称、科学胜任力展示与年度迭代时间化展开自信式回应。更关键的是，排名机构在联合出版物、[[International Rankings Expert Group|国际排名专家组]]（International Rankings Expert Group, IREG）华沙会议、美国院校研究协会（Association for Institutional Research, AIR）年会以及 Twitter 公开对话中主动邀约学界参与指标改良，并将根本伦理质疑阻隔在正式议程之外，使具有建设性取向的方法论批评者因自身主体位置成为排名制度化的非自愿共谋，由此构筑起大学排名的[[Discursive Resilience|话语韧性]]。[[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]
 
 ---
 
@@ -281,6 +281,7 @@ updated: 2026-12-22
 > - **2000 年代 — 跨国排行榜治理与排名焦虑的政治学批判** 里兹维与林加德等政策社会学家揭示，跨国绩效排行榜（league tables）已成为超国家教育治理的远程操控机制，引发主权国家与大学普遍的排名焦虑，将关于教育根本目的的公共讨论[[Alienation|异化]]为追求榜单排位的技术合规算计。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448)]]
 > - **2010 年代至今 — 全球扩散与南欧等外围国家的制度性脱节** 全球 84% 以上的[[Research Universities|研究型大学]]建立专门机构跟踪排名并指导战略资源分配（Hazelkorn, 2015）。[[José Luis García Garrido|何塞·路易斯·加西亚·加里多]]（[[José Luis García Garrido]]）揭示，在南欧西班牙，即便高校全面对标[[Bologna Process|博洛尼亚进程]]的学制改革修辞，在 ARWU 和 THE 榜单前列依然彻底缺席；同时西班牙作为[[EU|欧盟]][[Erasmus Programme|伊拉斯谟计划]]最大[[Study Abroad|留学]]生输入国，其[[Student Mobility|学生流动]]吸引力主要依赖气候、语言与生活成本，与全球排名的科研声誉呈现彻底的动机与指标脱节（[[Argument_Garcia_Garrido_2009_SpainEU|García Garrido, 2009, pp. 332–333]]）。
 > - **2019 年至今 — [[UN Sustainable Development Goals|联合国可持续发展目标]]影响力排名的衍生** THE 推出基于联合国[[UN Sustainable Development Goals|可持续发展目标]]（SDGs）的大学影响力排名，试图将评价维度从传统科学卓越拓展至社会正义、气候行动与性别平等，反映出全球排名逻辑对公共责任议题的回应与再吸收（[[Argument_Zapp_2022_Springer|Zapp, 2022, p. 147]]）。
+> - **2023 年 — 话语韧性框架与批评者收编机制** [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] 从中观双向话语互动切入，系统区分负效应与方法论两类批评及防御与自信双重回应，揭示排名机构如何通过合编文集、IREG 与 AIR 等行业会议以及社交媒体对话，把学界方法论批评者收编为维系排名扩张的非自愿共谋。
 
 ---
 

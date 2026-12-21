@@ -95,7 +95,7 @@ related_theories:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -202,7 +202,7 @@ updated: 2026-12-21
 > - **2006–2009 — 跨国教育治理与大规模评估应用** Lawn（2006）、[[Argument_Grek_2009_JEdPolicy|Grek (2009)]] 与 [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]] 将通约理论引入[[International Large-Scale Assessments|国际大规模评估]]研究，揭示 [[PISA]] 如何通过数量通约在欧洲与全球制造可比等值空间。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 25)]]; [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448)]]
 > - **2014 — 德国传统教化体制面临人力资本通用通约的混杂危机** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示经合组织 PISA 规制如何将通用人力资本通约指标强加于德国分流体制与洪堡教化传统，在追求短期跨国可比排位的过程中引发[[McDonaldization of Curriculum|课程麦当劳化]]与[[Credential Inflation|文凭通胀]]危机。
 > - **2019 — 数字化监测与次国家治理微观机制深化** [[Argument_Hartong_Forschler_2019_BDS|Hartong and Förschler (2019)]] 通过美德州级教育数据监测系统实证，深入剖析脱域化公分母、统计同伴组与微观做数据博弈。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, pp. 3–7)]]
-> - **2023 — 大学排名通约批评的话语吸收** [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] 指出，针对大学排名将复杂教学与科研现实通约为单一综合分数的批评构成方法论质疑的核心维度，而此类建设性技术批评在公共互动中易被排名机构吸纳为推动指标迭代与维系[[Discursive Resilience|话语韧性]]的资源。
+> - **2023 — 大学排名通约批评的话语吸收** [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] 指出，针对大学排名将教学质量与科研表现通约为单一综合分数的批评（援引 Espeland & Stevens, 1998；Gadd, 2020；Schmoch, 2015）构成方法论质疑的核心维度，而此类建设性技术批评在公共互动中易被排名机构吸纳为推动年度指标迭代与维系[[Discursive Resilience|话语韧性]]的资源。
 > - **2024 — 高等教育质保元标准与跨国资质通约深化** 索蒂里亚·格雷克与伊恩·拉塞尔（[[Argument_Grek_2024_EERJ|Grek & Russell, 2024]]）拓展通约分析至质保基础设施，揭示 ESG 元标准与 DEQAR 数据库如何将各国异质质量体系通约为可互操作的数据记录，支撑全欧学历互认。
 > - **2026 — [[Learning Crisis|全球学习危机]]话语中的量化及格线通约批判** [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] 批判国际组织将复杂育人实践强行通约为小学低年级[[Foundational Literacy and Numeracy|基础读写算]]及格率（如学习贫困指标），指出这种技术通约抹杀了全球南方的语言情境与本土口述[[Epistemology|认识论]]传统。（pp. 675–676）
 
@@ -256,7 +256,7 @@ updated: 2026-12-21
 > | [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy\|Rizvi and Lingard (2009, pp. 446–448)]] | 经合组织（OECD）跨国教育政策演进史与 PISA 技术框架 | 制度史[[Document\|文献]]考证与[[Critical Discourse Analysis\|批判话语分析]] | 跨国通约标尺建构与构念效度权衡 | 依托 [[Item Response Theory\|IRT]] 与 Rasch 模型构建均值 500、标准差 100 的无国界标尺；信度优先压倒本土构念效度 | — | 揭示跨国通约在方法论上剔除本土高阶试题并制造远处掌舵空间的机制 |
 > | [[Argument_Grek_2009_JEdPolicy\|Grek (2009, pp. 25, 32)]] | 经合组织教育局 PISA 预算及[[EU\|欧盟]]指标对 OECD 数据的采信 | 跨国治理机构政策档案与深度[[Elite Interview\|关键知情人访谈]] | 跨国通约标尺研发成本；欧盟指标依赖率 | PISA 占经合组织教育局年度预算约 30%；欧盟[[Lisbon Strategy\|里斯本战略]]指标报告中 50%–60% 数据来自 OECD（[[UOE Data Collection\|UOE]] 占 60%） | — | 实证说明维持跨国通约标尺与等值空间需要高昂的跨国财政支撑与机构共生 |
 > | [[Argument_Hartong_Forschler_2019_BDS\|Hartong and Förschler (2019, pp. 4–8)]] | 德国汉堡市（社会指数）与美国马萨诸塞州（RADAR/DART）学校监测 | 跨国[[Comparative Case Study\|比较案例研究]]与半结构化[[Expert Interview\|专家访谈]]（16 场 / 20 位官员） | 算法通约匹配机制；统计同伴组对标行为 | 汉堡将生源失业与贫困折算为 1–6 级社会指数；马萨诸塞州算法自动匹配全州特征最相似的 10 所统计双胞胎学校 | — | 实证揭示次国家治理中通约机制如何建立形式公平对标并诱发基层博弈 |
-| [[Argument_Munch_2014_TCR\|Münch (2014, pp. 2–5, 10–15)]] | 德国中等教育三轨分流体制与文法高中（Gymnasien）改革 | 制度社会学与批判政策分析 | 通用人力资本量化通约指标与三轨分流、文法高中教化传统张力 | 揭示跨国通约指标迫使各州推行 G8 缩水改革与标准化测评，导致文法高中名义通过率上升伴随学术后劲不足 | 德国全国及州级中等教育体制全样考察 | 实证揭示跨国人力资本通约指标强行嵌入本土教化体制后产生的[[Institutional Hybridity\|制度混杂]]与文凭贬值后果 |
+> | [[Argument_Munch_2014_TCR\|Münch (2014, pp. 2–5, 10–15)]] | 德国中等教育三轨分流体制与文法高中（Gymnasien）改革 | 制度社会学与批判政策分析 | 通用人力资本量化通约指标与三轨分流、文法高中教化传统张力 | 揭示跨国通约指标迫使各州推行 G8 缩水改革与标准化测评，导致文法高中名义通过率上升伴随学术后劲不足 | 德国全国及州级中等教育体制全样考察 | 实证揭示跨国人力资本通约指标强行嵌入本土教化体制后产生的[[Institutional Hybridity\|制度混杂]]与文凭贬值后果 |
 
 ---
 
@@ -282,4 +282,4 @@ updated: 2026-12-21
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 阐释欧洲高等教育区如何依托 ESG 元标准与 DEQAR 数据库构建通约公分母，将各国异质质保体制转化为全欧可比与自动互认的等值空间。
 > - [[Argument_Zhang_Zhao_2026_EDR|张娟, 赵祥辉 (2026)]] — 提出跨学科教育经历遵循方法可迁移与知识可通约规律，指出数理与实验硬核工具的通约性是促成近缘学科交叉创新的必要基础。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 批判国际组织全球学习危机话语对小学低年级基础读写算及格线的普世通约，揭示技术化通约对全球南方语言生态与本土认识论传统的抹杀（pp. 675–676）。
-- [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 将针对单一综合分数的通约简化质疑界定为大学排名方法论批评的核心维度，并揭示此类批评如何在公共对话中被排名机构收编。
+> - [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 将针对单一综合分数的通约简化质疑界定为大学排名方法论批评的核心维度，并揭示此类批评如何在公共对话中被排名机构收编。

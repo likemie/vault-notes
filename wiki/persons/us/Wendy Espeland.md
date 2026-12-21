@@ -62,15 +62,15 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-15
+updated: 2026-12-22
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代社会学家，西北大学社会学系荣休教授；知识社会学、法律社会学与量化社会学（Sociology of Quantification）代表人物。
-> - **核心角色** 现代指标社会学与[[Commensuration\|通约化]]理论的奠基者；系统揭示量化度量如何主动重构社会组织、诱发制度焦虑，并在不确定与争议性政策情境中被政客用作构筑[[Façade of Rationality\|理性表象]]的叙事工具。
-> - **代表贡献** 提出通约化理论（Commensuration）与反应性机制（Reactivity）；撰写指标社会学奠基著作《焦虑的引擎：学术排名、声誉与问责》（*Engines of Anxiety*）；提出数字激发叙事理论（Narrating Numbers）。
+> - **核心角色** 现代指标社会学与[[Commensuration\|通约化]]理论的开创者；系统揭示量化度量如何主动重构社会组织、诱发制度焦虑，并在不确定与争议性政策情境中被政客用作构筑[[Façade of Rationality\|理性表象]]的叙事工具。
+> - **代表贡献** 提出通约化理论（Commensuration）与反应性机制（Reactivity）；撰写指标社会学代表著作《焦虑的引擎：学术排名、声誉与问责》（*Engines of Anxiety*）；提出数字激发叙事理论（Narrating Numbers）。
 
 > [!citation-card] 数字激发叙事与指标故事诠释
 > 决策者之所以热衷于数字，是因为数字能够‘激发叙事’，进而赋予他们阐释数字的自由，即从自身的政治视角讲述‘这些指标究竟意味着什么的故事’。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
@@ -93,7 +93,7 @@ updated: 2026-12-15
 >   - **代表著作** *The Struggle for Water: Politics, Rationality, and Identity in the American Southwest* (1998); *Commensuration as a Social Process* (1998, with M. L. Stevens)。转引自 [[Argument_Thompson_2022_Promising_Student\|(Thompson et al., 2022, p. 225)]]
 >   - **关键概念／方法** 通约化（Commensuration）、制度理性、质性[[Case Study\|案例研究]]。
 >   - **阶段转向** 突破传统经济学将度量视作中立信息收集工具的[[Positivism\|实证主义]]假定，开辟将度量本身视为社会互动与权力建构过程的社会学视阈。
-> - **2000–2010年代 — 排名、问责制与反应性动力学** 转向高等教育与专业领域的定量问责制，追踪法学院 rankings 对院系招生、预算分配、教学实践与学生心理的深度规训。
+> - **2000–2010年代 — 排名、问责制与反应性动力学** 转向高等教育与专业领域的定量问责制，追踪法学院排名对院系招生、预算分配、教学实践与学生心理的深度规训。
 >   - **代表著作** *Rankings and Reactivity: How Public Measures Recreate Social Worlds* (2007, with M. Sauder); *Engines of Anxiety: Academic Rankings, Reputation, and Accountability* (2016)。转引自 [[Argument_Schulze-Cleven_2017_HE\|(Schulze-Cleven et al., 2017, p. 797)]]
 >   - **关键概念／方法** 反应性（Reactivity）、自证预言（Self-Fulfilling Prophecy）、硬指标焦虑。
 >   - **阶段转向** 从静态的指标设计批判，深化为对指标发布后行动者动态反思、逆向博弈与组织行为[[Alienation|异化]]的循环反馈机制解剖。
@@ -104,23 +104,26 @@ updated: 2026-12-15
 
 ---
 
-> [!claim] 核心思想
-> 量化是一项深刻重塑社会关系的干预技术。数字指标通过[[Commensuration\|通约化]]机制强行剔除情境细节与质性争议，使数字作为客观普适的“[[Façade of Rationality\|理性表象]]”[[Scaffolding\|脚手架]]；与此同时，数字的抽象性并未消除政治，反而激发了具有高度弹性的意识形态叙事，并诱发全系统的反应性焦虑与行为异化。
-
-> [!citation-card] 通约化作为抹除质性差异的社会过程
-> 通约化是将不[[Homophily|同质性]]的差异转化为跨越通用度量的数量差异的过程。通约化通过建立统一的价值关系，消解了原有的质性独特性与道德复杂性，为组织决策提供了去政治化与去语境化的计算外表。转引自 [[Argument_Thompson_2022_Promising_Student\|(Thompson et al., 2022, p. 225)]]
+> [!person-thesis] 主张一｜量化指标通过通约化抹除质性差异并充当理性表象的政治脚手架
+> 量化是一项深刻重塑社会关系的干预技术。数字指标通过[[Commensuration\|通约化]]机制强行剔除情境细节与质性争议，使数字呈现为客观普适的[[Façade of Rationality\|理性表象]][[Scaffolding\|脚手架]]；与此同时，数字的抽象性并未消除政治，反而为政策阐释与意识形态叙事保留了广阔空间。[[Argument_Thompson_2022_Promising_Student\|(Thompson et al., 2022, p. 225)]]; [[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
 >
-> *Commensuration is the transformation of different qualities into a common metric. It establishes relations between things that are fundamentally different by simplifying information and discarding the contextual nuances.*
+> > [!thesis-quote] 通约化作为抹除质性差异的社会过程（Thompson et al., 2022 转述）
+> > 通约化是将不[[Homophily|同质性]]的差异转化为跨越通用度量的数量差异的过程。通约化通过建立统一的价值关系，消解了原有的质性独特性与道德复杂性，为组织决策提供了去政治化与去语境化的计算外表。转引自 [[Argument_Thompson_2022_Promising_Student\|(Thompson et al., 2022, p. 225)]]
+> >
+> > *Commensuration is the transformation of different qualities into a common metric. It establishes relations between things that are fundamentally different by simplifying information and discarding the contextual nuances.*
 
-> [!citation-card] 排名的反应性机制与社会世界的再造
-> 公共测量会[[Reflexivity\|反身性]]地再造社会世界。当人们知晓自己被衡量并根据指标受到奖惩时，他们会主动改变自身的认知与行动，从而使测量指标反客为主地塑造其本意仅是去测量的制度现实。转引自 [[Argument_Schulze-Cleven_2017_HE\|(Schulze-Cleven et al., 2017, p. 797)]]
+> [!person-thesis] 主张二｜公共排名通过反应性机制反身性地再造社会世界
+> 公共测量一旦与评价、声誉和奖惩挂钩，其作用便超出被动记录既有质量，会触发全系统的反应性焦虑与行为异化，驱使组织与个体按指标规则重新调整认知、资源分配与日常实践。[[Argument_Schulze-Cleven_2017_HE\|(Schulze-Cleven et al., 2017, p. 797)]]
 >
-> *Reactivity refers to the idea that people change their behavior in reaction to being evaluated, observed, or measured. Public measures do not merely register qualities; they actively recreate social worlds.*
+> > [!thesis-quote] 排名的反应性机制与社会世界的再造（Schulze-Cleven et al., 2017 转述）
+> > 公共测量会[[Reflexivity\|反身性]]地再造社会世界。当人们知晓自己被衡量并根据指标受到奖惩时，他们会主动改变自身的认知与行动，从而使测量指标反客为主地塑造其本意仅是去测量的制度现实。转引自 [[Argument_Schulze-Cleven_2017_HE\|(Schulze-Cleven et al., 2017, p. 797)]]
+> >
+> > *Reactivity refers to the idea that people change their behavior in reaction to being evaluated, observed, or measured. Public measures do not merely register qualities; they actively recreate social worlds.*
 
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 极大地拓展了评价与[[Sociology of Valuation and Evaluation\|评估社会学]]（Sociology of Valuation and Evaluation）和科学知识社会学（SSK），与西奥多·波特（Theodore M. Porter）并列为当代量化社会学（Sociology of Quantification）的奠基学派。
+> - **理论路径** 极大地拓展了评价与[[Sociology of Valuation and Evaluation\|评估社会学]]（Sociology of Valuation and Evaluation）和科学知识社会学（SSK），与西奥多·波特（Theodore M. Porter）并列为当代量化社会学（Sociology of Quantification）的代表学派。
 > - **方法路径** 倡导将定量度量指标本身作为质性社会学与制度[[Ethnography\|民族志]]的研究对象，开创了剖析排名算法、指标编制逻辑与行政填表行为的[[Reflexivity\|反身性]]研究方法。
 > - **政策路径** 深刻影响全球教育政策学、比较教育学与公共管理学界；其理论被广泛运用于解构 [[PISA]] 跨国排名、大学世界排名（THE, [[Quacquarelli Symonds|QS]]）以及国际组织[[Evidence-Based Policy-Making|循证决策]]中的数字修辞。
 > - **跨国／跨领域传播** 思想跨越高等教育、医疗政策、环境治理与法律经济学，成为全球批判数据主义（Critical Data Studies）与算法问责研究的核心理论资源。
@@ -133,7 +136,7 @@ updated: 2026-12-15
 ---
 
 > [!person-network] 关系网络
-> - **师承／合作学者** Michael Sauder — 长期学术合作伙伴，共同完成关于大学排名的反应性奠基研究与《焦虑的引擎》。
+> - **师承／合作学者** Michael Sauder — 长期学术合作伙伴，共同完成关于大学排名的反应性开创研究与《焦虑的引擎》。
 > - **师承／合作学者** Theodore M. Porter — 同为[[Quantitative Research\|量化研究]]领域的思想先驱与对话同道，共享对数字客观性作为政治信任防御机制的洞见。
 > - **理论对话者** [[Gita Steiner-Khamsi]] — 在比较教育治理与[[Policy Brokerage\|政策中介]]研究中吸收其“指标叙事”[[Construct\|构念]]，发展出“[[Façade of Rationality\|理性表象]]”批判[[Analytic Framework\|分析框架]]。
 
@@ -163,6 +166,6 @@ updated: 2026-12-15
 > |:-----|:-----|:-----|
 > | [[Façade of Rationality]] | 概念 | 核心[[Construct\|构念]]贡献者，阐明数字如何作为政策行动的理性表象[[Scaffolding\|脚手架]]，在抹除情境的同时激发叙事。 |
 > | [[Governing by Numbers]] | 概念 | 理论基石，系统阐明[[Commensuration\|通约化]]与反应性作为数字治理底层社会学机制的运转逻辑。 |
-> | [[Sociology of Valuation and Evaluation]] | 概念 | 奠基学者，开创了关于高校学术排名、声誉焦虑与组织[[Disciplina and Doctrina\|规训]]的评价社会学[[Paradigm\|范式]]。 |
+> | [[Sociology of Valuation and Evaluation]] | 概念 | 开创学者，开创了关于高校学术排名、声誉焦虑与组织[[Disciplina and Doctrina\|规训]]的评价社会学[[Paradigm\|范式]]。 |
 > | [[Digital Self]] | 概念 | 理论透镜提供者，批判了统计度量作为客观反映个体本质特权通道的[[Positivism\|实证主义]]假定。 |
 > | Northwestern University | 组织 | 长期执教并领导社会学与组织研究的重要学术重镇。 |

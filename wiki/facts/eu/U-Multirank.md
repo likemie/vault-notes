@@ -66,6 +66,15 @@ updated: 2026-12-22
 
 ---
 
+> [!debates] 核心争议
+>
+> > [!axis] 社交媒体公开对话与数据质量回应
+> > U-Multirank 作为第二梯队多维比较系统，在社交媒体面对数据质量质疑时采取开放回应并导流至方法说明的策略。
+> >
+> > - **2015 年与 EUA 代表 Twitter 交锋** 欧洲大学协会（European University Association, EUA）代表 Thomas Jørgensen 转发博客质疑其调查质量后，U-Multirank 官号先回应高校看重的指标均已涵盖，在面对数据质量追问时随即回复严格数据核验流程并附上方法说明文件链接，将质疑转化为方法宣传契机 [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]。
+
+---
+
 > [!entry-map] 相关条目网络
 >
 > | 条目 | 类型 | 关系 |
@@ -80,3 +89,4 @@ updated: 2026-12-22
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 肯定 U-Multirank 在覆盖全面性、用户定制化与消除零和联赛表方面的制度创新，同时批评其全部依赖调查数据所导致的客观性与透明度缺陷。
+> - [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 记录 2015 年 U-Multirank 官号与 EUA 代表在 Twitter 围绕数据质量展开公开对话、引导跳转方法说明的话语韧性案例。

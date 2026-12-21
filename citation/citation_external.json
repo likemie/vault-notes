@@ -927,6 +927,8 @@
     "Alves, 2008": "Alves, 2008",
     "Alvesson & Sandberg (2011)": "Alvesson & Sandberg, 2011",
     "Alvesson & Sandberg, 2011": "Alvesson & Sandberg, 2011",
+    "Alvin Sanoff (1998)": "Alvin Sanoff, 1998",
+    "Alvin Sanoff, 1998": "Alvin Sanoff, 1998",
     "Alvin Weinberg (1961)": "Alvin Weinberg, 1961",
     "Alvin Weinberg (1967)": "Alvin Weinberg, 1967",
     "Alvin Weinberg, 1961": "Alvin Weinberg, 1961",
@@ -42974,6 +42976,21 @@
       ],
       "title": ""
     },
+    "Alvin Sanoff, 1998": {
+      "aliases": [
+        "Alvin Sanoff, 1998",
+        "Alvin Sanoff (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Alvin Sanoff, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/US News and World Report.md"
+      ],
+      "title": ""
+    },
     "Alvin Weinberg, 1961": {
       "aliases": [
         "Alvin Weinberg, 1961",
@@ -49757,7 +49774,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/concepts/research-methodology/Reflexivity.md"
       ],
       "title": "Knowing neoliberalism"
     },
@@ -64903,7 +64921,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/us/US News and World Report.md"
       ],
       "title": "Technical pitfalls in university rankings"
     },
@@ -65243,6 +65262,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
         "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md",
+        "wiki/concepts/research-methodology/Reflexivity.md",
         "wiki/concepts/sociology-of-education/Champ.md",
         "wiki/concepts/sociology-of-education/Habitus Transformation.md",
         "wiki/concepts/sociology-of-education/Sense of the Game.md"
@@ -69331,7 +69351,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/us/US News and World Report.md"
       ],
       "title": "Why college rankings are a joke"
     },
@@ -72130,7 +72151,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/us/US News and World Report.md"
       ],
       "title": "U.S. News disclosing less due to gaming"
     },
@@ -96231,7 +96253,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/us/US News and World Report.md"
       ],
       "title": "Where the rankers meet the ranked. An annual conference illustrates college rankings’ enduring dominance"
     },
@@ -117035,7 +117058,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/concepts/sociology-of-education/Commensuration.md"
       ],
       "title": "University rankings need a rethink"
     },
@@ -164568,7 +164592,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/concepts/research-methodology/Reflexivity.md"
       ],
       "title": "On sociological reflexivity"
     },
@@ -197171,7 +197196,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/us/US News and World Report.md"
       ],
       "title": "How U.S. News calculated the 2022 Best Colleges Rankings"
     },
@@ -240171,7 +240197,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/concepts/sociology-of-education/Commensuration.md"
       ],
       "title": "The informative value of international university rankings: Some methodological remarks"
     },
@@ -279315,7 +279342,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/us/US News and World Report.md"
       ],
       "title": "How U.S. News College Rankings promote economic inequality on campus"
     },
