@@ -43,13 +43,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
+                "file": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Argument_Marginson_2007_JSIE"
+              "title": "08 卡西尔，卢卡奇"
             }
           }
         ],
@@ -272,6 +272,9 @@
   },
   "active": "e3cc6339875f81f0",
   "lastOpenFiles": [
+    "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-010/result.json",
+    "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
+    "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-009/result.json",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-008/result.json",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-007/result.json",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-006/result.json",
@@ -293,9 +296,7 @@
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-003/result.json",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-002/result.json",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-001/result.json",
-    "output/related-updates/Argument_Marginson_2014_EJE-16ce1a9c/batch-010/result.json",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-012/prompt.md",
-    "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-012/batch-result.schema.json",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-011/prompt.md",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-010/prompt.md",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-009/prompt.md",
@@ -307,7 +308,6 @@
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-003/prompt.md",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-002/prompt.md",
     "output/related-updates/Argument_Marginson_2007_JSIE-31874b94/batch-001/prompt.md",
-    "output/related-updates/Argument_Marginson_2014_EJE-16ce1a9c/batch-010/prompt.md",
     "sources/Jöns_Hoyler_2013_Geoforum/figures/Jöns_Hoyler_2013_Geoforum_Fig4_International_Students_2009.jpg",
     "sources/Jöns_Hoyler_2013_Geoforum/figures/Jöns_Hoyler_2013_Geoforum_Fig3_WoS_vs_HighlyCited_2009.jpg",
     "sources/Jöns_Hoyler_2013_Geoforum/figures/Jöns_Hoyler_2013_Geoforum_Fig2_Top500_Locations_2009.jpg",

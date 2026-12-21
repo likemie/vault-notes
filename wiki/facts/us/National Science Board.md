@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -43,6 +43,7 @@ related_persons:
 related_facts:
   - "[[National Science Foundation]]"
   - "[[Science, The Endless Frontier 1945]]"
+  - "[[Chinese National Laboratories]]"
   - "[[CHIPS and Science Act]]"
   - "[[OECD]]"
   - "[[Directorate for Technology, Innovation and Partnerships]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-12-21
 ---
 
 > [!actor-grid] 组织治理架构
-> - **委员会成员（Board Members）** 由 24 名由美国总统任命、经参议院确认的杰出领袖组成（任期 6 年，涵盖顶尖[[Grandes Ecoles|大学校]]长、诺贝尔奖得主、国家实验室主管与跨国科技企业资深高管）。
+> - **委员会成员（Board Members）** 由 24 名由美国总统任命、经参议院确认的杰出领袖组成（任期 6 年，涵盖顶尖[[Grandes Ecoles|大学校]]长、诺贝尔奖得主、[[Chinese National Laboratories|国家实验室]]主管与跨国科技企业资深高管）。
 > - **[[National Science Foundation|NSF]] 主任（NSF Director）** 作为第 25 位当然成员（Ex-officio Member）参与理事会日常审议与政策协调。
 > - **常设监督与战略委员会** 包括战略委员会（Committee on Strategy）、国家科学与工程政策委员会（SEP）、外部利益相关者参与委员会（AIE）及重大研究设施监督委员会。
 > - **专业科学政策顾问团队与国家统计中心协作** 深度指导国家科学与工程统计中心（NCSES）开展全美研发支出、学术发表与人力资源大样本普查。
@@ -88,7 +89,7 @@ updated: 2026-12-21
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
-> - **《科学与工程指标》（Science and Engineering Indicators, SEI）双年度国家报告** 全球最权威的科技发展与工程劳动力大样本指标体系，涵盖全球 R&D 支出、顶尖论文产出、专利授权、高技术制造与 [[STEM Education|STEM]] 教育全链条数据。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 236–237)]]
+> - **《科学与工程指标》（Science and Engineering Indicators, SEI）双年度国家报告** 全球最权威的科技发展与工程劳动力大样本指标体系，涵盖全球 R&D 支出、顶尖期刊文章产出、专利授权、高技术制造与 [[STEM Education|STEM]] 教育全链条数据。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 236–237)]]
 > - **国家战略愿景蓝图（如《Vision 2030》）** 为未来十年美国科学与工程体系设定核心优先行动框架，强调科研成果转化加速、包容性人才培养与跨界公私协作。
 > - **国家科学奖章与[[Vannevar Bush|万尼瓦尔·布什]]奖（Vannevar Bush Award）** 每年评选并颁发美国科学界最高终身成就荣誉，表彰对公共福利和国家科技事业做出卓越贡献的科学家与战略家。
 > - **政策立场白皮书与国会行动通告** 针对关键矿物、微电子供应链、学术[[Research Security|研究安全]]与[[Open Science|开放科学]]发表权威指导准则。
@@ -106,7 +107,7 @@ updated: 2026-12-21
 > - **战略性推动《[[CHIPS and Science Act|芯片法案]]》落地与 [[Directorate for Technology, Innovation and Partnerships|TIP]] 理事会创设** 长期呼吁打破基础科研与[[Research Translation|技术转化]]隔阂，为 2022 年《芯片与科学法案》授权设立 TIP 理事会 与推进公私合作奠定了核心思想共识。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 237–238)]]
 
 > [!finding-cards] 2024 年报告揭示的宏观实证转折与危机
-> - **中美科技竞争历史性拐点** 实证记录中国在理工科（S&E）论文发表总量（2017 年实现超越）、Top 1% 全球最高被引顶级论文占比、专利申请总量、知识与技术密集型（KTI）制造业产出以及理工科毕业生学位授予量等多个核心维度上全面超越或迫近美国。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 236–237)]]
+> - **中美科技竞争历史性拐点** 实证记录中国在理工科（S&E）期刊文章发表总量（2017 年实现超越）、Top 1% 全球最高被引文章占比、专利申请总量、知识与技术密集型（KTI）制造业产出以及理工科毕业生学位授予量等多个核心维度上全面超越或迫近美国。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 236–237)]]
 > - **美国本土高层次科技人才结构脆弱性** 揭示全美理工科研究生与博士后研究人员中约 **50% 为非美国公民**，硕士与博士在读生中约 **30% 持临时签证**，女性与少数族裔在科技劳动力中持续处于代表性不足状态。
 > - **国家基础科研出资结构质变** 揭示自 2011 年以来，联邦公共财政在全美基础研究资助中的占比从 **65% 骤降至 40%**，而私营产业界资助份额从 **20% 攀升至 35%**，凸显出国家基础科学战略对私营企业[[University-Industry Collaboration|产学合作]]的高度依赖。
 
@@ -137,8 +138,8 @@ updated: 2026-12-21
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[National Science Foundation]] | Fact (Organization) | NSB 担任最高决策与监督理事会的联邦母体机构。 |
-> | [[Science, The Endless Frontier 1945]] | Policy | 奠定战后设立 NSB 并确立科学家同行自治资助机制的奠基性报告。 |
-> | [[Vannevar Bush]] | Person | 构想并推动建立 NSF 与 NSB 治理架构的美国国家科技政策奠基人。 |
+> | [[Science, The Endless Frontier 1945]] | Policy | 奠定战后设立 NSB 并确立科学家同行自治资助机制的开创性报告。 |
+> | [[Vannevar Bush]] | Person | 构想并推动建立 NSF 与 NSB 治理架构的美国国家科技政策开创者。 |
 > | [[CHIPS and Science Act]] | Fact (Policy) | 依据 NSB 历年宏观实证指标数据推动制定的美国当代重大科技复兴法案。 |
 > | [[Directorate for Technology, Innovation and Partnerships]] | Fact (Organization) | 依据法案在 NSF 内部创设、由 NSB 监督设立的[[Research Translation\|技术转化]]业务理事会。 |
 > | [[Public-Private Partnership\|Public-Private Partnership in Research]] | Concept | NSB 倡导在全美范围内广泛推广以加速研究转化的核心机制工具。 |

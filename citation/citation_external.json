@@ -952,7 +952,9 @@
     "Amano et al. (2023)": "Amano et al., 2023",
     "Amano et al., 2023": "Amano et al., 2023",
     "Amaral (2008)": "Amaral, 2008",
+    "Amaral et al. (2003)": "Amaral et al., 2003",
     "Amaral et al. (2019)": "Amaral et al., 2019",
+    "Amaral et al., 2003": "Amaral et al., 2003",
     "Amaral et al., 2019": "Amaral et al., 2019",
     "Amaral, 2008": "Amaral, 2008",
     "Amato & Gilbreth (1999)": "Amato & Gilbreth, 1999",
@@ -2010,6 +2012,8 @@
     "Bakosh, 2015": "Bakosh, 2015",
     "Balch (2015)": "Balch, 2015",
     "Balch, 2015": "Balch, 2015",
+    "Baldridge (1971)": "Baldridge, 1971",
+    "Baldridge, 1971": "Baldridge, 1971",
     "Baldus (2001)": "Baldus, 2001",
     "Baldus, 2001": "Baldus, 2001",
     "Balduzzi et al. (2019)": "Balduzzi et al., 2019",
@@ -3423,6 +3427,8 @@
     "Blatchford, 2007": "Blatchford, 2007",
     "Blau & Duncan (1967)": "Blau & Duncan, 1967",
     "Blau & Duncan, 1967": "Blau & Duncan, 1967",
+    "Blau (1955)": "Blau, 1955",
+    "Blau, 1955": "Blau, 1955",
     "Blaug (1967)": "Blaug, 1967",
     "Blaug, 1967": "Blaug, 1967",
     "Blazar & Hogan (2018)": "Blazar & Hogan, 2018",
@@ -6099,6 +6105,7 @@
     "Clark (1983)": "Clark, 1983",
     "Clark (1985)": "Clark, 1985",
     "Clark (1990)": "Clark, 1990",
+    "Clark (1993)": "Clark, 1993",
     "Clark (1998)": "Clark, 1998",
     "Clark (2004)": "Clark, 2004",
     "Clark (2006)": "Clark, 2006",
@@ -6119,6 +6126,7 @@
     "Clark, 1983": "Clark, 1983",
     "Clark, 1985": "Clark, 1985",
     "Clark, 1990": "Clark, 1990",
+    "Clark, 1993": "Clark, 1993",
     "Clark, 1998": "Clark, 1998",
     "Clark, 2004": "Clark, 2004",
     "Clark, 2006": "Clark, 2006",
@@ -12749,6 +12757,8 @@
     "Hammersley, 2015": "Hammersley, 2015",
     "Hammerstein et al. (2021)": "Hammerstein et al., 2021",
     "Hammerstein et al., 2021": "Hammerstein et al., 2021",
+    "Hammond (2004)": "Hammond, 2004",
+    "Hammond, 2004": "Hammond, 2004",
     "Hammonds (2009)": "Hammonds, 2009",
     "Hammonds, 2009": "Hammonds, 2009",
     "Hammonds, 2009a": "Hammonds, 2009",
@@ -18123,6 +18133,8 @@
     "Lee & Bryk, 1989": "Lee & Bryk, 1989",
     "Lee & Burkam (2002)": "Lee & Burkam, 2002",
     "Lee & Burkam, 2002": "Lee & Burkam, 2002",
+    "Lee & Cantwell (2011)": "Lee & Cantwell, 2011",
+    "Lee & Cantwell, 2011": "Lee & Cantwell, 2011",
     "Lee & Card (2007)": "Lee & Card, 2007",
     "Lee & Card, 2007": "Lee & Card, 2007",
     "Lee & Chen (2009)": "Lee & Chen, 2009",
@@ -19464,9 +19476,11 @@
     "Maag Merki, 2003": "Maag Merki, 2003",
     "Maasen & Weingart (2005)": "Maasen & Weingart, 2005",
     "Maasen & Weingart, 2005": "Maasen & Weingart, 2005",
+    "Maassen (2003)": "Maassen, 2003",
     "Maassen (2017)": "Maassen, 2017",
     "Maassen et al. (2017)": "Maassen et al., 2017",
     "Maassen et al., 2017": "Maassen et al., 2017",
+    "Maassen, 2003": "Maassen, 2003",
     "Maassen, 2017": "Maassen, 2017",
     "Mabe & West (1982)": "Mabe & West, 1982",
     "Mabe & West, 1982": "Mabe & West, 1982",
@@ -20403,6 +20417,8 @@
     "McClay, 2006": "McClay, 2006",
     "McClelland (2014)": "McClelland, 2014",
     "McClelland, 2014": "McClelland, 2014",
+    "McClendon (2003)": "McClendon, 2003",
+    "McClendon, 2003": "McClendon, 2003",
     "McClure et al. (2004)": "McClure et al., 2004",
     "McClure et al., 2004": "McClure et al., 2004",
     "McComas (1998)": "McComas, 1998",
@@ -23187,7 +23203,9 @@
     "Orben & Przybylski, 2020": "Orben & Przybylski, 2020",
     "Ordorika & Pusser (2007)": "Ordorika & Pusser, 2007",
     "Ordorika & Pusser, 2007": "Ordorika & Pusser, 2007",
+    "Ordorika (2003)": "Ordorika, 2003",
     "Ordorika (2009)": "Ordorika, 2009",
+    "Ordorika, 2003": "Ordorika, 2003",
     "Ordorika, 2009": "Ordorika, 2009",
     "Orhan (2019)": "Orhan, 2019",
     "Orhan (2022)": "Orhan, 2022",
@@ -23633,6 +23651,7 @@
     "Parsons (1967)": "Parsons, 1967",
     "Parsons (1991)": "Parsons, 1991",
     "Parsons (1992)": "Parsons, 1992",
+    "Parsons (1997)": "Parsons, 1997",
     "Parsons (2002)": "Parsons, 2002",
     "Parsons, 1947": "Parsons, 1947",
     "Parsons, 1951": "Parsons, 1951",
@@ -23640,6 +23659,7 @@
     "Parsons, 1967": "Parsons, 1967",
     "Parsons, 1991": "Parsons, 1991",
     "Parsons, 1992": "Parsons, 1992",
+    "Parsons, 1997": "Parsons, 1997",
     "Parsons, 2002": "Parsons, 2002",
     "Partanen (2015)": "Partanen, 2015",
     "Partanen (2019)": "Partanen, 2019",
@@ -24150,6 +24170,8 @@
     "Peña-López, 2016": "Peña-López, 2016",
     "Pečjak (2018)": "Pečjak, 2018",
     "Pečjak, 2018": "Pečjak, 2018",
+    "Pfeffer & Salancik (1978)": "Pfeffer & Salancik, 1978",
+    "Pfeffer & Salancik, 1978": "Pfeffer & Salancik, 1978",
     "Pflaum et al. (1980)": "Pflaum et al., 1980",
     "Pflaum et al., 1980": "Pflaum et al., 1980",
     "Pham et al. (2021)": "Pham et al., 2021",
@@ -24863,6 +24885,8 @@
     "Purwanto, 2022": "Purwanto, 2022",
     "Pusser & Turner (2004)": "Pusser & Turner, 2004",
     "Pusser & Turner, 2004": "Pusser & Turner, 2004",
+    "Pusser (2008)": "Pusser, 2008",
+    "Pusser, 2008": "Pusser, 2008",
     "Pustejovsky & Rodgers (2019)": "Pustejovsky & Rodgers, 2019",
     "Pustejovsky & Rodgers, 2019": "Pustejovsky & Rodgers, 2019",
     "Pustejovsky & Tipton (2022)": "Pustejovsky & Tipton, 2022",
@@ -25315,6 +25339,7 @@
     "Redline et al. (2002)": "Redline et al., 2002",
     "Redline et al., 2002": "Redline et al., 2002",
     "Reed (2001)": "Reed, 2001",
+    "Reed (2002)": "Reed, 2002",
     "Reed (2009)": "Reed, 2009",
     "Reed (2010)": "Reed, 2010",
     "Reed (2013)": "Reed, 2013",
@@ -25322,6 +25347,7 @@
     "Reed et al. (2016)": "Reed et al., 2016",
     "Reed et al., 2016": "Reed et al., 2016",
     "Reed, 2001": "Reed, 2001",
+    "Reed, 2002": "Reed, 2002",
     "Reed, 2009": "Reed, 2009",
     "Reed, 2010": "Reed, 2010",
     "Reed, 2013": "Reed, 2013",
@@ -25536,6 +25562,8 @@
     "Rhoades (2009)": "Rhoades, 2009",
     "Rhoades, 1998": "Rhoades, 1998",
     "Rhoades, 2009": "Rhoades, 2009",
+    "Rhoads & Torres (2006)": "Rhoads & Torres, 2006",
+    "Rhoads & Torres, 2006": "Rhoads & Torres, 2006",
     "Rhodes & Linnenluecke (2025)": "Rhodes & Linnenluecke, 2025",
     "Rhodes & Linnenluecke, 2025": "Rhodes & Linnenluecke, 2025",
     "Rhodes (1961)": "Rhodes, 1961",
@@ -26408,7 +26436,9 @@
     "Ruddock, 1981": "Ruddock, 1981",
     "Rudestam & Newton (2014)": "Rudestam & Newton, 2014",
     "Rudestam & Newton, 2014": "Rudestam & Newton, 2014",
+    "Rudolph (1965)": "Rudolph, 1965",
     "Rudolph (2021)": "Rudolph, 2021",
+    "Rudolph, 1965": "Rudolph, 1965",
     "Rudolph, 2021": "Rudolph, 2021",
     "Rudyak (2021)": "Rudyak, 2021",
     "Rudyak, 2021": "Rudyak, 2021",
@@ -28860,6 +28890,8 @@
     "Solomon (2018)": "Solomon, 2018",
     "Solomon, 2000": "Solomon, 2000",
     "Solomon, 2018": "Solomon, 2018",
+    "Solorzano (1998)": "Solorzano, 1998",
+    "Solorzano, 1998": "Solorzano, 1998",
     "Solow (1957)": "Solow, 1957",
     "Solow, 1957": "Solow, 1957",
     "Solís (2018)": "Solís, 2018",
@@ -30671,8 +30703,10 @@
     "Tierney & Farmer, 2002": "Tierney & Farmer, 2002",
     "Tierney (1992)": "Tierney, 1992",
     "Tierney (2005)": "Tierney, 2005",
+    "Tierney (2006)": "Tierney, 2006",
     "Tierney, 1992": "Tierney, 1992",
     "Tierney, 2005": "Tierney, 2005",
+    "Tierney, 2006": "Tierney, 2006",
     "Tighe & Schatschneider (2016)": "Tighe & Schatschneider, 2016",
     "Tighe & Schatschneider, 2016": "Tighe & Schatschneider, 2016",
     "Tijms (2018)": "Tijms, 2018",
@@ -42546,7 +42580,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Lenin and philosophy and other essays"
     },
     "Altinok et al., 2014": {
       "aliases": [
@@ -42954,6 +42988,21 @@
         "wiki/concepts/science-policy/Linguistic Injustice in Science.md"
       ],
       "title": ""
+    },
+    "Amaral et al., 2003": {
+      "aliases": [
+        "Amaral et al., 2003",
+        "Amaral et al. (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Amaral et al., 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "The rise of academic managerialism in Portugal"
     },
     "Amaral et al., 2019": {
       "aliases": [
@@ -47445,7 +47494,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "The declining \"equity\" of American higher education"
     },
     "Astin, 1984": {
       "aliases": [
@@ -49566,7 +49615,7 @@
         "wiki/persons/uk/Steven Lukes.md",
         "wiki/theories/political-economy-geopolitics/Lukes's Three-Dimensional Model of Power.md"
       ],
-      "title": ""
+      "title": "Power and poverty: Theory and practice"
     },
     "Back, 2005": {
       "aliases": [
@@ -50825,6 +50874,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Performance pay, test scores, and student learning objectives"
+    },
+    "Baldridge, 1971": {
+      "aliases": [
+        "Baldridge, 1971",
+        "Baldridge (1971)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Baldridge, 1971"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "Power and conflict in the university: Research in the sociology of complex organizations"
     },
     "Baldus, 2001": {
       "aliases": [
@@ -61446,6 +61510,21 @@
         "wiki/theories/sociology-of-education/Four Functions of Higher Education Framework.md"
       ],
       "title": ""
+    },
+    "Blau, 1955": {
+      "aliases": [
+        "Blau, 1955",
+        "Blau (1955)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Blau, 1955"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "The dynamics of bureaucracy"
     },
     "Blaug, 1967": {
       "aliases": [
@@ -75140,7 +75219,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "The state & political theory"
     },
     "Carnoy, 1985": {
       "aliases": [
@@ -77195,7 +77274,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Paradoxes of the competition state: The dynamics of political globalisation"
     },
     "Certeau, 1984": {
       "aliases": [
@@ -80922,7 +81001,7 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
         "wiki/concepts/educational-policy-reform/Educational Privatisation.md"
       ],
-      "title": ""
+      "title": "Politics, markets and America's schools"
     },
     "Chubb & Watermeyer, 2017": {
       "aliases": [
@@ -81441,6 +81520,21 @@
         "wiki/theories/educational-philosophy/Nietzsche's Aesthetics.md"
       ],
       "title": "Nietzsche on Truth and Philosophy"
+    },
+    "Clark, 1993": {
+      "aliases": [
+        "Clark, 1993",
+        "Clark (1993)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Clark, 1993"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "The problem of complexity in modern higher education"
     },
     "Clark, 1998": {
       "aliases": [
@@ -89488,7 +89582,7 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
         "wiki/theories/political-economy-geopolitics/Lukes's Three-Dimensional Model of Power.md"
       ],
-      "title": ""
+      "title": "Who governs? Democracy and power in an American city"
     },
     "Dahl, 1967": {
       "aliases": [
@@ -95173,6 +95267,7 @@
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Hartmann_2022_CorporateEducation.md",
         "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md",
         "wiki/arguments/journal-articles/Teachers College Record/Argument_Munch_2014_TCR.md",
         "wiki/concepts/educational-policy-reform/Policy Mobility.md",
@@ -98267,7 +98362,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Adoption of merit-based student programs: An event history analysis"
     },
     "Doyle, 2010": {
       "aliases": [
@@ -102268,7 +102363,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Tuition rising: Why college costs so much"
     },
     "Ehri et al., 2001a": {
       "aliases": [
@@ -108210,7 +108305,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Study praises Howard, other minority medical schools"
     },
     "Feather, 1989": {
       "aliases": [
@@ -112338,7 +112433,7 @@
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/sociology-of-education/Post-Fordism.md"
       ],
-      "title": ""
+      "title": "Discipline and punish: The birth of the prison"
     },
     "Foucault, 1978": {
       "aliases": [
@@ -121956,7 +122051,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Top med schools score poorly on social mission"
     },
     "Goldacre, 2013": {
       "aliases": [
@@ -124945,7 +125040,7 @@
         "wiki/theories/political-economy-geopolitics/Critical Geopolitics.md",
         "wiki/theories/political-economy-geopolitics/Hegemony.md"
       ],
-      "title": ""
+      "title": "Selections from the prison notebooks"
     },
     "Granacher, 2017": {
       "aliases": [
@@ -130705,6 +130800,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effects of COVID-19-Related School Closures on Student Achievement-A Systematic Review."
+    },
+    "Hammond, 2004": {
+      "aliases": [
+        "Hammond, 2004",
+        "Hammond (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hammond, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "Herding cats in the university hierarchies: Formal structure and policy choice in American research universities"
     },
     "Hammonds, 2009": {
       "aliases": [
@@ -155540,7 +155650,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Providing (contested) global public goods"
     },
     "Kaur, 2023": {
       "aliases": [
@@ -159719,7 +159829,7 @@
         "wiki/concepts/educational-policy-reform/Knowledge Mediation.md",
         "wiki/theories/educational-policy-reform/Subgovernment Theory.md"
       ],
-      "title": ""
+      "title": "Agendas, alternatives, and public policies"
     },
     "Kingston & Nash, 2011a": {
       "aliases": [
@@ -159926,7 +160036,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Shakespeare, Einstein and the bottom line"
     },
     "Kirp, 2004": {
       "aliases": [
@@ -166683,6 +166793,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
         "wiki/concepts/educational-philosophy/Purposes of Schooling.md"
       ],
       "title": "Public goods, private goods: The American struggle over educational goals"
@@ -167668,7 +167779,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Interests, information and incentives in higher education: Principal-agent theory and its potential applications to the study of higher education governance"
     },
     "Lane, 1993": {
       "aliases": [
@@ -170443,6 +170554,21 @@
         "wiki/arguments/journal-articles/Asia Pacific Journal of Education/Argument_Lim_2013_APJE.md"
       ],
       "title": "Inequality at the Starting Gate: Social Background Differences in Achievement as Children Begin School"
+    },
+    "Lee & Cantwell, 2011": {
+      "aliases": [
+        "Lee & Cantwell, 2011",
+        "Lee & Cantwell (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lee & Cantwell, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "The global sorting machine: An examination of neoracism among international students and postdoctoral researchers"
     },
     "Lee & Card, 2007": {
       "aliases": [
@@ -180215,6 +180341,21 @@
       ],
       "title": "University reform and institutional autonomy: A framework for analysing the living autonomy"
     },
+    "Maassen, 2003": {
+      "aliases": [
+        "Maassen, 2003",
+        "Maassen (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Maassen, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "Shifts in governance arrangements: An interpretation of the introduction of new management structures in higher education"
+    },
     "Maassen, 2017": {
       "aliases": [
         "Maassen, 2017",
@@ -182952,7 +183093,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Global university rankings"
     },
     "Marginson, 2009": {
       "aliases": [
@@ -187091,6 +187232,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Enhanced academic performance using a novel classroom physical activity intervention to increase awareness, attention and self-control  Putting embodied cognition into practice"
+    },
+    "McClendon, 2003": {
+      "aliases": [
+        "McClendon, 2003",
+        "McClendon (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "McClendon, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "The politics of higher education: Toward an expanded research agenda"
     },
     "McClure et al., 2004": {
       "aliases": [
@@ -192485,7 +192641,7 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
         "wiki/theories/educational-policy-reform/Elite Theory.md"
       ],
-      "title": ""
+      "title": "The power elite"
     },
     "Mills, 1997": {
       "aliases": [
@@ -196003,7 +196159,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Critical theory, globalization, and higher education: Political economy and the cul-de-sac of the postmodernist cultural turn"
     },
     "Morrow-Howell, 2009": {
       "aliases": [
@@ -197011,7 +197167,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "The social mission of medical education: ranking the schools"
     },
     "Mullaney, 2010": {
       "aliases": [
@@ -198147,7 +198303,7 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
         "wiki/facts/mexico/Estudio Comparativo de Universidades Mexicanas.md"
       ],
-      "title": ""
+      "title": "Estudio comparativo de universidades mexicanas. Segundo reporte: desempeño en investigación y docencia. Datos básico 2008"
     },
     "Míguez-Álvarez et al., 2022": {
       "aliases": [
@@ -207796,7 +207952,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "La máxima casa de estudios: The Universidad Nacional Autónoma de México as a state-building university"
+    },
+    "Ordorika, 2003": {
+      "aliases": [
+        "Ordorika, 2003",
+        "Ordorika (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ordorika, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "Power and politics in university governance: Organization and change at the Universidad Nacional Autonoma de Mexico"
     },
     "Ordorika, 2009": {
       "aliases": [
@@ -207812,7 +207983,7 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
         "wiki/facts/mexico/Estudio Comparativo de Universidades Mexicanas.md"
       ],
-      "title": ""
+      "title": "Commitment to society: Contemporary challenges for public research universities"
     },
     "Orhan, 2019": {
       "aliases": [
@@ -211092,7 +211263,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Sociological theory and modern society"
     },
     "Parsons, 1991": {
       "aliases": [
@@ -211121,6 +211292,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A meta-analysis of learner control in computer-based learning environments."
+    },
+    "Parsons, 1997": {
+      "aliases": [
+        "Parsons, 1997",
+        "Parsons (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Parsons, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "Power and politics: Federal higher education policymaking in the 1990s"
     },
     "Parsons, 2002": {
       "aliases": [
@@ -214929,6 +215115,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Developing Summarizing Skills in 4th Grade Students  Intervention Programme Effects"
+    },
+    "Pfeffer & Salancik, 1978": {
+      "aliases": [
+        "Pfeffer & Salancik, 1978",
+        "Pfeffer & Salancik (1978)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pfeffer & Salancik, 1978"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "The external control of organizations: A resource dependence perspective"
     },
     "Pflaum et al., 1980": {
       "aliases": [
@@ -220271,6 +220472,21 @@
       ],
       "title": ""
     },
+    "Pusser, 2008": {
+      "aliases": [
+        "Pusser, 2008",
+        "Pusser (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pusser, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "The state, the market and the institutional estate: Revisiting contemporary authority relations in higher education"
+    },
     "Pustejovsky & Rodgers, 2019": {
       "aliases": [
         "Pustejovsky & Rodgers, 2019",
@@ -223643,6 +223859,21 @@
       "seen_in": [],
       "title": "The relationship between participation in a developmental reading summer school program and reading achievement among low-achieving first grade students"
     },
+    "Reed, 2002": {
+      "aliases": [
+        "Reed, 2002",
+        "Reed (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Reed, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "New managerialism, professional power and organisational governance in UK universities: A review and assessment"
+    },
     "Reed, 2009": {
       "aliases": [
         "Reed, 2009",
@@ -225266,6 +225497,21 @@
         "wiki/persons/us/Gary Rhoades.md"
       ],
       "title": "Envisioning Invisible Workforces: Enhancing Intellectual Capital"
+    },
+    "Rhoads & Torres, 2006": {
+      "aliases": [
+        "Rhoads & Torres, 2006",
+        "Rhoads & Torres (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rhoads & Torres, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "The university, state, and market: The political economy of globalization in the Americas"
     },
     "Rhodes & Linnenluecke, 2025": {
       "aliases": [
@@ -231722,6 +231968,21 @@
       ],
       "title": ""
     },
+    "Rudolph, 1965": {
+      "aliases": [
+        "Rudolph, 1965",
+        "Rudolph (1965)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rudolph, 1965"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "The American college and university"
+    },
     "Rudolph, 2021": {
       "aliases": [
         "Rudolph, 2021",
@@ -232279,7 +232540,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Power: A new social analysis"
     },
     "Russell, 1946": {
       "aliases": [
@@ -236553,7 +236814,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "The discipline of rankings: Tight coupling and organizational change"
     },
     "Sauer et al., 2014": {
       "aliases": [
@@ -247404,7 +247665,7 @@
         "wiki/arguments/journal-articles/Higher Education/Argument_Schulze-Cleven_2017_HE.md",
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Academic capitalism and the new economy: Markets, state, and higher education"
     },
     "Slavin & Cheung, 2005": {
       "aliases": [
@@ -249883,6 +250144,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A Cluster Randomized-Controlled Trial of the Impact of the Tools of the Mind Curriculum on Self-Regulation in Canadian Preschoolers"
+    },
+    "Solorzano, 1998": {
+      "aliases": [
+        "Solorzano, 1998",
+        "Solorzano (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Solorzano, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "Critical race theory, race and gender microaggressions, and the experience of Chicana and Chicano scholars"
     },
     "Solow, 1957": {
       "aliases": [
@@ -255890,7 +256166,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Reputational rankings: Background and development"
     },
     "Stubbe et al., 2012": {
       "aliases": [
@@ -263273,6 +263549,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A critical investigation of a cross -age peer tutoring program  Silver bullet, social threat, or sound policy"
+    },
+    "Tierney, 2006": {
+      "aliases": [
+        "Tierney, 2006",
+        "Tierney (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tierney, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+      ],
+      "title": "Trust and the public good: Examining the cultural conditions of academic work"
     },
     "Tighe & Schatschneider, 2016": {
       "aliases": [
@@ -276549,7 +276840,7 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
         "wiki/theories/political-economy-geopolitics/Lukes's Three-Dimensional Model of Power.md"
       ],
-      "title": ""
+      "title": "The theory of social and economic organization"
     },
     "Weber, 1990": {
       "aliases": [
@@ -286966,7 +287257,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
       ],
-      "title": ""
+      "title": "Political economy: A framework for comparative analysis"
     },
     "Zambeta, 2005": {
       "aliases": [
