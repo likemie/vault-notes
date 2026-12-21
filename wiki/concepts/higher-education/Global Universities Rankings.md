@@ -277,3 +277,4 @@ updated: 2026-12-21
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, pp. 447–448)]] — 揭示跨国绩效排行榜如何制造排名焦虑，将教育政策辩论从目的辨析异化为名次算计并落实远程操控。
 > - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014, p. 199)]] — 揭示[[OECD|经合组织]]在发起 [[OECD AHELO Project|AHELO]] 项目时批判商业世界大学排名过度偏向科研声誉与规模，借此建构高校教学信息缺口并确立自身提供中立学习成效评价的合法威权。
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 通过 2006 与 2009 年 ARWU 及 THE-QS 的多尺度地理比较，证明指标类型与时间跨度差异会塑造截然不同的全球空间图景（欧美老牌中心与亚太新兴枢纽的张力），并强化了 [[Anglo-American Academic Hegemony|英美学术霸权]]。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 对比上海交大与泰晤士排名的指标偏见及跨国科研经济分布，论证综合榜单加剧纵向分层与横向趋同，提出以《柏林原则》、[[CHE University Ranking|CHE 大学排名]]与多方案分类法加以制衡。

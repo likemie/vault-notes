@@ -50595,6 +50595,19 @@
     "subtype": "program"
   },
   {
+    "title": "CHE University Ranking",
+    "type": "fact",
+    "path": "wiki/facts/germany/CHE University Ranking.md",
+    "aliases": [
+      "CHE大学排名",
+      "德国高等教育发展中心大学排名",
+      "德国CHE大学排名",
+      "CHE Ranking",
+      "CHE-Hochschulranking"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Chemie im Kontext",
     "type": "fact",
     "path": "wiki/facts/germany/Chemie im Kontext.md",
@@ -64555,6 +64568,11 @@
     "title": "Argument_Wolf_2020_JREE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Research on Educational Effectiveness/Argument_Wolf_2020_JREE.md"
+  },
+  {
+    "title": "Argument_Marginson_2007_JSIE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
   },
   {
     "title": "Argument_Murphy_2026_JTS",

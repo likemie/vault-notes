@@ -203,3 +203,4 @@ updated: 2026-12-21
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014)]] — 剖析[[OECD|经合组织]]如何通过批评 ARWU 等大学排名过度偏向科研产出而为 AHELO 教学评估确立治理合法性。
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 拆解 2009 年 ARWU 六项客观指标权重与按十年加权的诺奖/菲尔兹奖算法（1901–2008），指出柏林自由大学与洪堡大学因奖项归属争议自 2007 年起被移出榜单，并揭示其偏重欧美老牌研究型大学的空间分布特征。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 剖析 ARWU 的六项科研权重、英语与美国循环引文偏向、高被引学者高度集中及诺奖排除文学与和平奖的偏见，并结合世界经济实力份额检验各国前 100 与前 500 强分布。

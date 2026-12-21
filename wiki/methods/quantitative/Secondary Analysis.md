@@ -73,7 +73,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-07-09
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -160,5 +160,6 @@ updated: 2026-12-15
 > - [[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009)]] — 针对西班牙国家[[Evaluation Research|评估研究]]所与教育部官方统计展开二手分析，提取初中 33% 失败率与高校 95% 近亲繁殖数据，系统揭露均质综合学制与博洛尼亚对标的制度病理。
 > - [[Argument_Zapp_2017_IJED|Zapp (2017)]] — 对[[World Bank|世界银行]]年度研究汇编（1973–2009）与 [[EdStats]] 数据库展开二手分析，实证解构世行教育[[Epistemic Governance|认知治理]]的演变（pp. 3–6）。
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 对 [[ISC Research]]、[[International Baccalaureate|IBO]]、私募并购及师资外流数据展开二手分析，揭示 GEMIS 扩张、21% 认证率与供需机制（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]–[[Argument_Bunnell_2019_Emerald_Ch05|Ch. 5]]）。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 整合上海交大排名、泰晤士排名、[[World Bank|世界银行]]经济实力数据与 [[National Science Board|NSB]] 科技文章产出数据开展跨国二手分析，揭示顶尖高校分布对经济实力与公共投入的依赖。
 
 ---

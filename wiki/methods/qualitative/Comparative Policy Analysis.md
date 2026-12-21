@@ -94,7 +94,7 @@ related_persons:
 confidence: high
 status: completed
 created: 2026-10-06
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -210,3 +210,4 @@ updated: 2026-12-15
 > - [[Argument_Thelen_2007_RegGov|Thelen (2007)]] — 运用比较制度与政策分析框架，系统对比德国双元制集体技能体制与美日等国技能体制，剖析 2005 年德国职教法改革在模块弹性与公私责任再平衡上的制度调适。
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 运用比较政策分析视角审视现存 254 个跨国职教合作平台的空间分布与专业结构数据，剖析主权规制差异对[[Transnational Education|跨境教育]]合作成效的制度制约（pp. 294–295）。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 横向比较政府引入[[International Baccalaureate|国际文凭]]、剑桥课程与 [[PISA]] 的两类[[Public-Private Partnership|公私伙伴关系]]及多国案例，剖析[[Transnational Accreditation|跨国认证]]的政策动因与公平代价（pp. 595–605）。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 横向比较欧美、东亚及大洋洲对全球大学排名的政策回应，分析《柏林原则》、[[CHE University Ranking|CHE 大学排名]]与多方案分类法制衡综合榜单的制度路径。

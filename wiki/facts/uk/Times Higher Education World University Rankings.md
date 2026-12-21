@@ -172,3 +172,4 @@ updated: 2026-12-21
 > - [[Argument_Boyadjieva_2022_Springer|Boyadjieva (2022)]] — [[Systematic Review|系统综述]]全球大学排名发展史并批判其挤压大学多元公共使命的权威论著。
 > - [[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009)]] — 揭示南欧大学在 THE 榜单表现不彰却在[[Erasmus Programme|伊拉斯谟计划]]中吸引海量留学生的悖论分析。
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 分析 2006 与 2009 年 THE-QS 指标构成（40% 文献计量、50% 声誉调查、10% 国际化），揭示其相比 ARWU 对亚太、澳大利亚及新兴大学更具能见度，并指出同行评议高分与篇均被引偏低之间的区域落差。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 批判 2005 年泰晤士排名声誉调查不透明、以师生比替代教学质量且过度迎合跨境学位出口市场，指出其导致澳大利亚 12 校而加拿大仅 3 校入围前 100 强的国别反常。

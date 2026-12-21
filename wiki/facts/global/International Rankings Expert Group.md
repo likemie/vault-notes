@@ -54,7 +54,7 @@ updated: 2026-12-21
 >
 > - **2006 年** **准则制定与认证机制确立**
 >
->   制定《高等教育机构排名柏林原则》（Berlin Principles on Ranking of Higher Education Institutions），以此作为将特定榜单批准为“IREG 认可”（IREG Recognized）的依据。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+>   2006 年 5 月，IREG 联合德国高等教育发展中心（CHE）发布《高等教育机构排名柏林原则》（Berlin Principles on Ranking of Higher Education Institutions），围绕排名目的与目标、指标设计与加权、数据收集与处理、结果呈现四个方面确立问责与改进框架 [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]，并以此作为将特定榜单批准为“IREG 认可”（IREG Recognized）的依据 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
 
 ---
 
@@ -73,9 +73,11 @@ updated: 2026-12-21
 > |:-----|:-----|:-----|
 > | [[Global Universities Rankings]] | 概念 | IREG 成立的直接背景是回应全球大学排名的扩散与治理失范问题。 |
 > | [[Academic Ranking of World Universities]] | 事实 | 其制作方成员参与 IREG，引发关于认证独立性的争议。 |
+> | [[CHE University Ranking]] | 事实 | 其研发机构 CHE 联合 IREG 于 2006 年 5 月发布《柏林原则》，共同推动排名方法透明化 [[Argument_Marginson_2007_JSIE\|(Marginson & van der Wende, 2007)]]。 |
 > | [[UNESCO]] | 事实 | 其下属欧洲高等教育中心（UNESCO–CEPES）是 IREG 的联合发起方之一。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 梳理 IREG 的发起背景、《柏林原则》与“IREG 认可”机制，并引述 Olds（2008）对其治理合法性的质疑。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 介绍 IREG 联合 CHE 于 2006 年 5 月发布《柏林原则》的政策背景及其涵盖排名目的、指标加权、数据处理与结果呈现的四维框架。

@@ -33,7 +33,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-15
+updated: 2026-12-21
 ---
 
 ---
@@ -90,3 +90,8 @@ updated: 2026-11-15
 > | [[Academic Start-up Packages]] | Concept | 卡内基分类顶端研究型大学吸引一流青年教师的核心资源配置工具。 |
 > | [[Congressional Earmarks]] | Concept | 二三线高校试图绕过卡内基科研积累规律通过政治游说扩建大楼的[[Alienation\|异化]]现象。 |
 > | [[Knowledge Production]] | Concept | 卡内基高水平研究型大学所履行的核心国家学术职能。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 指出卡内基分类在 2005 年以多套平行分类替代单一分类体系以抑制排名化滥用，并成为欧洲多方案院校分类法与中国高校分类探索的重要参照。
