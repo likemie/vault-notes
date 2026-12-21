@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[Text Generation]]"
   - "[[Unit of Analysis]]"
+  - "[[Student Attitude]]"
   - "[[Epistemology]]"
   - "[[Discourse]]"
   - "[[Reflexivity]]"
@@ -82,10 +83,11 @@ related_arguments:
   - "[[Argument_QiMei_2015_EducationalResearchMethods]]"
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Dedering_2009_EERJ]]"
+  - "[[Argument_Han_2026_STMR]]"
 confidence: high
 status: active
 created: 2026-08-16
-updated: 2026-12-01
+updated: 2026-12-21
 ---
 
 ---
@@ -98,7 +100,7 @@ updated: 2026-12-01
 > - **核心特征** 具备非介入性（unobtrusive measure，独立于研究者存在且不因被观察而发生行为扭曲）与公开可验证性（文本恒久留存，支持独立学者重复核验）。
 > - **[[Unit of Analysis\|分析单位]]** 抽样单位（sampling units）、记录或编码单位（recording or coding units，如词、短语、句子、段落、论题）与语境单位（context units，如整段、整篇或事件背景）。
 > - **语言事实四分类** 归因（attributions）、社会关系（social relationships）、公共行为（public behaviours）与制度现实（institutional realities）（Krippendorff, 2004）。
-> - **典型输出** 范畴体系、类属包容层级、频数计票单、态度交叉矩阵、概念网络图及[[Grounded Theory\|扎根理论]]推论。
+> - **典型输出** 范畴体系、类属包容层级、频数计票单、[[Student Attitude|态度]]交叉矩阵、概念网络图及[[Grounded Theory\|扎根理论]]推论。
 
 > [!citation-card] 关键定义
 > 内容分析是一种从文本（或其他有意义材料）向其使用语境作出可重复且有效推论的研究技术。其分析规则必须是公开、透明且可被独立复验的。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30\|(Cohen et al., 2011, p. 563)]]
@@ -232,3 +234,4 @@ updated: 2026-12-01
 > - [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]] — 探讨内容分析在[[Mixed Methods Research\|混合方法]]与质性文本研究中的应用，强调如何通过[[Winnowing\|数据筛选]]（Winnowing）将繁复编码凝练为 5–7 个核心解释主题。
 > - [[Argument_Dedering_2009_EERJ\|Dedering (2009)]] — 以 MAXQDA 对德国教育行政官员的 12 场[[Expert Interview\|专家访谈]]、2,796 篇报道与 1,500 份公文做混合编码，考察[[Evidence-Based Education\|循证教育]]工具如何被科层实践吸纳。
 > - [[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a)]] — 征引 Rust et al.（1999）与 Larsen（2001）对三大期刊近 2,000 篇期刊文献的内容分析，以历史文献占比跌破 5% 证实学科的[[Historical Amnesia|历史健忘症]]。
+> - [[Argument_Han_2026_STMR\|韩飞等 (2026)]] — 运用内容分析法对 238 部中国创新政策文本开展“政策工具—政策部门—政策强度”三维编码、独立双组 Kappa 一致性检验与二维交叉频数统计。

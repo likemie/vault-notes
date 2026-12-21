@@ -1,6 +1,7 @@
 ---
 citation: "张蓉. (2026). 构建人类命运共同体何以引领中国国际理解教育持续发展. 教育研究, (9), 149–159."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Zhang_2026_EDR]]"
 processed_date: 2026-12-21
 ---
 

@@ -108,10 +108,11 @@ related_arguments:
   - "[[Argument_Fortunato_2018_Science]]"
   - "[[Argument_Wei_2026_JSHE]]"
   - "[[Argument_Ding_Gu_2026_EDR]]"
+  - "[[Argument_Han_2026_STMR]]"
 confidence: high
 status: active
 created: 2026-07-22
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -266,3 +267,4 @@ updated: 2026-12-20
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 提出结合调查与 LinkedIn 数据测绘高校专业支持人员跨界[[Structural Holes|结构洞]]及高阶关联网络，并联合日常互动观察与连续政策草案追踪制度逻辑扩散（pp. 1056–1057）。
 > - [[Argument_Wei_2026_JSHE|魏韵等 (2026)]] — 基于 31 个省份“十五五”规划纲要的 25 个主题权重向量计算[[Pearson Product-Moment Correlation|皮尔逊相关]]系数（阈值 $|r|>0.3$）构建主题共现网络，以[[Network Centrality|度中心性]]识别政策议题枢纽与孤立节点。
 > - [[Argument_Ding_Gu_2026_EDR|丁瑞常和顾明远 (2026)]] — 将社会网络分析中的度中心性、接近中心性与中介中心性分别锚定[[Important World Education Center|世界重要教育中心]]的吸引力、辐射力与话语权维度，并设计国际合著中介中心性、学术引文加权入度及跨国创新网络密度等网络测度指标（pp. 36–41）。
+> - [[Argument_Han_2026_STMR|韩飞等 (2026)]] — 绘制教育、科技、人才三类部门及下属机构在 238 部创新政策中的联合发文关系网络图，呈现部门协同疏密与直接合作稀少的特征。

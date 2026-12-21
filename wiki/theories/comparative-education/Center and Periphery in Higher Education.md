@@ -36,6 +36,8 @@ related_concepts:
   - "[[Research Question]]"
   - "[[Emergence]]"
   - "[[Original Innovation Capability]]"
+  - "[[Important World Education Center]]"
+  - "[[Knowledge Legitimacy]]"
 related_theories:
   - "[[Modernization Theory]]"
   - "[[Dependency Theory]]"
@@ -49,6 +51,7 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Zhang_Zhao_2026_EDR]]"
+  - "[[Argument_Pang_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-11-04
@@ -69,7 +72,7 @@ updated: 2026-12-21
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 著名比较高等教育学家[[Philip Altbach|菲利普·阿特巴赫]]（Philip G. Altbach）于 1981 年在《教师学院学报》（*Teachers College Record*）发表奠基著作《大学作为中心与边缘》（*The University as Center and Periphery*）。
+> - **提出者与原始文本** 著名比较高等教育学家[[Philip Altbach|菲利普·阿特巴赫]]（Philip G. Altbach）于 1981 年在《教师学院学报》（*Teachers College Record*）发表代表作《大学作为中心与边缘》（*The University as Center and Periphery*）。
 > - **原初问题** 战后第三世界国家虽广泛建立了现代大学体系，但在高深知识生产、教材编写与学术前沿探索上为何依然深度依附于西方宗主国顶尖大学。
 > - **理论资源与材料** 吸收萨米尔·阿明（Samir Amin）等人的依附理论与[[Immanuel Wallerstein|沃勒斯坦]]世界体系论，结合对跨国学术出版、期刊编委会分布与[[Study Abroad|留学]]流动路线的比较制度考察。
 > - **形成路径** 将宏观国际政治经济学的中心—边缘架构引入大学与科学知识生产领域，确立了学术中心（主要为美、英、法、德少数顶尖研究型大学）与外围/半外围大学的分析模型。
@@ -125,4 +128,5 @@ updated: 2026-12-21
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhang_Zhao_2026_EDR|张娟和赵祥辉 (2026)]] — 结合 757 位诺贝尔奖得主履历与流动网络，实证检验阿特巴赫中心—边缘理论在拔尖创新人才成长中的塑造机制，确立“嵌入导向”学术流动观（p. 33）。
-> - Altbach (1981) — 发表奠基性论著《大学作为中心与边缘》，系统确立高等教育中心—边缘结构分析范式。
+> - Altbach (1981) — 发表代表作《大学作为中心与边缘》，系统确立高等教育中心—边缘结构分析范式。
+> - [[Argument_Pang_2026_EDR|庞加欣 (2026)]] — 借中心—边缘理论说明学术殖民与知识依附机制，同时主张当代[[Important World Education Center|世界重要教育中心]]建设面向多中心共构与自主[[Knowledge Legitimacy|知识合法性]]表达，超越对既有中心的线性追赶。

@@ -22,7 +22,6 @@ related_concepts:
   - "[[Important World Education Center]]"
   - "[[Knowledge Legitimacy]]"
   - "[[Knowledge Production]]"
-  - "[[Governing by Numbers]]"
   - "[[International Education]]"
   - "[[International Education Hubs]]"
   - "[[Innovation Hub]]"
@@ -45,18 +44,15 @@ related_concepts:
   - "[[Academic Freedom]]"
   - "[[STEM Education]]"
   - "[[Big Science]]"
-  - "[[Critical Junctures]]"
   - "[[Learning Outcomes]]"
   - "[[Benevolence]]"
-  - "[[Research Translation]]"
+  - "[[Governing by Numbers]]"
   - "[[Megascience Installations]]"
 related_theories:
   - "[[Triadic Coupling Framework of Education Centers]]"
   - "[[Center and Periphery in Higher Education]]"
-  - "[[Knowledge Integration]]"
   - "[[Educational Governance Framework]]"
 related_methods:
-  - "[[Meta-analysis]]"
   - "[[Case Study]]"
 related_instruments: []
 related_persons:
@@ -65,7 +61,6 @@ related_persons:
   - "[[Aristotle]]"
   - "[[Karl Marx]]"
 related_facts:
-  - "[[American Spaces]]"
   - "[[Global Civilization Initiative]]"
   - "[[Outline of Building a Leading Education Nation 2024-2035]]"
   - "[[Global Convention on the Recognition of Qualifications Concerning Higher Education]]"
@@ -75,13 +70,12 @@ related_facts:
   - "[[Human Genome Project]]"
   - "[[GATS and Trade in Education Services]]"
   - "[[University of Bologna]]"
+  - "[[American Spaces]]"
   - "[[The Royal Society]]"
   - "[[Fulbright Program]]"
-  - "[[National Education]]"
   - "[[ASEAN]]"
   - "[[Belt and Road Initiative]]"
   - "[[UNESCO]]"
-  - "[[AIMS Programme]]"
 related_arguments: []
 sources:
   - "[[sources/Pang_2026_EDR|Pang_2026_EDR]]"
@@ -112,7 +106,7 @@ issuing_organization: ""
 > 在世界历史演进与当代全球变局的双重视野下，不同文明中的教育高地如何生成并与文明形态变迁形成共构关系？在全球力量再平衡、数字技术发展与全球南方兴起背景下，当代[[Important World Education Center|世界重要教育中心]]呈现出怎样的结构性重构趋势？中国如何立足中华文明传统、社会主义制度优势与超大规模教育体系，构建具有全球影响力、制度供给力与辐射力的世界重要教育中心？
 
 > [!claim] 核心主张
-> [[Important World Education Center|世界重要教育中心]]的兴替与当代重构取决于[[Knowledge Legitimacy|知识合法性]]、制度承载与网络扩散三类要素的协同作用：文明母系统提供知识传统、价值秩序、制度资源与交往网络，教育子系统则借助[[Knowledge Production|知识生产]]、组织创新与人才培养反向塑造文明演进。当前全球教育中心呈现[[Knowledge Production|知识生产]]多元化、组织形态复合化与影响机制规则化三大趋势；中国建设世界重要教育中心，需以“两个结合”统一认知合法性与价值正当性，以全学段贯通、分类发展与[[Governing by Numbers|数字治理]]增强可持续制度承载能力，并以标准共建、资历互认、数字平台与多边合作机制构建制度网络，提升全球教育治理参与及教育公共产品供给能力。
+> [[Important World Education Center|世界重要教育中心]]的兴替与当代重构取决于[[Knowledge Legitimacy|知识合法性]]、制度承载与网络扩散三类要素的协同作用：文明母系统提供知识传统、价值秩序、制度资源与交往网络，教育子系统则借助[[Knowledge Production|知识生产]]、组织创新与人才培养反向塑造文明演进。当前全球教育中心呈现[[Knowledge Production|知识生产]]多元化、组织形态复合化与影响机制规则化三大趋势；中国建设世界重要教育中心，需以“两个结合”统一认知合法性与价值正当性，以全学段贯通、分类发展与数字治理增强可持续制度承载能力，并以标准共建、资历互认、数字平台与多边合作机制构建制度网络，提升全球教育治理参与及教育公共产品供给能力。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 古典文明至20世纪的全球教育高地演进史、21世纪全球研发与[[International Education|国际教育]]流动数据、全球南方本土知识重建实践，以及中国建设世界重要教育中心的顶层战略部署。
@@ -138,7 +132,7 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
 > | **概念辨析与理论建构** | 比较四类相近概念边界，确立文明母系统与教育子系统的双向共构关系，提炼涵盖认知合法性与价值正当性的[[Knowledge Legitimacy\|知识合法性]]以及制度承载、网络扩散三元要素。 |
-> | **长时段历史比较分析** | 选取古典文明（长安太学、雅典学园与吕克昂学园、南亚那烂陀寺、阿拔斯王朝智慧宫）、中世纪欧洲大学（博洛尼亚、巴黎、牛津、剑桥）、近代英德法三条分化路径及20世纪[[American Spaces\|美国中心]]四个时期，比较知识权威、制度组织与传播网络的组合差异。 |
+> | **长时段历史比较分析** | 选取古典文明（长安太学、雅典学园与吕克昂学园、南亚那烂陀寺、阿拔斯王朝智慧宫）、中世纪欧洲大学（博洛尼亚、巴黎、牛津、剑桥）、近代英德法三条分化路径及20世纪美国中心四个时期，比较知识权威、制度组织与传播网络的组合差异。 |
 > | **政策与国际法律文本解读** | 援引[[Global Civilization Initiative\|全球文明倡议]]、[[Outline of Building a Leading Education Nation 2024-2035\|《教育强国建设规划纲要（2024—2035年）》]]、法国《费里法案》与联合国教科文组织《[[Global Convention on the Recognition of Qualifications Concerning Higher Education\|承认高等教育相关资历全球公约]]》及其操作指南等文本。 |
 > | **宏观统计数据佐证** | 综合[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）、世界知识产权组织（World Intellectual Property Organization, WIPO）与[[National Science Foundation\|美国国家科学基金会]]（National Science Foundation, NSF）的研发支出、国际[[Student Mobility\|学生流动]]、全球创新指数与国际合著论文统计数据。 |
 
@@ -171,7 +165,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　世界重要教育中心靠文明、制度和网络共同支撑
-> 界定世界重要教育中心需先划清它与四类相近概念的边界，再厘清国家与文明的双重尺度及双向共构关系，据此建立三[[Meta-analysis|元分析]]框架。
+> 界定世界重要教育中心需先划清它与四类相近概念的边界，再厘清国家与文明的双重尺度及双向共构关系，据此建立三元分析框架。
 
 > [!sub-claim] 1. 它不等同于一流大学、教育枢纽或中心—边缘位置
 
@@ -226,7 +220,7 @@ issuing_organization: ""
 >
 >   地理大发现、商业资本扩张、印刷术普及与科学革命促使欧洲知识结构深刻转型，世界重要教育中心分化出科学共同体与同行认证、研究型大学制度化及国家公共教育体系三条路径，共同推动知识合法性转向实验与理性，制度承载扩展为多元现代组织，网络扩散借助印刷出版、留学与学术期刊大幅扩张。
 >
-> - **20世纪以来：美国中心与超国家知识体系的形成**
+> - **20世纪以来：[[American Spaces|美国中心]]与超国家知识体系的形成**
 >
 >   二战后，现代大学制度加速全球扩散，教育形态进一步由国家制度实体转向嵌入全球秩序的知识枢纽。以英语、引文数据库、国际期刊、大学排名与专业认证为代表的超国家评价与资源配置体系逐步成型，世界教育中心竞争从拥有多少优质资源转向能否将知识生产优势转化为制度规则与网络影响。
 
@@ -238,7 +232,7 @@ issuing_organization: ""
 > | **中华文明：长安太学** | 经学正统与王朝制度确认；以“五经博士”确立权威，将个体德行、政治忠诚与文化传承统一于“[[Self-Cultivation\|修身]]齐家治国平天下”与伦理教化导向 | 由“学在官府”“百家争鸣”及《学记》演进而来；汉代长安太学标志国家最高学府制度化成型 (徐建委, 2024)，与官学体系和选官制度紧密衔接 | 汉字、儒家经典、礼制与东亚文化圈传播 | 通过士人培养、价值整合与治理人才供给，反向增强中华文明的连续性与制度韧性 |
 > | **古希腊文明：雅典学园与吕克昂学园** | 推动知识权威从神话叙事转向理性论证；[[Socrates\|苏格拉底]]（Socrates）对话、[[Plato\|柏拉图]]（Plato）辩证法与数学推理、[[Aristotle\|亚里士多德]]（Aristotle）逻辑分类与经验观察 | 师徒共同体与哲学探究学园，形成以辩论、分类、推理与经验观察为核心的知识组织方式 (Lawson, 2023) | 城邦政治、公民教育与跨城邦哲学交往 | 未形成现代大学制度，但为后来欧洲理性精神与学术共同体观念提供了思想源头 |
 > | **南亚文明：那烂陀寺** | 以佛教义理为意义基础，同时吸纳因明、医学、天文学、语言学等多元学科 | 跨学科宗教教育综合体（mahāvihāra） (Kumar, 2011) | 僧侣跨区域流动与经典传播，辐射东亚与东南亚 | 形成跨区域早期学习网络与宗教—[[Knowledge Exchange\|知识交流]]传统 |
-> | **伊斯兰文明：智慧宫（Bayt al-Hikma）** | 阿拔斯王朝时期开放吸纳希腊、波斯、印度等多源典籍并加以整合创新 | 国家支持的专门翻译与研究机构，使[[Knowledge Integration\|知识整合]]由个体活动上升为组织能力 (Gutas, 1998) | 统一语言媒介（阿拉伯语）与广阔商业交通网络 | 翻译、注释、保存并再创造古典知识，向欧洲传播后为文艺复兴与科学革命储备关键知识资源 |
+> | **伊斯兰文明：智慧宫（Bayt al-Hikma）** | 阿拔斯王朝时期开放吸纳希腊、波斯、印度等多源典籍并加以整合创新 | 国家支持的专门翻译与研究机构，使知识整合由个体活动上升为组织能力 (Gutas, 1998) | 统一语言媒介（阿拉伯语）与广阔商业交通网络 | 翻译、注释、保存并再创造古典知识，向欧洲传播后为文艺复兴与科学革命储备关键知识资源 |
 
 > [!sub-claim] 2. 中世纪欧洲大学凭自治与法人制度改变了欧洲知识权威
 
@@ -280,7 +274,7 @@ issuing_organization: ""
 
 > [!case] 全球南方本土知识体系重建的多元实践
 > 全球南方国家正由知识的被解释对象与单纯生源输出地转向知识生产主体与制度建设参与者：
-> - **中国** 将中华优秀传统文化融入[[National Education|国民教育]]体系，并推进中国—[[ASEAN|东盟]]教育交流及“[[Belt and Road Initiative|一带一路]]”共建国家学位互认与质量保障合作。
+> - **中国** 将中华优秀传统文化融入国民教育体系，并推进中国—[[ASEAN|东盟]]教育交流及“[[Belt and Road Initiative|一带一路]]”共建国家学位互认与质量保障合作。
 > - **印度** 在高等教育中并行推进古典知识传统与科学、技术、工程和数学（Science, Technology, Engineering, and Mathematics, [[STEM Education|STEM]]）学科发展。
 > - **阿拉伯国家** 探索协调宗教法统与现代治理机制之间的张力。
 > - **非洲部分国家** 推进非洲自主课程体系建设、民族语言教育与本土研究方法制度化。
@@ -297,7 +291,7 @@ issuing_organization: ""
 > - **分布式网络型** 依托联合实验室、大学联盟与跨国创新网络，通过模块化分工、人才流动与长期协作构建跨地域知识网络。
 
 > [!case] 复合型节点与平台即大学典型案例
-> - **国际大科学协同平台** [[CERN|欧洲核子研究组织]]（CERN）大型强子对撞机项目、多国参与的[[Human Genome Project|人类基因组计划]]与全球气候变化研究网络，使[[Critical Junctures|关键节点]]演化为集技术创新、数据治理与政策协商于一体的协同平台。
+> - **国际大科学协同平台** [[CERN|欧洲核子研究组织]]（CERN）大型强子对撞机项目、多国参与的[[Human Genome Project|人类基因组计划]]与全球气候变化研究网络，使关键节点演化为集技术创新、数据治理与政策协商于一体的协同平台。
 > - **技术—教育创新集群** 波士顿—剑桥生物科技走廊、苏黎世电子创新圈与深圳—香港—广州创新集群体现了教育、科研与产业网络的空间—网络复合特征。
 > - **数字平台与全球课堂** Coursera、edX 等开放在线课程平台将斯坦福大学、哈佛大学与清华大学课程推向全球，开辟平台即大学路径；虚拟国际大学联盟借课程共建、学分互认、人工智能翻译与虚拟现实技术重构全球课堂。
 
@@ -329,10 +323,10 @@ issuing_organization: ""
 > - **价值正当性：激活中华文明教育智慧** 中华文明“讲[[Benevolence|仁爱]]、重民本、崇正义、尚和合、求大同”的价值理念与“有教无类、因材施教、教学相长、知行合一”的教育智慧，为现代知识生产提供明确公共性、伦理性与育人导向：育人目标坚持立德树人、德才兼备与成人成才统一；学习方式吸收学思结合、格物致知与学以致用；教师伦理弘扬为人师表、诚实守信与实事求是；教育治理吸收和而不同与协商包容。
 > - **思想方法：“两个结合”与自主知识体系** 把[[Karl Marx|马克思]]主义基本原理同中国具体实际相结合，将教育公平、人才培养与科技创新等现实问题转化为理论问题；同中华优秀传统文化相结合，把传统教育思想转化为课程教材、学术研究、评价与治理资源，提炼原创概念与理论命题，构建中国教育学自主知识体系。
 
-> [!sub-claim] 2. 制度上靠全学段贯通、分类发展和数字治理撑住长期供给
+> [!sub-claim] 2. 制度上靠全学段贯通、分类发展和[[Governing by Numbers|数字治理]]撑住长期供给
 
 > [!pathways] 制度承载三项建设路径
-> - **全学段贯通的持续供给链** 统筹基础教育（夯实国民素质与创新潜质）、高等教育（原创知识生产与高层次人才培养）、职业教育（连接技术进步与产业实践）与终身教育（支持知识更新与能力再造），形成基础培养、高端创新、[[Research Translation|技术转化]]与持续更新相衔接的人才与知识供给链。
+> - **全学段贯通的持续供给链** 统筹基础教育（夯实国民素质与创新潜质）、高等教育（原创知识生产与高层次人才培养）、职业教育（连接技术进步与产业实践）与终身教育（支持知识更新与能力再造），形成基础培养、高端创新、技术转化与持续更新相衔接的人才与知识供给链。
 > - **分类发展与动态调适机制** 避免不同类型学校在单一评价标准下趋同发展，构建研究型、应用型与技能型合理分工及人才、课程、学分、学习成果跨类型转换通道；推进职普融通、科教融汇与产教融合，健全学科专业动态调整机制以回应科技革命、产业升级、人口变化与区域需求。
 > - **质量保障与数字治理持续改进** 强化评价、监测、认证与反馈衔接，突出育人质量、原创能力与社会贡献；推动数字化工具贯通不同学段、学校与管理层级，提高需求识别、资源配置、质量监测与风险预警精准性，促进治理由经验驱动转向数据支持与过程监测。
 
@@ -366,7 +360,7 @@ issuing_organization: ""
 > [!citation-card] 知识合法性的双重结构
 > 认知合法性主要回答如何界定“真知”，强调知识生产的方法有效性、证据可靠性、实验验证、同行评议等科学规范；价值正当性则主要回答“知识为何值得追求、服务谁、受何种伦理约束、如何促进人的发展和维护社会公共利益”，它更深层地关联不同文明的价值传统、教育目的、伦理秩序和社会理想。
 >
-> *Epistemic legitimacy asks how we recognize valid knowledge, emphasizing scientific norms such as sound methodology, reliable evidence, experimental testing, and peer review. Value justification asks why knowledge is worth pursuing, whom it serves, what ethical limits bind it, and how it supports human flourishing and the public good—questions rooted in each civilization's values, educational [[AIMS Programme|aims]], moral order, and social ideals.*
+> *Epistemic legitimacy asks how we recognize valid knowledge, emphasizing scientific norms such as sound methodology, reliable evidence, experimental testing, and peer review. Value justification asks why knowledge is worth pursuing, whom it serves, what ethical limits bind it, and how it supports human flourishing and the public good—questions rooted in each civilization's values, educational aims, moral order, and social ideals.*
 
 > [!citation-card] 制度承载与复合型中心转型
 > 世界重要教育中心正从“空间集聚型中心”转向“空间集聚＋平台连接＋项目协作＋制度治理”的复合型中心，其制度承载也从实体教育体系扩展为由实体空间、数字平台、跨国项目与治理机制共同构成的复合制度体系。

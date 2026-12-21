@@ -55,6 +55,7 @@ related_concepts:
   - "[[Embedded Network Governance]]"
   - "[[System-Wide Improvement]]"
   - "[[Organized Scientific Research]]"
+  - "[[Institutional Competition]]"
 related_theories:
   - "[[Critical Realism]]"
   - "[[Phenomenology]]"
@@ -81,6 +82,7 @@ related_methods:
   - "[[Coding in Qualitative Research]]"
   - "[[Process Tracing]]"
   - "[[Analytic Framework]]"
+  - "[[BERTopic Topic Modeling]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -93,6 +95,7 @@ related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Poonoosamy_2018_JRIE]]"
   - "[[Argument_Huang_Pan_2026_EDR]]"
+  - "[[Argument_Han_2026_STMR]]"
 confidence: high
 status: stable
 created: 2026-05-30
@@ -250,4 +253,5 @@ updated: 2026-12-21
 > - [[Argument_Fuchs_2010_RP|Fuchs (2010)]] — 以扎根理论方法对 [[DARPA]] MTO 16 年的半导体材料资助案例做编码与持续比较，提炼 5 项非正式治理机制，建构[[Embedded Network Governance|嵌入型网络治理]]理论。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 遵循扎根理论三级编码程序对 43 篇低中收入国家[[System-Wide Improvement|教育系统改进]]文献进行归纳提炼，构建涵盖战略连贯、教师资本、治理桥接与资源倾斜的四大核心[[Theories of the Driving Forces|驱动力理论]]框架（pp. 3–5）。
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 运用扎根理论编码、理论抽样与持续比较方法分析两所 IB 学校的反思日志与访谈数据，生成存在、归属与生成的六要素[[Analytic Framework|分析框架]]。
-> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 遵循建构型扎根理论对 32 位受访者约 50 万字访谈文本开展开放、主轴、选择性与理论四级编码，建构高校[[Organized Scientific Research|有组织科研]]嵌入的制度博弈框架（p. 108）。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 遵循建构型扎根理论对 32 位受访者约 50 万字访谈文本开展开放、主轴、选择性与理论四级编码，建构高校[[Organized Scientific Research|有组织科研]]嵌入的[[Institutional Competition|制度博弈]]框架（p. 108）。
+> - [[Argument_Han_2026_STMR|韩飞等 (2026)]] — 借助 NVivo 12 对 238 部创新政策文本实施扎根理论编码，并与 [[BERTopic Topic Modeling|BERTopic]] 模型输出比对以确立“政策工具—政策部门—政策强度”三维分析框架。

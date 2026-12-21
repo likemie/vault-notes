@@ -10515,6 +10515,8 @@
     "Friso-van den Bos et al., 2013": "Friso-van den Bos et al., 2013",
     "Frith & Brooks (2013)": "Frith & Brooks, 2013",
     "Frith & Brooks, 2013": "Frith & Brooks, 2013",
+    "Fritz Sager (2009)": "Fritz Sager, 2009",
+    "Fritz Sager, 2009": "Fritz Sager, 2009",
     "Fritz Scharpf (1997)": "Fritz Scharpf, 1997",
     "Fritz Scharpf, 1997": "Fritz Scharpf, 1997",
     "Froeschle (2007)": "Froeschle, 2007",
@@ -26143,6 +26145,8 @@
     "Rothmans, 1977": "Rothmans, 1977",
     "Rothstein (2004)": "Rothstein, 2004",
     "Rothstein, 2004": "Rothstein, 2004",
+    "Rothwell & Zegveld (1984)": "Rothwell & Zegveld, 1984",
+    "Rothwell & Zegveld, 1984": "Rothwell & Zegveld, 1984",
     "Rothwell et al. (1974)": "Rothwell et al., 1974",
     "Rothwell et al., 1974": "Rothwell et al., 1974",
     "Rotter (1954)": "Rotter, 1954",
@@ -31134,7 +31138,8 @@
     "UNESCO & IBRD (1964)": "UNESCO & IBRD, 1964",
     "UNESCO & IBRD, 1964": "UNESCO & IBRD, 1964",
     "UNESCO (1945)": "UNESCO, 1945",
-    "UNESCO (1974)": "UNESCO, 1974",
+    "UNESCO (1974a)": "UNESCO, 1974a",
+    "UNESCO (1974b)": "UNESCO, 1974b",
     "UNESCO (1990)": "UNESCO, 1990",
     "UNESCO (1996)": "UNESCO, 1996",
     "UNESCO (2000)": "UNESCO, 2000",
@@ -31143,6 +31148,7 @@
     "UNESCO (2014)": "UNESCO, 2014",
     "UNESCO (2019)": "UNESCO, 2019",
     "UNESCO (2021)": "UNESCO, 2021",
+    "UNESCO (2022)": "UNESCO, 2022",
     "UNESCO (2023a)": "UNESCO, 2023a",
     "UNESCO (2023b)": "UNESCO, 2023b",
     "UNESCO (2024)": "UNESCO, 2024",
@@ -31164,7 +31170,9 @@
     "UNESCO UIS (2018)": "UNESCO UIS, 2018",
     "UNESCO UIS, 2018": "UNESCO UIS, 2018",
     "UNESCO, 1945": "UNESCO, 1945",
-    "UNESCO, 1974": "UNESCO, 1974",
+    "UNESCO, 1974": "UNESCO, 1974a",
+    "UNESCO, 1974a": "UNESCO, 1974b",
+    "UNESCO, 1974b": "UNESCO, 1974b",
     "UNESCO, 1990": "UNESCO, 1990",
     "UNESCO, 1996": "UNESCO, 1996",
     "UNESCO, 2000": "UNESCO, 2000",
@@ -31173,6 +31181,7 @@
     "UNESCO, 2014": "UNESCO, 2014",
     "UNESCO, 2019": "UNESCO, 2019",
     "UNESCO, 2021": "UNESCO, 2021",
+    "UNESCO, 2022": "UNESCO, 2022",
     "UNESCO, 2023a": "UNESCO, 2023b",
     "UNESCO, 2023b": "UNESCO, 2023a",
     "UNESCO, 2024": "UNESCO, 2024",
@@ -34240,6 +34249,10 @@
     "中华人民共和国中央人民政府 (2024b)": "中华人民共和国中央人民政府, 2024b",
     "中华人民共和国中央人民政府, 2024a": "中华人民共和国中央人民政府, 2024a",
     "中华人民共和国中央人民政府, 2024b": "中华人民共和国中央人民政府, 2024b",
+    "中华人民共和国国务院新闻办公室 (2023a)": "中华人民共和国国务院新闻办公室, 2023a",
+    "中华人民共和国国务院新闻办公室 (2023b)": "中华人民共和国国务院新闻办公室, 2023b",
+    "中华人民共和国国务院新闻办公室, 2023a": "中华人民共和国国务院新闻办公室, 2023b",
+    "中华人民共和国国务院新闻办公室, 2023b": "中华人民共和国国务院新闻办公室, 2023a",
     "中国北京 (2016)": "中国北京, 2016",
     "中国北京, 2016": "中国北京, 2016",
     "中国工程院“创新人才”项目组 (2010)": "中国工程院“创新人才”项目组, 2010",
@@ -34261,23 +34274,41 @@
     "习近平 (2021)": "习近平, 2021",
     "习近平 (2022)": "习近平, 2022",
     "习近平 (2023)": "习近平, 2023",
-    "习近平 (2024)": "习近平, 2024",
-    "习近平 (2025)": "习近平, 2025",
+    "习近平 (2024a)": "习近平, 2024a",
+    "习近平 (2024b)": "习近平, 2024b",
+    "习近平 (2025a)": "习近平, 2025a",
+    "习近平 (2025b)": "习近平, 2025b",
+    "习近平 (2025c)": "习近平, 2025c",
     "习近平, 2021": "习近平, 2021",
     "习近平, 2022": "习近平, 2022",
     "习近平, 2023": "习近平, 2023",
-    "习近平, 2024": "习近平, 2024",
-    "习近平, 2025": "习近平, 2025",
+    "习近平, 2024": "习近平, 2024a",
+    "习近平, 2024a": "习近平, 2024b",
+    "习近平, 2024b": "习近平, 2024b",
+    "习近平, 2025": "习近平, 2025a",
+    "习近平, 2025a": "习近平, 2025b",
+    "习近平, 2025b": "习近平, 2025c",
+    "习近平, 2025c": "习近平, 2025c",
     "二维空间与过程导向治理范式 (2020)": "二维空间与过程导向治理范式, 2020",
     "二维空间与过程导向治理范式, 2020": "二维空间与过程导向治理范式, 2020",
     "于伟 (2015)": "于伟, 2015",
     "于伟 (2016)": "于伟, 2016",
     "于伟, 2015": "于伟, 2015",
     "于伟, 2016": "于伟, 2016",
+    "于飞 (2019)": "于飞, 2019",
+    "于飞, 2019": "于飞, 2019",
     "五项原则 (1992)": "五项原则, 1992",
     "五项原则, 1992": "五项原则, 1992",
     "亨廷顿 (2005)": "亨廷顿, 2005",
+    "亨廷顿 (2013)": "亨廷顿, 2013",
     "亨廷顿, 2005": "亨廷顿, 2005",
+    "亨廷顿, 2013": "亨廷顿, 2013",
+    "人民日报 (2023a)": "人民日报, 2023a",
+    "人民日报 (2023b)": "人民日报, 2023b",
+    "人民日报 (2025)": "人民日报, 2025",
+    "人民日报, 2023a": "人民日报, 2023a",
+    "人民日报, 2023b": "人民日报, 2023b",
+    "人民日报, 2025": "人民日报, 2025",
     "以卡拉汉 (1962)": "以卡拉汉, 1962",
     "以卡拉汉, 1962": "以卡拉汉, 1962",
     "以默里和斯特恩 (2007)": "以默里和斯特恩, 2007",
@@ -35059,6 +35090,8 @@
     "核心主张, 2015": "核心主张, 2015",
     "核心命题 (1992)": "核心命题, 1992",
     "核心命题, 1992": "核心命题, 1992",
+    "核心素养研究课题组 (2016)": "核心素养研究课题组, 2016",
+    "核心素养研究课题组, 2016": "核心素养研究课题组, 2016",
     "格拉斯与史密斯 (1979)": "格拉斯与史密斯, 1979",
     "格拉斯与史密斯, 1979": "格拉斯与史密斯, 1979",
     "格拉泽 (1962)": "格拉泽, 1962",
@@ -35213,6 +35246,8 @@
     "王文泽, 2024": "王文泽, 2024",
     "王新凤 (2023)": "王新凤, 2023",
     "王新凤, 2023": "王新凤, 2023",
+    "王毅 (2025)": "王毅, 2025",
+    "王毅, 2025": "王毅, 2025",
     "王海燕等 (2024)": "王海燕等, 2024",
     "王海燕等, 2024": "王海燕等, 2024",
     "王淑佳等 (2021)": "王淑佳等, 2021",
@@ -35347,6 +35382,8 @@
     "考恩, 1996": "考恩, 1996",
     "耿超等 (2020)": "耿超等, 2020",
     "耿超等, 2020": "耿超等, 2020",
+    "联合国教科文组织 (2022)": "联合国教科文组织, 2022",
+    "联合国教科文组织, 2022": "联合国教科文组织, 2022",
     "聚焦哈蒂 (2009)": "聚焦哈蒂, 2009",
     "聚焦哈蒂, 2009": "聚焦哈蒂, 2009",
     "胡卫平和韩葵葵 (2015)": "胡卫平和韩葵葵, 2015",
@@ -35617,6 +35654,8 @@
     "陈洪捷, 2009": "陈洪捷, 2009",
     "陈鹤琴 (1989)": "陈鹤琴, 1989",
     "陈鹤琴, 1989": "陈鹤琴, 1989",
+    "陕西省博物馆教育联盟和陕西历史博物馆 (2025)": "陕西省博物馆教育联盟和陕西历史博物馆, 2025",
+    "陕西省博物馆教育联盟和陕西历史博物馆, 2025": "陕西省博物馆教育联盟和陕西历史博物馆, 2025",
     "雷云和文香兰 (2025)": "雷云和文香兰, 2025",
     "雷云和文香兰, 2025": "雷云和文香兰, 2025",
     "雷尼 (1959)": "雷尼, 1959",
@@ -113844,6 +113883,21 @@
       ],
       "title": ""
     },
+    "Fritz Sager, 2009": {
+      "aliases": [
+        "Fritz Sager, 2009",
+        "Fritz Sager (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fritz Sager, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": ""
+    },
     "Fritz Scharpf, 1997": {
       "aliases": [
         "Fritz Scharpf, 1997",
@@ -133987,7 +134041,7 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md",
         "wiki/concepts/comparative-education/International Understanding.md"
       ],
-      "title": ""
+      "title": "Education for international understanding: A view from Britain"
     },
     "Heater, 2004": {
       "aliases": [
@@ -229409,6 +229463,21 @@
       ],
       "title": "Class and Schools: Using Social, Economic, and Educational Reform to Close the Black-White Achievement Gap"
     },
+    "Rothwell & Zegveld, 1984": {
+      "aliases": [
+        "Rothwell & Zegveld, 1984",
+        "Rothwell & Zegveld (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rothwell & Zegveld, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": ""
+    },
     "Rothwell et al., 1974": {
       "aliases": [
         "Rothwell et al., 1974",
@@ -266359,10 +266428,10 @@
       ],
       "title": ""
     },
-    "UNESCO, 1974": {
+    "UNESCO, 1974a": {
       "aliases": [
-        "UNESCO, 1974",
-        "UNESCO (1974)"
+        "UNESCO, 1974a",
+        "UNESCO (1974a)"
       ],
       "doi": "",
       "identity_keys": [
@@ -266376,6 +266445,21 @@
         "wiki/theories/comparative-education/Dependency Theory.md"
       ],
       "title": ""
+    },
+    "UNESCO, 1974b": {
+      "aliases": [
+        "UNESCO, 1974b",
+        "UNESCO (1974b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "UNESCO, 1974a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": "Recommendation concerning education for international understanding, co-operation and peace and education relating to human rights and fundamental freedoms"
     },
     "UNESCO, 1990": {
       "aliases": [
@@ -266505,6 +266589,21 @@
         "wiki/concepts/educational-technology/Platformisation of Education.md"
       ],
       "title": "The Platformization of Education: A Framework to Map the New Directions of Hybrid Education Systems"
+    },
+    "UNESCO, 2022": {
+      "aliases": [
+        "UNESCO, 2022",
+        "UNESCO (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "UNESCO, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": "Revised recommendation concerning education for international understanding, co-operation and peace and education relating to human rights and fundamental freedoms ('1974 Recommendation')"
     },
     "UNESCO, 2023a": {
       "aliases": [
@@ -288660,6 +288759,32 @@
       "seen_in": [],
       "title": "“数”说2023年全国教育事业发展"
     },
+    "中华人民共和国国务院新闻办公室, 2023a": {
+      "aliases": [
+        "中华人民共和国国务院新闻办公室, 2023a",
+        "中华人民共和国国务院新闻办公室 (2023a)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "中华人民共和国国务院新闻办公室, 2023b"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "共建“一带一路”：构建人类命运共同体的重大实践"
+    },
+    "中华人民共和国国务院新闻办公室, 2023b": {
+      "aliases": [
+        "中华人民共和国国务院新闻办公室, 2023b",
+        "中华人民共和国国务院新闻办公室 (2023b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "中华人民共和国国务院新闻办公室, 2023a"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "携手构建人类命运共同体：中国的倡议与行动"
+    },
     "中国北京, 2016": {
       "aliases": [
         "中国北京, 2016",
@@ -288839,10 +288964,10 @@
       ],
       "title": "扎实推动教育强国建设"
     },
-    "习近平, 2024": {
+    "习近平, 2024a": {
       "aliases": [
-        "习近平, 2024",
-        "习近平 (2024)"
+        "习近平, 2024a",
+        "习近平 (2024a)"
       ],
       "doi": "",
       "identity_keys": [
@@ -288854,10 +288979,25 @@
       ],
       "title": ""
     },
-    "习近平, 2025": {
+    "习近平, 2024b": {
       "aliases": [
-        "习近平, 2025",
-        "习近平 (2025)"
+        "习近平, 2024b",
+        "习近平 (2024b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "习近平, 2024a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": "弘扬和平共处五项原则 携手构建人类命运共同体：在和平共处五项原则发表 70 周年纪念大会上的讲话"
+    },
+    "习近平, 2025a": {
+      "aliases": [
+        "习近平, 2025a",
+        "习近平 (2025a)"
       ],
       "doi": "",
       "identity_keys": [
@@ -288868,6 +289008,36 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ding_Gu_2026_EDR.md"
       ],
       "title": "习近平谈治国理政：第五卷"
+    },
+    "习近平, 2025b": {
+      "aliases": [
+        "习近平, 2025b",
+        "习近平 (2025b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "习近平, 2025a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": "凝聚上合力量 完善全球治理：在“上海合作组织＋”会议上的讲话"
+    },
+    "习近平, 2025c": {
+      "aliases": [
+        "习近平, 2025c",
+        "习近平 (2025c)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "习近平, 2025b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": "推动落实全球发展倡议、全球安全倡议、全球文明倡议、全球治理倡议"
     },
     "二维空间与过程导向治理范式, 2020": {
       "aliases": [
@@ -288914,6 +289084,21 @@
       ],
       "title": "儒家的濡化与国民性问题再思"
     },
+    "于飞, 2019": {
+      "aliases": [
+        "于飞, 2019",
+        "于飞 (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "于飞, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
+      ],
+      "title": ""
+    },
     "五项原则, 1992": {
       "aliases": [
         "五项原则, 1992",
@@ -288944,6 +289129,66 @@
         "wiki/concepts/comparative-education/Multiculturalism.md"
       ],
       "title": "我们是谁：美国国家特性面临的挑战"
+    },
+    "亨廷顿, 2013": {
+      "aliases": [
+        "亨廷顿, 2013",
+        "亨廷顿 (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "亨廷顿, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": "文明的冲突"
+    },
+    "人民日报, 2023a": {
+      "aliases": [
+        "人民日报, 2023a",
+        "人民日报 (2023a)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "人民日报, 2023a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": "中央外事工作会议在北京举行"
+    },
+    "人民日报, 2023b": {
+      "aliases": [
+        "人民日报, 2023b",
+        "人民日报 (2023b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "人民日报, 2023b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": "习近平出席中国共产党与世界政党高层对话会并发表主旨讲话"
+    },
+    "人民日报, 2025": {
+      "aliases": [
+        "人民日报, 2025",
+        "人民日报 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "人民日报, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": "中共中央、国务院印发《教育强国建设规划纲要（2024—2035 年）》"
     },
     "以卡拉汉, 1962": {
       "aliases": [
@@ -290597,7 +290842,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
       ],
-      "title": ""
+      "title": "何以理解：国际理解教育的认知原点及实践路向"
     },
     "吴玲, 2018": {
       "aliases": [
@@ -291459,7 +291704,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
       ],
-      "title": ""
+      "title": "人类命运共同体视域下小学国际理解教育的实践探索"
     },
     "委员会与进步主义决策者, 1994": {
       "aliases": [
@@ -291519,7 +291764,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
       ],
-      "title": ""
+      "title": "全球化时代我国国际理解教育的理论体系建构"
     },
     "孙喜和宋丹, 2025": {
       "aliases": [
@@ -294840,6 +295085,19 @@
       ],
       "title": ""
     },
+    "核心素养研究课题组, 2016": {
+      "aliases": [
+        "核心素养研究课题组, 2016",
+        "核心素养研究课题组 (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "核心素养研究课题组, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "中国学生发展核心素养"
+    },
     "格拉斯与史密斯, 1979": {
       "aliases": [
         "格拉斯与史密斯, 1979",
@@ -295306,7 +295564,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
       ],
-      "title": ""
+      "title": "中小学国际理解教育的问题检视及应对策略：以杭州市江干区为例"
     },
     "沈文钦, 2009": {
       "aliases": [
@@ -296004,6 +296262,21 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
       ],
       "title": "我国高校拔尖创新人才选拔政策变迁与机制优化"
+    },
+    "王毅, 2025": {
+      "aliases": [
+        "王毅, 2025",
+        "王毅 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "王毅, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
+      ],
+      "title": "推动构建人类命运共同体（学习贯彻党的二十届四中全会精神）"
     },
     "王海燕等, 2024": {
       "aliases": [
@@ -297005,6 +297278,19 @@
         "wiki/concepts/competency-and-assessment/PISA Creative Thinking.md"
       ],
       "title": "PISA2021创造性思维测试的分析与思考"
+    },
+    "联合国教科文组织, 2022": {
+      "aliases": [
+        "联合国教科文组织, 2022",
+        "联合国教科文组织 (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "联合国教科文组织, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "一起重新构想我们的未来：为教育打造新的社会契约"
     },
     "聚焦哈蒂, 2009": {
       "aliases": [
@@ -298401,7 +298687,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_2026_EDR.md"
       ],
-      "title": ""
+      "title": "国际理解教育的结构间性与比较实践"
     },
     "郑玄和孔颖达, 2008": {
       "aliases": [
@@ -299038,6 +299324,19 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Yu_2017_EDR.md"
       ],
       "title": "陈鹤琴全集（第二卷）"
+    },
+    "陕西省博物馆教育联盟和陕西历史博物馆, 2025": {
+      "aliases": [
+        "陕西省博物馆教育联盟和陕西历史博物馆, 2025",
+        "陕西省博物馆教育联盟和陕西历史博物馆 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "陕西省博物馆教育联盟和陕西历史博物馆, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "省博物馆教育联盟走进马来西亚云课堂"
     },
     "雷云和文香兰, 2025": {
       "aliases": [

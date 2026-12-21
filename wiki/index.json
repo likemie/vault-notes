@@ -23215,6 +23215,19 @@
     ]
   },
   {
+    "title": "Supply, Demand, and Environmental Policy Instruments",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Supply, Demand, and Environmental Policy Instruments.md",
+    "aliases": [
+      "供给型-需求型-环境型政策工具",
+      "供给型政策工具",
+      "需求型政策工具",
+      "环境型政策工具",
+      "Rothwell and Zegveld typology",
+      "创新政策工具分类"
+    ]
+  },
+  {
     "title": "Team Diversity",
     "type": "concept",
     "path": "wiki/concepts/science-policy/Team Diversity.md",
@@ -32651,6 +32664,17 @@
       "Begg-Mazumdar Test",
       "秩相关检验",
       "贝格-马祖姆达尔秩相关"
+    ]
+  },
+  {
+    "title": "BERTopic Topic Modeling",
+    "type": "method",
+    "path": "wiki/methods/quantitative/BERTopic Topic Modeling.md",
+    "aliases": [
+      "BERTopic",
+      "BERTopic模型",
+      "BERTopic主题模型",
+      "基于BERT的主题模型"
     ]
   },
   {
@@ -64631,6 +64655,11 @@
     "title": "Argument_Wanzenbock_2020_SPP",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Science and Public Policy/Argument_Wanzenbock_2020_SPP.md"
+  },
+  {
+    "title": "Argument_Han_2026_STMR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md"
   },
   {
     "title": "Argument_Sandoval_2005_SE",

@@ -9,7 +9,7 @@ summary: "质性研究中依据研究问题与理论意图系统选取具有丰�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 47
+method_related_count: 48
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dbeafe"
@@ -19,6 +19,7 @@ tags:
   - method/qualitative
   - research-methodology
 related_concepts:
+  - "[[Typicality]]"
   - "[[Unit of Analysis]]"
   - "[[Epistemology]]"
   - "[[Research Question]]"
@@ -35,6 +36,8 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[External Validity]]"
   - "[[Cultural Capital]]"
+  - "[[Curricular Form]]"
+  - "[[Knowledge Management]]"
 related_theories:
   - "[[Phenomenology]]"
 related_methods:
@@ -50,6 +53,7 @@ related_methods:
   - "[[Ethnography]]"
   - "[[Semi-structured Interview]]"
   - "[[Participant Observation]]"
+  - "[[Thematic Analysis]]"
   - "[[Matching]]"
   - "[[Qualitative Observation]]"
   - "[[Sample Size Determination]]"
@@ -59,10 +63,14 @@ related_methods:
   - "[[Quasi-Experimental Designs]]"
   - "[[Triangulation]]"
   - "[[Sampling Frame]]"
-related_persons: []
+  - "[[Fieldwork]]"
+related_persons:
+  - "[[Georg Friedrich Meier]]"
 related_facts:
   - "[[University Alliance of the Silk Road]]"
   - "[[Guangdong-Hong Kong-Macau Greater Bay Area]]"
+  - "[[Chinese National Laboratories]]"
+  - "[[State Key Laboratories]]"
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Liu_2025_IndHE]]"
@@ -71,6 +79,7 @@ related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Lim_2015_CurricInq]]"
   - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
+  - "[[Argument_Huang_Pan_2026_EDR]]"
 confidence: high
 status: completed
 created: 2026-06-01
@@ -80,7 +89,7 @@ updated: 2026-12-21
 ---
 
 > [!def] Purposeful Sampling
-> 目的性抽样（Purposeful Sampling，亦称立意抽样）是[[Qualitative Research|质性研究]]中依据研究目标和概念框架，有目的地挑选能够提供最丰富信息、最能深化对核心问题理解的个案、行动者、场所或资料的[[Non-probability Sampling|非概率抽样]]策略。该策略立足于信息的深度与典型性，专注于揭示复杂现象的内在机制与情境特质。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, Ch. 9, p. 198)]]; [[Argument_Liu_2025_IndHE|(Liu et al., 2025, p. 190)]]
+> 目的性抽样（Purposeful Sampling，亦称立意抽样）是[[Qualitative Research|质性研究]]中依据研究目标和概念框架，有目的地挑选能够提供最丰富信息、最能深化对核心问题理解的个案、行动者、场所或资料的[[Non-probability Sampling|非概率抽样]]策略。该策略立足于信息的深度与[[Typicality|典型性]]，专注于揭示复杂现象的内在机制与情境特质。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, Ch. 9, p. 198)]]; [[Argument_Liu_2025_IndHE|(Liu et al., 2025, p. 190)]]
 
 > [!method-scope] 方法范围
 > - **研究对象** 具备关键经验或代表性特质的行动者、专业机构、组织网络、关键历史事件与文本档案。
@@ -104,14 +113,14 @@ updated: 2026-12-21
 > [!method-stack] 方法层级
 > - **研究设计** [[Case Study|案例研究]]、[[Narrative Research|叙事研究]]、[[Phenomenology|现象学]]、[[Grounded Theory|扎根理论]]与[[Ethnography|民族志]]。
 > - **数据收集** [[Semi-structured Interview|半结构化访谈]]、深度口述史、[[Participant Observation|参与观察]]、实物搜集与制度档案调阅。
-> - **分析方法** 主题分析（Thematic Analysis）、扎根理论三级编码、跨个案模式匹配（Pattern [[Matching]]）。
+> - **分析方法** [[Thematic Analysis|主题分析]]（Thematic Analysis）、扎根理论三级编码、跨个案模式匹配（Pattern [[Matching]]）。
 > - **辅助技术** 抽样维度矩阵表、关键知情者引介网络、滚雪球跟踪记录与理论饱和备忘录。
 
 ---
 
 > [!proc] 通用程序
 > 1. **锚定[[Research Question|研究问题]]与边界** 结合理论框架界定所需信息的深度、广度以及案例的时空边界。
-> 2. **确立抽样维度与遴选判准** 参照迈尔斯与休伯曼（Miles & Huberman, 1994）构架，明确场所（Setting）、行动者（Actors）、事件（Events）与过程（Process）四重维度的纳排标准。
+> 2. **确立抽样维度与遴选判准** 参照[[Georg Friedrich Meier|迈尔]]斯与休伯曼（Miles & Huberman, 1994）构架，明确场所（Setting）、行动者（Actors）、事件（Events）与过程（Process）四重维度的纳排标准。
 > 3. **选择具体抽样策略** 依据研究目标选用典型个案、最大变异、关键个案或强度抽样等具体子类型（Teddlie & Yu, 2007; Staller, 2021）。
 > 4. **制定实地进入与招募规程** 明确[[Informed Consent|知情同意]]流程、参与者权益保障、田野准入协商以及候补案例储备方案。
 > 5. **追踪资料饱和并终止抽样** 伴随资料收集持续开展初步编码，当新增样本无法提供新主题与概念属性时确认达到饱和并停止抽样。
@@ -189,10 +198,10 @@ updated: 2026-12-21
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 系统梳理[[Qualitative Research|质性研究]]五大设计中目的性抽样类型学、招募规程与[[Sample Size Determination|样本量]]估算基准（Ch. 9）。
-> - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 在田野调查中后期依据家庭阶层差异与信息丰富度原则，运用目的性抽样从开放网络中收拢选定 22 个重点家庭展开深度个案追踪。
+> - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 在[[Fieldwork|田野调查]]中后期依据家庭阶层差异与信息丰富度原则，运用目的性抽样从开放网络中收拢选定 22 个重点家庭展开深度个案追踪。
 > - [[Argument_Liu_2025_IndHE|Liu et al. (2025)]] — 遵循斯塔勒（Staller, 2021）抽样标准，从[[University Alliance of the Silk Road|丝绸之路大学联盟]]中目的性选取三所在石油、水利与交通领域与跨国重大工程深度合作的代表性行业高校。
 > - [[Argument_Cai_Gao_Liu_2025_HE|Cai et al. (2025)]] — 结合档案分析与目的性抽样，从[[Guangdong-Hong Kong-Macau Greater Bay Area|粤港澳大湾区]]高校中锁定 30 位跨部门关键学者开展深入访谈。
 > - [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] — 采用目的性抽样结合追踪设计，分阶段选取 62 名不同阶层背景的名校大学生探究[[Cultural Capital|文化资本]]与生涯决策。
-> - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 采用最大变异目的性抽样（Purposeful Maximal Sampling），对比选取一所主流公立邻里中学与一所顶尖独立精英高中，探究思维课程形态的阶层再生产机制。
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 阶段一目的性选取三套互补知识管理胜任力框架提炼 29 项高校活动指标（p. 11），阶段二结合目的与[[Snowball Sampling|滚雪球抽样]]经科研管理协会招募 119 名从业者（p. 13）。
-> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 目的性选取国家实验室、全国重点实验室、国家重大科技基础设施与先进技术研究院 4 类共 8 个典型载体，并按参与程度、学科背景与职称层级选取 32 位受访者（p. 108）。
+> - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 采用最大变异目的性抽样（Purposeful Maximal Sampling），对比选取一所主流公立邻里中学与一所顶尖独立精英高中，探究思维[[Curricular Form|课程形态]]的阶层再生产机制。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 阶段一目的性选取三套互补[[Knowledge Management|知识管理胜任力]]框架提炼 29 项高校活动指标（p. 11），阶段二结合目的与[[Snowball Sampling|滚雪球抽样]]经科研管理协会招募 119 名从业者（p. 13）。
+> - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 目的性选取[[Chinese National Laboratories|国家实验室]]、[[State Key Laboratories|全国重点实验室]]、国家重大科技基础设施与先进技术研究院 4 类共 8 个典型载体，并按参与程度、学科背景与职称层级选取 32 位受访者（p. 108）。

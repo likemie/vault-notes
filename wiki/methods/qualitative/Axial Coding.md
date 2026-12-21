@@ -9,7 +9,7 @@ summary: "扎根理论质性数据分析的三级编码枢纽，在开放编码�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 33
+method_related_count: 34
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Meaningful Human Control]]"
   - "[[Champ]]"
   - "[[Falsification]]"
+  - "[[Student Attitude]]"
   - "[[Self-Efficacy]]"
   - "[[Emergence]]"
 related_theories: []
@@ -60,6 +61,7 @@ related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch05]]"
+  - "[[Argument_Huang_Pan_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-09-08
@@ -162,7 +164,7 @@ updated: 2026-12-21
 ---
 
 > [!case] Buckley and Waring（2009）儿童身体活动主轴编码经典范例
-> - **[[Central Phenomenon|核心现象]]** 儿童对体育课与课间身体活动的参与程度及态度模式。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, p. 561)]]
+> - **[[Central Phenomenon|核心现象]]** 儿童对体育课与课间身体活动的参与程度及[[Student Attitude|态度]]模式。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, p. 561)]]
 > - **因果条件** 同伴群体压力、家庭运动习惯、个人体育能力[[Self-Efficacy|自我效能感]]。
 > - **情境脉络** 校园操场空间布局、气象条件、课程时间表安排。
 > - **中介条件** 学校着装校规限制、教师专业支持度、安全责任规章制度。
