@@ -8,7 +8,7 @@ aliases:
 summary: "教育、科技与人才三个子系统协同演进的一体化发展战略构想，以系统论和协同论为理论基础，强调教育的基础支撑、科技的动力牵引与人才的核心驱动之间的协同协调机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 60
+related_count: 61
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -19,27 +19,27 @@ tags:
   - theme/academic-talent
 related_concepts:
   - "[[National Innovation System]]"
-  - "[[Paradigm]]"
   - "[[Top-Notch Innovative Talent]]"
-  - "[[Regional Innovation System]]"
   - "[[Unit of Analysis]]"
   - "[[Educational Level]]"
   - "[[Scientific Paradigm]]"
-  - "[[Big Science]]"
-  - "[[Heterogeneity]]"
+  - "[[Regional Innovation System]]"
   - "[[School Preparation and Workplace Talent Development]]"
+  - "[[Reverse Integration of Education, Science and Technology, and Talent]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
+  - "[[Development Education]]"
   - "[[Leading Country in Education]]"
-  - "[[Champ]]"
   - "[[Total Factor Productivity]]"
-  - "[[Innovation-Driven Science-Technology Support System]]"
+  - "[[Heterogeneity]]"
   - "[[Epistemology]]"
-  - "[[Horizontal Coordination]]"
+  - "[[Innovation-Driven Science-Technology Support System]]"
   - "[[Variable]]"
   - "[[New Quality Productive Forces]]"
   - "[[Network Centrality]]"
   - "[[Higher Education Enrollment Structure by Level]]"
   - "[[Scientific Mobility]]"
   - "[[Professional Interest]]"
+  - "[[Research Question]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Triple Helix]]"
@@ -48,13 +48,14 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Grey Prediction Model]]"
-  - "[[Natural Experiment]]"
   - "[[Entropy Weight Method]]"
+  - "[[Natural Experiment]]"
   - "[[Difference-in-Differences]]"
   - "[[Coupling Coordination Model]]"
   - "[[Fixed-Effect Model]]"
   - "[[Effect Size]]"
   - "[[Kernel Density Estimation]]"
+  - "[[Statistical Significance]]"
   - "[[Principal Component Analysis]]"
   - "[[Ordinary Least Squares]]"
   - "[[Granger Causality Test]]"
@@ -76,10 +77,10 @@ related_arguments:
   - "[[Argument_Fan_Song_Zhai_2024_RSEE]]"
   - "[[Argument_Zhang_Zhao_2026_EDR]]"
   - "[[Argument_Qu_2026_MEM]]"
+  - "[[Argument_Ren_2026_EDR]]"
   - "[[Argument_Zhao_Li_2026_EDR]]"
   - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
   - "[[Argument_Zhao_Liu_2026_EDR]]"
-  - "[[Argument_Ren_2026_EDR]]"
   - "[[Argument_Liu_Qiu_2026_JECNUES]]"
   - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
   - "[[Argument_Wei_2026_JSHE]]"
@@ -170,7 +171,7 @@ updated: 2026-12-21
 > **两种组织次序** 科技攻关以急需解决的问题为起点，教育则要为今后不断出现的技术问题培养人才。
 
 > [!claim] 瞿振元
-> **两种次序各有条件** 先行现代化国家通过教育培养人才，人才推动科技进步和产业发展，生产中的新难题又促使大学调整教学。中国在资源有限的追赶阶段，往往先确定少数重大项目，再从国内培养和海外归国的人才中组建队伍，依据攻关中暴露的短缺调整培养方向。两种做法都依赖此前多年的教育投入。一个项目可以靠选人启动，后续任务能否有人接手，还取决于团队是否让年轻成员逐步承担责任。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 3–6)]]
+> **两种次序各有条件** 先行现代化国家通过教育培养人才，人才推动科技进步和产业发展，生产中的新难题又促使大学调整教学。中国在资源有限的追赶阶段往往采取[[Reverse Integration of Education, Science and Technology, and Talent|国家战略需求牵引的逆向整合路径]]，先确定少数重大项目，再从国内培养和海外归国的人才中组建队伍，依据攻关中暴露的短缺调整培养方向。两种做法都依赖此前多年的教育投入。一个项目可以靠选人启动，后续任务能否有人接手，还取决于团队是否让年轻成员逐步承担责任。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 3–6)]]
 
 ---
 
@@ -178,7 +179,7 @@ updated: 2026-12-21
 > **共同任务与不同职责** 教育看重公平与学生发展，科学研究追求真理，技术工作要解决生产问题，人才工作则要让人有机会发挥所长。一项工程如期完成，不能单凭进度判断新人学到了什么。
 
 > [!claim] 瞿振元
-> **从立项到用人都要有人负责** 国家组织相关机构共同攻关，地方依据产业条件确定重点，企业在立项时提出具体难题。高校据此调整专业与课程，国家战略科技力量参与培养，用人单位提供岗位训练并支持科研人员在产业界和学术界双向流动。跨部门协作须在党委统一领导下明确决策与执行责任，同时给科研人员留下自由探索的空间。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 5–9)]]
+> **从立项到用人都要有人负责** 国家组织相关机构共同攻关，地方依据产业条件确定重点，企业在立项时提出具体难题。高校据此调整专业与课程，[[National Strategic Sci-Tech Strength System|国家战略科技力量]]参与培养，用人单位提供岗位训练并支持科研人员在产业界和学术界双向流动。跨部门协作须在党委统一领导下明确决策与执行责任，同时给科研人员留下自由探索的空间。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 5–9)]]
 >
 > **共同的判断依据** 行政分工划定各方职责，日常合作还需要共同的职业操守。知行合一要求在实践中检验所学，自强不息鼓励持续探索，厚德载物要求宽厚待人。教师、科学家和工匠在工作中如何求真、如何使用成果，也会影响年轻人对创新责任的理解。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 7, 9)]]
 
@@ -199,12 +200,12 @@ updated: 2026-12-21
 ---
 
 > [!dev-timeline] 概念演变
-> - **1982–2022 年　从分领域部署到共同谋划** 十二大从科技现代化讨论教育，十四大把科技进步和发展教育同发挥知识分子的作用联系起来。此后教育还承担文化传承和改善民生的任务。[[20th National Congress Report 2022|党的二十大报告]]首次将教育、科技和人才合列一章。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 1–2)]]
+> - **1982–2022 年　从分领域部署到共同谋划** 十二大从科技现代化讨论教育，十四大把科技进步和[[Development Education|发展教育]]同发挥知识分子的作用联系起来。此后教育还承担文化传承和改善民生的任务。[[20th National Congress Report 2022|党的二十大报告]]首次将教育、科技和人才合列一章。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 1–2)]]
 > - **2023 年 5 月** 中共中央政治局第五次集体学习提出，[[Leading Country in Education|教育强国]]建设与科技强国、人才强国建设具有内在一致性，三者相互支撑。[[Argument_Qu_2026_MEM|(瞿振元, 2026, p. 3)]]
 > - **2024 年 7 月** [[Communique of the Third Plenary Session of the 20th CPC Central Committee|党的二十届三中全会公报]]将统筹推进三方面的体制机制改革与提高国家创新体系整体效能联系起来。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 2–3)]]
 > - **2024 — 系统论与计量建模** 学界引入系统论与系统协同[[Analytic Framework|分析框架]]，构建综合测度指标体系，系统量化省际空间协同演化格局。[[Argument_Fan_Song_Zhai_2024_RSEE|(Fan et al., 2024, pp. 62–64)]]
 > - **2026 年　追踪个人成长** 诺贝尔奖得主的教育经历让人看到研究生训练和实验室文化的作用，工程院院士的经历则把考察范围延伸到毕业后的团队实践。[[Argument_Zhang_Zhao_2026_EDR|(张娟和赵祥辉, 2026, pp. 29–38)]] [[Argument_Qu_2026_MEM|(瞿振元, 2026, p. 6)]]
-> - **2026 — 跨国经济增长检验与 2035 预测** 研究拓展至 162 个国家 1995–2020 年面板数据，构建 24 项三级指标测度教育科技人才耦合协调度，实证检验其经由[[Total Factor Productivity|全要素生产率]]促进经济增长的作用机制、收入组异质性，并对 2021–2035 年演进趋势开展[[Grey Prediction Model|GM(1,1)]]预测。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]
+> - **2026 — 跨国经济增长检验与 2035 预测** 研究拓展至 162 个国家 1995–2020 年面板数据，构建 24 项三级指标测度教育科技人才耦合协调度，实证检验其经由[[Total Factor Productivity|全要素生产率]]促进经济增长的作用机制、收入组[[Heterogeneity|异质性]]，并对 2021–2035 年演进趋势开展[[Grey Prediction Model|GM(1,1)]]预测。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]
 > - **2026 年　检验招生政策的影响** 何勤等用 15 项二级指标衡量资源支撑、协同转化与产出效能，以[[Entropy Weight Method|熵权法]]计算省级得分，再把[[Strengthening Basic Disciplines Program|强基计划]]试点视为[[Natural Experiment|准自然实验]]，用[[Difference-in-Differences|双重差分]]法估计改革的影响。[[Argument_He_Zhang_Wang_2026_EduEcon|(何勤等, 2026)]]
 > - **2026 — 中国式现代化赋能与经济增长质量调节** 研究基于 2017—2022 年中国 31 个省份面板数据，运用客观熵权法与[[Coupling Coordination Model|耦合协调模型]]测度一体化水平，检验其对中国式现代化的双向[[Fixed-Effect Model|固定效应]]净效应、全要素生产率正向调节作用及四大区域异质性。[[Argument_Zhao_Liu_2026_EDR|(赵红霞和刘畅, 2026)]]
 > - **2026 年　区分创新组织方式** 任少波从[[Epistemology|认识论]]出发，把人才、平台、资金和文化作为[[Innovation-Driven Science-Technology Support System|创新牵引的科技支撑体系]]的四项要素，区分政府、企业和高校主导的三种组织方式，并考察动力、协调、评价、开放和工具五项机制。[[Argument_Ren_2026_EDR|(任少波, 2026)]]
@@ -218,12 +219,12 @@ updated: 2026-12-21
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Fan_Song_Zhai_2024_RSEE\|Fan et al. (2024, pp. 69–72)]] | 中国 30 个省份，2001–2022 年 | 综合评价、[[Kernel Density Estimation\|核密度估计]]与局部空间关联转移分析 | 子系统增幅与相邻年份的空间关联类型 | 东部教育增长 127.17%，科技增长 61.96%，人才增长 75.71%。中部人才增长 56.96%，西部科技增长 70.61%。一体化指数的相邻年份转移中，554 次处于同一象限，占 80.2%。时空凝聚度 $SC=0.849$，相对流动概率 $p=0.089$ | — | 80.2% 指转移记录的比例。相对流动概率不表示统计显著性 |
+> | [[Argument_Fan_Song_Zhai_2024_RSEE\|Fan et al. (2024, pp. 69–72)]] | 中国 30 个省份，2001–2022 年 | 综合评价、[[Kernel Density Estimation\|核密度估计]]与局部空间关联转移分析 | 子系统增幅与相邻年份的空间关联类型 | 东部教育增长 127.17%，科技增长 61.96%，人才增长 75.71%。中部人才增长 56.96%，西部科技增长 70.61%。一体化指数的相邻年份转移中，554 次处于同一象限，占 80.2%。时空凝聚度 $SC=0.849$，相对流动概率 $p=0.089$ | — | 80.2% 指转移记录的比例。相对流动概率不表示[[Statistical Significance\|统计显著性]] |
 > | [[Argument_Liu_Qiu_2026_JECNUES\|刘骥和丘霖 (2026)]] | 168 个国家或地区及 204,643 名科学家（1930—2019 年 9 个队列） | 相关分析、[[Principal Component Analysis\|主成分分析]]（PCA）、[[Ordinary Least Squares\|OLS]] 回归、[[Granger Causality Test\|格兰杰因果检验]]与核密度估计 | 教育指数、科技指数、人才指数及人均 GDP | 人均 GDP 与三指数相关：$r=0.704$（教育）、$0.690$（科技）、$0.484$（人才）；PCA 人才指数权重 68.18%（特征值 3.018，方差贡献率 60.38%）；OLS 回归人才指数系数：人均 GDP $0.041$（$R^2=0.890$）、科技 $0.054$（$R^2=0.634$）、教育 $0.013$（$R^2=0.599$） | 相关均 $p<0.05$；PCA Bartlett $=357.177, p<0.001$；OLS 分别为 $p<0.05$、$p<0.01$、$p<0.01$ | 宏观国别代理变量与队列截面相关无法完全排除未观测混杂因素，青年队列（1990—2019 年）效应尚处于累积期 |
 > | [[Argument_Zhao_Li_2026_EDR\|赵心慧和李志明 (2026)]] | 162 个国家跨国面板（1995–2020 年，基准回归 $N=2{,}759$）；44 个经济体国际比较（1999–2020 年）；25 位专家访谈 | 修正[[Coupling Coordination Model\|耦合协调度模型]]、双向[[Fixed-Effect Model\|固定效应模型]]、异方差[[Instrumental Variables\|工具变量]]、系统 GMM、中介效应与[[Grey Prediction Model\|GM(1,1)]]灰色预测 | 教育—科技—人才耦合协调度、对数人均 GDP、传统与福利相关[[Total Factor Productivity\|TFP]] | 基准双向固定效应系数 $0.524$（$SE=0.126, R^2=0.993$）；异方差 IV $1.686$（$SE=0.281$）；缩尾 $0.557$；传统耦合协调模型 $0.641$；系统 GMM $0.108$；中介效应占比传统 TFP $47.1\%$、福利相关 TFP $33.6\%$；分收入组：低收入 $0.356$、中低收入 $0.800$、中高收入 $2.168$、高收入 $0.013$；中国协调度 1999 年 $0.280$（第 31 位）升至 2020 年 $0.535$（第 8 位），预测 2033 年达 $0.8$ 以上、2035 年达 $0.856$ | 基准、IV、缩尾、传统模型与 GMM 均 $p<0.01$；中低与中高收入 $p<0.01$；低与高收入不显著；传统 TFP 中介 $0.247$（$p<0.01$），福利相关 TFP 中介 $0.176$（$p<0.1$） | 跨国统计数据存在滞后与口径差异，佩恩表仅更新至 2019 年；GM(1,1) 外推假设参数稳定，未纳入突发结构冲击 |
 > | [[Argument_He_Zhang_Wang_2026_EduEcon\|何勤等 (2026)]] | 2016—2023 年中国 30 个省市面板（剔除西藏及港澳台，$N=240$） | 熵权法综合测度、[[Difference-in-Differences\|双重差分法]]（DID）、[[Instrumental Variables\|2SLS]] 与 [[Propensity Score Matching\|PSM-DID]] | 三维 15 项指标教育科技人才一体化得分、强基计划试点（首批 36 校） | 年均增速 $16.97\%$（2016—2019 年 $15.06\%$，2020—2023 年 $20.78\%$）；基准 DID 系数 $0.086$（$SE=0.022$），资源支撑 $0.092$、协同转化 $0.071$、产出效能 $0.097$；2SLS 为 $0.318$（$SE=0.079$）；PSM-DID 为 $0.111$（$SE=0.026$）；东部 $0.117$ 高于中西部 $0.045$ | 基准、资源支撑、产出效能、2SLS 与 PSM-DID 均 $p<0.01$；协同转化、东部与中西部及组间差异（$0.072$）均 $p<0.05$ | 省级面板仅纳入首批 36 校，仍难完全剥离宏观经济周期与区域产业政策混杂 |
@@ -246,7 +247,7 @@ updated: 2026-12-21
 > | [[Coupling Coordination Theory]] | 理论 | 用于考察三个子系统之间的联系及其发展程度是否协调。 |
 > | [[Human Capital Theory]] | 理论 | 阐明教育投资形成劳动力技能与经济创新动力的人力资本理论基础。 |
 > | [[Scientific Mobility]] | 概念 | 学者在高校与科研院所之间流动，能够把研究方法带到新的团队。 |
-> | [[Professional Interest]] | 概念 | 学生在课堂与实验室中接触研究问题，逐渐形成专业兴趣。 |
+> | [[Professional Interest]] | 概念 | 学生在课堂与实验室中接触[[Research Question\|研究问题]]，逐渐形成专业兴趣。 |
 > | [[School Preparation and Workplace Talent Development]] | 概念 | 用人单位通过项目分工与岗位实践延续学校的专业训练。[[Argument_Qu_2026_MEM\|(瞿振元, 2026, pp. 6, 9)]] |
 
 ---

@@ -9,7 +9,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 3
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -17,7 +17,9 @@ issuing_organization: "全国科学技术大会"
 tags: [region/china, policy/national-strategy, theme/innovation-policy]
 related_concepts:
   - "[[EST Integrated Development]]"
+  - "[[School Preparation and Workplace Talent Development]]"
 related_facts:
+  - "[[Four Modernizations]]"
   - "[[20th National Congress Report 2022]]"
 related_arguments:
   - "[[Argument_Qu_2026_MEM]]"
@@ -54,7 +56,7 @@ updated: 2026-12-21
 ---
 
 > [!dev-timeline]- 从科技现代化到科教兴国
-> - **1982 年** 党的十二大报告把教育视为实现科技现代化的基础，同时提出普及初等教育，加强中等职业教育和高等教育。
+> - **1982 年** 党的十二大报告把科技现代化视为实现[[Four Modernizations|四个现代化]]的关键，把教育视为科技现代化的基础，同时提出普及初等教育，加强中等职业教育和高等教育。
 > - **1987 至 1992 年** 十三大报告把发展科学技术和教育事业放在经济发展战略的首位。十四大进一步把发挥知识分子的作用列入同一项任务。[[Argument_Qu_2026_MEM|(瞿振元, 2026, p. 2)]]
 > - **1995 至 1997 年** 科教兴国战略提出后，先后写入国家发展规划和党的十五大报告。[[Argument_Qu_2026_MEM|(瞿振元, 2026, p. 4)]]
 > - **2022 年** [[20th National Congress Report 2022|党的二十大报告]]以“实施科教兴国战略，强化现代化建设人才支撑”为独立章节，把教育、科技和人才工作放在一起部署。[[Argument_Qu_2026_MEM|(瞿振元, 2026, pp. 2–3)]]

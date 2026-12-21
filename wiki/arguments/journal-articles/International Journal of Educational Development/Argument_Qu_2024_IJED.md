@@ -70,6 +70,7 @@ related_facts:
   - "[[UNESCO Institute for Statistics]]"
   - "[[UNESCO]]"
   - "[[World Bank]]"
+  - "[[Four Modernizations]]"
   - "[[Project 211]]"
   - "[[Project 985]]"
   - "[[Double First-Class Initiative]]"
@@ -89,7 +90,7 @@ title: "Argument_Qu_2024_IJED"
 argument_key: "Argument_Qu_2024_IJED"
 argument_display_title: "Education hubs in a globalized world: The emergence of China"
 argument_kind: "journal-article"
-argument_related_count: 52
+argument_related_count: 53
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -164,7 +165,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 大规模高校扩招让中国建成世界最大高教体系并支撑国际化转型
 
 > [!timeline] 中国高等教育大众化与重点建设进程
-> - 1978 改革开放确立四个现代化目标，开启高教制度恢复与人才培养重建。
+> - 1978 改革开放确立[[Four Modernizations|四个现代化]]目标，开启高教制度恢复与人才培养重建。
 > - 1995 启动 [[Project 211|211 工程]]，面向 21 世纪重点建设 100 所左右高校和一批重点学科。
 > - 1998 启动 [[Project 985|985 工程]]，重点支持若干高水平大学建设世界一流与高水平[[Research Universities|研究型大学]]。
 > - 2017 启动[[Double First-Class Initiative|双一流建设]]，统筹推进一流大学和一流学科建设，提升国际学术综合[[Competitiveness|竞争力]]。

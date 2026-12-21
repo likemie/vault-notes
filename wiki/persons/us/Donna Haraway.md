@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 11
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -22,15 +22,16 @@ tags:
   - new-materialism
   - region/us
 related_concepts:
+  - "[[Science and Technology Studies]]"
   - "[[Posthumanism]]"
   - "[[Sympoiesis]]"
-  - "[[Haraway's SF]]"
-  - "[[Humility]]"
   - "[[Response-ability]]"
+  - "[[Haraway's SF]]"
   - "[[Humosity]]"
+  - "[[Humility]]"
 related_theories:
-  - "[[Autopoiesis]]"
   - "[[Beyond-Human Spatialities]]"
+  - "[[Autopoiesis]]"
 related_methods: []
 related_persons:
   - "[[John Dewey]]"
@@ -38,10 +39,11 @@ related_facts: []
 related_arguments:
   - "[[Argument_Amos_2022_Springer]]"
   - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
 confidence: medium
 status: draft
 created: 2026-05-08
-updated: 2026-12-09
+updated: 2026-12-21
 ---
 
 ---
@@ -54,6 +56,7 @@ updated: 2026-12-09
 ---
 
 > [!work-line] 主要著作
+> - **1988 — "Situated Knowledges: The Science Question in Feminism and the Privilege of Partial Perspective" (*Feminist Studies*, 14(3), 575–599)** 批判传统科学客观性观念，指出知识生产具有局部视角与情境化特征；该框架被用于揭示全球大学学术卓越排名受纳入与排除政治塑造，仅能产出高等教育的部分表征。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013, p. 49)]]
 > - **2016 — *Staying with the Trouble: Making Kin in the Chthulucene*** 提出[[Sympoiesis|共生成]]、[[Response-ability|回应能力]]与 [[Haraway's SF|SF 叙事]]，开启[[Posthumanism|后人类主义]]的关系性伦理方向；该书被教育学者援引为构想晚期现代性替代教育与[[Beyond-Human Spatialities|超越人类空间性]]的核心思想资源。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 62)]][[Argument_Beech_2025_CE|(Beech et al., 2025, p. 192)]]
 
 ---
@@ -74,6 +77,7 @@ updated: 2026-12-09
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Amos_2022_Springer|Amos (2022)]] — 援引哈拉维 *Staying with the Trouble* 中的共生成、回应能力、SF 叙事与“稠密当下”，构想晚期现代性的替代教育愿景，并论证其与杜威教育思想的亲和性（pp. 62–63）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 援引哈拉维的[[Sympoiesis|共生成]]概念，为比较教育[[Beyond-Human Spatialities|超越人类空间性]]提供直接刻画人类与非人类空间联结的词汇（p. 192）。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 借用哈拉维（1988）对传统科学客观性的批判，论证所有学术卓越排名都受纳入与排除政治塑造，仅能呈现高等教育的局部表征（p. 49）。
 
 ---
 

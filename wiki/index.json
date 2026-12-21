@@ -22977,6 +22977,16 @@
     ]
   },
   {
+    "title": "Reverse Integration of Education, Science and Technology, and Talent",
+    "type": "concept",
+    "path": "wiki/concepts/science-policy/Reverse Integration of Education, Science and Technology, and Talent.md",
+    "aliases": [
+      "教育科技人才逆向整合路径",
+      "教育科技人才的逆向整合",
+      "国家战略需求牵引的逆向整合路径"
+    ]
+  },
+  {
     "title": "Reverse Matthew Effect in Academia",
     "type": "concept",
     "path": "wiki/concepts/science-policy/Reverse Matthew Effect in Academia.md",
@@ -25865,6 +25875,17 @@
       "三大创新政策范式",
       "Three Frames for Innovation Policy",
       "STI policy paradigms"
+    ]
+  },
+  {
+    "title": "Integration of Sci-Tech Innovation and Industrial Innovation",
+    "type": "concept",
+    "path": "wiki/concepts/university-industry-collaboration/Integration of Sci-Tech Innovation and Industrial Innovation.md",
+    "aliases": [
+      "科技创新与产业创新深度融合",
+      "科技创新和产业创新深度融合",
+      "科技创新与产业创新融合",
+      "Integration of Scientific and Technological Innovation with Industrial Innovation"
     ]
   },
   {
@@ -47236,6 +47257,17 @@
     "subtype": "policy"
   },
   {
+    "title": "Four Modernizations",
+    "type": "fact",
+    "path": "wiki/facts/china/Four Modernizations.md",
+    "aliases": [
+      "四个现代化",
+      "四个现代化战略目标",
+      "China's Four Modernizations"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Gaokao",
     "type": "fact",
     "path": "wiki/facts/china/Gaokao.md",
@@ -47669,6 +47701,17 @@
       "中国—东盟教育交流周",
       "东盟教育交流周",
       "CAECW"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Chinese Academy of Engineering Study on Training Innovative Engineers",
+    "type": "fact",
+    "path": "wiki/facts/china/Chinese Academy of Engineering Study on Training Innovative Engineers.md",
+    "aliases": [
+      "中国工程院创新型工程科技人才培养研究",
+      "创新型工程科技人才培养研究重大咨询专项",
+      "中国工程院“创新型工程科技人才培养研究”重大咨询专项"
     ],
     "subtype": "program"
   },

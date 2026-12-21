@@ -71,7 +71,7 @@ updated: 2026-12-20
 > [!dev-timeline] 组织发展历程
 > - **1990 — 创立与国际学生指南起步** 努齐奥·夸夸雷利创建企业，成为沃顿商学院最早获得校内办公空间的私营创业项目之一，起步产品为国际学生求职与升学指南。
 > - **2004 — 联合推出首版世界大学排行** 与《泰晤士高等教育增刊》（Times Higher Education Supplement，THES）联合发布首版世界大学排行榜（THES-QS World [[Global Universities Rankings|University Rankings]]），赋予学术同行声誉调查高达 50% 的加权比重，开创了声誉[[Questionnaire|问卷调查]]与客观[[Document|文献]]计量结合的全球排行模型（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 131]]）。
-> - **2009 — 独立运作世界大学排名体系** 与《泰晤士高等教育》正式分道扬镳，双方分别依托汤森路透等不同合作数据路径独立发布各自品牌的全球大学榜单（[[Times Higher Education World University Rankings]]）。
+> - **2009 — 独立运作世界大学排名体系** 与《泰晤士高等教育》正式分道扬镳，双方分别依托汤森路透等不同合作数据路径独立发布各自品牌的全球大学榜单（[[Times Higher Education World University Rankings]]）。此前自 2008 年起，*U.S. News and World Report* 曾直接采用 THE-QS 数据推出全球最佳大学排名。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013, p. 48)]]
 > - **2010s–至今 — 深度嵌入高教统计与政府国际招生决策** 除持续发布结合爱思唯尔 [[Scopus]] 引文数据的全球大学排名外（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 138]]），其掌握的年度国际学生调查数据（该项目最初由日本私营教育集团三井物产创立）更被[[Department for Education|英国教育部]]纳入数据驱动国际招生决策模型之中（[[Argument_Hardy_2023_CE|Hardy et al., 2023, p. 6]]）。
 
 ---
@@ -132,3 +132,4 @@ updated: 2026-12-20
 > - [[Argument_Boyadjieva_2022_Springer|Boyadjieva (2022)]] — 剖析其 2004 年联合创立世界大学排行的声誉加权模型、依托 Scopus 数据的强制入榜机制以及创始人对排名误用的自辩（pp. 131, 138）。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 揭示英国教育部在数据驱动招生决策中对该公司年度国际学生调查的依赖，剖析商业数据机构在公立高教基础设施中的角色（pp. 6, 12）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 援引其大学排行榜为例警示一维数值排序对教育系统复杂关联的遮蔽效应（p. 13）。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 拆解 2006 与 2009 年 THE-QS 六项指标权重（含 40% 学术同行评议与 10% 雇主评价、40% 计量与师生比、10% 国际化指标），指出其前 200 强独有的 62 所高校集中于欧洲与亚太新兴枢纽，并记录 2008 年起 *U.S. News* 采用该数据的事实（pp. 48–49, 51, 55）。

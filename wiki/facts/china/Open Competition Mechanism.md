@@ -11,7 +11,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 13
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Informationalization]]"
   - "[[Research Universities]]"
+  - "[[Integration of Sci-Tech Innovation and Industrial Innovation]]"
   - "[[Early-Career Researchers]]"
   - "[[Broad Agency Announcement]]"
   - "[[Technology Transfer]]"
@@ -41,7 +42,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-11-11
+updated: 2026-12-21
 ---
 
 ---
@@ -58,7 +59,7 @@ updated: 2026-11-11
 > “揭榜挂帅”是一种以产业应用与国家重大战略需求为牵引的科技攻关遴选管理机制；其核心在于破除申报主体的身份、职称、编制与所有制门槛，实行“英雄不论出处，谁有本事谁揭榜”，依托“需求方出题、能者答题、市场阅卷”推进关键核心技术攻坚与青年科技人才实战培养。[[Argument_Cheng_2026_KeJiChuangXin|(程楠等, 2026, p. 30)]]; [[Argument_Mo_2026_BNSFC|(莫申江等, 2026, p. 738)]]
 
 > [!policy-design] 政策设计
-> - **政策目标** 攻克产业发展和产业链安全中的关键核心技术瓶颈，打通科技创新与产业创新融合堵点，激发青年科技人才与各类创新主体的实战攻关活力。[[Argument_Cheng_2026_KeJiChuangXin|(程楠等, 2026, p. 30)]]
+> - **政策目标** 攻克产业发展和产业链安全中的关键核心技术瓶颈，打通[[Integration of Sci-Tech Innovation and Industrial Innovation|科技创新与产业创新融合]]堵点，激发青年科技人才与各类创新主体的实战攻关活力。[[Argument_Cheng_2026_KeJiChuangXin|(程楠等, 2026, p. 30)]]
 > - **适用对象** 面向全社会开放征集揭榜方，涵盖科技领军企业、专精特新中小企业、高校院所科研团队以及拥有技术解决能力的青年科技骨干。[[Argument_Zhang_2023_PHEI|(张寒旭等, 2023, p. 379)]]
 > - **政策工具** 重大科技专项定向发榜、产业联合研发资金、前瞻性探索财政配套、首台套装备采购政策倾斜及赛马制平行支持。[[Argument_Cheng_2026_KeJiChuangXin|(程楠等, 2026, pp. 30, 83)]]
 > - **约束机制** 里程碑式节点考核、以实际应用成效和产业化测试为准的验收标准、未达标动态淘汰与退款机制，实行目标考核与硬指标问责。

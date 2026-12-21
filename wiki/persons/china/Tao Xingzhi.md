@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: china
 person_region: "china"
-person_related_count: 16
+person_related_count: 18
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Quality Education]]"
+  - "[[Student Attitude]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Paradigm Wars]]"
   - "[[Pragmatism in China]]"
@@ -43,6 +44,7 @@ related_persons:
   - "[[Jiang Menglin]]"
   - "[[Hu Shi]]"
 related_facts:
+  - "[[Four Modernizations]]"
   - "[[New Education Movement]]"
 related_arguments:
   - "[[Argument_Zhou_2024_CE]]"
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-11-14
+updated: 2026-12-21
 ---
 
 ---
@@ -61,7 +63,7 @@ updated: 2026-11-14
 > - **代表贡献** 提出[[Scientific Attitude\|科学态度]]三大要素（基于客观事实、实验渐进精神、精细研究）；创办晓庄试验乡村师范；提出“生活即教育、社会即学校、教学做合一”本土化教育理论。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, pp.620–621]]）
 
 > [!citation-card] 人物定位的关键来源
-> 陶行知不仅是哥大留美网络的核心，更在1980年代充当了杜威思想被重新正名与接入“四个现代化”教育[[Discourse|话语]]的关键中介。（[[Argument_Schulte_2009_EncuentrosEducacion\|Schulte, 2009, pp.84–86]]）
+> 陶行知不仅是哥大留美网络的核心，更在1980年代充当了杜威思想被重新正名与接入“[[Four Modernizations|四个现代化]]”教育[[Discourse|话语]]的关键中介。（[[Argument_Schulte_2009_EncuentrosEducacion\|Schulte, 2009, pp.84–86]]）
 
 ---
 
@@ -73,7 +75,7 @@ updated: 2026-11-14
 > - **1925** 创办《新教育评论》（*Review of [[New Education Movement\|The New Education]]*），确立[[Scientific Attitude\|科学态度]]原则，取代激进民主政治路线。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, p.620]]）
 > - **1927** 创办南京晓庄试验乡村[[Normal School\|师范学校]]，践行“生活即教育”与乡村重建。
 > - **1946** 逝世于上海。
-> - **1981** 在当代中国学术界被重新评定为“批判性吸收杜威”的典范，为1980年代[[Quality Education\|素质教育]]与科学创新[[Discourse|话语]]奠基。（[[Argument_Schulte_2009_EncuentrosEducacion\|Schulte, 2009, pp.84–86]]）
+> - **1981** 在当代中国学术界被重新评定为“批判性吸收杜威”的典范，为 1980 年代[[Quality Education\|素质教育]]与科学创新[[Discourse|话语]]提供了思想依据。（[[Argument_Schulte_2009_EncuentrosEducacion\|Schulte, 2009, pp.84–86]]）
 
 ---
 
@@ -81,7 +83,7 @@ updated: 2026-11-14
 > - **1917–1922年 — 追随[[John Dewey\|杜威]]与新国家建构阶段** 呼应[[Jiang Menglin\|蒋梦麟]]的激进民主观，主张学校与政治分离并建构“小共和国”。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, p.619]]）
 >   - **代表著作** 《新教育之要旨》（1919）。
 >   - **关键概念** 新教育、民主公民。
-> - **1923–1928年 — “[[Scientific Attitude\|科学态度]]”确立与本土化转向阶段** 创办《新教育评论》，以“科学态度”取代“民主”原则，批判保守的“衣食主义”转译。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, pp.620–621]]）
+> - **1923–1928年 — “[[Scientific Attitude\|科学态度]]”确立与本土化转向阶段** 创办《新教育评论》，以“科学[[Student Attitude|态度]]”取代“民主”原则，批判保守的“衣食主义”转译。（[[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, pp.620–621]]）
 >   - **代表著作** 《新教育评论发刊词》（1925）、《伪知识阶级》（1927）。
 >   - **关键概念** [[Scientific Attitude\|科学态度]]、衣食主义批判、国情适应。
 >   - **阶段转向** 从激进政治民主转向客观事实与渐进实验方法。
@@ -107,7 +109,7 @@ updated: 2026-11-14
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 开创了中国“生活教育”理论体系与[[Scientific Attitude\|科学态度]]方法论闭环。
+> - **理论路径** 提出“生活教育”理论，强调在日常生活中依据事实、通过实验培养[[Scientific Attitude\|科学态度]]。
 > - **实践路径** 创办晓庄乡村师范，推动民国平民教育与乡村建设运动。
 > - **1980年代[[Discourse|话语]]重构** 1980年代初中国学术界通过“重新评价陶行知批判性吸收[[John Dewey\|杜威]]”间接解封了杜威思想的合法性，并为邓小平四个现代化提供了教育话语支撑。（[[Argument_Schulte_2009_EncuentrosEducacion\|Schulte, 2009, pp.84–86]]）
 
@@ -118,7 +120,7 @@ updated: 2026-11-14
 ---
 
 > [!person-network] 关系网络
-> - **师承／合作者** [[John Dewey]] — 导师；[[Hu Shi]]、[[Jiang Menglin]] — 哥大校友网络与[[New Education Movement\|新教育运动]]同仁。
+> - **师承与合作关系** [[John Dewey]] 是陶行知的导师。[[Hu Shi]] 和 [[Jiang Menglin]] 是他的哥伦比亚大学校友，也同他一起参与了[[New Education Movement\|新教育运动]]。
 > - **继承者／研究者** 陈汉才（1981） — 1980年代陶行知评价重构者。（[[Argument_Schulte_2009_EncuentrosEducacion\|Schulte, 2009, p.85]]）
 
 ---

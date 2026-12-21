@@ -7,7 +7,7 @@ title: "Argument_Qu_2026_MEM"
 argument_key: "Argument_Qu_2026_MEM"
 argument_display_title: "统筹推进教育科技人才一体发展的体制机制改革初探"
 argument_kind: "journal-article"
-argument_related_count: 24
+argument_related_count: 28
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[National Innovation System]]"
   - "[[World Higher Education Center]]"
   - "[[Important World Education Center]]"
+  - "[[Reverse Integration of Education, Science and Technology, and Talent]]"
   - "[[Top-Notch Innovative Talent]]"
   - "[[Higher Education Enrollment Structure by Level]]"
   - "[[Organized Scientific Research]]"
@@ -38,16 +39,19 @@ related_concepts:
   - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Lifelong Learning]]"
   - "[[Quality Education]]"
-  - "[[New Quality Productive Forces]]"
   - "[[Research Question]]"
+  - "[[Integration of Sci-Tech Innovation and Industrial Innovation]]"
+  - "[[New Quality Productive Forces]]"
 related_facts:
   - "[[Communique of the Third Plenary Session of the 20th CPC Central Committee]]"
   - "[[20th National Congress Report 2022]]"
+  - "[[Four Modernizations]]"
   - "[[Strategy for Invigorating China Through Science and Education]]"
   - "[[University of Bologna]]"
   - "[[Morrill Land-Grant Act of 1862]]"
   - "[[National Innovation-Driven Development Strategy]]"
   - "[[Higher Education Expansion in China 1999]]"
+  - "[[Chinese Academy of Engineering Study on Training Innovative Engineers]]"
 sources:
   - "[[sources/Qu_2026_MEM|Qu_2026_MEM]]"
 status: draft
@@ -110,7 +114,7 @@ updated: 2026-12-21
 > [!sub-claim] 1. 各级教育为科技现代化奠定基础
 
 > [!timeline] 经济建设越来越依靠劳动者的知识和技能
-> - **1982 年** 十二大把科学技术现代化视为四个现代化的关键。为此，国家既要普及初等教育，也要加强中等职业教育和高等教育（《中国共产党历次代表大会数据库》, n.d.）。
+> - **1982 年** 十二大把科学技术现代化视为[[Four Modernizations|四个现代化]]的关键。为此，国家既要普及初等教育，也要加强中等职业教育和高等教育（《中国共产党历次代表大会数据库》, n.d.）。
 > - **1987 年** 十三大把发展科技和教育列为经济发展战略的首要任务，强调经济建设要靠科技进步和劳动者素质的提高（《中国共产党历次代表大会数据库》, n.d.）。
 > - **1992 年** 十四大把“加速科技进步，大力发展教育，充分发挥知识分子的作用”列为十项主要任务中的第四项（《中国共产党历次代表大会数据库》, n.d.）。
 > - **1997 年** 十五大在部署经济体制改革和经济发展时，提出实施[[Strategy for Invigorating China Through Science and Education|科教兴国战略]]和可持续发展战略。
@@ -197,13 +201,15 @@ updated: 2026-12-21
 >
 > - **1964 年将现代科学技术列入四个现代化**
 >
->   周恩来在第三届全国人民代表大会第一次会议上提出“四个现代化”的战略目标，把现代科学技术与现代农业、现代工业和现代国防并列。科学技术既是其他领域实现现代化的条件，本身也成为国家建设的目标（“周恩来总理的政府工作报告”, 1965, pp. 3–16）。
+>   周恩来在第三届全国人民代表大会第一次会议上提出“[[Four Modernizations|四个现代化]]”的战略目标，把现代科学技术与现代农业、现代工业和现代国防并列。科学技术既是其他领域实现现代化的条件，本身也成为国家建设的目标（“周恩来总理的政府工作报告”, 1965, pp. 3–16）。
 >
 > - **改革开放后确立科教兴国战略**
 >
 >   邓小平（Deng Xiaoping）强调科学技术现代化是四个现代化的关键，并提出科学技术是第一生产力（贺钦和袁若南, 2024）。1995 年，全国科学技术大会提出科教兴国战略，随后党的十五大将其确立为国家战略。党的二十大进一步提出深入实施科教兴国战略、人才强国战略和[[National Innovation-Driven Development Strategy|创新驱动发展战略]]。
 
 > [!case] 中国按项目所需的专长选人
+> 中国在追赶先进技术时，曾按国家战略需求[[Reverse Integration of Education, Science and Technology, and Talent|逆向整合教育、科技与人才]]。国家先确定攻关任务，再按任务需要组织人才，学校据此调整培养方向。
+>
 > **组建队伍** 在资源有限的条件下，国家可以优先攻克少数紧迫的技术难题。确定项目后，组织者按所需专长选人，既从国内选拔人才，也吸收海外学成归国者。
 >
 > **培养人才** 团队在攻关中发现哪些专长最为紧缺，高校就能据此调整专业和课程。年轻成员也有机会在项目中学习怎样解决实际问题。
@@ -294,7 +300,7 @@ updated: 2026-12-21
 > [!case] 受访院士通常在四十岁左右开始主持工程
 > **毕业后怎样成长** [[Qian Xuesen's Question|钱学森之问]]（Qian Xuesen’s Question）引发了人们对大学人才培养质量的反思。要解释为什么有些人能成长为杰出的工程师，还得看他们毕业后加入了怎样的团队，有没有机会参与重大项目，何时开始独立主持工程。有时，工作环境和社会条件对个人成长的影响可能更大。
 >
-> **中国工程院的调查** 2007 年，中国工程院成立课题组，调查了 250 多名院士的成长经历。课题组把他们首次取得代表性成果、开始主持工程以及获得同行认可的时间放在一起比较，发现这些经历往往相隔多年（中国工程院“创新人才”项目组, 2010）。
+> **中国工程院的调查** 2007 年，[[Chinese Academy of Engineering Study on Training Innovative Engineers|中国工程院“创新型工程科技人才培养研究”重大咨询专项]]启动。课题组调查了 250 多名院士的成长经历。研究人员把他们首次取得代表性成果、开始主持工程以及获得同行认可的时间放在一起比较，发现这些经历往往相隔多年（中国工程院“创新人才”项目组, 2010）。
 
 > [!timeline] 受访院士往往先主持工程再获得同行认可
 > - **毕业后 10–15 年** 受访者一般在这时开始发表代表作，或取得有影响的科研成果。
@@ -381,6 +387,8 @@ updated: 2026-12-21
 > [!sub-claim] 3. 企业应在立项时提出技术难题
 
 > [!pathways] 让企业参与选题和岗位培养
+> 企业在立项时参与确定[[Research Question|研究问题]]，是推动[[Integration of Sci-Tech Innovation and Industrial Innovation|科技创新与产业创新深度融合]]的一种做法。
+>
 > - **国家和地方确定重点** 国家集中科研力量攻克制约发展的关键技术。各地发展[[New Quality Productive Forces|新质生产力]]（New Quality Productive Forces），要从本地产业条件出发，找出妨碍产业发展的技术难题，据此制定产业规划。
 > - **企业提出难题** 产业规划确定大致方向，企业进一步说明生产中遇到了什么困难。科研人员在选题时了解成果将用于何处，便能有针对性地寻找解决办法。
 > - **用人单位提供实践机会** 用人单位应让年轻人在竞争和实践中增长才干，并支持高校科研人员和企业研发人员双向流动，使他们能在不同岗位上继续学习。

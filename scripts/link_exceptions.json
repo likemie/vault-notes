@@ -4480,5 +4480,11 @@
       "sentence": "**全球排名具有明确的地缘追赶起源** 21 世纪初世界大学排名的兴起受到中国建立对标美国研究型大学标尺的强烈驱动，体现了新自由主义化与霸权制度模仿逻辑。",
       "target": "wiki/concepts/political-economy-geopolitics/Institutional Mimesis.md"
     }
+  ],
+  "wiki/facts/china/Chinese Academy of Engineering Study on Training Innovative Engineers.md": [
+    {
+      "sentence": "**2010 年** 中国工程院“创新人才”项目组在《高等工程教育研究》第 1 期第 1–19 页发表《走向创新：创新型工程科技人才培养研究》。",
+      "target": "wiki/concepts/higher-education/Engineering Education.md"
+    }
   ]
 }
