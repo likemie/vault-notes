@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "draft",
+      "path": "output/est-2026-annual-report/draft.md"
+    },
+    {
       "basename": "Argument_Liu_Qiu_2026_JECNUES",
       "path": "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Peng_2015_RED",
       "path": "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
-    },
-    {
-      "basename": "Argument_Wu_2021_OER",
-      "path": "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
     }
   ],
   "omittedPaths": [],

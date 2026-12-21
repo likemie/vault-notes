@@ -19520,12 +19520,13 @@
       "title": ""
     },
     "Bryman, 2007b": {
-      "doi": "",
+      "doi": "10.1080/13645570600655282",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md",
+        "wiki/concepts/research-methodology/Research Question.md"
       ],
-      "title": ""
+      "title": "The research question in social research: what is its role?"
     },
     "Brynjolfsson & McAfee, 2014": {
       "doi": "",
@@ -33695,14 +33696,6 @@
       "seen_in": [],
       "title": "A meta-analysis on the effects of reading media on reading comprehension."
     },
-    "Delors, 1996": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md"
-      ],
-      "title": ""
-    },
     "Delors, 1998": {
       "doi": "",
       "isbn": "",
@@ -39308,14 +39301,6 @@
       ],
       "title": ""
     },
-    "Elfert, 2015": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md"
-      ],
-      "title": ""
-    },
     "Elfert, 2017": {
       "doi": "",
       "isbn": "",
@@ -44597,7 +44582,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md",
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/educational-philosophy/Tacit Knowledge.md",
         "wiki/concepts/political-economy-geopolitics/Knowledge-Based Economy.md",
         "wiki/concepts/research-methodology/Discipline-Based Theory.md",
@@ -81244,7 +81228,6 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch06.md",
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/educational-psychology/Attitude Towards Content Domains.md",
         "wiki/concepts/educational-psychology/Student Attitude.md",
         "wiki/facts/global/TIMSS.md"
@@ -95276,7 +95259,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/persons/canada/Karen Mundy.md"
       ],
       "title": ""
@@ -98527,7 +98509,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/higher-education/Employability.md",
         "wiki/concepts/sociology-of-education/Boarding Schools.md",
         "wiki/concepts/sociology-of-education/Migrant Children.md"
@@ -101214,18 +101195,18 @@
       "doi": "10.46743/2160-3715/2006.1663",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Research Question.md",
         "wiki/methods/mixed/Convergent Design.md"
       ],
       "title": "Linking research questions to mixed methods data analysis procedures"
     },
     "Onwuegbuzie & Leech, 2006a": {
-      "doi": "",
+      "doi": "10.46743/2160-3715/2006.1663",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md",
+        "wiki/concepts/research-methodology/Research Question.md"
       ],
-      "title": ""
+      "title": "Linking research questions to mixed methods data analysis procedures"
     },
     "Onwuegbuzie & Leech, 2006b": {
       "doi": "",
@@ -102789,7 +102770,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Beech_2009_GlobalGarden.md",
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/educational-policy-reform/Performance Indicators.md",
         "wiki/facts/global/Delors Report.md",
         "wiki/facts/global/OECD.md",
@@ -102846,7 +102826,6 @@
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Sobe_Fischer_2009_MobilityMigration.md",
         "wiki/concepts/comparative-education/European Education Space.md",
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/higher-education/Employability.md",
         "wiki/concepts/university-industry-collaboration/Competitiveness.md",
         "wiki/facts/eu/Erasmus Programme.md"
@@ -136954,14 +136933,6 @@
       ],
       "title": ""
     },
-    "UNESCO Faure, 1972": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md"
-      ],
-      "title": ""
-    },
     "UNESCO IIEP Dakar, 2025": {
       "doi": "",
       "isbn": "",
@@ -138696,7 +138667,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/higher-education/Employability.md"
       ],
       "title": ""
@@ -154858,22 +154828,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Evidence-Based Policy-Making.md"
-      ],
-      "title": ""
-    },
-    "皇家学会, 2026": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md"
-      ],
-      "title": ""
-    },
-    "皇家学会, 2026b": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md"
       ],
       "title": ""
     },

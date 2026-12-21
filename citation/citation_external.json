@@ -7657,9 +7657,7 @@
     "Deleuze, 1994": "Deleuze, 1994",
     "Delgado et al. (2018)": "Delgado et al., 2018",
     "Delgado et al., 2018": "Delgado et al., 2018",
-    "Delors (1996)": "Delors, 1996",
     "Delors (1998)": "Delors, 1998",
-    "Delors, 1996": "Delors, 1996",
     "Delors, 1998": "Delors, 1998",
     "Demack (2016)": "Demack, 2016",
     "Demack (2019)": "Demack, 2019",
@@ -8949,11 +8947,9 @@
     "Elfers et al., 2006": "Elfers et al., 2006",
     "Elfert & Ydesen (2023)": "Elfert & Ydesen, 2023",
     "Elfert & Ydesen, 2023": "Elfert & Ydesen, 2023",
-    "Elfert (2015)": "Elfert, 2015",
     "Elfert (2017)": "Elfert, 2017",
     "Elfert (2019)": "Elfert, 2019",
     "Elfert (2023)": "Elfert, 2023",
-    "Elfert, 2015": "Elfert, 2015",
     "Elfert, 2017": "Elfert, 2017",
     "Elfert, 2019": "Elfert, 2019",
     "Elfert, 2023": "Elfert, 2023",
@@ -23001,14 +22997,12 @@
     "Onwuegbuzie & Leech (2005)": "Onwuegbuzie & Leech, 2005",
     "Onwuegbuzie & Leech (2006a)": "Onwuegbuzie & Leech, 2006a",
     "Onwuegbuzie & Leech (2006b)": "Onwuegbuzie & Leech, 2006b",
-    "Onwuegbuzie & Leech (2006c)": "Onwuegbuzie & Leech, 2006c",
     "Onwuegbuzie & Leech (2007)": "Onwuegbuzie & Leech, 2007",
     "Onwuegbuzie & Leech, 2005": "Onwuegbuzie & Leech, 2005",
     "Onwuegbuzie & Leech, 2005a": "Onwuegbuzie & Leech, 2005",
-    "Onwuegbuzie & Leech, 2006": "Onwuegbuzie & Leech, 2006c",
-    "Onwuegbuzie & Leech, 2006a": "Onwuegbuzie & Leech, 2006a",
-    "Onwuegbuzie & Leech, 2006b": "Onwuegbuzie & Leech, 2006b",
-    "Onwuegbuzie & Leech, 2006c": "Onwuegbuzie & Leech, 2006c",
+    "Onwuegbuzie & Leech, 2006": "Onwuegbuzie & Leech, 2006b",
+    "Onwuegbuzie & Leech, 2006a": "Onwuegbuzie & Leech, 2006b",
+    "Onwuegbuzie & Leech, 2006b": "Onwuegbuzie & Leech, 2006a",
     "Onwuegbuzie & Leech, 2007": "Onwuegbuzie & Leech, 2007",
     "Oodgeroo (1970)": "Oodgeroo, 1970",
     "Oodgeroo, 1970": "Oodgeroo, 1970",
@@ -31163,8 +31157,6 @@
     "UNESCO (2026)": "UNESCO, 2026",
     "UNESCO Dakar (2025)": "UNESCO Dakar, 2025",
     "UNESCO Dakar, 2025": "UNESCO Dakar, 2025",
-    "UNESCO Faure (1972)": "UNESCO Faure, 1972",
-    "UNESCO Faure, 1972": "UNESCO Faure, 1972",
     "UNESCO IIEP (2025)": "UNESCO IIEP, 2025",
     "UNESCO IIEP Dakar (2025)": "UNESCO IIEP Dakar, 2025",
     "UNESCO IIEP Dakar, 2025": "UNESCO IIEP Dakar, 2025",
@@ -35332,11 +35324,6 @@
     "界定最小与最大分析单位, 2009": "界定最小与最大分析单位, 2009",
     "白皮书 (1999)": "白皮书, 1999",
     "白皮书, 1999": "白皮书, 1999",
-    "皇家学会 (2026a)": "皇家学会, 2026a",
-    "皇家学会 (2026b)": "皇家学会, 2026b",
-    "皇家学会, 2026": "皇家学会, 2026a",
-    "皇家学会, 2026a": "皇家学会, 2026a",
-    "皇家学会, 2026b": "皇家学会, 2026b",
     "盛晓娟 (2012)": "盛晓娟, 2012",
     "盛晓娟, 2012": "盛晓娟, 2012",
     "相对主义与后现代认识论批判 (2015)": "相对主义与后现代认识论批判, 2015",
@@ -68834,15 +68821,16 @@
         "Bryman, 2007b",
         "Bryman (2007b)"
       ],
-      "doi": "",
+      "doi": "10.1080/13645570600655282",
       "identity_keys": [
         "Bryman, 2007b"
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md",
+        "wiki/concepts/research-methodology/Research Question.md"
       ],
-      "title": ""
+      "title": "The research question in social research: what is its role?"
     },
     "Brynjolfsson & McAfee, 2014": {
       "aliases": [
@@ -92721,21 +92709,6 @@
       "seen_in": [],
       "title": "A meta-analysis on the effects of reading media on reading comprehension."
     },
-    "Delors, 1996": {
-      "aliases": [
-        "Delors, 1996",
-        "Delors (1996)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Delors, 1996"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md"
-      ],
-      "title": ""
-    },
     "Delors, 1998": {
       "aliases": [
         "Delors, 1998",
@@ -102233,21 +102206,6 @@
       ],
       "title": ""
     },
-    "Elfert, 2015": {
-      "aliases": [
-        "Elfert, 2015",
-        "Elfert (2015)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Elfert, 2015"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md"
-      ],
-      "title": ""
-    },
     "Elfert, 2017": {
       "aliases": [
         "Elfert, 2017",
@@ -111133,7 +111091,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md",
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/educational-philosophy/Tacit Knowledge.md",
         "wiki/concepts/political-economy-geopolitics/Knowledge-Based Economy.md",
         "wiki/concepts/research-methodology/Discipline-Based Theory.md",
@@ -172631,7 +172588,6 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch06.md",
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/educational-psychology/Attitude Towards Content Domains.md",
         "wiki/concepts/educational-psychology/Student Attitude.md",
         "wiki/facts/global/TIMSS.md"
@@ -196120,7 +196076,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/persons/canada/Karen Mundy.md"
       ],
       "title": ""
@@ -201653,7 +201608,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/higher-education/Employability.md",
         "wiki/concepts/sociology-of-education/Boarding Schools.md",
         "wiki/concepts/sociology-of-education/Migrant Children.md"
@@ -206161,21 +206115,6 @@
       ],
       "doi": "",
       "identity_keys": [
-        "Onwuegbuzie & Leech, 2006a"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md"
-      ],
-      "title": ""
-    },
-    "Onwuegbuzie & Leech, 2006b": {
-      "aliases": [
-        "Onwuegbuzie & Leech, 2006b",
-        "Onwuegbuzie & Leech (2006b)"
-      ],
-      "doi": "",
-      "identity_keys": [
         "Onwuegbuzie & Leech, 2006b"
       ],
       "isbn": "",
@@ -206188,17 +206127,19 @@
       ],
       "title": ""
     },
-    "Onwuegbuzie & Leech, 2006c": {
+    "Onwuegbuzie & Leech, 2006b": {
       "aliases": [
-        "Onwuegbuzie & Leech, 2006c",
-        "Onwuegbuzie & Leech (2006c)"
+        "Onwuegbuzie & Leech, 2006b",
+        "Onwuegbuzie & Leech (2006b)"
       ],
       "doi": "10.46743/2160-3715/2006.1663",
       "identity_keys": [
-        "Onwuegbuzie & Leech, 2006"
+        "Onwuegbuzie & Leech, 2006",
+        "Onwuegbuzie & Leech, 2006a"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md",
         "wiki/concepts/research-methodology/Research Question.md",
         "wiki/methods/mixed/Convergent Design.md"
       ],
@@ -208828,7 +208769,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Beech_2009_GlobalGarden.md",
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/educational-policy-reform/Performance Indicators.md",
         "wiki/facts/global/Delors Report.md",
         "wiki/facts/global/OECD.md",
@@ -208924,7 +208864,6 @@
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Sobe_Fischer_2009_MobilityMigration.md",
         "wiki/concepts/comparative-education/European Education Space.md",
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/higher-education/Employability.md",
         "wiki/concepts/university-industry-collaboration/Competitiveness.md",
         "wiki/facts/eu/Erasmus Programme.md"
@@ -266419,21 +266358,6 @@
       ],
       "title": ""
     },
-    "UNESCO Faure, 1972": {
-      "aliases": [
-        "UNESCO Faure, 1972",
-        "UNESCO Faure (1972)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "UNESCO Faure, 1972"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md"
-      ],
-      "title": ""
-    },
     "UNESCO IIEP Dakar, 2025": {
       "aliases": [
         "UNESCO IIEP Dakar, 2025",
@@ -269342,7 +269266,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md",
         "wiki/concepts/higher-education/Employability.md"
       ],
       "title": ""
@@ -296984,36 +296907,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Evidence-Based Policy-Making.md"
-      ],
-      "title": ""
-    },
-    "皇家学会, 2026a": {
-      "aliases": [
-        "皇家学会, 2026a",
-        "皇家学会 (2026a)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "皇家学会, 2026"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md"
-      ],
-      "title": ""
-    },
-    "皇家学会, 2026b": {
-      "aliases": [
-        "皇家学会, 2026b",
-        "皇家学会 (2026b)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "皇家学会, 2026b"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-philosophy/Lifelong Learning.md"
       ],
       "title": ""
     },
