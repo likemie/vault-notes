@@ -4516,5 +4516,19 @@
       "sentence": "从社会科学观察、测量精度与行为激励原理出发，提炼八项评估准则（六项数据质量准则与两项行为效应准则）。",
       "target": "wiki/methods/qualitative/Observation Method.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md": [
+    {
+      "sentence": "唯一高私有化却超常发挥的例外；前 100 强远超经济实力，前 500 强却偏弱，暴露高度竞争体制把资源过度堆向顶尖名校，削弱了地方知识经济。",
+      "target": "wiki/concepts/educational-policy-reform/Local Knowledge in Evidence-Based Policy.md"
+    },
+    {
+      "sentence": "**英语霸权与美式引文圈子** 交大总分的 60% 押在自然、社会与人文学科的发文和引文上（权威期刊引文 20%、*Nature* 与 *Science* 发文 20%、汤森 ISI 高被引科学家 HiCi 数量 20%）。",
+      "target": "wiki/concepts/comparative-education/Import Substitution Industrialisation.md"
+    },
+    {
+      "sentence": "2003 国民总收入 GNI（十亿 PPP 美元）",
+      "target": "wiki/concepts/educational-policy-reform/Public-Private Partnership.md"
+    }
   ]
 }

@@ -12,7 +12,7 @@ argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 authors:
-  - "Marginson, S."
+  - "[[Simon Marginson|Marginson, S.]]"
 source_language: en
 journal: European Journal of Education
 citation: "Marginson, S. (2014). University rankings and social science. European Journal of Education, 49(1), 45–59. https://doi.org/10.1111/ejed.12061"
@@ -82,7 +82,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -95,7 +95,7 @@ updated: 2026-12-21
 
 > [!concept-lens] 阅读透镜
 > - **对象** 全球六大代表性大学排名体系，包括[[Academic Ranking of World Universities|世界大学学术排名]]（Academic Ranking of World Universities，ARWU）、莱顿大学排名、QS、SCImago、THE 与 U-Multirank。
-> - **张力** 一方面排名迎合人类对相对社会地位的普遍欲望并填补跨国数据空白，另一方面任意权重、主观声誉调查与零和竞赛格局将地位游戏推向与实质绩效脱节的自我循环。
+> - **张力** 一方面排名迎合人类对相对社会地位的普遍欲望并填补跨国数据空白，另一方面任意权重、主观[[Reputational Survey|声誉调查]]与零和竞赛格局将地位游戏推向与实质绩效脱节的自我循环。
 > - **贡献** 建构了兼顾社会科学数据质量（六项准则）与绩效行为引导（两项准则）的八维评价框架，完成了对六大全球排名系统的逐项拆解、横向评级与务实改革路径设计。
 
 ---
@@ -155,7 +155,7 @@ updated: 2026-12-21
 > [!factors] 全球排名为何牢牢抓住大学
 > - **填补跨国数据缺口与简化认知** 自 2003 年上海 ARWU 诞生以来，在各国自视为竞争国家、跨国比较（OECD, 2013a, 2013b）日益盛行的语境下，排名将复杂晦涩的大学世界转化为类似足球联赛积分表般简单、透明且易记的数字，并制造出让昔日孤高学府接受公众问责的民主化观感。
 > - **迎合普遍的地位欲望** 亚当·斯密（Adam Smith）曾指出改善自身处境的欲望伴随人的一生（Smith, 1776/1979, p. 441）；结合相对社会地位研究（Hirsch, 1976; Bourdieu, 1986），排名通过排列机构等级直接调节毕业生文凭的相对价值，深入嵌入社会地位文化。
-> - **成为超越国家指令的普遍绩效标尺** 除部分国家既有的国内排名根源，例如《美国新闻与世界报道》（US News and World Report，USNWR）（USNWR, 2013）之外，全球排名主要由出版业非国家组织或大学自身运营，对大学实际行为的塑造威力堪比国家监管。[[European University Association|欧洲大学协会]]报告指出排名迫使高校无法回避国内外比较并改变其运作方式（Rauhvargers, 2011, p. 68）；[[Ellen Hazelkorn|埃伦·黑兹尔科恩]]（Ellen Hazelkorn）调查发现，排位已成为[[Research Universities|研究型大学]]校长首要的[[Performance Indicators|绩效指标]]，重要性甚至超过学生人数或财政收入（Hazelkorn, 2008, 2011）。
+> - **成为超越国家指令的普遍绩效标尺** 除部分国家既有的国内排名根源，例如[[US News and World Report|《美国新闻与世界报道》]]（US News and World Report，USNWR）（USNWR, 2013）之外，全球排名主要由出版业非国家组织或大学自身运营，对大学实际行为的塑造威力堪比国家监管。[[European University Association|欧洲大学协会]]报告指出排名迫使高校无法回避国内外比较并改变其运作方式（Rauhvargers, 2011, p. 68）；[[Ellen Hazelkorn|埃伦·黑兹尔科恩]]（Ellen Hazelkorn）调查发现，排位已成为[[Research Universities|研究型大学]]校长首要的[[Performance Indicators|绩效指标]]，重要性甚至超过学生人数或财政收入（Hazelkorn, 2008, 2011）。
 > - **固化起跑线不平等与领先者优势** 尽管多数教师轻视排名（认为标准错误、窄化高教目标、加剧竞争或方法有缺陷），部分校长声称超然其外，但排名持续将声望、资金与人才推向头部名校，使外围高校、新兴大学与后发国家难以突破既定格局。
 
 > [!tension] 为什么现在只能改排名，没法废排名
@@ -193,8 +193,8 @@ updated: 2026-12-21
 > - **全面性（Comprehensiveness）**
 >   综合排名应尽可能涵盖大学的全部职能；科研专门排名则应尽可能涵盖所有学科、全部投入与产出类型、研究生科研数量与质量，以及科研对教学、地方、城市、区域、国家经济与他国的积极影响。但全面性必须服从于客观性等准则，不得借无效指标强行凑齐维度。
 > - **特异性（Particularity）**
->   对特定质量 A 的测量不得被其他质量（B、C、D）折抵或替代，除非两者在现实中部分或全部等同。这一准则同时排除了两类常见谬误：一是代理指标（例如以师生比替代教学质量，或以男性数据替代全体性别数据）；二是任意权重的复合指标。仅当多项特质在现实中构成可识别且与模型比例相称的整体时方可合并。
-> - **序数比例性（Ordinal proportionality）**
+>   对特定质量 A 的测量不得被其他质量（B、C、D）折抵或替代，除非两者在现实中部分或全部等同。这一准则同时排除了两类常见谬误：一是[[Proxy Indicator|代理指标]]（例如以师生比替代教学质量，或以男性数据替代全体性别数据）；二是任意权重的复合指标。仅当多项特质在现实中构成可识别且与模型比例相称的整体时方可合并。
+> - **[[Ordinal Proportionality|序数比例性]]（Ordinal proportionality）**
 >   序数排位不得夸大院校之间的微小差异。例如当第 300 名梯队的各校实力相差无几时，将其纵向排列进陡峭的单列联赛表缺乏合理理由。
 
 > [!example] 反例：把预算和论文各算一半为何行不通

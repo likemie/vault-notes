@@ -44,7 +44,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -107,6 +107,7 @@ updated: 2026-12-21
 
 > [!method-limits] 方法局限
 > - **权重主观性与信息遮蔽** 等权加权假定各维度在理论上同等重要，但总指数上升可能掩盖单个维度的滞后（需配合雷达图分维诊断）。
+> - **虚假波动（Fake Volatility）** 在低相关多指标叠加密集分数分布的综合榜单（如 [[Quacquarelli Symonds|QS]] 与 [[Times Higher Education World University Rankings|THE]]）中，微小变化、年度调查回收随机波动以及方法调整会共同引发剧烈名次跳动；一旦改动任意权重（例如引文权重改 10%、国际化权重改 20%），排位便在真实绩效未变的情况下大幅重排（Gladwell, 2011）。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
 > - **跨期极值依赖** 采用样本期极值作为无上限指标的参照时，若样本时间窗延长或出现新的极值，历史期标准化得分会随之重算。
 
 ---

@@ -7,6 +7,8 @@ aliases:
   - 篇均引文相对标准化
   - Relative Citation Indicator
   - Field-Normalized Citation Impact
+  - field normalisation
+  - normalised impact
 summary: "科学计量学与科技评价领域用于消除学科差异与出版年级偏差的量化标准化方法；通过将特定论著的原始引文计数 c 除以所属二级学科分类同年度发表成果的基线平均被引数 ⟨c⟩，输出无量纲相对影响力比值 cf = c / ⟨c⟩，使跨学科、跨历史周期的学术成果影响力评估具备统计学可比性。"
 type: method
 method_type: quantitative
@@ -57,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-11-11
+updated: 2026-12-22
 ---
 
 ---
@@ -95,6 +97,7 @@ updated: 2026-11-11
 > [!dev-timeline] 方法演变
 > - **1965 — 早期原始引文批判** [[Derek de Solla Price|普赖斯]]发现不同学科文献引用密度相差巨大，警示绝对被引指标用于跨学科横向评聘存在严重制度陷阱。(Price, 1965, pp. 510–515)
 > - **2008 — 相对比值与普适曲线建立** Radicchi、Fortunato 与 Castellano 正式提出用 $c_f = c / \langle c \rangle$ 实施归一化，证明该比值能将各学科分布统一至均值参数 $\mu \approx -0.27$、方差参数 $\sigma \approx 1.25$ 的通用对数正态模型。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Radicchi et al., 2008, pp. 177–179)]]
+> - **2013–2014 — 全球大学排名应用与透明度讨论** [[CWTS Leiden Ranking|莱顿大学排名]]同时提供原始值与学科归一化值（field-normalised basis），[[SCImago Institutions Rankings|SCImago 机构排名]]则以归一化影响力（normalised impact）衡量调整学科差异后的篇均引文水平；这类单一指标体系在社会科学质量上领先于加权复合榜单，但非专业读者难以直观理解归一化调整过程。[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
 > - **2018 — 科学学全景综述与客观基准整合** [[Santo Fortunato|桑托·福图纳托]]（Santo Fortunato）等在《科学》（*Science*）综述中，将篇均引文相对标准化确立为跨学科客观评价的基准[[Paradigm|范式]]，论证其消解学科容量差异、导出普适对数正态引文主曲线的机制。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, pp. 4–5)]]
 > - **2021 — 科学学跨领域比对推广** [[Dashun Wang|王大顺]]与[[Albert-László Barabási|巴拉巴西]]系统总结相对引文标准化方法在比较历史经典论著与当代突破中的实践范例，确立其作为科学学基础度量工具的规范地位。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 177–180)]]
 > - **2023 — 亿级开放数据湖工程实现** Lin et al. 在 [[SciSciNet]] 中集成 19 个一级学科与 292 个二级学科分类体系，将相对引文标准化（$c_f$）作为全库出版物及学者、机构层级引文对齐的关键预计算基准，验证了跨领域评价在超大规模真实数据中的实用性。[[Argument_Lin_2023_SciData|(Lin et al., 2023, pp. 2–6)]]
@@ -264,3 +267,4 @@ updated: 2026-11-11
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 在《科学》科学学纲领综述中系统评述相对引文标准化方法，指出将成果引文数 $c$ 除以同领域同年篇均引文 $c_0$ 能够消除学科容量差异，使跨学科引文分布坍缩至对数正态主曲线。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit07|Wang & Barabási (2021)]] — 运用相对引文标准化方法消除发育生物学与航空航天工程之间的跨学科测量鸿沟，证实 1978 年获得 32 次引用的计算几何论著相比 2002 年获得 100 次引用的生物医学成果具有更高的相对学术穿透力（pp. 177–180）。
 > - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 在 SciSciNet 1.34 亿篇文献与 292 个细分领域中工程化落地相对引文标准化计算口径，结合 10 年被引窗口与学者/机构均值，消除跨学科跨历史周期的引文尺度鸿沟。
+> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 评析莱顿大学排名（field-normalised basis）与 SCImago（normalised impact）的学科归一化指标，肯定其客观性与特异性优势，同时指出算法对非专业用户不够直观。

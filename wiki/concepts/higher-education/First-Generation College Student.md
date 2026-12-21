@@ -81,7 +81,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: "2026-11-17"
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -197,6 +197,7 @@ updated: 2026-12-21
 > [!dev-timeline] 概念演变
 > - **1980 年代 — 法定定义与政策界定** 美国联邦[[Higher Education Act of 1965|高等教育法]]案修订（TRIO 计划）正式确立第一代大学生定义，作为国家级高等教育公平扶持的核心资助对象。
 > - **1990–2000 年代 — 院校留存与适应研究** Terenzini、Pascarella 等学者通过大规模[[Quantitative Research|量化研究]]，证实第一代大学生在学术准备、师生交流、[[Academic Achievement|GPA]] 及毕业留存率上的系统性差距。
+> - **2005–2007 — 升学择校中的排名关注分化** 迪尔与苏（Dill & Soo, 2005）基于英美高校招生调查发现，密切关注大学排名的主要是成绩拔尖、家境优越的学生，第一代大学生则更看重进入高等教育本身带来的实际收益。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
 > - **2010 年代 — 中国重点高校实证本土化** 国内学界关注“寒门学子”与“小镇做题家”议题，文东茅、范皑皑、谢爱磊等学者实证揭示第一代大学生在名校中的融入壁垒与起薪差距。
 > - **2023 — 大学过程模型中的多维操作化** 郑雅君将第一代大学生纳入社会出身弱势的四维复合指标，结合[[Constructivist Grounded Theory|建构主义扎根理论]]深入透视出路分化背后的文化机制。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(郑雅君, 2023, pp. 49–51)]]
 > - **2023 — 大学后半程意义重组与模式突围实证** 郑雅君在大学过程模型第四章中实证解构弱势第一代大学生如何经由文化移入与意义重组打破直觉依赖，开辟学术、公共与市场等多维突围路径。[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(郑雅君, 2023, 第四章)]]
@@ -250,4 +251,5 @@ updated: 2026-12-21
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 援引 Dill and Soo（2005）英美调查结果，指出与高度关注大学排名的优势家庭学生相比，第一代大学生在升学选择中更看重接受高等教育本身带来的实际收益。
 > - [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] — 系统追踪名校第一代大学生的多维弱势累积（第二、三章），在[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|第四章]]与[[Argument_Zheng_2023_ShanghaiSanlian_Ch05|第五章]]解构出路机制，并在[[Argument_Zheng_2023_ShanghaiSanlian_Ch06|第六章]]论述文化障碍的突破路径。

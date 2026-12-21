@@ -13753,6 +13753,17 @@
     ]
   },
   {
+    "title": "Reputational Survey",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Reputational Survey.md",
+    "aliases": [
+      "声誉调查",
+      "学术声誉调查",
+      "reputational surveys",
+      "reputation survey"
+    ]
+  },
+  {
     "title": "Research Administrator",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Research Administrator.md",
@@ -20659,6 +20670,15 @@
     ]
   },
   {
+    "title": "Ordinal Proportionality",
+    "type": "concept",
+    "path": "wiki/concepts/research-methodology/Ordinal Proportionality.md",
+    "aliases": [
+      "序数比例性",
+      "序数相称性"
+    ]
+  },
+  {
     "title": "PICO Framework",
     "type": "concept",
     "path": "wiki/concepts/research-methodology/PICO Framework.md",
@@ -20727,6 +20747,17 @@
       "研究隐私",
       "研究中的隐私权",
       "right to privacy in research"
+    ]
+  },
+  {
+    "title": "Proxy Indicator",
+    "type": "concept",
+    "path": "wiki/concepts/research-methodology/Proxy Indicator.md",
+    "aliases": [
+      "代理指标",
+      "替代指标",
+      "proxy indicators",
+      "proxy measure"
     ]
   },
   {
@@ -35054,7 +35085,9 @@
       "相对引文标准化法",
       "篇均引文相对标准化",
       "Relative Citation Indicator",
-      "Field-Normalized Citation Impact"
+      "Field-Normalized Citation Impact",
+      "field normalisation",
+      "normalised impact"
     ]
   },
   {
@@ -36835,6 +36868,16 @@
       "斯科特·埃考特",
       "斯科特·伊科特",
       "Eacott, S."
+    ]
+  },
+  {
+    "title": "Simon Marginson",
+    "type": "person",
+    "path": "wiki/persons/australia/Simon Marginson.md",
+    "aliases": [
+      "西蒙·马金森",
+      "Marginson, S.",
+      "S. Marginson"
     ]
   },
   {
@@ -62447,6 +62490,19 @@
       "通用并行计算研究中心",
       "UPCRC",
       "Intel Microsoft UPCRC"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "US News and World Report",
+    "type": "fact",
+    "path": "wiki/facts/us/US News and World Report.md",
+    "aliases": [
+      "美国新闻与世界报道",
+      "USNWR",
+      "U.S. News & World Report",
+      "U.S. News Rankings",
+      "US News Best Colleges Ranking"
     ],
     "subtype": "program"
   },

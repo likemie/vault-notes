@@ -33399,6 +33399,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Boyadjieva_2022_Springer.md",
+        "wiki/facts/us/US News and World Report.md",
         "wiki/facts/us/University of Kentucky Top-20 Plan.md"
       ],
       "title": ""
@@ -35368,7 +35369,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Boyadjieva_2022_Springer.md",
-        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
+        "wiki/concepts/higher-education/First-Generation College Student.md"
       ],
       "title": "Academic quality, league tables, and public policy: A cross-national analysis of university rankings"
     },
@@ -50060,7 +50062,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md",
-        "wiki/facts/uk/Quacquarelli Symonds.md"
+        "wiki/facts/uk/Quacquarelli Symonds.md",
+        "wiki/methods/quantitative/Composite Index Construction.md"
       ],
       "title": "The order of things"
     },
@@ -73300,7 +73303,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
-        "wiki/concepts/higher-education/Global Universities Rankings.md"
+        "wiki/concepts/higher-education/Global Universities Rankings.md",
+        "wiki/facts/us/US News and World Report.md"
       ],
       "title": "Shakespeare, Einstein and the bottom-line: The marketing of higher education"
     },

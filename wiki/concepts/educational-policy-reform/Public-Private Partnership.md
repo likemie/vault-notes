@@ -99,7 +99,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-04
-updated: 2026-12-17
+updated: 2026-12-22
 ---
 
 ---
@@ -226,15 +226,15 @@ updated: 2026-12-17
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无[[Effect Size\|效应量]]） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Beech_2009_GlobalGarden\|Beech (2009b, pp. 343–344)]] | 英国及全球跨国教育服务市场（[[Nord Anglia Education\|Nord Anglia]], [[GEMS Education\|GEMS]] 等公司） | 比较教育政策语篇与国际市场拓展案例追踪 | PPP 涉足业务领域、跨国学校网点规模与政策顾问介入度 | GEMS 在 7 国运营 65 所学校并向政府提供咨询；诺德安达将国内 PPP 经验外溢至海外，重组[[Global Policy Space\|全球政策空间]] | 宏观政策与公司业务追踪 | 说明 PPP 如何成为跨国教育资本跨界介入公共决策的制度手段 |
-| [[Argument_Ramming_2025_CorporateSupport\|Ramming (2025)]] | 高科技企业参与半导体跨界协同（[[Universal Parallel Computing Research Centers\|UPCRC]]、[[Semiconductor Research Corporation\|SRC]] 与 [[National Science and Technology Council\|NSTC]] 案例） | 产业历时实务反思与决策框架构建 | [[Academic Engagement Team\|AET]] 四维决策支柱、公私合作放大效应、三代协同演进 | 企业投入 2000 万美元设立 UPCRC 随后触发 [[National Science Foundation\|NSF]] 计划接力放大；NSTC 统筹 110 亿美元产学研平台 | 产业实务经验剖析 | 适用于高技术研发密集型产业的跨部门联合攻关与重大科技专项治理 |
-| [[Argument_Logar_2014_Minerva\|Logar et al. (2014)]] | 美国半导体研究公司（SRC）产学公私合作联合体（1982–2012） | 档案调阅与历史[[Bibliometric Analysis\|文献计量分析]] | 累计研发投入、高阶工程人才培养数、联邦公共资金匹配率 | 累计资助研发超 **25 亿美元**；培养 **9,200+ 名**微电子硕博人才；联邦[[Counterpart Funds\|对等资金]]占高校资助比例攀升至 **70% 以上** | 描述性统计与面板数据 | 证实行业前竞争 PPP 能高效放大财政手段并支撑国家工程人才库 |
-| [[Argument_ONeill_2016_Report\|O'Neill et al. (2016, pp. 12, 30)]] | 新西兰公立教育基建 PFI 与特许学校 PPP（LIP/Future School Partners 财团，KickStart 早餐计划） | 批判政策社会学档案与合同[[Audit Trail\|审计追踪]] | PPP 财团股权构成、25 年期运维合同条款、政商董事兼任度与财政年金 | 首期合同由 LIP 财团承揽 25 年基建与运维；第二期扩至 4 所新校；政府承诺数十年不可撤销租金年金，学校物理空间管辖权让渡给商业物业财团 | 描述性统计与政策文本追踪 | 证实教育重资产基建 PPP 导致公共财政与校园空间治理被私营财团利益长期锁定 |
+> | [[Argument_Ramming_2025_CorporateSupport\|Ramming (2025)]] | 高科技企业参与半导体跨界协同（[[Universal Parallel Computing Research Centers\|UPCRC]]、[[Semiconductor Research Corporation\|SRC]] 与 [[National Science and Technology Council\|NSTC]] 案例） | 产业历时实务反思与决策框架构建 | [[Academic Engagement Team\|AET]] 四维决策支柱、公私合作放大效应、三代协同演进 | 企业投入 2000 万美元设立 UPCRC 随后触发 [[National Science Foundation\|NSF]] 计划接力放大；NSTC 统筹 110 亿美元产学研平台 | 产业实务经验剖析 | 适用于高技术研发密集型产业的跨部门联合攻关与重大科技专项治理 |
+> | [[Argument_Logar_2014_Minerva\|Logar et al. (2014)]] | 美国半导体研究公司（SRC）产学公私合作联合体（1982–2012） | 档案调阅与历史[[Bibliometric Analysis\|文献计量分析]] | 累计研发投入、高阶工程人才培养数、联邦公共资金匹配率 | 累计资助研发超 **25 亿美元**；培养 **9,200+ 名**微电子硕博人才；联邦[[Counterpart Funds\|对等资金]]占高校资助比例攀升至 **70% 以上** | 描述性统计与面板数据 | 证实行业前竞争 PPP 能高效放大财政手段并支撑国家工程人才库 |
+> | [[Argument_ONeill_2016_Report\|O'Neill et al. (2016, pp. 12, 30)]] | 新西兰公立教育基建 PFI 与特许学校 PPP（LIP/Future School Partners 财团，KickStart 早餐计划） | 批判政策社会学档案与合同[[Audit Trail\|审计追踪]] | PPP 财团股权构成、25 年期运维合同条款、政商董事兼任度与财政年金 | 首期合同由 LIP 财团承揽 25 年基建与运维；第二期扩至 4 所新校；政府承诺数十年不可撤销租金年金，学校物理空间管辖权让渡给商业物业财团 | 描述性统计与政策文本追踪 | 证实教育重资产基建 PPP 导致公共财政与校园空间治理被私营财团利益长期锁定 |
 
 ---
 
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 核心关联说明 |
+> | 条目 | 类型 | 关系 |
 > |:---|:---|:---|
 > | [[Exogenous Privatisation]] | 概念 | PPP 是推动公立教育系统实施外生私有化（服务购买与职能转包）的最主要制度载体。 |
 > | [[Policy Network]] | 概念 | PPP 打破传统自上而下的官僚层级，构建起连接政府、跨国公司与智库的多中心政策网络。 |
@@ -260,6 +260,4 @@ updated: 2026-12-17
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Hogan and Thompson（2021）与 Sellar（2019），剖析大学国际招生代理、商业排名分析机构、校外补习业与零售教辅体系如何在公立教育日常中结成公私合作问责网络（pp. 2, 6, 12）。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 区分公立学校内设国际轨道与改革枢纽型国际标准学校两类[[Transnational Accreditation|跨国认证]] PPP，剖析其政策动因与“加国家”边界（pp. 595–605）。
 > - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 记录新西兰 2011–2015 年三批共 11 所学校 25 年期基建 PPP、内阁强制评估规定及 2017 年工党上台后的停办转向。
-
----
 

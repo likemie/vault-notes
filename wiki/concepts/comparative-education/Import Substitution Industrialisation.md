@@ -54,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -168,7 +168,7 @@ updated: 2026-12-21
 
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 贡献 |
+> | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Post-Fordism]] | 概念 | 对比说明从内向型国家垄断工业化向全球弹性灵活积累的全球生产[[Paradigm\|范式]]转型。 |
 > | [[Dual School System]] | 概念 | 揭示进口替代模式在学校内部催生的高等文凭与底层文盲并存的双轨分化。 |
@@ -176,3 +176,8 @@ updated: 2026-12-21
 > | [[Dependency Theory]] | 理论 | 为进口替代工业化的提出提供核心理论土壤，揭示中心-外围结构下的技术依附。 |
 > | [[Martin Carnoy]] | 人物 | 早期实证考察拉美依附性资本积累与教育体制扩张之间结构性矛盾的先驱学者。 |
 > | [[Carlos Alberto Torres]] | 人物 | 深入剖析拉美从进口替代[[Neocorporatism\|法团主义]]向新自由主义转轨中非正规教育与国家合法性危机的代表学者。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009)]] — 分析 1960 年代拉美进口替代工业化诱发的中高等教育超常规扩张（高等教育增长 247.9%、中等教育增长 258.3%）与底层识字停滞并存的倒金字塔结构，以及 1980 年代债务危机后向受限国家与新自由主义紧缩的转轨（pp. 81–83）。
