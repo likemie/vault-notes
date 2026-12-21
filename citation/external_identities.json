@@ -3149,14 +3149,6 @@
       "seen_in": [],
       "title": "Comparing the Impact of Homosexual and Heterosexual Parents on Children"
     },
-    "Allen & O'Shea, 2014": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/university-industry-collaboration/Technology Transfer.md"
-      ],
-      "title": ""
-    },
     "Allen & Ryan, 1969": {
       "doi": "",
       "isbn": "",
@@ -54509,7 +54501,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Wu_Li_2026_EDR.md",
-        "wiki/concepts/educational-policy-reform/Top-Notch Innovative Talent.md",
         "wiki/concepts/learning-science-cognitive-science/Deliberate Practice.md"
       ],
       "title": "Recent discoveries on the acquisition of the highest levels of human performance"
@@ -56656,8 +56647,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md",
-        "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2026_SHE.md",
-        "wiki/concepts/university-industry-collaboration/Technology Transfer.md"
+        "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2026_SHE.md"
       ],
       "title": "Australian University Technology Transfer Managers: Backgrounds, Work Roles, Specialist Skills and Perceptions"
     },
@@ -116140,8 +116130,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md",
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md",
-        "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2026_SHE.md",
-        "wiki/concepts/university-industry-collaboration/Technology Transfer.md"
+        "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2026_SHE.md"
       ],
       "title": "Professional support staff at higher education institutions in Sweden: Roles and success factors for the job"
     },
@@ -117891,7 +117880,6 @@
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2026_SHE.md",
         "wiki/concepts/educational-policy-reform/Knowledge Mediation.md",
         "wiki/concepts/university-industry-collaboration/Technology Transfer Office.md",
-        "wiki/concepts/university-industry-collaboration/Technology Transfer.md",
         "wiki/theories/sociology-of-education/Institutional Work.md"
       ],
       "title": "Brokering Knowledge, Monitoring Compliance: Technology Transfer Professionals on the Boundary Between Academy and Industry"
@@ -153802,7 +153790,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md",
+        "wiki/concepts/higher-education/Higher Education Enrollment Structure by Level.md"
       ],
       "title": "经济增长视角下的高等教育层次结构变化"
     },
