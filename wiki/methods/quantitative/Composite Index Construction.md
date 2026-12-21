@@ -10,7 +10,7 @@ summary: "将多维度、多量纲的原始指标经分类标准化、参照值�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 11
+method_related_count: 13
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Evaluation Research]]"
   - "[[Variable]]"
+  - "[[Global Universities Rankings]]"
 related_theories: []
 related_methods:
   - "[[Quantitative Research]]"
@@ -39,6 +40,7 @@ related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Zhang_Wei_2026_EDR]]"
+  - "[[Argument_Marginson_2014_EJE]]"
 confidence: medium
 status: draft
 created: 2026-12-21
@@ -121,4 +123,4 @@ updated: 2026-12-21
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhang_Wei_2026_EDR|张炜和魏丽娜 (2026)]] — 围绕规模适配度、结构适配度、功能实现度与动态调节度 4 个维度 14 项指标，组合极差标准化、反向处理、结构偏离度、区间最优法及目标/极值参照构建 2000—2023 年中国高等教育国家发展适配度综合指数。
-> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 从特异性原则批判全球大学排名中的任意权重复合指标，指出将异质且低相关指标强行加权合成会破坏观察与现实对应并制造虚假波动。
+> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 从特异性原则批判[[Global Universities Rankings|全球大学排名]]中的任意权重复合指标，指出将异质且低相关指标强行加权合成会破坏观察与现实对应并制造虚假波动。

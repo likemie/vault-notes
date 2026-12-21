@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: ireland
 person_region: "ireland"
-person_related_count: 0
+person_related_count: 9
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -22,12 +22,21 @@ tags:
 - rankings
 - region/ireland
 - region/global
-related_concepts: []
+related_concepts:
+  - "[[Global Universities Rankings]]"
+  - "[[Geopolitics of Higher Education]]"
+  - "[[Geopolitics of Knowledge]]"
+  - "[[Geopolitics]]"
+  - "[[Higher Education Massification]]"
+  - "[[Research Universities]]"
 related_theories: []
-related_methods: []
-related_persons: []
+related_methods:
+  - "[[Analytic Framework]]"
+related_persons:
+  - "[[Philip Altbach]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Boyadjieva_2022_Springer]]"
 confidence: low
 status: draft
 created: '2026-05-11'
@@ -50,7 +59,7 @@ updated: 2026-12-21
 ---
 
 > [!person-thesis] 主张一｜全球大学排名已成不可回避的制度现实，并在指标选择中驱动高校战略转型
-> 尽管学界批评持续不断，全球大学排名仍是[[Higher Education Massification|高等教育大众化]]、市场化与全球化的结构性后果，成为研究型大学校长难以回避的评价标尺。排名的行为引导方向取决于具体指标选择。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 126, 130, 132)]]
+> 尽管学界批评持续不断，全球大学排名仍是[[Higher Education Massification|高等教育大众化]]、市场化与全球化的结构性后果，成为[[Research Universities|研究型大学]]校长难以回避的评价标尺。排名的行为引导方向取决于具体指标选择。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 126, 130, 132)]]
 >
 > > [!thesis-quote] Hazelkorn (2014, p. 23; 2019, p. 9) 转引
 > > 排名已成为必然且无处可藏；排名无疑驱动行为，但驱动力指向何方取决于指标的选择。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 130, 132)]]

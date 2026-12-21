@@ -50,15 +50,14 @@ related_persons:
   - "[[Edmund Burke]]"
   - "[[James Madison]]"
   - "[[Marcel Mauss]]"
-  - "[[Philip Altbach]]"
 related_facts:
   - "[[GATS and Trade in Education Services]]"
   - "[[World Trade Organization]]"
+  - "[[Academic Ranking of World Universities]]"
   - "[[World Bank]]"
   - "[[National Science Board]]"
-  - "[[Lisbon Strategy]]"
   - "[[OECD]]"
-  - "[[Academic Ranking of World Universities]]"
+  - "[[Lisbon Strategy]]"
   - "[[The Economist]]"
   - "[[Times Higher Education World University Rankings]]"
   - "[[EU]]"
@@ -80,7 +79,7 @@ title: "Argument_Marginson_2007_JSIE"
 argument_key: "Argument_Marginson_2007_JSIE"
 argument_display_title: "To rank or to be ranked: The impact of global rankings in higher education"
 argument_kind: "journal-article"
-argument_related_count: 41
+argument_related_count: 40
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -102,7 +101,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 2006 年 6 月 21 日莱顿大学大学排名研讨会专题报告，以及 2003 年起发布的上海交大排名、2004 年起发布的泰晤士排名（辅以《新闻周刊》2006 年榜单）、1988–2005 年各国科研产出与经济实力数据，与欧美及中国在排名规范和高校分类上的政策做法。
 > - **张力** 单一研究型大学标尺与高校多元使命的冲突；[[Study Abroad|留学]]出口营销导向与大学学术本位的错位；排名一边拉大精英分层、一边压平院校类型的悖论。
-> - **贡献** 逐项拆解两大全球榜单与复合排名的偏见，用国民总收入（Gross National Income, GNI）与人均 GNI 的乘积衡量国家经济实力，检验科研产出对公费投入的依赖，并阐明《柏林原则》、德国高等教育发展中心（Center for Higher Education Development, CHE）大学排名与多方案分类法对制衡总榜的制度价值。
+> - **贡献** 逐项拆解两大全球榜单与复合排名的偏见，用国民总收入（Gross National Income, GNI）与人均 GNI 的乘积衡量国家经济实力，检验科研产出对公费投入的依赖，并阐明《柏林原则》、德国高等教育发展中心（Center for Higher Education Development, [[Correlated and Hierarchical Effects Model|CHE]]）大学排名与多方案分类法对制衡总榜的制度价值。
 
 ---
 
@@ -377,7 +376,7 @@ issuing_organization: ""
 > > 现有榜单几乎都不测大学给学生带来了多少真实成长（即教育增值，value added），把竞争导向了文凭头衔之争。
 > >
 > > - **Dill & Soo (2005, pp. 503, 505, 507, 513)** 实证表明，科研产出和本科教学质量相关性极低，两件事基本各走各路；英美调查还发现，最盯着名校排名的主要是成绩拔尖、家境优越的学生，家里[[First-Generation College Student|第一代大学生]]则更看重能上大学本身带来的实实在在的收益。
-> > - **[[Philip Altbach|Altbach]] (2006, p. 2)** 直言教学质量至今没有公认测法，大学教育到底改变了学生什么，仍是一片空白（亦见 Guarino et al., 2005, p. 149）。
+> > - **Altbach (2006, p. 2)** 直言教学质量至今没有公认测法，大学教育到底改变了学生什么，仍是一片空白（亦见 Guarino et al., 2005, p. 149）。
 
 > [!sub-claim] 2. 声誉调查只靠名气打分，综合榜单还把高校推向招生操纵与逐利
 
