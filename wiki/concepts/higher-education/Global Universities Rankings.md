@@ -276,3 +276,4 @@ updated: 2026-12-21
 > - [[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009, pp. 332–333)]] — 剖析西班牙在 [[Academic Ranking of World Universities|ARWU]] 权威榜单前列缺席与在[[EU|欧盟]]留学生流入榜高居榜首的结构性背离，揭示流动动机与排名学术声誉的深刻脱节。
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, pp. 447–448)]] — 揭示跨国绩效排行榜如何制造排名焦虑，将教育政策辩论从目的辨析异化为名次算计并落实远程操控。
 > - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014, p. 199)]] — 揭示[[OECD|经合组织]]在发起 [[OECD AHELO Project|AHELO]] 项目时批判商业世界大学排名过度偏向科研声誉与规模，借此建构高校教学信息缺口并确立自身提供中立学习成效评价的合法威权。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 通过 2006 与 2009 年 ARWU 及 THE-QS 的多尺度地理比较，证明指标类型与时间跨度差异会塑造截然不同的全球空间图景（欧美老牌中心与亚太新兴枢纽的张力），并强化了 [[Anglo-American Academic Hegemony|英美学术霸权]]。

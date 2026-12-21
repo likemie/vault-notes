@@ -58,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-07
+updated: 2026-12-21
 ---
 
 ---
@@ -143,3 +143,4 @@ updated: 2026-12-07
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 阐明科学学从描述性经验规律提炼（如引文幂律与网络拓扑）跨越至机器学习预测与微观计量因果推断的方法论演进路径（pp. 341–350）。
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 对跨学科引文分布、科研团队规模世纪演化及概念空间增长实施全景描述性统计分析，并强调科学学必须从描述统计演化迈向评估科技政策干预净效应的因果推断。（pp. 2–5）
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 指出描述研究在理论建构、识别实验候选变量及不可实验政策情境中的重要价值，同时强调其与短时实验集合尚不足以替代对整学年可复制项目的严格因果评估（pp. 16, 18–19）。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 以 2006 与 2009 年 ARWU 及 THE-QS 排名公开数据为对象，在梯队、国家、博士授予机构占比与城市四个尺度上展开跨榜单重合度、份额及单项指标比较分析。

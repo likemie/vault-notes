@@ -142,7 +142,7 @@ updated: 2026-12-21
 
 > [!finding-cards] 关键历史后果
 > - **实证表征美式体制优越性** 2005 年 ARWU 排名揭示出美国大学对全球科学前沿的绝对统治力，实证验证了二战后由联邦分散竞争资助（[[National Science Foundation|NSF]]、[[National Institutes of Health|NIH]]）与研究生院研教融合所构建的科研生态系统的极高生产力。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 41–42)]]
-> - **倒逼欧亚国家重构高教治理架构** 排名落后促使日本启动 2004 年国立大学法人化改革以摆脱[[Ministry of Education, Culture, Sports, Science and Technology|文部科学省]]过度直接管制，促使法国打破传统大学与科研机构（如[[CNRS|法国国家科学研究中心]]（[[CNRS]]））及[[Grandes Ecoles|大学校]]（Grandes Écoles）长期条块分割的旧格局。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 42–43)]]
+> - **促使欧亚国家重构高教治理架构** 排名落后促使日本启动 2004 年国立大学法人化改革以摆脱[[Ministry of Education, Culture, Sports, Science and Technology|文部科学省]]过度直接管制，促使法国打破传统大学与科研机构（如[[CNRS|法国国家科学研究中心]]（[[CNRS]]））及[[Grandes Ecoles|大学校]]（Grandes Écoles）长期条块分割的旧格局。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 42–43)]]
 > - **确立[[Global Universities Rankings|全球大学排名]]的系统性偏见** 彻底奠定了后续全球排名体系的一刀切模板：以英语发表为媒介、偏好大规模基础自然科学产出、倚赖历史积淀荣誉，惩罚了以弱势群体教育机会和区域社会服务为使命的公共院校。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 132–136)]]
 > - **击碎欧洲外围国家趋同修辞并暴露[[Academic Inbreeding|学术近亲繁殖]]** ARWU 顶尖梯队对南欧国家的完全缺席，客观击碎了欧洲一体化政策修辞所营造的高等教育趋同表象。以西班牙为例，大学在 ARWU 中名落孙山，暴露出其近 95% 教授由母校直接留任的学术近亲繁殖（endogamy）以及 17 个自治区各自为政的孤立主义壁垒，迫使学术界正视趋同修辞未能弥合实质[[Scientific Productivity|科研生产力]]鸿沟的客观现实。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
 
@@ -202,3 +202,4 @@ updated: 2026-12-21
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014)]] — 剖析[[OECD|经合组织]]如何通过批评 ARWU 等大学排名过度偏向科研产出而为 AHELO 教学评估确立治理合法性。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 拆解 2009 年 ARWU 六项客观指标权重与按十年加权的诺奖/菲尔兹奖算法（1901–2008），指出柏林自由大学与洪堡大学因奖项归属争议自 2007 年起被移出榜单，并揭示其偏重欧美老牌研究型大学的空间分布特征。

@@ -74,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-19
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
@@ -133,7 +133,7 @@ updated: 2026-12-15
 
 > [!finding-cards] 关键历史后果
 > - **确立英联邦与美式高教的声誉霸权** THE 排名通过设立大比例的国际化与同行学术声誉指标，为以英语为主要教学语言的高校确立了天然的跨国制度优势。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, pp. 131–132)]]
-> - **倒逼国际组织研发直接测评工具** [[OECD]] 借批评 THE 等排名侧重科研声誉的缺陷，为其自主研发[[Transnational Education|跨国高等教育]]学习成果测验（[[OECD AHELO Project|AHELO]]）建构政策缺口与治理正当性。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 199)]]
+> - **促使国际组织研发直接测评工具** [[OECD]] 借批评 THE 等排名侧重科研声誉的缺陷，为其自主研发[[Transnational Education|跨国高等教育]]学习成果测验（[[OECD AHELO Project|AHELO]]）建构政策缺口与治理正当性。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 199)]]
 > - **展现学生跨境流动与学术排名的结构性脱节** 西班牙在 THE 榜单表现不佳，却成为[[EU|欧盟]][[Erasmus Programme|伊拉斯谟计划]]最大留学生目的地，实证证明了学生的跨国选择深受地缘气候与生活体验支配，与排名的科研声誉指标显著脱节。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
 
 ---
@@ -171,3 +171,4 @@ updated: 2026-12-15
 > - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014)]] — 剖析 OECD 如何以批评 THE 与 ARWU 排名过度偏重科研投入为由，确立 AHELO 治理正当性的核心论证。
 > - [[Argument_Boyadjieva_2022_Springer|Boyadjieva (2022)]] — [[Systematic Review|系统综述]]全球大学排名发展史并批判其挤压大学多元公共使命的权威论著。
 > - [[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009)]] — 揭示南欧大学在 THE 榜单表现不彰却在[[Erasmus Programme|伊拉斯谟计划]]中吸引海量留学生的悖论分析。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 分析 2006 与 2009 年 THE-QS 指标构成（40% 文献计量、50% 声誉调查、10% 国际化），揭示其相比 ARWU 对亚太、澳大利亚及新兴大学更具能见度，并指出同行评议高分与篇均被引偏低之间的区域落差。

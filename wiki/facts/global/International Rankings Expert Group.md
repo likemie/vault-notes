@@ -1,0 +1,73 @@
+---
+title: International Rankings Expert Group
+aliases:
+  - 国际排名专家组
+  - IREG
+summary: "2004 年由联合国教科文组织欧洲高等教育中心与美国高等教育政策研究所联合发起的大学排名治理与认证组织，制定了《柏林原则》并面临自我认证合法性质疑。"
+type: fact
+subtype: organization
+region: global
+fact_region: "global"
+fact_kind: "organization"
+fact_related_count: 0
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dcfce7"
+org_type: "international expert group"
+headquarters: ""
+established: "2004"
+tags:
+  - university-rankings
+  - higher-education
+  - governance
+  - region/global
+  - level/higher-ed
+confidence: medium
+status: draft
+created: 2026-12-21
+updated: 2026-12-21
+---
+
+---
+
+> [!claim] 核心定位
+> 国际排名专家组（International Rankings Expert Group, IREG）是 2004 年创立的国际高等教育排名治理与自律机构，旨在通过制定准则与认证机制提升世界大学排行榜的规范性与公信力 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
+
+> [!org-context] 机构背景
+> - **成立时间 / 创设背景** 2004 年，由布加勒斯特的联合国教科文组织欧洲高等教育中心（UNESCO European Centre for Higher Education, UNESCO–CEPES）与华盛顿特区的美国高等教育政策研究所（Institute for Higher Education Policy, IHEP）共同创办。
+> - **核心宗旨与法定职责** 倡导所谓良好排名实践（good ranking practice），增强各类大学排行榜的可信度与方法论规范性。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+
+---
+
+> [!org-evolution] 组织发展历程
+> - **2004 年** **创设与发起**
+>
+>   随着 2003 至 2004 年全球大学排名扩散及治理争议升温，UNESCO–CEPES 与 IHEP 联合设立 IREG。
+>
+> - **2006 年** **准则制定与认证机制确立**
+>
+>   制定《高等教育机构排名柏林原则》（Berlin Principles on Ranking of Higher Education Institutions），以此作为将特定榜单批准为“IREG 认可”（IREG Recognized）的依据。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+
+---
+
+> [!debates] 核心争议交锋
+>
+> > [!axis] 独立性与自我认证合法性争议
+> > 该组织自封为排名认证权威，同时其成员直接参与生产被认证的大学排名。
+> >
+> > - **外部批评视角** 地理学家克里斯·奥尔兹（Kris Olds）在 2008 年质疑 IREG 的治理合法性，指出这一自行宣称权威的机构吸纳了包括上海排名、U.S. News 在内的榜单制作方成员，存在“排名者同时认证排名者”的利益冲突 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
+
+---
+
+> [!entry-map] 相关条目网络
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Global Universities Rankings]] | 概念 | IREG 成立的直接背景是回应全球大学排名的扩散与治理失范问题。 |
+> | [[Academic Ranking of World Universities]] | 事实 | 其制作方成员参与 IREG，引发关于认证独立性的争议。 |
+> | [[UNESCO]] | 事实 | 其下属欧洲高等教育中心（UNESCO–CEPES）是 IREG 的联合发起方之一。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 梳理 IREG 的发起背景、《柏林原则》与“IREG 认可”机制，并引述 Olds（2008）对其治理合法性的质疑。

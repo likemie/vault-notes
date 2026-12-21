@@ -45,16 +45,16 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 ---
 
 > [!policy-context] 政策背景
-> - **发布时间 / 发布主体** 2021 年 11 月由[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）正式发布，由埃塞俄比亚总统萨[[Ágnes Heller|赫勒]]-沃克·祖德（Sahle-Work Zewde）担任主席的国际未来教育委员会（International Commission on the Futures of Education）起草编制。
+> - **发布时间 / 发布主体** 2021 年 11 月由[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）正式发布，由埃塞俄比亚总统萨赫勒-沃克·祖德（Sahle-Work Zewde）担任主席的国际未来教育委员会（International Commission on the Futures of Education）起草编制。
 > - **适用地区 / 对象** 面向全球各国政府、教育政策制定者、学校、教师、学者与公民社会，经由覆盖约 100 万人的全球磋商形成。
-> - **问题背景** 直接回应全球不平等加剧、政治极化、气候变化与新冠疫情冲击暴露出的教育系统脆弱性，呼吁从根本上重构面向 2050 年及以后的全球教育[[Paradigm|范式]]。
-> - **制度位置** 承续 1972 年《学会生存》（福尔报告）与 1996 年《[[Delors Report|教育：财富蕴藏其中]]》（德洛尔报告）的传统，构成 UNESCO 新一代具有全球纲领意义的未来教育旗舰报告。
+> - **问题背景** 直接回应经济不平等扩大、气候变化、生物多样性减少、民主倒退、社会政治两极分化以及不宽容与暴力常态化引发的价值观危机，呼吁从根本上重构面向 2050 年及以后的全球教育[[Paradigm|范式]]。
+> - **制度位置** 承续 1972 年《学会生存》（福尔报告）与 1996 年《[[Delors Report|教育：财富蕴藏其中]]》（德洛尔报告）的传统，构成 UNESCO 新一代具有全球纲领意义的未来教育旗舰报告，并在行动倡议层面直接推动 2022 年《[[1974 UNESCO Recommendation on Education for International Understanding|1974年建议书]]》修订本的出台。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
 
@@ -71,9 +71,10 @@ updated: 2026-12-15
 ---
 
 > [!timeline] 历史脉络与发布节点
-> - **1972** UNESCO 发布福尔报告《学会生存》，奠定[[Lifelong Learning|终身学习]]国际[[Discourse|话语]]。
+> - **1972** UNESCO 发布福尔报告《学会生存》，确立[[Lifelong Learning|终身学习]]国际[[Discourse|话语]]。
 > - **1996** UNESCO 发布德洛尔报告《教育：财富蕴藏其中》，提出学习的四大支柱。
 > - **2021-11** UNESCO 国际未来教育委员会正式发布《一起重新构想我们的未来：为教育打造新的社会契约》，确立生态正义与社会正义、经济正义并列的全球教育共同目标。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, p. 109)]]
+> - **2022** UNESCO 发布《[[1974 UNESCO Recommendation on Education for International Understanding|1974年建议书]]》修订本，在行动倡议层面直接回应该报告关于构建教育新社会契约的呼吁。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
 
@@ -85,9 +86,11 @@ updated: 2026-12-15
 > | [[Planetary Education]] | 概念 | 与报告呼吁的生态、跨文化课程及人类与地球共生愿景高度契合的国际教育理念。 |
 > | [[Cosmopolitanism]] | 概念 | 报告强调全球团结、共同人性与跨国公共利益所依托的价值基础。 |
 > | [[World Spirit]] | 概念 | 报告所代表的超越单一民族国家视野、回应生态与和平危机的全球教育共识。 |
+> | [[1974 UNESCO Recommendation on Education for International Understanding]] | 政策 | 2022 年修订本在行动倡议层面直接回应该报告构建教育新社会契约的呼吁。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
 > | [[UNESCO]] | 事实 | 设立国际未来教育委员会并正式发布该旗舰报告的国际组织。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 引述该报告将生态正义提升到与社会正义、经济正义并列的全球教育共同目标（彭正梅等, 2021），作为论证国际教育承载当代世界精神必要性的全球政策共识依据（p. 109）。
+> - [[Argument_Zhang_2026_EDR|张蓉 (2026)]] — 援引该报告对全球价值观危机的警示及以终身受教育权确立教育新社会契约的呼吁，阐明中国国际理解教育回应时代挑战的国际共识背景。

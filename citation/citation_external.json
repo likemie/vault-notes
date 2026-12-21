@@ -74,6 +74,14 @@
     "APA, 2020": "APA, 2020",
     "ARIA (2021)": "ARIA, 2021",
     "ARIA, 2021": "ARIA, 2021",
+    "ARWU Top 200 (2006)": "ARWU Top 200, 2006",
+    "ARWU Top 200 (2009)": "ARWU Top 200, 2009",
+    "ARWU Top 200, 2006": "ARWU Top 200, 2006",
+    "ARWU Top 200, 2009": "ARWU Top 200, 2009",
+    "ARWU Top 500 (2006)": "ARWU Top 500, 2006",
+    "ARWU Top 500 (2009)": "ARWU Top 500, 2009",
+    "ARWU Top 500, 2006": "ARWU Top 500, 2006",
+    "ARWU Top 500, 2009": "ARWU Top 500, 2009",
     "ASEAN (2015)": "ASEAN, 2015",
     "ASEAN (2022)": "ASEAN, 2022",
     "ASEAN (2024)": "ASEAN, 2024",
@@ -249,6 +257,8 @@
     "Acker, 1990": "Acker, 1990",
     "Ackerman et al. (2005)": "Ackerman et al., 2005",
     "Ackerman et al., 2005": "Ackerman et al., 2005",
+    "Ackers (2008)": "Ackers, 2008",
+    "Ackers, 2008": "Ackers, 2008",
     "Ackrill & Kay (2006)": "Ackrill & Kay, 2006",
     "Ackrill & Kay, 2006": "Ackrill & Kay, 2006",
     "Acmed-Ismael (2021)": "Acmed-Ismael, 2021",
@@ -2918,6 +2928,8 @@
     "Bereiter, 2006": "Bereiter, 2006",
     "Bereményi & Carrasco (2018)": "Bereményi & Carrasco, 2018",
     "Bereményi & Carrasco, 2018": "Bereményi & Carrasco, 2018",
+    "Berg & Kearns (1998)": "Berg & Kearns, 1998",
+    "Berg & Kearns, 1998": "Berg & Kearns, 1998",
     "Berg & Seeber (2025)": "Berg & Seeber, 2025",
     "Berg & Seeber, 2025": "Berg & Seeber, 2025",
     "Berg & Timmermans (2000)": "Berg & Timmermans, 2000",
@@ -5385,6 +5397,8 @@
     "Casto & Mastropieri, 1986": "Casto & Mastropieri, 1986",
     "Casto & White (1985)": "Casto & White, 1985",
     "Casto & White, 1985": "Casto & White, 1985",
+    "Castree (2006)": "Castree, 2006",
+    "Castree, 2006": "Castree, 2006",
     "Castro & Verdisco (2000)": "Castro & Verdisco, 2000",
     "Castro & Verdisco, 2000": "Castro & Verdisco, 2000",
     "Castro et al. (2015)": "Castro et al., 2015",
@@ -9114,7 +9128,9 @@
     "Enosh et al., 2015": "Enosh et al., 2015",
     "Ensergueix (2011)": "Ensergueix, 2011",
     "Ensergueix, 2011": "Ensergueix, 2011",
+    "Enserink (2007)": "Enserink, 2007",
     "Enserink (2012)": "Enserink, 2012",
+    "Enserink, 2007": "Enserink, 2007",
     "Enserink, 2012": "Enserink, 2012",
     "Enthoven & de Bruijn (2010)": "Enthoven & de Bruijn, 2010",
     "Enthoven & de Bruijn, 2010": "Enthoven & de Bruijn, 2010",
@@ -12809,8 +12825,10 @@
     "Harald Haarmann, 1990": "Harald Haarmann, 1990",
     "Harari (2019)": "Harari, 2019",
     "Harari, 2019": "Harari, 2019",
+    "Haraway (1988)": "Haraway, 1988",
     "Haraway (1990)": "Haraway, 1990",
     "Haraway (2016)": "Haraway, 2016",
+    "Haraway, 1988": "Haraway, 1988",
     "Haraway, 1990": "Haraway, 1990",
     "Haraway, 2016": "Haraway, 2016",
     "Harbison & Myers (1964)": "Harbison & Myers, 1964",
@@ -13369,6 +13387,8 @@
     "Helmke, 2012": "Helmke, 2012",
     "Helmke, 2013": "Helmke, 2013",
     "Helmke, 2017": "Helmke, 2017",
+    "Helms et al. (2005)": "Helms et al., 2005",
+    "Helms et al., 2005": "Helms et al., 2005",
     "Helmut Fend (2006)": "Helmut Fend, 2006",
     "Helmut Fend, 2006": "Helmut Fend, 2006",
     "Hembree & Dessart (1986)": "Hembree & Dessart, 1986",
@@ -14437,6 +14457,8 @@
     "I. L., 1933": "I. L., 1933",
     "IAPMEI (2023)": "IAPMEI, 2023",
     "IAPMEI, 2023": "IAPMEI, 2023",
+    "IAU (2008)": "IAU, 2008",
+    "IAU, 2008": "IAU, 2008",
     "IB (2008)": "IB, 2008",
     "IB (2009)": "IB, 2009",
     "IB (2010)": "IB, 2010",
@@ -15632,7 +15654,9 @@
     "Jähnig, 1966": "Jähnig, 1966",
     "Jégo (2017)": "Jégo, 2017",
     "Jégo, 2017": "Jégo, 2017",
+    "Jöns (2007)": "Jöns, 2007",
     "Jöns (2015)": "Jöns, 2015",
+    "Jöns, 2007": "Jöns, 2007",
     "Jöns, 2015": "Jöns, 2015",
     "Júnior & Bittar (2007)": "Júnior & Bittar, 2007",
     "Júnior & Bittar, 2007": "Júnior & Bittar, 2007",
@@ -18747,6 +18771,8 @@
     "Liu & Chang, 2017": "Liu & Chang, 2017",
     "Liu & Chen (2023)": "Liu & Chen, 2023",
     "Liu & Chen, 2023": "Liu & Chen, 2023",
+    "Liu & Cheng (2005)": "Liu & Cheng, 2005",
+    "Liu & Cheng, 2005": "Liu & Cheng, 2005",
     "Liu & Lipowski (2021)": "Liu & Lipowski, 2021",
     "Liu & Lipowski, 2021": "Liu & Lipowski, 2021",
     "Liu & Ma (2018)": "Liu & Ma, 2018",
@@ -18759,6 +18785,7 @@
     "Liu & Zhang, 2018": "Liu & Zhang, 2018",
     "Liu (1998)": "Liu, 1998",
     "Liu (2002)": "Liu, 2002",
+    "Liu (2009)": "Liu, 2009",
     "Liu (2010)": "Liu, 2010",
     "Liu (2012)": "Liu, 2012",
     "Liu (2013)": "Liu, 2013",
@@ -18786,6 +18813,7 @@
     "Liu et al., 2024b": "Liu et al., 2024b",
     "Liu, 1998": "Liu, 1998",
     "Liu, 2002": "Liu, 2002",
+    "Liu, 2009": "Liu, 2009",
     "Liu, 2010": "Liu, 2010",
     "Liu, 2012": "Liu, 2012",
     "Liu, 2013": "Liu, 2013",
@@ -19837,10 +19865,12 @@
     "Marshall & Wallace, 2019": "Marshall & Wallace, 2019",
     "Marshall (1997)": "Marshall, 1997",
     "Marshall (2006)": "Marshall, 2006",
+    "Marshall (2007)": "Marshall, 2007",
     "Marshall et al. (2007)": "Marshall et al., 2007",
     "Marshall et al., 2007": "Marshall et al., 2007",
     "Marshall, 1997": "Marshall, 1997",
     "Marshall, 2006": "Marshall, 2006",
+    "Marshall, 2007": "Marshall, 2007",
     "Marsili & Verspagen (2002)": "Marsili & Verspagen, 2002",
     "Marsili & Verspagen, 2002": "Marsili & Verspagen, 2002",
     "Marston & Smith (2001)": "Marston & Smith, 2001",
@@ -21876,9 +21906,11 @@
     "NSEDP (2005)": "NSEDP, 2005",
     "NSEDP, 2005": "NSEDP, 2005",
     "NSF (1950)": "NSF, 1950",
+    "NSF (2009)": "NSF, 2009",
     "NSF (2017)": "NSF, 2017",
     "NSF (2024)": "NSF, 2024",
     "NSF, 1950": "NSF, 1950",
+    "NSF, 2009": "NSF, 2009",
     "NSF, 2017": "NSF, 2017",
     "NSF, 2024": "NSF, 2024",
     "NSW DET (2000)": "NSW DET, 2000",
@@ -22929,6 +22961,8 @@
     "Olasen, 2020": "Olasen, 2020",
     "Oldroyd (1986)": "Oldroyd, 1986",
     "Oldroyd, 1986": "Oldroyd, 1986",
+    "Olds (2008)": "Olds, 2008",
+    "Olds, 2008": "Olds, 2008",
     "Olechnicka et al. (2019)": "Olechnicka et al., 2019",
     "Olechnicka et al., 2019": "Olechnicka et al., 2019",
     "Olejnik & Algina (2000)": "Olejnik & Algina, 2000",
@@ -23236,6 +23270,8 @@
     "PPTA, 2018": "PPTA, 2018",
     "Paas et al. (2003)": "Paas et al., 2003",
     "Paas et al., 2003": "Paas et al., 2003",
+    "Paasi (2005)": "Paasi, 2005",
+    "Paasi, 2005": "Paasi, 2005",
     "Pablo-Romero & Gómez-Calero (2013)": "Pablo-Romero & Gómez-Calero, 2013",
     "Pablo-Romero & Gómez-Calero, 2013": "Pablo-Romero & Gómez-Calero, 2013",
     "Packalen & Bhattacharya (2019)": "Packalen & Bhattacharya, 2019",
@@ -24746,6 +24782,8 @@
     "Pöggeler, 1984": "Pöggeler, 1984",
     "QILT (2023)": "QILT, 2023",
     "QILT, 2023": "QILT, 2023",
+    "QS Quacquarelli Symonds Limited (2010)": "QS Quacquarelli Symonds Limited, 2010",
+    "QS Quacquarelli Symonds Limited, 2010": "QS Quacquarelli Symonds Limited, 2010",
     "Qi & Juxia (2020)": "Qi & Juxia, 2020",
     "Qi & Juxia, 2020": "Qi & Juxia, 2020",
     "Qi & Zhang (2008)": "Qi & Zhang, 2008",
@@ -26439,6 +26477,8 @@
     "Rüsen, 2013": "Rüsen, 2013",
     "SAMSUNG (2023)": "SAMSUNG, 2023",
     "SAMSUNG, 2023": "SAMSUNG, 2023",
+    "SCIE 与 SSCI (2008)": "SCIE 与 SSCI, 2008",
+    "SCIE 与 SSCI, 2008": "SCIE 与 SSCI, 2008",
     "SEAMEO RIHED (2008)": "SEAMEO RIHED, 2008",
     "SEAMEO RIHED (2012)": "SEAMEO RIHED, 2012",
     "SEAMEO RIHED, 2008": "SEAMEO RIHED, 2008",
@@ -26523,6 +26563,8 @@
     "Sad et al. (2017)": "Sad et al., 2017",
     "Sad et al., 2016": "Sad et al., 2016",
     "Sad et al., 2017": "Sad et al., 2017",
+    "Sadlak & Liu (2007)": "Sadlak & Liu, 2007",
+    "Sadlak & Liu, 2007": "Sadlak & Liu, 2007",
     "Sadler & Zeidler (2005)": "Sadler & Zeidler, 2005",
     "Sadler & Zeidler, 2005": "Sadler & Zeidler, 2005",
     "Sadler (1900)": "Sadler, 1900",
@@ -26912,6 +26954,8 @@
     "Sawyer, 2007": "Sawyer, 2007",
     "Sawyer, 2015": "Sawyer, 2015",
     "Sawyer, 2022": "Sawyer, 2022",
+    "Saxenian (2006)": "Saxenian, 2006",
+    "Saxenian, 2006": "Saxenian, 2006",
     "Sayer (1992)": "Sayer, 1992",
     "Sayer (2000)": "Sayer, 2000",
     "Sayer (2006)": "Sayer, 2006",
@@ -27740,6 +27784,8 @@
     "Shanahan et al. (2011)": "Shanahan et al., 2011",
     "Shanahan et al., 2011": "Shanahan et al., 2011",
     "Shanahan, 2015": "Shanahan, 2015",
+    "ShanghaiRanking Consultancy (2010)": "ShanghaiRanking Consultancy, 2010",
+    "ShanghaiRanking Consultancy, 2010": "ShanghaiRanking Consultancy, 2010",
     "Shannon (1991)": "Shannon, 1991",
     "Shannon, 1991": "Shannon, 1991",
     "Shannonhouse (2012)": "Shannonhouse, 2012",
@@ -29849,6 +29895,14 @@
     "TFPL, 1999": "TFPL, 1999",
     "THE (2020)": "THE, 2020",
     "THE, 2020": "THE, 2020",
+    "THE-QS Top 200 (2006)": "THE-QS Top 200, 2006",
+    "THE-QS Top 200 (2009)": "THE-QS Top 200, 2009",
+    "THE-QS Top 200, 2006": "THE-QS Top 200, 2006",
+    "THE-QS Top 200, 2009": "THE-QS Top 200, 2009",
+    "THE-QS Top 500 (2006)": "THE-QS Top 500, 2006",
+    "THE-QS Top 500 (2009)": "THE-QS Top 500, 2009",
+    "THE-QS Top 500, 2006": "THE-QS Top 500, 2006",
+    "THE-QS Top 500, 2009": "THE-QS Top 500, 2009",
     "TIDieR (2014)": "TIDieR, 2014",
     "TIDieR, 2014": "TIDieR, 2014",
     "Taberner & Finlay (2002)": "Taberner & Finlay, 2002",
@@ -34365,6 +34419,8 @@
     "佩蒂, 2009": "佩蒂, 2009",
     "依托 (1986)": "依托, 1986",
     "依托, 1986": "依托, 1986",
+    "依据 (2009)": "依据, 2009",
+    "依据, 2009": "依据, 2009",
     "侯万军等 (2024)": "侯万军等, 2024",
     "侯万军等, 2024": "侯万军等, 2024",
     "侯怀银和王钰捷 (2023)": "侯怀银和王钰捷, 2023",
@@ -36341,6 +36397,66 @@
       ],
       "title": ""
     },
+    "ARWU Top 200, 2006": {
+      "aliases": [
+        "ARWU Top 200, 2006",
+        "ARWU Top 200 (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "ARWU Top 200, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
+    "ARWU Top 200, 2009": {
+      "aliases": [
+        "ARWU Top 200, 2009",
+        "ARWU Top 200 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "ARWU Top 200, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
+    "ARWU Top 500, 2006": {
+      "aliases": [
+        "ARWU Top 500, 2006",
+        "ARWU Top 500 (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "ARWU Top 500, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
+    "ARWU Top 500, 2009": {
+      "aliases": [
+        "ARWU Top 500, 2009",
+        "ARWU Top 500 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "ARWU Top 500, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
     "ASEAN Eminent Persons Group, 2007": {
       "aliases": [
         "ASEAN Eminent Persons Group, 2007",
@@ -37596,6 +37712,21 @@
         "wiki/arguments/journal-articles/npj Science of Learning/Argument_Hattie_2016_npjSL.md"
       ],
       "title": "Working memory and intelligence: The same or different constructs?"
+    },
+    "Ackers, 2008": {
+      "aliases": [
+        "Ackers, 2008",
+        "Ackers (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ackers, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
     },
     "Ackrill & Kay, 2006": {
       "aliases": [
@@ -57435,6 +57566,21 @@
       ],
       "title": ""
     },
+    "Berg & Kearns, 1998": {
+      "aliases": [
+        "Berg & Kearns, 1998",
+        "Berg & Kearns (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Berg & Kearns, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/Anglo-American Academic Hegemony.md"
+      ],
+      "title": ""
+    },
     "Berg & Seeber, 2025": {
       "aliases": [
         "Berg & Seeber, 2025",
@@ -76018,6 +76164,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The efficacy of early intervention programs with environmentally at-risk infants"
+    },
+    "Castree, 2006": {
+      "aliases": [
+        "Castree, 2006",
+        "Castree (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Castree, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
     },
     "Castro & Verdisco, 2000": {
       "aliases": [
@@ -103450,6 +103611,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Impact of trained versus spontaneous reciprocal peer tutoring on adolescent students"
+    },
+    "Enserink, 2007": {
+      "aliases": [
+        "Enserink, 2007",
+        "Enserink (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Enserink, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
     },
     "Enserink, 2012": {
       "aliases": [
@@ -130904,6 +131080,21 @@
       ],
       "title": "21 lessons for the 21st century"
     },
+    "Haraway, 1988": {
+      "aliases": [
+        "Haraway, 1988",
+        "Haraway (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Haraway, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
     "Haraway, 1990": {
       "aliases": [
         "Haraway, 1990",
@@ -135220,6 +135411,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Review of Education/Argument_Kelly_2025_ROE.md"
+      ],
+      "title": ""
+    },
+    "Helms et al., 2005": {
+      "aliases": [
+        "Helms et al., 2005",
+        "Helms et al. (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Helms et al., 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/Anglo-American Academic Hegemony.md"
       ],
       "title": ""
     },
@@ -143109,6 +143315,21 @@
         "wiki/arguments/journal-articles/Industry and Higher Education/Argument_Natario_2025_IndHE.md"
       ],
       "title": "European enterprise promotion awards"
+    },
+    "IAU, 2008": {
+      "aliases": [
+        "IAU, 2008",
+        "IAU (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IAU, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
     },
     "IB statistical bulletins, 2018": {
       "aliases": [
@@ -151835,6 +152056,21 @@
       "seen_in": [
         "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch17.md",
         "wiki/concepts/political-economy-geopolitics/Post-Nationalism.md"
+      ],
+      "title": ""
+    },
+    "Jöns, 2007": {
+      "aliases": [
+        "Jöns, 2007",
+        "Jöns (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jöns, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
       "title": ""
     },
@@ -174704,6 +174940,21 @@
       ],
       "title": ""
     },
+    "Liu & Cheng, 2005": {
+      "aliases": [
+        "Liu & Cheng, 2005",
+        "Liu & Cheng (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Liu & Cheng, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
     "Liu & Lipowski, 2021": {
       "aliases": [
         "Liu & Lipowski, 2021",
@@ -174905,6 +175156,21 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10.md",
         "wiki/concepts/research-methodology/Response Bias.md",
         "wiki/methods/qualitative/Back Translation.md"
+      ],
+      "title": ""
+    },
+    "Liu, 2009": {
+      "aliases": [
+        "Liu, 2009",
+        "Liu (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Liu, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
       "title": ""
     },
@@ -182682,6 +182948,21 @@
       ],
       "title": "The global education terminology debate: Exploring some of the issues"
     },
+    "Marshall, 2007": {
+      "aliases": [
+        "Marshall, 2007",
+        "Marshall (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Marshall, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
     "Marsili & Verspagen, 2002": {
       "aliases": [
         "Marsili & Verspagen, 2002",
@@ -184018,6 +184299,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
@@ -197727,6 +198009,21 @@
       ],
       "title": ""
     },
+    "NSF, 2009": {
+      "aliases": [
+        "NSF, 2009",
+        "NSF (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "NSF, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
     "NSF, 2017": {
       "aliases": [
         "NSF, 2017",
@@ -204125,6 +204422,7 @@
       "seen_in": [
         "wiki/arguments/books/Revai(Ed.)_2022_OECD/Argument_Burns_Schuller_2022_BrokerageAgencies.md",
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
         "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md",
         "wiki/concepts/educational-policy-reform/Educational Evidence Clearinghouses.md"
       ],
@@ -205605,6 +205903,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/france/Auguste Comte.md"
+      ],
+      "title": ""
+    },
+    "Olds, 2008": {
+      "aliases": [
+        "Olds, 2008",
+        "Olds (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Olds, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/facts/global/International Rankings Expert Group.md"
       ],
       "title": ""
     },
@@ -207861,6 +208175,21 @@
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
       ],
       "title": "Cognitive load theory and instructional design: Recent developments"
+    },
+    "Paasi, 2005": {
+      "aliases": [
+        "Paasi, 2005",
+        "Paasi (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Paasi, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
     },
     "Pablo-Romero & Gómez-Calero, 2013": {
       "aliases": [
@@ -219124,6 +219453,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/australia/Graduate Outcomes Survey.md"
+      ],
+      "title": ""
+    },
+    "QS Quacquarelli Symonds Limited, 2010": {
+      "aliases": [
+        "QS Quacquarelli Symonds Limited, 2010",
+        "QS Quacquarelli Symonds Limited (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "QS Quacquarelli Symonds Limited, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
       "title": ""
     },
@@ -231738,6 +232082,21 @@
       ],
       "title": ""
     },
+    "SCIE 与 SSCI, 2008": {
+      "aliases": [
+        "SCIE 与 SSCI, 2008",
+        "SCIE 与 SSCI (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "SCIE 与 SSCI, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
     "SEAMEO RIHED, 2008": {
       "aliases": [
         "SEAMEO RIHED, 2008",
@@ -232353,6 +232712,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A Meta-Analysis of the Effect of Contemporary Learning Approaches on Students' Mathematics Achievement."
+    },
+    "Sadlak & Liu, 2007": {
+      "aliases": [
+        "Sadlak & Liu, 2007",
+        "Sadlak & Liu (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sadlak & Liu, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
     },
     "Sadler & Zeidler, 2005": {
       "aliases": [
@@ -235228,6 +235602,21 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Xiao_2026_EDR.md"
       ],
       "title": "The Cambridge handbook of the learning sciences"
+    },
+    "Saxenian, 2006": {
+      "aliases": [
+        "Saxenian, 2006",
+        "Saxenian (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Saxenian, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
     },
     "Sayer, 1992": {
       "aliases": [
@@ -241433,6 +241822,21 @@
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": "The technological singularity"
+    },
+    "ShanghaiRanking Consultancy, 2010": {
+      "aliases": [
+        "ShanghaiRanking Consultancy, 2010",
+        "ShanghaiRanking Consultancy (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "ShanghaiRanking Consultancy, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
     },
     "Shannon, 1991": {
       "aliases": [
@@ -256884,6 +257288,66 @@
       ],
       "title": ""
     },
+    "THE-QS Top 200, 2006": {
+      "aliases": [
+        "THE-QS Top 200, 2006",
+        "THE-QS Top 200 (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "THE-QS Top 200, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
+    "THE-QS Top 200, 2009": {
+      "aliases": [
+        "THE-QS Top 200, 2009",
+        "THE-QS Top 200 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "THE-QS Top 200, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
+    "THE-QS Top 500, 2006": {
+      "aliases": [
+        "THE-QS Top 500, 2006",
+        "THE-QS Top 500 (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "THE-QS Top 500, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
+    "THE-QS Top 500, 2009": {
+      "aliases": [
+        "THE-QS Top 500, 2009",
+        "THE-QS Top 500 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "THE-QS Top 500, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
+      ],
+      "title": ""
+    },
     "TIDieR, 2014": {
       "aliases": [
         "TIDieR, 2014",
@@ -258502,7 +258966,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md",
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
       "title": ""
     },
@@ -289662,6 +290127,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+      ],
+      "title": ""
+    },
+    "依据, 2009": {
+      "aliases": [
+        "依据, 2009",
+        "依据 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "依据, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
       ],
       "title": ""
     },

@@ -12792,6 +12792,16 @@
     ]
   },
   {
+    "title": "Anglo-American Academic Hegemony",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Anglo-American Academic Hegemony.md",
+    "aliases": [
+      "英美学术霸权",
+      "盎格鲁-撒克逊学术霸权",
+      "English-language academic hegemony"
+    ]
+  },
+  {
     "title": "Blended Professional",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Blended Professional.md",
@@ -13142,6 +13152,16 @@
       "further education and training",
       "非正规成人教育",
       "终身学习培训"
+    ]
+  },
+  {
+    "title": "Geographies of Higher Education",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Geographies of Higher Education.md",
+    "aliases": [
+      "高等教育地理学",
+      "高等教育地理",
+      "geography of higher education"
     ]
   },
   {
@@ -51347,6 +51367,16 @@
     "subtype": "organization"
   },
   {
+    "title": "International Rankings Expert Group",
+    "type": "fact",
+    "path": "wiki/facts/global/International Rankings Expert Group.md",
+    "aliases": [
+      "国际排名专家组",
+      "IREG"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "International Schools Association",
     "type": "fact",
     "path": "wiki/facts/global/International Schools Association.md",
@@ -63967,6 +63997,11 @@
     "title": "Argument_Song_Choi_2026_FPSYG",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Frontiers in Psychology/Argument_Song_Choi_2026_FPSYG.md"
+  },
+  {
+    "title": "Argument_Jöns_Hoyler_2013_Geoforum",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md"
   },
   {
     "title": "Argument_Peng_2009_GEO",
