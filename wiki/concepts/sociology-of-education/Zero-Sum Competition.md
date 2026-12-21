@@ -8,7 +8,7 @@ aliases:
 summary: "将竞争情境感知为一方所得必然建立在另一方所失之上的结构或文化信念。在西方学校同伴文化中，学生将有限考试名次理解为排他性排位，诱发对学术拔尖者的怨恨骚扰；在高等教育与劳动力市场中，文凭通胀则驱动求职竞争转化为围绕相对就业力的位置博弈。"
 type: concept
 domain: "sociology-of-education"
-related_count: 33
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -41,6 +41,8 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Manufactured Scarcity]]"
   - "[[Flow]]"
+  - "[[Community of Shared Future for Mankind]]"
+  - "[[Global Co-builder]]"
 related_theories:
   - "[[College Process Model]]"
   - "[[Confucian Learning Tradition]]"
@@ -54,6 +56,7 @@ related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
+  - "[[Argument_Zhang_2026_EDR]]"
 related_facts:
   - "[[Civil Service Examination]]"
   - "[[Recommendation-Based Graduate Admission System]]"
@@ -170,6 +173,7 @@ updated: 2026-12-21
 > - **2004–2012 — 同伴文化心理与跨文化建构确立** 李锦系统阐发零和竞争信念与固定自我观对西方 Nerd 文化的生成机制，并援引跨文化实证展现东亚与西方的经验分野。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 95–96, 110–112)]]
 > - **2023 — 大学生活组织模式与双轨投入博弈实证** 郑雅君将排他性位置竞争理论落地于中国精英大学毕业出路分化研究，揭示学业门槛与课外社会性博弈的机制。[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(郑雅君, 2023, 第四章)]]
 > - **2018 — 东亚等级制与[[Manufactured Scarcity|人为机会稀缺]]下的排位竞争分析** [[Yong Zhao|赵勇]]从儒家等级观念与[[Civil Service Examination|科举]]遗留的人为稀缺性切入，提出东亚社会同样深受零和式相对排位逻辑支配：没有哪个位置被视为具有内在价值，“出色”等同于“胜过他人”，迫使学生、家长与教师为不断减少的上层席位持续竞争。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, Ch. 4, pp. 90–92, 94)]]
+- **2026 — 国际关系认知与国际理解教育中的“零和博弈”批判** 在中国[[Education for International Understanding|国际理解教育]]话语中，张蓉从国际关系视角延伸对零和博弈冷战思维的批判，主张帮助学生理解各国相互依存性、运用正和博弈思维分析并解决全球性问题，并在课程叙事中淡化零和博弈与文明冲突框架，培育合作共赢的[[Global Co-builder|全球共建者]]思维。[[Argument_Zhang_2026_EDR|(张蓉, 2026, pp. 153, 155)]]
 
 ---
 
@@ -200,6 +204,8 @@ updated: 2026-12-21
 > | [[Peer-Supported Learning]] | 概念 | 零和竞争阻断同伴互助与切磋学习，导致同伴群体知识共享意愿瓦解。 |
 > | [[Tall Poppy Syndrome]] | 概念 | 区别于东亚修身中的榜样机制，体现平权文化中对突出者的排他性压制。 |
 > | [[Credential Inflation]] | 概念 | 文凭贬值消除文凭绝对优势，驱动毕业生转向课外履历的排他性排位竞争。 |
+| [[Community of Shared Future for Mankind]] | 概念 | 在国际关系维度上反对零和博弈冷战思维，倡导合作共赢与共同利益。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+| [[Global Co-builder]] | 概念 | 要求学生在认知维度摒弃零和博弈、建立正和博弈的国际交往思维。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
 > | [[Confucian Learning Tradition]] | 理论 | 强调切磋琢磨与学无止境，提供化解排他性竞争焦虑的文化资源。 |
 > | [[Jin Li]] | 人物 | 提出中西学习信念对比模型并剖析零和竞争作为同伴文化根源的学者。 |
 
@@ -209,3 +215,4 @@ updated: 2026-12-21
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 比较中西学习信念，第6章将零和竞争确立为西方 Nerd 文化四重根源之一并援引三国实证（pp. 95–112）。
 > - [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|郑雅君 (2023)]] — 第四章探讨文凭通胀下名校文凭排他性竞争优势的消解，分析学业门槛与课外社会性相对就业力博弈。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]] — 剖析东亚儒家等级秩序与人为稀缺性如何塑造“胜过他人即出色”的排位竞争，并关联学生信心流失（pp. 90–92, 94）。
+- [[Argument_Zhang_2026_EDR|张蓉 (2026)]] — 将零和博弈批判延伸至国际关系认知维度，倡导在国际理解教育中以正和博弈和合作共赢思维取代零和博弈冷战思维（pp. 153, 155）。

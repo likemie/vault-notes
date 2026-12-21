@@ -7,7 +7,7 @@ aliases:
 summary: "以和平文化为根基、通过跨国与跨文化教育增进不同民族和国家间认知领会与情感共鸣的教育理念与实践领域；在中国语境下逐步发展为服务教育对外开放战略与构建人类命运共同体的本土化教育体系。"
 type: concept
 domain: "comparative-education"
-related_count: 20
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,12 +36,15 @@ related_theories:
   - "[[Path Dependence]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Derek Heater]]"
 related_facts:
   - "[[UNESCO]]"
   - "[[Belt and Road Initiative]]"
   - "[[1974 UNESCO Recommendation on Education for International Understanding]]"
   - "[[Outline of Building a Leading Education Nation 2024-2035]]"
+  - "[[ASEAN Regional Forum]]"
+  - "[[Forum on China-Africa Cooperation]]"
 related_arguments:
   - "[[Argument_Zhang_2026_EDR]]"
 confidence: medium
@@ -67,8 +70,9 @@ updated: 2026-12-21
 ---
 
 > [!feature] 核心要素
-> - **认知领会与情感共鸣双维度** 英国学者德里克·希特（Derek Heater）将理解界定为国际理解教育的核心，包含认知层面的领会（comprehension of）与情感层面的共鸣（empathy with），要求学习者在理性认识异国事实与文化的同时，对他民族的经历、价值观与愿望产生感性共情。
+> - **认知领会与情感共鸣双维度** 英国学者[[Derek Heater|德里克·希特（Derek Heater）]]将理解界定为国际理解教育的核心，包含认知层面的领会（comprehension of）与情感层面的共鸣（empathy with），要求学习者在理性认识异国事实与文化的同时，对他民族的经历、价值观与愿望产生感性共情。
 > - **本土文化认同与全球视野并重** 帮助学生在扎根本土文化、树立文化自信的基础上保持开放心态，尊重世界文明多样性，成为连接全球与地方的纽带。
+> - **本土核心素养定位** 在中国语境下，国际理解素养被明确界定为“具有全球意识和开放的心态，了解人类文明进程和世界发展动态；能尊重世界多元文化的多样性和差异性，积极参与跨文化交流；关注人类面临的全球性挑战，理解人类命运共同体的内涵与价值等”（核心素养研究课题组, 2016, p. 3）。
 > - **从认知走向行动的实践导向** 依托跨学科专题研讨、项目导向学习、情境模拟、数字化跨文化协作及真实国际交流[[Champ|场域]]，促使学习者将全球意识转化为参与解决社区、国家与全球问题的实际能力。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
@@ -88,6 +92,11 @@ updated: 2026-12-21
 > - **2022年 — 框架拓展与融合** UNESCO 发布《1974年建议书》修订本，将[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]纳入框架体系，重申国际理解、合作与和平的不可分割性。
 > - **2024–2026年 — [[Leading Country in Education|教育强国]]与人类命运共同体引领** 在《[[Outline of Building a Leading Education Nation 2024-2035|教育强国建设规划纲要]]（2024—2035年）》部署下，中国国际理解教育进入以构建人类命运共同体为价值引领、着力培养[[Global Co-builder|全球共建者]]的新发展阶段。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
+> [!case] 中国实践案例与高级别交流平台
+> - **校本课程体系（常州市武进清英外国语学校）** 围绕人类命运共同体理念，构建涵盖“大美中华”“各美其美”“天下大同”三大领域共计 14 个主题单元（包括“我爱家乡”“我爱中华”“中国崛起”“你好，世界”“学会合作”“保护环境”“和平与发展”等主题）的国际理解课程体系（奚亚英, 2021）。
+> - **云端虚拟研学（“丝路环游记”云课堂）** 陕西省博物馆教育联盟和陕西历史博物馆（2025）推出走进马来西亚的云课堂项目，依托数字化文化体验跨越地理边界，促进跨国青少年共构跨文化理解。
+> - **高级别国际人文交流平台** 博鳌亚洲论坛、亚洲文明对话大会、中欧文明对话会、上海合作组织、中国—中亚峰会、中国—[[ASEAN Regional Forum|东盟地区论坛]]与[[Forum on China-Africa Cooperation|中非合作论坛]]等平台，为学生拓展国际视野、参与高阶跨文化实践提供真实场域。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
+
 ---
 
 > [!entry-map] 条目关联
@@ -103,6 +112,9 @@ updated: 2026-12-21
 > | [[1974 UNESCO Recommendation on Education for International Understanding]] | 政策 | 国际理解教育领域具有里程碑意义的国际法律文件与系统行动纲领。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
 > | [[Belt and Road Initiative]] | 事实 | 新时代中国国际理解教育深化跨文化体验与实践参与的核心平台。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
 > | [[UNESCO]] | 机构 | 国际理解教育的提出者与核心国际推动机构。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+| [[ASEAN Regional Forum]] | 事实 | 可作为拓展国际视野与高阶跨文化实践的高级别国际交流平台之一。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+| [[Forum on China-Africa Cooperation]] | 事实 | 支撑跨国人文交流与青年互动的高级别国际合作平台之一。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
+| [[Derek Heater]] | 人物 | 提出国际理解包含认知领会与情感共鸣双维界定的英国学者。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
 
 ---
 

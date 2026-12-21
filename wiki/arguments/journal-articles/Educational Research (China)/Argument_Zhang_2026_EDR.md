@@ -42,6 +42,7 @@ related_concepts:
   - "[[Augmented Reality]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Problem Solving]]"
+  - "[[Zero-Sum Competition]]"
 related_theories:
   - "[[Path Dependence]]"
   - "[[Clash of Civilizations]]"
@@ -78,7 +79,7 @@ title: "Argument_Zhang_2026_EDR"
 argument_key: "Argument_Zhang_2026_EDR"
 argument_display_title: "构建人类命运共同体何以引领中国国际理解教育持续发展"
 argument_kind: "journal-article"
-argument_related_count: 41
+argument_related_count: 42
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -175,7 +176,7 @@ issuing_organization: ""
 
 > [!dimension] [[Global Co-builder|全球共建者]]的认知、情感与行动三方面素养
 > - **认知：合作共赢的国际交往思维**
->   人类命运共同体强调各国前途命运紧密相连、应合作共赢（中华人民共和国国务院新闻办公室, 2023a, p. 10）。学生需要摒弃零和博弈的冷战思维，建立相互尊重、公平正义、合作共赢的交往观，学会识别共同利益与各国相互依存关系，用正和思维分析和解决全球问题。
+>   人类命运共同体强调各国前途命运紧密相连、应合作共赢（中华人民共和国国务院新闻办公室, 2023a, p. 10）。学生需要摒弃[[Zero-Sum Competition|零和博弈]]的冷战思维，建立相互尊重、公平正义、合作共赢的交往观，学会识别共同利益与各国相互依存关系，用正和思维分析和解决全球问题。
 > - **情感：共创未来的使命感与担当**
 >   超越对文化差异的浅层认知，涵养全球视野、人类情怀与可持续未来观，把建设持久和平、普遍安全、共同繁荣、开放包容、清洁美丽世界的目标内化为个人追求。
 > - **行动：共商共建共享的实践能力**

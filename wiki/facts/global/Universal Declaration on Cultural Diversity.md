@@ -44,7 +44,7 @@ updated: 2026-12-21
 > - **发布时间 / 发布主体** 2001 年 11 月 2 日由[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）第 31 届大会在法国巴黎通过。
 > - **适用地区 / 对象** 面向联合国教科文组织各成员国、政府间及非政府组织、文化与教育机构以及全球社会公众。
 > - **问题背景** 在全球化加速与跨文化接触日益频繁的背景下，回应文化同质化风险、文化身份焦虑与文明冲突论带来的国际紧张。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
-> - **制度位置** UNESCO 在文化多样性领域的重要国际规范宣言，与后续《保护和促进文化表现形式多样性公约》共同构成保护世界文化多样性的国际文件体系。
+> - **制度位置** UNESCO 在文化多样性领域的重要国际规范宣言，与后续《保护和促进文化表现形式多样性公约》（Convention on the Protection and Promotion of the Diversity of Cultural Expressions）共同构成保护世界文化多样性的国际文件体系。
 
 ---
 
@@ -66,7 +66,7 @@ updated: 2026-12-21
 
 > [!timeline] 政策时间线
 > - 2001 年 11 月 2 日 UNESCO 第 31 届大会在巴黎通过《世界文化多样性宣言》及其实施行动计划要点。
-> - 2026 年 在中国[[Education for International Understanding|国际理解教育]]研究中，该宣言被用以呼应[[Common Values of Humanity|全人类共同价值]]与[[Global Civilization Initiative|全球文明倡议]]，支撑尊重文明多样性与反对文明优越论的规范立场。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
+> - 2026 年 在中国[[Education for International Understanding|国际理解教育]]研究中，该宣言被用以呼应[[Common Values of Humanity|全人类共同价值]]与[[Global Civilization Initiative|全球文明倡议]]，与《保护和促进文化表现形式多样性公约》一并被引用以呼应尊重文明多样性与反对文明优越论的规范立场。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
 
