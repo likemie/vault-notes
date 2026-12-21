@@ -14051,6 +14051,17 @@
     ]
   },
   {
+    "title": "Vertical and Horizontal Differentiation in Higher Education",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Vertical and Horizontal Differentiation in Higher Education.md",
+    "aliases": [
+      "高等教育纵向与横向分化",
+      "纵向分化与横向分化",
+      "Vertical Differentiation",
+      "Horizontal Differentiation"
+    ]
+  },
+  {
     "title": "Virtual University",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Virtual University.md",
@@ -48830,6 +48841,19 @@
     "subtype": "program"
   },
   {
+    "title": "European Typology of Higher Education Institutions",
+    "type": "fact",
+    "path": "wiki/facts/eu/European Typology of Higher Education Institutions.md",
+    "aliases": [
+      "欧洲高等教育机构多方案分类法",
+      "欧洲院校分类法",
+      "European Higher Education Typology",
+      "Institutional Profiles",
+      "Multischeme Typology"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "European Universities Initiative",
     "type": "fact",
     "path": "wiki/facts/eu/European Universities Initiative.md",
@@ -52013,6 +52037,18 @@
       "Asian Century White Paper",
       "Henry Report 2012",
       "亚洲世纪白皮书"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Berlin Principles on Ranking of Higher Education Institutions",
+    "type": "fact",
+    "path": "wiki/facts/global/Berlin Principles on Ranking of Higher Education Institutions.md",
+    "aliases": [
+      "高等教育机构排名柏林原则",
+      "柏林原则",
+      "Berlin Principles",
+      "Principles on Ranking of HEIs"
     ],
     "subtype": "policy"
   },

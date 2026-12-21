@@ -8,10 +8,10 @@ aliases:
 summary: "由卡内基教学促进基金会于1970年创设的美国高等教育机构权威分类体系；依据科研经费支出、博士学位授予规模及学科完备度，将全美4000余所高校系统分层为极高研究活动研究型大学（RU/VH）、高研究活动研究型大学（RU/H）等类别，构成了实证剖析美国去中心化大学分层竞争生态的核心基准。"
 type: concept
 domain: "higher-education"
-related_count: 10
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/science-policy
   - level/higher-education
@@ -21,19 +21,31 @@ related_concepts:
   - "[[Variable]]"
   - "[[Research Universities]]"
   - "[[Mimesis]]"
+  - "[[Global Universities Rankings]]"
+  - "[[World-Class University]]"
   - "[[Academic Start-up Packages]]"
   - "[[Congressional Earmarks]]"
   - "[[Alienation]]"
   - "[[Knowledge Production]]"
+  - "[[Vertical and Horizontal Differentiation in Higher Education]]"
 related_facts:
+  - "[[US News and World Report]]"
   - "[[Academic Ranking of World Universities]]"
+  - "[[National Center for Education Statistics]]"
   - "[[Imperial Universities]]"
+  - "[[European Typology of Higher Education Institutions]]"
 related_arguments:
   - "[[Argument_Atkinson_2008_TIS]]"
+  - "[[Argument_Marginson_2007_JSIE]]"
+related_methods:
+  - "[[Effect Size]]"
+related_persons:
+  - "[[Richard C. Atkinson]]"
+  - "[[Simon Marginson]]"
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -44,11 +56,11 @@ updated: 2026-12-21
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 揭示美国高等教育在缺乏中央教育部行政自上而下指定级别的前提下，如何通过非政府的客观统计指标建立公认的高校功能分层与研究实力锚定。
 > - **用途** 帮助研究者精准识别[[Research Universities|研究型大学]]与普通教学型学院的边界，避免将庞杂的高校群体笼统概括，是实证分析科研资源集聚、院校生态位分化与学术劳动力市场的基准工具。
-> - **边界** 区别于商业声誉或单项打分的大学排行榜（如《美国新闻与世界报道》或[[Academic Ranking of World Universities|世界大学学术排名]]），它本质上属于“功能与活动强度分类”（typology），旨在呈现院校多元使命。
+> - **边界** 区别于商业声誉或单项打分的大学排行榜（如《[[US News and World Report|美国新闻与世界报道]]》或[[Academic Ranking of World Universities|世界大学学术排名]]），它本质上属于“功能与活动强度分类”（typology），旨在呈现院校多元使命。
 
 > [!boundary]- 概念边界
 > - 不等于 [[Academic Ranking of World Universities]] — ARWU 是侧重顶尖文章与诺贝尔奖得主的全球线性位次排名，卡内基分类则是基于机构办学使命、学位层级与科研维度的多维分类法。
-> - 不等于法定行政级别 — 美国联邦政府与各州并不依据卡内基分类直接划分行政编制，它是学术界、政府统计署（NCES）与资助机构共同采纳的事实标准。
+> - 不等于法定行政级别 — 美国联邦政府与各州并不依据卡内基分类直接划分行政编制，它是学术界、政府统计署（[[National Center for Education Statistics|NCES]]）与资助机构共同采纳的事实标准。
 
 ---
 
@@ -73,7 +85,7 @@ updated: 2026-12-21
 > [!concept-proposition] 命题一｜卡内基分类揭示美国高教巨系统内部极高的科研寡头集聚结构
 > **科研资源集中度与金字塔分层** 剖析在高度去中心化的美国高校体系中，择优同行评议与长期学术积累如何促成科研产出向极少数研究型大学集中。
 
-> [!claim] Atkinson, R. C., & Blanpied, W. A.
+> [!claim] [[Richard C. Atkinson|Atkinson, R. C.]], & Blanpied, W. A.
 > **少数精英研究型大学承担国家主要研发任务** 在缺乏中央行政统筹的美国高教体制中，卡内基分类客观勾勒出金字塔式的科研分层格局：全美四千余所高校里，真正构成国家科技体系中枢的只是位于顶端的极高与高研究活动研究型大学群体，绝大多数高校科研支出均集中在排名前列的一小批顶尖学府（如加州大学洛杉矶分校、密歇根大学、威斯康星大学、斯坦福大学与约翰斯·霍普金斯大学）。这种高度集聚结构源于择优同行评议与历史学术积累的长期叠加。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 43–44)]]
 
 ---
@@ -87,10 +99,10 @@ updated: 2026-12-21
 ---
 
 > [!concept-proposition] 命题三｜多套平行分类修订能够抑制分类工具排名化并支撑跨国多元分类探索
-> **平行分类革新与跨国政策扩散** 论证单一分类体系容易被外界误用为等级榜单，而转向多维平行分类既能保留丰富机构信息，也能为欧亚国家制衡全球大学排名提供制度参照。
+> **平行分类革新与跨国政策扩散** 论证单一分类体系容易被外界误用为等级榜单，而转向多维平行分类既能保留丰富机构信息，也能为欧亚国家制衡[[Global Universities Rankings|全球大学排名]]提供制度参照。
 
-> [!claim] Marginson, S., & van der Wende, M.
-> **多方案平行分类对单维排名的制度制衡** 由于原有单一分类框架长期被外界当作等级排行榜使用，卡内基分类在 2005 年修订中改用多套平行分类取代单一体系，在保留丰富机构特征的同时有效防止分类沦为单维排名工具（Sapp & McCormick, 2006）。这一革新直接启发了欧洲高等教育区的多方案院校分类法（multischeme typology，van Vught et al., 2005），也成为中国结合卡内基基础分类框架与上海交大世界一流大学指标重审本国高校分类（Liu, 2006）的重要参照。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
+> [!claim] [[Simon Marginson|Marginson, S.]], & van der Wende, M.
+> **多方案平行分类对单维排名的制度制衡** 由于原有单一分类框架长期被外界当作等级排行榜使用，卡内基分类在 2005 年修订中改用多套平行分类取代单一体系，在保留丰富机构特征的同时有效防止分类沦为单维排名工具（Sapp & McCormick, 2006）。这一革新直接启发了欧洲高等教育区的欧洲多方案院校分类法（multischeme typology，van Vught et al., 2005），也成为中国结合卡内基基础分类框架与上海交大[[World-Class University|世界一流大学]]指标重审本国高校分类（Liu, 2006）的重要参照。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
 
 ---
 
@@ -112,7 +124,7 @@ updated: 2026-12-21
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
@@ -130,6 +142,8 @@ updated: 2026-12-21
 > | [[Congressional Earmarks]] | 概念 | 二三线高校试图绕过卡内基科研积累规律通过政治游说扩建大楼的[[Alienation\|异化]]现象。 |
 > | [[Knowledge Production]] | 概念 | 卡内基高水平研究型大学所履行的核心国家学术职能。 |
 > | [[Academic Ranking of World Universities]] | 事实 | 在全球层面测量顶尖[[Research Universities\|研究型大学]]学术竞争力的量化排名，与卡内基功能分类形成对照。 |
+> | [[Vertical and Horizontal Differentiation in Higher Education]] | 概念 | 卡内基分类通过多套平行维度显化院校横向功能分工，防止分类滑向单一纵向等级排序。 |
+> | [[European Typology of Higher Education Institutions]] | 事实 | 直接借鉴 2005 年卡内基多套平行分类修订思路而设计的欧洲跨国院校分类框架。 |
 
 ---
 

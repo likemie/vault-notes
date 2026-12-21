@@ -8,9 +8,9 @@ summary: "公共政策与比较政治经济学中系统比较不同国家、地�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 66
-method_related_level: 6
-method_related_stars: "💎💎"
+method_related_count: 70
+method_related_level: 7
+method_related_stars: "💎💎⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -48,6 +48,7 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Public-Private Partnership]]"
   - "[[Transnational Accreditation]]"
+  - "[[Global Universities Rankings]]"
 related_theories:
   - "[[Cultural Political Economy]]"
   - "[[Spatial Governmentality]]"
@@ -65,6 +66,7 @@ related_methods:
   - "[[Difference-in-Differences]]"
   - "[[Triangulation]]"
   - "[[Analytic Framework]]"
+  - "[[Correlated and Hierarchical Effects Model]]"
 related_facts:
   - "[[EU]]"
   - "[[Dimensions]]"
@@ -75,6 +77,7 @@ related_facts:
   - "[[Committee of Permanent Representatives to ASEAN]]"
   - "[[PISA]]"
   - "[[OECD]]"
+  - "[[Berlin Principles on Ranking of Higher Education Institutions]]"
 related_arguments:
   - "[[Argument_Bulfone_2024_IAI]]"
   - "[[Argument_Sobe_Fischer_2009_MobilityMigration]]"
@@ -88,13 +91,14 @@ related_arguments:
   - "[[Argument_Thelen_2007_RegGov]]"
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
   - "[[Argument_Steiner-Khamsi_2018_JCS]]"
+  - "[[Argument_Marginson_2007_JSIE]]"
 related_persons:
   - "[[Noah Sobe]]"
   - "[[José Luis García Garrido]]"
 confidence: high
 status: completed
 created: 2026-10-06
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -210,4 +214,4 @@ updated: 2026-12-21
 > - [[Argument_Thelen_2007_RegGov|Thelen (2007)]] — 运用比较制度与政策分析框架，系统对比德国双元制集体技能体制与美日等国技能体制，剖析 2005 年德国职教法改革在模块弹性与公私责任再平衡上的制度调适。
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 运用比较政策分析视角审视现存 254 个跨国职教合作平台的空间分布与专业结构数据，剖析主权规制差异对[[Transnational Education|跨境教育]]合作成效的制度制约（pp. 294–295）。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 横向比较政府引入[[International Baccalaureate|国际文凭]]、剑桥课程与 [[PISA]] 的两类[[Public-Private Partnership|公私伙伴关系]]及多国案例，剖析[[Transnational Accreditation|跨国认证]]的政策动因与公平代价（pp. 595–605）。
-> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 横向比较欧美、东亚及大洋洲对全球大学排名的政策回应，分析《柏林原则》、[[CHE University Ranking|CHE 大学排名]]与多方案分类法制衡综合榜单的制度路径。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 横向比较欧美、东亚及大洋洲对[[Global Universities Rankings|全球大学排名]]的政策回应，分析《[[Berlin Principles on Ranking of Higher Education Institutions|柏林原则]]》、[[Correlated and Hierarchical Effects Model|CHE]] 大学排名与多方案分类法制衡综合榜单的制度路径。

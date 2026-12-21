@@ -2,7 +2,7 @@
 summary: "分析全球化下各国政府掌管高教秩序与高校跨国自主竞争并存的局面，拆解上海交大（2003）、泰晤士（2004）及《新闻周刊》（2006）世界大学排名的指标偏见；借助国家经济实力指标对照 38 国/地区科研表现与 1988–2001 年发文演变，揭示英语国家垄断、公费投入支撑与亚欧快速追赶并存的格局；结合澳加反常、普林斯顿法学院光环效应与美国 USNWR 招生操纵案例，指出综合总榜既拉大高校等级又抹平办学特色，并系统梳理《柏林原则》、德国 CHE 分学科交互排名与多方案院校分类法的应对思路。"
 type: argument
 authors:
-  - "Marginson, S."
+  - "[[Simon Marginson|Marginson, S.]]"
   - "van der Wende, M."
 source_language: en
 citation: "Marginson, S., & van der Wende, M. (2007). To rank or to be ranked: The impact of global rankings in higher education. Journal of Studies in International Education, 11(3–4), 306–329. https://doi.org/10.1177/1028315307303544"
@@ -25,6 +25,8 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Study Abroad]]"
   - "[[Halo Effect]]"
+  - "[[Reputational Survey]]"
+  - "[[Vertical and Horizontal Differentiation in Higher Education]]"
   - "[[Carnegie Classification of Institutions of Higher Education]]"
   - "[[School Choice]]"
   - "[[International Branch Campus]]"
@@ -33,24 +35,22 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Import Substitution Industrialisation]]"
-  - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Public-Private Partnership]]"
   - "[[First-Generation College Student]]"
   - "[[World-Class University]]"
-  - "[[Discourse]]"
+  - "[[Proxy Indicator]]"
   - "[[Side Effects]]"
-related_theories:
-  - "[[Cycle of Credit]]"
+related_theories: []
 related_methods:
-  - "[[Correlated and Hierarchical Effects Model]]"
   - "[[Comparative Policy Analysis]]"
   - "[[Secondary Analysis]]"
+  - "[[Correlated and Hierarchical Effects Model]]"
 related_instruments: []
 related_persons:
   - "[[Edmund Burke]]"
-  - "[[James Madison]]"
-  - "[[Marcel Mauss]]"
 related_facts:
+  - "[[Berlin Principles on Ranking of Higher Education Institutions]]"
+  - "[[European Typology of Higher Education Institutions]]"
   - "[[GATS and Trade in Education Services]]"
   - "[[World Trade Organization]]"
   - "[[Academic Ranking of World Universities]]"
@@ -60,6 +60,7 @@ related_facts:
   - "[[Lisbon Strategy]]"
   - "[[The Economist]]"
   - "[[Times Higher Education World University Rankings]]"
+  - "[[US News and World Report]]"
   - "[[EU]]"
   - "[[International Rankings Expert Group]]"
   - "[[UNESCO]]"
@@ -72,14 +73,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Marginson_2007_JSIE"
 argument_key: "Argument_Marginson_2007_JSIE"
 argument_display_title: "To rank or to be ranked: The impact of global rankings in higher education"
 argument_kind: "journal-article"
-argument_related_count: 40
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -101,7 +102,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 2006 年 6 月 21 日莱顿大学大学排名研讨会专题报告，以及 2003 年起发布的上海交大排名、2004 年起发布的泰晤士排名（辅以《新闻周刊》2006 年榜单）、1988–2005 年各国科研产出与经济实力数据，与欧美及中国在排名规范和高校分类上的政策做法。
 > - **张力** 单一研究型大学标尺与高校多元使命的冲突；[[Study Abroad|留学]]出口营销导向与大学学术本位的错位；排名一边拉大精英分层、一边压平院校类型的悖论。
-> - **贡献** 逐项拆解两大全球榜单与复合排名的偏见，用国民总收入（Gross National Income, GNI）与人均 GNI 的乘积衡量国家经济实力，检验科研产出对公费投入的依赖，并阐明《柏林原则》、德国高等教育发展中心（Center for Higher Education Development, [[Correlated and Hierarchical Effects Model|CHE]]）大学排名与多方案分类法对制衡总榜的制度价值。
+> - **贡献** 逐项拆解两大全球榜单与复合排名的偏见，用国民总收入（Gross National Income, GNI）与人均 GNI 的乘积衡量国家经济实力，检验科研产出对公费投入的依赖，并阐明《[[Berlin Principles on Ranking of Higher Education Institutions|柏林原则]]》、德国高等教育发展中心（Center for Higher Education Development, CHE）大学排名与多方案分类法对制衡总榜的制度价值。
 
 ---
 
@@ -111,11 +112,11 @@ issuing_organization: ""
 > | **全球大学排名**<br>[[Global Universities Rankings]] | 揭示全球排名如何像世界超级联赛一样把多元高校压缩进单一赛道，并迅速建立公众信任。 |
 > | **综合研究型大学模型**<br>[[Research Universities]] | 点明全球排名只能拿这一类院校做跨国比拼，由此偏袒英语科学强校，把商学院、技术学院与大规模普及型国立大学排除在视野之外。 |
 > | **知识作为全球公共产品**<br>Global Public Good | 引述 Stiglitz (1999) 的公共产品理论，解释高水平科研为何高度依赖政府公费投入，以及公办为主的欧洲体系为何在同等经济实力下科研更稳健。 |
-> | **光环效应与文凭主义**<br>[[Halo Effect]] | 解释声誉调查为何反复兜售老牌名校名气（如普林斯顿并无法学院却入选全美法学院前十），把校际竞争引向文凭头衔争夺。 |
-> | **纵向分化与多方案分类法**<br>[[Carnegie Classification of Institutions of Higher Education]] | 区分排座次的高低等级与显特色的横向分工，支撑欧洲多方案院校分类法与 2005 年美国卡内基分类修订的政策论证。 |
+> | **光环效应与文凭主义**<br>[[Halo Effect]] | 解释[[Reputational Survey\|声誉调查]]为何反复兜售老牌名校名气（如普林斯顿并无法学院却入选全美法学院前十），把校际竞争引向文凭头衔争夺。 |
+> | **[[Vertical and Horizontal Differentiation in Higher Education\|纵向与横向分化]]与多方案分类法**<br>[[Carnegie Classification of Institutions of Higher Education]] | 区分排座次的高低等级与显特色的横向分工，支撑[[European Typology of Higher Education Institutions\|欧洲多方案院校分类法]]与 2005 年美国卡内基分类修订的政策论证。 |
 
 > [!warrant]- 理论如何支撑论证
-> 全球排名之所以产生远超榜单分数本身的制度后果，是因为它把综合研究型大学立为唯一标尺，再借[[Cycle of Credit|声誉循环]]与[[Halo Effect|光环效应]]把老牌名校的优势越滚越大。借助公共产品理论看清各国科研投入结构差异，再对照纵向排座次与横向显特色，对单一榜单的技术挑错便自然延伸到高教治理与多方案分类的制度建设。
+> 全球排名之所以产生远超榜单分数本身的制度后果，是因为它把综合研究型大学立为唯一标尺，再借声誉循环与[[Halo Effect|光环效应]]把老牌名校的优势越滚越大。借助公共产品理论看清各国科研投入结构差异，再对照纵向排座次与横向显特色，对单一榜单的技术挑错便自然延伸到高教治理与多方案分类的制度建设。
 
 ---
 
@@ -129,7 +130,7 @@ issuing_organization: ""
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |----------|------|
-> | **排名榜单样本** | 上海交大 2005 与 2006 年全球前 20、前 100 及前 500 研究型大学数据（SJTUIHE, 2005, 2006）；泰晤士 2005 年全球前 20 及前 100 大学数据（World University Rankings, 2005）；《新闻周刊》2006 年最全球化大学排名（"The World's Most Global Universities," 2006）与德国 CHE 交互排名（Center for Higher Education Development, 2005）。 |
+> | **排名榜单样本** | 上海交大 2005 与 2006 年全球前 20、前 100 及前 500 研究型大学数据（SJTUIHE, 2005, 2006）；泰晤士 2005 年全球前 20 及前 100 大学数据（World University Rankings, 2005）；《新闻周刊》2006 年最全球化大学排名（"The World's Most Global Universities," 2006）与德国 [[Correlated and Hierarchical Effects Model\|CHE]] 交互排名（Center for Higher Education Development, 2005）。 |
 > | **宏观经济与科研产出样本** | 世界银行 2003 年 38 个国家与地区的购买力平价（Purchasing Power Parity, PPP）国民总收入（GNI）与人口数据（World Bank, 2006；其余无前 500 强高校的国家合并为一组）；NSB 1988 与 2001 年[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）成员及主要对照国科学与工程（含医学与社科）期刊文章产出数据（NSB, 2006）；美国科技信息研究所（Institute for Scientific Information, ISI；ISI, 2006）高被引科学家（Highly Cited Researchers, HiCi）国别与院校分布。 |
 > | **政策与制度文本** | 欧洲委员会报告（European Commission, 2003）、[[Lisbon Strategy\|里斯本战略]]、2006 年 5 月《柏林原则》（UNESCO/IHEP, 2006）、van Vught et al. (2005) 欧洲院校分类报告及 2005 年美国卡内基分类修订资料（Sapp & McCormick, 2006）。 |
 
@@ -168,7 +169,7 @@ issuing_organization: ""
 
 > [!feature] 全球大学排名如何立威并推高竞争
 > - **单一标尺排斥其他类型高校** 放眼全球，只有综合研究型大学在各国普遍存在，才勉强撑得起一场统一的跨国比拼；但这完全看不出专业商学院或技术培训学院的水平。即便同为研究型大学，现有榜单也偏爱精干的研究生科研名校，吃亏的是墨西哥国立自治大学、布宜诺斯艾利斯大学这类面向大众的超大型国立大学。任何排名都有预设目的和固有偏见，不可能还原高教全貌，但这毫不影响它的现实威力。
-> - **迎合名校共识赢得公众信任** 2003 年首发的 SJTUIHE 世界大学学术排名（ARWU；SJTUIHE, 2005）与 2004 年首发的 THES 世界大学排名（World University Rankings, 2005），双双把哈佛、斯坦福、耶鲁、[[Edmund Burke|伯克]]利、麻省理工、剑桥、牛津排在前列，正合大众印象，因而迅速站稳脚跟；[[The Economist|《经济学人》]]（"The Brains Business," 2005）称交大榜首群体为“世界超级联赛”。在表 1 全球前 20 强中，泰晤士榜单国别相对多元（美 12、英 4 及法、日、中、澳各 1，第 21–25 位也全来自美英以外国家），交大前 20 强则几乎由美英包揽（美 17、英 2、日 1）。
+> - **迎合名校共识赢得公众信任** 2003 年首发的 SJTUIHE 世界大学学术排名（ARWU；SJTUIHE, 2005）与 2004 年首发的 THES 世界大学排名（World University Rankings, 2005），双双把哈佛、斯坦福、耶鲁、伯克利、麻省理工、剑桥、牛津排在前列，正合大众印象，因而迅速站稳脚跟；[[The Economist|《经济学人》]]（"The Brains Business," 2005）称交大榜首群体为“世界超级联赛”。在表 1 全球前 20 强中，泰晤士榜单国别相对多元（美 12、英 4 及法、日、中、澳各 1，第 21–25 位也全来自美英以外国家），交大前 20 强则几乎由美英包揽（美 17、英 2、日 1）。
 > - **无人能撼动榜单，各国加码抢人冲榜** 尽管学界颇多微词、方法质疑不断（多来自名次不如预期的高校和国家），却几乎没有形成足以推翻排名的合力，交大榜单的[[Reliability|信度]]尤其受到认可。各国政府把跻身世界前列当作国家实力的象征和[[Knowledge-Based Economy|知识经济]]增长引擎，加码资源集中与高校分层，同时引爆全球抢夺顶尖学者和青年才俊的大战。
 
 > [!ref-table]- 表 1　世界超级联赛：上海交通大学（2006）与《泰晤士高等教育增刊》（2005）全球前 20 强大学
@@ -177,7 +178,7 @@ issuing_organization: ""
 > | 1 | 哈佛大学（Harvard U） | 100.0 | 美国 | 1 | 哈佛大学（Harvard U） | 100.0 | 美国 |
 > | 2 | 剑桥大学（U Cambridge） | 72.6 | 英国 | 2 | 麻省理工学院（MIT） | 86.9 | 美国 |
 > | 3 | 斯坦福大学（Stanford U） | 72.5 | 美国 | 3 | 剑桥大学（U Cambridge） | 85.8 | 英国 |
-> | 4 | 加州大学伯克利分校（UC Berkeley） | 72.1 | 美国 | 4 | 牛津大学（U Oxford） | 83.9 | 英国 |
+> | 4 | 加州大学[[Edmund Burke\|伯克]]利分校（UC Berkeley） | 72.1 | 美国 | 4 | 牛津大学（U Oxford） | 83.9 | 英国 |
 > | 5 | 麻省理工学院（MIT） | 69.7 | 美国 | 5 | 斯坦福大学（Stanford U） | 83.4 | 美国 |
 > | 6 | 加州理工学院（Caltech） | 66.0 | 美国 | 6 | 加州大学伯克利分校（UC Berkeley） | 80.6 | 美国 |
 > | 7 | 哥伦比亚大学（Columbia U） | 61.8 | 美国 | 7 | 耶鲁大学（Yale U） | 72.7 | 美国 |
@@ -189,7 +190,7 @@ issuing_organization: ""
 > | 13 | 加州大学圣地亚哥分校（UCSD） | 50.5 | 美国 | 13 | 帝国理工学院（Imperial College London） | 59.0 | 英国 |
 > | 14 | 加州大学洛杉矶分校（UCLA） | 50.4 | 美国 | 14 | 康奈尔大学（Cornell U） | 58.1 | 美国 |
 > | 15 | 宾夕法尼亚大学（U Pennsylvania） | 50.1 | 美国 | 15 | 北京大学（Beijing U） | 56.3 | 中国 |
-> | 16 | 威斯康星大学[[James Madison\|麦迪逊]]分校（UW–Madison） | 48.8 | 美国 | 16 | 东京大学（Tokyo U） | 55.1 | 日本 |
+> | 16 | 威斯康星大学麦迪逊分校（UW–Madison） | 48.8 | 美国 | 16 | 东京大学（Tokyo U） | 55.1 | 日本 |
 > | 17 | 华盛顿大学西雅图分校（U Washington） | 48.5 | 美国 | 17 | 加州大学旧金山分校（UCSF） | 54.9 | 美国 |
 > | 18 | 加州大学旧金山分校（UCSF） | 47.7 | 美国 | 17 | 芝加哥大学（U Chicago） | 54.9 | 美国 |
 > | 19 | 东京大学（Tokyo U） | 46.7 | 日本 | 19 | 墨尔本大学（U Melbourne） | 54.5 | 澳大利亚 |
@@ -205,8 +206,8 @@ issuing_organization: ""
 > [!sub-claim] 1. 交大排名只算科研硬指标，明显偏袒美英科学强校
 
 > [!critique-method] 上海交大排名的四大偏见
-> - **英语霸权与美式引文圈子** 交大总分的 60% 押在自然、社会与人文学科的发文和引文上（权威期刊引文 20%、*Nature* 与 *Science* 发文 20%、汤森 [[Import Substitution Industrialisation|ISI]] 高被引科学家 HiCi 数量 20%）。HiCi 挑的是各学科被引前 250–300 名学者，几乎全在自然科学领域。英语是国际学术通用语，加上美国学者习惯互相引用（Altbach, 2006），非英语研究成果既难发表又少被引。2006 年 HiCi 分布极度向美倾斜（ISI, 2006）：美国 3,614 人，德国 224 人，日本 221 人，加拿大 162 人，法国 138 人，澳大利亚 101 人，瑞士 94 人，瑞典 55 人，中国 20 人，印度尼西亚为 0；单哈佛及附属机构就有 168 人（超过法国或加拿大全国），斯坦福 132 人（超过瑞士全国），伯克利 82 人，麻省理工 74 人，剑桥 42 人。
-> - **引文滞后与出版商利益嫌疑** 引文数据取自 20 世纪 90 年代后半期，衡量的是过去的积累，反映不了当下的科研潜能（尽管当下潜能确实难测）；此外，汤森集团自己既出期刊又管 ISI 收录门槛，外界质疑其可能优待自家期刊，只是这一点难以直接核实。
+> - **英语霸权与美式引文圈子** 交大总分的 60% 押在自然、社会与人文学科的发文和引文上（权威期刊引文 20%、*Nature* 与 *Science* 发文 20%、汤森 ISI 高被引科学家 HiCi 数量 20%）。HiCi 挑的是各学科被引前 250–300 名学者，几乎全在自然科学领域。英语是国际学术通用语，加上美国学者习惯互相引用（Altbach, 2006），非英语研究成果既难发表又少被引。2006 年 HiCi 分布极度向美倾斜（ISI, 2006）：美国 3,614 人，德国 224 人，日本 221 人，加拿大 162 人，法国 138 人，澳大利亚 101 人，瑞士 94 人，瑞典 55 人，中国 20 人，印度尼西亚为 0；单哈佛及附属机构就有 168 人（超过法国或加拿大全国），斯坦福 132 人（超过瑞士全国），伯克利 82 人，麻省理工 74 人，剑桥 42 人。
+> - **引文滞后与出版商利益嫌疑** 引文数据取自 20 世纪 90 年代后半期，衡量的是过去的积累，反映不了当下的科研潜能（尽管当下潜能确实难测）；此外，汤森集团自己既出期刊又管 [[Import Substitution Industrialisation|ISI]] 收录门槛，外界质疑其可能优待自家期刊，只是这一点难以直接核实。
 > - **诺奖与菲尔兹奖把发展中国家挡在门外** 诺奖与数学菲尔兹奖占 30%（校友 10%、在职人员 20%）。奖项靠提名角逐，时常被质疑掺杂政治博弈而非纯凭学术功绩。Bloom (2005, p. 35) 统计显示，截至 2003 年 1 月颁出的 736 项诺奖中，91.0%（670 项）落入世界银行界定的高收入国家（美国占大头），俄苏及东欧占 3.8%，新兴与发展中国家仅 5.2%；发展中国家最有望拿奖的文学奖（10.1%）与和平奖（19.8%）偏偏被交大剔除，而 9 位出身发展中国家的自然科学（化、物、生理或医学）诺奖得主中，有 6 人当时在欧美大学任职（美国 4 人、英欧 2 人）。
 > - **主动回避教学比较却被当作全能榜单** 交大排名编者坦言（Liu & Cheng, 2005, p. 133），各国高校千差万别，跨国比较教学质量既缺可比数据又在技术上行不通；交大团队刻意避开主观打分和高校自报数据，并通过广泛征询意见让年度统计越来越稳健。可惜公众和政策界依然习惯把它当成大学综合实力总榜来读。
 
@@ -240,14 +241,14 @@ issuing_organization: ""
 > | 典型国家/群体 | 经济实力份额 | 2005 前 500 强 | 2005 前 100 强 | 制度机制与格局特征 |
 > |---|---:|---:|---:|---|
 > | **以色列、瑞典、瑞士、英国、荷兰、加拿大、芬兰、丹麦、澳大利亚** | 合计 13.1% | 合计 23.6% | 合计 29.0% | 超常发挥群体；共同点是民办高教占比低、公共科研经费广泛投向公立大学，印证了科研作为公共产品离不开政府投入（Stiglitz, 1999）。 |
-> | **美国** | 41.8% | 33.6% | 53.0% | 唯一高私有化却超常发挥的例外；前 100 强远超经济实力，前 500 强却偏弱，暴露高度竞争体制把资源过度堆向顶尖名校，削弱了[[Local Knowledge in Evidence-Based Policy\|地方知识]]经济。 |
+> | **美国** | 41.8% | 33.6% | 53.0% | 唯一高私有化却超常发挥的例外；前 100 强远超经济实力，前 500 强却偏弱，暴露高度竞争体制把资源过度堆向顶尖名校，削弱了地方知识经济。 |
 > | **德国** | 6.3% | 8.0% | 5.0% | 与美国相反，前 500 强亮眼而前 100 强偏弱，说明全国公立大学科研底子厚实均衡。 |
-> | **俄罗斯（[[Marcel Mauss\|莫斯]]科国立大学）** | 1.3% | 0.4% | 1.0% | 历史集中供养造就孤峰：莫斯科国立大学排 2006 年交大第 70 位，但全俄前 500 强总共只有 2 所（SJTUIHE, 2006）。 |
+> | **俄罗斯（莫斯科国立大学）** | 1.3% | 0.4% | 1.0% | 历史集中供养造就孤峰：莫斯科国立大学排 2006 年交大第 70 位，但全俄前 500 强总共只有 2 所（SJTUIHE, 2006）。 |
 > | **中国（不含香港）** | 3.2% | 6.5% | 0.0% | 反向错位案例：前 500 强占比高于经济实力，但顶尖研究型大学还配不上世界经济大国体量，政策正发力补齐短板。 |
 > | **日本及高私有化体系（韩、波、巴、墨）** | 日本 10.4% | 日本 6.8% | 日本 5.0% | 日本两项份额均落后于经济实力；日、韩、波、巴、墨在百强中表现偏弱，共同症结是民办部门庞大且科研资源高度分层。 |
 
 > [!ref-table]- 表 2　各国上海交大前 500 与前 100 研究型大学份额同世界经济实力份额对照（2003–2005）
-> | 国家/地区 | 2003 国民总收入 GNI（十亿 [[Public-Private Partnership\|PPP]] 美元） | 2003 人口（百万） | 2003 人均 GNI（PPP 美元） | 世界经济实力份额（%） | 2005 前 500 强份额（%） | 2005 前 100 强份额（%） |
+> | 国家/地区 | 2003 国民总收入 GNI（十亿 PPP 美元） | 2003 人口（百万） | 2003 人均 GNI（[[Public-Private Partnership\|PPP]] 美元） | 世界经济实力份额（%） | 2005 前 500 强份额（%） | 2005 前 100 强份额（%） |
 > |---|---:|---:|---:|---:|---:|---:|
 > | 美国 | 10,978 | 290.8 | 37,750 | 41.8 | 33.6 | 53.0 |
 > | 英国 | 1,643 | 59.3 | 27,690 | 4.6 | 8.0 | 11.0 |
@@ -359,7 +360,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四　综合总榜随意加权并放大名校光环，还会逼出损害公平的应试博弈
-> 媒体热衷做大学排行，很大程度上因为给学校排座次天然吸引眼球（如美国 1983 年起的《美国新闻与世界报道》（*U.S. News & World Report*, USNWR）与中国的多种国内榜单，Liu & Liu, 2005）。可大学质量本就众说纷纭，把主客观指标硬加权合成一个总分注定失真；这类榜单测不出学生到底学到了什么，反而靠名气滚雪球，逼着高校为了冲榜去钻规则空子。
+> 媒体热衷做大学排行，很大程度上因为给学校排座次天然吸引眼球（如美国 1983 年起的《[[US News and World Report|美国新闻与世界报道]]》（*U.S. News & World Report*, USNWR）与中国的多种国内榜单，Liu & Liu, 2005）。可大学质量本就众说纷纭，把主客观指标硬加权合成一个总分注定失真；这类榜单测不出学生到底学到了什么，反而靠名气滚雪球，逼着高校为了冲榜去钻规则空子。
 
 > [!sub-claim] 1. 高教质量本无统一标准，现有榜单也测不出学生学到了什么
 
@@ -423,7 +424,7 @@ issuing_organization: ""
 > [!row-contrast] 跨国院校分类法革新对照
 > | 地区/方案 | 制度背景与动因 | 核心分类架构与功能 |
 > |---|---|---|
-> | **欧洲多方案分类法（multischeme typology）** | [[Bologna Process\|欧洲高等教育区]]体量堪比美国，立法、文化与语言却更复杂；[[European Commission\|欧盟委员会]]（European Commission, 2003, pp. 5–6）指出，欧洲大学长期效仿洪堡（该报告记作 Alexander von Humboldt）的科研立校传统，如今正走向更大分化。 | van Vught et al. (2005, pp. 14–17)提出多组平行分类方案，从不同特征切面刻画院校异同，让各校的办学特色清清楚楚地呈现出来。 |
+> | **[[European Typology of Higher Education Institutions\|欧洲多方案分类法]]（multischeme typology）** | [[Bologna Process\|欧洲高等教育区]]体量堪比美国，立法、文化与语言却更复杂；[[European Commission\|欧盟委员会]]（European Commission, 2003, pp. 5–6）指出，欧洲大学长期效仿洪堡（该报告记作 Alexander von Humboldt）的科研立校传统，如今正走向更大分化。 | van Vught et al. (2005, pp. 14–17)提出多组平行分类方案，从不同特征切面刻画院校异同，让各校的办学特色清清楚楚地呈现出来。 |
 > | **美国卡内基分类 2005 年修订** | 原有单一分类框架老被外界拿去当等级排行榜用。 | 改用多套平行分类取代单一体系，既保留丰富的机构信息，又防住分类沦为排名工具（Sapp & McCormick, 2006），直接启发欧洲方案。 |
 > | **中国高校分类重审** | 兼顾国内高校分层定位与[[World-Class University\|世界一流大学]]建设。 | 结合卡内基原基础分类框架与上海交大世界一流大学指标，重新梳理中国高校分类（Liu, 2006）。 |
 > | **OECD [[Institutional Management in Higher Education\|高等教育机构管理计划]]（Institutional Management in Higher Education, IMHE）跨大洲研讨** | 各国亟需交流排名与分类的实践得失。 | OECD 高等教育机构管理计划（IMHE）定于 2006 年底召开国际研讨会，跨大洲比较排名与院校分类的做法和影响。 |
@@ -447,7 +448,7 @@ issuing_organization: ""
 ---
 
 > [!citation-card] 拉大高低之分，遮蔽横向特色
-> 大多数排名热衷于拉大高校之间、国家之间的高低之分——也就是实力与[[Discourse|话语]]权的差距；与此同时，它们掩盖了各校在办学定位和院校类型上的横向特色。
+> 大多数排名热衷于拉大高校之间、国家之间的高低之分——也就是实力与话语权的差距；与此同时，它们掩盖了各校在办学定位和院校类型上的横向特色。
 >
 > *Most systems of rankings tend to emphasise vertical differences between institutions and between nations, differences of power and authority. At the same time, they obscure horizontal differences, differences of purpose and type.*
 
@@ -465,7 +466,7 @@ issuing_organization: ""
 
 > [!warning] 自述局限
 > - **出版商利益偏向难以查证** 汤森集团在决定哪些期刊进入 ISI 数据库时，是否偏袒自家出版的期刊，公开数据无法直接检验。
-> - **当下科研潜能难找替代指标** 虽然引文数据源自 1990 年代后半期、存在滞后，但目前很难设计出可靠衡量当下科研潜能的指标。
+> - **当下科研潜能难找[[Proxy Indicator|替代指标]]** 虽然引文数据源自 1990 年代后半期、存在滞后，但目前很难设计出可靠衡量当下科研潜能的指标。
 > - **高被引学者跨国流动缺实证统计** 受交大排名刺激，ISI 高被引科学家的跨国流动似在增多，但尚无系统调查，全球学术劳动力市场到底扩张了多少仍难估量。
 > - **不同背景学生的择校分化待跨国验证** 英美研究显示只有部分高分和家境优越的学生紧盯名校排名，第一代大学生更看重就读本身的绝对收益，这一分化规律还需跨国比较研究检验。
 > - **全球大学排名仍处起步阶段** 国际与全球排名刚刚兴起、尚未定型，其方法难题和潜在政策[[Side Effects|副作用]]仍需持续观察与防范。

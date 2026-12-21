@@ -7,7 +7,7 @@ title: "Argument_Pusser_Marginson_2013_JHE"
 argument_key: "Argument_Pusser_Marginson_2013_JHE"
 argument_display_title: "University rankings in critical perspective"
 argument_kind: "journal-article"
-argument_related_count: 47
+argument_related_count: 42
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -46,12 +46,9 @@ related_concepts:
   - "[[Entrepreneurial University]]"
   - "[[Study Abroad]]"
   - "[[Proxy Indicator]]"
-  - "[[Selectivity]]"
   - "[[Academic Freedom]]"
   - "[[Creativity]]"
-  - "[[Alienation]]"
   - "[[Teacher Mobility]]"
-  - "[[Cumulative Innovation]]"
 related_theories:
   - "[[Foucault's Disciplinary Power]]"
   - "[[Lukes's Three-Dimensional Model of Power]]"
@@ -59,7 +56,6 @@ related_theories:
   - "[[Academic Capitalism]]"
   - "[[Critical Theory]]"
 related_methods:
-  - "[[Correlated and Hierarchical Effects Model]]"
   - "[[Critical Policy Analysis]]"
   - "[[Analytic Framework]]"
 related_instruments: []
@@ -69,7 +65,6 @@ related_persons:
   - "[[Pierre Bourdieu]]"
   - "[[Sheila Slaughter]]"
   - "[[Gary Rhoades]]"
-  - "[[Marcel Mauss]]"
   - "[[Bertrand Russell]]"
   - "[[Talcott Parsons]]"
   - "[[Ellen Hazelkorn]]"
@@ -100,7 +95,7 @@ updated: 2026-12-22
 > [[Global Universities Rankings|全球大学排名]]有两重作用：它既是观察高等教育权力关系的透镜，也是服务于主导规范并塑形全球高教秩序的工具。跨国指标比对显示，主流排名受强势利益主导的特定规范驱动，通过偏见动员与福柯式规训效应推动全球高校向英美[[Research Universities|研究型大学]]模板趋同，并合法化[[Neoliberalism|新自由主义]][[Competition State|竞争国家]]议程；美国医学院社会使命评分与墨西哥无排名比较评估则证明，基于替代性规范的评价方案仍可落地运行。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 八大高等教育排名与评估体系，包括《[[US News and World Report|美国新闻与世界报道]]》（U.S. News & World Report, U.S. News）、[[Times Higher Education World University Rankings|泰晤士高等教育世界大学排名]]（Times Higher Education World University Rankings, THE）、[[Academic Ranking of World Universities|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）、台湾高等教育评鉴中心（Higher Education Evaluation and Accreditation Council of Taiwan, HEEACT）、莱顿大学科技研究中心排名（[[CWTS Leiden Ranking]]）、[[Webometrics Ranking of World Universities|网络计量学世界大学排名]]（Webometrics）、德国高等教育发展中心排名（Centre for Higher Education Development, [[Correlated and Hierarchical Effects Model|CHE]]）及[[Estudio Comparativo de Universidades Mexicanas|墨西哥大学比较研究]]（Estudio Comparativo de Universidades Mexicanas, ECUM），另含 2009 年俄罗斯独立评级机构 RatER 排名与 2010 年美国医学院社会使命评分（Social Mission Score, SMS）等对照案例。
+> - **对象** 八大高等教育排名与评估体系，包括《[[US News and World Report|美国新闻与世界报道]]》（U.S. News & World Report, U.S. News）、[[Times Higher Education World University Rankings|泰晤士高等教育世界大学排名]]（Times Higher Education World University Rankings, THE）、[[Academic Ranking of World Universities|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）、台湾高等教育评鉴中心（Higher Education Evaluation and Accreditation Council of Taiwan, HEEACT）、莱顿大学科技研究中心排名（[[CWTS Leiden Ranking]]）、[[Webometrics Ranking of World Universities|网络计量学世界大学排名]]（Webometrics）、德国高等教育发展中心排名（Centre for Higher Education Development, CHE）及[[Estudio Comparativo de Universidades Mexicanas|墨西哥大学比较研究]]（Estudio Comparativo de Universidades Mexicanas, ECUM），另含 2009 年俄罗斯独立评级机构 RatER 排名与 2010 年美国医学院社会使命评分（Social Mission Score, SMS）等对照案例。
 > - **张力** 各国高等教育承担着差异悬殊的国家建构、社会准入与公共服务使命，但主流全球榜单几乎只盯着科研声誉、机构财富、高分生源与产业创收。
 > - **贡献** 将[[Steven Lukes|史蒂文·卢克斯]]（Steven Lukes）的三维权力模型与[[Foucault's Disciplinary Power|福柯规训权力]]引入全球大学排名研究，提出意图性、合法性与意识形态三个分析支柱。
 
@@ -181,7 +176,7 @@ updated: 2026-12-22
 > - **学术资本主义与资本立法** [[Sheila Slaughter|希拉·斯劳特]]（Sheila Slaughter）与 [[Gary Rhoades]]（Slaughter & Rhoades, 2004）追踪了美国顶尖大学与企业利益的实际联结，以及为大学服务资本提供条件的州立法模式。
 
 > [!case] 2009 年俄罗斯 RatER 全球大学排名
-> 2009 年，俄罗斯独立评级机构 RatER 发布世界领先大学排名，将[[Marcel Mauss|莫斯]]科国立大学排在哈佛大学、斯坦福大学与剑桥大学之上，并使俄罗斯高校占到前 350 强高校的 15%。相比成熟榜单偏向特定利益、价值和机构类型，这类案例更直白地表明排名可以被用来直接预设等级秩序。
+> 2009 年，俄罗斯独立评级机构 RatER 发布世界领先大学排名，将莫斯科国立大学排在哈佛大学、斯坦福大学与剑桥大学之上，并使俄罗斯高校占到前 350 强高校的 15%。相比成熟榜单偏向特定利益、价值和机构类型，这类案例更直白地表明排名可以被用来直接预设等级秩序。
 
 ---
 
@@ -322,7 +317,7 @@ updated: 2026-12-22
 > [!citation-card] Mullan et al. (2010, p. 805) 批评医学院排名重经费轻服务
 > 社会上只有医学院能培养医生，但像《美国新闻与世界报道》这类排名更看重科研经费、学校名气和生源门槛，反而轻视真正的人才培养结果，特别是毕业生里有多少人做基层医疗、去缺医少药地区工作，以及有多少来自少数弱势群体。
 >
-> *Medical schools are the only institutions in our society that can produce physicians; yet assessments of medical schools, such as the well-known U.S. News & World Report ranking system, often value research funding, school reputation, and student [[Selectivity|selectivity]] factors over the actual educational output of each school, particularly regarding the number of graduates who enter primary care, practice in underserved areas, and are underrepresented minorities.*
+> *Medical schools are the only institutions in our society that can produce physicians; yet assessments of medical schools, such as the well-known U.S. News & World Report ranking system, often value research funding, school reputation, and student selectivity factors over the actual educational output of each school, particularly regarding the number of graduates who enter primary care, practice in underserved areas, and are underrepresented minorities.*
 
 > [!sub-claim] 2. 墨西哥评估只提供比较数据却拒绝排座次
 
@@ -346,7 +341,7 @@ updated: 2026-12-22
 
 > [!implication]- 未来批判性权力研究议程
 > - **微观治理关系** 考察排名及相关绩效技术如何重塑当代大学行政管理层与教师群体之间的权力关系。
-> - **[[Academic Freedom|学术自由]]与[[Creativity|创造力]]** 检验排名对学术自由和创造力的短期与长期影响，比较其在顶尖研究型大学与其他院校间是否呈现差[[Alienation|异化]]效应。
+> - **[[Academic Freedom|学术自由]]与[[Creativity|创造力]]** 检验排名对学术自由和创造力的短期与长期影响，比较其在顶尖研究型大学与其他院校间是否呈现差异化效应。
 > - **拓展关键研究域** 将权力置于概念模型中心，延伸至科研政策、高等教育入学、教育财政、大学治理、[[Teacher Mobility|教师流动]]与课程创新等议题。
 
 ---
@@ -366,7 +361,7 @@ updated: 2026-12-22
 > [!warning] 自述局限
 > - 焦点限于作为高等教育权力技术之一的大学排名，并未深入展开大学内部与经由大学运作的完整社会权力逻辑。
 > - 排名及相关绩效技术对当代大学行政管理层与教师之间关系的影响仅有所提及，尚未充分展开。
-> - 排名在短期和长期内对学术自由与创造力的影响是否存在差异（特别是在顶尖研究型大学与其他院校之间），留待[[Cumulative Innovation|后续研究]]考察。
+> - 排名在短期和长期内对学术自由与创造力的影响是否存在差异（特别是在顶尖研究型大学与其他院校之间），留待后续研究考察。
 
 ---
 

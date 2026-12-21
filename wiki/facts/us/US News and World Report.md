@@ -12,9 +12,9 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 0
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 16
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "1983–至今"
 initiator_organization: "U.S. News & World Report"
@@ -24,13 +24,29 @@ tags:
   - region/us
   - region/global
   - level/higher-ed
-related_concepts: []
+related_concepts:
+  - "[[Global Universities Rankings]]"
+  - "[[Document]]"
+  - "[[Heterogeneity]]"
+  - "[[Scientific Method]]"
+  - "[[Conference-Centric Publication Model]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[Quacquarelli Symonds]]"
+  - "[[Land-Grant Colleges]]"
+  - "[[Times Higher Education World University Rankings]]"
+  - "[[University of Kentucky Top-20 Plan]]"
+related_arguments:
+  - "[[Argument_Marginson_2007_JSIE]]"
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
+  - "[[Argument_Marginson_2014_EJE]]"
+  - "[[Argument_Slethaug_2010_InternationalEducation]]"
+  - "[[Argument_Boyadjieva_2022_Springer]]"
+  - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit01]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
 confidence: high
 status: draft
 created: 2026-12-22
@@ -50,9 +66,9 @@ updated: 2026-12-22
 
 > [!dev-timeline] 发展历程
 > - **1983 — 发布首份美国年度大学排名** 推出美国国家大学排名，将高校比较压缩为面向公众与消费者的年度名次榜单 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]; [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]。
-> - **2008 — 拓展全球大学排名视野** 直接采用 THE-QS 合作数据推出全球最佳大学排名，标志着美国商业媒体排行从国内市场迈向全球舞台 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013, p. 48)]]。
-> - **2010 — 肯塔基大学前 20 计划受挫事件** 肯塔基州立法机构要求该州赠地大学在 2020 年前进入公立大学前 20 名，但 2010 年 USNWR 榜单仅将其列在第 129 名，凸显排名公式与弱势群体招生使命的正面冲突 [[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022)]]。
-> - **2017 — 全球计算机系排名引发学科评价争议** 因机械照搬期刊文献计量标准而忽视计算机科学以顶级同行评议会议录为首发阵地的发表传统，引发学界关于出版载体异质性的讨论 [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021)]]。
+> - **2008 — 拓展[[Global Universities Rankings|全球大学排名]]视野** 直接采用 THE-[[Quacquarelli Symonds|QS]] 合作数据推出全球最佳大学排名，标志着美国商业媒体排行从国内市场迈向全球舞台 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013, p. 48)]]。
+> - **2010 — 肯塔基大学前 20 计划受挫事件** 肯塔基州立法机构要求该州[[Land-Grant Colleges|赠地大学]]在 2020 年前进入公立大学前 20 名，但 2010 年 USNWR 榜单仅将其列在第 129 名，凸显排名公式与弱势群体招生使命的正面冲突 [[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022)]]。
+> - **2017 — 全球计算机系排名引发学科评价争议** 因机械照搬期刊[[Document|文献]]计量标准而忽视计算机科学以顶级同行评议会议录为首发阵地的发表传统，引发学界关于出版载体[[Heterogeneity|异质性]]的讨论 [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021)]]。
 
 ---
 
@@ -62,13 +78,13 @@ updated: 2026-12-22
 > > 围绕排名规则如何诱发高校应试化招生策略的争论。
 > >
 > > - **方法与公平批评** 高校摸透评分规则后采取损害教育公平的冲榜策略（Kirp, 2004） [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]。
-> > - **[[University of Kentucky Top-20 Plan|肯塔基大学案例]]** 评分公式对招收毕业概率相对较低的低收入、非传统或少数族裔学生的院校形成惩罚，迫使赠地大学在追求高排名与履行社会使命之间艰难取舍（DeYoung & Baas, 2012, pp. 82, 103） [[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022)]]。
+> > - **肯塔基大学案例** 评分公式对招收毕业概率相对较低的低收入、非传统或少数族裔学生的院校形成惩罚，迫使赠地大学在追求高排名与履行社会使命之间艰难取舍（DeYoung & Baas, 2012, pp. 82, 103） [[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022)]]。
 >
 > > [!axis] 综合联赛表方法论与学科适用性争议
 > > 围绕单一加权总榜与跨学科统一度量是否有效的讨论。
 > >
-> > - **社会科学方法论批评** 作为多指标加权综合联赛表先驱，其将异质指标压入单一总榜的做法破坏观察与大学现实的对应，应与 [[Quacquarelli Symonds|QS]]、[[Times Higher Education World University Rankings|THE]] 一并停止发布单一总榜 [[Argument_Marginson_2014_EJE|(Marginson, 2014)]]。
-> > - **学科出版传统错配** 2017 年全球计算机系排名照搬期刊计量规则，凸显统一指标对 [[Conference-Centric Publication Model|会议中心发表模式]] 学科的失真评估 [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021)]]。
+> > - **社会[[Scientific Method|科学方法]]论批评** 作为多指标加权综合联赛表先驱，其将异质指标压入单一总榜的做法破坏观察与大学现实的对应，应与 [[Quacquarelli Symonds|QS]]、THE 一并停止发布单一总榜 [[Argument_Marginson_2014_EJE|(Marginson, 2014)]]。
+> > - **学科出版传统错配** 2017 年全球计算机系排名照搬期刊计量规则，凸显统一指标对 会议中心发表模式 学科的失真评估 [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021)]]。
 
 ---
 
@@ -90,3 +106,4 @@ updated: 2026-12-22
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 点名 USNWR 为多指标加权复合联赛表的先驱，主张其与 QS、THE 停止发布单一总榜。
 > - [[Argument_Boyadjieva_2022_Springer|Boyadjieva (2022)]] — 以肯塔基大学前 20 计划受挫为例，揭示 USNWR 评分公式对招收弱势群体的赠地大学构成惩罚。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|Wang & Barabási (2021)]] — 借 2017 年全球计算机系排名争议说明期刊计量指标对会议出版学科的适用失真。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 从批判性权力视角指出 USNWR 的声誉、资源、校友捐赠与生源选择性指标将质量等同于市场位次，强化财富积累并忽视弱势群体社会准入（pp. 554–555）。

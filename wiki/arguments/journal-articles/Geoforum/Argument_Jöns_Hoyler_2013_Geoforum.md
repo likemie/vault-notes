@@ -29,6 +29,7 @@ related_concepts:
   - "[[Global Universities Rankings]]"
   - "[[Geopolitics of Higher Education]]"
   - "[[Geographies of Higher Education]]"
+  - "[[Reputational Survey]]"
   - "[[Educational Space]]"
   - "[[Reputational Geographies]]"
   - "[[Situated Knowledges]]"
@@ -50,6 +51,7 @@ related_concepts:
   - "[[Import Substitution Industrialisation]]"
   - "[[English as a Medium of Instruction]]"
   - "[[Scientific Productivity]]"
+  - "[[Proxy Indicator]]"
   - "[[Knowledge Transfer]]"
   - "[[Competitiveness]]"
 related_theories:
@@ -69,8 +71,10 @@ related_facts:
   - "[[Quacquarelli Symonds]]"
   - "[[Web of Science]]"
   - "[[OECD]]"
+  - "[[US News and World Report]]"
   - "[[UNESCO]]"
   - "[[International Rankings Expert Group]]"
+  - "[[Berlin Principles on Ranking of Higher Education Institutions]]"
   - "[[European Commission]]"
   - "[[U-Multirank]]"
   - "[[University of Berlin]]"
@@ -81,17 +85,17 @@ sources:
 part_of:
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Jöns_Hoyler_2013_Geoforum"
 argument_key: "Argument_Jöns_Hoyler_2013_Geoforum"
 argument_display_title: "Global geographies of higher education: The perspective of world university rankings"
 argument_kind: "journal-article"
-argument_related_count: 48
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 52
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Geoforum"
 book_title: ""
 publication_place: ""
@@ -105,7 +109,7 @@ issuing_organization: ""
 > 在[[Internationalization of Higher Education|高等教育国际化]]、[[Neoliberalism|新自由主义]]化与市场化持续推进的背景下，世界大学排行榜虽然饱受方法论质疑，却已深度介入高校战略规划、学生择校与国家政策制定。两大主流榜单究竟纳入了哪些类型的大学与地域，它们在多种[[Scale in Higher Education|空间尺度]]上形成了怎样的集群，而声誉、被引与国际化等单项指标又如何表征基于大学的全球[[Knowledge-Based Economy|知识经济]]？
 
 > [!claim] 核心主张
-> [[Global Universities Rankings|全球大学排名]]的兴起反映了[[Geopolitics of Higher Education|高等教育地缘政治]]与地缘经济从国家尺度向全球尺度的转移，并将特定场所与研究领域的学术实践置于优先地位。由于排名标准差异巨大、底层数据存在局限且编制者利益各异，世界大学排名始终只提供高度局部且特定化的全球[[Geographies of Higher Education|高等教育地理]]视角：侧重客观科研积累的[[Academic Ranking of World Universities|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）凸显欧洲与美国的既有知识中心，而结合声誉调查与国际多元性指标的泰晤士高等教育—[[Quacquarelli Symonds|QS]] 排名（Times Higher Education–Quacquarelli Symonds ranking, THE-QS）则凸显欧洲与亚太新兴知识枢纽；若改用其他测度方式或分学科视角，高等[[Educational Space|教育空间]]图景将呈现出截然不同的格局。
+> [[Global Universities Rankings|全球大学排名]]的兴起反映了[[Geopolitics of Higher Education|高等教育地缘政治]]与地缘经济从国家尺度向全球尺度的转移，并将特定场所与研究领域的学术实践置于优先地位。由于排名标准差异巨大、底层数据存在局限且编制者利益各异，世界大学排名始终只提供高度局部且特定化的全球[[Geographies of Higher Education|高等教育地理]]视角：侧重客观科研积累的[[Academic Ranking of World Universities|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）凸显欧洲与美国的既有知识中心，而结合[[Reputational Survey|声誉调查]]与国际多元性指标的泰晤士高等教育—[[Quacquarelli Symonds|QS]] 排名（Times Higher Education–Quacquarelli Symonds ranking, THE-QS）则凸显欧洲与亚太新兴知识枢纽；若改用其他测度方式或分学科视角，高等[[Educational Space|教育空间]]图景将呈现出截然不同的格局。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2006 与 2009 年 ARWU 与 THE-QS 两大全球大学排名的前 500 强公开数据（重点剖析前 200 强与前 100 强），及其背后的六项核心指标。
@@ -177,11 +181,11 @@ issuing_organization: ""
 > [!timeline] 大学排名从国家尺度向全球尺度的[[Critical Junctures|关键节点]]
 > - **1954** 美国东北部八所私立大学组建常春藤联盟体育赛事联盟，逐渐演化为非正式的顶尖私立精英大学象征。
 > - **1973** 卡内基教学促进基金会开始定期发布美国高校分类目录。
-> - **1983** 《美国新闻与世界报道》（*U.S. News and World Report*）推出年度美国大学排名，确立商业媒体排行榜传统。
+> - **1983** 《[[US News and World Report|美国新闻与世界报道]]》（*U.S. News and World Report*）推出年度美国大学排名，确立商业媒体排行榜传统。
 > - **1997–2000** 新闻周刊 *Asiaweek* 发布首个跨国区域性亚洲主要大学排名；同期中国自 1990 年代起涌现六种本土大学排名（Liu & Liu, 2005）。
 > - **2003** 上海交通大学 CWCU 发布全球首个世界大学学术排名 ARWU，怀抱三重国家目标：确立中国大学世界位置、衡量与顶尖研究型大学的差距并寻找建设[[World-Class University|世界一流大学]]的策略（Liu, 2009）。
 > - **2004** 伦敦《泰晤士高等教育增刊》（今 *Times Higher Education*，当时隶属新闻国际集团）委托 QS 编制替代性年度排名 THE-QS；同年 [[UNESCO]]–CEPES 与 IHEP 联合设立[[International Rankings Expert Group|国际排名专家组]]（International Rankings Expert Group, IREG）。
-> - **2006** IREG 制定《高等教育机构排名柏林原则》，试图确立“IREG 认可”认证体系。
+> - **2006** IREG 制定《[[Berlin Principles on Ranking of Higher Education Institutions|高等教育机构排名柏林原则]]》，试图确立“IREG 认可”认证体系。
 > - **2007** 地理学家[[Kris Olds|克里斯·奥尔兹]]（Kris Olds）与教育社会学家[[Susan L. Robertson|苏珊·罗伯逊]]（Susan L. Robertson）于 9 月创办 GlobalHigherEd 博客，持续评议全球大学排行榜。
 > - **2008** *U.S. News and World Report* 直接采用 THE-QS 数据推出全球最佳大学排名，标志着美国商业排行视野从国内转向全球。
 > - **2010** *Times Higher Education* 与 QS 终止合作并转交汤森路透全面重构指标，QS 则继续独立发布 QS 世界大学排名，形成三大年度全球榜单并立格局；同年 [[OECD]] 启动聚焦[[Learning Outcomes|学习成果]]与可迁移技能的国际大学评价倡议。
@@ -383,7 +387,7 @@ issuing_organization: ""
 > ![](https://img.mylikemie.icu/sources/Jöns_Hoyler_2013_Geoforum/figures/Jöns_Hoyler_2013_Geoforum_Fig4_International_Students_2009.jpg)
 > *图注：基于 2009 年 THE-QS 前 200 强高校国际学生得分绘制，显示澳大利亚、新加坡、香港与欧洲英语课程密集地区的高占比特征。*
 
-> [!warning] 国际化代理指标的效度警示
+> [!warning] 国际化[[Proxy Indicator|代理指标]]的效度警示
 > 尽管学术流动有助于促进国际科研合作与[[Knowledge Transfer|知识转移]]（Ackers, 2008, p. 432），但将其直接当作国际化、卓越与[[Competitiveness|竞争力]]的代理指标值得商榷，因为个体流动经历差异悬殊，流动本身并不足以标志学术卓越。
 
 ---

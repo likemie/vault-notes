@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: global
 person_region: "global"
-person_related_count: 15
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -39,6 +39,7 @@ related_persons:
   - "[[Susan L. Robertson]]"
 related_facts:
   - "[[International Rankings Expert Group]]"
+  - "[[Berlin Principles on Ranking of Higher Education Institutions]]"
   - "[[Academic Ranking of World Universities]]"
   - "[[OECD]]"
 related_arguments:
@@ -46,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-21
 > 在[[Neoliberalism|新自由主义]]资本主义向核心公共服务扩张的背景下，将世界大学排名单纯视为信息工具忽视了其制度动力。Robertson 与 Olds (2010) 建议从三重维度加以把握：一是回应公共投资问责与透明需求的工程，二是激发高校间持续竞争的策略，三是反映并塑造更广泛社会形态的全球化进程表现。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013, pp. 47–48)]]
 
 > [!person-thesis] 主张二｜吸纳榜单编制者成员的自律认证机构面临“排名者认证排名者”的合法性困境
-> 2004 年设立的 IREG 依据 2006 年《柏林原则》推行“IREG 认可”标签，旨在提高各类大学排行的公信力。Olds (2008) 指出，这个自行宣称权威的组织同时吸收了[[Academic Ranking of World Universities|上海排名]]、*U.S. News* 等榜单制作方成员，从而引发独立的治理合法性质疑。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013, p. 48)]]
+> 2004 年设立的 IREG 依据 2006 年《[[Berlin Principles on Ranking of Higher Education Institutions|柏林原则]]》推行“IREG 认可”标签，旨在提高各类大学排行的公信力。Olds (2008) 指出，这个自行宣称权威的组织同时吸收了[[Academic Ranking of World Universities|上海排名]]、*U.S. News* 等榜单制作方成员，从而引发独立的治理合法性质疑。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013, p. 48)]]
 
 ---
 

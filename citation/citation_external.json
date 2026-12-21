@@ -29473,6 +29473,8 @@
     "Stevahn, 2002": "Stevahn, 2002",
     "Steve Sturdy (2014)": "Steve Sturdy, 2014",
     "Steve Sturdy, 2014": "Steve Sturdy, 2014",
+    "Steven Lukes (2005)": "Steven Lukes, 2005",
+    "Steven Lukes, 2005": "Steven Lukes, 2005",
     "Steven Strauss (2001)": "Steven Strauss, 2001",
     "Steven Strauss, 2001": "Steven Strauss, 2001",
     "Stevens (1946)": "Stevens, 1946",
@@ -35050,6 +35052,8 @@
     "弗兰克, 1989": "弗兰克, 1989",
     "弗利特纳 (1979)": "弗利特纳, 1979",
     "弗利特纳, 1979": "弗利特纳, 1979",
+    "弗格特与齐格勒 (2011)": "弗格特与齐格勒, 2011",
+    "弗格特与齐格勒, 2011": "弗格特与齐格勒, 2011",
     "弗里曼 (1987)": "弗里曼, 1987",
     "弗里曼 (1995)": "弗里曼, 1995",
     "弗里曼, 1987": "弗里曼, 1987",
@@ -105991,7 +105995,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
+        "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
+        "wiki/facts/eu/European Typology of Higher Education Institutions.md"
       ],
       "title": "Communication from the commission. The role of universities in the Europe of knowledge"
     },
@@ -176227,7 +176232,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
-        "wiki/concepts/higher-education/Carnegie Classification of Institutions of Higher Education.md"
+        "wiki/concepts/higher-education/Carnegie Classification of Institutions of Higher Education.md",
+        "wiki/facts/eu/European Typology of Higher Education Institutions.md"
       ],
       "title": "The differentiation and classification of Chinese universities and the building of world-class universities in China"
     },
@@ -207144,6 +207150,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Geoforum/Argument_Jöns_Hoyler_2013_Geoforum.md",
+        "wiki/facts/global/Berlin Principles on Ranking of Higher Education Institutions.md",
         "wiki/facts/global/International Rankings Expert Group.md",
         "wiki/persons/global/Kris Olds.md"
       ],
@@ -236317,7 +236324,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md",
-        "wiki/concepts/higher-education/Carnegie Classification of Institutions of Higher Education.md"
+        "wiki/concepts/higher-education/Carnegie Classification of Institutions of Higher Education.md",
+        "wiki/facts/eu/European Typology of Higher Education Institutions.md"
       ],
       "title": "Revision of the Carnegie classifications"
     },
@@ -247664,7 +247672,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Schulze-Cleven_2017_HE.md",
-        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md"
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Pusser_Marginson_2013_JHE.md",
+        "wiki/theories/higher-education/Academic Capitalism.md"
       ],
       "title": "Academic capitalism and the new economy: Markets, state, and higher education"
     },
@@ -254485,6 +254494,21 @@
         "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md"
       ],
       "title": ""
+    },
+    "Steven Lukes, 2005": {
+      "aliases": [
+        "Steven Lukes, 2005",
+        "Steven Lukes (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Steven Lukes, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/uk/Bertrand Russell.md"
+      ],
+      "title": "Power: A radical view (2nd ed.)"
     },
     "Steven Strauss, 2001": {
       "aliases": [
@@ -295140,6 +295164,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-philosophy/Geisteswissenschaftliche Pädagogik.md"
+      ],
+      "title": ""
+    },
+    "弗格特与齐格勒, 2011": {
+      "aliases": [
+        "弗格特与齐格勒, 2011",
+        "弗格特与齐格勒 (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "弗格特与齐格勒, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/eu/European Typology of Higher Education Institutions.md"
       ],
       "title": ""
     },

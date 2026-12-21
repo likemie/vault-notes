@@ -9,7 +9,7 @@ subtype: program
 region: eu
 fact_region: "eu"
 fact_kind: "program"
-fact_related_count: 7
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -22,6 +22,7 @@ tags:
   - region/global
   - level/higher-ed
 related_concepts:
+  - "[[Ordinal Proportionality]]"
   - "[[Zero-Sum Competition]]"
   - "[[Student Satisfaction]]"
   - "[[Global Universities Rankings]]"
@@ -33,12 +34,13 @@ related_persons: []
 related_facts:
   - "[[Quacquarelli Symonds]]"
   - "[[Times Higher Education World University Rankings]]"
+  - "[[European Typology of Higher Education Institutions]]"
 related_arguments:
   - "[[Argument_Marginson_2014_EJE]]"
 confidence: high
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -58,7 +60,7 @@ updated: 2026-12-21
 > - **独立指标与用户定制** 所有指标均可独立使用，避免强制性的多指标加权合并。 [[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
 
 > [!finding-cards] 社会科学质量评估
-> - **全面性、特异性与序数比例性优异** 通过宽泛功能覆盖、独立指标呈现与三档分组设计，在比较体系中实现了最高的包容性与最低的[[Zero-Sum Competition|零和竞争]]色彩。
+> - **全面性、特异性与[[Ordinal Proportionality|序数比例性]]优异** 通过宽泛功能覆盖、独立指标呈现与三档分组设计，在比较体系中实现了最高的包容性与最低的[[Zero-Sum Competition|零和竞争]]色彩。
 > - **客观性与透明度短板突出** 全部数据均由调查生成，聚焦于学术声誉与间接的 [[Student Satisfaction|学生满意度]]，缺乏关于产出数量与质量的客观比较指标；调查数据的收集、标准化与解释过程对用户不够透明。
 > - **行为引导效应的双面性** 有助于推动高校重视教学与社会服务等多元活动并提升顾客满意度与学术声望，但能否带动底层实质办学绩效同步改善仍不明确。 [[Argument_Marginson_2014_EJE|(Marginson, 2014)]]
 
@@ -72,6 +74,7 @@ updated: 2026-12-21
 > | [[Student Satisfaction]] | Concept | 该系统依托[[Questionnaire\|问卷调查]]间接反映的核心评价内容之一 |
 > | [[Quacquarelli Symonds]] | Fact | 与 QS 相比，U-Multirank 摒弃了任意加权的综合联赛表，但同样受制于调查数据的客观性不足 |
 > | [[Times Higher Education World University Rankings]] | Fact | 两者都追求较广的功能覆盖面，但 U-Multirank 取消了单一总排名并赋予用户自定义权重权限 |
+> | [[European Typology of Higher Education Institutions]] | Fact | 同样由范·弗格特主导前期设计的欧洲多方案院校分类框架，为 U-Multirank 提供了多维比较与去总榜化前史支撑 |
 
 ---
 

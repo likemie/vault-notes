@@ -12,9 +12,9 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 0
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 12
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "2005–至今"
 initiator_organization: "Centre for Higher Education Development"
@@ -24,23 +24,35 @@ tags:
   - region/germany
   - region/europe
   - level/higher-ed
-related_concepts: []
+related_concepts:
+  - "[[Global Universities Rankings]]"
+  - "[[Reputational Survey]]"
+  - "[[Research Universities]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Correlated and Hierarchical Effects Model]]"
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[International Rankings Expert Group]]"
+  - "[[UNESCO]]"
+  - "[[Berlin Principles on Ranking of Higher Education Institutions]]"
+  - "[[US News and World Report]]"
+  - "[[Academic Ranking of World Universities]]"
+  - "[[Times Higher Education World University Rankings]]"
+related_arguments:
+  - "[[Argument_Marginson_2007_JSIE]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
 confidence: high
 status: active
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
 
 > [!claim] 项目定位
-> 德国高等教育发展中心大学排名（Centre for Higher Education Development University Ranking, CHE University Ranking）由德国高等教育发展中心（Centre for Higher Education Development, CHE）联合媒体《时代周报》（*Die Zeit*）共同发布，以多维度、分学科与用户交互式检索替代单一综合排行榜，成为欧洲探索去整体化大学评价的代表性方案 [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]。
+> 德国高等教育发展中心大学排名（Centre for Higher Education Development University Ranking, [[Correlated and Hierarchical Effects Model|CHE]] University Ranking）由德国高等教育发展中心（Centre for Higher Education Development, CHE）联合媒体《时代周报》（*Die Zeit*）共同发布，以多维度、分学科与用户交互式检索替代单一综合排行榜，成为欧洲探索去整体化大学评价的代表性方案 [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]。
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 最迟于 2005 至 2006 年间已在德国全面运行，并持续向周边欧洲国家扩展。
@@ -62,8 +74,8 @@ updated: 2026-12-21
 ---
 
 > [!dev-timeline] 项目推进历程
-> - **2005–2006 年 — 德语区全面覆盖与方法定型** 涵盖德国全部高校并拓展至瑞士与奥地利，建立基于互联网的交互式学科查询数据库；2006 年 5 月，CHE 联合[[International Rankings Expert Group|国际排名专家组]]（IREG）、联合国教科文组织欧洲高等教育中心及美国高等教育政策研究所共同发布《柏林原则》。
-> - **2006 年后 — 泛欧洲扩展与跨大西洋参照** 荷兰与比利时弗兰德斯地区启动加入筹备，部分北欧院校表达合作意向，使该体系具备演化为泛欧洲大学评价系统的基础；同时美国高等教育未来委员会（Commission on the Future of Higher Education）亦探索类似的交互定制数据库，以提供区别于《美国新闻与世界报道》（*U.S. News & World Report*, USNWR）的替代方案 [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]。
+> - **2005–2006 年 — 德语区全面覆盖与方法定型** 涵盖德国全部高校并拓展至瑞士与奥地利，建立基于互联网的交互式学科查询数据库；2006 年 5 月，CHE 联合[[International Rankings Expert Group|国际排名专家组]]（IREG）、[[UNESCO|联合国教科文组织]]欧洲高等教育中心及美国高等教育政策研究所共同发布《[[Berlin Principles on Ranking of Higher Education Institutions|柏林原则]]》。
+> - **2006 年后 — 泛欧洲扩展与跨大西洋参照** 荷兰与比利时弗兰德斯地区启动加入筹备，部分北欧院校表达合作意向，使该体系具备演化为泛欧洲大学评价系统的基础；同时美国高等教育未来委员会（Commission on the Future of Higher Education）亦探索类似的交互定制数据库，以提供区别于《[[US News and World Report|美国新闻与世界报道]]》（*U.S. News & World Report*, USNWR）的替代方案 [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]。
 
 ---
 
@@ -81,9 +93,10 @@ updated: 2026-12-21
 > | [[Global Universities Rankings]] | Concept | CHE 大学排名作为多维交互式学科评价方案，为全球综合大学排行榜提供了去整体化的替代路径。 |
 > | [[International Rankings Expert Group]] | Fact (Organization) | CHE 与该组织联合于 2006 年 5 月发布《高等教育机构排名柏林原则》，共同推动排名方法透明化与规范化。 |
 > | [[Academic Ranking of World Universities]] | Fact (Event) | 两者代表截然不同的评价设计取向，前者坚持分学科多维交互检索，后者以研究产出指标构建全球综合位次。 |
-> | [[Times Higher Education World University Rankings]] | Fact (Event) | 两者形成方法对照，前者避免主客观数据随意加权混合，后者将声誉调查与资源指标合并为整体综合得分。 |
+> | [[Times Higher Education World University Rankings]] | Fact (Event) | 两者形成方法对照，前者避免主客观数据随意加权混合，后者将[[Reputational Survey\|声誉调查]]与资源指标合并为整体综合得分。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 将 CHE 大学排名作为欧洲应对全球综合排行榜的代表性最佳实践，剖析其去整体化、分学科与用户交互定制设计的政策意义。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 肯定其定制查询与三档分组较线性总榜规范化压力更低，但指出其所选指标仍偏向市场竞争型、富裕且科研资源集中的英美[[Research Universities|研究型大学]]模板（p. 557）。

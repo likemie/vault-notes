@@ -9,9 +9,9 @@ aliases:
 summary: "对高等教育机构进行比较性评估和排序的量化工具系统，已成为驱动大学竞争、政策调整和全球高教分层的重要基础设施。"
 type: concept
 domain: "higher-education"
-related_count: 77
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 96
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - university-rankings
@@ -21,27 +21,27 @@ tags:
   - level/higher-ed
 related_concepts:
   - "[[Document]]"
+  - "[[Reputational Survey]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Geopolitics]]"
   - "[[Space Production]]"
   - "[[Student Satisfaction]]"
   - "[[Zero-Sum Competition]]"
   - "[[Public Value]]"
-  - "[[Science and Technology Studies]]"
-  - "[[Emergence]]"
-  - "[[Alienation]]"
-  - "[[Research Universities]]"
-  - "[[Study Abroad]]"
-  - "[[Student Mobility]]"
   - "[[Higher Education Massification]]"
   - "[[Heterogeneity]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Scientific Mobility]]"
   - "[[Quasi-market]]"
+  - "[[Emergence]]"
+  - "[[Research Universities]]"
   - "[[Competitiveness]]"
   - "[[New Public Management]]"
   - "[[Social Economy]]"
   - "[[Variable]]"
+  - "[[Champ]]"
+  - "[[Knowledge Production]]"
+  - "[[Automaticity]]"
   - "[[Geopolitics of Higher Education]]"
   - "[[Online Self-Assessment]]"
   - "[[Preemptive Governance]]"
@@ -49,59 +49,78 @@ related_concepts:
   - "[[Space-Making]]"
   - "[[International Education]]"
   - "[[World-Class University]]"
-  - "[[Champ]]"
   - "[[Non-monetary Competition]]"
   - "[[Discourse]]"
   - "[[Matthew Effect in Academia]]"
   - "[[Symbolic Capital]]"
+  - "[[Student Mobility]]"
   - "[[Academic Inbreeding]]"
+  - "[[Study Abroad]]"
   - "[[Scientific Productivity]]"
+  - "[[Alienation]]"
+  - "[[Carnegie Classification of Institutions of Higher Education]]"
+  - "[[Neoliberalism]]"
+  - "[[Theoretical Perspective]]"
+  - "[[Competition State]]"
+  - "[[Science and Technology Studies]]"
   - "[[Technology Transfer]]"
   - "[[Value Neutrality]]"
   - "[[Reliability]]"
   - "[[Halo Effect]]"
-  - "[[Neoliberalism]]"
+  - "[[Ordinal Proportionality]]"
   - "[[Professional Judgment]]"
-  - "[[Knowledge Production]]"
-  - "[[Automaticity]]"
+  - "[[Import Substitution Industrialisation]]"
+  - "[[Cognitive Bias]]"
   - "[[Anglo-American Academic Hegemony]]"
 related_theories:
   - "[[Academic Capitalism]]"
   - "[[Path Dependence]]"
+  - "[[Lukes's Three-Dimensional Model of Power]]"
+  - "[[Foucault's Disciplinary Power]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Correlated and Hierarchical Effects Model]]"
+  - "[[Effect Size]]"
+  - "[[Secondary Analysis]]"
 related_persons:
   - "[[José Luis García Garrido]]"
   - "[[Fazal Rizvi]]"
   - "[[Bob Lingard]]"
 related_facts:
+  - "[[Scopus]]"
   - "[[Academic Ranking of World Universities]]"
+  - "[[EU]]"
+  - "[[Erasmus Programme]]"
+  - "[[Berlin Principles on Ranking of Higher Education Institutions]]"
+  - "[[Estudio Comparativo de Universidades Mexicanas]]"
+  - "[[US News and World Report]]"
   - "[[Quacquarelli Symonds]]"
+  - "[[International Rankings Expert Group]]"
+  - "[[UNESCO]]"
   - "[[CWTS Leiden Ranking]]"
   - "[[National Research Council]]"
   - "[[SCImago Institutions Rankings]]"
   - "[[Bologna Process]]"
-  - "[[EU]]"
-  - "[[Erasmus Programme]]"
   - "[[UN Sustainable Development Goals]]"
-  - "[[Scopus]]"
+  - "[[Times Higher Education World University Rankings]]"
+  - "[[CHE University Ranking]]"
   - "[[OECD]]"
   - "[[OECD AHELO Project]]"
 related_arguments:
   - "[[Argument_Boyadjieva_2022_Springer]]"
-  - "[[Argument_Slethaug_2010_InternationalEducation]]"
-  - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
-  - "[[Argument_Garcia_Garrido_2009_SpainEU]]"
-  - "[[Argument_Zapp_2022_Springer]]"
+  - "[[Argument_Marginson_2007_JSIE]]"
   - "[[Argument_Thompson_2022_Promising_Student]]"
   - "[[Argument_Marginson_2025_ECNUROE]]"
   - "[[Argument_Schulze-Cleven_2017_HE]]"
+  - "[[Argument_Garcia_Garrido_2009_SpainEU]]"
+  - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
+  - "[[Argument_Slethaug_2010_InternationalEducation]]"
+  - "[[Argument_Zapp_2022_Springer]]"
   - "[[Argument_Marginson_2014_EJE]]"
   - "[[Argument_Zhu_Yang_2023_HEP]]"
   - "[[Argument_Morgan_Shahjahan_2014_CE]]"
   - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
-  - "[[Argument_Marginson_2007_JSIE]]"
 confidence: medium
 status: stable
 created: '2026-05-11'
@@ -111,7 +130,7 @@ updated: 2026-12-22
 ---
 
 > [!def] Global Universities Rankings
-> 全球大学排名（Global Universities Rankings）是对各国高等教育机构（Higher Education Institutions, HEIs）进行比较性评估和排序的标准化量化工具系统。排名通过选定自然科学研究产出、[[Document|文献]]被引频次、跨国学术声誉调查和师生比等指标加权评分，生成连续排位的排行榜（league tables）。它不仅是提供给求学者与雇主的信息参考工具，更已演化为驱动国家高等教育政策转型、重塑院校战略规划并深层固化全球学术权力分层的核心评价基础设施（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 125–126]]；[[Argument_Marginson_2007_JSIE|Marginson & van der Wende, 2007]]）。
+> 全球大学排名（Global Universities Rankings）是对各国高等教育机构（Higher Education Institutions, HEIs）进行比较性评估和排序的标准化量化工具系统。排名通过选定自然科学研究产出、[[Document|文献]]被引频次、跨国[[Reputational Survey|学术声誉调查]]和师生比等指标加权评分，生成连续排位的排行榜（league tables）。它不仅是提供给求学者与雇主的信息参考工具，更已演化为驱动国家高等教育政策转型、重塑院校战略规划并深层固化全球学术权力分层的核心评价基础设施（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 125–126]]；[[Argument_Marginson_2007_JSIE|Marginson & van der Wende, 2007]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向跨越民族国家边界、运用统一度量衡对高等教育机构开展横向排序与价值估定的全球性竞争装置。
@@ -199,12 +218,12 @@ updated: 2026-12-22
 > **跨境流动与排名的动机脱节** 全球学生跨境流动的实际体验受生活世界与文化地缘深度塑造，高流动规模并不直接映射高校学术排名的卓越度。
 
 > [!claim] [[José Luis García Garrido|何塞·路易斯·加西亚·加里多]]（José Luis García Garrido, 2009, pp. 332–333）
-> **南欧流动繁荣与科研赤字的西班牙悖论** 加西亚·加里多在对西班牙高等教育的跨国考察中指出，西班牙大学在 [[Academic Ranking of World Universities|ARWU]] 和泰晤士高等教育等权威榜单中几乎全军覆没，暴露出其高达 95% 的[[Academic Inbreeding|学术近亲繁殖]]（endogamy）与自治区封闭壁垒造成的严重科研赤字。然而在[[EU|欧盟]][[Erasmus Programme|伊拉斯谟计划]]中，西班牙却长期高居全欧洲最主要的留学生输入国榜首。加里多揭示，驱动学生流向西班牙的核心因素是西班牙语的语言吸引力、宜人气候、丰富旅游资源与低廉生活成本，呈现出留[[Student Mobility|学生流动]]规模与大学科研声誉的显著脱节。这种流动繁荣与排名的鲜明反差证明，全球排名指标无法衡量高等教育在区域一体化与文化交往中的多元吸引力；同时加里多严正警示大学决策者切不可将气候与文化红利误读为学术繁荣，必须正视大学深层的[[Scientific Productivity|科研生产力]]瓶颈与制度危机（[[Argument_Garcia_Garrido_2009_SpainEU|García Garrido, 2009, pp. 332–333]]）。
+> **南欧流动繁荣与科研赤字的西班牙悖论** 加西亚·加里多在对西班牙高等教育的跨国考察中指出，西班牙大学在 [[Academic Ranking of World Universities|ARWU]] 和泰晤士高等教育等权威榜单中几乎全军覆没，暴露出其高达 95% 的[[Academic Inbreeding|学术近亲繁殖]]（endogamy）与自治区封闭壁垒造成的严重科研赤字。然而在[[EU|欧盟]][[Erasmus Programme|伊拉斯谟计划]]中，西班牙却长期高居全欧洲最主要的[[Study Abroad|留学]]生输入国榜首。加里多揭示，驱动学生流向西班牙的核心因素是西班牙语的语言吸引力、宜人气候、丰富旅游资源与低廉生活成本，呈现出留[[Student Mobility|学生流动]]规模与大学科研声誉的显著脱节。这种流动繁荣与排名的鲜明反差证明，全球排名指标无法衡量高等教育在区域一体化与文化交往中的多元吸引力；同时加里多严正警示大学决策者切不可将气候与文化红利误读为学术繁荣，必须正视大学深层的[[Scientific Productivity|科研生产力]]瓶颈与制度危机（[[Argument_Garcia_Garrido_2009_SpainEU|García Garrido, 2009, pp. 332–333]]）。
 
 ---
 
 > [!concept-proposition] 命题四｜跨国排行榜制造排名焦虑并支撑[[New Public Management|新公共管理]]远程操控
-> **超国家治理与政策话语异化维度** 探讨跨国绩效排行榜（league tables）如何将公共讨论从教育目的审议窄化为排名焦虑，并作为治理技术落实[[New Public Management|新公共管理]]远程操控。
+> **超国家治理与政策话语[[Alienation|异化]]维度** 探讨跨国绩效排行榜（league tables）如何将公共讨论从教育目的审议窄化为排名焦虑，并作为治理技术落实[[New Public Management|新公共管理]]远程操控。
 
 > [!claim] [[Fazal Rizvi|Rizvi, F.]] & [[Bob Lingard|Lingard, B.]]
 > **排行榜的政治效应：从目的辨析滑向排名焦虑与远程操控** [[Fazal Rizvi|法扎尔·里兹维]]（Fazal Rizvi）与[[Bob Lingard|鲍勃·林加德]]（Bob Lingard）指出，跨国绩效排行榜（league tables）已演化为当代教育治理的核心操控机制。排行榜不仅测量教育系统，更深刻重塑了教育的政治话语：它在主权国家与院校层面制造了强烈的“排名焦虑”（rank anxiety），使公众与政策讨论从关于教育实质性目的与[[Public Value|公共价值]]的辨析，彻底滑向追求榜单名次的功利算计与技术合规。通过将异质复杂的办学实践压缩为可排名的单一数字序列，排行榜为[[New Public Management|新公共管理]]（NPM）的“远程操控”提供了强有力的问责工具，使国家与高校在自主决策的外衣下主动迎合超国家量化标尺。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448)]]
@@ -215,12 +234,12 @@ updated: 2026-12-22
 > **纵向分层与横向趋同悖论及制度制衡** 揭示单一综合排名既扩大院校贫富差距与人才身价断层，又压低职业及教学型院校地位，论证通过透明规则、分学科交互排名与多方案分类法维护高教多元使命的政策路径。
 >
 > > [!claim] [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]]
-> > **纵向等级扩大与横向特色抹平的制度制衡** 综合排名热衷于放大高校与国家间的纵向权力落差，同时遮蔽各校在办学目的和院校类型上的横向特色：当综合[[Research Universities|研究型大学]]成为通往声望的唯一标尺，职业教育和本科教学强项因缺乏对应榜单而被边缘化，高教体系面临滑向单一模式的趋同压力。在公共政策层面，各国政府应通过多边机制推动透明、独立、方法严谨的“干净排名”（clean rankings），落实《柏林原则》，推广如[[CHE University Ranking|德国 CHE 大学排名]]一般的分学科交互查询模式，并引入欧洲多方案院校分类法与 2005 年[[Carnegie Classification of Institutions of Higher Education|卡内基分类]]平行框架，让排名服务于大学的多元使命。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
+> > **纵向等级扩大与横向特色抹平的制度制衡** 综合排名热衷于放大高校与国家间的纵向权力落差，同时遮蔽各校在办学目的和院校类型上的横向特色：当综合[[Research Universities|研究型大学]]成为通往声望的唯一标尺，职业教育和本科教学强项因缺乏对应榜单而被边缘化，高教体系面临滑向单一模式的趋同压力。在公共政策层面，各国政府应通过多边机制推动透明、独立、方法严谨的“干净排名”（clean rankings），落实《[[Berlin Principles on Ranking of Higher Education Institutions|柏林原则]]》，推广如德国 [[Correlated and Hierarchical Effects Model|CHE]] 大学排名一般的分学科交互查询模式，并引入欧洲多方案院校分类法与 2005 年[[Carnegie Classification of Institutions of Higher Education|卡内基分类]]平行框架，让排名服务于大学的多元使命。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
 
 ---
 
-> [!concept-proposition] 命题六｜全球大学排名是表达政治权力并服务新自由主义国家议程的规训技术
-> **批判性权力理论视角** 借助[[Lukes's Three-Dimensional Model of Power|卢克斯三维权力模型]]与[[Foucault's Disciplinary Power|福柯规训权力]]，剖析主流大学排名如何通过指标趋同与自我规训推动全球高等教育向英美研究型大学模板靠拢。
+> [!concept-proposition] 命题六｜全球大学排名是表达政治权力并服务[[Neoliberalism|新自由主义]]国家议程的规训技术
+> **批判性权力[[Theoretical Perspective|理论视角]]** 借助[[Lukes's Three-Dimensional Model of Power|卢克斯三维权力模型]]与[[Foucault's Disciplinary Power|福柯规训权力]]，剖析主流大学排名如何通过指标趋同与自我规训推动全球高等教育向英美研究型大学模板靠拢。
 
 > [!claim] [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]]
 > **偏见动员、规训效应与反霸权替代空间** 尽管各国社会语境和国家建构目标差异显著，八大代表性排名系统的指标仍高度聚焦学术声誉、机构财富、科研产出与精英生源，系统性排斥弱势群体准入、可负担性与社会正义等公共使命。这种跨国趋同构成持续的“偏见动员”与规训实践，促使美国以外的高校自愿按英美研究型大学模板调整战略，服务于[[Neoliberalism|新自由主义]]重构与[[Competition State|竞争国家]]议程。然而美国医学院“社会使命评分”与墨西哥[[Estudio Comparativo de Universidades Mexicanas|ECUM]]无排名评估证明，基于反霸权规范的替代性评价方案具备现实可行性。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 553–563)]]
@@ -240,9 +259,9 @@ updated: 2026-12-22
 ---
 
 > [!dev-timeline] 全球大学排名的创制与演进历程
-> - **1983 年 — 国家排名的兴起** 1983 年《美国新闻与世界报道》（*U.S. News & World Report*）发布首个美国大学排名；随后加拿大《麦克林》（*Maclean's*）杂志与英国媒体相继推出本国高校排行榜，反映出国家内部公众求学选择与问责需求的上升（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 5–6]]）。
+> - **1983 年 — 国家排名的兴起** 1983 年《[[US News and World Report|美国新闻与世界报道]]》（*U.S. News & World Report*）发布首个美国大学排名；随后加拿大《麦克林》（*Maclean's*）杂志与英国媒体相继推出本国高校排行榜，反映出国家内部公众求学选择与问责需求的上升（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 5–6]]）。
 > - **2003–2004 年 — 全球排名时代的开启与双雄并立** 上海交通大学高等教育研究所于 2003 年发布首个多国综合性的[[Academic Ranking of World Universities|世界大学学术排名]]（ARWU）；英国《泰晤士高等教育》（Times Higher Education）于 2004 年联合 [[Quacquarelli Symonds|QS]] 公司推出世界大学排名（THE），将跨国竞争机制正式推向全球舞台（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 131]]）。
-> - **2005–2006 年 — 《柏林原则》与分学科交互排名制衡探索** 国际排名专家组（[[International Rankings Expert Group|IREG]]）联合联合国教科文组织与德国高等教育发展中心于 2006 年 5 月发布《柏林原则》，确立排名目的、指标设计、数据采集与结果发布的规范准则；同期[[CHE University Ranking|德国 CHE 大学排名]]摒弃全校总榜、改采在线分学科交互筛选，并向瑞士、奥地利等欧洲邻国扩展（[[Argument_Marginson_2007_JSIE|Marginson & van der Wende, 2007]]）。
+> - **2005–2006 年 — 《柏林原则》与分学科交互排名制衡探索** [[International Rankings Expert Group|国际排名专家组]]（[[International Rankings Expert Group|IREG]]）联合[[UNESCO|联合国教科文组织]]与德国高等教育发展中心于 2006 年 5 月发布《柏林原则》，确立排名目的、指标设计、数据采集与结果发布的规范准则；同期德国 CHE 大学排名摒弃全校总榜、改采在线分学科交互筛选，并向瑞士、奥地利等欧洲邻国扩展（[[Argument_Marginson_2007_JSIE|Marginson & van der Wende, 2007]]）。
 > - **2005–2010 年 — 排名体系的多元扩散与指标离散** 荷兰莱顿大学[[Science and Technology Studies|科学技术研究]]中心（[[CWTS Leiden Ranking]]）、西班牙[[National Research Council|国家研究委员会]] [[SCImago Institutions Rankings|SCImago]] 机构排名与独立后的 QS 世界大学排名相继[[Emergence|涌现]]。不同体系的指标分歧导致同一高校排位剧烈震荡（例如香港大学在 2007 年不同榜单中排位从第 8 名到 300 名开外），印证了排名作为价值建构而非客观镜子的社会学属性（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 10–11]]）。
 > - **2000 年代 — 跨国排行榜治理与排名焦虑的政治学批判** 里兹维与林加德等政策社会学家揭示，跨国绩效排行榜（league tables）已成为超国家教育治理的远程操控机制，引发主权国家与大学普遍的排名焦虑，将关于教育根本目的的公共讨论[[Alienation|异化]]为追求榜单排位的技术合规算计。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448)]]
 > - **2010 年代至今 — 全球扩散与南欧等外围国家的制度性脱节** 全球 84% 以上的[[Research Universities|研究型大学]]建立专门机构跟踪排名并指导战略资源分配（Hazelkorn, 2015）。[[José Luis García Garrido|何塞·路易斯·加西亚·加里多]]（[[José Luis García Garrido]]）揭示，在南欧西班牙，即便高校全面对标[[Bologna Process|博洛尼亚进程]]的学制改革修辞，在 ARWU 和 THE 榜单前列依然彻底缺席；同时西班牙作为[[EU|欧盟]][[Erasmus Programme|伊拉斯谟计划]]最大[[Study Abroad|留学]]生输入国，其[[Student Mobility|学生流动]]吸引力主要依赖气候、语言与生活成本，与全球排名的科研声誉呈现彻底的动机与指标脱节（[[Argument_Garcia_Garrido_2009_SpainEU|García Garrido, 2009, pp. 332–333]]）。
@@ -263,7 +282,7 @@ updated: 2026-12-22
 > 排名固化历史既得利益，完全不考察高校生源的起点差异与学业增值贡献。声誉调查在统计学上只是周而复始地再生产先验名气，扼杀了后发国家与弱势高校通过体制创新打破阶层固化的可能性（[[Argument_Marginson_2014_EJE|Marginson, 2014]]；[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 135]]）。
 
 > [!critique-method] 复合指标的任意加权、营销失真与应试博弈
-> 综合排名将异质且低相关的指标（如声誉调查、师均引文与师生比）按任意权重压缩为单一总分，既违反特异性原则（以纯数量代理教学质量），也导致名次在真实绩效毫无变化时因权重调整、调查回收波动与方法变更而剧烈跳动。基于实质性、客观性、外部性、全面性、特异性、序数比例性、绩效对齐与透明度八项社会科学准则，单一指标体系（莱顿与 SCImago）的方法质量明显高于加权综合榜单（QS 与 THE）[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]。此外，泰晤士榜单因迎合跨境留学出口市场，使高校招生营销部门比科研人员更能拉高名次；美国 USNWR 榜单则诱使高校人为操纵录取流程并把助学金从贫困生需求资助转向抢高分生源的绩优奖学金（Kirp, 2004），暴露出综合总榜引发策略性博弈的深层风险。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
+> 综合排名将异质且低相关的指标（如声誉调查、师均引文与师生比）按任意权重压缩为单一总分，既违反特异性原则（以纯数量代理教学质量），也导致名次在真实绩效毫无变化时因权重调整、调查回收波动与方法变更而剧烈跳动。基于实质性、客观性、外部性、全面性、特异性、[[Ordinal Proportionality|序数比例性]]、绩效对齐与透明度八项社会科学准则，单一指标体系（莱顿与 SCImago）的方法质量明显高于加权综合榜单（QS 与 THE）[[Argument_Marginson_2014_EJE|(Marginson, 2014)]]。此外，泰晤士榜单因迎合跨境留学出口市场，使高校招生营销部门比科研人员更能拉高名次；美国 USNWR 榜单则诱使高校人为操纵录取流程并把助学金从贫困生需求资助转向抢高分生源的绩优奖学金（Kirp, 2004），暴露出综合总榜引发策略性博弈的深层风险。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
 
 > [!critique-logic] 象征与经济权力的操纵机器
 > 批判学者将全球排名界定为一种服务于跨国[[Neoliberalism|新自由主义]]精英利益的政治意识形态技术，它侵蚀了学术人员的自主[[Professional Judgment|专业判断]]，将教育降格为资本增殖与地缘博弈的工具（Amsler & Bolsmann, 2012, cited in [[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 132]]）。
@@ -272,12 +291,12 @@ updated: 2026-12-22
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Marginson_2007_JSIE\|Marginson & van der Wende (2007)]] | 2003–2006 年 ARWU、THES 全球榜单、38 国/地区经济实力数据、ISI 高被引科学家与 736 项诺贝尔奖 | 跨国排名指标对比与国际统计二手分析 | 百强国别占比、泰晤士澳加反差、高被引科学家与诺奖高收入国占比、欧洲前 50 强席位 | 2006 年交大百强中英语国家占 71%（美 54、英 11、加 4、澳 2）；2005 年泰晤士百强澳大利亚占 12 所而加拿大仅 3 所；2006 年 ISI 高被引科学家美国 3,614 人、中国 20 人；截至 2003 年 1 月 736 项诺奖中高收入国家占 91.0%；欧洲在交大与泰晤士前 50 强分占 9 席与 12 席 | — | 揭示不同榜单权重与语言、营销、公费投入结构造成的剧烈国别偏斜，指标本身无法测量本科教学增值 |
+> | [[Argument_Marginson_2007_JSIE\|Marginson & van der Wende (2007)]] | 2003–2006 年 ARWU、THES 全球榜单、38 国/地区经济实力数据、[[Import Substitution Industrialisation\|ISI]] 高被引科学家与 736 项诺贝尔奖 | 跨国排名指标对比与国际统计[[Secondary Analysis\|二手分析]] | 百强国别占比、泰晤士澳加反差、高被引科学家与诺奖高收入国占比、欧洲前 50 强席位 | 2006 年交大百强中英语国家占 71%（美 54、英 11、加 4、澳 2）；2005 年泰晤士百强澳大利亚占 12 所而加拿大仅 3 所；2006 年 ISI 高被引科学家美国 3,614 人、中国 20 人；截至 2003 年 1 月 736 项诺奖中高收入国家占 91.0%；欧洲在交大与泰晤士前 50 强分占 9 席与 12 席 | — | 揭示不同榜单权重与语言、营销、公费投入结构造成的剧烈国别偏斜，指标本身无法测量本科教学增值 |
 
 ---
 
@@ -286,7 +305,7 @@ updated: 2026-12-22
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Research Universities]] | 概念 | 全球大学排名唯一通用的跨国比较标尺，主导榜单指标设定与院校分层逻辑。 |
-> | [[Halo Effect]] | 概念 | 解释排名声誉调查如何反复再生产既有老牌名校名气的认知偏误机制。 |
+> | [[Halo Effect]] | 概念 | 解释排名声誉调查如何反复再生产既有老牌名校名气的[[Cognitive Bias\|认知偏误]]机制。 |
 > | [[Carnegie Classification of Institutions of Higher Education]] | 概念 | 美国 2005 年转向多套平行分类的高校分类体系，构成制衡单维综合排名的参照框架。 |
 > | [[Anglo-American Academic Hegemony]] | 概念 | 全球排名借英语引文数据库与诺奖权重持续放大的结构性学术权力优势。 |
 > | [[Academic Capitalism]] | 理论 | 阐释全球排名在学术场域中充当非货币通货与资源配置轴线的政治经济学视角。 |
@@ -306,6 +325,6 @@ updated: 2026-12-22
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, pp. 447–448)]] — 揭示跨国绩效排行榜如何制造排名焦虑，将教育政策辩论从目的辨析异化为名次算计并落实远程操控。
 > - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014, p. 199)]] — 揭示[[OECD|经合组织]]在发起 [[OECD AHELO Project|AHELO]] 项目时批判商业世界大学排名过度偏向科研声誉与规模，借此建构高校教学信息缺口并确立自身提供中立学习成效评价的合法威权。
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 通过 2006 与 2009 年 ARWU 及 THE-QS 的多尺度地理比较，证明指标类型与时间跨度差异会塑造截然不同的全球空间图景（欧美老牌中心与亚太新兴枢纽的张力），并强化了 [[Anglo-American Academic Hegemony|英美学术霸权]]。
-> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 对比上海交大与泰晤士排名的指标偏见及跨国科研经济分布，论证综合榜单加剧纵向分层与横向趋同，提出以《柏林原则》、[[CHE University Ranking|CHE 大学排名]]与多方案分类法加以制衡。
+> - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 对比上海交大与泰晤士排名的指标偏见及跨国科研经济分布，论证综合榜单加剧纵向分层与横向趋同，提出以《柏林原则》、CHE 大学排名与多方案分类法加以制衡。
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 提出六项数据质量与两项行为效应准则评估六大全球排名，指出莱顿与 SCImago 方法质量最高，呼吁停发 QS 与 THE 单一总榜并转向分项与分档比较。
 > - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 运用卢克斯三维权力模型与福柯规训权力比较八大高等教育排名体系，揭示指标趋同背后的偏见动员、新自由主义国家议程及反霸权替代实践。

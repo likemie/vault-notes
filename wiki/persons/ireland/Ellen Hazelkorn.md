@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: ireland
 person_region: "ireland"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1953"
 died: ""
 lifespan: "1953–至今"
@@ -37,10 +37,11 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Boyadjieva_2022_Springer]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
 confidence: low
 status: draft
 created: '2026-05-11'
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -53,6 +54,7 @@ updated: 2026-12-21
 ---
 
 > [!work-line] 主要著作
+> - **2008 — *Learning to live with league tables and ranking: the experience of institutional leaders*** 发表于 *Higher Education Policy*, 21, 193–215。通过跨国调查发现近九成受访高校领导者已实施提升排名的战略、监控同行表现，并依据排名设定优先事项与资源配置。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 551, 565)]]
 > - **2015 — *Rankings and the Reshaping of Higher Education: The battle for world class excellence* (2nd ed.)** 基于 2014 年大规模国际调查，记录全球排名如何驱动高校战略决策、组织重组与优先事项转变（84% 的受访高校已建立审视排名的内部机制），建立起排名研究的经验基础与[[Analytic Framework|分析框架]]。Palgrave Macmillan。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 125)]]
 > - **2018 — *Reshaping the world order of higher education: The role and impact of rankings on national and global systems*** 发表于 *Policy Reviews in Higher Education*, 2(1), 4–31。将排名置于[[Geopolitics|地缘政治]]框架中，论证排名主要以传统方式测量有限领域的基础研究与传播，为长期积累财富与投资的精英大学及国家提供竞争优势，并将高等教育从地方性社会机构推向经济政策基石与地缘政治责任。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 138)]]
 

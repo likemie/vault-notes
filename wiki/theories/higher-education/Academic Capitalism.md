@@ -5,7 +5,7 @@ aliases:
 summary: "Slaughter & Leslie (1997) 提出的概念，描述大学日益卷入专利商业化、产学合作和竞争性拨款等市场导向活动，学术生产与资本积累逻辑深度绑定的制度转型过程"
 type: theory
 theory_field: "higher-education"
-theory_related_count: 40
+theory_related_count: 43
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[Technology Transfer]]"
   - "[[Soft-Money Faculty Model]]"
+  - "[[Alienation]]"
   - "[[Academic Precarity]]"
   - "[[Research Proposal]]"
   - "[[Block Grants]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Academic Oligarchy]]"
   - "[[Cultural Capital]]"
+  - "[[Neoliberalism]]"
 related_theories:
   - "[[Dependency Theory]]"
   - "[[Varieties of Capitalism]]"
@@ -62,10 +64,11 @@ related_arguments:
   - "[[Argument_Schulze-Cleven_2017_HE]]"
   - "[[Argument_Stephan_2013_NBER]]"
   - "[[Argument_Haubrock_2026_NHB]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
 confidence: medium
 status: draft
 created: 2026-06-01
-updated: 2026-12-07
+updated: 2026-12-22
 ---
 
 ---
@@ -91,7 +94,7 @@ updated: 2026-12-07
 > - **1997 — 原始提出版本（Slaughter & Leslie）** 聚焦高校面临国家财政削减时的应对策略，界定院校和教师为获取外部竞争性资金而采取的市场和类市场行为。
 > - **2004 — 知识体制扩展（Slaughter & Rhoades）** 从个体行为策略拓展为制度分析，提出“学术资本主义知识体制”，关注大学管理层、中介机构（如[[Technology Transfer|技术转让]]办公室）与外部资本形成的联结网络。
 > - **2013 — 微观经济学与商场模型深化（[[Argument_Stephan_2013_NBER|Stephan, 2013]]）** 科学经济学家[[Paula Stephan|保拉·斯蒂芬]]引入商场模型与[[Soft-Money Faculty Model|软钱教职模式]]，揭示战后美国大学如何反向促使政府承担薪资与间接成本，以及实验室将研究生作为边际廉价用工的微观组织理性。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 30–33)]]
-> - **2017 — 福利[[Varieties of Capitalism|资本主义多样性]]整合（Schulze-Cleven et al.）** 结合[[Varieties of Capitalism|资本主义多样性]]（VoC）框架，系统比较自由主义（美）、保守主义（德）与社会民主主义（挪）国家在学术资本主义推进中的差异化[[Path Dependence|路径依赖]]。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 803–804)]]
+> - **2017 — 福利[[Varieties of Capitalism|资本主义多样性]]整合（Schulze-Cleven et al.）** 结合[[Varieties of Capitalism|资本主义多样性]]（VoC）框架，系统比较自由主义（美）、保守主义（德）与社会民主主义（挪）国家在学术资本主义推进中的差[[Alienation|异化]][[Path Dependence|路径依赖]]。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 803–804)]]
 > - **2026 — 学术资本主义危机的系统生态审议与基线资助倡导** [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] 针对全球高教过度竞争与量化锦标赛危机，系统审议了学术资本主义驱动下的四大系统性异化（青年[[Academic Precarity|学术零工化]]、[[Research Proposal|课题申报]]策略性从众、指标化合规博弈与学术造假蔓延），从生态韧性视角倡导扩充基线[[Block Grants|整笔拨款]]以遏止大学市场化异化。
 
 ---
@@ -169,4 +172,5 @@ updated: 2026-12-07
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 系统批判全球高等教育由学术资本主义与新管理主义主导所诱发的青年教职零工化、选题策略性从众与计量造假危机，倡导以基线整笔拨款与多元同行评价重构学术生态。
 > - [[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al. (2017)]] — 结合资本主义多样性（VoC）框架，比较自由主义、保守主义与社会民主主义福利体制下学术资本主义演进的差异化制度路径。
 > - [[Argument_Stephan_2013_NBER|Stephan (2013)]] — 运用科学经济学商场模型揭示美国研究型大学通过间接成本与软钱教职转嫁运营成本、系统性依赖廉价博士后劳动力的微观机制。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 援引 Slaughter and Rhoades (2004) 说明美国高等教育语境下市场竞争被塑造为终极目的，并分析大学排名如何与企业资本及[[Neoliberalism|新自由主义]]国家议程相互呼应（pp. 548–549, 553）。
 

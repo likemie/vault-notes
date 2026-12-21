@@ -9,7 +9,7 @@ aliases:
 summary: "Antonio Gramsci (1971) 的权力理论：区分强制与霸权，指支配群体通过法律、教育、媒体、科学、大学及智能算法等文化制度，正当化其统治并赢得被统治者积极同意的治理机制。在教育中，学校课程、全球大学排名与平台技术嵌入充当了制造文化共识与自然化中心—边缘等级的霸权装置。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 54
+theory_related_count: 57
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Champ]]"
   - "[[Cultural Hierarchy]]"
+  - "[[Natural Order]]"
   - "[[Research Question]]"
   - "[[Study Abroad]]"
   - "[[Learning Management Systems]]"
@@ -79,16 +80,18 @@ related_persons:
   - "[[Bob Lingard]]"
 related_facts:
   - "[[OECD]]"
+  - "[[Estudio Comparativo de Universidades Mexicanas]]"
 related_arguments:
   - "[[Argument_Marginson_2025_ECNUROE]]"
   - "[[Argument_Du_Yuan_2026_AIS]]"
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
   - "[[Argument_Yu_2024_CE]]"
   - "[[Argument_VonDerHeyden_Heinze_2025_PLOSONE]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
 confidence: high
 status: active
 created: 2026-05-13
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -160,7 +163,7 @@ updated: 2026-12-21
 > 高校在毕业文稿提交流程中强制嵌入商业 AI 润色检测，设定学术英语标准模板符合度阈值。结果导致使用地方性案例分析、采用非实证后现代修辞或来自非英语母语背景的学生频繁受阻，被迫将原本独特的质性质朴表达修改为迎合英美主流期刊格式的标准套话。[[Argument_Du_Yuan_2026_AIS|(Du & Yuan, 2026, pp. 6–7)]]
 
 > [!theory-proposition] 命题五｜跨国[[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]通过去政治化话语建构霸权并排斥替代性愿景
-> 在全球治理场域中，跨国政策行动者（如[[OECD|经合组织]]）往往将经济全球化叙事本体化为不可逆转的客观自然法则，进而围绕[[Knowledge-Based Economy|知识经济]]建构起一套具有高度排他性的霸权性[[Social Imaginary|社会想象]]。这种话语霸权通过垄断官方政策词汇、制造对国家经济掉队与失业的群体性焦虑，将教育的本质目的强制收拢为满足全球市场竞争与[[Human Capital Theory|人力资本]]增值的工具，从而在无形中剥夺了公众和决策者构想公平、生态可持续与民主培育等替代性教育发展路径的能力（Schirato & Webb, 2003; Kenway et al., 2006）。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 441, 445)]]
+> 在全球治理场域中，跨国政策行动者（如[[OECD|经合组织]]）往往将经济全球化叙事本体化为不可逆转的客观[[Natural Order|自然法则]]，进而围绕[[Knowledge-Based Economy|知识经济]]建构起一套具有高度排他性的霸权性[[Social Imaginary|社会想象]]。这种话语霸权通过垄断官方政策词汇、制造对国家经济掉队与失业的群体性焦虑，将教育的本质目的强制收拢为满足全球市场竞争与[[Human Capital Theory|人力资本]]增值的工具，从而在无形中剥夺了公众和决策者构想公平、生态可持续与民主培育等替代性教育发展路径的能力（Schirato & Webb, 2003; Kenway et al., 2006）。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 441, 445)]]
 
 > [!example|notitle]
 > 经合组织通过其全球教育政策报告与知识经济话语扩散，促使各成员国将教育体系全面改组为面向全球劳动力市场的实用操作技能培训体系，致使偏离人力资本最大化逻辑的人文主义与批判性教育改革方案被系统性边缘化。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 445–446)]]
@@ -235,3 +238,4 @@ updated: 2026-12-21
 > - [[Argument_Yu_2024_CE|Yu and Zhao (2024)]] — 结合 217 册教材文本与少数民族学子访谈，实证揭示国家课程如何作为霸权装置自然化文化中心主义，以及边缘群体的反霸权解构。
 > - [[Argument_Du_Yuan_2026_AIS|Du and Yuan (2026)]] — 将霸权理论拓展至[[Man-Computer Symbiosis|人机共生]]时代的[[Epistemology|认识论]]批判，揭示大模型语料偏倚与高校平台捆绑如何隐蔽再生产主导阶层文化霸权，倡导捍卫认识多样性与分布式责任。
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, pp. 441, 445)]] — 揭示[[OECD|经合组织]]如何将全球化与[[Knowledge-Based Economy|知识经济]]建构为霸权性[[Social Imaginary|社会想象]]，垄断政策词汇并排斥替代性愿景。
+> - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 援引葛兰西强制与同意机制剖析大学作为国家政治机构如何再生产主导群体领导权，并以美国医学院社会使命评分与墨西哥 [[Estudio Comparativo de Universidades Mexicanas|ECUM]] 无排名评估为例论证反霸权替代评价的可行性（pp. 547–548, 560–562）。

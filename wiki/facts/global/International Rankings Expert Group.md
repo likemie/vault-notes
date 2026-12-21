@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 10
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Global Universities Rankings]]"
 related_facts:
   - "[[UNESCO]]"
+  - "[[Berlin Principles on Ranking of Higher Education Institutions]]"
   - "[[Quacquarelli Symonds]]"
   - "[[Academic Ranking of World Universities]]"
   - "[[CHE University Ranking]]"
@@ -34,7 +35,8 @@ related_arguments:
   - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
   - "[[Argument_Marginson_2007_JSIE]]"
   - "[[Argument_Marginson_2014_EJE]]"
-related_methods: []
+related_methods:
+  - "[[Correlated and Hierarchical Effects Model]]"
 related_persons:
   - "[[Kris Olds]]"
 confidence: medium
@@ -61,7 +63,7 @@ updated: 2026-12-22
 >
 > - **2006 年** **准则制定与认证机制确立**
 >
->   2006 年 5 月，IREG 联合德国高等教育发展中心（Center for Higher Education Development, CHE）发布《高等教育机构排名柏林原则》（Berlin Principles on Ranking of Higher Education Institutions），围绕排名目的与目标、指标设计与加权、数据收集与处理、结果呈现四个方面确立问责与改进框架 [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]，并以此作为将特定榜单批准为“IREG 认可”（IREG Recognized）的依据 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
+>   2006 年 5 月，IREG 联合德国高等教育发展中心（Center for Higher Education Development, [[Correlated and Hierarchical Effects Model|CHE]]）发布《[[Berlin Principles on Ranking of Higher Education Institutions|高等教育机构排名柏林原则]]》（Berlin Principles on Ranking of Higher Education Institutions），围绕排名目的与目标、指标设计与加权、数据收集与处理、结果呈现四个方面确立问责与改进框架 [[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]，并以此作为将特定榜单批准为“IREG 认可”（IREG Recognized）的依据 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
 >
 > - **2013 年** **认证 [[Quacquarelli Symonds|QS]] 全球排名引发自律质疑**
 >
@@ -86,6 +88,7 @@ updated: 2026-12-22
 > | [[Academic Ranking of World Universities]] | 事实 | 其制作方成员参与 IREG，引发关于认证独立性的争议。 |
 > | [[CHE University Ranking]] | 事实 | 其研发机构 CHE 联合 IREG 于 2006 年 5 月发布《柏林原则》，共同推动排名方法透明化 [[Argument_Marginson_2007_JSIE\|(Marginson & van der Wende, 2007)]]。 |
 > | [[UNESCO]] | 事实 | 其下属欧洲高等教育中心（UNESCO–CEPES）是 IREG 的联合发起方之一。 |
+> | [[Berlin Principles on Ranking of Higher Education Institutions]] | 事实 | IREG 联合 CHE 于 2006 年 5 月发布的国际大学排名质量准则，也是“IREG 认可”认证的核心依据。 |
 
 ---
 
