@@ -927,8 +927,6 @@
     "Alves, 2008": "Alves, 2008",
     "Alvesson & Sandberg (2011)": "Alvesson & Sandberg, 2011",
     "Alvesson & Sandberg, 2011": "Alvesson & Sandberg, 2011",
-    "Alvin Sanoff (1998)": "Alvin Sanoff, 1998",
-    "Alvin Sanoff, 1998": "Alvin Sanoff, 1998",
     "Alvin Weinberg (1961)": "Alvin Weinberg, 1961",
     "Alvin Weinberg (1967)": "Alvin Weinberg, 1967",
     "Alvin Weinberg, 1961": "Alvin Weinberg, 1961",
@@ -42976,21 +42974,6 @@
       ],
       "title": ""
     },
-    "Alvin Sanoff, 1998": {
-      "aliases": [
-        "Alvin Sanoff, 1998",
-        "Alvin Sanoff (1998)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Alvin Sanoff, 1998"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/US News and World Report.md"
-      ],
-      "title": ""
-    },
     "Alvin Weinberg, 1961": {
       "aliases": [
         "Alvin Weinberg, 1961",
@@ -54573,7 +54556,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/uk/Times Higher Education World University Rankings.md"
       ],
       "title": "Ranking confession"
     },
@@ -54588,7 +54572,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/uk/Times Higher Education World University Rankings.md"
       ],
       "title": "An evolving methodology: The Times Higher Education World University Rankings"
     },
@@ -104194,7 +104179,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/uk/Times Higher Education World University Rankings.md"
       ],
       "title": "University rankings: A closer look for research leaders"
     },
@@ -141182,7 +141168,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/uk/Times Higher Education World University Rankings.md"
       ],
       "title": "Observations on the Indian ranking boycott"
     },
@@ -145666,7 +145653,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/global/International Rankings Expert Group.md"
       ],
       "title": "IREG 2022 Warsaw conference. Academic rankings at the crossroads"
     },
@@ -172616,7 +172604,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
-        "wiki/facts/global/International Rankings Expert Group.md"
+        "wiki/facts/global/International Rankings Expert Group.md",
+        "wiki/facts/uk/Quacquarelli Symonds.md"
       ],
       "title": "Are the QS Rankings a fraud on the public? QS’s Head of Public Relations responds"
     },
@@ -175502,7 +175491,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/uk/Times Higher Education World University Rankings.md"
       ],
       "title": "The building of weak expertise: The work of global university rankers"
     },
@@ -210264,7 +210254,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/uk/Quacquarelli Symonds.md"
       ],
       "title": "“Global university rankings data are flawed” – HEPI"
     },
@@ -222124,7 +222115,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/uk/Quacquarelli Symonds.md"
       ],
       "title": "Understanding the methodology: QS World University Rankings"
     },
@@ -224816,7 +224808,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/uk/Quacquarelli Symonds.md"
       ],
       "title": "Scrutiny of QS rankings"
     },
@@ -237242,7 +237235,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/us/US News and World Report.md"
       ],
       "title": "Rankings are here to stay; Colleges can improve them"
     },
@@ -252205,7 +252199,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/uk/Quacquarelli Symonds.md"
       ],
       "title": "Issues of transparency and applicability in global university rankings"
     },
@@ -265093,7 +265088,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
+        "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md",
+        "wiki/facts/uk/Times Higher Education World University Rankings.md"
       ],
       "title": "Impact Rankings methodology 2021"
     },

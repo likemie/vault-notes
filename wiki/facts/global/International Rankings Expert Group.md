@@ -77,12 +77,12 @@ updated: 2026-12-22
 > > 该组织自封为排名认证权威，同时其成员直接参与生产被认证的大学排名。
 > >
 > > - **外部批评视角** 地理学家[[Kris Olds|克里斯·奥尔兹]]（Kris Olds）在 2008 年质疑 IREG 的治理合法性，指出这一自行宣称权威的机构吸纳了包括[[Academic Ranking of World Universities|上海排名]]、U.S. News 在内的榜单制作方成员，存在“排名者同时认证排名者”的利益冲突 [[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]。
-> - **审计透明度质疑** 围绕 IREG 替 [[Quacquarelli Symonds|QS]] 开展的审计，学界博客评论指出，在审计报告未予公开且所谓独立专家名单未披露之前，这类认证活动仅停留在公共关系层面（Leiter, 2013，转引自 [[Argument_Hamann_2023_HE|Hamann & Ringel, 2023]]）。
+> > - **审计透明度质疑** 围绕 IREG 替 [[Quacquarelli Symonds|QS]] 开展的审计，学界博客评论指出，在审计报告未予公开且所谓独立专家名单未披露之前，这类认证活动仅停留在公共关系层面（Leiter, 2013，转引自 [[Argument_Hamann_2023_HE|Hamann & Ringel, 2023]]）。
 >
 > > [!axis] 行业会议作为批评者收编的公共互动平台
 > > IREG 定期主办的国际会议将主要全球排名编制者、大学管理者与高等教育学者聚集于标榜中立的交流场所，围绕方法缺陷展开建设性对话。
 > >
-> > - **话语韧性视角** [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] 援引相关研究（Brankovic et al., 2022）指出，这类会议在培育排名机构与学界关系的同时，将大学排名锚定为虽有缺陷但值得持续改进的对象，促使学者在参与方法讨论的过程中成为排名[[Discursive Resilience|话语韧性]]的非自愿共谋。
+> > - **话语韧性视角** IREG 2022 年华沙会议援引 Philip Altbach 将自身标榜为汇聚排名编制者、大学管理者与高教专家的独特且中立的国际沟通平台（IREG, 2022）。[[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] 援引相关研究（Brankovic et al., 2022）指出，这类会议在培育排名机构与学界关系的同时，将大学排名锚定为虽有缺陷但值得持续改进的对象，促使学者在参与方法讨论的过程中成为排名[[Discursive Resilience|话语韧性]]的非自愿共谋。
 
 ---
 
@@ -103,4 +103,4 @@ updated: 2026-12-22
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 梳理 IREG 的发起背景、《柏林原则》与“IREG 认可”机制，并引述 Olds（2008）对其治理合法性的质疑。
 > - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 介绍 IREG 联合 CHE 于 2006 年 5 月发布《柏林原则》的政策背景及其涵盖排名目的、指标加权、数据处理与结果呈现的四维框架。
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 以 IREG 于 2013 年 5 月 15 日认证存在明显方法论缺陷的 QS 排名为例，说明排名行业自律无法依据科学效度筛选优劣体系。
-- [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 将 IREG 会议界定为排名机构与学界开展建设性对话、促成批评者收编与排名话语韧性的重要线下公共场域。
+> - [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 将 IREG 会议界定为排名机构与学界开展建设性对话、促成批评者收编与排名话语韧性的重要线下公共场域。

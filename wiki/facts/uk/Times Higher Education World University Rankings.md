@@ -104,7 +104,7 @@ updated: 2026-12-22
 > - **2004–2009 年 — 创制初兴与 THES-QS 合作阶段**
 >   - 2004 年《泰晤士高等教育增刊》（THES）联合[[International Education|国际教育]]咨询机构 QS 发布首版世界大学排行榜（THES-QS World [[Global Universities Rankings|University Rankings]]），赋予学术同行[[Reputational Survey|声誉调查]]高达 50% 的加权比重，开创了声誉主观调查与客观文献计量相结合的全球排名模型。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]
 > - **2010–2018 年 — 独立运作与五大维度方法论改革**
->   - 2009 年底 THE 宣布与 QS 终止合作，转与汤森路透（Thomson Reuters）合作重建评价体系，自 2010 年起独立发布 THE 世界大学排名。该版本确立了涵盖教学（学习环境）、研究（规模与声誉）、引用（[[Research Impact|研究影响力]]）、国际化（师生与合作）及行业收入（[[Knowledge Transfer|知识转移]]）的 13 项二级指标体系，试图平抑主观声誉波动。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 801–802)]]
+>   - 2009 年底 THE 宣布与 QS 终止合作，转与汤森路透（Thomson Reuters）合作重建评价体系，自 2010 年起独立发布 THE 世界大学排名，首席知识官 Phil Baty 宣称该次改版依托史上规模空前的学界咨询（Lim, 2018, p. 421）。该版本确立了涵盖教学（学习环境）、研究（规模与声誉）、引用（[[Research Impact|研究影响力]]）、国际化（师生与合作）及行业收入（[[Knowledge Transfer|知识转移]]）的 13 项二级指标体系，试图平抑主观声誉波动。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 801–802)]]; [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]
 > - **2019 年至今 — 多元化衍生与社会责任维度拓延**
 >   - 排名评价工作进一步由单纯的综合排行榜向学科分类、年轻大学及区域榜单拓展，并于 2019 年首次衍生发布基于[[UN Sustainable Development Goals|联合国可持续发展目标]]的世界大学影响力排名（[[THE Impact Ranking]]），将评价触角由单纯的学术精英性拓宽至大学对贫困、气候行动与性别平等的回应。
 
@@ -161,6 +161,13 @@ updated: 2026-12-22
 > >
 > > - **[[OECD]] 政策诊断立场** Morgan & Shahjahan 指出，国际组织认为商业大学排名混淆了机构科研规模与学生学习成效，导致大学在战略上漠视本科教学与[[Learning Gain|学习增值]]。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 199)]]
 > > - **比较教育实证立场** [[José Luis García Garrido|García Garrido]] 强调，排名虽然暴露出南欧高教体系因地方封闭与[[Academic Inbreeding|学术近亲繁殖]]导致的科研平庸，但过度关注排行榜位次也让公共政策忽视了大学在区域融合与文化交流中的多元[[Public Value|公共价值]]。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
+>
+> > [!axis] 回应策略、透明度批评与批评者收编
+> > 面对学界与公共媒体持续质疑，THE 借助防御与自信回应及社交媒体对话维系公信力。
+> >
+> > - **透明度与声誉调查公共批评** 博客 *University Ranking Watch* 博主 Richard Holmes 批评 THE 将 11 项指标打包为 3 个集群导致不透明（Holmes, 2020）；英国学者 Paul Ashwin（`@paulashwin`）于 2021 年在 Twitter 公开抨击高校配合 THE 声誉调查。
+> > - **公开忏悔、科学渐进论与免责声明** 首席知识官 Phil Baty 在 *Inside Higher Ed* 坦承过去六年榜单尚不够好，同时以不断向真相靠拢化解完美主义批评（Baty, 2010），并多次强调继续听取专家建议（Baty, 2013, p. 51）；2021 年影响力排名方法说明呼吁高校主动联系以改进方法（Times Higher Education, 2021, p. 2）；数据合作商 Elsevier 亦发布免责声明提示切勿单凭榜单决策（Elsevier, 2021）。
+> > - **社交媒体互动转化** 2016 年中东北非大学峰会前夕，Baty（`@Phil_Baty`）在 Twitter 礼貌回应学者 Hamad Yaseen 对阿拉伯世界前 15 所大学榜单可信度的质疑，通过讨论方法改进将原本怀疑榜单的学者转化为愿意联系科威特大学提交数据的数据合作方 [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]。
 
 ---
 
@@ -185,3 +192,4 @@ updated: 2026-12-22
 > - [[Argument_Marginson_2007_JSIE|Marginson & van der Wende (2007)]] — 批判 2005 年泰晤士排名声誉调查不透明、以师生比替代教学质量且过度迎合跨境学位出口市场，指出其导致澳大利亚 12 校而加拿大仅 3 校入围前 100 强的国别反常。
 > - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 剖析汤森路透时期 THE 的 13 项指标构成（科研要素合计占 73.25%、调查占 34.5%），指出其虽覆盖较广但缺乏[[Direct Instruction|直接教学]]指标，加权复合导致虚假波动并建议改发分项表。
 > - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 剖析其教研声誉、产业收入与国际化指标的规范效应，指出其抬升英美研究型大学及商业化招收国际学生的[[Entrepreneurial University|创业型大学]]模板（p. 555）。
+> - [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 分析 THE 的公开忏悔、学界咨询与科学渐进论回应，以及 2016 年峰会前夕在 Twitter 将质疑者转化为数据合作方的话语韧性案例。
