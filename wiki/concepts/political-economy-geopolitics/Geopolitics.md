@@ -11,7 +11,7 @@ aliases:
 summary: "探讨地理空间、权力运作与国际秩序构建相互关系的政治学与政治地理学核心概念及分析视角，涵盖物质—实践端的古典领土博弈范式、观念—科学端的新地缘与批判地缘范式，并在当代跨国高等教育、科技竞争与冷战后学科资助偏向中体现为制度性知识权力与全球空间秩序的争夺。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 97
+related_count: 98
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Epistemic Infrastructure]]"
   - "[[Strategic Autonomy]]"
   - "[[Globalism]]"
+  - "[[Global Public Good]]"
   - "[[Soft Power]]"
   - "[[Educational Diplomacy]]"
   - "[[International Branch Campus]]"
@@ -128,7 +129,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-18
-updated: 2026-12-15
+updated: 2026-12-22
 ---
 
 ---
@@ -209,7 +210,7 @@ updated: 2026-12-15
 > **跨国流动与再国家化安全边界** 探讨全球科学共同体的普世互联理想与民族国家维护技术安全、划分战略边界之间的持续对立，以及地缘博弈对学术研究地理重心的直接塑造。
 
 > [!claim] [[Argument_Marginson_2025_ECNUROE|Marginson (2025)]]; [[Argument_Rizvi_2022_Springer|Rizvi (2022)]]
-> **科学[[Globalism|全球主义]]与国家安全壁垒的张力** 现代高等教育与科学研究具有全球网络化的内在动力，依托水平协同、开放出版与跨国人才流动生产全球公共产品。地缘政治竞争的加剧引发了民族国家的“再国家化”与“再边界化”进程。国家安全审查、敏感技术出口管制、关键科研领域合规排查等政策工具，将跨国学术流动转化为安全化管理对象，导致开放的跨国学术交往与排他的地缘安全防卫之间产生深刻的制度性冲突。[[Argument_Marginson_2025_ECNUROE|(Marginson, 2025, pp. 10–13)]]; [[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 28–30)]]
+> **科学[[Globalism|全球主义]]与国家安全壁垒的张力** 现代高等教育与科学研究具有全球网络化的内在动力，依托水平协同、开放出版与跨国人才流动生产[[Global Public Good|全球公共产品]]。地缘政治竞争的加剧引发了民族国家的“再国家化”与“再边界化”进程。国家安全审查、敏感技术出口管制、关键科研领域合规排查等政策工具，将跨国学术流动转化为安全化管理对象，导致开放的跨国学术交往与排他的地缘安全防卫之间产生深刻的制度性冲突。[[Argument_Marginson_2025_ECNUROE|(Marginson, 2025, pp. 10–13)]]; [[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 28–30)]]
 
 > [!claim] [[Argument_Custer_2021_AidData|Custer et al. (2021)]]
 > **地缘边界安全对抗对教育与文化交流制度网络的阻断与逆转** 萨曼莎·库斯特等（Samantha Custer et al.）以中印加勒万河谷边境冲突为典型案例，实证展示了古典地缘安全对抗如何直接引爆跨国教育与文化合作网络的制度性解体。2020 年边境冲突爆发后，印度安全与外交部门迅速启动对涉华教育合作的全面国家安全审查，不仅将 7 所[[Confucius Institute|孔子学院]]与[[Confucius|孔子]]课堂以及 54 项中印高校校际合作备忘录置于严格的安全合规排查之下，更在当年颁布的《国家教育政策2020》外语选修科目推荐名单中直接剔除中文，同时在民间与高校引发大规模抗议与抵制。这表明当传统主权安全与领土争议升温时，具有[[Soft Power|软实力]]沟通功能的教育与学术网络首当其冲遭遇“安全化”阻断。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 31, 34)]]

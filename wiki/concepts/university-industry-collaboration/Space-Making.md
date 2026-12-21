@@ -5,7 +5,7 @@ aliases:
 summary: "用于分析高等教育社会空间如何由物质结构、空间想象和社会实践共同制造的框架。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 20
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -17,6 +17,7 @@ related_concepts:
   - "[[Educational Space]]"
   - "[[Relational Space]]"
   - "[[Ontology]]"
+  - "[[Global Public Good]]"
   - "[[Geopolitics]]"
   - "[[Reflexivity]]"
   - "[[World-Class University]]"
@@ -31,6 +32,7 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
 related_persons:
+  - "[[Simon Marginson]]"
   - "[[Doreen Massey]]"
 related_facts:
   - "[[Singapore Education Hub Policy]]"
@@ -42,11 +44,11 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-12'
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 > [!info] 定义
-> 高等[[Educational Space|教育空间]]制造（space-making in higher education）是 Simon Marginson（2022d, 2025）在 Lefebvre（1991）和 [[Doreen Massey]]（2005）的基础上提出的[[Analytic Framework\|分析框架]]。社会空间不是预先存在的容器，而是由人类行动者通过持续努力构建的、不断运动的关系性产物。Marginson 将高等教育中的[[Relational Space\|关系性空间]]制造分析为三个维度的结合：（a）预先给定的历史-物质元素（结构）；（b）空间制造行动者的想象和解释；（c）行动者将愿景付诸物质形式的社会实践([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, pp. 3–4]])。
+> 高等[[Educational Space|教育空间]]制造（space-making in higher education）是 [[Simon Marginson]]（2022d, 2025）在 Lefebvre（1991）和 [[Doreen Massey]]（2005）的基础上提出的[[Analytic Framework\|分析框架]]。社会空间不是预先存在的容器，而是由人类行动者通过持续努力构建的、不断运动的关系性产物。Marginson 将高等教育中的[[Relational Space\|关系性空间]]制造分析为三个维度的结合：（a）预先给定的历史-物质元素（结构）；（b）空间制造行动者的想象和解释；（c）行动者将愿景付诸物质形式的社会实践([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, pp. 3–4]])。
 
 > [!quote|notitle]
 > "Social space is the outcome of prolonged and often strenuous past and present human effort."([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 3]])
@@ -57,7 +59,7 @@ updated: 2026-12-21
 > 空间制造框架有三个直接理论来源([[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, pp. 3–4]])：
 > - **Lefebvre（1991）** — *The [[Lefebvre's Spatial Triad\|production of space]]* 提出空间是社会产物，将空间分析从物理地理学中解放出来
 > - **[[Doreen Massey]]（2005）** — *For Space* 提供了[[Relational Space\|关系性空间]]和开放[[Ontology\|本体论]]的核心概念，是 Marginson 框架最主要的理论基础
-> - **Marginson（2022d）** — 在 *Global Public Good in Higher Education* 论文中首次提出三维空间制造框架，本文（2025）进一步完善并应用于[[Geopolitics|地缘政治分析]]
+> - **Marginson（2022d）** — 在 *[[Global Public Good]] in Higher Education* 论文中首次提出三维空间制造框架，本文（2025）进一步完善并应用于[[Geopolitics|地缘政治分析]]
 >
 > Marginson 的原创贡献在于将 Lefebvre-Massey 的空间理论系统地适配到高等教育领域，并通过三维框架使其具备可操作的实证分析能力。
 

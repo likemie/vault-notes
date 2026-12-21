@@ -5,7 +5,7 @@ aliases:
 summary: "Knight 界定的分析概念，指通过高等教育、科学研究与创新合作建立国家间互信互惠关系，超越零和博弈以协同应对全球共同危机。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 42
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Knowledge Power]]"
   - "[[Geopolitics]]"
   - "[[Study Abroad]]"
+  - "[[Global Public Good]]"
   - "[[People-to-People Connectivity]]"
   - "[[Paradigm]]"
   - "[[Transnational Education]]"
@@ -57,6 +58,7 @@ related_facts:
   - "[[Confucius Institute]]"
   - "[[University Alliance of the Silk Road]]"
   - "[[Asian Universities Alliance]]"
+  - "[[Either Or]]"
   - "[[Belt and Road Initiative]]"
   - "[[EU]]"
 related_arguments:
@@ -69,7 +71,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-29
-updated: 2026-12-20
+updated: 2026-12-22
 ---
 
 ---
@@ -105,7 +107,7 @@ updated: 2026-12-20
 
 > [!feature] 知识外交的核心构成要素
 > - **互信互惠的合作基础** 坚持双向平等的对话协商，摒弃自上而下的单向知识输出，在共同科研攻关与人才培养中积累跨国社会资本。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
-> - **全球公共产品供给导向** 将应对气候变化、公共卫生危机与跨国发展挑战置于核心位置，追求包容性增长与非零和的绝对收益。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1697–1698)]]
+> - **[[Global Public Good|全球公共产品]]供给导向** 将应对气候变化、公共卫生危机与跨国发展挑战置于核心位置，追求包容性增长与非零和的绝对收益。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1697–1698)]]
 > - **开放包容的网络组织架构** 依托低门槛、大众化与去中心化的校际多边联盟平台，广泛吸纳多元办学主体，促进师生大规模流动。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1699–1702)]]
 > - **多元主体的二轨外交属性** 赋予大学、学术组织、科研学者与青年学生高度的自主能动性，在正式外交遭遇寒流时保持[[People-to-People Connectivity|民心相通]]的韧性通道。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 691–692)]]
 
@@ -142,7 +144,7 @@ updated: 2026-12-20
 > **超越二元对立的理论综合** 该命题旨在弥合[[Geopolitics|地缘政治]]竞争与[[Developmentalism|发展主义]]外交的二元割裂，探讨非西方新兴大国[[Outward-Oriented Internationalization|外向型国际化]]战略中的复合[[Institutional Logics|制度逻辑]]。
 
 > [!claim] Chou, M.-H. and Demiryol, T.
-> **开放型外交与精英型权力共同促成[[Normalization through Knowledge Cooperation|网络中心性常态化]]** 主流[[Document|文献]]将知识外交与[[Knowledge Power|知识权力]]割裂为发展主义与地缘政治的非此即彼对立，难以解释同一国家战略中两类联盟的长期并行。引入包容等级与平等的[[Tianxia Heuristic|天下启发式框架]]可以发现，开放包容的知识外交网络能够快速扩大连接广度，而排他精英的知识权力联盟则集中引领学术议程，二者辩证协同使新兴大国在全球学术网络中的核心地位实现常态化确立。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1702–1705)]]
+> **开放型外交与精英型权力共同促成[[Normalization through Knowledge Cooperation|网络中心性常态化]]** 主流[[Document|文献]]将知识外交与[[Knowledge Power|知识权力]]割裂为发展主义与地缘政治的[[Either Or|非此即彼]]对立，难以解释同一国家战略中两类联盟的长期并行。引入包容等级与平等的[[Tianxia Heuristic|天下启发式框架]]可以发现，开放包容的知识外交网络能够快速扩大连接广度，而排他精英的知识权力联盟则集中引领学术议程，二者辩证协同使新兴大国在全球学术网络中的核心地位实现常态化确立。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1702–1705)]]
 
 ---
 

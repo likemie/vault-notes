@@ -11,7 +11,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -47,6 +47,7 @@ related_facts:
   - "[[Double First-Class Initiative]]"
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Chinese National Laboratories]]"
+  - "[[Highly Cited Researchers]]"
   - "[[Project 211]]"
   - "[[Thousand Talents Program]]"
   - "[[Guangdong-Hong Kong-Macau Greater Bay Area]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -112,7 +113,7 @@ updated: 2026-12-21
 > [!indicators] 评估指标体系
 > - **投入指标** 中央财政专项到位总额、地方政府配套资金兑现率、高层次引智专项经费占比。
 > - **过程与依从性指标** 国家重大科技基础设施建设周期、协同创新平台运转效度、科研经费管理合规度。
-> - **产出与结果指标** 自然科学与工程技术国际权威期刊发文量、国际高被引科学家数量、国际权威大学排行榜位次、国家最高科学技术奖及三大科技奖励获奖情况。
+> - **产出与结果指标** 自然科学与工程技术国际权威期刊发文量、国际[[Highly Cited Researchers|高被引科学家]]数量、国际权威大学排行榜位次、国家最高科学技术奖及三大科技奖励获奖情况。
 
 > [!finding-cards] 核心实证结论
 > - **科研学术产出与国际排位显著攀升** 39 所高校在国际顶级期刊的发文总量与被引频次出现高速增长，多所标杆院校在世界大学排行榜中跨入全球前百强行列，中国科技[[Document|文献]]总量在 2018 年实现全面超越。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 80–81)]]

@@ -11,7 +11,7 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 58
+fact_related_count: 59
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -66,6 +66,7 @@ related_facts:
   - "[[National Research Council]]"
   - "[[SCImago Institutions Rankings]]"
   - "[[Web of Science]]"
+  - "[[Highly Cited Researchers]]"
   - "[[Bologna Process]]"
   - "[[Double First-Class Initiative]]"
   - "[[National Science Foundation]]"
@@ -120,7 +121,7 @@ updated: 2026-12-22
 > [!citation-card] ARWU 纳入门槛与评选标准声明
 > 排名系统考虑每一所拥有诺贝尔奖得主、菲尔兹奖得主和高被引研究人员的大学，以及在《自然》（*Nature*）或《科学》（*Science*）上发表过学术成果的大学。此外，拥有大量被[[Web of Science|科学引文索引]]扩展版（SCIE）与社会科学引文索引（SSCI）收录成果的高校也被一并纳入考量池。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]
 >
-> *The ranking considers every university that has any Nobel Laureates, Fields Medalists, Highly Cited Researchers, or papers published in Nature or Science. In addition, universities with a significant amount of papers indexed by Science Citation Index-Expanded (SCIE) and Social Science Citation Index (SSCI) are also included.*
+> *The ranking considers every university that has any Nobel Laureates, Fields Medalists, [[Highly Cited Researchers]], or papers published in Nature or Science. In addition, universities with a significant amount of papers indexed by Science Citation Index-Expanded (SCIE) and Social Science Citation Index (SSCI) are also included.*
 
 ---
 
@@ -157,7 +158,7 @@ updated: 2026-12-22
 
 > [!stat-cards]- 核心历史数据
 > - **500** （所） 2003 年上海交通大学首次发布的世界大学学术排名考察入围院校数量，开创了全球多国高等教育的大规模横向可比位次排序。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]
-> - **100%** （客观指标） 排名评价体系完全剥离主观同行评议打分，全额基于诺奖得主、菲尔兹奖、高被引科学家与顶尖期刊文献计量等第三方硬数据。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]
+> - **100%** （客观指标） 排名评价体系完全剥离主观同行评议打分，全额基于诺奖得主、菲尔兹奖、高被引科学家与顶尖期刊文献计量等第三方硬数据。
 > - **74%** （顶尖聚集度） 早期排名前 50 强中美国大学占据 37 席（前 20 强占 17 席），以极端量化位次直观印证了战后美国去中心化科研体制的绝对优势与欧亚体系的结构性赤字。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, p. 42)]]
 > - **0** （席入围） 南欧国家（如西班牙）在榜单前列长期彻底缺席，暴露出均质[[Comprehensive Education|综合教育]]体制与地方保护壁垒掩盖下的实质科研赤字。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
 
@@ -197,11 +198,12 @@ updated: 2026-12-22
 > | [[Pepka Boyadjieva]] | Person | 从[[Capability Approach\|可行能力路径]]与估值社会学视角系统批判 ARWU 一刀切指标压制大学多元使命的学者。 |
 > | [[José Luis García Garrido]] | Person | 运用 ARWU 与 THE 排名客观暴露西班牙大学[[Academic Inbreeding\|学术近亲繁殖]]、地方保护主义及流动与声望脱离的比较教育学者。 |
 > | [[Global Universities Rankings]] | Concept | 上位概念；ARWU 所开创的全球大学排名母类概念，涵盖后续 THE、QS、Leiden 等跨国量化评估矩阵。 |
-> | [[Times Higher Education World University Rankings]] | Fact (Event) | 2004 年英国推出的世界大学排名，早期联合 QS 创制，与 ARWU 形成互相对抗与对标的跨国排名双雄格局。 |
 > | [[Sociology of Valuation and Evaluation]] | Concept | 分析 ARWU 如何作为量化评价基础设施建构学术价值等级并重塑组织行为的理论框架。 |
 > | [[Champ]] | Concept | [[Pierre Bourdieu\|布迪厄]]社会学概念，ARWU 将大学评价从国家内部行政空间推向全球竞争资本争夺场域。 |
 > | [[Academic Capitalism]] | Theory | 解释大学在 ARWU 排名压力下追逐外部科研经费、高被引学术成果与市场声望的理论逻辑。 |
+> | [[Times Higher Education World University Rankings]] | Fact (Event) | 2004 年英国推出的世界大学排名，早期联合 QS 创制，与 ARWU 形成互相对抗与对标的跨国排名双雄格局。 |
 > | [[OECD AHELO Project]] | Fact (Program) | 试图跳出 ARWU 硬科学文献计量逻辑、直接测量大学本科[[Learning Outcomes\|学习成果]]的跨国替代方案尝试。 |
+> | [[Highly Cited Researchers]] | Fact (Program) | 占 ARWU 总分 20% 权重的核心高被引学者指标，依托 Web of Science 引文数据遴选。 |
 > | [[CNRS]] | Fact (Organization) | 法国分立的国家级科研机构；由于科研产出脱离大学本土，在 ARWU 早期排名中导致法国综合大学处于劣势。 |
 > | [[National Science Foundation]] | Fact (Organization) | 美国战后科研竞争性资助基石机构；其同行评审模式是造就美国大学在 ARWU 压倒性优势的根源之一。 |
 > | [[Erasmus Programme]] | Fact | 欧盟旗舰[[Student Mobility\|学生流动]]计划；其在南欧的流动流向与 ARWU 学术声誉呈现结构性脱节。 |

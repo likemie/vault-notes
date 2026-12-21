@@ -38,6 +38,7 @@ related_concepts:
   - "[[Policy Science in Comparative Education]]"
   - "[[Conditional Cash Transfers]]"
   - "[[Policy Borrowing]]"
+  - "[[Global Public Good]]"
   - "[[Geopolitics]]"
   - "[[Knowledge Mediation]]"
   - "[[Policy Brokerage]]"
@@ -88,14 +89,14 @@ sources:
 part_of: ''
 status: draft
 created: 2026-10-23
-updated: 2026-12-08
+updated: 2026-12-22
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Stone_2020_PolSoc"
 argument_key: "Argument_Stone_2020_PolSoc"
 argument_display_title: "Transnational policy transfer: The circulation of ideas, power and development models"
 argument_kind: "journal-article"
-argument_related_count: 57
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -182,7 +183,7 @@ journal: Policy and Society
 ## 论证结构
 
 > [!claim|step] 论证步骤一　全球南方已从被动受援转变为制度创新策源地
-> 传统[[Policy Borrowing|政策借用]]学说预设西方工业化国家是唯一的创新源头；国际发展合作的经验证明，发展中国家针对自身贫困与社会治理研发的制度方案，已跨越国界反向输出并成为全球公共产品。
+> 传统[[Policy Borrowing|政策借用]]学说预设西方工业化国家是唯一的创新源头；国际发展合作的经验证明，发展中国家针对自身贫困与社会治理研发的制度方案，已跨越国界反向输出并成为[[Global Public Good|全球公共产品]]。
 
 > [!sub-claim] 1. 传统政策借鉴理论把西方富国经验误当作全球通则
 

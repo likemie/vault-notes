@@ -202,6 +202,7 @@ updated: 2026-12-21
 > - **2006–2009 — 跨国教育治理与大规模评估应用** Lawn（2006）、[[Argument_Grek_2009_JEdPolicy|Grek (2009)]] 与 [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]] 将通约理论引入[[International Large-Scale Assessments|国际大规模评估]]研究，揭示 [[PISA]] 如何通过数量通约在欧洲与全球制造可比等值空间。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 25)]]; [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448)]]
 > - **2014 — 德国传统教化体制面临人力资本通用通约的混杂危机** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示经合组织 PISA 规制如何将通用人力资本通约指标强加于德国分流体制与洪堡教化传统，在追求短期跨国可比排位的过程中引发[[McDonaldization of Curriculum|课程麦当劳化]]与[[Credential Inflation|文凭通胀]]危机。
 > - **2019 — 数字化监测与次国家治理微观机制深化** [[Argument_Hartong_Forschler_2019_BDS|Hartong and Förschler (2019)]] 通过美德州级教育数据监测系统实证，深入剖析脱域化公分母、统计同伴组与微观做数据博弈。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, pp. 3–7)]]
+> - **2023 — 大学排名通约批评的话语吸收** [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] 指出，针对大学排名将复杂教学与科研现实通约为单一综合分数的批评构成方法论质疑的核心维度，而此类建设性技术批评在公共互动中易被排名机构吸纳为推动指标迭代与维系[[Discursive Resilience|话语韧性]]的资源。
 > - **2024 — 高等教育质保元标准与跨国资质通约深化** 索蒂里亚·格雷克与伊恩·拉塞尔（[[Argument_Grek_2024_EERJ|Grek & Russell, 2024]]）拓展通约分析至质保基础设施，揭示 ESG 元标准与 DEQAR 数据库如何将各国异质质量体系通约为可互操作的数据记录，支撑全欧学历互认。
 > - **2026 — [[Learning Crisis|全球学习危机]]话语中的量化及格线通约批判** [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] 批判国际组织将复杂育人实践强行通约为小学低年级[[Foundational Literacy and Numeracy|基础读写算]]及格率（如学习贫困指标），指出这种技术通约抹杀了全球南方的语言情境与本土口述[[Epistemology|认识论]]传统。（pp. 675–676）
 
@@ -281,3 +282,4 @@ updated: 2026-12-21
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 阐释欧洲高等教育区如何依托 ESG 元标准与 DEQAR 数据库构建通约公分母，将各国异质质保体制转化为全欧可比与自动互认的等值空间。
 > - [[Argument_Zhang_Zhao_2026_EDR|张娟, 赵祥辉 (2026)]] — 提出跨学科教育经历遵循方法可迁移与知识可通约规律，指出数理与实验硬核工具的通约性是促成近缘学科交叉创新的必要基础。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 批判国际组织全球学习危机话语对小学低年级基础读写算及格线的普世通约，揭示技术化通约对全球南方语言生态与本土认识论传统的抹杀（pp. 675–676）。
+- [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 将针对单一综合分数的通约简化质疑界定为大学排名方法论批评的核心维度，并揭示此类批评如何在公共对话中被排名机构收编。

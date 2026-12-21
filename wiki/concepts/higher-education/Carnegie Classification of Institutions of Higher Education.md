@@ -8,7 +8,7 @@ aliases:
 summary: "由卡内基教学促进基金会于1970年创设的美国高等教育机构权威分类体系；依据科研经费支出、博士学位授予规模及学科完备度，将全美4000余所高校系统分层为极高研究活动研究型大学（RU/VH）、高研究活动研究型大学（RU/H）等类别，构成了实证剖析美国去中心化大学分层竞争生态的核心基准。"
 type: concept
 domain: "higher-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -42,6 +42,7 @@ related_methods:
 related_persons:
   - "[[Richard C. Atkinson]]"
   - "[[Simon Marginson]]"
+  - "[[Marijk van der Wende]]"
 confidence: high
 status: active
 created: 2026-10-02
@@ -101,7 +102,7 @@ updated: 2026-12-22
 > [!concept-proposition] 命题三｜多套平行分类修订能够抑制分类工具排名化并支撑跨国多元分类探索
 > **平行分类革新与跨国政策扩散** 论证单一分类体系容易被外界误用为等级榜单，而转向多维平行分类既能保留丰富机构信息，也能为欧亚国家制衡[[Global Universities Rankings|全球大学排名]]提供制度参照。
 
-> [!claim] [[Simon Marginson|Marginson, S.]], & van der Wende, M.
+> [!claim] [[Simon Marginson|Marginson, S.]], & [[Marijk van der Wende|van der Wende, M.]]
 > **多方案平行分类对单维排名的制度制衡** 由于原有单一分类框架长期被外界当作等级排行榜使用，卡内基分类在 2005 年修订中改用多套平行分类取代单一体系，在保留丰富机构特征的同时有效防止分类沦为单维排名工具（Sapp & McCormick, 2006）。这一革新直接启发了欧洲高等教育区的欧洲多方案院校分类法（multischeme typology，van Vught et al., 2005），也成为中国结合卡内基基础分类框架与上海交大[[World-Class University|世界一流大学]]指标重审本国高校分类（Liu, 2006）的重要参照。[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007)]]
 
 ---

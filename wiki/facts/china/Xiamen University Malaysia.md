@@ -10,7 +10,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 24
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ tags:
 related_concepts:
   - "[[Research Universities]]"
   - "[[Educational Diplomacy]]"
+  - "[[Intercultural Understanding]]"
   - "[[Innovation Hub]]"
   - "[[Grandes Ecoles]]"
   - "[[International Education]]"
@@ -37,6 +38,7 @@ related_concepts:
   - "[[International Branch Campus]]"
   - "[[Public Diplomacy]]"
   - "[[Soft Power]]"
+  - "[[Global Public Good]]"
   - "[[South-South Cooperation]]"
   - "[[Theoretical Standpoint]]"
   - "[[People-to-People Connectivity]]"
@@ -58,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-14
+updated: 2026-12-22
 ---
 
 ---
@@ -70,7 +72,7 @@ updated: 2026-12-14
 > - **成立时间 / 创设背景** 2013 年在中马两国政府最高层共同见证下正式签约立项，2014 年奠基动工，2016 年正式迎来首批学生开学。
 > - **总部地点 / 业务辐射** 位于马来西亚雪兰莪州雪邦（Sepang），占地 900 亩，面向马来西亚本土、中国以及东南亚乃至全球广泛招收全日制本硕博学生。
 > - **法人属性与经费基础** 依据马来西亚私立高等教育机构法规注册登记，由厦门大学自主全额筹集投资与运营资金，拥有完全自主的校园土地与教学基础设施产权。
-> - **核心宗旨与法定职责** 培养具有国际视野与跨文化理解能力的高素质专业人才，打造立足马来西亚、辐射[[ASEAN|东南亚国家联盟]]（Association of Southeast Asian Nations, ASEAN，简称东盟）、连接中国的国际化高等学术[[Innovation Hub|创新中心]]。
+> - **核心宗旨与法定职责** 培养具有国际视野与[[Intercultural Understanding|跨文化理解]]能力的高素质专业人才，打造立足马来西亚、辐射[[ASEAN|东南亚国家联盟]]（Association of Southeast Asian Nations, ASEAN，简称东盟）、连接中国的国际化高等学术[[Innovation Hub|创新中心]]。
 
 ---
 
@@ -146,7 +148,7 @@ updated: 2026-12-14
 > [!debates] 核心争议交锋
 >
 > > [!axis] 文化互信桥梁 vs [[Soft Power|软实力]]战略渗透疑虑
-> > 围绕海外分校在驻在国究竟属于纯粹的文化教育公共产品，还是大国对外地缘扩张战略工具展开讨论。
+> > 围绕海外分校在驻在国究竟属于纯粹的文化[[Global Public Good|教育公共产品]]，还是大国对外地缘扩张战略工具展开讨论。
 > >
 > > - **教育国际化共赢立场** 强调厦大马校严格遵守马来西亚主权法律与高等教育准则，为当地青年提供世界一流的平价高等教育，是[[South-South Cooperation|南南合作]]互利共赢的典范。
 > > - **地缘博弈批判视角** 部分外部安全学者担忧中国大学的实体进驻可能附带隐性意识形态输出，成为国家延伸战略影响力的“影响性建制（apparatus of influence）”。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 84–85)]]

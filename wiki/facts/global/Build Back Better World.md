@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 13
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Sovereign Wealth Funds]]"
   - "[[Research Universities]]"
   - "[[Private Equity]]"
+  - "[[Global Public Good]]"
   - "[[Student Attitude]]"
   - "[[Soft Power]]"
   - "[[Knowledge Diplomacy]]"
@@ -38,6 +39,7 @@ related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Group of Seven]]"
   - "[[European Standards and Guidelines]]"
   - "[[Belt and Road Initiative]]"
   - "[[EU]]"
@@ -48,13 +50,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-12-15
+updated: 2026-12-22
 ---
 
 ---
 
 > [!claim] 项目定位
-> “重建更美好世界”倡议（Build Back Better World, B3W，后演进为全球基础设施与投资伙伴关系 Partnership for Global Infrastructure and Opportunity, PGII）是2021年6月由七国集团（G7）在英国康沃尔峰会上共同发起的高端跨国基础设施合作框架。该倡议由美国拜登政府主导提出，旨在联合西方主要发达经济体动员数千亿美元私营部门资本，为中低收入发展中国家提供符合高环境、社会与治理（[[European Standards and Guidelines|ESG]]）标准的透明基建融资，构成西方阵营正面对抗中国“[[Belt and Road Initiative|一带一路]]”倡议的制度化战略替代方案。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 694)]]
+> “重建更美好世界”倡议（Build Back Better World, B3W，后演进为全球基础设施与投资伙伴关系 Partnership for Global Infrastructure and Opportunity, PGII）是2021年6月由[[Group of Seven|七国集团]]（G7）在英国康沃尔峰会上共同发起的高端跨国基础设施合作框架。该倡议由美国拜登政府主导提出，旨在联合西方主要发达经济体动员数千亿美元私营部门资本，为中低收入发展中国家提供符合高环境、社会与治理（[[European Standards and Guidelines|ESG]]）标准的透明基建融资，构成西方阵营正面对抗中国“[[Belt and Road Initiative|一带一路]]”倡议的制度化战略替代方案。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 694)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2021年6月12日G7康沃尔峰会正式发布公报确立，2022年进一步升级机制常态化推进。
@@ -121,7 +123,7 @@ updated: 2026-12-15
 
 > [!debates] 实施困境与政策争议
 >
-> > [!axis] 全球公共产品竞争还是冷战式排他阵营对抗
+> > [!axis] [[Global Public Good|全球公共产品]]竞争还是冷战式排他阵营对抗
 > > 国际政治经济学学者高度审视B3W倡议的真实地缘战略属性。
 > >
 > > - **美欧倡导立场** 强调B3W代表了更负责任、更尊重受援国主权且不制造恶性债务的包容性现代化新方案。

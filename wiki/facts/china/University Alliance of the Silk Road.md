@@ -9,7 +9,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 33
+fact_related_count: 34
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Global Perspectives]]"
   - "[[Early-Career Researchers]]"
   - "[[Paradigm]]"
+  - "[[Global Public Good]]"
   - "[[South-South Cooperation]]"
   - "[[Geopolitics]]"
   - "[[Knowledge Power]]"
@@ -67,7 +68,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-19
-updated: 2026-12-20
+updated: 2026-12-22
 ---
 
 ---
@@ -136,7 +137,7 @@ updated: 2026-12-20
 > - **多边网络交叠密度** 成员高校深度交叠于国际大学协会（IAU）与阿拉伯大学协会（AARU）等多边合作框架。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, p. 1701)]]
 
 > [!finding-cards] 关键成效与辐射影响
-> - **[[Knowledge Diplomacy|知识外交]][[Paradigm|范式]]的制度化实践** 践行双向互惠、开放包容与大众化共享理念，通过非官方多边网络提供国际高等教育公共产品。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1697–1698, 1702)]]
+> - **[[Knowledge Diplomacy|知识外交]][[Paradigm|范式]]的制度化实践** 践行双向互惠、开放包容与大众化共享理念，通过非官方多边网络提供国际高等[[Global Public Good|教育公共产品]]。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1697–1698, 1702)]]
 > - **打破中心-外围知识依附** 为新兴经济体及全球南方高校搭建对等多边平台，促进跨区域知识共享与联合能力建设。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
 > - **支撑[[Normalization through Knowledge Cooperation|网络中心性常态化]]** 通过织密跨国多对多协作关系，使中国高校在全球高教多边交流中确立日常化中心节点地位。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1704)]]
 

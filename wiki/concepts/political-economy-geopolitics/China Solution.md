@@ -8,7 +8,7 @@ aliases:
 summary: "当代中国外交大战略与全球治理哲学的核心规范性概念。指中国依托自身发展型国家实践、制度治理效能与现代化经验，向国际社会提供的一套区别于西方新自由主义模式的跨国公共产品与治理方案；在高等教育与知识外交实践中，通过输出中国工程技术标准、建立联合攻关网络与推动非西方治理经验互鉴，充当重塑国际权力与知识格局的关键话语透镜。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Grand Theory]]"
   - "[[Education Going Global]]"
   - "[[Telling China's Story Well]]"
+  - "[[Global Public Good]]"
   - "[[Washington Consensus]]"
   - "[[Neoliberalism]]"
   - "[[Paradigm]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-19
+updated: 2026-12-22
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-11-19
 > **中国方案（China Solution，常与“中国智慧”并提）** 是当代中国大国外交大战略与全球治理哲学的核心规范性[[Discourse|话语]]范畴。指中国官方依托过去数十年经济快速增长、减贫实践、强政府统筹与基础设施现代化累积的[[Developmental State|发展型国家]]经验，向国际社会尤其是广大全球南方发展中国家提供的一整套跨国制度治理方案与替代性公共产品。在批判政策社会学与[[Geopolitics of Higher Education|高等教育地缘政治]]视阈下，“中国方案”构成了与[[Beijing Consensus|北京共识]]和[[Community of Shared Future for Mankind|人类命运共同体]]紧密锚定的[[Grand Theory|宏大叙事]]。在[[Education Going Global|教育出海]]实践中，它以“[[Telling China's Story Well|讲好中国故事]]”与“推广中国模式”为显性指引，通过向海外输出中国工程技术标准、组建国际高教科技协同联盟以及开展定向技术人才培养，承担着输出非西方治理经验与重塑全球治理格局的重要战略使命。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 687–691)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 指向一种以强国家引领、集中力量办大事、发展优先与务实互利为特征的非西方现代化治理实践模式与全球公共产品供给体系。
+> - **含义** 指向一种以强国家引领、集中力量办大事、发展优先与务实互利为特征的非西方现代化治理实践模式与[[Global Public Good|全球公共产品]]供给体系。
 > - **用途** 帮助政策分析者透视中国如何将国内发展成就与体制优势转化为对外话语权，解析高等教育在支撑大国治理方案出海中的制度化角色。
 > - **边界** 区别于西方以结构调整、私有化为核心的[[Washington Consensus|华盛顿共识]]；也区别于冷战时期以意识形态同盟与军事依附为特征的大国对外援助。
 

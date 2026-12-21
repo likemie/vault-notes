@@ -79,6 +79,7 @@ related_facts:
   - "[[U-Multirank]]"
   - "[[University of Berlin]]"
   - "[[EU]]"
+  - "[[Highly Cited Researchers]]"
 related_arguments: []
 sources:
   - "[[sources/Jöns_Hoyler_2013_Geoforum/Jöns_Hoyler_2013_Geoforum]]"
@@ -92,7 +93,7 @@ title: "Argument_Jöns_Hoyler_2013_Geoforum"
 argument_key: "Argument_Jöns_Hoyler_2013_Geoforum"
 argument_display_title: "Global geographies of higher education: The perspective of world university rankings"
 argument_kind: "journal-article"
-argument_related_count: 52
+argument_related_count: 53
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -363,7 +364,7 @@ issuing_organization: ""
 
 > [!evidence-grid] 声誉与被引指标分解的核心发现
 > - **同行评议高于篇均被引** 在 THE-QS 前 200 强（逾 9,000 名五大学科评审专家）中，墨西哥、俄罗斯、东亚、东南亚、澳大利亚与新西兰高校的同行声誉得分显著高于篇均被引得分，说明其成果在区域内获认可却尚未充分嵌入欧美主导的国际引文循环。
-> - **发文规模领先于高被引学者** ARWU 前 200 强中，东亚高校在 Web of Science 发文量上追赶迅速，但高被引科学家仍高度集中于欧美极少数顶尖学府。
+> - **发文规模领先于高被引学者** ARWU 前 200 强中，东亚高校在 Web of Science 发文量上追赶迅速，但[[Highly Cited Researchers|高被引科学家]]仍高度集中于欧美极少数顶尖学府。
 > - **英联邦集团强化效应** 2006 至 2009 年间，ARWU 前 500 强中科研产出与高被引学者平均得分同步提升的 12 个国家涵盖 6 个英联邦成员（英国、加拿大、澳大利亚、新西兰、印度、南非）与美国，其余为挪威、丹麦、瑞士、意大利与希腊。
 > - **学科与语言盲区** Paasi (2005, p. 781) 的国际出版空间地图表明，引文索引难以捕捉人文艺术研究的地方性与多语言性，使拉丁美洲等非英语地区在各学科中普遍代表性不足。
 

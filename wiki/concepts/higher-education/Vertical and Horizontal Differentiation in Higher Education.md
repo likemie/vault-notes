@@ -8,10 +8,10 @@ aliases:
 summary: "分析高等教育系统结构演变的一对核心组织维度：纵向分化指高校与国家体系间按声望、科研实力与资源形成的等级落差，横向分化指院校在办学使命、类型与功能上的平行多样性；全球综合大学排名在加剧纵向分层的同时，往往反过来压平横向院校多样性。"
 type: concept
 domain: "higher-education"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - higher-education
   - university-rankings
@@ -36,6 +36,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Simon Marginson]]"
+  - "[[Marijk van der Wende]]"
   - "[[Marcel Mauss]]"
 related_facts:
   - "[[Academic Ranking of World Universities]]"
@@ -90,7 +91,7 @@ updated: 2026-12-22
 > [!concept-proposition] 命题一｜全球综合大学排名在强化纵向等级分化的同时压平横向院校多样性
 > **排名竞争的双重结构效应** 剖析单一综合排行榜如何通过锁定综合研究型大学标尺，同步制造高低梯队拉大与办学类型趋同这一看似矛盾的结果。
 
-> [!claim] [[Simon Marginson|Marginson, S.]], & van der Wende, M.
+> [!claim] [[Simon Marginson|Marginson, S.]], & [[Marijk van der Wende|van der Wende, M.]]
 > **拉大高低差距与抹平类型分工并存** 现有全球排名（尤其是上海交大[[Academic Ranking of World Universities|世界大学学术排名]]与泰晤士世界大学排名）只能以综合研究型大学作为跨国比拼的默认模型，并借[[Cycle of Credit|声誉循环]]与[[Halo Effect|光环效应]]放大既有等级。其结果一方面扩大了研究型大学与非研究型院校、顶尖名校与普通科研高校以及全球高被引学者与本土学者之间的纵向鸿沟，另一方面因职业教育与教学职能缺乏对应排名而压低其社会地位，促使各类院校顺应市场声望向单一研究型大学模板靠拢，从而削弱国家高教体系原有的横向分类与多元分工[[Argument_Marginson_2007_JSIE|(Marginson & van der Wende, 2007, pp. 308, 320, 324, 326)]]。
 
 ---

@@ -7,7 +7,7 @@ title: "Argument_Pusser_Marginson_2013_JHE"
 argument_key: "Argument_Pusser_Marginson_2013_JHE"
 argument_display_title: "University rankings in critical perspective"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -32,9 +32,11 @@ tags:
   - source/journal-article
 related_concepts:
   - "[[Global Universities Rankings]]"
+  - "[[Mobilization of Bias]]"
   - "[[Research Universities]]"
   - "[[Neoliberalism]]"
   - "[[Competition State]]"
+  - "[[Rankings Effect]]"
   - "[[Scientific Productivity]]"
   - "[[Teacher Quality]]"
   - "[[New Managerialism]]"
@@ -69,6 +71,7 @@ related_persons:
   - "[[Talcott Parsons]]"
   - "[[Ellen Hazelkorn]]"
 related_facts:
+  - "[[Social Mission Score]]"
   - "[[US News and World Report]]"
   - "[[Times Higher Education World University Rankings]]"
   - "[[Academic Ranking of World Universities]]"
@@ -76,6 +79,7 @@ related_facts:
   - "[[Webometrics Ranking of World Universities]]"
   - "[[Estudio Comparativo de Universidades Mexicanas]]"
   - "[[CHE University Ranking]]"
+  - "[[Highly Cited Researchers]]"
   - "[[Land-Grant Colleges]]"
   - "[[United States Congress]]"
 related_arguments: []
@@ -105,7 +109,7 @@ updated: 2026-12-22
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **卢克斯三维权力模型**<br>[[Lukes's Three-Dimensional Model of Power]] | 将权力从公开决策冲突（第一维度）扩展至议程控制与偏见动员（第二维度），再推进至意识形态与想象边界约束（第三维度），阐释指标排斥与规范自然化。 |
-> | **福柯规训权力**<br>[[Foucault's Disciplinary Power]] | 说明现代权力借社会化将行动者塑造为自愿依主导规范行事的主体，解释排名效应如何驱动高校与国家系统自我规训并战略趋同。 |
+> | **福柯规训权力**<br>[[Foucault's Disciplinary Power]] | 说明现代权力借社会化将行动者塑造为自愿依主导规范行事的主体，解释[[Rankings Effect\|排名效应]]如何驱动高校与国家系统自我规训并战略趋同。 |
 > | **葛兰西霸权理论**<br>[[Hegemony]] | 区分国家依赖强制的机制与经由教育机构获取同意的霸权机制，阐明大学如何再生产主导社会群体的领导权。 |
 > | **学术资本主义**<br>[[Academic Capitalism]] | 依托 Slaughter and Rhoades (2004) 的分析，追踪顶尖大学、企业资本与支持资本运作的国家立法之间的实践联结。 |
 
@@ -245,7 +249,7 @@ updated: 2026-12-22
 > |---|---|---|
 > | **[[US News and World Report\|U.S. News & World Report]]**（美国大学排名） | 学术声誉／学院质量；师资声誉／资源；学生特征／选择性；学生留存与完成率；机构资源；校友支持 | 抬升四类机构：在高等教育市场逻辑中被视为具[[Competitiveness\|竞争力]]的机构（将质量与价值等同于市场位次）；科研能力集中、声誉突出且作为国家使命历史承载者的机构；借校友捐赠、机构资源与师资产出体现更强财富实力的机构；优先依据高分（多来自社会优势家庭）筛选学生，而忽视面向传统代表性不足群体拓展社会准入的机构。 |
 > | **[[Times Higher Education World University Rankings\|Times Higher Education]]**（年度最佳大学排名） | 研究声誉；人均科研引文；研究生培养产出；产业科研经费；教学声誉；总人员资源；总收入；国际教职员工占比；国际学生占比 | 抬升五类机构：教学与研究声誉兼备的历史名校；科学学科研究资源高度集中且全员科研活跃的机构（强化英美研究型大学模板，有利英语国家、西欧及东亚部分地区）；借机构收入与人员资源体现高财富的机构；以产业收入指标体现高度产业效用、契合新自由主义[[Entrepreneurial University\|创业型大学]]模板的机构；兼备全球声誉与高比例国际学生、有利于大规模商业化输出[[Study Abroad\|留学]]教育并契合创业型大学模板的机构。 |
-> | **[[Academic Ranking of World Universities\|ARWU]]**（上海交通大学高等教育研究院） | 诺贝尔奖与菲尔兹奖校友及教师人数；高被引科学家数量；顶级期刊发表；全机构上述科研产出强度 | 抬升两类机构：声誉突出的历史名校；科学学科研究资源高度集中且全员科研活跃的机构，强化英美研究型大学模板（有利于英语国家、西欧及东亚部分地区）。 |
+> | **[[Academic Ranking of World Universities\|ARWU]]**（上海交通大学高等教育研究院） | 诺贝尔奖与菲尔兹奖校友及教师人数；[[Highly Cited Researchers\|高被引科学家]]数量；顶级期刊发表；全机构上述科研产出强度 | 抬升两类机构：声誉突出的历史名校；科学学科研究资源高度集中且全员科研活跃的机构，强化英美研究型大学模板（有利于英语国家、西欧及东亚部分地区）。 |
 > | **台湾高等教育评鉴中心（HEEACT）** | 形式类似上海交大排名，完全聚焦科研，不设奖项指标；综合大量具体发表与引文产出指标；区分短期与中期测量 | 抬升两类机构：科学学科研究资源高度集中、全员科研活跃的英美研究型大学模板机构（有利于英语国家、西欧及东亚部分地区）；借短期指标显现创新就绪特征、因而特别贴合产业需求的机构。 |
 > | **[[CWTS Leiden Ranking\|Leiden Ranking]]**（莱顿大学科技研究中心） | 皇冠指标（Crown Indicator）：按学科引用率标准化的人均科学文献引文；强力指标（Brute Force Indicator）：按学科引用率标准化的科学文献总引文 | 偏好科学学科研究资源高度集中的英美模板机构（有利于英语国家、西欧及东亚部分地区）；皇冠指标奖励科研质量与全面性，对学术声誉具特殊重要性；强力指标奖励科研规模，呼应产业以及国家借高校服务产业经济利益的目标。 |
 > | **[[Webometrics Ranking of World Universities\|Webometrics]]**（机构网络存在年度排名） | 生成网页与内容页面总量；机构网站互联网流量 | 抬升四类机构：信息通信技术能力先进的机构（有利于富裕国家）；积极开展学术出版与传播因而具全球影响力的机构；持续产出广受学界关注高质量材料因而具全球影响力的机构；积极自我营销、契合新自由主义创业型大学模板的机构。 |

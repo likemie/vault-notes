@@ -12,7 +12,7 @@ title: "Argument_Cheng_2026_KeJiChuangXin"
 argument_key: "Argument_Cheng_2026_KeJiChuangXin"
 argument_display_title: "科技创新和产业创新融合：中国的发展路径与对策研究报告"
 argument_kind: "book"
-argument_related_count: 73
+argument_related_count: 74
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -98,6 +98,7 @@ related_facts:
   - "[[National Science Foundation]]"
   - "[[Sematech]]"
   - "[[Engineering Research Centers]]"
+  - "[[Highly Cited Researchers]]"
   - "[[National Natural Science Foundation of China]]"
   - "[[Advanced Technology Research Institutes]]"
   - "[[State Key Laboratories]]"
@@ -108,7 +109,7 @@ sources:
 part_of:
 status: draft
 created: 2026-06-03
-updated: 2026-12-21
+updated: 2026-12-22
 year: 2026
 doi: ""
 citation_aliases:
@@ -494,7 +495,7 @@ citation_aliases:
 > [!info] 科技供给：政策引导、人才活力与经费投入
 > 2014年习近平总书记明确北京"四个中心"城市战略定位，"科技创新中心"是其中之一。北京市构建了以国家实验室为引领的新型科技创新体系，布局建设北京量子信息科学研究院、北京脑科学与类脑研究中心、北京智源人工智能研究院等新型研发机构。全社会R&D经费投入强度自2019年以来持续保持在6%以上，稳居全国首位。2023年1～11月规模以上大中型重点企业R&D经费投入合计3501.1亿元，同比增长4.6%(pp.65–66)。
 >
-> 人才方面，2024年经济技术开发区发布"人才十条2.0政策"，建立人才梯度培育和奖励制度。2023年11月科睿唯安"全球高被引科学家"名单中，北京以411人次首次位居全球城市榜首(p.66)。
+> 人才方面，2024年经济技术开发区发布"人才十条2.0政策"，建立人才梯度培育和奖励制度。2023年11月科睿唯安"[[Highly Cited Researchers|全球高被引科学家]]"名单中，北京以411人次首次位居全球城市榜首(p.66)。
 
 > [!info] 企业主体：创新联合体与产学研融合
 > 2013年印发《关于强化企业技术创新主体地位全面提升企业创新能力的意见》，通过优化科技金融服务、落实研发费用加计扣除等政策支持企业创新。2023年日均新设科技型企业337家，独角兽企业、国家高新技术企业及专精特新"小巨人"企业数量均位居全国首位(p.67)。

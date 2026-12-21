@@ -3,7 +3,7 @@ summary: "分析全球化下各国政府掌管高教秩序与高校跨国自主�
 type: argument
 authors:
   - "[[Simon Marginson|Marginson, S.]]"
-  - "van der Wende, M."
+  - "[[Marijk van der Wende|van der Wende, M.]]"
 source_language: en
 citation: "Marginson, S., & van der Wende, M. (2007). To rank or to be ranked: The impact of global rankings in higher education. Journal of Studies in International Education, 11(3–4), 306–329. https://doi.org/10.1177/1028315307303544"
 year: 2007
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Global Universities Rankings]]"
   - "[[Research Universities]]"
   - "[[Study Abroad]]"
+  - "[[Global Public Good]]"
   - "[[Halo Effect]]"
   - "[[Reputational Survey]]"
   - "[[Vertical and Horizontal Differentiation in Higher Education]]"
@@ -48,6 +49,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Edmund Burke]]"
+  - "[[Marijk van der Wende]]"
 related_facts:
   - "[[Berlin Principles on Ranking of Higher Education Institutions]]"
   - "[[European Typology of Higher Education Institutions]]"
@@ -57,6 +59,7 @@ related_facts:
   - "[[World Bank]]"
   - "[[National Science Board]]"
   - "[[OECD]]"
+  - "[[Highly Cited Researchers]]"
   - "[[Lisbon Strategy]]"
   - "[[The Economist]]"
   - "[[Times Higher Education World University Rankings]]"
@@ -80,7 +83,7 @@ title: "Argument_Marginson_2007_JSIE"
 argument_key: "Argument_Marginson_2007_JSIE"
 argument_display_title: "To rank or to be ranked: The impact of global rankings in higher education"
 argument_kind: "journal-article"
-argument_related_count: 41
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -111,7 +114,7 @@ issuing_organization: ""
 > |----------|----------|
 > | **全球大学排名**<br>[[Global Universities Rankings]] | 揭示全球排名如何像世界超级联赛一样把多元高校压缩进单一赛道，并迅速建立公众信任。 |
 > | **综合研究型大学模型**<br>[[Research Universities]] | 点明全球排名只能拿这一类院校做跨国比拼，由此偏袒英语科学强校，把商学院、技术学院与大规模普及型国立大学排除在视野之外。 |
-> | **知识作为全球公共产品**<br>Global Public Good | 引述 Stiglitz (1999) 的公共产品理论，解释高水平科研为何高度依赖政府公费投入，以及公办为主的欧洲体系为何在同等经济实力下科研更稳健。 |
+> | **知识作为全球公共产品**<br>[[Global Public Good]] | 引述 Stiglitz (1999) 的公共产品理论，解释高水平科研为何高度依赖政府公费投入，以及公办为主的欧洲体系为何在同等经济实力下科研更稳健。 |
 > | **光环效应与文凭主义**<br>[[Halo Effect]] | 解释[[Reputational Survey\|声誉调查]]为何反复兜售老牌名校名气（如普林斯顿并无法学院却入选全美法学院前十），把校际竞争引向文凭头衔争夺。 |
 > | **[[Vertical and Horizontal Differentiation in Higher Education\|纵向与横向分化]]与多方案分类法**<br>[[Carnegie Classification of Institutions of Higher Education]] | 区分排座次的高低等级与显特色的横向分工，支撑[[European Typology of Higher Education Institutions\|欧洲多方案院校分类法]]与 2005 年美国卡内基分类修订的政策论证。 |
 
@@ -131,7 +134,7 @@ issuing_organization: ""
 > | 样本层面 | 构成 |
 > |----------|------|
 > | **排名榜单样本** | 上海交大 2005 与 2006 年全球前 20、前 100 及前 500 研究型大学数据（SJTUIHE, 2005, 2006）；泰晤士 2005 年全球前 20 及前 100 大学数据（World University Rankings, 2005）；《新闻周刊》2006 年最全球化大学排名（"The World's Most Global Universities," 2006）与德国 [[Correlated and Hierarchical Effects Model\|CHE]] 交互排名（Center for Higher Education Development, 2005）。 |
-> | **宏观经济与科研产出样本** | 世界银行 2003 年 38 个国家与地区的购买力平价（Purchasing Power Parity, PPP）国民总收入（GNI）与人口数据（World Bank, 2006；其余无前 500 强高校的国家合并为一组）；NSB 1988 与 2001 年[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）成员及主要对照国科学与工程（含医学与社科）期刊文章产出数据（NSB, 2006）；美国科技信息研究所（Institute for Scientific Information, ISI；ISI, 2006）高被引科学家（Highly Cited Researchers, HiCi）国别与院校分布。 |
+> | **宏观经济与科研产出样本** | 世界银行 2003 年 38 个国家与地区的购买力平价（Purchasing Power Parity, PPP）国民总收入（GNI）与人口数据（World Bank, 2006；其余无前 500 强高校的国家合并为一组）；NSB 1988 与 2001 年[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）成员及主要对照国科学与工程（含医学与社科）期刊文章产出数据（NSB, 2006）；美国科技信息研究所（Institute for Scientific Information, ISI；ISI, 2006）[[Highly Cited Researchers\|高被引科学家]]（Highly Cited Researchers, HiCi）国别与院校分布。 |
 > | **政策与制度文本** | 欧洲委员会报告（European Commission, 2003）、[[Lisbon Strategy\|里斯本战略]]、2006 年 5 月《柏林原则》（UNESCO/IHEP, 2006）、van Vught et al. (2005) 欧洲院校分类报告及 2005 年美国卡内基分类修订资料（Sapp & McCormick, 2006）。 |
 
 ---
@@ -206,7 +209,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 交大排名只算科研硬指标，明显偏袒美英科学强校
 
 > [!critique-method] 上海交大排名的四大偏见
-> - **英语霸权与美式引文圈子** 交大总分的 60% 押在自然、社会与人文学科的发文和引文上（权威期刊引文 20%、*Nature* 与 *Science* 发文 20%、汤森 ISI 高被引科学家 HiCi 数量 20%）。HiCi 挑的是各学科被引前 250–300 名学者，几乎全在自然科学领域。英语是国际学术通用语，加上美国学者习惯互相引用（Altbach, 2006），非英语研究成果既难发表又少被引。2006 年 HiCi 分布极度向美倾斜（ISI, 2006）：美国 3,614 人，德国 224 人，日本 221 人，加拿大 162 人，法国 138 人，澳大利亚 101 人，瑞士 94 人，瑞典 55 人，中国 20 人，印度尼西亚为 0；单哈佛及附属机构就有 168 人（超过法国或加拿大全国），斯坦福 132 人（超过瑞士全国），伯克利 82 人，麻省理工 74 人，剑桥 42 人。
+> - **英语霸权与美式引文圈子** 交大总分的 60% 押在自然、社会与人文学科的发文和引文上（权威期刊引文 20%、*Nature* 与 *Science* 发文 20%、汤森 ISI [[Highly Cited Researchers|高被引科学家]] HiCi 数量 20%）。HiCi 挑的是各学科被引前 250–300 名学者，几乎全在自然科学领域。英语是国际学术通用语，加上美国学者习惯互相引用（Altbach, 2006），非英语研究成果既难发表又少被引。2006 年 HiCi 分布极度向美倾斜（ISI, 2006）：美国 3,614 人，德国 224 人，日本 221 人，加拿大 162 人，法国 138 人，澳大利亚 101 人，瑞士 94 人，瑞典 55 人，中国 20 人，印度尼西亚为 0；单哈佛及附属机构就有 168 人（超过法国或加拿大全国），斯坦福 132 人（超过瑞士全国），伯克利 82 人，麻省理工 74 人，剑桥 42 人。
 > - **引文滞后与出版商利益嫌疑** 引文数据取自 20 世纪 90 年代后半期，衡量的是过去的积累，反映不了当下的科研潜能（尽管当下潜能确实难测）；此外，汤森集团自己既出期刊又管 [[Import Substitution Industrialisation|ISI]] 收录门槛，外界质疑其可能优待自家期刊，只是这一点难以直接核实。
 > - **诺奖与菲尔兹奖把发展中国家挡在门外** 诺奖与数学菲尔兹奖占 30%（校友 10%、在职人员 20%）。奖项靠提名角逐，时常被质疑掺杂政治博弈而非纯凭学术功绩。Bloom (2005, p. 35) 统计显示，截至 2003 年 1 月颁出的 736 项诺奖中，91.0%（670 项）落入世界银行界定的高收入国家（美国占大头），俄苏及东欧占 3.8%，新兴与发展中国家仅 5.2%；发展中国家最有望拿奖的文学奖（10.1%）与和平奖（19.8%）偏偏被交大剔除，而 9 位出身发展中国家的自然科学（化、物、生理或医学）诺奖得主中，有 6 人当时在欧美大学任职（美国 4 人、英欧 2 人）。
 > - **主动回避教学比较却被当作全能榜单** 交大排名编者坦言（Liu & Cheng, 2005, p. 133），各国高校千差万别，跨国比较教学质量既缺可比数据又在技术上行不通；交大团队刻意避开主观打分和高校自报数据，并通过广泛征询意见让年度统计越来越稳健。可惜公众和政策界依然习惯把它当成大学综合实力总榜来读。
@@ -403,7 +406,7 @@ issuing_organization: ""
 > - **[[International Rankings Expert Group|国际排名专家组]]（International Rankings Expert Group, IREG）与《柏林原则》** 2004 年由[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）欧洲高等教育中心（布加勒斯特）与美国高等教育政策研究所（Institute for Higher Education Policy, IHEP；华盛顿）共同发起，联合德国 CHE 于 2006 年 5 月发布《高等教育机构排名柏林原则》（UNESCO/IHEP, 2006），从**排名目的**、**指标设计与加权**、**数据采集处理**、**结果发布**四块立下规矩，督促编榜机构对自身质量负责。
 
 > [!principles] 理想排名的五项基本原则（van der Wende, 2006）
-> 1. **分项评估不打总分** 放弃失真的全校综合名次，把科研、教学、具体学科、办学地点和专项服务拆开来看。
+> 1. **分项评估不打总分** [[Marijk van der Wende|玛丽克·范德文德]]指出应放弃失真的全校综合名次，把科研、教学、具体学科、办学地点和专项服务拆开来看。
 > 2. **硬数据与同行评议透明平衡** 公开呈现客观绩效事实，并与同行评议的口碑看法保持清晰平衡。
 > 3. **照顾多方用户需求** 产出对不同群体都有用的信息，确保数据跨国可查、可比。
 > 4. **由用户自己定制排序** 好大学的标准因人而异，应让用户（尤其是学生）按自己看重的条件交互筛选和排序。

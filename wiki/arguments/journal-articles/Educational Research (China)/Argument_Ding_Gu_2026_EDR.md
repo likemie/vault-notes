@@ -36,6 +36,7 @@ related_concepts:
   - "[[Necessary and Sufficient Conditions]]"
   - "[[International Education]]"
   - "[[Critical Junctures]]"
+  - "[[Global Public Good]]"
   - "[[Instrumental Rationality]]"
   - "[[Study Abroad]]"
   - "[[Technology Transfer]]"
@@ -74,6 +75,7 @@ related_facts:
   - "[[Quacquarelli Symonds]]"
   - "[[Times Higher Education World University Rankings]]"
   - "[[Academic Ranking of World Universities]]"
+  - "[[Highly Cited Researchers]]"
   - "[[Dimensions]]"
   - "[[EU]]"
   - "[[Scopus]]"
@@ -94,14 +96,14 @@ sources:
 part_of:
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-22
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Ding_Gu_2026_EDR"
 argument_key: "Argument_Ding_Gu_2026_EDR"
 argument_display_title: "以国际影响力为核心的世界重要教育中心评价：理论框架与指标设计"
 argument_kind: "journal-article"
-argument_related_count: 63
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -248,7 +250,7 @@ issuing_organization: ""
 > - **核心表征层（结果性变量）**
 >   回答这种影响力通过何种事实呈现，聚焦可直接观测的跨境要素流动、知识模式扩散与国际规则共制实绩。
 > - **战略延伸层（效应性变量）**
->   回答这种影响力如何进一步服务于国家战略，捕捉教育影响向本土科技创新、高端人才留用、跨国合作网络及全球公共产品供给的外溢效应，使框架在保持内部严谨的同时具备向外延展的政策相关性。
+>   回答这种影响力如何进一步服务于国家战略，捕捉教育影响向本土科技创新、高端人才留用、跨国合作网络及[[Global Public Good|全球公共产品]]供给的外溢效应，使框架在保持内部严谨的同时具备向外延展的政策相关性。
 
 > [!figure]- 图1：以国际影响力为核心的三维递进、三层嵌套[[Analytic Framework|理论分析框架]]
 > ![](https://img.mylikemie.icu/sources/Ding_Gu_2026_EDR/figures/Ding_Gu_2026_EDR_Fig1_Three_Dimensional_Three_Tier_Framework.jpg)
@@ -303,7 +305,7 @@ issuing_organization: ""
 > | **顶尖教育平台支撑力** | 世界顶尖高校加权规模 | [[Quacquarelli Symonds\|夸夸雷利·西蒙兹]]（Quacquarelli Symonds, QS）世界大学排名、[[Times Higher Education World University Rankings\|泰晤士世界大学排名]]、软科[[Academic Ranking of World Universities\|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）等及细分指标得分 | 基于高校在顶尖区间的分布，根据排名位置赋予递减权重后进行加权求和 |
 > | **顶尖教育平台支撑力** | 世界顶尖学科加权规模 | QS 世界大学学科排名、软科世界一流学科排名（Global Ranking of Academic Subjects, GRAS）、基本科学指标数据库（Essential Science Indicators, ESI）学科排名 | 统计各国进入顶尖区间的学科数量，对排名更靠前的学科赋予更高权重进行求和 |
 > | **国际高端要素汇聚度** | 国际学生占有规模与来源国多样性 | UNESCO 统计研究所、OECD《教育概览》、国际教育协会（Institute of International Education, IIE）《门户开放：国际教育交流报告》 | 规模：国际学生数除以全球国际学生总数，可按攻读学位层级加权；多样性：香农熵测算 |
-> | **国际高端要素汇聚度** | 国际顶尖学者占有规模与来源国多样性 | 科睿唯安高被引科学家（Highly Cited Researchers, HCR）、斯坦福大学全球前 2% 顶尖科学家、OpenAlex 作者或作品数据库、各国科学院外籍院士名单 | 规模：该国顶尖学者数除以全球顶尖学者总数；多样性：香农熵测算 |
+> | **国际高端要素汇聚度** | 国际顶尖学者占有规模与来源国多样性 | 科睿唯安[[Highly Cited Researchers\|高被引科学家]]（Highly Cited Researchers, HCR）、斯坦福大学全球前 2% 顶尖科学家、OpenAlex 作者或作品数据库、各国科学院外籍院士名单 | 规模：该国顶尖学者数除以全球顶尖学者总数；多样性：香农熵测算 |
 > | **国际高端要素汇聚度** | 境外教育投资流入规模 | UNCTAD、各国央行或统计局、国际金融数据库、OECD 外国直接投资（Foreign Direct Investment, FDI）数据库 | 教育领域的境外直接投资流入额 |
 > | **国际高端要素汇聚度** | 国际科研合作项目流入金额 | [[Dimensions]] 科研资助数据库、Web of Science 基金资助索引数据库 | 获得境外政府、国际组织及跨国企业科研资助总额 |
 > | **国际要素在地转化度** | 国际毕业生留用率 | OECD 国际移民数据库、[[EU\|欧盟]]劳动力调查（European Union Labour Force Survey, EU-LFS）、各国工作移民数据库、各国官方毕业生调查 | 毕业后 5 年内仍在留学国就业的国际生比例 |

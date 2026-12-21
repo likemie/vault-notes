@@ -14,10 +14,10 @@ subtype: program
 region: "global"
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 47
-fact_related_level: 4
-fact_related_stars: "💎⭐"
-fact_related_color: "#ede9fe"
+fact_related_count: 52
+fact_related_level: 5
+fact_related_stars: "💎⭐⭐"
+fact_related_color: "#fecdd3"
 period: "1964–至今"
 initiator_organization: "Institute for Scientific Information (ISI) / Clarivate"
 official_website: "https://www.webofscience.com"
@@ -39,12 +39,14 @@ related_concepts:
   - "[[Knowledge Hotspots]]"
   - "[[Paradigm]]"
   - "[[Reliability]]"
+  - "[[Horizontal Coordination]]"
   - "[[Citation Aging]]"
   - "[[Citation Distribution]]"
   - "[[Heterogeneity]]"
   - "[[Creativity]]"
   - "[[Ultimate Impact]]"
   - "[[Streetlight Effect]]"
+  - "[[Regionness]]"
   - "[[Open-Mindedness]]"
   - "[[Data Infrastructure]]"
   - "[[Alienation]]"
@@ -73,6 +75,8 @@ related_facts:
   - "[[Scopus]]"
   - "[[National Science Foundation]]"
   - "[[National Institutes of Health]]"
+  - "[[Highly Cited Researchers]]"
+  - "[[Academic Ranking of World Universities]]"
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit01]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
@@ -82,10 +86,11 @@ related_arguments:
   - "[[Argument_Lin_2023_SciData]]"
   - "[[Argument_Hao_2026_Nature]]"
   - "[[Argument_Liu_2023_NHB]]"
+  - "[[Argument_Jöns_Hoyler_2013_Geoforum]]"
 confidence: high
 status: active
 created: "2026-11-01"
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -94,7 +99,7 @@ updated: 2026-12-21
 > 科学网（Web of Science，WoS，早期包含科学引文索引 Science Citation Index, SCI）是由[[Eugene Garfield|尤金·加菲尔德]]（Eugene Garfield）于 1964 年创立、现由科睿唯安（Clarivate）维护运营的全球大型权威跨学科[[Document|文献]]引文数据库。该数据库摆脱了传统学科分类主题词检索的局限，通过形式化记录文献间的参考文献引用链接，开创性构建了全球科学文献的网状关联图谱。作为收录跨越百年、覆盖数千万篇科技论著与数亿条引文关系的工业级数据平台，WoS 是现代[[Bibliometric Analysis|科学计量学]]、科学学（[[Metascience|Science of Science]]）以及科技政策绩效评估的基础设施基石。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 8–9)]]; [[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 162–163)]]
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 尤金·加菲尔德于 1955 年发表初步构想，1960 年创办科学信息研究所（Institute for Scientific Information, ISI），1964 年正式出版首版《科学引文索引》（SCI）；1997 年整合成 Web of Science 平台并互联网化上线，常态化持续运营至今。
+> - **立项时间 / 周期** 尤金·加菲尔德于 1955 年发表初步构想，1960 年创办科学信息研究所（Institute for Scientific Information, [[Import Substitution Industrialisation|ISI]]），1964 年正式出版首版《科学引文索引》（SCI）；1997 年整合成 Web of Science 平台并互联网化上线，常态化持续运营至今。
 > - **发起方与资助机制** 由科学信息研究所创立，历经汤森科技与汤森路透商业并购，现由科睿唯安（Clarivate Analytics）通过机构订阅与商业学术数据库授权模式运营。
 > - **覆盖范围与对象** 收录超过 21,000 种同行评议高影响力学术期刊，数据回溯至 1900 年，涵盖逾 8,000 万篇记录与超 17 亿条引文连线，提供长达百年的文献全景时序。
 > - **核心问题导向** 攻克传统分类表滞后于科学前沿发展、学科孤岛阻隔知识检索的困境；伴随 1970 年代[[Journal Impact Factor|期刊影响因子]]（JIF）设立，扩展为全球高校科研绩效评价与资助分配的规制工具。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 8–9)]]
@@ -138,7 +143,7 @@ updated: 2026-12-21
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 制定严格的期刊入库评估标准与统一的文献元数据编目规范，定期发布期刊引证报告（JCR）指导全球图书情报采购。
-> - **横向跨部门协同** 与全球数千家学术出版商建立直连数据管道，打通出版物元数据与引文关系录入流。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 与全球数千家学术出版商建立直连数据管道，打通出版物元数据与引文关系录入流。
 > - **动态反馈与调整** 针对引文操纵、自引循环与出版伦理违规行为，建立期刊警告（Suppression）与剔除机制以维护索引权威性。
 
 ---
@@ -175,7 +180,7 @@ updated: 2026-12-21
 > > [!axis] 商业数据壁垒与语种盲区 vs 全球多源学术数据生态
 > > 科学学与计量学者审视以 WoS 为代表的专有商业引文库在实证研究与全球学术评价中构成的结构性偏差。
 > >
-> > - **语种偏差与商业壁垒批判** 数据库过度偏向成熟易发议题而产生[[Streetlight Effect|街灯效应]]；且超过 90% 收录文献为英语出版物，对区域性母语学术期刊与非西方科学贡献存在显著覆盖盲区；加之昂贵的订阅授权费用，加剧了全球学术机构之间的数据获取不平等。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 341–350)]]
+> > - **语种偏差与商业壁垒批判** 数据库过度偏向成熟易发议题而产生[[Streetlight Effect|街灯效应]]；且超过 90% 收录文献为英语出版物，对[[Regionness|区域性]]母语学术期刊与非西方科学贡献存在显著覆盖盲区；加之昂贵的订阅授权费用，加剧了全球学术机构之间的数据获取不平等。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 341–350)]]
 > > - **多源[[Record Linkage|实体对齐]]与开放基准构建** 学界主张突破单一商业库依赖，将 WoS 与 [[Scopus]]、OpenAlex 以及公共资助库（如 [[National Science Foundation|NSF]]/[[National Institutes of Health|NIH]]）通过学者[[Author Name Disambiguation|姓名消歧]]与实体链接进行交叉整合，以构建兼顾权威性与[[Open-Mindedness|开放性]]的全景科学学[[Data Infrastructure|数据基础设施]]。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 341–350)]]; [[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
 
 > [!lessons] 经验教训与启示
@@ -199,6 +204,7 @@ updated: 2026-12-21
 > | [[Citation Aging]] | Concept | 依托 WoS 长周期参考文献时序测定的文献注意力衰减与数字逆转规律。 |
 > | [[Microsoft Academic Graph]] | Fact (Program) | 全球大型开放学术知识图谱，与 WoS 形成商业与开源互补竞合格局。 |
 > | [[SciSciNet]] | Fact (Program) | 科学学开放数据湖，采用 WoS 顶刊数据作为引文测量外部黄金检验基准。 |
+> | [[Highly Cited Researchers]] | Fact (Program) | 依托 WoS 引文数据遴选的全球高被引学者名录，并作为 [[Academic Ranking of World Universities\|ARWU]] 核心科研指标使用。 |
 
 ---
 

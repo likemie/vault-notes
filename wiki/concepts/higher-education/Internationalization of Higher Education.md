@@ -6,9 +6,9 @@ aliases:
 summary: "高等教育系统在办学宗旨、教学、科研与治理中整合跨国维度的制度化过程，经历从二战后发展主义、新自由主义市场化到大国再国家化安全规训、外向型多边地缘网络重塑与第三代跨境教育枢纽集聚的历史演进。"
 type: concept
 domain: "higher-education"
-related_count: 68
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - internationalization
@@ -54,6 +54,7 @@ related_concepts:
   - "[[World-Class University]]"
   - "[[Regional Innovation System]]"
   - "[[Multi-University]]"
+  - "[[Global Public Good]]"
   - "[[Academic Freedom]]"
   - "[[Cosmopolitanism]]"
   - "[[Paradigm]]"
@@ -62,6 +63,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Scientific Mobility]]"
   - "[[Theoretical Perspective]]"
+  - "[[Proxy Indicator]]"
 related_theories:
   - "[[Governmentality]]"
   - "[[Developmental State]]"
@@ -94,7 +96,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-10'
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -229,7 +231,7 @@ updated: 2026-12-21
 
 > [!tension|notitle] 核心张力
 > - **市场价值导向（商业出口逻辑）** 将高等教育作为赚取外汇储备、弥补公共财政赤字与积累机构声誉的出口产业，追求国际生招募规模最大化。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 96–98)]]
-> - **公共产品导向（社会正义逻辑）** 坚持高等教育作为全球公共产品的非商品属性，警惕市场逻辑侵蚀教育的育人初衷与跨文化互信，呼吁回归对称性与互惠性合作。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 97, 101–102)]]
+> - **公共产品导向（社会正义逻辑）** 坚持高等教育作为[[Global Public Good|全球公共产品]]的非商品属性，警惕市场逻辑侵蚀教育的育人初衷与跨文化互信，呼吁回归对称性与互惠性合作。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 97, 101–102)]]
 
 > [!critique|notitle] 外部批评
 > - **新自由主义商业模式的高脆弱性** 过度依赖国际学生学费的西方大学在面对[[Geopolitics|地缘政治]]冲突或公共卫生危机时，面临资金链断裂与制度性生存危机。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 100–102)]]
@@ -276,4 +278,4 @@ updated: 2026-12-21
 > - [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024)]] — 探讨中国[[Outward-Oriented Internationalization|外向型高等教育国际化]]中多边大学联盟的设立逻辑，揭示[[Knowledge Diplomacy|知识外交]]与[[Knowledge Power|知识权力]]的双轨实践与天下网络中心性机制。
 > - [[Argument_Liu_2025_IndHE|Liu et al. (2025)]] — 实证检验三所中国高校参与[[Belt and Road Initiative|一带一路]]的产学研合作项目，揭示政产学四方协同如何突破新自由主义竞争逻辑，实现外向型国际化与受援国能力建设的共生。
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022)]] — 结合东南亚教育外交实践，系统解构中国高等教育国际化服务国家大战略的三大实践支柱（分校、留学生、孔院）与地缘转化边界（pp. 79–86）。
-> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 拆解 2009 年 THE-QS 国际化指标与 OECD (2009) 流动数据，揭示澳大利亚、新加坡、香港、新西兰借吸引国际师生争取核心区地位的策略及流动性代理指标的局限。
+> - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 拆解 2009 年 THE-QS 国际化指标与 OECD (2009) 流动数据，揭示澳大利亚、新加坡、香港、新西兰借吸引国际师生争取核心区地位的策略及流动性[[Proxy Indicator|代理指标]]的局限。

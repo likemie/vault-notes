@@ -14,7 +14,7 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 71
+fact_related_count: 72
 fact_related_level: 7
 fact_related_stars: "💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Wicked Problem]]"
   - "[[Mission-Oriented Innovation Policy]]"
   - "[[Technological Catch-up]]"
+  - "[[Global Public Good]]"
   - "[[Third Mission]]"
   - "[[Market Shaping and Creating]]"
   - "[[Lifelong Learning]]"
@@ -61,12 +62,12 @@ related_concepts:
   - "[[Global Education Governing Complex]]"
   - "[[Governing by Numbers]]"
   - "[[Epistemology]]"
-  - "[[Output-Oriented Governance]]"
   - "[[Policy Ambassador]]"
+  - "[[Output-Oriented Governance]]"
 related_theories:
+  - "[[Governing at a Distance]]"
   - "[[Three Generations of Mission-Oriented Policy]]"
   - "[[ROAR Framework]]"
-  - "[[Governing at a Distance]]"
   - "[[World Society Theory]]"
 related_methods:
   - "[[Peer Debriefing]]"
@@ -107,7 +108,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-11
-updated: 2026-12-12
+updated: 2026-12-22
 ---
 
 ---
@@ -121,7 +122,7 @@ updated: 2026-12-12
 ---
 
 > [!claim] 政策核心
-> 联合国可持续发展目标（Sustainable Development Goals, SDGs）共设定 17 项宏观目标与 169 项具体指标；在跨国基础教育领域，它通过海量国际基准与指标问责构建起规制全球南方的量化治理体制，同时也为南方本土治理经验提供了上升为全球公共产品的多边制度窗口；在高等教育领域，它驱动大学将科研与教学重新锚定于世界社会影响，确立超越传统职能的新型[[Third Mission|第三使命]]；在科技产业政策领域，它标志着第三代使命导向政策的确立，为国家打破狭隘行业补贴、实施跨部门[[Market Shaping and Creating|市场塑造]]以及由被动测量走向主动引领提供了方向性指引。[[Argument_Zapp_2022_Springer|(Zapp, 2022, pp. 150–154)]]; [[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–792)]]; [[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 187)]]
+> 联合国可持续发展目标（Sustainable Development Goals, SDGs）共设定 17 项宏观目标与 169 项具体指标；在跨国基础教育领域，它通过海量国际基准与指标问责构建起规制全球南方的量化治理体制，同时也为南方本土治理经验提供了上升为[[Global Public Good|全球公共产品]]的多边制度窗口；在高等教育领域，它驱动大学将科研与教学重新锚定于世界社会影响，确立超越传统职能的新型[[Third Mission|第三使命]]；在科技产业政策领域，它标志着第三代使命导向政策的确立，为国家打破狭隘行业补贴、实施跨部门[[Market Shaping and Creating|市场塑造]]以及由被动测量走向主动引领提供了方向性指引。[[Argument_Zapp_2022_Springer|(Zapp, 2022, pp. 150–154)]]; [[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–792)]]; [[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 187)]]
 
 > [!policy-design] 政策设计与工具组合
 > - **政策目标** 致力于到 2030 年消除贫困、保护地球生态并确保全民享有和平与繁荣；教育子目标（SDG 4）旨在“确保包容和公平的优质教育，促进全民享有[[Lifelong Learning|终身学习]]机会”；创新与生态子目标驱动经济与社会技术系统的全面绿色包容转型。

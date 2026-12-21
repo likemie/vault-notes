@@ -22,6 +22,7 @@ related_concepts:
   - "[[Important World Education Center]]"
   - "[[Knowledge Legitimacy]]"
   - "[[Knowledge Production]]"
+  - "[[Global Public Good]]"
   - "[[International Education]]"
   - "[[International Education Hubs]]"
   - "[[Innovation Hub]]"
@@ -88,14 +89,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Pang_2026_EDR"
 argument_key: "Argument_Pang_2026_EDR"
 argument_display_title: "文明演进视角下世界重要教育中心的当代重构与中国路径"
 argument_kind: "journal-article"
-argument_related_count: 58
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -112,7 +113,7 @@ issuing_organization: ""
 > 在世界历史演进与当代全球变局的双重视野下，不同文明中的教育高地如何生成并与文明形态变迁形成共构关系？在全球力量再平衡、数字技术发展与全球南方兴起背景下，当代[[Important World Education Center|世界重要教育中心]]呈现出怎样的结构性重构趋势？中国如何立足中华文明传统、社会主义制度优势与超大规模教育体系，构建具有全球影响力、制度供给力与辐射力的世界重要教育中心？
 
 > [!claim] 核心主张
-> [[Important World Education Center|世界重要教育中心]]的兴替与当代重构取决于[[Knowledge Legitimacy|知识合法性]]、制度承载与网络扩散三类要素的协同作用：文明母系统提供知识传统、价值秩序、制度资源与交往网络，教育子系统则借助[[Knowledge Production|知识生产]]、组织创新与人才培养反向塑造文明演进。当前全球教育中心呈现[[Knowledge Production|知识生产]]多元化、组织形态复合化与影响机制规则化三大趋势；中国建设世界重要教育中心，需以“两个结合”统一认知合法性与价值正当性，以全学段贯通、分类发展与数字治理增强可持续制度承载能力，并以标准共建、资历互认、数字平台与多边合作机制构建制度网络，提升全球教育治理参与及教育公共产品供给能力。
+> [[Important World Education Center|世界重要教育中心]]的兴替与当代重构取决于[[Knowledge Legitimacy|知识合法性]]、制度承载与网络扩散三类要素的协同作用：文明母系统提供知识传统、价值秩序、制度资源与交往网络，教育子系统则借助[[Knowledge Production|知识生产]]、组织创新与人才培养反向塑造文明演进。当前全球教育中心呈现[[Knowledge Production|知识生产]]多元化、组织形态复合化与影响机制规则化三大趋势；中国建设世界重要教育中心，需以“两个结合”统一认知合法性与价值正当性，以全学段贯通、分类发展与数字治理增强可持续制度承载能力，并以标准共建、资历互认、数字平台与多边合作机制构建制度网络，提升全球教育治理参与及[[Global Public Good|教育公共产品]]供给能力。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 古典文明至20世纪的全球教育高地演进史、21世纪全球研发与[[International Education|国际教育]]流动数据、全球南方本土知识重建实践，以及中国建设世界重要教育中心的顶层战略部署。

@@ -9,7 +9,7 @@ aliases:
 summary: "对高等教育机构进行比较性评估和排序的量化工具系统，已成为驱动大学竞争、政策调整和全球高教分层的重要基础设施。"
 type: concept
 domain: "higher-education"
-related_count: 96
+related_count: 99
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -61,6 +61,7 @@ related_concepts:
   - "[[Carnegie Classification of Institutions of Higher Education]]"
   - "[[Neoliberalism]]"
   - "[[Theoretical Perspective]]"
+  - "[[Mobilization of Bias]]"
   - "[[Competition State]]"
   - "[[Science and Technology Studies]]"
   - "[[Technology Transfer]]"
@@ -88,10 +89,12 @@ related_persons:
   - "[[Bob Lingard]]"
 related_facts:
   - "[[Scopus]]"
+  - "[[Highly Cited Researchers]]"
   - "[[Academic Ranking of World Universities]]"
   - "[[EU]]"
   - "[[Erasmus Programme]]"
   - "[[Berlin Principles on Ranking of Higher Education Institutions]]"
+  - "[[Social Mission Score]]"
   - "[[Estudio Comparativo de Universidades Mexicanas]]"
   - "[[US News and World Report]]"
   - "[[Quacquarelli Symonds]]"
@@ -184,7 +187,7 @@ updated: 2026-12-22
 > 尽管遭遇各界口诛笔伐，全球排名在政策与大学实践中的主导地位不仅未被削弱，反而持续深化。新制度主义揭示出这一现象的深层结构必然性（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, pp. 137–139]]）：
 > - **高等教育文化[[Champ|场域]]的声望饥渴** 高等教育不生产标准化物理商品，其产品具有高度默会性与不确定性，导致声望之于高等教育组织如同利润之于商业企业，成为生死攸关的合法性命脉（Gonzales & Núñez, 2014）。
 > - **现代组织的理性化自恋** 大学作为理性化行动主体，不可逆转地卷入被跨国比较的制度漩涡中，必须向外部世界展示可转移的最佳实践范本（Ramirez, 2013）。
-> - **内部微观治理的货币化嵌入** 引文计量指标、高被引科学家与顶级课题资助等排名要素已全面深度内嵌于高校内部的职称晋升、绩效考核与学院资源再分配中，重构了微观[[Knowledge Production|知识生产]]逻辑。
+> - **内部微观治理的货币化嵌入** 引文计量指标、[[Highly Cited Researchers|高被引科学家]]与顶级课题资助等排名要素已全面深度内嵌于高校内部的职称晋升、绩效考核与学院资源再分配中，重构了微观[[Knowledge Production|知识生产]]逻辑。
 > - **对第三方硬数据的绝对依赖** 排名机构采用全球商用引文索引数据库与[[Automaticity|自动化]]爬虫技术，使大学丧失了通过退出榜单抵制排名的技术可能性。
 
 ---
@@ -242,7 +245,7 @@ updated: 2026-12-22
 > **批判性权力[[Theoretical Perspective|理论视角]]** 借助[[Lukes's Three-Dimensional Model of Power|卢克斯三维权力模型]]与[[Foucault's Disciplinary Power|福柯规训权力]]，剖析主流大学排名如何通过指标趋同与自我规训推动全球高等教育向英美研究型大学模板靠拢。
 
 > [!claim] [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]]
-> **偏见动员、规训效应与反霸权替代空间** 尽管各国社会语境和国家建构目标差异显著，八大代表性排名系统的指标仍高度聚焦学术声誉、机构财富、科研产出与精英生源，系统性排斥弱势群体准入、可负担性与社会正义等公共使命。这种跨国趋同构成持续的“偏见动员”与规训实践，促使美国以外的高校自愿按英美研究型大学模板调整战略，服务于[[Neoliberalism|新自由主义]]重构与[[Competition State|竞争国家]]议程。然而美国医学院“社会使命评分”与墨西哥[[Estudio Comparativo de Universidades Mexicanas|ECUM]]无排名评估证明，基于反霸权规范的替代性评价方案具备现实可行性。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 553–563)]]
+> **[[Mobilization of Bias|偏见动员]]、规训效应与反霸权替代空间** 尽管各国社会语境和国家建构目标差异显著，八大代表性排名系统的指标仍高度聚焦学术声誉、机构财富、科研产出与精英生源，系统性排斥弱势群体准入、可负担性与社会正义等公共使命。这种跨国趋同构成持续的“偏见动员”与规训实践，促使美国以外的高校自愿按英美研究型大学模板调整战略，服务于[[Neoliberalism|新自由主义]]重构与[[Competition State|竞争国家]]议程。然而美国医学院“[[Social Mission Score|社会使命评分]]”与墨西哥[[Estudio Comparativo de Universidades Mexicanas|ECUM]]无排名评估证明，基于反霸权规范的替代性评价方案具备现实可行性。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 553–563)]]
 
 ---
 

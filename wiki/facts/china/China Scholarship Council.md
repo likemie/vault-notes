@@ -11,9 +11,9 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 22
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: "教育部直属公派出国与来华留学基金管理机构"
 headquarters: "中国北京"
@@ -29,13 +29,17 @@ related_concepts:
   - "[[Study Abroad]]"
   - "[[Knowledge Diplomacy]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[Top-Notch Innovative Talent]]"
   - "[[Early-Career Researchers]]"
   - "[[Research Universities]]"
+  - "[[Area Studies]]"
   - "[[Scientific Mobility]]"
   - "[[Technology Transfer]]"
   - "[[Geopolitics]]"
   - "[[Philosophical Aesthetics]]"
   - "[[South-South Cooperation]]"
+  - "[[Education Internationalization]]"
+  - "[[Global Public Good]]"
   - "[[Engineering Education]]"
   - "[[Education Going Global]]"
 related_theories: []
@@ -53,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-14
+updated: 2026-12-22
 ---
 
 ---
@@ -65,7 +69,7 @@ updated: 2026-11-14
 > - **成立时间 / 创设背景** 1996 年经中国国务院批准正式成立，标志着国家公派出国留学工作由传统的行政审批模式转向现代化的法制化、契约化与基金化管理轨道。
 > - **总部地点 / 业务辐射** 总部设于中国北京，资助网络覆盖全球 180 多个国家和地区，与国际数百所知名高校、科研机构及多边组织建立了稳定的联合资助协议。
 > - **法人属性与经费基础** 隶属于中华人民共和国教育部的副司局级事业单位，业务经费主要来源于中央财政专项转移支付的公派留学经费与中国政府奖学金专项，并依法承接企业委培专款与中外合作配比资金。
-> - **核心宗旨与法定职责** 秉持“支持留学、鼓励回国、来去自由、发挥作用”的工作方针，依法运营管理各类公派出国留学项目与来华留学奖学金项目，服务国家拔尖创新人才自主培养与大国外交大局。
+> - **核心宗旨与法定职责** 秉持“支持留学、鼓励回国、来去自由、发挥作用”的工作方针，依法运营管理各类公派出国留学项目与来华留学奖学金项目，服务国家[[Top-Notch Innovative Talent|拔尖创新人才]]自主培养与大国外交大局。
 
 ---
 
@@ -112,7 +116,7 @@ updated: 2026-11-14
 > - **国家建设高水平大学公派研究生项目** 重点资助中国高水平[[Research Universities|研究型大学]]选派优秀博士生赴全球顶尖名校开展联合培养或全额攻读博士学位。
 > - **“丝绸之路”中国政府奖学金专项** 面向共建国家青年提供涵盖本科与研究生层次的定向资助，优先支持交通、水利、能源等支柱工程领域。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 683–684)]]
 > - **涉外重大工程校企协同委培管理** 承接行业企业定向委托，如在中塔天然气管道项目中以官方全额奖学金配套企业资助，在老挝电力项目中受托全额管理 2100 万元专项培养资金。[[Argument_Liu_2025_IndHE|(Liu et al., 2025, p. 191)]]
-> - **国际组织实习与区域国别研究项目** 定向资助国别区域研究急需人才及中国高校青年赴[[UNESCO|联合国教科文组织]]等全球治理平台开展实习任职。
+> - **国际组织实习与区域国别研究项目** 定向资助国别[[Area Studies|区域研究]]急需人才及中国高校青年赴[[UNESCO|联合国教科文组织]]等全球治理平台开展实习任职。
 
 > [!citation-card] 国家留学基金管理委员会工作宗旨与职责
 > 依据国家法律、法规和有关方针政策，管理、使用国家留学基金，负责国家公派留学人员的选拔、派出和管理，推进中国与世界各国的教育、科技交流与国际合作，为现代化建设提供人才支撑。
@@ -155,7 +159,7 @@ updated: 2026-11-14
 > [!citation-card] 代表性反思与制度检视
 > 中国[[Internationalization of Higher Education|高等教育国际化]]在推进‘[[Belt and Road Initiative|一带一路]]’教育合作中高度依赖政府奖学金作为政策工具，这种依附于国家财政支持与重大工程建设的模式，在外部地缘环境变动与宏观经济波动时需要进一步提升制度韧性与自主吸引力。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 692–694)]]
 >
-> *Chinese higher education internationalization relies heavily on government scholarships as a policy lever in advancing Belt and Road education cooperation; this model, tethered to state funding and infrastructure projects, faces challenges of institutional resilience and self-sustaining attraction amid geopolitical shifts.*
+> *Chinese higher [[Education Internationalization|education internationalization]] relies heavily on government scholarships as a policy lever in advancing Belt and Road education cooperation; this model, tethered to state funding and infrastructure projects, faces challenges of institutional resilience and self-sustaining attraction amid geopolitical shifts.*
 
 ---
 
@@ -165,7 +169,7 @@ updated: 2026-11-14
 > |:-----|:-----|:-----|
 > | [[Knowledge Diplomacy]] | Concept | 国家留学基金委奖学金与公派体系在学术研究中被识别为支撑知识外交的核心政策工具。 |
 > | [[Internationalization of Higher Education]] | Concept | 基金委统筹的出国留学与来华留学构成中国高等教育国际化的制度支柱。 |
-> | [[South-South Cooperation]] | Concept | 面向共建国家的人才资助被视为践行南南合作与提供教育公共产品的代表性渠道。 |
+> | [[South-South Cooperation]] | Concept | 面向共建国家的人才资助被视为践行南南合作与提供[[Global Public Good\|教育公共产品]]的代表性渠道。 |
 > | [[Engineering Education]] | Concept | 基金委专项奖学金重点倾斜重大涉外基础设施建设所需的工程科技人才培养。 |
 > | [[Belt and Road Initiative]] | Fact (Program) | 设立“丝绸之路”专项中国政府奖学金所服务对接的国家顶层合作倡议。 |
 

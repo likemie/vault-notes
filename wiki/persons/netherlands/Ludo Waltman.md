@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: netherlands
 person_region: "netherlands"
-person_related_count: 23
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Science and Technology Studies]]"
   - "[[Document]]"
   - "[[Metascience]]"
+  - "[[Global Public Good]]"
   - "[[Open-Mindedness]]"
   - "[[AI Agent in Education]]"
   - "[[Paradigm]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-03"
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-12-21
 > - **代表贡献** 与内斯·扬·范埃克（Nees Jan van Eck）联合研发并开源了全球广泛使用的科学文献可视化软件 **VOSviewer** 与 CitNetExplorer；作为学术架构师长期主持设计基于多维文献计量指标的 **CWTS [[CWTS Leiden Ranking|莱顿大学排名]]（CWTS Leiden Ranking）**；参与确立科学学（[[Metascience|Science of Science]]）跨学科研究纲领[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018)]]；共同发起开放引文倡议（Initiative for Open Citations, I4OC），推动学术引文元数据脱离商业数据库壁垒进入公共领域。
 
 > [!citation-card] 沃尔特曼论负责任文献计量学与评价透明度
-> 文献计量指标不能作为替代同行学术判断的自动裁决工具，而应当定位为促进批判性审思与学术对话的情报支撑。当评价指标同过度集中的资源分配直接挂钩时，缺乏透明度、黑箱加权与商业垄断的指标体系势必诱发系统性的策略性迎合与学术生态扭曲。科学共同体必须坚持评价规则的方法论透明性，确保基础数据可验证、算法可复现，并坚决维护学术元数据作为全球公共产品的[[Open-Mindedness|开放性]]。
+> 文献计量指标不能作为替代同行学术判断的自动裁决工具，而应当定位为促进批判性审思与学术对话的情报支撑。当评价指标同过度集中的资源分配直接挂钩时，缺乏透明度、黑箱加权与商业垄断的指标体系势必诱发系统性的策略性迎合与学术生态扭曲。科学共同体必须坚持评价规则的方法论透明性，确保基础数据可验证、算法可复现，并坚决维护学术元数据作为[[Global Public Good|全球公共产品]]的[[Open-Mindedness|开放性]]。
 >
 > *Bibliometric indicators should never be used as a simple substitute for qualitative expert judgment, but rather as a tool to support critical reflection... When metrics are used in governance, transparency is an absolute ethical imperative. Rankings and evaluation frameworks must be based on open data and verifiable methodologies, resisting the distortions of proprietary black-box calculations.*
 

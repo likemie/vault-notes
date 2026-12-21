@@ -8,7 +8,7 @@ aliases:
 summary: "在信息过载与教育决策多重不确定性背景下，跨国组织、智库或国家官方扶植机构通过筛选、转译和打包研究证据以施展软治理或服务政策落地的政治化机制。"
 type: concept
 domain: "comparative-education"
-related_count: 64
+related_count: 65
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Policy-Based Evidence-Making]]"
   - "[[Policy Translation]]"
   - "[[Conditional Cash Transfers]]"
+  - "[[Global Public Good]]"
   - "[[Going Native]]"
   - "[[Network Governance]]"
   - "[[Meditative Mode of Governance]]"
@@ -90,7 +91,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-09-11
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 ---
@@ -199,7 +200,7 @@ updated: 2026-11-25
 > **跨国中介生态与多向转译** 探讨智库、跨国管理咨询公司与穿梭[[Policy Ambassador|政策大使]]如何在全球南方与北方之间开展非对称中介，重塑[[Policy Mobility|政策流动]]的知识形态。
 
 > [!claim] [[Argument_Stone_2020_PolSoc|Stone et al. (2020)]]
-> **软行动者网络与多阶段[[Policy Translation|政策转译]]** 跨国政策流动高度依托由智库、大型跨国管理咨询公司与具有个人魅力的[[Policy Ambassador|政策大使]]构成的中介网络。政策中介在流动各阶段表现为持续展开的转译（Translation）过程；中介主体在方案输出前即对知识展开异质化解读与混合剪裁，推动南方治理方案（如[[Participatory Budgeting|参与式预算]]、[[Conditional Cash Transfers|有条件现金转移支付]]）向全球公共产品转化，同时伴随国际多边科层对地方扎根经验的去政治化包装与工具化吸收。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 8–10, 14, 16)]]
+> **软行动者网络与多阶段[[Policy Translation|政策转译]]** 跨国政策流动高度依托由智库、大型跨国管理咨询公司与具有个人魅力的[[Policy Ambassador|政策大使]]构成的中介网络。政策中介在流动各阶段表现为持续展开的转译（Translation）过程；中介主体在方案输出前即对知识展开异质化解读与混合剪裁，推动南方治理方案（如[[Participatory Budgeting|参与式预算]]、[[Conditional Cash Transfers|有条件现金转移支付]]）向[[Global Public Good|全球公共产品]]转化，同时伴随国际多边科层对地方扎根经验的去政治化包装与工具化吸收。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 8–10, 14, 16)]]
 
 ---
 

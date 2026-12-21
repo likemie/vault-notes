@@ -9,10 +9,10 @@ aliases:
 summary: "当代中国外交战略与全球治理哲学的核心话语纲领与社会想象（Social Imaginary）。主张超越传统零和博弈与西方中心主义霸权逻辑，追求持久和平、普遍安全、共同繁荣、开放包容与清洁美丽的全球治理新秩序；在对外政策与教育出海实践中，作为核心激励性框架（Motivational Framing），赋予国家倡议以道德崇高性与多边共赢正当性。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 48
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 51
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - political-economy
   - geopolitics
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Global Co-builder]]"
   - "[[Hard Power]]"
   - "[[Soft Power]]"
+  - "[[Global Public Good]]"
   - "[[Neoliberalism]]"
   - "[[Theoretical Standpoint]]"
   - "[[Internationalization of Vocational Education]]"
@@ -64,6 +65,8 @@ related_facts:
   - "[[Chinese-ASEAN Modern Craftsmanship Institute]]"
   - "[[ASEAN]]"
   - "[[Global Governance Initiative]]"
+  - "[[Global Development Initiative]]"
+  - "[[Global Security Initiative]]"
   - "[[Global Civilization Initiative]]"
   - "[[Luban Workshop]]"
   - "[[Forum on China-Africa Cooperation]]"
@@ -77,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -177,13 +180,13 @@ updated: 2026-12-21
 > - **2017年 — 联合国讲坛系统阐述** 最高领导人在联合国日内瓦总部发表《共同构建人类命运共同体》主旨演讲，系统定义了持久和平、普遍安全等五大支柱，将[[Belt and Road Initiative|一带一路]]定性为该理念的生动实践。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 688, 691)]]
 > - **2018年 — 国家宪法制度化** 中华人民共和国第十三届全国人民代表大会通过宪法修正案，将“推动物质文明、政治文明、精神文明、社会文明、生态文明协调发展，把我国建设成为富强民主文明和谐美丽的社会主义现代化强国”与“推动构建人类命运共同体”郑重写入宪法序言。
 > - **2023年 — 批判政策社会学实证解构与科学体系概括** 教育社会学与批判政策分析学者将该概念确立为解构中国[[Internationalization of Higher Education|高等教育国际化]]、[[Knowledge Diplomacy|知识外交]]与全球南方教育援助的核心分析对象；同年 12 月中央外事工作会议将其科学体系概括为以五个世界为目标、以共商共建共享全球治理为路径、以践行[[Common Values of Humanity|全人类共同价值]]为遵循、以新型国际关系为支撑、以三大全球倡议为引领、以高质量共建[[Belt and Road Initiative|一带一路]]为实践平台。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 681–684, 688–691)]]
-> - **2025年 — 四大全球倡议战略引领框架形成** 2025 年 9 月 1 日[[Global Governance Initiative|全球治理倡议]]提出，与全球发展倡议、全球安全倡议及[[Global Civilization Initiative|全球文明倡议]]共同构成覆盖发展、安全、文明与治理四维度的战略引领框架，并成为新时代中国[[Education for International Understanding|国际理解教育]]的内容主线。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
+> - **2025年 — 四大全球倡议战略引领框架形成** 2025 年 9 月 1 日[[Global Governance Initiative|全球治理倡议]]提出，与[[Global Development Initiative|全球发展倡议]]、[[Global Security Initiative|全球安全倡议]]及[[Global Civilization Initiative|全球文明倡议]]共同构成覆盖发展、安全、文明与治理四维度的战略引领框架，并成为新时代中国[[Education for International Understanding|国际理解教育]]的内容主线。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 
 ---
 
 > [!debates|notitle] 学术争议
 >
-> > [!axis] 全球公共产品还是地缘势力范围重塑
+> > [!axis] [[Global Public Good|全球公共产品]]还是地缘势力范围重塑
 > > 国际政治学者就共同体倡议的真实地缘战略目标存在深刻对峙。
 > >
 > > - **中方与全球南方支持性学者** 坚信该理念代表了非西方发展中大国对霸权国际秩序的公正纠偏，为广大后殖民国家提供了互利平等的替代性现代化合作通道。

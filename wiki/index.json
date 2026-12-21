@@ -13007,6 +13007,16 @@
     ]
   },
   {
+    "title": "Discursive Resilience",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Discursive Resilience.md",
+    "aliases": [
+      "话语韧性",
+      "大学排名的话语韧性",
+      "discursive resilience of university rankings"
+    ]
+  },
+  {
     "title": "Doctoral Dissertation",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Doctoral Dissertation.md",
@@ -13205,6 +13215,17 @@
       "global citizenship attributes",
       "global citizenship education",
       "global citizen"
+    ]
+  },
+  {
+    "title": "Global Public Good",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Global Public Good.md",
+    "aliases": [
+      "Knowledge as a Global Public Good",
+      "全球公共产品",
+      "知识作为全球公共产品",
+      "教育公共产品"
     ]
   },
   {
@@ -39942,6 +39963,17 @@
     ]
   },
   {
+    "title": "Marijk van der Wende",
+    "type": "person",
+    "path": "wiki/persons/netherlands/Marijk van der Wende.md",
+    "aliases": [
+      "玛丽克·范德文德",
+      "van der Wende, M.",
+      "M. van der Wende",
+      "M. C. van der Wende"
+    ]
+  },
+  {
     "title": "Paul A. Kirschner",
     "type": "person",
     "path": "wiki/persons/netherlands/Paul A. Kirschner.md",
@@ -52700,6 +52732,18 @@
     "subtype": "program"
   },
   {
+    "title": "Highly Cited Researchers",
+    "type": "fact",
+    "path": "wiki/facts/global/Highly Cited Researchers.md",
+    "aliases": [
+      "HiCi",
+      "高被引科学家",
+      "全球高被引科学家",
+      "HCR"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "IB Career-related Programme",
     "type": "fact",
     "path": "wiki/facts/global/IB Career-related Programme.md",
@@ -64445,6 +64489,11 @@
     "title": "Argument_Chou_Demiryol_2024_HE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Higher Education/Argument_Chou_Demiryol_2024_HE.md"
+  },
+  {
+    "title": "Argument_Hamann_2023_HE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Higher Education/Argument_Hamann_2023_HE.md"
   },
   {
     "title": "Argument_Schulze-Cleven_2017_HE",

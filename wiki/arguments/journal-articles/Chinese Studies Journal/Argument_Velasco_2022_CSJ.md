@@ -48,6 +48,7 @@ related_concepts:
   - "[[Alumnus Effect]]"
   - "[[Para-Diplomatic Roles]]"
   - "[[Academic Freedom]]"
+  - "[[Global Public Good]]"
   - "[[Intellectual Capital]]"
   - "[[International Education]]"
   - "[[Quasi-market]]"
@@ -75,17 +76,17 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-21
+updated: 2026-12-22
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Velasco_2022_CSJ"
 argument_key: "Argument_Velasco_2022_CSJ"
 argument_display_title: "China’s soft power strategy: Education as an apparatus of influence in Southeast Asia"
 argument_kind: "journal-article"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Chinese Studies Journal"
 book_title: ""
 publication_place: ""
@@ -323,7 +324,7 @@ sources:
 这种深刻反差揭示了大国依靠教育软实力重塑区域格局的现实边界。
 
 > [!chain-link] 教育外交权力转化阻滞因果链
-> - **前提：高教公共产品的大规模密集供给** 中国通过政府专项奖学金、海外实体分校与 31 所孔子学院网络，向东盟社会密集注入高规格的高等教育公共产品。
+> - **前提：高教公共产品的大规模密集供给** 中国通过政府专项奖学金、海外实体分校与 31 所孔子学院网络，向东盟社会密集注入高规格的高等[[Global Public Good|教育公共产品]]。
 > - **中介：跨国[[Intellectual Capital|知识资本]]积累与青年精英情感认同** 密集办学培养了数以万计的知华友华校友，在次国家经贸与技术网络中构筑起扎实的人际纽带。
 > - **障碍：核心地缘领土争议与安全赤字的持续拦截** 南海主权分歧直接触及东南亚沿海声索国的核心安全关切，阻断了民间社会好感向国家高层战略互信的升级。
 > - **结论：教育善意难以自发跨越根本性的政治安全鸿沟** 高等教育合作能够有效改善民间亲和力，但在缺乏实质安全互信与领土争端缓和机制的前提下，无法单凭教育投入消除邻国的战略防范心。

@@ -8,7 +8,7 @@ aliases:
 summary: "表征新兴大国高等教育国际化战略由被动引进西方经验向主动对外输出模式、提供公共产品与重塑治理规则转变的理论构念，以境外办学、教育对外援助与战略性留学生招生为支柱，并以多边大学联盟为制度化载体。"
 type: concept
 domain: "higher-education"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Mimesis]]"
   - "[[Transnational Education]]"
   - "[[Normalization through Knowledge Cooperation]]"
+  - "[[Global Public Good]]"
   - "[[Knowledge Power]]"
   - "[[Knowledge Diplomacy]]"
   - "[[Total War]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-20
-updated: 2026-12-20
+updated: 2026-12-22
 ---
 
 ---
@@ -119,7 +120,7 @@ updated: 2026-12-20
 > **角色转变与治理结构** 探讨[[Internationalization of Higher Education|高等教育国际化]][[Paradigm|范式]]转型如何重塑新兴国家在全球知识秩序中的身份认同。
 
 > [!claim] Wu (2019a); [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024)]]
-> **从依附接受转向主动赋形** 早期内向型国际化基于知识差距假定，将西方界定为知识中心，自身作为外围接收者；外向型国际化彻底重构了这一角色假定，通过主动输出教育体系与设立跨国多边平台，将自身定位于区域乃至全球高等教育公共产品的提供者与新治理规则的倡导者。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1696–1697, 1703)]]
+> **从依附接受转向主动赋形** 早期内向型国际化基于知识差距假定，将西方界定为知识中心，自身作为外围接收者；外向型国际化彻底重构了这一角色假定，通过主动输出教育体系与设立跨国多边平台，将自身定位于区域乃至全球高等[[Global Public Good|教育公共产品]]的提供者与新治理规则的倡导者。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1696–1697, 1703)]]
 
 ---
 
