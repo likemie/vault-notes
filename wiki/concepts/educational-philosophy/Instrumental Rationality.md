@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-12-18
+updated: 2026-12-21
 ---
 
 ---
@@ -175,3 +175,4 @@ updated: 2026-12-18
 > - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 实证揭示新加坡主流邻里中学通过融入式课程与强框架教学将思维训练异化为套用标准答案的工具理性。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 结合东亚高教次区域合作演进，阐释国家行动逻辑由早期工具理性的物质利益算计向价值理性的共同体规范遵循之跨越（pp. 11–13）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合世界银行教育经济学家的折衷观点，揭示经济工具理性如何将地方情境降格为经济决策的外部注脚，阻碍深层认识论反思（p. 97）。
+> - [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] — 从技术批判视角剖析人工智能时代[[Top-Notch Innovative Talent|拔尖创新人才]]选拔中的工具理性僭越，揭示历史成功模板依赖与可控指标锁定如何制造同质化筛选陷阱。

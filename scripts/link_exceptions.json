@@ -4103,6 +4103,18 @@
     {
       "sentence": "固定成员 3（G5–G7）",
       "target": "wiki/facts/multi/Group of Seven.md"
+    },
+    {
+      "sentence": "第二次世界大战期间确立了跨学科、建制化集体攻关的实践典范，此后在大科学时代以高校为主要场域持续深化。",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "区别于传统小科学的大科学组织方式，体现科研活动向建制化科学范式的转型，通过目标整合、资源统筹与行动协同，把分散的个体研究凝聚为建制化攻关力量。",
+      "target": "wiki/concepts/comparative-education/Scientific Paradigm.md"
+    },
+    {
+      "sentence": "剖析有组织科研的理念分歧与实践异化，多归结为集体行动困境",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md": [
@@ -4297,6 +4309,14 @@
     {
       "sentence": "自动化交叉核验与时间序列结构化资格画像",
       "target": "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
+    },
+    {
+      "sentence": "**三维深度追踪发展证据链** 其一，聚焦复杂认知表现，通过项目报告文本挖掘与学术讨论语义解析动态映射认知架构演化；其二，聚焦领导与伦理素养，建立开放性文本智能分析与道德困境虚拟仿真平台，解析导师评语、同伴评估、家庭观察与自我反思中的价值抉择演变；其三，聚焦创新持续性与突破性，借鉴美国加州大学经验设计创新影响力积分卡，衡量专利申请数、社会服务时长与创业孵化等创新产出（李佑发等, 2025），追踪核心概念迭代深度与方法论迁移广度。",
+      "target": "wiki/concepts/educational-psychology/Open-Mindedness.md"
+    },
+    {
+      "sentence": "以清华大学该计划为例（清华大学求真书院, 2023），未通过关键节点考核的学生会经由跨界专家委员会多方评议后，从本博贯通培养通道有序分流至常规专业或更为契合其能力结构的发展路径，避免简单的一刀切淘汰，并为确属无法匹配创新能力要求的学生提供转轨路径与衔接支持，确保退出过程合理化与结果科学化。",
+      "target": "wiki/concepts/political-economy-geopolitics/Critical Junctures.md"
     }
   ]
 }
