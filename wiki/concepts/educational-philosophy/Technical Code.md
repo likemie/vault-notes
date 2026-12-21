@@ -5,7 +5,7 @@ aliases:
 summary: "由安德鲁·芬伯格提出的技术批判概念，指技术设计过程中嵌入人工制品与算法规则中的社会权力关系、文化价值偏好与统治利益，借表面中立的运行规则固化社会不平等并塑造特定主体。"
 type: concept
 domain: "educational-philosophy"
-related_count: 8
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,6 +17,7 @@ related_concepts:
   - "[[Artefact]]"
   - "[[Enframing]]"
   - "[[Automaticity]]"
+  - "[[Algorithmic Elitism]]"
   - "[[Top-Notch Innovative Talent]]"
   - "[[Algorithmic Bias]]"
 related_theories:
@@ -61,7 +62,7 @@ updated: 2026-12-21
 
 ---
 
-> [!concept-proposition] 命题一｜算法资格审查中的技术代码偏差易催生算法精英主义与隐性准入壁垒
+> [!concept-proposition] 命题一｜算法资格审查中的技术代码偏差易催生[[Algorithmic Elitism|算法精英主义]]与隐性准入壁垒
 > **微观编码机制与教育选拔不公** 剖析人工智能介入教育资格筛选后，开发者偏好与训练样本偏倚如何通过技术代码转化为结构性准入壁垒。
 
 > [!claim] 赵磊磊

@@ -1,6 +1,7 @@
 ---
 citation: "庞加欣. (2026). 文明演进视角下世界重要教育中心的当代重构与中国路径. 教育研究, (9), 45–58."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Pang_2026_EDR]]"
 processed_date: 2026-12-21
 ---
 

@@ -6,9 +6,9 @@ aliases:
 summary: "跨研究或同一群体内部超出抽样误差的系统性变异；在量化元分析中表征效应量分布发散并指导调节变量分析，在复杂系统与混合方法中揭示均值遮蔽的质性动因多样性，在跨学科科学学中通过尺度变换消除学科引用容量异质性并确立普适标度主曲线；在批判视角下聚焦粗暴算术平均对实践异质性的隐匿。"
 type: concept
 domain: "research-methodology"
-related_count: 129
-related_level: 12
-related_stars: "💎💎💎💎"
+related_count: 134
+related_level: 13
+related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - heterogeneity
@@ -64,6 +64,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Open Method of Coordination]]"
   - "[[Academic Anxiety]]"
+  - "[[EST Integrated Development]]"
   - "[[Educational Level]]"
 related_theories:
   - "[[Complexity Theory]]"
@@ -94,9 +95,11 @@ related_methods:
   - "[[Meta-regression]]"
   - "[[Survey Research]]"
   - "[[Difference-in-Differences]]"
+  - "[[Ordinary Least Squares]]"
   - "[[Systematic Review]]"
   - "[[Experimental Research]]"
   - "[[Quantitative Research]]"
+  - "[[Quantile Regression]]"
 related_persons:
   - "[[Ewald Terhart]]"
   - "[[John Hattie]]"
@@ -131,6 +134,8 @@ related_arguments:
   - "[[Argument_Zhao_Li_2026_EDR]]"
   - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
   - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
+  - "[[Argument_Qian_Cao_2026_EDR]]"
+  - "[[Argument_Zhao_Liu_2026_EDR]]"
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Simpson_2017_JEdPolicy]]"
@@ -154,7 +159,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -432,8 +437,8 @@ updated: 2026-12-20
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 5–6, 15–16)]] — 指出同一干预在不同亚群间可能呈现从正向到负向的相反效果，并批评 EEF 工具包仅报告平均效应量而缺乏离散度指标。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 结合 Simpson 对同质受限样本放大效应量的批判与 EEF 体育参与案例，揭示二阶平均对干预与情境异质性的抹除（pp. 118–122）。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 承认元分析均值会遮蔽效应[[Quantitative Research|量的研究]]间离散度，主张在存在实质性异质性时深入检索调节变量并提高分析精度（pp. 47–48）。
-> - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 基于 162 个国家面板回归检验教育科技人才一体发展的收入水平异质性，揭示促进效应呈倒 U 形分布，在中低收入（$0.800$）与中高收入国家（$2.168$）高度显著而在低收入与高收入国家不显著。
+> - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 基于 162 个国家面板回归检验[[EST Integrated Development|教育科技人才一体发展]]的收入水平异质性，揭示促进效应呈倒 U 形分布，在中低收入（$0.800$）与中高收入国家（$2.168$）高度显著而在低收入与高收入国家不显著。
 > - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 检验强基计划的区域与制度异质性，发现效应随经济发展（交乘项 $0.117$）与市场化（$0.040$）增强，东部（$0.117$）高于中西部（$0.045$，差 $0.072$）。
 > - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 检验高等教育[[Human Capital Theory|人力资本]]的[[Educational Level|学历层次]]异质性，证实单要素条件下仅研究生占比显著促进新质生产力（$1.620$），且三元协同增益（$0.132$）约为本科（$0.043$）与专科（$0.041$）的三倍。
-> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 通过分学段 OLS 与条件分位数回归检验科学成绩预测创新能力的异质性，揭示义务教育为正（$0.073^{**}$）、高中为负（$-0.122^{**}$）且整体 70 分位以上不再显著。
+> - [[Argument_Qian_Cao_2026_EDR|钱佳和曹义兰 (2026)]] — 通过分学段 OLS 与[[Quantile Regression|条件分位数回归]]检验科学成绩预测创新能力的异质性，揭示义务教育为正（$0.073^{**}$）、高中为负（$-0.122^{**}$）且整体 70 分位以上不再显著。
 > - [[Argument_Zhao_Liu_2026_EDR|赵红霞和刘畅 (2026)]] — 在 31 省面板中检验教育科技人才一体化的区域异质性，证实东部（$0.679^{*}$）与中部（$0.340^{**}$）显著而西部（$0.383$）与东北参照组尚未显现。

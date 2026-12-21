@@ -9,7 +9,7 @@ summary: "一种基于回归系数乘积与其渐近标准误之比的参数化�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 15
+method_related_count: 18
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Dependent Variable]]"
   - "[[Null Hypothesis]]"
+  - "[[EST Integrated Development]]"
   - "[[Total Factor Productivity]]"
   - "[[Unit of Analysis]]"
   - "[[Fade-out Effect]]"
@@ -32,10 +33,12 @@ related_theories: []
 related_methods:
   - "[[Standard Error]]"
   - "[[Fixed-Effect Model]]"
+  - "[[Bootstrap Resampling]]"
   - "[[Causal Modeling]]"
   - "[[Analytic Framework]]"
   - "[[Confidence Interval]]"
   - "[[Sample Size Determination]]"
+  - "[[Robust Standard Error]]"
   - "[[Multiple Regression]]"
 related_instruments: []
 related_persons: []
@@ -45,7 +48,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -54,7 +57,7 @@ updated: 2026-12-20
 > Sobel–Goodman 中介效应检验（Sobel-Goodman Mediation Test）是一种用于检验间接传导路径显著性的参数统计方法。在经典三步回归框架下，该方法先分别估计[[Independent Variable|自变量]]对中介[[Variable|变量]]的路径系数 $a$ 与控制自变量后中介变量对[[Dependent Variable|因变量]]的路径系数 $b$，再以乘积 $ab$ 度量间接效应大小，并结合 Goodman 或 Aroian [[Standard Error|标准误]]公式构造 $z$ 统计量检验[[Null Hypothesis|原假设]] $H_0: ab = 0$，最后以 $ab / c$ 计算中介效应占总效应的比重。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]
 
 > [!method-scope] 方法范围
-> - **测量或估计对象** 自变量经由特定机制变量作用于结果变量的间接效应（例如教育科技人才一体发展通过[[Total Factor Productivity|全要素生产率]]驱动经济增长的传导份额）。
+> - **测量或估计对象** 自变量经由特定机制变量作用于结果变量的间接效应（例如[[EST Integrated Development|教育科技人才一体发展]]通过[[Total Factor Productivity|全要素生产率]]驱动经济增长的传导份额）。
 > - **问题类型** 传导机制检验与总效应分解。
 > - **[[Unit of Analysis|分析单位]]** 截面个体、组织或纵向面板中的国家/地区年度观测单元。
 > - **输入数据** 包含自变量 $X$、中介变量 $M$、因变量 $Y$ 及控制协变量的定量样本。
@@ -64,7 +67,7 @@ updated: 2026-12-20
 
 > [!method-position] 方法定位
 > - **识别前提** 要求路径 $a$ 与路径 $b$ 的估计均无严重未观测混杂；在观测面板数据中，控制双向[[Fixed-Effect Model|固定效应]]虽可吸收非时变国别特征，但仍无法完全排除中介变量本身的内生性风险。
-> - **研究者判断** 中介变量的理论选定、是否并行汇报直接与间接效应以及是否对显著性结果补充非参数抽样校验（如 Bootstrap），均需研究者论证。
+> - **研究者判断** 中介变量的理论选定、是否并行汇报直接与间接效应以及是否对显著性结果补充非参数抽样校验（如 [[Bootstrap Resampling|Bootstrap]]），均需研究者论证。
 > - **有效性标准** 要求间接效应在理论方向上与机制假说一致，且在统计上达到预设显著水平（例如 $p < 0.05$ 或 $p < 0.10$）。
 > - **不声称回答的问题** 统计意义上的显著中介系数本身不等同于严格因果机制识别；若存在同时影响 $M$ 与 $Y$ 的遗漏变量，估计出的中介份额会出现偏误。
 
@@ -123,7 +126,7 @@ updated: 2026-12-20
 > [!software-impl] 软件实现
 > - **数据来源** 截面调研或纵向面板回归数据集。
 > - **核心包或命令** Stata 可用 `sgmediation` / `sgmediation2` 命令；R 可结合 `mediation` 或 `lavaan`；Python 可通过 `statsmodels` 依次拟合三步回归并直接按公式计算。
-> - **实现流程** 先核查三步方程的样本一致性、依次拟合 $M \sim X$ 与 $Y \sim X + M$（含控制变量与固定效应）、提取系数与稳健标准误、计算间接效应与 $z$ 统计量及中介占比。
+> - **实现流程** 先核查三步方程的样本一致性、依次拟合 $M \sim X$ 与 $Y \sim X + M$（含控制变量与固定效应）、提取系数与[[Robust Standard Error|稳健标准误]]、计算间接效应与 $z$ 统计量及中介占比。
 > - **报告标准** 汇报路径 $a$、$b$、直接效应 $c'$、间接效应 $ab$ 及其标准误或 $p$ 值、中介效应占比以及各回归方程样本量。
 
 > [!method-stack] 变量与诊断

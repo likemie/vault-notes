@@ -6,7 +6,7 @@ aliases:
 summary: "以马克思、海德格尔、法兰克福学派、哈贝马斯与芬伯格为思想脉络的理论框架，主张技术承载社会权力与价值偏好，从社会权力批判与社会理性批判双向度审视技术对教育与人才选拔的支配逻辑及民主化重构路径。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 25
+theory_related_count: 26
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Critical Junctures]]"
   - "[[Research Question]]"
+  - "[[Algorithmic Elitism]]"
   - "[[Instrumental Rationality]]"
   - "[[Emergence]]"
 related_theories:
@@ -116,7 +117,7 @@ updated: 2026-12-21
 >
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---------|:---------------|:-----------------|:-----------------|
-> | [[Technical Code\|技术代码]]（社会权力微观） | 算法规则编码了何种“拔尖”标准，是否产生准入壁垒？ | 训练数据来源分布、硬性权重设置、黑箱参数与被排除群体特征 | 若训练集集中于优势机构且缺乏软性素质表征，可判读存在算法精英主义偏倚；需结合实际录取结果交叉验证。 |
+> | [[Technical Code\|技术代码]]（社会权力微观） | 算法规则编码了何种“拔尖”标准，是否产生准入壁垒？ | 训练数据来源分布、硬性权重设置、黑箱参数与被排除群体特征 | 若训练集集中于优势机构且缺乏软性素质表征，可判读存在[[Algorithmic Elitism\|算法精英主义]]偏倚；需结合实际录取结果交叉验证。 |
 > | [[Enframing\|技术集置]]（社会权力整体） | 数据平台如何框定潜能图谱，是否存在治理孤岛与问责断裂？ | 跨部门数据联通度、算法透明度与审计规范、争议救济通道 | 数据碎片化与权责边界模糊会引发潜能鉴别偏位；不能仅凭技术先进性推断识别有效。 |
 > | [[Technical Rationality\|技术理性]]（社会理性压制） | 追求可控指标是否导致评价标准固化与路径锁定？ | 历史“成功者”模板依赖度、跨学科与非典型路径容忍度 | 若系统不断复制同质化特征并排斥非常规创新，则存在[[Instrumental Rationality\|工具理性]]僭越；需区分合理标准化与过度还原。 |
 > | [[Communicative Rationality\|交往理性]]（社会理性重构） | 选拔决策是否保留了专家与候选人之间的情境对话与跨界评议？ | 面试情境互动空间、人机职责分工、[[Emergence\|涌现]]与退出协商机制 | 当专家沦为被动确认数据输出时存在系统殖民风险；人机协同需明确人类最终价值裁量权。 |

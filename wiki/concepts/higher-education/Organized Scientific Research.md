@@ -7,10 +7,10 @@ aliases:
 summary: "高校通过变革科研组织范式、构建建制化集体攻关体系以对接国家重大战略需求并涵育多元创新人才的新型科研组织模式，体现大科学范式嵌入传统高校小科学体制的制度转型。"
 type: concept
 domain: "higher-education"
-related_count: 23
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - level/higher-education
   - theme/science-policy
@@ -22,10 +22,12 @@ related_concepts:
   - "[[Instrumental Rationality]]"
   - "[[Big Science]]"
   - "[[Little Science]]"
+  - "[[Institutional Competition]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Original Innovation Capability]]"
   - "[[Knowledge Production]]"
   - "[[Scientific Paradigm]]"
+  - "[[Strategic Scientists]]"
   - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Emergence]]"
   - "[[Mimesis]]"
@@ -33,19 +35,25 @@ related_concepts:
   - "[[National Innovation System]]"
   - "[[Research Universities]]"
   - "[[Discourse]]"
+  - "[[Dual Appointment]]"
 related_theories:
   - "[[Institutional Work]]"
   - "[[Institutional Logics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Burke]]"
 related_facts:
+  - "[[Chinese National Laboratories]]"
+  - "[[State Key Laboratories]]"
   - "[[Cavendish Laboratory]]"
   - "[[Manhattan Project]]"
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Opinions on Strengthening Organized Scientific Research in Universities]]"
 related_arguments:
   - "[[Argument_Huang_Pan_2026_EDR]]"
+  - "[[Argument_Qu_2026_MEM]]"
+  - "[[Argument_Ren_2026_EDR]]"
 confidence: medium
 status: active
 created: 2026-12-20
@@ -59,12 +67,13 @@ updated: 2026-12-21
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 将高校内部分散的个体探索力量通过目标整合、资源统筹与行动协同凝聚为建制化攻关力量，在[[Big Science|大科学]]时代统筹知识创造、战略支撑与人才培养。
-> - **用途** 揭示高校科研组织方式从自由探索的[[Little Science|小科学]]向使命导向的[[Big Science|大科学]]转型过程中的制度优势、合法性建构与新旧制度博弈。
+> - **用途** 揭示高校科研组织方式从自由探索的[[Little Science|小科学]]向使命导向的[[Big Science|大科学]]转型过程中的制度优势、合法性建构与[[Institutional Competition|新旧制度博弈]]。
 > - **边界** 区别于任务边界清晰、机械拆解的计划科研，也区别于仅搭建平台与汇集资源却缺乏实质协同功能的形式化建制科研。
 
 > [!boundary]- 概念边界
 > - 不等于计划科研 — 计划科研依赖自上而下的刚性任务分解与还原论拼接，适用于边界清晰的工程任务；高校有组织科研须尊重学科多样性与学术探索规律，在明确规则边界内保留科研人员的自由创造空间。
 > - 不等于形式化建制科研 — 仅完成机构挂牌、人员汇聚与平台搭建只提供了组织外观，建制形式本身无法自动转化为组织功能与原创成效。
+> - **组织层次** 国家层面可能缺少跨机构的攻关协作，课题组内部却可能因过度组织而限制自由探索。两种情况可以同时存在，判断是否需要加强组织，要先明确问题发生在哪一层。[[Argument_Qu_2026_MEM|(瞿振元, 2026)]]
 
 ---
 
@@ -90,7 +99,7 @@ updated: 2026-12-21
 > **制度优势的双重功能** 高校有组织科研通过建制化组织形态，同时服务国家重大战略攻关与高校知识生产、人才培养的本源使命。
 
 > [!claim] [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]
-> **战略支撑与使命涵育并行** 在外部战略层面，高校有组织科研通过整合性力量重塑战略响应机制、以持续性攻坚突破常规项目周期限制、借产业链融合打通实验室成果转化通道；在内部使命层面，大任务牵引、大团队协同与大平台支撑的生态为原始创新与杰出人才[[Emergence|涌现]]提供制度条件，如劳伦斯伯克利国家实验室与[[Cavendish Laboratory|剑桥大学卡文迪许实验室]]的长期产出所示。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 108–109)]]
+> **战略支撑与使命涵育并行** 在外部战略层面，高校有组织科研通过整合性力量重塑战略响应机制、以持续性攻坚突破常规项目周期限制、借产业链融合打通实验室成果转化通道；在内部使命层面，大任务牵引、大团队协同与大平台支撑的生态为原始创新与杰出人才[[Emergence|涌现]]提供制度条件，如劳伦斯[[Edmund Burke|伯克]]利国家实验室与[[Cavendish Laboratory|剑桥大学卡文迪许实验室]]的长期产出所示。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 108–109)]]
 
 ---
 
@@ -146,7 +155,7 @@ updated: 2026-12-21
 > | [[Little Science]] | 概念 | 传统高校以学院、学科与个体自由探索为特征的小科学格局，构成有组织科研嵌入时的旧制度对照面。 |
 > | [[Institutional Work]] | 理论 | 通过制度创建、维持与挑战三维度解析高校有组织科研嵌入过程中的准入、规则与目标博弈。 |
 > | [[Institutional Logics]] | 理论 | 解释项目逻辑与学科逻辑、使命逻辑与学术逻辑、发展逻辑与竞争逻辑在高校科研载体中的多重冲突。 |
-> | [[Chinese National Laboratories]] | 事实 | 高校通过网点与双聘嵌入的关键国家战略科研载体。 |
+> | [[Chinese National Laboratories]] | 事实 | 高校通过网点与[[Dual Appointment\|双聘]]嵌入的关键国家战略科研载体。 |
 > | [[State Key Laboratories]] | 事实 | 重组后高校承接国家重大战略任务的核心实体载体。 |
 > | [[Opinions on Strengthening Organized Scientific Research in Universities]] | 事实 | 2022 年教育部发布的专门政策文件，开启中国高校有组织科研的制度实践进程。 |
 
@@ -155,3 +164,4 @@ updated: 2026-12-21
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026, pp. 105–119)]] — 界定高校有组织科研的学理内涵，并基于 8 个国家战略科技力量载体 32 位受访者的质性资料揭示其嵌入过程中的准入、规则与目标制度博弈。
 > - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 提出通过开放包容的文化氛围协调自由探索与有组织科研的关系，推动大学从松散学术共同体转型为有组织创新策源地。
+> - [[Argument_Qu_2026_MEM|瞿振元 (2026)]] — 区分国家组织重大科技任务的需要与科研人员自由探索的条件，主张在选题阶段引入企业的技术需求。

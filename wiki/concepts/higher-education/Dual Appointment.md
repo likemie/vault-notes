@@ -12,7 +12,7 @@ aliases:
 summary: "研究型大学中教师同时在传统学科院系与跨学科研究中心持有正式聘任的矩阵式人事治理制度；旨在防止多学科中心脱离大学育人主体，但也导致学者面临双重工作负荷及中心主任缺乏终身教职评审权的结构性治理张力。"
 type: concept
 domain: "higher-education"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -27,10 +27,11 @@ related_concepts:
   - "[[Organized Scientific Research]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Joint Faculty Appointments]]"
+  - "[[National Strategic Sci-Tech Strength System]]"
+  - "[[Institutional Competition]]"
   - "[[Early-Career Researchers]]"
   - "[[University-Based Research Center]]"
   - "[[Engineering Education]]"
-  - "[[Institutional Competition]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -55,7 +56,7 @@ updated: 2026-12-21
 ---
 
 > [!def] Dual Appointment
-> **双重聘任制（Dual Appointment / Joint Appointment）** 是指现代[[Research Universities|研究型大学]]中，专任教师同时在传统的学科院系（Discipline-based Department）和跨学科多资源研究中心（MMURC）拥有正式人事聘任与岗位职责的矩阵式人事治理制度。该制度的核心底线规定：中心的研究人员必须在学科院系持有正式的终身教职或终身教职轨道（Tenured or Tenure-track）编制，不得脱离院系成为孤立的专职中心研究员。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 373–374)]]
+> **双重聘任制（Dual Appointment / Joint Appointment）** 是指现代[[Research Universities|研究型大学]]中，专任教师同时在传统的学科院系（Discipline-based Department）和跨学科多资源研究中心拥有正式人事聘任与岗位职责的矩阵式人事治理制度。该制度的核心底线规定：中心的研究人员必须在学科院系持有正式的终身教职或终身教职轨道（Tenured or Tenure-track）编制，不得脱离院系成为孤立的专职中心研究员。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 373–374)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向连接高校传统学科院系（横向学科纵深）与跨学科[[Big Science|大科学]]中心（纵向重大攻关平台）的矩阵式学术用人机制。
@@ -125,15 +126,16 @@ updated: 2026-12-21
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **组织防脱嵌与教育锚定** | 强制院系编制确保前沿[[Big Science\|大科学]]研发反哺大学常规人才培养 | 多学科大学研究中心（MMURC）、产学协同中心治理 | Bloch, E. |
-> | **双重负荷与评价权不对称** | 揭示院系终身制壁垒下学者的角色超载、跨单位规制冲突与中心治理困境 | 跨学院科研平台管理、高校与国家实验室矩阵式双聘治理 | Bozeman, B.; Boardman, C.; 黄亚婷和潘仁同 |
+> | **组织防脱嵌与教育锚定** | 强制院系编制确保前沿[[Big Science\|大科学]]研发反哺大学常规人才培养 | 多学科多资源大学研究中心、产学协同中心治理 | Bloch, E. |
+> | **双重负荷与评价权不对称** | 揭示院系终身制壁垒下学者的角色超载、跨单位规制冲突与中心治理困境 | 跨学院科研平台管理、高校与国家实验室矩阵式双聘治理 | Bozeman, B.; Boardman, C.; [[Argument_Huang_Pan_2026_EDR\|黄亚婷和潘仁同 (2026)]] |
 
 ---
 
 > [!dev-timeline] 概念演变
 > - **20 世纪初至中叶 — 跨学科萌芽与偶发兼聘** 伴随生物化学、地球物理等[[Comparative Education as a Cross-Sectional Area|交叉学科]]兴起，部分先锋高校在相关院系间尝试设立联合聘任（[[Joint Faculty Appointments|joint appointments]]）。
 > - **1984 年 — [[Engineering Research Centers|ERC]] 与[[Big Science|大科学]]中心法定化双重聘任** [[National Science Foundation|NSF]] 在推行[[Engineering Research Centers|工程研究中心]]（ERC）和[[Science and Technology Centers|科学技术中心]]（STC）时，将“中心教师必须在学科院系拥有正式编制”确立为法定准则。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, p. 373)]]
-> - **21 世纪至今 — 矩阵式治理与跨学科评价改革激辩** 面对新科技革命，全球[[Research Universities|研究型大学]]广泛推行“双聘/兼聘”矩阵，但传统院系单一学科评价与跨学科团队贡献之间的制度摩擦仍是高教人事改革的核心攻坚点。
+> - **21 世纪初至今 — 矩阵式治理与跨学科评价改革激辩** 面对新科技革命，全球[[Research Universities|研究型大学]]广泛推行双聘矩阵，但传统院系单一学科评价与跨学科团队贡献之间的制度摩擦仍是高教人事改革的核心攻坚点。
+> - **2026 年 — 中国高校嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]的双聘[[Institutional Competition|制度博弈]]** [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026, pp. 107, 110, 113)]] 实证揭示高校教师双聘嵌入[[Chinese National Laboratories|国家实验室]]与[[State Key Laboratories|全国重点实验室]]时面临跨单位时间规制冲突、先落编学院再双聘的经费归属错位及一线力量薄弱等本土治理张力。
 
 ---
 
@@ -144,8 +146,6 @@ updated: 2026-12-21
 >
 > > [!axis] 传统院系学术评价对跨学科产学成果的系统性贬值
 > > 学科院系晋升委员会往往偏好单一学科第一署名人纯理论性文章，对教师在中心从事的多人协同系统工程、企业专利转化与跨学科教学缺乏足够的制度化认可。
-
----
 
 ---
 

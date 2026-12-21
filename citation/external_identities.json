@@ -3699,10 +3699,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Zhao_2026_EDR.md",
         "wiki/theories/comparative-education/Center and Periphery in Higher Education.md"
       ],
-      "title": ""
+      "title": "The university as center and periphery"
     },
     "Altbach, 1991": {
       "doi": "",
@@ -3721,6 +3722,14 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md"
       ],
       "title": ""
+    },
+    "Altbach, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "The costs and benefits of world-class universities"
     },
     "Altbach, 2004": {
       "doi": "",
@@ -4531,6 +4540,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Peer interaction and the learning of critical thinking skills in further education students"
+    },
+    "Anderson, 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "European universities from the Enlightenment to 1914"
     },
     "Anderson, 2006": {
       "doi": "",
@@ -33014,6 +33031,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
         "wiki/concepts/higher-education/Academic Peregrination.md"
       ],
       "title": "Mobility"
@@ -49352,6 +49370,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
         "wiki/concepts/higher-education/Student-Led University.md"
       ],
       "title": "Management and resources"
@@ -54208,6 +54227,14 @@
         "wiki/arguments/journal-articles/Zeitschrift für Bildungsforschung/Argument_Altrichter_2019_ZfB.md"
       ],
       "title": ""
+    },
+    "Gutas, 1998": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "Greek thought, Arabic culture: The Graeco-Arabic translation movement in Baghdad and early 'Abbasid society (2nd-4th/8th-10th centuries)"
     },
     "Guterman, 2003": {
       "datasets": [
@@ -73802,6 +73829,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ding_Gu_2026_EDR.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
         "wiki/arguments/journal-articles/International Journal of Educational Development/Argument_Qu_2024_IJED.md",
         "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md",
         "wiki/concepts/higher-education/Internationalization at Home.md",
@@ -76210,6 +76238,14 @@
       "seen_in": [],
       "title": "Cooperative Learning-Based Approach and Development of Learning Awareness and Achievement in Mathematics in Elementary School"
     },
+    "Kumar, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "The ancient Nālandā Mahāvihāra: The beginning of institutional education"
+    },
     "Kumar, 2015": {
       "doi": "10.1111/johs.12051",
       "isbn": "",
@@ -76335,7 +76371,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md",
+        "wiki/concepts/ethics-of-technology/Algorithmic Elitism.md"
       ],
       "title": "Predicting the Future Impact of Computer Science Researchers: Is There a Gender Bias?"
     },
@@ -78673,6 +78710,14 @@
         "wiki/concepts/educational-psychology/Domain Specificity.md"
       ],
       "title": ""
+    },
+    "Lawson, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "Education in classical cultures"
     },
     "Lawton, 1976": {
       "doi": "",
@@ -86664,11 +86709,12 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
         "wiki/arguments/journal-articles/Higher Education/Argument_Chou_Demiryol_2024_HE.md",
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md",
         "wiki/facts/europe/Bologna Process.md"
       ],
-      "title": ""
+      "title": "Research on international and global higher education: Six different perspectives"
     },
     "Marginson, 2022d": {
       "doi": "",
@@ -92564,6 +92610,14 @@
       ],
       "title": "Aotearoa New Zealand’s Histories in the New Zealand Curriculum"
     },
+    "Ministère de l'Éducation Nationale, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "Les grands principes du système éducatif"
+    },
     "Ministério do Trabalho, 2017": {
       "doi": "",
       "isbn": "",
@@ -94786,6 +94840,14 @@
       ],
       "title": ""
     },
+    "Moxham & Fyfe, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "The Royal Society and the prehistory of peer review, 1665-1965"
+    },
     "Moyles, 2002": {
       "doi": "",
       "isbn": "",
@@ -96671,6 +96733,14 @@
         "wiki/facts/us/Next Generation Science Standards.md"
       ],
       "title": "A framework for K-12 science education: Practices, crosscutting concepts, and core ideas"
+    },
+    "National Science Board, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "Publications output: U.S. trends and international comparisons"
     },
     "National Science Education Standards, 1996": {
       "doi": "",
@@ -100162,6 +100232,7 @@
       "doi": "https://doi.org/10.1787/e808086f-en",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md",
         "wiki/arguments/journal-articles/Journal of Professional Capital and Community/Argument_Campbell_2026_JPCC.md",
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
@@ -117029,6 +117100,14 @@
       "seen_in": [],
       "title": "Reading comprehension on handheld devices versus on paper: A narrative review and meta-analysis of the medium effect and its moderators."
     },
+    "Salmi, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "The challenge of establishing world-class universities"
+    },
     "Salmi, 2023": {
       "doi": "https://doi.org/10.1016/j.worlddev.2018.04.015",
       "isbn": "",
@@ -120411,6 +120490,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Why do students use strategies that hurt their chances of academic success? A meta-analysis of antecedents of academic self-handicapping."
+    },
+    "Schwinges, 1992": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "Student education, student life"
     },
     "Schwonke, 2013": {
       "datasets": [
@@ -132758,7 +132845,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md",
+        "wiki/concepts/ethics-of-technology/Algorithmic Elitism.md"
       ],
       "title": "UT Ends Use of Algorithm to Evaluate Computer Science PhD Applicants"
     },
@@ -136949,6 +137037,14 @@
       ],
       "title": "Teaching and learning: Achieving quality for all"
     },
+    "UNESCO, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "Global convention on the recognition of qualifications concerning higher education"
+    },
     "UNESCO, 2021": {
       "doi": "",
       "isbn": "",
@@ -136981,6 +137077,14 @@
         "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Insights from the science of learning for education: leveraging scientific knowledge for innovations in teaching and learning"
+    },
+    "UNESCO, 2026": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "Global convention on higher education"
     },
     "UPCRC, 2008": {
       "doi": "",
@@ -137964,6 +138068,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Keeping At-Risk Students in School: A Systematic Review of College Retention Programs"
+    },
+    "Valenzuela, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "Disrupting curricula and pedagogies in Latin American universities: Six criteria for decolonising the university"
     },
     "Vallance & Wiz, 2008": {
       "doi": "",
@@ -139752,6 +139864,14 @@
         "wiki/concepts/educational-policy-reform/Workforce Development.md"
       ],
       "title": ""
+    },
+    "WIPO, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "Global innovation index 2025: Innovation at a crossroads"
     },
     "WTO, 2020": {
       "doi": "",
@@ -150273,6 +150393,24 @@
       ],
       "title": ""
     },
+    "中共中央马克思恩格斯列宁斯大林著作编译局, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [],
+      "title": "马克思恩格斯选集：第4卷"
+    },
+    "中华人民共和国中央人民政府, 2024a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [],
+      "title": "中国共产党第二十届中央委员会第三次全体会议公报"
+    },
+    "中华人民共和国中央人民政府, 2024b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [],
+      "title": "“数”说2023年全国教育事业发展"
+    },
     "中国北京, 2016": {
       "doi": "",
       "isbn": "",
@@ -150280,6 +150418,12 @@
         "wiki/facts/global/World Council of Comparative Education Societies.md"
       ],
       "title": ""
+    },
+    "中国工程院“创新人才”项目组, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [],
+      "title": "走向创新：创新型工程科技人才培养研究"
     },
     "临床医疗, 2025": {
       "doi": "",
@@ -150353,6 +150497,14 @@
         "wiki/facts/china/20th National Congress Report 2022.md"
       ],
       "title": "高举中国特色社会主义伟大旗帜为全面建设社会主义现代化国家而团结奋斗——在中国共产党第二十次全国代表大会上的报告"
+    },
+    "习近平, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "扎实推动教育强国建设"
     },
     "习近平, 2024": {
       "doi": "",
@@ -151374,6 +151526,14 @@
       ],
       "title": "高校的有组织科研与多学科研究：以国家重点实验室为例"
     },
+    "周洪宇, 2026": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "统筹教育强国、科技强国、人才强国建设的内涵、原则与路径"
+    },
     "周洪宇和李宇阳, 2024": {
       "doi": "",
       "isbn": "",
@@ -151612,6 +151772,12 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_HistoricalReflections.md"
       ],
       "title": ""
+    },
+    "国家知识产权局战略规划司和国家知识产权局知识产权发展研究中心, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [],
+      "title": "2022年中国专利调查报告"
     },
     "国际关系与批判学者, 2023": {
       "doi": "",
@@ -152529,6 +152695,14 @@
       ],
       "title": ""
     },
+    "徐建委, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+      ],
+      "title": "西汉立太学的过程与时间：兼及汉武帝太初以前的年代问题"
+    },
     "徐瑾劼和施莱歇尔, 2024": {
       "doi": "",
       "isbn": "",
@@ -153321,6 +153495,14 @@
         "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Li_2026_EDR.md"
       ],
       "title": "从三螺旋到教育科技人才一体：高等教育与创新发展"
+    },
+    "李立国等, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "经济增长视角下的高等教育层次结构变化"
     },
     "李等, 2025": {
       "doi": "",
@@ -154356,13 +154538,13 @@
       ],
       "title": "研究型大学“教育科技人才一体化”之内在逻辑及时代变易"
     },
-    "瞿振元, 2026": {
+    "瞿振元, 2025": {
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Jiangsu Higher Education/Argument_Wei_2026_JSHE.md"
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
       ],
-      "title": "统筹推进教育、科技、人才一体发展的体制机制改革初探"
+      "title": "教育强国的文化价值"
     },
     "石中英, 2017": {
       "doi": "",
@@ -155190,6 +155372,14 @@
         "wiki/persons/china/Fei Xiaotong.md"
       ],
       "title": ""
+    },
+    "贺钦和袁若南, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
+      ],
+      "title": "邓小平科技思想的历史贡献"
     },
     "资金规模, 2015": {
       "doi": "",

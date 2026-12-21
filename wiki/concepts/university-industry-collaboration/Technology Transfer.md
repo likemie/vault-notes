@@ -9,9 +9,9 @@ aliases:
 summary: "大学与科研机构将科学发现与工程知识转化为产业应用、商业产品及社会生产力的全过程。除以《拜杜法案》为核心的专利排他许可与衍生孵化路径外，战后信息技术体系亦证实了公共领域开源披露与人才流动的决定性作用；当代科技政策进一步依托敏捷授权协议与跨国联合实验室平台，将技术转移深度锚定于国家制造能力与战略性产业走廊。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 102
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/technology-transfer
@@ -70,6 +70,7 @@ related_concepts:
   - "[[Knowledge Spillover]]"
   - "[[University Spin-Out]]"
   - "[[EST Integrated Development]]"
+  - "[[Research Topic]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Developmental State]]"
@@ -91,6 +92,7 @@ related_persons:
   - "[[Fred Block]]"
 related_facts:
   - "[[Bayh-Dole Act of 1980]]"
+  - "[[Chinese National Laboratories]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[Bell Labs]]"
   - "[[Activate Fellowship]]"
@@ -122,12 +124,13 @@ related_arguments:
   - "[[Argument_Glitz_2020_AmEconRev]]"
   - "[[Argument_Thompson_et_al_2018_RP]]"
   - "[[Argument_He_Zhang_Wang_2026_EduEcon]]"
+  - "[[Argument_Qu_2026_MEM]]"
   - "[[Argument_King_2020_ECNUROE]]"
   - "[[Argument_OxfordUIDP_2019_UIPartnerships]]"
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -140,7 +143,7 @@ updated: 2026-12-20
 > 然而在现代创新体系视域下，技术转移包含多元互补的机制形态：
 > 1. **法定专利许可与衍生孵化模式** 依托知识产权清晰界定、排他许可及股权绑定激励高风险产业投资；
 > 2. **开源扩散与非专利技术转移机制** 依托公共领域披露、军方强制推行的第二供应商（[[Second-Sourcing]]）工艺共享及高层次科研人才跨界流动；[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, pp. 29–31)]]
-> 3. **国家实验室敏捷许可与实体制造锚定模式** 依托[[Cooperative Research and Development Agreement|合作研发协议]]（CRADA）与[[Other Transaction Authority|其它交易授权]]（OTA），建立统一标准化的跨校许可框架，破除行政法律壁垒，将公共研发成果迅速锚定于本土先进制造与战略产业；[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 34–35, 41)]]
+> 3. **[[Chinese National Laboratories|国家实验室]]敏捷许可与实体制造锚定模式** 依托[[Cooperative Research and Development Agreement|合作研发协议]]（CRADA）与[[Other Transaction Authority|其它交易授权]]（OTA），建立统一标准化的跨校许可框架，破除行政法律壁垒，将公共研发成果迅速锚定于本土先进制造与战略产业；[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 34–35, 41)]]
 > 4. **跨国走廊与联合平台模式** 依托顶尖[[Research Universities|研究型大学]]在海外设立的联合实验室、技术转移中心与联合[[Innovation Park|科技园区]]，将高新科技与工程标准直接嵌入双边产能合作与国家战略走廊。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 685–687)]]
 
 > [!concept-lens|notitle] 概念透镜
@@ -353,6 +356,7 @@ updated: 2026-12-20
 > | [[Argument_Mody_2017_MOH\|Mody (2017)]] | 1970–1990 年代美国微电子产学中心（[[Silicon Structures Project\|SSP]]、[[National Research and Resource Facility for Submicron Structures\|NRRFSS]]、CIS）与生物医疗跨界转化 | 历史档案考证与比较[[Process Tracing\|过程追踪]] | 外部用户占比、咨询辐射机构数与跨界专利许可成效 | 康奈尔 NRRFSS 外部用户达 60%（12% 工业界），为 40 余家机构提供微细加工建设咨询；基因枪成为康奈尔史上最高额专利版税技术转移；斯坦福 CIS 孵化出 Affymetrix DNA 微阵列芯片 | 定性历史档案证据分析 | 适用于重资产微纳加工平台型技术转移与向生命科学跨界转化情境 |
 > | [[Argument_Thompson_et_al_2018_RP\|Thompson et al. (2018)]] | 加州大学系统 1997–2007 年发明披露（含 61 件[[Research Tool\|科研工具]]与 527 件非工具发明） | [[Genetic Matching\|遗传匹配]]与[[Difference-in-Differences\|双重差分法]]（DID） | 商业许可对后续期刊引用的影响 | 全样本前三年累计增加 9.58 次引用（$p < 0.05$）；科研工具样本三年累计减少 14.20 次引用（$p < 0.01$） | 全样本三年累计 $SE = 4.29$；科研工具三年累计 $SE = 2.05$ | 揭示大学技术许可对学术知识流动的异质性影响，受限于单一公立大学系统 |
 > | [[Argument_He_Zhang_Wang_2026_EduEcon\|何勤等 (2026)]] | 2016—2023 年中国 30 个省市面板（$N=240$） | [[Difference-in-Differences\|双重差分法]]与中介机制检验 | 技术合同成交数（成果转移）与发明专利授权数相反数（转化损耗代理） | 强基计划对专利相反数系数 $-1.069$（$SE=0.383$）、后者对一体化系数 $-0.053$（$SE=0.005$）；对技术合同数系数 $1.071$（$SE=0.333$）、后者对一体化系数 $0.044$（$SE=0.007$） | 均 $p<0.01$ | 以省级发明专利授权数相反数作为转化损耗代理变量，属中观间接测度 |
+> | [[Argument_Qu_2026_MEM\|瞿振元 (2026)]] | 2022 年中国发明专利 | 引用《2022 年中国专利调查报告》 | 发明专利产业化率与转让费 | 全国产业化率 36.7%，高校 3.9%，企业 48.1%。转让费低于 10 万元的比例超过 90% | — | 转让费分布与产业化率衡量不同环节，所引资料未明确低价转让比例的统计范围 |
 
 ---
 
@@ -388,3 +392,4 @@ updated: 2026-12-20
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 揭示高校技术转移与企业联络专员通过把握科学细节深度并剔除无效专利，提升产学资源转化效率（pp. 1248–1249）。
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 综述 7 篇技术转移人员实证研究，揭示其私营履历转向、双重逻辑边界维护及改变信用循环速率与数据出售捷径的作用机制。
 > - [[Argument_He_Zhang_Wang_2026_EduEcon|何勤等 (2026)]] — 在省级面板中以技术合同成交数和发明专利授权数相反数作为中介变量，检验[[Strengthening Basic Disciplines Program|强基计划]]通过促进科技成果转化推动[[EST Integrated Development|教育科技人才一体化发展]]。
+> - [[Argument_Qu_2026_MEM|瞿振元 (2026)]] — 以高校与企业发明专利产业化率的差距讨论[[Research Topic|研究选题]]，建议企业在立项前提出具体技术难题。

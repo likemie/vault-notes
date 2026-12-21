@@ -7,7 +7,7 @@ title: "Argument_Wei_2026_JSHE"
 argument_key: "Argument_Wei_2026_JSHE"
 argument_display_title: "省级政府教育科技人才注意力配置差异与治理逻辑研究——基于31个省份的“十五五”规划文本分析"
 argument_kind: "journal-article"
-argument_related_count: 33
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Network Centrality]]"
   - "[[Content Validity]]"
   - "[[Convergent and Discriminant Validity]]"
+  - "[[Strategic Scientists]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Scientific Literacy]]"
   - "[[Discourse]]"
@@ -69,7 +70,8 @@ related_persons:
   - "[[William Ocasio]]"
 related_facts:
   - "[[20th National Congress Report 2022]]"
-related_arguments: []
+related_arguments:
+  - "[[Argument_Qu_2026_MEM]]"
 sources:
   - "[[sources/Wei_2026_JSHE/Wei_2026_JSHE|Wei_2026_JSHE]]"
 status: active
@@ -97,7 +99,7 @@ updated: 2026-12-21
 > - **政策文本挖掘量化测度** 依托大样本政策文本，结合[[Latent Dirichlet Allocation|潜在狄利克雷分配]]（Latent Dirichlet Allocation, LDA）模型、[[Network Analysis|社会网络分析]]与[[Content Analysis|内容分析法]]，揭示体育政策（刘顺等, 2025）、人才政策（顾帅等, 2026）、乡村振兴（彭小兵和彭洋, 2022）、数据治理（姚怡帆和许正中, 2024）与企业创新（李佳霖和董嘉昌, 2023）中的选择性关注规律。
 
 > [!line-b] 既有研究脉络二：教育科技人才一体化的三重面向
-> - **理论逻辑与历史演进** 涵盖教育—人才—科技自然逻辑与科技—人才—教育逆向整合路径（瞿振元, 2026），以及从平行部署、恢复调整到战略形成与全面推进的阶段嬗变（孙景昊和姜朝晖, 2025）。
+> - **理论逻辑与历史演进** 涵盖教育—人才—科技自然逻辑与科技—人才—教育逆向整合路径（[[Argument_Qu_2026_MEM|瞿振元, 2026]]），以及从平行部署、恢复调整到战略形成与全面推进的阶段嬗变（孙景昊和姜朝晖, 2025）。
 > - **制度设计与治理机制** 识别政府引导社会氛围、政府支撑市场环境与政社共促产业培育三类融合路径（钱春琳等, 2025），提出通过权力集成、制度集成与主体集成克服碎片化权威（冯定国和吴江, 2025）。
 > - **组织实践与行动逻辑** 分析[[Research Universities|研究型大学]]如何守持人才培养与知识创新的不易本质，同时以变易姿态响应时代需求（眭依凡等, 2025）。
 
@@ -177,7 +179,7 @@ updated: 2026-12-21
 > | T13 | 国家级, 科技型, 技术创新 | 科技一体化 | 科技指数 |
 > | T14 | 评审, 科研人员, 配套改革 | 科研体制改革 | 工具指数 |
 > | T15 | 潜质, 工业, 薪酬 | 产业人才激励 | 人才指数 |
-> | T16 | 高等, 战略科学家, 研究型 | 战略科学家 | 人才指数 |
+> | T16 | 高等, [[Strategic Scientists\|战略科学家]], 研究型 | 战略科学家 | 人才指数 |
 > | T17 | 柔性, 认定, 多元化 | 柔性引才机制 | 人才指数 |
 > | T18 | 高层次, 法治, 文化 | 人才生态环境 | 人才指数 |
 > | T19 | 研究, 构建, 基础 | 基础研究布局 | 科技指数 |

@@ -4318,5 +4318,17 @@
       "sentence": "以清华大学该计划为例（清华大学求真书院, 2023），未通过关键节点考核的学生会经由跨界专家委员会多方评议后，从本博贯通培养通道有序分流至常规专业或更为契合其能力结构的发展路径，避免简单的一刀切淘汰，并为确属无法匹配创新能力要求的学生提供转轨路径与衔接支持，确保退出过程合理化与结果科学化。",
       "target": "wiki/concepts/political-economy-geopolitics/Critical Junctures.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md": [
+    {
+      "sentence": "十六大将发展教育和科学事业列入文化建设。",
+      "target": "wiki/concepts/comparative-education/Development Education.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md": [
+    {
+      "sentence": "当前全球教育中心呈现知识生产多元化、组织形态复合化与影响机制规则化三大趋势；中国建设世界重要教育中心，需以“两个结合”统一认知合法性与价值正当性，以全学段贯通、分类发展与数字治理增强可持续制度承载能力，并以标准共建、资历互认、数字平台与多边合作机制构建制度网络，提升全球教育治理参与及教育公共产品供给能力。",
+      "target": "wiki/concepts/political-economy-geopolitics/Governing by Numbers.md"
+    }
   ]
 }

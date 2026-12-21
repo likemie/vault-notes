@@ -6,19 +6,31 @@ summary: "中国于2023年3月提出的重要国际倡议，主张尊重世界�
 type: fact
 subtype: policy
 region: "china"
+fact_region: "china"
+fact_kind: "policy"
+fact_related_count: 6
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dbeafe"
 issuing_organization: ""
 tags:
   - policy/national-strategy
   - theme/global-education-governance
   - region/china
   - region/global
-related_concepts: []
+related_concepts:
+  - "[[Important World Education Center]]"
+  - "[[International Education]]"
+  - "[[Dialogue in Education]]"
+  - "[[Knowledge Legitimacy]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[Outline of Building a Leading Education Nation 2024-2035]]"
+related_arguments:
+  - "[[Argument_Pang_2026_EDR]]"
 confidence: medium
 status: draft
 created: 2026-12-21
@@ -31,15 +43,15 @@ updated: 2026-12-21
 > - **发布时间 / 发布主体** 2023年3月，习近平总书记在中国共产党与世界政党高层对话会上发表主旨讲话时提出。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 > - **适用地区 / 对象** 面向全球多元文明共同体与国际人文、教育交流合作领域。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 > - **问题背景** 在全球力量结构再平衡与多元文明互动深化的背景下，回应文明隔阂、文明冲突与文明优越论带来的国际交往挑战。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
-> - **制度位置** 与建设世界重要教育中心及《教育强国建设规划纲要（2024—2035年）》相互呼应，共同构成中国参与全球教育治理与文明对话的顶层价值遵循。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
+> - **制度位置** 与建设[[Important World Education Center|世界重要教育中心]]及《[[Outline of Building a Leading Education Nation 2024-2035|教育强国建设规划纲要]]（2024—2035年）》相互呼应，共同构成中国参与全球教育治理与文明对话的顶层价值遵循。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 
 ---
 
 > [!claim] 政策核心
-> 全球文明倡议倡导尊重世界文明多样性，坚持文明平等、互鉴、对话、包容，以文明交流超越文明隔阂、文明互鉴超越文明冲突、文明包容超越文明优越，为多元中心共构背景下的国际教育交流与合作奠定价值基础。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
+> 全球文明倡议倡导尊重世界文明多样性，坚持文明平等、互鉴、对话、包容，以文明交流超越文明隔阂、文明互鉴超越文明冲突、文明包容超越文明优越，为多元中心共构背景下的[[International Education|国际教育]]交流与合作奠定价值基础。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 
 > [!policy-design] 政策设计
-> - **政策目标** 推动全球范围内尊重文明多样性与加强国际人文交流合作，支持中国以具有主体性的教育理念和制度方案平等参与世界教育对话。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
+> - **政策目标** 推动全球范围内尊重文明多样性与加强国际人文交流合作，支持中国以具有主体性的教育理念和制度方案平等参与世界[[Dialogue in Education|教育对话]]。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 > - **适用对象** 各国政府、教育与文化机构、国际组织及跨国学术共同体。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 > - **政策工具** 多边人文交流、教育国际合作与全球治理议题协商机制。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 > - **约束机制** 以国际倡导、价值共识与平等协商为主要推进方式。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]

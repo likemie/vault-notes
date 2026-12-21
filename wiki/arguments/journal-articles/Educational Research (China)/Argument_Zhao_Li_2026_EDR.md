@@ -22,8 +22,8 @@ tags:
   - method/mixed
 related_concepts:
   - "[[Heterogeneity]]"
-  - "[[Leading Country in Education]]"
   - "[[EST Integrated Development]]"
+  - "[[Leading Country in Education]]"
   - "[[Total Factor Productivity]]"
   - "[[Document]]"
   - "[[New Quality Productive Forces]]"
@@ -74,20 +74,21 @@ related_facts:
   - "[[Double First-Class Initiative]]"
   - "[[National Innovation-Driven Development Strategy]]"
   - "[[Title System Reform Opinion 2017]]"
+  - "[[Chinese National Laboratories]]"
 related_arguments: []
 sources:
   - "[[sources/Zhao_Li_2026_EDR/Zhao_Li_2026_EDR|Zhao_Li_2026_EDR]]"
 part_of:
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Zhao_Li_2026_EDR"
 argument_key: "Argument_Zhao_Li_2026_EDR"
 argument_display_title: "教育科技人才一体发展何以促进经济增长"
 argument_kind: "journal-article"
-argument_related_count: 48
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -101,7 +102,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 教育、科技、人才“三位一体”协同推进对宏观经济增长究竟产生多大促进效应，其内部传导机制与国别收入[[Heterogeneity|异质性]]如何表现？在全球竞争格局中，中国教育科技人才一体发展处于何种相对位置？面向 2035 年建成[[Leading Country in Education|教育强国]]、科技强国与人才强国的战略目标，中国达到较高协调等级还需多久，其间存在哪些体制性制约？
+> 教育、科技、人才“三位一体”协同推进对宏观经济增长究竟产生多大促进效应，其内部传导机制与国别收入[[Heterogeneity|异质性]]如何表现？在全球竞争格局中，中国[[EST Integrated Development|教育科技人才一体发展]]处于何种相对位置？面向 2035 年建成[[Leading Country in Education|教育强国]]、科技强国与人才强国的战略目标，中国达到较高协调等级还需多久，其间存在哪些体制性制约？
 
 > [!claim] 核心主张
 > 教育科技人才一体发展（[[EST Integrated Development]]）对宏观经济增长具有稳健的促进作用，主要经由提升[[Total Factor Productivity|全要素生产率]]（Total Factor Productivity, TFP）实现创新驱动增长，且促进红利在中低收入与中高收入国家最为突出。1999–2020 年间，中国教育—科技—人才耦合协调度排名从第 31 位升至第 8 位，为样本中进步最快的国家；预测 2033 年突破 0.8 达到良好协调，2035 年升至 0.856，但距离优质协调仍存差距。
@@ -453,7 +454,7 @@ issuing_organization: ""
 > 1. **对标更高协调目标，构建一体发展新格局**
 >    - **强化顶层设计** 制定国家层面“十五五”教育科技人才一体发展规划及配套行动计划，推动各地出台实施方案。
 >    - **深化[[Horizontal Coordination|跨部门协同]]联动** 国家层面建设数据共享平台，区域层面建设创新联合体与科教产融合园区，机构层面鼓励共建现代产业学院与卓越工程师学院。
->    - **深化关键领域改革** 破除“五唯”顽疾，建立以质量、贡献、绩效为导向的评价机制；保障基础研究投入，发挥国家实验室与“双一流”高校核心作用。
+>    - **深化关键领域改革** 破除“五唯”顽疾，建立以质量、贡献、绩效为导向的评价机制；保障基础研究投入，发挥[[Chinese National Laboratories|国家实验室]]与“双一流”高校核心作用。
 > 2. **聚焦 TFP 提升，强化创新驱动经济增长力**
 >    - **强化教育支撑与拔尖培养** 扩大面向国家战略需求的理工农医关键领域人才培养规模，建立学科专业动态调整及需求预警响应机制，培育应用型、复合型与[[Original Innovation Capability|原始创新]]型人才。
 >    - **突出企业创新主体地位** 支持领军企业联合高校、科研院所组建创新联合体承担国家重大科技项目，推动需求导向研发与科技成果向现实生产力转化。

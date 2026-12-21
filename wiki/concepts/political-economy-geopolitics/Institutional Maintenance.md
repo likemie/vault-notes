@@ -9,7 +9,7 @@ aliases:
 summary: "历史制度主义与组织制度理论中解释制度长效存续的核心构念；批判将制度延续归因于静态路径依赖或机械惯性的观点，阐明制度面对外部冲击时，依赖内部受益联盟持续的主动政治调适、资源动员与规则修补以实现功能性再生产。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,7 +24,7 @@ related_concepts:
   - "[[Institutional Drift]]"
   - "[[Industrial District]]"
   - "[[Determinism]]"
-  - "[[Champ]]"
+  - "[[Institutional Competition]]"
   - "[[Organized Scientific Research]]"
   - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Little Science]]"
@@ -41,6 +41,7 @@ related_theories:
   - "[[Institutional Work]]"
   - "[[Varieties of Capitalism]]"
   - "[[Theory of Gradual Institutional Change]]"
+  - "[[Institutional Logics]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-22
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -109,11 +110,11 @@ updated: 2026-12-20
 > > [!claim] Thelen, K.
 > > **在通用标准与微观弹性间重构均衡** 2005 年德国职教法改革展现了制度维护的典型策略：为平息雇主因成本过高产生的退场冲动，立法者在保持全国统一职业资格标准的前提下，赋予企业模块化选修空间并精简审批层级；这种以适度弹性换取体制忠诚的做法，使制度在吸纳新兴产业需求的同时守住了[[Collective Skill Formation|集体技能形成]]的核心根基。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 254–256)]]
 
-> [!concept-proposition] 命题三｜组织[[Champ|场域]]的制度维护通过规则与资源体系的博弈调适决定新旧制度嵌入成效
+> [!concept-proposition] 命题三｜组织领域的制度维护通过规则与资源体系的[[Institutional Competition|制度博弈]]调适决定新旧制度嵌入成效
 > **[[Institutional Work|制度工作视角]]下的规则博弈** 结合[[Institutional Work|制度工作]]框架，剖析高校科研载体在新旧制度并存期如何通过规则调适维系组织合法性与运行效能。
 >
 > > [!claim] [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]
-> > **[[Organized Scientific Research|有组织科研]]载体嵌入期的规则博弈与制度维护** 在制度工作视角下，制度维护依托规则与资源体系巩固制度的日常运转；当高校[[Organized Scientific Research|有组织科研]]载体嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]进入中期阶段，传统学院[[Little Science|小科学]]逻辑与[[Big Science|大科学]]任务逻辑在组织建制（独立型、空壳型与竞争型）、人事聘任（声誉、编制与单轨晋升约束）及评价考核（“五唯”个体竞争与集体发展性评价冲突）三个维度产生碰撞，规则博弈的调适结果直接决定新型科研载体能否实现稳定的制度维护。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 107, 111–113)]]
+> > **[[Organized Scientific Research|有组织科研]]载体嵌入期的规则博弈与制度维护** 在制度工作视角下，制度维护依托规则与资源体系巩固制度的日常运转；当高校[[Organized Scientific Research|有组织科研]]载体嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]进入中期阶段，传统学院[[Little Science|小科学]]逻辑与[[Big Science|大科学]]任务逻辑在组织运行（独立运行、虚体运行与竞争运行）、人事聘任（声誉、编制与单一通道约束）及评价考核（五唯个体竞争与集体发展性评价冲突）三个维度产生碰撞，规则博弈的调适结果直接决定新型科研载体能否实现稳定的制度维护。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 107, 111–113)]]
 
 ---
 
@@ -156,7 +157,8 @@ updated: 2026-12-20
 > | [[Institutional Conversion]] | 概念 | 演化形态：通过重新解释或转换既有制度工具用途以实现维护目标的制度机制。 |
 > | [[Institutional Drift]] | 概念 | 防范对象：因缺乏主动制度维护而在环境变迁中发生实际功能变质的[[Alienation\|异化]]状态。 |
 > | [[Institutional Complementarity]] | 概念 | 结构基础：不同制度领域之间的互补协同，为行动者提供了承担维护成本的理性动力。 |
-> | [[Organized Scientific Research]] | 概念 | 经验场域：高校有组织科研载体嵌入国家战略科技力量体系中通过规则博弈寻求制度维护。 |
+> | [[Institutional Competition]] | 概念 | 博弈机制：新旧[[Institutional Logics\|制度逻辑]]在组织、人事与评价规则层面的持续博弈直接制约制度维护成效。 |
+> | [[Organized Scientific Research]] | 概念 | 经验载体：高校有组织科研载体嵌入国家战略科技力量体系中通过规则博弈寻求制度维护。 |
 > | [[Kathleen Thelen]] | 人物 | 代表学者：系统提出制度主动维护命题、奠定当代渐进制度演化理论的政治经济学家。 |
 > | [[Wolfgang Streeck]] | 人物 | 合作学者：与瑟伦共同开创现代历史制度主义渐进变迁与制度维护理论框架。 |
 > | [[German Dual Education System]] | 事实 | 核心经验载体：依托劳资政各方主动政治协商与立法重组实现百年制度存续的代表性案例。 |

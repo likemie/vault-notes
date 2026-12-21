@@ -56,6 +56,7 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[20th National Congress Report 2022]]"
+  - "[[Strategy for Invigorating China Through Science and Education]]"
   - "[[National Innovation-Driven Development Strategy]]"
 related_arguments: []
 sources:
@@ -63,14 +64,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Zhao_Liu_2026_EDR"
 argument_key: "Argument_Zhao_Liu_2026_EDR"
 argument_display_title: "教育科技人才一体化赋能中国式现代化发展的路径与机制——经济增长质量的调节作用"
 argument_kind: "journal-article"
-argument_related_count: 32
+argument_related_count: 33
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -171,7 +172,7 @@ issuing_organization: ""
 > - **2023–2025 — 一体化理论阐释升温但实证匮乏** 国内研究揭示了一体化统筹与中国式现代化的内在统一逻辑（张炜等, 2023）、国际经验启示（薛卉, 2024）与科教兴国三十周年战略意义（姜澄和郑刚, 2025）；前期聚焦单一要素（郑刚和宋晓波, 2023；曲永义, 2025）或教育人力资本门槛效应（赵红霞和朱惠, 2021）的实证研究，仍将三者视为独立系统割裂处理。
 
 > [!sub-claim] 2. 历史与战略都要求三要素同步推进
-> 回顾英国第一次工业革命、德美第二次电气化变革至战后信息技术革命与全球科教中心迭代，教育、科技、人才三者协同始终是现代化进程的核心驱动力。立足我国现实，[[20th National Congress Report 2022|党的二十大报告]]将科教兴国战略、人才强国战略与[[National Innovation-Driven Development Strategy|创新驱动发展战略]]统筹部署：科教兴国强调教育与科技协同，人才强国突出人才引领，创新驱动聚焦科技与人才融合。一体化改革将分散在部门间的政策目标整合，用以破解关键核心技术受制、创新人才结构性短缺与教育供给失衡等现实瓶颈。
+> 回顾英国第一次工业革命、德美第二次电气化变革至战后信息技术革命与全球科教中心迭代，教育、科技、人才三者协同始终是现代化进程的核心驱动力。立足我国现实，[[20th National Congress Report 2022|党的二十大报告]]将[[Strategy for Invigorating China Through Science and Education|科教兴国战略]]、人才强国战略与[[National Innovation-Driven Development Strategy|创新驱动发展战略]]统筹部署：科教兴国强调教育与科技协同，人才强国突出人才引领，创新驱动聚焦科技与人才融合。一体化改革将分散在部门间的政策目标整合，用以破解关键核心技术受制、创新人才结构性短缺与教育供给失衡等现实瓶颈。
 
 > [!sub-claim] 3. 协同增益、增长质量与区域差异推出三项假设
 

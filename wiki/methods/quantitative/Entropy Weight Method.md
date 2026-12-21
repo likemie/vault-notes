@@ -22,13 +22,13 @@ tags:
   - weighting
 related_concepts:
   - "[[Construct]]"
+  - "[[EST Integrated Development]]"
   - "[[Unit of Analysis]]"
   - "[[Construct Validity]]"
   - "[[Content Validity]]"
   - "[[Variable]]"
   - "[[Causality]]"
   - "[[Document]]"
-  - "[[EST Integrated Development]]"
   - "[[New Quality Productive Forces]]"
 related_theories: []
 related_methods:
@@ -50,7 +50,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -59,7 +59,7 @@ updated: 2026-12-20
 > 熵值法（Entropy Weight Method, EWM，又称熵权法）是一种基于信息论熵值概念的客观赋权方法。该方法首先对多维原始指标矩阵进行无量纲标准化，计算各评价对象在单项指标下的数值比重，再求解该指标的信息熵 $e_j$ 与差异系数 $d_j = 1 - e_j$，最终以差异系数占比确定客观权重 $w_j$。指标在样本间的离散程度越大，信息熵越低，提供的区分信息越多，获得的权重越高。[[Argument_Zhao_Li_2026_EDR|(赵心慧和李志明, 2026)]]
 
 > [!method-scope] 方法范围
-> - **测量或估计对象** 多指标综合评价体系中各三级指标的客观相对权重，常用于测度国家或区域层面的复合[[Construct|构念]]（如教育科技人才一体发展）。
+> - **测量或估计对象** 多指标综合评价体系中各三级指标的客观相对权重，常用于测度国家或区域层面的复合[[Construct|构念]]（如[[EST Integrated Development|教育科技人才一体发展]]）。
 > - **问题类型** 客观权重分配与综合指数合成。
 > - **[[Unit of Analysis|分析单位]]** 具备多指标面板或截面数据的国家、省份、城市、高校或项目单元。
 > - **输入数据** $n$ 个评价对象、$m$ 个正向或负向连续指标构成的原始数值矩阵 $X = (x_{ij})_{n \times m}$。

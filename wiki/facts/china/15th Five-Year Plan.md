@@ -21,10 +21,10 @@ tags:
   - policy/national-strategy
   - theme/innovation-policy
 related_concepts:
+  - "[[EST Integrated Development]]"
   - "[[Alienation]]"
   - "[[Educational Level]]"
   - "[[Network Centrality]]"
-  - "[[EST Integrated Development]]"
   - "[[Construct]]"
 related_theories:
   - "[[Attention-Based View]]"
@@ -53,7 +53,7 @@ updated: 2026-12-21
 ---
 
 > [!claim] 政策核心
-> “十五五”规划将基本形成教育科技人才一体发展格局纳入核心目标任务，要求省级政府统筹配置教育发展、科技创新与人才引育资源，并在地方规划纲要中转化为具体的量化指标、项目布局与制度安排。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
+> “十五五”规划将基本形成[[EST Integrated Development|教育科技人才一体发展]]格局纳入核心目标任务，要求省级政府统筹配置教育发展、科技创新与人才引育资源，并在地方规划纲要中转化为具体的量化指标、项目布局与制度安排。[[Argument_Wei_2026_JSHE|(魏韵等, 2026)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 基本形成教育、科技、人才一体发展格局，重塑区域发展动能与治理体系。

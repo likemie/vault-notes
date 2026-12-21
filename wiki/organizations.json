@@ -3968,6 +3968,13 @@
         "wiki/facts/spain/Organic Law on the General Organization of the Education System 1990.md"
       ]
     },
+    "Central Committee of the Communist Party of China": {
+      "seen_in": [
+        "wiki/facts/china/15th Five-Year Plan.md",
+        "wiki/facts/china/20th National Congress Report 2022.md",
+        "wiki/facts/china/Communique of the Third Plenary Session of the 20th CPC Central Committee.md"
+      ]
+    },
     "Council of the European Union": {
       "seen_in": [
         "wiki/facts/eu/EU Key Competences for Lifelong Learning.md",
@@ -4008,12 +4015,6 @@
         "wiki/facts/spain/Bourbon Reforms.md",
         "wiki/facts/spain/Expulsion of the Jesuits 1767.md",
         "wiki/facts/spain/Royal Decree on Slaves 1789.md"
-      ]
-    },
-    "Central Committee of the Communist Party of China": {
-      "seen_in": [
-        "wiki/facts/china/15th Five-Year Plan.md",
-        "wiki/facts/china/20th National Congress Report 2022.md"
       ]
     },
     "Department for Science, Innovation and Technology": {
@@ -4664,6 +4665,11 @@
     "丹麦议会（Folketinget） / 丹麦教育部（Undervisningsministeriet）": {
       "seen_in": [
         "wiki/facts/denmark/Danish Act on Transparency 2002.md"
+      ]
+    },
+    "全国科学技术大会": {
+      "seen_in": [
+        "wiki/facts/china/Strategy for Invigorating China Through Science and Education.md"
       ]
     },
     "匈牙利国家教育署（National Education Authority of Hungary / Oktatási Hivatal）": {

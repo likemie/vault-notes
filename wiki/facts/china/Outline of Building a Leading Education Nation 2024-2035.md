@@ -9,9 +9,9 @@ subtype: policy
 region: "china"
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 11
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: ""
 tags:
@@ -30,10 +30,12 @@ related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Strategy for Invigorating China Through Science and Education]]"
   - "[[National Innovation-Driven Development Strategy]]"
 related_arguments:
   - "[[Argument_Qian_Cao_2026_EDR]]"
   - "[[Argument_Ding_Gu_2026_EDR]]"
+  - "[[Argument_Zhang_Wei_2026_EDR]]"
 confidence: medium
 status: draft
 created: 2026-12-20
@@ -44,7 +46,7 @@ updated: 2026-12-21
 
 > [!policy-context] 政策背景
 > - **适用地区 / 对象** 中国各级各类教育体系与[[Top-Notch Innovative Talent|拔尖创新人才]]培养工作（规划周期 2024—2035 年）。
-> - **制度位置** 在深入实施科教兴国战略、人才强国战略与[[National Innovation-Driven Development Strategy|创新驱动发展战略]]背景下，将教育、科技、人才作为系统支撑的规划纲要。[[Argument_Qian_Cao_2026_EDR|(钱佳和曹义兰, 2026)]]
+> - **制度位置** 在深入实施[[Strategy for Invigorating China Through Science and Education|科教兴国战略]]、人才强国战略与[[National Innovation-Driven Development Strategy|创新驱动发展战略]]背景下，将教育、科技、人才作为系统支撑的规划纲要。[[Argument_Qian_Cao_2026_EDR|(钱佳和曹义兰, 2026)]]
 
 ---
 

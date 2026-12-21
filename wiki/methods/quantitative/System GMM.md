@@ -10,7 +10,7 @@ summary: "面向“大N小T”动态面板数据的广义矩估计方法，将�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 12
+method_related_count: 14
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Internal Validity]]"
   - "[[Null Hypothesis]]"
+  - "[[EST Integrated Development]]"
 related_theories:
   - "[[Path Dependence]]"
 related_methods:
@@ -33,6 +34,7 @@ related_methods:
   - "[[Instrumental Variables]]"
   - "[[Standard Error]]"
   - "[[Natural Experiment]]"
+  - "[[Robust Standard Error]]"
   - "[[Sample Size Determination]]"
 related_instruments: []
 related_persons: []
@@ -43,7 +45,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -69,7 +71,7 @@ updated: 2026-12-20
 > [!method-stack] 方法层级
 > - **上位方法** 广义矩估计（Generalized Method of Moments, GMM）与动态面板计量框架。
 > - **前置步骤** 静态双向[[Fixed-Effect Model|固定效应模型]]基准估计、面板平衡性与缺失值处理、潜在内生性来源论证。
-> - **变体与扩展** 差分 GMM（Difference GMM，仅使用差分方程）、一步法与两步法 System GMM（两步法需配合 Windmeijer 稳健标准误修正）。
+> - **变体与扩展** 差分 GMM（Difference GMM，仅使用差分方程）、一步法与两步法 System GMM（两步法需配合 Windmeijer [[Robust Standard Error|稳健标准误]]修正）。
 
 ---
 
@@ -139,5 +141,5 @@ updated: 2026-12-20
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在稳健性检验中采用动态面板系统 GMM（$N=2{,}728$）缓解教育科技人才一体发展与经济增长间的联立性偏误和遗漏变量问题，核心系数为 `0.108***`，`AR(1)` $p=0.000$、`AR(2)` $p=0.200$、`Sargan` $p=1.000$。
+> - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在稳健性检验中采用动态面板系统 GMM（$N=2{,}728$）缓解[[EST Integrated Development|教育科技人才一体发展]]与经济增长间的联立性偏误和遗漏变量问题，核心系数为 `0.108***`，`AR(1)` $p=0.000$、`AR(2)` $p=0.200$、`Sargan` $p=1.000$。
 > - [[Argument_Zhao_Liu_2026_EDR|赵红霞和刘畅 (2026)]] — 引入中国式现代化一阶滞后项（$0.0395, p=0.043$）构建系统 GMM（$N=155$），验证核心系数仍为正（$0.289^{**}$，Hansen $p=0.420$，AR(2) $p=0.715$）。

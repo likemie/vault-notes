@@ -12,7 +12,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 47
+fact_related_count: 48
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -56,6 +56,7 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[1952 Reorganization of Chinese Universities]]"
+  - "[[Strategy for Invigorating China Through Science and Education]]"
   - "[[Project 211]]"
   - "[[Project 985]]"
   - "[[China Basic Education Curriculum Reform]]"
@@ -108,7 +109,7 @@ updated: 2026-12-21
 >   - **1949** 中央人民政府教育部成立，统一接收并改造旧有公私立学校与教会院校。
 >   - **1952** 实施[[1952 Reorganization of Chinese Universities|全国高校院系调整]]，参照苏联模式强化工科、师范与农医等单科性专门学院建设。
 >
-> - **1978–2012** **体制转轨、科教兴国战略与九年义务教育普及**
+> - **1978–2012** **体制转轨、[[Strategy for Invigorating China Through Science and Education|科教兴国战略]]与九年义务教育普及**
 >
 >   推进中央与地方分级管理体制改革，实施“[[Project 211|211 工程]]”与“[[Project 985|985 工程]]”重点建设战略，启动新世纪基础教育课程改革，实现九年免费义务教育全覆盖。[[Argument_Ryan_2010_ChineseLearner|(Ryan, 2010)]]
 >

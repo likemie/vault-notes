@@ -8,19 +8,32 @@ summary: "联合国教科文组织于2019年11月通过的全球性高等教育�
 type: fact
 subtype: policy
 region: "global"
-issuing_organization: "UNESCO"
+fact_region: "global"
+fact_kind: "policy"
+fact_related_count: 7
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dbeafe"
+issuing_organization: "[[UNESCO]]"
 tags:
   - policy/international-agreement
   - theme/global-education-governance
   - level/higher-education
   - region/global
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Learning Outcomes]]"
+  - "[[International Qualification Recognition]]"
+  - "[[Important World Education Center]]"
+related_theories:
+  - "[[Triadic Coupling Framework of Education Centers]]"
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[UNESCO]]"
+  - "[[ASEAN Qualifications Reference Framework]]"
+related_arguments:
+  - "[[Argument_Pang_2026_EDR]]"
 confidence: medium
 status: draft
 created: 2026-12-21
@@ -30,7 +43,7 @@ updated: 2026-12-21
 ---
 
 > [!policy-context] 政策背景
-> - **发布时间 / 发布主体** 2019年11月25日由联合国教科文组织（United Nations Educational, Scientific and Cultural Organization, UNESCO）通过。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
+> - **发布时间 / 发布主体** 2019年11月25日由[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）通过。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 > - **适用地区 / 对象** 面向全球高等教育体系、学位与资历认可机构、高校及跨境流动学习者。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 > - **问题背景** 随着学历资格、数字课程、在线学习与科研成果的跨境流动持续扩大，传统仅依赖人员实体迁移的学历互认方式已难以覆盖多元学习路径。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 > - **制度位置** 构成全球高等教育资历互认、质量保障与多边规则协商的国际制度框架。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
@@ -38,7 +51,7 @@ updated: 2026-12-21
 ---
 
 > [!claim] 政策核心
-> 《承认高等教育相关资历全球公约》通过确立跨国通用的资历认可原则并将非传统学习与既往学习纳入框架，推动高等教育跨境流动由人员实体迁移拓展至课程、学分、资格与学习成果的制度化转换。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
+> 《承认高等教育相关资历全球公约》通过确立跨国通用的资历认可原则并将非传统学习与既往学习纳入框架，推动高等教育跨境流动由人员实体迁移拓展至课程、学分、资格与[[Learning Outcomes|学习成果]]的制度化转换。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 建立可协商、可实施的全球高等教育资历认可框架，支撑学习成果的跨境衔接与公平认可。[[Argument_Pang_2026_EDR|(庞加欣, 2026)]]

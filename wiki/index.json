@@ -1832,6 +1832,18 @@
     ]
   },
   {
+    "title": "Knowledge Legitimacy",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Knowledge Legitimacy.md",
+    "aliases": [
+      "知识合法性",
+      "认知合法性",
+      "价值正当性",
+      "Epistemic Legitimacy",
+      "Value Justification"
+    ]
+  },
+  {
     "title": "Language Income Premium",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Language Income Premium.md",
@@ -12515,6 +12527,14 @@
     ]
   },
   {
+    "title": "Algorithmic Elitism",
+    "type": "concept",
+    "path": "wiki/concepts/ethics-of-technology/Algorithmic Elitism.md",
+    "aliases": [
+      "算法精英主义"
+    ]
+  },
+  {
     "title": "Blackstone's Ratio",
     "type": "concept",
     "path": "wiki/concepts/ethics-of-technology/Blackstone's Ratio.md",
@@ -13167,6 +13187,15 @@
     ]
   },
   {
+    "title": "Higher Education Enrollment Structure by Level",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Higher Education Enrollment Structure by Level.md",
+    "aliases": [
+      "高等教育招生层次结构",
+      "高等教育招生层次分布"
+    ]
+  },
+  {
     "title": "Higher Education Massification",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Higher Education Massification.md",
@@ -13694,6 +13723,16 @@
       "尺度分析",
       "scale analysis in higher education",
       "空间尺度"
+    ]
+  },
+  {
+    "title": "School Preparation and Workplace Talent Development",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/School Preparation and Workplace Talent Development.md",
+    "aliases": [
+      "学校育材与岗位成才",
+      "学校育材",
+      "岗位成才"
     ]
   },
   {
@@ -17411,6 +17450,7 @@
     "path": "wiki/concepts/political-economy-geopolitics/EST Integrated Development.md",
     "aliases": [
       "教育科技人才一体化发展",
+      "教育科技人才一体发展",
       "Education-Science-Technology-Talent Integration",
       "EST一体化"
     ]
@@ -26992,6 +27032,17 @@
       "Tianxia",
       "world-centric tianxia",
       "以世界为中心的天下观"
+    ]
+  },
+  {
+    "title": "Triadic Coupling Framework of Education Centers",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/Triadic Coupling Framework of Education Centers.md",
+    "aliases": [
+      "三元耦合分析框架",
+      "知识合法性—制度承载—网络扩散框架",
+      "知识-制度-网络三元框架",
+      "Triadic Coupling Framework"
     ]
   },
   {
@@ -46973,6 +47024,17 @@
     "subtype": "policy"
   },
   {
+    "title": "Communique of the Third Plenary Session of the 20th CPC Central Committee",
+    "type": "fact",
+    "path": "wiki/facts/china/Communique of the Third Plenary Session of the 20th CPC Central Committee.md",
+    "aliases": [
+      "中国共产党第二十届中央委员会第三次全体会议公报",
+      "党的二十届三中全会公报",
+      "二十届三中全会公报"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Compulsory Education Curriculum Scheme 2022",
     "type": "fact",
     "path": "wiki/facts/china/Compulsory Education Curriculum Scheme 2022.md",
@@ -47014,6 +47076,15 @@
       "高考",
       "普通高等学校招生全国统一考试",
       "National College Entrance Examination"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Global Civilization Initiative",
+    "type": "fact",
+    "path": "wiki/facts/china/Global Civilization Initiative.md",
+    "aliases": [
+      "全球文明倡议"
     ],
     "subtype": "policy"
   },
@@ -47252,6 +47323,16 @@
     "aliases": [
       "山东省关于加强新时代学生创新素养培育体系建设的意见",
       "山东省创新素养培育体系建设意见"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Strategy for Invigorating China Through Science and Education",
+    "type": "fact",
+    "path": "wiki/facts/china/Strategy for Invigorating China Through Science and Education.md",
+    "aliases": [
+      "科教兴国战略",
+      "Strategy for Reinvigorating China Through Science and Education"
     ],
     "subtype": "policy"
   },
@@ -51563,6 +51644,17 @@
       "General Agreement on Trade in Services",
       "服务贸易总协定",
       "教育服务贸易"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Global Convention on the Recognition of Qualifications Concerning Higher Education",
+    "type": "fact",
+    "path": "wiki/facts/global/Global Convention on the Recognition of Qualifications Concerning Higher Education.md",
+    "aliases": [
+      "承认高等教育相关资历全球公约",
+      "高等教育资历认可全球公约",
+      "Global Convention on Higher Education"
     ],
     "subtype": "policy"
   },
@@ -63482,6 +63574,11 @@
     "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Liu_Liu_2026_EDR.md"
   },
   {
+    "title": "Argument_Pang_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md"
+  },
+  {
     "title": "Argument_Peng_Zhang_2026_EDR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md"
@@ -64135,6 +64232,11 @@
     "title": "Argument_Logar_2014_Minerva",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Minerva/Argument_Logar_2014_Minerva.md"
+  },
+  {
+    "title": "Argument_Qu_2026_MEM",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Modern Education Management/Argument_Qu_2026_MEM.md"
   },
   {
     "title": "Argument_Yang_2017_MUE",

@@ -6,7 +6,7 @@ aliases:
 summary: "指以创新为主导、以高科技、高效能、高质量为特征的先进生产力质态，以全要素生产率提升为标志，要求重塑技术技能人才素养结构与产教协同网络。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 15
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,9 +16,11 @@ tags:
   - policy/innovation
 related_concepts:
   - "[[Total Factor Productivity]]"
+  - "[[Creative Literacy]]"
   - "[[Educational Level]]"
   - "[[Variable]]"
   - "[[Industry-Education Integration Community]]"
+  - "[[EST Integrated Development]]"
 related_arguments:
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
   - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
@@ -38,7 +40,7 @@ related_persons:
 confidence: medium
 status: draft
 created: 2026-06-05
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 ---
@@ -52,7 +54,7 @@ updated: 2026-12-20
 > - **边界** 不等于单纯的技术工具迭代或传统要素的粗放扩张，其核心在于劳动者素养结构、技术装备与生产组织方式的系统性重构。
 
 > [!citation-card] 职业教育面向新质生产力的育人转向
-> 契合新质生产力发展要求的高素质技术技能人才，必须兼备专精现场工艺与前沿技术创新素养。职业院校重构实训教学流程并深度嵌入区域全产业链协作网络，构成了支撑先进生产力质态演进的内生力量。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, p. 300)]]
+> 契合新质生产力发展要求的高素质技术技能人才，必须兼备专精现场工艺与前沿技术[[Creative Literacy|创新素养]]。职业院校重构实训教学流程并深度嵌入区域全产业链协作网络，构成了支撑先进生产力质态演进的内生力量。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, p. 300)]]
 >
 > *Talent training in vocational education must actively adapt to the requirements of the development of new quality productive forces, cultivate composite technical and skilled talent with an understanding of international industrial standards, and build a cross-regional collaborative training ecosystem.*
 
@@ -139,5 +141,5 @@ updated: 2026-12-20
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 结合中国与[[ASEAN|东盟]]职业教育合作，剖析新质生产力对跨国复合技术技能人才素养规格的重构要求，论证从封闭式技能培训迈向[[Industry-Education Integration Community|跨区域产教共生生态圈]]的治理路径。
-> - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在讨论教育科技人才一体发展以筑牢新质生产力基础性、战略性支撑的背景下，实证检验其通过提升[[Total Factor Productivity|全要素生产率]]（传统与福利相关口径分别承担 47.1% 与 33.6% 中介效应）驱动经济增长的机制。
+> - [[Argument_Zhao_Li_2026_EDR|赵心慧和李志明 (2026)]] — 在讨论[[EST Integrated Development|教育科技人才一体发展]]以筑牢新质生产力基础性、战略性支撑的背景下，实证检验其通过提升[[Total Factor Productivity|全要素生产率]]（传统与福利相关口径分别承担 47.1% 与 33.6% 中介效应）驱动经济增长的机制。
 > - [[Argument_Zong_Fan_Wang_2026_EduEcon|宗晓华等 (2026)]] — 依据马克思生产力三要素构建 2012—2022 年省级新质生产力熵权指数，证实单纯高教[[Human Capital Theory|人力资本]]无显著直接效应，须依托教育科技人才三元协同并跨越研究生门槛方能显著驱动新质劳动对象与劳动资料发展。

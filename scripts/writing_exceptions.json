@@ -158,9 +158,6 @@
     "fb64ac03aeadb98b",
     "97120028238816b8"
   ],
-  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md": [
-    "0f2e800bf8c33c6f"
-  ],
   "wiki/arguments/journal-articles/Cognition and Instruction/Argument_Duncan_2025_CI.md": [
     "03e0aa74c686d525",
     "ae82d229f6a45251",
@@ -227,6 +224,22 @@
     "8b1a93799468d02c",
     "7b0fbbacca20e783"
   ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Pang_2026_EDR.md": [
+    "ae592f9bd4febd19",
+    "616ba4a05ac96e8c",
+    "6aec3d91c221081a",
+    "8f42f5a7150c211c",
+    "98a6fed557d408f8",
+    "73fb39c089a1dd0d",
+    "5cec53d50a5de3af",
+    "2fb91001a23c8782",
+    "a3d0a6a6c8e3f3e5",
+    "d63119d33e7a896f",
+    "772d482a9e47e6e2"
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md": [
+    "20c89275bd92747e"
+  ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Ren_2026_EDR.md": [
     "5f2398b4db295640"
   ],
@@ -237,6 +250,9 @@
     "0f005b6540fde9bd",
     "85cb2f3734fdd33e",
     "fe2ae2746f540135"
+  ],
+  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_2026_EDR.md": [
+    "0f2e800bf8c33c6f"
   ],
   "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhao_Li_2026_EDR.md": [
     "fb3ccf3d4fd51b77",
@@ -678,6 +694,9 @@
     "a09577d3cfdb9146"
   ],
   "wiki/concepts/educational-philosophy/Technical Rationality.md": [],
+  "wiki/concepts/educational-philosophy/Three Stages of Existence.md": [
+    "93cd31c6392134ba"
+  ],
   "wiki/concepts/educational-policy-reform/Evaluation Research.md": [
     "53347fd7c705d087",
     "5ba95f7b53e13060"
@@ -1301,11 +1320,5 @@
     "6f3e0f54b256e054",
     "0bd889ba81cc4763",
     "2340cd28640ddacb"
-  ],
-  "wiki/concepts/educational-philosophy/Three Stages of Existence.md": [
-    "93cd31c6392134ba"
-  ],
-  "wiki/arguments/journal-articles/Educational Research (China)/Argument_Peng_Zhang_2026_EDR.md": [
-    "20c89275bd92747e"
   ]
 }
