@@ -31,11 +31,14 @@ related_concepts:
   - "[[Co-affiliation]]"
   - "[[High-Performing Education Systems]]"
   - "[[Policy Borrowing]]"
+  - "[[Achievement Gap]]"
+  - "[[Side Effects]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Michael Barber]]"
+  - "[[Pasi Sahlberg]]"
 related_facts:
   - "[[PISA]]"
   - "[[Social Ventures Australia]]"
@@ -51,10 +54,11 @@ related_arguments:
   - "[[Argument_Forestier_2017_Compare]]"
   - "[[Argument_Rowe_2023_ECNUROE]]"
   - "[[Argument_Hoffman_2025_UI_Alliances_Consortia]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch06]]"
 confidence: high
 status: active
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-23
 ---
 
 ---
@@ -90,12 +94,24 @@ updated: 2026-12-06
 > > 围绕麦肯锡等商业咨询机构基于国际评估数据产出的二手报告是否具备可靠的方法论基础展开争论。
 > >
 > > - **批判比较教育视角（[[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]; [[Argument_Forestier_2017_Compare|Forestier & Adamson, 2017, pp. 368–369]]; [[Argument_Barrenechea_2023_JEC|Barrenechea et al., 2023]]）** 指出麦肯锡报告属于缺乏严谨本土脉络分析的案头政策综述，其线性改进阶段论将新加坡等[[High-Performing Education Systems|高绩效教育系统]]的成功简化为拔高教师准入门槛、追加培训时数与校长视导等通用指标，忽视了高利害统考、常态课堂混合教学法与深层历史文化条件。
+> > - **个体差异与副作用批判（[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao, 2018, pp. 123–125]]）** 针对麦肯锡宣称新加坡、芬兰与韩国 100% 从高中前三分之一毕业生中招录教师（而美国仅占 23%、高贫困学校仅 14%）并以此作为通用改进处方的主张，指出两点反证：一是[[Pasi Sahlberg|萨尔伯格]]（Sahlberg, 2017, p. 60）揭示芬兰只招顶尖生的说法实属“都市传说”，芬兰大学刻意避免以单一高中高分作为师范选拔门槛；二是瑞典纵向实证（Gronqvist & Vlachos, 2008）表明，普遍提高教师认知能力虽能提升优等生成绩，却令学困生受损并拉大[[Achievement Gap|成绩差距]]，暴露出单一通用选拔处方忽略师生特质匹配与人群分化[[Side Effects|副作用]]的盲区。
 > > - **管理咨询与交付学立场** 主张跨国系统在从“差到好、好到优”的演进过程中遵循可识别的共性规律，提炼标准化政策包能够为决策者提供清晰可执行的改革路线图。
 >
 > > [!axis] 科学中立中介外观 vs 跨国商业咨询与金融资本网络渗透
 > > 围绕麦肯锡系风险慈善网络在推动国家级循证教育机构建设中扮演的角色展开反思。
 > >
 > > - **批判政策网络分析（[[Argument_Rowe_2022_IJER|Rowe, 2022]]; [[Argument_Rowe_2023_ECNUROE|Rowe, 2023]]）** 揭示澳大利亚 AERO 等看似价值中立的循证中介机构，背后深植于麦肯锡前高管发起的 SVA 与跨国金融资本长达十余年的游说与董事会共同从属网络，商业管理逻辑借由“科学证据”外观嵌入公立教育治理。
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 系统评述麦肯锡线性阶段改进论在全系统改进研究中的兴起及其忽视本土历史情境复杂性的理论局限。
+> - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 以新加坡常态课堂实证反驳麦肯锡咨询报告将高绩效归因于教师筛选与通用管理指标的简化叙事。
+> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 将麦肯锡等商业咨询机构依托 PISA 产出的二手研究归入缺乏情境解释力的二类案头政策综述（pp. 368–369）。
+> - [[Argument_Rowe_2022_IJER|Rowe (2022)]] — 追踪麦肯锡前高管创立的 SVA 如何联合跨国资本推动澳大利亚 AERO 等循证中介机构制度化落地。
+> - [[Argument_Rowe_2023_ECNUROE|Rowe (2023)]] — 揭示麦肯锡等咨询巨头高管与风险慈善、投资银行及政府官僚之间的董事会共同从属网络。
+> - [[Argument_Stone_2020_PolSoc|Stone (2020)]] — 剖析麦肯锡等跨国管理咨询公司向各国政府与多边项目工业化输出新公共管理技术的治理角色。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]] — 结合瑞典教师能力纵向研究与萨尔伯格对芬兰选拔传闻的纠偏，反驳麦肯锡“只招高中前三分之一毕业生当教师”的通用处方，揭示高认知教师对学困生的分化副作用（pp. 123–125）。
 
 ---
 
@@ -112,13 +128,3 @@ updated: 2026-12-06
 > | [[Education Endowment Foundation]] | 事实 / 机构 | 创始理念深受前麦肯锡核心人物迈克尔·巴伯影响的英国教育证据中介机构。 |
 > | [[Australian Education Research Organisation]] | 事实 / 机构 | 在麦肯锡系风险慈善网络长期游说与推动下建制的澳大利亚国家级教育证据机构。 |
 > | [[Michael Barber]] | 人物 | 曾任麦肯锡全球教育业务核心负责人、主导撰写麦肯锡教育报告的关键人物。 |
-
----
-
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 系统评述麦肯锡线性阶段改进论在全系统改进研究中的兴起及其忽视本土历史情境复杂性的理论局限。
-> - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 以新加坡常态课堂实证反驳麦肯锡咨询报告将高绩效归因于教师筛选与通用管理指标的简化叙事。
-> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 将麦肯锡等商业咨询机构依托 PISA 产出的二手研究归入缺乏情境解释力的二类案头政策综述（pp. 368–369）。
-> - [[Argument_Rowe_2022_IJER|Rowe (2022)]] — 追踪麦肯锡前高管创立的 SVA 如何联合跨国资本推动澳大利亚 AERO 等循证中介机构制度化落地。
-> - [[Argument_Rowe_2023_ECNUROE|Rowe (2023)]] — 揭示麦肯锡等咨询巨头高管与风险慈善、投资银行及政府官僚之间的董事会共同从属网络。
-> - [[Argument_Stone_2020_PolSoc|Stone (2020)]] — 剖析麦肯锡等跨国管理咨询公司向各国政府与多边项目工业化输出新公共管理技术的治理角色。
