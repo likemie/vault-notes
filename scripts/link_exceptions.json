@@ -4632,5 +4632,19 @@
       "sentence": "2009 年，俄罗斯独立评级机构 RatER 发布世界领先大学排名，将莫斯科国立大学排在哈佛大学、斯坦福大学与剑桥大学之上，并使俄罗斯高校占到前 350 强高校的 15%。",
       "target": "wiki/persons/france/Marcel Mauss.md"
     }
+  ],
+  "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md": [
+    {
+      "sentence": "**对象** 瑞典教师认知与社交能力的差异化学生效应、麦肯锡跨国教师招募主张、克隆巴赫与斯诺开创的 ATI 传统、五项课堂与辅助听觉设备的负向交互实验，以及美国与国际教育券随机分配实证文献。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**对象** 瑞典教师认知与社交能力的差异化学生效应、麦肯锡跨国教师招募主张、克隆巴赫与斯诺开创的 ATI 传统、五项课堂与辅助听觉设备的负向交互实验，以及美国与国际教育券随机分配实证文献。",
+      "target": "wiki/concepts/higher-education/International Education.md"
+    },
+    {
+      "sentence": "**对象** 瑞典教师认知与社交能力的差异化学生效应、麦肯锡跨国教师招募主张、克隆巴赫与斯诺开创的 ATI 传统、五项课堂与辅助听觉设备的负向交互实验，以及美国与国际教育券随机分配实证文献。",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    }
   ]
 }
