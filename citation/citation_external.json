@@ -8755,10 +8755,8 @@
     "Dýnçer, 2015": "Dýnçer, 2015",
     "D’Angelo et al. (2014)": "D’Angelo et al., 2014",
     "D’Angelo et al., 2014": "D’Angelo et al., 2014",
-    "E. D. Hirsch (2010)": "E. D. Hirsch, 2010",
     "E. D. Hirsch Jr. (1988)": "E. D. Hirsch Jr., 1988",
     "E. D. Hirsch Jr., 1988": "E. D. Hirsch Jr., 1988",
-    "E. D. Hirsch, 2010": "E. D. Hirsch, 2010",
     "E. G. (1985)": "E. G., 1985",
     "E. G. (2000)": "E. G., 2000",
     "E. G., 1985": "E. G., 1985",
@@ -24088,6 +24086,7 @@
     "Pearson & Hiebert (2012)": "Pearson & Hiebert, 2012",
     "Pearson & Hiebert, 2012": "Pearson & Hiebert, 2012",
     "Pearson (1904)": "Pearson, 1904",
+    "Pearson (1989)": "Pearson, 1989",
     "Pearson (2004)": "Pearson, 2004",
     "Pearson (2009)": "Pearson, 2009",
     "Pearson (2012)": "Pearson, 2012",
@@ -24096,6 +24095,7 @@
     "Pearson et al. (2005)": "Pearson et al., 2005",
     "Pearson et al., 2005": "Pearson et al., 2005",
     "Pearson, 1904": "Pearson, 1904",
+    "Pearson, 1989": "Pearson, 1989",
     "Pearson, 2004": "Pearson, 2004",
     "Pearson, 2009": "Pearson, 2009",
     "Pearson, 2012": "Pearson, 2012",
@@ -101447,21 +101447,6 @@
       ],
       "title": ""
     },
-    "E. D. Hirsch, 2010": {
-      "aliases": [
-        "E. D. Hirsch, 2010",
-        "E. D. Hirsch (2010)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "E. D. Hirsch, 2010"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
-      ],
-      "title": ""
-    },
     "E. G., 1985": {
       "aliases": [
         "E. G., 1985",
@@ -159963,6 +159948,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/instruction-pedagogy/Math Wars.md"
       ],
       "title": ""
@@ -215056,6 +215042,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md"
+      ],
+      "title": ""
+    },
+    "Pearson, 1989": {
+      "aliases": [
+        "Pearson, 1989",
+        "Pearson (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pearson, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
       "title": ""
     },
@@ -276418,6 +276419,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/facts/us/What Works Clearinghouse.md"
       ],

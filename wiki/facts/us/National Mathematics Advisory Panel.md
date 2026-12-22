@@ -71,8 +71,8 @@ updated: 2026-12-23
 > > [!axis] 万能方案预设与共识路线失灵
 > > [[Yong Zhao|赵勇]]将国家数学顾问委员会与[[National Reading Panel|国家阅读委员会]]并列分析，指出委员会的行政授权本身预设了“一套推荐方案适用于全体美国学生”的万能方案假设，忽视不同学生与情境的差异以及潜在[[Side Effects|副作用]]，因此既未能达成真正共识，也未能终止[[Educational Pendulum Swings|教育钟摆]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 149–151)]]
 
-> [!citation-card] 乔·博勒批评政府控制合法知识形式（Boaler, 2008, p. 592）
-> 国家数学顾问委员会的报告呈现了这样一幕：政府不仅控制着受命审查研究的委员会成员构成（该委员会由教育保守派而非数学研究者主导），还控制着公共领域中可被接纳的知识形式。委员会遵从政府指令，无视数学教育研究领域，由此传递出一种立场：决定何种知识形式在探索儿童学习之道上具有合法性的，是政府而非学术研究者。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Boaler, 2008, p. 592, 引自 Zhao, 2018, Ch. 7, p. 150)]]
+> [!citation-card] 博勒抨击官方委员会把持人选、排斥学界声音（Boaler, 2008, p. 592）
+> 国家数学顾问委员会的报告暴露出一个事实：政府一手包办了评审人选（委员会由教育保守派把持，数学教育学者靠边站），还划定了公共领域只认哪些知识。委员会照着官方指令行事，将整个数学教育研究领域置之不理，传递出的信号很清楚：探寻儿童学习规律时，什么知识才算合法，由政府说了算，学术研究者无权置喙。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Boaler, 2008, p. 592, 引自 Zhao, 2018, Ch. 7, p. 150)]]
 >
 > *The National Mathematics Advisory Panel's report presents a case of a government controlling not only the membership of a panel chosen to review research—a panel dominated by educational conservatives rather than mathematics researchers—but the forms of knowledge admissible in the public domain. In its adherence to government directions, resulting in the disregard of the field of mathematics education research, the Panel's report communicates the view that the government, rather than academic researchers, should decide on the forms of knowledge that are legitimate in our pursuit of understandings about ways to help children learn.*
 

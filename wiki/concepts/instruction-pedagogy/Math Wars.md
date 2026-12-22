@@ -50,8 +50,8 @@ updated: 2026-12-23
 > - **用途** 揭示课程标准与教学改革如何在“万能方案”思维与政治介入下陷入赢家通吃与反复反转的循环。
 > - **边界** 数学战争特指以美国公共教育政策与公众舆论为主场的周期性数学教学范式之争，有别于一般的学科教学法学术讨论。
 
-> [!citation-card] 数学教育两百余年的钟摆困局
-> 数学教育已“陷入一场持续两百余年的钟摆摆动：一端过度强调孤立技能与运算程序的机械操练，另一端过度强调概念理解，并分别伴随对教师主导教学或学生中心教学的过度依赖”。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Larson, 2017, 引自 Zhao, 2018, Ch. 7, p. 145)]]
+> [!citation-card] 数学教育两百多年来一直在两头走极端
+> 数学教育两百多年来一直在两头来回晃荡：一头死抠孤立技能与运算步骤，一头偏重概念理解，随之在教师主导和学生中心之间反复走极端。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Larson, 2017, 引自 Zhao, 2018, Ch. 7, p. 145)]]
 >
 > *Math education has been "caught in a 200 plus-year pendulum swing between an overemphasis of rote practice of isolated skills and procedures and an overemphasis of conceptual understanding, with their respective overreliance on either teacher-directed or student-centered instruction."*
 
@@ -64,9 +64,9 @@ updated: 2026-12-23
 > [!contrast-table|notitle] 数学战争两大阵营对照
 > | 维度 | 改革探究阵营（新数学／新新数学／共同核心数学） | 回归基础阵营（传统显性教学派） |
 > |------|--------|----------------|
-> | **核心关切** | 担忧传统“死记硬背与题海操练”（kill and drill）使学生只会机械算数却无法灵活运用数学思想 | 担忧改革课程抽空数学基础，导致学生国际测评表现下滑与基本运算能力退化 |
-> | **主张教法** | 整合式课程、自主探索、概念理解与学生中心教学 | 显性讲授、系统步骤训练与反复练习直至形成运算自动化 |
-> | **代表批评标签** | 批评传统教法为“机械操练”（kill and drill） | 讽刺改革教材为“怪诞代数”（whacko algebra）、“雨林代数”（rainforest algebra）、“MTV 代数”与“模糊数学”（fuzzy math） |
+> | **核心关切** | 担忧传统“题海死练”（kill and drill）令学生只会埋头算数，不懂灵活运用数学思想 | 担忧改革课程抽空数学基础，导致学生国际测评表现下滑与基本运算能力退化 |
+> | **主张教法** | 整合式课程、自主探索、概念理解与学生中心教学 | 显性讲授、系统步骤训练与反复练习直至形成条件反射 |
+> | **代表批评标签** | 批评传统教法为“题海死练”（kill and drill） | 讽刺改革教材为“荒唐代数”（whacko algebra）、“雨林代数”（rainforest algebra）、“MTV 代数”与“糊涂数学”（fuzzy math） |
 > | **代表历史节点** | 1960 年代新数学、1990 年代 [[National Council of Teachers of Mathematics\|NCTM]] 推动的改革数学、2010 年代[[Common Core State Standards\|共同核心标准]]数学 | 1973 年克莱因《约翰尼为何不会做加法》、1990 年代末加州及全美回归基础、2008 年[[National Mathematics Advisory Panel\|国家数学顾问委员会]]报告 |
 
 ---

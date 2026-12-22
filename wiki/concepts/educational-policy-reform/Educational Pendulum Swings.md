@@ -62,15 +62,15 @@ updated: 2026-12-23
 ---
 
 > [!def] Educational Pendulum Swings
-> 教育钟摆（Educational Pendulum Swings）指教育政策、课程标准与课堂教学法在两套相对立的理念或方案之间周期性来回摆动的结构性现象。尽管每一轮改革都伴随大量立法、财政投入与实践变动，底层的交锋阵线却长期停留在同一组二元对立之上（如显性[[Direct Instruction|直接教学]]与[[Inquiry-Based Learning|探究式学习]]、[[Phonics Instruction|自然拼读]]与[[Whole Language|全语言]]、儿童中心与课程中心），形成“只见变动却未见真正不同”（change without being different）的循环格局。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 145, 148)]]
+> 教育钟摆（Educational Pendulum Swings）指教育政策、课程标准与课堂教学法在两套相对立的理念或方案之间周期性来回摆动的结构性现象。尽管每一轮改革都伴随大量立法、财政投入与实践变动，底层的交锋阵线却长期停留在同一组二元对立之上（如显性[[Direct Instruction|直接教学]]与[[Inquiry-Based Learning|探究式学习]]、[[Phonics Instruction|自然拼读]]与[[Whole Language|全语言]]、儿童中心与课程中心），形成“换汤不换药”（change without being different）的循环格局。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 145, 148)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 刻画教育系统在不同阵营胜负轮替中不断推倒重来、却始终重复百年旧争论的周期性摆动机制。
 > - **用途** 解释为何单靠“寻找中间路线”或设立专家共识委员会难以终结教育战争，并揭示万能方案信念如何为下一次钟摆反转埋下伏笔。
 > - **边界** 教育钟摆描述的是范式主导权在既有对立极之间的循环往复，有别于基于副作用证据对旧方案进行实质修正或淘汰的累积性进步。
 
-> [!citation-card] 教育停留在永无止境的钟摆摆动中
-> 教育停留在永无止境的钟摆摆动之中，动作频频、声势浩大，却原地踏步。尽管经历了种种变革，它仍在打着同一场仗。……尽管心理学、神经科学与认知科学等相关领域取得了长足进展，教育仍在不断重复百年前的旧观念。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 148)]]
+> [!citation-card] 折腾得热火朝天，却在翻炒百年前的老观念
+> 教育深陷无休止的钟摆来回晃荡，折腾得热火朝天，实则原地踏步。表面上花样翻新，打的却始终是同一场仗。……哪怕心理学、神经科学和认知科学早已突飞猛进，教育界仍在反复翻炒百年前的老观念。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 148)]]
 >
 > *Education remains stuck in perpetual pendulum swings—lots of movement and action, but going nowhere. It has been fighting the same war, despite all the changes. ... Despite the progress made in related fields such as psychology, neuroscience, and cognitive science, education continues to recycle century-old ideas.*
 
