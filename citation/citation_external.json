@@ -5543,8 +5543,6 @@
     "Cech, 2005": "Cech, 2005",
     "Cecilia Osorio Gonnet (2018)": "Cecilia Osorio Gonnet, 2018",
     "Cecilia Osorio Gonnet, 2018": "Cecilia Osorio Gonnet, 2018",
-    "Cecilia Rouse (1998)": "Cecilia Rouse, 1998",
-    "Cecilia Rouse, 1998": "Cecilia Rouse, 1998",
     "Celio et al. (2011)": "Celio et al., 2011",
     "Celio et al., 2011": "Celio et al., 2011",
     "Cenoz (2003)": "Cenoz, 2003",
@@ -15795,8 +15793,6 @@
     "Joshua Angrist et al., 2013": "Joshua Angrist et al., 2013",
     "Joshua Cooper Ramo (2004)": "Joshua Cooper Ramo, 2004",
     "Joshua Cooper Ramo, 2004": "Joshua Cooper Ramo, 2004",
-    "Joshua Cowen (2008)": "Joshua Cowen, 2008",
-    "Joshua Cowen, 2008": "Joshua Cowen, 2008",
     "Joslin (1980)": "Joslin, 1980",
     "Joslin, 1980": "Joslin, 1980",
     "José Luis García Garrido (2009)": "José Luis García Garrido, 2009",
@@ -16643,6 +16639,8 @@
     "Kidron & Lindsay, 2014": "Kidron & Lindsay, 2014",
     "Kidwell et al. (2000)": "Kidwell et al., 2000",
     "Kidwell et al., 2000": "Kidwell et al., 2000",
+    "Kieft et al. (2008)": "Kieft et al., 2008",
+    "Kieft et al., 2008": "Kieft et al., 2008",
     "Kiener (2004a)": "Kiener, 2004a",
     "Kiener (2004b)": "Kiener, 2004b",
     "Kiener, 2004a": "Kiener, 2004a",
@@ -20061,8 +20059,6 @@
     "Mark Bray & Maria Manzon, 2007": "Mark Bray & Maria Manzon, 2007",
     "Mark Bray & R. Murray Thomas (1995)": "Mark Bray & R. Murray Thomas, 1995",
     "Mark Bray & R. Murray Thomas, 1995": "Mark Bray & R. Murray Thomas, 1995",
-    "Mark Dynarski (2016)": "Mark Dynarski, 2016",
-    "Mark Dynarski, 2016": "Mark Dynarski, 2016",
     "Mark Ginsburg (1991)": "Mark Ginsburg, 1991",
     "Mark Ginsburg, 1991": "Mark Ginsburg, 1991",
     "Mark Granovetter (1973)": "Mark Granovetter, 1973",
@@ -26632,12 +26628,10 @@
     "Rubin (1986)": "Rubin, 1986",
     "Rubin (1987)": "Rubin, 1987",
     "Rubin (1996)": "Rubin, 1996",
-    "Rubin (2003)": "Rubin, 2003",
     "Rubin, 1974": "Rubin, 1974",
     "Rubin, 1986": "Rubin, 1986",
     "Rubin, 1987": "Rubin, 1987",
     "Rubin, 1996": "Rubin, 1996",
-    "Rubin, 2003": "Rubin, 2003",
     "Ruddock (1981)": "Ruddock, 1981",
     "Ruddock, 1981": "Ruddock, 1981",
     "Rudestam & Newton (2014)": "Rudestam & Newton, 2014",
@@ -77745,21 +77739,6 @@
       ],
       "title": ""
     },
-    "Cecilia Rouse, 1998": {
-      "aliases": [
-        "Cecilia Rouse, 1998",
-        "Cecilia Rouse (1998)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Cecilia Rouse, 1998"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
-      ],
-      "title": ""
-    },
     "Celio et al., 2011": {
       "aliases": [
         "Celio et al., 2011",
@@ -101149,6 +101128,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
         "wiki/concepts/educational-leadership-administration/School Vouchers.md"
       ],
@@ -115473,6 +115453,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
         "wiki/concepts/educational-policy-reform/Educational Privatisation.md"
       ],
       "title": ""
@@ -153669,21 +153650,6 @@
       ],
       "title": ""
     },
-    "Joshua Cowen, 2008": {
-      "aliases": [
-        "Joshua Cowen, 2008",
-        "Joshua Cowen (2008)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Joshua Cowen, 2008"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
-      ],
-      "title": ""
-    },
     "Joslin, 1980": {
       "aliases": [
         "Joslin, 1980",
@@ -159970,6 +159936,21 @@
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
       "title": "Applying corporate knowledge management practices in higher education"
+    },
+    "Kieft et al., 2008": {
+      "aliases": [
+        "Kieft et al., 2008",
+        "Kieft et al. (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kieft et al., 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+      ],
+      "title": ""
     },
     "Kiener, 2004a": {
       "aliases": [
@@ -184969,21 +184950,6 @@
       ],
       "title": ""
     },
-    "Mark Dynarski, 2016": {
-      "aliases": [
-        "Mark Dynarski, 2016",
-        "Mark Dynarski (2016)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Mark Dynarski, 2016"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
-      ],
-      "title": ""
-    },
     "Mark Ginsburg, 1991": {
       "aliases": [
         "Mark Ginsburg, 1991",
@@ -194437,7 +194403,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
         "wiki/concepts/educational-leadership-administration/School Vouchers.md"
       ],
       "title": ""
@@ -233811,21 +233776,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Evaluation and Meta-Analysis of Selected Research Related to the Laboratory Component of Beginning College Level Science Instruction"
-    },
-    "Rubin, 2003": {
-      "aliases": [
-        "Rubin, 2003",
-        "Rubin (2003)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Rubin, 2003"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
-      ],
-      "title": ""
     },
     "Ruddock, 1981": {
       "aliases": [
