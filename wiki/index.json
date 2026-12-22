@@ -39033,6 +39033,15 @@
     ]
   },
   {
+    "title": "Leopold Ringel",
+    "type": "person",
+    "path": "wiki/persons/germany/Leopold Ringel.md",
+    "aliases": [
+      "利奥波德·林格尔",
+      "Ringel, L."
+    ]
+  },
+  {
     "title": "Manfred Frank",
     "type": "person",
     "path": "wiki/persons/germany/Manfred Frank.md",
@@ -41757,6 +41766,15 @@
       "彼得·伍兹",
       "伍兹",
       "Woods, P."
+    ]
+  },
+  {
+    "title": "Phil Baty",
+    "type": "person",
+    "path": "wiki/persons/uk/Phil Baty.md",
+    "aliases": [
+      "菲尔·巴蒂",
+      "Baty, P."
     ]
   },
   {
@@ -51551,6 +51569,17 @@
     "aliases": [
       "全球教育知识中介基金会",
       "Education.org Foundation"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Elsevier",
+    "type": "fact",
+    "path": "wiki/facts/global/Elsevier.md",
+    "aliases": [
+      "爱思唯尔",
+      "爱思唯尔集团",
+      "Elsevier B.V."
     ],
     "subtype": "organization"
   },

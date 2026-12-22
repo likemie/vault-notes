@@ -13,9 +13,9 @@ person_related_count: 0
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
-born: ""
+born: "c. 1982"
 died: ""
-lifespan: ""
+lifespan: "c. 1982–至今"
 tags:
   - person/sociologist
   - region/germany
@@ -40,7 +40,7 @@ updated: 2026-12-22
 > [!person-profile] 人物档案
 > - **身份位置** 德国高等教育与科学社会学者，任职于德国柏林洪堡大学教育科学系（Department of Educational Sciences, Humboldt-Universität zu Berlin） [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023, p. 845)]]。
 > - **核心角色** 当代欧洲大学排名社会学与学术评价研究的重要推动者，将对[[Global Universities Rankings|全球大学排名]]的分析从单向批判转向排名机构与学界批评者的中观双向话语互动。
-> - **代表贡献** 与 Leopold Ringel 共同提出[[Discursive Resilience|话语韧性]]框架，系统区分负效应与方法论两类排名批评、防御与自信双重回应，并揭示[[Temporalization of Rankings|排名的时序化]]与公共对话如何将学界批评者收编为排名制度化的非自愿帮手 [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]。
+> - **代表贡献** 与 [[Leopold Ringel]] 共同提出[[Discursive Resilience|话语韧性]]框架，系统区分负效应与方法论两类排名批评、防御与自信双重回应，并揭示[[Temporalization of Rankings|排名的时序化]]与公共对话如何将学界批评者收编为排名制度化的非自愿帮手 [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]。
 
 ---
 
@@ -86,3 +86,4 @@ updated: 2026-12-22
 > | [[Reactivity of Public Measures]] | 概念 | 梳理反应性研究传统作为排名批判主线之一，并指出其默认排名流行的盲区 [[Argument_Hamann_2023_HE\|(Hamann & Ringel, 2023, p. 846)]]。 |
 > | [[Temporalization of Rankings]] | 概念 | 将排名的时序化界定为排名机构借年度迭代延后方法缺陷的自信式回应策略 [[Argument_Hamann_2023_HE\|(Hamann & Ringel, 2023, p. 854)]]。 |
 > | [[Reflexivity]] | 概念 | 呼吁借鉴 [[Pierre Bourdieu]] 的反身性传统审视排名批评者自身的学术场域位置 [[Argument_Hamann_2023_HE\|(Hamann & Ringel, 2023, p. 860)]]。 |
+> | [[Leopold Ringel]] | 人物 | 合著伙伴，共同建构大学排名的话语韧性框架与批评者非自愿共谋分析 [[Argument_Hamann_2023_HE\|(Hamann & Ringel, 2023)]]。 |

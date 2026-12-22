@@ -3,7 +3,7 @@ summary: "考察全球大学排名在密集批判下持续扩张的悖论，结�
 type: argument
 authors:
   - "[[Julian Hamann|Hamann, J.]]"
-  - "Ringel, L."
+  - "[[Leopold Ringel|Ringel, L.]]"
 source_language: en
 citation: "Hamann, J., & Ringel, L. (2023). The discursive resilience of university rankings. Higher Education, 86, 845–863. https://doi.org/10.1007/s10734-022-00990-x"
 year: 2023
@@ -80,7 +80,7 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
 > | **概念探索定位** | 立足既有文献、相关概念工作（Ringel et al., 2021）与公共领域经验例证，推进面向后续系统实证研究的理论建构（Hamann & Kosmützky, 2021）；未采用系统抽样或系统数据编码，例证用于揭示结构化的话语模式。 |
-> | **排名生产方谱系** | 覆盖国家级先驱[[US News and World Report|美国新闻与世界报道]]（U.S. News & World Report, USNWR）、全球第一梯队[[Times Higher Education World University Rankings|泰晤士高等教育世界大学排名]]（Times Higher Education, THE）、[[Quacquarelli Symonds|夸夸雷利·西蒙兹]]（Quacquarelli Symonds, QS）、[[Academic Ranking of World Universities|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）、第二梯队[[U-Multirank]] 与莱顿大学科学技术研究中心（Centre for Science and Technology Studies, CWTS）发布的[[CWTS Leiden Ranking|莱顿大学排名]]，以及数据商爱思唯尔（Elsevier）与行业促进组织[[International Rankings Expert Group|国际排名专家组]]（International Rankings Expert Group, IREG）。 |
+> | **排名生产方谱系** | 覆盖国家级先驱[[US News and World Report|美国新闻与世界报道]]（U.S. News & World Report, USNWR）、全球第一梯队[[Times Higher Education World University Rankings|泰晤士高等教育世界大学排名]]（Times Higher Education, THE）、[[Quacquarelli Symonds|夸夸雷利·西蒙兹]]（Quacquarelli Symonds, QS）、[[Academic Ranking of World Universities|世界大学学术排名]]（Academic Ranking of World Universities, ARWU）、第二梯队[[U-Multirank]] 与莱顿大学科学技术研究中心（Centre for Science and Technology Studies, CWTS）发布的[[CWTS Leiden Ranking|莱顿大学排名]]，以及数据商[[Elsevier|爱思唯尔]]（Elsevier）与行业促进组织[[International Rankings Expert Group|国际排名专家组]]（International Rankings Expert Group, IREG）。 |
 > | **批评者与媒介谱系** | 涵盖在期刊、专著、编著、报告与学术会议中发声的高等教育研究者，以及在主流媒体、专业博客与社交媒体平台上面向更广泛受众扩散批判话语的学者、院校管理者与匿名评论账号。 |
 > | **公共互动场域分析** | 追踪三类沟通空间：线下活动（公开讲座、圆桌论坛、峰会与研讨会）、印刷与数字出版物（报告、学术文献、联合编著、报刊专栏与访谈）以及网络空间（博客与 Twitter 串帖），区分直接交锋、间接助燃与独立声明三种互动形态。 |
 
@@ -158,7 +158,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 负效应批评直指排名加剧不公、逼高校作弊并架空学术自主
 
 > [!feature] 负效应批评直指三大后果：不公平、爱钻空子、丢掉自主权
-> - **加剧不平等** 批评者指出排名在中立光环下实为按“吸纳与排斥逻辑”运作的政治意识形态估值与等级化技术（Amsler & Bolsmann, 2012, p. 284；Welsh, 2019），在个人与机构层面同时制造物质与符号不平等（Hamann, 2016）。个人物质层面，排名推高学费并阻挡低收入学生申请精英高校（Chu, 2021）；机构物质层面，排名促成少数大学垄断绝大多数科研经费（[[Argument_Munch_2014_TCR|Münch, 2014]]）；符号层面，排名构建“多尺度机构声誉地理”（Collins & Park, 2016, pp. 116–117），灌输无休止的“世界一流地位追逐”（Hazelkorn, 2011, p. 24），将机构在全球等级中的位置合法化（Kauppinen et al., 2016, p. 38）。
+> - **加剧不平等** 批评者指出排名在中立光环下实为按“吸纳与排斥逻辑”运作的政治意识形态估值与等级化技术（Amsler & Bolsmann, 2012, p. 284；Welsh, 2019），[[Julian Hamann]] 亦指出其在个人与机构层面同时制造物质与符号不平等（Hamann, 2016）。个人物质层面，排名推高学费并阻挡低收入学生申请精英高校（Chu, 2021）；机构物质层面，排名促成少数大学垄断绝大多数科研经费（[[Argument_Munch_2014_TCR|Münch, 2014]]）；符号层面，排名构建“多尺度机构声誉地理”（Collins & Park, 2016, pp. 116–117），灌输无休止的“世界一流地位追逐”（Hazelkorn, 2011, p. 24），将机构在全球等级中的位置合法化（Kauppinen et al., 2016, p. 38）。
 > - **助长机会主义** 响应测量反应性机制（Espeland & Sauder, 2007），高校沉迷声誉位次并按评价标准调整自身行为，愈发普遍地将教职工经济奖励直接与排名挂钩（Hallonsten, 2021, p. 14），甚至从事博弈或“操纵统计数据（jukin’ the stats）”（Bush & Peterson, 2013, p. 1237；Biagioli et al., 2019）。这类机会主义做法使大学偏离支持基础研究与教学的核心使命（Collins & Park, 2016；van Houtum & van Uden, 2022）。
 > - **侵蚀学术自主（Heteronomy）** 排名将外部等级差异生产逻辑强加于科研与教学实践，形成对教育和科学的“殖民”（Münch, 2013, p. 201），催生侵入式问责体制与新型知识权力配置（Shore & Wright, 2015, p. 430），侵害科学共同体的专业自主与专业判断优先地位（Hamann & Schmidt-Wellenburg, 2020；Mollis & Marginson, 2002）。与经济理性绑定的量化排名被视作对科学制度自主性与组织逻辑的直接威胁（Hallonsten, 2021, p. 13），批评话语甚至借用“争夺世界一流卓越之战”（Hazelkorn, 2011）及“手持电子表格、产出指标与审计程序的职业行政雇佣军高奏效率与卓越进行曲”（Halffman & Radder, 2015, pp. 165–166）等军事化修辞。
 
@@ -194,7 +194,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤三　排名机构先示弱挡住批评，再靠专业人设把排名包装成科学事业
-> 沿用既有框架（Ringel et al., 2021；Ringel, 2021），排名编制机构针对上述挑战动用两套回应：防御性回应同时应对负效应与方法论两类批评，用来给争议降温；自信式回应主攻方法论质疑，把排名包装成回应公众需求、不断逼近真相的科学事业。
+> 沿用 [[Leopold Ringel]] 等人的既有框架（Ringel et al., 2021；Ringel, 2021），排名编制机构针对上述挑战动用两套回应：防御性回应同时应对负效应与方法论两类批评，用来给争议降温；自信式回应主攻方法论质疑，把排名包装成回应公众需求、不断逼近真相的科学事业。
 
 > [!sub-claim] 1. 防御性回应先说排名没那么重要，再宣称排名躲不掉以劝人接受现实
 
@@ -204,7 +204,7 @@ issuing_organization: ""
 
 > [!case] 排名机构与高校人士如何用示弱和必然性给争议降温
 > - **QS 影评人类比（Sowter, 2013, p. 64）** QS 研究主管 Ben Sowter 在联合国教科文组织面向学者与专家出版的文集中，将排名结果比作“一种带点行家色彩的数据解读，好比影评人评判哪部电影更胜一筹：影评人或许更懂行，也能搬出一套近乎科学的公式来论证，但最终给的评语未必合每位观众的胃口”。
-> - **THE 首席知识官的公开忏悔与爱思唯尔免责声明（Baty, 2010；Elsevier, 2021）** THE 首席知识官 Phil Baty 在 *Inside Higher Ed* 发表《排名忏悔》（*Ranking confession*），坦承“自家杂志过去六年发布的全球顶尖大学榜单确实做得还不够好”。为 THE 提供底层数据的出版巨头爱思唯尔同样采取轻描淡写策略，提醒科研管理者：“考虑到局限性，千万别把排名和榜单当成唯一标尺，最好结合其他指标和数据一起辅助决策。”
+> - **THE 首席知识官的公开忏悔与爱思唯尔免责声明（Baty, 2010；Elsevier, 2021）** THE 首席知识官 [[Phil Baty]] 在 *Inside Higher Ed* 发表《排名忏悔》（*Ranking confession*），坦承“自家杂志过去六年发布的全球顶尖大学榜单确实做得还不够好”。为 THE 提供底层数据的出版巨头爱思唯尔同样采取轻描淡写策略，提醒科研管理者：“考虑到局限性，千万别把排名和榜单当成唯一标尺，最好结合其他指标和数据一起辅助决策。”
 > - **“排名不会消失”的跨界合唱（Sanoff, 1998；Butler, 2007；Elsevier, 2021；Altbach, 2012）** USNWR《美国最佳大学》前执行主编 Alvin Sanoff 早在 1998 年就断言“既然排名不会消失”，高校就该坦诚负责地向公众说明排名能做什么、不能做什么（Sanoff, 1998）。Elsevier（2021）重申“大多数人都认同排名不会消失”；曼彻斯特大学校长 Alan Gilbert 在《自然》（*Nature*）报道中附和“排名既然走不了，就值得花心思把它做好”（Butler, 2007）；高教学者 Philip Altbach 亦加入必然性叙事（Altbach, 2012, p. 26），称“就算当初没有大学排名，迟早也会有人把它造出来”，并将其归结为全球高等教育大众化带来多元化、竞争化与商业化的必然产物。
 
 > [!sub-claim] 2. 自信式回应打着服务公众与科学改进的旗号，把眼下缺陷推给明年解决
