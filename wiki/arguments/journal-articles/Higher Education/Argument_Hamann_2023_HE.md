@@ -2,7 +2,7 @@
 summary: "考察全球大学排名在密集批判下持续扩张的悖论，结合排名组织合法化与批评社会实践视角，拆解负效应与方法论两类批评、防御与自信双重回应，论证出版物、会议与社交媒体中的方法论对话将学界批评者收编为非自愿共谋，由此生产出大学排名的话语韧性。"
 type: argument
 authors:
-  - "Hamann, J."
+  - "[[Julian Hamann|Hamann, J.]]"
   - "Ringel, L."
 source_language: en
 citation: "Hamann, J., & Ringel, L. (2023). The discursive resilience of university rankings. Higher Education, 86, 845–863. https://doi.org/10.1007/s10734-022-00990-x"
@@ -114,7 +114,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 既有研究默认排名已然流行，漏掉了它如何顶住批评持续扩张
 
 > [!tension] 既有研究的两大主线都绕开了排名何以顶住批评的问题
-> - **反应性研究传统（Reactivity Studies）** 以 [[Wendy Espeland]] 与 Michael Sauder 对美国法学院排名的经典研究（Espeland & Sauder, 2007）为起点，论证公共测量具有反应性，会在发布之际干预被测对象的行为，进而重塑国家与全球高等教育场域（Chun & Sauder, 2022；Hazelkorn, 2011；Münch, 2013；Wedlin, 2006）。
+> - **反应性研究传统（Reactivity Studies）** 以 [[Wendy Espeland]] 与 Michael Sauder 对美国法学院排名的经典研究（Espeland & Sauder, 2007）为起点，论证[[Reactivity of Public Measures|公共测量具有反应性]]，会在发布之际干预被测对象的行为，进而重塑国家与全球高等教育场域（Chun & Sauder, 2022；Hazelkorn, 2011；Münch, 2013；Wedlin, 2006）。
 > - **方法论严谨性研究传统（Methodological Rigor Studies）** 以系统数据收集与分析的科学规范作为标尺，审查大学排名在方法设计、透明度与数据质量上的不足，将其界定为对现实的不充分再现（Johnes, 2018；Schmoch, 2015；Westerheijden, 2015；Welsh, 2019）。
 >
 > **共同盲区** 两条主线共享两项前提（O’Connell, 2013；Amsler, 2014）：其一，压倒性的批判取向；其二，虽心怀不满却把排名的存在与流行视为既成事实。悬置这两项前提，转而追问排名如何被持续建构为可信的公共测量装置，是破解扩张悖论的起点。
@@ -212,7 +212,7 @@ issuing_organization: ""
 > [!feature] 自信式回应的三招：喊公众需求、立专家人设、推给明年改
 > - **宣称满足需求** 将排名描绘为回应公众对便捷、清晰的高等教育质量信息的旺盛需求，帮助学生和家长作出申请与入学决策（Marope & Wells, 2013, pp. 12–13；Morse, 2009）。同时，排名机构借机质疑高等教育界自我问责的动力（Marope et al., 2013），将自身抬升为问责与透明改革的推动者。
 > - **展示科学胜任力** 排名机构在公开文本中密集使用“严谨研究与可靠数据”（Baty, 2013, p. 46）、DataPoints 工具（Baty, 2018）、“数据采集作业”（Sowter, 2013, p. 65）与“消除任何潜在偏倚”（Quacquarelli Symonds, 2021）等技术术语，沿用统计模型、符号与科学语言为量化得分赋予合法性（Sauder, 2008, p. 215），并通过设置特定职位头衔与克制的公开言行塑造中立专家人设。
-> - **时间化处理（Temporalization）** 将大学绩效界定为持续波动的对象，从而把每一期排名定位为等待下一周期修订完善的临时快照。这一策略援引科学进步观念，依托年度定期更新把排名变成“连续比较实践”（Ringel & Werron, 2020, p. 144），确立类似日历的时间治理逻辑（Landahl, 2020），将当下方法缺陷合法地推迟至下一次迭代解决。
+> - **[[Temporalization of Rankings|时间化处理]]（Temporalization）** 将大学绩效界定为持续波动的对象，从而把每一期排名定位为等待下一周期修订完善的临时快照。这一策略援引科学进步观念，依托年度定期更新把排名变成“连续比较实践”（Ringel & Werron, 2020, p. 144），确立类似日历的时间治理逻辑（Landahl, 2020），将当下方法缺陷合法地推迟至下一次迭代解决。
 
 > [!case] 排名高管如何树立中立专家形象并把缺陷推向未来
 > - **透明议程催化剂与法学院信息缺口论（Sowter, 2013；Byrne, 2015；Berger, 2001）** QS 研究主管 Ben Sowter 宣称大学排名是“高等教育透明议程的催化剂”；USNWR 数据主管 Robert Morse 宣称排名编制机构是“蓬勃发展的高等教育问责运动的一部分”。第三方法律评论者亦呼应此说，指出“只要法学院一天不履行伦理责任、用方便易懂的格式向申请者提供有价值的信息，学生就不会停止参考 U.S. News 排名”（Berger, 2001, p. 502）。

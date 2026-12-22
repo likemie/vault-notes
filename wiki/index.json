@@ -14029,6 +14029,17 @@
     ]
   },
   {
+    "title": "Temporalization of Rankings",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Temporalization of Rankings.md",
+    "aliases": [
+      "排名的时序化",
+      "排名时间化",
+      "排名的时间化治理",
+      "temporalization"
+    ]
+  },
+  {
     "title": "The 41st Chair",
     "type": "concept",
     "path": "wiki/concepts/higher-education/The 41st Chair.md",
@@ -24724,6 +24735,16 @@
       "制度神话",
       "rationalised myth",
       "rationalized myths"
+    ]
+  },
+  {
+    "title": "Reactivity of Public Measures",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Reactivity of Public Measures.md",
+    "aliases": [
+      "公共测量的反应性",
+      "测量反应性",
+      "reactivity of rankings"
     ]
   },
   {
@@ -38900,6 +38921,15 @@
       "Goethe, J. W. v.",
       "歌德",
       "约翰·沃尔夫冈·冯·歌德"
+    ]
+  },
+  {
+    "title": "Julian Hamann",
+    "type": "person",
+    "path": "wiki/persons/germany/Julian Hamann.md",
+    "aliases": [
+      "朱利安·哈曼",
+      "Hamann, J."
     ]
   },
   {
