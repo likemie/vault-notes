@@ -178,6 +178,9 @@ updated: 2026-12-23
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]]
 > **现代医学副作用监测的制度演进与三大功能** 赵勇追溯 [[Elixir Sulfanilamide Disaster|1937 年磺胺酏剂灾难]]催生美国《[[Food, Drug, and Cosmetic Act of 1938|1938 年食品、药品和化妆品法案]]》（首次强制上市前安全性证明），以及 1950 至 1960 年代[[Thalidomide Tragedy|沙利度胺悲剧]]催生《[[Drug Amendments of 1962|1962 年药品修正案]]》（补充上市前有效性证明），指出现代医学已将收益与风险的不可分割性法典化为新药临床前、临床试验及上市后的全周期不良反应监测。系统研究与披露副作用具有三大制度价值：第一，通过及时终止高风险干预来减少伤害甚至挽救生命（如辉瑞公司因临床试验胸痛与心衰率上升而终止托彻普研发）；第二，通过寻找同等或略低疗效但副作用更轻的替代方案推动领域进步（如以甲氨蝶呤取代引发剧痛口腔炎的氨基蝶呤，以及研发化疗防脱发冷却帽）；第三，赋予医生与患者知情权衡利弊的决策依据。教育领域引进了医学的[[Randomised Controlled Trials|随机对照试验]]技术，却遗漏了这一整体且长期的副作用监测哲学。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 53–58)]]
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]]
+> **教育界系统忽视副作用的四重原因与“蛇油时代”困境** 对比现代医学借摒弃 19 世纪万能灵药与蛇油而实现转型，教育界仍普遍拒斥干预会带来伤害的可能，连[[What Works Clearinghouse|有效干预清算中心]]（WWC, 2014）也只要求报告干预的有效程度而未规定报告副作用。这一长期盲区源于四重因素叠加：其一，对普适万能方案的执念；其二，社会普遍将教育视作纯粹良善之物，极少将其与损害相联；其三，教育造成的伤害常需很长时间才得以显现或感知，难以即时观测；其四，政策与研究对教育结果的界定过度局限于少数科目的标准化测验分数，遮蔽了对个人品质、兴趣、创造力、批判性思维、自我调节、动机、心理福祉与投入度等重要目标的潜在损害（Duckworth & Yeager, 2015; Partnership for 21st Century Skills, 2007; Wagner, 2008, 2012; Zhao, 2016a）。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, pp. 156–160)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -255,6 +258,8 @@ updated: 2026-12-23
 > | [[Institutional Distrust]] | 概念 | 催生无视教学副作用的机械达标考核与标准化管制的治理根源。 |
 > | [[Aptitude-treatment Interactions]] | 概念 | 揭示同一教学或政策干预因学习者个体特质与情境交互而产生正向收益与负向副作用分化的核心机制。 |
 > | [[School Vouchers]] | 概念 | 在地区、学生个体、家长自选择与学科四个维度呈现显著“赢—输”分化副作用的典型教育政策样本。 |
+> | [[Educational Pendulum Swings]] | 概念 | 万能方案情结与忽视副作用共同驱动的教育政策周期性往复反转现象。 |
+> | [[Math Wars]] | 概念 | 忽视副作用与赢家通吃思维导致数学教育陷入两百余年周期性冲突的典型学科案例。 |
 > | [[Yong Zhao]] | 人物 | 正式将医学副作用概念系统引入教育学并构建理论框架的领衔学者。 |
 > | [[Pasi Sahlberg]] | 人物 | 提倡借鉴公共卫生与流行病学治理逻辑、警惕教育干预副作用的比较教育学家。 |
 
@@ -262,5 +267,5 @@ updated: 2026-12-23
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 在《教育变革杂志》系统奠定教育副作用的理论架构，结合直接教学、东亚 PISA 表现与 NCLB 案例剖析“什么有效可能同时有害”，提出 6 项治理行动准则。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Ch. 3]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]] — 借 NCLB、[[Reading First|阅读优先]]、直接教学、东亚体系、可见的学习与教育券论证政策、课堂、系统、多维结果与个体变异层面的副作用（pp. 15–141）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Ch. 3]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Ch. 7]] — 借 NCLB、[[Reading First|阅读优先]]、直接教学、东亚体系、可见的学习、教育券以及数学与阅读战争，论证政策、课堂、系统、多维结果、个体变异与教育钟摆层面的副作用（pp. 15–160）。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 系统综合 109 项研究，引入萨尔伯格公共卫生类比，论证循证教育治理必须尊重教师对教学副作用的审慎警惕并赋能专业裁量权。

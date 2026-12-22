@@ -33,7 +33,7 @@ related_arguments: []
 confidence: high
 status: active
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 ---
@@ -65,8 +65,8 @@ updated: 2026-12-19
 > > [!axis] 有效性证据积累与副作用研究盲区
 > > 围绕 NIFDI 持续汇编的庞大有效性书目能否消除学界对直接教学的顾虑，反思学者指出单一维度的证据堆积无法回应核心关切。
 > >
-> > - **机构倡导立场（National Institute for Direct Instruction, 2014, 2015）** 强调大量实证文献证明直接教学在各类学生群体、全部学科及认知与情感领域均产生正向成效。
-> > - **副作用反思视角（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, pp. 69–70]]）** [[Yong Zhao|赵勇]]指出，即便 NIFDI 汇编了长达 102 页的有效性书目，这些文献主要证明直接教学在基础技能传授上的有效性，未能系统检验其对好奇心、[[Creativity|创造力]]与长期迁移的潜在[[Side Effects|副作用]]，也无法证实其“对所有学生、所有目标、所有情境均有益”的宽泛宣称。
+> > - **机构倡导立场（National Institute for Direct Instruction, 2014, 2015, 2017）** 强调大量实证文献证明直接教学在各类学生群体、全部学科及认知与情感领域均产生正向成效，并宣称直接教学的四大特征能确保学生“比任何其他现有项目或技术学得更快、更高效”，同时强调前提在于“正确应用”（correctly applied DI）。
+> > - **副作用反思视角（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao, 2018, Ch. 3, pp. 69–70]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Ch. 7, pp. 151, 154]]）** [[Yong Zhao|赵勇]]指出，即便 NIFDI 汇编了长达 102 页的有效性书目，这些文献主要证明直接教学在基础技能传授上的有效性，未能系统检验其对好奇心、[[Creativity|创造力]]与长期迁移的潜在[[Side Effects|副作用]]；而其将成效严格绑定于高[[Implementation Fidelity|实施保真度]]的万能方案话语，一旦教师结合学情作出调整便将其归咎为破坏效果，反而封堵了一线课堂寻求平衡的空间。
 
 ---
 
@@ -84,3 +84,4 @@ updated: 2026-12-19
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 援引 NIFDI 2014 年全域有效性主张与 2015 年 102 页直接教学有效性书目，指出不断加码基础技能成效证据仍无法替代对直接教学潜在副作用与适用边界的实证检验（pp. 63, 69–70）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 援引 NIFDI（2017）宣称直接教学优于所有其他项目且须“正确应用”的表述，剖析方案开发者的万能方案情结与高保真度要求如何阻碍教师打破[[Educational Pendulum Swings|教育钟摆]]（pp. 151, 154）。

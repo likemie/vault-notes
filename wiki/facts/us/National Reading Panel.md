@@ -91,7 +91,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-24
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 ---
@@ -186,6 +186,7 @@ updated: 2026-12-19
 > | [[No Child Left Behind Act 2001]] | Fact (Policy) | 全面继承该委员会审查产出并法定强制实施“阅读优先”的国家基本法。 |
 > | [[House Committee on Education and the Workforce]] | Fact (Organization) | 督促组建该委员会并将其结论转化为法案辩论武器的国会立法中枢。 |
 > | [[International Reading Association]] | Fact (Organization) | 在该委员会出台前后代表专业群体与国会展开[[Neocorporatism\|法团主义]]博弈的核心行业协会。 |
+> | [[National Mathematics Advisory Panel]] | Fact (Organization) | 2006 年参照同类科学共识路径设立、旨在平息[[Math Wars\|数学战争]]却同样未能终结争端的联邦数学顾问委员会（[[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Zhao, 2018, Ch. 7, pp. 149–151]]）。 |
 > | [[Open Court Reading]] | Fact (Program) | 借由该委员会结论确立排他性科学地位并锁定数十亿美元政府采购的商业教材。 |
 > | [[Robert Slavin]] | Person | 将国家阅读专家小组报告视为独立共识审查典范的循证政策倡导者（[[Argument_Slavin_2002_ER\|Slavin, 2002]]）。 |
 
@@ -196,3 +197,4 @@ updated: 2026-12-19
 > - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 考证 NRP 拼读与实验标准经由 REA 立法与 NCLB 制度化为法定科学门槛的过程（pp. 31–33）。
 > - [[Argument_Edmondson_2005_EPAA|Edmondson (2005)]] — 从精英民主理论与次政府合谋视角批判 NRP 遴选机制、方法论垄断及少数派异见边缘化（pp. 8–11）。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 指出 NRP 预设实验门槛将逾十万项研究缩减至约 500 项，排斥阅读动机、兴趣、口语与写作研究，构成了阅读优先失效的偏倚科学根源（pp. 44–52）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 将 NRP 与国家数学顾问委员会并列剖析，指出其预设推荐方案适用于全体儿童的万能方案逻辑，最终未能平息阅读战争与教育钟摆（pp. 147–151）。

@@ -139,7 +139,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 ---
@@ -294,6 +294,7 @@ updated: 2026-12-21
 > - **既有认证的“准终身制”[[Habitus Hysteresis|滞后效应]]** 项目一旦通过 WWC 审查即近乎获得长期认证资格，即便仅依托多年前在迥异问责与测验体制（如传统纸笔测验而非当代[[Computerized Adaptive Testing|计算机自适应测验]]）下完成的单项研究，亦较少随时间推移被重新剔除，导致部分已脱节或难以复现的旧项目继续留在推荐库中（Farley-Ripple et al., 2018; [[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021, p. 111]]）。
 > - **高评分 RCT 内部效度审计隐患** [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] 援引 Ginsburg and Smith（2016）对 WWC 给出高评分的 27 项数学课程 [[Randomised Controlled Trials|RCT]] 的复核指出，其中 26 项存在多重严重方法学问题（如研究周期过短、采用高度对齐测验、[[Random Assignment|随机化]]等价未充分核验），致使高评分结果并不可靠（p. 116）。
 > - **严格筛选门槛导致纳入研究池狭小** 由于仅允许 [[Randomised Controlled Trials|RCT]] 及同类高质量研究纳入，WWC 约 500 项综述每项所含研究数的中位数仅为 2 项，使多数教育实践面临可综合样本过少的困境（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, p. 15]]）。
+> - **缺乏[[Side Effects|副作用]]报告要求** WWC（2014）仅报告教育干预的有效程度，未将研究与披露潜在不良副作用列为审查要求，折射出教育研究体系对干预负面后果的制度性盲区（[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao, 2018, Ch. 7, pp. 156–157]]）。
 
 ---
 
@@ -335,3 +336,4 @@ updated: 2026-12-21
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Ginsburg and Smith (2016) 揭示 WWC 高评分的 27 项数学课程 RCT 中有 26 项存在严重效度缺陷（p. 116）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 以 WWC 500 项综述每项研究数中位数仅 2 项为例，对照反思严格实验准入门槛对可综合证据池规模的限制（pp. 15–16）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 对比美国 WWC 仅报告达标项目的严格排除模式与英国 EEF 工具包 1–5 锁全谱系评级，指出前者易令缺乏随机对照试验的学校关切议题（如[[Aspiration Interventions|志向干预]]）落入盲区（pp. 243, 246）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 以 WWC（2014）仅报告有效程度而不要求报告副作用为例，说明教育领域缺少现代医学式的安全与不良反应监管机制（pp. 156–157）。

@@ -50,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 ---
@@ -113,10 +113,11 @@ updated: 2026-12-19
 ---
 
 > [!dev-timeline] 概念演变
-> - **1955 — 公共论战引爆** 美国作家鲁道夫·弗莱施（Rudolf Flesch）出版畅销书《约翰尼为何不会阅读》（*Why Johnny Can't Read*），猛烈抨击当时流行的整词看读法（look-say），呼吁回归系统自然拼读，引爆首轮全美公共阅读论战。
+> - **19 世纪中叶至 1948 — 意义取向传统奠基** [[Horace Mann|贺拉斯·曼]]（Horace Mann）坚决批评拼读教学，担忧其妨碍意义阅读，被视为全语言阵营的早期先驱；威廉·格雷（W. S. Gray）在《自主阅读》（*On Their Own in Reading*，1948 年初版、1960 年再版）中进一步发展整词看读法（look-say），将字词辨识置于句子、段落与篇章意义理解之中（Strang, 1967, p. 116）。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 146–147)]]
+> - **1955 — 公共论战引爆与拼读胜出** 鲁道夫·弗朗茨·弗莱施（Rudolf Franz Flesch）出版《约翰尼为何不会阅读》（*Why Johnny Can't Read*），猛烈抨击格雷代表的意义导向整词看读法，主张教授字母与发音对应及拼合规则（J. S. Kim, 2008, p. 91）；该书契合美国公众对苏联崛起的焦虑，促使自然拼读在首轮大战中占据主导。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 146–147)]]
 > - **1967 — 首次系统实证综述** 哈佛大学学者珍妮·查尔（Jeanne Chall）出版《学会阅读：大辩论》（*Learning to Read: The Great Debate*），综合既有研究指出早期系统拼读在识字与后续理解上优于整词法，但未能扭转主流教育界的整词与进步主义取向。
-> - **1970s–1980s — 全语言运动兴起与主导** [[Ken Goodman|肯·古德曼]]（Ken Goodman）等学者提出阅读是“心理语言学猜测游戏”，主张儿童如习得口语般在真实文学语境中自然习得阅读；全语言哲学在 1980 至 1990 年代初广泛主导美国小学课堂。
-> - **1997–2008 — 联邦立法转向与阅读优先试验** 国会先后通过《[[Reading Excellence Act|卓越阅读法案]]》（1998）、召集[[National Reading Panel|国家阅读委员会]]发布《教儿童阅读》（2000）并确立五大阅读要素，随后在 [[No Child Left Behind Act 2001|NCLB]] 下推行年投约 10 亿美元的[[Reading First|阅读优先]]项目；2008 年官方五年评估证实五大要素得到忠实执行却对一至三年级阅读理解无显著影响，期间双方围绕采购腐败与全语言反扑爆发激烈政治交锋。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 4–10)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 43–48)]]
+> - **1970s–1980s — 全语言运动兴起与强势反扑** [[Ken Goodman|肯·古德曼]]（Ken Goodman）等学者提出阅读是“心理语言学猜测游戏”，主张儿童如习得口语般在真实文学语境中自然习得阅读；1980 年代末全语言成为北美阅读界最新主流（J. S. Kim, 2008, p. 97），伊利诺伊大学阅读专家 P. 大卫·皮尔逊（P. David Pearson, 1989, p. 231）惊叹其蔓延之速犹如“流行病、野火或天降甘霖”。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 147)]]
+> - **1997–2008 — 联邦立法转向、阅读优先试验与新一轮反思** 国会先后通过《[[Reading Excellence Act|卓越阅读法案]]》（1998）、召集[[National Reading Panel|国家阅读委员会]]发布《教儿童阅读》（2000）并确立五大阅读要素，随后在 [[No Child Left Behind Act 2001|NCLB]] 下推行年投约 10 亿美元的[[Reading First|阅读优先]]项目，使拼读阵营在 21 世纪初全面压倒全语言；2008 年官方五年评估证实五大要素得到忠实执行却对一至三年级阅读理解无显著影响，随后针对直接教学拼读的批评再度抬头，印证逾百年的周期性摆动（J. S. Kim, 2008, p. 89）。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 4–10)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 43–48)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 146–148)]]
 > - **2018–至今 — 发展性整合倡议与新一轮“阅读科学”立法浪潮** 认知心理学家安妮·卡斯尔斯（Anne Castles）、凯瑟琳·拉斯尔（Kathleen Rastle）与凯特·内申（Kate Nation）2018 年在 *Psychological Science in the Public Interest* 发表综述《终结阅读战争》（*Ending the Reading Wars*），在重申英语早期系统拼读必要性的同时强调向高阶阅读过渡须超越拼读、整合词汇与语言理解；与此同时，欧美多地掀起以“阅读科学”取代“平衡读写”的新一轮课程立法。
 
 ---
@@ -146,8 +147,11 @@ updated: 2026-12-19
 > | [[Science of Reading]] | 概念 | 联邦政策与当代认知科学界用以平息阅读战争并确立五大显性要素的规范框架。 |
 > | [[Simple View of Reading]] | 概念 | 常被拼读阵营援引为“解码乘以听力理解”认知依据的理论模型（[[Argument_OConnor_2020_AJLL\|O'Connor, 2020]]）。 |
 > | [[Side Effects]] | 概念 | 超越二元阵营胜负思维、重读强制拼读改革非预期后果的分析视角（[[Argument_Zhao_2018_TeachersCollegePress_Ch02\|Zhao, 2018, Ch. 2, pp. 50–53]]）。 |
+> | [[Math Wars]] | 概念 | 与阅读战争平行演进、共享显性直接教学与探究学习底层张力的美国数学教学周期性冲突（[[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Zhao, 2018, Ch. 7, pp. 146, 148]]）。 |
+> | [[Educational Pendulum Swings]] | 概念 | 概括阅读战争逾百年在拼读与全语言间反复反转且难以凭中间路线终结的上位政策机制（[[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Zhao, 2018, Ch. 7, pp. 146–153]]）。 |
 > | [[Ken Goodman]] | 人物 | 全语言哲学与“心理语言学猜测游戏”理论的核心代表学者之一。 |
 > | [[G. Reid Lyon]] | 人物 | 1990 年代美国阅读战争中主导 NICHD 科研资助与直接拼读立法的核心官员。 |
+> | [[Horace Mann]] | 人物 | 坚决反对拼读教学并担忧其妨碍意义阅读的全语言传统早期先驱（[[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Zhao, 2018, Ch. 7, p. 146]]）。 |
 > | [[National Reading Panel]] | 事实 | 2000 年发布《教儿童阅读》报告、成为阅读战争政策转向关键分水岭的联邦委员会。 |
 > | [[Reading Excellence Act]] | 事实 | 1998 年首次将拼读与科学本位阅读研究写入联邦成文法的前置法案。 |
 > | [[Reading First]] | 事实 | NCLB 下将 NRP 阅读科学方案推向全国却深陷利益冲突与全语言反扑争议的联邦旗舰项目。 |
@@ -158,3 +162,4 @@ updated: 2026-12-19
 > - [[Argument_Edmondson_2005_EPAA|Edmondson (2005)]] — 从精英理论与次政府合谋视角剖析 1990 年代美国阅读战争如何借 REA 与 NRP 确立直接拼读的法定排他地位（pp. 4–11）。
 > - [[Argument_OConnor_2020_AJLL|O'Connor (2020)]] — 剖析《可见的学习》对全语言教学的极低评估如何折射阅读战争中的反建构主义偏见与技术理性治理。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 检视阅读优先丑闻中围绕全语言阵营反扑的政治攻防，指出 NRP 排他性实验筛网与副作用盲区才是理解成绩零提升的深层根源（pp. 44–53）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 梳理从贺拉斯·曼、格雷、弗莱施到皮尔逊及阅读优先后的百年阅读战争周期，揭示万能方案情结如何驱动钟摆反转并使 NRP 共识尝试落空（pp. 146–151）。

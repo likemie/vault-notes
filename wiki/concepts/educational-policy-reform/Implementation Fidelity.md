@@ -97,7 +97,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-23'
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 ---
@@ -257,6 +257,7 @@ updated: 2026-12-18
 > - **官方[[Educational Evidence Clearinghouses\|证据清算中心]]的制度盲区** 如美国有效教育评价所（[[What Works Clearinghouse]]，WWC）等权威机构在对研究评级时，长期过度偏重[[Random Assignment\|随机分配]]与[[Attrition\|样本流失]]等因果[[Internal Validity\|内部效度]]指标，普遍缺乏对实施保真度、教师准备课时、学生实际使用强度与现场成本的结构化采集，导致高星级项目在一线学校采购时常常遭遇落地失败。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 120–122)]]
 > - **元分析与二阶元分析中保真度数据的系统性缺失** 大规模跨[[Research Synthesis|研究综合]]（如哈蒂元分析）通常仅提取不同教学方法的抽象标签与终结性均值，普遍忽视原始研究中的实施遵循度（Konzepttreue）。缺乏保真度控制的元分析极易将劣质操作造成的负面数据等同于方法本身的缺陷，诱发轻率叫停[[Effective Teaching|有效教学]]创新的行政误判。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
 > - **程序忠实度对关系性[[Ethics of Care|关怀伦理]]的排挤** 当教育体系将“忠实”界定为对外部循证脚本与研究指标的顺从时，容易挤压诺丁斯（Noddings, 1986）意义上“对人的忠实”与基于地方情境的关怀判断，使一线教师在外部标准与学生实际需要之间陷入张力（[[Argument_McKnight_2020_Discourse|McKnight & Whitburn, 2020, p. 38]]）。
+> - **万能方案话语下的高保真归责与平衡空间封堵** 在万能方案情结主导的教育市场中，方案开发者普遍将有效性的前提限定为高保真执行（如[[National Institute for Direct Instruction|国家直接教学研究所]]宣称“正确应用的直接教学”可提升学业与情感表现），一方面借此将负向或无效证据归咎于实践者执行不力，另一方面剥夺教师在课堂上依据学情灵活折中以打破[[Educational Pendulum Swings|教育钟摆]]的空间（[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao, 2018, Ch. 7, pp. 152, 154]]）。
 
 ---
 
@@ -279,3 +280,4 @@ updated: 2026-12-18
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 从二阶元分析对实施遵循程度（Konzepttreue）的系统忽视切入，批判哈蒂数据体系将劣质低保真度操作造成的低效应错误归因于教学方法本身无效的方法论缺陷（p. 43）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 结合加州缩班失败案例与英格兰 22 位教师访谈，揭示支持因素缺失时忠实执行的局限，提出以“流动性”替代机械忠实度（pp. 11–13, 24, 35–36）。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 对比技术性的程序忠实度与诺丁斯（Noddings, 1986）“对人的忠实”，指出可见学习将教师忠实从回应学生与地方情境转向顺从外部研究脚本（p. 38）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 剖析万能方案开发者如何以高实施保真度作为有效前提，既借此推卸负面证据责任，又阻断一线教师在课堂上寻求教学平衡的可能（pp. 152, 154）。
