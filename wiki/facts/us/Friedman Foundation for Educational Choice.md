@@ -7,6 +7,12 @@ summary: "由米尔顿·弗里德曼与罗斯·弗里德曼共同创办的美国
 type: fact
 subtype: organization
 region: us
+fact_region: "us"
+fact_kind: "organization"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
+fact_related_color: "#dcfce7"
 org_type: advocacy-foundation
 headquarters: 美国
 established: ""

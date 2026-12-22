@@ -6,10 +6,10 @@ aliases:
 summary: "教育经济学与循证教育研究中用于表征教师促进学生学业成长与学习进展的综合执教能力水平的概念，既体现为显著的校内师资效能分布差异，也常在缩班、能力分组等政策评估中构成关键混淆变量与劳动力供给约束。"
 type: concept
 domain: "teacher-education"
-related_count: 31
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - teacher-quality
   - teacher-education
@@ -29,6 +29,10 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[External Validity]]"
+  - "[[Individual Variability]]"
+  - "[[Noncognitive Skills]]"
+  - "[[Achievement Gap]]"
+  - "[[Side Effects]]"
 related_theories: []
 related_methods:
   - "[[Hierarchical Linear Model]]"
@@ -40,23 +44,29 @@ related_methods:
   - "[[Experimental Research]]"
   - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
+  - "[[Longitudinal Study]]"
 related_instruments: []
 related_persons:
   - "[[Dylan Wiliam]]"
   - "[[Yong Zhao]]"
+  - "[[Pasi Sahlberg]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[California Class Size Reduction 1996]]"
   - "[[Tennessee STAR Project 1985-1989]]"
+  - "[[McKinsey & Company]]"
+  - "[[McKinsey Education Reports]]"
+  - "[[PISA]]"
 related_arguments:
   - "[[Argument_Wiliam_2019_ERE]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch06]]"
   - "[[Argument_Hattie_1992_AJE]]"
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 ---
@@ -115,12 +125,21 @@ updated: 2026-12-19
 
 ---
 
+> [!concept-proposition] 命题四｜以单一高分门槛筛选教师会因学生个体差异而拉大成绩差距
+> **师资选拔与师生特质交互** 质疑将高中排名前三分之一毕业生作为普适师资标准的政策处方，指出教师认知能力与社交能力对不同起点学生产生相反方向的影响。
+
+> [!claim] [[Yong Zhao|Zhao, Y.]]; Gronqvist, E., & Vlachos, J.; [[Pasi Sahlberg|Sahlberg, P.]]
+> **高认知教师拉大成绩差距并反驳麦肯锡前三分之一招募处方** [[McKinsey & Company|麦肯锡]]报告（McKinsey & Company, 2007; Auguste et al., 2010）宣称 [[PISA]] 领先国家新加坡、芬兰与韩国 100% 从高中前三分之一毕业生中招募教师，并呼吁各国照搬此标准。然而瑞典工业经济研究所的[[Longitudinal Study|纵向研究]]（Gronqvist & Vlachos, 2008, pp. 26–27）表明，普遍提高教师认知能力虽提升优等生成绩，却对学困生造成伤害并拉大[[Achievement Gap|成绩差距]]；相反，高社交能力教师显著惠及学困生，而对高潜能生影响微弱（另见 Meroni et al., 2015; Rice, 2003）。芬兰学者[[Pasi Sahlberg|帕西·萨尔伯格]]（Sahlberg, 2017, p. 60）亦明确反驳麦肯锡传闻为“都市传说”，指出芬兰刻意避免以高中高分作为师范生选拔门槛，因为最拔尖的学生未必是最好的教师。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, Ch. 6, pp. 123–125)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **供给瓶颈与外推断裂** | 合格师资存量与跨校流动限制政策规模化复制 | 缩小班额、全州或全国推广试点 | Wiliam, D. |
 > | **师资配置混淆归因** | 漏测教师质量导致分班或学校干预归因失真 | 能力分组 RCT 与准[[Experimental Research\|实验研究]] | Wiliam, D. |
 > | **形式资质规制落差** | 以学位与认证强制推进“高资质教师”未转化为学业增益，反而加重硕士投入与工时压力 | NCLB 等联邦师资认证与高利害问责改革 | Zhao, Y.; Dee & Jacob; Grissom et al. |
+| **高分选拔的负向交互** | 教师高认知能力帮优等生却伤学困生，学困生更需高社交能力教师 | 师范生招生门槛与跨国教师招募改革 | Zhao, Y.; Gronqvist & Vlachos; Sahlberg, P. |
 
 ---
 
@@ -158,10 +177,12 @@ updated: 2026-12-19
 > | [[Tennessee STAR Project 1985-1989]] | 事实 | 仅需增聘约 50 名教师且实施教师随机分配的小规模试验，与加州形成对照。 |
 > | [[Education Endowment Foundation]] | 事实 | 其 2019 年数学能力分组项目因缺乏教师质量直接测量而面临归因僵局。 |
 > | [[No Child Left Behind Act 2001]] | 事实 | 将“高资质教师”列为四大联邦处方之一，强制学位、执照与学科认证要求。[[Argument_Zhao_2018_TeachersCollegePress_Ch01\|(Zhao, 2018, Ch. 1, p. 26)]] |
+| [[McKinsey Education Reports]] | 事实 | 主张从高中前三分之一毕业生中招募教师，遭到瑞典纵向研究与芬兰事实反驳。[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|(Zhao, 2018, Ch. 6, pp. 123–124)]] |
+| [[Noncognitive Skills]] | 概念 | 教师社交等非认知能力对低成就学生具有独特提升作用。[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|(Zhao, 2018, Ch. 6, p. 123)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Hattie_1992_AJE|Hattie (1992)]] — 汇总 9 项元分析报告教师维度效应 $d = 0.44$（背景 $0.60$、风格 $0.42$）、可控学习过程达 $0.62$，并援引 Heyneman and Loxley (1983) 指出低收入国家教师质量效应弱于家庭阶层。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以加州缩小班额政策与英格兰能力分组研究为例，论证师资质量分布与供给瓶颈如何主导政策外推成败并使漏测师资的实验及准实验结论失去清晰因果解释（pp. 6–8, 12）。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 梳理 NCLB“高资质教师”法定三要件及其对教师薪酬、硕士学位投入负担、工时压力与同事协作的实证影响（Dee & Jacob, 2010; Reback et al., 2011; Grissom et al., 2014）（pp. 26, 36）。
+> - [[Argument_Zhao_2018_TeachersCollegePress|Zhao (2018)]] — 检视 NCLB“高资质教师”法定要件对教师负担与协作的影响（[[Argument_Zhao_2018_TeachersCollegePress_Ch01|Ch. 1, pp. 26, 36]]），并借瑞典纵向研究与芬兰事实反驳麦肯锡高分选师处方（[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6, pp. 123–125]]）。

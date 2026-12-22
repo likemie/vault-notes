@@ -7,7 +7,13 @@ aliases:
 summary: "美国华盛顿特区实施的私立学校教育券随机分配项目；在 Forster（2016）综述中 2 项研究均呈全员正向，且被 Carnoy（2001）指出是美国各教育券实验点中唯一在跨年级队列上保持相对一致学业增益的项目。"
 type: fact
 subtype: program
-region: "United States (Washington, D.C.)"
+region: us
+fact_region: "us"
+fact_kind: "program"
+fact_related_count: 14
+fact_related_level: 1
+fact_related_stars: "⭐"
+fact_related_color: "#ede9fe"
 period: "1990s–2010s"
 initiator_organization: "Washington, D.C. School Choice Program"
 tags:

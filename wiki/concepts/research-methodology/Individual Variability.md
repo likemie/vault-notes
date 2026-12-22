@@ -6,6 +6,11 @@ aliases:
   - individual differences
 summary: "指学生在认知、非认知、家庭背景与所处情境等维度上的多维差异；作为造成教育负向副作用的两大核心机制之一，个体变异性决定了同一教育干预在人群中必然与个体特征交互作用，使平均有效的做法对部分学习者产生实质伤害。"
 type: concept
+domain: "research-methodology"
+related_count: 17
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/side-effects
   - theme/aptitude-treatment-interactions

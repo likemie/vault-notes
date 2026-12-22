@@ -7,6 +7,12 @@ summary: "美国威斯康星州密尔沃基市实施的美国首个城市级公�
 type: fact
 subtype: program
 region: us
+fact_region: "us"
+fact_kind: "program"
+fact_related_count: 11
+fact_related_level: 1
+fact_related_stars: "⭐"
+fact_related_color: "#ede9fe"
 period: "1990s–至今"
 initiator_organization: "美国威斯康星州密尔沃基市"
 tags:

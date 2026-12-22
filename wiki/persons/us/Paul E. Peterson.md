@@ -7,10 +7,15 @@ summary: "哈佛大学政府学教授，美国择校与教育券随机分配评�
 type: person
 cssclasses:
   - person-page
-nationality: "United States"
+nationality: us
+person_region: "us"
+person_related_count: 12
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1940"
 died: ""
-lifespan: "1940–"
+lifespan: "1940–至今"
 tags:
   - person/us
   - theme/school-vouchers

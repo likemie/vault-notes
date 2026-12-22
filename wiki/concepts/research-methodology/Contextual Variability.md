@@ -6,6 +6,11 @@ aliases:
   - 语境变异性
 summary: "指教育政策或教学干预所处的地理、制度、资助方式与社会文化生态差异，它能够调节同一干预的实际效果，使其在一地实现预期正向主效应、在另一地毫无作用，而在第三地诱发负向副作用。"
 type: concept
+domain: "research-methodology"
+related_count: 16
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/research-methodology
   - theme/side-effects

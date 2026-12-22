@@ -8,7 +8,13 @@ aliases:
 summary: "美国纽约市面向低收入少数族裔学生的私立学校教育券随机分配实验项目；在 Forster（2016）综述的 18 项随机研究中占 8 项，呈现显著的人群与学业水平分化，部分高成就学生与非黑人学生在数学等指标上出现负向效应。"
 type: fact
 subtype: program
-region: "United States (New York City)"
+region: us
+fact_region: "us"
+fact_kind: "program"
+fact_related_count: 14
+fact_related_level: 1
+fact_related_stars: "⭐"
+fact_related_color: "#ede9fe"
 period: "1990s–2010s"
 initiator_organization: "School Choice Scholarships Foundation"
 tags:

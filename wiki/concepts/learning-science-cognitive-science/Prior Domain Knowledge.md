@@ -6,6 +6,11 @@ aliases:
   - 学科先备知识
 summary: "指学习者在进入特定学科教学干预之前已具备的领域知识储备；作为能力倾向—处理交互作用（ATI）中的关键个体变量，它能使同一教学顺序对低先备知识学生有益，却对高先备知识学生产生负向效应。"
 type: concept
+domain: "learning-science-cognitive-science"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/learning-science-cognitive-science
   - theme/aptitude-treatment-interactions

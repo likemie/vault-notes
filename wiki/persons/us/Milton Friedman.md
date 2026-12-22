@@ -9,6 +9,11 @@ type: person
 cssclasses:
   - person-page
 nationality: us
+person_region: "us"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1912"
 died: "2006"
 lifespan: "1912–2006"

@@ -7,10 +7,15 @@ summary: "2016 年美国总统大选后获任美国教育部长，以坚定支�
 type: person
 cssclasses:
   - person-page
-nationality: "United States"
+nationality: us
+person_region: "us"
+person_related_count: 7
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1958"
 died: ""
-lifespan: "1958–"
+lifespan: "1958–至今"
 tags:
   - person/us
   - theme/school-vouchers

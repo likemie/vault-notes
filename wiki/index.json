@@ -24183,7 +24183,8 @@
     "type": "concept",
     "path": "wiki/concepts/sociology-of-education/Family Structure and Achievement.md",
     "aliases": [
-      "家庭结构与学业成就"
+      "家庭结构与学业成就",
+      "家庭结构"
     ]
   },
   {
@@ -42259,24 +42260,6 @@
     ]
   },
   {
-    "title": "Betsy DeVos",
-    "type": "person",
-    "path": "wiki/persons/us/Betsy DeVos.md",
-    "aliases": [
-      "贝齐·德沃斯",
-      "贝琪·德沃斯"
-    ]
-  },
-  {
-    "title": "Paul E. Peterson",
-    "type": "person",
-    "path": "wiki/persons/us/Paul E. Peterson.md",
-    "aliases": [
-      "保罗·彼得森",
-      "Paul Peterson"
-    ]
-  },
-  {
     "title": "Aaron Benavot",
     "type": "person",
     "path": "wiki/persons/us/Aaron Benavot.md",
@@ -42710,6 +42693,15 @@
     "aliases": [
       "伯纳德·巴伯",
       "Bernard R. Barber"
+    ]
+  },
+  {
+    "title": "Betsy DeVos",
+    "type": "person",
+    "path": "wiki/persons/us/Betsy DeVos.md",
+    "aliases": [
+      "贝齐·德沃斯",
+      "贝琪·德沃斯"
     ]
   },
   {
@@ -44922,6 +44914,15 @@
       "保罗·鲍勒斯",
       "保罗·B·鲍勒斯",
       "Paul Paulus"
+    ]
+  },
+  {
+    "title": "Paul E. Peterson",
+    "type": "person",
+    "path": "wiki/persons/us/Paul E. Peterson.md",
+    "aliases": [
+      "保罗·彼得森",
+      "Paul Peterson"
     ]
   },
   {

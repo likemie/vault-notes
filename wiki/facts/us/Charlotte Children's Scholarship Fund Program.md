@@ -7,7 +7,13 @@ aliases:
 summary: "美国北卡罗来纳州夏洛特市实施的私立学校教育券随机分配项目；总体评估虽呈正向，但 Cowen（2008）的亚群与参与分析揭示母亲学历与家庭结构既翻转学业效应方向，也引发显著的家长自选择分化。"
 type: fact
 subtype: program
-region: "United States (Charlotte, North Carolina)"
+region: us
+fact_region: "us"
+fact_kind: "program"
+fact_related_count: 14
+fact_related_level: 1
+fact_related_stars: "⭐"
+fact_related_color: "#ede9fe"
 period: "1990s–2000s"
 initiator_organization: "Children's Scholarship Fund Charlotte"
 tags:
