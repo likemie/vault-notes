@@ -7,18 +7,33 @@ aliases:
 summary: "美国中小学数学教育围绕概念理解、探究学习与基础技能显性操练反复爆发的范式与公共政策冲突，自1960年代新数学运动经1990年代新新数学争论延续至共同核心数学标准，呈现周期性钟摆反转与高度政治化特征。"
 type: concept
 domain: "instruction-pedagogy"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/instruction-pedagogy
   - theme/math-education
   - theme/educational-policy
   - region/us
-related_concepts: []
+related_concepts:
+  - "[[Inquiry-Based Learning]]"
+  - "[[Educational Pendulum Swings]]"
+  - "[[Reading Wars]]"
+  - "[[Direct Instruction]]"
+  - "[[Side Effects]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[National Council of Teachers of Mathematics]]"
+  - "[[Common Core State Standards]]"
+  - "[[National Mathematics Advisory Panel]]"
+  - "[[Sputnik Shock 1957]]"
+  - "[[National Defense Education Act of 1958]]"
+related_arguments:
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
 confidence: high
 status: active
 created: 2026-12-23

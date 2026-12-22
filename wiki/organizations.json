@@ -2690,6 +2690,15 @@
         "全国英语教师协会"
       ]
     },
+    "National Council of Teachers of Mathematics": {
+      "path": "wiki/facts/us/National Council of Teachers of Mathematics.md",
+      "names": [
+        "National Council of Teachers of Mathematics",
+        "NCTM",
+        "美国全国数学教师委员会",
+        "全国数学教师委员会"
+      ]
+    },
     "National Dropout Prevention Center": {
       "path": "wiki/facts/us/National Dropout Prevention Center.md",
       "names": [
@@ -2800,6 +2809,15 @@
         "NIH",
         "美国国家卫生研究院",
         "U.S. National Institutes of Health"
+      ]
+    },
+    "National Mathematics Advisory Panel": {
+      "path": "wiki/facts/us/National Mathematics Advisory Panel.md",
+      "names": [
+        "National Mathematics Advisory Panel",
+        "NMAP",
+        "国家数学顾问委员会",
+        "美国国家数学顾问委员会"
       ]
     },
     "National Natural Science Foundation of China": {

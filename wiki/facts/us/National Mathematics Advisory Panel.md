@@ -10,6 +10,10 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
+fact_related_count: 7
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dcfce7"
 org_type: "government-advisory-panel"
 headquarters: "Washington, D.C., USA"
 established: "2006"
@@ -18,13 +22,20 @@ tags:
   - region/us
   - theme/math-education
   - theme/evidence-based-education
-related_concepts: []
+related_concepts:
+  - "[[Math Wars]]"
+  - "[[Side Effects]]"
+  - "[[Educational Pendulum Swings]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Yong Zhao]]"
+related_facts:
+  - "[[National Reading Panel]]"
+  - "[[National Council of Teachers of Mathematics]]"
+related_arguments:
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
 confidence: high
 status: active
 created: 2026-12-23

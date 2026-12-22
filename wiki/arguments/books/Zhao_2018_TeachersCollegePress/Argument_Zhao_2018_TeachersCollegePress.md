@@ -10,9 +10,9 @@ title: "Argument_Zhao_2018_TeachersCollegePress"
 argument_key: "Argument_Zhao_2018_TeachersCollegePress"
 argument_display_title: "What Works May Hurt: Side Effects in Education"
 argument_kind: "book"
-argument_related_count: 19
-argument_related_level: 1
-argument_related_stars: "⭐"
+argument_related_count: 28
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
 book_title: "What Works May Hurt: Side Effects in Education"
 publication_place: "New York"
@@ -38,7 +38,13 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Visible Learning]]"
   - "[[Academic Achievement]]"
+  - "[[Talent Suppression]]"
+  - "[[Noncognitive Skills]]"
+  - "[[Aptitude-treatment Interactions]]"
   - "[[School Vouchers]]"
+  - "[[Math Wars]]"
+  - "[[Reading Wars]]"
+  - "[[Educational Pendulum Swings]]"
   - "[[Document]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
@@ -52,9 +58,12 @@ related_arguments:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch03]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch06]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
 status: draft
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 ## 全书定位
@@ -84,7 +93,7 @@ updated: 2026-12-22
 > | [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|第 4 章 · At What Cost: Side Effects at the System Level in East Asia（pp.80–103）]] | 拆解驱动东亚测验高分的“亚洲方案”六要素与[[Manufactured Scarcity\|人为稀缺]]引擎，并列呈现自信兴趣丧失、[[Student Well-being\|学生福祉]]受损、[[Talent Diversity\|人才多样性]]萎缩与[[Creativity\|创造力]]受压四大系统[[Side Effects\|副作用]]。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch04_EastAsianEducation.txt) |
 > | [[Argument_Zhao_2018_TeachersCollegePress_Ch05\|第 5 章 · The Rabbit Hole of Visible Learning: Invisible Side Effects Lurk Ahead（pp.104–121）]] | 以《[[Visible Learning\|可见的学习]]》单维结果盲区切入，借生态隐喻区分四类结果关系，论证追逐[[Academic Achievement\|学业成绩]]引发的[[Talent Suppression\|人才压制]]、长期素养受损与[[Noncognitive Skills\|非认知技能]]副作用。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch05_VisibleLearning.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch05_VisibleLearning.txt) |
 > | [[Argument_Zhao_2018_TeachersCollegePress_Ch06\|第 6 章 · From When Is It Effective to Who Gets Hurt: When Vouchers Don’t Work（pp.122–141）]] | 以教师能力分化与[[Aptitude-treatment Interactions\|能力倾向—处理交互作用]]切入，拆解[[School Vouchers\|教育券]]随机试验中的情境、学生、家长与学科四重变异，论证平均有效背后隐藏着“谁受伤害”的赢—输[[Side Effects\|副作用]]。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch06_SchoolVouchers.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch06_SchoolVouchers.txt) |
-> | 第 7 章 · The Futile Quest for Panacea: Wars, Pendulum Swings, and Snake Oil in Education（pp.142–160） | 结合阅读教学与数学教学争论，讨论忽视副作用如何使改革反复转向。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch07_EducationWars.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch07_EducationWars.txt) |
+> | [[Argument_Zhao_2018_TeachersCollegePress_Ch07\|第 7 章 · The Futile Quest for Panacea: Wars, Pendulum Swings, and Snake Oil in Education（pp.142–160）]] | 梳理[[Math Wars\|数学战争]]与[[Reading Wars\|阅读战争]]百年周期，剖析万能方案情结如何驱动[[Educational Pendulum Swings\|教育钟摆]]、令中间路线与共识机制失灵，并拆解教育界忽视[[Side Effects\|副作用]]的四重原因。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch07_EducationWars.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch07_EducationWars.txt) |
 > | 第 8 章 · Study Side Effects Now: A Call to Action（pp.161–179） | 提出研究与报告副作用的行动，并讨论这些行动可能增加的负担。 | [PDF](../../../../books/Zhao_2018_TeachersCollegePress/Ch08_CallToAction.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/Ch08_CallToAction.txt) |
 
 全书参考[[Document|文献]]（pp.180–203） · [PDF](../../../../books/Zhao_2018_TeachersCollegePress/References.pdf) · [TXT](../../../../output/Zhao_2018_TeachersCollegePress/References.txt)

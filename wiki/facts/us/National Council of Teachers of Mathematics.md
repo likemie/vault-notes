@@ -10,6 +10,10 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
+fact_related_count: 6
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dcfce7"
 org_type: "professional-association"
 headquarters: "United States"
 established: ""
@@ -18,13 +22,19 @@ tags:
   - region/us
   - theme/math-education
   - theme/educational-policy
-related_concepts: []
+related_concepts:
+  - "[[Math Wars]]"
+  - "[[Educational Pendulum Swings]]"
+  - "[[Implementation Fidelity]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[National Research Council]]"
+  - "[[National Mathematics Advisory Panel]]"
+related_arguments:
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
 confidence: high
 status: active
 created: 2026-12-23
@@ -47,7 +57,7 @@ updated: 2026-12-23
 > > [!axis] 呼吁教师打破钟摆的现实可行性
 > > 围绕 NCTM 主席马特·拉森（Larson, 2017）号召一线教师抵制极端、主动打破数学教育两百余年钟摆循环的主张，学界存在不同评估。
 > >
-> > - **专业组织立场（Larson, 2017）** 认为推动数学教与学前进必须避免在机械操练孤立技能与过度强调概念理解两个极端之间摇摆，教育工作者应承担起打破历史钟摆循环的责任。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 145, 153)]]
+> > - **专业组织立场（Larson, 2017）** 认为推动数学教与学前进必须避免在机械操练孤立技能与过度强调概念理解两个极端之间摇摆，一线教师应承担起打破历史钟摆循环的责任。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 145, 153)]]
 > > - **制度约束反思（[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao, 2018, Ch. 7, pp. 153–154]]）** 指出将寻找中间路线的重担转嫁给一线教师在万能方案主导的体制下难以奏效：教师自身经历单一取向的职前教育，在政策强制下缺乏自主空间，且方案开发者动辄以高[[Implementation Fidelity|实施保真度]]约束课堂，令教师无从灵活平衡。
 
 ---

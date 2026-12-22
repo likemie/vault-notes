@@ -9090,6 +9090,18 @@
     ]
   },
   {
+    "title": "Educational Pendulum Swings",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md",
+    "aliases": [
+      "教育钟摆",
+      "教育摆锤",
+      "教育钟摆效应",
+      "Pendulum Swings in Education",
+      "Change Without Being Different"
+    ]
+  },
+  {
     "title": "Educational Privatisation",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Educational Privatisation.md",
@@ -15010,6 +15022,16 @@
     "path": "wiki/concepts/instruction-pedagogy/Mastery Learning.md",
     "aliases": [
       "掌握学习"
+    ]
+  },
+  {
+    "title": "Math Wars",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Math Wars.md",
+    "aliases": [
+      "数学战争",
+      "数学教学之争",
+      "Math War"
     ]
   },
   {
@@ -60153,6 +60175,17 @@
     "subtype": "organization"
   },
   {
+    "title": "National Council of Teachers of Mathematics",
+    "type": "fact",
+    "path": "wiki/facts/us/National Council of Teachers of Mathematics.md",
+    "aliases": [
+      "NCTM",
+      "美国全国数学教师委员会",
+      "全国数学教师委员会"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "National Dropout Prevention Center",
     "type": "fact",
     "path": "wiki/facts/us/National Dropout Prevention Center.md",
@@ -60239,6 +60272,17 @@
       "NIH",
       "美国国家卫生研究院",
       "U.S. National Institutes of Health"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "National Mathematics Advisory Panel",
+    "type": "fact",
+    "path": "wiki/facts/us/National Mathematics Advisory Panel.md",
+    "aliases": [
+      "NMAP",
+      "国家数学顾问委员会",
+      "美国国家数学顾问委员会"
     ],
     "subtype": "organization"
   },
@@ -63922,6 +63966,11 @@
     "title": "Argument_Zhao_2018_TeachersCollegePress_Ch06",
     "type": "argument",
     "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+  },
+  {
+    "title": "Argument_Zhao_2018_TeachersCollegePress_Ch07",
+    "type": "argument",
+    "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
   },
   {
     "title": "Argument_Zheng_2023_ShanghaiSanlian",
