@@ -45,7 +45,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-19
+updated: 2026-12-22
 ---
 
 ---
@@ -73,6 +73,9 @@ updated: 2026-12-19
 
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
 > **同质化提分干预与性向-处理差异的冲突诱发[[Talent Suppression|人才压制]]** [[Yong Zhao|赵勇]]（Yong Zhao）援引性向-处理交互作用指出，不同学生在天赋、兴趣、动机及对同一教学处理的反应上天然分化；而旨在提升[[Academic Achievement|学业成绩]]的干预在设计上要求全体学生以相近进度掌握同一规定科目，迫使缺乏该科天赋或兴趣的[[Student Engagement|学生投入]]额外时间。在恒定时间约束下，顺从者只能挤占发展自身优势与兴趣的时间，不顺从者则被贴上学业失败标签，由此形成[[Talent Suppression|人才压制]]这一严重[[Side Effects|副作用]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 115–116)]]
+
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]]
+> **ATI 三重教训将教育评价从“何时有效”推进至“谁受伤害”** 赵勇梳理[[Lee J. Cronbach|李·克隆巴赫]]（Cronbach, 1957, 1975）与理查德·斯诺（Snow, 1991, 1992）开创的 ATI 传统，提炼出三项教训：交互作用呈高阶与长程复杂形态；性向涵盖人格、动机、家庭与社区背景等关系性变量，远超出智力；处理作为可操纵情境变量在师生互动中动态演化。结合[[Direct Instruction|直接教学]]对高内控学生的负面影响（Janicki & Peterson, 1981）、先备知识翻转探索活动效应（Fyfe et al., 2012）、[[Working Memory|工作记忆]]调节数学教学（Fuchs et al., 2014）及辅助听觉设备对部分阅读障碍儿童的负效应（Hornickel et al., 2012），证明同一干预对部分学生有效时可对另一部分学生构成实质损害。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 125–131)]]
 
 ---
 
@@ -104,5 +107,5 @@ updated: 2026-12-19
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 援引 Cronbach 与 Snow (1977) 阐明《可见的学习》中通用调节变量稀缺与 ATI 研究传统的一致性（Appendix, pp. 7–8）。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 结合 ATI 与恒定时间约束，论证强求全员掌握同一规定科目的同质化干预如何诱发人才压制副作用（pp. 115–116）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]] — 结合 ATI 与恒定时间约束论证同质化干预诱发人才压制副作用，并梳理克隆巴赫与斯诺的 ATI 三重教训及课堂负向交互证据，将追问从“何时有效”推进至“谁受伤害”（pp. 115–116, 125–131）。
 

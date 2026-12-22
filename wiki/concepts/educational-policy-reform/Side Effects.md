@@ -164,6 +164,9 @@ updated: 2026-12-22
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
 > **教育结果间的生态关系与单维学业导向的三重副作用** 赵勇借用生态学种间关系框架（Odum, 1997），将学生视作多重预期素养交互共存的生态系统，把不同教育结果间的关系划分为竞争（争夺固定时间与资源的输赢关系）、捕食（一方增长以另一方衰减为前提的输赢关系）、偏利共生（单向受益而无损于另一方）与互利共生（双向增益的正向副作用）四类，其中两类必然诱发负面副作用。以[[John Hattie|约翰·哈蒂]]（John Hattie）的《[[Visible Learning|可见的学习]]》为靶点，即使暂不计统计方法争议，决策者与实践者普遍忽略其仅关注学业成绩的限定声明，把单维效应量榜单等同于完整教育体验。狭隘追逐学业成绩沿三重结构张力制造代价：一是以高均值与低标准差衡量有效性的同质化逻辑诱发[[Talent Suppression|人才压制]]与人才多样性流失；二是短期测验提分损害更难恢复的长期好奇心、创造力、学科兴趣、自信与社会情感适应；三是排他性强化认知应试侵蚀[[Noncognitive Skills|非认知技能]]。单凭学业效应量推广高分干预（如直接教学）或舍弃低分实践（如[[Student Control over Learning|学生学习控制权]]）均隐藏着严峻的结果间权衡风险。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 108–121)]]
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]]
+> **个体变异、ATI 与人群层面的“谁受伤害”副作用** 赵勇将副作用分析从结果间权衡推进至个体与情境变异层面：结合瑞典教师认知能力扩大[[Achievement Gap|学业差距]]的纵向研究（Gronqvist & Vlachos, 2008）与[[Aptitude-treatment Interactions|能力倾向—处理交互作用]]（ATI）传统，论证同一干预因个体特质与动态情境差异而对部分学生有益、对另一部分学生有害。以[[School Vouchers|教育券]]为政策样本，拆解 18 项随机分配研究（Forster, 2016）及多城市追踪数据后发现，地区制度、学生个体（“暴跌者”下滑逾 1.5 个标准差与“大涨者”上升逾 2 个标准差）、家长自选择及学科分化共同塑造了显著的“赢—输”格局，使平均有效掩盖了特定群体的学业损失。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 123–141)]]
+
 ---
 
 > [!concept-proposition] 命题二｜[[Evidence-Based Education|循证教育]]的良性治理依赖公共卫生类比下的副作用双重监测与实践者专业赋权
@@ -256,5 +259,5 @@ updated: 2026-12-22
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 在《教育变革杂志》系统奠定教育副作用的理论架构，结合直接教学、东亚 PISA 表现与 NCLB 案例剖析“什么有效可能同时有害”，提出 6 项治理行动准则。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Ch. 3]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 借 NCLB、[[Reading First|阅读优先]]、直接教学、东亚体系与可见的学习论证政策、课堂、系统与多维结果间的副作用（pp. 15–121）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Ch. 3]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]] — 借 NCLB、[[Reading First|阅读优先]]、直接教学、东亚体系、可见的学习与教育券论证政策、课堂、系统、多维结果与个体变异层面的副作用（pp. 15–141）。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 系统综合 109 项研究，引入萨尔伯格公共卫生类比，论证循证教育治理必须尊重教师对教学副作用的审慎警惕并赋能专业裁量权。

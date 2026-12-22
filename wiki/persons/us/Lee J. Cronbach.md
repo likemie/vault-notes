@@ -47,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-22
 ---
 
 ---
@@ -62,8 +62,9 @@ updated: 2026-12-06
 > [!timeline] 生平与职涯
 > - **1916** 出生于美国加利福尼亚州弗雷斯诺。
 > - **1951** 提出克隆巴赫 α 系数，奠定多题项量表[[Internal Consistency|内部一致性]]信度评估的通用统计标准。
+> - **1957** 在美国心理学会主席演说《科学心理学的两种学科》中批评实验心理学与相关心理学的割裂，开创[[Aptitude-treatment Interactions|能力倾向—处理交互作用]]（ATI）研究传统。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 125–126)]]
 > - **1960s–1970s** 任教于斯坦福大学，指导[[Richard J. Shavelson|理查德·沙维尔森]]（Richard J. Shavelson，1970 年获博士学位）等新一代心理测量学者，并共同推动概化理论的数学与测量框架成型。
-> - **1970s** 在探讨社会与教育科学规律的边界时提出高阶交互作用的“镜子迷宫”论断，阐明交互作用使教育研究远较物理科学复杂。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 20)]]
+> - **1975** 反思早期 ATI 设想过于短视，指出交互效应本身同样受高阶多变量交互与时间跨度制约，并提出“镜子迷宫”论断说明社会与教育科学规律的复杂边界。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 20)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 127–128)]]
 > - **2001** 逝世于美国加利福尼亚州帕洛阿尔托。
 
 ---
@@ -98,6 +99,7 @@ updated: 2026-12-06
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Interaction Effect]] | 概念 | 以“镜子迷宫”隐喻揭示高阶交互作用对社会与教育科学规律推广的深层制约（[[Argument_Berliner_2002_ER\|Berliner, 2002, p. 20]]）。 |
+> | [[Aptitude-treatment Interactions]] | 概念 | 在 1957 年演说中倡导研究处理与个体交互作用，并在 1975 年反思高阶与长程交互的复杂性（[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Zhao, 2018, pp. 125–128]]）。 |
 > | [[Hard-to-Do Science]] | 概念 | 其高阶交互论断构成论证教育科学是最难做科学的重要思想支柱（[[Argument_Berliner_2002_ER\|Berliner, 2002, p. 20]]）。 |
 > | [[Reliability]] | 概念 | 确立多题项量表内部一致性信度及多源测量误差分解的方法论基准。 |
 > | [[Cronbach's Alpha]] | 方法 | 提出以题项方差与总分方差比率评估量表内部一致性的经典统计指标（[[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, pp. 310–312]]）。 |
