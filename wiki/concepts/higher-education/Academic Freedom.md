@@ -138,7 +138,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-26
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -312,6 +312,7 @@ updated: 2026-12-21
 
 > [!critique|notitle] 外部批评
 > - **资助竞争内卷诱发探索自由[[Alienation|异化]]** 阿特金森与布兰皮德（[[Argument_Atkinson_2008_TIS|Atkinson & Blanpied, 2008, p. 45]]）尖锐指出，当高校科研资助率极度走低、学者面临严苛长聘生存考核时，同行评议制度演变为避险筛选机制；学者为求生存主动退守稳妥渐进的安全项目，实质学术自由在微观实践中被异化为学术避险与文献平庸化生产。
+> - **大学排名引发的学术他律化（Heteronomy）侵蚀** 批判排名文献指出，[[Global Universities Rankings|全球大学排名]]将外部等级差异逻辑强加于教学与科研实践，构成对教育和科学的殖民（Münch, 2013, p. 201），催生侵入式问责体制与新型知识权力配置（Shore & Wright, 2015, p. 430），侵害科学共同体的专业自主与判断优先地位（Hamann & Schmidt-Wellenburg, 2020；Mollis & Marginson, 2002），并与经济理性绑定威胁科学的制度自主性（Hallonsten, 2021, p. 13） [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023, pp. 849–850)]]。
 
 > [!warning|limits] 适用局限
 > 学术自由属于受专业规范与法律规制的相对自主权；在现实契约中，学者作为大学雇员受到学科伦理规范与利益冲突政策的约束，在[[University-Industry Collaboration|产学合作]]与涉密科研中受到发表延迟与国家安全合规审查的制度限定。[[Argument_Hall_2025_EthicalLegalFrameworks|(Hall, 2025, p. 266)]]; [[Argument_Dean_2025_UICollaborationSupport|(Dean et al., 2025, pp. 249–250)]]
@@ -371,3 +372,4 @@ updated: 2026-12-21
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 揭示当代学术体系中聘用零工化、门阀依附与唯量化指标对青年学者选题自由与探究时空的体制性剥夺，倡导基线财政托底与去中心化平权治理以捍卫学术自由。
 > - [[Argument_Luo_2026_IFDCK|Luo (2026)]] — 系统解构德国[[China Competence|中国能力]]从合作导向向去风险安全防卫演进的十年政策历程，揭示出口管制与安全审查对大学学术自由与国际合作造成的制度两难。
 > - [[Argument_Heinze_2009_RP|Heinze et al. (2009)]] — 比较欧美 20 起纳米科技与人类遗传学重[[Big Science|大科学]]突破，区分法律层面的学术自由与日常操作层面的实质探索自由，揭示短周期微观竞争性资助的指标考核如何侵蚀探索自由，并论证长期弹性资助对维系实质学术自由的缓冲价值（pp. 614, 619–620）。
+> - [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 梳理大学排名以经济理性与侵入式问责强加外部等级逻辑、侵蚀学术专业自主的学术他律化批判（pp. 849–850）。

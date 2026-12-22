@@ -90,7 +90,7 @@ updated: 2026-12-22
 > > [!axis] 回应策略与批评者对话场域
 > > 面对长期质疑，USNWR 通过防御与自信回应及制度化会议对话维系公信力。
 > >
-> > - **必然性与问责叙事** 前执行主编 Alvin Sanoff 断言排名不会消失并呼吁高校向公众说明其用途边界（Sanoff, 1998）；首席数据策略官 Robert Morse 宣称排名属于高等教育问责运动一部分（Byrne, 2015），并以克制技术人设强调微调一两个数字已难显著拉高名次（Bruni, 2016；Diep, 2022）。
+> > - **必然性与问责叙事** 前执行主编 Alvin Sanoff 断言排名不会消失并呼吁高校向公众说明其用途边界（Sanoff, 1998）；首席数据策略官 Robert Morse 宣称排名回应公众择校信息需求并属于高等教育问责运动一部分（Morse, 2009；Byrne, 2015），被 *The Chronicle of Higher Education* 刻画为语调平淡、年度报告充满技术细节的和蔼老爷爷式数据行家，并自信宣称微调一两个数字已难显著拉高名次（Bruni, 2016；Diep, 2022）。
 > > - **AIR 年会议程过滤与背书循环** 美国院校研究协会（Association for Institutional Research, AIR）年会上，排名是否应当存在的根本质疑被留在会场之外，会场内聚焦问卷压力测试与技术微调（Diep, 2022）；USNWR 随后反向援引与院校研究者及高教专家的会议交流为其方法科学性背书（Morse & Brooks, 2021） [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]。
 
 ---

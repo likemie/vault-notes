@@ -167,7 +167,7 @@ updated: 2026-12-22
 > >
 > > - **透明度与声誉调查公共批评** 博客 *University Ranking Watch* 博主 Richard Holmes 批评 THE 将 11 项指标打包为 3 个集群导致不透明（Holmes, 2020）；英国学者 Paul Ashwin（`@paulashwin`）于 2021 年在 Twitter 公开抨击高校配合 THE 声誉调查。
 > > - **公开忏悔、科学渐进论与免责声明** 首席知识官 Phil Baty 在 *Inside Higher Ed* 坦承过去六年榜单尚不够好，同时以不断向真相靠拢化解完美主义批评（Baty, 2010），并多次强调继续听取专家建议（Baty, 2013, p. 51）；2021 年影响力排名方法说明呼吁高校主动联系以改进方法（Times Higher Education, 2021, p. 2）；数据合作商 [[Elsevier]] 亦发布免责声明提示切勿单凭榜单决策（Elsevier, 2021）。
-> > - **社交媒体互动转化** 2016 年中东北非大学峰会前夕，Baty（`@Phil_Baty`）在 Twitter 礼貌回应学者 Hamad Yaseen 对阿拉伯世界前 15 所大学榜单可信度的质疑，通过讨论方法改进将原本怀疑榜单的学者转化为愿意联系科威特大学提交数据的数据合作方 [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]。
+> > - **峰会场域与社交媒体互动转化** THE 主办的世界学术峰会（World Academic Summit）为学界批评者提供发表建设性反馈的行业社交场域（Lim, 2018）；2016 年由 THE 与阿联酋大学合办的中东北非大学峰会（Middle East and North Africa Universities Summit, MENAUS）前夕，[[Phil Baty]]（`@Phil_Baty`）在 Twitter 礼貌回应学者 Hamad Yaseen 对阿拉伯世界前 15 所大学榜单可信度的质疑，通过讨论方法改进并邀请校方代表赴峰会参与指标咨询，将质疑者转化为愿意联系科威特大学提交数据的数据合作方 [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023, pp. 856–858)]]。
 
 ---
 

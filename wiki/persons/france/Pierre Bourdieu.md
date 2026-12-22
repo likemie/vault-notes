@@ -119,7 +119,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-05-02
-updated: 2026-12-17
+updated: 2026-12-22
 ---
 
 ---
@@ -234,6 +234,7 @@ updated: 2026-12-17
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 运用布迪厄多维资本积累与区隔框架，解释[[Global Middle Class|全球中产阶级]]与新富阶层消费[[English as a Medium of Instruction|英语授课]][[International Schools|国际学校]]的深层动因（[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3, pp. 78, 88–94]]）。
 > - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 运用布迪厄文化纯洁性与文化善意理论重塑[[Cosmopolitan Cultural Capital|世界主义文化资本]]，解释澳大利亚 [[IB Diploma Programme|IBDP]] 与巴西商业双语学校对本地阶层及种族等级的维系。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 运用布迪厄符号商品与[[Champ|场域]]理论剖析[[International Baccalaureate|国际文凭]][[Transnational Accreditation|跨国认证]]如何制造既定者与局外人学校分化（pp. 599–600）。
+> - [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 援引布迪厄经院立场与反身性分析（Bourdieu, 1990），呼吁大学排名批评者超越技术审查并反思自身的学术场域位置（p. 860）。
 
 ---
 

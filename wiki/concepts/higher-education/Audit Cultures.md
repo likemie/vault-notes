@@ -43,7 +43,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ---
@@ -90,6 +90,9 @@ updated: 2026-12-21
 > [!claim] Jöns, H. & Hoyler, M.
 > **英语审计文化筛选特定科研实践** 全球大学排名依托英语圈新自由主义审计文化中可被捕捉的指标，集中表征了 20 世纪下半叶支撑美国学术优势的投入密集型实验室自然与技术科学。结合 Paasi (2005) 对国际出版空间的映射分析，引文索引难以反映艺术与人文学科的地方性与语言特异性，使拉丁美洲等非英语主导地区在所有学科上都面临代表性不足。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013, pp. 55, 57)]]
 
+> [!claim] Hamann, J. & Ringel, L.
+> **外部审计背书与可审计性建构** 大学排名编制机构常借发布科学化方法说明（Barron, 2017；Leckert, 2021）并动员自称独立的外部审计权威为底层计算背书，以建构排名的可审计性（auditability）与中立公信力（Barron, 2017；Free et al., 2009）；当审计报告不公开且评审专家未具名时，这类背书亦会招致公关作秀的质疑（Leiter, 2013） [[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023, pp. 846–847, 851)]]。
+
 ---
 
 > [!critique|notitle] 外部批评
@@ -111,3 +114,4 @@ updated: 2026-12-21
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Jöns_Hoyler_2013_Geoforum|Jöns and Hoyler (2013)]] — 将世界大学排名置于高等教育新自由主义企业化与审计文化背景下，援引 Strathern (2000)、Castree (2006) 与 Hannah (2011) 论证排名指标对学术定义与非英语人文社科的窄化效应（pp. 47, 55, 57）。
+> - [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 指出排名机构借外部审计权威为底层计算背书以建构可审计性（Free et al., 2009），维系争议中的合法性（pp. 846–847）。
