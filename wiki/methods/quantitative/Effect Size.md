@@ -154,7 +154,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-20
+updated: 2026-12-23
 ---
 
 ---
@@ -185,7 +185,7 @@ updated: 2026-12-20
 > - **研究设计** [[Randomised Controlled Trials|随机对照试验]]（RCT）、[[Quasi-Experimental Designs|准实验设计]]（QED）、前[[Pre-test and Post-test|后测]]实验、[[Correlational Research|相关性研究]]。
 > - **数据收集** 标准化学生[[Academic Achievement|学业成绩]]测验、自适应测评软件后台记录、[[Questionnaire|问卷调查]]、行政统考数据库。
 > - **分析方法** 标准化均值差估计、相关系数转换、胜算比对数变换、[[Inverse-Variance Weighting|逆方差加权]]平均。
-> - **辅助技术** 小样本无偏校正（Hedges' $J$ 因子）、基线等效性筛查、[[Covariate Adjustment|协变量校正]]、变差系数[[Homophily|同质性]]诊断、[[EEF Padlock Security Rating|挂锁安全评级]]。
+> - **辅助技术** 小样本无偏校正（Hedges' $J$ 因子）、基线等效性筛查、[[Covariate Adjustment|协变量校正]]、变差系数同质性诊断、[[EEF Padlock Security Rating|挂锁安全评级]]。
 
 > [!dev-timeline] 效应量概念演变与基准框架演进
 > - **1964** — Benjamin Bloom 提出“两个标准差问题”，以标准差为单位探讨一对一辅导与班级教学的效果差距，形成早期思想雏形（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 37]]）。
@@ -196,7 +196,7 @@ updated: 2026-12-20
 > - **2009** — [[Ivan Snook|斯努克]]等学者展开批判，援引低剂量阿司匹林试验（$d = 0.07$ 每千人净拯救 34 条生命）反证 $d = 0.40$ 截断值的武断性，揭示单一平均值掩盖微观亚组[[Heterogeneity|异质性]]（[[Homework|家庭作业]]小学 0.15 vs 高中 0.64）与小班化非线性突破门槛（STAR 试验 $d = 0.62–0.66$；[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）。
 > - **2014** — [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 12–13]]）厘清[[Statistical Significance|统计显著性]]（偶然性检验）与效应量 $d$（标准差差距度量）的实践分野，借助科恩身高类比（$d = 1.0$ 相当于 160 cm 与 183 cm 的差距，将受试者均值位移至未受训者的第 84 百分位数）直观阐释正态分布位移，并指出在 95% 教育因素均呈正向效应的前提下，$d = 0.40$ 仅代表常规教学的自然基准而非终极法则。
 > - **2014** — [[Olaf Köller|奥拉夫·科勒]]（[[Argument_Koller_2014_WhatWorks|Köller, 2014, pp. 25, 28, 35]]）基于德语区[[Cohort Study|追踪研究]]指出，效应量解释必须参照初中常态学年成长基准（$d = 0.30 \sim 0.50$）；二阶综合中[[Class Size|班级规模]]等宏观结构干预效应（$d = 0.10 \sim 0.20$）远低于常态成长，而深层形成性反馈（$d = 0.73$）展现显著加速效应。
-> - **2014** — [[Nicholas Hans|汉斯]]·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42, 44–45]]）审读哈蒂[[Meta-meta-analysis|二阶元分析]]时揭示，教学干预内部的效应方差离散度（Streuung）远超干预之间的均值差异；并指出指标谱系内部将开放教学列为平庸举措（$d = 0.01$）却将同属学生自主调节情境的非指导性教学列为高效因素（$d = 0.54$），暴露出评价标准自相矛盾。
+> - **2014** — 汉斯·布吕格尔曼（Hans Brügelmann；[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42, 44–45]]）审读哈蒂[[Meta-meta-analysis|二阶元分析]]时揭示，教学干预内部的效应方差离散度（Streuung）远超干预之间的均值差异；并指出指标谱系内部将开放教学列为平庸举措（$d = 0.01$）却将同属学生自主调节情境的非指导性教学列为高效因素（$d = 0.54$），暴露出评价标准自相矛盾。
 > - **2014** — [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 123–124, 131]]）提出“现状（Ist-Stand）不等于潜能（Potenzial）”的效应量解读准则，指出低效应量常源于配套条件与学习[[Scaffolding|脚手架]]未落实，不能从现行统计表现反向否定教学措施的潜在价值；并区分政策统筹与一线教师检验假说的双重读法。
 > - **2014–2019** — [[EEF Teaching and Learning Toolkit]] 创立“额外学习月数”转换，英国 [[Education Endowment Foundation|EEF]] 确立效应量与[[EEF Padlock Security Rating|挂锁安全评级]]双轨呈现机制（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]]）；[[Adrian Simpson]]（2017, 2019）提出匈牙利单词思想实验，论证效应量测量的是试验灵敏度而非教学有效性；戈洛夫钦（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]）检验《可见学习》133 项效应量数据集，证实全库变差系数超标（$V_\sigma = 56.87\% > 33\%$），击穿统计同质性前提。
 > - **2019** — 丹麦学者拉森（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）立足德意志教化传统与身体[[Phenomenology|现象学]]，深入解构可见学习[[Paradigm|范式]]将学习降维为即时效应量可见快照的[[Positivism|实证主义]]迷思，揭示其混淆认识论与存在论的范畴错误。
@@ -270,7 +270,7 @@ updated: 2026-12-20
 > [!method-fit] 适用判断
 > - **适合使用** 评估因果实验干预对[[Academic Achievement|学业成就]]的相对改善幅度、为一阶[[Meta-analysis|元分析]]提供加权合并的标准化输入单元、在大规模 [[Randomised Controlled Trials|RCT]] 评估中对比不同干预方案的投入产出效能（[[Argument_Kraft_2023_ER|Kraft, 2023]]）。
 > - **谨慎使用** 跨不同研究设计（组间试验 vs 重复测量前[[Pre-test and Post-test|后测]]）的简单混装合并、使用开发者自编敏感测验的研究，以及未经[[Baseline Standardized Mean Difference|基线等效性]]校正的准实验数据（Slavin & Smith, 2009; [[Argument_Wolf_2020_JREE|Wolf et al., 2020]]）。
-> - **不适合使用** 无法量化的质性教育教化（[[Bildung]]）过程、长周期存在性生命体验转变（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）；不适合脱离[[Sample Size Determination|样本量]]、干预成本与实施环境孤立进行行政化“绩效排行榜”[[Coding in Qualitative Research|贴标签]]，或充当一线教师[[Rote Learning|死记硬背]]的课堂操作教条（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 131]]）。
+> - **不适合使用** 无法量化的质性教育教化（[[Bildung]]）过程、长周期存在性生命体验转变（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）；不适合脱离[[Sample Size Determination|样本量]]、干预成本与实施环境孤立进行行政化“绩效排行榜”贴标签，或充当一线教师[[Rote Learning|死记硬背]]的课堂操作教条（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 131]]）。
 
 ---
 
@@ -317,7 +317,7 @@ updated: 2026-12-20
 > | [[Meta-analysis]] | 上位方法 | 效应量是元分析合成证据与估计合并效应量的核心统计单位。 |
 > | [[Power Analysis]] | 前置方法 | 统计功效与最小可检测效应量构成试验[[Sample Size Determination\|样本量]]规划与检验精度的前置基础。 |
 > | [[Critique of Effect Size]] | 概念 | 深度剖析效应量跨研究聚合与政策排名中的方法学与[[Epistemology\|认识论]]争议。 |
-> | [[Visible Learning]] | 理论 | Hattie 采用效应量对各类教育与教学干预进行全球综合与关节点划定。 |
+> | [[Visible Learning]] | 概念 | Hattie 采用效应量对各类教育与教学干预进行全球综合与关节点划定。 |
 > | [[EEF Teaching and Learning Toolkit]] | 事实 | 将效应量转换为“额外学习月数”并结合[[EEF Padlock Security Rating\|挂锁安全评级]]的循证决策工具。 |
 
 ---

@@ -185,7 +185,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 ---
@@ -222,12 +222,12 @@ updated: 2026-12-18
 
 > [!dev-timeline] 元分析的历史演进脉络
 > - **1904 — 跨研究合并的先声** [[Karl Pearson]] 在 *BMJ* 发表伤寒疫苗接种统计报告，计算并比较多组接种数据中的相关系数并取其平均，是合并多项研究结果的早期尝试 ([[Argument_Higgins_2016_ROE|Higgins, 2016]])。
-> - **1930s–1950s — 合并推断的统计基础** Fisher (1932) 提出合并独立 $p$ 值的方法；Cochran (1954) 提出检验多项研究结果[[Homophily|同质性]]的 $Q$ 统计量。
+> - **1930s–1950s — 合并推断的统计基础** Fisher (1932) 提出合并独立 $p$ 值的方法；Cochran (1954) 提出检验多项研究结果同质性的 $Q$ 统计量。
 > - **1976–1977 — 命名与[[Paradigm|范式]]确立** [[Gene Glass]] (1976) 在美国教育研究协会主席演说中提出 meta-analysis；Smith and Glass (1977) 综合 375 项心理治疗研究，得出平均效应量约 0.68 个标准差，确立以[[Effect Size|效应量]]为通用尺度的综合范式。
 > - **1979–1986 — 统计理论成形** Rosenthal (1979) 提出[[Fail-Safe N|失安全数]]；Hedges (1981) 给出效应量的抽样分布与小样本校正 $g$；Hedges (1983) 提出效应量的[[Random-Effects Model|随机效应模型]]；Orwin (1983) 提出基于效应量阈值的失安全数；Hedges and Olkin (1985) 出版系统的统计方法专著；DerSimonian and Laird (1986) 提出 $\tau^2$ 的矩估计。
 > - **1990s–2000s — 系统综述的制度化** Cochrane 协作网于 1993 年成立；QUOROM 声明 (1999) 及其后继 [[PRISMA]] 声明 (2009, 2020) 规范了[[Systematic Review|系统综述]]与元分析的报告；Higgins and Thompson (2002) 提出 $I^2$ 统计量。
 > - **2010s — 依赖效应量的建模** Hedges et al. (2010) 将[[Robust Variance Estimation|稳健方差估计]]（RVE）引入元分析；Van den Noortgate et al. (2013) 与 Cheung (2014) 建立[[Three-Level Meta-Analysis|三水平元分析]]；R 的 metafor 等软件形成完整计算生态。
-> - **2014 — 证据库历史断代与[[Implementation Fidelity|实施保真度]]反思** [[Nicholas Hans|汉斯]]·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–45]]）在评析[[John Hattie|哈蒂]]证据库时指出，元分析若纳入跨越数十年历史断代的老旧文献（如计算机辅助教学中过半文献来自 2000 年前），将产生时代错位；且宏观粗线条标签抽空了课堂[[Implementation Fidelity|实施保真度]]，掩盖了干预内部的离散方差。
+> - **2014 — 证据库历史断代与[[Implementation Fidelity|实施保真度]]反思** 汉斯·布吕格尔曼（Hans Brügelmann；[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–45]]）在评析[[John Hattie|哈蒂]]证据库时指出，元分析若纳入跨越数十年历史断代的老旧文献（如计算机辅助教学中过半文献来自 2000 年前），将产生时代错位；且宏观粗线条标签抽空了课堂[[Implementation Fidelity|实施保真度]]，掩盖了干预内部的离散方差。
 > - **2010s–2020s — 教育证据的转译与再编码** 英国[[Education Endowment Foundation|教育捐赠基金会]]（EEF）在《[[EEF Teaching and Learning Toolkit|教学与学习工具包]]》中以额外学习月数（[[Months of Progress]]）转译元分析结果，并对工具包底层的初级研究逐项再编码，建立可持续更新的数据库，以便按研究特征拆解[[Heterogeneity|异质性]] ([[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]])。
 
 ---
@@ -318,7 +318,7 @@ updated: 2026-12-18
 >    - **标准误与标准差除数混淆防范** 严防误将 $\text{SE}$ 当作 $\text{SD}$ 作为分母除数（会导致效应量畸变 $\sqrt{n}$ 倍；[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）。
 > 2. **加权合成与模型抉择** 依据精度倒数进行[[Inverse-Variance Weighting|逆方差加权]]。模型在分析前依据研究设定确定：假定单一恒定效应时用固定效应，假定效应随人群情境变化时用随机效应（REML 估计 $\tau^2$，研究少时配合 HKSJ 校正）；同一[[Research Contribution|研究贡献]]多个效应量时改用三水平模型或 RVE；不得用无加权算术平均。
 > 3. **[[Heterogeneity|异质性]]检验与量化** 报告 Cochran's [[Cochran's Q Test|Q 检验]]、$\tau^2$（绝对离散）、[[I-squared Statistic|I² 统计量]]（相对比例）与 95% 预测区间。
-> 4. **偏倚诊断与敏感性分析** 绘制漏斗图，以 Egger 回归检验小研究效应（$k \ge 10$）；以剪补法、[[Punctuated Equilibrium Theory|PET]]-PEESE 或选择模型作敏感性分析；执行留一法与按研究质量分层的敏感性分析。失安全数只作补充。
+> 4. **偏倚诊断与敏感性分析** 绘制漏斗图，以 Egger 回归检验小研究效应（$k \ge 10$）；以剪补法、PET-PEESE 或选择模型作敏感性分析；执行留一法与按研究质量分层的敏感性分析。失安全数只作补充。
 > 5. **变异分解、调节检验与预测外推** 开展分类亚组分析与元回归，结合 95% [[Prediction Interval|预测区间]]（PI）评估未来单项情境下的潜在外推风险。
 
 > [!software-impl] 软件实现工作流
@@ -389,7 +389,7 @@ updated: 2026-12-18
 
 > [!method-limits] 方法局限
 > 1. **可比性（“苹果与橙子”）** 干预定义、测量工具、比较组与情境差异过大时，平均[[Effect Size|效应量]]缺乏明确含义 (Eysenck, 1978; [[Argument_Higgins_2016_ROE|Higgins, 2016]]; [[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]])。
-> 2. **输入质量（“垃圾进，垃圾出”）** 合并有偏的初级研究得到的是更精确的有偏估计 (Eysenck, 1978; Slavin, 1984; [[Argument_Berk_2011_EvalRev|Berk, 2011]])。[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 14]]）指出，缺乏严格方法学准入质控门槛时，控制严谨的干[[Pilot Testing|预实验]]与宽泛粗疏的[[Questionnaire|问卷调查]]在计算中被一视同仁，导致底层证据库异质性失控。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–44]]）进一步指出文献历史断代滞后（如计算机辅助教学底层文献过半早于 2000 年）与抽空微观课堂[[Implementation Fidelity|实施保真度]]会导致元分析表面标签与实际教学现实脱节。迈耶（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 121–122]]）在审视对《[[Visible Learning|可见的学习]]》的六项方法学批评时进一步指出，二阶合成需明确披露因方法缺陷被剔除的底层元分析，并承认系统排斥[[Qualitative Research|质性研究]]、偏重认知产出以及假设异质校情可比（Hartmann, 2012）属于实质限制，故需等待本土元分析积累以补齐跨体制空白。
+> 2. **输入质量（“垃圾进，垃圾出”）** 合并有偏的初级研究得到的是更精确的有偏估计 (Eysenck, 1978; Slavin, 1984; [[Argument_Berk_2011_EvalRev|Berk, 2011]])。[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 14]]）指出，缺乏严格方法学准入质控门槛时，控制严谨的干预实验与宽泛粗疏的[[Questionnaire|问卷调查]]在计算中被一视同仁，导致底层证据库异质性失控。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–44]]）进一步指出文献历史断代滞后（如计算机辅助教学底层文献过半早于 2000 年）与抽空微观课堂[[Implementation Fidelity|实施保真度]]会导致元分析表面标签与实际教学现实脱节。迈耶（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 121–122]]）在审视对《[[Visible Learning|可见的学习]]》的六项方法学批评时进一步指出，二阶合成需明确披露因方法缺陷被剔除的底层元分析，并承认系统排斥[[Qualitative Research|质性研究]]、偏重认知产出以及假设异质校情可比（Hartmann, 2012）属于实质限制，故需等待本土元分析积累以补齐跨体制空白。
 > 3. **证据库偏倚** [[Publication Bias|发表偏倚]]、选择性报告与数据提取错误会系统扭曲合并结果 ([[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]; [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]])。
 > 4. **统计独立性** 同一研究的多个效应量相关，按独立处理会低估[[Standard Error|标准误]] (Cheung, 2014)。
 > 5. **平均效应掩盖[[Heterogeneity|异质性]]** 平均[[Effect Size|效应量]]不回答“对谁、在何种情境下有效”，Kluger and DeNisi (1996) 的反馈研究中约 38% 的效应为负 ([[Argument_Wiliam_2019_ERE|Wiliam, 2019]])。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 44–45]]）强调教学方法内部的方差离散度远超方法之间的均值差异，且同质性分类标准的自相矛盾（如开放教学 $d = 0.01$ 对比非指导性教学 $d = 0.54$）进一步暴露宏观平均指标的局限。

@@ -110,9 +110,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-12
----
-
+updated: 2026-12-23
 ---
 
 > [!def] Falsification
@@ -128,7 +126,7 @@ updated: 2026-12-12
 > [!citation-card] 科学理论的可证伪性与严格检验标准
 > 有效的经验理论应当明确阐述自身的验证与证伪条件，识别严格检验（Severe Test）的操作性质。科学理论不仅要在生成它的情境中获得初步印证，更必须在与产生情境截然不同的异质语境中接受严苛的反驳性检验。若一个陈述对所有可能发生的事态都保持兼容，它便无法为我们提供关于现实世界的任何具体经验信息。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, Ch. 1)]]
 >
-> *A characteristic of an effective empirical theory is falsifiability and verifiability: it clarifies the conditions under which it can be verified or falsified and identifies the nature and operation of a 'severe test'... hypotheses must be capable of being tested in contexts different from those which gave [[Research in Schools Evaluation|RISE]] to them.*
+> *A characteristic of an effective empirical theory is falsifiability and verifiability: it clarifies the conditions under which it can be verified or falsified and identifies the nature and operation of a 'severe test'... hypotheses must be capable of being tested in contexts different from those which gave rise to them.*
 
 > [!citation-card] 科学文献增长饱和假说的经验证伪
 > [[Derek de Solla Price|普赖斯]]曾基于细菌资源耗竭模型提出著名的增长饱和假说，预言科学文献的指数级扩张将在 1950 年代后迅速趋缓并走向平滞。然而，基于[[Web of Science|科学引文索引]]逾百年全量科技文献的大数据检验推翻了这一假说：跨越两个世纪，科学文献始终稳定保持着约每 12 年翻一番的指数增长速率，证实科学以非消耗性思想为动力，彻底证伪了生物资源耗竭模型在知识体系中的适用性。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Sinatra et al., 2016; Wang & Barabási, 2021, pp. 161–164)]]
@@ -186,7 +184,7 @@ updated: 2026-12-12
 > **严格检验的情境[[Heterogeneity|异质性]]与反驳识别** 劳丹（Larry Laudan）指出有效经验理论不仅要提出推测，更必须明确指出需要何种类型的经验证据来确认或反驳自身，且检验必须在与理论产生情境不同的异质语境中进行。仅仅在相同条件下寻求重复证实无法构成对理论强度的真实考验，唯有在最可能失败的环境中经受住检验才能赋予理论以[[Epistemology|认识论]]分量。[[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011, Ch. 1)]]
 
 > [!claim] [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]]
-> **通用教学论断的学科应用证伪路径** 马尔科·德曼托夫斯基（Marko Demantowsky）与莫妮卡·瓦尔迪斯（Monika Waldis）从[[History Didactics|历史教学论]]出发指出，跨学科二阶综合总结的普遍教学措施（如双向反馈文化）在不同学科文化中具有差[[Alienation|异化]]的操作形态，并要求对应的学科师资培养与在职进修；因此，[[John Hattie|哈蒂]]为[[Visible Learning|可见的学习]]理论所期待并预留的可证伪性（Hattie, 2013, p. 280），很大程度上正通过各门学科的具体应用与实证检验加以兑现。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 108–109)]]
+> **通用教学论断的学科应用证伪路径** 马尔科·德曼托夫斯基（Marko Demantowsky）与莫妮卡·瓦尔迪斯（Monika Waldis）从[[History Didactics|历史教学论]]出发指出，跨学科二阶综合总结的普遍教学措施（如双向反馈文化）在不同学科文化中具有差异化的操作形态，并要求对应的学科师资培养与在职进修；因此，[[John Hattie|哈蒂]]为[[Visible Learning|可见的学习]]理论所期待并预留的可证伪性（Hattie, 2013, p. 280），很大程度上正通过各门学科的具体应用与实证检验加以兑现。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 108–109)]]
 
 ---
 
@@ -194,7 +192,7 @@ updated: 2026-12-12
 > **跨国因果检验与假说演化路径** 探讨战后比较教育学如何分化为两条实证检验路径：诺亚与埃克斯坦的经验协变归纳法，以及霍姆斯基于波普尔哲学的假说-演绎[[Problem Approach|问题解决法]]。
 
 > [!claim] [[Harold Noah|Noah, H. J.]] & [[Max Eckstein|Eckstein, M. A.]]
-> **历史学派结论实为待检验假说** 哈[[Alexandre de Rhodes|罗德]]·诺亚（Harold Noah）与马克斯·埃克斯坦（Max Eckstein）在《[[Toward a Science of Comparative Education 1969|走向比较教育科学]]》（1969）中将[[Michael Sadler|迈克尔·萨德勒]]（Michael Sadler）、[[Isaac Kandel|艾萨克·坎德尔]]（Isaac Kandel）和[[Nicholas Hans|汉斯]]归入学科演进的前科学力量与因素阶段。他们批评指出，历史先驱凭借私人洞察力给出的定性论断，由于缺乏在竞争性因素间进行权重权衡的客观标准，在本质上充其量只是未经验证、亟待跨国经验检验的待证伪工作假设；唯有将比较研究建立在可[[Operationalization|操作化]][[Variable|变量]]与跨国统计假说检验之上，学科才能走向成熟科学。[[Argument_Kazamias_2009_ForgottenThemes|Kazamias (2009b, p. 53)]]; [[Argument_Mattheou_2009_ScientificParadigm|Mattheou (2009, p. 65)]]
+> **历史学派结论实为待检验假说** 哈罗德·诺亚（Harold Noah）与马克斯·埃克斯坦（Max Eckstein）在《[[Toward a Science of Comparative Education 1969|走向比较教育科学]]》（1969）中将[[Michael Sadler|迈克尔·萨德勒]]（Michael Sadler）、[[Isaac Kandel|艾萨克·坎德尔]]（Isaac Kandel）和[[Nicholas Hans|汉斯]]归入学科演进的前科学力量与因素阶段。他们批评指出，历史先驱凭借私人洞察力给出的定性论断，由于缺乏在竞争性因素间进行权重权衡的客观标准，在本质上充其量只是未经验证、亟待跨国经验检验的待证伪工作假设；唯有将比较研究建立在可[[Operationalization|操作化]][[Variable|变量]]与跨国统计假说检验之上，学科才能走向成熟科学。[[Argument_Kazamias_2009_ForgottenThemes|Kazamias (2009b, p. 53)]]; [[Argument_Mattheou_2009_ScientificParadigm|Mattheou (2009, p. 65)]]
 
 > [!claim] [[Brian Holmes|Holmes, B.]] / [[Andreas Kazamias|Kazamias, A.]] M.
 > **霍姆斯推导公式 $L + I = P$ 与以受约束的预测检验假设** 安德烈亚斯·卡扎米亚斯（Andreas Kazamias）指出，霍姆斯将波普尔可证伪性原则操作化为比较教育学的形式化推导公式：$L + I = P$。式中 $L$ 为通用社会学法则，$I$ 为具体初始情境条件，$P$ 为政策后果预测。霍姆斯认为[[Scientific Explanation|科学解释]]与预测紧密相连：若研究者在明确国情初始条件的前提下准确预测了政策实施走向，假说即得到经验检验；反之，若预测落空，假说即被证伪。将预测严格限制在具体情境初始条件之下，从认识论上划清了科学条件预测与不可证伪的历史宿命论预言的界限。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 149–151)]]; [[Argument_Mattheou_2009_ScientificParadigm|Mattheou (2009, pp. 63, 66–67)]]
@@ -289,8 +287,6 @@ updated: 2026-12-12
 > | [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] | 《可见的学习》涵盖的 2,111 项元分析全量底层文献 | 预注册全样本复核审计 | 纯净可重复比例与无数据支撑比例 | 仅 0.66%（14 项）完全可重复；44%（928 项）在对应文献中无数据支持；63 项虚构出版物 | 官方预注册穷尽复核 | 证实宏观实证证据库若缺乏基础复核将陷入虚假证实神话 |
 > | [[Argument_Kratsios_2026_OSTP\|Kratsios (2026)]] | 素数定理形式化验证项目（2024–2025） | 自动化形式化验证实验 | 验证耗时与通过定理数 | 大模型在 3 周内完成包含 1100 个定理与定义的形式化验证与机器反驳检验（此前 20 余位顶尖数学家耗时 18 个月未完全突破） | 形式化机器证明确定性结果 | 展现现代自动化机器沙盒作为可证伪性核验基础设施的效能 |
 > | [[Argument_Brugelmann_2014_LocalPractice\|Brügelmann (2014)]] | 德国汉堡采用由写促读教学法的跨年级小学班级四年级学生 | [[Multi-Grade Classes\|跨年级教学]]现场实验与标准化测试评估 | 汉堡书写测试（HSP）拼写百分位等级（PR） | 四年级学生在汉堡书写测试中的平均成绩达到 PR 82，全班常模成绩处于 PR 69–73 | 显著高于德国全国常模均值线（PR 50） | 经验上证伪了开放教学与由写促读必然损害正字法并导致学业落后的断言 |
-
----
 
 ---
 

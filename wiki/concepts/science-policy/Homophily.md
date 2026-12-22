@@ -43,9 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-11
----
-
+updated: 2026-12-23
 ---
 
 > [!def] Homophily
@@ -115,7 +113,7 @@ updated: 2026-11-11
 
 > [!dev-timeline] 概念演变
 > - **1954 年 — 经典社会学发轫** 保罗·拉扎斯菲尔德（Paul Lazarsfeld）与[[Robert K. Merton|罗伯特·默顿]]（Robert K. Merton）在研究友谊网络时正式提出“同质偏好（Homophily）”概念。
-> - **2001 年 — 社会网络综述奠基** 麦克弗森（Miller McPherson）等人在《Annual Review of Sociology》发表里程碑[[Document|文献]]，系统总结同质偏好在种族、性别、年龄等维度的普遍规律。
+> - **2001 年 — 社会网络系统综述** 麦克弗森（Miller McPherson）等人在《Annual Review of Sociology》发表里程碑文献，系统总结同质偏好在种族、性别、年龄等维度的普遍规律。
 > - **2014 年 — 科学学实证测度** 理查德·弗里曼（Richard Freeman）与黄炜（Wei Huang）利用海量论著大数据量化科研领域的族裔同质偏好，确证其对学术引用的负向影响。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 114–115)]]
 
 ---
@@ -139,12 +137,12 @@ updated: 2026-11-11
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
-> |:---|:---|:---|
+> |:-----|:-----|:-----|
 > | [[Team Diversity]] | 概念 | 与同质偏好相对立的异质团队结构形态，有助于激发创新突破。 |
-> | [[Team Assembly Model]] | 理论 | 刻画熟人重复合作参数 $q$ 与新老成员搭配对科学网络演化的建模理论。 |
 > | [[Super Ties in Science]] | 概念 | 长期深度绑定的高互补科研合作纽带，区别于低质的同质抱团。 |
+> | [[Team Assembly Model]] | 理论 | 刻画熟人重复合作参数 $q$ 与新老成员搭配对科学网络演化的建模理论。 |
 > | [[Roger Guimera]] | 人物 | 提出团队组装模型并实证拟合重复合作倾向参数的物理学家与网络科学家。 |
-> | [[Robert K. Merton]] | 人物 | 科学社会学奠基人，最早参与定义同质偏好社会网络机制。 |
+> | [[Robert K. Merton]] | 人物 | 科学社会学开创者，最早参与定义同质偏好社会网络机制。 |
 
 ---
 

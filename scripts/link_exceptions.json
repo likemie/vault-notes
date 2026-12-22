@@ -4645,6 +4645,14 @@
     {
       "sentence": "**对象** 瑞典教师认知与社交能力的差异化学生效应、麦肯锡跨国教师招募主张、克隆巴赫与斯诺开创的 ATI 传统、五项课堂与辅助听觉设备的负向交互实验，以及美国与国际教育券随机分配实证文献。",
       "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "**高认知教师拉大成绩差距** 瑞典纵向研究表明，提高教师认知能力虽能推高优等生成绩，却让学困生吃亏并拉大差距；学困生更需要社交能力强的教师，证伪了麦肯锡只招前三分之一毕业生的通用处方。",
+      "target": "wiki/concepts/educational-philosophy/Falsification.md"
+    },
+    {
+      "sentence": "**教育券样本的高度同质性** 现有教育券随机分配研究大多聚焦城市低收入少数族裔学生群体；若将其推广至更广泛的社会阶层与地域群体，个体与家庭层面的差异幅度只会进一步扩大。",
+      "target": "wiki/concepts/science-policy/Homophily.md"
     }
   ]
 }

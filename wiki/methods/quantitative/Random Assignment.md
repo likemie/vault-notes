@@ -112,7 +112,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-31'
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 ---
@@ -156,7 +156,7 @@ updated: 2026-12-21
 > - **不声称观察的问题** 无法直接揭示干预“为什么”起作用的深层微观机制，亦无法消除受试者能动性（Agency）在非双盲情境下的交互干扰。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, pp. 6, 8)]]
 
 > [!method-stack] 方法层级
-> - **研究设计** [[True Experimental Design|真实验设计]]（如[[Pre-test and Post-test|前测]]-后测对照组设计、[[Posttest-Only Control Group Design|仅后测对照组设计]]、集群随机化设计 [[Critical Race Theory|CRT]]）。
+> - **研究设计** [[True Experimental Design|真实验设计]]（如[[Pre-test and Post-test|前测]]-后测对照组设计、[[Posttest-Only Control Group Design|仅后测对照组设计]]、集群随机化设计 CRT）。
 > - **数据收集** 前后测[[Standardized Tests|标准化测验]]、[[Questionnaire|问卷]]量表、行政数据、基金评审得分记录。
 > - **分析方法** 组间独立样本 t 检验、[[Analysis of Variance|方差分析]]（ANOVA）、[[Analysis of Covariance|协方差分析]]（ANCOVA）、[[Hierarchical Linear Model|多水平模型]]（HLM）及 [[Hedges' g]] [[Effect Size|效应量]]计算。
 > - **辅助技术** 伪随机数发生器、分层随机化（Stratified Randomisation）、区组随机化（Block Randomisation）、最小化法（Minimisation）。
@@ -241,7 +241,7 @@ updated: 2026-12-21
 > 
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Critical Realism]] | 理论 | 批判实在论强调社会系统的分层[[Open-Mindedness\|开放性]]与深层机制，对随机分配的封闭系统假定提出哲学解构。 |
+> | [[Critical Realism]] | 理论 | 批判实在论强调社会系统的分层开放性与深层机制，对随机分配的封闭系统假定提出哲学解构。 |
 > | [[Randomised Controlled Trials]] | 进阶设计 | 随机分配是构建真实验与随机对照试验的最核心技术操作。 |
 > | [[Random Sampling]] | 互补方法 | 随机抽样服务于样本代表性与[[External Validity\|外部效度]]，与服务于组间等价和[[Internal Validity\|内部效度]]的随机分配构成互补。 |
 > | [[Propensity Score Matching]] | 替代方法 | 观测研究中在可测协[[Variable\|变量]]上平衡组间特征的准实验替代手段，但无法平衡未测遗漏变量。 |
@@ -262,4 +262,5 @@ updated: 2026-12-21
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 对比医学与教育实验指出，学校班级多为预先编成且无法剔除学生多元背景，真正的个体随机分配在教育现场罕见（pp. 113–114）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 论证随机分配在实验室之外虽能隔离局部因果效应，却仅能提供特定时空人群的局部无偏估计，且其方法边界导致宏观教育制度与资源议题被排除出循证议程。
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 统计中美数学教育技术研究中的随机分配比例（美国 31/78 项 vs. 中国 4/36 项），说明[[Rural Education Action Program|农村教育行动计划]]是 2010 年后中国唯一达标项目。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]] — 拆解教育券 18 项随机分配试验（Forster, 2016），证明即便经随机分组，地区、学生、家长与学科差异仍导致均值背后出现显著赢—输分化（pp. 133–141）。
 
