@@ -5,6 +5,10 @@
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md"
     },
     {
+      "basename": "SKILL",
+      "path": "file:/Users/shaoyangwu/Downloads/自学地图-入门版/单独安装包/knowledge-visualizer/SKILL.md"
+    },
+    {
       "basename": "Argument_Marginson_2007_JSIE",
       "path": "wiki/arguments/journal-articles/Journal of Studies in International Education/Argument_Marginson_2007_JSIE.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Bunnell_2010_Discourse",
       "path": "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md"
-    },
-    {
-      "basename": "Argument_Bunnell_2019_Emerald",
-      "path": "wiki/arguments/books/Bunnell_2019_Emerald/Argument_Bunnell_2019_Emerald.md"
     }
   ],
   "omittedPaths": [],
