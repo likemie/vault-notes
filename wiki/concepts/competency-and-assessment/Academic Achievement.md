@@ -248,7 +248,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-15
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 ---
@@ -416,6 +416,9 @@ updated: 2026-12-21
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
 > **学业成绩的三重结构属性与跨结果[[Side Effects|副作用]]** [[Yong Zhao|赵勇]]（Yong Zhao）借生态学竞争与捕食关系剖析学业成绩与多元育人目标之间的冲突，指出以课程标准掌握度界定的学业成绩内含三重属性：第一，同质化取向，衡量有效性的[[Effect Size|效应量]]公式（均值差除以标准差）与国际测评均奖励高均值与低变异，在恒定时间、能力倾向—处理[[Interaction Effect|交互作用]]与文凭筛选下诱发[[Talent Suppression|人才压制]]与[[Talent Diversity|人才多样性]]流失；第二，短期化取向，周测、期末考与年度问责主导决策，却损害比知识更难恢复的长期好奇心、创造力、学科兴趣、社会情感适应与深层理解；第三，认知化取向，高利害应试、公开排名与[[Rote Learning|死记硬背]]排斥并侵蚀决定个体终身福祉的[[Noncognitive Skills|非认知技能]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 114–121)]]
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]]
+> **平均学业成绩遮蔽下的个体两极分化与学科失衡** 赵勇进一步指出，即便仅在学业成绩维度内部评估干预成效，依赖总体平均分同样会掩盖剧烈的人群与学科分化：瑞典纵向研究证实教师高中绩点与认知能力虽推高优等生表现却损害学困生并拉大[[Achievement Gap|学业差距]]（Gronqvist & Vlachos, 2008）；[[School Vouchers|教育券]]随机分配文献拆解则显示，总体正向均值背后并存地区负向结果、学生个体极端涨跌分化以及数学见效而美国本土阅读接近零效应的学科失衡（Forster, 2016; Rouse, 1998; Shakeel et al., 2016）。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 123–125, 133–141)]]
+
 ---
 
 > [!concept-proposition] 命题八｜结构化分层[[Evidence-Based Teaching|循证教学]]与针对性密集辅导能够系统性缩小薄弱学校的[[Achievement Gap|学业成就差距]]
@@ -454,7 +457,7 @@ updated: 2026-12-21
 > | **生成式 AI 时代成果脱节与过程性评价转向** | 终稿文本的表面流畅性掩盖深层认知卸载与工具代答假象；学业成就评价需转向包含提示词追踪、事实核查与反思辩护的过程性生态。 | 高等教育生成式技术应用、课程与评价改革、生成式 AI 促学效应元分析 | Li et al.; Chen & Cheung; Ünal et al. |
 > | **全球治理中的成就话语建构与审计管理** | 跨国与国家治理中学业成就指标具备政治驱动力与话语可塑性，客观平稳数据易被再造为危机修辞，提高成绩的政治指令迫使督导规程绑定有效学校研究以推行行政简化。 | [[International Large-Scale Assessments\|国际大规模评估]]（PISA）、[[School Inspection\|学校督导]]、政策[[Discourse Analysis\|话语分析]]、[[World-Systems Theory\|世界体系分析]] | Grey & Morris; Arnove; [[Argument_Segerholm_Lindgren_Novak_2022_SJER\|Segerholm et al., 2022]] |
 > | **多层因果链条中的远端脱节悖论** | 学业成就是检验教育干预的终极客观标尺；中介行为改变、宏观财政注资与行政数据回传常因五级治理链条阻滞与校长把关过滤而与终端学业增益严重脱节。 | [[Evidence-Based Education\|循证教育]]因果评估、多级治理链条审计、教育经济学、公共财政投入评估 | Gorard et al.; Altrichter et al.; Manitius & van Holt; Hattie; Ginsberg et al. |
-> | **多层方差分解与教师核心枢纽** | 学业成就变异呈现结构性层级：教师教学互动是系统内最大可控因果源泉；批判学者揭示生源阶层主导大部分方差，警惕将结构性不平等简化为微观个人归因；且有限科目测验高分常伴随非认知副作用。 | 教育政策设计、学校效能研究、资源分配优先级排序、社会阶层与教育公平、东亚高绩效体制评估 | Hattie; [[World Bank\|World Bank Group]]; Snook et al.; Terhart; Grace; Kalmendal et al.; [[Argument_Deng_2016_CE\|Deng & Gopinathan, 2016]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao (2018, Ch. 4)]] |
+> | **多层方差分解与教师核心枢纽** | 学业成就变异呈现结构性层级：教师教学互动是系统内最大可控因果源泉；批判学者揭示生源阶层主导大部分方差，警惕将结构性不平等简化为微观个人归因；且有限科目高分伴随非认知代价，均值亦掩盖个体与学科分化。 | 教育政策设计、学校效能研究、资源分配优先级排序、社会阶层与教育公平、东亚高绩效体制评估 | Hattie; [[World Bank\|World Bank Group]]; Snook et al.; Terhart; Grace; Kalmendal et al.; [[Argument_Deng_2016_CE\|Deng & Gopinathan, 2016]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao (2018, Ch. 4)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Ch. 6]] |
 > | **分层循证教学与学业差距消除** | 全班教学升级与助教分层辅导结合，以及学科针对性资源配置与密集辅导，能以可承受成本系统性消除薄弱学校学业差距。 | CSI 薄弱学校改进、[[Title I of the Elementary and Secondary Education Act\|Title I]] 补偿资助、[[Response to Intervention\|干预反应模型]]（RTI）分层预防 | Slavin; Ginsberg et al. |
 > | **均质综合学制与成就双重赤字** | 延期分流的均质综合制若漠视禀赋差异，会同时推高义务教育结业学业失败率并压制卓越潜能，导致学业成就分布整体滑向系统性平庸。 | 宏观学制设计、比较教育政策、初中分流体制评估、教育公平与卓越张力 | [[José Luis García Garrido\|García Garrido]] |
 > | **初赛门槛与边际精力管理** | 文凭通胀下学业成绩（GPA）退化为初赛准入底线，相对排位取决于课外社会性投入，目标掌控者实行边际投入控制。 | 精英[[College Process Model\|大学过程]]、高校出路分化、劳动力市场相对就业力筛选 | [[Argument_Zheng_2023_ShanghaiSanlian_Ch04\|郑雅君 (2023)]]; Brown and Hesketh (2004) |
@@ -665,4 +668,4 @@ updated: 2026-12-21
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出教育学已积累逾 1,500 项聚焦学业成就的一级元分析，但结果指标过于单一，尚待整合动机、情绪、健康与[[Student Engagement|学习投入]]等多元结果（pp. 45–46, 50）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 整合 228 项元分析（301 项效应汇总、18,956 项研究）评估各类学习策略对学业成就的总体影响（$d = 0.53$），并确立先备学业成就（$d = 0.77$）与分阶段策略适配对后续成就的决定作用。
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 对比中美教育技术项目对 K–12 数学学业成就的元分析效应（$+0.13$ vs. $+0.39$），揭示中国大陆地方统考在常模参照与测验等值上的局限对效应估计的影响。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 剖析东亚高分体制与单维追逐学业成绩的同质化、短期化、认知化三重属性，揭示其诱发的人才压制与非认知副作用（pp. 85–121）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao (2018, Ch. 4)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]] — 剖析东亚高分代价、单维学业成绩三重属性，并据教师能力与教育券研究揭示均值掩盖的个体与学科分化（pp. 85–141）。

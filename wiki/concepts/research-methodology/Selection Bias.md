@@ -40,7 +40,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-23
 ---
 
 ---
@@ -54,7 +54,7 @@ updated: 2026-12-07
 > - **边界** 针对学生层面的自选择或分班筛选，事后控制前测难以消除未测差异；针对志愿教师或学校的匹配比较，即使控制了校级前测，其[[External Validity|外部效度]]仍受限于愿意主动参与的群体。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 17)]]
 
 > [!citation-card|notitle] 匹配实验中的两类选择偏差来源
-> 在匹配实验中，观察到的差异始终有可能并非来自处理本身，而是源于一组学校或教师愿意实施某项处理而另一组不愿，或者一组学生自愿选择或被选入该处理而其他学生没有。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 17)]]
+> 在匹配实验中，观察到的差异始终有可能由处理之外的因素所致，即一组学校或教师愿意实施某项处理而另一组不愿，或者一组学生自愿选择或被选入该处理而其他学生没有。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 17)]]
 >
 > *In a matched experiment, it is always possible that observed differences are due not to treatments but to the fact that one set of schools or teachers was willing to implement a given treatment while another was not, or that a given set of students selected themselves or were selected into a given treatment while others were not.*
 
@@ -89,6 +89,14 @@ updated: 2026-12-07
 
 ---
 
+> [!concept-proposition] 命题二｜择校与[[School Vouchers|教育券]]项目中的家长自选择在申请与放弃环节形成系统性选择偏差
+> **双阶段家庭自选择机制** 揭示面向弱势群体的政策干预即使设定了资格门槛，仍会在申请报名与中签使用两个环节因家庭资源与背景差异产生系统性筛选。
+
+> [!claim] Zhao, Y.
+> **教育券申请与弃权环节的多重家庭自选择** [[Yong Zhao|赵勇]]综合美国多城市教育券追踪研究指出，家长自选择在项目进入与留存两端持续制造选择偏差：在密尔沃基项目中，主动申请教育券的家长在教育期望、参与度及对原校不满程度上均显著区别于未申请群体（Witte, 2001）；在多城市随机抽签中，即便获得教育券资格，低收入、非裔及母亲受教育程度较低的家庭放弃使用的比例仍明显偏高（Howell & Peterson, 2006）；而在夏洛特项目中，实际使用教育券入学者显著偏向大学学历家长与双亲家庭（Cowen, 2008）。这一双阶段自选择意味着，择校与教育券项目在制度设计上天然筛选出资源相对占优的参与家庭，既混淆了项目净效应归因，也削弱了惠及最弱势群体的政策初衷。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 139–140)]]
+
+---
+
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
@@ -99,6 +107,8 @@ updated: 2026-12-07
 > | [[Student Motivation]] | 概念 | 典型的未测量学生先在差异，是课后辅导与资优项目产生选择偏差的关键混杂源。 |
 > | [[After-school Programs]] | 概念 | 学生自愿参与特征使其成为学生层面选择偏差的典型高发场景。 |
 > | [[Summer School]] | 概念 | 志愿报名机制要求通过随机分配（如延迟处理对照）消除学生层面选择偏差。 |
+> | [[School Choice]] | 概念 | 家长主动择校实践在申请与信息获取环节系统放大家庭背景自选择偏差。 |
+> | [[School Vouchers]] | 概念 | 教育券项目在申请报名与中签使用两阶段均呈现显著的家长自选择偏差。 |
 > | [[Random Assignment]] | 方法 | 从候选池中随机分配是消除学生层面与机构层面选择偏差的根本方法。 |
 > | [[Randomised Controlled Trials]] | 方法 | 依托随机分配在样本量充足时排除选择偏差与其他外部混杂因素。 |
 > | [[Matching]] | 方法 | 严格匹配设计可在学校/教师层面适度控制可测前测与人口学变量，但通常高估效应量。 |
@@ -108,3 +118,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]]：按学生层面与学校/教师层面拆解选择偏差的混杂机制，论证学生个体自选择项目必须采用随机分配，而全校/全班干预在经费受限时可用多地重复的严格匹配研究作为补充（pp. 17–18）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]]：综合密尔沃基、夏洛特及多城市教育券追踪证据，揭示家长在申请与弃权环节的双阶段系统性自选择偏差（pp. 139–140）。

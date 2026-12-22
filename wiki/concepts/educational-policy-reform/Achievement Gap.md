@@ -47,7 +47,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-18
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 ---
@@ -81,6 +81,22 @@ updated: 2026-12-19
 
 ---
 
+> [!concept-proposition] 命题二｜教师认知能力与社交能力对不同基础学生的分化效应会直接扩大或缩小群体学业差距
+> **师生特质匹配与差距分化机制** 揭示单一学业门槛选拔高认知教师的政策处方何以在个体差异作用下反而拉大优等生与学困生之间的学业鸿沟。
+
+> [!claim] [[Yong Zhao|Zhao, Y.]]
+> **高认知教师拉大差距与高社交教师惠及学困生** 赵勇援引瑞典中学教师纵向追踪研究（Gronqvist & Vlachos, 2008）指出，普遍提高教师认知能力会显著拉大成绩差距：高认知教师能够提升优等生的学业表现，却对学困生产生负面影响；相反，高社交能力教师能有效帮助学困生，对高潜能生几乎无负面作用。该发现与跨国教师能力实证文献（Meroni et al., 2015; Rice, 2003）及芬兰师范选拔实践（Sahlberg, 2017）相互印证，反驳了[[McKinsey Education Reports|麦肯锡教育报告]]主张只从顶尖三分之一毕业生中招录教师以缩小差距的通用处方，说明忽视[[Aptitude-treatment Interactions|能力倾向—处理交互作用]]的师资政策可能适得其反。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 123–125)]]
+
+---
+
+> [!contrast-table] 所有命题归纳
+> | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
+> |---|---|---|---|
+> | **成因归因与政策有效性** | 忽视贫困、种族隔离与资源匮乏的单一学校问责无法弥合差距并诱发广泛副作用 | 联邦教育问责立法与补偿性改革评估 | [[Argument_Zhao_2018_TeachersCollegePress_Ch01\|Zhao (2018, Ch. 1)]] |
+> | **师生特质匹配与差距分化** | 普遍提高教师认知能力反会惠及优等生、损害学困生而拉大差距，学困生更受益于高社交能力教师 | 教师招募门槛制定与师资配置公平评估 | Gronqvist and Vlachos (2008); [[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Zhao (2018, Ch. 6)]] |
+
+---
+
 > [!debates|notitle] 学术争议
 >
 > > [!axis] 术语表征的充分性争议
@@ -109,10 +125,12 @@ updated: 2026-12-19
 > |:-----|:-----|:-----|
 > | [[Test-Based Accountability]] | 概念 | 美国联邦政策试图借助测验问责弥合学业差距，但实证显示该机制未能缩小群体鸿沟。[[Argument_Zhao_2018_TeachersCollegePress_Ch01\|(Zhao, 2018, pp. 25, 31)]] |
 > | [[Side Effects]] | 概念 | 针对学业差距的狭隘诊断与单一处方在未能缩小差距的同时，对弱势学生造成了最严重的负面副作用。[[Argument_Zhao_2018_TeachersCollegePress_Ch01\|(Zhao, 2018, pp. 32–34, 40)]] |
+> | [[Aptitude-treatment Interactions]] | 概念 | 解释高认知教师与不同基础学生交互并反向拉大学业差距的核心机制框架。[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|(Zhao, 2018, pp. 123–129)]] |
 > | [[No Child Left Behind Act 2001]] | 事实 | 将学业差距作为核心治理对象，设定 2013–2014 学年全员熟练目标却未能达成。[[Argument_Zhao_2018_TeachersCollegePress_Ch01\|(Zhao, 2018, pp. 23, 27–28)]] |
 > | [[National Assessment of Educational Progress]] | 事实 | 作为衡量美国种族与收入学业差距演变的可靠全国参照标准。[[Argument_Zhao_2018_TeachersCollegePress_Ch01\|(Zhao, 2018, pp. 23, 27–28)]] |
+> | [[McKinsey Education Reports]] | 事实 | 倡导从前三分之一毕业生中招募教师以缩小差距的跨国政策处方，遭到瑞典纵向证据反驳。[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|(Zhao, 2018, pp. 123–124)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 梳理美国学业差距的测验与毕业率表征及多重成因，论证 NCLB 将差距狭隘归咎于学校人员导致政策失效与严重副作用（pp. 23–28, 40）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]] — 剖析美国学业差距与 NCLB 问责失效，并借瑞典纵向研究论证高认知教师反会拉大学业差距（pp. 23–28, 40, 123–125）。

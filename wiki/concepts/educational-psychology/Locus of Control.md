@@ -34,7 +34,9 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-23
-updated: 2026-12-13
+updated: 2026-12-23
+---
+
 ---
 
 > [!def] Locus of Control
@@ -78,10 +80,19 @@ updated: 2026-12-13
 
 ---
 
+> [!concept-proposition] 命题二｜控制点倾向与教学结构化程度产生[[Aptitude-treatment Interactions|能力倾向—处理交互作用]]，决定[[Direct Instruction|直接教学]]的利弊分化
+> **课堂自主空间匹配机制** 揭示内外控倾向如何调节高结构化教学与小组合作教学的实际成效，说明同一教学法会因学习者控制点差异而同时产生获益与受挫。
+
+> [!claim] Janicki and Peterson (1981); [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]]
+> **高结构化课堂对外控学生有效而损害内控学生** [[Yong Zhao|赵勇]]援引数学课堂对照实验（Janicki & Peterson, 1981）指出，[[Direct Instruction|直接教学]]与小组合作的教学成效取决于学生的控制点倾向：高度结构化的直接教学与外控型学生的心理预期相吻合，因而对其学习有效；但对于习惯掌控自身学习过程的内控型学生，缺乏自主空间的高控制课堂会引发明显挫败感，导致学业表现受损。这一交互机制表明，学习者的控制点构成教学干预产生人群层面[[Side Effects|副作用]]的重要性向调节因素。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, p. 130)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **预期—价值联动机制** | 内部控制点与机构奖励价值共同预测学术生产力 | 高等教育教师科研投入与组织动机研究 | Crutchfield (1986); [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]] |
+> | **课堂自主空间匹配机制** | 控制点调节直接教学与小组合作成效，外控者适配高结构课堂而内控者因失控受挫 | 中小学数学课堂教学法选择与[[Aptitude-treatment Interactions\|能力倾向—处理交互作用]]研究 | Janicki and Peterson (1981); [[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Zhao (2018, Ch. 6)]] |
 
 ---
 
@@ -90,9 +101,11 @@ updated: 2026-12-13
 > [!entry-map] 条目关联
 > | 条目 | 类型 | 关系 |
 > |---|---|---|
+> | [[Scientific Productivity]] | 概念 | Crutchfield (1986) 检验内部控制点与学术奖励预期对护理教育者学术产出的预测作用。 |
+> | [[Direct Instruction]] | 概念 | 高结构化直接教学契合外控型学生预期却令内控型学生受挫（Janicki & Peterson, 1981；[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Zhao, 2018, p. 130]]）。 |
+> | [[Aptitude-treatment Interactions]] | 概念 | 控制点是课堂教学干预产生人群正向与负向分化效应的典型学习者性向变量。 |
 > | [[Attribution Theory]] | 理论 | 韦纳在控制点单一来源维度基础上扩展出稳定性与可控性维度（[[Argument_Li_2012_Cambridge\|Li, 2012, p. 61]]）。 |
 > | [[Social Learning Theory]] | 理论 | 罗特提出控制点概念的母理论框架，连接广义期望、强化价值与心理情境（[[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, pp. 60–62]]）。 |
-> | [[Scientific Productivity]] | 概念 | Crutchfield (1986) 检验内部控制点与学术奖励预期对护理教育者学术产出的预测作用。 |
 
 > [!metax-divider]
 
@@ -117,3 +130,4 @@ updated: 2026-12-13
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 界定罗特控制点概念及其在韦纳归因理论三维扩展中的前置地位（pp. 60–61）。
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 介绍 Crutchfield (1986) 运用社会学习理论与控制点变量检验护理教育者学术生产力的研究设计（pp. 60–62）。
 > - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 在哈蒂反馈模型中指出成长型思维综合了自我归因、自我效能感与内外控倾向，调节学习者对外部反馈的接纳或拒斥。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]] — 援引 Janicki and Peterson (1981) 数学实验，论证直接教学对外控学生有效却损害内控学生的 ATI 副作用（p. 130）。

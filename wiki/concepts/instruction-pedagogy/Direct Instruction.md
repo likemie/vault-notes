@@ -148,7 +148,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-20
+updated: 2026-12-23
 ---
 
 ---
@@ -224,7 +224,7 @@ updated: 2026-12-20
 > **高绩效系统中的主干规程与因果中介中枢** 新加坡中学课堂大规模实证表明，直接教学由示范、复习、新内容结构化、提问和反馈五项行为构成，在数学与英语课中均保持高频实施（均分 3.67 与 3.61）；结构方程模型证实直接教学是连接传统讲授与高阶[[Teaching for Understanding|理解性教学]]的必要中介中枢（相关度 .68 至 .75），构成了维系高水平学术成就的基石规程。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 69–73, 90–93)]]; [[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 458–460)]]
 
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
-> **师资训练潜能开发、均等格局与六项深层脚手架** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）指出，直接教学很大程度上由传统讲授构成，而讲授长期占据各国教师教育训练的核心地位，因此其教学法与方法论潜能得到了相对充分的发挥。迈耶明确反驳将哈蒂数据误读为传统讲授教学（Frontalunterricht）全面优于开放式教学的媒体简化论（如 Feiten, 2010），重申直接教学应与[[Cooperative Learning|合作学习]]及[[Individualised Instruction|个别化教学]]共同构成[[Three Basic Forms of Instruction|教学三种基本形式]]的三分均等格局（Drittelparität，“混交林胜过单一林”），并在课堂落地时配套六项深层[[Scaffolding|脚手架]]：由教师明晰呈现贯穿全课的逻辑主线与过程结构（roter Faden）、持续性的[[Formative Assessment|形成性评价]]、赋予意义建构功能的小组或全班学生讨论、师生共同反思学习过程的元教学（Meta-Unterricht）、定位于学生能力上限的挑战性学习目标，以及差[[Alienation|异化]]布置的[[Homework|家庭作业]]。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 120, 124–127)]]
+> **师资训练潜能开发、均等格局与六项深层脚手架** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）指出，直接教学很大程度上由传统讲授构成，而讲授长期占据各国教师教育训练的核心地位，因此其教学法与方法论潜能得到了相对充分的发挥。迈耶明确反驳将哈蒂数据误读为传统讲授教学（Frontalunterricht）全面优于开放式教学的媒体简化论（如 Feiten, 2010），重申直接教学应与[[Cooperative Learning|合作学习]]及[[Individualised Instruction|个别化教学]]共同构成[[Three Basic Forms of Instruction|教学三种基本形式]]的三分均等格局（Drittelparität，“混交林胜过单一林”），并在课堂落地时配套六项深层[[Scaffolding|脚手架]]：由教师明晰呈现贯穿全课的逻辑主线与过程结构（roter Faden）、持续性的[[Formative Assessment|形成性评价]]、赋予意义建构功能的小组或全班学生讨论、师生共同反思学习过程的元教学（Meta-Unterricht）、定位于学生能力上限的挑战性学习目标，以及分层布置的[[Homework|家庭作业]]。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 120, 124–127)]]
 
 ---
 
@@ -253,6 +253,9 @@ updated: 2026-12-20
 
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
 > **长期重复施用的累积损耗与单维效应量裁决风险** 赵勇进一步区分单次施用与长期重复施用：单次直接教学干预不大可能对好奇心或创造力造成终身伤害，长期反复施用则会累积损害（Zhao, 2014）；且与[[Rote Learning|死记硬背]]相似，直接教学虽能带来短期测验提分，却容易消解学科本身的趣味，导致学习兴趣与投入度流失。以可见学习榜单对照直接教学与[[Student Control over Learning|学生学习控制权]]可见，单凭学业成绩效应量推广高分教学法存在显著的跨结果权衡风险。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 118, 120–121)]]
+
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]]
+> **[[Locus of Control|控制点]]交互与人群层面的负向分化** 赵勇援引数学课堂对照实验（Janicki & Peterson, 1981）指出，直接教学的成效受学习者[[Locus of Control|控制点]]倾向调节：高度结构化的直接教学契合外控型学生的心理预期，却会让习惯自主的内控型学生因缺乏自主空间而受挫受损，将直接教学的副作用分析从多维结果权衡延伸至学习者个体间的赢—输分化。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, p. 130)]]
 
 > [!claim] [[Ewald Terhart|Terhart, E.]]
 > **[[Didaktik\|欧陆教学论]]视角对直接教学泛化倾向的批判** 批评英美[[Positivism\|实证主义]]将教学简化为单一的直接教学技术主义。教学不仅是行为技能的快速复制，更是学习者在文化与意义世界中的自主建构；若将直接教学视作万能良药，将抹杀课堂探究的复杂性与学生主体性。[[Argument_Terhart_2011_JCS\|(Terhart, 2011, pp. 433–435)]]
@@ -294,7 +297,7 @@ updated: 2026-12-20
 > |---|---|---|---|
 > | **认知负荷与技能精熟** | 小步子示范与指导练习优化认知负荷，在师资训练中潜能开发较充分，需配套深层脚手架且基础知识与程序技能效应量显著（$d \approx 0.59$） | 基础教育入门、数学计算、语法规则、技能补救 | Rosenshine (1986); [[John Sweller\|Sweller (2006)]]; [[John Hattie\|Hattie (2009)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]]; [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]] |
 > | **高阶思维工具箱定位** | 显性直接传授思维准则是高阶思维形成的重要基石，但须与情境探究融合成混合模式 | 批判性思维课程、创造力培训、跨学科综合探究 | [[Argument_Abrami_2015_RER\|Abrami et al. (2015)]]; [[Argument_Park_2026_TSC\|Park et al. (2026)]] |
-> | **教育副作用与生态代价** | 长期依赖高控制直接教学可能压制学生的创造性探索、好奇心与自我调节能力，并在东亚应试课堂中借迅速终结讨论软杀新想法 | 教学政策评估、全人发展、东亚课堂互动与长周期教育追踪 | [[Argument_Zhao_2017_JEC\|Zhao (2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao (2018, Ch. 3)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Ch. 4]]; [[Argument_Terhart_2011_JCS\|Terhart (2011)]] |
+> | **教育副作用与生态代价** | 长期依赖高控制直接教学可能压制学生的创造性探索、好奇心与自我调节能力，在东亚应试课堂中借迅速终结讨论软杀新想法，并因控制点交互损害内控型学生 | 教学政策评估、全人发展、东亚课堂互动与长周期教育追踪 | [[Argument_Zhao_2017_JEC\|Zhao (2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao (2018, Ch. 3)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Ch. 4]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Ch. 6]]; [[Argument_Terhart_2011_JCS\|Terhart (2011)]] |
 > | **时序协同与长效保持** | 单一直接教学长效迁移受限，与探究实践前后衔接（如生产性失败与即时支架）方能实现深层概念内化 | 科学概念转变、延迟学业保持与跨情境迁移 | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]; [[Deanna Kuhn\|Dean & Kuhn (2007)]] |
 > | **宏观不可通约与权重扭曲** | 直接教学作为全学年宏观方案与瞬时实验不可通约（德甲联赛隐喻），且在宏观综合中因伪造标准误权重缩水 53.5% | 宏观[[Research Synthesis\|证据综合]]、干预时长比较、教学法组合决策 | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]] |
 
@@ -414,7 +417,7 @@ updated: 2026-12-20
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] — 评估独立直接教学与[[Infusion Approach|学科融入模式]]在[[Critical Thinking|批判性思维]]培养中的相对效应，揭示显性混合模式的最优性。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 从教育副作用视角深度反思直接教学与 Hattie [[Effect Size|效应量]]崇拜背后的生态代价。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]] — 借跟进计划、东亚课堂与可见学习榜单对照，剖析直接教学在提分之外压制创造力、消解兴趣的累积副作用（pp. 59–79, 102–103, 118–121）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]] — 借跟进计划、东亚课堂、可见学习与控制点交互研究，剖析直接教学压制创造力、消解兴趣及损害内控学生的副作用（pp. 59–79, 102–103, 118–121, 130）。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 对比英美[[Positivism|实证主义]]直接教学论与欧陆经典教学论（[[Didaktik]]）的[[Paradigm|范式]]差异。
 > - [[Argument_Park_2026_TSC|Park et al. (2026)]] — 多水平[[Meta-analysis|元分析]]证实显性直接教学在[[Creativity Training|创造力干预]]中的关键效能。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 比较[[Australian Curriculum|澳大利亚课程]]体系中显性教学与隐性期望对批判性思维的差异化影响。

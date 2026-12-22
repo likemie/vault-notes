@@ -95,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 ---
@@ -150,7 +150,7 @@ updated: 2026-12-21
 ---
 
 > [!concept-proposition] 命题一｜择校竞争受到阶层化家庭资本存量的系统筛选并再生产社会分层
-> **阶层化资本筛选与再生产机制** 探讨各阶层拥有的差[[Alienation|异化]]资本如何决定择校竞争的成败，指出选择自由最终演化为阶级再生产的制度化管道。
+> **阶层化资本筛选与再生产机制** 探讨各阶层拥有的分化资本如何决定择校竞争的成败，指出选择自由最终演化为阶级再生产的制度化管道。
 
 > [!claim] [[Argument_Teng_2025_CE|Teng and Wang (2025)]]
 > **县域择校中的资本折算** 在行政与关系合谋的小城镇教育市场中，经济资本构成准入门槛，社会资本（强关系网络）作为裙带拦截的主导机制，其作用远超[[Cultural Capital|文化资本]]，成为决定择校成功的关键力量。[[Argument_Teng_2025_CE|Teng and Wang (2025, pp. 308–310)]]
@@ -241,6 +241,7 @@ updated: 2026-12-21
 > - **效能盲区批评** 择校[[Discourse|话语]]假定学校是同质且效能差异巨大的实体，但实证数据显示学校间方差仅 5–10%，校内教师间方差高达 30%。择校政策诱导家长将大量资源与焦虑投入到校际竞争中，遮蔽了课堂内部教学法与教师专业发展的决定性作用。[[Argument_Hattie_2005_ACER|(Hattie, 2005, pp. 13–14)]]
 > - **公共性流失与国家责任外包批判** 批评者指出，择校政策以“赋予家长权利”为修辞，实质上是国家将自身应当承担的优质均衡教育责任转嫁给个体家庭与市场；当弱势家庭因资本匮乏无法在择校市场中竞争时，国家借助审计达标的程序中立性掩盖了结构性不平等，导致公共教育体系碎片化与民主公信力流失。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 107, 113)]]
 > - **副作用与公立学校私有化批判** [[Yong Zhao|赵勇（Yong Zhao）]]指出，美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act, NCLB）将择校与强制关闭未达标学校捆绑，在未能提升整体质量或缩小[[Achievement Gap|学业差距]]的同时，加速了[[Charter Schools|特许学校]]扩张与公立教育市场化，并使具备择校能力的家庭以损害无力择校者为代价获益（Ravitch, 2013）。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 18, 26, 38–39)]]
+> - **个体变异与四维赢—输分化批判** 赵勇进一步基于[[School Vouchers|教育券]]随机分配实证文献指出，仅以总体平均分数评估择校成效会系统掩盖地区制度、学生个体、家长自选择与学科差异四个维度的剧烈“赢—输”分化：同一择校项目在使部分学生大幅受益的同时，亦导致路易斯安那等地区或特定个体承受显著学业损失，而低收入、非裔及母亲受教育程度较低家庭在申请与使用环节的自选择门槛更削弱了择校惠及弱势群体的政策承诺。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 131–141)]]
 
 > [!warning|limits] 适用局限
 > 择校理论主要适用于具有一定[[School Autonomy|学校自主权]]、生源选择空间与交通可达性的城镇教育系统；在边远农村或只有单一学校布局的孤立社区，择校选择缺乏现实基础；且单纯择校无法替代微观教学质量提升。[[Argument_Hattie_2005_ACER|(Hattie, 2005)]]; [[Argument_Teng_2025_CE|(Teng & Wang, 2025)]]
@@ -272,6 +273,7 @@ updated: 2026-12-21
 > | [[Argument_Teng_2025_CE\|Teng and Wang (2025)]] | G 县 814 份[[Questionnaire\|问卷]]及 128 例访谈 | [[Mixed Methods Research\|混合方法]]实证研究 | 择校进城成本与比例 | 县城随迁择校家庭年生活成本逾 2 万元，占家庭总收入 40% 以上 | — | 反映小城镇低门槛入学下的高昂私人财务负担 |
 > | [[Argument_Peterson_1987_OpenCourt_Ch06\|Peterson (1987, Ch. 6)]] | 密尔沃基 Rufus King 高中采用 IB 五年后的 907 名学生；学校同时是承担种族融合目标的[[Magnet Schools\|磁石学校]] | 选定学校的描述性案例，比较校内参与构成及学区纪律指标 | 学生构成、IB 参与、升学、[[Student Suspension and Expulsion\|停学与开除]] | 全校白人约 55%；IB 学生中黑人接近 24%；98% 的 IB 学生升入大学；上一年仅 28 名学生遭停学、无人被开除，而密尔沃基另有 12 所学校各自记录超过 1,000 次停学 | 未报告[[Counterfactual\|反事实]]、显著性或同类学校匹配 | 数据与磁石学校选择性招生、种族融合政策和学校治理同时发生，不能把结果单独归因于 IB；但显示以严格课程为吸引物的择校载体可以同时承担学术卓越与多元入学目标。 |
 > | [[Argument_Grek_2009_JEdPolicy\|Grek (2009, pp. 30–31)]] | 英格兰应对首届 [[OECD]] [[PISA]] 2000 测评结果的政策与媒体[[Champ\|场域]] | 政策社会学[[Discourse Analysis\|话语分析]]与[[Case Study\|案例研究]]（9 篇全国主要媒体头版及官方政策文件） | 测评排名对本土择校政策（School Choice）的政治确证与阶层差距讨论缺失 | 英格兰利用阅读第 7、数学第 8、科学第 4 的优异排位确证择校竞争与问责体制的正确性，强化既有政策惯性并回避严重阶层差距 | — | 质性政策社会学分析，揭示跨国排位如何成为维护国内择校体制的政治合法化工具 |
+> | [[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Zhao (2018, pp. 133–138)]] | 美国多州与国际[[School Vouchers\|教育券]]随机分配择校项目 | 随机分配研究综述与多城市追踪数据综合（Forster, 2016；Shakeel et al., 2016） | 教育券择校在不同地区、个体与学科上的学业表现分化 | 18 项随机分配研究中 6 项全面正向、8 项结果混合、2 项无显著效果、2 项（路易斯安那）显著负向；部分城市出现下滑逾 1.5 个标准差的“暴跌者”与上升逾 2 个标准差的“大涨者”；美国本土阅读总体呈零效应 | 路易斯安那等负向结果达统计显著 | 证实平均效应无法代表择校在异质群体与地区制度下的真实分布，且家长自选择进一步混淆了净收益归因 |
 
 ---
 
@@ -300,4 +302,4 @@ updated: 2026-12-21
 > - [[Argument_Bunnell_2019_Emerald|Bunnell (2019)]] — 剖析本地中产与新富家庭逃离本土应试体制、选择 [[Globalised English Medium of Instruction Schools|GEMIS]] 追求名校通道与多维资本的择校动机（[[Argument_Bunnell_2019_Emerald_Ch01|Ch. 1]]；[[Argument_Bunnell_2019_Emerald_Ch02|Ch. 2]]；[[Argument_Bunnell_2019_Emerald_Ch03|Ch. 3]]）。
 > - [[Argument_Windle_2019_Discourse|Windle and Maire (2019)]] — 比较澳巴两国的择校分化，揭示本地非流动白人中产借国际／双语私校维系区隔，而跨国流动家庭转向选拔性公立名校。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 剖析择校与按生均拨款政策如何催生政府资助国际认证项目的公私合作，并揭示其预设的校际模仿溢出效应缺乏实证支撑（pp. 596, 602–603）。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 剖析 NCLB 将择校作为核心处方却与强制关校共同助推公立学校私有化、损害无力择校弱势群体的政策副作用（pp. 18, 26, 38–39）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]] — 剖析 NCLB 择校助推公立私有化，并据教育券随机研究揭示地区、个体、家长自选择与学科四维分化（pp. 18, 26, 38–39, 131–141）。
