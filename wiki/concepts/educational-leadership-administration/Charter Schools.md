@@ -5,7 +5,7 @@ aliases:
 summary: "由公共财政资助、私营非营利或营利机构依据专门契约自主运营的公办民营学校形态；以解除常规学区行政规制换取严格的学业绩效问责，但在多国实践中引发了关于公共责任流失、筛选偏误以及实际学业增值近乎为零的激烈争论。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 35
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,7 +29,6 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Counterfactual]]"
   - "[[Visible Learning]]"
-  - "[[Document]]"
   - "[[Discourse]]"
   - "[[Neoliberalism]]"
   - "[[School Choice]]"
@@ -60,9 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-18
----
-
+updated: 2026-12-23
 ---
 
 > [!def] Charter Schools
@@ -138,7 +135,7 @@ updated: 2026-12-18
 ---
 
 > [!contrast-table] 所有命题归纳
-> | 命题类型 | 核心论点 | 机制与制度条件 | 代表学者与[[Document\|文献]] |
+> | 命题类型 | 核心论点 | 机制与制度条件 | 代表学者与文献 |
 > |---|---|---|---|
 > | **私有化与外包命题** | 特许办学以解除规制为名推进商业外包，存在经营失败转嫁公立体系的风险 | 契约化生均拨款、私营管理组织介入、破产解约与兜底脱节 | [[Argument_ONeill_2016_Report\|O'Neill et al. (2016)]] |
 > | **问责与慈善动员命题** | 测验问责制裁压力与基金会战略投资协同构建特许扩张的政策网络 | [[Adequate Yearly Progress\|AYP]] 达标惩罚重组、PISA 危机[[Discourse\|话语]]借调、催化慈善资金支持 | [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]]; [[Argument_Verger_2019_Discourse\|Verger et al. (2019)]]; [[Argument_Xie_Li_Huang_2021_GEO\|谢爱磊等 (2021)]] |
@@ -176,8 +173,6 @@ updated: 2026-12-18
 
 ---
 
----
-
 > [!metax-divider]
 
 > [!metax] [特许学校 · Charter schools](https://www.visiblelearningmetax.com/influences/view/charter_schools)
@@ -209,7 +204,18 @@ updated: 2026-12-18
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[School Choice\|学校选择]] | 概念 | 特许学校是新自由主义择校改革在供给侧重组的核心载体。 |
+> | [[Public-Private Partnership\|公私伙伴关系]] | 概念 | 公帑资助与私营非营利或商业运营分离的典型契约治理形态。 |
+> | [[Test-Based Accountability\|基于测验的问责制]] | 概念 | TBA 既是监督特许学校履约的标准，也是迫使传统薄弱公校转制特许的动力。 |
+> | [[New Public Management\|新公共管理]] | 概念 | 特许学校制度充分体现了 NPM 解除内部规制、强化契约问责的理念。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 系统批判新西兰特许学校立法过程，揭示商业外包合同导致的公共责任流失与破产解约风险（pp. 29–30, 134–136）。
 > - [[Argument_Rowe_2023_ECNUROE|Rowe (2023)]] — 剖析盖茨基金会通过催化慈善占据倡导联盟近 80% 资金，主导全美特许学校扩张的政治经济学机制。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 对特许学校元分析开展方法学审查，指出排除低质量研究后学业效应量趋近于零（p. 192）。
@@ -217,13 +223,3 @@ updated: 2026-12-18
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 揭示美国商业智库与教育改革派如何利用跨国测评数据动员危机感，推动以测验为中心的特许学校扩张。
 > - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 统计新西兰 2013 至 2017 年宣布的 17 所伙伴学校兴废去向，并记录 2018 年工党政府将其全部转制为公立整合学校的结局。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 剖析 NCLB 强制关校与择校条款如何助推美国特许学校扩张与公立教育私有化，指出其惠及有能力择校者却损害弱势社区（pp. 18, 25–26, 38–39）。
-
----
-
-> [!entry-map] 相关概念与理论关系总览
-> | 概念/理论 | 维度/关系类型 | 核心关联说明 |
-> |---|---|---|
-> | [[School Choice\|学校选择]] | 上位范畴 | 特许学校是新自由主义择校改革在供给侧重组的核心载体。 |
-> | [[Public-Private Partnership\|公私伙伴关系]] | 治理机制 | 公帑资助与私营非营利或商业运营分离的典型契约治理形态。 |
-> | [[Test-Based Accountability\|基于测验的问责制]] | 政策联动 | TBA 既是监督特许学校履约的标准，也是迫使传统薄弱公校转制特许的动力。 |
-> | [[New Public Management\|新公共管理]] | 理论[[Paradigm\|范式]] | 特许学校制度充分体现了 NPM 解除内部规制、强化契约问责的理念。 |

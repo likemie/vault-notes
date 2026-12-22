@@ -9,10 +9,10 @@ aliases:
 summary: "学生及其家庭因跨国迁徙而在迁入国教育系统中所具有的人口学与社会学归属特征，通常划分为第一代与第二代移民；在教育实证中是解释学业成就鸿沟、早期学制分选偏差与阶层隔离的核心变量。"
 type: concept
 domain: "sociology-of-education"
-related_count: 31
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 28
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - metax
   - sociology-of-education
@@ -26,7 +26,6 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Tripartite School System]]"
   - "[[Habitus]]"
-  - "[[Avatar]]"
   - "[[Cultural Capital]]"
   - "[[Educational Expectations]]"
   - "[[Stereotype Threat]]"
@@ -36,7 +35,6 @@ related_concepts:
   - "[[Extracurricular Activities]]"
   - "[[Interaction Effect]]"
   - "[[Student Engagement]]"
-  - "[[The Sublime]]"
   - "[[Multiculturalism]]"
   - "[[Dependent Variable]]"
 related_theories: []
@@ -46,7 +44,6 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Jürgen Baumert]]"
-  - "[[Alexander Oettl]]"
 related_facts:
   - "[[PISA]]"
   - "[[Hauptschule]]"
@@ -60,9 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-14
----
-
+updated: 2026-12-23
 ---
 
 > [!def] Immigrant Status
@@ -88,7 +83,7 @@ updated: 2026-12-14
 > [!contrast-table|notitle] 移民身份相关概念辨析
 > | 维度 | 移民身份（Immigrant Status） | [[Socioeconomic Status\|社会经济地位（SES）]] | 少数族裔（Ethnic Minority） |
 > |---|---|---|---|
-> | **分析焦点** | 跨国迁移渊源、迁入代际与语言文化适应门槛 | 劳动力市场阶层、收入财富与文凭资本占有 | 本土或跨国族裔群体的文[[Avatar\|化身]]份与法律地位 |
+> | **分析焦点** | 跨国迁移渊源、迁入代际与语言文化适应门槛 | 劳动力市场阶层、收入财富与文凭资本占有 | 本土或跨国族裔群体的文化身份与法律地位 |
 > | **核心机制** | 教学语言脱节、社会资本匮乏与早期分流阻隔 | 物质资源投入差异、[[Cultural Capital\|文化资本]]与家庭[[Educational Expectations\|教育期望]] | 历史性主流与少数结构、社会认同与制度偏见 |
 > | **主要挑战** | 半日制教学下的家庭辅导真空、向底层轨道过度集中 | 课外补习不足、学区劣势与升学安全网脆弱 | [[Stereotype Threat\|刻板印象威胁]]、文化不匹配与社会污名化 |
 > | **政策介入重点** | 学前语言沉浸支持、全日制学校建设与延缓分轨 | 针对薄弱学校的累退性财政转移支付与助学金 | [[Diversity Courses\|多元文化课程]]建设与反偏见教学改革 |
@@ -153,12 +148,10 @@ updated: 2026-12-14
 > > 争论移民家庭因强烈的向上流动抱负而展现出更高的学习动力（移民优势假说），还是因制度性语言壁垒与学校分轨筛选而陷入持续的学业劣势。
 > >
 > > - **移民乐观主义立场** 认为移民父母寄望子女通过教育改变命运，传递出极高的抱负水平，在控制 SES 后往往表现出超越本土同伴的[[Student Engagement|学习投入]]。
-> > - **制度性再生产立场** [[Alexander Oettl|厄特尔]]与鲍默特等实证学者指出，在缺乏延缓分流与全日制配套的硬性分轨学制下，[[The Sublime|崇高]]抱负难以抵御十岁早期分选的制度性歧视，移民身份在实践中直接沦为底层分流标签。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 620–621)]]
+> > - **制度性再生产立场** 厄特尔（Hubert Ertl）与鲍默特等实证学者指出，在缺乏延缓分流与全日制配套的硬性分轨学制下，高远抱负难以抵御十岁早期分选的制度性歧视，移民身份在实践中直接沦为底层分流标签。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 620–621)]]
 
 > [!warning|limits] 适用局限
 > 移民身份的影响高度取决于迁入国的移民融入政策（[[Multiculturalism|多元文化]]整合 vs 同化模式）与学制结构（综合学制 vs 早期分轨）；在全面[[Gesamtschule|综合中学]]普及且提供密集双语沉浸的系统中，移民身份的负面效应可被大幅削减甚至消除。
-
----
 
 ---
 
@@ -176,6 +169,8 @@ updated: 2026-12-14
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Duong et al. (2016) | Recent vs previous generation immigrants | 53 | NA | 74 | 0.01 |  |
 > > | Dimitrova et al. (2018) | Immigrant children on achievement | 51 | 224,197 | 51 | 0.09 |  |
+
+> [!empirical-divider]
 
 > [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
