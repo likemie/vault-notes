@@ -8,9 +8,9 @@ type: person
 cssclasses:
   - person-page
 nationality: "United States"
-born: ""
+born: "1958"
 died: ""
-lifespan: ""
+lifespan: "1958–"
 tags:
   - person/us
   - theme/school-vouchers

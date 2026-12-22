@@ -9,9 +9,9 @@ type: person
 cssclasses:
   - person-page
 nationality: us
-born: ""
-died: ""
-lifespan: ""
+born: "1912"
+died: "2006"
+lifespan: "1912–2006"
 tags:
   - person/us
   - field/economics

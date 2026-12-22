@@ -16449,6 +16449,16 @@
     ]
   },
   {
+    "title": "Prior Domain Knowledge",
+    "type": "concept",
+    "path": "wiki/concepts/learning-science-cognitive-science/Prior Domain Knowledge.md",
+    "aliases": [
+      "领域先备知识",
+      "先备领域知识",
+      "学科先备知识"
+    ]
+  },
+  {
     "title": "Procedural Skill",
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Procedural Skill.md",
@@ -19831,6 +19841,16 @@
     ]
   },
   {
+    "title": "Contextual Variability",
+    "type": "concept",
+    "path": "wiki/concepts/research-methodology/Contextual Variability.md",
+    "aliases": [
+      "情境变异性",
+      "情境差异",
+      "语境变异性"
+    ]
+  },
+  {
     "title": "Convergent and Discriminant Validity",
     "type": "concept",
     "path": "wiki/concepts/research-methodology/Convergent and Discriminant Validity.md",
@@ -20411,6 +20431,16 @@
       "预测变量",
       "treatment variable",
       "manipulated variable"
+    ]
+  },
+  {
+    "title": "Individual Variability",
+    "type": "concept",
+    "path": "wiki/concepts/research-methodology/Individual Variability.md",
+    "aliases": [
+      "个体变异性",
+      "个体差异",
+      "individual differences"
     ]
   },
   {
@@ -42229,6 +42259,24 @@
     ]
   },
   {
+    "title": "Betsy DeVos",
+    "type": "person",
+    "path": "wiki/persons/us/Betsy DeVos.md",
+    "aliases": [
+      "贝齐·德沃斯",
+      "贝琪·德沃斯"
+    ]
+  },
+  {
+    "title": "Paul E. Peterson",
+    "type": "person",
+    "path": "wiki/persons/us/Paul E. Peterson.md",
+    "aliases": [
+      "保罗·彼得森",
+      "Paul Peterson"
+    ]
+  },
+  {
     "title": "Aaron Benavot",
     "type": "person",
     "path": "wiki/persons/us/Aaron Benavot.md",
@@ -44735,6 +44783,16 @@
     ]
   },
   {
+    "title": "Milton Friedman",
+    "type": "person",
+    "path": "wiki/persons/us/Milton Friedman.md",
+    "aliases": [
+      "米尔顿·弗里德曼",
+      "弗里德曼",
+      "Friedman, M."
+    ]
+  },
+  {
     "title": "Mitchell Stevens",
     "type": "person",
     "path": "wiki/persons/us/Mitchell Stevens.md",
@@ -45090,6 +45148,17 @@
       "理查德·E·梅耶",
       "Mayer, R. E.",
       "Richard Mayer"
+    ]
+  },
+  {
+    "title": "Richard E. Snow",
+    "type": "person",
+    "path": "wiki/persons/us/Richard E. Snow.md",
+    "aliases": [
+      "理查德·斯诺",
+      "斯诺",
+      "Richard Snow",
+      "Snow, R. E."
     ]
   },
   {
@@ -59710,6 +59779,16 @@
     "subtype": "organization"
   },
   {
+    "title": "Friedman Foundation for Educational Choice",
+    "type": "fact",
+    "path": "wiki/facts/us/Friedman Foundation for Educational Choice.md",
+    "aliases": [
+      "弗里德曼教育选择基金会",
+      "EdChoice"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "HighScope Educational Research Foundation",
     "type": "fact",
     "path": "wiki/facts/us/HighScope Educational Research Foundation.md",
@@ -61548,6 +61627,17 @@
     "subtype": "program"
   },
   {
+    "title": "Charlotte Children's Scholarship Fund Program",
+    "type": "fact",
+    "path": "wiki/facts/us/Charlotte Children's Scholarship Fund Program.md",
+    "aliases": [
+      "夏洛特教育券项目",
+      "夏洛特择校项目",
+      "Charlotte Voucher Program"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Clinical Trials Transformation Initiative",
     "type": "fact",
     "path": "wiki/facts/us/Clinical Trials Transformation Initiative.md",
@@ -62043,6 +62133,16 @@
     "subtype": "program"
   },
   {
+    "title": "Louisiana Scholarship Program",
+    "type": "fact",
+    "path": "wiki/facts/us/Louisiana Scholarship Program.md",
+    "aliases": [
+      "路易斯安那州教育券项目",
+      "Louisiana Voucher Program"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Manhattan Project",
     "type": "fact",
     "path": "wiki/facts/us/Manhattan Project.md",
@@ -62126,6 +62226,16 @@
     "subtype": "program"
   },
   {
+    "title": "Milwaukee Parental Choice Program",
+    "type": "fact",
+    "path": "wiki/facts/us/Milwaukee Parental Choice Program.md",
+    "aliases": [
+      "密尔沃基家长择校项目",
+      "MPCP"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "MN-IP Create",
     "type": "fact",
     "path": "wiki/facts/us/MN-IP Create.md",
@@ -62200,6 +62310,18 @@
       "国家量子计划",
       "NQI",
       "国家量子倡议法案"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "New York City School Choice Scholarships Foundation Program",
+    "type": "fact",
+    "path": "wiki/facts/us/New York City School Choice Scholarships Foundation Program.md",
+    "aliases": [
+      "纽约市教育券实验项目",
+      "纽约市择校奖学金项目",
+      "NYC School Choice Scholarships Foundation Program",
+      "NYC Voucher Experiment"
     ],
     "subtype": "program"
   },
@@ -62751,6 +62873,17 @@
       "USS Nautilus",
       "SSN-571",
       "美国海军核动力推进计划"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Washington, D.C. Opportunity Scholarship Program",
+    "type": "fact",
+    "path": "wiki/facts/us/Washington, D.C. Opportunity Scholarship Program.md",
+    "aliases": [
+      "华盛顿特区教育券项目",
+      "华盛顿特区机会奖学金项目",
+      "D.C. Opportunity Scholarship Program"
     ],
     "subtype": "program"
   },

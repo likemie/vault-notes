@@ -657,7 +657,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
-        "wiki/concepts/educational-leadership-administration/School Vouchers.md"
+        "wiki/concepts/educational-leadership-administration/School Vouchers.md",
+        "wiki/facts/us/Louisiana Scholarship Program.md"
       ],
       "title": "School vouchers and student achievement: First-year evidence from the Louisiana Scholarship Program"
     },
@@ -9861,7 +9862,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
+        "wiki/facts/us/New York City School Choice Scholarships Foundation Program.md"
       ],
       "title": "Principal stratification approach to broken randomized experiments: A case study of school choice vouchers in New York City"
     },
@@ -14755,7 +14757,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
+        "wiki/facts/us/New York City School Choice Scholarships Foundation Program.md"
       ],
       "title": "Distributional analysis in educational evaluation: A case study from the New York City voucher program"
     },
@@ -23396,7 +23399,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
+        "wiki/facts/us/Washington, D.C. Opportunity Scholarship Program.md"
       ],
       "title": "School vouchers: Examining the evidence"
     },
@@ -24460,6 +24464,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Conditional Cash Transfers.md"
+      ],
+      "title": ""
+    },
+    "Cecilia Rouse, 1998": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/Milwaukee Parental Choice Program.md"
       ],
       "title": ""
     },
@@ -26251,7 +26263,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
+        "wiki/facts/us/New York City School Choice Scholarships Foundation Program.md",
+        "wiki/persons/us/Paul E. Peterson.md"
       ],
       "title": "The impact of school vouchers on college enrollment"
     },
@@ -30381,7 +30395,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
         "wiki/concepts/educational-leadership-administration/School Vouchers.md",
-        "wiki/concepts/research-methodology/Selection Bias.md"
+        "wiki/concepts/research-methodology/Selection Bias.md",
+        "wiki/facts/us/Charlotte Children's Scholarship Fund Program.md"
       ],
       "title": "School choice as a latent variable: Estimating the “complier average causal effect” of vouchers in Charlotte"
     },
@@ -31118,7 +31133,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
+        "wiki/persons/us/Richard E. Snow.md"
       ],
       "title": "Aptitudes and instructional methods: A handbook for research on interactions"
     },
@@ -36514,7 +36530,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
-        "wiki/concepts/educational-leadership-administration/School Vouchers.md"
+        "wiki/concepts/educational-leadership-administration/School Vouchers.md",
+        "wiki/facts/us/New York City School Choice Scholarships Foundation Program.md"
       ],
       "title": "Distributional effects of a school voucher program: Evidence from New York City"
     },
@@ -38362,7 +38379,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Zhang_2021_SFE.md",
-        "wiki/concepts/educational-leadership-administration/School Vouchers.md"
+        "wiki/concepts/educational-leadership-administration/School Vouchers.md",
+        "wiki/facts/us/Louisiana Scholarship Program.md"
       ],
       "title": "Requiring School Districts to Spend Comparable Amounts on Title I Schools is Pushing on a String"
     },
@@ -45451,9 +45469,19 @@
         "wiki/concepts/competency-and-assessment/Academic Achievement.md",
         "wiki/concepts/educational-leadership-administration/School Vouchers.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
+        "wiki/concepts/research-methodology/Contextual Variability.md",
         "wiki/concepts/research-methodology/Heterogeneity.md",
+        "wiki/concepts/research-methodology/Individual Variability.md",
         "wiki/concepts/sociology-of-education/School Choice.md",
-        "wiki/methods/quantitative/Random Assignment.md"
+        "wiki/facts/us/Charlotte Children's Scholarship Fund Program.md",
+        "wiki/facts/us/Friedman Foundation for Educational Choice.md",
+        "wiki/facts/us/Louisiana Scholarship Program.md",
+        "wiki/facts/us/Milwaukee Parental Choice Program.md",
+        "wiki/facts/us/New York City School Choice Scholarships Foundation Program.md",
+        "wiki/facts/us/Washington, D.C. Opportunity Scholarship Program.md",
+        "wiki/methods/quantitative/Random Assignment.md",
+        "wiki/persons/us/Milton Friedman.md",
+        "wiki/persons/us/Paul E. Peterson.md"
       ],
       "title": "A win-win solution: The empirical evidence on school choice"
     },
@@ -46801,7 +46829,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
-        "wiki/concepts/educational-policy-reform/Educational Privatisation.md"
+        "wiki/concepts/educational-policy-reform/Educational Privatisation.md",
+        "wiki/persons/us/Milton Friedman.md"
       ],
       "title": "The role of government in education"
     },
@@ -47754,6 +47783,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
         "wiki/concepts/learning-science-cognitive-science/Aptitude-treatment Interactions.md",
+        "wiki/concepts/learning-science-cognitive-science/Prior Domain Knowledge.md",
         "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
       "title": "The effects of feedback during exploratory mathematics problem solving: Prior knowledge matters"
@@ -53455,7 +53485,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
+        "wiki/facts/us/Milwaukee Parental Choice Program.md"
       ],
       "title": ""
     },
@@ -53489,7 +53520,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
+        "wiki/facts/us/Charlotte Children's Scholarship Fund Program.md"
       ],
       "title": ""
     },
@@ -63120,7 +63152,10 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
         "wiki/concepts/educational-leadership-administration/School Vouchers.md",
-        "wiki/concepts/research-methodology/Selection Bias.md"
+        "wiki/concepts/research-methodology/Selection Bias.md",
+        "wiki/facts/us/New York City School Choice Scholarships Foundation Program.md",
+        "wiki/facts/us/Washington, D.C. Opportunity Scholarship Program.md",
+        "wiki/persons/us/Paul E. Peterson.md"
       ],
       "title": "The education gap: Vouchers and urban schools"
     },
@@ -68069,7 +68104,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
+        "wiki/facts/us/New York City School Choice Scholarships Foundation Program.md"
       ],
       "title": "A modified general location model for noncompliance with missing data: Revisiting the New York City School Choice Scholarship Program using principal stratification"
     },
@@ -68516,6 +68552,15 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Policy Entrepreneur.md"
+      ],
+      "title": ""
+    },
+    "John Witte, 2001": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/Milwaukee Parental Choice Program.md",
+        "wiki/persons/us/Paul E. Peterson.md"
       ],
       "title": ""
     },
@@ -69462,6 +69507,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/political-economy-geopolitics/Beijing Consensus.md"
+      ],
+      "title": ""
+    },
+    "Joshua Cowen, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/Charlotte Children's Scholarship Fund Program.md"
       ],
       "title": ""
     },
@@ -76670,7 +76723,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
-        "wiki/concepts/educational-leadership-administration/School Vouchers.md"
+        "wiki/concepts/educational-leadership-administration/School Vouchers.md",
+        "wiki/facts/us/New York City School Choice Scholarships Foundation Program.md"
       ],
       "title": "Another look at the New York City school voucher experiment"
     },
@@ -93800,7 +93854,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
-        "wiki/concepts/educational-leadership-administration/School Vouchers.md"
+        "wiki/concepts/educational-leadership-administration/School Vouchers.md",
+        "wiki/facts/us/Louisiana Scholarship Program.md"
       ],
       "title": "The effects of the Louisiana Scholarship Program on student achievement after two years"
     },
@@ -116779,7 +116834,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
         "wiki/concepts/competency-and-assessment/Academic Achievement.md",
-        "wiki/concepts/educational-leadership-administration/School Vouchers.md"
+        "wiki/concepts/educational-leadership-administration/School Vouchers.md",
+        "wiki/facts/us/Milwaukee Parental Choice Program.md"
       ],
       "title": "Private school vouchers and student achievement: An evaluation of the Milwaukee parental choice program"
     },
@@ -123838,6 +123894,7 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
         "wiki/concepts/competency-and-assessment/Academic Achievement.md",
         "wiki/concepts/educational-leadership-administration/School Vouchers.md",
+        "wiki/concepts/research-methodology/Contextual Variability.md",
         "wiki/concepts/research-methodology/Heterogeneity.md",
         "wiki/concepts/sociology-of-education/School Choice.md"
       ],
@@ -146396,7 +146453,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
+        "wiki/persons/us/Betsy DeVos.md"
       ],
       "title": "How to make sense of the school choice debate"
     },
@@ -147024,7 +147082,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
         "wiki/concepts/educational-leadership-administration/School Vouchers.md",
-        "wiki/concepts/research-methodology/Selection Bias.md"
+        "wiki/concepts/research-methodology/Selection Bias.md",
+        "wiki/facts/us/Milwaukee Parental Choice Program.md"
       ],
       "title": "The market approach to education: An analysis of America’s first voucher program"
     },
@@ -147149,7 +147208,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch06.md",
+        "wiki/facts/us/Washington, D.C. Opportunity Scholarship Program.md"
       ],
       "title": "School vouchers and student outcomes: Experimental evidence from Washington, DC"
     },

@@ -10,9 +10,9 @@ type: person
 cssclasses:
   - person-page
 nationality: us
-born: ""
-died: ""
-lifespan: ""
+born: "1936"
+died: "1997"
+lifespan: "1936–1997"
 tags:
   - person/us
   - field/educational-psychology
