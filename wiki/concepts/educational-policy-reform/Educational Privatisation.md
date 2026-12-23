@@ -10,7 +10,7 @@ aliases:
 summary: "指将公共教育的供给、资金、管理及政策制定权向私营部门、市场机制或商业逻辑转移的结构性变革过程。在新自由主义全球化下，斯蒂芬·鲍尔与托雷斯等学者将其界定为国家重塑教育权力的阶级策略，通常分化为公立系统内部企业化改组的内生私有化与外部服务及立法议程承包的外生私有化。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 66
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -93,10 +93,12 @@ related_arguments:
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Steiner-Khamsi_2018_JCS]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-18
+updated: 2026-12-23
 ---
 
 ---
@@ -217,6 +219,7 @@ updated: 2026-12-18
 > >
 > > - **新自由主义与[[Public Choice Theory|公共选择学派]]（Chubb & Moe, 1990; Friedman, 1955）** 主张打破公立科层垄断，赋予家长自由选择权，通过优胜劣汰激励学校提升教学效能，满足多元教育需求。
 > > - **批判社会学与教育政治经济学派（Ball, 1993; [[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009]]; [[Argument_Snook_2009_NZJES|Snook et al., 2009]]）** 指责市场化将弱势家庭和学困生系统性挤压至边缘劣势学校，使教育[[Alienation|异化]]为优势阶层专属的再生产工具，从根本上动摇了社会流动与民主平等的基石。
+> > - **情境化效果与副作用并重视角（[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao, 2018, Ch. 7, p. 159]]）** 指出围绕特许学校、择校与公共教育私有化的实证证据高度混杂，支持有效与无效的证据同样充分；化解争论需放弃将择校与私有化视作适用于所有儿童与情境的万能灵药，同时承认其在特定条件下可能奏效，并依据正向效果与副作用双重证据支持政策与家长决策。
 >
 > > [!axis] 财政短缺实用纾困 vs 资本掠夺与公共教育主权丧失
 > > 争论在公共预算赤字下引入社会资本是否属于正当的财政自救手段。
@@ -226,7 +229,10 @@ updated: 2026-12-18
 
 ---
 
-> [!ref-table]- 表一：教育私有化跨国与区域实证全景
+> [!empirical-divider]
+
+> [!ref-table]- 教育私有化跨国与区域实证全景
+> <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 区域或个案 | 历史时期与政策背景 | 核心机制与制度设计 | 关键实证发现与数据 | 方法学与政策启示 |
 > |---|---|---|---|---|
@@ -238,7 +244,7 @@ updated: 2026-12-18
 
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 关联说明 |
+> | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Endogenous Privatisation]] | 概念 | 教育私有化的核心子形态，特指公立体系内部企业化管理与准市场机制运作。 |
 > | [[Exogenous Privatisation]] | 概念 | 教育私有化的核心子形态，特指公立服务供给、资产建设与立法议程的外部承包。 |
@@ -250,12 +256,12 @@ updated: 2026-12-18
 > | [[Carlos Alberto Torres]] | 人物 | [[Critical Pedagogy\|批判教育学]]者，系统论述受限国家教育私有化与阶级再生产。 |
 > | [[Liliana Esther Olmos]] | 人物 | 深入剖析[[Latin American Debt Crisis of 1982\|拉美债务危机]]与[[Structural Adjustment Programs\|结构调整方案]]下使用者自费及私有化机制。 |
 > | [[John O'Neill]] | 人物 | 详尽审计新西兰公立教育私有化演化、[[Dual-Entity Legal Structure\|双层法人架构]]与政策制定权私有化。 |
-> | [[World Bank]] | 机构事实 | 全球推行教育私有化、分权化与使用者收费的关键跨国金融推手。 |
-> | [[Chilean Educational Reform of 1981]] | 历史事件 | 全球最早运用国家法律强制推行全国教育券与私有化改革的典型样本。 |
+> | [[World Bank]] | 事实 | 全球推行教育私有化、分权化与使用者收费的关键跨国金融推手。 |
+> | [[Chilean Educational Reform of 1981]] | 事实 | 全球最早运用国家法律强制推行全国教育券与私有化改革的典型样本。 |
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009)]] — 将教育私有化定性为新自由主义国家的阶级策略，系统解剖拉美[[Conditioned State Theory|受限国家]]在[[Structural Adjustment Programs|结构调整方案]]下推行使用者自费与[[Educational Decentralization|教育分权]]的政治经济学逻辑。
 > - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 梳理 1989 年前至 2017 年后新西兰中小学私营化的四个时期，揭示长期市场改革与危机契机如何交织形成结构性依赖。
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 实证审计新西兰公立教育体系在内生与[[Exogenous Privatisation|外生私有化]]双轨下的演变历程，揭示特许学校背后的双层企业法人架构与政策制定权私有化。
@@ -264,4 +270,4 @@ updated: 2026-12-18
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 揭示北欧福利国家公立高中[[Education Export|教育出口]]中的内生与外生私有化机制，实证剖析市镇离岸公司与私营教育科技中介如何将公立教育资产转化为商业创收工具。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Sellar（2019）与 Hogan and Thompson（2021），剖析商业排名机构、国际招生中介、商超应试练习册与校外补习产业如何嵌入公立教育数据基础设施与日常问责（pp. 2, 6, 12）。
 > - [[Argument_Steiner-Khamsi_2018_JCS|Steiner-Khamsi and Dugonjić-Rodwin (2018)]] — 剖析政府资助私立[[International Baccalaureate|国际文凭]]与剑桥课程嵌入公立学校的两类[[Transnational Accreditation|跨国认证]]合作，揭示印尼试点计划因商业化与不平等被裁定违宪（pp. 595–605）。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] — 分析美国《不让一个孩子掉队法案》（NCLB）以问责不达标为由强制关闭公立学校并结合择校条款，如何直接助推[[Charter Schools|特许学校]]扩张、公立体系削弱与教育券议程（pp. 38–39）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Ch. 7]] — 分析美国 NCLB 问责关校与择校条款如何助推[[Charter Schools|特许学校]]扩张（pp. 38–39），并指出特许学校与私有化证据高度混杂，需摒弃万能灵药思维而并重效果与副作用证据（p. 159）。

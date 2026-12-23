@@ -7,7 +7,7 @@ aliases:
 summary: "知识的创造、建构与合法化过程。在宏观治理与地缘场域揭示资本偏向、跨国指标自指性、国家教育督导对单一范式知识的行政建构与清洗，以及大国脱钩对知识策源地地位的冲击；在微观教学场域指向学习者在协商共同体中依托证据协调自主生成新知并内化审议价值。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 193
+related_count: 194
 related_level: 19
 related_stars: "💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -221,10 +221,11 @@ related_arguments:
   - "[[Argument_Wu_2026_ICE]]"
   - "[[Argument_Ren_2026_EDR]]"
   - "[[Argument_Pang_2026_EDR]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
 confidence: high
 status: active
 created: 2026-05-10
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 ---
@@ -420,6 +421,9 @@ updated: 2026-12-21
 > [!claim] [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]]
 > **治理工作中的知识生产与行政同质化假说** 塞格霍姆等证实，国家[[School Inspection|教育督导]]机构在政策执行与质量审计中深度开展“知识生产工作”（knowledge production work）：在规程设计中，机构主动迎合政绩诉求定向挑选“成功学校”文献，将去情境化的学术结论编码为法定督导常模；在专题质量审计中，机构在学者尚未入场前预先编制单一范式知识综述以排除学术争鸣，且在外部学者于参考组激辩指出国家课程文本缺陷后，由传播秘书处在终审定稿时彻底清洗掉所有制度归因，将办学困境单向归咎于教师不自信。这种科层知识生产不仅承担工具性功能（logos），更承担为国家规制权威提供科学门面与政治合法性（ethos）的双重职能，暴露出循证外衣下[[State Simplification|国家简化]]对真实教育复杂性的体制性抹杀。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 648–654)]]
 
+> [!claim] Boaler, J.（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao, 2018, Ch. 7]]）
+> **联邦专家组对研究方法与合法知识形态的行政限定** 针对 2008 年美国国家数学咨询委员会（NMAP）报告，斯坦福大学教授乔·博勒（Jo Boaler）批评指出，当政府通过控制专家组构成来管制研究与知识生产、限定研究者可用的方法与可被接受的知识形态，乃至使整片研究领域遭到否定时，便对思想与探究自由造成了严重冲击。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Boaler, 2008, p. 592, cited in Zhao, 2018, Ch. 7, p. 150)]]
+
 ---
 
 > [!concept-proposition] 命题十三｜[[Organized Scientific Research|高校有组织科研]]嵌入国家战略体系时的规则错配诱发策略性知识生产与[[Original Innovation Capability|原始创新]]偏移
@@ -597,3 +601,4 @@ updated: 2026-12-21
 > - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 揭示高校有组织科研嵌入国家战略体系时的规则错配如何诱发指标化参与、悬浮式适应与防守型应对三类策略性知识生产（pp. 113–115）。
 > - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 阐述知识生产模式转型下高水平大学从知识传递者向创新生态建构者转变的逻辑，并提出以[[Open Science|开放科学]]机制破除知识生产空间壁垒。
 > - [[Argument_Pang_2026_EDR|庞加欣 (2026)]] — 从文明演进视角分析知识生产格局由传统欧美中心主导转向多节点并存，并区分数字平台型、重大项目型与分布式网络型三类新兴组织形态。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 援引博勒（Boaler, 2008）对美国国家数学咨询委员会的批评，揭示政府通过限定合法研究方法与知识形态来管制知识生产、否定整片研究领域的风险（p. 150）。
