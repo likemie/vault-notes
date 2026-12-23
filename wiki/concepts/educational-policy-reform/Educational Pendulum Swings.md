@@ -104,6 +104,8 @@ updated: 2026-12-23
 
 > [!claim] [[Yong Zhao|Zhao, Y.]]
 > **从医学摒弃蛇油汲取制度教训** 19 世纪与 20 世纪初盛行的万能灵药与蛇油之所以被现代医学彻底淘汰，在于医学界放弃了一药治百病的幻想，转而针对特定病症研发疗法、明确不同人群的有效边界，并在监管强制下同时研究与报告疗效和不良反应。教育领域的诸多长期战争（含[[Math Wars|数学战争]]、[[Reading Wars|阅读战争]]、儿童中心与课程中心之争、[[Charter Schools|特许学校]]与[[School Choice|择校]]之争、[[Class Size|班级规模]]与经费投入之争，以及[[Grade Retention|留级]]、分轨、增值教师评价与资优项目争议）底层牵涉关于教育目的的价值判断（Labaree, 1997; [[Argument_Biesta_2010_SPE|Biesta, 2010]]），单凭实证无法一劳永逸裁定；但摒弃将任何一方视作万能方案的执念，并同步揭示各方做法的潜在[[Side Effects|副作用]]，方能使决策者、家长与公众做出知情权衡，同时避免《[[Visible Learning|可见的学习]]》、[[Growth Mindset|成长型思维]]、[[Grit|坚毅]]与东亚教育模式沦为新一轮万能灵药。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 156–160)]]
+>
+> **以改进科学替代反复抛弃旧方案** 当政策、教学策略或教学项目的正负效应同时得到披露与传播时，理性决策者更可能在采纳前权衡利弊并提前应对潜在负面后果；一旦副作用显现，实践者不必立刻全盘抛弃现有方案转投新风潮，而能像[[Improvement Science|改进科学]]（Bryk, 2015）倡导的那样持续改良既有做法。缺乏副作用信息的早期狂热与后期失信已在 [[No Child Left Behind Act 2001|NCLB]] 的豁免潮（Hess, 2011; Zhao, 2016b）中重演，如今被贴上圣杯标签且迅速扩散的《可见的学习》亦面临类似风险。[[Argument_Zhao_2018_TeachersCollegePress_Ch08|(Zhao, 2018, Ch. 8, pp. 168–169)]]
 
 ---
 
@@ -138,4 +140,4 @@ updated: 2026-12-23
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 以数学战争与阅读战争为核心案例，界定教育换汤不换药的钟摆模式，剖析中间路线失灵原因及万能方案情结驱动钟摆反转的四重机制（pp. 143–160）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 剖析数学与阅读战争中万能方案驱动钟摆的四重机制，并论证同步披露副作用与[[Improvement Science|改进科学]]有助于遏制反复反转（pp. 143–160, 168–169）。

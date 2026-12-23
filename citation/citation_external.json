@@ -1216,8 +1216,6 @@
     "Anthony A. Jack, 2019": "Anthony A. Jack, 2019",
     "Anthony Biglan (1973)": "Anthony Biglan, 1973",
     "Anthony Biglan, 1973": "Anthony Biglan, 1973",
-    "Anthony Bryk (2015)": "Anthony Bryk, 2015",
-    "Anthony Bryk, 2015": "Anthony Bryk, 2015",
     "Anthony D. Smith (1995)": "Anthony D. Smith, 1995",
     "Anthony D. Smith, 1995": "Anthony D. Smith, 1995",
     "Anthony Giddens (1999)": "Anthony Giddens, 1999",
@@ -8755,10 +8753,8 @@
     "Dýnçer, 2015": "Dýnçer, 2015",
     "D’Angelo et al. (2014)": "D’Angelo et al., 2014",
     "D’Angelo et al., 2014": "D’Angelo et al., 2014",
-    "E. D. Hirsch (2010)": "E. D. Hirsch, 2010",
     "E. D. Hirsch Jr. (1988)": "E. D. Hirsch Jr., 1988",
     "E. D. Hirsch Jr., 1988": "E. D. Hirsch Jr., 1988",
-    "E. D. Hirsch, 2010": "E. D. Hirsch, 2010",
     "E. G. (1985)": "E. G., 1985",
     "E. G. (2000)": "E. G., 2000",
     "E. G., 1985": "E. G., 1985",
@@ -11045,6 +11041,7 @@
     "Gandin & Apple (2003)": "Gandin & Apple, 2003",
     "Gandin & Apple, 2003": "Gandin & Apple, 2003",
     "Gao (1923)": "Gao, 1923",
+    "Gao (2003)": "Gao, 2003",
     "Gao (2013)": "Gao, 2013",
     "Gao (2023)": "Gao, 2023",
     "Gao et al. (2017)": "Gao et al., 2017",
@@ -11052,6 +11049,7 @@
     "Gao et al., 2017": "Gao et al., 2017",
     "Gao et al., 2020": "Gao et al., 2020",
     "Gao, 1923": "Gao, 1923",
+    "Gao, 2003": "Gao, 2003",
     "Gao, 2013": "Gao, 2013",
     "Gao, 2023": "Gao, 2023",
     "Gapper (2021)": "Gapper, 2021",
@@ -33376,8 +33374,6 @@
     "Williams, 2016": "Williams, 2016",
     "Williamson (1989)": "Williamson, 1989",
     "Williamson (2017)": "Williamson, 2017",
-    "Williamson M. Evers (1998)": "Williamson M. Evers, 1998",
-    "Williamson M. Evers, 1998": "Williamson M. Evers, 1998",
     "Williamson et al. (2020)": "Williamson et al., 2020",
     "Williamson et al., 2020": "Williamson et al., 2020",
     "Williamson, 1989": "Williamson, 1989",
@@ -34452,7 +34448,6 @@
     "Zhao (2015b)": "Zhao, 2015b",
     "Zhao (2016a)": "Zhao, 2016a",
     "Zhao (2016b)": "Zhao, 2016b",
-    "Zhao (2016c)": "Zhao, 2016c",
     "Zhao 2014 (2016)": "Zhao 2014, 2016",
     "Zhao 2014, 2016": "Zhao 2014, 2016",
     "Zhao 2014, 2016b": "Zhao 2014, 2016",
@@ -34475,10 +34470,9 @@
     "Zhao, 2014": "Zhao, 2014",
     "Zhao, 2015a": "Zhao, 2015b",
     "Zhao, 2015b": "Zhao, 2015a",
-    "Zhao, 2016": "Zhao, 2016c",
-    "Zhao, 2016a": "Zhao, 2016b",
-    "Zhao, 2016b": "Zhao, 2016a",
-    "Zhao, 2016c": "Zhao, 2016c",
+    "Zhao, 2016": "Zhao, 2016b",
+    "Zhao, 2016a": "Zhao, 2016a",
+    "Zhao, 2016b": "Zhao, 2016b",
     "Zheng & Tok (2007)": "Zheng & Tok, 2007",
     "Zheng & Tok, 2007": "Zheng & Tok, 2007",
     "Zheng & Zhang (2012)": "Zheng & Zhang, 2012",
@@ -36670,7 +36664,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
       ],
-      "title": ""
+      "title": "Code of ethics: American Educational Research Association"
     },
     "AERA, 2015": {
       "aliases": [
@@ -45296,21 +45290,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/higher-education/Biglan's Disciplinary Classification Scheme.md"
-      ],
-      "title": ""
-    },
-    "Anthony Bryk, 2015": {
-      "aliases": [
-        "Anthony Bryk, 2015",
-        "Anthony Bryk (2015)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Anthony Bryk, 2015"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
       ],
       "title": ""
     },
@@ -70072,10 +70051,11 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Nelson_2017_EducRes.md",
+        "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md",
         "wiki/concepts/educational-policy-reform/Evidence-Informed Practice.md",
         "wiki/concepts/educational-policy-reform/Practice-Based Evidence.md"
       ],
-      "title": ""
+      "title": "Learning to improve: How America's schools can get better at getting better"
     },
     "Bryman, 1988": {
       "aliases": [
@@ -74649,7 +74629,7 @@
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2017_JEC.md",
         "wiki/concepts/educational-policy-reform/Campbell's Law.md"
       ],
-      "title": ""
+      "title": "Assessing the impact of planned social change"
     },
     "Campbell, 1978": {
       "aliases": [
@@ -101476,21 +101456,6 @@
       ],
       "title": ""
     },
-    "E. D. Hirsch, 2010": {
-      "aliases": [
-        "E. D. Hirsch, 2010",
-        "E. D. Hirsch (2010)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "E. D. Hirsch, 2010"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
-      ],
-      "title": ""
-    },
     "E. G., 1985": {
       "aliases": [
         "E. G., 1985",
@@ -107734,7 +107699,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
       ],
-      "title": ""
+      "title": "What's gone wrong in America's classrooms"
     },
     "Eversole, 2010": {
       "aliases": [
@@ -118488,6 +118453,21 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Zhou_2024_CE.md"
       ],
       "title": ""
+    },
+    "Gao, 2003": {
+      "aliases": [
+        "Gao, 2003",
+        "Gao (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gao, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
+      ],
+      "title": "Encountering American education"
     },
     "Gao, 2013": {
       "aliases": [
@@ -138856,6 +138836,7 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md",
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md",
         "wiki/concepts/educational-philosophy/Purposes of Schooling.md",
+        "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md",
         "wiki/facts/us/American Enterprise Institute.md"
       ],
       "title": "Our achievement-gap mania"
@@ -148314,6 +148295,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md",
         "wiki/concepts/comparative-education/Policy Borrowing.md",
         "wiki/concepts/comparative-education/Reference Society.md",
         "wiki/concepts/educational-policy-reform/Talent Diversity.md"
@@ -154854,7 +154836,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
       ],
       "title": "Learning from each other: Creativity in East Asian and American education"
     },
@@ -191351,7 +191334,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
       ],
-      "title": ""
+      "title": "Promoting safe and effective drugs for 100 years"
     },
     "Meadows, 2014": {
       "aliases": [
@@ -204669,9 +204652,11 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md",
+        "wiki/concepts/competency-and-assessment/Standardized Tests.md",
+        "wiki/concepts/educational-leadership-administration/Charter Schools.md"
       ],
-      "title": ""
+      "title": "Three signs that a proposed charter school is at risk of failing"
     },
     "Nida-Rümelin, 2011": {
       "aliases": [
@@ -206051,7 +206036,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
       ],
-      "title": ""
+      "title": "The promise and failure of progressive education"
     },
     "Norris, 2018": {
       "aliases": [
@@ -225539,7 +225524,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
       ],
-      "title": ""
+      "title": "Left back: A century of battles over school reform"
     },
     "Ravitch, 2010": {
       "aliases": [
@@ -281129,6 +281114,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md",
         "wiki/concepts/comparative-education/Policy Borrowing.md",
         "wiki/concepts/comparative-education/Reference Society.md"
       ],
@@ -281974,7 +281960,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
       ],
-      "title": ""
+      "title": "The man who tried to kill math in America"
     },
     "Whitty & Edwards, 1994": {
       "aliases": [
@@ -283651,21 +283637,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Close Analysis of Texts with Structure (CATS)  An Intervention to Teach Reading Comprehension to At-Risk Second Graders."
-    },
-    "Williamson M. Evers, 1998": {
-      "aliases": [
-        "Williamson M. Evers, 1998",
-        "Williamson M. Evers (1998)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Williamson M. Evers, 1998"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
-      ],
-      "title": ""
     },
     "Williamson et al., 2020": {
       "aliases": [
@@ -286410,7 +286381,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
       ],
-      "title": ""
+      "title": "Left out: The villainization of progressive education in the United States"
     },
     "Wragg, 1994": {
       "aliases": [
@@ -291590,21 +291561,6 @@
       ],
       "doi": "",
       "identity_keys": [
-        "Zhao, 2016b"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md"
-      ],
-      "title": ""
-    },
-    "Zhao, 2016b": {
-      "aliases": [
-        "Zhao, 2016b",
-        "Zhao (2016b)"
-      ],
-      "doi": "",
-      "identity_keys": [
         "Zhao, 2016a"
       ],
       "isbn": "",
@@ -291619,18 +291575,21 @@
       ],
       "title": "Counting what counts: Reframing education outcomes"
     },
-    "Zhao, 2016c": {
+    "Zhao, 2016b": {
       "aliases": [
-        "Zhao, 2016c",
-        "Zhao (2016c)"
+        "Zhao, 2016b",
+        "Zhao (2016b)"
       ],
       "doi": "",
       "identity_keys": [
-        "Zhao, 2016"
+        "Zhao, 2016",
+        "Zhao, 2016b"
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md",
+        "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md"
       ],
       "title": "From deficiency to strength: Shifting the mindset about education inequality"
     },

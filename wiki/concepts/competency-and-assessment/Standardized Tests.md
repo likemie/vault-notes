@@ -82,6 +82,7 @@ updated: 2026-12-23
 
 > [!warning|limits] 适用局限
 > - **狭隘评价标尺遮蔽非认知副作用** 当政策制定、教育研究与学校考核几乎完全以少数科目的标准化测验分数作为唯一衡量尺子时，个人品质、学习兴趣、[[Creativity|创造力]]、[[Critical Thinking|批判性思维]]、自我调节、动机、心理福祉与投入度等[[Noncognitive Skills|非认知结果]]便容易被排除在视野之外（Duckworth & Yeager, 2015; Partnership for 21st Century Skills, 2007; Wagner, 2008, 2012; Zhao, 2016a）；过度聚焦提分会使干预措施对学生品格与学习热情造成的[[Side Effects|副作用]]长期隐身。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 157–158)]]
+> - **错位标尺误判非应试导向学校** [[Thomas B. Fordham Institute|福特汉姆研究所]]（Nicotera & Stuit, 2017）在指导[[Charter Schools|特许学校]]审批时，承认儿童中心教学法本就无意帮学生在常规州测验上拿高分，却仍用这批测验分数判定其低效并列为失败风险，同时忽略了家长或许出于规避应试副作用而偏爱这类学校。[[Argument_Zhao_2018_TeachersCollegePress_Ch08|(Zhao, 2018, Ch. 8, pp. 162–165)]]
 
 ---
 
@@ -111,4 +112,4 @@ updated: 2026-12-23
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 对比中美数学教育技术干预中的测验类型构成，指出中国虽广泛采用市/区/校级统考（31/36），但普遍缺乏常模参照与测验等值。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 将过度依赖少数科目标准化测验分数界定为遮蔽教育副作用的四重结构盲区之一，指出狭隘考分标尺忽视了非认知发展与学习热情受损。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 将狭隘依赖少数科目标准化测验分数界定为副作用盲区之一，并以福特汉姆特许学校报告说明其对儿童中心课程的错位诊断（pp. 157–158, 162–165）。
