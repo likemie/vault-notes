@@ -68,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-06-13"
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -169,8 +169,8 @@ updated: 2026-12-21
 
 > [!critique] 批评索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch07|Hammermeister (2002, Ch. 7)]] — 指出[[Kierkegaard's Aesthetics|克尔凯郭尔美学]]将感性窄化为情欲，丢失了前唯心主义美学固有的[[Sensual Cognition|感性认知]]要素，亦未阐明艺术与伦理的和解之道，其假名人物沦为哲学范畴图解，论证精密程度逊于[[Immanuel Kant|康德]]与[[Friedrich Schiller|席勒]]（pp. 129–135）。
->
-> > [!warning] 未解问题与边界
+
+> [!warning] 未解问题与边界
 > 在教育研究实操中，若将克尔凯郭尔的“主观性能力”极端化为对一切经验规律的拒斥，可能导致研究滑入无法横向比较与政策对话的微观独语困境（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al., 2011, p. 115]]）；在美学内部，如何既警惕唯美主义对伦理责任的逃避，又为艺术与伦理之和解保留空间，在其思想中始终悬而未决（[[Argument_Hammermeister_2002_Cambridge_Ch07|Hammermeister, 2002, p. 135]]）。
 
 ---

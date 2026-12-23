@@ -68,7 +68,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-17
+updated: 2026-12-24
 ---
 
 ---
@@ -148,7 +148,7 @@ updated: 2026-12-17
 > **个案孤立与审美排除** 卢卡奇虽然承认自然界存在美，但以艺术必须通过[[Typicality|典型性]]呈现社会总体为由，将自然美逐出美学领域。
 
 > [!claim] Hammermeister, K. & Lukács, G.
-> **自然美与孤立个别的局限** 卢卡奇在《审美的特性》中主张，自然美与色情愉悦相似（只是不伴随欲望），停留在孤立个别层面，无法上升到呈现社会总体与历史新陈代谢的典型高度，因而必须被彻底排除在审美现象之外。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 166–167)]]
+> **自然美与孤立个别的局限** 卢卡奇在《审美特性》中主张，自然美与情欲感受相似（只是不伴随欲望），停留在孤立个别层面，无法上升到呈现社会总体与历史物质变换的典型高度，因而必须被彻底排除在审美现象之外。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 166–167)]]
 
 ---
 
@@ -177,7 +177,7 @@ updated: 2026-12-17
 > - **1818–1835 — 黑格尔确立艺术美优位与自然美边缘化** 黑格尔在美学体系中界定美为精神之美的艺术，将自然美降为缺乏意识与真实性的次级映照，仅保留“对概念的微弱预示”。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 92–93)]]
 > - **1819 — 叔本华的同源纯化与偶然杂质过滤** 叔本华认为自然美与艺术美同能通达理念，艺术美在于滤除了自然美中的偶然杂质。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, p. 122)]]
 > - **1888 — 尼采以人为中心的美感与自然美排除** 尼采在《偶像的黄昏》断言“没有什么是美的，只有人是美的”，把美感归结为人类权力感与生命冲动的投射，排除了自然他者。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 149)]]
-> - **1963 — 卢卡奇以缺乏社会典型性彻底逐出审美** 卢卡奇在《审美的特性》中以自然美停留在孤立个别、无法呈现社会总体为由将其排除出审美领域。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 166–167)]]
+> - **1963 — 卢卡奇以缺乏社会典型性彻底逐出审美** 卢卡奇在《审美特性》中以自然美停留在孤立个别、无法呈现社会总体为由将其排除出审美领域。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 166–167)]]
 > - **1970 — 阿多诺重新确立自然美的独立地位与非同一性痕迹** 阿多诺在《美学理论》中重回自然美，将其确立为抗衡资本主义技术理性的避难所与普遍同一性魔咒下客体内部的非同一性痕迹。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 206)]]
 
 ---

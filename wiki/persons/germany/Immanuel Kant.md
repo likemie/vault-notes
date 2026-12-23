@@ -89,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -165,12 +165,12 @@ updated: 2026-12-21
 
 > [!influence-path] 影响路径
 > - **认识论与学习科学路径** 康德的哥白尼式革命击碎了心灵被动接受印记的白板说，提出心智主动加工经验的架构，构成了现代[[Cognitive Constructivism|认知建构主义]]与概念认知科学的思想先声。[[Argument_Li_2012_Cambridge|Li (2012, pp. 25–26, 30)]]
-> - **哲学美学范式确立路径** 在《判断力批判》中确立美学作为独立学科的首个强范式，提出[[Judgment of Taste|鉴赏判断]]、[[Disinterested Pleasure|无功利愉悦]]与[[Aesthetic Idea|审美理念]]，成为[[Georg Wilhelm Friedrich Hegel|黑格尔]]、[[Martin Heidegger|海德格尔]]、[[Hans-Georg Gadamer|伽达默尔]]与[[Adorno's Aesthetics|阿多诺美学]]的共同理论起点。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. ix–x, 17–20)]]；[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 21–24, 39–41)]]
+> - **哲学美学范式确立路径** 在《判断力批判》中确立美学作为独立学科的首个强范式，提出[[Judgment of Taste|鉴赏判断]]、[[Disinterested Pleasure|无功利愉悦]]与[[Aesthetic Idea|审美理念]]，成为[[Georg Wilhelm Friedrich Hegel|黑格尔]]、[[Martin Heidegger|海德格尔]]、[[Hans-Georg Gadamer|伽达默尔]]与[[Adorno's Aesthetics|阿多诺美学]]的共同理论起点；20 世纪[[Ernst Cassirer|卡西尔]]以符号哲学复兴康德艺术自律范式，[[Georg Lukács|卢卡奇]]则以人类利害关切与客观引导布局直接拒斥其无利害预设与无限阐释空间。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. ix–x, 17–20)]]；[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 21–24, 39–41)]]；[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–158, 166, 168–169)]]
 > - **国际关系英国学派与革命主义传统** 马丁·怀特将康德确立为革命主义传统的始祖，确立普遍人类共同体与永久和平蓝图。[[Argument_Klerides_2023_CE|Klerides (2023, p. 418)]]
 > - **比较教育学启蒙纽带** 其启蒙自主性与永久和平论断启发了学科始祖朱利安，推动比较教育学走向和平治理范式。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 20, 22–24)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2 章]]析康德确立先验美学强范式与[[Aesthetic Truth|艺术真理]][[Epoché|悬置]]；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析[[Friedrich Nietzsche|尼采]]抨击无利害却在应用生理学中延续康德主体反应进路，以及新康德主义对“恐怖美学”的科学规范回应（pp. 146–147, 149–150）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2 章]]析康德美学范式；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采对无利害的抨击与回应；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析卡西尔新康德主义复兴与卢卡奇拒斥。
 > - [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009)]] — 考证康德启蒙哲学如何直接催生朱利安比较教育的永久和平蓝图。
 
 ---

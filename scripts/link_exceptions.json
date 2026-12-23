@@ -4688,5 +4688,15 @@
       "sentence": "*\"Treating side effects in education the same way as in medicine can help resolve artificially divisive issues in education and advance the field.\" ...",
       "target": "wiki/concepts/sociology-of-education/Champ.md"
     }
+  ],
+  "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch08.md": [
+    {
+      "sentence": "**外部理论特权悖论** 卢卡奇将艺术形式界定为引导欣赏的客观结构布局，主张面对作品只有唯一恰当的回应，由此放弃了康德审美意象的无限阐释空间（pp.",
+      "target": "wiki/concepts/educational-philosophy/Kunstformen.md"
+    },
+    {
+      "sentence": "**划定艺术与科学的边界** 与卢卡奇针锋相对，马尔库塞坚持艺术永远无法揭示一个社会的基本社会经济结构与运行动力，唯有科学分析才能胜任此事；艺术的独特潜能在于改变那些能够改变世界之人的意识与冲动。",
+      "target": "wiki/concepts/economics/Social Economy.md"
+    }
   ]
 }

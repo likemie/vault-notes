@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: hungary
 person_region: "hungary"
-person_related_count: 44
+person_related_count: 43
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -50,7 +50,6 @@ related_instruments: []
 related_persons:
   - "[[Karl Marx]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Marcel Mauss]]"
   - "[[Friedrich Schiller]]"
   - "[[Johann Wolfgang von Goethe]]"
   - "[[Immanuel Kant]]"
@@ -76,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -98,9 +97,9 @@ updated: 2026-12-21
 > - **1908–1914** 就读于[[University of Berlin|柏林大学]]与海德堡大学，师从齐美尔与韦伯研习社会学与哲学，出版早期美学论著《心灵与形式》（1911）。
 > - **1916–1920** 写就《小说理论》，完成黑格尔主义转向；1918 年加入匈牙利共产党并出任苏维埃政权教育人民委员。
 > - **1923** 出版《历史与[[Class Consciousness|阶级意识]]》，确立西方马克思主义哲学路径。
-> - **1930–1945** 流亡苏联并在[[Marcel Mauss|莫斯]]科马克思恩格斯研究院工作，投身现实主义文艺论辩；1935 年撰写《论[[Friedrich Schiller|席勒]]的美学》，批判唯心主义先验范畴。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 222 n.5)]]
+> - **1930–1945** 流亡苏联并在莫斯科马克思恩格斯研究院工作，投身现实主义文艺论辩；1935 年撰写《论[[Friedrich Schiller|席勒]]的美学》，批判唯心主义先验范畴。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 222 n.5)]]
 > - **1945–1956** 返回匈牙利布达佩斯大学执教，出版《[[Johann Wolfgang von Goethe|歌德]]及其时代》（1947）与《理性的毁灭》（1954）。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 224 n.23)]]
-> - **1963** 出版晚期两卷本体系美学巨著《审美的特性》。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 160)]]
+> - **1963** 出版晚期两卷本体系美学巨著《审美特性》。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 160)]]
 > - **1971** 逝世于布达佩斯。
 
 ---
@@ -110,24 +109,24 @@ updated: 2026-12-21
 >   - **代表著作** 《现代戏剧发展史》（1908）、《心灵与形式》（1911）、《审美文化》（1912）。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160–161)]]
 >   - **阶段转向** 1916 年后逐渐褪去生命哲学色彩并从康德转向黑格尔，直至 1918 年投身共产主义运动。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160, 162)]]
 > - **1916–1920 — 黑格尔主义过渡阶段** 以《小说理论》（1920）为标志，黑格尔此后始终作为其美学思考的恒常参照；该书还将早期浪漫派的[[Romantic Irony|浪漫反讽]]概括为“无神时代的否定神秘主义”与库萨的尼古拉意义上的“有学识的无知”（*docta ignorantia*），指出浪漫反讽所指向的[[The Absolute|绝对者]]在一切启示中始终隐匿自身，成为在场却又“不存在的上帝”。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 83–84)]]
-> - **1930s–1963 — 马克思主义现实主义与体系美学阶段** 透过 19 世纪文学现实主义发展马克思主义美学，在批判德国唯心主义美学先验局限的同时，最终在《审美的特性》（1963）中以历史唯物论与现实主义摹仿论集大成。
->   - **代表著作** 《论席勒的美学》（1935）、《歌德及其时代》（1947）、《论作为美学范畴的典型性》（1957）及《审美的特性》（1963）。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 222 n.5, 224 n.23)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 160)]]
+> - **1930s–1963 — 马克思主义现实主义与体系美学阶段** 透过 19 世纪文学现实主义发展马克思主义美学，在批判德国唯心主义美学先验局限的同时，最终在《审美特性》（1963）中以历史唯物论与现实主义摹仿论集大成。
+>   - **代表著作** 《论席勒的美学》（1935）、《歌德及其时代》（1947）、《论作为美学范畴的特殊性》（1957）及《审美特性》（1963）。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 222 n.5, 224 n.23)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 160)]]
 
 ---
 
 > [!person-thesis] 主张一｜现实主义艺术通过典型性反映客观历史真实，高于平庸现实的简单复制
 > 卢卡奇反驳黑格尔将摹仿排除在美学之外的做法，同时坚决反对自然主义对经验表象的机械抄录；他主张艺术摹仿必须依托典型性范畴，将个别与普遍、本质与现象有机统一，以生动的感性形式显现历史发展的客观规律与时代阶级矛盾。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 96, 106)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 163–164)]]
 >
-> > [!thesis-quote] 《审美的特性》（1963）
+> > [!thesis-quote] 《审美特性》（1963）
 > > 艺术摹仿通过典型性将社会生活本质转化为感性显现，从而在个别现象中揭示历史发展进程中的本质冲突。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 163–164)]]
 > >
 > > *Artistic mimesis grasps the essential dialectic of historical movement through typicality.*
 
 > [!person-thesis] 主张二｜艺术通过理性卡塔西斯打破异化日常，促成完整的人向人的完整之转化
-> 资本主义劳动分工把人肢解为片面异化的构件；伟大艺术闯入接受者的心灵，借助理性震撼与伦理转化，促使主体打破日常[[Pragmatic Paradigm|实用主义]]的狭隘视界，在审美体验中唤醒生命潜能，实现由孤立个体向社会历史普遍主体的转化。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 164–166)]]
+> 资本主义劳动分工把人肢解为片面异化的构件；伟大艺术闯入欣赏者的心灵，借助理性震动与伦理转变，促使主体打破日常[[Pragmatic Paradigm|实用主义]]的狭隘视界，在审美体验中唤醒生命潜能，实现由孤立个体向社会历史普遍主体的转化。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 164–166)]]
 >
-> > [!thesis-quote] 《审美的特性》（1963）
-> > 艺术作品闯入接受者的心灵生活，征服他看待世界的寻常方式；完整的人向人的完整这一转化，引发了其心灵在事实与形式、现实与潜能上的拓宽与丰富。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 165)]]
+> > [!thesis-quote] 《审美特性》（1963）
+> > 艺术作品径直闯入欣赏者的心灵生活，征服他素来看待世界的惯常方式；从“完整的人”向“人的完整”的转化，使他的心灵在事实与形式上、在现实与潜能上皆得以拓宽与充实。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 165)]]
 > >
 > > *The artwork breaks into the life of the soul of the recipient, subjugating his ordinary way of looking at the world; the transformation of complete man into whole man broadens and enriches his psyche.*
 
@@ -146,7 +145,7 @@ updated: 2026-12-21
 > - **现实主义文艺理论路径** 系统阐发的现实主义摹仿范畴与反颓废理论，成为 20 世纪马克思主义美学最具影响力的经典体系之一。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论《小说理论》评浪漫反讽；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论黑格尔摹仿分歧；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析其批评[[Friedrich Nietzsche|尼采]]晚期自我审美化抹除艺术社会维度并重拾席勒式社会历史美学（pp. 149–150）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4]]、[[Argument_Hammermeister_2002_Cambridge_Ch05|5 章]]析浪漫反讽与黑格尔摹仿分歧；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析反击尼采审美化；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]专章剖析《审美特性》体系与理论特权悖论。
 
 ---
 
@@ -188,4 +187,4 @@ updated: 2026-12-21
 > | [[Romantic Irony\|浪漫反讽]] | 概念 | 在《小说理论》中将其界定为“无神时代的否定神秘主义”与“有学识的无知”。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 83–84)]] |
 > | [[Hegel's Aesthetics\|黑格尔美学]] | 理论 | 与黑格尔在摹仿问题上针锋相对，但在艺术超越日常现实上共识相通。 |
 > | [[Schopenhauer's Aesthetics\|叔本华美学]] | 理论 | 在《理性的毁灭》中批判其非理性主义与避世转向。 |
-> | [[Lukács's Aesthetics\|卢卡奇美学]] | 理论 | 涵盖其从早期浪漫反资本主义到 1963 年《审美的特性》的完整体系。 |
+> | [[Lukács's Aesthetics\|卢卡奇美学]] | 理论 | 涵盖其从早期浪漫反资本主义到 1963 年《审美特性》的完整体系。 |
