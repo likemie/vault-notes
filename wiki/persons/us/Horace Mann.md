@@ -68,7 +68,7 @@ related_facts:
 confidence: high
 status: completed
 created: '2026-09-06'
-updated: 2026-12-14
+updated: 2026-12-24
 ---
 
 > [!person-profile] 人物档案
@@ -154,6 +154,7 @@ updated: 2026-12-14
 > - **比较教育合法化论证[[Paradigm|范式]]** 示范了在分权民主政体中将域外事实转译为公共说服[[Discourse|话语]]的路径，开创“比较借鉴作为政治合法化依据”的传统（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, pp. 33–34]]）。
 > - **[[Normal School|师范教育]]专业化** 推动列克星敦[[Normal School|师范学校]]建立，确立美国教师职业专业化标准；同时与哈里斯等行政官员一道通过海外考察促成初等教育与师资培训制度的跨国创设（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 331]]）。
 > - **人道主义教学法普及** 倡导[[Johann Heinrich Pestalozzi|裴斯泰洛齐]]直观教学法并抗击波士顿校长保守联盟，推动体罚逐步退出美国公立学校（Downs, 1974, pp. 88–92）。
+> - **阅读教学传统发端** 坚决反对自然拼读，担忧其妨碍儿童理解文意，开启美国阅读教学中强调意义理解与整体认词的看词认读法（look-say）及[[Whole Language|全语言]]传统，成为后世百年[[Reading Wars|阅读战争]]的早年推手[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, p. 146)]]。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a)]] — 确立曼在比较教育“第一重论述代际（启蒙准科学与行政改良代际）”中的美洲代表坐标，揭示其“[[Scholiocentric Approach|以校为中心]]”考察如何充当游说州立法机关与争取公共财政的政治合法化依据（pp. 140–141）。
@@ -212,5 +213,7 @@ updated: 2026-12-14
 > | [[Auslandspadagogik\|外国教育学]] | 概念 | 1844 年《[[Seventh Annual Report of the Massachusetts Board of Education\|第七次年度报告]]》构成 19 世纪美洲外国教育学叙事的代表文献。 |
 > | [[Unit of Analysis\|分析单位]] | 概念 | 代表第一代“以校为中心”（Scholiocentric）孤立办学考察单位，成为向[[Michael Sadler\|萨德勒]]民族国家整体体系转变的前阶。 |
 > | [[Protean Episteme\|普罗透斯式认识体系]] | 概念 | 借用外国经验服务本土共和建制的实践，体现了比较教育[[Knowledge Production\|知识生产]]因应时代政治需求而变化的特征。 |
+> | [[Whole Language\|全语言]] | 概念 | 坚决反对自然拼读、强调阅读意义理解，被视为美国全语言阵营与看词认读法传统的早年推手（[[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Zhao, 2018, p. 146]]）。 |
+> | [[Reading Wars\|阅读战争]] | 概念 | 其反拼读立场构成了美国百年阅读教学论战中意义导向一极的历史起点（[[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Zhao, 2018, p. 146]]）。 |
 > | [[Victor Cousin\|维克多·库森]] | 人物 | 吸纳其普鲁士报告中的师范建制与国家督导经验，作为自身赴欧考察与改革的先导。 |
 > | [[Val D. Rust\|瓦尔·D·拉斯特]] | 人物 | 阐述曼在跨文化影响与制度借用学术谱系中的先驱地位（[[Argument_Rust_2009_Reflections\|Rust et al., 2009, p. 126]]）。 |

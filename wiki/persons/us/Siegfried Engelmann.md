@@ -42,7 +42,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-24
 ---
 
 ---
@@ -69,7 +69,7 @@ updated: 2026-12-19
 ---
 
 > [!person-thesis] 主张一｜直接教学在跟进计划中全面领先并证明补偿教育可以实现稳定可复制的高成效
-> 恩格尔曼坚信脚本化直接教学对所有类型的弱势与不同背景学生、全部学科领域均高度有效，既能提升基础技能与[[Higher-Order Thinking Skills|高阶认知技能]]，也能通过学业成功增强儿童自信心，且不会将儿童变成机器人。他依据自身对跟进计划数据的解读，宣称此前一切补偿教育项目均属幻影或测量伪象，唯有 DI 首次证明在多类处境不利群体与不同学校情境中均能产出长期、稳定且可复制的积极结果。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007, pp. 228–229; 引自 Zhao, 2018, pp. 62–63)]]
+> 恩格尔曼坚信脚本化直接教学对所有类型的弱势与不同背景学生、全部学科领域均高度有效，既能提升基础技能与[[Higher-Order Thinking Skills|高阶认知技能]]，也能通过学业成功增强儿童自信心，且不会将儿童变成机器人。他依据自身对跟进计划数据的解读，宣称此前一切补偿教育项目均属幻影或测量伪象，唯有 DI 首次证明在多类处境不利群体与不同学校情境中均能产出长期、稳定且可复制的积极结果。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007, pp. 228–229; 引自 Zhao, 2018, pp. 62–63)]] [[National Institute for Direct Instruction|国家直接教学研究所]]（National Institute for Direct Instruction，NIFDI）延续了这一普适有效宣称，称恩格尔曼与贝克尔已证实只要按规范落实直接教学即可同时提升[[Academic Achievement|学业成绩]]与特定情感表现，且其四大设计保证学生比使用任何其他方案都学得更快、更高效；该表述亦将高[[Implementation Fidelity|实施保真度]]设为前提，使教师任何偏离均被归因于破坏疗效。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, pp. 151, 154)]]
 >
 > > [!thesis-quote] 恩格尔曼 2007 年著作（pp. 228–229）
 > > 在补偿教育史上，直接教学首次证明，在不同情境下针对各类高危儿童实现长期、稳定、可复制且高度积极的结果是可能的……此前的一切教学项目都是“幻影”，其所谓成效只是“偶然事件、测量伪象或骗局的产物”。[[Argument_Zhao_2018_TeachersCollegePress_Ch03|(Engelmann, 2007, p. 229; 引自 Zhao, 2018, p. 63)]]
@@ -93,6 +93,7 @@ updated: 2026-12-19
 
 > [!critique] 批评索引
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 批评恩格尔曼及其支持者混淆有效性与效应，在反驳 DI 抑制创造力与情感发展等质疑时过度依赖先验推理，忽视了直接教学在好奇心、创造力、长期行为适应与知识迁移方面的潜在[[Side Effects|副作用]]（pp. 66–79）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 将国家直接教学研究所援引恩格尔曼与贝克尔“按规范落实即可全面提效”的宣称视作市场端万能方案话语与高[[Implementation Fidelity|实施保真度]]免责机制的典型案例（pp. 151, 154）。
 
 ---
 
@@ -101,6 +102,8 @@ updated: 2026-12-19
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Direct Instruction]] | 概念 | 共同发明高度脚本化的直接教学（DI / DISTAR）课程体系并主导其长期实证倡导。 |
+> | [[Implementation Fidelity]] | 概念 | 国家直接教学研究所将其“按规范落实”作为直接教学见效前提，构成高保真度封堵课堂变通的典型话语（[[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Zhao, 2018, p. 154]]）。 |
 > | [[Side Effects]] | 概念 | 其对 DI 全领域有效且无害的绝对化主张，成为[[Yong Zhao\|赵勇]]剖析课堂教学副作用与区分有效性和效应的核心对照案例。 |
 > | [[Follow-Through Study]] | 项目 | 率领 DISTAR 参与该联邦大规模教学模型实验，并围绕官方评估结论与联邦推广政策发起长期论战。 |
+> | [[National Institute for Direct Instruction]] | 组织 | 直接教学推广机构，以恩格尔曼与贝克尔的研发成果为依据宣称该方案对全体学生更快更高效（[[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Zhao, 2018, pp. 151, 154]]）。 |
 > | [[Ford Foundation]] | 组织 | 因资助豪斯等人（House et al., 1978）重审跟进计划评估结果，被恩格尔曼公开指责为压制 DI 的共谋者。 |
