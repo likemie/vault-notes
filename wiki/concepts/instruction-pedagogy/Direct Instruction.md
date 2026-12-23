@@ -257,6 +257,9 @@ updated: 2026-12-23
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]]
 > **[[Locus of Control|控制点]]交互与人群层面的负向分化** 赵勇援引数学课堂对照实验（Janicki & Peterson, 1981）指出，直接教学的成效受学习者[[Locus of Control|控制点]]倾向调节：高度结构化的直接教学契合外控型学生的心理预期，却会让习惯自主的内控型学生因缺乏自主空间而受挫受损，将直接教学的副作用分析从多维结果权衡延伸至学习者个体间的赢—输分化。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, p. 130)]]
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]]
+> **万能方案话语与高保真要求封堵教师课堂平衡空间** 商业与专业方案推广机构常将直接教学包装为普适灵药。[[National Institute for Direct Instruction|国家直接教学研究所]]（National Institute for Direct Instruction，NIFDI）宣称其创始研究已证明只要按规范落实直接教学，既能提高学业成绩也能改善特定情感表现，且比市面上任何其他方案都更高效（National Institute for Direct Instruction, 2017）。此类以高[[Implementation Fidelity|实施保真度]]为前提的推广机制，将任何无效或负面反证归咎于一线教师执行不到位，实际上封堵了教师在课堂中因材施教、灵活平衡不同教学取向的空间。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 151–152, 154)]]
+
 > [!claim] [[Ewald Terhart|Terhart, E.]]
 > **[[Didaktik\|欧陆教学论]]视角对直接教学泛化倾向的批判** 批评英美[[Positivism\|实证主义]]将教学简化为单一的直接教学技术主义。教学不仅是行为技能的快速复制，更是学习者在文化与意义世界中的自主建构；若将直接教学视作万能良药，将抹杀课堂探究的复杂性与学生主体性。[[Argument_Terhart_2011_JCS\|(Terhart, 2011, pp. 433–435)]]
 
@@ -297,7 +300,7 @@ updated: 2026-12-23
 > |---|---|---|---|
 > | **认知负荷与技能精熟** | 小步子示范与指导练习优化认知负荷，在师资训练中潜能开发较充分，需配套深层脚手架且基础知识与程序技能效应量显著（$d \approx 0.59$） | 基础教育入门、数学计算、语法规则、技能补救 | Rosenshine (1986); [[John Sweller\|Sweller (2006)]]; [[John Hattie\|Hattie (2009)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]]; [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]] |
 > | **高阶思维工具箱定位** | 显性直接传授思维准则是高阶思维形成的重要基石，但须与情境探究融合成混合模式 | 批判性思维课程、创造力培训、跨学科综合探究 | [[Argument_Abrami_2015_RER\|Abrami et al. (2015)]]; [[Argument_Park_2026_TSC\|Park et al. (2026)]] |
-> | **教育副作用与生态代价** | 长期依赖高控制直接教学可能压制学生的创造性探索、好奇心与自我调节能力，在东亚应试课堂中借迅速终结讨论软杀新想法，并因控制点交互损害内控型学生 | 教学政策评估、全人发展、东亚课堂互动与长周期教育追踪 | [[Argument_Zhao_2017_JEC\|Zhao (2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao (2018, Ch. 3)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Ch. 4]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Ch. 6]]; [[Argument_Terhart_2011_JCS\|Terhart (2011)]] |
+> | **教育副作用与生态代价** | 长期依赖高控制直接教学可能压制创造性探索、好奇心与自我调节能力，在东亚应试课堂软杀新想法、因控制点交互损害内控学生，并借高保真万能话语封堵教师课堂平衡空间 | 教学政策评估、全人发展、东亚课堂互动与商业方案推广治理 | [[Argument_Zhao_2017_JEC\|Zhao (2017)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao (2018, Ch. 3)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Ch. 4]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Ch. 6]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Ch. 7]]; [[Argument_Terhart_2011_JCS\|Terhart (2011)]] |
 > | **时序协同与长效保持** | 单一直接教学长效迁移受限，与探究实践前后衔接（如生产性失败与即时支架）方能实现深层概念内化 | 科学概念转变、延迟学业保持与跨情境迁移 | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]; [[Deanna Kuhn\|Dean & Kuhn (2007)]] |
 > | **宏观不可通约与权重扭曲** | 直接教学作为全学年宏观方案与瞬时实验不可通约（德甲联赛隐喻），且在宏观综合中因伪造标准误权重缩水 53.5% | 宏观[[Research Synthesis\|证据综合]]、干预时长比较、教学法组合决策 | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]] |
 
@@ -406,18 +409,20 @@ updated: 2026-12-23
 > | [[Critical Thinking]] | 概念 | 显性直接指导与学科探究相结合的混合模式最能促进批判性思维。 |
 > | [[Three Basic Forms of Instruction]] | 概念 | 迈耶将直接教学与合作学习、个别化教学并列为须保持三分均等格局的教学三大支柱。 |
 > | [[Unproductive Success]] | 概念 | 刻画直接教学在短期[[Task Structure\|良构任务]]中高效提分、却伴随深层理解不足与延迟迁移衰减的典型课堂后果。 |
+> | [[Implementation Fidelity]] | 概念 | 商业直接教学方案借高保真要求将负面反证归咎于教师执行不到位，封堵课堂灵活平衡空间（[[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Zhao, 2018, Ch. 7, p. 154]]）。 |
 > | [[Cognitive Load Theory]] | 理论 | 为直接教学提供认知科学机理解释，强调降低初学者工作记忆负荷。 |
 > | [[John Hattie]] | 人物 | 在可见学习综合中确立直接教学的高效应量（$d = 0.59$）与激活者地位。 |
 > | [[Siegfried Engelmann]] | 人物 | 脚本化直接教学（DI / DISTAR）共同发明者，长期以跟进计划数据倡导直接教学的普遍有效性（[[Argument_Zhao_2018_TeachersCollegePress_Ch03\|Zhao, 2018, pp. 62–67]]）。 |
 > | [[Ewald Terhart]] | 人物 | 评析可见学习中直接教学（$d = 0.59$）与促进者低效模式差异的德国学者。 |
 > | [[Hilbert Meyer]] | 人物 | 反对借直接教学复辟传统满堂灌，主张在三种基本形式均等格局中配套六项深层脚手架（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
+> | [[National Institute for Direct Instruction]] | 事实 | 推广脚本化直接教学并宣称普适高效与高保真要求的代表机构（[[Argument_Zhao_2018_TeachersCollegePress_Ch07\|Zhao, 2018, Ch. 7, pp. 151–152, 154]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] — 评估独立直接教学与[[Infusion Approach|学科融入模式]]在[[Critical Thinking|批判性思维]]培养中的相对效应，揭示显性混合模式的最优性。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 从教育副作用视角深度反思直接教学与 Hattie [[Effect Size|效应量]]崇拜背后的生态代价。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]] — 借跟进计划、东亚课堂、可见学习与控制点交互研究，剖析直接教学压制创造力、消解兴趣及损害内控学生的副作用（pp. 59–79, 102–103, 118–121, 130）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Ch. 7]] — 剖析直接教学压制创造力与兴趣、损害内控学生及借高保真话语封堵教师平衡空间的副作用（pp. 59–79, 102–103, 118–121, 130, 151–154）。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 对比英美[[Positivism|实证主义]]直接教学论与欧陆经典教学论（[[Didaktik]]）的[[Paradigm|范式]]差异。
 > - [[Argument_Park_2026_TSC|Park et al. (2026)]] — 多水平[[Meta-analysis|元分析]]证实显性直接教学在[[Creativity Training|创造力干预]]中的关键效能。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 比较[[Australian Curriculum|澳大利亚课程]]体系中显性教学与隐性期望对批判性思维的差异化影响。

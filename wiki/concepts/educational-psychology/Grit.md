@@ -49,9 +49,9 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
 confidence: high
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 ---
@@ -123,7 +123,7 @@ updated: 2026-12-19
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **成就预测命题** | 坚毅超越传统智商，强力预测严苛长期淘汰中的胜出概率 | 军校选拔、精英竞技、学术生涯早期适应 | Duckworth et al. (2007) |
+> | **成就预测命题** | 坚毅超越传统智商预测严苛长期淘汰胜出概率，并与学业成就呈单向偏利共生 | 军校选拔、精英竞技、学业成就交互与学术生涯适应 | Duckworth et al. (2007); [[Argument_Zhao_2018_TeachersCollegePress_Ch05\|Zhao (2018, Ch. 5)]] |
 > | **内生偏误命题** | 不可测坚毅特质引发遗漏变量混淆，需外生因果识别阻断偏误 | 科研资助评估、科技政策规划、学术评价计量 | [[Argument_Wang_Barabasi_2021_Cambridge_Unit11\|Wang & Barabási (2021)]] |
 
 ---
@@ -141,8 +141,10 @@ updated: 2026-12-19
 > > - **坚毅倡导者（Duckworth et al.）** 坚称坚毅强调的是数年乃至数十年的极端目标韧性，具有传统人格测验无法涵盖的长周期行为预测力。
 > > - **批判元分析学者（Credé et al., 2017）** 实证表明坚毅总分对学业成绩的加权平均相关仅为 $\rho = 0.18$，其有效成分几乎完全由“努力坚持性”贡献，且与尽责性高度重叠，质疑其作为全新构念的合法性。
 
-> [!warning] 适用局限
-> 坚毅量表主要依赖个体自我报告（Self-report），在面临高利害选拔或考核时极易受社会期许偏差（Social Desirability Bias）与假装行为污染；且盲目强调个人坚毅容易陷入“受害者归因”陷阱，掩盖教育资源分配不公与制度性障碍等结构性矛盾。
+> [!warning|limits] 适用局限
+> 坚毅量表主要依赖个体自我报告（Self-report），在面临高利害选拔或考核时极易受社会期许偏差（Social Desirability Bias）与假装行为污染；且盲目强调个人坚毅容易陷入受害者归因陷阱，掩盖教育资源分配不公与制度性障碍等结构性矛盾。
+
+---
 
 ---
 
@@ -176,6 +178,6 @@ updated: 2026-12-19
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 阐发微观计量经济学因果推断框架，将坚毅作为未观测个体特质的典型案例，剖析其在资助有效性分析中的内生性混淆威胁（pp. 248–249）。
 > - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 将坚毅与学业成绩归入生态隐喻下的单向偏利共生关系，说明坚毅可促学业而学业鲜能反向增进坚毅（pp. 112, 120）。
