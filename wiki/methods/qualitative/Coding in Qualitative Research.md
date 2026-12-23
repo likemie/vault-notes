@@ -111,7 +111,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-20
+updated: 2026-12-23
 ---
 
 ---
@@ -217,8 +217,8 @@ updated: 2026-12-20
 > | | **8. 策略代码** | 记录行动者为化解冲突、应对压力或实现特定目的而采取的显隐性手段。 | 教师表面顺应行政考核但私下自主教学的游击策略、学生应对严苛校规的默契行为 |
 > | | **9. 方法代码** | 记录研究过程本身的方法论决策、研究者反身性反思及田野偶发局限。 | 录音设备让受访者产生戒备心理、研究者作为局外人被排斥在核心教研会议之外 |
 
-> [!framework-table] 开放编码核心追问矩阵
-> [[Miranda Fricker|弗里克]]（Uwe Flick）提炼了指引开放编码深入展开的 11 个关键设问维度：[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30\|(Flick, 2009; Cohen et al., 2011, p. 561)]]
+> [!ref-table] 开放编码核心追问矩阵
+> 弗里克（Uwe Flick）提炼了指引开放编码深入展开的 11 个关键设问维度：[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30|(Flick, 2009; Cohen et al., 2011, p. 561)]]
 >
 > | 分析维度 | 追问方向 | 引导性核心设问 |
 > |---|---|---|
@@ -235,7 +235,7 @@ updated: 2026-12-20
 > - **认知容量与浅层层级控制原则** 人类短期工作记忆一般仅能同时维持 4±1 或 7±2 个编码节点，单次阅读最多同时承载约 90 个编码（Miles & Huberman, 1994）。吉布斯（Graham Gibbs）建议编码树状层级应当保持“浅层”（shallow）而非过度嵌套的深层结构，以维持分析结构的清晰可控；同时依托持续比较检验机制，持续往复比对新旧文本片段以排除反例。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30\|(Gibbs, 2007; Cohen et al., 2011, p. 562)]]
 
 > [!proc] 质性数据生成意义的十二种策略（Miles & Huberman 阶梯模型）
-> [[Georg Friedrich Meier|迈尔]]斯与休伯曼（Matthew Miles & A. Michael Huberman）提出了从转录数据中系统生成意义并推进编码整合的十二种策略，沿抽象与推论阶梯分为三大分析阶段：[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch29\|(Miles & Huberman, 1994; Cohen et al., 2011, 29.4)]]
+> 迈尔斯与休伯曼（Matthew Miles & A. Michael Huberman）提出了从转录数据中系统生成意义并推进编码整合的十二种策略，沿抽象与推论阶梯分为三大分析阶段：[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch29|(Miles & Huberman, 1994; Cohen et al., 2011, 29.4)]]
 >
 > > [!step] 阶段一：模式识别与初级集聚策略（探索阶段）
 > > 1. **计数（counting）** 统计想法、主题、数据片段与词的出现频次。
@@ -282,7 +282,7 @@ updated: 2026-12-20
 > > 田野研发经验表明，若要求观察员机械统计教师提问次数、表扬次数等微观频次，会引发严重的认知超载，反而导致关键深层互动被漏记；采用“外显行为质量锚点”实施质性模式匹配，能够在控制认知负荷的同时显著提升编码的[[Ecological Validity|生态效度]]与稳定性。
 
 > [!software-impl] 计算机辅助质性分析（[[Qualitative Computer Software\|CAQDAS]]）与多模态扩展
-> - **CAQDAS 编码机制** 计算机辅助质性分析软件（如 NVivo、MAXQDA、ATLAS.ti、Dedoose）将编码定义为描述文本数据的词或短短语，把编码组织为层级树（hierarchical trees）与[[Critical Junctures|关键节点]]（nodes），支持挂载编码备忘录（[[Memos\|analytic memos]]）并开展复杂的布尔逻辑检索。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch28\|(Cohen et al., 2011, 28.4)]]
+> - **CAQDAS 编码机制** 计算机辅助质性分析软件（如 NVivo、MAXQDA、ATLAS.ti、Dedoose）将编码定义为描述文本数据的词或短短语，把编码组织为层级树（hierarchical trees）与节点（nodes），支持挂载编码备忘录（[[Memos|analytic memos]]）并开展复杂的布尔逻辑检索。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch28|(Cohen et al., 2011, 28.4)]]
 > - **视觉与多模态数据编码** [[Visual Data\|视觉数据]]（照片、视频、电影、手绘图等）在质性研究中广泛应用。编码视觉数据面临多重挑战：图像更易反映宏观文化定型而非个体主观视角；面部与物理场景导致匿名性难以保证；必须严格落实[[Informed Consent\|知情同意]]与版权许可。[[Argument_Creswell_2022_SAGE\|(Creswell & Creswell, 2022, Ch. 9)]]
 
 > [!method-panel] 大语言模型（LLM）辅助质性编码与[[Meaningful Human Control|人在回路]]（HITL）
@@ -309,22 +309,22 @@ updated: 2026-12-20
 
 ---
 
-> [!entry-map] 相关理论与方法矩阵
+> [!entry-map] 相关理论与方法
 >
-> | 关系层级 | 条目 | 类型 | 关系 |
-> |:---|:-----|:-----|:-----|
-> | **方法论基石** | [[Grounded Theory\|扎根理论]] | 理论基石 | 提供开放、主轴、[[Selective Coding\|选择性编码]]的完整方法论指引与[[Saturation\|理论饱和]]标准。 |
-> | | [[Content Analysis\|内容分析]] | 协同方法 | 依托严格范畴规则与[[Unit of Analysis\|分析单位]]对编码展开频次统计与语境推论。 |
-> | | [[Data Reduction\|数据缩减]] | 上位概念 | 编码是实现经验资料碎片化、分类归并与保真浓缩的核心分析规程。 |
-> | | [[Data Display\|数据展示]] | 协同工具 | 通过二维矩阵与网络图空间化呈现编码范畴及交叉对比结构。 |
-> | **操作技术与检验** | [[Unit of Analysis\|分析单位]] | 核心概念 | 界定切片与赋码的操作尺度（词、句、段、意群或事件）。 |
-> | | [[Constant Comparison\|持续比较]] | 核心检验 | 在编码全流程中反复比对新旧文本片段，检验范畴一致性与排除反例。 |
-> | | [[Domain Analysis\|领域分析]] | 范畴建构 | 依据类属包含语义关系将离散编码聚拢为上位象征范畴。 |
-> | **质量控制与支撑工具** | [[Qualitative Codebook\|质性编码手册]] | 质量工具 | 规范编码定义、包容准则与正反样例以保障[[Intercoder Agreement\|编码一致性]]。 |
-> | | [[Intercoder Agreement\|编码者间一致性]] | [[Reliability\|信度]]指标 | 评估不同研究者独立赋码的一致程度（信度通常要求 ≥80%）。 |
-> | | [[Inter-Rater Reliability\|评分者间信度]] | 信度保障 | 多位观察员或编码员独立赋码时的等值性与容差认证体系。 |
-> | | [[Teach Classroom Observation Tool]] | 实证工具 | 课堂连续质性实录与行为锚定高推论赋码的典型工具。 |
-> | | [[Qualitative Computer Software\|质性计算机软件]] | 辅助工具 | 提供编码节点管理、层级构建、反身备忘录与[[Automaticity\|自动化]]布尔检索。 |
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Grounded Theory\|扎根理论]] | 理论基石 | 提供开放、主轴、[[Selective Coding\|选择性编码]]的完整方法论指引与[[Saturation\|理论饱和]]标准。 |
+> | [[Data Reduction\|数据缩减]] | 核心概念 | 编码是实现经验资料碎片化、分类归并与保真浓缩的核心分析规程。 |
+> | [[Unit of Analysis\|分析单位]] | 核心概念 | 界定切片与赋码的操作尺度（词、句、段、意群或事件）。 |
+> | [[Content Analysis\|内容分析]] | 协同方法 | 依托严格范畴规则与[[Unit of Analysis\|分析单位]]对编码展开频次统计与语境推论。 |
+> | [[Data Display\|数据展示]] | 协同方法 | 通过二维矩阵与网络图空间化呈现编码范畴及交叉对比结构。 |
+> | [[Constant Comparison\|持续比较]] | 协同方法 | 在编码全流程中反复比对新旧文本片段，检验范畴一致性与排除反例。 |
+> | [[Domain Analysis\|领域分析]] | 协同方法 | 依据类属包含语义关系将离散编码聚拢为上位象征范畴。 |
+> | [[Qualitative Codebook\|质性编码手册]] | 质量工具 | 规范编码定义、包容准则与正反样例以保障[[Intercoder Agreement\|编码一致性]]。 |
+> | [[Intercoder Agreement\|编码者间一致性]] | 质量工具 | 评估不同研究者独立赋码的一致程度（信度通常要求 ≥80%）。 |
+> | [[Inter-Rater Reliability\|评分者间信度]] | 质量工具 | 多位观察员或编码员独立赋码时的等值性与容差认证体系。 |
+> | [[Qualitative Computer Software\|质性计算机软件]] | 辅助工具 | 提供编码节点管理、层级构建、反身备忘录与[[Automaticity\|自动化]]布尔检索。 |
+> | [[Teach Classroom Observation Tool]] | 实证工具 | 课堂连续质性实录与行为锚定高推论赋码的典型工具。 |
 
 ---
 

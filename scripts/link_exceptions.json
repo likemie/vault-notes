@@ -4687,6 +4687,18 @@
     {
       "sentence": "When governments step in to control research and knowledge production, limiting the methods used by researchers and the forms of knowledge acceptable, to the extent that a whole field of research is invalidated, then it is time to acknowledge that America's celebrated freedom—of thought and inquiry—has been dealt a very serious blow.*",
       "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "**参议院点名开火** 西弗吉尼亚州民主党参议员 Robert Byrd 在参议院教育立法辩论中质问：联邦每年砸下数十亿美元，美国学生在国际数学测评——推测为国际数学和科学趋势研究（Trends in International Mathematics and Science Study，TIMSS）——中的排名却惨不忍睹。",
+      "target": "wiki/methods/quantitative/Trend Study.md"
+    },
+    {
+      "sentence": "**贴标签围攻与阵营对立** Byrd 把改革派代数教材贬为“荒唐代数”（whacko algebra），其他批评者还冠以“雨林代数”（rainforest algebra）、“MTV 代数”和“糊涂数学”（fuzzy math）等讽刺名号。",
+      "target": "wiki/methods/qualitative/Coding in Qualitative Research.md"
+    },
+    {
+      "sentence": "……一旦政府伸手干预研究与知识生产，框死研究方法和认可标准，甚至一笔勾销整个研究领域，美国引以为傲的思想与学术自由也就遭到了重创。",
+      "target": "wiki/methods/quantitative/Intervention Research.md"
     }
   ]
 }

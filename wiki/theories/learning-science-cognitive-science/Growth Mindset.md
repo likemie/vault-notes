@@ -15,7 +15,7 @@ aliases:
 summary: "关于人类能力与智力可塑性的内隐认知信念系统，区分视智力为固定不变的天赋实体观（固定型思维）与视智力为可通过学习、努力与策略持续拓展的增量发展观（成长型思维），深层影响学业动机、面对失败的韧性、同伴文化评价机制以及大规模现场干预的转化效度。"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 46
+theory_related_count: 47
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -79,10 +79,11 @@ related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Wu_2021_OER]]"
   - "[[Argument_Hattie_2016_npjSL]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-12-20
+updated: 2026-12-23
 ---
 
 ---
@@ -211,6 +212,7 @@ updated: 2026-12-20
 
 > [!critique] 批评索引
 > - [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]] — 援引英格兰“改变思维”大规模现场效果试验（Foliano et al., 2019）指出全校思维培训在官方 NPD 统考中效应量为零，警示实验室效力向大规模常态教学转化的严重衰减（pp. 54, 57）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 将成长型思维与[[Grit|坚毅]]归入全球教育领导者追捧的新一代“万能药”，指出其改善低学业成就的有效性已受质疑，主张政策决策须同步评估正向效果与[[Side Effects|副作用]]（pp. 159–160）。
 
 > [!metax-divider]
 
@@ -235,10 +237,9 @@ updated: 2026-12-20
 
 ---
 
----
-
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 论证实体智力观与西方[[Talent Assumption|天赋假设]]、[[Intellectual-Social Divide|知性—社交二分]]及 [[Nerd]] 同伴制裁之间的关联，并对比东亚勤勉信念的保护功能（pp. 58–59, 91–98, 109–110）。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]] — 评述英国 EEF 资助的“改变思维”大规模现场效果试验（Foliano et al., 2019），揭示全校培训在 NPD 统考中效应量归零（$ES \approx 0.00$）的方法学教训（pp. 54, 57）。
 > - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将成长型思维界定为整合自我归因、自我效能感与内外控的复合构念，说明其如何调节学习者将外部反馈视为支持还是威胁（Moser et al., 2011; Van-Dijk & Kluger, 2001）。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 在学习意愿维度纳入 1 项元分析（85 项研究、113 个效应量）测得增量与实体思维效应量仅为 $d = 0.19$，反映能力分组与同伴比较文化下改变固定思维的难度。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 将成长型思维与[[Grit|坚毅]]列为教育界追捧的新一代“万能药”，指出其改善低学业成就的有效性已遭质疑，呼吁同步研究并报告效果与[[Side Effects|副作用]]（pp. 159–160）。
