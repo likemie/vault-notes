@@ -5950,6 +5950,7 @@
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Animal Symbolicum.md",
     "aliases": [
+      "符号的动物",
       "符号动物",
       "symbolic animal"
     ]
@@ -7672,8 +7673,8 @@
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Parteilichkeit.md",
     "aliases": [
-      "党派性",
       "党性",
+      "党派性",
       "Partisanship"
     ]
   },
@@ -8075,6 +8076,7 @@
     "aliases": [
       "压抑性容忍",
       "虚假宽容",
+      "虚假纵容",
       "false permissiveness"
     ]
   },

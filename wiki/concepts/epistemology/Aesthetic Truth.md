@@ -34,7 +34,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-12-15
+updated: 2026-12-24
 ---
 
 ---
@@ -106,6 +106,7 @@ updated: 2026-12-15
 > - **谢林与早期浪漫派将艺术真理推为科学真理的先在根基** [[Friedrich Wilhelm Joseph Schelling|谢林]]在《先验唯心论体系》（1800）中确立的浪漫派范式，主张艺术揭示出一种先于并使科学真理成为可能的真理：若没有艺术揭示世界的活动（world-disclosing activity），任何具体的科学探究便无从开展；这一立场直接开启了[[Martin Heidegger|海德格尔]]“艺术作为真理之敞开”的存在论美学，以及阿多诺与霍克海默对工具理性的激进批判。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 85–86)]]
 > - **阿多诺对非同一性真理的重构** 20 世纪法兰克福学派阿多诺延续了鲍姆加登对抽象概念贫乏性的敏锐洞察，在否定辩证法中强调自律艺术作品通过拒绝概念同化，成为庇护被压抑的个别性与客观受苦史的真理器官。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194, 205)]]
 > - **康德范式对认知真理的悬置** 康德在《判断力批判》中彻底将审美判断从认知真理领域剥离出来，认为将审美界定为一种认知真理（哪怕是或然性真理）都会混淆审美趣味与概念思维，使美学退回到非认知的主观普遍有效性上。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22–24)]]
+> - **20 世纪新康德主义与马克思主义的真理联结困境** 卡西尔虽主张艺术赋予“纯粹形式的真理”，却未能说明纯形式真理如何与经验事物的真理发生关联；卢卡奇则将辨别历史真实的认知标准交由外部马克思列宁主义理论，使艺术面临沦为已知真理装饰性复述的风险。正是这两重困境促使海德格尔与阿多诺重返艺术作为真理器官的路线。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 157–158, 169, 172)]]
 
 ---
 
@@ -123,4 +124,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1 章]]析鲍姆加登审美真理；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]论康德悬置认知真理；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论谢林艺术真理先于科学真理；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]论阿多诺非同一性真理。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1]]、[[Argument_Hammermeister_2002_Cambridge_Ch02|2]]、[[Argument_Hammermeister_2002_Cambridge_Ch04|4 章]]析鲍姆加登、康德与谢林艺术真理观；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析卡西尔与卢卡奇真理困境；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]论阿多诺非同一性真理。

@@ -139,7 +139,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 ---
@@ -279,8 +279,8 @@ updated: 2026-12-23
 > >
 > > - **[[Argument_Revai_2022_ChangingLandscape\|Révai (2022)]] 线性模型局限** WWC 体现了早期[[Knowledge Mediation\|知识中介]]的线性研究转移模型，假定将研究成果转译为用户友好的指南和工具包即可直接指导实践。然而实证证据表明，单纯的“知识推送”（Push）与文本分发并不能保证决策中的研究利用。
 > > - **[[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]] 生态模型反思** 相比英国 EEF 构建的“[[Research Schools Network\|研究学校网络]]”等深耕基层的生态体系，WWC 缺乏双向关系型互动与本土能力建设，导致高质量证据容易陷入与学校日常实践脱节的窘境([[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, pp. 58, 62]])。
-> > - **[[Argument_Manitius_vanHolt_2019_BzS\|Manitius & van Holt (2019, p. 10)]] 转移作用假设批判** WWC 作为[[International Education|国际教育]][[Educational Evidence Clearinghouses|证据清算中心]]的最典型代表，其制度繁荣掩盖了底层转移模型与因果作用假设（Wirkannahmen）的反思贫困；此类机构预设只要严格筛选出因果证据并进行指南转译实践者便会自发改变教学，但国际学界关于清算中心究竟在多大程度上真正达成了预期的转移目标（intendierte Transferziele），迄今为止在实证层面依然极度匮乏严格检验。
-
+> > - **[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019, p. 10)]] 转移作用假设批判** WWC 作为[[International Education|国际教育]][[Educational Evidence Clearinghouses|证据清算中心]]的最典型代表，其制度繁荣掩盖了底层转移模型与因果作用假设（Wirkannahmen）的反思贫困；此类机构预设只要严格筛选出因果证据并进行指南转译实践者便会自发改变教学，但国际学界关于清算中心究竟在多大程度上真正达成了预期的转移目标（intendierte Transferziele），迄今为止在实证层面依然极度匮乏严格检验。
+>
 > > [!axis] 单研究法定合规漏洞与证据体整合的结构性断裂
 > > 争论 [[Every Student Succeeds Act\|ESSA]] 仅要求单项符合 WWC 标准的研究即可申领联邦拨款，是否制造了系统性的循证采购虚假性。
 > >
@@ -322,9 +322,9 @@ updated: 2026-12-23
 > | [[5-3-20 Rule]] | 技术规程 | WWC 单一被试实验审查与综合证据认定的标志性门槛规则。 |
 > | [[Every Student Succeeds Act\|ESSA 2015 证据标准]] | 法律依托 | [[Every Student Succeeds Act\|ESSA]] 法案将联邦教育经费分配与 WWC 评级直接绑定。 |
 > | [[Evidence for ESSA]] | 机构事实 | 约翰斯·霍普金斯大学设立的敏捷互补清算平台，填补 WWC 更新周期与实践决策断层。 |
-> | [[Robert Slavin]] | 关键人物 | 循证教育领军学者，系统评析 WWC 机制并创立 [[Best Evidence Encyclopedia\|BEE]] 与 Evidence for ESSA。 |
 > | [[Education Endowment Foundation]] | 机构事实 | 英国准独立慈善证据旗舰，与 WWC 并列为国际循证教育两大巨头。 |
 > | [[EPPI-Centre]] | 机构事实 | 英国大学依托型[[Systematic Review\|系统综述]]先驱，与 WWC 共同构成 [[OECD]] 十五年完全活跃的二元标杆。 |
+> | [[Robert Slavin]] | 关键人物 | 循证教育领军学者，系统评析 WWC 机制并创立 [[Best Evidence Encyclopedia\|BEE]] 与 Evidence for ESSA。 |
 
 ---
 

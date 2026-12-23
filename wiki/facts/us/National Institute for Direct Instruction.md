@@ -33,7 +33,7 @@ related_arguments: []
 confidence: high
 status: active
 created: 2026-12-19
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 ---
@@ -83,5 +83,4 @@ updated: 2026-12-23
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]] — 援引 NIFDI 2014 年全域有效性主张与 2015 年 102 页直接教学有效性书目，指出不断加码基础技能成效证据仍无法替代对直接教学潜在副作用与适用边界的实证检验（pp. 63, 69–70）。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 援引 NIFDI（2017）宣称直接教学优于所有其他项目且须“正确应用”的表述，剖析方案开发者的万能方案情结与高保真度要求如何阻碍教师打破[[Educational Pendulum Swings|教育钟摆]]（pp. 151, 154）。
+> - [[Argument_Zhao_2018_TeachersCollegePress|Zhao (2018)]] — 指出 NIFDI 汇编 102 页有效性书目仍未回应副作用质疑（[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Ch. 3, pp. 63, 69–70]]），其“正确应用”与全域有效宣称亦借高保真度封堵教师平衡空间（[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Ch. 7, pp. 151, 154]]）。

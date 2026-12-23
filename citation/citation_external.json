@@ -22245,8 +22245,6 @@
     "NICE, 2020": "NICE, 2020",
     "NICHD (2000)": "NICHD, 2000",
     "NICHD, 2000": "NICHD, 2000",
-    "NIFDI (2017)": "NIFDI, 2017",
-    "NIFDI, 2017": "NIFDI, 2017",
     "NIH (1947)": "NIH, 1947",
     "NIH Working Group on Research Tools (1998)": "NIH Working Group on Research Tools, 1998",
     "NIH Working Group on Research Tools, 1998": "NIH Working Group on Research Tools, 1998",
@@ -201297,21 +201295,6 @@
         "wiki/methods/quantitative/Experimental Research.md"
       ],
       "title": "Teaching children to read: An evidence-based assessment of the scientific research literature on reading and its implications for reading instruction"
-    },
-    "NIFDI, 2017": {
-      "aliases": [
-        "NIFDI, 2017",
-        "NIFDI (2017)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "NIFDI, 2017"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/National Institute for Direct Instruction.md"
-      ],
-      "title": ""
     },
     "NIH Working Group on Research Tools, 1998": {
       "aliases": [

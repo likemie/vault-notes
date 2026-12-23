@@ -66,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-12-17
+updated: 2026-12-24
 ---
 
 ---
@@ -107,7 +107,7 @@ updated: 2026-12-17
 > **从主体[[Free Play|自由游戏]]到客体深度与[[Hegel's Aesthetics|黑格尔美学]]的修补** 在康德处，审美理念体现为想象力与知性[[Free Play|自由游戏]]的主观进程；随后的谢林（[[Friedrich Wilhelm Joseph Schelling]]）、[[Martin Heidegger|海德格尔]]与阿多诺共同继承了作品终极不可穷尽性（ultimate uninterpretability）的核心洞见，将其转化为艺术客体自身的内在特征。[[Georg Wilhelm Friedrich Hegel|黑格尔]]一方面呼应康德审美理念，承认思维面对丰富幻想时无法将其纳入一般公式（13. 18），另一方面却在[[Heinrich Gustav Hotho|霍托]]编订本后文宣称艺术“在各方面都向概念化敞开”（13. 127）；哈默迈斯特指出，若要挽救黑格尔美学，恰恰须借重康德的审美理念论证[[Aesthetic Truth|艺术真理]]无法被归入概念知识，借此在不放弃基本主张的前提下将其拉近至浪漫派立场。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 30–31, 40)]]; [[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 91–95)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 182, 188)]]
 
 > [!claim] Hammermeister, K.
-> **20 世纪的两极挪用与拒斥** 在 20 世纪美学演变中，[[Ernst Cassirer|卡西尔]]挪用审美理念揭示事物维度的不可穷尽性，以此制衡[[Scientism|科学主义]]将实在彻底抽象化还原的倾向；相反，[[Georg Lukács|卢卡奇]]则将[[Kunstformen|艺术形式]]界定为强制引导接受的客观构图，主张抑制康德式审美理念的无限发散，追求作品客观社会真理的确定理解。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 154–155, 168–169)]]
+> **20 世纪的两极借用与拒斥** 在 20 世纪美学演变中，[[Ernst Cassirer|卡西尔]]借用审美理念揭示事物面相的无穷无尽，以此制衡[[Scientism|科学主义]]以为实在完全可知、尽在掌控的僭妄；相反，[[Georg Lukács|卢卡奇]]则将[[Kunstformen|艺术形式]]界定为引导欣赏的客观结构布局，主张面对作品只有唯一恰当的回应，由此放弃了康德式审美理念的无限阐释空间。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 154–155, 168–169)]]
 
 ---
 

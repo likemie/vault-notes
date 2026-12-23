@@ -36,7 +36,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-15
+updated: 2026-12-24
 ---
 
 ---
@@ -69,10 +69,10 @@ updated: 2026-12-15
 > **现代美学的去纯情绪化路径** 20 世纪德国美学传统中的新康德主义与马克思主义分支均拒绝将卡塔西斯狭隘理解为一过性的情绪宣泄，转而将其与审美形式自律或日常伦理更新相连接。
 
 > [!claim] Cassirer, E.
-> **形式优位下的情感转化与心灵和谐** 在《人论》（1944）中，[[Ernst Cassirer|恩斯特·卡西尔]]（Ernst Cassirer）站在亚里士多德一边反驳柏拉图与托尔斯泰对艺术煽动激情的指责，认为艺术作品中形式居于内容之上，使激情卸下物质重负并发生“变质转化”，从而带来希腊人所说的“心灵和谐”（*euthymia*）与内在自由，甚至允许丑陋、暴力的内容在形式净化中进入艺术。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 156)]]
+> **形式优位下的情感转化与心境平和** 在《人论》（1944）中，[[Ernst Cassirer|恩斯特·卡西尔]]（Ernst Cassirer）站在亚里士多德一边反驳柏拉图与列夫·托尔斯泰（Leo Tolstoy）对艺术煽动激情的指责，认为艺术作品中形式凌驾于内容之上，使激情卸下物质重负并发生变质转化，令欣赏者体会生命本身的动态过程，从而抵达“心境平和”（*euthymia*）与内在自由，反过来涵养道德生活，甚至允许暴力、令人生厌乃至色情等丑的要素在形式和谐中进入艺术。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 156–157)]]
 
 > [!claim] Lukács, G.
-> **莱辛式伦理皈依与“人的完整”** [[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）透过[[Gotthold Ephraim Lessing|莱辛]]（Gotthold Ephraim Lessing）《汉堡剧评》重读亚里士多德，把卡塔西斯界定为“将激情转化为德性技能”的整体回应。他担忧纯情绪宣泄会切断艺术与习惯行为（*ethos*）的联系并使伟大艺术沦为消遣，故主张真正的卡塔西斯是一种通过理性震动迫使日常“完整的人”走向真正皈依（*Umkehr*）的循环机制。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 165–166)]]
+> **莱辛式理性卡塔西斯与伦理转变** [[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）透过[[Gotthold Ephraim Lessing|莱辛]]（Gotthold Ephraim Lessing）《汉堡剧评》重读亚里士多德，把卡塔西斯界定为“将激情转化为德性技能”（*tugendhafte Fertigkeiten*）的理性震动。他担忧纯情绪净化会割裂伦理品格（*ethos*）并使伟大艺术降格为消遣娱乐，故主张真正的卡塔西斯在日常琐碎的“完整的人”（*der ganze Mensch*）向精神凝聚的“人的完整”（*der Mensch ganz*）的转化中触发伦理转变（*Umkehr*），并在贯穿着人类利害关切的审美欣赏循环中彻底拒斥康德的无利害预设。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 165–166)]]
 
 ---
 
@@ -80,7 +80,7 @@ updated: 2026-12-15
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **理性反思的双向可能** | 检验艺术再现激情究竟削弱还是诱发情绪放纵 | 悲剧理论、艺术伦理与审美心理效应 | Aristotle; Hegel; Hammermeister |
-> | **20 世纪卡塔西斯重构** | 以形式转化（*euthymia*）或理性伦理皈依（*Umkehr*）取代单纯情绪宣泄 | 艺术自律辩护、丑之容许与日常异化克服 | Cassirer (1944); Lukács (1963) |
+> | **20 世纪卡塔西斯重构** | 以形式转化（*euthymia*）或理性伦理转变（*Umkehr*）取代单纯情绪宣泄 | 艺术自律辩护、丑之容许与日常异化克服 | Cassirer (1944); Lukács (1963) |
 
 ---
 
@@ -106,4 +106,4 @@ updated: 2026-12-15
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]提及谢林美崇互含对净化说的承继（p. 78）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]析黑格尔对卡塔西斯的理性主义改造（p. 94）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]述卡西尔形式转化与卢卡奇伦理皈依重构（pp. 156, 165–166）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]提及谢林美崇互含对净化说的承继（p. 78）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]析黑格尔对卡塔西斯的理性主义改造（p. 94）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]述卡西尔形式转化与卢卡奇理性伦理转变重构（pp. 156, 165–166）。
