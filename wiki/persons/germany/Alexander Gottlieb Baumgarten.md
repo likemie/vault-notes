@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -115,12 +115,12 @@ updated: 2026-12-21
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 通过抬升清晰而混乱认识的丰富性，直接启发康德的[[Aesthetic Idea|审美意象]]学说；早期席勒在《哲学书简》与《艺术家》中亦直接承袭鲍姆加登传统，将感性视为通达真理的阶梯。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 11, 13)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 42–43)]]
+> - **理论路径** 通过抬升清晰而混乱认识的丰富性，直接启发康德的[[Aesthetic Idea|审美意象]]学说；早期席勒在《哲学书简》与《艺术家》中亦直接承袭鲍姆加登传统，将感性视为通达真理的阶梯。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 11, 13)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 42–43)]]20 世纪[[Herbert Marcuse|赫伯特·马尔库塞]]（Herbert Marcuse）在《单向度的人》（1966）中越过康德回溯鲍姆加登，将审美感性界定为勾画“没有恐惧之生活的图景”与不受压抑社会的力比多力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 170)]]
 > - **修辞与诗学路径** 强调艺术遵循规则，曾一度强化 18 世纪德国[[Regelpoetik|规则诗学]]，直至[[Sturm und Drang|狂飙突进运动]]兴起天才诗学将其取代。
 > - **情感与记忆路径** 提出审美热情学说，重新连接情感与认知，触及非自愿记忆，在现代文学传统中得到呼应。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 12)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002, Ch. 3)]] — 论述早期席勒如何承袭鲍姆加登感性预备论，随后追随康德转向审美自律（pp. 42–43）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1 章]]述其创立感性认识科学；[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论早期席勒承袭其说；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]记马尔库塞越过康德回溯其感性美学。
 
 ---
 
