@@ -5,6 +5,10 @@
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md"
     },
     {
+      "basename": "gemini-code-1798001784521",
+      "path": "file:/Users/shaoyangwu/Documents/gemini-code-1798001784521.md"
+    },
+    {
       "basename": "Argument_QiMei_2015_EducationalResearchMethods",
       "path": "wiki/arguments/books/QiMei_2015_EducationalResearchMethods/Argument_QiMei_2015_EducationalResearchMethods.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "04 谢林",
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md"
-    },
-    {
-      "basename": "Global Comparative Approach",
-      "path": "wiki/methods/qualitative/Global Comparative Approach.md"
     }
   ],
   "omittedPaths": [],
