@@ -43,13 +43,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md",
+                "file": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/09 海德格尔、伽达默尔.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "08 卡西尔，卢卡奇"
+              "title": "09 海德格尔、伽达默尔"
             }
           }
         ],
@@ -272,6 +272,7 @@
   },
   "active": "e3cc6339875f81f0",
   "lastOpenFiles": [
+    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch07-ab77fd36/batch-012/result.json",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch07-ab77fd36/batch-011/result.json",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch08-586bb186/batch-006/result.json",
@@ -285,7 +286,6 @@
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch08-586bb186/batch-011/prompt.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch08-586bb186/batch-011/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch08-586bb186/batch-010/prompt.md",
-    "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch08-586bb186/batch-010/batch-result.schema.json",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch08-586bb186/batch-009/prompt.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch08-586bb186/batch-008/prompt.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch08-586bb186/batch-007/prompt.md",
@@ -299,7 +299,6 @@
     "wiki/facts/us/Pure Food and Drug Act of 1906.md",
     "wiki/concepts/educational-policy-reform/Campbell's Law.md",
     "file:/Users/shaoyangwu/Documents/gemini-code-1798001784521.md",
-    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/08 卡西尔，卢卡奇.md",
     "wiki/arguments/books/QiMei_2015_EducationalResearchMethods/Argument_QiMei_2015_EducationalResearchMethods.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch07-ab77fd36/batch-017/prompt.md",
     "output/related-updates/Argument_Zhao_2018_TeachersCollegePress_Ch07-ab77fd36/batch-016/prompt.md",
