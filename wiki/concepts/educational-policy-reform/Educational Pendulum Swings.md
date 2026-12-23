@@ -114,9 +114,9 @@ updated: 2026-12-23
 ---
 
 > [!dev-timeline] 概念演变
-> - **19 世纪至 20 世纪中叶 — 百年拉锯的早期根源** 美国阅读教学围绕贺拉斯·曼（[[Horace Mann|Horace Mann]]）代表的意义取向与拼读取向拉锯逾百年（J. S. Kim, 2008），数学教学亦在两百余年间于机械程序操练与概念理解间反复摇摆（Larson, 2017）。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 145–146)]]
+> - **19 世纪至 20 世纪中叶 — 百年拉锯的早期根源** 美国阅读教学围绕 [[Horace Mann]] 代表的意义取向与拼读取向拉锯逾百年（J. S. Kim, 2008），数学教学亦在两百余年间于机械程序操练与概念理解间反复摇摆（Larson, 2017）。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 145–146)]]
 > - **1950s–2000s — 联邦立法放大钟摆振幅** 冷战后的《[[National Defense Education Act of 1958|国防教育法]]》与 21 世纪初的《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》及[[Reading First|阅读优先]]以巨额联邦资金强制推行胜出阵营方案，使局部教学争议升级为全国规模的政策转向。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 144, 147–148)]]
-> - **2017–2018 — 副作用视角下的机制归因** [[National Council of Teachers of Mathematics|NCTM]] 主席马特·拉森（Matt Larson, 2017）呼吁教师共同打破数学教育两百余年的钟摆循环；[[Yong Zhao|赵勇]]（2018）进一步指出，单纯呼吁教师寻求中间路线并不可行，唯有破除万能方案情结并强制研究报告[[Side Effects|副作用]]，教育才能走出“蛇油时代”的周期性摆动。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 153–160)]]
+> - **2017–2018 — 副作用视角下的机制归因** [[National Council of Teachers of Mathematics|NCTM]] 主席 Matt Larson 呼吁教师共同打破数学教育两百余年的钟摆循环（Larson, 2017）；[[Yong Zhao]]（2018）进一步指出，单纯呼吁教师寻求中间路线并不可行，唯有破除万能方案情结并强制研究报告[[Side Effects|副作用]]，教育才能走出“蛇油时代”的周期性摆动。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 153–160)]]
 
 ---
 

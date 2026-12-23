@@ -56,7 +56,7 @@ updated: 2026-12-23
 
 > [!dev-timeline] 组织发展历程
 > - **2006 — 总统行政令创设** 布什总统签署行政令组建国家数学顾问委员会，明确要求其推荐经证实有效且基于证据的数学教学法，以普遍提升全美学生数学成绩。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 150–151)]]
-> - **2008 — 最终报告发布与学界强烈反弹** 委员会正式发布最终报告，随即引发数学教育研究界迅速而广泛的批评；斯坦福大学教授乔·博勒（Jo Boaler, 2008）撰文抨击报告忽视数学教育研究领域，委员会未能如预期终结数学战争。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 150)]]
+> - **2008 — 最终报告发布与学界强烈反弹** 委员会正式发布最终报告，随即引发数学教育研究界迅速而广泛的批评；斯坦福大学教授 Jo Boaler 撰文抨击报告忽视数学教育研究领域（Boaler, 2008），委员会未能如预期终结数学战争。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 150)]]
 
 ---
 
@@ -69,9 +69,9 @@ updated: 2026-12-23
 > > - **学术自主批判立场（Boaler, 2008, p. 592）** 指出政府控制了委员会成员构成（由教育保守派而非数学教育研究者主导），并限定了公共领域可接受的知识与研究方法形式，致使整个数学教育研究领域被否定，严重损害学术思想与探究自由。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 150)]]
 >
 > > [!axis] 万能方案预设与共识路线失灵
-> > [[Yong Zhao|赵勇]]将国家数学顾问委员会与[[National Reading Panel|国家阅读委员会]]并列分析，指出委员会的行政授权本身预设了“一套推荐方案适用于全体美国学生”的万能方案假设，忽视不同学生与情境的差异以及潜在[[Side Effects|副作用]]，因此既未能达成真正共识，也未能终止[[Educational Pendulum Swings|教育钟摆]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 149–151)]]
+> > [[Yong Zhao]] 将国家数学顾问委员会与[[National Reading Panel|国家阅读委员会]]并列分析，指出委员会的行政授权本身预设了“一套推荐方案适用于全体美国学生”的万能方案假设，忽视不同学生与情境的差异以及潜在[[Side Effects|副作用]]，因此既未能达成真正共识，也未能终止[[Educational Pendulum Swings|教育钟摆]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 149–151)]]
 
-> [!citation-card] 博勒抨击官方委员会把持人选、排斥学界声音（Boaler, 2008, p. 592）
+> [!citation-card] Boaler 抨击官方委员会把持人选、排斥学界声音（Boaler, 2008, p. 592）
 > 国家数学顾问委员会的报告暴露出一个事实：政府一手包办了评审人选（委员会由教育保守派把持，数学教育学者靠边站），还划定了公共领域只认哪些知识。委员会照着官方指令行事，将整个数学教育研究领域置之不理，传递出的信号很清楚：探寻儿童学习规律时，什么知识才算合法，由政府说了算，学术研究者无权置喙。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Boaler, 2008, p. 592, 引自 Zhao, 2018, Ch. 7, p. 150)]]
 >
 > *The National Mathematics Advisory Panel's report presents a case of a government controlling not only the membership of a panel chosen to review research—a panel dominated by educational conservatives rather than mathematics researchers—but the forms of knowledge admissible in the public domain. In its adherence to government directions, resulting in the disregard of the field of mathematics education research, the Panel's report communicates the view that the government, rather than academic researchers, should decide on the forms of knowledge that are legitimate in our pursuit of understandings about ways to help children learn.*
@@ -91,4 +91,4 @@ updated: 2026-12-23
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 以国家数学顾问委员会 2006 年设立授权与 2008 年报告招致 Boaler（2008）批评为例，说明政府主导的专家共识路径为何因预设万能方案而未能终结数学战争（pp. 149–151）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]] — 以国家数学顾问委员会 2006 年设立授权与 2008 年报告招致 Jo Boaler 批评（Boaler, 2008）为例，说明政府主导的专家共识路径为何因预设万能方案而未能终结数学战争（pp. 149–151）。

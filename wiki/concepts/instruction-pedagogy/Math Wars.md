@@ -67,12 +67,12 @@ updated: 2026-12-23
 > | **核心关切** | 担忧传统“题海死练”（kill and drill）令学生只会埋头算数，不懂灵活运用数学思想 | 担忧改革课程抽空数学基础，导致学生国际测评表现下滑与基本运算能力退化 |
 > | **主张教法** | 整合式课程、自主探索、概念理解与学生中心教学 | 显性讲授、系统步骤训练与反复练习直至形成条件反射 |
 > | **代表批评标签** | 批评传统教法为“题海死练”（kill and drill） | 讽刺改革教材为“荒唐代数”（whacko algebra）、“雨林代数”（rainforest algebra）、“MTV 代数”与“糊涂数学”（fuzzy math） |
-> | **代表历史节点** | 1960 年代新数学、1990 年代 [[National Council of Teachers of Mathematics\|NCTM]] 推动的改革数学、2010 年代[[Common Core State Standards\|共同核心标准]]数学 | 1973 年克莱因《约翰尼为何不会做加法》、1990 年代末加州及全美回归基础、2008 年[[National Mathematics Advisory Panel\|国家数学顾问委员会]]报告 |
+> | **代表历史节点** | 1960 年代新数学、1990 年代 [[National Council of Teachers of Mathematics\|NCTM]] 推动的改革数学、2010 年代[[Common Core State Standards\|共同核心标准]]数学 | 1973 年 Morris Kline《Why Johnny Can't Add》（Kline, 1973）、1990 年代末加州及全美回归基础、2008 年[[National Mathematics Advisory Panel\|国家数学顾问委员会]]报告 |
 
 ---
 
 > [!feature] 数学战争的结构特征
-> - **跨界公共政治化** 争议主体超出数学家与教育学者范围，涵盖国会参议员（如罗伯特·伯德 [Robert Byrd]）、联邦教育部长、家长团体、大众媒体乃至喜剧演员，在议会、学校与主流媒体多线展开。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 143–145)]]
+> - **跨界公共政治化** 争议主体超出数学家与教育学者范围，涵盖国会参议员（如 Robert Byrd）、联邦教育部长、家长团体、大众媒体乃至喜剧演员，在议会、学校与主流媒体多线展开。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 143–145)]]
 > - **周期性胜负反转** 每隔数十年便爆发一轮全面冲突，胜出阵营借助政策与资金成为课堂主导，随后因批评与反证累积而丧失优势，对立阵营卷土重来形成新一轮循环。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 145, 148)]]
 > - **官方折中与共识机制失灵** 无论是联邦部长呼吁停火寻找中间路线，还是白宫设立[[National Mathematics Advisory Panel|国家数学顾问委员会]]（National Mathematics Advisory Panel，NMAP）寻求科学共识，均未能真正终结对立。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 149–150)]]
 
@@ -94,10 +94,10 @@ updated: 2026-12-23
 ---
 
 > [!dev-timeline] 概念演变
-> - **1958–1970s — 第一轮现代数学战争（新数学运动）** 1957 年[[Sputnik Shock 1957|苏联人造卫星冲击]]（Sputnik）促使美国于 1958 年颁布《[[National Defense Education Act of 1958|国防教育法]]》（National Defense Education Act，NDEA），资助开发强调探究学习与概念理解的“新数学”（new math）课程；纽约大学数学教授莫里斯·克莱因（Morris Kline）于 1973 年出版《约翰尼为何不会做加法：新数学的失败》（*Why Johnny Can't Add: The Failure of the New Math*）猛烈反击，新数学运动在 1970 年代中期基本退场。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 144–145)]]
-> - **1990s — 第二轮数学战争（新新数学与停火呼吁）** [[National Council of Teachers of Mathematics|美国全国数学教师委员会]]（National Council of Teachers of Mathematics，NCTM）等改革力量推动整合探究式“新新数学”，遭到西弗吉尼亚州民主党参议员罗伯特·伯德（Byrd, 1997）等“回归基础”阵营在参议院与加州等地猛烈抨击；克林顿政府教育部长理查德·赖利（Richard Riley）于 1998 年 1 月 8 日在美国数学学会（AMS）与美国数学协会（MAA）联合年会上呼吁停火并寻找中间路线（Riley, 1998），但改革派最终落败，各地数学教育回归基础；不到两年后，胡佛研究所学者威廉姆森·埃弗斯（Williamson M. "Bill" Evers）仍指责赖利重新点燃数学战争。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 143–144, 149–150)]]
-> - **2004–2008 — 战火延续与联邦共识小组争议** 《纽约时报》（Freedman, 2004）报道纽约数学战争持续发酵；布什总统于 2006 年颁布行政令设立[[National Mathematics Advisory Panel|国家数学顾问委员会]]以寻求共识，委员会 2008 年发布的最终报告随即遭到斯坦福大学教育学教授乔·博勒（Jo Boaler, 2008）等学者的严厉批评，未能平息争端。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 150)]]
-> - **2010s — 共同核心数学引发新一轮交锋** 佛罗里达大学数学教授凯文·克努森（Kevin Knudson, 2015）指出新数学精神在[[Common Core State Standards|共同核心标准]]数学中延续，《时代》周刊（Phillips, 2015）以《新数学反击战》报道其回归，共同核心数学旋即遭到政界、家长、教育者与公众人物（含喜剧演员路易斯·C.K.）的广泛批评。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 145, 150)]]
+> - **1958–1970s — 第一轮现代数学战争（新数学运动）** 1957 年[[Sputnik Shock 1957|苏联人造卫星冲击]]（Sputnik）促使美国于 1958 年颁布《[[National Defense Education Act of 1958|国防教育法]]》（National Defense Education Act，NDEA），资助开发强调探究学习与概念理解的“新数学”（new math）课程；纽约大学数学教授 Morris Kline 于 1973 年出版《Why Johnny Can't Add: The Failure of the New Math》（Kline, 1973）猛烈反击，新数学运动在 1970 年代中期基本退场。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 144–145)]]
+> - **1990s — 第二轮数学战争（新新数学与停火呼吁）** [[National Council of Teachers of Mathematics|美国全国数学教师委员会]]（National Council of Teachers of Mathematics，NCTM）等改革力量推动整合探究式“新新数学”，遭到西弗吉尼亚州民主党参议员 Robert Byrd（Byrd, 1997）等“回归基础”阵营在参议院与加州等地猛烈抨击；美国教育部长 Richard Riley 于 1998 年 1 月 8 日在美国数学学会（AMS）与美国数学协会（MAA）联合年会上呼吁停火并寻找中间路线（Riley, 1998），但改革派最终落败，各地数学教育回归基础；不到两年后，胡佛研究所学者 Williamson M. "Bill" Evers 仍指责 Riley 重新点燃数学战争。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 143–144, 149–150)]]
+> - **2004–2008 — 战火延续与联邦共识小组争议** 《纽约时报》（Freedman, 2004）报道纽约数学战争持续发酵；美国联邦政府于 2006 年颁布行政令设立[[National Mathematics Advisory Panel|国家数学顾问委员会]]以寻求共识，委员会 2008 年发布的最终报告（National Mathematics Advisory Panel, 2008）随即遭到斯坦福大学教育学教授 Jo Boaler（Boaler, 2008）等学者的严厉批评，未能平息争端。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 150)]]
+> - **2010s — 共同核心数学引发新一轮交锋** 佛罗里达大学数学教授 Kevin Knudson（Knudson, 2015）指出新数学精神在[[Common Core State Standards|共同核心标准]]数学中延续，《时代》周刊（Phillips, 2015）报道其回归，共同核心数学旋即遭到政界、家长、教育者与公众人物（含喜剧演员 Louis C.K.；Mead, 2014）的广泛批评。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 145, 150)]]
 
 ---
 

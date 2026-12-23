@@ -1145,8 +1145,6 @@
     "Ane Qvortrup, 2015": "Ane Qvortrup, 2015",
     "Ang et al. (2015)": "Ang et al., 2015",
     "Ang et al., 2015": "Ang et al., 2015",
-    "Angela Duckworth et al. (2007)": "Angela Duckworth et al., 2007",
-    "Angela Duckworth et al., 2007": "Angela Duckworth et al., 2007",
     "Angell (2005)": "Angell, 2005",
     "Angell, 2005": "Angell, 2005",
     "Angelo et al. (2014)": "Angelo et al., 2014",
@@ -5310,8 +5308,6 @@
     "Carnoy, 2001": "Carnoy, 2001",
     "Carol Bacchi (2009)": "Carol Bacchi, 2009",
     "Carol Bacchi, 2009": "Carol Bacchi, 2009",
-    "Carol Dweck (2006)": "Carol Dweck, 2006",
-    "Carol Dweck, 2006": "Carol Dweck, 2006",
     "Carol Fitz-Gibbon (1997)": "Carol Fitz-Gibbon, 1997",
     "Carol Fitz-Gibbon, 1997": "Carol Fitz-Gibbon, 1997",
     "Carol H. Weiss (1979)": "Carol H. Weiss, 1979",
@@ -10218,6 +10214,8 @@
     "Fleming, 2001": "Fleming, 2001",
     "Fleming, 2004": "Fleming, 2004",
     "Fleming, 2007": "Fleming, 2007",
+    "Flesch (1955)": "Flesch, 1955",
+    "Flesch, 1955": "Flesch, 1955",
     "Fletcher (1989)": "Fletcher, 1989",
     "Fletcher, 1989": "Fletcher, 1989",
     "Fletcher-Flynn & Gravatt (1995)": "Fletcher-Flynn & Gravatt, 1995",
@@ -12135,6 +12133,7 @@
     "Graves, 2011": "Graves, 2011",
     "Gravier (1985)": "Gravier, 1985",
     "Gravier, 1985": "Gravier, 1985",
+    "Gray (1960)": "Gray, 1960",
     "Gray (2007)": "Gray, 2007",
     "Gray (2012)": "Gray, 2012",
     "Gray (2015)": "Gray, 2015",
@@ -12144,6 +12143,7 @@
     "Gray et al., 1986": "Gray et al., 1986",
     "Gray et al., 2009": "Gray et al., 2009",
     "Gray et al., 2018": "Gray et al., 2018",
+    "Gray, 1960": "Gray, 1960",
     "Gray, 2007": "Gray, 2007",
     "Gray, 2012": "Gray, 2012",
     "Gray, 2015": "Gray, 2015",
@@ -15159,8 +15159,6 @@
     "James McKeen Cattell, 1910": "James McKeen Cattell, 1910",
     "James R. Bartholomew (1989)": "James R. Bartholomew, 1989",
     "James R. Bartholomew, 1989": "James R. Bartholomew, 1989",
-    "James S. Kim (2008)": "James S. Kim, 2008",
-    "James S. Kim, 2008": "James S. Kim, 2008",
     "James Scott (1998)": "James Scott, 1998",
     "James Scott, 1998": "James Scott, 1998",
     "James, 1991": "James, 1991",
@@ -15519,8 +15517,6 @@
     "Jitendra, 2013b": "Jitendra, 2013b",
     "Jitendra, 2015": "Jitendra, 2015",
     "Jitendra, 2019": "Jitendra, 2019",
-    "Jo Boaler (2008)": "Jo Boaler, 2008",
-    "Jo Boaler, 2008": "Jo Boaler, 2008",
     "Jo et al. (2021)": "Jo et al., 2021",
     "Jo et al., 2021": "Jo et al., 2021",
     "Joachim et al. (2008)": "Joachim et al., 2008",
@@ -16619,8 +16615,6 @@
     "Keuning et al., 2018": "Keuning et al., 2018",
     "Kevin Anthony Hoff & Masooda Bashir (2015)": "Kevin Anthony Hoff & Masooda Bashir, 2015",
     "Kevin Anthony Hoff & Masooda Bashir, 2015": "Kevin Anthony Hoff & Masooda Bashir, 2015",
-    "Kevin Knudson (2015)": "Kevin Knudson, 2015",
-    "Kevin Knudson, 2015": "Kevin Knudson, 2015",
     "Keyworth (1986)": "Keyworth, 1986",
     "Keyworth, 1986": "Keyworth, 1986",
     "Kezar (2005)": "Kezar, 2005",
@@ -16998,6 +16992,7 @@
     "Klein (2003)": "Klein, 2003",
     "Klein (2005a)": "Klein, 2005a",
     "Klein (2005b)": "Klein, 2005b",
+    "Klein (2007)": "Klein, 2007",
     "Klein (2008)": "Klein, 2008",
     "Klein (2012)": "Klein, 2012",
     "Klein et al. (1999)": "Klein et al., 1999",
@@ -17006,6 +17001,7 @@
     "Klein, 2003": "Klein, 2003",
     "Klein, 2005a": "Klein, 2005b",
     "Klein, 2005b": "Klein, 2005a",
+    "Klein, 2007": "Klein, 2007",
     "Klein, 2008": "Klein, 2008",
     "Klein, 2012": "Klein, 2012",
     "Klerides & Carney (2021)": "Klerides & Carney, 2021",
@@ -17471,6 +17467,8 @@
     "Krueger & Zhu (2004)": "Krueger & Zhu, 2004",
     "Krueger & Zhu, 2004": "Krueger & Zhu, 2004",
     "Krueger (1988)": "Krueger, 1988",
+    "Krueger et al. (2002)": "Krueger et al., 2002",
+    "Krueger et al., 2002": "Krueger et al., 2002",
     "Krueger, 1988": "Krueger, 1988",
     "Kruger (2018)": "Kruger, 2018",
     "Kruger, 2018": "Kruger, 2018",
@@ -20019,8 +20017,6 @@
     "Marblestone et al., 2020": "Marblestone et al., 2020",
     "Marc Bloch (1961)": "Marc Bloch, 1961",
     "Marc Bloch, 1961": "Marc Bloch, 1961",
-    "Marc Tucker (2011)": "Marc Tucker, 2011",
-    "Marc Tucker, 2011": "Marc Tucker, 2011",
     "March & Olsen (1989)": "March & Olsen, 1989",
     "March & Olsen, 1989": "March & Olsen, 1989",
     "March (1991)": "March, 1991",
@@ -20421,8 +20417,6 @@
     "Matsudaira, 2008": "Matsudaira, 2008",
     "Matsumoto & Yoo (2006)": "Matsumoto & Yoo, 2006",
     "Matsumoto & Yoo, 2006": "Matsumoto & Yoo, 2006",
-    "Matt Larson (2017)": "Matt Larson, 2017",
-    "Matt Larson, 2017": "Matt Larson, 2017",
     "Mattatall (2017)": "Mattatall, 2017",
     "Mattatall, 2017": "Mattatall, 2017",
     "Mattera (2018)": "Mattera, 2018",
@@ -31505,8 +31499,10 @@
     "Tuck, 2009": "Tuck, 2009",
     "Tucker (2002)": "Tucker, 2002",
     "Tucker (2011)": "Tucker, 2011",
+    "Tucker (2014)": "Tucker, 2014",
     "Tucker, 2002": "Tucker, 2002",
     "Tucker, 2011": "Tucker, 2011",
+    "Tucker, 2014": "Tucker, 2014",
     "Tuckfield (2017)": "Tuckfield, 2017",
     "Tuckfield, 2017": "Tuckfield, 2017",
     "Tuckman (1972)": "Tuckman, 1972",
@@ -44748,21 +44744,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Rizvi_2022_Springer.md"
-      ],
-      "title": ""
-    },
-    "Angela Duckworth et al., 2007": {
-      "aliases": [
-        "Angela Duckworth et al., 2007",
-        "Angela Duckworth et al. (2007)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Angela Duckworth et al., 2007"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
       "title": ""
     },
@@ -62827,7 +62808,7 @@
         "wiki/concepts/instruction-pedagogy/Math Wars.md",
         "wiki/facts/us/National Mathematics Advisory Panel.md"
       ],
-      "title": ""
+      "title": "When politics took the place of inquiry: A response to the National Mathematics Advisory Panel’s review of instructional practices"
     },
     "Boardman & Woodruff, 2004": {
       "aliases": [
@@ -72369,7 +72350,7 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/instruction-pedagogy/Math Wars.md"
       ],
-      "title": ""
+      "title": "A failure to produce better students"
     },
     "Byrne & Worth-Gavin, 1996": {
       "aliases": [
@@ -76086,21 +76067,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/sociology-of-education/Problematisation.md"
-      ],
-      "title": ""
-    },
-    "Carol Dweck, 2006": {
-      "aliases": [
-        "Carol Dweck, 2006",
-        "Carol Dweck (2006)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Carol Dweck, 2006"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
       "title": ""
     },
@@ -88449,9 +88415,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/educational-psychology/Grit.md"
       ],
-      "title": ""
+      "title": "Much ado about grit: A meta-analytic synthesis of the grit literature"
     },
     "Creemers & Kyriakides, 2008": {
       "aliases": [
@@ -99981,6 +99948,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/competency-and-assessment/Noncognitive Skills.md",
         "wiki/concepts/educational-policy-reform/Ecological Metaphor of Educational Outcomes.md",
         "wiki/concepts/educational-psychology/Grit.md",
@@ -101053,7 +101021,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
       "title": "Mindset: The new psychology of success"
     },
@@ -112322,6 +112291,21 @@
       ],
       "title": ""
     },
+    "Flesch, 1955": {
+      "aliases": [
+        "Flesch, 1955",
+        "Flesch (1955)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Flesch, 1955"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
+      ],
+      "title": "Why Johnny can’t read: And what you can do about it"
+    },
     "Fletcher, 1989": {
       "aliases": [
         "Fletcher, 1989",
@@ -114817,7 +114801,7 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/instruction-pedagogy/Math Wars.md"
       ],
-      "title": ""
+      "title": "The class multiplies, but the math divides"
     },
     "Freedman, 2005": {
       "aliases": [
@@ -116986,7 +116970,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "Who chooses? Who loses? Culture, institutions and the unequal effects of school choice"
     },
     "Fulton Schools, 2023": {
       "aliases": [
@@ -124613,7 +124597,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "“Well. That about wraps it up for school choice research”: A state of the art review"
     },
     "Gorard, 2001a": {
       "aliases": [
@@ -126591,6 +126575,21 @@
         "wiki/concepts/sociology-of-education/Data Infrastructure.md"
       ],
       "title": ""
+    },
+    "Gray, 1960": {
+      "aliases": [
+        "Gray, 1960",
+        "Gray (1960)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gray, 1960"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
+      ],
+      "title": "On their own in reading (Rev. ed.)"
     },
     "Gray, 2007": {
       "aliases": [
@@ -130133,7 +130132,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "The 1997 mathematics standards war in California"
     },
     "H.R. 4875, 2000": {
       "aliases": [
@@ -132956,7 +132955,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "Right-sizing the classroom: Making the most of great teachers"
     },
     "Hansford & Hattie, 1980": {
       "aliases": [
@@ -135454,6 +135453,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch05.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/Kultura i Wychowanie/Argument_Sarbiewska_2019_KiW.md",
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2009_NZJES.md",
@@ -140229,9 +140229,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md"
       ],
-      "title": ""
+      "title": "How to save the schools"
     },
     "Hirsch, 2011": {
       "aliases": [
@@ -149175,21 +149176,6 @@
       ],
       "title": ""
     },
-    "James S. Kim, 2008": {
-      "aliases": [
-        "James S. Kim, 2008",
-        "James S. Kim (2008)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "James S. Kim, 2008"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
-      ],
-      "title": ""
-    },
     "James Scott, 1998": {
       "aliases": [
         "James Scott, 1998",
@@ -151781,23 +151767,6 @@
       "seen_in": [],
       "title": "Improving student learning of ratio, proportion, and percent  A replication study of schema-based instruction"
     },
-    "Jo Boaler, 2008": {
-      "aliases": [
-        "Jo Boaler, 2008",
-        "Jo Boaler (2008)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Jo Boaler, 2008"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
-        "wiki/concepts/instruction-pedagogy/Math Wars.md",
-        "wiki/facts/us/National Mathematics Advisory Panel.md"
-      ],
-      "title": ""
-    },
     "Jo et al., 2021": {
       "aliases": [
         "Jo et al., 2021",
@@ -152148,7 +152117,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2009_NZJES.md"
       ],
       "title": ""
@@ -159201,7 +159169,7 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md"
       ],
-      "title": ""
+      "title": "Policy issues in teacher education"
     },
     "Kennedy, 2002": {
       "aliases": [
@@ -159934,22 +159902,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-technology/Trust Calibration.md"
-      ],
-      "title": ""
-    },
-    "Kevin Knudson, 2015": {
-      "aliases": [
-        "Kevin Knudson, 2015",
-        "Kevin Knudson (2015)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Kevin Knudson, 2015"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
-        "wiki/concepts/instruction-pedagogy/Math Wars.md"
       ],
       "title": ""
     },
@@ -162690,7 +162642,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "A brief history of American K–12 mathematics education in the 20th century"
     },
     "Klein, 2005a": {
       "aliases": [
@@ -162721,6 +162673,19 @@
         "wiki/arguments/journal-articles/Oxford Review of Education/Argument_Ertl_2006_ORE.md"
       ],
       "title": "PISA II—Ernte erster Früchte oder Anlass zu erneutem Zweifel am deutschen Schulsystem?"
+    },
+    "Klein, 2007": {
+      "aliases": [
+        "Klein, 2007",
+        "Klein (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Klein, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "A quarter century of US ‘math wars’ and political partisanship"
     },
     "Klein, 2008": {
       "aliases": [
@@ -162946,9 +162911,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
+        "wiki/concepts/instruction-pedagogy/Math Wars.md"
       ],
-      "title": ""
+      "title": "Why Johnny can’t add: The failure of the new math"
     },
     "Kline, 2000": {
       "aliases": [
@@ -163581,9 +163547,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
+        "wiki/concepts/instruction-pedagogy/Math Wars.md"
       ],
-      "title": ""
+      "title": "The common core is today’s new math—which is actually a good thing"
     },
     "Knupfer, 1993": {
       "aliases": [
@@ -166117,6 +166084,21 @@
         "wiki/facts/us/New York City School Choice Scholarships Foundation Program.md"
       ],
       "title": "Another look at the New York City school voucher experiment"
+    },
+    "Krueger et al., 2002": {
+      "aliases": [
+        "Krueger et al., 2002",
+        "Krueger et al. (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Krueger et al., 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
+      ],
+      "title": "The class size debate"
     },
     "Krueger, 1988": {
       "aliases": [
@@ -170370,7 +170352,7 @@
         "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md",
         "wiki/facts/us/National Council of Teachers of Mathematics.md"
       ],
-      "title": ""
+      "title": "The elusive search for balance"
     },
     "Larsson, 2009": {
       "aliases": [
@@ -184802,21 +184784,6 @@
       ],
       "title": ""
     },
-    "Marc Tucker, 2011": {
-      "aliases": [
-        "Marc Tucker, 2011",
-        "Marc Tucker (2011)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Marc Tucker, 2011"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
-      ],
-      "title": ""
-    },
     "March & Olsen, 1989": {
       "aliases": [
         "March & Olsen, 1989",
@@ -187774,22 +187741,6 @@
         "wiki/concepts/educational-philosophy/Ecological Fallacy.md",
         "wiki/concepts/research-methodology/Cross-cultural Validity.md",
         "wiki/concepts/research-methodology/Response Bias.md"
-      ],
-      "title": ""
-    },
-    "Matt Larson, 2017": {
-      "aliases": [
-        "Matt Larson, 2017",
-        "Matt Larson (2017)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Matt Larson, 2017"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
-        "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md"
       ],
       "title": ""
     },
@@ -191239,9 +191190,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
+        "wiki/concepts/instruction-pedagogy/Math Wars.md"
       ],
-      "title": ""
+      "title": "Louis C.K. against the common core"
     },
     "Mead, 2016": {
       "aliases": [
@@ -202272,7 +202224,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "Basic philosophy of direct instruction (DI)"
     },
     "National Institute for Education Policy, 2019": {
       "aliases": [
@@ -202305,7 +202257,7 @@
         "wiki/concepts/instruction-pedagogy/Math Wars.md",
         "wiki/facts/us/National Mathematics Advisory Panel.md"
       ],
-      "title": ""
+      "title": "Foundations for success: The final report of the National Mathematics Advisory Panel"
     },
     "National Reading Panel, 1999": {
       "aliases": [
@@ -211510,7 +211462,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/instruction-pedagogy/Reading Wars.md"
       ],
       "title": ""
@@ -215058,7 +215009,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "Reading the whole-language movement"
     },
     "Pearson, 2004": {
       "aliases": [
@@ -215073,7 +215024,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "The reading wars"
     },
     "Pearson, 2009": {
       "aliases": [
@@ -218111,7 +218062,7 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/instruction-pedagogy/Math Wars.md"
       ],
-      "title": ""
+      "title": "The new math strikes back"
     },
     "Phillips, 2016": {
       "aliases": [
@@ -225481,6 +225432,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch01.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/educational-leadership-administration/Charter Schools.md",
         "wiki/concepts/educational-philosophy/Purposes of Schooling.md",
         "wiki/concepts/instruction-pedagogy/Teaching to the Test.md",
@@ -228828,7 +228780,7 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/instruction-pedagogy/Math Wars.md"
       ],
-      "title": ""
+      "title": "The state of mathematics education: Building a strong foundation for the 21st century"
     },
     "Riley, 2016": {
       "aliases": [
@@ -241864,7 +241816,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "The math wars"
     },
     "Schofield, 1990": {
       "aliases": [
@@ -258357,7 +258309,7 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/instruction-pedagogy/Reading Wars.md"
       ],
-      "title": ""
+      "title": "The current status and enduring value of “On their own in reading” by W. S. Gray"
     },
     "Strange et al., 2003": {
       "aliases": [
@@ -259315,7 +259267,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "Highlights. Results"
     },
     "Sucena, 2021": {
       "aliases": [
@@ -269936,6 +269888,7 @@
       "isbn": "9781612501130",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch04.md",
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Deng_2016_CE.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/concepts/curriculum/Curriculum Alignment.md",
@@ -269944,6 +269897,19 @@
         "wiki/persons/us/Marc Tucker.md"
       ],
       "title": "Surpassing Shanghai: An Agenda for American Education Built on the World’s Leading Systems"
+    },
+    "Tucker, 2014": {
+      "aliases": [
+        "Tucker, 2014",
+        "Tucker (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tucker, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "Chinese lessons: Shanghai’s rise to the top of the PISA league tables"
     },
     "Tuckfield, 2017": {
       "aliases": [
@@ -276419,7 +276385,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/facts/us/What Works Clearinghouse.md"
       ],
@@ -281172,7 +281137,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
       ],
-      "title": ""
+      "title": "Procedures and standards handbook version 3.0"
     },
     "What Works Clearinghouse, 2017": {
       "aliases": [
