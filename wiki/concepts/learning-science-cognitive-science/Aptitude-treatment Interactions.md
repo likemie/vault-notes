@@ -143,4 +143,4 @@ updated: 2026-12-23
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 援引 Cronbach 与 Snow (1977) 阐明《可见的学习》中通用调节变量稀缺与 ATI 研究传统的一致性（Appendix, pp. 7–8）。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]] — 结合 ATI 论证同质化干预诱发人才压制，并借三条教训与五项负向交互实证将追问从何时有效转向谁受伤害（pp. 115–116, 125–131）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 结合 ATI 论证同质化干预诱发人才压制、借五项负向交互实证追问谁受伤害，并以阅读优先为例说明忽视 ATI 会错失改良机会（pp. 115–116, 125–131, 170, 172）。

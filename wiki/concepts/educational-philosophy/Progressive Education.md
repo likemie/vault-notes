@@ -84,7 +84,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-07
+updated: 2026-12-23
 ---
 
 ---
@@ -217,6 +217,12 @@ updated: 2026-12-07
 > >
 > > - **[[Argument_Wang_2025_CE\|Wang and McLaughlin (2025)]]** 揭示了实用主义提分[[Decodification\|解码]]与权力共享结构硬边界。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 601–603)]]
 > > - **[[Argument_Schulte_2009_EncuentrosEducacion\|Schulte (2009)]]** 展示了杜威思想被本土政策议程选择性提取与功利利用的机制。[[Argument_Schulte_2009_EncuentrosEducacion\|(Schulte, 2009, p. 93)]]
+>
+> > [!axis] 跨国浪漫化仰慕 vs 美国本土传统主义批判
+> > 东亚家长与改革者仰慕美式进步教育培养的创造力、自信心与轻松校园生活，却往往不了解其在美国国内面临的严厉质疑；反之，美国传统主义者以东亚考分作为范本，亦忽视东亚体系的焦虑与多样化损耗。
+> >
+> > - **东亚仰慕视角** 视美式教育为摆脱应试压力与激发创新潜能的范本（Gao, 2003; J. Kim & Kim, 2014; K. H. Kim, 2005; West-Knights, 2017; Zhao, 2009, 2014, 2015a）。[[Argument_Zhao_2018_TeachersCollegePress_Ch08|(Zhao, 2018, Ch. 8, pp. 166–167)]]
+> > - **美国传统主义批评** [[Thomas B. Fordham Institute|福特汉姆研究所]]（Nicotera & Stuit, 2017）将儿童中心课程列为[[Charter Schools|特许学校]]失败风险因素；《大西洋月刊》（Whitney, 2016）批评基尔帕特里克（William Heard Kilpatrick）削弱美国数学；赫希（Hirsch, 2010）指责儿童中心观念引发 1962–1980 年十二年级学业下滑及此后 [[National Assessment of Educational Progress|NAEP]] 停滞；埃弗斯（Evers, 1998）亦归咎进步主义造成美国数学落后。[[Argument_Zhao_2018_TeachersCollegePress_Ch08|(Zhao, 2018, Ch. 8, pp. 162–164, 167)]]
 
 > [!warning|limits] 适用局限
 > 进步主义教育高度依赖师资在[[Instructional Design|教学设计]]、情境创设与过程性评价上的专业素养，以及富有弹性的课程考核框架。在高度依赖统考分流、生师比悬殊或教师缺乏专业自主权的紧缩体制中，激进推行去结构化探究往往导致知识体系碎片化与学业差距拉大，甚至诱发向机械直接教学的反向回弹。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 601–603)]]
@@ -249,3 +255,4 @@ updated: 2026-12-07
 > - [[Argument_Cowen_2009_CE|Cowen (2009b)]] — 分析战后占领期美式进步教育在日德两国的[[Heterogeneity|异质性]]转译与抵抗。
 > - [[Argument_Yan_2025_JCS|Yan and Morris (2025)]] — 分析香港[[General Education|通识教育]]改革中政府如何将进步教育包装为“全球教育趋势”作为政策合法化修辞资源。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 记录意大利反法西斯教育哲学家兰伯托·博尔吉推动战后综合初中改革并依托跨大西洋刊物推介南欧草根经验的学术历程（pp. 20–21）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao (2018, Ch. 8)]] — 将进步主义与学术传统主义之争定性为历次教育战争的源头，并列呈现东亚仰慕与美国本土（福特汉姆、基尔帕特里克争议、赫希、埃弗斯）的双重评价（pp. 162–167）。

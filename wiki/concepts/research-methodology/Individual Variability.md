@@ -123,4 +123,4 @@ updated: 2026-12-23
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]] — 以瑞典教师能力纵向研究、ATI 传统、五项课堂负向交互实验及 18 项教育券随机试验，系统论证个体变异性是驱动同一教育干预同时制造收益与伤害的根本机制（pp. 123–141）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 借教师能力纵向研究、五项负向交互实验与 18 项教育券随机试验，将个体条件与处理交互确立为产生教育副作用的两大主因之一（pp. 123–141, 172）。

@@ -305,7 +305,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 > [!tip] 知识网络与子条目维护分流指引
@@ -654,5 +654,5 @@ updated: 2026-12-19
 > - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 考察可见的学习作为英美实证传统与德国[[Scientific Method|经验科学]]转型交汇产物的建构逻辑、三层证据评价、双循环转化机制及概率性[[Theory of Knowledge|知识论]]辩护。
 > - [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] — 梳理认知教育公司（Cognition Education）在新西兰商业化推广可见的学习升级版（Visible Learning Plus），并于2018年随国际化进程将该产品线出售给科文出版社（Corwin）的商业运作路径。
 > - [[Argument_Hattie_2016_npjSL|Hattie and Donoghue (2016)]] — 综合四源二阶元分析（328 项元分析、逾 1.89 万项研究），将可见的学习从静态因素排名推进至涵盖技能、意愿、热情与三阶段六层次的动态学习策略模型。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]] — 揭示政策界遗漏可见学习仅限学业成绩的限定声明，借生态隐喻剖析单维效应量榜单引发的[[Talent Suppression|人才压制]]与跨结果副作用（pp. 105–121）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 剖析单维效应量榜单引发的人才压制与跨结果副作用，并警示其圣杯光环与只报有效性忽视副作用可能重演 NCLB 式的热情消退（pp. 105–121, 169, 172）。
 

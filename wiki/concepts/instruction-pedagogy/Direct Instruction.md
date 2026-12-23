@@ -422,7 +422,7 @@ updated: 2026-12-23
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] — 评估独立直接教学与[[Infusion Approach|学科融入模式]]在[[Critical Thinking|批判性思维]]培养中的相对效应，揭示显性混合模式的最优性。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 从教育副作用视角深度反思直接教学与 Hattie [[Effect Size|效应量]]崇拜背后的生态代价。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Ch. 7]] — 剖析直接教学压制创造力与兴趣、损害内控学生及借高保真话语封堵教师平衡空间的副作用（pp. 59–79, 102–103, 118–121, 130, 151–154）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch03|Zhao (2018, Ch. 3)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Ch. 7]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 剖析创造力受损、内控学生吃亏、高保真限制及拒认副作用（pp. 59–79, 102–103, 118–121, 130, 151–154, 170）。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 对比英美[[Positivism|实证主义]]直接教学论与欧陆经典教学论（[[Didaktik]]）的[[Paradigm|范式]]差异。
 > - [[Argument_Park_2026_TSC|Park et al. (2026)]] — 多水平[[Meta-analysis|元分析]]证实显性直接教学在[[Creativity Training|创造力干预]]中的关键效能。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 比较[[Australian Curriculum|澳大利亚课程]]体系中显性教学与隐性期望对批判性思维的差异化影响。

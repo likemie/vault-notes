@@ -94,4 +94,4 @@ updated: 2026-12-23
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]] — 拆解 18 项随机分配教育券研究与跨城市追踪数据，从情境、学生、家长与学科四重变异论证双赢宣传背后的赢—输副作用（pp. 131–141）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao (2018, Ch. 6)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 拆解 18 项教育券随机试验揭示双赢宣传背后的赢—输分化，并强调项目评估须兼查其他能力、教师及未参与学生的负面影响（pp. 131–141, 177）。

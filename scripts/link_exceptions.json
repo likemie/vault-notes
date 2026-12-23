@@ -4700,5 +4700,15 @@
       "sentence": "……一旦政府伸手干预研究与知识生产，框死研究方法和认可标准，甚至一笔勾销整个研究领域，美国引以为傲的思想与学术自由也就遭到了重创。",
       "target": "wiki/methods/quantitative/Intervention Research.md"
     }
+  ],
+  "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md": [
+    {
+      "sentence": "**差异化替代图景** 现实情况可能是该项目对部分学生有效、对另一部分无影响、对还有一部分产生负面效应。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**缺乏强制检验与披露副作用的法规** 开发者与倡导者几乎只顾搜罗正面成效证据，连众多元分析综合研究（如 Hattie, 2008; Shakeel et al., 2016; 有效干预清算中心，What Works Clearinghouse，WWC，2014）都只聚焦证明或证伪有效性，使消费者无从得知潜在代价，难以在损害大于收益时果断拒用。",
+      "target": "wiki/concepts/educational-philosophy/Falsification.md"
+    }
   ]
 }
