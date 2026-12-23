@@ -4667,6 +4667,22 @@
     {
       "sentence": "**对象** 美国 1960 年代至 2010 年代的三轮数学战争、19 世纪至 21 世纪初的阅读战争、联邦部长停火呼吁与国家数学顾问委员会（National Mathematics Advisory Panel，NMAP）等共识机制、商业方案的万能话语与高保真度要求，以及当代新兴教育热潮。",
       "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "**1955 — Flesch 炮轰看词法，拼读首战告捷** Rudolf Franz Flesch 出版畅销书《约翰尼为何不会阅读》（*Why Johnny Can't Read*；Flesch, 1955），痛批全美学校和教材的阅读教法“全盘皆错，违背起码的逻辑与常识”，主张先教孩子“字母对应什么读音、怎么拼起来认词”（J.",
+      "target": "wiki/concepts/educational-philosophy/Philosophical Aesthetics.md"
+    },
+    {
+      "sentence": "**直接教学与自然拼读阵营** 主张老师领着系统讲授、把孤立技能练到滚瓜烂熟，先教字母发音和拼合解码；痛批对手抽空学科根基、违背常识，把学生成绩拉垮了。",
+      "target": "wiki/concepts/educational-philosophy/Decodification.md"
+    },
+    {
+      "sentence": "**探究式学习与全语言阵营** 主张以学生为中心自主探索、吃透数学概念，在句子和篇章的语境里整体认词；指责对手的题海死练和机械解码让学生只知其然、不知其所以然。",
+      "target": "wiki/concepts/curriculum/Knowledge-that and Know-how-to.md"
+    },
+    {
+      "sentence": "几乎所有教育研究都在忙着证明管不管用，同时报告疗效与不良后果的实证文献少之又少",
+      "target": "wiki/concepts/research-methodology/Document.md"
     }
   ]
 }

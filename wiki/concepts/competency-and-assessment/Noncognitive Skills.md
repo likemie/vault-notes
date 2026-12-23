@@ -95,6 +95,9 @@ updated: 2026-12-23
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao (2018, Ch. 5)]]
 > **高利害认知排位与机械教学对非认知素养的损耗** [[Yong Zhao|赵勇]]（Yong Zhao）援引既有实证研究（Duckworth & Yeager, 2015; Brunello & Schlotter, 2010; Levin, 2012）指出，非认知特质与个体经济、心理及生理福祉高度相关，这也是单纯的测验分数无法可靠预测个人与国家未来成功的原因（Baker, 2007; Goleman, 1995; Tienken, 2008; Zhao, 2016a）。由于非认知品质深受学校体验与价值导向塑造，在标准化测验压力下排他性追求认知技能会对其造成直接损害：例如中国许多学校按考分公开排名的做法虽能刺激刷分动机，却令除少数顶尖学生外的绝大多数学生自信受损；同样，[[Rote Learning|死记硬背]]与[[Direct Instruction|直接教学]]即便带来短期测验提分，也会因削弱学科本身的[[The Interesting|趣味性]]而导致学习兴趣与投入度流失。此外，从结果间的生态关系看，坚毅与成长型思维虽能单向促进学业成绩（Claro et al., 2016; Duckworth et al., 2007），学业成绩提升本身却缺少反向增进这类特质的证据。[[Argument_Zhao_2018_TeachersCollegePress_Ch05|(Zhao, 2018, pp. 112, 119–120)]]
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]]
+> **狭隘考分标尺遮蔽非认知副作用与新兴特质的万能药化风险** 当下教育政策、实证研究与学校评估普遍将教育结果窄化为少数科目的标准化测验分数，忽视了个人品质、兴趣、[[Creativity|创造力]]、[[Critical Thinking|批判性思维]]、自我调节、动机、心理福祉与投入度等同等重要乃至更关键的非认知结果（Duckworth & Yeager, 2015; Partnership for 21st Century Skills, 2007; Wagner, 2008, 2012; Zhao, 2016a）；只盯着考分使教育界无从察觉认知提分干预对品格与学习动机的潜在伤害。与此同时，[[Growth Mindset|成长型思维]]（Dweck, 2006）与[[Grit|坚毅]]（Duckworth et al., 2007; Duckworth & Yeager, 2015）等非认知构念近年被各国教育决策者捧为治愈低学业成绩的新一代万能药，其实效同样遭到实证质疑（Credé et al., 2017），亟须纳入效果与副作用并重的审视框架。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 157–159)]]
+
 ---
 
 > [!concept-proposition] 命题二｜教师的非认知与社交能力对不同基础学生具有差异化补偿效应
@@ -112,7 +115,7 @@ updated: 2026-12-23
 > | [[Academic Achievement]] | 概念 | 与非认知特质构成教育结果的两大核心维度，排他性追求认知学业分数可能损伤非认知发展。[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|(Zhao, 2018, pp. 119–120)]] |
 > | [[Side Effects]] | 概念 | 自信、学习兴趣与投入度等非认知品质受损是标准化认知干预最常见的隐性副作用之一。[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|(Zhao, 2018, pp. 119–121)]] |
 > | [[Social-Emotional Learning]] | 概念 | 社会情感能力是非认知特质谱系中与心理福祉和人际协作紧密相连的核心子域。[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|(Zhao, 2018, pp. 109–110, 120)]] |
-| [[Teacher Quality]] | 概念 | 瑞典纵向研究表明教师社交等非认知能力对学困生具有独特补偿效应。[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|(Zhao, 2018, p. 123)]] |
+> | [[Teacher Quality]] | 概念 | 瑞典纵向研究表明教师社交等非认知能力对学困生具有独特补偿效应。[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|(Zhao, 2018, p. 123)]] |
 > | [[Grit]] | 概念 | 属于典型的非认知个人特质，已有证据表明其可单向促进学业表现。[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|(Zhao, 2018, pp. 112, 120)]] |
 > | [[Growth Mindset]] | 理论 | 属于常被引述的非认知特质之一，能改善学业结果并支撑长期发展。[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|(Zhao, 2018, pp. 110, 112, 120)]] |
 > | [[Self-Determination Theory]] | 理论 | 理论所关注的自主性与自我决定属于非认知核心维度，并与心理福祉呈互利增强关系（Ryan & Deci, 2017）。[[Argument_Zhao_2018_TeachersCollegePress_Ch05\|(Zhao, 2018, pp. 112, 120–121)]] |
@@ -120,4 +123,4 @@ updated: 2026-12-23
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress|Zhao (2018)]] — 剖析备考挤占非认知培养（[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]）、排名与应试教学对自信与兴趣的副作用（[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]）及教师社交能力对学困生的补偿效应（[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]]）。
+> - [[Argument_Zhao_2018_TeachersCollegePress|Zhao (2018)]] — 剖析备考挤占非认知培养（[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]）、排名与应试对自信与兴趣的副作用（[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]）、教师社交能力对学困生补偿效应（[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]]），以及考分窄化遮蔽非认知副作用与坚毅等构念万能药化风险（[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Ch. 7]]）。
