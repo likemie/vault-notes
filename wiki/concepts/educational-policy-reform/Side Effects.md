@@ -181,6 +181,9 @@ updated: 2026-12-23
 > [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]]
 > **教育界系统忽视副作用的四重原因与“蛇油时代”困境** 对比现代医学借摒弃 19 世纪万能灵药与蛇油而实现转型，教育界仍普遍拒斥干预会带来伤害的可能，连[[What Works Clearinghouse|有效干预清算中心]]（WWC, 2014）也只要求报告干预的有效程度而未规定报告副作用。这一长期盲区源于四重因素叠加：其一，对普适万能方案的执念；其二，社会普遍将教育视作纯粹良善之物，极少将其与损害相联；其三，教育造成的伤害常需很长时间才得以显现或感知，难以即时观测；其四，政策与研究对教育结果的界定过度局限于少数科目的标准化测验分数，遮蔽了对个人品质、兴趣、创造力、批判性思维、自我调节、动机、心理福祉与投入度等重要目标的潜在损害（Duckworth & Yeager, 2015; Partnership for 21st Century Skills, 2007; Wagner, 2008, 2012; Zhao, 2016a）。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, pp. 156–160)]]
 
+> [!claim] [[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao (2018, Ch. 8)]]
+> **副作用研究的四方行动路线图及其自身副作用** 借鉴美国借《[[Pure Food and Drug Act of 1906|1906 年纯净食品和药品法]]》及后续法规完成医药转型的历史，赵勇面向四类主体提出倡议：公众与消费者在采购与选校时主动索要副作用信息；各级政府推动[[What Works Clearinghouse|有效干预清算中心]]（WWC）纳入负面效果、由[[Institute of Education Sciences|教育科学研究院]]（IES）与[[National Science Foundation|国家科学基金会]]（NSF）资助副作用方法论与测量研究，并鼓励州与学区要求厂商披露风险；教育研究者修订[[American Educational Research Association|美国教育研究学会]]（AERA）伦理守则以主动预期和调查负面后果，期刊要求同步报告主效应与副作用；媒体与社交媒体在报道中并置疗效与副作用。赵勇同时提醒，这些建议自身也可能带来监管加重、资源负担增加与信息过载导致决策迟滞等新副作用，而着手应对这些新代价本身便意味着教育进步。[[Argument_Zhao_2018_TeachersCollegePress_Ch08|(Zhao, 2018, Ch. 8, pp. 174–179)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -267,5 +270,5 @@ updated: 2026-12-23
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 在《教育变革杂志》系统奠定教育副作用的理论架构，结合直接教学、东亚 PISA 表现与 NCLB 案例剖析“什么有效可能同时有害”，提出 6 项治理行动准则。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Ch. 3]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Ch. 7]] — 借 NCLB、[[Reading First|阅读优先]]、直接教学、东亚体系、可见的学习、教育券以及数学与阅读战争，论证政策、课堂、系统、多维结果、个体变异与教育钟摆层面的副作用（pp. 15–160）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Ch. 2]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch03|Ch. 3]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch05|Ch. 5]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch06|Ch. 6]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Ch. 7]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 借 NCLB、[[Reading First|阅读优先]]、直接教学、东亚体系、可见的学习、教育券、数学与阅读战争及行动倡议，论证副作用的成因、监测缺失与改革路径（pp. 15–179）。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 系统综合 109 项研究，引入萨尔伯格公共卫生类比，论证循证教育治理必须尊重教师对教学副作用的审慎警惕并赋能专业裁量权。
