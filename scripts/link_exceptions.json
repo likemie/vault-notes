@@ -4654,5 +4654,15 @@
       "sentence": "**教育券样本的高度同质性** 现有教育券随机分配研究大多聚焦城市低收入少数族裔学生群体；若将其推广至更广泛的社会阶层与地域群体，个体与家庭层面的差异幅度只会进一步扩大。",
       "target": "wiki/concepts/science-policy/Homophily.md"
     }
+  ],
+  "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md": [
+    {
+      "sentence": "尽管心理学、神经科学与认知科学不断进步，美国中小学数学与阅读教育却在数百年间反复爆发同样的范式战争，官方呼吁停火、寻找中间路线与组建专家共识小组为何屡屡失灵？",
+      "target": "wiki/concepts/educational-philosophy/Paradigm Wars.md"
+    },
+    {
+      "sentence": "这种执念借赢家通吃、封堵教师自主空间、选择性报喜和固守旧策，不断为下一次钟摆反转埋雷；再加上教育自带良善光环、负面损害潜伏期长，且评价体系只盯着标准化测验分数，教育界迄今停留在忽视副作用的蛇油时代。",
+      "target": "wiki/concepts/competency-and-assessment/Incubation.md"
+    }
   ]
 }

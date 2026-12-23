@@ -10,9 +10,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 7
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 14
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
 org_type: "government-advisory-panel"
 headquarters: "Washington, D.C., USA"
@@ -24,8 +24,15 @@ tags:
   - theme/evidence-based-education
 related_concepts:
   - "[[Math Wars]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Knowledge Legitimacy]]"
+  - "[[Evidence Standards]]"
+  - "[[Knowledge Production]]"
+  - "[[Analytical Stance]]"
   - "[[Side Effects]]"
   - "[[Educational Pendulum Swings]]"
+  - "[[Champ]]"
+  - "[[Effective Teaching]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -55,18 +62,18 @@ updated: 2026-12-23
 ---
 
 > [!timeline] 组织发展历程
-> - **2006 — 总统行政令创设** 布什总统签署行政令组建国家数学顾问委员会，明确要求其推荐经证实有效且基于证据的数学教学法，以普遍提升全美学生数学成绩。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 150–151)]]
+> - **2006 — 总统行政令创设** 布什总统签署行政令组建国家数学顾问委员会，明确要求其推荐经证实有效且基于证据的数学教学法，以普遍提升全[[Philosophical Aesthetics|美学]]生数学成绩。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 150–151)]]
 > - **2008 — 最终报告发布与学界强烈反弹** 委员会正式发布最终报告，随即引发数学教育研究界迅速而广泛的批评；斯坦福大学教授 Jo Boaler 撰文抨击报告忽视数学教育研究领域（Boaler, 2008），委员会未能如预期终结数学战争。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 150)]]
 
 ---
 
 > [!debates] 核心争议交锋
 >
-> > [!axis] 政府控制专家构成与知识合法性争议
-> > 围绕联邦行政令组建专家小组裁定数学教学证据标准的做法，学界对行政权力介入学术知识生产提出了尖锐质疑。
+> > [!axis] 政府控制专家构成与[[Knowledge Legitimacy|知识合法性]]争议
+> > 围绕联邦行政令组建专家小组裁定数学教学[[Evidence Standards|证据标准]]的做法，学界对行政权力介入学术[[Knowledge Production|知识生产]]提出了尖锐质疑。
 > >
 > > - **联邦政策立场（National Mathematics Advisory Panel, 2008）** 假定可通过专家小组整合科学证据，提炼适用于全体美国学生的有效数学教学处方，以此跨越阵营对立。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 149, 151)]]
-> > - **学术自主批判立场（Boaler, 2008, p. 592）** 指出政府控制了委员会成员构成（由教育保守派而非数学教育研究者主导），并限定了公共领域可接受的知识与研究方法形式，致使整个数学教育研究领域被否定，严重损害学术思想与探究自由。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 150)]]
+> > - **学术自主[[Analytical Stance|批判立场]]（Boaler, 2008, p. 592）** 指出政府控制了委员会成员构成（由教育保守派而非数学教育研究者主导），并限定了公共领域可接受的知识与研究方法形式，致使整个数学教育研究领域被否定，严重损害学术思想与探究自由。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, p. 150)]]
 >
 > > [!axis] 万能方案预设与共识路线失灵
 > > [[Yong Zhao]] 将国家数学顾问委员会与[[National Reading Panel|国家阅读委员会]]并列分析，指出委员会的行政授权本身预设了一套推荐方案适用于全体美国学生的万能方案假设，忽视不同学生与情境的差异以及潜在[[Side Effects|副作用]]，因此既未能达成真正共识，也未能终止[[Educational Pendulum Swings|教育钟摆]]。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 149–151)]]
@@ -74,7 +81,7 @@ updated: 2026-12-23
 > [!citation-card] Boaler 抨击官方委员会把持人选、排斥学界声音（Boaler, 2008, p. 592）
 > 国家数学顾问委员会的报告暴露出一个事实：政府一手包办了评审人选（委员会由教育保守派把持，数学教育学者靠边站），还划定了公共领域只认哪些知识。委员会照着官方指令行事，将整个数学教育研究领域置之不理，传递出的信号很清楚：探寻儿童学习规律时，什么知识才算合法，由政府说了算，学术研究者无权置喙。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Boaler, 2008, p. 592, 引自 Zhao, 2018, Ch. 7, p. 150)]]
 >
-> *The National Mathematics Advisory Panel's report presents a case of a government controlling not only the membership of a panel chosen to review research—a panel dominated by educational conservatives rather than mathematics researchers—but the forms of knowledge admissible in the public domain. In its adherence to government directions, resulting in the disregard of the field of mathematics education research, the Panel's report communicates the view that the government, rather than academic researchers, should decide on the forms of knowledge that are legitimate in our pursuit of understandings about ways to help children learn.*
+> *The National Mathematics Advisory Panel's report presents a case of a government controlling not only the membership of a panel chosen to review research—a panel dominated by educational conservatives rather than mathematics researchers—but the forms of knowledge admissible in the public domain. In its adherence to government directions, resulting in the disregard of the [[Champ|field]] of mathematics education research, the Panel's report communicates the view that the government, rather than academic researchers, should decide on the forms of knowledge that are legitimate in our pursuit of understandings about ways to help children learn.*
 
 ---
 
@@ -84,7 +91,7 @@ updated: 2026-12-23
 > |:-----|:-----|:-----|
 > | [[Math Wars]] | Concept | 该委员会受命调停却未能平息的美国数学教学周期性争端。 |
 > | [[Educational Pendulum Swings]] | Concept | 该委员会共识路径受挫所印证的教育政策钟摆困境。 |
-> | [[Side Effects]] | Concept | 委员会单向追问证实有效教学法时遗漏的干预负面后果维度。 |
+> | [[Side Effects]] | Concept | 委员会单向追问证实[[Effective Teaching\|有效教学]]法时遗漏的干预负面后果维度。 |
 > | [[National Reading Panel]] | Fact (Organization) | 同为联邦政府设立、旨在通过科学共识平息学科教学战争的平行专家委员会。 |
 > | [[National Council of Teachers of Mathematics]] | Fact (Organization) | 在美国数学教育标准与共识争议中扮演关键角色的专业教师组织。 |
 

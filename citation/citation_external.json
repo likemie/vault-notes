@@ -23611,8 +23611,6 @@
     "O’Malley, 2016": "O’Malley, 2016",
     "P. David Miller (1989)": "P. David Miller, 1989",
     "P. David Miller, 1989": "P. David Miller, 1989",
-    "P. David Pearson (1989)": "P. David Pearson, 1989",
-    "P. David Pearson, 1989": "P. David Pearson, 1989",
     "P. Davies (2007)": "P. Davies, 2007",
     "P. Davies, 2007": "P. Davies, 2007",
     "P. Lamb (1972)": "P. Lamb, 1972",
@@ -112302,7 +112300,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
+        "wiki/concepts/instruction-pedagogy/Reading Wars.md"
       ],
       "title": "Why Johnny can’t read: And what you can do about it"
     },
@@ -126587,7 +126586,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
+        "wiki/concepts/instruction-pedagogy/Reading Wars.md"
       ],
       "title": "On their own in reading (Rev. ed.)"
     },
@@ -211451,21 +211451,6 @@
       ],
       "title": ""
     },
-    "P. David Pearson, 1989": {
-      "aliases": [
-        "P. David Pearson, 1989",
-        "P. David Pearson (1989)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "P. David Pearson, 1989"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Reading Wars.md"
-      ],
-      "title": ""
-    },
     "P. Davies, 2007": {
       "aliases": [
         "P. Davies, 2007",
@@ -215007,7 +214992,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md"
+        "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
+        "wiki/concepts/instruction-pedagogy/Reading Wars.md"
       ],
       "title": "Reading the whole-language movement"
     },
