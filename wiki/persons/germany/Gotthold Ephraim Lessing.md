@@ -112,7 +112,7 @@ updated: 2026-12-07
 > - **先验美学对话者** [[Immanuel Kant|伊曼努尔·康德]] — 康德赞同莱辛关于艺术终极在于愉悦而非求真的论断，并在《判断力批判》§51 中直接沿袭莱辛在《拉奥孔》中关于空间造型艺术与时间诗歌的分类框架。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22, 34–35)]]
 > - **后世美学对话者** [[Friedrich Wilhelm Joseph Schelling|谢林]] — 谢林中期提出的“完美瞬间”说与莱辛《拉奥孔》反对展示顶点高潮的留白原则形成对照，而其艺术与宗教合一论则直接承接莱辛。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 79, 81)]]
 > - **学派后继** [[Karl Wilhelm Ferdinand Solger|索尔格]] — 承接莱辛关于宗教与艺术内在相通的思想，并在浪漫派语境下推进反讽与神圣性的讨论。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 81)]]
-> - **接受论转化** [[Georg Lukács|格奥尔格·卢卡奇]] — 借用莱辛《汉堡剧评》对卡塔西斯的解释，拒绝康德无利害美学并重构悲剧的伦理皈依力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 165–166)]]
+> - **审美欣赏转化** [[Georg Lukács|格奥尔格·卢卡奇]] — 借用莱辛《汉堡剧评》对卡塔西斯的解释，拒绝康德无利害美学并重构悲剧的伦理转变力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 165–166)]]
 
 ---
 
@@ -121,7 +121,7 @@ updated: 2026-12-07
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Philosophical Aesthetics\|哲学美学]] | 概念 | 以《拉奥孔》确立基于媒介符号特性的空间艺术与时间艺术分界标准。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 18)]] |
-> | [[Catharsis\|卡塔西斯]] | 概念 | 在《汉堡剧评》中将其界定为激情向德性技能的转化，后被卢卡奇用于重构伦理皈依。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 165–166)]] |
+> | [[Catharsis\|卡塔西斯]] | 概念 | 在《汉堡剧评》中将其界定为激情向德性技能的转化，后被卢卡奇用于重构伦理转变。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 165–166)]] |
 > | [[Identity Philosophy\|同一哲学]] | 理论 | 其“完美瞬间”说与莱辛《拉奥孔》反对展示顶点的原则形成对照，而艺术与宗教同源说则呼应莱辛。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 79, 81)]] |
 > | [[Moses Mendelssohn\|莫泽斯·门德尔松]] | 人物 | 挚友与思想伙伴，其符号分类理论构成《拉奥孔》界定诗画界限的直接理论基石。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 18)]] |
 > | [[Immanuel Kant\|伊曼努尔·康德]] | 人物 | 赞同其艺术终极在于愉悦的论断，并在优美艺术分类中吸收其空间与时间艺术框架。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 22, 34–35)]] |
