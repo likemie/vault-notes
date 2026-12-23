@@ -80,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-26
-updated: 2026-12-19
+updated: 2026-12-24
 ---
 
 ---
@@ -144,7 +144,7 @@ updated: 2026-12-19
 > [!citation-card] NRC 报告揭示的跨州自设标准反差
 > 一份美国国家科学研究委员会（NRC, 2008）的标志性报告聚焦了核心议题，并将两条至关重要的实证研究线索带入政策界的视野。其一是波特等学者对 31 个州课程标准的微观分析；其二则是揭示出各州及格线的巨大鸿沟——一个在北卡罗来纳州被判定为‘熟练合格’的学生，如果举家搬迁到相邻的南卡罗来纳州，就会因为南卡自设的及格线更高而被直接判定为需要参加[[Cram Schools|补习班]]的‘不合格’行列。这种在州考与 [[National Assessment of Educational Progress|NAEP]] 之间的落差，为倡导通用标准的[[Policy Entrepreneur|政策企业家]]提供了说服两党州长打破现状的最强有力证据。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 10)]]
 >
-> *A National Research Council (NRC) report sharpened the issues and brought two important lines of research to the attention of the policy community.... One was research by Andrew Porter and his colleagues... A telling example was that a North Carolina student performing at the proficient level might be below the proficient level in South Carolina, with the possibility of having to attend a remedial class because South Carolina's proficiency standard was higher (National Research Council 2008, 23). [[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, p. 10)]]*
+> *A National Research Council (NRC) report sharpened the issues and brought two important lines of research to the attention of the policy community.... One was research by Andrew Porter and his colleagues... A telling example was that a North Carolina student performing at the proficient level might be below the proficient level in South Carolina, with the possibility of having to attend a remedial class because South Carolina's proficiency standard was higher (National Research Council 2008, 23).*
 
 ---
 
@@ -189,11 +189,11 @@ updated: 2026-12-19
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Common Core State Standards]] | 政策事实 | NRC 报告为其提供顶层循证合法性与学术论据支撑的旗舰课程改革。 |
-> | [[Swedish Schools Inspectorate]] | 组织机构 | 其督导中研究者面临被收编的困境鲜活印证了 NRC（2012）关于学者介入政策竞技场的两难论断。 |
-> | [[Hunt Institute]] | 智库机构 | 亨特州长通过该所主动商请 NRC 召开两次开创性研讨会的跨界枢纽。 |
 > | [[National Assessment of Educational Progress]] | 评估事实 | NRC 研讨会深度动员并分析其跨州刻度映射数据的国家测评黄金公尺。 |
+> | [[Swedish Schools Inspectorate]] | 组织机构 | 其督导中研究者面临被收编的困境鲜活印证了 NRC（2012）关于学者介入政策竞技场的两难论断。 |
 > | [[National Governors Association]] | 组织机构 | 汲取 NRC 证据报告并联合发起全国学术标准的州长最高政治实体。 |
 > | [[Council of Chief State School Officers]] | 组织机构 | 根据 NRC 梳理的问责文献确立去政治化实证起草原则的官僚联盟。 |
+> | [[Hunt Institute]] | 智库机构 | 亨特州长通过该所主动商请 NRC 召开两次开创性研讨会的跨界枢纽。 |
 > | [[Social Science as Legitimation Alibi]] | 概念 | NRC（2012）深入剖析的研究被政策体系工具化挪用的合法化借口机制。 |
 > | [[Research Utilization]] | 概念 | NRC 持续研究与实践的科学证据在公共政策与教育治理中的转化应用过程。 |
 
