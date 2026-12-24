@@ -23551,6 +23551,8 @@
     "Otto & Thiersch, 2011": "Otto & Thiersch, 2011",
     "Otto Bauer (1907)": "Otto Bauer, 1907",
     "Otto Bauer, 1907": "Otto Bauer, 1907",
+    "Otto Pöggeler (1963)": "Otto Pöggeler, 1963",
+    "Otto Pöggeler, 1963": "Otto Pöggeler, 1963",
     "Otto et al. (2009)": "Otto et al., 2009",
     "Otto et al. (2019)": "Otto et al., 2019",
     "Otto et al., 2009": "Otto et al., 2009",
@@ -27247,6 +27249,8 @@
     "Sandoval & Reiser, 2004": "Sandoval & Reiser, 2004",
     "Sandoval (2016)": "Sandoval, 2016",
     "Sandoval, 2016": "Sandoval, 2016",
+    "Sandra Lee Bartky (1981)": "Sandra Lee Bartky, 1981",
+    "Sandra Lee Bartky, 1981": "Sandra Lee Bartky, 1981",
     "Sandra Nutley (2003)": "Sandra Nutley, 2003",
     "Sandra Nutley, 2003": "Sandra Nutley, 2003",
     "Sandra Stotsky (2010)": "Sandra Stotsky, 2010",
@@ -211120,6 +211124,21 @@
       ],
       "title": ""
     },
+    "Otto Pöggeler, 1963": {
+      "aliases": [
+        "Otto Pöggeler, 1963",
+        "Otto Pöggeler (1963)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Otto Pöggeler, 1963"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md"
+      ],
+      "title": ""
+    },
     "Otto et al., 2009": {
       "aliases": [
         "Otto et al., 2009",
@@ -238673,6 +238692,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/educational-philosophy/Cognitive Constructivism.md"
+      ],
+      "title": ""
+    },
+    "Sandra Lee Bartky, 1981": {
+      "aliases": [
+        "Sandra Lee Bartky, 1981",
+        "Sandra Lee Bartky (1981)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sandra Lee Bartky, 1981"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md"
       ],
       "title": ""
     },
