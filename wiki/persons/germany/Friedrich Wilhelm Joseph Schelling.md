@@ -85,7 +85,7 @@ related_facts:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 ---
@@ -136,10 +136,10 @@ updated: 2026-12-24
 
 > [!influence-path] 影响路径
 > - **理论路径** 翻转[[Immanuel Kant|康德]]（Immanuel Kant）“[[Natural Beauty|自然美]]高于艺术美”的等级秩序，主张艺术美才是评判自然美的原则与规范，直接启发[[Karl Wilhelm Ferdinand Solger|索尔格]]（Karl Wilhelm Ferdinand Solger）的艺术[[Philosophical Aesthetics|美学]]；其中期将理念与感性光辉结合的观点则先声夺人地指向黑格尔“美是[[Sensual Appearance of the Idea|理念的感性显现]]”之界定，而其新柏拉图主义“[[Perfect Moment|完善瞬间]]”理论亦呼应詹姆斯·乔伊斯（James Joyce）、弗吉尼亚·伍尔夫（Virginia Woolf）与马塞尔·普鲁斯特（Marcel Proust）等现代主义诗学。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 73, 79)]]
-> - **跨领域传播** 将艺术确立为先于并支撑科学真理的“真理的工具”（*organon* of truth），在 20 世纪直接开启了[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）“真理之发生”与“艺术之谜”、[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）诠释学[[Aesthetic Truth|艺术真理]]论（作品共享真理的宁静归宿效果贴近谢林理智直观）以及[[Theodor Adorno|西奥多·阿多诺]]（Theodor W. Adorno）、[[Max Horkheimer|马克斯·霍克海默]]（Max Horkheimer）对[[Instrumental Rationality|工具理性]]的激进批判。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 85–86)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 175, 181–182, 185–189, 193)]]
+> - **跨领域传播** 将艺术确立为先于并支撑科学真理的“真理的工具”（*organon* of truth），在 20 世纪直接开启了[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）“真理之发生”与“艺术之谜”、[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）诠释学[[Aesthetic Truth|艺术真理]]论（作品共享真理的宁静归宿效果贴近谢林理智直观）以及[[Theodor Adorno|西奥多·W·阿多诺]]（Theodor W. Adorno）、[[Max Horkheimer|马克斯·霍克海默]]（Max Horkheimer）对[[Instrumental Rationality|工具理性]]的激进批判；不过汉默迈斯特指出，阿多诺虽暗中承接谢林真理工具传统并在艺术真理上站在谢林一边反驳康德，却借反享乐律令抽干了谢林新柏拉图主义的完满与欢愉，将昔日范式缩减成一道暗影。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 85–86)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 175, 181–182, 185–189, 193)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194, 205, 210–211)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — 第 4 章重构谢林美学演进（pp. 62–86）；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]析其反拨康德；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]对比其共时体系与黑格尔历史美学（pp. 88–90, 99）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔与伽达默尔重续。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]重构谢林美学；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2]]、[[Argument_Hammermeister_2002_Cambridge_Ch05|5 章]]析其反拨康德与黑格尔对比；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]析海德格尔、伽达默尔及阿多诺对谢林范式的隐性重续。
 
 ---
 
@@ -150,7 +150,7 @@ updated: 2026-12-24
 > - **同窗／后续转向者** [[Georg Wilhelm Friedrich Hegel]] — 图宾根同窗与早期思想同侪；黑格尔反转谢林《体系》中“艺术高于哲学”的排序，并以历史发展观取代谢林《艺术哲学》的共时体系秩序，拒绝其面向未来的新神话三段式（[[Heinrich Gustav Hotho|霍托]]在编订讲演录时进一步放大了黑格尔对谢林学派的批评，而《哲学科学百科全书》§560 相对温和）。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 82, 86)]]; [[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 88–90, 99, 228 n.12)]]
 > - **浪漫派同侪** [[Friedrich Schlegel]] — 耶拿浪漫派核心成员，共同推动浪漫美学与[[New Mythology|新神话]]构想，但在是否坚持哲学体系上存在分歧。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–63, 65–66, 76–77)]]
 > - **追随与对话者** [[Karl Wilhelm Ferdinand Solger]] — 同样捍卫体系哲学并继承谢林“美只存在于艺术之中”的命题。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 63, 73, 81)]]
-> - **20 世纪隐性继承者** [[Martin Heidegger]]与[[Hans-Georg Gadamer]] — 二人均在表面拒斥唯心论美学的同时，暗中重续谢林 1800 年《先验唯心论体系》将艺术视作高于科学命题正确性之真理工具的范式。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 175, 185–189, 193)]]
+> - **20 世纪隐性继承者** [[Martin Heidegger]]、[[Hans-Georg Gadamer]]与[[Theodor Adorno]] — 三人均在表面淡化浪漫主义渊源的同时，暗中重续谢林 1800 年《先验唯心论体系》将艺术视作“真理的工具”的范式；其中阿多诺虽站在谢林一边反对康德无利害愉悦，却因反享乐律令与否定独断将谢林范式缩减为昔日风貌的一道暗影。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 175, 185–189, 193)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194, 205, 208, 210–211, 241 n.1)]]
 
 ---
 

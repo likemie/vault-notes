@@ -59,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-12-15"
-updated: 2026-12-17
+updated: 2026-12-25
 ---
 
 ---
@@ -86,6 +86,7 @@ updated: 2026-12-17
 > - **1768–1795 — 德国启蒙与古典主义重续（莱辛、席勒）** 莱辛在《古人如何描绘死亡》中得出“真正宗教处处引领人重返美”的新柏拉图主义结论；席勒则吸收普罗提诺美爱合一学说建构以爱调和主客的[[Aesthetic Education|美育]]思路。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55)]]；[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 81)]]
 > - **1802–1807 — 谢林中期转向与基督教改造** 谢林在《[[Philosophy of Art|艺术哲学]]》与《[[On the Relation of the Visual Arts to Nature|论造型艺术与自然的关系]]》中全面转向新柏拉图主义，将艺术界定为理念映象、提出“[[Perfect Moment|完善瞬间]]”与丑之匮乏论，并以基督教“虚己”（*kenosis*）的创作之苦对照普罗提诺的无痛流溢。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 78–82)]]
 > - **1815–1830s — 索尔格与黑格尔的发展** 索尔格在《埃尔温》与《美学讲演录》中重申宗教与艺术相互依存并发展出悲剧性反讽；黑格尔延续感性与理智和解传统，将美界定为“理念的感性显现”，同时赋予其历史辩证演进维度。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 80–82)]]；[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
+> - **1970 — 阿多诺对谢林新柏拉图主义范式的幽暗缩减** 汉默迈斯特指出，[[Theodor Adorno|阿多诺]]在《[[Aesthetic Theory|美学理论]]》中虽重续谢林将艺术视作真理工具的传统，却把艺术真理局限于幽暗的否定并禁绝一切享乐，抽干了谢林新柏拉图主义与[[The Absolute|绝对者]]相遇时所蕴含的完满与欢愉。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 211)]]
 
 ---
 
@@ -140,7 +141,7 @@ updated: 2026-12-17
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 古代晚期至 19 世纪德国唯心论及部分现代主义诗学（如“完善瞬间”传统）中以理念、超越性与形式完满为核心的美学思想。
 > - **成立条件** 预设了先于并高于经验感官世界的永恒理念或绝对秩序。
-> - **解释不足** 哈默迈斯特转述[[Manfred Frank|曼弗雷德·弗兰克]]指出，当谢林在中期新柏拉图主义转向中赋予哲学家以概念阐释艺术之权时，便与“艺术的无限可阐释性”及“[[The Absolute|绝对者]]不可概念化”产生体系矛盾；此外，单纯将丑界定为理念匮乏，难以解释现代艺术中丑与断裂体验的积极批判力量。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 81–82)]]
+> - **解释不足** 汉默迈斯特转述[[Manfred Frank|曼弗雷德·弗兰克]]指出，当谢林在中期新柏拉图主义转向中赋予哲学家以概念阐释艺术之权时，便与“艺术的无限可阐释性”及“[[The Absolute|绝对者]]不可概念化”产生体系矛盾；此外，单纯将丑界定为理念匮乏，难以解释现代艺术中丑与断裂体验的积极批判力量。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 81–82)]]
 > - **不能直接推出** 不能直接用作经验艺术史或当代大众文化消费的实证解释工具，亦不能忽视黑格尔以[[Post-histoire|后历史]]辩证法与现代性批判对超验理念论的根本改写。
 
 ---
@@ -159,4 +160,4 @@ updated: 2026-12-17
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论席勒美爱合一溯源；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论谢林新柏拉图主义转向与秘传模仿论；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论黑格尔延续感性理智和解传统。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论席勒美爱合一；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论谢林新柏拉图转向与秘传模仿；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论黑格尔和解传统；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]对照阿多诺幽暗真理与谢林新柏拉图完满欢愉（p. 211）。

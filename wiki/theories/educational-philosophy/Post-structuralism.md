@@ -61,7 +61,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-21
+updated: 2026-12-25
 ---
 
 ---
@@ -87,6 +87,7 @@ updated: 2026-12-21
 > - **1960s–1970s — 哲学确立** 德里达提出延异与解构，福柯确立话语机制与微观权力学说，标志着反本质主义与文本转向的形成。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, pp. 28–29)]]
 > - **1987 — 理性论辩** 于尔根·[[Jürgen Habermas|哈贝马斯]]（Jürgen Habermas）在《现代性的哲学话语》中指责后结构主义陷入总体化怀疑与表演性自相矛盾，捍卫[[Communicative Rationality|交往理性]]规范性。
 > - **1990s — 教育研究质性转向** 伯曼与帕克（Burman & Parker, 1993）推进[[Discourse Analysis|话语分析]][[Operationalization|操作化]]，教育社会学广泛运用后结构视角分析学校规训、性别表演与政策文本。
+> - **2002 — 当代美学中的尼采反唯心主义复兴** 凯·汉默迈斯特（Kai Hammermeister）在《德国美学传统》结语中将后结构主义列为当代五股美学复兴潮流之一，指出米歇尔·福柯及其德美追随者复兴了[[Friedrich Nietzsche|尼采]]的反唯心主义，再度拓宽美学疆域以解答自我意识、认知以及政体本质等传统哲学谜题。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 213–214)]]
 > - **2010s — 多重视角网络与方法论整合** 弗朗西斯（Francis, 2010）与 [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al. (2011)]] 将后结构主义系统阐释为连接参与者、研究者、受众与读者的[[Reflective Thinking|反思性探究]]框架。
 
 ---
@@ -187,3 +188,4 @@ updated: 2026-12-21
 > [!evidence-grid-a|notitle]
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al. (2011, Ch. 1, pp. 28–29)]] — 阐发后结构主义在教育探究中的特征：反思结构功能主义、视数据为文本话语、解构意义特权。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 从新物质主义与后人类视角批评部分后结构主义的物质话语化倾向，指出全球变暖等物质现实独立于人类立场而发生（p. 189）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch10|Hammermeister (2002)]] — 全书结语将福柯及其德美追随者的后结构主义美学归为复兴尼采反唯心主义的当代五大路径之一，借拓宽美学疆域回应自我意识、认知与政体本质等哲学谜题（pp. 213–214）。

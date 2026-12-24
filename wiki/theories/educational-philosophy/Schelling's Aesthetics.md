@@ -68,7 +68,7 @@ related_theories:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 ---
@@ -95,6 +95,7 @@ updated: 2026-12-24
 > - **1802–1807 — 《艺术哲学》与同一哲学版本（新柏拉图主义转向）** 艺术不再居于哲学体系顶点而须依赖哲学家阐释；创作主体由个体天才转向整个民族；美与[[The Sublime|崇高]]被纳入理念（*Urbild*）与混沌的形而上学框架，艺术并被赋予与宗教不可分割的纽带。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 77–82)]]
 > - **后期 — 基督教《启示哲学》批判阶段** 谢林从基督教哲学立场出发，对世俗艺术创作采取审慎甚至排斥的态度，视之为“世俗与异教的”。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 66)]]
 > - **20 世纪 — [[Phenomenology|现象学]]与诠释学的隐性复兴** [[Martin Heidegger|海德格尔]]与[[Hans-Georg Gadamer|伽达默尔]]在表面拒斥唯心论并掩盖浪漫主义渊源的同时，重续谢林 1800 年《体系》将艺术确立为“真理的工具”（*organon* of truth）、高于科学命题正确性（*Richtigkeit*）的[[Paradigm|范式]]：海德格尔以“艺术之谜”与大地延续艺术不可概念化的深度，并在诗思高下上多数时候令艺术胜出；伽达默尔则明确确立艺术已抵达宁静完满归宿（*telos*），其作品共享真理的效果与谢林的理智直观极为相近。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 175, 181–182, 185–189, 192–193)]]
+> - **1966–1970 — 阿多诺对谢林范式的隐性承接与暗影化缩减** [[Theodor Adorno|阿多诺]]在《[[Aesthetic Theory|美学理论]]》中虽数次赞许谢林，却未明言自己深深依仗谢林“真理的工具”观念（彼得·乌韦·霍亨达尔 Hohendahl, 1990 与克里斯托夫·门克 Menke, 1998 亦顺势淡化其谢林与浪漫派渊源），反倒让同黑格尔的较量始终站在台前；他在艺术真理问题上站在谢林一边批驳康德无利害愉悦，却因把艺术实践化约为说“不”、把认知真理局限于否定并禁绝享乐，抽干了谢林新柏拉图主义与绝对者相遇时的完满与欢愉，将昔日“真理、艺术与欢愉”相连的范式缩减成一道暗影。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194, 205, 208, 210–211, 241 n.1)]]
 
 ---
 
@@ -159,9 +160,9 @@ updated: 2026-12-24
 > > 谢林与浪漫派将艺术的认识论功能推至最高位，使本体论居于次位并否定实践功能，这一转向引发了关于哲学自身命运的持续争论。
 > >
 > > - **黑格尔与汉默迈斯特** 指出浪漫派美学使“哲学在某种程度上遭到亏待”（shortchanged），引发后世以美学取代形而上学、本体论与认识论的倾向，促使黑格尔反转艺术与哲学的等级秩序。
-> > - **海德格尔与阿多诺谱系** 沿袭谢林将艺术真理置于科学真理之前并视之为科学探究前提的立场，将其发展为对工具理性与技术支配的激进批判。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 85–86)]]
+> > - **海德格尔与阿多诺谱系** 沿袭谢林将艺术真理置于科学真理之前并视之为科学探究前提的立场，将其发展为对工具理性与技术支配的激进批判；不过汉默迈斯特指出，阿多诺在坚持晦涩作品拒绝交流与坚守谢林真理工具范式之间陷入张力，且借反享乐律令抽干了谢林范式的完满与欢愉。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 85–86)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194, 208, 210–211)]]
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — 第 4 章重构谢林美学从《体系》到《艺术哲学》的演进；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔与伽达默尔对谢林范式的隐性重续（pp. 173, 185–189, 193）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]重构谢林两阶段美学；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔与伽达默尔的隐性重续；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]剖析阿多诺隐性承接真理工具范式却抽干欢愉使其沦为暗影（pp. 194, 205, 210–211）。

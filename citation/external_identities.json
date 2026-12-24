@@ -20034,7 +20034,10 @@
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md",
         "wiki/concepts/educational-philosophy/Aesthetic Experience.md",
         "wiki/concepts/educational-philosophy/The Nonidentical.md",
-        "wiki/concepts/epistemology/Aesthetic Truth.md"
+        "wiki/concepts/epistemology/Aesthetic Truth.md",
+        "wiki/persons/germany/Theodor Adorno.md",
+        "wiki/theories/educational-philosophy/Adorno's Aesthetics.md",
+        "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
       "title": "Kann Theorie ästhetisch werden? Zum Hauptmotiv der Philosophie Adornos"
     },
@@ -43973,7 +43976,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md",
-        "wiki/concepts/educational-philosophy/Natural Beauty.md"
+        "wiki/concepts/educational-philosophy/Natural Beauty.md",
+        "wiki/persons/germany/Theodor Adorno.md"
       ],
       "title": "Theodor W. Adorno: Das Naturschöne als spekulative Gedankenfigur"
     },
@@ -55774,6 +55778,8 @@
         "wiki/methods/qualitative/Ideology Critique.md",
         "wiki/persons/france/Auguste Comte.md",
         "wiki/persons/germany/Jürgen Habermas.md",
+        "wiki/persons/germany/Walter Benjamin.md",
+        "wiki/theories/educational-philosophy/Adorno's Aesthetics.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
       "title": "Knowledge and Human Interests"
@@ -119993,7 +119999,9 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md",
         "wiki/concepts/educational-philosophy/Aesthetic Experience.md",
-        "wiki/concepts/educational-philosophy/Regression of Listening.md"
+        "wiki/concepts/educational-philosophy/Regression of Listening.md",
+        "wiki/persons/germany/Theodor Adorno.md",
+        "wiki/theories/educational-philosophy/Adorno's Aesthetics.md"
       ],
       "title": "Popularmusik als somatische Stimulanz: Adornos Kritik der 'leichten Musik'"
     },
@@ -145121,7 +145129,8 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md",
         "wiki/concepts/educational-philosophy/Aesthetic Intuition.md",
-        "wiki/concepts/epistemology/Aesthetic Truth.md"
+        "wiki/concepts/epistemology/Aesthetic Truth.md",
+        "wiki/theories/educational-philosophy/Adorno's Aesthetics.md"
       ],
       "title": "Wahrheit, Schein, Versöhnung: Adornos ästhetische Rettung der Moderne"
     },
@@ -156457,14 +156466,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-philosophy/Praxis.md"
-      ],
-      "title": ""
-    },
-    "本雅明, 1936": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/germany/Walter Benjamin.md"
       ],
       "title": ""
     },

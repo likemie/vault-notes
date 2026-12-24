@@ -32,7 +32,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-16"
-updated: 2026-12-07
+updated: 2026-12-25
 ---
 
 ---
@@ -69,6 +69,7 @@ updated: 2026-12-07
 > - **先于主体的世界背景** 世界从不作为对象站在人面前供人静观，它相当于以语言储存的前理解与历史决断路径，通常隐身于生活背后；只有通过艺术作品的建立（例如希腊神庙、桥梁或史蒂文斯诗中的坛子将周遭空间聚拢成序），世界才变得可见。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 179–180)]]
 > - **作为自我遮蔽涌现的大地** 大地如果只是单纯的隐藏就无从被感知，因此它必须作为自我遮蔽之物涌现出来；任何试图强迫艺术吐露其秘密的计算式侵入，都会摧毁使艺术作品区别于非艺术物件的特质。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 182–183)]]
 > - **作为古希腊竞技（*Agon*）的争执** 世界与大地处于彼此成就的争执之中，双方在对抗中将对方提升至本质的自我实现；这种内在动能使艺术作品在外观上保持宁静的同时，内部却蕴含着打动观者的张力。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 183, 188)]]
+> - **与阿多诺谜语特质的平行呼应** 汉默迈斯特指出，[[Theodor Adorno|阿多诺]]将艺术作品安顿在“逸出思想之外”与“接受哲学阐释”两极之间、使作品的谜语特质在阐释后依然留存的做法，与海德格尔关于世界与大地彼此争执的学说颇为相近。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 206)]]
 
 ---
 
@@ -104,10 +105,12 @@ updated: 2026-12-07
 > | [[Aesthetic Idea]] | 概念 | 大地延续了康德审美意象引发无尽思索却不可被概念穷尽的特质。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 182, 188)]] |
 > | [[Aesthetic Truth]] | 概念 | 世界与大地的争执是海德格尔重新界定艺术真理之发生的核心机制。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, p. 183)]] |
 > | [[Heidegger's Aesthetics]] | 理论 | 构成《艺术作品的本源》中核心的真理发生理论构件。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 179–184)]] |
+> | [[Adorno's Aesthetics]] | 理论 | 将艺术安顿于逸出思想与哲学阐释两极之间，与海德格尔的世界与大地之争颇为相近。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, p. 206)]] |
 > | [[Martin Heidegger]] | 人物 | 在 1935/1936 年讲演中系统提出世界与大地之争的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, p. 173)]] |
 > | [[Edmund Husserl]] | 人物 | 其生活世界（*Lebenswelt*）概念为海德格尔界定“世界”提供了直接思想资源。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, p. 179)]] |
+> | [[Theodor Adorno]] | 人物 | 以阐释后犹存的谜语特质呼应世界与大地敞开、遮蔽张力的批判理论家。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, p. 206)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]剖析海德格尔“世界与大地”争执如何融合真理敞开与自我遮蔽，赋予艺术本体论守护使命（pp. 179–184, 188）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]剖析海德格尔世界与大地争执赋予艺术本体论守护使命（pp. 179–184, 188）；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]指出阿多诺谜语特质与该学说颇为相近（p. 206）。
