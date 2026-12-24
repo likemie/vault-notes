@@ -124,6 +124,7 @@ updated: 2026-12-24
 > [!lessons] 经验教训与启示
 > - **警惕以行政强推替代情境适配** 将单一阅读方案包装成适用于所有儿童的万能处方，既封堵了教师因材施教的自主平衡空间，也使方案在跨情境失灵时引发剧烈政策反弹。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 152–155)]]
 > - **同步评估预期疗效与潜在副作用** 联邦大型项目评估若只追问解码或短期测验是否提分，而忽略阅读动机、长期理解分化与机会成本，便难以及时发现干预的隐性代价。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 50–52, 58)]]
+- **破除万能药式推广，引入差异化效果检验** 斯佩林斯（Margaret Spellings）曾将耗资 60 亿美元的阅读优先比作癌症良药，但评估缺乏针对不同学生与阅读各维度的副作用数据；若事前借助[[Aptitude-treatment Interactions|能力倾向—处理交互作用]]（ATI）排查差异化效应，本可针对部分学生改进方案并避免强加给其他学生，而不至于在终期评估未见总体理解收益后简单判定彻底失败（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, pp. 170–171]]）。
 
 ---
 
@@ -149,4 +150,4 @@ updated: 2026-12-24
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 介绍阅读优先作为 NCLB 重点板块，剖析“依据科学原理”与“项目经严格实验验证”的落差（pp. 15, 18–19）。
-> - [[Argument_Zhao_2018_TeachersCollegePress|Zhao (2018)]] — 在[[Argument_Zhao_2018_TeachersCollegePress_Ch02|第 2 章]]评估五年效果、丑闻与副作用盲区（pp. 42–58），并在[[Argument_Zhao_2018_TeachersCollegePress_Ch07|第 7 章]]剖析其万能方案逻辑与钟摆反转（pp. 147–148, 152–155）。
+> - [[Argument_Zhao_2018_TeachersCollegePress|Zhao (2018)]] — 在[[Argument_Zhao_2018_TeachersCollegePress_Ch02|第 2 章]]评估五年效果与副作用盲区（pp. 42–58），在[[Argument_Zhao_2018_TeachersCollegePress_Ch07|第 7 章]]剖析钟摆反转（pp. 147–155），在[[Argument_Zhao_2018_TeachersCollegePress_Ch08|第 8 章]]反思万能药式推广与 ATI 差异化检验缺失（pp. 170–171）。
