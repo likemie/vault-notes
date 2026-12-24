@@ -150,7 +150,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -306,6 +306,7 @@ updated: 2026-12-21
 > - **1810–1830 年代 — 启蒙现代性与跨国社会科学改良构想** 朱利安与孔德将科学方法外推至人类社会事务，主张通过分析式[[Questionnaire|问卷]]与系统观察表采集经验事实服务于全人教化。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009)]]
 > - **19 世纪中后期 — [[Positivism|实证主义]]法典化与社会学独立学科确立** 孔德与密尔系统确立实证[[Epistemology|认识论]]阶梯与经验因果归纳法则，奠定了现代统计与[[Survey Research|调查研究]]的实证根基。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011)]]
 > - **20 世纪前半叶 — 逻辑实证主义鼎盛与波普尔[[Falsification|证伪主义]]确立** 维也纳学派追求完全经验证实，波普尔（[[Karl Popper]]）提出证伪主义标准，确立检验与潜在反驳的核心标尺。
+> - **1960 — 伽达默尔《真理与方法》批判人文学科效仿自然科学方法论** [[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）指出，康德主观化美学贬损了自然科学之外的一切认知观念，迫使人文学科效仿自然科学方法论操作，反而导致艺术等对象的真理迷失；他论证世上并无现成方法论足以敞开艺术真理，须以[[Philosophical Hermeneutics|哲学诠释学]]重建艺术的认知地位。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–190)]]
 > - **20 世纪 60–80 年代 — 库恩[[Paradigm|范式]]革命与[[Interpretive Paradigm|反实证主义]]哲学高涨** 库恩揭示常规科学与范式转换的历史社会嵌入性，科学方法纯粹客观中立的神话被打破；诠释学派与[[Critical Theory|批判理论]]崛起。
 > - **2000s — [[Nature of Science|科学本质]]与[[Practical Epistemology|实践认识论]]转向** [[William A. Sandoval|桑多瓦尔]]（[[Argument_Sandoval_2005_SE|Sandoval, 2005]]）提出区分形式与实践认识论，揭示中小学将科学方法教条化为单一实验步骤对学生认识论发展的损害。
 > - **2007–2009 — 跨国政策决策中的科学方法品牌化** Martens (2007) 与 [[Argument_Grek_2009_JEdPolicy|Grek (2009, p. 25)]] 揭示经合组织如何将比较转向建构为政治决策的科学方法，依靠客观中立声誉将价值争议置换为技术性指标治理。
@@ -367,12 +368,14 @@ updated: 2026-12-21
 > | [[Nature of Science]] | 概念 | 科学本质，阐明科学方法的暂定性、实证性与社会建构属性的元理论。 |
 > | [[Technical Rationality]] | 概念 | 技术理性，将科学方法窄化为去情境化手段-目的计算与官僚控制。 |
 > | [[Evidence-Based Education]] | 概念 | 循证教育，主张将严格的实验科学方法作为教育决策正统依据的治理范式。 |
+> | [[Philosophical Hermeneutics]] | 概念 | 伽达默尔用以批判人文学科被迫效仿自然科学方法论、捍卫艺术真理经验的诠释学进路。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 189–190)]] |
 > | [[Critical Theory]] | 理论 | 批判理论，解构科学方法中立神话并揭示其实证控制背后权力预设的理论。 |
 > | [[Inquiry Cycle]] | 理论 | 探究循环，将科学探究分解为假设、设计、施测与反思的认知模型。 |
 > | [[Randomised Controlled Trials]] | 方法 | 随机对照试验，检验教育与科技体制干预因果效应的实验科学方法金标准。 |
 > | [[Meta-analysis]] | 方法 | 元分析，对同类主题经验实证结果进行统计综合的宏观科学方法。 |
 > | [[Francis Bacon]] | 人物 | 经验主义哲学家，著有《新工具》，系统倡导近代经验归纳科学方法。 |
 > | [[Karl Popper]] | 人物 | 科学哲学家，倡导批判理性主义与证伪主义科学方法论。 |
+> | [[Hans-Georg Gadamer]] | 人物 | 哲学诠释学代表人物，批判人文学科被迫效仿自然科学方法论并论证无现成方法论足以敞开艺术真理。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 189–190)]] |
 > | [[OECD]] | 事实 | 经合组织，通过 PISA 测评将比较研究包装为科学方法以推行跨国数字治理。 |
 
 ---
@@ -393,3 +396,4 @@ updated: 2026-12-21
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 剖析德国应对 PISA 冲击过程中，以量化可测胜任力为导向的经验科学研究对德意志人文学派普通教学论传统的范式替代历程。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 援引费曼、布里奇曼与梅达沃界定科学独立于单一方法，批评 [[No Child Left Behind Act 2001|NCLB]] 将随机实验等同于科学，主张教育研究采用多元方法并开展自由辩论。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 解构循证教学对科学方法的“民间观点”误读，论证非实验科学在观察、建模与[[Inference to the Best Explanation|最佳解释推理]]中的方法多元性（pp. 110–112, 117–118）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch09|Hammermeister (2002)]] — 第 9 章析伽达默尔批判康德式审美主观化迫使人文学科效仿自然科学方法论，并论证并无现成方法论足以敞开艺术真理（pp. 189–190）。

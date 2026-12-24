@@ -85,7 +85,7 @@ related_facts:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-17
+updated: 2026-12-24
 ---
 
 ---
@@ -107,7 +107,7 @@ updated: 2026-12-17
 > - **1794–1800** 开展自然哲学与先验哲学写作，1798 年在[[Johann Wolfgang von Goethe|歌德]]（Johann Wolfgang von Goethe）支持下年仅二十四岁受聘为耶拿大学教授，与[[Johann Gottlieb Fichte|费希特]]（Johann Gottlieb Fichte）共事，并融入以施莱格尔兄弟、卡罗琳·施莱格尔（Caroline Schlegel）与[[Novalis|诺瓦利斯]]（Novalis）为核心的[[Jena Romantics|耶拿浪漫派朋友圈]]。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 65–67)]]
 > - **1800** 年仅二十五岁出版《先验唯心论体系》（*System des transzendentalen Idealismus*），结束早期哲学阶段并将艺术置于体系顶点。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66–67)]]
 > - **1802–1807** 经历同一哲学时期，发表对话《布鲁诺》（1802）、讲授《艺术哲学》（1802–1803 年耶拿、1804–1805 年维尔茨堡，1859 年遗稿出版），发表《学术研究方法论讲演录》第十四讲（1803）与《[[On the Relation of the Visual Arts to Nature|论造型艺术与自然的关系]]》（1807）。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 65–66, 78–79)]]
-> - **1831–1854** 在[[Georg Wilhelm Friedrich Hegel|黑格尔]]去世后又生活了二十余年，并在后期《启示哲学》与基督教哲学视角下对世俗艺术采取审慎甚至排斥[[Student Attitude|态度]]，于 1854 年逝世。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62, 64–66)]]
+> - **1831–1854** 在[[Georg Wilhelm Friedrich Hegel|黑格尔]]去世后又生活了二十余年，并在后期《启示哲学》与基督教哲学视角下对世俗艺术采取审慎甚至排斥态度，于 1854 年逝世。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62, 64–66)]]
 
 ---
 
@@ -128,7 +128,7 @@ updated: 2026-12-17
 > 绝对者先于主客体分化而存在，任何依赖主谓命题的概念知识都会把绝对者贬降为受制于反思自我的“物”（*Ding*），因而哲学自身陷入“坦塔罗斯（Tantalus）”式的困境；唯有借助天才将有意识的技艺（*Kunst*）与无意识的诗性恩典（*Poesie*）融为一体的艺术作品，才能把主观不确定的[[Intellectual Intuition|理智直观]]转化为普遍客观的[[Aesthetic Intuition|审美直观]]，从而充当哲学不可或缺的真理揭示器官，并为科学借由[[New Mythology|新神话]]重返普遍诗学奠定基础。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 67–76)]]
 >
 > > [!thesis-quote] 《先验唯心论体系》（1800）
-> > 既然审美直观不过是已经客观化的理智直观，那么道理便[[Doxa|不言自明]]，艺术同时是哲学唯一真实而永恒的工具（*organon*）与文献（*document*），它总是一再印证哲学无法从外部呈现之物，即行动与创造中的无意识，以及它与意识原本的同一性。因此，在哲学家眼中，艺术至高无上……（*System*, 475）[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 75)]]
+> > 既然审美直观不过是已经客观化的理智直观，那么道理便不言自明，艺术同时是哲学唯一真实而永恒的工具（*organon*）与文献（*document*），它总是一再印证哲学无法从外部呈现之物，即行动与创造中的无意识，以及它与意识原本的同一性。因此，在哲学家眼中，艺术至高无上……（*System*, 475）[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 75)]]
 > >
 > > *If the aesthetic intuition is merely the intellectual intuition gone objective, then it is self-understood that art is at once the only true and eternal organon and document of philosophy that always anew documents what philosophy cannot externally represent, namely the unconscious in act and production and its original identity with consciousness. Art is therefore the Highest to the philosopher... (System, 475)*
 
@@ -136,7 +136,7 @@ updated: 2026-12-17
 
 > [!influence-path] 影响路径
 > - **理论路径** 翻转[[Immanuel Kant|康德]]（Immanuel Kant）“[[Natural Beauty|自然美]]高于艺术美”的等级秩序，主张艺术美才是评判自然美的原则与规范，直接启发[[Karl Wilhelm Ferdinand Solger|索尔格]]（Karl Wilhelm Ferdinand Solger）的艺术[[Philosophical Aesthetics|美学]]；其中期将理念与感性光辉结合的观点则先声夺人地指向黑格尔“美是[[Sensual Appearance of the Idea|理念的感性显现]]”之界定，而其新柏拉图主义“[[Perfect Moment|完善瞬间]]”理论亦呼应詹姆斯·乔伊斯（James Joyce）、弗吉尼亚·伍尔夫（Virginia Woolf）与马塞尔·普鲁斯特（Marcel Proust）等现代主义诗学。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 73, 79)]]
-> - **跨领域传播** 将艺术确立为先于并支撑科学真理的世界揭示活动，在思想史上直接开启了[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）“艺术作为真理之敞开”、[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）的诠释学[[Aesthetic Truth|艺术真理]]论与[[Theodor Adorno|西奥多·阿多诺]]（Theodor W. Adorno）、[[Max Horkheimer|马克斯·霍克海默]]（Max Horkheimer）对[[Instrumental Rationality|工具理性]]的激进批判。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 85–86)]][[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 185–189, 193)]]
+> - **跨领域传播** 将艺术确立为先于并支撑科学真理的“真理的工具”（*organon* of truth），在 20 世纪直接开启了[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）“真理之发生”与“艺术之谜”、[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）诠释学[[Aesthetic Truth|艺术真理]]论（作品共享真理的宁静归宿效果贴近谢林理智直观）以及[[Theodor Adorno|西奥多·阿多诺]]（Theodor W. Adorno）、[[Max Horkheimer|马克斯·霍克海默]]（Max Horkheimer）对[[Instrumental Rationality|工具理性]]的激进批判。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 85–86)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 175, 181–182, 185–189, 193)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — 第 4 章重构谢林美学演进（pp. 62–86）；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]析其反拨康德；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]对比其共时体系与黑格尔历史美学（pp. 88–90, 99）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔与伽达默尔重续。
@@ -150,6 +150,7 @@ updated: 2026-12-17
 > - **同窗／后续转向者** [[Georg Wilhelm Friedrich Hegel]] — 图宾根同窗与早期思想同侪；黑格尔反转谢林《体系》中“艺术高于哲学”的排序，并以历史发展观取代谢林《艺术哲学》的共时体系秩序，拒绝其面向未来的新神话三段式（[[Heinrich Gustav Hotho|霍托]]在编订讲演录时进一步放大了黑格尔对谢林学派的批评，而《哲学科学百科全书》§560 相对温和）。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 82, 86)]]; [[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 88–90, 99, 228 n.12)]]
 > - **浪漫派同侪** [[Friedrich Schlegel]] — 耶拿浪漫派核心成员，共同推动浪漫美学与[[New Mythology|新神话]]构想，但在是否坚持哲学体系上存在分歧。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–63, 65–66, 76–77)]]
 > - **追随与对话者** [[Karl Wilhelm Ferdinand Solger]] — 同样捍卫体系哲学并继承谢林“美只存在于艺术之中”的命题。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 63, 73, 81)]]
+> - **20 世纪隐性继承者** [[Martin Heidegger]]与[[Hans-Georg Gadamer]] — 二人均在表面拒斥唯心论美学的同时，暗中重续谢林 1800 年《先验唯心论体系》将艺术视作高于科学命题正确性之真理工具的范式。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 175, 185–189, 193)]]
 
 ---
 

@@ -48,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: "2026-12-15"
+updated: "2026-12-24"
 ---
 
 ---
@@ -103,10 +103,10 @@ updated: "2026-12-15"
 
 > [!influence-path] 影响路径
 > - **唯心论与浪漫美学先导** 其统一哲学直接启发了谢林《先验唯心论体系》将艺术确立为哲学最高器官的构想，并为黑格尔辩证法的发展提供了早期图宾根和法兰克福时期的思想策源。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56)]]；[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 68–70)]]
-> - **存在之思与现代存在论诗学** 马丁·海德格尔在 20 世纪专辟荷尔德林诗歌讲座，将其奉为探究西方形而上学终结与存在敞开的指引者，重构了现代语言哲学与文学批评范式。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 185–186)]]
+> - **存在之思与现代存在论诗学** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）在 1930–1940 年代专辟荷尔德林讲座，吸纳其视诗人为传递诸神讯息之使者的共同体诗学观（汉默迈斯特借此反驳拉库-拉巴特将海德格尔诗学归为极权专属的论断），并在探讨诗与思关系时以“荷尔德林式开辟未来的诗歌”与“黑格尔式回望过去的哲学”形成鲜明对照。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 185–186)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002)]] — 析荷尔德林统一哲学：[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论其小说《许佩里翁》突破席勒康德式框架建立统一哲学（pp. 55–56）；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论判断即原初分割（pp. 68–70）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]论海德格尔对其诗学的吸纳（pp. 173, 185–186）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002)]] — 第 3 章论《许佩里翁》突破席勒建立统一哲学（pp. 55–56）；[[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]论判断即原初分割（pp. 68–70）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]论海德格尔对其共同体诗学的吸纳（pp. 173, 185–186）。
 
 ---
 
@@ -114,6 +114,7 @@ updated: "2026-12-15"
 > - **美学对话与超越对象** [[Friedrich Schiller|席勒]] — 席勒早期提携荷尔德林并启发其美育思考，但荷尔德林批评席勒保留了康德理性压抑感性的框架，进而走向统一哲学。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56)]]
 > - **哲学反驳对象** [[Johann Gottlieb Fichte|费希特]] — 荷尔德林在《判断与存在》中针对费希特知识学提出核心反驳，指出自我设定必然以分裂为前提。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 68)]]
 > - **思想同窗与同侪** [[Friedrich Wilhelm Joseph Schelling|谢林]]与[[Georg Wilhelm Friedrich Hegel|黑格尔]] — 图宾根同窗好友，在信件和长谈中共同构想神话回归与唯心论体系。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 69–70)]]
+> - **20 世纪存在论继承者** [[Martin Heidegger|海德格尔]] — 开设荷尔德林专题讲座，将其“诗人为传递诸神讯息之使者”的观念吸纳进历史共同体艺术哲学。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 185–186)]]
 
 ---
 

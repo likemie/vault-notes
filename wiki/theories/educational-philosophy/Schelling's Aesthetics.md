@@ -68,7 +68,7 @@ related_theories:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-15
+updated: 2026-12-24
 ---
 
 ---
@@ -93,8 +93,8 @@ updated: 2026-12-15
 > [!dev-timeline] 理论版本与贡献
 > - **1800 — 《先验唯心论体系》版本（哲学顶点阶段）** 艺术以[[Aesthetic Intuition|审美直观]]完成概念哲学无法独自完成的绝对者呈现，地位高于哲学概念本身，并以[[New Mythology|新神话]]终结体系。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 74–75)]]
 > - **1802–1807 — 《艺术哲学》与同一哲学版本（新柏拉图主义转向）** 艺术不再居于哲学体系顶点而须依赖哲学家阐释；创作主体由个体天才转向整个民族；美与[[The Sublime|崇高]]被纳入理念（*Urbild*）与混沌的形而上学框架，艺术并被赋予与宗教不可分割的纽带。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 66, 77–82)]]
-> - **后期 — 基督教《启示哲学》批判阶段** 谢林从基督教哲学立场出发，对世俗艺术创作采取审慎甚至排斥的[[Student Attitude|态度]]，视之为“世俗与异教的”。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 66)]]
-> - **20 世纪 — [[Phenomenology|现象学]]与诠释学的隐性复兴** [[Martin Heidegger|海德格尔]]与[[Hans-Georg Gadamer|伽达默尔]]在表面拒斥唯心论的同时，重续谢林 1800 年《体系》将艺术确立为高于命题科学的真理器官之[[Paradigm|范式]]。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 185–189, 193)]]
+> - **后期 — 基督教《启示哲学》批判阶段** 谢林从基督教哲学立场出发，对世俗艺术创作采取审慎甚至排斥的态度，视之为“世俗与异教的”。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 66)]]
+> - **20 世纪 — [[Phenomenology|现象学]]与诠释学的隐性复兴** [[Martin Heidegger|海德格尔]]与[[Hans-Georg Gadamer|伽达默尔]]在表面拒斥唯心论并掩盖浪漫主义渊源的同时，重续谢林 1800 年《体系》将艺术确立为“真理的工具”（*organon* of truth）、高于科学命题正确性（*Richtigkeit*）的[[Paradigm|范式]]：海德格尔以“艺术之谜”与大地延续艺术不可概念化的深度，并在诗思高下上多数时候令艺术胜出；伽达默尔则明确确立艺术已抵达宁静完满归宿（*telos*），其作品共享真理的效果与谢林的理智直观极为相近。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 175, 181–182, 185–189, 192–193)]]
 
 ---
 
@@ -158,10 +158,10 @@ updated: 2026-12-15
 > > [!axis] 美学认识论化对哲学本身的消解风险
 > > 谢林与浪漫派将艺术的认识论功能推至最高位，使本体论居于次位并否定实践功能，这一转向引发了关于哲学自身命运的持续争论。
 > >
-> > - **黑格尔与哈默迈斯特** 指出浪漫派美学使“哲学在某种程度上遭到亏待”（shortchanged），引发后世以美学取代形而上学、本体论与认识论的倾向，促使黑格尔反转艺术与哲学的等级秩序。
+> > - **黑格尔与汉默迈斯特** 指出浪漫派美学使“哲学在某种程度上遭到亏待”（shortchanged），引发后世以美学取代形而上学、本体论与认识论的倾向，促使黑格尔反转艺术与哲学的等级秩序。
 > > - **海德格尔与阿多诺谱系** 沿袭谢林将艺术真理置于科学真理之前并视之为科学探究前提的立场，将其发展为对工具理性与技术支配的激进批判。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 85–86)]]
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]重构谢林美学从《体系》到《艺术哲学》的演进；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔与伽达默尔对谢林范式的隐性重续（pp. 173, 185–189, 193）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — 第 4 章重构谢林美学从《体系》到《艺术哲学》的演进；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔与伽达默尔对谢林范式的隐性重续（pp. 173, 185–189, 193）。

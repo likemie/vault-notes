@@ -81,14 +81,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-07
+updated: 2026-12-24
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 柏拉图（Plato，约 428–348 BCE）是古希腊古典时期的哲学家，出身雅典贵族，青年时师从[[Socrates|苏格拉底]]，并在其逝世后游历地中海，后返回雅典创立了雅典学院（Academy），即西方历史上第一所制度化的高等学府。他与苏格拉底、[[Aristotle|亚里士多德]]并称为古希腊哲学的三大核心代表。
-> - **核心角色** 柏拉图是西方客观唯心主义、唯理派[[Epistemology|认识论]]与学习传统的总源头。他将思辨理性、对永恒确定性真知的追求、心智优于感官经验以及精英式教育选拔深度植入西方文化传统；其对话录中记录的“柏拉图的苏格拉底”（Platonic Socrates），构成了后世理解古典哲学反诘法与启发式教学的核心媒介[[Argument_Li_2012_Cambridge|(Li, 2012, p. 27 脚注 1)]]。
+> - **核心角色** 柏拉图是西方客观唯心主义、唯理派[[Epistemology|认识论]]与学习传统的总源头。他将思辨理性、对永恒确定性真知的追求、心智优于感官经验以及精英式教育选拔深度植入西方文化传统；其对话录中记录的“柏拉图的苏格拉底”（Platonic Socrates），构成了后世理解古典哲学反诘法与启发式教学的核心媒介[[Argument_Li_2012_Cambridge|(Li, 2012, p. 27)]]。
 > - **代表贡献** 创立理型论（Theory of Forms）与洞穴喻；确立以数学与几何学为典范的确定性知识观；在[[Meno|《美诺篇》]]中提出灵魂回忆说（Theory of Recollection）并开创童奴几何启发实验；在《理想国》中设计以天赋资质为基准的哲学家王（Philosopher King）教育选拔与善者不为名利执政的古典政治哲学模型。
 
 > [!citation-card] 柏拉图论善者执政与哲学家王
@@ -157,17 +157,17 @@ updated: 2026-12-07
 > - **方法路径** 将对话录确立为体系化哲学推演文体，建立了以几何公理化演绎、定义辨析与逻辑反诘为核心的论证[[Paradigm|范式]]，奠定了西方分析哲学与形式逻辑的探究根基。
 > - **制度路径** 雅典学院确立了西方高等学术研究与讲学机构的组织模型；其分阶段递进筛选理念深刻渗透进西方中世纪大学与现代精英高等教育分流制度。
 > - **治理哲学与公共行政反思** 《理想国》善者执政假设深刻影响了西方对从政者道德修养的古典期待，成为现代公共行政学反思道德乌托邦与低薪寻租病理的重要理论源头[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, p. 254)]]。
-> - **美学传统交锋** 柏拉图在《理想国》卷十将画中之床贬为与理念隔着三层的影子的摹仿（[[Mimesis|摹仿论]]）而将诗人驱逐出理想国，构成了西方[[Philosophical Aesthetics|哲学美学]]中论证艺术真理性必须克服的古典对立面；与此同时，他提及的直接洞见理念的“秘传摹仿”（esoteric mimesis）启发了谢林与叔本华，[[Ernst Cassirer|卡西尔]]则在《理念与偶像》中重读《蒂迈欧篇》以比例合度修正对《理想国》的单一理解，[[Theodor Adorno|阿多诺]]亦在重估摹仿与自然美时重新审视柏拉图的古典命题[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22, 219 n.1)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 156–157)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 200–204)]]。
+> - **美学传统交锋** 柏拉图在《理想国》卷十将画中之床贬为与理念隔着三层的影子的摹仿（[[Mimesis|摹仿论]]）而将诗人驱逐出理想国，构成了西方[[Philosophical Aesthetics|哲学美学]]中论证艺术真理性必须克服的古典对立面；与此同时，他提及的直接洞见理念的“秘传摹仿”（esoteric mimesis）启发了谢林与叔本华，[[Ernst Cassirer|卡西尔]]在《理念与偶像》中重读《蒂迈欧篇》以比例合度修正对《理想国》的单一理解，[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）在后期《艺术与摹仿》中舍弃柏拉图物件临摹说、改采毕达哥拉斯学派三重秩序摹仿，并彻底颠倒柏拉图论证艺术涵容对象本质、带来真实存在的扩充（*Seinszuwachs*）与更高本体论地位，[[Theodor Adorno|阿多诺]]亦在重估摹仿与自然美时重新审视柏拉图的古典命题[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22, 219 n.1)]]；[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 156–157)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 191–192)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 200–204)]]。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 全面梳理柏拉图在西方学习传统中的核心位置，系统对比西方智力天赋导向与东亚儒家修身努力导向。
 > - [[Argument_Edmondson_2005_EPAA|Edmondson (2005)]] — 借用帕克对柏拉图洞穴喻的政治哲学重构，解构当代教育政策实证主义研究的技术迷思。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 梳理德国美学中的柏拉图回响：[[Argument_Hammermeister_2002_Cambridge_Ch01|第 1 章]]笛卡尔复兴贬抑感官、[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]秘传摹仿启发后康德真理观、[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8]]与[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]卡西尔和阿多诺重构艺术真理。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 梳理德国美学中的柏拉图回响：第 1 章笛卡尔贬抑感官、[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]秘传摹仿、[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|9]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]卡西尔、伽达默尔颠倒与阿多诺重构。
 
 ---
 
 > [!person-network] 关系网络
-> - **师承与启发** [[Socrates|苏格拉底]] — 柏拉图青年时期的精神导师；柏拉图以其为主角撰写了绝大部分对话录，后世所谓的苏格拉底思想实多为“柏拉图的苏格拉底”[[Argument_Li_2012_Cambridge|(Li, 2012, p. 27 脚注 1)]]。
+> - **师承与启发** [[Socrates|苏格拉底]] — 柏拉图青年时期的精神导师；柏拉图以其为主角撰写了绝大部分对话录，后世所谓的苏格拉底思想实多为“柏拉图的苏格拉底”[[Argument_Li_2012_Cambridge|(Li, 2012, p. 27)]]。
 > - **学生与学派传承** [[Aristotle|亚里士多德]] — 在雅典学院研习二十年，后虽提出“吾爱吾师，吾更爱真理”，但其形而上学与范畴论深度植根于柏拉图的问题意识之中。
 > - **批判者与理论论敌** [[John Dewey|约翰·杜威]]、保罗·弗雷尔、纳伊姆（Naeem） — 批判柏拉图哲学家王方案排斥民主变革与平民理性赋权，批评其几何诱导提问剥夺学习者的思想主导权。
 > - **治理理论对话** [[Lee Kuan Yew|李光耀]]、[[Alexander Karp|亚历山大·卡普]]、[[Nicholas Zamiska|尼古拉斯·扎米斯卡]] — 批判柏拉图哲学家王无私执政的禁欲主义假设，主张正视人性现实，以市场化激励重塑公共治理。

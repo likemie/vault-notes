@@ -52,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -133,7 +133,7 @@ updated: 2026-12-21
 
 > [!critique] 外部批评与后康德[[Paradigm|范式]]演进
 > - **客观唯心论的真理批评** [[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）肯定康德指出审美接受须摒弃欲望且艺术不可纳入科学公式，但批评康德将美学建基于感性与想象力，使鉴赏判断滞留于主观浅表层面，无法对艺术作品本身的客观真理作出论断。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 93–94)]]
-> - **存在论与诠释学对主观化的拆解** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）拒斥把审美动感局限于主体心理官能游戏与消费体验，将其移入作品客观的[[World and Earth|世界与大地]]争执；[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）则批评康德将审美判断主观化后剥夺了艺术的认知地位，导致作品与其历史生活世界割裂并迫使人文学科效仿自然[[Scientific Method|科学方法]]论。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 187–190)]]
+> - **存在论与诠释学对主观化的拆解** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）在美学史批判中指出，现代开端将趣味界定为个人与周遭世界的个体化关系并奉为衡量存在者的尺度，使伟大艺术丧失敞开绝对者的功能；他拒斥把审美动感局限于主体心理官能游戏与私人消费式体验（*Erlebnis*），将康德的运动要素移入作品内部[[World and Earth|世界与大地]]的竞技争执，同时在论证艺术维系社会团结时却缺乏康德借助审美判断共通性所提供的清晰机制，留下了建立社会诠释学的未竟课题。[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）则批评康德将艺术界定为引发审美判断之物，使“体验取代了作品”并割裂艺术与认识论及其社会、历史和宗教世界，迫使人文学科效仿自然[[Scientific Method|科学方法]]论。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 174, 187–190)]]
 > - **[[Friedrich Nietzsche|尼采]]的趣味复兴及其个人主义悖论** [[Hans-Georg Gadamer|伽达默尔]]（Gadamer, 1990, p. 41; 2000, pp. 145–160）指出 18 世纪兼具道德与审美双重意涵的趣味范畴至康德已达终点、至黑格尔则退居边缘；[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）执意逆转这一趋势，主张哲学依靠改变普遍趣味而非更好论证前行（《善恶的彼岸》§2、《快乐的科学》§39）。然而 18 世纪趣味合一的前提是社会共享的人性理想，在尼采力图瓦解社会共识的个人主义哲学中重振趣味注定缺乏根基。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 148–149)]]
 
 ---
