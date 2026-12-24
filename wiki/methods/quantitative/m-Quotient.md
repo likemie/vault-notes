@@ -45,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-10-29"
-updated: 2026-10-30
+updated: 2026-12-24
 ---
 
 ---
@@ -80,7 +80,7 @@ updated: 2026-10-30
 ---
 
 > [!dev-timeline] 方法演变
-> - **2005 — 原始提出** 乔治·希尔施在 PNAS 奠基论著中提出 $h$ 指数的同时导出线性累积模型 $h = mt$ 与 $m$ 商数。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 18–20)]]
+> - **2005 — 原始提出** 乔治·希尔施在 PNAS 开创性论著中提出 $h$ 指数的同时导出线性累积模型 $h = mt$ 与 $m$ 商数。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 18–20)]]
 > - **2021 — 科学学系统化梳理** [[Dashun Wang|王大顺]]与[[Albert-László Barabási|巴拉巴西]]在专著中将 $m$ 商数作为解决 $h$ 指数“时间依赖性”缺陷的核心标准[[Paradigm|范式]]。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 19, 26)]]
 
 ---

@@ -71,7 +71,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-11-19
+updated: 2026-12-24
 ---
 
 ---
@@ -145,7 +145,7 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990–1992 年 — [[Wight's Three Traditions of International Theory|国际关系理论]]奠基** 恩斯特·哈斯（Ernst Haas, 1990）与彼得·哈斯（Peter Haas, 1992）在《国际组织》（*International Organization*）专刊上系统提出认知共同体理论，解释跨国环境条约与军控协议中的专家网络机制。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 439)]]
+> - **1990–1992 年 — [[Wight's Three Traditions of International Theory|国际关系理论]]形成** 恩斯特·哈斯（Ernst Haas, 1990）与彼得·哈斯（Peter Haas, 1992）在《国际组织》（*International Organization*）专刊上系统提出认知共同体理论，解释跨国环境条约与军控协议中的专家网络机制。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 439)]]
 > - **2000 年代初 — 比较教育与全球治理应用** 亨利、林加德与里兹维等学者将该概念引入跨国教育政策社会学，揭示[[OECD|经合组织]]如何超越传统的成员国协调论坛属性，演变为由统计评测专家驱动的全球“[[Boundary Spanner|知识中介者]]”与政策行动者。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 444, 451)]]
 > - **2010 年代至今 — 全球[[Governing by Numbers|数字治理]]与数据中介网络扩展** 进一步被应用于分析国际[[Big Science|大科学工程]]、人工智能伦理治理、[[World Bank|世界银行]]与经合组织混合数据专家网络的权力运作。
 > - **2026 年 — 超国家认知共同体的修辞隐喻与证据文化建构** [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] 揭示经合组织、联合国教科文组织与世界银行顾问小组等跨国认知网络如何借助修辞隐喻确立量化实证特权并建构排他性证据文化（pp. 341, 346–348）。

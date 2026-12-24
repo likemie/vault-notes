@@ -62843,7 +62843,8 @@
         "wiki/concepts/higher-education/Academic Freedom.md",
         "wiki/concepts/instruction-pedagogy/Math Wars.md",
         "wiki/concepts/university-industry-collaboration/Knowledge Production.md",
-        "wiki/facts/us/National Mathematics Advisory Panel.md"
+        "wiki/facts/us/National Mathematics Advisory Panel.md",
+        "wiki/persons/us/Jo Boaler.md"
       ],
       "title": "When politics took the place of inquiry: A response to the National Mathematics Advisory Panel’s review of instructional practices"
     },
@@ -72389,7 +72390,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
-        "wiki/concepts/instruction-pedagogy/Math Wars.md"
+        "wiki/concepts/instruction-pedagogy/Math Wars.md",
+        "wiki/facts/us/Back-to-Basics Movement.md",
+        "wiki/facts/us/New Math.md"
       ],
       "title": "A failure to produce better students"
     },
@@ -112370,7 +112373,11 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
-        "wiki/concepts/instruction-pedagogy/Reading Wars.md"
+        "wiki/concepts/instruction-pedagogy/Look-Say Approach.md",
+        "wiki/concepts/instruction-pedagogy/Reading Wars.md",
+        "wiki/facts/us/Back-to-Basics Movement.md",
+        "wiki/facts/us/Why Johnny Can't Read 1955.md",
+        "wiki/persons/us/Rudolf Franz Flesch.md"
       ],
       "title": "Why Johnny can’t read: And what you can do about it"
     },
@@ -126673,6 +126680,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
+        "wiki/concepts/instruction-pedagogy/Look-Say Approach.md",
         "wiki/concepts/instruction-pedagogy/Reading Wars.md"
       ],
       "title": "On their own in reading (Rev. ed.)"
@@ -148383,7 +148391,10 @@
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch02.md",
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md",
-        "wiki/concepts/instruction-pedagogy/Reading Wars.md"
+        "wiki/concepts/instruction-pedagogy/Look-Say Approach.md",
+        "wiki/concepts/instruction-pedagogy/Reading Wars.md",
+        "wiki/facts/us/Why Johnny Can't Read 1955.md",
+        "wiki/persons/us/Rudolf Franz Flesch.md"
       ],
       "title": "Research and the reading wars"
     },
@@ -163017,7 +163028,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
-        "wiki/concepts/instruction-pedagogy/Math Wars.md"
+        "wiki/concepts/instruction-pedagogy/Math Wars.md",
+        "wiki/facts/us/Back-to-Basics Movement.md",
+        "wiki/facts/us/New Math.md"
       ],
       "title": "Why Johnny can’t add: The failure of the new math"
     },
@@ -163654,6 +163667,7 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/instruction-pedagogy/Math Wars.md",
+        "wiki/facts/us/New Math.md",
         "wiki/facts/us/Sputnik Shock 1957.md"
       ],
       "title": "The common core is today’s new math—which is actually a good thing"
@@ -170456,7 +170470,8 @@
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
         "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md",
-        "wiki/facts/us/National Council of Teachers of Mathematics.md"
+        "wiki/facts/us/National Council of Teachers of Mathematics.md",
+        "wiki/facts/us/New Math.md"
       ],
       "title": "The elusive search for balance"
     },
@@ -191299,7 +191314,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
-        "wiki/concepts/instruction-pedagogy/Math Wars.md"
+        "wiki/concepts/instruction-pedagogy/Math Wars.md",
+        "wiki/facts/us/New Math.md"
       ],
       "title": "Louis C.K. against the common core"
     },
@@ -218197,7 +218213,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
-        "wiki/concepts/instruction-pedagogy/Math Wars.md"
+        "wiki/concepts/instruction-pedagogy/Math Wars.md",
+        "wiki/facts/us/New Math.md"
       ],
       "title": "The new math strikes back"
     },
@@ -228931,7 +228948,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
-        "wiki/concepts/instruction-pedagogy/Math Wars.md"
+        "wiki/concepts/instruction-pedagogy/Math Wars.md",
+        "wiki/persons/us/Richard Riley.md"
       ],
       "title": "The state of mathematics education: Building a strong foundation for the 21st century"
     },
@@ -258448,6 +258466,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
+        "wiki/concepts/instruction-pedagogy/Look-Say Approach.md",
         "wiki/concepts/instruction-pedagogy/Reading Wars.md"
       ],
       "title": "The current status and enduring value of “On their own in reading” by W. S. Gray"

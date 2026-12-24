@@ -81,7 +81,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-02
-updated: 2026-12-08
+updated: 2026-12-24
 ---
 
 ---
@@ -198,7 +198,7 @@ updated: 2026-12-08
 > [!dev-timeline] 学校[[Inquiry Cycle\|探究循环]]的理论演化
 > - **2000s — 数据驱动决策（[[Data-Based Decision Making\|DBDM]]）的兴起与瓶颈** 伴随欧美教育问责制，学校广泛开展数据驱动分析，但很快遭遇“知道问题却缺乏解决工具”的实践困境。
 > - **2010s — 循证教学与外部证据转译探索** 英国 [[Education Endowment Foundation\|EEF]] 等机构大量推出循证工具包，但一线学校面临“文献丰富却缺乏校本针对性”的新挑战。
-> - **2017 — 特刊提出整合性学校探究循环** [[Argument_Brown_2017_EducRes\|Brown et al. (2017)]] 在《Educational Research》特刊发表奠基性文章，正式提出将内部 DBDM 与外部 [[Research-Informed Teaching Practice\|RITP]] 整合为“证据知情学校与教师改进”（ESTI）八步探究循环，并在英格兰与荷兰学校广泛实验。
+> - **2017 — 特刊提出整合性学校探究循环** [[Argument_Brown_2017_EducRes\|Brown et al. (2017)]] 在《Educational Research》特刊发表开创性文章，正式提出将内部 DBDM 与外部 [[Research-Informed Teaching Practice\|RITP]] 整合为“证据知情学校与教师改进”（ESTI）八步探究循环，并在英格兰与荷兰学校广泛实验。
 > - **2018 — [[Self-Improving School System\|SISS]] 实证基线诊断与评价环节断裂预警** [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]] 在英格兰 79 所小学的实证调查中，将探究循环（Cycles of Inquiry）明确定位为自我改进学校系统中贯通 [[Professional Learning Community\|PLC]] 与 [[Joint Practice Development\|JPD]] 的核心运作引擎；同时实证诊断出探究循环存在“前端尝试活跃（82%）但末端成效评价缺失（仅 67% 具备正式评价机制）”的制度性短板，揭示了探究规程缺位诱发[[Activity Traps\|活动陷阱]]的病理机制。
 > - **2020s — 网络化探究共同体（NICs）与全系统融合** 学校探究循环进一步与卡内基网络化改进共同体（NICs）及全系统[[Knowledge Mobilisation\|知识动员]]战略相结合，成为跨校教研与循证督导的标准模型。
 
@@ -252,7 +252,7 @@ updated: 2026-12-08
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Brown_2017_EducRes\|Brown et al. (2017)]] — 奠基性文章，提出整合 [[Data-Based Decision Making\|DBDM]] 与 [[Research-Informed Teaching Practice\|RITP]] 的“证据知情学校与教师改进”（ESTI）八步探究模型与理论框架。
+> - [[Argument_Brown_2017_EducRes\|Brown et al. (2017)]] — 开创性文章，提出整合 [[Data-Based Decision Making\|DBDM]] 与 [[Research-Informed Teaching Practice\|RITP]] 的“证据知情学校与教师改进”（ESTI）八步探究模型与理论框架。
 > - [[Argument_Nelson_2017_EducRes\|Nelson and Campbell (2017)]] — 系统评述 Brown et al. 的学校[[Inquiry Cycle\|探究循环模型]]，确立其在多源[[Evidence-Informed Practice\|证据知情实践]]中的核心操作地位。
 > - [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]] — 在英格兰 79 所小学调查中实证诊断探究循环的四因素支撑生态，揭示末端评价环节（67%）的制度性断裂与诱发[[Activity Traps\|活动陷阱]]的内在机制。
 > - LaPointe-McEwan, DeLuca, & Klinger (2017) — 研究中层领导在构建证据知情协作探究文化中的促进机制。

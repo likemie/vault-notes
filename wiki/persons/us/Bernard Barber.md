@@ -3,7 +3,7 @@ title: Bernard Barber
 aliases:
   - 伯纳德·巴伯
   - Bernard R. Barber
-summary: "哥伦比亚大学社会学教授、美国文理科学院院士，科学社会学奠基人之一，默顿学派核心学者。1972年发表经典论文系统批判社会科学中的“唯方法论主义”（Methodologism），深刻揭露将科学退化为单一量化技术、割裂人文价值与不可测维度的认识论弊端。"
+summary: "哥伦比亚大学社会学教授、美国文理科学院院士，科学社会学开创者之一，默顿学派核心学者。1972年发表专论系统批判社会科学中的“唯方法论主义”（Methodologism），深刻揭露将科学退化为单一量化技术、割裂人文价值与不可测维度的认识论弊端。"
 type: person
 cssclasses:
   - person-page
@@ -55,14 +55,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-01
-updated: 2026-11-15
+updated: 2026-12-24
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国哥伦比亚大学巴纳德学院社会学系终身教授、美国文理科学院院士（[[American Association for the Advancement of Science|AAAS]] Fellow）、著名科学社会学家。师从[[Robert K. Merton|罗伯特·默顿]]（Robert K. Merton）与[[Talcott Parsons|塔尔科特·帕森斯]]（Talcott Parsons）。
-> - **核心角色** 现代科学社会学的重要奠基人之一，1952 年出版划时代专著《科学与社会秩序》（*Science and the Social Order*）；1972 年在《比较教育评论》发表专论，对社会科学与比较教育学中的“[[Empiricism|唯方法论主义]]”（Methodologism）发起经典[[Epistemology|认识论]]清算，成为解构战后经验[[Positivism|实证主义]]迷思的权威思想资源。
+> - **核心角色** 现代科学社会学的重要开创者之一，1952 年出版划时代专著《科学与社会秩序》（*Science and the Social Order*）；1972 年在《比较教育评论》发表专论，对社会科学与比较教育学中的“[[Empiricism|唯方法论主义]]”（Methodologism）发起经典[[Epistemology|认识论]]清算，成为解构战后经验[[Positivism|实证主义]]迷思的权威思想资源。
 > - **代表贡献** 奠定科学制度化运行与科学家规范结构的[[Analytic Framework|分析框架]]；提出并界定“唯方法论主义”概念，批判将科学矮化为单一全能数学规程的教条倾向；开创现代信任社会学传统（《信任的逻辑与界限》，1983）。
 
 > [!citation-card] 巴伯论唯方法论主义的认识论盲区
@@ -86,8 +86,8 @@ updated: 2026-11-15
 
 > [!work-line] 代表著作
 > - **1952 — *Science and the Social Order*** 科学社会学开山之作，全面剖析了科学在现代民主社会中的社会控制、同行评议与价值关联。
-> - **1962 — *The Sociology of Science* (Ed.)** 与沃尔特·赫希合编，汇聚战后科学社会学前沿成果的奠基性[[Document|文献]]集。
-> - **1972 — *Science, Salience and Social Scientific Inquiry*** 发表于《比较教育评论》，系统界定并批判[[Empiricism|唯方法论主义]]（Methodologism）的经典论文。
+> - **1962 — *The Sociology of Science* (Ed.)** 与沃尔特·赫希合编，汇聚战后科学社会学前沿成果的开创性[[Document|文献]]集。
+> - **1972 — *Science, Salience and Social Scientific Inquiry*** 发表于《比较教育评论》，系统界定并批判[[Empiricism|唯方法论主义]]（Methodologism）的经典专论。
 > - **1983 — *The Logic and Limits of Trust*** 组织社会学与制度分析权威名著，阐释技术能力期望与道德信义义务在社会秩序维持中的功能。
 > - **1990 — *Social Studies of Science*** 晚期反思专著，重申科学[[Knowledge Production|知识生产]]中社会结构与[[Epistemology|认识论]]自主性的辩证张力。
 
@@ -113,7 +113,7 @@ updated: 2026-11-15
 > | [[Scientific Paradigm\|科学范式]] | 概念 | 阐发科学社会学对科学[[Paradigm\|范式]]外部制度环境与同行交往规范的考察准则。 |
 > | [[Scientism\|科学主义]] | 概念 | 批判将科学探究窄化为机械操作技术的现代科学主义教条。 |
 > | [[Harold Noah\|哈罗德·诺亚]] | 人物 | 哥大学派领袖，其“以[[Variable\|变量]]替代系统”纲领构成了巴伯唯方法论批判的典型学科靶标。 |
-> | [[Max Eckstein\|马克斯·埃克斯坦]] | 人物 | 哥大学派奠基人之一，倡导大规模实证回归，受到巴伯科学社会学的反思审视。 |
+> | [[Max Eckstein\|马克斯·埃克斯坦]] | 人物 | 哥大学派开创者之一，倡导大规模实证回归，受到巴伯科学社会学的反思审视。 |
 > | [[George Psacharopoulos\|乔治·普萨哈罗普洛斯]] | 人物 | 芝加哥学派教育经济学家，体现了将经济收益率数学模型绝对化的唯方法论倾向。 |
 > | [[Andreas Kazamias\|安德烈亚斯·卡扎米亚斯]] | 人物 | 在学科史反思中将巴伯作为解构第三代际实证科学主义运动的核心理论武器。 |
 

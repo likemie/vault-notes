@@ -15092,6 +15092,17 @@
     ]
   },
   {
+    "title": "Look-Say Approach",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Look-Say Approach.md",
+    "aliases": [
+      "看词认读法",
+      "整词认读法",
+      "Look-Say",
+      "Look-Say Method"
+    ]
+  },
+  {
     "title": "Mastery Learning",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Mastery Learning.md",
@@ -44301,6 +44312,15 @@
     ]
   },
   {
+    "title": "Jo Boaler",
+    "type": "person",
+    "path": "wiki/persons/us/Jo Boaler.md",
+    "aliases": [
+      "乔·博勒",
+      "Boaler, J."
+    ]
+  },
+  {
     "title": "Joanne Yatvin",
     "type": "person",
     "path": "wiki/persons/us/Joanne Yatvin.md",
@@ -45333,6 +45353,16 @@
     ]
   },
   {
+    "title": "Richard Riley",
+    "type": "person",
+    "path": "wiki/persons/us/Richard Riley.md",
+    "aliases": [
+      "理查德·莱利",
+      "Richard W. Riley",
+      "Riley, R."
+    ]
+  },
+  {
     "title": "Richard Sennett",
     "type": "person",
     "path": "wiki/persons/us/Richard Sennett.md",
@@ -45483,6 +45513,17 @@
       "罗兰·保尔斯顿",
       "保尔斯顿",
       "Rolland G. Paulston"
+    ]
+  },
+  {
+    "title": "Rudolf Franz Flesch",
+    "type": "person",
+    "path": "wiki/persons/us/Rudolf Franz Flesch.md",
+    "aliases": [
+      "鲁道夫·弗兰茨·弗莱施",
+      "鲁道夫·弗莱施",
+      "Rudolf Flesch",
+      "Flesch, R. F."
     ]
   },
   {
@@ -58625,6 +58666,18 @@
     "subtype": "event"
   },
   {
+    "title": "Back-to-Basics Movement",
+    "type": "fact",
+    "path": "wiki/facts/us/Back-to-Basics Movement.md",
+    "aliases": [
+      "回归基础运动",
+      "回归基础",
+      "Back-to-Basics",
+      "Back to Basics"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Blueprints for Healthy Youth Development",
     "type": "fact",
     "path": "wiki/facts/us/Blueprints for Healthy Youth Development.md",
@@ -58974,6 +59027,19 @@
       "Land-Grant Act",
       "Morrill Land-Grant College Act",
       "莫里尔赠地法案"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "New Math",
+    "type": "fact",
+    "path": "wiki/facts/us/New Math.md",
+    "aliases": [
+      "新数学",
+      "新数学运动",
+      "New Math Movement",
+      "新新数学",
+      "New-New Math"
     ],
     "subtype": "event"
   },
@@ -59360,6 +59426,17 @@
       "What Ivan Knows That Johnny Doesn't",
       "what-ivan-knows-that-johnny-doesnt-1961",
       "伊万懂的约翰尼不懂"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Why Johnny Can't Read 1955",
+    "type": "fact",
+    "path": "wiki/facts/us/Why Johnny Can't Read 1955.md",
+    "aliases": [
+      "Why Johnny Can't Read",
+      "约翰尼为何不会阅读",
+      "《约翰尼为何不会阅读》"
     ],
     "subtype": "event"
   },

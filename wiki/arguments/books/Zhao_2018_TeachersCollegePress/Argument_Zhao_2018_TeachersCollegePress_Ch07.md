@@ -157,19 +157,19 @@ updated: 2026-12-24
 
 > [!case] 参议员国会炮轰新新数学，教育部长被迫喊停（pp. 143–144）
 > - **参议院点名开火** 西弗吉尼亚州民主党参议员 Robert Byrd 在参议院教育立法辩论中质问：联邦每年砸下数十亿美元，美国学生在国际数学测评——推测为国际数学和科学趋势研究（[[TIMSS|Trends in International Mathematics and Science Study]]，TIMSS）——中的排名却惨不忍睹。他把矛头直指所谓新新数学，嘲讽其想靠让孩子喜欢数学来帮学生吃透基本概念，直言“出发点固然好，可光有好心未必办得成事”（Byrd, 1997）。
-> - **贴标签围攻与阵营对立** Byrd 把改革派代数教材贬为“荒唐代数”（whacko algebra），其他批评者还冠以“雨林代数”（rainforest algebra）、“MTV 代数”和“糊涂数学”（fuzzy math）等讽刺名号。改革派担心传统“题海死练”（kill and drill）教出的学生只会埋头算数、不懂灵活运用，遂主推[[Integrated Curriculum Programs|整合课程]]与自主探索；Byrd 代表的回归基础阵营则坚持显性讲授、反复练到形成条件反射，痛斥改革派把数学本身从课堂里抽空了（Boaler, 2008; Klein, 2003, 2007; Schoenfeld, 2004; H.-H. Wu, 2000）。
-> - **战火烧出学界，部长喊停难挡败局** 这场冲突早已超出学者和教师的学术争鸣，政客、家长、媒体和普通公众全卷了进来，从社区中心、学校、报刊电视一路打到国会与州议会。1998 年 1 月 8 日，克林顿政府教育部长 Richard Riley 在美国数学学会（American Mathematical Society，AMS）与美国数学协会（Mathematical Association of America，MAA）联合年会上呼吁停火，警告这种短视、政治化的内耗只会葬送既有成果，最终吃亏的是美国学生（Riley, 1998, pp. 488–489）。最终改革派落败，加州及全美多地数学教育退回回归基础。
+> - **贴标签围攻与阵营对立** Byrd 把改革派代数教材贬为“荒唐代数”（whacko algebra），其他批评者还冠以“雨林代数”（rainforest algebra）、“MTV 代数”和“糊涂数学”（fuzzy math）等讽刺名号。改革派担心传统“题海死练”（kill and drill）教出的学生只会埋头算数、不懂灵活运用，遂主推[[Integrated Curriculum Programs|整合课程]]与自主探索；Byrd 代表的[[Back-to-Basics Movement|回归基础]]阵营则坚持显性讲授、反复练到形成条件反射，痛斥改革派把数学本身从课堂里抽空了（Boaler, 2008; Klein, 2003, 2007; Schoenfeld, 2004; H.-H. Wu, 2000）。
+> - **战火烧出学界，部长喊停难挡败局** 这场冲突早已超出学者和教师的学术争鸣，政客、家长、媒体和普通公众全卷了进来，从社区中心、学校、报刊电视一路打到国会与州议会。1998 年 1 月 8 日，克林顿政府教育部长 [[Richard Riley]] 在美国数学学会（American Mathematical Society，AMS）与美国数学协会（Mathematical Association of America，MAA）联合年会上呼吁停火，警告这种短视、政治化的内耗只会葬送既有成果，最终吃亏的是美国学生（Riley, 1998, pp. 488–489）。最终改革派落败，加州及全美多地数学教育退回回归基础。
 
 > [!dev-timeline] 数学战争六十年三度爆发（pp. 144–146）
-> - **1957–1970s — 第一轮：冷战催生新数学又遭反杀** 1957 年苏联发射人类首颗人造卫星引发[[Sputnik Shock 1957|斯普特尼克冲击]]，美国陷入科技落后的恐慌，于 1958 年颁布《[[National Defense Education Act of 1958|国防教育法]]》（National Defense Education Act，NDEA），重金资助中小学数学、科学与[[Engineering Education|工程教育]]，催生出崇尚[[Inquiry-Based Learning|探究式学习]]与概念理解、抛弃[[Rote Learning|死记硬背]]与[[Direct Instruction|直接教学]]的新数学（Knudson, 2015）。传统派随后反攻，纽约大学数学教授 Morris Kline 在 1973 年出版《约翰尼为何不会做加法：新数学的失败》（*Why Johnny Can't Add: The Failure of the New Math*；Kline, 1973），新数学到 1970 年代中期基本退场。
+> - **1957–1970s — 第一轮：冷战催生新数学又遭反杀** 1957 年苏联发射人类首颗人造卫星引发[[Sputnik Shock 1957|斯普特尼克冲击]]，美国陷入科技落后的恐慌，于 1958 年颁布《[[National Defense Education Act of 1958|国防教育法]]》（National Defense Education Act，NDEA），重金资助中小学数学、科学与[[Engineering Education|工程教育]]，催生出崇尚[[Inquiry-Based Learning|探究式学习]]与概念理解、抛弃[[Rote Learning|死记硬背]]与[[Direct Instruction|直接教学]]的[[New Math|新数学]]（Knudson, 2015）。传统派随后反攻，纽约大学数学教授 Morris Kline 在 1973 年出版《约翰尼为何不会做加法：新数学的失败》（*Why Johnny Can't Add: The Failure of the New Math*；Kline, 1973），新数学到 1970 年代中期基本退场。
 > - **1990s — 第二轮：新新数学复活再败** 1960 年代新数学的理念借[[National Council of Teachers of Mathematics|美国全国数学教师委员会]]（National Council of Teachers of Mathematics，NCTM）推动的改革数学卷土重来，引爆席卷加州和全美的第二轮数学战争，最终仍以改革派失利、各地回归基础收场。
 > - **2010s — 第三轮：共同核心数学引爆新一轮围攻** 佛罗里达大学数学教授 Kevin Knudson 指出，新数学的精神在[[Common Core State Standards|共同核心标准]]数学里借壳还魂（Knudson, 2015），立刻招来政客、家长、教师、学者乃至喜剧演员 Louis C.K. 的口诛笔伐（Mead, 2014）。曾为 1990 年代数学战争埋下火种的 NCTM 其主席 Matt Larson 坦言，数学教育两百多年来一直在死抠孤立技能与偏重概念理解两头来回晃荡（Larson, 2017）。
 
 > [!sub-claim] 2. 阅读教学同样百年拉锯，拼读与全语言轮流坐庄
 
 > [!dev-timeline] 阅读战争百年四次易主（pp. 146–148）
-> - **19 世纪中叶至 1948 — 全语言先声与看词认读法** 哈佛大学教育研究生院教授 James S. Kim 指出，围绕自然拼读的争论已绵延百余年（J. S. Kim, 2008, p. 89; Pearson, 2004）。[[Horace Mann]] 坚决反对拼读，生怕它妨碍孩子理解文意，堪称[[Whole Language|全语言]]阵营的早年推手。W. S. Gray 在《自主阅读》（*On Their Own in Reading*，1948 年初版、1960 年再版；Gray, 1960）中进一步发展出看词认读法（look-say），把识字放进句子、段落和整篇文章的脉络里，帮孩子体会言外之意并联系旧知（Strang, 1967, p. 116）。
-> - **1955 — Flesch 炮轰看词法，拼读首战告捷** Rudolf Franz Flesch 出版畅销书《约翰尼为何不会阅读》（*Why Johnny Can't Read*；Flesch, 1955），痛批全美学校和教材的阅读教法“全盘皆错，违背起码的逻辑与常识”，主张先教孩子“字母对应什么读音、怎么拼起来认词”（J. S. Kim, 2008, p. 91）。这番话戳中了冷战时期公众对苏联崛起、美国衰落的焦虑，政界与家长迅速倒向拼读优先，拼读派赢得首轮大战。
+> - **19 世纪中叶至 1948 — 全语言先声与看词认读法** 哈佛大学教育研究生院教授 James S. Kim 指出，围绕自然拼读的争论已绵延百余年（J. S. Kim, 2008, p. 89; Pearson, 2004）。[[Horace Mann]] 坚决反对拼读，生怕它妨碍孩子理解文意，堪称[[Whole Language|全语言]]阵营的早年推手。W. S. Gray 在《自主阅读》（*On Their Own in Reading*，1948 年初版、1960 年再版；Gray, 1960）中进一步发展出[[Look-Say Approach|看词认读法]]（look-say），把识字放进句子、段落和整篇文章的脉络里，帮孩子体会言外之意并联系旧知（Strang, 1967, p. 116）。
+> - **1955 — Flesch 炮轰看词法，拼读首战告捷** [[Rudolf Franz Flesch]] 出版畅销书《[[Why Johnny Can't Read 1955|约翰尼为何不会阅读]]》（*Why Johnny Can't Read*；Flesch, 1955），痛批全美学校和教材的阅读教法“全盘皆错，违背起码的逻辑与常识”，主张先教孩子“字母对应什么读音、怎么拼起来认词”（J. S. Kim, 2008, p. 91）。这番话戳中了冷战时期公众对苏联崛起、美国衰落的焦虑，政界与家长迅速倒向拼读优先，拼读派赢得首轮大战。
 > - **1980 年代末 — 全语言强势复出席卷北美** 全语言阵营并未消亡，到 1980 年代末绝地反击，重新成了北美阅读教学的新主流（J. S. Kim, 2008, p. 97）。执教 25 年的伊利诺伊大学阅读权威 P. David Pearson 大为震动，将其来势比作“瘟疫、野火或天降甘霖”，并断言它绝不会像 1970 年代初的开放学校运动那样昙花一现（Pearson, 1989, p. 231）。
 > - **1990 年代末至 21 世纪初 — 联邦砸钱力推拼读，风向又起波澜** 1990 年代末自然拼读卷土重来，借 NRP 结论与《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act，NCLB）下数十亿美元的[[Reading First|阅读优先]]拨款彻底压倒全语言。可随着阅读优先与 NCLB 遇挫，针对直接教学拼读的质疑再度升温，全语言随时可能杀个回马枪。
 
@@ -193,7 +193,7 @@ updated: 2026-12-24
 > | 调停招数 | 原本盘算与代表动作 | 实际结局与反弹证据 |
 > |---|---|---|
 > | **官员呼吁停火、搞平衡教学** | 假设两派各有对错，高喊两者都需要，想把双方长处揉成平衡教法；教育部长 Richard Riley 在 AMS 与 MAA 联合年会上公开呼吁停火、告别非此即彼（Riley, 1998, pp. 488–489） | 话音刚落不到两年，保守派智库胡佛研究所学者 Williamson M. "Bill" Evers（后任布什政府助理教育部长并领衔 2016 年特朗普—彭斯过渡团队教育部行动小组）就指责 Riley “重新点着了数学战争”；2004 年《纽约时报》以《班级在扩大，数学在分裂》（Freedman, 2004）报道战火未熄，2015 年《时代》周刊又以《新数学反击战》（Phillips, 2015）写下新一轮交锋 |
-> | **组建官方或行业专家共识小组** | 由 NCTM、[[National Research Council\|国家研究委员会]]（National Research Council，NRC）或美国教育部出面召集专家审查证据，寄望跨阵营拿出双方都认的方案，如 NRP 与 2006 年布什总统设立的 NMAP | NRP 没能平息阅读战争；NMAP 2008 年刚发最终报告便遭到猛烈抨击，斯坦福大学教授 Jo Boaler 痛批政府一手把持由教育保守派主导的人选，还划定公共领域只认哪种知识，一笔勾销整个数学教育研究领域（Boaler, 2008, p. 592）；找中间路线、求平衡与共识的努力依旧落空（Larson, 2017） |
+> | **组建官方或行业专家共识小组** | 由 NCTM、[[National Research Council\|国家研究委员会]]（National Research Council，NRC）或美国教育部出面召集专家审查证据，寄望跨阵营拿出双方都认的方案，如 NRP 与 2006 年布什总统设立的 NMAP | NRP 没能平息阅读战争；NMAP 2008 年刚发最终报告便遭到猛烈抨击，斯坦福大学教授 [[Jo Boaler]] 痛批政府一手把持由教育保守派主导的人选，还划定公共领域只认哪种知识，一笔勾销整个数学教育研究领域（Boaler, 2008, p. 592）；找中间路线、求平衡与共识的努力依旧落空（Larson, 2017） |
 
 ---
 

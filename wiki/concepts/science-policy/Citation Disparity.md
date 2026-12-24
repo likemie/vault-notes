@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-12-07
+updated: 2026-12-24
 ---
 
 ---
@@ -101,7 +101,7 @@ updated: 2026-12-07
 > - **乞力马扎罗山隐喻（Mountain of Science Metaphor）** 形象呈现引文分布的物理层级：底部 2,500 米零引用基座与峰顶 1.5 厘米超万次经典形成鲜明反差，直观量化学术影响力的悬殊结构。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 174–176)]]
 > - **零被引沉没层（Uncited Fraction）** 揭示现代[[Big Science|大科学]]文献生产中高达近半数的文献从未被[[Cumulative Innovation|后续研究]]有效吸纳，体现了知识前沿探索中不可避免的高试错冗余。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, p. 174)]]
 > - **前 1% 引文份额攀升（Rising Top 1% Share）** 物理学百年期刊引文分析证明，顶层 1% 成果吸纳的次年引文份额在过去一个世纪稳步抬升，反映了学术共同体注意力愈发向超级成果倾斜集聚的趋势。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 180–181)]]
-> - **先发累积时序红利（First-Mover Longitudinal Advantage）** 新兴学科最早发表的前 10% 成果篇均获 101 次引用，紧随其后的次批 10% 成果骤降至 26 次，优先连接机制固化了早期奠基者的长程优势。[[Argument_Wang_Barabasi_2021_Cambridge_Unit08|(Newman, 2009, via Wang & Barabási, 2021, p. 186)]]
+> - **先发累积时序红利（First-Mover Longitudinal Advantage）** 新兴学科最早发表的前 10% 成果篇均获 101 次引用，紧随其后的次批 10% 成果骤降至 26 次，优先连接机制固化了早期开拓者的长程优势。[[Argument_Wang_Barabasi_2021_Cambridge_Unit08|(Newman, 2009, via Wang & Barabási, 2021, p. 186)]]
 > - **适应度反超机理（Fitness Overtaking Dynamics）** 成果内生适应度 $\eta$ 决定引文增长速率；BCS 超导理论打破了近半个世纪既有文献的引文壁垒并实现后来居上，证实内在质量能够穿透纯先发差距。[[Argument_Wang_Barabasi_2021_Cambridge_Unit08|(Wang & Barabási, 2021, pp. 186–188)]]
 > - **非线性经济价值映射（Nonlinear Economic Value）** [[Patent Citation|专利引文分析]]证实，技术发明的商业经济估值与被引频次呈强非线性指数关联，极少数高被引专利垄断了全社会创新市场价值的核心大部。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, p. 183)]]
 
