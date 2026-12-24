@@ -88,7 +88,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-14
-updated: 2026-12-17
+updated: 2026-12-24
 ---
 
 ---
@@ -104,12 +104,12 @@ updated: 2026-12-17
 > [!citation-card] 伯勒尔与摩根论主观主义的核心关切
 > 持主观主义取向的研究者强调个体主观经验在社会世界创造中的重要性。主要关注点在于理解个体如何创造、修改和解释他们所置身的世界。这一取向兼顾量化和质性；重点放在对独特的、个别案例的解释和理解上，而非一般的、普遍的情况；兴趣在于一个主观的、相对主义的社会世界，而非一个绝对主义的外部实在。这种以关注独特个体案例为特征的方法论取向被称为个例式进路。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]]
 >
-> *The principal concern is with an understanding of the way in which the individual [[CREATES Project|creates]], modifies and interprets the world in which he or she finds himself or herself... The approach now takes on a qualitative as well as quantitative aspect... emphasis is placed on the explanation and understanding of the unique and the particular individual case rather than the general and the universal... interest is in a subjective, relativistic social world rather than an [[Absolutist]], external reality... This approach is termed idiographic.*
+> *The principal concern is with an understanding of the way in which the individual creates, modifies and interprets the world in which he or she finds himself or herself... The approach now takes on a qualitative as well as quantitative aspect... emphasis is placed on the explanation and understanding of the unique and the particular individual case rather than the general and the universal... interest is in a subjective, relativistic social world rather than an [[Absolutist]], external reality... This approach is termed idiographic.*
 
 > [!citation-card] 战后[[Positivism\|实证主义]]对主观主义与印象主义的[[Paradigm\|范式]]清洗
 > 比较教育学在 1950 年代末全面开启了争夺科学身份的学术转型。批评者断言，该领域获得科学地位的根本前提，在于彻底废除印象主义、主观主义、思辨、直觉与先验倾向，这些特质与先驱者历史哲学著述所滋养的质性及价值负荷特征紧密相连。新范式要求理解与解释不再依赖于比较学者直觉、有教养而敏感的心智，而必须立足于由法则和可检验定量假说构成的硬核科学理论。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 61–62)]]
 >
-> *A fundamental prerequisite for the [[Champ\|field]] to acquire scientific status was, according to the critics, the abolition of impressionism, subjectivity, speculation, intuition and predisposition, generically linked, with its qualitative and value-laden character, as this had been nurtured by the historical and philosophical work of its forefathers (Templeton, 1958; Epperson & Schmuck, 1963; Clayton, 1972)... Yet understanding and explanation should not be based any longer on the intuitive, cultivated and sensitive mind of the comparativist but on a hard-core scientific theory, comprising laws and verifiable quantitative [[Hypothesis\|hypotheses]] that would stand exhaustive empirical test.*
+> *A fundamental prerequisite for the field to acquire scientific status was, according to the critics, the abolition of impressionism, subjectivity, speculation, intuition and predisposition, generically linked, with its qualitative and value-laden character, as this had been nurtured by the historical and philosophical work of its forefathers (Templeton, 1958; Epperson & Schmuck, 1963; Clayton, 1972)... Yet understanding and explanation should not be based any longer on the intuitive, cultivated and sensitive mind of the comparativist but on a hard-core scientific theory, comprising laws and verifiable quantitative [[Hypothesis\|hypotheses]] that would stand exhaustive empirical test.*
 
 > [!boundary]- 概念边界
 > - 不等于 唯我论（Solipsism） — 主观主义并不否认物理世界的外部存在，是强调组织、制度、学校等社会实在是由知者赋予意义所发明构建的，有别于天然存在的实体。
@@ -230,7 +230,7 @@ updated: 2026-12-17
 > - **唯我论与相对主义困境** 批评者指出，极端主观主义将实在完全还原为个体意识与语言符号，容易滑向不可知论与极端的相对主义泥潭，难以对不同主观解释的优劣真伪作出理性裁决。
 > - **跨国可比性与概括化难题** 过于执迷于个案的独特性与个别性，导致研究结论难以向更广泛的制度情境迁移，无法满足宏观教育系统政策规划与资源调配的决策需求。
 > - **对结构性力量的漠视** 偏重微观互动与主观意义赋予，容易忽视宏观资本主义经济结构、阶层再生产与国家强制权力对个体行动的客观硬性约束。
-> - **[[Philosophical Aesthetics|美学]]史中的主观主义批判** 在德国观念论美学中，[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）批评[[Immanuel Kant|康德]]将美学建基于感性与想象力，使[[Judgment of Taste|鉴赏判断]]滞留于主观浅表层面，无法对艺术作品本身的客观真理作出论断。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 93–94)]]
+> - **[[Philosophical Aesthetics|美学]]史中的主观主义批判** 在德国观念论美学中，[[Georg Wilhelm Friedrich Hegel|黑格尔]]（Georg Wilhelm Friedrich Hegel）批评[[Immanuel Kant|康德]]将美学建基于感性与想象力，使[[Judgment of Taste|鉴赏判断]]滞留于主观浅表层面，无法对艺术作品本身的客观真理作出论断[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 93–94)]]。20 世纪现象学与诠释学美学延续了这一批判：[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）拒斥现代趣味主观化与将艺术沦为私人消费式体验（*Erlebnis*），[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）则指出康德对美学的主观化割裂了艺术与认识论、令“体验取代了作品”并迫使人文学科效仿自然科学方法论，因而须借[[Philosophical Hermeneutics|哲学诠释学]]重建艺术的认知与存在整体归属[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–174, 187, 190)]]。
 
 > [!warning|limits] 适用局限
 > 主观主义取向高度契合于微观学校文化剖析、教师与学生主体体验探究、以及政策实施过程中的意义建构研究；但不适宜单独用于需要精确投入产出核算、大样本财政预测或国家级教育质量宏观监测的研究场景。
@@ -246,12 +246,15 @@ updated: 2026-12-17
 > | [[Objectivism\|客观主义]] | 概念 | 伯勒尔与摩根四维假设框架中与主观主义相对立的另一极。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]] |
 > | [[Positivism\|实证主义]] | 概念 | 战后比较教育学中力图清洗主观主义与印象主义的主导科学范式。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 61–62, 65–66)]] |
 > | [[Critical Dualism\|批判二元论]] | 概念 | 霍姆斯借以将主观信念与文化规范重新纳入情境分析的折衷路径。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 62–63, 66–67)]] |
-> | [[Judgment of Taste\|鉴赏判断]] | 概念 | 美学领域中因立足感性与想象力而受到黑格尔主观主义批判的康德核心概念。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 93–94)]] |
+> | [[Judgment of Taste\|鉴赏判断]] | 概念 | 美学领域中因立足感性与想象力而受到黑格尔、海德格尔与伽达默尔主观主义批判的康德核心概念。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 93–94)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 187, 190)]] |
+> | [[Philosophical Hermeneutics\|哲学诠释学]] | 概念 | 伽达默尔用以批判康德式主观审美意识、恢复艺术认知地位的诠释学进路。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 189–192)]] |
 > | [[Georg Wilhelm Friedrich Hegel\|黑格尔]] | 人物 | 从客观真理立场批判康德美学主观主义的德国观念论哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 93–94)]] |
+> | [[Martin Heidegger\|海德格尔]] | 人物 | 拒斥现代趣味主观化与私人审美体验、主张艺术作为真理之发生的德国哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 173–174, 187)]] |
+> | [[Hans-Georg Gadamer\|伽达默尔]] | 人物 | 批判康德美学主观化割裂艺术与认识论、倡导美学并入哲学诠释学的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 189–192)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011)]] — 详述伯勒尔与摩根的主观—客观四组假设构架，以及格林菲尔德组织主观主义十维度分析矩阵。
 > - [[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009)]] — 考掘战后比较教育学中实证主义对主观主义的清洗、霍姆斯批判二元论的情境整合与后现代重新合法化。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch05\|Hammermeister (2002)]] — 第 5 章阐述黑格尔对康德美学主观主义与[[Romantic Irony|浪漫反讽]]主观任性的客观真理批判（pp. 93–94）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch05\|Hammermeister (2002)]] — 第 5 章述黑格尔批判康德美学主观主义与[[Romantic Irony|浪漫反讽]]（pp. 93–94）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]述海德格尔与伽达默尔批判审美主观化（pp. 173–174, 187, 190）。

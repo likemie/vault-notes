@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -97,6 +97,7 @@ updated: 2026-12-21
 > - **深层认识论规则的悬置** 批判思考缺失了独立的[[Epistemology|认识论]]反思体系，退化为附庸于常规科目的具体解题技巧。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 480)]]
 > - **世俗知识工人的身份规训** 课堂互动塑造顺从外部指令的执行型主体，压制了理智自决与批判反思潜能。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 481)]]
 > - **发展经济学的工具理性折衷（Development Economics Instrumental Reduction）** [[International Educational Policy|国际教育政策]]中，技术官僚将地方微观情境降格为宏观计量经济模型的外部背景或装饰性参数，排斥对深层经济理性假设的认识论反思。[[Argument_Vavrus_2006_CICE|(King, 2006; Vavrus & Bartlett, 2006, p. 97)]]
+> - **艺术物化与现代科学的“持存物”（*Bestand*）化** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）指出，传统哲学美学因无力区分艺术与普通对象而与工具理性合流，将艺术降格为摆在主体对面供静观与随意支配的客体储备“持存物”；现代科学则是工具理性的历史显现，把生活世界量化、计算并对象化为单向度命题，唯有艺术中自我遮蔽的“大地”能抵御纯粹计算式的侵入。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 182–183, 186–187)]]
 
 > [!logic-map]- 工具理性的运作机制
 > ```mermaid
@@ -135,6 +136,7 @@ updated: 2026-12-21
 
 > [!dev-timeline] 概念演变
 > - **1920s — 社会学理论确立** [[Max Weber|马克斯·韦伯]]系统界定目的理性与价值理性，揭示现代官僚科层体制中手段计算对实质价值的压制。
+> - **1935–1950 — 海德格尔对技术计算与“持存物”的本体论批判** 海德格尔在《艺术作品的本源》中批判传统美学与工具理性合流，将艺术降格为任人支配的“持存物”（*Bestand*），并视现代科学为将生活世界量化对象化的工具理性历史显现。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 182–183, 186–187)]]
 > - **1947 — 法兰克福学派批判** [[Max Horkheimer|霍克海默]]出版《理性的蚀变》，深刻剖析启蒙理性退化为征服自然与控制人群的工具理性过程。
 > - **1970–1980s — 批判课程理论引入** [[Michael W. Apple|迈克尔·阿普尔]]（Michael W. Apple）与让·阿尼昂（Jean Anyon）将工具理性引入学校知识分析，揭示工薪阶层学校课程如何将知识工具化以配合资本主义劳动分工。
 > - **2006 — 跨国援助政策中的经济工具理性批判** [[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）结合[[World Bank|世界银行]]经济学家的折衷观点，揭示经济学工具理性如何将地方文化与情境贬抑为经济决策的外部背景注脚，阻碍深层比较认识论变革（p. 97）。
@@ -164,10 +166,12 @@ updated: 2026-12-21
 > | [[Sacred and Profane Knowledge]] | 概念 | 工具理性所依托并强化的外在消费性世俗知识范畴。 |
 > | [[Curricular Form]] | 概念 | 决定工具理性得以在课堂中传递与落地的深层课程组织结构。 |
 > | [[Critical Thinking]] | 概念 | 工具理性在[[Examination-Oriented Education\|应试教育]]中加以规训与降格的对象。 |
+> | [[World and Earth]] | 概念 | 海德格尔美学中以自我遮蔽的“大地”抵御工具理性计算式侵入、守护万物本真特质的本体论机制。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 182–183)]] |
 > | [[Bernstein's Theory of Pedagogic Codes]] | 理论 | 解释工具理性赖以生成的弱分类强框架教学代码理论。 |
 > | [[Michael W. Apple]] | 人物 | 批判课程研究中剖析教育知识工具化与劳动力再生产的核心学者。 |
 > | [[Basil Bernstein]] | 人物 | 提供分类与框架分析工具揭示工具理性符号控制机制的社会学家。 |
 > | [[Max Weber]] | 人物 | 界定目的理性与价值理性基础概念的经典社会学家。 |
+> | [[Martin Heidegger]] | 人物 | 批判传统美学与工具理性合流将艺术降格为“持存物”、视现代科学为工具理性历史显现的德国哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 178, 186–187)]] |
 
 ---
 
@@ -175,4 +179,5 @@ updated: 2026-12-21
 > - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 实证揭示新加坡主流邻里中学通过融入式课程与强框架教学将思维训练异化为套用标准答案的工具理性。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 结合东亚高教次区域合作演进，阐释国家行动逻辑由早期工具理性的物质利益算计向价值理性的共同体规范遵循之跨越（pp. 11–13）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合世界银行教育经济学家的折衷观点，揭示经济工具理性如何将地方情境降格为经济决策的外部注脚，阻碍深层认识论反思（p. 97）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch09|Hammermeister (2002)]] — 第 9 章析海德格尔批判传统美学与工具理性合流将艺术降格为“持存物”，并视现代科学为量化对象化生活世界的工具理性显现（pp. 178, 182–183, 186–187）。
 > - [[Argument_Zhao_2026_EDR|赵磊磊 (2026)]] — 从技术批判视角剖析人工智能时代[[Top-Notch Innovative Talent|拔尖创新人才]]选拔中的工具理性僭越，揭示历史成功模板依赖与可控指标锁定如何制造同质化筛选陷阱。

@@ -99,7 +99,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-14
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -239,6 +239,7 @@ updated: 2026-12-21
 
 > [!dev-timeline] 概念演变
 > - **19 世纪末 — 支配自然的科学主义与尼采美学的隐秘合流** [[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）虽在晚期抨击 19 世纪科学主义，但其以人为中心、以权力感为依归的美感定义彻底排斥了[[Natural Beauty|自然美]]，反而暴露出与沉醉于征服自然的 19 世纪科学主义共享同一种支配逻辑。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 149)]]
+> - **1935–1950 — 海德格尔对科学正确性的反科学主义划界** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）在《艺术作品的本源》中视科学为量化对象化生活世界的工具理性显现，主张科学仅能在业已敞开的真理领域内追求派生的命题正确性（*Richtigkeit*），且往往忘记自身对审美无蔽状态的依赖；汉默迈斯特同时指出，这一科学观贴近 19 世纪实证主义自我界定，已由库恩“范式”理论与费耶阿本德等后经验主义科学哲学作出修正。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 186–187)]]
 > - **1940s — 自由主义早期系统清算** 弗里德里希·哈耶克（Hayek, 1942–1944）系统反思科学主义倾向，论证人类行动的自由意志无法被机械还原为自然物理铁律。
 > - **1960s — 比较学科实证科学化狂热与跨学科反思** 诺亚与埃克斯坦（Noah & Eckstein, 1969）出版《迈向比较教育科学》，试图通过跨国假设检验建立实证科学主义垄断；贝雷迪（Bereday, 1964）与[[Ursula Springer|施普林格]]则倡导综合人文与社会科学视角，抵制量化科学主义对历史制度文脉的抽离与降维。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]
 > - **1970s — 法兰克福学派与人本主义批判** [[Jürgen Habermas|哈贝马斯]]（Habermas, 1972）与霍克海默（Horkheimer, 1972）确立社会[[Critical Theory|批判理论]]框架，揭示科学主义作为西方新宗教的技术极权危险；费曼（Feynman, 1974）提出[[Cargo Cult Science|草包族科学]]以警示缺乏[[Epistemology|认识论]]诚实性的伪科学。
@@ -295,6 +296,7 @@ updated: 2026-12-21
 > | [[Karl Popper\|卡尔·波普尔]] | 人物 | 波普尔强调可证伪性与猜想试错，其理论常被循证学者断章取义用作科学主义包装。 |
 > | [[Max Horkheimer\|马克斯·霍克海默]] | 人物 | 法兰克福学派开创者之一，深刻批判实证主义对自然概念的数学化与科学对自身的盲目崇拜。 |
 > | [[Jürgen Habermas\|尤尔根·哈贝马斯]] | 人物 | 揭示科学主义将人类知识窄化为实证科学、扼杀伦理与价值理性审议的认识论危机。 |
+> | [[Martin Heidegger\|马丁·海德格尔]] | 人物 | 区分本源真理与科学命题正确性、批判现代科学将生活世界量化对象化的德国哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 186–187)]] |
 
 ---
 
@@ -305,6 +307,6 @@ updated: 2026-12-21
 > - [[Argument_Zemplen_2007_SciEduc|Zemplén (2007)]] — 以 IB [[Theory of Knowledge|TOK]] 课程为解剖对象，揭示科学主义如何通过课程评价框架与评分细则实施隐性[[Paradigm|范式]]规训。
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 梳理比较教育学自 1960 年代追求科学化的历程，分析自然情境与[[Dissimilar Units|非同质单位]]带来的[[Epistemology|认识论]]约束，实证展示单一科学主义向[[Pluralism|健康多元主义]]转型的知识轨迹。
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 阐明科学主义批判的高度情境依赖性，揭示科学在不同地缘文明与历史时期的权力[[Heterogeneity|异质性]]。
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]揭尼采排斥自然美与 19 世纪支配自然的科学主义共享支配逻辑（p. 149）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析[[Ernst Cassirer|卡西尔]]以艺术制衡科学主义僭妄（pp. 154–155）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]揭尼采排斥自然美与 19 世纪科学主义共享支配逻辑；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析[[Ernst Cassirer|卡西尔]]以艺术制衡科学主义；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔区分本源真理与科学正确性及后经验主义修正。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 论证人类世气候紧急状况削弱了科学对[[Knowledge Production|知识生产]]的独占地位，并推动跨学科认知协同（pp. 437–438, 452）。
 > - [[Argument_Peng_Zhang_2026_EDR|彭道林和张雨瑶 (2026)]] — 借休谟怀疑论与哲学本体论立宪驳斥斯宾塞“科学自足论”，论证科学无法自证自然齐一性等形而上学前提。

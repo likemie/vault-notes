@@ -104,7 +104,7 @@ updated: 2026-12-24
 > **不可穷尽性的阐释学确立与体系博弈** 围绕艺术作品为何永远无法被单一概念穷尽，后康德美学将康德置于主体心理游戏中的审美理念转化为艺术客体自身的内在深度，也借此修补黑格尔体系的概念优位局限。
 
 > [!claim] Hammermeister, K.
-> **从主体[[Free Play|自由游戏]]到客体深度与[[Hegel's Aesthetics|黑格尔美学]]的修补** 在康德处，审美理念体现为想象力与知性[[Free Play|自由游戏]]的主观进程；随后的谢林（[[Friedrich Wilhelm Joseph Schelling]]）、[[Martin Heidegger|海德格尔]]与阿多诺共同继承了作品终极不可穷尽性（ultimate uninterpretability）的核心洞见，将其转化为艺术客体自身的内在特征。[[Georg Wilhelm Friedrich Hegel|黑格尔]]一方面呼应康德审美理念，承认思维面对丰富幻想时无法将其纳入一般公式（13. 18），另一方面却在[[Heinrich Gustav Hotho|霍托]]编订本后文宣称艺术“在各方面都向概念化敞开”（13. 127）；哈默迈斯特指出，若要挽救黑格尔美学，恰恰须借重康德的审美理念论证[[Aesthetic Truth|艺术真理]]无法被归入概念知识，借此在不放弃基本主张的前提下将其拉近至浪漫派立场。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 30–31, 40)]]; [[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 91–95)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 182, 188)]]
+> **从主体[[Free Play|自由游戏]]到客体深度与[[Hegel's Aesthetics|黑格尔美学]]的修补** 在康德处，审美理念体现为想象力与知性[[Free Play|自由游戏]]的主观进程；随后的谢林（[[Friedrich Wilhelm Joseph Schelling]]）、[[Martin Heidegger|海德格尔]]与阿多诺共同继承了作品终极不可穷尽性（ultimate uninterpretability）的核心洞见，将其转化为艺术客体自身的内在特征，其中海德格尔既提出“艺术之谜”（*Rätsel der Kunst*）并以自我遮蔽的“大地”（*Erde*）延续其抗拒终极阐释的特质，又将康德主观往复嬉游的动感移入作品内部世界与大地的竞技争执。[[Georg Wilhelm Friedrich Hegel|黑格尔]]一方面呼应康德审美理念，承认思维面对丰富幻想时无法将其纳入一般公式（13. 18），另一方面却在[[Heinrich Gustav Hotho|霍托]]编订本后文宣称艺术“在各方面都向概念化敞开”（13. 127）；汉默迈斯特指出，若要挽救黑格尔美学，恰恰须借重康德的审美理念论证[[Aesthetic Truth|艺术真理]]无法被归入概念知识，借此在不放弃基本主张的前提下将其拉近至浪漫派立场。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 30–31, 40)]]; [[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 91–95)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 181–182, 187–188)]]
 
 > [!claim] Hammermeister, K.
 > **20 世纪的两极借用与拒斥** 在 20 世纪美学演变中，[[Ernst Cassirer|卡西尔]]借用审美理念揭示事物面相的无穷无尽，以此制衡[[Scientism|科学主义]]以为实在完全可知、尽在掌控的僭妄；相反，[[Georg Lukács|卢卡奇]]则将[[Kunstformen|艺术形式]]界定为引导欣赏的客观结构布局，主张面对作品只有唯一恰当的回应，由此放弃了康德式审美理念的无限阐释空间。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 154–155, 168–169)]]
@@ -131,7 +131,7 @@ updated: 2026-12-24
 > - **1790 — 康德提出审美理念** 康德在《判断力批判》第 49 节系统界定审美理念，阐释天才与想象力的自由构型。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 30)]]
 > - **1800 — 谢林的客体化承接** 谢林在《[[System of Transcendental Idealism|先验唯心论体系]]》中呼应康德审美理念，论证真正艺术品内含意识与无意识的永恒抗衡，因而具备[[Infinite Interpretability of Art|无限可阐释性]]并成为绝对同一性的客观显现。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 72–73)]]
 > - **1818–1835 — 黑格尔的矛盾姿态** 黑格尔在美学讲演中既呼应康德“艺术不可纳入一般公式”的洞见，又在霍托编订本后文宣称艺术全面向概念化敞开，留下难以消解的文本张力。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 91–95)]]
-> - **1930s — 卡西尔与海德格尔的延续** 卡西尔与海德格尔分别借符号形式与大地概念，延续审美理念抗拒科学抽象的深度。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 154–155)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, p. 182)]]
+> - **1930s — 卡西尔与海德格尔的延续** 卡西尔借符号形式、海德格尔则借“艺术之谜”与抗拒终极阐释的“大地”概念延续审美理念（亦译审美意象）的不可穷尽深度，并将康德的主观自由游戏移入作品内部世界与大地的竞技争执。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 154–155)]]; [[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 181–182, 187–188)]]
 > - **1970 — 阿多诺重构为谜题特征** 阿多诺在《[[Aesthetic Theory|美学理论]]》中将审美理念重构为艺术的谜题特征，为现代主义[[Aesthetic Negativity|否定美学]]确立理论支点。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 205–206)]]
 
 ---
@@ -142,18 +142,18 @@ updated: 2026-12-24
 > > 彼得·比格尔（Peter Bürger）提出审美理念不必局限于艺术作品，历史人物等对象同样蕴含此类不可穷尽性。
 > >
 > > - **泛阐释学立场** 理查德·罗蒂（Richard Rorty, 1992）与斯坦利·费什（Stanley Fish, 1980）等新[[Pragmatic Paradigm|实用主义]]者否定艺术的[[Ontology|本体论]]特权，主张一旦跨出艺术作品边界，世间万物皆可成为无尽有趣阐释的对象。
-> > - **文本边界警示** 哈默迈斯特指出，一旦越过艺术作品的边界，便再无清晰标准区分何种对象能够包孕审美理念、何种对象不能。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 221 n.12)]]
+> > - **文本边界警示** 汉默迈斯特指出，一旦越过艺术作品的边界，便再无清晰标准区分何种对象能够包孕审美理念、何种对象不能。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 221 n.12)]]
 >
 > > [!axis] 康德是否完全倒向无限阐释的阐释学范式？
 > > 温弗里德·梅宁豪斯（Winfried Menninghaus）关注《判断力批判》中抗拒概念阐释的另一条脉络，主张康德的[[Free Beauty|自由美]]直接通向早期浪漫派的蔓饰风格（arabesque）与荒诞诗歌。
 > >
 > > - **反阐释学解读（Menninghaus, 1999）** 认为康德不仅确立了以作品无限可解性为基石的新阐释学范式，也赋予远离概念认识的纯音乐与[[Nonsense Literature|荒诞文学]]（nonsense literature）合法地位，并肯定此类无涉认知的审美愉悦有益于身心健全。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 31, 221 n.13)]]
-> > - **平衡评估** 哈默迈斯特承认二者在论证上确有平行之处，但认为梅宁豪斯过度拔高了第三批判中的反阐释学契机。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 219 n.7)]]
+> > - **平衡评估** 汉默迈斯特承认二者在论证上确有平行之处，但认为梅宁豪斯过度拔高了第三批判中的反阐释学契机。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 219 n.7)]]
 
 ---
 
 > [!warning|limits] 适用局限
-> - **泛诠释学消解艺术[[Typicality|特殊性]]的风险** 若将不可穷尽性无节制推及任何历史与文本对象，将导致艺术作品失去其特有的感性自足性与认识论尊严。
+> - **泛诠释学消解艺术特殊性的风险** 若将不可穷尽性无节制推及任何历史与文本对象，将导致艺术作品失去其特有的感性自足性与认识论尊严。
 > - **谜题特征过度秘传化的认知阻断** 阿多诺将作品不可穷尽性推至极致，可能使艺术沦为完全拒绝经验交流的封闭秘符，增加接受门槛。
 
 ---
@@ -166,8 +166,11 @@ updated: 2026-12-24
 > | [[Aesthetic Truth]] | 概念 | [[Alexander Gottlieb Baumgarten\|鲍姆加登]]想象力的丰富性概念预示了康德审美理念的认识论内涵。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 11)]] |
 > | [[The Nonidentical]] | 概念 | 阿多诺美学中通过作品谜题特征抵御概念同一性暴力的非对称核心。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 205–206)]] |
 > | [[Infinite Interpretability of Art]] | 概念 | 谢林在《先验唯心论体系》中承接康德审美理念提出的艺术作品无限意义开放性命题。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 72–73)]] |
-> | [[Hegel's Aesthetics]] | 理论 | 哈默迈斯特借重康德审美理念修补黑格尔美学，论证艺术真理无法被概念知识穷尽。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 91–95)]] |
+> | [[World and Earth]] | 概念 | 海德格尔以自我遮蔽的“大地”延续审美理念抗拒单一终极阐释的特质，并将主观动感移入世界与大地的争执。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 181–182, 187–188)]] |
+> | [[Hegel's Aesthetics]] | 理论 | 汉默迈斯特借重康德审美理念修补黑格尔美学，论证艺术真理无法被概念知识穷尽。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, pp. 91–95)]] |
+> | [[Heidegger's Aesthetics]] | 理论 | 在《艺术作品的本源》中以“艺术之谜”与大地概念将审美理念转化为作品内部的本体论深度。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 181–182, 188)]] |
 > | [[Immanuel Kant]] | 人物 | 提出审美理念概念并开启现代艺术诠释学范式的启蒙哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, p. 30)]] |
+> | [[Martin Heidegger]] | 人物 | 承接康德审美理念不可穷尽性及运动要素、将其客体化于世界与大地争执中的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 181–182, 187–188)]] |
 > | [[Theodor Adorno]] | 人物 | 将审美理念重构为艺术谜题特征与否定辩证法维度的批判哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 205–206)]] |
 
 ---

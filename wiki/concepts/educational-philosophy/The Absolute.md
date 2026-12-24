@@ -46,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-12-15"
-updated: 2026-12-15
+updated: 2026-12-24
 ---
 
 ---
@@ -122,6 +122,7 @@ updated: 2026-12-15
 > - **1794–1795 — 费希特自我原则与荷尔德林反驳** [[Johann Gottlieb Fichte|费希特]]将康德先验统觉提升为作为存在根基的纯粹自我；荷尔德林随即在《判断与存在》中反驳自我可作终极根基，确立先于主客分裂的“存在”（*Seyn*）。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 68)]]
 > - **1798–1800 — 早期浪漫派与谢林《体系》顶峰** 诺瓦利斯与谢林阐明无条件者不可物化，谢林以艺术作品作为客观化理智直观，将美学推上揭示绝对者的哲学顶点。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 67–69, 74–75)]]
 > - **1802–1807 — 谢林同一哲学与黑格尔概念反转** 谢林在《艺术哲学》中赋予绝对者“深不见底的空虚”维度并恢复哲学家的概念阐释权；随后[[Georg Wilhelm Friedrich Hegel|黑格尔]]提出可由概念自我认识的绝对者构想，使哲学摆脱对艺术的依赖。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 78, 81–82)]]
+> - **20 世纪 — 海德格尔与伽达默尔的隐性回响** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）在《尼采》讲演录中将现代美学衰落归因于伟大艺术丧失敞开“无条件者、绝对者”的功能；[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）虽未宣称人在艺术体验中与绝对者相遇，其作品共享真理所带来的宁静归宿效果仍与谢林的理智直观极为相近。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 174, 193)]]
 
 ---
 
@@ -145,9 +146,11 @@ updated: 2026-12-15
 > | [[Absolute Spirit]] | 概念 | 黑格尔以概念辩证法自我认识的绝对者形态，与早期浪漫派不可概念化的绝对者形成对比。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 64, 82)]] |
 > | [[Schelling's Aesthetics]] | 理论 | 围绕绝对者如何经由艺术直观与理念映象得以显现而展开两阶段演进。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 66–82)]] |
 > | [[Identity Philosophy]] | 理论 | 谢林中期以主客绝对同一重构自然与精神关系并重新界定绝对者与理念的哲学阶段。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 77–81)]] |
+> | [[Martin Heidegger]] | 人物 | 将现代美学转向趣味主观化归结为伟大艺术丧失敞开“无条件者、绝对者”功能的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, p. 174)]] |
+> | [[Hans-Georg Gadamer]] | 人物 | 虽未宣称艺术体验遭遇绝对者，其共享真理的宁静归宿效果仍贴近谢林理智直观的诠释学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, p. 193)]] |
 > | [[Judgment and Being]] | 事实 | 荷尔德林 1795 年残篇，论证判断即原初分割、先于分裂的存在构成认知的边界概念。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, p. 68)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002, Ch. 4)]] — 系统梳理绝对者在斯宾诺莎、费希特、荷尔德林、诺瓦利斯与谢林两阶段美学中的演进及与黑格尔的分野（pp. 64, 67–84）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — 第 4 章梳理绝对者在斯宾诺莎、费希特、荷尔德林、诺瓦利斯与谢林两阶段美学中的演进（pp. 64, 67–84）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔与伽达默尔的隐性回响（pp. 174, 193）。
