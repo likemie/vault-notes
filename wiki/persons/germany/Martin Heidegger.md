@@ -55,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-16"
-updated: "2026-12-24"
+updated: "2026-12-25"
 ---
 
 ---
@@ -74,7 +74,7 @@ updated: "2026-12-24"
 
 > [!timeline] 生平与职涯
 > - **1889** 出生于德国巴登邦梅斯基希。
-> - **1927** 出版《存在与时间》，剖析在顺手使用背后隐退的“器具”（*Zeug*）并提出事实性诠释学，为后续艺术哲学与伽达默尔诠释学奠定基础。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 177, 189)]]
+> - **1927** 出版《存在与时间》，剖析在顺手使用背后隐退的“器具”（*Zeug*）并提出事实性诠释学，为后续艺术哲学与伽达默尔诠释学提供哲学起点。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 177, 189)]]
 > - **1935–1936** 发表《艺术作品的本源》演讲；1930–1940 年代持续讲授[[Friedrich Hölderlin|荷尔德林]]与[[Friedrich Nietzsche|尼采]]专题课程。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, p. 173)]]
 > - **1950–1974** 将《艺术作品的本源》作为开篇收入《林中路》（1950）出版；战后舍弃 1930 年代民族政治指涉，陆续发表《筑·居·思》（1951）、《物》（1954）、《诗人何为？》、《艺术与空间》（1969）及晚期哲理诗《塞尚》（1974）。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–174, 180, 183, 185–186)]]
 > - **1976** 逝世于弗赖堡。
@@ -108,12 +108,12 @@ updated: "2026-12-24"
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 其事实性诠释学与对神像非符号在场性的揭示直接启发伽达默尔创立[[Philosophical Hermeneutics|哲学诠释学]]与[[Aesthetic Nondifferentiation|审美无区分]]概念；其对艺术真理与“艺术之谜”（*Rätsel der Kunst*）的坚持也在论敌[[Theodor Adorno|阿多诺]]的[[Aesthetic Negativity|否定美学]]中获得呼应。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 179, 181–182, 189)]]
+> - **理论路径** 其事实性诠释学与对神像非符号在场性的揭示直接启发伽达默尔创立[[Philosophical Hermeneutics|哲学诠释学]]与[[Aesthetic Nondifferentiation|审美无区分]]概念；其“存在”观念与将康德动态美学移置作品内部、以[[World and Earth|世界与大地]]争执维系“艺术之谜”（*Rätsel der Kunst*）及“冲击”（*Stoss*）体验的做法，也在论敌[[Theodor Adorno|阿多诺]]的[[The Nonidentical|非同一物]]、谜语特质与[[Aesthetic Shock|震撼]]学说中形成对照与呼应，尽管阿多诺在《抒情诗与社会》中强调语言和解以划清与海德格尔向存在献祭自我的界限。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 179, 181–182, 189)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–195, 199, 201, 206, 208–209)]]
 > - **跨学科传播** 其关于科学命题依赖预先敞开之存在理解的论断，在 20 世纪后经验主义科学哲学中与库恩“[[Paradigm|范式]]”理论及费耶阿本德的[[Scientific Paradigm|科学范式]]观形成跨学科呼应。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 186–187)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Poonoosamy_2018_JRIE|Poonoosamy (2018)]] — 借用海德格尔此在（Dasein）与不在家（not-at-home）视角作为核心分析透镜，剖析第三文化孩子在西方中心国际学校中的存在、归属与生成。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch09|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]述其承克尔凯郭尔“心境”与评尼采；第 9 章重构其本体论逆转、世界与大地争执、反科学主义及隐性承接谢林与康德（pp. 173–189）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch09|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch07|第 7]]、第 9、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]述其承克尔凯郭尔、评尼采，重构本体论逆转与世界大地争执，并对照阿多诺的非同一物、冲击与语言观（pp. 173–189, 194–209）。
 
 ---
 
@@ -121,6 +121,7 @@ updated: "2026-12-24"
 > - **学生与继承者** [[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]] — 承接海德格尔的事实性诠释学、艺术真理论及神像非符号在场洞察，发展为普遍哲学诠释学。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 179, 189)]]
 > - **隐性思想渊源** [[Friedrich Wilhelm Joseph Schelling|谢林]]、[[Immanuel Kant|康德]]、[[Søren Kierkegaard|索伦·克尔凯郭尔]] — 暗中重续谢林《先验唯心论体系》将艺术作为真理工具的范式，将康德主观往复嬉游移入作品内部世界与大地争执并以大地延续[[Aesthetic Idea|审美意象]]，在《存在与时间》中深受克尔凯郭尔“心境”（*Gestimmtheit*）启发。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, p. 133)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 181–182, 187–189)]]
 > - **诗学与批判对照** [[Friedrich Hölderlin|荷尔德林]]、[[Friedrich Nietzsche|弗里德里希·尼采]] — 承接荷尔德林“诗人为传递诸神讯息的使者”的共同体诗学；在尼采讲座中主张立足《权力意志》遗稿理解晚期尼采艺术观，指出其对康德无利害的抨击实指叔本华，并将其定位为将美学生理学化的终点。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 145–148)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 174–175, 185–186)]]
+> - **批判理论对照与论辩** [[Theodor Adorno|西奥多·W·阿多诺]] — 二人对待德国古典哲学与早期浪漫派的隐晦继承姿态颇为相近，均将康德动态美学移置作品内部，且海德格尔的“存在”、传统作品“冲击”（*Stoss*）及世界与大地争执分别与阿多诺的[[The Nonidentical|非同一物]]、震撼（*Erschütterung*）及谜语特质遥相呼应；但在抒情诗语言观上，阿多诺划清界限，强调主体沉入语言构成和解，与海德格尔式将自我献祭给存在的暴力截然有别。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–195, 199, 201, 206, 208–209)]]
 
 ---
 
@@ -153,3 +154,4 @@ updated: "2026-12-24"
 > | [[Heidegger's Aesthetics\|海德格尔美学]] | 理论 | 承载其本体论逆转、世界与大地争执及万物守护学说的艺术哲学体系。 |
 > | [[Schelling's Aesthetics\|谢林美学]] | 理论 | 在 20 世纪率先重续谢林将艺术作为真理工具、置于科学正确性之上的范式。 |
 > | [[Hans-Georg Gadamer\|汉斯-格奥尔格·伽达默尔]] | 人物 | 门下弟子，承接其事实性诠释学与艺术真理观并推进为哲学诠释学。 |
+> | [[Theodor Adorno\|西奥多·W·阿多诺]] | 人物 | 同代论敌与平行对照者，在非同一物、动态作品观与谜语特质上遥相呼应，但在语言和解与献祭存在问题上划清界限。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 194–195, 201, 206, 208–209)]] |

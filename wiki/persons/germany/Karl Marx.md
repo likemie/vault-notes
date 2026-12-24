@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-21
+updated: 2026-12-25
 ---
 
 ---
@@ -114,14 +114,14 @@ updated: 2026-12-21
 > - **社会哲学与[[Critical Pedagogy|批判教育学]]路径** 异化劳动批判与[[Ideology Critique|意识形态批判]]构成法兰克福学派[[Critical Theory|批判理论]]、批判教育学与现代课程批判的基石。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 前言与第 1 章阐明美学通史入选边界（pp. xiii–xiv）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]论新马克思主义对[[Friedrich Schiller|席勒]]与[[Hegel's Aesthetics|黑格尔美学]]遗产的重构（pp. 158–160）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 前言析美学史入选边界（pp. xiii–xiv）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]论卢卡奇、霍克海默与阿多诺对唯物主义遗产的重构（pp. 158–160, 196, 201）。
 
 ---
 
 > [!person-network] 关系网络
 > - **哲学师承与对质** [[Georg Wilhelm Friedrich Hegel|黑格尔]] — 颠倒黑格尔唯心主义辩证法，将辩证运动确立在物质生产与[[Social Class|社会阶级]]关系的坚实基础上。
 > - **理论呼应** [[Hans-Georg Gadamer|伽达默尔]] — 马克思关于希腊艺术持久魅力的观察，与伽达默尔[[Philosophical Hermeneutics|哲学解释学]]关于“一切艺术的本质共时性”形成深刻共鸣。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
-> - **学派发展与后继** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Theodor Adorno|西奥多·阿多诺]] — 卢卡奇在《历史与[[Class Consciousness|阶级意识]]》中重振马克思物化理论，阿多诺与[[Max Horkheimer|霍克海默]]则将其转化为商品拜物教与[[Culture Industry|文化工业]]批判。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
+> - **学派发展与后继** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Theodor Adorno|西奥多·W·阿多诺]]与[[Max Horkheimer|马克斯·霍克海默]] — 卢卡奇在《历史与[[Class Consciousness|阶级意识]]》中重振马克思物化理论；霍克海默与阿多诺呼应马克思关于唯心主义核心深处潜藏未获承认之唯物主义的诊断，直面无产阶级被整合后的总体社会难题与[[Culture Industry|文化工业]]批判，阿多诺同时拒绝经济基础决定上层建筑的简化模式，转而借[[Gottfried Wilhelm Leibniz|莱布尼茨]]单子论阐释艺术的“社会事实”品格。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 196, 201)]]
 
 ---
 
@@ -134,7 +134,7 @@ updated: 2026-12-21
 > > - **马克思唯物史观辩护者** 指出马克思本人已明确强调不平衡关系，为艺术保留了超越经验历史现实的批判与乌托邦空间。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
 
 > [!warning] 未解问题与边界
-> 在德国哲学美学史的编纂学视角下，哈默迈斯特明确指出，马克思（以及恩格斯与弗洛伊德）的美学思考虽具有深远的社会批判效力，但主要依附于其政治经济学与历史唯物主义总体学说，未建构起以[[Sensual Cognition|感性认知]][[Ontology|本体论]]、先验判断力或艺术形而上学为轴心的独立哲学美学体系；因此其学说被定位为[[Aesthetic Theory|美学理论]]的外围社会学延伸，未列作德国哲学美学主干传统的直接承续者（[[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister, 2002, pp. xiii–xiv]]）。
+> 在德国哲学美学史的编纂学视角下，汉默迈斯特明确指出，马克思（以及恩格斯与弗洛伊德）的美学思考虽具有深远的社会批判效力，但主要依附于其政治经济学与历史唯物主义总体学说，未建构起以[[Sensual Cognition|感性认知]][[Ontology|本体论]]、先验判断力或艺术形而上学为轴心的独立哲学美学体系；因此其学说被定位为[[Aesthetic Theory|美学理论]]的外围社会学延伸，未列作德国哲学美学主干传统的直接承续者（[[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister, 2002, pp. xiii–xiv]]）。
 
 ---
 

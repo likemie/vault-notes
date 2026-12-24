@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 ---
@@ -118,9 +118,10 @@ updated: 2026-12-24
 > - **理论路径** 通过抬升清晰而混乱认识的丰富性，直接启发康德的[[Aesthetic Idea|审美意象]]学说；早期席勒在《哲学书简》与《艺术家》中亦直接承袭鲍姆加登传统，将感性视为通达真理的阶梯。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 11, 13)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 42–43)]]20 世纪[[Herbert Marcuse|赫伯特·马尔库塞]]（Herbert Marcuse）在《单向度的人》（1966）中越过康德回溯鲍姆加登，将审美感性界定为勾画“没有恐惧之生活的图景”与不受压抑社会的力比多力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 170)]]
 > - **修辞与诗学路径** 强调艺术遵循规则，曾一度强化 18 世纪德国[[Regelpoetik|规则诗学]]，直至[[Sturm und Drang|狂飙突进运动]]兴起天才诗学将其取代。
 > - **情感与记忆路径** 提出审美热情学说，重新连接情感与认知，触及非自愿记忆，在现代文学传统中得到呼应。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 12)]]
+> - **当代感官知觉复兴路径** 当代生态美学与部分美学复兴思潮试图回归鲍姆加登将美学界定为感官知觉学说的原初主张，以取代狭义艺术哲学，并将自然万物与日常流行文化一并纳入分析视野；汉默迈斯特警示，实证心理学、人类学、社会学与文化研究随之涌入后，美学可能失去哲学学科品格并受当下文化风尚左右，而这种转向或许正源于[[Aesthetic Autonomy|艺术自律]]时代的终结。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 213–215)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1 章]]述其创立感性认识科学；[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论早期席勒承袭其说；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]记马尔库塞越过康德回溯其感性美学。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1]]、[[Argument_Hammermeister_2002_Cambridge_Ch03|3]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8 章]]述其创立感性认识科学及席勒、马尔库塞回响；[[Argument_Hammermeister_2002_Cambridge_Ch10|结语]]析当代回归其感官知觉论的复兴思潮与哲学失色风险（pp. 213–215）。
 
 ---
 
@@ -152,6 +153,7 @@ updated: 2026-12-24
 > | [[Philosophical Aesthetics\|哲学美学]] | 概念 | 首次以“美学”命名并确立其作为独立哲学学科的研究进路。 |
 > | [[Sensual Cognition\|感性认识]] | 概念 | 重估清晰而混乱的认识，将其界定为类似理性的独立下级认识官能。 |
 > | [[Aesthetic Truth\|审美真理]] | 概念 | 在形而上学真理与逻辑真理之外确立或然性的感性审美真理。 |
+> | [[Aesthetic Autonomy\|艺术自律]] | 概念 | 当代美学回归其感官知觉原初界定虽预设艺术自律，但该转向本身可能正源于艺术自律时代的终结。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 213–215)]] |
 > | [[Gottfried Wilhelm Leibniz\|莱布尼茨]] | 人物 | 思想渊源，鲍姆加登将其单子论与认识层级改造为美学的认识论基石。 |
 > | [[Immanuel Kant\|伊曼努尔·康德]] | 人物 | 思想后继与批判者，吸收其感性丰富性命题并创立先验[[Judgment of Taste\|审美判断]]力[[Paradigm\|范式]]。 |
 > | [[Friedrich Schiller\|席勒]] | 人物 | 早期受鲍姆加登感性预备论影响，后转向康德式审美自律与外观自由。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 42–43)]] |

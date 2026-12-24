@@ -374,11 +374,9 @@
     "Adolfsson (2018)": "Adolfsson, 2018",
     "Adolfsson, 2018": "Adolfsson, 2018",
     "Adorno (1962)": "Adorno, 1962",
-    "Adorno (1970)": "Adorno, 1970",
     "Adorno (1977)": "Adorno, 1977",
     "Adorno (1997)": "Adorno, 1997",
     "Adorno, 1962": "Adorno, 1962",
-    "Adorno, 1970": "Adorno, 1970",
     "Adorno, 1977": "Adorno, 1977",
     "Adorno, 1997": "Adorno, 1997",
     "Adrian Raftery & Michael Hout (1993)": "Adrian Raftery & Michael Hout, 1993",
@@ -27343,8 +27341,10 @@
     "Sarmavuori, 1988": "Sarmavuori, 1988",
     "Sarsons (2017)": "Sarsons, 2017",
     "Sarsons, 2017": "Sarsons, 2017",
+    "Sartre (1947)": "Sartre, 1947",
     "Sartre (1964)": "Sartre, 1964",
     "Sartre (1976)": "Sartre, 1976",
+    "Sartre, 1947": "Sartre, 1947",
     "Sartre, 1964": "Sartre, 1964",
     "Sartre, 1976": "Sartre, 1976",
     "Sarwanti et al. (2024)": "Sarwanti et al., 2024",
@@ -39147,21 +39147,6 @@
         "wiki/theories/educational-philosophy/Kierkegaard's Aesthetics.md"
       ],
       "title": "Kierkegaard: Konstruktion des Ästhetischen"
-    },
-    "Adorno, 1970": {
-      "aliases": [
-        "Adorno, 1970",
-        "Adorno (1970)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Adorno, 1970"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/germany/Gottfried Wilhelm Leibniz.md"
-      ],
-      "title": ""
     },
     "Adorno, 1977": {
       "aliases": [
@@ -239453,6 +239438,21 @@
         "wiki/concepts/science-policy/Collaboration Penalty for Women.md"
       ],
       "title": ""
+    },
+    "Sartre, 1947": {
+      "aliases": [
+        "Sartre, 1947",
+        "Sartre (1947)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sartre, 1947"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/france/Jean-Paul Sartre.md"
+      ],
+      "title": "Qu'est-ce que la littérature?"
     },
     "Sartre, 1964": {
       "aliases": [
