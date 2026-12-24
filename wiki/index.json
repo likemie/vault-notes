@@ -5740,6 +5740,8 @@
     "aliases": [
       "审美自主性",
       "艺术自主性",
+      "艺术自律",
+      "审美自律",
       "Autonomy of Art"
     ]
   },
@@ -8088,8 +8090,8 @@
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Promise of Happiness.md",
     "aliases": [
-      "幸福承诺",
       "幸福的承诺",
+      "幸福承诺",
       "promesse de bonheur"
     ]
   },
