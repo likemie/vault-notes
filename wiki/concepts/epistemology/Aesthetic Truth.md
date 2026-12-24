@@ -71,7 +71,7 @@ updated: 2026-12-24
 ---
 
 > [!feature] 核心要素
-> - **想象力的丰赡（*Ubertas*）** 审美意象所包含的具体细节与表象越多，感知对多样要素的观照就越充盈，直接先导了康德的[[Aesthetic Idea|审美理念]]。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 10–11)]]
+> - **想象力的丰赡（*Ubertas*）** 审美意象所包含的具体细节与表象越多，感知对多样要素的观照就越充盈，直接先导了康德的[[Aesthetic Idea|审美意象]]。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 10–11)]]
 > - **意象的宏大（*Magnitudo*）** 审美完满要求题材关涉人类道德与历史命运，叙事画与史诗因其宏大体量而优于单纯的花鸟静物。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 10)]]
 > - **审美热情与深层记忆** 审美真理激发审美热情（aesthetic enthusiasm），能够调动显意识意志无法主动提取的沉睡记忆，遥相呼应普鲁斯特的非自愿记忆（*mémoire involontaire*）。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 12)]]
 
@@ -95,18 +95,32 @@ updated: 2026-12-24
 
 ---
 
+> [!concept-proposition] 命题二｜20 世纪现象学与诠释学将艺术真理确立为先于科学命题正确性的本源敞开与理解经验
+> **无蔽发生与诠释学真理经验** 承接谢林将艺术视作真理工具的浪漫主义范式，海德格尔与伽达默尔把艺术真理从静态符合论中解放出来，分别界定为存在者敞开自身的动态事件与超越方法论控制的诠释学认知。
+
+> [!claim] Heidegger, M.
+> **真理之发生先于科学正确性** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）将艺术作品界定为“存在者的真理自行设置入作品”，并将真理回溯至古希腊“无蔽”（*aletheia*），即世界敞开与大地自我遮蔽的竞技争执。艺术、自我牺牲与立国之举本源性地开辟意义领域，科学却只能在此业已敞开的真理领域内把握并论证可能与必然的“正确性”（*Richtigkeit*），因而科学命题真理必然以艺术所敞开的语义世界为前提。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 178–187)]]
+
+> [!claim] Gadamer, H.-G.
+> **批判审美意识以捍卫艺术的真理经验** [[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）指出，康德对美学的主观化使美学与认识论分离，迫使人文学科效仿自然科学方法，令艺术真理随之迷失。《真理与方法》开篇即批判孤立作品的审美意识，借助审美无区分、游戏与视域融合将作品重新融入存在整体，恢复“艺术就是认知”的地位；后期更以毕达哥拉斯学派的三重秩序摹仿与“存在的扩充”颠倒柏拉图，论证艺术比永无止境的哲学追问更早抵达完满归宿。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–193)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **反抽象的质料守护** | 揭示逻辑抽象对鲜活经验的削减，确立审美真理对个体性与繁复质料的保全 | 概念认识与审美体验的认识论辩护 | Baumgarten, A. G.; Adorno, T. W. |
+> | **本源敞开与诠释学认知** | 将艺术真理界定为先于科学命题正确性的无蔽发生与超越方法论的理解经验 | 现象学艺术哲学、哲学诠释学与科学真理划界 | Heidegger, M.; Gadamer, H.-G. |
 
 ---
 
-> [!critique] 审美真理观念的理论回响与历史演进
-> - **谢林与早期浪漫派将艺术真理推为科学真理的先在根基** [[Friedrich Wilhelm Joseph Schelling|谢林]]在《先验唯心论体系》（1800）中确立的浪漫派范式，主张艺术揭示出一种先于并使科学真理成为可能的真理：若没有艺术揭示世界的活动（world-disclosing activity），任何具体的科学探究便无从开展；这一立场直接开启了[[Martin Heidegger|海德格尔]]“艺术作为真理之敞开”的存在论美学，以及阿多诺与霍克海默对工具理性的激进批判。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 85–86)]]
-> - **阿多诺对非同一性真理的重构** 20 世纪法兰克福学派阿多诺延续了鲍姆加登对抽象概念贫乏性的敏锐洞察，在否定辩证法中强调自律艺术作品通过拒绝概念同化，成为庇护被压抑的个别性与客观受苦史的真理器官。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194, 205)]]
-> - **康德范式对认知真理的悬置** 康德在《判断力批判》中彻底将审美判断从认知真理领域剥离出来，认为将审美界定为一种认知真理（哪怕是或然性真理）都会混淆审美趣味与概念思维，使美学退回到非认知的主观普遍有效性上。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22–24)]]
-> - **20 世纪新康德主义与马克思主义的真理联结困境** 卡西尔虽主张艺术赋予“纯粹形式的真理”，却未能说明纯形式真理如何与经验事物的真理发生关联；卢卡奇则将辨别历史真实的认知标准交由外部马克思列宁主义理论，使艺术面临沦为已知真理装饰性复述的风险。正是这两重困境促使海德格尔与阿多诺重返艺术作为真理器官的路线。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 157–158, 169, 172)]]
+> [!dev-timeline] 概念演变
+> - **1750 — 鲍姆加登确立审美真理** 鲍姆加登在《美学》中将审美真理确立为独立于形而上学真理与逻辑真理的第三种真理形态，以或然性与想象力丰赡保全具象经验。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 9–13)]]
+> - **1790 — 康德悬置审美的认知真理** 康德在《判断力批判》中将审美判断从认知真理领域剥离，主张将审美视作认知真理会混淆趣味与概念思维，使美学转向非认知的主观普遍有效性。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22–24)]]
+> - **1800 — 谢林将艺术真理推为科学先在根基** [[Friedrich Wilhelm Joseph Schelling|谢林]]在《先验唯心论体系》中确立浪漫派范式，主张艺术敞开一种先于并使科学真理成为可能的真理，开启海德格尔与阿多诺的批判脉络。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 85–86)]]
+> - **1920s–1963 — 新康德主义与马克思主义的真理联结困境** 卡西尔宣称艺术赋予“纯粹形式的真理”，却未能说明其与经验事物真理的关联；卢卡奇将辨别历史真实的认知标准交由外部马克思列宁主义理论，使艺术面临沦为已知真理图解的风险。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 157–158, 169, 172)]]
+> - **1935–1990s — 海德格尔真理之发生与伽达默尔真理经验** 海德格尔在《艺术作品的本源》中将艺术真理界定为世界与大地争执中的无蔽发生，视其高于科学正确性；伽达默尔则在《真理与方法》及后期随笔中批判审美意识，以游戏、视域融合与存在的扩充捍卫艺术的真理经验与认知地位。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 178–193)]]
+> - **1966–1970 — 阿多诺重构非同一性真理** 阿多诺延续鲍姆加登对抽象概念贫乏性的洞察，在否定辩证法与《美学理论》中将自律艺术确立为拒绝概念同化、庇护个别性与受苦历史的真理工具。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194, 205)]]
 
 ---
 
@@ -116,12 +130,16 @@ updated: 2026-12-24
 > |:-----|:-----|:-----|
 > | [[Sensual Cognition]] | 概念 | 审美真理是低级认识官能（感性认知）所产出的专属真理形态。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 9)]] |
 > | [[Philosophical Aesthetics]] | 概念 | 审美真理确立了哲学美学在认识论上的独立地位，使其摆脱逻辑学附庸地位。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 13)]] |
+> | [[World and Earth]] | 概念 | 构成海德格尔阐释艺术真理如何在作品中发生的竞技争执结构。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 179–184)]] |
+> | [[Philosophical Hermeneutics]] | 概念 | 伽达默尔将艺术真理经验安置于理解理论之中，论证美学必须并入哲学诠释学。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 189–192)]] |
 > | [[The Nonidentical]] | 概念 | 阿多诺借鉴鲍姆加登对概念抽象损失的批判，在现代美学中重构的真理范畴。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 13)]] |
 > | [[Alexander Gottlieb Baumgarten]] | 人物 | 在《美学》（§§423, 483, 560, 564）中系统确立审美真理范畴的思想家。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 9–10)]] |
 > | [[Friedrich Wilhelm Joseph Schelling]] | 人物 | 在 1800 年《先验唯心论体系》中主张艺术真理先于并使科学真理成为可能，开启海德格尔与阿多诺脉络。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 85–86)]] |
-> | [[Theodor Adorno]] | 人物 | 继承反抽象质料观并将艺术确立为非同一性真理器官的批判理论家。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 194, 205)]] |
+> | [[Martin Heidegger]] | 人物 | 将艺术界定为存在者真理自行设置入作品的本源事件，划清无蔽真理与科学正确性之别。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 178, 186–187)]] |
+> | [[Hans-Georg Gadamer]] | 人物 | 批判康德式审美意识，以真理经验与存在的扩充重申艺术即认知。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 189–193)]] |
+> | [[Theodor Adorno]] | 人物 | 继承反抽象质料观并将艺术确立为非同一性真理工具的批判理论家。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 194, 205)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1]]、[[Argument_Hammermeister_2002_Cambridge_Ch02|2]]、[[Argument_Hammermeister_2002_Cambridge_Ch04|4 章]]析鲍姆加登、康德与谢林艺术真理观；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析卡西尔与卢卡奇真理困境；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]论阿多诺非同一性真理。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1]]、[[Argument_Hammermeister_2002_Cambridge_Ch02|2]]、[[Argument_Hammermeister_2002_Cambridge_Ch04|4 章]]析鲍姆加登、康德与谢林艺术真理观；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|9]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]论 20 世纪真理困境、海德格尔与伽达默尔及阿多诺重构。

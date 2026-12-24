@@ -247,11 +247,11 @@ updated: 2026-12-24
 
 ---
 
-> [!concept-proposition] 命题八｜海德格尔与[[Hans-Georg Gadamer|伽达默尔]]在拒斥传统美学的同时，以真理事件与[[Philosophical Hermeneutics|哲学诠释学]]重续浪漫主义范式
-> **存在论逆转与诠释学消融** 20 世纪[[Phenomenology|现象学]]与诠释学美学表面上与鲍姆加登、康德以来的学科传统决裂，实质上将谢林确立的艺术真理发生范式推进至存在论守护与理解事件层面。
+> [!concept-proposition] 命题八｜海德格尔与[[Hans-Georg Gadamer|伽达默尔]]在拒斥传统美学的同时，以真理之发生与[[Philosophical Hermeneutics|哲学诠释学]]重续浪漫主义范式
+> **本体论逆转与并入哲学诠释学** 20 世纪[[Phenomenology|现象学]]与诠释学美学在表面上与鲍姆加登、康德以来的学科传统决裂，实际上将谢林确立的艺术真理发生范式推进至本体论守护与理解经验层面。
 
 > [!claim] Hammermeister, K.
-> **海德格尔的物性逆转与伽达默尔的[[Fusion of Horizons|视域融合]]** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）论证传统物性本体论无法区分艺术与普通物品，转而通过艺术体验揭示器具性与真理，在[[World and Earth|世界与大地]]的竞技争执中将艺术确立为对抗计算理性的存在论守护者；[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）则批判康德式审美意识将作品孤立于生活世界，借助[[Aesthetic Nondifferentiation|审美无区分]]、游戏（*Spiel*）、[[Fusion of Horizons|视域融合]]与毕达哥拉斯式秩序[[Mimesis|摹仿]]，把美学彻底并入[[Philosophical Hermeneutics|哲学诠释学]]并确立艺术高于哲学追问的完满性。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–193)]]
+> **海德格尔的物性逆转与伽达默尔的[[Fusion of Horizons|视域融合]]** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）论证实体与偶性、感性之物及赋形质料三种传统物性学说均无法区分物与非物，遂逆转提问次序，主张经由艺术体验领悟器具性与物性；真理在[[World and Earth|世界与大地]]的古希腊“竞技”（*agon*）式争执中自行设置入作品，既抗衡计算理性的侵入以守护万物，又创立历史并凝聚共同体。[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）批判康德式审美意识将作品剥离出历史与生活世界，借[[Aesthetic Nondifferentiation|审美无区分]]、游戏（*Spiel*）、[[Fusion of Horizons|视域融合]]及毕达哥拉斯学派的三重秩序[[Mimesis|摹仿]]，论证艺术带来真实存在的扩充，最终将美学并入[[Philosophical Hermeneutics|哲学诠释学]]，并确立艺术比永无止境的哲学追问更早抵达完满归宿。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–193)]]
 
 ---
 
@@ -273,7 +273,7 @@ updated: 2026-12-24
 > | **[[Voluntarism\|唯意志论]]逆转与唯美主义转向** | 艺术脱离共同体、理性与现实实践，转为个体摆脱欲望痛苦的暂时安慰 | 德国唯心论拆解、[[Schopenhauer's Aesthetics\|叔本华美学]]与现代唯美主义 | [[Arthur Schopenhauer\|Schopenhauer, A.]]; Hammermeister, K. |
 > | **反唯心主义回溯与哲学审美化** | 克尔凯郭尔以生存论贬抑审美并丢失感性认知，尼采以应用生理学、[[Perspectivism\|视角主义]]与趣味扩张美学至全哲学并滑向“恐怖美学” | 存在主义美学批判、尼采哲学审美化与 20 世纪双向反击 | Kierkegaard, S.; Nietzsche, F.; Hammermeister, K. |
 > | **20 世纪古典范式重演** | 卡西尔重铸康德符号自律美学，卢卡奇与马尔库塞以社会历史与冲动理论重启席勒式美育解放议题 | 新康德主义美学、新马克思主义美学与[[Critical Theory\|批判理论]]过渡 | [[Ernst Cassirer\|Cassirer, E.]]; [[Georg Lukács\|Lukács, G.]]; [[Herbert Marcuse\|Marcuse, H.]]; Hammermeister, K. |
-> | **存在论守护与诠释学消融** | 海德格尔以真理事件逆转物性本体论，伽达默尔以游戏、视域融合与秩序模仿将美学并入哲学诠释学 | 20 世纪现象学艺术哲学与哲学诠释学美学 | [[Martin Heidegger\|Heidegger, M.]]; [[Hans-Georg Gadamer\|Gadamer, H.-G.]]; Hammermeister, K. |
+> | **本体论守护与并入哲学诠释学** | 海德格尔以真理之发生逆转物性本体论，伽达默尔以游戏、视域融合与秩序摹仿将美学并入哲学诠释学 | 20 世纪现象学艺术哲学与哲学诠释学美学 | [[Martin Heidegger\|Heidegger, M.]]; [[Hans-Georg Gadamer\|Gadamer, H.-G.]]; Hammermeister, K. |
 > | **非同一性真理与超验转向** | 阿多诺以内外双重视角捍卫艺术作为非同一性真理器官，当代美学在日常生活审美化与自律虚无中亟需重联形而上学维度 | 批判理论美学、现代主义艺术辩护与当代美学困境反思 | [[Theodor Adorno\|Adorno, T. W.]]; Hammermeister, K. |
 
 ---
@@ -291,8 +291,8 @@ updated: 2026-12-24
 > - **1920s–1944 — 新康德主义符号美学复兴** [[Ernst Cassirer|卡西尔]]以[[Animal Symbolicum|符号的动物]]重铸康德艺术自律原则，在[[An Essay on Man|《人论》]]（1944）及瓦尔堡文化科学图书馆演讲中提出艺术对现实的强化浓缩与形式转化，但面临非历史性与纯形式真理连接困境。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–158)]]
 > - **1930s–1963 — 马克思主义现实主义美学体系化** [[Georg Lukács|卢卡奇]]在[[Die Eigenart des Ästhetischen|《审美特性》]]（1963）等著述中以[[Typicality|典型性]]、党性与理性[[Catharsis|卡塔西斯]]重构[[Mimesis|摹仿]]论，试图通过艺术克服现代[[Alienation|异化]]，却因外部理论认知特权引发艺术自主性悖论。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160–169)]]
 > - **1966–1978 — 批判理论与伟大艺术否定性回调** [[Herbert Marcuse|马尔库塞]]从《论解放》（1969）的反艺术去升华转向《反革命与造反》（1972）与[[The Aesthetic Dimension|《审美之维》]]（1978），在[[Repressive Tolerance|压抑性容忍]]体制下重申自律伟大艺术改造意识与冲动、抗衡死亡本能的永恒否定力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 169–172)]]
-> - **1935–1969 — 存在论转向与艺术真理事件** [[Martin Heidegger|海德格尔]]在《艺术作品的本源》（1935/1950）及战后空间、物性随笔中驳斥传统物性学说，以[[World and Earth|世界与大地]]之争确立艺术作为真理事件与对抗技术计算的存在论守护者。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–189)]]
-> - **1960–1990s — 哲学诠释学对美学的消融** [[Hans-Georg Gadamer|伽达默尔]]在《真理与方法》（1960）及后期论著中批判康德式审美意识，以[[Aesthetic Nondifferentiation|审美无区分]]、游戏、[[Fusion of Horizons|视域融合]]与毕达哥拉斯式秩序[[Mimesis|摹仿]]将美学纳入[[Philosophical Hermeneutics|哲学诠释学]]。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–193)]]
+> - **1935–1969 — 本体论转向与艺术真理之发生** [[Martin Heidegger|海德格尔]]在《艺术作品的本源》（1935/1950）及战后空间、物性随笔中驳斥传统物性学说，以[[World and Earth|世界与大地]]的竞技争执确立艺术作为真理之发生与抵御计算理性的本体论守护者。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–189)]]
+> - **1960–1990s — 美学并入哲学诠释学** [[Hans-Georg Gadamer|伽达默尔]]在《真理与方法》（1960）及后期随笔中批判康德式审美意识，借[[Aesthetic Nondifferentiation|审美无区分]]、游戏、[[Fusion of Horizons|视域融合]]与毕达哥拉斯学派三重秩序[[Mimesis|摹仿]]将美学并入[[Philosophical Hermeneutics|哲学诠释学]]。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 189–193)]]
 > - **1966–1970 — 否定辩证法与非同一性真理器官** [[Theodor Adorno|阿多诺]]在《否定辩证法》（1966）与《美学理论》（1970）中重续唯心论认识论传统，将自律艺术确立为抵御工具理性同一性暴力、呈现[[The Nonidentical|非同一性]]与受苦历史的真理器官。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–207)]]
 > - **当代 — 双重死胡同与形而上学重省** 针对当代美学在日常生活感官化与反思自律虚无主义之间的两难，德国哲学美学在反思黑格尔后重新确立对超验真理与认识论维度的理论承诺。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 214–216)]]
 
@@ -345,6 +345,8 @@ updated: 2026-12-24
 > | [[Cassirer's Aesthetics]] | 理论 | 新康德主义符号美学分支，以形式强化浓缩与情感转化捍卫艺术自律。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 154–158)]] |
 > | [[Lukács's Aesthetics]] | 理论 | 马克思主义现实主义美学分支，围绕艺术摹仿、典型性与克服异化展开。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 163–169)]] |
 > | [[Marcuse's Aesthetics]] | 理论 | 法兰克福学派批判美学分支，揭示反艺术困境并退守自律艺术否定潜能。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 169–172)]] |
+> | [[Heidegger's Aesthetics]] | 理论 | 以真理自行设置入作品与世界大地争执重塑艺术哲学的本体论美学分支。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 173–189)]] |
+> | [[Gadamer's Aesthetics]] | 理论 | 批判审美意识并借游戏、视域融合与秩序摹仿将美学并入诠释学的美学分支。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 189–193)]] |
 > | [[Adorno's Aesthetics]] | 理论 | 以双重视角、摹仿性顺应与客体优先性为核心的批判理论美学分支。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 194–208)]] |
 > | [[Alexander Gottlieb Baumgarten]] | 人物 | 哲学美学的首位命名者与系统开创者。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 4, 6)]] |
 > | [[Moses Mendelssohn]] | 人物 | 推动哲学美学向情感心理学与审美教育转向的关键人物。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 13–14, 18)]] |
@@ -358,9 +360,11 @@ updated: 2026-12-24
 > | [[Ernst Cassirer]] | 人物 | 以符号的动物人类学复兴康德自律美学的新康德主义哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 153–158)]] |
 > | [[Georg Lukács]] | 人物 | 构建以典型性、党性与理性卡塔西斯为核心的马克思主义现实主义美学体系。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 160–169)]] |
 > | [[Herbert Marcuse]] | 人物 | 结合弗洛伊德冲动理论与古典艺术总体性、在压抑性容忍下重申伟大艺术否定性的批判理论家。[[Argument_Hammermeister_2002_Cambridge_Ch08\|(Hammermeister, 2002, pp. 169–172)]] |
+> | [[Martin Heidegger]] | 人物 | 拒斥传统美学并以真理之发生与世界大地争执重续艺术真理范式的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 173–189)]] |
+> | [[Hans-Georg Gadamer]] | 人物 | 批判康德式审美意识并将美学整体并入哲学诠释学的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 189–193)]] |
 > | [[Theodor Adorno]] | 人物 | 确立艺术作为非同一性真理器官并重续唯心论认识论传统的哲学家。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 194–208)]] |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 系统梳理从[[Argument_Hammermeister_2002_Cambridge_Ch01|鲍姆加登]]、康德、黑格尔、[[Argument_Hammermeister_2002_Cambridge_Ch07|克尔凯郭尔与尼采]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|卡西尔与卢卡奇]]到海德格尔与[[Argument_Hammermeister_2002_Cambridge_Ch10|阿多诺]]的德国美学演进（pp. 1–216）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 梳理从[[Argument_Hammermeister_2002_Cambridge_Ch01|鲍姆加登]]、康德、黑格尔、[[Argument_Hammermeister_2002_Cambridge_Ch07|克尔凯郭尔与尼采]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|卡西尔与卢卡奇]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|海德格尔与伽达默尔]]到[[Argument_Hammermeister_2002_Cambridge_Ch10|阿多诺]]的德国美学史（pp. 1–216）。
