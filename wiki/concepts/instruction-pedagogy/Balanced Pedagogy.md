@@ -9,6 +9,10 @@ aliases:
 summary: "试图在教育战争对立阵营之间寻找中间路线、整合双方有效要素的教学主张与政策调停策略，假定两派各有长短且“两者都需要”；但在现实中常受制于万能药思维、政策强制与高保真度要求而难以落地，在科学上亦被赵勇批评为在情境失效时强行折中反而拉低有效方案成效。"
 type: concept
 domain: "instruction-pedagogy"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/pedagogy
   - theme/educational-policy

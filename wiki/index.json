@@ -14336,6 +14336,18 @@
     ]
   },
   {
+    "title": "Balanced Pedagogy",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Balanced Pedagogy.md",
+    "aliases": [
+      "平衡教学法",
+      "平衡教法",
+      "平衡教学",
+      "中间路线教学",
+      "Middle-Ground Approach"
+    ]
+  },
+  {
     "title": "Barometer of Achievement",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Barometer of Achievement.md",
@@ -60047,6 +60059,18 @@
       "家酿计算机俱乐部",
       "自制计算机俱乐部",
       "Homebrew Club"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Hoover Institution",
+    "type": "fact",
+    "path": "wiki/facts/us/Hoover Institution.md",
+    "aliases": [
+      "胡佛研究所",
+      "胡佛战争、革命与和平研究所",
+      "Hoover Institute",
+      "Hoover Institution on War, Revolution, and Peace"
     ],
     "subtype": "organization"
   },

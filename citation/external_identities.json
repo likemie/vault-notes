@@ -42156,6 +42156,7 @@
         "wiki/concepts/curriculum/Child-Centered Curriculum.md",
         "wiki/concepts/educational-philosophy/Academic Traditionalism.md",
         "wiki/concepts/educational-philosophy/Progressive Education.md",
+        "wiki/facts/us/Hoover Institution.md",
         "wiki/persons/us/E. D. Hirsch, Jr.md"
       ],
       "title": "What's gone wrong in America's classrooms"
@@ -61572,6 +61573,7 @@
         "wiki/concepts/educational-philosophy/Academic Traditionalism.md",
         "wiki/concepts/educational-philosophy/Progressive Education.md",
         "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md",
+        "wiki/concepts/instruction-pedagogy/Balanced Pedagogy.md",
         "wiki/persons/us/E. D. Hirsch, Jr.md"
       ],
       "title": "How to save the schools"
@@ -72772,7 +72774,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
-        "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md"
+        "wiki/concepts/educational-policy-reform/Educational Pendulum Swings.md",
+        "wiki/concepts/instruction-pedagogy/Balanced Pedagogy.md"
       ],
       "title": "Policy issues in teacher education"
     },
@@ -89921,6 +89924,14 @@
       ],
       "title": ""
     },
+    "Matt Larson, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Balanced Pedagogy.md"
+      ],
+      "title": ""
+    },
     "Mattatall, 2017": {
       "datasets": [
         "eef:peer-tutoring"
@@ -98527,6 +98538,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
+        "wiki/concepts/instruction-pedagogy/Balanced Pedagogy.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
       "title": "Basic philosophy of direct instruction (DI)"
@@ -114222,6 +114234,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch07.md",
+        "wiki/concepts/instruction-pedagogy/Balanced Pedagogy.md",
         "wiki/concepts/instruction-pedagogy/Math Wars.md",
         "wiki/persons/us/Richard Riley.md"
       ],
