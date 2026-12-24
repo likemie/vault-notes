@@ -66,7 +66,7 @@ updated: 2026-12-24
 > - **核心角色** 在[[Positivism|实证主义]]生理还原论与[[Friedrich Nietzsche|尼采]][[Aestheticism|唯美主义]]的双向挤压下，复兴康德艺术自律传统，将艺术确立为与科学、神话并列的自主符号形式。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–154)]]
 > - **代表贡献** 提出[[Animal Symbolicum|符号的动物]]学说，创立[[Cassirer's Aesthetics|卡西尔美学]]，阐发艺术作为“现实的强化”与情感形式化转化。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 154–157)]]
 
-> [!citation-card] 哈默迈斯特论卡西尔的[[Philosophical Aesthetics|美学]]定位
+> [!citation-card] 汉默迈斯特论卡西尔的[[Philosophical Aesthetics|美学]]定位
 > 卡西尔在新康德主义传统中赋予美学独特的人类学根基；他将人界定为符号的动物，论证艺术通过形式的主动浓缩强化感性表象，制衡了技术科学对实在经验的抽象抽空。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–155)]]
 >
 > *Cassirer provides aesthetics with a unique anthropological foundation within Neo-Kantianism; defining man as animal symbolicum, he shows that art intensifies perceptual reality through form.*
@@ -74,7 +74,7 @@ updated: 2026-12-24
 ---
 
 > [!timeline] 生平与职涯
-> - **1874** 出生于西里西亚[[Mark Bray|布雷]]斯劳一个富裕家庭。
+> - **1874** 出生于西里西亚布雷斯劳一个富裕家庭。
 > - **1892–1899** 就读于[[University of Berlin|柏林大学]]、莱比锡大学与马堡大学，师从赫尔曼·柯亨研习康德哲学。
 > - **1919–1933** 获聘为汉堡大学哲学教授，1929 年出任校长；与阿比·瓦尔堡合作，发表《符号形式哲学》（1923–1929）。
 > - **1929** 在达沃斯辩论中与[[Martin Heidegger|海德格尔]]就康德哲学的实质展开历史性交锋。
@@ -113,7 +113,7 @@ updated: 2026-12-24
 > - **艺术史学与图像学路径** 其符号形式哲学直接为潘诺夫斯基的图像学研究提供了哲学方法论基础。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister (2002)]] — 析卡西尔美学：[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]论考证自[[Plotinus|普罗提诺]]至康德的无利害快感谱系；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]论新康德主义符号形式美学、符号的动物学说与现实强化论。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]考证自[[Plotinus|普罗提诺]]至康德的无利害快感谱系；第 8 章析新康德主义符号形式美学、符号的动物学说与现实强化论（pp. 153–158）。
 
 ---
 
@@ -124,9 +124,8 @@ updated: 2026-12-24
 
 ---
 
-> [!critique] 形式转化机制与非历史局限
-> - **宗教隐喻的局限** 在解释艺术转化机制时借用天主教圣餐变质转化等神学词汇，未能具体剖析自主艺术形式如何与人类其他符号实践建立机制性关联。
-> - **非历史性与纯形式真理[[Epoché|悬置]]** 将美界定为欣赏者心灵中的构形活动，导致其美学缺乏社会因素与历史变迁维度；未充分说明纯粹形式的真理如何关联经验事物的真理。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 157–158)]]
+> [!warning] 未解问题与边界
+> 汉默迈斯特指出，卡西尔在解释艺术转化机制时借用天主教圣餐变质转化等神学隐喻，未能具体剖析自主艺术形式如何与人类其他符号实践建立机制性关联；同时将美界定为欣赏者心灵中的构形活动，使其美学缺乏社会因素与历史变迁维度，亦未充分说明纯粹形式的真理如何关联经验事物的真理。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 157–158)]]
 
 ---
 

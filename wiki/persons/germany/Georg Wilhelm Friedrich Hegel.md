@@ -91,7 +91,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-12
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -114,7 +114,7 @@ updated: 2026-12-21
 > - **1801–1806** 任教于耶拿大学，1807 年出版划时代哲学名著《精神[[Phenomenology|现象学]]》。
 > - **1808–1816** 出任纽伦堡圣埃吉迪恩文科中学校长兼哲学教师，直接参与中等教育实践并发表一系列中学开学演讲，系统阐发教化（[[Bildung]]）与古典人文素养的育人价值。
 > - **1816–1818** 获聘为海德堡大学哲学教授，出版《哲学科学百科全书》。
-> - **1818–1831** 接替[[Johann Gottlieb Fichte|费希特]]担任柏林大学哲学讲席教授，1830 年出任柏林[[Grandes Ecoles|大学校]]长；期间出版《法哲学原理》，其哲学体系成为欧洲思想界的核心[[Paradigm|范式]]。
+> - **1818–1831** 接替[[Johann Gottlieb Fichte|费希特]]担任柏林大学哲学讲席教授，1830 年出任柏林大学校长；期间出版《法哲学原理》，其哲学体系成为欧洲思想界的核心[[Paradigm|范式]]。
 > - **1831** 逝世于柏林。
 
 ---
@@ -132,7 +132,7 @@ updated: 2026-12-21
 ---
 
 > [!person-thesis] 主张一｜教育是个体自然本能向伦理实体与客观普遍性升华的辩证扬弃过程
-> 黑格尔把教化（[[Bildung]]）界定为精神在历史中的[[Externalization|外化]]与自我扬弃。个体摆脱粗粝的自然欲望与主观[[Typicality|特殊性]]，在融入市民社会分工与国家伦理实体的普遍规范中，达成真正的精神自决与客观自由。[[Argument_Cole_2005_JRIE|(Cole, 2005)]]
+> 黑格尔把教化（[[Bildung]]）界定为精神在历史中的[[Externalization|外化]]与自我扬弃。个体摆脱粗粝的自然欲望与主观特殊性，在融入市民社会分工与国家伦理实体的普遍规范中，达成真正的精神自决与客观自由。[[Argument_Cole_2005_JRIE|(Cole, 2005)]]
 >
 > > [!thesis-quote] 《法哲学原理》（1821）
 > > 教化的终极要求是个体摆脱粗粝的自然状态与纯粹特殊的感官欲求，通过理性的辩证否定将自身提升至客观普遍性；个体唯有将特殊利益置于普遍伦理实体之中，方才达成真正的精神自决。（Hegel, 1821）
@@ -143,7 +143,7 @@ updated: 2026-12-21
 > 黑格尔敏锐洞察到大众报刊的兴起正在取代传统的宗教早祷，成为现代人确立每日世界感知与参与普遍社会生活的世俗化仪式；人们在私密空间中同步进行的读报行为，为现代社会在大众传媒中构筑世俗的同时性经验提供了基础。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, p. 35)]]
 >
 > > [!thesis-quote] 《杂感札记》（1803–1806）
-> > 阅读早报是一种现实主义的清晨祈祷，人们通过读报将自己的生存[[Student Attitude|态度]]定位在普遍世界之中，借此确证自身对世界的把握。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, p. 35)]]
+> > 阅读早报是一种现实主义的清晨祈祷，人们通过读报将自己的生存态度定位在普遍世界之中，借此确证自身对世界的把握。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, p. 35)]]
 > >
 > > *Reading the newspaper in early morning is a kind of realistic morning prayer. One orients one's attitude to the world, either through God or through what the world is.*
 
@@ -165,13 +165,14 @@ updated: 2026-12-21
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Anderson_2016_Verso_Ch02|Anderson (2016, Ch. 2)]] — 借黑格尔晨报替代晨祷的类比，阐释现代民族共同体在均质空的时间中的同时性想象（p. 35）。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — 第 5 章系统阐发黑格尔美学体系（pp. 87–108）；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2]]、[[Argument_Hammermeister_2002_Cambridge_Ch04|4]]、[[Argument_Hammermeister_2002_Cambridge_Ch07|7]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8 章]]析其与康德、浪漫派、克尔凯郭尔及[[Georg Lukács|卢卡奇]]的思想关联。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — 第 5 章系统阐发黑格尔美学体系（pp. 87–108）；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2]]、[[Argument_Hammermeister_2002_Cambridge_Ch04|4]]、[[Argument_Hammermeister_2002_Cambridge_Ch07|7]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|9 章]]析其与康德、浪漫派、克尔凯郭尔、[[Georg Lukács|卢卡奇]]及海德格尔、伽达默尔的思想关联。
 
 ---
 
 > [!person-network] 关系网络
 > - **思想渊源与推进** [[Immanuel Kant|康德]] — 黑格尔全面继承并推进了康德的主体性原则，扬弃了[[Thing-in-Itself|物自体]]与现象界的二元分裂，构筑了主客观统一的绝对唯心论体系；在美学上终结康德的主观形式主义，确立艺术承载客观真理与本体地位的[[Objectivism|客观主义]]范式。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 21, 23–24, 39–41)]]
 > - **美学论辩与对质** 谢林、施莱格尔、[[Karl Wilhelm Ferdinand Solger|索尔格]] — 黑格尔反转谢林早期《[[System of Transcendental Idealism|先验唯心论体系]]》“艺术高于哲学”的等级秩序，在书评中肯定索尔格[[Romantic Irony|客观反讽]]的否定辩证力量，同时批评施莱格尔式浪漫反讽切断现实联系。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 63, 84–86)]]
+> - **20 世纪现象学与诠释学回应** [[Martin Heidegger|马丁·海德格尔]]与[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]] — 海德格尔视黑格尔体系为将艺术终结思深悟透的德国古典美学顶点，赞同其在艺术中克服主客对立，却以“大地”与“艺术之谜”反对将艺术化约为命题真理或可被取代的精神显现；伽达默尔承接其艺术对话原则，同时绕开其精神形而上学，以游戏与视域融合弥合主客鸿沟。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 174, 181, 186, 188–190)]]
 > - **[[Paideia|古典教化]]同道** 威廉·冯·洪堡（Wilhelm von Humboldt） — 普鲁士教育改革时期的思想同道，共同确立了以古典人文素养与哲学思辨为核心的现代大学与文科中学教育范式。
 > - **理论转化与引述** [[Benedict Anderson|本尼迪克特·安德森]] — 安德森在论述[[Print-Capitalism|印刷资本主义]]与现代时间经验时，借用黑格尔的晨祷类比来刻画大众在日常生活中体验到的世俗同时性。
 > - **存在主义反叛者** [[Søren Kierkegaard|索伦·克尔凯郭尔]] — 以个体生存取代黑格尔《逻辑学》的抽象范畴，但在[[Three Stages of Existence|生存三境界]]中沿用了黑格尔式的扬弃架构与艺术即美传统，仅剥离了艺术承载真理的地位。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 128, 130–131)]]

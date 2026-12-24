@@ -165,12 +165,12 @@ updated: 2026-12-24
 
 > [!influence-path] 影响路径
 > - **认识论与学习科学路径** 康德的哥白尼式革命击碎了心灵被动接受印记的白板说，提出心智主动加工经验的架构，构成了现代[[Cognitive Constructivism|认知建构主义]]与概念认知科学的思想先声。[[Argument_Li_2012_Cambridge|Li (2012, pp. 25–26, 30)]]
-> - **哲学美学范式确立路径** 在《判断力批判》中确立美学作为独立学科的首个强范式，提出[[Judgment of Taste|鉴赏判断]]、[[Disinterested Pleasure|无功利愉悦]]与[[Aesthetic Idea|审美理念]]，成为[[Georg Wilhelm Friedrich Hegel|黑格尔]]、[[Martin Heidegger|海德格尔]]、[[Hans-Georg Gadamer|伽达默尔]]与[[Adorno's Aesthetics|阿多诺美学]]的共同理论起点；20 世纪[[Ernst Cassirer|卡西尔]]以符号哲学复兴康德艺术自律范式，[[Georg Lukács|卢卡奇]]则以人类利害关切与客观引导布局直接拒斥其无利害预设与无限阐释空间。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. ix–x, 17–20)]]；[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 21–24, 39–41)]]；[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–158, 166, 168–169)]]
+> - **哲学美学范式确立路径** 在《判断力批判》中确立美学作为独立学科的首个强范式，提出[[Judgment of Taste|鉴赏判断]]、[[Disinterested Pleasure|无功利愉悦]]与[[Aesthetic Idea|审美理念]]，成为[[Georg Wilhelm Friedrich Hegel|黑格尔]]、[[Martin Heidegger|海德格尔]]、[[Hans-Georg Gadamer|伽达默尔]]与[[Adorno's Aesthetics|阿多诺美学]]的共同理论起点；20 世纪[[Ernst Cassirer|卡西尔]]以符号哲学复兴康德艺术自律范式，[[Georg Lukács|卢卡奇]]拒斥其无利害预设与无限阐释空间，海德格尔表面决裂于其主观主义美学却暗中将其主观往复嬉游移入作品内部世界与大地争执、以大地延续审美意象并继承社会团结旨趣，伽达默尔则视康德主观化美学为割裂艺术与认识论、迫使人文学科效仿自然科学方法论的关键转折点。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. ix–x, 17–20)]]；[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 21–24, 39–41)]]；[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–158, 166, 168–169)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 187–190)]]
 > - **国际关系英国学派与革命主义传统** 马丁·怀特将康德确立为革命主义传统的始祖，确立普遍人类共同体与永久和平蓝图。[[Argument_Klerides_2023_CE|Klerides (2023, p. 418)]]
 > - **比较教育学启蒙纽带** 其启蒙自主性与永久和平论断启发了学科始祖朱利安，推动比较教育学走向和平治理范式。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 20, 22–24)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2 章]]析康德美学范式；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采对无利害的抨击与回应；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析卡西尔新康德主义复兴与卢卡奇拒斥。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2 章]]析康德美学范式；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采抨击无利害；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]析卡西尔复兴与卢卡奇拒斥；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔隐性改造与伽达默尔批判。
 > - [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009)]] — 考证康德启蒙哲学如何直接催生朱利安比较教育的永久和平蓝图。
 
 ---
@@ -180,6 +180,7 @@ updated: 2026-12-24
 > - **道德与自然主义共鸣** 让-雅克·[[Jean-Jacques Rousseau|卢梭]] — 卢梭的公意与自由观直接启发了康德的意志自律学说。
 > - **唯理与经验论对话** [[Plato|柏拉图]]、[[René Descartes|笛卡尔]]、洛克 — 综合了理性先验与经验归纳，确立批判哲学范式。[[Argument_Li_2012_Cambridge|Li (2012, pp. 25, 30)]]
 > - **辩证法继承与批判** [[Georg Wilhelm Friedrich Hegel|黑格尔]] — 肯定康德指出审美接受须摒弃欲望且艺术不可纳入科学公式，但批判其将美学建基于感性与想象力的[[Subjectivism|主观主义]]局限。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 88–89, 93–94)]]
+> - **20 世纪存在论与诠释学对话** [[Martin Heidegger|海德格尔]]与[[Hans-Georg Gadamer|伽达默尔]] — 海德格尔决裂于审美判断主观主义，却将康德的运动要素移入世界与大地争执、以大地延续审美意象；伽达默尔则批判康德使“体验取代作品”、割裂艺术与认识论。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 187–190)]]
 > - **比较教育思想受惠** [[Marc-Antoine Jullien|马克-安托万·朱利安]] — 朱利安深受康德启蒙理性与永久和平思想触动，将比较教育观察表设计为消除偏狭、构建和平共同体的实践载体。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 20–22)]]
 
 ---
@@ -217,9 +218,9 @@ updated: 2026-12-24
 > | [[Enlightenment\|启蒙]] | 概念 | 确立敢于求知的启蒙定义与理性的公共运用原则，为现代教育奠定自主性纲领。 |
 > | [[Perpetual Peace\|永久和平]] | 概念 | 奠定以共和立宪、自由联邦与世界公民法权为核心的和平治理总纲。 |
 > | [[Revolutionism\|革命主义]] | 概念 | 国际关系英国学派界定的世界主义传统原型，以普遍人类共同体与永久和平为终极指针。 |
-> | [[Wight's Three Traditions of International Theory\|怀特国际理论三大传统]] | 理论 | 构成三大传统中与现实主义、理性主义并立的康德式世界主义道德传统。 |
 > | [[Bildung\|教化]] | 概念 | 将教育界定为人从动物自然走向理性自律的唯一途径，深远滋养德意志教化传统。 |
 > | [[Judgment of Taste\|鉴赏判断]] | 概念 | 在《判断力批判》中以四重契机规定鉴赏判断，确立独立于概念认识与欲望的审美范式。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 27–32)]] |
 > | [[Aesthetic Autonomy\|审美自主性]] | 概念 | 切断审美与真理认知、直接道德说教的绑缚，赋予艺术与美独立哲学地位。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 22–23, 39–41)]] |
 > | [[The Sublime\|崇高]] | 概念 | 区分数学的崇高与力学的崇高，揭示崇高唤醒主体超越感性的道德抵抗力。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 32–34)]] |
+> | [[Wight's Three Traditions of International Theory\|怀特国际理论三大传统]] | 理论 | 构成三大传统中与现实主义、理性主义并立的康德式世界主义道德传统。 |
 > | [[Marc-Antoine Jullien\|马克-安托万·朱利安]] | 人物 | 启迪朱利安将启蒙理性与永久和平诉求转化为[[Transnational Education\|跨国教育]]比较观察表的行动蓝图。 |

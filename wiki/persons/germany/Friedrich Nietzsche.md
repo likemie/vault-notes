@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -136,18 +136,19 @@ updated: 2026-12-21
 > [!influence-path] 影响路径
 > - **科技与创新政策跨学科映射** 卡特尔与[[Mariana Mazzucato|马祖卡托]]将尼采“骆驼–狮子–儿童”精神三变隐喻转化为创新政策演进模型，阐释国家治理如何从追赶负重（第一代）、规制突破（第二代）走向应对复杂挑战的敏捷共创（第三代）。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, p. 792)]]
 > - **后现代教育哲学与批判教育学** 尼采的视角主义与权力谱系学直接启发了后现代思潮，构成了解构标准化知识垄断、倡导主体多元审议的哲学基础。
-> - **美学理论演进** 尼采在《悲剧的诞生》中确立日神与酒神二元框架，后期转向以生理学和生命力刺激为基准的美学，引发[[Ernst Cassirer|卡西尔]]对全面审美化的警惕，以及[[Theodor Adorno|阿多诺]]在现代美学理论中对其反启蒙辩证视角的吸收。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 136–150)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–154)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 195–200)]]
+> - **美学理论演进** 尼采在《悲剧的诞生》中确立日神与酒神二元框架，后期转向以生理学和生命力刺激为基准的美学；[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）在 1930–1940 年代《尼采》讲演录中将尼采定位为把情感陶醉转化为神经物理反应、将美学生理学化的西方传统美学终点，同时也从其讲稿中借里尔克开掘自我超越的伦理维度，并引发[[Ernst Cassirer|卡西尔]]对全面审美化的警惕以及[[Theodor Adorno|阿多诺]]在现代美学理论中对其反启蒙辩证视角的吸收。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 136–150)]]；[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–154)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–175, 180–181)]]；[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 195–200)]]
 > - **德意志教化传统批判** 欧陆批判教育学者援引尼采对庸俗现代性与教育功利化的批判，抵制将学习单纯降维为即时测量的实证主义风潮。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 8)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Kattel_Mazzucato_2018_ICC|Kattel and Mazzucato (2018)]] — 动用尼采精神三变隐喻阐释三代使命导向创新政策的组织能力演进。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 援引尼采对现代性庸俗化与教养工具化的批判，抵抗将教育降维为量化测量的实证主义风潮。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch07|Hammermeister (2002)]] — 第 7 章专章剖析尼采三阶段美学演进与哲学审美化（pp. 136–150）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔《尼采》讲演录将其定位为生理学美学终点（pp. 174–175, 180–181）。
 
 ---
 
 > [!person-network] 关系网络
 > - **思想渊源** [[Arthur Schopenhauer|叔本华]]、[[Richard Wagner|瓦格纳]] — 早期深受叔本华[[Voluntarism|唯意志论]]与瓦格纳整体艺术作品构想启迪，成熟期因反对避世美学与基督教救赎色彩而彻底决裂。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 138, 141–142, 146)]]
-> - **学术继承与对话** [[Max Weber|马克斯·韦伯]] — 吸收其价值冲突论与现代性诊断；米歇尔·福柯 — 继承并拓展其谱系学分析方法与自我审美化母题。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 132, 147)]]
+> - **学术继承与对话** [[Max Weber|马克斯·韦伯]] — 吸收其价值冲突论与现代性诊断；米歇尔·福柯 — 继承并拓展其谱系学分析方法与自我审美化母题；[[Martin Heidegger|马丁·海德格尔]] — 开设尼采专题讲座，既将其定位于西方传统美学向生理学终结的第六阶段，又于讲稿中引里尔克发掘自我超越的审美伦理。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 132, 147)]]；[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173–175, 180–181)]]
 > - **美学传统交锋** [[Friedrich Schiller|席勒]]、[[Johann Wolfgang von Goethe|歌德]]、[[Immanuel Kant|康德]] — 尼采在颠覆古典静穆与吸纳无目的游戏时对话席勒，晚期猛烈抨击康德无利害静观却在应用生理学中延续了主体反应进路。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 138–139, 142–143, 146–147)]]
 > - **批评者与论敌** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Ernst Cassirer|恩斯特·卡西尔]]、[[Theodor Adorno|西奥多·阿多诺]] — 分别从社会历史美学、符号形式理性与否定的辩证法立场反击尼采全面审美化与非理性主义倾向。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 149–150)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–154)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 195–200)]]
 

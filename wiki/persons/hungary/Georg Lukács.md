@@ -88,7 +88,7 @@ updated: 2026-12-24
 > - **核心角色** 从社会历史与唯物史观立场反驳[[Georg Wilhelm Friedrich Hegel|黑格尔]]对[[Mimesis|摹仿]]的拒斥，确立以物化批判与[[Typicality|典型性]]为核心的马克思主义[[Philosophical Aesthetics|美学]]体系，同时在对德国古典美学的反思中辨析艺术外观抵抗[[Alienation|异化]]的否定力量。
 > - **代表贡献** 创立[[Lukács's Aesthetics|卢卡奇美学]]，系统阐发[[Typicality|典型性]]、现实主义[[Mimesis|摹仿]]与理性[[Catharsis|卡塔西斯]]，推进艺术中丑的辩证探讨并提供对唯心主义美学的社会历史批判。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 106)]]; [[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 163–166)]]
 
-> [!citation-card] 哈默迈斯特论卢卡奇的美学定位
+> [!citation-card] 汉默迈斯特论卢卡奇的美学定位
 > 卢卡奇以黑格尔式的辩证深度重构了马克思主义美学，主张以典型性把握历史运动的客观真实，把艺术经验视为抵御资本主义异化劳动与重建人的完整性的[[The Sublime|崇高]]实践。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–166)]]
 >
 > *Lukács reconstructs Marxist aesthetics with Hegelian dialectical depth; refusing to reduce art to naturalistic copy, he grasps objective historical truth through typicality.*
@@ -100,7 +100,7 @@ updated: 2026-12-24
 > - **1908–1914** 就读于[[University of Berlin|柏林大学]]与海德堡大学，师从[[Georg Simmel|齐美尔]]与韦伯研习社会学与哲学，出版早期美学论著《心灵与形式》（1911）。
 > - **1916–1920** 写就《小说理论》，完成黑格尔主义转向；1918 年加入匈牙利共产党并出任苏维埃政权教育人民委员。
 > - **1923** 出版《历史与[[Class Consciousness|阶级意识]]》，确立西方马克思主义哲学路径。
-> - **1930–1945** 流亡苏联并在[[Marcel Mauss|莫斯]]科马克思恩格斯研究院工作，投身现实主义文艺论辩；1935 年撰写《论[[Friedrich Schiller|席勒]]的美学》，批判唯心主义先验范畴。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 222 n.5)]]
+> - **1930–1945** 流亡苏联并在莫斯科马克思恩格斯研究院工作，投身现实主义文艺论辩；1935 年撰写《论[[Friedrich Schiller|席勒]]的美学》，批判唯心主义先验范畴。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 222 n.5)]]
 > - **1945–1956** 返回匈牙利布达佩斯大学执教，出版《[[Johann Wolfgang von Goethe|歌德]]及其时代》（1947）与《理性的毁灭》（1954）。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 224 n.23)]]
 > - **1963** 出版晚期两卷本体系美学巨著[[Die Eigenart des Ästhetischen|《审美特性》]]。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 160)]]
 > - **1971** 逝世于布达佩斯。
@@ -173,7 +173,7 @@ updated: 2026-12-24
 > - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002, Ch. 3)]] — 评析卢卡奇对德国唯心主义美学的阐释，指出其将席勒趋向黑格尔归因于客观美学原则的尝试，而未能充分估量席勒思想内部历史品格的自主动力。
 
 > [!warning] 未解问题与边界
-> 卢卡奇将艺术的真实性严格锚定于对历史发展客观本质的现实主义典型反映，对现代主义先锋艺术采取教条式排斥[[Student Attitude|态度]]，其艺术须映射客观规律的预设亦带有工具化风险（[[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister, 2002, pp. 167–168, 171–172]]）。尽管他试图以理性卡塔西斯连接艺术审美与总体性历史意识，但其对现代主义断裂经验的否定，在战后西方马克思主义内部持续受到阿多诺等人的激烈质疑。
+> 卢卡奇将艺术的真实性严格锚定于对历史发展客观本质的现实主义典型反映，对现代主义先锋艺术采取教条式排斥态度，其艺术须映射客观规律的预设亦带有工具化风险（[[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister, 2002, pp. 167–168, 171–172]]）。尽管他试图以理性卡塔西斯连接艺术审美与总体性历史意识，但其对现代主义断裂经验的否定，在战后西方马克思主义内部持续受到阿多诺等人的激烈质疑。
 
 ---
 
