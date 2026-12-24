@@ -157,7 +157,7 @@ updated: 2026-12-24
 
 > [!case] 参议员国会炮轰新新数学，教育部长被迫喊停（pp. 143–144）
 > - **参议院点名开火** 西弗吉尼亚州民主党参议员 Robert Byrd 在参议院教育立法辩论中质问：联邦每年砸下数十亿美元，美国学生在国际数学测评——推测为国际数学和科学趋势研究（[[TIMSS|Trends in International Mathematics and Science Study]]，TIMSS）——中的排名却惨不忍睹。他把矛头直指所谓新新数学，嘲讽其想靠让孩子喜欢数学来帮学生吃透基本概念，直言“出发点固然好，可光有好心未必办得成事”（Byrd, 1997）。
-> - **贴标签围攻与阵营对立** Byrd 把改革派代数教材贬为“荒唐代数”（whacko algebra），其他批评者还冠以“雨林代数”（rainforest algebra）、“MTV 代数”和“糊涂数学”（fuzzy math）等讽刺名号。改革派担心传统“题海死练”（kill and drill）教出的学生只会埋头算数、不懂灵活运用，遂主推[[Integrated Curriculum Programs|整合课程]]与自主探索；Byrd 代表的[[Back-to-Basics Movement|回归基础]]阵营则坚持显性讲授、反复练到形成条件反射，痛斥改革派把数学本身从课堂里抽空了（Boaler, 2008; Klein, 2003, 2007; Schoenfeld, 2004; H.-H. Wu, 2000）。
+> - **贴标签围攻与阵营对立** Byrd 把改革派代数教材贬为“荒唐代数”（whacko algebra），其他批评者还冠以“雨林代数”（rainforest algebra）、“MTV 代数”和“糊涂数学”（fuzzy math）等讽刺名号。改革派担心传统“题海死练”（kill and drill）教出的学生只会埋头算数、不懂灵活运用，遂主推[[Integrated Curriculum Programs|整合课程]]与自主探索；Byrd 代表的[[Back-to-Basics Movement|回归基础]]阵营则坚持显性讲授、反复练到形成[[Automaticity|条件反射]]，痛斥改革派把数学本身从课堂里抽空了（Boaler, 2008; Klein, 2003, 2007; Schoenfeld, 2004; H.-H. Wu, 2000）。
 > - **战火烧出学界，部长喊停难挡败局** 这场冲突早已超出学者和教师的学术争鸣，政客、家长、媒体和普通公众全卷了进来，从社区中心、学校、报刊电视一路打到国会与州议会。1998 年 1 月 8 日，克林顿政府教育部长 [[Richard Riley]] 在美国数学学会（American Mathematical Society，AMS）与美国数学协会（Mathematical Association of America，MAA）联合年会上呼吁停火，警告这种短视、政治化的内耗只会葬送既有成果，最终吃亏的是美国学生（Riley, 1998, pp. 488–489）。最终改革派落败，加州及全美多地数学教育退回回归基础。
 
 > [!dev-timeline] 数学战争六十年三度爆发（pp. 144–146）
@@ -193,7 +193,7 @@ updated: 2026-12-24
 > | 调停招数 | 原本盘算与代表动作 | 实际结局与反弹证据 |
 > |---|---|---|
 > | **官员呼吁停火、搞平衡教学** | 假设两派各有对错，高喊两者都需要，想把双方长处揉成[[Balanced Pedagogy\|平衡教法]]；教育部长 Richard Riley 在 AMS 与 MAA 联合年会上公开呼吁停火、告别非此即彼（Riley, 1998, pp. 488–489） | 话音刚落不到两年，保守派智库[[Hoover Institution\|胡佛研究所]]学者 Williamson M. "Bill" Evers（后任布什政府助理教育部长并领衔 2016 年特朗普—彭斯过渡团队教育部行动小组）就指责 Riley “重新点着了数学战争”；2004 年《纽约时报》以《班级在扩大，数学在分裂》（Freedman, 2004）报道战火未熄，2015 年《时代》周刊又以《新数学反击战》（Phillips, 2015）写下新一轮交锋 |
-> | **组建官方或行业专家共识小组** | 由 NCTM、[[National Research Council\|国家研究委员会]]（National Research Council，NRC）或美国教育部出面召集专家审查证据，寄望跨阵营拿出双方都认的方案，如 NRP 与 2006 年布什总统设立的 NMAP | NRP 没能平息阅读战争；NMAP 2008 年刚发最终报告便遭到猛烈抨击，斯坦福大学教授 [[Jo Boaler]] 痛批政府一手把持由教育保守派主导的人选，还划定公共领域只认哪种知识，一笔勾销整个数学教育研究领域（Boaler, 2008, p. 592）；找中间路线、求平衡与共识的努力依旧落空（Larson, 2017） |
+> | **组建官方或行业专家共识小组** | 由 NCTM、[[National Research Council\|国家研究委员会]]（National Research Council，NRC）或[[United States Department of Education\|美国教育部]]出面召集专家审查证据，寄望跨阵营拿出双方都认的方案，如 NRP 与 2006 年布什总统设立的 NMAP | NRP 没能平息阅读战争；NMAP 2008 年刚发最终报告便遭到猛烈抨击，斯坦福大学教授 [[Jo Boaler]] 痛批政府一手把持由教育保守派主导的人选，还划定公共领域只认哪种知识，一笔勾销整个数学教育研究领域（Boaler, 2008, p. 592）；找中间路线、求平衡与共识的努力依旧落空（Larson, 2017） |
 
 ---
 
@@ -224,7 +224,7 @@ updated: 2026-12-24
 > - **让战争没完没了，把钟摆越推越猛**
 >   追求包治百病堵死了妥协余地，逼得每场战争都以赢家通吃收场；可普适承诺本身注定破产，等于亲手为反证累积和下一轮钟摆翻车埋下定时炸弹。
 > - **把一线教师折中平衡的空间彻底封死**
->   虽然 NCTM 主席 Matt Larson 呼吁老师顶住极端、亲手打破钟摆（Larson, 2017），但这话在现实里根本落不了地：第一，老师大多照着自己当年受教育的方式教书（Kennedy, 1991），职前[[Normal School|师范教育]]早把人塑成了单一取向（如 E. D. Hirsch et al. 保守派批评师范院校一面倒偏向儿童中心；Hirsch, 2010），很难具备辨别各教法利弊的眼光；第二，就算老师有心因材施教，行政命令也禁止偏离官方钦定的万能方案（如 NCLB 强推拼读）；第三，哪怕没有政府硬性规定，方案开发者也拿高[[Implementation Fidelity|实施保真度]]卡着课堂（如 NIFDI 强调必须按规范落实直接教学；National Institute for Direct Instruction, 2017），老师只要稍作变通就会被扣上毁了疗效的帽子。
+>   虽然 NCTM 主席 Matt Larson 呼吁老师顶住极端、亲手打破钟摆（Larson, 2017），但这话在现实里根本落不了地：第一，老师大多照着自己当年受教育的方式教书（Kennedy, 1991），职前[[Normal School|师范教育]]早把人塑成了单一取向（如 [[E. D. Hirsch, Jr|E. D. Hirsch]] et al. 保守派批评师范院校一面倒偏向[[Child-Centered Curriculum|儿童中心]]；Hirsch, 2010），很难具备辨别各教法利弊的眼光；第二，就算老师有心因材施教，行政命令也禁止偏离官方钦定的万能方案（如 NCLB 强推拼读）；第三，哪怕没有政府硬性规定，方案开发者也拿高[[Implementation Fidelity|实施保真度]]卡着课堂（如 NIFDI 强调必须按规范落实直接教学；National Institute for Direct Instruction, 2017），老师只要稍作变通就会被扣上毁了疗效的帽子。
 > - **只报喜不报忧误导公众，酿成癌症误诊式延误**
 >   打着万能旗号的方案只晒最亮眼的案例，却吹成人人适用（如阅读优先），把官员、家长和公众蒙在鼓里。哪怕这套方案对部分孩子仅仅是没用而没有直接毒害，白白耗掉的时间和资源也断送了孩子获得真正有效帮扶的机会，好比癌症患者遭误诊后接受了一套无害却无效的治疗，生生拖过了最佳救治期。
 > - **鼓励商家护短守旧，也暴露了和稀泥的科学硬伤**
@@ -260,7 +260,7 @@ updated: 2026-12-24
 > [!quad-grid] 从百年旧战到当下新宠，都需要排查副作用（pp. 158–160）
 > - **儿童中心与课程中心的百年总战场** 这场延续百年的根本对峙孕育了阅读和数学战争，渗透到学科教法、课程、学校组织、[[Student-Teacher Relationship|师生关系]]、师范教育与考核评价的每个角落。它之所以难解，是因为背后牵扯学校到底要培养民主公民、劳动力还是社会竞争者的价值抉择（Labaree, 1997; [[Argument_Biesta_2010_SPE|Biesta, 2010]]），光靠实证数据裁定不了；但不把任何一方捧成万能药、把两边的副作用摊到台面上，能帮决策者、家长和公众明明白白做取舍。
 > - **特许学校、择校与私有化之争** 围绕[[Charter Schools|特许学校]]、[[School Choice|择校]]和公共[[Educational Privatisation|教育私有化]]（Fuller & Elmore, 1996; Gorard, 1999; Ravitch, 2013），说它灵和说它不灵的证据一样多、搅成一团；唯有放弃把择校吹成普适灵药，承认它在特定场合可能管用，并把好坏后果一并摆出来，僵局才有解。
-> - **班级规模、教育经费与其他老争端** 围绕[[Class Size|班级规模]]与教育投入的争论（Hansen, 2013; Krueger et al., 2002），以及[[Grade Retention|留级]]、分轨、增值教师评价和资优项目等老难题，出路同样在于戒掉[[Panacea Thinking|万能药思维]]、老老实实研究和报告副作用。
+> - **班级规模、教育经费与其他老争端** 围绕[[Class Size|班级规模]]与教育投入的争论（Hansen, 2013; Krueger et al., 2002），以及[[Grade Retention|留级]]、[[Tracking|分轨]]、[[Value-Added Model|增值教师评价]]和资优项目等老难题，出路同样在于戒掉[[Panacea Thinking|万能药思维]]、老老实实研究和报告副作用。
 > - **眼下风靡全球的新一代万能药** [[John Hattie]]《[[Visible Learning|可见的学习]]》（Hattie, 2008）推崇的策略如野火般烧遍全球课堂，底层研究却被指为伪科学（Bergeron, 2017）；[[Carol Dweck]] 的[[Growth Mindset|成长型思维]]（Dweck, 2006）和 [[Angela Duckworth]] 等人的[[Grit|坚毅]]（Duckworth et al., 2007; Duckworth & Yeager, 2015）被各国教育主管捧作治差生的新神药，实效已遭到挑战（Credé et al., 2017）；[[Marc Tucker]] 力推的亚洲教育模式（Tucker, 2011, 2014）成了成功样板，同样遭到全面批评（Zhao, 2014）。若教育决策还不把效果与副作用一并纳入考量，旧战和新偏方就会没完没了。
 
 ---
