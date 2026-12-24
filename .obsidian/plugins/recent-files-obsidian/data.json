@@ -1,12 +1,20 @@
 {
   "recentFiles": [
     {
-      "basename": "Argument_Karp_Zamiska_2025_Technological_Republic",
-      "path": "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic.md"
+      "basename": "Argument_Hammermeister_2002_Cambridge",
+      "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge.md"
     },
     {
       "basename": "Argument_Zhao_2018_TeachersCollegePress",
       "path": "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress.md"
+    },
+    {
+      "basename": "Argument_Karp_Zamiska_2025_Technological_Republic",
+      "path": "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic.md"
+    },
+    {
+      "basename": "09 海德格尔、伽达默尔",
+      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/09 海德格尔、伽达默尔.md"
     },
     {
       "basename": "Argument_Zhao_2018_TeachersCollegePress_Ch08",
@@ -19,10 +27,6 @@
     {
       "basename": "10 阿多诺",
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/10 阿多诺.md"
-    },
-    {
-      "basename": "09 海德格尔、伽达默尔",
-      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/09 海德格尔、伽达默尔.md"
     },
     {
       "basename": "08 卡西尔，卢卡奇",
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Peng_2023_TJE",
       "path": "wiki/arguments/journal-articles/Tsinghua Journal of Education/Argument_Peng_2023_TJE.md"
-    },
-    {
-      "basename": "Argument_Resnik_2019_CSE",
-      "path": "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
     }
   ],
   "omittedPaths": [],
