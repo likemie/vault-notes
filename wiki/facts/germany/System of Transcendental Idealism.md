@@ -4,7 +4,7 @@ aliases:
   - System des transzendentalen Idealismus
   - 先验唯心论体系
   - The System of Transcendental Idealism
-summary: "谢林于 1800 年出版的德国古典哲学代表作，以“自我意识的历史”贯通自然哲学与先验哲学，并在第六章将艺术确立为哲学的唯一永恒工具与文献，以审美直观把私人性的理智直观客观化；该书确立的艺术真理范式在 20 世纪被海德格尔隐性重续。"
+summary: "谢林于 1800 年出版的德国古典哲学代表作，以“自我意识的历史”贯通自然哲学与先验哲学，并在第六章将艺术确立为哲学的唯一永恒工具与文献，以审美直观把私人性的理智直观客观化；其艺术真理范式在 20 世纪被海德格尔与伽达默尔隐性重续。"
 type: fact
 subtype: event
 region: germany
@@ -49,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: "2026-12-15"
+updated: "2026-12-24"
 ---
 
 ---
@@ -70,12 +70,6 @@ updated: "2026-12-15"
 
 ---
 
-> [!indicators] 历史影响维度
-> - **思想[[Paradigm|范式]]变迁** 在德国古典哲学中首次将艺术确立为哲学的唯一永恒工具（*organon*）与文献（*document*），使艺术真理先于并支撑科学真理，构成浪漫派哲学美学的标志性纲领。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62, 74–76)]]
-> - **20 世纪存在论[[Philosophical Aesthetics|美学]]的隐性重续** 哈默迈斯特指出，[[Martin Heidegger|海德格尔]]在《艺术作品的本源》（1936）中将艺术真理置于命题科学之上、坚拒将艺术意义译为哲学概念的做法，在学理上深刻承袭了《体系》第六章确立的浪漫主义艺术真理范式，尽管海德格尔在文本中刻意隐瞒了这一思想渊源。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 175, 185, 189)]]
-
----
-
 > [!citation-card] 艺术作为哲学的唯一工具与文献
 > 如果审美直观仅仅是客观化的理智直观，那么不言而喻，艺术同时就是哲学唯一真实且永恒的工具和文献，它总是重新记录着哲学无法在外在形态中加以表现的东西，即行动与生产中的无意识要素及其与意识的原初同一性。（*System*, 475）[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 75)]]
 >
@@ -83,18 +77,27 @@ updated: "2026-12-15"
 
 ---
 
+> [!indicators] 历史影响维度
+> - **思想[[Paradigm|范式]]变迁** 在德国古典哲学中首次将艺术确立为哲学的唯一永恒工具（*organon*）与文献（*document*），使艺术真理先于并支撑科学真理，构成浪漫派哲学美学的标志性纲领。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62, 74–76)]]
+> - **20 世纪存在论与诠释学[[Philosophical Aesthetics|美学]]的隐性重续** 凯·汉默迈斯特（Kai Hammermeister）指出，[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）在《艺术作品的本源》（1936）中将艺术视作高于命题科学正确性的“真理的工具”（*organon* of truth）、提出“艺术之谜”（*Rätsel der Kunst*）与自我遮蔽的“[[World and Earth|大地]]”以拒斥概念穷尽，在学理上最贴近 1800 年《先验唯心论体系》时期的谢林，尽管海德格尔在文本中拒绝承认这一思想渊源。同期[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）在后期阐发艺术作品抵达完满归宿（*telos*）并让人共享真理的宁静体验，其效果亦与本书中的理智直观极为相近。汉默迈斯特同时指出，当代关于海德格尔与谢林关系的讨论（如汤姆·罗克莫尔编文集中道格拉斯·赫德利［Douglas Hedley］的论述）多集中于神秘主义与《自由论》（*Freiheitsschrift*），往往忽略了《先验唯心论体系》在美学范式上的直接谱系。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 173, 175, 181–182, 185, 189, 193, 240 n.27)]]
+
+---
+
 > [!entry-map] 相关条目网络
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Schelling's Aesthetics]] | Theory | 该书第六章构成了谢林早期美学体系的核心文本依据。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 65–66)]] |
-> | [[Aesthetic Intuition]] | Concept | 书中将其界定为客观化的[[Intellectual Intuition\|理智直观]]。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 74–75)]] |
-> | [[New Mythology]] | Concept | 全书末尾提出以新神话引导科学回归诗的广阔海洋。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 75–76)]] |
-> | [[Identity Philosophy]] | Theory | 谢林在出版该书两年后转向同一哲学，艺术随之失去体系顶石地位。[[Argument_Hammermeister_2002_Cambridge_Ch04\|(Hammermeister, 2002, pp. 66, 77–78)]] |
-> | [[Heidegger's Aesthetics]] | Theory | 海德格尔将艺术真理置于命题科学之上且不可概念穷尽的立场隐性重续了该书第六章范式。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 173, 185, 189)]] |
-> | [[Martin Heidegger]] | Person | 承袭该书将艺术视作真理器官的认识论范式却刻意隐瞒对其思想债务。[[Argument_Hammermeister_2002_Cambridge_Ch09\|(Hammermeister, 2002, pp. 173, 175)]] |
+> | [[Aesthetic Intuition]] | Concept | 书中将其界定为客观化的[[Intellectual Intuition\|理智直观]]。 |
+> | [[New Mythology]] | Concept | 全书末尾提出以新神话引导科学回归诗的广阔海洋。 |
+> | [[Aesthetic Truth]] | Concept | 将艺术确立为哲学的唯一永恒工具与文献，开创高于命题科学的艺术真理范式。 |
+> | [[Schelling's Aesthetics]] | Theory | 该书第六章构成了谢林早期美学体系的核心文本依据。 |
+> | [[Identity Philosophy]] | Theory | 谢林在出版该书两年后转向同一哲学，艺术随之失去体系顶石地位。 |
+> | [[Heidegger's Aesthetics]] | Theory | 海德格尔将艺术真理置于命题科学之上、强调“艺术之谜”不可概念穷尽的立场隐性重续了该书第六章范式。 |
+> | [[Gadamer's Aesthetics]] | Theory | 伽达默尔后期论艺术作品抵达完满归宿、让人共享真理的宁静效果，与该书理智直观高度相近。 |
+> | [[Martin Heidegger]] | Person | 在《艺术作品的本源》中重续该书将艺术奉为“真理的工具”的范式却拒绝承认受惠于谢林。 |
+> | [[Hans-Georg Gadamer]] | Person | 虽未宣称在艺术中与绝对者相遇，其后期艺术共享真理之说仍遥应本书理智直观效果。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]重构第六章艺术顶石地位与新神话愿景（pp. 62, 65–76）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]揭示海德格尔对其艺术真理范式的隐性承袭（pp. 173, 175, 185, 189）。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4 章]]重构第六章艺术顶石地位与新神话愿景；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]揭示海德格尔与伽达默尔对其艺术真理范式的隐性承袭。
