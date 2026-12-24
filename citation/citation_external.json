@@ -17846,6 +17846,8 @@
     "Lachney, 2002": "Lachney, 2002",
     "Lackner (2015)": "Lackner, 2015",
     "Lackner, 2015": "Lackner, 2015",
+    "Lacoue-Labarthe (1990)": "Lacoue-Labarthe, 1990",
+    "Lacoue-Labarthe, 1990": "Lacoue-Labarthe, 1990",
     "Ladd & Lauen (2010)": "Ladd & Lauen, 2010",
     "Ladd & Lauen, 2010": "Ladd & Lauen, 2010",
     "Ladd (2017)": "Ladd, 2017",
@@ -25177,8 +25179,10 @@
     "Pérez-Bracchiglione et al., 2022": "Pérez-Bracchiglione et al., 2022",
     "Pólya (1949)": "Pólya, 1949",
     "Pólya, 1949": "Pólya, 1949",
+    "Pöggeler (1963)": "Pöggeler, 1963",
     "Pöggeler (1974)": "Pöggeler, 1974",
     "Pöggeler (1984)": "Pöggeler, 1984",
+    "Pöggeler, 1963": "Pöggeler, 1963",
     "Pöggeler, 1974": "Pöggeler, 1974",
     "Pöggeler, 1984": "Pöggeler, 1984",
     "QILT (2023)": "QILT, 2023",
@@ -27483,6 +27487,8 @@
     "Schaik et al., 2018": "Schaik et al., 2018",
     "Schama (1999)": "Schama, 1999",
     "Schama, 1999": "Schama, 1999",
+    "Schapiro (1994)": "Schapiro, 1994",
+    "Schapiro, 1994": "Schapiro, 1994",
     "Scharpf (1997)": "Scharpf, 1997",
     "Scharpf (2000)": "Scharpf, 2000",
     "Scharpf, 1997": "Scharpf, 1997",
@@ -53961,6 +53967,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md",
+        "wiki/facts/germany/The Origin of the Work of Art.md",
         "wiki/persons/germany/Martin Heidegger.md",
         "wiki/theories/educational-philosophy/Heidegger's Aesthetics.md"
       ],
@@ -132145,7 +132152,9 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md",
         "wiki/concepts/educational-philosophy/Fusion of Horizons.md",
+        "wiki/concepts/educational-philosophy/Hermeneutical Identity.md",
         "wiki/concepts/educational-philosophy/Philosophical Hermeneutics.md",
+        "wiki/facts/germany/Truth and Method.md",
         "wiki/persons/germany/Hans-Georg Gadamer.md",
         "wiki/theories/educational-philosophy/Gadamer's Aesthetics.md"
       ],
@@ -150049,7 +150058,9 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md",
         "wiki/concepts/educational-philosophy/Fusion of Horizons.md",
+        "wiki/concepts/educational-philosophy/Hermeneutical Identity.md",
         "wiki/concepts/educational-philosophy/Philosophical Hermeneutics.md",
+        "wiki/facts/germany/Truth and Method.md",
         "wiki/persons/germany/Hans-Georg Gadamer.md",
         "wiki/theories/educational-philosophy/Gadamer's Aesthetics.md"
       ],
@@ -168922,6 +168933,21 @@
       "seen_in": [],
       "title": "A meta-analysis investigating the correlation between self-esteem and academic achievement in African Americans: Merging social psychology and a Jesuit Education"
     },
+    "Lacoue-Labarthe, 1990": {
+      "aliases": [
+        "Lacoue-Labarthe, 1990",
+        "Lacoue-Labarthe (1990)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lacoue-Labarthe, 1990"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/germany/The Origin of the Work of Art.md"
+      ],
+      "title": "Heidegger, Art and Politics: The Fiction of the Political"
+    },
     "Ladd & Lauen, 2010": {
       "aliases": [
         "Ladd & Lauen, 2010",
@@ -169903,7 +169929,9 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md",
         "wiki/concepts/educational-philosophy/Fusion of Horizons.md",
+        "wiki/concepts/educational-philosophy/Hermeneutical Identity.md",
         "wiki/concepts/educational-philosophy/Philosophical Hermeneutics.md",
+        "wiki/facts/germany/Truth and Method.md",
         "wiki/persons/germany/Hans-Georg Gadamer.md",
         "wiki/theories/educational-philosophy/Gadamer's Aesthetics.md"
       ],
@@ -223268,6 +223296,21 @@
       ],
       "title": "Schule des Denkens. Vom Lösen mathematischer Probleme"
     },
+    "Pöggeler, 1963": {
+      "aliases": [
+        "Pöggeler, 1963",
+        "Pöggeler (1963)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pöggeler, 1963"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/germany/The Origin of the Work of Art.md"
+      ],
+      "title": "Der Denkweg Martin Heideggers"
+    },
     "Pöggeler, 1974": {
       "aliases": [
         "Pöggeler, 1974",
@@ -223280,6 +223323,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md",
+        "wiki/facts/germany/The Origin of the Work of Art.md",
         "wiki/persons/germany/Martin Heidegger.md",
         "wiki/theories/educational-philosophy/Heidegger's Aesthetics.md"
       ],
@@ -232500,6 +232544,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md",
+        "wiki/facts/germany/The Origin of the Work of Art.md",
         "wiki/persons/germany/Martin Heidegger.md",
         "wiki/theories/educational-philosophy/Heidegger's Aesthetics.md"
       ],
@@ -240441,6 +240486,21 @@
         "wiki/concepts/research-methodology/Virtual Documents.md"
       ],
       "title": ""
+    },
+    "Schapiro, 1994": {
+      "aliases": [
+        "Schapiro, 1994",
+        "Schapiro (1994)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Schapiro, 1994"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/germany/The Origin of the Work of Art.md"
+      ],
+      "title": "The Still Life as a Personal Object - A Note on Heidegger and van Gogh"
     },
     "Scharpf, 1997": {
       "aliases": [
@@ -278887,7 +278947,9 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch09.md",
         "wiki/concepts/educational-philosophy/Fusion of Horizons.md",
+        "wiki/concepts/educational-philosophy/Hermeneutical Identity.md",
         "wiki/concepts/educational-philosophy/Philosophical Hermeneutics.md",
+        "wiki/facts/germany/Truth and Method.md",
         "wiki/persons/germany/Hans-Georg Gadamer.md",
         "wiki/theories/educational-philosophy/Gadamer's Aesthetics.md"
       ],

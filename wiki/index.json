@@ -5756,6 +5756,15 @@
     ]
   },
   {
+    "title": "Aesthetic Consciousness",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Aesthetic Consciousness.md",
+    "aliases": [
+      "ästhetisches Bewusstsein",
+      "审美意识"
+    ]
+  },
+  {
     "title": "Aesthetic Contemplation",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Aesthetic Contemplation.md",
@@ -7075,6 +7084,14 @@
       "Hard-to-Do vs. Easy-to-Do Science",
       "难做科学与易做科学",
       "The Hardest Science of All"
+    ]
+  },
+  {
+    "title": "Hermeneutical Identity",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Hermeneutical Identity.md",
+    "aliases": [
+      "诠释学同一性"
     ]
   },
   {
@@ -50528,6 +50545,16 @@
     "subtype": "event"
   },
   {
+    "title": "The Origin of the Work of Art",
+    "type": "fact",
+    "path": "wiki/facts/germany/The Origin of the Work of Art.md",
+    "aliases": [
+      "Der Ursprung des Kunstwerks",
+      "艺术作品的本源"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "The Work of Art in the Age of Its Technological Reproducibility",
     "type": "fact",
     "path": "wiki/facts/germany/The Work of Art in the Age of Its Technological Reproducibility.md",
@@ -50558,6 +50585,16 @@
       "中等教育系统转型与学术职业发展追踪",
       "Transformation des Sekundarschulsystems und akademische Karrieren",
       "Transformation of the Secondary School System and Academic Careers"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Truth and Method",
+    "type": "fact",
+    "path": "wiki/facts/germany/Truth and Method.md",
+    "aliases": [
+      "Wahrheit und Methode",
+      "真理与方法"
     ],
     "subtype": "event"
   },
