@@ -9,7 +9,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 32
+fact_related_count: 36
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[Theory of Knowledge]]"
   - "[[Value Neutrality]]"
+  - "[[Side Effects]]"
   - "[[Knowledge Mediation]]"
 related_theories:
   - "[[Critical Race Theory]]"
@@ -46,7 +47,8 @@ related_methods:
   - "[[Qualitative Research]]"
   - "[[Journal Impact Factor]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Yong Zhao]]"
 related_facts:
   - "[[National Education Association]]"
   - "[[Institute of Education Sciences]]"
@@ -59,9 +61,11 @@ related_facts:
   - "[[National Science Foundation]]"
   - "[[Elementary and Secondary Education Act of 1965]]"
   - "[[Higher Education Act of 1965]]"
+  - "[[AERA Code of Ethics]]"
 related_arguments:
   - "[[Argument_Serpell_2020_EducPsychol]]"
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch08]]"
 confidence: high
 status: completed
 created: 2026-09-17
@@ -127,7 +131,7 @@ updated: 2026-12-24
 > [!critique] 争论与反思
 > - **学术建制化带来的[[Paradigm\|范式]]排他性争议** 历史上部分激进派学者与新兴流派曾批评 AERA 长期由传统量化测量和主流白人精英主导，在包容边缘群体[[Theory of Knowledge\|知识论]]、本土研究方法及[[Critical Race Theory|批判性种族理论]]（CRT）方面存在反应迟滞与建制化惰性。
 > - **[[Value Neutrality\|价值中立]]与政策倡导之间的张力** 当学会在重大政治争议议题（如高校平权招生、少数族裔历史教学规范）上发表政策声明或法庭简报时，常面临保守派立法者关于其“背离学术客观性、陷入意识形态党派偏向”的尖锐诘问，反映了专业学术社团在极化政治环境中维系学术信誉的制度困境。
-- **伦理守则被动避害取向的反思** 2011 年 AERA 伦理守则虽包含“避免伤害”条款，要求出现意外负面后果时尽量减少伤害，但偏向事后补救；赵勇建议修订为主动预期与调查负面后果，并呼吁 AERA 及学术期刊要求研究同步报告主效应与[[Side Effects|副作用]]（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, pp. 177–178]]）。
+- **伦理守则被动避害取向的反思** 2011 年 [[AERA Code of Ethics|AERA 伦理守则]]虽包含“避免伤害”条款，要求出现意外负面后果时尽量减少伤害，但偏向事后补救；[[Yong Zhao|赵勇]]建议修订为主动预期与调查负面后果，并呼吁 AERA 及学术期刊要求研究同步报告主效应与[[Side Effects|副作用]]（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, pp. 177–178]]）。
 
 ---
 

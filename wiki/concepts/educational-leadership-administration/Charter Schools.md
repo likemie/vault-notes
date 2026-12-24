@@ -5,10 +5,10 @@ aliases:
 summary: "由公共财政资助、私营非营利或营利机构依据专门契约自主运营的公办民营学校形态；以解除常规学区行政规制换取严格的学业绩效问责，但在多国实践中引发了关于公共责任流失、筛选偏误以及实际学业增值近乎为零的激烈争论。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 34
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 42
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/educational-leadership-administration
   - theme/school-choice
@@ -29,9 +29,13 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Counterfactual]]"
   - "[[Visible Learning]]"
+  - "[[Document]]"
   - "[[Discourse]]"
   - "[[Neoliberalism]]"
   - "[[School Choice]]"
+  - "[[Educational Privatisation]]"
+  - "[[Achievement Gap]]"
+  - "[[Child-Centered Curriculum]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
@@ -42,6 +46,7 @@ related_instruments: []
 related_persons:
   - "[[Ivan Snook]]"
   - "[[John Hattie]]"
+  - "[[Yong Zhao]]"
 related_facts:
   - "[[Independent Schools Initiative]]"
   - "[[Bill & Melinda Gates Foundation]]"
@@ -49,17 +54,20 @@ related_facts:
   - "[[PISA]]"
   - "[[Adequate Yearly Progress]]"
   - "[[No Child Left Behind Act 2001]]"
+  - "[[Thomas B. Fordham Institute]]"
 related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
   - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_Rowe_2023_ECNUROE]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Snook_2009_NZJES]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch08]]"
   - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 > [!def] Charter Schools
@@ -135,7 +143,7 @@ updated: 2026-12-23
 ---
 
 > [!contrast-table] 所有命题归纳
-> | 命题类型 | 核心论点 | 机制与制度条件 | 代表学者与文献 |
+> | 命题类型 | 核心论点 | 机制与制度条件 | 代表学者与[[Document\|文献]] |
 > |---|---|---|---|
 > | **私有化与外包命题** | 特许办学以解除规制为名推进商业外包，存在经营失败转嫁公立体系的风险 | 契约化生均拨款、私营管理组织介入、破产解约与兜底脱节 | [[Argument_ONeill_2016_Report\|O'Neill et al. (2016)]] |
 > | **问责与慈善动员命题** | 测验问责制裁压力与基金会战略投资协同构建特许扩张的政策网络 | [[Adequate Yearly Progress\|AYP]] 达标惩罚重组、PISA 危机[[Discourse\|话语]]借调、催化慈善资金支持 | [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]]; [[Argument_Verger_2019_Discourse\|Verger et al. (2019)]]; [[Argument_Xie_Li_Huang_2021_GEO\|谢爱磊等 (2021)]] |
@@ -158,14 +166,14 @@ updated: 2026-12-23
 > > 争论特许学校是激发基层教学活力与破除官僚僵化的利器，还是资本借机瓜分公共教育预算与弱化教师工会的特洛伊木马。
 > >
 > > - **[[Neoliberalism|新自由主义]]与亲市场倡导者** 强调合同制竞争能迫使传统公立学校提升效率，为困于薄弱学区的低收入家庭提供急需的替代选择。
-> > - **批判教育社会学与公共行政学者** 指责特许学校将公共资金输入私营服务商，在招工上规避工会协议，且当经营出现亏损时可宣告破产将包袱推回公共财政。[[Yong Zhao|赵勇（Yong Zhao）]]进一步指出，NCLB 将未达 AYP 强制关校与择校条款捆绑，助推了特许学校扩张与公立教育私有化，使具备择校能力的群体以损害无力择校者为代价获益，却未能缩小学业差距或提升整体教育质量（Ravitch, 2013, 2015）。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 18, 25–26, 38–39)]]
+> > - **批判教育社会学与公共行政学者** 指责特许学校将公共资金输入私营服务商，在招工上规避工会协议，且当经营出现亏损时可宣告破产将包袱推回公共财政。[[Yong Zhao|赵勇]]（Yong Zhao）进一步指出，NCLB 将未达 AYP 强制关校与[[School Choice|择校]]条款捆绑，助推了特许学校扩张与公立[[Educational Privatisation|教育私有化]]，使具备择校能力的群体以损害无力择校者为代价获益，却未能缩小[[Achievement Gap|学业差距]]或提升整体教育质量（Ravitch, 2013, 2015）。[[Argument_Zhao_2018_TeachersCollegePress_Ch01|(Zhao, 2018, pp. 18, 25–26, 38–39)]]
 >
 > > [!axis] 弱势群体学业补偿 vs 隐性生源筛选与阶层隔离
 > > 争论特许学校缩小了少数族裔学业差距，还是通过隐性排斥机制加剧了不同阶层与种族学生间的空间隔离。
 > >
 > > - **严管型特许支持者** 援引部分都市特许学校数据，主张严格行为规范、延长课时与密集补习能显著改善贫困学生考分。
 > > - **反思学者** 揭示特许学校常通过劝退学习困难学生、提高家长参与门槛和严厉的停学惩罚，实现隐性生源筛选并加剧教育不平等。
-> - **审批标尺对课程多样性的排斥** 保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]（Nicotera & Stuit, 2017）的特许学校审批指南将儿童中心课程与领头人不明、“高风险、低剂量”并列为预测新校失败的三大风险因素，提示审批者警惕蒙台梭利、华德福、派地亚及体验式学习方案；该报告同时承认这类学校在家长眼中未必失败，却未追问家长究竟看重测验分数之外的哪些目标。[[Argument_Zhao_2018_TeachersCollegePress_Ch08|(Zhao, 2018, Ch. 8, pp. 162–164)]]
+> - **审批标尺对课程多样性的排斥** 保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]（Nicotera & Stuit, 2017）的特许学校审批指南将[[Child-Centered Curriculum|儿童中心课程]]与领头人不明、“高风险、低剂量”并列为预测新校失败的三大风险因素，提示审批者警惕蒙台梭利、华德福、派地亚及体验式学习方案；该报告同时承认这类学校在家长眼中未必失败，却未追问家长究竟看重测验分数之外的哪些目标。[[Argument_Zhao_2018_TeachersCollegePress_Ch08|(Zhao, 2018, Ch. 8, pp. 162–164)]]
 
 ---
 

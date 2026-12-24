@@ -7,10 +7,10 @@ aliases:
 summary: "在命题设计、施测条件、评分规程与结果解释上保持高度一致的学业成就测量工具，为跨组比较提供表面效度与信度保障，并需依托常模参照与测验等值实现跨群体可比"
 type: concept
 domain: "competency-and-assessment"
-related_count: 15
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 25
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - educational-assessment
   - measurement
@@ -21,9 +21,15 @@ related_concepts:
   - "[[Face Validity]]"
   - "[[Reliability]]"
   - "[[Developer-Made Measures]]"
+  - "[[Side Effects]]"
+  - "[[Creativity]]"
+  - "[[Critical Thinking]]"
+  - "[[Noncognitive Skills]]"
+  - "[[Charter Schools]]"
   - "[[Variable]]"
   - "[[Norm-Referenced Test]]"
   - "[[Test Production]]"
+  - "[[Child-Centered Curriculum]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
@@ -36,12 +42,16 @@ related_persons: []
 related_facts:
   - "[[TIMSS]]"
   - "[[Gaokao]]"
+  - "[[Thomas B. Fordham Institute]]"
+  - "[[CORE Education]]"
 related_arguments:
   - "[[Argument_Xie_2021_ECNUROE]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch08]]"
 confidence: medium
 status: active
 created: 2026-12-18
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 ---
@@ -81,7 +91,7 @@ updated: 2026-12-23
 > | **测量规范与质量分化命题** | 标准化测验抑制自编测验偏高估计，地方统考因缺常模与等值而精度受限 | 教育干预评估与[[Meta-analysis\|元分析]]测验编码 | [[Argument_Xie_2021_ECNUROE\|Xie (2021)]] |
 
 > [!warning|limits] 适用局限
-> - **狭隘评价标尺遮蔽非认知副作用** 当政策制定、教育研究与学校考核几乎完全以少数科目的标准化测验分数作为唯一衡量尺子时，个人品质、学习兴趣、[[Creativity|创造力]]、[[Critical Thinking|批判性思维]]、自我调节、动机、心理福祉与投入度等[[Noncognitive Skills|非认知结果]]便容易被排除在视野之外（Duckworth & Yeager, 2015; Partnership for 21st Century Skills, 2007; Wagner, 2008, 2012; Zhao, 2016a）；过度聚焦提分会使干预措施对学生品格与学习热情造成的[[Side Effects|副作用]]长期隐身。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 157–158)]]
+> - **狭隘评价标尺遮蔽非认知[[Side Effects|副作用]]** 当政策制定、教育研究与学校考核几乎完全以少数科目的标准化测验分数作为唯一衡量尺子时，个人品质、学习兴趣、[[Creativity|创造力]]、[[Critical Thinking|批判性思维]]、自我调节、动机、心理福祉与投入度等[[Noncognitive Skills|非认知结果]]便容易被排除在视野之外（Duckworth & Yeager, 2015; Partnership for 21st Century Skills, 2007; Wagner, 2008, 2012; Zhao, 2016a）；过度聚焦提分会使干预措施对学生品格与学习热情造成的[[Side Effects|副作用]]长期隐身。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Zhao, 2018, Ch. 7, pp. 157–158)]]
 > - **错位标尺误判非应试导向学校** [[Thomas B. Fordham Institute|福特汉姆研究所]]（Nicotera & Stuit, 2017）在指导[[Charter Schools|特许学校]]审批时，承认儿童中心教学法本就无意帮学生在常规州测验上拿高分，却仍用这批测验分数判定其低效并列为失败风险，同时忽略了家长或许出于规避应试副作用而偏爱这类学校。[[Argument_Zhao_2018_TeachersCollegePress_Ch08|(Zhao, 2018, Ch. 8, pp. 162–165)]]
 
 ---
@@ -105,11 +115,11 @@ updated: 2026-12-23
 > | [[Norm-Referenced Test]] | 概念 | 严格标准化测验依托常模参照定位个体在群体分布中的相对位置。 |
 > | [[Face Validity]] | 概念 | 标准化测验通过统一命题与施测规程所保障的基础效度维度。 |
 > | [[Side Effects]] | 概念 | 过度依赖少数科目标准化测验分数作为唯一标尺，会遮蔽教育干预引发的负面副作用。 |
-> | [[Noncognitive Skills]] | 概念 | 单一标准化测验分数难以覆盖的核心教育结果维度，包括创造力、批判性思维、动机与心理福祉等。 |
+> | [[Noncognitive Skills]] | 概念 | 单一标准化测验分数难以覆盖的[[CORE Education\|核心教育]]结果维度，包括创造力、批判性思维、动机与心理福祉等。 |
 > | [[Gaokao]] | 事实 | 中国深化高利害考试改革以推动高质量标准化[[Test Production\|测验研发]]的制度契机。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 对比中美数学教育技术干预中的测验类型构成，指出中国虽广泛采用市/区/校级统考（31/36），但普遍缺乏常模参照与测验等值。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 将狭隘依赖少数科目标准化测验分数界定为副作用盲区之一，并以福特汉姆特许学校报告说明其对儿童中心课程的错位诊断（pp. 157–158, 162–165）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao (2018, Ch. 7)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 将狭隘依赖少数科目标准化测验分数界定为副作用盲区之一，并以福特汉姆特许学校报告说明其对[[Child-Centered Curriculum|儿童中心课程]]的错位诊断（pp. 157–158, 162–165）。

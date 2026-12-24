@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 18
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 25
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: 1712
 died: 1778
 lifespan: "1712–1778"
@@ -29,24 +29,31 @@ tags:
   - theme/natural-education
   - theme/child-development
 related_concepts:
+  - "[[Child-Centered Curriculum]]"
   - "[[National Character]]"
   - "[[Discourse]]"
+  - "[[Natural Education]]"
+  - "[[Alienation]]"
   - "[[Western Learner]]"
   - "[[Ideal Learner]]"
-  - "[[Climatic Determinism]]"
-  - "[[Experiential Learning]]"
-  - "[[Critical Thinking Disposition]]"
   - "[[Progressive Education]]"
+  - "[[Phronesis]]"
+  - "[[Climatic Determinism]]"
+  - "[[Enlightenment]]"
+  - "[[Experiential Learning]]"
+  - "[[Analytical Stance]]"
+  - "[[Critical Thinking Disposition]]"
 related_theories:
+  - "[[Piaget's Theory of Cognitive Development]]"
   - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Socrates]]"
   - "[[Francis Bacon]]"
-  - "[[Immanuel Kant]]"
   - "[[John Dewey]]"
   - "[[Jean Piaget]]"
+  - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
@@ -56,17 +63,17 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-22
-updated: 2026-12-07
+updated: 2026-12-24
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 法语哲学家、教育思想家与政治理论家（1712–1778），出生于日内瓦共和国，启蒙时代激进异见学者与浪漫主义先驱。
-> - **核心角色** 现代儿童中心教育哲学与人民主权学说的核心开创者；在西方学习传统中确立了批判怀疑与内在好奇享受的双重特质，其关于气候与[[National Character|国民性格]]的学说亦在近代跨大西洋殖民[[Discourse|话语]]中受到广泛讨论。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 33–36)]]；[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, pp. 60–63)]]
-> - **代表贡献** 著有《论人类不平等的起源》《社会契约论》《爱弥儿》与《忏悔录》，提出自然状态、消极教育、公意学说与儿童内在成长节律。
+> - **核心角色** 现代[[Child-Centered Curriculum|儿童中心教育]]哲学与人民主权学说的核心开创者；在西方学习传统中确立了批判怀疑与内在好奇享受的双重特质，其关于气候与[[National Character|国民性格]]的学说亦在近代跨大西洋殖民[[Discourse|话语]]中受到广泛讨论。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 33–36)]]；[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, pp. 60–63)]]
+> - **代表贡献** 著有《论人类不平等的起源》《社会契约论》《爱弥儿》与《忏悔录》，提出自然状态、[[Natural Education|消极教育]]、公意学说与儿童内在成长节律。
 
-> [!citation-card] 李锦论卢梭对文明异化的批判与西方学习传统的双重开创
+> [!citation-card] 李锦论卢梭对文明[[Alienation|异化]]的批判与西方学习传统的双重开创
 > 卢梭继承了[[Socrates|苏格拉底]]与[[Francis Bacon|培根]]的批判怀疑精神，以激进方式批判当时的教育、政治和宗教体制。他对儿童天然倾向的强调，使他成为[[Western Learner|西方学习者]]天然好奇心、兴趣和内在享受特质的关键理论开创者。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 33–36)]]
 >
 > *Rousseau inherited the critical spirit of Socrates and Bacon, but attacked the educational, political, and religious establishments of his day in a far more radical manner... His emphasis on children's natural inclinations laid the foundation for the Western learner's natural curiosity and enjoyment of learning.*
@@ -124,15 +131,15 @@ updated: 2026-12-07
 ---
 
 > [!influence-path] 影响路径
-> - **教育哲学与现代学校变革** 消极教育与儿童中心思想直接启发了斐斯泰洛齐、福禄贝尔、杜威的进步主义教育及皮亚杰的儿童认知发展阶段理论，构成了现代早期儿童教育与情境探究教学的理论母源。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 34–36)]]
-> - **政治与民主理论演进** 《社会契约论》中的人民主权学说直接成为法国大革命雅各宾宪政的意识形态旗帜，并深刻启发了康德的实践理性意志自律伦理学。
+> - **教育哲学与现代学校变革** 消极教育与儿童中心思想直接启发了斐斯泰洛齐、福禄贝尔、[[John Dewey|杜威]]的[[Progressive Education|进步主义教育]]及[[Jean Piaget|皮亚杰]]的儿童[[Piaget's Theory of Cognitive Development|认知发展阶段理论]]，构成了现代早期儿童教育与情境探究教学的理论母源。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 34–36)]]
+> - **政治与民主理论演进** 《社会契约论》中的人民主权学说直接成为法国大革命雅各宾宪政的意识形态旗帜，并深刻启发了[[Immanuel Kant|康德]]的[[Phronesis|实践理性]]意志自律伦理学。
 > - **西方学习传统定位** 与苏格拉底—培根的怀疑精神并立，为西方学习者以天然好奇心、兴趣驱动和探索为核心的特质提供了根本学理支撑。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 33–36)]]
 > - **跨大西洋殖民话语传播** 卢梭关于自然生态与地理气候形塑国民性格的讨论，在近代跨大西洋传播中被欧洲宗主国官僚庸俗化为[[Climatic Determinism|气候决定论]]，用以论证美洲殖民地土生白人智力退化并为其行政排斥提供意识形态掩护。[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, pp. 60–63)]]
-> - **殖民地反帝思想火种** 20 世纪法国殖民当局将卢梭等启蒙哲学家的学说纳入殖民地必修课程，这一官方课程最终反向成为越南等国知识青年构想国家主权独立与反抗帝国统治的理论火种。[[Argument_Anderson_2016_Verso_Ch07|(Anderson, 2016, pp. 120–121)]]
+> - **殖民地反帝思想火种** 20 世纪法国殖民当局将卢梭等[[Enlightenment|启蒙哲学]]家的学说纳入殖民地必修课程，这一官方课程最终反向成为越南等国知识青年构想国家主权独立与反抗帝国统治的理论火种。[[Argument_Anderson_2016_Verso_Ch07|(Anderson, 2016, pp. 120–121)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012, pp. 33–36)]] — 在梳理西方学习传统脉络中，将卢梭确立为西方学习者内在好奇心、兴趣驱动以及对建制权威开展激进批判倾向的关键理论开创者。
-> - [[Argument_Anderson_2016_Verso|Anderson (2016)]] — 专著《[[Imagined Community|想象的共同体]]》揭示卢梭气候学说在美洲被庸俗化为排斥土生白人的论据（[[Argument_Anderson_2016_Verso_Ch04|Ch04]]），并剖析法属印支课堂教学卢梭如何反噬殖民统治（[[Argument_Anderson_2016_Verso_Ch07|Ch07]]）。
+> - [[Argument_Anderson_2016_Verso|Anderson (2016)]] — 专著《[[Imagined Community|想象的共同体]]》揭示卢梭气候学说在美洲被庸俗化为排斥土生白人的论据（[[Argument_Anderson_2016_Verso_Ch04|Ch04]]），并剖析法属印支课堂教学卢梭如何动摇殖民统治（[[Argument_Anderson_2016_Verso_Ch07|Ch07]]）。
 
 ---
 
@@ -151,7 +158,7 @@ updated: 2026-12-07
 > > 争论人类历史发展与科学艺术繁荣究竟推动了道德完善与社会平等，还是深化了人性的伪善、阶级支配与精神异化。
 > >
 > > - **伏尔泰与主流启蒙学者** 坚信知识普及、理性发展与工业文明是驱逐蒙昧、实现人类福祉的决定力量。
-> > - **卢梭激进批判立场（1750/1755）** 论证科学与技术进步巩固了不平等秩序，异化了自然天性，呼吁回归具有内在道德自足性的本真生活。
+> > - **卢梭激进[[Analytical Stance|批判立场]]（1750/1755）** 论证科学与技术进步巩固了不平等秩序，异化了自然天性，呼吁回归具有内在道德自足性的本真生活。
 >
 > > [!axis] 公意的人民主权 vs 强迫自由的潜在威权风险
 > > 围绕《社会契约论》关于个体服从公意即服从自我的论述，探讨其究竟是民主自治的最高实现，还是为集体专制提供了理论借口。

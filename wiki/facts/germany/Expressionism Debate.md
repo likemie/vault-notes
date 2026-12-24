@@ -9,7 +9,7 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 15
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Kunstformen]]"
   - "[[Typicality]]"
   - "[[Epistemology]]"
+  - "[[Ontology]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Socialist Realism]]"
@@ -37,7 +38,8 @@ related_persons:
   - "[[Ernst Bloch]]"
   - "[[Thomas Mann]]"
   - "[[Theodor Adorno]]"
-related_facts: []
+related_facts:
+  - "[[Die Eigenart des Ästhetischen]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
   - "[[Argument_Hammermeister_2002_Cambridge]]"
@@ -50,7 +52,7 @@ updated: 2026-12-24
 ---
 
 > [!claim] 核心定性
-> 表现主义论战（*Expressionismusdebatte*）是 1930 年代发生在德国[[Karl Marx|马克思]]主义文艺理论界与流亡作家之间的一场核心[[Philosophical Aesthetics|美学]]交锋。[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）与约翰内斯·R·贝歇尔（Johannes R. Becher）站在现实主义一方，批评贝尔托·布莱希特（Bertolt Brecht）、[[Walter Benjamin|瓦尔特·本雅明]]（Walter Benjamin）与[[Ernst Bloch|恩斯特·布洛赫]]（Ernst Bloch）所辩护的表现主义及现代主义艺术形式，实质上是围绕马克思主义美学如何重定“现实主义”与“先锋派”合法性的理论争端。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 167)]]
+> 表现主义论战（*Expressionismusdebatte*）是 1930 年代发生在德国[[Karl Marx|马克思]]主义文艺理论界与流亡作家之间的一场核心[[Philosophical Aesthetics|美学]]交锋。[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）与约翰内斯·R·贝歇尔（Johannes R. Becher）站在现实主义一方，批评贝尔托·布莱希特（Bertolt Brecht）、[[Walter Benjamin|瓦尔特·本雅明]]（Walter Benjamin）与[[Ernst Bloch|恩斯特·布洛赫]]（Ernst Bloch）所辩护的表现主义及现代主义[[Kunstformen|艺术形式]]，实质上是围绕马克思主义美学如何重定“现实主义”与“先锋派”合法性的理论争端。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 167)]]
 
 > [!event-context] 事件背景
 > - **时间跨度** 1930 年代（卢卡奇在此语境下的代表性篇目《现实主义事关重大》[*Es geht um den Realismus*] 写于 1930 年代中期）。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160, 167, 237 n.26)]]
@@ -87,7 +89,7 @@ updated: 2026-12-24
 > > 凯·哈默迈斯特（Kai Hammermeister）指出，卢卡奇在论战中将现代主义（modernism）、颓废派（decadence）与先锋派（avant-garde）混为一谈，用以统称自然主义、象征主义与表现主义。从文学史谱系看，现代主义才是上位总括范畴，卢卡奇本人推崇为“真正先锋派”的托马斯·曼与高尔基同样属于现代主义阵营。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 167)]]
 >
 > > [!axis] 对现代主义作家的狭隘贬斥与形式论争议
-> > [[Theodor Adorno|阿多诺]]在《强制的和解》（1977）中论证，卢卡奇将普鲁斯特、卡夫卡、贝克特与乔伊斯贬斥为“滞留于直接表象、无力触及历史客观力量”，体现了对现代主义文学狭隘、误导且经常自相矛盾的理解。不过，哈默迈斯特指出，阿多诺笼统指责卢卡奇忽视文学技巧有失偏颇，因为卢卡奇在《审美特性》中从节奏、几何、比例与装饰等层面建立了一套强调客观引导欣赏的形式[[Ontology|本体论]]。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 167–168)]]
+> > [[Theodor Adorno|阿多诺]]在《强制的和解》（1977）中论证，卢卡奇将普鲁斯特、卡夫卡、贝克特与乔伊斯贬斥为“滞留于直接表象、无力触及历史客观力量”，体现了对现代主义文学狭隘、误导且经常自相矛盾的理解。不过，哈默迈斯特指出，阿多诺笼统指责卢卡奇忽视文学技巧有失偏颇，因为卢卡奇在[[Die Eigenart des Ästhetischen|《审美特性》]]中从节奏、几何、比例与装饰等层面建立了一套强调客观引导欣赏的形式[[Ontology|本体论]]。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 167–168)]]
 
 ---
 

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 20
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -28,7 +28,9 @@ related_concepts:
   - "[[Animal Symbolicum]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Scientism]]"
+  - "[[Kunstformen]]"
   - "[[Catharsis]]"
+  - "[[Epoché]]"
   - "[[Mimesis]]"
   - "[[Creativity]]"
 related_theories:
@@ -38,6 +40,7 @@ related_instruments: []
 related_persons:
   - "[[Immanuel Kant]]"
   - "[[Friedrich Nietzsche]]"
+  - "[[Mark Bray]]"
   - "[[Martin Heidegger]]"
   - "[[Plato]]"
   - "[[Aristotle]]"
@@ -46,6 +49,7 @@ related_persons:
   - "[[Georg Lukács]]"
 related_facts:
   - "[[University of Berlin]]"
+  - "[[An Essay on Man]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
@@ -70,11 +74,11 @@ updated: 2026-12-24
 ---
 
 > [!timeline] 生平与职涯
-> - **1874** 出生于西里西亚布雷斯劳一个富裕家庭。
+> - **1874** 出生于西里西亚[[Mark Bray|布雷]]斯劳一个富裕家庭。
 > - **1892–1899** 就读于[[University of Berlin|柏林大学]]、莱比锡大学与马堡大学，师从赫尔曼·柯亨研习康德哲学。
 > - **1919–1933** 获聘为汉堡大学哲学教授，1929 年出任校长；与阿比·瓦尔堡合作，发表《符号形式哲学》（1923–1929）。
 > - **1929** 在达沃斯辩论中与[[Martin Heidegger|海德格尔]]就康德哲学的实质展开历史性交锋。
-> - **1933–1945** 因纳粹迫害流亡牛津、瑞典哥德堡大学及美国耶鲁大学与哥伦比亚大学；流亡期间出版《人论》（1944）。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 154, 235 n.7)]]
+> - **1933–1945** 因纳粹迫害流亡牛津、瑞典哥德堡大学及美国耶鲁大学与哥伦比亚大学；流亡期间出版[[An Essay on Man|《人论》]]（1944）。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 154, 235 n.7)]]
 > - **1945** 逝世于纽约。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 153)]]
 
 ---
@@ -94,7 +98,7 @@ updated: 2026-12-24
 > >
 > > *The aesthetic experience – the experience of contemplation – is a different state of mind. . . . Science gives us order in thoughts; morality gives us order in actions; art gives us order in the apprehension of appearances.*
 
-> [!person-thesis] 主张二｜艺术形式对情感内容实施转化，在扩展道德自由的同时容纳丑的表现
+> [!person-thesis] 主张二｜[[Kunstformen|艺术形式]]对情感内容实施转化，在扩展道德自由的同时容纳丑的表现
 > 反驳[[Plato|柏拉图]]对艺术煽动激情的指控，卡西尔坚持[[Aristotle|亚里士多德]][[Catharsis|卡塔西斯]]传统，认为艺术形式凌驾于内容之上，使情感经历变质转化并卸下物质层面的沉重负荷，带来心境平和（*euthymia*）与内在自由。卡西尔允许暴力、令人生厌乃至色情等丑的要素进入艺术，前提是形式本身仍保持和谐统一。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 156–157)]]
 >
 > > [!thesis-quote] 《人论》（1944）
@@ -122,7 +126,7 @@ updated: 2026-12-24
 
 > [!critique] 形式转化机制与非历史局限
 > - **宗教隐喻的局限** 在解释艺术转化机制时借用天主教圣餐变质转化等神学词汇，未能具体剖析自主艺术形式如何与人类其他符号实践建立机制性关联。
-> - **非历史性与纯形式真理悬置** 将美界定为欣赏者心灵中的构形活动，导致其美学缺乏社会因素与历史变迁维度；未充分说明纯粹形式的真理如何关联经验事物的真理。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 157–158)]]
+> - **非历史性与纯形式真理[[Epoché|悬置]]** 将美界定为欣赏者心灵中的构形活动，导致其美学缺乏社会因素与历史变迁维度；未充分说明纯粹形式的真理如何关联经验事物的真理。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 157–158)]]
 
 ---
 

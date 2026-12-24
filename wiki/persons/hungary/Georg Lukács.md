@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: hungary
 person_region: "hungary"
-person_related_count: 43
+person_related_count: 46
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -50,6 +50,8 @@ related_instruments: []
 related_persons:
   - "[[Karl Marx]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Georg Simmel]]"
+  - "[[Marcel Mauss]]"
   - "[[Friedrich Schiller]]"
   - "[[Johann Wolfgang von Goethe]]"
   - "[[Immanuel Kant]]"
@@ -63,6 +65,7 @@ related_persons:
   - "[[Aristotle]]"
 related_facts:
   - "[[University of Berlin]]"
+  - "[[Die Eigenart des Ästhetischen]]"
   - "[[Expressionism Debate]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
@@ -94,12 +97,12 @@ updated: 2026-12-24
 
 > [!timeline] 生平与职涯
 > - **1885** 出生于布达佩斯一个富裕家庭。
-> - **1908–1914** 就读于[[University of Berlin|柏林大学]]与海德堡大学，师从齐美尔与韦伯研习社会学与哲学，出版早期美学论著《心灵与形式》（1911）。
+> - **1908–1914** 就读于[[University of Berlin|柏林大学]]与海德堡大学，师从[[Georg Simmel|齐美尔]]与韦伯研习社会学与哲学，出版早期美学论著《心灵与形式》（1911）。
 > - **1916–1920** 写就《小说理论》，完成黑格尔主义转向；1918 年加入匈牙利共产党并出任苏维埃政权教育人民委员。
 > - **1923** 出版《历史与[[Class Consciousness|阶级意识]]》，确立西方马克思主义哲学路径。
-> - **1930–1945** 流亡苏联并在莫斯科马克思恩格斯研究院工作，投身现实主义文艺论辩；1935 年撰写《论[[Friedrich Schiller|席勒]]的美学》，批判唯心主义先验范畴。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 222 n.5)]]
+> - **1930–1945** 流亡苏联并在[[Marcel Mauss|莫斯]]科马克思恩格斯研究院工作，投身现实主义文艺论辩；1935 年撰写《论[[Friedrich Schiller|席勒]]的美学》，批判唯心主义先验范畴。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 222 n.5)]]
 > - **1945–1956** 返回匈牙利布达佩斯大学执教，出版《[[Johann Wolfgang von Goethe|歌德]]及其时代》（1947）与《理性的毁灭》（1954）。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 224 n.23)]]
-> - **1963** 出版晚期两卷本体系美学巨著《审美特性》。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 160)]]
+> - **1963** 出版晚期两卷本体系美学巨著[[Die Eigenart des Ästhetischen|《审美特性》]]。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 160)]]
 > - **1971** 逝世于布达佩斯。
 
 ---
@@ -145,7 +148,7 @@ updated: 2026-12-24
 > - **现实主义文艺理论路径** 系统阐发的现实主义摹仿范畴与反颓废理论，成为 20 世纪马克思主义美学最具影响力的经典体系之一。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4]]、[[Argument_Hammermeister_2002_Cambridge_Ch05|5 章]]析浪漫反讽与黑格尔摹仿分歧；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析反击尼采审美化；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]专章剖析《审美特性》体系与理论特权悖论。
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch04|第 4]]、[[Argument_Hammermeister_2002_Cambridge_Ch05|5 章]]析浪漫反讽与黑格尔摹仿分歧；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析反击[[Friedrich Nietzsche|尼采]]审美化；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]专章剖析《审美特性》体系与理论特权悖论。
 
 ---
 

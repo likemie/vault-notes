@@ -7,7 +7,7 @@ aliases:
 summary: "阿多诺援引司汤达命题重构的美学与批判理论核心概念，指自律艺术通过自身形式对现存不义社会秩序的坚决否定，既拒绝开出廉价的实证乌托邦药方，又在非同一性形式与苦难记忆中守护着人类摆脱压迫、实现和解的超越性幸福期许。"
 type: concept
 domain: "educational-philosophy"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -48,12 +48,13 @@ related_persons:
   - "[[Walter Benjamin]]"
 related_facts:
   - "[[Aesthetic Theory]]"
+  - "[[The Aesthetic Dimension]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-12-24
 ---
 
 ---
@@ -134,7 +135,7 @@ updated: 2026-11-19
 > - **19 世纪初 — 浪漫主义发端** 法国作家司汤达提出“美是对幸福的承诺”，将审美体验从静观认知引向对未来完满生命的渴望。
 > - **1930 年代 — 唯物主义与救赎论对接** 本雅明与阿多诺在关于现代性经验与[[Aura|灵光]]消逝的论战中，重构了艺术对历史创伤与被压迫者救赎的承诺。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 197–200)]]
 > - **1970 — 否定美学体系确立** 阿多诺在《美学理论》中将幸福承诺确立为现代自律艺术的灵魂，强调唯有否定现实才能守住幸福。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 201–202, 211)]]
-> - **当代政治哲学延伸** [[Herbert Marcuse|马尔库塞]]在《审美之维》、门克在《艺术的主权》中继续发展该范畴，用以抗击[[Neoliberalism|新自由主义]]对批判想象力的全面收编。
+> - **当代政治哲学延伸** [[Herbert Marcuse|马尔库塞]]在[[The Aesthetic Dimension|《审美之维》]]、门克在《艺术的主权》中继续发展该范畴，用以抗击[[Neoliberalism|新自由主义]]对批判想象力的全面收编。
 
 ---
 

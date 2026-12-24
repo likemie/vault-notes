@@ -11,7 +11,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 7
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -24,7 +24,9 @@ tags:
   - period/republican-china
 related_concepts:
   - "[[Democratic Education]]"
+  - "[[Child-Centered Curriculum]]"
   - "[[Pragmatism in China]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods: []
 related_persons:
@@ -38,7 +40,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-26
-updated: 2026-10-26
+updated: 2026-12-24
 ---
 
 > [!info] 背景
@@ -78,7 +80,7 @@ updated: 2026-10-26
 
 > [!warning] 淡化与偏离的部分
 > - "[[Democratic Education\|民主教育]]"标准仅保留"精神"（spirit），中文用词"平民"（pingmin）语义模糊——既可作"民主"解，亦可理解为"普及教育"([[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, p.618]])。
-> - "个性发展"标准忽视 1921 年已在讨论中的自由选择（free choice）维度，可为社会导向教育（而非儿童中心教育）服务。
+> - "个性发展"标准忽视 1921 年已在讨论中的自由选择（free choice）维度，可为社会导向教育（而非[[Child-Centered Curriculum|儿童中心教育]]）服务。
 > - 教育部指示"兼顾旧制以便实施"，改革者却将新旧对立而非纳入渐进改良框架——这与杜威的[[Pragmatism in China\|实验主义]]路径相悖。
 
 > [!success] 效果与评价
@@ -88,5 +90,5 @@ updated: 2026-10-26
 > [!warning|notitle]
 > - 新学制缺乏财政支持和法律细化，遭北洋政府冷遇([[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, p.619]])。
 > - 激进地取消农业科目，与中国仍属农业国的国情脱节([[Argument_Zhou_2024_CE\|Zhou & Westberg, 2024, p.618]])。
-> - [[Tao Xingzhi\|陶行知]]亦批评其激进性，呼吁"以科学的方法和态度温和改革学制"（Tao 1922, pp.129–130，引自 Zhou & Westberg, 2024, p.619）。
+> - [[Tao Xingzhi\|陶行知]]亦批评其激进性，呼吁"以科学的方法和[[Student Attitude|态度]]温和改革学制"（Tao 1922, pp.129–130，引自 Zhou & Westberg, 2024, p.619）。
 

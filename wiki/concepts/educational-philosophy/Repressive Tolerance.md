@@ -8,16 +8,21 @@ aliases:
 summary: "赫伯特·马尔库塞提出的晚期资本主义社会诊断概念，指消除传统权威父权后通过毫无分别的虚假纵容吸纳一切异议，从而使艺术的否定力量成为政治解放的最后堡垒。"
 type: concept
 domain: "educational-philosophy"
-related_count: 5
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/critical-theory
 related_concepts:
+  - "[[Social Regime]]"
+  - "[[Liberalization]]"
   - "[[Artistic Desublimation]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Aesthetic Negativity]]"
+  - "[[Value Neutrality]]"
 related_theories:
   - "[[Marcuse's Aesthetics]]"
 related_methods: []
@@ -37,12 +42,12 @@ updated: 2026-12-24
 ---
 
 > [!def] Repressive Tolerance
-> **压抑性容忍（Repressive Tolerance）** 是[[Herbert Marcuse|赫伯特·马尔库塞]]（Herbert Marcuse）用来诊断发达资本主义社会运行机制的概念。在这种社会体制下，传统的权威父亲形象被驱逐，取而代之的是一种虚假纵容秩序：一切皆被允许，却一切无关紧要，反抗能量在表面自由中被无缝消解。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 170–171)]]
+> **压抑性容忍（Repressive Tolerance）** 是[[Herbert Marcuse|赫伯特·马尔库塞]]（Herbert Marcuse）用来诊断发达资本主义社会运行机制的概念。在这种[[Social Regime|社会体制]]下，传统的权威父亲形象被驱逐，取而代之的是一种虚假纵容秩序：一切皆被允许，却一切无关紧要，反抗能量在表面自由中被无缝消解。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 170–171)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 通过表面上的全面放任与毫无禁忌，剥夺批判性表达改变现实的实际效力。
-> - **用途** 解释为何在高度自由化的消费与文化体制中，激进政治或[[Artistic Desublimation|反艺术]]行动往往迅速被收编，进而为自律艺术的否定价值提供辩护。
-> - **边界** 在马尔库塞的美学演化中，对压抑性容忍的诊断先后引出了“反艺术去升华”与“重返古典伟大艺术”两种截然相反的实践策略。
+> - **用途** 解释为何在高度[[Liberalization|自由化]]的消费与文化体制中，激进政治或[[Artistic Desublimation|反艺术]]行动往往迅速被收编，进而为自律艺术的否定价值提供辩护。
+> - **边界** 在马尔库塞的[[Philosophical Aesthetics|美学]]演化中，对压抑性容忍的诊断先后引出了“反艺术去升华”与“重返古典伟大艺术”两种截然相反的实践策略。
 
 > [!boundary]- 概念边界
 > - 不等于 实质性的政治自由与宽容 — 压抑性容忍在表面上取消禁忌、放任各类发声，实质上借此稀释异议的现实分量，使其无法触动既成统治秩序。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 171)]]
@@ -55,11 +60,11 @@ updated: 2026-12-24
 
 ---
 
-> [!concept-proposition] 命题一｜虚假纵容的体制迫使审美否定性退守于自律艺术作品的形式边界之内
+> [!concept-proposition] 命题一｜虚假纵容的体制迫使[[Aesthetic Negativity|审美否定性]]退守于自律艺术作品的形式边界之内
 > **距离产生否定力量** 当社会允许一切越界表达却将其稀释为无害消遣时，直接融入生活的反艺术失去了批判张力，唯有保持形式自律的伟大艺术能留存颠覆知觉与理解的否定力量。
 
 > [!claim] Marcuse, H.
-> **为“颓废”艺术正名** 与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）将波德莱尔《恶之花》等作品看作没落阶级最后艺术表达的立场相反，马尔库塞视这类作品为蓄积力比多能量的宝库，赞美其对恶的礼赞是价值中立的审美成就，认为它们在压抑性容忍体制下释放出了足以对抗当下现实的反叛能量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 171)]]
+> **为“颓废”艺术正名** 与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）将波德莱尔《恶之花》等作品看作没落阶级最后艺术表达的立场相反，马尔库塞视这类作品为蓄积力比多能量的宝库，赞美其对恶的礼赞是[[Value Neutrality|价值中立]]的审美成就，认为它们在压抑性容忍体制下释放出了足以对抗当下现实的反叛能量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 171)]]
 
 ---
 

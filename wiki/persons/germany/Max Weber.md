@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 39
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 41
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1864"
 died: "1920"
 lifespan: "1864–1920"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Aestheticism]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Student Attitude]]"
+  - "[[Organizational Legitimacy]]"
 related_theories:
   - "[[Culture as Toolkit]]"
   - "[[Tullock's Bureaucracy Theory]]"
@@ -51,6 +52,7 @@ related_persons:
   - "[[Karl Marx]]"
   - "[[Émile Durkheim]]"
   - "[[Jerome E. Schnee]]"
+  - "[[Georg Simmel]]"
   - "[[Georg Lukács]]"
   - "[[Pierre Bourdieu]]"
   - "[[Ann Swidler]]"
@@ -70,7 +72,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-08
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -100,7 +102,7 @@ updated: 2026-12-21
 >   - **1903** 辞去海德堡正式教职，以荣誉教授身份退居私人学者，依靠家族资产开展独立研究（Lepsius, 2016）。
 > - **1904–1914 学术复兴、跨洋考察与学会创立**
 >   - **1904** 与雅菲（Edgar Jaffé）、桑巴特（Werner Sombart）共同接手《社会科学与社会政策文库》主编，发表《社会科学和社会政策知识的“客观性”》与《新教伦理与资本主义精神》第一部分；秋季赴美考察工业社区并会见杜波依斯（W. E. B. Du Bois）（Scaff, 2013；Kaube, 2014, pp. 210–215）。
->   - **1909–1910** 与滕尼斯（Ferdinand Tönnies）、齐美尔（Georg Simmel）等共同创立德国社会学学会（DGS）；海德堡周日沙龙汇集特勒尔奇、雅斯贝尔斯、[[Georg Lukács|卢卡奇]]与布洛赫等学者（Müller & Sigmund, 2014, p. 4；Kaesler, 2014, p. 677）。
+>   - **1909–1910** 与滕尼斯（Ferdinand Tönnies）、[[Georg Simmel|齐美尔]]（Georg Simmel）等共同创立德国社会学学会（DGS）；海德堡周日沙龙汇集特勒尔奇、雅斯贝尔斯、[[Georg Lukács|卢卡奇]]与布洛赫等学者（Müller & Sigmund, 2014, p. 4；Kaesler, 2014, p. 677）。
 > - **1914–1920 战时反思、魏玛制宪与两篇天职演讲**
 >   - **1914–1918** 初期任海德堡后备军医院纪律军官；一战后期积极撰文主张议会民主化，反对盲目兼并（Bruhns, 2017）；1917 年发表《以学术为业》。
 >   - **1918–1919** 参与魏玛宪法起草咨询；加入德国民主党（DDP）；参加凡尔赛和谈代表团；1919 年发表《以政治为业》，同年接任慕尼黑大学教席（Mommsen, 1988；Kaesler, 2014, pp. 890–892）。
@@ -267,7 +269,7 @@ updated: 2026-12-21
 > | [[Unit of Analysis]] | 概念 | 明确社会学的基本分析单位为个体行动者赋予主观意义的社会行动 |
 > | [[Causality]] | 概念 | 主张社会科学因果解释与主观意义诠释的辩证统一 |
 > | [[Selective Affinity]] | 概念 | 提出宗教伦理与资本主义精神之间的选择性亲和互动关系 |
-> | [[Institutional Isomorphism]] | 理论 | 权力与法理型权威的区分为制度合法性与同构机制提供理论源泉 |
+> | [[Institutional Isomorphism]] | 理论 | 权力与法理型权威的区分为[[Organizational Legitimacy\|制度合法性]]与同构机制提供理论源泉 |
 > | [[Culture as Toolkit]] | 理论 | 韦伯价值观驱动假说作为对照传统，激发了文化作为行动策略工具箱的理论建构
 > | 《社会科学与社会政策文库》（*Archiv für Sozialwissenschaft und Sozialpolitik*） | 组织 | 学术阵地与学会机构
 > | 德国社会学学会（DGS） | 组织 | 学术阵地与学会机构

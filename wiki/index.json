@@ -4105,6 +4105,17 @@
     ]
   },
   {
+    "title": "Child-Centered Curriculum",
+    "type": "concept",
+    "path": "wiki/concepts/curriculum/Child-Centered Curriculum.md",
+    "aliases": [
+      "儿童中心课程",
+      "儿童中心教育",
+      "Child-Centered Education",
+      "Child-Centered Pedagogy"
+    ]
+  },
+  {
     "title": "Coding Education",
     "type": "concept",
     "path": "wiki/concepts/curriculum/Coding Education.md",
@@ -5702,6 +5713,17 @@
     ]
   },
   {
+    "title": "Academic Traditionalism",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Academic Traditionalism.md",
+    "aliases": [
+      "学术传统主义",
+      "课程中心教育",
+      "传统主义教育",
+      "Academic Curriculum-Driven Education"
+    ]
+  },
+  {
     "title": "Adherent Beauty",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Adherent Beauty.md",
@@ -6415,6 +6437,17 @@
     "path": "wiki/concepts/educational-philosophy/Democratic Education.md",
     "aliases": [
       "民主教育"
+    ]
+  },
+  {
+    "title": "Desanthropomorphizing",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Desanthropomorphizing.md",
+    "aliases": [
+      "非拟人化",
+      "去拟人化",
+      "Desanthropomorphisierung",
+      "Desanthropomorphization"
     ]
   },
   {
@@ -7497,6 +7530,17 @@
     ]
   },
   {
+    "title": "New Sensibility",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/New Sensibility.md",
+    "aliases": [
+      "新感性",
+      "力比多现实原则",
+      "New Libidinal Reality Principle",
+      "Libidinal Reality Principle"
+    ]
+  },
+  {
     "title": "Noble Lie",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Noble Lie.md",
@@ -8122,6 +8166,15 @@
     "aliases": [
       "修辞学反讽",
       "修辞反讽"
+    ]
+  },
+  {
+    "title": "Romantic Anticapitalism",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Romantic Anticapitalism.md",
+    "aliases": [
+      "浪漫的反资本主义",
+      "Romantischer Antikapitalismus"
     ]
   },
   {
@@ -9841,6 +9894,16 @@
       "Outcome-Centric Governance",
       "Evidenzbasierte Steuerung",
       "循证治理"
+    ]
+  },
+  {
+    "title": "Panacea Thinking",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Panacea Thinking.md",
+    "aliases": [
+      "万能药思维",
+      "万灵药思维",
+      "灵丹妙药情结"
     ]
   },
   {
@@ -38748,6 +38811,16 @@
     ]
   },
   {
+    "title": "Georg Simmel",
+    "type": "person",
+    "path": "wiki/persons/germany/Georg Simmel.md",
+    "aliases": [
+      "格奥尔格·齐美尔",
+      "齐美尔",
+      "Simmel, G."
+    ]
+  },
+  {
     "title": "Georg Wilhelm Friedrich Hegel",
     "type": "person",
     "path": "wiki/persons/germany/Georg Wilhelm Friedrich Hegel.md",
@@ -39095,6 +39168,16 @@
     "path": "wiki/persons/germany/Klaus Zierer.md",
     "aliases": [
       "克劳斯·齐勒"
+    ]
+  },
+  {
+    "title": "Konrad Fiedler",
+    "type": "person",
+    "path": "wiki/persons/germany/Konrad Fiedler.md",
+    "aliases": [
+      "康拉德·费德勒",
+      "康拉德·菲德勒",
+      "Fiedler, K."
     ]
   },
   {
@@ -43283,6 +43366,16 @@
       "德怀特·艾森豪威尔",
       "艾森豪威尔",
       "Eisenhower, D. D."
+    ]
+  },
+  {
+    "title": "E. D. Hirsch, Jr",
+    "type": "person",
+    "path": "wiki/persons/us/E. D. Hirsch, Jr.md",
+    "aliases": [
+      "E. D. 赫希",
+      "E. D. Hirsch, Jr.",
+      "E. D. Hirsch"
     ]
   },
   {
@@ -50138,6 +50231,17 @@
     "subtype": "event"
   },
   {
+    "title": "An Essay on Man",
+    "type": "fact",
+    "path": "wiki/facts/germany/An Essay on Man.md",
+    "aliases": [
+      "《人论》",
+      "卡西尔《人论》",
+      "An Essay on Man: An Introduction to a Philosophy of Human Culture"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Critique of Judgment",
     "type": "fact",
     "path": "wiki/facts/germany/Critique of Judgment.md",
@@ -50158,6 +50262,18 @@
       "Dialektik der Aufklärung",
       "启蒙的辩证法",
       "The Dialectic of Enlightenment"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Die Eigenart des Ästhetischen",
+    "type": "fact",
+    "path": "wiki/facts/germany/Die Eigenart des Ästhetischen.md",
+    "aliases": [
+      "The Quality of the Aesthetic",
+      "审美特性",
+      "《审美特性》",
+      "卢卡奇《审美特性》"
     ],
     "subtype": "event"
   },
@@ -50330,6 +50446,19 @@
       "System des transzendentalen Idealismus",
       "先验唯心论体系",
       "The System of Transcendental Idealism"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "The Aesthetic Dimension",
+    "type": "fact",
+    "path": "wiki/facts/germany/The Aesthetic Dimension.md",
+    "aliases": [
+      "审美之维",
+      "《审美之维》",
+      "马尔库塞《审美之维》",
+      "Die Permanenz der Kunst",
+      "《艺术的永恒性》"
     ],
     "subtype": "event"
   },
@@ -60792,6 +60921,17 @@
       "适度年度进展",
       "AYP",
       "学年充分进展"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "AERA Code of Ethics",
+    "type": "fact",
+    "path": "wiki/facts/us/AERA Code of Ethics.md",
+    "aliases": [
+      "美国教育研究学会伦理守则",
+      "AERA 伦理守则",
+      "Code of Ethics of the American Educational Research Association"
     ],
     "subtype": "policy"
   },

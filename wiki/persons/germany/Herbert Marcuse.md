@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 8
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 17
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1898"
 died: "1979"
 lifespan: "1898–1979"
@@ -23,18 +23,27 @@ tags:
   - theme/aesthetics
   - theme/critical-theory
 related_concepts:
+  - "[[Philosophical Aesthetics]]"
   - "[[Repressive Tolerance]]"
   - "[[Artistic Desublimation]]"
+  - "[[New Sensibility]]"
+  - "[[Social Economy]]"
+  - "[[Aesthetic Education]]"
 related_theories:
+  - "[[Critical Theory]]"
+  - "[[Schiller's Theory of Drives]]"
   - "[[Marcuse's Aesthetics]]"
+  - "[[Socialist Realism]]"
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Karl Marx]]"
   - "[[Georg Lukács]]"
   - "[[Friedrich Schiller]]"
   - "[[Sigmund Freud]]"
   - "[[Theodor Adorno]]"
-related_facts: []
+related_facts:
+  - "[[The Aesthetic Dimension]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
@@ -46,8 +55,8 @@ updated: 2026-12-24
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国批判理论学派哲学家与社会理论家，美学随笔作家。
-> - **核心角色** 在新马克思主义美学中比[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）更贴近[[Friedrich Schiller|席勒]]（Friedrich Schiller），终身致力于将[[Sigmund Freud|西格蒙德·弗洛伊德]]（Sigmund Freud）的冲动学说与古典艺术作品观融为一体。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 169–170)]]
+> - **身份位置** 德国[[Critical Theory|批判理论]]学派哲学家与社会理论家，[[Philosophical Aesthetics|美学]]随笔作家。
+> - **核心角色** 在新[[Karl Marx|马克思]]主义美学中比[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）更贴近[[Friedrich Schiller|席勒]]（Friedrich Schiller），终身致力于将[[Sigmund Freud|西格蒙德·弗洛伊德]]（Sigmund Freud）的[[Schiller's Theory of Drives|冲动学说]]与古典艺术作品观融为一体。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 169–170)]]
 > - **代表贡献** 构建[[Marcuse's Aesthetics|马尔库塞美学]]，提出[[Repressive Tolerance|压抑性容忍]]诊断与[[Artistic Desublimation|艺术去升华]]反思，论证在乌托邦社会中艺术仍因爱欲（*Eros*）无法战胜死亡本能（*Thanatos*）而永存。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 170–172)]]
 
 ---
@@ -61,10 +70,10 @@ updated: 2026-12-24
 ---
 
 > [!work-line] 主要著作
-> - **1966 — *One-Dimensional Man*（《单向度的人》）** 考察发达工业社会意识形态，将美学确立为孕育“没有恐惧之生活的图景”的新感性力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 170)]]
+> - **1966 — *One-Dimensional Man*（《单向度的人》）** 考察发达工业社会意识形态，将美学确立为孕育“没有恐惧之生活的图景”的[[New Sensibility|新感性]]力量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 170)]]
 > - **1969 — *An Essay on Liberation*（《论解放》）** 批判传统艺术在现实面前留于幻象和解，主张以无序、粗野、滑稽的[[Artistic Desublimation|艺术去升华]]参与激进政治过渡。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 170–171)]]
 > - **1972 — *Counterrevolution and Revolt*（《反革命与造反》）** 宣告激进反艺术因填平艺术与现实鸿沟而丧失否定力量，重申古典艺术作品在“美”与“灵魂”回归中的地位。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 171–172)]]
-> - **1977/1978 — *Die Permanenz der Kunst* / *The Aesthetic Dimension*（《审美之维》）** 批判正统马克思主义美学，捍卫文学艺术（包括“颓废”作品）改变人类意识与本能的超历史潜能。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 162–163, 171–172)]]
+> - **1977/1978 — *[[The Aesthetic Dimension|Die Permanenz der Kunst]]* / *The Aesthetic Dimension*（《审美之维》）** 批判[[Socialist Realism|正统马克思主义美学]]，捍卫文学艺术（包括“颓废”作品）改变人类意识与本能的超历史潜能。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 162–163, 171–172)]]
 
 ---
 
@@ -76,7 +85,7 @@ updated: 2026-12-24
 > >
 > > *In this sense, every authentic work of art would be revolutionary, i.e., subversive of perception and understanding, an indictment of the established reality, the appearance of the image of liberation.*
 
-> [!person-thesis] 主张二｜艺术不能直接改变世界或揭示社会经济结构，但能重塑人的意识与冲动且在乌托邦中永存
+> [!person-thesis] 主张二｜艺术不能直接改变世界或揭示[[Social Economy|社会经济]]结构，但能重塑人的意识与冲动且在乌托邦中永存
 > 针对[[Georg Lukács|卢卡奇]]，马尔库塞指出唯有科学分析能揭示社会的基本社会经济结构与运行动力，艺术的功能在于改变那些能够改变世界之人的意识与冲动。此外，由于社会主义也没有也不可能将爱欲（*Eros*）从死亡本能（*Thanatos*）手中解放出来，艺术永远无法与任何现实完全和解，这保证了艺术与美在人类社会中的永久存续。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 171–172)]]
 >
 > > [!thesis-quote] 《审美之维》（1978）
@@ -92,8 +101,8 @@ updated: 2026-12-24
 ---
 
 > [!person-network] 关系网络
-> - **思想先驱** [[Friedrich Schiller|席勒]] — 马尔库塞终身努力将冲动理论与古典艺术作品观结合，延续并改造了席勒的审美教育问题意识。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 169–170)]]
-> - **理论资源** [[Sigmund Freud|弗洛伊德]] — 为马尔库塞提供快乐原则、现实原则以及爱欲（*Eros*）与死亡本能（*Thanatos*）的心理学框架。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 170, 172)]]
+> - **思想先驱** [[Friedrich Schiller|席勒]] — 马尔库塞终身努力将冲动理论与古典艺术作品观结合，延续并改造了席勒的[[Aesthetic Education|审美教育]]问题意识。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 169–170)]]
+> - **理论资源** 弗洛伊德 — 为马尔库塞提供快乐原则、现实原则以及爱欲（*Eros*）与死亡本能（*Thanatos*）的心理学框架。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 170, 172)]]
 > - **辩论对象** [[Georg Lukács|卢卡奇]] — 反对卢卡奇将现代主义或“颓废”文学斥为没落阶级产物，并否定艺术能替代科学揭示社会经济基础。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 171)]]
 > - **同代参照** [[Theodor Adorno|西奥多·阿多诺]] — 同属批判理论阵营，均主张传统艺术作品对美的坚持蕴含着反抗现存现实的能量。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 171–172)]]
 

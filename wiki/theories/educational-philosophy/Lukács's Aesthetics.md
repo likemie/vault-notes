@@ -7,10 +7,10 @@ aliases:
 summary: "格奥尔格·卢卡奇融合席勒美育关切、黑格尔辩证法与马克思列宁主义的系统美学理论，以现实主义摹仿、典型性与理性卡塔西斯为核心，旨在借艺术克服异化并揭示社会历史总体性。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 39
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 42
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 domain: "educational-philosophy"
 tags:
   - field/educational-philosophy
@@ -26,8 +26,10 @@ related_concepts:
   - "[[Catharsis]]"
   - "[[Class Consciousness]]"
   - "[[Aesthetic Education]]"
+  - "[[Desanthropomorphizing]]"
   - "[[Ontology]]"
   - "[[Natural Beauty]]"
+  - "[[Situated Knowledges]]"
   - "[[Aesthetic Idea]]"
   - "[[Open-Mindedness]]"
   - "[[Research Question]]"
@@ -59,6 +61,7 @@ related_persons:
   - "[[Theodor Adorno]]"
   - "[[Anton Makarenko]]"
 related_facts:
+  - "[[Die Eigenart des Ästhetischen]]"
   - "[[Expressionism Debate]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
@@ -82,10 +85,10 @@ updated: 2026-12-24
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** [[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）在 1930 至 1950 年代一系列现实主义论著（《现实主义事关重大》《艺术与客观真理》《论作为美学范畴的特殊性》《反对被误解的现实主义》）的基础上，最终于未竟巨著《审美特性》（*Die Eigenart des Ästhetischen*, 1963，原规划三部曲的第一部）中给出系统总结。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160, 162)]]
+> - **提出者与原始文本** [[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）在 1930 至 1950 年代一系列现实主义论著（《现实主义事关重大》《艺术与客观真理》《论作为美学范畴的特殊性》《反对被误解的现实主义》）的基础上，最终于未竟巨著[[Die Eigenart des Ästhetischen|《审美特性》]]（*Die Eigenart des Ästhetischen*, 1963，原规划三部曲的第一部）中给出系统总结。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160, 162)]]
 > - **原初问题** 早期新康德主义与浪漫反资本主义时期的《心灵与形式》（1911）及《海德堡美学》（1916–1918）虽已触及现代异化与形式问题，但仍缺乏社会历史唯物论的根基；卢卡奇在 1918 年皈依共产主义后，力图将上述范畴置于马克思列宁主义基础之上。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160–162)]]
 > - **理论资源与材料** 19 世纪欧洲文学现实主义传统、马克思历史唯物主义与[[Socialist Realism|正统马克思主义美学]]六条命题（经济基础决定、[[Class Consciousness|阶级意识]]、政治与审美质量趋同、无产阶级立场、没落阶级颓废论、现实主义唯一正确性）、黑格尔《精神[[Phenomenology|现象学]]》的异化扬弃论、席勒的人道主义与[[Aesthetic Education|美育]]构想，以及亚里士多德—莱辛的卡塔西斯学说。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 159, 162–166)]]
-> - **形成路径** 先将艺术摹仿与非拟人化的（*desanthropomorphizing*）科学摹仿划界，再以“典型性”与“引导欣赏的客观结构布局”分别确立内容批判与形式[[Ontology|本体论]]，最后以日常经验与审美卡塔西斯的辩证循环打通艺术与社会进步。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 163–168)]]
+> - **形成路径** 先将艺术摹仿与[[Desanthropomorphizing|非拟人化]]的（*desanthropomorphizing*）科学摹仿划界，再以“典型性”与“引导欣赏的客观结构布局”分别确立内容批判与形式[[Ontology|本体论]]，最后以日常经验与审美卡塔西斯的辩证循环打通艺术与社会进步。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 163–168)]]
 
 ---
 
@@ -103,7 +106,7 @@ updated: 2026-12-24
 ---
 
 > [!theory-proposition] 命题一｜现实主义摹仿通过典型性与党性把握社会历史总体，因而排斥自然主义、[[Natural Beauty|自然美]]与现代主义
-> 艺术摹仿是立足历史功能分析的甄选与批判性改造，与机械照相截然不同。自然主义“拜物教式地”执迷于赤裸事实，现代主义（如普鲁斯特、卡夫卡、贝克特与乔伊斯）则滞留于艺术家个人的直接感知与局部视角，缺乏凭借总体观念所能提供的认知内涵；[[Natural Beauty|自然美]]同样止步于无法通向普遍性的孤立个别。唯有以[[Thomas Mann|托马斯·曼]]与高尔基等为代表的现实主义能在个体命运中呈现客观历史趋势的[[Typicality|典型性]]，并保有人类未竟理想的人类学本质。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 163–167)]]
+> 艺术摹仿是立足历史功能分析的甄选与批判性改造，与机械照相截然不同。自然主义“拜物教式地”执迷于赤裸事实，现代主义（如普鲁斯特、卡夫卡、贝克特与乔伊斯）则滞留于艺术家个人的直接感知与[[Situated Knowledges|局部视角]]，缺乏凭借总体观念所能提供的认知内涵；[[Natural Beauty|自然美]]同样止步于无法通向普遍性的孤立个别。唯有以[[Thomas Mann|托马斯·曼]]与高尔基等为代表的现实主义能在个体命运中呈现客观历史趋势的[[Typicality|典型性]]，并保有人类未竟理想的人类学本质。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 163–167)]]
 
 > [!example|notitle]
 > 在 1930 年代的[[Expressionism Debate|表现主义论战]]中，卢卡奇与约翰内斯·R·贝歇尔（Johannes R. Becher）一道指责表现主义粉饰现实且趋于颓废，将现代主义、颓废派与先锋派混为一谈，转而把呈现社会总体性的现实主义重新定义为真正的先锋派，遭到贝尔托·布莱希特（Bertolt Brecht）、[[Walter Benjamin|瓦尔特·本雅明]]（Walter Benjamin）与[[Ernst Bloch|恩斯特·布洛赫]]（Ernst Bloch）的反对。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 167)]]

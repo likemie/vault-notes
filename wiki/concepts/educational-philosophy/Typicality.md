@@ -8,7 +8,7 @@ aliases:
 summary: "格奥尔格·卢卡奇美学中的核心范畴，指在个别与普遍的辩证统一中展现历史客观趋势的艺术呈现方式，以此区分批判性现实主义与琐碎自然主义或现代主义。"
 type: concept
 domain: "educational-philosophy"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Natural Beauty]]"
   - "[[Mimesis]]"
+  - "[[Desanthropomorphizing]]"
   - "[[Parteilichkeit]]"
   - "[[Aesthetic Autonomy]]"
 related_theories:
@@ -34,7 +35,8 @@ related_persons:
   - "[[Rüdiger Bubner]]"
   - "[[Theodor Adorno]]"
   - "[[Anton Makarenko]]"
-related_facts: []
+related_facts:
+  - "[[Die Eigenart des Ästhetischen]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
@@ -46,14 +48,14 @@ updated: 2026-12-24
 ---
 
 > [!def] Typicality
-> **典型性（Typicality，德文 *Besonderheit*）** 是[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）在《论作为[[Philosophical Aesthetics|美学]]范畴的特殊性》（1957）及《审美特性》（1963）中确立的核心美学范畴。它指艺术通过具体可感的个别形象与个人命运，达成个别（the particular）与普遍（the universal）的统一，从而揭示社会与自然物质变换的客观历史趋势。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160, 163–164)]]
+> **典型性（Typicality，德文 *Besonderheit*）** 是[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）在《论作为[[Philosophical Aesthetics|美学]]范畴的特殊性》（1957）及[[Die Eigenart des Ästhetischen|《审美特性》]]（1963）中确立的核心美学范畴。它指艺术通过具体可感的个别形象与个人命运，达成个别（the particular）与普遍（the universal）的统一，从而揭示社会与自然物质变换的客观历史趋势。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 160, 163–164)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 介于孤立个别与抽象普遍之间的审美中介，使个别人物或事件承载整体社会历史逻辑。
 > - **用途** 划定现实主义艺术与自然主义复制、现代主义碎片化写作以及无认知维度的[[Natural Beauty|自然美]]之间的界线。
 > - **边界** 区分“好现实主义”与“坏自然主义”的典型性标准，往往预设了[[Karl Marx|马克思]]列宁主义理论在艺术之外率先掌握了历史本质，从而威胁艺术自身的认知独立性。
 
-> [!citation-card|notitle] 典型性作为社会物质变换的终极摹仿对象
+> [!citation-card|notitle] 典型性作为社会物质变换的终极[[Mimesis|摹仿]]对象
 > 唯有典型性能履行艺术的社会使命：对社会与自然之间物质变换（*Stoffwechsel*）的[[Mimesis|摹仿]]，才是审美摹仿最终的、真正终极的对象。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, p. 164)]]
 >
 > *The mimesis of society's metabolism [Stoffwechsel] with nature is the final, truly ultimate object of aesthetic mimesis.*
@@ -63,7 +65,7 @@ updated: 2026-12-24
 > [!contrast-table|notitle] 典型性与科学普遍性、孤立个别性的区分
 > | 范畴 | 认识与呈现方式 | 现象与本质的关系 | 代表领域或倾向 |
 > |---|---|---|---|
-> | **科学普遍性** | 非拟人化，以普遍律则支配个别 | 现象与本质必须严格分离 | 自然科学与社会科学理论 |
+> | **科学普遍性** | [[Desanthropomorphizing\|非拟人化]]，以普遍律则支配个别 | 现象与本质必须严格分离 | 自然科学与社会科学理论 |
 > | **典型性（*Besonderheit*）** | 经由选择与[[Parteilichkeit\|党性]]评估呈现个体命运中的历史总趋势 | 现象与本质保持直观可感的不可分性 | 现实主义文学与伟大艺术 |
 > | **孤立个别性** | 停留在表面事实、私人偏好或偶然瞬间印象 | 缺失对历史功能与社会总体的穿透 | 自然主义、[[Natural Beauty\|自然美]]、现代主义 |
 

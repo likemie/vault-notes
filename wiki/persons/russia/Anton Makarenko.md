@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: russia
 person_region: "russia"
-person_related_count: 16
+person_related_count: 18
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -30,10 +30,10 @@ related_concepts:
   - "[[Social Work]]"
   - "[[Normal School]]"
   - "[[Pedagogical Subject]]"
+  - "[[Experiential Learning]]"
   - "[[Document]]"
   - "[[International Education]]"
   - "[[Progressive Education]]"
-  - "[[Experiential Learning]]"
   - "[[Philosophical Aesthetics]]"
 related_theories:
   - "[[Socialist Realism]]"
@@ -41,11 +41,13 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[John Dewey]]"
+  - "[[Marcel Mauss]]"
   - "[[Stanislav Shatskii]]"
   - "[[Georg Lukács]]"
   - "[[Theodor Adorno]]"
 related_facts:
   - "[[UNESCO]]"
+  - "[[Die Eigenart des Ästhetischen]]"
 related_arguments:
   - "[[Argument_Ryabyy_2024_Maneto]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
@@ -76,7 +78,7 @@ updated: 2026-12-24
 > - **1930** 捷尔任斯基劳动公社实现经济自给，后来以工业生产和纪律化集体闻名。
 > - **1933–1935** 《教育诗》（*The Pedagogical Poem*，英译常作 *The Road to Life*）分期出版。
 > - **1935–1936** 在乌克兰内务人民委员部（NKVD）劳动殖民地部门任职，并一度负责布罗瓦雷殖民地。
-> - **1937–1938** 在莫斯科继续写作，出版《父母必读》和《塔上旗》。
+> - **1937–1938** 在[[Marcel Mauss|莫斯]]科继续写作，出版《父母必读》和《塔上旗》。
 > - **1939** 获劳动红旗勋章；同年 4 月 1 日在莫斯科近郊列车途中去世。
 
 ---
@@ -88,10 +90,10 @@ updated: 2026-12-24
 
 ---
 
-> [!person-thesis] 主张一｜有结构的集体生活既是教育环境也是教育主体，严格要求与人格尊重并行不悖
+> [!person-thesis] 主张一｜有结构的集体生活既是教育环境也是[[Pedagogical Subject|教育主体]]，严格要求与人格尊重并行不悖
 > 马卡连柯主张通过有目的、有结构、有责任分配的集体生活重建处境不利儿童的社会关系：儿童被组织进小组、委员会与共同劳动项目，通过公共评价、轮换责任和集体荣誉习得社会成员身份，使集体本身成为[[Pedagogical Subject|教育主体]]（Filonov, 1994; Halvorsen, 2014）。在教育伦理上，他对儿童提出高标准要求的同时给予人格尊重，通过制度化的共同生活使积极改变得以持续。
 
-> [!person-thesis] 主张二｜生产劳动与自我管理将未来社会生活带入日常教育，与杜威式经验教育形成平行对照
+> [!person-thesis] 主张二｜生产劳动与自我管理将未来社会生活带入日常教育，与杜威式[[Experiential Learning|经验教育]]形成平行对照
 > 在马卡连柯的体系中，生产劳动是集体生活的组织原则，使儿童通过真实生产、可见成果与共同责任重新理解自身能力与社会位置。[[Argument_Ryabyy_2024_Maneto|Ryabyy (2024, p. 103)]] 指出，英语矫正教育[[Document|文献]]将马卡连柯与[[John Dewey|杜威]]（John Dewey）并置讨论“通过教育克服生活环境”（Holtz, 2002），并将马卡连柯称为“苏联的杜威”（Gehring et al., 2005）；二者均反对将教育化约为书本灌输，差异在于杜威聚焦民主经验与学校社会，马卡连柯则聚焦集体纪律、共同劳动与处境不利儿童的再社会化，且未如 [[Stanislav Shatskii]] 般因杜威 1928 年访苏建立直接交往。
 
 ---
@@ -104,7 +106,7 @@ updated: 2026-12-24
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Ryabyy_2024_Maneto|Ryabyy (2024)]] — 梳理英语矫正教育文献对马卡连柯与杜威的比较，并将其与沙茨基并置分析苏俄进步教育谱系（pp. 103–104）。
-> - [[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister (2002)]] — 第 8 章述[[Georg Lukács|卢卡奇]]在《审美特性》中反复称道马卡连柯，以及[[Theodor Adorno|阿多诺]]对此的批评（p. 168）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister (2002)]] — 第 8 章述[[Georg Lukács|卢卡奇]]在[[Die Eigenart des Ästhetischen|《审美特性》]]中反复称道马卡连柯，以及[[Theodor Adorno|阿多诺]]对此的批评（p. 168）。
 
 ---
 

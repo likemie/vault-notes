@@ -10,7 +10,7 @@ title: "Argument_Hammermeister_2002_Cambridge_Ch09"
 argument_key: "Argument_Hammermeister_2002_Cambridge_Ch09"
 argument_display_title: "The German aesthetic tradition"
 argument_kind: "book-chapter"
-argument_related_count: 44
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -30,6 +30,7 @@ sources:
 part_of: "[[Argument_Hammermeister_2002_Cambridge]]"
 related_concepts:
   - "[[Philosophical Aesthetics]]"
+  - "[[Aesthetic Truth]]"
   - "[[Paradigm]]"
   - "[[World and Earth]]"
   - "[[Ontology]]"
@@ -40,8 +41,8 @@ related_concepts:
   - "[[Subjectivism]]"
   - "[[Aesthetic Nondifferentiation]]"
   - "[[Aesthetic Idea]]"
+  - "[[The Absolute]]"
   - "[[Instrumental Rationality]]"
-  - "[[Aesthetic Truth]]"
   - "[[Scientism]]"
   - "[[Positivism]]"
   - "[[Empiricism]]"
@@ -71,6 +72,7 @@ related_persons:
   - "[[Richard Wagner]]"
   - "[[Edmund Husserl]]"
   - "[[Jürgen Habermas]]"
+  - "[[Konrad Fiedler]]"
   - "[[Manfred Frank]]"
   - "[[Thomas Kuhn]]"
   - "[[Nicholas Hans]]"
@@ -82,13 +84,13 @@ related_arguments: []
 confidence: high
 status: draft
 created: "2026-11-16"
-updated: 2026-12-09
+updated: 2026-12-24
 ---
 
 ---
 
 > [!question]
-> 在[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）与[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）表面上全面拒斥西方[[Philosophical Aesthetics|哲学美学]]传统的同时，二者的艺术哲学究竟如何重续了以谢林（[[Friedrich Wilhelm Joseph Schelling]]）为代表的浪漫主义艺术真理[[Paradigm|范式]]？海德格尔如何借助器具分析与[[World and Earth|世界与大地]]之争逆转[[Ontology|本体论]]与[[Epistemology|认识论]]次序，伽达默尔又如何通过批判审美意识与重构游戏、[[Fusion of Horizons|视域融合]]及[[Mimesis|摹仿]]，把美学彻底转化为[[Philosophical Hermeneutics|哲学诠释学]]的核心场域？
+> 在[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）与[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）表面上全面拒斥西方[[Philosophical Aesthetics|哲学美学]]传统的同时，二者的艺术哲学究竟如何重续了以谢林（[[Friedrich Wilhelm Joseph Schelling]]）为代表的浪漫主义[[Aesthetic Truth|艺术真理]][[Paradigm|范式]]？海德格尔如何借助器具分析与[[World and Earth|世界与大地]]之争逆转[[Ontology|本体论]]与[[Epistemology|认识论]]次序，伽达默尔又如何通过批判审美意识与重构游戏、[[Fusion of Horizons|视域融合]]及[[Mimesis|摹仿]]，把美学彻底转化为[[Philosophical Hermeneutics|哲学诠释学]]的核心场域？
 
 > [!claim] 核心主张
 > 尽管海德格尔与伽达默尔均以拒斥近代[[Subjectivism|主观主义]]美学为起点并掩盖了对早期浪漫派的理论债务，二者仍重续了谢林把艺术确立为高于科学命题正确性（*Richtigkeit*）的真理事件之范式（pp. 173, 187, 189, 193）。海德格尔在《艺术作品的本源》中论证传统物性本体论无法区分艺术品与普通物品，转而要求从艺术体验中认识物性与器具性：艺术让真理在[[World and Earth|世界与大地]]的竞技（*agon*）式争执中自行置入作品，既抗衡计算理性的破坏以守护物性，又奠基历史共同体（pp. 175–185）。伽达默尔则将海德格尔的事实性诠释学推进为普遍的[[Philosophical Hermeneutics|哲学诠释学]]，以[[Aesthetic Nondifferentiation|审美无区分]]、游戏（*Spiel*）与[[Fusion of Horizons|视域融合]]重新将作品整合进其生存总体，并在后期借毕达哥拉斯式秩序[[Mimesis|摹仿]]与反转[[Plato|柏拉图]]（Plato）来确立艺术超越哲学追问的认知完满性（pp. 189–193）。
@@ -147,7 +149,7 @@ updated: 2026-12-09
 > > - **第二阶段：希腊衰落后的误置起点**
 > >   哲学在伟大艺术与哲学双双衰落之后才开始反思艺术，并自始将工具生产领域的质料与形式（*hyle-morphe*）区分误植于艺术领域。
 > > - **第三阶段：现代性开端与趣味主观化**
-> >   趣味被界定为个人与周围世界的个体主义关系并成为万物尺度，美仅就主体的感性知觉（*aisthesis*）而言；伟大艺术本应敞开“无条件的绝对者”，现代艺术却丧失了表征绝对的功能。
+> >   趣味被界定为个人与周围世界的个体主义关系并成为万物尺度，美仅就主体的感性知觉（*aisthesis*）而言；伟大艺术本应敞开“无条件的[[The Absolute|绝对者]]”，现代艺术却丧失了表征绝对的功能。
 > > - **第四阶段：德国古典哲学的高峰与艺术终结**
 > >   哲学美学在德国达到顶点，恰恰与一切伟大艺术的终结同时发生；德国哲学美学的伟大之处在于思透了这一艺术终结，其中以[[Georg Wilhelm Friedrich Hegel|黑格尔]]体系最为雄辩。
 > > - **第五阶段：19 世纪[[Richard Wagner|瓦格纳]]的感伤化失败**
@@ -185,7 +187,7 @@ updated: 2026-12-09
 >
 > > [!case] 希腊神庙、桥梁、史蒂文斯《罐子轶事》与非摹仿视觉革命
 > > - **匿名建筑与神像的[[Aesthetic Nondifferentiation|审美无区分]]** 希腊神庙建筑师的匿名性凸显了唯有作品重要、艺术家无关紧要的原则；建筑艺术尤其证明艺术拒绝摹写既有现实：“一座建筑，一座希腊神庙，不描摹任何事物，它只是屹立在崎岖的山谷之中”（pp. 178–179）。神庙中的神像超越了指向外部神明外貌的符号或表象，它让神明自身直接临在并因此就是神明自身，语言作品亦然，这正是[[Hans-Georg Gadamer|伽达默尔]]后来命名的审美无区分（p. 179）。
-> > - **作为生活背景的世界与空间组织力** 借用胡塞尔（[[Edmund Husserl]]）的生活世界（*Lebenswelt*），海德格尔将世界界定为以语言储存的前理解与历史决断空间；[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）后来将其分化为客观、社会与主观三重世界。语言与世界永远隐身在生活者背后，人无法站到世界之外去静观它，唯有艺术作品建立起一个世界（pp. 179–180）。神庙赋予万物面貌并赋予人对自身的视角；华莱士·史蒂文斯（Wallace Stevens）的诗《罐子轶事》（*The Anecdote of the Jar*）生动展现了放置在田纳西山丘上的灰色光秃罐子如何统领四周、使荒野不再狂野；海德格尔在 1951 年《筑·居·思》中亦以桥梁为例，说明作品如何聚拢并组织周围空间（后期则拓展为天、地、人、神四重奏 *Geviert*）（p. 180, p. 239 n.12）。作品带来的是一份超出既有现实的盈余与赠予（既成之物独占实在的地位被作品打破），这与保罗·克利（Paul Klee，“艺术不再复制可见之物，它使之可见”）及康拉德·菲德勒（Konrad Fiedler，“服从艺术，好让它教我们看自然”）完全相通（p. 180）。
+> > - **作为生活背景的世界与空间组织力** 借用胡塞尔（[[Edmund Husserl]]）的生活世界（*Lebenswelt*），海德格尔将世界界定为以语言储存的前理解与历史决断空间；[[Jürgen Habermas|尤尔根·哈贝马斯]]（Jürgen Habermas）后来将其分化为客观、社会与主观三重世界。语言与世界永远隐身在生活者背后，人无法站到世界之外去静观它，唯有艺术作品建立起一个世界（pp. 179–180）。神庙赋予万物面貌并赋予人对自身的视角；华莱士·史蒂文斯（Wallace Stevens）的诗《罐子轶事》（*The Anecdote of the Jar*）生动展现了放置在田纳西山丘上的灰色光秃罐子如何统领四周、使荒野不再狂野；海德格尔在 1951 年《筑·居·思》中亦以桥梁为例，说明作品如何聚拢并组织周围空间（后期则拓展为天、地、人、神四重奏 *Geviert*）（p. 180, p. 239 n.12）。作品带来的是一份超出既有现实的盈余与赠予（既成之物独占实在的地位被作品打破），这与保罗·克利（Paul Klee，“艺术不再复制可见之物，它使之可见”）及[[Konrad Fiedler|康拉德·菲德勒]]（Konrad Fiedler，“服从艺术，好让它教我们看自然”）完全相通（p. 180）。
 > > - **借里尔克确立的自我超越伦理维度** 虽有观点批评海德格尔缺乏伦理学，他在《艺术作品的本源》（“在作品近旁，我们突然置身于不同于往昔之处”）与《尼采》讲稿中其实埋有一条清晰的伦理线索：艺术使人愉悦，而什么让人愉悦取决于人自身是谁，人自身是谁又取决于人对自己提出何种要求，要求的尺度则只能用所能承受的极限来衡量。据此，海德格尔援引莱纳·玛利亚·里尔克（Rainer Maria Rilke）《杜伊诺哀歌》第一首“美无非是我们尚且勉强承受的恐怖之开端”，说明美在宁静中激发自我超越，推动人向自身最极致的可能性生长（pp. 180–181）。
 > > - **语言的优先性与诗的地位** 与黑格尔将诗歌视作通往哲学概念的过渡不同，海德格尔把语言视为存在赐予人的最原初礼物：石头、植物与动物因无语言而无存在的敞开，语言先行于一切艺术创造并赋予人建造世界作品的能力，正如伽达默尔所言“语言的作品是存在最原初的诗”（p. 181）。
 

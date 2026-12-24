@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch18"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch18"
 argument_display_title: "“An aesthetic point of view”"
 argument_kind: "book-chapter"
-argument_related_count: 30
+argument_related_count: 31
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -54,6 +54,7 @@ related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Paradigm Wars]]"
   - "[[Buen Vivir]]"
+  - "[[Culture War]]"
   - "[[Technological Agnosticism]]"
   - "[[Civic Religion]]"
   - "[[Horizontal Comradeship]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-09
-updated: 2026-12-07
+updated: 2026-12-24
 ---
 ---
 
@@ -121,7 +122,7 @@ updated: 2026-12-07
 > **卓越文明论** **去精英化批判**
 >
 > - 肯尼斯·克拉克（Kenneth Clark, 1969）在英国广播公司（British Broadcasting Corporation, BBC）纪录片《文明》中将西方艺术展现为通往卓越与[[The Sublime|崇高]]的行军，断言梵蒂冈阿波罗雕像体现了比非洲面具更高的文明状态（p. 205）。
-> - 玛丽·比尔德（Mary Beard, 2016）等学者激烈抨击克拉克的贵族精英主义与伟人艺术史叙事，认为其将复杂的文明演进简化为一个接一个的[[Genius|天才]]神话，具有排他性（p. 206）。
+> - 玛丽·比尔德（Mary Beard, 2016）等学者激烈抨击克拉克的贵族精英主义与伟人艺术史叙事，认为其将复杂的文明演进简化为一个接一个的天才神话，具有排他性（p. 206）。
 
 对历史偏见的清算与社会[[Critical Theory|批判理论]]的泛化，进一步导致当代社会滑向了否定一切价值判断的集体恐惧。
 
@@ -220,7 +221,7 @@ updated: 2026-12-07
 > [!contrast-table] 制造国家的传统公民装置 vs 仪式废弃后的现实替代形态
 > | 制造国家的传统公民装置（E. D. Hirsch Jr., 1988） | 仪式废弃后的现实替代形态 | 带来的深层地缘与政治后果 |
 > |---|---|---|
-> | **公立教育系统的通识正典与公民历史叙事** | 碎片化的文化战争与道德立场站队 | 青年一代切断历史锚桩，陷入[[Technological Agnosticism\|技术不可知论]] |
+> | **公立教育系统的通识正典与公民历史叙事** | 碎片化的[[Culture War\|文化战争]]与道德立场站队 | 青年一代切断历史锚桩，陷入[[Technological Agnosticism\|技术不可知论]] |
 > | **普遍国民防卫服役与共同牺牲记忆** | 防务外包与雇佣化，精英阶层逃避兵役 | 国家防卫意志涣散，难以维持常规威慑 |
 > | **[[Civic Religion\|世俗公民宗教]]与超越党派的崇高立约** | 虚无主义与纯粹追求财富的消费主义 | 社会失去道德凝聚力，财富成为唯一分层标准 |
 > | **标准化共同语言与公共新闻论坛** | 算法驱动的信息茧房与部落化语言割裂 | 陌生人间[[Horizontal Comradeship\|横向同志情谊]]崩解，失去战略协同力 |

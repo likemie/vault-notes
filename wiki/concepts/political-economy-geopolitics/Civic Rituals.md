@@ -9,7 +9,7 @@ aliases:
 summary: "指世俗民族国家用于维系大规模陌生人之间政治团结与“想象亲密感”的制度化国民装置，涵盖公立教育通识正典、普遍国民防卫服役、世俗公民宗教、标准化共同语言与公共新闻论坛；在当代因后现代解构与多元主义冲击而全面荒废，导致大众退守娱乐亚文化、科技精英构建封闭技术城邦，构成现代西方国家防卫意志涣散与地缘脆弱性的深层根源。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -40,6 +40,7 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[E. D. Hirsch, Jr]]"
   - "[[Lee Kuan Yew]]"
   - "[[Horace Mann]]"
   - "[[Alexander Karp]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-09
-updated: 2026-11-15
+updated: 2026-12-24
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-11-15
 > **国家构建理论与政治人类学** 探讨现代世俗国家如何通过教育正典与防卫服役等公民装置，在庞大异质人群中生产国家凝聚力。
 
 > [!claim] [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|Karp & Zamiska (2025, Ch. 18)]]
-> **国家制造装置的不可替代性** 承接 E. D. 赫希（E. D. Hirsch Jr., 1988）等学者的理论洞察，民族国家是通过一整套精密设计的公民仪式“制造（manufacture）”出来的制度产物，有别于自然生成的有机体。公立学校的统一通识正典、国民普遍防卫服役、标准共同语言以及自由蓬勃的公共新闻论坛，构成了维系陌生人之间“想象亲密感”与跨阶层政治团结的核心基础设施。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, pp. 216–217)]]
+> **国家制造装置的不可替代性** 承接 [[E. D. Hirsch, Jr|E. D. 赫希]]（E. D. Hirsch Jr., 1988）等学者的理论洞察，民族国家是通过一整套精密设计的公民仪式“制造（manufacture）”出来的制度产物，有别于自然生成的有机体。公立学校的统一通识正典、国民普遍防卫服役、标准共同语言以及自由蓬勃的公共新闻论坛，构成了维系陌生人之间“想象亲密感”与跨阶层政治团结的核心基础设施。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, pp. 216–217)]]
 
 ---
 

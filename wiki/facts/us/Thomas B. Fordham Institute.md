@@ -12,7 +12,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 32
+fact_related_count: 34
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Critical Pedagogy]]"
   - "[[Naming and Shaming in Education Governance]]"
   - "[[Whole Language]]"
+  - "[[Child-Centered Curriculum]]"
   - "[[Evidence-Based Education]]"
   - "[[Paradigm]]"
   - "[[Competitiveness]]"
@@ -66,6 +67,7 @@ related_arguments:
   - "[[Argument_McDonnell_2013_AmJE]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch02]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch08]]"
 confidence: high
 status: stable
 created: 2026-09-26
@@ -112,7 +114,7 @@ updated: 2026-12-24
 > - **全美 50 州 [[Common Core State Standards|CCSS]] 对标权威研究报告（Carmichael et al., 2010）** 组织专家严密比对 CCSS 与全美 50 州现行大纲，实证得出“CCSS 在 37 个州显著优于原有标准、在 11 个州基本持平”的结论，成为各州表决的决定性论据（[[Argument_McDonnell_2013_AmJE|McDonnell & Weatherford, 2013, pp. 17–18]]）。
 > - **《教育专家为何抵制有效实践》（Carnine, 2000）** 福特汉姆资助并出版的重磅专著。专著将教学比附为处于前科学时代的医学，断言教育界充斥着主观教条与浪漫主义幻想，主张只有建立类似[[Food and Drug Administration|食品药品监督管理局]]（FDA）审查的严苛实证标准，才能迫使公立学校采纳标准化处方。该书成为[[John Hattie|约翰·哈蒂]]等循证学者论述教学是“不成熟职业”的直接引用来源。
 > - **《好得难以持久：[[Reading First|阅读优先]]的真实故事》（Stern, 2008）** 2008 年资助发表的政策辩护报告，记载了 2001 年 1 月 12 日[[G. Reid Lyon|里德·里昂]]等学者向布什白宫推介[[National Reading Panel|国家阅读委员会]]方案的闭门简报，并将[[Reading First|阅读优先]]利益冲突丑闻与督察长调查定性为[[Whole Language|全语言]]阵营与反布什媒体的政治反扑；该报告发表于官方中期评估公布无显著阅读理解影响前一个月（[[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao, 2018, Ch. 2, pp. 44–47]]）。
-- **《拟办特许学校面临失败风险的三个迹象》（Nicotera & Stuit, 2017）** 指导特许学校审批的报告，将儿童中心课程（如蒙台梭利、华德福等）列为三大失败风险因素之一；报告一面承认儿童中心教学法本无意在常规考卷上拿高分且许多学校在家长眼中并未失败，一面仍主张在家长满意度与公众确保学生学习的权利间权衡，未解释家长看重何种非测验目标（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, pp. 162–164]]）。
+- **《拟办特许学校面临失败风险的三个迹象》（Nicotera & Stuit, 2017）** 指导特许学校审批的报告，将[[Child-Centered Curriculum|儿童中心课程]]（如蒙台梭利、华德福等）列为三大失败风险因素之一；报告一面承认儿童中心教学法本无意在常规考卷上拿高分且许多学校在家长眼中并未失败，一面仍主张在家长满意度与公众确保学生学习的权利间权衡，未解释家长看重何种非测验目标（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, pp. 162–164]]）。
 > - **《教育福特汉姆快报》（The Education Gadfly）** 全美阅读量最大的基础教育政策评论周刊与播客，深度引导公共舆论与华盛顿立法风向。
 > - **俄亥俄州特许学校学术问责监督** 作为法定资助机构（Sponsor），常态化运营高水准公立特许学校质量监督体系。
 
