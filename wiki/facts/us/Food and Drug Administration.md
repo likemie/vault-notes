@@ -44,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-24
 ---
 
 ---
@@ -61,6 +61,7 @@ updated: 2026-12-19
 ---
 
 > [!dev-timeline] 组织发展历程
+> - **1906 — 《纯净食品和药品法》开启联邦监管** 面对“威廉·拉达姆微生物杀手”等宣称治癌的无效乃至致命偏方（FDA 历史学家 John Swann，引自 Meadows, 2006），在妇女俱乐部、全国消费者联盟与媒体推动下，联邦通过《[[Pure Food and Drug Act of 1906|1906 年纯净食品和药品法]]》（Janssen, 1981），开启食品药品安全监管转型（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, pp. 174–176]]）。
 > - **1937–1938 — 磺胺酏剂灾难与上市前安全性强制立法** 1937 年马森吉尔制药公司将磺胺溶于有毒溶剂二甘醇制成液态酏剂且未作毒性检验，导致逾 100 名美国人（多为儿童）死亡（Ballentine, 1981; Martin, 2014）。该灾难终结国会五年立法僵局，促成[[Franklin D. Roosevelt|罗斯福总统]]于 1938 年 6 月 25 日签署《1938 年食品、药品和化妆品法案》（Food, Drug, and Cosmetic Act of 1938），历史上首次强制药企在产品上市前提供安全性的科学证明（Janssen, 1981）。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 53–55)]]
 > - **1950s–1962 — 沙利度胺悲剧、凯尔西坚守与有效性立法** 西德研发的镇静与止孕吐药物沙利度胺因药企无视早期副作用警报，致全球（美国除外）逾 10,000 名婴儿肢体畸形（Stephens & Brynner, 2009）。FDA 审评官弗朗西丝·凯尔西（Frances O. Kelsey）依据 1938 年法案顶住药企压力拒批该药在美国上市，于 1962 年获肯尼迪总统授奖；同年国会全票通过《1962 年药品修正案》（Drug Amendments of 1962），新增上市前必须提供有效性科学证明的核心要求，确立“无效之药即不真正安全”的监管准则（Janssen, 1981）。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 55–56)]]
 > - **当代 — 全周期副作用监测与风险收益权衡制度化** FDA 将安全与疗效并重的原则法典化为覆盖研究性新药（Investigational New Drug, IND）前置安全报告、[[Clinical Trial|临床试验]]同步不良事件上报与获批上市后持续追踪的全周期监管体系，并要求包括普通非处方药（如布洛芬）在内的全部药品明确标注疗效与潜在严重风险（U.S. Department of Health and Human Services et al., 2012）。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, Ch. 2, pp. 56–58)]]
@@ -113,5 +114,5 @@ updated: 2026-12-19
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 考证 1937 年磺胺酏剂案、沙利度胺悲剧与 FDA 全周期副作用监管规程，以此反衬美国阅读优先项目缺乏风险监测的制度盲区（pp. 53–58）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 考证磺胺酏剂案、沙利度胺悲剧与 FDA 监管规程（pp. 53–58），并借 1906 年法案与持续监测召回机制提出教育副作用治理路径（pp. 174–178）。
 > - [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]] — 指出 FDA 批准的高创新度新分子实体中约 75% 的前期高风险研究直接源于 NIH 公共资助（p. 809）。

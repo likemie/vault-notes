@@ -63,7 +63,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-26
-updated: 2026-12-19
+updated: 2026-12-24
 ---
 
 ---
@@ -102,6 +102,7 @@ updated: 2026-12-19
 > - **行政规程向[[Experimental Research|实验设计]]倾斜** IES 在 2002 财年资助的因果项目全部采用随机设计，法律条文对方法多元的认可在行政执行中被收紧。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003)]]
 > - **指南约束力有限** 2016 年指南缺乏法律强制力，无法改变 ESSA 正文中单项合格研究即可合规的门槛，学区循证支出比例随证据定义不同而大幅波动。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024)]]
 > - **证据基础设施的资源优势** 联邦长期资助使 WWC 具备常设审查团队与详尽手册，成为各国清算中心的参照。[[Argument_Wadhwa_2024_RER|(Wadhwa et al., 2024)]]
+- **[[Side Effects|副作用]]研究资助建议** 赵勇呼吁美国教育部（尤其[[Institute of Education Sciences|教育科学研究院]]，IES）与[[National Science Foundation|国家科学基金会]]（NSF）将副作用考察列为资助优先项，继而强制要求新干预研发同步检验主效应与副作用，并专项资助相关理论、[[Construct|构念]]、测量工具、研究设计与统计建模（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, p. 176]]）。
 
 ---
 
@@ -128,4 +129,4 @@ updated: 2026-12-19
 > - [[Argument_Ginsberg_2024_EducPolicy|Ginsberg et al. (2024)]] — 审计 2016 年 ESSA 指南与地方学区联邦拨款使用现实。
 > - [[Argument_Wadhwa_2024_RER|Wadhwa et al. (2024)]] — 评估教育部对 WWC 的长期资助与清算体系建设。
 > - [[Argument_Zhang_2021_SFE|张玉娴等 (2021)]] — 梳理联邦教育部通过 2003 与 2006 年专项资助、[[Race to the Top|力争上游]]激励金及 2012/2018 年国际教育战略推动 IB 在美国公立校扩张的机制。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 剖析《2002–2007 战略规划》对教育界与医学农业工业的对比修辞，以及阅读优先项目督察长调查与五年官方影响评估无显著阅读理解成效的实证悖论（pp. 43, 45–47, 49）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 剖析 2002–2007 战略规划修辞及[[Reading First|阅读优先]]评估悖论（pp. 43–49），并建议教育部与 IES 资助主效应与副作用同步研究（p. 176）。

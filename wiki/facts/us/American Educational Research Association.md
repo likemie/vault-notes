@@ -65,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-17
-updated: 2026-12-18
+updated: 2026-12-24
 ---
 
 ---
@@ -127,6 +127,7 @@ updated: 2026-12-18
 > [!critique] 争论与反思
 > - **学术建制化带来的[[Paradigm\|范式]]排他性争议** 历史上部分激进派学者与新兴流派曾批评 AERA 长期由传统量化测量和主流白人精英主导，在包容边缘群体[[Theory of Knowledge\|知识论]]、本土研究方法及[[Critical Race Theory|批判性种族理论]]（CRT）方面存在反应迟滞与建制化惰性。
 > - **[[Value Neutrality\|价值中立]]与政策倡导之间的张力** 当学会在重大政治争议议题（如高校平权招生、少数族裔历史教学规范）上发表政策声明或法庭简报时，常面临保守派立法者关于其“背离学术客观性、陷入意识形态党派偏向”的尖锐诘问，反映了专业学术社团在极化政治环境中维系学术信誉的制度困境。
+- **伦理守则被动避害取向的反思** 2011 年 AERA 伦理守则虽包含“避免伤害”条款，要求出现意外负面后果时尽量减少伤害，但偏向事后补救；赵勇建议修订为主动预期与调查负面后果，并呼吁 AERA 及学术期刊要求研究同步报告主效应与[[Side Effects|副作用]]（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, pp. 177–178]]）。
 
 ---
 
@@ -146,3 +147,4 @@ updated: 2026-12-18
 > [!evidence-grid-a] 相关研究与论证索引
 > - [[Argument_Serpell_2020_EducPsychol\|Serpell (2020)]] — 详述 AERA 的组织制度沿革、国会政策研究员机制以及学术社团在联邦教育[[Policy Network|政策网络]]中的[[Knowledge Mediation|知识经纪]]角色（pp. 46–47）。
 > - [[Argument_Eisenhart_Towne_2003_ER\|Eisenhart and Towne (2003)]] — 系统阐明 AERA 会刊《教育研究者》（ER）如何成为[[Scientifically Based Research|科学本位研究]]大争鸣的核心阵地，论证学术社团依托专业声誉与民主审议成功抵御了联邦法案对教育科研方法的单一窄化（pp. 31–37）。
+- [[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao (2018, Ch. 8)]] — 建议将 AERA（2011）伦理守则由被动避害改为主动预期与调查负面后果，并由学会和期刊推动同步报告主效应与副作用（pp. 177–178）。

@@ -232,7 +232,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-19
+updated: 2026-12-24
 ---
 
 ---
@@ -481,4 +481,4 @@ updated: 2026-12-19
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以 [[Head Start]] 家长行为调适、田纳西 STAR 与加州缩班对比及[[Tracking|能力分组]]师资混淆为例，论证 RCT 结论必然局部且临时。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 从批判实在论开放系统观出发，剖析医学 RCT 移植至教育场景时因抽离语境与机制而导致的因果失真（pp. 110–115）。
 > - [[Argument_Xie_2021_ECNUROE|Xie (2021)]] — 统计中美中小学数学教育技术实验研究，揭示中国合格 RCT 仅 4 项（占美国 31 项的 13%），且 2010 年后仅[[Rural Education Action Program|农村教育行动计划]]（REAP）符合 ESSA 强证据的随机分配门槛。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]]；[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]] — 界分 RCT 证据边界并结合药品监管倡导副作用监测（pp. 49–58），另指出东亚系统级副作用尚无大规模 RCT 验证，须结合历史与宏观证据审视（pp. 93, 97, 101）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Ch. 4]]、[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Ch. 8]] — 剖析 RCT 难定结果价值与他项后果的局限，结合药品监管倡导同步监测副作用（pp. 49–58, 93, 97, 101, 164–165）。

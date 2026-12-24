@@ -151,7 +151,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-28
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 
 ---
@@ -257,6 +257,7 @@ updated: 2026-12-21
 > - **非医学基础科学核心支柱** 确立了战后美国大学自由探索与蓝天研究的主渠道，维持了微观个体[[Scientific Creativity|学术创造力]]与宏观科学体系的持久繁荣。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025b, p. 13)]]
 > - **产学研深度协同与转化策源** 通过 I/UCRC、ERC 与 SBIR 等制度发明，有效填补了实验室原理与商业工业化之间的概念验证鸿沟，重塑了美国[[Developmental Network State|发展型网络国家]]的[[Innovation Ecosystem|创新生态]]。[[Argument_Block_2008_PS|(Block, 2008, pp. 174–178)]]
 > - **资助数据公共品化与全景可观测性** 依托开放资助元数据与 SciSciNet 等开放数据湖建设，将基金资助转化为支撑全球科学学研究的基石级公共实证资产。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]
+- **教育干预[[Side Effects|副作用]]研究资助建议** 赵勇建议 NSF 与美国教育部（尤其[[Institute of Education Sciences|教育科学研究院]]，IES）将考察副作用作为资助优先标准，待条件成熟后要求新干预研发同步检验主效应与副作用，并专项资助相关理论、构念、测量工具、研究设计与统计建模（[[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao, 2018, Ch. 8, p. 176]]）。
 
 > [!stat-cards]- 核心规模数据
 > - **~$9–10B** NSF 年度联邦科研预算总额。
@@ -347,3 +348,4 @@ updated: 2026-12-21
 > - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 研发非结构化引文解析算法，将 131 万条 NSF 资助致谢字符串高精度对齐至核心主出版物，支撑科学学全景资助转化网络构建。
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 将 NSF 公共资助数据库确立为科学学多源全景数据体系的上游源头，评述资助记录与学术发表、下游专利的多源链接与[[Return on Investment|投资回报]]测度（pp. 341–350）。
 > - [[Argument_Yang_2017_MUE|杨九斌 (2017)]] — 梳理基金会早期预算受挫与首任主任沃特曼对计划性科研的抵制，揭示卫星危机如何促成其预算剧增并成长为大学基础研究主资助机构（pp. 36–38）。
+- [[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao (2018, Ch. 8)]] — 建议 NSF 与美国教育部（尤其 IES）将副作用考察列为资助优先项，并支持相关理论、构念、测量与统计建模（p. 176）。

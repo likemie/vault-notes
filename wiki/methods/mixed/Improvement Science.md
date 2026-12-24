@@ -71,7 +71,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-02'
-updated: 2026-12-08
+updated: 2026-12-24
 ---
 
 ---
@@ -176,3 +176,4 @@ updated: 2026-12-08
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Peterson_2016_IJRME|Peterson (2016)]] — 界定改进科学作为“什么有效”范式互补方案的核心原则、NIC/DBIR/探究螺旋三大变体，并提出以机制实验整合两类范式的理论框架（pp. 301, 306–307）。
 > - [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] — 呼吁将教育研究重心从“什么有效”转向“如何使其奏效”的教育改进科学，并吸收改进[[Scientific Method|科学方法]]构建以成效保真度为核心的 G.O.L.D. 四阶段元流程（pp. 6–10, 37–40）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch08|Zhao (2018, Ch. 8)]] — 援引 Bryk (2015) 说明同步披露正负效应有助于实践者持续改进既有方案而非反复抛弃重来，将[[Side Effects|副作用]]研究纳入教育改进的积累机制（pp. 169, 173）。
