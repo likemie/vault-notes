@@ -5785,6 +5785,15 @@
     ]
   },
   {
+    "title": "Aesthetic Experience",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Aesthetic Experience.md",
+    "aliases": [
+      "审美体验",
+      "审美经验"
+    ]
+  },
+  {
     "title": "Aesthetic Genius",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Aesthetic Genius.md",
@@ -7087,6 +7096,15 @@
     ]
   },
   {
+    "title": "Hermeneutic Play",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Hermeneutic Play.md",
+    "aliases": [
+      "诠释学游戏",
+      "伽达默尔游戏概念"
+    ]
+  },
+  {
     "title": "Hermeneutical Identity",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Hermeneutical Identity.md",
@@ -7364,6 +7382,16 @@
       "终身学习",
       "终身教育",
       "Lifelong Education"
+    ]
+  },
+  {
+    "title": "Lifeworld",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Lifeworld.md",
+    "aliases": [
+      "生活世界",
+      "Lebenswelt",
+      "Life-World"
     ]
   },
   {
