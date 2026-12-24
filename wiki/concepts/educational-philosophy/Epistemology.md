@@ -212,7 +212,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 ---
@@ -265,7 +265,7 @@ updated: 2026-12-24
 > - **发生认识论与教育知识的动态可错性（[[Piaget's Theory of Cognitive Development|Genetic Epistemology]] & Dynamic Fallibility）** [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022, pp. 654–655)]] 结合让·[[Jean Piaget|皮亚杰]]（Jean Piaget）的发生认识论与[[Basil Bernstein|伯恩斯坦]]（Basil Bernstein）关于教育学[[Horizontal Knowledge Structure|弱语法]]知识结构的论述，揭示教育知识是一个随着主体情境互动而持续生成的动态演进形态；任何将特定学术流派固化为技术官僚督导标准与审计常模的企图，在认识论上都属于将流变知识虚构为静态客观真理的范畴错置。
 > - **认识论正义与超国家认知层级解构（Epistemic Justice & Supranational Hierarchies）** [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] 揭示超国家政策[[Discourse|话语]]建构起以跨国量化实验与综合证据为特权的排他性认识论层级，压制本土[[Tacit Knowledge|默会知识]]；倡导在决策社群中为地方实践者确立包容性[[Deliberative Space|审议空间]]，推进全球—本土间的认识论正义。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 340, 347–351)]]
 > - **[[Aesthetic Truth|审美真理]]事件与命题正确性之分（Truth-Event vs. Propositional Correctness）** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）逆转[[Ontology|本体论]]与认识论的提问次序，主张经由艺术体验领悟日常隐匿的器具性与物性，并将艺术界定为先行敞开语义与存在视域的本源真理事件；科学仅能在此已敞开领域内作后续扩建以追求派生的命题正确性（*Richtigkeit*），不过[[Thomas Kuhn|托马斯·库恩]]（Thomas Kuhn）的[[Paradigm|范式]]理论与保罗·费耶阿本德（Paul Feyerabend）等后[[Empiricism|经验主义]]科学哲学已修正这种贴近 19 世纪实证主义的科学观，承认科学同样依赖于先在的敞开理解前提。[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）则批判[[Immanuel Kant|康德]]主观化美学割裂艺术与认识论、迫使人文学科效仿自然科学方法论，借[[Philosophical Hermeneutics|哲学诠释学]]重建“艺术就是认知”的地位。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 175–178, 186–192)]]
-> - **[[The Nonidentical|非同一性]]真理与客体顺应的认识论修正（Nonidentical Truth & Object-Affinity）** [[Theodor Adorno|西奥多·阿多诺]]（Theodor W. Adorno）批判唯心论概念思维强行以主体的概念同一性吞噬具体客体，将[[Kunstformen|艺术形式]]与前概念[[Mimesis|摹仿]]顺应确立为抵御概念暴力、弥补抽象思维缺陷的独特真理器官；并以此警示[[Philosophical Aesthetics|美学]]若彻底切断与认识论、形而上学和真理的关联，必将陷入日常生活感官化或绝对自律虚无的死胡同。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–197, 203–205, 214–216)]]
+> - **[[The Nonidentical|非同一物]]真理与依偎顺应的认识论修正（Nonidentical Truth & Object-Affinity）** [[Theodor Adorno|西奥多·W·阿多诺]]（Theodor W. Adorno）批判唯心主义概念思维强行以总体综合吞噬具体客体，将自律艺术形式与先于概念的“依偎顺应”（*Anschmiegung*）式[[Mimesis|摹仿]]确立为弥补抽象思维不足、庇护概念之外独异存在的“真理的工具”（*organon* of truth）；汉默迈斯特并在全书结语中警示，[[Philosophical Aesthetics|哲学美学]]若彻底切断与认识论及超验真理的关联，将在泛感官文化研究与彻底审美自律的无言赞叹之间陷入两难。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–197, 203–206, 214–216)]]
 > - **实用主义[[Foundational Literacy and Numeracy|基础素养]]与人文教养传统的认识论冲突（Pragmatic Competency vs. Humanist [[Bildung]] Epistemology）** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示经合组织 PISA 规制与大陆法系教育传统之间的深层认识论对立：英美实用主义认识论将有效知识窄化为即时、通用且可量化[[Commensuration|通约]]的基础应用技能（如说明书信息提取、情境化算术），而德国人文主义认识论则将知识确立为严密学科演绎推理（微积分、欧氏几何）与文化传统深层内化（古典文学精读）。将浅层通用技能强行奉为普世科学基准，在认识论上剥夺了本土学科深度与文化教养自决的合法性（pp. 4–7）。
 > - **[[Representational Epistemology|表象认识论]]与交易认识论的分歧及知识缺陷（Representational vs. [[Transactional Epistemology]]）** [[Gert Biesta|格特·比斯塔]]（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 494–496]]）指出，循证实践隐含的表象认识论（旁观者知识观）把实验介入视作对静态现实的扭曲，与其推崇的实验方法论自相矛盾；转向[[John Dewey|约翰·杜威]]的交易认识论后，实验知识仅记录过去行动与后果之间的关系，只能提供当下解题假设而无法担保未来确定性，由此形成结构性的知识缺陷（knowledge deficit）。
 
@@ -383,7 +383,7 @@ updated: 2026-12-24
 > - **1818 — [[Arthur Schopenhauer|叔本华]]的意志工具论与反理性主义逆转** [[Arthur Schopenhauer|阿图尔·叔本华]]将[[Immanuel Kant|康德]]的范畴体系简化为单一的[[Principle of Sufficient Reason|充足理由律]]，将认知降格为服务盲目意志的工具，同时又宣称脱离因果关联的审美静观能直觉柏拉图理念，但在排除概念与理性后未能阐明承担此认知的心智官能。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 113–115, 119–120, 126–127)]]
 > - **1843–1889 — 反唯心主义的感性认知流失与[[Perspectivism|视角主义]]转向** [[Søren Kierkegaard|索伦·克尔凯郭尔]]（Søren Kierkegaard）将感性窄化为情欲，丢失了莱布尼茨—沃尔夫“低级认识论”固有的感性认知要素；[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）则在 19 世纪 80 年代以隐喻论与认识论视角主义瓦解真理符合论与融贯论，将哲学前行归因于普遍趣味的流转。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 132, 135, 147–148)]]
 > - **1935–1960 — 海德格尔与伽达默尔的艺术真理认识论转向** 海德格尔在《艺术作品的本源》中主张经由艺术体验领悟日常隐匿的器具性与物性，确立艺术作为先于科学命题正确性（*Richtigkeit*）的本源真理事件；伽达默尔在《真理与方法》（1960）中批判康德式审美意识割裂艺术与认识论、迫使人文学科效仿自然科学方法论，借哲学诠释学重建“艺术就是认知”的地位。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 175–178, 186–192)]]
-> - **1966–1970 — 阿多诺非同一性认识论与批判理论美学** 阿多诺在《否定辩证法》（1966）与《[[Aesthetic Theory|美学理论]]》（1970）中系统批判概念思维的同一化暴力，将自律艺术形式与顺应客体的摹仿性依偎确立为庇护[[The Nonidentical|非同一性]]与受苦历史的认识论器官，反思现代美学放弃[[Epistemic Commitments|认识论承诺]]所带来的虚无死胡同。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–197, 203–205, 214–216)]]
+> - **1966–1970 — 阿多诺非同一物认识论与批判理论美学** 阿多诺在《否定的辩证法》（1966）与《[[Aesthetic Theory|美学理论]]》（1970）中批判概念思维压减具体独特性，将自律艺术形式与先于概念的依偎顺应式摹仿确立为庇护[[The Nonidentical|非同一物]]与苦难历史的“真理的工具”，而当代美学则面临泛感官化与彻底审美自律导致哲学失语的两难。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–197, 203–206, 214–216)]]
 > - **19世纪末至20世纪中叶 — [[Positivism|实证主义]]确立与批判** 实证主义将自然科学的实证经验确立为唯一真理形态；法兰克福学派与[[Karl Popper|卡尔·波普尔]]（Karl Popper）相继批判[[Scientism|科学主义]]的独断论，奠定理论负载与可错论思想。
 > - **1970年代 — 社会[[Scientific Paradigm|科学范式]]二元划分** Burrell and Morgan（1979）将认识论作为核心假设轴线，正式确立[[Objectivism|客观主义]]（实证主义）与[[Subjectivism|主观主义]]（[[Interpretive Paradigm|反实证主义]]）的[[Paradigm|范式]]光谱。
 > - **2000年代 — 认知发展与教育心理学[[Operationalization|操作化]]** [[Deanna Kuhn|迪安娜·库恩]]（Deanna Kuhn）等学者将认识论操作化为个体可发展的“[[Epistemological Understanding|认识论理解]]”模型，开创个人认识论与[[Domain Specificity|领域特殊性]]测量传统。
@@ -453,7 +453,7 @@ updated: 2026-12-24
 > | [[Paradigm]] | 概念 | 共享认识论公理、本体论承诺与方法规程的科学研究共同体世界观。 |
 > | [[Positivism]] | 概念 | 秉持客观主义认识论、追求可证伪普遍规律的经典科学哲学传统。 |
 > | [[Interpretive Paradigm]] | 概念 | 强调主观意义理解、社会建构与情境化诠释的质性认识论范式。 |
-> | [[The Nonidentical]] | 概念 | 阿多诺认识论批判中艺术形式所守护的抵抗概念同一化的真理维度。 |
+> | [[The Nonidentical]] | 概念 | 阿多诺认识论批判中艺术形式与先于概念的依偎顺应所庇护的独异存在。 |
 > | [[Critical Theory]] | 理论 | 致力于解构伪价值中立假象与权力控制、追求解放与正义的批判认识论框架。 |
 > | [[Transactional Epistemology]] | 理论 | 杜威实用主义知识观，把实验知识界定为过往行动与后果的关系记录，揭示循证实践的结构性知识缺陷（[[Argument_Biesta_2010_SPE\|Biesta, 2010, pp. 494–496]]）。 |
 > | [[Wilber's Four-Quadrant Epistemological Model]] | 理论 | 区分客观、主观、主体间与客体间四类认识取向及有效性诉求，用于界定实证有效性的认知边界（[[Argument_Zierer_2015_KAS\|Zierer, 2015, pp. 26–31]]）。 |

@@ -5774,6 +5774,8 @@
       "审美静观",
       "无意志静观",
       "纯粹静观",
+      "沉思",
+      "Versenkung",
       "Will-less Contemplation"
     ]
   },
@@ -5885,6 +5887,7 @@
     "aliases": [
       "审美外观",
       "审美假象",
+      "假象",
       "ästhetischer Schein",
       "aesthetic appearance"
     ]
@@ -5894,8 +5897,9 @@
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Aesthetic Shock.md",
     "aliases": [
-      "审美震颤",
+      "震撼",
       "审美震撼",
+      "审美震颤",
       "震颤",
       "Erschütterung",
       "Shudder"
@@ -6541,6 +6545,7 @@
     "aliases": [
       "无功利愉悦",
       "无利害愉悦",
+      "无利害的愉悦",
       "赞许能力",
       "赞同官能",
       "Billigungsvermögen",
@@ -8144,6 +8149,7 @@
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Regression of Listening.md",
     "aliases": [
+      "听觉的退化",
       "听觉退行",
       "聆听退行",
       "听力退行",
