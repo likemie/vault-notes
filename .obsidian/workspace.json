@@ -58,13 +58,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/01 鲍姆加登和门德尔松.md",
+                "file": "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "01 鲍姆加登和门德尔松"
+              "title": "Argument_Karp_Zamiska_2025_Technological_Republic"
             }
           }
         ],
@@ -287,6 +287,26 @@
   },
   "active": "b90c2be9d4382ddc",
   "lastOpenFiles": [
+    "output/美学翻译/Hammermeister_2002_统稿术语表.md",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/state.json",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-012/batch-result.schema.json",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-012/prompt.md",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-012",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-011/prompt.md",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-011/batch-result.schema.json",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-011",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-010/prompt.md",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-010/batch-result.schema.json",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-010",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-005/prompt.md",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-005/batch-result.schema.json",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-005",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-004/batch-result.schema.json",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-004/prompt.md",
+    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch10-40fa44a8/batch-002/prompt.md",
+    "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress.md",
+    "wiki/arguments/books/Zhao_2018_TeachersCollegePress/Argument_Zhao_2018_TeachersCollegePress_Ch08.md",
+    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/01 鲍姆加登和门德尔松.md",
     "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/10 阿多诺.md",
     "wiki/concepts/educational-philosophy/Hermeneutic Play.md",
     "wiki/concepts/educational-philosophy/Aesthetic Experience.md",
@@ -295,16 +315,6 @@
     "wiki/concepts/educational-philosophy/Aesthetic Consciousness.md",
     "wiki/facts/germany/Truth and Method.md",
     "wiki/facts/germany/The Origin of the Work of Art.md",
-    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch09-e321ffb5/batch-010/result.json",
-    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch09-e321ffb5/batch-009/result.json",
-    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch09-e321ffb5/batch-008/result.json",
-    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch09-e321ffb5/batch-007/result.json",
-    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch09-e321ffb5/batch-006/result.json",
-    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch09-e321ffb5/batch-005/result.json",
-    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch09-e321ffb5/batch-004/result.json",
-    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch09-e321ffb5/batch-003/result.json",
-    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch09-e321ffb5/batch-002/result.json",
-    "output/related-updates/Argument_Hammermeister_2002_Cambridge_Ch09-e321ffb5/batch-001/result.json",
     "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/09 海德格尔、伽达默尔.md",
     "raw/真理与方法.md",
     "raw/真理与方法_images/Image00085.jpg",
@@ -323,16 +333,6 @@
     "wiki/persons/us/Richard Riley.md",
     "wiki/persons/us/Jo Boaler.md",
     "wiki/facts/us/Why Johnny Can't Read 1955.md",
-    "wiki/facts/us/Back-to-Basics Movement.md",
-    "wiki/concepts/instruction-pedagogy/Look-Say Approach.md",
-    "wiki/facts/us/New Math.md",
-    "raw/林中路.md",
-    "wiki/persons/germany/Konrad Fiedler.md",
-    "wiki/persons/germany/Georg Simmel.md",
-    "wiki/facts/germany/The Aesthetic Dimension.md",
-    "wiki/facts/germany/An Essay on Man.md",
-    "wiki/facts/us/AERA Code of Ethics.md",
-    "wiki/persons/us/E. D. Hirsch, Jr.md",
     "未命名.canvas"
   ]
 }

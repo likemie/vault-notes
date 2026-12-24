@@ -2860,7 +2860,6 @@
     "Bengtsson, 2008": "Bengtsson, 2008",
     "Benick (2021)": "Benick, 2021",
     "Benick, 2021": "Benick, 2021",
-    "Benjamin (1936)": "Benjamin, 1936",
     "Benjamin (1940)": "Benjamin, 1940",
     "Benjamin (1968)": "Benjamin, 1968",
     "Benjamin (1992)": "Benjamin, 1992",
@@ -2868,7 +2867,6 @@
     "Benjamin F. Jones, 2009": "Benjamin F. Jones, 2009",
     "Benjamin et al. (2000)": "Benjamin et al., 2000",
     "Benjamin et al., 2000": "Benjamin et al., 2000",
-    "Benjamin, 1936": "Benjamin, 1936",
     "Benjamin, 1940": "Benjamin, 1940",
     "Benjamin, 1968": "Benjamin, 1968",
     "Benjamin, 1992": "Benjamin, 1992",
@@ -10720,8 +10718,6 @@
     "Frymier & Houser, 2000": "Frymier & Houser, 2000",
     "Frølich et al. (2019)": "Frølich et al., 2019",
     "Frølich et al., 2019": "Frølich et al., 2019",
-    "Früchtl (1986)": "Früchtl, 1986",
-    "Früchtl, 1986": "Früchtl, 1986",
     "Fuad et al. (2023)": "Fuad et al., 2023",
     "Fuad et al., 2023": "Fuad et al., 2023",
     "Fuchs & De Jaegher (2009)": "Fuchs & De Jaegher, 2009",
@@ -14092,6 +14088,8 @@
     "Hogan, 2014b": "Hogan, 2014b",
     "Hoge & Coladarci (1989)": "Hoge & Coladarci, 1989",
     "Hoge & Coladarci, 1989": "Hoge & Coladarci, 1989",
+    "Hohendahl (1990)": "Hohendahl, 1990",
+    "Hohendahl, 1990": "Hohendahl, 1990",
     "Hohn (2002)": "Hohn, 2002",
     "Hohn, 2002": "Hohn, 2002",
     "Hoinville & Jowell (1978)": "Hoinville & Jowell, 1978",
@@ -21011,6 +21009,10 @@
     "Meng, 2023": "Meng, 2023",
     "Menges & Brinko (1986)": "Menges & Brinko, 1986",
     "Menges & Brinko, 1986": "Menges & Brinko, 1986",
+    "Menke (1998)": "Menke, 1998",
+    "Menke, 1998": "Menke, 1998",
+    "Menke-Eggers (1988)": "Menke-Eggers, 1988",
+    "Menke-Eggers, 1988": "Menke-Eggers, 1988",
     "Menken (2006)": "Menken, 2006",
     "Menken, 2006": "Menken, 2006",
     "Menninghaus (1999)": "Menninghaus, 1999",
@@ -27371,6 +27373,8 @@
     "Sauder, 2008": "Sauder, 2008",
     "Sauer et al. (2014)": "Sauer et al., 2014",
     "Sauer et al., 2014": "Sauer et al., 2014",
+    "Sauerland (1979)": "Sauerland, 1979",
+    "Sauerland, 1979": "Sauerland, 1979",
     "Saunders (2014)": "Saunders, 2014",
     "Saunders (2015)": "Saunders, 2015",
     "Saunders, 2014": "Saunders, 2014",
@@ -57643,21 +57647,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/instruments/tests/Collegiate Learning Assessment.md"
-      ],
-      "title": ""
-    },
-    "Benjamin, 1936": {
-      "aliases": [
-        "Benjamin, 1936",
-        "Benjamin (1936)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Benjamin, 1936"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md"
       ],
       "title": ""
     },
@@ -116209,21 +116198,6 @@
       ],
       "title": "Strengthening the Strategic Capacity of Public Universities: The Role of Internal Governance Models"
     },
-    "Früchtl, 1986": {
-      "aliases": [
-        "Früchtl, 1986",
-        "Früchtl (1986)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Früchtl, 1986"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md"
-      ],
-      "title": ""
-    },
     "Fuad et al., 2023": {
       "aliases": [
         "Fuad et al., 2023",
@@ -141432,6 +141406,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Teacher-based judgments of academic achievement: A review of literature"
+    },
+    "Hohendahl, 1990": {
+      "aliases": [
+        "Hohendahl, 1990",
+        "Hohendahl (1990)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hohendahl, 1990"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md"
+      ],
+      "title": ""
     },
     "Hohn, 2002": {
       "aliases": [
@@ -192193,6 +192182,36 @@
       "seen_in": [],
       "title": "Effects of Student Evaluation Feedback: A Meta-Analysis of Higher Education Research"
     },
+    "Menke, 1998": {
+      "aliases": [
+        "Menke, 1998",
+        "Menke (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Menke, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md"
+      ],
+      "title": ""
+    },
+    "Menke-Eggers, 1988": {
+      "aliases": [
+        "Menke-Eggers, 1988",
+        "Menke-Eggers (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Menke-Eggers, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md"
+      ],
+      "title": ""
+    },
     "Menken, 2006": {
       "aliases": [
         "Menken, 2006",
@@ -239643,6 +239662,21 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md"
       ],
       "title": "Geschichte lernen in biographischer Perspektive. Nachhaltigkeit – Entwicklung – Generationendifferenz"
+    },
+    "Sauerland, 1979": {
+      "aliases": [
+        "Sauerland, 1979",
+        "Sauerland (1979)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sauerland, 1979"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch10.md"
+      ],
+      "title": ""
     },
     "Saunders, 2014": {
       "aliases": [
