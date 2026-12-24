@@ -38,6 +38,11 @@
     "ea625372d2003bc8",
     "dfa94d426ffba11c"
   ],
+  "wiki/arguments/books/Cheng_2026_KeJiChuangXin/Argument_Cheng_2026_KeJiChuangXin.md": [
+    "fd803b2dd8776295",
+    "1693a50256935fb1",
+    "a02d5edb24f4c965"
+  ],
   "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01.md": [
     "038ed496e5d0ef85"
   ],
@@ -315,8 +320,22 @@
     "4eb5a07b5ff2af1b",
     "ae62f6099869a53d"
   ],
+  "wiki/arguments/journal-articles/Educational Research/Argument_Brown_2017_EducRes.md": [
+    "28652c8db99ec41f",
+    "c56bbb53d784373b"
+  ],
   "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md": [
     "028580fe459f57c4"
+  ],
+  "wiki/arguments/journal-articles/Encuentros sobre Educación/Argument_Schulte_2009_EncuentrosEducacion.md": [
+    "7d323c5850f752bc"
+  ],
+  "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md": [
+    "06a0c51b5319474b",
+    "7ec82b185d13e9e3",
+    "1d3e0cec9446b522",
+    "cbb4e5b0eabd4bf4",
+    "9871eb4f1070060f"
   ],
   "wiki/arguments/journal-articles/Global Education Outlook/Argument_Peng_2009_GEO.md": [
     "77b3a62508e4f71f"
@@ -500,6 +519,12 @@
   "wiki/arguments/journal-articles/School Leadership & Management/Argument_Eacott_2017_SLM.md": [
     "02329ea3561d9133"
   ],
+  "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md": [
+    "5b043cf3f4b96c94",
+    "df49955accac293e",
+    "d2311445c7f87cbc",
+    "bdf04d0b24d4752d"
+  ],
   "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md": [
     "1f87c15287750f0a",
     "09e24d93e0c0e73a",
@@ -518,6 +543,10 @@
   ],
   "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md": [
     "be592d9fd3cc7152"
+  ],
+  "wiki/arguments/journal-articles/Technology in Society/Argument_Atkinson_2008_TIS.md": [
+    "344c3008e944b697",
+    "a4306d102f0d8af8"
   ],
   "wiki/arguments/journal-articles/Tertiary Education and Management/Argument_Ryttberg_Geschwind_2021_TEM.md": [
     "2ba2d9e9bbc31950",
@@ -880,6 +909,12 @@
   "wiki/facts/germany/Schulen im Team.md": [
     "b4f584d02ca9f2b3"
   ],
+  "wiki/facts/netherlands/CWTS Leiden Ranking.md": [
+    "abb5e26e42cdf8a5",
+    "ab11699d17302ed0",
+    "90b2b121ad777b12",
+    "1f762ef21061ba9e"
+  ],
   "wiki/facts/new-zealand/NZ Curriculum Refresh 2021-2026.md": [
     "82ab96855910dd22"
   ],
@@ -887,6 +922,9 @@
     "9dcbbae3f1a54cce",
     "f878861235d49a7a",
     "79535e9445016957"
+  ],
+  "wiki/facts/spain/SCImago Institutions Rankings.md": [
+    "e66c7d98670642f7"
   ],
   "wiki/facts/uk/EEF Teaching and Learning Toolkit.md": [
     "dab0c2fa1541cd7b"
@@ -1070,11 +1108,21 @@
     "aedddd5e8e58795b",
     "543735ec9469ec44"
   ],
+  "wiki/persons/france/Victor Cousin.md": [
+    "108a72d53cfd75dd",
+    "a1ffdd6a609e5937",
+    "e22a591d58dfe937",
+    "fab4f375146a5ba8"
+  ],
   "wiki/persons/germany/Arthur Schopenhauer.md": [
     "5ff77bc4609de960"
   ],
   "wiki/persons/germany/Axel Honneth.md": [
     "c43ce585df4cb48d"
+  ],
+  "wiki/persons/germany/Edmund Husserl.md": [
+    "7a8f137b23493715",
+    "aef41e46871be756"
   ],
   "wiki/persons/germany/Herman Nohl.md": [
     "453263a8712b94e4"
@@ -1171,6 +1219,10 @@
   "wiki/persons/us/B. F. Skinner.md": [
     "510f51cd67c71015",
     "1fcf57ab33108f2b"
+  ],
+  "wiki/persons/us/George Herbert Mead.md": [
+    "333e90bb28567796",
+    "853b3996fec363c7"
   ],
   "wiki/persons/us/J. C. R. Licklider.md": [
     "cc0249be7a26555e"
@@ -1323,47 +1375,5 @@
     "6f3e0f54b256e054",
     "0bd889ba81cc4763",
     "2340cd28640ddacb"
-  ],
-  "wiki/arguments/journal-articles/Science and Technology Management Research/Argument_Han_2026_STMR.md": [
-    "5b043cf3f4b96c94",
-    "df49955accac293e",
-    "d2311445c7f87cbc",
-    "bdf04d0b24d4752d"
-  ],
-  "wiki/arguments/journal-articles/Technology in Society/Argument_Atkinson_2008_TIS.md": [
-    "344c3008e944b697",
-    "a4306d102f0d8af8"
-  ],
-  "wiki/persons/germany/Edmund Husserl.md": [
-    "7a8f137b23493715",
-    "aef41e46871be756"
-  ],
-  "wiki/persons/us/George Herbert Mead.md": [
-    "333e90bb28567796",
-    "853b3996fec363c7"
-  ],
-  "wiki/arguments/books/Cheng_2026_KeJiChuangXin/Argument_Cheng_2026_KeJiChuangXin.md": [
-    "fd803b2dd8776295",
-    "1693a50256935fb1",
-    "a02d5edb24f4c965"
-  ],
-  "wiki/arguments/journal-articles/Encuentros sobre Educación/Argument_Schulte_2009_EncuentrosEducacion.md": [
-    "7d323c5850f752bc"
-  ],
-  "wiki/arguments/journal-articles/European Journal of Education/Argument_Marginson_2014_EJE.md": [
-    "06a0c51b5319474b",
-    "7ec82b185d13e9e3",
-    "1d3e0cec9446b522",
-    "cbb4e5b0eabd4bf4",
-    "9871eb4f1070060f"
-  ],
-  "wiki/facts/netherlands/CWTS Leiden Ranking.md": [
-    "abb5e26e42cdf8a5",
-    "ab11699d17302ed0",
-    "90b2b121ad777b12",
-    "1f762ef21061ba9e"
-  ],
-  "wiki/facts/spain/SCImago Institutions Rankings.md": [
-    "e66c7d98670642f7"
   ]
 }
