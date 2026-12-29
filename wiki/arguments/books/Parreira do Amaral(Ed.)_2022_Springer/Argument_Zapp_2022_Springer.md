@@ -9,7 +9,7 @@ title: "Argument_Zapp_2022_Springer"
 argument_key: "Argument_Zapp_2022_Springer"
 argument_display_title: "Universities, sustainable development and the 'knowledge turn' in global governance – Causes, mechanisms and risks"
 argument_kind: "book"
-argument_related_count: 46
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -44,9 +44,11 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Pride in Learning]]"
   - "[[International Education Hubs]]"
+  - "[[Technopole]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Theory of Knowledge]]"
   - "[[Geopolitics of Knowledge]]"
+  - "[[Commodification]]"
   - "[[Public Value]]"
   - "[[Third Mission]]"
   - "[[Champ]]"
@@ -77,7 +79,7 @@ sources:
 part_of: '[[Argument_Parreira do Amaral_2022_Springer]]'
 status: draft
 created: '2026-05-11'
-updated: 2026-11-25
+updated: 2026-12-30
 year: 2022
 doi: ""
 citation_aliases:
@@ -182,7 +184,7 @@ Zapp 在前四步论证了知识如何进入治理，第五步翻转视角——
 - 诺贝尔奖得主被当作"国家[[Pride in Learning|骄傲]]"来庆祝(Baram-Tsabari & Segev, 2018)
 - 总统国事访问的行程中，大学取代了军事基地成为重要的"打卡点"
 - 各国推出"卓越计划"（excellence initiatives）和大规模研究资助来提升本国科学和[[Systems of Innovation|创新系统]](Zapp et al., 2018)
-- 建设 "[[International Education Hubs|国际教育枢纽]]"、"知识村""智慧城市"和"技术极"（technopoles）以吸引外国人才和资本(Knight, 2018; Moisio, 2018)
+- 建设 "[[International Education Hubs|国际教育枢纽]]"、"知识村""智慧城市"和"[[Technopole|技术极]]"（technopoles）以吸引外国人才和资本(Knight, 2018; Moisio, 2018)
 - 高等教育是[[World Trade Organization|世界贸易组织]]（World Trade Organization, WTO）《[[GATS and Trade in Education Services|服务贸易总协定]]》（General Agreement on Trade in Services, GATS）中被最频繁纳入的行业(WTO, 2020)，详见 [[GATS and Trade in Education Services]]
 - 二十国集团（G20）开始实施研究计分卡评估各国研究系统表现(Web of Science Group, 2019)
 
@@ -192,7 +194,7 @@ Zapp 在前四步论证了知识如何进入治理，第五步翻转视角——
 
 Zapp 的最终判断(p.157)：大学已经跃入全球治理的舞台，但它的位置还不稳固。它既是全球议程的追随者（因为 [[UN Sustainable Development Goals|SDGs]] 是联合国制定的，大学只是"对齐"），又可能是权力结构的重塑者（因为它拥有独立的知识权威）。能否从前者变成后者，取决于大学是否愿意不只是"跟着 SDGs 走"，而是**主动定义什么是值得追求的目标、什么是真正的问题**。
 
-> 例：Zapp 在最后一段提到，尽管面临民粹主义反弹和高教商品化，大学社群——学生、教师甚至校长——已经在全球公共争议中扮演了引人注目的公开角色："Rhodes Must Fall""Black Lives Matter""#MeToo""Scientists for Future"和 COVID-19 公共讨论。这是一种新的"大学能动性"的信号：大学不只是提供证据的中立者，也可以是[[Public Value|公共价值]]的倡导者。
+> 例：Zapp 在最后一段提到，尽管面临民粹主义反弹和高教[[Commodification|商品化]]，大学社群——学生、教师甚至校长——已经在全球公共争议中扮演了引人注目的公开角色："Rhodes Must Fall""Black Lives Matter""#MeToo""Scientists for Future"和 COVID-19 公共讨论。这是一种新的"大学能动性"的信号：大学不只是提供证据的中立者，也可以是[[Public Value|公共价值]]的倡导者。
 
 > [!success] 主要发现
 

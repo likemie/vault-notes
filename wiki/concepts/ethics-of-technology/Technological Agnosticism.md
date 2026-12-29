@@ -9,7 +9,7 @@ aliases:
 summary: "指当代技术精英与软件工程师将技术创造活动本身视为纯粹目的，刻意回避对国家使命、政治立场、公共善与伦理价值进行实质决断与承诺的意识形态取向；其历史根源可追溯至20世纪后半叶欧美通识正典瓦解与反文化黑客伦理将国家定性为缺陷系统后，科技阶层向唯利是图消费互联网的全面退缩。"
 type: concept
 domain: "ethics-of-technology"
-related_count: 40
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -31,12 +31,16 @@ related_concepts:
   - "[[Moral Dualism]]"
   - "[[Hard Belief]]"
   - "[[Epoché]]"
+  - "[[Student Attitude]]"
+  - "[[Globalism]]"
   - "[[Hard Power]]"
   - "[[Civic Religion]]"
   - "[[Discourse]]"
   - "[[Cosmopolitanism]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Historical Amnesia]]"
   - "[[Effective Altruism]]"
+  - "[[Civic Obligation]]"
   - "[[Hacker Ethic]]"
   - "[[Cognitive Decoupling]]"
   - "[[Cultural Relativism]]"
@@ -47,7 +51,8 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Soft Belief]]"
   - "[[Variable]]"
-related_theories: []
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods:
   - "[[Effect Size]]"
 related_instruments: []
@@ -70,7 +75,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-30
 ---
 
 ---
@@ -109,7 +114,7 @@ updated: 2026-11-15
 > | 维度 | 本概念（技术不可知论） | 道德二元论（[[Moral Dualism]]） | 硬信念（[[Hard Belief]]） |
 > |---|---|---|---|
 > | **价值取向** | [[Epoché\|悬置]]价值判断，专注于纯粹工程建造 | 预设黑白对立的绝对伦理教条 | 承担现实代价，为共同体与制度理想辩护 |
-> | **政治态度** | 全球主义超脱与政治冷漠，退守消费级产品 | 对国家防务与[[Hard Power\|硬实力]]的道德谴责 | 明确承担捍卫民主政体与国家安全的战略责任 |
+> | **政治[[Student Attitude\|态度]]** | [[Globalism\|全球主义]]超脱与政治冷漠，退守消费级产品 | 对国家防务与[[Hard Power\|硬实力]]的道德谴责 | 明确承担捍卫民主政体与国家安全的战略责任 |
 > | **历史文化根基** | 承接战后通识正典解体带来的[[Civic Religion\|公民宗教]]真空 | 承接激进后现代道德解构与去殖民[[Discourse\|话语]] | 承接西方宪政法治与启蒙理性传统的大叙事 |
 > | **行动动机** | 追逐纯粹技术扩张与商业变现 | 追求道德纯洁性与自我感动 | 面对不完美的现实冲突进行务实建构 |
 
@@ -117,11 +122,11 @@ updated: 2026-11-15
 
 > [!feature] 核心要素
 > - **为了建造而建造的纯粹主义（Construction for Construction's Sake）** 将代码编写、系统扩容与平台扩张本身视为唯一的意义来源，拒绝探讨技术的终极政治意图与社会后果。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 71)]]
-> - **脱嵌于国家共同体的[[Cosmopolitanism|世界主义]]假象（Disembodied Cosmopolitanism）** 自诩为无国界的世界公民，认为自身财富与创新能力赋予了超越民族国家责任的特权。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 69–70)]]
+> - **脱嵌于国家共同体的[[Cosmopolitanism|世界主义]][[Aesthetic Semblance|假象]]（Disembodied Cosmopolitanism）** 自诩为无国界的世界公民，认为自身财富与创新能力赋予了超越民族国家责任的特权。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 69–70)]]
 > - **通识正典断裂诱发的价值虚无（Civilizational Dis-anchoring）** 伴随大学人文学科对西方传统通识的拆解，科技精英在成长过程中丧失了理解国家制度与自由价值的文化锚定，导致国家历史沦为“断线气球”。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Karp & Zamiska, 2025, pp. 88, 95–96)]]
 > - **[[Historical Amnesia|历史健忘症]]与责任剥离（Institutional Amnesia）** 抹杀早期研发受惠于[[DARPA|国防高级研究计划局]]（Defense Advanced Research Projects Agency, DARPA）等国家公共投资的历史事实，将成功完全归因于私人自由创新。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 74–75)]]
 > - **形式程序中立的庇护（Refuge in Procedural Neutrality）** 借助政治自由主义对不同善观念的程序中立主张，将技术研发界定为超越道德纷争的纯粹形式工具，从而回避对特定政治体制与国家防卫的实质承诺。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, pp. 213–215)]]
-> - **[[Effective Altruism|有效利他主义]]的功利折算（Utilitarian Evasion of Civic Duty）** 采纳将人类繁荣还原为单一福利指标的算术功利主义（如有效利他主义，Effective Altruism, EA），以全球抽象慈善抵消甚至取代对本土政治共同体的公民责任与制度防卫义务。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, pp. 212–213)]]
+> - **[[Effective Altruism|有效利他主义]]的功利折算（Utilitarian Evasion of [[Civic Obligation|Civic Duty]]）** 采纳将人类繁荣还原为单一福利指标的算术[[Utilitarianism|功利主义]]（如有效利他主义，Effective Altruism, EA），以全球抽象慈善抵消甚至取代对本土政治共同体的公民责任与制度防卫义务。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, pp. 212–213)]]
 
 > [!logic-map]- 技术不可知论的形成逻辑与后果
 > ```mermaid

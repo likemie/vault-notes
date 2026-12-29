@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 6
+fact_related_count: 7
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
   - theme/information-technology
 related_concepts:
   - "[[Emergence]]"
+  - "[[Commodification]]"
   - "[[General Purpose Technology]]"
   - "[[Co-invention]]"
 related_theories:
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-03
-updated: 2026-10-16
+updated: 2026-12-30
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-10-16
 
 > [!finding-cards] 政策效果评价
 > - **硬件准入门槛显著降低** 促成了美国计算机硬件产业多极化竞争格局，培育了小型机（Minicomputers）与高性能科学计算新细分市场。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 174–178)]]
-> - **软件与服务产业制度发轫** 为软件独立计价与商品化创造了市场前提，推动美国在全球软件与定制信息技术服务领域建立起数十年领先优势。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 178–180)]]
+> - **软件与服务产业制度发轫** 为软件独立计价与[[Commodification|商品化]]创造了市场前提，推动美国在全球软件与定制信息技术服务领域建立起数十年领先优势。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 178–180)]]
 > - **反垄断执法的前瞻性规制示范** 表明针对网络型基础硬件的反垄断干预能够有效防止主导企业阻碍新兴软件与互补性产业的诞生。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 184–186)]]
 
 > [!warrant]- 制度支撑与技术扩散

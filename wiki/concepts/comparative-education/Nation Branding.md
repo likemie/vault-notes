@@ -8,10 +8,10 @@ aliases:
 summary: "主权国家借鉴商业品牌营销理念与话语技术，将国家形象、文化声誉与公共制度体系包装为具备全球竞争优势的战略资产。在比较教育领域，国家品牌化促使政策制定者将综合学校与跨国测评优异表现脱嵌并凝练为国家教育标签，以此为教育出口构建商业吸引力，但遮蔽了教育在深层社会福利网络中的历史制度根基。"
 type: concept
 domain: "comparative-education"
-related_count: 36
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept
   - theme/comparative-education
@@ -30,7 +30,11 @@ related_concepts:
   - "[[Reference Society]]"
   - "[[Geopolitics]]"
   - "[[Discourse]]"
+  - "[[Commodification]]"
+  - "[[Pädagogische Haltung]]"
+  - "[[Intercultural Understanding]]"
   - "[[Cultural Disembedding]]"
+  - "[[Institutional Embeddedness]]"
   - "[[Social Support]]"
   - "[[Falsification]]"
   - "[[Finnish Paradoxes]]"
@@ -64,7 +68,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-09
-updated: 2026-11-21
+updated: 2026-12-30
 ---
 
 ---
@@ -92,15 +96,15 @@ updated: 2026-11-21
 > | 维度 | 国家品牌化（Nation Branding） | 参考社会（Reference Society） | 国家软实力（Soft Power） |
 > |:---|:---|:---|:---|
 > | **核心动因** | 追求跨境服务贸易出口、外汇收益与全球产业竞争优势 | 为输入国国内改革方案寻找外在化合法性背书 | 扩大国际地缘政治[[Discourse\|话语]]权与外交价值认同 |
-> | **主导逻辑** | 商业营销、声誉商品化与品牌价值变现 | 政策借用、符号投射与本土制度辩护 | 文化传播、双边援助与多边外交对话 |
-> | **对待教育态度** | 视教育为可解构、可封装的标准化高价值出口商品 | 视他国教育为验证自身改革方向可行性的示范体系 | 视教育为促进跨文化理解与青年亲和力的公益纽带 |
+> | **主导逻辑** | 商业营销、声誉[[Commodification\|商品化]]与品牌价值变现 | 政策借用、符号投射与本土制度辩护 | 文化传播、双边援助与多边外交对话 |
+> | **对待[[Pädagogische Haltung\|教育态度]]** | 视教育为可解构、可封装的标准化高价值出口商品 | 视他国教育为验证自身改革方向可行性的示范体系 | 视教育为促进[[Intercultural Understanding\|跨文化理解]]与青年亲和力的公益纽带 |
 > | **制度脱嵌程度** | 高（将复杂实践简化为单一国家标签与营销方案） | 中等（选择性摘取符合本土议程的政策构件） | 低（注重文化交流的本真性与长期浸润） |
 
 ---
 
 > [!feature] 核心要素
 > - **声誉资本的商业转译** 将国际组织评估（如 PISA）中获得的客观测评数据与跨国参访兴趣，直接话语重构为“国际市场对本国专业知识的商业需求”。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 387–388)]]
-> - **复杂制度的[[Cultural Disembedding|符号脱嵌]]与包装** 忽视教育体制在全纳福利、师资高待遇与社会平等网络中的深层制度嵌入性，将其提炼为可复制的模块化品牌特质。
+> - **复杂制度的[[Cultural Disembedding|符号脱嵌]]与包装** 忽视教育体制在全纳福利、师资高待遇与社会平等网络中的深层[[Institutional Embeddedness|制度嵌入]]性，将其提炼为可复制的模块化品牌特质。
 > - **跨学段声誉移花接木** 将公共财政资助且免试免费的义务教育公信力，跨学段转借给高等教育与职业教育，为其收取学费与海外营利设立正当性借口。
 
 > [!logic-map]- 要素关系

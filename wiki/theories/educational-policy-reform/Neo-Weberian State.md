@@ -9,10 +9,10 @@ aliases:
 summary: "由公共行政学者波利特（Christopher Pollitt）与布卡尔特（Geert Bouckaert）提出的国家治理与行政改革理论，用以概括欧洲大陆与北欧国家区别于英美新公共管理市场化的现代化转型路径。该理论保留韦伯式科层制作为公共利益、社会正义与公民权利守护者的制度基石，同时吸收结果导向与以公民为中心的现代管理技术，但在教育治理中主动限制激进的市场竞争、教育券与惩罚性排位表。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 19
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 20
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 tags:
   - theory/educational-policy-reform
   - theme/educational-governance
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[New Public Management]]"
   - "[[Bureaucracy]]"
+  - "[[Commodification]]"
   - "[[Performance Indicators]]"
   - "[[Paradigm]]"
   - "[[Test-Based Accountability]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -60,7 +61,7 @@ updated: 2026-12-21
 > - **知识位置** 根植于欧洲比较公共行政传统，在继承[[Max Weber|马克斯·韦伯]]（Max Weber）[[Bureaucracy|科层制]]理论的同时，与英美自由主义市场化治理模型形成学术对话。
 
 > [!claim] 核心判断
-> 新韦伯主义国家行政模型坚持以国家为公共利益与公民权利的根本守护者，维持行政法治与常任文官专业伦理的基础地位；在推进公共部门现代化时，该模式引入结果导向、效能评估与公民回应性，却始终抵制将公共服务商品化，排斥激进的市场选择与以公开排位表为特征的惩罚性问责。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 250, 254–255)]]
+> 新韦伯主义国家行政模型坚持以国家为公共利益与公民权利的根本守护者，维持行政法治与常任文官专业伦理的基础地位；在推进公共部门现代化时，该模式引入结果导向、效能评估与公民回应性，却始终抵制将公共服务[[Commodification|商品化]]，排斥激进的市场选择与以公开排位表为特征的惩罚性问责。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 250, 254–255)]]
 
 ---
 

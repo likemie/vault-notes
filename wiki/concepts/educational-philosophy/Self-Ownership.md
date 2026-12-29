@@ -6,16 +6,18 @@ aliases:
 summary: "自由至上主义的道德基石，主张个人对自身人格、身体、劳动与劳动成果享有专属产权，既用于反对再分配征税，也被延伸至生殖自由、器官买卖、协助自杀与自愿食人等伦理争论。"
 type: concept
 domain: "educational-philosophy"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/political-philosophy
   - theme/liberty
   - theory/libertarianism
 related_concepts:
+  - "[[Assisted Suicide]]"
+  - "[[Organ Markets]]"
   - "[[Minimal State]]"
   - "[[Trolley Problem]]"
 related_theories:
@@ -33,7 +35,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -43,8 +45,8 @@ updated: 2026-12-29
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 将人与自身身体、生命、劳动及劳动所得的关系界定为财产权关系，核心在于权利人有权决定如何处置其所有之物。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 65, 71)]]
-> - **用途** 为抵御[[Utilitarianism|功利主义]]以集体福利牺牲个体提供强有力的权利屏障，同时被广泛援引于反对再分配税、捍卫生殖自由、性自主、隐私权、器官交易与协助自杀等公共辩论。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 69–70)]]
-> - **边界** 一旦严格按产权逻辑贯彻到底，便无法拒绝出于荒诞目的或危及生命的器官买卖，也难以禁止剥离了绝症同情因素的自愿食人。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 71–74)]]
+> - **用途** 为抵御[[Utilitarianism|功利主义]]以集体福利牺牲个体提供强有力的权利屏障，同时被广泛援引于反对再分配税、捍卫生殖自由、性自主、隐私权、器官交易与[[Assisted Suicide|协助自杀]]等公共辩论。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 69–70)]]
+> - **边界** 一旦严格按产权逻辑贯彻到底，便无法拒绝出于荒诞目的或危及生命的[[Organ Markets|器官买卖]]，也难以禁止剥离了绝症同情因素的自愿食人。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 71–74)]]
 
 > [!citation-card|notitle] [[Robert Nozick|诺齐克]]论产权的核心含义
 > 对某物享有财产权的核心，在于决定如何处置该物的权利。（Nozick, 1974; [[Argument_Sandel_2009_AllenLane_Ch03|Sandel, 2009, p. 71]]）

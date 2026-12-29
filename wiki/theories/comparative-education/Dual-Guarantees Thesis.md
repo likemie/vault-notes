@@ -7,7 +7,7 @@ aliases:
 summary: "特里斯坦·邦内尔提出的国际教育扩张解释模型，主张全球化英语授课学校（GEMIS）在 2017 至 2027 年间的预期翻倍增长，源自需求侧家庭对资本积累与社会区分的“保障”预期与供给侧投资者对低风险收益及国家对经济增长“保障”预期的精准咬合，但这一建立在主观感知之上的基础具有概念弱化与地缘政治脆弱性。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 31
+theory_related_count: 32
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[English as a Medium of Instruction]]"
   - "[[Champ]]"
   - "[[Neoliberalism]]"
+  - "[[Commodification]]"
   - "[[Global Middle Class]]"
   - "[[International Education]]"
   - "[[Symbolic Capital]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -64,7 +65,7 @@ updated: 2026-12-21
 > - **解释对象** [[Globalised English Medium of Instruction Schools|全球化英语授课学校]]（Globalised [[English as a Medium of Instruction|English Medium of Instruction]] Schools, GEMIS）在经历数次全球金融危机后仍保持高速扩张，并被预测在 2017 至 2027 年间实现学校、学生、师资与学费收入全面翻倍的动力机制。
 > - **理论问题** 既有研究多停留于罗列“英语成为全球通用语”或“入读世界顶尖大学”等单一需求侧因素，缺少能够同时整合需求侧消费者动机、供给侧跨国资本行为以及民族国家政策的整体解释框架。
 > - **理论类型** 结合[[Pierre Bourdieu|皮埃尔·布迪厄]]（Pierre Bourdieu）[[Champ|场域]]-资本理论与政治经济学视角的教育市场扩张解释模型。
-> - **知识位置** 隶属于批判教育社会学与比较教育学，回应[[World Society Theory|世界社会理论]]（World Polity Theory）对全球教育趋同的宏观叙事以及[[Neoliberalism|新自由主义]]监管放松下的教育商品化议题。
+> - **知识位置** 隶属于批判教育社会学与比较教育学，回应[[World Society Theory|世界社会理论]]（World Polity Theory）对全球教育趋同的宏观叙事以及[[Neoliberalism|新自由主义]]监管放松下的教育[[Commodification|商品化]]议题。
 
 > [!claim] 核心判断
 > 2017 至 2027 年 GEMIS 的史无前例扩张预期，建立在一组相互强化的主观感知“保障”（perceived ‘guarantees’）之上：需求侧的[[Global Middle Class|全球中产阶级]]及本地家庭将英语[[International Education|国际教育]]视为获取社会、文化、[[Symbolic Capital|符号资本]]及优质就业的“快捷修复”（quick fix），而供给侧的[[Private Equity|私募股权]]、公开市场投资者与新兴民族国家则将其视为抗衰退的“快速回报”（quick return）与增长引擎；这种供需双方的低风险幻象共同推动了资本积累，却因概念正当性侵蚀与[[Geopolitics|地缘政治]]风险而根基不稳。[[Argument_Bunnell_2019_Emerald_Ch01|(Bunnell, 2019, Ch. 1, pp. 44–48)]]

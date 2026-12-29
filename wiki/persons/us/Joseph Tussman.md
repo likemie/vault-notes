@@ -8,7 +8,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 15
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[General Education]]"
   - "[[Critical Junctures]]"
+  - "[[Civic Obligation]]"
   - "[[Western Civilization Course]]"
   - "[[Canon Wars]]"
   - "[[Technological Republic]]"
@@ -35,6 +36,7 @@ related_persons:
   - "[[Edmund Burke]]"
   - "[[Plato]]"
   - "[[Aristotle]]"
+  - "[[John Stuart Mill]]"
   - "[[Karl Marx]]"
   - "[[James Madison]]"
   - "[[Alexander Karp]]"
@@ -46,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -57,7 +59,7 @@ updated: 2026-12-20
 > - **代表贡献** 创立聚焦城邦危机的跨学科整合通识模式；在 1968 年发表关于正典篇目筛选机制的经典质问。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Karp & Zamiska, 2025, p. 88)]]
 
 > [!citation-card] 图斯曼论大学通识正典的篇目筛选困境
-> 我们选了[[Plato|柏拉图]]，但为何不选[[Aristotle|亚里士多德]]？为何没有更多欧里庇得斯？选了《失乐园》，为何不选但丁？选了约翰·斯图尔特·密尔，为何不选[[Karl Marx|马克思]]？[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Tussman, 1968; cited in Karp & Zamiska, 2025, p. 88)]]
+> 我们选了[[Plato|柏拉图]]，但为何不选[[Aristotle|亚里士多德]]？为何没有更多欧里庇得斯？选了《失乐园》，为何不选但丁？选了约翰·斯图尔特·[[John Stuart Mill|密尔]]，为何不选[[Karl Marx|马克思]]？[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07|(Tussman, 1968; cited in Karp & Zamiska, 2025, p. 88)]]
 >
 > *We have Plato, but why not Aristotle? Why not more Euripides? Paradise Lost, but why not Dante? John Stuart Mill, but why not Marx?*
 
@@ -76,7 +78,7 @@ updated: 2026-12-20
 > [!thought-timeline] 思想发展
 > - **1960年代初 — 政治义务与民主公民教育** 探讨公民身份的哲学根基与政治责任。
 >   - **代表著作** *Obligation and the Body Politic* (1960)。
->   - **关键概念** 公民义务、政治共同体、契约伦理。
+>   - **关键概念** [[Civic Obligation|公民义务]]、政治共同体、契约伦理。
 > - **1960年代末 — 整合[[General Education|通识教育]]实验与正典反思** 探索打破碎片化学分制、以核心正典为中心的整合教育方案。
 >   - **代表著作** *Experiment and Innovation: New Directions in Education at the University of California* (1968); *The Collegiate Rite of Passage* (1968)。
 >   - **关键概念** [[Western Civilization Course]]、[[Canon Wars]]、[[General Education]]。

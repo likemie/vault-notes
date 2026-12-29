@@ -8,10 +8,10 @@ aliases:
 summary: "教育政策与治理批判范畴，指在维持国家全额财政拨款、法定免费入学与公立机构外壳的前提下，通过引入公私网络治理、产品测试平台、商业技能培训与准市场机制，使商业逻辑深度穿透公立教育系统的微观治理形态"
 type: concept
 domain: "educational-policy-reform"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 22
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/marketisation
   - theme/privatisation
@@ -29,25 +29,30 @@ related_concepts:
   - "[[Charter Schools]]"
   - "[[Endogenous Privatisation]]"
   - "[[School Choice]]"
+  - "[[Commodification]]"
+  - "[[Institutional Hybridity]]"
   - "[[Transnational Education]]"
   - "[[Educational Privatisation]]"
   - "[[Paradigm]]"
   - "[[Quasi-market]]"
   - "[[Competition State]]"
+  - "[[Teacher Identity]]"
 related_persons:
   - "[[Nafsika Alexiadou]]"
 related_arguments:
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
+related_facts:
+  - "[[European Education]]"
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Soft Privatisation
-> 软性私有化（Soft Privatisation）指在不直接改变公立学校所有权与法律归属的前提下，通过渗透私营部门运作模式与价值规范来重构公共教育的新型治理形态。卢卡斯·科恩（Lucas Cone）与卡佳·布勒格（Katja Brøgger, 2020）提出该概念，用以反思欧洲教育治理的[[Neoliberalism|新自由主义]]变迁。区别于直接变卖学校资产、发放[[School Vouchers|教育券]]或全盘外包的“硬性私有化”（Hard Privatisation），软性私有化在维持国家公共财政兜底、法定免收学费与福利国家宪制外观的前提下，依托[[Public-Private Partnership|公私伙伴关系]]（PPP）、教育科技测试平台（Living Labs）、商业微专业规训及法人外壳重组，使得市场竞争逻辑与私人商业利益深层穿透公立教育系统的肌体。金莫·库尔蒂（Kimmo Kuortti, 2025）指出，芬兰[[Education Export|教育出口]]正是借助软性私有化路径，在不打破国内免费原则的同时，将公立学校[[Alienation|异化]]为私营资本的商业试验场。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 380, 391–393)]]
+> 软性私有化（Soft Privatisation）指在不直接改变公立学校所有权与法律归属的前提下，通过渗透私营部门运作模式与价值规范来重构公共教育的新型治理形态。卢卡斯·科恩（Lucas Cone）与卡佳·布勒格（Katja Brøgger, 2020）提出该概念，用以反思[[European Education|欧洲教育]]治理的[[Neoliberalism|新自由主义]]变迁。区别于直接变卖学校资产、发放[[School Vouchers|教育券]]或全盘外包的“硬性私有化”（Hard Privatisation），软性私有化在维持国家公共财政兜底、法定免收学费与福利国家宪制外观的前提下，依托[[Public-Private Partnership|公私伙伴关系]]（PPP）、教育科技测试平台（Living Labs）、商业微专业规训及法人外壳重组，使得市场竞争逻辑与私人商业利益深层穿透公立教育系统的肌体。金莫·库尔蒂（Kimmo Kuortti, 2025）指出，芬兰[[Education Export|教育出口]]正是借助软性私有化路径，在不打破国内免费原则的同时，将公立学校[[Alienation|异化]]为私营资本的商业试验场。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 380, 391–393)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向在维持公办制度框架表象下，商业逻辑与私营利益通过[[Network Governance|网络治理]]、合同协作与测试平台对公立系统进行的隐蔽穿透。
@@ -92,8 +97,8 @@ updated: 2026-11-19
 
 ---
 
-> [!concept-proposition] 命题一｜软性私有化通过双轨法人与边缘特区瓦解去商品化防线
-> **双轨法人的道德掩蔽机制** 阐述国家如何在不触动国内宪制底线的同时，通过制度混杂化开辟商业逐利特区。
+> [!concept-proposition] 命题一｜软性私有化通过双轨法人与边缘特区瓦解去[[Commodification|商品化]]防线
+> **双轨法人的道德掩蔽机制** 阐述国家如何在不触动国内宪制底线的同时，通过[[Institutional Hybridity|制度混杂]]化开辟商业逐利特区。
 >
 > > [!claim] Kuortti, K.
 > > **双轨法人架构的制度混杂风险** 芬兰通过修改《职业教育法》允许公立职业院校设立私法有限责任公司（LLC）开展海外有偿授课。这种安排一方面在形式上恪守了国内公立教育免费的道德契约，另一方面却通过向商业子公司出租公立校舍、设备与编制教师，使得公共资产实质性演化为跨境谋利的生产要素，架空了传统公法与财政问责机制。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 388–389)]]
@@ -151,4 +156,4 @@ updated: 2026-11-19
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 运用软性私有化视角剖析芬兰教育出口政策文本，揭示国家如何通过修改职业教育法规设立双轨商业法人、设立微专业重塑教师认同，以及将公立课堂改造为私企测试平台。
+> - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 运用软性私有化视角剖析芬兰教育出口政策文本，揭示国家如何通过修改职业教育法规设立双轨商业法人、设立微专业重塑[[Teacher Identity|教师认同]]，以及将公立课堂改造为私企测试平台。

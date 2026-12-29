@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 26
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Pragmatic Paradigm]]"
   - "[[Value Neutrality]]"
   - "[[Paradigm]]"
+  - "[[Commodification]]"
   - "[[Communicative Rationality]]"
   - "[[Technical Rationality]]"
 related_theories:
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-16"
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -113,7 +114,7 @@ updated: 2026-12-29
 > [!influence-path] 影响路径
 > - **理论路径** 开创法兰克福学派第一代批判理论的跨学科框架，深刻影响了阿多诺、马尔库塞、[[Jürgen Habermas|哈贝马斯]]及现代社会批判理论。
 > - **认识论路径** 其对传统理论与批判理论的经典划界，成为教育批判研究、质性反思[[Paradigm|范式]]与批判政策分析的核心认识论起点。
-> - **文化批判路径** 与阿多诺合著的文化工业批判，开创了现代大众娱乐商品化与民主心智侵蚀研究的理论传统。
+> - **文化批判路径** 与阿多诺合著的文化工业批判，开创了现代大众娱乐[[Commodification|商品化]]与民主心智侵蚀研究的理论传统。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|Cohen et al. (2011, pp. 26–27)]] — 阐发霍克海默《传统理论与批判理论》对实证范式的反思及解放旨趣。

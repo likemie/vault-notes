@@ -8,7 +8,7 @@ aliases:
 summary: "批判教育学、国家理论与教育哲学中的核心构念，指公立教育所培育的具备民主权利、公共理性、具身教化与反思批判能力的完整主体，抵御新自由主义市场化与实证主义可见监控对人性的工具化剥离。"
 type: concept
 domain: "comparative-education"
-related_count: 40
+related_count: 41
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Critical Pedagogy]]"
   - "[[Banking Model of Education]]"
   - "[[Epistemic Agency]]"
+  - "[[Commodification]]"
   - "[[Democratic Education]]"
   - "[[Visible Learning]]"
   - "[[Popular Education]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-28
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -109,7 +110,7 @@ updated: 2026-12-29
 > - **政治公民性与宪法契约保障** 依托[[State Educational Sovereignty|国家教育主权]]与普遍公民权，在平等的公共学校[[Champ|场域]]中习得民主审议、阶级结构认知与公共问责能力（[[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009, p. 79]]）。
 > - **[[Epistemology|认识论]]反思与[[Conscientization|批判意识觉醒]]（Conscientization）** 继承[[Paulo Freire|弗莱雷]][[Critical Pedagogy|批判教育学]]传统，抗拒将知识物化灌输的银行[[Banking Model of Education|储蓄式教育]]，确立能够反思现实、命名世界并投身社会变革的[[Epistemic Agency|认识主体性]]。
 > - **具身存在与教化精神自足性（Embodied [[Bildung]]）** 继承德意志教化哲学与身体[[Phenomenology|现象学]]，教育主体通过身心肉身化与世界延展的双向辩证运动实现心智自足，拒斥[[Cognitive Capitalism|认知资本主义]]将教育简化为劳动力单向再生产（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 8–10]]）。
-> - **伦理团结与反商品化防线** 植根于集体互助与社群正义，抵制新自由主义将教育异化为踩踏同侪、追逐阶层特权的自私竞技场。
+> - **伦理团结与反[[Commodification|商品化]]防线** 植根于集体互助与社群正义，抵制新自由主义将教育异化为踩踏同侪、追逐阶层特权的自私竞技场。
 
 ---
 

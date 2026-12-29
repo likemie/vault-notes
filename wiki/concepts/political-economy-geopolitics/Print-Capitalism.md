@@ -7,7 +7,7 @@ aliases:
 summary: "本尼迪克特·安德森界定现代民族意识形成机制的核心构念，指资本主义商品生产体系与机械复制印刷技术的历史结合。其追求资本增殖与开拓大众市场的内在动力，打破了拉丁文双语精英市场的垄断壁垒，将分散的地方方言装配为跨地域的标准化印刷语言；美洲殖民地经验进一步揭示，报纸商品在齐一空洞时间中塑造共读同胞，而其在地化流通网络界定了分立主权实体的地理边界。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Print-Language]]"
   - "[[Determinism]]"
+  - "[[Commodification]]"
   - "[[Official Nationalism]]"
   - "[[Homework]]"
   - "[[Scaling Up]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 
 ---
@@ -69,7 +70,7 @@ updated: 2026-12-14
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 聚焦资本增殖动力、机械复制技术与语言符号系统三者的历史性汇聚，揭示大众媒介商品的工业化生产与市场流通如何塑造人类群体的政治认同。
 > - **用途** 帮助研究者透视物质媒介技术在建构现代国家、公共领域及主权意识中的制度中介功能，破除纯粹唯心主义的观念史与机械的经济[[Determinism|决定论]]。
-> - **边界** 适用于解释现代大众传媒、读写能力普及与民族认同的协同演进过程；不适用于缺乏商品化图书报刊市场的前现代帝国或完全依托口语仪式维系的传统部落。
+> - **边界** 适用于解释现代大众传媒、读写能力普及与民族认同的协同演进过程；不适用于缺乏[[Commodification|商品化]]图书报刊市场的前现代帝国或完全依托口语仪式维系的传统部落。
 
 > [!citation-card] 安德森论资本主义、技术与语言宿命的聚合
 > 使得新共同体在肯定意义上变得可以想象的，是一种半偶然却具有爆发力的相互作用：一种生产体系与生产关系（资本主义）、一种传播技术（印刷术）以及人类语言不可消弭的多样性宿命。[[Argument_Anderson_2016_Verso_Ch03|(Anderson, 2016, pp. 44–45)]]

@@ -11,11 +11,11 @@ aliases:
 summary: "研究型大学内部负责知识产权法律保护、专利许可谈判、商业化路径评估与衍生企业孵化支持的专业职能部门；作为《拜杜法案》赋权与大学第三使命制度化的核心组织载体，既充当学术研究与产业市场的交易中介，又面临职能局限于正式交易端、院系微观碎片化，以及知识虚构商品化对跨组织科研协作构成梗阻的制度张力。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 55
+related_count: 56
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
-updated: 2026-12-08
+updated: 2026-12-30
 tags:
   - theme/technology-transfer
   - level/higher-education
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Foreground IP]]"
   - "[[Scaling Up]]"
   - "[[Translational Research]]"
+  - "[[Commodification]]"
   - "[[Market Fundamentalism]]"
   - "[[Alienation]]"
   - "[[Knowledge Production]]"
@@ -179,7 +180,7 @@ created: 2026-06-03
 
 ---
 
-> [!concept-proposition] 命题四｜TTO 的排他性专利商业化导向陷入虚构商品化困境，对开放科研协同构成制度性阻断
+> [!concept-proposition] 命题四｜TTO 的排他性专利商业化导向陷入虚构[[Commodification|商品化]]困境，对开放科研协同构成制度性阻断
 > **产权排他性与波兰尼虚构商品批判** 探讨大学技术转移办公室（TTO）受[[Market Fundamentalism|市场原教旨主义]]驱动过度追求排他性专有权与高额版税分成，导致学术知识被[[Alienation|异化]]为虚构商品，并在校企与跨机构合作中筑起法务壁垒。
 
 > [!claim] [[Argument_Block_2008_PS|Block (2008)]]

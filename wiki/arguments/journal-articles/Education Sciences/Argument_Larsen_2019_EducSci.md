@@ -9,7 +9,7 @@ title: "Argument_Larsen_2019_EducSci"
 argument_key: "Argument_Larsen_2019_EducSci"
 argument_display_title: "Blindness in seeing: A philosophical critique of the Visible Learning paradigm in education"
 argument_kind: "journal-article"
-argument_related_count: 63
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Geisteswissenschaften]]"
   - "[[Ontology]]"
+  - "[[Lifeworld]]"
   - "[[Discourse]]"
   - "[[Neoliberalism]]"
   - "[[Scale in Higher Education]]"
@@ -102,7 +103,7 @@ sources:
 part_of: ''
 status: stable
 created: '2026-05-04'
-updated: 2026-12-12
+updated: 2026-12-30
 ---
 ---
 
@@ -129,7 +130,7 @@ updated: 2026-12-12
 > | **文化诠释学与全视凝视谱系**<br>文化批判哲学 | 借助[[Peter Sloterdijk\|彼得·斯洛特戴克]]（Peter Sloterdijk）对奥古斯丁全知全视上帝的世俗化剖析，揭示现代测评、[[PISA\|国际学生评估项目]]（Programme for International Student Assessment, PISA）与算法治理作为视觉监控技术的深层神学渊源。 |
 
 > [!warrant]- 理论如何支撑论证
-> 科学哲学与欧陆现象学充当解构实证评价神话的核心支点。通过区分经验探究的[[Epistemology|认识论]]条件与人类存在的[[Ontology|本体论]]根基，指认可见学习范式误将研究者所构造的有限外在指标等同于学习者丰富的生活世界；进一步调动[[Niklas Luhmann|卢曼]]的系统分化理论，阐明心理系统与社会沟通系统因各自遵循独立理性而无法实现透明透视；最终依托身体现象学中的具身化-延展辩证法，将学习重新锚定在肉身化存在与向生活世界意义敞开的双向运动之中，完成了对技术官僚化学习规训的超越。
+> 科学哲学与欧陆现象学充当解构实证评价神话的核心支点。通过区分经验探究的[[Epistemology|认识论]]条件与人类存在的[[Ontology|本体论]]根基，指认可见学习范式误将研究者所构造的有限外在指标等同于学习者丰富的[[Lifeworld|生活世界]]；进一步调动[[Niklas Luhmann|卢曼]]的系统分化理论，阐明心理系统与社会沟通系统因各自遵循独立理性而无法实现透明透视；最终依托身体现象学中的具身化-延展辩证法，将学习重新锚定在肉身化存在与向生活世界意义敞开的双向运动之中，完成了对技术官僚化学习规训的超越。
 
 ---
 

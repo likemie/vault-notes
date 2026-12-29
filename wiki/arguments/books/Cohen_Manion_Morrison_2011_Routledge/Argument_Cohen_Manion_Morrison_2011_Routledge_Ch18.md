@@ -12,9 +12,9 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18"
 argument_display_title: "Research Methods in Education · Ch18"
 argument_kind: "book-chapter"
-argument_related_count: 68
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 71
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 book_title: Research Methods in Education
 publication_place: London
@@ -55,12 +55,15 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Teacher-as-Researcher]]"
   - "[[Epistemology]]"
+  - "[[Social Reproduction]]"
   - "[[Alienation]]"
   - "[[Praxis]]"
   - "[[Research Problem]]"
+  - "[[Student Self-Assessment]]"
   - "[[Typification]]"
   - "[[Theoretical Perspective]]"
   - "[[Epistemic Inequality]]"
+  - "[[Commodification]]"
   - "[[Interpretive Paradigm]]"
   - "[[Formative Assessment]]"
   - "[[Brainstorming]]"
@@ -110,7 +113,7 @@ related_facts:
   - "[[Recommendation-Based Graduate Admission System]]"
 status: draft
 created: 2026-07-18
-updated: 2026-12-07
+updated: 2026-12-30
 ---
 
 ---
@@ -388,7 +391,7 @@ updated: 2026-12-07
 > - **成果取向**
 >   直指民主、发声权与解放，不只求产出书面报告，更求促成现实改变。
 > - **关注领域**
->   聚焦权力不公与草根变革诉求，包括教育不平等、社会排斥、教育中的性别与种族歧视、决策无权感、学生对社会再生产型课程的[[Alienation|疏离]]，以及教育中的精英主义（Wadsworth, 1998; Fine, 2010; INCITE, 2010）。核心在于议题由参与者自主识别，因而植根现实、保持真实并归属于社区自己。
+>   聚焦权力不公与草根变革诉求，包括教育不平等、社会排斥、教育中的性别与种族歧视、决策无权感、学生对[[Social Reproduction|社会再生产]]型课程的[[Alienation|疏离]]，以及教育中的精英主义（Wadsworth, 1998; Fine, 2010; INCITE, 2010）。核心在于议题由参与者自主识别，因而植根现实、保持真实并归属于社区自己。
 
 > [!claim] PAR 本质上是参与式民主与集体赋权（p. 349）
 > 人们针对自身、由自身发起、与伙伴同行并为自己开展行动与研究，本身就是一种民主活动（Grundy, 1987, p. 142）。它追求参与式民主，区别于代议制民主，也是批判理论的核心标志（Aronowitz & Giroux, 1986; Giroux, 1989）。PAR 超越一般[[Theory of Change|变革理论]]，直面权力关系并把主导权交还参与者（David, 2002）；而这种赋权必须在集体层面落地，因为个体无法脱离他人孤立运作，始终深受组织与结构性力量塑造（Elliott, 1991, p. 54）。
@@ -421,7 +424,7 @@ updated: 2026-12-07
 > 唯有致力于改造系统本身、消除层级并实现开放对称沟通（symmetrical communication）的研究，才称得上解放性行动研究：
 > 1. **战略规划** 实践者认领核心痛点，通过团队协作拟定战略方案并承担解决责任。
 > 2. **付诸行动** 将规划方案落到实处。
-> 3. **观察、评价与自评** 全程观察，同步开展外部评价与自我评价。
+> 3. **观察、评价与自评** 全程观察，同步开展外部评价与[[Student Self-Assessment|自我评价]]。
 > 4. **批判与自我批判反思** 复盘前三步得失，为下一轮循环作出决策。
 
 > [!axioms] 哈贝马斯理想言说情境的六条前提（Grundy & Kemmis, 1988, p. 87; p. 350）
@@ -458,7 +461,7 @@ updated: 2026-12-07
 > - **过度控制与规定性** 试图把所有行动研究框定在单一模具中，反而导向盲从。
 > - **狭隘的特殊主义解放观** 对何谓解放及如何开展研究采取排他性界定。
 > - **削弱个体教师能动性** 为推崇自我批判共同体而贬低单个教师即研究者的价值；连倡导集体取向的学者自身也曾追问“为何行动研究必须由群体过程构成”（Kemmis & McTaggart, 1992, p. 152）。
-> - **沦为学院知识商品** 削弱对一线实践的实际影响，将研究局限在学术界的知识商品化之中。
+> - **沦为学院知识商品** 削弱对一线实践的实际影响，将研究局限在学术界的知识[[Commodification|商品化]]之中。
 > - **教条化滋生顺从** 对批判正统的机械遵从反而养出顺从文化。
 > - **表面平等实则精英主义** 宣称服务平等主义，实际由少数学院理论家主导话语权。
 

@@ -7,7 +7,7 @@ aliases:
 summary: "以国家中心与否及差异或趋同为双正交轴、以三层同心圆刻画传统至全球化场域演变的批判性分析框架，借助特征话语指标与调色盘混合隐喻，协助教育者识别国际教育政策、课程与跨国办学背后民族主义、国际主义、全球主义与世界主义的权力配比。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 40
+theory_related_count: 41
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[International Schools]]"
   - "[[Neoliberalism]]"
+  - "[[Commodification]]"
   - "[[Multiculturalism]]"
   - "[[Theory of Knowledge]]"
   - "[[Pragmatic Paradigm]]"
@@ -67,7 +68,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -117,7 +118,7 @@ updated: 2026-12-18
 > 在美国犹他州讨论是否增加公立[[School Finances|学校经费]]推行[[International Baccalaureate|国际文凭]]课程时，州参议员玛格丽特·戴顿（Margaret Dayton）公开主张学校应当培养懂得在全球竞争中行动的美国公民，拒绝培养抽象的全球公民，直接呈现出国家中心主义的民族主义与非国家中心主义的世界主义之间的公开对峙。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!theory-proposition] 命题三｜全球化通过三层同心圆推动四种意识形态发生程度性演进与变形
-> 传统国际关系场域与全球化时代国际关系场域之间属于连续谱上的程度差异，两者共享中心圆的核心观念，但在全球化冲击下各自沿特定路径发生变形。民族主义在国家层面被激化增强，同时渗透并左右部分非国家国际组织；国际主义在国家层面从绝对主义本土忠诚转向相对主义人类忠诚，在[[International Schools|国际学校]]层面则从意识形态型转向市场型；全球主义随第二次全球化与[[Neoliberalism|新自由主义]]兴起，把高等教育推向商品化并使中小学改革趋向一体化；世界主义强调全球责任与道德，却在国际援助中被质疑成为强国推行自身教育模式的工具，并在国内遭遇民族主义抵制。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> 传统国际关系场域与全球化时代国际关系场域之间属于连续谱上的程度差异，两者共享中心圆的核心观念，但在全球化冲击下各自沿特定路径发生变形。民族主义在国家层面被激化增强，同时渗透并左右部分非国家国际组织；国际主义在国家层面从绝对主义本土忠诚转向相对主义人类忠诚，在[[International Schools|国际学校]]层面则从意识形态型转向市场型；全球主义随第二次全球化与[[Neoliberalism|新自由主义]]兴起，把高等教育推向[[Commodification|商品化]]并使中小学改革趋向一体化；世界主义强调全球责任与道德，却在国际援助中被质疑成为强国推行自身教育模式的工具，并在国内遭遇民族主义抵制。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!example|notitle]
 > 国际文凭课程最初依托国际主义理想建立，强调[[Multiculturalism|多元文化]]理解与学会学习；伴随全球人口流动扩大，课程为确保文凭获得西方主流大学广泛承认而深度维持西方[[Theory of Knowledge|知识论]]基础，陷入理想主义与[[Pragmatic Paradigm|实用主义]]并存的两难局面，反映出国际主义从意识形态型向市场型过渡的轨迹。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]

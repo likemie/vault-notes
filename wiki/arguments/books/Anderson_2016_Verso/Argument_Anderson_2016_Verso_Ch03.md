@@ -10,9 +10,9 @@ title: "Argument_Anderson_2016_Verso_Ch03"
 argument_key: "Argument_Anderson_2016_Verso_Ch03"
 argument_display_title: "Imagined Communities: Reflections on the Origin and Spread of Nationalism · Ch03"
 argument_kind: "book-chapter"
-argument_related_count: 29
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 31
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
 book_title: "Imagined Communities: Reflections on the Origin and Spread of Nationalism"
 publisher: "Verso"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Nationalism]]"
   - "[[Scaling Up]]"
   - "[[Determinism]]"
+  - "[[Commodification]]"
   - "[[Commensuration]]"
   - "[[Truth-Language]]"
   - "[[Ontology]]"
@@ -55,6 +56,7 @@ related_persons:
   - "[[Martin Luther]]"
   - "[[Walter Benjamin]]"
   - "[[Francis Bacon]]"
+  - "[[Marcel Mauss]]"
 related_facts:
   - "[[Index Librorum Prohibitorum]]"
   - "[[Edict of Villers-Cotterêts]]"
@@ -65,7 +67,7 @@ sources:
 part_of: "[[Argument_Anderson_2016_Verso]]"
 status: draft
 created: 2026-11-11
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 ---
@@ -191,7 +193,7 @@ updated: 2026-12-08
 > - **光滑平整的纸张提供了量产的物理基础** 廉价纸张的大规模应用为书籍批量复制创造了条件。造纸技术源于中国，经过伊斯兰世界中转于14世纪末传入欧洲；唯有纸张这样表面光滑平整、成本低廉的材质，才能让铅字油墨均匀印出成千上万张一模一样的书页（p. 45, n. 18）。
 
 > [!tension] 生产关系优先性：为什么中国更早发明印刷术却没有引发同类社会变革
-> 历史对比呈现出一个引人深思的事实：中国比欧洲早发明印刷术约500年，但这一技术在东亚并未像在西欧那样瓦解旧秩序或催生出民族意识。部分技术[[Determinism|决定论]]观点（如 Steinberg, 1955; Eisenstein, 1979）习惯把活字印刷本身当成推动现代历史的唯一法宝。但正如 Febvre and Martin (1976) 指出的，技术离开商业制度就只是孤立的发明；中国古代社会缺乏靠卖书营利的资本主义企业和自由竞争的图书市场，活字印刷主要用于宫廷编纂典籍或官府张贴告示，没有走上面向普通市民买卖流通的商品化大众出版道路。生产制度与商业环境在技术应用中起到了根本性的决定作用（p. 45, n. 21）。
+> 历史对比呈现出一个引人深思的事实：中国比欧洲早发明印刷术约500年，但这一技术在东亚并未像在西欧那样瓦解旧秩序或催生出民族意识。部分技术[[Determinism|决定论]]观点（如 Steinberg, 1955; Eisenstein, 1979）习惯把活字印刷本身当成推动现代历史的唯一法宝。但正如 Febvre and Martin (1976) 指出的，技术离开商业制度就只是孤立的发明；中国古代社会缺乏靠卖书营利的资本主义企业和自由竞争的图书市场，活字印刷主要用于宫廷编纂典籍或官府张贴告示，没有走上面向普通市民买卖流通的[[Commodification|商品化]]大众出版道路。生产制度与商业环境在技术应用中起到了根本性的决定作用（p. 45, n. 21）。
 
 > [!sub-claim] 2. 印刷商借助文字符号把无数土话合并为少数印刷语言
 
@@ -249,7 +251,7 @@ updated: 2026-12-08
 
 > [!case] 现代国家操弄语言文字的三大典型案例
 > - **土耳其凯末尔政权的强制罗马字母化** 凯末尔在建立现代世俗土耳其共和国时，为了切断国民对奥斯曼帝国和伊斯兰宗教的眷恋，在1928年强行废除了沿用数百年的阿拉伯字母，改用拉丁字母拼写土耳其语；这一举动让年轻一代国民彻底看不懂过去的古旧[[Document|文献]]，自上而下把土耳其民族意识强行对齐西欧现代文明（pp. 47–48, n. 23）。
-> - **苏联中央对中亚突厥语族的两次文字折腾** 莫斯科中央政权对中亚突厥语族先后动过两次文字大手术：20世纪20年代为了打破伊斯兰宗教网络，强行推行拉丁字母拼写；到了30年代斯大林时期，为了防范泛突厥主义抬头并加速全苏俄罗斯化，又全面推翻拉丁化方案，强令各加盟共和国一律改用西里尔字母（p. 48, n. 24）。
+> - **苏联中央对中亚突厥语族的两次文字折腾** [[Marcel Mauss|莫斯]]科中央政权对中亚突厥语族先后动过两次文字大手术：20世纪20年代为了打破伊斯兰宗教网络，强行推行拉丁字母拼写；到了30年代斯大林时期，为了防范泛突厥主义抬头并加速全苏俄罗斯化，又全面推翻拉丁化方案，强令各加盟共和国一律改用西里尔字母（p. 48, n. 24）。
 > - **泰国政府对北部山地部落的文字封锁** 曼谷当局允许边境山地少数民族日常随便讲土话，但绝不允许西方传教士帮他们创制独立的拼音文字或印制母语读物；当局的目的很明确：严防少数族群形成自己的印刷语言，全力捍卫曼谷中部泰语在全国的独尊地位（pp. 47–48）。
 
 > [!sub-claim] 2. 印刷语言覆盖区与现实国家国界并不处处重合

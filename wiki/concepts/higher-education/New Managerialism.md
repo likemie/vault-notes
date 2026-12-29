@@ -10,7 +10,7 @@ aliases:
 summary: "指将私营企业的市场逻辑、绩效问责、契约管理与成本中心核算移植到公共教育特别是高等教育机构中的治理范式，强调通过目标量化、审计文化与行政集权重构学术组织。"
 type: concept
 domain: "higher-education"
-related_count: 32
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -45,10 +45,12 @@ related_theories:
   - "[[Governmentality]]"
   - "[[Academic Capitalism]]"
   - "[[Critical Theory]]"
+  - "[[Utilitarianism]]"
 related_methods:
   - "[[Journal Impact Factor]]"
 related_instruments: []
 related_persons:
+  - "[[Simon Marginson]]"
   - "[[Gerald Grace]]"
   - "[[Robert Arnove]]"
 related_facts:
@@ -59,10 +61,11 @@ related_arguments:
   - "[[Argument_Grace_2010_NZJES]]"
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Thrupp_2020_JEAH]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ---
@@ -119,7 +122,7 @@ updated: 2026-12-22
 > [!claim] Deem, R.
 > **管理主义对专业自主的置换** 随着新管理主义在英国等国高校的渗透，大学传统的同行决策与[[Academic Freedom|学术自由]]被职业管理层的监控技术所取代，学术人员被迫耗费大量精力应对各类外部质量审查与绩效填报，导致学术[[Creativity|创造力]]退化为迎合指标的合规性劳动。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 107, 115)]]
 
-> [!claim] Marginson, S.
+> [!claim] [[Simon Marginson|Marginson, S.]]
 > **商业逻辑对大学公共职能的侵蚀** 新管理主义将大学定位于全球高等教育市场中的商业竞争者，为了争夺生源、捐赠与世界排名，大学优先发展高回报的应用性与盈利性项目，边缘化批判性人文社会科学，削弱了大学作为社会良知与民主批评阵地的传统角色。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 107)]]
 
 > [!claim] [[Gerald Grace|Grace, G.]]
@@ -160,7 +163,7 @@ updated: 2026-12-22
 
 > [!tension|notitle] 核心张力
 > - **治理有效论（管理主义拥护者）** 主张引入企业化管理能够打破传统大学官僚体系的懈怠与低效，提高财政资金使用产出，增强高校对外部劳动力市场需求与科技创新的敏感度。
-> - **[[Academic Capitalism|学术资本主义]]批判论（[[Critical Theory|批判理论]]学者）** 抨击新管理主义将教育降格为消费品，制造学术倦怠、数据造假与短期功利主义，严重破坏[[Academic Freedom|学术自由]]与大学探究高深知识的非功利精神。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 107)]]
+> - **[[Academic Capitalism|学术资本主义]]批判论（[[Critical Theory|批判理论]]学者）** 抨击新管理主义将教育降格为消费品，制造学术倦怠、数据造假与短期[[Utilitarianism|功利主义]]，严重破坏[[Academic Freedom|学术自由]]与大学探究高深知识的非功利精神。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 107)]]
 
 > [!warning|limits] 适用局限
 > 新管理主义在各国的具体呈现受制于本土高等教育传统与国家福利体制。在欧洲大陆或东亚等国家中心传统深厚的语境下，新管理主义往往与国家行政科层深度嫁接，形成具有独特混合特征的行政化绩效控制。

@@ -6,10 +6,10 @@ aliases:
 summary: "指在教育系统内外通过建立跨界网络、识别政策机会窗口并策略性整合实证证据与价值话语推动政策变迁的能动主体。在理性主义比较教育传统中，政策企业家是全球治理与多行动者网络中开展远处治理的核心协调力量；在公共政策生命周期中，他们动态整合实证差距指标与两党核心价值以打破既有体制垄断；在新自由主义教育私有化改革中，他们依托教育管理组织（EMO）的双层法人架构，在公共行政、非营利信托与营利性商业公司之间无缝切换，实现学术知识产权的品牌化变现与制度套利，进而对传统代议制民主问责构成严峻挑战。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 57
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - concept/policy-entrepreneur
   - theme/educational-privatisation
@@ -32,9 +32,11 @@ related_concepts:
   - "[[Homework]]"
   - "[[Transnational Education]]"
   - "[[Neoliberalism]]"
+  - "[[Commodification]]"
   - "[[Educational Privatisation]]"
   - "[[Visible Learning]]"
   - "[[Competitiveness]]"
+  - "[[Educational Space]]"
   - "[[Dual-Entity Legal Structure]]"
   - "[[School Choice]]"
   - "[[Policy Network]]"
@@ -77,13 +79,14 @@ related_arguments:
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Stone_2020_PolSoc]]"
   - "[[Argument_Lilley_2022_TeacherExpertise]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Visible Classroom]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-17
+updated: 2026-12-30
 ---
 
 ---
@@ -149,7 +152,7 @@ updated: 2026-12-17
 
 ---
 
-> [!concept-proposition] 命题二｜政策企业家依托双层组织架构在公共、非营利与营利载体间无缝切换以实现学术资本商品化与制度套利
+> [!concept-proposition] 命题二｜政策企业家依托双层组织架构在公共、非营利与营利载体间无缝切换以实现学术资本[[Commodification|商品化]]与制度套利
 > **新自由主义[[Educational Privatisation|教育私有化]]与双层组织制度套利维度** 剖析政策企业家如何利用公私界限模糊的制度缝隙，将公共科研成果转化为私有知识产权，并在利他公益[[Discourse|话语]]庇护下获取商业回报。
 
 > [!claim] O'Neill, J. et al.
@@ -179,7 +182,7 @@ updated: 2026-12-17
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **远处治理协调命题** | 揭示政策企业家如何借助跨国指标与数据网络，在分散权威空间中协调并推进远处治理 | 跨国教育空间、全球治理与多边政策流动 | [[Eleftherios Klerides\|Klerides (2023)]]; Ball (2012) |
+> | **远处治理协调命题** | 揭示政策企业家如何借助跨国指标与数据网络，在分散权威空间中协调并推进远处治理 | 跨国[[Educational Space\|教育空间]]、全球治理与多边政策流动 | [[Eleftherios Klerides\|Klerides (2023)]]; Ball (2012) |
 > | **公私双层制度套利命题** | 揭示政策企业家如何穿梭于公立、非营利与商业载体间，依托[[Dual-Entity Legal Structure\|双层法人架构]]将学术成果商业化变现 | 国家教育私有化、教育管理组织（EMO）运营与学术资本转化 | [[John O'Neill\|O'Neill et al. (2016)]]; Mintrom (2000) |
 > | **阶段权变证据整合命题** | 揭示政策企业家如何在政策生命周期中策略性打包实证差距指标、两党价值与技术护栏以突破制度垄断 | 课程标准改革、跨州政策协同与公共决策议程推进 | [[Argument_McDonnell_2013_AmJE\|McDonnell and Weatherford (2013)]]; Stone (2012) |
 

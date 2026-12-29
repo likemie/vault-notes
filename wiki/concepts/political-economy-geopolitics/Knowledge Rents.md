@@ -6,7 +6,7 @@ aliases:
 summary: "Drahos & Braithwaite (2002) 提出的概念，描述精英大学通过控制知识产权的法律框架和学术评估的价值标准，从公共生产的知识中持续提取超额经济回报的租金机制"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[Knowledge Production]]"
   - "[[Fictitious Commodity of Knowledge]]"
+  - "[[Commodification]]"
   - "[[Ontology]]"
   - "[[Champ]]"
   - "[[Paradigm]]"
@@ -34,12 +35,13 @@ related_persons: []
 related_facts:
   - "[[Bayh-Dole Act of 1980]]"
   - "[[National Institutes of Health]]"
+  - "[[McKinsey & Company]]"
 related_arguments:
   - "[[Argument_Schulze-Cleven_2017_HE]]"
 confidence: medium
 status: draft
 created: 2026-06-01
-updated: 2026-12-06
+updated: 2026-12-30
 ---
 
 > [!info] 定义
@@ -53,7 +55,7 @@ updated: 2026-12-06
 > [!example] 概念辨析
 > - vs 市场利润：利润来自效率，在市场竞争中以更低的成本或更好的产品赢得消费者。租金来自**控制的地位**，因为控制了某种稀缺资源（土地、专利、评价标准、准入资格）而获得的收入，独立于生产的效率或质量。
 > - vs [[Academic Capitalism]]：学术资本主义描述高等教育如何被市场逻辑渗透；知识租金则揭示这一渗透背后的**垄断逻辑**。精英大学赢得生源与获取超额回报的主要方式，在于控制入学标准、排名体系、期刊编辑权和学术网络（租金逻辑），有别于提供更便宜或更优质教育的竞争方式（市场竞争逻辑）。
-> - vs [[Fictitious Commodity of Knowledge\|知识的虚拟商品]]性：虚拟商品性解释了知识**为什么**不能被完全商品化（[[Ontology\|本体论]]层面）；知识租金解释了在知识不能完全商品化的条件下，精英机构**如何**仍然从中提取超额价值（经济学层面）。两者互补。
+> - vs [[Fictitious Commodity of Knowledge\|知识的虚拟商品]]性：虚拟商品性解释了知识**为什么**不能被完全[[Commodification|商品化]]（[[Ontology\|本体论]]层面）；知识租金解释了在知识不能完全商品化的条件下，精英机构**如何**仍然从中提取超额价值（经济学层面）。两者互补。
 
 > [!abstract] 知识租金的提取机制
 > [[Argument_Schulze-Cleven_2017_HE\|Schulze-Cleven et al. (2017, pp.798–799, 801–805)]]揭示了学术[[Champ\|场域]]中知识租金的多重提取机制：
@@ -75,7 +77,7 @@ updated: 2026-12-06
 
 ### 网络租金
 
-精英大学的校友网络和产学联系构成了一种封闭的"俱乐部"。高盛、麦肯锡、顶级律所将招聘资源集中在少数精英大学，重要原因在于这些公司的决策者本身就是这些校友网络的成员，与学生实际能力并无唯一对应关系。招聘偏好是一种网络租金的分配：精英大学毕业生因为"成员身份"而获得的职业机会溢价，独立于其实际能力的差异。
+精英大学的校友网络和产学联系构成了一种封闭的"俱乐部"。高盛、[[McKinsey & Company|麦肯锡]]、顶级律所将招聘资源集中在少数精英大学，重要原因在于这些公司的决策者本身就是这些校友网络的成员，与学生实际能力并无唯一对应关系。招聘偏好是一种网络租金的分配：精英大学毕业生因为"成员身份"而获得的职业机会溢价，独立于其实际能力的差异。
 
 > [!note] 与新封建主义的关系
 > 知识租金的概念直接支持了 [[Neo-feudalism in Higher Education\|高等教育新封建主义]] 的分析视角。封建经济中，领主通过控制土地（生存的基础资源）来获取农民的剩余劳动，而非通过市场交换。在[[Knowledge-Based Economy\|知识经济]]中，精英大学通过控制知识（创新经济的基础资源）的获得条件和价值定义来获取超额回报，而非通过市场竞争。

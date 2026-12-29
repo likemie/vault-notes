@@ -11,7 +11,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 24
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Total Factor Productivity]]"
   - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Research Universities]]"
+  - "[[Commodification]]"
   - "[[Informationalization]]"
   - "[[Innovation Hub]]"
   - "[[Original Innovation Capability]]"
@@ -41,7 +42,8 @@ related_concepts:
   - "[[Theoretical Perspective]]"
 related_theories:
   - "[[Systems of Innovation]]"
-related_methods: []
+related_methods:
+  - "[[Industrialization Rate of Invention Patents]]"
 related_persons:
   - "[[Steven Brint]]"
 related_facts:
@@ -57,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-05
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -83,7 +85,7 @@ updated: 2026-12-21
 
 > [!dev-timeline] 中国科技创新政策四阶段演进历程
 > - **1949–1978 — 第一阶段：基础建设与体系构建** 新中国成立初期构建自上而下的中央计划科研体系；1956 年出台《1956—1967年科学技术发展远景规划》，提出 12 大领域与 57 项重点任务；1960 年代集中力量攻坚“两弹一星”、东风一号导弹与人工全合成结晶牛胰岛素，为国家科研事业、重工业和国防建设打下基础。
-> - **1978–1992 — 第二阶段：快速发展与融合探索** 1978 年全国科学大会迎来“科学的春天”，确立“面向经济建设、依靠科学技术”战略方针；1985 年出台《关于科学技术体制改革的决定》，推动科技成果商品化与技术市场建立；1986 年启动高技术研究发展计划（863 计划），推进“星火计划”与“火炬计划”赋能工业与乡镇经济。
+> - **1978–1992 — 第二阶段：快速发展与融合探索** 1978 年全国科学大会迎来“科学的春天”，确立“面向经济建设、依靠科学技术”战略方针；1985 年出台《关于科学技术体制改革的决定》，推动科技成果[[Commodification|商品化]]与技术市场建立；1986 年启动高技术研究发展计划（863 计划），推进“星火计划”与“火炬计划”赋能工业与乡镇经济。
 > - **1992–2012 — 第三阶段：自主创新与稳定融合** 1996 年颁布《促进科技成果转化法》；1999 年系统实施重大科研院所改制（原国家经贸委直属 242 所科研院所整体转制为企业或技术服务机构）；2006 年颁布《国家中长期科学和技术发展规划纲要（2006—2020年）》，确立“自主创新，重点跨越，支撑发展，引领未来”方针并启动 16 个国家重大科技专项。
 > - **2012至今 — 第四阶段：创新驱动与深度融合** 党的十八大确立[[National Innovation-Driven Development Strategy|创新驱动发展战略]]；2015 年出台《[[Made in China 2025|中国制造2025]]》，采取综合推进先进工业制造与吸纳市场化机制并重方略；2024 年全国科技大会系统确立“科技创新与产业创新深度融合”理论框架，推进关键核心技术攻坚与高水平科技自立自强。[[Argument_Brint_2023_IHE|(Brint, 2023, p. 10)]]
 
@@ -131,7 +133,7 @@ updated: 2026-12-21
 > > [!axis] 成果商业转化瓶颈与“沉睡专利”
 > > 争论高校专利产业化率偏低与国家[[Science and Technology Innovation Platform|创新平台]]市场化定位的深层体制根源。
 > >
-> > - **国内学者与政策批评者** 关注 2022 年高校发明专利产业化率仅为 3.9%（远低于企业的 51.3%），指出部分国家级[[Innovation Hub|创新中心]]面临“公共共性技术供给”与“市场化自负盈亏生存”的双重目标冲突，亟须深化知识产权确权与职务科技成果单列管理。
+> > - **国内学者与政策批评者** 关注 2022 年高校[[Industrialization Rate of Invention Patents|发明专利产业化率]]仅为 3.9%（远低于企业的 51.3%），指出部分国家级[[Innovation Hub|创新中心]]面临“公共共性技术供给”与“市场化自负盈亏生存”的双重目标冲突，亟须深化知识产权确权与职务科技成果单列管理。
 
 ---
 

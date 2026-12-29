@@ -12,7 +12,7 @@ aliases:
 summary: "由全球教育治理中的多边组织、国家政府和跨国智库共同推动的政策修辞与规范框架，旨在界定未来劳动力市场所需关键能力并塑造教育政策与自我企业家主体性；实证研究揭示其存在技能空心化、实践转译断裂以及高教宏观倡导与微观评价滞后的制度脱节，二阶元分析证实合作学习对21世纪综合高阶技能具有显著促进效应（ES = 0.76/0.84）。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 85
+related_count: 87
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Floating Signifier]]"
   - "[[Global Policy Space]]"
   - "[[Graduate Attributes]]"
+  - "[[Civic Obligation]]"
   - "[[Global Citizenship]]"
   - "[[Critical Thinking]]"
   - "[[Champ]]"
@@ -65,6 +66,7 @@ related_concepts:
   - "[[Engineering Education]]"
   - "[[Post-Fordism]]"
   - "[[Neoliberalism]]"
+  - "[[Commodification]]"
   - "[[The Sublime]]"
   - "[[Dependent Variable]]"
   - "[[Variable]]"
@@ -120,7 +122,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-20
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -139,7 +141,7 @@ updated: 2026-12-29
 > *The discourse of 21st-century skills functions as a decontextualized floating signifier in global policy space, enabling diverse actors to [[Achieve|achieve]] superficial consensus and serving primarily as a political legitimation device in national reforms.*
 
 > [!boundary]- 概念边界
-> - 不等于 **[[Graduate Attributes|毕业生特质]]** —— SCD 运作于全球与国家政策话语层，界定哪些通用能力具有市场合法性；毕业生特质则是高等院校对这些技能的制度化转译与课程操作，兼顾学术传承与公民责任。[[Argument_Wong_2022_HERD|(Wong et al., 2022, p. 1341)]]
+> - 不等于 **[[Graduate Attributes|毕业生特质]]** —— SCD 运作于全球与国家政策话语层，界定哪些通用能力具有市场合法性；毕业生特质则是高等院校对这些技能的制度化转译与课程操作，兼顾学术传承与[[Civic Obligation|公民责任]]。[[Argument_Wong_2022_HERD|(Wong et al., 2022, p. 1341)]]
 > - 不等于 **[[Employability|就业能力]]** —— 就业能力是 SCD 最核心的功利化目标，但 SCD 范围更广，不仅定义就业技能，更建构了个体应当主动进行终身技能投资的主体性规范。[[Argument_Zelinka_2022_SCD_subjectivity|(Zelinka, 2022, p. 260)]]
 > - 不等于 **[[Global Citizenship|全球公民]]素养** —— SCD 框架系统性偏向与短期生产力直接挂钩的认知技能（如[[Critical Thinking|批判性思维]]、协作），而将全球公民、环境伦理、文化同理心与社会正义等非认知品质置于边缘位置。[[Argument_SpronkenSmith_2024_AEHE|(Spronken-Smith et al., 2024, pp. 89–90)]]
 
@@ -258,7 +260,7 @@ updated: 2026-12-29
 > > [!axis] 核心素养[[Discourse|话语]]的三重理论批判
 > >
 > > - **[[Epistemology\|认识论]]批判（Epistemic Critique）** 批判技能话语试图抽离具体知识内容，假定存在一套通用的、脱离学科语境的独立思维技能；然而认知科学与科学教育表明，深度思维必须依赖扎实的领域专业知识与[[Big Ideas\|大概念]]支撑（Royal Society, 2026a; Millar & Osborne, 1998）。
-> > - **政治经济学与治理批判（Critical Political Economy）** 指责 [[Single-Case Design\|SCD]] 充当了[[Neoliberalism|新自由主义]]资本重构与教育商品化的意识形态遮羞布，通过“数据治理”剥夺了教师的专业自主权，并将教育公共品属性窄化为纯粹的劳动力技能供应（[[Argument_Zhao_2020_JEC\|Zhao, 2020]]）。
+> > - **政治经济学与治理批判（Critical Political Economy）** 指责 [[Single-Case Design\|SCD]] 充当了[[Neoliberalism|新自由主义]]资本重构与教育[[Commodification|商品化]]的意识形态遮羞布，通过“数据治理”剥夺了教师的专业自主权，并将教育公共品属性窄化为纯粹的劳动力技能供应（[[Argument_Zhao_2020_JEC\|Zhao, 2020]]）。
 > > - **人文主义与全人发展批判（Humanistic Critique）** 抨击结果导向素养将生命意义、同理心、审美与公民民主参与等[[The Sublime|崇高]]价值剔除出教育中心，造成人性的单向度工具化（[[Argument_Zelinka_2022_SCD_subjectivity\|Zelinka, 2022]]）。
 
 > [!warning] 适用局限与边缘化偏倚（[[Argument_Zelinka_2022_SCD_subjectivity\|Zelinka, 2022, pp. 257–258]]）

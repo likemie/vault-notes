@@ -8,7 +8,7 @@ aliases:
 summary: "源自安第斯原住民宇宙观的生态伦理与整体繁荣哲学，强调人与自然（Pachamama）、跨代际社群及精神传统的互依和谐共生；在教育哲学与批判发展学中，构成解构西方人类中心主义、新自由主义人力资本论与单纯经济增长神话的核心替代范式。"
 type: concept
 domain: "educational-philosophy"
-related_count: 23
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Construct]]"
   - "[[Developmentalism]]"
+  - "[[Commodification]]"
   - "[[Discourse]]"
   - "[[Ontology]]"
   - "[[Ubuntu]]"
@@ -30,12 +31,14 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Productization of the Mind]]"
   - "[[Pluriverse]]"
+  - "[[Instrumental Rationality]]"
   - "[[Alienation]]"
   - "[[The Right and the Good]]"
   - "[[Technological Agnosticism]]"
   - "[[Document]]"
 related_theories:
   - "[[Human Capital Theory]]"
+  - "[[Utilitarianism]]"
   - "[[Critical Theory]]"
 related_methods: []
 related_instruments: []
@@ -52,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -61,7 +64,7 @@ updated: 2026-11-19
 > **Buen Vivir**（西班牙语，直译为“好好生活”或“美好生活”；克丘亚语：*Sumak Kawsay*；艾马拉语：*Suma Qamaña*）是源自拉丁美洲安第斯原住民宇宙观的整体性生态哲学与政治伦理[[Construct|构念]]。它主张生命的真正繁荣在于人、社群与自然（大自然母亲，*Pachamama*）之间的互惠、互依与动态平衡，坚决反对将追求无限物质财富积累与消费扩张的“生活得更好”（*Vivir Mejor*）视为人类发展的最高目标。
 >
 > 在当代教育哲学、批判发展学与比较社会学中，Buen Vivir 展现出双重核心意涵：
-> 1. **反思[[Developmentalism|发展主义]]与经济至上论** 质疑以国内生产总值（GDP）增长、工业化与文凭商品化为尺度的西方现代化[[Discourse|话语]]，将生态系统的完整性与社群的日常再生产确立为衡量发展的根本坐标（Gudynas, 2011; Acosta, 2013）；
+> 1. **反思[[Developmentalism|发展主义]]与经济至上论** 质疑以国内生产总值（GDP）增长、工业化与文凭[[Commodification|商品化]]为尺度的西方现代化[[Discourse|话语]]，将生态系统的完整性与社群的日常再生产确立为衡量发展的根本坐标（Gudynas, 2011; Acosta, 2013）；
 > 2. **重塑教育的[[Ontology|本体论]]根基** 与非洲 [[Ubuntu]] 哲学和西方生态[[Posthumanism|后人类主义]]形成深度对话，解构[[Neoliberalism|新自由主义]]将教育窄化为[[Human Capital Theory|人力资本]]投资的功利[[Paradigm|范式]]，倡导一种培养生态共生敏感性与跨代际伦理责任的关怀教育[[Argument_Amos_2022_Springer|(Amos, 2022, pp. 64–65)]]。
 
 > [!concept-lens|notitle] 概念透镜
@@ -82,7 +85,7 @@ updated: 2026-11-19
 > | **核心价值追求** | 生态互惠、精神充实与社群生命再生产 | 物质消费最大化、收入扩张与市场占有 | 权利平等、规则中立与程序容忍（中立骨架） |
 > | **自然与人的本体关系** | 自然作为具有主体权利的生命母亲（Pachamama） | 自然作为无生命的资源储备与开采对象 | 自然主要作为待分配的财产或公共外部性环境 |
 > | **教育的核心功能** | 培育生态感知、共同体照护与地方性生活智慧 | 积累[[Human Capital Theory\|人力资本]]、提高市场溢价与获取高薪职位 | 培养守法公民、提供阶层流动与公平竞争程序 |
-> | **哲学传统渊源** | 安第斯原住民宇宙观、非西方关系[[Ontology\|本体论]] | 功利主义、工业主义与资本无休止积累逻辑 | 启蒙自由主义、[[Immanuel Kant\|康德]]/[[John Rawls\|罗尔斯]]程序正义理论 |
+> | **哲学传统渊源** | 安第斯原住民宇宙观、非西方关系[[Ontology\|本体论]] | [[Utilitarianism\|功利主义]]、工业主义与资本无休止积累逻辑 | 启蒙自由主义、[[Immanuel Kant\|康德]]/[[John Rawls\|罗尔斯]]程序正义理论 |
 
 ---
 
@@ -95,7 +98,7 @@ updated: 2026-11-19
 ---
 
 > [!concept-proposition] 命题一｜从[[Human Capital Theory|人力资本]]向生态共生转型：Buen Vivir 对教育功利化与[[Productization of the Mind|心智产品化]]的批判
-> **生态共生对工具理性的替代**
+> **生态共生对[[Instrumental Rationality|工具理性]]的替代**
 
 > [!claim] Amos, S. K.
 > 当代全球教育政策深受[[Human Capital Theory|人力资本]]论主导，将受教育者[[Alienation|异化]]为劳动力市场中可定价的技能资产（如名校毕业生高度集中于金融咨询等变现行业，导致严重的[[Productization of the Mind|心智产品化]]）。Buen Vivir 提供了根本性的解毒剂：真正的教育引导受教育者理解自身的消费抉择如何嵌于生态系统与他人福祉之中，在测量与排名之外重建关于生命意义与伦理责任的深层感知，超越单纯追求文凭变现与个人消费扩张（*vivir mejor*）的工具主义轨道。[[Argument_Amos_2022_Springer|(Amos, 2022, pp. 64–65)]]

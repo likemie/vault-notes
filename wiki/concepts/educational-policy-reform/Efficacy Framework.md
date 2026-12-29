@@ -8,7 +8,7 @@ aliases:
 summary: "由跨国教育出版巨头培生集团在首席教育顾问 Michael Barber 主导下推出的全球商业产品审计体系，要求所有产品附带量化学习成效证据，被批判教育社会学揭示为跨国资本垄断公共采购标准、构建循证话语门槛的核心治理工具。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 31
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Policy Entrepreneur]]"
   - "[[Evidence-Based Education]]"
   - "[[Epistemology]]"
+  - "[[Aesthetic Experience]]"
   - "[[Evidence Standards]]"
   - "[[Operationalization]]"
   - "[[Academic Achievement]]"
@@ -35,6 +36,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Teacher Professional Agency]]"
   - "[[Professional Judgment]]"
+  - "[[Commodification]]"
   - "[[Neoliberalism]]"
   - "[[Charter Schools]]"
   - "[[Critical Pedagogy]]"
@@ -58,7 +60,7 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
 status: active
 created: '2026-10-16'
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -79,7 +81,7 @@ updated: 2026-12-18
 > [!boundary]- 概念边界
 > - 不等于 [[Evidence-Based Education|循证教育]] — 循证教育是基于无利害关系的独立学术共同体开展系统评价与证据清理的[[Epistemology|认识论]]取向，而实效性框架是由商业公司自设自评、直接服务于产品营销与商业竞标的排他性审核体系。
 > - 不等于 数据治理 — 数据治理侧重于国家行政官僚利用量化指标监控学校系统，而实效性框架是跨国私营财团反向向国家机器输出标准、夺取课程评价主权的商业机制。
-> - 不适用于非量化教育实践 — 对于德育涵养、批判性公民意识与审美体验等难以直接还原为标准化分数的教育目标，该框架缺乏解释力与适配性。
+> - 不适用于非量化教育实践 — 对于德育涵养、批判性公民意识与[[Aesthetic Experience|审美体验]]等难以直接还原为标准化分数的教育目标，该框架缺乏解释力与适配性。
 
 ---
 
@@ -135,7 +137,7 @@ updated: 2026-12-18
 > **技术理性压制[[Professional Judgment|专业判断]]** 实效性框架以因果量化为唯一合法尺度，迫使公立学校采购能够短期推高测验分数的流水线式工具，削弱了教师基于具体学生情境的专业反思。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 11, 134–135)]]
 
 > [!claim] Ball, S. J.
-> **意识形态商品化** 所谓的实效性实证本质上是一种将[[Neoliberalism|新自由主义]]绩效主义包装为科学法则的[[Discourse|话语]]策略，旨在为全球南方国家的营利性低成本私立学校（PALF）争夺公共代金券提供合法性基础。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 80)]]
+> **意识形态[[Commodification|商品化]]** 所谓的实效性实证本质上是一种将[[Neoliberalism|新自由主义]]绩效主义包装为科学法则的[[Discourse|话语]]策略，旨在为全球南方国家的营利性低成本私立学校（PALF）争夺公共代金券提供合法性基础。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 80)]]
 
 ---
 

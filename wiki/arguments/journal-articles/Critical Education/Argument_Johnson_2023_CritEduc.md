@@ -7,7 +7,7 @@ title: "Argument_Johnson_2023_CritEduc"
 argument_key: "Argument_Johnson_2023_CritEduc"
 argument_display_title: "Leading the blind: A critical look at Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 60
+argument_related_count: 61
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -85,6 +85,7 @@ related_persons:
   - "[[Stephen Ball]]"
   - "[[Pasi Sahlberg]]"
   - "[[Gene Glass]]"
+  - "[[Friedrich Hayek]]"
   - "[[David Carnine]]"
   - "[[John O'Neill]]"
   - "[[Karl Popper]]"
@@ -103,7 +104,7 @@ sources:
 part_of: ""
 status: draft
 created: "2026-05-04"
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 ---
 
@@ -193,7 +194,7 @@ updated: 2026-12-29
 > | **[[Zone of Desired Effects\|期望效应区分水岭]]** | 将 $d=0.40$ 设定为有效与平庸的分水岭（[[Zone of Desired Effects\|期望效应区（Zone of Desired Effects）]]） | 该数值只是纳入的 138 项影响因素的**简单平均值** | 制造出如同物理测量仪器般的科学假象，实际上毫无客观基准，只要后续加入新[[Variable\|变量]]，该分水岭就会发生变动。 |
 > | **数据库的无限追加** | [[Visible Learning Meta-X\|Metax 数据库]]扩充至逾 2100 项元分析、350 项影响因素 | 均值稀释效应：新增的重要研究在庞大分母中影响微弱 | 缺乏淘汰陈旧、低质或被推翻研究的淘汰机制，只是新旧数据不加甄别的机械堆积。 |
 
-经济学家弗里德里希·哈耶克（Friedrich Hayek）早已阐明，人类拥有自由意志，会根据自身对情境的理解来决定行动，不会像无机物那样遵循机械的物理法则。
+经济学家[[Friedrich Hayek|弗里德里希·哈耶克]]（Friedrich Hayek）早已阐明，人类拥有自由意志，会根据自身对情境的理解来决定行动，不会像无机物那样遵循机械的物理法则。
 
 > [!critique-data] 校外环境变量被系统性排除
 > 学生的实际成长不仅发生于课堂内部，社会阶层、家庭贫困、健康与营养条件解释了学生成绩大约 80% 的差异；VL 刻意将这些至关重要的校外因素排除在考量范围之外，使解释教育差距的深层根源隐形，严重背离了教育现实。

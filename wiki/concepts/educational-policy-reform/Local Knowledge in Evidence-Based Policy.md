@@ -7,7 +7,7 @@ aliases:
 summary: "教育实践者基于特定时空情境、人际网络与组织约束形成的经验性理解与专业判断，是解释外部科学证据为何在特定学校情境中有效或失效的关键认识论基础，亦是揭示宏观政策修辞与基层实践断层的重要实证来源。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 52
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -62,6 +62,7 @@ related_persons:
   - "[[Michael Crossley]]"
   - "[[Frances Vavrus]]"
   - "[[Lesley Bartlett]]"
+  - "[[Friedrich Hayek]]"
   - "[[Dylan Wiliam]]"
   - "[[Steven M. Ross]]"
   - "[[Joel Samoff]]"
@@ -79,7 +80,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-12-18
 > [!contrast-table] 本地知识与通用科学证据对比
 > | 比较维度 | 证据本位政策中的本地知识 | 通用科学证据（RCT / [[Meta-analysis\|元分析]]） |
 > |---|---|---|
-> | **[[Epistemology\|认识论]]基础** | 哈耶克“特定时空环境知识”与实践默会知能 | [[Positivism\|实证主义]][[Causality\|因果推断]]与统计聚合 |
+> | **[[Epistemology\|认识论]]基础** | [[Friedrich Hayek\|哈耶克]]“特定时空环境知识”与实践默会知能 | [[Positivism\|实证主义]][[Causality\|因果推断]]与统计聚合 |
 > | **核心回答问题** | “该方案在我们的学校与学生中能否行得通？” | “该干预在实验群体中平均是否起效？” |
 > | **信息承载主体** | 校长、一线教师、学区管理者与社区成员 | 独立政策研究者、学术团队与证据评级机构 |
 > | **政策应用方式** | 诊断本土阻碍、适配干预细节、调配在地资源 | 确立备选政策清单、设定基线[[Teacher Expectations\|期望效应]]值 |

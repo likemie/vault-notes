@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 21
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -26,6 +26,8 @@ related_concepts:
   - "[[Market Triumphalism]]"
   - "[[Discourse]]"
   - "[[Doctoral Dissertation]]"
+  - "[[Civic Virtue]]"
+  - "[[Commodification]]"
   - "[[Technological Republic]]"
   - "[[Paradigm]]"
   - "[[Technological Escapism]]"
@@ -53,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-17
+updated: 2026-12-30
 ---
 
 ---
@@ -90,11 +92,11 @@ updated: 2026-12-17
 > - **1980年代 — [[John Rawls|罗尔斯]]批判与主体自我构成论** 解构自由主义将个体视为脱离社群历史、文化与情感依附的“抽象原子”假设，主张正义无法脱离具体的善观念与共同体认同。
 >   - **代表著作** *Liberalism and the Limits of Justice* (1982/1998)。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch05|(Karp & Zamiska, 2025, pp. 67–68)]]
 >   - **关键概念／方法** 构成性自我、正义的局限、善优先于权利。
-> - **1990年代 — 共和主义公民身份与程序共和国反思** 批判战后美国沦为仅关注个体权利与程序公正、却丧失共同体公共善与公民德性的“程序共和国”（Procedural Republic）。
+> - **1990年代 — 共和主义公民身份与程序共和国反思** 批判战后美国沦为仅关注个体权利与程序公正、却丧失共同体公共善与[[Civic Virtue|公民德性]]的“程序共和国”（Procedural Republic）。
 >   - **代表著作** *Democracy's Discontent: America in Search of a Public Philosophy* (1996)。
 >   - **关键概念／方法** 公民共和主义、程序共和国、公民德性。
 > - **2010年代至今 — 市场道德界限、[[Market Triumphalism|市场必胜论]]与绩优制批判** 聚焦晚期资本主义市场逻辑向教育、医疗与公共治理领域的全面侵蚀，剖析科技界与商业精英在道德中立掩护下的避险逃避，指出道德真空被不受约束的市场交易所占据。
->   - **代表著作** *What Money Can't Buy: The Moral Limits of Markets* (2012); *The Tyranny of Merit* (2020)。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, pp. 171–173)]]
+>   - **代表著作** *What Money Can't Buy: The [[Commodification|Moral Limits of Markets]]* (2012); *The Tyranny of Merit* (2020)。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, pp. 171–173)]]
 >   - **关键概念／方法** [[Market Triumphalism|市场必胜论]]、市场的道德界限、公共广场道德真空、绩优暴政。
 
 ---

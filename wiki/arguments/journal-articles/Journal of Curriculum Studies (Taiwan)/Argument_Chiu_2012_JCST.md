@@ -28,6 +28,7 @@ related_concepts:
   - "[[Cosmopolitanism]]"
   - "[[Champ]]"
   - "[[International Schools]]"
+  - "[[Commodification]]"
   - "[[Transnational Education]]"
   - "[[Student Attitude]]"
   - "[[Soft Power]]"
@@ -51,6 +52,7 @@ related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Multilingualism]]"
   - "[[Multiculturalism]]"
+  - "[[Civic Obligation]]"
   - "[[International-mindedness]]"
   - "[[Third Culture Kids]]"
   - "[[Intercultural Competence]]"
@@ -113,14 +115,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-14
-updated: 2026-12-29
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Chiu_2012_JCST"
 argument_key: "Argument_Chiu_2012_JCST"
 argument_display_title: "全球化时代国际教育中的意识形态"
 argument_kind: "journal-article"
-argument_related_count: 83
+argument_related_count: 85
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -140,7 +142,7 @@ issuing_organization: ""
 > 国际教育带有鲜明的意识形态立场，在全球化进程中已成为政治与经济力量角逐的场域。将中性的教育国际化（[[Education Internationalization]]）过程与承载价值目的的国际教育分开后，批判研究指向[[Nationalism|民族主义]]、[[Internationalism|国际主义]]、[[Globalism|全球主义]]与[[Cosmopolitanism|世界主义]]四种主导意识形态；四者在国家中心主义—非国家中心主义与差异—趋同双轴上形成四个象限，并沿传统国际关系[[Champ|场域]]向全球化时代的三层同心圆连续演变，构成可供教育者观察、分析与反思的[[International Education Ideology Framework|国际教育意识形态坐标架构]]。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 全球化背景下以批判视角审视国际教育定义、课程实践、[[International Schools|国际学校]]演变、高等教育商品化与[[Transnational Education|跨国教育]]援助的学术研究及多国政策案例。
+> - **对象** 全球化背景下以批判视角审视国际教育定义、课程实践、[[International Schools|国际学校]]演变、高等教育[[Commodification|商品化]]与[[Transnational Education|跨国教育]]援助的学术研究及多国政策案例。
 > - **张力** 各国国际教育活动在表面上共同指向提升国际素养与发展国际[[Student Attitude|态度]]，实践背后却同时交织着国家安全与外交[[Soft Power|软实力]]、跨国和平理解、[[Neoliberalism|新自由主义]]市场竞争以及全球伦理责任等彼此冲突的动力。
 > - **贡献** [[Julie Chiu|邱玉蟾]]（Julie Chiu）厘清国际教育、教育国际化与全球教育（[[Global Education]]）的概念边界，将卡维塔·潘迪特（Kavita Pandit）的[[Four Quadrants of Educational Internationalization|教育国际化四象限]]扩展至兼顾高等教育与中小学（Pandit, 2009），并构建整合双轴象限、三层同心圆演变、特征[[Discourse|话语]]指标与调色盘隐喻的国际教育意识形态坐标架构。
 
@@ -317,7 +319,7 @@ issuing_organization: ""
 
 > [!info] 国际主义的思想渊源与国际学校的诞生背景
 > - **反民族主义的跨国教育倡议** 19 世纪欧洲大众教育兴起之初，无论基于腓特烈·威廉（Frederick Williams）的君主专制还是[[Johann Heinrich Pestalozzi|约翰·海因里希·裴斯泰洛齐]]（Johann Heinrich Pestalozzi）的博爱主义，其共同目标均为增进国家利益、培育爱国意识与本土忠诚；法、德、英学者由此反其道而行，鼓吹通过教育打破国界、诉诸对人类的忠诚，在民族主义高涨的年代显得激进前卫并带有乌托邦色彩（Sylvester, 2002）。
-> - **国际主义教育哲学与价值诉求** 国际主义倡导的国际教育鼓励文化多元与国际意识，主张积极的存在主义与实验教育哲学，重视个体道德发展、社区服务与公民责任，以促进国家间和平相处与相互了解（Cambridge & Thompson, 2004）。
+> - **国际主义教育哲学与价值诉求** 国际主义倡导的国际教育鼓励文化多元与国际意识，主张积极的存在主义与实验教育哲学，重视个体道德发展、社区服务与[[Civic Obligation|公民责任]]，以促进国家间和平相处与相互了解（Cambridge & Thompson, 2004）。
 > - **第一次全球化与国际学校兴起** 伴随 19 世纪中期欧洲黄金时代（第一次全球化）生产、物流与人口加速流动催生资产阶级新贵族，国际学校因跨国流动人力子女的教育衔接需求应运而生，通行英、法语，课程分为依附特定国家体系与加入欧洲国际学校联合会议（European Council of International Schools, ECIS）、CIE 等国际认证系统两类（Gellar, 2002）。
 
 > [!phase] 国际主义在学校实践中的三个演进阶段

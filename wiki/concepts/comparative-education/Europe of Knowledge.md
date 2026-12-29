@@ -7,10 +7,10 @@ aliases:
 summary: "欧盟在 20 世纪 90 年代中后期确立的超国家宏观政策话语与治理图式，将教育、科研与培训深度绑定于全球经济竞争与就业增长，把知识界定为可度量与可消费的商品，依托欧洲教育区建设与全景敞视式软法规训驱动成员国体制趋同"
 type: concept
 domain: "comparative-education"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/comparative-education
   - region/eu
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Open Method of Coordination]]"
   - "[[Champ]]"
+  - "[[Commodification]]"
   - "[[Student Mobility]]"
   - "[[Subsidiarity Principle]]"
   - "[[Technologies of Surveillance]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-27
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -109,7 +110,7 @@ updated: 2026-12-29
 ---
 
 > [!concept-proposition] 命题一｜知识欧洲[[Discourse|话语]]将教育建构为从属于全球经济竞争与资本积累的工具性载体
-> **经济工具主义与知识商品化** 探讨超国家政策[[Discourse|话语]]如何借助全球化与信息技术震荡的危机叙事，将教育从公共福祉领域改造为从属于市场效率与经济[[Competitiveness|竞争力]]的生产要素。
+> **经济工具主义与知识[[Commodification|商品化]]** 探讨超国家政策[[Discourse|话语]]如何借助全球化与信息技术震荡的危机叙事，将教育从公共福祉领域改造为从属于市场效率与经济[[Competitiveness|竞争力]]的生产要素。
 
 > [!claim] [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]]
 > **危机修辞驱动的市场化话语建构** 乔治·帕西亚斯（George Pasias）与扬尼斯·鲁萨基斯（Yannis Roussakis）指出，[[European Commission|欧盟委员会]]在 20 世纪 90 年代相继发布的《[[Growth, Competitiveness, Employment|增长、竞争力、就业]]》（1993）与《[[Teaching and Learning - Towards the Learning Society|教与学：迈向学习型社会]]》（1995）白皮书，正式奠定了知识欧洲的市场导向话语。该话语将全球化、信息社会与技术科学（techno-science）预设为不可逆转的外部巨变，以此推动欧洲重塑教育结构；教育被直接界定为决定就业与社会凝聚的无形投资，个体在社会中的地位也被简化为其掌握工具性知识的能力。该话语深度吸纳[[OECD|经合组织]]、[[World Bank|世界银行]]与[[International Monetary Fund|国际货币基金组织]]的新自由主义信条，倡导削减公共教育开支、推行受教育者共同出资以及按可测量绩效拨款，从而将知识矮化为可消费、可折旧与可替换的商业产品。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 482–484)]]

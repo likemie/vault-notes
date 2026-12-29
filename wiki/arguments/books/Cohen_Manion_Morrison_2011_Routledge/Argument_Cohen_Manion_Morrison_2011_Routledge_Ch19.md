@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19"
 argument_display_title: "Research Methods in Education · Ch19"
 argument_kind: "book-chapter"
-argument_related_count: 51
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Ideal Speech Situation]]"
   - "[[Operationalization]]"
   - "[[Variable]]"
+  - "[[Mimesis]]"
   - "[[Emergence]]"
   - "[[School Effectiveness]]"
   - "[[Construct Validity]]"
@@ -56,6 +57,7 @@ related_concepts:
   - "[[Epoché]]"
   - "[[Discourse]]"
   - "[[Scaffolding]]"
+  - "[[Civic Obligation]]"
   - "[[Research Question]]"
   - "[[Independent Variable]]"
   - "[[Document]]"
@@ -83,17 +85,19 @@ related_methods:
   - "[[Focus Group]]"
   - "[[Pre-test and Post-test]]"
   - "[[Item Response Theory]]"
+  - "[[Thematic Analysis]]"
   - "[[Mixed Methods Research]]"
   - "[[Design-Based Research]]"
   - "[[Internet-based Survey]]"
 related_instruments: []
 related_persons:
   - "[[Jürgen Habermas]]"
+  - "[[Émile Durkheim]]"
 related_facts:
   - "[[Research in Schools Evaluation]]"
 status: draft
 created: 2026-07-19
-updated: 2026-10-22
+updated: 2026-12-30
 ---
 > [!knowledge-map] 第19章　[[Concept Mapping\|概念地图]]
 > ![](https://img.mylikemie.icu/books/Cohen_Manion_Morrison_2011_Routledge/figures/Chapter_19_Concept_Map.jpg)
@@ -130,7 +134,7 @@ updated: 2026-10-22
 > | 典型逻辑 | 已知规律的反复计算 | 包含随机成分的迭代 |
 
 > [!feature] 纯（封闭）计算机模拟的七个特征（p. 148）
-> - **建模与模仿系统行为及其主要属性** 模拟是真实系统的数学类似物。
+> - **建模与[[Mimesis|模仿]]系统行为及其主要属性** 模拟是真实系统的数学类似物。
 > - **what-if 探索** 使研究者能够看到如果系统按自身轨迹运行或变量被操纵会发生什么，以进行预测。
 > - **数学模型表征现实关键特征** 以数学公式建模现实的核心要素。
 > - **在受控、有界、明确定义的情境中重复的数学关系** 有时产生非预期的结果（Tymms, 1996）。
@@ -276,7 +280,7 @@ updated: 2026-10-22
 > 2. 与其他 boid 保持相同速度
 > 3. 尝试向群体中心移动
 >
-> **关键洞见** 复杂的、模式化的行为从简单规则中**涌现**；模式**不能**完全以产生它们的初始条件来理解；它们不能被分解或原子化为初始条件，**新整体大于部分之和**。这不仅仅是聚合模型。从主体和行为的互动中涌现出一种新情境，产生了涂尔干的**社会事实（social facts）**，对个体施加外部约束、具有独立于个体表现的自身存在的行为方式（Durkheim, 1982, p. 59）（pp. 156–157）。
+> **关键洞见** 复杂的、模式化的行为从简单规则中**涌现**；模式**不能**完全以产生它们的初始条件来理解；它们不能被分解或原子化为初始条件，**新整体大于部分之和**。这不仅仅是聚合模型。从主体和行为的互动中涌现出一种新情境，产生了[[Émile Durkheim|涂尔干]]的**社会事实（social facts）**，对个体施加外部约束、具有独立于个体表现的自身存在的行为方式（Durkheim, 1982, p. 59）（pp. 156–157）。
 
 > [!claim] ABM 的理论地位
 > 这里主张的是：**宏观层面行为从微观层面主体中涌现**，即复杂的、不可预测的虚拟现实和规范从虚拟世界中主体的互动中涌现，正如在真实世界中真实人群中发生的一样。ABM 因此对探索个体行为和个体行为变化如何促成系统中新涌现的行为模式有用。这使虚拟世界成为研究人类感知和互动的有用技术。**ABM 将自组织的涌现置于其核心**，因此在本质上，复杂性理论的中心特征支撑了这一领域（p. 157）。
@@ -347,7 +351,7 @@ updated: 2026-10-22
 以下是一个将虚拟世界用作安全环境的完整研究案例，研究者与参与者在此环境中探索教育研究和教育本身的敏感议题，研究年轻人如何看待自己与他们所生活社会的关系。研究基于 Martin（2010）正在进行中的工作：探索虚拟世界作为研究敏感议题的安全环境，在此为公民身份相关主题（pp. 160–166）。
 
 > [!case] 研究背景与核心关切
-> **研究对象** 青少年对公民身份的内在认知与公共期望之间的张力：个体内在自我形象（建构的身份）与被期望公开履行的公民责任和义务、被期望捍卫的忠诚、被鼓励展示的行为之间的张力。
+> **研究对象** 青少年对公民身份的内在认知与公共期望之间的张力：个体内在自我形象（建构的身份）与被期望公开履行的[[Civic Obligation|公民责任]]和义务、被期望捍卫的忠诚、被鼓励展示的行为之间的张力。
 >
 > **敏感性与危险性** 许多国家的人口中存在拥有不同文化、宗教和社会价值观及背景的重要群体。这些多元社会常常关注社会碎片化和政治（不）参与，以及某些情况下群体内部被边缘化和激进化的问题。此类研究因此极有可能**触及敏感议题**，探索**危险知识（dangerous knowledge）** 领域，即那些令人不安并可能引发社会不安的知识，并突显社会和个体张力。
 >
@@ -408,7 +412,7 @@ updated: 2026-10-22
 > | 分析策略 | 具体方法 | 目的 |
 > |---|---|---|
 > | **量化分析** | 相关分析、因子分析、[[Item Response Theory\|项目反应理论]] | 探索[[Independent Variable\|自变量]]（人口统计学、初始观点和价值观）与[[Dependent Variable\|因变量]]（价值观、定义和感知变化）之间的关系 |
-> | **质性分析** | 主题分析 | 提供对参与者体验和意义建构的丰富理解 |
+> | **质性分析** | [[Thematic Analysis\|主题分析]] | 提供对参与者体验和意义建构的丰富理解 |
 > | **[[Internal Validity\|内部效度]]保障** | 一个或多个对照组 | 比较实验组与对照组的发现，确保分析结果未被实验特征或不相关的环境暴露因素所不当扭曲，也不仅仅是因个体知道自己被研究而产生的结果 |
 > | **[[Triangulation\|三角验证]]与[[Reliability\|信度]]** | 多来源数据汇聚 | 通过比较多来源发现（问卷、日记、场景回应、同伴审查、遗产文件和退出访谈）来加强内部效度和信度 |
 > | **[[External Validity\|外部效度]]** | 重复使用与多样本 | 通过在不同总体样本中重复使用实验逐步积累支持 |

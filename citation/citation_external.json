@@ -1845,6 +1845,8 @@
     "Bacchi, 2016": "Bacchi, 2016",
     "Bacevic (2019)": "Bacevic, 2019",
     "Bacevic, 2019": "Bacevic, 2019",
+    "Bacevich (2005)": "Bacevich, 2005",
+    "Bacevich, 2005": "Bacevich, 2005",
     "Bach et al. (2009)": "Bach et al., 2009",
     "Bach et al., 2009": "Bach et al., 2009",
     "Bache (2020)": "Bache, 2020",
@@ -2268,6 +2270,8 @@
     "Barnes & Cross (2021)": "Barnes & Cross, 2021",
     "Barnes & Cross, 2020": "Barnes & Cross, 2020",
     "Barnes & Cross, 2021": "Barnes & Cross, 2021",
+    "Barnes & Spiegel (2006)": "Barnes & Spiegel, 2006",
+    "Barnes & Spiegel, 2006": "Barnes & Spiegel, 2006",
     "Barnes (1985)": "Barnes, 1985",
     "Barnes (2008)": "Barnes, 2008",
     "Barnes (2016)": "Barnes, 2016",
@@ -2848,8 +2852,10 @@
     "Benavot & Tanner, 2007": "Benavot & Tanner, 2007",
     "Benavot (1992)": "Benavot, 1992",
     "Benavot, 1992": "Benavot, 1992",
+    "Bender (2006)": "Bender, 2006",
     "Bender et al. (2021)": "Bender et al., 2021",
     "Bender et al., 2021": "Bender et al., 2021",
+    "Bender, 2006": "Bender, 2006",
     "Benedek et al. (2012)": "Benedek et al., 2012",
     "Benedek et al., 2012": "Benedek et al., 2012",
     "Benedict (1934)": "Benedict, 1934",
@@ -5412,6 +5418,8 @@
     "Cartwright, 2007": "Cartwright, 2007",
     "Cartwright, 2013": "Cartwright, 2013",
     "Cartwright, 2015": "Cartwright, 2015",
+    "Carvajal (2006)": "Carvajal, 2006",
+    "Carvajal, 2006": "Carvajal, 2006",
     "Carvalho & Costa (2015)": "Carvalho & Costa, 2015",
     "Carvalho & Costa, 2015": "Carvalho & Costa, 2015",
     "Carvalho (2014)": "Carvalho, 2014",
@@ -8312,6 +8320,8 @@
     "Dolmans et al., 2016": "Dolmans et al., 2016a",
     "Dolmans et al., 2016a": "Dolmans et al., 2016b",
     "Dolmans et al., 2016b": "Dolmans et al., 2016b",
+    "Dolnick (2007)": "Dolnick, 2007",
+    "Dolnick, 2007": "Dolnick, 2007",
     "Doloreux & Parto (2005)": "Doloreux & Parto, 2005",
     "Doloreux & Parto, 2005": "Doloreux & Parto, 2005",
     "Dolowitz & Marsh (1996)": "Dolowitz & Marsh, 1996",
@@ -9706,6 +9716,8 @@
     "Fail et al. (2004)": "Fail et al., 2004",
     "Fail et al., 2004": "Fail et al., 2004",
     "Fail, 1996": "Fail, 1996",
+    "Fainaru (2008)": "Fainaru, 2008",
+    "Fainaru, 2008": "Fainaru, 2008",
     "Fairbank & Têng (1941)": "Fairbank & Têng, 1941",
     "Fairbank & Têng, 1941": "Fairbank & Têng, 1941",
     "Fairbank (1942)": "Fairbank, 1942",
@@ -11213,7 +11225,9 @@
     "Ge et al., 2020": "Ge et al., 2020",
     "Geary & Berch (2016)": "Geary & Berch, 2016",
     "Geary & Berch, 2016": "Geary & Berch, 2016",
+    "Geary (1991)": "Geary, 1991",
     "Geary (2012)": "Geary, 2012",
+    "Geary, 1991": "Geary, 1991",
     "Geary, 2012": "Geary, 2012",
     "Gee (1993)": "Gee, 1993",
     "Gee (1995)": "Gee, 1995",
@@ -11283,6 +11297,8 @@
     "Gennetian et al., 2002": "Gennetian et al., 2002",
     "Gentilcore (2002)": "Gentilcore, 2002",
     "Gentilcore, 2002": "Gentilcore, 2002",
+    "Gentleman (2008)": "Gentleman, 2008",
+    "Gentleman, 2008": "Gentleman, 2008",
     "Gentner (1983)": "Gentner, 1983",
     "Gentner, 1983": "Gentner, 1983",
     "Gentry (1999)": "Gentry, 1999",
@@ -11960,6 +11976,8 @@
     "Gordon-Holliday, 1991": "Gordon-Holliday, 1991",
     "Gorham & Christophel (1990)": "Gorham & Christophel, 1990",
     "Gorham & Christophel, 1990": "Gorham & Christophel, 1990",
+    "Gorin (2007)": "Gorin, 2007",
+    "Gorin, 2007": "Gorin, 2007",
     "Goriunova (2019)": "Goriunova, 2019",
     "Goriunova, 2019": "Goriunova, 2019",
     "Gormley (2005)": "Gormley, 2005",
@@ -13257,6 +13275,8 @@
     "Harvey (1990)": "Harvey, 1990",
     "Harvey (2001)": "Harvey, 2001",
     "Harvey (2002)": "Harvey, 2002",
+    "Harvey R. Sorkow (1987)": "Harvey R. Sorkow, 1987",
+    "Harvey R. Sorkow, 1987": "Harvey R. Sorkow, 1987",
     "Harvey, 1978": "Harvey, 1978",
     "Harvey, 1985": "Harvey, 1985",
     "Harvey, 1988": "Harvey, 1988",
@@ -15774,6 +15794,7 @@
     "Jones (1999)": "Jones, 1999",
     "Jones (2002)": "Jones, 2002",
     "Jones (2005)": "Jones, 2005",
+    "Jones (2007)": "Jones, 2007",
     "Jones (2009a)": "Jones, 2009a",
     "Jones (2009b)": "Jones, 2009b",
     "Jones (2010a)": "Jones, 2010a",
@@ -15801,6 +15822,7 @@
     "Jones, 1999": "Jones, 1999",
     "Jones, 2002": "Jones, 2002",
     "Jones, 2005": "Jones, 2005",
+    "Jones, 2007": "Jones, 2007",
     "Jones, 2009": "Jones, 2009a",
     "Jones, 2009a": "Jones, 2009b",
     "Jones, 2009b": "Jones, 2009b",
@@ -16565,6 +16587,8 @@
     "Kennedy (1982)": "Kennedy, 1982",
     "Kennedy (1991)": "Kennedy, 1991",
     "Kennedy (2002)": "Kennedy, 2002",
+    "Kennedy (2005)": "Kennedy, 2005",
+    "Kennedy (2006)": "Kennedy, 2006",
     "Kennedy (2010)": "Kennedy, 2010",
     "Kennedy (2018)": "Kennedy, 2018",
     "Kennedy, 1978": "Kennedy, 1978",
@@ -16572,6 +16596,8 @@
     "Kennedy, 1982b": "Kennedy, 1982",
     "Kennedy, 1991": "Kennedy, 1991",
     "Kennedy, 2002": "Kennedy, 2002",
+    "Kennedy, 2005": "Kennedy, 2005",
+    "Kennedy, 2006": "Kennedy, 2006",
     "Kennedy, 2010": "Kennedy, 2010",
     "Kennedy, 2018": "Kennedy, 2018",
     "Kennet & Thyregod (2006)": "Kennet & Thyregod, 2006",
@@ -21402,6 +21428,7 @@
     "Miller (1999)": "Miller, 1999",
     "Miller (2003a)": "Miller, 2003a",
     "Miller (2003b)": "Miller, 2003b",
+    "Miller (2007)": "Miller, 2007",
     "Miller (2012)": "Miller, 2012",
     "Miller (2013)": "Miller, 2013",
     "Miller (2014)": "Miller, 2014",
@@ -21418,6 +21445,7 @@
     "Miller, 2003": "Miller, 2003a",
     "Miller, 2003a": "Miller, 2003b",
     "Miller, 2003b": "Miller, 2003b",
+    "Miller, 2007": "Miller, 2007",
     "Miller, 2012": "Miller, 2012",
     "Miller, 2013": "Miller, 2013",
     "Miller, 2014": "Miller, 2014",
@@ -22451,6 +22479,8 @@
     "National Institute for Education Policy, 2019": "National Institute for Education Policy, 2019",
     "National Mathematics Advisory Panel (2008)": "National Mathematics Advisory Panel, 2008",
     "National Mathematics Advisory Panel, 2008": "National Mathematics Advisory Panel, 2008",
+    "National Priorities Project (2008)": "National Priorities Project, 2008",
+    "National Priorities Project, 2008": "National Priorities Project, 2008",
     "National Reading Panel (1999)": "National Reading Panel, 1999",
     "National Reading Panel, 1999": "National Reading Panel, 1999",
     "National Research Council (1996)": "National Research Council, 1996",
@@ -24074,6 +24104,7 @@
     "Paul & Elder, 2003": "Paul & Elder, 2003",
     "Paul & Elder, 2005": "Paul & Elder, 2005",
     "Paul (1993)": "Paul, 1993",
+    "Paul (2007)": "Paul, 2007",
     "Paul (2011)": "Paul, 2011",
     "Paul A. David (1985)": "Paul A. David, 1985",
     "Paul A. David (1997)": "Paul A. David, 1997",
@@ -24108,6 +24139,7 @@
     "Paul et al. (1997)": "Paul et al., 1997",
     "Paul et al., 1997": "Paul et al., 1997",
     "Paul, 1993": "Paul, 1993",
+    "Paul, 2007": "Paul, 2007",
     "Paul, 2011": "Paul, 2011",
     "Paulo Freire (2005)": "Paulo Freire, 2005",
     "Paulo Freire, 2005": "Paulo Freire, 2005",
@@ -25053,8 +25085,10 @@
     "Pressman et al., 2022": "Pressman et al., 2022",
     "Preston (1997)": "Preston, 1997",
     "Preston (2007)": "Preston, 2007",
+    "Preston (2009)": "Preston, 2009",
     "Preston, 1997": "Preston, 1997",
     "Preston, 2007": "Preston, 2007",
+    "Preston, 2009": "Preston, 2009",
     "Pretz & Kaufman (2015)": "Pretz & Kaufman, 2015",
     "Pretz & Kaufman, 2015": "Pretz & Kaufman, 2015",
     "Prevoo et al. (2016)": "Prevoo et al., 2016",
@@ -25490,6 +25524,8 @@
     "Randolph, 2007": "Randolph, 2007",
     "Randy Ross (1999)": "Randy Ross, 1999",
     "Randy Ross, 1999": "Randy Ross, 1999",
+    "Rangel (2006)": "Rangel, 2006",
+    "Rangel, 2006": "Rangel, 2006",
     "Ranjbar et al. (2017)": "Ranjbar et al., 2017",
     "Ranjbar et al., 2017": "Ranjbar et al., 2017",
     "Ransford-Kaldon (2010)": "Ransford-Kaldon, 2010",
@@ -26216,6 +26252,8 @@
     "Robert Wade, 1990": "Robert Wade, 1990",
     "Robert Weber (1990)": "Robert Weber, 1990",
     "Robert Weber, 1990": "Robert Weber, 1990",
+    "Robert Wilentz (1988)": "Robert Wilentz, 1988",
+    "Robert Wilentz, 1988": "Robert Wilentz, 1988",
     "Robert Wuthnow (1989)": "Robert Wuthnow, 1989",
     "Robert Wuthnow, 1989": "Robert Wuthnow, 1989",
     "Roberts & Kaiser (2011)": "Roberts & Kaiser, 2011",
@@ -28788,8 +28826,10 @@
     "Singapore Ministry of Education (2012)": "Singapore Ministry of Education, 2012",
     "Singapore Ministry of Education, 2012": "Singapore Ministry of Education, 2012",
     "Singer (1975)": "Singer, 1975",
+    "Singer (2007)": "Singer, 2007",
     "Singer (2025)": "Singer, 2025",
     "Singer, 1975": "Singer, 1975",
+    "Singer, 2007": "Singer, 2007",
     "Singer, 2025": "Singer, 2025",
     "Singh & Qi (2013)": "Singh & Qi, 2013",
     "Singh & Qi, 2013": "Singh & Qi, 2013",
@@ -29388,6 +29428,8 @@
     "Spada & Tomita, 2010": "Spada & Tomita, 2010",
     "Spannagel (2022)": "Spannagel, 2022",
     "Spannagel, 2022": "Spannagel, 2022",
+    "Spar (2006)": "Spar, 2006",
+    "Spar, 2006": "Spar, 2006",
     "Sparkes (2019)": "Sparkes, 2019",
     "Sparkes, 2019": "Sparkes, 2019",
     "Sparks (2005)": "Sparks, 2005",
@@ -30992,6 +31034,8 @@
     "Thompson & Higgins, 2002": "Thompson & Higgins, 2002",
     "Thompson & Parreira do Amaral (2022)": "Thompson & Parreira do Amaral, 2022",
     "Thompson & Parreira do Amaral, 2022": "Thompson & Parreira do Amaral, 2022",
+    "Thompson & Risen (2008)": "Thompson & Risen, 2008",
+    "Thompson & Risen, 2008": "Thompson & Risen, 2008",
     "Thompson & Snyder (1997)": "Thompson & Snyder, 1997",
     "Thompson & Snyder, 1997": "Thompson & Snyder, 1997",
     "Thompson & Wiliam (2008)": "Thompson & Wiliam, 2008",
@@ -44363,7 +44407,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Anderson_2016_Verso/Argument_Anderson_2016_Verso_Ch09.md"
+        "wiki/arguments/books/Anderson_2016_Verso/Argument_Anderson_2016_Verso_Ch09.md",
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
       "title": ""
     },
@@ -50114,6 +50159,21 @@
       ],
       "title": "Knowing neoliberalism"
     },
+    "Bacevich, 2005": {
+      "aliases": [
+        "Bacevich, 2005",
+        "Bacevich (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bacevich, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
+    },
     "Bach et al., 2009": {
       "aliases": [
         "Bach et al., 2009",
@@ -51489,7 +51549,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
+        "wiki/facts/germany/Rotenburg Cannibalism Case.md"
       ],
       "title": "Killer Cannibal Becomes Veggie"
     },
@@ -53303,6 +53364,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/australia/Teacher Education Ministerial Advisory Group.md"
+      ],
+      "title": ""
+    },
+    "Barnes & Spiegel, 2006": {
+      "aliases": [
+        "Barnes & Spiegel, 2006",
+        "Barnes & Spiegel (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Barnes & Spiegel, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
       "title": ""
     },
@@ -57634,6 +57710,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-philosophy/Emergence.md"
+      ],
+      "title": ""
+    },
+    "Bender, 2006": {
+      "aliases": [
+        "Bender, 2006",
+        "Bender (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bender, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
       "title": ""
     },
@@ -77029,6 +77120,21 @@
       ],
       "title": ""
     },
+    "Carvajal, 2006": {
+      "aliases": [
+        "Carvajal, 2006",
+        "Carvajal (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Carvajal, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
+    },
     "Carvalho & Costa, 2015": {
       "aliases": [
         "Carvalho & Costa, 2015",
@@ -92195,7 +92301,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
+        "wiki/concepts/educational-philosophy/Assisted Suicide.md"
       ],
       "title": "Kevorkian Speaks After His Release From Prison"
     },
@@ -98326,6 +98433,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Deep and surface learning in problem-based learning: A review of the literature."
+    },
+    "Dolnick, 2007": {
+      "aliases": [
+        "Dolnick, 2007",
+        "Dolnick (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dolnick, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
     },
     "Doloreux & Parto, 2005": {
       "aliases": [
@@ -108715,6 +108837,21 @@
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Bunnell_2010_Discourse.md"
       ],
       "title": "Whatever becomes of International School students?"
+    },
+    "Fainaru, 2008": {
+      "aliases": [
+        "Fainaru, 2008",
+        "Fainaru (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fainaru, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
     },
     "Fairbank & Têng, 1941": {
       "aliases": [
@@ -119839,6 +119976,21 @@
       ],
       "title": "Evolution and children’s cognitive and academic development"
     },
+    "Geary, 1991": {
+      "aliases": [
+        "Geary, 1991",
+        "Geary (1991)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Geary, 1991"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
+    },
     "Geary, 2012": {
       "aliases": [
         "Geary, 2012",
@@ -120377,6 +120529,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effect of an after -school academic intervention service on a New York State eighth grade English language arts assessment  A case study"
+    },
+    "Gentleman, 2008": {
+      "aliases": [
+        "Gentleman, 2008",
+        "Gentleman (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gentleman, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
     },
     "Gentner, 1983": {
       "aliases": [
@@ -125436,6 +125603,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
+      ],
+      "title": ""
+    },
+    "Gorin, 2007": {
+      "aliases": [
+        "Gorin, 2007",
+        "Gorin (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gorin, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
       "title": ""
     },
@@ -133907,7 +134089,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
+        "wiki/facts/germany/Rotenburg Cannibalism Case.md"
       ],
       "title": "German Court Finds Cannibal Guilty of Murder"
     },
@@ -135142,6 +135325,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Acute exercise and academic achievement in high school youth"
+    },
+    "Harvey R. Sorkow, 1987": {
+      "aliases": [
+        "Harvey R. Sorkow, 1987",
+        "Harvey R. Sorkow (1987)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Harvey R. Sorkow, 1987"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
     },
     "Harvey, 1978": {
       "aliases": [
@@ -136593,6 +136791,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
+        "wiki/persons/austria/Friedrich Hayek.md",
         "wiki/theories/educational-philosophy/Libertarianism.md"
       ],
       "title": "The Constitution of Liberty"
@@ -154019,6 +154218,21 @@
       "seen_in": [],
       "title": "Meta-analysis of reading interventions for students with learning and emotional disabilities. Unpublished doctoral dissertation, University of North Texas"
     },
+    "Jones, 2007": {
+      "aliases": [
+        "Jones, 2007",
+        "Jones (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jones, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
+    },
     "Jones, 2009a": {
       "aliases": [
         "Jones, 2009a",
@@ -159759,6 +159973,36 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Intersect/Argument_Chan_2015_Intersect.md"
+      ],
+      "title": ""
+    },
+    "Kennedy, 2005": {
+      "aliases": [
+        "Kennedy, 2005",
+        "Kennedy (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kennedy, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
+    },
+    "Kennedy, 2006": {
+      "aliases": [
+        "Kennedy, 2006",
+        "Kennedy (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kennedy, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
       "title": ""
     },
@@ -170234,7 +170478,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
+        "wiki/facts/germany/Rotenburg Cannibalism Case.md"
       ],
       "title": "Eating People Is Wrong! But Is It Homicide? Court to Rule"
     },
@@ -170249,7 +170494,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
+        "wiki/facts/germany/Rotenburg Cannibalism Case.md"
       ],
       "title": "German Court Convicts Internet Cannibal of Manslaughter"
     },
@@ -191702,6 +191948,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md",
         "wiki/concepts/academic-writing/Coherence in Writing.md"
       ],
       "title": ""
@@ -195321,6 +195568,21 @@
       "seen_in": [],
       "title": "The effectiveness of corrective feedback: A meta-analysis"
     },
+    "Miller, 2007": {
+      "aliases": [
+        "Miller, 2007",
+        "Miller (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Miller, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
+    },
     "Miller, 2012": {
       "aliases": [
         "Miller, 2012",
@@ -197866,6 +198128,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
         "wiki/theories/educational-philosophy/Social Realism.md"
       ],
@@ -203055,6 +203318,21 @@
         "wiki/facts/us/National Mathematics Advisory Panel.md"
       ],
       "title": "Foundations for success: The final report of the National Mathematics Advisory Panel"
+    },
+    "National Priorities Project, 2008": {
+      "aliases": [
+        "National Priorities Project, 2008",
+        "National Priorities Project (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "National Priorities Project, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
     },
     "National Reading Panel, 1999": {
       "aliases": [
@@ -214883,7 +215161,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
+        "wiki/facts/germany/Rotenburg Cannibalism Case.md"
       ],
       "title": "Cannibal of Rotenburg Gets 8 Years for Eating a Willing Victim"
     },
@@ -215420,6 +215699,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/competency-and-assessment/Critical Thinking Disposition.md"
+      ],
+      "title": ""
+    },
+    "Paul, 2007": {
+      "aliases": [
+        "Paul, 2007",
+        "Paul (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Paul, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
       "title": ""
     },
@@ -222515,6 +222809,21 @@
       ],
       "title": "Student-centered versus teacher-centered mathematics instruction: A meta-analysis"
     },
+    "Preston, 2009": {
+      "aliases": [
+        "Preston, 2009",
+        "Preston (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Preston, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
+    },
     "Pretz & Kaufman, 2015": {
       "aliases": [
         "Pretz & Kaufman, 2015",
@@ -225737,6 +226046,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/us/California Class Size Reduction 1996.md"
+      ],
+      "title": ""
+    },
+    "Rangel, 2006": {
+      "aliases": [
+        "Rangel, 2006",
+        "Rangel (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rangel, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
       "title": ""
     },
@@ -231161,6 +231485,21 @@
       "seen_in": [
         "wiki/concepts/research-methodology/Unit of Analysis.md",
         "wiki/methods/qualitative/Intercoder Agreement.md"
+      ],
+      "title": ""
+    },
+    "Robert Wilentz, 1988": {
+      "aliases": [
+        "Robert Wilentz, 1988",
+        "Robert Wilentz (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robert Wilentz, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
       "title": ""
     },
@@ -250370,6 +250709,21 @@
       ],
       "title": ""
     },
+    "Singer, 2007": {
+      "aliases": [
+        "Singer, 2007",
+        "Singer (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Singer, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": ""
+    },
     "Singer, 2025": {
       "aliases": [
         "Singer, 2025",
@@ -254685,6 +255039,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Unterrichtswissenschaft/Argument_Besa_2024_UW.md",
         "wiki/concepts/science-communication/Educational Science Communication.md"
+      ],
+      "title": ""
+    },
+    "Spar, 2006": {
+      "aliases": [
+        "Spar, 2006",
+        "Spar (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Spar, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md",
+        "wiki/concepts/educational-philosophy/Commercial Surrogacy.md"
       ],
       "title": ""
     },
@@ -266542,6 +266912,21 @@
         "wiki/persons/germany/Christiane Thompson.md",
         "wiki/persons/germany/Marcelo Parreira do Amaral.md",
         "wiki/theories/political-economy-geopolitics/Critical Geopolitics.md"
+      ],
+      "title": ""
+    },
+    "Thompson & Risen, 2008": {
+      "aliases": [
+        "Thompson & Risen, 2008",
+        "Thompson & Risen (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Thompson & Risen, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
       "title": ""
     },

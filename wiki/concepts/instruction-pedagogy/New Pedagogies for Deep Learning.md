@@ -8,7 +8,7 @@ aliases:
 summary: "由 Michael Fullan 联合跨国科技企业与 OECD 于 2012 年发起的专有教学法体系与全球加盟网络，围绕 6C 核心素养与全系统变革工具箱重塑课堂学习，在批判教育社会学中被揭示为跨国资本将公共课程素养包装为排他性商标特许、汲取公立教研财政的典型机制。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 21
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,13 +23,16 @@ related_concepts:
   - "[[Educational Management Organisation]]"
   - "[[Policy Entrepreneur]]"
   - "[[Constructivist Instruction]]"
+  - "[[Commodification]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Instructional Design]]"
   - "[[Operationalization]]"
   - "[[Creativity]]"
   - "[[Critical Thinking]]"
   - "[[Discourse]]"
   - "[[Normal School]]"
   - "[[Teacher Professional Agency]]"
+  - "[[Global Competence]]"
   - "[[Variable]]"
 related_theories: []
 related_methods:
@@ -48,7 +51,7 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
 status: active
 created: '2026-10-16'
-updated: 2026-11-03
+updated: 2026-12-30
 ---
 
 ---
@@ -58,7 +61,7 @@ updated: 2026-11-03
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向以专有商标特许经营、跨国百校集群准入、量化进阶量规以及全系统工具套件为特征的商业化教学变革模式。
-> - **用途** 帮助研究者透视跨国[[Policy Entrepreneur|政策创业者]]与科技资本如何将[[Constructivist Instruction|建构主义教学法]]商品化，并借助政府服务外包机制深度渗透公立学校课堂日常实践。
+> - **用途** 帮助研究者透视跨国[[Policy Entrepreneur|政策创业者]]与科技资本如何将[[Constructivist Instruction|建构主义教学法]][[Commodification|商品化]]，并借助政府服务外包机制深度渗透公立学校课堂日常实践。
 > - **边界** 不等于学习科学与认知心理学中关于知识深层理解的纯学术理论（如 Marton 与 Säljö 的深层加工理论），亦不适用于解释国家官方依法颁布的非商业性基础教育国家课程。
 
 > [!citation-card] 专有商标、跨国特许与公立学校集群的资金绑定
@@ -69,7 +72,7 @@ updated: 2026-11-03
 > [!boundary]- 概念边界
 > - 不等于 [[Surface and Deep Learning|深层学习]]理论 — 认知科学中的深度学习聚焦于学习者概念重构与意义理解的心理机制，而 NPDL 是附加了专有品牌、商业协议、跨国年会与按年付费机制的商业特许服务体系。
 > - 不等于国家法定课程标准 — 尽管 NPDL 的能力清单与国家课程（如《[[The New Zealand Curriculum|新西兰课程]]标准》核心素养）高度重合，但 NPDL 属于商业私有知识产权，其使用受商业许可协议（Licence）规制。
-> - 不适用于脱离数字设施的孤立环境 — NPDL 的教学设计深度依赖 1:1 数字化设备接入与云端数据交互平台，脱离数字基础设施难以维系其工具套件运作。
+> - 不适用于脱离数字设施的孤立环境 — NPDL 的[[Instructional Design|教学设计]]深度依赖 1:1 数字化设备接入与云端数据交互平台，脱离数字基础设施难以维系其工具套件运作。
 
 ---
 
@@ -147,7 +150,7 @@ updated: 2026-11-03
 > > [!axis] 全球前沿系统变革 vs 偷换国家课标的商业特许
 > > NPDL 究竟是促进学生深度学习的革命性工具，还是跨国资本开辟的新兴市场。
 > >
-> > - **倡导者（Fullan et al.）** NPDL 打破传统讲授模式，通过全球学校协同网络与全系统工具箱，有效提升了学生的全球胜任力与[[Critical Thinking|批判性思维]]。
+> > - **倡导者（Fullan et al.）** NPDL 打破传统讲授模式，通过全球学校协同网络与全系统工具箱，有效提升了学生的[[Global Competence|全球胜任力]]与[[Critical Thinking|批判性思维]]。
 > > - **批评者（O'Neill et al.）** 其核心内容未超出公立课标范畴，却通过排他性商标与高额年费增加公立学校财务负担，形成对公共教育的资本依附。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 24–25, 42–43)]]
 
 > [!critique] 外部批评

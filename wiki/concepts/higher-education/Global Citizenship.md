@@ -10,10 +10,10 @@ aliases:
 summary: "高等与基础教育语境中挑战传统国民身份的受教育者身份与品质能力分析框架。在理性主义脉络下，它表现为包含数字、文化、社会沟通及环境素养的跨界就业能力组合；在批判与革命主义视角中，它被视为缺乏精确性的“漂浮能指”，一方面为超国家组织的数据远处治理与新自由主义经济教义（如全球竞争力）背书，另一方面也构成了再西方化地缘话语的一部分。"
 type: concept
 domain: "higher-education"
-related_count: 53
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 63
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 theory_related_count: 5
 theory_related_level: 1
 theory_related_stars: "⭐"
@@ -33,7 +33,10 @@ related_concepts:
   - "[[Global Competence]]"
   - "[[Methodological Educationism]]"
   - "[[Global Perspectives]]"
+  - "[[Global Co-builder]]"
+  - "[[Community of Shared Future for Mankind]]"
   - "[[Reflexivity]]"
+  - "[[Civic Obligation]]"
   - "[[Language Skills]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Employability]]"
@@ -51,12 +54,16 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[International Education]]"
   - "[[STEM Education]]"
+  - "[[Sustainability Education]]"
+  - "[[International Understanding]]"
   - "[[Student Attitude]]"
   - "[[Nationalism]]"
   - "[[International-mindedness]]"
   - "[[Scientific Hegemony]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
+  - "[[Intercultural Competence]]"
+  - "[[Education for International Understanding]]"
 related_theories: []
 related_methods:
   - "[[Analytic Framework]]"
@@ -71,9 +78,12 @@ related_persons:
   - "[[George Walker]]"
 related_facts:
   - "[[National Education]]"
+  - "[[UNESCO]]"
+  - "[[1974 UNESCO Recommendation on Education for International Understanding]]"
 related_arguments:
   - "[[Argument_SpronkenSmith_2024_AEHE]]"
   - "[[Argument_Klerides_2023_CE]]"
+  - "[[Argument_Zhang_2026_EDR]]"
   - "[[Argument_Bunnell_2010_Discourse]]"
   - "[[Argument_Wong_2022_HERD]]"
   - "[[Argument_Wu_2022_SFE]]"
@@ -84,7 +94,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-26
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -111,7 +121,7 @@ updated: 2026-12-21
 > | 维度 | Global Citizenship (本概念) | Active Citizenship | Global Competence |
 > |------|--------|----------------|----------------|
 > | **空间与政治指向** | 超越国家边界的全球/地球认同，解构[[Methodological Nationalism\|方法论国家主义]]。 | 局限于主权国家内地方社区和国内政治的参与。 | 面向全球化劳动力市场的商业跨国流动与功能性技能。 |
-> | **核心价值取向** | 强调环境伦理、社会正义、[[Reflexivity\|反思性]]文化同理心与倡导。 | 侧重法治、纳税、国内投票以及地方社区服务等法定公民责任。 | 侧重跨文化沟通的功能性效率、[[Language Skills\|外语技能]]以及全球商业适应力。 |
+> | **核心价值取向** | 强调环境伦理、社会正义、[[Reflexivity\|反思性]]文化同理心与倡导。 | 侧重法治、纳税、国内投票以及地方社区服务等法定[[Civic Obligation\|公民责任]]。 | 侧重跨文化沟通的功能性效率、[[Language Skills\|外语技能]]以及全球商业适应力。 |
 > | **解释用途** | 分析多元就业结构和人文/生态危机下的宏观教育责任。 | 分析传统的国民与公民教育课程，保障国内社会秩序。 | 满足新自由主义[[Knowledge-Based Economy\|知识经济]]下雇主的“[[Employability\|就业力]]”要求。 |
 
 ---
@@ -171,7 +181,7 @@ updated: 2026-12-21
 > - **2005 — 博士公民意识呼吁** Nerad 率先呼吁博士培养必须超越单纯的学术专精，涵盖公民参与和世界公民身份（world citizenship）的承诺。(Nerad, 2005, 引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 87]])
 > - **2007 — [[International Baccalaureate|国际文凭]]的三阶段全球公民框架** 在后冷战全球化语境下，国际文凭组织前任总干事[[George Walker|乔治·沃克]]（George Walker）将全球公民培育划分为国际意识（食物、节日、服饰、名人和民俗）、全球意识（理解相互依存）与全球公民（基本人权与行动责任）三阶段，使课程重心从历史外语转向科学、技术、工程和数学（[[STEM Education|STEM]]）与商科。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 > - **2011 — 四维[[Analytic Framework\|分析框架]]建立** O'Brien 提出包含数字、文化与社会沟通的三素养分析框架，后经 Spronken-Smith (2018) 补充“环境素养”演变为经典的四维分析模式。(O'Brien, 2011, 引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, pp. 87–88]])
-> - **2022 — 纳入 UNESCO《1974年建议书》修订本** [[UNESCO|联合国教科文组织]]发布[[1974 UNESCO Recommendation on Education for International Understanding|《1974年建议书》]]修订本，将全球公民教育与[[Sustainability Education|可持续发展教育]]正式纳入框架体系，重申国际理解、合作与和平不可分割。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
+> - **2022 — 纳入 [[UNESCO]]《[[1974 UNESCO Recommendation on Education for International Understanding|1974年建议书]]》修订本** [[UNESCO|联合国教科文组织]]发布《1974年建议书》修订本，将全球公民教育与[[Sustainability Education|可持续发展教育]]正式纳入框架体系，重申[[International Understanding|国际理解]]、合作与和平不可分割。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 > - **2022–2024 — 高教[[Graduate Attributes\|毕业生特质]]检视** Wong et al. 揭示英国本科高教特质的表面化修辞，Spronken-Smith et al. 将全球公民明确列为博士特质七域分类的独立维度，并通过[[Mixed Methods Research\|混合方法]]对 PhD 毕业生的实证数据进行了赤字确诊。([[Argument_Wong_2022_HERD\|Wong et al., 2022, p. 1347]]; [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, pp. 98–99]])
 
 ---
@@ -224,7 +234,7 @@ updated: 2026-12-21
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Graduate Attributes]] | 概念 | 全球公民构成高等教育与博士毕业生特质中的独立价值与能力域。 |
-> | [[Global Competence]] | 概念 | 相近的国际教育素养概念，更侧重劳动力市场准备与功能性跨文化能力。 |
+> | [[Global Competence]] | 概念 | 相近的国际教育素养概念，更侧重劳动力市场准备与功能性[[Intercultural Competence\|跨文化能力]]。 |
 > | [[Global Co-builder]] | 概念 | 植根中国语境的对照概念，强调在承认国家主权与文化边界前提下参与全球治理。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
 > | [[Education for International Understanding]] | 概念 | 全球公民教育于 2022 年被正式纳入联合国教科文组织国际理解教育建议书修订框架。[[Argument_Zhang_2026_EDR\|(张蓉, 2026)]] |
 > | [[International-mindedness]] | 概念 | 21 世纪在国际文凭话语中与全球公民交织演变的去政治化学习者品质概念。 |

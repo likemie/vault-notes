@@ -7,7 +7,7 @@ aliases:
 summary: "对事件或过程的持久性人为记录，文献研究与历史教育分析的基本单位。兼具非反应性与立场建构性双重特征，划分为一手与二手形态并受数字化重塑。"
 type: concept
 domain: "research-methodology"
-related_count: 34
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -18,18 +18,21 @@ tags:
 related_concepts:
   - "[[Artefact]]"
   - "[[Unit of Analysis]]"
+  - "[[Primary and Secondary Documents]]"
   - "[[Research Question]]"
   - "[[Reliability]]"
   - "[[Reflexivity]]"
   - "[[Hawthorne Effect]]"
   - "[[Construct]]"
-  - "[[Primary and Secondary Documents]]"
   - "[[Virtual Documents]]"
   - "[[Discourse]]"
   - "[[Official Knowledge]]"
   - "[[Positivism]]"
   - "[[Linguistic Turn]]"
   - "[[Tacit Knowledge]]"
+  - "[[Variable]]"
+  - "[[Education Export]]"
+  - "[[Commodification]]"
   - "[[Problematisation]]"
   - "[[Bilingual Education Policy]]"
 related_theories:
@@ -41,6 +44,7 @@ related_methods:
   - "[[Transcription in Qualitative Research]]"
   - "[[Secondary Analysis]]"
   - "[[Ethnography]]"
+  - "[[Effect Size]]"
   - "[[Coding in Qualitative Research]]"
 related_instruments: []
 related_persons:
@@ -59,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-24
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -85,7 +89,7 @@ updated: 2026-11-19
 ---
 
 > [!contrast-table|notitle] 概念辨析
-> | 对比维度 | 原初文献 (Document) | 二手文献 (Secondary Document) | 研究者自产资料 (Researcher-Produced Data) |
+> | 对比维度 | 原初文献 (Document) | [[Primary and Secondary Documents\|二手文献]] (Secondary Document) | 研究者自产资料 (Researcher-Produced Data) |
 > | :--- | :--- | :--- | :--- |
 > | **生产主体** | 历史参与者、政府机构或社会团体 | 剖析一手文献的后摄研究学者 | 研究者本人（如实验员、访谈调查员） |
 > | **生产动机** | 行政管理、个人记事、日常通信或宣传 | 学术探索、理论建构与综合述评 | 针对特定[[Research Question\|研究问题]]收集证据 |
@@ -196,12 +200,12 @@ updated: 2026-11-19
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Kuortti_2025_JEdPolicy\|Kuortti (2025)]] | 芬兰多部委发布的国家级教育出口官方政策档案（2010–2020） | 计算机辅助质性编码与 WPR 后结构政策文献分析 | 核心实践文本与支撑性政策文献数量分布及改革法案 | 汇编 16 份核心官方文献（5 份核心实践文本、11 份关联支撑政策）；追踪第 191/2021 号法案等关键立法变迁 | 官方政策文本全样编码 | 证实系统性官方文献编码能够穿透政策修辞，解构国家危机叙事与教育去商品化防护条款的逆转轨迹 |
+> | [[Argument_Kuortti_2025_JEdPolicy\|Kuortti (2025)]] | 芬兰多部委发布的国家级[[Education Export\|教育出口]]官方政策档案（2010–2020） | 计算机辅助[[Coding in Qualitative Research\|质性编码]]与 WPR 后结构政策文献分析 | 核心实践文本与支撑性政策文献数量分布及改革法案 | 汇编 16 份核心官方文献（5 份核心实践文本、11 份关联支撑政策）；追踪第 191/2021 号法案等关键立法变迁 | 官方政策文本全样编码 | 证实系统性官方文献编码能够穿透政策修辞，解构国家危机叙事与教育去[[Commodification\|商品化]]防护条款的逆转轨迹 |
 
 ---
 

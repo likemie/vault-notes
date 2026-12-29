@@ -12,7 +12,7 @@ subtype: event
 region: "global"
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 24
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -28,6 +28,8 @@ related_concepts:
   - "[[Grandes Ecoles]]"
   - "[[Discourse]]"
   - "[[International Education]]"
+  - "[[Social Economy]]"
+  - "[[Commodification]]"
   - "[[Developmentalism]]"
   - "[[Performance Indicators]]"
   - "[[Competitiveness]]"
@@ -45,6 +47,7 @@ related_facts:
   - "[[International Institute for Educational Planning]]"
   - "[[World Bank]]"
   - "[[UNESCO]]"
+  - "[[Ford Foundation]]"
   - "[[OECD]]"
   - "[[Chinese Academy of Sciences]]"
   - "[[International Indicators of Education Systems]]"
@@ -56,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -73,14 +76,14 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 事件推进历程
-> - **1966–1967 — 动议与方案筹备** 美国国务院与福特基金会资助[[Philip H. Coombs\|菲利普·库姆斯]]牵头组织跨国专家团队，历时一年起草长篇基础诊断报告，将世界各地的教育问题统摄在“投入—产出失调”的系统论框架下。
+> - **1966–1967 — 动议与方案筹备** 美国国务院与[[Ford Foundation|福特基金会]]资助[[Philip H. Coombs\|菲利普·库姆斯]]牵头组织跨国专家团队，历时一年起草长篇基础诊断报告，将世界各地的教育问题统摄在“投入—产出失调”的系统论框架下。
 > - **1967-10 — 威廉斯堡会议召开** 52 国代表齐聚威廉斯堡，美国总统约翰逊亲临会场发表演说；会议围绕教育供给爆炸、财政成本攀升、传统课程滞后与管理体制低效等议题展开闭门研讨与全体辩论。
 > - **1967–1968 — 成果出版与[[Paradigm\|范式]]扩散** 库姆斯将会议讨论与基础报告深化为专著《世界教育危机：系统分析》（*The World Education Crisis: A Systems Analysis*），于 1968 年由[[UNESCO\|联合国教科文组织]] [[International Institute for Educational Planning\|IIEP]] 和牛津大学出版社联合出版，迅速成为全球多边援助机构与规划部门的权威圣经。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 542)]]
 
 ---
 
 > [!citation-card] 威廉斯堡会议对全球教育危机的普世性诊断
-> 各国教育体系无论处于何种发展阶段、属于何种社会制度，皆面临着惊人相似的危机特征。这一危机并非孤立局限于某些贫困地区，而是世界性的结构性失衡：社会对教育的巨大渴求与可用资源之间存在鸿沟，传统教育的僵化产出与现代社会经济的动态需求之间存在鸿沟。如果不进行根本性的规划重组与效率提升，任何国家都无法独自摆脱危机的阴影。(Coombs, 1968)
+> 各国教育体系无论处于何种发展阶段、属于何种社会制度，皆面临着惊人相似的危机特征。这一危机并非孤立局限于某些贫困地区，而是世界性的结构性失衡：社会对教育的巨大渴求与可用资源之间存在鸿沟，传统教育的僵化产出与现代[[Social Economy|社会经济]]的动态需求之间存在鸿沟。如果不进行根本性的规划重组与效率提升，任何国家都无法独自摆脱危机的阴影。(Coombs, 1968)
 
 ---
 
@@ -95,7 +98,7 @@ updated: 2026-11-19
 > | 维度 | 西方多边规划阵营 | 社会主义批判阵营 |
 > |:---|:---|:---|
 > | **核心行动者** | [[Philip H. Coombs]]、美国政府、[[International Institute for Educational Planning\|IIEP]]、[[OECD]] | 苏联教育[[Chinese Academy of Sciences\|科学院]]学者、东欧马克思主义理论家 |
-> | **危机根源界定** | 技术落后、人口激增、供给滞后于经济现代化需求的系统性失调 | 资本主义阶级固化、劳动力商品化与国家垄断资本危机 |
+> | **危机根源界定** | 技术落后、人口激增、供给滞后于经济现代化需求的系统性失调 | 资本主义阶级固化、劳动力[[Commodification\|商品化]]与国家垄断资本危机 |
 > | **核心解决处方** | 跨国指标监测、系统分析、优化人力资本投资与行政效率革新 | 推翻资本主义雇佣劳动制度、实行社会主义计划教育与全面平权 |
 > | **政治功能意图** | 将第三世界纳入西方技术官僚治理与[[Developmentalism\|发展主义]]轨道 | 揭露西方文化帝国主义与新殖民主义政策输出 |
 

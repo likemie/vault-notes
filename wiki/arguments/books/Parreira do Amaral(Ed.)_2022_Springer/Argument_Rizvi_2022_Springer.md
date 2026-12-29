@@ -9,7 +9,7 @@ title: "Argument_Rizvi_2022_Springer"
 argument_key: "Argument_Rizvi_2022_Springer"
 argument_display_title: "Rise of Asia, geopolitical shifts and higher education"
 argument_kind: "book"
-argument_related_count: 52
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -37,14 +37,17 @@ related_concepts:
   - "[[Variable]]"
   - "[[Transnational Research Collaboration]]"
   - "[[Necessary and Sufficient Conditions]]"
+  - "[[Global Middle Class]]"
   - "[[International Schools]]"
   - "[[Study Abroad]]"
   - "[[International Understanding]]"
   - "[[Public Value]]"
   - "[[Endogenous Privatisation]]"
+  - "[[Commodification]]"
   - "[[Doxa]]"
   - "[[Knowledge Co-production]]"
   - "[[Public Diplomacy]]"
+  - "[[Intercultural Understanding]]"
   - "[[Champ]]"
   - "[[Teacher Mobility]]"
   - "[[Student Mobility]]"
@@ -86,7 +89,7 @@ sources:
 part_of: '[[Argument_Parreira do Amaral_2022_Springer]]'
 status: draft
 created: '2026-05-10'
-updated: 2026-12-13
+updated: 2026-12-30
 year: 2022
 doi: ""
 citation_aliases:
@@ -246,7 +249,7 @@ Rizvi 从高等教育过去三十年的深刻变化说起。他列出一系列�
 
 Rizvi 给出了一个关键数据和一个定性分析洞察：
 
-- 数据：2016 年底全球中产阶级约 32 亿人，新增中产阶级的**绝大多数**在亚洲(Kharas, 2017)(p.96)
+- 数据：2016 年底[[Global Middle Class|全球中产阶级]]约 32 亿人，新增中产阶级的**绝大多数**在亚洲(Kharas, 2017)(p.96)
 - 定性分析：数据本身不能充分揭示"在亚洲成为中产阶级意味着什么"——在生活方式、人生机会和人生规划的**渴望**层面。海外教育在亚洲中产阶级中排名极高，被视为"资本积累的预设来源"，不仅被假定能改善人生机会，更被当作"社会地位和声望的标志"(Ong, 2006, p.96)
 - 例证：亚洲各地精英[[International Schools|国际学校]]数量的快速增长——这些学校声称能为学生提供去西方国家读大学的好准备
 - 例证：亚洲各国首都出现了庞大的产业，专门为本地精英学校学生中介到西方大学的流动——这些[[Study Abroad|留学]]中介往往是潜在学生与海外大学之间的"第一接触点"
@@ -296,7 +299,7 @@ WTO 的《[[GATS and Trade in Education Services|服务贸易总协定]]》（GA
 
 Rizvi 引用了 Collins (2007, p.283) 对 GATS 的批判："语言和文本可以创造、转变或维护意识形态。在 GATS 的案例中，这种意识形态反映了一种新帝国主义——更强大的国家将发展中国家保留为市场，并在其中继续在智识上进行统治。"
 
-Rizvi 指出 GATS 的合规机制虽然不强，但其**意识形态效应**不能被忽视——它帮助植入并合法化了高等教育的新自由主义转型。制度和话语的效应不总是通过强制来实现，有时通过**框架设定（framing）** GATS 将教育商品化变成了"[[Doxa|不言自明]]的前提"。
+Rizvi 指出 GATS 的合规机制虽然不强，但其**意识形态效应**不能被忽视——它帮助植入并合法化了高等教育的新自由主义转型。制度和话语的效应不总是通过强制来实现，有时通过**框架设定（framing）** GATS 将教育[[Commodification|商品化]]变成了"[[Doxa|不言自明]]的前提"。
 
 **跨国研究合作：四重理性的融合**
 
@@ -328,7 +331,7 @@ Rizvi 将这四重理性逐一拆解：
 > - "当研究人员跨越国家边界合作时，他们不仅为全球[[Knowledge Production\|知识生产]]做贡献，也在维持一种合作文化，这种文化有助于更和谐的国际关系"(Ang et al., 2015, p.43, p.98)
 >
 > **第四重：跨文化与外交层面**
-> - 跨文化理解
+> - [[Intercultural Understanding|跨文化理解]]
 > - 商业利益
 > - 战略和外交利益的融合
 

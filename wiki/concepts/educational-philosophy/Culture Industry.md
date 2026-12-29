@@ -6,7 +6,7 @@ aliases:
 summary: "阿多诺与霍克海默批判理论的核心概念，指总体社会以工业方式精密算计并生产伪艺术商品、借消遣清除批判思考并引发受众幼童化的文化同化机制。"
 type: concept
 domain: "educational-philosophy"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ related_concepts:
   - "[[Total Society]]"
   - "[[Regression of Listening]]"
   - "[[Aura]]"
+  - "[[Commodification]]"
   - "[[Aesthetic Autonomy]]"
   - "[[The Nonidentical]]"
 related_theories:
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-16"
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -82,7 +83,7 @@ updated: 2026-12-29
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **分心消费与民主侵蚀** | 揭示文化工业借精密算计的娱乐商品引发听觉退化与幼童化，瓦解民主所需的成熟公民心智 | 批判大众娱乐、传媒商品化与受众注意力退化机制 | [[Theodor Adorno\|Adorno, T. W.]]; [[Max Horkheimer\|Horkheimer, M.]] |
+> | **分心消费与民主侵蚀** | 揭示文化工业借精密算计的娱乐商品引发听觉退化与幼童化，瓦解民主所需的成熟公民心智 | 批判大众娱乐、传媒[[Commodification\|商品化]]与受众注意力退化机制 | [[Theodor Adorno\|Adorno, T. W.]]; [[Max Horkheimer\|Horkheimer, M.]] |
 
 ---
 

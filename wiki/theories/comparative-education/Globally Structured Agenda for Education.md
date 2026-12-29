@@ -8,7 +8,7 @@ aliases:
 summary: "罗杰·戴尔提出的批判比较教育学核心理论，主张全球教育趋同并非自愿的普世启蒙文化扩散，而是由全球资本主义体系的内在结构性矛盾（资本积累、国家合法性与社会凝聚力）通过跨国经贸组织自上而下结构化塑造的。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 35
+theory_related_count: 36
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[Research Question]]"
   - "[[Discourse]]"
+  - "[[Commodification]]"
   - "[[Transnational Accreditation]]"
 related_theories:
   - "[[World Society Theory]]"
@@ -63,7 +64,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-29
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
@@ -127,7 +128,7 @@ updated: 2026-12-15
 >
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---------|:---------------|:-----------------|:-----------------|
-> | 命题一：资本积累动力学 (Dale, 1999) | **政策议程的利益取向** 该改革优先服务于经济效率与劳动力商品化，还是公共福利与社会民主？ | 政策文本中对[[Human Capital Theory\|人力资本]]、绩效测验、企业契约与营利性准入的强调频次。 | 若政策指标被劳动力市场竞争率完全主导且伴随财政退缩，支持资本积累结构化解释。 |
+> | 命题一：资本积累动力学 (Dale, 1999) | **政策议程的利益取向** 该改革优先服务于经济效率与劳动力[[Commodification\|商品化]]，还是公共福利与社会民主？ | 政策文本中对[[Human Capital Theory\|人力资本]]、绩效测验、企业契约与营利性准入的强调频次。 | 若政策指标被劳动力市场竞争率完全主导且伴随财政退缩，支持资本积累结构化解释。 |
 > | 命题二：外部传导机制 (Dale, 1999; [[Argument_Arnove_2009_WorldSystems\|Arnove, 2009]]) | **政策输入的机制类型** 外部影响是通过自发借用、同行学习、资格调和还是硬性条件限制输入的？ | 国际金融贷款合同协议、技术援助专家组组成、附带约束条款清单。 | 明确区分自愿性“学习”与惩罚性“附带条件”，避免将外在强加误读为本土主动理性选择。 |
 > | 多标度空间治理 (Robertson, Bonal, & Dale, 2002) | **空间权力的重配程度** 国家教育筹资、提供与规制职能向哪个空间尺度转移？ | 国际私立财团持股比例、[[Transnational Accreditation\|跨国认证]]机构法律效力、中央教育部审批权变动。 | 区分国家主权的实质削弱与策略性主动利用（如大国借助世贸规则开拓国际生源）。 |
 

@@ -11,7 +11,7 @@ aliases:
 summary: "科学学与学术评价批判中的系统性异化概念；指在发表或出局刚性考核、指标量化竞赛与商业巨型期刊扩张驱动下，学术界呈现研究总量爆炸性增长、实质原创性与颠覆性突破却持续走低的繁荣假象；研究普遍呈现微调增量化、香肠式切片分割、AI模板化刷量与低风险同质化等生产特征。"
 type: concept
 domain: "science-policy"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Reproducibility Crisis]]"
   - "[[Paradigm]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Document]]"
   - "[[Scientific Paradigm]]"
   - "[[Alienation]]"
@@ -38,21 +39,21 @@ related_concepts:
   - "[[Emergence]]"
   - "[[New Managerialism]]"
   - "[[Academic Precarity]]"
+  - "[[Commodification]]"
 related_theories:
   - "[[Academic Capitalism]]"
 related_methods:
   - "[[Qualitative Research]]"
   - "[[Journal Impact Factor]]"
 related_instruments: []
-related_persons:
-  - "[[Gary Rhoades]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Haubrock_2026_NHB]]"
 confidence: high
 status: active
 created: 2026-11-03
-updated: 2026-11-28
+updated: 2026-12-30
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-11-28
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | 研究劣质化（Junkification） | 增量常规科学 | 学术造假不端 |
 > |---|---|---|---|
-> | **知识价值** | 极低概念方差，依靠辞藻包装与模板套用制造假象 | 在既定范式内提供可靠参数校准与事实补充 | 虚假数据与捏造结论，直接污染科学[[Document\|文献]]池 |
+> | **知识价值** | 极低概念方差，依靠辞藻包装与模板套用制造[[Aesthetic Semblance\|假象]] | 在既定范式内提供可靠参数校准与事实补充 | 虚假数据与捏造结论，直接污染科学[[Document\|文献]]池 |
 > | **驱动机制** | 唯发文量考核、版面费商业出版与生存性防御 | 科学知识共同体分工协作与精细化积累 | 个体投机钻营或机构合谋以骗取头衔与经费 |
 > | **系统影响** | 制造文献淹没效应，增加同行甄别与审稿负担 | 稳健支撑[[Scientific Paradigm\|科学范式]]的阶段性演进 | 侵蚀学术社会公信力并引发系统性撤稿清查 |
 
@@ -107,7 +108,7 @@ updated: 2026-11-28
 > **评价[[Alienation|异化]]与安全边际生产** 考察考核指标替代实质价值时微观学者的理性行为异化。
 
 > [!claim] Rhodes and Linnenluecke (2025)
-> **学术研究的垃圾化演化机制** 卡尔·[[Gary Rhoades|罗兹]]（Carl Rhodes）与玛蒂娜·林嫩卢克（Martina K. Linnenluecke）指出，大学日益沦为依靠发文计量指标维持[[Competitiveness|竞争力]]的生产公司；这种商业化运作机制刺激了海量低价值成果的机械式制造，导致严肃学术探究退化为追求形式合规的次级快餐。[[Argument_Haubrock_2026_NHB|(Rhodes & Linnenluecke, 2025; Haubrock et al., 2026, p. 2)]]
+> **学术研究的垃圾化演化机制** 卡尔·罗兹（Carl Rhodes）与玛蒂娜·林嫩卢克（Martina K. Linnenluecke）指出，大学日益沦为依靠发文计量指标维持[[Competitiveness|竞争力]]的生产公司；这种商业化运作机制刺激了海量低价值成果的机械式制造，导致严肃学术探究退化为追求形式合规的次级快餐。[[Argument_Haubrock_2026_NHB|(Rhodes & Linnenluecke, 2025; Haubrock et al., 2026, p. 2)]]
 
 > [!claim] [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]]
 > **繁荣幻象掩盖下的[[Creativity|创造力]]萎缩** 菲利普·豪布罗克（Phillip J. Haubrock）等学者强调，全球文献发表数量数十年来呈现井喷式上升，但并未带来同等规模的范式重构；这种产出通胀实质体现了系统对稳妥低风险增量的偏袒，把真正具备创造力的前沿尝试推向边缘。[[Argument_Haubrock_2026_NHB|(Haubrock et al., 2026, p. 2)]]
@@ -161,7 +162,7 @@ updated: 2026-11-28
 > | [[Slow Science]] | 概念 | 慢科学主张长程探索与质性评价，是克服研究劣质化的核心改革方案。 |
 > | [[New Managerialism]] | 概念 | 新管理主义对数字指标的迷恋是驱动研究劣质化的制度管理根源。 |
 > | [[Academic Precarity]] | 概念 | 就业不稳定逼迫青年学者依赖短平快微创新维持学术可见度。 |
-> | [[Academic Capitalism]] | 理论 | 学术资本主义将研究成果异化为商品化指标，构成了劣质化的经济背景。 |
+> | [[Academic Capitalism]] | 理论 | 学术资本主义将研究成果异化为[[Commodification\|商品化]]指标，构成了劣质化的经济背景。 |
 
 ---
 

@@ -7,10 +7,10 @@ aliases:
 summary: "由格特·比斯塔提出的批判性哲学构念，用以诊断教育话语被以效果为中心的“学习”逻辑全面殖民的现象。该构念揭示：当教育被降维为无休止的学习过程、学习结果与效应量排名时，教师被降格为学习促进者，学生被重塑为需持续自我优化的学习客户，从而彻底遮蔽了关涉主体成人、民主公民与全人教化（Bildung）的崇高教育目的。"
 type: concept
 domain: "educational-philosophy"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - concept/educational-philosophy
   - learnification
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Competitiveness]]"
   - "[[Personalized Learning]]"
+  - "[[Commodification]]"
   - "[[Rote Learning]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Employability]]"
@@ -86,7 +87,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -208,7 +209,7 @@ updated: 2026-12-29
 > | **语言转译与目的抽离** | 学习概念的中性化抽空了教育的内容与价值目的，消解了关涉主体成熟的主体化维度 | 批判教育语言的去教育学化，捍卫资格化、社会化与主体化的三重平衡 | [[Argument_Biesta_2010_SPE\|Biesta (2010)]] |
 > | **技术显影与全景监控** | 可见学习将教学还原为追逐高效应量的干预组合，建立思维外化的全景敞视监控 | 批判效应量崇拜与教育治理的数据主义量化暴力 | [[Argument_Larsen_2019_EducSci\|Larsen (2019)]] |
 > | **资本收编与生存命令** | 学习从 1970 年代的解放旗帜异化为[[Cognitive Capitalism\|认知资本主义]]要求个体持续自我优化的生存强制 | 追踪北欧教育史，解构终身学习在新自由主义治理下的自我问责转嫁 | [[Argument_Larsen_2019_EducSci\|Larsen (2019)]] |
-> | **关系商品化与教导消解** | 教师从文化引路人降格为学习促进者，教育关系退化为满足个体学习需求的市场消费 | 捍卫教师作为精神引路人的崇高天职与不可替代的教导维度 | [[Argument_Biesta_2010_SPE\|Biesta (2010)]]; [[Argument_Larsen_2019_EducSci\|Larsen (2019)]] |
+> | **关系[[Commodification\|商品化]]与教导消解** | 教师从文化引路人降格为学习促进者，教育关系退化为满足个体学习需求的市场消费 | 捍卫教师作为精神引路人的崇高天职与不可替代的教导维度 | [[Argument_Biesta_2010_SPE\|Biesta (2010)]]; [[Argument_Larsen_2019_EducSci\|Larsen (2019)]] |
 
 ---
 

@@ -14,7 +14,7 @@ aliases:
 summary: "产生、评估并在政策制定者、教育实践者与公众之间传播研究成果的制度化实体与中介网络，呈现出部委依附、政府资助自治与独立慈善三种治理模式，以及因果实证（RCT）与多元综合两种方法学立场；在两至三年的政治预算周期下面临突出的存续危机与跨机构元中介需求。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 151
+related_count: 152
 related_level: 15
 related_stars: "💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -68,6 +68,7 @@ related_concepts:
   - "[[Cumulative Knowledge Base]]"
   - "[[Network Governance]]"
   - "[[Legislative Policy Brief]]"
+  - "[[Commodification]]"
   - "[[Evidence-Based Medicine]]"
   - "[[Performativity]]"
   - "[[Normal School]]"
@@ -185,7 +186,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-12
-updated: 2026-12-17
+updated: 2026-12-30
 ---
 
 > [!def] Educational Brokerage Agency
@@ -329,7 +330,7 @@ updated: 2026-12-17
 
 ---
 
-> [!concept-proposition] 命题三｜警惕技术化决策导致的证据商品化与实践异化，中介机构必须建立自我循证的评价规程
+> [!concept-proposition] 命题三｜警惕技术化决策导致的证据[[Commodification|商品化]]与实践异化，中介机构必须建立自我循证的评价规程
 > **[[Evidence-Based Medicine|循证医学]]镜鉴、商业操纵批判与中介自我循证** 审视中介规程在推行标准化工具包与商业包装时对教师专业自主性的反噬风险，探讨中介机构如何建立严密透明的自我循证与因果评价体系。
 
 > [!claim] Greenhalgh et al.

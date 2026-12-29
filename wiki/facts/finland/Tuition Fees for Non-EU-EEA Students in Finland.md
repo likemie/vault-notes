@@ -12,9 +12,9 @@ subtype: policy
 region: "finland"
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "Parliament of Finland"
 tags:
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Grandes Ecoles]]"
   - "[[Discourse]]"
+  - "[[Commodification]]"
   - "[[Nordic Model of Education]]"
 related_theories: []
 related_methods: []
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
@@ -104,6 +105,6 @@ updated: 2026-12-15
 
 > [!debates] 核心争议与学术反思
 >
-> > [!axis] 全民受教育权平等 vs 留学生商品化与财政开源
+> > [!axis] 全民受教育权平等 vs 留学生[[Commodification|商品化]]与财政开源
 > > 批判学者（Cai & Kivistö, 2013; Kauko & Medvedeva, 2016; [[Argument_Kuortti_2025_JEdPolicy|Kuortti, 2025]]）指出，学费法令的通过是新自由主义教育改革对[[Nordic Model of Education|北欧模式]]的一次重大侵蚀。政策通过混淆基础教育声誉与高等教育商品化，迫使高校将精力转向生源竞价，不仅直接造成法案生效初期非欧盟申请人数出现腰斩式下滑，更深刻瓦解了大学内部由学术驱动向收益驱动的办学价值取向。
 > >

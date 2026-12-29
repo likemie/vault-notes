@@ -12,7 +12,7 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Study Abroad]]"
   - "[[School Choice]]"
+  - "[[Commodification]]"
   - "[[Competitiveness]]"
   - "[[Critical Pedagogy]]"
   - "[[Neoliberalism]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-11-19
 
 ---
 
-> [!debates] 战术性适应力展现与公共教育商品化风险之争
+> [!debates] 战术性适应力展现与公共教育[[Commodification|商品化]]风险之争
 >
 > > [!axis] [[Competitiveness|国家竞争力]]重塑 vs 教育公共品属性商品化侵蚀
 > > 改革推动者主张，委员会的建言打破了城邦国家的行政僵化，成功促成新加坡向全球高科技与高阶服务业中心转型；[[Critical Pedagogy|批判教育学]]者（[[Argument_Gopinathan_2007_GSE|Gopinathan, 2007, pp. 64–66]]）警示，经济检讨委员会将教育明确定义为可出口的创汇产业，加速了[[Neoliberalism|新自由主义]]市场修辞在教育系统的渗透。学费连年上涨、学生被降格为付费客户、大学盲目追逐产业变现与排行榜公关等[[Alienation|异化]]现象，严重冲击了公立教育作为促进社会流动与公共利益载体的宪章使命。

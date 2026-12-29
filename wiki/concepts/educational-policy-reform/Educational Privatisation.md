@@ -10,9 +10,9 @@ aliases:
 summary: "指将公共教育的供给、资金、管理及政策制定权向私营部门、市场机制或商业逻辑转移的结构性变革过程。在新自由主义全球化下，斯蒂芬·鲍尔与托雷斯等学者将其界定为国家重塑教育权力的阶级策略，通常分化为公立系统内部企业化改组的内生私有化与外部服务及立法议程承包的外生私有化。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 68
-related_level: 6
-related_stars: "💎💎"
+related_count: 73
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - concept/educational-policy
@@ -48,7 +48,9 @@ related_concepts:
   - "[[International Education]]"
   - "[[Data Infrastructure]]"
   - "[[Education Export]]"
+  - "[[Commodification]]"
   - "[[Alienation]]"
+  - "[[Side Effects]]"
   - "[[Policy Entrepreneur]]"
   - "[[Policy Network]]"
   - "[[Critical Pedagogy]]"
@@ -73,12 +75,15 @@ related_persons:
   - "[[Robert Arnove]]"
   - "[[John O'Neill]]"
   - "[[Fazal Rizvi]]"
+  - "[[Milton Friedman]]"
 related_facts:
   - "[[GATS and Trade in Education Services]]"
   - "[[World Bank]]"
   - "[[International Monetary Fund]]"
   - "[[Tomorrow's Schools Reforms]]"
   - "[[Education International]]"
+  - "[[No Child Left Behind Act 2001]]"
+  - "[[Adequate Yearly Progress]]"
   - "[[Partnership Schools Kura Hourua]]"
   - "[[Latin American Debt Crisis of 1982]]"
   - "[[Chilean Educational Reform of 1981]]"
@@ -88,17 +93,17 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
   - "[[Argument_Rizvi_2022_Springer]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
   - "[[Argument_Thrupp_2020_JEAH]]"
   - "[[Argument_Hardy_2023_CE]]"
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Snook_2009_NZJES]]"
-  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
-  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch01]]"
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
+  - "[[Argument_Steiner-Khamsi_2018_JCS]]"
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-23
+updated: 2026-12-30
 ---
 
 ---
@@ -197,18 +202,18 @@ updated: 2026-12-23
 ---
 
 > [!dev-timeline] 教育私有化的概念脉络与历史演进
-> - **1955 年 — 新自由主义[[School Vouchers|教育券]]萌芽** 米尔顿·弗里德曼（Milton Friedman）发表《政府在教育中的作用》，提出以教育券（Vouchers）打破国家公立学校垄断，奠定教育私有化的理论先声。
+> - **1955 年 — 新自由主义[[School Vouchers|教育券]]萌芽** [[Milton Friedman|米尔顿·弗里德曼]]（Milton Friedman）发表《政府在教育中的作用》，提出以教育券（Vouchers）打破国家公立学校垄断，奠定教育私有化的理论先声。
 > - **1981 年 — 智利全国性教育券改革** 智利皮诺切特政权颁布法令推行全国教育券制度与地方分权，成为全球首个全面推行国家级教育私有化与公私双轨分化的历史标本。[[Argument_Olmos_Torres_2009_StateTheories|(Olmos & Torres, 2009, pp. 83–85)]]
 > - **1980–1990 年代 — [[Washington Consensus|华盛顿共识]]与外围国家结构调整** [[World Bank|世界银行]]与 [[International Monetary Fund|IMF]] 在拉美和非洲以[[Policy Conditionalities|贷款附加条件]]推行结构调整，将使用者收费与行政分权制度化，迫使第三世界公立教育陷入严重危机。
 > - **1989 年 — 新西兰《明日之学校》[[Endogenous Privatisation|内生私有化]]模板** 新西兰推出《明日之学校》（[[Tomorrow's Schools Reforms|Tomorrow's Schools]]）改革，废除中央教育署，将公立学校改为校董会自负盈亏法人，开启基于生均经费的准市场竞争时代。
 > - **1993 年 — 市场化作为阶级策略确立** [[Stephen Ball|斯蒂芬·鲍尔]]发表经典论著，确立教育市场化与私有化是主权国家推行阶级再生产策略的政治社会学定性。
 > - **2007–2008 年 — 内生与[[Exogenous Privatisation|外生私有化]]双维框架提出** 鲍尔与尤德尔在为[[International Education|国际教育]]组织（[[Education International]]）撰写的报告中，正式界定“在公立体系内部（in）”与“针对公立体系（of）”的私有化形态分类。
 > - **2016 年 — 政策制定权私有化与双层法人实证深化** [[John O'Neill|约翰·奥尼尔]]等（[[Argument_ONeill_2016_Report|O'Neill et al., 2016]]）以新西兰为个案，揭示[[Charter Schools|特许学校]]推行过程中跨界非正式精英网络如何实现国家教育立法议程的隐性私有化与双层企业避税。
-> - **2018 年 — 美国高利害问责制催化公立学校私有化与特许扩张** [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] 指出，美国[[No Child Left Behind Act 2001|《不让一个孩子掉队法案》（No Child Left Behind Act, NCLB）]]以年度充分进展（Adequate Yearly Progress, AYP）不达标为由强制关闭公立学校并推行择校条款，叠加奥巴马政府与特朗普政府对特许学校及教育券的延续推动，成为美国加速削弱公立学校体系并推进教育私有化的重要机制（pp. 38–39）。
+> - **2018 年 — 美国高利害问责制催化公立学校私有化与特许扩张** [[Argument_Zhao_2018_TeachersCollegePress_Ch01|Zhao (2018, Ch. 1)]] 指出，美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act, NCLB）以年度充分进展（[[Adequate Yearly Progress]], AYP）不达标为由强制关闭公立学校并推行择校条款，叠加奥巴马政府与特朗普政府对特许学校及教育券的延续推动，成为美国加速削弱公立学校体系并推进教育私有化的重要机制（pp. 38–39）。
 > - **2020 年 — 新西兰中小学私营饱和的历史轨迹** [[Argument_Thrupp_2020_JEAH|Thrupp et al. (2020)]] 梳理 1989 年前至 2017 年后四个时期，揭示长期结构因素与地震、金融危机、师资短缺等短期契机如何促成新西兰公立中小学的私营饱和与[[Path Dependence|路径依赖]]。
 > - **2022 年 — 高等教育跨国市场永久企业化理论整合** [[Fazal Rizvi|法扎尔·里兹维]]（[[Argument_Rizvi_2022_Springer|Rizvi, 2022]]）系统阐述留学生学费吸纳与公立大学永久企业化的双向依赖机制。
 > - **2023 年 — 教育[[Data Infrastructure|数据基础设施]]与跨国商业问责嵌合** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 结合塞勒（Sellar, 2019）与霍根、汤普森（Hogan & Thompson, 2021）指出，公立学校数据基础设施正与跨国高教招生代理机构、高校排名商业分析公司、商超应试练习册以及低龄私人补习业深度绑定，使商业营利逻辑经由公私合作机制制度化嵌入公立学校与家庭日常（pp. 2, 6, 12）。
-> - **2025 年 — 北欧高中[[Education Export|教育出口]]与离岸混合私有化** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 揭示芬兰普通高中教育出口如何打破北欧福利国家去商品化传统，通过市政离岸有限责任公司与私营中介推行内生与外生私有化。
+> - **2025 年 — 北欧高中[[Education Export|教育出口]]与离岸混合私有化** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 揭示芬兰普通高中教育出口如何打破北欧福利国家去[[Commodification|商品化]]传统，通过市政离岸有限责任公司与私营中介推行内生与外生私有化。
 
 ---
 
@@ -219,7 +224,7 @@ updated: 2026-12-23
 > >
 > > - **新自由主义与[[Public Choice Theory|公共选择学派]]（Chubb & Moe, 1990; Friedman, 1955）** 主张打破公立科层垄断，赋予家长自由选择权，通过优胜劣汰激励学校提升教学效能，满足多元教育需求。
 > > - **批判社会学与教育政治经济学派（Ball, 1993; [[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009]]; [[Argument_Snook_2009_NZJES|Snook et al., 2009]]）** 指责市场化将弱势家庭和学困生系统性挤压至边缘劣势学校，使教育[[Alienation|异化]]为优势阶层专属的再生产工具，从根本上动摇了社会流动与民主平等的基石。
-> > - **情境化效果与副作用并重视角（[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao, 2018, Ch. 7, p. 159]]）** 指出围绕特许学校、择校与公共教育私有化的实证证据高度混杂，支持有效与无效的证据同样充分；化解争论需放弃将择校与私有化视作适用于所有儿童与情境的万能灵药，同时承认其在特定条件下可能奏效，并依据正向效果与副作用双重证据支持政策与家长决策。
+> > - **情境化效果与[[Side Effects|副作用]]并重视角（[[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao, 2018, Ch. 7, p. 159]]）** 指出围绕特许学校、择校与公共教育私有化的实证证据高度混杂，支持有效与无效的证据同样充分；化解争论需放弃将择校与私有化视作适用于所有儿童与情境的万能灵药，同时承认其在特定条件下可能奏效，并依据正向效果与副作用双重证据支持政策与家长决策。
 >
 > > [!axis] 财政短缺实用纾困 vs 资本掠夺与公共教育主权丧失
 > > 争论在公共预算赤字下引入社会资本是否属于正当的财政自救手段。

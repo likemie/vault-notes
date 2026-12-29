@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 65
+person_related_count: 66
 person_related_level: 6
 person_related_stars: "💎💎"
 person_related_color: "#fef3c7"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Aesthetic Shock]]"
   - "[[Determinism]]"
   - "[[Kunstformen]]"
+  - "[[Commodification]]"
   - "[[Disinterested Pleasure]]"
   - "[[Enigmatic Character]]"
   - "[[Aesthetic Semblance]]"
@@ -99,7 +100,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -146,7 +147,7 @@ updated: 2026-12-29
 > > *It is the noncoercive synthesis of the multifarious that nevertheless retains it as what it is, in its divergence and its contradictions, and is thus truly an unfolding of truth. Posited unity as one that is posited always suspends itself; it is essential for it to interrupt itself through what is other to it; its coherence [Stimmigkeit] is not to cohere.*
 
 > [!person-thesis] 主张二｜艺术借先于概念的依偎顺应式摹仿与自然美铭记苦难，以拒绝交流与反享乐维系幸福的承诺
-> 阿多诺反对把摹仿理解为照搬既有世界的临摹（*Abbild*），将其反转为温柔贴近客体、任其如其所是的“依偎顺应”（*Anschmiegung*），并在黑格尔之后重返[[Immanuel Kant|康德]]的[[Natural Beauty|自然美]]。面对全面商品化的总体社会，艺术以对当下说“不”维系司汤达式的[[Promise of Happiness|幸福的承诺]]，要求在最高程度专注中经历自我消解的[[Aesthetic Shock|震撼]]（*Erschütterung*），并以“在虚假的世界里，一切享乐（*ἡδονή*）皆是虚假的”取代康德式[[Disinterested Pleasure|无利害愉悦]]；与此同时，艺术的客观真理内容须经哲学阐释转译，但其[[Enigmatic Character|谜语特质]]（*Rätselcharakter*）在阐释后依然留存。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 201, 203–209)]]
+> 阿多诺反对把摹仿理解为照搬既有世界的临摹（*Abbild*），将其反转为温柔贴近客体、任其如其所是的“依偎顺应”（*Anschmiegung*），并在黑格尔之后重返[[Immanuel Kant|康德]]的[[Natural Beauty|自然美]]。面对全面[[Commodification|商品化]]的总体社会，艺术以对当下说“不”维系司汤达式的[[Promise of Happiness|幸福的承诺]]，要求在最高程度专注中经历自我消解的[[Aesthetic Shock|震撼]]（*Erschütterung*），并以“在虚假的世界里，一切享乐（*ἡδονή*）皆是虚假的”取代康德式[[Disinterested Pleasure|无利害愉悦]]；与此同时，艺术的客观真理内容须经哲学阐释转译，但其[[Enigmatic Character|谜语特质]]（*Rätselcharakter*）在阐释后依然留存。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 201, 203–209)]]
 >
 > > [!thesis-quote] 《美学理论》（1970）
 > > 摹仿是主体所造之物与异己他者、与未经主体设定之物之间的非概念亲和力……自然美是在普遍同一性魔咒之下，事物内部留存的非同一性痕迹……艺术的表现是摹仿性的，正如一切生灵的表现皆为痛苦……在虚假的世界里，一切享乐（*ἡδονή*）皆是虚假的。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 203, 206, 209)]]

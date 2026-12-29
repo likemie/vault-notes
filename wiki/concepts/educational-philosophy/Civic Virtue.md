@@ -6,31 +6,45 @@ aliases:
 summary: "共同体成员在公共生活尤其是危机时刻互助合作、共担牺牲的品格与倾向；在政治哲学中构成古代德性正义传统与现代中立自由传统之间的核心张力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 14
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/justice
   - theme/ethics
   - theme/political-philosophy
-related_concepts: []
+related_concepts:
+  - "[[Student Attitude]]"
+  - "[[Price Gouging]]"
+  - "[[Buen Vivir]]"
+  - "[[Civic Obligation]]"
+  - "[[Commodification]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Aristotle]]"
+  - "[[Martin Luther]]"
+  - "[[Immanuel Kant]]"
+  - "[[John Rawls]]"
+  - "[[Michael Sandel]]"
+  - "[[Jean-Jacques Rousseau]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: medium
 status: draft
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Civic Virtue
-> 公民德性（Civic Virtue）指公民在公共生活中为了共同利益而展现出的态度、品格与行为倾向，尤其表现为危难时刻彼此照应、共担牺牲、克制趁火打劫的贪婪。围绕公正社会应否借由法律培育公民德性，构成古今政治哲学的重要分歧。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 7–9)]]
+> 公民德性（Civic Virtue）指公民在公共生活中为了共同利益而展现出的[[Student Attitude|态度]]、品格与行为倾向，尤其表现为危难时刻彼此照应、共担牺牲、克制趁火打劫的贪婪。围绕公正社会应否借由法律培育公民德性，构成古今政治哲学的重要分歧。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 7–9)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 超越纯粹自利计算、维系良好社会凝聚力的公共品格标准。
@@ -47,7 +61,7 @@ updated: 2026-12-29
 > [!feature] 核心要素
 > - **个人恶习与公共危害** 过度贪婪使人对他人苦难视而不见；在灾难来临时趁机压榨邻人牟利，不仅属于个人品格缺陷，更破坏良好社会赖以团结互助的公民德性。
 > - **应得与荣誉的联系** [[Aristotle|亚里士多德]]（Aristotle）教导正义在于给予每个人其所应得之物；要判定谁配得荣誉或奖励，必须先行辨明哪些德性值得尊崇。
-> - **跨光谱的政治影响** 德性与美好生活的观念固然常与文化保守派及宗教右翼联系在一起，但废奴运动与马丁·路德·金（Martin Luther King, Jr.）同样从道德与宗教理想中汲取正义愿景。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 7–9, 20)]]
+> - **跨光谱的政治影响** 德性与[[Buen Vivir|美好生活]]的观念固然常与文化保守派及宗教右翼联系在一起，但废奴运动与[[Martin Luther|马丁·路德]]·金（Martin Luther King, Jr.）同样从道德与宗教理想中汲取正义愿景。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 7–9, 20)]]
 
 ---
 
@@ -60,5 +74,29 @@ updated: 2026-12-29
 > [!concept-proposition] 命题一｜推崇繁荣与自由的现代社会在公共争议中仍持续援引公民德性
 > **教科书二分的局限** 将古代归于德性、现代归于自由的教科书划分固然抓住了重要理论差异，但在当代普通公民围绕政策与经济的真实争论中，德性判断依然反复浮现。
 
-> [!claim] Sandel, M. J.
+> [!claim] [[Michael Sandel|Sandel, M. J.]]
 > **自由主义中立与日常义愤的拉锯** 围绕灾后限价、紫心勋章与危机高管奖金的公共争端显示，社会表面上多谈经济增长与个人自由，底层却始终潜伏着关于哪些品格值得嘉奖、哪些恶习应当受到约束的深层信念。思考正义似乎难以完全摆脱对良好生活方式的评判。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 9–10)]]
+
+---
+
+> [!concept-proposition] 命题二｜将兵役与陪审团等公共责任交由市场配置会侵蚀公民德性与政治问责
+> **公共义务的市场化代价** 围绕征兵制与全志愿兵役制的争论表明，即使在市场主导的现代民主社会，公众对雇佣兵与战争外包的不安仍源自对公民德性、爱国精神与共同牺牲的重视。
+
+> [!claim] Sandel, M. J.
+> **陪审团审议、志愿军外包与[[Jean-Jacques Rousseau|卢梭]]的公民警告** 民主社会拒绝用劳动力市场雇佣职业陪审员，正是把法庭审议视为全体公民共享的[[Civic Obligation|公民义务]]与公民教育。同理，将国防完全交由市场招募、外籍兵源或私营军事公司，会像历史学家戴维·肯尼迪（David M. Kennedy）所警示的那样，使绝大多数免于服役风险的公民与前线士兵割裂，削弱发动战争时的政治问责；[[Jean-Jacques Rousseau|让-雅克·卢梭]]（Jean-Jacques Rousseau）在《社会契约论》（Rousseau, 1762）中更指出，公民一旦习惯花钱雇人代劳而不愿亲身承担公共义务，自由与国家便濒临衰败。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 84–90)]]
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Civic Obligation]] | 概念 | 兵役与陪审团等公民义务是将公民德性转化为共同牺牲与民主参与的制度载体。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–88)]] |
+> | [[Commodification]] | 概念 | 将公共责任与社会实践商品化会削弱其背后依托的公民德性与共同善。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, pp. 84–91)]] |
+> | [[Aristotle]] | 人物 | 古代德性正义传统代表，主张在确立公正制度前须先行辨明值得尊崇的德性与美好生活。[[Argument_Sandel_2009_AllenLane_Ch01\|(Sandel, 2009, pp. 8–9)]] |
+> | [[Jean-Jacques Rousseau]] | 人物 | 警示公民以金钱替代亲身履行公共义务会损害自由并加速国家衰落。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, p. 87)]] |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]借灾后涨价与紫心勋章揭示德性正义在现代争议中的回归，并在[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]剖析兵役市场化对公民德性与政治问责的侵蚀（pp. 7–10, 84–90）。

@@ -10,9 +10,9 @@ title: "Argument_Sandel_2009_AllenLane"
 argument_key: "Argument_Sandel_2009_AllenLane"
 argument_display_title: "Justice: What’s the Right Thing to Do?"
 argument_kind: "book"
-argument_related_count: 7
-argument_related_level: 0
-argument_related_stars: "☆"
+argument_related_count: 23
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
 book_title: "Justice: What’s the Right Thing to Do?"
 publication_place: "London"
@@ -31,16 +31,35 @@ sources:
 related_concepts:
   - "[[Trolley Problem]]"
   - "[[Moral Reasoning]]"
+  - "[[Harm Principle]]"
+  - "[[Minimal State]]"
+  - "[[Self-Ownership]]"
+  - "[[Commercial Surrogacy]]"
+  - "[[Civic Obligation]]"
 related_persons:
   - "[[Michael Sandel]]"
+  - "[[Jeremy Bentham]]"
+  - "[[John Stuart Mill]]"
+  - "[[Robert Nozick]]"
+  - "[[Elizabeth Anderson]]"
   - "[[Immanuel Kant]]"
   - "[[John Rawls]]"
   - "[[Aristotle]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
+related_theories:
+  - "[[Utilitarianism]]"
+  - "[[Libertarianism]]"
+related_methods:
+  - "[[Cost-Benefit Analysis]]"
+related_facts:
+  - "[[In re Baby M]]"
 status: draft
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ## 全书定位
@@ -67,7 +86,7 @@ updated: 2026-12-29
 > | [[Argument_Sandel_2009_AllenLane_Ch01\|第 1 章 · DOING THE RIGHT THING]]（pp.3–30，含卷首著作清单） | 从灾后涨价、紫心勋章与金融纾困奖金等争议引出福利、自由与德性三种正义进路，并通过[[Trolley Problem\|电车难题]]与牧羊人困境阐明[[Moral Reasoning\|道德推理]]的辩证方法。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch01_DoingTheRightThing.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch01_DoingTheRightThing.txt) |
 > | [[Argument_Sandel_2009_AllenLane_Ch02\|第 2 章 · THE GREATEST HAPPINESS PRINCIPLE / UTILITARIANISM]]（pp.31–57） | 借救生艇食人案、反恐刑讯与[[Cost-Benefit Analysis\|成本效益分析]]检视[[Jeremy Bentham\|边沁]]古典[[Utilitarianism\|功利主义]]在个体权利与单一价值尺度上的困境，并剖析[[John Stuart Mill\|密尔]]通过[[Harm Principle\|伤害原则]]与高级快乐所作修订对品格与尊严理想的依赖。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch02_Utilitarianism.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch02_Utilitarianism.txt) |
 > | [[Argument_Sandel_2009_AllenLane_Ch03\|第 3 章 · DO WE OWN OURSELVES? / LIBERTARIANISM]]（pp.58–74） | 从美国财富集中与罗宾汉征税切入，剖析[[Libertarianism\|自由至上主义]]的[[Minimal State\|最小国家]]与[[Robert Nozick\|诺齐克]]持有正义及[[Self-Ownership\|自我所有权]]逻辑，并借乔丹征税五项反驳、肾脏买卖、协助自杀与罗滕堡自愿食人案检验其道德代价。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch03_Libertarianism.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch03_Libertarianism.txt) |
-> | 第 4 章 · HIRED HELP / MARKETS AND MORALS（pp.75–102） | 用征兵和代孕案例讨论自愿交易及市场的道德边界。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch04_MarketsAndMorals.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch04_MarketsAndMorals.txt) |
+> | [[Argument_Sandel_2009_AllenLane_Ch04\|第 4 章 · HIRED HELP / MARKETS AND MORALS]]（pp.75–102） | 以南北战争代役制、全志愿军与私营军事外包，及[[In re Baby M\|M 婴儿案]]与印度跨国[[Commercial Surrogacy\|商业代孕]]检验自由市场的道德边界，剖析不平等经济胁迫、受损知情同意与[[Civic Obligation\|公民义务]]侵蚀及[[Elizabeth Anderson\|安德森]]所论高阶价值贬损。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch04_MarketsAndMorals.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch04_MarketsAndMorals.txt) |
 > | 第 5 章 · WHAT MATTERS IS THE MOTIVE / [[Immanuel Kant\|IMMANUEL KANT]]（pp.103–139） | 讨论康德如何区分出于义务的行动与仅仅合乎义务的行动。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch05_Kant.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch05_Kant.txt) |
 > | 第 6 章 · THE CASE FOR EQUALITY / [[John Rawls\|JOHN RAWLS]]（pp.140–166） | 通过无知之幕讨论选择正义原则的条件及分配问题。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch06_Rawls.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch06_Rawls.txt) |
 > | 第 7 章 · ARGUING AFFIRMATIVE ACTION（pp.167–183） | 比较大学录取中纠正不公、促进多样性和个人应得等理由。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch07_AffirmativeAction.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch07_AffirmativeAction.txt) |

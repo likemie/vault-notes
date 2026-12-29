@@ -8,7 +8,7 @@ summary: "一种不解释干预如何、为何以及在何种条件下有效的 
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 21
+method_related_count: 22
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -22,6 +22,7 @@ tags:
 - methodology
 - paradigm/positivist
 related_concepts:
+  - "[[Commodification]]"
   - "[[Teacher Support for Students]]"
   - "[[Clinical Trial]]"
   - "[[Necessary and Sufficient Conditions]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-02'
-updated: 2026-10-30
+updated: 2026-12-30
 ---
 
 > [!info] 定义
@@ -64,7 +65,7 @@ updated: 2026-10-30
 > [!note-] 历史沿革
 > - **1994** — Scriven 提出"黑箱 [[Randomised Controlled Trials\|RCT]]"的概念，区分评估（evaluation）和解释（explanation）
 > - **医学起源** "什么有效"策略源自医学领域（Haynes et al., 2012; C4E, 2003），随机实验在医学中的特定功能是**测试和认证特定药物或（字面意义上的）治疗**为有效或无效。[[What Works Clearinghouse\|WWC]] 和 [[Education Endowment Foundation\|EEF]] Toolkit 明确采用了相同的认证取向——假设教育变革的模式是"经过验证的教育方法可以像产品一样被选择并提供给学生"([[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 301]])
-> - **Cook (2002)** 的分析：考虑到 RCT 在教育中的可行性限制，Cook 建议聚焦于"治疗更短、需要很少或不需要教师培训……且学生是分配单位而非整个班级或学校"的干预——实际上将 RCT 限制于可直接交付给学生的商品化干预
+> - **Cook (2002)** 的分析：考虑到 RCT 在教育中的可行性限制，Cook 建议聚焦于"治疗更短、需要很少或不需要教师培训……且学生是分配单位而非整个班级或学校"的干预——实际上将 RCT 限制于可直接交付给学生的[[Commodification|商品化]]干预
 > - **2016** — Peterson 正式提出[[Mechanism Experiments\|机制实验]]作为黑箱 RCT 的替代，主张"什么有效 2.0"
 
 > [!abstract] 黑箱 [[Randomised Controlled Trials\|RCT]] 在教育中的四个特定限制

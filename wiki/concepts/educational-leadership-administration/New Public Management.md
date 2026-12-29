@@ -7,7 +7,7 @@ aliases:
 summary: "以企业管理与市场竞争逻辑重塑公共部门的治理范式，强调绩效指标、产出控制、性价比核算、供给竞争与服务外包；经合组织等借“良治”话语将教育治理从目的辩论置换为投入产出效率与比较绩效远处掌舵，在带来微观成本控制的同时导致公共部门去技能化与创新治理的青蛙视角。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 111
+related_count: 112
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Polymath]]"
   - "[[Standardized Tests]]"
   - "[[Neoliberalism]]"
+  - "[[Commodification]]"
   - "[[Externalization]]"
   - "[[Study Abroad]]"
   - "[[Knowledge-Based Economization]]"
@@ -138,7 +139,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -197,7 +198,7 @@ updated: 2026-12-21
 > - **准市场竞争与供给多元化** 推动学校、大学与研究机构为生源与科研经费展开竞争，引入多元民营与社会供给主体。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 96–97)]]
 > - **管理主义问责替代专业自主** 要求机构领导者对运行效率承担直接责任，使专业人员身份演变为国家改革政令的执行交付者。[[Argument_Eacott_2011_JEAH|(Eacott, 2011, p. 52)]]
 > - **[[Public-Private Partnership|公私合作伙伴关系]]与广泛外包** 促进公共机构与私营资本、商业中介及外部咨询公司的深度整合，形成庞大的服务外包生态。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 56)]]
-> - **跨国管理咨询巨头的知识商品化与全球扩散中介** 以[[McKinsey & Company|麦肯锡]]（McKinsey）、普华永道（PwC）与埃森哲（Accenture）为代表的英美跨国管理咨询公司，通过全球分支网络将新公共管理的绩效审计、外包评估与私有化重构打包为标准化国际商品，在跨国治理、教育改革与公共部门中广泛推销，充当了新公共管理理念向全球渗透的关键商业推动者。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 8; citing Morgan et al., 2019)]]
+> - **跨国管理咨询巨头的知识[[Commodification|商品化]]与全球扩散中介** 以[[McKinsey & Company|麦肯锡]]（McKinsey）、普华永道（PwC）与埃森哲（Accenture）为代表的英美跨国管理咨询公司，通过全球分支网络将新公共管理的绩效审计、外包评估与私有化重构打包为标准化国际商品，在跨国治理、教育改革与公共部门中广泛推销，充当了新公共管理理念向全球渗透的关键商业推动者。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 8; citing Morgan et al., 2019)]]
 > - **组织[[Cognitive Deskilling|去技能化]]与“青蛙视角”** 长期将核心战略与评估职能[[Externalization|外部化]]，剥离了公共部门内生解决问题的实践机会，导致公共管理者陷入只看眼前微观指标的认知局限。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 791–792)]]
 
 > [!logic-map]- 要素关系

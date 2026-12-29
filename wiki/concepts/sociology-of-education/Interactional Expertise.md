@@ -8,7 +8,7 @@ aliases:
 summary: "行动者能够熟练掌握并运用特定领域的专门语言与概念体系进行有效沟通、知识转译与理性论辩，但缺乏在实践现场直接开展实际操作的具身经验与默会手艺的专门知识类型。"
 type: concept
 domain: "sociology-of-education"
-related_count: 16
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -27,6 +27,8 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Variable]]"
   - "[[Knowledge Production]]"
+  - "[[Commodification]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[School Leadership]]"
   - "[[Reflexivity]]"
   - "[[Alienation]]"
@@ -36,20 +38,21 @@ related_concepts:
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Randall Collins]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Kelly_2025_ROE]]"
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Interactional Expertise
-> 交互型专长（Interactional Expertise）是科学知识社会学与专长社会学中的核心概念，最初由柯林斯（Harry Collins）与埃文斯（Robert Evans）在专长周期表理论中提出，后经埃亚尔（Gil Eyal）拓展至公共领域专长研究。该概念指行动者虽不具备在实践现场直接操作、解决偶发性情境问题的默会[[Contributory Expertise\|贡献型专长]]，但能够精通该专业领域的语言、概念工具与论辩规则，从而足以与专业人员进行深入交流、转译研究发现、评估证据[[Reliability\|可靠性]]并向外部公众和政策制定者推广通用行动原则。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, pp. 7–8)]]
+> 交互型专长（Interactional Expertise）是科学知识社会学与专长社会学中的核心概念，最初由[[Randall Collins|柯林斯]]（Harry Collins）与埃文斯（Robert Evans）在专长周期表理论中提出，后经埃亚尔（Gil Eyal）拓展至公共领域专长研究。该概念指行动者虽不具备在实践现场直接操作、解决偶发性情境问题的默会[[Contributory Expertise\|贡献型专长]]，但能够精通该专业领域的语言、概念工具与论辩规则，从而足以与专业人员进行深入交流、转译研究发现、评估证据[[Reliability\|可靠性]]并向外部公众和政策制定者推广通用行动原则。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, pp. 7–8)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向脱离现场具体物理操作与具身手艺、以语言和符号体系为媒介的专门知识与转译说服能力。
@@ -105,11 +108,11 @@ updated: 2026-11-15
 
 ---
 
-> [!concept-proposition] 命题二｜教育治理市场化加剧了交互型专长的商品化与中介泛滥
+> [!concept-proposition] 命题二｜教育治理市场化加剧了交互型专长的[[Commodification|商品化]]与中介泛滥
 > **治理体制与专长生态** 考察宏观教育管理结构如何重塑交互型专长的生产与流通形态。
 
 > [!claim] Kelly, P.
-> **知识企业家的市场竞逐与实践者过载** 在高度分化与市场化的教育体系中（如英格兰），学校面临高利害问责与改善生源绩效的急迫焦虑，为交互型专家创造了广阔的寻租空间。研究者、商业顾问、慈善智库与中介机构组成知识精英群体，将循证医学模式包装为“有效做法”（what works）的通用清单、评估工具包与收费培训方案。然而，过多的交互专长推销使得一线[[School Leadership\|学校领导]]者陷入认知过载与信任疲劳，反而阻碍了深度的[[Reflexivity\|反思性]]实践。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, pp. 11–12, 21–22)]]
+> **知识企业家的市场竞逐与实践者过载** 在高度分化与市场化的教育体系中（如英格兰），学校面临高利害问责与改善生源绩效的急迫焦虑，为交互型专家创造了广阔的寻租空间。研究者、商业顾问、慈善智库与中介机构组成知识精英群体，将[[Evidence-Based Medicine|循证医学]]模式包装为“有效做法”（what works）的通用清单、评估工具包与收费培训方案。然而，过多的交互专长推销使得一线[[School Leadership\|学校领导]]者陷入认知过载与信任疲劳，反而阻碍了深度的[[Reflexivity\|反思性]]实践。[[Argument_Kelly_2025_ROE\|Kelly et al. (2025, pp. 11–12, 21–22)]]
 
 ---
 

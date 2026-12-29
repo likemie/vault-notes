@@ -7,7 +7,7 @@ aliases:
 summary: "教师在课程制定、教学法选择与专业发展上的自主判断空间被自上而下的标准化清单、绩效问责与管理主义话语系统压缩，从而从具有自主裁量权的专业主体退化为机械执行指令的技术操作员的过程。"
 type: concept
 domain: "teacher-education"
-related_count: 27
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -19,6 +19,7 @@ tags:
 related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Professional Judgment]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[Standardized Tests]]"
   - "[[Visible Learning]]"
   - "[[Teacher Professional Agency]]"
@@ -28,6 +29,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[School Leadership]]"
   - "[[Teacher Effects]]"
+  - "[[Commodification]]"
   - "[[Phronesis]]"
   - "[[Knowledge Production]]"
   - "[[Learning Intentions]]"
@@ -53,7 +55,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -62,7 +64,7 @@ updated: 2026-12-18
 > 教师去专业化（Deprofessionalisation）指在教育管理主义与狭义[[Evidence-Based Education|循证教育]]（Evidence-Based Education, EBE）改革推进过程中，教育行政部门与学校管理层通过课程权上收、单一教学模型标准化、清单打卡式督导以及去民主化的专业发展议程，系统削弱教师在课堂中的[[Professional Judgment|专业判断]]与专业能动性，使教师从课程与教学法的创造主体退化为只负责按指令执行的技术执行人员（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 43, 48–50, 54–55]]）。
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 指向专业群体自主裁量权、知识合法性与工作控制权被官僚规程或外部“权威证据”持续剥夺的结构性过程（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 47–50]]）。
+> - **含义** 指向专业群体自主裁量权、[[Knowledge Legitimacy|知识合法性]]与工作控制权被官僚规程或外部“权威证据”持续剥夺的结构性过程（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 47–50]]）。
 > - **用途** 帮助研究者识别高利害[[Standardized Tests|标准化测验]]、强制性教学模板与绩效问责如何在表面提升“科学性”的同时，实质瓦解教师的专业地位与职业认同（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46–49, 54–55]]）。
 > - **边界** 不等同于对教师实施正常的在职培训或同行专业支持；只有当外部规范取代而非服务于教师的情境判断、并伴随批评压制与顺从惩罚时，才构成去专业化（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45, 48, 54]]）。
 
@@ -108,7 +110,7 @@ updated: 2026-12-18
 
 ---
 
-> [!concept-proposition] 命题二｜女性化教学职业中的知识商品化与多平台资本主义将教师重塑为顺从消费者
+> [!concept-proposition] 命题二｜女性化教学职业中的知识[[Commodification|商品化]]与多平台资本主义将教师重塑为顺从消费者
 > > **性别化劳动贬值与知识回售机制** 从文化政治与女性主义视角看，去专业化不仅表现为行政规训，更通过将教师[[Phronesis|实践智慧]]抽离、品牌化并高价回售给教师，使女性化职业中的从业者丧失[[Knowledge Production|知识生产]]主体地位。
 >
 > > [!claim] [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]]

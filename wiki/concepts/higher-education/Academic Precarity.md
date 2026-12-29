@@ -10,7 +10,7 @@ aliases:
 summary: "刻画当代高等教育与科研体系中普遍存在的结构性劳动力脆弱性状态。由于博士与博士后规模急剧扩张而终身教职增长停滞，青年学者长期受困于短期流动合同、软钱资助周期与层级依附，正职初聘年龄推迟，且微小外部评价挫折即可触发高概率离职流失。"
 type: concept
 domain: "higher-education"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Document]]"
   - "[[Strategic Conformity in Academia]]"
+  - "[[Commodification]]"
   - "[[Research Administrator]]"
 related_theories:
   - "[[Academic Capitalism]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-03
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -173,7 +174,7 @@ updated: 2026-12-20
 > | [[Postdoctoral Pileup]] | 概念 | 学术劳动力在过渡性长聘前阶段发生滞留蓄积的具体形态。 |
 > | [[Academic Risk Aversion]] | 概念 | 职业生涯脆弱性诱发个体与机构回避高不确[[Qualitative Research\|定性研究]]的心理机制。 |
 > | [[New Managerialism]] | 概念 | 推动高校人事合同短周期化与绩效量化监控的管理主义体制基础。 |
-> | [[Academic Capitalism]] | 理论 | 将科研劳动力市场商品化并推行软钱雇佣模式的宏观政治经济学理论。 |
+> | [[Academic Capitalism]] | 理论 | 将科研劳动力市场[[Commodification\|商品化]]并推行软钱雇佣模式的宏观政治经济学理论。 |
 
 ---
 

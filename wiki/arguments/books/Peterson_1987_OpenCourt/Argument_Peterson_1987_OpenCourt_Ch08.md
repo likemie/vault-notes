@@ -10,7 +10,7 @@ title: "Argument_Peterson_1987_OpenCourt_Ch08"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch08"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch08"
 argument_kind: "book-chapter"
-argument_related_count: 35
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -33,7 +33,10 @@ related_concepts:
   - "[[General Education]]"
   - "[[Terminal Courses]]"
   - "[[Typicality]]"
+  - "[[Internationalism]]"
   - "[[Student Attitude]]"
+  - "[[Aesthetic Experience]]"
+  - "[[Civic Obligation]]"
   - "[[Academicity]]"
   - "[[Fine Art]]"
   - "[[Area Studies]]"
@@ -43,6 +46,7 @@ related_concepts:
   - "[[Student Motivation]]"
   - "[[Experiential Learning]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Intercultural Understanding]]"
 related_persons:
   - "[[Michael S. Brown]]"
   - "[[Desmond Hoare]]"
@@ -66,7 +70,7 @@ sources:
   - "[[books/Peterson_1987_OpenCourt/Peterson_1987_OpenCourt|Peterson_1987_OpenCourt]]"
 status: draft
 created: 2026-10-07
-updated: 2026-12-13
+updated: 2026-12-30
 ---
 > [!question] [[International Education|国际教育]]的价值、教学与供给责任如何共同成立
 > 国际教育指什么，为什么值得追求？应怎样教、向谁提供？应由私人、国家政府还是国际机构承担？三个问题分别涉及价值分析、教育设计与政治供给，只有相互连接才能确定[[International Baccalaureate|国际文凭]]和[[United World Colleges|联合世界书院]]的未来方向。（p. 193）
@@ -132,14 +136,14 @@ updated: 2026-12-13
 > [!row-contrast] 相似的国际课程可能服务不同目的
 > | 取向 | 课程或知识的用途 | 教育价值的边界 |
 > |---|---|---|
-> | 消极与综合取向 | 避免国家[[Typicality\|特殊性]]，综合各国技能与程序，让不同国籍学生同班 | 具有行政国际性，不必具有主动国际主义意图 |
+> | 消极与综合取向 | 避免国家[[Typicality\|特殊性]]，综合各国技能与程序，让不同国籍学生同班 | 具有行政国际性，不必具有主动[[Internationalism\|国际主义]]意图 |
 > | 信息取向 | 熟悉他国语言、社会习俗和市场 | 可以服务商业竞争甚至敌我对抗，知识不自动导向合作 |
 > | 积极教育取向 | 理解他国人的经验、艺术和道德判断，形成跨境合作[[Student Attitude\|态度]] | 同时进入认知与情感领域，必须说明价值培养的正当性 |
 
 课程内容具有国际性之后，还需要检验它服务于何种人际关系。
 
 > [!warrant]- 反例否定知识充分性，完整教育提供更强前提
-> 跨文化信息可被用于战争中的敌情学习，甚至用于奴隶贸易的社会操纵，这些例子反驳了解他国自然等于和平教育的判断。[[General Education|通识教育]]的正面辩护则依赖更强前提：完整的人格发展需要理解他人的生活，而理解包含一定程度的同情与审美经验。（pp. 193–195）
+> 跨文化信息可被用于战争中的敌情学习，甚至用于奴隶贸易的社会操纵，这些例子反驳了解他国自然等于和平教育的判断。[[General Education|通识教育]]的正面辩护则依赖更强前提：完整的人格发展需要理解他人的生活，而理解包含一定程度的同情与[[Aesthetic Experience|审美经验]]。（pp. 193–195）
 
 > [!sub-claim] 完整教育的规范前提把知识用途转为人格发展的要求
 
@@ -173,7 +177,7 @@ updated: 2026-12-13
 > [!contrast-table] 整理表：两种[[Patriotic Education|爱国教育]]需要不同的任务与制衡
 > | 维度 | 地方文化归属 | 国家公民忠诚 |
 > |---|---|---|
-> | 忠诚基础 | 对自身群体、故乡和根源的理解、同情与承诺 | 对政治国家承担道德与法律上的公民义务 |
+> | 忠诚基础 | 对自身群体、故乡和根源的理解、同情与承诺 | 对政治国家承担道德与法律上的[[Civic Obligation\|公民义务]] |
 > | 教育作用 | 抵抗现代生活的孤立，维系具体共同体责任 | 使学生理解国家制度和公民责任 |
 > | 历史条件 | 可在政治边界变化中延续 | 可因战争、帝国终结或国界变化而改变 |
 > | 失衡风险 | 浪漫化地方忠诚转向恐怖主义与极端排他 | 多次变更效忠对象后产生犬儒主义和道德空虚 |
@@ -528,7 +532,7 @@ UWC 的突出缺口是东欧社会主义国家青年难以与西方同龄人见�
 > |---|---|---|
 > | 现实问题 | 农村贫困及贫困人口涌向大都市 | 农业发展与新农民训练 |
 > | 学习安排 | 学术课程可能包括科学技术与社会变迁，并直接参与适用技术及经济发展支持的农村复兴 | 多国青年共同学习农业训练，同时增进对其他民族和国际合作的理解 |
-> | 整合难点 | 学术教育怎样连接农村问题的理解与实践 | 职业训练怎样连接跨文化理解与国际合作 |
+> | 整合难点 | 学术教育怎样连接农村问题的理解与实践 | 职业训练怎样连接[[Intercultural Understanding\|跨文化理解]]与国际合作 |
 > | 实施状态 | 1985年底提出可行性研究，实际教育方案仍需探索 | 该段明确说明尚未实际成立运行 |
 >
 > 农村外流被视为印度、非洲与拉丁美洲共同面临的问题。查尔斯·狄更斯（Charles Dickens）关于人群被城市吞没的描写，用来提示其历史持续性，不是人口流动数据。（pp. 207, 214–215；Dickens, 1848）

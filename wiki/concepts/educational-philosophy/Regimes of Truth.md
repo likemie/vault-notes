@@ -7,7 +7,7 @@ aliases:
 summary: "米歇尔·福柯提出的权力-知识概念，指特定社会或治理体制中被认可为‘客观真理’的规范知识系统、真假区分技术与话语实践机制；在教育治理中，表现为将质量、竞争力与市场理性包装为不容置疑的客观准则，从而规训并合法化国家教育改革与商业化重塑。"
 type: concept
 domain: "educational-philosophy"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Problematisation]]"
   - "[[Education Export]]"
   - "[[Transnational Education]]"
+  - "[[Commodification]]"
   - "[[Performance Indicators]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Neoliberalism]]"
@@ -61,7 +62,7 @@ related_arguments:
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
 status: completed
 created: 2026-10-28
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -141,7 +142,7 @@ updated: 2026-12-29
 > [!dev-timeline] 概念演变
 > - **1976–1980 年 — 权力-知识与真理体制理论奠基** 米歇尔·福柯（Michel Foucault）在《必须保卫社会》与《权力的眼睛》等演讲和访谈中提出真理体制概念，强调真理是植根于特定历史性权力关系并由制度化规程生产、分配与维系的系统性效应。
 > - **2009 年 — 超国家软法治理与全景敞视应用** 帕西亚斯与鲁萨基斯将真理体制引入比较教育与欧洲一体化研究，阐明欧盟如何依托指标化 OMC 与终身学习修辞，在无硬法约束下建立跨国教育真理体制。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480–481)]]
-> - **2025 年 — 北欧高中教育出口与市场理性规训深化** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 结合[[Post-structural Policy Analysis|后结构主义政策分析]]，揭示芬兰普通高中教育出口中真理体制如何借由危机表征瓦解福利国家普惠去商品化共识，将商业化与私营中介合作塑造为不可抗拒的治理真理。
+> - **2025 年 — 北欧高中教育出口与市场理性规训深化** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 结合[[Post-structural Policy Analysis|后结构主义政策分析]]，揭示芬兰普通高中教育出口中真理体制如何借由危机表征瓦解福利国家普惠去[[Commodification|商品化]]共识，将商业化与私营中介合作塑造为不可抗拒的治理真理。
 
 ---
 

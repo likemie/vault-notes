@@ -9,9 +9,9 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 8
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "2019–至今"
 initiator_organization: "The New York Times Magazine"
@@ -22,8 +22,10 @@ tags:
   - theme/multiculturalism
 related_concepts:
   - "[[International Baccalaureate]]"
+  - "[[Culture War]]"
   - "[[Patriotic Education]]"
   - "[[Multiculturalism]]"
+  - "[[Civic Obligation]]"
   - "[[Discourse]]"
 related_theories:
   - "[[Critical Race Theory]]"
@@ -38,7 +40,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
@@ -58,7 +60,7 @@ updated: 2026-12-15
 > - **2019-08 — 专题发布与课程配套启动** 《纽约时报杂志》刊发 1619 项目特刊，普利策中心同步推出 K–12 课堂教学指南，引发美国教育界与媒体广泛关注。
 > - **2019 年底 — 历史学家联名公开信** 戈登·伍德（Gordon S. Wood）、詹姆斯·麦克弗森（James M. McPherson）、肖恩·威伦茨（Sean Wilentz）与詹姆斯·奥克斯（James Oakes）等知名历史学者致信《纽约时报》，在肯定项目凸显奴隶制核心地位的同时，对部分史实表述（尤其是关于美国独立战争保卫奴隶制动机的论断）提出严肃保留；《纽约时报》随后对相关措辞作出澄清微调。
 > - **2020-05 — 获颁普利策评论奖** 尼科尔·汉娜-琼斯凭借项目开篇专文获得 2020 年普利策评论奖。
-> - **2020–2021 — 演变为美国文化战争与州级立法靶标** 2020 年弗洛伊德事件后，特朗普政府成立[[1776 Commission|1776 委员会]]以对抗 1619 项目；多地保守派指责采用 1619 项目材料的公立与 IB 学校夸大奴隶制悲剧后果并改写以白人为主体的历史叙事，推动截至 2021 年 7 月全美 26 个州出台措施限制[[Critical Race Theory|批判种族理论]]（Critical Race Theory，CRT）及相关课程教学（Schwartz, 2021）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 103–104)]]
+> - **2020–2021 — 演变为[[Culture War|美国文化战争]]与州级立法靶标** 2020 年弗洛伊德事件后，特朗普政府成立[[1776 Commission|1776 委员会]]以对抗 1619 项目；多地保守派指责采用 1619 项目材料的公立与 IB 学校夸大奴隶制悲剧后果并改写以白人为主体的历史叙事，推动截至 2021 年 7 月全美 26 个州出台措施限制[[Critical Race Theory|批判种族理论]]（Critical Race Theory，CRT）及相关课程教学（Schwartz, 2021）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 103–104)]]
 
 ---
 
@@ -74,7 +76,7 @@ updated: 2026-12-15
 > > 围绕 K–12 公立学校能否将 1619 项目纳入历史课程，美国政治与教育阵营严重撕裂。
 > >
 > > - **保守派抵制立场** 指责 1619 项目与 CRT 将美国历史矮化为种族压迫史、动摇开国元勋形象并制造国家分裂，通过州议会立法与学区董事会施压禁止校园采用其材料（包括对采用该材料的 IB 学校发起攻击）。[[Argument_Peng_2023_TJE|(彭正梅等, 2023, pp. 103–104)]]
-> > - **[[Multiculturalism|多元文化]]与批判教育立场** 认为学生需要接触包含种族压迫与抗争在内的完整复杂历史，才能培养独立历史反思与公民责任意识。
+> > - **[[Multiculturalism|多元文化]]与批判教育立场** 认为学生需要接触包含种族压迫与抗争在内的完整复杂历史，才能培养独立历史反思与[[Civic Obligation|公民责任]]意识。
 
 ---
 

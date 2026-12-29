@@ -9,7 +9,7 @@ aliases:
 summary: "国家或学区向公立学校适龄儿童免费提供日常营养餐食的公共福利制度与教育补偿干预。既作为保障学生营养摄入、出勤与平等的社会安全网底色，又在英美等国政策研究中作为识别处境不利家庭社会经济地位（SES）的核心代理指标；在国家形象建构中被作为展现人本温度与平等制度的微观叙事载体。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 20
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -19,6 +19,8 @@ tags:
   - welfare-state
   - educational-equity
 related_concepts:
+  - "[[Proxy Indicator]]"
+  - "[[Commodification]]"
   - "[[Variable]]"
   - "[[Nation Branding]]"
   - "[[Standardized Tests]]"
@@ -32,6 +34,7 @@ related_concepts:
   - "[[Socioeconomic Status]]"
   - "[[Social Support]]"
   - "[[Dependent Variable]]"
+  - "[[Achievement Gap]]"
 related_theories:
   - "[[Institutional Logics]]"
   - "[[Integrated Marketing Communications Theory]]"
@@ -48,17 +51,17 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-22
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Free School Meals
-> 免费校餐（Free School Meals, FSM，亦称免费学校供餐）指主权国家、地方政府或学区通过公共财政立法资助，向公立学校就读学生无偿提供符合营养均衡标准的日常午餐或早餐的教育福利与社会补偿制度。该制度兼具多重政策功能：在社会福利层面，充当保障儿童基本生存营养、促进身心发育与消除阶层饥饿的底线安全网；在教育测量与政策评估层面（如英国与美国），作为判定学生家庭处于经济不利地位的核心代理指标与教育补偿拨款分配依据；在国家形象建构层面，作为具象化福利国家平等承诺与人本关怀的微观叙事资产。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
+> 免费校餐（Free School Meals, FSM，亦称免费学校供餐）指主权国家、地方政府或学区通过公共财政立法资助，向公立学校就读学生无偿提供符合营养均衡标准的日常午餐或早餐的教育福利与社会补偿制度。该制度兼具多重政策功能：在社会福利层面，充当保障儿童基本生存营养、促进身心发育与消除阶层饥饿的底线安全网；在教育测量与政策评估层面（如英国与美国），作为判定学生家庭处于经济不利地位的核心[[Proxy Indicator|代理指标]]与教育补偿拨款分配依据；在国家形象建构层面，作为具象化福利国家平等承诺与人本关怀的微观叙事资产。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向以公共财政将基本营养摄入从家庭私人购买范畴转变为公民普遍享有的公共服务权利的制度性干预。
-> - **用途** 帮助研究者透视福利国家如何通过去商品化的微观日常生活安排托底教育公平；在[[Quantitative Research|量化研究]]中充当测度弱势背景的代理[[Variable|变量]]；在[[Nation Branding|国家品牌]]研究中透视微观制度故事如何赋能国家形象。
+> - **用途** 帮助研究者透视福利国家如何通过去[[Commodification|商品化]]的微观日常生活安排托底教育公平；在[[Quantitative Research|量化研究]]中充当测度弱势背景的代理[[Variable|变量]]；在[[Nation Branding|国家品牌]]研究中透视微观制度故事如何赋能国家形象。
 > - **边界** 普惠型全员免费校餐（Universal FSM）与基于家庭收入资格审查的补偿型定向免费校餐（Means-Tested FSM）在[[Institutional Logics|制度逻辑]]与排斥污名效应上存在根本分界。
 
 > [!citation-card|notitle] 关键表述：免费校餐作为福利平等与人本形象的微观叙事
@@ -172,4 +175,4 @@ updated: 2026-12-18
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Yang_2023_ICE|杨明全和邓丽 (2023)]] — 结合芬兰 1948 年以来的普遍主义供餐立法，解构《学校供餐——芬兰的成功故事》如何充当国家教育品牌的微观人本个性叙事（pp. 7–8）。
-> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 22–23)]] — 记录英格兰高免费校餐比例学校依托弱势生源专项经费将一对一辅导转化为核心策略，将 FSM 与非 FSM 成绩差距缩窄至 5% 以内的情境案例。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 22–23)]] — 记录英格兰高免费校餐比例学校依托弱势生源专项经费将一对一辅导转化为核心策略，将 FSM 与非 FSM [[Achievement Gap|成绩差距]]缩窄至 5% 以内的情境案例。

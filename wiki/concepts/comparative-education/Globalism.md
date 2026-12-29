@@ -11,10 +11,10 @@ aliases:
 summary: "赋予全球化互动过程以特定价值与意义的意识形态体系，涵盖主流市场全球主义以及与之对抗的正义全球主义和圣战全球主义；在国际教育领域表现为新自由主义驱动的高等教育商品化、国家角色市场化转型与中小学标准化改革趋同。"
 type: concept
 domain: "comparative-education"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/comparative-education
   - theme/globalization
@@ -26,6 +26,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Competitiveness]]"
   - "[[Discourse]]"
+  - "[[Commodification]]"
   - "[[Cosmopolitanism]]"
   - "[[Methodological Globalism]]"
   - "[[Unit of Analysis]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -80,7 +81,7 @@ updated: 2026-12-20
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向将全球化进程意识形态化的价值体系，在教育实践中尤以市场全球主义将教育重塑为私有消费品和国际竞争工具为典型形态。
-> - **用途** 帮助研究者区分跨国流动的技术事实与背后的市场化价值预设，解释各国高等教育商品化与中小学改革趋同的深层驱动力。
+> - **用途** 帮助研究者区分跨国流动的技术事实与背后的市场化价值预设，解释各国高等教育[[Commodification|商品化]]与中小学改革趋同的深层驱动力。
 > - **边界** 不等同于全球化这一跨国互动过程本身，也不同于关切文化差异与道德责任的[[Cosmopolitanism|世界主义]]。
 
 > [!boundary]- 概念边界

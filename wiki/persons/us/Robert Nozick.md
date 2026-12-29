@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 0
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -22,17 +22,24 @@ tags:
   - theme/justice
   - theme/political-philosophy
   - theory/libertarianism
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Self-Ownership]]"
+  - "[[Minimal State]]"
+  - "[[Organ Markets]]"
+related_theories:
+  - "[[Libertarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Michael Sandel]]"
+related_facts:
+  - "[[Rotenburg Cannibalism Case]]"
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
 confidence: high
 status: active
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -76,7 +83,7 @@ updated: 2026-12-29
 > > 围绕诺齐克以自我所有权反对再分配的严密推导，学界就天赋归属与身体产权边界展开针锋相对的辩论。
 > >
 > > - **诺齐克立场（Nozick, 1974; [[Argument_Sandel_2009_AllenLane_Ch03|Sandel, 2009, pp. 65–69, 71]]）** 产权的核心在于决定如何处置所拥有之物；若否定个人对自身天赋及劳动所得的所有权，便等于把公民产权交给政治共同体。
-> > - **[[Michael Sandel|桑德尔]]质疑（[[Argument_Sandel_2009_AllenLane_Ch03|Sandel, 2009, pp. 69–74]]）** 个人无法为天生才能与所处时代的市场厚赏居功；且一旦将自我所有权贯彻到底，便不得不认可出于猎奇或致命后果的肾脏买卖以及罗滕堡自愿食人案。
+> > - **[[Michael Sandel|桑德尔]]质疑（[[Argument_Sandel_2009_AllenLane_Ch03|Sandel, 2009, pp. 69–74]]）** 个人无法为天生才能与所处时代的市场厚赏居功；且一旦将自我所有权贯彻到底，便不得不认可出于猎奇或致命后果的[[Organ Markets|肾脏买卖]]以及[[Rotenburg Cannibalism Case|罗滕堡自愿食人案]]。
 
 ---
 

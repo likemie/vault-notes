@@ -7,10 +7,10 @@ aliases:
 summary: "全球化社会学概念，指具有外向型全球视野、趋同的高等教育与高端服务消费模式并自塑为世界公民的跨国精英阶层，在教育研究中用于分析国际学校与跨国文凭的阶层再生产机制。"
 type: concept
 domain: "sociology-of-education"
-related_count: 16
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/social-class
   - theme/globalization
@@ -23,12 +23,15 @@ related_concepts:
   - "[[Class Consciousness]]"
   - "[[Homophily]]"
   - "[[International Schools]]"
+  - "[[Social Reproduction]]"
   - "[[Third Culture Kids]]"
   - "[[Migrant Children]]"
   - "[[Global Citizenship]]"
   - "[[Cosmopolitanism]]"
+  - "[[Commodification]]"
   - "[[Global Education]]"
   - "[[Cultural Capital]]"
+  - "[[Global Middle Class]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -39,10 +42,12 @@ related_facts:
   - "[[GEMS Education]]"
 related_arguments:
   - "[[Argument_Bunnell_2010_Discourse]]"
+  - "[[Argument_Bunnell_2019_Emerald_Ch03]]"
+  - "[[Argument_Bunnell_2019_Emerald]]"
 confidence: medium
 status: draft
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
@@ -52,7 +57,7 @@ updated: 2026-12-15
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 该概念界定依托全球资本流动与跨国生活方式形成的新型精英阶层，强调其视野取向、教育消费与身份建构的跨国[[Homophily|同质性]]。
-> - **用途** 在教育研究中，它用于揭示[[International Schools|国际学校]]、连锁私立教育网络与国际课程如何作为高端消费品与社会流动通道，服务于全球精英的社会再生产。
+> - **用途** 在教育研究中，它用于揭示[[International Schools|国际学校]]、连锁私立教育网络与国际课程如何作为高端消费品与社会流动通道，服务于全球精英的[[Social Reproduction|社会再生产]]。
 > - **边界** 跨国资本家阶级聚焦经济利益、生活方式与全球精英阶层位置，有别于侧重跨文化成长与情感发展特征的[[Third Culture Kids|第三文化孩子]]（Third Culture Kids，TCKs）。
 
 > [!boundary]- 概念边界
@@ -73,7 +78,7 @@ updated: 2026-12-15
 > **阶层消费与国际教育扩张** 国际教育市场中的高端文凭与连锁私立学校满足了跨国精英与新兴中产阶层的社会再生产策略，并在全球品牌联结中为群体认同提供基础。
 
 > [!claim] [[Tristan Bunnell|Bunnell, T.]]
-> **国际文凭作为跨国资本家阶级的高端教育消费品与联结载体** 国际学校长期服务于具有共同背景的自在阶级群体，涵盖跨国资本家阶级、第三文化孩子与各国新兴中产阶层。在教育商品化与私有化扩张背景下，[[International Baccalaureate|国际文凭]]依托英国精英私校海外复制网络与[[GEMS Education|环球教育管理系统]]（[[Global Education]] Management Systems，GEMS）等跨国私立集团进入全球市场，既为特权阶层提供全球[[Cultural Capital|文化资本]]与优势地位，又借助统一品牌与在线校友网络为该群体发展跨国阶级意识创造条件。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
+> **国际文凭作为跨国资本家阶级的高端教育消费品与联结载体** 国际学校长期服务于具有共同背景的自在阶级群体，涵盖跨国资本家阶级、第三文化孩子与各国新兴中产阶层。在教育[[Commodification|商品化]]与私有化扩张背景下，[[International Baccalaureate|国际文凭]]依托英国精英私校海外复制网络与[[GEMS Education|环球教育管理系统]]（[[Global Education]] Management Systems，GEMS）等跨国私立集团进入全球市场，既为特权阶层提供全球[[Cultural Capital|文化资本]]与优势地位，又借助统一品牌与在线校友网络为该群体发展跨国阶级意识创造条件。[[Argument_Bunnell_2010_Discourse|(Bunnell, 2010)]]
 
 ---
 

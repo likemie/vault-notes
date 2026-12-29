@@ -11,7 +11,7 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 36
+fact_related_count: 37
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Strategic Autonomy]]"
   - "[[Educational Privatisation]]"
   - "[[Commensuration]]"
+  - "[[Commodification]]"
   - "[[Doxa]]"
   - "[[Discourse]]"
   - "[[Internationalization of Higher Education]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-10
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 > [!policy-context] 政策背景
@@ -139,7 +140,7 @@ updated: 2026-11-19
 > | **利益框架** | 倡导市场效率、供求规律、比较优势与学习者自由选择权 | 坚守教育属国家神圣公共资源、公民不可剥夺的基本人权与文化认同基石 |
 > | **主要策略** | 推动全面开放市场准入、要求取消公私高校差别补贴、推行文凭完全[[Commensuration\|通约]] | 游说各国政府将教育彻底排除在 GATS 承诺清单之外、发起街头抗议与学术解构 |
 >
-> **关键分歧** 教育究竟应当由民族国家公共财政兜底以维系社会民主与公平，还是应当完全商品化、融入全球跨国资本积累网络。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
+> **关键分歧** 教育究竟应当由民族国家公共财政兜底以维系社会民主与公平，还是应当完全[[Commodification|商品化]]、融入全球跨国资本积累网络。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
 
 ---
 

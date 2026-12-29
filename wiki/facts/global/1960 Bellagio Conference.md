@@ -11,9 +11,9 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 26
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#fef3c7"
 tags:
   - fact/event
@@ -32,17 +32,20 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Incommensurability]]"
   - "[[International Education]]"
+  - "[[Commodification]]"
   - "[[Alienation]]"
   - "[[Positivism]]"
   - "[[Dependent Variable]]"
   - "[[Variable]]"
 related_theories:
   - "[[Human Capital Theory]]"
+  - "[[Utilitarianism]]"
 related_methods:
   - "[[Memos]]"
   - "[[Manpower Requirements Approach]]"
 related_instruments: []
 related_persons:
+  - "[[Theodore Schultz]]"
   - "[[Philip H. Coombs]]"
 related_facts:
   - "[[Organisation for European Economic Co-operation]]"
@@ -50,13 +53,14 @@ related_facts:
   - "[[1961 Policy Conference on Economic Growth and Investment in Education]]"
   - "[[Mediterranean Regional Project]]"
   - "[[International Institute for Educational Planning]]"
+  - "[[Ford Foundation]]"
   - "[[1967 Williamsburg Conference on the World Crisis in Education]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
 confidence: high
 status: active
 created: '2026-09-12'
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 > [!claim] 核心定性
@@ -64,7 +68,7 @@ updated: 2026-11-19
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 1960 年 6 月，意大利科莫湖畔贝拉吉奥（Villa Serbelloni，洛克菲勒基金会贝拉吉奥研究中心）。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 542)]]
-> - **核心当事主体** 洛克菲勒基金会、[[Organisation for European Economic Co-operation\|欧洲经济合作组织]]（OEEC，[[OECD\|经合组织]]前身）、西奥多·舒尔茨（Theodore W. Schultz）、爱德华·德尼森（Edward F. Denison）、阿瑟·刘易斯（W. Arthur Lewis）、约翰·瓦齐（John Vaizey）以及欧美核心财政与教育规划官员。
+> - **核心当事主体** 洛克菲勒基金会、[[Organisation for European Economic Co-operation\|欧洲经济合作组织]]（OEEC，[[OECD\|经合组织]]前身）、[[Theodore Schultz|西奥多·舒尔茨]]（Theodore W. Schultz）、爱德华·德尼森（Edward F. Denison）、阿瑟·刘易斯（W. Arthur Lewis）、约翰·瓦齐（John Vaizey）以及欧美核心财政与教育规划官员。
 > - **深层制度与社会背景** 1957 年苏联斯普特尼克人造卫星升空引发西方科技人才恐慌；冷战美苏阵营争夺全球南方不结盟国家的对外援助竞争白热化；战后传统财政学将教育视为“纯消费性福利负担”的旧[[Paradigm\|范式]]无法回应第三世界工业化起飞的技术诉求。
 > - **直接导火索 / 触发事件** 亚非拉大批新独立主权国家爆发对受过教育的技术官僚与工程人员的迫切需求，促使西方主要慈善基金会与欧洲经济合作机构联合寻求全新的教育投资规划模型。
 
@@ -89,8 +93,8 @@ updated: 2026-11-19
 
 > [!actor-grid] 权力—立场矩阵
 > - **改革倡导者 / 经济学家集团** 舒尔茨、德尼森、刘易斯 — 依托计量经济学与增长残差模型，力证教育投资具备极高的资本回报率，主张将教育部门彻底纳入国家经济发展规划。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 542)]]
-> - **多边组织与慈善资本** [[Organisation for European Economic Co-operation\|OEEC]] 理事会、洛克菲勒基金会、福特基金会 — 寻求冷战背景下超越传统军事援助的新型[[Soft Power\|软实力]]规制手段，主张以技术官僚援助重构第三世界政权。
-> - **传统人文教育防御者** 传统欧陆[[Grandes Ecoles|大学校]]长与保守派教育部官员 — 担忧经济功利主义侵蚀自由教化（[[Liberal Education]]）传统，抵制将学生降格为劳动力要素与工业机器配件。
+> - **多边组织与慈善资本** [[Organisation for European Economic Co-operation\|OEEC]] 理事会、洛克菲勒基金会、[[Ford Foundation|福特基金会]] — 寻求冷战背景下超越传统军事援助的新型[[Soft Power\|软实力]]规制手段，主张以技术官僚援助重构第三世界政权。
+> - **传统人文教育防御者** 传统欧陆[[Grandes Ecoles|大学校]]长与保守派教育部官员 — 担忧经济[[Utilitarianism|功利主义]]侵蚀自由教化（[[Liberal Education]]）传统，抵制将学生降格为劳动力要素与工业机器配件。
 > - **广大第三世界受援国** 迫切渴望摆脱后殖民贫困与技术依赖，急需获取西方优惠资本与师训支持，但缺乏独立制定宏观教育规划的专业能力。
 
 > [!tension]- 阵营对立与斗争结构
@@ -126,7 +130,7 @@ updated: 2026-11-19
 > > - **自由主义现代化史学** 认为贝拉吉奥会议开启了科学规划教育的新纪元，使广大发展中国家认识到知识对脱贫的战略意义，推动了全球基础教育的普及。
 > > - **批判修正派史学（2023）** 指出会议本质上是西方垄断资本与情报外交网络合作的产物，旨在将第三世界国家纳入以西方市场为核心的依附性分工体系中。(Elfert & Ydesen, 2023, 转引自 [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024, p. 542]])
 >
-> > [!axis] 育人伦理争鸣：生产力解放 vs 人的商品化[[Alienation|异化]]
+> > [!axis] 育人伦理争鸣：生产力解放 vs 人的[[Commodification|商品化]][[Alienation|异化]]
 > > 各方对将教育彻底工具化为经济增长仆从的伦理审视。
 > >
 > > - **教育经济学主流** 认为将[[Human Capital Theory\|人力资本]]计量化提升了教育部门在政府财政预算分配中的议价能力，是教育事业繁荣的制度保障。

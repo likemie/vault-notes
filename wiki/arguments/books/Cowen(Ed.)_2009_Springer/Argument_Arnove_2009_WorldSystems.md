@@ -7,7 +7,7 @@ title: "Argument_Arnove_2009_WorldSystems"
 argument_key: "Argument_Arnove_2009_WorldSystems"
 argument_display_title: "World-systems analysis and comparative education in the age of globalization"
 argument_kind: "book-chapter"
-argument_related_count: 64
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Structural Adjustment Programs]]"
+  - "[[Commodification]]"
   - "[[Competitiveness]]"
   - "[[Alienation]]"
   - "[[Analytical Stance]]"
@@ -108,7 +109,7 @@ sources:
 part_of: "[[books/Cowen(Ed.)_2009_Springer/Cowen(Ed.)_2009_Springer|Cowen(Ed.)_2009_Springer]]"
 status: draft
 created: 2026-09-29
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 ---
 
@@ -240,7 +241,7 @@ updated: 2026-12-18
 > - **空间标度（Scales）** 超国家标度（WTO、[[EU|欧盟]]、北美自由贸易协定等）、国家标度（中央政府教育部）以及次国家标度（省州政府与地方学区）。
 > - **治理实体（Institutions）** 民族国家、商业市场、地方社区以及家庭与个人。
 > - **职能活动（Activities）** 经费筹措、产权归属、服务提供以及行政与质量规约。
-> - **世贸组织规制的非对称冲击** 1995 年世贸组织成立并实施 GATS，致力于消除边境壁垒、推行学历文凭互认与教育商品化。大国（如加入世贸后的中国）能够主动利用规则增强[[Competitiveness|国家竞争力]]，而经济体量弱小的国家（如牙买加、尼加拉瓜）则在世贸规约面前丧失了宏观调控教育的能力。
+> - **世贸组织规制的非对称冲击** 1995 年世贸组织成立并实施 GATS，致力于消除边境壁垒、推行学历文凭互认与教育[[Commodification|商品化]]。大国（如加入世贸后的中国）能够主动利用规则增强[[Competitiveness|国家竞争力]]，而经济体量弱小的国家（如牙买加、尼加拉瓜）则在世贸规约面前丧失了宏观调控教育的能力。
 
 在跨国机构压缩国家权力的同时，原本被寄予厚望的民间非政府组织也在外部资助的塑造下发生体制[[Alienation|异化]]。
 

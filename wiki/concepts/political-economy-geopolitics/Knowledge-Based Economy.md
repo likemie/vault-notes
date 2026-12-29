@@ -7,7 +7,7 @@ aliases:
 summary: "以知识、创新、高等教育、研发与高阶思维技能作为价值创造与全球竞争核心要素的经济形态；在技术自动化与AI浪潮下，其战略重心从静态专业知识转向高阶认知能力，但面临宏观政策宣示与微观学业评价滞后的深层制度悖论。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 127
+related_count: 128
 related_level: 12
 related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Learning Gain]]"
   - "[[Constructive Alignment]]"
   - "[[Network Governance]]"
+  - "[[Commodification]]"
   - "[[Epistemology]]"
   - "[[Market Fundamentalism]]"
   - "[[Neoliberalism]]"
@@ -155,7 +156,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-07
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -249,7 +250,7 @@ updated: 2026-12-29
 
 ---
 
-> [!concept-proposition] 命题五｜后工业知识经济的技术不确定性促使国家从科层指令向[[Network Governance|网络治理]]转型，但知识的“虚构商品”商品化反向制约了创新协同
+> [!concept-proposition] 命题五｜后工业知识经济的技术不确定性促使国家从科层指令向[[Network Governance|网络治理]]转型，但知识的“虚构商品”[[Commodification|商品化]]反向制约了创新协同
 > **治理网络化与虚构商品悖论** 知识经济的创新[[Epistemology|认识论]]特征打破了科层指令和自由放任的神话，要求国家充当网络经纪人；然而[[Market Fundamentalism|市场原教旨主义]]对知识产权的极端私有化反向构筑了合作壁垒。
 
 > [!claim] [[Argument_Block_2008_PS|Block (2008)]]

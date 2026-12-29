@@ -8,10 +8,10 @@ aliases:
 summary: "大学主动重构内部文化、组织架构与激励机制以融入经济社会发展的学术转型范式；经历从早期技术转移与专利创收（第二代）向应对重大社会挑战的使命型活体实验室（第三代）的演进；在欧洲大陆高教治理中，极端自由市场企业化方案因侵蚀公共品属性而遭到否决，转而探索法团网络间接操纵路径。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/university-industry-collaboration
   - level/higher-education
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Quasi-market]]"
   - "[[Grand Challenges]]"
   - "[[Knowledge Co-production]]"
+  - "[[Commodification]]"
   - "[[Block Grants]]"
   - "[[University Spin-Out]]"
   - "[[Entrepreneurial Ecosystem]]"
@@ -76,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-27
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -172,7 +173,7 @@ updated: 2026-12-21
 > **比较高等教育政治经济学与公共治理模式视阈** 探讨欧洲大陆在追求大学办学灵活性与劳动力市场适应性的同时，为何坚决抵制将大学重构为完全面向资本市场的自由企业模型。
 
 > [!claim] [[Argument_Kickert_1995_Governance|Kickert (1995)]]
-> **极端自由市场企业化方案的理论缺陷与法团网络否决** [[Walter J. M. Kickert|瓦尔特·基克特]]指出，在 20 世纪 80 年代欧洲大陆高等教育去管制化改革期间，面对大学需要增强灵活性以适应劳动力市场的外部呼声，曾有社会名流起草了激进的企业家型大学自由市场方案——主张赋予大学完全像私营公司一样自主遴选生源、对不同课程收取差异化高额学费、以及在私人资本市场自由举债借贷的权力。然而，这一将高等教育完全商品化、让大学在自由市场中自负盈亏的极端新自由主义设想遭到了荷兰政府与社会各界的明确否决。改革决策层清醒地认识到，扩大办学自主权并不等同于国家撤出公共责任；大学必须维持面向全社会平等的公共准入与基础研究公共品属性。国家最终选择以一揽子总额拨款（[[Block Grants]]）和事后质量评估为特征的“间接[[Steering at a Distance|远距离操纵]]”公共治理网络，而非放任其转变为逐利性的自由市场商业实体。[[Argument_Kickert_1995_Governance|(Kickert, 1995, pp. 147–148, 154)]]
+> **极端自由市场企业化方案的理论缺陷与法团网络否决** [[Walter J. M. Kickert|瓦尔特·基克特]]指出，在 20 世纪 80 年代欧洲大陆高等教育去管制化改革期间，面对大学需要增强灵活性以适应劳动力市场的外部呼声，曾有社会名流起草了激进的企业家型大学自由市场方案——主张赋予大学完全像私营公司一样自主遴选生源、对不同课程收取差异化高额学费、以及在私人资本市场自由举债借贷的权力。然而，这一将高等教育完全[[Commodification|商品化]]、让大学在自由市场中自负盈亏的极端新自由主义设想遭到了荷兰政府与社会各界的明确否决。改革决策层清醒地认识到，扩大办学自主权并不等同于国家撤出公共责任；大学必须维持面向全社会平等的公共准入与基础研究公共品属性。国家最终选择以一揽子总额拨款（[[Block Grants]]）和事后质量评估为特征的“间接[[Steering at a Distance|远距离操纵]]”公共治理网络，而非放任其转变为逐利性的自由市场商业实体。[[Argument_Kickert_1995_Governance|(Kickert, 1995, pp. 147–148, 154)]]
 
 ---
 

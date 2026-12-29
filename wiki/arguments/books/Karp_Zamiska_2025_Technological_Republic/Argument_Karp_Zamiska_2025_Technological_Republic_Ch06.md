@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch06"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch06"
 argument_display_title: "Technological agnostics"
 argument_kind: "book-chapter"
-argument_related_count: 34
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -46,10 +46,15 @@ related_concepts:
   - "[[Technological Republic]]"
   - "[[Epistemology]]"
   - "[[The Right and the Good]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Professional Interest]]"
+  - "[[Elite Capture]]"
   - "[[Hard Belief]]"
   - "[[Historical Amnesia]]"
+  - "[[Technopole]]"
   - "[[Discourse]]"
+  - "[[Student Attitude]]"
+  - "[[Civic Obligation]]"
   - "[[Champ]]"
 related_persons:
   - "[[Amy Gutmann]]"
@@ -76,7 +81,7 @@ related_arguments: []
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-30
 ---
 ---
 
@@ -116,7 +121,7 @@ updated: 2026-11-15
 
 当代塑造人类生活技术帝国的硅谷领袖，是在一种名义上尊崇平等与权利、但对国家效忠与道德美德讳莫如深的文化中成长起来的。
 
-> [!claim] 科技精英的政治脱嵌与[[Cosmopolitanism|世界主义]]假象
+> [!claim] 科技精英的政治脱嵌与[[Cosmopolitanism|世界主义]][[Aesthetic Semblance|假象]]
 > 战后更为开放的美国大学体制培养出了一代不愿设定限制、不愿做出排他性承诺、不愿表明政治立场的工程师与创始人。他们将全部归属感寄托于自身正在建立的商业公司，在观念上将对国家使命的虔诚敬意视为应当怀疑的偏狭，自诩为超越本土责任的无国界公民（pp. 69–70）。
 
 这种脱嵌心态在行动上表现为对个人选择权的绝对崇拜。
@@ -151,7 +156,7 @@ updated: 2026-11-15
 
 盲目的技术建造若脱离公共监督，将对民主宪政构成根本性威胁。
 
-> [!tension] 纯粹建造冲动 vs [[Dwight D. Eisenhower|艾森豪威尔]]的科技精英俘获警示
+> [!tension] 纯粹建造冲动 vs [[Dwight D. Eisenhower|艾森豪威尔]]的科技[[Elite Capture|精英俘获]]警示
 > - **纯粹建造主义（Construction for Its Own Sake）** 认为代码编写与技术扩容具有自足的价值，无需向国家使命或规范性政治方案负责，将因为能够建造所以必须建造视为自明的创新法则（pp. 71–72）。
 > - **艾森豪威尔的宪政警示（Eisenhower's 1961 Warning）** [[Dwight D. Eisenhower|德怀特·D·艾森豪威尔]]（[[Dwight D. Eisenhower]]）在 1961 年告别演说中深刻警示，除了军工复合体之外，公共政策本身面临着沦为“科技精英之俘虏”（Captive of a Scientific-Technological Elite）的巨大危险。脱离根本目标的盲目技术建造，正在将民主社会引向未受问责的险境（p. 71）。
 
@@ -263,7 +268,7 @@ updated: 2026-11-15
 当代西方社会的危机，不在于技术监视工具的存在，而在于社会成员因恐惧公众非议与偏狭审判而主动放弃了做出价值决断的智识勇气。
 
 > [!claim] 真正的极权威胁源于内在信念的放弃而非外在技术监视
-> 乔治·奥威尔《1984》中温斯顿·史密斯漫步密林时对隐蔽麦克风的恐惧、以及东德斯塔西（Stasi）在公园乒乓球桌树上安装窃听器的历史，固然展现了技术极权的恐怖；但在当代，导致极权阴影逼近的根本原因，在于社会自身未能鼓励和培育超越个体的崇高信仰（pp. 79–80）。
+> 乔治·奥威尔《1984》中温斯顿·史密斯漫步密林时对隐蔽麦克风的恐惧、以及东德斯塔西（Stasi）在公园乒乓球桌树上安装窃听器的历史，固然展现了[[Technopole|技术极]]权的恐怖；但在当代，导致极权阴影逼近的根本原因，在于社会自身未能鼓励和培育超越个体的崇高信仰（pp. 79–80）。
 
 社会领导者在重大价值问题上的退缩，制造了滋生偏狭的道德真空。
 
@@ -287,11 +292,11 @@ updated: 2026-11-15
 
 > [!case] 伯曼论解构主义走向极限导致的真理弃绝
 > - **解构主义的历史合理性** [[Morris Berman|莫里斯·伯曼]]（[[Morris Berman]]）在《美国文化的薄暮》（2000/2006）中承认解构主义对学术客观性偏见的批判具有合理性。
-> - **推向极端的虚无主义陷阱** 当解构立场被推至极限，以至于放弃对真理的探寻、否认客观历史与思想传统的现实性时，社会便彻底失去了航标。不愿亮明观点、逃避真理火焰的态度，将使整个文明随波逐流（p. 81）。
+> - **推向极端的虚无主义陷阱** 当解构立场被推至极限，以至于放弃对真理的探寻、否认客观历史与思想传统的现实性时，社会便彻底失去了航标。不愿亮明观点、逃避真理火焰的[[Student Attitude|态度]]，将使整个文明随波逐流（p. 81）。
 
 走出危机的出路在于公民自身的觉醒与担当。
 
-> [!case] [[Edward R. Murrow|默罗]]电视演讲终结麦卡锡主义与公民责任自觉
+> [!case] [[Edward R. Murrow|默罗]]电视演讲终结麦卡锡主义与[[Civic Obligation|公民责任]]自觉
 > - **直面专横迫害的历史勇气** 1954 年 3 月 9 日，哥伦比亚广播公司（CBS）传奇播音员[[Edward R. Murrow|爱德华·R·默罗]]（[[Edward R. Murrow]]）在《现在请看》（*See It Now*）节目中发表了对威斯康星州参议员约瑟夫·R. 麦卡锡（Joseph R. McCarthy）的严厉批判，开启了终结麦卡锡主义政治迫害的历史转折。
 > - **莎士比亚名言揭示公民责任** 默罗在演讲末尾引用莎士比亚《裘力斯·恺撒》中的名言警示全美公众：“亲爱的布鲁图斯，过错不在我们的星宿，而在我们自己”。克服心智空洞化危机不能寄望于政客的道德自律，而必须依靠公众自身的觉醒与反抗（pp. 81–82）。
 

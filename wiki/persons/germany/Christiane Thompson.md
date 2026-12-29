@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 13
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,6 +25,8 @@ tags:
 - level/higher-ed
 related_concepts:
   - "[[Global Education Industry]]"
+  - "[[Commodification]]"
+  - "[[Global Education]]"
   - "[[Promising Student]]"
   - "[[Competitiveness]]"
   - "[[Online Self-Assessment]]"
@@ -37,6 +39,7 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
 related_persons:
+  - "[[Johann Wolfgang von Goethe]]"
   - "[[Marcelo Parreira do Amaral]]"
   - "[[Gita Steiner-Khamsi]]"
 related_arguments:
@@ -45,11 +48,11 @@ related_facts: []
 confidence: low
 status: draft
 created: '2026-05-07'
-updated: 2026-10-22
+updated: 2026-12-30
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** Christiane Thompson 是德国法兰克福歌德大学（Goethe University Frankfurt/Main）教育科学系教授。她的研究聚焦于高等教育中的主体化（subjectification）过程、数字化与学习文化、以及高等教育的治理技术。
+> - **身份位置** Christiane Thompson 是德国法兰克福[[Johann Wolfgang von Goethe|歌德]]大学（Goethe University Frankfurt/Main）教育科学系教授。她的研究聚焦于高等教育中的主体化（subjectification）过程、数字化与学习文化、以及高等教育的治理技术。
 
 > [!note] 生平与职涯
 
@@ -59,8 +62,8 @@ updated: 2026-10-22
 
 > [!abstract] 主要著作与思想发展
 
-- Parreira do Amaral, M., [[Gita Steiner-Khamsi|Steiner-Khamsi, G.]], & Thompson, C. (Eds.). (2019). *Researching the [[Global Education Industry]] — Commodification, the market and business involvement*. Palgrave Macmillan.
-- Parreira do Amaral, M., & Thompson, C. (2019). Conclusion: Changing education in the GEI — Rationales, logics, and modes of operation. In M. Parreira do Amaral, G. Steiner-Khamsi, & C. Thompson (Eds.), *Researching the global education industry*. Palgrave Macmillan.
+- Parreira do Amaral, M., [[Gita Steiner-Khamsi|Steiner-Khamsi, G.]], & Thompson, C. (Eds.). (2019). *Researching the [[Global Education Industry]] — [[Commodification]], the market and business involvement*. Palgrave Macmillan.
+- Parreira do Amaral, M., & Thompson, C. (2019). Conclusion: Changing education in the GEI — Rationales, logics, and modes of operation. In M. Parreira do Amaral, G. Steiner-Khamsi, & C. Thompson (Eds.), *Researching the [[Global Education|global education]] industry*. Palgrave Macmillan.
 - Thompson, C., Schröder, S., & Wrana, D. (2022). Fostering the '[[Promising Student]]' at the outset: The digitization and management of student success in the [[Competitiveness|competitive university]]. In M. Parreira do Amaral & C. Thompson (Eds.), *Geopolitical Transformations in Higher Education*. Springer. — 分析竞争性大学中数字化和成功管理学如何重塑"好学生"的含义
 
 > [!tip] 核心思想

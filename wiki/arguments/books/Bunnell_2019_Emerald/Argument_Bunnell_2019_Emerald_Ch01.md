@@ -10,9 +10,9 @@ title: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_key: "Argument_Bunnell_2019_Emerald_Ch01"
 argument_display_title: "International Schooling and Education in the ‘New Era’: Emerging Issues · Ch01"
 argument_kind: "book-chapter"
-argument_related_count: 79
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 80
+argument_related_level: 8
+argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 book_title: "International Schooling and Education in the ‘New Era’: Emerging Issues"
 publication_place: "Bingley"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Artefact]]"
   - "[[Neoliberalism]]"
   - "[[Liberalization]]"
+  - "[[Commodification]]"
   - "[[School Choice]]"
   - "[[Brain Drain]]"
   - "[[IB Diploma Programme]]"
@@ -96,11 +97,11 @@ related_persons:
   - "[[Plato]]"
   - "[[John W. Meyer]]"
 related_facts:
-  - "[[National Education]]"
   - "[[ISC Research]]"
   - "[[GATS and Trade in Education Services]]"
   - "[[Nord Anglia Education]]"
   - "[[GEMS Education]]"
+  - "[[National Education]]"
   - "[[PISA]]"
   - "[[Dulwich College International]]"
   - "[[International Schools Association]]"
@@ -114,7 +115,7 @@ related_facts:
   - "[[Cognita]]"
 status: draft
 created: 2026-12-15
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-12-29
 > [!concept-lens] 阅读透镜
 > - **对象** 非英语国家提供非东道国课程、至少部分采用英语授课的全球化学校谱系，及其在国际与全球化背景下的教育（Education in an International and Global Context, EIGC）版图中的位置。（pp. 8–10, 16–22）
 > - **张力** 商业市场统计所呈现的 2000–2027 年高速增长繁荣，与学术理论匮乏、传统[[Internationalism|国际主义]]理想消退以及东道国政府监管收紧之间的结构性张力。（pp. 31–35, 42–48）
-> - **贡献** 构建 GEMIS、[[Globalised Non-English Medium of Instruction Schools|全球化非英语授课学校]]（Globalised Non-English Medium of Instruction Schools, GNEMIS）与[[Internationalised National Schools|本国公立教育国际化]]（Internationalised Schooling and [[National Education]], ISNE）三分域分类框架，提炼 2014 年 3 至 4 月新纪元诞生的历史坐标，提出整合需求侧与供给侧资本积累预期的双重保障模型，并确立[[Pierre Bourdieu|布迪厄]]场域、[[Habitus|惯习]]与多维资本分析纲领。（pp. 17–22, 40–50）
+> - **贡献** 构建 GEMIS、[[Globalised Non-English Medium of Instruction Schools|全球化非英语授课学校]]（Globalised Non-English Medium of Instruction Schools, GNEMIS）与[[Internationalised National Schools|本国公立教育国际化]]（Internationalised Schooling and National Education, ISNE）三分域分类框架，提炼 2014 年 3 至 4 月新纪元诞生的历史坐标，提出整合需求侧与供给侧资本积累预期的双重保障模型，并确立[[Pierre Bourdieu|布迪厄]]场域、[[Habitus|惯习]]与多维资本分析纲领。（pp. 17–22, 40–50）
 
 ---
 
@@ -217,7 +218,7 @@ updated: 2026-12-29
 > - **非高端双语融合与学前 K-GEMIS** 分布于成都等二线城市，将中国国家课程与 IB 或 A-Level 混合，面向本地中产；学前阶段因监管宽松而在中国迅速涌现 5 岁以下儿童入读的英语授课幼儿园。（pp. 12, 16）
 
 > [!policy-context] 1995 年 GATS、PISA 测评扩展与[[Neoliberalism|新自由主义]]法规松绑
-> - **服务贸易[[Liberalization|自由化]]与跨国品牌复制** 1995 年[[World Trade Organization|世界贸易组织]]（World Trade Organization, WTO）乌拉圭回合谈判确立的 GATS 推动了教育品牌与服务的跨境商品化（Robertson, 2017），跨国生活方式需求随之上升（Doherty, 2018）。1996 年德威公学在泰国普吉岛开设首家英国精英私校海外分校（2005 年退出后，曼谷哈罗公学成为运营满 20 年的最老牌校）。（p. 13）
+> - **服务贸易[[Liberalization|自由化]]与跨国品牌复制** 1995 年[[World Trade Organization|世界贸易组织]]（World Trade Organization, WTO）乌拉圭回合谈判确立的 GATS 推动了教育品牌与服务的跨境[[Commodification|商品化]]（Robertson, 2017），跨国生活方式需求随之上升（Doherty, 2018）。1996 年德威公学在泰国普吉岛开设首家英国精英私校海外分校（2005 年退出后，曼谷哈罗公学成为运营满 20 年的最老牌校）。（p. 13）
 > - **区域贸易通用语与文化区隔溢价** 英语作为区域贸易通用语（Low & Ao, 2018）在 2017 年[[ASEAN|东南亚国家联盟]]（Association of South East Asian Nations, ASEAN）关税同盟成立后地位进一步巩固，同时在缅甸、马来西亚等后殖民语境中引发语言张力（Milligan & Tikly, 2016）；英国品牌借英语优势售卖中产阶级英国性（middle-class Englishness）的社会区隔（Gardner-McTaggart, 2018, p. 109）。（pp. 13–14）
 > - **PISA 测评扩展与家长[[School Choice|择校]]导向** [[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）的 [[PISA]] 测评（Beech & Rizvi, 2017）于 2018 年增设全球胜任力测试（英、美拒绝让 15 岁学生参加，Coughlan, 2018）并拟于 2021 年纳入创造性思维（Ward, 2017）。排名已成为部分国家家长择校的基石（Angus, 2015），而 GEMIS 倡导体验式学习（Murphy & Brookes, 2017）与批判思维恰好契合这一趋势（Tarc & Mishra Tarc, 2015, p. 34）。（p. 14）
 > - **新自由主义法规松绑与亚洲爆发** 越南于 2018 年 8 月颁布第 68 号法令取代 2012 年第 73 号法令，将 GEMIS 招收本地学生的上限从 20% 提高至 50%，以吸引外资并遏制[[Brain Drain|人才外流]]（[[Brain Drain]]），印证了 Machin (2017, p. 135) 全球化创造需求、新自由主义政策提供监管框架与意识形态合法性的双重机制。受此推动，ISC Research 在 2017 年 4 月至 2018 年 4 月新增的 704 所学校中，76% 位于亚洲（含中东），亚洲总量已超 5,000 所（Machin, 2017, p. 31）；中国预计 2022 年 GEMIS 学生将从 47.5 万增至 88.1 万，学费收入从 60 亿美元增至逾 90 亿美元。（pp. 15–16）

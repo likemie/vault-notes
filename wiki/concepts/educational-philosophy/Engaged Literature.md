@@ -7,7 +7,7 @@ aliases:
 summary: "法国存在主义哲学家让-保罗·萨特倡导的文学与政治美学主张，要求作家以清晰语言直接介入现实社会斗争与政治解放；在 20 世纪美学论战中，它与卢卡奇现实主义一同遭到阿多诺的激烈反驳，成为界定自律艺术形式政治性与拒绝交流的核心对立面。"
 type: concept
 domain: "educational-philosophy"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Total Society]]"
   - "[[Culture Industry]]"
+  - "[[Commodification]]"
   - "[[Typicality]]"
   - "[[The Nonidentical]]"
   - "[[Student Attitude]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-12-28
 
 > [!boundary]- 概念边界
 > - 不等于 阿多诺所主张的“形式政治性” — 后者拒绝任何明确政治纲领与图画书式乌托邦，仅凭依内在法则建构的纯粹存在静默控诉[[Total Society|总体社会]]。
-> - 不等于 抽去一切社会批判要素的[[Culture Industry|文化工业]]娱乐制品 — 介入文学以反对压迫和推动社会变革为自觉目标，尽管在阿多诺看来其直接宣传容易滑向商品化。
+> - 不等于 抽去一切社会批判要素的[[Culture Industry|文化工业]]娱乐制品 — 介入文学以反对压迫和推动社会变革为自觉目标，尽管在阿多诺看来其直接宣传容易滑向[[Commodification|商品化]]。
 > - 不适用于 缺乏明确社会批判意图与行动责任诉求的纯娱乐写作。
 
 ---

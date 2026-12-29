@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 37
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 43
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1947"
 died: ""
 lifespan: "1947–至今"
@@ -34,8 +34,10 @@ related_concepts:
   - "[[Market Fundamentalism]]"
   - "[[Country Ownership]]"
   - "[[Geopolitics]]"
+  - "[[Natural Order]]"
   - "[[Public-Private Partnership]]"
   - "[[Institutional Displacement]]"
+  - "[[Commodification]]"
   - "[[Embedded Network Governance]]"
   - "[[Document]]"
   - "[[Epistemology]]"
@@ -52,13 +54,17 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Karl Marx]]"
+  - "[[Bronwyn Davies]]"
   - "[[Erica Fuchs]]"
   - "[[Mariana Mazzucato]]"
   - "[[Chalmers Johnson]]"
   - "[[Donald Stokes]]"
+  - "[[Milton Friedman]]"
 related_facts:
   - "[[Department of Defense]]"
+  - "[[Ford Foundation]]"
   - "[[Ministry of International Trade and Industry]]"
   - "[[CHIPS and Science Act]]"
   - "[[Inflation Reduction Act]]"
@@ -71,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-12
-updated: 2026-12-07
+updated: 2026-12-30
 ---
 
 ---
@@ -82,7 +88,7 @@ updated: 2026-12-07
 > - **代表贡献** 确立[[Developmental Network State|发展型网络国家]]理论，系统剖析[[Market Fundamentalism|市场原教旨主义]]对国家产业干预的政治遮蔽，提出将知识视为波兰尼式“虚构商品”并批判激进知识产权制度对跨组织技术协作的侵蚀。
 
 > [!citation-card] 埃文斯论布洛克对美国隐藏发展型国家的发掘
-> 彼得·埃文斯（Peter Evans）在 2007 年加利福尼亚大学伯克利分校研讨会上指出，布洛克的研究最具突破性的贡献在于打破了美国无产业政策的意识形态神话，准确将这一隐匿于[[Department of Defense|五角大楼]]、国家卫生研究院及跨部门法案之后的国家创新机器定性为“隐藏的发展型国家”。[[Argument_Block_2008_PS|(Block, 2008, p. 169)]]
+> 彼得·埃文斯（Peter Evans）在 2007 年加利福尼亚大学[[Edmund Burke|伯克]]利分校研讨会上指出，布洛克的研究最具突破性的贡献在于打破了美国无产业政策的意识形态神话，准确将这一隐匿于[[Department of Defense|五角大楼]]、国家卫生研究院及跨部门法案之后的国家创新机器定性为“隐藏的发展型国家”。[[Argument_Block_2008_PS|(Block, 2008, p. 169)]]
 >
 > *Peter Evans suggested the phrase—hidden developmental state—to capture how the U.S. Federal government dramatically expanded its capacity to finance and support the private sector while partisan logic rendered it invisible to public debate.*
 
@@ -91,8 +97,8 @@ updated: 2026-12-07
 > [!timeline] 生平与职涯
 > - **1947** 出生于美国。后于哥伦比亚大学获得学士学位，并在加利福尼亚大学伯克利分校获得社会学博士学位。
 > - **1970s–1980s** 任教于宾夕法尼亚大学社会学系，期间发表经典著作《国家权力的根基》（*The Roots of International Economic Disorder*, 1977）与《[[Country Ownership|国家自主性]]的唯物主义理论》（1977），成为新[[Karl Marx|马克思]]主义与韦伯主义国家自主性理论论战的核心代表人物之一。
-> - **1990s** 转任加利福尼亚大学戴维斯分校社会学系教授，深耕经济社会学与福利国家转型研究，系统重访卡尔·波兰尼的《大转型》，推动经济社会学“嵌入性”概念的当代复兴。
-> - **2000s** 在福特基金会与长景研究所资助下，聚焦美国联邦研发投资与产业政策，于 2008 年在《Politics & Society》发表标志性文章《逆流而上：美国[[Developmental Network State|隐藏的发展型国家]]的崛起》，正式奠定发展型网络国家（DNS）理论。[[Argument_Block_2008_PS|(Block, 2008, pp. 169–170)]]
+> - **1990s** 转任加利福尼亚大学[[Bronwyn Davies|戴维斯]]分校社会学系教授，深耕经济社会学与福利国家转型研究，系统重访卡尔·波兰尼的《大转型》，推动经济社会学“嵌入性”概念的当代复兴。
+> - **2000s** 在[[Ford Foundation|福特基金会]]与长景研究所资助下，聚焦美国联邦研发投资与产业政策，于 2008 年在《Politics & Society》发表标志性文章《逆流而上：美国[[Developmental Network State|隐藏的发展型国家]]的崛起》，正式奠定发展型网络国家（DNS）理论。[[Argument_Block_2008_PS|(Block, 2008, pp. 169–170)]]
 > - **2010s–至今** 与玛格丽特·萨默斯（Margaret Somers）合著《[[Market Fundamentalism|市场原教旨主义]]的权力》（*The Power of Market Fundamentalism*, 2014），持续介入美国当代产业战略、民主问责与累进资本税制改革的公共辩论。
 
 ---
@@ -106,7 +112,7 @@ updated: 2026-12-07
 >   - **代表著作** *Towards a New Understanding of Economic Modernity* (2002); *Swimming Against the Current: The Rise of a [[Developmental Network State|Hidden Developmental State]] in the United States* (2008)。[[Argument_Block_2008_PS|(Block, 2008, pp. 169–206)]]
 >   - **关键概念／方法** [[Developmental Network State|发展型网络国家]]、[[Market Fundamentalism|市场原教旨主义]]、虚构商品、[[Pasteur's Quadrant|巴斯德象限]]。
 >   - **阶段转向** 全面转向对美国科技创新体制的政治经济学实证考察，揭示国家隐形介入与意识形态神话的断裂。
-> - **2010s–至今 — 市场原教旨主义批判与进步主义产业治理** 剖析自由放任思想如何以“自然法则”伪装固化社会不平等；主张重构[[Public-Private Partnership|公私伙伴关系]]，将发展型国家工具导向应对气候危机与消除不平等的民主议程。
+> - **2010s–至今 — 市场原教旨主义批判与进步主义产业治理** 剖析自由放任思想如何以“[[Natural Order|自然法则]]”伪装固化社会不平等；主张重构[[Public-Private Partnership|公私伙伴关系]]，将发展型国家工具导向应对气候危机与消除不平等的民主议程。
 >   - **代表著作** *The Power of Market Fundamentalism: Karl Polanyi's Critique* (with Margaret Somers, 2014); *Democratizing Finance* (with Robert Hockett, 2022)。
 >   - **关键概念／方法** 市场自然主义、民主金融、社会伙伴模型。
 >   - **阶段转向** 从体制诊断走向具体的[[Institutional Displacement|制度替代]]方案与进步主义政策设计。
@@ -125,12 +131,12 @@ updated: 2026-12-07
 > 欧美高科技公共干预不同于战后东亚以[[Ministry of International Trade and Industry|日本通商产业省]]（[[Ministry of International Trade and Industry|MITI]]）为代表的科层发展型国家（DBS）。在后工业知识经济中，[[Pasteur's Quadrant|巴斯德象限]]内的前沿探索具有高度不确定性，依靠集中部委自上而下挑选赢家的模式难以适应分散化创新需求，由此催生了依托去中心化专业机构与公私跨界协同的发展型网络国家（DNS）。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
 >
 > > [!thesis-quote] *Swimming Against the Current*（2008）
-> > 这一时期支持民用技术的美国国家机构与当年在[[Ministry of International Trade and Industry|日本]]发挥核心作用的“发展型国家”机构截然不同……后工业转型使早期的科层模式难以为继，技术创新需要去中心化网络与协同倡议，远离自上而下的科层指令。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
+> > 这一时期支持民用技术的美国国家机构与当年在日本发挥核心作用的“发展型国家”机构截然不同……后工业转型使早期的科层模式难以为继，技术创新需要去中心化网络与协同倡议，远离自上而下的科层指令。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
 > >
 > > *The state agencies that supported civilian technologies in this era are fundamentally different from the agencies that were central to the 'developmental state' in Japan... the postindustrial transition has made that earlier model obsolete. Innovation requires decentralized networks and collaborative initiatives rather than top-down bureaucratic direction.*
 
 > [!person-thesis] 主张三｜知识具有非商品属性，激进知识产权排他主张阻碍跨组织科研协同
-> 受市场原教旨主义影响，美国发展型网络国家倾向于将知识等同于普通商业商品，催生了严苛的知识产权专有体制。然而知识有别于普通商品，排他性产权争夺会令合作方担忧丧失知识所有权而放弃跨企业研发协同，伤害科学共同体赖以存续的开放交流；唯有破除知识商品化障碍并将公帑投入与公众收益、劳工技能及民主问责绑定，国家创新能力方能服务于包容性繁荣。[[Argument_Block_2008_PS|(Block, 2008, pp. 193–204)]]
+> 受市场原教旨主义影响，美国发展型网络国家倾向于将知识等同于普通商业商品，催生了严苛的知识产权专有体制。然而知识有别于普通商品，排他性产权争夺会令合作方担忧丧失知识所有权而放弃跨企业研发协同，伤害科学共同体赖以存续的开放交流；唯有破除知识[[Commodification|商品化]]障碍并将公帑投入与公众收益、劳工技能及民主问责绑定，国家创新能力方能服务于包容性繁荣。[[Argument_Block_2008_PS|(Block, 2008, pp. 193–204)]]
 >
 > > [!thesis-quote] *Swimming Against the Current*（2008）
 > > 知识有别于商品，激进的专有产权主张威胁着科学共同体赖以维系的开放辩论与交流。担忧其他合作方攫取任何新产生知识的所有权，往往成为阻遏跨企业研发合作的有力障碍。[[Argument_Block_2008_PS|(Block, 2008, pp. 196–197)]]
@@ -155,7 +161,7 @@ updated: 2026-12-07
 > - **制度对照／理论对话** [[Chalmers Johnson|查默斯·约翰逊]]（Chalmers Johnson） — 奠定东亚科层发展型国家（DBS）理论，布洛克将其作为后工业去中心化创新环境下发展型网络国家（DNS）的历史对照。
 > - **[[Epistemology|认识论]]先驱** [[Donald Stokes|唐纳德·斯托克斯]]（Donald Stokes） — 提出[[Stokes' Quadrant Model of Scientific Research|巴斯德象限模型]]，布洛克以此作为解释后工业高科技创新既探索基础规律又攻关现实应用的认识论基石。
 > - **思想渊源** 卡尔·波兰尼（Karl Polanyi） — 提出虚构商品与双重运动理论，布洛克将其扩展至知识产权[[Alienation|异化]]批判与当代[[Market Fundamentalism|市场原教旨主义]]分析。
-> - **批评者／对话者** 米尔顿·弗里德曼（Milton Friedman） — 自由市场芝加哥学派代表人物，布洛克将其《自由选择》中否认国家资助科学正当性的论述作为[[Market Fundamentalism|市场原教旨主义]]教条的典型靶子予以剖析。
+> - **批评者／对话者** [[Milton Friedman|米尔顿·弗里德曼]]（Milton Friedman） — 自由市场芝加哥学派代表人物，布洛克将其《自由选择》中否认国家资助科学正当性的论述作为[[Market Fundamentalism|市场原教旨主义]]教条的典型靶子予以剖析。
 > - **理论修正者** [[Erica Fuchs]] — 继承其 DNS [[Analytic Framework|分析框架]]，但修正了其将公共代理人视为消极中介撮合者的视角，论证了国家主动引导[[Technological Trajectories|技术轨道]]的研判效能。
 
 ---

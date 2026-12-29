@@ -10,7 +10,7 @@ title: "Argument_McKnight_2020_Discourse"
 argument_key: "Argument_McKnight_2020_Discourse"
 argument_display_title: "Seven reasons to question the hegemony of Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 54
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Standardized Tests]]"
   - "[[Phronesis]]"
+  - "[[Commodification]]"
   - "[[Lesson Study]]"
   - "[[Artefact]]"
   - "[[Success Criteria]]"
@@ -97,7 +98,7 @@ sources:
 part_of: ""
 status: active
 created: "2026-05-02"
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 > [!question]
@@ -225,7 +226,7 @@ updated: 2026-12-18
 ---
 
 > [!claim|step] 论证步骤三　“可见的学习”靠商业品牌压制异议，把教师智慧卖回给教师
-> VL 崇拜的核心在于品牌资产与商业运作，服务于品牌扩张与市场变现，而非师生本身。它通过商标与专利护栏封堵异议，将教师[[Phronesis|实践智慧]]商品化后回售给学校，同时把难以货币化的关怀伦理贬为女性化的次要附属品。
+> VL 崇拜的核心在于品牌资产与商业运作，服务于品牌扩张与市场变现，而非师生本身。它通过商标与专利护栏封堵异议，将教师[[Phronesis|实践智慧]][[Commodification|商品化]]后回售给学校，同时把难以货币化的关怀伦理贬为女性化的次要附属品。
 
 > [!sub-claim] 3. 商标化的商业体系抽走教师经验，培训严格照本宣科、禁止分享课堂故事
 

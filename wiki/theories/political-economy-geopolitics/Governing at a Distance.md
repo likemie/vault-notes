@@ -11,7 +11,7 @@ aliases:
 summary: "起源于福柯治理术谱系并经罗斯、米勒与拉图尔发展、在批判教育社会学与拓扑学中深化的空间治理理论，指权力不依赖直接行政命令或物理在场，而是通过将宏观政治抱负转译为技术标准、计算中心、不变移动物与自适应数据基础设施，在“远处”重塑主体认知与微观实践的非接触式权力机制。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 56
+theory_related_count: 57
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -52,6 +52,7 @@ related_concepts:
   - "[[Grandes Ecoles]]"
   - "[[Decentralised Cooperation]]"
   - "[[Output-Oriented Governance]]"
+  - "[[Commodification]]"
   - "[[Educational Brokerage Agency]]"
 related_theories:
   - "[[Governmentality]]"
@@ -87,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-09
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -205,7 +206,7 @@ updated: 2026-12-29
 > > [!axis] 技术中立效能 vs 霸权权力隐藏
 > > 争论远处治理输出的标准化数据是促进[[Decentralised Cooperation|去中心化合作]]的“中立公共产品”，还是掩盖西方中心主义与新自由主义渗透的“政治护身符”。
 > > - **理性主义立场** 强调数据基准为发展中国家与地方学校提供了低成本诊断工具，促进了[[Output-Oriented Governance\|循证治理]]与公平质量改进。
-> > - **批判政治经济学立场** 批评远处治理在科学外衣下将教育去政治化，抹杀了不平等权力结构并将公共品彻底商品化。（[[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]]）
+> > - **批判政治经济学立场** 批评远处治理在科学外衣下将教育去政治化，抹杀了不平等权力结构并将公共品彻底[[Commodification|商品化]]。（[[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]]）
 >
 > > [!axis] 拓扑有效整合 vs 地方文化主权虚化
 > > 探讨拓扑[[Data Infrastructure\|数据基础设施]]是否实质掏空了地方分权与联邦民主宪制。

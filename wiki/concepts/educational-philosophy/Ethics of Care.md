@@ -9,10 +9,10 @@ aliases:
 summary: "以关系性回应、对人的忠实与维护关怀共同体为核心规范的伦理取向；在教育领域强调教学根植于地方情境与师生情感联结，常被标准化产出导向、市场化与技术理性视为女性化且难以变现的次要面向。"
 type: concept
 domain: "educational-philosophy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - ethics-of-care
   - relational-pedagogy
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Phronesis]]"
   - "[[Implementation Fidelity]]"
+  - "[[Commodification]]"
   - "[[Student Attitude]]"
   - "[[Visible Learning]]"
   - "[[Knowledge Production]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-12-08
 > |---|---|---|
 > | **“忠实”的指向** | 对具体学生与关怀共同体的忠诚（fidelity to persons） | 对外部抽象概念、[[Meta-analysis\|元分析]]脚本与操作清单的效忠 |
 > | **知识控制中心** | 教室现场、地方情境与师生/校本协作 | 大学学者、统计权威与商业化培训品牌 |
-> | **可测量与可商品化程度** | 爱、同僚情谊与慷慨难以测量与货币化 | 可封装为商标化课程包、认证体系与全球培训商品 |
+> | **可测量与可[[Commodification\|商品化]]程度** | 爱、同僚情谊与慷慨难以测量与货币化 | 可封装为商标化课程包、认证体系与全球培训商品 |
 > | **对情感与性别的[[Student Attitude\|态度]]** | 承认关系性与情感照护的教育核心价值 | 将情感视为偏离科学确定性的女性化次要附属品 |
 
 ---

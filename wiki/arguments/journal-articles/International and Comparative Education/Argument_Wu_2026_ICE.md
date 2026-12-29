@@ -7,7 +7,7 @@ title: "Argument_Wu_2026_ICE"
 argument_key: "Argument_Wu_2026_ICE"
 argument_display_title: "教育知识的全球迁移与重构——以“可见的学习”为例"
 argument_kind: "journal-article"
-argument_related_count: 84
+argument_related_count: 87
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -41,7 +41,9 @@ related_concepts:
   - "[[Assemblage]]"
   - "[[Policy Network]]"
   - "[[Champ]]"
+  - "[[Commodification]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Balanced Pedagogy]]"
   - "[[Neoliberalism]]"
   - "[[Cult of the Guru]]"
   - "[[School Leadership]]"
@@ -120,12 +122,13 @@ related_arguments:
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Laursen_2015_Paideia]]"
   - "[[Argument_Nordahl_2015_Paideia]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress]]"
 sources:
   - "[[sources/Wu_2026_ICE|Wu_2026_ICE]]"
 part_of:
 status: active
 created: 2026-12-13
-updated: 2026-12-17
+updated: 2026-12-30
 book_title: ""
 publication_place: ""
 publisher: ""
@@ -215,12 +218,12 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤二　[[Visible Learning|可见的学习]]在全球演化出政策嵌入、学术对话与商业驱动三种迁移路径
-> 基于八个国家及地区的经验材料，可见的学习在全球学术与实践[[Champ|场域]]中形成三种传播路径，分别体现强连接网络的直接政策转化、地方学术空间的批判性中介转译以及跨国教育企业的商品化扩散。
+> 基于八个国家及地区的经验材料，可见的学习在全球学术与实践[[Champ|场域]]中形成三种传播路径，分别体现强连接网络的直接政策转化、地方学术空间的批判性中介转译以及跨国教育企业的[[Commodification|商品化]]扩散。
 
 > [!sub-claim] 1. 英语国家借强连接关系网快速将理念写入政策，也引发监控化质疑
 
 > [!case] 英语国家的政策嵌入案例
-> - **新西兰（发源地与制度试验场）** [[John Hattie|哈蒂]]的学术生涯主要在奥克兰大学与墨尔本大学度过；21 世纪初新西兰教育政策转向循证导向，哈蒂主导开发的教学与学习评价工具（[[Assessment Tools for Teaching and Learning]], asTTle）与其推动的国家教育成绩证书考试（National Certificate of Educational Achievement, NCEA）共同构成国家质量监测体系。政策焦点从家庭影响、学校结构与硬件设施转向教师专业发展、新型测试与教育技术。[[Education Review Office|新西兰教育审查办公室]]将探究模式纳入教师发展体系（Education Review Office, 2018），教育部报告引述哈蒂排名强调“校内教师有效性差异是影响学生学习的最大单一因素”（Education Review Office, 2015），2022 年转向知识导向的课程改革反对过度[[Constructivist Paradigm|建构主义]]、转向平衡教学观，同样被认为与这一理念有关。学者凯文·斯迈思（Kelvin Smythe）批评其商业化倾向与为[[Neoliberalism|新自由主义]]改革背书。
+> - **新西兰（发源地与制度试验场）** [[John Hattie|哈蒂]]的学术生涯主要在奥克兰大学与墨尔本大学度过；21 世纪初新西兰教育政策转向循证导向，哈蒂主导开发的教学与学习评价工具（[[Assessment Tools for Teaching and Learning]], asTTle）与其推动的国家教育成绩证书考试（National Certificate of Educational Achievement, NCEA）共同构成国家质量监测体系。政策焦点从家庭影响、学校结构与硬件设施转向教师专业发展、新型测试与教育技术。[[Education Review Office|新西兰教育审查办公室]]将探究模式纳入教师发展体系（Education Review Office, 2018），教育部报告引述哈蒂排名强调“校内教师有效性差异是影响学生学习的最大单一因素”（Education Review Office, 2015），2022 年转向知识导向的课程改革反对过度[[Constructivist Paradigm|建构主义]]、转向[[Balanced Pedagogy|平衡教学]]观，同样被认为与这一理念有关。学者凯文·斯迈思（Kelvin Smythe）批评其商业化倾向与为[[Neoliberalism|新自由主义]]改革背书。
 > - **澳大利亚（[[PISA|国际学生评估项目]]危机与[[Cult of the Guru|哈蒂崇拜]]）** 面对国际学生评估项目（Programme for International Student Assessment, PISA）成绩持续走低引发的教育危机，2011 年哈蒂出任墨尔本大学教育研究生院主任后推动澳大利亚研究协会投入 1,600 万澳元成立学习科学研究中心，2014 年执掌澳大利亚[[School Leadership|学校领导]]和教学研究所（[[Australian Institute for Teaching and School Leadership]], AITSL）后使[[Effect Size|效应量]]与反馈成为教育界共同语言。墨尔本大学将其理念引入教师选拔系统（Teacher Selector）、列为师训核心读物并开发实时[[Transcription in Qualitative Research|转录]]付费应用可见的课堂；维多利亚州、新南威尔士州与昆士兰州推出高影响教学策略，通过绩效问责与财政激励联动将效应量转化为教学技术标准；2015 年纪录片《学校革命》借坎布里亚学院（Kambrya College）的媒体叙事将其塑造为学校转型的万能公式。《澳大利亚金融评论》将其评为教育界最有权势人物，形成[[Cult of the Guru|哈蒂崇拜]]；[[Scott Eacott|斯科特·伊科特]]（Scott Eacott）则警告过度依赖单一框架限制实践多样性，将其视为[[Neo-Taylorism|新泰勒主义]]的复兴（[[Argument_Eacott_2017_SLM|Eacott, 2017]]）。
 > - **英国（商业培训与循证资助生态共振）** 英国最大教师专业发展机构[[Osiris Educational|奥西里斯教育]]（Osiris Educational）推动商业化运作；[[Sutton Trust|萨顿信托]]于 2011 年创立教育赋能基金会（[[Education Endowment Foundation]], EEF），获[[Department for Education|英国教育部]] 1.25 亿英镑资助，每年协助指导分配超 25 亿英镑弱势儿童教育经费。杜伦大学开发的教学工具包采用类似[[Meta-analysis|元分析]]综合筛选 33 项干预措施，被称为精要版哈蒂排名。2016 年政府白皮书《教育卓越无处不在》将 EEF 元分析列为高质量证据典型（UK Department for Education, 2016），2017 年《[[Evidence-Based Teaching|循证教学]]：英格兰进展[[Evaluation Research|评估研究]]》中哈蒂是唯一被指名为可靠证据来源的个人研究者（[[Argument_Bainbridge_2022_ROE|Bainbridge et al., 2022]]）。但 EEF 资助的可见的课堂[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）未能显著改善[[Academic Achievement|学业成就]]甚至产生负面影响，使其被质疑为一种监控工具（[[Argument_Sanders_2021_EEF|Sanders et al., 2021]]）。
 
@@ -237,7 +240,7 @@ issuing_organization: ""
 > [!case] 北美的商业驱动案例
 > - **品牌矩阵与市场扩张** 世哲出版公司（SAGE Publications, SAGE）子公司科温出版社于 2013 年获“可见的学习+”北美独家合作权、2018 年完成全面收购；组织[[Douglas Fisher|道格拉斯·费舍]]（Douglas Fisher）与[[Nancy Frey|南希·弗雷]]（Nancy Frey）将其拓展至读写、数学、科学、社会科等学科，[[Lea Waters|莉亚·沃特斯]]（Lea Waters）开拓学生身心健康领域，形成系列丛书、年度国际会议与在线订阅资源库矩阵，将复杂理论标准化、模块化与可复制化。
 > - **联邦经费合规与美国体系免疫** 美国自 1990 年代起通过《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]（No Child Left Behind Act, NCLB）》与《[[Every Student Succeeds Act|每个学生成功法]]案（Every Student Succeeds Act, ESSA）》建立将循证研究与问责及经费分配绑定的体系，并设有[[Effective Teaching|有效教学]]策略网（[[What Works Clearinghouse]], WWC）、[[Best Evidence Encyclopedia|最佳证据百科全书]]（Best Evidence Encyclopedia, BEE）与[[Evidence for ESSA]]等评级机构，但机构间评级一致性较低。夏威夷州利华德学区（Leeward District）自 2015 年起将 ESSA 第一类资助（[[Title I of the Elementary and Secondary Education Act|Title I]]）经费及疫情期间中小学紧急救济金用于支持“可见的学习+”，使其成为夏威夷州教育部采购优先选项。因纳入标准比 WWC 严格 RCT 更宽松，堪萨斯州教育部将其列为与 WWC 同等权威的一般性补充资源，但整体对美国学术与政策议程影响有限。
-> - **去政治化策略与教育[[Side Effects|副作用]]警示** 通过将教育改革框定为技术问题与效率提升，“可见的学习+”回避政治争议与价值冲突，使不同政治立场教育者均能接受。堪萨斯大学[[Yong Zhao|赵勇]]（Yong Zhao）教授指出教育干预如同药物，在时间和资源恒定下过度聚焦学业成就可能挤占好奇心与探究精神的培养空间（Zhao, 2018）。
+> - **去政治化策略与教育[[Side Effects|副作用]]警示** 通过将教育改革框定为技术问题与效率提升，“可见的学习+”回避政治争议与价值冲突，使不同政治立场教育者均能接受。堪萨斯大学[[Yong Zhao|赵勇]]（Yong Zhao）教授指出教育干预如同药物，在时间和资源恒定下过度聚焦学业成就可能挤占好奇心与探究精神的培养空间（[[Argument_Zhao_2018_TeachersCollegePress|Zhao, 2018]]）。
 
 > [!warrant] [[Transnational Education|跨国教育]]公司突破了比奇五种关系性空间模型的行动者边界
 > 商业驱动模式呈现出比奇五种关系性空间模型未能充分涵盖的关键行动者，即以科温出版社为代表的跨国教育公司。该类企业绕过民族国家这一传统权力中心，直接连接全球学术空间、地方学者与教育机构，使行动者之间的联结建立在功能交换逻辑之上：地方学术空间生产可售知识、企业提供循证专业发展服务获取市场份额、学校购买服务满足联邦资金合规要求，联邦政府则通过资金导向间接实现教育标准化目标。

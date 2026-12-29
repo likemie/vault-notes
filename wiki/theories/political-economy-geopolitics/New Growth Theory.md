@@ -7,10 +7,10 @@ aliases:
 summary: "将知识积累、技术创新与人力资本投资从传统外生假定转变为经济系统内生核心引擎的经济学理论。论证创意与知识具有非竞争性与收益递增特征，打破资本边际报酬递减规律；驱动全球教育治理向学习型经济、实用操作技能与终身学习全面转向。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 39
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 42
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/economics
   - knowledge-economy
@@ -43,7 +43,9 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Technology Transfer]]"
+  - "[[Civic Virtue]]"
   - "[[National Competitive Advantage]]"
+  - "[[Commodification]]"
   - "[[Academic Freedom]]"
   - "[[Intellectual Capital]]"
   - "[[New Quality Productive Forces]]"
@@ -63,10 +65,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
   - "[[Argument_Zong_Fan_Wang_2026_EduEcon]]"
+  - "[[Argument_Zhao_Liu_2026_EDR]]"
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -139,7 +142,7 @@ updated: 2026-12-20
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---|:---|:---|:---|
 > | 命题一：知识内生积累与溢出（Romer, 1986） | **[[Knowledge Production\|知识生产]]与研发支持** 国家是否将教育科研视作内生增长引擎？ | 研发投入占GDP比重、高校专利授权与产学研合作基金。 | 若科研政策高度强调商业转化收益，表明遵循内生增长[[Paradigm\|范式]]；但不能推断其必然促进基础人文学科发展。 |
-> | 命题二：[[Human Capital Theory\|人力资本]]升级与[[Competitiveness\|竞争力]]（OECD, 1996c） | **技能结构与劳动力灵活度** 教育政策如何定义劳动力合格标准？ | 国家技能战略、[[Lifelong Learning\|终身学习]]资助计划、ICT与[[STEM Education\|STEM]]课程比重。 | 若官方强调适应性与国际竞争力指标，支持人力资本导向；若仅强调公民美德与文化传承则反映替代性价值。 |
+> | 命题二：[[Human Capital Theory\|人力资本]]升级与[[Competitiveness\|竞争力]]（OECD, 1996c） | **技能结构与劳动力灵活度** 教育政策如何定义劳动力合格标准？ | 国家技能战略、[[Lifelong Learning\|终身学习]]资助计划、ICT与[[STEM Education\|STEM]]课程比重。 | 若官方强调适应性与国际竞争力指标，支持人力资本导向；若仅强调[[Civic Virtue\|公民美德]]与文化传承则反映替代性价值。 |
 > | 命题三：操作技能与学习型经济（Foray & Lundvall, 1996） | **课程形态与测评导向** 教学评价偏向[[Theoretical Knowledge\|理论知识]]还是实践操作？ | 课程标准对“能力/素养”与“学科知识”的表述权重；[[PISA]]等应用型题型占比。 | 若评价脱离纯理论记忆并侧重跨情境[[Problem Solving\|问题解决]]，契合操作技能转向；反之则保留传统学科理性范式。 |
 
 ---
@@ -147,7 +150,7 @@ updated: 2026-12-20
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 解释工业化国家在面临传统制造业外流时，如何通过升级高科技研发、知识密集型服务业与高等教育扩招来重塑[[National Competitive Advantage|国家竞争优势]]。
 > - **成立条件** 依赖于健全的知识产权保护、高效的风险资本市场、灵活的劳动力制度以及高水平的基础科学教育基础。
-> - **解释不足** 忽视了知识过度商品化对[[Academic Freedom|学术自由]]与基础理论研究的挤压；对全球数字知识垄断与知识帝国主义剥夺发展中国家的机制缺乏批判自省。
+> - **解释不足** 忽视了知识过度[[Commodification|商品化]]对[[Academic Freedom|学术自由]]与基础理论研究的挤压；对全球数字知识垄断与知识帝国主义剥夺发展中国家的机制缺乏批判自省。
 > - **转化困难** 知识存量与外溢效应在经验实证中极难精确测度，易导致政策制定者以文凭扩张和短期项目产出简单替代真正的[[Intellectual Capital|智力资本]]积累。
 > - **不能直接推出** 理论证明了知识投资对长期经济增长的必要性，但不能直接推导出“教育系统的一切活动都必须屈从于商业利润与市场效率”。
 

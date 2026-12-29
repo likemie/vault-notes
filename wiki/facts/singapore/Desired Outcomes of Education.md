@@ -11,7 +11,7 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 30
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -31,10 +31,13 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Whole Person Education]]"
   - "[[Ability-Driven Education]]"
+  - "[[Global Perspectives]]"
+  - "[[Intercultural Understanding]]"
   - "[[Learner Autonomy]]"
   - "[[Educational Expectations]]"
   - "[[Formative Assessment]]"
   - "[[Curriculum Alignment]]"
+  - "[[Civic Obligation]]"
   - "[[University Motto]]"
   - "[[Quality Education]]"
   - "[[Grand Theory]]"
@@ -63,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-12-07
+updated: 2026-12-30
 ---
 
 ---
@@ -80,9 +83,9 @@ updated: 2026-12-07
 > 政策通过构建全周期分阶段的[[21st Century Skills and Competencies Discourse|核心素养]]指标网络，将[[Whole Person Education|全人教育]]理念转化为可操作、可培育的价值观、技能与态度规格，确立多元评价导向以引领[[Ability-Driven Education|能力驱动型教育]]的微观落实。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 60–61)]]
 
 > [!policy-design] 政策设计
-> - **政策目标** 克服过度智育应试片面性，培养全面发展的整全个体（the whole child），为国家经济繁荣与多元族群团结培育兼具全球视野与本土忠诚的卓越公民。
+> - **政策目标** 克服过度智育应试片面性，培养全面发展的整全个体（the whole child），为国家经济繁荣与多元族群团结培育兼具[[Global Perspectives|全球视野]]与本土忠诚的卓越公民。
 > - **适用对象** 全体在校青少年学童及负责育人与评价实践的中小学教职人员。
-> - **政策工具** 设立梯级期望成果矩阵，在小学阶段强调道德明辨、团队合作与求知欲；中学阶段强化自我反思、逆境韧性与关爱社会；高中阶段侧重领袖气质、独立批判思维与跨文化理解；最终在 2009 年凝练为四大支柱形象：自信的人（Confident Person）、[[Learner Autonomy|自主学习]]者（Self-directed Learner）、积极贡献者（Active Contributor）与热心公民（Concerned Citizen）。
+> - **政策工具** 设立梯级期望成果矩阵，在小学阶段强调道德明辨、团队合作与求知欲；中学阶段强化自我反思、逆境韧性与关爱社会；高中阶段侧重领袖气质、独立批判思维与[[Intercultural Understanding|跨文化理解]]；最终在 2009 年凝练为四大支柱形象：自信的人（Confident Person）、[[Learner Autonomy|自主学习]]者（Self-directed Learner）、积极贡献者（Active Contributor）与热心公民（Concerned Citizen）。
 > - **约束机制** 要求各科统编教学大纲与校本特色项目必须对齐期望成果，并作为学校卓越成就模型（SEM）中“学生综合素质发展”维度的外部督导指标。
 
 > [!citation-card] 全人教育意图与能力驱动课程的对接
@@ -108,7 +111,7 @@ updated: 2026-12-07
 
 > [!pathways] 实施路径
 > - **显性[[Curriculum Alignment|课程对齐]]** 改革语文、数学、科学与社会科大纲，强制要求教案设计体现批判思考、沟通协作与道德两难讨论。
-> - **课外经历融通** 强制推行联课活动（[[Corrected Covered Area|CCA]]）与社区参与计划（[[Complex Instruction Programme|CIP]]），作为达成团队合作、韧性与公民责任的法定必修学分。
+> - **课外经历融通** 强制推行联课活动（[[Corrected Covered Area|CCA]]）与社区参与计划（[[Complex Instruction Programme|CIP]]），作为达成团队合作、韧性与[[Civic Obligation|公民责任]]的法定必修学分。
 > - **全系统文化浸润** 将核心成果提炼为校园仪式、[[University Motto|校训]]精神与师生共同语言，引导学生超越唯分数论。
 
 ---

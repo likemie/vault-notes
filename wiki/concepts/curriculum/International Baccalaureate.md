@@ -9,7 +9,7 @@ aliases:
 summary: "从国际学校共同资格发展而来的跨国课程与质量保障体系，通过课程核心、考试评价、区域支持和公共治理协调共同标准与地方实施。"
 type: concept
 domain: "curriculum"
-related_count: 113
+related_count: 114
 related_level: 11
 related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Inquiry-Based Learning]]"
   - "[[Academic Achievement]]"
   - "[[Critical Thinking]]"
+  - "[[Civic Obligation]]"
   - "[[Academic Self-Concept]]"
   - "[[Constructivist Paradigm]]"
   - "[[Chinese Learner]]"
@@ -139,7 +140,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -246,7 +247,7 @@ updated: 2026-12-29
 > **教育效能** 相关研究把 [[Theory of Knowledge|TOK]]、EE 与 [[Chinese Academy of Sciences|CAS]] 视为连接学术学习、反思、自主研究和社会参与的机制。现有结果多为观察性比较或参与者报告，能够说明关联和可能机制，不能把差异全部归因于课程。
 
 > [!claim] Metli, A. & Akış, D.
-> **核心组件承担不同但互补的教育功能** EE 与独立思考、[[Inquiry-Based Learning|探究学习]]和大学平均绩点（Grade Point Average，[[Academic Achievement|GPA]]）相关；TOK 帮助学生反思[[Knowledge Building Theory|知识建构]]并练习[[Critical Thinking|批判性思维]]；CAS 经验则与服务伦理、自信和公民责任感相关。三者需要相互联系，单独完成任务不等于形成整体学习。[[Argument_Metli_2022_IJEdReform|(Metli & Akış, 2022, pp. 220–221)]]
+> **核心组件承担不同但互补的教育功能** EE 与独立思考、[[Inquiry-Based Learning|探究学习]]和大学平均绩点（Grade Point Average，[[Academic Achievement|GPA]]）相关；TOK 帮助学生反思[[Knowledge Building Theory|知识建构]]并练习[[Critical Thinking|批判性思维]]；CAS 经验则与服务伦理、自信和[[Civic Obligation|公民责任]]感相关。三者需要相互联系，单独完成任务不等于形成整体学习。[[Argument_Metli_2022_IJEdReform|(Metli & Akış, 2022, pp. 220–221)]]
 
 > [!claim] Cole, D. R. et al.
 > **年级和项目组之间存在表现差异** 澳大利亚样本中，12 年级学生的[[Critical Thinking Strategies Scale|批判性思维策略量表]]（Critical Thinking Strategies Scale，CTSS）得分显著高于 11 年级学生；DP 毕业生的澳大利亚高等教育入学排名（Australian Tertiary Admission Rank，ATAR）与[[Academic Self-Concept|学术自我概念]]也高于非 DP 毕业生。横断比较和便利样本无法排除学生选择、学校差异及整个 DP 的共同作用，结果不能单独证明 TOK 的因果效果。[[Argument_Cole_2015_AJE|(Cole et al., 2015, pp. 254–258)]]

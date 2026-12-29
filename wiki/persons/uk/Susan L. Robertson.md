@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 28
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 30
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "c. 1955"
 died: ""
 lifespan: "c. 1955–至今"
@@ -23,7 +23,9 @@ tags:
   - globalization
   - region/uk
 related_concepts:
+  - "[[Educational Space]]"
   - "[[Educational Privatisation]]"
+  - "[[Commodification]]"
   - "[[Anticipatory Governance]]"
   - "[[Promissory Legitimacy]]"
   - "[[Neoliberalism]]"
@@ -60,14 +62,14 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-29
-updated: 2026-12-09
+updated: 2026-12-30
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 英国批判教育社会学家、全球化理论家，剑桥大学教育学讲席教授（Professor of Sociology of Education），学术期刊《全球化、社会与教育》（*Globalisation, Societies and Education*, GSE）创刊主编。
-> - **核心角色** 全球教育空间政治经济学研究的重要学者；在揭示[[World Trade Organization|世界贸易组织]]（WTO）《[[GATS and Trade in Education Services|服务贸易总协定]]》（GATS）推进全球[[Educational Privatisation|教育私有化]]与商品化的同时，近年联合[[Jason Beech|杰森·比奇]]剖析[[OECD]]运用未来情景建模开展[[Anticipatory Governance|预期治理]]并获取全球[[Promissory Legitimacy|承诺合法性]]的时空政治机制。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 195)]]
+> - **核心角色** 全球[[Educational Space|教育空间]]政治经济学研究的重要学者；在揭示[[World Trade Organization|世界贸易组织]]（WTO）《[[GATS and Trade in Education Services|服务贸易总协定]]》（GATS）推进全球[[Educational Privatisation|教育私有化]]与[[Commodification|商品化]]的同时，近年联合[[Jason Beech|杰森·比奇]]剖析[[OECD]]运用未来情景建模开展[[Anticipatory Governance|预期治理]]并获取全球[[Promissory Legitimacy|承诺合法性]]的时空政治机制。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 195)]]
 > - **代表贡献** 与[[Roger Dale|罗杰·戴尔]]及哈维尔·博纳尔共同创建“[[Pluri-Scalar Governance|多标度教育治理]]”三维[[Analytic Framework|分析框架]]；论证教育从国家公共品向全球贸易服务的体制嬗变；剖析[[Neoliberalism|新自由主义]]对教师劳动过程与专业身份的重构；揭示国际组织借“虚构预期”巩固全球教育政策空间的运作机制。
 
 > [!citation-card] [[Robert Arnove|阿诺夫]]论罗伯逊对服务贸易总协定的关键研究

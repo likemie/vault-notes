@@ -4,15 +4,17 @@ aliases: [爱国主义教育, 爱国教育, education for patriotism]
 summary: "培养地方文化归属和国家公民责任的教育，两种忠诚需要区分，并以跨文化理解限制排他与战争动员。"
 type: concept
 domain: "educational-philosophy"
-related_count: 6
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags: [theme/civic-education, theme/international-education]
 related_concepts:
   - "[[International Education]]"
+  - "[[Civic Obligation]]"
   - "[[International Understanding]]"
   - "[[Student Attitude]]"
+  - "[[Transnational Education]]"
 related_persons:
   - "[[Alec Peterson]]"
 related_arguments:
@@ -22,7 +24,7 @@ related_facts:
 confidence: medium
 status: draft
 created: 2026-10-07
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 
 ---
@@ -33,7 +35,7 @@ updated: 2026-12-14
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 地方文化的情感归属与国家公民的制度责任共同构成需要协调的教育内容。
 > - **用途** 分析国界变化、区域主义复兴和族群文化保留怎样改变归属教育，并判断[[International Education|国际教育]]能否节制排他和好战压力。
-> - **边界** 地方热爱不能直接等同于暴力排他，公民义务也不能直接等同于无条件服从；多层归属如何实施仍需具体教育安排。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, pp. 196–199)]]
+> - **边界** 地方热爱不能直接等同于暴力排他，[[Civic Obligation|公民义务]]也不能直接等同于无条件服从；多层归属如何实施仍需具体教育安排。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, pp. 196–199)]]
 
 > [!boundary]- 概念边界
 > - 不等于 暴力排他或无条件服从 — 地方文化热爱与暴力分离主义之间存在实质界限，国家公民责任同样保留审慎判断与节制空间。
@@ -116,7 +118,7 @@ updated: 2026-12-14
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[International Education]] | 概念 | 作为制衡力量节制好战情绪，并与国家公民责任相容的跨国教育形态。 |
+> | [[International Education]] | 概念 | 作为制衡力量节制好战情绪，并与国家公民责任相容的[[Transnational Education\|跨国教育]]形态。 |
 > | [[International Understanding]] | 概念 | 为地方与国家归属提供对他者共同体的理解与制衡视角。 |
 > | [[Alec Peterson]] | 人物 | 系统区分地方文化归属与国家公民忠诚并提出多层归属设想的教育学者。 |
 > | [[International School of Geneva]] | 事实 | 校长 René Lejeune 提供的阿尔萨斯三代征召案例支撑了文化根源与国家归属的历史区分。 |

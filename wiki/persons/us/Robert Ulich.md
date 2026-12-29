@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 48
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 50
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "1890"
 died: "1977"
 lifespan: "1890–1977"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Democratic Education]]"
   - "[[Paideia]]"
   - "[[Presence]]"
+  - "[[Civic Obligation]]"
   - "[[Moral Reasoning]]"
   - "[[Discourse]]"
   - "[[Interpretive Paradigm]]"
@@ -76,11 +77,12 @@ related_arguments:
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Rust_2009_Reflections]]"
 related_theories:
+  - "[[Utilitarianism]]"
   - "[[Behaviorism]]"
 confidence: high
 status: active
 created: 2026-09-06
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -101,7 +103,7 @@ updated: 2026-12-29
 > - **1890** 出生于德国巴伐利亚（Bavaria）。青年时期先后游学于弗赖堡大学、[[University of Berlin|柏林大学]]、维尔茨堡大学与莱比锡大学四所历史名校，获哲学博士学位。
 > - **1920年代** 在魏玛共和国时期出任萨克森州教育部高等教育司司长，并兼任德累斯顿工业大学教育学教授，主持公立大学治理改革与高等教育[[Democratic Education|民主教育]]实验。
 > - **1934** 希特勒上台并推行一体化后，年届 44 岁的乌利希拒绝在政治与良知上向纳粹妥协，辞去教育部公职与大学教席，流亡美国受聘于哈佛大学。
-> - **1934–1960** 任哈佛大学教育研究生院教授，后晋升为詹姆斯·布莱恩特·科南特讲座教授，讲授教育史、哲学与比较教育学，以欧洲文明史视野抵御战后美国教育界的技术功利主义。
+> - **1934–1960** 任哈佛大学教育研究生院教授，后晋升为詹姆斯·布莱恩特·科南特讲座教授，讲授教育史、哲学与比较教育学，以欧洲文明史视野抵御战后美国教育界的技术[[Utilitarianism|功利主义]]。
 > - **1945–1954** 出版《教育思想史》（*History of Educational Thought*, 1945）与《人类生涯：超越哲学》（*The Human Career*, 1954），将西方两千年思想源流与超越性人道主义相融合；在论著中强调理解特定民族国家的教育需要深厚扎实的跨文化与历史积淀（Ulich, 1954, p. 11; [[Argument_Silova_2009_EE|Silova, 2009, p. 19]]）。
 > - **1961** 出版代表作《国家教育：历史视角下的比较》（*The Education of Nations: A Comparison in Historical Perspective*），以宏阔的西方思想史四阶段演进系统阐发英、法、德、俄四国教育制度的精神根基。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, p. 51)]]
 > - **1965** 哈佛门生[[Roy Nash|纳什]]、卡扎米亚斯与珀金森联合主编出版文集《受过教育的人》（*The Educated Man*），敬献给恩师乌利希并冠以“一位真正受过教育的人”之赞誉。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, p. 52)]]
@@ -131,7 +133,7 @@ updated: 2026-12-29
 > > *To understand the education of a nation, one requires deep cross-cultural and historical [[Presence|immersion]]; without understanding the spiritual and cultural forces of history, comparative analysis cannot [[Reach|reach]] the essence of institutions.*
 
 > [!person-thesis] 主张二｜教育的核心在于古希腊意义上的古典教化（Paideia），人的价值永远先于课程、建制与量化模型
-> 乌利希坚决反对将比较教育降格为技术官僚的统计核算工具或封闭自娱的学术小圈子活动。教育的根本目的是古希腊意义上的全人教化（Paideia），即促成人类个体的道德自主、理性反思与民主公民责任。对于比较研究者而言，活生生的人（anthropos）的成长与福祉始终处于教育图景的绝对中心，其价值永远先于课程技术、学科壁垒、行政建制或量化指标；比较教育的最高学术使命在于反哺一线教师培育，为其提供深邃的人文历史自觉与[[Moral Reasoning|道德反思]]力量。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, p. 52)]]
+> 乌利希坚决反对将比较教育降格为技术官僚的统计核算工具或封闭自娱的学术小圈子活动。教育的根本目的是古希腊意义上的全人教化（Paideia），即促成人类个体的道德自主、理性反思与民主[[Civic Obligation|公民责任]]。对于比较研究者而言，活生生的人（anthropos）的成长与福祉始终处于教育图景的绝对中心，其价值永远先于课程技术、学科壁垒、行政建制或量化指标；比较教育的最高学术使命在于反哺一线教师培育，为其提供深邃的人文历史自觉与[[Moral Reasoning|道德反思]]力量。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, p. 52)]]
 >
 > > [!thesis-quote] 纳什转述乌利希论以人为中心的人文关切（1977）
 > > 乌利希坚决将人置于教育画卷的绝对中心；对于乌利希而言，人的价值永远先于课程、学科、学术领域、机构建制或纯粹学术研究。

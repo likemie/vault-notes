@@ -9,7 +9,7 @@ aliases:
 summary: "罗伯逊、博纳尔与戴尔开创的教育全球化批判性空间治理分析框架，通过治理标度、治理实体与治理活动三维矩阵，解构全球化与跨国经贸规则下国家教育主权的再领土化与公共性重组；瓦夫鲁斯与巴特利特将其拓展为连接地方微观与跨国结构的垂直案例研究方法论。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 58
+theory_related_count: 59
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Nationalism]]"
   - "[[Champ]]"
   - "[[Policy Translation]]"
+  - "[[Commodification]]"
   - "[[International Branch Campus]]"
   - "[[Higher Education Access]]"
   - "[[Neoliberalism]]"
@@ -88,7 +89,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-29
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -134,7 +135,7 @@ updated: 2026-12-21
 ---
 
 > [!theory-proposition] 命题一｜超国家经贸规制通过多标度空间重组穿透并解构传统国家教育主权
-> 传统民族国家的现代性理念在于将教育的经费筹措、产权所有、学校供给与质量监管集中管辖于单一国家主权空间之内。[[World Trade Organization|WTO]] 与 [[GATS and Trade in Education Services|GATS]] 等超国家多标度机制彻底打破了这一封闭状态：通过界定跨境交付、境外消费、商业存在与自然人流动四种服务贸易模式，致力于消除教育服务流通的边境壁垒、推行学位证书跨国互认与教育商品化。这导致教育公共领域在产权、提供和监管活动上面临分离与重组，原本完全由国家垄断的教育主权被重新分配给超国家仲裁机制与跨国私人市场。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
+> 传统民族国家的现代性理念在于将教育的经费筹措、产权所有、学校供给与质量监管集中管辖于单一国家主权空间之内。[[World Trade Organization|WTO]] 与 [[GATS and Trade in Education Services|GATS]] 等超国家多标度机制彻底打破了这一封闭状态：通过界定跨境交付、境外消费、商业存在与自然人流动四种服务贸易模式，致力于消除教育服务流通的边境壁垒、推行学位证书跨国互认与教育[[Commodification|商品化]]。这导致教育公共领域在产权、提供和监管活动上面临分离与重组，原本完全由国家垄断的教育主权被重新分配给超国家仲裁机制与跨国私人市场。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
 
 > [!example|notitle]
 > 跨国私立高等教育机构（如欧美大学[[International Branch Campus|海外分校]]或营利性教育跨国集团）依据 GATS 商业存在条款进入发展中国家办学；当东道国教育部试图以教学质量或意识形态为由限制其营利汇出或专业设置时，跨国机构可诉诸 WTO 贸易争端解决机制，直接挑战了东道国教育部对[[Higher Education Access|高等教育准入]]与课程管辖的传统排他性主权。

@@ -9,7 +9,7 @@ title: "Argument_Wiliam_2019_ERE"
 argument_key: "Argument_Wiliam_2019_ERE"
 argument_display_title: "Some reflections on the role of evidence in improving education"
 argument_kind: "journal-article"
-argument_related_count: 77
+argument_related_count: 78
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -87,6 +87,7 @@ related_persons:
   - "[[Alvin Goldman]]"
   - "[[Lee J. Cronbach]]"
   - "[[Nancy Cartwright]]"
+  - "[[Friedrich Hayek]]"
   - "[[Adrian Simpson]]"
   - "[[Nick Cowen]]"
   - "[[Tone Kvernbekk]]"
@@ -116,7 +117,7 @@ sources:
 part_of: ""
 status: draft
 created: '2026-05-01'
-updated: 2026-12-18
+updated: 2026-12-30
 year: 2019
 doi: "10.1080/13803611.2019.1617993"
 citation_aliases:
@@ -144,7 +145,7 @@ isbn: ""
 > | **高曼知识区分理论**<br>[[Goldman's Discrimination Theory of Knowledge]] | 将知识界定为把真实事态与相关替代假状态区分开来的能力，用以阐明新证据（如[[Teacher Quality\|教师质量]]差异）如何使既有因果推论失效，并赋予知识以地域差异（Goldman, 1976）。 |
 > | **推论效度与持续验证观**<br>[[Test Validity]] | 援引[[Lee J. Cronbach\|李·克隆巴赫]]（Lee Cronbach）与塞缪尔·梅西克（Samuel Messick）的界定，将效度归属于对数据的解释与推论，并将验证视为不断排除替代解释的持续过程（Cronbach, 1971; Messick, 1989）。 |
 > | **支持因素与归纳边界**<br>[[Cartwright's Three-Stage Knowledge Framework]] | 借用[[Nancy Cartwright\|南希·卡特赖特]]（Nancy Cartwright）与杰里米·哈迪（Jeremy Hardie）的“支持因素”概念及大卫·休谟（David Hume）归纳难题，说明研究仅能呈现“曾经有效”而难以直接外推（Cartwright & Hardie, 2012; Hume, 1748/1975）。 |
-> | **特定时空的地方知识**<br>[[Local Knowledge in Evidence-Based Policy]] | 援引弗里德里希·哈耶克（Friedrich Hayek）的命题，说明唯有掌握特定时间与地点实情的本地行动者才能判断改革是否可行（Hayek, 1945）。 |
+> | **特定时空的地方知识**<br>[[Local Knowledge in Evidence-Based Policy]] | 援引[[Friedrich Hayek\|弗里德里希·哈耶克]]（Friedrich Hayek）的命题，说明唯有掌握特定时间与地点实情的本地行动者才能判断改革是否可行（Hayek, 1945）。 |
 
 > [!warrant]- 理论如何支撑论证
 > 四项理论工具共同搭起从[[Epistemology|认识论]]批判走向[[Recommendations for Practice|实践建议]]的推理桥梁。休谟归纳难题与卡特赖特的支持因素框架揭示了 RCT 外推至未观察情境的结构性障碍；克隆巴赫与梅西克的效度观将检验重心从“试验设计是否达标”转向“因果推论能否排除替代解释”；高曼的区分理论进一步把“新替代解释的出现”转化为知识成立条件的变化，从而证明教育知识必然具有局部性与临时性；哈耶克的地方知识概念则为决策权回归本地[[Professional Judgment|专业判断]]提供了理论依据。

@@ -11,7 +11,7 @@ subtype: program
 region: brazil
 fact_region: "brazil"
 fact_kind: "program"
-fact_related_count: 4
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ tags:
   - theme/policy-transfer
 related_concepts:
   - "[[Policy Ambassador]]"
+  - "[[Civic Obligation]]"
 related_facts:
   - "[[World Social Forum]]"
   - "[[World Bank]]"
@@ -33,7 +34,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-12-30
 ---
 
 ---
@@ -81,7 +82,7 @@ updated: 2026-10-25
 
 > [!finding-cards] 核心治理与社会成效
 > - **财政资源实质性亲贫倾斜** 社区参与有效纠偏了财政投向，阿雷格里港基础教育学校扩建与下水道工程的财政覆盖率从 1989 年的不足 50% 攀升至 1990 年代末的 95% 以上。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 8)]]
-> - **公民能力培育与赋权** 显著提高了边缘群体对公共政策的审议能力与公民责任感，成为现代公民教育与协商民主的现实典范。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 8)]]
+> - **公民能力培育与赋权** 显著提高了边缘群体对公共政策的审议能力与[[Civic Obligation|公民责任]]感，成为现代公民教育与协商民主的现实典范。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 8)]]
 > - **多边吸纳后的去政治化变异** 在被国际金融机构全球推广的过程中，部分西方城市将其简化为纯粹的技术性民意咨询，抽空了原初激进的阶级动员与财富再分配机制。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 8, 14)]]
 
 ---

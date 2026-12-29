@@ -35,6 +35,8 @@ related_concepts:
   - "[[IB Diploma Programme]]"
   - "[[International Branch Campus]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Commodification]]"
+  - "[[Intercultural Understanding]]"
   - "[[Cultural Capital]]"
   - "[[Social Reproduction]]"
   - "[[Third Culture Kids]]"
@@ -73,14 +75,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Bunnell_2010_Discourse"
 argument_key: "Argument_Bunnell_2010_Discourse"
 argument_display_title: "The International Baccalaureate and a framework for class consciousness: The potential outcomes of a ‘class-for-itself’"
 argument_kind: "journal-article"
-argument_related_count: 44
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -159,14 +161,14 @@ issuing_organization: ""
 > 国际学校教育长期包含两种根本路径：[[Pragmatic Paradigm|实用主义]]层面面向跨国流动儿童与各国新兴中产阶层，意识形态层面旨在培养全球公民（Cambridge & Thompson, 2004）。近年来学界愈发强调国际学校的社会变革潜能，埃尔伍德指出国际学校正逐渐意识到自身影响变革的能力（Ellwood, 2006, p. 5），邓恩亦主张将国际学校重新界定为社会变革行动者（Dunne, 2008），2010 年 7 月 7 至 9 日于墨尔本召开的国际教育联盟会议更专门将社会意识与行动列为议题。在这一背景下，自 1962 年筹建、1960 年代末正式面世并于 2008 年 10 月庆祝日内瓦注册 40 周年的 IB 考试体系，已成为服务跨国界学生的主要课程（Thomas, 1988），并被卷入超全球化（Held et al., 1999）所带动的共同形象、品牌与生活方式扩散浪潮。
 
 > [!case] 英国精英私校海外复制与 GEMS 跨国私立网络的 IB 布局
-> 一个长期被忽视的动向是，IB 正与主打品牌化、可复制办学模式的商业国际学校网络深度结合，直接关联戴夫·希尔（D. Hill, 2006）所称的教育中的资本主义计划以及教育商品化与私有化趋势（Hatcher, 2001）。
+> 一个长期被忽视的动向是，IB 正与主打品牌化、可复制办学模式的商业国际学校网络深度结合，直接关联戴夫·希尔（D. Hill, 2006）所称的教育中的资本主义计划以及教育[[Commodification|商品化]]与私有化趋势（Hatcher, 2001）。
 > - **英国精英私校海外出口** 德威公学于 1996 年在泰国普吉岛率先开启复制英国精英私立教育的海外办学模式；雷普顿迪拜学校于 2009 年 3 月获授权开设 IBDP；布莱顿公学则表现出最为公开的海外扩张野心（Paton, 2009）。
 > - **GEMS 跨国营利集团扩张** 与杰里米·里夫金（Rifkin, 2001）所称的超资本主义实验并行的，是由迪拜企业家桑尼·瓦基（Sunny Varkey）掌舵的 [[GEMS Education|GEMS]] 教育集团。该集团设定了到 2020 年在全球运营 5,000 所学校的宏大目标（Woodward, 2005），其旗下的迪拜威灵顿国际学校已于 2009 年初获得 IBDP 授权。
 
 > [!sub-claim] 2. IB 虽走进美国公立校，核心仍是中产与精英的阶层跳板
 
 > [!info] 理想主义渊源与 2020 扩张目标
-> IB 脱胎于[[International School of Geneva|日内瓦国际学校]]社会科学部与德国教育家[[Kurt Hahn|库尔特·哈恩]]（Kurt Hahn）在南威尔士创办的大西洋书院，其使命宣言明确提出“通过跨文化理解与尊重创造一个更美好、更和平的世界”。面对 2020 年覆盖 10,000 所学校与 250 万名学生的规划目标，IB 启动了旨在适应新形势的大规模改革（Beard, 2006）；即便面临国际小学课程（International Primary Curriculum，IPC）等竞争项目，IB 依然是国际学校的核心支柱。
+> IB 脱胎于[[International School of Geneva|日内瓦国际学校]]社会科学部与德国教育家[[Kurt Hahn|库尔特·哈恩]]（Kurt Hahn）在南威尔士创办的大西洋书院，其使命宣言明确提出“通过[[Intercultural Understanding|跨文化理解]]与尊重创造一个更美好、更和平的世界”。面对 2020 年覆盖 10,000 所学校与 250 万名学生的规划目标，IB 启动了旨在适应新形势的大规模改革（Beard, 2006）；即便面临国际小学课程（International Primary Curriculum，IPC）等竞争项目，IB 依然是国际学校的核心支柱。
 
 > [!case] 公立普及与全球精英再生产并存的双重图景
 > - **公立学校渗透与地区活跃点** IB 吸引了多元生源并在美国公立学校取得显著进展，美国 92% 的 IB 学校属于公立学校，其中许多服务于贫困内城社区（Connor, 2008）；加拿大魁北克、新斯科舍、南澳大利亚（尤其是阿德莱德）与厄瓜多尔亦是 IB 活跃地区。

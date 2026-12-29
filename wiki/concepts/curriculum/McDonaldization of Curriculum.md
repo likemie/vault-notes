@@ -8,7 +8,7 @@ aliases:
 summary: "教育社会学与批判课程论概念；指将乔治·里兹的麦当劳化理论延伸至教育领域，通过知识单元微型化、考核标准化与教学法预制化，将课程解构为追求短期应试效率的同质化快餐式商品"
 type: concept
 domain: "curriculum"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Foundational Literacy and Numeracy]]"
   - "[[Atomisation of Knowledge and Skills]]"
   - "[[Deprofessionalisation]]"
+  - "[[Commodification]]"
   - "[[Liberal Education]]"
   - "[[Curricular Form]]"
   - "[[Test-Based Accountability]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-18
 > *The supply of basic competences and small parcels of knowledge is geared toward short-term success at exams rather than at long-term educational achievement. To this end, the teaching of knowledge is broken into small units, i.e., modularized, standardized, and organized in didactic terms... Standardized course units, textbooks, and assessment systems can be produced much more cheaply, packaged in easy-to-digest parcels and traded worldwide, just like burgers, French fries, and soft drinks.*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Atomisation of Knowledge and Skills]]：后者仅指向认知心理学或教学法层面将知识拆解为孤立细小步骤的技术性动作；课程麦当劳化则涵盖了商业化倾销、行政产出控制、[[Deprofessionalisation|教师去专业化]]及文化商品化等全套社会学机制。
+> - 不等于 [[Atomisation of Knowledge and Skills]]：后者仅指向认知心理学或教学法层面将知识拆解为孤立细小步骤的技术性动作；课程麦当劳化则涵盖了商业化倾销、行政产出控制、[[Deprofessionalisation|教师去专业化]]及文化[[Commodification|商品化]]等全套社会学机制。
 > - 不适用于重视经典原典精读、复杂形式逻辑推演与无功利精神陶冶的[[Liberal Education|博雅教育]]形态。
 
 ---

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 5
+person_related_count: 6
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -27,6 +27,7 @@ tags:
 related_concepts:
   - "[[Public Diplomacy]]"
   - "[[Paradigm]]"
+  - "[[Civic Obligation]]"
   - "[[Hard Belief]]"
   - "[[Technological Agnosticism]]"
 related_theories: []
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-10-30
+updated: 2026-12-30
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-10-30
 
 ---
 
-> [!citation-card] Karp & Zamiska 论默罗与公民责任觉醒
+> [!citation-card] Karp & Zamiska 论默罗与[[Civic Obligation|公民责任]]觉醒
 > 默罗提醒全美公众，面对政治狂热与道德恐吓的横行，不能指望政客的道德自律，而必须依靠公众自身的觉醒与反抗；克服心智空洞化危机同样需要这种敢于迎向真理火焰的智识勇气。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, pp. 81–82)]]
 >
 > *Murrow reminded us that the public must look inward for failing to resist the hollowing out of our American mind.*

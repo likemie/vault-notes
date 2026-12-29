@@ -9,7 +9,7 @@ aliases:
 summary: "探讨学校制度在社会中所承担的多重规范性使命与功能维度的概念框架，涵盖经济与职业资格化、文化与规范社会化以及个体主体性发展，揭示以单一经济或测试指标窄化学校职能的还原论局限"
 type: concept
 domain: "educational-philosophy"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Incommensurability]]"
   - "[[Knowledge Framework]]"
   - "[[Alienation]]"
+  - "[[Civic Obligation]]"
   - "[[Commensuration]]"
   - "[[Standardized Tests]]"
   - "[[High-Stakes Testing]]"
@@ -56,7 +57,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-11-18
-updated: 2026-12-19
+updated: 2026-12-30
 ---
 
 ---
@@ -88,7 +89,7 @@ updated: 2026-12-19
 
 > [!feature] 核心要素
 > - **知识与能力资格化（Qualification）** 装备学生进入劳动力市场与社会生产所需的读写算素养、专业知识技能与行动能力，构成现代工业与知识经济的[[Human Capital Theory|人力资本]]基石。
-> - **文化与规范社会化（Socialisation）** 促使新一代接纳既有的社会制度、公民责任、历史记忆与文化规范，在多元社会中承担族群和解与社会凝聚功能。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 464)]]
+> - **文化与规范社会化（Socialisation）** 促使新一代接纳既有的社会制度、[[Civic Obligation|公民责任]]、历史记忆与文化规范，在多元社会中承担族群和解与社会凝聚功能。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 464)]]
 > - **独立主体化（Subjectification）** 培育学生不被现有社会秩序完全同化的独立人格、伦理责任感与自主思辨能力，促进个体从被动受众向自由行动主体成长。
 > - **多维平衡与动态张力** 三重目的之间存在持续内在冲突；过度追求测验资格化往往压抑主体性生长与深刻的社会化公民培育。[[Argument_Biesta_2010_SPE|(Biesta, 2010)]]
 

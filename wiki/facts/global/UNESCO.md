@@ -10,9 +10,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 117
-fact_related_level: 11
-fact_related_stars: "💎💎💎⭐⭐"
+fact_related_count: 124
+fact_related_level: 12
+fact_related_stars: "💎💎💎💎"
 fact_related_color: "#fecdd3"
 org_type: specialized-un-agency
 headquarters: "巴黎（法国）"
@@ -37,6 +37,8 @@ related_concepts:
   - "[[Learning Crisis]]"
   - "[[Sustainability Education]]"
   - "[[Inclusive Education]]"
+  - "[[International Understanding]]"
+  - "[[Global Citizenship]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Epistemic Agency]]"
   - "[[Output-Oriented Governance]]"
@@ -46,6 +48,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Document]]"
   - "[[Return on Investment]]"
+  - "[[Commodification]]"
   - "[[Geopolitics]]"
   - "[[Development Education]]"
   - "[[Educational Privatisation]]"
@@ -63,14 +66,15 @@ related_concepts:
   - "[[Development Turn in Comparative Education]]"
   - "[[Global Education Governing Complex]]"
   - "[[Dual School System]]"
-  - "[[Critical Pedagogy]]"
   - "[[State Educational Sovereignty]]"
   - "[[Knowledge Bank]]"
   - "[[Multilateral Development Bank]]"
-  - "[[Global Citizenship]]"
   - "[[Global Educational Discourse]]"
+  - "[[Critical Pedagogy]]"
   - "[[Open Science]]"
   - "[[White Saviour Mentality]]"
+  - "[[Education for International Understanding]]"
+  - "[[Community of Shared Future for Mankind]]"
 related_theories:
   - "[[Conditioned State Theory]]"
   - "[[Human Capital Theory]]"
@@ -120,14 +124,16 @@ related_facts:
   - "[[Dakar Framework for Action]]"
   - "[[Millennium Development Goals]]"
   - "[[International Monetary Fund]]"
+  - "[[Reimagining Our Futures Together]]"
   - "[[Learning Data Compact]]"
   - "[[Global Education Cooperation Mechanism]]"
   - "[[International Standard Classification of Education]]"
   - "[[International Baccalaureate Nutritional Science Course]]"
   - "[[Organisations of the World of Work]]"
-  - "[[1960 Bellagio Conference]]"
+  - "[[1974 UNESCO Recommendation on Education for International Understanding]]"
   - "[[SDG 4 High-Level Steering Committee]]"
   - "[[Global Partnership for Education]]"
+  - "[[1960 Bellagio Conference]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
@@ -139,6 +145,7 @@ related_arguments:
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Rust_2009_Reflections]]"
   - "[[Argument_WorldBank_2019_Teach]]"
+  - "[[Argument_Zhang_2026_EDR]]"
   - "[[Argument_Wu_2025_ER]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Campbell_2026_JPCC]]"
@@ -151,7 +158,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 > [!claim] 核心定位
@@ -207,7 +214,7 @@ updated: 2026-12-21
 >   - **2013 / 2014** 全球监测报告《教学与学习：实现全员质量》首次系统界定全球学习危机：至少 2.5 亿学龄儿童在接受数年基础教育后仍无法读写简单句子或完成基础运算（其中 1.3 亿已完成四年小学学业），每年造成约 1,290 亿美元的教育财政浪费。报告指出入学普及若不伴随教学质量提升，弱势群体将面临在校却无所获的隐性失学，这也成为世界银行等机构研制 Teach 等[[Classroom Observation|课堂观察]]工具的宏观问题起点。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, p. 2)]]
 >   - **2015** 仁川世界教育论坛通过《教育 2030 行动框架》，教科文组织被联合国大会指定为 SDG 4 的全球牵头与协调机构。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 545)]]
 >   - **2021** 发布《[[Reimagining Our Futures Together|一起重新构想我们的未来：为教育打造新的社会契约]]》，警示经济不平等、气候变化、民主倒退与两极分化引发的价值观危机，呼吁以终身受教育权确立教育作为公共事业的新社会契约；同年联合世行、[[UNICEF|联合国儿童基金会]]（United Nations Children’s Fund，UNICEF）发起[[Learning Data Compact|学习数据契约]]。
->   - **2022** 修订《[[1974 UNESCO Recommendation on Education for International Understanding|关于国际理解、合作与和平的教育以及关于人权和基本自由的教育的建议书]]》，将[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]纳入框架，重申国际理解、合作与和平不可分割。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
+>   - **2022** 修订《关于[[International Understanding|国际理解]]、合作与和平的教育以及关于人权和基本自由的教育的建议书》，将[[Global Citizenship|全球公民]]教育与[[Sustainability Education|可持续发展教育]]纳入框架，重申国际理解、合作与和平不可分割。[[Argument_Zhang_2026_EDR|(张蓉, 2026)]]
 >
 > - **2023–至今** **人工智能时代的以人为本教育治理与主体性倡导**
 >
@@ -263,7 +270,7 @@ updated: 2026-12-21
 > > 比较教育政治经济学深刻剖析教科文组织主导权让渡给金融机构的演变历程。
 > >
 > > - **批判制度学者（蒙迪与[[Robert Arnove|罗伯特·阿诺夫]]）** 蒙迪指出，教科文组织凭借人道主义与[[Lifelong Learning|终身学习]]理念曾引领战后有限再分配多边主义；但自 1980 年代[[World Bank|世界银行]]自立门户以来，教科文组织缺乏直接的金融借贷手段与结构调整强制约束，其全球教育政策领跑地位不可逆转地让渡给以经济生产率为核心的世界银行（Heyneman, 2003 也重申了这一点）。[[Argument_Arnove_2009_WorldSystems|(Mundy, 1999; Heyneman, 2003, cited in Arnove, 2009, p. 110)]]
-> > - **教科文组织立场** 强调教育的本质是人格养成与文化传承，不能屈从于短期[[Return on Investment|投资回报]]率；道德权威、多边民主协商与普遍合法性正是防范教育全面商品化与外包的最后防线。
+> > - **教科文组织立场** 强调教育的本质是人格养成与文化传承，不能屈从于短期[[Return on Investment|投资回报]]率；道德权威、多边民主协商与普遍合法性正是防范教育全面[[Commodification|商品化]]与外包的最后防线。
 >
 > > [!axis] 财政依附、官僚迟钝与[[Geopolitics|地缘政治]]瘫痪
 > > 主要大国退约与会费拖欠给机构治理带来长期系统性震荡。
@@ -407,4 +414,4 @@ updated: 2026-12-21
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合联合国教科文组织《全民教育全球监测报告》（UNESCO, 2006）与统计研究所（UIS）官员反思，揭示宏观扫盲指标的跨国不可比性及国际机构还原主义统计偏好对地方情境的遮蔽。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 访谈在教科文组织等任职的 23 位芬兰教育专家并分析政策文本，解构全球学习危机话语的技术官僚倾向与[[White Saviour Mentality|白人救世主心态]]。
 > - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 将教科文组织早期科学理念（Lauwerys, 1957）归入[[Convergence Theory in Comparative Education|趋同理论]]谱系，并评述 Elfert (2023) 对 UNESCO 与 OECD 背离人文主义与民主承诺的警示（pp. 332, 334）。
-> - [[Argument_Zhang_2026_EDR|张蓉 (2026)]] — 梳理教科文组织 1946 年以来国际理解教育理念、《1974年建议书》及其 2022 年修订本与 2021 年未来教育报告对全球价值观危机的回应，并将其与人类命运共同体理念对接。
+> - [[Argument_Zhang_2026_EDR|张蓉 (2026)]] — 梳理教科文组织 1946 年以来[[Education for International Understanding|国际理解教育]]理念、《1974年建议书》及其 2022 年修订本与 2021 年未来教育报告对全球价值观危机的回应，并将其与[[Community of Shared Future for Mankind|人类命运共同体]]理念对接。

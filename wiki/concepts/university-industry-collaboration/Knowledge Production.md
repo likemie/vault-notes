@@ -7,7 +7,7 @@ aliases:
 summary: "知识的创造、建构与合法化过程。在宏观治理与地缘场域揭示资本偏向、跨国指标自指性、国家教育督导对单一范式知识的行政建构与清洗，以及大国脱钩对知识策源地地位的冲击；在微观教学场域指向学习者在协商共同体中依托证据协调自主生成新知并内化审议价值。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 194
+related_count: 198
 related_level: 19
 related_stars: "💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -81,6 +81,7 @@ related_concepts:
   - "[[Original Innovation Capability]]"
   - "[[National Strategic Sci-Tech Strength System]]"
   - "[[Institutional Competition]]"
+  - "[[Five-Only Evaluation]]"
   - "[[Soft Power]]"
   - "[[Reflexivity]]"
   - "[[Cultural Hierarchy]]"
@@ -116,6 +117,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Global Evidence-Based Educational Governance]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
+  - "[[Commodification]]"
   - "[[Open Science]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
@@ -153,6 +155,7 @@ related_persons:
   - "[[Albert-László Barabási]]"
   - "[[Edmund Burke]]"
   - "[[Jianwei Zhang]]"
+  - "[[Jo Boaler]]"
   - "[[Frantz Fanon]]"
   - "[[Wolfgang Mitter]]"
   - "[[Ross D. King]]"
@@ -174,6 +177,7 @@ related_facts:
   - "[[Chinese National Laboratories]]"
   - "[[Albany NanoTech Complex]]"
   - "[[Belt and Road Initiative]]"
+  - "[[National Mathematics Advisory Panel]]"
   - "[[IEA]]"
   - "[[PISA]]"
   - "[[Industry-University Cooperative Research Centers]]"
@@ -214,6 +218,7 @@ related_arguments:
   - "[[Argument_Zhuo_2026_ICE]]"
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Du_Yuan_2026_AIS]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
   - "[[Argument_Huang_Pan_2026_EDR]]"
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Hao_2026_Nature]]"
@@ -221,11 +226,10 @@ related_arguments:
   - "[[Argument_Wu_2026_ICE]]"
   - "[[Argument_Ren_2026_EDR]]"
   - "[[Argument_Pang_2026_EDR]]"
-  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch07]]"
 confidence: high
 status: active
 created: 2026-05-10
-updated: 2026-12-23
+updated: 2026-12-30
 ---
 
 ---
@@ -421,8 +425,8 @@ updated: 2026-12-23
 > [!claim] [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]]
 > **治理工作中的知识生产与行政同质化假说** 塞格霍姆等证实，国家[[School Inspection|教育督导]]机构在政策执行与质量审计中深度开展“知识生产工作”（knowledge production work）：在规程设计中，机构主动迎合政绩诉求定向挑选“成功学校”文献，将去情境化的学术结论编码为法定督导常模；在专题质量审计中，机构在学者尚未入场前预先编制单一范式知识综述以排除学术争鸣，且在外部学者于参考组激辩指出国家课程文本缺陷后，由传播秘书处在终审定稿时彻底清洗掉所有制度归因，将办学困境单向归咎于教师不自信。这种科层知识生产不仅承担工具性功能（logos），更承担为国家规制权威提供科学门面与政治合法性（ethos）的双重职能，暴露出循证外衣下[[State Simplification|国家简化]]对真实教育复杂性的体制性抹杀。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 648–654)]]
 
-> [!claim] Boaler, J.（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao, 2018, Ch. 7]]）
-> **联邦专家组对研究方法与合法知识形态的行政限定** 针对 2008 年美国国家数学咨询委员会（NMAP）报告，斯坦福大学教授乔·博勒（Jo Boaler）批评指出，当政府通过控制专家组构成来管制研究与知识生产、限定研究者可用的方法与可被接受的知识形态，乃至使整片研究领域遭到否定时，便对思想与探究自由造成了严重冲击。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Boaler, 2008, p. 592, cited in Zhao, 2018, Ch. 7, p. 150)]]
+> [!claim] [[Jo Boaler|Boaler, J.]]（引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch07|Zhao, 2018, Ch. 7]]）
+> **联邦专家组对研究方法与合法知识形态的行政限定** 针对 2008 年美国国家数学咨询委员会（[[National Mathematics Advisory Panel|NMAP]]）报告，斯坦福大学教授乔·博勒（Jo Boaler）批评指出，当政府通过控制专家组构成来管制研究与知识生产、限定研究者可用的方法与可被接受的知识形态，乃至使整片研究领域遭到否定时，便对思想与探究自由造成了严重冲击。[[Argument_Zhao_2018_TeachersCollegePress_Ch07|(Boaler, 2008, p. 592, cited in Zhao, 2018, Ch. 7, p. 150)]]
 
 ---
 
@@ -430,7 +434,7 @@ updated: 2026-12-23
 > **制度张力下的科研行为策略化** 剖析高校在承接国家战略科技任务过程中，个体量化评价规则与集体攻坚使命之间的失配如何扭曲一线研究者的知识生产方式。
 
 > [!claim] [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]]
-> **三重制度压力下的策略性知识生产与增量替代** 在高校依托国家级科研载体推进[[Organized Scientific Research|有组织科研]]并嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]的[[Institutional Competition|制度博弈]]过程中，功能、政治与社会三重压力叠加，而人事、组织与五唯个体评价规则尚未同步转型。受制于科研时间压缩与考核风险，一线研究者普遍采取指标化参与、悬浮式适应与防守型应对三类策略，将高风险原始探索转化为可快速验收的渐进式总结式突破，削弱了面向国家重大需求的原创知识供给。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 113–115)]]
+> **三重制度压力下的策略性知识生产与增量替代** 在高校依托国家级科研载体推进[[Organized Scientific Research|有组织科研]]并嵌入[[National Strategic Sci-Tech Strength System|国家战略科技力量体系]]的[[Institutional Competition|制度博弈]]过程中，功能、政治与社会三重压力叠加，而人事、组织与[[Five-Only Evaluation|五唯]]个体评价规则尚未同步转型。受制于科研时间压缩与考核风险，一线研究者普遍采取指标化参与、悬浮式适应与防守型应对三类策略，将高风险原始探索转化为可快速验收的渐进式总结式突破，削弱了面向国家重大需求的原创知识供给。[[Argument_Huang_Pan_2026_EDR|(黄亚婷和潘仁同, 2026, pp. 113–115)]]
 
 ---
 
@@ -597,7 +601,7 @@ updated: 2026-12-23
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 普查全球 103 国 654 个研究利用平台，揭示传统国际援助偏向北方短期项目对南方本土知识生产的割裂，阐明全球集中生产与本土规划实施之间双重反馈回路断裂的制度根源（pp. 14, 27, 46）。
 > - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — [[Systematic Review|系统综述]] 54 篇实证文献并整合制度理论与信用循环，探讨高校专业支持人员如何间接塑形科研条件与直接促成知识趋同。
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 揭示大学专业支持人员通过调控资源转化并嵌入信用循环机制，在四个维度上直接推动学术知识生产与跨学科整合（pp. 1244–1250）。
-> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 剖析[[Global Evidence-Based Educational Governance|全球循证教育治理]]中技术化证据生产对[[Local Knowledge in Evidence-Based Policy|地方知识]]的边缘化，以及跨国出版企业主导教育知识商品化的交换逻辑。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 剖析[[Global Evidence-Based Educational Governance|全球循证教育治理]]中技术化证据生产对[[Local Knowledge in Evidence-Based Policy|地方知识]]的边缘化，以及跨国出版企业主导教育知识[[Commodification|商品化]]的交换逻辑。
 > - [[Argument_Huang_Pan_2026_EDR|黄亚婷和潘仁同 (2026)]] — 揭示高校有组织科研嵌入国家战略体系时的规则错配如何诱发指标化参与、悬浮式适应与防守型应对三类策略性知识生产（pp. 113–115）。
 > - [[Argument_Ren_2026_EDR|任少波 (2026)]] — 阐述知识生产模式转型下高水平大学从知识传递者向创新生态建构者转变的逻辑，并提出以[[Open Science|开放科学]]机制破除知识生产空间壁垒。
 > - [[Argument_Pang_2026_EDR|庞加欣 (2026)]] — 从文明演进视角分析知识生产格局由传统欧美中心主导转向多节点并存，并区分数字平台型、重大项目型与分布式网络型三类新兴组织形态。

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 37
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Mimesis]]"
   - "[[Procedural Knowledge]]"
+  - "[[Commodification]]"
   - "[[National Innovation System]]"
   - "[[Social Imaginary]]"
   - "[[Democratic Education]]"
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -118,7 +119,7 @@ updated: 2026-12-21
 > 在数字信息时代，信息与通信技术的普及使得形式化、符号化的编码知识（Codified Knowledge）能够以接近于零的边际成本进行瞬间全球传输与复制，其市场交换价值随之迅速稀释；与此形成鲜明对照的是，深植于行动主体身心经验之中、无法被完全文字化或算法化的[[Tacit Knowledge|默会知识]]（Tacit Knowledge）与程序性实践技能（[[Procedural Knowledge|knowing how]]），反而成为决定创新效率与经济增值的唯一稀缺要素。因此，现代国家与教育系统的首要任务超越了对静态学科事实的单向灌输，转向将整个社会重塑为持续[[Lifelong Learning|终身学习]]、反思与动态重组默会能力的“学习型经济”。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
 
 > [!citation-card] 福雷论编码知识的廉价化与默会能力的绝对稀缺性
-> 伴随数字技术的革命性扩散，编码知识正以极快速度商品化与公共化。然而，拥有信息绝不等于具备运用信息解决真实问题的能力。学习绝不仅仅是利用电脑获取数据库中的编码文本，而是一项高度依赖具身试错、社群协作与经验感知的默会技艺。一个社会能否繁荣，不再取决于它囤积了多少书本知识，而取决于它培育劳动力终身适应、反思并创造新知识的默会学习生态。
+> 伴随数字技术的革命性扩散，编码知识正以极快速度[[Commodification|商品化]]与公共化。然而，拥有信息绝不等于具备运用信息解决真实问题的能力。学习绝不仅仅是利用电脑获取数据库中的编码文本，而是一项高度依赖具身试错、社群协作与经验感知的默会技艺。一个社会能否繁荣，不再取决于它囤积了多少书本知识，而取决于它培育劳动力终身适应、反思并创造新知识的默会学习生态。
 >
 > *[[Codification]] reduces the costs of storing, retrieving, and transmitting information ... but the capability to effectively interpret, adapt, and recombine this codified information relies entirely upon tacit knowledge. The more codified knowledge expands, the more tacit competencies become the critical scarce factor in the economy.* (Foray, 2004)
 

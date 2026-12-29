@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: chile
 person_region: "chile"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 21
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1932"
 died: "2019"
 lifespan: "1932–2019"
@@ -30,6 +30,8 @@ related_concepts:
   - "[[Structural Adjustment Programs]]"
   - "[[Educational Privatisation]]"
   - "[[Paradigm]]"
+  - "[[Commodification]]"
+  - "[[Social Reproduction]]"
   - "[[Document]]"
 related_theories:
   - "[[Conditioned State Theory]]"
@@ -53,7 +55,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -98,7 +100,7 @@ updated: 2026-11-19
 > 新自由主义绝不仅是一套抽象的经济增长理论，而是一场由跨国金融机构强行推进的、具有深重社会破坏力的阶级重构工程；智利的[[Educational Privatisation|教育私有化]]与教育券实验撕下了“提高效率与增进自由选择”的技术假面，其微观现实是公立学校体系名誉扫地、中产阶级家庭为了维系子女最基本的体面教育而背负无尽债务，社会信任与团结网络遭到制度性绞杀。
 
 > [!citation-card] 新自由主义作为生存秩序瓦解者的实证定性
-> 智利中产阶级面对新自由主义不是在拥抱自由市场，而是在进行一场艰难的生存斗争。取消国家对教育、医疗和就业的托底保障，迫使普通家庭将所有积蓄耗费在商品化的私立教育市场上，这种模式将原本应当由公共财政承担的社会再生产成本全部转嫁给了脆弱的个体。
+> 智利中产阶级面对新自由主义不是在拥抱自由市场，而是在进行一场艰难的生存斗争。取消国家对教育、医疗和就业的托底保障，迫使普通家庭将所有积蓄耗费在[[Commodification|商品化]]的私立教育市场上，这种模式将原本应当由公共财政承担的[[Social Reproduction|社会再生产]]成本全部转嫁给了脆弱的个体。
 >
 > *Neoliberal policies associated with [[Structural Adjustment Programs]] dismantle the institutional protections of the middle class, transforming basic social rights like education into privatized commodities that threaten their very survival.*
 

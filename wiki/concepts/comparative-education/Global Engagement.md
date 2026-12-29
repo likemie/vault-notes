@@ -5,10 +5,10 @@ aliases:
 summary: "国际文凭组织界定为国际情怀核心的行动导向维度，强调学习者有意愿和能力探索环境、气候、发展、冲突与治理等跨国议题，并在全球与地方情境中运用学术知识采取负责任行动"
 type: concept
 domain: "comparative-education"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/international-education
   - theme/global-citizenship
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Global Perspectives]]"
   - "[[Scale in Higher Education]]"
   - "[[Service Learning]]"
+  - "[[Civic Obligation]]"
   - "[[Multiculturalism]]"
   - "[[IB Diploma Programme]]"
   - "[[Standardized Tests]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-15
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-12-18
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | 全球参与 | [[Intercultural Understanding\|跨文化理解]] | [[Global Citizenship\|全球公民]] |
 > |------|--------|----------------|----------------|
-> | **核心侧重** | 跨国议题探究与负责任行动 | 文化差异的批判反思与共情尊重 | 跨国界人权意识、身份认同与公民义务 |
+> | **核心侧重** | 跨国议题探究与负责任行动 | 文化差异的批判反思与共情尊重 | 跨国界人权意识、身份认同与[[Civic Obligation\|公民义务]] |
 > | **课程载体** | 超学科主题、全球背景、学科议题与服务学习 | 文学、全球史、校园[[Multiculturalism\|多元文化]]活动 | 公民教育、人权课程与社区服务 |
 > | **政治敏感度** | 相对温和，聚焦环境、健康、发展等公共议题 | 中等，涉及多元文化与本土认同平衡 | 较高，易触及民族国家忠诚度争议 |
 

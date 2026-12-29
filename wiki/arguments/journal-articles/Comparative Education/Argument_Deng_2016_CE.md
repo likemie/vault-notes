@@ -35,6 +35,7 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Epistemic Scaffolding]]"
   - "[[Champ]]"
+  - "[[Contextual Variability]]"
   - "[[Teacher Qualifications]]"
   - "[[Continuing Professional Development]]"
   - "[[School Leadership]]"
@@ -44,20 +45,24 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Bilingual Education Policy]]"
+  - "[[Civic Obligation]]"
   - "[[Academic Attrition]]"
   - "[[Ability-Driven Education]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Homework]]"
+  - "[[Creative Literacy]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Class Size]]"
   - "[[Formative Assessment]]"
   - "[[Variable]]"
   - "[[Competitiveness]]"
   - "[[Problem Solving]]"
+  - "[[Institutional Embeddedness]]"
   - "[[Confucian Heritage Cultures]]"
 related_theories:
   - "[[Historical Institutionalism]]"
   - "[[Developmental State]]"
+  - "[[Utilitarianism]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Causal Modeling]]"
@@ -100,16 +105,16 @@ sources:
 part_of:
 status: draft
 created: 2026-11-17
-updated: 2026-12-07
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Deng_2016_CE"
 argument_key: "Argument_Deng_2016_CE"
 argument_display_title: "PISA and high-performing education systems: explaining Singapore’s education success"
 argument_kind: "journal-article"
-argument_related_count: 67
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 72
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Comparative Education"
 book_title: ""
@@ -157,7 +162,7 @@ issuing_organization: ""
 > |---|---|
 > | **政策与文献材料** | 涵盖 OECD 报告、麦肯锡咨询报告、新加坡官方白皮书（1956 年各党派华文教育报告、1979 年吴庆瑞报告、1997 年[[Thinking Schools, Learning Nation\|思考型学校，学习型国家]]（Thinking Schools, Learning Nation, TSLN）愿景）及国际评估数据库（PISA、国际数学与科学趋势研究（Trends in International Mathematics and Science Study, [[TIMSS]]）、国际阅读素养进展研究（Progress in International Reading Literacy Study, PIRLS））。 |
 > | **实证课堂材料** | 整合 [[Centre for Research in Pedagogy and Practice\|CRPP]] 核心研究项目（Core 1 与 Core 2）收集的覆盖全岛各类型中小学逾 1,200 节数学、英语、科学及社会科常态课堂录像与调查数据。 |
-> | **情境边界说明** | 立足新加坡城邦国家的强集权治理体制与东亚儒家文化土壤，向异质分权体系推广时须审慎考量情境差异。 |
+> | **情境边界说明** | 立足新加坡城邦国家的强集权治理体制与东亚儒家文化土壤，向异质分权体系推广时须审慎考量[[Contextual Variability\|情境差异]]。 |
 
 ---
 
@@ -244,7 +249,7 @@ issuing_organization: ""
 >
 > - **生存驱动型教育（1959–1978）**
 >
->   建国初期面临严重的族群割裂与经济贫困。1956 年《各党派华文教育委员会报告书》确立四种官方语言平等待遇，确立以英语为主导教学媒介、母语为必修的双语架构；政府推行以数理和语言为核心的统编统一大纲，开展公民责任教育培育国家认同；确立唯才是用选拔制度，以优厚政府奖学金犒赏考场优胜者，将文凭与社会阶层流动牢固挂钩。
+>   建国初期面临严重的族群割裂与经济贫困。1956 年《各党派华文教育委员会报告书》确立四种官方语言平等待遇，确立以英语为主导教学媒介、母语为必修的双语架构；政府推行以数理和语言为核心的统编统一大纲，开展[[Civic Obligation|公民责任]]教育培育国家认同；确立唯才是用选拔制度，以优厚政府奖学金犒赏考场优胜者，将文凭与社会阶层流动牢固挂钩。
 >
 > - **效率驱动型教育（1979–1996）**
 >
@@ -252,7 +257,7 @@ issuing_organization: ""
 >
 > - **[[Ability-Driven Education|能力驱动型教育]]（1997 至今）**
 >
->   面对[[Knowledge-Based Economy|知识经济]]冲击，1997 年[[Goh Chok Tong|吴作栋]]总理宣告实施 TSLN。统一削减一至两成教材内容，连续推出三轮 ICT Masterplan，引入专题[[Homework|作业]]与创新创业倡议，并深化为[[Teach Less, Learn More|少教多学]]（TLLM）。但高利害升学分流大考始终占据支配地位，促使学校在应试基本功与创新素养之间形成精明的[[Pragmatic Paradigm|实用主义]]平衡，更带动了全岛庞大的校外补习产业。
+>   面对[[Knowledge-Based Economy|知识经济]]冲击，1997 年[[Goh Chok Tong|吴作栋]]总理宣告实施 TSLN。统一削减一至两成教材内容，连续推出三轮 ICT Masterplan，引入专题[[Homework|作业]]与创新创业倡议，并深化为[[Teach Less, Learn More|少教多学]]（TLLM）。但高利害升学分流大考始终占据支配地位，促使学校在应试基本功与[[Creative Literacy|创新素养]]之间形成精明的[[Pragmatic Paradigm|实用主义]]平衡，更带动了全岛庞大的校外补习产业。
 
 > [!timeline] 新加坡半个世纪重大教育政策推进脉络
 > - 1956 《各党派华文教育委员会报告书》确立四种官方语言平等待遇与统一国家大纲。
@@ -342,8 +347,8 @@ issuing_organization: ""
 
 ---
 
-> [!citation-card] 教学实践的制度嵌入性
-> 混合教学法是新加坡学校教育制度安排与社会文化环境的产物。该教学法受到高度集权的教育系统与国家统一课程的强力规训，受到按成绩将学生分流至不同轨道的高利害考试的强力驱动，并得到深嵌于社会的私人补习体系与功利主义教育观的全面支持。
+> [!citation-card] 教学实践的[[Institutional Embeddedness|制度嵌入]]性
+> 混合教学法是新加坡学校教育制度安排与社会文化环境的产物。该教学法受到高度集权的教育系统与国家统一课程的强力规训，受到按成绩将学生分流至不同轨道的高利害考试的强力驱动，并得到深嵌于社会的私人补习体系与[[Utilitarianism|功利主义]]教育观的全面支持。
 >
 > *This pedagogy is a function of the institutional arrangement and sociocultural milieu of schooling in Singapore. It is strongly regulated and shaped by a largely centralised education system... powerfully driven by high-stakes examinations... and supported by a range of cultural and ideological orientations.*
 

@@ -10,7 +10,7 @@ subtype: organization
 region: canada
 fact_region: "canada"
 fact_kind: "organization"
-fact_related_count: 14
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -39,6 +39,8 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Tim Cain]]"
+  - "[[Friedrich Hayek]]"
+  - "[[Milton Friedman]]"
 related_facts:
   - "[[Centre for Policy Studies]]"
   - "[[Center on Education Policy]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-12-19
+updated: 2026-12-30
 ---
 
 ---
@@ -66,7 +68,7 @@ updated: 2026-12-19
 > [!dev-timeline] 组织发展历程
 > - **1974–1990 年代 — 经济[[Neoliberalism|新自由主义]]阵地确立**
 >
->   系统译介哈耶克与弗里德曼思想，重点发布加拿大税收自由日（Tax Freedom Day）与政府开支审查报告，奠定保守派经济政策重镇地位。
+>   系统译介[[Friedrich Hayek|哈耶克]]与[[Milton Friedman|弗里德曼]]思想，重点发布加拿大税收自由日（Tax Freedom Day）与政府开支审查报告，奠定保守派经济政策重镇地位。
 >
 > - **1998–2010 年代 — 学校报告卡发布与教育准市场建构**
 >

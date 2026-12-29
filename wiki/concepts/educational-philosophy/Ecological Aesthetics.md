@@ -6,7 +6,7 @@ aliases:
 summary: "当代美学复兴思潮中的重要取向，一面承接阿多诺在黑格尔之后重估自然美以及菲加尔的思辨解读，将审美态度与敬重自然的伦理融为一体；一面在学科定位上试图回归鲍姆加登将美学界定为感官知觉学说的原初传统，由此引发美学是否会丧失哲学学科品格的当代争论。"
 type: concept
 domain: "educational-philosophy"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[The Nonidentical]]"
   - "[[Sensual Cognition]]"
   - "[[Doxa]]"
+  - "[[Commodification]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Adorno's Aesthetics]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-27
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 
 ---
@@ -140,7 +141,7 @@ updated: 2026-12-28
 > > - **哲学美学传统捍卫派（汉默迈斯特）** 警示泛感官研究引入实证心理学、人类学、社会学与文化研究后，美学将失去哲学学科品格并受当下文化风尚左右；同时指出该路线与纯艺术自律路线一样，都将艺术自律当作[[Doxa|不言自明]]的前提，却未能正视艺术自律时代终结所带来的归属危机。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 214–215)]]
 
 > [!warning|limits] 适用局限
-> 生态美学在矫正艺术中心主义与沟通环境伦理方面具有鲜明现实意义，但阿多诺提醒在全面商品化与技术支配的错误社会中难以自然生发出对待客体的正确伦理态度；汉默迈斯特亦指出，一旦美学全面滑向实证感官与文化风尚研究，其作为独立哲学学科的批判深度可能遭到稀释。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 206, 214)]]
+> 生态美学在矫正艺术中心主义与沟通环境伦理方面具有鲜明现实意义，但阿多诺提醒在全面[[Commodification|商品化]]与技术支配的错误社会中难以自然生发出对待客体的正确伦理态度；汉默迈斯特亦指出，一旦美学全面滑向实证感官与文化风尚研究，其作为独立哲学学科的批判深度可能遭到稀释。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 206, 214)]]
 
 ---
 

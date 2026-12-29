@@ -42,6 +42,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Transnational Education]]"
   - "[[Scientific Hegemony]]"
+  - "[[Commodification]]"
   - "[[Academic Freedom]]"
   - "[[Critical Junctures]]"
   - "[[World-Class University]]"
@@ -86,14 +87,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-21
-updated: 2026-12-22
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Jöns_Hoyler_2013_Geoforum"
 argument_key: "Argument_Jöns_Hoyler_2013_Geoforum"
 argument_display_title: "Global geographies of higher education: The perspective of world university rankings"
 argument_kind: "journal-article"
-argument_related_count: 53
+argument_related_count: 54
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -134,7 +135,7 @@ issuing_organization: ""
 > - **大学的多尺度社会经济影响** 经济地理学与学习区域研究考察大学在区域发展、创新产出及全球知识枢纽形成中的作用，亦关注名誉学位授予与学生化（studentification）等社会文化效应。
 > - **跨国学术与[[Student Mobility|学生流动]]** 历史与当代[[Scientific Mobility|学者流动]]研究追踪跨国知识网络的形成，国际学生流动[[Document|文献]]则考察迁徙决策、教育空间中的纳入与排斥以及[[Transnational Education|跨境教育]]战略。
 > - **[[Scientific Hegemony|学术霸权]]与国际出版空间** 检视主导学术话语的中心与边缘位置之间的不对称关系，关注英语通用语与科学信息研究所（Institute for Scientific Information, ISI）数据库如何界定国际性与高质量。
-> - **新自由主义企业化与审计文化** 批判市场力量渗透导致的教育市场化、知识商品化以及限制[[Academic Freedom|学术自由]]的[[Audit Cultures|审计文化]]。
+> - **新自由主义企业化与审计文化** 批判市场力量渗透导致的教育市场化、知识[[Commodification|商品化]]以及限制[[Academic Freedom|学术自由]]的[[Audit Cultures|审计文化]]。
 
 ---
 

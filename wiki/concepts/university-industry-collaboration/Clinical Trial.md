@@ -10,10 +10,10 @@ aliases:
 summary: "以人为研究对象、按预设试验方案分阶段评估新药、医疗器械或前沿疗法安全性、有效性与风险收益比的前瞻性干预研究。在产学合作中构成生物医药领域资金体量最大、规制约束最严苛的转化载体；当代规制科学正通过接受真实世界证据、推行单项高统计效力确证性研究、设立受控监管沙盒以及搭建公私伙伴加速平台重塑临床试验范式。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 57
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 62
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/university-industry-collaboration
   - theme/clinical-research
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Public-Private Partnership]]"
   - "[[Paradigm]]"
   - "[[De-risking]]"
+  - "[[Commodification]]"
   - "[[Valley of Death]]"
   - "[[Cooperative Research and Development Agreement]]"
   - "[[Preregistration]]"
@@ -73,9 +74,13 @@ related_facts:
   - "[[Bayh-Dole Act of 1980]]"
   - "[[ClinicalTrials.gov]]"
   - "[[Clinical Trials Transformation Initiative]]"
+  - "[[Elixir Sulfanilamide Disaster]]"
+  - "[[Food, Drug, and Cosmetic Act of 1938]]"
   - "[[United States Congress]]"
+  - "[[Drug Amendments of 1962]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[Science A New Golden Age 2026]]"
+  - "[[Thalidomide Tragedy]]"
 related_arguments:
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Block_2008_PS]]"
@@ -86,7 +91,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-12-19
+updated: 2026-12-30
 ---
 
 ---
@@ -161,7 +166,7 @@ updated: 2026-12-19
 > **[[Developmental Network State|发展型网络国家]]、公共托底与药品可及性** 探讨公共财政在新药早期临床试验中的去风险（De-risking）功能，以及排他性商业化许可如何造成公私利益倒挂。
 
 > [!claim] [[Fred Block|Block, F.]]
-> **临床试验公共风险托底与虚构商品化悖论** 弗雷德·布洛克（Fred Block）批判指出，在生物医药产业中，临床试验构成了跨越“[[Valley of Death|死亡之谷]]”资金规模最大、失败率最高的转化环节。传统自由市场教条预设私营制药巨头理应享有高额垄断定价权，理由是其独立承担了临床试验的巨大风险；但实证考据表明，大量颠覆性新药的临床前研究及关键人体临床试验（包括 I 期与 II 期）均由国家卫生研究院（[[National Institutes of Health|NIH]]）和国家癌症研究所（NCI）等公共机构全额或大额出资托底。抗癌药物紫杉醇（Taxol）是最典型的标本：联邦政府为紫杉醇早期的基础合成与临床试验直接投入了 3200 万美元，承担了最艰难的早期毒理与疗效验证风险；然而施贵宝公司（Bristol-Myers Squibb, BMS）在获得独家商业许可后牟取数十亿美元暴利，仅联邦医疗保险（Medicare）单独支付的药费即高达 5 亿美元，而政府在此期间收回的专利版税仅有 3500 万美元。布洛克借此论证，当国家通过《[[Bayh-Dole Act of 1980|拜杜法案]]》与[[Cooperative Research and Development Agreement|合作研发协议]]（CRADA）将临床试验成果单向推向排他性专利垄断时，若缺乏公共股权回流信托或合理的定价与利润分成约束，将迫使公众承担“先以税金资助高风险临床试验、后以高价购买救命药品”的双重盘剥，暴露出隐蔽网络国家在医药创新领域的深刻制度缺陷。[[Argument_Block_2008_PS|(Block, 2008, pp. 196–198)]]
+> **临床试验公共风险托底与虚构[[Commodification|商品化]]悖论** 弗雷德·布洛克（Fred Block）批判指出，在生物医药产业中，临床试验构成了跨越“[[Valley of Death|死亡之谷]]”资金规模最大、失败率最高的转化环节。传统自由市场教条预设私营制药巨头理应享有高额垄断定价权，理由是其独立承担了临床试验的巨大风险；但实证考据表明，大量颠覆性新药的临床前研究及关键人体临床试验（包括 I 期与 II 期）均由国家卫生研究院（[[National Institutes of Health|NIH]]）和国家癌症研究所（NCI）等公共机构全额或大额出资托底。抗癌药物紫杉醇（Taxol）是最典型的标本：联邦政府为紫杉醇早期的基础合成与临床试验直接投入了 3200 万美元，承担了最艰难的早期毒理与疗效验证风险；然而施贵宝公司（Bristol-Myers Squibb, BMS）在获得独家商业许可后牟取数十亿美元暴利，仅联邦医疗保险（Medicare）单独支付的药费即高达 5 亿美元，而政府在此期间收回的专利版税仅有 3500 万美元。布洛克借此论证，当国家通过《[[Bayh-Dole Act of 1980|拜杜法案]]》与[[Cooperative Research and Development Agreement|合作研发协议]]（CRADA）将临床试验成果单向推向排他性专利垄断时，若缺乏公共股权回流信托或合理的定价与利润分成约束，将迫使公众承担“先以税金资助高风险临床试验、后以高价购买救命药品”的双重盘剥，暴露出隐蔽网络国家在医药创新领域的深刻制度缺陷。[[Argument_Block_2008_PS|(Block, 2008, pp. 196–198)]]
 
 ---
 
@@ -186,8 +191,8 @@ updated: 2026-12-19
 ---
 
 > [!dev-timeline] 临床试验制度与规制演进历程
-> - **1937–1938 — 磺胺酏剂灾难与上市前安全性立法** 1937 年马森吉尔制药公司未作毒性检验将二甘醇用作溶剂制成液态磺胺酏剂，致逾百名美国人死亡；惨剧推动美国签署《1938 年食品、药品和化妆品法案》，首次强制药企在上市前提供安全性科学证明。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 53–55)]]
-> - **1940s–1960s — [[Randomised Controlled Trials|随机对照试验]]金标准与有效性立法确立** 英国医学研究理事会（[[Meta-Representational Competence|MRC]]）链霉素试验确立 RCT 方法论；1950 至 1960 年代沙利度胺在全球致逾万名婴儿畸形，FDA 审评官弗朗西丝·凯尔西（Frances O. Kelsey）依据 1938 年法案挡下美国上市申请，推动 1962 年[[United States Congress|美国国会]]全票通过《1962 年药品修正案》（即科夫弗-哈里斯修正案），首次法定要求新药上市前同时提供临床有效性证据。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 55–56)]]
+> - **1937–1938 — [[Elixir Sulfanilamide Disaster|磺胺酏剂灾难]]与上市前安全性立法** 1937 年马森吉尔制药公司未作毒性检验将二甘醇用作溶剂制成液态磺胺酏剂，致逾百名美国人死亡；惨剧推动美国签署《[[Food, Drug, and Cosmetic Act of 1938|1938 年食品、药品和化妆品法案]]》，首次强制药企在上市前提供安全性科学证明。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 53–55)]]
+> - **1940s–1960s — [[Randomised Controlled Trials|随机对照试验]]金标准与有效性立法确立** 英国医学研究理事会（[[Meta-Representational Competence|MRC]]）链霉素试验确立 RCT 方法论；1950 至 1960 年代沙利度胺在全球致逾万名婴儿畸形，FDA 审评官弗朗西丝·凯尔西（Frances O. Kelsey）依据 1938 年法案挡下美国上市申请，推动 1962 年[[United States Congress|美国国会]]全票通过《[[Drug Amendments of 1962|1962 年药品修正案]]》（即科夫弗-哈里斯修正案），首次法定要求新药上市前同时提供临床有效性证据。[[Argument_Zhao_2018_TeachersCollegePress_Ch02|(Zhao, 2018, pp. 55–56)]]
 > - **1970s–1990s — 分期标准与伦理规范制度化** 《贝尔蒙报告》（Belmont Report）确立[[Informed Consent|知情同意]]与受试者保护伦理准则；国际人用药品注册技术协调会（ICH）出台临床试验管理规范（GCP），确立 I–IV 期标准开发路径。
 > - **2000–2005 — 强制预注册与顶刊出版准入联动** 面对制药企业隐匿负面结果的挑战，2000 年 ClinicalTrials.gov 设立；2005 年国际医学期刊编辑委员会（ICMJE）实行铁律，对未预先公开注册的临床试验严格拒收后续三期报告，树立了前置防范发表偏倚的制度标杆。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 228–229)]]
 > - **2000s–2010s — 产学网络扩张与 [[Contract Research Organization|CRO]] 全球化崛起** [[Academic Medical Center|学术医学中心]]与合同研究组织（CRO）形成庞大外包生态；[[Clinical Trials Transformation Initiative]]（CTTI）等跨界联盟成立，发布 30 余套提升试验质量与启动效率的循证框架。
@@ -246,4 +251,4 @@ updated: 2026-12-19
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室国家战略报告，系统剖析临床试验审批迟滞导致的创新外流与成本攀升，提出 FDA 接受真实世界证据、推行单项高功效确证试验、设立[[Regulatory Sandbox|监管沙盒]]与推进 [[Accelerating Medicines Partnership|AMP]] [[Public-Private Partnership|公私伙伴关系]]的改革蓝图。
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 跨领域对比公共卫生与教育的政策循证演进，剖析过度依赖临床试验因果阶梯造成的医师专业判断弱化、样本内置不平等及对健康社会决定因素的漠视，论证公共治理向复杂系统证据模型的转型。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit10|Wang & Barabási (2021)]] — 阐释临床试验领域通过 ClinicalTrials.gov 平台与 ICMJE 强制预注册准入铁律破解文件抽屉效应的历史经验，为跨学科科学发现治理提供规制范例。
-> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 追溯磺胺酏剂与沙利度胺灾难催生 1938 与 1962 年美国药品安全及疗效法规的历史，以辉瑞终止托彻普临床试验等案例说明全周期[[Side Effects|副作用]]监测的价值（pp. 53–58）。
+> - [[Argument_Zhao_2018_TeachersCollegePress_Ch02|Zhao (2018, Ch. 2)]] — 追溯磺胺酏剂与[[Thalidomide Tragedy|沙利度胺灾难]]催生 1938 与 1962 年美国药品安全及疗效法规的历史，以辉瑞终止托彻普临床试验等案例说明全周期[[Side Effects|副作用]]监测的价值（pp. 53–58）。

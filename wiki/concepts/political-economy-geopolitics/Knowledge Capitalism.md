@@ -5,7 +5,7 @@ aliases:
 summary: "把知识生产、流通和应用置于资本积累核心位置的全球经济秩序概念，用于解释大学、创新体系和地缘竞争的深度重组"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 22
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -17,6 +17,7 @@ tags:
 - level/higher-ed
 related_concepts:
   - "[[Intellectual Capital]]"
+  - "[[Commodification]]"
   - "[[Knowledge Production]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Knowledge-Based Economization]]"
@@ -30,6 +31,7 @@ related_concepts:
   - "[[Knowledge Power]]"
   - "[[Matthew Effect in Academia]]"
 related_theories:
+  - "[[Institutional Logics]]"
   - "[[New Growth Theory]]"
   - "[[Human Capital Theory]]"
 related_methods:
@@ -46,11 +48,11 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-11'
-updated: 2026-11-11
+updated: 2026-12-30
 ---
 
 > [!info] 定义
-> [[Intellectual Capital|知识资本]]主义（Knowledge Capitalism）指一种以知识作为首要资本积累形式的全球经济秩序。在这一秩序中，知识的生产、商品化和流通——而非传统的物质资本（土地、工厂、机器）——成为价值创造和经济增长的核心驱动力。高等教育在这一转型中被根本性地重新定位：从[[Knowledge Production\|知识生产]]和传播的公共机构转变为[[Knowledge-Based Economy\|知识经济]]中产生价值和比较优势的关键基础设施（Peters, 2013, cited in [[Argument_Rizvi_2022_Springer\|Rizvi, 2022, p.90]]）。
+> [[Intellectual Capital|知识资本]]主义（Knowledge Capitalism）指一种以知识作为首要资本积累形式的全球经济秩序。在这一秩序中，知识的生产、[[Commodification|商品化]]和流通——而非传统的物质资本（土地、工厂、机器）——成为价值创造和经济增长的核心驱动力。高等教育在这一转型中被根本性地重新定位：从[[Knowledge Production\|知识生产]]和传播的公共机构转变为[[Knowledge-Based Economy\|知识经济]]中产生价值和比较优势的关键基础设施（Peters, 2013, cited in [[Argument_Rizvi_2022_Springer\|Rizvi, 2022, p.90]]）。
 >
 > 在 [[Argument_Rizvi_2022_Springer|Rizvi (2022)]] 对高等教育全球转型的分析中，知识资本主义的兴起被列为解释过去三十年间高等教育深刻转型的四大因素之一（其余三项为：工作性质的转变、全球化、技术创新）。
 >
@@ -61,7 +63,7 @@ updated: 2026-11-11
 ---
 
 > [!example] 概念辨析
-> - vs [[Knowledge-Based Economy]]：KBE 描述经济形态（知识作为价值来源），[[Intellectual Capital|知识资本]]主义强调资本积累的**制度逻辑**（知识如何被转化为可积累、可交易的资本）。两者高度重叠但分析焦点不同。详见 知识经济 > 定义
+> - vs [[Knowledge-Based Economy]]：KBE 描述经济形态（知识作为价值来源），[[Intellectual Capital|知识资本]]主义强调资本积累的 **[[Institutional Logics|制度逻辑]]** （知识如何被转化为可积累、可交易的资本）。两者高度重叠但分析焦点不同。详见 知识经济 > 定义
 > - vs [[Knowledge-Based Economization]]：知识经济化关注 KBE 被[[Discourse|话语]]想象和物质实践**持续建构的过程**，知识资本主义则关注这一过程所导向的**制度结果**——一种以知识为资本核心形式的全球秩序
 > - vs [[New Public Management\|NPM]]：知识资本主义为 NPM 在教育中的渗透提供了宏观的经济合理性——如果知识是首要的资本形式，那么教育（[[Knowledge Production\|知识生产]]的主要场所）就应当像企业一样被管理和优化
 >

@@ -37,6 +37,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Technology Driver Hypothesis]]"
   - "[[University-Industry Collaboration]]"
+  - "[[Commodification]]"
   - "[[Lean Production]]"
   - "[[Automaticity]]"
   - "[[Falsification]]"
@@ -69,6 +70,7 @@ related_facts:
   - "[[Ministry of International Trade and Industry]]"
   - "[[Taiwan Semiconductor Manufacturing Corporation]]"
   - "[[Bell Labs]]"
+  - "[[Chinese National Laboratories]]"
   - "[[1997 Asian Financial Crisis]]"
 related_arguments: []
 sources:
@@ -76,16 +78,16 @@ sources:
 part_of:
 status: draft
 created: 2026-10-04
-updated: 2026-12-18
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Macher_1998_CMR"
 argument_key: "Argument_Macher_1998_CMR"
 argument_display_title: "Reversal of Fortune? The Recovery of the U.S. Semiconductor Industry"
 argument_kind: "journal-article"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 41
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: California Management Review
 book_title: ""
@@ -188,7 +190,7 @@ issuing_organization: ""
 
 全球半导体市场份额的逆转轨迹表明，美国产业的整体复苏与大宗存储芯片的市场格局演进存在明显分化。
 
-> [!factors] 存储市场格局演变与大宗商品化特征
+> [!factors] 存储市场格局演变与大宗[[Commodification|商品化]]特征
 > - **美国存储份额持续低迷** 1990 年后美国整体半导体销售额份额强劲反弹，但存储芯片份额仅有微弱回升。
 > - **日本存储垄断受外部冲击** 韩国三星与中国台湾厂商迅速进入 DRAM 市场，以更低制造成本削弱了日本企业的独占优势。
 > - **存储器件的大宗商品化** 存储芯片演化为高度标准化的纯大宗商品，依赖激进资本投入与微观良率，利润空间被持续压缩。
@@ -320,7 +322,7 @@ issuing_organization: ""
 >    国际技术许可与外包代工在促进技术双向流动的同时，加速了制造经验向海外新兴代工厂的转移；亚洲代工厂正逐步向微组件与逻辑芯片设计领域拓展，构成新的长期竞争压力。
 
 > [!matrix] 美国高技术产业竞争优势的五大制度基石
-> 1. **联邦研发投资优先投向学术界大学（Academia）的基础研究** 坚决将公共基础科研经费注入大学学术界与工业界，而非沉淀于封闭封闭的联邦国家实验室，确保了科学发现的高度开放披露与跨学科人才外溢。
+> 1. **联邦研发投资优先投向学术界大学（Academia）的基础研究** 坚决将公共基础科研经费注入大学学术界与工业界，而非沉淀于封闭封闭的联邦[[Chinese National Laboratories|国家实验室]]，确保了科学发现的高度开放披露与跨学科人才外溢。
 > 2. **庞大且需求严苛的本土统一大市场** 为新产品和新工艺提供了高标准的用户群体，并促进了跨产业部门间的活跃技术流动。
 > 3. **鼓励试错与企业创建的金融与治理体系** 活跃的风险投资与股权激励体系支持大量新企业探索商业化前沿，容许高频试错与敏捷退出。
 > 4. **维护市场竞争与知识产权保护的贸易与反垄断政策** 避免对特定商业产品形态进行排他性政府补贴，维护开放竞争秩序。

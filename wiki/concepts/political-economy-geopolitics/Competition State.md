@@ -9,7 +9,7 @@ aliases:
 summary: "政治经济学与教育社会学核心理论概念，指国家核心治理理性从战后福利国家提供去商品化的社会公平保障，转向在经济全球化压力下动员公共资源与教育系统以服务于国家在全球知识经济中的竞争力"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 30
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -19,6 +19,7 @@ tags:
   - theme/competitiveness
   - theme/governance
 related_concepts:
+  - "[[Commodification]]"
   - "[[Discourse]]"
   - "[[Education Export]]"
   - "[[Educational Privatisation]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Exogenous Privatisation]]"
   - "[[Nation Branding]]"
   - "[[Symbolic Capital]]"
+  - "[[Global Universities Rankings]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Governmentality]]"
@@ -54,16 +56,18 @@ related_facts:
 related_arguments:
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Wrigley_2019_ERE]]"
+  - "[[Argument_Marginson_2014_EJE]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Competition State
-> 竞争国家（Competition State）指主权国家在经济全球化与跨国资本流动压力下发生的治理理性与制度形态重组。政治经济学家菲利普·瑟尼（Philip G. Cerny, 1990, 1997）首先提出该范畴，用以概括国家职能从战后“福利国家”（Welfare State）向“竞争国家”的历史转型：国家核心使命从提供去商品化（De-commodification）的社会福利、均等公共服务与收入再分配，转向全面动员国内经济、法律与教育资源，积极提升国家在全球市场与知识产业中的竞争优势。在教育社会学研究中，[[Hannu Simola|汉努·西莫拉]]（Hannu Simola, 2008）与金莫·库尔蒂（Kimmo Kuortti, 2025）将该概念本土化于北欧情境，揭示国家如何重构政策[[Discourse|话语]]，将公共教育由平等的普遍公民权利转变为国家参与全球竞争的战略经济资产。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 380, 393–395)]]
+> 竞争国家（Competition State）指主权国家在经济全球化与跨国资本流动压力下发生的治理理性与制度形态重组。政治经济学家菲利普·瑟尼（Philip G. Cerny, 1990, 1997）首先提出该范畴，用以概括国家职能从战后“福利国家”（Welfare State）向“竞争国家”的历史转型：国家核心使命从提供去[[Commodification|商品化]]（De-commodification）的社会福利、均等公共服务与收入再分配，转向全面动员国内经济、法律与教育资源，积极提升国家在全球市场与知识产业中的竞争优势。在教育社会学研究中，[[Hannu Simola|汉努·西莫拉]]（Hannu Simola, 2008）与金莫·库尔蒂（Kimmo Kuortti, 2025）将该概念本土化于北欧情境，揭示国家如何重构政策[[Discourse|话语]]，将公共教育由平等的普遍公民权利转变为国家参与全球竞争的战略经济资产。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 380, 393–395)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向主权国家治理逻辑由“内部福利保护与公平再分配”向“外向型全球产业竞争与资本吸纳”的结构性位移。
@@ -173,5 +177,5 @@ updated: 2026-12-22
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 追踪芬兰 2010–2020 年间教育出口政策，论证竞争国家理性如何将异质教育学段串联为知识社会基础生产，并依托法规松绑与微专业培训将公立学校转化为私营产业的测试平台。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Pedersen (2011) 与 Rømer (2014) 指出循证排名将学校首要任务从民主公民培养转向国家间竞争（p. 124）。
-> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 援引 Cerny (1997) 说明各国在竞争国家背景下普遍重视跨国比较数据，这一政治经济语境推动全球大学排名成为常态化治理工具。
+> - [[Argument_Marginson_2014_EJE|Marginson (2014)]] — 援引 Cerny (1997) 说明各国在竞争国家背景下普遍重视跨国比较数据，这一政治经济语境推动[[Global Universities Rankings|全球大学排名]]成为常态化治理工具。
 > - [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]] — 援引 Cerny (2007) 指出全球大学排名日益规制竞争国家在高等教育领域的运作，将分散的国家体系整合进巩固美英主导地位的元国家项目（pp. 562–563）。

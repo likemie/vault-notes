@@ -5,7 +5,7 @@ aliases:
 summary: "对科学方法和科学权威的过度美化与神化，将其排他性外推至原本不适用的人类精神与社会探究领域的认识论倾向。科学主义将实证科学视为唯一合法的求真法则，以工具理性和概念数学化扼杀价值伦理辩论，在当代教育治理中表现为量化霸权与对多元认知方式的系统规训。"
 type: concept
 domain: "educational-philosophy"
-related_count: 91
+related_count: 92
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -81,6 +81,7 @@ related_persons:
   - "[[Max Horkheimer]]"
   - "[[Jürgen Habermas]]"
   - "[[John Hattie]]"
+  - "[[Friedrich Hayek]]"
   - "[[Frankfurt School]]"
   - "[[Martin Luther]]"
   - "[[Harold Noah]]"
@@ -115,7 +116,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-14
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -197,7 +198,7 @@ updated: 2026-12-29
 > **量化包装对[[Ecological Validity|生态效度]]的摧毁** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）指出，[[John Hattie|约翰·哈蒂]]的《[[Visible Learning|可见的学习]]》以海量数据库、精美图表与[[Meta-analysis|元分析]]统计营造出无可挑剔的科学外观，底层方法论却存在不透明与不可检验的缺陷。丹尼斯·菲利普斯（D. C. Phillips, 2014）指出，物理科学受控实验的方法论假设根本无法机械移植到充满多元[[Variable|变量]]的真实课堂之中：物理实验可以通过人工隔离排除干扰变量，但在教室环境中，情境变量本身就是承载师生主体意义与教育价值的核心要素——人为控制或滤除变量将彻底摧毁探究的生态效度（Ecological Validity）。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 34–35)]]
 
 > [!claim] Hayek (1942)
-> **反思机械移植与捍卫行动者自由意志** 弗里德里希·哈耶克（Friedrich Hayek）系统批判了近代思想界的科学主义取向。哈耶克强调，批判科学主义的核心是坚决反对将自然科学的物理因果模型机械套用于社会与人类行动，有别于反对科学本身。人类是具有自由意志与能动诠释能力的行动者，其行为建立在个体对情境信息的独特主观理解之上，绝不可能被还原为遵循恒常不变物理铁律的客体。[[Argument_Johnson_2023_CritEduc|(Hayek, 1942, cited in Johnson & Janzen, 2023, p. 27)]]
+> **反思机械移植与捍卫行动者自由意志** [[Friedrich Hayek|弗里德里希·哈耶克]]（Friedrich Hayek）系统批判了近代思想界的科学主义取向。哈耶克强调，批判科学主义的核心是坚决反对将自然科学的物理因果模型机械套用于社会与人类行动，有别于反对科学本身。人类是具有自由意志与能动诠释能力的行动者，其行为建立在个体对情境信息的独特主观理解之上，绝不可能被还原为遵循恒常不变物理铁律的客体。[[Argument_Johnson_2023_CritEduc|(Hayek, 1942, cited in Johnson & Janzen, 2023, p. 27)]]
 
 ---
 

@@ -7,10 +7,10 @@ aliases:
 summary: "指发端于功利主义道德哲学、在硅谷科技界广泛流行的意识形态运动，主张以单一量化指标计算福利最大化；被批评为一种空洞功利主义与非道德避险策略，使科技精英得以披上廉价理想主义外衣以逃避对政治共同体、国家防卫与人生意义的实质承诺。"
 type: concept
 domain: "ethics-of-technology"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/ethics-of-technology
   - theme/technological-republic
@@ -23,13 +23,16 @@ related_concepts:
   - "[[Technological Agnosticism]]"
   - "[[Hard Belief]]"
   - "[[Junzi]]"
+  - "[[Student Attitude]]"
+  - "[[Globalism]]"
   - "[[Hard Power]]"
   - "[[The Sublime]]"
   - "[[Technological Republic]]"
   - "[[Civic Rituals]]"
   - "[[Value Neutrality]]"
   - "[[Soft Belief]]"
-related_theories: []
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods:
   - "[[Cost-Benefit Analysis]]"
 related_instruments: []
@@ -44,13 +47,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-09
-updated: 2026-11-14
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Effective Altruism
-> 有效利他主义（Effective Altruism, EA）是指发端于当代应用伦理学与功利主义哲学、在过去十年被硅谷科技阶层广泛接纳的一种道德运动与意识形态[[Paradigm|范式]]。该范式主张以伦理[[Cosmopolitanism|普世主义]]与量化[[Cost-Benefit Analysis|成本效益分析]]为判准，将个体行动与资本捐赠精确导向能够最大化增进人类（乃至非人类）整体福利的单一指标领域；然而在当代科技政治视阈下，它被批判为一种回避实质政治决断的“空洞功利主义”，充当了科技精英逃避民族国家防卫义务与公民共同体承诺的道德避险工具。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, pp. 212–215)]]
+> 有效利他主义（Effective Altruism, EA）是指发端于当代应用伦理学与[[Utilitarianism|功利主义]]哲学、在过去十年被硅谷科技阶层广泛接纳的一种道德运动与意识形态[[Paradigm|范式]]。该范式主张以伦理[[Cosmopolitanism|普世主义]]与量化[[Cost-Benefit Analysis|成本效益分析]]为判准，将个体行动与资本捐赠精确导向能够最大化增进人类（乃至非人类）整体福利的单一指标领域；然而在当代科技政治视阈下，它被批判为一种回避实质政治决断的“空洞功利主义”，充当了科技精英逃避民族国家防卫义务与公民共同体承诺的道德避险工具。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, pp. 212–215)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向一种将复杂的道德责任、文明传承与国家忠诚还原为纯粹算术效用折算的现代技术官僚道德观。
@@ -72,7 +75,7 @@ updated: 2026-11-14
 > | 维度 | 有效利他主义（Effective Altruism） | 儒家君子德性（[[Junzi]]） | 硬信念（[[Hard Belief]]） |
 > |---|---|---|---|
 > | **伦理判准** | 单一量化效用计算与福利最大化 | 仁义礼智信、家国忠诚与实质德性修养 | 捍卫宪政民主与制度理想的坚定意志 |
-> | **共同体态度** | 超脱民族国家边界的抽象全球主义 | 根植于家庭、社会与国家的差序伦理格局 | 明确承担捍卫特定政治共同体与国家安全的责任 |
+> | **共同体[[Student Attitude\|态度]]** | 超脱民族国家边界的抽象[[Globalism\|全球主义]] | 根植于家庭、社会与国家的差序伦理格局 | 明确承担捍卫特定政治共同体与国家安全的责任 |
 > | **应对政治现实** | 以算术慈善回避地缘竞争与制度防卫 | 勇于承担公共治理与政治教化天职 | 面对地缘安全危机，动用[[Hard Power\|硬实力]]捍卫自由秩序 |
 > | **潜在危机** | 沦为科技精英免除道德审查的廉价掩护与虚无主义 | 若缺乏法治约束易转变为宗族依附 | 若缺乏审慎节制易滑入意识形态教条 |
 

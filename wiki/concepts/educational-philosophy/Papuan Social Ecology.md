@@ -8,7 +8,7 @@ aliases:
 summary: "源自新几内亚岛巴布亚原住民文化与社会生态理论交叉的生态哲学构念，强调人是自然生态系统的有机组成部分，主张以人与环境的灵性互依和代际永续抵抗资本主义掠夺式开发；在高等教育去殖民化中，为系统内部各单元承担差异化互补功能、构建互惠共生的高教区域生态提供本体论依托"
 type: concept
 domain: "educational-philosophy"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Ubuntu]]"
   - "[[Sejahtera]]"
   - "[[Developmentalism]]"
+  - "[[Commodification]]"
   - "[[Paradigm]]"
   - "[[Student Attitude]]"
   - "[[Kapwa]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-12-16
+updated: 2026-12-30
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-12-16
 > | 地缘文化渊源 | 美拉尼西亚巴布亚原住民传统与群岛生态网络 | 南美安第斯克丘亚与艾马拉原住民宇宙观 | 马来群岛原住民传统与伊斯兰文化浸润 |
 > | 人与自然关系 | 人类作为自然生态系统不可分割的组分共生 | 赋予自然母亲（Pachamama）法律与宪制主体资格 | 生态永续作为全人幸福与和平生存的物质基石 |
 > | 治理批判指向 | 批判指责未开发为失败的新自由主义资源掠夺观 | 瓦解西方资本主义线性增长与[[Developmentalism\|发展主义]]崇拜 | 抵御资本驱动的学业超生产力与西方学术依附 |
-> | 高教应用模式 | 倡导系统内异质院校差异化互补与生态共存 | 推动去商品化、去西方中心的高教知识生态 | 统筹身心修养、在地知识自立与整体繁荣 |
+> | 高教应用模式 | 倡导系统内异质院校差异化互补与生态共存 | 推动去[[Commodification\|商品化]]、去西方中心的高教知识生态 | 统筹身心修养、在地知识自立与整体繁荣 |
 
 ---
 

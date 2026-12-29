@@ -9,7 +9,7 @@ aliases:
 summary: "由政府间组织或跨国学术联盟（如 OECD、IEA）主持，采用标准化跨文化心理测量学技术（如 IRT、矩阵抽样）与代表性概率抽样，对不同国家和地区的学生或成年人群体的认知素养与背景变量进行系统测度与比较分析的大型评价范式。作为“硬事实施展软权力”与数字治理的物质技术中枢，推动全球教育从“投入要素规制”迈向“基于产出与排名的绩效规制”，但亦因诱发 PISA 冲击、课程狭窄化及全球趋同而饱受批判。"
 type: concept
 domain: "comparative-education"
-related_count: 74
+related_count: 75
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -55,6 +55,7 @@ related_concepts:
   - "[[Self-Efficacy]]"
   - "[[Sense of School Belonging]]"
   - "[[Academic Anxiety]]"
+  - "[[Civic Obligation]]"
   - "[[Evaluation Research]]"
 related_theories:
   - "[[Social Topology]]"
@@ -103,7 +104,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -219,7 +220,7 @@ updated: 2026-12-20
 > - **信效度、抽样争议与系统[[Side Effects|副作用]]盲区** 既有[[Document|文献]]对 PISA 与 TIMSS 的方法信效度（Feniger & Lefstein, 2014; Kreiner & Christensen, 2014; Morrison, 2013; Stewart, 2013）与抽样代表性（Loveless, 2014）提出过持续质疑；与此同时，若政策界仅聚焦跨国认知分数排名，容易忽视两项测评自身所揭示的非认知与福祉反差，即高分体系在学科自信、愉悦感、科学[[Self-Efficacy|自我效能]]、生活满意度与[[Sense of School Belonging|学校归属感]]上往往显著偏低、[[Academic Anxiety|学业焦虑]]显著偏高。[[Argument_Zhao_2018_TeachersCollegePress_Ch04|(Zhao, 2018, pp. 85, 93–97)]]
 
 > [!warning] 适用局限
-> ILSAs 仅能测量特定横截面时点上的可编码认知技能；它既无法测量学校在品格、道德与公民责任维度的隐性培育价值，亦不能代替长周期的微观质性教育[[Ethnography\|人类学研究]]。
+> ILSAs 仅能测量特定横截面时点上的可编码认知技能；它既无法测量学校在品格、道德与[[Civic Obligation|公民责任]]维度的隐性培育价值，亦不能代替长周期的微观质性教育[[Ethnography\|人类学研究]]。
 
 ---
 

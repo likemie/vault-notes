@@ -8,7 +8,7 @@ aliases:
 summary: "以多元行动者横向协作、关系协调与异层结构替代垂直科层或纯粹市场的公共治理方式；在批判教育政策与演化科技政策中，阐明国家积极运用特许赋权、资助中介并缔造市场以充当异层担保人，并通过去中心化探索网络引领使命导向的跨部门创新。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 101
+related_count: 102
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -113,6 +113,7 @@ related_facts:
   - "[[Australian Education Research Organisation]]"
   - "[[Social Ventures Australia]]"
   - "[[ARPA-E]]"
+  - "[[Chinese National Laboratories]]"
   - "[[ASEAN]]"
   - "[[CAMPUS Asia]]"
   - "[[ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education]]"
@@ -133,7 +134,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-05-04
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -266,7 +267,7 @@ updated: 2026-12-20
 > **创新政策与治理能力维度：去中心化网络中的使命引领与试错包容** 阐明网络治理在科技与产业攻关中如何破除垂直官僚僵化，以灵活的项目经理制与组合管理激发跨部门创新。
 
 > [!claim] Mazzucato, M.
-> **去中心化探索型公共网络的创新机制** [[Mariana Mazzucato|马祖卡托]]指出，应对21世纪重大社会挑战（如气候变化、公共健康）要求国家超越垂直指令或单纯将研发外包给商业咨询公司的做法，构建具备内部动态能力的“去中心化探索型公共网络”（如 [[DARPA]]、[[ARPA-E]]）。在这种网络化治理中，公共部门充当领头投资人并设立宏观战略使命方向，同时赋予去中心化项目团队充分的立项、试错与快速止损自主权，激励大学、国家实验室与私营企业开展自下而上的多元技术路线探索，实现战略集中与战术分散的有机整合。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 807–808)]]
+> **去中心化探索型公共网络的创新机制** [[Mariana Mazzucato|马祖卡托]]指出，应对21世纪重大社会挑战（如气候变化、公共健康）要求国家超越垂直指令或单纯将研发外包给商业咨询公司的做法，构建具备内部动态能力的“去中心化探索型公共网络”（如 [[DARPA]]、[[ARPA-E]]）。在这种网络化治理中，公共部门充当领头投资人并设立宏观战略使命方向，同时赋予去中心化项目团队充分的立项、试错与快速止损自主权，激励大学、[[Chinese National Laboratories|国家实验室]]与私营企业开展自下而上的多元技术路线探索，实现战略集中与战术分散的有机整合。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 807–808)]]
 
 > [!claim] [[Erica Fuchs|Fuchs, E. R. H.]]
 > **[[Embedded Network Governance|嵌入型网络治理]]与研发网络的架构重塑** [[Erica Fuchs|埃丽卡·福克斯]]指出，去中心化探索网络能够成功引导国家战略[[Technological Trajectories|技术轨道]]，关键在于公共代理人依托其专业威望与网络中心位置实施“嵌入型网络治理”。项目经理不仅撮合产学研合作，更主动运用[[Network Plasticity|网络可塑性]]（Network plasticity），通过识别前沿方向、播撒共同主题、组织闭门工作坊打破企业专有技术壁垒以促进知识横向流动、提供第三方声誉背书以及严格断乳退出，在不挑选单一赢家的前提下重塑研发者社会网络，克服了[[Vertical Disintegration|纵向碎片化产业生态]]中长期平台协调失灵的结构性困境。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, pp. 1144–1146)]]

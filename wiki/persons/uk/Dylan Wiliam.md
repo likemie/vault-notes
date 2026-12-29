@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 25
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -35,17 +35,18 @@ related_concepts:
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Visible Learning]]"
   - "[[Variable]]"
+  - "[[Instructional Sensitivity]]"
   - "[[Operationalization]]"
   - "[[Validity as Inferences]]"
   - "[[Epistemic Stances]]"
-  - "[[Instructional Sensitivity]]"
 related_theories: []
 related_methods:
   - "[[Difference-in-Differences]]"
   - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
-related_persons: []
+related_persons:
+  - "[[Friedrich Hayek]]"
 related_arguments:
   - "[[Argument_Wiliam_2019_ERE]]"
   - "[[Argument_Cowen_2019_ERE]]"
@@ -56,7 +57,7 @@ related_facts:
 confidence: medium
 status: active
 created: '2026-05-01'
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 ---
@@ -80,7 +81,7 @@ updated: 2026-12-08
 > 运用高德曼（Goldman, 1976）的区分理论（Discrimination [[Theory of Knowledge|Theory of Knowledge]]），威廉论证教育研究的知识主张随着新证据的[[Emergence|涌现]]会在后续受到挑战；这源于新证据揭示了原始研究当时未能区分的替代因果状态，知识地位取决于相关替代状态是否存在以及研究者能否予以区分。以自身能力分组研究为例，早期双重差分分析显示[[Tracking|能力分组]]降低[[Academic Achievement|学业成就]]，但随后关于教师质量变异性的证据（Hanushek & Rivkin, 2010）表明教师间 1 个标准差对应学生成就 0.15 SD 差异，由此揭示早期测得的“能力分组效应”可能混杂了“教师分配效应”。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 8–10)]]
 
 > [!person-thesis] 主张二｜教育改进应追问“在什么条件下有效”，并依托局部情境知识作决策
-> 几乎任何干预都在某个地方有效，但没有干预在所有地方有效，因此追问“什么有效”具有误导性，正确的问题是“在什么条件下这一干预有效”。改进教育要求利益相关者成为批判性的研究消费者，评估教育优先事项须依次回答四个问题：（1）是否解决当前面临的问题；（2）能获得多少改进；（3）成本几何；（4）在本地是否有效；其中第四问唯有掌握哈耶克（Hayek, 1945）所言“特定时间和地点环境的[[Local Knowledge in Evidence-Based Policy|地方知识]]”的一线人员方能回答。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 11–12)]]
+> 几乎任何干预都在某个地方有效，但没有干预在所有地方有效，因此追问“什么有效”具有误导性，正确的问题是“在什么条件下这一干预有效”。改进教育要求利益相关者成为批判性的研究消费者，评估教育优先事项须依次回答四个问题：（1）是否解决当前面临的问题；（2）能获得多少改进；（3）成本几何；（4）在本地是否有效；其中第四问唯有掌握[[Friedrich Hayek|哈耶克]]（Hayek, 1945）所言“特定时间和地点环境的[[Local Knowledge in Evidence-Based Policy|地方知识]]”的一线人员方能回答。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 11–12)]]
 
 > [!person-thesis] 主张三｜效度属于推论属性而非工具固有属性，元-[[Meta-analysis|元分析]]不适合直接充当教育政策处方
 > 继承克朗巴赫（Cronbach, 1971）与梅西克（Messick, 1989）的效度传统，威廉指出效度属于从数据得出推论的属性，验证是持续汇集证据以支持首选解释并排除替代解释的过程。基于此，他断言如[[Visible Learning|可见的学习]]与[[Education Endowment Foundation|教育捐赠基金会]]（EEF）工具包这类[[Meta-meta-analysis|元-元分析]]均值排名在教育政策制定中不应承担直接决策角色。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 10–12)]]

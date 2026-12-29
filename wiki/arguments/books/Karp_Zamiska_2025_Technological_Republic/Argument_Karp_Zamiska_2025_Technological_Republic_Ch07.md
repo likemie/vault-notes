@@ -11,10 +11,10 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch07"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch07"
 argument_display_title: "A balloon cut loose"
 argument_kind: "book-chapter"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 51
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: "The Technological Republic: Hard Power, Soft Belief, and the Future of the West"
 publication_place: "New York"
 publisher: "Crown Currency"
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Cultural Relativism]]"
   - "[[Multiculturalism]]"
   - "[[Neoliberalism]]"
+  - "[[Civic Obligation]]"
   - "[[Student Attitude]]"
   - "[[Technological Republic]]"
   - "[[Epoché]]"
@@ -79,6 +80,7 @@ related_persons:
   - "[[Martin Luther]]"
   - "[[Joseph Tussman]]"
   - "[[Aristotle]]"
+  - "[[John Stuart Mill]]"
   - "[[Claude Lévi-Strauss]]"
 related_facts:
   - "[[1968 Stanford Western Civ Reform]]"
@@ -93,7 +95,7 @@ related_arguments: []
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 ---
 
@@ -172,7 +174,7 @@ updated: 2026-12-20
 > - **1976年12月 — 历史学会年会正式宣告旧[[Paradigm|范式]]终结** 切耶特发表标志性演说，西方正典大纲被广泛拆解，全美高校转向自由选修与[[Diversity Courses|多元文化课程]]模式（pp. 83, 86–87）。
 
 > [!case] 图斯曼质疑选目武断性与编辑特权
-> 在课程拆解过程中，批评者往往聚焦于大纲选目的武断性。例如加州大学[[Edmund Burke|伯克]]利分校哲学系主任[[Joseph Tussman|约瑟夫·图斯曼]]（[[Joseph Tussman]]）在1968年发问：既然选了柏拉图，为何不选[[Aristotle|亚里士多德]]？为何没有更多欧里庇得斯？选了《失乐园》，为何不选但丁？选了密尔，为何不选马克思？（p. 88）。然而，这种技术性的篇目编辑争议掩盖了更为本质的文明断裂。
+> 在课程拆解过程中，批评者往往聚焦于大纲选目的武断性。例如加州大学[[Edmund Burke|伯克]]利分校哲学系主任[[Joseph Tussman|约瑟夫·图斯曼]]（[[Joseph Tussman]]）在1968年发问：既然选了柏拉图，为何不选[[Aristotle|亚里士多德]]？为何没有更多欧里庇得斯？选了《失乐园》，为何不选但丁？选了[[John Stuart Mill|密尔]]，为何不选马克思？（p. 88）。然而，这种技术性的篇目编辑争议掩盖了更为本质的文明断裂。
 
 > [!warrant]- 失去文明锚定导致国家历史沦为断线气球
 > 美国历史学会早在1890年代的审查委员会报告中就曾指出，美国历史如果脱离了欧洲历史与西方传统的滋养，就像一只在半空中漂浮的气球（a balloon sailing in mid-heaven）。然而随着大学体制全线放弃正典通识教育，这只维系国家历史深度与共同公民信仰的气球被彻底切断了绳索，在虚无中随风漂走（A balloon cut loose）（p. 88）。
@@ -231,7 +233,7 @@ updated: 2026-12-20
 > |---|---|---|
 > | **精神纽带** | 拥有一套关于国家事业过去、现在与未来的连贯历史叙事与伦理抱负 | 仅包含对他人权利的消极尊重与对[[Neoliberalism\|新自由主义]]自由市场规则的遵循 |
 > | **社会黏合剂** | 深刻理解参与民主共和国建设这一宏大历史实验的崇高公共意义 | 依赖分享通用语言以及娱乐、体育、时尚与消费品等松散流行文化 |
-> | **公民责任** | 愿意为国家安全、公共利益与宪政制度承担正面防卫与奉献义务 | 奉行政治冷漠、避险主义，对政府行为保持疏离并视其为外在负担 |
+> | **[[Civic Obligation\|公民责任]]** | 愿意为国家安全、公共利益与宪政制度承担正面防卫与奉献义务 | 奉行政治冷漠、避险主义，对政府行为保持疏离并视其为外在负担 |
 > | **科技精英[[Student Attitude\|态度]]** | 将尖端工程创新与国家战略使命深度绑定，重铸[[Technological Republic\|技术共和国]] | 退缩为纯粹面向个人消费者的代码建造者，深陷[[Technological Agnosticism\|技术不可知论]] |
 
 > [!logic-map]- 正典解构到技术不可知论的演进逻辑

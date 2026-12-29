@@ -14,7 +14,7 @@ subtype: program
 region: finland
 fact_region: "finland"
 fact_kind: "program"
-fact_related_count: 30
+fact_related_count: 31
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ tags:
   - higher-education
 related_concepts:
   - "[[Education Export]]"
+  - "[[Commodification]]"
   - "[[Research Universities]]"
   - "[[Study Abroad]]"
   - "[[Discourse]]"
@@ -66,13 +67,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-09
-updated: 2026-11-15
+updated: 2026-12-30
 ---
 
 ---
 
 > [!claim] 项目定位
-> 芬兰政府[[Education Export|教育出口]]计划（Finnish Government Education Export Programme, FGEE）是由芬兰教育与文化部（MINEDU）联合经济与就业部、外交部等核心行政部门自 2010 年起协同推进的国家级长期战略工程。该工程旨在将芬兰享誉全球的公共教育声誉转化为具有高附加值的国家出口服务贸易产业，打破二战以来北欧福利国家教育去商品化与完全免费的法定惯例，推动各级公立教育系统融入全球商业竞争格局。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 376–378, 381)]]
+> 芬兰政府[[Education Export|教育出口]]计划（Finnish Government Education Export Programme, FGEE）是由芬兰教育与文化部（MINEDU）联合经济与就业部、外交部等核心行政部门自 2010 年起协同推进的国家级长期战略工程。该工程旨在将芬兰享誉全球的公共教育声誉转化为具有高附加值的国家出口服务贸易产业，打破二战以来北欧福利国家教育去[[Commodification|商品化]]与完全免费的法定惯例，推动各级公立教育系统融入全球商业竞争格局。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 376–378, 381)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2010 年以教育部发布《芬兰教育出口战略》为正式起点，跨越 2010–2020 年间五届联合内阁，以三年或四年为一周期推行系列战略行动计划与路线图，常态化实施至今。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 381, 396)]]

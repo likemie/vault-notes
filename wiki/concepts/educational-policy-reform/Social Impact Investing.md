@@ -10,7 +10,7 @@ aliases:
 summary: "指将金融市场的风险投资与私募股权纪律同明确可测量的社会或教育改善目标相结合的投资范式。主要表现为以社会影响力债券为代表的金融衍生合同，以及以高参与度管理介入为特征的风险慈善。在追求财务保值增值的同时，要求以经审计的因果量规考核社会回报；但在教育实践中，不仅驱动了公共财政向私营资本的逆向输送，而且容易与本土弱势社区的文化自治产生剧烈治理冲突。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Return on Investment]]"
   - "[[Alienation]]"
   - "[[Public Value]]"
+  - "[[Commodification]]"
   - "[[Quasi-market]]"
   - "[[Professional Judgment]]"
   - "[[Instrumental Rationality]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-12-17
+updated: 2026-12-30
 ---
 
 ---
@@ -101,7 +102,7 @@ updated: 2026-12-17
 > [!feature] 核心要素
 > - **私市股权与风投纪律导入（Private Equity & VC Disciplines）** 将严格的尽职调查（Due Diligence）、投资组合管理、流动性控制与退场机制系统引入公共教育与公益资助领域。[[Argument_Rowe_2023_ECNUROE|(Rowe, 2023, p. 520)]]
 > - **高介入度管理与董事会渗透（High-Engagement Governance）** 投资机构不限于提供资金，是派遣专业顾问入驻受助学校董事会，以“能力建设”为名重组学校组织架构与决策流程。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 61–63)]]
-> - **成果量规与指标证券化（Metric Commodification & Securitisation）** 复杂的教育全人成长被简化为单一因果指标（如测试分数或出勤率提升），并将其直接折算为政府应向投资者支付的溢价分红基准。[[Argument_Rowe_2023_ECNUROE|(Rowe, 2023, p. 524)]]
+> - **成果量规与指标证券化（Metric [[Commodification]] & Securitisation）** 复杂的教育全人成长被简化为单一因果指标（如测试分数或出勤率提升），并将其直接折算为政府应向投资者支付的溢价分红基准。[[Argument_Rowe_2023_ECNUROE|(Rowe, 2023, p. 524)]]
 > - **多层控股法人架构（Multi-tier Corporate Architecture）** 依托担保有限公司、投资名义人公司（Nominees）与免税慈善基金会，构筑兼具免税优惠与商业保密特权的法人资本网格。[[Argument_Rowe_2023_ECNUROE|(Rowe, 2023, pp. 524, 528)]]; [[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 47–53)]]
 > - **咨询分包与公共资本外流（Consulting Extraction & Resource Drain）** 影响力投资项目高度依赖外部营利性智库与管理咨询商研制评估工具，导致天量公益与公共资金被中介机构以管理费和评估费名义截留。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 76–80)]]
 > - **公共财政倒流与风险转嫁（Fiscal Extraction & Risk Externalisation）** 表面由私人资金先期垫付，实质上在项目达标后由政府国库支付高额利息溢价，使国家税收转变为保障私人资本无风险获利的后盾。[[Argument_Rowe_2023_ECNUROE|(Rowe, 2023, pp. 527–528)]]

@@ -8,7 +8,7 @@ aliases:
 summary: "主张削减公共开支、去管制化、推行私有化与市场竞争的经济与政治治理哲学，在教育领域表现为引入准市场、择校竞争与绩效问责机制，将受教育者重塑为理性消费者并优先服务经济生产力"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 63
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -33,7 +33,9 @@ related_concepts:
   - "[[Competition State]]"
   - "[[Bildung]]"
   - "[[International Education]]"
+  - "[[Commodification]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Global Universities Rankings]]"
   - "[[Geopolitics]]"
   - "[[Policy Borrowing]]"
   - "[[Epistemology]]"
@@ -77,6 +79,7 @@ related_arguments:
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Chiu_2012_JCST]]"
+  - "[[Argument_Pusser_Marginson_2013_JHE]]"
   - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_McKnight_2020_Discourse]]"
@@ -90,7 +93,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 ---
@@ -131,7 +134,7 @@ updated: 2026-12-22
 > - **公民身份的消费主义[[Alienation|异化]]** 将家长与学生界定为教育市场的自主理性消费者，使个体对教育结果自行承担投资风险与责任，削弱了教育作为社会共同体契约的集体属性。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 54–55)]]
 > - **财政缩减与成本分担** 提倡公共开支精简与公共部门减负，倡导通过收取学费、筹集校友捐赠和[[University-Industry Collaboration|产学合作]]实现办学经费多元化。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 53–54)]]
 > - **循证排名与[[Competition State|竞争国家]]转向** 在全球新自由主义教育治理中，标准化证据与[[Effect Size|效应量]]排名向全球市场输送可比信息，促使学校从培养民主公民转向训练参与国际竞争的行动者，边缘化民主、团结与教化（[[Bildung]]）等多元教育目的。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 124)]]
-> - **[[International Education|国际教育]]商品化与八理论集合** 在国际教育中，新自由主义汇聚职业主义、经济理性主义、管理理论、人力资本理论、[[Public Choice Theory|公共选择理论]]、代理理论、货币主义与专业主义，将高等教育与跨国援助重塑为可交换的私有消费品（如[[World Bank|世界银行]] [[EdInvest]] 贷款推动受援国结构调整）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> - **[[International Education|国际教育]][[Commodification|商品化]]与八理论集合** 在国际教育中，新自由主义汇聚职业主义、经济理性主义、管理理论、人力资本理论、[[Public Choice Theory|公共选择理论]]、代理理论、货币主义与专业主义，将高等教育与跨国援助重塑为可交换的私有消费品（如[[World Bank|世界银行]] [[EdInvest]] 贷款推动受援国结构调整）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!logic-map]- 新自由主义在教育治理中的传导链条
 > ```mermaid
@@ -152,7 +155,7 @@ updated: 2026-12-22
 > **效率优先替代实质均等** 伴随新自由主义经济政策在全球的扩张，公共教育体系在财政紧缩约束下被要求以更少投入产出更高效益，促使教育战略重点由促进阶层平等转向追求系统效率与国家经济[[Competitiveness|竞争力]]。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, p. 55)]]
 
 > [!claim] [[Argument_Pusser_Marginson_2013_JHE|Pusser and Marginson (2013)]]
-> **全球排名合法化财富积累与商业价值** 尽管各国长期承诺高等教育同时产出公共与私人利益，但在主流全球大学排名标准下，最具合法性的办学项目集中于私人收益与财富积累，弱势群体准入、可负担性与社会正义几乎被排除在指标之外；这种跨国趋同植根于新自由主义重构所伴随的社会议程收缩与商业价值抬升，使排名成为设定并合法化新自由主义国家议程的治理工具。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 559–560, 563)]]
+> **全球排名合法化财富积累与商业价值** 尽管各国长期承诺高等教育同时产出公共与私人利益，但在主流[[Global Universities Rankings|全球大学排名]]标准下，最具合法性的办学项目集中于私人收益与财富积累，弱势群体准入、可负担性与社会正义几乎被排除在指标之外；这种跨国趋同植根于新自由主义重构所伴随的社会议程收缩与商业价值抬升，使排名成为设定并合法化新自由主义国家议程的治理工具。[[Argument_Pusser_Marginson_2013_JHE|(Pusser & Marginson, 2013, pp. 559–560, 563)]]
 
 ---
 

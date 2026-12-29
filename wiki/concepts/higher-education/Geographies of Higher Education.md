@@ -7,7 +7,7 @@ aliases:
 summary: "人文地理学视角下研究高等教育机构分布、跨国学术与学生流动、出版空间学术霸权及新自由主义审计文化的新兴领域，兼顾大学的物质地理与声誉地理分析。"
 type: concept
 domain: "higher-education"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Import Substitution Industrialisation]]"
   - "[[Neoliberalism]]"
   - "[[Audit Cultures]]"
+  - "[[Commodification]]"
   - "[[Academic Freedom]]"
   - "[[Knowledge Production]]"
   - "[[Research Universities]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-12-21
 > - **大学的多尺度[[Research Impact|社会经济影响]]** 经济地理学与学习区域[[Document|文献]]考察大学在区域经济发展、毕业生供给、创新产出及全球知识枢纽形成中的作用，同时探讨名誉学位授予与学生化（studentification）等社会文化效应。
 > - **跨国学术与[[Student Mobility|学生流动]]** 研究历史与当代学者循环流动如何促成跨国知识网络，并分析国际学生的迁徙决策、[[Educational Space|教育空间]]中的排斥与纳入以及跨境教育策略。
 > - **[[Scientific Hegemony|学术霸权]]与国际出版空间** 检视主导学术话语的核心中心与边缘位置之间的不对称关系，关注英语期刊与科学信息研究所（Institute for Scientific Information, [[Import Substitution Industrialisation|ISI]]）数据库对国际性与高质量的界定。
-> - **[[Neoliberalism|新自由主义]]企业化与[[Audit Cultures|审计文化]]** 批判市场力量对研究与教学的渗透、教育市场化、知识商品化以及限制[[Academic Freedom|学术自由]]的审计文化。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
+> - **[[Neoliberalism|新自由主义]]企业化与[[Audit Cultures|审计文化]]** 批判市场力量对研究与教学的渗透、教育市场化、知识[[Commodification|商品化]]以及限制[[Academic Freedom|学术自由]]的审计文化。[[Argument_Jöns_Hoyler_2013_Geoforum|(Jöns & Hoyler, 2013)]]
 
 ---
 

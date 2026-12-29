@@ -5,7 +5,7 @@ aliases:
 summary: "指知识密集型资本主义的物质过程如何通过想象、指标和社会实践被话语建构并制度化的过程。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 52
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Critical Junctures]]"
   - "[[Knowledge Production]]"
   - "[[Datafication of Education]]"
+  - "[[Commodification]]"
   - "[[Epistemology]]"
   - "[[Alienation]]"
   - "[[Hub and Flow Imaginaries]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-07'
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 > [!info] 定义
@@ -165,7 +166,7 @@ Polanyi 提供了一个关键的方法论启示：**要理解经济，必须分�
 
 3. **作为治理数据采集的知识** 对政治社区作为知识经济体表现和发展数据的持续采集，用于政策制定和领土治理。这是国家将知识经济从[[Discourse|话语]]转化为可管理的治理对象的技术条件——没有数据采集，就没有管理知识经济的可能
 
-4. **作为数据化利润池的知识** 社会的普遍数据化（[[Datafication of Education|datafication]]）——数据成为关于人类行为、需求和欲望的有价值信息池，可被收集、储存、加工、商品化并最终实现为利润，也可用于政治监控和市场营销。这是四个含义中最具当代特征的一层：知识不仅是思想和创新，更是从社会生活的每一个角落被提取出来的数据
+4. **作为数据化利润池的知识** 社会的普遍数据化（[[Datafication of Education|datafication]]）——数据成为关于人类行为、需求和欲望的有价值信息池，可被收集、储存、加工、[[Commodification|商品化]]并最终实现为利润，也可用于政治监控和市场营销。这是四个含义中最具当代特征的一层：知识不仅是思想和创新，更是从社会生活的每一个角落被提取出来的数据
 
 这四层含义不是平行的，而是嵌套的：第 1 层（生产要素）的运作依赖于第 2 层（履行性知识）为它提供合法性和方向，依赖于第 3 层（治理数据）为它提供可管理的对象，并日益依赖于第 4 层（数据化）为它提供利润来源。
 

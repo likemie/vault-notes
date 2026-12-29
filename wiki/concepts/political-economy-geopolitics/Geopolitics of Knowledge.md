@@ -6,7 +6,7 @@ aliases:
 summary: "围绕知识生产、流动、控制和利用展开的地缘政治竞争形态，用于分析高等教育、科研和技术如何成为国际权力关系的一部分。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 105
+related_count: 107
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Global Regionalisms]]"
   - "[[Global Education Industry]]"
+  - "[[Commodification]]"
   - "[[Spatial Sortings]]"
   - "[[Geopolitics of Higher Education]]"
   - "[[Opportunity Structure]]"
@@ -108,6 +109,7 @@ related_facts:
   - "[[Horizon 2020 SSH Integration]]"
   - "[[Academic Ranking of World Universities]]"
   - "[[Australia in the Asian Century White Paper]]"
+  - "[[US News and World Report]]"
   - "[[Sino-American Trade War]]"
   - "[[US-China Economic and Security Review Commission]]"
   - "[[Thousand Talents Program]]"
@@ -130,7 +132,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-07'
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -244,7 +246,7 @@ updated: 2026-12-21
 > - [[Space-Making]] — [[Argument_Marginson_2025_ECNUROE\|Marginson（2025）]]基于 Lefebvre and Massey 发展的高等教育空间制造三维框架（物质结构、想象与实践）
 > - [[Multiplicity]] — Massey 的多重性概念预测并解释全球化意外促进[[Heterogeneity\|异质性]]而非同质化的趋势
 > - [[Global Regionalisms]] — Robertson et al.（2016）揭示高等教育如何通过区域整合项目成为地缘政治想象的核心支柱
-> - [[Global Education Industry]] — 经济化、商品化、私有化等概念为 GPK 提供"肥沃的土壤和生产性的推力"（Thompson & Parreira do Amaral, 2022, p.12）
+> - [[Global Education Industry]] — 经济化、[[Commodification|商品化]]、私有化等概念为 GPK 提供"肥沃的土壤和生产性的推力"（Thompson & Parreira do Amaral, 2022, p.12）
 
 > [!framework-table]- 两条 GPK 理论脉络比较
 > |  | [[Critical Geopolitics\|批判地缘政治学]] | [[Decolonial Geopolitics of Knowledge\|去殖民知识地缘政治]] |
@@ -387,7 +389,7 @@ updated: 2026-12-21
 > 1. **作为国家权力的标志** "排名构成了国家权力的标志之一"（Cantwell, 2016, p.316）——拥有顶尖排名大学可以提升国家的国际声望和软实力（[[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, p.138]]）
 > 2. **作为不平等合法化的工具** 排名"确认、巩固和再生产高等教育的声望和权力"（Marginson, 2009, p.600），将全球[[Knowledge Production\|知识生产]]中的资源差异和不均衡结构合法化为"自然的"等级秩序（[[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, pp.132, 134]]）
 > 3. **作为全球竞争驱动者** 排名驱动"高等教育中的市场式竞争"（[[Argument_Marginson_2014_EJE|Marginson, 2014, p.47]]），使高等教育从"以社会为主的机构转变为经济政策的基石并负有地缘政治责任"（Hazelkorn, 2018, p.16）
-> 4. **认识论层面的治理效应** 排名"惩罚"那些履行公共使命而非追求研究卓越的机构——肯塔基大学案例中，USNWR 因该大学招收大量低收入和少数族裔学生而系统性压低其排名，迫使其在排名目标和赠地使命之间做出选择（[[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, pp.125–126]]）
+> 4. **认识论层面的治理效应** 排名"惩罚"那些履行公共使命而非追求研究卓越的机构——肯塔基大学案例中，[[US News and World Report|USNWR]] 因该大学招收大量低收入和少数族裔学生而系统性压低其排名，迫使其在排名目标和赠地使命之间做出选择（[[Argument_Boyadjieva_2022_Springer\|Boyadjieva, 2022, pp.125–126]]）
 > 5. **光环效应与[[Path Dependence|路径依赖]]** "后来者、新兴大学和国家难以打入。排名对竞争中的大学并不'公平'——出发位置明显不对等"（[[Argument_Marginson_2014_EJE|Marginson, 2014, p.46]], cit. in Boyadjieva, 2022, p.135）
 
 > [!citation-card] Amsler & Bolsmann, 2012

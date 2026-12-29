@@ -7,7 +7,7 @@ aliases:
 summary: "以个人基本自由权与自我所有权为道德根基的规范政治哲学，主张仅保留保护契约与私有财产的最小国家，反对家长主义立法、道德立法以及出于再分配目的的征税。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 13
+theory_related_count: 17
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -21,6 +21,8 @@ related_concepts:
   - "[[Self-Ownership]]"
   - "[[Discourse]]"
   - "[[Research Question]]"
+  - "[[Organ Markets]]"
+  - "[[Assisted Suicide]]"
   - "[[Moral Desert]]"
 related_theories:
   - "[[Utilitarianism]]"
@@ -28,18 +30,20 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Friedrich Hayek]]"
   - "[[Milton Friedman]]"
   - "[[Robert Nozick]]"
   - "[[Michael Sandel]]"
 related_facts:
   - "[[United States Congress]]"
+  - "[[Rotenburg Cannibalism Case]]"
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -56,7 +60,7 @@ updated: 2026-12-29
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 作为系统学说兴起于 20 世纪中叶反对福利国家的思想浪潮。奥地利裔经济学家兼哲学家弗里德里希·哈耶克（Friedrich A. Hayek）于《自由宪章》（*The Constitution of Liberty*, 1960）奠定反强制平等论调；美国经济学家[[Milton Friedman|米尔顿·弗里德曼]]（Milton Friedman）于《资本主义与自由》（*Capitalism and Freedom*, 1962）系统批判强制养老金、最低工资、反就业歧视法与职业许可；美国哲学家[[Robert Nozick|罗伯特·诺齐克]]（Robert Nozick）于《无政府、国家与乌托邦》（*Anarchy, State, and Utopia*, 1974）给出最系统的哲学辩护。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 61–63)]]
+> - **提出者与原始文本** 作为系统学说兴起于 20 世纪中叶反对福利国家的思想浪潮。奥地利裔经济学家兼哲学家[[Friedrich Hayek|弗里德里希·哈耶克]]（Friedrich A. Hayek）于《自由宪章》（*The Constitution of Liberty*, 1960）奠定反强制平等论调；美国经济学家[[Milton Friedman|米尔顿·弗里德曼]]（Milton Friedman）于《资本主义与自由》（*Capitalism and Freedom*, 1962）系统批判强制养老金、最低工资、反就业歧视法与职业许可；美国哲学家[[Robert Nozick|罗伯特·诺齐克]]（Robert Nozick）于《无政府、国家与乌托邦》（*Anarchy, State, and Utopia*, 1974）给出最系统的哲学辩护。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 61–63)]]
 > - **原初问题** 20 世纪福利国家普遍推行收入再分配、社会保障、市场管制与家长主义立法，自由至上主义追问这些政策究竟属于正当公共治理，还是以善意名义侵犯个体自由。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 60–62)]]
 > - **理论资源与材料** 结合[[Varieties of Capitalism|自由市场经济]]学对自愿契约的分析、个人权利优先的规范前提，以及罗宾汉征税、迈克尔·乔丹（Michael Jordan）与威尔特·张伯伦（Wilt Chamberlain）球星票房等思想实验，揭示强制干预如何破坏自愿交换。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 59–65)]]
 > - **形成路径** 从每个人拥有自身、劳动及其劳动果实这一[[Self-Ownership|自我所有权]]公理出发，把正义判准由分配结果转向持有起源与转让程序，进而将一切超出[[Minimal State|最小国家]]职权的税收与规制界定为不正当强制。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 62–66)]]
@@ -112,7 +116,7 @@ updated: 2026-12-29
 > |:---------|:---------------|:-----------------|:-----------------|
 > | 命题一：[[Minimal State\|最小国家]]边界（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 60–62]]） | **国家干预类型判别** 该政策属于保护契约与防盗防诈，还是家长主义、道德立法或再分配？ | 法规目标、强制义务条款、对第三方伤害的界定与罚则。 | 仅防范对他人的暴力、欺诈与违约获理论支持；以保护当事人自身利益、推行多数派道德观或强制帮扶他人为由的立法均被判定越权。 |
 > | 命题二：初始持有与自愿转让（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 63–65]]） | **分配来源的程序审查** 既有贫富差距源自合法初始持有与自愿交换，还是历史掠夺与强制？ | 交易自愿性记录、契约条件，以及奴役、土地强占等历史不正义证据。 | 自愿交易产生的悬殊差距在框架内仍属正当；仅当查实历史非法掠夺时才触发矫正性赔偿，且须区分纠错与追求结果平等。 |
-> | 命题三：[[Self-Ownership\|自我所有权]]推演（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 65–74]]） | **身体与劳动处置边界** 主张自由选择是否彻底立足于产权逻辑，抑或暗含尊严、同情与护生等非产权理由？ | 税收、器官买卖、协助自杀等案例中的辩护理由与限定条件。 | 若仅允许救命且不危及卖方生命的器官交易，或以减轻绝症痛苦为协助自杀辩护，则说明辩护已超出纯粹自我所有权前提。 |
+> | 命题三：[[Self-Ownership\|自我所有权]]推演（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 65–74]]） | **身体与劳动处置边界** 主张自由选择是否彻底立足于产权逻辑，抑或暗含尊严、同情与护生等非产权理由？ | 税收、[[Organ Markets\|器官买卖]]、[[Assisted Suicide\|协助自杀]]等案例中的辩护理由与限定条件。 | 若仅允许救命且不危及卖方生命的器官交易，或以减轻绝症痛苦为协助自杀辩护，则说明辩护已超出纯粹自我所有权前提。 |
 
 ---
 
@@ -137,7 +141,7 @@ updated: 2026-12-29
 > > 检验个人对自身身体与生命享有无限产权这一核心前提能否在非经济领域自圆其说。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 70–74)]]
 > >
 > > - **自由至上主义推论（Nozick, 1974）** 既然拥有身体与生命，成年人在自愿前提下有权出于任何目的出卖肾脏（包括卖给艺术品商人作摆件，或为供子女上大学卖掉第二颗肾脏而丧命），也有权参与协助自杀乃至德国罗滕堡案中的自愿食人。
-> > - **尊严与护生批评视角** 多数器官市场支持者只愿允许救命且不危及卖方性命的交易，多数协助自杀倡导者立足减轻绝症痛苦与同情；罗滕堡自愿食人案剥离同情与绝症因素，直观暴露无限自我所有权难以被社会接受。
+> > - **尊严与护生批评视角** 多数器官市场支持者只愿允许救命且不危及卖方性命的交易，多数协助自杀倡导者立足减轻绝症痛苦与同情；[[Rotenburg Cannibalism Case|罗滕堡自愿食人案]]剥离同情与绝症因素，直观暴露无限自我所有权难以被社会接受。
 
 ---
 

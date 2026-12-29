@@ -11,7 +11,7 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 43
+fact_related_count: 46
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Ability-Driven Education]]"
   - "[[Critical Thinking]]"
+  - "[[Civic Obligation]]"
   - "[[Lifelong Learning]]"
   - "[[Competitiveness]]"
   - "[[Performance Indicators]]"
@@ -47,6 +48,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Test-Based Accountability]]"
 related_theories:
+  - "[[Utilitarianism]]"
   - "[[Developmental State]]"
 related_methods:
   - "[[Causal Modeling]]"
@@ -67,6 +69,7 @@ related_facts:
   - "[[TIMSS]]"
   - "[[PISA]]"
   - "[[Singapore Ministry of Education]]"
+  - "[[McKinsey & Company]]"
   - "[[OECD]]"
   - "[[Primary School Leaving Examination]]"
 related_arguments:
@@ -75,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -89,7 +92,7 @@ updated: 2026-11-19
 ---
 
 > [!claim] 政策核心
-> 思考型学校，学习型国家（TSLN）愿景旨在推动学校重构为培养[[Critical Thinking|批判性思维]]、创新探究与公民责任的智力摇篮，同时引导全体国民树立超越文凭功利主义的持续自主[[Lifelong Learning|终身学习]]文化，服务于国家长远经济[[Competitiveness|竞争力]]和社会凝聚力。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 456)]]; [[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 60–61)]]
+> 思考型学校，学习型国家（TSLN）愿景旨在推动学校重构为培养[[Critical Thinking|批判性思维]]、创新探究与[[Civic Obligation|公民责任]]的智力摇篮，同时引导全体国民树立超越文凭[[Utilitarianism|功利主义]]的持续自主[[Lifelong Learning|终身学习]]文化，服务于国家长远经济[[Competitiveness|竞争力]]和社会凝聚力。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 456)]]; [[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 60–61)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 破除学生机械接受既有知识的被动学习定势，培育兼具独立探究激情、企业创新精神与国家认同承诺的未来公民。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 456)]]
@@ -149,7 +152,7 @@ updated: 2026-11-19
 > > [!axis] 官方探究修辞与微观教学杂糅之分歧
 > > 围绕 TSLN 倡导的以学生为中心探究理念在微观课堂落地实效的学术分歧。
 > >
-> > - **官方与跨国咨询机构立场** 麦肯锡报告（Barber & Mourshed, 2007）与[[OECD|经合组织]]（Schleicher, 2011）认为新加坡的教育成功主要源自 TSLN 确立的 21 世纪技能导向、探究式课改以及高度专业化的师资队伍建设。
+> > - **官方与跨国咨询机构立场** [[McKinsey & Company|麦肯锡]]报告（Barber & Mourshed, 2007）与[[OECD|经合组织]]（Schleicher, 2011）认为新加坡的教育成功主要源自 TSLN 确立的 21 世纪技能导向、探究式课改以及高度专业化的师资队伍建设。
 > > - **批判教学实证立场（[[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]）** [[Zongyi Deng|邓宗怡]]与[[Saravanan Gopinathan|高平纳坦]]通过千余节课堂实录指出，支撑新加坡优异表现的核心支柱是教师在大纲讲授、例题操练与精细纠偏中展现出的[[Hybrid Pedagogy|混合教学法]]；跨国报告对 TSLN 探究口号的采信脱离了课堂真实生态。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 457–460)]]
 >
 > > [!axis] 创新思维诉求与高利害分流考核之制度张力

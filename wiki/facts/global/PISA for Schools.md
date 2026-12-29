@@ -12,7 +12,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 40
+fact_related_count: 41
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Verschulung]]"
   - "[[Topological Spatialisation]]"
   - "[[Exogenous Privatisation]]"
+  - "[[Commodification]]"
   - "[[School Autonomy]]"
   - "[[Document]]"
 related_theories: []
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-12-12
+updated: 2026-12-30
 ---
 
 ---
@@ -161,6 +162,6 @@ updated: 2026-12-12
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Huang_2020_APJE|Huang and Kan (2020)]] — 深度解构[[OECD|经合组织]]如何通过学校版 [[PISA]] 穿透主权国家层级，将微观学校纳入去情境化的全球[[Commensuration|通约]][[Champ|场域]]，对基层管理与课程实施造成[[Epistemology|认识论]]规训。
-> - [[Argument_Grey_2018_CE|Grey and Morris (2018)]] — 揭示经合组织如何借助 PISA 品牌威权拓展包括学校版 PISA 在内的衍生测评产品，实现跨国教育治理的商品化扩张。
+> - [[Argument_Grey_2018_CE|Grey and Morris (2018)]] — 揭示经合组织如何借助 PISA 品牌威权拓展包括学校版 PISA 在内的衍生测评产品，实现跨国教育治理的[[Commodification|商品化]]扩张。
 > - [[Argument_Niemann_Martens_2018_GSP|Niemann and Martens (2018)]] — 剖析[[School Autonomy|学校自主]]直连国际数据库、推动微观基层自主对标的[[Document|文献]]。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Lewis and Lingard（2022）批评学校版 PISA 以扁平本体论绕开学校本土脉络、使其与国家及次国家语境脱钩并服从跨国绩效比拼（p. 3）。

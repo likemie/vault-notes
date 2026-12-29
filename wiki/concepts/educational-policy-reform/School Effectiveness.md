@@ -8,7 +8,7 @@ aliases:
 summary: "以学校内部组织与教学差异解释学业成就的研究取向，在政策治理中将学校重塑为可量化干预的技术对象，并在全球教育转移中被学术重商主义包装为跨国咨询商品。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 67
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Paradigm]]"
   - "[[Discourse]]"
+  - "[[Commodification]]"
   - "[[Cultural Capital]]"
   - "[[Professional Judgment]]"
   - "[[Social Economy]]"
@@ -97,7 +98,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -139,7 +140,7 @@ updated: 2026-12-29
 > [!contrast-table] 学校效能与批判社会学视角对比
 > | 比较维度 | 正统学校效能研究（SER） | 批判教育社会学（Ball / Angus） | 跨国知识流通视角（Beech / Cowen） |
 > |---|---|---|---|
-> | **根本问题** | 为什么相同生源学校产生不同成绩？ | 学校效能[[Discourse\|话语]]如何制造可治理的客体？ | 效能知识如何在跨国网络中被商品化输出？ |
+> | **根本问题** | 为什么相同生源学校产生不同成绩？ | 学校效能[[Discourse\|话语]]如何制造可治理的客体？ | 效能知识如何在跨国网络中被[[Commodification\|商品化]]输出？ |
 > | **解释重心** | 学校内部领导、组织、风气与教学方法 | 宏观阶级结构、[[Cultural Capital\|文化资本]]与再生产机制 | 大学国际发展部、跨国教育资本与多边机构 |
 > | **教师定位** | 绩效技能执行者与效能指标操作员 | [[Professional Judgment\|专业判断]]被剥夺的被动风险管理对象 | 跨国抽象普遍方案的本土被动接受端 |
 > | **政策效应** | 推动持续改进、设立标准与优化管理 | 归咎学校与教师、去政治化社会不平等 | 双重收拢受援国政策空间、引发实践脱节 |

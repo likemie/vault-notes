@@ -12,7 +12,7 @@ title: "Argument_Wong_2022_HERD"
 argument_key: "Argument_Wong_2022_HERD"
 argument_display_title: "A mapping of graduate attributes: what can we expect from UK university students? Higher Education Research & Development, 41(4), 1340–1355"
 argument_kind: "journal-article"
-argument_related_count: 12
+argument_related_count: 15
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
@@ -32,12 +32,15 @@ related_concepts:
   - "[[Time Management]]"
   - "[[Employability]]"
   - "[[Global Citizenship]]"
+  - "[[Civic Obligation]]"
   - "[[Research Literacy]]"
   - "[[Procedural Knowledge]]"
   - "[[Critical Thinking]]"
+  - "[[Mimesis]]"
   - "[[Language Skills]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Thematic Analysis]]"
 related_persons: []
 related_facts: []
 related_arguments: []
@@ -46,7 +49,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-06'
-updated: 2026-10-30
+updated: 2026-12-30
 year: 2022
 doi: ""
 citation_aliases:
@@ -61,7 +64,7 @@ citation_aliases:
 > - 以"理想毕业生"（ideal graduate）概念为分析透镜(Ingram & Allen, 2019; Wong & Chiu, 2019, 2020)
 
 > [!info] 研究方法
-> - 方法：质性归纳主题分析（inductive thematic analysis），使用 NVivo and NCapture 收集和编码数据
+> - 方法：质性归纳[[Thematic Analysis|主题分析]]（inductive thematic analysis），使用 NVivo and NCapture 收集和编码数据
 > - 样本：Universities UK 137 所成员大学中，76 所（55%）至少有一个公开网页列出[[Graduate Attributes\|毕业生特质]]（截至 2020 年 1 月）
 > - 数据来源：大学官方网站公开的毕业生特质页面
 > - 分析流程：三位作者独立编码相同数据（三所大学网站）→ 讨论差异达成共识 → 逐步精炼编码框架 → 超过 30 个子代码归纳为四大[[Discourse|话语]]
@@ -76,10 +79,10 @@ citation_aliases:
 > - UK 大学毕业生的四大特质[[Discourse|话语]]：
 >   1. **自我意识与[[Lifelong Learning\|终身学习]]**（89% 大学）：批判性自我意识、情商、适应性、有效沟通、组织与[[Time Management|时间管理]]
 >   2. **[[Employability\|就业能力]]与专业发展**（75%）：团队合作、领导力、专业知识与商业意识
->   3. **[[Global Citizenship\|全球公民]]与参与**（70%）：社会与公民责任、平等多元包容、人际技能、环境意识
+>   3. **[[Global Citizenship\|全球公民]]与参与**（70%）：社会与[[Civic Obligation|公民责任]]、平等多元包容、人际技能、环境意识
 >   4. **学术与[[Research Literacy\|研究素养]]**（66%）：学术读写能力、研究[[Procedural Knowledge\|程序知识]]与应用、[[Critical Thinking\|批判性思维]]、伦理责任
 > - 四大话语之间存在重叠和交互，反映了[[Graduate Attributes\|毕业生特质]]的广度和流动性
-> - 各大学毕业生特质的形成差异较大，更多反映各自机构文化而非模仿国家框架
+> - 各大学毕业生特质的形成差异较大，更多反映各自机构文化而非[[Mimesis|模仿]]国家框架
 > - 未按大学排名或类型（pre-1992 vs post-1992）发现显著差异模式
 > - 只有 8% 大学提及国际网络和[[Language Skills\|外语技能]]，11% 提及环境意识
 

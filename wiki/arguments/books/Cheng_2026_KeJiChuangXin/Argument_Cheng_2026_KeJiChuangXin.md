@@ -12,7 +12,7 @@ title: "Argument_Cheng_2026_KeJiChuangXin"
 argument_key: "Argument_Cheng_2026_KeJiChuangXin"
 argument_display_title: "科技创新和产业创新融合：中国的发展路径与对策研究报告"
 argument_kind: "book"
-argument_related_count: 74
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -26,6 +26,7 @@ tags:
   - region/china
 related_concepts:
   - "[[Integration of Sci-Tech Innovation and Industrial Innovation]]"
+  - "[[Commodification]]"
   - "[[Technology Transfer]]"
   - "[[Science and Technology Innovation Platform]]"
   - "[[Competitiveness]]"
@@ -109,7 +110,7 @@ sources:
 part_of:
 status: draft
 created: 2026-06-03
-updated: 2026-12-22
+updated: 2026-12-30
 year: 2026
 doi: ""
 citation_aliases:
@@ -182,7 +183,7 @@ citation_aliases:
 > - "两弹一星"、东风一号、结晶牛胰岛素等重大突破显著缩短与世界先进水平的差距
 > - 驱动逻辑：国家意志优先于市场效率，服务于重工业和国防工业体系建立(pp.11–12)
 >
-> **商品化探索（1978—1992年）**
+> **[[Commodification|商品化]]探索（1978—1992年）**
 > - 1978年全国科学大会通过《1978—1985年全国科学技术发展规划纲要》，1982年确立"面向、依靠"方针
 > - 1985年《关于科学技术体制改革的决定》打破无偿输送体制，科技成果开始商品化
 > - "863计划"提供源头科技供给，"星火计划""火炬计划"推动乡镇企业创新

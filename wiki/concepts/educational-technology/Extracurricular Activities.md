@@ -7,10 +7,10 @@ aliases:
 summary: "学校正式课程大纲之外由学生参与的实践与社团活动体系；实证研究表明其对学业成就与社交发展具有微弱正向效应（d = 0.13），在高等教育中则成为大学生积累履历资本与形成出路分化的关键场域。"
 type: concept
 domain: "educational-technology"
-related_count: 33
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - metax
   - extracurricular-activities
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Homework]]"
   - "[[Soft Power]]"
   - "[[Heterogeneity]]"
+  - "[[Creativity]]"
   - "[[Self-Efficacy]]"
   - "[[Cultural Code]]"
   - "[[Goal-Controlled Mode]]"
@@ -34,8 +35,10 @@ related_concepts:
   - "[[Intuition-Dependent Mode]]"
   - "[[Democratic Education]]"
   - "[[Visible Learning]]"
+  - "[[Civic Obligation]]"
   - "[[Neoliberalism]]"
   - "[[Competitiveness]]"
+  - "[[Selection Bias]]"
   - "[[Cultural Capital]]"
   - "[[Social Engagement]]"
 related_theories:
@@ -51,14 +54,19 @@ related_persons:
 related_facts:
   - "[[Cram Schools]]"
   - "[[Recommendation-Based Graduate Admission System]]"
+  - "[[SAT]]"
+  - "[[Education Endowment Foundation]]"
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch01]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch05]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
+  - "[[Argument_Zhao_2018_TeachersCollegePress_Ch04]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -93,7 +101,7 @@ updated: 2026-12-20
 
 > [!feature] 核心要素
 > - **多元[[Heterogeneity|异质性]]与自主选择空间** 涵盖科研训练、学生组织、社团文艺、体育竞技与校外实习，为学生提供宽广的自主探索与交往舞台（[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|郑雅君, 2023, pp. 82–83]]）。
-> - **非认知素养与社会资本涵育** 促进同伴互动、领导力锻炼、情绪韧性与团队合作，提升个体对教育机构的归属感与心理健康；实证研究亦发现，课外活动比学术能力评估测试（Scholastic Assessment Test, SAT）分数或高中班级排名更能预测大学申请者的创造性表达（Cotter et al., 2016；引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao, 2018, p. 119]]）。
+> - **非认知素养与社会资本涵育** 促进同伴互动、领导力锻炼、情绪韧性与团队合作，提升个体对教育机构的归属感与心理健康；实证研究亦发现，课外活动比学术能力评估测试（[[SAT|Scholastic Assessment Test]], SAT）分数或高中班级排名更能预测大学申请者的[[Creativity|创造性]]表达（Cotter et al., 2016；引自 [[Argument_Zhao_2018_TeachersCollegePress_Ch05|Zhao, 2018, p. 119]]）。
 > - **评价标准的双重脱节风险** 校园内部活动侧重思想德性与学术情怀引导，其正向评价往往与外部市场化求职的刚性技能需求缺乏直接重合（[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|郑雅君, 2023, p. 83]]）。
 
 > [!logic-map]- 要素关系
@@ -149,7 +157,7 @@ updated: 2026-12-20
 > > [!axis] 全人综合育人价值 vs 功利性履历资本竞争
 > > 争论课外活动应定位于培养非功利的人文情怀与公共德性，还是作为职场履历的试炼场。
 > >
-> > - **通识人本倡导者** 坚持课外活动应保持非功利性，是学生探索兴趣边界、培养公民责任的避风港。
+> > - **通识人本倡导者** 坚持课外活动应保持非功利性，是学生探索兴趣边界、培养[[Civic Obligation|公民责任]]的避风港。
 > > - **就业导向学者** 指出在[[Neoliberalism|新自由主义]]劳动力市场中，无目的的纯粹探索将导致学生在严峻的雇主筛选中失去[[Competitiveness|竞争力]]，课外活动必然承载简历资本化职能。
 >
 > > [!axis] 自主探索增能 vs 缺乏指引导致的精力分散
@@ -164,7 +172,7 @@ updated: 2026-12-20
 > > - **应试排斥视角（[[Argument_Zhao_2018_TeachersCollegePress_Ch04|Zhao, 2018, Ch. 4]]）** 东亚高绩效体制将考分设为儿童唯一职责，普遍禁止无助于提分的体育、电子游戏、外出社交乃至非考纲课外阅读，由此剥夺维持身体与社会福祉所需的时间与机会（pp. 92, 96）。
 
 > [!warning|limits] 适用局限
-> 避免将各类课外活动做均质化假设，学术科研型社团、高开销文体项目与常规志愿服务在资本门槛与回报机制上差异巨大；在解释学业成就时，课外活动效应处于中低水平（$d = 0.13$），不可夸大其对学科认知成绩的直接驱动力。此外，[[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] 援引 Lewis（2004）与 Shulruf（2010）指出，课外活动研究普遍存在自选择偏差，主动参与者在动机、学业基础与家庭背景上可能系统不同于未参与者，现有元分析尚缺乏稳健因果证据，直接将相关效应量（如 Shulruf, 2010, $d = 0.19$）或教育捐赠基金会（EEF）“体育参与”条目转译为“额外两个月学业增益”存在因果夸大风险（pp. 120–122）。
+> 避免将各类课外活动做均质化假设，学术科研型社团、高开销文体项目与常规志愿服务在资本门槛与回报机制上差异巨大；在解释学业成就时，课外活动效应处于中低水平（$d = 0.13$），不可夸大其对学科认知成绩的直接驱动力。此外，[[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] 援引 Lewis（2004）与 Shulruf（2010）指出，课外活动研究普遍存在[[Selection Bias|自选择偏差]]，主动参与者在动机、学业基础与家庭背景上可能系统不同于未参与者，现有元分析尚缺乏稳健因果证据，直接将相关效应量（如 Shulruf, 2010, $d = 0.19$）或[[Education Endowment Foundation|教育捐赠基金会]]（EEF）“体育参与”条目转译为“额外两个月学业增益”存在因果夸大风险（pp. 120–122）。
 
 ---
 

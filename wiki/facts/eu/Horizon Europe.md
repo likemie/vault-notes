@@ -11,7 +11,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 40
+fact_related_count: 41
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Geopolitics of Knowledge]]"
   - "[[Overeducation]]"
+  - "[[Commodification]]"
   - "[[Innovation Policy Paradigms]]"
 related_theories:
   - "[[Critical Theory]]"
@@ -75,7 +76,7 @@ related_methods: []
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -145,7 +146,7 @@ updated: 2026-12-21
 > > [!axis] 使命导向与学术自主性的[[Epistemology|认识论]]冲突
 > > 批评学者指出，地平线欧洲将科研经费高度捆绑于自上而下的政策使命，实质上是将大学和[[Knowledge Production|知识生产]]工具化为区域经济[[Competitiveness|竞争力]]的服务载体，导致基础科学的自由探索受限，人文社会科学沦为工程技术的解释性附庸。
 > >
-> > - **[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral (2022)]]** 批评[[EU|欧盟]]科技规划深陷“新[[Geopolitics of Knowledge|知识地缘政治]]”的算计中，将高等[[Overeducation|教育过度]]编织入专有知识商品化与区域资本主义竞争链条，削弱了大学知识生产的多元[[Epistemology|认识论]]自主性。（pp. 38–40, 48–49）
+> > - **[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral (2022)]]** 批评[[EU|欧盟]]科技规划深陷“新[[Geopolitics of Knowledge|知识地缘政治]]”的算计中，将高等[[Overeducation|教育过度]]编织入专有知识[[Commodification|商品化]]与区域资本主义竞争链条，削弱了大学知识生产的多元[[Epistemology|认识论]]自主性。（pp. 38–40, 48–49）
 > > - **[[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]** 辩护称使命导向通过第一支柱充分保障 [[Engineering Research Centers|ERC]] 的自下而上自由探索独立性，同时在第二支柱提供明确方向以防资本无序套利。（pp. 805–807）
 >
 > > [!axis] 地缘技术竞争中的有效性争议

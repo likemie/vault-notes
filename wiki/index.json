@@ -6058,6 +6058,15 @@
     ]
   },
   {
+    "title": "Assisted Suicide",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Assisted Suicide.md",
+    "aliases": [
+      "协助自杀",
+      "辅助自杀"
+    ]
+  },
+  {
     "title": "Aura",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Aura.md",
@@ -6261,6 +6270,16 @@
     ]
   },
   {
+    "title": "Civic Obligation",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Civic Obligation.md",
+    "aliases": [
+      "公民义务",
+      "公民责任",
+      "Civic Duty"
+    ]
+  },
+  {
     "title": "Civic Religion",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Civic Religion.md",
@@ -6319,6 +6338,29 @@
       "认知法则",
       "哲学的认知法则",
       "构成性哲学预设"
+    ]
+  },
+  {
+    "title": "Commercial Surrogacy",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Commercial Surrogacy.md",
+    "aliases": [
+      "商业代孕",
+      "有偿代孕",
+      "Surrogate Motherhood",
+      "代孕契约",
+      "孕母代孕",
+      "Gestational Surrogacy"
+    ]
+  },
+  {
+    "title": "Commodification",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Commodification.md",
+    "aliases": [
+      "商品化",
+      "市场的道德边界",
+      "Moral Limits of Markets"
     ]
   },
   {
@@ -7812,6 +7854,17 @@
     "aliases": [
       "优化陷阱",
       "Optimierungsfalle"
+    ]
+  },
+  {
+    "title": "Organ Markets",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Organ Markets.md",
+    "aliases": [
+      "器官市场",
+      "肾脏买卖",
+      "器官买卖",
+      "Kidney Markets"
     ]
   },
   {
@@ -28176,6 +28229,16 @@
     ]
   },
   {
+    "title": "Nozick's Entitlement Theory",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Nozick's Entitlement Theory.md",
+    "aliases": [
+      "诺齐克持有正义理论",
+      "持有正义理论",
+      "Entitlement Theory of Justice"
+    ]
+  },
+  {
     "title": "Panopticism",
     "type": "theory",
     "path": "wiki/theories/educational-philosophy/Panopticism.md",
@@ -37435,6 +37498,17 @@
     ]
   },
   {
+    "title": "Friedrich Hayek",
+    "type": "person",
+    "path": "wiki/persons/austria/Friedrich Hayek.md",
+    "aliases": [
+      "弗里德里希·哈耶克",
+      "哈耶克",
+      "Friedrich A. Hayek",
+      "Hayek, F. A."
+    ]
+  },
+  {
     "title": "Helmut Fend",
     "type": "person",
     "path": "wiki/persons/austria/Helmut Fend.md",
@@ -43785,6 +43859,17 @@
       "埃利泽·尤德考夫斯基",
       "Yudkowsky, E.",
       "尤德考夫斯基"
+    ]
+  },
+  {
+    "title": "Elizabeth Anderson",
+    "type": "person",
+    "path": "wiki/persons/us/Elizabeth Anderson.md",
+    "aliases": [
+      "Elizabeth S. Anderson",
+      "伊丽莎白·安德森",
+      "Anderson, E. S.",
+      "Anderson, E."
     ]
   },
   {
@@ -50831,6 +50916,18 @@
       "新教虔敬派",
       "虔敬派",
       "Pietism"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Rotenburg Cannibalism Case",
+    "type": "fact",
+    "path": "wiki/facts/germany/Rotenburg Cannibalism Case.md",
+    "aliases": [
+      "德国罗滕堡自愿食人案",
+      "罗滕堡自愿食人案",
+      "罗滕堡食人案",
+      "Armin Meiwes Case"
     ],
     "subtype": "event"
   },
@@ -59375,6 +59472,18 @@
     "subtype": "event"
   },
   {
+    "title": "In re Baby M",
+    "type": "fact",
+    "path": "wiki/facts/us/In re Baby M.md",
+    "aliases": [
+      "M婴儿案",
+      "Baby M案",
+      "Matter of Baby M",
+      "Baby M Case"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Kendall Square",
     "type": "fact",
     "path": "wiki/facts/us/Kendall Square.md",
@@ -64500,6 +64609,11 @@
     "title": "Argument_Sandel_2009_AllenLane_Ch03",
     "type": "argument",
     "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+  },
+  {
+    "title": "Argument_Sandel_2009_AllenLane_Ch04",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
   },
   {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",

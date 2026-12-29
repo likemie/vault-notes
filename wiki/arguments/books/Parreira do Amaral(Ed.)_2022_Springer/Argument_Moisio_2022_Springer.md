@@ -9,7 +9,7 @@ title: "Argument_Moisio_2022_Springer"
 argument_key: "Argument_Moisio_2022_Springer"
 argument_display_title: "In what sense a geopolitical knowledge-based economy? In M"
 argument_kind: "book"
-argument_related_count: 44
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Presence]]"
   - "[[Definition of Terms]]"
   - "[[Knowledge Production]]"
+  - "[[Commodification]]"
   - "[[Classical Geopolitics]]"
   - "[[Post-Fordism]]"
   - "[[Flow]]"
@@ -49,6 +50,7 @@ related_concepts:
   - "[[Geopolitical Subject]]"
   - "[[Educational Space]]"
   - "[[Creativity]]"
+  - "[[Technopole]]"
   - "[[Spatial Sortings]]"
   - "[[Entrepreneurial Ecosystem]]"
   - "[[Research Problem]]"
@@ -79,7 +81,7 @@ sources:
 part_of: '[[Argument_Parreira do Amaral_2022_Springer]]'
 status: draft
 created: '2026-05-07'
-updated: 2026-12-13
+updated: 2026-12-30
 year: 2022
 doi: ""
 citation_aliases:
@@ -141,7 +143,7 @@ Moisio 首先论证 [[Knowledge-Based Economy|KBE]] 具有特定知识谱系与�
 
 3. **引入 Polanyi(1982)的经济作为制度化过程** 所有资本积累体制均可理解为制度化过程，"国家和不同的额外经济实践——从教育和科学到法律和集体身份——在其中扮演核心角色"(p.25)。这解释了为什么大学在 KBE 想象中被如此凸显。
 
-4. **辨识知识的四种含义** Moisio 在 KBE 语境中区分了知识的四个相互关联维度——(a) 思想和创新在价值创造中的作用；(b) 专家对 KBE 本身的[[Knowledge Production|知识生产]]（"具有关键构成性和履行性作用"）；(c) 对政治社区作为知识经济体表现的数据采集；(d) 社会的数据化——数据成为可收集、储存、加工、商品化并实现为利润的有价值信息池(p.25)。
+4. **辨识知识的四种含义** Moisio 在 KBE 语境中区分了知识的四个相互关联维度——(a) 思想和创新在价值创造中的作用；(b) 专家对 KBE 本身的[[Knowledge Production|知识生产]]（"具有关键构成性和履行性作用"）；(c) 对政治社区作为知识经济体表现的数据采集；(d) 社会的数据化——数据成为可收集、储存、加工、[[Commodification|商品化]]并实现为利润的有价值信息池(p.25)。
 
 5. **论证结果** 知识经济化同时指向两个层面——知识密集型资本主义的"物质过程"，以及这种资本主义通过"经济化想象和相关的客观化社会实践"被话语建构的过程。后者包括"各种排名表和指数"，它们通过"测量国家、城市、区域和大学的'竞争力'"，将其物化为"全球竞争的真实单位"(pp.25–26)。这一双重焦点为下一步的地缘政治分析搭建了[[Analytic Framework|分析框架]]。
 
@@ -193,7 +195,7 @@ Moisio 引用 Hardt & Negri（2000, p.xiii）论证知识密集型资本主义�
 
 Moisio 在结论中勾勒了知识经济化的当代演变和后果：
 
-1. **三阶段演变** 知识经济化自 1990 年代初以来经历了质变——从晚期[[Tim Cain|凯恩]]斯主义"技术极化"（technopolization）和"创业型国家"策略，到 1990 年代末基于"智能性"（smartness）的各种想象和实践，到 2008 年全球衰退后的创业经济（start-up economy）形式。发达资本主义社会正在经历"创业化和民族国家城市化过程的显著扩展"(pp.29–30)。
+1. **三阶段演变** 知识经济化自 1990 年代初以来经历了质变——从晚期[[Tim Cain|凯恩]]斯主义"[[Technopole|技术极]]化"（technopolization）和"创业型国家"策略，到 1990 年代末基于"智能性"（smartness）的各种想象和实践，到 2008 年全球衰退后的创业经济（start-up economy）形式。发达资本主义社会正在经历"创业化和民族国家城市化过程的显著扩展"(pp.29–30)。
 
 2. **[[Spatial Sortings|空间分选]]与极化** Moisio 论证知识经济化"有能力将某些地点和人口置于发展和资本积累的中心，同时将其他地点和人口边缘化"。城市创新综合体(Zukin, 2020)在主要城市中心兴起，与较小城市群和农村地区的边缘化同步发生——"支持[[Entrepreneurial Ecosystem|创业生态系统]]形成的政策实际上生产了民族国家的战略性城市化"(pp.30–31)。
 

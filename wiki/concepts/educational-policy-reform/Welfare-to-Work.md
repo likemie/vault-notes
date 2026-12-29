@@ -9,7 +9,7 @@ aliases:
 summary: "以促进受助群体向就业过渡为核心目标的社会与教育政策范式，强调权利与义务对等原则，通过将失业救济与强制求职面试、技能培训、在职支持及税收激励绑定，旨在打破被动救济依赖并提升个体在劳动力市场中的经济自立能力。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 3
+related_count: 4
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -19,6 +19,7 @@ tags:
   - theme/labor-market
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Commodification]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods: []
@@ -30,7 +31,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-19
-updated: 2026-11-03
+updated: 2026-12-30
 ---
 
 ---
@@ -57,7 +58,7 @@ updated: 2026-11-03
 > [!contrast-table] 概念辨析
 > | 维度 | 福利到工作 | 被动社会救济 | 全民基本收入 |
 > |---|---|---|---|
-> | 核心逻辑 | 权利与责任对等、工作激活 | 维持基本生存、收入补偿 | 普惠无条件分配、去商品化 |
+> | 核心逻辑 | 权利与责任对等、工作激活 | 维持基本生存、收入补偿 | 普惠无条件分配、去[[Commodification\|商品化]] |
 > | 主要工具 | 强制面试、求职培训、留任津贴 | 周期性失业金与救助补助 | 统一个人定期无条件现金转移 |
 > | 适用对象 | 具备劳动能力但处于失业或半失业状态的群体 | 丧失收入或收入低于贫困线的公民 | 全体法定公民，不设资格限制 |
 

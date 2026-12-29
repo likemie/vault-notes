@@ -13,7 +13,7 @@ subtype: policy
 region: "finland"
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[Competition State]]"
   - "[[Paradigm]]"
+  - "[[Commodification]]"
   - "[[Competitiveness]]"
   - "[[Education Export]]"
   - "[[Study Abroad]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-11
+updated: 2026-12-30
 ---
 
 ---
@@ -58,7 +59,7 @@ updated: 2026-11-11
 ---
 
 > [!claim] 政策核心
-> 规划确立了以去规制化（Norminpurku / Deregulation）与实验文化（Kokeilukulttuuri）为核心的治理[[Paradigm|范式]]，要求全面清理束缚创新的法律壁垒，将传统上秉持去商品化与公益导向的公立教育系统重新定性为向商业界输送劳动力、创新创意与产品测试机会的产业孵化器与测试平台。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 388, 391)]]
+> 规划确立了以去规制化（Norminpurku / Deregulation）与实验文化（Kokeilukulttuuri）为核心的治理[[Paradigm|范式]]，要求全面清理束缚创新的法律壁垒，将传统上秉持去[[Commodification|商品化]]与公益导向的公立教育系统重新定性为向商业界输送劳动力、创新创意与产品测试机会的产业孵化器与测试平台。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 388, 391)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 恢复国家经济活力与全球[[Competitiveness|竞争力]]；削减公共财政与福利预算负担；依托教育科技与数字化重构公共服务供给模式。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, p. 388)]]

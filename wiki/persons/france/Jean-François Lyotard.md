@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 0
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 50
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "1924"
 died: "1998"
 lifespan: "1924–1998"
@@ -22,17 +22,67 @@ tags:
   - postmodernism
   - philosophy
   - knowledge
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Performativity]]"
+  - "[[Global Policy Space]]"
+  - "[[Grand Theory]]"
+  - "[[Narrative Knowledge]]"
+  - "[[Normal School]]"
+  - "[[Doctoral Dissertation]]"
+  - "[[Teacher Qualifications]]"
+  - "[[Foundational Literacy and Numeracy]]"
+  - "[[Positivism]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Absolute Spirit]]"
+  - "[[Knowledge Legitimacy]]"
+  - "[[Commensuration]]"
+  - "[[Incommensurability]]"
+  - "[[Discourse]]"
+  - "[[Aesthetic Contemplation]]"
+  - "[[Commodification]]"
+  - "[[Knowledge Production]]"
+  - "[[Critical Pedagogy]]"
+  - "[[Geopolitics of Knowledge]]"
+  - "[[School Effectiveness]]"
+  - "[[Competitiveness]]"
+  - "[[International Spinozian Curriculum]]"
+  - "[[Policy Network]]"
+  - "[[Floating Signifier]]"
+  - "[[Geopolitics]]"
+  - "[[Transnational Education]]"
+  - "[[Feeder Mechanism]]"
+  - "[[Governance by Spin]]"
+  - "[[Performance Indicators]]"
+  - "[[Research Translation]]"
+  - "[[Praxis]]"
+related_theories:
+  - "[[Post-structuralism]]"
+  - "[[Van Leeuwen's Legitimation Theory]]"
+  - "[[Phenomenology]]"
+  - "[[Postmodernism]]"
+  - "[[Academic Capitalism]]"
+  - "[[Critical Theory]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Karl Marx]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Immanuel Kant]]"
+  - "[[Jürgen Habermas]]"
+  - "[[Jason Beech]]"
+related_facts:
+  - "[[PISA]]"
+  - "[[Critique of Judgment]]"
+related_arguments:
+  - "[[Argument_Partaken_2022_Springer]]"
+  - "[[Argument_Beech_2009_CE]]"
+  - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Cole_2005_JRIE]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 confidence: medium
 status: draft
 created: 2026-05-10
-updated: 2026-12-18
+updated: 2026-12-30
 ---
 
 ---
@@ -48,10 +98,10 @@ updated: 2026-12-18
 > - **1924** 出生于法国凡尔赛。少年时曾梦想成为艺术家、历史学家、多明我会修士或作家（15 岁时因写第一部虚构小说失败而放弃）。
 > - **1944** 在二战解放巴黎期间担任战场医护人员。
 > - **1940s 末** 两次报考巴黎高等[[Normal School|师范学院]]（ENS）失败，后进入索邦大学学习哲学。1947 年完成[[Doctoral Dissertation|学位论文]]《作为伦理概念的无差别》，探讨禅宗、斯多葛学派、道家和伊壁鸠鲁学派。
-> - **1950** 通过哲学教师资格考试（agrégation，与德勒兹、沙特莱、米歇尔·布托尔为同期同学），赴阿尔及利亚的君士坦丁任教。
+> - **1950** 通过哲学[[Teacher Qualifications|教师资格]]考试（agrégation，与德勒兹、沙特莱、米歇尔·布托尔为同期同学），赴阿尔及利亚的君士坦丁任教。
 > - **1952** 返回法国本土，在拉弗莱什的国立军事学校任教。
-> - **1954–1964** 加入极左翼组织“社会主义或野蛮”（Socialisme ou Barbarie），使用化名 **François Laborde** 撰写多篇分析阿尔及利亚独立运动的文章，并秘密支持阿尔及利亚民族解放阵线（FLN）。1964 年离开该组织。
-> - **1964–1966** 加入分裂出来的“工人力量”（Pouvoir Ouvrier），于 1966 年辞职，逐渐脱离正统马克思主义政治实践。
+> - **1954–1964** 加入极左翼组织“社会主义或野蛮”（Socialisme ou Barbarie），使用化名 **François Laborde** 撰写多篇分析阿尔及利亚独立运动的文章，并秘密支持阿尔及利亚民族解放阵线（[[Foundational Literacy and Numeracy|FLN]]）。1964 年离开该组织。
+> - **1964–1966** 加入分裂出来的“工人力量”（Pouvoir Ouvrier），于 1966 年辞职，逐渐脱离正统[[Karl Marx|马克思]]主义政治实践。
 > - **1968** 积极参与五月风暴运动，思想发生急剧转向。
 > - **1970–1987** 与德勒兹等人共同在万森纳实验大学（后巴黎第八大学）任教，成为其法国学术生涯的主要基地。
 > - **1971** 在米克尔·杜夫海纳（Mikel Dufrenne）指导下以《论述，形象》（*Discours, figure*）获国家博士学位。
@@ -72,12 +122,12 @@ updated: 2026-12-18
 > - **Late 1960s–1970s 中 — 感性[[Philosophical Aesthetics|美学]]与力比多经济学转向阶段** 回应经典马克思主义和结构主义对欲望的系统压制，转向力比多强度的释放。
 >   - **代表著作** 《论述，形象》（*Discours, figure*, 1971）、《力比多经济学》（*Libidinal Economy*, 1974）。
 >   - **关键概念／方法** 形象（Figure）解构、力比多流、欲望强度。
->   - **阶段转向** [[Jean-François Lyotard|利奥塔]]在此阶段彻底与辩证唯物主义决裂。在《论述，形象》中以形象反抗概念指称逻辑，拒绝将艺术整合进[[Georg Wilhelm Friedrich Hegel|黑格尔]]式的绝对精神；在《力比多经济学》中批判马克思的“假意识”学说，主张以边缘冲动解构统治结构。
-> - **Late 1970s–1980s — 后现代状况与分歧哲学阶段** 研究后工业社会知识合法性的转型，探讨去中心化公正以及无法[[Commensuration|通约]]的言说不义。
+>   - **阶段转向** [[Jean-François Lyotard|利奥塔]]在此阶段彻底与辩证唯物主义决裂。在《论述，形象》中以形象反抗概念指称逻辑，拒绝将艺术整合进[[Georg Wilhelm Friedrich Hegel|黑格尔]]式的[[Absolute Spirit|绝对精神]]；在《力比多经济学》中批判马克思的“假意识”学说，主张以边缘冲动解构统治结构。
+> - **Late 1970s–1980s — 后现代状况与分歧哲学阶段** 研究后工业社会[[Knowledge Legitimacy|知识合法性]]的转型，探讨去中心化公正以及无法[[Commensuration|通约]]的言说不义。
 >   - **代表著作** 《后现代状况》（*The Postmodern Condition*, 1979）、《公正》（*Au juste*, 1979）、《分歧》（*Le Différend*, 1983）。
 >   - **关键概念／方法** [[Performativity|绩效性]]（[[Performativity]]）、[[Grand Theory|元叙事]]怀疑、分歧（The Differend）、[[Incommensurability|不可通约性]]（[[Incommensurability]]）。
->   - **阶段转向** 从感性欲望释放转向语言游戏与微观政治。受维特根斯坦“语言游戏”和[[Immanuel Kant|康德]]判断力批判启发，在《后现代状况》中诊断宏大叙事的崩塌与输入输出式绩效性的崛起；在《分歧》中界定受害者因缺乏主流[[Discourse|话语]]表达手段而沦为沉默的极端不义，呼吁为不可言说者作证。
-> - **Late 1980s–1990s — 系统“非人”批判与时间现象学回归阶段** 回应全球化与高速科技发展对人类人性的工具化改塑，回归晚年时间沉思。
+>   - **阶段转向** 从感性欲望释放转向语言游戏与微观政治。受维特根斯坦“语言游戏”和[[Immanuel Kant|康德]][[Critique of Judgment|判断力批判]]启发，在《后现代状况》中诊断宏大叙事的崩塌与输入输出式绩效性的崛起；在《分歧》中界定受害者因缺乏主流[[Discourse|话语]]表达手段而沦为沉默的极端不义，呼吁为不可言说者作证。
+> - **Late 1980s–1990s — 系统“非人”批判与时间现象学回归阶段** 回应全球化与高速科技发展对人类人性的工具化改塑，回归晚年时间[[Aesthetic Contemplation|沉思]]。
 >   - **代表著作** 《非人》（*The Inhuman*, 1988）、《童年阅读》（*Lectures d'enfance*, 1991）、《奥古斯丁的忏悔》（*The Confession of Augustine*, 1998）。
 >   - **关键概念／方法** 非人（The Inhuman）、童年思想（infantia）、时间现象学。
 >   - **阶段转向** 从语言政治转向对科技加速主义的宏观批评。在《非人》中探讨太阳在 45 亿年后爆炸的思想实验，批判人类的“发展”沦为无目的的效率自我增殖；在《童年阅读》中重提“童年”作为未被成人理性系统同化的本原冲动；并在绝笔《奥古斯丁的忏悔》中回归早期的时间现象学原点。
@@ -94,7 +144,7 @@ updated: 2026-12-18
 > >
 > > *Simplifying to the extreme, I define [[Postmodernism|postmodern]] as incredulity toward metanarratives.*
 
-> [!person-thesis] 主张二｜绩效性原则通过“要么可操作要么消失”的系统恐怖实现知识合法化与商品化
+> [!person-thesis] 主张二｜绩效性原则通过“要么可操作要么消失”的系统恐怖实现知识合法化与[[Commodification|商品化]]
 > 知识的合法化基础已从追求“是否真实或正义”转向以“优化输入产出比”为核心的[[Performativity|绩效性]]。在绩效性逻辑支配下，社会关系和机构运营承受着“要么可操作，要么消失”的系统压力；[[Knowledge Production|知识生产]]直接服务于进入市场售卖，学术成果也随之转化为商业咨询与效能商品。[[Argument_Beech_2009_CE|(Beech, 2009a, p. 352)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 342–343)]]
 >
 > > [!thesis-quote] 《后现代状况》（1979/1984）关于绩效性恐怖与知识商品化

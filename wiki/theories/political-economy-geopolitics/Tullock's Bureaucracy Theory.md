@@ -6,10 +6,10 @@ aliases:
 summary: "戈登·图洛克于 1965 年提出的官僚制信息处理与知识问题模型，将层级制运转困境定位于结构性信息衰减而非单纯下属自利；经考恩等学者扩展至教育领域，揭示了证据本位教育作为对政策制定者透明的过滤机制、以牺牲一线实践情境性理论背景为代价的官僚便利性悖论。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 29
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 30
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 tags:
   - tullock
   - bureaucracy
@@ -50,6 +50,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Gordon Tullock]]"
+  - "[[Friedrich Hayek]]"
   - "[[Herbert A. Simon]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 ---
@@ -77,7 +78,7 @@ updated: 2026-12-08
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** [[Gordon Tullock|戈登·图洛克]]（Gordon Tullock）于 1965 年在专著《官僚制政治学》（*The Politics of Bureaucracy*）中系统提出官僚制信息处理与知识问题模型（2005 年再版）。
 > - **原初问题** 传统法理型[[Bureaucracy|官僚制]]理论假设层级指令能够准确向下贯通、底层实情能够完整向上反馈，但现实中大型科层组织的高层管理者普遍陷入既看不清基层细节又难以约束自由裁量权的治理困境。
-> - **理论资源与材料** 吸收了弗里德里希·哈耶克（Friedrich Hayek）关于分散时间与地点知识难以集中规划的论述，结合[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）的有限理性假说，以及图洛克在美国国务院等政府外事科层系统中的实际官僚观察材料。
+> - **理论资源与材料** 吸收了[[Friedrich Hayek|弗里德里希·哈耶克]]（Friedrich Hayek）关于分散时间与地点知识难以集中规划的论述，结合[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）的有限理性假说，以及图洛克在美国国务院等政府外事科层系统中的实际官僚观察材料。
 > - **形成路径** 将方法个体主义置于科层层级传递链条中，推导每一层级因注意力稀缺、汇报篇幅限制与认知主观滤镜而对原始信息进行不可逆压缩与重释的过程，确立了以纯粹认知和信息传递衰减为核心的官僚分析[[Paradigm|范式]]。
 
 > [!dev-timeline] 理论版本与贡献

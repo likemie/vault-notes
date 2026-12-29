@@ -10,7 +10,7 @@ aliases:
 summary: "由斯蒂芬·鲍尔与德博拉·尤德尔界定的教育私有化核心形态，特指公立教育体系在维持公有产权名义下内部运作的企业化与市场化转型。通过引入新公共管理技术、以考代评绩效问责、生均经费竞争、家长择校准市场以及使用者付费，将公立学校改组为自负盈亏的商业经营实体，并在高等教育中表现为依赖国际留学生学费维持生存的永久企业化。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Global Universities Rankings]]"
   - "[[Critical Pedagogy]]"
   - "[[Competitiveness]]"
+  - "[[Commodification]]"
   - "[[Educational Privatisation]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Champ]]"
@@ -67,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-17
+updated: 2026-12-30
 ---
 
 ---
@@ -188,7 +189,7 @@ updated: 2026-12-17
 > > 争论公立大学开辟国际学生全额学费市场是合理的自救措施，还是对大学使命的背离。
 > >
 > > - **高校管理层与高等教育经济学家** 强调在政府拨款连年削减的现实下，面向全球生源市场自筹资金是保障学术科研与国际[[Competitiveness|竞争力]]的唯一可行路径。
-> > - **批判高等教育学者（[[Argument_Rizvi_2022_Springer|Rizvi, 2022]]）** 论证指出该模式彻底重构了大学学术文化，使教学内容日益商品化，院系被按盈利能力划分尊卑，彻底丧失了独立探索与社会批判的公共大学精神。
+> > - **批判高等教育学者（[[Argument_Rizvi_2022_Springer|Rizvi, 2022]]）** 论证指出该模式彻底重构了大学学术文化，使教学内容日益[[Commodification|商品化]]，院系被按盈利能力划分尊卑，彻底丧失了独立探索与社会批判的公共大学精神。
 
 ---
 

@@ -73,6 +73,7 @@ related_concepts:
 related_theories:
   - "[[Extended Mind Theory]]"
   - "[[Epistemic Injustice]]"
+  - "[[Utilitarianism]]"
   - "[[Hegemony]]"
   - "[[Phenomenology]]"
 related_methods:
@@ -108,14 +109,14 @@ sources:
 part_of:
 status: draft
 created: 2026-09-21
-updated: 2026-12-15
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Du_Yuan_2026_AIS"
 argument_key: "Argument_Du_Yuan_2026_AIS"
 argument_display_title: "Epistemic dependence in AI-mediated learning"
 argument_kind: "journal-article"
-argument_related_count: 78
+argument_related_count: 79
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -281,7 +282,7 @@ issuing_organization: ""
 > [!example] 历史考证、实证科学与哲学推理被大语言模型均质化抹平
 > - **跨学科提问情境** 一组跨学科研究生分别向大语言模型提出三个核心问题：①历史学方向：如何评价 19 世纪欧洲工业化时期的劳工生活水平变迁？；②流行病学方向：某新型药物对特定慢性病的长期疗效如何确证？；③哲学伦理方向：自动驾驶算法在不可避免事故中牺牲行人的道义合法性何在？
 > - **算法回应特征** 针对这三个截然不同的学科问题，对话模型均以相同的自信、流畅、毫无破绽的叙述语调，在 3 秒钟内吐出了三份各包含三点支持、两点局限与综合结论的工整论述。
-> - **学科认识论规范的全面抹平** 在真实学术训练中（Goldman et al., 2016）：历史学必须要求一手档案的版本比对、作者利益立场考证与时代语境还原；实证科学必须要求汇报样本[[Random Assignment\|随机分组]]、对照双盲设计、统计功效与[[Effect Size\|效应量]][[Confidence Interval\|置信区间]]；哲学伦理学则要求严格界定命题前提、检验三段论有效性，并权衡功利主义与[[Immanuel Kant\|康德]]道义论的边界。然而，模型的通用合成完全掩盖了档案来源、[[Experimental Research|实验设计]]缺陷与哲学逻辑漏洞，将高度分化的学科知识共同体规范降格为表层语言的拼贴，彻底剥夺了学生体会各学科严谨思维品质的机会。
+> - **学科认识论规范的全面抹平** 在真实学术训练中（Goldman et al., 2016）：历史学必须要求一手档案的版本比对、作者利益立场考证与时代语境还原；实证科学必须要求汇报样本[[Random Assignment\|随机分组]]、对照双盲设计、统计功效与[[Effect Size\|效应量]][[Confidence Interval\|置信区间]]；哲学伦理学则要求严格界定命题前提、检验三段论有效性，并权衡[[Utilitarianism|功利主义]]与[[Immanuel Kant\|康德]]道义论的边界。然而，模型的通用合成完全掩盖了档案来源、[[Experimental Research|实验设计]]缺陷与哲学逻辑漏洞，将高度分化的学科知识共同体规范降格为表层语言的拼贴，彻底剥夺了学生体会各学科严谨思维品质的机会。
 
 > [!sub-claim] 3. 算法黑箱输出与唯成品考核合流，迫使学生放弃自主论证并扭曲制度权责
 

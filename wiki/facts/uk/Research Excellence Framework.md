@@ -11,7 +11,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 37
+fact_related_count: 38
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Public Engagement with Science]]"
   - "[[Matthew Effect in Academia]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Commodification]]"
   - "[[Curiosity-Driven Research]]"
   - "[[Knowledge Co-production]]"
   - "[[Research-Practice Partnership]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-01
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -124,7 +125,7 @@ updated: 2026-12-21
 > [!finding-cards] 效果与评价
 > - **[[Quasi-market|准市场]]资源分配与[[Matthew Effect in Academia|学术马太效应]]** REF 是高等教育准市场最成熟的制度实践，通过量化考核决定数亿英镑 QR 拨款流向；Russell Group（罗素大学集团）凭借更多科研岗位、博士后及发表资源持续垄断高分顶端并获取最大拨款份额，进一步拉大与非精英大学的经费差距（[[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al., 2017, pp. 801, 809]]）。
 > - **多价的合法性与分层装置** REF 同时运作符号分配（声誉等级）、物质分配（QR 拨款）与合法性制造（中立专家评审叙事）三种功能；相同的评分在 Russell Group 精英大学转化为扩张公关资本，在 1992 年后升格大学则沦为削减预算的合理化依据。
-> - **英国大学[[Shape-Shifting|形变]]与行为性优化** 外部数值化审计与高等教育质量保障署（QAA）共同削弱了大学自治权，使大学内部治理转向集权的管理主义公司；科研承诺趋向[[Pragmatic Paradigm|实用主义]]与准商品化，迫使学者回避风险高、见效慢的[[Curiosity-Driven Research|蓝天研究]]，剥离传统的洪堡与雅斯贝尔斯式人文主义科研追求（[[Argument_Cowen_2009_CE|Cowen, 2009b, pp. 320–322]]）。
+> - **英国大学[[Shape-Shifting|形变]]与行为性优化** 外部数值化审计与高等教育质量保障署（QAA）共同削弱了大学自治权，使大学内部治理转向集权的管理主义公司；科研承诺趋向[[Pragmatic Paradigm|实用主义]]与准[[Commodification|商品化]]，迫使学者回避风险高、见效慢的[[Curiosity-Driven Research|蓝天研究]]，剥离传统的洪堡与雅斯贝尔斯式人文主义科研追求（[[Argument_Cowen_2009_CE|Cowen, 2009b, pp. 320–322]]）。
 > - **有效影响力嵌入工件的隐形化特征** 对 REF 优秀影响力案例的考察表明，科学研究对专业实践产生稳固影响的途径是将因果机制封装嵌入技术、服务与标准化工具等隐形工件，使实践者无需研读学术期刊即可在日常操作中实现最佳实践（[[Argument_Gorard_2020_ROE|Gorard et al., 2020, pp. 596–597]]）。
 
 ---

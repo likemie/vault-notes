@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: canada
 person_region: "canada"
-person_related_count: 33
+person_related_count: 34
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[New Pedagogies for Deep Learning]]"
   - "[[Policy Entrepreneur]]"
   - "[[Educational Management Organisation]]"
+  - "[[Commodification]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Professional Capital]]"
   - "[[Teacher Collaboration]]"
@@ -65,7 +66,7 @@ related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
 status: active
 created: '2026-10-16'
-updated: 2026-12-08
+updated: 2026-12-30
 ---
 
 ---
@@ -99,7 +100,7 @@ updated: 2026-12-08
 >   - **代表著作** 《领导力与可持续变革》（*Leadership and Sustainability*, 2005）、《动能领导力》（*Motion Leadership*, 2010）。
 >   - **关键概念／方法** 全系统变革、能力建设、动能领导力（Motion Leadership）。
 >   - **阶段转向** 批评惩罚性绩效问责与技术拜物教，提出以专业协作和系统协同为核心的“正确驱动力”（Right Drivers）。
-> - **2012 年–至今 — 跨国教学法商品化与品牌特许期** 联合跨国科技巨头与出版财团，将学术成果包装为专有加盟工具。
+> - **2012 年–至今 — 跨国教学法[[Commodification|商品化]]与品牌特许期** 联合跨国科技巨头与出版财团，将学术成果包装为专有加盟工具。
 >   - **代表著作** 《丰富矿脉：新教学法如何挖掘深度学习》（*A Rich Seam*, 2014，培生智库出版）、《深度学习：改变世界》（*Deep Learning: Engage the World Change the World*, 2018）。
 >   - **关键概念／方法** [[New Pedagogies for Deep Learning|深度学习新教学法]]、6C [[21st Century Skills and Competencies Discourse|核心素养]]、商业集群特许协议。
 >   - **阶段转向** 与培生、微策略及本土[[Educational Management Organisation|教育管理组织]]（[[CORE Education]]）深度绑定，全面走向全球商业特许加盟运作。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 24–25, 41–43)]]

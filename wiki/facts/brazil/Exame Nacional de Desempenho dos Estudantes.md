@@ -10,7 +10,7 @@ subtype: policy
 region: brazil
 fact_region: "brazil"
 fact_kind: "policy"
-fact_related_count: 5
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Academic Achievement]]"
   - "[[Critical Thinking]]"
+  - "[[Civic Obligation]]"
   - "[[Problem Solving]]"
 related_theories: []
 related_methods: []
@@ -35,7 +36,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-10-26
+updated: 2026-12-30
 ---
 
 ---
@@ -52,7 +53,7 @@ updated: 2026-10-26
 > 巴西政府依法对即将毕业的本科生实施强制性全国[[Academic Achievement\|学业成就]]测试（ENADE），考核通用核心形成素养（占 25%）与专业学科深度知识（占 75%），并将测试成绩直接与大学质量评级挂钩。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 16)]]
 
 > [!policy-design] 政策设计
-> - **目标** 监测各大学各专业的增值教学质量，引导高校课程强化[[Critical Thinking\|批判性思维]]与公民责任教育。
+> - **目标** 监测各大学各专业的增值教学质量，引导高校课程强化[[Critical Thinking\|批判性思维]]与[[Civic Obligation|公民责任]]教育。
 > - **对象** 纳入当年轮动评估专业的全部应届本科毕业生。
 > - **工具** 全国统一标准化试卷：包含 10 道通用素养题（涵盖批判性阅读、伦理辨析与社会问题分析）与 30 道专业深度题（客观题与开放问答题混合）。
 > - **约束方式** 法律强制要求（学生必须参加方能获得学士学位证书），评估结果作为联邦政府对大学拨款与办学资格审核的重要依据。

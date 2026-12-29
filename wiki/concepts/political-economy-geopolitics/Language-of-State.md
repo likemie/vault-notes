@@ -9,7 +9,7 @@ aliases:
 summary: "国家机器、科层公文网络、法律司法程序与公立学校系统制度化选定并通行的标准化行政工作语言。本尼迪克特·安德森运用该概念区隔于个人的原生母语与地方通俗方言，阐明施政语言本质上是近代官僚理性化与官方民族主义的制度产物；其超部族中立性与科层可替代性，使亚非新兴国家能够在缺乏同质原生母语的条件下，直接继承并重塑该语言以完成现代主权国家的政治建构。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,6 +21,7 @@ tags:
   - nationalism
 related_concepts:
   - "[[Polyvernacular Empire]]"
+  - "[[Commodification]]"
   - "[[Print-Language]]"
   - "[[Paradigm]]"
   - "[[Nationalism]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-12-14
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向近代科层国家用以维系跨地域公文流转、法庭审判与学校教学的标准化公用书写与工作媒介。
 > - **用途** 帮助研究者解释[[Polyvernacular Empire|多语种帝国]]与后殖民国家如何在缺乏单一全民母语的条件下，维系国家行政一体化并建构现代主权共同体。
-> - **边界** 该概念特指国家制度化的官方工作媒介，不同于依托市场机制自发流通的商品化[[Print-Language|印刷语言]]，亦不同于个体早期获得的家族血缘母语。
+> - **边界** 该概念特指国家制度化的官方工作媒介，不同于依托市场机制自发流通的[[Commodification|商品化]][[Print-Language|印刷语言]]，亦不同于个体早期获得的家族血缘母语。
 
 > [!citation-card] 本尼迪克特·安德森论施政语言的传承与重塑
 > 第二次世界大战后的新兴国家拥有自身独特的性质，然而若不结合我们前文所讨论的一系列相继演化的历史[[Paradigm|范式]]，这种性质便无法被理解。强调这种渊源的一种方式是提醒我们自己：这些国家绝大多数（主要是非欧洲国家）都拥有欧洲语言作为施政语言。如果说它们在这一方面类似于美洲范式，那么它们从欧洲语言[[Nationalism|民族主义]]中吸收了炽热的民粹主义，从[[Official Nationalism|官方民族主义]]中继承了俄罗斯化导向的同化政策。它们之所以如此，是因为美洲人与欧洲人所经历过的复杂历史经验，如今在各地均已演变为模块化可想象的现成范本；同时，它们所采用的欧洲施政语言本身正是帝国主义官方民族主义的历史遗产。[[Argument_Anderson_2016_Verso_Ch07|(Anderson, 2016, pp. 113–114)]]

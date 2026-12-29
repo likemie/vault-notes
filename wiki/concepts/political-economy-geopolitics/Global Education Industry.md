@@ -6,7 +6,7 @@ aliases:
 summary: "教育实践、供给、研究和政策被市场逻辑、投资关系和商业组织深度渗透所形成的跨国产业场域"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 50
+related_count: 52
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Global Education]]"
   - "[[Champ]]"
+  - "[[Commodification]]"
   - "[[Neoliberalism]]"
   - "[[Discourse]]"
   - "[[Charter Schools]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Personalized Learning]]"
   - "[[Phenomenon-Based Learning]]"
   - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Lifeworld]]"
   - "[[Learning Analytics]]"
   - "[[Value Neutrality]]"
   - "[[Knowledge Production]]"
@@ -78,13 +80,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-07
-updated: 2026-12-16
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Global Education Industry
-> **全球教育产业（[[Global Education]] Industry, GEI）** 是指教育实践、供给、研究和政策日益被经济理性形塑的跨国[[Champ|场域]]，涵盖经济化、市场化、私有化、商品化和金融化等多重过程，将教育重构为一个日益全球化并由私营组织管理的部门（Verger et al., 2016, p. 3, cited in [[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral, 2022, p. 42]]）。在[[Neoliberalism|新自由主义]]全球治理下，它还通过可测量性和绩效问责制将教育实践及课程政策引向全球经济竞争轨道，侵蚀传统的教育公共属性与整体性价值。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, pp. 9–10)]]; [[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 1–4)]]
+> **全球教育产业（[[Global Education]] Industry, GEI）** 是指教育实践、供给、研究和政策日益被经济理性形塑的跨国[[Champ|场域]]，涵盖经济化、市场化、私有化、[[Commodification|商品化]]和金融化等多重过程，将教育重构为一个日益全球化并由私营组织管理的部门（Verger et al., 2016, p. 3, cited in [[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral, 2022, p. 42]]）。在[[Neoliberalism|新自由主义]]全球治理下，它还通过可测量性和绩效问责制将教育实践及课程政策引向全球经济竞争轨道，侵蚀传统的教育公共属性与整体性价值。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, pp. 9–10)]]; [[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 1–4)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 不仅指向营利性教育产品和服务的跨国生产与消费，也指向一套关于教育效能与创新的新自由主义[[Discourse|话语]]系统和软治理技术。
@@ -156,7 +158,7 @@ updated: 2026-12-16
 > **替代性教育想象的制度生产** [[Marcelo Parreira do Amaral|马塞洛·帕雷拉·多·阿马拉尔]]（Marcelo Parreira do Amaral）论述指出，GEI 包含商业产品供给，更是一套深刻的话语生产机制。它通过生产诸如“颠覆”、“创新”和“面向未来的技能”等替代性教育想象，重塑社会公众对学校体制的理解，从而为私营行动者介入政策制定与替代公共管理确立合法性。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge|(Parreira do Amaral, 2022, pp. 42–43)]]
 
 > [!claim] Schaffar, B. & Wolff, L.-A.
-> **课程理念的技能原子化收编** 芬兰学者沙法尔（Birgit Schaffar）与[[Christian Wolff|沃尔夫]]（Lilli-Ann Wolff）指出，当整体性教育改革被纳入国家政策时，极易受到 GEI 及其背后的新自由主义问责体制的收编。通过 OECD 的“[[21st Century Skills and Competencies Discourse|21世纪技能]]”及欧盟的“横向能力”等话语，GEI 将指向生活世界的复杂探究拆解为细小的、可测量的技能包，以迎合全球经济竞争力需求，造成严重的“技能原子化”。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, pp. 8–10)]]
+> **课程理念的技能原子化收编** 芬兰学者沙法尔（Birgit Schaffar）与[[Christian Wolff|沃尔夫]]（Lilli-Ann Wolff）指出，当整体性教育改革被纳入国家政策时，极易受到 GEI 及其背后的新自由主义问责体制的收编。通过 OECD 的“[[21st Century Skills and Competencies Discourse|21世纪技能]]”及欧盟的“横向能力”等话语，GEI 将指向[[Lifeworld|生活世界]]的复杂探究拆解为细小的、可测量的技能包，以迎合全球经济竞争力需求，造成严重的“技能原子化”。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, pp. 8–10)]]
 
 ---
 

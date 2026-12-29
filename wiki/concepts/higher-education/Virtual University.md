@@ -8,7 +8,7 @@ aliases:
 summary: "指依托现代信息通信技术开展纯线上或混合式高等教育教学、跨国学位授予与课程特许经营的高等教育机构形态，它打破了实体校园的地理边界，但同时也引发了学术商品化、文凭去脉络化以及大学公共民主职能流失的深刻危机。"
 type: concept
 domain: "higher-education"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Distance Education]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Commodification]]"
   - "[[Massive Open Online Courses]]"
   - "[[Transnational Education]]"
   - "[[Research Universities]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-21
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向脱离物理校园物理空间、依托电信网络建立的跨国数字化高等教育办学实体与商业联盟。
-> - **用途** 帮助研究者透视高等教育跨国商品化、文凭去地域化，以及新技术如何重构大学与民族国家、公共公民权之间的传统契约。
+> - **用途** 帮助研究者透视高等教育跨国[[Commodification|商品化]]、文凭去地域化，以及新技术如何重构大学与民族国家、公共公民权之间的传统契约。
 > - **边界** 不等于传统公立大学设立的辅助性网络课程或开放大学（Open University）；其独特之处在于高度商业化的跨境办学运作、独立学位授予以及对实体学术共同体空间的彻底置换。
 
 > [!citation-card] 虚拟大学对高等教育传统职能的冲击

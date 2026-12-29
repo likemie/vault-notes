@@ -6,7 +6,7 @@ aliases:
 summary: "Christian Ydesen (2019) 提出的概念，指由五大政府间组织、主权国家、跨国企业与私人慈善基金会构成的治理网络，通过标准化与可量化知识施展硬事实软权力。"
 type: concept
 domain: "comparative-education"
-related_count: 44
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Soft Power]]"
   - "[[Global Education Industry]]"
   - "[[New Public Management]]"
+  - "[[Commodification]]"
   - "[[Public-Private Partnership]]"
   - "[[Alienation]]"
   - "[[Discourse]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-11
-updated: 2026-12-15
+updated: 2026-12-30
 ---
 
 ---
@@ -98,7 +99,7 @@ updated: 2026-12-15
 > | **网络构成** | 五大国际组织、主权政府、跨国公司与基金会混合体 | 跨国出版集团、数字技术企业、民营咨询公司 | [[UNESCO\|联合国教科文组织]]（UNESCO）为主导的主权会员国体系 |
 > | **治理工具** | 可量化指标、国际基准、[[Policy Brokerage\|政策中介]]与同行评议 | 商业合同、教育技术软件、私立学校特许经营 | 国际公约、规范性建议书、人权宣言与技术援助 |
 > | **权力形态** | 硬事实软权力（[[Soft Power]] by hard facts） | 市场交换价值与资本积累逻辑 | 国际法法理权威与规范性道义劝诫 |
-> | **主导逻辑** | [[New Public Management\|新公共管理]]、绩效问责与政策知识打包 | 利润最大化、服务外包与教育商品化 | 人文主义传统与教育基本人权保障 |
+> | **主导逻辑** | [[New Public Management\|新公共管理]]、绩效问责与政策知识打包 | 利润最大化、服务外包与教育[[Commodification\|商品化]] | 人文主义传统与教育基本人权保障 |
 
 ---
 

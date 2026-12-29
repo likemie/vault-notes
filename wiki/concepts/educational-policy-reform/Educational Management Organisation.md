@@ -8,7 +8,7 @@ aliases:
 summary: "参与公立学校教育政策制定、管理运营支持与核心教育服务交付的私营部门实体，兼具营利与非营利形式。在英美多以特许学校或学院连锁运营，在新西兰则演化为母体慈善信托与全资营利公司构成的双层混合法人架构，借助官方信息法豁免构筑民主问责屏障并实现免税套利。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 32
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Venture Philanthropy]]"
   - "[[Network Governance]]"
   - "[[Paradigm]]"
+  - "[[Institutional Embeddedness]]"
   - "[[Deductible Gift Recipient]]"
   - "[[Seed Funding]]"
   - "[[Soft Privatisation]]"
@@ -33,8 +34,10 @@ related_concepts:
   - "[[Research Tool]]"
   - "[[Visible Learning]]"
   - "[[Alienation]]"
+  - "[[Commodification]]"
   - "[[Public-Private Partnership]]"
   - "[[Professional Learning Community]]"
+  - "[[Social Economy]]"
   - "[[Competitiveness]]"
   - "[[New Public Management]]"
   - "[[Policy Entrepreneur]]"
@@ -52,6 +55,7 @@ related_facts:
   - "[[Cognition Education]]"
   - "[[Corwin Press]]"
   - "[[Partnership Schools Kura Hourua]]"
+  - "[[Pearson Inc]]"
   - "[[Cram Schools]]"
   - "[[OECD]]"
 related_arguments:
@@ -61,7 +65,7 @@ related_instruments:
 confidence: high
 status: completed
 created: '2026-05-04'
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -84,7 +88,7 @@ updated: 2026-11-19
 > [!boundary]- 概念边界
 > - 不等于广泛的[[Network Governance|网络治理]]（Network Governance） — 网络治理是涵盖多元公私主体协同互动的宏观治理理论[[Paradigm|范式]]；EMO 则是网络中具体承接管理与交付职能的组织化企业实体。
 > - 不等于纯粹的[[Venture Philanthropy|风险慈善]]（Venture Philanthropy） — 风险慈善侧重战略性资本催化与高介入式因果量规设计；EMO 则直接作为承包商向学校和政府出售专业产品、软件、整校运营服务或收取管理费。
-> - 不等于普通商业供应商（Commercial Vendor） — 普通供应商仅就特定物资提供单次交易买卖；EMO 深度渗透进学校人事、督导评估、教师专业发展与治理决策流程，具有高度的制度嵌入性。
+> - 不等于普通商业供应商（Commercial Vendor） — 普通供应商仅就特定物资提供单次交易买卖；EMO 深度渗透进学校人事、督导评估、教师专业发展与治理决策流程，具有高度的[[Institutional Embeddedness|制度嵌入]]性。
 
 ---
 
@@ -179,7 +183,7 @@ updated: 2026-11-19
 > | **双层法人与免税套利命题** | 免税慈善信托与营利子公司配合冲抵所得税，公共采买资金转化为私人资本留存 | 慈善法宽松国家中的混合组织治理、教育公共采购与私有化转型 | [[Argument_ONeill_2016_Report\|O'Neill et al. (2016, pp. vi–vii, 71–73)]] |
 > | **私法屏障与问责真空命题** | 有限责任公司外壳以商业机密阻断信息公开，架空代议制民主审计 | 核心公共服务外包、公私合营合同监管与公民知情权审议 | [[Argument_ONeill_2016_Report\|O'Neill et al. (2016, pp. xv, 73)]] |
 > | **固有慈善与准垄断寻租命题** | 将商业活动自封为固有慈善免除公益反哺，高度依附政府合同实行准垄断 | 非营利组织商业化、公共服务采购垄断与慈善法制改革 | [[Argument_ONeill_2016_Report\|O'Neill et al. (2016, pp. vii, xvii, 72–85)]] |
-> | **学术品牌特许与资本积累命题** | 绑定学术权威并排他性垄断测评商标，跨国建立咨询与认证特许加盟帝国 | 全球教育治理、实证量规商品化与学者政策创业跨国网络 | [[Argument_ONeill_2016_Report\|O'Neill et al. (2016, pp. 65–70)]] |
+> | **学术品牌特许与资本积累命题** | 绑定学术权威并排他性垄断测评商标，跨国建立咨询与认证特许加盟帝国 | 全球教育治理、实证量规[[Commodification\|商品化]]与学者政策创业跨国网络 | [[Argument_ONeill_2016_Report\|O'Neill et al. (2016, pp. 65–70)]] |
 
 ---
 
@@ -198,7 +202,7 @@ updated: 2026-11-19
 > |---|---|---|---|---|---|
 > | **[[Cognition Education\|认知教育集团]]（Cognition Education Group）** | 顶层为 Cognition Education Trust（免税慈善信托）；底层为 Cognition Education Ltd（100% 全资持股营利有限公司） | 2010 年最高达 6,900 万新西兰元；2015 年维持在 2,868.8 万新西兰元（p. 71） | 承担国家测评工具（[[Assessment Tools for Teaching and Learning\|asTTle]]）、教师在职培训合同，并向全球 35 国扩张业务 | 2015 年对外实际公益捐赠仅 251,826 新西兰元，占集团总收入的 **0.9%**（p. 72） | 子公司利润作为慈善捐款免税上交母体信托，企业所得税账面冲抵归零；豁免于《官方信息法》（OIA）公开审计 |
 > | **[[CORE Education]]** | 顶层为 CORE Education Trust（免税慈善信托）；底层为 CORE Education Ltd（100% 全资持股营利有限公司） | 2010 年为 780 万新西兰元；2015 年快速飙升至 2,270 万新西兰元（p. 77） | **极度依赖** 2014–2015 财年约 **85%** 的年收入直接来自教育部采购外包合同（p. 77） | 虽声称设立微额奖学金，但绝大多数营利全额用于内部团队扩张与留存利润累积 | 依靠免税非营利声誉垄断数字化学习技术与教师专业发展国家采购订单 |
-> | **培生集团新西兰业务（Pearson NZ）** | 英国跨国教育巨头 Pearson [[Professional Learning Community\|PLC]] 设立的全资有限责任子公司 | 集团全球销售额达 45 亿英镑；新西兰分支年营利数百至数千万新西兰元（pp. 59–64） | 竞标国家数字化教育基础设施、教材出版及在线评估系统 | 完全商业营利驱动，不承担任何本土慈善反哺义务 | 纯粹商业跨国公司架构，跨国转移定价与资本运作，规避本土公众治理监督 |
+> | **[[Pearson Inc\|培生集团]]新西兰业务（Pearson NZ）** | 英国跨国教育巨头 Pearson [[Professional Learning Community\|PLC]] 设立的全资有限责任子公司 | 集团全球销售额达 45 亿英镑；新西兰分支年营利数百至数千万新西兰元（pp. 59–64） | 竞标国家数字化教育基础设施、教材出版及在线评估系统 | 完全商业营利驱动，不承担任何本土慈善反哺义务 | 纯粹商业跨国公司架构，跨国转移定价与资本运作，规避本土公众治理监督 |
 
 > [!ref-table]- 表二：新西兰公私教育支出比例与[[Cram Schools|影子教育]]发展特征（[[Argument_ONeill_2016_Report|O'Neill et al., 2016, pp. 20–21]]）
 > 
@@ -207,7 +211,7 @@ updated: 2026-11-19
 > | **初等至中等教育公共支出占 GDP 比重** | **4.2%**（OECD 排名第 5 位） | 约 3.6% | 表明新西兰国家财政对公立学校教育的公共投入规模在国际上属于极高水平 |
 > | **教育公共支出占政府总财政支出比重** | **13.2%**（OECD 排名第 2 位） | 约 11.2% | 公共资金高度倾斜于教育部门，成为各类 EMO 竞逐公共采购蛋糕的根本驱动力 |
 > | **初等至中等教育私人支出占 GDP 比重** | **0.8%**（与智利并列 **OECD 最高**） | 约 0.3%–0.4% | 呈现“高公共支出 + 高私人支出”的独特双重特征，家庭承担极高的非受补贴教育成本 |
-> | **私营补习与影子教育机构增长** | Kip McGrath, NumberWorks'nWords 等连锁机构迅速扩张 | 全球呈几何级数蔓延（Bray, 2007） | 完全依赖家庭私人自费购买，进一步拉大不同社会经济阶层间的教育结果不平等 |
+> | **私营补习与影子教育机构增长** | Kip McGrath, NumberWorks'nWords 等连锁机构迅速扩张 | 全球呈几何级数蔓延（Bray, 2007） | 完全依赖家庭私人自费购买，进一步拉大不同[[Social Economy\|社会经济]]阶层间的教育结果不平等 |
 
 ---
 

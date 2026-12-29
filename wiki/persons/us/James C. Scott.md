@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 subtype: scholar
 person_region: "us"
-person_related_count: 22
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -32,7 +32,10 @@ related_concepts:
   - "[[Rich and Thick Description]]"
   - "[[Technical Rationality]]"
   - "[[State Simplification]]"
+  - "[[Commodification]]"
+  - "[[Class Consciousness]]"
   - "[[Phronesis]]"
+  - "[[Natural Order]]"
   - "[[Positivism]]"
   - "[[Paradigm]]"
   - "[[Performance Indicators]]"
@@ -60,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-11-15
+updated: 2026-12-30
 ---
 
 ---
@@ -85,7 +88,7 @@ updated: 2026-11-15
 ---
 
 > [!thought-timeline] 思想发展
-> - **1976–1985 — 农民道义经济与底层日常反抗阶段** 关注东南亚传统乡村在资本主义商品化冲击下的生存伦理，拒绝简单的阶级意识形态预设。
+> - **1976–1985 — 农民道义经济与底层日常反抗阶段** 关注东南亚传统乡村在资本主义[[Commodification|商品化]]冲击下的生存伦理，拒绝简单的[[Class Consciousness|阶级意识]]形态预设。
 >   - **代表著作** *The Moral Economy of the Peasant: Rebellion and Subsistence in Southeast Asia* (1976); *Weapons of the Weak: Everyday Forms of Peasant Resistance* (1985)。
 >   - **核心概念** 安全第一原则（Safety-First）、生存伦理、弱者的武器、隐蔽文本（Hidden Transcripts）。
 > - **1990–2000 — 国家治理术与极端现代主义批判阶段** 将目光由底层转向现代国家官僚机器，探究国家如何为了课税与治理将社会生活编码为可读性客体。
@@ -102,7 +105,7 @@ updated: 2026-11-15
 
 > [!feature] 斯科特国家[[Critical Theory|批判理论]]的三大支柱
 > - **国家简化的技术机制（State Simplifications & Legibility）** 国家面对复杂的微观社会，属于依靠粗暴分类维系统治的机器；统一标准度量衡、固定常住人口姓氏、绘制标准林业林木图谱乃至在现代教育中推行一统化的量化督导指标，本质上都是国家为了实施远程管理而推行的可读性裁剪。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, p. 653; Scott, 1998)]]
-> - **极端现代主义的意识形态自负（High Modernism）** 一种对科学技术理性、线性因果工程与自然秩序人造重组的近乎宗教式的傲慢信仰，坚信能够运用几条自洽的形式因果模型全盘规划人类生活。
+> - **极端现代主义的意识形态自负（High Modernism）** 一种对科学技术理性、线性因果工程与[[Natural Order|自然秩序]]人造重组的近乎宗教式的傲慢信仰，坚信能够运用几条自洽的形式因果模型全盘规划人类生活。
 > - **实践智慧的不可替代性（Metis vs. Techne）** 扎根于地方微观水土、在漫长经验中通过身体践行积累起来的默会机智（Metis）；任何忽视具体情境、企图以脱域抽象准则（Techne）完全取缔实践智慧的制度设计，必然在复杂现实面前遭遇惨败。
 
 ---

@@ -10,7 +10,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 13
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -36,6 +36,8 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Tim Cain]]"
+  - "[[Friedrich Hayek]]"
+  - "[[Milton Friedman]]"
   - "[[Gabriel Heller Sahlgren]]"
   - "[[Julian Le Grand]]"
 related_facts:
@@ -46,7 +48,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-06
-updated: 2026-12-13
+updated: 2026-12-30
 ---
 
 ---
@@ -65,7 +67,7 @@ updated: 2026-12-13
 > [!org-evolution] 组织发展历程
 > - **1974–1979** **思想动员与撒切尔主义[[Incubation|孵化期]]**
 >
->   确立智库在新右派经济学与社会政策中的思想枢纽地位，系统推介弗里德里希·哈耶克（Friedrich Hayek）与米尔顿·弗里德曼（Milton Friedman）的市场理论，直接为撒切尔 1979 年执政提供执政纲领。
+>   确立智库在新右派经济学与社会政策中的思想枢纽地位，系统推介[[Friedrich Hayek|弗里德里希·哈耶克]]（Friedrich Hayek）与[[Milton Friedman|米尔顿·弗里德曼]]（Milton Friedman）的市场理论，直接为撒切尔 1979 年执政提供执政纲领。
 >
 >   - **1974** 约瑟夫与撒切尔正式宣布成立机构。
 >   - **1977** 连续推出关于工业去国有化与货币控制的奠基性政策报告。

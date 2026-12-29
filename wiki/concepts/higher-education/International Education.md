@@ -5,7 +5,7 @@ aliases:
 summary: "跨越单一国家教育边界组织人员、共同生活、课程、评价与资格承认的教育实践和制度。既包含以跨文化理解为目的的教育计划，也包含全球化推动的流动市场扩张，以及当代发展型国家依托地缘战略资助推进南南合作的新型治理形态。"
 type: concept
 domain: "higher-education"
-related_count: 104
+related_count: 105
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Educational Multilateralism]]"
   - "[[Neoliberalism]]"
   - "[[Structural Adjustment Programs]]"
+  - "[[Commodification]]"
   - "[[International Education Hubs]]"
   - "[[Sino-Foreign Cooperation in Running Schools]]"
   - "[[Higher Education Massification]]"
@@ -128,7 +129,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-16
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -225,7 +226,7 @@ updated: 2026-12-21
 > **多边主义演进与全球教育治理规训维度** 探讨国际教育如何从战后人道主义与社会福利价值导向，演变为受跨国金融组织与自由贸易规则支配的规训性经贸系统。
 
 > [!claim] [[Argument_Arnove_2009_WorldSystems|Arnove (2009)]]
-> **多边治理的主导规则发生变化** [[Robert Arnove|罗伯特·阿诺夫]]（Robert Arnove）指出，国际教育战后初期以[[UNESCO|联合国教科文组织]]为主导，强调人道主义价值与社会福利，支持新兴独立民族国家建立公共教育；自 1980 年代起，伴随债务危机与[[Neoliberalism|新自由主义]]崛起，国际教育治理转向以[[World Bank|世界银行]]为核心的防卫性与规训性多边主义，通过[[Structural Adjustment Programs|结构调整方案]]推行财政紧缩与市场化改革；至 1995 年[[World Trade Organization|世界贸易组织]]（WTO）成立并推行《[[GATS and Trade in Education Services|服务贸易总协定]]》（GATS），国际教育进一步被纳入全球跨国服务贸易规制，使教育主权与公共服务受到商品化规则的约束。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
+> **多边治理的主导规则发生变化** [[Robert Arnove|罗伯特·阿诺夫]]（Robert Arnove）指出，国际教育战后初期以[[UNESCO|联合国教科文组织]]为主导，强调人道主义价值与社会福利，支持新兴独立民族国家建立公共教育；自 1980 年代起，伴随债务危机与[[Neoliberalism|新自由主义]]崛起，国际教育治理转向以[[World Bank|世界银行]]为核心的防卫性与规训性多边主义，通过[[Structural Adjustment Programs|结构调整方案]]推行财政紧缩与市场化改革；至 1995 年[[World Trade Organization|世界贸易组织]]（WTO）成立并推行《[[GATS and Trade in Education Services|服务贸易总协定]]》（GATS），国际教育进一步被纳入全球跨国服务贸易规制，使教育主权与公共服务受到[[Commodification|商品化]]规则的约束。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
 
 ---
 

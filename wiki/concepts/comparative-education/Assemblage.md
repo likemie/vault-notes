@@ -10,7 +10,7 @@ aliases:
 summary: "行动者网络理论与后结构主义哲学的核心概念，指异质性的人类与非人类行动者（符号、文本、技术、法律与耐用客体）在动态关联中临时聚合形成的社会-物质网络。它打破结构先验论与本质主义，强调关系物质性、耐用材料的秩序化策略、转译过程与黑箱化，并在断裂与重构中展现权力的生成性。"
 type: concept
 domain: "comparative-education"
-related_count: 61
+related_count: 63
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -33,6 +33,8 @@ related_concepts:
   - "[[Critical Junctures]]"
   - "[[Habitus]]"
   - "[[Educational Brokerage Agency]]"
+  - "[[Aesthetic Semblance]]"
+  - "[[Commodification]]"
   - "[[Venture Philanthropy]]"
   - "[[Knowledge Production]]"
   - "[[Interactive Whiteboards]]"
@@ -89,7 +91,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-06-07
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 ---
@@ -157,10 +159,10 @@ updated: 2026-12-20
 ---
 
 > [!concept-proposition] 命题二｜装配的去政治化黑箱掩盖了商业资本与非公立权力的深层渗透
-> **技术中立性假象与隐形权力部署** 剖析微观课堂技术或宏观中介机构如何借助装配的“互客体性”与客观科学表象，规避公共民主审议与监管。
+> **技术中立性[[Aesthetic Semblance|假象]]与隐形权力部署** 剖析微观课堂技术或宏观中介机构如何借助装配的“互客体性”与客观科学表象，规避公共民主审议与监管。
 
 > [!claim] [[Bruno Latour\|Latour, B.]]; [[Jason Beech\|Beech, J.]]; Rowe, E.
-> **互客体性遮蔽与非公立权力跨界穿透** 布鲁诺·拉图尔（Bruno Latour）强调，社会的生产离不开客体构成的编译网络，即互客体性（interobjectivity）。在微观教育层面，阿根廷国家数字教育项目虽然在法律上明文禁止教育商品化，但通过免费电脑的物理配送，英特尔芯片、微软操作系统及海外软件协议构成的微观装配直接嵌入课堂，在日常教学中实现了跨国资本的技术规制（[[Argument_Beech_2015_GSE\|Beech & Artopoulos, 2015]]）。在宏观政策层面，AERO 对外通过[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trial, RCT）与证据量规等技术仪器标榜科学与去政治化，然而其底层装配深嵌于[[Social Ventures Australia\|澳大利亚社会创投]]（SVA）与[[McKinsey & Company|麦肯锡]]系[[Venture Philanthropy\|风险慈善]]网络之中；装配通过《公司法》赋予的 18 个月财务保密豁免及立法特许商业分包，使非公立金融资本跨界渗透国家[[Knowledge Production\|知识生产]]标准，彻底架空了民主问责机制。[[Argument_Beech_2015_GSE\|(Beech & Artopoulos, 2015, p. 11)]]; [[Argument_Rowe_2022_IJER\|(Rowe, 2022, pp. 5, 10–11)]]; Latour (2002, p. 240)
+> **互客体性遮蔽与非公立权力跨界穿透** 布鲁诺·拉图尔（Bruno Latour）强调，社会的生产离不开客体构成的编译网络，即互客体性（interobjectivity）。在微观教育层面，阿根廷国家数字教育项目虽然在法律上明文禁止教育[[Commodification|商品化]]，但通过免费电脑的物理配送，英特尔芯片、微软操作系统及海外软件协议构成的微观装配直接嵌入课堂，在日常教学中实现了跨国资本的技术规制（[[Argument_Beech_2015_GSE\|Beech & Artopoulos, 2015]]）。在宏观政策层面，AERO 对外通过[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trial, RCT）与证据量规等技术仪器标榜科学与去政治化，然而其底层装配深嵌于[[Social Ventures Australia\|澳大利亚社会创投]]（SVA）与[[McKinsey & Company|麦肯锡]]系[[Venture Philanthropy\|风险慈善]]网络之中；装配通过《公司法》赋予的 18 个月财务保密豁免及立法特许商业分包，使非公立金融资本跨界渗透国家[[Knowledge Production\|知识生产]]标准，彻底架空了民主问责机制。[[Argument_Beech_2015_GSE\|(Beech & Artopoulos, 2015, p. 11)]]; [[Argument_Rowe_2022_IJER\|(Rowe, 2022, pp. 5, 10–11)]]; Latour (2002, p. 240)
 
 ---
 

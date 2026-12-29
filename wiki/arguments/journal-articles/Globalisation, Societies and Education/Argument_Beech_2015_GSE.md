@@ -10,7 +10,7 @@ title: "Argument_Beech_2015_GSE"
 argument_key: "Argument_Beech_2015_GSE"
 argument_display_title: "Interpreting the circulation of educational discourse across space: searching for new vocabularies"
 argument_kind: "journal-article"
-argument_related_count: 34
+argument_related_count: 37
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -37,10 +37,12 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Government to Governance Shift]]"
   - "[[Network Governance]]"
+  - "[[Educational Space]]"
   - "[[Posthumanism]]"
   - "[[Assemblage]]"
   - "[[Interactive Whiteboards]]"
   - "[[Effective Teaching]]"
+  - "[[Commodification]]"
 related_theories:
   - "[[Actor-Network Theory]]"
 related_methods:
@@ -60,13 +62,14 @@ related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
   - "[[Conectar Igualdad]]"
+  - "[[Zhongkao]]"
 related_arguments: []
 sources:
   - "[[sources/Beech_2015_GSE|Beech_2015_GSE]]"
 part_of: ''
 status: draft
 created: 2026-06-07
-updated: 2026-11-19
+updated: 2026-12-30
 year: 2015
 doi: ""
 citation_aliases:
@@ -154,7 +157,7 @@ citation_aliases:
 > 以 Khan Academy 等免费在线学习平台为例，它们从未出现在任何国家政策文本中，却深刻影响了全球数百万学生的学习方式和教师的教学实践。这些平台的影响力不通过国家政策部署，而是通过互联网、社交媒体、口碑传播等渠道扩散。如果只分析国家政策，就会完全忽视这种权力形式。
 
 > [!info] 扩展经验视野
-> 这些权力流通方式的变化要求新的概念和方法论工具。[[Fazal Rizvi]] & [[Bob Lingard]] (2010) 指出，一些较早的理论和方法论资源已不再足够，在一个日益网络化、由一系列跨国力量和联系塑造的世界中，需要新的工具和新的全球想象力。需要扩展经验视野，纳入参与教育空间的不同类型的行动者，如国际机构、大学、企业、咨询公司、发展机构、区域集团和非政府组织。这些行动者不容易被归入全球/地方二元对立，其话语权力也不总是通过国家政策来部署。有些直接影响国家政策，有些松散相关，有些绕过国家政策，甚至与之矛盾。
+> 这些权力流通方式的变化要求新的概念和方法论工具。[[Fazal Rizvi]] & [[Bob Lingard]] (2010) 指出，一些较早的理论和方法论资源已不再足够，在一个日益网络化、由一系列跨国力量和联系塑造的世界中，需要新的工具和新的全球想象力。需要扩展经验视野，纳入参与[[Educational Space|教育空间]]的不同类型的行动者，如国际机构、大学、企业、咨询公司、发展机构、区域集团和非政府组织。这些行动者不容易被归入全球/地方二元对立，其话语权力也不总是通过国家政策来部署。有些直接影响国家政策，有些松散相关，有些绕过国家政策，甚至与之矛盾。
 
 ---
 
@@ -206,7 +209,7 @@ citation_aliases:
 > 通过重建课堂作为网络化空间的组装，可以看到多层次行动者的互动。这些行动者包括学生、教师、学生的电脑、学校、教室、软件、电池、充电器、电源插座、替换电脑、连接、互联网、数字文件、数字视频、数字学习环境、学校服务器、接入点、内部网络、教师培训策略、英特尔、一家中国软件公司、其他软件公司、销售电脑的公司、阿根廷国家政府以及省级和市级政府。这个网络在定义阿根廷中学教与学的意义方面具有权力效果。这些权力效果既非纯粹的全球，也非纯粹的地方，也非简单的地方行动者对全球力量的再脉络化。
 
 > [!example] 权力绕过国家政策
-> 阿根廷《国家教育法》规定「国家不会签署将教育视为盈利服务或促进公共教育商品化的双边或多边自由贸易协议」（第 10 条，Argentina, 2006）。这是阿根廷官方教育部门抵制市场力量和营利性企业参与教育环境的众多迹象之一(Beech & Barrenechea, 2011)。
+> 阿根廷《国家教育法》规定「国家不会签署将教育视为盈利服务或促进公共教育[[Commodification|商品化]]的双边或多边自由贸易协议」（第 10 条，Argentina, 2006）。这是阿根廷官方教育部门抵制市场力量和营利性企业参与教育环境的众多迹象之一(Beech & Barrenechea, 2011)。
 >
 > 然而，如分析所示，生产 E-Learning Class 的中国软件公司、英特尔、微软（电脑预装了 Office 版本）以及其他私人企业正在通过 PCI 等项目在阿根廷课堂中部署其权力。这个小例子说明，教育中的权力并非总是和必然在国家政策中可见。重建课堂组装并通过关系性方法在分析中纳入非人类行动者，有助于使这些权力关系变得可见。
 
@@ -247,7 +250,7 @@ citation_aliases:
 >
 > **[[Actor-Network Theory\|ANT]] 的浅层使用**。对 ANT 的使用相当肤浅，仅作为[[Relational Space\|关系性空间]]概念如何克服传统框架局限的例证，并非将 ANT 作为理论方法论万能药推广。
 >
-> **非替代而是补充**。不建议丢弃转移、全球化或[[Policy Borrowing\|政策借用]]等概念，而是需要评估它们在多大程度上有助于揭示社会过程中的复杂性，以及在多大程度上被用作逃避复杂性的舒适方式。还有许多其他有趣的方法，如全球[[Ethnography\|民族志]](Burawoy et al., 2000)、政策景观概念(Carney, 2009)和[[Network Ethnography\|网络民族志]](Ball & Junemann, 2012)。这些方法的共同点是，教育的全球化可以通过准民族志方法来研究，其中网络化空间通过对特定事件的经验观察被重建和映射，同时在分析中考虑结构性历史问题。
+> **非替代而是补充**。不建议丢弃转移、全球化或[[Policy Borrowing\|政策借用]]等概念，而是需要评估它们在多大程度上有助于揭示社会过程中的复杂性，以及在多大程度上被用作逃避复杂性的舒适方式。还有许多其他有趣的方法，如全球[[Ethnography\|民族志]](Burawoy et al., 2000)、政策景观概念(Carney, 2009)和[[Network Ethnography\|网络民族志]](Ball & Junemann, 2012)。这些方法的共同点是，教育的全球化可以通过准民族志方法来研究，其中网络化空间通过对特定事件的经验观察被重建和映射，同时在分析[[Zhongkao|中考]]虑结构性历史问题。
 
 ---
 

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 46
+person_related_count: 47
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Learning Crisis]]"
   - "[[Politics of Knowledge]]"
   - "[[Paradigm]]"
+  - "[[Commodification]]"
   - "[[Crisis Epistemology]]"
   - "[[White Saviour Mentality]]"
   - "[[Aid Volatility in Education]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-12-16
+updated: 2026-12-30
 ---
 
 ---
@@ -85,7 +86,7 @@ updated: 2026-12-16
 > [!person-profile] 人物档案
 > - **身份位置** 拉脱维亚裔美国比较教育学者，亚利桑那州立大学（Arizona State University）玛丽·卢·富尔顿[[Normal School|师范学院]]教授兼[[Global Engagement|全球参与]]事务副院长，曾任[[Comparative and International Education Society|比较与国际教育学会]]（CIES）会长（2018–2019）及学术期刊《[[European Education|欧洲教育]]》（*European Education*）主编（2008–2014）。
 > - **核心角色** 当代比较教育与全球治理网络中去殖民反思、后人类生态转向与跨学科[[Epistemology|认识论]]重构的代表学者；推进了对后社会主义转型、西方线性进步时间观、人类例外论以及[[Learning Crisis|全球学习危机]]技术主义治理的解构。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 188, 192)]]
-> - **代表贡献** 发展去殖民地缘[[Politics of Knowledge|知识政治]]在教育领域的分析[[Paradigm|范式]]，将《欧洲教育》地理视野拓展至中东欧与欧亚大陆后社会主义国家；揭示拉脱维亚季节循环时间观并批判教育中的人类例外论与自然商品化（Silova, 2019, 2021）；解构国际组织塑造的[[Crisis Epistemology|危机认识论]]、[[White Saviour Mentality|白人救世主心态]]与[[Aid Volatility in Education|教育援助波动性]]对全球南方[[State Educational Sovereignty|国家教育主权]]的侵蚀。
+> - **代表贡献** 发展去殖民地缘[[Politics of Knowledge|知识政治]]在教育领域的分析[[Paradigm|范式]]，将《欧洲教育》地理视野拓展至中东欧与欧亚大陆后社会主义国家；揭示拉脱维亚季节循环时间观并批判教育中的人类例外论与自然[[Commodification|商品化]]（Silova, 2019, 2021）；解构国际组织塑造的[[Crisis Epistemology|危机认识论]]、[[White Saviour Mentality|白人救世主心态]]与[[Aid Volatility in Education|教育援助波动性]]对全球南方[[State Educational Sovereignty|国家教育主权]]的侵蚀。
 
 > [!citation-card] 比较教育学术定位
 > 对学习危机的持续援引契合了危机认识论。这一叙事策略将挑战建构为前所未有的紧急状态，进而要求采取即刻的、以方案为导向的应对举措。这种框架将国际组织定位为拥有应对教育系统性失败之专门知识与权威的行动者，却掩盖了构成教育差距底色的历史与结构性条件。[[Argument_Santos_Silova_2026_Discourse|(Santos & Silova, 2026, p. 673)]]
