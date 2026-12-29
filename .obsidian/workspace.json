@@ -89,7 +89,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -306,8 +306,9 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "2f05aa32ab2eb42b",
+  "active": "0769418579c254a2",
   "lastOpenFiles": [
+    "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch01.md",
     "output/Heinonen_2025_PerspectivaPress_英汉对照/01_FrontMatter_Introduction.md",
     "wiki/facts/us/2008 Financial Crisis.md",
     "wiki/concepts/educational-philosophy/Civic Virtue.md",
@@ -327,7 +328,6 @@
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-003/batch-result.schema.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-002/batch-result.schema.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-001/batch-result.schema.json",
-    "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch01.md",
     "wiki/concepts/educational-philosophy/Moral Reasoning.md",
     "wiki/concepts/educational-philosophy/Trolley Problem.md",
     "wiki/concepts/educational-philosophy/Moral Desert.md",
