@@ -9,7 +9,7 @@ aliases:
 summary: "密尔在《功利主义》中为回应边沁压平一切偏好的批评而提出的快乐质性分层概念，试图以两种体验都尝过者的偏好区分高尚官能与粗鄙享乐，但在面对现实偏好反例时暴露出对独立于欲望的人类尊严理想的依赖。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -19,12 +19,19 @@ tags:
   - theme/moral-reasoning
   - theory/utilitarianism
 related_concepts: []
-related_theories: []
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Stuart Mill]]"
+  - "[[Jeremy Bentham]]"
+  - "[[Socrates]]"
+  - "[[Michael Sandel]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -34,14 +41,14 @@ updated: 2026-12-29
 ---
 
 > [!def] Higher and Lower Pleasures
-> **高级快乐与低级快乐（Higher and Lower Pleasures）** 是[[John Stuart Mill|约翰·斯图亚特·密尔]]（John Stuart Mill）在《功利主义》（1861）中提出的快乐质性分层概念，用以修正[[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）只以强度与持续时间衡量快乐的纯数量标准。密尔主张某些快乐在质量上更可取、更有价值，并试图以“同时体验过两种快乐者的明确偏好”作为判别标准，在不脱离效用前提的情况下为高尚心智与人格尊严辩护。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 52–56)]]
+> **高级快乐与低级快乐（Higher and Lower Pleasures）** 是[[John Stuart Mill|约翰·斯图亚特·密尔]]（John Stuart Mill）在《[[Utilitarianism|功利主义]]》（1861）中提出的快乐质性分层概念，用以修正[[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）只以强度与持续时间衡量快乐的纯数量标准。密尔主张某些快乐在质量上更可取、更有价值，并试图以“同时体验过两种快乐者的明确偏好”作为判别标准，在不脱离效用前提的情况下为高尚心智与人格尊严辩护。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 52–56)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 在快乐的强度与时长之外引入质性高低维度，区分调动人类高级官能的愉悦与单纯感官或粗鄙享乐。
 > - **用途** 帮助功利主义回应“平等计数一切偏好会导致社会迎合残忍或低俗享乐”的批评，也为教育与文化政策讨论高雅教化与流行娱乐的价值排序提供参照。
 > - **边界** 当实际偏好与质量判断发生背离（如人们常选择轻松娱乐却承认经典艺术更高级）时，纯经验偏好检验失效，论证实质上已转向独立于欲望的人类尊严理想。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 54–56)]]
 
-> [!citation-card|notitle] 密尔论不满足的苏格拉底与满足的蠢人
+> [!citation-card|notitle] 密尔论不满足的[[Socrates|苏格拉底]]与满足的蠢人
 > 宁做不满足的人，不做满足的猪；宁做不满足的[[Socrates|苏格拉底]]，不做满足的蠢人。蠢人和猪若不服气，只因他们没见过另一番天地。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, p. 55)]]
 >
 > *It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied. And if the fool, or the pig, are of a different opinion, it is because they only know their own side of the question.*

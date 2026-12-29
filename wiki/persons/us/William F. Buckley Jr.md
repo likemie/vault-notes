@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 3
+person_related_count: 4
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -26,7 +26,8 @@ tags:
 related_concepts:
   - "[[Winner's Fallacy]]"
   - "[[Technological Republic]]"
-related_theories: []
+related_theories:
+  - "[[Libertarianism]]"
 related_methods: []
 related_instruments: []
 related_persons: []
@@ -36,7 +37,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-10-22
+updated: 2026-12-29
 ---
 
 ---
@@ -57,7 +58,7 @@ updated: 2026-10-22
 > - **1925** 出生于美国纽约市。
 > - **1950** 毕业于耶鲁大学，期间担任《耶鲁每日新闻》主席。
 > - **1951** 出版成名作《上帝与耶鲁人》（*God and Man at Yale*），严厉批评母校在世俗主义与相对主义侵蚀下背离传统立校精神。
-> - **1955** 创办政论刊物《国家评论》（*National Review*），整合自由至上主义、传统主义与反极权主义思潮，成为美国主流保守派的大脑。
+> - **1955** 创办政论刊物《国家评论》（*National Review*），整合[[Libertarianism|自由至上主义]]、传统主义与反极权主义思潮，成为美国主流保守派的大脑。
 > - **1961** 在《时尚先生》（*Esquire*）访谈中发表关于“电话簿 vs 哈佛教师”的著名讽刺论断，主张平民常识远胜于自负的学术精英。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|(Karp & Zamiska, 2025, p. 34, 229)]]
 > - **1966–1999** 主持公共论辩节目《火线》（*Firing Line*），长达33年，成为美国公共生活对话的常青树。
 > - **2008** 逝世于美国康涅狄格州斯坦福。

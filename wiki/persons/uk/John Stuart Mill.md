@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 0
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -23,13 +23,20 @@ tags:
   - theme/justice
   - theme/political-philosophy
   - theory/utilitarianism
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Harm Principle]]"
+  - "[[Higher and Lower Pleasures]]"
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Jeremy Bentham]]"
+  - "[[Socrates]]"
+  - "[[Michael Sandel]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -41,7 +48,7 @@ updated: 2026-12-29
 > [!person-profile] 人物档案
 > - **身份位置** 英国道德与政治哲学家（1806–1873），[[Jeremy Bentham|杰里米·边沁]]之后最具代表性的[[Utilitarianism|功利主义]]修订者与英语世界个人自由的经典辩护者。
 > - **核心角色** 承接父辈与边沁的功利主义传统，直面“忽视个体权利”与“压平价值高低”两大批评，力图将功利主义重塑为更人道、较少机械算计的伦理学说。
-> - **代表贡献** 提出[[Harm Principle|伤害原则]]、以长远效用和个性发展捍卫个人自由，并在[[Utilitarianism|功利主义]]内部引入高级快乐与低级快乐的质性区分。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–56)]]
+> - **代表贡献** 提出[[Harm Principle|伤害原则]]、以长远效用和个性发展捍卫个人自由，并在[[Utilitarianism|功利主义]]内部引入[[Higher and Lower Pleasures|高级快乐与低级快乐]]的质性区分。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–56)]]
 
 ---
 

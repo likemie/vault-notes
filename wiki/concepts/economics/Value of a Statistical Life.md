@@ -8,7 +8,7 @@ aliases:
 summary: "在公共政策与安全规制的成本效益分析中，将降低死亡风险或挽救一条统计意义上的生命折算为货币金额的估值概念，广泛用于交通、环保与健康政策权衡，但在年龄折价与道德通约性上长期引发激烈伦理争议。"
 type: concept
 domain: "economics"
-related_count: 0
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,13 +17,22 @@ tags:
   - theme/public-policy
   - theme/quantification
   - theory/utilitarianism
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[Commensuration]]"
+  - "[[Variable]]"
+related_theories:
+  - "[[Utilitarianism]]"
+related_methods:
+  - "[[Cost-Benefit Analysis]]"
+  - "[[Effect Size]]"
+  - "[[Natural Experiment]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Michael Sandel]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -49,7 +58,7 @@ updated: 2026-12-29
 
 ---
 
-> [!concept-proposition] 命题一｜公开测算统计生命价值有助于理性权衡安全与便利，却面临价值不可通约的根本道德质疑
+> [!concept-proposition] 命题一｜公开测算统计生命价值有助于理性权衡安全与便利，却面临价值不可[[Commensuration|通约]]的根本道德质疑
 > **公开权衡与生命尊严的规范冲突** 围绕社会既已在日常选择中隐性权衡安全与便利，是否就应当公开为人类生命明码标价，经济学辩护者与伦理批评者展开了直接交锋。
 
 > [!claim] Ashenfelter, O. & Greenstone, M.
@@ -72,14 +81,14 @@ updated: 2026-12-29
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Sandel_2009_AllenLane_Ch02\|Sandel (2009, p. 44)]]（引 NHTSA 与福特案） | 1970 年代初美国国家公路交通安全管理局（National Highway Traffic Safety Administration, NHTSA）及福特平托安全评估 | 政府成本核算与企业成本效益分析 | 单条交通事故生命估值、烧伤估值与改造总成本比较 | 每条人命 20 万美元、每例烧伤 6.7 万美元；估算 180 死与 180 伤总收益 4,950 万美元，低于 1,250 万辆车每辆 11 美元改造总成本 1.375 亿美元 | — | 仅计生产力损失、医疗丧葬费与痛苦，未计未来幸福损失；引发陪审团裁决 250 万美元补偿性赔偿与 1.25 亿美元惩罚性赔偿（后减至 350 万美元） |
 > | [[Argument_Sandel_2009_AllenLane_Ch02\|Sandel (2009, pp. 44–46)]]（引 EPA 标准） | 2003 年美国环境保护署（Environmental Protection Agency, EPA）新空气污染标准评估及美国联邦规制常规标准 | 政府规制成本效益分析 | 按年龄分层的统计生命估值与联邦常规生命估值 | 一般人生命估值 370 万美元，70 岁以上老人估值 230 万美元；美国政府环保与健康安全规制常规估值约 600 万美元 | — | 年龄折价因遭抗议老年人折扣而被 EPA 撤回 |
-> | [[Argument_Sandel_2009_AllenLane_Ch02\|Sandel (2009, pp. 45–46)]]（引 Ashenfelter & Greenstone, 2004） | 美国 1980 年代国会放开 55 英里全国限速后各州提速至 65 英里的通勤与交通死亡数据 | 准自然实验计量经济学估算 | 隐性统计生命价值（以平均时薪 20 美元折算通勤省时收益除以新增死亡人数） | 隐性生命定价为 154 万美元/人（全美汽车通行每年造成逾 4 万人死亡） | — | 反映放宽限速行为隐含的经济权衡比例，远低于联邦规制常规 600 万美元标准 |
+> | [[Argument_Sandel_2009_AllenLane_Ch02\|Sandel (2009, pp. 45–46)]]（引 Ashenfelter & Greenstone, 2004） | 美国 1980 年代国会放开 55 英里全国限速后各州提速至 65 英里的通勤与交通死亡数据 | [[Natural Experiment\|准自然实验]]计量经济学估算 | 隐性统计生命价值（以平均时薪 20 美元折算通勤省时收益除以新增死亡人数） | 隐性生命定价为 154 万美元/人（全美汽车通行每年造成逾 4 万人死亡） | — | 反映放宽限速行为隐含的经济权衡比例，远低于联邦规制常规 600 万美元标准 |
 
 ---
 

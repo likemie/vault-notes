@@ -11,7 +11,7 @@ subtype: organization
 region: "new-zealand"
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 24
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Policy Network]]"
 related_theories:
+  - "[[Libertarianism]]"
   - "[[Human Capital Theory]]"
 related_methods: []
 related_instruments: []
@@ -57,13 +58,13 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
 status: active
 created: '2026-10-16'
-updated: 2026-12-07
+updated: 2026-12-29
 ---
 
 ---
 
 > [!claim] 核心定位
-> 新西兰倡议（The New Zealand Initiative, NZI）是新西兰首屈一指的亲市场（Pro-market）与自由意志主义公共政策智库，由大型私营企业财团出资设立，致力于通过政策研究、媒体公关与跨界精英网络，推动[[Neoliberalism|新自由主义]]经济改革、去规制化与公立[[Educational Privatisation|教育私有化]]进程。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 52–53, 70–71)]]
+> 新西兰倡议（The New Zealand Initiative, NZI）是新西兰首屈一指的亲市场（Pro-market）与[[Libertarianism|自由意志主义]]公共政策智库，由大型私营企业财团出资设立，致力于通过政策研究、媒体公关与跨界精英网络，推动[[Neoliberalism|新自由主义]]经济改革、去规制化与公立[[Educational Privatisation|教育私有化]]进程。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 52–53, 70–71)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2012 年成立。由 1980 年代力推“罗杰经济学”的新西兰[[Business Roundtable|商业圆桌会]]议（NZBR）与新西兰研究所合并重组，对标[[Centre for Independent Studies|澳大利亚独立研究中心]]（CIS）进行现代化品牌包装。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 52)]]
@@ -74,7 +75,7 @@ updated: 2026-12-07
 ---
 
 > [!org-evolution] 组织发展历程
-> - **1986–2011 年** **前身机构深耕与[[New Public Management|新公共管理]]奠基**
+> - **1986–2011 年** **前身机构深耕与[[New Public Management|新公共管理]]确立**
 >
 >   新西兰[[Business Roundtable|商业圆桌会]]议（NZBR）深度参与 1980 年代末新自由主义国家转型，主导了 1989 年“明日之校”改革的制度设计，倡导彻底打破教育部行政垄断与推行校董会自治。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 52)]]
 >

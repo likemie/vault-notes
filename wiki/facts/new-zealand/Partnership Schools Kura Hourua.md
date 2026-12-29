@@ -12,7 +12,7 @@ subtype: policy
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "policy"
-fact_related_count: 20
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -33,13 +33,15 @@ related_concepts:
   - "[[Educational Management Organisation]]"
   - "[[Mentorship]]"
   - "[[Neoliberalism]]"
+  - "[[Achievement Gap]]"
   - "[[Deprofessionalisation]]"
   - "[[Quasi-market]]"
   - "[[Policy Entrepreneur]]"
   - "[[Exogenous Privatisation]]"
   - "[[Public-Private Partnership]]"
   - "[[Network Governance]]"
-related_theories: []
+related_theories:
+  - "[[Libertarianism]]"
 related_methods:
   - "[[Network Analysis]]"
 related_instruments: []
@@ -47,14 +49,16 @@ related_persons:
   - "[[John O'Neill]]"
 related_facts:
   - "[[The New Zealand Curriculum]]"
+  - "[[Private Schools Conditional Integration Act 1975]]"
   - "[[The Education Trust]]"
   - "[[Teach First New Zealand]]"
 related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
+  - "[[Argument_Thrupp_2020_JEAH]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-17
+updated: 2026-12-29
 ---
 
 ---
@@ -63,7 +67,7 @@ updated: 2026-12-17
 > 伙伴学校（Partnership Schools Kura Hourua, PSKH）是新西兰于 2011 年至 2018 年间推行的本地化[[Charter Schools|特许学校]]（Charter Schools）制度，属于由营利性商业公司或非营利慈善信托根据教育部长批准的商业合同独立运营、由国家财政全额按人头资助但享有去规制豁免特权的公费私营办学机制。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 11, 20)]]
 
 > [!policy-context] 制度背景
-> - **政治契机与交换筹码** 2011 年 12 月新西兰大选后，执政的国家党（National Party）因未取得国会绝对多数，被迫与持自由意志主义立场的行动党（ACT Party）签署《信任与供给协议》（Confidence and Supply Agreement）。行动党将引入英美模式特许学校作为联合执政不可退让的政治交换条件，瞬间撬开了国家[[Policy Window|政策之窗]]。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 11, 20)]]
+> - **政治契机与交换筹码** 2011 年 12 月新西兰大选后，执政的国家党（National Party）因未取得国会绝对多数，被迫与持[[Libertarianism|自由意志主义]]立场的行动党（ACT Party）签署《信任与供给协议》（Confidence and Supply Agreement）。行动党将引入英美模式特许学校作为联合执政不可退让的政治交换条件，瞬间撬开了国家[[Policy Window|政策之窗]]。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 11, 20)]]
 > - **法定授权基石** 国会通过《2013 年教育修正法案》（Education Amendment Act 2013），正式在现行法律框架内设立 PSKH 类别，赋予教育部长直接批准由外部多元赞助者（Sponsors）以商业合同形式运营多所公立资助学校的自由裁量权。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 20)]]
 > - **制度宗旨与目标群体** 官方[[Discourse|话语]]宣称专为改善“公立教育系统未能妥善服务”（Priority Learners）的学生群体而设计，重点面向原住民毛利（Māori）、太平洋岛民（Pasifika）、低[[Socioeconomic Status|社会经济地位]]家庭以及有特殊学习需求的青少年。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 29)]]
 
@@ -123,7 +127,7 @@ updated: 2026-12-17
 > > - **E Tipu E Rea 黑箱专款争议** 2016 年政府未经公开招标程序，直接将 50 万美元专属扶持资金独家授予新注册的慈善机构 E Tipu E Rea，实质体现了官僚精英、保守派政客与游说集团之间极其紧密的私有化政策同盟。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 12)]]
 >
 > > [!axis] 族群劣势修辞与新自由主义去规制化合谋
-> > 政策倡导者巧妙利用毛利与太平洋岛民学生长期存在的学业差距作为修辞武器，建构公立教育“系统性溃败”的危机叙事。
+> > 政策倡导者巧妙利用毛利与太平洋岛民学生长期存在的[[Achievement Gap|学业差距]]作为修辞武器，建构公立教育“系统性溃败”的危机叙事。
 > >
 > > - **[[Discourse|话语]]工具化解构** 批判社会学家揭示，右翼政客与商业智库表面上以“赋予弱势原住民自主选择权”为道德包装，实质上是借用族群平权话语打破新西兰教师工会（NZEI 与 PPTA）的集体谈判壁垒，推行彻底的劳动雇佣灵活性与[[Deprofessionalisation|去专业化]]，为跨国[[Educational Management Organisation|教育管理组织]]（EMO）与私立资本开辟不受监管的[[Quasi-market|教育准市场]]。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 29–30)]]
 

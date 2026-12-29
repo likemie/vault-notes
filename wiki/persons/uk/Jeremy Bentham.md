@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 10
+person_related_count: 11
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Moral Reasoning]]"
   - "[[Paradigm]]"
   - "[[Harm Principle]]"
+  - "[[Higher and Lower Pleasures]]"
   - "[[Commensuration]]"
 related_theories:
   - "[[Utilitarianism]]"
@@ -96,7 +97,7 @@ updated: 2026-12-29
 ---
 
 > [!person-network] 关系网络
-> - **学生／继承者** [[John Stuart Mill|约翰·斯图亚特·密尔]] — 边沁弟子詹姆斯·密尔之子，试图通过引入[[Harm Principle|伤害原则]]与高级快乐区分来挽救边沁的功利主义。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–56)]]
+> - **学生／继承者** [[John Stuart Mill|约翰·斯图亚特·密尔]] — 边沁弟子詹姆斯·密尔之子，试图通过引入[[Harm Principle|伤害原则]]与[[Higher and Lower Pleasures|高级快乐]]区分来挽救边沁的功利主义。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–56)]]
 > - **批评者／论敌** [[Michael Sandel|迈克尔·桑德尔]] — 肯定边沁在两位功利主义大师中逻辑更一贯，但批评其学说忽视个体基本权利，且无法用单一价值尺度无损涵盖全部道德善。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 37–48, 56)]]
 
 ---

@@ -10,7 +10,7 @@ summary: "一种将公共政策、工程项目与投资方案的全部收益与�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 10
+method_related_count: 18
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -26,18 +26,26 @@ tags:
   - new-public-management
 related_concepts:
   - "[[New Public Management]]"
-  - "[[Counterfactual]]"
-  - "[[Paradigm]]"
+  - "[[Unit of Analysis]]"
+  - "[[Value of a Statistical Life]]"
   - "[[Grand Challenges]]"
   - "[[Alienation]]"
   - "[[Disruptive Innovation]]"
   - "[[Market Failure]]"
   - "[[Lead-and-Learn Paradigm]]"
-related_theories: []
-related_persons: []
+  - "[[Counterfactual]]"
+  - "[[Paradigm]]"
+  - "[[Mission-Oriented Innovation Policy]]"
+  - "[[Commensuration]]"
+related_theories:
+  - "[[Utilitarianism]]"
+related_persons:
+  - "[[Jeremy Bentham]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Kattel_Mazzucato_2018_ICC]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 related_methods:
   - "[[Analytic Framework]]"
 confidence: high
@@ -54,8 +62,8 @@ updated: 2026-12-29
 > [!method-scope] 方法范围
 > - **研究对象** 公共政策、基础设施工程、环境与安全规制标准、企业产品安全改造以及公共财政投资项目。
 > - **问题类型** 事前可行性评估、事后经济效率评价与备选方案的净货币效益排序。
-> - **分析单位** 单项政策干预、工程项目、规制标准或特定生命周期内的财政预算单元。
-> - **输出形式** 货币化净现值（NPV）、收益成本比（BCR）、统计生命价值估值及敏感性分析区间。
+> - **[[Unit of Analysis|分析单位]]** 单项政策干预、工程项目、规制标准或特定生命周期内的财政预算单元。
+> - **输出形式** 货币化净现值（NPV）、收益成本比（BCR）、[[Value of a Statistical Life|统计生命价值]]估值及敏感性分析区间。
 
 > [!citation-card] 成本收益分析在应对[[Grand Challenges|重大挑战]]中的青蛙视角[[Alienation|异化]]
 > 传统新公共管理改革强行将所有公共决策塞入狭隘的成本收益[[Analytic Framework|分析框架]]，形成了只盯住微观可见指标的青蛙视角（Frog View）。面对[[Disruptive Innovation|颠覆性创新]]与 21 世纪重大社会挑战，CBA 假设事前的成本与产出能够被精确量化预测，这在本质上抹杀了前沿探索的根本不确定性，导致公共机构不敢承担高风险探索，系统性扼杀具有巨大长期社会外溢的突破性使命。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 797–798)]]
@@ -99,7 +107,7 @@ updated: 2026-12-29
 > [!method-fit] 适用判断
 > - **适合使用** 边界清晰、概率分布相对可测、收益与成本均具备可靠市场价格或可比货币口径的微观工程项目与财政预算比较。
 > - **谨慎使用** 涉及长期生态红线、人类生命安全定价或跨部门技术外溢的公共政策，须辅以多准则评估与伦理审议。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–46)]]
-> - **不适合使用** 面临根本不确定性的前沿使命导向创新政策，以及道德善与人格尊严无法无损折算为货币的规范抉择。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 797–798)]]; [[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–48)]]
+> - **不适合使用** 面临根本不确定性的前沿[[Mission-Oriented Innovation Policy|使命导向创新政策]]，以及道德善与人格尊严无法无损折算为货币的规范抉择。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 797–798)]]; [[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–48)]]
 
 ---
 
@@ -108,7 +116,7 @@ updated: 2026-12-29
 > - **单一货币尺度的换算失真** 作为[[Utilitarianism|功利主义]]在政府与企业决策中的典型工具，CBA 将生命、健康与尊严等异质道德善压平至同一货币尺度，常在换算中遗漏关键道德考量并引发强烈反感。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–46)]]
 > - **狭隘财政核算的伦理盲区** 菲利普·莫里斯（Philip Morris）委托评估吸烟对捷克国家预算的影响，得出烟民早逝可为国库节省养老金与老年医疗支出、每年净赚 1.47 亿美元的结论，因无视生命损失与家庭痛苦而引发公关危机并迫使企业公开道歉。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 42–43)]]
 > - **为人类生命标价的道德争议** 福特公司在 1970 年代平托油箱易爆案中援引美国国家公路交通安全管理局（National Highway Traffic Safety Administration, NHTSA）每条人命 20 万美元的估算，判定每辆车花 11 美元加装安全装置不划算，遭陪审团裁决巨额惩罚性赔偿；2003 年美国环境保护署（Environmental Protection Agency, EPA）在空气污染标准评估中将 70 岁以上老人生命估值从 370 万美元降至 230 万美元，因遭抗议老年人折扣而撤回报告。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 43–45)]]
-> - **隐性权衡辩护与价值不可通约** 支持者援引美国限速调整的计量研究（Ashenfelter & Greenstone, 2004：限速由每小时 55 英里提至 65 英里，按时薪折算省时收益相当于隐性为每条人命定价 154 万美元），主张既然社会用安全换便利不可避免，公开货币化权衡更为理性；批评者则认为人们对生命标价的抗拒恰恰反映了多种道德价值难以在单一量表上[[Commensuration|通约]]。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 45–46)]]
+> - **隐性权衡辩护与价值不可[[Commensuration|通约]]** 支持者援引美国限速调整的计量研究（Ashenfelter & Greenstone, 2004：限速由每小时 55 英里提至 65 英里，按时薪折算省时收益相当于隐性为每条人命定价 154 万美元），主张既然社会用安全换便利不可避免，公开货币化权衡更为理性；批评者则认为人们对生命标价的抗拒恰恰反映了多种道德价值难以在单一量表上[[Commensuration|通约]]。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 45–46)]]
 
 ---
 

@@ -11,7 +11,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 0
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -20,13 +20,19 @@ tags:
   - theme/justice
   - theme/public-policy
   - theory/utilitarianism
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[Value of a Statistical Life]]"
+  - "[[Commensuration]]"
+related_theories:
+  - "[[Utilitarianism]]"
+related_methods:
+  - "[[Cost-Benefit Analysis]]"
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -36,7 +42,7 @@ updated: 2026-12-29
 ---
 
 > [!claim] 核心定性
-> 福特平托油箱爆炸案（*Grimshaw v. Ford Motor Co.*，1981）是美国商业伦理与公共政策史上的标志性产品责任案；福特汽车公司通过[[Cost-Benefit Analysis|成本效益分析]]给人类生命明码标价并据此放弃廉价安全改造的做法激起陪审团震怒，成为检验功利主义单一货币尺度道德限度的经典案例。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 43–44, 274)]]
+> 福特平托油箱爆炸案（*Grimshaw v. Ford Motor Co.*，1981）是美国商业伦理与公共政策史上的标志性产品责任案；福特汽车公司通过[[Cost-Benefit Analysis|成本效益分析]]给人类生命明码标价并据此放弃廉价安全改造的做法激起陪审团震怒，成为检验[[Utilitarianism|功利主义]]单一货币尺度道德限度的经典案例。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 43–44, 274)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 1970 年代发生于美国，1981 年由加利福尼亚州上诉法院作出判例裁决（174 Cal. Reporter 348）。

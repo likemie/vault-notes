@@ -6,7 +6,7 @@ aliases:
 summary: "自由至上主义主张的唯一正当国家形态，公权力严格限于执行契约、保护私有财产免遭暴力盗窃欺诈与维持和平，排斥家长主义立法、道德立法和收入再分配。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,13 +15,20 @@ tags:
   - theme/political-philosophy
   - theme/liberty
   - theory/libertarianism
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Self-Ownership]]"
+  - "[[Harm Principle]]"
+related_theories:
+  - "[[Libertarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Robert Nozick]]"
+  - "[[Milton Friedman]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -55,7 +62,7 @@ updated: 2026-12-29
 > [!concept-proposition] 命题一｜任何超越契约执行与产权保护的政府规制都会构成对个人自由的不正当强制
 > **公权力边界收缩** 自由至上主义思想家依据最小国家原则，将当代社会广泛接受的社保、劳工保护与职业准入制度一并归入侵犯自愿契约自由的越权行为。
 
-> [!claim] Friedman, M.
+> [!claim] [[Milton Friedman|Friedman, M.]]
 > **福利与市场规制皆属越权** 强制养老金剥夺个人选择当下消费的自由，最低工资法与反就业歧视法干涉雇主与雇员订立自愿契约的自由，理发师与医生的职业许可制度阻碍消费者自主权衡价格与风险，这些职能应退出国家范围并交由市场评级替代。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 61–62)]]
 
 > [!claim] Nozick, R.

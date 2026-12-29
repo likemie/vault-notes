@@ -11,7 +11,7 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 0
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -20,13 +20,18 @@ tags:
   - theme/justice
   - theme/moral-reasoning
   - theory/utilitarianism
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Moral Reasoning]]"
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Jeremy Bentham]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -55,7 +60,7 @@ updated: 2026-12-29
 ---
 
 > [!finding-cards] 关键历史与哲学影响
-> - **确立后果主义与权利论的经典对照** 辩方以杀一救三、帕克垂危且无妻儿抚养负担提出最强功利主义辩护，却直接激发出后果核算与尊重无辜生命尊严的根本对立。
+> - **确立后果主义与权利论的经典对照** 辩方以杀一救三、帕克垂危且无妻儿抚养负担提出最强[[Utilitarianism|功利主义]]辩护，却直接激发出后果核算与尊重无辜生命尊严的根本对立。
 > - **揭示功利主义内部反驳的局限** 仅以削弱禁止谋杀规范、助长私刑或船长更难招募见习水手等间接社会代价来反对杀害帕克，难以回应人们对趁人之危剥夺无助少年生命的深层道德义愤。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 32–33)]]
 
 ---

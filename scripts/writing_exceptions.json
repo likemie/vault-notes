@@ -65,6 +65,29 @@
     "34343c48f980f353",
     "ad44823c6eb1bb1c"
   ],
+  "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31.md": [
+    "e19b51abadbcc77c",
+    "9f2588e9d8f1f614",
+    "5189df7288bb191f"
+  ],
+  "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Cowen(Ed.)_2009_Springer.md": [
+    "50e668aeb47cc926",
+    "62da4868dd5b8d85",
+    "944de8f7ce68e72e",
+    "a16e6c602a396920",
+    "1a8f3d5aef3762ba",
+    "220a1838ca8b9a89",
+    "338750ba5b880144"
+  ],
+  "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Cowen_2009_HistoryCreation.md": [
+    "9ba291c9882016c8",
+    "253198ab4e1ec1b1",
+    "92c7483fa17bbf46",
+    "5a9d07ba6d665a9c",
+    "540de50034387028",
+    "b1efac89cf152980",
+    "253ec2f06b28ada5"
+  ],
   "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_ForgottenThemes.md": [
     "7aefc325d0b4ab35"
   ],
@@ -122,6 +145,18 @@
     "5dda7cd11aec8919",
     "4266fded57ff8cb1"
   ],
+  "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch17.md": [
+    "320b073696920155",
+    "4356fb8be07a6e3c",
+    "6d48a15ade81947a",
+    "51db34f1c250e549",
+    "12c27c455dd719b1",
+    "7fc06c4d7107b891",
+    "5021bf6a68e10c28",
+    "c2e8d1b841db507c",
+    "b5556c4afb35f783",
+    "5f5cac009c7531ee"
+  ],
   "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch18.md": [
     "84ee12ac58550e92"
   ],
@@ -133,6 +168,16 @@
     "8ca0586e9b29b0c0",
     "011bf5e22d8c7147",
     "f6271657e349725d"
+  ],
+  "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Thompson_2022_Promising_Student.md": [
+    "5c2ab1cb6e881e53",
+    "4960ab36d77c6c28",
+    "05de892c209413ce",
+    "f1c64d76a2b5d5fc",
+    "a0e9fc203cfad51c",
+    "f4d25ffa8ffdd7f6",
+    "31a568b799a403ae",
+    "30681af13e921ced"
   ],
   "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Zelinka_2022_SCD_subjectivity.md": [
     "ffefbec47348962f"
@@ -194,10 +239,24 @@
   "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2009_CE.md": [
     "7c6fb996ce4caaff"
   ],
+  "wiki/arguments/journal-articles/Comparative Education/Argument_Vickers_2024_CE.md": [
+    "e35e134ad2f904b3",
+    "4d36d309be470b3a",
+    "f96e50c6eb3c6ac8",
+    "b0cf599051b90a51",
+    "ed1293107389ada1",
+    "09745e5b5a1ccb54",
+    "0c7881ed5b923221",
+    "7bf6d98bb0e98b71",
+    "7cdca1415ec61578"
+  ],
   "wiki/arguments/journal-articles/Contemporary Educational Psychology/Argument_Trautwein_2007_CEP.md": [
     "f84a4642b11ea558",
     "22578091e296b90b",
     "a07961e1c695ada4"
+  ],
+  "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md": [
+    "fd06e408de0edc01"
   ],
   "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md": [
     "4407e81601343469",
@@ -412,9 +471,44 @@
   "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md": [
     "76745f772cbd0d39"
   ],
+  "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md": [
+    "d1e5c23cf4f92332"
+  ],
+  "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md": [
+    "dc2379f9697aca26",
+    "d278e621c0ed420f",
+    "605c1749a004e9b5",
+    "08bc9db89d0641fe",
+    "af2f97cd3d202d1e",
+    "8fd4bb6bd88ea63e",
+    "41d19858ceb33507",
+    "8d8dcb0756f7240e",
+    "bc11381d36b44e67",
+    "7fe33eab483f45eb",
+    "969fa3997d45bf89",
+    "4ab6265a5c65677a",
+    "c979474d880cd2e4",
+    "b56ee9c89b720ced",
+    "1965dd60124d6da4",
+    "95012fd27865d3f1",
+    "5229e101aaf09b38",
+    "9039c0d4200e6cb7",
+    "f0045dc4ae91f8ac",
+    "de668aee053fa033",
+    "9e298175ee0955e9",
+    "529eb9b55778951e",
+    "0609178f9ad21830",
+    "8f5880e3332698be",
+    "5d056e7cfc4a10e9",
+    "53d6fa4a8a88cdfb",
+    "33da50698b5c980e"
+  ],
   "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Liu_Qiu_2026_JECNUES.md": [
     "0db9e1aabb9ea862",
     "86da4ac07e76a74c"
+  ],
+  "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Kuortti_2025_JEdPolicy.md": [
+    "9cf0c80d7203805d"
   ],
   "wiki/arguments/journal-articles/Journal of Educational Science of Hunan Normal University/Argument_Wen_2025_JESHNU.md": [
     "807239a6a98671af",
@@ -645,6 +739,11 @@
   "wiki/concepts/comparative-education/English as a Medium of Instruction.md": [
     "7494ac33e3098590"
   ],
+  "wiki/concepts/comparative-education/Global Eye and Tutorable Body.md": [
+    "9feb9f2999424168",
+    "fcb5f1cfd7dd181a",
+    "08a8346d0d35caa8"
+  ],
   "wiki/concepts/comparative-education/Policy Borrowing.md": [
     "c19ba263800351e4",
     "0a12d0066297cca6",
@@ -725,6 +824,12 @@
   "wiki/concepts/educational-philosophy/Philosophy of Tragedy.md": [
     "7c6ee1ea1695d371"
   ],
+  "wiki/concepts/educational-philosophy/Postpositivism.md": [
+    "2d52b934a3619fe2"
+  ],
+  "wiki/concepts/educational-philosophy/Regimes of Truth.md": [
+    "46887b6af2743df4"
+  ],
   "wiki/concepts/educational-philosophy/Regression of Listening.md": [
     "23bd4d69e3496d44"
   ],
@@ -753,6 +858,16 @@
   "wiki/concepts/educational-policy-reform/Evaluation Research.md": [
     "53347fd7c705d087",
     "5ba95f7b53e13060"
+  ],
+  "wiki/concepts/educational-policy-reform/Meso-Scale Regional Governance.md": [
+    "07ef23d8dfe728cd",
+    "d9d2f9cee65041df",
+    "289d09dbcd073241",
+    "89de957adcf7a0ad",
+    "b7cde1ef71f93790",
+    "6623d698698ea8e6",
+    "ff950c2388a29c93",
+    "67b96f12b6302684"
   ],
   "wiki/concepts/educational-policy-reform/Performativity of Measurement.md": [
     "db1618291f601463",
@@ -830,6 +945,9 @@
     "b33352edb12bee20",
     "7031e0c5e668c7a2"
   ],
+  "wiki/concepts/higher-education/Resident-in-Enterprise Training.md": [
+    "06c4c569fc4d40e0"
+  ],
   "wiki/concepts/instruction-pedagogy/Authentic Science Practices.md": [
     "d963d6330999fc79"
   ],
@@ -897,8 +1015,42 @@
     "dba1eb37b0d89b6d",
     "bd9e9d5cb017e14a"
   ],
+  "wiki/concepts/science-policy/Institutional Coupling.md": [
+    "633d65dd5482a775",
+    "211ade3e2358b38a",
+    "3ea0251b877187c5",
+    "7e60ff095f695fee",
+    "7a7533a855413162",
+    "0822ab301b3209b5",
+    "f8ea91b864443b27",
+    "20f79b4826c45f4d",
+    "0c50d065848713a5",
+    "6c6b2d75239b031e",
+    "53d0985f2c6e4061",
+    "4931bd4329a7417e",
+    "ca868d3cc0896acc",
+    "bea58a9a2041a04d",
+    "6ee92d35d594f46e",
+    "12b64fbcab25f95e",
+    "1f1049ce10bfa950",
+    "420591c94f5169e8",
+    "a6f5e0d3a23e8600",
+    "91f911770918ae84",
+    "048214179cec73b6",
+    "39ea651c9bf524de"
+  ],
   "wiki/concepts/science-policy/Open Science.md": [
     "4a69490de25d0545"
+  ],
+  "wiki/concepts/sociology-of-education/Problematisation.md": [
+    "adb63a3ac7c4447c"
+  ],
+  "wiki/concepts/university-industry-collaboration/Chain-linked Model.md": [
+    "2b6d691ce8172727",
+    "998d96cba8605622",
+    "67ad9661f36b3985",
+    "df5c973ac6dbdb61",
+    "22bd0fcf1c9f5780"
   ],
   "wiki/concepts/university-industry-collaboration/Foreground IP.md": [
     "87de07696e1705a4"
@@ -909,6 +1061,10 @@
     "5912d8db7e78d50f",
     "61dc00ff7af1acd9",
     "1fa38af45d6257b7"
+  ],
+  "wiki/concepts/university-industry-collaboration/Linear Model of Innovation.md": [
+    "0cfcc55b5ffed34e",
+    "3eeae326670689fb"
   ],
   "wiki/concepts/university-industry-collaboration/University-Industry Collaboration.md": [
     "2a48fccc13f72b02",
@@ -946,6 +1102,9 @@
   ],
   "wiki/facts/new-zealand/NZ Curriculum Refresh 2021-2026.md": [
     "82ab96855910dd22"
+  ],
+  "wiki/facts/new-zealand/New Zealand Initiative.md": [
+    "22b93126546176cf"
   ],
   "wiki/facts/new-zealand/Te Tiriti o Waitangi.md": [
     "9dcbbae3f1a54cce",
@@ -989,6 +1148,10 @@
   ],
   "wiki/methods/qualitative/Comparative Meta-synthesis.md": [
     "4205333e4d77cfcc"
+  ],
+  "wiki/methods/qualitative/Critical Ethnography.md": [
+    "36436b1d374164ae",
+    "2f0f0b388d09b15e"
   ],
   "wiki/methods/qualitative/Translation Device.md": [
     "648bb36139041cae"
@@ -1131,6 +1294,12 @@
   "wiki/persons/denmark/Lars Qvortrup.md": [
     "72abb27fd58ccfdc"
   ],
+  "wiki/persons/france/Auguste Comte.md": [
+    "73028ce9b18ab995",
+    "30282f18d8a0d5a1",
+    "0e6306cd67e5dabf",
+    "4519781975ee0fbd"
+  ],
   "wiki/persons/france/Bruno Latour.md": [],
   "wiki/persons/france/Dominique Foray.md": [
     "d02a3457baa465db",
@@ -1183,6 +1352,18 @@
   "wiki/persons/germany/Wilhelm Dilthey.md": [
     "533f0781888cfe67"
   ],
+  "wiki/persons/germany/Wolfgang Streeck.md": [
+    "b01a18e047d14af0",
+    "c37e0c2d2189398c",
+    "4074c0eeae8913c2",
+    "97305212303e1f56",
+    "5ef8361fe99c005a",
+    "f055e96665cde109",
+    "401024566d1b688c",
+    "af0c5bc6eeebddeb",
+    "d425482cb6594b94",
+    "ab16a142ed693eea"
+  ],
   "wiki/persons/greece/Socrates.md": [
     "5dd5397d5ca8ce1c",
     "3a13f5500e2c29cb",
@@ -1226,6 +1407,10 @@
     "b3241f903b557c81",
     "fd3a3dba672c078d"
   ],
+  "wiki/persons/uk/David Held.md": [
+    "ba11a2de814cc62e",
+    "cb1332a5291d7115"
+  ],
   "wiki/persons/uk/Diane Reay.md": [
     "fc56751c0a4dd2e0"
   ],
@@ -1235,11 +1420,19 @@
   "wiki/persons/uk/Michael Gove.md": [
     "989fa3f0b9131d6e"
   ],
+  "wiki/persons/uk/Nikolas Rose.md": [
+    "557c54fda30d7ace",
+    "e18192bfaf18cc15",
+    "b723b38dc449a423"
+  ],
   "wiki/persons/uk/Tom Bennett.md": [
     "ee55d3618de9e947"
   ],
   "wiki/persons/us/Albert Bandura.md": [
     "f4d225d8f3c718d4"
+  ],
+  "wiki/persons/us/Alexander Karp.md": [
+    "f5f59c0fb2e99772"
   ],
   "wiki/persons/us/B. F. Skinner.md": [
     "510f51cd67c71015",
@@ -1248,6 +1441,11 @@
   "wiki/persons/us/George Herbert Mead.md": [
     "333e90bb28567796",
     "853b3996fec363c7"
+  ],
+  "wiki/persons/us/Henry Giroux.md": [
+    "d6728754f92d2691",
+    "040c8745ce9eb77b",
+    "e65b3b93d1738f19"
   ],
   "wiki/persons/us/J. C. R. Licklider.md": [
     "cc0249be7a26555e"
@@ -1270,6 +1468,10 @@
     "3b548f6cadd177c5",
     "c0951d89d6a386cf",
     "0f36a07456a83f5b"
+  ],
+  "wiki/persons/us/Thomas S. Popkewitz.md": [
+    "889ff7cf4082f684",
+    "47caf3388b8649b4"
   ],
   "wiki/theories/comparative-education/Actor-Network Theory.md": [
     "37b6aadfd3815e61",
@@ -1308,6 +1510,15 @@
     "e0552beb1568f49a"
   ],
   "wiki/theories/educational-philosophy/Post-structuralism.md": [],
+  "wiki/theories/educational-philosophy/Queer Theory.md": [
+    "f069df747510a56b"
+  ],
+  "wiki/theories/educational-policy-reform/Governing by Inspection.md": [
+    "a338b7bacea60fd9"
+  ],
+  "wiki/theories/educational-policy-reform/Policy Instrumentation Theory.md": [
+    "609991f1f65855d7"
+  ],
   "wiki/theories/educational-psychology/Social Learning Theory.md": [
     "64519dfa228170f9"
   ],
@@ -1365,12 +1576,37 @@
     "75f503745951f307",
     "279cdc1c43cc1bc6"
   ],
+  "wiki/theories/political-economy-geopolitics/Governing at a Distance.md": [
+    "9b5f02a8db01f5cc",
+    "b68ed9711eb07768",
+    "da9e5831c61d0268",
+    "b0768e5da1bd48d0",
+    "00a12403ae7be526",
+    "2d087307d13b9e8f",
+    "a5fd9cd5db581f23",
+    "1fefbf499fc34991",
+    "335b79c8d7b547b3"
+  ],
+  "wiki/theories/political-economy-geopolitics/Legitimation Crisis.md": [
+    "70c3618824d41ec3"
+  ],
   "wiki/theories/political-economy-geopolitics/New Growth Theory.md": [
     "60a9bc103599d1b3",
     "3910eb4ca994953e"
   ],
+  "wiki/theories/political-economy-geopolitics/Orientalism.md": [
+    "d687285255af4a33"
+  ],
   "wiki/theories/science-policy/Cycle of Credit.md": [
     "4b8c3cf3067c9b12"
+  ],
+  "wiki/theories/science-policy/Pasteur's Quadrant.md": [
+    "0d768741b4d61baf",
+    "a4f788516df35157",
+    "21ef0f1ebbf08f4d",
+    "0446069eb3e19737",
+    "502e1dbc7f97f677",
+    "b2fd1ef13324c444"
   ],
   "wiki/theories/science-policy/Problem-Solution Space for Mission-Oriented Innovation Policy.md": [
     "ff4548a508360e65",
@@ -1401,244 +1637,11 @@
     "0bd889ba81cc4763",
     "2340cd28640ddacb"
   ],
-  "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Lin_2026_JECNUES.md": [
-    "dc2379f9697aca26",
-    "d278e621c0ed420f",
-    "605c1749a004e9b5",
-    "08bc9db89d0641fe",
-    "af2f97cd3d202d1e",
-    "8fd4bb6bd88ea63e",
-    "41d19858ceb33507",
-    "8d8dcb0756f7240e",
-    "bc11381d36b44e67",
-    "7fe33eab483f45eb",
-    "969fa3997d45bf89",
-    "4ab6265a5c65677a",
-    "c979474d880cd2e4",
-    "b56ee9c89b720ced",
-    "1965dd60124d6da4",
-    "95012fd27865d3f1",
-    "5229e101aaf09b38",
-    "9039c0d4200e6cb7",
-    "f0045dc4ae91f8ac",
-    "de668aee053fa033",
-    "9e298175ee0955e9",
-    "529eb9b55778951e",
-    "0609178f9ad21830",
-    "8f5880e3332698be",
-    "5d056e7cfc4a10e9",
-    "53d6fa4a8a88cdfb",
-    "33da50698b5c980e"
-  ],
-  "wiki/concepts/educational-policy-reform/Meso-Scale Regional Governance.md": [
-    "07ef23d8dfe728cd",
-    "d9d2f9cee65041df",
-    "289d09dbcd073241",
-    "89de957adcf7a0ad",
-    "b7cde1ef71f93790",
-    "6623d698698ea8e6",
-    "ff950c2388a29c93",
-    "67b96f12b6302684"
-  ],
-  "wiki/concepts/science-policy/Institutional Coupling.md": [
-    "633d65dd5482a775",
-    "211ade3e2358b38a",
-    "3ea0251b877187c5",
-    "7e60ff095f695fee",
-    "7a7533a855413162",
-    "0822ab301b3209b5",
-    "f8ea91b864443b27",
-    "20f79b4826c45f4d",
-    "0c50d065848713a5",
-    "6c6b2d75239b031e",
-    "53d0985f2c6e4061",
-    "4931bd4329a7417e",
-    "ca868d3cc0896acc",
-    "bea58a9a2041a04d",
-    "6ee92d35d594f46e",
-    "12b64fbcab25f95e",
-    "1f1049ce10bfa950",
-    "420591c94f5169e8",
-    "a6f5e0d3a23e8600",
-    "91f911770918ae84",
-    "048214179cec73b6",
-    "39ea651c9bf524de"
-  ],
-  "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Cowen(Ed.)_2009_Springer.md": [
-    "50e668aeb47cc926",
-    "62da4868dd5b8d85",
-    "944de8f7ce68e72e",
-    "a16e6c602a396920",
-    "1a8f3d5aef3762ba",
-    "220a1838ca8b9a89",
-    "338750ba5b880144"
-  ],
-  "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Cowen_2009_HistoryCreation.md": [
-    "9ba291c9882016c8",
-    "253198ab4e1ec1b1",
-    "92c7483fa17bbf46",
-    "5a9d07ba6d665a9c",
-    "540de50034387028",
-    "b1efac89cf152980",
-    "253ec2f06b28ada5"
-  ],
-  "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch17.md": [
-    "320b073696920155",
-    "4356fb8be07a6e3c",
-    "6d48a15ade81947a",
-    "51db34f1c250e549",
-    "12c27c455dd719b1",
-    "7fc06c4d7107b891",
-    "5021bf6a68e10c28",
-    "c2e8d1b841db507c",
-    "b5556c4afb35f783",
-    "5f5cac009c7531ee"
-  ],
-  "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Thompson_2022_Promising_Student.md": [
-    "5c2ab1cb6e881e53",
-    "4960ab36d77c6c28",
-    "05de892c209413ce",
-    "f1c64d76a2b5d5fc",
-    "a0e9fc203cfad51c",
-    "f4d25ffa8ffdd7f6",
-    "31a568b799a403ae",
-    "30681af13e921ced"
-  ],
-  "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md": [
-    "fd06e408de0edc01"
-  ],
-  "wiki/persons/germany/Wolfgang Streeck.md": [
-    "b01a18e047d14af0",
-    "c37e0c2d2189398c",
-    "4074c0eeae8913c2",
-    "97305212303e1f56",
-    "5ef8361fe99c005a",
-    "f055e96665cde109",
-    "401024566d1b688c",
-    "af0c5bc6eeebddeb",
-    "d425482cb6594b94",
-    "ab16a142ed693eea"
-  ],
-  "wiki/persons/us/Henry Giroux.md": [
-    "d6728754f92d2691",
-    "040c8745ce9eb77b",
-    "e65b3b93d1738f19"
-  ],
-  "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31.md": [
-    "e19b51abadbcc77c",
-    "9f2588e9d8f1f614",
-    "5189df7288bb191f"
-  ],
-  "wiki/arguments/journal-articles/Comparative Education/Argument_Vickers_2024_CE.md": [
-    "e35e134ad2f904b3",
-    "4d36d309be470b3a",
-    "f96e50c6eb3c6ac8",
-    "b0cf599051b90a51",
-    "ed1293107389ada1",
-    "09745e5b5a1ccb54",
-    "0c7881ed5b923221",
-    "7bf6d98bb0e98b71",
-    "7cdca1415ec61578"
-  ],
-  "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md": [
-    "d1e5c23cf4f92332"
-  ],
-  "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Kuortti_2025_JEdPolicy.md": [
-    "9cf0c80d7203805d"
-  ],
-  "wiki/concepts/comparative-education/Global Eye and Tutorable Body.md": [
-    "9feb9f2999424168",
-    "fcb5f1cfd7dd181a",
-    "08a8346d0d35caa8"
-  ],
-  "wiki/concepts/educational-philosophy/Postpositivism.md": [
-    "2d52b934a3619fe2"
-  ],
-  "wiki/concepts/educational-philosophy/Regimes of Truth.md": [
-    "46887b6af2743df4"
-  ],
-  "wiki/concepts/sociology-of-education/Problematisation.md": [
-    "adb63a3ac7c4447c"
-  ],
-  "wiki/methods/qualitative/Critical Ethnography.md": [
-    "36436b1d374164ae",
-    "2f0f0b388d09b15e"
-  ],
-  "wiki/persons/france/Auguste Comte.md": [
-    "73028ce9b18ab995",
-    "30282f18d8a0d5a1",
-    "0e6306cd67e5dabf",
-    "4519781975ee0fbd"
-  ],
-  "wiki/persons/uk/David Held.md": [
-    "ba11a2de814cc62e",
-    "cb1332a5291d7115"
-  ],
-  "wiki/persons/uk/Nikolas Rose.md": [
-    "557c54fda30d7ace",
-    "e18192bfaf18cc15",
-    "b723b38dc449a423"
-  ],
-  "wiki/persons/us/Alexander Karp.md": [
-    "f5f59c0fb2e99772"
-  ],
-  "wiki/persons/us/Thomas S. Popkewitz.md": [
-    "889ff7cf4082f684",
-    "47caf3388b8649b4"
-  ],
-  "wiki/theories/educational-philosophy/Queer Theory.md": [
-    "f069df747510a56b"
-  ],
-  "wiki/theories/educational-policy-reform/Governing by Inspection.md": [
-    "a338b7bacea60fd9"
-  ],
-  "wiki/theories/educational-policy-reform/Policy Instrumentation Theory.md": [
-    "609991f1f65855d7"
-  ],
-  "wiki/theories/political-economy-geopolitics/Governing at a Distance.md": [
-    "9b5f02a8db01f5cc",
-    "b68ed9711eb07768",
-    "da9e5831c61d0268",
-    "b0768e5da1bd48d0",
-    "00a12403ae7be526",
-    "2d087307d13b9e8f",
-    "a5fd9cd5db581f23",
-    "1fefbf499fc34991",
-    "335b79c8d7b547b3"
-  ],
-  "wiki/theories/political-economy-geopolitics/Legitimation Crisis.md": [
-    "70c3618824d41ec3"
-  ],
-  "wiki/theories/political-economy-geopolitics/Orientalism.md": [
-    "d687285255af4a33"
-  ],
   "wiki/theories/sociology-of-education/Bacchi's WPR Approach.md": [
     "c3f2e099bd75ed40"
   ],
   "wiki/theories/sociology-of-education/Spatial Governmentality.md": [
     "e53c7afaf10b4173",
     "e5f153bf837d129e"
-  ],
-  "wiki/concepts/university-industry-collaboration/Chain-linked Model.md": [
-    "2b6d691ce8172727",
-    "998d96cba8605622",
-    "67ad9661f36b3985",
-    "df5c973ac6dbdb61",
-    "22bd0fcf1c9f5780"
-  ],
-  "wiki/concepts/university-industry-collaboration/Linear Model of Innovation.md": [
-    "0cfcc55b5ffed34e",
-    "3eeae326670689fb"
-  ],
-  "wiki/theories/science-policy/Pasteur's Quadrant.md": [
-    "0d768741b4d61baf",
-    "a4f788516df35157",
-    "21ef0f1ebbf08f4d",
-    "0446069eb3e19737",
-    "502e1dbc7f97f677",
-    "b2fd1ef13324c444"
-  ],
-  "wiki/concepts/higher-education/Resident-in-Enterprise Training.md": [
-    "06c4c569fc4d40e0"
   ]
 }

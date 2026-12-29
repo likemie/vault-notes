@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 10
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -29,17 +29,24 @@ related_concepts:
   - "[[Charter Schools]]"
   - "[[Magnet Schools]]"
   - "[[Educational Privatisation]]"
-  - "[[Neoliberalism]]"
-related_theories: []
-related_methods: []
+  - "[[Side Effects]]"
+  - "[[Academic Achievement]]"
+  - "[[Minimal State]]"
+related_theories:
+  - "[[Varieties of Capitalism]]"
+  - "[[Libertarianism]]"
+related_methods:
+  - "[[Random Assignment]]"
 related_instruments: []
 related_persons:
   - "[[Diane Ravitch]]"
 related_facts:
   - "[[Friedman Foundation for Educational Choice]]"
   - "[[Milwaukee Parental Choice Program]]"
+  - "[[United States Department of Education]]"
 related_arguments:
   - "[[Argument_Zhao_2018_TeachersCollegePress_Ch06]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
 confidence: high
 status: active
 created: 2026-12-23
@@ -49,7 +56,7 @@ updated: 2026-12-29
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国自由市场经济学家、诺贝尔经济学奖得主，被学界与政策界称作“教育券之父（grandfather of vouchers）”。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 131–132)]]
+> - **身份位置** 美国[[Varieties of Capitalism|自由市场经济]]学家、诺贝尔经济学奖得主，被学界与政策界称作“[[School Vouchers|教育券]]之父（grandfather of vouchers）”。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 131–132)]]
 > - **核心角色** 在现代教育政策史上率先将自由市场竞争逻辑引入公共教育供给，通过提出[[School Vouchers|教育券]]构想并创立专门倡导基金会，成为美国数十年[[School Choice|择校]]、私有化与市场化改革争议的理论源头。
 > - **代表贡献** 1955 年提出以公共财政资助家庭自主选择私立学校的教育券制度构想；与妻子罗斯·弗里德曼共同创办[[Friedman Foundation for Educational Choice|弗里德曼教育选择基金会]]，系统推动美国基础教育择校立法与实证倡导。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 131–132)]]
 
@@ -81,8 +88,8 @@ updated: 2026-12-29
 ---
 
 > [!influence-path] 影响路径
-> - **政策路径** 其自由市场教育券构想直接催生了美国多州及城市层面的教育券实验、[[Charter Schools|特许学校]]、[[Magnet Schools|磁石学校]]与跨学区择校政策扩张，推动了更高程度的[[Educational Privatisation|教育私有化]]与市场化；2016 年美国联邦教育部长任命亦使教育券议题再度升温。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, p. 131)]]
-> - **组织路径** 借由[[Friedman Foundation for Educational Choice|弗里德曼教育选择基金会]]持续整合随机分配实证报告，将市场化择校塑造成政策辩论中的核心议程。
+> - **政策路径** 其自由市场教育券构想直接催生了美国多州及城市层面的教育券实验、[[Charter Schools|特许学校]]、[[Magnet Schools|磁石学校]]与跨学区择校政策扩张，推动了更高程度的[[Educational Privatisation|教育私有化]]与市场化；2016 年[[United States Department of Education|美国联邦教育部]]长任命亦使教育券议题再度升温。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, p. 131)]]
+> - **组织路径** 借由[[Friedman Foundation for Educational Choice|弗里德曼教育选择基金会]]持续整合[[Random Assignment|随机分配]]实证报告，将市场化择校塑造成政策辩论中的核心议程。
 
 ---
 
@@ -93,11 +100,11 @@ updated: 2026-12-29
 
 > [!debates] 学术争议
 >
-> > [!axis] 自由市场择校提升质量 vs 人群分化副作用与公共体系受损
+> > [!axis] 自由市场择校提升质量 vs 人群分化[[Side Effects|副作用]]与公共体系受损
 > > 围绕弗里德曼倡导的教育券与市场化择校究竟带来普遍学业收益，还是造成部分学生受损、加剧社会隔离与削弱公立学校展开长期交锋。
 > >
-> > - **倡导立场（弗里德曼及基金会报告；Forster, 2016）** 主张择校能同步提高参与者与公立学校学业成绩、节约纳税人资金并促进课堂融合，构成“双赢方案”。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 132–133)]]
-> > - **批判与副作用视角（[[Diane Ravitch|Ravitch]], 2013; [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao, 2018, pp. 132–141]]）** 反对者质疑市场化削弱公立学校并加剧社会隔离；核验基金会自身汇总的 18 项随机试验亦显示仅有 6 项全员正向、2 项在路易斯安那呈明确负向，且在学生、家长与学科层面呈现显著赢—输分化。
+> > - **倡导立场（弗里德曼及基金会报告；Forster, 2016）** 主张择校能同步提高参与者与公立学校[[Academic Achievement|学业成绩]]、节约纳税人资金并促进课堂融合，构成“双赢方案”。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 132–133)]]
+> > - **批判与副作用视角（Ravitch, 2013; [[Argument_Zhao_2018_TeachersCollegePress_Ch06|Zhao, 2018, pp. 132–141]]）** 反对者质疑市场化削弱公立学校并加剧社会隔离；核验基金会自身汇总的 18 项随机试验亦显示仅有 6 项全员正向、2 项在路易斯安那呈明确负向，且在学生、家长与学科层面呈现显著赢—输分化。
 
 ---
 

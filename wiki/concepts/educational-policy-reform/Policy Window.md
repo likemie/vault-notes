@@ -9,7 +9,7 @@ aliases:
 summary: "公共政策多源流框架的核心概念，指问题流、政策方案流与政治流三者汇聚时短暂开启的有利于政策采纳的关键机遇期；在教育循证改革中，政策之窗的时间压缩特性直接决定了证据的形态选择，促使行动者转向专业经验、同行信任与微观对标分析等高效能替代证据。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Neoliberalism]]"
 related_theories:
   - "[[Multiple Streams Framework]]"
+  - "[[Libertarianism]]"
   - "[[Punctuated Equilibrium Theory]]"
 related_methods:
   - "[[Experimental Research]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-11-19
+updated: 2026-12-29
 ---
 
 ---
@@ -124,7 +125,7 @@ updated: 2026-11-19
 > **政治流突变与政策方案突围** 当政治体制内出现少数派联合执政或议席微弱多数的特殊政治周期时，边缘议题可作为组阁政治交换筹码，瞬间撬开常态下被建制官僚与专业协会所阻遏的政策之窗；早已预研成熟办学模型的[[Policy Entrepreneur|政策企业家]]能够借窗突围，直接介入法律起草与规程拟定。
 
 > [!claim] O'Neill, J., Duffy, C., & Fernando, S.
-> **联合执政政治交换撬开[[Charter Schools|特许学校]]政策之窗** [[John O'Neill|约翰·奥尼尔]]（John O'Neill）等学者在考察[[Partnership Schools Kura Hourua|新西兰特许学校]]（PSKH）政策议程设置时发现，2011 年大选后国家党（National Party）因议席不足，被迫与持自由意志主义立场的行动党（ACT Party）签署《信任与供给协议》（Confidence and Supply Agreement）。行动党将设立打破公立教育垄断的特许学校作为联合执政不可退让的先决条件，从而在极短时间内强行开启了原本在民意与教育界毫无共识的政策机会之窗。阿尔温·普尔（Alwyn Poole）主导的别墅教育信托（Villa Education Trust）与普纳马拉马信托（He Puna Marama Trust）等政策企业家群体，早已备好私立办学模型与军事化培训方案，在此政治之窗开启时迅速借道突围，直接进驻教育部特许学校执行工作组，主导起草了绕过国家课程标准与公立[[Teacher Qualifications|教师资质]]限制的特许办学合同法案。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 20–23, 29–30, 42–46)]]
+> **联合执政政治交换撬开[[Charter Schools|特许学校]]政策之窗** [[John O'Neill|约翰·奥尼尔]]（John O'Neill）等学者在考察[[Partnership Schools Kura Hourua|新西兰特许学校]]（PSKH）政策议程设置时发现，2011 年大选后国家党（National Party）因议席不足，被迫与持[[Libertarianism|自由意志主义]]立场的行动党（ACT Party）签署《信任与供给协议》（Confidence and Supply Agreement）。行动党将设立打破公立教育垄断的特许学校作为联合执政不可退让的先决条件，从而在极短时间内强行开启了原本在民意与教育界毫无共识的政策机会之窗。阿尔温·普尔（Alwyn Poole）主导的别墅教育信托（Villa Education Trust）与普纳马拉马信托（He Puna Marama Trust）等政策企业家群体，早已备好私立办学模型与军事化培训方案，在此政治之窗开启时迅速借道突围，直接进驻教育部特许学校执行工作组，主导起草了绕过国家课程标准与公立[[Teacher Qualifications|教师资质]]限制的特许办学合同法案。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 20–23, 29–30, 42–46)]]
 
 ---
 
@@ -155,7 +156,7 @@ updated: 2026-11-19
 > - **2000年代 — 制度主义与断裂平衡拓展** 学界将政策之窗与[[Punctuated Equilibrium Theory|政策垄断]]打破、[[Venue Shopping|制度场所转换]]相结合，分析窗口期制度摩擦的瓦解。
 > - **2013年 — [[Evidence-Based Policy-Making|循证决策]]与证据形态演化** 麦克唐纳与韦瑟福德将政策之窗引入教育证据利用研究，确立了政策窗口时间压力决定学术证据与专业经验配比的权变模型。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 2–6, 16–19)]]
 > - **2016年 — [[Policy Entrepreneur|政策企业家]]突围与私有化借道** 奥尼尔等学者将政策之窗拓展至英联邦与威斯敏斯特议会制国家，揭示了少数派联合政府如何创造特殊的政治之窗，促成[[Neoliberalism|新自由主义]]政策企业家突围并推进教育[[Exogenous Privatisation|外生私有化]]。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 20–23)]]
-> - **2026年 — 政策之窗驱动常态化知识储备与快速综合机制** [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] 结合[[OECD|经合组织]]与[[UNESCO|联合国教科文组织]]政策实践指出，政策之窗的转瞬即逝倒逼教育系统建立常态化储备知识库（Standing Knowledge Repositories）与快速综合通道，揭示了制度化知识经纪在窗口期防范证据被轶事化替代的关键防线作用（pp. 348–350）。
+> - **2026年 — 政策之窗驱动常态化知识储备与快速综合机制** [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] 结合[[OECD|经合组织]]与[[UNESCO|联合国教科文组织]]政策实践指出，政策之窗的转瞬即逝促使教育系统建立常态化储备知识库（Standing Knowledge Repositories）与快速综合通道，揭示了制度化知识经纪在窗口期防范证据被轶事化替代的关键防线作用（pp. 348–350）。
 
 ---
 
@@ -171,7 +172,7 @@ updated: 2026-11-19
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 阐明政策之窗的短暂性与不可预测性如何倒逼建立常态化知识储备库与快速[[Research Synthesis|证据综合]]界面，指出缺乏预制综合证据将直接诱发决策者对案例的轶事化挑拣与象征性利用（pp. 348–350）。
+> - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 阐明政策之窗的短暂性与不可预测性如何促使建立常态化知识储备库与快速[[Research Synthesis|证据综合]]界面，指出缺乏预制综合证据将直接诱发决策者对案例的轶事化挑拣与象征性利用（pp. 348–350）。
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — [[Process Tracing|过程追踪]]表明，奥巴马政府[[Race to the Top|力争上游]]拨款开启的极短政策之窗，迫使各州决策层将宏观学术专论替换为微观对标清单火速完成采纳。
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 系统剖析新西兰联合执政协议开启的特许学校（[[Partnership Schools Kura Hourua|PSKH]]）政策之窗，揭示了[[Policy Entrepreneur|政策企业家]]如何携预制方案借窗突围，绕过传统官僚监管机制实现教育[[Exogenous Privatisation|外生私有化]]。
 

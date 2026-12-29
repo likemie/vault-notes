@@ -10,7 +10,7 @@ aliases:
 summary: "以最大化整体幸福与效用作为道德与立法最高准则的规范伦理理论，包含边沁的数量功利主义与密尔的质量修正，为分析公共政策与教育分配中的福利权衡、个体权利张力和价值通约难题提供框架。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 14
+theory_related_count: 16
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -20,7 +20,9 @@ tags:
   - theme/political-philosophy
   - theme/moral-reasoning
 related_concepts:
+  - "[[Higher and Lower Pleasures]]"
   - "[[Harm Principle]]"
+  - "[[Value of a Statistical Life]]"
   - "[[Research Question]]"
   - "[[Discourse]]"
   - "[[Commensuration]]"
@@ -55,7 +57,7 @@ updated: 2026-12-29
 > - **知识位置** 起源于英国启蒙与法律改革传统，与基于义务和不可侵犯权利的道义论（如[[Immanuel Kant|康德]]伦理学）及基于德性与目的的社群主义／[[Aristotle|亚里士多德]]传统形成正义理论的三足对立。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 33–34)]]
 
 > [!claim] 核心判断
-> 道德与立法的最高原则在于最大化效用，即让共同体整体中快乐超过痛苦的净余额达到最大；任何行为、法律或政策的正当性，都取决于它在多大程度上增进整体幸福并减少痛苦。这一原则由[[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）以纯粹数量化的形式奠定，后由[[John Stuart Mill|约翰·斯图亚特·密尔]]（John Stuart Mill）通过长远效用与快乐的质性区分加以修正。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34, 48–56)]]
+> 道德与立法的最高原则在于最大化效用，即让共同体整体中快乐超过痛苦的净余额达到最大；任何行为、法律或政策的正当性，都取决于它在多大程度上增进整体幸福并减少痛苦。这一原则由[[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）以纯粹数量化的形式奠定，后由[[John Stuart Mill|约翰·斯图亚特·密尔]]（John Stuart Mill）通过长远效用与[[Higher and Lower Pleasures|快乐的质性区分]]加以修正。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34, 48–56)]]
 
 ---
 
@@ -69,7 +71,7 @@ updated: 2026-12-29
 > - **1789 — 古典数量功利主义** [[Jeremy Bentham|边沁]]发表《道德与立法原理导论》，提出以单一快乐与痛苦尺度衡量一切偏好，将道德打造为可供计算的科学，并据此设计圆形监狱与自负盈亏的济贫院方案。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–37)]]
 > - **1859 — 自由与长远效用修正** [[John Stuart Mill|密尔]]在《论自由》（*On Liberty*）中提出[[Harm Principle|伤害原则]]，主张保护个人自由与异议权在长远上最能增进作为“进步存在者”的人类永久利益。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 49–51)]]
 > - **1861 — 快乐的质性区分** [[John Stuart Mill|密尔]]在《功利主义》（*Utilitarianism*）中突破边沁的纯数量标准，提出以“兼具两种体验者的明确偏好”区分高级快乐与低级快乐，回应价值扁平化质疑。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 52–56)]]
-> - **20–21 世纪 — 经济决策与政策转化** 功利主义将偏好折算为单一价值尺度的理念深刻塑造了现代经济学与政府决策，在[[Cost-Benefit Analysis|成本效益分析]]和统计生命价值测算中获得广泛制度化应用。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34, 41–46)]]
+> - **20–21 世纪 — 经济决策与政策转化** 功利主义将偏好折算为单一价值尺度的理念深刻塑造了现代经济学与政府决策，在[[Cost-Benefit Analysis|成本效益分析]]和[[Value of a Statistical Life|统计生命价值]]测算中获得广泛制度化应用。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34, 41–46)]]
 
 ---
 

@@ -6,7 +6,7 @@ aliases:
 summary: "自由至上主义的道德基石，主张个人对自身人格、身体、劳动与劳动成果享有专属产权，既用于反对再分配征税，也被延伸至生殖自由、器官买卖、协助自杀与自愿食人等伦理争论。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,13 +15,21 @@ tags:
   - theme/political-philosophy
   - theme/liberty
   - theory/libertarianism
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Minimal State]]"
+  - "[[Trolley Problem]]"
+related_theories:
+  - "[[Libertarianism]]"
+  - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Robert Nozick]]"
+  - "[[Michael Sandel]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -35,7 +43,7 @@ updated: 2026-12-29
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 将人与自身身体、生命、劳动及劳动所得的关系界定为财产权关系，核心在于权利人有权决定如何处置其所有之物。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 65, 71)]]
-> - **用途** 为抵御功利主义以集体福利牺牲个体提供强有力的权利屏障，同时被广泛援引于反对再分配税、捍卫生殖自由、性自主、隐私权、器官交易与协助自杀等公共辩论。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 69–70)]]
+> - **用途** 为抵御[[Utilitarianism|功利主义]]以集体福利牺牲个体提供强有力的权利屏障，同时被广泛援引于反对再分配税、捍卫生殖自由、性自主、隐私权、器官交易与协助自杀等公共辩论。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 69–70)]]
 > - **边界** 一旦严格按产权逻辑贯彻到底，便无法拒绝出于荒诞目的或危及生命的器官买卖，也难以禁止剥离了绝症同情因素的自愿食人。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 71–74)]]
 
 > [!citation-card|notitle] [[Robert Nozick|诺齐克]]论产权的核心含义
@@ -74,7 +82,7 @@ updated: 2026-12-29
 > [!concept-proposition] 命题二｜以无限产权理解自我所有权会在器官买卖与自愿致死情境中导出违背道德直觉的极端结论
 > **产权逻辑的极限检验** 剥离救命、脱贫或减轻绝症痛苦等附带善意理由后，纯粹自我所有权必须同等认可一切自愿处置身体与生命的交易。
 
-> [!claim] Sandel, M. J.
+> [!claim] [[Michael Sandel|Sandel, M. J.]]
 > **极端案例揭示的逻辑代价** 若身体完全属于可自由处置的财产，则向艺术商出售肾脏作客厅摆件、印度农民为供第二个孩子上大学卖掉第二颗肾脏致死，以及德国罗滕堡案中成年人自愿被杀害并食用，均属于受自由权保护的正当行为；国家禁止自愿食人与向富豪征税同样违背自我所有权原则。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 71–74)]]
 
 ---
