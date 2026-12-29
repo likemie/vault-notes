@@ -18,31 +18,34 @@ tags:
   - theme/naturalism
   - source/journal-article
 related_concepts:
+  - "[[The Doctrine of the Mean]]"
   - "[[Champ]]"
   - "[[Perfectionism]]"
   - "[[Free-spirited Education]]"
   - "[[Creativity]]"
-  - "[[Open-Mindedness]]"
   - "[[Neuroplasticity]]"
+  - "[[Principle of Natural Adaptability]]"
   - "[[Habitus]]"
   - "[[Scientific Method]]"
   - "[[Zone of Proximal Development]]"
   - "[[Individualised Instruction]]"
   - "[[Paradigm]]"
   - "[[Externalization]]"
-  - "[[Document]]"
+  - "[[Categorical Imperative]]"
   - "[[Sage]]"
-  - "[[Natural Order]]"
   - "[[Learning Styles]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Inductive Teaching]]"
+  - "[[Aesthetic Contemplation]]"
   - "[[Benevolence]]"
   - "[[Discourse]]"
-related_theories: []
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods:
   - "[[Open Coding]]"
 related_instruments: []
 related_persons:
+  - "[[Yu Wei]]"
   - "[[Zhu Xi]]"
   - "[[Eric Hobsbawm]]"
   - "[[Lev Vygotsky]]"
@@ -63,16 +66,16 @@ related_facts:
 related_arguments: []
 status: active
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Yu_2017_EDR"
 argument_key: "Argument_Yu_2017_EDR"
 argument_display_title: "“率性教育”：建构与探索"
 argument_kind: "journal-article"
-argument_related_count: 37
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Educational Research (China)"
 sources:
@@ -86,10 +89,10 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 当代小学教育如何从[[The Doctrine of the Mean|《中庸》]]“天命之谓性，率性之谓道，修道之谓教”的古典文教传统中汲取合法性资源，经由现代教育学与多学科科学依据的转化，克服学校[[Champ|场域]]中的功利主义与[[Perfectionism|完美主义]]倾向，建立兼顾儿童天性、个性与社会性发展的学校教育体系？
+> 当代小学教育如何从《[[The Doctrine of the Mean|中庸]]》“天命之谓性，率性之谓道，修道之谓教”的古典文教传统中汲取合法性资源，经由现代教育学与多学科科学依据的转化，克服学校[[Champ|场域]]中的[[Utilitarianism|功利主义]]与[[Perfectionism|完美主义]]倾向，建立兼顾儿童天性、个性与社会性发展的学校教育体系？
 
 > [!claim] 核心主张
-> [[Free-spirited Education|率性教育]]是[[Yu Wei|于伟]]对儒家性—道—教文教传统的[[Creativity|创造性]]教育实践转化，其核心在于以未特化的基因开放编码与[[Neuroplasticity|脑可塑性]]为生物性根基、以[[Principle of Natural Adaptability|自然适应性原则]]（学不躐等）为指导，统筹推动保护天性、尊重个性与培养社会性三位一体发展，并通过构建慢步调的率性学校、推行有根源、有过程、有个性的率性教学及破除管理完美主义实现观念的制度化。
+> [[Free-spirited Education|率性教育]]是[[Yu Wei|于伟]]对儒家性—道—教文教传统的[[Creativity|创造性]]教育实践转化，其核心在于以未特化的基因[[Open Coding|开放编码]]与[[Neuroplasticity|脑可塑性]]为生物性根基、以[[Principle of Natural Adaptability|自然适应性原则]]（学不躐等）为指导，统筹推动保护天性、尊重个性与培养社会性三位一体发展，并通过构建慢步调的率性学校、推行有根源、有过程、有个性的率性教学及破除管理完美主义实现观念的制度化。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 儒家《中庸》“性—道—教”义理传统、6–12 岁小学儿童发展规律以及小学场域的学校文化、课堂教学与管理制度。
@@ -139,17 +142,17 @@ issuing_organization: ""
 > [!sub-claim] 1. 先秦至宋儒将人性从“情感[[Externalization|外化]]”推演到“气禀清浊”
 
 > [!contrast-table|notitle] 先秦至宋代“性论”谱系与《中庸》解释演进
-> | 历史阶段与代表[[Document\|文献]] | 核心人性命题 | 对“命—性—道—教”的逻辑推进 |
+> | 历史阶段与代表文献 | 核心人性命题 | 对“命—性—道—教”的逻辑推进 |
 > |---|---|---|
 > | **先秦诸子光谱** | 西周《尚书·召诰》“节性”、[[Confucius\|孔子]]“习性”、子思“率性”、[[Mencius\|孟子]]“养性”、告子“生性”、[[Zhuangzi\|庄子]]“返性”、[[Xunzi\|荀子]]“化性” | 构成论证“人何以受教”的多元思想原点，子思所作《中庸》被宋儒称为“群经之统会枢要”，亦被陈元晖（2001, p. 112）视作中国第一本教育哲学专著。 |
-> | **先秦儒家以情释性**（《礼记·乐记》《郭店楚简·性自命出》） | “人生而静，天之性也；感物而动，性之欲也”；“道始于情，情生于性” | 以“水与波”喻静动关系，说明天性深藏于内而感物[[Externalization\|外化]]为情，确立性自天命的起点（孙希旦, 1989, p. 984; 郑玄和孔颖达, 2008, p. 1988）。 |
+> | **先秦儒家以情释性**（《礼记·乐记》《郭店楚简·性自命出》） | “人生而静，天之性也；感物而动，性之欲也”；“道始于情，情生于性” | 以“水与波”喻静动关系，说明天性深藏于内而感物外化为情，确立性自天命的起点（孙希旦, 1989, p. 984; 郑玄和孔颖达, 2008, p. 1988）。 |
 > | **汉儒气禀论**（郑玄《礼记注》、孔颖达《礼记正义》） | “性者，生之质；命，人所禀受度也”；以阴阳五行与禀气清浊分圣愚、静面天性与动面人情 | 将“率”解为“循”（循其性之自然），以五行五常清浊气禀解释个性差异与性之可移、不可移（郑玄和孔颖达, 2008, pp. 1987–1989）。 |
 > | **宋代理学理气论（[[Zhu Xi\|朱熹]]《中庸章句》）** | “性，即理也”；“修，品节之也” | 将气禀清浊融入理气架构，说明先天之性虽受自天命却有欠缺，须经礼乐刑政“品节”教化方能达成天性本然（朱熹, 1983, p. 17）。 |
 
 > [!sub-claim] 2. 先天禀赋有欠缺，必须靠后天教化“品节”才能成全
 
 > [!chain-link] 从“循性”困境到“修道之教”合法性的四步推导
-> 1. **公理前提确立** 《中庸》开篇以定言命令式提出“天命之谓性，率性之谓道”，郑玄与朱熹均将“率”解为“循”，即人物各循其性之自然便是当行之道（朱熹, 1983, p. 17; 郑玄和孔颖达, 2008, p. 1987）。
+> 1. **公理前提确立** 《中庸》开篇以[[Categorical Imperative|定言命令]]式提出“天命之谓性，率性之谓道”，郑玄与朱熹均将“率”解为“循”，即人物各循其性之自然便是当行之道（朱熹, 1983, p. 17; 郑玄和孔颖达, 2008, p. 1987）。
 > 2. **句解逻辑困境** 若人性得自天命且循性而行即为道，则性、道合一且天命不可违，由此引发“为何还须修道施教”的立论追问。
 > 3. **气禀差异诊断** 朱熹（1983, p. 17）指出“性道虽同，而气禀或异，故不能无过不及之差”，说明先天之性因禀气清浊存在欠缺，无法自发达到无过无不及的境界。
 > 4. **后天品节立教** [[Sage|圣人]]因人物所当行者而以礼、乐、刑、政“品节之”，使后天教化与社会性培育成为达成天性本然的必由之路（朱熹, 1983, p. 17）。
@@ -170,7 +173,7 @@ issuing_organization: ""
 
 > [!dimension] 三维观念内涵与思想资源互喻
 > - **保护天性**
->   遵循儿童“性之自然趋势”，呼应夸美纽斯“[[Natural Order|自然法则]]、种子”、[[Johann Heinrich Pestalozzi|裴斯泰洛齐]]“自然天性”、福禄贝尔“神秘本能”、蒙台梭利“内在教师”、[[John Dewey|杜威]]“本能”、卢梭（[[Jean-Jacques Rousseau]]）“归于自然” (卢梭, 1985)、康德（[[Immanuel Kant]]）“向善发展的确实性向” (康德, 2005, p. 3)、[[Aristotle|亚里士多德]]《形而上学》“求知是人类的本性”、陈鹤琴“以游戏为生命” (陈鹤琴, 1989, pp. 25, 46) 以及王鸿霖“儿童自动力” (王鸿霖, 1936, p. 13) 等中外思想，重点保护好奇好问、活泼好动与爱学习爱创造的正向天性 (史宁中, 2008)，同时抑制或转化负向倾向。
+>   遵循儿童“性之自然趋势”，呼应夸美纽斯“自然法则、种子”、[[Johann Heinrich Pestalozzi|裴斯泰洛齐]]“自然天性”、福禄贝尔“神秘本能”、蒙台梭利“内在教师”、[[John Dewey|杜威]]“本能”、卢梭（[[Jean-Jacques Rousseau]]）“归于自然” (卢梭, 1985)、康德（[[Immanuel Kant]]）“向善发展的确实性向” (康德, 2005, p. 3)、[[Aristotle|亚里士多德]]《形而上学》“求知是人类的本性”、陈鹤琴“以游戏为生命” (陈鹤琴, 1989, pp. 25, 46) 以及王鸿霖“儿童自动力” (王鸿霖, 1936, p. 13) 等中外思想，重点保护好奇好问、活泼好动与爱学习爱创造的正向天性 (史宁中, 2008)，同时抑制或转化负向倾向。
 > - **尊重个性**
 >   承认“我异故我在”的客观差异，在课程开发与学科教学中尊重[[Learning Styles|学习类型]]、进度、方式、起点与速度差异，关注社会因素造成的经验差异以及小学低中高年段成熟度差异；同时把握尊重个性的尺度，防止滑向凡事以受教育者意志为中心的“个人主义”。
 > - **培养社会性**
@@ -216,7 +219,7 @@ issuing_organization: ""
 >     - **教学对象之根** 在各学科层面把握儿童的学力基础与学习起点，依循身心发展规律施教。
 >     - **教学方法之根** 理解不同教学模式与组织形式的本质特征，依教学目的择法。
 > - **有过程的教学**
->     - **五重智慧** 推行由特殊到一般的[[Inductive Teaching|归纳教学]]，涵养归纳过程、知识产生过程、探究推理、沉思自省与真正学习产生五重智慧，强调过程必须姓学并暴露学生学与思的过程。
+>     - **五重智慧** 推行由特殊到一般的[[Inductive Teaching|归纳教学]]，涵养归纳过程、知识产生过程、探究推理、[[Aesthetic Contemplation|沉思]]自省与真正学习产生五重智慧，强调过程必须姓学并暴露学生学与思的过程。
 >     - **三阶实践环节** 课堂落实情境与具象（还原知识原初状态）、操作与体验（亲身参与发现建构）及对话与省思（与自然、自我、他人、文本对话）。
 > - **有个性的教学**
 >     - **差异维度** 充分回应社会文化、民族、性别、家庭以及兴趣、速度、适应性、起点与认知风格等学习差异。

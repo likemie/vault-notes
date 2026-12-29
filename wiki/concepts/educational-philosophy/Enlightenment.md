@@ -10,9 +10,9 @@ aliases:
 summary: "18世纪欧洲以理性批判、经验科学、世俗化与普遍人权为核心的现代性开创运动，主张摆脱未成熟状态，将公共教育确立为培育自主公民、重构公共领域与推进立宪法权的本体机制；同时通过消解神权王权合法性催生世俗主权想象，当代延伸至科学实践的理性证据协商与实质伦理重构。"
 type: concept
 domain: "educational-philosophy"
-related_count: 89
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 91
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - theme/enlightenment
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Nationalism]]"
   - "[[Positivism]]"
   - "[[Technical Rationality]]"
+  - "[[Categorical Imperative]]"
   - "[[Emergence]]"
   - "[[The Sublime]]"
   - "[[Dynastic Realm]]"
@@ -57,6 +58,7 @@ related_concepts:
   - "[[Communicative Rationality]]"
   - "[[Practical Epistemology]]"
   - "[[Technopole]]"
+  - "[[Civic Virtue]]"
   - "[[State Educational Sovereignty]]"
   - "[[Bildung]]"
   - "[[Modular Nationalism]]"
@@ -119,7 +121,7 @@ related_facts:
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -133,7 +135,7 @@ updated: 2026-12-29
 > - **边界** 严格区别于去伦理化的狭隘[[Positivism|实证主义]]或冷酷的[[Technical Rationality|技术官僚理性]]；启蒙运动坚守求真经验探索与规范价值教化的共生统一，追求心智自主与人类解放。
 
 > [!citation-card] [[Immanuel Kant|康德]]论启蒙的本质与理性的公共运用
-> 康德在 1784 年《回答这个问题：什么是启蒙？》中确立了启蒙运动的定言命令：启蒙就是人类脱离自己所加之于自己的不成熟状态。敢于求知（*Sapere aude!*），要有勇气运用你自己的理智！只要赋予公众在一切事务中公开运用理性的自由，公众的自我启蒙就是必然的历史进程。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, p. 20)]]；引自 Kant (1784)
+> 康德在 1784 年《回答这个问题：什么是启蒙？》中确立了启蒙运动的[[Categorical Imperative|定言命令]]：启蒙就是人类脱离自己所加之于自己的不成熟状态。敢于求知（*Sapere aude!*），要有勇气运用你自己的理智！只要赋予公众在一切事务中公开运用理性的自由，公众的自我启蒙就是必然的历史进程。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, p. 20)]]；引自 Kant (1784)
 >
 > *Enlightenment is man’s [[Emergence]] from his self-incurred immaturity. ... There is more chance of an entire public enlightening itself ... if only the public concerned is left in freedom ... freedom to make public use on one’s reason in all matters.*
 
@@ -291,7 +293,7 @@ updated: 2026-12-29
 > > [!axis] 形式程序中立与科学道德迟钝 vs 实质文化特质与[[Civic Rituals|公民仪式]]重铸
 > > 围绕启蒙现代性应当坚持[[John Rawls|罗尔斯]]式的普遍程序[[Value Neutrality|价值中立]]，还是必须以具体的文化传统与实质伦理美德为共同体立基展开论辩。
 > >
-> > - **形式自由主义（Rawls, 2005）** 坚持公共理性应在各种善观念之间保持程序中立，将公民美德限定在公平合作等消极规则之内以维护多元包容。
+> > - **形式自由主义（Rawls, 2005）** 坚持公共理性应在各种善观念之间保持程序中立，将[[Civic Virtue|公民美德]]限定在公平合作等消极规则之内以维护多元包容。
 > > - **技术共和主义（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|Karp & Zamiska, 2025, pp. 214–218]]）** 警示空洞的程序中立与科学道德迟钝使社会丧失审美与道德辨别力并滋生虚无主义；主张借鉴[[Lee Kuan Yew|李光耀]]倡导的儒家[[Junzi|君子]]德性，在公共教育与国家防卫中恢复具体的公民仪式与文化锚桩。
 
 > [!warning] 适用边界

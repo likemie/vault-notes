@@ -9,7 +9,7 @@ aliases:
 summary: "对高等教育机构进行比较性评估和排序的量化工具系统，已成为驱动大学竞争、政策调整和全球高教分层的重要基础设施。"
 type: concept
 domain: "higher-education"
-related_count: 104
+related_count: 105
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -65,6 +65,7 @@ related_concepts:
   - "[[Mobilization of Bias]]"
   - "[[Competition State]]"
   - "[[Discursive Resilience]]"
+  - "[[Autonomy and Heteronomy]]"
   - "[[Commensuration]]"
   - "[[Science and Technology Studies]]"
   - "[[Technology Transfer]]"
@@ -132,7 +133,7 @@ related_arguments:
 confidence: medium
 status: stable
 created: '2026-05-11'
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -258,7 +259,7 @@ updated: 2026-12-29
 > **中观话语互动与批评收编机制** 在宏观新自由主义趋势之外，探讨排名编制机构与学界批评者的公共对话如何将质疑转化为持续改进与合法化的资源。
 
 > [!claim] [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]]
-> **双重回应与方法论批评的制度化收编** 面向关于不平等、机会主义与学术他律的负效应批评及聚焦[[Commensuration|通约]]、透明度和信效度的方法论批评，排名机构一方面以轻描淡写和必然性修辞开展防御性回应，另一方面以需求宣称、科学胜任力展示与年度迭代时间化展开自信式回应。更关键的是，排名机构在联合出版物、[[International Rankings Expert Group|国际排名专家组]]（International Rankings Expert Group, IREG）华沙会议、美国院校研究协会（Association for Institutional Research, [[AIR Model of Epistemic Cognition|AIR]]）年会以及 Twitter 公开对话中主动邀约学界参与指标改良，并将根本伦理质疑阻隔在正式议程之外，使具有建设性取向的方法论批评者因自身主体位置成为排名制度化的非自愿共谋，由此构筑起大学排名的[[Discursive Resilience|话语韧性]]。[[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]
+> **双重回应与方法论批评的制度化收编** 面向关于不平等、机会主义与学术[[Autonomy and Heteronomy|他律]]的负效应批评及聚焦[[Commensuration|通约]]、透明度和信效度的方法论批评，排名机构一方面以轻描淡写和必然性修辞开展防御性回应，另一方面以需求宣称、科学胜任力展示与年度迭代时间化展开自信式回应。更关键的是，排名机构在联合出版物、[[International Rankings Expert Group|国际排名专家组]]（International Rankings Expert Group, IREG）华沙会议、美国院校研究协会（Association for Institutional Research, [[AIR Model of Epistemic Cognition|AIR]]）年会以及 Twitter 公开对话中主动邀约学界参与指标改良，并将根本伦理质疑阻隔在正式议程之外，使具有建设性取向的方法论批评者因自身主体位置成为排名制度化的非自愿共谋，由此构筑起大学排名的[[Discursive Resilience|话语韧性]]。[[Argument_Hamann_2023_HE|(Hamann & Ringel, 2023)]]
 
 ---
 

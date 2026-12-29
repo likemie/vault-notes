@@ -10,7 +10,7 @@ title: "Argument_Hammermeister_2002_Cambridge_Ch03"
 argument_key: "Argument_Hammermeister_2002_Cambridge_Ch03"
 argument_display_title: "The German aesthetic tradition"
 argument_kind: "book-chapter"
-argument_related_count: 61
+argument_related_count: 62
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -59,6 +59,7 @@ related_concepts:
   - "[[Central Phenomenon]]"
 related_theories:
   - "[[Schiller's Theory of Drives]]"
+  - "[[Kantian Ethics]]"
   - "[[Critical Theory]]"
   - "[[Bounded Rationality]]"
   - "[[Neoplatonic Aesthetics]]"
@@ -98,7 +99,7 @@ related_arguments: []
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -166,7 +167,7 @@ updated: 2026-12-29
 > - **第二前提 直接诉诸政治教化或暴力革命皆无法达成目标，唯有取道美育之迂回路** 历史经验表明直接由政治权力自上而下灌输或通过革命自下而上重组皆会导向灾难，因此必须在人类粗鄙的自然状态与[[The Sublime|崇高]]的理性理想之间架设审美的缓冲阶段（pp. 44, 46–47）。
 
 > [!exegesis] [[Grace and Dignity|优雅与尊严]]对康德严苛伦理学的调和
-> 在康德伦理学中，行为唯有完全排斥感性嗜好、单纯出于对道德法则的敬重而履行义务时，才具有真正的道德价值，这使得道德生活呈现出一种严苛而冷酷的禁欲面貌。席勒在《论优雅与尊严》（1793）中提出[[Grace and Dignity|优雅与尊严]]范畴，借用西塞罗对优雅（*venustas*）与尊严（*dignitas*）的辨析，勾勒出完整人性的和谐[[Paradigm|范式]]。当个体经过长期的审美熏陶，其感性意愿与理性义务达成高度融通，行善出自发自内心的自然意愿而非内心的痛苦抗争时，这种身心和谐流露于外部体态，便是**优雅（*Anmut*）**；而在遭遇严酷逆境或感性本能产生剧烈冲撞时，心灵依靠坚强意志凛然坚守道德律令，则是**尊严（*Würde*）**。古典希腊雕塑正是将优雅与尊严合为一体的完美人性体现（pp. 44–45）。
+> 在[[Kantian Ethics|康德伦理学]]中，行为唯有完全排斥感性嗜好、单纯出于对道德法则的敬重而履行义务时，才具有真正的道德价值，这使得道德生活呈现出一种严苛而冷酷的禁欲面貌。席勒在《论优雅与尊严》（1793）中提出[[Grace and Dignity|优雅与尊严]]范畴，借用西塞罗对优雅（*venustas*）与尊严（*dignitas*）的辨析，勾勒出完整人性的和谐[[Paradigm|范式]]。当个体经过长期的审美熏陶，其感性意愿与理性义务达成高度融通，行善出自发自内心的自然意愿而非内心的痛苦抗争时，这种身心和谐流露于外部体态，便是**优雅（*Anmut*）**；而在遭遇严酷逆境或感性本能产生剧烈冲撞时，心灵依靠坚强意志凛然坚守道德律令，则是**尊严（*Würde*）**。古典希腊雕塑正是将优雅与尊严合为一体的完美人性体现（pp. 44–45）。
 
 > [!timeline] 席勒美学哲学写作时期（1790–1796）核心论著脉络
 > - **1791** 《论悲剧对象愉悦的原因》，初显康德影响，确立贯穿始终的“艺术与道德融通”命题。

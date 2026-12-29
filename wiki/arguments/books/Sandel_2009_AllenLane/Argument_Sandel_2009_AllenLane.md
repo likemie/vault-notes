@@ -10,7 +10,7 @@ title: "Argument_Sandel_2009_AllenLane"
 argument_key: "Argument_Sandel_2009_AllenLane"
 argument_display_title: "Justice: What’s the Right Thing to Do?"
 argument_kind: "book"
-argument_related_count: 23
+argument_related_count: 27
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
@@ -36,6 +36,8 @@ related_concepts:
   - "[[Self-Ownership]]"
   - "[[Commercial Surrogacy]]"
   - "[[Civic Obligation]]"
+  - "[[Autonomy and Heteronomy]]"
+  - "[[Categorical Imperative]]"
 related_persons:
   - "[[Michael Sandel]]"
   - "[[Jeremy Bentham]]"
@@ -50,9 +52,11 @@ related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch04]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
 related_theories:
   - "[[Utilitarianism]]"
   - "[[Libertarianism]]"
+  - "[[Kantian Ethics]]"
 related_methods:
   - "[[Cost-Benefit Analysis]]"
 related_facts:
@@ -87,7 +91,7 @@ updated: 2026-12-30
 > | [[Argument_Sandel_2009_AllenLane_Ch02\|第 2 章 · THE GREATEST HAPPINESS PRINCIPLE / UTILITARIANISM]]（pp.31–57） | 借救生艇食人案、反恐刑讯与[[Cost-Benefit Analysis\|成本效益分析]]检视[[Jeremy Bentham\|边沁]]古典[[Utilitarianism\|功利主义]]在个体权利与单一价值尺度上的困境，并剖析[[John Stuart Mill\|密尔]]通过[[Harm Principle\|伤害原则]]与高级快乐所作修订对品格与尊严理想的依赖。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch02_Utilitarianism.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch02_Utilitarianism.txt) |
 > | [[Argument_Sandel_2009_AllenLane_Ch03\|第 3 章 · DO WE OWN OURSELVES? / LIBERTARIANISM]]（pp.58–74） | 从美国财富集中与罗宾汉征税切入，剖析[[Libertarianism\|自由至上主义]]的[[Minimal State\|最小国家]]与[[Robert Nozick\|诺齐克]]持有正义及[[Self-Ownership\|自我所有权]]逻辑，并借乔丹征税五项反驳、肾脏买卖、协助自杀与罗滕堡自愿食人案检验其道德代价。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch03_Libertarianism.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch03_Libertarianism.txt) |
 > | [[Argument_Sandel_2009_AllenLane_Ch04\|第 4 章 · HIRED HELP / MARKETS AND MORALS]]（pp.75–102） | 以南北战争代役制、全志愿军与私营军事外包，及[[In re Baby M\|M 婴儿案]]与印度跨国[[Commercial Surrogacy\|商业代孕]]检验自由市场的道德边界，剖析不平等经济胁迫、受损知情同意与[[Civic Obligation\|公民义务]]侵蚀及[[Elizabeth Anderson\|安德森]]所论高阶价值贬损。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch04_MarketsAndMorals.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch04_MarketsAndMorals.txt) |
-> | 第 5 章 · WHAT MATTERS IS THE MOTIVE / [[Immanuel Kant\|IMMANUEL KANT]]（pp.103–139） | 讨论康德如何区分出于义务的行动与仅仅合乎义务的行动。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch05_Kant.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch05_Kant.txt) |
+> | [[Argument_Sandel_2009_AllenLane_Ch05\|第 5 章 · WHAT MATTERS IS THE MOTIVE / IMMANUEL KANT]]（pp.103–139） | 以[[Immanuel Kant\|康德]]理性尊严论取代功利计算与自我所有权，系统阐发[[Kantian Ethics\|康德伦理学]]的义务动机、[[Autonomy and Heteronomy\|自律与他律]]、[[Categorical Imperative\|绝对命令]]两重公式及感官界与智思界双重视角，并借性道德、门前杀人犯、克林顿辩词与想象性原初契约检验其现实与政治边界。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch05_Kant.epub) · [TXT](../../../../raw/Sandel_2009_AllenLane/Ch05_Kant.txt) |
 > | 第 6 章 · THE CASE FOR EQUALITY / [[John Rawls\|JOHN RAWLS]]（pp.140–166） | 通过无知之幕讨论选择正义原则的条件及分配问题。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch06_Rawls.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch06_Rawls.txt) |
 > | 第 7 章 · ARGUING AFFIRMATIVE ACTION（pp.167–183） | 比较大学录取中纠正不公、促进多样性和个人应得等理由。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch07_AffirmativeAction.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch07_AffirmativeAction.txt) |
 > | 第 8 章 · WHO DESERVES WHAT? / [[Aristotle\|ARISTOTLE]]（pp.184–207） | 借助目的与荣誉，讨论如何判断谁应获得某种职位或利益。 | [EPUB](../../../../books/Sandel_2009_AllenLane/Ch08_Aristotle.epub) · [TXT](../../../../output/Sandel_2009_AllenLane/Ch08_Aristotle.txt) |

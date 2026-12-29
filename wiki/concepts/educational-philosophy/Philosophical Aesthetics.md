@@ -7,7 +7,7 @@ aliases:
 summary: "以感性认识、美与艺术的本体论、认识论及实践功能为研究对象的独立哲学分支，18世纪中期由鲍姆加登在德国首次命名并开创体系。"
 type: concept
 domain: "educational-philosophy"
-related_count: 128
+related_count: 129
 related_level: 12
 related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Physiological Aesthetics]]"
   - "[[Perspectivism]]"
   - "[[Natural Beauty]]"
+  - "[[Autonomy and Heteronomy]]"
   - "[[Animal Symbolicum]]"
   - "[[Alienation]]"
   - "[[Typicality]]"
@@ -152,7 +153,7 @@ related_facts:
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -256,7 +257,7 @@ updated: 2026-12-29
 ---
 
 > [!concept-proposition] 命题七｜20 世纪德国美学在思想发生学上重演了从康德、席勒到谢林与黑格尔的古典范式秩序
-> **新康德主义与新[[Karl Marx|马克思]]主义的双重复兴** 尽管各派代表作的出版年代前后交错，但按思想萌发期排序，20 世纪德国美学依次重演了康德式自律辩护、席勒式社会解放关切以及谢林—黑格尔式真理器官转向。
+> **新康德主义与新[[Karl Marx|马克思]]主义的双重复兴** 尽管各派代表作的出版年代前后交错，但按思想萌发期排序，20 世纪德国美学依次重演了[[Autonomy and Heteronomy|康德式自律]]辩护、席勒式社会解放关切以及谢林—黑格尔式真理器官转向。
 
 > [!claim] Hammermeister, K.
 > **[[Ernst Cassirer|卡西尔]]、卢卡奇与[[Herbert Marcuse|马尔库塞]]的范式推进及限度** [[Ernst Cassirer|恩斯特·卡西尔]]（Ernst Cassirer）在 1920 年代以[[Animal Symbolicum|符号的动物]]重铸康德自律美学，将艺术界定为以持续浓缩强化现实的自主符号形式，却因主观形式转向而缺失历史维度并回避纯形式与事物真理的连接；[[Georg Lukács|卢卡奇]]与[[Herbert Marcuse|赫伯特·马尔库塞]]（Herbert Marcuse）则重启[[Friedrich Schiller|席勒]]克服[[Alienation|异化]]与维护艺术自律的双重关切，前者借[[Typicality|典型性]]、[[Parteilichkeit|党性]]（*Parteilichkeit*）与理性[[Catharsis|卡塔西斯]]构建现实主义，却因赋予马克思列宁主义理论以认知特权而威胁艺术独立性，后者在[[Repressive Tolerance|压抑性容忍]]下从[[Artistic Desublimation|反艺术]]退回伟大自律艺术的否定力量，并以爱欲（*Eros*）与死亡本能（*Thanatos*）确立美与艺术的永恒性。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 153–172)]]

@@ -10,7 +10,7 @@ title: "Argument_Zheng_2023_ShanghaiSanlian_Ch05"
 argument_key: "Argument_Zheng_2023_ShanghaiSanlian_Ch05"
 argument_display_title: "金榜题名之后：大学生出路分化之谜"
 argument_kind: "book-chapter"
-argument_related_count: 33
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Market Shaping and Creating]]"
   - "[[Champ]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Categorical Imperative]]"
   - "[[Continuous Doctoral Training]]"
   - "[[Opportunist Mode]]"
   - "[[The Sublime]]"
@@ -55,6 +56,7 @@ related_concepts:
   - "[[Cultural Barrier]]"
   - "[[First-Generation College Student]]"
   - "[[Study Abroad]]"
+  - "[[Verschulung]]"
   - "[[Establishing One's Will]]"
   - "[[Cultural Capital]]"
   - "[[Research Universities]]"
@@ -73,7 +75,7 @@ related_facts:
   - "[[Gaokao]]"
 status: draft
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
@@ -171,7 +173,7 @@ updated: 2026-11-19
 >   - *口述证据* “第一件事就是财务自由，赚到足够多的钱，就不用再攒钱了，用这些钱做自己想做的事情。”(pp. 276–277)
 
 > [!citation-card] 消费社会的自娱倾向与工作意义转变
-> 某种对烹饪、文化、科学、宗教、性欲等等的普遍好奇由此苏醒。一种被扩散了的牵挂挑动起来的普遍好奇，这便是娱乐道德，其中充满了自娱的绝对命令，即深入开发能使自我兴奋、享受、满意的一切可能性。在对市场上各种各样有趣事物的追求中，工作、财富、甚至闲暇的首要意义，就是能让消费者在时间和空间上得到双重解放，从而获得更多的消费自由。(Baudrillard, 2000; p. 276)
+> 某种对烹饪、文化、科学、宗教、性欲等等的普遍好奇由此苏醒。一种被扩散了的牵挂挑动起来的普遍好奇，这便是娱乐道德，其中充满了自娱的[[Categorical Imperative|绝对命令]]，即深入开发能使自我兴奋、享受、满意的一切可能性。在对市场上各种各样有趣事物的追求中，工作、财富、甚至闲暇的首要意义，就是能让消费者在时间和空间上得到双重解放，从而获得更多的消费自由。(Baudrillard, 2000; p. 276)
 
 ---
 
@@ -322,7 +324,7 @@ updated: 2026-11-19
 
 > [!sub-claim] 4. 价值归顺者笃信学校主流话语，借助选调生等体制通道实现阶层突围
 
-> [!warrant]- 学校化习性内化与二元精英流动轨道的组织赞助
+> [!warrant]- [[Verschulung|学校化]]习性内化与二元精英流动轨道的组织赞助
 > 价值归顺者虽然在市场化的求职策略上经验不足，但高度认同高校德育倡导的奉献精神与家国理想 (Bourdieu, 1967; Willis, 1977)。在体制与市场并立的环境下，大学依托与政府部门的密切联系，通过推免保研、学生干部选拔与选调生推荐等途径，为这批学生提供了有力的体制扶持。他们借助组织庇护进入体制内的关键岗位，成功实现了社会阶层的向上跨越 (pp. 288–292)。
 
 > [!case] 益民、大成、高程与浩凡的体制突围

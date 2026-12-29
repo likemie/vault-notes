@@ -4980,6 +4980,8 @@
     "Cafri et al., 2010": "Cafri et al., 2010",
     "Caglak (2017)": "Caglak, 2017",
     "Caglak, 2017": "Caglak, 2017",
+    "Cahalan (2008)": "Cahalan, 2008",
+    "Cahalan, 2008": "Cahalan, 2008",
     "Cahen & Davis (1987)": "Cahen & Davis, 1987",
     "Cahen & Davis, 1987": "Cahen & Davis, 1987",
     "Cahoon et al. (2022)": "Cahoon et al., 2022",
@@ -11976,8 +11978,6 @@
     "Gordon-Holliday, 1991": "Gordon-Holliday, 1991",
     "Gorham & Christophel (1990)": "Gorham & Christophel, 1990",
     "Gorham & Christophel, 1990": "Gorham & Christophel, 1990",
-    "Gorin (2007)": "Gorin, 2007",
-    "Gorin, 2007": "Gorin, 2007",
     "Goriunova (2019)": "Goriunova, 2019",
     "Goriunova, 2019": "Goriunova, 2019",
     "Gormley (2005)": "Gormley, 2005",
@@ -13275,8 +13275,6 @@
     "Harvey (1990)": "Harvey, 1990",
     "Harvey (2001)": "Harvey, 2001",
     "Harvey (2002)": "Harvey, 2002",
-    "Harvey R. Sorkow (1987)": "Harvey R. Sorkow, 1987",
-    "Harvey R. Sorkow, 1987": "Harvey R. Sorkow, 1987",
     "Harvey, 1978": "Harvey, 1978",
     "Harvey, 1985": "Harvey, 1985",
     "Harvey, 1988": "Harvey, 1988",
@@ -13676,6 +13674,8 @@
     "Hembree, 1992": "Hembree, 1992",
     "Hemelt (2013)": "Hemelt, 2013",
     "Hemelt, 2013": "Hemelt, 2013",
+    "Hemingway (2006)": "Hemingway, 2006",
+    "Hemingway, 2006": "Hemingway, 2006",
     "Hemmer & Katzenstein (2002)": "Hemmer & Katzenstein, 2002",
     "Hemmer & Katzenstein, 2002": "Hemmer & Katzenstein, 2002",
     "Hemmert et al. (2014)": "Hemmert et al., 2014",
@@ -13787,6 +13787,8 @@
     "Herrera, 2011a": "Herrera, 2011b",
     "Herrera, 2011b": "Herrera, 2011b",
     "Herrera, 2013": "Herrera, 2013",
+    "Herring (1997)": "Herring, 1997",
+    "Herring, 1997": "Herring, 1997",
     "Herrmann (2004)": "Herrmann, 2004",
     "Herrmann (2010)": "Herrmann, 2010",
     "Herrmann, 2004": "Herrmann, 2004",
@@ -15794,7 +15796,6 @@
     "Jones (1999)": "Jones, 1999",
     "Jones (2002)": "Jones, 2002",
     "Jones (2005)": "Jones, 2005",
-    "Jones (2007)": "Jones, 2007",
     "Jones (2009a)": "Jones, 2009a",
     "Jones (2009b)": "Jones, 2009b",
     "Jones (2010a)": "Jones, 2010a",
@@ -15822,7 +15823,6 @@
     "Jones, 1999": "Jones, 1999",
     "Jones, 2002": "Jones, 2002",
     "Jones, 2005": "Jones, 2005",
-    "Jones, 2007": "Jones, 2007",
     "Jones, 2009": "Jones, 2009a",
     "Jones, 2009a": "Jones, 2009b",
     "Jones, 2009b": "Jones, 2009b",
@@ -19794,9 +19794,11 @@
     "MacGregor, 1988": "MacGregor, 1988",
     "MacIntyre (1981)": "MacIntyre, 1981",
     "MacIntyre (1984)": "MacIntyre, 1984",
+    "MacIntyre (2006)": "MacIntyre, 2006",
     "MacIntyre (2007)": "MacIntyre, 2007",
     "MacIntyre, 1981": "MacIntyre, 1981",
     "MacIntyre, 1984": "MacIntyre, 1984",
+    "MacIntyre, 2006": "MacIntyre, 2006",
     "MacIntyre, 2007": "MacIntyre, 2007",
     "MacLeod & Urquiola (2021)": "MacLeod & Urquiola, 2021",
     "MacLeod & Urquiola, 2021": "MacLeod & Urquiola, 2021",
@@ -24433,6 +24435,7 @@
     "Peters (1966)": "Peters, 1966",
     "Peters (1998)": "Peters, 1998",
     "Peters (2003)": "Peters, 2003",
+    "Peters (2008)": "Peters, 2008",
     "Peters (2010a)": "Peters, 2010a",
     "Peters (2010b)": "Peters, 2010b",
     "Peters (2013)": "Peters, 2013",
@@ -24444,6 +24447,7 @@
     "Peters, 1966": "Peters, 1966",
     "Peters, 1998": "Peters, 1998",
     "Peters, 2003": "Peters, 2003",
+    "Peters, 2008": "Peters, 2008",
     "Peters, 2010": "Peters, 2010b",
     "Peters, 2010a": "Peters, 2010a",
     "Peters, 2010b": "Peters, 2010b",
@@ -26252,8 +26256,6 @@
     "Robert Wade, 1990": "Robert Wade, 1990",
     "Robert Weber (1990)": "Robert Weber, 1990",
     "Robert Weber, 1990": "Robert Weber, 1990",
-    "Robert Wilentz (1988)": "Robert Wilentz, 1988",
-    "Robert Wilentz, 1988": "Robert Wilentz, 1988",
     "Robert Wuthnow (1989)": "Robert Wuthnow, 1989",
     "Robert Wuthnow, 1989": "Robert Wuthnow, 1989",
     "Roberts & Kaiser (2011)": "Roberts & Kaiser, 2011",
@@ -26706,6 +26708,8 @@
     "Roth & Mehta, 2002": "Roth & Mehta, 2002",
     "Roth et al. (2015)": "Roth et al., 2015",
     "Roth et al., 2015": "Roth et al., 2015",
+    "Roth-Douquet & Schaeffer (2006)": "Roth-Douquet & Schaeffer, 2006",
+    "Roth-Douquet & Schaeffer, 2006": "Roth-Douquet & Schaeffer, 2006",
     "Roth-van (2002)": "Roth-van, 2002",
     "Roth-van, 2002": "Roth-van, 2002",
     "Rothman (2011)": "Rothman, 2011",
@@ -30959,6 +30963,8 @@
     "Thole, 2012": "Thole, 2012",
     "Thomas & Harden (2008)": "Thomas & Harden, 2008",
     "Thomas & Harden, 2008": "Thomas & Harden, 2008",
+    "Thomas & Hosenball (2007)": "Thomas & Hosenball, 2007",
+    "Thomas & Hosenball, 2007": "Thomas & Hosenball, 2007",
     "Thomas & Kruse-Vaucienne (1977)": "Thomas & Kruse-Vaucienne, 1977",
     "Thomas & Kruse-Vaucienne, 1977": "Thomas & Kruse-Vaucienne, 1977",
     "Thomas & Pring (2004)": "Thomas & Pring, 2004",
@@ -44410,7 +44416,7 @@
         "wiki/arguments/books/Anderson_2016_Verso/Argument_Anderson_2016_Verso_Ch09.md",
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "Is Women’s Labor a Commodity?"
     },
     "Anderson, 1994": {
       "aliases": [
@@ -50172,7 +50178,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "The New American Militarism: How Americans Are Seduced by War"
     },
     "Bach et al., 2009": {
       "aliases": [
@@ -53380,7 +53386,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "Expanding the Military, Without a Draft"
     },
     "Barnes, 1985": {
       "aliases": [
@@ -57726,7 +57732,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "Military Considers Recruiting Foreigners"
     },
     "Benedek et al., 2012": {
       "aliases": [
@@ -73771,6 +73777,21 @@
       "seen_in": [],
       "title": "Does Hands-on Science Practices Make an Impact on Achievement in Science? A Meta-Analysis."
     },
+    "Cahalan, 2008": {
+      "aliases": [
+        "Cahalan, 2008",
+        "Cahalan (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cahalan, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": "Tug O’ Love Baby M All Grown Up"
+    },
     "Cahen & Davis, 1987": {
       "aliases": [
         "Cahen & Davis, 1987",
@@ -77133,7 +77154,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "Foreign Legion Turns to Internet in Drive for Recruits"
     },
     "Carvalho & Costa, 2015": {
       "aliases": [
@@ -98447,7 +98468,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "World Outsources Pregnancies to India"
     },
     "Doloreux & Parto, 2005": {
       "aliases": [
@@ -108851,7 +108872,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "Big Boy Rules: America’s Mercenaries Fighting in Iraq"
     },
     "Fairbank & Têng, 1941": {
       "aliases": [
@@ -119989,7 +120010,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "We Need Men: The Union Draft in the Civil War"
     },
     "Geary, 2012": {
       "aliases": [
@@ -120543,7 +120564,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "India Nurtures Business of Surrogate Motherhood"
     },
     "Gentner, 1983": {
       "aliases": [
@@ -125603,21 +125624,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
-      ],
-      "title": ""
-    },
-    "Gorin, 2007": {
-      "aliases": [
-        "Gorin, 2007",
-        "Gorin (2007)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Gorin, 2007"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
       "title": ""
     },
@@ -135326,21 +135332,6 @@
       "seen_in": [],
       "title": "Acute exercise and academic achievement in high school youth"
     },
-    "Harvey R. Sorkow, 1987": {
-      "aliases": [
-        "Harvey R. Sorkow, 1987",
-        "Harvey R. Sorkow (1987)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Harvey R. Sorkow, 1987"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
-      ],
-      "title": ""
-    },
     "Harvey, 1978": {
       "aliases": [
         "Harvey, 1978",
@@ -138486,6 +138477,21 @@
       "seen_in": [],
       "title": "Elementary school interventions  Experimental evidence on postsecondary outcomes"
     },
+    "Hemingway, 2006": {
+      "aliases": [
+        "Hemingway, 2006",
+        "Hemingway (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hemingway, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": "Warriors for Hire: Blackwater USA and the Rise of Private Military Contractors"
+    },
     "Hemmer & Katzenstein, 2002": {
       "aliases": [
         "Hemmer & Katzenstein, 2002",
@@ -139307,6 +139313,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The role of risk  Mentoring experiences and outcomes for youth with varying risk profiles."
+    },
+    "Herring, 1997": {
+      "aliases": [
+        "Herring, 1997",
+        "Herring (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Herring, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
+      ],
+      "title": ""
     },
     "Herrmann, 2004": {
       "aliases": [
@@ -154218,21 +154239,6 @@
       "seen_in": [],
       "title": "Meta-analysis of reading interventions for students with learning and emotional disabilities. Unpublished doctoral dissertation, University of North Texas"
     },
-    "Jones, 2007": {
-      "aliases": [
-        "Jones, 2007",
-        "Jones (2007)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Jones, 2007"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
-      ],
-      "title": ""
-    },
     "Jones, 2009a": {
       "aliases": [
         "Jones, 2009a",
@@ -159989,7 +159995,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "The Best Army We Can Buy"
     },
     "Kennedy, 2006": {
       "aliases": [
@@ -160004,7 +160010,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "The Wages of a Mercenary Army: Issues of Civil-Military Relations"
     },
     "Kennedy, 2010": {
       "aliases": [
@@ -183491,6 +183497,21 @@
       ],
       "title": ""
     },
+    "MacIntyre, 2006": {
+      "aliases": [
+        "MacIntyre, 2006",
+        "MacIntyre (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "MacIntyre, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
+      ],
+      "title": ""
+    },
     "MacIntyre, 2007": {
       "aliases": [
         "MacIntyre, 2007",
@@ -191951,7 +191972,7 @@
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md",
         "wiki/concepts/academic-writing/Coherence in Writing.md"
       ],
-      "title": ""
+      "title": "Battle Cry of Freedom: The Civil War Era"
     },
     "McQuillin, 2011": {
       "aliases": [
@@ -195581,7 +195602,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "Contractors Outnumber Troops in Iraq"
     },
     "Miller, 2012": {
       "aliases": [
@@ -203332,7 +203353,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "Army Recruitment in FY 2008: A Look at Age, Race, Income, and Education of New Soldiers"
     },
     "National Reading Panel, 1999": {
       "aliases": [
@@ -215715,7 +215736,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "3000 American Deaths in Iraq"
     },
     "Paul, 2011": {
       "aliases": [
@@ -217993,6 +218014,21 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
       ],
       "title": "What does it mean to be critical in arts education today?"
+    },
+    "Peters, 2008": {
+      "aliases": [
+        "Peters, 2008",
+        "Peters (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Peters, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": "Hired Guns"
     },
     "Peters, 2010a": {
       "aliases": [
@@ -222822,7 +222858,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "U.S. Military Will Offer Path to Citizenship"
     },
     "Pretz & Kaufman, 2015": {
       "aliases": [
@@ -226062,7 +226098,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "Why I Want the Draft"
     },
     "Ranjbar et al., 2017": {
       "aliases": [
@@ -231488,21 +231524,6 @@
       ],
       "title": ""
     },
-    "Robert Wilentz, 1988": {
-      "aliases": [
-        "Robert Wilentz, 1988",
-        "Robert Wilentz (1988)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Robert Wilentz, 1988"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
-      ],
-      "title": ""
-    },
     "Robert Wuthnow, 1989": {
       "aliases": [
         "Robert Wuthnow, 1989",
@@ -234855,6 +234876,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Intelligence and school grades: A meta-analysis"
+    },
+    "Roth-Douquet & Schaeffer, 2006": {
+      "aliases": [
+        "Roth-Douquet & Schaeffer, 2006",
+        "Roth-Douquet & Schaeffer (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Roth-Douquet & Schaeffer, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": "AWOL: The Unexcused Absence of America’s Upper Classes from Military Service"
     },
     "Roth-van, 2002": {
       "aliases": [
@@ -250722,7 +250758,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "Can’t Win with ’Em, Can’t Go to War Without ’Em: Private Military Contractors and Counterinsurgency"
     },
     "Singer, 2025": {
       "aliases": [
@@ -255056,7 +255092,7 @@
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md",
         "wiki/concepts/educational-philosophy/Commercial Surrogacy.md"
       ],
-      "title": ""
+      "title": "The Baby Business"
     },
     "Sparkes, 2019": {
       "aliases": [
@@ -266346,6 +266382,21 @@
       ],
       "title": ""
     },
+    "Thomas & Hosenball, 2007": {
+      "aliases": [
+        "Thomas & Hosenball, 2007",
+        "Thomas & Hosenball (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Thomas & Hosenball, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+      ],
+      "title": "The Man Behind Blackwater"
+    },
     "Thomas & Kruse-Vaucienne, 1977": {
       "aliases": [
         "Thomas & Kruse-Vaucienne, 1977",
@@ -266928,7 +266979,7 @@
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
       ],
-      "title": ""
+      "title": "Five Guards Face U.S. Charges in Iraq Deaths"
     },
     "Thompson & Snyder, 1997": {
       "aliases": [

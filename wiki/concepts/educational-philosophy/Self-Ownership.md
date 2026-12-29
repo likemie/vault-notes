@@ -6,7 +6,7 @@ aliases:
 summary: "自由至上主义的道德基石，主张个人对自身人格、身体、劳动与劳动成果享有专属产权，既用于反对再分配征税，也被延伸至生殖自由、器官买卖、协助自杀与自愿食人等伦理争论。"
 type: concept
 domain: "educational-philosophy"
-related_count: 10
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,17 +20,21 @@ related_concepts:
   - "[[Organ Markets]]"
   - "[[Minimal State]]"
   - "[[Trolley Problem]]"
+  - "[[Autonomy and Heteronomy]]"
 related_theories:
   - "[[Libertarianism]]"
   - "[[Utilitarianism]]"
+  - "[[Kantian Ethics]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Robert Nozick]]"
+  - "[[Immanuel Kant]]"
   - "[[Michael Sandel]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Sandel_2009_AllenLane_Ch03]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
   - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
@@ -56,6 +60,7 @@ updated: 2026-12-30
 > [!boundary]- 概念边界
 > - 区别于以尊严与同情为依据的自主诉求 — 许多支持绝症协助自杀或救命性器官捐献的立场出于减轻痛苦与护生关怀，承认人对身体并无无限处置权，与彻底的自我所有权逻辑分道扬镳。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 71–73)]]
 > - 不同于[[Utilitarianism|功利主义]]后果权衡 — 自我所有权解释了人们为何不愿把胖子推下桥挡住失控电车或杀害救生艇孤儿水手，因为他人生命不属于施救者可供支配的财产。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 69)]]
+> - 对立于[[Kantian Ethics|康德伦理学]]的人格尊严与自律原则 — [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）明确否定人拥有自身，主张人属于目的本身，拒绝将身体视为可供任意支配的物件，因此禁止自杀、出卖牙齿、卖淫与随意性行为。[[Argument_Sandel_2009_AllenLane_Ch05|(Sandel, 2009, pp. 104, 130–132)]]
 
 ---
 
@@ -111,11 +116,14 @@ updated: 2026-12-30
 > |:-----|:-----|:-----|
 > | [[Minimal State]] | 概念 | 由自我所有权推导出的国家权力上限，排除一切侵犯人身与财产处置权的额外职能（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 60, 65–66]]）。 |
 > | [[Trolley Problem]] | 概念 | 自我所有权为人们拒绝将桥上胖子推下铁轨挡车提供了权利论解释（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, p. 69]]）。 |
+> | [[Autonomy and Heteronomy]] | 概念 | 康德式自律要求尊重自身人性尊严，直接反对以自我所有权为由任意处置身体（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 130–132]]）。 |
 > | [[Libertarianism]] | 理论 | 自我所有权是自由至上主义反对再分配征税与国家干预的核心道德基础（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, p. 65]]）。 |
 > | [[Utilitarianism]] | 理论 | 与功利主义允许为整体福利牺牲无辜个体的算术形成根本对照（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, p. 69]]）。 |
+> | [[Kantian Ethics]] | 理论 | 以理性存在者的尊严取代自我所有权作为普遍人权根基，禁止自我物化交易（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 104, 130–131]]）。 |
 > | [[Robert Nozick]] | 人物 | 将征税等同于强迫劳动与部分所有权，系统阐发自我所有权的哲学论证（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 65–66, 71]]）。 |
+> | [[Immanuel Kant]] | 人物 | 断言人属于目的本身且不属于自己的财产，反对出卖肢体牙齿与卖淫（[[Argument_Sandel_2009_AllenLane_Ch05\|Sandel, 2009, pp. 130–131]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]以我们是否拥有自己为主线，梳理自我所有权从征税批判到器官买卖、协助自杀与自愿食人案的逻辑延伸与困境。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]剖析自我所有权在征税、器官买卖与自愿食人案中的困境，[[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]以康德尊严论予以正面拒斥。

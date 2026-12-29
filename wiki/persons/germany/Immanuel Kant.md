@@ -10,9 +10,9 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 66
-person_related_level: 6
-person_related_stars: "💎💎"
+person_related_count: 71
+person_related_level: 7
+person_related_stars: "💎💎⭐"
 person_related_color: "#fef3c7"
 born: "1724"
 died: "1804"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Phronesis]]"
   - "[[Perpetual Peace]]"
   - "[[Emergence]]"
+  - "[[Categorical Imperative]]"
   - "[[Thing-in-Itself]]"
   - "[[Judgment of Taste]]"
   - "[[Purposiveness without Purpose]]"
@@ -63,6 +64,7 @@ related_concepts:
   - "[[Mind and Its Wonders]]"
   - "[[Critical Thinking]]"
   - "[[Bildung]]"
+  - "[[Autonomy and Heteronomy]]"
   - "[[Transnational Education]]"
 related_theories:
   - "[[Cognitive Constructivism]]"
@@ -70,6 +72,7 @@ related_theories:
   - "[[Critical Theory]]"
   - "[[Hegel's Aesthetics]]"
   - "[[Wight's Three Traditions of International Theory]]"
+  - "[[Kantian Ethics]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -100,11 +103,13 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -128,7 +133,7 @@ updated: 2026-12-29
 > - **1770** 就任柯尼斯堡大学逻辑与形而上学讲座教授，发表就职论著《感性与知性世界的形式与原则》，开启长达十年的沉潜批判思考。
 > - **1781** 出版第一批判《纯粹理性批判》，宣告先验批判哲学诞生，完成认识论的哥白尼式转向。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. ix)]]
 > - **1784** 发表里程碑启蒙论著《答复这个问题：“什么是启蒙？”》，提出勇于运用理性的时代宣言。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, p. 20)]]
-> - **1785–1788** 相继出版《道德形而上学奠基》与第二批判《实践理性批判》，确立绝对命令与理性自律道德哲学。
+> - **1785–1788** 相继出版《道德形而上学奠基》与第二批判《实践理性批判》，确立[[Categorical Imperative|绝对命令]]与理性自律道德哲学。
 > - **1790** 出版第三批判《判断力批判》，沟通自然必然性与道德自由，开启德国哲学美学的范式时代。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. ix–x, 3, 20)]]；[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 21–24, 39–41)]]
 > - **1795** 针对欧洲战争局势发表《论永久和平》，构想主权共和国联盟与世界公民款待权法权框架。
 > - **1803** 由林克协助整理出版《论教育学》，系统阐发教育在人类从动物自然向道德自律进化中的阶梯功能。[[Argument_Li_2012_Cambridge|Li (2012, p. 35)]]
@@ -187,6 +192,7 @@ updated: 2026-12-29
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 第 1–[[Argument_Hammermeister_2002_Cambridge_Ch02|2]]、[[Argument_Hammermeister_2002_Cambridge_Ch07|7]]、[[Argument_Hammermeister_2002_Cambridge_Ch08|8]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|9]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]析康德美学范式及[[Friedrich Nietzsche|尼采]]、卡西尔、卢卡奇、海德格尔、伽达默尔与阿多诺的承继与批判。
 > - [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009)]] — 考证康德启蒙哲学如何直接催生朱利安比较教育的永久和平蓝图。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch05|第 5 章]]系统阐释康德以义务动机、自律与绝对命令为核心的伦理与契约正义观，并借性、谎言与政治案例检验其边界。
 
 ---
 
@@ -239,6 +245,9 @@ updated: 2026-12-29
 > | [[Aesthetic Autonomy\|审美自主性]] | 概念 | 切断审美与真理认知、直接道德说教的绑缚，赋予艺术与美独立哲学地位。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 22–23, 39–41)]] |
 > | [[The Sublime\|崇高]] | 概念 | 区分数学的崇高与力学的崇高，揭示崇高唤醒主体超越感性的道德抵抗力。[[Argument_Hammermeister_2002_Cambridge_Ch02\|(Hammermeister, 2002, pp. 32–34)]] |
 > | [[Natural Beauty\|自然美]] | 概念 | 在《判断力批判》中与艺术美并重，后被阿多诺于黑格尔之后重新复活为非同一物的痕迹。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, p. 206)]] |
+> | [[Categorical Imperative\|绝对命令]] | 概念 | 确立无条件的最高道德法则，以普遍法则公式与人性目的公式支撑普遍人权与尊严伦理。[[Argument_Sandel_2009_AllenLane_Ch05\|(Sandel, 2009, pp. 119–123)]] |
+> | [[Autonomy and Heteronomy\|自律与他律]] | 概念 | 以自我立法界定真正的自由，区分理性自律与受自然因果、欲望及市场偏好支配的他律。[[Argument_Sandel_2009_AllenLane_Ch05\|(Sandel, 2009, pp. 108–110, 117)]] |
 > | [[Wight's Three Traditions of International Theory\|怀特国际理论三大传统]] | 理论 | 构成三大传统中与现实主义、理性主义并立的康德式世界主义道德传统。 |
+> | [[Kantian Ethics\|康德伦理学]] | 理论 | 以善良意志、义务动机、绝对命令与理念性原初契约建构反功利主义的义务论伦理与正义哲学。[[Argument_Sandel_2009_AllenLane_Ch05\|(Sandel, 2009, pp. 104–139)]] |
 > | [[Marc-Antoine Jullien\|马克-安托万·朱利安]] | 人物 | 启迪朱利安将启蒙理性与永久和平诉求转化为[[Transnational Education\|跨国教育]]比较观察表的行动蓝图。 |
 > | [[Theodor Adorno\|西奥多·W·阿多诺]] | 人物 | 批驳康德无利害愉悦却暗中复活其物自体、审美意象、自然美与启蒙成熟个体界定。[[Argument_Hammermeister_2002_Cambridge_Ch10\|(Hammermeister, 2002, pp. 194–195, 200, 205–206)]] |

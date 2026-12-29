@@ -6,15 +6,16 @@ aliases:
 summary: "以艺术和审美体验为媒介培育感性与理性和谐发展、推动人性趋向完善的教育理念，在 18 世纪德国由门德尔松率先系统衔接于心理学美学与古典主义人性论之间。"
 type: concept
 domain: "educational-philosophy"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 42
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/aesthetics
   - theme/enlightenment
 related_concepts:
   - "[[Philosophical Aesthetics]]"
+  - "[[Aesthetic Experience]]"
   - "[[Epistemology]]"
   - "[[Play Drive]]"
   - "[[Aesthetic Semblance]]"
@@ -22,6 +23,7 @@ related_concepts:
   - "[[Free Play]]"
   - "[[Phronesis]]"
   - "[[Felix Aestheticus]]"
+  - "[[Categorical Imperative]]"
   - "[[Aesthetic Truth]]"
   - "[[Judgment of Taste]]"
   - "[[Fine Art]]"
@@ -52,7 +54,8 @@ related_persons:
   - "[[Ernst Bloch]]"
   - "[[Georg Lukács]]"
   - "[[Herbert Marcuse]]"
-related_facts: []
+related_facts:
+  - "[[Critique of Judgment]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
@@ -62,7 +65,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-17
+updated: 2026-12-30
 ---
 
 ---
@@ -71,7 +74,7 @@ updated: 2026-12-17
 > 审美教育（Aesthetic Education）指借助艺术作品与审美愉悦引导个体实现感性与理性、身体与心灵和谐发展的实践教育学说。在 18 世纪德国[[Philosophical Aesthetics|哲学美学]]传统中，[[Moses Mendelssohn|摩西·门德尔松]]（Moses Mendelssohn）将理性主义形而上学的“宇宙完满”转化为以人性完善（human perfectability）为目标的心理美学，使艺术成为推进人性全面发展的教育工具，从而直接先导了[[Friedrich Schiller|席勒]]与[[Johann Wolfgang von Goethe|歌德]]的德国古典主义美育传统。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14, 19–20)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 以审美体验培育平衡感性感受力与清晰理性的全面之人。
+> - **含义** 以[[Aesthetic Experience|审美体验]]培育平衡感性感受力与清晰理性的全面之人。
 > - **用途** 解释哲学美学何以超越单纯的艺术品鉴或[[Epistemology|认识论]]辩护，转化为指向人的全面培养的实践教育学说。
 > - **边界** 在前[[Immanuel Kant|康德]]阶段，美育立足于人性完善的目的论与灵魂诸官能的和谐运作，尚未脱离“完满性（*perfection*）”这一传统形而上学范畴。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14, 19–20)]]
 
@@ -93,7 +96,7 @@ updated: 2026-12-17
 > | **核心媒介** | 艺术作品、优美形式与审美表象（*aesthetic semblance*） | 抽象概念、逻辑推论与科学公理体系 | 道德戒律、宗教信条与行为惩诫规范 |
 > | **官能机制** | 诸心智官能的[[Free Play\|自由游戏]]与轻柔谐调 | 依靠知性与理性归纳，排除感官干扰 | 诉诸[[Phronesis\|实践理性]]的意志律令，压制感官倾向 |
 > | **目标人格** | 感性丰赡与理性审慎平衡的全面之人（*[[Felix Aestheticus\|felix aestheticus]]*） | 擅长逻辑抽象但对感性麻木的偏颇个体 | 服从外在规范、克己复礼的道德主体 |
-> | **自由状态** | 摆脱利害与功利占有欲的无欲之乐 | 遵循逻辑必然性法则的严密思考 | 承担道德绝对命令责任的意志服从 |
+> | **自由状态** | 摆脱利害与功利占有欲的无欲之乐 | 遵循逻辑必然性法则的严密思考 | 承担道德[[Categorical Imperative\|绝对命令]]责任的意志服从 |
 
 ---
 
@@ -125,7 +128,7 @@ updated: 2026-12-17
 ---
 
 > [!concept-proposition] 命题二｜康德通过审美可传达性与道德象征，为美育确立从感官愉悦向道德习惯过渡的桥梁
-> **社会教化与道德习惯准备** [[Immanuel Kant|康德]]虽将[[Judgment of Taste|审美判断]]剥离出直接道德说教，却在《判断力批判》后半部通过社会可传达性与习惯性道德准备重新衔接了美与伦理教化。
+> **社会教化与道德习惯准备** [[Immanuel Kant|康德]]虽将[[Judgment of Taste|审美判断]]剥离出直接道德说教，却在《[[Critique of Judgment|判断力批判]]》后半部通过社会可传达性与习惯性道德准备重新衔接了美与伦理教化。
 
 > [!claim] Hammermeister, K. & Kant, I.
 > **从感官刺激到习惯性道德关切** 康德指出美在经验上只存在于社会之中，无外在目的的[[Fine Art|优美艺术]]能在自身合目的中促进心灵诸能力服务于社会交往的教化（*CJ*, §§41, 44）；更关键的是，时常涵泳于审美判断之中（以及“美是德性之善的象征”，*CJ*, §59），能够使人逐渐节制感官享乐、养成更多在道德观念中得其所乐的[[Habitus|习性]]，无需剧烈飞跃便平稳过渡至习惯性的道德关切（habitual moral interest）。这一方案直接构成了席勒 1793 年《奥古斯滕堡书简》与《审美教育书简》的理论起点，并在[[Johann Gottlieb Fichte|费希特]] 1794 年《论哲学中的精神与文字》关于艺术将个体性拓展为“普遍心意”（*Universalsinn*）以凝聚共同体的论述中得到回响。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 36–41, 221–222 n.18)]]

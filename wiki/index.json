@@ -6076,6 +6076,18 @@
     ]
   },
   {
+    "title": "Autonomy and Heteronomy",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Autonomy and Heteronomy.md",
+    "aliases": [
+      "自律与他律",
+      "他律",
+      "Heteronomy",
+      "康德式自律",
+      "Kantian Autonomy"
+    ]
+  },
+  {
     "title": "Axiology",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Axiology.md",
@@ -6202,6 +6214,16 @@
     "aliases": [
       "货物崇拜科学",
       "草包族科学"
+    ]
+  },
+  {
+    "title": "Categorical Imperative",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Categorical Imperative.md",
+    "aliases": [
+      "绝对命令",
+      "定言命令",
+      "定言律令"
     ]
   },
   {
@@ -28135,6 +28157,17 @@
       "Identitätsphilosophie",
       "同一哲学",
       "Philosophy of Identity"
+    ]
+  },
+  {
+    "title": "Kantian Ethics",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Kantian Ethics.md",
+    "aliases": [
+      "康德伦理学",
+      "康德道德哲学",
+      "Kant's Moral Philosophy",
+      "Kantian Moral Philosophy"
     ]
   },
   {
@@ -64614,6 +64647,11 @@
     "title": "Argument_Sandel_2009_AllenLane_Ch04",
     "type": "argument",
     "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch04.md"
+  },
+  {
+    "title": "Argument_Sandel_2009_AllenLane_Ch05",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch05.md"
   },
   {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",

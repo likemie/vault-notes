@@ -9,7 +9,7 @@ aliases:
 summary: "埃里克·曼格兹与马蒂厄·希尔格斯基于布迪厄场域理论构建的教育知识生产社会学分析框架。指出任何知识场域均受制于两套相互竞争的等级化原则：场域内部等级原则（学术自主极，追求知识内在价值、基础理论与同行承认）与场域外部等级原则（政治经济他律极，将知识视作服务于外部问责与经济增长的实用工具）。两套原则的力量对比决定了知识场域的相对自主性；PISA 的崛起标志着外部等级原则占据支配地位，导致学术知识生产日益从属于政治权力与新自由主义市场需求。"
 type: concept
 domain: "sociology-of-education"
-related_count: 22
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,9 +25,11 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Champ]]"
   - "[[Construct]]"
+  - "[[Autonomy and Heteronomy]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Areas of Knowledge]]"
   - "[[Rich and Thick Description]]"
+  - "[[Student Attitude]]"
   - "[[Policy Translation]]"
   - "[[Epistemology]]"
   - "[[Discourse]]"
@@ -38,6 +40,7 @@ related_concepts:
   - "[[Global Educational Policy Field]]"
   - "[[Learning Knowledge and Policy Knowledge]]"
   - "[[Governing by Numbers]]"
+  - "[[Knowledge Legitimacy]]"
   - "[[Document]]"
 related_theories: []
 related_methods:
@@ -53,13 +56,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-27
-updated: 2026-11-19
+updated: 2026-12-30
 ---
 
 ---
 
 > [!def] Dual Hierarchization Principles
-> 双重等级原则（Dual Hierarchization Principles）是教育[[Knowledge Production|知识生产]]社会学借用[[Pierre Bourdieu|皮埃尔·布迪厄]]（[[Pierre Bourdieu]]）[[Champ|场域]]理论，解构教育学术研究与政策干预关系的分析[[Construct|构念]]。该构念由埃里克·曼格兹与马蒂厄·希尔格斯（Mangez & Hilgers, 2012）提出，指任何特定的教育知识场域都受制于两个相对立的等级化原则：强调求真、基础理论与学术同行承认的**场域内部等级原则（自主极）**，以及强调工具效用、产出问责与服务国家治理需求的**场域外部等级原则（他律极）**。二者力量的动态平衡决定了教育知识场域的相对自主性。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, p. 73)]]
+> 双重等级原则（Dual Hierarchization Principles）是教育[[Knowledge Production|知识生产]]社会学借用[[Pierre Bourdieu|皮埃尔·布迪厄]]（[[Pierre Bourdieu]]）[[Champ|场域]]理论，解构教育学术研究与政策干预关系的分析[[Construct|构念]]。该构念由埃里克·曼格兹与马蒂厄·希尔格斯（Mangez & Hilgers, 2012）提出，指任何特定的教育知识场域都受制于两个相对立的等级化原则：强调求真、基础理论与学术同行承认的**场域内部等级原则（自主极）**，以及强调工具效用、产出问责与服务国家治理需求的**场域外部等级原则（[[Autonomy and Heteronomy|他律]]极）**。二者力量的动态平衡决定了教育知识场域的相对自主性。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, p. 73)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 阐明教育知识生产始终处于学术自律与外部政治经济力量持续博弈的权力斗争空间。
@@ -79,7 +82,7 @@ updated: 2026-11-19
 > | **典型知识形态** | 基础理论建构、概念澄明、教育哲学思辨、长周期质性[[Rich and Thick Description\|深描]] | 测量统计模型、指标监控数据库、政策咨询报告、干预工具箱 |
 > | **合法性评价主体** | 独立的学者同行评议共同体与学术专业学会 | 政府教育行政官僚、跨国组织技术官僚、智库与赞助财团 |
 > | **学术资本形态** | 象征性学术声望、同行推崇与理论典范创立 | 课题经费资助额度、政府决策采纳批示、媒体曝光率与引用排名 |
-> | **对待 PISA 的态度** | 质疑测评的去背景化假设，批判数据对教育复杂性的简化 | 视测评为科学循证的客观金标准，积极承接二次分析与[[Policy Translation\|政策转译]] |
+> | **对待 PISA 的[[Student Attitude\|态度]]** | 质疑测评的去背景化假设，批判数据对教育复杂性的简化 | 视测评为科学循证的客观金标准，积极承接二次分析与[[Policy Translation\|政策转译]] |
 
 ---
 
@@ -105,7 +108,7 @@ updated: 2026-11-19
 > | [[Global Educational Policy Field]] | Concept | 双重等级原则发生跨国对抗的具体政策与学术场域。 |
 > | [[Learning Knowledge and Policy Knowledge]] | Concept | 知识场域内部原则与外部原则分化在认知产出形态上的直接体现。 |
 > | [[Evidence-Based Policy-Making]] | Concept | 外部等级原则用于剥夺内部原则自主性的核心话语旗帜。 |
-> | [[Governing by Numbers]] | Concept | 外部等级原则重塑知识合法性评价标准的技术载体。 |
+> | [[Governing by Numbers]] | Concept | 外部等级原则重塑[[Knowledge Legitimacy\|知识合法性]]评价标准的技术载体。 |
 > | [[Pierre Bourdieu]] | Person | 场域理论、资本理论与自主性/他律性区分的思想创始人。 |
 
 ---

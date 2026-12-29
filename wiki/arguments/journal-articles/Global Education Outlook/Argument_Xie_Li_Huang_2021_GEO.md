@@ -85,6 +85,7 @@ related_concepts:
   - "[[Organizational Legitimacy]]"
   - "[[Positivism]]"
   - "[[Dual Hierarchization Principles]]"
+  - "[[Autonomy and Heteronomy]]"
   - "[[Symbolic Capital]]"
   - "[[Ontology]]"
   - "[[Epistemic Stances]]"
@@ -104,6 +105,7 @@ related_theories:
   - "[[Governing at a Distance]]"
   - "[[Human Capital Theory]]"
   - "[[OECD Modes of Governance]]"
+  - "[[Utilitarianism]]"
   - "[[Pluri-Scalar Governance]]"
   - "[[Educational Governance Framework]]"
   - "[[Orientalism]]"
@@ -155,14 +157,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-26
-updated: 2026-12-29
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Xie_Li_Huang_2021_GEO"
 argument_key: "Argument_Xie_Li_Huang_2021_GEO"
 argument_display_title: "全球药方还是特洛伊木马? PISA的教育政策效应批判——一份基于教育政策社会学视角的文献报告"
 argument_kind: "journal-article"
-argument_related_count: 122
+argument_related_count: 124
 argument_related_level: 12
 argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
@@ -379,7 +381,7 @@ issuing_organization: ""
 
 > [!factors] 决定国家政策回应强度的四个关键中介条件
 > - **成绩落差与心理预期** 自我感知位次与实际测评排名之间的落差幅度。传统教育强国遭遇意外挫败（如德国）释放出最强烈的危机冲击；而对教育问题早有广泛共识的国家（如美国）则呈现明显的脱敏效应（Dobbins & Martens, 2010）。
-> - **文化传统与教育哲学** 本土主流教育价值观对技术功利主义的抵御能力。具有深厚人文主义全人教育传统的国家（如法国、丹麦）倾向于坚守文化例外，对跨国标准化技能测试保持高度怀疑（Pons, 2016）。
+> - **文化传统与教育哲学** 本土主流教育价值观对技术[[Utilitarianism|功利主义]]的抵御能力。具有深厚人文主义全人教育传统的国家（如法国、丹麦）倾向于坚守文化例外，对跨国标准化技能测试保持高度怀疑（Pons, 2016）。
 > - **[[Geopolitics|地缘政治]]地位与资本储量** 主权国家在国际体系中拥有的综合资本积累。超级大国或核心国家（如美国）凭借雄厚的地缘政治与经济资本，能够有效缓冲超国家组织的同构压力，维系政策自足性（Dobbins & Martens, 2010）。
 > - **国内政治生态与政权稳定性** 执政联盟的意识形态取向与中央政治稳定性。信奉新自由主义的政党（如法国萨科齐内阁、匈牙利自由民主党）积极利用数据推行紧缩与问责改革；而频繁更迭内阁的国家（如意大利十年换五任部长）往往难以维系持续实质性变革（Damiani, 2016）。
 
@@ -449,7 +451,7 @@ issuing_organization: ""
 > - **新制度主义世界社会理论：[[Global Testing Culture\|全球考试文化]]与制度脱节**
 >   约翰·迈耶与布赖恩·罗恩（Meyer & Rowan, 1977, 2006）的世界社会理论阐明，二战后主权国家对现代学校体制的接纳是理性主义世界文化全球扩散的产物，超越了单一工业化技术环境的解释范畴。PISA 的[[Organizational Legitimacy|制度合法性]]正是[[Global Testing Culture|全球考试文化]]制度化的产物（Ahsan & Smith, 2016）。该文化信奉[[Positivism|实证主义]]、个体主义与新自由主义问责。参与 PISA 成为主权国家确立自身现代性合法地位的仪式性要求，进而诱发了国家正式政策修辞与学校实际教学之间的深层制度脱节（Decoupling）。
 > - **场域与资本理论：全球教育政策场域与统计测量资本**
->   皮埃尔·布迪厄（Bourdieu, 1998）的场域理论弥补了传统分析只关注国家内部的局限。[[Bob Lingard|鲍勃·林加德]]与肖恩·罗沃尔（Lingard & Rawolle, 2011）据此提炼出相对自主的[[Global Educational Policy Field|全球教育政策场域]]；埃里克·曼格兹与马蒂厄·希尔格斯（Mangez & Hilgers, 2012）则进一步提炼出[[Dual Hierarchization Principles|双重等级原则]]，揭示 PISA 如何驱动外部他律原则压倒内部学术自律原则。经合组织通过制造跨国可通约指标积聚了巨额的统计测量资本与[[Symbolic Capital|象征资本]]，进而演化为跨国教育仲裁者。主权国家自身的综合资本储量（地缘政治地位、经济与人力资本）则构成其抵御超国家场域支配力量的关键防护层。
+>   皮埃尔·布迪厄（Bourdieu, 1998）的场域理论弥补了传统分析只关注国家内部的局限。[[Bob Lingard|鲍勃·林加德]]与肖恩·罗沃尔（Lingard & Rawolle, 2011）据此提炼出相对自主的[[Global Educational Policy Field|全球教育政策场域]]；埃里克·曼格兹与马蒂厄·希尔格斯（Mangez & Hilgers, 2012）则进一步提炼出[[Dual Hierarchization Principles|双重等级原则]]，揭示 PISA 如何驱动外部[[Autonomy and Heteronomy|他律]]原则压倒内部学术自律原则。经合组织通过制造跨国可通约指标积聚了巨额的统计测量资本与[[Symbolic Capital|象征资本]]，进而演化为跨国教育仲裁者。主权国家自身的综合资本储量（地缘政治地位、经济与人力资本）则构成其抵御超国家场域支配力量的关键防护层。
 > - **生命政治与治理术理论：全景敞视式数字凝视与身体规训**
 >   米歇尔·福柯（Foucault, 1976）的治理术与生命政治分析将视线引向微观权力。PISA 构建起现代全球治理的全景敞视机制，通过远距离的数据可见性与排名技术，对参测国施加无所不在的外部凝视。这种数目化规训深入重塑了学校与个体的生存心态，构成了“全球眼”（Global Eye）对“受教身体”（Tutorable Body）的跨尺度折叠控制。[[Norman Fairclough|诺曼·费尔克拉夫]]（Fairclough, 1998）的[[Critical Discourse Analysis|批判性话语分析]]（Critical [[Discourse Analysis]], CDA）与戴维·科森（Corson, 1995）的话语权力研究进一步揭示，大众媒体与官方报告通过中立化语言将新自由主义权力关系自然化，掩盖了边缘群体的实质失语。
 

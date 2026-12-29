@@ -9,7 +9,7 @@ aliases:
 summary: "研究规划中的边界管理概念，指将研究课题收窄到可管理的比例以实现严谨性和可操作性，涉及范围限定、边界设定和窄聚焦策略"
 type: concept
 domain: "research-methodology"
-related_count: 22
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Fitness for Purpose]]"
   - "[[Variable]]"
   - "[[Independent Variable]]"
+  - "[[Autonomy and Heteronomy]]"
   - "[[Rich and Thick Description]]"
   - "[[Reliability]]"
   - "[[Document]]"
@@ -41,6 +42,7 @@ related_persons:
   - "[[Keith Morrison]]"
 related_facts:
   - "[[Achieve]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[The Royal Society]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06]]"
@@ -49,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-20
-updated: 2026-11-21
+updated: 2026-12-30
 ---
 
 ---
@@ -88,11 +90,11 @@ updated: 2026-11-21
 > - **设定清晰边界** 没有边界的课题会在任何地方漫游，实际上哪里也去不了。如果边界不能清晰且毫不含糊地设定，研究者应重新评估选题可行性。
 > - **限定[[Variable|变量]]与理论范围** 聚焦一到两种核心理论，限定明确的[[Independent Variable|自变量]]范围，针对特定年龄段或特定经验类型的群体，避免全面铺摊导致失控。
 > - **对可用时间保持现实** 严格评估在限定工期内能切实完成的工作量，将时间约束作为划定研究边界的硬性标尺。
-> - **可行性约束枢纽** 范围管理构成[[Research Practicability|研究可行性]]评估的核心约束维度，通过严控时空与对象规模确保研究在既定资源下扎实落地。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06|(Cohen et al., 2011, p. 91)]]
+> - **可行性约束枢纽** 范围管理构成[[Research Practicability|研究可行性]]评估的核心约束维度，通过严控时空与对象规模确[[Recommendation-Based Graduate Admission System|保研]]究在既定资源下扎实落地。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06|(Cohen et al., 2011, p. 91)]]
 
 > [!case] 小样本窄聚焦与宏观范围扩展经典案例
 > - **Axline (1964)：一个孩子的革命性研究** 弗吉尼亚·阿克斯莱恩在 *Dibs in Search of Self* 中研究游戏治疗（Play Therapy）对一名儿童 Dibs 的修复效果，样本仅为**一个孩子**。通过深度个案追踪，详细展示了游戏治疗如何帮助情感受创儿童重建自我意识和人际能力，成为心理治疗与教育领域的划时代经典。
-> - **Piaget (1932)：少数几个孩子的理论革命** [[Jean Piaget|让·皮亚杰]]在 *The Moral Judgement of the Child* 中研究儿童道德判断的发展，样本仅为**少数几个孩子**。他通过[[In-depth Interview|深度访谈]]与对游戏规则的细致观察，构建了从他律道德到自律道德的发展阶段理论，深刻影响了 20 世纪发展心理学与教育学。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06|(Cohen et al., 2011, p. 93)]]
+> - **Piaget (1932)：少数几个孩子的理论革命** [[Jean Piaget|让·皮亚杰]]在 *The Moral Judgement of the Child* 中研究儿童道德判断的发展，样本仅为**少数几个孩子**。他通过[[In-depth Interview|深度访谈]]与对游戏规则的细致观察，构建了从[[Autonomy and Heteronomy|他律]]道德到自律道德的发展阶段理论，深刻影响了 20 世纪发展心理学与教育学。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06|(Cohen et al., 2011, p. 93)]]
 > - **Price (1961)：从单刊物理合订本到跨学科总体数据库的范围推演** 德里克·德索拉·普莱斯最初将研究范围限定在书房内 28 堆[[The Royal Society|皇家学会]]《哲学汇刊》（*Philosophical Transactions*，1665–1950），测算出厚度翻倍的经验周期；随后系统将研究范围扩展至跨学科期刊总量、科研人员规模以及文摘数据库，验证了指数增长在宏观尺度上的普适性。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, Ch. 7, p. 161)]]
 
 > [!logic-map]- 课题窄化与方法严谨性的因果链条

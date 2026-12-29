@@ -6,7 +6,7 @@ aliases:
 summary: "教师在复杂、非线性的教学情境中整合研究证据、伦理标准、教育学原则与实践经验做出决策的核心专业能力，是 EIP 多源整合的枢纽与抵御技术官僚主义去专业化的关键防线。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 136
+related_count: 137
 related_level: 13
 related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Commensuration]]"
   - "[[Professional Capital]]"
+  - "[[Autonomy and Heteronomy]]"
   - "[[Instructional Design]]"
   - "[[Bildung]]"
   - "[[Alienation]]"
@@ -162,7 +163,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-05-03
-updated: 2026-12-21
+updated: 2026-12-30
 ---
 
 ---
@@ -197,7 +198,7 @@ updated: 2026-12-21
 > | **决策检验标准** | 实践反思循环与定性定量证据的[[Triangulation\|三角验证]] | 外部考核指标达成度与方案依从度（Fidelity） | 自我感觉良好与无冲突维持 |
 
 > [!term] 核心辨析点
-> - **专业判断与技术官僚问责** 前者强调基于[[Professional Capital|专业资本]]的自律审议，后者依赖基于量化排行的他律问责。
+> - **专业判断与技术官僚问责** 前者强调基于[[Professional Capital|专业资本]]的自律审议，后者依赖基于量化排行的[[Autonomy and Heteronomy|他律]]问责。
 > - **专业判断在 [[Evidence-Informed Practice\|EIP]] 中的位置** EIP 将专业判断置于决策的核心枢纽位置，统筹研究证据、系统层面数据与课堂数据，拒绝单维主导。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 129)]]
 
 ---

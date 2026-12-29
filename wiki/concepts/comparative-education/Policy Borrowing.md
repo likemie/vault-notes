@@ -7,7 +7,7 @@ aliases:
 summary: "教育改革选择性参照外部政策经验并在本地重新解释、合法化和变形的过程，是比较教育分析跨国改革流动的核心概念"
 type: concept
 domain: "comparative-education"
-related_count: 154
+related_count: 156
 related_level: 15
 related_stars: "💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -78,6 +78,7 @@ related_concepts:
   - "[[Academic-Administrator Entrepreneurs]]"
   - "[[Liberation Theology]]"
   - "[[Representational Knowledge]]"
+  - "[[Categorical Imperative]]"
   - "[[South-South Cooperation]]"
   - "[[Concept Mapping]]"
   - "[[Pre-Transfer Agency]]"
@@ -101,6 +102,7 @@ related_theories:
   - "[[Governing at a Distance]]"
   - "[[Autopoiesis]]"
   - "[[Orientalism]]"
+  - "[[Utilitarianism]]"
   - "[[Modernization Theory]]"
   - "[[Network Society]]"
   - "[[Transitology]]"
@@ -182,7 +184,7 @@ related_arguments:
 confidence: high
 status: stable
 created: '2026-05-01'
-updated: 2026-12-19
+updated: 2026-12-30
 ---
 
 ---
@@ -358,7 +360,7 @@ updated: 2026-12-19
 > **[[Disciplinary Institutionalization|学科建制]]双轨与浅层借用批判** 探讨欧洲比较教育在英德建制模式中对政策借用展现出的深层学术分歧，以及当代国际测评热潮下航海隐喻对浅层去情境借用的认识论捍卫。
 
 > [!claim] [[Wolfgang Mitter|Mitter, W.]]
-> **德英双轨传统中实务借用与价值反思的建制分野** 米特指出，欧洲比较教育学科史上长期存在德英双轨传统的深刻分歧：英国传统（自萨德勒[[Office of Special Inquiries and Reports|特别查询与报告办公室]]至伦敦大学 IOE）面向专业实践、政策借用与国别实务对比，将为国家决策与教育实务提供直接借鉴作为核心[[Knowledge Production|知识生产]]目标；相反，德国传统牢固依附于[[Allgemeine Pädagogik|普通教育学]]母体与教化哲学，将比较教育界定为兼顾形而上学价值反思与历史发生学解释的[[Comparative Education as a Cross-Sectional Area|交叉领域]]，长期对功利主义的直接政策借用保持警惕与学术距离。直到 20 世纪末，伴随全球跨学科网络扩张，两轨传统才在超学科攻关中走向历史性消解。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 89, 97–98)]]
+> **德英双轨传统中实务借用与价值反思的建制分野** 米特指出，欧洲比较教育学科史上长期存在德英双轨传统的深刻分歧：英国传统（自萨德勒[[Office of Special Inquiries and Reports|特别查询与报告办公室]]至伦敦大学 IOE）面向专业实践、政策借用与国别实务对比，将为国家决策与教育实务提供直接借鉴作为核心[[Knowledge Production|知识生产]]目标；相反，德国传统牢固依附于[[Allgemeine Pädagogik|普通教育学]]母体与教化哲学，将比较教育界定为兼顾形而上学价值反思与历史发生学解释的[[Comparative Education as a Cross-Sectional Area|交叉领域]]，长期对[[Utilitarianism|功利主义]]的直接政策借用保持警惕与学术距离。直到 20 世纪末，伴随全球跨学科网络扩张，两轨传统才在超学科攻关中走向历史性消解。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 89, 97–98)]]
 
 > [!claim] [[Wolfgang Mitter|Mitter, W.]]
 > **坚守航海隐喻以抵御大规模测评驱动的浅层借用风险** 米特警示，经合组织等机构主持的大规模跨国测评（PISA）引发了全球范围内的技术官僚政策对标与速成借用狂热，导致大量缺乏严格历史哲学训练的实务人员涌入，使比较教育面临失去其认识论身份的巨大危险。比较学者在政策咨询中必须坚守“航海隐喻”——仅提供关于可能航线与潜在暗礁风险的审慎评估，坚决拒绝对决策实施直接干预或充当浅层“最佳实践”政策借用的批发商；学科唯有依托两个世纪以来在历史哲学考证与制度文化[[Rich and Thick Description|深描]]中筑就的学术基石，方能有效抵御功利主义浅层借用对批判启蒙精神的侵蚀。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 95–96, 98–99)]]
@@ -398,7 +400,7 @@ updated: 2026-12-19
 > | **工具性借用与情境冲突** | 地缘竞争焦虑驱动工具性借鉴，常因本土历史文化防护引发体制排异或忽略源系统隐性副作用 | 地缘危机恐慌期、国际测评驱动的赶超式改革或双向错位借用语境 | Sadler; Klerides; [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]]; [[Argument_Zhao_2018_TeachersCollegePress_Ch04\|Zhao (2018, Ch. 4)]] |
 > | **外部化合法化与政治修辞** | 操纵国际高声望话语进行外化论证，以合法化既有的本土政治议程 | 内部争议性大、需要寻求外部共识背书的决策 | Steiner-Khamsi; Klerides; Kaloyannaki & Kazamias; Grey & Morris; [[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a)]]; [[Argument_Grek_2009_JEdPolicy\|Grek (2009)]] |
 > | **流动转译与形态变异** | 政策元素在转移中必然经历本地转译，在微观权力作用下产生实践变形 | 跨国政策移植的落地与实施阶段 | Cowen; Schriewer; Klerides |
-> | **合法化功能与行政强力边界** | 借用话语作为合法化策略，在政府拥有绝对命令权力的语境下面临失效 | 政治环境剧变、强制性行政权力接管时期 | Yan & Morris |
+> | **合法化功能与行政强力边界** | 借用话语作为合法化策略，在政府拥有[[Categorical Imperative\|绝对命令]]权力的语境下面临失效 | 政治环境剧变、强制性行政权力接管时期 | Yan & Morris |
 > | **数据基础设施与拓扑装配** | 跨尺度数据流动与算法通约取代单一文本借用，将外部基准折叠进微观教学 | 大规模数据监测普及、数字化治理与联邦多级体制 | [[Argument_Hartong_2018_GSE\|Hartong (2018)]] |
 > | **建制双轨与浅层借用批判** | 德英建制双轨体现政策借用与哲学反思分野，航海隐喻抵御浅层速成借用 | 跨国学科史制度比较、国际测评政策咨询与认识论反思 | [[Wolfgang Mitter\|Mitter, W.]] |
 > | **全球化四维响应批判** | 突破自愿对称假定，将主动接受、草根抵制、文化恢复与强制再生产纳入统一框架，揭示后社会主义转型中的不平等借用 | 全球化下南北非对称教育扩散、后社会主义转型与本土抵抗 | [[Val D. Rust\|Rust, V. D.]], Johnstone, B. & Allaf, C.; [[Argument_Silova_2009_EE\|Silova (2009)]] |

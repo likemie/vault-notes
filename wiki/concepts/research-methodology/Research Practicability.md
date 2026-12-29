@@ -8,7 +8,7 @@ aliases:
 summary: "研究规划的实操评估概念，涵盖研究准入、研究者自身、时间、资源、研究影响力和研究范围六个约束维度，以及对应的九项自检清单，确保研究在实际约束下可以完成"
 type: concept
 domain: "research-methodology"
-related_count: 20
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,7 +29,9 @@ related_concepts:
   - "[[Student Motivation]]"
   - "[[Variable]]"
   - "[[Independent Variable]]"
+  - "[[Autonomy and Heteronomy]]"
   - "[[Creativity]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods:
   - "[[Longitudinal Study]]"
@@ -45,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-19
-updated: 2026-11-11
+updated: 2026-12-30
 ---
 
 > [!def] Research Practicability
@@ -115,7 +117,7 @@ updated: 2026-11-11
 > 如果要研究学生生物学学习动机，不仅涉及识别大量自[[Variable\|变量]]，还需处理可能的数据过载，并确保所有动机理论都被纳入——这迅速失控，成为不可能完成的任务。正确的做法是：处理一到两种动机理论，限定明确的[[Independent Variable\|自变量]]范围，针对特定年龄段或特定经验类型的学生。
 
 > [!success] 小样本窄聚焦的成功案例
-> Axline (1964) 在 *Dibs in Search of Self* 中研究了游戏治疗（play therapy）对一名儿童 Dibs 的修复和治疗效果，样本仅为一个孩子，成为心理治疗和教育领域的经典。Piaget (1932) 在 *The Moral Judgement of the Child* 中研究了儿童道德判断的发展，样本仅为少数几个孩子，通过[[In-depth Interview\|深度访谈]]和对游戏规则的细致观察，提出了从他律道德到自律道德的发展阶段模型，深刻影响了整个20世纪的发展心理学和教育学。两个案例共同说明：小样本、窄聚焦的研究可以产生卓越的成果。窄聚焦使深层理解成为可能，窄聚焦不意味着浅薄，恰恰相反（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06\|Cohen et al., 2011, Ch.6]]）。
+> Axline (1964) 在 *Dibs in Search of Self* 中研究了游戏治疗（play therapy）对一名儿童 Dibs 的修复和治疗效果，样本仅为一个孩子，成为心理治疗和教育领域的经典。Piaget (1932) 在 *The Moral Judgement of the Child* 中研究了儿童道德判断的发展，样本仅为少数几个孩子，通过[[In-depth Interview\|深度访谈]]和对游戏规则的细致观察，提出了从[[Autonomy and Heteronomy|他律]]道德到自律道德的发展阶段模型，深刻影响了整个20世纪的发展心理学和教育学。两个案例共同说明：小样本、窄聚焦的研究可以产生卓越的成果。窄聚焦使深层理解成为可能，窄聚焦不意味着浅薄，恰恰相反（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06\|Cohen et al., 2011, Ch.6]]）。
 
 ---
 
@@ -128,6 +130,6 @@ updated: 2026-11-11
 4. 研究者是否具备合适的人格、特征、经验和人际能力？
 5. 研究者在该领域是否有足够的经验、技能和专长？
 6. 是否能获得专业、有见识的指导？
-7. 该主题是否能在研究期间维持研究者的兴趣、[[Creativity|创造力]]和积极态度？
+7. 该主题是否能在研究期间维持研究者的兴趣、[[Creativity|创造力]]和积极[[Student Attitude|态度]]？
 8. 研究是否能对实践产生影响？如果不能，它为何仍然重要？
 9. 研究的边界是否清晰、现实且可管理？

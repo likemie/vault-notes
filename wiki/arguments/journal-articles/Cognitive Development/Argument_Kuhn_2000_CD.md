@@ -29,6 +29,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Areas of Knowledge]]"
   - "[[Pure Evaluation]]"
+  - "[[Categorical Imperative]]"
   - "[[Multiplicity]]"
   - "[[Cognitive Inhibition]]"
 related_theories:
@@ -47,16 +48,16 @@ sources:
 part_of:
 status: active
 created: 2026-08-16
-updated: 2026-10-26
+updated: 2026-12-30
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kuhn_2000_CD"
 argument_key: "Argument_Kuhn_2000_CD"
 argument_display_title: "The development of epistemological understanding"
 argument_kind: "journal-article"
-argument_related_count: 19
-argument_related_level: 1
-argument_related_stars: "⭐"
+argument_related_count: 20
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
 journal: Cognitive Development
 book_title: ""
@@ -228,7 +229,7 @@ issuing_organization: ""
 > - **价值观领域的出人意料之难** 虽然审美曾被推测为最难达到评价论的领域，但数据表明，部分个体即使在事实和审美上达到了评价论，在价值观上依然死守多元论或绝对论（如 MEEE 模式，价值观仍为多元论；而绝对论在价值观的滞留比例也出奇地高）。价值观成为了认知成熟道路上最顽固的绊脚石。
 
 > [!warrant]- 推理桥梁
-> 事实领域本就内建了经验检验的规则，因此即便一度陷入主观的多元泥潭，个体也能凭借科学实证的逻辑将客观标准重新迎回。然而在价值观（如撒谎是否正确）领域，一旦权威的绝对命令被消解为个人观点，个体就极容易受到当代社会宽容（Tolerance）与互不干涉文化思潮的裹挟，畏缩于利用理性论辩去判断不同道德立场的高下，最终停滞于相对主义。
+> 事实领域本就内建了经验检验的规则，因此即便一度陷入主观的多元泥潭，个体也能凭借科学实证的逻辑将客观标准重新迎回。然而在价值观（如撒谎是否正确）领域，一旦权威的[[Categorical Imperative|绝对命令]]被消解为个人观点，个体就极容易受到当代社会宽容（Tolerance）与互不干涉文化思潮的裹挟，畏缩于利用理性论辩去判断不同道德立场的高下，最终停滞于相对主义。
 
 ---
 
