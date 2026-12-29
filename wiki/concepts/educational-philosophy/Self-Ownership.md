@@ -65,9 +65,9 @@ updated: 2026-12-29
 > [!ref-table] 自我所有权的道德连续体（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, p. 66]]）
 > | 自我所有权对象 | 遭到剥夺时的对应形态 |
 > |---|---|
-> | **人格（person）** | 奴役（slavery） |
-> | **劳动（labor）** | 强迫劳动（forced labor） |
-> | **劳动果实（fruits of labor）** | 征税（taxation） |
+> | **人格** | 奴役 |
+> | **劳动** | 强迫劳动 |
+> | **劳动果实** | 征税 |
 
 ---
 
@@ -116,4 +116,4 @@ updated: 2026-12-29
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]以“我们拥有自己吗”为主线，梳理自我所有权从征税批判到器官买卖、协助自杀与自愿食人案的逻辑延伸与困境。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]以我们是否拥有自己为主线，梳理自我所有权从征税批判到器官买卖、协助自杀与自愿食人案的逻辑延伸与困境。

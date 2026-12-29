@@ -5,6 +5,10 @@
       "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md"
     },
     {
+      "basename": "Argument_Sandel_2009_AllenLane_Ch03",
+      "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+    },
+    {
       "basename": "Argument_Sandel_2009_AllenLane_Ch01",
       "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch01.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Peng_2024_JES",
       "path": "wiki/arguments/journal-articles/Journal of Educational Studies/Argument_Peng_2024_JES.md"
-    },
-    {
-      "basename": "Argument_Benner_2024_JECNUES",
-      "path": "wiki/arguments/journal-articles/Journal of East China Normal University (Educational Sciences)/Argument_Benner_2024_JECNUES.md"
     }
   ],
   "omittedPaths": [],

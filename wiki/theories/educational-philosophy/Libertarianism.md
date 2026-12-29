@@ -59,7 +59,7 @@ updated: 2026-12-29
 > - **提出者与原始文本** 作为系统学说兴起于 20 世纪中叶反对福利国家的思想浪潮。奥地利裔经济学家兼哲学家弗里德里希·哈耶克（Friedrich A. Hayek）于《自由宪章》（*The Constitution of Liberty*, 1960）奠定反强制平等论调；美国经济学家[[Milton Friedman|米尔顿·弗里德曼]]（Milton Friedman）于《资本主义与自由》（*Capitalism and Freedom*, 1962）系统批判强制养老金、最低工资、反就业歧视法与职业许可；美国哲学家[[Robert Nozick|罗伯特·诺齐克]]（Robert Nozick）于《无政府、国家与乌托邦》（*Anarchy, State, and Utopia*, 1974）给出最系统的哲学辩护。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 61–63)]]
 > - **原初问题** 20 世纪福利国家普遍推行收入再分配、社会保障、市场管制与家长主义立法，自由至上主义追问这些政策究竟属于正当公共治理，还是以善意名义侵犯个体自由。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 60–62)]]
 > - **理论资源与材料** 结合[[Varieties of Capitalism|自由市场经济]]学对自愿契约的分析、个人权利优先的规范前提，以及罗宾汉征税、迈克尔·乔丹（Michael Jordan）与威尔特·张伯伦（Wilt Chamberlain）球星票房等思想实验，揭示强制干预如何破坏自愿交换。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 59–65)]]
-> - **形成路径** 从“每个人拥有自身、劳动及其劳动果实”这一[[Self-Ownership|自我所有权]]公理出发，把正义判准由分配结果转向持有起源与转让程序，进而将一切超出[[Minimal State|最小国家]]职权的税收与规制界定为不正当强制。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 62–66)]]
+> - **形成路径** 从每个人拥有自身、劳动及其劳动果实这一[[Self-Ownership|自我所有权]]公理出发，把正义判准由分配结果转向持有起源与转让程序，进而将一切超出[[Minimal State|最小国家]]职权的税收与规制界定为不正当强制。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 62–66)]]
 
 > [!dev-timeline] 理论版本与贡献
 > - **1960 — 福利国家批判起点** 哈耶克在《自由宪章》（Hayek, 1960）中主张，任何试图人为制造更大经济平等的举措都必然伴随强制并破坏自由社会。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 61)]]
@@ -119,7 +119,7 @@ updated: 2026-12-29
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 揭示功利主义忽略个体权利的盲区，以及阐明自由市场支持者反对强制再分配与家长主义立法的权利论根基。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 59–62, 69)]]
 > - **成立条件** 高度依赖两个难以核实的假设：现实财产的初始持有未受历史强占与奴役污染，且个人对其天赋与所处时代的社会回报享有完全[[Moral Desert|道德应得]]。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 63, 69)]]
-> - **解释不足** 当面对“天赋与时代机遇属于运气”的反驳时，该理论难以仅凭个人努力证明巨额市场回报的道德应得性；同时在器官买卖、协助自杀与自愿食人等极端案例中，坚持无限制自我所有权会导出多数人难以接受的道德后果。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 69–74)]]
+> - **解释不足** 当面对天赋与时代机遇属于运气的反驳时，该理论难以仅凭个人努力证明巨额市场回报的道德应得性；同时在器官买卖、协助自杀与自愿食人等极端案例中，坚持无限制自我所有权会导出多数人难以接受的道德后果。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 69–74)]]
 > - **转化困难** 在现实社会中追查数代以前资产取得是否清白极为困难，导致历史正义矫正条款在操作层面高度模糊。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 63)]]
 > - **不能直接推出** 现代社会中赞成堕胎自由、同性伴侣权利、器官交易或绝症协助自杀的立场，常诉诸身体自主、尊严或同情，不能直接等同于彻底接受自由至上主义的财产所有权逻辑。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 70–74)]]
 
