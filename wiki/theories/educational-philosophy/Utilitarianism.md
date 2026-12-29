@@ -10,22 +10,36 @@ aliases:
 summary: "以最大化整体幸福与效用作为道德与立法最高准则的规范伦理理论，包含边沁的数量功利主义与密尔的质量修正，为分析公共政策与教育分配中的福利权衡、个体权利张力和价值通约难题提供框架。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 0
-theory_related_level: 0
-theory_related_stars: "☆"
-theory_related_color: "#e5e7eb"
+theory_related_count: 14
+theory_related_level: 1
+theory_related_stars: "⭐"
+theory_related_color: "#dbeafe"
 tags:
   - theory/utilitarianism
   - theme/justice
   - theme/political-philosophy
   - theme/moral-reasoning
-related_concepts: []
+related_concepts:
+  - "[[Harm Principle]]"
+  - "[[Research Question]]"
+  - "[[Discourse]]"
+  - "[[Commensuration]]"
+  - "[[Total Society]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Philosophical Analysis in Education]]"
+  - "[[Cost-Benefit Analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Immanuel Kant]]"
+  - "[[Aristotle]]"
+  - "[[Jeremy Bentham]]"
+  - "[[John Stuart Mill]]"
+  - "[[Michael Sandel]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -37,8 +51,8 @@ updated: 2026-12-29
 > [!theory-position] 理论定位
 > - **解释对象** 个人道德抉择、法律制度设计与公共政策评估中的正当性标准，核心关注行为与制度产生的整体福利后果。
 > - **理论问题** 面对复杂的利益冲突与制度选择，如何确立一套不依赖抽象自然权利或传统习俗、可供计算与比较的道德与立法基准。
-> - **理论类型** 后果主义规范伦理理论与政治哲学分析框架。
-> - **知识位置** 起源于英国启蒙与法律改革传统，与基于义务和不可侵犯权利的道义论（如[[Immanuel Kant|康德]]伦理学）及基于德性与目的的社群主义／亚里士多德传统形成正义理论的三足对立。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 33–34)]]
+> - **理论类型** 后果主义规范伦理理论与政治[[Philosophical Analysis in Education|哲学分析]]框架。
+> - **知识位置** 起源于英国启蒙与法律改革传统，与基于义务和不可侵犯权利的道义论（如[[Immanuel Kant|康德]]伦理学）及基于德性与目的的社群主义／[[Aristotle|亚里士多德]]传统形成正义理论的三足对立。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 33–34)]]
 
 > [!claim] 核心判断
 > 道德与立法的最高原则在于最大化效用，即让共同体整体中快乐超过痛苦的净余额达到最大；任何行为、法律或政策的正当性，都取决于它在多大程度上增进整体幸福并减少痛苦。这一原则由[[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）以纯粹数量化的形式奠定，后由[[John Stuart Mill|约翰·斯图亚特·密尔]]（John Stuart Mill）通过长远效用与快乐的质性区分加以修正。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34, 48–56)]]
@@ -52,7 +66,7 @@ updated: 2026-12-29
 > - **形成路径** 从个体趋乐避苦的普遍倾向出发，将共同体界定为由全体成员加总构成的“虚构团体”（fictitious body），从而把个体追求快乐的逻辑推广为立法者权衡社会总收益与总成本的公共决策原则，并主张一切道德争辩归根结底都隐含对效用原则的援引。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–35)]]
 
 > [!dev-timeline] 理论版本与贡献
-> - **1789 — 古典数量功利主义** [[Jeremy Bentham|边沁]]发表《道德与立法原理导论》，提出以单一快乐与痛苦尺度衡量一切偏好，将道德打造为可供计算的科学，并据此设计[[Panopticism|圆形监狱]]与自负盈亏的济贫院方案。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–37)]]
+> - **1789 — 古典数量功利主义** [[Jeremy Bentham|边沁]]发表《道德与立法原理导论》，提出以单一快乐与痛苦尺度衡量一切偏好，将道德打造为可供计算的科学，并据此设计圆形监狱与自负盈亏的济贫院方案。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–37)]]
 > - **1859 — 自由与长远效用修正** [[John Stuart Mill|密尔]]在《论自由》（*On Liberty*）中提出[[Harm Principle|伤害原则]]，主张保护个人自由与异议权在长远上最能增进作为“进步存在者”的人类永久利益。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 49–51)]]
 > - **1861 — 快乐的质性区分** [[John Stuart Mill|密尔]]在《功利主义》（*Utilitarianism*）中突破边沁的纯数量标准，提出以“兼具两种体验者的明确偏好”区分高级快乐与低级快乐，回应价值扁平化质疑。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 52–56)]]
 > - **20–21 世纪 — 经济决策与政策转化** 功利主义将偏好折算为单一价值尺度的理念深刻塑造了现代经济学与政府决策，在[[Cost-Benefit Analysis|成本效益分析]]和统计生命价值测算中获得广泛制度化应用。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34, 41–46)]]
@@ -92,8 +106,8 @@ updated: 2026-12-29
 ---
 
 > [!theory-use] 框架入口
-> - **研究问题** 适合分析公共政策、教育资源配置、惩戒与安全规制中的后果权衡，以及效率目标与个体权利、多元价值之间的规范冲突。
-> - **分析对象与单位** 政策文本、行政决策方案、司法判决理由、经济评估报告或公共争议中的论证话语。
+> - **[[Research Question|研究问题]]** 适合分析公共政策、教育资源配置、惩戒与安全规制中的后果权衡，以及效率目标与个体权利、多元价值之间的规范冲突。
+> - **分析对象与单位** 政策文本、行政决策方案、司法判决理由、经济评估报告或公共争议中的论证[[Discourse|话语]]。
 > - **需要的材料** 政策成本收益测算报告、利益相关者偏好与损益数据、制度设计说明以及围绕权利或价值底线的公共辩论记录。
 > - **解释目标** 识别决策背后的福利加总逻辑，检验其对少数群体权利和非货币价值的处理方式，并区分纯数量效用论证与隐含尊严／品格理想的混合论证。
 
@@ -103,12 +117,12 @@ updated: 2026-12-29
 > |:---------|:---------------|:-----------------|:-----------------|
 > | 命题一与虚构团体构件 [[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 34–37)]] | **后果加总范围** 决策将哪些群体的收益与痛苦纳入计算，是否遗漏长期外溢或制度信任损失？ | 政策评估中的受益者清单、成本项分类与时间跨度设定。 | 扩大后果核算范围属于功利主义内部修正；若反对意见认为即便净收益为正仍不可为，则已超出功利框架。 |
 > | 命题二与[[Harm Principle\|伤害原则]] [[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 37–41, 49–52)]] | **个体权利边界** 方案是否为了多数人福利而侵犯无辜个体的基本尊严或同意权？ | 极端权衡案例、少数群体权益保障条款与反抗议理由。 | 若权利保护仅取决于长远社会收益，则在专制仍能维持稳定幸福的情境下将失去约束力。 |
-> | 命题三与共同价值尺度 [[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 41–48, 52–56)]] | **价值通约与偏好评判** 方案是否将生命、荣誉、教育价值等折算为单一货币或满意度指标，又是否暗中对偏好作高低评判？ | [[Cost-Benefit Analysis\|成本效益分析]]中的生命定价、偏好调查表与政策价值排序。 | 当论证诉诸人的尊严、品格发展或高级官能来否决多数偏好时，实质上已引入独立于效用的规范理想。 |
+> | 命题三与共同价值尺度 [[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 41–48, 52–56)]] | **[[Commensuration\|价值通约]]与偏好评判** 方案是否将生命、荣誉、教育价值等折算为单一货币或满意度指标，又是否暗中对偏好作高低评判？ | [[Cost-Benefit Analysis\|成本效益分析]]中的生命定价、偏好调查表与政策价值排序。 | 当论证诉诸人的尊严、品格发展或高级官能来否决多数偏好时，实质上已引入独立于效用的规范理想。 |
 
 ---
 
 > [!theory-boundary] 局限性与适用边界
-> - **适合分析** 需要在稀缺资源条件下比较不同方案总体社会后果的政策与分配议题，以及剖析经济理性与公共道德直觉冲突的案例。
+> - **适合分析** 需要在稀缺资源条件下比较不同方案[[Total Society|总体社会]]后果的政策与分配议题，以及剖析经济理性与公共道德直觉冲突的案例。
 > - **成立条件** 决策后果可被较完整地识别和估算，且所涉利益在道德上允许进入权衡交换。
 > - **解释不足** [[Michael Sandel|桑德尔]]指出，古典功利主义难以解释为何虐待无辜者（如奥梅拉斯地下室的孩童、罗马斗兽场的基督徒或救生艇上的见习水手）在独立于社会后果的意义上本身即属错误；同时难以无损地将所有道德善转化为单一价值尺度。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 37–48)]]
 > - **转化困难** 在经验操作中，将生命、健康、尊严或教育体验折算为统一货币单位（如汽车安全召回定价或老年人生命折扣）常引发强烈道德反感，且相当比例的受访者拒绝为某些体验标价。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 42–47)]]

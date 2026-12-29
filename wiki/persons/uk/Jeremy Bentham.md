@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 0
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1748"
 died: "1832"
 lifespan: "1748–1832"
@@ -22,13 +22,23 @@ tags:
   - theme/justice
   - theme/political-philosophy
   - theory/utilitarianism
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[Moral Reasoning]]"
+  - "[[Paradigm]]"
+  - "[[Harm Principle]]"
+  - "[[Commensuration]]"
+related_theories:
+  - "[[Utilitarianism]]"
+  - "[[Panopticism]]"
+related_methods:
+  - "[[Cost-Benefit Analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Stuart Mill]]"
+  - "[[Michael Sandel]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -40,14 +50,14 @@ updated: 2026-12-29
 > [!person-profile] 人物档案
 > - **身份位置** 英国道德哲学家与法律改革家（1748–1832），古典[[Utilitarianism|功利主义]]学派开创者。
 > - **核心角色** 以趋乐避苦的经验心理事实建立“最大幸福原则”，彻底拒斥抽象自然权利，将道德哲学转化为可供计算和指导立法改革的公共科学。
-> - **代表贡献** 创立古典[[Utilitarianism|功利主义]]学说、提出[[Panopticism|圆形监狱]]（Panopticon）与济贫院管理方案，并为当代[[Cost-Benefit Analysis|成本效益分析]]提供了单一价值尺度的哲学起点。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–37, 41)]]
+> - **代表贡献** 创立古典[[Utilitarianism|功利主义]]学说、提出圆形监狱（[[Panopticism|Panopticon]]）与济贫院管理方案，并为当代[[Cost-Benefit Analysis|成本效益分析]]提供了单一价值尺度的哲学起点。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–37, 41)]]
 
 ---
 
 > [!timeline] 生平与职涯
 > - **1748** 出生于英国。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, p. 34)]]
 > - **1789** 出版《道德与立法原理导论》，系统阐述以快乐和痛苦为尺度的效用原则。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–35, 274)]]
-> - **1797** 撰写《济贫法与贫民管理论集》，提出将街头乞丐收容至自负盈亏济贫院的功利主义改革方案；同期提出由私人承包运营的[[Panopticism|圆形监狱]]构想。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 35–37, 274)]]
+> - **1797** 撰写《济贫法与贫民管理论集》，提出将街头乞丐收容至自负盈亏济贫院的功利主义改革方案；同期提出由私人承包运营的圆形监狱构想。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 35–37, 274)]]
 > - **1820s** 在《报偿原理》（*The Rationale of Reward*）中提出“只要快乐总量相等，图钉游戏就和诗歌一样好”，明确拒绝区分快乐的质性高低。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 52, 275)]]
 > - **1832** 以八十四岁高龄逝世；依其遗嘱，遗体经防腐处理并制为“自我肖像”（auto icon）陈列于伦敦大学学院（University College London），践行“死后仍为最大多数人谋最大利益”的功利理念。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 56–57)]]
 
@@ -60,7 +70,7 @@ updated: 2026-12-29
 
 ---
 
-> [!person-thesis] 主张一｜最大幸福原则是道德推理与公共立法的唯一前提
+> [!person-thesis] 主张一｜最大幸福原则是[[Moral Reasoning|道德推理]]与公共立法的唯一前提
 > 边沁蔑视自然权利观念，斥之为“踩在高跷上的胡说”。人类天生趋乐避苦，一切个体抉择与政府立法都应当以最大化整体效用为准绳，即把政策的全部收益相加并减去全部成本，择取净幸福更高的方案。即便有人宣称捍卫绝对义务或权利，其论证在实质上也仍暗中援引了遵守这些规范能带来长远最大幸福的理由。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–35)]]
 >
 > > [!thesis-quote] 《道德与立法原理导论》（1789）
@@ -79,9 +89,9 @@ updated: 2026-12-29
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 奠定古典[[Utilitarianism|功利主义]]范式，直接影响其追随者詹姆斯·密尔（James Mill）及后者之子[[John Stuart Mill|约翰·斯图亚特·密尔]]的理论修订。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–49)]]
+> - **理论路径** 奠定古典[[Utilitarianism|功利主义]][[Paradigm|范式]]，直接影响其追随者詹姆斯·[[John Stuart Mill|密尔]]（James Mill）及后者之子[[John Stuart Mill|约翰·斯图亚特·密尔]]的理论修订。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–49)]]
 > - **方法路径** 以单一效用尺度测量并加总偏好的构想，持续塑造当代经济学思维及政府与企业广泛采用的[[Cost-Benefit Analysis|成本效益分析]]。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34, 41)]]
-> - **政策路径** 提出多项旨在提升效率的刑罚与济贫改革方案；其中由私营承包商运营[[Panopticism|圆形监狱]]的构想虽在当时被拒，但在当代美英将监狱外包给私人公司的趋势中重新回潮。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 35–37)]]
+> - **政策路径** 提出多项旨在提升效率的刑罚与济贫改革方案；其中由私营承包商运营圆形监狱的构想虽在当时被拒，但在当代美英将监狱外包给私人公司的趋势中重新回潮。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 35–37)]]
 
 ---
 
@@ -92,7 +102,7 @@ updated: 2026-12-29
 ---
 
 > [!critique] 批评索引
-> - [[Argument_Sandel_2009_AllenLane_Ch02|Sandel (2009, Ch. 2)]] — 通过古罗马斗兽场、反恐刑讯、奥梅拉斯故事及[[Cost-Benefit Analysis|成本效益分析]]争议，指出边沁的纯数量效用加总可能践踏无辜个体的基本权利，并掩盖价值不可通约的道德事实。
+> - [[Argument_Sandel_2009_AllenLane_Ch02|Sandel (2009, Ch. 2)]] — 通过古罗马斗兽场、反恐刑讯、奥梅拉斯故事及[[Cost-Benefit Analysis|成本效益分析]]争议，指出边沁的纯数量效用加总可能践踏无辜个体的基本权利，并掩盖价值不可[[Commensuration|通约]]的道德事实。
 
 ---
 

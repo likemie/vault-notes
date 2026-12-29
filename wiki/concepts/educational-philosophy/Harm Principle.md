@@ -8,7 +8,7 @@ aliases:
 summary: "密尔在《论自由》中确立的个人自由与国家干预边界原则，主张个体只要不伤害他人即对自身身体与心灵享有绝对主权，构成现代自由主义讨论政府权力限度与多元包容的核心概念。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,12 +17,18 @@ tags:
   - theme/political-philosophy
   - theory/utilitarianism
 related_concepts: []
-related_theories: []
+related_theories:
+  - "[[Utilitarianism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Stuart Mill]]"
+  - "[[Michael Sandel]]"
+  - "[[Jeremy Bentham]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
+  - "[[Argument_Sandel_2009_AllenLane]]"
 confidence: high
 status: active
 created: 2026-12-29
@@ -54,12 +60,12 @@ updated: 2026-12-29
 ---
 
 > [!concept-proposition] 命题一｜遵守伤害原则并保护异议在长远上促成真理发现与社会进步
-> **长远效用与个性辩护** 密尔试图在不援引抽象权利的前提下，以广义功利主义为伤害原则提供辩护，而后续批评指出这一辩护要么受制于经验偶然性，要么实质上诉诸了独立于效用的品格理想。
+> **长远效用与个性辩护** 密尔试图在不援引抽象权利的前提下，以广义[[Utilitarianism|功利主义]]为伤害原则提供辩护，而后续批评指出这一辩护要么受制于经验偶然性，要么实质上诉诸了独立于效用的品格理想。
 
 > [!claim] Mill, J. S.
 > **异议宽容的长远社会收益** 压制异端或少数意见或许能在短期迎合多数人偏好，但长远来看会削弱社会整体福祉：少数观点可能蕴含全部或部分真理，借此校正主流意见；即便异议有误，激烈的思想交锋也能防止主流信念沦为僵化教条与偏见；强制服从习俗则会导致扼杀社会活力的盲从，阻断社会进步。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, p. 50)]]
 
-> [!claim] Sandel, M. J.
+> [!claim] [[Michael Sandel|Sandel, M. J.]]
 > **长远效用辩护的偶然性与向品格理想的跨界** 以社会进步为由尊重个人权利，会使权利沦为经验偶然性的附庸：若某个专制社会能凭压制手段实现长期幸福，功利逻辑便难以要求其尊重权利；同时，这一理由忽略了多数派迫害少数信仰本身即对受害个体构成了不公，无论其对社会整体有何长远后果。密尔在回应中转而诉诸人类官能的全面发展与自主品格，实质上已借用了超越效用本身的道德理想。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 50–52)]]
 
 ---

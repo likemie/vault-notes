@@ -3,6 +3,7 @@ citation: "Sandel, M. J. (2009). Justice: What’s the right thing to do? Allen 
 extracted_to:
   - "[[Argument_Sandel_2009_AllenLane]]"
   - "[[Argument_Sandel_2009_AllenLane_Ch01]]"
+  - "[[Argument_Sandel_2009_AllenLane_Ch02]]"
 processed_date: 2026-12-29
 ---
 
