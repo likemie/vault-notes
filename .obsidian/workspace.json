@@ -58,14 +58,38 @@
             "id": "0769418579c254a2",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "output/Heinonen_2025_PerspectivaPress_英汉对照/01_FrontMatter_Introduction.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "01_FrontMatter_Introduction"
+            }
+          },
+          {
+            "id": "2f05aa32ab2eb42b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch01.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Argument_Sandel_2009_AllenLane_Ch01"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -282,14 +306,14 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "1938c14344215b35",
+  "active": "2f05aa32ab2eb42b",
   "lastOpenFiles": [
+    "output/Heinonen_2025_PerspectivaPress_英汉对照/01_FrontMatter_Introduction.md",
     "wiki/facts/us/2008 Financial Crisis.md",
     "wiki/concepts/educational-philosophy/Civic Virtue.md",
     "wiki/concepts/educational-philosophy/Price Gouging.md",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-005/result.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-004/result.json",
-    "output/Heinonen_2025_PerspectivaPress_英汉对照/01_FrontMatter_Introduction.md",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-003/result.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-002/result.json",
     "output/related-updates/Argument_Sandel_2009_AllenLane_Ch01-5e4343a4/batch-001/result.json",

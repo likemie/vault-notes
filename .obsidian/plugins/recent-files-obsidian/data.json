@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Argument_Sandel_2009_AllenLane_Ch01",
+      "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch01.md"
+    },
+    {
       "basename": "01_FrontMatter_Introduction",
       "path": "output/Heinonen_2025_PerspectivaPress_英汉对照/01_FrontMatter_Introduction.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Thrupp_2020_JEAH",
       "path": "wiki/arguments/journal-articles/Journal of Educational Administration and History/Argument_Thrupp_2020_JEAH.md"
-    },
-    {
-      "basename": "Argument_Steiner-Khamsi_2018_JCS",
-      "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Steiner-Khamsi_2018_JCS.md"
     }
   ],
   "omittedPaths": [],
