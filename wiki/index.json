@@ -6261,6 +6261,15 @@
     ]
   },
   {
+    "title": "Civic Virtue",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Civic Virtue.md",
+    "aliases": [
+      "公民德性",
+      "公民美德"
+    ]
+  },
+  {
     "title": "Clear and Confused Cognition",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Clear and Confused Cognition.md",
@@ -8066,6 +8075,16 @@
       "实践哲学",
       "philosophy of praxis",
       "informed action"
+    ]
+  },
+  {
+    "title": "Price Gouging",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Price Gouging.md",
+    "aliases": [
+      "哄抬物价",
+      "灾后涨价",
+      "趁灾抬价"
     ]
   },
   {
@@ -58866,6 +58885,17 @@
     "aliases": [
       "1981年纽约国际文凭校长会议",
       "1981 IB Heads Conference New York"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "2008 Financial Crisis",
+    "type": "fact",
+    "path": "wiki/facts/us/2008 Financial Crisis.md",
+    "aliases": [
+      "2008年金融危机",
+      "2008–09年金融危机",
+      "金融纾困争议"
     ],
     "subtype": "event"
   },
