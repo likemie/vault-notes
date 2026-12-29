@@ -5135,6 +5135,17 @@
     ]
   },
   {
+    "title": "Value of a Statistical Life",
+    "type": "concept",
+    "path": "wiki/concepts/economics/Value of a Statistical Life.md",
+    "aliases": [
+      "统计生命价值",
+      "VSL",
+      "生命统计价值",
+      "统计生命估值"
+    ]
+  },
+  {
     "title": "Counterpart Funds",
     "type": "concept",
     "path": "wiki/concepts/educational-finance/Counterpart Funds.md",
@@ -7181,6 +7192,18 @@
     ]
   },
   {
+    "title": "Higher and Lower Pleasures",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Higher and Lower Pleasures.md",
+    "aliases": [
+      "高级快乐与低级快乐",
+      "快乐的质性区分",
+      "高级快乐",
+      "低级快乐",
+      "Qualitative Distinction of Pleasures"
+    ]
+  },
+  {
     "title": "Humosity",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Humosity.md",
@@ -7509,6 +7532,15 @@
     "aliases": [
       "心智及其惊奇",
       "心灵及其奇迹"
+    ]
+  },
+  {
+    "title": "Minimal State",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Minimal State.md",
+    "aliases": [
+      "最小国家",
+      "最低限度国家"
     ]
   },
   {
@@ -8384,6 +8416,15 @@
     ]
   },
   {
+    "title": "Self-Ownership",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Self-Ownership.md",
+    "aliases": [
+      "自我所有权",
+      "身体所有权"
+    ]
+  },
+  {
     "title": "Sense Drive",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Sense Drive.md",
@@ -8632,6 +8673,17 @@
       "生存三阶段",
       "Three Spheres of Existence",
       "人生三境界（克尔凯郭尔）"
+    ]
+  },
+  {
+    "title": "Ticking Time Bomb Scenario",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Ticking Time Bomb Scenario.md",
+    "aliases": [
+      "定时炸弹思想实验",
+      "定时炸弹难题",
+      "定时炸弹场景",
+      "Ticking Time Bomb"
     ]
   },
   {
@@ -28055,6 +28107,16 @@
     ]
   },
   {
+    "title": "Libertarianism",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Libertarianism.md",
+    "aliases": [
+      "自由至上主义",
+      "自由意志主义",
+      "Free-Market Philosophy"
+    ]
+  },
+  {
     "title": "Logico-Ontological Equivalence",
     "type": "theory",
     "path": "wiki/theories/educational-philosophy/Logico-Ontological Equivalence.md",
@@ -45760,6 +45822,16 @@
     ]
   },
   {
+    "title": "Robert Nozick",
+    "type": "person",
+    "path": "wiki/persons/us/Robert Nozick.md",
+    "aliases": [
+      "罗伯特·诺齐克",
+      "诺齐克",
+      "Nozick, R."
+    ]
+  },
+  {
     "title": "Robert Slavin",
     "type": "person",
     "path": "wiki/persons/us/Robert Slavin.md",
@@ -57077,6 +57149,18 @@
     "subtype": "event"
   },
   {
+    "title": "R v Dudley and Stephens",
+    "type": "fact",
+    "path": "wiki/facts/uk/R v Dudley and Stephens.md",
+    "aliases": [
+      "女王诉达德利与斯蒂芬斯案",
+      "木犀草号救生艇案",
+      "Queen v. Dudley and Stephens",
+      "Mignonette Case"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Research Informed Practice Site",
     "type": "fact",
     "path": "wiki/facts/uk/Research Informed Practice Site.md",
@@ -59255,6 +59339,18 @@
     "aliases": [
       "弗朗西斯·刘易斯高中采用国际文凭",
       "Francis Lewis IB adoption"
+    ],
+    "subtype": "event"
+  },
+  {
+    "title": "Grimshaw v. Ford Motor Company",
+    "type": "fact",
+    "path": "wiki/facts/us/Grimshaw v. Ford Motor Company.md",
+    "aliases": [
+      "福特平托油箱爆炸案",
+      "福特平托案",
+      "Grimshaw v. Ford Motor Co.",
+      "Ford Pinto Case"
     ],
     "subtype": "event"
   },
@@ -64399,6 +64495,11 @@
     "title": "Argument_Sandel_2009_AllenLane_Ch02",
     "type": "argument",
     "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md"
+  },
+  {
+    "title": "Argument_Sandel_2009_AllenLane_Ch03",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
   },
   {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",

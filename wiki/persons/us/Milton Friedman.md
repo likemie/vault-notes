@@ -43,7 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-29
 ---
 
 ---
@@ -57,6 +57,7 @@ updated: 2026-12-23
 
 > [!timeline] 生平与职涯
 > - **1955** 发表开创性论述（Friedman, 1955），提出将公共教育转化为自由市场竞争体系，主张通过教育券让家长使用公共资金选择私立学校，由此拉开美国长达数十年的择校政策大论战。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, p. 131)]]
+> - **1962** 出版《资本主义与自由》（*Capitalism and Freedom*），以[[Libertarianism|自由至上主义]]权利立场系统批判强制社会保障、最低工资法、反就业歧视立法与职业许可等国家干预措施。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 61–62)]]
 > - **1990s** 与妻子罗斯·弗里德曼共同创办[[Friedman Foundation for Educational Choice|弗里德曼教育选择基金会]]，将教育券构想转化为持续运作的政策倡导与研究发布机构；同期美国多地开始落地教育券试点（如[[Milwaukee Parental Choice Program|密尔沃基家长择校项目]]）及[[Charter Schools|特许学校]]、[[Magnet Schools|磁石学校]]等多元择校形式。[[Argument_Zhao_2018_TeachersCollegePress_Ch06|(Zhao, 2018, pp. 131–132)]]
 
 ---
@@ -68,6 +69,14 @@ updated: 2026-12-23
 > > 推动择校成为提升美国基础教育质量最有效也最公平的途径。
 > >
 > > *Promote school choice as the most effective and equitable way to improve the quality of K–12 education in America.*
+
+> [!person-thesis] 主张二｜强制养老金、最低工资、反就业歧视立法与职业许可均侵犯个人自愿契约与选择自由
+> 在《资本主义与自由》中，弗里德曼将许多广受接受的现代政府职能视作对个人自由的不正当侵害：国家无权强迫宁愿当下享乐而接受清贫晚年的人参加社会保障计划，无权禁止雇主支付工人愿意接受的低工资或限制雇主基于种族、宗教等因素用工，也无权借职业许可禁止消费者自愿雇佣未经认证的理发师或廉价医生，医疗质量信息应交由《消费者报告》等民间评级机构提供。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 61–62)]]
+>
+> > [!thesis-quote] 《资本主义与自由》（Friedman, 1962; [[Argument_Sandel_2009_AllenLane_Ch03|Sandel, 2009, pp. 61–62]]）
+> > 若一个人明知后果却偏爱及时行乐、把资源用于当下享受并刻意选择清贫晚年，我们凭什么权利阻止他？我们可以劝他为退休储蓄，但我们有权动用强制力阻止他按自己意愿行事吗？……（反就业歧视）此类立法显然干涉了个人彼此订立自愿契约的自由。
+> >
+> > *If a man knowingly prefers to live for today, to use his resources for current enjoyment, deliberately choosing a penurious old age, by what right do we prevent him from doing so? ... are we entitled to use coercion to prevent him from doing what he chooses to do? ... such legislation clearly involves interference with the freedom of individuals to enter into voluntary contracts with one another.*
 
 ---
 
@@ -99,6 +108,8 @@ updated: 2026-12-23
 > | [[School Vouchers]] | 概念 | 1955 年率先提出以公共资金资助家庭选择私立学校的教育券制度构想（[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Zhao, 2018, pp. 131–132]]）。 |
 > | [[School Choice]] | 概念 | 确立以自由市场竞争机制重塑公共教育供给的核心思想源头（[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Zhao, 2018, p. 131]]）。 |
 > | [[Educational Privatisation]] | 概念 | 其市场化主张推动了美国基础教育领域的特许学校与私有化改革浪潮（[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Zhao, 2018, p. 131]]）。 |
+> | [[Minimal State]] | 概念 | 以自由契约立场批判强制养老金、最低工资、反就业歧视法与职业许可（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 61–62]]）。 |
+> | [[Libertarianism]] | 理论 | 借《资本主义与自由》成为当代自由至上主义反对福利国家干预的重要代表（[[Argument_Sandel_2009_AllenLane_Ch03\|Sandel, 2009, pp. 61–62]]）。 |
 > | [[Diane Ravitch]] | 人物 | 美国教育券与择校市场化浪潮的主要学界反对者。 |
 > | [[Friedman Foundation for Educational Choice]] | 事实 / 机构 | 与罗斯·弗里德曼共同创办的教育券核心政策倡导机构（[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Zhao, 2018, p. 132]]）。 |
 > | [[Milwaukee Parental Choice Program]] | 事实 / 项目 | 其教育券构想在美国落地的首个城市级实证试点项目（[[Argument_Zhao_2018_TeachersCollegePress_Ch06\|Zhao, 2018, p. 139]]）。 |

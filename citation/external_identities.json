@@ -6638,6 +6638,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md",
+        "wiki/concepts/economics/Value of a Statistical Life.md",
         "wiki/concepts/sociology-of-education/Commensuration.md"
       ],
       "title": "Using mandated speed limits to measure the value of a statistical life"
@@ -8819,6 +8820,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Park_2026_TSC.md"
+      ],
+      "title": ""
+    },
+    "Bale, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
       ],
       "title": ""
     },
@@ -32953,6 +32962,14 @@
       "seen_in": [],
       "title": "Conceptual gain and successful problem-solving in primary school mathematics"
     },
+    "Davey, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+      ],
+      "title": ""
+    },
     "David & Talbert, 2012": {
       "doi": "",
       "isbn": "",
@@ -37248,7 +37265,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md"
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md",
+        "wiki/facts/us/Grimshaw v. Ford Motor Company.md"
       ],
       "title": "Pinto madness"
     },
@@ -47008,6 +47026,16 @@
         "wiki/persons/us/Milton Friedman.md"
       ],
       "title": "The role of government in education"
+    },
+    "Friedman, 1962": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
+        "wiki/persons/us/Milton Friedman.md",
+        "wiki/theories/educational-philosophy/Libertarianism.md"
+      ],
+      "title": ""
     },
     "Friedman, 1970": {
       "doi": "",
@@ -57671,6 +57699,14 @@
       ],
       "title": ""
     },
+    "Harding, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+      ],
+      "title": ""
+    },
     "Harding, 2011": {
       "doi": "10.1177/0038040711417009",
       "isbn": "",
@@ -59289,6 +59325,15 @@
         "wiki/theories/political-economy-geopolitics/Tullock's Bureaucracy Theory.md"
       ],
       "title": "The use of knowledge in society"
+    },
+    "Hayek, 1960": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
+        "wiki/theories/educational-philosophy/Libertarianism.md"
+      ],
+      "title": ""
     },
     "Hayes, 1998": {
       "datasets": [
@@ -79245,6 +79290,14 @@
       ],
       "title": ""
     },
+    "Landler, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+      ],
+      "title": ""
+    },
     "Landrum et al., 2022": {
       "doi": "",
       "isbn": "",
@@ -94169,6 +94222,14 @@
       ],
       "title": ""
     },
+    "Miller & Greenberg, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+      ],
+      "title": ""
+    },
     "Miller & Rose, 1990": {
       "doi": "",
       "isbn": "",
@@ -94755,6 +94816,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/Albert Bandura.md"
+      ],
+      "title": ""
+    },
+    "Mishel et al., 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
       ],
       "title": ""
     },
@@ -101125,6 +101194,18 @@
       ],
       "title": ""
     },
+    "Nozick, 1974": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md",
+        "wiki/concepts/educational-philosophy/Minimal State.md",
+        "wiki/concepts/educational-philosophy/Self-Ownership.md",
+        "wiki/persons/us/Robert Nozick.md",
+        "wiki/theories/educational-philosophy/Libertarianism.md"
+      ],
+      "title": ""
+    },
     "Noémi Révai, 2020": {
       "doi": "",
       "isbn": "",
@@ -105809,6 +105890,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Problematic smartphone use and academic achievement: A systematic review and meta-analysis."
+    },
+    "Paterson, 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch03.md"
+      ],
+      "title": ""
     },
     "Paterson, 2019": {
       "doi": "",
