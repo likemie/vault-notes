@@ -8960,6 +8960,8 @@
     "Edward Leamer, 1983": "Edward Leamer, 1983",
     "Edward Soja (1996)": "Edward Soja, 1996",
     "Edward Soja, 1996": "Edward Soja, 1996",
+    "Edward Thorndike (1940)": "Edward Thorndike, 1940",
+    "Edward Thorndike, 1940": "Edward Thorndike, 1940",
     "Edward W. Said (1978)": "Edward W. Said, 1978",
     "Edward W. Said, 1978": "Edward W. Said, 1978",
     "Edward de Bono (1967)": "Edward de Bono, 1967",
@@ -18285,6 +18287,8 @@
     "Le Galès, 2016": "Le Galès, 2016",
     "Le Grand & Bartlett (1993)": "Le Grand & Bartlett, 1993",
     "Le Grand & Bartlett, 1993": "Le Grand & Bartlett, 1993",
+    "Le Guin (2000)": "Le Guin, 2000",
+    "Le Guin, 2000": "Le Guin, 2000",
     "Le Pen (1996)": "Le Pen, 1996",
     "Le Pen, 1996": "Le Pen, 1996",
     "LeBel (1982)": "LeBel, 1982",
@@ -21243,6 +21247,8 @@
     "Michael Deacon, 2013": "Michael Deacon, 2013",
     "Michael Fullan (2010)": "Michael Fullan, 2010",
     "Michael Fullan, 2010": "Michael Fullan, 2010",
+    "Michael Greenstone (2004)": "Michael Greenstone, 2004",
+    "Michael Greenstone, 2004": "Michael Greenstone, 2004",
     "Michael Huberman (1994)": "Michael Huberman, 1994",
     "Michael Huberman, 1994": "Michael Huberman, 1994",
     "Michael Lipsky (1980)": "Michael Lipsky, 1980",
@@ -30986,8 +30992,10 @@
     "Thorndahl & Stentoft (2020)": "Thorndahl & Stentoft, 2020",
     "Thorndahl & Stentoft, 2020": "Thorndahl & Stentoft, 2020",
     "Thorndike (1920)": "Thorndike, 1920",
+    "Thorndike (1940)": "Thorndike, 1940",
     "Thorndike (1966)": "Thorndike, 1966",
     "Thorndike, 1920": "Thorndike, 1920",
+    "Thorndike, 1940": "Thorndike, 1940",
     "Thorndike, 1966": "Thorndike, 1966",
     "Thorne (1994)": "Thorne, 1994",
     "Thorne, 1994": "Thorne, 1994",
@@ -103090,6 +103098,21 @@
       ],
       "title": ""
     },
+    "Edward Thorndike, 1940": {
+      "aliases": [
+        "Edward Thorndike, 1940",
+        "Edward Thorndike (1940)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Edward Thorndike, 1940"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/educational-philosophy/Utilitarianism.md"
+      ],
+      "title": ""
+    },
     "Edward W. Said, 1978": {
       "aliases": [
         "Edward W. Said, 1978",
@@ -172334,6 +172357,21 @@
       ],
       "title": ""
     },
+    "Le Guin, 2000": {
+      "aliases": [
+        "Le Guin, 2000",
+        "Le Guin (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Le Guin, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md"
+      ],
+      "title": ""
+    },
     "Le Pen, 1996": {
       "aliases": [
         "Le Pen, 1996",
@@ -193991,6 +194029,21 @@
         "wiki/concepts/educational-leadership-administration/Capacity for Change.md"
       ],
       "title": "All Systems Go: The Change Imperative for Whole System Reform"
+    },
+    "Michael Greenstone, 2004": {
+      "aliases": [
+        "Michael Greenstone, 2004",
+        "Michael Greenstone (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Michael Greenstone, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md"
+      ],
+      "title": ""
     },
     "Michael Huberman, 1994": {
       "aliases": [
@@ -266429,6 +266482,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Halo Effect.md"
+      ],
+      "title": ""
+    },
+    "Thorndike, 1940": {
+      "aliases": [
+        "Thorndike, 1940",
+        "Thorndike (1940)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Thorndike, 1940"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md"
       ],
       "title": ""
     },
