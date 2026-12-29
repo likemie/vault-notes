@@ -73,3 +73,20 @@ updated: 2026-12-29
 > [!dev-timeline] 道德推理的思想史坐标
 > - **古希腊 — 对话与德性传统** [[Socratic Dialogue|苏格拉底对话]]、柏拉图《理想国》的洞穴寓言及亚里士多德的道德哲学确立了具体判断与一般原则往返辩证的源头。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 28–29)]]
 > - **当代民主社会 — 公共哲学反思** 围绕堕胎权、累进税、大学平权法案、反恐刑讯、金融纾困与灾后涨价等公共争议，公民在家庭、朋友与共同体成员的严肃对话中阐明并辩护各自的正义信念，并与古今政治哲学家展开跨时代对话。[[Argument_Sandel_2009_AllenLane_Ch01|(Sandel, 2009, pp. 27–30)]]
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Socratic Dialogue]] | 概念 | 苏格拉底对话确立了借由公共追问检验信念与原则的辩证传统。[[Argument_Sandel_2009_AllenLane_Ch01\|(Sandel, 2009, pp. 28–29)]] |
+> | [[Utilitarianism]] | 理论 | 道德推理常在功利主义后果核算与个体基本权利之间展开双向检验与修正。[[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 31–33)]] |
+> | [[Socrates]] | 人物 | 公共对话式道德反思的古希腊源头。 |
+> | [[Plato]] | 人物 | 借《理想国》洞穴寓言提出超越日常成见的哲学要求。[[Argument_Sandel_2009_AllenLane_Ch01\|(Sandel, 2009, p. 29)]] |
+> | [[Aristotle]] | 人物 | 奠定从具体情境与共同体信念出发的辩证道德哲学传统。[[Argument_Sandel_2009_AllenLane_Ch01\|(Sandel, 2009, pp. 28–29)]] |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch01|第 1 章]]借电车难题与牧羊人困境阐明具体判断与原则往返修正的公共辩证方法；[[Argument_Sandel_2009_AllenLane_Ch02|第 2 章]]将其运用于检验功利主义的权利与价值尺度难题。

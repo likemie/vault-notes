@@ -95,7 +95,7 @@ related_theories:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 ---
@@ -233,6 +233,12 @@ updated: 2026-12-22
 > >
 > > - **[[Positivism|实证主义]][[Meta-analysis|元分析]]与人力资本衡量立场** 认为效应量（$d$）与量化技能指标提供了跨越教学法与课程内容的统一比较标尺，唯有通过数量通约才能识别“哪些措施最有效”并评估国家劳动力存量。
 > > - **[[Phenomenology|现象学]]与批判教育哲学立场** [[Argument_Larsen_2019_EducSci|Larsen (2019, pp. 2–3)]] 与 [[Argument_Munch_2014_TCR|Münch (2014, pp. 10–13)]] 指出，将复杂的师生互动与漫长涵育（[[Bildung]]）过程通约为单一效应量或通用技能点数，抹杀了教育活动与生俱来的质性不可通约性，将[[Student-Teacher Relationship|师生关系]]异化为可折算的投入产出链条，并引发文法高中学术深度的制度性稀释。
+>
+> > [!axis] 功利主义单一价值尺度 vs 道德善与人类生命的不可通约性
+> > 围绕所有欲望、体验与人类生命能否无损折算为单一效用或货币尺度展开政治哲学与政策伦理交锋。
+> >
+> > - **功利主义与成本效益分析立场** [[Jeremy Bentham|杰里米·边沁]]（Jeremy Bentham）主张以快乐与痛苦的单一量表平等衡量一切偏好，爱德华·桑代克（Edward Thorndike, 1940）试图借受苦定价调查验证万物可测，当代[[Cost-Benefit Analysis|成本效益分析]]支持者亦主张以货币公开权衡安全与便利（Ashenfelter & Greenstone, 2004）[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41, 45–47)]]。
+> > - **价值多元与尊严批判立场** [[Michael Sandel|桑德尔]]借捷克吸烟财政报告、福特平托油箱案、环保署老年人折扣、桑代克调查中三分之一受访者拒绝标价以及牛津圣安妮学院宿规风波指出，将人命与德性强行折算为单一货币或效用尺度会造成严重的道德扭曲[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–48)]]。
 
 > [!tension-table] 通约落地中的核心治理张力
 > | 张力维度 | 通约导向 | 实践诉求 | 治理两难 |
@@ -268,6 +274,8 @@ updated: 2026-12-22
 > | [[Incommensurability]] | 概念 | 通约机制试图克服或强制抹平的不同范式、价值或质态之间的不可比状态。 |
 > | [[International Large-Scale Assessments]] | 概念 | 依赖数量通约技术建立全球统一学生能力标尺的大规模测评制度。 |
 > | [[Goodhart's Law]] | 概念 | 揭示通约指标一旦与高利害问责刚性挂钩便诱发策略性博弈与目标置换的规律。 |
+> | [[Utilitarianism]] | 理论 | 古典功利主义以单一快乐—痛苦尺度衡量一切偏好，构成价值通约的哲学源头之一。[[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 41–48)]] |
+> | [[Cost-Benefit Analysis]] | 方法 | 通过将安全、健康与人命统一折算为货币金额来实施政策通约的典型量化工具。[[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 41–46)]] |
 > | [[Alain Desrosières]] | 人物 | 统计社会学家，在《大数的政治》中阐释大规模统计与等值空间建构。 |
 
 ---
@@ -283,3 +291,4 @@ updated: 2026-12-22
 > - [[Argument_Zhang_Zhao_2026_EDR|张娟, 赵祥辉 (2026)]] — 提出跨学科教育经历遵循方法可迁移与知识可通约规律，指出数理与实验硬核工具的通约性是促成近缘学科交叉创新的必要基础。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 批判国际组织全球学习危机话语对小学低年级基础读写算及格线的普世通约，揭示技术化通约对全球南方语言生态与本土认识论传统的抹杀（pp. 675–676）。
 > - [[Argument_Hamann_2023_HE|Hamann and Ringel (2023)]] — 将针对单一综合分数的通约简化质疑界定为大学排名方法论批评的核心维度，并揭示此类批评如何在公共对话中被排名机构收编。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2 章]]借成本效益分析生命定价、桑代克受苦定价与牛津女校宿规案，剖析功利主义单一价值尺度的道德失真。
