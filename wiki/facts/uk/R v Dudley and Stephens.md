@@ -72,6 +72,7 @@ updated: 2026-12-29
 > >
 > > - **功利主义辩护与内部质疑** 辩方主张无人牺牲恐四人皆亡，帕克垂危且无家属负担，净收益大于成本；功利主义内部反对者则指出纵容此类杀戮会削弱社会禁杀规范并带来长远恶果。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 32–33)]]
 > > - **个体权利与义务立场** 主张即便通盘计算收益大于成本，未经同意利用并杀害无助少年本身即违背人类彼此相待的正当准则，某些权利与义务凌驾于社会后果计算之上。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, p. 33)]]
+> - **[[Self-Ownership|自我所有权]]视角** 强调帕克的生命归其本人所有：若帕克自愿牺牲以救饥饿船友，多数人会承认他有权这样做；但船友无权擅自取用不属于他们的生命。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, p. 69)]]
 
 ---
 
@@ -80,10 +81,11 @@ updated: 2026-12-29
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Moral Reasoning]] | 概念 | 借救生艇案检验具体道德直觉与一般原则之间的冲突与辩证。[[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 31–33)]] |
+> | [[Self-Ownership]] | 概念 | 以生命归属本人阐释帕克有权自愿牺牲、船友却无权擅自夺命的权利边界。[[Argument_Sandel_2009_AllenLane_Ch03\|(Sandel, 2009, p. 69)]] |
 > | [[Utilitarianism]] | 理论 | 达德利与斯蒂芬斯的辩护构成古典功利主义杀一救三计算逻辑的典型极端样本。[[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 32–33)]] |
 > | [[Jeremy Bentham]] | 人物 | 其最大幸福原则为辩方以生命数量与家庭苦乐权衡行为正当性提供了理论对应。[[Argument_Sandel_2009_AllenLane_Ch02\|(Sandel, 2009, pp. 33–34)]] |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch02|第 2 章]]开篇以木犀草号救生艇案引出后果主义与个体权利两大正义进路（pp. 31–33）。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2 章]]以此案引出后果主义与个体权利之争，[[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]进一步以自我所有权阐释帕克生命不可擅取的边界。

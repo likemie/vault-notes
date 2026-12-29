@@ -140,6 +140,7 @@ updated: 2026-12-29
 > > - **[[Jeremy Bentham|边沁]]（1789）** 否认独立于效用的自然权利，认为一切义务与权利最终都必须回到最大幸福原则来辩护。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–35)]]
 > > - **[[John Stuart Mill|密尔]]（1859）** 试图以长远效用与社会进步为个人自由和[[Harm Principle|伤害原则]]奠定功利主义基础，并进一步诉诸个性与品格发展。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 49–52)]]
 > > - **[[Michael Sandel|桑德尔]]（2009）** 指出长远效用论证使权利受制于偶然经验，而密尔转向品格与人类繁荣理想实际上已背离边沁的功利前提。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 50–52)]]
+> - **[[Libertarianism|自由至上主义]]（[[Robert Nozick|Nozick]], 1974）** 功利主义可据边际效用推导出罗宾汉式财富再分配（如向比尔·盖茨征税济贫，仅受限于高税率削弱工作与投资激励的内部权衡），但自由至上主义直接以个人财产权与自由权否决此类强制征税。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 59–60)]]
 >
 > > [!axis] 所有道德价值能否折算为单一尺度
 > > 功利主义将一切偏好置于同一快乐—痛苦或货币量表上衡量，其不评判偏好的平等精神虽具吸引力，却面临价值不可通约与偏好高低之辨的挑战。
@@ -152,4 +153,4 @@ updated: 2026-12-29
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — 在[[Argument_Sandel_2009_AllenLane_Ch02|第 2 章]]中借救生艇食人案、反恐刑讯、成本效益分析案例与密尔修订，系统检验功利主义的权利与价值通约困境。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2 章]]借救生艇案、反恐刑讯与成本效益分析检验功利主义困境，[[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]以罗宾汉征税对照其与自由至上主义的分歧。
