@@ -45,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 ---
@@ -140,7 +140,7 @@ updated: 2026-12-29
 > > - **[[Jeremy Bentham|边沁]]（1789）** 否认独立于效用的自然权利，认为一切义务与权利最终都必须回到最大幸福原则来辩护。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 34–35)]]
 > > - **[[John Stuart Mill|密尔]]（1859）** 试图以长远效用与社会进步为个人自由和[[Harm Principle|伤害原则]]奠定功利主义基础，并进一步诉诸个性与品格发展。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 49–52)]]
 > > - **[[Michael Sandel|桑德尔]]（2009）** 指出长远效用论证使权利受制于偶然经验，而密尔转向品格与人类繁荣理想实际上已背离边沁的功利前提。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 50–52)]]
-> - **[[Libertarianism|自由至上主义]]（[[Robert Nozick|Nozick]], 1974）** 功利主义可据边际效用推导出罗宾汉式财富再分配（如向比尔·盖茨征税济贫，仅受限于高税率削弱工作与投资激励的内部权衡），但自由至上主义直接以个人财产权与自由权否决此类强制征税。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 59–60)]]
+> > - **[[Libertarianism|自由至上主义]]（[[Robert Nozick|Nozick]], 1974）** 功利主义可据边际效用推导出罗宾汉式财富再分配（如向比尔·盖茨征税济贫，仅受限于高税率削弱工作与投资激励的内部权衡），但自由至上主义直接以个人财产权与自由权否决此类强制征税。[[Argument_Sandel_2009_AllenLane_Ch03|(Sandel, 2009, pp. 59–60)]]
 >
 > > [!axis] 所有道德价值能否折算为单一尺度
 > > 功利主义将一切偏好置于同一快乐—痛苦或货币量表上衡量，其不评判偏好的平等精神虽具吸引力，却面临价值不可通约与偏好高低之辨的挑战。
@@ -149,8 +149,15 @@ updated: 2026-12-29
 > > - **爱德华·桑代克（Edward Thorndike, 1940）** 通过“受苦定价”调查试图在经验上证明各种欲望与厌恶均可换算为统一货币尺度。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 46–47)]]
 > > - **[[John Stuart Mill|密尔]]（1861）** 提出高级快乐与低级快乐的质性区分，以兼具两种体验者的偏好和人类尊严感捍卫高尚生活。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 53–56)]]
 > > - **[[Michael Sandel|桑德尔]]（2009）** 借助福特平托、环保署老年折扣、圣安妮学院宿规及莎士比亚对比《辛普森一家》等案例指出，单一尺度会扭曲道德善，而密尔的高级快乐标准最终依赖独立于偏好的尊严理想。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 41–48, 54–56)]]
+> > - **[[Elizabeth Anderson|伊丽莎白·安德森]]（1990）** 主张不同物品适配质性高低有别的评价方式，按单一效用或货币尺度衡量儿童、怀孕与育儿会贬损儿童并使女性生育沦为[[Alienation|异化]]劳动（Anderson, 1990）。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 97–98)]]
+>
+> > [!axis] 互利市场交易能否证成兵役与代孕商品化
+> > 功利主义主张无害于第三方的自愿交换必然增进总体福利，但付费参战与跨国代孕外包在带来显著福利增量的同时激发强烈道德反感。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 75, 79–81, 95, 100–101)]]
+> >
+> > - **功利主义市场辩护** 全志愿军优于南北战争代役制和强制征兵，因市场招募避免强迫带来的效用损失（纳税人开支增加的担忧无法成立，正如社会不会抽签强征警察或修路工）；[[Commercial Surrogacy|商业代孕]]及印度跨国孕母代孕亦显著提升双方福利。
+> > - **市场怀疑论反驳** 收入悬殊使低收入青年参军与贫困女性代孕受制于生计胁迫，且将[[Civic Obligation|公民义务]]与生育[[Commodification|商品化]]会侵蚀民主问责与高阶伦理规范。
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2 章]]借救生艇案、反恐刑讯与成本效益分析检验功利主义困境，[[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]以罗宾汉征税对照其与自由至上主义的分歧。
+> - [[Argument_Sandel_2009_AllenLane|Sandel (2009)]] — [[Argument_Sandel_2009_AllenLane_Ch02|第 2 章]]检验救生艇案与成本效益分析困境，[[Argument_Sandel_2009_AllenLane_Ch03|第 3 章]]对照罗宾汉征税分歧，[[Argument_Sandel_2009_AllenLane_Ch04|第 4 章]]剖析全志愿军与商业代孕的功利市场辩护。

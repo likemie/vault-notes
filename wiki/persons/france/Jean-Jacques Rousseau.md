@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-22
-updated: 2026-12-24
+updated: 2026-12-30
 ---
 
 ---
@@ -120,8 +120,8 @@ updated: 2026-12-24
 > >
 > > *Everything is good as it leaves the hands of the Author of things; everything degenerates in the hands of man... The first education, then, ought to be purely negative.*
 
-> [!person-thesis] 主张三｜合法国家秩序基于公意契约，服从公意即实现个体道德自由
-> 卢梭指出，唯一的合法政治权威必须源于全体社会成员自愿缔结的社会契约。个体通过将自身及其一切权利完全转让给整个共同体，形成了体现公共善与正义原则的“公意”（General Will）；由于每个成员共同构成主权者的一部分，个体服从公意本质上是服从自己所立的法则，由此克服自然状态下力量强制的脆弱性，迈向道德与政治的自由。
+> [!person-thesis] 主张三｜合法国家秩序基于公意契约，亲身履行公民义务方能维系道德与政治自由
+> 卢梭指出，唯一的合法政治权威必须源于全体社会成员自愿缔结的社会契约。个体通过将自身及其一切权利完全转让给整个共同体，形成了体现公共善与正义原则的公意（General Will）；由于每个成员共同构成主权者的一部分，个体服从公意本质上是服从自己所立的法则，由此克服自然状态下力量强制的脆弱性，迈向道德与政治自由。在《社会契约论》（第三卷第 15 章）中，卢梭进一步强调，一旦公民宁愿掏钱雇兵而不愿亲身履行[[Civic Obligation|公民义务]]，国家便濒临衰亡，强制劳役反倒比花钱免役的赋税更不违背自由。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, p. 87)]]
 >
 > > [!thesis-quote] 《社会契约论》（1762）
 > > 我们每个人都将自己的人身与全部力量置于公意的最高指导之下；我们在集体中接纳每一个成员作为全体不可分割的一部分。
@@ -186,4 +186,5 @@ updated: 2026-12-24
 > | [[National Character]] | 概念 | 探讨气候与地理生态对族群性格的塑造，被后世引申为殖民地行政排斥的论辩材料。 |
 > | [[Climatic Determinism]] | 概念 | 启蒙生态学说被宗主国庸俗化为排斥美洲土生臣民的早期生物种族主义意识形态。 |
 > | [[Discourse]] | 概念 | 《论科学与艺术》《论人类不平等的起源》确立批判性政治话语范本。 |
+> | [[Civic Obligation]] | 概念 | 在《社会契约论》中主张亲身履责构成真正自由的要件，反对以金钱替代公民兵役义务。[[Argument_Sandel_2009_AllenLane_Ch04\|(Sandel, 2009, p. 87)]] |
 > | [[Immanuel Kant]] | 人物 | 卢梭公意与自由观直接启迪康德意志自律道德哲学。 |

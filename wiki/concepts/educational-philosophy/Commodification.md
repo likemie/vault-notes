@@ -49,7 +49,7 @@ updated: 2026-12-30
 ---
 
 > [!def] Commodification
-> 商品化（Commodification）指将物品、人类劳动或社会实践转化为可在市场上明码标价并自由交易的商品。围绕自由市场道德边界的争论聚焦于两项问题：在存在显著不平等的背景条件下，市场中的自愿交易是否真正自由；将兵役、生育或儿童等对象纳入货币交换，是否会以[[Conceptual, Instrumental, and Symbolic Use of Research|工具性使用]]取代尊重、关爱或[[Civic Obligation|公民责任]]，从而贬损其内在价值。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 75, 96–98, 102)]]
+> 商品化（Commodification）指将物品、人类劳动或社会实践转化为可在市场上明码标价并自由交易的商品。围绕自由市场道德边界的争论聚焦于两项问题：在存在显著不平等的背景条件下，市场中的自愿交易是否真正自由；将兵役、生育或儿童等对象纳入货币交换，是否会以工具性对待取代尊重、关爱或[[Civic Obligation|公民责任]]，从而贬损其内在价值。[[Argument_Sandel_2009_AllenLane_Ch04|(Sandel, 2009, pp. 75, 96–98, 102)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以市场价格与契约交换机制重新定义原本按非市场规范运作的社会实践。

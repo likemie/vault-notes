@@ -46,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 
 ---
@@ -54,12 +54,7 @@ updated: 2026-12-14
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代著名哲学家、政治思想家，哈佛大学哲学系讲座教授（[[James B. Conant|James Bryant Conant]] University Professor），20 世纪[[Neoliberalism|新自由主义]]与契约论政治哲学的核心代表学者。
 > - **核心角色** 通过《正义论》终结了功利主义在规范伦理学长达一个多世纪的支配地位，开创了当代自由主义分配正义、公共理性与政治自由主义[[Paradigm|研究范式]]。
-> - **代表贡献** 提出“作为公平的正义”（Justice as Fairness）、“无知之幕”（Veil of Ignorance）以及区分宪政基本权利原则与实质人生价值追求的[[The Right and the Good|正当与善]]（The Priority of Right and Ideas of the Good）理论。
-
-> [!citation-card] 正当对善的优先性界定
-> 正当与善的优先性构成了自由主义正义观念的基本特征。正当关涉最基本的正义要求与公民平等自由，而善则关涉人类生活意义、价值与目的的多样化构想。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 80)]]
->
-> *The priority of right over ideas of the good is a central feature of political liberalism, where 'the right' concerns fundamental requirements of justice, as opposed to 'the good,' that is, divergent views of the meaning, value, and purpose of human life.*
+> - **代表贡献** 提出作为公平的正义、无知之幕以及区分宪政基本权利原则与实质人生价值追求的[[The Right and the Good|正当与善]]理论。
 
 ---
 
@@ -82,8 +77,13 @@ updated: 2026-12-14
 
 ---
 
-> [!claim] 核心思想
-> 约翰·罗尔斯（John Rawls）主张，一个正义的民主社会必须确立“[[The Right and the Good|正当优先于善]]”的基本原则。国家与制度的基本框架应保持道德中立，优先保障公民平等的政治与个人自由（正当），而将对生命意义、精神追求与何为美德生活的定义（善）留给公民个体与社群自由探索。
+> [!person-thesis] 主张一｜正义的民主社会必须确立正当优先于善的原则，以中立宪政保障公民平等自由
+> 约翰·罗尔斯（John Rawls）主张，一个正义的民主社会必须确立[[The Right and the Good|正当优先于善]]的基本原则。国家与制度的基本框架应保持道德中立，优先保障公民平等的政治与个人自由（正当），而将对生命意义、精神追求与何为美德生活的定义（善）留给公民个体与社群自由探索。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 80)]]
+>
+> > [!thesis-quote] 《正当的优先性与善的观念》（1988）
+> > 正当与善的优先性构成了自由主义正义观念的基本特征。正当关涉最基本的正义要求与公民平等自由，而善则关涉人类生活意义、价值与目的的多样化构想。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 80)]]
+> >
+> > *The priority of right over ideas of the good is a central feature of political liberalism, where 'the right' concerns fundamental requirements of justice, as opposed to 'the good,' that is, divergent views of the meaning, value, and purpose of human life.*
 
 ---
 
