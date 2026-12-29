@@ -9,7 +9,12 @@ summary: "英国哲学家与自由主义思想家，古典功利主义的主要�
 type: person
 cssclasses:
   - person-page
-nationality: "United Kingdom"
+nationality: uk
+person_region: "uk"
+person_related_count: 0
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1806"
 died: "1873"
 lifespan: "1806–1873"
@@ -43,9 +48,9 @@ updated: 2026-12-29
 > [!timeline] 生平与职涯
 > - **1806** 出生于英国，其父詹姆斯·密尔（James Mill）为[[Jeremy Bentham|边沁]]的挚友与弟子。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–49)]]
 > - **1809–1817** 在父亲严格的家庭教育下成为神童：三岁学希腊语，八岁学拉丁语，十一岁撰写罗马法史。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, p. 49)]]
-> - **1826** 二十岁时经历神经崩溃并陷入数年抑郁；此后不久结识哈丽雅特·泰勒（Harriet Taylor），在长达二十年的思想友谊后于其夫去世时成婚，密尔称泰勒为自己修订边沁学说最主要的智识伙伴与合作者。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, p. 49)]]
+> - **1826** 二十岁时经历神经崩溃并陷入数年抑郁；此后不久结识哈丽雅特·泰勒（Harriet Taylor），在长达二十年的思想友谊后于其夫去世时成婚，密尔称泰勒为自己修订边沁学说最主要的智识伙伴与同行者。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, p. 49)]]
 > - **1859** 出版《论自由》（*On Liberty*），确立[[Harm Principle|伤害原则]]并高扬个性与自主选择。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 49–52)]]
-> - **1861** 出版长篇论文《功利主义》（*Utilitarianism*），提出高级快乐与低级快乐的质性区分。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 52–56)]]
+> - **1861** 出版长篇论著《功利主义》（*Utilitarianism*），提出高级快乐与低级快乐的质性区分。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 52–56)]]
 > - **1873** 逝世。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, p. 48)]]
 
 ---
@@ -75,7 +80,7 @@ updated: 2026-12-29
 ---
 
 > [!person-network] 关系网络
-> - **师承／合作者** [[Jeremy Bentham|杰里米·边沁]] — 密尔之父的挚友与思想导师，密尔毕生致力于修订并人道化其功利主义原则。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–49)]]
+> - **师承与渊源** [[Jeremy Bentham|杰里米·边沁]] — 密尔之父的挚友与思想导师，密尔毕生致力于修订并人道化其功利主义原则。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 48–49)]]
 > - **批评者／论敌** [[Michael Sandel|迈克尔·桑德尔]] — 认为密尔在两位功利主义哲学家中更为人道，但其对个性、品格与人类尊严的诉求实质上已背离纯粹功利主义前提。[[Argument_Sandel_2009_AllenLane_Ch02|(Sandel, 2009, pp. 50–56)]]
 
 ---

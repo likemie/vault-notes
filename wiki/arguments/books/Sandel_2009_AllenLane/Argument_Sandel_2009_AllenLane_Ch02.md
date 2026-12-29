@@ -8,8 +8,12 @@ subtype: monograph
 publication_type: book-chapter
 title: "Argument_Sandel_2009_AllenLane_Ch02"
 argument_key: "Argument_Sandel_2009_AllenLane_Ch02"
-argument_display_title: "The Greatest Happiness Principle / Utilitarianism"
+argument_display_title: "Justice: What’s the right thing to do? Allen Lane"
 argument_kind: "book-chapter"
+argument_related_count: 0
+argument_related_level: 0
+argument_related_stars: "☆"
+argument_related_color: "#fef3c7"
 book_title: "Justice: What’s the Right Thing to Do?"
 publication_place: "London"
 publisher: "Allen Lane"
@@ -121,7 +125,7 @@ flowchart LR
 > - **“定时炸弹”反恐刑讯争议** 假设中央情报局（Central Intelligence Agency, CIA）地方主管抓获一名疑似在曼哈顿安放核弹的恐怖分子嫌疑人，为拯救成千上万无辜生命，对一人施以酷刑似乎符合功利计算；美国前副总统理查德·切尼（Richard Cheney）为严厉审讯基地组织嫌疑人辩护即诉诸此逻辑。反对刑讯的功利主义者通常指出酷刑情报不可靠或会招致敌方报复战俘，但这仍停留在后果算计层面；真正基于原则反对刑讯者主张，酷刑侵犯人权与内在尊严，其错误独立于效用后果。（pp. 38–39）
 
 > [!warrant] “无辜女儿”变体剥离了惩罚直觉，使定时炸弹案成为功利原则的纯粹试金石
-> 表面上看，定时炸弹案似乎证明人数达到一定规模便能压倒尊严顾虑。然而该案例极具误导性：人们对刑讯嫌疑人产生同情，很大程度上暗含着“嫌疑人自己安放了炸弹或犯下恶行、理应受罚”这一非功利主义的应得直觉。若改设情境——迫使嫌疑人开口的唯一办法是对其毫不知情的年幼女儿施以酷刑——便剥离了有罪推定，迫使人们直面纯粹的功利计算；即便坚定的功利主义者也往往对此退缩。（pp. 39–40）
+> 表面上看，定时炸弹案似乎证明人数达到一定规模便能压倒尊严顾虑。然而该案例极具误导性：人们对刑讯嫌疑人产生同情，很大程度上暗含着“嫌疑人自己安放了炸弹或犯下恶行、理应受罚”这一非功利主义的应得直觉。若改设情境，假设迫使嫌疑人开口的唯一办法是对其毫不知情的年幼女儿施以酷刑，便剥离了有罪推定，迫使人们直面纯粹的功利计算；即便坚定的功利主义者也往往对此退缩。（pp. 39–40）
 
 > [!sub-claim] 2. 奥梅拉斯城寓言将“一人极苦换全城极乐”推至极致，凸显权利论对功利交换的根本否决
 

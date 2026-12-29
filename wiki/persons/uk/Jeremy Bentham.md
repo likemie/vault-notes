@@ -8,7 +8,12 @@ summary: "英国道德哲学家与法律改革家，古典功利主义创始人�
 type: person
 cssclasses:
   - person-page
-nationality: "United Kingdom"
+nationality: uk
+person_region: "uk"
+person_related_count: 0
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1748"
 died: "1832"
 lifespan: "1748–1832"

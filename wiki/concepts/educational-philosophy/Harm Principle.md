@@ -7,6 +7,11 @@ aliases:
   - 自由原则
 summary: "密尔在《论自由》中确立的个人自由与国家干预边界原则，主张个体只要不伤害他人即对自身身体与心灵享有绝对主权，构成现代自由主义讨论政府权力限度与多元包容的核心概念。"
 type: concept
+domain: "educational-philosophy"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/justice
   - theme/political-philosophy

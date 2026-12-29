@@ -7142,6 +7142,17 @@
     ]
   },
   {
+    "title": "Harm Principle",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Harm Principle.md",
+    "aliases": [
+      "伤害原则",
+      "无害原则",
+      "Liberty Principle",
+      "自由原则"
+    ]
+  },
+  {
     "title": "Hermeneutic Play",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Hermeneutic Play.md",
@@ -28355,6 +28366,19 @@
     ]
   },
   {
+    "title": "Utilitarianism",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Utilitarianism.md",
+    "aliases": [
+      "功利主义",
+      "效益主义",
+      "最大幸福原则",
+      "Greatest Happiness Principle",
+      "Classical Utilitarianism",
+      "古典功利主义"
+    ]
+  },
+  {
     "title": "Virtue Epistemology",
     "type": "theory",
     "path": "wiki/theories/educational-philosophy/Virtue Epistemology.md",
@@ -41681,6 +41705,16 @@
     ]
   },
   {
+    "title": "Jeremy Bentham",
+    "type": "person",
+    "path": "wiki/persons/uk/Jeremy Bentham.md",
+    "aliases": [
+      "杰里米·边沁",
+      "边沁",
+      "Bentham, J."
+    ]
+  },
+  {
     "title": "Jeremy Rappleye",
     "type": "person",
     "path": "wiki/persons/uk/Jeremy Rappleye.md",
@@ -41734,6 +41768,17 @@
       "雷克斯",
       "Rex, J.",
       "John Arderne Rex"
+    ]
+  },
+  {
+    "title": "John Stuart Mill",
+    "type": "person",
+    "path": "wiki/persons/uk/John Stuart Mill.md",
+    "aliases": [
+      "约翰·斯图亚特·密尔",
+      "密尔",
+      "J. S. Mill",
+      "Mill, J. S."
     ]
   },
   {
@@ -64349,6 +64394,11 @@
     "title": "Argument_Sandel_2009_AllenLane_Ch01",
     "type": "argument",
     "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch01.md"
+  },
+  {
+    "title": "Argument_Sandel_2009_AllenLane_Ch02",
+    "type": "argument",
+    "path": "wiki/arguments/books/Sandel_2009_AllenLane/Argument_Sandel_2009_AllenLane_Ch02.md"
   },
   {
     "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",
